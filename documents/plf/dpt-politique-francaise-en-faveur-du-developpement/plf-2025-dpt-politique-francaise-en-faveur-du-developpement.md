@@ -106,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -121,7 +120,6 @@ La politique de développement est un pilier de la politique étrangère de la F
 #### Encadré n° 1 : Qu’est-ce que l’aide publique au développement (APD) ? L’aide publique au développement (APD) est définie par le Comité d’aide au développement (CAD) de l’OCDE comme comprenant « tous les apports de ressources fournis aux pays et territoires
 
 <!-- p. 9 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 9 -->
 
 figurant sur la liste des bénéficiaires d’APD, ou à des institutions multilatérales, et qui répondent aux critères cumulatifs suivants :
 
@@ -150,7 +148,6 @@ Cette doctrine repose sur un pilotage politique au service de 10 objectifs prior
 \9. Promouvoir les droits des femmes et l’égalité femmes-hommes, notamment en soutenant les organisations féministes et les institutions de promotion des droits des femmes. 10. Aider nos partenaires à lutter contre les réseaux d’immigration clandestine.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’action de la France repose également sur :
 
@@ -189,7 +186,6 @@ Instance dédiée de coordination interministérielle, le CICID réunit, sous l�
 #### Encadré n° 4 : le Sommet pour un nouveau pacte financier (NPF, 22-23 juin 2023) et le Pacte de Paris pour les Peuples et la planète
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 11 -->
 
 La France a confirmé son engagement en faveur des biens publics mondiaux et les Objectifs de développement durable en invitant les 22 et 23 juin 2023 plus d’une trentaine de pays à redéfinir l’architecture financière internationale dans le cadre du Sommet pour un Nouveau pacte financier mondial. Les travaux préparatoires et les discussions qui s’y sont tenues ont permis d’identifier les éléments constitutifs d’un Pacte de Paris pour les peuples et la planète (4P). Trois principes consensuels sous-tendent les objectifs de ce Pacte :
 
@@ -216,7 +212,6 @@ L’état des lieux des pays soutenant le 4P, l’actualité des travaux des coa
 Depuis 2018, la France a pris des engagements significatifs à l’occasion des conférences de reconstitution des grands fonds multilatéraux dans le domaine de l’éducation (Partenariat mondial pour l’Éducation : 333 M€ sur le cycle 2021-2025), du climat (doublement de la contribution au Fonds vert pour le climat, 1,55 Md€ sur 2020-2023), de la santé (Fonds mondial de lutte contre le sida, la tuberculose et le paludisme, soit 1,596 Md€ sur 2023-2025, contribution de 500 M€ à l’alliance du vaccin GAVI pour le cycle 2021-2025 et un engagement additionnel de 300 M€ pour COVAX) et du soutien aux pays les moins avancés (Association internationale pour le développement avec 1,45 Md€ sur 2023-2025, Fonds africain de développement avec une contribution à hauteur de 583 M€ couvrant la période 2023-2025 (compensation de dons compris).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### B. Une redevabilité et une transparence renforcées
 
@@ -239,7 +234,6 @@ Dans ses orientations du 18 juillet 2023, le CICID a renforcé le pilotage et l�
 En 2023, l’aide publique au développement de la France s’élève à 14,2 Mds€ (soit 15,4 Mds$) et 0,50 % du revenu national brut (RNB). La France est l’un des principaux acteurs internationaux en matière de développement. Avec 14,2 Mds€ d’APD en 2023, elle se positionne à la cinquième place [1] des pourvoyeurs d’aide du Comité d’Aide au Développement (CAD) (selon les données provisoires transmises à l’OCDE).
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
 Total : 223,7 Mds$
 
@@ -256,7 +250,6 @@ Avec 0,50 % du RNB, la France est ainsi au troisième rang des membres du G7 apr
 [^1]: [1] Derrière les États-Unis, l’Allemagne, le Japon et le Royaume-Uni.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Encadré n° 6 : Où trouver des données sur l’APD française ? Les données de l’APD française, collectées par la DG Trésor lors d’une enquête annuelle, sont intégralement publiées, projet par projet, sur le portail des données de l’aide publique au développement de la France (data.aide-developpement.gouv.fr) ainsi que sur le site du Comité d’aide au développement (CAD) de l’OCDE. Le site propose également des agrégats géographiques, sectoriels, par type d’aide et des comparaisons entre pays donateurs. L’OCDE publie un rapport sur les chiffres de l’aide des principaux donateurs, du CAD et hors CAD, avec un profil pour la France
 
@@ -269,7 +262,6 @@ Source : OCDE - données 2018-2019 en prix constant 2019
 Retrouver les données dans la publication de l’OCDE (External finance to least developed countries (LDCs) : A snapshot, 2022)
 
 <!-- p. 15 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 15 -->
 
 Au niveau mondial, elle ne représente toutefois qu’une faible part des financements externes des pays en développement. D’autres flux internationaux énumérés ci-dessous contribuent au financement des pays en développement.
 
@@ -294,7 +286,6 @@ Au cours des réunions de haut niveau du Comité d’aide au développement de 2
 #### Comptabilisation des prêts au secteur public et aux organisations multilatérales de développement en équivalent don à compter des données de l’année 2018 : auparavant, un prêt était comptabilisé en flux nets (intégralité des versements en positifs et des remboursements en négatifs), s’il
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Annexe au projet de loi de finances : Document de politique transversale -->
 
 comportait au moins 25 % d’« élément don ». La nouvelle méthodologie consiste à ne comptabiliser comme APD positive que l’équivalent-don du prêt. Pour être comptabilisable en APD, un prêt devra comporter un élément-don d’au moins 45 % dans les pays les moins avancés (PMA) et autres pays à faible revenu (PFR), 15 % dans les pays à revenu intermédiaire - tranche inférieure (PRITI) et 10 % dans les pays à revenu intermédiaire - tranche supérieure et pour les prêts aux organisations multilatérales, le calcul se fait avec des taux d’actualisation différenciés selon la catégorie de pays (9 % pour les PMA et autres PFR, 7 % pour les PRITI et 6 % pour les PRITS).- Comptabilisation en équivalent don des opérations de traitement de la dette à compter des données de l’année 2020 : un accord sur la comptabilisation des opérations de traitement de la dette a été établi en juillet 2020 après plusieurs années de négociations. Il a été mis en œuvre à compter de la déclaration 2021 sur les flux 2020. Le point de référence pour le calcul de l’élément don sera l’année du traitement de la dette. Il est également prévu que le montant total déclaré en APD, au titre du prêt déboursé puis de son traitement, ne pourra pas dépasser un plafond correspondant à la valeur nominale initiale du prêt.
 
@@ -309,7 +300,6 @@ Comptabilisation des dépenses de paix et sécurité : une réforme des directiv
 Le TOSSD (Total official support to Sustainable Development ou Soutien public total au développement durable) est un indicateur statistique visant à mesurer l’ensemble des flux financiers publics ou soutenus par le secteur public en faveur du développement durable destinés aux pays en développement, de manière plus large que l’aide publique au développement (APD). Répondant aux Objectifs de développement durable (ODD) 1.a et 17.3, cet indicateur figure dans le Programme d’action d’Addis-Abeba (paragraphe 55) et dans l’Agenda 2030 pour le développement durable. En 2019, sous présidence française, le G7 a apporté son soutien au TOSSD et appelé de ses vœux la création d’un mécanisme de gouvernance ouvert à tous au sein de l’ONU pour piloter le TOSSD comme un cadre international qui présentera de manière transparente toutes les formes de financements publics en faveur du développement durable.
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 17 -->
 
 L’élaboration de cet indicateur, dont les instructions ont été finalisées à l’été 2019, est pilotée par un groupe de travail d’une trentaine de membres comprenant des représentants des pays membres du Comité d’aide au développement de l’OCDE (CAD) et des pays en développement, ainsi que des organisations multilatérales.
 
@@ -328,7 +318,6 @@ La France (Ministère de l’Économie, des Finances et de l’Industrie) a sign
 La création de l’IFT vise à formaliser et renforcer la gouvernance de l’indicateur TOSSD alors qu’il est de plus en plus utilisé dans les enceintes internationales et que le nombre de contributeurs est en constante augmentation depuis 2020. La nouvelle structure de gouvernance permet de garantir la représentativité nécessaire dans les prises de décisions stratégiques et l’efficacité des travaux menés par l’ensemble des membres et observateurs de l’IFT (pays donateurs, pays récipiendaires, organisations internationales).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le montant total déclaré par la France en 2022 au titre du TOSSD atteint 39,8 Mds€ de versements bruts, soit près de 20,5 Mds€ supplémentaires de financements déclarés par rapport à l’aide publique au développement (APD) brute de la même année (19,3 Mds€). La part des flux qui bénéficient aux pays en développement directement (pilier I) est en hausse de 21 % en 2022 (9,9 Mds€). L’aide publique au développement notifiée dans le pilier I représente 8,8 Md€ de financement (+20 % par rapport à 2021). Les flux additionnels s’élèvent à 1,1 Md€ de prêts du secteur public qui sont insuffisamment concessionnels pour être considérés comme de l’APD[1]. A cela s’ajoutent 1,2 Md€ de garanties crédits exports comptabilisés en engagements seulement. Le montant du pilier II est de 28,2 Mds€, soit une hausse de 16 % par rapport à l’année précédente. Ce chiffre comprend toutes les contributions multilatérales et régionales (y compris à des régions en développement si les pays bénéficiaires ne sont pas clairement identifiés à l’avance), et des contributions réalisées sur le sol du pays donateur en faveur des biens publics mondiaux (lutte pour l’atténuation climatique, intégration des réfugiés, mais aussi des éléments considérés comme du bilatéral en APD : frais d’accueil des demandeurs d’asiles, frais administratifs, frais de scolarité des étudiants issus de pays en développement, traitement de la dette). L’APD représente 37 % des montants déclarés dans le pilier II (10,5 Mds€). L’essentiel des flux additionnels notifiés concernent les efforts français en matière de lutte pour l’atténuation du changement climatique (15,8 Mds€), suivis par 1,3 Md€ de dépenses de recherche dans le domaine de la santé, 376 M€ de contributions multilatérales partiellement ou non éligibles à l’APD et 171 M€ relatifs aux frais d’intégration des réfugiés. Enfin, en dehors des piliers, on compte 1,7 Md€ de flux privés mobilisés par le secteur public.
 
@@ -347,7 +336,6 @@ En 2023 – dernière année sur laquelle des données constatées sont disponib
 [^1]: [1] Le degré de concessionnalité permettant à des prêts d’être comptabilisables en APD est défini par le CAD de l’OCDE avec des seuils et taux d’actualisation variant selon la catégorie de revenu du pays bénéficiaire. Le TOSSD mentionne à titre indicatif si le prêt est concessionnel ou pas sur la base d’une autre définition, celle du FMI (5 % de taux d’actualisation pour un seuil de 35 %) Retrouver toutes les informations sur le TOSSD : https ://www.tossd.org
 
 <!-- p. 19 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 19 -->
 
 - Les dons de doses de vaccins contre la COVID-19, valorisés à 65 M€, représentent 0,45 % de l’APD française ;
 
@@ -370,7 +358,6 @@ De même, des versements intervenant entre plusieurs acteurs français, sans dé
 [^2]: [2] Mais encore provisoires, en attente de validation par l’OCDE.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Annexe au projet de loi de finances : Document de politique transversale -->
 
 2/ S’agissant des opérations en dons, le montant de crédits budgétaires est le plus souvent comptabilisable intégralement en APD, dès lors que l’opération remplit les conditions d’éligibilité fixées par le CAD de l’OCDE. Par exemple, un don projet bilatéral de l’Agence française de développement ou une contribution en don à un fonds multilatéral de développement comme l’Association internationale de développement (AID) ou le Fonds mondial de lutte contre le sida, la tuberculose et le paludisme (FMSTP), sont intégralement inclus dans le montant de l’APD française. Dans certains cas, seule une part de la dépense est comptabilisée, notamment pour les contributions de la France à des organisations multilatérales dont seule une part de l’activité vise les pays en développement. Un coefficient est alors appliqué à la contribution française pour en déduire le montant d’APD. C’est par exemple le cas des contributions à la Banque asiatique d’investissement dans les infrastructures (AIIB), qui intervient pour partie dans des États aujourd’hui sortis de la catégorie des économies en développement : seuls 85 % des contributions françaises à l’AIIB sont comptabilisés en APD. 3/ C’est principalement sur les prêts qu’un écart existe entre crédits budgétaires de l’année et montant d’APD. Il est lié à 2 principaux facteurs :
 
@@ -389,7 +376,6 @@ Le Fonds de solidarité pour le développement (FSD) a pour but de financer des 
 [^1]: [1] Entré en vigueur en 2018 pour les prêts au secteur public et en 2023 pour les prêts et autres instruments en faveur du secteur privé.
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 21 -->
 
 - depuis 2013, par une part du produit de la taxe sur les transactions financières (TTF), pour un montant-plafond actuellement égal à 528 M€ par an ;
 
@@ -406,7 +392,6 @@ En 2025, le montant des crédits du P384 s’élève à 738 M€.
 [^4]: [4] Les plafonds de la TSBA sont déterminés par l’article 46 de la LFI pour 2012. Le II de l’article 46 prévoit que « les plafonds (…) portent sur les encaissements annuels nets des remboursements et dégrèvements, avant déduction de tout frais d’assiette et de recouvrement ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au projet de loi de finances : Document de politique transversale -->
 
 *Prévisions – un certain nombre de programmes budgétaires concourant à la politique d’aide publique au développement de la France ont été concernés par les mesures de régulation budgétaire de février 2024 et le possible effet de ces diminutions de crédits sur les chiffres d’APD n’est pas encore entièrement connu.
 
@@ -439,7 +424,6 @@ N.B. :
 La mise en œuvre de l’APD bilatérale française est essentiellement assurée par l’AFD, établissement public de l’État à caractère industriel et commercial (EPIC) et, depuis 2018, société de financement, soumis au cadre prudentiel de droit commun applicable aux sociétés de financement. L’AFD intervient aussi bien sous forme de subventions (aide-projet, mise en œuvre de l’aide budgétaire et des C2D) que sous la forme de prêts bonifiés ou non bonifiés, de prises de participations et de garanties. Par le biais de sa filiale PROPARCO et du Fonds d’investissement et de soutien aux entreprises en Afrique (FISEA), le groupe AFD octroie également des prêts et prend des participations directes ou dans des fonds d’investissement, en appui au secteur privé des pays en développement. Par le biais de sa filiale Expertise France, le groupe AFD concourt à la promotion de l’expertise publique française à l’étranger et assure des missions d’ingénierie et de mise en œuvre de projets de coopération centrées sur le transfert de savoir-faire et les échanges entre professionnels.
 
 <!-- p. 23 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 23 -->
 
 Les activités pour compte propre de l’AFD sont financées à partir de trois sources :
 
@@ -466,7 +450,6 @@ En complément de ces ressources, l’État a renforcé le bilan de l’AFD à p
 La forte croissance de l’activité de l’AFD ces dernières années (12 Mds€ depuis 2020, après un pic de 14 Mds€ en 2019 contre environ 8 Mds€ en 2015), notamment en prêts, l’impact de la crise sanitaire sur le coût du risque du Groupe[5], conjugués au renforcement des exigences prudentielles s’appliquant aux sociétés de financement dont l’AFD fait partie, ont rendu nécessaire un nouvel apport par l’État de fonds propres à l’AFD en 2021. Conformément à la loi de finances initiale pour 2021, l’État a ainsi renforcé à nouveau les fonds propres de l’Agence à hauteur de 1,4 Md€, au travers d’une part d’une nouvelle conversion de l’encours de prêts de « ressources à conditions spéciales » (RCS) en capitaux propres, comme en 2016, et d’autre part d’un apport de fonds propres supplémentaires de 500 M€. Cet effort exceptionnel de l’État a été mené au travers du compte d’affectation spécial « Participations financières de l’État » (CAS PFE), géré par l’Agence des Participations de l’État (APE) et préalablement abondé par le programme 365 créé à cette occasion. La forte croissance du bilan de l’Agence depuis 2020 devrait faire apparaître un nouveau besoin de fonds propres sur la période 2025-2027 lié au respect de ses ratios prudentiels, dont le ratio de solvabilité.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### 1.5.2) L’aide multilatérale de la France
 
@@ -491,7 +474,6 @@ L’année 2024 a été marquée par une très légère diminution de l’aide m
 [^5]: [5] A noter que le coût du risque pour les prêts souverains est couvert par un compte de réserve abondé par les crédits du programme 110 du MEFI.
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 25 -->
 
 *Prévisions – un certain nombre de programmes budgétaires concourant à la politique d’aide publique au développement de la France ont été concernés par les mesures de régulation budgétaire et leur possible effet sur les chiffres d’APD n’est pas encore connu.
 
@@ -504,7 +486,6 @@ Source : DG Trésor. Chiffres provisoires, en attente de publication par l’OCD
 Figure 1 - Types d’apports d’aide publique au développement (APD), source OCDE
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’aide publique au développement est composée d’un volet bilatéral, directement versé par les pays donneurs aux entités publiques ou privées des pays bénéficiaires, et d’un volet multilatéral, correspondant aux activités d’aide financées par les budgets centraux des organisations multilatérales dans les pays bénéficiaires.
 
@@ -533,7 +514,6 @@ Conformément aux orientations du dernier CICID de juillet 2023, la priorité g�
 Une partie substantielle des PMA étant situés en Afrique, la politique de développement française demeure attentive aux enjeux spécifiques à ce continent. En effet, l’APD bilatérale à destination de l’Afrique est ainsi passée de 2,2 Md EUR en 2017 à 3,6 Md EUR (données provisoires) en 2023, soit 40 % du volume total d’APD bilatérale. Dans les pays à revenu intermédiaire, en particulier en Amérique latine et en Asie, la France s’appuie sur des prêts, dont elle se sert pour mobiliser d’autres apports financiers en faveur de la préservation des biens publics mondiaux et de lutte contre le changement climatique. Elle a développé une gamme d’instruments étendue avec des acteurs non-souverains, en particulier le secteur privé, les collectivités locales et les sociétés civiles.
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 27 -->
 
 #### Encadré n° 11 : Liste des pays moins avancés (PMA)
 
@@ -550,7 +530,6 @@ Source : OCDE, CAD1
 Note : pour un détail de la part des prêts et des dons pour l’APD bilatérale par zones géographiques prioritaires et par catégories de revenus de pays, voir les annexes. // « ISP » = instruments du secteur privé Carte 1 - Répartition géographique de l’APD bilatérale française en 2022
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Source : base de données ouverte data.aide-developpement.gouv.fr
 
@@ -588,7 +567,6 @@ Source : OCDE, CRS
 #### 3) Les priorités thématiques : le volume d’APD bilatérale alloué aux priorités du CICID a augmenté de 9 % entre 2021 et 2022.
 
 <!-- p. 29 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 29 -->
 
 Conformément aux orientations du CICID de 2018 et de la loi de programmation relative au développement solidaire et à la lutte contre les inégalités du 4 août 2021, l’APD française est concentrée sur cinq secteurs, pour lesquels la France a une forte valeur ajoutée : la santé, l’éducation, l’égalité femmes-hommes, les fragilités et crises, l’environnement et le climat.
 
@@ -615,7 +593,6 @@ Parmi les principaux chiffres de nos contributions multilatérales en matière d
 Ces choix d’une dimension multilatérale forte pour l’orientation de nos financements traduisent la position de la France sur la valeur ajoutée qu’apportent la mutualisation et la coordination des efforts en santé au niveau mondial.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### 3.2) La stabilité internationale et la lutte contre les fragilités
 
@@ -646,7 +623,6 @@ Enfin, au niveau multilatéral, les volumes consacrés aux pays fragiles ou en c
 #### Tableau 2b - Principaux pays bénéficiaires de l’aide humanitaire française en 2022 (APD bilatérale, équivalent-don) 10 pays concentrent près de 70 % de l’APD bilatérale brute de la France dans le secteur humanitaire :
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 31 -->
 
 <!-- tableau id=p031-t128 pages=31 -->
 | Rang | Pays | M€ | % |
@@ -678,7 +654,6 @@ Dans le cadre de son soutien à l’éducation en situation de crise et d’urge
 L’année 2024 a été marquée par le lancement de la nouvelle stratégie de la France pour l’action extérieure en matière d’éducation de base (2024-2028), dans un contexte international marqué par l’amplification des inégalités scolaires suite à la pandémie de Covid-19 et la multiplicité des crises (environnementales, sécuritaires, économiques, alimentaires…). La nouvelle stratégie a été lancée le 17 juin 2024 par la Secrétaire d’État, Chrysoula Zacharopoulou, à l’occasion du Sommet « Paris Stocktake » organisé par l’UNESCO à Paris. Cette stratégie internationale en matière d’éducation de base, centrée sur la période du pré-primaire au secondaire, réaffirme la mobilisation de la France en faveur d’une éducation de qualité, inclusive, équitable, en toutes circonstances. Elle s’articule autour des 5 axes prioritaires suivants : i) contribuer à une éducation de qualité, inclusive et équitable, ii) contribuer à l’accès à l’éducation et à la rétention scolaire, iii) soutenir l’éducation des filles et des adolescentes, iv) soutenir l’éducation en situation de crise et d’urgence et la résilience des systèmes éducatifs, v) améliorer la gouvernance et mieux financer les systèmes éducatifs.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### 3.4) La lutte contre le changement climatique et la préservation de l’environnement
 
@@ -703,7 +678,6 @@ La France s’est engagée à augmenter les volumes de financements dédiés à 
 Au niveau national, le gouvernement français s’est engagé lors du CICID de 2018 à ce que les volumes de financements à co-bénéfice « climat » représentent au minimum 50 % des engagements de l’AFD et soient renforcés, avec des financements pour l’adaptation atteignant 1,5 Md€ par an d’ici 2020. Ces deux engagements ne sont pas totalement similaires, celui du CICID portant uniquement sur l’AFD. De plus, ils ne se mesurent pas de la même façon :
 
 <!-- p. 33 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 33 -->
 
 - la notification à la CCNUCCC se fonde : (i) au niveau bilatéral, sur des montants en engagements, pour les projets de l’AFD selon la méthodologie propre à cette institution et pour les autres projets à partir d’une pondération des indicateurs de Rio (40 % pour un score 1, 100 % pour un score 2) ; (ii) au niveau multilatéral, sur la part climat des montants en décaissement transmis par chaque institution aux pays contributeurs ;
 
@@ -722,14 +696,12 @@ Plusieurs partenariats de long-terme ont été établis avec des think tanks et 
 L’AFD, en tant qu’opérateur pivot de mise en œuvre de la politique d’aide au développement française, est encouragée à s’appuyer sur le réseau partenarial des établissements français pour promouvoir plus systématiquement la recherche et l’enseignement supérieur dans ses opérations. L’agence coopère également avec les opérateurs français de la recherche, dont le Centre de coopération internationale en recherche agronomique pour le développement (CIRAD) et l’Institut de recherche pour le développement (IRD). L’AFD et l’Institut de Recherche pour le développement (IRD) sont liés depuis 2012 par un accord-cadre, renouvelé début 2024, visant à renforcer les synergies entre les deux opérateurs, notamment sur le renforcement des capacités de recherche dans les pays en développement et la production de connaissances en lien avec l’Agenda 2030.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Plusieurs initiatives ont permis de renforcer la place de la recherche et de l’innovation dans la politique de l’aide publique au développement : (1) Création du Fonds d’innovation pour le développement (FID) à la suite du Conseil présidentiel pour le développement du 17 décembre 2020 et de la proposition en 2018 du député Hervé Berville dans son « Rapport sur la modernisation de la politique partenariale de développement et de solidarité internationale ». Le FID est présidé par Esther Duflo, lauréate du prix Nobel d’économie 2019, et vise à soutenir toutes les structures (institutions de recherche, ONG, gouvernements, entreprises sociales etc.) qui innovent pour lutter contre la pauvreté, en s’appuyant sur la rigueur de l’évaluation scientifique d’impact. Hébergé par l’AFD, mais indépendant dans sa gouvernance et son mode opératoire, le fonds est doté d’un budget annuel de 25 M€ sur la période 2024-2027. Le renforcement du soutien apporté au FID, de 15 M€ à 25 M€ par an, fait suite au bilan positif des trois premières années d’activité et aux orientations du comité interministériel de la coopération internationale et du développement (CICID) de juillet 2023 en vue d’accompagner la montée en puissance stratégique du fonds. Les financements sont attribués sous forme de subvention afin de permettre l’expérimentation de véritables innovations, par nature risquées. Le FID favorise la collaboration entre la recherche et les acteurs du développement sur des thématiques prioritaires de l’aide publique au développement française (santé, éducation, genre, environnement). Le fonds s’inscrit en cohérence avec les orientations fixées en 2021 par la loi de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales, actant un partenariat renouvelé avec les pays partenaires, notamment africains, et tous les acteurs du développement concernés en France.
 
 (2) Financement de la Chaire de recherche « Méthodologies du Développement  », issue d’une collaboration entre l’AFD, l’Université Paris Sciences Lettres (PSL) et l’École d’Économie de Paris (PSE). La Chaire est dédiée à la poursuite des travaux de recherche d’Esther Duflo et Abhijit Banerjee en matière d’économie du développement et de lutte contre la pauvreté pour lesquels ils ont reçu le prix Nobel d’économie en 2019. Les deux chercheurs pourront contribuer à renforcer la capacité et la culture de l’évaluation des politiques publiques en France et dans les pays en développement, tout en accroissant la notoriété du monde universitaire français. La mission principale de la chaire est de favoriser la recherche en économie du développement afin d’éclairer les politiques publiques et nourrir les débats internationaux sur ces enjeux. (3) Renforcement du pôle d’expertise en matière de développement international à Clermont-Ferrand, ville qui a accumulé depuis plusieurs décennies une expertise reconnue internationalement sur les questions d’économie du développement grâce à la présence de la Fondation pour les études et recherches sur le développement international (FERDI) et du Centre d’études et de recherche sur le développement international (CERDI), unité mixte de recherche rattachée au CNRS et à l’Université-Clermont-Auvergne (UCA). Une nouvelle impulsion est apportée à travers le projet du Pôle clermontois de développement international (PCDI), officiellement inaugurée en avril 2024, et notamment : (i) L’implantation à Clermont-Ferrand du Global Development Network (GDN), organisation internationale œuvrant au renforcement des capacités de recherche dans les pays en développement ; (ii) Le développement d’une nouvelle ambition pour le Master MODEV (Master maîtrise d’ouvrage pour le développement) délivré par l’UCA pour développer des formations similaires dans des pays partenaires et participer au renforcement des capacités des institutions d’enseignement supérieur dans les pays en développement, ainsi que l’élargissement de l’offre de formation en présentiel et en ligne (MOOC) ; (iii) Un appui renforcé à la FERDI pour maintenir sa capacité de recherche et de contribution au débat international sur les grandes questions de développement en lien avec les priorités françaises.
 
 <!-- p. 35 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 35 -->
 
 (4) Soutien à l’Institut du développement durable et des relations internationales (IDDRI), dans la continuité du soutien apporté depuis près de 15 ans à travers l’Initiative pour le développement et la gouvernance mondiale (IDGM) regroupant l’IDDRI, la FERDI et le CERDI. L’IDDRI est un think tank français indépendant (fondation reconnue d’utilité publique) œuvrant à accélérer la transformation des modes de développement et promouvoir le développement durable, dans la continuité des Objectifs de développement durable et l’Agenda 2030. Les missions de l’IDDRI sont alignées stratégiquement avec les objectifs de la France en matière de gouvernance mondiale et contribuent à renforcer l’influence française sur la scène internationale dans ses relations bilatérales ou multilatérales avec tous les acteurs concernés.
 
@@ -752,7 +724,6 @@ Toujours en 2023, le Conseil présidentiel du développement du 5 mai a confirm�
 [^6]: [6] L’aide-pays programmable (APP) correspond à la proportion d’aide que les donneurs programment au niveau des pays ou des régions. L’APP pour les donneurs bilatéraux est définie, par déduction, par l’APD brute totale mois toutes les activités qui : (i) sont non prévisibles par nature (aide humanitaire et allègement de la dette) ; ou (ii) qui n’entraînent aucun flux transfrontalier (coûts administratifs, coût imputé des étudiants, sensibilisation aux questions de développement, recherche et réfugiés dans les pays donneurs) ; ou (iii) n’entrent pas dans les accords de coopération entre gouvernements (aide alimentaire, aide consentie par les collectivités locales des pays donneurs, contributions au budget central des ONG, prises de participation éligibles, aide transitant par des organismes secondaires, et aide non ventilable par pays ou région).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La part de l’aide bilatérale française (engagements) intégrant l’égalité de genre et l’autonomisation des femmes et des filles devrait s’établir à 41 % en 2023. Selon les données provisoires, en 2023, la France a consacré 3,34 Mds€ d’APD bilatérale à l’amélioration de l’égalité femmes-hommes (versements d’APD bilatérale, marqueur genre du CAD 1 ou 2). Les engagements d’APD ayant l’amélioration de l’égalité femmes-hommes comme objectif devraient quant à eux s’élever à 4,76 Mds€. L’Agence française de développement (AFD) a poursuivi ses efforts pour atteindre les objectifs ambitieux sur le genre fixés par le contrat d’objectifs et de moyens (COM) 2020-2022. En 2022, 61 % des financements engagés par l’AFD[7], soit 5,1 Mds€, ont soutenu 249 projets contribuant à la réduction des inégalités entre les femmes et les hommes (marqueur 1 et 2). Sur ce total, 687,8 M€ ont été engagés dans des projets ayant comme objectif principal l’égalité de genre (marqueur 2). Les résultats atteints en 2023 sur les financements humanitaires sont également à souligner. Au total, 248 projets ont été financés en 2023 pour un montant de 240,2 millions d’euros. Parmi eux, 194 projets, pour un montant de 210,4 millions d’euros, sont consacrés à des projets marqués CAD 1 (l’égalité de genre est un objectif significatif) ou CAD 2 (l’égalité de genre est l’objectif principal), soit :
 
@@ -775,7 +746,6 @@ La France dédie une part croissante de son aide publique au développement à l
 En 2024, la stratégie internationale pour une diplomatie féministe sera lancée. Elle définira la diplomatie féministe française et ses priorités pour la période 2024-2028.
 
 <!-- p. 37 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 37 -->
 
 #### Encadré n° 15 : La mesure de l’aide dédiée à l’égalité femmes-hommes
 
@@ -804,7 +774,6 @@ L’action de la France en faveur de la sécurité alimentaire, de la nutrition 
 [^2]: [2] 5 initiatives sont financées par la Direction Générale du Trésor : Les fonds ADFI (African Digital Financial Inclusion Facility) de la Banque africaine de développement, ID4D (Identity for development initiative) de la Banque mondiale, l’initiative APA (Africa Policy Accelerator) de UNCDF (United Nations Capital Development Fund), l’Alliance Better Than Cash de UNCDF, ainsi que le programme Digital identification and finance initiative in Africa (DigiFi) du laboratoire d’action contre la pauvreté J-Pal Africa (Abdul Latif Jameel Poverty Action Lab).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le renforcement de la souveraineté alimentaire, notamment en Afrique, fait partie des dix objectifs politiques prioritaires de la politique d’investissement solidaire et durable de la France, tels que définis lors du conseil présidentiel du développement du 5 mai 2023.
 
@@ -829,7 +798,6 @@ La France a consacré 1 519 M€ d’APD bilatérale au secteur de la gouvernanc
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 39 -->
 
 <!-- tableau id=p039-t114 pages=39 -->
 | Égalité femmes-hommes | Marqueur genre OCDE |
@@ -885,7 +853,6 @@ Méthodologie de calcul  : L’APD multilatérale imputée à un secteur particu
 Points d’attention : 1- Ici, il s’agit bien d’APD multilatérale au sens du CAD de l’OCDE. De l’APD transitant par des OM mais dont le pays de destination ou l’objectif des fonds est déjà connue du bailleur est de l’APD bilatérale au sens du CAD. 2- Certaines données des OM sont manquantes ou incomplètes dans les données de l’OCDE. Pour éviter des vides temporels dans les données, elles sont remplacées en : A- appliquant la moyenne des données disponibles aux années manquantes (exemple : OIT), B- utilisant des données d’autres sources, souvent de l’OM elle-même (exemple : Unesco), C-assumant que la contribution à une OM peut être répertoriée à 100 % dans un secteur (exemple : UNITED 100 % en Santé).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p040-t184 pages=40 -->
 - **Titre** : Tableau 3.c - APD française totale* par secteur entre 2017 et 2022 (versements bruts)
@@ -938,7 +905,6 @@ Comme précisé dans l’encadré n° 10 ci-dessus, l’égalité femmes-hommes 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 41 -->
 
 #### RECAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -965,7 +931,6 @@ OBJECTIF DPT-771 : Assurer une gestion efficace et rigoureuse des crédits octro
 OBJECTIF DPT-2685 : Mettre en oeuvre les partenariats différenciés et promouvoir nos priorités géographiques
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -1002,7 +967,6 @@ OBJECTIF DPT-2685 : Mettre en oeuvre les partenariats différenciés et promouvo
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 43 -->
 
 #### AUTRES PROGRAMMES CONCOURANT A LA POLITIQUE TRANSVERSALE
 
@@ -1013,7 +977,6 @@ P384 Fonds de solidarité pour le développement
 # AXE 1 : Une mondialisation mieux maîtrisée : des enjeux stratégiques pour la politique de coopération
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -1053,7 +1016,6 @@ En 2025, la part des versements du FED dans les pays prioritaires de la France d
 #### Sous-indicateur 2 : « Part des versements du FED pour la stabilité internationale et réponse aux fragilités (sortie de crise, action d’urgence, FAV) »
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 47 -->
 
 En 2025, la part des versements du FED pour la stabilité internationale et la réponse aux fragilités devrait s’élever à 9,65 %, stable par rapport à la cible pour 2024 (9,29 %). On note ainsi une certaine constance dans les prévisions de décaissements de l’UE vers cette priorité.
 
@@ -1090,7 +1052,6 @@ En 2025, la part des versements du FED pour la santé devrait s’élever à 7,4
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Précisions méthodologiques
 
@@ -1139,7 +1100,6 @@ Dans un contexte mondial de crise de l’éducation, le comité interministérie
 La part des crédits bilatéraux ayant pour objectif principal ou significatif l’égalité de genre (CAD2 et CAD1 selon le marqueur de l’OCDE) a connu une forte progression en 2024 à la faveur d’un travail approfondi visant l’intégration systématique du genre dans les financements, sur tous les financiers à la main du ministère et des opérateurs de l’APD, et de nouveaux engagements financiers bilatéraux dans le cadre du Fonds de soutien aux organisations féministes (FSOF), renouvelé en 2023 pour 5 ans et qui a mobilisé cette année-là 59 M€ au total. La part de crédits en faveur de l’égalité entre les femmes et les hommes atteinte en 2024 devrait se maintenir.
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 49 -->
 
 #### Sous-indicateur 5 – « Part des crédits bilatéraux pour la santé »
 
@@ -1176,7 +1136,6 @@ Pourcentage de pays qui présentent un risque faible ou modéré de surendetteme
 Les DSA classent les PFR en trois catégories de risque de surendettement : élevé, moyen ou faible. Dans une vision prospective, on considère que le critère de soutenabilité est rempli pour les pays classés dans les catégories à risque faible de surendettement (aucun dépassement des plafonds d’endettement sur les 20 ans à venir) ou à risque moyen (dépassement des plafonds uniquement en cas de chocs exogènes). En revanche, un pays présentant aujourd’hui des ratios satisfaisants mais étant considéré comme à fort risque de surendettement (dépassement des seuils plafonds dans tous les scénarios étudiés) est considéré comme ne remplissant pas le critère de soutenabilité.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -1189,7 +1148,6 @@ L’environnement économique international reste difficile et incertain, mais i
 # AXE 2 : Une approche globale du développement : mobiliser des leviers d'action multiples
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -1237,7 +1195,6 @@ Le calcul de l’indicateur intègre les dons et comptabilise l’élément conc
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 53 -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -1274,7 +1231,6 @@ La liste des pays retenus est la liste des bénéficiaires de l’aide publique 
 La politique volontariste de partenariat avec les pays du Sud se traduit par un ensemble d’actions résolues de la part de la France qui répondent aux attentes de ses partenaires du Sud en vue de générer, dans ces pays, une dynamique propre et une plus grande autonomie pour évoluer vers des « sociétés de la connaissance ». La mise en place de nouveaux programmes de mobilité de chercheurs de type Programme Hubert Curien (PHC) avec des pays du Sud, en particulier africains, l’attractivité croissante et la montée en qualité constatée de programmes existants (par exemple le PHC « Maghreb »), doivent logiquement induire une augmentation des flux de co-publications, tout comme la participation active de la France au partenariat bi-régional de l’UE avec l’Union Africaine.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’efficacité des mesures mises en place face à la crise sanitaire et le lancement d’initiatives nouvelles en Afrique et dans la zone indopacifique permettent d’envisager une progression lente sur la période 2023-2026.
 
@@ -1319,7 +1275,6 @@ La prévision actualisée pour 2024 est de 87 %. En effet, 7 des 8 protocoles si
 # AXE 3 : Renforcer la culture du résultat et développer la performance
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -1354,7 +1309,6 @@ La méthodologie de calcul de l’APD (qui vise à refléter l’élément-don d
 La prévision 2022 et 2023 de baisse de cet indicateur prend donc en compte l’impact de ces deux facteurs.
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 57 -->
 
 ### OBJECTIF DPT-2685 Mettre en œuvre les partenariats différenciés et promouvoir nos priorités géographiques
 
@@ -1395,7 +1349,6 @@ Périmètre : P209 (hors FED) et FSD.
 Sur le plan géographique, le Comité interministériel de la coopération internationale et du développement (CICID) de 2023 a acté la suppression de la liste des 19 « pays prioritaires » parmi nos partenaires, en maintenant néanmoins un objectif de concentration à hauteur de 50 % de l’effort financier bilatéral à destination des pays les moins avancés auxquels s’ajoutent à partir de 2025, des pays vulnérables. Ce changement de logique doit ainsi permettre d’accentuer la flexibilité et l’agilité de la politique française.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### OBJECTIF DPT-1373 Renforcement des partenariats et évolution de la performance des opérateurs
 
@@ -1438,7 +1391,6 @@ Les valeurs proposées pour cible à partir de 2024 (indice 295 soit 912 M€) s
 En 2025, la cible est donc d’une APD-OSC de 930 M€ (indice 300) suivi d’une période de stabilité.
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 59 -->
 
 ### INDICATEUR P209-12367-14949
 
@@ -1481,7 +1433,6 @@ Les prévisions pour 2025 s’inscrivent dans un contexte peu porteur du point d
 # Présentation des crédits par programme
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P110 – Aide économique et financière au développement
 
@@ -1512,7 +1463,6 @@ L’action 1 du programme regroupe les participations et contributions de la Fra
 La France participe également aux fonds de développement qui y sont rattachés et qui fournissent des ressources aux pays les plus pauvres à des conditions très privilégiées (c’est-à-dire des dons ou des prêts à taux d’intérêt bonifiés) tels que l’Association internationale de développement (AID), guichet concessionnel de la Banque mondiale, avec une contribution de 481,9 M€ en 2024, ou au Fonds africain de développement (FAD) pour 181,7 M€.
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 63 -->
 
 Les représentants de l’AID ont décidé d’avancer d’une année la 20è reconstitution de l’AID. La contribution de la France à cette reconstitution faite en 2022 s’élève à 1 445,58 M€.
 
@@ -1533,7 +1483,6 @@ L’AFD accorde également, pour son compte propre ou pour celui de l’État, d
 Les interventions en dons et en prêts de l’AFD sont complémentaires, les dons permettant de soutenir des projets relativement modestes, non rentables, dans des pays prioritaires et les prêts permettant de mobiliser des montants plus importants avec un coût État moindre. Indépendamment du mode d’intervention, l’effort financier de l’État est consacré à 85 % à l’Afrique et au Moyen-Orient. Le programme 110 finance par ailleurs des actions de renforcement des capacités des pays bénéficiaires de l’aide française en matière de gestion des finances publiques, de développement économique et d’intégration commerciale, à travers notamment des crédits alloués à Expertise France, aux programmes d’aide au commerce, en particulier le Programme de renforcement des capacités commerciales (PRCC) ainsi qu’au déploiement d’experts techniques internationaux dédiés à l’influence économique depuis 2022.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’aide au renforcement des capacités des pays en développement passe aussi, pour la réalisation de projets d’investissement menés dans ces pays par des entreprises françaises, par des dons du Fonds d’études et d’aide au secteur privé (FASEP) géré par la DG Trésor et par le Fonds d’expertise technique et d’échange d’expérience (FEXTE).
 
@@ -1552,7 +1501,6 @@ Ces opérations sont financées conjointement par le programme 110 et par le pro
 Le responsable du programme 110 est le Directeur général du Trésor, qui est, selon les institutions, gouverneur ou gouverneur suppléant des banques multilatérales de développement (BMD) et assure la cotutelle de l’AFD. Dans le cadre des accords de coopération monétaire, il est administrateur des banques centrales de la zone franc. Par ailleurs, la Direction générale du Trésor assure la présidence et le secrétariat du Club de Paris. Le programme 110 est mis en œuvre par le service des affaires multilatérales et du développement (SAMD) et par le service des affaires bilatérales et de l’internationalisation des entreprises (SABINE) de la DG Trésor. Les crédits de personnel des agents de l’État mettant en œuvre les actions de ce programme sont imputés sur le programme 305 « Stratégie économique et fiscale ».
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 65 -->
 
 Il existe sur ce programme deux catégories de dépenses budgétaires non éligibles à l’aide publique au développement :
 
@@ -1587,7 +1535,6 @@ Mis en œuvre par le ministère de l’Europe et des Affaires étrangères (MEAE
 [^1]: [1] Concernant ces prêts bilatéraux, seul l’équivalent-don des prêts aux États étrangers inscrits sur la liste du CAD des pays éligibles à l’APD est comptabilisable. L’équivalent-don des prêts aux collectivités publiques et aux PME d’outre-mer n’est pas comptabilisable en APD, à l’exception de Wallis-et-Futuna.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’année 2023 a permis à la France d’opérer une mise à jour de sa politique de solidarité internationale à l’occasion du Conseil présidentiel de développement (CPD), qui a rappelé le 5 mai l’importance stratégique d’un volet de développement au sein de la politique étrangère française, tout en appelant à sa refondation via une nouvelle politique d’investissement solidaire et durable.
 
@@ -1620,7 +1567,6 @@ Pour ce faire, l’aide publique au développement déployée par le programme s
 En 2025, les crédits alloués à la coopération bilatérale s’élèvent à 1 544,5 M€ en autorisations d’engagement (AE) et à 1 693 M€ en crédits de paiement (CP) soit une baisse de 30 % en AE et 22 % en CP. Cette diminution tient notamment à la suppression de la provision pour crises majeures qui ne sera pas reconduite en 2025 (cf.infra).
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 67 -->
 
 Au sein de ce canal, il est à noter que le MEAE a entrepris une réforme de ses outils d’action et un renforcement de ses capacités d’intervention. Les évolutions initiées en 2023 du dispositif FEF, anciennement Fonds de solidarité pour les projets innovants (FSPI), ont abouti en 2024 pour conforter le FEF comme instrument phare du financement direct de l’APD par le ministère. Ce dispositif est décliné en quatre catégories : FEF classique qui inclut les projets à destination de la société civile, FEF-R (nouveau dispositif), FEF+ (anciennement FEF) et FEF-C (anciennement FAEC). Les projets FEF, toutes catégories confondues, ont considérablement augmenté en volume et en budget, passant de 34 initiatives en cours en 2017 à 541 en 2024, pour un montant total de 152,5 M€. Les nouveaux projets retenus en 2024 continuent de privilégier le continent africain, et ce conformément aux orientations du CICID de juillet 2023 en raison de la plus forte concentration géographique de PMA. Le déploiement du dispositif FEF en Afrique reflète bien le renouvellement des engagements présidentiels en matière de développement, en donnant la priorité à des projets centrés sur la gouvernance démocratique, l’éducation francophone, l’entreprenariat culturel et l’égalité de genre. En 2025, les crédits alloués aux FEF s’élèveront à 135 M€ (-45 M€ en AE et -42 M€ en CP par rapport au montant LFI 2024). Si la trajectoire est moins ambitieuse qu’initialement prévu, ce niveau permettra aux ambassades de conserver une capacité d’action.
 
@@ -1639,7 +1585,6 @@ Les contrats de désendettement et de développement (C2D), liés à l’Initiat
 Enfin, l’enveloppe de crédits dédiés à la coopération décentralisée s’élèvera à 7 M€ en AE=CP traduit une réduction des moyens transitant par les collectivités territoriales après plusieurs années de forte hausse. Action 5 « Coopération multilatérale » L’action « coopération multilatérale » regroupe les crédits dédiés à la promotion des positions françaises au sein des organisations internationales compétentes en matière de développement, dans les mêmes domaines que la coopération bilatérale. En 2025, la coopération multilatérale mobilisera 703,6 M€ en AE et 796 M€ en CP.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’action 5 inclut une diversité de contributions volontaires de la France. Il s’agit, entre autres, des contributions volontaires à des organisations des Nations unies (CVNU), financées à hauteur de 200 M€ en AE et 218 M€ en CP. Le montant alloués à ces contributions retrouve donc son niveau de 2021 et représente une baisse de 87 M€ par rapport à 2024. L’enveloppe dédiée aux contributions humanitaires atteindront 150 M€ et 50 M€ seront consacrés au volet non-humanitaire (-50 M€). Des crédits sont également imputés sur cette action pour les contributions volontaires à des organisations hors Nations unies (262,7 M€ en CP), sur différentes thématiques telles que :
 
@@ -1664,7 +1609,6 @@ Le 11e FED est arrivé à son terme à la fin de l’année 2020 et le nouveau c
 À titre d’information, le P209 regroupe sur l’action 8 tous les crédits alloués aux dépenses de personnel. Ces crédits s’élèvent en 2024 à 173,8 €, soit une hausse de +4,4 M€ par rapport à 2023 (156 M€ hors CAS Pensions).
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 69 -->
 
 #### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -1691,7 +1635,6 @@ Les dépenses du programme 365 permettent de doter en capital l’Agence frança
 Ce programme comporte une action unique. En 2025, il est doté en autorisations d’engagement (AE) et en crédits de paiement (CP) d’un montant égal aux versements de RCS effectués à l’AFD, à mesure des décaissements par l’Agence des prêts concessionnels aux États étrangers adossés à cette ressource, soit 145 M€ (après 150 M€ en 2024). En symétrie, ces prêts seront remboursés de façon anticipée par l’AFD, de sorte que l’opération de conversion est neutre pour le budget de l’État.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La dotation de l’Agence transitera par le compte d’affectation spéciale « Participations financières de l’État » qui sera préalablement abondé en recettes via le programme 365.
 
@@ -1720,7 +1663,6 @@ Le programme 384 est structuré en une action unique, intégrant les dispositifs
 En ce sens, chaque ministère assure la gestion et le suivi des dispositifs liés à ses missions et entrant dans son périmètre de compétences. Au titre du PLF 2025, il est prévu sur ce programme six catégories de fonds verticaux, dont quatre qui seront suivis par le MEAE et deux par le MEFI.
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 71 -->
 
 #### 1 – Fonds de solidarité pour le développement
 
@@ -1749,7 +1691,6 @@ Le programme 384 est mis en œuvre par le MEAE, les crédits du programme sont r
 * Pour 2023, le montant d’engagement présenté (224,9 M€ d’AE) résulte des engagements effectivement réalisés (228,10 M€), déduction faite de 3,19 M€ d’apurements de divers protocoles.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### MANIÈRE DONT LE PROGRAMME PARTICIPE À LA POLITIQUE TRANSVERSALE
 
@@ -1772,7 +1713,6 @@ Les services de la Direction générale du Trésor ont proposé d’élargir l�
 La responsable du programme est le directeur général du Trésor.
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 73 -->
 
 ### PROGRAMME P852 – Prêts à des États étrangers pour consolidation de dettes envers la France
 
@@ -1797,7 +1737,6 @@ Les crédits du programme 852 correspondent aux opérations de refinancement qui
 Lorsque le traitement conduit à des annulations de créances : (1) soit des crédits budgétaires sont inscrits au programme 110 pour indemniser l’AFD de ses créances ; (2) soit la créance est apurée en loi de règlement – pour les prêts du Trésor (programme 851) ou les créances déjà refinancées sur le programme 852.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 
@@ -1830,7 +1769,6 @@ La méthodologie édictée par le Comité d’aide au développement de l’OCDE
 En juin 2022, les créanciers du Club de Paris ont accordé au Suriname un rééchelonnement de sa dette publique extérieure. L’accord trouvé prévoit le rééchelonnement des arriérés et de toutes les échéances pendant la période du programme du FMI auquel il est arrimé. Le rééchelonnement est effectué dans les conditions suivantes : les créances APD doivent être remboursées sur 20 ans (dont 7 ans de grâce) et les créances non APD sur 15 ans (dont 8 ans de grâce). Dans le cadre de cet accord, tous les arriérés existants seront remboursés en deux versements en 2022 et 2024. Ce rééchelonnement a généré 100 % de l’APD comptabilisée par le France en 2022 au titre des traitements de dette (4,5 M€).
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 75 -->
 
 Aucun traitement de dette n’a été comptabilisé en APD en 2023.
 
@@ -1859,7 +1797,6 @@ L’AFD finance les prêts concessionnels qu’elle octroie dans les États étr
 Les crédits de bonification permettent d’abaisser le taux de sortie du prêt, en réduisant sur toute la durée du prêt les échéances en intérêt dues par le bénéficiaire. La RCS procure un avantage financier à l’AFD qui est fonction de la différence entre son taux de refinancement sur les marchés et 0,25 % ; cet avantage peut être répercuté sur le bénéficiaire sous forme d’un « équivalent bonification » du taux d’intérêt. L’AFD mobilise ces deux ressources complémentaires pour bonifier ses prêts. En outre, la RCS facilite l’adossement des prêts les plus concessionnels octroyés à taux fixe.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au projet de loi de finances : Document de politique transversale -->
 
 À la suite du reclassement par l’Insee des dépenses de RCS en dépense publique maastrichtienne, effectué dans le cadre de son examen du compte provisoire 2017, il a été décidé de ne pas apporter d’autorisations d’engagement supplémentaires à compter de 2019 (à l’exception des opérations de soutien exceptionnel à l’Ukraine et à la Moldavie en 2022). Les crédits de paiement viennent couvrir les autorisations d’engagement des années antérieures (à hauteur de 145 M€ en 2025). Le programme 853 est ainsi mis en extinction progressive. L’entrée en application du règlement européen CRR2 en juin 2021 a exclu les fonds propres (Tier2 dit « T2 »), et donc les RCS du calcul du ratio grands risques (exposition sur une géographie inférieure à 25 % des fonds propres) auquel l’Agence est soumise.
 
@@ -1888,7 +1825,6 @@ La politique financée par le programme 150 poursuit deux grands objectifs :
 - en premier lieu, apporter au plus grand nombre d’étudiants des connaissances et une qualification élevées, reconnues sur le plan international et facilitant leur insertion dans le monde professionnel, éléments sur lesquels reposent le dynamisme économique de notre pays, ainsi que le niveau et la qualité de vie de nos concitoyens ;
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 77 -->
 
 - en second lieu, développer la formation à la recherche, et constituer un potentiel national de recherche scientifique et technologique de niveau mondial, en symbiose avec les différents organismes de recherche.
 
@@ -1913,7 +1849,6 @@ Au sein du MESR, la délégation aux affaires européennes et internationales (D
 France Universités et la Conférence des directeurs des écoles françaises d’ingénieurs (CDEFI) sont les partenaires directs du ministère pour l’élaboration et la mise en œuvre de politiques générales de coopération impliquant les établissements d’enseignement supérieur.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les opérateurs principaux du programme sont les établissements publics à caractère scientifique, culturel et professionnel (universités, grands établissements, écoles normales supérieures, écoles françaises à l’étranger) et certains établissements publics administratifs, autonomes ou rattachés tels que les écoles d’ingénieurs indépendantes sous tutelle du MESR et les instituts d’études politiques (IEP).
 
@@ -1950,7 +1885,6 @@ La contribution du programme 172 se matérialise, d’une part, par des décisio
 Une orientation forte est mise sur l’Afrique dans le cadre, par exemple, de programmes thématiques liés à des actualités environnementales ou de santé publique.
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 79 -->
 
 #### 1. Opérateurs œuvrant pour l’aide publique au développement
 
@@ -1973,7 +1907,6 @@ Enfin, dans le domaine des sciences de la terre, le Bureau de recherches géolog
 Les stratégies sont mises en œuvre à la fois par l’intermédiaire des programmes bilatéraux et par la participation à des initiatives de la Commission européenne (DESIRA, PRIMA, EDTCP etc.), ou à des systèmes multilatéraux, comme le CGIAR. Les centres de recherche implantés outre-mer promeuvent des systèmes de cultures, d’élevage et de production appropriés, basés sur la connaissance des milieux tropicaux et de leurs contraintes.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En mai 2022 a eu lieu le lancement du troisième programme de l’European and Developing Countries Clinical Trials Partnership (EDCTP-3), renforçant la collaboration entre l’Union européenne et l’Afrique sur la recherche en santé mondiale. Dans le cadre de « Horizon Europe », EDCTP-3 prend la forme d’un partenariat institutionnel (au sens de l’article 187 du TFUE), doté d’un budget total de 1,6 Md€, dont 800 M€ de la Commission européenne avec une contrepartie équivalente des membres de l’Association EDCTP et des partenaires additionnels. L’objectif principal est de réduire la mortalité et la morbidité globales. Pour l’atteindre, les missions de EDCTP-3 sont de soutenir :
 
@@ -2000,7 +1933,6 @@ L’initiative internationale PREZODE « Prévenir l’apparition de futures pan
 - du partage, de l’évaluation et de la prise en main des résultats pour mettre en place de stratégies d’adaptation.
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 81 -->
 
 Le programme PEPR exploratoire FairCarboN a pour ambition de mobiliser, de manière exhaustive, la communauté scientifique française étudiant le carbone dans les écosystèmes continentaux. Doté de 40 M€ sur 6 ans, FairCarboN doit permettre de préciser la contribution possible des écosystèmes continentaux à l’atténuation du changement climatique, sans laquelle l’objectif de l’accord de Paris sur le climat n’est pas atteignable. FairCarboN, dans son axe 4, vise à encourager, comparer et décloisonner les études des différents écosystèmes clés terrestres et aquatiques, y compris les zones côtières. Le programme tire parti de la multitude de sites de recherche disponibles en France continentale, dans les territoires d’outre-mer, le long de l’axe Europe-Méditerranée-Afrique, et dans toute la zone intertropicale et aux hautes latitudes. Le PEPR FORESTT est un ambitieux programme de recherche interdisciplinaire sur la transition socio-écologique des systèmes forestiers, en zones tempérées et tropicales. Doté d’un budget de 40 M€ sur 7 ans (2024-2030), il mobilise l’ensemble de la communauté scientifique française autour de quatre défis dédiés à l’accroissement des connaissances et au traitement : (1) des enjeux sociétaux de la transition socio-écologique des forêts, (2) du développement d’une bioéconomie circulaire et agile basée sur le bois, (3) de l’adaptation et de la résilience des écosystèmes forestiers pour atténuer les effets négatifs des changements globaux, et (4) de l’utilisation de systèmes de surveillance intelligents pour favoriser les découvertes scientifiques et orienter tant la gestion forestière que les décisions politiques.
 
@@ -2037,7 +1969,6 @@ Par convention, les SCSP versées par le MESR au CIRAD et à l’IRD via le P172
 La coopération monétaire entre la France et les pays africains de la Zone franc est régie par quatre principes fondamentaux : (1) garantie de convertibilité illimitée apportée par le Trésor français, (2) fixité des parités, (3) libre transférabilité et (4) centralisation des réserves de change. Afin d’assurer le suivi du niveau des réserves, les trois banques centrales sont tenues de déposer une partie de leurs réserves de change sur un compte dit « d’opérations », ouvert dans les livres du Trésor.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le fonctionnement du compte d’opérations a été formalisé par des conventions signées entre les autorités françaises et les représentants des banques centrales de la Zone franc. Ils fonctionnent comme des comptes à vue ouverts auprès du Trésor français et sont rémunérés.
 
@@ -2072,7 +2003,6 @@ Les services déconcentrés de l’État peuvent également intervenir à diffé
 L’Office français de l’immigration et de l’intégration (OFII) est chargé de l’accompagnement des étrangers primo-arrivants dont les demandeurs d’asile.
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 83 -->
 
 La loi confie à l’OFII les missions suivantes :
 
@@ -2115,7 +2045,6 @@ Trois objectifs sont assignés au programme 105, consacrant sa portée duale, en
 - assurer un service diplomatique efficient et de qualité.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### MANIÈRE DONT LE PROGRAMME PARTICIPE À LA POLITIQUE TRANSVERSALE
 
@@ -2140,7 +2069,6 @@ Il est à noter que, par cohérence avec le programme 209, les thématiques prot
 En outre, des fonds sont chaque année affectés à des formations et stages en France dans ces mêmes domaines au profit de stagiaires issus des pays prioritaires, tels que définis par le Comité Interministériel de la Coopération Internationale et du Développement (CICID) de 2018. De même, dans ces domaines et au profit des pays prioritaires, la DCSD finance et met en œuvre l’envoi d’experts chargés de former, d’auditer, d’évaluer et de conseiller les structures des États partenaires.
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 85 -->
 
 #### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 
@@ -2171,7 +2099,6 @@ La mise en œuvre des crédits du programme 105 concourant à la politique en fa
 Ce programme retrace, au sein du Compte d’affectation spéciale « Participations financières de l’État » (CAS PFE) prévu par l’article 21-I § 2 de la LOLF et régi par l’article 48 de la loi n° 2005-1719 de finances pour 2006, les opérations de nature patrimoniale liées à la gestion des participations financières de l’État. Les actions qui y sont regroupées intéressent directement l’État actionnaire et se distinguent des interventions que l’État poursuit en tant que client ou prescripteur de missions de service public. Les opérations retracées étant par nature liées à la perception de recettes issues de la réalisation de participations financières, ces actions conduisent directement à la création, à l’augmentation de valeur ou à la restructuration des participations financières de l’État.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dans le cadre des décisions prises au sein du G20, en réponse à la crise financière, il a été décidé en 2009 une revue du capital des banques multilatérales de développement (BMD) afin de leur permettre de mobiliser des ressources additionnelles. Cette revue a débouché au premier semestre 2010 sur plusieurs plans de recapitalisations dont les premières tranches ont été honorées en 2011[2]. Ainsi, comme indiqué dans le compte général de l’État de 2012, la France a contribué à la recapitalisation de la Banque internationale pour la reconstruction et le développement (BIRD), de la Banque asiatique de développement (BAsD), de la Banque africaine de développement (BAfD), de la Banque interaméricaine de développement (BID), ainsi qu’à celles de la Banque de développement des États d’Afrique centrale (BDEAC) et de la Banque ouest africaine de développement (BOAD). À cette occasion, le modèle économique de ces institutions a été revu. En 2015, la France a décidé de souscrire au capital de la Société interaméricaine d’investissement (SII) du groupe BID et en 2016, à celui de la Banque asiatique d’investissement dans les infrastructures (acronyme anglais AIIB).
 
@@ -2196,7 +2123,6 @@ Enfin de nouvelles augmentations de capital et/ou libérations étaient attendue
 - enfin, une nouvelle adhésion de la France à la Banque de développement des Caraïbes dans la limite d’un montant total de 141,1 MUSD, (dont 30,97 MUSD de capital appelé et 110,2 MUSD de parts appelables) soit 142 M€ retenu au titre du PLF 2024 (dont 31 M€ de capital appelé et 111 M€ de capital appelable), Le premier versement attendu en 2024 était estimé à près de 6 M€ (soit 20 % du montant du capital appelé) : cette opération a été reportée en 2025, impactant à la baisse le niveau d’exécution en 2024 à hauteur de -6 M€.
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 87 -->
 
 Au 31 août 2024 l’ensemble des versements auprès des BMD auront été finalisés à hauteur de 184,69 M€, l’ensemble des opérations ayant été réalisées à l’exception de l’opération en lien avec la Banque de développement des Caraïbes reportée à 2025.
 
@@ -2243,7 +2169,6 @@ Le responsable du programme est le Commissaire aux participations de l’État.
 [^3]: [3] Le taux de conversion appliqué est de 1 €=1,08 USDollar au 28/05/2024
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P185 – Diplomatie culturelle et d'influence
 
@@ -2276,7 +2201,6 @@ Les orientations du programme se déclinent selon les axes stratégiques suivant
 À l’exception de l’action 6 (dépenses de personnel) et de l’action 7 (diplomatie économique), toutes les actions du programme 185 participent à la politique d’APD. L’action 4 « Enseignement supérieur et de recherche » et l’action 5 « AEFE » concourent plus directement à l’APD. Le tableau ci-dessous détaille la contribution par action du programme 185 à la politique transversale de solidarité en faveur des pays en développement :
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 89 -->
 
 <!-- tableau id=p089-t127 pages=89 -->
 |  | Exécution 2023 › AE=CP | % APD par rapport à conso 2023 | LFI 2024 › AE=CP | PLF 2025 › AE=CP |
@@ -2309,7 +2233,6 @@ Traduisant la volonté de pérenniser ces dynamiques dans le champ de l’enseig
 L’action 5 englobe les crédits afférents à la subvention pour charges de service public (SCSP) versée à l’AEFE et couvre principalement la prise en charge de personnels titulaires, l’attribution de bourses ainsi que la formation continue des enseignants. La part de cette subvention retenue au titre de l’APD s’élève à 31 % de la SCSP. Cela correspond au coût des élèves étrangers, scolarisés dans les établissements français, des pays figurant sur la liste du comité d’aide au développement (CAD) de l’OCDE. En PLF 2025, les crédits alloués à cette action valorisés en APD s’élèvent à 135 352 601 €.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -2354,7 +2277,6 @@ Au 1er janvier 2023, le réseau de coopération et d’action culturelle du mini
 - 3 établissements à autonomie financière (EAF) à compétences spécifiques ou non fusionnés en Iran (centre de langue), au Brésil (Rio de Janeiro) et en Turquie (MICEL) ;
 
 <!-- p. 91 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 91 -->
 
 - 22 Instituts français de recherche à l’étranger (IFRE au statut d’EAF) et 5 centres de recherche intégrés aux IF suivants : Afrique du Sud, Maroc, Russie, Afghanistan et Inde ;
 
@@ -2389,7 +2311,6 @@ Il s’articule autour :
 - d’aides allouées directement aux étudiants inscrits dans les filières relevant du ministère de l’Enseignement supérieur et de la Recherche : bourses sur critères sociaux attribuées en fonction des ressources et charges des parents ou en fonction de la situation de handicap ou d’aidant, aides au mérite complémentaires aux bourses sur critères sociaux, aides à la mobilité internationale en faveur d’étudiants boursiers souhaitant suivre une formation ou un stage à l’étranger dans le cadre d’un programme d’échanges, aides ponctuelles en faveur d’étudiants rencontrant de graves difficultés, ou allocations annuelles pour les étudiants rencontrant des difficultés pérennes (allocations spécifiques), aide à la mobilité master, aide à la mobilité Parcoursup, prise en charge du coût de la certification en langue anglaise, et aide pour les personnes inscrites dans les formations labellisées de la Grande École du Numérique ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - d’aides indirectes à tous les étudiants : logement et restauration, compétences assurées par le réseau des œuvres universitaires, à savoir le Centre National des Œuvres Universitaires et Scolaires (CNOUS) et les Centres Régionaux des Œuvres Universitaires et Scolaires (CROUS).
 
@@ -2418,7 +2339,6 @@ La réglementation prévoit que, outre les conditions générales, l’étudiant
 - une aide à la mobilité master accordée depuis la rentrée 2017 aux étudiants titulaires du diplôme national de licence, et primo entrants en première année de formation conduisant au diplôme national de master, qui changent de région académique entre la troisième année de licence et la première année de master.
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 93 -->
 
 Cette aide d’un montant de 1 000 € est attribuée à l’étudiant bénéficiaire d’une bourse sur critères sociaux ou d’une allocation annuelle dans le cadre du dispositif des aides spécifiques.
 
@@ -2449,7 +2369,6 @@ Les principaux opérateurs du programme sont le réseau des œuvres universitair
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### MANIÈRE DONT LE PROGRAMME PARTICIPE À LA POLITIQUE TRANSVERSALE
 
@@ -2484,7 +2403,6 @@ En 2023, 56,84 M€ en AE et 37,33 M€ en CP ont été engagés. Au titre de la
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 95 -->
 
 #### MANIÈRE DONT LE PROGRAMME PARTICIPE À LA POLITIQUE TRANSVERSALE
 
@@ -2523,7 +2441,6 @@ Les crédits de cette action sont destinés à financer les dépenses supplémen
 Pour 2024, les prévisions restent identiques à hauteur de 15 M€. Contrairement aux éléments annoncés dans le PLF 2024, aucune activité ne sera réalisée au Niger du fait du retrait des troupes françaises en décembre 2023. La livraison fin 2024 du nouveau centre médico-chirurgical de N’Djamena et la réorganisation du dispositif français en Afrique devraient quant à eux avoir une incidence certaine sur le volume de soins fournis au titre de l’aide au développement sur le fuseau Est en 2025.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P142 – Enseignement supérieur et recherche agricoles
 
@@ -2550,7 +2467,6 @@ En 2023, 1 113 des 1 484 étudiants étrangers inscrits à une des formations de
 Le pilotage de cette action est assuré par la direction générale de l’enseignement et de la recherche (DGER) du ministère de l’Agriculture et de la souveraineté alimentaire (sous-direction de la recherche, de l’innovation et des coopérations internationales) et sa mise en œuvre par les seize établissements d’enseignement supérieur agricole.
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 97 -->
 
 ### PROGRAMME P152 – Gendarmerie nationale
 
@@ -2585,7 +2501,6 @@ Au sein de ces effectifs, 24 sont affectés dans des pays prioritaires couvrant 
 - de coopération opérationnelle, qui permet de lutter contre la criminalité internationale et de faciliter l’échange de renseignement à caractère judiciaire (différents types de trafics illicites, localisation de personnes recherchées, fraude documentaire, immigration clandestine etc.) ;
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - de coopération technique, qui vise à renforcer les capacités opérationnelles des pays partenaires et passe notamment par la facilitation des échanges avec les États qui bénéficient de l’action de la gendarmerie dans le domaine de la sécurité intérieure ;
 
@@ -2616,7 +2531,6 @@ La gendarmerie nationale est présente au sein même des structures intégrées 
 La gendarmerie nationale contribue en outre à la réalisation des engagements de la France, principalement en Europe de l’est et balkanique, avec un total de 17 militaires projetés sous la bannière de l’UE ou de l’ONU en juin 2024. Dans le détail, la gendarmerie déploie ainsi 15 militaires au sein de missions de politique de sécurité et de défense commune (PSDC) de l’UE : 6 ETP en Arménie (EUM), 2 ETP en Ukraine (EUAM), 5 ETP en Géorgie (EUMM) dont la cheffe de mission, 1 ETP au sein de la mission militaire de l’UE en Bosnie-Herzégovine « EUFOR Althéa », et 1 ETP à Bruxelles pour le poste de chef de mission civile pour le golfe de Guinée (EUSDI).
 
 <!-- p. 99 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 99 -->
 
 Elle déploie également 2 militaires au sein de l’opération de maintien de la paix de l’ONU en République Démocratique du Congo (MONUSCO).
 
@@ -2645,7 +2559,6 @@ Le programme 155, qui comprend les fonctions d’appui à la conduite des politi
 [^4]: [4] ASI Argentine compétent sur le Paraguay, ASI Bénin, ASI Bosnie-Herzégovine, ASI Cameroun compétent sur la Guinée équatoriale, ASI Comores compétent sur la Tanzanie, ASI Côte d’Ivoire compétent sur le Libéria, ASI Djibouti compétent sur l’Érythrée, l’Éthiopie, le Kenya et l’Ouganda, ASI Jordanie, ASI Madagascar, ASI République Centrafricaine, ASI République démocratique du Congo, ASI Rwanda compétent sur le Burundi, ASI Tunisie, ASI Ukraine, ASIA Algérie, ASIA Brésil, ASIA Burkina Faso, ASIA Chine, ASIA Colombie compétent sur le Costa-Rica, le Nicaragua et le Panama, ASIA Inde compétent sur le Bangladesh, les Maldives, le Népal et le Sri-Lanka, ASIA Irak, ASIA Maroc, ASIA Sénégal compétent sur le Cap-Vert, la Gambie et la Guinée Bissau, ASIA Turquie.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les priorités stratégiques de la France dans les domaines de la santé et du travail sont actualisées au sein d’accords-cadres négociés et signés avec l’OIT (tous les 4 ans) et l’OMS (tous les 5 ans).
 
@@ -2670,7 +2583,6 @@ L’activité de coopération internationale des ministères sociaux est coordon
 En 2024, hors agents de droit local auprès des conseillers, le réseau des CAS animé et piloté par la DAEI est constitué de 17 conseillers expatriés : 4 à la représentation permanente de la France à Bruxelles, 3 à la représentation permanente de la France à Genève, 5 en Europe sur des postes bilatéraux ou régionaux, 3 hors Europe sur des postes bilatéraux ou régionaux, et 2 en cours de déploiement sur d’autres postes bilatéraux et régionaux.
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 101 -->
 
 ### PROGRAMME P143 – Enseignement technique agricole
 
@@ -2695,7 +2607,6 @@ Sur la base de la dépense moyenne de l’État pour la formation d’un élève
 [^5]: [5] Établissements publics locaux d’enseignement et de formation professionnelle agricoles
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -2724,7 +2635,6 @@ Les montants sont de 48 000 € pour les cotisations statutaires et de 200 000 �
 Ces crédits sont imputés sur l’action 01 « Promotion du sport pour le plus grand nombre » dans le cadre des actions internationales mises en œuvre par le MSJOP.
 
 <!-- p. 103 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 103 -->
 
 ### PROGRAMME P181 – Prévention des risques
 
@@ -2755,7 +2665,6 @@ Pour 2024, la LFI prévoit à ce stade 236 000 € en AE et CP. Outre le finance
 Pour 2025, le PLF prévoit la reconduction de ces mêmes crédits pour financer le renforcement de capacité des pays en développement dans le domaine des produits chimiques et des déchets, afin de consolider la position de la France dans les différentes négociations internationales en cours.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P163 – Jeunesse et vie associative
 
@@ -2788,7 +2697,6 @@ Les montants indiqués pour 2023 correspondent aux cotisations statutaires (48 0
 Par ailleurs, le MENJ participe en partenariat avec le ministère de l’Europe et des Affaires étrangères aux travaux du Conseil national pour le développement et la solidarité internationale ainsi qu’à un groupe interministériel dédié à l’éducation à la citoyenneté et à la solidarité internationale. De plus, elle contribue à la mise en œuvre des programmes « Jeunesse Solidarité Internationale » portés par le FONJEP ou encore « France Volontaires » qui s’adressent prioritairement aux pays éligibles à l’aide publique au développement.
 
 <!-- p. 105 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 105 -->
 
 Enfin, le ministère renforce les coopérations bilatérales avec un certain nombre de pays partenaires et a signé, en décembre 2022, un accord avec le Sénégal relatif à la promotion de l’engagement citoyen de la jeunesse.
 
@@ -2823,7 +2731,6 @@ L’action 149-21 a pour finalité d’agir sur l’offre française des produit
 La sous-action 21-04 « Actions internationales » a pour objectif de favoriser et de soutenir la présence d’entreprises françaises à l’international. Dans ce cadre, elle cherche à encourager la promotion des spécificités de l’offre française en matière d’agriculture, d’alimentation et de forêt et contribue à l’évolution des normes et standards internationaux.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 

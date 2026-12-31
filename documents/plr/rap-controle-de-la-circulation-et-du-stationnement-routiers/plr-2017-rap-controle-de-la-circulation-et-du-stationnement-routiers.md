@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -101,7 +100,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Contrôle de la circulation et du stationnement routiers
 
@@ -110,7 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLR 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -135,7 +132,6 @@ Les recettes engendrées contribuent à l’amélioration de la prévention à t
 Enfin, le CAS contribue au désendettement de l’État, une partie du produit des amendes étant reversée au budget général (programme 755).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 Contrôle de la circulation et du stationnement routiers PRÉSENTATION DU COMPTE Mission 9 -->
 
 S’agissant des indicateurs du programme, sauf exception mentionnée et expliquée dans les commentaires, les cibles 2017 ont été fixées en début de triennal.
 
@@ -150,7 +146,6 @@ Les actions menées en 2017 seront prolongées en 2018, notamment par la mise en
 Ces trois axes renvoient à 18 mesures fortes dont la baisse de la vitesse maximale sur les routes à double sens sans séparateur central, une plus grande sévérité pour les conduites addictives et l’usage des téléphones mobiles en conduisant, et une protection accrue des piétons.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle de la circulation et du stationnement routiers Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2017 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -183,7 +178,6 @@ Ces trois axes renvoient à 18 mesures fortes dont la baisse de la vitesse maxim
 En 2017, le solde budgétaire du compte s’est élevé a 165,4 M€ en raison d’encaissements de recettes plus élevés par rapport aux prévisions établies en la loi de finances initiale. Le solde comptable s’élève ainsi en fin d’année a 1 043,4 M€.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 Contrôle de la circulation et du stationnement routiers ÉQUILIBRE DU COMPTE ET RECETTES Mission 11 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -201,7 +195,6 @@ En 2017, le solde budgétaire du compte s’est élevé a 165,4 M€ en raison d
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Contrôle de la circulation et du stationnement routiers Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -233,7 +226,6 @@ En 2017, le solde budgétaire du compte s’est élevé a 165,4 M€ en raison d
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2017 Contrôle de la circulation et du stationnement routiers RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -258,7 +250,6 @@ En 2017, le solde budgétaire du compte s’est élevé a 165,4 M€ en raison d
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Contrôle de la circulation et du stationnement routiers Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -285,7 +276,6 @@ En 2017, le solde budgétaire du compte s’est élevé a 165,4 M€ en raison d
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 751 -->
 
 # Structures et dispositifs de sécurité routière
 
@@ -301,7 +291,6 @@ En 2017, le solde budgétaire du compte s’est élevé a 165,4 M€ en raison d
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Structures et dispositifs de sécurité routière Programme n° 751 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -332,7 +321,6 @@ En 2017, le programme 751 a largement poursuivi la mise en œuvre des mesures du
 Le taux de disponibilité des équipements de contrôle automatisé des vitesses pour toute l’année 2017 est de 93,08 % conforme à l’objectif de 93 %.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Structures et dispositifs de sécurité routière Programme n° 751 17 -->
 
 Par ailleurs, la délégation à la sécurité routière (DSR) a lancé en 2017 plusieurs projets d’études. Une nouvelle étude S-PER (Mesure de l’efficacité des stages de perfectionnement sur la sécurité des motocyclistes et identification des « bonnes pratiques » éducatives) a été lancée afin d’évaluer différents dispositifs de post-formation moto. Sous le pilotage conjoint de la direction générale de l'énergie et du climat (DGEC) du ministère de la transition écologique et solidaire (MTES) et de la DSR, l’union technique de l’automobile, du motocycle et du cycle (UTAC) est soutenue pour diriger une expérimentation de la transmission des données du certificat de conformité en format électronique (e-CoC) pour l’immatriculation des véhicules. La DSR soutient également le collège français de médecine du trafic (CFMT), organisme fédérant les activités scientifiques de l'automobile club médical de France (ACMF). Plusieurs actions de recherche sont conduites en partenariat avec le centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA).
 
@@ -363,7 +351,6 @@ Les actions menées en 2017, via le programme 751, seront prolongées en 2018, n
 ### INDICATEUR 2.1 Nombre total de lettres de restitution et de retrait de points
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Structures et dispositifs de sécurité routière Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -417,7 +404,6 @@ Indicateur 1.2.1. « Pourcentage relatif seulement aux immatriculations françai
 -au dénominateur : nombre de messages d'infraction relevés au cours de l'année considérée par les dispositifs de contrôle automatisé des vitesses impliquant des véhicules reconnus avec une plaque d’immatriculation française, auquel s’ajoute une estimation des plaques françaises parmi les plaques non reconnues.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Structures et dispositifs de sécurité routière Programme n° 751 19 -->
 
 Indicateur 1.2.2 « Pourcentage relatif aux immatriculations étrangères » :
 
@@ -464,7 +450,6 @@ En 2017, l’activité du centre national de traitement (CNT) en matière de con
 Le ratio ACO / MIF pour les immatriculations françaises a été amélioré par rapport à 2016, de 69,6 % à 75,8 %. Ce résultat a été atteint grâce à une très étroite coopération développée avec la direction générale de la police nationale (DGPN) qui exerce la tutelle du centre automatisé de constatation des infractions routières (CACIR). La mise à disposition d’un plus grand nombre de réservistes, notamment pendant la période estivale, et le recrutement de nouveaux agents permanents au sein du CACIR au cours de l’année 2017 ont contribué à la diminution du stock de messages d’infraction à traiter.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Structures et dispositifs de sécurité routière Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### Indicateur 1.3 « Taux de disponibilité des radars »
 
@@ -510,7 +495,6 @@ Entre 2016 et 2017, le nombre de lettres de restitution de points a également a
 La ventilation en deux sous-indicateurs vise à permettre des corrélations entre les retraits et les restitutions de points, autrement dit entre le volet « sanction » et le volet « prévention » de la politique de sécurité routière, même si l’évolution du sous-indicateur relatif au nombre de lettres de retrait de points est la plus importante à suivre. L’enjeu est que le nombre de lettres de retrait de points et corrélativement (avec un décalage dans le temps) le nombre de lettres de restitution de points baissent sous l’effet d’une amélioration du comportement des titulaires du permis de conduire sur les routes.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Structures et dispositifs de sécurité routière Programme n° 751 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -557,7 +541,6 @@ La ventilation en deux sous-indicateurs vise à permettre des corrélations entr
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Structures et dispositifs de sécurité routière Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -592,7 +575,6 @@ La ventilation en deux sous-indicateurs vise à permettre des corrélations entr
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Structures et dispositifs de sécurité routière Programme n° 751 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -617,7 +599,6 @@ La ventilation en deux sous-indicateurs vise à permettre des corrélations entr
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Structures et dispositifs de sécurité routière Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -640,7 +621,6 @@ La ventilation en deux sous-indicateurs vise à permettre des corrélations entr
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -695,7 +675,6 @@ Le montant des crédits ouverts pour 2017 était de 257,55 M€ en AE et 266 M�
 - 6 M€ en AE et 17 M€ en CP par arrêté du 28 mars 2017.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p026-t165 pages=26 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -709,7 +688,6 @@ Le montant des crédits ouverts pour 2017 était de 257,55 M€ en AE et 266 M�
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 27 -->
 
 <!-- tableau id=p027-t161 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -745,7 +723,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -754,7 +731,6 @@ Les engagements non couverts par des paiements fin 2017 (123,75 M€) sont essen
 En effet, les travaux de déploiement et de maintenance des radars s’effectuent sur plusieurs mois. Il est fréquent que la fin des prestations et le paiement interviennent au cours des années suivant celle de la commande. De plus, des commandes ont été passées en fin d’année 2017 afin d’assurer une couverture des premiers mois de l’année 2018 de manière à éviter toute rupture d’activité.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -800,7 +776,6 @@ Au 31 décembre 2017, 4 446 appareils étaient déployés :
 -700 dispositifs de contrôle de franchissement des feux rouges, soit 6 équipements en moins par rapport à 2016 ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 -78 dispositifs de contrôle de franchissement de passage à niveau, soit 2 équipements en moins par rapport à 2016 en raison de travaux sur un passage à niveau ;
 
@@ -846,7 +821,6 @@ Sont également financées au titre de la maintenance des radars pédagogiques l
 Le montant total de la dépense (tous titres confondus) est de 54,31 M€ en AE et de 50,05 M€ en CP : 54,31 M€ en AE et 44,96 M€ en CP ont été exécutés en fonctionnement et 5,09 M€ en CP en investissement.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 31 -->
 
 <!-- tableau id=p031-t140 pages=31 -->
 - **Titre** : Il se décline de la façon suivante :
@@ -901,7 +875,6 @@ Le poste « pilotage du déploiement et du maintien en condition opérationnelle
 - la maintenance et la supervision des télécommunications par un prestataire afin d’assurer l’effectivité des transmissions des messages d’infraction au CNT ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 - l’assistance à maîtrise d’ouvrage confiée à des prestataires chargés de coordonner les différents acteurs des marchés, d’assurer le suivi financier ainsi que celui des stocks des pièces de rechange.
 
@@ -953,7 +926,6 @@ Après correction des erreurs d’imputation comptable, les dépenses d’invest
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 33 -->
 
 ### 2. Déploiement des nouveaux dispositifs de contrôle : 15,97 M€ en AE et 8,24 M€ en CP
 
@@ -999,7 +971,6 @@ Ce poste de dépenses porte la subvention pour charges de service public versée
 Ces crédits permettent de financer le fonctionnement courant du CNT, ainsi que l’exploitation informatique, l’éditique et l’affranchissement des différents documents issus de la chaîne du contrôle automatisé. Ils permettent également de financer les dépenses liées au traitement des courriers adressés au CNT.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p034-t150 pages=34 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -1043,7 +1014,6 @@ Après correction des erreurs d’imputation comptable, le montant des dépenses
 Le budget de fonctionnement consacré au financement de ce poste de dépenses a permis la réalisation d’études confiées au centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA). Ces études portent sur des sujets relatifs à la vitesse (suivi des vitesses sur les routes bidirectionnelles, amélioration d’outils de mesure de la vitesse) et l’assistance au développement du nouveau « système d’information accidents ».
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 35 -->
 
 ### 2. Communication : 7,71 M€ en AE et 6,71 M€ en CP
 
@@ -1089,7 +1059,6 @@ Une partie du budget des études (1,13 M€ en AE et 0,62 M€ en CP) a été ex
 Les montants ci-dessus ne tiennent pas compte des erreurs d’imputation comptable. Après correction, le montant des dépenses exécutées sur l'action 04 est de 26,94 M€ en AE et 27,06 M€ en CP.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1129,7 +1098,6 @@ Les dépenses de fonctionnement liées au maintien en condition opérationnelle 
 Les dépenses informatiques imputées sur le programme 751 font l’objet d’une présentation détaillée dans la rubrique « coûts synthétiques » ci-dessous.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 37 -->
 
 <!-- tableau id=p037-t138 pages=37 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1154,7 +1122,6 @@ Au titre des dépenses informatiques, ont été financés en 2017 :
 - la mise en œuvre des évolutions législatives et réglementaires du système d’information et la refonte des procédures de délivrance des titres avec leur dématérialisation dans le cadre du PPNG, engagé par le ministre pour un montant de 4,9 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 753 -->
 
 # Contrôle et modernisation de la politique de la circulation et du stationnement routiers
 
@@ -1171,7 +1138,6 @@ Au titre des dépenses informatiques, ont été financés en 2017 :
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1200,7 +1166,6 @@ Le délégué à la sécurité routière, responsable de programme, s’appuie s
 ### INDICATEUR 1.1 Taux de transformation des messages d'infraction émis par les dispositifs de verbalisation électronique en avis de contravention (immatriculations françaises et étrangères)
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2017 Contrôle et modernisation de la politique de la circulation et du OBJECTIFS ET INDICATEURS DE PERFORMANCE stationnement routiers Programme n° 753 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1237,7 +1202,6 @@ Le ratio ACO / MIF est quant à lui conforme à la cible fixée en 2017. Ce rati
 Par ailleurs, depuis la fin 2017 les outils de verbalisation sont remplacés progressivement par des équipements plus performants dans le cadre du projet de mobilité NEO (nouvel équipement opérationnel) visant à mettre à disposition des policiers et des gendarmes des terminaux connectés (smartphones et tablettes) pour accéder aux applications métiers et aux fichiers de la sécurité intérieure. Ces nouveaux dispositifs multi applicatifs intègrent le logiciel PVé en lieu et place des PDA existants et favorisent l’exécution du service en tout temps et en tout lieu, en offrant plus de mobilité aux agents et davantage de proximité avec les citoyens.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1272,7 +1236,6 @@ Par ailleurs, depuis la fin 2017 les outils de verbalisation sont remplacés pro
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2017 Contrôle et modernisation de la politique de la circulation et du PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES stationnement routiers Programme n° 753 43 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1299,7 +1262,6 @@ Par ailleurs, depuis la fin 2017 les outils de verbalisation sont remplacés pro
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p044-t237 pages=44 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1319,7 +1281,6 @@ Par ailleurs, depuis la fin 2017 les outils de verbalisation sont remplacés pro
 (*) y.c. FDC et ADP
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2017 Contrôle et modernisation de la politique de la circulation et du JUSTIFICATION AU PREMIER EURO stationnement routiers Programme n° 753 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1367,7 +1328,6 @@ La dotation prévue dans le projet de loi de finances pour 2017 (26,2 M€) n’
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p046-t161 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1403,14 +1363,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2017 Contrôle et modernisation de la politique de la circulation et du JUSTIFICATION AU PREMIER EURO stationnement routiers Programme n° 753 47 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La dépense correspond au versement d’une subvention pour charges de service public à l’Agence nationale de traitement automatisé des infractions, opérateur de l’État. Elle s’exécute en AE = CP. Le programme ne présente donc pas de restes à payer en fin d’année.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1450,7 +1408,6 @@ Après correction d’une erreur d’imputation budgétaire, les dépenses de fo
 Après correction d’une erreur d’imputation budgétaire, 4 M€ ont été consommés en dotations en fonds propres afin de financer les investissements.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2017 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 49 -->
 
 ## OPÉRATEURS
 
@@ -1484,7 +1441,6 @@ En 2017, l’ANTAI a bénéficié du versement d’une dotation pour charges de 
 L’évolution des ETPT par rapport à 2016 s’explique par les nouveaux recrutements intervenus dans le cadre du plafond fixé pour l’ANTAI.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p050-t138 pages=50 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1511,7 +1467,6 @@ Au 31 décembre 2017, l’effectif de l’ANTAI s’établissait à 33,6 ETP pou
 Les recrutements autorisés (+2 ETP en LFI 2017) ont été réalisés. Le décalage entre le plafond d’emplois autorisé (34 ETPT) et son exécution (30 ETPT) s’explique par des vacances de poste infra annuelles.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2017 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 51 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1545,7 +1500,6 @@ Les dépenses exécutées intègrent par ailleurs les dépenses liées au déplo
 En 2017, l’ANTAI a par ailleurs poursuivi ses efforts de modernisation de traitement des infractions. Elle a rénové son site web pour faciliter la navigation par smartphone et développer l’utilisation de ses services en ligne notamment pour la contestation. La contestation en ligne a ainsi représenté 39,8 % de la contestation pour le contrôle automatisé, soit une hausse de 22,2 points par rapport à 2016. De même, la contestation en ligne a représenté 27 % de la contestation pour le procès-verbal électronique (possibilité ouverte en avril 2017).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2017 -->
 
 ### Pilotage stratégique de l’opérateur
 
@@ -1590,7 +1544,6 @@ Enfin, les travaux engagés en 2017 dans l’élaboration d’un nouveau schéma
 (1) voté
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2017 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 53 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -1635,7 +1588,6 @@ Les dépenses du compte financier 2017, qui s’élèvent à un total de 108,2 M
 - Les dépenses liées à la gestion du centre national de traitement de Rennes (4,8 M€) comprennent l’ensemble des dépenses d’entretien, de sécurité et d’immobilier liées aux deux bâtiments de Rennes : le centre national de traitement et le centre de secours. Ces dépenses sont en légère baisse de 4,6 % par rapport à la prévision initiale.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2017 -->
 
 - Les dépenses du marché relatif au centre d’appels (3,4 M€) ont permis de traiter quant à elles près d’1,5 million d’appels.
 
@@ -1683,7 +1635,6 @@ S’agissant des autorisations budgétaires 2017, celles-ci se décomposent de l
 Il s’agit du premier poste de dépenses de l’agence correspondant pour l’essentiel aux dépenses d’éditique, d’exploitation informatique et de support (gestion du CNT et dépenses courantes de l’agence). Les dépenses de fonctionnement intègrent par ailleurs le changement d’affectation de la dépense relative à l’équipement PVe (contribution au ministère de l’intérieur pour la location des nouveaux matériels de verbalisation NEO) ainsi que les remboursements de personnels mis à disposition, Elles présentent une baisse sensible par rapport à l’exécution 2016 (112,3 M€)  à la fois en raison des dépenses exceptionnelles de reprise et de réversibilité qui s’étaient élevées en 2016 à près de 14 M€ lors du passage du CNT3 au CNT4 et des baisses de prix générés par les nouveaux marchés CNT4.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2017 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 55 -->
 
 Les coûts directs moyens de traitement d’un ACO France (hors affranchissement) ont ainsi continué de baisser en 2017 :
 
@@ -1721,7 +1672,6 @@ L’évolution de ces dépenses par rapport à 2016 (de 1,6 M€ à 2,5 M€) s�
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p056-t126 pages=56 -->
 - **Unité** : (en milliers d’euros)
@@ -1760,7 +1710,6 @@ Les recrutements autorisés (+2 ETP en LFI 2017) ont été réalisés. Le décal
 Par ailleurs, 4 ETP ont été mis à disposition de l’agence contre remboursement dans le cadre du projet ROCADE (3 inspecteurs des finances publiques) et du suivi du PVe État (un officier de gendarmerie).
 
 <!-- p. 57 -->
-<!-- entete-page: PROGRAMME 754 -->
 
 # Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
 
@@ -1775,7 +1724,6 @@ Par ailleurs, 4 ETP ont été mis à disposition de l’agence contre remboursem
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1794,7 +1742,6 @@ La liste des opérations susceptibles d’être financées par le produit des am
 La sécurité routière est ainsi améliorée grâce aux projets locaux en matière d’infrastructures routières et de modes de transport qui sont financés par un grand nombre de collectivités territoriales.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2017 l'amélioration des transports en commun, de la sécurité et de la circulation PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution à l'équipement des collectivités territoriales pour Programme n° 754 routières 59 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1829,7 +1776,6 @@ La sécurité routière est ainsi améliorée grâce aux projets locaux en mati�
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1856,7 +1802,6 @@ La sécurité routière est ainsi améliorée grâce aux projets locaux en mati�
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2017 l'amélioration des transports en commun, de la sécurité et de la circulation PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution à l'équipement des collectivités territoriales pour Programme n° 754 routières 61 -->
 
 <!-- tableau id=p061-t237 pages=61 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1891,7 +1836,6 @@ La sécurité routière est ainsi améliorée grâce aux projets locaux en mati�
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1936,12 +1880,10 @@ D’autre part, plusieurs répartitions sont effectuées au cours d’un même e
 - en novembre 2017, pour la part des amendes radars attribuée aux départements au titre de l’année 2017 (64 M€ fixés par l’article 47 de la loi de finances initiale 2013).
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2017 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour JUSTIFICATION AU PREMIER EURO Programme n° 754 routières 63 -->
 
 Les crédits non utilisés en 2017 s’élèvent à 603 259 015 € en AE et 604 017 311 € en CP. Ces crédits ont été demandés en report sur 2018 afin d’être versés aux communes et groupements de communes pour la répartition du produit des amendes de police de mars 2018.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p064-t161 pages=64 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1977,14 +1919,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2017 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour JUSTIFICATION AU PREMIER EURO Programme n° 754 routières 65 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Au 31 décembre 2017, il reste 758 296 € en CP à payer. Ces CP n’ont pas été consommés par la préfecture de Seine-et-Marne au titre des amendes radars 2017 (718 753 €) et par la préfecture de la Guadeloupe au titre de la répartition 2016 pour les communes de moins de 10 000 habitants (39 543,09 €). Les AE ayant été engagées tardivement au mois de décembre, les DRFIP n’ont pas pu traiter intégralement les CP au 31 décembre 2017.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2018,7 +1958,6 @@ Les dépenses 2017 du programme 754 s’élèvent, à 670 310 751 € en AE et 6
 Les sommes affectées au programme 754 sont attribuées, aux communes et aux groupements de communes selon le nombre d’amendes dressées sur le territoire de chaque collectivité concernée au cours de l’exercice n-2, aux départements en fonction de la longueur de leur voirie, à la Région Île-de-France et au Syndicat des transports d’Île-de-France.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2017 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour JUSTIFICATION AU PREMIER EURO Programme n° 754 routières 67 -->
 
 Par ailleurs, en application de l’article L 2334-25 du CGCT, un décret en conseil d’État fixe les modalités de répartition des recettes des amendes et la destination des crédits. Ainsi, selon l'article R. 2334-12 de ce même code, les sommes allouées aux communes et à leurs groupements au titre des amendes de police (programme 754) doivent être utilisées au financement des opérations suivantes :
 
@@ -2027,7 +1966,6 @@ Par ailleurs, en application de l’article L 2334-25 du CGCT, un décret en con
 - Pour la circulation routière : a) étude et mise en œuvre de plans de circulation ; b) création de parcs de stationnement ; c) installation et développement de signaux lumineux et de la signalisation horizontale ; d) aménagement de carrefours ; e) différenciation du trafic ; f) travaux commandés par les exigences de la sécurité routière ; g) études et mise en œuvre d'expérimentations de zones d'actions prioritaires pour l'air prévues à l’article L.228-3 du code de l’environnement.
 
 <!-- p. 69 -->
-<!-- entete-page: PROGRAMME 755 -->
 
 # Désendettement de l'État
 
@@ -2042,7 +1980,6 @@ Par ailleurs, en application de l’article L 2334-25 du CGCT, un décret en con
 <!-- /sommaire -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Désendettement de l'État Programme n° 755 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2055,7 +1992,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 En 2017, le montant reversé au budget général s’est élevé à 438,8 M€, soit un montant identique à la LFI.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État Programme n° 755 71 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2088,7 +2024,6 @@ En 2017, le montant reversé au budget général s’est élevé à 438,8 M€, 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Désendettement de l'État Programme n° 755 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2115,7 +2050,6 @@ En 2017, le montant reversé au budget général s’est élevé à 438,8 M€, 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État Programme n° 755 73 -->
 
 <!-- tableau id=p073-t237 pages=73 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2133,7 +2067,6 @@ En 2017, le montant reversé au budget général s’est élevé à 438,8 M€, 
 (*) y.c. FDC et ADP
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Désendettement de l'État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2166,7 +2099,6 @@ En application des dispositions de l’article 49 de la loi de finances initiale
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Désendettement de l'État Programme n° 755 75 -->
 
 <!-- tableau id=p075-t161 pages=75 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2202,7 +2134,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Désendettement de l'État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 

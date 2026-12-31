@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -78,7 +77,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Prévention en santé
 
@@ -87,7 +85,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PRÉVENTION EN SANTÉ
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 LA POLITIQUE TRANSVERSALE Prévention en santé DPT 9 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -121,10 +118,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prévention en santé DPT LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Prévention en santé DPT 11 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -171,7 +166,6 @@ OBJECTIF P204-3578 : Prévenir et maîtriser les risques sanitaires
 OBJECTIF P152-2215 : Renforcer l'efficacité dans la lutte contre l'insécurité routière
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prévention en santé DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ### MA SANTÉ AU TRAVAIL
 
@@ -198,7 +192,6 @@ OBJECTIF P219-775 : Réduire les inégalités d'accès à la pratique sportive e
 différentes politiques publiques
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 LA SANTÉ DES ENFANTS ET DES JEUNES Prévention en santé DPT 13 -->
 
 ## AXE 1 : LA SANTÉ DES ENFANTS ET DES JEUNES
 
@@ -239,7 +232,6 @@ La jeunesse constitue dans tous les domaines une étape de transition et de choi
 - Pratique sportive des publics prioritaires : Taux de licences des jeunes de14 à 20 ans
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prévention en santé DPT LA SANTÉ DES ENFANTS ET DES JEUNES PLF 2020 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -260,14 +252,12 @@ La mise en place du parcours « santé-accueil-éducation », prévue par le P
 Le premier indicateur mesure la « proportion d’élèves des écoles en éducation prioritaire ayant bénéficié d’une visite médicale dans leur 6e année », l’identification rapide par un médecin des troubles de la santé susceptibles d’entraver la scolarité de l’élève dans les classes élémentaires apparaissant particulièrement nécessaire en éducation prioritaire. Les familles sont aussitôt informées des constatations médicales dont il est nécessaire qu’elles aient connaissance pour la préservation de la santé de leurs enfants. Les deux sous-indicateurs mesurent les taux de réalisation des visites médicales de la 6e année, d'une part pour les élèves des réseaux d’éducation prioritaire renforcés (REP+), d'autre part pour ceux des réseaux d’éducation prioritaire (REP). La loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance dispose qu'au cours de la sixième année, une visite permettant en particulier un dépistage des troubles spécifiques du langage et des apprentissages est organisée dans des conditions fixées par voie réglementaire.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 LA SANTÉ DES ENFANTS ET DES JEUNES Prévention en santé DPT 15 -->
 
 Le deuxième indicateur mesure la qualité de vie perçue des élèves de classes de 3 e, à partir de plusieurs sous-indicateurs. Le premier reflète un niveau global de satisfaction de vie. L’OCDE a choisi cet indicateur parmi les onze critères retenus pour calculer son indice « vivre mieux », qui mesure et compare les conditions de vie dans ses trente-quatre États membres. Les autres sont plus directement liés à l’école : goût pour l’école, perception des exigences scolaires et perception de brimades. Une mesure comparative entre élèves valides et élèves se déclarant handicapés est présentée sur la satisfaction globale de vie et les brimades déclarées.
 
 Le troisième indicateur permet d’apprécier les conditions de prise en charge des élèves en situation de handicap scolarisés, en matière d’aide humaine (individuelle ou mutualisée) et de mise à disposition de matériels pédagogiques adaptés. Il concerne les élèves pour lesquels les commissions des droits et de l’autonomie des personnes handicapées (CDAPH) se sont prononcées en faveur d’un tel accompagnement. Les sous-indicateurs mesurent les taux de couverture des notifications reçues des CDAPH dans ces deux domaines. Les nombres de notifications reçues à la date de calcul des taux sont précisés pour information, afin d’apprécier l’effort de l’institution scolaire pour améliorer la couverture des notifications dont la progression reste soutenue.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prévention en santé DPT LA SANTÉ DES ENFANTS ET DES JEUNES PLF 2020 -->
 
 ### INDICATEUR P230-349-348
 
@@ -305,7 +295,6 @@ La visite médicale dans la 6e année de l’enfant, qui permet notamment de rep
 La gouvernance de la politique éducative sociale et de santé, à tous les échelons du système éducatif, les missions et les moyens des personnels de santé alloués aux académies, le travail partagé à construire avec les personnels de la protection maternelle et infantile et les professionnels de santé libéraux, dans le cadre de la mise en place du parcours « santé-accueil-éducation », contribuent à améliorer le repérage et la prise en charge précoces des troubles et maladies de l’enfant. La loi n° 2019-791 du 26 juillet 2019 dispose qu’une visite, organisée à l’école pour tous les enfants âgés de trois ans à quatre ans, permet notamment un dépistage des troubles de santé, qu’ils soient sensoriels, psycho-affectifs, staturo-pondéraux ou neuro-développementaux, en particulier du langage oral. Cette visite est effectuée par les professionnels de santé du service départemental de protection maternelle et infantile ou, lorsque ce service n’est pas en mesure de la réaliser, par les professionnels de santé de l’éducation nationale.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 LA SANTÉ DES ENFANTS ET DES JEUNES Prévention en santé DPT 17 -->
 
 ### INDICATEUR P230-349-12646
 
@@ -353,7 +342,6 @@ Les prévisions pour 2019 correspondent aux données de réalisation de 2018, le
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention en santé DPT LA SANTÉ DES ENFANTS ET DES JEUNES PLF 2020 -->
 
 Les prévisions pour 2019 des différents sous-indicateurs correspondent aux valeurs de réalisations de 2018, issues de l’enquête quadriennale effectuée au printemps. Les prévisions pour 2020 tiennent compte des leviers pédagogiques et éducatifs mobilisables au collège, ainsi que des améliorations observées en 2018 pour la satisfaction globale de vie et le recul des brimades, ce qui permet de faire progresser le niveau des prévisions 2020 en regard des cibles. Les seules prévisions légèrement dégradées portent sur le goût pour l’école (16 % d’élèves déclarant aimer beaucoup leur collège) et les exigences scolaires (20 % d’élèves trouvant les exigences scolaires excessives).
 
@@ -378,7 +366,6 @@ L’objectif est d’assurer un meilleur suivi sanitaire de la population étudi
 L’accroissement démographique de la population étudiante et sa diversification sociale ont fait émerger des difficultés sociales, financières, matérielles mais aussi psychologiques et sanitaires plus prégnantes qu’autrefois. Les services de santé universitaires mettent en œuvre la politique qui vise à améliorer le suivi sanitaire des étudiants comportant une dimension médicale, psychologique et sociale et à développer les actions de prévention et d’éducation à la santé.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 LA SANTÉ DES ENFANTS ET DES JEUNES Prévention en santé DPT 19 -->
 
 Les programmes prioritaires de prévention et d’éducation à la santé (dans les domaines des conduites addictives, de la nutrition, de la santé sexuelle dont la contraception et de la prévention des infections sexuellement transmissibles (IST), de la santé mentale et de l’accompagnement des associations étudiantes organisatrices d’événements festifs) mis en place dans les établissements contribuent à rendre les étudiants à devenir des acteurs à part entière de leur santé.
 
@@ -421,7 +408,6 @@ Installée le 21 mai 2019, elle a rassemblé les ministères certificateurs, les
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention en santé DPT LA SANTÉ DES ENFANTS ET DES JEUNES PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -466,7 +452,6 @@ Le traitement de la réduction des inégalités d’accès entre les femmes et l
 L’indicateur de résultat 1.1 associé à l’objectif de réduction des inégalités dans l’accès à la pratique sportive permet d’apprécier, in fine, l’impact des actions volontaristes de développement qu’accompagne le ministère. Les actions proposées se caractérisent par une pratique diversifiée et adaptée aux publics visés, des plans de féminisation et la prise en compte des difficultés rencontrées dans les quartiers populaires.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 LA SANTÉ DES ENFANTS ET DES JEUNES Prévention en santé DPT 21 -->
 
 Le ministère soutient la pratique sportive licenciée, car le club est porteur de valeurs, constitue un outil en faveur de la « mixité sociale » et favorise l’engagement citoyen. Le club est un espace de rencontres entre des individus que rien ne prédestinait à se côtoyer. Il permet à certains publics qui en sont souvent éloignés d’accéder à des responsabilités.
 
@@ -509,7 +494,6 @@ Cet indicateur rend compte de la pratique sportive licenciée dans un club sport
 Le taux de licences des jeunes de 14 à 20 ans au regard de la population totale de la même classe d’âge est estimé en 2018 à 56,8 % (3,264 millions de licences distribuées à des jeunes de 14 à 20 ans hors ATP pour 5,748 millions de jeunes de 14 à 20 ans).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 LA SANTÉ DES ADULTES Prévention en santé DPT 23 -->
 
 ## AXE 2 : LA SANTÉ DES ADULTES
 
@@ -550,7 +534,6 @@ En 2016, 25,7 % de la population de 16 ans et plus déclarent être limités (do
 - Pratique sportive des publics prioritaire : Nombre de clubs garantissant l'accueil de personnes en situation d'handicap
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention en santé DPT LA SANTÉ DES ADULTES PLF 2020 -->
 
 - Pratique sportive des publics prioritaire : Nombre de clubs garantissant l'accueil de personnes en affection de longue durée
 
@@ -595,7 +578,6 @@ L’État, les collectivités territoriales et leurs groupements, les fédérati
 Le traitement de la réduction des inégalités d’accès entre les femmes et les hommes, entre les territoires urbains et ruraux, entre les personnes valides et les personnes en situation de handicap, d’une part, et la pratique des adolescents, d’autre part, font l’objet d’une attention particulière.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 LA SANTÉ DES ADULTES Prévention en santé DPT 25 -->
 
 Le ministère soutient la pratique sportive licenciée, car le club est porteur de valeurs, constitue un outil en faveur de la « mixité sociale » et favorise l’engagement citoyen. Le club est un espace de rencontres entre des individus que rien ne prédestinait à se côtoyer. Il permet à certains publics qui en sont souvent éloignés d’accéder à des responsabilités.
 
@@ -633,7 +615,6 @@ Le décompte du nombre de clubs sportifs garantissant l’accueil de personnes e
 Le décompte du nombre de clubs sportifs garantissant l’accueil de personnes en affection de longue durée (ALD) est effectué à partir d’un questionnaire croisé à l’attention des DRJSCS et des fédérations sportives dont les critères ont été élaborés en 2019. Ces structures sont identifiées sur des sites Internet développés par les DRJSCS en lien avec les ARS qui permettent, d’une part, à ces personnes et à leurs médecins traitants de trouver un club d’accueil et, d’autre part, aux structures sportives de faire connaître leurs activités. Le référencement d’une structure sportive par les DRJSCS fait l’objet, préalablement à sa publication, d’une validation par le COPIL régional Sport Santé Bien-Etre. L’identification et la généralisation des critères définis par le ministère des sports en lien notamment avec le ministère de la santé permettront une harmonisation du recensement et du référencement des structures concernées dès 2020 et favorisera l’identification quantitative des clubs déclarant être en capacité d’accueillir des personnes en ALD, et d’autre part ceux accueillant réellement des personnes en ALD. C’est ce dernier chiffre qui permet de mesurer la réalité de la pratique sportive des personnes en ALD qui a été ici retenu.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention en santé DPT LA SANTÉ DES ADULTES PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -660,7 +641,6 @@ Les indicateurs retenus pour cet objectif participent de cette dynamique avec no
 En effet, le tabagisme est l’un des déterminants majeurs des maladies chroniques non transmissibles. Il est ainsi responsable de 75 000 décès par an dont 46 000 décès par cancers mais également 17 000 décès par maladie cardiovasculaire et 12 000 par maladie respiratoire. Le plan national de lutte, contre le tabac 2018-2022 répond ainsi à l’enjeu de lutter contre ce fléau de santé publique et les risques qui lui sont associés.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 LA SANTÉ DES ADULTES Prévention en santé DPT 27 -->
 
 ### INDICATEUR P204-727-14095
 
@@ -703,7 +683,6 @@ Les premiers résultats sont déjà visibles avec 1,6 millions de fumeurs quotid
 ### MON HABITAT ET MES ENVIRONNEMENTS DE VIE
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention en santé DPT LA SANTÉ DES ADULTES PLF 2020 -->
 
 ### OBJECTIF P204-3578
 
@@ -748,7 +727,6 @@ Compte tenu des aléas liés à l’échantillonnage et au contexte de la produc
 La qualité microbiologique de l’eau distribuée s’est nettement améliorée entre 2012 et 2015, passant de 16,7 % d’unités de distribution (UDI) présentant des dépassements des limites de qualité pour les paramètres biologiques à 12,5 %. Depuis 2015, ce pourcentage s’est stabilisé. Toutefois, malgré la diminution de l’indicateur, le pourcentage de population alimentée par de l’eau ayant été non conforme au cours de l’année est stable depuis 2013 (environ 2,6 % de la population). Les non conformités microbiologiques concernent principalement les petits réseaux de distribution : sur l’année 2017, 17 % des UDI desservant moins de 500 habitants ont été non conformes, alors que seulement 5,7 % des UDI desservant plus de 500 habitants ont été non conformes.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 LA SANTÉ DES ADULTES Prévention en santé DPT 29 -->
 
 La poursuite de la diminution de l'indicateur constitue un objectif ambitieux au regard du nombre important d'UDI concernées par des dépassements des limites de qualité microbiologique (plusieurs milliers d’UDI concernées) et de leur taille (petites collectivités). La situation observée en 2015 et 2016 s’étant confirmée pour l’année 2017, la cible 2020 a été revue à la baisse.
 
@@ -779,7 +757,6 @@ En 2018, pour assurer une meilleure traçabilité et une meilleure restitution d
 L’indicateur relatif à l’amiante a lui pour objet de mesurer le renforcement des interventions en la matière. En effet, chaque année, entre 4000 et 5000 maladies professionnelles liées à l’amiante sont reconnues, dont environ 1000 cancers. Ces maladies sont au premier rang des indemnisations versées au titre des maladies professionnelles. La création, dans le cadre de la réforme de l’inspection du travail, d’unités spécialisées sur le risque « amiante », les réseaux risques particuliers amiante, s’inscrit dans le cadre de cet objectif de renforcement.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention en santé DPT LA SANTÉ DES ADULTES PLF 2020 -->
 
 ### INDICATEUR P111-953-14813
 
@@ -814,7 +791,6 @@ En 2020, dernière année du plan, l’indicateur entamera une diminution du fa
 Cette thématique n’entrant pas dans le cadre du PST 3, il est important de veiller à ce que l’ANACT puisse concilier ces deux indicateurs tout en poursuivant un pilotage transversal de son activité (développement de partenariats, veille, capitalisation, rédaction éditoriale etc.). Ceci explique la fixation d’une cible à 70 % de l’indicateur 1.2 pour 2020.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 LA SANTÉ DES ADULTES Prévention en santé DPT 31 -->
 
 ### INDICATEUR P111-953-14019
 
@@ -853,7 +829,6 @@ L’objectif de la lutte contre l’insécurité routière demeure la réduction
 Présente sur près de 87 % du réseau routier français, ce qui représente plus de 980 000 kilomètres de voies de communication, la gendarmerie nationale est un acteur incontournable de la lutte contre l’insécurité routière. Elle constitue un de ses pôles d’excellence.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention en santé DPT LA SANTÉ DES ADULTES PLF 2020 -->
 
 Si l’exécution de la mission de police sur la route repose en premier lieu sur le maillage des unités territoriales, celles-ci sont renforcées dans leur action par des unités motorisées regroupées au sein des escadrons départementaux de sécurité routière (EDSR).
 
@@ -898,7 +873,6 @@ Afin de maintenir cet indice à une valeur supérieure à 1, la gendarmerie nati
 - maintient un niveau élevé de dépistages de l’alcoolémie en ciblant les lieux et les périodes correspondant aux comportements à risques. Des opérations de sécurité routière seront ainsi menées autour des établissements de nuit, des zones touristiques, et des périodes de fête en fonction des analyses réalisées au niveau local par les commandants d’unité.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 LA SANTÉ DES ADULTES Prévention en santé DPT 33 -->
 
 ### INDICATEUR P152-2215-2216
 
@@ -935,7 +909,6 @@ Afin de maintenir cet indice à une valeur supérieure à 1, la gendarmerie nati
 - développe les dépistages de produits stupéfiants en ciblant les lieux et les périodes correspondant aux comportements à risques. Une attention particulière sera portée sur les jeunes conducteurs.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention en santé DPT BIEN VIEILLIR ET PRÉVENTION DE LA PERTE D'AUTONOMIE PLF 2020 -->
 
 ## AXE 3 : BIEN VIEILLIR ET PRÉVENTION DE LA PERTE D'AUTONOMIE
 
@@ -976,7 +949,6 @@ La progression de l’espérance de vie aux âges élevés, soulève la question
 - Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 BIEN VIEILLIR ET PRÉVENTION DE LA PERTE D'AUTONOMIE Prévention en santé DPT 35 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -1015,7 +987,6 @@ Institut National de la Jeunesse et de l’Éducation Populaire (INJEP) - Missio
 Mode de calcul :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention en santé DPT BIEN VIEILLIR ET PRÉVENTION DE LA PERTE D'AUTONOMIE PLF 2020 -->
 
 Le champ géographique est la France entière pour l’ensemble des taux de licences, à l’exception du sous-indicateur taux de licences dans les quartiers prioritaires de la politique de la ville dont le champ est la France entière hors Mayotte.
 
@@ -1050,7 +1021,6 @@ Les indicateurs retenus pour cet objectif participent de cette dynamique avec no
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 BIEN VIEILLIR ET PRÉVENTION DE LA PERTE D'AUTONOMIE Prévention en santé DPT 37 -->
 
 Précisions méthodologiques
 
@@ -1091,7 +1061,6 @@ Une réflexion visant l’augmentation de la participation est en cours, en s’
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention en santé DPT BIEN VIEILLIR ET PRÉVENTION DE LA PERTE D'AUTONOMIE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -1118,7 +1087,6 @@ Plusieurs leviers d’action sont envisageables :
 - simplifier le parcours vaccinal : expérimentation de la vaccination grippale par les pharmaciens, autorisation pour les infirmiers de pratiquer la primo-vaccination contre la grippe et mise à disposition de vaccins grippaux chez le médecin traitant.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 39 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -1194,7 +1162,6 @@ Plusieurs leviers d’action sont envisageables :
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 41 -->
 
 ### AUTRES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1203,7 +1170,6 @@ P231 Vie étudiante
 P104 Intégration et accès à la nationalité française
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1246,7 +1212,6 @@ La stratégie poursuivie en 2020 en termes de prévention, de sécurité sanitai
 La SNS fait ainsi de la prévention un élément clé de notre système de santé. Elle trouve sa déclinaison dans les différents plans de santé publique ou dans les plans pouvant avoir un impact sur la santé des populations.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 43 -->
 
 La SNS, comme les plans et programmes nationaux, donne lieu à un suivi annuel ainsi qu’à des évaluations pluriannuelles permettant d’apprécier les résultats sanitaires obtenus et l’impact sanitaire, social et économique au regard des ressources mobilisées, et d’en tirer les enseignements nécessaires à l’adaptation des politiques publiques. Les résultats du suivi annuel et des évaluations sont soumis pour avis à la Conférence nationale de santé et au Haut Conseil de santé publique (HCSP), avant d’être rendus publics.
 
@@ -1281,7 +1246,6 @@ Le Haut Conseil de la santé publique (HCSP) peut être consulté par les minist
 Le HCSP conduit plus largement des réflexions prospectives sur les questions de santé publique et contribue à l’élaboration d’une politique de santé de l’enfant globale et concertée. Il joue ainsi un rôle important dans l’accompagnement des grands chantiers et le développement de la recherche également portée par le programme 204. Les crédits inscrits permettent de financer les études nécessaires pour accompagner le HCSP dans son expertise.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 - Systèmes d'information (SI) de santé publique
 
@@ -1320,7 +1284,6 @@ Les connaissances des consommateurs ainsi que celles de dommages liés à l’us
 Un nouveau dispositif de prévention sur l’alcool s’est également déployé, visant à la fois le grand public et des populations prioritaires comme les jeunes ou les femmes en âge de procréer.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 45 -->
 
 - La prévention des risques et des dommages liés aux consommations d’alcool
 
@@ -1369,7 +1332,6 @@ SpF est par ailleurs chargée de la réalisation, de la mise à jour et de la mi
 - Prévention et promotion en santé sexuelle
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Le programme santé sexuelle de Santé publique France s’inscrit dans le cadre de la « Stratégie nationale de santé sexuelle » dont l’objectif général est d’assurer « un état de bien-être physique, émotionnel, mental et social lié à la sexualité, de la naissance jusqu’à la vieillesse pour l’ensemble de la population ». Le programme est structuré autour de trois axes : promotion de la santé sexuelle, pour toutes et tous, à tout âge, dans une approche globale et positive, amélioration de la connaissance et de l’appropriation de la prévention diversifiée pour lutter contre le VIH et les autres IST; et amélioration de la santé reproductive.
 
@@ -1408,7 +1370,6 @@ En vue de promouvoir l’activité physique chez les jeunes, SpF a sélectionné
 - Les autres dispositifs de prévention et de promotion en santé
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 47 -->
 
 - Un site Internet pour répondre aux questions sur les produits chimiques :
 
@@ -1455,7 +1416,6 @@ Dans ce cadre, des crédits soutiennent les actions d’associations nationales 
 La mise en œuvre des actions de la feuille de route santé des personnes placées sous-main de justice  2019-2022 contribue à l’amélioration de la connaissance de l’état de santé des personnes détenues en évaluant l’outil de recueil épidémiologique mis en place dans quatre régions pilotes par l’observatoire régional de la santé et du social lors de l’entrée en détention et  de participer au financement d’une étude nationale sur l’état de santé des jeunes pris en charge par la protection judiciaire de la jeunesse.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Des actions en direction des jeunes en situation de vulnérabilité résidant en foyers ou en hébergements collectifs ou appartenant à la communauté LGBT sont menées, ainsi que le développement d'activités d’éducation à la santé auprès de jeunes en établissements scolaires agricoles.
 
@@ -1490,7 +1450,6 @@ Des crédits sont destinés au soutien des mesures de prévention et d’accompa
 - Tabac
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 49 -->
 
 Le tabagisme constitue la première cause de mortalité évitable et la première cause de mortalité par cancer en France. En cohérence avec les orientations du Plan « Priorité prévention », le « Programme national de lutte contre le tabac 2018-2022 » comprend des mesures fortes articulées autour de quatre axes d’intervention prioritaires : protéger nos enfants et lutter contre l’entrée dans le tabagisme, aider les fumeurs à arrêter, agir sur l’économie du tabac et évaluer et diffuser les connaissances relatives au tabac.
 
@@ -1525,7 +1484,6 @@ Dans ce cadre, des crédits sont consacrés au soutien :
 ⇒ des actions d’associations contribuant au développement au niveau national d’outils d’information du public et des professionnels, à la suite de la loi du 2 février 2016 créant de nouveaux droits en faveur des personnes malades et des personnes en fin de vie ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ⇒ des actions en matière de lutte contre la douleur, concernant notamment la fibromyalgie ;
 
@@ -1568,7 +1526,6 @@ Dans ce contexte une feuille route tuberculose a été élaborée avec le renfo
 - Institut national du cancer (INCa)
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 51 -->
 
 L’INCa est une agence d’expertise au service des personnes malades, de leurs proches, des usagers du système sanitaire et social, des professionnels de santé, des chercheurs, des experts et des décideurs qui dispose d’une vision large sur une pathologie qui concerne un français sur vingt.
 
@@ -1601,7 +1558,6 @@ La prévention auprès du grand public passe par la communication, soit par des 
 L’INCa anime le groupe d'appui sur la prévention des cancers professionnels et réalise un référentiel pour leur repérage. En collaboration avec l’INSERM, il anime "cancers et environnement" et copilote avec l’ANSES et l’INSERM le colloque « expositions professionnelles ou environnementales et risques de cancer ».
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Un programme de recherche sur le lien entre l’exposition à la Chlordécone et le cancer de la prostate en Martinique et Guadeloupe a été mis en place en contribution aux politiques publiques en environnement (PNSE 4, plan Chlordécone).
 
@@ -1642,7 +1598,6 @@ Les crédits sont utilisés pour la prévention dans les domaines suivants :
 ⇒ la poursuite de la prévention des allergies inscrite dans le PNSE 3 (observatoire de l’ambroisie) ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 53 -->
 
 le financement du réseau national de surveillance aérobiologique (RNSA) qui délivre des messages d’alerte sur les allergies ;
 
@@ -1683,7 +1638,6 @@ L’Anses a également pour mission d’évaluer les substances chimiques dans l
 L’Agence évalue également l’efficacité des produits phytopharmaceutiques, matières fertilisantes, supports de culture, adjuvants, substances actives et produits biocides, ainsi que les risques liés à leur utilisation.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ⇒Des expertises et évaluations partagées
 
@@ -1726,7 +1680,6 @@ Par ailleurs, le maintien devant le comptoir des TNS non remboursables continue 
 La DGS a participé à l’élaboration de l’instruction interministérielle relative aux recommandations de prise en charge des accidents d'exposition au sang et aux liquides biologiques (AES) survenant dans un environnement professionnel et des accidents d'exposition sexuelle, notamment s’agissant des modalités de prise en en charge et de délivrance des traitements post exposition.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 55 -->
 
 Des travaux de réflexion ont été menés sur l’ouverture de la prescription de la PREP aux médecins généralistes.
 
@@ -1770,7 +1723,6 @@ Les moyens consacrés en 2019 et 2020 aux politiques en faveur de la préventio
 PRÉSENTATION DU PROGRAMME
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Le programme 124 regroupe les moyens de personnels et de fonctionnement des administrations des secteurs des affaires sociales, de la santé, du sport, de la jeunesse et de la vie associative. Pour le secteur de la prévention en santé, il s’agit des dépenses de rémunérations des personnels affectés en administration centrale
 
@@ -1804,7 +1756,6 @@ Les priorités portées par la Secrétaire d’État chargée de l’égalité e
 Ces actions sont conformes aux orientations portées par la ministre des Solidarités et de la Santé en ce qui concerne la promotion de la santé, l’accès à l’information et l’accompagnement des personnes en matière de vie affective, relationnelle et sexuelle, et l’accompagnement des parents dans l’exercice de leur parentalité.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 57 -->
 
 Elles s’inscrivent dans les nombreux documents-cadres nationaux, notamment la Stratégie nationale de santé sexuelle (SNSS) et sa feuille de route et l’action 14 du Comité interministériel d'égalité entre les femmes et les hommes (CIEFH) « Garantir l’accès aux soins de toutes les femmes sur tous les territoires en matière de contraception, périnatalité, prévention et repérage des risques cardio-vasculaires, dépistage des cancers ».
 
@@ -1841,7 +1792,6 @@ En 2014, une étude commandée par la direction générale de la cohésion socia
 En conséquence, une réforme a été menée par la DGCS, en consultation avec les têtes de réseaux des établissements concernés, et a conduit au décret du 7 mars 2018 et à l’instruction relative du 23 août 2018.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Par ailleurs, en matière budgétaire, les crédits dédiés aux EICCF ont été transférés à compter de 2018 du programme 304 « Inclusion sociale et protection des personnes » au programme 137 « Égalité entre les femmes et les hommes » sans diminution de l’enveloppe globale. Les crédits sont désormais délégués, sous l’autorité du préfet de région, à la direction régionale aux droits des femmes et à l’égalité entre les femmes et les hommes (DRDFE), responsable de BOP et d’UO.
 
@@ -1874,7 +1824,6 @@ Le GAMS a pour objectif la lutte contre toutes les formes de violences faites a
 Il contribue à l'éradication des pratiques traditionnelles néfastes telles que les mutilations sexuelles féminines, les mariages forcés et/ou précoces d’adolescentes, les tabous nutritionnels, les grossesses rapprochées, la répudiation, le lévirat/sororat, etc.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 59 -->
 
 Le GAMS a pour projet d’informer et de former les professionnels de santé, à repérer, et à réagir sans nuire, lorsqu'ils sont confrontés aux mutilations sexuelles féminines, en renforçant leurs compétences en matière de prise en charge et d'orientation des (potentielles) victimes des mutilations sexuelles féminines, et sensibiliser les publics concernés avec des outils digitaux et en animant un réseau national.
 
@@ -1917,7 +1866,6 @@ Quelques exemples :
 ⇒ édition de plaquettes « santé des femmes au travail » (Bretagne, 2,5K€).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 <!-- tableau id=p060-t152 pages=60 -->
 - **Titre** : P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
@@ -1952,7 +1900,6 @@ ACTIONS ET DÉPENSES CONTRIBUANT À LA POLITIQUE TRANSVERSALE
 ### ACTION 14 - "AIDE ALIMENTAIRE"
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 61 -->
 
 L’insécurité alimentaire pour raisons financières concerne près de 8 millions de personnes. Une des réponses apportées à cette situation est la lutte contre la précarité alimentaire.
 
@@ -1979,7 +1926,6 @@ Le montant total des crédits consacrés aux actions décrites ci-dessous est de
 - Les petits déjeuners à l’école (12 M€ pour 2020)
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Cette mesure vise à permettre aux élèves issus de familles économiquement défavorisées de bénéficier d’un petit-déjeuner.
 
@@ -2026,7 +1972,6 @@ Le soutien de l’État bénéficiera aussi aux communes et intercommunalités �
 A terme, la mesure a pour objectif de concerner 70 000 élèves pour 140 repas / an., dans les collectivités éligibles.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 63 -->
 
 <!-- tableau id=p063-t152 pages=63 -->
 - **Titre** : P178 PRÉPARATION ET EMPLOI DES FORCES
@@ -2067,7 +2012,6 @@ En 2018, 166 médecins étaient désignés médecins adjoints chargés de la mé
 Le SSA réalise des actions pédagogiques au profit de son personnel lors de la formation initiale et continue, des actions préventives ainsi que des actions de dépistage et des projets de recherche. Ces actions s’inscrivent dans le cadre du soutien de santé classique, effectué par le SSA ou dans le cadre de la formation de son personnel, et ne peuvent être isolées financièrement.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 La liste des actions menées par le SSA en 2017-2018 dans le cadre de la lutte contre les drogues et les toxicomanies est précisée ci-dessous :
 
@@ -2100,7 +2044,6 @@ f) Formation initiale et continue du personnel du SSA :
 - formation à la gestion des usages de substances psychoactives au centre de formation du personnel navigant de l’armée de l’air effectuée par le CESPA.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 65 -->
 
 <!-- tableau id=p065-t152 pages=65 -->
 - **Titre** : P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
@@ -2142,7 +2085,6 @@ Les emplois occupés dans cette filière ont pour objet de concevoir des règles
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 <!-- tableau id=p066-t114 pages=66 -->
 | VETERINAIRES | médecine vétérinaire et à la santé publique vétérinaire : sécurité sanitaire des aliments et des eaux, santé et protection des animaux, maîtrise de l’environnement biologique (prévention des zoonoses). Ces emplois sont exercés par du personnel civil ou militaire, au sein des établissements du service de santé des armées (centre médicaux des armées, directions, inspections etc.). |
@@ -2186,7 +2128,6 @@ Il est organisé pour remplir les cinq missions définies par le législateur :
 - coopération internationale.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 67 -->
 
 Les établissements scolaires d’enseignement technique, au nombre de 809, dispensent des formations allant de la classe de quatrième aux classes préparant aux concours d’entrée aux grandes écoles ou au brevet de technicien supérieur (enseignement supérieur court) dans les champs de compétence du ministère chargé de l’Agriculture, (production, transformation et commercialisation de produits agricoles et agroalimentaires, services en milieu rural, aménagement, environnement).
 
@@ -2217,7 +2158,6 @@ L'enseignement technique agricole participe activement à la promotion de la san
 ⇒ un stage de 30 heures en « éducation à la santé et au développement durable » en cycle terminal du baccalauréat technologique.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 - par la mise en place dès 2001 d’un réseau d’acteurs de prévention dans le domaine de la santé et des conduites addictives (le Réseau d'éducation pour la santé, l'écoute et le développement de l'adolescent - RESEDA). La volonté de faire de l'éducation pour la santé et de la prévention des conduites addictives une question partagée par tous, incite à mobiliser l'ensemble des professions de l'enseignement agricole ainsi que des partenaires extérieurs, dont des professionnels de la santé et d'autres réseaux d'éducation pour la santé. Le réseau RESEDA est ainsi une organisation d'acteurs qui se regroupent régulièrement pour des temps de formation et de construction collective des projets pédagogiques de prévention mis en œuvre concrètement dans les établissements.
 
@@ -2251,7 +2191,6 @@ L'enseignement technique agricole participe activement à la promotion de la san
 Le ministère de l’Éducation nationale et de la jeunesse pilote, grâce à l’action 2 du programme, la politique éducative de santé, qui constitue un facteur essentiel de bien-être des élèves, de réussite scolaire et d’équité. La politique éducative de santé participe à la mise en œuvre de la stratégie nationale de santé 2018-2022 et du Plan national de santé publique, par le développement d’une « école promotrice de santé ». Cette démarche permet d’articuler le déploiement d’actions éducatives et pédagogiques en promotion de la santé, de mobiliser l’ensemble de la communauté éducative et les parents, de favoriser les partenariats associatifs et d’engager les élèves, notamment comme « ambassadeurs élèves » pour partager des messages de prévention auprès de leurs pairs.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 69 -->
 
 Par ailleurs, le suivi de la santé des élèves est notamment assuré par des visites médicales et des dépistages obligatoires tout au long de leur scolarité.
 
@@ -2286,7 +2225,6 @@ La circulaire n°2015-119 du 10 novembre 2015 fixe les missions des infirmiers d
 Enfin, l’arrêté du 3 novembre 2015 établit la périodicité et le contenu des visites médicales et de dépistage obligatoires prévues à l’article L. 541-1 du code de l’éducation. La loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance, promulguée le 28 juillet 2019, prévoit une évolution législative de cet arrêté pour 2020.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 La promotion de la santé en milieu scolaire est organisée autour de trois axes :
 
@@ -2313,7 +2251,6 @@ Les actions de prévention, mises en œuvre de la première socialisation à l�
 La promotion de la santé en milieu scolaire trouve également un cadre dans les éducations transversales (éducation à l’alimentation et éducation à la sexualité) déployées à l’école et en établissement au sein des apprentissages et dans un continuum éducatif.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 71 -->
 
 L’éducation à l’alimentation est inscrite dans le code de l’éducation (article L. 312-17-3). Sa mise en œuvre, qui relève de l’ensemble de la communauté éducative, est accompagnée par la diffusion d’un vademecum dédié à partir de la rentrée 2019 (mesure de la stratégie nationale de santé 2018-2022) et par la mise à disposition d’outils et d’informations sur le portail Eduscol dans la rubrique « Education à l’alimentation et au goût » (https://eduscol.education.fr/pid32788/education-a-l-alimentation-et-au-gout.html).
 
@@ -2330,7 +2267,6 @@ Afin de donner des repères indispensables aux élèves comme aux adultes, le mi
 Enfin, depuis la rentrée 2018, les étudiants inscrits dans une formation donnant accès aux professions de santé effectuent un service sanitaire et sont accueillis dans différentes structures dont les établissements d’enseignement. Inscrite dans la SNS 2018-2022, le service sanitaire doit permettre aux étudiants de participer à la prévention auprès des élèves en réalisant, au sein des écoles et des EPLE, des interventions avec des personnels de l’éducation nationale, sous le pilotage des inspecteurs de l’éducation nationale dans le premier degré et des chefs d’établissement dans le second degré.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 <!-- tableau id=p072-t197 pages=72 -->
 - **Titre** : P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
@@ -2372,7 +2308,6 @@ Les missions du médecin de prévention sont multiples :
 - relatives à l’accueil, l’information et le conseil en faveur des personnels ;
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 73 -->
 
 - 3,35 M€ ont été versés à la mutuelle générale de l’éducation nationale (MGEN) dans le cadre d’un conventionnement d’actions concertées en vue de venir en aide aux personnes fragilisées ou en situation de handicap. Ces actions bénéficient à l’ensemble des agents, actifs et retraités, ainsi qu’à leurs enfants en situation de handicap. La MGEN s’engage à fournir un financement au moins équivalent à celui accordé par le ministère dans le respect des objectifs assignés.
 
@@ -2415,7 +2350,6 @@ Une part de ces crédits est également destinée :
 - ainsi qu'aux « cordées de la réussite » (0,5 million d'euros pour 423 cordées).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Ces crédits budgétaires sont complétés depuis 2018-2019 par le produit de la « contribution de vie étudiante et de campus » (CVEC).
 
@@ -2450,7 +2384,6 @@ Cet examen permet une approche globale de la situation de l'étudiant, à la foi
 L’élargissement des missions des SUMPPS permettra de répondre à l’évolution des besoins de soins et outillera la prévention de la possibilité de prescrire notamment la contraception, les dépistages et les substituts nicotiniques, la rendant plus attractive pour les bénéficiaires.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 75 -->
 
 ### Spécificité des besoins des étudiants
 
@@ -2485,7 +2418,6 @@ Le premier semestre de l’année 2019 a vu l’installation du centre national 
 Le début de l’âge adulte coïncide avec un contrôle parental moins présent, alors qu’il s’agit d’une phase de découverte, notamment concernant la consommation de produits psychoactifs.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Après les initiations, c’est à cet âge que certaines consommations peuvent basculer dans la dépendance et perdurer à l’âge adulte.
 
@@ -2518,7 +2450,6 @@ Action 14 « accès à la nationalité française », qui porte les crédits 
 Action 15 « accompagnement des réfugiés », qui soutient les actions d'intégration des réfugiés et des bénéficiaires de la protection internationale ayant besoin d’un accompagnement spécifique, notamment s’agissant de l’emploi et du logement, afin de faciliter leur parcours d’intégration. Elle finance à titre principal les centres provisoires d'hébergement des réfugiés (CPH) ;
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 77 -->
 
 Action 16 « accompagnement du Plan de traitement des foyers de travailleurs migrants (FTM)». Le ministère de l’intérieur accompagne la rénovation et la modernisation des foyers de travailleurs migrants par leur transformation en résidences sociales dans le cadre d’un plan pluriannuel piloté par la Commission interministérielle pour le logement des populations immigrées (CILPI). Cette action participe à la prise en charge des pertes d’exploitation liées et à l’organisation de la vacance, par une ingénierie sociale et une aide à l’équipement de mobilier adapté aux migrants âgés.
 
@@ -2553,7 +2484,6 @@ Sont financées les actions suivantes relevant du secteur de la santé :
 ⇒la promotion de la prévention santé : réunions d’information et de sensibilisation sur la santé (diabète, nutrition, isolement...) ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ⇒ la reprise du lien social des publics fragiles ;
 
@@ -2594,7 +2524,6 @@ La gendarmerie nationale a pour mission d’assurer la paix et la sécurité pub
 La gendarmerie nationale est très attentive à assurer la sécurité et à préserver la santé physique et mentale au travail (SST) de l’ensemble de ses personnels sans préjudice des dispositions statuaires de chacun.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 79 -->
 
 ### ACTIONS ET DÉPENSES CONTRIBUANT A LA POLITIQUE TRANSVERSALE
 
@@ -2628,7 +2557,6 @@ Le programme 207 « Sécurité et éducation routières » retrace l'action et 
 En 2018, 3 248 personnes ont perdu la vie dans un accident de la route en France métropolitaine. Avec 200 décès de moins qu'en 2017, la mortalité routière a chuté de 5,8% après une année de stagnation (en 2017) et deux années d'augmentation (3,5 % en 2014 et 2,3 % en 2015).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Lors du Comité interministériel de la sécurité routière (CISR) réuni le 9 janvier 2018, le Gouvernement a confirmé son engagement pour sauver plus de vies sur nos routes en retenant notamment parmi les 18 mesures fortes, une plus grande sévérité pour les conduites addictives.
 
@@ -2661,7 +2589,6 @@ Parmi les 448 conducteurs positifs aux stupéfiants impliqués dans un accident 
 - 60 % pour les conducteurs de véhicules de tourisme quel que soit l’âge.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 81 -->
 
 Parmi les 645 conducteurs alcoolisés impliqués dans les accidents mortels et dont le résultat du test aux stupéfiants est connu, 37 % sont également positifs à au moins un stupéfiant.
 
@@ -2698,7 +2625,6 @@ Par ailleurs, le programme 207 contribue à la réalisation d’études visant �
 Actualisant les principaux résultats de l’étude SAM, cette étude a permis de réévaluer le risque d'être responsable d'un accident mortel chez les conducteurs alcoolisés et de quantifier le sur-risque attaché à une conduite sous l’emprise du cannabis.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Pour évaluer les résultats et coûts des politiques de prévention en matière d’alcool, la France participe à un projet de l’Organisation de coopération et de développement économiques (OCDE), rassemblant 35 pays, qui vise à développer, au moyen d’un modèle mathématique élaboré, une plateforme intégrée d’aide à la décision. Les bases de données constituées à partir de données micro-économiques permettront de mener des évaluations tant sanitaires (décès, maladies, répercussions familiales) qu’économiques (frais d’hospitalisation, perte salariale, etc.). Cet outil pourra être utilisé à l’issue de l’achèvement des travaux mi-2019.
 
@@ -2721,7 +2647,6 @@ Le CISR du 19 janvier 2018 a prévu la mesure 11 qui regroupe différentes actio
 Cette dernière disposition a conduit à une expérimentation au sein de sept départements de septembre 2018 à janvier 2019. A l’issue de cette expérimentation, il a été décidé en février 2019 d’étendre à tout le territoire la possibilité pour les préfets d’autoriser la conduite sous réserve d’utiliser un véhicule équipé d’un EAD en lieu et place de la suspension du permis de conduire.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 83 -->
 
 En l’espace de 4 mois, près de 1 000 arrêtés de restriction du droit de conduire avec EAD ont été délivrés par les préfets.
 
@@ -2766,7 +2691,6 @@ En 2018, les 346 atteintes à l’hygiène et à la salubrité traitées par les
 - La lutte contre les drogues et les conduites addictives
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 La police nationale représente l’acteur principal de la lutte contre les trafics et l’usage de produits stupéfiants. En regard de l’activité judiciaire générale (tous services et unités de police et gendarmerie confondus), la police nationale a traité en 2018 :
 
@@ -2807,7 +2731,6 @@ Si la douane, compte tenu des missions qui lui sont confiées, est à l’origin
 Bien que le volet répressif représente l’essentiel des activités de la police nationale dans le cadre des infractions à la législation sur les stupéfiants, la prévention constitue elle aussi un axe majeur de la lutte contre les conduites addictives. Les policiers formateurs anti-drogues (PFAD) en sont le maillon essentiel.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 85 -->
 
 Fondée avant tout sur le développement des compétences psycho-sociales, l’action des PFAD consiste à informer et à sensibiliser le public sur les toxicomanies (drogues, alcool, médicaments) ainsi qu’à replacer leur consommation dans le contexte plus général des conduites d’addiction à risques. Cette action s’étend également, depuis 2017, à la prévention de l’emprise mentale et des dangers liés à l’utilisation de l’Internet.
 
@@ -2838,7 +2761,6 @@ Au cours de l’année 2018, les contrôles effectués dans ce domaine par la po
 - pour la préfecture de police : 21 978 dépistages de stupéfiants (+8 %) ont été réalisés sur l’agglomération parisienne pour 4 154 délits relevés, soit +22,6 % par rapport à l’année précédente. Par ailleurs, 8 361 infractions d’alcoolémie ont été révélées (-3,8%) pour 51 594 contrôles (+4,3%).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 <!-- tableau id=p086-t152 pages=86 -->
 - **Titre** : P107 ADMINISTRATION PÉNITENTIAIRE
@@ -2880,7 +2802,6 @@ La prise en charge et la continuité des soins délivrés aux personnes détenue
 Par ailleurs, la DAP mène une politique volontariste de création d’environnements favorables à la promotion de la santé. Ainsi, les établissements pénitentiaires sont dotés d’un grand nombre d’infrastructures sportives, de salle d’activités, et d’espaces verts propices à la prévention de la santé.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 87 -->
 
 ### ACTIONS ET DÉPENSES CONTRIBUANT À LA POLITIQUE TRANSVERSALE
 
@@ -2909,7 +2830,6 @@ Dans la continuité des actions menées, le futur programme immobilier pénitent
 Afin de permettre aux personnels de santé d’assurer efficacement leurs missions d’action de prévention, de diagnostic et de soins, l’unité sanitaire conçue dans chaque établissement répond aux exigences du guide méthodologique de « prise en charge sanitaire des personnes placées sous main de justice ».
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Par ailleurs, dans le cadre de la réinsertion active des personnes détenues, le pôle d’insertion et de prévention de la récidive (PIPR) dispose de locaux et d’outils permettant la mise en œuvre de plusieurs actions :
 
@@ -2958,7 +2878,6 @@ L’action 2 « conduite de la politique pénale et jugement des affaires pénal
 - Lutte contre l’alcoolisme
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 89 -->
 
 La dépêche de la DACG du 1er février 2012 relative aux mesures de lutte contre la consommation d’alcool chez les mineurs pointe une triple interdiction : interdiction de vente d’alcool aux mineurs, interdiction de recevoir des mineurs sur les lieux de vente d’alcool et interdiction de la pratique des « open bars ».
 
@@ -3005,7 +2924,6 @@ Entre 2004 et juin 2019, 92 dossiers de contrebande de tabac ont été ouverts d
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 <!-- tableau id=p090-t133 pages=90 -->
 | Infractions contraventionnelles ayant fait l'objet d'une décision de culpabilité devant les tribunaux de police et les juges de proximité | 2016 | 2017 |
@@ -3043,7 +2961,6 @@ Après un diagnostic complet des besoins du prévenu, celui-ci fait l’objet d�
 A partir de quelques dispositifs existants, la DACG a sélectionné six parquets candidats (représentant les quatre groupes de juridictions et l’outre-mer), pour accompagner la structuration et le suivi du projet sur leur ressort, dans le cadre d’un financement de cette action par la mission interministérielle de lutte contre les drogues et les conduites addictives. Une restitution finale est prévue en novembre 2019 avec les directions et partenaires associatifs concernés, ainsi que l’ensemble des juridictions sélectionnées. A cette occasion sera diffusé un guide méthodologique rédigé par la DACG, en vue de la généralisation du dispositif.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 91 -->
 
 <!-- tableau id=p091-t211 pages=91 -->
 - **Titre** : P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
@@ -3079,7 +2996,6 @@ Elle positionne le service intervenant dans l’environnement naturel du mineur 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Prendre en considération la santé des jeunes et des professionnels est un axe de travail prioritaire pour la DPJJ. La démarche « PJJ promotrice de santé » vient en appui de la mise en œuvre des décisions judiciaires.
 
@@ -3110,7 +3026,6 @@ l’intérêt reconnu de certaines ARS, allant jusqu’à un soutien financier. 
 Corollaire de cette dynamique, la DPJJ est liée depuis le 25 avril 2017 à la direction générale de la cohésion sociale, par une convention de partenariat en santé publique qui soutient la PJJ promotrice de santé comme une action exemplaire, soutien réaffirmé par la DGS par l’inscription de la démarche dans le plan national de santé publique finalisé en 2018. La convention encourage tout particulièrement les collaborations actives avec les ARS et l’inscription de la promotion de la santé des jeunes pris en charge dans les politiques régionales de santé. Dans le cadre de cette convention et en lien avec l’objectif de meilleure connaissance du public de la stratégie interministérielle pour la santé des personnes placées sous main de justice, une « enquête épidémiologique santé des jeunes pris en charge par la DPJJ » (la dernière enquête de l’institut national de la santé et de la recherche médicale date de 2004) sera conduite en 2020 pour cerner plus précisément les déterminants et problématiques de santé dont sont porteurs les jeunes en vue d’adapter au mieux leur prise en charge en lien avec le secteur sanitaire.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 93 -->
 
 La PJJ a également participé à l’élaboration de la feuille de route santé justice 2019-2022 des personnes sous main de justice, pilotée par la DGS. Parmi les actions prévues, la facilitation de l’accès aux jeunes pris en charge par la PJJ à un bilan de santé complet dans les centres d’examens de santé de l’assurance maladie, le renforcement des actions de prévention du suicide, la continuité de l’accès aux médicaments dans les structures de la PJJ avec hébergement, les interventions des étudiants du service sanitaire en direction des jeunes de la PJJ.
 
@@ -3148,7 +3063,6 @@ Dans le cadre de la prévention des addictions, la DPJJ participe et contribue �
 [^6]: [6] Ces 5 axes sont : 1- Mettre en place des politiques favorables pour la santé, 2- Créer des environnements favorables, 3- Favoriser la participation, 4- Développer les aptitudes individuelles, 5- Optimiser les recours aux soins et à la prévention.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3185,7 +3099,6 @@ Au titre des créations d'emplois de la LFI 2019, chaque DRHAS bénéficie de l�
 ### ACTIONS ET DÉPENSES CONTRIBUANT À LA POLITIQUE TRANSVERSALE
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 95 -->
 
 Les dépenses de prévention dans le domaine de la santé sont évaluées à 2,67 M€ (CP) en exécution 2018. Pour 2019, la programmation est de 2,9 M€ en AE/CP ; la prévision en PLF 2020 est équivalente.
 
@@ -3215,7 +3128,6 @@ En pleine cohérence avec la stratégie nationale de santé, ce plan porte un en
 [^1]: [1] Rapport d’activité médecine de prévention – Année 2018 – Ministère de la justice
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ### CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE
 
@@ -3251,7 +3163,6 @@ En 2019 et en 2020, cette proportion est évaluée à 60%, compte tenu des orien
 Nota bene : les crédits du PLF 2020, ne sont pas encore connus, les subventions étant allouées en cours d’exercice.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 97 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3310,7 +3221,6 @@ C’est dans ce cadre que le ministère des outre-mer a financé des actions de 
 ⇒ formation contre les risques domestiques;
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ⇒ innovation en e-santé, notamment la mis en place d’une plateforme numérique de déclenchement des professionnels de santé en cas de crise.
 
@@ -3352,7 +3262,6 @@ La SNSS est déclinée en 27 actions qui visent à réduire les inégalités so
 Les bénéfices de l’exercice régulier d’une activité physique et sportive sont aujourd’hui pleinement reconnus. Aussi les actions favoriseront l’intervention en prévention primaire pour maintenir le capital santé de chacun. En prévention secondaire et tertiaire pour agir a minima en appui en cas de dégradation de l’état de santé et optimiser le parcours de soins des personnes atteintes de maladies chroniques et des patients souffrant d’affections de longue durée.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 99 -->
 
 La Stratégie vise à informer et sensibiliser largement pour assurer des changements de comportements chez nos concitoyens à court et plus long termes, à augmenter le nombre de pratiquants, par la formation des professionnels, la création de nouveaux usages, et l’identification de lieux de pratique innovants.
 
@@ -3395,7 +3304,6 @@ Trois objectifs sont prévus par la SNSS sur ce point :
 ### Part territoriale
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Le CNDS a fait du soutien au développement de projets en faveur du « sport - santé » dans le cadre de la part territoriale une priorité. La promotion du sport comme facteur de santé figure depuis plusieurs années dans les orientations prioritaires de la part territoriale.
 
@@ -3435,7 +3343,6 @@ S’agissant de 2020, il n’est pas possible à ce stade d’établir de prévi
 ### Part nationale – l’enveloppe « Héritage et société »
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé 101 DPT -->
 
 Dans le cadre de l’enveloppe « Héritage et société » visant à soutenir des projets innovants, 8 associations et fédérations ont bénéficié, en 2018, d’une aide pour un montant total de 657K€ (sur 5,3M€, soit 12%) pour développer des actions spécifiques sur le thème « sport - santé », à savoir le CDOS 65 (90K€), le CSC Léo Lagrange de Colombelles (50K€), la fédération des ASPTT (50K€), la fédération française de canoë-kayak (119K€), l’association Cami sport et cancer (108K€), la fédération sportive et gymnique du travail (100K€), la fédération française de lutte (90K€) et le CDOS Aisne (50K€).
 
@@ -3469,7 +3376,6 @@ En France, il convient de mener des actions résolues pour maîtriser les risque
 [^2]: [2] Pour 2019, les actions menées en matière de prévention du dopage et le financement des Antennes Médicales de Prévention du Dopage (AMPD) ne relèvent plus de financements sur la part territoriale du CNDS / Agence nationale du sport mais du programme BOP 219.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ### CONTRIBUTION DU PROGRAMME A LA POLITIQUE TRANSVERSALE
 
@@ -3504,7 +3410,6 @@ Il s’agit tout d’abord de prévenir les risques et pollutions générés par
 Il s’agit ensuite d’élaborer et de mettre en œuvre les plans de prévention des risques technologiques (PPRT) en application de la loi du 30 juillet 2003 afin de maîtriser l’urbanisation autour des installations présentant les plus grands risques (installations Seveso seuil haut) et de corriger, au besoin, par des mesures foncières d’expropriation ou de délaissement des situations héritées du passé qui conduisent à exposer des populations à un risque inacceptable ou des travaux de renforcement du bâti. Il s’agit de prévenir les risques associés aux canalisations de transport (de produits chimiques, d’hydrocarbures et de gaz) et aux réseaux de distribution de gaz.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé 103 DPT -->
 
 L’amélioration de la qualité de l’environnement sonore et la prévention des nuisances et des risques sanitaires liés à l’environnement relèvent également de cette action, en particulier dans le cadre du troisième plan national santé environnement 2015-2019 (PNSE3) adopté en novembre 2014.
 
@@ -3541,7 +3446,6 @@ L’Autorité de sûreté nucléaire (ASN) assure, au nom de l’État, le contr
 Elle prend en compte les points de vue des « parties prenantes » (citoyens, exploitants) :
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 - en offrant à chacun la possibilité de se faire une opinion sur les risques nucléaires et radiologiques et de participer aux processus de décision ;
 
@@ -3574,7 +3478,6 @@ Elles se structurent dans le cadre de plans d’actions gouvernementaux ou terri
 - le plan séisme Antilles qui a pour objet de réduire la vulnérabilité au risque sismique des populations des Antilles françaises et le cadre d’action pour la prévention du risque sismique (CAPRIS) en métropole ;
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé 105 DPT -->
 
 - le renforcement du contrôle de la sécurité des barrages et ouvrages hydrauliques piloté par le service technique de l’énergie électrique, des grands barrages et de l’hydraulique (STEEGBH) ;
 
@@ -3613,7 +3516,6 @@ L’ADEME est un acteur essentiel de la transition écologique et énergétique.
 Cette modalité de financement a été remplacée à compter de 2018 par une dotation budgétaire du programme 181. Ce choix, en réponse à une préconisation de la Cour des comptes, permet de construire une trajectoire budgétaire crédible pour l’ADEME, propre à assurer le financement des reste-à-payer issus des engagements antérieurs de l’ADEME et à maintenir à un niveau élevé l’action de l’agence en faveur de la transition écologique et solidaire. Ce mode de financement présente également l’avantage d’une plus grande souplesse en termes de trésorerie infra-annuelle, car la TGAP affectée n’était pas perçue par l’agence avant le mois de mai. Enfin, il permet une meilleure lisibilité du budget général et des dépenses publiques afférentes aux politiques publiques dont chaque ministre est chargé de rendre compte au Parlement.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Dans le cadre de la prochaine programmation pluriannuelle de l’énergie, l’ADEME pourra ainsi poursuivre et amplifier la réalisation des objectifs de la loi relative à la transition énergétique pour la croissance verte, du plan climat et de la feuille de route économie circulaire auxquels ses actions contribuent et qui nécessitent des soutiens financiers pour déclencher des modifications sociales et économiques, notamment au travers du fonds chaleur ou du fonds déchets. Ce financement permettra également de garantir les interventions de l’opérateur sur sites et sols pollués et de démarrer les nouveaux fonds d’intervention (air, mobilité, hydrogène).
 
@@ -3645,7 +3547,6 @@ Le programme 190 a pour but de favoriser la recherche dans le développement et 
 L’INERIS a pour mission la prévention des risques que les activités économiques font peser sur la santé, la sécurité des personnes et des biens ainsi que sur l’environnement.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé 107 DPT -->
 
 Les travaux de recherche de l’INERIS comportent une part importante de recherche appliquée, en appui aux politiques publiques, et à l'écoute des besoins de la société et des industriels.
 
@@ -3672,7 +3573,6 @@ Le CSTB s’attache à identifier les risques sanitaires pesant sur les individu
 Les missions de l’ANSES couvrent l’évaluation des risques dans le domaine de l’alimentation, de l’environnement et du travail, en vue d’éclairer les pouvoirs publics dans leur politique sanitaire. Sont notamment prises en compte des thématiques telles que la qualité de l’eau, l’impact des pesticides sur la santé des agriculteurs, la qualité nutritionnelle des aliments, la caractérisation des perturbateurs endocriniens, l’évaluation sanitaire des nanomatériaux ou encore l’intégration des sciences humaines dans la conduite de l’expertise.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 <!-- tableau id=p108-t152 pages=108 -->
 - **Titre** : P111 AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
@@ -3716,7 +3616,6 @@ La contribution du programme 111 à la politique transversale de prévention est
 1 – le financement de conventions d’études et de recherche conclues par l’administration centrale ou les services déconcentrés avec des organismes ayant un rôle d’appui des pouvoirs publics dans le domaine de la santé et la sécurité au travail (organismes certificateurs ou organismes compétents en matière de santé et sécurité).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé 109 DPT -->
 
 <!-- tableau id=p109-t126 pages=109 -->
 | Exécution 2018 › AE | Exécution 2018 › CP | LFI 2019 › AE | LFI 2019 › CP | PLF 2020 › AE | PLF 2020 › CP |
@@ -3755,7 +3654,6 @@ Il s’agit du seul dispositif d’aide aux entreprises et aux branches professi
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: ANNEXES -->
 
 # Prévention en santé
 
@@ -3764,7 +3662,6 @@ Il s’agit du seul dispositif d’aide aux entreprises et aux branches professi
 ### PRÉVENTION EN SANTÉ
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Prévention en santé DPT ANNEXES PLF 2020 -->
 
 ### AUTRES SOURCES DE FINANCEMENT DE LA PRÉVENTION EN SANTÉ
 
@@ -3799,7 +3696,6 @@ Elle est en légère hausse de 1,2 % par rapport à 2017 : la prévention indivi
 La prévention institutionnelle représente environ 93 € par habitant en 2018 et 2,2 % de la dépense courante de santé. Elle ne contribue quasiment pas à la croissance de cet agrégat.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 Prévention en santé ANNEXES 113 DPT -->
 
 Tableau 1 - Estimation des dépenses de prévention institutionnelle
 
@@ -3820,7 +3716,6 @@ La prévention individuelle primaire (50,7 % de la prévention institutionnelle 
 Les actions de la protection maternelle et infantile (PMI) et des centres de planification et d’éducation familiales, ainsi que la médecine scolaire, sont aussi incluses dans la prévention primaire. Enfin, la vaccination organisée représente près de 4,0 % des dépenses de prévention individuelle primaire.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Prévention en santé DPT ANNEXES PLF 2020 -->
 
 Graphique 1 : dépenses de prévention institutionnelle
 
@@ -3851,7 +3746,6 @@ Graphique 2 : dépenses de prévention institutionnelle
 Financement
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 Prévention en santé ANNEXES 115 DPT -->
 
 Sources > DREES, comptes de la santé, à partir de données diverses (DGS, CNAM, CCMSA, RSI, ANSP (ex-INPES), ministère de l’Éducation nationale, ministère de l’Enseignement supérieur et de la Recherche, DGCL, etc.).
 
@@ -3878,7 +3772,6 @@ Le Gouvernement a donc pour objectif de mettre en place une politique de promot
 La SNS a vocation à répondre aux grands défis que rencontre notre système de santé, en particulier les quatre problèmes majeurs identifiés par le rapport du Haut Conseil de santé publique (HCSP) de 2017 [2], à savoir les risques sanitaires liés à l’exposition aux polluants et aux toxiques, l’exposition de la population aux risques
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Prévention en santé DPT ANNEXES PLF 2020 -->
 
 ### infectieux, l’augmentation de la prévalence des maladies chroniques et l’adaptation du système de santé aux nouveaux enjeux démographiques, épidémiologiques et sociétaux.
 
@@ -3905,7 +3798,6 @@ Cette priorité se concrétise au niveau national par la création du premier PN
 Le PNSP s’organise autour d’une approche chronologique (grossesse et 1 000 premiers jours de vie, enfants et jeunes, adultes de 25 à 65 ans, bien vieillir), de manière à intervenir le plus précocement possible et cible certains groupes populationnels en fonction de leurs conditions de vie et de leur état de santé (publics les plus exposés au virus de l’hépatite C, personnes en situation de handicap, personnes âgées isolées ou précaires). Le PNSP bénéficie d’un suivi trimestriel mis en place pour les mesures phares et d’un suivi annuel ou bi-annuel pour les autres mesures via le Comité permanent restreint (CPR) du CIS. Le HCSP est quant à lui en charge de son évaluation.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 Prévention en santé ANNEXES 117 DPT -->
 
 ### Un premier rapport d’évaluation montre la bonne cohérence du PNSP face aux priorités de la SNS et aux objectifs européens de développement durable ainsi que la pertinence de son approche chronologique et multisectorielle.
 
@@ -3936,7 +3828,6 @@ En France, près de la moitié des adultes et 17 % des enfants sont en surpoids 
 Mettant un accent prioritaire sur l’activité physique, l’alimentation et la lutte contre l’obésité, l’édition 2019 du CIS a permis de mettre en lumière des nombreuses actions prises, des résultats marquants et l’annonce de mesures fortes dans les champs que couvre la prévention : nouveaux repères nutritionnels, réduction du sel dans les produits alimentaires dont le pain, création de maisons sport-santé, développement de l’activité physique adaptée, feuille de route obésité, etc.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Prévention en santé DPT ANNEXES PLF 2020 -->
 
 Sur adresse suivante:
 
@@ -3959,7 +3850,6 @@ De même, un rapport relatif au parcours de coordination renforcée santé-accue
 Les stratégies de prévention nationales en matière de santé se sont déployées au niveau régional en 2019 comme le montre la carte suivante sur  les expérimentations régionales en matière de prévention en 2018 et 2019 :
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 Prévention en santé ANNEXES 119 DPT -->
 
 Source : DGS
 
@@ -3972,7 +3862,6 @@ L’expérimentation qui a débuté en 2017-2018 dans deux régions Auvergne-Rh�
 Concernant les dépistages organisés des cancers, en 2018, les ARS et la CNAM ont co-financé respectivement à hauteur de 38 M€ (contre 37, 3 M€ en 2017) le fonctionnement des structures de gestion en charge des programmes de dépistage organisé du cancer qui portent sur le cancer du sein, le cancer colo-rectal et le cancer du col de l’utérus.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Prévention en santé DPT ANNEXES PLF 2020 -->
 
 L’assurance maladie co-finance en effet le fonctionnement de ces structures ainsi que les tests associés à ces dépistages.
 
@@ -4003,7 +3892,6 @@ L’arrêté généralisant ce nouveau programme est paru le 4 mai 2018. Le dép
 La prise de décision en santé publique doit pouvoir intégrer des connaissances fiables et contextualisées (coût et efficacité des actions/programmes en moyenne et en dispersion, qualité et reproductibilité des évaluations, etc.), que ces connaissances soient issues de l’observation et de la surveillance, de la recherche, ou qu’elles proviennent d’une évaluation rigoureuse des actions et programmes déjà mis en œuvre sur le territoire ou de recherches interventionnelles.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 Prévention en santé ANNEXES 121 DPT -->
 
 Si ces connaissances sont aujourd’hui nombreuses, elles restent trop souvent parcellaires, non suffisamment centralisées et finalement d’un accès relativement coûteux (en temps de recherche, de compréhension, de synthèse ainsi qu’en ressources financières pour les acquérir).
 
@@ -4042,7 +3930,6 @@ Créé par le décret n°2016-1671 du 5 décembre 2016 au sein de la CNAM, le Fo
 Ces actions ont vocation à répondre à quatre orientations stratégiques : protéger les jeunes et éviter l’entrée dans le tabagisme, aider les fumeurs à arrêter de fumer, amplifier certaines actions auprès de publics prioritaires, dans une volonté de réduire les inégalités sociales de santé et soutenir la recherche appliquée et l’évaluation des actions de prévention et de prise en charge. Il permet de définir un cadre de financement stratégique qui s’est traduit en 2018 par un plan d’actions formalisé dans l’arrêté interministériel du 18 juin 2018.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Prévention en santé DPT ANNEXES PLF 2020 -->
 
 Deux instances sont chargées de coordonner et d’évaluer l’ensemble des actions financées par le fonds  : le conseil de gestion présidé par le directeur général de la CNAM et un comité technique chargé de préparer les avis soumis au conseil.
 
@@ -4063,7 +3950,6 @@ L’objectif du PNLT est d’amener sur la période 2018-2022 au moins 50 % des 
 Les actions mises en place ont également permis d’accompagner les publics identifiés comme prioritaires dans la lutte contre le tabac : jeunes en situation d’insertion / de vulnérabilité, femmes enceintes, publics socialement défavorisés, personnes souffrant de troubles psychiatriques, personnes souffrant de maladies chroniques, personnes placées sous-main de justice, professionnels de santé.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 Prévention en santé ANNEXES 123 DPT -->
 
 Le fonds a également comporté un volet important de soutien à la recherche sur le tabagisme et l’aide à l’arrêt, piloté par l’Institut national du cancer (INCa) et l’Institut de recherche en santé publique (IRESP) qui permettra de consolider la connaissance dans ces domaines et appuyer les orientations de politique publique dans les années à venir.
 
@@ -4100,7 +3986,6 @@ Dans un contexte de fortes contraintes budgétaires, le FIR vise à redonner aux
 Dans le cadre de la LFSS 2014, un sous-objectif retraçant les dépenses d’assurance maladie relatives au FIR au sein de l’ONDAM a été créé pour permettre un meilleur pilotage et une meilleure visibilité de ce dispositif.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Prévention en santé DPT ANNEXES PLF 2020 -->
 
 ### Dans le cadre de l’article 56 de la LFSS 2015, le fonds voit ses missions restructurées en cinq axes stratégiques :
 
@@ -4149,7 +4034,6 @@ En 2018, les dépenses pour ces actions de la mission 1 du FIR se sont élevées
 Les dépenses de la mission 1 du FIR représentent 16,3 % des crédits comptabilisés sur le FIR.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2020 Prévention en santé ANNEXES 125 DPT -->
 
 La part des dépenses de la mission 1 augmente de 1,9 point entre 2016 et 2018. Les cinq principales actions financées en 2018 ont été les centres gratuits d’information, de dépistage et de diagnostic (91 M€), l’éducation thérapeutique du patient (84 M€), les consultations mémoires (62 M€), les structures assurant la gestion des dépistages organisés des cancers (38 M€) et la promotion de la santé des populations en difficulté (31 M€), soit un total de 306 M€ représentant 52,6 % des dépenses de l’année (581 M€).
 

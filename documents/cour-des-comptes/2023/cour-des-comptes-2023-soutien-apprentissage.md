@@ -30,7 +30,6 @@ errata: []
 ##### JUILLET 2023
 
 <!-- p. 2 -->
-<!-- entete-page: 2 RECENTRER LE SOUTIEN PUBLIC À LA FORMATION PROFESSIONNELLE ET À L’APPRENTISSAGE -->
 
 # SOMMAIRE
 
@@ -45,7 +44,6 @@ errata: []
 ###### 27 RÉFÉRENCES AUX TRAVAUX DE LA COUR DES COMPTES
 
 <!-- p. 3 -->
-<!-- entete-page: COUR DES COMPTES 3 -->
 
 # AVERTISSEMENT
 
@@ -62,7 +60,6 @@ La présente note a été délibérée par la cinquième chambre le 9 juin 2023
 ###### Les publications de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 RECENTRER LE SOUTIEN PUBLIC À LA FORMATION PROFESSIONNELLE ET À L’APPRENTISSAGE -->
 
 # SYNTHÈSE
 
@@ -77,7 +74,6 @@ Compte tenu de ces montants très élevés et de la dynamique de la dépense, se
 La dynamique de la dépense, combinée à des leviers de régulation à portée limitée et des ressources insuffisantes, est à l’origine d’un déficit inédit du système de formation professionnelle et d’apprentissage. En 2022, sans le secours de 4 Md€ de dotations exceptionnelles de l’État complétant les concours bancaires négociés à hauteur de 2,6 Md€, France compétences – l’opérateur créé en 2019 pour réguler et financer le système de formation professionnelle et d’alternance – se serait trouvé en situation de cessation de paiement dès le mois de septembre. Malgré la reprise économique constatée dès le second semestre 2021, les mesures nécessaires à l’équilibre financier du système n’ont pas été prises. Il importe, à court terme, de :
 
 <!-- p. 5 -->
-<!-- entete-page: COUR DES COMPTES 5 -->
 
 - mieux cibler la dépense publique vers des publics prioritaires et pour des actions vraiment utiles à la montée en qualification des actifs ;
 
@@ -88,7 +84,6 @@ La dynamique de la dépense, combinée à des leviers de régulation à portée 
 La Cour des comptes rappelle en annexe les 12 principales recommandations formulées dans ses publications récentes sur la formation professionnelle et l’alternance pour améliorer la qualité de la dépense et le fonctionnement du système.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 RECENTRER LE SOUTIEN PUBLIC À LA FORMATION PROFESSIONNELLE ET À L’APPRENTISSAGE -->
 
 ###### Les chiffres clés en 2022 :
 
@@ -123,7 +118,6 @@ les publics prioritaires et les actions permettant de monter en qualification
 Mettre en place un pilotage stratégique des priorités intégrant l’enjeu de la soutenabilité financière
 
 <!-- p. 7 -->
-<!-- entete-page: COUR DES COMPTES 7 -->
 
 # INTRODUCTION
 
@@ -144,7 +138,6 @@ En premier lieu, le Gouvernement a fait le choix de développer surtout une poli
 - la démocratisation du compte personnel de formation, permettant à chaque actif - grâce à sa facilité d’utilisation - de se former tout au long de sa vie professionnelle.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 RECENTRER LE SOUTIEN PUBLIC À LA FORMATION PROFESSIONNELLE ET À L’APPRENTISSAGE -->
 
 En second lieu, le plan de relance de l’économie engagé en septembre 2020 pour faire face aux conséquences de la crise sanitaire a apporté des ressources nouvelles et, surtout, a fortement augmenté les incitations à recourir à l’alternance avec la mise en place d’aides exceptionnelles à l’embauche dans un contexte de reprise économique.
 
@@ -153,7 +146,6 @@ Au final, notamment en raison de l’investissement dans la formation profession
 En 2021 et 2022, la Cour des comptes a examiné, à travers divers travaux, la transformation du système de formation professionnelle des salariés et d’alternance engagée en 2018 ainsi que ses enjeux financiers (cf. liste des publications en annexe), avant de conduire en 2023 et 2024 une évaluation du plan d’investissement dans les compétences en faveur des personnes en recherche d’emploi. Elle en a tiré des recommandations pour améliorer la qualité de la dépense publique, enjeu insuffisamment pris en compte dans ce champ malgré l’ampleur des moyens consacrés à cette politique prioritaire.
 
 <!-- p. 9 -->
-<!-- entete-page: COUR DES COMPTES 9 -->
 
 #### 1 - LES CONSTATS : UN CADRE RÉNOVÉ EN 2018 SANS STRATÉGIE NATIONALE NI FINANCEMENT ADAPTÉ
 
@@ -182,7 +174,6 @@ Source : d’après Dares (direction de l’animation de la recherche, des étu
 [^193]: 193 000 198 000 205 000 233 000 298 000 315 000
 
 <!-- p. 10 -->
-<!-- entete-page: 10 RECENTRER LE SOUTIEN PUBLIC À LA FORMATION PROFESSIONNELLE ET À L’APPRENTISSAGE -->
 
 ###### Une dynamique de l’apprentissage amplifiée par les aides exceptionnelles à l’embauche
 
@@ -201,7 +192,6 @@ Pour autant, le nouveau système étant peu régulé, la hausse générale du no
 Les jeunes sortant d’une formation par apprentissage présentent de meilleurs taux d’insertion dans l’emploi que les autres jeunes sortant de formation initiale à tous les niveaux de qualification. Mais la valeur ajoutée de l’apprentissage est plus importante pour les jeunes présentant les plus bas niveaux de qualification, qui sont ceux qui rencontrent le plus de difficultés pour accéder à l’emploi.
 
 <!-- p. 11 -->
-<!-- entete-page: COUR DES COMPTES 11 -->
 
 ###### Taux d’emploi comparés à la sortie des études
 
@@ -216,7 +206,6 @@ Pour autant, la très forte progression des entrées en apprentissage est princi
 Sans méconnaître les avantages procurés par l’apprentissage dans l’enseignement supérieur, y compris en termes d’image de cette voie de formation, il serait possible d’aller plus loin dans la réallocation de l’ensemble des moyens publics affectés au financement de l’apprentissage au bénéfice des premiers niveaux de qualification et, plus généralement, des jeunes rencontrant des difficultés d’accès à l’emploi (par exemple en consacrant davantage de moyens aux dispositifs visant à améliorer l’accès à l’apprentissage dans les quartiers prioritaires de la politique de la ville ou les zones de revitalisation rurale).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 RECENTRER LE SOUTIEN PUBLIC À LA FORMATION PROFESSIONNELLE ET À L’APPRENTISSAGE -->
 
 - Les modalités de financement des organismes de formation favorisent le développement de formations tertiaires dans l’enseignement supérieur sans prise en compte des besoins prioritaires de l’économie.
 
@@ -235,7 +224,6 @@ Dans le système de rémunération à l’activité mis en place pour les CFA à
 Les régions disposent cependant chaque année d’une enveloppe spécifique de 138 M€, dont le montant a été fixé par la loi de finances pour 2020, pour compléter le financement du fonctionnement de certains CFA dans une perspective d’aménagement du territoire.
 
 <!-- p. 13 -->
-<!-- entete-page: COUR DES COMPTES 13 -->
 
 ###### 2. Peu de formations qualifiantes financées par un compte personnel de formation en plein essor
 
@@ -258,7 +246,6 @@ Il importe cependant, conformément aux objectifs qui ont présidé à la créat
 Sous les premiers effets des mesures de régulation prises par France compétences et par la Caisse des dépôts et consignations (cf. infra), le coût du CPF pour les finances publiques a diminué, passant de 2,9 Md€ en 2021 à 2,5 Md€ en 2022 (hors abondements).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 RECENTRER LE SOUTIEN PUBLIC À LA FORMATION PROFESSIONNELLE ET À L’APPRENTISSAGE -->
 
 Tel n’est en revanche pas le cas pour l’alternance, dont le coût pour les finances publiques continue à croître. La Cour estime le coût de l’alternance pour les finances publiques à plus de 16,8 Md€ en 2022 (cf. tableau n° 1), en prenant en compte les contrats d’apprentissage, les contrats de professionnalisation et le dispositif de la promotion ou de la reconversion par alternance (dit Pro-A). Il s’agit d’un coût brut pour les finances publiques, dans la mesure où il ne tient pas compte des éventuelles dépenses évitées ou recettes supplémentaires procurées à court ou moyen terme par l’apprentissage. La dépense relève aussi bien du budget de l’État (notamment les aides exceptionnelles à l’embauche versées aux entreprises) que des contributions obligatoires des entreprises
 
@@ -291,7 +278,6 @@ L’apprentissage est de loin le dispositif le plus coûteux de la politique de 
 Nota bene : les subventions exceptionnelles de l’État à France compétences sont considérées comme finançant exclusivement des dépenses relatives à l’apprentissage. Calcul hors allègements généraux de charges sociales et dépenses éventuelles des régions sur ressources propres. Source : Cour des comptes, d’après les données d’exécution du budget de l’État et les données d’exécution prévisionnelle du budget 2022 de France compétences, actualisées au 6 avril 2023
 
 <!-- p. 15 -->
-<!-- entete-page: COUR DES COMPTES 15 -->
 
 - Une progression des dépenses de guichet qui limite les possibilités de financement des autres dispositifs de formation professionnelle
 
@@ -310,7 +296,6 @@ Depuis le 1er janvier 2020, la formation professionnelle des salariés et l’al
 ###### Bien que les difficultés de financement de France compétences aient été identifiées très rapidement, les pouvoirs publics ont jusqu’à présent compté sur des mesures de régulation à la portée limitée et sur des expédients (subventions exceptionnelles et emprunts à court terme de montants élevés) pour éviter à l’opérateur la cessation de paiement et reporter
 
 <!-- p. 16 -->
-<!-- entete-page: 16 RECENTRER LE SOUTIEN PUBLIC À LA FORMATION PROFESSIONNELLE ET À L’APPRENTISSAGE -->
 
 la mise en place d’un financement stable des priorités (cf. tableaux n° 2 et 3). Depuis 2020, les budgets ont été votés chaque année avec un déséquilibre conséquent, qui s’est accru en cours de gestion.
 
@@ -343,7 +328,6 @@ Privilégiant une montée en puissance rapide et massive de l’apprentissage et
 Comme l’illustre l’exécution 2022 du budget de France compétences, les contributions obligatoires des entreprises suffisent à peine à financer l’alternance, alors que ce poste de dépense ne représente qu’un peu moins des deux tiers des emplois (cf. graphique suivant) ; malgré 4 Md€ de subventions exceptionnelles de l’État, l’opérateur était en déficit de 1,6 Md€ en 2022.
 
 <!-- p. 17 -->
-<!-- entete-page: COUR DES COMPTES 17 -->
 
 ###### Graphique n° 2 : exécution du budget 2022 de France compétences
 
@@ -396,7 +380,6 @@ susceptible de lui verser,  France compétences négocie un montant de concours 
 Ce choix fait par l’État pour son opérateur est d’autant moins rationnel sur le plan des finances publiques que les objectifs ambitieux fixés au développement de l’apprentissage devraient encore accroître l’écart entre les charges et les produits de France compétences.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 RECENTRER LE SOUTIEN PUBLIC À LA FORMATION PROFESSIONNELLE ET À L’APPRENTISSAGE -->
 
 #### 2 - LES LEVIERS D’ACTION : AGIR PLUS RÉSOLUMENT POUR AMÉLIORER LA QUALITÉ DE LA DÉPENSE ET ADAPTER LE FINANCEMENT AUX ENJEUX
 
@@ -419,7 +402,6 @@ S’agissant du compte personnel de formation, il importe de prendre les disposi
 Une partie importante des formations aujourd’hui financées via le CPF n’a pas de visée qualifiante. En effet, nombre de formations achetées ne débouchent ni sur un diplôme, ni sur un titre professionnel, comme les formations bureautiques ou linguistiques, ou encore les habilitations électriques inscrites au répertoire spécifique. Elles sont certes utiles pour exercer une activité professionnelle, mais ne constituent pas la reconnaissance des compétences nécessaires à l’exercice d’un métier. En outre, la loi a rendu éligible au financement par le CPF la préparation du permis de conduire de catégorie B, les formations destinées aux créateurs et repreneurs d’entreprise, le bilan de compétences et la validation des acquis de l’expérience (VAE). Une progression rapide de la part occupée par les certifications inscrites au répertoire national des certifications professionnelles, telles que les diplômes et les titres professionnels, dans les achats de formations au titre du CPF est nécessaire pour redonner sa finalité première à ce dispositif. Un resserrement du champ des formations éligibles au CPF devrait être envisagé à cette fin.
 
 <!-- p. 19 -->
-<!-- entete-page: COUR DES COMPTES 19 -->
 
 La montée en puissance du cofinancement par les entreprises des formations achetées via le CPF pourrait aider à recentrer celui-ci sur des formations, plus coûteuses car de plus longue durée, permettant aux salariés d’acquérir de nouvelles qualifications. Pourraient également y contribuer un recours plus important des salariés au conseil en évolution professionnelle, qui pâtit encore d’un défaut de notoriété, ainsi qu’un reste à charge allégé pour les formations qualifiantes et une organisation alternative du financement du permis de conduire. Le conseil en évolution professionnelle permettrait de limiter les achats d’impulsion et de s’assurer de la motivation des stagiaires. En effet, selon une étude sur les usages du compte personnel de formation conduite par France compétences et par la Dares et publiée en février 2023, 32 % seulement des formations engagées débouchent sur l’obtention effective d’une certification.
 
@@ -440,7 +422,6 @@ La régulation de l’offre de formation repose principalement sur deux leviers 
 La nouvelle procédure d’enregistrement des certifications professionnelles mise en place avec la réforme de 2018 est plus exigeante. Elle a notamment permis à partir de la fin de l’année 2021 de ne pas renouveler nombre de certifications inscrites au répertoire spécifique arrivées à échéance dont l’utilité n’était pas démontrée. Ce resserrement des formations éligibles au CPF a notamment porté sur les langues, l’informatique, la bureautique et l’accompagnement à la création ou la reprise d’entreprise.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 RECENTRER LE SOUTIEN PUBLIC À LA FORMATION PROFESSIONNELLE ET À L’APPRENTISSAGE -->
 
 Entre 2019 et 2022, cette nouvelle exigence de qualité a eu pour conséquence un taux de rejet des dossiers de 49 % pour les certifications les plus qualifiantes (celles inscrites au répertoire national des certifications professionnelles) et de 80 % pour celles inscrites au répertoire spécifique, conduisant à une baisse significative du nombre de certifications professionnelles enregistrées, qui est passé de 2 200 au 1er  janvier  2019 (hors certifications des ministères) à 1 800 fin 2022. Sous l’effet combiné de la démarche Qualiopi et du resserrement des formations éligibles, le nombre d’organismes de formation inscrits sur la plateforme Mon compte formation a également baissé, pour se stabiliser vers 16 000.
 
@@ -465,7 +446,6 @@ Le cadre est certes devenu plus exigeant en 2022, mais la démarche qualité pr�
 Face à un nombre très élevé d’organismes de formation de toute taille, une très grande capacité d’adaptation de l’offre de formation pour capter la manne financière et l’existence de fraudes organisées, la déconnexion du contrôle qualité et de la lutte contre la fraude est une faiblesse qui doit être corrigée en renforçant les exigences, tant en ce qui concerne la délivrance du label Qualiopi que la responsabilité des organismes financeurs en matière de contrôle. La première vague de certifications Qualiopi a en effet montré que les failles du système pouvaient faciliter la fraude.
 
 <!-- p. 21 -->
-<!-- entete-page: COUR DES COMPTES 21 -->
 
 À l’issue des travaux de la Cour, le ministère chargé du travail considère désormais « qu’il est en effet nécessaire d’adapter les textes règlementaires liés à la certification qualité des organismes de formation […] dans une logique d’amélioration continue de la qualité de l’offre et de contribution à la lutte contre la fraude ». La révision de deux arrêtés du 6 juin 2019 a été engagée à cet effet : un arrêté du 31 mai 2023 sur la certification qualité des organismes de formation a été publié le 8 juin dernier et d’autres évolutions réglementaires sont encore à venir. Le ministère rappelle également que la loi du 19 décembre 2022 visant à lutter contre la fraude au compte personnel de formation et à interdire le démarchage de ses titulaires prévoit désormais l’obligation pour les organismes sous-traitants de détenir la certification qualité lorsqu’ils interviennent dans le cadre de formations financées par le CPF.
 
@@ -482,7 +462,6 @@ La lutte contre la fraude a été renforcée seulement fin 2022, notamment avec 
 La lutte contre la fraude dans le champ de la formation professionnelle souffre encore de trois lacunes majeures : l’enchevêtrement des responsabilités entre les différents organismes financeurs et l’État, un défaut de pilotage et de coordination des actions de lutte contre la fraude par l’État, une inadaptation des moyens et des processus au regard des enjeux.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 RECENTRER LE SOUTIEN PUBLIC À LA FORMATION PROFESSIONNELLE ET À L’APPRENTISSAGE -->
 
 Le ministère chargé du travail a indiqué avoir engagé des travaux pour améliorer l’efficacité des contrôles et mettre en place une coordination des différents types de contrôles que sont susceptibles de subir les organismes de formation : audits de certification visant à obtenir le label Qualiopi, contrôles opérés par les financeurs institutionnels (comme les opérateurs de compétences ou la Caisse des dépôts et consignations) destinés à s’assurer de la réalité de la prestation financée (dits « contrôles de service fait ») ou de la qualité des actions de formation dispensées par un organisme de formation ou encore contrôles administratifs et financiers conduits par les services déconcentrés de l’État.
 
@@ -507,7 +486,6 @@ Les acteurs économiques ont certes besoin de visibilité, mais la bonne gestion
 - tenant compte d’une conjoncture économique plus favorable que prévu dès le second semestre 2021. Il n’y avait ainsi pas lieu de prolonger les aides exceptionnelles à l’embauche d’alternants, telles que mises en place à l’été 2020, jusqu’à la fin de l’année 2022.
 
 <!-- p. 23 -->
-<!-- entete-page: COUR DES COMPTES 23 -->
 
 Pour pouvoir les adapter rapidement si nécessaire, il importe de disposer de données et d’évaluations in itinere et ex post sur l’impact des dispositifs les plus coûteux. Or, la première enquête sur le CPF n’a été publiée par le ministère chargé du travail qu’en février 2023 et aucune analyse coûts-bénéfices des aides à l’embauche d’apprentis n’a été publiée à ce jour par le ministère, malgré leur coût pour les finances publiques.
 
@@ -552,7 +530,6 @@ Il importe aussi de mettre en place un cadre permettant à l’État et aux part
 Il s’agit notamment de remédier aux points faibles de la réforme de 2018 (réorientation des financements vers les formations les plus utiles, facilitation des transitions professionnelles, lutte contre la fraude, soutenabilité financière, notamment). La complète sortie de la période de crise doit aussi être organisée en statuant, à partir d’une analyse documentée, sur l’avenir du FNE-Formation à moyen terme et sur celle des aides à l’embauche d’apprentis qui, bien qu’elles aient été revues au 1er janvier 2023, conservent un caractère exceptionnellement favorable au regard des aides en vigueur avant la crise.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 RECENTRER LE SOUTIEN PUBLIC À LA FORMATION PROFESSIONNELLE ET À L’APPRENTISSAGE -->
 
 L’État doit également mieux articuler les financements qu’il gère directement avec le système mis en place en 2018. Des objectifs stratégiques tels que ceux définis dans le cadre de France 2030 n’irriguent pas suffisamment les politiques publiques dans le champ de la formation professionnelle.
 
@@ -573,7 +550,6 @@ Il s’agit désormais de faire converger les niveaux de financement vers les co
 ###### Fin juin 2022, le ministère du travail, du plein emploi et de l’insertion a annoncé une baisse des niveaux de prise en charge des contrats
 
 <!-- p. 25 -->
-<!-- entete-page: COUR DES COMPTES 25 -->
 
 d’apprentissage en deux temps  : - 5  % en moyenne au 1er septembre 2022 et - 5 % au 1er avril 2023. Toutefois, la diminution prévue au 1er septembre a été en partie reportée au 1er novembre pour permettre à France compétences de revoir ses propositions dans un sens plus acceptable pour les branches professionnelles les plus affectées et l’entrée en vigueur de celle prévue pour le printemps 2023 a été reportée au 1er juillet, puis au 1er septembre. Au surplus, selon le ministère, la baisse des niveaux de prise en charge intervenue au 1er septembre et au 1er novembre 2022 n’aurait pour effet de faire baisser le coût total de ceux-ci que de 210 M€ au maximum, soit une baisse de 2,7 % pour le budget de France compétences sur le financement des contrats d’apprentissage. L’impact de cette première étape est décevant et souligne la nécessité d’agir à la fois sur les dépenses et sur les recettes pour définir une trajectoire financière soutenable de France compétences.
 
@@ -592,7 +568,6 @@ Quels que soient la portée des mesures de régulation et l’ajustement des niv
 En réponse à la Cour, sur la question de l’équilibre financier du système de formation professionnelle et d’alternance, le ministère chargé du travail se contente d’évoquer une mission d’inspection - qui n’est pas encore engagée -, portant sur l’évaluation de la convention d’objectifs et de performance 2020-2022 de France compétences et sur la préparation de la suivante, ce qui laisse penser que les mesures nécessaires risquent de ne pas intervenir dès la loi de finances pour 2024.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 RECENTRER LE SOUTIEN PUBLIC À LA FORMATION PROFESSIONNELLE ET À L’APPRENTISSAGE -->
 
 # CONCLUSION
 
@@ -605,7 +580,6 @@ Il convient enfin de consolider la situation, encore fragile, de France compéte
 En effet, la combinaison atypique d’une libéralisation poussée du système et d’un soutien financier public massif est difficilement soutenable, particulièrement dans un contexte marqué par la nécessité de redresser les finances publiques. La conjoncture économique actuelle, le taux de chômage et les tensions de recrutement sur le marché du travail invitent à redimensionner le soutien de l’État à la baisse et à mieux le cibler.
 
 <!-- p. 27 -->
-<!-- entete-page: COUR DES COMPTES 27 -->
 
 # RÉFÉRENCES AUX TRAVAUX
 
@@ -638,7 +612,6 @@ En effet, la combinaison atypique d’une libéralisation poussée du système e
 - « définir une stratégie nationale de l’alternance identifiant les objectifs prioritaires de développement et en déduire la stratégie de financement correspondante » (ministère du travail, du plein emploi et de l’insertion, ministère de l’éducation nationale et de la jeunesse, ministère de l’enseignement supérieur et de la recherche, ministère de l’agriculture et de la souveraineté alimentaire, ministère délégué chargé des comptes publics) ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 RECENTRER LE SOUTIEN PUBLIC À LA FORMATION PROFESSIONNELLE ET À L’APPRENTISSAGE -->
 
 - « mieux associer les partenaires sociaux à la définition d’objectifs stratégiques nationaux en matière de formation professionnelle » (ministère du travail, du plein emploi et de l’insertion) ;
 
@@ -655,7 +628,6 @@ En effet, la combinaison atypique d’une libéralisation poussée du système e
 - « mieux prendre en compte la lutte contre la fraude dans la certification et le contrôle qualité en renforçant, de manière formalisée, les exigences vis-à-vis du Cofrac, des organismes certificateurs et des financeurs institutionnels ; en tirer un bilan d’ensemble en 2024 » (ministère du travail, du plein emploi et de l’insertion) ;
 
 <!-- p. 29 -->
-<!-- entete-page: COUR DES COMPTES 29 -->
 
 - les actions directes sur la maîtrise de la dépense :
 

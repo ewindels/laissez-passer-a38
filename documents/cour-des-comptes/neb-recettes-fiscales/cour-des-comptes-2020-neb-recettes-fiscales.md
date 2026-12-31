@@ -30,7 +30,6 @@ errata: []
 # 2020
 
 <!-- p. 3 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 3 -->
 
 ## Recettes fiscales de l’État
 
@@ -58,7 +57,6 @@ TICPE (3 %) Taxe sur la valeur ajoutée (44 %)
 Autres recettes fiscales nettes (10 %)
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -79,12 +77,10 @@ Les impôts indirects (TVA et TICPE) ont été particulièrement touchés par la
 Face à la crise, l’administration fiscale a accordé des reports de paiement d’impôts aux entreprises (3 Md€ à l’occasion du premier confinement). La capacité de moduler les acomptes d’impôt sur les sociétés a, par ailleurs, été étendue. Les services gestionnaires de l’impôt ont également accéléré le traitement des remboursements de créances fiscales des entreprises (environ 14 Md€ pour la TVA et l’IS) et allégé les contrôles en les ciblant sur les cas présentant une anomalie manifeste ou une présomption de fraude.
 
 <!-- p. 5 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 5 -->
 
 La Cour renouvelle une recommandation sur la présentation des mesures fiscales nouvelles en la reformulant et présente une recommandation nouvelle sur le rattachement des fractions de TICPE.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # RECOMMANDATION
 
@@ -93,7 +89,6 @@ La Cour renouvelle une recommandation sur la présentation des mesures fiscales 
 #### Recommandation n°2 (direction du Budget) : faire figurer le détail des mesures nouvelles de l’année écoulée dans une annexe au projet de loi de règlement (recommandation reformulée).
 
 <!-- p. 7 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 7 -->
 
 ## Sommaire
 
@@ -112,7 +107,6 @@ Introduction ...................................................................
 ###### 3.1 Le suivi des recommandations formulées au titre de la gestion 2019 ...................................................................................... 32 3.2 Les recommandations formulées au titre de 2020 ................ 32
 
 <!-- p. 9 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 9 -->
 
 ## Introduction
 
@@ -129,7 +123,6 @@ L’administration a mis en œuvre les deux recommandations formulées par la Co
 [^1]: 1 Cette note analyse les recettes fiscales nettes du budget général de l’État. Elles se calculent par différence entre les recettes fiscales brutes (407,0 Md€ en 2020) et les remboursements et dégrèvements (151,0 Md€ en 2020). Cette note analyse uniquement la prévision et l’exécution des recettes fiscales nettes : d’une part, elles ont plus de sens du point de vue économique que les recettes brutes et, d’autre part, les remboursements et dégrèvements font l’objet d’une note d’analyse spécifique. Sauf indication contraire, dans le cas des impôts partagés (TVA et TICPE), les chiffres et évolutions analysés portent sur la seule part affectée à l’État.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # 1 UN FORT IMPACT DE LA CRISE SANITAIRE SUR LES RECETTES FISCALES
 
@@ -164,7 +157,6 @@ Au cours du premier semestre, trois lois de finances rectificatives ont conduit 
 [^2]: 2 Loi du 23 mars 2020, loi du 25 avril 2020, loi du 30 juillet 2020, loi du 30 novembre 2020.
 
 <!-- p. 11 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 11 -->
 
 La moins-value de recettes fiscales par rapport à la LFI a atteint 37,0 M€ et le recul par rapport à 2019 s’est élevé à 25,3 Md€.
 
@@ -181,7 +173,6 @@ Les ajustements successifs de prévision de recette d’impôt sur les société
 [^3]: 3 La croissance du PIB utilisée dans cette note est relative à celle du PIB en valeur établi aux prix courants. C’est cette notion qui est traditionnellement utilisée dans les calculs d’élasticité.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t267 pages=12 -->
 - **Titre** : Tableau n° 2 :  évaluations successives des recettes fiscales nettes (Md€)
@@ -205,7 +196,6 @@ Sans méconnaître le contexte d’incertitude qui a prévalu tout au long de l�
 [^4]: 4 Le texte a été déposé à l’Assemblée nationale le 10 juin 2020 et la loi promulguée au journal officiel le 31 juillet 2020. 5 Cour des comptes, Rapport public thématique, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, novembre 2020, 159 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 13 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 13 -->
 
 ### 1.2 Des recettes fiscales en fort recul en raison de la crise sanitaire
 
@@ -230,7 +220,6 @@ L’ensemble des reports effectivement mobilisés par les entreprises a atteint 
 [^6]: 6 Selon les règles générales, les entreprises doivent verser un premier acompte égal à 25 % de l’IS de l’année (N-2) et les trois autres de 25 % de l’IS de l’année (N-1). Elles peuvent réduire le montant des acomptes en cas d’anticipation de la diminution du bénéfice ou cesser de payer dès lors qu’elles ont versé le montant total de l’IS de l’exercice en cours (sans marge d’erreur).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Si les services fiscaux ont accordé des délais aux entreprises, ils ont aussi anticipé le remboursement de leurs créances. Ainsi, les services ont accéléré les restitutions des crédits d’impôts à l’IS et des crédits de TVA. Les contrôles préalables aux remboursements ont été allégés et ciblés sur les cas présentant une anomalie manifeste ou une présomption de fraude.
 
@@ -266,7 +255,6 @@ Dans le même temps, la crise a perturbé le fonctionnement des services fiscaux
 [^7]: 7 Source : rapport économique, social et financier annexé au PLF pour 2021. 8 Décret 2020-665 du 2 juin 2020.
 
 <!-- p. 15 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 15 -->
 
 # 2 UN RECUL DE 25 MD€ DES RECETTES FISCALES NETTES PAR RAPPORT À 2019
 
@@ -355,7 +343,6 @@ L’évolution des recettes fiscales nettes au cours d’une année se décompos
 - les mesures nouvelles, qu’il s’agisse de mesures d’allégement ou d’alourdissements fiscaux, de mesures de périmètre ou bien encore de décalages comptables.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### 2.1 Un recul spontané des recettes fiscales plus rapide que celui du PIB en 2020
 
@@ -393,7 +380,6 @@ Si les recettes fiscales nettes ont reculé de 25,3 Md€, une petite fraction d
 À l’exception notable de l’effet de la suppression du CICE (11,1 Md€) et de l’élargissement de l’assiette de l’IS et de l’IR (majorant leur produit de 5,9 Md€) faisant suite au renforcement des allégements généraux accordés en substitution du CICE, la grande majorité des mesures nouvelles a pesé sur les recettes de 2020.
 
 <!-- p. 17 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 17 -->
 
 En particulier les baisses d’impôts accordées aux ménages (réforme du barème de l’IR pour 5 Md€ et dernière tranche de la suppression de la taxe d’habitation sur les résidences principales pour 3,7 Md€9) ont minoré les recettes fiscales de l’État. Celles-ci ont également été affectées par les transferts de recettes fiscales aux autres sous-secteurs des administrations publiques.
 
@@ -426,7 +412,6 @@ Source : ministère de l’économie, des finances et de la relance, calculs Cou
 [^9]: 9 La réduction (le dégrèvement) de la taxe d’habitation représente un coût pour l’État puisque ce dernier compense la perte de recettes aux collectivités territoriales. Dans le budget de l’État, ce versement est comptabilisé en déduction des « autres recettes fiscales nettes » (cf. infra).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 L’IS (-27,9 %) et la TICPE (- 18,2 %) sont les deux impôts qui reculent spontanément le plus.
 
@@ -454,7 +439,6 @@ La TVA a reculé spontanément globalement au même rythme que le PIB durant les
 En revanche, le recul spontané de la TICPE a été beaucoup plus fort en 2020 (- 18,2 %) qu’en 2009 (- 0,8 %). Cela peut s’expliquer notamment par deux effets. D’une part, alors que les contraintes sanitaires et notamment les périodes de confinement ont eu un fort impact sur les déplacements professionnels et la consommation de carburant, le télétravail a permis de limiter les pertes d’activité. D’autre part, la réduction de certains déplacements (réunions familiales, loisirs) a également contribué à réduire la consommation de carburant sans que cela ait un impact direct sur le produit intérieur brut.
 
 <!-- p. 19 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 19 -->
 
 Soutenu par les mesures de maintien du pouvoir d’achat, l’IR a progressé spontanément (+ 1,4 %).
 
@@ -485,7 +469,6 @@ Source : ministère de l’économie, des finances et de la relance
 Première recette fiscale de l’État, la TVA a reculé en lien avec la contraction de l’activité en 2020. La recette, de 129,0 Md€ en 2019, a atteint 113,8 Md€ en 2020, soit un recul de 15,2 Md€. Toutefois, cette recette a été très fortement affectée par l’attribution d’une fraction supplémentaire (6,6 Md€) à la sécurité sociale. Ce transfert réduit encore la part du produit de cet impôt affecté à l’État (69,7 %).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t265 pages=20 -->
 - **Titre** : Tableau n° 5 :  partage des recettes de TVA nette
@@ -507,7 +490,6 @@ En neutralisant les mesures nouvelles et de transfert de TVA, le repli spontané
 [^10]: 10 L’agence nationale de la santé publique (ANSP) et l’agence nationale de sécurité du médicament et des produits de santé (ANSM). 11 Le taux de TVA affecté à la sécurité sociale pour une année N s’applique aux encaissements de février de l’année N à janvier de l’année suivante. La forte majoration du taux en vigueur pour l’année 2019 est donc perceptible sur les encaissements de TVA de février 2019 à janvier 2020. 12 En comptabilité nationale, le recul spontané est plus fort (- 7,2 %), soit un rythme proche de la variation des emplois taxables (- 6,9 %). La comptabilité nationale rattache à l’année N les recettes dont le fait générateur est la consommation ou l’investissement de l’année N.
 
 <!-- p. 21 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 21 -->
 
 <!-- tableau id=p021-t204 pages=21 -->
 - **Titre** : Tableau n° 6 :  mesures nouvelles et de transfert relatives à la TVA en 2020 (Md€)
@@ -555,7 +537,6 @@ Source : ministère de l’économie, des finances et de la relance
 [^13]: 13 Ce chiffre ainsi que ceux qui suivent est calculé en variation par rapport au même mois de l’année précédente.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 La coexistence d’une TVA collectée qui baisse et de restitutions de crédits de TVA qui progressent s’explique par trois raisons :
 
@@ -602,7 +583,6 @@ Source : DGFiP ; Nota bene : la valeur 2020 est provisoire.
 Alors qu’il s’établissait à 11,3 Md€ en 2019, le produit de la TICPE affecté au budget de l’État a chuté de 4,5 Md€ pour atteindre 6,9 Md€. Plus de la moitié de cette baisse s’explique par des mesures nouvelles et de transfert.
 
 <!-- p. 23 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 23 -->
 
 <!-- tableau id=p023-t204 pages=23 -->
 - **Titre** : Tableau n° 7 :  mesures nouvelles et de transfert de TICPE en 2020 (Md€)
@@ -628,7 +608,6 @@ Recommandation n°1 (DGDDI, DGFiP) : rattacher budgétairement à l’année N l
 [^14]: 14 Une fraction régionalisée de TICPE est une part de l’impôt qui présente des taux distincts par région et pour laquelle le produit de TICPE attribué à une région est assis sur ses consommations régionales de carburant. Au contraire, le produit de fractions non régionalisées pour lesquelles il n’existe qu’un taux fixe est assis sur les consommations nationale de carburant.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La chute du produit net de TICPE s’explique par la conjugaison d’un repli de l’impôt brut recouvré par la DGDDI (- 14,6 %) et d’une croissance des remboursements et dégrèvements (+ 7,3 %) portée par le passage d’un versement semestriel à un versement trimestriel des remboursements de TICPE aux transporteurs routiers.
 
@@ -683,7 +662,6 @@ Source : ministère de l’économie, des finances et de la relance
 L’IS a progressé de 2,8 M€ en 2020 pour s’établir à 36,3 Md€, mais cette progression est due à un ensemble de mesures nouvelles d’un montant de 12,2 Md€.
 
 <!-- p. 25 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 25 -->
 
 <!-- tableau id=p025-t192 pages=25 -->
 - **Titre** : Tableau n° 8 :  mesures nouvelles à l’impôt sur les sociétés (Md€)
@@ -708,7 +686,6 @@ Les mesures nouvelles ont soutenu le solde élevé au regard de ses valeurs pass
 [^15]: 15 Donnée provisoire.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### recettes du solde de l’IS (Md€)
 
@@ -765,7 +742,6 @@ Mars Juin Sept Dec
 Source : ministère de l’économie, des finances et de la relance
 
 <!-- p. 27 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 27 -->
 
 En revanche, les acomptes versés en décembre 2020 ont baissé fortement en raison de la chute du cinquième acompte.
 
@@ -806,7 +782,6 @@ Une fois l’effet de ces mesures nouvelles neutralisé, l’impôt recule de 9,
 D’autres impôts, de rendement plus modeste, que l’IS, la TVA et la TICPE ont également fortement reculé en 2020 suite à la crise sanitaire et la contraction de l’activité.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t214 pages=28 -->
 - **Titre** : Tableau n° 9 :  impôts dont le produit brut a été touché par la crise sanitaire (en Md€ sauf indication contraire)
@@ -833,7 +808,6 @@ La forte progression, entre 2019 et 2020, des remboursements dans le cadre des c
 [^16]: 16 Cf page 17 de la note d’exécution budgétaire de 2019 de la mission Remboursements et dégrèvements, disponible sur www.ccomptes.fr, pour une description détaillée. 17 Agrégat rassemblant tous les impôts hors la TVA, l’IS, l’IR et la TICPE.
 
 <!-- p. 29 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 29 -->
 
 Au total, les autres recettes fiscales nettes19 ont reculé de 10,8 Md€.
 
@@ -861,7 +835,6 @@ Le produit de l’impôt sur le revenu a progressé de 2,3 Md€ par rapport à 
 [^18]: 18 Cet agrégat rassemble des remboursements et dégrèvements des impôts d’État sauf ceux relatifs à la TVA, l’IS, l’IR et la TICPE. 19 Agrégat rassemblant tous les impôts nets des remboursements et dégrèvements hors la TVA nette, l’IS net, l’IR net et la TICPE net.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t192 pages=30 -->
 - **Titre** : Tableau n° 11 :  mesures nouvelles relatives à l’IR net en 2020 (Md€)
@@ -894,7 +867,6 @@ Le maintien d’une croissance spontanée de l’IR en dépit de la crise s’ex
 [^20]: 20 Avec un plafonnement du gain pour les ménages relevant de la deuxième tranche et une neutralisation de la baisse pour les ménages les plus aisés.
 
 <!-- p. 31 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 31 -->
 
 #### 2.3.2 Des impôts assis sur le capital insensibles à la crise
 
@@ -916,7 +888,6 @@ S’ils n’ont pas nécessairement été stables en 2020, d’autres impôts, a
 L’impôt sur la fortune immobilière, assis sur la valeur des biens immobiliers des assujettis au 1er janvier 2020 n’a, ainsi, que peu varié tandis que les droits de mutation à titre gratuit (donations et successions) assis sur la valeur du capital transmis ont varié mais pour des raisons indépendantes de la crise. La croissance des droits de succession (0,3 Md€) a été freinée par la réforme des crédits de paiement accordés par l’État (- 0,3 Md€) mais soutenue par la surmortalité observée en 2020 en raison de la pandémie de Covid 19. Le prélèvement de solidarité assis sur les revenus et plus-values du capital a, pour sa part, légèrement progressé.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 # 3 LES RECOMMANDATIONS DE LA COUR
 
@@ -941,7 +912,6 @@ Recommandation n°1 (DGDDI, DGFiP) : rattacher budgétairement à l’année N l
 Recommandation n°2 (direction du Budget) : Faire figurer le détail des mesures nouvelles de l’année écoulée dans une annexe au projet de loi de règlement (recommandation reformulée).
 
 <!-- p. 33 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 33 -->
 
 #### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

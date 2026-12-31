@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Services nationaux de transport conventionnés de voyageurs
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS DE VOYAGEURS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Services nationaux de transport conventionnés de voyageurs Mission PRÉSENTATION DU COMPTE PLR 2012 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -124,7 +121,6 @@ b) les contributions liées au matériel roulant des services nationaux de trans
 c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études et de missions de conseil juridique, financier ou technique directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice des services nationaux de transport conventionnés de voyageurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 Services nationaux de transport conventionnés de voyageurs ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -144,7 +140,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Services nationaux de transport conventionnés de voyageurs Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -165,7 +160,6 @@ Le taux de la contribution de solidarité territoriale fixé en 2012 a conduit �
 L’arrêté du 13 novembre 2012 portant ouverture de crédits du ministre délégué auprès du ministre de l’économie et des finances, chargé du budget a majoré de 45 M€ les crédits pour l’année 2012 du programme 785 « Exploitation des services nationaux de transport conventionnés », tant en autorisations d’engagement qu’en crédits de paiement.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -189,7 +183,6 @@ L’arrêté du 13 novembre 2012 portant ouverture de crédits du ministre dél�
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Services nationaux de transport conventionnés de voyageurs Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -206,7 +199,6 @@ L’arrêté du 13 novembre 2012 portant ouverture de crédits du ministre dél�
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -220,7 +212,6 @@ L’arrêté du 13 novembre 2012 portant ouverture de crédits du ministre dél�
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 785 -->
 
 # Exploitation des services nationaux de transport conventionnés
 
@@ -238,7 +229,6 @@ L’arrêté du 13 novembre 2012 portant ouverture de crédits du ministre dél�
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Exploitation des services nationaux de transport conventionnés Programme n° 785 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -267,7 +257,6 @@ Dans le contexte de mise en œuvre du règlement européen n° 1370/2007 du 23 o
 ### qui a été une occasion pour l’État et la SNCF de clarifier davantage les missions TET et TER et d’optimiser la
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 Exploitation des services nationaux de transport conventionnés RAPPORT ANNUEL DE PERFORMANCES Programme n° 785 17 -->
 
 lisibilité commerciale pour les voyageurs pour des lignes telles que Paris-Orléans-Tours, Paris-Amiens-Boulogne, Quimper-Nantes-Bordeaux-Toulouse ou Hendaye-Toulouse. D’autre part, le comité de suivi de la convention qui constitue une instance de consultation pour diagnostiquer les problèmes de qualité de service et proposer, le cas échéant, des pistes d’amélioration a été réuni, pour la deuxième fois, le 22 février 2012. Il regroupe notamment des représentants nationaux des collectivités territoriales et des fédérations d’usagers. L’année 2012 a également été marquée par la signature de différents avenants à la convention TET, afin notamment de mettre en conformité les annexes de la convention avec les évolutions de desserte et d’améliorer le suivi de la qualité de service. Les modalités de bonus-malus de la convention ont été modifiées pour intégrer le suivi de la ponctualité des trains de nuit en plus de celle des trains de jour et pour définir les modalités de suivi de la qualité offerte par la SNCF en matière de confort et d’information aux voyageurs. Celles-ci reposent sur des enquêtes de satisfaction auprès des voyageurs. Ces nouvelles modalités ont pu être prises en compte également pour le suivi de la qualité de service à compter de 2011. Enfin, l’année 2012 a été marquée par la réception et l’analyse de la première facture définitive établie par la SNCF au titre de l’exploitation des trains d’équilibre du territoire pour l’année 2011. Ce premier exercice d’analyse du décompte a été l’occasion d’établir les modalités de contrôle ainsi que la liste des justificatifs à fournir par la SNCF. Ce travail a également permis de confirmer les grands principes de fonctionnement de la maquette financière de la convention établie par les deux parties. L’analyse de la facture 2011 associée à celle du devis 2012 transmis par la SNCF le 31 octobre 2011 a cependant mis en valeur la nécessité de procéder à certains ajustements, et notamment de réviser le montant prévisionnel des charges facturées au réel. C’est ce qui explique le relèvement de 280 à 325 M€ du montant prévisionnel de la compensation au titre de l’exercice 2012, dont les conséquences trouvent leur traduction budgétaire dans le présent rapport annuel de performances. La facture définitive établie au titre de l’exploitation 2012 sera transmise par la SNCF au plus tard le 30 avril 2013. Ainsi, la signature de la convention a non seulement permis de trouver une solution pérenne pour assurer l’équilibre économique des trains d’équilibre du territoire mais a également permis à l’État d’assurer un suivi renforcé de la qualité de service offert par la SNCF aux voyageurs sur ces lignes tout en veillant à l’optimisation de la compensation versée à la SNCF. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -283,7 +272,6 @@ lisibilité commerciale pour les voyageurs pour des lignes telles que Paris-Orl�
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -340,14 +328,12 @@ La convention ayant été signée le 13 décembre 2010, l’indicateur « taux d
 Par ailleurs, à la suite de la transmission du bilan d’activité de la SNCF relatif à l’exploitation des TET en 2011 à la fin du mois de mai 2012, l’autorité organisatrice des TET a pu disposer des données définitives lui permettant d’établir la valeur de l’indicateur pour l’année 2011, ainsi que cela avait été annoncé dans le RAP 2011. Ceci explique l’écart constaté entre la réalisation 2011 présentée en RAP 2011 et celle inscrite dans le RAP 2012.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 19 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Pour l’année 2012, sur la base du nombre de trains-kilomètres transmis par la SNCF, la contribution à l’exploitation ramenée aux véhicules-kilomètres est estimée en première évaluation à 5,91 €/véhicules-km. Cette valeur sera définitivement établie une fois la facture pour l’exploitation des trains d’équilibre du territoire transmise par la SNCF à l’autorité organisatrice, soit au plus tard au 30 avril 2013. La légère augmentation de l’indicateur par rapport à la prévision mi-2012 s’explique à ce stade par une moindre réalisation de trains-kilomètres en 2012 au regard de ceux estimés par la SNCF, du fait notamment des travaux de maintenance du réseau ferré national qui ont impliqué des suppressions de trains. La dégradation de l’indicateur entre les années 2011 et 2012 s’explique par les augmentations successives du besoin de compensation au titre de l’exploitation des trains d’équilibre du territoire et plus particulièrement du déficit d’exploitation porté par le programme 785. La révision à la hausse de la compensation résulte, d’une part, de l’augmentation des péages d’infrastructure entre 2011 et 2012 à la suite de l’avis rendu par l’Autorité de régulation des activités ferroviaires (ARAF), ayant conduit à une revalorisation de la compensation de 70 M€. D’autre part, une augmentation supplémentaire de 45 M€ a dû être enregistrée en 2012 en raison du maintien de certaines dessertes, de la réévaluation de certaines charges facturées au réel au vu de la facture 2011 et de la compensation du manque à gagner pour la SNCF de majorations tarifaires inférieures aux dispositions prévues par la convention. En revanche, le programme d’investissement qui est porté par le programme 786 est resté conforme aux prévisions de la maquette financière initiale de la convention. Ces premiers éléments d’explication seront à confirmer et à compléter une fois la facture définitive 2012 reçue. Le projet annuel de performances qui sera établi pour le projet de loi de finances pour 2014 permettra de communiquer la valeur exacte de la contribution à l’exploitation ramenée aux véhicules-kilomètres pour 2012. Pour l’année 2012, les premiers éléments transmis par la SNCF permettent d’évaluer le taux de remplissage à 34 %. Ce taux est largement inférieur aux prévisions annoncées en raison notamment de la mise en vente tardive de certains trains du fait des travaux impliquant un moindre remplissage que celui escompté. Ce taux reste à confirmer sur la base des éléments qui seront communiqués par la SNCF à l’autorité organisatrice dans le cadre de son bilan annuel d’activité pour l’année 2012 qui doit être transmis au plus tard le 31 mai 2013. Le projet annuel de performances qui sera établi pour le projet de loi de finances pour 2014 permettra de communiquer la valeur exacte du taux de remplissage pour 2012.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### OBJECTIF n° 2 : Améliorer la qualité et la régularité des services nationaux de transport conventionnés
 
@@ -378,7 +364,6 @@ La régularité des trains d’équilibre du territoire de jour est mesurée par
 La régularité pour cette deuxième année d’exploitation dépasse les objectifs contractuels de la convention et donc la prévision indiquée au PAP 2012. Dans le cadre de la convention est également suivie la régularité des trains de nuit qui correspond selon la même démarche au pourcentage des trains arrivant avec moins de quinze minutes de retard. En 2012, elle est de 84,5 % pour les trains TET de nuit, inférieure à l’objectif contractuel de 86 %.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 Exploitation des services nationaux de transport conventionnés 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -415,7 +400,6 @@ La régularité pour cette deuxième année d’exploitation dépasse les object
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -442,7 +426,6 @@ La régularité pour cette deuxième année d’exploitation dépasse les object
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 Exploitation des services nationaux de transport conventionnés 23 -->
 
 <!-- tableau id=p023-t236 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -461,7 +444,6 @@ La régularité pour cette deuxième année d’exploitation dépasse les object
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -490,7 +472,6 @@ La régularité pour cette deuxième année d’exploitation dépasse les object
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2012 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -512,7 +493,6 @@ La régularité pour cette deuxième année d’exploitation dépasse les object
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -631,7 +611,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^35]: 35 000 000
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -669,7 +648,6 @@ Chaque année, la convention TET prévoit le versement à la SNCF :
 En effet, la mise en place d’enquêtes de satisfaction auprès des voyageurs par la SNCF a permis en 2012 à l’Autorité organisatrice de disposer des premières données nécessaires pour le suivi de la qualité de service. Par ailleurs, une revue des comptes prévisionnels 2011 et 2012 a été réalisée au second semestre 2011 par une mission dévolue conjointement par la SNCF et l’État à KPMG. Il n’a alors pas été nécessaire de refaire appel à une telle expertise en 2012.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 En 2012, par application des modalités conventionnelles, 325 M€ de CP ont été consommés sur le présent compte d’affectation spéciale et versés à la SNCF en deux temps :
 
@@ -707,7 +685,6 @@ En 2012, par application des modalités conventionnelles, 325 M€ de CP ont ét
 L’action n° 02 couvre le financement des dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études et de missions de conseil juridique, financier ou technique directement liés à l'exercice des responsabilités d'autorité organisatrice pour ce qui concerne l’exploitation des services nationaux de transport conventionnés de voyageurs. Les crédits ouverts en LFI 2012 sur cette action n’ont pas été consommés et ont été redéployés vers l’action n° 01.
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 786 -->
 
 # Matériel roulant des services nationaux de transport conventionnés
 
@@ -725,7 +702,6 @@ L’action n° 02 couvre le financement des dépenses relatives aux enquêtes de
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -742,7 +718,6 @@ Dans le contexte de mise en œuvre du règlement européen n° 1370/2007 du 23 o
 ### INDICATEUR 1.1 Contribution au matériel roulant rapportée aux véhicules-kilomètres
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 Matériel roulant des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 786 31 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -779,7 +754,6 @@ Le projet annuel de performances qui sera établi pour le projet de loi de finan
 Il peut par ailleurs être indiqué que le nombre de trains supprimés pour cause d’une défaillance du matériel roulant a été de 290 en 2012, soit de l’ordre de 45 % des suppressions de trains toutes causes confondues mais ne représentant que 0,25 % des trains totaux prévus au plan de transport.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -816,7 +790,6 @@ Il peut par ailleurs être indiqué que le nombre de trains supprimés pour caus
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 Matériel roulant des services nationaux de transport conventionnés 33 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -843,7 +816,6 @@ Il peut par ailleurs être indiqué que le nombre de trains supprimés pour caus
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p034-t236 pages=34 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -862,7 +834,6 @@ Il peut par ailleurs être indiqué que le nombre de trains supprimés pour caus
 (*) y.c. FDC et ADP
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 Matériel roulant des services nationaux de transport conventionnés 35 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -883,7 +854,6 @@ Il peut par ailleurs être indiqué que le nombre de trains supprimés pour caus
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -905,7 +875,6 @@ Il peut par ailleurs être indiqué que le nombre de trains supprimés pour caus
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2012 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 37 -->
 
 <!-- tableau id=p037-t170 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -941,7 +910,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -981,7 +949,6 @@ En effet, en 2011 une mission a été confiée aux cabinets BCG et Systra pour a
 - d’autre part, 290 M€ au titre d’acompte à la compensation pour l’exercice 2012.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2012 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 39 -->
 
 Sur ces 325 M€, 99,8 M€ ont été financés à partir de l’action n° 01 du programme 786 :
 

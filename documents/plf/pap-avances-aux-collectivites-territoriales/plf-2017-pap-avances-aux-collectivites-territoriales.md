@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -83,7 +82,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances aux collectivités territoriales
 
@@ -92,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AVANCES AUX COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission PRÉSENTATION DU COMPTE PLF 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -113,7 +110,6 @@ Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, article 46, I et I
 Avances aux collectivités territoriales rencontrant des difficultés momentanées de trésorerie ou décidant de contracter un emprunt : Ordonnance n° 2002-1450 du 12 décembre 2002, article 6, codifié à l'article L. 2574-18 du CGCT (communes de Mayotte) ; Ordonnance n° 2005-432 du 6 mai 2005, article 29, codifié à l'article L. 2581-1 du CGCT (Saint-Pierre-et-Miquelon) ; Loi n° 2007-224 du 21 février 2007, article 1er (II et IV), codifié aux articles L. 6173-7, L. 6173-8, L. 6473-8 et L. 6473-9 (collectivités de Mayotte et de Saint-Pierre-et-Miquelon).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DU COMPTE Avances aux collectivités territoriales Mission 9 -->
 
 ### OBJET
 
@@ -124,7 +120,6 @@ Ce compte de concours financiers est composé de deux sections :
 - la seconde section retrace les avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes ; l’ordonnateur principal en est le ministre des finances et des comptes publics
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2017 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -146,7 +141,6 @@ Ce compte de concours financiers est composé de deux sections :
 (+ : excédent ;   - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Avances aux collectivités territoriales Mission 11 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -164,7 +158,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -184,7 +177,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2017 RÉCAPITULATION DES CRÉDITS Avances aux collectivités territoriales Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -200,7 +192,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 832 -->
 
 # Avances aux collectivités et établissements publics, et à la Nouvelle- Calédonie
 
@@ -217,7 +208,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -238,7 +228,6 @@ Le programme est structuré en :
 - cent deux BOP locaux, confiés aux préfets de départements et deux BOP confiés aux Hauts-Commissaires de la République en Polynésie française et en Nouvelle-Calédonie
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2017 Avances aux collectivités et établissements publics, et à la Nouvelle-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 Calédonie 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -277,7 +266,6 @@ Le programme est structuré en :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -314,7 +302,6 @@ Le programme est structuré en :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2017 Avances aux collectivités et établissements publics, et à la Nouvelle-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 Calédonie 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -327,7 +314,6 @@ Le programme est structuré en :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -344,7 +330,6 @@ Le programme est structuré en :
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2017 Avances aux collectivités et établissements publics, et à la Nouvelle-JUSTIFICATION AU PREMIER EURO Programme n° 832 Calédonie 21 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -403,7 +388,6 @@ Totaux 6 000 000
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -445,7 +429,6 @@ Procédure centralisée :
 Le solde de ces crédits, qui s'élève à 1 243 560 €, est réservé à la procédure centralisée. Ce montant est nécessaire en cas d'une éventuelle demande d'utilisation de ce dispositif par une ou plusieurs collectivités. Il permet une réponse rapide.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2017 Avances aux collectivités et établissements publics, et à la Nouvelle-JUSTIFICATION AU PREMIER EURO Programme n° 832 Calédonie 23 -->
 
 Les avances supérieures à 45 735 € ne peuvent être accordées que par le ministre chargé de l’économie et des finances. Leur durée est identique à celle relative à la procédure déconcentrée.
 
@@ -474,7 +457,6 @@ En 1975, la Nouvelle-Calédonie a institué, à la demande de l'État, un impôt
 Tel a été l'objet du protocole signé le 22 juillet 1975 entre l'État et la Nouvelle-Calédonie. La crise du nickel et les difficultés consécutives de la Société Le Nickel (SLN) ont entraîné un alourdissement progressif des avances de l'État jusqu'au terme du protocole, qui a été repoussé à 1983.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Un nouveau protocole entre l'État et la Nouvelle-Calédonie, signé le 29 juin 1984 pour une durée de dix ans, avait pour objet de réduire progressivement l'effort de l'État et d'inciter la Nouvelle-Calédonie à diversifier ses ressources budgétaires.
 
@@ -489,7 +471,6 @@ Compte tenu de l'engagement constant de l'État aux côtés de la Nouvelle-Calé
 Aucun crédit n’est ouvert en 2017 au titre de cette action.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 833 -->
 
 # Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
@@ -507,7 +488,6 @@ Aucun crédit n’est ouvert en 2017 au titre de cette action.
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -528,7 +508,6 @@ Depuis le 1er janvier 2014, il garantit également, conformément à l’article
 ### INDICATEUR 2.1 Taux de versement des avances aux collectivités sur la TICPE (ex Taxe Intérieure des Produits Pétroliers)
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 833 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -567,7 +546,6 @@ Les chiffres indiqués ci-dessus appellent quelques remarques :
 - la prévision actualisée 2016 (99,01 %) confirme la tendance de l’exercice 2015.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### OBJECTIF N° 2
 
@@ -600,7 +578,6 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 - la prévision actualisée 2016 (95,05 %) confirme le maintien de cet indicateur à un niveau élevé.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -631,7 +608,6 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -660,7 +636,6 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2017 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -673,7 +648,6 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -690,7 +664,6 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2017 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, JUSTIFICATION AU PREMIER EURO Programme n° 833 33 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -751,7 +724,6 @@ Totaux 105 689 207 910
 Le montant négatif des engagements sur années antérieures non couverts par des paiements au 31/12/2015 correspond pour l’essentiel à des rétablissements de crédits relatifs à des trop-versés de 2015.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -790,7 +762,6 @@ ACTION N° 02 5,6 %
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2017 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, JUSTIFICATION AU PREMIER EURO Programme n° 833 35 -->
 
 <!-- tableau id=p035-t156 pages=35 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -826,7 +797,6 @@ ACTION N° 03 0,9 %
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2013 entre l’État et les collectivités territoriales, les départements bénéficient à compter de 2014 de la totalité de la ressource fiscale perçue par l’État, l’année précédente, au titre des frais de gestion nets de la taxe foncière sur les propriétés bâties. Le montant à percevoir par les départements en 2017 est évalué à  951 202 755 €. Ce transfert contribue à assurer aux départements les ressources pérennes et suffisantes nécessaires au financement des allocations individuelles de solidarité, notamment le RSA qui a fait l’objet d’une revalorisation exceptionnelle dans le cadre du plan de lutte contre la pauvreté et pour l’inclusion sociale. Ces nouvelles ressources sont réparties entre départements en fonction de critères de péréquation qui sont fonction d’un indicateur de ressources fiscales et financières, du revenu moyen par habitant, du taux de taxe foncière sur les propriétés bâties, ainsi que de la charge liée à la gestion du revenu de solidarité active, de l’allocation personnalisée d’autonomie et de la prestation de compensation du handicap
 

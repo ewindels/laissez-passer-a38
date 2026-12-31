@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: — 1 — -->
 
 # N° 273
 
@@ -55,7 +54,6 @@ CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER
 ## Rapporteur général, Député
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 #### SOMMAIRE
 
@@ -84,7 +82,6 @@ CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 <!-- sommaire -->
   - Article additionnel après l’article 6 : Baisse du seuil de logements sociaux pour l’application de la TVA réduite à l’acquisition de logements intermédiaires — p. 191
@@ -116,7 +113,6 @@ CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 <!-- sommaire -->
       - Article additionnel après l’article 12 : Relèvement du barème de la taxe additionnelle à la taxe sur les certificats d’immatriculation des véhicules d’occasion — p. 499
@@ -147,7 +143,6 @@ CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 <!-- sommaire -->
   - Article 25 : Reconduction et actualisation du dispositif de garantie des ressources de l’audiovisuel public (compte de concours financiers Avances à l’audiovisuel public) .. — p. 719
@@ -159,7 +154,6 @@ CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 ## EXAMEN DES ARTICLES
 
@@ -176,7 +170,6 @@ J’ai également dû déclarer irrecevables des amendements qui n’étaient pa
 Enfin, quelques amendements se sont heurtés à la jurisprudence habituelle, qui n’est pas propre aux lois de finances, de l’article 40 de la Constitution qui ne permet pas d’augmenter une charge publique. Ceux-là ne sont donc recevables dans aucun texte.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 ## En conclusion, l’essentiel des amendements que j’ai dû déclarer irrecevables pour cette première partie pourront donc bénéficier, ensuite, à un titre ou à un autre, d’une « seconde chance ».
 
@@ -207,7 +200,6 @@ Aux termes de l’article 7 de la loi organique relative à la programmation et 
 (1) Loi organique n° 2012–1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 <!-- tableau id=p009-t094 pages=9 -->
 - **Titre** : SOLDES DES ADMINISTRATIONS PUBLIQUES POUR LES ANNÉES 2016 À 2018
@@ -247,7 +239,6 @@ Le point le plus bas de solde effectif a été atteint en 2009, année qui a sui
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 #### B. UN OBJECTIF CONFORME À LA NOUVELLE PROGRAMMATION DES FINANCES PUBLIQUES
 
@@ -285,7 +276,6 @@ En droit européen, les programmes de stabilité ont été institués par le pac
 2019.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 #### II. UN OBJECTIF DE DÉFICIT STRUCTUREL À 2,1 % DU PIB
 
@@ -308,7 +298,6 @@ Cette règle est mise en œuvre dans le cadre du volet préventif du pacte de st
 (1) Règlement (CE) n° 1466/97 du Conseil du 7 juillet 1997 relatif au renforcement de la surveillance des positions budgétaires ainsi que de la surveillance et de la coordination des politiques économiques.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 #### 2. Des modalités de calcul complexe
 
@@ -333,7 +322,6 @@ L’écart de production évolue chaque année à hauteur de la différence entr
 (1) Banque de France (lien).
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 #### B. LES NOUVELLES HYPOTHÈSES DE CALCUL DU GOUVERNEMENT
 
@@ -371,7 +359,6 @@ Le Rapporteur général souligne que le Gouvernement a tenu compte de l’avis d
 (1) Haut Conseil des finances publiques, avis n° 2017-1 du 12 avril 2017 relatif aux prévisions macroéconomiques associées au programme de stabilité pour les années 2017 à 2020 (lien). (2) Haut Conseil des finances publiques, avis n° HCFP-2017-2 du 21 juin 2017 relatif au solde structurel des administrations publiques présenté dans le projet de loi de règlement de 2016 (lien).
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 COMPARAISON DE LA NOUVELLE HYPOTHÈSE DE CROISSANCE POTENTIELLE
 
@@ -415,7 +402,6 @@ L’écart de production est ainsi nettement moins creusé qu’estimé initiale
 (1) Le solde conjoncturel pour 2016 est ainsi révisé à – 0,8 % du PIB, soit environ la moitié de la nouvelle hypothèse d’écart de production conformément à la « règle du pouce » précitée. (2) Loi n° 2017-1206 du 31 juillet 2017 de règlement du budget et d’approbation des comptes de l’année 2016.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 #### 2. L’avis du Haut Conseil des finances publiques
 
@@ -453,7 +439,6 @@ En revanche, il a observé que l’ajustement structurel prévu se limitait à 0
 (1) Haut Conseil des finances publiques, avis n° HCFP-2017-3 du 24 septembre 2017 relatif au projet de loi de programmation des finances publiques pour les années 2018 à 2022 (lien). (2) Haut Conseil des finances publiques, avis n° HCFP-2017-4 du 24 septembre 2017 relatif aux projets de lois de finances et de financement de la sécurité sociale pour l’année 2018 (lien).
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 ## M. Charles de Courson. Comme je l’ai exposé lors de l’examen du projet de loi de programmation des finances publiques, nous souhaitons augmenter l’effort structurel à 0,5 % du PIB et pas seulement à 0,1 %.
 
@@ -476,7 +461,6 @@ M. Jean-Louis Bourlanges. Je suis d’accord sur le fond avec Mme Dalloz mais on
 ## * * *
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 ## Après l’article liminaire
 
@@ -497,7 +481,6 @@ M. Charles de Courson. Si je ne suis pas sûr du bien-fondé de l’argument tr�
 ## M. Jean-Noël Barrot. Le groupe de travail sur les moyens de contrôle et d’évaluation, mis en place par le président de notre Assemblée, réfléchit à la possibilité de doter les parlementaires de meilleurs outils leur permettant de juger des textes de loi et en particulier des projets de loi de finances en amont. Il conviendra peut-être, à cette fin, de faire sauter certains verrous juridiques d’ordre constitutionnel.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 ## M. Charles de Courson. Je retire l’amendement et le représenterai en séance publique pour que le Gouvernement appuie cette idée de proposition de loi organique.
 
@@ -508,7 +491,6 @@ M. Daniel Labaronne. Je rappelle qu’une mission budgétaire dont j’ai l’ho
 ## * * *
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 ## PREMIÈRE PARTIE : CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER
 
@@ -551,7 +533,6 @@ Cet article a été adopté par la commission sans modification.
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 #### I. L’AUTORISATION DE PERCEVOIR LES RESSOURCES PUBLIQUES
 
@@ -572,7 +553,6 @@ La liste des impositions affectées aux autres organismes publics et la présent
 (1) Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF). (2) Loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 #### II. LA DATE D’APPLICATION DES DISPOSITIONS FISCALES CONTENUES DANS LE PRÉSENT PROJET DE LOI DE FINANCES
 
@@ -595,7 +575,6 @@ Il n’a pas dû échapper à la sagacité du Rapporteur général que l’artic
 (1) Ordonnance n° 2017-1390 du 22 septembre 2017 relative au décalage d’un an de l’entrée en vigueur du prélèvement à la source de l’impôt sur le revenu.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 M. le Rapporteur général. Vous indiquez un objectif, mon cher collègue ; or, nous avons adopté, avec le projet de loi de programmation des finances publiques, un instrument de pilotage des dépenses fiscales qui prévoit leur plafonnement à 28 % d’un agrégat composé des recettes et des dépenses fiscales. Pour ce seul motif, je donne un avis défavorable.
 
@@ -614,7 +593,6 @@ Le Rapporteur général nous expliquera en outre pourquoi il est prévu que les 
 Mme Amélie de Montchalin. Je répondrai à M. Aubert que c’est à cause du type de raisonnement dont il vient de nous faire part que nous avons rejeté, lors de l’examen du projet de loi de programmation des finances publiques, les arguments selon lesquels l’effort d’ajustement structurel devait être de 0,5 % du PIB : fixer un chiffre en amont sans qu’on lui donne un contenu n’a pas de sens.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 Nous devons avoir les yeux rivés sur nos objectifs de politique publique, savoir quels sont les outils grâce auxquels nous voulons les atteindre, déterminer les moyens que nous nous donnons et définir une trajectoire en fonction d’un contenu, je le répète, et non d’un montant. Le plafond de 28 % prévu par l’article 17 du projet de loi de programmation des finances publiques est en fait un rapport qui permet de mesurer l’impact des dépenses fiscales sur la part des recettes fiscales. Ce sont bien, j’y insiste, les politiques publiques que nous devons avoir présentes à l’esprit et ce sont bien des ratios qu’il nous faut utiliser plutôt que des montants faisant office de totems.
 
@@ -635,7 +613,6 @@ M. le Rapporteur général. J’ai été bref car je me suis déjà exprimé sur
 Mme Amélie de Montchalin. Il faut également compter avec le crédit d’impôt pour la transition énergétique (CITE), pour un montant de presque 1,6 milliard d’euros. C’est pourquoi nous proposons également une réforme de ce crédit d’impôt. Il faut admettre que la dérive incriminée est due à la montée en puissance des niches fiscales historiques.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 ## La commission rejette l’amendement.
 
@@ -660,7 +637,6 @@ M. Julien Aubert. Je suis heureux de vous entendre rappeler, monsieur le Rapport
 Ensuite, concernant la règle fiscale, Mme Louwagie soulève un problème très important. En effet – mettons les pieds dans le plat –, les services de Bercy n’hésitent pas, lorsqu’ils veulent raboter une prévision de dépense budgétaire, à présenter des explications particulièrement inintelligibles pour le contribuable et prévoient de façon très cynique une dépense budgétaire à proportion du nombre de gens qui auront compris ce à quoi ils ont droit – ce qui est une forme assez détestable de réaliser des économies budgétaires. Puisque personne ne le dit, je vais le dire : si sur ces sujets compliqués nous avons nous-mêmes tendance, parfois, à « ramer », il faut s’imaginer ce qu’il en est pour le citoyen qui a autre chose à faire que de suivre les réunions nocturnes de la commission des finances.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 ## L’amendement répond à une très mauvaise pratique qui dure depuis de nombreuses années.
 
@@ -681,7 +657,6 @@ Mme Bénédicte Peyrol. Je ne comprends pas bien l’objet du présent débat. L
 ## Mme Véronique Louwagie. Monsieur le Rapporteur général, les contribuables ne sont pas aussi protégés que vous ne le soutenez. Quant à Mme Peyrol, je lui ferai observer que lorsque certains articles de loi comptent vingt et une pages, ils ne sont pas forcément lisibles pour le contribuable et il me paraît donc nécessaire de rappeler le principe d’intelligibilité.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 ## M. Patrick Hetzel. Très bien !
 
@@ -704,7 +679,6 @@ M. le Rapporteur général. Je comprends bien l’esprit de l’amendement mais 
 Ensuite, ceux qui ne paient pas l’impôt sur le revenu paient tout de même des impôts, qu’il s’agisse de la taxe sur la valeur ajoutée (TVA), de la contribution sociale généralisée (CSG) de la taxe intérieure de consommation sur les produits énergétiques (TICPE), des droits sur les tabacs, de la taxe d’habitation... Encore une fois, je comprends le sens de votre démarche – héritier de Joseph Caillaux, je sais la valeur de l’impôt sur le revenu –, mais considérer, comme vous le faites, que seul cet impôt permet au citoyen de contribuer aux charges publiques n’est pas tout à fait exact.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 ## Avis défavorable.
 
@@ -725,7 +699,6 @@ Enfin, la CSG, à la différence de l’impôt sur le revenu, finance les dépen
 ## La commission rejette l’amendement.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 ## * * *
 
@@ -750,7 +723,6 @@ Néanmoins, la dernière loi de finances rectificative pour 2011 (1) a procédé
 (1) Loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011, article 16.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 ## En revanche, la loi de finances pour 2014 (1) a renoué avec la pratique traditionnelle d’indexation, et a revalorisé de 0,8 % les seuils du barème applicables à l’imposition des revenus de 2013.
 
@@ -781,7 +753,6 @@ L’inflation constatée peut s’avérer légèrement différente du taux d’i
 (1) Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014, article 2. (2) Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015, article 2. (3) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016, article 2. (4) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, article 2.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 ## Au titre de l’imposition des revenus perçus en 2017, l’impôt sera calculé selon le barème suivant :
 
@@ -824,14 +795,12 @@ Cette disposition permet ainsi de maintenir la pression fiscale – c’est-à-d
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 S’agissant de l’impôt sur le revenu, il convient de citer, parmi les principaux dispositifs indexés, l’abattement forfaitaire sur le revenu en faveur des personnes âgées de plus de soixante-cinq ans, applicable en fonction de seuils de revenus donnés, eux aussi indexés, ou encore le plafond de l’abattement de 10 % applicable aux pensions et retraites et celui de la déduction forfaitaire de 10 % au titre des frais professionnels.
 
 Au titre de la fiscalité locale, les articles 1417 et 1414 A du CGI définissent, pour le premier, des plafonds de revenus et, pour le second, des montants d’abattements, utilisés par différents régimes d’exonérations ou d’abattements en matière de taxe d’habitation (TH) et de taxe foncière sur les propriétés bâties (TFPB). Or, ces montants sont eux aussi indexés comme la limite supérieure de la première tranche du barème de l’impôt sur le revenu. Cette revalorisation emporte également des conséquences en termes de recettes de contribution à l’audiovisuel public (CAP), puisque les contribuables peuvent bénéficier d’un dégrèvement total de la CAP selon des conditions symétriques à celles retenues pour les exonérations de TH.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 En revanche, depuis la loi de financement de la sécurité sociale pour 2015 (1), ces plafonds de revenus définis au I de l’article 1417 du CGI ne servent plus de référence pour les mécanismes d’exonération de la contribution sociale généralisée (CSG) et de la contribution au remboursement de la dette sociale (CRDS). Ces seuils sont désormais fixés par le 1° du III de l’article L. 136-8 du code de la sécurité sociale.
 
@@ -850,7 +819,6 @@ Depuis la loi de finances pour 1982 (2), l’avantage fiscal qui résulte de l�
 (1) Loi n° 2014-1554 du 22 décembre 2014 de financement de la sécurité sociale pour 2015, article 7. (2) Loi n° 81-1160 du 30 décembre 1981 de finances pour 1982, article 12.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 INDEXATION DE PLAFONDS ASSOCIÉS AU CALCUL DE L’IMPÔT
 
@@ -874,7 +842,6 @@ Par ailleurs, le rattachement au foyer fiscal d’un enfant majeur marié, pacs�
 (1) Le montant de cet abattement constitue également le plafond de la déduction du revenu imposable de la pension alimentaire versée à un enfant majeur (2° du II de l’article 156 du CGI), de sorte que celui-ci est également relevé.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 <!-- tableau id=p034-t092 pages=34 -->
 - **Titre** : PLAFONNEMENT DES EFFETS DU QUOTIENT FAMILIAL EN 2017 ET 2018
@@ -902,7 +869,6 @@ Aux termes du a du 4 de l’article 197 du CGI, la décote consiste désormais �
 - de 1 165 euros à 1 177 euros, pour les contribuables célibataires, divorcés ou veufs ;
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 - de 1 920 euros à 1 939 euros, pour les contribuables soumis à imposition commune.
 
@@ -929,7 +895,6 @@ Par ailleurs, la décote viendrait annuler l’imposition, telle qu’elle résu
 - L’article 2 de la loi de finances pour 2017 a introduit un mécanisme d’allégement de l’impôt, prévu par le b du 4 de l’article 197 du CGI, et destiné aux foyers fiscaux dont le revenu fiscal de référence (RFR) est inférieur à 20 500 euros pour les contribuables seuls et à 41 000 euros pour les couples – ces plafonds étant le cas échéant majorés de 3 700 euros par demi-part supplémentaire de quotient familial. L’avantage fiscal est égal à 20 % de l’imposition due jusqu’à un plafond de RFR de 18 500 euros pour les contribuables seuls et de 37 000 euros pour les couples, ces montants étant là encore majorés en fonction du nombre de demi-parts. Puis ce taux décroît dans le cadre d’un mécanisme de lissage, pour devenir nul lorsque le RFR du foyer fiscal atteint les plafonds conditionnant l’éligibilité du dispositif, permettant ainsi une sortie en sifflet du dispositif.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 Aux termes du dernier alinéa du b du 4 de l’article 197, les plafonds de revenus conditionnant le bénéfice de l’allégement de l’imposition sont révisés chaque année dans la même proportion que la limite supérieure de la première tranche du barème de l’impôt sur le revenu. De ce fait, le présent article ne modifie pas les plafonds de revenus précités, qui sont indexés de façon indirecte en application du a du 2°.
 
@@ -957,7 +922,6 @@ NIVEAU DES REVENUS PERÇUS PAR LES FOYERS FISCAUX CONCERNÉS
 - Sous les effets conjugués de la décote et de la réduction d’impôt prévue par le b du 4 de l’article 197, le point d’entrée dans l’impôt sur le revenu, soit le niveau de revenu imposable à partir duquel un contribuable acquitte de l’impôt sur le revenu, évoluerait comme suit entre 2017 et 2018 :
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 <!-- tableau id=p037-t093 pages=37 -->
 - **Titre** : ÉVOLUTION DU POINT D’ENTRÉE DANS L’IMPOSITION ENTRE 2017 ET 2016
@@ -988,7 +952,6 @@ En revanche, les pertes de recettes pour les collectivités territoriales au tit
 M. Éric Coquerel. Le débat ouvert par M. Vigier ne peut pas être clos par l’antériorité de la Déclaration des droits de l’homme par rapport à la guerre de 1914-1918, au cours de laquelle a été inventé l’impôt sur le revenu. En effet, il doit être l’impôt du consentement républicain. Or, cela fait des années qu’il pèse très peu dans la fiscalité, au détriment de la TVA, qui est totalement injuste puisque non proportionnelle.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 Pour notre part, nous considérons que l’impôt sur le revenu doit être remis au cœur de la fiscalité et nous proposons que tous les Français paient l’impôt mais en fonction de leurs moyens. Il s’agit de faire en sorte que les classes moyennes pâtissent moins de l’impôt qu’aujourd’hui et que les très grandes fortunes de ce pays participent davantage à l’effort, contrairement à ce que propose la majorité. Les cinq tranches actuelles n’allant pas dans ce sens, nous proposons d’en retenir quatorze.
 
@@ -1009,7 +972,6 @@ On est toujours en train d’essayer de baisser les impôts de ceux qui en paien
 ## Les réformes qui ont été menées depuis plusieurs années ont renforcé la progressivité globale de l’impôt sur le revenu grâce à la création d’une tranche à 45 % et au plafonnement des niches fiscales à 10 000 euros.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 Il faut savoir que 70 % du produit de l’impôt sur le revenu est acquitté par les 10 % de foyers les plus aisés, soit une progressivité assez convenable. De plus, la contribution exceptionnelle sur les hauts revenus, ou « surtaxe Fillon », s’applique d’ores et déjà aux foyers fiscaux les plus aisés, au taux de 3 % ou 4 % selon le niveau de revenu fiscal de référence (RFR). Le taux marginal de 45 % est donc majoré d’autant. Il faut peut-être aussi prendre en considération la jurisprudence du Conseil constitutionnel sur le taux marginal maximal d’imposition. Si vous instaurez une tranche à 90 %, que vous rajoutez la « surtaxe Fillon » et les prélèvements sociaux à 15,5 %, vous dépassez largement les 100 %, ce qui pose problème. Dès lors que l’on dépasse le taux de 66 %, on encourt la censure du Conseil constitutionnel, au motif que l’imposition aurait un caractère confiscatoire.
 
@@ -1032,7 +994,6 @@ M. le président Éric Woerth. Cet amendement vise à diminuer de 10 % l’impô
 Votre amendement est très favorable aux foyers fiscaux relevant des plus hautes tranches du barème, c’est-à-dire les 470 000 foyers fiscaux qui se situent dans les tranches à 41 % et à 45 %. Son coût est loin d’être modeste, puisqu’il est de 7 milliards d’euros, avec une répartition du gain très concentrée sur le dernier décile, voire le dernier centile.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 Le projet de loi de finances fixe comme priorité de redonner 3 milliards d’euros de pouvoir d’achat aux ménages grâce à l’allégement de la taxe d’habitation, et ce sont les classes moyennes qui sont ciblées. Il n’est pas souhaitable de substituer à ces dispositifs la mesure que vous proposez. Aussi, monsieur le président, je suis au regret de devoir émettre un avis défavorable à votre amendement.
 
@@ -1053,7 +1014,6 @@ M. Julien Aubert. ... qui va donc nourrir l’activité économique et augmenter
 ## La commission rejette l’amendement.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 ## Puis elle examine, en discussion commune, l’amendement I-CF19 de M. Marc Le Fur, l’amendement I-CF512 de M. Charles de Courson ainsi que les amendements I-CF214 et I-CF215 de M. Jean-Louis Bourlanges.
 
@@ -1072,7 +1032,6 @@ Notre proposition est plus modérée puisqu’il s’agit de commencer par remet
 ## Je vous rappelle que le projet de loi de finances prévoit déjà un allégement de la fiscalité de 3 milliards d’euros au titre de la taxe d’habitation, allégement qui concerne les classes moyennes.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 L’amendement de M. Le Fur prévoit 1,7 milliard d’euros ciblés sur les 20 %, et surtout les 10 % des familles les plus aisées. Celui de M. de Courson est effectivement plus modéré puisqu’il prévoit seulement 1,1 milliards d’euros. Enfin, celui de M. Bourlanges représente un coût de 200 millions en 2018, pour aboutir progressivement à 1,7 milliard d’ici à 2021, avec le même effet puisqu’il est ciblé sur les 20 % et surtout les 10 % les plus aisés.
 
@@ -1093,7 +1052,6 @@ M. Jean-Louis Bourlanges. L’observation extrêmement savante de notre collègu
 ## Mme Marie-Christine Dalloz. Ou bien on crée une commission.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 M. Patrick Hetzel. Je suis un peu étonné par les arguments développés par la majorité. En réalité, on voit bien qu’elle a construit une approche budgétaire très pointilliste et qu’elle manque d’arguments sur certains sujets. Elle botte en touche sur la politique familiale en nous expliquant que cette question mérite une étude plus approfondie. Pourtant, nous sommes ici en commission des finances, et nous savons ce que nous faisons. Si nous défendons de tels amendements, c’est que nous considérons qu’un débat sur la politique familiale mérite mieux que d’être renvoyé à une mission. En fait, vous procrastinez parce que vous ne souhaitez pas traiter la question. En réalité, cette majorité n’a aucune politique familiale !
 
@@ -1110,7 +1068,6 @@ M. Julien Aubert. Je suis frappé de voir qu’il y a une méconnaissance profon
 On a parfois des difficultés à caractériser la politique de ce Gouvernement. Or, on voit bien que ce n’est pas une politique de droite parce qu’une politique de droite c’est une politique d’appui à la famille, à la natalité. Comme l’a dit Mme Dalloz, la natalité est en baisse en France ce qui est, qu’on le veuille ou non, la conséquence de la destruction, durant le quinquennat précédent, de tous les instruments de la politique nataliste. Si vous ne revenez pas sur ces dispositions, c’est que vous en êtes les dignes héritiers.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 Mme Amélie de Montchalin. Cette majorité n’a aucunement l’intention de détricoter quoi que ce soit dans la politique familiale, mais de la renforcer. Et je vous rappelle que nous investissons dès 2018 dans l’aide à la garde d’enfants pour les familles monoparentales.
 
@@ -1135,7 +1092,6 @@ J’en ai un peu assez des procès d’intention qui sont faits. M. Macron est p
 ## La politique familiale n’est pas un chapitre d’une politique sociale, c’est une politique autonome. Le but d’une politique familiale est de faire en sorte qu’à revenu égal une famille ne soit pas exagérément défavorisée par rapport à des
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 célibataires ou des couples sans enfant. À revenu égal, un cadre supérieur avec enfants doit pouvoir conserver un niveau comparable à celui d’un cadre supérieur sans charge de famille. Ce qui vaut pour un cadre supérieur vaut pour un cadre moyen, etc.
 
@@ -1160,7 +1116,6 @@ Mme Valérie Rabault. Le dernier rapport de la Cour des comptes sur l’exécuti
 M. Stanislas Guerini. Je remercie Mme Rabault pour son excellente intervention qui montre la nécessité d’aborder cette question dans son ensemble. Il ne s’agit pas pour nous d’éluder ce sujet en disant qu’il sera traité dans le cadre d’une mission de la commission des affaires sociales.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 ## Monsieur le président, vous nous demandez de faire preuve d’un peu de mémoire : je signale donc à M. Aubert que la politique familiale ne date pas de 1945 mais des années trente.
 
@@ -1179,7 +1134,6 @@ M. Patrick Hetzel. Puisque vous prétendez, madame de Montchalin, que le Gouvern
 M. Julien Aubert. Je tiens tout d’abord à préciser que le quotient familial date bien de 1945. Ensuite, je m’étonne que l’on nous invite à une réflexion globale sur le sujet alors que nous sortons d’une campagne électorale qui permet généralement de définir les axes de la politique que l’on va mener une fois élu. Le Président de la République n’aurait-il pas pris le temps, au cours des neuf derniers mois, de réfléchir à la politique familiale ? Cela me paraît d’autant plus inquiétant que vous n’appliquez pas le même principe de prudence à tous les sujets.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 ## S’agissant de la décentralisation et de l’autonomie des collectivités territoriales, par exemple, vous n’avez pas pris un an pour réfléchir à la manière dont vous alliez réorganiser le millefeuille...
 
@@ -1200,7 +1154,6 @@ Les pertes associées au plafonnement du quotient conjugal que propose M. Coquer
 ## * * *
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 ## Après l’article 2
 
@@ -1221,7 +1174,6 @@ M. le président Éric Woerth. Cet amendement concerne l’économie collaborati
 Il convient cependant de distinguer les particuliers de ceux qui utilisent ces plateformes pour jouer le rôle d’hôtelier sans subir les contraintes diverses auxquelles ces derniers sont soumis. C’est pourquoi nous proposons, par cet amendement, d’instaurer un abattement forfaitaire de 3 000 euros – le débat a déjà eu lieu au Sénat, notamment – sur les revenus des particuliers issus de leurs
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 ## activités sur ces plateformes, dès lors, encore une fois, que celles-ci seraient soumises à l’obligation de déclarer ces revenus.
 
@@ -1240,7 +1192,6 @@ Mme Émilie Cariou. Le recoupement automatique est une bonne chose, car toute un
 ## M. le président Éric Woerth. Il s’agit de s’adapter à ce type d’économie ; peu de décisions sont prises dans ce domaine. Au reste, je ne suis pas certain que le régime du « micro–BIC » réponde à l’objectif.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 Mme Véronique Louwagie. Cet amendement me paraît intéressant car, si des mécanismes ont été créés pour s’adapter à l’économie collaborative, les personnes qui s’inscrivent sur les plateformes peuvent en tirer des revenus relativement importants en en faisant, sinon leur activité principale, du moins une activité secondaire récurrente. Or, de plus en plus de personnes qui vendent ainsi divers biens d’occasion n’ont pas le réflexe de s’inscrire sur cette plateforme, de sorte qu’une partie importante des revenus tirés de ces activités échappe à l’impôt sur le revenu. Il faut donc apporter une solution à ce problème, faute de quoi nous entretiendrons une véritable inégalité sur le terrain.
 
@@ -1259,7 +1210,6 @@ M. Jean-Louis Bourlanges. Je ne comprends pas très bien en quoi un abattement f
 M. Jean-Paul Mattei. Cet amendement a une vertu pédagogique. Non seulement les personnes qui tirent un revenu de ce type d’activités doivent accepter de payer l’impôt, mais il faut lutter contre la concurrence déloyale dont pâtissent notamment les hôtels. Parce qu’il faut que cela change, je souhaiterais que nous adoptions l’amendement.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 ## M. Xavier Roseren. L’obligation de déclaration, dont nous devons en effet avancer la date d’entrée en vigueur, présente un autre avantage : elle permettra de contrôler la perception de la taxe de séjour, qui est souvent oubliée.
 
@@ -1280,7 +1230,6 @@ Quant au seuil de 3 000 euros, j’entends qu’il puisse paraître trop élevé
 Mme Émilie Cariou. Les propriétaires n’ont pas attendu les plateformes collaboratives pour se lancer dans la location meublée. Dès lors, pourquoi n’exonérerait-on d’impôt en deçà de 3 000 euros que ceux qui recourent à ces plateformes ? Encore une fois, le régime du « micro–BIC » ou du micro-BIC meublé est parfaitement adapté. Créer un nouveau régime spécifique introduira forcément une rupture d’égalité, si bien que l’on finira par résoudre le problème en
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 ## exonérant tous les « micro–BIC » de moins de 3 000 euros. Je comprends la volonté d’appréhender ces revenus le plus rapidement possible, mais certains d’entre eux sont déjà déclarés. Tout le monde n’échappe pas à l’impôt.
 
@@ -1305,7 +1254,6 @@ M. Patrick Hetzel. Cet amendement vise à supprimer la fiscalisation de la major
 M. le Rapporteur général. Il ne me semble pas souhaitable de revenir sur cette mesure de fiscalisation. Tout d’abord, sa suppression représenterait un coût de 1,4 milliard d’euros. Ensuite, les majorations de pension pour les personnes qui ont eu plus de trois enfants sont proportionnelles aux pensions. Elles ont donc un caractère anti-redistributif, fortement accentué par l’exonération fiscale, qui profitait d’autant plus aux contribuables qu’ils avaient des revenus élevés. Le dernier décile bénéficiait ainsi de 40 % de l’avantage fiscal total. Par ailleurs, la majoration de pension est le seul des droits familiaux de retraite qui bénéficie davantage aux hommes qu’aux femmes.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 J’ajoute que le 1,4 milliard d’euros de gain issus de la réforme contribue à financer la Caisse nationale d’assurance-vieillesse (CNAV), pour contribuer au redressement de ses comptes. En outre, l’augmentation d’imposition qui en a découlé pour les ménages aux revenus modestes et moyens a été pour partie compensée par les différentes mesures d’allégement de l’impôt intervenues depuis 2014. Enfin, les effets de la disposition en matière d’imposition locale – exonérations de taxe d’habitation et de taxe foncière – ont également été pris en compte par la loi de finances pour 2016, dans le cadre de la fameuse « clause de grand-père ». Avis défavorable.
 
@@ -1320,7 +1268,6 @@ Tout d’abord, on ne peut pas retoquer des amendements uniquement en raison de 
 Je comprends que le sujet soit complexe, mais nous pourrions y réfléchir d’ici à la discussion en séance publique et envoyer un signal à toute une partie de nos concitoyens qui, en matière budgétaire, ont le sentiment d’être les dindons de la farce.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 ## M. Éric Alauzet. Comptez-vous également revenir sur l’erreur manifeste qu’a été la suppression de la demi-part des veuves, qui a également provoqué un désastre ?
 
@@ -1349,7 +1296,6 @@ M. Patrick Hetzel. L’opération Sentinelle qui vise à faire face à la menace
 ## Nous proposons donc, par cet amendement, d’aligner le régime des primes versées dans le cadre de l’opération Sentinelle sur celui qui est en vigueur pour les opérations extérieures. En l’adoptant, nous témoignerions de notre soutien à nos armées et nous prendrions une mesure d’équité sociale puisque tous les militaires relèveraient du même régime.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 M. le Rapporteur général. Cet amendement est satisfait. En effet, la loi de finances initiale pour 2017 comportait une disposition qui exonère d’impôt sur le revenu les indemnités versées aux militaires au titre des opérations intérieures, donc de l’opération Sentinelle. Cette disposition concerne d’ailleurs tous les militaires, et non les seuls militaires du rang, comme le prévoit votre amendement. Je vous suggère donc de retirer votre amendement, mon cher collègue.
 
@@ -1368,7 +1314,6 @@ M. Marc Le Fur. Nous avons en effet déjà adopté, l’an dernier, la dispositi
 La commission examine, en discussion commune les amendements I-CF131 de M. Arnaud Viala, I-CF2 de M. Marc Le Fur, I-CF125 de M. Patrick Hetzel, I-184 de Mme Marie-Christine Dalloz, et I-245 de Mme Véronique Louwagie.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 Mme Émilie Bonnivard. L’amendement I-CF131 vise à mettre en œuvre la défiscalisation des heures supplémentaires, véritable mesure de pouvoir d’achat adossée au travail qu’elle valorise. Ce dispositif est positif tant pour les salariés, en termes de pouvoir d’achat, que pour les employeurs, pour lesquels il se traduit par une baisse du coût du travail. Il procure aussi aux entreprises une plus grande flexibilité, aujourd’hui indispensable pour une adaptation au contexte économique évolutif.
 
@@ -1385,7 +1330,6 @@ Mme Marie-Christine Dalloz. Le mercredi 27 septembre dernier, les trois membres 
 Dès le début de la précédente législature, la nouvelle Assemblée, dominée par les socialistes, a supprimé la défiscalisation des heures supplémentaires. Cela a constitué un véritable marqueur du mandat de François Hollande, et les 9 millions de salariés et d’ouvriers qui en bénéficiaient ont tous eu le sentiment de subir une véritable injustice.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 ## Le Président Macron ne cesse de parler d’augmentation de pouvoir d’achat et de revalorisation du travail. La mesure que nous proposons correspond parfaitement à ces deux objectifs.
 
@@ -1404,7 +1348,6 @@ Nul ne peut contester que son rétablissement rendrait du pouvoir d’achat aux 
 Nous voulons seulement aider la majorité, qui a oublié un engagement formel de campagne. Elle ne peut pas nous dire que la suppression du premier tiers de la taxe d’habitation, qui rapporte 250 euros par an aux Français, constitue l’alpha et l’oméga en termes de pouvoir d’achat, et passer à côté du double, soit des 400 à 500 euros que les heures supplémentaires rapportent aux salariés.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 ## Le travail ne se coupe pas en rondelles. On peut demander à des salariés de faire quelques heures supplémentaires lorsque cela correspond aux besoins de l’entreprise.
 
@@ -1423,7 +1366,6 @@ Vouloir mieux payer des salariés en faisant en sorte qu’ils travaillent plus,
 La question n’est pas de donner plus de travail à ceux qui en ont déjà pour qu’ils gagnent plus. Pour cela, il faut augmenter les salaires. L’enjeu est de répartir le temps de travail et les richesses, ce qui est tout l’inverse de ce que proposent les amendements.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 ## M. Michel Lauzzana. Le Rapporteur général l’a clairement indiqué : la défiscalisation des heures supplémentaires n’a jamais été une promesse de campagne.
 
@@ -1442,7 +1384,6 @@ M. Daniel Labaronne. Le programme d’Emmanuel Macron ne comportait rien en mati
 Pour un salarié qui gagne le SMIC ou un peu plus et qui paierait aujourd’hui 700 euros par an de taxe d’habitation, notre politique se traduira, l’année prochaine, par un gain de trois fois 20 euros tous les mois : 20 euros au titre de la baisse du montant de sa taxe d’habitation, 20 euros au titre des baisses de cotisations sociales, et 20 euros au titre de la prime pour l’activité. À la fin de la législature, son gain s’élèvera à 130 euros par mois, soit environ un treizième mois sur l’ensemble de l’année. Et pour le secteur public, il n’y a pas rien, contrairement à ce qui est dit : il faut faire le même calcul sans prendre en compte les cotisations sociales. Autrement dit, pour le public, le gain s’élèvera à 40 euros mensuels, l’année prochaine, et, à 110 euros par mois au lieu de 130, à la fin du mandat. La différence entre privé et public n’est donc pas si grande.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 ## Mme Véronique Louwagie. Si vous voulez que nous parlions de ce qui va se passer pour les Français l’année prochaine, allons-y !
 
@@ -1465,7 +1406,6 @@ Je rappelle enfin que les personnes en situation de handicap, par exemple, ne b�
 Les agents généraux d’assurance peuvent opter de façon dérogatoire pour le régime fiscal des salariés, plutôt que pour le régime traditionnel des bénéfices non commerciaux (BNC). Dans ce cas, ils sont privés de la déduction des contrats « Madelin » qui n’est possible que pour les travailleurs bénéficiant du régime fiscal des non-salariés. Cet amendement vise à rétablir l’égalité en la matière entre ces professionnels libéraux, quelle que soit la catégorie d’imposition dont ils relèvent.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 M. le Rapporteur général. Défavorable. M. Charles de Courson avait effectivement déposé, puis retiré, un amendement semblable lors de l’examen du projet de loi de finances pour 2017. Le Conseil d’État a une position constante à ce sujet. Les agents généraux d’assurance, dont le revenu relève en principe des BNC peuvent opter pour que leur revenu soit déterminé selon les règles applicables aux salariés. L’option ne les prive en aucun cas du bénéfice des contrats « Madelin » : seule la déduction des primes est concernée. En outre, il s’agit d’une option volontaire.
 
@@ -1486,7 +1426,6 @@ Il conduirait aussi à ce que le même don, d’une part, permette obtenir une r
 Vous ne chiffrez pas le coût du passage à 1 000 euros du plafond des dons faits aux organismes non lucratifs distribuant de la nourriture. Ce coût serait d’autant plus élevé que ces dons ne sont pas pris en compte dans le plafond général de 20 % du revenu imposable.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 ## M. Marc Le Fur. Ces dons existent déjà pour le lait. Mon amendement ne vise qu’à étendre le dispositif.
 
@@ -1513,7 +1452,6 @@ Cette faculté n’a pas été étendue aux contrats « Madelin », qui ne sont 
 Madame Louwagie, l’exposé sommaire de votre amendement indique qu’il vise à « rendre possible les versements individuels facultatifs pour les contrats "Madelin" ». Je tiens à votre disposition l’extrait du BOFiP qui indique que ces versements sont déjà possibles. Sous réserve de l’appréciation du Gouvernement, votre amendement est donc satisfait sur ce point.
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 Par ailleurs, il rend déductibles du revenu global les versements individuels réalisés sur un contrat « Madelin » sans supprimer la déductibilité qui existe déjà des revenus BIC/BNC. Autrement dit, en l’adoptant, nous demanderions l’application de deux dispositifs différents dont le cumul risquerait de poser des problèmes de coordination technique.
 
@@ -1536,7 +1474,6 @@ L’amendement que nous avions adopté en loi de finances pour 2016, après en a
 Je comprends que l’on souhaite baisser tous les ans d’une année la limite d’âge ouvrant droit au bénéfice de la demi-part, mais si nous continuons, nous risquons d’aller trop loin. Lorsque nous avons décidé de cette mesure en loi de finances pour 2016, cet âge n’avait pas été modifié depuis 1982. Nous avons enfin fait un pas pour réduire l’âge d’un an, souffrez que l’on ne fasse pas un second pas cette année.
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 M. Patrick Hetzel. Évidemment, cet amendement concerne les appelés du contingent pendant la période de l’Algérie. C’est un signal, et vous aviez vous-même déclaré qu’il fallait l’envoyer avant qu’il ne soit trop tard, car les anciens combattants vont vieillir. Cette mesure aurait du sens, et je vois que vous avez désormais moins d’ardeur à la défendre que l’année dernière.
 
@@ -1559,7 +1496,6 @@ Notre proposition est inspirée d’un schéma anglais, et elle a été évoqué
 C’est un dispositif puissant pour l’économie qui se substituerait à l’ISF-PME. Je sais que, lorsque l’on supprime un impôt, on supprime aussi la niche qui va avec. Cette niche étant cependant une source non négligeable de financement de l’économie, il apparaît nécessaire de porter un regard bienveillant sur cet amendement.
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 M. le Rapporteur général. Je pourrais regarder cet amendement d’un œil bienveillant s’il était déposé sur la seconde partie du projet de loi de finances. Si nous l’adoptions en première partie, il s’appliquerait en 2018 au titre des versements déjà opérés en 2017. Notre commission considère en général qu’en élargissant de manière rétroactive des niches fiscales, on crée un effet d’aubaine sans atteindre de but politique.
 
@@ -1580,7 +1516,6 @@ Notre objectif est qu’en 2018, une mesure permette aux Français qui le souhai
 ## M. le président Éric Woerth. Monsieur de Courson, votre amendement a été déclaré irrecevable car il ne prévoyait pas de gage. Même à vous, cela peut arriver...
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 M. Jean-Noël Barrot. Nous considérons également qu’il faut que l’épargne puisse abonder le capital des PME, notamment aux moments-clefs de leur vie : la création, le développement et le développement à l’export. Nous pensons que la réforme de la fiscalité de l’épargne va permettre à terme d’orienter l’épargne vers les PME, mais pour une période transitoire, que nous avons fait courir jusqu’en 2020, le dispositif « Madelin » doit être renforcé.
 
@@ -1603,7 +1538,6 @@ M. Philippe Vigier. Cet amendement a pour objet d’élargir le crédit d’imp�
 Je rappelle que cette nouvelle majorité a institué le crédit d’impôt qui avait été décidé par François Hollande, afin que ceux qui ne paient pas d’impôts reçoivent un chèque. Je propose pour ma part que ceux qui paient des impôts contribuent à développer plus encore les services à la personne. Sous le quinquennat précédent, les plafonds ont été abaissés, ce qui s’est révélé une arme de destruction massive de tous ces emplois à la personne. En relevant ce plafond de 12 000 à 15 000 euros, comme il est proposé dans cet amendement, nous ferions passer un signal très fort aux familles, et à un public pour lequel il est très difficile de trouver un emploi de 35 heures hebdomadaires, mais qui se procure ainsi un complément de salaire. Ce complément de salaire étant fortement défiscalisé pour les familles qui en bénéficient, c’est un dispositif efficace et puissant.
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 M. le Rapporteur général. Merci, monsieur Vigier, de proposer l’amélioration d’une niche fiscale ! Il ne me semble pas avoir entendu la même chose précédemment, mais je suis ravi de voir que les niches fiscales sont intéressantes.
 
@@ -1626,7 +1560,6 @@ Vous dites que 12 000 euros, c’est beaucoup, mais je préfère que quelqu’un
 ## M. Philippe Vigier. S’agissant de la pertinence de la mesure, du fait que l’employabilité de milliers de personnes pourrait être concernée par cet outil, il est plus efficace en termes d’emplois que d’autres niches fiscales qui n’ont aucune incidence positive dans ce domaine.
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 ## La commission rejette l’amendement.
 
@@ -1647,7 +1580,6 @@ M. le Rapporteur général. S’agissant de l’amendement présenté par Mme Da
 ## Il me semble donc que votre amendement est satisfait, et au-delà, puisque sont aussi devenus éligibles au crédit d’impôt les couples dont un seul des membres exerce une activité professionnelle.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 ## Mme Marie-Christine Dalloz. Je retire l’amendement.
 
@@ -1674,7 +1606,6 @@ Effectivement, il existe des mécanismes de préfinancement pour le crédit d’
 ## Pour les publics fragiles qui bénéficient d’aides – APA, prestation compensatoire du handicap –, le calcul du crédit d’impôt est complexe, puisqu’il dépend des aides versées par ailleurs. Le mécanisme que vous proposez ne pourrait pas leur être appliqué – en tout cas, pas dès le départ.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 Je ne sais pas si le dispositif, censé soutenir la trésorerie des ménages modestes, n’inclut pas dans son champ les publics les plus fragiles. Avis défavorable : s’il y a un mécanisme à trouver, je ne pense pas que celui que propose l’amendement soit le meilleur en la matière, même s’il est innovant.
 
@@ -1699,7 +1630,6 @@ M. le Rapporteur général. Il est prévu de proroger la réduction d’impôt �
 Dans certaines villes et certaines zones, il y a des besoins particuliers en logements. Les personnes ne relevant pas du locatif social sont bien obligées de se loger. Le contribuable s’engage à louer son bien pendant six, neuf ou douze ans, et le bénéfice de la réduction d’impôt est conditionné au fait de louer à des locataires dont les revenus sont inférieurs à certains seuils, il s’agit vraiment de locatif intermédiaire, ce qui me semble important dans beaucoup de villes et de secteurs
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 ## tendus. La réduction d’impôt est également réservée aux logements neufs qui ont des performances énergétiques élevées.
 
@@ -1728,7 +1658,6 @@ M. le Rapporteur général. Il y a encore un problème de première partie ou de
 ## Mme Sarah El Haïry. Il s’agit presque d’un amendement rédactionnel. Il prévoit la mise en cohérence des dispositions juridiques et fiscales. Aujourd’hui,
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 la capacité de collecte des fondations d’entreprise est limitée car, si les mandataires sociaux, les sociétaires, les adhérents, les actionnaires et les salariés peuvent participer et abonder, seuls les salariés peuvent bénéficier d’un avantage fiscal.
 
@@ -1759,7 +1688,6 @@ Le taux de la réduction d’impôt n’est pas défini par votre amendement, qu
 ## La commission examine l’amendement I-CF695 de M. le président Éric Woerth.
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 M. le président Éric Woerth. Cet amendement vise, comme je l’ai déjà évoqué, à avancer au 1er janvier 2018 l’entrée en vigueur de la mesure de transparence prévue dans la loi de finances rectificative pour 2016 qui impose aux propriétaires et utilisateurs de plateformes en ligne une obligation de déclaration automatique sécurisée de leurs revenus afin de permettre l’établissement de l’impôt sur le revenu. Les opérateurs de plateformes ont eu tout le temps nécessaire pour s’organiser en conséquence.
 
@@ -1774,7 +1702,6 @@ M. le président Éric Woerth. Voilà deux ans que les opérateurs peuvent s’y
 Mme Émilie Cariou. L’échange automatique des données se fait entre États et autorités publiques constituées que l’on peut facilement mobiliser. En l’occurrence, il s’agit plutôt de problématiques de territorialité du droit : les plateformes concernées sont souvent situées à l’étranger et il est difficile de leur imposer des conditions. En outre, il existe un statut de l’hébergeur en droit européen et un accord dit Safe Harbor visant les plateformes américaines. En clair, il faut d’abord régler une multitude de problèmes juridiques avant que la mesure ne puisse concrètement entrer en vigueur. C’est un mécanisme beaucoup plus complexe que l’échange automatique de données entre États ou entre autorités de contrôle. J’aspire comme vous, monsieur le président, à une application aussi rapide que possible de ce dispositif, mais je crains que nous ne nous heurtions à de grandes difficultés pratiques.
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 ## M. le président Éric Woerth. Je ne suis pas du tout d’accord avec cette approche ; je crois au contraire que nous devons prendre une mesure beaucoup plus forte.
 
@@ -1797,7 +1724,6 @@ M. Jean-Paul Mattei. Les paiements se font par des virements bancaires qui sont 
 M. Xavier Roseren. Nous devons en effet aller dans cette direction. Cela étant, nous ne pouvons pas, à quelques mois du 1er janvier 2018, demander aux plateformes de se mettre en conformité avec la loi sur le plan technique. Forçons-nous à faire en sorte en 2018 que le dispositif soit opérationnel en 2019 mais, techniquement, on ne peut demander aux plateformes de s’y adapter avant.
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 ## M. le président Éric Woerth. Tout cela manque tout de même de volontarisme.
 
@@ -1828,7 +1754,6 @@ L’article 75 de la loi de finances pour 2016 a instauré un dispositif de sort
 La commission a adopté un amendement de M. Éric Alauzet (REM), qui vise à faire figurer sur les factures émises par les établissements d’hébergement pour personnes âgées dépendantes le montant de dégrèvement de taxe d’habitation dont ils bénéficient au titre du présent article.
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 La commission a également adopté un amendement de M. Jean-Paul Dufrègne (GDR), qui prévoit la remise par le Gouvernement au Parlement d’un rapport sur les effets, sur la taxe d’habitation, d’une révision des valeurs locatives des locaux d’habitation.
 
@@ -1855,7 +1780,6 @@ Sur demande des contribuables, le service peut établir la taxe au nom des deux 
 Le II de l’article 1408 du CGI exonère les établissements publics scientifiques, d’enseignement et d’assistance, ainsi que le Centre national (CNFPT) et les centres de gestion de la fonction publique territoriale, les ambassadeurs et agents diplomatiques de nationalité étrangère dans la commune de leur résidence officielle et pour cette résidence seulement, dans la mesure où
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 ## les pays qu’ils représentent concèdent des avantages analogues aux ambassadeurs et agents diplomatiques français.
 
@@ -1892,7 +1816,6 @@ Sont également soumis à la TH les locaux meublés conformément à leur destin
 ## L’article 232 du CGI définit des zones géographiques, dites « tendues ». il s’agit des communes appartenant à une zone d’urbanisation continue de plus de
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 cinquante mille habitants où existe un déséquilibre marqué entre l’offre et la demande de logements, entraînant des difficultés sérieuses d’accès au logement sur l’ensemble du parc résidentiel existant, qui se caractérisent notamment par le niveau élevé des loyers, le niveau élevé des prix d’acquisition des logements anciens ou le nombre élevé de demandes de logement par rapport au nombre d’emménagements annuels dans le parc locatif social.
 
@@ -1917,7 +1840,6 @@ Cette valeur locative ne fait plus l’objet de réévaluation depuis 1980, mais
 Fixée à l’origine en fonction des loyers pratiqués au 1er janvier 1970, cette valeur locative a été actualisée en 1980 (coefficient départemental de 1,85 à Paris), puis revalorisée forfaitairement chaque année par un coefficient national. Cette revalorisation a été fixée à 1,01 pour 2016. La valeur locative est donc indépendante du loyer réel, qu’il soit libre ou réglementé, et du revenu de l’occupant.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 Les valeurs locatives varient très fortement selon les régions, pour des raisons qui peuvent tenir au caractère désuet des valeurs cadastrales, comme aux caractéristiques des logements, leur taille par exemple. En euros par habitant, il est minimal dans les communes de 200 à 500 habitants en outre-mer, et maximal dans les plus grandes villes d’Île-de-France.
 
@@ -1955,7 +1877,6 @@ LES VALEURS LOCATIVES PAR HABITANT DE LA TAXE D’HABITATION
 Selon l’article 1518 bis du CGI, les valeurs locatives foncières sont majorées, dans l’intervalle de deux révisions générales ou actualisations intermédiaires prévues par l’article 1518 du même code, par application de coefficients forfaitaires fixés par la loi de finances en tenant compte des variations des loyers.
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 Depuis 2010, un coefficient identique a toujours été prévu pour les propriétés non bâties, les immeubles industriels évalués selon la méthode comptable et pour l’ensemble des autres propriétés bâties. Le coefficient de revalorisation forfaitaire des valeurs locatives a été le plus souvent identique, ces dernières années, à l’inflation prévisionnelle, nettement supérieure à l’inflation constatée. Depuis 2005, l’écart cumulé s’élève à 2,8 points.
 
@@ -1978,7 +1899,6 @@ Trois hypothèses simulées par la direction générale des finances publiques (
 (1) Loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013.
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 - trois abattements facultatifs : un abattement général à la base, un abattement en faveur des personnes à revenus modestes et un abattement en faveur des personnes handicapées ou invalides.
 
@@ -2015,7 +1935,6 @@ Les deux premiers de ces abattements doivent être égaux à un certain pourcent
 - les titulaires de l’allocation de solidarité aux personnes âgées (ASPA) qui a remplacé l’ancien « minimum vieillesse ». Le plafond de ressources pour bénéficier de l’ASPA est fixé à 803 euros par mois pour une personne seule et à 1 247 euros par mois pour un couple ;
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 - les titulaires de l’allocation supplémentaire d’invalidité (ASI). L’ASI bénéficie aux personnes atteintes d’une invalidité générale réduisant d’au moins deux tiers leur capacité de travail ou de gain, jusqu’à ce qu’elles atteignent l’âge légal de départ à la retraite. Le plafond de ressources pour bénéficier de l’ASI est fixé à 704,8 euros par mois pour une personne seule et à 1 234,5 euros par mois pour un couple ;
 
@@ -2044,7 +1963,6 @@ PLAFOND DE RFR CONDITIONNANT L’EXONÉRATION DE TAXE D’HABITATION, EN 2017, E
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 Ces montants de RFR sont indexés chaque année comme la limite supérieure de la première tranche du barème de l’impôt sur le revenu. En 2018, leur taux d’indexation devrait être de 1 %, en application de l’article 2 du présent projet de loi de finances.
 
@@ -2065,7 +1983,6 @@ En application de l’article 1414 B, ces exonérations sont également applicab
 - En application du I bis de l’article 1417, issu de l’article 75 de la loi de finances pour 2016 (1), pour certains contribuables de plus de soixante ans ou veufs et veuves, les plafonds de RFR conditionnant l’exonération de TH sont plus élevés, dans le cadre d’une clause de maintien des droits acquis : il s’agissait de maintenir les exonérations de fiscalité locale et de CAP dont bénéficiaient des contribuables avant 2014, c’est-à-dire avant la fiscalisation des majorations de pensions pour charges de famille, intervenue en 2014, et la suppression de la demi-part dite « vieux parents », également effective en 2014 bien qu’adoptée en loi de finances pour 2009. En effet, ces deux mesures ont conduit à majorer le RFR par part de contribuables, sans que leurs revenus n’aient nécessairement augmenté, et pouvaient ainsi faire perdre le bénéfice des exonérations de TH et de (1) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016.
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 ## CAP – ainsi que de taxe foncière –, pour un grand nombre de contribuables, pour l’essentiel des personnes retraitées (1).
 
@@ -2098,7 +2015,6 @@ Outre le respect de ces plafonds de revenus rehaussés, ces redevables doivent b
 (1) Dans un premier temps, l’article 28 de la première loi de finances rectificative pour 2014 avait maintenu l’exonération de taxe d’habitation en 2014, pour les contribuables de plus de soixante ans, ainsi que pour les veufs et veuves, exonérés en 2013 à raison de leur niveau de RFR en application du 2° du I de l’article 1414 du CGI. Cet article a également prévu le maintien du dégrèvement de la contribution à l’audiovisuel public en 2014, pour ces mêmes contribuables. (2) Le dispositif correspondant pour la taxe foncière est prévu par le II de l’article 1391 du CGI.
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 redevables ne remplissant plus les conditions de l’exonération prévues par le I de l’article 1414 continuent d’en bénéficier pendant deux années, en N + 1 et N + 2, puis s’acquittent d’un tiers de leur TH en N + 3, des deux tiers en N + 4 et de la totalité de l’imposition en N + 5. En revanche, ils sont redevables de l’intégralité de la CAP dès qu’ils perdent le bénéfice de l’exonération de TH, à partir de N + 3. Par ailleurs, le bénéfice de ce dispositif implique que les personnes concernées continuent de satisfaire aux conditions d’occupation de l’habitation.
 
@@ -2130,7 +2046,6 @@ RÉPARTITION DU NOMBRE DE BÉNÉFICIAIRES D’EXONÉRATION DE TH
 Au total, en 2016, près de 4 millions de foyers ont été exonérés de TH. Sur ce total, plus 893 000 ont été exonérés au titre de l’article 75 de la loi de finances pour 2016, dont 360 000 au titre de la « clause de maintien des droits acquis » et 533 000 au titre du mécanisme de lissage.
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 Sur les plus de 3 millions de foyers exonérés hors dispositif de l’article 75, près de 2,3 millions sont des personnes de plus de soixante ans, environ 520 000 sont des titulaires de l’AAH et 95 000 sont des personnes veuves, tous ces redevables ayant des ressources inférieures aux seuils de RFR prévus par le I de l’article 1417.
 
@@ -2165,7 +2080,6 @@ Selon l’évaluation préalable du présent article, 8,7 millions de foyers bé
 (1) Sans prendre en compte les bénéficiaires du mécanisme de lissage et de la « clause de grand père » prévus par l’article 75 de la loi de finances pour 2016.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 #### 1. Un plafonnement de cotisation en fonction du revenu vise à réduire la cotisation de TH de certains contribuables non exonérés
 
@@ -2200,7 +2114,6 @@ PLAFOND DE REVENUS POUR LE PLAFONNEMENT DE TAXE D’HABITATION,
 ## Ce plafonnement prend la forme d’un dégrèvement dont le montant est égal à la cotisation de TH diminuée de la valeur du plafond.
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 ## b. La prise en compte des revenus des différents membres du foyer TH
 
@@ -2221,7 +2134,6 @@ Un mécanisme similaire est prévu pour la prise en compte de l’évolution des
 ## Un dernier mécanisme vise à atténuer les effets des mécanismes de gel des taux et de gel des abattements pour les personnes aux revenus modestes, conformément au 3 du III de l’article 1414 A du CGI.
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 Lorsque la cotisation de TH du contribuable résulte exclusivement de l’application du plafonnement du plafonnement, le dégrèvement, après application de ces dispositions, est majoré d’un montant égal à la fraction de cette cotisation excédant le rapport entre le montant de ses revenus pris en compte pour le calcul du dégrèvement et celui de l’abattement.
 
@@ -2254,7 +2166,6 @@ Source : BOFIP.
 Sont également dégrevés d’office les gestionnaires de foyers de jeunes travailleurs, de travailleurs migrants et de résidences sociales ; les organismes non lucratifs pour les logements loués à titre temporaire dans le cadre de la mise en œuvre du droit au logement (DALO) ; les personnes relogées en raison de la démolition de leur logement dans le cadre d’une opération de renouvellement urbain.
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 #### II. LE CONTEXTE ÉCONOMIQUE ET BUDGÉTAIRE
 
@@ -2292,7 +2203,6 @@ Les dégrèvements sont compris dans les produits votés par les collectivités,
 - dans la loi de finances de l’année, le montant des compensations d’exonérations de fiscalité directe locale est retracé en prélèvement sur recettes de l’État, en première partie (article 18 du présent projet de loi de finances), tandis que les dégrèvements constituent des dépenses, et les crédits correspondants sont prévus en seconde partie (mission Remboursements et dégrèvements) ;
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 - les compensations sont versées aux collectivités en année N + 1, tandis que le dégrèvement l’est en année N.
 
@@ -2316,7 +2226,6 @@ Entre 2014 et 2015, le produit de TH a augmenté en moyenne de 5,46 %. Entre 201
 ## Le produit par habitant augmente globalement avec la taille de la commune, et cette hausse résulte du niveau croissant des bases comme des taux.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 <!-- tableau id=p092-t098 pages=92 -->
 - **Titre** : TAXE D’HABITATION EN 2016, PAR STRATE DE POPULATION COMMUNALE
@@ -2357,7 +2266,6 @@ Entre 2014 et 2015, le produit de TH a augmenté en moyenne de 5,46 %. Entre 201
 RFR ni de nombre de parts. Ces situations correspondent notamment aux cas d’étudiants rattachés au foyer fiscal de leurs parents.
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 ## relatives aux émissions de TH de 2016 ; ces données ont été mises à jour des taux votés par les collectivités au titre de la TH 2017 et des valeurs locatives actualisées.
 
@@ -2384,7 +2292,6 @@ RFR ni de nombre de parts. Ces situations correspondent notamment aux cas d’é
 - Le dernier décile de RFR par part acquitte ainsi un peu plus de 20 % du produit de la TH versée au titre des résidences principales, après application du mécanisme du plafonnement et des exonérations. Le neuvième décile en acquitte 16 %, tandis que les cinq premiers déciles en acquittent environ 26 %.
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 Source : données de l’évaluation préalable et commission des finances.
 
@@ -2393,7 +2300,6 @@ Source : données de l’évaluation préalable et commission des finances.
 Somme toute, ce sont environ 5 millions de foyers dont la cotisation de TH au titre de leur résidence principale est nulle, soit 18 % des foyers TH redevables au titre de leur résidence principale. Le graphique ci-après permet de constater que les personnes bénéficiant d’une exonération sont logiquement concentrées sur les deux premiers déciles de RFR par part – ces deux déciles regroupant près des deux tiers du total des foyers exonérés.
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 VENTILATION PAR DÉCILE DE RFR PAR PART DES FOYERS DONT LA TH EST NULLE
 
@@ -2412,7 +2318,6 @@ In fine, sur les 28,2 millions de foyers TH au titre des résidences principales
 - Le graphique ci-après permet d’observer la répartition par décile de RFR par part des foyers exonérés « de droit », des foyers dont la cotisation est annulée, (1) Une fois déduit les 1,2 million de foyers qui voient leur cotisation ramenée à 0 par le plafonnement.
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 ## des foyers dont la cotisation est minorée et des foyers qui s’acquittent de leur cotisation dans sa totalité (1) :
 
@@ -2435,7 +2340,6 @@ Le graphique ci-après présente le montant moyen de TH acquitté par décile de
 (1) Après prise en compte des différents abattements.
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 COTISATION MOYENNE POUR LES FOYERS EFFECTIVEMENT REDEVABLES DE LA TH PAR
 
@@ -2448,7 +2352,6 @@ Source : données de l’évaluation préalable et commission des finances.
 Selon les données transmises au Rapporteur général, le gain moyen retiré du mécanisme du plafonnement s’établit à 330 euros par foyer TH, tandis que le gain médian est de 260 euros. Pour les 1,16 million de foyers dont la TH est « effacée » par le mécanisme du plafonnement, le gain moyen est un peu plus élevé, en s’établissant à 351 euros.
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 #### III. LE DISPOSITIF PROPOSÉ
 
@@ -2471,7 +2374,6 @@ Seraient éligibles à ce même dégrèvement, mais seulement en partie et de fa
 (1) Lequel est en fait rétabli, l’article 1414 C du CGI ayant été abrogé à compter des impositions établies au titre de l’année 2000.
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 SEUILS DE RFR ET DE REVENUS CONDITIONNANT L’ÉLIGIBILITÉ À LA MESURE
 
@@ -2507,7 +2409,6 @@ Les modalités d’appréciation des revenus du foyer TH, par renvoi à l’arti
 RFR, pour les contribuables dont la cotisation de taxe foncière serait supérieure à la moitié de leur RFR.
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 au titre de l’année précédant celle de l’imposition à la TH. Il étend ainsi au nouveau dégrèvement les dispositions existantes pour les exonérations prévues par le 2° du I et le I bis de l’article 1414 ainsi que pour le mécanisme de plafonnement prévu par l’article 1414 A.
 
@@ -2526,7 +2427,6 @@ De même, le présent article n’apporte pas de modification au dispositif de �
 (1) Ce montant est généralement plus élevé, du fait du mécanisme de plafonnement du plafonnement, dès lors que la collectivité où vit le contribuable a augmenté ses taux d’imposition depuis 2000 et/ou réduit ses abattements depuis 2003. (2) Le dégrèvement fondé sur le plafonnement continue toutefois à s’appliquer en 2018 et en 2019 (Cf. infra).
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 ## En effet, le nouveau dégrèvement, en annulant la totalité de la TH due, est nécessairement plus favorable que le dispositif actuel de plafonnement prévu par l’article 1414 A.
 
@@ -2547,7 +2447,6 @@ Le b du 5° du I (alinéa 18) supprime la référence à l’article 1414 A dans
 Le a du 8° du I (alinéa 37) supprime la référence à l’article 1414 A dans le II de l’article 1417, lequel II fixe les plafonds de RFR par part conditionnant le bénéfice du mécanisme de plafonnement. Il lui substitue une référence à l’article 1391 B ter, lequel prévoit un plafonnement de taxe foncière sous les mêmes conditions de ressources que le mécanisme de plafonnement de la TH.
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 #### 3. Les modalités du dégrèvement
 
@@ -2574,7 +2473,6 @@ Les redevables au nom desquels une cotisation de TH est établie au titre de log
 En matière de gestion des milieux aquatiques et de prévention des inondations (GEMAPI), la loi du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM) (1) a substitué, à la redevance pour service rendu qui préexistait, une taxe facultative, instituée sur délibération des communes ou EPCI exerçant la compétence GEMAPI. Aux termes de l’article 1530 bis du CGI, Le produit de cette taxe est arrêté avant le 1er octobre de chaque année pour application l’année suivante par l’organe délibérant de la commune ou, le cas échéant, de l’établissement public de coopération intercommunale, dans la limite d’un plafond fixé à 40 euros par habitant, la population prise en compte étant la même que pour la répartition de la dotation globale de fonctionnement (DGF). Sous réserve du respect de ce plafond, le produit voté de la taxe est au plus égal au montant annuel prévisionnel des charges de fonctionnement et d’investissement résultant de l’exercice de la compétence GEMAPI. Le produit de la taxe est réparti entre toutes les personnes assujetties aux taxes foncières sur les propriétés bâties et non bâties, à la TH et à la CFE, proportionnellement aux recettes que chacune de ces taxes a procurées l’année précédente. Comme pour la TSE, la base de la taxe est déterminée dans les mêmes conditions que pour la part communale ou, à défaut de part communale, dans les mêmes conditions que la part intercommunale de la taxe principale à laquelle la taxe additionnelle s’ajoute.
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 Les redevables au nom desquels une cotisation de TH est établie au titre de logements à loyer modéré sont exonérés de la taxe GEMAPI.
 
@@ -2589,7 +2487,6 @@ En revanche, si le taux global d’imposition de l’année N s’avère inféri
 (1) Abattements en faveur des personnes handicapées ou des personnes à revenus modestes, abattement facultatif à la base, abattement pour charges de famille et sa majoration facultative…
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 ## dégrèvement, fondé sur les taux et abattements de 2017, ne soit supérieur au montant de la cotisation de TH à acquitter en année N.
 
@@ -2610,7 +2507,6 @@ Toutefois, la dérogation est limitée à la part de la hausse de taux résultan
 Les contribuables dont le RFR excède les plafonds prévus par le 2° du II bis de l’article 1417 (soit 27 000 euros pour un célibataire et 43 000 euros pour un couple, comme vu supra), mais est inférieur aux plafonds prévus par le 1° du II bis de cet article 1417 (soit 28 000 euros pour un célibataire et 45 000 euros pour un couple), bénéficient du dégrèvement, mais pas dans sa totalité : le dégrèvement est dégressif au fur et à mesure que le RFR des foyers s’élève, pour devenir nul lorsqu’il atteint les plafonds du 1° du II bis.
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 Il s’agit d’éviter les effets de seuils qui résulteraient d’un dégrèvement applicable seulement en deçà d’un plafond de RFR donné. En l’absence d’un mécanisme de lissage, un foyer dont le RFR serait proche du plafond conditionnant l’éligibilité en année N et qui verrait son RFR augmenter de quelques centaines d’euros en année N + 1, au-delà de la seule inflation, perdrait totalement le bénéfice du dégrèvement en année N + 1, et devrait acquitter la totalité de la TH.
 
@@ -2643,7 +2539,6 @@ Le foyer bénéficiera d’un dégrèvement total, donc n’acquittera pas de TH
 (1) Pour cet exemple, par hypothèse, le taux d’inflation, donc le taux d’indexation des plafonds de RFR, est égal à 0 %.
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 #### 4. Les frais de gestion perçus par l’État
 
@@ -2674,7 +2569,6 @@ Le taux de ce prélèvement dépend de la valeur locative. Pour les locaux d’h
 Le 10 ° du I prévoit ainsi qu’en 2018 et 2019, l’État percevra, en contrepartie des dégrèvements prévus dans le cadre du plafonnement (article 1414 A), ce prélèvement assis sur les valeurs locatives dans les mêmes conditions, à une exception près : seront exonérés de ce prélèvement les
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 ## redevables se trouvant dans le champ des exonérations et du plafonnement, comme dans le droit actuel, mais aussi les redevables bénéficiant du nouveau dégrèvement introduit par l’article 1414 C.
 
@@ -2693,7 +2587,6 @@ Le 2° du II prévoit que, à compter des impositions établies au titre de 2018
 ## Le 3° du II supprime la référence au plafonnement en fonction du revenu prévu par l’article 1414 A du CGI à compter des impositions établies au titre de 2020.
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 #### B. LA MISE EN ŒUVRE PAR ÉTAPES DE LA MESURE, AVEC UN DÉGRÈVEMENT DE 30 % EN 2018 ET DE 65 % EN 2019
 
@@ -2710,7 +2603,6 @@ La rédaction proposée pour l’année 2019 (6° du I, a du 7° du I et 2° du 
 Le choix de maintenir le mécanisme du plafonnement permet notamment d’éviter que certains foyers n’acquittent en 2018 une cotisation de TH après dégrèvement plus élevée que celle qu’ils auraient dû acquitter après plafonnement, sans la réforme. En effet, pour certains foyers, le plafonnement permet de réduire la TH acquittée d’un montant supérieur à 30 % – soit le montant du dégrèvement en 2018.
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 Exemple : un célibataire dont le RFR est égal à 18 000 euros en 2016 est redevable d’une TH de 700 euros en 2017, qui est ramenée après plafonnement à 430 euros.
 
@@ -2745,7 +2637,6 @@ Sur la base des chiffres de l’évaluation préalable, qui se fondent sur 97 % 
 (1) Sans prise en compte des effets des hausses de taux ou des baisses d’abattements décidées par les collectivités entre 2017 et 2020, qui pourraient entraîner un reste à charge pour les ménages en 2020, en l’état de la rédaction.
 
 <!-- p. 110 -->
-<!-- entete-page: — 110 — -->
 
 <!-- tableau id=p110-t071 pages=110 -->
 | Nombre de foyers dont la cotisation est minorée par le plafonnement | 7,5 millions | 17,2 millions |  |
@@ -2784,7 +2675,6 @@ Sur les 17,2 millions de foyers bénéficiaires de la mesure, environ 7,5 millio
 - la valeur locative de leur logement – qui est elle-même, même de façon variable, une fonction croissante du niveau de revenus du ménage ;
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 - le bénéfice qu’ils retirent des mécanismes actuels d’exonération et de dégrèvement, lui-même lié à leur niveau de RFR.
 
@@ -2813,7 +2703,6 @@ Les personnes retirant le gain maximal de la mesure sont celles qui ne se trouva
 - Comme permet de le constater le graphique ci-après, réalisé sur la base des données transmises au Rapporteur général, près des trois quarts des gagnants à la présente mesure relèvent des troisième à septième déciles de RFR par part. Les foyers relevant du dernier décile ne devraient en revanche pas bénéficier de la réforme.
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 Le nombre de foyers gagnants à la réforme est moins élevé dans les quatre premiers déciles que dans les cinquième à septième déciles puisque parmi ces quatre premiers déciles, une plus grande partie de foyers bénéficie des mécanismes d’exonération et d’annulation de la TH par le plafonnement.
 
@@ -2824,7 +2713,6 @@ Source : données de la direction de la législation fiscale et commission des f
 - Le graphique ci-après présente la répartition des foyers de TH par décile à l’horizon 2020, avec pour chaque décile le nombre de foyers exonérés de droit, le nombre de foyers dont la TH sera annulée par le dégrèvement et le nombre de foyers qui devraient acquitter la TH. Il convient de noter que les foyers dont la TH sera annulée par le dégrèvement incluent les foyers dont la TH est aujourd’hui effacée par le mécanisme de plafonnement (puisque le dégrèvement viendra se substituer au plafonnement en 2020).
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 RÉPARTITION PAR DÉCILE DE RFR PAR PART DU NOMBRE DE FOYERS EXONÉRÉS,
 
@@ -2839,7 +2727,6 @@ Le graphique permet de constater que les 6 millions de foyers qui devraient acqu
 - Le graphique ci-après présente le gain moyen retiré de la mesure selon les déciles de RFR par part. Le gain moyen s’avère moins élevé dans les premiers déciles que dans les sixième à neuvième déciles, tout d’abord parce que les premiers déciles bénéficient aujourd’hui davantage du mécanisme de plafonnement, qui vient minorer leur TH, que les déciles plus élevés ; par ailleurs, un lien, même variable, peut être établi entre le niveau de revenus d’un foyer et la valeur locative de son logement, donc le montant de sa TH.
 
 <!-- p. 114 -->
-<!-- entete-page: — 114 — -->
 
 RÉPARTITION PAR DÉCILE DE RFR PAR PART DU GAIN MOYEN RETIRÉ DE LA MESURE
 
@@ -2858,7 +2745,6 @@ Le Gouvernement indique toutefois dans l’exposé des motifs, sa volonté de li
 ## Le tableau ci-dessous présente l’évolution du taux moyen de TH des communes et des EPCI depuis 2001. Sur les trois dernières années, de 2013 à 2015, le taux a augmenté de 0,31 point de pourcentage.
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 — -->
 
 ÉVOLUTION DU TAUX MOYEN DES COMMUNES ET DE LEURS GROUPEMENTS DEPUIS 2001
 
@@ -2883,7 +2769,6 @@ Source : DGCL, commission des finances.
 ## L’évaluation préalable du présent article mentionne une option, écartée, qui aurait consisté à geler, dès la période transitoire, le pouvoir de taux et d’abattement des collectivités. Dans ce cas, les règles de taux de CFE et de TFNB auraient été aménagées, en alignant l’évolution de ces taux sur celle des taux de TFPB, au lieu du taux de TH. C’est l’un des aménagements qui pourraient être étudiés pour 2020 et les années suivantes.
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 — -->
 
 #### 2. Un coût net de dix milliards d’euros pour l’État
 
@@ -2904,7 +2789,6 @@ Pour l’État, le coût net de la mesure est de 10 milliards d’euros en 2020.
 ## Le tableau ci-après présente les niveaux de RFR et les niveaux de revenus correspondants à compter desquels les personnes retraitées seraient dans le champ de la hausse du taux de la CSG :
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 — -->
 
 <!-- tableau id=p117-t071 pages=117 -->
 | Seuils | Célibataire (une part) | Célibataire avec demi-part (invalidité, « vieux parents) (1,5 part) | Couples (2 parts) | Couple avec demi-part (invalidité, ancien combattant) |
@@ -2944,7 +2828,6 @@ Des mesures d’adaptation sont requises pour plusieurs catégories d’actifs, 
 (1) La baisse de cotisations salariales doit intervenir en deux temps. Au 1er janvier 2018 : le paiement de la cotisation maladie et de 1,45 point de cotisation chômage sera supprimé, soit une baisse de cotisations de 2,2 points, tandis qu’au 1er octobre 2018, le paiement du 0,95 point restant de cotisation chômage sera supprimé.
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 — -->
 
 - Toutefois, pour deux catégories de personnes, la hausse de CSG ne sera pas compensée par des baisses de cotisations :
 
@@ -2967,7 +2850,6 @@ Il convient néanmoins de rappeler que les niveaux de RFR pris en compte pour ap
 [^45]: 45 000 euros pour un couple, le foyer bénéficie d’un dégrèvement dégressif, dans le cadre du mécanisme de lissage.
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 — -->
 
 Sous cette réserve, les tableaux ci-après présentent les différents seuils de RFR conditionnant le bénéfice des taux nul et réduit de CSG, ainsi que d’exonération et de plafonnement de la TH, pour un célibataire et un couple de plus de soixante-cinq ans. Ils permettent d’apprécier l’articulation entre les deux réformes, et d’identifier :
 
@@ -3014,7 +2896,6 @@ SEUILS DE REVENUS CONDITIONNANT LES MÉCANISMES D’EXONÉRATION ET D’ALLÉGEM
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 — -->
 
 Selon les cas, et notamment les niveaux de RFR des ménages et le montant de TH acquitté, le montant supplémentaire de CSG acquittée pourrait être réduit voire annulé. Le nombre de personnes compensées partiellement ou totalement en 2018 aurait vocation à augmenter en 2019 et en 2020, sous l’effet de la hausse du taux de dégrèvement.
 
@@ -3045,7 +2926,6 @@ La hausse de CSG serait ainsi partiellement compensée en 2018 et en 2019, puis 
 Mme Véronique Louwagie. Mon amendement CF106 vise à supprimer le dégrèvement de la taxe d’habitation proposé dans l’article 3. Ce dégrèvement, qui doit toucher 80 % des Français, va priver d’une ressource dynamique les collectivités territoriales, notamment les communes, qui réalisent un certain nombre d’infrastructures – crèches ou écoles –, financent et soutiennent des associations.
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 Ces collectivités ont déjà été fragilisées par les annonces faites cet été, notamment le gel des crédits d’aide au développement des territoires ruraux. La confiance a été rompue, puisque l’État leur demande désormais un effort de 13 milliards d’euros, alors qu’à l’origine il n’avait été question que de 10 milliards.
 
@@ -3064,7 +2944,6 @@ M. Joël Giraud, Rapporteur général. La recette de la taxe d’habitation des 
 Notre réforme entend simplement mettre un terme à un système parfaitement inéquitable dans la mesure où, d’une commune à l’autre, les contribuables se retrouvent dans des situations radicalement différentes et peuvent voir leur pouvoir d’achat amputé selon l’endroit où ils ont posé leurs valises... Notre objectif est de rétablir de l’équité entre ces contribuables, et aucun des arguments qui nous sont opposés n’est recevable. Avis défavorable.
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 — -->
 
 M. Jean-René Cazeneuve. Personne ne peut soutenir que la taxe d’habitation n’est pas injuste, et doublement injuste. Elle est injuste parce qu’elle ne tient pas compte des revenus, elle est injuste parce qu’elle pèse plus ou moins lourd selon les territoires, plutôt plus lourd d’ailleurs dans les territoires qui sont les moins riches. Le fait de ne la maintenir que pour 20 % des Français va dans le sens de la justice, puisqu’il s’agit des revenus les plus élevés.
 
@@ -3079,7 +2958,6 @@ M. Éric Alauzet. Je suis perplexe sur ce qui motive ces amendements de suppress
 D’autre part, le mécanisme de dégrèvement garantit aux collectivités locales le maintien de leur niveau de recettes, de même que l’évolution de l’assiette, sous l’effet du dynamisme démographique, ainsi que le mouvement des taux et la révision annuelle des bases en loi de finances, qui permet de lutter contre l’érosion monétaire.
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 — -->
 
 ## Enfin, on sait tous que la taxe d’habitation est extrêmement injuste. Cela fait plus de trente ans qu’on essaie de la réformer. On aurait pu le faire en période de croissance ; mais dans une période de stagnation, c’est impossible.
 
@@ -3098,7 +2976,6 @@ Quant à l’effet de la mesure sur les communes, il est faux de dire qu’il se
 M. Jean-Louis Bricout. Il y a en effet une forme d’injustice et d’iniquité dans la taxe d’habitation, dont le but est de procurer des recettes aux collectivités territoriales. D’un territoire à l’autre, le poids de cette taxe varie, et je ne partage pas l’idée selon laquelle plus un territoire est riche plus la taxe d’habitation y est légère. Dans les territoires ruraux, où les services publics sont plus rares, le taux d’imposition est souvent faible et les exonérations assez nombreuses. De même dans les petites villes. Dans ces zones, l’impact de la réforme en termes de pouvoir d’achat sera donc assez limité.
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 — -->
 
 François Pupponi a raison de dire que, pour les collectivités, elle va affaiblir le dynamisme des recettes car, même si les communes conservent la liberté d’augmenter les taux, selon la richesse des habitants l’effet en volume sur les recettes pourra beaucoup varier. Il n’y a pas le même nombre d’exonérés dans le 16e arrondissement de la capitale que dans certains secteurs défavorisés...
 
@@ -3117,7 +2994,6 @@ Il ne faut pas mélanger le sujet des contribuables et celui des collectivités 
 Rappelons enfin que la taxe d’habitation représente plus du tiers des demandes de remises fiscales gracieuses en France. En 2013, sur 1,3 million de demandes de remises gracieuses, 460 000 concernaient ainsi la taxe d’habitation. S’il y a bien un signe que cet impôt est injuste et ne fonctionne pas, c’est celui-là. Cette mesure est donc bienvenue, tout particulièrement pour les 10 millions de familles qui, en trois ans, vont gagner entre 600 et 1 200 euros de pouvoir d’achat, selon les villes dans lesquelles elles résident.
 
 <!-- p. 125 -->
-<!-- entete-page: — 125 — -->
 
 M. Christophe Jerretie. Je rappelle en premier lieu que nous mettons ici en œuvre, avec cette exonération de la taxe d’habitation, une de nos promesses de campagne. On nous reprochait hier de ne pas aller assez loin dans le respect de nos engagements ; celui-ci en tout cas sera tenu.
 
@@ -3132,7 +3008,6 @@ En ce qui concerne la différence entre les taux appliqués d’une commune à l
 Je voudrais, cela étant, attirer votre attention sur un autre facteur d’injustice : les inégalités géographiques. Petit à petit, on prend en compte comme critère absolu, si ce n’est exclusif, le revenu fiscal de référence (RFR) pour le calcul de l’exonération. Or si un couple avec un RFR de 43 000 euros qui vit à Besançon appartient clairement à la classe moyenne aisée, un couple habitant à Paris ou en petite couronne avec 43 000 euros de RFR, mais environ 15 000 euros de loyer annuel, fait quant à lui partie des classes « moyennes moyennes » ! On va donc en arriver à cette situation parfaitement intenable dans laquelle certains contribuables continueront de payer la taxe d’habitation du fait de leur RFR, tout
 
 <!-- p. 126 -->
-<!-- entete-page: — 126 — -->
 
 ## en devant assumer, dans les zones urbaines denses, un loyer très élevé qui grèvera leur pouvoir d’achat, tandis que d’autres contribuables, qui vivent beaucoup mieux, bénéficieront d’une exonération totale.
 
@@ -3153,7 +3028,6 @@ Mais le faire par la suppression de la taxe d’habitation comme vous le faites 
 Ensuite, si la taxe d’habitation est cet impôt injuste que tout le monde dénonce, c’est en raison des valeurs locatives cadastrales. Or, ces valeurs sont encore utilisées pour le calcul de la taxe foncière ; il faudrait donc que vous alliez au bout de votre raisonnement. En effet, la révision des valeurs locatives a été engagée ; elle en est même à un stade avancé puisqu’une expérimentation a été
 
 <!-- p. 127 -->
-<!-- entete-page: — 127 — -->
 
 ## menée dans cinq départements. Sa mise en œuvre vous donnerait l’occasion d’aller au bout, car elle permettrait un certain lissage de l’impôt pour ceux qui pourraient y perdre.
 
@@ -3176,7 +3050,6 @@ J’ai cru comprendre que le dégrèvement se ferait sur la base du taux de 2017
 M. le président Éric Woerth. Ce sont des questions que le Rapporteur général peut sans doute éclaircir : si le dégrèvement est calculé sur la base de 2017, il me semble que les contribuables paieront la différence lorsque les élus locaux opteront pour des taux dynamiques.
 
 <!-- p. 128 -->
-<!-- entete-page: — 128 — -->
 
 M. le Rapporteur général. Sur la révision des valeurs locatives, un travail est effectivement en cours. Il est achevé pour les locaux professionnels – locaux industriels non inclus. Pour le reste, une expérimentation a été menée dans cinq départements. La Conférence nationale des territoires ne manquera pas de se saisir de la question, mais je ne vois pas pourquoi une révision en cours s’arrêterait brutalement. Cela étant, ce processus prend un certain temps : il avait été mis en marche, si j’ose dire, depuis les années 1970...
 
@@ -3195,7 +3068,6 @@ M. le président Éric Woerth. Il ne faut pas oublier la dynamique des taux, pui
 ## M. le Rapporteur général. C’est clair : dans la mesure où le système n’est pas bridé, dès qu’une collectivité augmentera ses taux, il y aura, au profit de la collectivité, une émission de la taxe d’habitation, qui ne sera pas totalement
 
 <!-- p. 129 -->
-<!-- entete-page: — 129 — -->
 
 annulée par le dégrèvement, et le contribuable recevra effectivement une feuille de taxe d’habitation. À un bémol près : le minimum de perception écarte les recouvrements inférieurs à 12 euros, ce qui peut avoir un effet assez important dans le cas d’une faible augmentation de taux.
 
@@ -3214,7 +3086,6 @@ Je ne conteste pas le soutien au pouvoir d’achat, mais la mise en forme et la 
 ## M. Philippe Vigier. Enfin !
 
 <!-- p. 130 -->
-<!-- entete-page: — 130 — -->
 
 M. Charles de Courson. Quels sont les motifs de la suppression de la taxe d’habitation pour 80 % de nos concitoyens ? On nous dit que c’est un impôt injuste. Mais entre nous, si vous connaissez un impôt juste, venez me voir... tous les impôts sont plus ou moins injustes. La représentante de La République en Marche lui reproche en premier lieu de ne pas tenir compte du revenu. C’est totalement méconnaître la taxe d’habitation, puisque 20 % des redevables en sont exonérés – en moyenne nationale. Mais combien à Sarcelles, monsieur Pupponi ?
 
@@ -3237,7 +3108,6 @@ L’injustice de la taxe d’habitation peut parfaitement se résoudre par la r�
 ## M. Gilles Carrez. Exactement !
 
 <!-- p. 131 -->
-<!-- entete-page: — 131 — -->
 
 M. Charles de Courson. Par ailleurs, avez-vous réfléchi à la dérégulation du système ? Car il y avait des liaisons inter-taux entre taxe d’habitation et taxes sur les entreprises, pour protéger ces dernières. Si seulement 5 % des ménages continuent de payer la taxe d’habitation, ce sera une dérégulation complète. Et si des communes d’extrême-gauche disent qu’il n’y a qu’à faire payer les entreprises ?
 
@@ -3258,7 +3128,6 @@ On touche enfin à la question du financement des collectivités. Cela représen
 Un de nos collègues du groupe de La République en Marche nous a expliqué qu’il fallait peut-être revoir en partie ce sujet l’année prochaine ; je les invite quant à moi à le revoir globalement : il faut une refonte complète de toute la fiscalité locale. Quand nous vous avons demandé la suppression du « verrou de Bercy », vous nous avez répondu qu’il fallait créer une mission ; nous vous invitons à faire la même chose. Créons une mission d’information, remettez à 2019 cette réforme de la taxe d’habitation, réfléchissons ensemble à une véritable refonte de la fiscalité locale. Nous aurons ainsi fait œuvre utile.
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 M. le président Éric Woerth. En général, tous les impôts sont considérés comme injustes – j’ai quelque expérience dans ce domaine : l’impôt sur les sociétés est injuste, parce qu’il y a des petites et des grandes entreprises, l’impôt sur le revenu est injuste parce qu’hyper-concentré. Mais, à chaque fois qu’un impôt injuste est remplacé, il est en général remplacé par un impôt encore plus injuste... Je l’ai noté au moment de la suppression de la taxe professionnelle.
 
@@ -3273,7 +3142,6 @@ En premier lieu, l’idée que si l’on touche 80 % des redevables, cela ne con
 Du coup, et c’est la seconde chose qui me gêne, nos collègues de La République en Marche laissent ensuite entendre qu’ils ne seraient pas hostiles, dans leur for intérieur, à l’idée de revoir tout cela à un moment ou un autre... Mais peu importent nos sentiments profonds : le fait est que ce système, que je vais voter, pose un problème général de fiscalité locale. Chacun sait que tout cela se terminera par la suppression totale de la taxe d’habitation. Plutôt que de dire qu’on le fera peut-être un jour, il faudrait s’engager sur un parcours précis, et dans un avenir proche, sur ce que devient la fiscalité locale. Force est d’admettre qu’on en a fichu l’essentiel en l’air au cours des dernières années : les quatre vieilles sont maintenant plus que « subclaquantes » ! Il faut nous y pencher d’une manière ou d’une autre, monsieur le président, dans le cadre d’un groupe de travail ou de toute autre forme de réflexion précise sur l’avenir de notre fiscalité locale, en y intégrant la suppression totale de la taxe d’habitation.
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 M. le Rapporteur général. C’est exactement la mission confiée à Alain Richard dans le cadre de la Conférence nationale des territoires, qui associera bien évidemment à cette étude prospective les commissions des finances des deux assemblées. Le Président de la République lui-même a envisagé une trajectoire proche de celle que vous décrivez ; il faudra faire en sorte que nous existions au sein de cette mission, mais elle est d’ores et déjà engagée.
 
@@ -3286,7 +3154,6 @@ Mais un autre élément pourrait encore l’aggraver : le lien entre les différ
 M. Stanislas Guerini. En vous écoutant, chers collègues, je me prends presque à regretter que vous n’ayez pas profité d’être collectivement aux affaires depuis trente ans pour mettre en œuvre tout ce que vous proposez... Les propos du Rapporteur général répondent aux objections de MM. Vigier et Aubert : la dynamique de la taxe d’habitation sera bel et bien préservée dans la mesure où un élu local, s’il décide de l’augmenter, pourra le faire, et l’augmentation ne portera pas que sur les 20 % qui la paient encore, mais sur l’assiette entière de la taxe d’habitation. L’impôt ne se concentrera pas sur les 20 % : le taux, si l’élu en décide ainsi, augmentera pour tout le monde, à ceci près que cela se verra un petit peu plus.
 
 <!-- p. 134 -->
-<!-- entete-page: — 134 — -->
 
 M. Benoit Simian. Monsieur Vigier, sachez que le groupe La République en Marche compte aussi des maires dans ses rangs. J’en ai fait partie et j’ai même siégé à la commission des finances de l’Association des maires de France. L’idée d’une révision des valeurs locatives remonte aux années 1970 ; on n’a jamais réussi...
 
@@ -3309,7 +3176,6 @@ Deuxièmement, vous dites que c’est une mesure phare pour les classes moyennes
 M. le Rapporteur général. Les dégrèvements qui existaient jusqu’alors ne modifiaient pas la règle fondamentale du lien entre les taux ; les dégrèvements complémentaires ne la modifient pas davantage. Simplement, le contribuable national se substitue au contribuable local. C’est déjà le cas à l’heure actuelle, ce le sera un peu plus demain.
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 ## M. Jean-Paul Mattei. Cet article 3 se trouve dans le fil de la campagne électorale des présidentielle et des législatives. Dégrever 80 % des contribuables à la taxe d’habitation est une bonne mesure ; on aura un signe clair.
 
@@ -3328,7 +3194,6 @@ M. Charles de Courson. Est-il tenable de laisser seulement 20 % de nos concitoye
 ## M. le Rapporteur général. Si je lis bien cet amendement, vous proposez une suppression complète de la taxe d’habitation, avec pour gage la TVA et les droits sur les tabacs.
 
 <!-- p. 136 -->
-<!-- entete-page: — 136 — -->
 
 Il y a d’abord un problème de fond : votre amendement aboutit à geler totalement la situation en 2017, et donc à pérenniser les problèmes liés aux valeurs locatives par exemple. Je crois même qu’il amplifie ces décalages à l’avenir, compte tenu du dynamisme de la recette de la TVA.
 
@@ -3349,7 +3214,6 @@ M. le Rapporteur général. Votre amendement tend à encadrer la politique fisca
 ## Avis défavorable.
 
 <!-- p. 137 -->
-<!-- entete-page: — 137 — -->
 
 M. Marc Le Fur. M. de Courson a bien posé le problème, et j’y reviendrai avec mon amendement I-CF323. Comment préserver la liberté des taux quand, dans certaines communes, les contribuables seront très peu nombreux ? Le taux de 20 % est national : il y aura parfois 2 % ou 3 % de ménages qui paieront la taxe d’habitation. Cela encourage l’irresponsabilité fiscale !
 
@@ -3376,7 +3240,6 @@ M. le Rapporteur général. Vous proposez une modulation du dégrèvement de tax
 ## La commission se saisit de l’amendement I-CF290 de M. Gilles Carrez.
 
 <!-- p. 138 -->
-<!-- entete-page: — 138 — -->
 
 M. Gilles Carrez. Cet amendement porte à nouveau sur la liberté des taux. Le Rapporteur général nous a rassurés : la liberté des taux n’est pas limitée, nous dit-il. Mais je lis cette phrase à la fin de l’exposé des motifs : « Un mécanisme de limitation des hausses de taux décidées ultérieurement par les collectivités […], de manière à garantir un dégrèvement complet, en 2020, pour les foyers concernés, sera discuté dans le cadre de la Conférence nationale des territoires. » Permettez-moi de rappeler comment le système fonctionne.
 
@@ -3393,7 +3256,6 @@ De plus, les collectivités territoriales sont concrètement incitées à augmen
 ## M. le Rapporteur général. Monsieur Carrez, cette phrase est suivie d’une autre, la dernière : « Dans ce cadre sera également mise à l’étude une refonte plus globale de la fiscalité locale. »
 
 <!-- p. 139 -->
-<!-- entete-page: — 139 — -->
 
 ## M. Gilles Carrez. Parole, parole !
 
@@ -3424,7 +3286,6 @@ Cet amendement porte sur le cas, qui pourrait aussi bien concerner par exemple d
 M. le Rapporteur général. Je m’en tiens pour ma part à ce qu’a dit M. le ministre hier devant la représentation nationale : cette situation particulière, maintenant bien identifiée, sera réglée par un amendement au projet de loi de financement de la sécurité sociale pour 2018. En attendant, avis défavorable.
 
 <!-- p. 140 -->
-<!-- entete-page: — 140 — -->
 
 M. Julien Aubert. Je ne voudrais pas me poser pas en arbitre des désaccords qui se font jour au sein de la majorité. Mais cet exemple illustre combien il est difficile d’arriver avec des idées simples au pays de la fiscalité compliquée... Ce qui paraissait imparable sur le papier va devenir une usine à gaz ! Si vous vouliez vraiment réduire les injustices, il aurait mieux valu se pencher sur l’architecture du système tout entier. À vouloir vous rattraper aux branches pour toute une série de catégories de contribuables, votre système ne gagnera pas en lisibilité.
 
@@ -3445,7 +3306,6 @@ M. Marc Le Fur. Je voudrais pour ma part soulever la question des effets de cett
 Toutefois, j’émettrai un avis défavorable. Dans les différents dispositifs fiscaux et sociaux – exonération ou allégement de taxe foncière et de taxe d’habitation, exonération ou taux réduit de CSG – les demi-parts au-delà de la première part représentent généralement un peu moins d’un quart du montant de la première part. Cela vise à prendre en considération les charges des personnes vivant sous le même toit, mais aussi les économies d’échelle qui en découlent.
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 ## Dans le cadre du plafonnement de la taxe d’habitation, le ratio de la demi-part supplémentaire par rapport à la première part est même moins élevé : 18 % – 4 631 euros rapportés à 25 180 euros – contre 22 % dans le dispositif proposé.
 
@@ -3470,7 +3330,6 @@ M. Marc Le Fur. Absolument. Je vous propose donc de porter le seuil mettant fin 
 M. le Rapporteur général. Avis défavorable. Votre amendement accroîtrait fortement le champ du mécanisme de lissage – plus pour les célibataires que pour les couples d’ailleurs. Au lieu de s’appliquer entre 27 000 et 28 000 euros, le lissage s’appliquerait pour un célibataire entre 27 000 et 33 000 euros ; pour les couples, au lieu de s’appliquer entre 43 000 et 45 000 euros, il s’appliquerait entre 43 000 et 50 000 euros.
 
 <!-- p. 142 -->
-<!-- entete-page: — 142 — -->
 
 Ce faisant, l’amendement accroît sensiblement le champ de l’allégement de taxe d’habitation : pour un célibataire, le dégrèvement serait égal à 66 % du dégrèvement plein pour un RFR de 29 000 euros et de 33 % pour un RFR de 31 000 euros. Au motif d’atténuer davantage les effets de seuils, vous étendez notablement le nombre de bénéficiaires du dégrèvement. Encore une fois, les seuils retenus permettent de couvrir environ 80 % des ménages et il ne me semble pas nécessaire d’aller au-delà.
 
@@ -3491,7 +3350,6 @@ Mme Véronique Louwagie. Il s’agit là d’un problème d’évaluation préal
 ## L’amendement est retiré.
 
 <!-- p. 143 -->
-<!-- entete-page: — 143 — -->
 
 ## Puis la commission se saisit de l’amendement I-CF323 de M. Marc Le Fur.
 
@@ -3516,7 +3374,6 @@ M. le Rapporteur général. Le montant total de ces frais de gestion est de 2,4 
 M. Éric Alauzet. Une incrédulité, de plus ou moins bonne foi, s’est manifestée sur la compensation du dégrèvement et sur son évolution au fil des ans. Mon amendement tend donc à préciser que la revalorisation se fera, tous les ans, sur la base du coefficient d’augmentation des valeurs locatives cadastrales, celles-ci étant, depuis l’an dernier, grâce à un amendement déposé par Mme Valérie Rabault, revalorisées chaque année en fonction de l’inflation. Ce serait une première : les compensations n’évoluaient jusqu’ici jamais avec l’inflation. Cette précision serait de nature à restaurer la confiance entre l’État et les collectivités locales.
 
 <!-- p. 144 -->
-<!-- entete-page: — 144 — -->
 
 ## M. le Rapporteur général. Cet amendement est satisfait par l’article 3. Ni le Gouvernement ni le Rapporteur général n’entendent remettre en cause ce dispositif.
 
@@ -3543,7 +3400,6 @@ Mme Valérie Rabault. Toutes nos discussions depuis ce matin montrent que nous a
 M. Charles de Courson. Il conviendrait aussi de savoir quelles sont les idées de substitution par une autre source fiscale qui permette de préserver l’autonomie financière des collectivités territoriales. Car en réalité on supprime à terme la taxe d’habitation. On nous dit qu’une conférence va y réfléchir ; il aurait mieux valu se poser la question dès le départ. Tel est l’esprit de mon amendement.
 
 <!-- p. 145 -->
-<!-- entete-page: — 145 — -->
 
 ## Mme Amélie de Montchalin. Mon amendement procède de la même idée : le but est de créer la confiance en montrant que les engagements que nous prenons seront tenus.
 
@@ -3568,7 +3424,6 @@ M. Jean-Paul Dufrègne. Cet amendement pose les bases d’une révision des vale
 M. le Rapporteur général. C’est une demande très intéressante. Le Gouvernement a transmis au Parlement en février 2017 un rapport présentant les résultats des expérimentations conduites dans cinq départements mais les simulations publiées ne portent que sur la taxe foncière. Avis favorable.
 
 <!-- p. 146 -->
-<!-- entete-page: — 146 — -->
 
 ## La commission adopte l’amendement I-CF273 (amendement n° I-577).
 
@@ -3599,7 +3454,6 @@ L’article a été adopté sans modifications par la commission des finances.
 Depuis le 1er février 2014, les services de presse en ligne sont soumis à un taux réduit de TVA, en dépit du fait que la réglementation européenne n’autorise pas à ce jour les États membres à mettre en place un tel taux pour les services électroniques.
 
 <!-- p. 147 -->
-<!-- entete-page: — 147 — -->
 
 Dans l’attente d’une modification de la directive relative au système commun de TVA (1), les acteurs économiques ayant recours au taux réduit doivent respecter les règles communes en matière de détermination de l’assiette de la TVA, en particulier celles applicables aux offres composites, c’est-à-dire aux offres associant pour un prix forfaitaire la vente de plusieurs services ou produits relevant de taux de TVA différents.
 
@@ -3616,7 +3470,6 @@ La loi du 27 février 2014 harmonisant les taux de TVA applicables à la presse 
 (1) Directive n° 2006/112/CE du Conseil du 28 novembre 2006 relative au système commun de taxe sur la valeur ajoutée. (2) Loi n° 2014-237 du 27 février 2014 harmonisant les taux de la taxe sur la valeur ajoutée applicables à la presse imprimée et à la presse en ligne issue de la proposition de loi de MM. Bruno Le Roux, Patrick Bloche et Michel Françaix et plusieurs de leurs collègues tendant à harmoniser les taux de la taxe sur la valeur ajoutée applicables à la presse imprimée et à la presse en ligne, Assemblée nationale, XIVe législature, n° 1730, 24 janvier 2014.
 
 <!-- p. 148 -->
-<!-- entete-page: — 148 — -->
 
 #### 1. Les services de presse en ligne bénéficient d’un taux de TVA super-réduit depuis le 1er février 2014
 
@@ -3635,7 +3488,6 @@ Pour bénéficier du taux super-réduit de TVA, les services de presse en ligne 
 (1) Loi n° 86-897 du 1er août 1986 portant réforme du régime juridique de la presse. (2) Décret n° 2009-1340 du 29 octobre 2009 pris pour application de l’article 1er de la loi n° 86-897 du 1er août 1986 portant réforme du régime juridique de la presse.
 
 <!-- p. 149 -->
-<!-- entete-page: — 149 — -->
 
 - mettre à disposition du public un contenu original, composé d’informations présentant un lien avec l’actualité et ayant fait l’objet, au sein du service de presse en ligne, d’un traitement à caractère journalistique ;
 
@@ -3660,7 +3512,6 @@ Le taux réduit de 2,1 % s’applique non seulement aux prestations de service e
 En application de l’article 98 de la directive, l’annexe III liste de manière limitative les biens et les services éligibles à un taux réduit ou intermédiaire de TVA. Elle permet aux États membres de soumettre notamment à l’un de ces deux taux : la fourniture de livres et produits assimilés tels que les journaux et périodiques, la réception de services de radiodiffusion et de télévision, ou encore les prestations de services fournies par les écrivains, compositeurs et interprètes. Le paragraphe 2 de l’article 98 de la même directive dispose toutefois que les taux réduits ne sont pas applicables aux services fournis par voie électronique, notamment ceux visés à l’annexe II, en particulier : « la fourniture d’images, de textes et d’informations » ou encore « la fourniture de textes, de musique ou de films ». Les services de presse en ligne ne sont donc pas juridiquement éligibles au taux réduit de 5,5 % ou au taux intermédiaire de 10 % en l’état actuel de la directive. Ces derniers bénéficient pour autant depuis 2014 d’un taux dit super-réduit de 2,1 % en France métropolitaine.
 
 <!-- p. 150 -->
-<!-- entete-page: — 150 — -->
 
 L’application des taux super-réduit est encadrée par l’article 110 de la directive qui impose aux États membres une clause dite « de gel » : « les États membres qui, au 1er janvier 1991, […] appliquaient des taux réduits inférieurs au minimum fixé à l’article 99 [soit 5 %] peuvent continuer à les appliquer » sans pour autant y rendre éligibles de nouvelles opérations. La presse imprimée bénéficie de cette clause, en vertu de laquelle elle se voit appliquer le taux super-réduit de 2,1 %. Néanmoins, la mise en place en 2014 d’un taux super-réduit pour la presse en ligne est postérieure à 1991 et enfreint les dispositions relatives à la clause de gel en matière des taux super-réduits. Par conséquent, la France a fait l’objet d’une mise en demeure par la Commission européenne le 10 juillet 2014 pour l’application du taux super-réduit de TVA à la presse en ligne. Les autorités françaises y ont répondu le 12 septembre 2014 et n’ont pas reçu de nouvelle demande de la Commission.
 
@@ -3669,7 +3520,6 @@ La réglementation européenne pourrait, en effet, être amenée à évoluer dan
 Dans l’attente d’une telle évolution ou d’une condamnation par la Cour de justice de l’Union européenne, il revient aux autorités françaises de s’assurer que la mise en œuvre du taux réduit respecte les règles applicables en matière d’assiette de la TVA, notamment dans le cadre des offres composites. Ces règles prévoient une ventilation de la base d’imposition selon un double critère de réalisme économique et de simplicité de mise en œuvre pour les redevables.
 
 <!-- p. 151 -->
-<!-- entete-page: — 151 — -->
 
 #### B. LA RÉPARTITION DE L’ASSIETTE DE LA TVA AU SEIN DES OFFRES COMPOSITES DOIT RESPECTER UN PRINCIPE DE RÉALISME ÉCONOMIQUE ET DE SIMPLICITÉ
 
@@ -3688,7 +3538,6 @@ Aussi, lorsque, pour un prix global et forfaitaire, une offre composite associe 
 TVA-SECT-40-40-20140131 (lien).
 
 <!-- p. 152 -->
-<!-- entete-page: — 152 — -->
 
 #### La répartition de la TVA dans le cadre d’une offre composite : le cas pratique d’une formule dans un établissement de restauration
 
@@ -3707,7 +3556,6 @@ La méthode de ventilation retenue devient rapidement source de complexité dans
 En 2004, le groupe de télécommunication Free lançait la première offre dite « triple play », incluant dans une même offre, à prix forfaitaire de 29,99 euros, l’accès à internet, la téléphonie fixe et des services de télévision. Rapidement rejoints par les autres fournisseurs d’accès à internet, ces derniers ont, conformément à l’article 268 bis du CGI, répartis la base imposable à la TVA selon les activités soumises à cette date au taux réduit (services de télévision) et celles soumises au taux normal (internet et téléphonie). Ils se sont par la suite adressés à l’administration fiscale, afin d’obtenir de celle-ci un rescrit qui a validé la répartition du taux réduit sur près de la moitié des recettes.
 
 <!-- p. 153 -->
-<!-- entete-page: — 153 — -->
 
 La Commission européenne, rapidement saisie de plaintes de la part d’opérateurs étrangers préoccupés des risques de distorsion sur le marché européen des télécommunications, a estimé qu’en appliquant le taux réduit sur la moitié de la facture des offres « triple play », les opérateurs français disposaient d’un avantage considérable sur leurs concurrents étrangers. Elle a donc adressé une mise en demeure à la France le 18 mars 2010, lui reprochant de contourner l’interdiction d’appliquer le taux réduit de TVA aux services fournis par voie électronique et estimant que la proportion bénéficiant du taux réduit au sein des offres « triple play » n’était pas réaliste par rapport à la valeur économique respective des différentes prestations. Elle notait, par ailleurs, qu’un nombre très significatif d’abonnés avaient souscrits une offre composite incluant les services de télévision alors même que ces derniers n’avaient pas demandé à leurs fournisseurs d’accès le décodeur nécessaire.
 
@@ -3720,7 +3568,6 @@ La société Numericable avait en effet décidé d’offrir à ses abonnés un s
 (1) Loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011. (2) CCA de Versailles, 20 juillet 2017, Société NC Numericable, n° 15VE02505 (lien).
 
 <!-- p. 154 -->
-<!-- entete-page: — 154 — -->
 
 réservé aux services de télévision sur la quasi-intégralité de l’offre forfaitaire proposé à ses clients, sans tenir compte de la valeur de marché ou du coût effectif des prestations de téléphonie ou d’accès à internet. Par conséquent, la cour estime que la société Numericable « n’apporte aucun élément permettant de définir avec une exactitude suffisante le coût effectif de chacune des prestations fournies », et que « à défaut de toute autre méthode permettant de ventiler avec une précision suffisante la part respective des prestations après remise composant le prix global de l’offre de la société NC NUMERICABLE, c’est à bon droit que l’administration (…) a procédé à la ventilation de cette remise au prorata du montant de chaque prestation facturée ».
 
@@ -3733,7 +3580,6 @@ Dans le cadre de l’enrichissement de leurs offres d’accès à internet et de
 En incluant un service de presse en ligne dans leur forfait téléphonique ou dans leurs offres « triple play », certains opérateurs de télécommunication ont appliqué, conformément à l’article 268 bis du CGI, le taux super-réduit de TVA sur une partie de la facture de chaque abonné. La souscription à ces nouveaux services de presse se fait de manière automatique pour la plupart des clients, le coût pour ces derniers étant neutre, puisque le prix facturé pour le service est compensé par plusieurs remises successives à la fois sur le service presse lui-même mais également sur les forfaits de téléphonie ou d’accès à internet. Les opérateurs concernés procèdent ainsi à une ventilation de la base imposable entre le service presse (2,1 %) et le service internet ou téléphonie (20 %).
 
 <!-- p. 155 -->
-<!-- entete-page: — 155 — -->
 
 EXEMPLES D’APPLICATION DU TAUX RÉDUIT À LA PRESSE EN LIGNE
 
@@ -3767,7 +3613,6 @@ Si la méthode utilisée semble conforme à l’article 268 bis du CGI dans la m
 - la solution, proposée par le présent article et plus conforme à l’esprit du taux réduit de TVA pour les services de presse en ligne, qui consiste à appliquer le taux réduit uniquement aux sommes effectivement payées par le fournisseur d’accès pour l’acquisition des prestations fournies par les éditeurs de presse : il s’agit, au sein de l’abonnement, d’appliquer le taux réduit uniquement aux sommes versées aux éditeurs de presse pour l’accès par l’usager à un service de presse ou une publication de presse numérisée.
 
 <!-- p. 156 -->
-<!-- entete-page: — 156 — -->
 
 Dans le premier cas, le taux réduit de TVA bénéficie davantage aux opérateurs de télécommunication et est réparti sans lien avec le niveau de consommation réel des services de presse ; dans le second cas, elle bénéficie en premier lieu aux éditeurs de presse et tient compte de la consommation effective de chaque usager, ce qui semble davantage conforme aux intentions du législateur en matière de soutien économique à la presse et, sans préjuger de la position de l’administration fiscale, économiquement plus réaliste.
 
@@ -3784,7 +3629,6 @@ Dans ce contexte, l’application du taux de TVA super-réduit constitue pour le
 (1) M. Patrick Bloche, Rapport au nom de la commission des affaires culturelles et de l’éducation sur la proposition de loi tendant à harmoniser les taux de la taxe sur la valeur ajoutée applicables à la presse imprimée et à la presse en ligne, Assemblée nationale, XIVe législature, n° 1730, 29 janvier 2014 (lien).
 
 <!-- p. 157 -->
-<!-- entete-page: — 157 — -->
 
 Elle doit permettre de soutenir un secteur dont l’activité présente un caractère d’intérêt général indéniable qu’il s’agisse de la diffusion d’une culture pluraliste ou d’instruction, d’éducation et d’information. Il n’est inversement pas dans l’intention du législateur d’apporter par ce biais un soutien fiscal, de manière directe ou indirecte, au développement du secteur des communications électroniques.
 
@@ -3799,7 +3643,6 @@ Dans ce contexte très concurrentiel de guerre des prix, l’utilisation d’un 
 (1) Observatoire des marchés des communications électroniques, Les services de communications électroniques en France, Année 2016, ARCEP, 19 mai 2017 (lien).
 
 <!-- p. 158 -->
-<!-- entete-page: — 158 — -->
 
 Dans ce contexte très concurrentiel, il peut être légitimement posé la question de savoir si le déploiement généralisé des services de presse en ligne par certains fournisseurs d’accès relève davantage d’une stratégie d’optimisation fiscale que d’une politique de développement d’une nouvelle offre commerciale. En l’espèce, le Syndicat de la presse indépendante d’information en ligne (SPILL), qui fédère une partie de la presse en ligne, dénonce un « hold-up fiscal » dont « la fonction essentielle est de réduire l’impôt », quels que soient les besoins ou l’intérêt de leurs clients en matière de services de presse en ligne (1).
 
@@ -3820,7 +3663,6 @@ L’intervention du législateur répond aussi à la nécessité de sécuriser j
 hold-up fiscal, communiqué du 12 juillet 2017 (lien).
 
 <!-- p. 159 -->
-<!-- entete-page: — 159 — -->
 
 ## applicable aux recettes des services de presse en ligne. Il permet ainsi de préserver des règles de saines concurrences qui ne se fassent pas au détriment de la dépense fiscale de l’État et du soutien au secteur de la presse en ligne.
 
@@ -3835,7 +3677,6 @@ Le 2° du I précise également qu’aux sommes payées pour l’acquisition des
 Enfin, le 1° du I de l’article proposé modifie l’article 298 septies du CGI et apporte une précision au champ d’application de la TVA réduite à la presse, déjà mise en œuvre dans les faits par la doctrine fiscale : il précise que le taux réduit s’applique non seulement aux services de presse en ligne, mais également aux versions numérisées d’une publication de presse. La disposition vise ainsi la lecture, sur un support électronique, d’une version numérisée d’une publication de
 
 <!-- p. 160 -->
-<!-- entete-page: — 160 — -->
 
 ## presse initialement imprimée. La disposition permet d’éviter de soumettre au taux normal les versions numérisées de presse imprimée, alors que ces dernières et les services de presse en ligne sont soumis au taux de 2,1 %.
 
@@ -3864,7 +3705,6 @@ Les associations de SAP prestataires, désormais tenues de détenir l’autorisa
 La loi ASV a modifié le régime juridique des services d’aide et d’accompagnement à domicile intervenant en tant que prestataires auprès des personnes âgées et handicapées, modifiant le régime d’autorisation applicable aux activités de SAP prestataires.
 
 <!-- p. 161 -->
-<!-- entete-page: — 161 — -->
 
 #### Principaux amendements adoptés par la commission des finances
 
@@ -3885,7 +3725,6 @@ Ils sont exercés soit par une entreprise (sous la forme d’une société ou d�
 (1) Loi n° 2015-1776 du 28 décembre 2015 relative à l’adaptation de la société au vieillissement.
 
 <!-- p. 162 -->
-<!-- entete-page: — 162 — -->
 
 ## La filière des SAP se structure autour de plusieurs modalités d’intervention qui sont définies par l’article L. 7232–6 du code du travail, notamment :
 
@@ -3910,7 +3749,6 @@ L’article L. 7232–1 du code du travail dispose que « toute personne morale 
 (1) Décret n° 2016-750 du 6 juin 2016 relatif à la liste des activités de services à la personne soumises à agrément ou à autorisation dans le cadre du régime commun de la déclaration.
 
 <!-- p. 163 -->
-<!-- entete-page: — 163 — -->
 
 - la garde à domicile ou l’accompagnement dans leurs déplacements en dehors de leur domicile (promenades, transport, actes de la vie courante) des enfants de moins de trois ans, indépendamment du mode de réalisation de la prestation (prestataire, mandataire ou mise à disposition) ;
 
@@ -3929,7 +3767,6 @@ Afin de permettre aux départements, chefs de file des politiques d’action soc
 Les OSP concernés sont le plus souvent constitués sous la forme de services d’aide et d’accompagnement à domicile (SAAD), qui désignent des organismes privés ou publics qui interviennent pour des actions liées aux actes essentiels de la vie, au soutien à domicile, à la préservation ou la restauration de l’autonomie dans l’exercice des activités de la vie quotidienne auprès des personnes âgées ou handicapées ou souffrant d’une pathologie chronique ainsi que des familles fragilisées. Ils interviennent en tant qu’OSP prestataire et emploient des aides ménagères et des auxiliaires de vie qui interviennent chez les publics fragiles concernés. L’allocation personnalisée d’autonomie (APA) et la prestation de compensation du handicap (PCH), toutes les deux versées par le département,
 
 <!-- p. 164 -->
-<!-- entete-page: — 164 — -->
 
 ## peuvent contribuer à financer le coût de l’intervention d’un SAAD respectivement pour les personnes âgées en perte d’autonomie et pour celles en situation de handicap.
 
@@ -3944,7 +3781,6 @@ L’autorisation, prévue à l’article L. 313-1 du CASF, est délivrée par le
 - l’aide personnelle à domicile aux familles fragilisées, uniquement en mode prestataire ; (1) Décret n° 2016-502 du 22 avril 2016 relatif au cahier des charges national des services d’aide et d’accompagnement à domicile et modifiant le code de l’action sociale et des familles.
 
 <!-- p. 165 -->
-<!-- entete-page: — 165 — -->
 
 - la prestation de conduite du véhicule personnel des personnes âgées ou handicapées ou atteintes de pathologies chroniques du domicile au travail, sur le lieu de vacances ou pour des démarches administratives, uniquement en mode prestataire ;
 
@@ -3963,7 +3799,6 @@ L’article D. 7231–1 du code du travail précise ainsi que les activités de 
 Le CGI détermine au profit de certains OSP un régime dérogatoire d’impôt sur les sociétés (IS) et d’exonération de TVA. Au sein de ce régime, il convient toutefois de distinguer celui particulier des associations de SAP, partie intégrante des OSP, qui bénéficient d’un régime encore plus particulier.
 
 <!-- p. 166 -->
-<!-- entete-page: — 166 — -->
 
 #### 1. L’assujettissement des OSP aux impôts commerciaux tels que l’impôt sur les sociétés
 
@@ -3984,7 +3819,6 @@ Toutefois, les OSP déclarées bénéficient de deux taux réduits de TVA, afin 
 - soit d’un taux réduit de TVA à 5,5 % pour les prestations de SAP exclusivement liées aux gestes essentiels de la vie quotidienne des personnes handicapées ou âgées dépendantes (D de l’article 278-0 bis du CGI) ;
 
 <!-- p. 167 -->
-<!-- entete-page: — 167 — -->
 
 - soit d’un taux réduit de TVA à 10 % pour les prestations de SAP nécessaires à la vie courante pour tout public (i de l’article 279 du CGI).
 
@@ -4009,7 +3843,6 @@ Les activités de SAP répondent à des besoins spécifiques vers des publics fr
 valeur ajoutée.
 
 <!-- p. 168 -->
-<!-- entete-page: — 168 — -->
 
 ## assurer des services d’aide aux publics fragiles, quel que soit leur niveau de revenu.
 
@@ -4024,7 +3857,6 @@ Cette estimation souligne le caractère déterminant du soutien public dans un s
 (1)  Direction de l’animation de la recherche, des études et des statistiques (DARES), « Les services à la personne en 2015 », DARES Résultats, n° 011, février 2017 (lien). (2) « La politique de soutien aux services à la personne », Lettre Trésor-Éco, n° 175, août 2016 (lien). (3) Évaluations des voies et des moyens, tome II, annexe au projet de loi de finances pour 2017.
 
 <!-- p. 169 -->
-<!-- entete-page: — 169 — -->
 
 #### III. LE DISPOSITIF PROPOSÉ ET LES ENJEUX JURIDIQUES
 
@@ -4043,7 +3875,6 @@ L’incidence économique et budgétaire de la mesure est minime voire nulle pui
 La direction de l’animation de la recherche, des études et des statistiques (DARES) du ministère du travail estime que le nombre d’associations agissant comme prestataires de SAP s’élevait en 2015 à 4 480 organismes sur un total de 26 270 OSP prestataires, ce qui représente environ 21 % des OSP. Les heures rémunérées en prestataire par ces associations représentaient en 2015 près de 208 millions d’heures, en diminution de – 1,9 % par rapport à 2014, sur un total de 371 millions d’heures pour l’ensemble des OSP prestataires. Au cours de la même année, le nombre d’heures facturées en prestataire a augmenté de + 7,4 % pour les entreprises de SAP et diminué de – 4 % pour les organismes publics. Les heures rémunérées en mode prestataire sont pour 62 % des heures d’aide aux personnes âgées et/ou handicapées, 34 % des heures d’aides de la vie quotidienne
 
 <!-- p. 170 -->
-<!-- entete-page: — 170 — -->
 
 ## et 5 % de la garde d’enfants. Les organismes prestataires emploient plus de 415 000 intervenants (+ 0,3 %) en 2015 (1).
 
@@ -4064,7 +3895,6 @@ M. Jean-Louis Bourlanges. Je partage le souci de Mme Dalloz mais, avec les exon�
 (1) Direction de l’animation de la recherche, des études et des statistiques (DARES), « Les services à la personne en 2015 », DARES Résultats, n° 011, février 2017 (lien).
 
 <!-- p. 171 -->
-<!-- entete-page: — 171 — -->
 
 ## M. le Rapporteur général. L’évaluation est dans mon rapport. Je propose d’examiner si certains éléments y manquent, auquel cas nous chercherons les réponses que demande Mme Dalloz.
 
@@ -4093,7 +3923,6 @@ La loi de finances rectificative pour 1993 a étendu l’exonération de TVA app
 L’article 56 de la loi du 9 août 2004 relative à la politique de santé publique a encadré les conditions d’exercice à titre professionnel des psychothérapeutes.
 
 <!-- p. 172 -->
-<!-- entete-page: — 172 — -->
 
 #### Principaux amendements adoptés par la commission des finances
 
@@ -4116,7 +3945,6 @@ Le c de l’article 132 de la directive relative au système commun de TVA (1) a
 (1) Directive n° 2006/112/CE du Conseil du 28 novembre 2006 relative au système commun de taxe sur la valeur ajoutée.
 
 <!-- p. 173 -->
-<!-- entete-page: — 173 — -->
 
 d’un traitement d’une ou de plusieurs maladies. La Cour de justice de l’Union européenne (CJUE) a précisé que seules les prestations dispensées aux personnes dans une finalité thérapeutique sont susceptibles de bénéficier de l’exonération de TVA. De telles prestations sont entendues comme celles menées dans le but de prévenir, de diagnostiquer, de soigner et de guérir des maladies ou anomalies de santé.
 
@@ -4141,7 +3969,6 @@ TITRES DE PSYCHOLOGUES ET PSYCHOTHÉRAPEUTES FRAGILISENT LE CRITÈRE DU DIPLÔME
 BOI-TVA-CHAMP-30-10-20-10-20170607 (lien). (2) Id. (3) Loi n° 93-1353 du 30 décembre 1993 de finances rectificative pour 1993.
 
 <!-- p. 174 -->
-<!-- entete-page: — 174 — -->
 
 ## dans la fonction publique hospitalière. Or, les conditions d’usage légal du titre de psychothérapeute et de psychologue ont profondément évolué depuis cette date, fragilisant et rendant moins pertinent le critère retenu.
 
@@ -4154,7 +3981,6 @@ En raison de l’opposition des associations de psychanalystes, la disposition e
 Près de six ans après l’adoption de la loi relative à la politique de santé publique, le décret du 20 mai 2010 relatif à l’usage du titre de psychothérapeute (4) est venu préciser les modalités d’application de l’article 52 dans sa rédaction issue de la loi HPST. Ce dernier réserve l’usage du titre de psychothérapeute aux professionnels inscrits au registre national des psychothérapeutes. Il précise que (1) Compte rendu des débats à l’Assemblée nationale du 8 octobre 2003 lors de l’examen de l’amendement n° 71, présenté par M. Bernard Accoyer, dans le cadre du projet de loi relatif à la politique de santé publique (lien). (2) Loi n° 2004-806 du 9 août 2004 relative à la politique de santé publique. (3) Loi n° 2009-879 du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires. (4) Décret n° 2010-534 du 20 mai 2010 relatif à l’usage du titre de psychothérapeute.
 
 <!-- p. 175 -->
-<!-- entete-page: — 175 — -->
 
 l’inscription est enregistrée sur une liste départementale tenue par l’agence régionale de santé (ARS) sur le répertoire national d’identification des professionnels de santé (répertoire ADELI). Il prévoit enfin les conditions dans lesquelles le directeur général de l’ARS peut suspendre ou procéder à la radiation des psychothérapeutes inscrits au registre.
 
@@ -4173,7 +3999,6 @@ Sont toutefois dispensés de tout ou partie de la formation et du stage les titu
 (1) Arrêté du 19 mai 2006 relatif aux modalités d’organisation et de validation du stage professionnel prévu par le décret n° 90-255 du 22 mars 1990 modifié fixant la liste des diplômes permettant de faire usage professionnel du titre de psychologue.
 
 <!-- p. 176 -->
-<!-- entete-page: — 176 — -->
 
 - une formation théorique de 200 heures en pathologies psychiatriques, en théories de psychopathologie et en psychothérapie, ainsi qu’un stage de deux mois pour les psychanalystes régulièrement enregistrés dans leurs annuaires.
 
@@ -4200,7 +4025,6 @@ L’usage du titre de psychologue est régi par l’article 44 de la loi du 25 j
 (1) Loi n° 85-772 du 25 juillet 1985 portant diverses dispositions d’ordre social. (2) Décret n° 90-255 du 22 mars 1990 fixant la liste des diplômes permettant de faire usage professionnel du titre de psychologue. (3) Décret n° 2003-1073 du 14 novembre 2003 relatif aux conditions de délivrance de l’autorisation de faire usage professionnel du titre de psychologue.
 
 <!-- p. 177 -->
-<!-- entete-page: — 177 — -->
 
 - du diplôme de psychologue délivré par l’école des psychologues praticiens de l’Institut catholique de Paris ;
 
@@ -4233,7 +4057,6 @@ L’exonération est donc limitée à une partie des personnes pouvant faire l�
 (1) Décret n° 91-129 du 31 janvier 1991 portant statut particulier des psychologues de la fonction publique hospitalière.
 
 <!-- p. 178 -->
-<!-- entete-page: — 178 — -->
 
 ## De même, une partie des personnes autorisées à faire usage du titre de psychothérapeute, ne peuvent pas prétendre à l’exonération. Il s’agit notamment :
 
@@ -4250,7 +4073,6 @@ Or, la Cour de justice de l’Union européenne a rappelé, dans une décision p
 Dans ce cadre, le Conseil d’État a jugé, conformément à la décision préjudicielle de la CJUE, que compte tenu de l’évolution de la réglementation nationale applicable aux prestations de soins en litige, qu’il était contraire « au principe de neutralité fiscale de regarder les personnes exerçant l’activité de (1) CJUE, 27 avril 2006, Solleveld et van den Hout-van Eijnsbergen, n° C-443/04 et C-444/04 (lien).
 
 <!-- p. 179 -->
-<!-- entete-page: — 179 — -->
 
 psychothérapeute sans être titulaires de l’un des diplômes désignés au 1° du 4 de l’article 261 du CGI comme insusceptibles de disposer, de ce seul fait, pour la fourniture de telles prestations de soins, de qualifications professionnelles propres à assurer à ces prestations un niveau de qualité équivalent à celui des prestations fournies par des personnes bénéficiant, en vertu de la réglementation nationale, de l’exonération » (1).
 
@@ -4265,7 +4087,6 @@ Au regard de l’évolution de la réglementation sur l’usage des titres de ps
 (lien).
 
 <!-- p. 180 -->
-<!-- entete-page: — 180 — -->
 
 Le présent article modifie le 1° du 4 de l’article 261 du CGI afin d’étendre l’exonération de TVA actuelle aux soins pratiquées par les praticiens, non titulaires du diplôme requis à la date de sa délivrance pour être recrutés comme psychologue dans la fonction publique hospitalière, mais autorisés à faire usage légalement du titre de psychologue et de psychothérapeute. Il met ainsi fin aux critères de détention de l’un des diplômes requis pour être recruté au sein de la fonction public hospitalière, et dispose désormais que peuvent bénéficier de l’exonération les praticiens autorisés à faire usage légalement du titre de psychologues et de psychothérapeutes.
 
@@ -4282,7 +4103,6 @@ Il met ainsi fin aux distorsions de concurrence en matière d’exonération de 
 En revanche, la différence de traitement entre, d’une part, les psychanalystes détenteurs de l’un des diplômes requis pour être recruté dans la fonction publique hospitalière et, d’autre part, les psychanalystes non détenteurs d’un tel diplôme, semble toujours justifiée au motif qu’il n’existe pas à ce jour un encadrement des qualifications professionnelles minimales pour exercer ce titre. Aussi, à défaut d’une réglementation de l’usage du titre ou de la profession de psychanalystes, le critère actuel est conservé, à savoir la détention de l’un des diplômes pour être recruté comme psychologue dans la fonction publique hospitalière.
 
 <!-- p. 181 -->
-<!-- entete-page: — 181 — -->
 
 #### III. L’IMPACT BUDGÉTAIRE ATTENDU
 
@@ -4307,7 +4127,6 @@ M. Patrick Hetzel. La question présente une acuité particulière en zone front
 M. le Rapporteur général. Les activités en question consistent principalement à initier à la conduite de véhicules sportifs haut de gamme, sur des circuits automobiles pour de la conduite de vitesse. La jurisprudence des tribunaux administratifs a retiré la qualification d’enseignement à ce type d’activités, qui ne peuvent être assimilées à une activité dédiée exclusivement à l’enseignement de la conduite : si tel était le cas, elles devraient avoir pour objet « d’assurer la formation, sur un plan théorique et pratique, des personnes qui souhaitent apprendre la conduite des véhicules aptes à emprunter les voies de circulations terrestres ». Ces amendements visent en fait à contourner la jurisprudence. Avis défavorable.
 
 <!-- p. 182 -->
-<!-- entete-page: — 182 — -->
 
 Mme Véronique Louwagie. Il ne s’agit pas seulement de conduite de loisir. Ces circuits sont des espaces d’expérimentation, d’alternative à la pratique sur route, avec une politique de prévention et de sécurité routière. Il y a de la conduite de loisir et de la conduite sportive mais pas uniquement ; les aspects de prévention prennent une part de plus en plus importante.
 
@@ -4324,7 +4143,6 @@ M. Patrick Hetzel. L’intérêt général, chère collègue, nous le représent
 M. Philippe Vigier. L’article 5 sur les services à la personne ne serait-il pas catégoriel ? L’article 6 sur les psychothérapeutes ne serait-il pas catégoriel ? Ces véhicules utilisés sur les circuits participent d’un enjeu national, celui de la prévention routière et la lutte contre l’accidentologie. La France est un des deux
 
 <!-- p. 183 -->
-<!-- entete-page: — 183 — -->
 
 ## pays d’Europe ayant la plus grande attractivité en matière de circuits automobiles : les Suisses louent nos circuits.
 
@@ -4349,7 +4167,6 @@ M. le Rapporteur général. Nous présenterons des amendements sur les biens de 
 ## La commission rejette cet amendement.
 
 <!-- p. 184 -->
-<!-- entete-page: — 184 — -->
 
 ## Elle en vient ensuite à l’amendement I-CF463 de Mme Muriel Ressiguier.
 
@@ -4374,7 +4191,6 @@ M. le Rapporteur général. Certains amendements auront un jour le record des ma
 Avec un taux de 10 %, le bois de chauffage reste avantagé par rapport aux autres énergies, soumises à un taux de 20 % ainsi qu’à la taxe intérieure de consommation sur les produits énergétiques. Nous continuerons de consommer du marronnier : j’émets un avis défavorable à la destruction de cette espèce !
 
 <!-- p. 185 -->
-<!-- entete-page: — 185 — -->
 
 ## La commission rejette cet amendement.
 
@@ -4397,7 +4213,6 @@ M. Fabien Roussel. Cet amendement tend à appliquer le taux réduit de TVA de 5,
 ## Cette mesure a déjà été discutée sous le Gouvernement précédent ; elle vise à baisser le coût des transports en commun pour les usagers, et à développer les transports en commun, ce qui est singulièrement pertinent au regard des enjeux du défi climatique.
 
 <!-- p. 186 -->
-<!-- entete-page: — 186 — -->
 
 M. le Rapporteur général. Même si, sur le fond, je comprends les préoccupations ayant présidé au dépôt de ces amendements, je rappelle que leur coût s’élèverait à un demi-milliard pour les seuls transports publics urbains, et ne manquerait pas non plus de représenter un coût non négligeable pour l’ensemble des transports.
 
@@ -4420,7 +4235,6 @@ M. Patrick Mignola. J’entends l’argument juridique du Rapporteur général ;
 ## M. le Rapporteur général. Les autorités organisatrices de transports ont donc une âme ! Plus sérieusement, la problématique que vous soulevez doit être examinée dans le cadre des Assises de la mobilité, ainsi que la question de ces « migrants alternants » – c’était le terme anciennement employé par la SNCF – qui sont aussi des abonnés.
 
 <!-- p. 187 -->
-<!-- entete-page: — 187 — -->
 
 ## La commission rejette successivement les amendements
 
@@ -4445,7 +4259,6 @@ M. Fabien Roussel. L’amendement propose de continuer dans la voie ouverte par 
 M. le Rapporteur général. Je partage d’autant plus votre point de vue que cette mesure a sans doute déjà été adoptée au travers de l’article 61 de la loi de finances pour 2016... Je vous invite donc à retirer votre amendement, car il serait satisfait.
 
 <!-- p. 188 -->
-<!-- entete-page: — 188 — -->
 
 Mme Valérie Rabault. Comme nous avions rencontré quelques difficultés pour faire adopter cette mesure, nous l’avions dans un premier temps mise en place à titre expérimental ; mais peut-être le Rapporteur général pourrait-il me confirmer qu’elle a été pérennisée ?
 
@@ -4474,7 +4287,6 @@ M. le Rapporteur général. L’essentiel des produits issus de l’agriculture 
 M. François Pupponi. Il existe une anomalie dans le code général des impôts puisque tous les logements sociaux ou privés situés dans des quartiers prioritaires de la politique de la ville (QPV) sont taxés à 5,5 %, sauf le logement intermédiaire, taxé à 10 %.
 
 <!-- p. 189 -->
-<!-- entete-page: — 189 — -->
 
 Or nous avons besoin de logements intermédiaires dans ces quartiers puisque nous souhaitons réduire le nombre des logements sociaux. Mon amendement propose donc d’appliquer le même taux à l’ensemble des logements situés dans les QPV afin d’y favoriser la mixité sociale.
 
@@ -4495,7 +4307,6 @@ Toutefois, cette règle n’est pas appliquée à la TVA ; les logements sociaux
 ## Je propose de soumettre tous ces logements au même taux de 5,5 % afin que les logements intermédiaires deviennent enfin attractifs. Je pourrais aller plus loin à l’occasion de la séance publique et proposer de soumettre les logements sociaux à un taux de 10 % dans ces quartiers, car nous n’en voulons plus là où il y en a déjà beaucoup.
 
 <!-- p. 190 -->
-<!-- entete-page: — 190 — -->
 
 Mme Valérie Rabault. Monsieur le Rapporteur général, votre majorité propose de ponctionner 1,4 milliard d’euros sur les bailleurs sociaux : accepteriez-vous que, pour la séance publique, nous proposions d’harmoniser les taux de TVA réduits – particulièrement dans les QPV – applicables au logement social, au logement intermédiaire et au logement privé ?
 
@@ -4520,7 +4331,6 @@ M. le Rapporteur général. Je considère que les arguments que j’ai développ
 ## La commission rejette l’amendement.
 
 <!-- p. 191 -->
-<!-- entete-page: — 191 — -->
 
 ## * * *
 
@@ -4541,7 +4351,6 @@ Mme Sylvia Pinel. Monsieur le Rapporteur général, l’instabilité fiscale, c�
 ## L’argument que vous nous opposez ne tient pas et le comité interministériel à l’égalité et à la citoyenneté voulait précisément casser ces ghettos ; avec cette disposition, nous pouvons le faire.
 
 <!-- p. 192 -->
-<!-- entete-page: — 192 — -->
 
 Mme Amélie de Montchalin. Notre majorité a à cœur de réformer en profondeur notre système de logement. Nous aurons tout loisir d’examiner en profondeur notre système de logement social et de mixité sociale. Les débats portant sur les divers dispositifs existants seraient plus utiles dans le cadre de la réforme globale de la politique du logement. C’est une réforme complexe, qui prendra du temps, mais il me paraît un peu décalé de ne vouloir agir que sur les seuls paramètres de la TVA.
 
@@ -4558,7 +4367,6 @@ Mme Valérie Rabault. On ne peut pas, comme l’a fait Mme de Montchalin, appele
 Vous affirmez par ailleurs que la mixité ne se décrète pas. C’est peut-être le cas, mais si nous sommes tous élus ici, c’est pour faire bouger les lignes. Si effectivement nous regardons les trains passer en attendant que la mixité se fasse, elle ne se produira jamais.
 
 <!-- p. 193 -->
-<!-- entete-page: — 193 — -->
 
 ## Je perçois une contradiction dans vos propos, mes chers collègues : si vous voulez un plan global, il ne fallait pas annoncer 1,4 milliard d’euros d’économies tout de suite.
 
@@ -4577,7 +4385,6 @@ S’agissant d’un débat budgétaire, car ce n’est pas ici que nous allons p
 ## M. Éric Coquerel. Nous voterons cet amendement. Je concède qu’à travers lui on ne traite pas globalement la question du logement. Mais la baisse annoncée de 1,8 milliard d’euros et l’annonce des concessions faites aux villes qui ne respectent pas les dispositions de la loi « SRU » nous conduisent à évoquer le sujet.
 
 <!-- p. 194 -->
-<!-- entete-page: — 194 — -->
 
 Je tiens à préciser, même si telle n’était pas l’intention des auteurs de ces amendements, qu’à nos yeux, le logement social n’est pas synonyme de ghetto : il existe diverses formes de logements sociaux. D’autant que la présidente de la région d’Île-de-France a récemment décidé de pénaliser les villes qui construisent trop de logements sociaux, au prétexte que cela crée des ghettos.
 
@@ -4596,7 +4403,6 @@ Pour répondre à une question plus intelligente, j’indique que la mesure prop
 ## C’est pourquoi, avec François Pupponi et le groupe Nouvelle Gauche, je proposerai un nouvel amendement qui permettra de résoudre la question sans nuire aux comptes publics.
 
 <!-- p. 195 -->
-<!-- entete-page: — 195 — -->
 
 M. le Rapporteur général. J’examinerai la proposition d’amendement de Valérie Rabault. J’indique à Mme Stella Dupont que les deux amendements déposés en 2017 n’ont pas été adoptés parce qu’ayant fait l’objet d’un avis défavorable du Gouvernement.
 
@@ -4619,7 +4425,6 @@ Nous proposons de simplifier le système en vigueur en évitant le transfert, d�
 M. le Rapporteur général. Cet amendement est intéressant : il vise à transformer la TVA en taxe sur la consommation finale, suivant le système en vigueur aux États-Unis. Ce serait là une petite révolution dans la méthode de collecte de la TVA, à laquelle je ne puis souscrire dans l’immédiat.
 
 <!-- p. 196 -->
-<!-- entete-page: — 196 — -->
 
 D’abord, certaines entreprises s’acquittent de la TVA pour l’ensemble des biens et services, qui ne sont pas utilisés exclusivement pour la réalisation d’opérations imposables. Ensuite, la charge administrative occasionnée par la TVA pour les entreprises françaises est l’une des plus faibles aux niveaux mondial et européen. Il faut 31 heures de temps de traitement en moyenne aux entreprises pour se conformer aux règles de TVA en France, contre 43 heures en Allemagne et 56 heures en moyenne dans l’Union européenne ; je passe sur le Brésil, où le temps devient une notion difficile : 1 189 heures !
 
@@ -4642,7 +4447,6 @@ Le présent article réforme les modalités de détermination du taux effectif d
 Le dispositif proposé devrait entraîner, au regard du droit actuel, la réalisation d’un gain annuel pérenne de 340 millions d’euros pour l’État.
 
 <!-- p. 197 -->
-<!-- entete-page: — 197 — -->
 
 #### Dernières modifications législatives intervenues
 
@@ -4673,7 +4477,6 @@ La valeur ajoutée au sens de la CVAE s’écarte par certains aspects de la val
 (1) À titre d’exemple, par rapport à la valeur ajoutée comptable, l’assiette de la CVAE intègre les redevances sur les brevets, les subventions d’exploitation ou encore le montants des loyers afférents à des biens pris en location plus de six mois ; inversement, cette assiette ne tient pas compte de certains postes, tels que les amortissements des biens corporels donnés en location ou en crédit-bail. Des différences existent aussi pour la valeur ajoutée des entreprises bancaires et celle des entreprises d’assurance.
 
 <!-- p. 198 -->
-<!-- entete-page: — 198 — -->
 
 ## Cette valeur ajoutée est plafonnée à un certain pourcentage du chiffre d’affaires (1) :
 
@@ -4708,7 +4511,6 @@ Les redevables dont le chiffre d’affaires est inférieur à 500 000 euros sont
 (1) Aucun plafonnement n’est prévu pour les sociétés financières, telles que les établissements de crédits et entreprises d’investissements agréées, les entreprises de gestion d’instruments financiers ou encore les entreprises d’assurance et assimilées.
 
 <!-- p. 199 -->
-<!-- entete-page: — 199 — -->
 
 #### Illustration du taux effectif de CVAE
 
@@ -4729,7 +4531,6 @@ Les recettes effectives de CVAE sont donc inférieures au produit correspondant 
 En vertu du I bis de l’article 1586 quater du CGI, le chiffre d’affaires retenu pour calculer le taux effectif de la CVAE due par chaque société membre d’un groupe fiscalement intégré correspondait à la somme des chiffres d’affaires réalisés par l’ensemble des sociétés membres du groupe (sauf si le montant issu de cette consolidation était inférieur à 7,63 millions d’euros).
 
 <!-- p. 200 -->
-<!-- entete-page: — 200 — -->
 
 #### L’intégration fiscale
 
@@ -4758,7 +4559,6 @@ Afin de garantir la conformité du droit français au droit de l’Union europé
 - les groupes « Papillon » (1), qui permettent l’intégration au groupe fiscalement intégré des sous-filiales françaises détenues à 95 % par la société mère à travers une filiale européenne.
 
 <!-- p. 201 -->
-<!-- entete-page: — 201 — -->
 
 #### Exemple de groupe horizontal
 
@@ -4779,7 +4579,6 @@ D’un point de vue économique, les sociétés membres d’un groupe fiscalemen
 ## La consolidation du chiffre d’affaires au niveau du groupe permet de tenir en échec de telles pratiques.
 
 <!-- p. 202 -->
-<!-- entete-page: — 202 — -->
 
 #### Illustration de l’impact de la consolidation du chiffre d’affaires
 
@@ -4826,7 +4625,6 @@ Par une décision du 19 mai 2017 (1), le Conseil constitutionnel, saisi d’une 
 CVAE pour les sociétés membres de groupes fiscalement intégrés].
 
 <!-- p. 203 -->
-<!-- entete-page: — 203 — -->
 
 Tout en relevant que le législateur, à travers cette consolidation, avait poursuivi un objectif d’intérêt général tenant à la lutte contre des comportements d’optimisation fiscale, le Conseil constitutionnel a estimé que le critère de l’intégration fiscale ne pouvait utilement être retenu.
 
@@ -4851,7 +4649,6 @@ La CVAE bénéficie à l’ensemble des échelons territoriaux, à hauteur de 26
 (1) La censure décidée le 19 mai 2017 repose sur un raisonnement similaire à celui tenu par le Conseil constitutionnel dans sa décision n° 2016-571 QPC du 30 septembre 2016, relative à l’exonération de la contribution de 3 % sur les revenus distribués dont bénéficient les groupes fiscalement intégrés. Là aussi, le Conseil constitutionnel avait jugé que l’intégration fiscale, sans rapport avec la contribution, ne pouvait être retenue comme critère. (2) Loi n° 2015-1785 du 29 décembre 2015 de finances rectificative pour 2015.
 
 <!-- p. 204 -->
-<!-- entete-page: — 204 — -->
 
 <!-- tableau id=p204-t087 pages=204 -->
 - **Titre** : RÉPARTITION DU PRODUIT DE CVAE
@@ -4888,7 +4685,6 @@ Le calcul du montant de CVAE reversé chaque année par l’État aux collectivi
 - des frais de gestion perçus initialement au profit de l’État en application de l’article 1647 du CGI, dont une fraction est désormais perçue au profit des régions ;
 
 <!-- p. 205 -->
-<!-- entete-page: — 205 — -->
 
 - des restitutions d’excédents accordées en année N.
 
@@ -4917,7 +4713,6 @@ Les règles de répartition du produit de CVAE entre les collectivités sont fix
 ## À défaut de déclaration n° 1330–CVAE–SD des effectifs pour l’année en cours ou l’année précédente, la valeur ajoutée est répartie au prorata des seules bases foncières.
 
 <!-- p. 206 -->
-<!-- entete-page: — 206 — -->
 
 ## c. Les territoires industriels
 
@@ -4940,7 +4735,6 @@ Par ailleurs, les installations de production d’électricité font l’objet d
 (1) Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014. (2) Loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010. (3) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
 <!-- p. 207 -->
-<!-- entete-page: — 207 — -->
 
 en 2018. La DCRTP dans son ensemble ferait alors partie des « variables d’ajustement », dont la minoration contribue à ce que les concours financiers de l’État aux collectivités respectent un plafond fixé dans le cadre de la programmation pluriannuelle des finances publiques.
 
@@ -4961,7 +4755,6 @@ La clé de répartition prévue par l’article 1586 octies du CGI a permis de p
 Or, des transferts importants de valeur ajoutée peuvent avoir lieu entre les filiales d’un même groupe. Dès lors, la CVAE acquittée par une entreprise membre d’un groupe est susceptible d’être assise sur une assiette ne reflétant pas (1) Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016.
 
 <!-- p. 208 -->
-<!-- entete-page: — 208 — -->
 
 fidèlement son activité économique réelle sur le territoire. Tel est notamment le cas de la société mère, qui peut centraliser certaines fonctions et les facturer à ses différentes filiales. Ce risque se révèle d’autant plus fort que les évolutions du tissu productif attestent d’une part croissante des groupes de sociétés dans la création de richesse.
 
@@ -5005,7 +4798,6 @@ Cette crainte a, de plus, été alimentée par le constat que la région d’Îl
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: — 209 — -->
 
 ## En 2015, les EPCI ont bénéficié de 78 % du produit du secteur communal, Paris percevant alors, avant la constitution de la métropole du Grand Paris, plus de la moitié du produit communal.
 
@@ -5022,7 +4814,6 @@ FRANCE HORS MAYOTTE
 Les premières données communiquées par le Gouvernement au cours de l’examen du projet de loi de finances rectificative pour 2016 ont été approfondies et complétées dans le cadre d’un rapport du Gouvernement transmis au Parlement au printemps 2017. Celui-ci n’a pas été publié, mais le rapport d’information de
 
 <!-- p. 210 -->
-<!-- entete-page: — 210 — -->
 
 ## nos collègues sénateurs Charles Guené et Claude Raynal (1), en reprend de nombreux chiffrages ainsi que certaines analyses.
 
@@ -5049,7 +4840,6 @@ Pour les entreprises industrielles, la CVAE répartie en 2016 passerait de 5,596
 (1) Charles Guené et Claude Raynal, Six propositions pour corriger la CVAE, rapport d’information, Sénat, session ordinaire de 2016-2017, n° 596, 28 juin 2017 (lien).
 
 <!-- p. 211 -->
-<!-- entete-page: — 211 — -->
 
 <!-- tableau id=p211-t098 pages=211 -->
 - **Titre** : RÉSULTATS DES SIMULATIONS PAR RÉGION
@@ -5081,7 +4871,6 @@ Pour les entreprises industrielles, la CVAE répartie en 2016 passerait de 5,596
 S’agissant des départements, le total des gains et des pertes s’élèverait, en valeur absolue, à 174 millions d’euros, soit 4,5 % de la CVAE qu’ils perçoivent. 16 départements verraient leurs recettes de CVAE diminuer, tandis que 84 d’entre eux verraient leurs recettes augmenter. Dans les deux cas, l’évolution serait en moyenne inférieure à 5 %.
 
 <!-- p. 212 -->
-<!-- entete-page: — 212 — -->
 
 IMPACT DE L’APPLICATION DE L’ARTICLE 51 DE LA DE LA LOI DE FINANCES
 
@@ -5096,7 +4885,6 @@ C’est également le cas, dans des proportions proches, mais pour des sommes mo
 ## Les variations extrêmes en pourcentage concernent les Hauts-de-Seine (– 11,5 %) et la Manche (+ 15,3 %).
 
 <!-- p. 213 -->
-<!-- entete-page: — 213 — -->
 
 ## Pour le bloc communal, le total des gains et des pertes enregistrés par les communes et EPCI s’élèverait, en valeur absolue, à 274 millions d’euros, soit 6,5 % de la CVAE qui leur est attribuée.
 
@@ -5127,7 +4915,6 @@ Si la diminution de la CVAE due par les entreprises est, dans l’absolu, neutre
 Dès 2019, en revanche, les collectivités récupèrent par le dégrèvement barémique la part de recettes perdues par des acomptes moindres (à droit constant. Ainsi qu’il sera vu, le dispositif proposé a notamment pour effet de surcompenser la perte ponctuelle de recettes par l’octroi aux collectivités d’un gain net en 2019).
 
 <!-- p. 214 -->
-<!-- entete-page: — 214 — -->
 
 #### III. LE DISPOSITIF PROPOSÉ
 
@@ -5152,7 +4939,6 @@ L’identité de traitement consiste en une extension de la consolidation du chi
 Cependant, compte tenu de la rédaction du second alinéa du I bis, qui prévoyait cette clause et qui n’a pas été censuré, une nouvelle écriture était nécessaire afin de ne plus faire référence à l’intégration fiscale : c’est ce à quoi s’emploie le dispositif proposé.
 
 <!-- p. 215 -->
-<!-- entete-page: — 215 — -->
 
 - La solution proposée par le Gouvernement est similaire, dans son architecture, à celle retenue dans la loi de finances rectificative pour 2016 s’agissant du champ de l’exonération de la contribution de 3 % sur les revenus distribués (1).
 
@@ -5177,7 +4963,6 @@ Le II du présent article (alinéa 11) vise à abroger l’article 51 de la loi 
 (1) Cette exonération, réservée aux revenus distribués entre sociétés appartenant à un groupe fiscalement intégré, a été censurée pour ce motif en raison de l’absence de lien entre la contribution et l’intégration fiscale, propre à l’IS (Conseil constitutionnel, décision n° 2016-571 QPC du 30 septembre 2017, Société Layher SA). L’exonération a été rétablie et étendue aux revenus distribués à des sociétés qui, sans constituer un tel groupe, remplissent les conditions de détention du capital prévues dans l’intégration fiscale (article 95 de la loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016).
 
 <!-- p. 216 -->
-<!-- entete-page: — 216 — -->
 
 - la charge administrative des entreprises mono-établissement sera alourdie : dispensées jusque-là de déclarer leurs effectifs, elles devront désormais le faire.
 
@@ -5202,7 +4987,6 @@ Toutefois, la révision ne concerne pas les locaux industriels, dont les valeurs
 (1) Loi n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010.
 
 <!-- p. 217 -->
-<!-- entete-page: — 217 — -->
 
 ## et 1501 du CGI représentent plus de 20 % de la valeur locative des immobilisations imposables à la CFE, obtenue avant application éventuelle de l’abattement de 30 % prévu par l’article 1467 du CGI.
 
@@ -5233,7 +5017,6 @@ Ainsi, revêtent un caractère industriel au sens de l’article 1499 du CGI, le
 ## L’article 1501 du CGI prévoit que des modalités particulières d’évaluation peuvent être fixées par décret en Conseil d’État pour des catégories de locaux, établissements ou installations de caractère industriel ou commercial, acquis ou créés avant 1974, lorsqu’il existe dans différentes communes des biens de cette nature présentant des caractéristiques analogues.
 
 <!-- p. 218 -->
-<!-- entete-page: — 218 — -->
 
 ## Ces locaux sont évalués selon la méthode dite du barème, ou par comparaison.
 
@@ -5266,7 +5049,6 @@ Cet impact sur les bases est fortement atténué par deux dispositifs, le coeffi
 ## Le coefficient précité de 5,6 en moyenne résulte des simulations réalisées par la DGFiP, pour les locaux soumis à la CFE (1,6 million d’établissements étudiés). Il varie de 3,1 en Martinique à 8,1 en Corse-du-Sud, selon les indications fournies par la DGFiP. Il ne peut être retenu en l’état pour la CVAE pour deux raisons.
 
 <!-- p. 219 -->
-<!-- entete-page: — 219 — -->
 
 Le périmètre des locaux retenu pour la détermination du coefficient de 21 est un sous-ensemble des locaux imposables à la CFE. Il a été déterminé sur le seul périmètre des locaux rattachés à des entreprises multi-établissements comportant au moins un établissement industriel et qui participent à la répartition de la CVAE.
 
@@ -5289,7 +5071,6 @@ locaux de ces multi-établissements + total des valeurs locatives non révisées
 industrielles de ces multi-établissements
 
 <!-- p. 220 -->
-<!-- entete-page: — 220 — -->
 
 #### IV. L’IMPACT BUDGÉTAIRE ET ÉCONOMIQUE
 
@@ -5327,7 +5108,6 @@ Ce gain résulte de la mesure de consolidation du chiffre d’affaires pour calc
 Si l’État enregistrera un gain pérenne, en 2019, ce seront les collectivités territoriales qui gagneront 340 millions d’euros. Cette rupture de la chronique s’explique par le décalage du versement du dégrèvement barémique par rapport à celui des acomptes. Ainsi qu’il a été vu, en année N + 1, l’État verse aux collectivités les acomptes acquittés par les entreprises en N au titre de la CVAE
 
 <!-- p. 221 -->
-<!-- entete-page: — 221 — -->
 
 ## due en N, le solde de la CVAE due au titre de l’année N – 1 et le dégrèvement barémique de la CVAE due au titre de l’année N – 1.
 
@@ -5344,7 +5124,6 @@ Les deux tableaux ci-après illustrent l’impact consolidé du dispositif propo
 (1) Les chiffres correspondent approximativement au produit de CVAE réparti entre 2012 et 2013 par l’État et au dégrèvement barémique supporté par ce dernier.
 
 <!-- p. 222 -->
-<!-- entete-page: — 222 — -->
 
 <!-- tableau id=p222-t098 pages=222 -->
 - **Titre** : IMPACT CONSOLIDÉ POUR L’ÉTAT DU DISPOSITIF PROPOSÉ
@@ -5374,7 +5153,6 @@ Les deux tableaux ci-après illustrent l’impact consolidé du dispositif propo
 CVAE acquittée en N. Il est versé en N + 2 aux collectivités territoriales. Source : commission des finances.
 
 <!-- p. 223 -->
-<!-- entete-page: — 223 — -->
 
 IMPACT CONSOLIDÉ POUR LES COLLECTIVITÉS TERRITORIALES
 
@@ -5412,7 +5190,6 @@ En premier lieu, le maintien du droit résultant de la censure, et donc la dispa
 ## En deuxième lieu, le principe de la consolidation n’a été, en lui-même, ni contesté ni critiqué par le Conseil constitutionnel, au contraire. Dans sa décision,
 
 <!-- p. 224 -->
-<!-- entete-page: — 224 — -->
 
 le Conseil constitutionnel a en effet reconnu que l’objectif poursuivi par le législateur à travers la consolidation, à savoir la lutte contre l’optimisation fiscale, était d’intérêt général. C’est simplement le critère de l’intégration fiscale auquel était adossée la consolidation, et non cette dernière, qui a conduit à la censure.
 
@@ -5435,7 +5212,6 @@ Mme Marie-Christine Dalloz. Dans une décision de mai 2017, le Conseil constitut
 M. le Rapporteur général. La consolidation du chiffre d’affaires des sociétés membres d’un groupe fiscalement intégré ou qui remplissent les conditions pour en constituer un me paraît parfaitement justifiée : il s’agit de se prémunir contre des schémas d’optimisation fiscale reposant sur une restructuration artificielle de groupes en petites entités, via la filialisation. Le Conseil constitutionnel a rendu une décision en mai dernier, qui a conduit au dispositif proposé à l’article 7. Il avait d’ailleurs reconnu que l’objectif poursuivi par le législateur au travers de la consolidation, alors limitée aux seuls groupes fiscalement intégrés, était d’intérêt général. J’émets donc un avis défavorable à votre amendement.
 
 <!-- p. 225 -->
-<!-- entete-page: — 225 — -->
 
 ## Mme Christine Pires Beaune. Il ne faut surtout pas supprimer cet article, qui a un triple objet.
 
@@ -5452,7 +5228,6 @@ S’agissant du I de l’article 7, lié à la décision du Conseil constitution
 Nous avons abordé le sujet au premier semestre dans le cadre d’un groupe de travail qui comprenait notamment Christine Pires Beaune et j’avais cru comprendre que le Gouvernement s’acheminait plutôt vers une solution consistant à tout déconsolider. Or, voilà que nous découvrons qu’au contraire, le projet de loi de finances prévoit une consolidation maximale. Cela veut-il dire, monsieur le Rapporteur général, qu’en lieu et place d’une perte de recettes de 300 millions d’euros, l’État va en gagner 340 millions ? Reste à savoir combien coûterait un
 
 <!-- p. 226 -->
-<!-- entete-page: — 226 — -->
 
 ## contentieux... Cela étant, cette première disposition me paraissant protectrice des finances publiques, j’y serai plutôt favorable.
 
@@ -5467,7 +5242,6 @@ Enfin, j’en viens au III de l’article 7. L’amendement de notre collègue C
 S’agissant du calcul permettant d’arriver au coefficient de 21, l’article 7 vise à neutraliser exactement l’impact de la révision des valeurs locatives des locaux professionnels qui, je le rappelle, ne concerne pas les locaux industriels. Je fournirais dans mon rapport le détail de ce calcul que j’ai réclamé à la direction générale des finances publiques.
 
 <!-- p. 227 -->
-<!-- entete-page: — 227 — -->
 
 Plus généralement, je demeure défavorable à l’amendement de Mme Dalloz. Nous devons arriver à faire la vérité sur ces procédés de fausse filialisation au sein de groupes intégrés, et qui ne sont rien d’autre que de l’optimisation fiscale.
 
@@ -5488,7 +5262,6 @@ Certains ont crié au combat de la province contre Paris, ce qui n’est pas tou
 Je comprends qu’on puisse considérer que mon amendement ne tournait pas. Il aurait bien tourné si nous avions eu les éléments nécessaires, mais il se trouve qu’on ne nous les a pas donnés. Notre dispositif a un peu affolé les uns et les autres car il va retirer des recettes à plusieurs villes, dont certaines de l’agglomération parisienne. Mais il a aussi permis de mettre en exergue la situation de territoires bénéficiant d’avantages fiscaux indus parce qu’y sont fictivement implantés, osons le dire, des sièges sociaux. Notre système d’imposition apparaît de temps en temps complètement vicié quand il aboutit à créer des paradis fiscaux internes à notre pays !
 
 <!-- p. 228 -->
-<!-- entete-page: — 228 — -->
 
 Si je vous propose de reporter d’un an l’application de l’article 51, c’est pour nous laisser six mois pour mener une mission sur le sujet et ainsi clarifier le dispositif de la CVAE. Nous conserverons ainsi la partie de l’article relative à l’obligation de production du rapport sur la répartition de la valeur ajoutée. Je ne voudrais pas que l’on supprime ce que nous avons réussi à obtenir...
 
@@ -5503,7 +5276,6 @@ M. le Rapporteur général. Je vous confirme, monsieur Carrez, que les élément
 Mme Christine Pires Beaune. Je voterai évidemment cet amendement de bon sens. Je précise que l’étude du Gouvernement – qui en rejoignait une autre, réalisée auparavant par l’Inspection générale de l’administration – comporte une erreur d’analyse. Lorsque dans tout son rapport, le Gouvernement soutient et démontre une thèse que vient contrarier la carte figurant à la fin dudit rapport, c’est qu’il y a un problème. Et celui-ci est simple : le Gouvernement a pris l’exemple de la Franche-Comté, affirmant que ce n’était pas une région industrielle. À ceci près qu’on a comparé la valeur ajoutée de la région en valeur absolue à la valeur ajoutée nationale... Avec pareil raisonnement, on aboutit évidemment à une contre-vérité. C’est pourquoi nous avons réclamé des monographies. Il n’est pas question ici de péréquation, monsieur Carrez, mais simplement de justice sociale : la valeur ajoutée est-elle bien redistribuée en fonction de la valeur ajoutée produite sur tous nos territoires ? Les critères de répartition de la valeur ajoutée sont connus : il s’agit de la surface et du nombre de salariés. Si l’on constate que la valeur ajoutée d’un groupe est redistribuée différemment de la manière dont elle est produite sur le territoire, il y a un problème.
 
 <!-- p. 229 -->
-<!-- entete-page: — 229 — -->
 
 Mme Émilie Bonnivard. Je vous prie de m’excuser : un contretemps m’a empêchée de défendre mon amendement I-CF57. Je remercie donc le Rapporteur général d’avoir identifié le problème. Il importe que ce qui a été obtenu de haute lutte au terme de cinq années de débats puisse être mis en application : une répartition plus juste de la CVAE, une territorialisation de la fiscalité économique. Nos collectivités locales portent en effet des charges propres au développement économique, telles que l’aménagement des zones d’activité. Cette mesure, inscrite en loi de finances rectificative pour 2016, était juste : elle visait à une meilleure répartition, tenant compte de la situation géographique, de l’activité économique et des dépenses de nos collectivités. J’espère que nous pourrons, tous ensemble, au-delà de nos différences de sensibilité, rétablir ce dispositif.
 
@@ -5522,7 +5294,6 @@ M. Gilles Carrez. Votre remarque renvoie à l’amendement de Mme Dalloz.
 ## M. Charles de Courson. Par ailleurs, je ne comprends pas pourquoi le Gouvernement a retenu un coefficient de 21 qui me paraît peu cohérent avec l’étude d’impact. On court à la catastrophe dans cette affaire...
 
 <!-- p. 230 -->
-<!-- entete-page: — 230 — -->
 
 ## M. le président Éric Woerth. Encore une fois, vos remarques ne portent pas sur l’amendement de M. Giraud. Nous avons déjà discuté de ces questions.
 
@@ -5535,7 +5306,6 @@ Mme Christine Pires Beaune. Je précise que ce n’est pas un rapport du Gouvern
 ## Puis elle adopte l’article 7 modifié.
 
 <!-- p. 231 -->
-<!-- entete-page: — 231 — -->
 
 ## * * *
 
@@ -5564,7 +5334,6 @@ La commission a adopté un amendement de M. Barrot (MODEM) décalant au 1er janv
 La commission a également adopté deux amendements identiques de Mmes Louwagie et Dalloz (LR), qui étendent le champ du CITE au coût de la pose des pompes à chaleur géothermiques.
 
 <!-- p. 232 -->
-<!-- entete-page: — 232 — -->
 
 #### I. L’ÉTAT DU DROIT
 
@@ -5583,7 +5352,6 @@ Le montant de l’ensemble des dépenses ouvrant droit au crédit d’impôt ne 
 (1) Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015, article 3. (2) Loi n° 99-1172 du 30 décembre 1999 de finances pour 2000, article 5.
 
 <!-- p. 233 -->
-<!-- entete-page: — 233 — -->
 
 #### 2. Les multiples aménagements apportés au dispositif au cours des dernières années
 
@@ -5606,7 +5374,6 @@ RFR de l’avant-dernière année précédant celle du paiement de la dépense �
 pour véhicule électrique ; pour les seuls logements situés dans un département d’outre-mer, sont devenus éligibles les équipements de protection des parois vitrées ou opaques contre les rayonnements solaires ; les équipements de raccordement à un réseau de froid alimenté majoritairement par du froid d’origine renouvelable ou de récupération ; les équipements visant à l’optimisation de la ventilation naturelle, et notamment les brasseurs d’air.
 
 <!-- p. 234 -->
-<!-- entete-page: — 234 — -->
 
 - Alors que l’avantage fiscal devait s’appliquer pour les dépenses payées jusqu’au 31 décembre 2015, la loi de finances pour 2016 (1) a prorogé le dispositif d’une année, jusqu’au 31 décembre 2016, tout en apportant quelques aménagements de portée mineure.
 
@@ -5623,7 +5390,6 @@ Enfin, le bénéfice du CITE a été conditionné à la réalisation par l’ent
 (1) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016, article 106. (2) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, article 23.
 
 <!-- p. 235 -->
-<!-- entete-page: — 235 — -->
 
 <!-- tableau id=p235-t071 pages=235 -->
 | Fondement | Aménagements | Aménagements |
@@ -5643,7 +5409,6 @@ Enfin, le bénéfice du CITE a été conditionné à la réalisation par l’ent
 - La dépense fiscale afférente au CITE a connu de fortes fluctuations dans le temps, sous l’effet des différentes réformes intervenues, telles que présentées supra.
 
 <!-- p. 236 -->
-<!-- entete-page: — 236 — -->
 
 Source : Évaluations des voies et moyens, tome II, annexe aux projets de loi de finances.
 
@@ -5656,7 +5421,6 @@ Par ailleurs, si cette même évaluation préalable avait chiffré la dépense f
 - Le nombre de bénéficiaires de l’avantage fiscal a connu des fluctuations similaires, avec une nette diminution, néanmoins moins forte que celle de la dépense fiscale, entre 2010 et 2015. Cela s’est traduit par une forte baisse du gain moyen retiré par les foyers bénéficiaires, puisque ce gain est passé de 1 683 euros en 2010 à 792 euros en 2013. Ce chiffre a néanmoins augmenté à nouveau à partir de 2015, sous l’effet notamment de la hausse du taux du crédit d’impôt, pour atteindre 1 429 euros en 2016.
 
 <!-- p. 237 -->
-<!-- entete-page: — 237 — -->
 
 ÉVOLUTION DU NOMBRE DE FOYERS FISCAUX BÉNÉFICIAIRES DU CITE DEPUIS 2007
 
@@ -5673,7 +5437,6 @@ Source : Évaluations des voies et moyens, tome II, annexe aux projets de loi de
 - Le secteur du bâtiment est, avec ceux des transports et l’énergie, l’un des plus concernés par la problématique de la transition énergétique et, plus particulièrement, par la question des économies d’énergie. En effet, les bâtiments représentent 44 % de la consommation finale d’énergie dans notre pays, que le
 
 <!-- p. 238 -->
-<!-- entete-page: — 238 — -->
 
 ## législateur s’est fixé pour objectif, dans la loi relative à la transition énergétique pour la croissance verte (1), d’abaisser de 20 % d’ici 2030.
 
@@ -5692,7 +5455,6 @@ L’article 3 de cette loi énonce en outre : « La France se fixe comme objecti
 échéance au 31 décembre 2017, jusqu’au 31 décembre 2021, tout en modifiant son ciblage géographique.
 
 <!-- p. 239 -->
-<!-- entete-page: — 239 — -->
 
 #### III. LE DROIT PROPOSÉ : LA PROROGATION DU CRÉDIT D’IMPÔT D’UNE ANNÉE ET LA MODIFICATION DES ÉQUIPEMENTS ÉLIGIBLES
 
@@ -5711,7 +5473,6 @@ Néanmoins, la mise en place d’un dispositif de primes, fondé sur des subvent
 Le b du 1° du A du I du présent article vient exclure des dépenses éligibles au crédit d’impôt les chaudières à haute performance énergétique utilisant le fioul comme source d’énergie. Cette disposition s’inscrit dans le prolongement du Plan Climat présenté par le ministre de la transition écologique et solidaire, qui fixe pour objectif la fin des énergies fossiles, alors même que le fioul est l’énergie la plus carbonée.
 
 <!-- p. 240 -->
-<!-- entete-page: — 240 — -->
 
 ## Selon les données figurant dans l’évaluation préalable, les chaudières au fioul représentent de l’ordre de 10 % du total des chaudières à haute performance énergétique.
 
@@ -5730,7 +5491,6 @@ Néanmoins, le A du II prévoit des dispositions transitoires, afin de ne pas p�
 L’exclusion du CITE de ces équipements est effectuée de façon progressive, sur une durée de six mois, et ce, selon l’évaluation préalable, « afin de laisser l’ensemble des acteurs s’adapter au nouvel environnement fiscal ». En effet, les dépenses relatives aux fenêtres, volets isolants et portes d’entrée représentent un volume d’activité considérable, et plus de la moitié des dépenses éligibles au CITE. Les graphiques ci-après retracent l’évolution du montant des dépenses éligibles pour les principaux équipements dans le champ du CITE, ainsi que leur part respective dans la dépense fiscale totale. Ils sont réalisés sur la base des informations statistiques figurant sur le site de la DGFiP, dans le cadre des déclarations nationales de revenus des dernières années d’imposition.
 
 <!-- p. 241 -->
-<!-- entete-page: — 241 — -->
 
 ÉVOLUTION DES DÉPENSES EXPOSÉES AU TITRE DES ÉQUIPEMENTS ÉLIGIBLES AU CITE
 
@@ -5741,7 +5501,6 @@ ENTRE 2013 ET 2016
 Source : statistiques de la DGFiP et commission des finances.
 
 <!-- p. 242 -->
-<!-- entete-page: — 242 — -->
 
 ÉVOLUTION DE LA PART RESPECTIVE DES ÉQUIPEMENTS ÉLIGIBLES AU CITE AU SEIN
 
@@ -5754,7 +5513,6 @@ Ces graphiques permettent de constater le montant considérable des dépenses au
 ## Ce sont environ 520 000 foyers fiscaux qui ont bénéficié en 2016 du CITE au titre de travaux sur leurs fenêtres réalisés en 2015, et près de 320 000 foyers fiscaux en 2015.
 
 <!-- p. 243 -->
-<!-- entete-page: — 243 — -->
 
 - Cette mesure d’exclusion des dépenses au titre des fenêtres, volets isolants et portes d’entrée s’appuie sur les conclusions du rapport de l’Inspection générale des finances et du Conseil général de l’environnement et du développement durable sur les aides à la rénovation énergétique des logements privés, réalisé sur le fondement de l’article 23 de la loi de finances pour 2017. Ce rapport souligne que les dépenses d’isolation thermique des parois vitrées, des volets isolants et des portes donnant sur l’extérieur sont d’une moindre efficience que d’autres composantes du CITE : il relève que le montant moyen de crédit d’impôt nécessaire pour permettre une économie d’un mégawattheure en réalisant l’isolation des parois vitrées est de 1 350 euros, alors qu’il n’est que de 100 euros pour l’isolation de la toiture.
 
@@ -5773,7 +5531,6 @@ L’article 278-0 bis A du CGI, instauré par la loi de finances pour 2014, disp
 ## Sans disposition spécifique, le présent article conduirait mécaniquement à exclure du bénéfice du taux réduit les travaux de pose, d’installation et d’entretien des chaudières à fioul et des fenêtres, volets isolants et portes d’entrée. Néanmoins, le B
 
 <!-- p. 244 -->
-<!-- entete-page: — 244 — -->
 
 du I dispose que le champ des travaux éligibles au taux réduit de TVA serait défini par référence aux équipements mentionnés au 1 de l’article 200 quater du CGI dans sa rédaction antérieure au présent projet de loi de finances, donc en conservant les équipements exclus du champ du CITE par le présent article.
 
@@ -5792,7 +5549,6 @@ In fine, la dépense fiscale totale pour l’année 2019 est estimée à 875 mil
 ## Il convient de noter qu’au titre de l’année 2019, se cumuleront le coût du CITE, à hauteur de 875 millions d’euros, et celui du nouveau dispositif de primes, dont les contours sont à ce stade inconnus.
 
 <!-- p. 245 -->
-<!-- entete-page: — 245 — -->
 
 ÉVOLUTION DE LA DÉPENSE FISCALE AU TITRE DU CITE JUSQU’EN 2019
 
@@ -5807,7 +5563,6 @@ Mme Véronique Louwagie. Cet amendement vise à revenir sur l’article 8. Chacu
 M. le Rapporteur général. Plusieurs amendements ont été déposés sur cette mesure. Certains, comme celui que vient de présenter Mme Louwagie, visent à proroger le CITE tel quel jusqu’au 31 décembre 2018. D’autres, ceux de MM. Molac et Cinieri, visent à maintenir l’éligibilité des fenêtres jusqu’au 31 décembre 2018 tout en ramenant le taux du crédit à 15 %. Celui de M. Guy Bricout prévoit de conditionner le bénéfice du CITE pour les fenêtres à la validation d’un thermicien, celui de Mme Rabault au respect des critères énergétiques et celui de M. Hetzel à la réalisation d’autres travaux en parallèle. La commission des affaires économiques et celle du développement durable ont déjà adopté deux amendements très proches qui visent à reporter au 1er janvier 2018 la sortie des chaudières à fioul du CITE et la baisse du taux de 30 % à 15 % pour les fenêtres, sachant que ce nouveau taux s’appliquerait pendant les trois premiers mois de 2018. Les amendements de MM. Guy Bricout et Marc Le Fur poursuivent le même objectif. Enfin, l’amendement I-CF209 déposé par M. Barrot tend à prévoir une sortie en sifflet progressive en reportant, comme les amendements des deux commissions saisies pour avis, la sortie des chaudières à fioul du CITE au 1er janvier 2018 ; la baisse du taux pour les fenêtres serait également décalée au 1er janvier 2018 et le taux de 15 % pour les fenêtres s’appliquerait jusqu’au 30 juin 2018, donc pendant six mois.
 
 <!-- p. 246 -->
-<!-- entete-page: — 246 — -->
 
 Cet amendement permet une sortie progressive des fenêtres, portes et volets du bénéfice du CITE pour un coût d’environ 230 à 250 millions d’euros, sur la base des données de l’évaluation préalable. Nous pourrions nous rassembler autour de cet amendement de M. Barrot, qui me semble le plus conforme à l’ensemble des dispositifs proposés en permettant une sortie progressive intelligente.
 
@@ -5818,7 +5573,6 @@ J’appelle donc l’attention de nos collègues sur l’enjeu budgétaire. S’
 M. Philippe Vigier. Mon amendement I-CF351 est assez proche de l’amendement I-CF209 de M. Barrot puisqu’il prévoit une sortie en sifflet du dispositif pour les fenêtres en ramenant le taux à 20 %, et non 15 %, et en repoussant la suppression de l’éligibilité au 28 juin 2018, et non au 28 mars 2018, ce qui permettrait un meilleur amortissement. Je souscris cependant aux propos de M. Carrez : un système en sifflet évite une rupture de charge totale et nous permettra d’appréhender précisément l’impact de la mesure.
 
 <!-- p. 247 -->
-<!-- entete-page: — 247 — -->
 
 Mme Marie-Christine Dalloz. Nous sommes face à deux problèmes. Le premier a trait à la date butoir, ce couperet qui tombe en septembre 2017 : il est assez inédit qu’un dispositif prenne fin lors de la parution d’une loi de finances, aucune anticipation n’étant possible, ce qui est regrettable.
 
@@ -5831,7 +5585,6 @@ M. Paul Molac. La rétroactivité pose un premier problème : certains artisans 
 Mme Christine Pires Beaune. Le problème que pose cet article tient à la rétroactivité de la mesure. Si l’on veut contenir la dépense fiscale – car c’est bien de cela qu’il s’agit, même si cette dépense fiscale est utile puisqu’elle s’accompagne d’économies en termes de fonctionnement –, peut-être pourrait-on également envisager une mise sous condition de ressources du dispositif. Certains foyers, en effet, ne peuvent pas faire ces travaux sans aide, tandis que d’autres les feront quoi qu’il arrive. Ne devrait-on pas réfléchir à la mise sous condition de ce crédit d’impôt, qui est très utile pour une partie de la population pour laquelle les coûts de chauffage sont exorbitants ?
 
 <!-- p. 248 -->
-<!-- entete-page: — 248 — -->
 
 Mme Bénédicte Peyrol. Je ne crois pas, madame Dalloz, qu’il y ait une antinomie entre cette mesure et la politique du Gouvernement. Au contraire, nous recentrons ce CITE aujourd’hui considéré pour partie comme une dépense fiscale qui n’est pas si bénéfique. Cela va dans le sens de notre ambition : une politique pro-environnementale et efficace.
 
@@ -5846,7 +5599,6 @@ Mme Valérie Rabault. Il est vrai que le ministère des finances a tendance à c
 ## M. le président Éric Woerth. Je ne peux qu’être d’accord avec vous : on ne saurait changer les règles en permanence, surtout en matière économique.
 
 <!-- p. 249 -->
-<!-- entete-page: — 249 — -->
 
 M. Michel Lauzzana. Le but de cette disposition consiste tout de même à réorienter certains financements afin de favoriser l’efficacité. En matière énergétique, ce n’est pas l’isolation des fenêtres et des portes qui est la plus efficace, mais l’isolation des combles ou l’installation de chaudières plus performantes. Il est donc nécessaire de bien cibler ces aides. Si elles le sont, elles peuvent être maintenues sur la durée. Il ne s’agit pas de changer sans cesse de règle mais d’optimiser notre dépense fiscale.
 
@@ -5859,7 +5611,6 @@ Mme Émilie Cariou. Permettez-moi de rassurer M. Pancher, qui nous fait le plais
 M. Didier Martin, rapporteur pour avis de la commission des affaires économiques. Il faut absolument mettre fin à la rétroactivité partielle de la mesure concernant le CITE, prévue pour le 27 septembre. Nous proposons donc, par l’amendement I-CF681, de reporter l’application des restrictions d’éligibilité de la réduction de taux au 1er janvier 2018.
 
 <!-- p. 250 -->
-<!-- entete-page: — 250 — -->
 
 Soulignons aussi qu’aujourd’hui, les travaux de chaudière à haute performance énergétique sont presque systématiques : les chaudières n’appartenant pas à cette catégorie ne se vendent plus. Enfin, le coût du crédit d’impôt pour les volets et les fenêtres revient à 1 350 euros par mégawatt contre 300 euros pour les autres mesures.
 
@@ -5886,7 +5637,6 @@ Puis elle examine, en discussion commune, l’amendement I-CF701 de la commissio
 ## M. le Rapporteur général. Dans ce cas, ce sera un amendement œcuménique de la commission des finances.
 
 <!-- p. 251 -->
-<!-- entete-page: — 251 — -->
 
 ## M. le président Éric Woerth. Autour de M. Barrot.
 
@@ -5909,7 +5659,6 @@ M. Marc Le Fur. Cet amendement porte sur les chaudières au fioul, qui ont été
 M. le Rapporteur général. L’article vise à exclure du champ du CITE les équipements qui fonctionnent avec des énergies très carbonées. Inciter les contribuables à recourir à des chaudières au fioul, fussent-elles à haute performance énergétique, ne me semble donc guère opportun. En outre, il ne faut pas surestimer l’ampleur de l’impact de la mesure : 10 % des chaudières à haute performance énergétique qui sont éligibles au CITE sont au fioul. Autrement dit, l’effet sur les acquisitions de chaudières ne sera pas massif.
 
 <!-- p. 252 -->
-<!-- entete-page: — 252 — -->
 
 M. Marc Le Fur. Je persiste à croire que sur toute une partie du territoire, la solution du gaz naturel est indisponible. Il faut donc pouvoir disposer du fioul. Nous nous enfermons dans une religion anti-fioul – comme l’illustrent également les tarifs – alors que c’est une énergie utile pour bon nombre de nos concitoyens.
 
@@ -5934,7 +5683,6 @@ M. le Rapporteur général. Je précise que les équipements de raccordement aux
 ## La commission examine les amendements identiques I-CF239 de Mme Véronique Louwagie et I-CF354 de Mme Marie-Christine Dalloz.
 
 <!-- p. 253 -->
-<!-- entete-page: — 253 — -->
 
 Mme Véronique Louwagie. Je propose d’élargir l’assiette du CITE à tous les dispositifs qui concernent la chaleur géothermique puisque tout ce qui touche à l’installation même de la pompe à chaleur, en particulier les travaux souterrains, n’est pas pris en compte. Des mécanismes doivent en effet être mis en place pour renouveler les chaudières au fioul. Or, par rapport à 2008 le nombre d’installations de pompes à chaleur géothermiques a été divisé par cinq – nous devons donc soutenir ce marché.
 
@@ -5963,7 +5711,6 @@ M. le Rapporteur général. Le mécanisme du crédit d’impôt n’est pas déf
 ## M. le Rapporteur général. Je vous dois des excuses : lorsque MM. Dufrègne et Roussel ont présenté un amendement relatif au taux de TVA réduit pour les autotests du VIH, je vous ai indiqué par erreur que nous avions déjà adopté un dispositif pérenne alors qu’il s’agissait d’un dispositif expérimental.
 
 <!-- p. 254 -->
-<!-- entete-page: — 254 — -->
 
 ## Le présent amendement, dont je suis cosignataire avec, précisément, nos collègues Dufrègne et Roussel, reprend celui qu’ils avaient défendu, visant à pérenniser le dispositif.
 
@@ -5990,7 +5737,6 @@ La loi de finances pour 2015 a prévu une hausse complémentaire à la contribut
 La LTECV a fixé une trajectoire de la composante carbone de 39 euros par tonne de CO2 en 2018, 47,5 euros en 2019, 56 euros en 2020 et 100 euros en 2030.
 
 <!-- p. 255 -->
-<!-- entete-page: — 255 — -->
 
 La loi de finances rectificative pour 2015 a fixé les tarifs des TIC pour 2017 sur la base de 30,5 euros par tonne de CO2 tout en augmentant d’un centime par litre la TICPE sur le gazole et en diminuant de 2 centimes par litre la TICPE sur l’essence SP 95-E 10.
 
@@ -6015,7 +5761,6 @@ Les taxes intérieures de consommation sont des droits d’accise, c’est-à-di
 La taxe intérieure de consommation sur les produits énergétiques (TICPE) s’applique aux quantités de produits pétroliers ou assimilés lorsqu’ils sont destinés à être utilisés comme carburants pour moteur ou combustibles de chauffage. Le recouvrement de la taxe est confié à la direction générale des douanes et droits indirects (DGDDI), qui l’effectue auprès des compagnies pétrolières et des distributeurs. Elle est exigible dès la mise à la consommation des produits, conformément à la directive relative au régime général d’accise (1), et couvre tant les importations que la fabrication de produits pétroliers. Pour les produits déjà mis à la consommation dans un autre État membre de l’Union européenne, la taxe est exigible lors de leur réception en France. Le barème de la taxe est fixé aux tableaux B et C du 1 de l’article 265 du code des douanes, qui détaillent le niveau du tarif appliqué pour chaque produit pétrolier concerné.
 
 <!-- p. 256 -->
-<!-- entete-page: — 256 — -->
 
 Le gaz naturel à usage combustible n’est pas soumis à la TICPE mais à la taxe intérieure sur la consommation de gaz naturel (TICGN). La taxe est due soit par le fournisseur de gaz naturel à l’état gazeux ou liquide sur les livraisons qu’il effectue auprès de consommateurs finals en France, soit par le consommateur final lorsque celui-ci a lui-même importé ou produit le gaz naturel qu’il utilise. Elle est recouvrée par l’administration des douanes et due par l’entreprise qui fournit ou qui importe de l’énergie, à charge pour elle de répercuter la taxe dans ses prix auprès du consommateur.
 
@@ -6028,7 +5773,6 @@ Enfin, la taxe intérieure sur la consommation finale d’électricité (TICFE),
 basculement de l’ancienne contribution au service public de l’électricité au sein de la TICFE dont l’assiette et les taux ont été du même coup fortement modifiés pour assurer le financement des charges du service public de l’électricité par le programme n° 345 Service public de l’énergie et le compte d’affectation spécial Transition énergétique (lien).
 
 <!-- p. 257 -->
-<!-- entete-page: — 257 — -->
 
 ## fournisseurs et les producteurs d’électricité produisant pour leurs propres besoins sont redevables de la taxe, à charge pour eux de la répercuter sur la facture adressée à leurs clients qui utilisent de l’électricité.
 
@@ -6062,7 +5806,6 @@ La composante carbone, qui ne prend la forme ni d’une taxe séparée, ni d’u
 (1) Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014.
 
 <!-- p. 258 -->
-<!-- entete-page: — 258 — -->
 
 Cette valeur augmente chaque année depuis la création de la composante carbone : fixée à 7 euros en 2014, elle est passée à 14,5 euros en 2015 et à 22 euros en 2016. La hausse de la composante carbone en 2014 a toutefois été neutre pour les consommateurs et pour les finances publiques, puisqu’elle a été compensée par une diminution équivalente de la part fixe des différents tarifs de la taxe.
 
@@ -6093,7 +5836,6 @@ La fiscalité applicable aux carburants lors de leur mise à la consommation est
 (1) Loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte (LTECV). (2) Loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015.
 
 <!-- p. 259 -->
-<!-- entete-page: — 259 — -->
 
 <!-- tableau id=p259-t098 pages=259 -->
 - **Titre** : TARIFS DE TICPE DES PRINCIPAUX CARBURANTS
@@ -6136,7 +5878,6 @@ La part des taxes sur le prix de vente toutes taxes comprises (TTC) représente 
 En matière de droits d’accise sur les carburants, les comparaisons européennes montrent que la France se situe à plus de 8,5 centimes d’euro par litre au-dessus de la moyenne pour le gazole et à presque 10 centimes d’euro par litre au-dessus de la moyenne pour l’essence SP 95. Dans les deux cas, les droits d’accise applicables aux carburants en France sont très au-delà des minimums européens imposés (33 centimes d’euro par litre pour le gazole et 36 centimes d’euro par litre pour l’essence sans plomb) et de la moyenne européenne.
 
 <!-- p. 260 -->
-<!-- entete-page: — 260 — -->
 
 DROITS D’ACCISE SUR LE GAZOLE DANS L’UNION EUROPÉENNE
 
@@ -6151,7 +5892,6 @@ DROITS D’ACCISE SUR L’ESSENCE SP 95 DANS L’UNION EUROPEENNE
 Source : Commission européenne, Comparaison sur les droits d’accise des produits énergétiques et de l’électricité, situation au 1er janvier 2017 (lien).
 
 <!-- p. 261 -->
-<!-- entete-page: — 261 — -->
 
 #### Les différents types de carburants
 
@@ -6190,7 +5930,6 @@ Les gaz de pétrole liquéfié pour carburant (GPL-c) (indices 30 ter, 31 ter et
 (1) Loi n° 98-1266 du 30 décembre 1998 de finances pour 1999.
 
 <!-- p. 262 -->
-<!-- entete-page: — 262 — -->
 
 ## taxation entre le gazole et le supercarburant sans plombs (…) sur une durée de sept ans ». En 2006, l’écart de taxation entre les deux carburants était toujours de 17,85 centimes par litre.
 
@@ -6217,7 +5956,6 @@ Afin de compenser le manque à gagner lié à la suppression de l’écotaxe poi
 - la loi de finances rectificative pour 2016 (2) a mis en place une hausse d’un centime par litre sur le gazole et une baisse d’un centime par litre pour l’ensemble des essences ; (1) Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015. (2) Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016.
 
 <!-- p. 263 -->
-<!-- entete-page: — 263 — -->
 
 - la loi de finances pour 2016 (1) a diminué le tarif de TICPE appliqué sur l’essence d’un centime par litre et augmenté le tarif appliqué sur le gazole d’un centime par litre.
 
@@ -6242,7 +5980,6 @@ La hausse des tarifs de la TICPE induit une hausse du coût de l’énergie dont
 (1) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016.
 
 <!-- p. 264 -->
-<!-- entete-page: — 264 — -->
 
 - les installations grandes consommatrices d’énergie exposées à un risque important de fuite de carbone bénéficient des tarifs des TIC en vigueur au 31 décembre 2014, majorés pour la seule TICGN de 0,33 euro par mégawattheure.
 
@@ -6263,7 +6000,6 @@ Le secteur de l’agriculture bénéficie également, au même titre que d’aut
 - le transport routier de marchandises bénéficie d’un remboursement d’une fraction de la TICPE applicable au gazole calculé en appliquant au volume de gazole utilisé comme carburant, soit la différence entre le taux de la TICPE applicable et 43,19 euros par hectolitre, soit un taux moyen de remboursement calculé par pondération des différents taux régionaux (article 265 septies du code des douanes) ; (1) Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014. (2) Arrêté du 10 novembre 2011 fixant pour le gazole, les gaz de pétrole liquéfiés et les émulsions d’eau dans du gazole des conditions d’emploi ouvrant droit à l’application du régime fiscal privilégié institué par l’article 265 du code des douanes en matière de taxe intérieure de consommation.
 
 <!-- p. 265 -->
-<!-- entete-page: — 265 — -->
 
 - le transport public routier en commun de voyageurs bénéficie d’un remboursement d’une fraction de la TICPE applicable au gazole en appliquant au volume de gazole utilisé comme carburant, soit la différence entre le taux de la TICPE applicable et 39,19 euros par hectolitre, soit un taux moyen de remboursement calculé par pondération des différents taux régionaux (article 265 octies du code général des douanes).
 
@@ -6278,7 +6014,6 @@ La différence entre le prix payé par les particuliers et celui par les secteur
 - le transport public routier en commun de voyageurs bénéficiait d’une différence de TICPE de 4 centimes d’euro en 2014 contre 14 centimes d’euro en 2017.
 
 <!-- p. 266 -->
-<!-- entete-page: — 266 — -->
 
 ÉVOLUTION DU PRIX TTC DU GAZOLE INCLUANT LE REMBOURSEMENT POUR
 
@@ -6295,7 +6030,6 @@ Au total, l’ensemble de la dépense fiscale liée à la TICPE s’élevait en 
 (1) Cour des comptes, L’efficience des dépenses fiscales relatives au développement durable, septembre 2016, (lien).
 
 <!-- p. 267 -->
-<!-- entete-page: — 267 — -->
 
 <!-- tableau id=p267-t098 pages=267 -->
 - **Titre** : PRINCIPALES DÉPENSES FISCALES ASSOCIÉES À LA TICPE
@@ -6323,7 +6057,6 @@ Au total, l’ensemble de la dépense fiscale liée à la TICPE s’élevait en 
 L’écart important de fiscalisation du gazole par rapport aux essences a fortement contribué à la diésélisation de la consommation de carburants routiers en France : en 2016, la part de la consommation de gazole représentait 82,5 % de la consommation totale de carburants routiers en France, soit 34,8 millions de tonnes de gazole en 2016. Ce niveau de consommation du gazole est relativement stable par rapport à 2015.
 
 <!-- p. 268 -->
-<!-- entete-page: — 268 — -->
 
 <!-- tableau id=p268-t098 pages=268 -->
 - **Titre** : LIVRAISONS DE CARBURANS ROUTIERS
@@ -6366,7 +6099,6 @@ L’utilisation importante du gazole s’explique par une très forte diésélis
 L’engouement français en faveur du diesel reposait initialement sur « l’idée que la consommation de carburant des véhicules diesel est très nettement inférieure au kilomètre parcouru à celle des véhicules circulant à l’essence » et que les émissions de dioxyde de carbone sont plus faibles au cours de la durée de vie du véhicule. La Cour des comptes souligne toutefois que « cet argument n’est plus guère recevable » au regard des progrès accomplis dans la conception des moteurs à essence, et que sur le plan environnemental, « les émissions de CO2 produites par un véhicule diesel sont du même ordre que celles des automobiles à essence ». Elle rappelle « qu’en favorisant la diésélisation du parc, responsable pour une très large part des dépassements des normes européennes pour plusieurs polluants, le différentiel de taux en faveur du gazole va à l’encontre des objectifs » de lutte contre les émissions de polluants atmosphériques. Elle conclut à la nécessité de réformer la politique fiscale de l’énergie qui répond « davantage au souci de préserver certains secteurs d’activité qu’à des objectifs environnementaux » (1).
 
 <!-- p. 269 -->
-<!-- entete-page: — 269 — -->
 
 Une telle réforme est d’autant plus souhaitable que les émissions des véhicules automobiles utilisant le gazole comme carburant posent, en particulier en milieu urbain, un problème sanitaire : les particules émises par les moteurs diesel, qui étaient déjà classées par l’Organisation mondiale de la santé (OMS) depuis 1988 comme « cancérogènes probables », sont depuis 2012 classés par cette organisation comme « cancérogènes certains ». En juillet 2015, la commission d’enquête du Sénat sur le coût économique et financier de la pollution de l’air soulignait que « les fumées diesel sont responsables de l’apparition et de l’aggravation de nombreuses maladies, telles que les cancers du poumon ou encore de la vessie, des maladies cardiovasculaires, des maladies respiratoires, de nombreuses allergies, de l’apparition d’irritation oculaires et d’inflammations des muqueuses, d’accroissement des problèmes de fertilité, de risques de malformations congénitales et de mortalité infantile, de l’affaiblissement du système immunitaire et d’augmentation du taux des hospitalisations, et enfin, selon des études récentes, de la maladie de Parkinson, de la maladie d’Alzheimer ou de l’obésité ». Elle évaluait le coût de la pollution de l’air en France « entre 68 et 97 milliards d’euros par an », comprenant un coût sanitaire évalué au minimum à 4,3 milliards d’euros par an (2).
 
@@ -6381,7 +6113,6 @@ Le présent article propose de fixer une trajectoire de la composante carbone po
 (1) Cour des comptes, Référé sur les dépenses fiscales rattachées à la mission écologie, aménagement et développement durables et relatives à l’énergie, n° 65241, 12 décembre 2012 (lien). (2) Leila Aïchi, Rapport fait au nom de la commission d’enquête sur le coût économique et financier de la pollution de l’air, Sénat, session extraordinaire de 2014-2015, n° 610, 8 juillet 2015 (lien).
 
 <!-- p. 270 -->
-<!-- entete-page: — 270 — -->
 
 <!-- tableau id=p270-t098 pages=270 -->
 - **Titre** : TRAJECTOIRE DE LA COMPOSANTE CARBONE POUR LA PÉRIODE 2014-2022
@@ -6408,7 +6139,6 @@ Le 1° du I de l’article modifie le tableau B annexé au 1 de l’article 265 
 ## Enfin, le II du présent article précise qu’il s’applique aux opérations dont le fait générateur intervient à compter du 1er janvier 2018.
 
 <!-- p. 271 -->
-<!-- entete-page: — 271 — -->
 
 <!-- tableau id=p271-t098 pages=271 -->
 - **Titre** : PRINCIPAUX TARIFS DE TAXES INTÉRIEURES DE CONSOMMATION
@@ -6454,7 +6184,6 @@ La convergence fiscale entre l’essence et le gazole sera atteinte à l’horiz
 - 3,22 centimes de TICPE et 0,64 centime de TVA par litre d’essence SP 95, soit un total de 3,86 centimes par litre (soit une hausse des taxes de 4,4 %) ;
 
 <!-- p. 272 -->
-<!-- entete-page: — 272 — -->
 
 - 6,33 centimes de TICPE (dont 2,6 centimes de composante fixe) et 1,27 centime de TVA par litre de gazole, soit un total de 7,60 centimes par litre (soit une hausse des taxes de 10,4 %).
 
@@ -6469,7 +6198,6 @@ Il convient toutefois de rappeler que l’évolution réelle du prix du gazole e
 - 25,16 centimes de TICPE (dont 10,4 centimes de composante fixe) et 5,03 centimes de TVA par litre de gazole, soit un total de 30,19 centimes par litre (soit une hausse des taxes de 41 %).
 
 <!-- p. 273 -->
-<!-- entete-page: — 273 — -->
 
 CONVERGENCE DES TARIFS DE TICPE ENTRE LE GAZOLE ET LES ESSENCES
 
@@ -6498,7 +6226,6 @@ La répartition de la hausse du tarif de TICPE sur le gazole pour la période 20
 (1) Cf. commentaire, dans le présent rapport général, de l’article 24 sur la modification du barème du malus automobile (compte d’affectation spéciale Aides à l’acquisition de véhicules propres).
 
 <!-- p. 274 -->
-<!-- entete-page: — 274 — -->
 
 #### IV. L’IMPACT ÉCONOMIQUE ET BUDGÉTAIRE ATTENDU
 
@@ -6546,7 +6273,6 @@ AFITF : Agence de financement des infrastructures de transport de France. CAS : 
 ## Les recettes de la taxe en 2018 sont réparties entre l’État pour 13 milliards d’euros, les collectivités locales pour 12 milliards d’euros, l’Agence de financement des infrastructures de transport de France (AFITF) pour un milliard
 
 <!-- p. 275 -->
-<!-- entete-page: — 275 — -->
 
 d’euros et, enfin, le compte d’affectation spéciale Transition énergétique pour 7 milliards d’euros (1), afin de financer le soutien aux énergies renouvelables ainsi que l’apurement de la dette de l’État envers Électricité de France (EDF) issue du déficit de compensation des charges du service public de l’énergie.
 
@@ -6571,7 +6297,6 @@ Enfin, la hausse des recettes fiscales en provenance des TIC est limitée par l�
 (1) Cf. commentaire, dans le présent rapport général, de l’article 23 sur la fixation des recettes et l’élargissement des dépenses du compte d’affectation spéciale Transition énergétique.
 
 <!-- p. 276 -->
-<!-- entete-page: — 276 — -->
 
 - à 182 millions d’euros en 2018 au lieu de 135 millions d’euros en 2017 concernant le remboursement d’une fraction de TICPE sur le gazole utilisé par les exploitants de transport public routier en commun de voyageurs ;
 
@@ -6588,7 +6313,6 @@ L’impact de la hausse de la taxe carbone pour les ménages dépend également 
 (1) Paul Malliet et Aurélien Saussay, « L’impact redistributif de la taxe carbone », in Observatoire français des conjonctures économiques, Évaluation du programme présidentiel pour le quinquennat 2017-2022 12 juillet 2017 (lien).
 
 <!-- p. 277 -->
-<!-- entete-page: — 277 — -->
 
 ## dans la production d’électricité en France, permettant ainsi de réduire les émissions de CO2.
 
@@ -6612,7 +6336,6 @@ Une étude publiée au mois de juin 2009 par le Commissariat général au dével
 relations avec la zone de résidence et impacts redistributifs potentiels d’une fiscalité incitative », Études et documents, n° 8, juin 2009 (lien).
 
 <!-- p. 278 -->
-<!-- entete-page: — 278 — -->
 
 Sachant que les véhicules fonctionnant au gazole roulaient en moyenne 18 555 kilomètres par an en 2015 et ceux roulant à l’essence 12 133 kilomètres par an (1), l’impact sur le budget des ménages de la hausse du prix des carburants peut être calculé en prenant plusieurs exemples types :
 
@@ -6645,7 +6368,6 @@ Pour permettre aux ménages de faire face à la hausse des prix de l’énergie,
 (1) « Étude sur le kilométrage annuel moyen », L’Argus, n° 4470, 24 septembre 2015, page 6. (2) Cf. commentaire, dans le présent rapport général, de l’article 8 sur la prorogation et l’aménagement du crédit d’impôt pour la transition énergétique (CITE).
 
 <!-- p. 279 -->
-<!-- entete-page: — 279 — -->
 
 - l’éco-prêt à taux zéro (éco-PTZ) qui est un prêt à taux d’intérêt nul et accessible sans conditions de ressources pour financer un ensemble cohérent de travaux d’amélioration de la performance énergétique ;
 
@@ -6670,7 +6392,6 @@ Mme Véronique Louwagie. Mon amendement reprend la convergence prévue par la lo
 (1) Cf. commentaire, dans le présent rapport général, de l’article 24 sur la modification du barème du malus automobile (comptes d’affectation spéciale Aides à l’acquisition de véhicules propres.
 
 <!-- p. 280 -->
-<!-- entete-page: — 280 — -->
 
 Mme Lise Magnier. Mon amendement vise à mettre en cohérence la trajectoire carbone et son périmètre d’application avec l’objectif de sortie des énergies fossiles, tout en préservant une neutralité budgétaire en 2018 par rapport au projet de loi de finances.
 
@@ -6691,7 +6412,6 @@ M. Fabien Roussel. L’objectif est l’aligner le prix du gazole sur celui de l
 Mme Bénédicte Peyrol. Il convient de replacer le dispositif en question dans la perspective plus large de l’ambition gouvernementale de réaliser cette fameuse transition écologique. Il s’agit ici d’augmenter la part carbone des TIC et de procéder au rattrapage entre le prix du gazole et celui de l’essence par le biais d’une hausse du prix du premier. Il ne faut pas oublier toutes les contreparties que le Gouvernement a évoquées pas plus tard que cet après-midi dans l’hémicycle :
 
 <!-- p. 281 -->
-<!-- entete-page: — 281 — -->
 
 primes à la conversion des véhicules ou assises nationales de la mobilité. N’oublions pas non plus que le ministre de la transition écologique et solidaire a fixé comme objectif la neutralité carbone en 2050, d’où l’accélération de la mise en place de la taxe carbone.
 
@@ -6714,7 +6434,6 @@ Mme Véronique Louwagie. J’entends les remarques de plusieurs de nos collègue
 ## Mme Marie-Christine Dalloz. L’amendement I-CF77 est défendu et l’amendement de repli I-CF78 également, qui propose une convergence plus en douceur.
 
 <!-- p. 282 -->
-<!-- entete-page: — 282 — -->
 
 M. le Rapporteur général. Tous les amendements qui mettront en place des tarifs spécifiques pour un produit recevront un avis défavorable de ma part au motif qu’ils sont constitutifs d’une rupture d’égalité avec les autres produits énergétiques. Or, cette rupture d’égalité induit une différence de traitement qui n’a pas de rapport avec l’objet de la présente taxe, qui consiste à tenir compte du contenu en dioxyde de carbone d’un produit pétrolier.
 
@@ -6727,7 +6446,6 @@ Que va-t-il se passer pendant les cinq ans à venir si le dispositif que vous pr
 Mme Amélie de Montchalin. On peut entendre les considérations de M. Le Fur ; d’ailleurs, le Gouvernement propose une prime à la conversion automobile, grande innovation concernant des véhicules d’occasion postérieurs à 2006, afin de diminuer la pollution. Il s’agit d’opter pour des véhicules qui consomment moins et polluent moins, et pour cela d’aider à hauteur de 2 000 euros les ménages les plus modestes qui changent leur véhicule. Cette mesure devrait vous satisfaire, monsieur Le Fur, puisque certaines familles n’ont en effet pas le choix : nous devons les aider à consommer moins afin que leurs dépenses en essence ou en gazole diminuent.
 
 <!-- p. 283 -->
-<!-- entete-page: — 283 — -->
 
 M. le président Éric Woerth. Corriger la trajectoire comme je le souhaite, monsieur le Rapporteur général, ne crée pas une rupture d’égalité. La rupture d’égalité est déjà dans la différenciation que vous faites entre le gazole et l’essence, ce qui d’ailleurs n’est pas nouveau, mais aussi, plus généralement, dans la trajectoire que vous proposez. Je n’entends pas aller contre le principe mais je veux rendre moins insupportable l’augmentation du gazole de 30 centimes par litre.
 
@@ -6744,7 +6462,6 @@ Il y a des réalités sociales qu’il faut prendre en compte. Il faut inventer 
 Trouvons donc un système pour que les populations les plus fragiles, qui sont parfois celles qui polluent le plus parce qu’elles n’ont pas les moyens de s’acheter des véhicules propres et qui sont obligées de bricoler des véhicules anciens et polluants, sortent de cette situation – mais cela est coûteux.
 
 <!-- p. 284 -->
-<!-- entete-page: — 284 — -->
 
 M. Jean-Louis Bricout. Je rejoins François Pupponi, qui vient d’évoquer les banlieues. Je m’attarderai pour ma part sur la ruralité, à laquelle on a l’impression que vous en voulez. Les emplois aidés ? Les territoires en décrochage trinquent. La taxe d’habitation ? On voit bien qu’on n’injecte pas le même pouvoir d’achat dans ces territoires. Les dispositions sur le logement ? La ruralité trinque encore.
 
@@ -6765,7 +6482,6 @@ M. Marc Le Fur. Mme de Montchalin nous explique très justement que certaines ai
 ## Dans ma circonscription, il y a deux abattoirs de 3 000 salariés chacun. Allez voir aux pompes à essence : les gens discutent du prix du diesel. À partir du
 
 <!-- p. 285 -->
-<!-- entete-page: — 285 — -->
 
 20 du mois, ils paient tout par chèque afin de retarder le moment où leur compte sera débité. Eh bien, ça, c’est la vraie vie des gens, et vous allez la compliquer. La pente que vous évoquez est théorique et eux vont subir immédiatement la hausse de la fiscalité que vous souhaitez instaurer.
 
@@ -6786,7 +6502,6 @@ M. Matthieu Orphelin. La prime à la conversion est vraiment une nouveauté, qui
 M. Saïd Ahamada. J’entends bien les observations de nos collègues sur le fait que dans le monde rural et dans les quartiers difficiles, la hausse de la fiscalité va avoir un coût. Ce que nous savons également, c’est que le coût global de la pollution, pour la société, se compte en vies humaines – le renoncement aux soins concerne un Français sur quatre – et ceux qui subissent la pollution sont d’abord les plus pauvres. Plutôt que de laisser ces derniers s’intoxiquer avec le diesel parce qu’ils n’ont pas les moyens de s’en passer, nous devons faire en sorte qu’ils aient précisément les moyens d’acheter des véhicules propres et c’est exactement ce que nous faisons avec les mesures sur le pouvoir d’achat et en tâchant de stimuler la création de richesses.
 
 <!-- p. 286 -->
-<!-- entete-page: — 286 — -->
 
 M. Stanislas Guerini. Vous avez raison, monsieur le président, de rappeler qu’au-delà de la direction que nous aurions à prendre, il y a des gens. Vous avez raison, mes chers collègues, de rappeler qu’il y a la vraie vie des gens. Mais la vraie vie, c’est aussi les 40 000 morts par an en raison de la pollution de l’air – aussi, je dirai qu’il ne s’agit pas seulement de prendre en compte la vraie vie des gens, mais la vraie mort des gens.
 
@@ -6803,7 +6518,6 @@ M. Fabien Roussel. Vous proposez une prime d’un côté et vous augmentez dans 
 Ce matin, quand nous avons évoqué la TVA sur les transports en commun, nos propositions ont été balayées d’un revers de la main. Or si vous voulez que l’on n’utilise plus les véhicules personnels, il faut investir dans les transports en commun.
 
 <!-- p. 287 -->
-<!-- entete-page: — 287 — -->
 
 Je dirai un dernier mot sur les porte-conteneurs. Puisqu’ils polluent plus que tous les véhicules du monde, c’est donc eux qu’il faut taxer : quand on délocalise en Chine, non seulement on tue l’emploi mais on pollue le monde. Pendant ce temps nous nous battons ici sur la question de savoir dans quelles proportions augmenter les taxes sur le gazole et sur l’essence, et nous allons encore faire du mal à ceux qui ont le pouvoir d’achat le plus faible.
 
@@ -6822,7 +6536,6 @@ M. Marc Le Fur. L’augmentation de la fiscalité va également porter sur le fi
 ## Il convient donc de faire une exception, quitte à la réserver aux catégories les plus modestes.
 
 <!-- p. 288 -->
-<!-- entete-page: — 288 — -->
 
 M. le Rapporteur général. Vous dites que l’augmentation de la fiscalité sur le fioul domestique représente un coût pour les ménages les plus modestes, et je suis sensible à cet argument. Mais le projet de loi prévoit précisément la généralisation du chèque énergie, qui permettra d’aider 4 millions de ménages aux revenus modestes à payer leur facture d’énergie et à remplacer leur vieille chaudière au fioul par une chaudière utilisant des énergies renouvelables.
 
@@ -6849,7 +6562,6 @@ Mme Perrine Goulet. Les tarifs de l’énergie dépendent de la consommation, pu
 ## Comme l’a dit le Rapporteur général, jusqu’à présent seules les personnes qui sont à EDF ou à Engie pouvaient bénéficier des tarifs de solidarité. L’avantage du chèque énergie, c’est que les ménages qui se chauffent au fioul pourront aussi y avoir droit.
 
 <!-- p. 289 -->
-<!-- entete-page: — 289 — -->
 
 ## M. le président Éric Woerth. Je pense que l’exemple pris par le Gouvernement concernait une consommation donnée pour une famille donnée.
 
@@ -6874,7 +6586,6 @@ Enfin, le coût est potentiellement important, puisqu’une hausse de 1 centime 
 Si le B 10 représentait 100 % et non plus 15 % du gazole vendu, cela correspondrait grosso modo à une réduction de 8 % des émissions de particules. Cette petite incitation vise à faire basculer plus vite qu’actuellement vers le B 10. Je rappelle qu’aujourd’hui, nous n’avons aucune solution de substitution pour le transport de marchandises – avec 200 000 kilomètres par an, le diesel reste économiquement plus intéressant.
 
 <!-- p. 290 -->
-<!-- entete-page: — 290 — -->
 
 ## La commission rejette successivement les amendements.
 
@@ -6903,7 +6614,6 @@ M. le Rapporteur général. Contrairement aux amendements précédents, vous met
 Mme Émilie Bonnivard. Les transporteurs routiers ont fait le choix du gaz naturel carburant dans les vallées alpines pour contribuer à l’émergence d’une mobilité propre qui préserve la qualité de l’air, sujet important dans nos territoires. Il serait incohérent qu’ils soient financièrement désavantagés par rapport à leurs concurrents qui conservent le gazole.
 
 <!-- p. 291 -->
-<!-- entete-page: — 291 — -->
 
 ## L’amendement vise donc à geler le taux de TICPE associée au gaz naturel pour véhicules (GNV) et au biométhane carburant (bioGNV) pour éviter de rendre ce carburant moins compétitif que le diesel au 1er septembre 2018.
 
@@ -6926,7 +6636,6 @@ M. Éric Alauzet. Effectivement, le bioGNV est une énergie renouvelable incorpo
 M. Charles de Courson. Actuellement, le GNV est effectivement composé de 85 % de gaz dit naturel et de 15 % de bioGNV – celui-ci étant produit à partir d’ordures, de déchets agricoles, etc. Nous considérons qu’il est incohérent que le bioGNV soit traité comme le GNV issu du gaz dit naturel. Cet amendement, dont le coût est de 14 millions d’euros, vise donc à arrêter de taxer les énergies renouvelables et à se concentrer sur la fiscalité des énergies non renouvelables. Monsieur le Rapporteur général, 14 millions, cela ne doit pas vous impressionner !
 
 <!-- p. 292 -->
-<!-- entete-page: — 292 — -->
 
 ## M. le président Éric Woerth. Il faut renouveler les flottes de camions si l’on veut qu’ils roulent au bioGNV.
 
@@ -6951,7 +6660,6 @@ M. le Rapporteur général. Je ne reviendrai pas sur le fait que le GNV bénéfi
 M. Charles de Courson. Il convient dès à présent de prévoir la fiscalité de ce nouveau carburant qu’est le B 100, puisqu’un arrêté autorisant ce dernier a été notifié à la Commission européenne le 7 juillet dernier, et qu’il devrait ainsi être adopté très rapidement en France – la réponse devait arriver le 9 ou le 10 octobre.
 
 <!-- p. 293 -->
-<!-- entete-page: — 293 — -->
 
 Je propose donc d’introduire le B 100 dans la nomenclature de l’article 265 du code des douanes en créant un nouvel indice 57, et de lui appliquer un taux de TICPE limité à sa seule composante correspondant à la CCE, sur le même modèle de ce qui a été fait pour l’ED 95.
 
@@ -6976,7 +6684,6 @@ M. le Rapporteur général. Je rappelle que les négociations en cours devraient
 M. Jean-Baptiste Djebbari. Cet amendement est une fausse bonne idée. D’abord, il conduirait à taxer tout le territoire national, y compris les outre-mer qu’il conviendrait de subventionner immédiatement. Ensuite, cela reviendrait à taxer essentiellement les compagnies françaises, ce qui ne résoudrait pas leurs problèmes de compétitivité. Enfin, il manque son but puisqu’il n’incite pas à un report modal. On dit dans ce cas que la demande est inélastique au prix.
 
 <!-- p. 294 -->
-<!-- entete-page: — 294 — -->
 
 ## Cela étant, il s’agit là d’un vrai sujet, qui devra être débattu dans le cadre des Assises du transport aérien, qui auront lieu au cours du premier trimestre de 2018.
 
@@ -6997,7 +6704,6 @@ L’idéal serait de leur demander de contribuer et de le leur redonner d’une 
 ## Puis elle en vient à l’amendement I-CF491 de M. Éric Coquerel.
 
 <!-- p. 295 -->
-<!-- entete-page: — 295 — -->
 
 M. Éric Coquerel. Vous dites qu’il faut attendre que l’Europe veuille bien accepter ce genre de choses. En résumé, c’est courage attendons ! Il est paradoxal de demander des efforts aux particuliers et pas aux compagnies aériennes, alors que les avions sont parmi les plus polluants.
 
@@ -7026,7 +6732,6 @@ Je rappelle de nouveau que la généralisation du chèque énergie va aider 4 mi
 ## Elle est ensuite saisie de l’amendement I-CF458 de Mme Muriel Ressiguier.
 
 <!-- p. 296 -->
-<!-- entete-page: — 296 — -->
 
 Mme Muriel Ressiguier. Cet amendement propose de supprimer une niche fiscale dont bénéficient les transporteurs routiers. La logique est toujours la même : ne pas faire peser la majorité du coût de la transition écologique sur les ménages.
 
@@ -7051,7 +6756,6 @@ Comme vous le savez, les transporteurs routiers sont aujourd’hui remboursés p
 M. le Rapporteur général. L’amendement I-CF559, qui propose d’étendre le remboursement existant pour le gazole au GNV, dans le secteur routier de marchandises, me semble très intéressant. Malheureusement, son adoption se heurte à un obstacle d’ordre européen. En effet, le remboursement du gazole pour le transport routier est prévu spécifiquement par la directive
 
 <!-- p. 297 -->
-<!-- entete-page: — 297 — -->
 
 ## européenne sur les droits d’accise. Le gaz naturel pour véhicules n’est donc pas concerné. Pour ce carburant, elle impose un principe d’uniformité du taux applicable pour les professionnels sur l’ensemble du territoire national.
 
@@ -7086,7 +6790,6 @@ M. Jean-Baptiste Djebbari. Je vois deux inconvénients à introduire le GNV comm
 ## L’amendement est retiré.
 
 <!-- p. 298 -->
-<!-- entete-page: — 298 — -->
 
 ## La commission examine les amendements identiques I-CF673 de la commission des affaires économiques et I-CF702 de la commission du développement durable.
 
@@ -7117,7 +6820,6 @@ Mais ils prévoient également de rehausser de 100 à 170 euros l’objectif cib
 ## Elle est alors saisie de l’amendement I-CF629 de M. Charles de Courson.
 
 <!-- p. 299 -->
-<!-- entete-page: — 299 — -->
 
 ## M. Charles de Courson. Il s’agit d’exonérer les opérateurs devant s’acquitter de la taxe intérieure de consommation de la part de la contribution climat-énergie perçue sur le CO2 provenant des biocarburants.
 
@@ -7150,7 +6852,6 @@ Mme Véronique Louwagie. Les exploitants de transport public routier en commun d
 ## La commission rejette les amendements.
 
 <!-- p. 300 -->
-<!-- entete-page: — 300 — -->
 
 Elle est alors saisie des amendements identiques I-CF395 de Mme Lise Magnier et I-CF404 de Mme Véronique Louwagie ainsi que l’amendement I-CF630 de M. Charles de Courson, pouvant faire l’objet d’une discussion commune.
 
@@ -7177,7 +6878,6 @@ M. le Rapporteur général. Je ne comprends pas l’objectif de cet amendement. 
 ## M. le Rapporteur général. Encore une fois, si les exploitations agricoles exploitent une installation électro-intensive, elles bénéficient déjà d’un taux réduit de TICFE.
 
 <!-- p. 301 -->
-<!-- entete-page: — 301 — -->
 
 ## M. le président Éric Woerth. Je vous propose de clarifier les choses d’ici à la séance publique et de retirer votre amendement en attendant.
 
@@ -7202,7 +6902,6 @@ Cette mesure favoriserait les économies de réseau, contribuerait à la sécuri
 Enfin, la directive européenne encadre fermement les possibilités de mettre en place des dérogations à la TICFE. Dans le cas présent, l’exonération est justifiée par le caractère environnemental de l’électricité produite. Or cela créerait un précédent fâcheux. En effet, on pourrait exonérer de TICFE toutes les méthodes de production d’électricité renouvelable. Je ne crois pas que ce soit l’objectif de votre amendement.
 
 <!-- p. 302 -->
-<!-- entete-page: — 302 — -->
 
 ## Pour ces raisons, je donnerai un avis défavorable.
 
@@ -7227,7 +6926,6 @@ Ce n’est pas une approche punitive, puisque la taxe que nous souhaitons créer
 En outre, cet amendement ne concerne que les installations fixes. Cela nous permet de ne pas prendre en considération les camions frigorifiques, qui sont soumis à la concurrence internationale. Dans un second temps, il nous faudra trouver des dispositifs qui leur soient plus adaptés.
 
 <!-- p. 303 -->
-<!-- entete-page: — 303 — -->
 
 M. le Rapporteur général. Cet amendement est extrêmement intéressant. Il propose de créer une TGAP sur les fluides hydrofluorocarburés, prélevée auprès des producteurs et des importateurs, et également, en compensation, de mettre en place un mécanisme de suramortissement pour inciter les entreprises à investir dans les machines ad hoc.
 
@@ -7244,7 +6942,6 @@ M. Matthieu Orphelin. Je réagis sur la demande de report d’un an formulée pa
 ## M. Jean-Baptiste Djebbari. S’agissant du règlement européen, un système de quotas a effectivement été mis en place, mais le prix est tellement bas qu’il ne régule en rien la quantité de gaz.
 
 <!-- p. 304 -->
-<!-- entete-page: — 304 — -->
 
 Par ailleurs, j’appelle votre attention sur les exemptions qui existent aujourd’hui, notamment dans le secteur médical ; par exemple, pour la Ventoline qui contient de tels gaz, il n’existe pas encore de produits de substitution. Lorsque nous rediscuterons de la mesure, il faudra donc être attentif à ce point.
 
@@ -7267,7 +6964,6 @@ Premièrement, la trajectoire actuelle a été fixée par la loi de finances pou
 Deuxièmement, les conséquences pour le secteur ne seraient pas négligeables. La nouvelle trajectoire prévoit déjà l’application de taux élevés, qu’il n’est sans doute pas opportun de relever de nouveau dès aujourd’hui. La baisse de TVA que vous proposez en contrepartie ne touche que les collectivités publiques, et pas du tout les entreprises. On ne serait donc pas sur un système de compensation.
 
 <!-- p. 305 -->
-<!-- entete-page: — 305 — -->
 
 M. Éric Alauzet. Je crois qu’il faut regarder les choses globalement. La TGAP intervient en aval, sur la décharge et l’incinération en fin de circuit, pour tout ce dont on n’a pas fait un meilleur usage. La TVA réduite porte sur tout ce qui est trié avant d’être valorisé. Et si l’on rajoute une taxe en amont, on aura vraiment bouclé l’approche en termes d’économie circulaire.
 
@@ -7288,7 +6984,6 @@ M. Éric Coquerel. Je partage une partie des remarques de ma collègue. Certes, 
 J’ajoute que les incinérateurs sont ceux qui font parvenir les publicités aux communes sur les questions de recyclage. Autrement dit, ceux qui ont intérêt à incinérer, parce que ça leur rapporte de l’argent, sont ceux-là même qui produisent ces publicités. Il y a là un cercle qui n’est pas vertueux.
 
 <!-- p. 306 -->
-<!-- entete-page: — 306 — -->
 
 ## La trajectoire n’est absolument pas suffisante vu la gravité de la situation.
 
@@ -7311,7 +7006,6 @@ Il s’agit d’une TGAP de dissuasion, qui n’est payée que si vous n’attei
 ## M. le Rapporteur général. L’idée principale est d’éviter l’utilisation d’huile végétale hydrotraitée (HVO) pour la réalisation de biocarburants, utilisé en substitution à l’éthanol dans la filière essence.
 
 <!-- p. 307 -->
-<!-- entete-page: — 307 — -->
 
 Cela pose toutefois un certain nombre de problèmes, et d’abord des distorsions injustifiées entre biocarburants : si ces huiles étaient dans l’assiette de la diminution du taux, cela induirait un désavantage injustifié par rapport aux autres filières de biocarburants, sans tenir compte des produits utilisés ou des conditions de fabrication, et notamment pour les huiles oléagineuses répondant au critère de durabilité.
 
@@ -7340,7 +7034,6 @@ Puis, suivant l’avis défavorable du Rapporteur général, elle rejette succes
 ## La commission examine ensuite les amendements identiques I-CF392 de Mme Lise Magnier et I-CF399 de Mme Véronique Louwagie, qui font l’objet d’un sous-amendement I-CF715 de M. Charles de Courson.
 
 <!-- p. 308 -->
-<!-- entete-page: — 308 — -->
 
 M. Charles de Courson. L’objectif de ces amendements est d’exclure de l’assiette de la TGAP le carburant ED 95 au motif qu’il ne contient aucun carburant fossile, étant composé à 95 % de bioéthanol et de 5 % d’un additif dilué dans de l’eau. Il est totalement cohérent d’exclure de la taxation un produit qui est entièrement à base d’énergies renouvelables.
 
@@ -7369,7 +7062,6 @@ L’amendement I-CF634 de M. Charles de Courson est retiré. En conséquence, le
 ## La commission examine ensuite l’amendement I-CF625 de M. Charles de Courson.
 
 <!-- p. 309 -->
-<!-- entete-page: — 309 — -->
 
 ## M. Charles de Courson. Il s’agit d’une mesure de bonne rédaction du code des douanes.
 
@@ -7398,7 +7090,6 @@ Mme Valérie Lacroute. L’amendement a pour objectif de favoriser l’investiss
 M. Éric Alauzet. Il va s’écouler du temps avant que nous n’ayons des camions électriques. La solution intermédiaire, c’est le gaz et, mieux encore, le biogaz. Il est vrai que le dispositif de suramortissement qui a été mis en place en 2016 a peu laissé de temps aux entreprises pour s’en servir. Les véhicules concernés accusent cependant un surcoût de 40 %. Le suramortissement permet précisément de combler ce surcoût et de rendre ces camions compétitifs avec ceux roulant au gazole. En outre, cela correspond à l’objectif de la programmation pluriannuelle de l’énergie d’aller vers 40 000 véhicules au gaz, même si la loi de transition énergétique était un peu faible à cet égard.
 
 <!-- p. 310 -->
-<!-- entete-page: — 310 — -->
 
 M. le Rapporteur général. L’efficacité d’un dispositif de suramortissement tient essentiellement à son caractère temporaire pour inciter les entreprises à faire un effort immédiat vers un type d’investissement ; la prolongation jusqu’à 2023 de l’amortissement me paraît excessive et conduirait à un effet d’aubaine trop important. Avis défavorable.
 
@@ -7423,7 +7114,6 @@ Mme Véronique Louwagie. Aujourd’hui, seulement 13 000 équipements industriel
 ## La commission rejette les amendements.
 
 <!-- p. 311 -->
-<!-- entete-page: — 311 — -->
 
 ## * * *
 
@@ -7460,7 +7150,6 @@ La commission a adopté cet article sans modification.
 - le régime réel (dans le cadre des BNC, régime de la « déclaration contrôlée ») ;
 
 <!-- p. 312 -->
-<!-- entete-page: — 312 — -->
 
 - les régimes micro-fiscaux, ou « micro » : les régimes « micro-BIC » et le régime « micro-BNC ».
 
@@ -7489,7 +7178,6 @@ La commission a adopté cet article sans modification.
 (1) En application de l’article 24 de la loi n° 2014-626 du 18 juin 2014 relative à l’artisanat, au commerce et aux très petites entreprises (dite « Pinel »). (2) Il existe également des régimes « micro » pour les bénéfices agricoles (BA) et les revenus fonciers. Le régime « micro-BA », qui a succédé au forfait agricole et est prévu à l’article 64 bis du CGI, consiste à appliquer à la moyenne des chiffres d’affaires de l’année d’imposition et des deux années précédentes un abattement de 87 %, sous réserve que cette moyenne n’excède pas 82 800 euros. Le régime « micro-foncier », prévu à l’article 32 du CGI, consiste à appliquer aux revenus fonciers, s’ils n’excèdent pas 15 000 euros, un abattement de 30 %. (3) Par exception, toutefois, ce régime « micro-BIC » s’applique aux locations en meublé qui portent sur des résidences de tourisme ou des chambres d’hôtes. (4) L’article 114 de la loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016 a harmonisé le régime fiscal de la location de biens meublés en qualifiant les revenus tirés de celle-ci de BIC, indépendamment du caractère habituel ou non de la location (auparavant, les revenus tirés de locations en meublé faites à titre occasionnel relevaient des revenus fonciers, non des BIC).
 
 <!-- p. 313 -->
-<!-- entete-page: — 313 — -->
 
 - Enfin, pour les BNC, le régime « micro » consiste à appliquer aux revenus non commerciaux bruts un abattement de 34 %, sous réserve que le CA HT de l’année précédente n’excède pas 33 200 euros.
 
@@ -7514,7 +7202,6 @@ L’alignement complet des plafonds et de l’année de référence du chiffre d
 (1) Article 24 de la loi « Pinel » précitée. Jusque-là, le bénéfice du régime était perdu dès le début de l’année de franchissement. La modification a permis de lisser la sortie du régime. (2) Loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013.
 
 <!-- p. 314 -->
-<!-- entete-page: — 314 — -->
 
 <!-- tableau id=p314-t088 pages=314 -->
 - **Titre** : SYNTHÈSE DES RÉGIMES « MICRO » DES TRAVAILLEURS INDÉPENDANTS
@@ -7545,7 +7232,6 @@ Toutefois, en application du a du I de l’article 1647 B sexies du CGI, la vale
 ## Pour mémoire, les contribuables relevant d’un régime « micro » ne sont pas assujettis à la cotisation sur la valeur ajoutée des entreprises (CVAE), le seuil de chiffre d’affaires pour l’application de cette dernière étant de 152 500 euros, soit au-delà des plafonds actuels.
 
 <!-- p. 315 -->
-<!-- entete-page: — 315 — -->
 
 - Enfin, les contribuables relevant d’un régime « micro » ne sont pas concernés par la majoration de 25 % de l’assiette imposable à l’IR en l’absence d’adhésion à un organisme de gestion agréé (1), qui ne touche que ceux soumis à un régime réel d’imposition (7 de l’article 158 du CGI).
 
@@ -7576,7 +7262,6 @@ Certains redevables peuvent bénéficier du régime du versement libératoire de
 matière de gestion, de leur fournir des analyses économiques, comptables et financières et de les accompagner dans leurs démarches administratives. Ils sont consacrés aux articles 1649 quater C à 1649 quater K ter du CGI et, s’agissant des associations de gestion et de comptabilité, à l’article 7 ter de l’ordonnance n° 45-2138 du 19 septembre 1945 modifiée portant institution de l’ordre des experts-comptables et réglementant le titre et la profession d’expert-comptable.
 
 <!-- p. 316 -->
-<!-- entete-page: — 316 — -->
 
 ## satisfaction de trois conditions cumulatives, les deux premières étant nécessairement remplies s’agissant des micro-entrepreneurs :
 
@@ -7605,7 +7290,6 @@ Le versement libératoire permet au redevable de s’acquitter de l’IR dû de 
 (1) Ce plafond est majoré de 50 % ou 25 % par demi-part ou quart de part supplémentaire.
 
 <!-- p. 317 -->
-<!-- entete-page: — 317 — -->
 
 #### Illustrations du versement libératoire et de son intérêt
 
@@ -7634,7 +7318,6 @@ Le tableau suivant dresse la synthèse des différentes règles applicables aux 
 ## La sujétion à un régime « micro » n’est pas obligatoire : tout redevable, même s’il est éligible au « micro-BIC » ou au « micro-BNC », peut opter pour un régime réel (déclaration contrôlée dans le cadre des BNC) s’il le souhaite.
 
 <!-- p. 318 -->
-<!-- entete-page: — 318 — -->
 
 ## La durée de l’option pour le réel est d’un an, tacitement renouvelée chaque année (1). L’exercice de l’option est encadré par des délais, qui varient selon la catégorie de revenu :
 
@@ -7663,7 +7346,6 @@ réduction d’impôt au titres des frais de comptabilité et d’adhésion s’
 [^9]: 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique (dite « Sapin II »). Jusque-là, la durée de l’option était de deux ans. (2) S’ils souhaitent conserver le bénéfice du régime réel, ils doivent exercer l’option avant le 1er février de
 
 <!-- p. 319 -->
-<!-- entete-page: — 319 — -->
 
 ## Parmi ces contribuables, plus d’un million sont des micro-entrepreneurs, c’est-à-dire des redevables relevant d’un régime micro-fiscal et du régime micro-social.
 
@@ -7696,7 +7378,6 @@ Environ 670 000 micro-entreprises sont dites « économiquement actives », c’
 (1) Chiffres correspondant aux revenus 2015 imposés en 2016, figurant dans l’évaluation préalable de l’article 38 du projet de loi de finances pour 2016 (prélèvement à la source de l’impôt sur le revenu), pages 26-27. (2) ACOSS, Acosstat, n° 252, juillet 2017.
 
 <!-- p. 320 -->
-<!-- entete-page: — 320 — -->
 
 #### B. LES MESURES PRÉVUES POUR LES MICRO-ENTREPRENEURS
 
@@ -7729,7 +7410,6 @@ Le dispositif prévu par le présent article ne change en aucun cas la qualité 
 (1) Le terme de « seuil » est impropre : il s’agit bien de montants au-delà desquels le bénéfice du régime est perdu, et non de montants dont l’atteinte ou le dépassement rend éligible audit régime.
 
 <!-- p. 321 -->
-<!-- entete-page: — 321 — -->
 
 #### A. LE REHAUSSEMENT DES PLAFONDS DES RÉGIMES « MICRO »
 
@@ -7761,7 +7441,6 @@ Toutefois, le dispositif proposé indique que les plafonds s’appliquent au chi
 ## Les abattements applicables dans le cadre des régimes « micro-BIC » et « micro-BNC », respectivement de 71 %, 50 % et 34 %, ne sont pas modifiés.
 
 <!-- p. 322 -->
-<!-- entete-page: — 322 — -->
 
 En revanche, le présent article étend le champ des activités éligibles au « micro-BIC », en y intégrant les opérations de location de matériels ou de bien de consommation durable (actuellement exclues expressément du régime par le f du 2 de l’article 50-0 du CGI, qu’abroge le ii du b du 1° du I du présent article (1)).
 
@@ -7790,7 +7469,6 @@ Le relèvement des plafonds ayant pour effet d’assujettir certains contribuabl
 (1) Ce même ii abroge également le b du même 2, mais il s’agit là d’une simple coordination rendue nécessaire par la fin de l’adossement des plafonds « micro » à ceux de la franchise en base de TVA. Le d du 2° du I du présent article procède à une abrogation similaire à l’article 102 ter.
 
 <!-- p. 323 -->
-<!-- entete-page: — 323 — -->
 
 Toutefois, pour éviter que certains redevables soumis jusque-là à un régime réel ne basculent automatiquement dans un régime « micro », un aménagement est prévu. Il consiste à repousser l’échéance d’exercice de l’option pour le réel au titre des revenus 2017 au deuxième jour ouvré suivant le 1er mai 2018 (1).
 
@@ -7824,7 +7502,6 @@ L’évaluation de cet impact repose sur une estimation du nombre de contribuabl
 (1) Par référence à l’article 53 A du CGI, qui renvoie à l’article 175 du même code.
 
 <!-- p. 324 -->
-<!-- entete-page: — 324 — -->
 
 IMPACT BUDGÉTAIRE EN FONCTION DES REDEVABLES
 
@@ -7855,7 +7532,6 @@ Cependant, l’éventuel surcoût ne devrait pas être important et doit être r
 - d’une part, ces conséquences sont logiques dans la mesure où l’allégement des obligations administratives, fiscales et comptables des contribuables concernés s’impose, quand la raison d’être des OGA se justifie par la complexité des démarches à effectuer ;
 
 <!-- p. 325 -->
-<!-- entete-page: — 325 — -->
 
 - d’autre part, les OGA accueillant déjà des redevables au « micro », rien ne permet de conclure que ceux nouvellement assujettis à un tel régime quitteront leur OGA ;
 
@@ -7878,7 +7554,6 @@ Le dispositif proposé par le présent article a pour effet de dissocier les pla
 - D’autre part, les contribuables qui ne seraient plus dispensés de cet impôt, du fait d’un franchissement des plafonds actuels, continueront à bénéficier de charges allégées : sera seule exigée la tenue d’un livre aux pages numérotées retraçant les opérations réalisées (recettes et achats), en application du 3° de l’article 286 du CGI.
 
 <!-- p. 326 -->
-<!-- entete-page: — 326 — -->
 
 Au regard des obligations actuelles, seul le suivi des achats sera nouveau. Au demeurant, les contribuables relevant du « micro-BIC » au titre d’activités de commerce et d’hébergement doivent déjà tenir un registre de leurs achats ; l’évolution sera donc neutre pour eux.
 
@@ -7903,7 +7578,6 @@ Toutefois, l’absence de rehaussement du plafond de RFR n’est pas incohérent
 projet de loi de finances.
 
 <!-- p. 327 -->
-<!-- entete-page: — 327 — -->
 
 ## dans des proportions identiques à la hausse des plafonds « micro » conduirait à rendre éligibles au versement libératoire des foyers dont le revenu excéderaient 50 000 euros.
 
@@ -7930,7 +7604,6 @@ M. Fabien Roussel. Mes raisons sont les mêmes. Doubler le chiffre d’affaires 
 ## M. le Rapporteur général. Je crois sincèrement qu’il y a une mauvaise compréhension du dispositif prévu par cet article 10.
 
 <!-- p. 328 -->
-<!-- entete-page: — 328 — -->
 
 Le rehaussement des plafonds de chiffre d’affaires rendant éligible aux régimes micro-fiscaux est une mesure permettant aux travailleurs indépendants d’accroître leur activité sans crainte de basculer dans un régime réel, si tel n’est pas leur intérêt, mais aussi d’accroître la simplification des obligations administratives pesant sur ces travailleurs. Il n’entraînera pas un entreprenariat à plusieurs vitesses, une distorsion de concurrence ou une précarisation accrue.
 
@@ -7951,7 +7624,6 @@ Cet article offre donc la liberté de choisir à un plus grand nombre de redevab
 Mme Olivia Gregoire. Effectivement, il s’agit de simplifier la vie des entrepreneurs, sans distinction, que l’on soit artisan, commerçant ou tout autre. En l’occurrence, l’objectif majeur de cette mesure est de faciliter et de simplifier la vie des entrepreneurs. En réalité, même les artisans pourront bénéficier du doublement du plafond des microentreprises – ils sont sans doute même les principaux bénéficiaires de cette mesure. Personne n’est obligé de prendre le statut de micro-entrepreneur, et personne n’en est exclu. Il n’y a donc pas de concurrence déloyale, il n’y a rien d’« inacceptable », car c’est simplement un choix fiscal, libre et offert à tous.
 
 <!-- p. 329 -->
-<!-- entete-page: — 329 — -->
 
 ## Il faut d’ailleurs rappeler que le statut de microentreprise, ce n’est pas à coup sûr l’assurance de payer moins de charges ; quand on se rapproche du plafond, c’est même l’inverse.
 
@@ -7970,7 +7642,6 @@ Un rapport conjoint de l’IGF et de l’Inspection générale des affaires soci
 Le doublement du plafond va donc permettre de faire profiter à tout le monde de cette simplification administrative. Parfois, il n’est d’ailleurs pas avantageux d’être en régime de franchise TVA, l’impôt ne pouvant alors être déduit au titre de l’amortissement. De même, le régime des « micro-BIC » n’est pas avantageux si vous ne faites pas de bénéfices, mais accusez au contraire, dans un premier temps, un déficit. Le régime de l’autoentrepreneur n’est alors pas intéressant.
 
 <!-- p. 330 -->
-<!-- entete-page: — 330 — -->
 
 ## C’est un arbitrage à faire en fonction de son activité, mais cela offre une belle simplicité pour un lancement d’activité.
 
@@ -7993,7 +7664,6 @@ Mme Olivia Gregoire. Je salue votre esprit de mesure. Même si je suis députée
 Le présent article est multisectoriel et ne s’adresse pas seulement aux gens du bâtiment, secteur particulier sur ce sujet. Cette mesure n’est pas une mesure ad hoc, mais sera complétée. La question fera aussi l’objet de discussions lors de nos débats sur la loi relative aux entreprises.
 
 <!-- p. 331 -->
-<!-- entete-page: — 331 — -->
 
 M. Daniel Labaronne. Cette disposition n’est pas une surprise, car c’était une promesse du candidat Emmanuel Macron. Je le sais pour avoir défendu cette proposition devant des syndicats professionnels, notamment d’artisans du bâtiment.
 
@@ -8012,7 +7682,6 @@ De ce point de vue, redonner, comme vous le faites, quelques espaces de liberté
 Je proposerai donc, avec l’amendement I-CF74, que nous allons examiner ensuite et que je me permets de défendre dès à présent, de ne plus raisonner en termes de commerçants, d’artisans ou d’autoentrepreneurs, mais à partir de seuils, pour appliquer les mêmes dispositions sociales et fiscales quel que soit le statut. Cela mettra un terme à la guerre de religions entre artisans, commerçants et autoentrepreneurs, puisqu’ils auront tous les mêmes avantages. Cela permettra surtout à des artisans ou à des commerçants de créer leur activité et leur entreprise.
 
 <!-- p. 332 -->
-<!-- entete-page: — 332 — -->
 
 M. Xavier Roseren. La concurrence existe déjà entre les artisans, et elle peut d’ailleurs avoir du bon. L’objectif principal de cet article est de mettre le pied à l’étrier, grâce à ce concept de micro-entreprise, à des personnes qui ont l’impression que créer son entreprise est trop complexe.
 
@@ -8029,7 +7698,6 @@ Ce que nous proposons avec cet article, c’est de faciliter la transition entre
 ## M. le président Éric Woerth. La question est plutôt celle de la concurrence entre deux statuts. Or, en augmentant les plafonds, vous absorbez une partie des personnes inscrites sous d’autres régimes juridiques et qui sont déjà organisées en conséquence. Mieux vaudrait essayer de simplifier l’environnement juridique et fiscal des artisans.
 
 <!-- p. 333 -->
-<!-- entete-page: — 333 — -->
 
 Mme Émilie Cariou. Il me paraît délicat d’augmenter le plafond de franchise de TVA pour tout le monde, car cela concernerait une masse d’entreprises beaucoup plus importante, dans la mesure où la franchise de TVA ne fonctionne pas que pour les autoentrepreneurs.
 
@@ -8050,7 +7718,6 @@ Cela étant, je trouve un peu excessifs les propos de ceux qui s’opposent à c
 ## M. le Rapporteur général. On pourrait discuter à l’infini de l’ampleur du relèvement de ces seuils, que certains trouvent trop importante et d’autres trop faible. Pour ma part, je me bornerai à rappeler que cette mesure met en œuvre un engagement du Président de la République.
 
 <!-- p. 334 -->
-<!-- entete-page: — 334 — -->
 
 Elle a par ailleurs le mérite d’être simple : les seuils sont un peu plus que doublés pour atteindre des montants ronds, facilement identifiables. Elle offre également à davantage de contribuables la possibilité de choisir entre le régime du micro-entrepreneur et le régime réel.
 
@@ -8079,7 +7746,6 @@ Le terme « simplifié » que vous voulez utiliser risque d’entraîner plus de
 ## M. Mohamed Laqhila. Il s’agit de donner un coup de pouce aux jeunes qui créent leur entreprise et achètent un fonds de commerce. Depuis le 1er janvier
 
 <!-- p. 335 -->
-<!-- entete-page: — 335 — -->
 
 2016, les normes comptables autorisent l’amortissement des fonds de commerce des petites entreprises. Puisqu’il est désormais possible de comptabiliser l’amortissement d’un fonds de commerce, nous proposons qu’il puisse également être déduit de l’impôt sur les sociétés, dans la limite d’un plafonnement à 500 000 euros. Il s’agit bien évidemment d’aider les TPE et PME.
 
@@ -8102,7 +7768,6 @@ Un rapport de l’Inspection générale de l’administration a chiffré l’ens
 ## M. le Rapporteur général. Je suis évidemment sensible à l’amendement de Valérie Rabault, qui comporte néanmoins l’inconvénient de favoriser une forme d’optimisation, dès lors que, au sein d’une même famille, on procèderait tous les cinq à huit ans à des transmissions pour bénéficier de façon permanente des exonérations temporaires.
 
 <!-- p. 336 -->
-<!-- entete-page: — 336 — -->
 
 C’est pourquoi j’ai proposé à Valérie Rabault une réécriture de son amendement, avec l’amendement I-CF720, lequel est un compromis entre l’état du droit et l’amendement I-CF413. Il permet de faire bénéficier d’exonérations d’impôt sur le revenu ou sur les sociétés les entreprises qui font l’objet d’une transmission familiale, pour la première transmission uniquement.
 
@@ -8131,7 +7796,6 @@ C’est un amendement équilibré, qui n’est pas cher – son coût est infér
 ## Suivant l’avis défavorable du Rapporteur général, la commission rejette l’amendement I-CF326 de Mme Marie-Christine Dalloz.
 
 <!-- p. 337 -->
-<!-- entete-page: — 337 — -->
 
 ## * * *
 
@@ -8150,7 +7814,6 @@ En ce qui concerne le passage de sept à dix ans de la durée de réintégration
 L’amendement I-CF689 entend revenir sur la notion d’aléa, ce qui aboutit en quelque sorte, monsieur le président, à imaginer une DPA sans aléa, soit une déduction tout court ! Cela risque d’induire un réel dérapage car, si la DPA – dont le coût actuel, avec l’encadrement, est de 13 millions d’euros – est faite sans aucun encadrement, j’ai quelques craintes sur l’envol des coûts.
 
 <!-- p. 338 -->
-<!-- entete-page: — 338 — -->
 
 ## Quant à l’amendement I-CF690, il est certes moins maximaliste que le précédent, mais vous élargissez tellement la notion d’aléa que les aléas se multiplient et que l’on risque d’aboutir à une déduction pour aléas sans aléas !
 
@@ -8171,7 +7834,6 @@ M. le président Éric Woerth. Madame Cariou, tout le monde sait que la DPA ne f
 M. Nicolas Forissier. Notre agriculture traverse une crise majeure, qui dure depuis des années. La multiplication des aléas climatiques et économiques a pour conséquence de détériorer la situation d’un grand nombre de filières et de beaucoup d’agriculteurs. Le Président de la République a fait des annonces sur l’inversion du calcul des prix et le partage de la valeur ajoutée, mais si l’on a des ambitions pour notre agriculture, le sujet dont nous discutons est tout aussi essentiel. La DPA était une bonne idée mais elle ne marche pas, et notre commission s’honorerait à adopter l’un des amendements de son président, quitte à réfléchir ensuite, mais rapidement, à la mise en place d’une réserve de précaution qui permette de lisser les bonnes et les mauvaises années. Ce n’est que du bon sens et ce n’est guère différent du bas de laine de nos fermes d’antan.
 
 <!-- p. 339 -->
-<!-- entete-page: — 339 — -->
 
 Il faut agir vite car ce qui va sortir des États généraux de l’alimentation en matière d’inversion du calcul des prix et de répartition de la valeur ajoutée sera insuffisant si l’on ne dote pas nos exploitations d’une réserve conséquente et facilement utilisable.
 
@@ -8190,7 +7852,6 @@ Nous devons nous mettre en marche ! Nous avons la possibilité de faire quelque 
 M. Marc Le Fur. Face à la crise qui secoue le monde agricole, nous devons obtenir des résultats à la hauteur des attentes que nourrissent les agriculteurs. La DPA que Bercy a imaginée ne fonctionne jamais. On peut multiplier les missions, mais nous devons aller vite et être ambitieux. C’est pour cela que je préfère l’amendement I-CF689 à l’amendement I-CF690.
 
 <!-- p. 340 -->
-<!-- entete-page: — 340 — -->
 
 M. Jean-Louis Bricout. La crise dure depuis si longtemps que les exploitations connaissent de graves problèmes de trésorerie. Un mécanisme de lissage des charges est donc une bonne solution pour parer à l’urgence, même si, à plus long terme, on peut envisager une mission d’information sur des questions plus globales.
 
@@ -8211,7 +7872,6 @@ Mme Émilie Bonnivard. Peut-être certains de nos collègues députés ne le sav
 Mme Amélie de Montchalin. Le groupe majoritaire s’est réuni et a pris le parti de suivre l’avis de sagesse prôné par le Rapporteur général concernant l’amendement I-CF690. Nous proposerons en séance publique un amendement plus complet et plus juste qui permettra de rendre cette mesure juridiquement plus solide. Ce travail ne préjuge pas du fait que nous continuerons de nous employer avec le ministère à trouver une solution beaucoup plus systémique, qui prendra en compte tous les types de risques et d’aléas, sur laquelle le ministre et l’ensemble des partenaires de la profession travaillent actuellement, pour renforcer un mécanisme de lissage dans le temps qu’il convient d’améliorer, comme on le constate dans un certain nombre de professions telles que la viticulture ou le secteur de la pomme de terre, qui connaît cette année de graves difficultés. En attendant, nous adoptons la position de sagesse du Rapporteur général.
 
 <!-- p. 341 -->
-<!-- entete-page: — 341 — -->
 
 ## M. le président Éric Woerth. Peut-être ceux qui sont à l’origine de cet amendement peuvent-ils être associés au travail que la majorité envisage de conduire ? Majorité et opposition peuvent de temps en temps travailler ensemble...
 
@@ -8242,7 +7902,6 @@ D’un point de vue financier, il ne s’agit que d’un lissage, pas d’une pe
 M. le Rapporteur général. Votre amendement pose plusieurs problèmes, cher collègue. Par exemple, comment définir les aléas ? Je pense qu’il faut renvoyer à l’amendement, en cours de co-construction, qui sera examiné en séance publique. En tout cas, le dispositif que vous proposez accorde un avantage particulier au secteur de la viticulture. Vous vous exposez au risque qu’il soit qualifié d’aide d’État, et donc incompatible avec le droit de l’Union européenne. Quant au plafond proposé de 20 % du chiffre d’affaires, sans aucun plafonnement par rapport au bénéfice, il me paraît élevé. La déduction pourrait même excéder le bénéfice ! Cela pourrait fragiliser les exploitants. Par ailleurs, aucune limite temporelle n’est prévue et, en cas de mauvais usage, la réintégration des sommes déduites est assortie d’une majoration de 20 % : c’est énorme.
 
 <!-- p. 342 -->
-<!-- entete-page: — 342 — -->
 
 ## Je vous demanderai donc de retirer cet amendement, qui a d’ailleurs déjà été déposé sur de précédents textes budgétaires – disons que c’est plus un cep de vigne qu’un marronnier, mais il a tout de même quelque chose d’un marronnier...
 
@@ -8265,7 +7924,6 @@ Il s’agit d’adapter les règles applicables aux revenus accessoires des agri
 ## J’émets donc un avis défavorable. Et, puisque ce cep de vigne est aussi un peu un marronnier, je rappelle qu’il avait suscité des avis défavorables au cours des deux derniers exercices.
 
 <!-- p. 343 -->
-<!-- entete-page: — 343 — -->
 
 M. Alain Perea. Ceux qui développent des logiques d’œnotourisme et n’exercent pas une profession agricole bénéficient largement du travail des agriculteurs, notamment en leur qualité de jardiniers des paysages. Il eût été intéressant d’envoyer au monde agricole un signal fort, qui aurait offert une compensation.
 
@@ -8288,7 +7946,6 @@ M. Charles de Courson. Je crois que nous n’avons jamais délibéré de ce prob
 M. le Rapporteur général. Les revenus de chasse peuvent relever de trois catégories fiscales distinctes : les bénéfices agricoles, si le propriétaire est au réel et ne fournit aucune prestation et ne revend pas les animaux abattus ; les revenus fonciers, en l’absence de prestation ou revente et dans les autres cas que la première hypothèse ; le bénéfice industriel et commercial, si des prestations sont fournies ou si une revente est faite.
 
 <!-- p. 344 -->
-<!-- entete-page: — 344 — -->
 
 En conséquence, votre amendement risquerait d’avoir des effets collatéraux, en imposant systématiquement au forfait prévu pour la coupe de bois les revenus de chasse, sans distinguer selon leur nature réelle. Et je ne parle évidemment pas du braconnage, qui n’est pas une catégorie fiscale...
 
@@ -8319,7 +7976,6 @@ M. François Pupponi. Je pense que tout dépend du montant de la valeur cadastra
 M. Mohamed Laqhila. Il s’agit encore de travailleurs indépendants. Tout à l’heure, nous avons un peu mélangé autoentrepreneurs et microentreprises. Le régime de l’autoentrepreneur a été créé pour permettre la création d’entreprises, pour permettre de tester un marché ou de donner un complément de revenus à des personnes qui avaient déjà un emploi par ailleurs, y compris les fonctionnaires, même si ce régime a été dévoyé.
 
 <!-- p. 345 -->
-<!-- entete-page: — 345 — -->
 
 Tout le monde est d’accord pour permettre plus de souplesse, et le doublement des seuils peut être une bonne chose pour une petite entreprise qui grandit. Il accroît cependant le risque de fraude ou de salariat déguisé, risque que l’on pourrait prévenir par l’adoption de cet amendement, qui remettrait un petit peu tout le monde dans le champ du radar, au même titre que n’importe quelle très petite entreprise ayant adhéré à un centre de gestion agréé, ou n’importe quelle personne exerçant une profession libérale, et ayant rejoint un organisme de gestion agréé (OGA).
 
@@ -8340,7 +7996,6 @@ M. Éric Coquerel. J’ai bien compris la logique de la majorité : favoriser le
 Nous proposons donc de mettre fin à l’abattement de 40 % applicable aux dividendes – et non aux salaires. En 2013, 90 % des bénéfices étaient versés en dividendes alors qu’au début des années 1980, ils se partageaient à peu près à parité entre dividendes et salaires. Nous devons revenir à une situation plus égalitaire. Abrogeons donc cet abattement de 40 % !
 
 <!-- p. 346 -->
-<!-- entete-page: — 346 — -->
 
 ## M. le Rapporteur général. Comme vous le savez, cet abattement de 40% constitue la survivance de l’avoir fiscal, auquel il a été mis fin en 2004.
 
@@ -8365,7 +8020,6 @@ Ce qu’il faut, c’est commencer à lancer à un certain nombre de ballons qui
 Nous proposons une définition de l’établissement stable virtuel, reposant sur l’idée qu’il a une empreinte numérique. Nous essayons de caractériser celle-ci pour que l’impôt puisse être levé. Cette présence digitale se définit par cinq critères que vous trouverez dans l’amendement.
 
 <!-- p. 347 -->
-<!-- entete-page: — 347 — -->
 
 M. le Rapporteur général. Monsieur le président, le sujet de l’évitement fiscal, notamment celui des grandes multinationales du numérique, est sensible et complexe. Pour résumer, vous proposez d’introduire la notion d’établissement stable numérique dans notre droit. Vous trouverez bien sûr en moi un allié sûr dans la lutte contre l’évitement fiscal – j’ai d’ailleurs eu l’occasion de solliciter les ministres Le Maire et Darmanin plusieurs fois cet été à propos de Google, Airbnb ou McDonald’s – ce qui prouve au demeurant que l’évitement fiscal n’est pas l’apanage des géants du numérique.
 
@@ -8384,7 +8038,6 @@ M. le président Éric Woerth. Cette définition ne remet pas en cause, ni ne g�
 J’ai évidemment bien conscience que faire référence à un « fort » trafic est imprécis, mais la loi ne peut préciser les choses outre mesure – en tout cas, je n’en ai, pour ma part, pas la possibilité. L’administration, en revanche, peut le faire par voie réglementaire.
 
 <!-- p. 348 -->
-<!-- entete-page: — 348 — -->
 
 Mme Émilie Cariou. Effectivement, l’amendement montre le chemin, un chemin déjà largement exploré depuis 2012, à travers une série de propositions toutes examinées par l’OCDE dans le cadre du projet Base Erosion and Profit Shifting (BEPS).
 
@@ -8401,7 +8054,6 @@ M. le président Éric Woerth. Nous visons le même objectif, chère collègue, 
 M. Jean-Louis Bourlanges. Je partage tout à fait vos préoccupations, monsieur le président. Il faut absolument appréhender cette matière fiscale potentiellement abondante, et je ne partage pas tout à fait l’analyse du Rapporteur général sur l’imprécision. Effectivement, au stade où nous en sommes, nous ne pouvons pas être extrêmement précis ; peut-être faudra-t-il l’être par voie réglementaire comme vous le suggérez, ou, ultérieurement, par voie législative. Cela se discute, mais votre humilité est légitime et vous ouvrez un certain nombre de voies.
 
 <!-- p. 349 -->
-<!-- entete-page: — 349 — -->
 
 Ce qui me pose problème, en revanche, c’est ce à quoi nous conduit cette définition d’établissement stable. Le problème central est le suivant : que doit-on appréhender comme activité financière qui soit susceptible d’être traitée fiscalement ? Ce n’est pas parce qu’on aura identifié un établissement stable de Google que la plupart des activités menées seront forcément localisables géographiquement. J’ai l’impression que vous risquez de bâtir une coquille vide. Au stade où nous en sommes, il vaut mieux en rester là, et interroger le Gouvernement. M. Le Maire nous a tenu l’autre jour un propos assez vague selon lequel la seule matière fiscale que l’on puisse appréhender est le chiffre d’affaires, et je n’ai pas très bien compris ce que cela voulait dire.
 
@@ -8422,7 +8074,6 @@ Mme Valérie Rabault. Je suis un peu étonnée, monsieur le président, par votr
 ## Mme Valérie Rabault. Certes !
 
 <!-- p. 350 -->
-<!-- entete-page: — 350 — -->
 
 ## M. Jean-Louis Bourlanges. Le président a mûri dans l’opposition !
 
@@ -8449,7 +8100,6 @@ M. le Rapporteur général. Cher collègue, cet amendement vise non pas les rede
 ## M. Éric Coquerel. Les conclusions de la Cour des comptes sont diversement appréciées par les différents gouvernements, mais il en est une sur laquelle on revient rarement : la dénonciation des niches fiscales.
 
 <!-- p. 351 -->
-<!-- entete-page: — 351 — -->
 
 En juin 2017, la Cour des comptes relevait encore que tous les plafonds fixés par le Parlement ont explosé, et elles représenteront près de 90 milliards d’euros cette année – le double de la charge annuelle de la dette ! Si la majorité présidentielle entend prendre des mesures assez radicales, notamment en ce qui concerne une taxe d’habitation jugée injuste, peut-être serait-il temps de faire preuve de la même radicalité face aux niches fiscales et de commencer à supprimer les pires et les plus voyantes.
 
@@ -8472,7 +8122,6 @@ M. François Pupponi. Aujourd’hui, une société qui vend son patrimoine immob
 M. le Rapporteur général. Votre amendement pose plusieurs problèmes. Il étend tout d’abord le dispositif à des sociétés de personnes, relevant de l’IR alors que seules les sociétés assujetties à l’IS sont aujourd’hui visées. La mesure serait notamment étendue aux sociétés interprofessionnelles de soins ambulatoires, les SISA, dont la finalité première ne me paraît pas être l’acquisition de locaux aux fins de transformation en habitation.
 
 <!-- p. 352 -->
-<!-- entete-page: — 352 — -->
 
 ## Il ne comporte ensuite aucun chiffrage.
 
@@ -8495,7 +8144,6 @@ Monsieur le Rapporteur général, le taux réduit que nous avons adopté l’ann
 ## M. le Rapporteur général. Avis défavorable sur l’ensemble des amendements.
 
 <!-- p. 353 -->
-<!-- entete-page: — 353 — -->
 
 ## D’un point de vue général, une baisse du taux normal pour toutes les entreprises semble préférable à une baisse cantonnée, ainsi que le préconise notamment l’OCDE.
 
@@ -8516,7 +8164,6 @@ Mme Valérie Rabault. Confirmez-vous donc que le Gouvernement supprime l’amend
 J’appelle votre attention sur le fait que 7,63 millions d’euros constituent une réminiscence de la somme de 50 millions de francs. Nous sommes tout de même passés à l’euro en 2001, et il serait peut-être judicieux d’appliquer en France la définition des PME en vigueur partout en Europe.
 
 <!-- p. 354 -->
-<!-- entete-page: — 354 — -->
 
 M. le Rapporteur général. La réponse est positive. Le Gouvernement revient sur la disposition votée l’année dernière. Le relèvement du plafond tel qu’il était prévu pour 2019 aurait concerné 20 000 PME sur 700 000. La trajectoire que nous proposons est globalement plus intéressante pour toutes les entreprises.
 
@@ -8543,7 +8190,6 @@ Mme Véronique Louwagie. La réduction d’impôt liée aux dons en nature des e
 ## M. le Rapporteur général. L’année dernière, nous avions soulevé la question des valorisations des dons en nature, qu’une instruction fiscale risquait de compromettre, ce qui soulevait de vraies difficultés.
 
 <!-- p. 355 -->
-<!-- entete-page: — 355 — -->
 
 Je suis effectivement intervenu, et un amendement de notre commission, porté par la majorité comme l’opposition d’alors, a été adopté et a conduit à introduire à l’article 238 bis du CGI l’alinéa que vous souhaitez, puisque cet article dispose désormais que : « Lorsque les versements mentionnés au premier alinéa du présent 1 sont effectués sous forme de dons en nature, leur valorisation est effectuée au coût de revient du bien donné ou de la prestation de service donnée. » Vos amendements sont donc satisfaits.
 
@@ -8570,7 +8216,6 @@ Sur le fond, je vous rappelle qu’entre 2012 et 2015 les créances déclarées 
 ## L’amendement est retiré.
 
 <!-- p. 356 -->
-<!-- entete-page: — 356 — -->
 
 ## Suivant l’avis défavorable du Rapporteur général, la commission rejette les amendements identiques I-CF32 de M. Marc Le Fur et I-CF244 de Mme Véronique Louwagie.
 
@@ -8597,7 +8242,6 @@ M. Charles de Courson. Notre Rapporteur général est habituellement un homme ou
 ## M. le Rapporteur général. Je vous rappelle que la TVA est encadrée par des directives communautaires. Les OGA m’ont également envoyé le texte que vous avez repris dans vos amendements. Je maintiens mon analyse sur leur caractère inconstitutionnel.
 
 <!-- p. 357 -->
-<!-- entete-page: — 357 — -->
 
 M. Charles de Courson. Nos amendements ne sont pas en contradiction avec la sixième directive TVA ! Avec votre système, il y aura deux régimes de micro, l’un totalement forfaitaire, l’autre qui mélangera le réel en matière de TVA et le forfait.
 
@@ -8622,7 +8266,6 @@ Les exonérations de droits de mutation concernent soit les cessions d’entrepr
 ## M. Charles de Courson. C’est parfaitement légal ! Une grande partie des vignes en Champagne n’est pas louée en bail rural, mais en bail champenois – et l’on en trouve aussi en Bourgogne et, je crois, dans la région de Cognac.
 
 <!-- p. 358 -->
-<!-- entete-page: — 358 — -->
 
 M. le président Éric Woerth. Peut-être pourriez-vous retirer votre amendement à ce stade ? Si vous-même et le Rapporteur général vous adressiez aux services de Bercy, le ministre pourrait, par exemple, donner une indication fiscale en séance.
 
@@ -8643,7 +8286,6 @@ M. Charles de Courson. Afin d’améliorer la lutte contre la fraude, il s’agi
 M. François Pupponi. Nous ferions passer un mauvais message en réduisant les capacités de contrôle de l’administration. La plupart des entreprises redressées, y compris les petites entreprises, ont un comptable. L’expert-comptable n’empêche pas la fraude fiscale ; il essaie de faire son travail de la façon la plus rigoureuse, mais il ne peut pas systématiquement voir que le contribuable a fraudé. Les centres de gestion et les experts-comptables ne sont pas les supplétifs de l’administration fiscale. Comme d’autres professions libérales, ils doivent dénoncer les fraudes s’ils les constatent, mais ils ne font pas de contrôle fiscal. De fait, avec un délai de reprise réduit à un an, on empêcherait le contrôle fiscal !
 
 <!-- p. 359 -->
-<!-- entete-page: — 359 — -->
 
 ## Mme Émilie Cariou. J’adhère totalement aux propos de M. Pupponi. Sans doute notre passé professionnel parle-t-il pour nous.
 
@@ -8668,7 +8310,6 @@ M. Mohamed Laqhila. Depuis deux ans, il est prévu que les adhérents des centre
 ## Puis elle examine les amendements identiques I-CF656 de M. Joël Giraud et I-CF550 de Mme Amélie de Montchalin.
 
 <!-- p. 360 -->
-<!-- entete-page: — 360 — -->
 
 ## Mme Émilie Cariou. La réforme des critères retenus pour le classement en zone de revitalisation rurale (ZRR) a eu pour effet de faire sortir un certain nombre de communes du dispositif.
 
@@ -8689,7 +8330,6 @@ Mme Marie-Christine Dalloz. J’entends qu’on puisse se satisfaire d’un reto
 ## M. Christophe Jerretie. Je veux apporter un éclairage lié à mon expérience. Dans certaines zones rurales, les intercommunalités comptent désormais soixante à soixante-dix communes. Cet élément complémentaire est
 
 <!-- p. 361 -->
-<!-- entete-page: — 361 — -->
 
 donc nécessaire car la sortie de ces communes des ZRR a un impact fiscal. Sur cette période, nous devons différencier la compétence économique et la fiscalité, l’impact étant très important pour l’implantation économique dans les zones rurales.
 
@@ -8716,7 +8356,6 @@ Si cette réforme a un coût – évalué par le Gouvernement à 1,3 milliard d�
 La dernière réforme d’ampleur comparable à celle prévue par le présent article résulte des articles 9 à 11 de la loi de finances pour 2013, substituant une imposition obligatoire des revenus du capital au barème de l’IR (« barémisation ») et supprimant la possibilité d’opter pour leur soumission à un prélèvement forfaitaire proportionnel libératoire de cette imposition au barème.
 
 <!-- p. 362 -->
-<!-- entete-page: — 362 — -->
 
 L’article 17 de la loi de finances pour 2014 est venue ajuster plusieurs éléments de la loi de finances pour 2013, notamment s’agissant des abattements pour durée de détention applicables aux plus-values mobilières.
 
@@ -8751,7 +8390,6 @@ Elle a par ailleurs adopté un amendement prévoyant la création d’un comité
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: — 363 — -->
 
 <!-- tableau id=p363-t186 pages=363 -->
 - **Titre** : 2.  Le champ des revenus sur le capital non concernés par le PFU
@@ -8784,7 +8422,6 @@ Elle a par ailleurs adopté un amendement prévoyant la création d’un comité
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: — 364 — -->
 
 ## À titre de synthèse, il ressort donc que la réforme s’appliquera :
 
@@ -8795,7 +8432,6 @@ Elle a par ailleurs adopté un amendement prévoyant la création d’un comité
 - à certains régimes particuliers que sont l’assurance-vie, l’épargne logement et l’actionnariat salarié (à l’exclusion notable des stock-options).
 
 <!-- p. 365 -->
-<!-- entete-page: — 365 — -->
 
 #### B. LA FISCALITÉ DES REVENUS DE CAPITAUX MOBILIERS
 
@@ -8826,7 +8462,6 @@ L’avoir fiscal avait comme corollaire le précompte mobilier, visant à efface
 (1) Loi n° 65-566 du 12 juillet 1965 modifiant l’imposition des entreprises et des revenus de capitaux mobiliers.
 
 <!-- p. 366 -->
-<!-- entete-page: — 366 — -->
 
 ## Ces deux dispositifs ont été supprimés par l’article 93 de la loi de finances pour 2004 (1) en raison, principalement, de leur complexité.
 
@@ -8851,7 +8486,6 @@ Afin d’inciter les contribuables à investir leur épargne en actions de soci�
 (1) Loi n° 2003-1311 du 30 décembre 2003 de finances pour 2004. (2) Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006. (3) Loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013. (4) Loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011. (5) Loi n° 2007-1719 du 30 décembre 2005 de finances pour 2006.
 
 <!-- p. 367 -->
-<!-- entete-page: — 367 — -->
 
 #### Le PFL applicable entre 2008 et 2012
 
@@ -8878,7 +8512,6 @@ Toutefois, le taux marginal d’imposition des dividendes (au titre de l’IR et
 (1) Loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011. (2) Voir le tableau en page suivante. (3) En intégrant le taux marginal de l’impôt sur le revenu de 45 %, la surtaxe dite « Fillon » de 4 % et la déductibilité de 5,1 % de la CSG, le taux marginal au titre de l’IR est de 46,5 %. Avec les prélèvements sociaux de 15,5 %, on aboutit à un taux global de 62 %.
 
 <!-- p. 368 -->
-<!-- entete-page: — 368 — -->
 
 Il convient, en outre, de noter que la barémisation, en vigueur jusqu’en 2007, était assortie des nombreux abattements mentionnés précédemment qui permettaient d’atténuer les rigueurs de la progressivité du barème. Or, nombre de ces abattements ont été progressivement supprimés.
 
@@ -8899,7 +8532,6 @@ L’extension du champ du PFO par rapport au PFL a été suffisamment conséquen
 Le tableau ci-dessous retrace les taux applicables aux dividendes au titre du PFL et des prélèvements sociaux. Il permet de voir que le PFU de 30 % envisagé dans le cadre du présent article est proche, par son taux, du PFL applicable en 2008 ou 2009.
 
 <!-- p. 369 -->
-<!-- entete-page: — 369 — -->
 
 ÉVOLUTION DES TAUX DES PRÉLÈVEMENTS PROPORTIONNELS
 
@@ -8933,7 +8565,6 @@ Compte tenu de l’évolution des taux des prélèvements sociaux, le prélèvem
 (1) Loi n° 65-997 du 29 novembre 1965 portant loi de finances pour 1966.
 
 <!-- p. 370 -->
-<!-- entete-page: — 370 — -->
 
 ÉVOLUTION DES TAUX DES PRÉLÈVEMENTS PROPORTIONNELS
 
@@ -8978,7 +8609,6 @@ Depuis le 1er janvier 2013, les produits de placement à revenu fixe sont impos�
 (1) En intégrant le taux marginal de l’impôt sur le revenu de 45 %, la surtaxe dite « Fillon » de 4 % et la déductibilité de 5,1 % de la CSG, le taux marginal au titre de l’IR est de 46,5 %. Avec les prélèvements sociaux de 15,5 %, on aboutit à un taux global de 62 %.
 
 <!-- p. 371 -->
-<!-- entete-page: — 371 — -->
 
 #### C. LA FISCALITÉ DES PLUS-VALUES MOBILIÈRES
 
@@ -9001,7 +8631,6 @@ Lorsque l’entreprise est soumise à l’IS, les plus-values de court terme (de
 (1) Loi n° 99-1172 du 30 décembre 1999 de finances pour 2000.
 
 <!-- p. 372 -->
-<!-- entete-page: — 372 — -->
 
 #### Lorsque le résultat de l’entreprise est imposé à l’IR (dans les catégories des BIC, des
 
@@ -9027,7 +8656,6 @@ Lorsque l’entreprise est soumise à l’IS, les plus-values de court terme (de
 <!-- /sommaire -->
 
 <!-- p. 373 -->
-<!-- entete-page: — 373 — -->
 
 <!-- tableau id=p373-t071 pages=373 -->
 | Année | PFL | Prélèvements sociaux (PS) | dont CSG | PFL + PS |
@@ -9061,7 +8689,6 @@ Ce dispositif a toutefois été abrogé par l’article 17 de la loi de finances
 ## Le projet de loi initial de finances pour 2013 prévoyait un abattement avec de nombreuses tranches, limitant les effets de seuil mais lui aussi difficilement lisible par le contribuable. La loi de finances pour 2013 adoptée définitivement a finalement retenu un nombre moins important de tranches mais abouti au même niveau d’abattement maximal après une durée de détention deux fois moins longue.
 
 <!-- p. 374 -->
-<!-- entete-page: — 374 — -->
 
 <!-- tableau id=p374-t137 pages=374 -->
 - **Titre** : LES ABATTEMENTS POUR DURÉE DE DÉTENTION DE LA LOI DE FINANCES POUR 2013
@@ -9099,7 +8726,6 @@ Le nouvel abattement renforcé s’applique lors de la cession de titres de soci
 (1) Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014.
 
 <!-- p. 375 -->
-<!-- entete-page: — 375 — -->
 
 Cet abattement renforcé ne s’applique pas aux cessions de part d’OPCVM ou d’autres placements collectifs, aux distributions issues d’un fonds commun de placement à risque, d’un fonds professionnel de capital investissement ou d’un fonds de placement immobilier.
 
@@ -9128,7 +8754,6 @@ Cet abattement peut éventuellement être cumulé avec l’abattement renforcé 
 (1) Loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques.
 
 <!-- p. 376 -->
-<!-- entete-page: — 376 — -->
 
 ## D’après le fascicule Évaluations des voies et moyens annexé au présent projet de loi de finances, l’abattement a coûté 172 millions d’euros en 2015.
 
@@ -9157,7 +8782,6 @@ Avant leur imposition au barème de l’IR (ou, avant le 1er janvier 2013, selon
 (1) Loi n° 2002-1575 du 30 décembre 2002 de finances pour 2003.
 
 <!-- p. 377 -->
-<!-- entete-page: — 377 — -->
 
 Dans ses notices de déclaration des plus et moins-values réalisées en 2013, puis lors de la refonte du Bulletin officiel des finances publiques-Impôts (BOFiP-I) du 14 octobre 2014, l’administration fiscale a, en effet, précisé que l’abattement pour durée de détention s’appliquerait aux moins-values de cession d’actions et de parts sociales réalisées depuis 2013, dans les mêmes conditions que pour les plus-values.
 
@@ -9180,7 +8804,6 @@ Il n’est donc pas à exclure que cette interprétation fasse l’objet de cont
 (1) MM. Olivier Carré et Christophe Caresche, Rapport d’information fait au nom de la commission des finances, de l’économie générale et du contrôle budgétaire sur l’investissement productif de long terme, Assemblée nationale, XIVe législature, n° 3063, 16 septembre 2015.
 
 <!-- p. 378 -->
-<!-- entete-page: — 378 — -->
 
 En tout état de cause, la mission considère que cette interprétation est orthogonale avec le principe même de l’abattement pour durée de détention, qui vise à inciter le redevable à la détention longue de titres financiers. En l’appliquant aux moins-values, ce redevable est amené à opérer des arbitrages fiscaux de court terme, l’éloignant ainsi de l’intérêt de l’entreprise qu’il finance.
 
@@ -9201,7 +8824,6 @@ Ces différents régimes ne sont pas tous impactés par la mise en place du PFU 
 Désignées techniquement sous le terme de « produits attachés aux bons ou contrats de capitalisation souscrits auprès d’entreprises d’assurance établies en France», les revenus de l’assurance-vie sont fiscalisés selon des modalités dérogatoires prévues à l’article 125-0 A du CGI.
 
 <!-- p. 379 -->
-<!-- entete-page: — 379 — -->
 
 Actuellement, lors du rachat total ou partiel du contrat (c’est-à-dire d’un retrait du montant d’une partie de la somme capitalisée sur le contrat), le contribuable a le choix entre une imposition des produits du placement au barème de l’IR ou à un taux forfaitaire qui est dégressif selon la durée de détention :
 
@@ -9230,7 +8852,6 @@ Certains cas d’exonération totale sont prévus, quelle que soit la durée du 
 ## Le CEL, dont le montant est plafonné à 15 300 euros par personne, est actuellement rémunéré au taux de 0,5 %, sachant par ailleurs que les intérêts sont capitalisés et produisent eux-mêmes des intérêts à ce taux.
 
 <!-- p. 380 -->
-<!-- entete-page: — 380 — -->
 
 ## Les intérêts de ces comptes sont exonérés d’IR mais sont soumis aux prélèvements sociaux au taux de 15,5 %.
 
@@ -9259,7 +8880,6 @@ L’article 135 de la loi du 6 août 2015 pour la croissance, l’activité et l
 Afin de corriger ce qui a été considéré comme un régime excessivement favorable, l’article 61 de la loi de finances pour 2017 (2) est venu affiner, au risque de perdre beaucoup en lisibilité, le traitement fiscal du gain d’acquisition. (1) Loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques. (2) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
 <!-- p. 381 -->
-<!-- entete-page: — 381 — -->
 
 ## Pour les actions gratuites attribuées à compter du 1er janvier 2017, le gain d’acquisition est imposé :
 
@@ -9287,7 +8907,6 @@ Ces modifications ont également entraîné un ajustement des prélèvements soc
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: — 382 — -->
 
 Source : commission des finances.
 
@@ -9310,7 +8929,6 @@ La loi du 6 août 2015 a assoupli le cadre juridique des BSPCE, en élargissant 
 (1) Loi n° 97-1269 du 30 décembre 1997 de finances pour 1998.
 
 <!-- p. 383 -->
-<!-- entete-page: — 383 — -->
 
 ## Les gains liés à des BSCPE ne sont pas éligibles aux abattements pour durée de détention mentionnés ci-dessus ni à l’abattement fixe de 500 000 euros.
 
@@ -9339,7 +8957,6 @@ Conformément à l’article 167 bis du CGI, les contribuables fiscalement domic
 ## Le taux effectif d’imposition est déduit en rapportant le montant d’impôt ainsi déterminé au montant total des plus-values latentes.
 
 <!-- p. 384 -->
-<!-- entete-page: — 384 — -->
 
 #### II. LE DISPOSITIF PROPOSÉ
 
@@ -9360,7 +8977,6 @@ En année N, le redevable restera toutefois soumis à un prélèvement à la sou
 - les régimes spécifiques de l’assurance-vie, de l’épargne logement et des AGA intégreront partiellement la mise en place du PFU et, s’agissant des actions gratuites, un réaménagement particulier des différents abattements mentionnés ci-dessus.
 
 <!-- p. 385 -->
-<!-- entete-page: — 385 — -->
 
 #### A. L’APPLICATION DE PLEIN DROIT D’UN PFU À DÉFAUT D’OPTION POUR LE BARÈME
 
@@ -9381,7 +8997,6 @@ Compte tenu par ailleurs de l’augmentation de 1,7 point de la CSG prévue par 
 L’alinéa 221 exclut du champ du PFU les revenus expressément exonérés d’impôt dans le cadre de l’assurance-vie (contrats antérieurs à 1983 et contrats spécifiques dits « DSK »ou « NSK »), les obligations émises par l’État français ou par une région, les produits d’un PEA ou d’un PEA-PME exonérés après cinq ans (dans la limite de 10 % du produit lorsqu’ils sont liés à des titres de sociétés non cotées), les rentes viagères éventuellement issues de ces plans lorsqu’ils ont plus de huit ans, les sommes issues d’un livret A, d’un livret d’épargne populaire, d’un livret jeune, d’un CEL ou d’un PEL.
 
 <!-- p. 386 -->
-<!-- entete-page: — 386 — -->
 
 ## S’agissant de ces deux dernières catégories, les alinéas 150 à 152 du présent article tendent toutefois à limiter cette exonération aux contrats ouverts jusqu’au 31 décembre 2017 (1).
 
@@ -9404,7 +9019,6 @@ Selon les informations de l’administration fiscale, l’option expresse sera f
 (1) Cf. infra la partie consacrée à l’impact de la réforme sur l’épargne logement.
 
 <!-- p. 387 -->
-<!-- entete-page: — 387 — -->
 
 La logique de cette option pour le barème en année N + 1 est donc inverse de celle prévalant pour l’application du PFL, avant la barémisation des revenus du capital à compter du 1er janvier 2013 ; conformément aux articles 117 quater et 125 A du CGI applicables avant cette date, le redevable devait en effet opter de manière expresse pour le prélèvement libératoire au plus tard lors de l’encaissement de ces sommes, donc en année N.
 
@@ -9435,7 +9049,6 @@ L’analyse est d’ailleurs la même en partant du taux global du PFU de 30 % q
 ## Compte tenu des quotients conjugal et familial existants dans le régime de l’IR, l’option pour le barème sera évidemment intéressante pour des niveaux de revenus nettement supérieurs à ceux indiqués ci-dessus.
 
 <!-- p. 388 -->
-<!-- entete-page: — 388 — -->
 
 Le présent exposé ne permettra pas de balayer l’ensemble des situations, mais le tableau ci-dessous permet de mettre en évidence les seuils de revenus à partir desquels il peut être intéressant d’opter pour le barème dans le cas d’un couple ou d’un couple avec enfants, en prenant par ailleurs en compte les effets de la décote applicable à l’IR dont les effets ont été fortement renforcés dans les lois de finances pour 2013 et 2014.
 
@@ -9461,7 +9074,6 @@ L’alinéa 236 du présent article prévoit une autre différence fondamentale 
 ## Concrètement, au moment de la déclaration des revenus en année N + 1, l’ensemble des revenus de capitaux mobiliers et des plus-values mobilières sera additionné dans l’hypothèse où le redevable décide d’opter pour le barème.
 
 <!-- p. 389 -->
-<!-- entete-page: — 389 — -->
 
 ## Le PFL tel qu’il fonctionnait avant la barémisation des revenus du capital prévoyait, pour sa part, la possibilité de soumettre à ce prélèvement libératoire une partie seulement de ces revenus :
 
@@ -9486,7 +9098,6 @@ L’alinéa 9 vient utilement préciser que certains revenus exonérés d’IR s
 ## Les autres éléments de ce prélèvement ne sont pas modifiés, en particulier le fait que les redevables dont le RFR est inférieur à 50 000 euros (ou 75 000 euros pour les couples) sont dispensés de ce prélèvement à la source. Le maintien de ce dispositif permet d’éviter que les redevables ne fassent à l’État une avance de trésorerie inutile qu’ils pourront, dans la majorité des cas, récupérer en optant pour une imposition au barème de l’IR en année N + 1.
 
 <!-- p. 390 -->
-<!-- entete-page: — 390 — -->
 
 ## S’agissant des intérêts d’obligations, les alinéas 41 à 55 modifient l’article 125 A du CGI qui prévoit actuellement les modalités de perception du PFO sur ce type de revenu :
 
@@ -9511,7 +9122,6 @@ Comme indiqué précédemment, les BSPCE sont actuellement imposés au taux forf
 (1) Cf. infra le développement spécifique sur les bons anonymes.
 
 <!-- p. 391 -->
-<!-- entete-page: — 391 — -->
 
 ## Ces gains sont actuellement imposés comme des gains de cession de valeurs mobilières, c’est-à-dire en année N + 1, sans prélèvement à la source.
 
@@ -9536,7 +9146,6 @@ Actuellement, l’article 163 quinquies C prévoit que les distributions des SCR
 - est supprimée la disposition selon laquelle les non-résidents fiscaux peuvent demander le remboursement d’une partie de prélèvement de 30 % lorsque ce prélèvement excède la différence entre le montant de l’IR résultant de l’ensemble des revenus du redevable – tel qu’il est calculé spécifiquement pour les (1) Cette possibilité constituait du reste l’une des propositions de la mission d’information sur l’investissement productif de long terme mentionnée précédemment.
 
 <!-- p. 392 -->
-<!-- entete-page: — 392 — -->
 
 ## contribuables non-résidents conformément à l’article 197 A du CGI – et le montant d’impôt exigible à raison de ces seules distributions en application de ce même article 197 A ;
 
@@ -9563,7 +9172,6 @@ Comme indiqué au début de ce commentaire, la plus-value nette éventuellement 
 - l’abattement fixe de 500 000 euros pour les dirigeants de PME partant en retraite permet la prise en compte, du point de vue fiscal, du fait que la valeur de la PME au moment sa cession constitue en grande partie la rémunération du dirigeant qui, parfois, a limité sa rémunération annuelle en vue d’un profit futur. En soumettant le produit de la cession d’une entreprise au barème de l’IR, il est
 
 <!-- p. 393 -->
-<!-- entete-page: — 393 — -->
 
 ## fort probable que le dirigeant soit imposé dans ses tranches hautes, voir dans les tranches de la contribution exceptionnelle sur les hauts revenus. L’abattement de 500 000 euros permet d’éviter une imposition excessive ;
 
@@ -9586,7 +9194,6 @@ Le présent article réaménage donc ces abattements ainsi que leur articulation
 (1) Conseil constitutionnel, décision n° 2017-642 QPC du 7 juillet 2017, M. Alain C. [Exclusion de certaines plus-values mobilières de l’abattement pour durée de détention].
 
 <!-- p. 394 -->
-<!-- entete-page: — 394 — -->
 
 - que dans l’hypothèse où le redevable exerce son option pour le barème de l’IR. En d’autres termes, l’application de cet abattement est exclue en cas d’application du PFU.
 
@@ -9620,7 +9227,6 @@ LES TAUX EFFECTIFS D’IMPOSITION DES PVM AU BARÈME DE L’IR
 CHER : contribution exceptionnelle sur les hauts revenus. NB : l’effet de la décote n’est pas pris en compte. Source : commission des finances.
 
 <!-- p. 395 -->
-<!-- entete-page: — 395 — -->
 
 #### 2. La limitation de l’abattement pour durée de détention renforcé aux titres acquis avant le 1er janvier 2018 lors de leur imposition au barème de l’impôt sur le revenu
 
@@ -9656,7 +9262,6 @@ LES TAUX EFFECTIFS D’IMPOSITION DS PVM AU BARÈME DE L’IR À COMPTER DU
 CHER : contribution exceptionnelle sur les hauts revenus. NB : l’effet de la décote n’est pas pris en compte. Source : commission des finances.
 
 <!-- p. 396 -->
-<!-- entete-page: — 396 — -->
 
 #### 3. Le maintien de l’abattement fixe de 500 000 euros au PFU comme au barème et la suppression de la possibilité de le cumuler avec l’abattement renforcé
 
@@ -9681,7 +9286,6 @@ Les alinéas 116 à 119 procèdent à une réécriture du 11 de l’article 150-
 ## Comme indiqué précédemment, l’articulation entre cette « tunnelisation » et l’application des abattements pour durée de détention a donné lieu à une divergence de vue entre l’administration fiscale et la commission des finances de l’Assemblée nationale, le Conseil d’État venant annuler la partie du BOFiP-I retranscrivant la position de l’administration fiscale.
 
 <!-- p. 397 -->
-<!-- entete-page: — 397 — -->
 
 ## Actuellement, ce 11 indique que « les moins-values subies au cours d’une année sont imputables exclusivement sur les plus-values de même nature réalisées au cours de la même année ou des dix années suivantes ».
 
@@ -9704,7 +9308,6 @@ Cette faculté d’imputer ces moins-values sur les plus-values au choix du rede
 (1) Voir le paragraphe 440 du BOFiP-I dont la référence est : BOI-RPPM-PVBMI-20-10-40-20160411.
 
 <!-- p. 398 -->
-<!-- entete-page: — 398 — -->
 
 La portée de cette faculté de ventiler la moins-value a, en outre, fait l’objet d’une question écrite de la sénatrice Mme Joëlle Gariaud-Maylam le 26 juin 2016 (1), afin de savoir si le redevable « dispose uniquement de la liberté de ventiler les moins-values de l’année ou en report ou s’il peut également choisir de ne pas imputer la totalité desdites moins-values ».
 
@@ -9735,7 +9338,6 @@ La portée de cette faculté de ventiler la moins-value a, en outre, fait l’ob
 2017, page 1796.
 
 <!-- p. 399 -->
-<!-- entete-page: — 399 — -->
 
 ## 7,5 % au bout de huit ans et l’abattement de 4 600 euros (9 200 euros pour les couples) seront maintenus pour ces revenus ;
 
@@ -9766,7 +9368,6 @@ La portée de cette faculté de ventiler la moins-value a, en outre, fait l’ob
 - l’application du nouveau PFU aux produits des versements opérés en 2018 sera à l’inverse automatique.
 
 <!-- p. 400 -->
-<!-- entete-page: — 400 — -->
 
 ## À l’inverse, si le redevable souhaite soumettre ces revenus au barème de l’IR :
 
@@ -9785,7 +9386,6 @@ L’alinéa 226 prévoit que le taux de 7,5 % (soit un taux global de 24,7 % en 
 L’alinéa 227 précise que, pour les contrats de plus de huit ans dont l’encours total est supérieur à 150 000 euros, les produits issus de nouveaux versements à compter du 27 septembre 2017 sont imposés à 12,8 % (soit un taux global de 30 % en intégrant les prélèvements sociaux) au prorata de l’encours dépassant le seuil de 150 000 euros.
 
 <!-- p. 401 -->
-<!-- entete-page: — 401 — -->
 
 #### Exemple
 
@@ -9827,7 +9427,6 @@ Toutefois, les taux de 35 % et de 15 % (soit respectivement 52,2 % et 32,2 % en 
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: — 402 — -->
 
 ## c. Un ajustement technique des modalités d’imputation de l’abattement de 4 600 euros
 
@@ -9854,7 +9453,6 @@ Le présent article réserve ce régime fiscal aux comptes et aux plans ouverts 
 - cet alinéa 250 rend en outre cette fraction du gain d’acquisition éligible à l’abattement fixe de 500 000 euros des dirigeants de PME partant à la retraite. Cet abattement s’applique en priorité sur le gain de cession de l’action gratuite, imposable dans la catégorie des plus-values mobilières selon les modalités de droit commun puis, pour le surplus, au gain d’acquisition ;
 
 <!-- p. 403 -->
-<!-- entete-page: — 403 — -->
 
 - la fraction du gain d’acquisition excédant ce montant est imposée dans la catégorie des traitements et salaires sans l’application de l’abattement de 50 % ou de l’abattement fixe mentionnés ci-dessus.
 
@@ -9883,7 +9481,6 @@ Il a notamment jugé qu’un complément de prix perçu après le 1er janvier 20
 M. [Exclusion de certains compléments de prix du bénéfice de l’abattement pour durée de détention en matière de plus-value mobilière].
 
 <!-- p. 404 -->
-<!-- entete-page: — 404 — -->
 
 ## bénéficier de l’abattement pour durée de détention.
 
@@ -9908,7 +9505,6 @@ Afin de ne pas freiner les restructurations d’entreprises, qui ne génèrent p
 (1) Loi n° 91-716 du 26 juillet 1991 portant diverses dispositions d’ordre économique et financier. (2) Loi n° 80-1094 du 30 décembre 1980 portant loi de finances pour 1980.
 
 <!-- p. 405 -->
-<!-- entete-page: — 405 — -->
 
 - la loi de finances pour 2000 (1) a substitué à ce dispositif un mécanisme optionnel de sursis d’imposition, tout en maintenant le régime antérieur ;
 
@@ -9933,7 +9529,6 @@ Le présent article prévoit, par ailleurs, la mise en cohérence avec la prése
 (1) Loi n° 99-1172 du 30 décembre 1999 de finances pour 2000. (2) Loi n° 2012-1510 du 29 décembre 2012 de finances rectificative pour 2012.
 
 <!-- p. 406 -->
-<!-- entete-page: — 406 — -->
 
 Les alinéas 75 à 79 ajustent les règles fiscales applicables à ce compte, afin de prendre en compte la mise en extinction des abattements pour durée de détention à compter du 1er janvier 2018 et l’impossibilité, à compter de cette date, de cumuler l’abattement fixe de 500 000 euros et l’abattement pour durée de détention renforcé.
 
@@ -9960,7 +9555,6 @@ En effet, l’ordonnance du 1er décembre 2016 renforçant le dispositif frança
 (1) Ordonnance n° 2016-1635 du 1er décembre 2016 renforçant le dispositif français de lutte contre le blanchiment et le financement du terrorisme.
 
 <!-- p. 407 -->
-<!-- entete-page: — 407 — -->
 
 ## Il ne serait donc pas cohérent de conserver, du point de vue fiscal, un dispositif qui est par ailleurs incompatible avec le code monétaire et financier.
 
@@ -9981,7 +9575,6 @@ Aujourd’hui, les revenus mobiliers – dividendes, plus-values, etc. – sont 
 ## M. Éric Coquerel. Ce dispositif n’est pas une flat tax, mais une gift tax pour les plus riches ! Il ne coûte pas 1,5 milliard d’euros à l’État mais 4 milliards,
 
 <!-- p. 408 -->
-<!-- entete-page: — 408 — -->
 
 comme l’a dit ma collègue et comme le soutient l’OFCE. Le Gouvernement nous explique que ce prélèvement ne fera pas de perdants, mais il va bel et bien alimenter, sans aucune contrepartie, ce dont notre pays souffre depuis des années : le coût du capital non investi.
 
@@ -9996,7 +9589,6 @@ Il faut rendre ces investissements attractifs pour les encourager. Vous allez me
 Ce PFU est gage d’une meilleure lisibilité et d’une plus grande attractivité pour les investissements domestiques, mais également internationaux. C’est surtout l’amorce d’un nouvel environnement fiscal et d’un changement de culture d’investissement.
 
 <!-- p. 409 -->
-<!-- entete-page: — 409 — -->
 
 Nous voulons créer une culture d’investissement à la française, en transformant la compétition fiscale entre les produits existants en une compétition de performance entre produits d’investissement. Cela n’a jamais existé en France et permettra enfin aux épargnants de retrouver une certaine liberté d’épargne et d’investissement. Mais surtout, ainsi, notre tissu économique, notamment les PME et les ETI, renforcera ses fonds propres.
 
@@ -10013,7 +9605,6 @@ M. Daniel Labaronne. Par qui les entreprises sont-elles actuellement financées 
 Nous pouvons faire trois constats concernant le financement actuel des entreprises : il repose essentiellement sur l’intermédiation bancaire ; les encours des acteurs privés sont principalement investis dans des actifs non risqués, contrairement à ce qu’on observe ailleurs dans la zone euro ; les entreprises
 
 <!-- p. 410 -->
-<!-- entete-page: — 410 — -->
 
 ## françaises sont très fortement endettées et ont une capacité de fonds propres très faible.
 
@@ -10030,7 +9621,6 @@ En indiquant qu’il n’est pas démontré que l’allégement de la fiscalité
 Mme Valérie Rabault. Je ne vais pas évoquer de grandes théories économiques, mais simplement quelques chiffres. Ce PFU représente 17,2 % de prélèvements sociaux – un niveau équivalent à ce qui est prélevé sur les autres revenus –, auxquels s’ajoutent 12,8 % d’impôt sur le revenu. Or le taux de la première tranche d’impôt sur le revenu est de 14 %. Un salarié qui gagne 1 400 euros par mois va donc payer 14 % d’impôt sur le revenu tandis qu’un investisseur qui disposera de 10 millions d’euros de revenus du capital ne paiera que 12,8 % ! C’est ce que vous proposez dans cet article. Vous pouvez les tourner comme vous le souhaitez, mais les chiffres sont là !
 
 <!-- p. 411 -->
-<!-- entete-page: — 411 — -->
 
 Par ailleurs, en Europe, la France fait partie des pays qui épargnent le plus : 15 % de notre revenu disponible en moyenne, contre 10 % en Europe et 5 % au Royaume-Uni. Pourtant, nos entreprises manquent de financements. N’est-ce donc pas plutôt un problème de fléchage de l’épargne ? Peut-être aurait-il fallu transférer ou, a minima, orienter un peu plus vers ceux qui prennent des risques, l’avantage fiscal aujourd’hui réservé à l’assurance-vie. C’est la proposition inscrite dans notre contre-budget, afin d’éviter de faire des chèques en blanc aux investisseurs.
 
@@ -10045,7 +9635,6 @@ Les résultats d’un sondage doivent nous faire réfléchir : aujourd’hui, po
 M. Marc Le Fur. Le taux d’épargne élevé des Français constitue une singularité positive. Les Français épargnent pour transmettre un capital à leurs enfants, mais aussi, de plus en plus, pour préparer leur retraite, en connaissance de cause des évolutions actuelles en la matière. Ils n’épargnent donc pas en cherchant
 
 <!-- p. 412 -->
-<!-- entete-page: — 412 — -->
 
 ## à accumuler les risques, mais recherchent au contraire la sécurité. Il y a aussi – il ne faut pas le négliger – une part d’habitude dans l’épargne.
 
@@ -10062,7 +9651,6 @@ Un autre sujet me préoccupe. On en a peu parlé – mais nous aurons sans doute
 M. Jean-Louis Bourlanges. Nous soutenons cet article. Il nous faut sortir de cette analogie entre l’imposition des revenus de l’épargne et l’imposition sur le revenu. C’est une faute intellectuelle ! Nous l’avons longtemps commise et cela a contribué très fortement à notre retard économique. Le président Woerth a signalé la principale différence entre les deux types de revenus : les impôts qui frappent les revenus de l’épargne sont des impôts qui frappent une seconde fois. Cette
 
 <!-- p. 413 -->
-<!-- entete-page: — 413 — -->
 
 ## épargne a déjà été accumulée sous forme de revenus, ou d’héritage, et a donc déjà acquitté une première fois l’impôt. En conséquence, le parallélisme n’est pas acceptable.
 
@@ -10077,7 +9665,6 @@ Pourquoi cette interprétation était-elle complètement fausse ? Ouvrons les fe
 Par ailleurs, notre système est absurde : les placements liquides sans aucun risque sont exonérés d’impôt alors que les placements risqués sont beaucoup plus taxés ! Veut-on détruire le dynamisme économique de notre pays ? On y est partiellement arrivé... Contrairement à ce que vous croyez, le livret A est plébiscité par les riches, qui détiennent 80 % du stock du livret A, et l’utilisent pour optimiser leurs « encaisses oisives ».
 
 <!-- p. 414 -->
-<!-- entete-page: — 414 — -->
 
 Il ne faut donc pas s’étonner que les gens privilégient l’épargne liquide et que les fonds propres et la rentabilité de nos entreprises soient si faibles. Si M. Coquerel s’intéresse aux données de la comptabilité nationale, il sera heureux d’apprendre que la part des salaires dans la valeur ajoutée n’a pas baissé en France ; elle a même légèrement augmenté, à la différence d’autres pays.
 
@@ -10094,7 +9681,6 @@ Mme Marie-Christine Dalloz. J’entends certains de nos collègues dire : « Nou
 M. Laurent Saint-Martin. Mme Louwagie a dénoncé, dans le fond, un encouragement à la spéculation individuelle, mais dans l’actionnariat individuel et les épargnants qui investissent aujourd’hui dans les entreprises, on ne voit rien de tel, ni dans l’intermédiation financière ni dans l’investissement en direct. Ce n’est donc pas en encourageant davantage d’investissement dans nos entreprises que nous allons favoriser l’investissement à court terme. C’est un fantasme.
 
 <!-- p. 415 -->
-<!-- entete-page: — 415 — -->
 
 De même, je ne comprends pas pourquoi M. Le Fur dit que la mesure va encourager l’investissement uniquement dans les valeurs du CAC40. Ces valeurs sont des valeurs sûres avec un rendement globalement faible ou mesuré, alors que l’encouragement à la prise de risque concerne plutôt des sociétés relevant du capital développement : PME, ETI, voire TPE à forte croissance.
 
@@ -10113,7 +9699,6 @@ M. le Rapporteur général. Cet article vise à rendre plus lisible la fiscalit�
 ## M. Jean-Noël Barrot. Il s’agit d’exclure de l’assiette du PFU les revenus perçus sur des comptes domiciliés dans des institutions financières situées à l’extérieur de l’Union européenne. L’idée est que ces comptes ne bénéficient pas du nouveau système, et ce en vue d’encourager le rapatriement de cette épargne vers le territoire de l’Union européenne.
 
 <!-- p. 416 -->
-<!-- entete-page: — 416 — -->
 
 M. le Rapporteur général. L’amendement est potentiellement lourd de conséquences, dans la mesure où il prévoit que le PFU ne s’appliquerait pas du tout aux comptes ouverts hors de l’Union européenne. Le dispositif pose de nombreux problèmes techniques et juridiques. Avis défavorable.
 
@@ -10134,7 +9719,6 @@ M. Jean-Louis Bourlanges. C’est par erreur que mon nom a été associé à ces
 M. Jean-Noël Barrot. Nous avions perçu ces difficultés juridiques, mais il nous a paru important de lancer le débat, car cette infraction éventuelle et très marginale à la libre circulation des capitaux est très légère par rapport aux restrictions qu’imposent d’autres pays comparables, comme les États-Unis.
 
 <!-- p. 417 -->
-<!-- entete-page: — 417 — -->
 
 ## La commission rejette cet amendement.
 
@@ -10155,7 +9739,6 @@ Je ne suis pas non plus convaincu par les arguments selon lesquels cela n’enco
 De même, les modalités posent question. Comment est-il prévu de calculer l’épargne en assurance-vie des contribuables ayant plusieurs contrats auprès de différents assureurs ? L’épargnant devra-t-il demander à chacune de ses compagnies d’assurance-vie s’il est au-dessous ou au-dessus du seuil de 150 000 euros ? Quelle autorité le vérifiera ? Qu’en est-il alors du secret professionnel de chaque compagnie d’assurance-vie ? Ces questions n’ont pas été traitées. D’où cet amendement de suppression des alinéas 16 à 40.
 
 <!-- p. 418 -->
-<!-- entete-page: — 418 — -->
 
 M. Charles de Courson. La flat tax aboutit à un résultat paradoxal, car elle abaisse la pression fiscale sur les contrats d’assurance-vie de moins de huit ans et l’augmente au-delà de huit ans, alors que tout le monde est d’accord pour dire qu’il faut encourager l’investissement long. Il existe deux grandes solutions : celle que je préconise dans l’amendement I-CF624, qui consiste à sortir l’assurance-vie du PFU, et celle qui consiste à la maintenir mais dans un système particulier, avec décroissance du taux de prélèvement forfaitaire en fonction de la durée et, en contrepartie – ce dont nous avons rêvé pendant des années en commission des finances ! –, l’investissement d’une part significative dans des PME.
 
@@ -10176,7 +9759,6 @@ Je pense que vous avez tort de penser qu’un bon investissement pour l’éparg
 ## M. le Rapporteur général. La co-construction est importante, et c’est quelque chose qui fonctionne bien dans cette majorité !
 
 <!-- p. 419 -->
-<!-- entete-page: — 419 — -->
 
 Mme Amélie de Montchalin. Entre l’épargne et les PME, il y a les intermédiaires financiers, qui aident les épargnants à se diversifier, à changer leur niveau de risque et les entreprises à assurer une stabilité du capital. Nous avons prévu de remplir pleinement notre rôle de contrôle une fois que ce budget sera voté, pour que les intermédiaires financiers remplissent leurs missions, entre une épargne des Français qui doit changer d’allocation et des patrons de PME qui ont besoin de lisibilité et stabilité.
 
@@ -10199,7 +9781,6 @@ M. Jean-Paul Mattei. Cet amendement vise à permettre un régime de faveur au ti
 M. le Rapporteur général. Je suis perplexe. Selon l’exposé sommaire, l’objectif de l’amendement soit de garantir un délai de détention de deux ans avant l’application de l’abattement pour durée de détention. Or l’article 11 supprime les abattements pour durée de détention ; je ne vois donc pas bien quel est l’objectif poursuivi. En outre, l’amendement porte sur l’alinéa 82 de l’article 11, qui a trait
 
 <!-- p. 420 -->
-<!-- entete-page: — 420 — -->
 
 ## au traitement fiscal des compléments de prix liés à une cession de valeur mobilière. Je vous invite à le récrire d’ici à la séance.
 
@@ -10218,7 +9799,6 @@ Le présent amendement propose un aménagement des conditions de sollicitation d
 Cet amendement propose de passer d’un abattement pouvant être sollicité uniquement au moment du départ à la retraite à un abattement utilisable une fois dans la vie, à n’importe quel moment. Cela rassurera ceux qui aujourd’hui, à 50 ou 55 ans, ont consacré leur vie à leur entreprise, n’envisagent pas de partir à la retraite avant longtemps mais souhaitent à raison bénéficier de l’abattement. La contrepartie serait bien de prendre aujourd’hui l’engagement de ne pas prolonger l’abattement au-delà de 2022. Cela permettra également de faciliter les démarches des patrons de PME qui cherchent des repreneurs.
 
 <!-- p. 421 -->
-<!-- entete-page: — 421 — -->
 
 M. Jean-Paul Mattei. Si j’ai bien compris cet amendement qui me paraît assez pertinent, il n’est plus prévu de conditions de départ à la retraite : on va simplement disposer d’un joker que l’on pourra utiliser une fois au cours de sa vie ?
 
@@ -10241,7 +9821,6 @@ Mme Marie-Christine Verdier-Jouclas. Effectivement, le PEL ne répond plus à l�
 ## M. le Rapporteur général. Si l’encours d’épargne du PEL est en augmentation notable, le montant des prêts consentis dans ce cadre a subi un véritable effondrement, puisqu’il a diminué de 81 % entre 2006 et 2016. Ce produit si précieux aux yeux de M. Le Fur ne remplit donc plus du tout son objectif.
 
 <!-- p. 422 -->
-<!-- entete-page: — 422 — -->
 
 Mme Amélie de Montchalin. Je vais utiliser une formule un peu provocante : je pense que les nouveaux PEL sont des produits toxiques. En effet, quand vous ouvrez un PEL en octobre 2017, votre banquier vous garantit un taux de 1 % pendant quatre à dix ans. Ce qui en fait un produit toxique, c’est que les taux vont remonter bien au-delà de 1 %, comme nous le savons tous.
 
@@ -10260,7 +9839,6 @@ Mme Valérie Rabault. Madame de Montchalin, je trouve très grave que vous disie
 ## Mme Amélie de Montchalin. Je parlais uniquement des nouveaux contrats.
 
 <!-- p. 423 -->
-<!-- entete-page: — 423 — -->
 
 Mme Valérie Rabault. Un produit toxique est un produit qui fait perdre son capital à l’épargnant, ce qui n’est pas le cas du PEL. Vous avez peut-être pour stratégie de faire peur aux Français pour tuer le PEL, mais il faut arrêter de dire n’importe quoi !
 
@@ -10287,7 +9865,6 @@ Mme Véronique Louwagie. Cet amendement vise à exclure l’assurance-vie et le 
 ## Elle est saisie de l’amendement I-CF597 de M. Charles de Courson.
 
 <!-- p. 424 -->
-<!-- entete-page: — 424 — -->
 
 M. Charles de Courson. Puisque le PEL est devenu un produit d’épargne qui débouche rarement sur un investissement immobilier, il faut en tenir compte et ramener la durée d’exonération de PFU sur ce placement de douze ans à quatre ans – cette durée étant celle à partir de laquelle on peut demander un prêt dans le cadre du PEL, ce qui n’a d’ailleurs aucun intérêt compte tenu des taux du marché. Il est logique et cohérent de fiscaliser le PEL dès la première année, mais je ne vois vraiment pas ce que ce produit a de toxique !
 
@@ -10308,7 +9885,6 @@ M. le Rapporteur général. Je vais me contenter de relire l’intervention du m
 ## M. Laurent Saint-Martin. La proposition de M. de Courson n’est pas dénuée d’intérêt, et aurait pu être votée l’an dernier. Cependant, cette année, nous voulons adresser un signal sans précédent en matière d’environnement fiscal et réglementaire, qui va permettre de réorienter l’épargne des Français vers les PME et les ETI tout en simplifiant le dispositif fiscal.
 
 <!-- p. 425 -->
-<!-- entete-page: — 425 — -->
 
 M. Charles de Courson. Je rappelle que cette idée a été émise à plusieurs reprises et par différents groupes, depuis des années. Les assureurs s’étaient engagés sur le chiffre de 2 %, mais ne s’y sont jamais tenus, d’où l’intérêt d’inscrire cet objectif dans la loi.
 
@@ -10337,7 +9913,6 @@ Mme Sarah El Haïry. Le présent amendement vise à réserver un taux de prélè
 M. le Rapporteur général. Si je comprends bien cet amendement, il s’agit de prévoir un taux super-réduit de 2,8 % pour les contrats d’assurance-vie de plus de douze ans lorsque 30 % des actifs sont placés en unités de compte – je me demande toutefois s’il n’y a pas une coquille dans le texte.
 
 <!-- p. 426 -->
-<!-- entete-page: — 426 — -->
 
 ## Sur le fond, la réponse a déjà été donnée sur l’opportunité de conserver un taux privilégié pour l’assurance-vie dès lors qu’elle serait investie en unités de compte.
 
@@ -10364,7 +9939,6 @@ M. Charles de Courson. Le Rapporteur général pourrait-il nous expliquer commen
 ## M. le Rapporteur général. Les assureurs sont censés fournir l’ensemble des informations demandées dans le cadre du PFU assurance-vie.
 
 <!-- p. 427 -->
-<!-- entete-page: — 427 — -->
 
 ## M. Charles de Courson. Mais si j’ai un contrat d’assurance-vie au Royaume-Uni, un en Allemagne et un en France, comment dois-je faire ?
 
@@ -10391,7 +9965,6 @@ Mme Émilie Cariou. L’information arrivait peut-être trop tard pour être pri
 ## M. le président Éric Woerth. Ce n’est pas suffisant. Cela dit, si certains points nécessitent d’être approfondis, ils le seront avant la séance publique – et peut-être également durant la séance, grâce au ministre et à ses services.
 
 <!-- p. 428 -->
-<!-- entete-page: — 428 — -->
 
 ## La commission adopte les amendements identiques I-CF657 et I-CF563 (amendement n° I-590).
 
@@ -10418,7 +9991,6 @@ M. le Rapporteur général. Même s’il existe déjà un Conseil d’analyse é
 M. le Rapporteur général. Le présent amendement vise à permettre l’imposition des plus-values professionnelles, lorsqu’elles sont imposables à l’impôt sur le revenu, au même taux global que celui prévu dans le cadre du PFU, soit 30 %. Compte tenu des prélèvements sociaux qui pèseront sur ces plus-values au taux de 17,2 %, le taux d’imposition au titre de l’impôt sur le revenu doit être ramené à 12,8 %, dans un souci de cohérence avec le PFU.
 
 <!-- p. 429 -->
-<!-- entete-page: — 429 — -->
 
 ## M. Jean-Paul Mattei. Je veux simplement dire que j’espère que les autres régimes, à savoir celui de l’article 151 septies A et celui de l’article 238 quindecies, resteront en vigueur.
 
@@ -10443,7 +10015,6 @@ Mme Émilie Cariou. Notre amendement vise à garantir que l’imposition des BIC
 Mme Véronique Louwagie. Pour reprendre les propos de Mme Dalloz, il est vrai que, lorsqu’on compare le taux de l’imposition ici proposé au taux de la première tranche de l’impôt sur le revenu, on relève un paradoxe, puisque les plus-values à long terme seront taxées à 16 % alors que les plus-values à court terme le seront à 14 %. Or, nous avons toujours eu pour objectif de moins taxer les plus-values à long terme que les plus-values à court terme. Il faudrait en tout cas préciser dans l’exposé sommaire de l’amendement que ce sont ici les plus-values professionnelles à long terme qui sont visées.
 
 <!-- p. 430 -->
-<!-- entete-page: — 430 — -->
 
 Mme Émilie Cariou. Il s’agit effectivement des plus-values professionnelles à long terme. Les plus-values à court terme sont taxées au barème de l’impôt sur le revenu.
 
@@ -10470,7 +10041,6 @@ Je souhaiterais, avec cet amendement, calquer le dispositif sur celui de la mise
 Tout d’abord, l’amendement fait référence à la valeur vénale des entreprises : qui va la déterminer ? Cette valeur vénale est complexe à évaluer, car elle dépend d’éléments non quantifiables d’un point de vue fiscal. Je m’interroge par ailleurs sur l’opportunité de purger la totalité d’une plus-value, dès lors qu’une entreprise enregistre une baisse de sa valeur, même si cette baisse est minime. Je
 
 <!-- p. 431 -->
-<!-- entete-page: — 431 — -->
 
 ## me demande si cela ne permettrait pas de mettre en place des montages fiscaux à seule fin de pouvoir purger toute la plus-value de report.
 
@@ -10493,7 +10063,6 @@ M. Éric Coquerel. Cet amendement concerne les exonérations fiscales sur l’as
 M. le Rapporteur général. L’article 11, qui modifie également la fiscalité de l’assurace-vie, se traduira par un alourdissement de la fiscalité sur les contrats de plus de 150 000 euros. C’est manifestement un objectif que vous partagez avec le Gouvernement actuel.
 
 <!-- p. 432 -->
-<!-- entete-page: — 432 — -->
 
 Dans sa forme, cet amendement est incompatible avec la rédaction de l’article 11. Il faudrait donc déjà le modifier pour qu’il puisse être examiné en séance publique. Sur le fond, il modifie la fiscalité en vigueur pour les contrats existants. Il y a donc tout lieu de croire que le Conseil constitutionnel le censurerait en raison de sa rétroactivité.
 
@@ -10520,7 +10089,6 @@ Mme Lise Magnier. Mon amendement vise à privilégier le mécanisme de l’assur
 M. Alexandre Holroyd. Mon amendement vise à augmenter l’exonération partielle de plus-values immobilières dont bénéficient certains non-résidents ayant déménagé dans un pays de l’Union européenne, lorsqu’ils cèdent un bien immobilier pour la première fois depuis 2006, dans les cinq ans qui suivent leur expatriation. L’objectif est double : d’une part, faciliter la liberté de mouvement et l’expatriation au sein de l’Union européenne ; d’autre part, assurer une certaine équité fiscale, sachant que les non-résidents fiscaux sont imposés à la CSG de façon assez controversée, sur leurs revenus mobiliers et que cette CSG
 
 <!-- p. 433 -->
-<!-- entete-page: — 433 — -->
 
 ## augmentera dans le cadre du projet de loi de financement de la sécurité sociale pour 2018.
 
@@ -10543,7 +10111,6 @@ M. le Rapporteur général. Je n’ai effectivement pas d’étude comparée. En
 M. Jean-Louis Bourlanges. Nous devons assumer ce que nous faisons. Nous sommes absolument incapables d’avoir une fiscalité extrêmement détaillée, comparable, comme le dit M. de Courson, à ce qui se fait ailleurs. Dès lors que nous décidons, soit par la flat tax, soit par l’ISF, de favoriser fiscalement des situations de fortune, nous devons nous interdire de faire du bricolage sur différentes catégories de biens, pour des produits financiers qui seront dérisoires et avec des effets pervers que nous ne maîtrisons pas. Nous nous tirons une balle dans le pied avec un tel amendement alors que nous voulons envoyer un message clair au reste du monde : l’argent est bienvenu en France dès lors qu’il est investi dans l’économie. Comme le disait le président Giscard d’Estaing, « en politique, il ne faut pas raffiner »...
 
 <!-- p. 434 -->
-<!-- entete-page: — 434 — -->
 
 ## M. le président Éric Woerth. Je partage l’avis de M. Bourlanges : je suis persuadé que nous aurions pu éviter ce débat inutile.
 
@@ -10558,7 +10125,6 @@ M. Stanislas Guerini. La majorité assume parfaitement ses choix de politique fi
 M. le président Éric Woerth. La droite ne l’a pas fait mais elle n’avait jamais dit qu’elle allait le faire lors des campagnes précédentes. Ce que nous avons annoncé, et instauré, en 2007, c’est le bouclier fiscal à 50 %, CSG et contribution au redressement de la dette sociale (CRDS) comprises. C’était un principe bien plus fort que la suppression de tel ou tel impôt, mais il a malheureusement été remis en cause par la crise et une multitude d’autres facteurs. Il n’empêche que l’amendement dont nous discutons vise bien les signes extérieurs de richesse et que vous cherchez une sorte de rééquilibrage de la discussion budgétaire. Dont acte. Cela me semble absolument inutile et je ne suis pas sûr que la fiscalité soit faite pour cela.
 
 <!-- p. 435 -->
-<!-- entete-page: — 435 — -->
 
 ## M. Charles de Courson. On entame en fait le débat sur l’article 12, relatif à la substitution de l’IFI à l’ISF, et l’on voit bien que cette mesure vise à éteindre certains incendies.
 
@@ -10575,7 +10141,6 @@ M. Jean-Noël Barrot. À titre personnel, je partage absolument l’objectif vis
 Mme Amélie de Montchalin. Les deux principes qui nous ont guidés étaient, d’une part, d’éviter de créer de nouveaux impôts et, d’autre part, de nous assurer du recouvrement de la recette. La taxe forfaitaire sur les objets précieux existe. Elle s’appuie sur un mécanisme bien défini et elle est recouvrée. C’est donc à la fois par pragmatisme et dans un souci d’efficacité que nous avons décidé de relever le taux de cette taxe. C’est la mesure qui nous semblait la plus appropriée
 
 <!-- p. 436 -->
-<!-- entete-page: — 436 — -->
 
 ## pour taxer les métaux précieux jusqu’ici soumis à l’ISF et qui ne seront pas dans la base de l’IFI.
 
@@ -10590,7 +10155,6 @@ M. Charles de Courson. Je rappellerai gentiment à notre éminente collègue que
 La commission adopte les amendements I-CF712 et I-CF582 (amendement n° I-594).
 
 <!-- p. 437 -->
-<!-- entete-page: — 437 — -->
 
 ## * * *
 
@@ -10627,7 +10191,6 @@ Le régime de l’ISF a fait l’objet de modifications d’ampleur au cours des
 - la loi de finances rectificative pour 2011 du 29 juillet 2011 a réformé l’ISF, pour les impositions à percevoir à compter de 2012, en portant le seuil d’imposition à 1,3 millions d’euros, en réduisant la progressivité du barème et en supprimant le barème ;
 
 <!-- p. 438 -->
-<!-- entete-page: — 438 — -->
 
 - la loi de finances rectificative pour 2012 du 16 août 2012 a ensuite visé à effacer les effets de la réforme précédente, en instaurant une contribution exceptionnelle due au titre de 2012 calculée à partir du barème de 2011, sur laquelle se sont imputés les montants déjà acquittés au titre de l’ISF de 2012. Cette loi n’a, toutefois, pas modifié le seuil d’imposition ni rétabli le mécanisme de plafonnement de l’ISF ;
 
@@ -10663,7 +10226,6 @@ Elle a par ailleurs adopté un amendement prévoyant la création d’une missio
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: — 439 — -->
 
 #### I. L’ÉTAT DU DROIT
 
@@ -10674,7 +10236,6 @@ En pratique, toutefois, le nouvel IFI s’appuie sur de nombreux volets existant
 ## À titre liminaire, le tableau ci-dessous indique le rendement budgétaire de l’ISF – avant et après application du plafonnement et, lorsqu’il était en vigueur, du bouclier fiscal –, ainsi que le nombre de redevables depuis 2007.
 
 <!-- p. 440 -->
-<!-- entete-page: — 440 — -->
 
 <!-- tableau id=p440-t087 pages=440 -->
 - **Titre** : PRINCIPALES ÉVOLUTIONS BUDGÉTAIRES DE L’ISF
@@ -10706,7 +10267,6 @@ Dans une décision du 29 septembre 2010 (2), le Conseil constitutionnel a récem
 (1) Loi n° 81-1160 du 30 décembre 1981 de finances pour 1982. (2) Conseil constitutionnel, décision n° 2010-44 QPC du 29 septembre 2010, Époux M. [Impôt de solidarité sur la fortune].
 
 <!-- p. 441 -->
-<!-- entete-page: — 441 — -->
 
 L’ISF pèse depuis l’origine sur les redevables résidents fiscaux, au titre de leurs biens situés en France ou à l’étranger (obligation fiscale dite « illimitée »). Les personnes physiques fiscalement domiciliées à l’étranger sont, pour leur part, imposables au titre des seuls biens situés en France (obligation fiscale dite « limitée »). L’article 885 L du CGI prévoit toutefois que les non-résidents fiscaux ne sont pas imposables sur leurs placements financiers.
 
@@ -10739,7 +10299,6 @@ Un système de plafonnement (plafonnement dit « Rocard ») a été mis en place
 (1) Loi n° 86-824 du 11 juillet 1986 de finances rectificative pour 1986. (2) Loi n° 88-1149 du 23 décembre 1988 de Finances pour 1989.
 
 <!-- p. 442 -->
-<!-- entete-page: — 442 — -->
 
 ## La loi de finances pour 1990 (1) a porté à 1,2 % le taux de la cinquième tranche du barème de l’ISF et instauré une sixième tranche à 1,5 % pour les patrimoines supérieurs à 40 millions de francs.
 
@@ -10762,7 +10321,6 @@ La loi de finances pour 2005 (6) a porté de 720 000 euros à 732 000 euros le s
 (1) Loi n° 89-935 du 29 décembre 1989 de finances pour 1990. (2) Loi n° 90-1168 du 29 décembre 1990 de finances pour 1991. (3) Loi n° 95-885 du 4 août 1995 de finances rectificative pour 1995. (4) Loi n° 95-1346 du 30 décembre 1995 de finances pour 1996. (5) Loi n° 98-1266 du 30 décembre 1998 de finances pour 1999. (6) Loi n° 2004-1484 du 30 décembre 2004 de finances pour 2005. (7) Loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat.
 
 <!-- p. 443 -->
-<!-- entete-page: — 443 — -->
 
 d’impôt de 75 % des dons effectués au profit de certains organismes d’intérêt général (dans une limite annuelle de 50 000 euros, réduite à 45 000 euros en 2011). Elle a enfin augmenté la portée du bouclier fiscal, en fixant la limite d’imposition globale à 50 % des revenus et en y incluant les prélèvements sociaux.
 
@@ -10787,7 +10345,6 @@ La nouvelle majorité a souhaité revenir sur le dispositif voté en 2011 au tit
 (1) Loi n° 2011-900 du 29 juillet 2011 de finances rectificative pour 2011. (2) Loi n° 2012-958 du 16 août 2012 de finances rectificative pour 2012.
 
 <!-- p. 444 -->
-<!-- entete-page: — 444 — -->
 
 ## l’ISF 2011, sur laquelle s’imputent les montants déjà payés au titre de l’ISF 2012. Le résultat finalement recouvré a donc été très proche de celui correspondant à l’ISF qui aurait été perçu avec le barème de l’année 2011.
 
@@ -10812,7 +10369,6 @@ Selon les données transmises à la commission des finances de l’Assemblée na
 (1) Conseil constitutionnel, décision n° 2012-654 DC du 9 août 2012, Loi de finances rectificative pour 2012 (II). (2) Loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013. (3) Loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015. (4) Loi n° 206-1917 du 29 décembre 2016 de finances 2017.
 
 <!-- p. 445 -->
-<!-- entete-page: — 445 — -->
 
 <!-- tableau id=p445-t098 pages=445 -->
 - **Titre** : VENTILATION DE L’ASSIETTE DE L’ISF PAR CATÉGORIE FISCALE
@@ -10840,7 +10396,6 @@ Selon les données transmises à la commission des finances de l’Assemblée na
 VENTILATION DE L’ASSIETTE DE L’ISF PAR NATURE DE BIENS (ISF 2014)
 
 <!-- p. 446 -->
-<!-- entete-page: — 446 — -->
 
 #### 2. Les éléments de l’assiette de l’ISF
 
@@ -10869,7 +10424,6 @@ Les immeubles faisant l’objet d’un bail à construction, c’est-à-dire d�
 Conformément à l’article 885 H du CGI, l’ISF s’applique aux biens immobiliers par nature ou par destination classés ou inscrits à l’inventaire supplémentaire des monuments historiques ou les parts de sociétés civiles représentatives de ces biens.
 
 <!-- p. 447 -->
-<!-- entete-page: — 447 — -->
 
 ## Les bois et forêts, les parts de groupements forestiers ou les sommes déposées sur un compte d’investissement forestier, lorsqu’ils ne peuvent pas être assimilés à des biens professionnels, entrent dans l’assiette de l’ISF avec une exonération à hauteur des trois quarts de leur valeur.
 
@@ -10908,7 +10462,6 @@ Conformément à l’article 885 H du CGI, l’ISF s’applique aux biens immobi
 - les indemnités d’expropriation consignées à la Caisse des dépôts et consignations.
 
 <!-- p. 448 -->
-<!-- entete-page: — 448 — -->
 
 ## Au titre des biens de consommation, le BOFiP-I mentionne en particulier les voitures automobiles, les motocyclettes, les yachts et bateaux de plaisance à moteur fixe, hors-bord ou à voile, les avions de tourisme, les chevaux de course et les chevaux de selle.
 
@@ -10933,7 +10486,6 @@ Les titres de PME dont l’activité est opérationnelle, les parts de société
 ## S’agissant des contrats d’assurance-vie, depuis le 1er janvier 1992, les primes versées après l’âge de soixante-dix ans au titre de contrats d’assurance non rachetables et la valeur de rachat des contrats rachetables sont ajoutées au patrimoine du souscripteur.
 
 <!-- p. 449 -->
-<!-- entete-page: — 449 — -->
 
 ## Les rentes viagères sont intégrées au patrimoine taxable sauf à ce qu’elles puissent être assimilées à des pensions de retraite, qui échappent à l’ISF.
 
@@ -10958,7 +10510,6 @@ Certains des effets de ces articles sont toutefois maintenus à titre transitoir
 - les non-résidents fiscaux français, à raison uniquement de leurs biens situés en France. La rédaction de l’alinéa 9 est plus précise que le droit en vigueur puisqu’il est disposé que ces non-résidents sont également imposés sur leurs parts de sociétés entrant dans le champ de l’IFI, à hauteur de la fraction de ses sociétés dont le patrimoine immobilier est taxable à l’IFI.
 
 <!-- p. 450 -->
-<!-- entete-page: — 450 — -->
 
 ## La transformation de l’ISF en IFI n’emportera pas de conséquence sur l’application des conventions fiscales internationales, dont certaines prévoient des mesures spécifiques d’imposition sur la fortune.
 
@@ -10981,7 +10532,6 @@ Cette exclusion générale de l’immobilier affecté au fonctionnement de l’e
 La rédaction de ces alinéas ne procède pas explicitement à l’exclusion de l’assiette de l’IFI des biens immobiliers détenus directement par le redevable et qui seraient affectés à l’activité professionnelle du propriétaire, par exemple dans le cadre d’une activité artisanale.
 
 <!-- p. 451 -->
-<!-- entete-page: — 451 — -->
 
 ## Cette exclusion procède donc de l’application, de portée générale, prévue par l’alinéa 4 du présent article qui permet de sortir de l’assiette de l’ISF les biens affectés à l’activité professionnelle du redevable.
 
@@ -11008,7 +10558,6 @@ Ce mécanisme, s’il n’est pas nécessairement simple du point de vue du cont
 Le présent dispositif ne reprend donc pas la notion de société à prépondérance immobilière, qui est utilisée dans le cadre de l’imposition des plus-values immobilières, de la taxe à 3 %, des droits d’enregistrement et des plus-values soumises à l’impôt sur les sociétés : dans le cadre de ces dispositifs, la
 
 <!-- p. 452 -->
-<!-- entete-page: — 452 — -->
 
 ## société est, dans son ensemble, considérée comme immobilière lorsque ses actifs sont placés à plus de 50 % en immobilier.
 
@@ -11033,7 +10582,6 @@ Par ailleurs, il est à craindre en pratique que ce seuil conduise à des restru
 - les biens directement détenus par la société dont le redevable détient les titres, ou détenus par une société dont cette première société détient des parts (un seul niveau d’interposition), ne sont pas retenus dans l’assiette de l’IFI dès lors que ces biens sont affectés à cette activité opérationnelle. Le critère de l’affectation des biens immobiliers à cette activité est donc fondamental ;
 
 <!-- p. 453 -->
-<!-- entete-page: — 453 — -->
 
 - lorsque la société dont le redevable détient les titres a elle-même une activité opérationnelle, l’IFI ne s’applique pas aux biens affectés à l’activité de cette société, à celle de la société qui les détient directement, ou à celle d’une société ou d’un organisme dans lesquels la société détenue par le redevable détient directement ou indirectement la majorité des droits de vote ou exerce de fait le pouvoir de décision.
 
@@ -11052,7 +10600,6 @@ Pour l’application de ces dispositions, l’alinéa 23 prévoit en premier lie
 ## L’alinéa 24 précise en outre que la définition de l’activité commerciale doit être comprise par référence aux articles 34 et 35 du CGI, définissant le champ de l’imposition des bénéfices industriels et commerciaux (BIC).
 
 <!-- p. 454 -->
-<!-- entete-page: — 454 — -->
 
 #### Le champ des activités visées aux articles 34 et 35 du CGI
 
@@ -11081,7 +10628,6 @@ Cette notion est actuellement utilisée dans de nombreux dispositifs fiscaux. En
 (1) Olivier Carré et Christophe Caresche, Rapport d’information fait au nom de la commission des finances, de l’économie générale et du contrôle budgétaire sur l’investissement productif de long terme, Assemblée nationale, XIVe législature, n° 3063, 16 septembre 2015.
 
 <!-- p. 455 -->
-<!-- entete-page: — 455 — -->
 
 #### Extrait du rapport d’information de MM. Olivier Carré et Christophe Caresche sur l’investissement productif de long terme
 
@@ -11108,7 +10654,6 @@ Les alinéas 28 à 32 reprennent en grande partie le droit existant – tel que 
 ## Lorsqu’un bien immobilier est grevé d’un usufruit ou d’un droit d’usage personnel, celui-ci est compris dans le patrimoine de l’usufruitier.
 
 <!-- p. 456 -->
-<!-- entete-page: — 456 — -->
 
 ## Toutefois, la répartition de la valeur entre nue-propriété et usufruit est réalisée selon le barème prévu à l’article 669 du CGI, en fonction de l’âge de l’usufruitier, dans certains cas qui ne sont pas modifiés par la présente rédaction.
 
@@ -11131,7 +10676,6 @@ Le présent dispositif prévoit que les droits afférents à un tel contrat sont
 La constitutionnalité de cette disposition est incertaine ; d’un point de vue juridique, le preneur n’est pas, en effet, propriétaire du droit immobilier jusqu’à la cession. Le Conseil constitutionnel a, à plusieurs reprises, censuré la prise en compte de biens dont le redevable n’a pas la libre disposition dans le mécanisme de plafonnement de l’ISF. Il est possible que le bien faisant l’objet d’un crédit-bail entre dans cette catégorie.
 
 <!-- p. 457 -->
-<!-- entete-page: — 457 — -->
 
 ## Il en est de même pour les dispositifs de location-accession à la propriété immobilière prévus par la loi du 12 juillet 1984 définissant cette dernière (1).
 
@@ -11160,7 +10704,6 @@ Dans une décision récente (2), le Conseil constitutionnel a pourtant considér
 (1) Loi n° 84-595 du 12 juillet 1984 définissant la location-accession à la propriété immobilière. (2) Conseil constitutionnel, décision n° 2017-658 QPC du 3 octobre 2017, M. Jean-Jacques M. [Droits de mutation à titre gratuit sur les sommes versées dans le cadre de contrats d’assurance-vie].
 
 <!-- p. 458 -->
-<!-- entete-page: — 458 — -->
 
 - les dettes contractées par le redevable pour l’acquisition de son patrimoine sont déduites de l’actif taxable, à l’exclusion des dettes spécifiquement contractées par la société dont le redevable détient les titres dans le cas où la société les lui a rachetés.
 
@@ -11191,7 +10734,6 @@ Les alinéas 51 et 52 prévoient que les dettes dites « in fine », c’est-à-
 (1) Loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013.
 
 <!-- p. 459 -->
-<!-- entete-page: — 459 — -->
 
 - les dettes contractées par le redevable auprès d’une société contrôlée par un proche.
 
@@ -11222,7 +10764,6 @@ L’alinéa 56 prévoit enfin que, lorsque la valeur des biens immobiliers excè
 ## Ces alinéas apportent peu de modifications au droit en vigueur au titre de l’ISF.
 
 <!-- p. 460 -->
-<!-- entete-page: — 460 — -->
 
 ## Au titre des modifications par rapport au droit existant, il faut toutefois souligner que :
 
@@ -11251,7 +10792,6 @@ Le dispositif proposé repose sur une logique différente puisqu’il prévoit u
 - la durée du bail doit être de dix-huit ans ;
 
 <!-- p. 461 -->
-<!-- entete-page: — 461 — -->
 
 - le preneur doit utiliser le bien pour l’exercice de sa profession principale ;
 
@@ -11280,7 +10820,6 @@ Les alinéas 88 à 90 prévoient le barème de l’IFI, qui est identique à cel
 ## Afin de lisser l’effet de seuil lié à ce mécanisme, l’alinéa 90 reprend le mécanisme de décote actuellement prévu par l’article 885 U du CGI.
 
 <!-- p. 462 -->
-<!-- entete-page: — 462 — -->
 
 #### 2. L’imputation des dons à des œuvres d’intérêt général
 
@@ -11305,7 +10844,6 @@ Il apparaît donc qu’au moment de la publication de la présente loi, la facul
 ## Ajusté aux seuls actifs immobiliers désormais taxés à l’IFI, ce mécanisme de plafonnement est toutefois strictement identique à celui actuellement en vigueur.
 
 <!-- p. 463 -->
-<!-- entete-page: — 463 — -->
 
 ## L’alinéa 114 prévoit un mécanisme, qui n’existe pas à l’ISF, permettant d’imputer sur l’IFI exigible en France les éventuels impôts équivalents acquittés à l’étranger.
 
@@ -11332,7 +10870,6 @@ Compte tenu du fait que les non-résidents fiscaux, imposable à l’IFI sur leu
 - le nouvel IFI sera applicable à compter du 1er janvier 2018, ce qui signifie en pratique que le patrimoine immobilier taxable à l’IFI devra être évalué à cette même date en vue d’une déclaration dans la déclaration de revenus de l’année 2018 (afférents aux revenus de l’année 2017) ;
 
 <!-- p. 464 -->
-<!-- entete-page: — 464 — -->
 
 - les dispositions de l’ISF abrogées continueront de s’appliquer dans leur rédaction en vigueur jusqu’au 31 décembre 2017, à l’ISF dû au titre de l’année 2017 et des années antérieures ;
 
@@ -11355,7 +10892,6 @@ M. Fabien Roussel. Nous souhaitons supprimer l’article 12, qui met fin à l’
 Supprimer l’impôt sur la fortune, c’est faire encore un beau cadeau aux 300 000 familles les plus riches de notre pays alors qu’il n’y a jamais eu autant de personnes vivant sous le seuil de pauvreté : 9 millions ! Dans ma région de 6 millions d’habitants, un million de personnes vivent sous le seuil de pauvreté et vous nous proposez d’alléger l’impôt de Gérard Mulliez dont la fortune est passée de 26 milliards à 30 milliards d’euros entre 2016 et 2017. Dans cette période difficile, notre priorité devrait être de lutter contre la pauvreté, les bas salaires et les inégalités et de faire respecter partout la dignité humaine. C’est la raison pour laquelle nous proposons de maintenir l’impôt sur la fortune et d’instaurer une meilleure répartition des richesses afin que tout le monde puisse en profiter et vivre dignement.
 
 <!-- p. 465 -->
-<!-- entete-page: — 465 — -->
 
 Mme Valérie Rabault. Nous considérons que supprimer l’ISF sans conditions revient à signer un chèque en blanc. Or, nous sommes comptables et redevables des deniers publics vis-à-vis de l’ensemble des citoyens français. C’est pourquoi nous proposons un amendement de suppression de l’article 12.
 
@@ -11366,7 +10902,6 @@ J’entendais tout à l’heure Charles de Courson dire que les salaires avaient
 Regardons les faits. Ce pays manque-t-il de riches, et notamment de personnes riches touchant des rentes capitalistiques ? Tout montre l’inverse. La France est le troisième pays au monde en nombre de millionnaires, après les États-Unis et le Japon. Pays record d’Europe des dividendes. Pays où les entreprises du CAC40 font les plus gros bénéfices. Nous ne manquons donc pas de richesses. Je rappelle même, à ceux qui nous disent qu’il faut attirer des investissements financiers extérieurs, que la France se place au septième rang mondial et au troisième rang européen en termes d’investissements. Manifestement, la France est un marché intéressant pour les investisseurs étrangers – c’est quand même la sixième puissance économique au monde et il fait bon vivre en France, car il y a encore un peu de services publics, du moins avant que vous ne vous y attaquiez.
 
 <!-- p. 466 -->
-<!-- entete-page: — 466 — -->
 
 ## Cette politique est effectivement menée. Que vise-t-elle ? Je l’ai dit : l’augmentation des profits, la hausse des dividendes – et non de l’investissement – et une explosion du chômage et de la pauvreté.
 
@@ -11387,7 +10922,6 @@ Mme Marie-Christine Verdier-Jouclas. Je voulais simplement rappeler l’existenc
 ## M. Daniel Labaronne. En ce qui concerne le partage de la valeur ajoutée entre rémunération des salariés, excédent brut d’exploitation (EBE) et impôts liés
 
 <!-- p. 467 -->
-<!-- entete-page: — 467 — -->
 
 à la production, vous donnez, cher collègue Coquerel, des chiffres biaisés, car ils incorporent l’EBE réalisé par les grandes entreprises présentes à l’international. Excluez celles-ci, et les parts respectives de la rémunération des salariés et de l’EBE sont exactement l’inverse de ce que vous prétendez. L’antienne ne correspond absolument pas à la réalité statistique.
 
@@ -11410,7 +10944,6 @@ Madame Verdier-Jouclas, sur la Côte d’Azur, où la valeur des biens a consid�
 ## M. Philippe Chassaing. M. Labaronne a donné les précisions que je souhaitais apporter sur la répartition de la valeur ajoutée.
 
 <!-- p. 468 -->
-<!-- entete-page: — 468 — -->
 
 ## Mme Nadia Hai. Il faut arrêter de laisser croire que nous créons un impôt ! Pour le commerçant à la retraite, propriétaire de sa résidence principale, qui ne dispose pas de patrimoine mobilier, la situation ne change pas !
 
@@ -11435,7 +10968,6 @@ Enfin, la question qui se pose est celle de savoir où l’on s’arrête : ne f
 M. Mohamed Laqhila. La suppression de l’ISF est une mesure courageuse et pragmatique qui permettra de rapatrier des fortunes françaises. L’argument politicien selon lequel il s’agirait d’un cadeau fait aux riches est tellement attendu qu’il en devient caricatural et cynique. Mais pourquoi vouloir créer un ISF bis et reproduire les mêmes erreurs que celles commises dans le passé ? Pourquoi arrêter de taxer le patrimoine financier pour taxer le patrimoine immobilier ? Selon le Gouvernement, le nouvel IFI permettrait de privilégier le financement de l’économie réelle. Or, qu’y a-t-il de plus réel que la pierre ? Le secteur du bâtiment mobilise des dizaines de métiers, tous bien réels. Ces emplois non délocalisables représentent une richesse économique sans équivalent pour notre pays.
 
 <!-- p. 469 -->
-<!-- entete-page: — 469 — -->
 
 Ce qui est proposé dans le projet de loi de finances pour 2018 reviendrait à taxer ceux qui, grâce à leur travail, ont réussi à se constituer un patrimoine immobilier, à réaliser leur rêve de devenir propriétaires, ceux pour qui le monde de la finance et des marchés boursiers est si éloigné et risqué qu’ils n’y investiront jamais.
 
@@ -11450,7 +10982,6 @@ Prenons l’exemple d’une personne qui investit toute sa fortune dans des obli
 Prenons un autre exemple : je ne vois pas en quoi celui qui investit dans l’immobilier commercial – les supermarchés, par exemple – prend plus de risque que celui investit dans l’immobilier de logement, dont la rentabilité, au demeurant, sera plus faible. Pourtant, le premier sera exonéré de l’IFI, le nouvel ISF, alors que le second continuera d’y être soumis.
 
 <!-- p. 470 -->
-<!-- entete-page: — 470 — -->
 
 Moi qui me bats depuis vingt-cinq ans pour la suppression de l’ISF, je ne comprends pas que la majorité, qui a enfin le courage de prendre cette mesure, établisse par ailleurs l’IFI. On m’explique qu’il s’agit de faire accroire, pour des raisons politiques, que l’on maintient un petit bout d’ISF. Mais c’est une erreur ! Mes chers collègues, nous avons fait 80 % du travail avec l’article 12 ; achevons-le !
 
@@ -11467,7 +10998,6 @@ J’adjure donc mes collègues de la majorité de mesurer combien il est essenti
 M. Nicolas Forissier. Certes, en supprimant l’ISF et en créant l’IFI, la majorité respecte l’engagement pris par le Président de la République, mais je ne comprends pas qu’elle n’aille pas au bout de la logique en supprimant tout impôt sur la fortune. De fait, en maintenant l’IFI, dont les effets pervers viennent d’être rappelés, notamment en matière de logement, on entretient l’image de dangerosité fiscale dont notre pays souffre depuis des décennies – et c’est un député de droite qui regrette profondément que les majorités auxquelles il a appartenu, même si des tentatives ont existé sous Nicolas Sarkozy, n’aient pas fait le nécessaire dans ce domaine qui vous le dit. En outre, vous pénalisez les classes moyennes, qui subiront l’IFI de plein fouet, alors que les vrais riches, dont le patrimoine est majoritairement composé de valeurs mobilières, seront favorisés par la suppression de l’ISF. En résumé, non seulement la suppression de l’IFI serait cohérente, mais elle serait également positive pour l’attractivité du territoire.
 
 <!-- p. 471 -->
-<!-- entete-page: — 471 — -->
 
 M. le Rapporteur général. J’ai le sentiment, en écoutant certains d’entre vous, que l’IFI concerne l’investissement immobilier professionnel. Tel n’est pas le cas. Cette réforme, je le répète, vise à injecter des liquidités dans l’économie pour améliorer le financement des entreprises. C’est pourquoi tout ce qui relève du patrimoine que je qualifierai d’« immobile » fait l’objet d’une taxation : l’ISF est transformé en IFI. En outre, on ne peut pas nous reprocher à la fois d’exonérer les plus gros patrimoines et de continuer à inciter des contribuables à partir à l’étranger. Cette réforme est équilibrée et elle correspond à la volonté du Président de la République et de sa majorité de favoriser le financement des entreprises. Je suis donc défavorable à l’ensemble de ces amendements.
 
@@ -11482,7 +11012,6 @@ Ensuite, de quelles classes moyennes parlez-vous, chers collègues du groupe Les
 ## Enfin, vous avez raison, monsieur de Courson, les investissements obligataires ne profitent guère à l’économie réelle.
 
 <!-- p. 472 -->
-<!-- entete-page: — 472 — -->
 
 ## M. Charles de Courson. Ils sont pourtant exonérés !
 
@@ -11497,7 +11026,6 @@ Le groupe du Mouvement Démocrate, quant à lui, défend la libération de l’�
 M. Michel Lauzzana. Tout d’abord, je le rappelle, la réforme ne touche pas à la part immobilière de l’ISF ; ce n’est donc pas un nouvel impôt. Ensuite, cette réforme a également pour objectif de créer un choc psychologique ; elle s’inscrit dans une politique d’ensemble. Nous envoyons donc un signal fort en faveur de la libération de l’épargne. Enfin, la politique du logement ne se résume pas à la part immobilière de l’ISF. Je ne crois donc pas que l’IFI aura des effets pervers.
 
 <!-- p. 473 -->
-<!-- entete-page: — 473 — -->
 
 M. Olivier Damaisin. Mon intervention concerne l’organisation de nos débats, monsieur le président. Je constate que certains d’entre nous ont pu s’exprimer plus longtemps que d’autres. Je souhaiterais donc que nous ayons tous le même temps de parole et que celui-ci soit strictement respecté.
 
@@ -11516,7 +11044,6 @@ Enfin, en recréant l’IFI, on ne dissipe pas le sentiment de dangerosité fisc
 ## M. Éric Alauzet. Ce sont deux choses différentes !
 
 <!-- p. 474 -->
-<!-- entete-page: — 474 — -->
 
 M. Fabien Roussel. L’évasion fiscale représente 1 000 milliards d’euros en Europe, et elle est pratiquée également par des Allemands ou des Luxembourgeois. Ce n’est donc pas en supprimant l’ISF qu’on luttera contre ce phénomène et qu’on rapatriera les capitaux. Cette réforme, quoi que vous en disiez, bénéficiera aux plus grosses fortunes de France. Aujourd’hui encore, La Voix du Nord consacre un article aux « grosses fortunes gagnantes de la réforme fiscale », exemples à l’appui. Ceux qui ont un patrimoine immobilier continueront de payer un impôt sur la fortune alors que ceux qui possèdent des portefeuilles de titres de plusieurs millions en seront exonérés. Voilà la réalité ! Vous semblez oublier que l’ISF est un impôt de solidarité, qui contribue à mieux répartir les richesses. C’est pourquoi nous ferons tout pour informer nos concitoyens que le projet de budget que vous allez adopter privilégiera les 300 000 plus importantes fortunes de notre pays, celles qui amassent titres et dividendes.
 
@@ -11535,7 +11062,6 @@ M. Michel Lauzzana. J’ai souvent le sentiment que nos collègues de l’opposi
 ## Puis elle examine l’amendement I-CF232 de M. Jean-Louis Bourlanges.
 
 <!-- p. 475 -->
-<!-- entete-page: — 475 — -->
 
 M. Jean-Louis Bourlanges. Je me suis prononcé en faveur des amendements précédents car ils me semblent aller dans le bon sens. Mais ma proposition est différente, car j’ai toujours pensé que, si l’ISF devait être supprimé, il ne fallait pas nécessairement, si l’on devait demander des sacrifices aux contribuables, prendre cette mesure d’emblée. Je propose donc, pour équilibrer les comptes, que la suppression de l’ISF se fasse en deux temps – il s’agit d’un amendement de repli, en somme. Cette année, nous pourrions porter le seuil de déclenchement de cet impôt de 1,3 million à 1,8 million – afin de protéger ceux que notre collègue de Courson appelle les « petits » riches – et diminuer son taux de moitié – car l’écart entre le taux de l’impôt et les taux d’intérêt est tel que le prélèvement sur le capital est totalement abusif – et, l’année prochaine, supprimer le reste.
 
@@ -11556,7 +11082,6 @@ M. Fabien Roussel. À l’inverse de M. Bourlanges, nous proposons de ramener le
 ## Enfin, nous proposons une mesure de justice fiscale : plafonner à 200 000 euros le bénéfice de l’exonération de 30 % sur la valeur vénale réelle des immeubles occupés à titre de résidence principale.
 
 <!-- p. 476 -->
-<!-- entete-page: — 476 — -->
 
 Il est prévu que le Gouvernement rende un rapport sur l’effet de cette suppression de l’ISF, qui aurait pour vocation de rapatrier en France des capitaux cachés à l’étranger. Une étude européenne sur les banques a rappelé que 3 250 familles avaient mis 300 milliards d’euros en Suisse. J’espère que, dans cette étude, vous pourrez nous montrer que ces 3 250 familles, grâce à la suppression de l’ISF, auront rapatrié leurs capitaux en France...
 
@@ -11585,7 +11110,6 @@ C’est extravagant, et je pense que le Conseil constitutionnel invalidera cette
 ## M. le Rapporteur général. Sous réserve d’inventaire, ces cas restent dans l’assiette.
 
 <!-- p. 477 -->
-<!-- entete-page: — 477 — -->
 
 M. Charles de Courson. Vous voulez distinguer l’investissement productif et le non productif. J’en conteste le principe, car le logement est tout aussi productif que l’immobilier d’entreprise. Mais je me place dans votre logique : l’immobilier d’entreprise sera taxé ou non selon qu’il est exploité directement ou pas.
 
@@ -11602,7 +11126,6 @@ Nous allons faire ce travail activement, avec les intermédiaires financiers, en
 ## M. le président Éric Woerth. Il suffit de voter les amendements proposés par le groupe Les Républicains, et vous aurez la solution...
 
 <!-- p. 478 -->
-<!-- entete-page: — 478 — -->
 
 Mme Véronique Louwagie. Les propos de Mme de Montchalin ne concernent pas le sujet évoqué. Pourquoi laisser dans l’assiette de l’IFI l’actif immobilier professionnel ? Aujourd’hui, il y a des investisseurs dans l’immobilier professionnel qui ne sont pas exploitants dudit immobilier. Nous avons besoin de tels investisseurs pour que les chefs d’entreprise affectent leurs disponibilités à l’exploitation, à la trésorerie, à l’exploitation. Nous avons besoin de ces investisseurs immobiliers qui aident l’entreprise, mais vous les mettez à contribution en intégrant cet actif immobilier dans l’IFI. C’est une erreur monumentale.
 
@@ -11621,7 +11144,6 @@ Mme Amélie de Montchalin. Vous évoquez le sujet des sociétés civiles de plac
 Mme Amélie de Montchalin. Les SCI sont généralement dédiées à l’activité propre. Il est possible de débattre et d’affiner le point que vous soulevez ; néanmoins, en 2018, les choses ne changent pas. La situation que vous nous décrivez est celle du monde actuel, et du monde d’hier. Ces biens sont aujourd’hui taxés comme vous le dites.
 
 <!-- p. 479 -->
-<!-- entete-page: — 479 — -->
 
 M. le président Éric Woerth. Autant que le monde de demain ne soit pas plus injuste que celui d’hier. À partir du moment où vous supprimez une partie de l’ISF, on peut se poser la question du traitement particulier de l’immobilier professionnel. Il y a des zones d’ombre évidentes.
 
@@ -11640,7 +11162,6 @@ Mme Amélie de Montchalin. Ce sont deux choses qui n’ont rien à voir : les 16
 Mme Émilie Cariou. Précisons qu’il est prévu que les actifs immobiliers inscrits au bilan d’une entreprise pour son activité ne seront pas taxés à l’IFI. En revanche, les biens qui seraient au bilan mais pas affectés à l’activité – on peut acquérir des actifs immobiliers qui ne sont pas affectés à l’activité dans le bénéfice industriel et commercial – pourraient entrer dans l’assiette de l’IFI.
 
 <!-- p. 480 -->
-<!-- entete-page: — 480 — -->
 
 ## M. Charles de Courson. Mais alors, allez-vous chercher dans chaque bilan des filiales et des sous-filiales la partie immobilière affectée à l’activité professionnelle ? C’est inextricable.
 
@@ -11659,7 +11180,6 @@ J’ai pris la liste des signes extérieurs de richesse, à partir de laquelle o
 M. le Rapporteur général. Il n’aura échappé à personne que l’ensemble des biens que vous citez ne sont pas des biens immobiliers. Réintégrer parmi les biens immobiliers votre femme de ménage – c’est ainsi qu’on appelle le personnel de maison, du moins chez moi – est assez limite... Je pense d’ailleurs que constitutionnellement, cela ne tiendrait pas beaucoup. Avis défavorable sur l’ensemble de ces amendements déposés en guise de provocation.
 
 <!-- p. 481 -->
-<!-- entete-page: — 481 — -->
 
 M. Jean-Louis Bourlanges. Je demande simplement à M. de Courson de retirer l’amendement I-CF614, qui a pour effet de rétablir l’esclavage : si l’on considère que le personnel de maison entre dans la catégorie des biens, cela pose un grave problème !
 
@@ -11682,7 +11202,6 @@ M. Jean-René Cazeneuve. Monsieur de Courson, ne gâchez pas votre talent. Vous 
 M. Mohamed Laqhila. Effectivement, il convient de sortir la résidence principale de l’assiette de l’IFI. Aujourd’hui, si l’on a acheté une résidence à un prix très bas il y a quelque temps et que son prix a été multiplié jusqu’à atteindre le seuil de l’IFI, il suffirait de la vendre et d’acheter un yacht pour l’habitat !
 
 <!-- p. 482 -->
-<!-- entete-page: — 482 — -->
 
 ## Mme Émilie Bonnivard. Nous souhaitons également sortir la résidence principale de l’IFI, pour les raisons qu’a indiquées M. Laqhila.
 
@@ -11707,7 +11226,6 @@ M. le Rapporteur général. Le dispositif de déductibilité des dettes ne vise 
 ## Cette distinction est-elle justifiée ? Il nous semble au contraire qu’elle peut introduire une rupture d’égalité entre les contribuables qui pourrait être vue d’un mauvais œil par le Conseil constitutionnel.
 
 <!-- p. 483 -->
-<!-- entete-page: — 483 — -->
 
 ## L’amendement I-CF407 est de nature un peu différente. J’en comprends la logique et je vous invite à le déposer à nouveau en séance pour obtenir les explications du ministre.
 
@@ -11732,7 +11250,6 @@ La disparition de ce dispositif ISF-PME supprime ipso facto la déduction fiscal
 L’amendement vise donc à sortir de l’assiette de l’IFI les titres des foncières solidaires. Cette possibilité, d’un coût très limité pour les finances publiques, permettrait de maintenir au moins en partie l’investissement privé dans le logement très social mais aussi de sensibiliser les propriétaires privés payant l’IFI aux enjeux du logement pour les personnes les plus pauvres en France ainsi que de contribuer à la modération des loyers, qui est l’un des objectifs du Gouvernement.
 
 <!-- p. 484 -->
-<!-- entete-page: — 484 — -->
 
 M. le Rapporteur général. Les ESUS sont des entreprises comme les autres : elles bénéficient donc du régime d’affectation des biens. Toutefois cet amendement me paraît intéressant, et je vous propose de le retravailler en vue de la séance. Nous serons ainsi certains qu’il n’y a pas d’angle mort.
 
@@ -11761,7 +11278,6 @@ Je vous propose donc d’exonérer ces monuments historiques privés ouverts au 
 ## Elle se saisit ensuite des amendements identiques I-CF44 de Mme Lise Magnier et I-CF366 de M. Philippe Vigier.
 
 <!-- p. 485 -->
-<!-- entete-page: — 485 — -->
 
 Mme Lise Magnier. Le présent amendement a pour objet d’aménager les conditions de mise en œuvre de l’IFI en excluant du champ d’application de cet impôt les actifs fonciers affectés au développement d’une activité de production agricole ou forestière.
 
@@ -11782,7 +11298,6 @@ M. Charles de Courson. Voilà encore un vrai problème. Le revenu des biens fonc
 M. le Rapporteur général. Comme tout à l’heure, il me semble que ces biens, affectés à une activité entrepreneuriale, sont exonérés. C’est en tout cas ma lecture de l’article 12, et je vous invite à demander au Gouvernement d’apporter cette précision en séance publique. Si tel n’était pas le cas, nous devrions effectivement nous pencher sur cette question.
 
 <!-- p. 486 -->
-<!-- entete-page: — 486 — -->
 
 ## M. Charles de Courson. L’article 12 maintient le système existant : seul le propriétaire exploitant est exonéré.
 
@@ -11807,7 +11322,6 @@ M. Nicolas Forissier. L’ISF-PME permet de collecter plus de 1 milliard d’eur
 Je suis tout à fait ouvert pour travailler sur ces questions, mais je m’inquiète de ce qui va advenir durant la période intermédiaire. Il faut créer une nouvelle culture chez les intermédiaires, et généralement chez tous ceux qui accompagnent les entreprises ; mais cela prend du temps, ce que savent tous ceux parmi nous qui sont des praticiens de l’entreprise.
 
 <!-- p. 487 -->
-<!-- entete-page: — 487 — -->
 
 Je souscris pleinement à une réforme de l’accompagnement du capital-développement. Mais, pendant les trois à quatre ans qui viennent, un dispositif transitoire qui reconduirait l’ISF-PME me paraît nécessaire. Cela irait dans le sens de la priorité donnée à l’investissement dans les entreprises proposée par le Président de la République et la majorité, et que nous approuvons.
 
@@ -11830,7 +11344,6 @@ Il faut éviter les chocs. Il a fallu dix ans pour lever 800 millions grâce à 
 ## Mme Amélie de Montchalin. Nous allons le remonter !
 
 <!-- p. 488 -->
-<!-- entete-page: — 488 — -->
 
 M. Charles de Courson. Le plafond de l’ISF-PME est beaucoup plus élevé, et le taux est de 50 %. Je crois comprendre que vous souhaitez améliorer le dispositif « Madelin » : mais il faut carrément le super-doper, en passant au moins à 30 %, et en se calant sur les plafonds ISF-PME, c’est-à-dire au moins 45 000 euros pour un célibataire.
 
@@ -11853,7 +11366,6 @@ M. Éric Alauzet. Cet amendement vise à maintenir la réduction d’impôt lié
 ## Cette niche fiscale coûte de moins de 10 millions d’euros par an, alors que cette activité économique est essentielle : en un an, 5 500 nouveaux bénéficiaires en grande précarité ont été relogés, 466 nouvelles entreprises ont été financées dont 54 % ont moins de trois ans. Cela représente 7 700 emplois créés ou consolidés dont bon nombre en insertion.
 
 <!-- p. 489 -->
-<!-- entete-page: — 489 — -->
 
 ## M. le Rapporteur général. Votre amendement vise à recréer un dispositif ISF-PME spécifique aux ESUS.
 
@@ -11882,7 +11394,6 @@ M. Charles de Courson. Le Rapporteur général s’est tout à l’heure montré
 ## Puis elle se saisit de l’amendement I-CF409 de Mme Véronique Louwagie.
 
 <!-- p. 490 -->
-<!-- entete-page: — 490 — -->
 
 ## Mme Véronique Louwagie. Cet amendement vise à adapter le calendrier des dons à celui des déclarations. Cette coïncidence des calendriers existe pour l’ISF, ce qui permet une collecte plus importante.
 
@@ -11913,7 +11424,6 @@ Les structures d’intérêt général qui bénéficient des dons ISF vont donc 
 ## Afin d’éviter ce problème, le présent amendement prévoit à titre transitoire que les dons imputables sur l’IFI 2018 pourront être réalisés jusqu’à la date limite de dépôt de la déclaration d’IFI 2018, donc jusqu’à mai ou juin 2018.
 
 <!-- p. 491 -->
-<!-- entete-page: — 491 — -->
 
 ## Ensuite, les dates des dons seront calées sur l’année civile : en pratique, les dons imputables sur l’IFI 2019 seront donc opérés entre le dépôt de la déclaration IFI 2018 et le 31 décembre 2019.
 
@@ -11940,7 +11450,6 @@ M. Nicolas Forissier. Nous sommes favorables à des mesures de déduction fiscal
 ## M. le Rapporteur général. L’amendement I-CF683 est défendu. Je signale que l’amendement identique I-CF573 doit être rectifié pour corriger une coquille.
 
 <!-- p. 492 -->
-<!-- entete-page: — 492 — -->
 
 M. Éric Alauzet. Je n’ai pas d’inclinaison naturelle en faveur du nouveau dispositif mais j’ai écouté avec passion le débat que nous avons eu hier soir à ce sujet et j’eusse même souhaité qu’il durât plus longtemps. Nous parions que substituer l’IFI à l’ISF aura un effet favorable sur l’économie française, qui manque de capitaux pour investir et innover, mais nous n’en avons pas la certitude. L’évaluation de la mesure est donc indispensable, dans la ligne de l’action que veut mener le Président de la République, et prévoir cette évaluation apaisera le débat, si l’on est capable de prendre des risques mais aussi d’évaluer les résultats obtenus et d’avoir le courage de revenir le cas échéant sur une décision et de modifier ce qui doit l’être. Tel est le sens de l’amendement I-CF573.
 
@@ -11953,7 +11462,6 @@ Mme Valérie Rabault. Je puis attester que le président Woerth fait partie de c
 Mme Amélie de Montchalin. M. Bruno Le Maire, ministre de l’économie et des finances, a indiqué qu’il fera conduire par la Cour des comptes, France Stratégie et l’INSEE une mission de suivi ; c’est ce dont nous parlons, et c’est une mission de l’exécutif, appelée à travailler dans le cadre défini par le ministre. Si, d’autre part, nous souhaitons créer une mission parlementaire à ce sujet, la Conférence des présidents peut en décider, et je ne vois pas pourquoi nous nous priverions des bonnes volontés qui se manifestent.
 
 <!-- p. 493 -->
-<!-- entete-page: — 493 — -->
 
 Mme Valérie Rabault. Tous les amendements que j’ai présentés ont connu un sort défavorable au motif que je ne pouvais donner d’injonctions au Gouvernement ; je m’en garde donc, au contraire de Mme de Montchalin, qui semble pouvoir ou vouloir le faire. Mais, au sein de cette commission, pour éviter que l’évaluation soit pilotée, comme elles le sont parfois, et pour établir un critère d’objectivité, pourrions-nous nous mettre d’accord aujourd’hui sur le rôle que l’opposition pourrait jouer dans cette évaluation ?
 
@@ -11974,7 +11482,6 @@ M. Éric Alauzet. Les choses ne sont pas aussi simples que le dit notre collègu
 ## Mme Valérie Rabault. Sur le CICE, nous avons effectivement reçu plusieurs rapports aux conclusions quelque peu contradictoires. Mais pour ce qui concerne la suppression de l’ISF, les 4,5 milliards d’euros redonnés devraient se retrouver dans le financement des PME, un élément que la Banque de France évalue chaque année de manière aisément compréhensible.
 
 <!-- p. 494 -->
-<!-- entete-page: — 494 — -->
 
 ## La commission adopte les amendements identiques I-CF683 et I-CF573 rectifié (amendement n° I-597).
 
@@ -12001,7 +11508,6 @@ M. Charles de Courson. La même idée inspire les deux amendements : favoriser l
 M. le Rapporteur général. Ces amendements modifient le champ des entreprises dont les titres sont éligibles au plan d’épargne en actions (PEA)-PME en l’élargissant à certaines sociétés cotées. La fiscalité du PEA-PME – dont l’encours, qui n’a cessé d’augmenter, atteint actuellement 670 millions d’euros – est la même que celle du PEA, avec un plafond de 75 000 euros : les produits obtenus sont totalement exonérés d’impôts après cinq ans de détention. Je ne pense pas judicieux de donner un nouveau coup de pouce à ce dispositif, ce qui me conduit à donner un avis défavorable à l’amendement I-CF651. D’autre part, l’apport cession dans sa forme actuelle n’exclut le réinvestissement ni dans les
 
 <!-- p. 495 -->
-<!-- entete-page: — 495 — -->
 
 PME ni dans les ETI ni dans les sociétés de capital-risque. L’amendement I-CF652 ne me semble donc pas apporter d’éléments nouveaux à ce dispositif, si ce n’est qu’il l’élargit en encourageant le financement en fonds propres par le biais de parts de fonds commun de placements à risque. Cela est plutôt de nature à affaiblir le mécanisme de l’apport cession, qui flèche l’investissement vers de vrais titres de capital des PME. J’y suis donc également défavorable.
 
@@ -12024,7 +11530,6 @@ Mme Véronique Louwagie. Tous ceux qui se sont exprimés s’accordent à reconn
 M. le Rapporteur général. L’amendement, déposé en première partie du projet de loi de finances pour 2018, s’appliquerait aux versements déjà opérés en 2017. L’élargissement rétroactif d’une niche fiscale créerait un effet d’aubaine. Il serait donc préférable de présenter cet amendement lors de l’examen de la seconde partie du projet de loi.
 
 <!-- p. 496 -->
-<!-- entete-page: — 496 — -->
 
 ## Mme Véronique Louwagie. Je le retire.
 
@@ -12051,7 +11556,6 @@ M. le Rapporteur général. Le barème des droits de succession est déjà fonct
 M. Gilles Carrez. J’approuve l’analyse du Rapporteur général et je mets en garde contre toute tentation d’adopter des dispositions dont on sait qu’elles seront censurées. Cela dessert le travail parlementaire, que l’on dit ensuite mal fait.
 
 <!-- p. 497 -->
-<!-- entete-page: — 497 — -->
 
 ## La commission rejette l’amendement.
 
@@ -12078,7 +11582,6 @@ Mme Amélie de Montchalin. La loi TPE-PME comportera un volet « transmission »
 ## La commission rejette l’amendement.
 
 <!-- p. 498 -->
-<!-- entete-page: — 498 — -->
 
 ## Puis elle examine l’amendement I-CF46 de Mme Lise Magnier.
 
@@ -12103,7 +11606,6 @@ M. Éric Coquerel. L’amendement tient compte de ceux de nos collègues, dont M
 ## Puis elle examine l’amendement I-CF144 de M. Éric Alauzet.
 
 <!-- p. 499 -->
-<!-- entete-page: — 499 — -->
 
 ## M. Éric Alauzet. L’amendement vise à rétablir le bénéfice des réductions d’impôt sur le revenu liées à l’investissement au capital au profit des entreprises solidaires d’utilité sociale, lorsque les titres sont conservés sept ans au moins.
 
@@ -12130,7 +11632,6 @@ Mme Amélie de Montchalin. Dans la continuité du débat d’hier, nous tenons �
 M. le Rapporteur général. Pour ma part, j’en suis sûr. L’acquisition d’une Lamborghini Gallardo achetée 210 000 euros entraînera une taxe additionnelle à l’immatriculation de 2 500 euros, soit 1,2 % de la valeur du bien – et, pour d’autres exemples, on atteint 1,7 % de la valeur. La pression fiscale est donc maintenue pour certains biens. Avis par définition favorable à cet amendement, identique à celui que j’ai déposé.
 
 <!-- p. 500 -->
-<!-- entete-page: — 500 — -->
 
 M. le président Éric Woerth. En général, les Lamborghini Gallardo et les autres voitures de ce type ont été achetées avec le revenu disponible… après paiement de l’impôt. Comme pour l’ensemble des signes extérieurs de richesse, c’est au fond du droit de propriété que l’on parle. La taxation a déjà eu lieu ; c’est d’une surtaxation qu’il s’agit. On en revient à votre tentative de rééquilibrage de la suppression de l’ISF par la prise en compte des signes extérieurs de richesse.
 
@@ -12153,7 +11654,6 @@ M. Charles de Courson. Pourquoi faites-vous cela ? Vous avez pris conscience que
 M. le Rapporteur général. Par souci de parallélisme des formes, le présent amendement modifie le barème de la taxe additionnelle à la taxe sur les certificats d’immatriculation des véhicules d’occasion. Nous sommes dans la même logique que précédemment mais la mesure concerne cette fois les véhicules d’occasion, sachant que ladite taxe additionnelle n’a pas été revalorisée depuis le tout début de son existence.
 
 <!-- p. 501 -->
-<!-- entete-page: — 501 — -->
 
 Cet amendement propose d’asseoir la taxe uniquement sur la puissance fiscale – donnée disponible sur la carte grise –, de faire évoluer les tarifs de manière modérée pour les voitures de tourisme dont la puissance est comprise entre 10 et 14 chevaux-vapeur (CV) fiscaux, mais surtout d’instituer une taxe plus importante pour celles dont la puissance fiscale est supérieure ou égale à 15 CV. Ces dernières devront s’acquitter d’une taxe de 1 000 euros lors de l’immatriculation de la voiture contre seulement 300 euros actuellement.
 
@@ -12176,7 +11676,6 @@ Cela permettrait d’envoyer un véritable signal significatif pour inciter les 
 Mme Amélie de Montchalin. Nous poursuivons la même logique mais avec cette mesure, monsieur de Courson, nous avons l’avantage de disposer d’une taxe existante qui est fondée sur la détention et non sur la cession : le droit annuel de francisation et de navigation (DAFN) et le droit de passeport applicable aux grands navires de plaisance. Contrairement au droit de francisation, le droit de passeport s’applique à tous les résidents français qui se trouvent à bord, quel que soit le lien de propriété qu’ils ont avec le bateau. S’ils sont sur un bateau qui est la propriété d’une société basée à l’étranger – au Panama, à Chypre ou ailleurs –, ils devront s’acquitter de ce droit.
 
 <!-- p. 502 -->
-<!-- entete-page: — 502 — -->
 
 Cette mesure a l’avantage de coller plus finement à ce que faisait l’ISF. Elle est calibrée pour représenter une assiette la plus proche possible de ce qu’étaient les recettes de l’ISF sur ces biens. Cette mesure d’ajustement s’applique uniquement aux bateaux de plus de trente mètres dont les puissances sont précisées dans l’amendement. Nous ne touchons absolument pas à la fiscalité des bateaux de plaisance classiques que nous voyons dans les ports français, ni à celle des bateaux de pêche. Pour les Français qui possèdent des bateaux de type usuel, dirai-je, rien ne change.
 
@@ -12195,7 +11694,6 @@ Cette affaire me rappelle la taxe à 75 % de François Hollande, qui a été un 
 Mme Amélie de Montchalin. Le rendement se situe entre 5 et 10 millions d’euros. S’agissant du nombre de bateaux, si nous n’avions modifié que le droit de francisation, seulement quatre-vingts navires seraient concernés. Le droit de passeport nous permet d’aller bien au-delà, à condition que les douanes puissent faire pleinement leur travail et toucher tous les bateaux sur lesquels naviguent des résidents français. Nous n’attaquons pas le pavillon français. Nous disons : tout Français qui navigue sur un bateau de plus de trente mètres, quel que soit le pavillon de ce bateau, doit s’acquitter du droit de passeport.
 
 <!-- p. 503 -->
-<!-- entete-page: — 503 — -->
 
 Vous parlez de l’attractivité des ports français qui fait débat depuis deux ans. La France a transposé une directive européenne sur la fiscalité et les cotisations sociales des équipages, ce que n’a pas fait l’Italie. Toute une partie du débat sur l’attractivité des ports concerne l’application du droit européen et non pas la fiscalité. En n’appliquant pas une partie de réglementation européenne, l’Italie nous pénalise. Il faut aller à la source des sujets. Ce que nous faisons ici ne change rien à l’attractivité. Le droit de passeport est acquitté par les Français, quel que soit le pavillon de leur bateau. Les douanes font le travail de recouvrement.
 
@@ -12214,7 +11712,6 @@ Mme Amélie de Montchalin. Ce que décrit M. Pupponi se passe dans la capitainer
 ## M. François Pupponi. Je n’ai jamais dit le contraire ! J’ai dit que les Italiens avaient baissé les droits de port.
 
 <!-- p. 504 -->
-<!-- entete-page: — 504 — -->
 
 ## Mme Amélie de Montchalin. Cela n’a rien à voir avec les mesures en question !
 
@@ -12239,7 +11736,6 @@ Comme Gilles Carrez, je pose la question du lien avec le Conservatoire du littor
 ## La commission adopte l’amendement I-CF578 (amendement n° I-600).
 
 <!-- p. 505 -->
-<!-- entete-page: — 505 — -->
 
 ## * * *
 
@@ -12268,7 +11764,6 @@ Ensuite, on ne peut qu’être dubitatif quant à l’utilité de flécher le pl
 ## * * *
 
 <!-- p. 506 -->
-<!-- entete-page: — 506 — -->
 
 ## Article 13 Suppression de la contribution de 3 % sur les revenus distribués
 
@@ -12301,7 +11796,6 @@ La contribution additionnelle à l’impôt sur les sociétés au titre des mont
 (1) Loi n° 2012-958 du 16 août 2012 de finances rectificative pour 2012.
 
 <!-- p. 507 -->
-<!-- entete-page: — 507 — -->
 
 Cette contribution a été conçue comme un impôt de rendement, destiné à compenser le manque à gagner qui résultait de la suppression de la retenue à la source de 30 % pesant sur les organismes de placement collectif en valeurs mobilières (OPCVM) non-résidents (cette suppression tirait les conséquences d’un arrêt de la Cour de Justice de l’Union européenne – CJUE – qui avait déclaré la retenue à la source incompatible avec le droit européen (1)). Un objectif comportemental avait en outre été avancé lors de la création de cette contribution, censée favoriser l’autofinancement des entreprises plutôt que la rémunération des actionnaires.
 
@@ -12324,7 +11818,6 @@ L’assiette de la contribution est constituée, en application du premier alin�
 - les montants distribués entre sociétés d’un groupe fiscalement intégré au sens des articles 223 A et 223 A bis du CGI, ainsi que, depuis la loi de finances rectificative pour 2016 (3), ceux distribués entre sociétés qui, sans constituer un tel (1) CJUE, 10 mai 2012, Santander Asset Management SGIIC et autres, nos C-338/11 à C-347/11. (2) Définies à l’article 2 de l’annexe I du règlement général d’exemption par catégorie de 2014 (règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d’aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité). (3) Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016.
 
 <!-- p. 508 -->
-<!-- entete-page: — 508 — -->
 
 ## groupe, satisfont à la condition de détention du capital prévue pour ces groupes (détention de 95 % au moins) (1) ;
 
@@ -12351,7 +11844,6 @@ En droit français, ce régime est prévu à l’article 145 du CGI, portant sur
 - être soumise à l’IS (de plein droit ou sur option) ; (1) L’extension de l’exonération, introduite par l’article 95 de la loi n° 2016-1918 du 29 décembre 2016 de finances rectificative, tirait les conséquences de la décision du Conseil constitutionnel du 30 septembre 2016 qui avait censuré l’exonération concernant les seuls groupes fiscalement intégrés. Cette exonération emportait une rupture d’égalité selon que les sociétés appartenaient ou non à un tel groupe, alors que l’intégration fiscale, régime propre à l’IS et donc sans lien avec la contribution, ne pouvait servir de critère (Conseil constitutionnel, décision n° 2016-571 QPC du 30 septembre 2016, Société Layher SAS [Exonération de la contribution de 3 % sur les montants distribués en faveur des sociétés d’un groupe fiscalement intégré]). (2) Directive n° 2011/96/UE du Conseil, du 30 novembre 2011, concernant le régime fiscal commun applicable aux sociétés mères et filiales d’États membres différents, modifiée en 2014 et 2015. (3) La quote-part ne pouvant excéder 5 % des revenus distribués, la charge fiscale maximale admise correspond à l’application du taux normal d’IS sur cette assiette, soit 1,67 % en France (33 1/3 % × 5 %).
 
 <!-- p. 509 -->
-<!-- entete-page: — 509 — -->
 
 - détenir des titres de participation représentant au moins 5 % du capital de la filiale émettrice (peu importe que ces titres soient assortis de droits de vote) ;
 
@@ -12382,7 +11874,6 @@ Selon la Cour, le fait que les États doivent s’abstenir d’imposer les reven
 - dans un second temps, ces bénéfices, distribués par la filiale à sa société mère, étaient soumis à l’occasion de leur redistribution à une imposition excédant le plafond autorisé au titre de la quote-part de 5 % (1). (1) CJUE, 17 mai 2017, Association française des entreprises privées et autres, n° C-365/16. Cet arrêt a été rendu dans le cadre d’une question préjudicielle posée par le Conseil d’État le 27 juin 2016.
 
 <!-- p. 510 -->
-<!-- entete-page: — 510 — -->
 
 ## En vertu de cet arrêt du 17 mai 2017, les revenus redistribués par une société mère établie en France ne peuvent être soumis à la contribution de 3 % s’ils proviennent de filiales établies dans des États membres.
 
@@ -12403,7 +11894,6 @@ Cette différence de traitement n’a pas été considérée par le Conseil cons
 Société Metro Holding France SA. Le Conseil constitutionnel avait alors censuré l’exclusion du régime mère-filles des produits de titres de participation non assortis de droits de vote compte tenu de la différence de traitement qu’elle entraînait. Cette exclusion ne s’appliquait qu’aux titres de participation dans des filiales françaises ou tierces à l’Union européenne, la directive mère-fille, qui couvre les filiales européennes, ne prévoyant pas de distinction selon que les titres confèrent ou non des droits de vote.
 
 <!-- p. 511 -->
-<!-- entete-page: — 511 — -->
 
 ## La censure est intégrale, ne distinguant pas entre les revenus distribués provenant de filiales et ceux directement distribués par la mère pour la première fois.
 
@@ -12430,7 +11920,6 @@ Néanmoins, c’est bien l’objectif de rendement, plus que l’objectif compor
 [Contribution de 3 % sur les montants distribués], paragraphe 8.
 
 <!-- p. 512 -->
-<!-- entete-page: — 512 — -->
 
 ## Ainsi que l’illustre le tableau ci-après, ce rendement a connu de nombreuses variations depuis 2013 – première année de pleine application de la contribution.
 
@@ -12456,7 +11945,6 @@ L’année 2017, par ailleurs, intègre l’extension de l’exonération de la 
 ## Si une évolution positive du rendement, et donc un accroissement des dividendes, peut simplement être due à l’amélioration du résultat des entreprises,
 
 <!-- p. 513 -->
-<!-- entete-page: — 513 — -->
 
 il paraît hâtif de conclure, toutes choses égales par ailleurs, que la contribution a entraîné un tassement des dividendes distribués : c’est plutôt le contraire qui paraît ressortir des données précédentes (1). À cet égard, d’après l’INSEE, les dividendes nets versés ont, en 2016, augmenté de 2,5 milliards d’euros par rapport à 2015 (2).
 
@@ -12473,7 +11961,6 @@ Depuis 2012, le taux d’autofinancement s’est accru de façon incontestable. 
 qui mesure l’investissement).
 
 <!-- p. 514 -->
-<!-- entete-page: — 514 — -->
 
 ## ceux de la période 2012-2016 prévalaient avant 2012 et donc avant la création de la contribution.
 
@@ -12498,7 +11985,6 @@ La suppression de la contribution sera applicable aux montants distribués dont 
 1984 (Conseil des prélèvements obligatoires, ibid., page 40).
 
 <!-- p. 515 -->
-<!-- entete-page: — 515 — -->
 
 #### B. LE DISPOSITIF PRIVÉ D’OBJET PAR LA CENSURE INTÉGRALE DE LA CONTRIBUTION
 
@@ -12530,7 +12016,6 @@ Devraient s’ajouter à cette chronique des pertes de recettes potentielles dè
 ## La contribution n’étant pas déductible de l’assiette de l’IS, sa disparition n’entraînera aucun effet retour susceptible d’augmenter les recettes de cet impôt.
 
 <!-- p. 516 -->
-<!-- entete-page: — 516 — -->
 
 B.  UN COÛT SUPPLÉMENTAIRE ET NON PÉRENNE DE PLUSIEURS MILLIARDS D’EUROS DÛ AUX CONTENTIEUX
 
@@ -12564,7 +12049,6 @@ CHRONIQUE DE L’IMPACT ESTIMÉ DU COÛT DES CONTENTIEUX
 M. Éric Coquerel. Cet amendement vise à supprimer l’article 13, et donc la suppression de la contribution de 3 % sur les dividendes. S’il s’agit d’un début de tuyauterie destiné à amener les richesses vers les investissements productifs, ça commence très mal. En réalité, la mesure va surtout favoriser la redistribution des bénéfices sous forme de profits. En outre, cette suppression coûterait 2 milliards d’euros à l’État.
 
 <!-- p. 517 -->
-<!-- entete-page: — 517 — -->
 
 M. le Rapporteur général. Au-delà de toute autre considération, ces amendements posent un problème de droit. Une décision rendue par le Conseil constitutionnel le 6 octobre dernier prive votre amendement d’objet : le Conseil ayant censuré la contribution, il est donc impossible de la maintenir comme le prévoit votre amendement.
 
@@ -12583,7 +12067,6 @@ M. le Rapporteur général. Je confirme le chiffre et son règlement sur quatre 
 M. Gilles Carrez. Dieu sait si la précédente majorité nous a critiqués parce que nous avions laissé quelques contentieux, notamment sur le précompte, pendant la période 2002-2012. Ces contentieux sont pourtant sans commune mesure avec ceux laissés par la précédente majorité, je tiens à le souligner : vous avez un héritage de 5 milliards d’euros !
 
 <!-- p. 518 -->
-<!-- entete-page: — 518 — -->
 
 Mme Amélie de Montchalin. Je suis un peu déçue de voir que ceux qui ont fait adopter ces mesures ne sont pas là aujourd’hui pour en parler. C’est un article qu’on supprime après qu’il a été introduit dans des conditions exécrables. Le risque d’inconstitutionnalité était pointé depuis le départ. On voit bien là l’insincérité dont a parlé la Cour des comptes : ce budget avait été adopté en prévoyant des outils de financement qui ne respectent pas notre droit.
 
@@ -12608,7 +12091,6 @@ M. le Rapporteur général. Dans ce genre d’affaires, il y a quand même un d�
 ## M. Alexandre Holroyd. J’approuve les propos d’Amélie de Montchalin quant à l’insincérité du budget en question et la nécessité d’être sincère dans les
 
 <!-- p. 519 -->
-<!-- entete-page: — 519 — -->
 
 budgets à venir. Depuis le début de cette réunion, il a été question de plusieurs missions d’information essentielles. Pour aller dans le sens de Gilles Carrez, je pense que la commission doit réfléchir à la création d’une mission d’information sur l’ensemble des contentieux fiscaux existants, afin de mesurer la charge que nous pourrions supporter dans les années à venir.
 
@@ -12637,7 +12119,6 @@ M. le Rapporteur général. Au cas où l’on m’accuserait d’avoir des préj
 Nous allons perdre 2 milliards d’euros de recettes et, en plus, nous allons rembourser 5 milliards d’euros aux entreprises. Au total, nous aurons 7 milliards d’euros de moins à consacrer aux dépenses publiques. C’est quand même incroyable !
 
 <!-- p. 520 -->
-<!-- entete-page: — 520 — -->
 
 Nous proposons de créer une taxe assise sur le chiffre d’affaires des grandes entreprises, inspirées de la contribution sociale de solidarité des sociétés (C3S). Son taux serait de 0,5 %. Il s’agit de récupérer quelques milliards d’euros, en attendant que les recours juridiques soient épuisés, afin de financer nos dépenses publiques et de répondre aux besoins des Français.
 
@@ -12662,7 +12143,6 @@ Plutôt que de compenser une perte de recettes qui est assumée, vous proposez u
 Le présent article supprime le dispositif encadrant les modalités de déductibilité des charges financières afférentes à l’acquisition, par une société établie en France, de titres de participation, en abrogeant le IX de l’article 209 du code général des impôts (CGI). Cette suppression, applicable à compter de l’entrée en vigueur de la loi de finances pour 2018, entraînera pour l’État une perte de recettes fiscales non chiffrée mais qui devrait être modérée.
 
 <!-- p. 521 -->
-<!-- entete-page: — 521 — -->
 
 #### Dernières modifications législatives intervenues
 
@@ -12689,7 +12169,6 @@ Conçu comme un outil de lutte contre certaines pratiques d’optimisation fisca
 (1) Loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011.
 
 <!-- p. 522 -->
-<!-- entete-page: — 522 — -->
 
 #### Illustration de l’utilisation d’une société française comme relais fiscal
 
@@ -12720,7 +12199,6 @@ La société doit donc apporter la preuve qu’elle constitue, pour ces titres, 
 (1) Aux termes de l’article L. 233-3 du code de commerce, le contrôle s’entend de la détention d’une fraction du capital conférant la majorité des droits de vote dans les assemblées générales de la société, de la détermination de fait des décisions prises par l’assemblée générale, ou encore du pouvoir de nommer ou révoquer la majorité des membres des organes d’administration, de direction ou de surveillance de la société.
 
 <!-- p. 523 -->
-<!-- entete-page: — 523 — -->
 
 #### B. LES MODALITÉS DE RÉINTÉGRATION DES CHARGES
 
@@ -12745,7 +12223,6 @@ Au titre de l’exercice N, la société devra réintégrer à son assiette impo
 ## La réintégration s’applique à l’exercice au titre duquel la démonstration de la gestion effective doit être apportée, ainsi qu’aux exercices clos jusqu’à la fin de la huitième année qui suit celle d’acquisition des titres.
 
 <!-- p. 524 -->
-<!-- entete-page: — 524 — -->
 
 #### Illustration de la période de réintégration des charges financières
 
@@ -12770,7 +12247,6 @@ L’exception prévue au a du 6 est cohérente avec le dispositif : ce dernier r
 (1) La notion de groupe est ici entendue au sens du III de l’article 212 du CGI, et correspond à l’ensemble des entreprises françaises ou étrangères placées sous le contrôle exclusif d’une même société au sens de l’article L. 233-16 du code de commerce (détention de la majorité des droits de vote et capacité de désignation, pendant deux exercices successifs, de la majorité des membres des organes d’administration, de direction ou de surveillance).
 
 <!-- p. 525 -->
-<!-- entete-page: — 525 — -->
 
 Cette exception est toutefois de nature à limiter la portée de cet encadrement, ainsi que l’avait souligné la rapporteure générale de la commission des finances du Sénat dans son rapport sur la loi de finances rectificative pour 2011 précitée (1).
 
@@ -12799,7 +12275,6 @@ Un dispositif similaire est prévu au I de l’article 212 du CGI : le taux d’
 décembre 2016.
 
 <!-- p. 526 -->
-<!-- entete-page: — 526 — -->
 
 Une mesure spécialement dédiée à la lutte contre les dispositifs hybrides a, en outre, été introduite par l’article 22 de la loi de finances pour 2014 (1). La déduction des intérêts déterminés au regard du plafonnement décrit ci-dessus est subordonnée à la démonstration de ce que l’entreprise prêteuse est assujettie, sur les intérêts qu’elle perçoit en contrepartie, à un impôt au moins égal au quart de l’impôt sur les sociétés (IS). Cette réserve permet d’éviter les hypothèses de déduction sans imposition.
 
@@ -12818,7 +12293,6 @@ Parallèlement à l’encadrement de la déductibilité des intérêts, l’arti
 (1) Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014. (2) Voire dans un État européen qui qualifiera les sommes perçues par la société mère de produits de titres de participation, exonérés à 95 % au moins en application de la directive mère-fille. (3) Cette limite est applicable lorsque le montant des intérêts excède trois limites reposant respectivement sur un ratio d’endettement global, un ratio de couverture d’intérêts et un ratio d’intérêts. La fraction d’intérêts excédant la plus élevée de ces trois limites est réintégrée au résultat imposable, sauf si elle est inférieure à 150 000 euros. (4) Loi n° 2013-1509 du 29 décembre 2012 de finances pour 2013.
 
 <!-- p. 527 -->
-<!-- entete-page: — 527 — -->
 
 APPLICATION DU DISPOSITIF DE PLAFONNEMENT DE LA DÉDUCTIBILITÉ INTÉGRALE
 
@@ -12852,7 +12326,6 @@ A.  L’ABROGATION DU DISPOSITIF D’ENCADREMENT DE LA DÉDUCTIBILITÉ DES CHARG
 Aucune date d’effet n’étant mentionnée, l’abrogation s’appliquera lors de l’entrée en vigueur de la loi de finances résultant de l’adoption du présent projet de loi de finances. L’encadrement ne sera donc plus opposable aux sociétés à (1) Conseil des prélèvements obligatoires, rapport précité. (2) Introduit par l’article 13 de la loi n° 88-1193 du 29 décembre 1988 de finances rectificative pour 1988.
 
 <!-- p. 528 -->
-<!-- entete-page: — 528 — -->
 
 ## compter du 1er janvier 2018, y compris pour celles qui se trouvaient déjà concernées par le dispositif et dont la période de réintégration des charges, étalée sur huit ans, n’était pas arrivée à terme (1).
 
@@ -12877,7 +12350,6 @@ L’application combinée des différents outils existants – autres que le dis
 (1) Ainsi que l’administration fiscale l’a confirmé au Rapporteur général.
 
 <!-- p. 529 -->
-<!-- entete-page: — 529 — -->
 
 #### 2. La question de la compatibilité avec le droit européen
 
@@ -12898,7 +12370,6 @@ Une modification du dispositif existant aux fins de le mettre en conformité ave
 (1) Mme Nicole Bricq, ibid., pages 238-239.
 
 <!-- p. 530 -->
-<!-- entete-page: — 530 — -->
 
 ## * * *
 
@@ -12919,7 +12390,6 @@ M. Gilles Carrez. Un mot d’explication sur ce dispositif adopté lorsque j’�
 ## Il y a peut-être un risque contentieux, mais il me paraît limité, le dispositif datant de 2011. Par ailleurs, nous allons examiner un amendement de Mme Cariou qui permet de résoudre le problème et que j’approuve totalement.
 
 <!-- p. 531 -->
-<!-- entete-page: — 531 — -->
 
 ## Il se peut aussi que le problème soit devenu moins important dans la mesure où une limitation de la déductibilité a été introduite en 2013, avec une franchise de 3 millions d’euros.
 
@@ -12942,7 +12412,6 @@ J’ai été assez tentée de déposer un amendement du même type que celui de 
 M. le Rapporteur général. Je comprends l’amendement, dont je partage l’objectif, mais il me semble préférable de le travailler davantage. Afin de prémunir le dispositif de toute contrariété avec le droit européen, vous proposez d’étendre la dispense de réintégration des charges aux hypothèses dans lesquelles les titres sont gérés par une société établie dans l’Union européenne ou dans l’Espace économique européen. Une telle évolution priverait malheureusement le dispositif d’une grande partie de sa substance, puisqu’il repose sur l’idée d’éviter que la société française ne serve d’« homme de paille » à une société étrangère. Je vous suggère de retirer l’amendement pour mieux travailler sur la mise en conformité de notre droit.
 
 <!-- p. 532 -->
-<!-- entete-page: — 532 — -->
 
 Mme Valérie Rabault. Je rejoins Mme Cariou. Ce que vous avancez est à la fois vrai et faux. Au risque de caricaturer un peu, il existe aujourd’hui des titres hybrides qui permettent de transformer des dividendes en intérêts. Un dividende est un résultat, tandis qu’un intérêt constitue une charge. Or les charges financières sont déductibles dans certains pays. Avec un titre hybride, on transforme un dividende, c’est-à-dire un résultat, en charge pour le placer ailleurs en déduction.
 
@@ -12965,7 +12434,6 @@ Sur le sujet plus large de la limitation de la déductibilité des charges et de
 ## * * *
 
 <!-- p. 533 -->
-<!-- entete-page: — 533 — -->
 
 ## Après l’article 14
 
@@ -12990,7 +12458,6 @@ Le présent article a pour objet d’abroger l’article 62 de la loi de finance
 Compte tenu de son placement en seconde partie de cette loi de finances et des incertitudes pesant sur la faisabilité technique de cette extension, le produit budgétaire qui en aurait résulté n’a pas été évalué par le Gouvernement. Le coût de la présente mesure d’abrogation n’est donc pas chiffré.
 
 <!-- p. 534 -->
-<!-- entete-page: — 534 — -->
 
 Cette abrogation a fait l’objet d’une annonce du Président de la République lors d’un entretien au quotidien Ouest France le 13 juillet 2017, en même temps que l’objectif d’atteindre 0,55 % du produit intérieur brut (PIB) consacré à l’aide publique au développement à l’horizon 2022.
 
@@ -13023,7 +12490,6 @@ La commission a adopté cet article sans modification.
 - ce titre est émis par une société dont la capitalisation boursière dépasse un milliard d’euros ; (1) Loi n° 2012-354 du 14 mars 2012 de finances rectificative pour 2012.
 
 <!-- p. 535 -->
-<!-- entete-page: — 535 — -->
 
 - son acquisition donne lieu à un transfert de propriété, ce qui exclut donc du champ de la taxe les opérations intra-journalières.
 
@@ -13050,7 +12516,6 @@ Par exception, le CGI prévoit que, lorsque l’acquisition du titre a lieu aupr
 (1) Loi n° 2012-958 du 16 août 2012 de finances rectificative pour 2012.
 
 <!-- p. 536 -->
-<!-- entete-page: — 536 — -->
 
 ## portant sur des titres de capital et « réalisées pour compte propre par l’intermédiaire de dispositifs de traitement automatisé ».
 
@@ -13075,7 +12540,6 @@ Selon le référé de la Cour des comptes précité, ce volet de la TTF est « d
 (1) Cour des comptes, La taxe sur les transactions financières et sa gestion, référé n° S2017-1860, 19 juin 2017.
 
 <!-- p. 537 -->
-<!-- entete-page: — 537 — -->
 
 C.  UNE PREMIÈRE EXTENSION AUX OPÉRATIONS INTRA-JOURNALIERES CENSURÉE EN LOI DE FINANCES POUR 2016
 
@@ -13100,7 +12564,6 @@ Dans sa décision sur la loi de finances pour 2016 (1), le Conseil constitutionn
 (1) Conseil constitutionnel, décision n° 2015-725 DC du 29 décembre 2015, Loi de finances pour 2016.
 
 <!-- p. 538 -->
-<!-- entete-page: — 538 — -->
 
 De ce fait, le dispositif adopté était insusceptible de produire un effet budgétaire en 2016 ; le Conseil constitutionnel a donc censuré l’ensemble du dispositif sur ce fondement, sans se prononcer sur le grief soulevé par les requérants, selon lequel ce dispositif aurait par ailleurs conduit à supprimer le fait générateur de la taxe.
 
@@ -13129,7 +12592,6 @@ Contrairement au dispositif adopté dans le cadre de la loi de finances pour 201
 Marie Tétart, Jean-Pierre Dufau, Pascal Cherki, Romain Colas, Nicolas Sansu, Jean-Marc Germain ainsi que Mmes Monique Orphé et Eva Sas. (2) Ces amendements ont été déposés par MM. Jean-Pierre Dufau, Jean-Luc Laurent et Mme Eva Sas.
 
 <!-- p. 539 -->
-<!-- entete-page: — 539 — -->
 
 Lors de l’examen de ces amendements en séance publique, le Gouvernement a fait valoir qu’il serait impossible d’assurer la mise en œuvre de cette disposition au 1er janvier 2017, rappelant par ailleurs que la coopération renforcée visant à mettre en place une TTF au niveau européen avait permis d’aboutir à un accord le 10 octobre 2016.
 
@@ -13154,7 +12616,6 @@ Cet amendement avait toutefois été rejeté au profit d’un amendement, dépos
 Lors de l’examen de ce second amendement, le Gouvernement s’est dit favorable à cette suppression, tout en soulignant sa bienveillance à l’égard d’amendements placés en seconde partie du projet de loi de finances pour 2017 qui permettraient d’envisager cette extension à compter du 1er janvier 2018.
 
 <!-- p. 540 -->
-<!-- entete-page: — 540 — -->
 
 Selon le Gouvernement, la mise en œuvre précipitée au 1er janvier 2017 aurait pu conduire à faire supporter aux redevables des « formalités impossibles » qui auraient pu fragiliser le dispositif techniquement mais aussi d’un point de vue constitutionnel.
 
@@ -13177,7 +12638,6 @@ Dans sa décision sur la loi de finances pour 2017 (2), le Conseil constitutionn
 (1) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017. (2) Conseil constitutionnel, décision n° 2016-744 DC du 29 décembre 2016, paragraphes 71 à 79.
 
 <!-- p. 541 -->
-<!-- entete-page: — 541 — -->
 
 #### II. LE CONTEXTE BUDGÉTAIRE, FINANCIER ET ÉCONOMIQUE
 
@@ -13216,7 +12676,6 @@ Compte tenu de ce décret, le FSD finance désormais également l’IFFim, des �
 2006 sur le fonds de solidarité pour le développement.
 
 <!-- p. 542 -->
-<!-- entete-page: — 542 — -->
 
 - le comité de pilotage du FSD, fixé par l’article 4 du décret du 12 septembre 2006 précité (1), comprend un représentant des ministères des affaires étrangères, de la santé, de l’économie et des finances, et du budget. Dans les faits, le pilotage du FSD est largement assuré par le ministère des affaires étrangères ;
 
@@ -13241,7 +12700,6 @@ Selon le document de politique transversale consacré à la politique en faveur 
 2006 sur le fonds de solidarité pour le développement. (2) Voir commentaire de cet article dans le présent rapport général.
 
 <!-- p. 543 -->
-<!-- entete-page: — 543 — -->
 
 <!-- tableau id=p543-t098 pages=543 -->
 - **Titre** : SYNTHÈSE DE L’ÉVOLUTION DE L’AIDE PUBLIQUE AU DÉVELOPPEMENT
@@ -13291,7 +12749,6 @@ Le document de politique transversale consacré à la politique française en fa
 ## Le Président de la République s’est engagé à consacrer 0,55 % du PIB à cette politique à l’horizon 2022.
 
 <!-- p. 544 -->
-<!-- entete-page: — 544 — -->
 
 ## Selon le rapport annexé au projet de loi de programmation des finances publiques pour les années 2018 à 2022, le PIB potentiel sera, à cette échéance, de 2 325 milliards d’euros avec un écart de production de + 1,1 %.
 
@@ -13324,7 +12781,6 @@ Selon que le chiffre de référence actuel – afférent à l’année 2017 – 
 (1) Voir notamment le quotidien AGEFI, « L’Italie songe à supprimer sa TTF domestique », 26 avril 2016.
 
 <!-- p. 545 -->
-<!-- entete-page: — 545 — -->
 
 Les taux sont de 0,15 % pour les titres suisses et de 0,3 % pour les titres étrangers ; la taxe est partagée par moitié entre les deux contractants (soit 0,075 % et 0,15 % ou 7,5 et 15 points de base). Le produit annuel de cette taxe est de 2,8 milliards de francs suisses.
 
@@ -13351,7 +12807,6 @@ Enfin, sont totalement exonérées les opérations réalisées par les acteurs d
 Lors des débats dans le cadre du précédent projet de loi de finances, l’extension de la TTF française, le ministre chargé de l’économie a rappelé l’importance du lien entre la TTF française et celle envisagée au niveau européen : « J’ai également la conviction que créer une taxe sur les transactions financières dans un seul pays serait inefficace, en particulier pour des mouvements totalement internationalisés sur les obligations et surtout les produits dérivés – les actions étant émises dans un pays, il n’y a pas de danger de délocalisation.
 
 <!-- p. 546 -->
-<!-- entete-page: — 546 — -->
 
 « D’où la nécessité de travailler d’abord au niveau européen, puis peut-être international. Au niveau européen, nous avons franchi un pas considérable le 10 octobre dernier ; cela n’avait rien d’évident puisque les dix pays ont donné leur accord à une extension de l’assiette potentielle de la taxe sur les transactions financières, en particulier en y intégrant les dérivés et les mouvements intraday. » (1)
 
@@ -13378,7 +12833,6 @@ Les conséquences budgétaires potentielles de cette abrogation sont difficiles 
 (1) Voir le compte rendu intégral de la deuxième séance du mercredi 19 octobre 2016.
 
 <!-- p. 547 -->
-<!-- entete-page: — 547 — -->
 
 - dans le cadre de la loi de finances pour 2017, cette extension a été placée en seconde partie de la loi de finances, dont les conséquences budgétaires ne sont pas prises en compte à l’article d’équilibre.
 
@@ -13405,7 +12859,6 @@ Dans le cadre de l’examen de l’article prévoyant cette extension dans le pr
 (1) M. Albéric de Montgolfier, Rapport fait au nom de la commission des finances sur le projet de loi de finances pour 2016, Sénat, session ordinaire 2015-2016, n° 164, 19 novembre 2015.
 
 <!-- p. 548 -->
-<!-- entete-page: — 548 — -->
 
 Selon le Rapporteur général de la commission des finances du Sénat, « confronté aux mêmes difficultés, le Royaume-Uni a récemment mis en place avec succès un dispositif visant à organiser la transmission systématique des données brutes au dépositaire central. Annoncé en novembre 2013, le changement est entré en vigueur en juin 2014. Désormais, les données brutes concernant les achats et les ventes des institutions financières qui recourent à une contrepartie centrale pour effectuer une compensation préalable au règlement sont transmises au dépositaire central ».
 
@@ -13426,7 +12879,6 @@ L’examen du présent article ne peut être l’occasion de présenter l’ense
 M. Vincent Ledoux. Il s’agit de revenir sur la suppression de l’extension de la taxe sur les transactions financières (TTF) aux transactions intra-journalières, dites « intraday ». Il y a un grand débat sur le sujet : cette taxation ne serait pas applicable, pour des raisons juridiques, et nous sommes donc en train de la tuer avant même de l’avoir mise en œuvre. Nous nous privons ainsi de recettes considérables, qui permettraient en particulier de financer l’aide publique au développement (APD) et la lutte contre le réchauffement climatique, alors que le Président de la République a mis l’accent sur ces questions, notamment dans son discours de septembre dernier sur l’Union européenne. Ce serait par ailleurs
 
 <!-- p. 549 -->
-<!-- entete-page: — 549 — -->
 
 ## incohérent avec la proposition de directive européenne visant à l’élargissement de l’assiette de la TTF. Il serait peut-être préférable de s’inspirer du cadre retenu au Royaume-Uni.
 
@@ -13447,7 +12899,6 @@ Depuis l’année dernière, aucun élément nouveau d’appréciation de l’im
 ## J’ai organisé une première table ronde – il y en aura d’autres – entre des opposants à la taxe et les milieux de l’aide au développement afin d’essayer de trouver des voies et moyens d’assurer une convergence : on peut diverger sur
 
 <!-- p. 550 -->
-<!-- entete-page: — 550 — -->
 
 certains principes, mais se retrouver autour d’objectifs tels que l’aide au développement. Essayons de faire un travail intelligent sur le financement de l’aide au développement avec les banques, qui étaient représentées à cette réunion. Certains acteurs ont tenu des propos très positifs en la matière, même si d’autres sont restés sur une position quasiment « syndicale ».
 
@@ -13476,7 +12927,6 @@ Mme Bénédicte Peyrol. À la suite de la table ronde organisée par le Rapporte
 ## La commission rejette ces amendements.
 
 <!-- p. 551 -->
-<!-- entete-page: — 551 — -->
 
 ## Elle est ensuite saisie de l’amendement I-CF330 de M. Fabien Roussel.
 
@@ -13505,7 +12955,6 @@ M. le Rapporteur général. J’allais presque vous dire que l’amendement est 
 Mme Lise Magnier. Il s’agit de compléter la contractualisation qui va être mise en place entre le Gouvernement et les 319 plus grandes collectivités de France, en vue d’une bonne gestion et d’une bonne utilisation des deniers publics. L’amendement vise ainsi à responsabiliser les collectivités en instaurant un système de bonus et de malus, de plus ou moins 4 %, sur l’attribution de la dotation globale de fonctionnement (DGF), en corrélation avec les résultats de gestion des trois années précédentes pour l’ensemble des collectivités. C’est avant tout un amendement d’appel pour la clarification et la simplification nécessaires du calcul et de l’octroi de la DGF, qui sont souvent beaucoup trop flous pour les élus locaux. Si tout le monde doit faire des efforts, l’instauration d’un système de bonus-malus serait une bonne solution.
 
 <!-- p. 552 -->
-<!-- entete-page: — 552 — -->
 
 M. le Rapporteur général. Le choix du Gouvernement et de la majorité consiste plutôt à demander un effort aux collectivités sur le tendanciel de dépenses, et non une réduction, en ciblant l’effort de limitation sur les collectivités les plus importantes que vous évoquiez. J’en reste à cette logique et suis donc défavorable à votre amendement, dont j’ai bien compris qu’il était d’appel.
 
@@ -13528,7 +12977,6 @@ Le présent article ajuste également la base de calcul de la fraction de TVA tr
 Il détermine, enfin, la minoration de certaines compensations d’exonération de fiscalité directe locale, dites « variables d’ajustement », destinée à gager 323 millions d’euros d’augmentation des transferts financiers de l’État aux collectivités territoriales.
 
 <!-- p. 553 -->
-<!-- entete-page: — 553 — -->
 
 #### Dernières modifications législatives intervenues
 
@@ -13557,7 +13005,6 @@ La dotation globale de fonctionnement (DGF), instituée par la loi du 3 janvier 
 2019.
 
 <!-- p. 554 -->
-<!-- entete-page: — 554 — -->
 
 <!-- tableau id=p554-t098 pages=554 -->
 - **Titre** : ÉVOLUTION DU MONTANT DE LA DGF
@@ -13596,7 +13043,6 @@ Le tableau suivant présente l’architecture actuelle de la DGF, dont la derni�
 (1) Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015.
 
 <!-- p. 555 -->
-<!-- entete-page: Dotation de solidarité urbaine -->
 
 2,09 Mds€*
 
@@ -13653,7 +13099,6 @@ Dotation de péréquation 0,19 Md€
 Régions métropolitaines 0,18 Md€
 
 <!-- p. 556 -->
-<!-- entete-page: — 556 — -->
 
 ## b. La dernière réforme de la DGF a finalement été abrogée
 
@@ -13686,7 +13131,6 @@ Régions métropolitaines 0,18 Md€
 (1) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016.
 
 <!-- p. 557 -->
-<!-- entete-page: — 557 — -->
 
 Cette réforme a été abrogée par l’article 138 de la loi de finances pour 2017 (1), lequel a repris plusieurs propositions (2) formulées par une mission d’information commune à l’Assemblée nationale et au Sénat, en juillet 2016, dans l’attente d’une réforme plus globale :
 
@@ -13709,7 +13153,6 @@ Les régions sont désormais les seules compétentes « pour définir et octroye
 (1) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017. (2) Véronique Louwagie et Christine Pires Beaune, Rapport d’information de la commission des finances sur la dotation globale de fonctionnement du bloc communal, Assemblée nationale, XIVe législature, n° 3953, 13 juillet 2016 (lien). (3) Loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République (NOTRe).
 
 <!-- p. 558 -->
-<!-- entete-page: — 558 — -->
 
 Cette modification des possibilités d’intervention des collectivités territoriales ne constitue pas, à strictement parler, un transfert ou une extension de compétence. Néanmoins, afin de conserver le même niveau d’aide aux entreprises, elle implique que les régions augmentent sensiblement leurs dépenses en matière de développement économique. Le besoin de financement a été évalué par l’Association des régions de France, à l’issue d’une négociation avec l’État, à 600 millions d’euros.
 
@@ -13726,7 +13169,6 @@ Les collectivités territoriales concernées se verront notifier un montant corr
 En 2018, les collectivités territoriales concernées percevront un second versement, à condition d’avoir augmenté leurs dépenses au titre du développement économique. Le montant de ce second versement correspondra à l’augmentation des dépenses au-delà du premier versement, dans la limite du montant notifié. L’augmentation des dépenses sera appréciée par rapport à une attestation de l’autorité exécutive, au 31 décembre 2017 et fera éventuellement l’objet d’une régularisation a posteriori. Le tableau suivant indique la simulation de la répartition maximale des crédits du fonds, publiée par le Gouvernement en novembre 2016.
 
 <!-- p. 559 -->
-<!-- entete-page: — 559 — -->
 
 SIMULATION DE LA RÉPARTITION MAXIMALE DU FONDS
 
@@ -13772,7 +13214,6 @@ La fraction de TVA affectée est définie comme le ratio entre ce montant et les
 ## Cette disposition permettra aux régions de bénéficier d’une recette fiscale dynamique qui leur fait défaut aujourd’hui.
 
 <!-- p. 560 -->
-<!-- entete-page: — 560 — -->
 
 <!-- tableau id=p560-t098 pages=560 -->
 - **Titre** : ÉVOLUTION DU PRODUIT NET DE TVA
@@ -13803,7 +13244,6 @@ Lorsque la loi impose aux collectivités une exonération de fiscalité locale, 
 ## Les compensations sont retracées de façon comptable en prélèvements sur recettes, à la différence des dégrèvements, dont les crédits sont inscrits, en seconde partie du projet de loi de finances, sur la mission Remboursements et dégrèvements. À travers un dégrèvement, l’État prend intégralement en charge l’écart entre le produit émis et le produit perçu, et le reverse aux collectivités en année N en principe. Toutefois, certains dégrèvements peuvent être plafonnés.
 
 <!-- p. 561 -->
-<!-- entete-page: — 561 — -->
 
 ## b. La minoration de variables d’ajustement pour respecter l’enveloppe normée définie pour les concours financiers de l’État aux collectivités
 
@@ -13820,7 +13260,6 @@ L’article 33 de la loi de finances pour 2017 précitée a élargi l’assiette
 (1) Loi n° 2007-1822 du 24 décembre 2007 de finances pour 2008. (2) Loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009.
 
 <!-- p. 562 -->
-<!-- entete-page: — 562 — -->
 
 Ces trois nouvelles variables permettent, par l’ampleur de leur assiette, de limiter le taux de minoration, identique pour l’ensemble des variables. Elles sont toutes les trois issues de la réforme de la fiscalité locale et de la suppression de la taxe professionnelle à partir de 2010.
 
@@ -13841,7 +13280,6 @@ La suppression de la taxe professionnelle a été mise en place avec la garantie
 (1) Loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010. (2) Loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012.
 
 <!-- p. 563 -->
-<!-- entete-page: — 563 — -->
 
 En 2015, le montant moyen de DCRTP pour les régions s’élevait à 37,4 millions d’euros. Nul en Île-de-France, il était de 124,6 millions d’euros pour la région Occitanie. Pour les départements, le montant moyen était de 14,5 millions d’euros. Quatre départements ne perçoivent pas de DCRTP : Mayotte, La Réunion, Paris et les Hauts-de-Seine. À l’inverse, le Nord percevait le montant maximal de 72,1 millions d’euros.
 
@@ -13876,7 +13314,6 @@ En 2015, le montant moyen de DCRTP pour les régions s’élevait à 37,4 millio
 Dot² : dotation pour transfert de compensations d’exonérations de fiscalité directe locale. DCRTP : dotation de compensation de la réforme de la taxe professionnelle. AC : allocations de compensation d’exonération de fiscalité directe locale. DUCSTP : dotation unique des compensations spécifiques à la taxe professionnelle. FDPTP : fonds départementaux de péréquation de la taxe professionnelle. Source : ministère des finances.
 
 <!-- p. 564 -->
-<!-- entete-page: — 564 — -->
 
 #### 3. Le cas particulier des exonérations de TFPB pour le secteur du logement social
 
@@ -13897,7 +13334,6 @@ Le projet de loi de programmation des finances publiques pour les années 2018 �
 (1) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017. (2) Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016.
 
 <!-- p. 565 -->
-<!-- entete-page: — 565 — -->
 
 <!-- tableau id=p565-t098 pages=565 -->
 - **Titre** : ÉVOLUTION DES DÉPENSES TOTALES DES COLLECTIVITÉS TERRITORIALES
@@ -13949,7 +13385,6 @@ OBJECTIF D’ÉVOLUTION DU BESOIN DE FINANCEMENT DES COLLECTIVITÉS
 - un mécanisme de correction sera déterminé par la loi et appliqué en cas de constatation d’un écart dans la réalisation de l’effort ;
 
 <!-- p. 566 -->
-<!-- entete-page: — 566 — -->
 
 Enfin, l’article 13 du projet de loi de programmation précité définit une nouvelle trajectoire des concours financiers de l’État aux collectivités territoriales pour la période 2018-2022. Celle-ci rompt avec la trajectoire définie lors de la précédente loi de programmation, dans la mesure où elle prévoit une quasi-stabilisation des concours financiers de l’État sur le quinquennat (+ 0,8 % de 2018 à 2022).
 
@@ -13997,7 +13432,6 @@ La répartition entre les différentes catégories de collectivités est stable 
 (1) Loi de finances n° 2016-1917 du 29 décembre 2016 de finances pour 2017, article 149.
 
 <!-- p. 567 -->
-<!-- entete-page: — 567 — -->
 
 <!-- tableau id=p567-t114 pages=567 -->
 - **Titre** : RÉPARTITION PAR STRATE DÉMOGRAPHIQUE DU CUMUL DES DOTATIONS FORFAITAIRES ET DE PÉRÉQUATION COMMUNALE EN 2017
@@ -14025,7 +13459,6 @@ La répartition entre les différentes catégories de collectivités est stable 
 <!-- /tableau -->
 
 <!-- p. 568 -->
-<!-- entete-page: — 568 — -->
 
 RÉPARTITION DE LA DGF 2017 DES COMMUNES, EN EUROS PAR HABITANT
 
@@ -14036,7 +13469,6 @@ Source : CGET 2016 –  IGN GéoFla. Données DGCL, carte commission des finance
 ## Pour les variables d’ajustement, le taux de compensation, calculé par l’État, dépend de l’année depuis laquelle chacune d’entre elles est minorée.
 
 <!-- p. 569 -->
-<!-- entete-page: — 569 — -->
 
 TAUX DE COMPENSATION PAR L’ÉTAT, SELON LES RÈGLES LÉGALES,
 
@@ -14078,7 +13510,6 @@ TAUX GLOBAL DE COMPENSATION PAR L’ÉTAT ET RESTE À CHARGE
 ## Les alinéas 1 et 2 (I) du présent article évaluent le montant global de la DGF à 27,050 milliards d’euros en 2018. Ce montant correspond à la suppression de la DGF des régions et, pour les autres collectivités, à une hausse de 120 millions d’euros par rapport à 2017.
 
 <!-- p. 570 -->
-<!-- entete-page: — 570 — -->
 
 <!-- tableau id=p570-t135 pages=570 -->
 - **Titre** : ÉVOLUTION DU MONTANT DE LA DGF À PÉRIMÈTRE COURANT
@@ -14114,7 +13545,6 @@ L’évolution du montant de la DGF par rapport au montant voté en loi de finan
 (1) En l’absence de disposition expresse, le montant de la DGF du bloc communal – communes et établissements publics de coopération intercommunale (EPCI) – se déduit par soustraction.
 
 <!-- p. 571 -->
-<!-- entete-page: — 571 — -->
 
 Cette évolution de la DGF s’explique, en deuxième lieu, par une augmentation nette de 95 millions d’euros destinée à financer la moitié de la progression des dotations de péréquation verticale (90 millions d’euros pour les communes et 5 millions d’euros pour les départements). L’autre moitié est financée par l’écrêtement en interne des composantes forfaitaires de la DGF. Son impact est neutre sur le montant de celle-ci.
 
@@ -14131,7 +13561,6 @@ L’article 60 du présent projet de loi de finances, rattaché à la mission RC
 ## Enfin, le montant global de la DGF fait l’objet d’une majoration d’un million d’euros dans le but d’abonder le fonds d’aide pour le relogement d’urgence (FARU), destiné aux communes et aux établissements publics locaux.
 
 <!-- p. 572 -->
-<!-- entete-page: — 572 — -->
 
 <!-- tableau id=p572-t098 pages=572 -->
 - **Titre** : CLÉ DE PASSAGE DE LA DGF 2017 À LA DGF 2018
@@ -14162,7 +13591,6 @@ L’article 60 du présent projet de loi de finances, rattaché à la mission RC
 Il s’agit d’abord de prendre en compte, dans le calcul de la DGF, les zones Natura 2000, au même titre que les zones cœur des parcs nationaux et naturels marins. Dans les deux cas, ces régimes s’imposent aux collectivités, et les contraintes qu’ils impliquent doivent faire l’objet d’une compensation. Aucune bonification financière n’est envisagée pour des dispositifs environnementaux qui relèveraient de l’initiative des collectivités.
 
 <!-- p. 573 -->
-<!-- entete-page: — 573 — -->
 
 Le mode de calcul actuel de la dotation forfaitaire des communes prend en compte une ancienne composante liée aux parcs nationaux et aux parcs naturels marins, pour un montant qui s’élevait à 3,35 millions d’euros en 2014, lorsque cette composante était encore identifiée à part. Ce montant a fait l’objet de revalorisations annuelles depuis 2014. La surface de leurs zones cœur est d’environ 25 600 km². 190 communes étaient concernées en 2014. Les zones Natura 2000 s’étendent aujourd’hui sur 70 000 km² terrestres et 41 400 km² marins (4,3 fois la surface des zones cœur). 13 128 communes sont concernées.
 
@@ -14193,7 +13621,6 @@ La population DGF est définie par l’article L. 2334-2 du code général des c
 ## Il est également souhaitable de prévoir que l’extension du périmètre d’une commune nouvelle donne droit à une nouvelle période de bonification de DGF pour trois ans, la même date limite étant fixée pour la prise en compte des extensions et des créations.
 
 <!-- p. 574 -->
-<!-- entete-page: — 574 — -->
 
 #### B. L’ADAPTATION DE LA BASE DE LA FRACTION DE TVA DES RÉGIONS
 
@@ -14234,7 +13661,6 @@ Les alinéas 3 et 4 suppriment du calcul de ce ratio la prise en compte des 450 
 <!-- /tableau -->
 
 <!-- p. 575 -->
-<!-- entete-page: — 575 — -->
 
 <!-- tableau id=p575-t098 pages=575 -->
 - **Titre** : CALCUL DU RATIO (DROIT PROPOSÉ)
@@ -14263,7 +13689,6 @@ Le 2° du II du présent article (alinéa 5) modifie en conséquence la règle d
 L’article 149 de la loi de finances pour 2017 prévoit enfin une clause plancher : si le produit de TVA affecté annuellement à chaque région, au Département de Mayotte, aux collectivités territoriales de Guyane et de Martinique et à la collectivité territoriale de Corse est inférieur au montant de DGF (et de dotation générale de décentralisation pour la Corse), la différence fait l’objet d’une attribution à due concurrence d’une part du produit de la TVA revenant à l’État. Compte tenu de son caractère exceptionnel, le montant du fonds n’est pas pris en compte pour le calcul de ce plancher. Ces dispositions ne sont pas modifiées par le présent article.
 
 <!-- p. 576 -->
-<!-- entete-page: — 576 — -->
 
 #### C. L’ÉLARGISSEMENT DE LA LISTE DES VARIABLES D’AJUSTEMENT
 
@@ -14292,7 +13717,6 @@ S’agissant des évolutions de la mission RCT, elles résultent pour 72,3 milli
 Enfin, l’évolution des compensations d’exonération de fiscalité locale, en baisse de 35 millions d’euros, résulte de la prorogation et de l’élargissement de l’exonération de TH pour les personnes à revenus modestes (compensation en 2018 de l’exonération en 2017) prévue par l’article 75 de la loi de finances pour 2016 précitée. Pour maintenir les droits acquis des personnes exonérées en 2013, les seuils de RFR conditionnant l’exonération de TH et de TFPB ont été rehaussés pour ces seuls redevables, pour porter le seuil correspondant à une part au niveau d’une part et demie. D’autre part, les contribuables ayant perdu le bénéfice de l’exonération de TH prévue en faveur des personnes aux revenus modestes de plus de soixante ans, veufs ou veuves, ou titulaires de l’allocation aux adultes handicapés (AAH), peuvent conserver pendant deux ans le bénéfice de cette exonération. À l’issue de cette période de deux ans, la valeur locative utilisée pour établir la taxe foncière et la TH est réduite de deux tiers l’année suivante et d’un tiers l’année d’après. Le calendrier d’application de l’article 75 justifie que le montant de la compensation diminue en 2018 par rapport à 2017.
 
 <!-- p. 577 -->
-<!-- entete-page: — 577 — -->
 
 Enfin, on peut noter que l’évolution du fonds de compensation pour la valeur ajoutée (FCTVA) (+ 88 millions d’euros) et le gain résultant pour les régions du transfert d’une fraction du produit de TVA ne sont pas gagés par la minoration des variables d’ajustement. Ils sont pris en compte dans le plafond de l’enveloppe normée fixé à 48,11 milliards d’euros par l’article 13 du projet de loi de programmation des finances publiques pour les années 2018 à 2022.
 
@@ -14406,7 +13830,6 @@ Compte tenu des plafonds fixés à compter de 2019, la hausse des crédits de pa
 - 582
 
 <!-- p. 583 -->
-<!-- entete-page: — 583 — -->
 
 ## b. L’élargissement de la liste à la DCRTP du bloc communal
 
@@ -14443,7 +13866,6 @@ Le P du III (alinéas 44 à 48) du présent article prévoit l’application de 
 <!-- /tableau -->
 
 <!-- p. 584 -->
-<!-- entete-page: — 584 — -->
 
 <!-- tableau id=p584-t098 pages=584 -->
 - **Titre** : COMMUNES PERCEVANT PLUS D’UN MILLION D’EUROS DE DCRTP EN 2017
@@ -14494,7 +13916,6 @@ Le P du III (alinéas 44 à 48) du présent article prévoit l’application de 
 ## Mesuré en euros par habitant (population INSEE), l’impact est naturellement différent et fait apparaître un impact relativement plus important hors Île-de-France, comme l’illustre le tableau suivant.
 
 <!-- p. 585 -->
-<!-- entete-page: — 585 — -->
 
 LISTE DES DIX COMMUNES DONT LE MONTANT DE DCRTP
 
@@ -14525,7 +13946,6 @@ DCRTP 2017 DES COMMUNES, EN EUROS
 © CGET 2017 –  IGN GéoFla. Données DGFiP, carte commission des finances.
 
 <!-- p. 586 -->
-<!-- entete-page: — 586 — -->
 
 #### 3. Les taux de minoration
 
@@ -14565,7 +13985,6 @@ Globalement, ce taux est calculé de telle sorte que le montant total à verser 
 L’impact du présent article est neutre à l’échelle de l’ensemble des administrations publiques, à l’exception un surcoût d’un million d’euros au titre de la hausse de la DGF qui permettra d’abonder le fonds d’aide pour le relogement d’urgence (FARU).
 
 <!-- p. 587 -->
-<!-- entete-page: — 587 — -->
 
 Toutefois, cet article organise le transfert de 465 millions d’euros des régions vers l’État au titre du nouveau mode de calcul de la fraction de TVA et de 323 millions d’euros des collectivités, dont 274 millions d’euros du bloc communal, vers l’État, à travers le mécanisme de la minoration des variables d’ajustement. Enfin, la moitié de la hausse de la péréquation au sein de la DGF, à hauteur de 95 millions d’euros, est compensée par la baisse d’autres composantes de la DGF.
 
@@ -14600,7 +14019,6 @@ IMPACT DE LA MINORATION DES VARIABLES D’AJUSTEMENT DANS LES RECETTES
 Toutefois, à la différence de la CRFP, qui minorait dans les mêmes proportions les recettes réelles de fonctionnement des collectivités d’un même échelon, le mécanisme des variables d’ajustement touche par construction certaines catégories de collectivités plus que d’autres, collectivités comptant des QPV, une proportion importante de logements sociaux, des ménages aux revenus modestes, ou dans le cas de la DCRTP, des communes et EPCI qui ont perdu à la suppression de la taxe professionnelle.
 
 <!-- p. 588 -->
-<!-- entete-page: — 588 — -->
 
 ÉVOLUTION DES VARIABLES D’AJUSTEMENT
 
@@ -14637,7 +14055,6 @@ Toutefois, à la différence de la CRFP, qui minorait dans les mêmes proportion
 Dot² : dotation pour transfert de compensations d’exonérations de fiscalité directe locale. DCRTP : dotation de compensation de la réforme de la taxe professionnelle. AC : allocations de compensation d’exonération de fiscalité directe locale. DUCSTP : dotation unique des compensations spécifiques à la taxe professionnelle. FDPTP : fonds départementaux de péréquation de la taxe professionnelle. Source : ministère des finances, commission des finances.
 
 <!-- p. 589 -->
-<!-- entete-page: — 589 — -->
 
 Compte tenu du mécanisme de plafonnement des concours financiers proposé par l’article 13 du projet de loi de programmation des finances publiques pour les années 2018 à 2022, le Rapporteur général estime que le mécanisme des variables d’ajustement devrait être intégré aux réflexions de la Conférence nationale des territoires sur la refonte de la fiscalité locale.
 
@@ -14654,7 +14071,6 @@ M. François Pupponi. Avec l’amendement I-CF421, nous demandons le doublement 
 La situation devient catastrophique. Or il n’y a pas de secret : si l’on arrête l’évolution de la péréquation et la politique de la ville dans les quartiers, si la République recule, des réseaux qui sont ses ennemis prendront la place. Ce qui se joue va bien au-delà des questions de dotation.
 
 <!-- p. 590 -->
-<!-- entete-page: — 590 — -->
 
 L’amendement I-CF431 concerne plus spécifiquement les recettes de la collectivité unique de Corse, qui sera créée au 1er janvier 2018. J’ai été le rapporteur du projet de loi de ratification des ordonnances du 21 novembre 2016 relatives à la Corse, fixant les règles qui lui sont applicables : il était prévu que l’on détermine en loi de finances les recettes de cette collectivité unique, mais le dispositif n’est malheureusement pas tout à fait abouti. L’amendement propose ainsi une prime à la fusion. C’est un sujet sur lequel nous reviendrons ensuite à l’occasion d’autres amendements, afin de préciser les recettes de la nouvelle collectivité.
 
@@ -14667,7 +14083,6 @@ M. le Rapporteur général. Il est question de baisse de la DGF en 2018, mais c�
 Je préférerais que l’on revienne en séance publique sur d’autres questions plus spécifiques, notamment la solidarité urbaine, en présence du ministre. Je souligne néanmoins que la péréquation bénéficiait à des collectivités concernées par la CRFP, c’est-à-dire qui voyaient leurs dotations diminuer. Nous ne sommes donc pas tout à fait dans la même logique. Nous aurons aussi l’occasion de revenir en séance sur la problématique liée à la Corse : il y aura d’ici là différentes réunions et des arbitrages. Nous n’avons pas encore toutes les informations qu’il appartient au Gouvernement de nous donner. La DCRTP constitue aussi un vrai sujet, sur lequel l’amendement devrait plutôt être déposé en séance pour que nous puissions avoir des réponses précises. De manière générale, les évolutions pénalisent les secteurs ou les vallées qui ont connu une désindustrialisation, souvent sans aucun pôle ou zone de reconversion, ce qui n’est pas négligeable.
 
 <!-- p. 591 -->
-<!-- entete-page: — 591 — -->
 
 À ce stade, je vous propose de retirer ces amendements, sans quoi je donnerai un avis défavorable. Le plus efficace serait d’avoir en séance une discussion précise. Je répète aussi que le budget 2018 est le plus favorable aux collectivités locales que l’on ait connu depuis longtemps.
 
@@ -14686,7 +14101,6 @@ Mme Christine Pires Beaune. Cet article concerne la principale dotation de l’�
 Si la DGF reste stable en 2018, remarquons quand même que les allocations compensatrices sont, elles, en baisse. Cela se voit moins, mais c’est tout de même de l’argent en moins pour les collectivités – et les montants sont substantiels. Ce sont les collectivités les plus défavorisées qui en pâtiront, car ce sont elles qui perçoivent ces allocations.
 
 <!-- p. 592 -->
-<!-- entete-page: — 592 — -->
 
 Il y a tout de même un scandale, auquel nous devrions trouver une solution. Le financement de la péréquation se fait de deux manières : pour moitié au sein de l’enveloppe normée et grâce à des variables d’ajustement par des minorations d’allocation. Le problème est que les communes qui, aujourd’hui, ne perçoivent pas de DGF sont évidemment les plus favorisées : elles ne participent pas du tout au financement de la péréquation.
 
@@ -14703,7 +14117,6 @@ Le premier problème est la stabilité et la visibilité. Vous l’avez dit, mon
 M. François Pupponi. Manifestement, j’ai été mal compris ; je précise donc mon propos. Ce qui s’arrête, c’est la péréquation horizontale. Le FPIC et le FSRIF n’augmenteront pas, pour la première fois depuis dix ans. Le FSRIF permet à des communes pauvres d’Île-de-France de bénéficier de recettes de communes riches d’Île-de-France. Voyez les chiffres : il n’augmente pas, pour la première fois depuis dix ans. Quant au FPIC, son montant devait passer à 1,3 milliard d’euros, il sera figé à 1 milliard. Les années antérieures, il augmentait moins qu’il n’aurait dû, mais il augmentait. Pour votre part, chers collègues de la majorité, vous retirez du texte la référence qui aurait fait progresser le montant jusqu’à 1,3 milliard. C’est un choix politique : la péréquation horizontale s’arrête. Quant à la péréquation verticale, elle progresse bien moins qu’elle n’aurait dû ; c’est aussi un choix politique. Il est vrai que vous ne réduisez pas les dotations, et nous le saluons. Cependant, quand on demande dans le même temps aux communes de faire 13 milliards d’euros d’économies, le résultat est le même. Elles devront faire des efforts, comme si les dotations avaient été réduites de 13 milliards d’euros. Et demandez donc aux communes les plus pauvres, qui ne dépensent plus que ce qu’il est indispensable de dépenser pour leur population, de réduire encore leurs dépenses : ce n’est pas raisonnable ! Je pose donc la question depuis quinze jours : cette baisse de 13 milliards d’euros sera-t-elle péréquée, ou bien demandera-t-on le même effort à Clichy-sous-Bois et à Neuilly-sur-Seine ? J’attends la réponse.
 
 <!-- p. 593 -->
-<!-- entete-page: — 593 — -->
 
 Par ailleurs, nous n’avons toujours pas le rapport que la loi impose au Gouvernement de remettre sur la non-compensation d’un certain nombre de mesures affectant les impôts locaux. Quand va-t-il donc respecter la loi et assurer la transparence pour que l’on sache à quelle hauteur les territoires sont affectés ? Sans ces informations, nous n’avons pas les vrais chiffres ! Monsieur le Rapporteur général, vous pouvez faire pression sur le Gouvernement pour qu’enfin il respecte la loi et nous donne ces chiffres.
 
@@ -14716,7 +14129,6 @@ Par ailleurs, nous n’avons toujours pas le rapport que la loi impose au Gouver
 Voyons tout cela en séance car, effectivement, certaines réponses doivent être apportées par le Gouvernement. Vous avez récemment entendu le ministre Gérald Darmanin parler de la sortie du Fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) de l’enveloppe normée ; en fait, c’est le plafond qui a été remonté. Il est vrai que l’architecture de l’ensemble tient largement à la façon dont sont traitées les problématiques de TVA dans le cadre des réaffectations aux dotations aux collectivités locales. J’attends donc ce qui va être proposé par le ministre. Je ne vous cache pas que c’est le sujet abordé par l’amendement I-CF396 de Mme Véronique Louwagie qui me préoccupe le plus, car il concerne vraiment des territoires fragilisés qui n’ont jamais reçu la moindre aide. Ce n’est pas tout à fait le cas des autres territoires que vous citiez, chers collègues.
 
 <!-- p. 594 -->
-<!-- entete-page: — 594 — -->
 
 Quant aux rapports obligatoires, nous ne parvenions pas non plus à les obtenir au cours de la précédente législature. Christine Pires Beaune en sait quelque chose, puisque nous réclamions tous deux des éléments précis sans les obtenir. Elle avait même dû recourir, avec Véronique Louwagie, à un cabinet privé pour un travail de prospective car nous ne parvenions pas à obtenir de chiffres précis de la part d’un certain nombre de services de l’État. Je m’emploie à ce qu’ils les donnent, sans prétendre que je réussirai. En tout cas, j’exercerai mes prérogatives de Rapporteur général, y compris en me déplaçant dans un certain nombre de services pour les obtenir. J’estime que les droits du Parlement doivent être respectés, par le Gouvernement mais aussi par un certain nombre d’administrations centrales.
 
@@ -14729,7 +14141,6 @@ M. Jean-René Cazeneuve. Cher collègue Pupponi, vous savez très bien quel est 
 Ensuite, ce montant de 13 milliards d’euros n’est pas celui d’une baisse, c’est une moindre hausse, contenue dans la limite de 1,2 %, des dépenses de fonctionnement. Est-ce raisonnable ? J’ai sous les yeux un document du Centre national de la fonction publique territoriale selon lequel, l’an dernier, 51 % des collectivités territoriales ont vu leurs dépenses de ressources humaines stagner. Contenir la progression annuelle des dépenses de fonctionnement dans la limite de 1,2 % n’est donc pas un effort extraordinaire : cela correspond à la tendance actuelle.
 
 <!-- p. 595 -->
-<!-- entete-page: — 595 — -->
 
 Mme Émilie Bonnivard. Quatre départements en France sont contributeurs nets au FPIC : Savoie, Haute-Savoie, Haut-Rhin, Bas-Rhin. En Savoie, certaines communes rurales de montagne qui ne sont pas supports de station contribuent à cet effort de solidarité, et c’est parfois difficile. Quant à l’ajout de la DCRTP aux variables d’ajustement, avec une minoration de 18 % cette année, elle représente dès cette année, pour la Savoie, une perte de 3,5 millions d’euros, sur un total de 20,9 millions d’euros.
 
@@ -14748,7 +14159,6 @@ Mme Stella Dupont. En fait de nécessaire solidarité territoriale, les fonds de
 ## Puis elle examine les amendements identiques I-CF58 de Mme Émilie Bonnivard, I-CF111 de Mme Véronique Louwagie et I-CF362 de M. Philippe Vigier.
 
 <!-- p. 596 -->
-<!-- entete-page: — 596 — -->
 
 Mme Émilie Bonnivard. L’amendement I-CF58 vise à réintroduire au sein de l’assiette de TVA allouée aux régions le montant de 450 millions d’euros du fonds de soutien au développement économique. En Auvergne-Rhône-Alpes, nous perdons un budget de 63 millions d’euros exclusivement dédié aux entreprises.
 
@@ -14765,7 +14175,6 @@ Puis elle se saisit de l’amendement I-CF434 de M. François Pupponi, des amend
 M. François Pupponi. Il s’agit des recettes de la nouvelle collectivité unique de Corse. Visiblement, un certain nombre de points ont été oubliés dans ce projet de loi de finances, qui pose des problèmes de droit et des problèmes rédactionnels. Aux termes de l’article 149 de la loi de finances pour 2017, la substitution d’une fraction du produit de la TVA aux dotations forfaitaires et dotations de péréquation devait également concerner la dotation générale de décentralisation (DGD). Or la DGD de Corse est composée de la DGD de droit commun et de la dotation de continuité territoriale. Une mésinterprétation de cet article est possible. Nous proposons donc, par l’amendement I-CF424, de bien spécifier qu’il faut entendre par DGD les deux fractions que je viens d’évoquer. Relisons l’article L. 4425-4 du code général des collectivités territoriales : « L’État verse à la collectivité territoriale de Corse un concours individualisé au sein de la dotation générale de décentralisation de la collectivité territoriale de Corse, intitulé : “dotation de continuité territoriale”, dont le montant évolue comme la dotation globale de fonctionnement. »
 
 <!-- p. 597 -->
-<!-- entete-page: — 597 — -->
 
 Plus généralement, donc, quelles seront les recettes de la nouvelle collectivité l’an prochain ? Il doit y avoir la DGD dans son ensemble, l’équivalent en produit de TVA des droits sur le tabac et les dotations de péréquation des deux départements.
 
@@ -14782,7 +14191,6 @@ De même, la prise en compte des droits sur le tabac n’est pas un cadeau. La p
 M. le Rapporteur général. Tout le dispositif que vous proposez, chers collègues, repose sur une multiplication par 3,5 de l’assiette de la TVA pour la Corse, ce qui est tout de même une difficulté. Cela étant, je comprends les problèmes spécifiquement posés par l’instauration de cette collectivité territoriale unique qui ne retrouve pas des moyens au moins égaux à ceux des anciennes collectivités. Le ministre fera un certain nombre d’annonces dans l’hémicycle, notamment pour régler le problème juridique de la continuité territoriale, ce qui s’impose en premier lieu. Des problèmes de péréquation seront également traités ensuite.
 
 <!-- p. 598 -->
-<!-- entete-page: — 598 — -->
 
 En attendant, je ne puis donner d’avis favorable à aucun de ces amendements. Je vous renvoie à ce qui sera dit en séance pour régler les problèmes financiers posés par la création de cette collectivité. Pour ma part, je n’ai pas l’intégralité des réponses que le Gouvernement est le seul à pouvoir faire sur la problématique corse, parfois au-delà des seules questions financières.
 
@@ -14805,7 +14213,6 @@ M. Michel Castellani. Nous prenons acte de ce qui a été décidé en commission
 M. le Rapporteur général. Comme je l’ai indiqué, c’est un sujet auquel je suis plus que sensible. Nous aurons à en discuter en séance pour trouver une solution à ce problème réel. Je demande le retrait de l’amendement, pour une discussion en séance.
 
 <!-- p. 599 -->
-<!-- entete-page: — 599 — -->
 
 ## La commission rejette cet amendement.
 
@@ -14834,7 +14241,6 @@ M. Michel Castellani. La loi relative à la transition énergétique pour la cro
 ## * * *
 
 <!-- p. 600 -->
-<!-- entete-page: — 600 — -->
 
 ## Article 17 Compensation des transferts de compétences aux régions et aux départements par attribution d’une part du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE)
 
@@ -14867,7 +14273,6 @@ La fraction de TICPE « Mayotte (départementalisation) » a été modifiée par
 Cet article a été adopté par la commission sans modification. (1) Les appellations de ces fractions de TICPE ne résultent pas d’une disposition législative mais de l’annexe au projet de loi de finances Transferts financiers de l’État aux collectivités territoriales.
 
 <!-- p. 601 -->
-<!-- entete-page: — 601 — -->
 
 Le présent article actualise les modalités de détermination de la part du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) transférée aux collectivités territoriales en compensation de transferts de compétences.
 
@@ -14890,7 +14295,6 @@ Par ailleurs, l’article L. 1614-2 du code général des collectivités territo
 Denis et autres [Concours de l’État au financement par les départements du RMI, du RMA et du RSA].
 
 <!-- p. 602 -->
-<!-- entete-page: — 602 — -->
 
 #### B. LES FRACTIONS DE TICPE TRANSFÉRÉES AUX COLLECTIVITÉS TERRITORIALES
 
@@ -14924,7 +14328,6 @@ L’essentiel du transfert de cette fiscalité est justifié par la compensation
 ## Les collectivités territoriales perçoivent plus d’un tiers du rendement global de la TICPE.
 
 <!-- p. 603 -->
-<!-- entete-page: — 603 — -->
 
 <!-- tableau id=p603-t088 pages=603 -->
 - **Titre** : AFFECTATION DE LA TICPE 2016-2018
@@ -14974,7 +14377,6 @@ LES DIFFÉRENTES FRACTIONS DE TICPE TRANSFÉRÉES AUX COLLECTIVITÉS
 <!-- /tableau -->
 
 <!-- p. 604 -->
-<!-- entete-page: — 604 — -->
 
 ## Sont examinées ci-après les seules dispositions qui font l’objet de modifications prévues par le présent article.
 
@@ -15005,7 +14407,6 @@ Initialement, l’article 39 de la loi de finances pour 2012 prévoyait une four
 (1) Loi organique n° 2009-969 du 3 août 2009 relative à l’évolution institutionnelle de la Nouvelle-Calédonie et à la départementalisation de Mayotte ; loi n° 2010-1487 du 7 décembre 2010 relative au Département de Mayotte. (2) Loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012. (3) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016.
 
 <!-- p. 605 -->
-<!-- entete-page: — 605 — -->
 
 <!-- tableau id=p605-t087 pages=605 -->
 - **Titre** : FRACTION DE TARIF DE TICPE « MAYOTTE (DÉPARTEMENTALISATION) »
@@ -15034,7 +14435,6 @@ La ressource régionale pour l’apprentissage comprend une part fixe détermin�
 (1) Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015. (2) Loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013. (3) Loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale. (4) Loi n° 2014-891 du 8 août 2014 de finances rectificative pour 2014.
 
 <!-- p. 606 -->
-<!-- entete-page: — 606 — -->
 
 ## ii. La part de TICPE dans la ressource régionale pour l’apprentissage
 
@@ -15065,7 +14465,6 @@ Le II de l’article 91 de la loi MAPTAM a prévu la compensation financière du
 La fraction de TICPE transférée est calculée à partir des quantités de carburants vendues sur le territoire national au titre de l’année s’achevant le (1) Loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM). (2) Loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République (NOTRe).
 
 <!-- p. 607 -->
-<!-- entete-page: — 607 — -->
 
 ## 31 décembre précédant le transfert, de manière à obtenir in fine un produit égal au droit à compensation.
 
@@ -15098,7 +14497,6 @@ Le I du présent article modifie l’article 39 de la loi de finances pour 2012 
 ## Le IV du présent article prévoit un rattrapage de compensation pour le service de protection maternelle infantile du Département de Mayotte sur la période 2009-2017.
 
 <!-- p. 608 -->
-<!-- entete-page: — 608 — -->
 
 #### 1. Le montant de la compensation au titre du service de protection maternelle infantile
 
@@ -15130,7 +14528,6 @@ L’article 120 de la loi du 8 août 2016 relative au travail (2) prévoit l’a
 (1) Article 2 de l’ordonnance n° 2008-859 relative à l’extension et à l’adaptation outre-mer de diverses mesures bénéficiant aux personnes handicapés et en matière d’action sociale et médico-sociale. (2) Loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels.
 
 <!-- p. 609 -->
-<!-- entete-page: — 609 — -->
 
 ## Selon les renseignements recueillis par le Rapporteur général auprès du Gouvernement, aucun autre transfert de compétences n’est prévu à ce stade pour les années à venir concernant le Département de Mayotte.
 
@@ -15172,7 +14569,6 @@ PRODUIT DE LA FRACTION DE TICPE « RÉFORME DU FINANCEMENT
 Il actualise les modalités de calcul de la part du produit de TICPE transférée aux régions, à la collectivité territoriale de Corse, au Département de Mayotte et à certaines collectivités d’outre-mer en compensation des transferts de compétences résultant des lois MAPTAM et NOTRe précitées.
 
 <!-- p. 610 -->
-<!-- entete-page: — 610 — -->
 
 ## Cette actualisation est justifiée par l’entrée en vigueur du code du travail sur les territoires du Département de Mayotte (1) et de certaines collectivités d’outre-mer (Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon) (2).
 
@@ -15221,7 +14617,6 @@ TABLEAU DE RÉPARTITION DE LA FRACTION DE TICPE
 (1) Article 120 de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels. (2) Article 74 de la loi n° 2017-256 du 28 février 2017 de programmation relative à l’égalité réelle outre-mer et portant autres dispositions en matière sociale et économique.
 
 <!-- p. 611 -->
-<!-- entete-page: — 611 — -->
 
 <!-- tableau id=p611-t071 pages=611 -->
 | Régions | Pourcentage |
@@ -15256,7 +14651,6 @@ Le montant des PSR est évalué chaque année en loi de finances, conformément 
 La commission a adopté cet article sans modification.
 
 <!-- p. 612 -->
-<!-- entete-page: — 612 — -->
 
 #### I. L’ARCHITECTURE DES PRÉLÈVEMENTS SUR RECETTES (PSR) N’EST MODIFIÉE QU’À LA MARGE
 
@@ -15302,7 +14696,6 @@ Ces montants se comprennent à la lecture de l’article 13 du projet de loi de 
 - le produit de l’affectation de la TVA aux régions, au Département de Mayotte et aux collectivités territoriales de Corse, de Martinique et de Guyane.
 
 <!-- p. 613 -->
-<!-- entete-page: — 613 — -->
 
 PLAFOND PROPOSÉ POUR LES CONCOURS FINANCIERS DE L’ÉTAT
 
@@ -15334,7 +14727,6 @@ En Guadeloupe, en Martinique et à La Réunion, la DGG est répartie entre les s
 (1) Loi n° 2004-639 du 2 juillet 2004 relative à l’octroi de mer.
 
 <!-- p. 614 -->
-<!-- entete-page: — 614 — -->
 
 L’article 141 de la loi du 28 février 2017 de programmation relative à l’égalité réelle outre-mer (1) a prévu la suppression progressive de la part de DGG de la collectivité territoriale de Guyane. Les montants rétrocédés seront, dès cette année, de 9 millions d’euros puis de 18 millions d’euros en 2018 et de 27 millions d’euros en 2019. L’article 141 précité a institué un prélèvement sur les recettes de l’État compensant les pertes de recettes en résultant, pour la collectivité territoriale de Guyane. Selon cet article, le montant de ce prélèvement est égal à 18 millions d’euros en 2018.
 
@@ -15368,7 +14760,6 @@ Conformément à l’article 34 de la LOLF, la première partie de la loi de fin
 (1) Loi n° 2017-256 du 28 février 2017 de programmation relative à l’égalité réelle outre-mer et portant autres dispositions en matière sociale et économique.
 
 <!-- p. 615 -->
-<!-- entete-page: — 615 — -->
 
 <!-- tableau id=p615-t071 pages=615 -->
 | Prélèvement sur recettes | Montant LFI 2017 | Montant PLF 2018 | Évolution 2017/2018 |
@@ -15394,7 +14785,6 @@ Conformément à l’article 34 de la LOLF, la première partie de la loi de fin
 Le montant de la DGF et celui des variables d’ajustement, ainsi que le calcul de la fraction de TVA transférée aux régions résultent des dispositions de l’article 16 du présent projet de loi de finances, au commentaire duquel il est renvoyé pour plus de précisions.
 
 <!-- p. 616 -->
-<!-- entete-page: — 616 — -->
 
 AUTRES ARTICLES DU PRÉSENT PLF RELATIFS AUX PSR AU PROFIT
 
@@ -15428,7 +14818,6 @@ Les dotations de compensation d’exonération de fiscalité directe locale, ou 
 (1) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
 <!-- p. 617 -->
-<!-- entete-page: — 617 — -->
 
 #### 3. Le fonds de compensation pour la valeur ajoutée (FCTVA)
 
@@ -15460,7 +14849,6 @@ Dans cette perspective, l’article 58 du présent projet de loi de finances pr�
 - subventions au profit de la société du Canal Seine-Nord-Europe.
 
 <!-- p. 618 -->
-<!-- entete-page: — 618 — -->
 
 L’article 58 précité renvoie à un décret en Conseil d’État la détermination des règles d’éligibilité au FCTVA et la procédure d’automatisation des attributions. Les comptes en totalité éligibles au FCTVA étant très minoritaires, la reconstitution exacte du champ actuel du FCTVA aurait impliqué de créer plus d’une centaine de subdivisions de comptes.
 
@@ -15483,7 +14871,6 @@ Des simulations ont été réalisées sur une l’assiette élargie à tous les 
 ## Elle adopte ensuite l’article 18 sans modification.
 
 <!-- p. 619 -->
-<!-- entete-page: — 619 — -->
 
 ## * * *
 
@@ -15518,7 +14905,6 @@ Le présent article prévoit :
 - relevant de 20 millions d’euros la dotation des fonds de péréquation et de modernisation, de rationalisation et de solidarité financière au sein du réseau des chambres de commerce et d’industrie (CCI);
 
 <!-- p. 620 -->
-<!-- entete-page: — 620 — -->
 
 Un amendement à l’initiative de M. Cazeneuve (REM), avec l’avis de sagesse du Rapporteur général, modifiant le critère d’éligibilité du fonds de péréquation, pour la part réservée aux chambres de commerce et d’industrie dont le périmètre comprend des communes classées en zone de revitalisation rurale (ZRR).
 
@@ -15545,7 +14931,6 @@ Ainsi, il fixe des plafonds à l’affectation de ressources fiscales aux organi
 ## − « que, lorsque l’imposition concernée a été établie au profit de l’État, ce soit une loi de finances qui procède à cette affectation ;
 
 <!-- p. 621 -->
-<!-- entete-page: — 621 — -->
 
 ## − « et qu’enfin le projet de loi de finances de l’année soit accompagné d’une annexe explicative concernant la liste et l’évaluation de ces impositions » (1).
 
@@ -15578,7 +14963,6 @@ Le produit des impositions affectées à des personnes morales autres que l’É
 (1) Conseil constitutionnel, décision n° 2001-448 DC du 25 juillet 2001, Loi organique relative aux lois de finances. (2) Conseil des prélèvements obligatoires, La fiscalité affectée : constats, enjeux et réformes, juillet 2013. (3) Rapport précité, pages 64, 65 et 67.
 
 <!-- p. 622 -->
-<!-- entete-page: — 622 — -->
 
 <!-- tableau id=p622-t071 pages=622 -->
 | Description | Exécution 2012 | Exécution 2013 | Exécution 2014 | Exécution 2015 | Exécution 2016 | Prévision 2017 | Prévision 2018 |
@@ -15616,7 +15000,6 @@ Les ressources affectées ne relevant ni de la sécurité sociale ni des collect
 (1) Cf. le commentaire de l’article 26 du présent rapport général.
 
 <!-- p. 623 -->
-<!-- entete-page: — 623 — -->
 
 <!-- tableau id=p623-t071 pages=623 -->
 | Description | Exécution 2012 | Exécution 2013 | Exécution 2014 | Exécution 2015 | Exécution 2016 | Prévision 2017 | Prévision 2018 |
@@ -15655,7 +15038,6 @@ Les ressources affectées ne relevant ni de la sécurité sociale ni des collect
 (1) Loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012.
 
 <!-- p. 624 -->
-<!-- entete-page: — 624 — -->
 
 ## − les plafonds sont mentionnés par ressource affectée, avec mention de la personne affectataire, dans un tableau unique, prévu en l’espèce à l’article 46 de la loi de finances pour 2012.
 
@@ -15688,7 +15070,6 @@ Néanmoins, le périmètre du plafonnement des taxes affectées s’est sensible
 <!-- /tableau -->
 
 <!-- p. 625 -->
-<!-- entete-page: — 625 — -->
 
 Toutefois, la portée du plafonnement reste limitée en termes de périmètre (9 milliards d’euros sur 24 milliards d’euros de taxes affectées hors secteurs social et local) et d’objectif de baisse des recettes affectées (un certain nombre de plafonds sont fixés à un niveau supérieur au rendement desdites taxes).
 
@@ -15711,7 +15092,6 @@ Cette intégration des taxes affectées plafonnées dans le champ des normes de 
 2019, article 8.
 
 <!-- p. 626 -->
-<!-- entete-page: — 626 — -->
 
 ## ii. Les conditions de recours aux taxes affectées et le principe de leur plafonnement
 
@@ -15738,7 +15118,6 @@ Les lois de programmation des finances publiques de 2012 et de 2014 avaient éga
 2014 à 2019, article 15.
 
 <!-- p. 627 -->
-<!-- entete-page: — 627 — -->
 
 DIFFÉRENCE ENTRE L’OBJECTIF ET LA RÉDUCTION ANNUELLE
 
@@ -15773,7 +15152,6 @@ Ces différentes dispositions n’ont pas été appliquées par le précédent G
 ## Le présent article vise à intégrer trois taxes au plafonnement prévu à l’article 46 de la loi de finances pour 2012, à compter du 1er janvier 2018.
 
 <!-- p. 628 -->
-<!-- entete-page: — 628 — -->
 
 <!-- tableau id=p628-t098 pages=628 -->
 - **Titre** : NOUVEAUX PLAFONNEMENTS DE TAXES AFFECTÉES
@@ -15807,7 +15185,6 @@ Ces dispositions visent à revenir sur les effets non anticipés de l’harmonis
 (1) Loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels. (2) Loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013, article 39. (3) Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015, article 31.
 
 <!-- p. 629 -->
-<!-- entete-page: — 629 — -->
 
 ## Toutefois, l’article 41 de la loi du 8 août 2016 a pour effet non anticipé de supprimer les deux plafonds d’affectation, à compter du 1er janvier 2018.
 
@@ -15830,7 +15207,6 @@ Par conséquent, le présent article vise à rétablir le plafonnement d’affec
 2019, article 16, III.
 
 <!-- p. 630 -->
-<!-- entete-page: — 630 — -->
 
 Selon le tome I de l’annexe Évaluations des voies et moyens du présent projet de loi de finances, le rendement prévisionnel en 2018 des CFP affectées aux chambres de métiers et d’artisanat (conseils de formation), pour la part qui ne relève pas du régime micro-social, devrait correspondre au niveau de plafond, soit 39,869 millions d’euros. En revanche, le rendement des contributions affectées au FAFCEA, pour la part qui ne relève pas du régime micro-social, devrait s’élever à 60,8 millions d’euros, soit un reversement au budget général de l’État de 6,8 millions d’euros conformément au plafond prévu par le présent projet de loi (1).
 
@@ -15853,7 +15229,6 @@ Au 31 décembre 2015, le solde du fonds de prévention des risques naturels maje
 Gouvernement, qui indique une diminution globale de 302 millions d’euros du plafonnement des taxes affectées, décomposée en une baisse des plafonds existants de 632 millions d’euros et une hausse de plafonds de 330 millions d’euros. Toutefois, cette décomposition n’est pas explicitée.
 
 <!-- p. 631 -->
-<!-- entete-page: — 631 — -->
 
 #### 1. Les diminutions de plafond
 
@@ -15884,7 +15259,6 @@ Gouvernement, qui indique une diminution globale de 302 millions d’euros du pl
 <!-- /tableau -->
 
 <!-- p. 632 -->
-<!-- entete-page: — 632 — -->
 
 <!-- tableau id=p632-t071 pages=632 -->
 | Imposition ou ressource affectée Articles 1607 ter du CGI et L. 321-1 du code de l’urbanisme | Personne affectataire Établissement public foncier de Provence-Alpes-Côte d’Azur | Plafond 2017 83 700 | Plafond proposé 2018 | Baisse |
@@ -15907,7 +15281,6 @@ Le 1° du II du présent article supprime l’affectation de produit de la taxe 
 (1) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016.
 
 <!-- p. 633 -->
-<!-- entete-page: — 633 — -->
 
 Le Gouvernement souhaite accroître la lisibilité des circuits de financement de l’aide publique au développement en concentrant l’intégralité de l’affectation de la taxe sur les transactions financières au Fonds de solidarité pour le développement (FSD). En conséquence, le 26° du A du I du présent article augmente à hauteur de 270 millions d’euros le plafond d’affectation de la taxe sur les transactions financières en faveur du FSD. Le projet de loi de finances pour 2017 prévoyait un transfert identique de l’affectation de la taxe sur les transactions financières de l’AFD vers le FSD, dans un souci de simplification du « schéma de financement de l’aide publique au développement » (1). L’Assemblée nationale avait rejeté cette idée en souhaitant accroître au niveau global les ressources consacrées à l’aide publique au développement.
 
@@ -15930,7 +15303,6 @@ Le plafond d’affectation à l’AFITF de la taxe d’aménagement du territoir
 (1) Évaluations préalables du projet de loi de finances pour 2017, page 122. (2) Loi n° 94-1162 du 29 décembre 1994 de finances pour 1995. (3) Article 46 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
 <!-- p. 634 -->
-<!-- entete-page: — 634 — -->
 
 - à l’AFITF, dans la limite du plafond prévu à l’article 46 de la loi de finances pour 2012, fixé à 571 millions d’euros en 2017.
 
@@ -15955,7 +15327,6 @@ Par ailleurs, l’article 54 du présent projet de loi de finances institue à c
 (1) Cf. commentaire de l’article 22 du présent projet de loi de finances.
 
 <!-- p. 635 -->
-<!-- entete-page: — 635 — -->
 
 Pour rappel, les agences de l’eau ont fait l’objet d’une programmation volontariste dans le cadre de leur Xe programme pluriannuel d’intervention (2013-2018), leurs enveloppes d’intervention ayant été revalorisées de près de 1 milliard d’euros par rapport au IXe programme (2007-2012).
 
@@ -15978,7 +15349,6 @@ Les 10°, 11°, 12° et 13° du A du I du présent article visent à diminuer le
 (1) Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015, article 32. (2) Cour des comptes, référé sur la gestion des agences de l’eau, 29 avril 2015.
 
 <!-- p. 636 -->
-<!-- entete-page: — 636 — -->
 
 - une suppression de l’affectation du prélèvement complémentaire sur les jeux de loterie, à hauteur de 25,5 millions d’euros. Le 3° du II du présent article supprime l’affectation prévue à l’article 1609 novovicies du CGI.
 
@@ -16005,7 +15375,6 @@ Le 14° du A du I présent article vise à abaisser le plafond d’affectation d
 - et la taxe additionnelle à la cotisation foncière des entreprises (TA-CFE), visée au II de l’article 1600 du CGI.
 
 <!-- p. 637 -->
-<!-- entete-page: — 637 — -->
 
 Selon les informations transmises au Rapporteur général, les ressources, issues des deux taxes affectées, représentent en moyenne 35 % des charges des chambres de commerce et d’industrie, soit 905 millions d’euros (1) pour 2,6 milliards d’euros de charges en 2016. Cette proportion doit être retenue avec précaution, eu égard aux fortes disparités de ressources propres entre les chambres de commerce et d’industrie.
 
@@ -16033,7 +15402,6 @@ Toutefois, le législateur a également procédé pendant cette période à des 
 (1) Ce montant est net, c’est-à-dire déduction faite des frais d’assiette et de recouvrement.
 
 <!-- p. 638 -->
-<!-- entete-page: — 638 — -->
 
 <!-- tableau id=p638-t087 pages=638 -->
 - **Titre** : PRÉLÈVEMENTS SUR LES RESSOURCES DES CCI
@@ -16067,7 +15435,6 @@ Le 27° du A du I présent article vise à diminuer le plafond d’affectation d
 [^29]: 29 décembre 2013 de finances pour 2014.
 
 <!-- p. 639 -->
-<!-- entete-page: — 639 — -->
 
 Instituée par la loi du 5 mars 2009 relative à la communication audiovisuelle (1), la TOCE porte sur les opérateurs de communications électroniques qui fournissent un service en France et qui ont fait l’objet d’une déclaration préalable auprès de l’Autorité de régulation des communications électroniques (ARCEP) (2). Elle est assise sur le montant des abonnements et autres sommes acquittés par les usagers de ces opérateurs. Elle a été instaurée, afin de compenser le coût pour l’État de la suppression de la publicité après 20 heures sur les chaînes de France Télévisions.
 
@@ -16095,7 +15462,6 @@ L’évaluation préalable du présent article précise que les ressources de Fr
 (1) Loi n° 2009-258 du 5 mars 2009 relative à la communication audiovisuelle et au nouveau service public de la télévision, codifié à l’article 302 bis KH du CGI. (2) Sont notamment visés les services téléphoniques sur réseaux fixes, ceux sur réseaux mobiles, les services permettant d’accéder à internet, etc. (3) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016, article 48. (4) Cf. commentaire de l’article 25 du présent projet de loi de finances.
 
 <!-- p. 640 -->
-<!-- entete-page: — 640 — -->
 
 <!-- tableau id=p640-t098 pages=640 -->
 - **Titre** : HAUSSES DE PLAFOND DE TAXES AFFECTÉES
@@ -16124,7 +15490,6 @@ L’évaluation préalable du présent article précise que les ressources de Fr
 Le Fonds de solidarité pour le développement (FSD) bénéficie d’une augmentation de plafond d’affectation de la taxe sur les TTF de 270 millions d’euros. Cette fraction du produit de la taxe précitée est transférée de l’AFD vers le FSD, afin de simplifier le circuit de financement de l’aide publique au développement (Cf. supra). Cette mesure est par conséquent neutre sur le niveau global des plafonds d’affectation.
 
 <!-- p. 641 -->
-<!-- entete-page: — 641 — -->
 
 Cette augmentation de plafond s’inscrit dans un contexte d’extension du champ d’intervention du FSD, aux termes d’un décret du 5 décembre 2016 (1). Le FSD n’intervenait que pour le financement de la facilité internationale d’achat de médicaments (UnitAid) et de la facilité de financement internationale pour la vaccination (IFFim). Désormais, le FSD finance l’IFFim, des « dépenses d’aide multilatérale et, à titre subsidiaire, bilatérale en faveur du développement principalement dans les domaines de la santé, du climat et de l’environnement ». L’annexe du décret de décembre 2016 énumère la liste des vingt-neuf organismes bénéficiaires du FSD.
 
@@ -16157,7 +15522,6 @@ L’augmentation de plafond de l’AFITF représente 89 % des augmentations de p
 2006 sur le Fonds de solidarité pour le développement.
 
 <!-- p. 642 -->
-<!-- entete-page: — 642 — -->
 
 <!-- tableau id=p642-t098 pages=642-644 -->
 - **Titre** : STABILITÉ DU PLAFOND DE 60 TAXES AFFECTÉES
@@ -16230,7 +15594,6 @@ L’augmentation de plafond de l’AFITF représente 89 % des augmentations de p
 <!-- /tableau -->
 
 <!-- p. 644 -->
-<!-- entete-page: — 644 — -->
 
 NB : par convention, le nombre de taxes correspond au nombre de lignes figurant à l’article 46 de la loi de finances initiale pour 2012. Source : présent projet de loi de finances.
 
@@ -16241,7 +15604,6 @@ NB : par convention, le nombre de taxes correspond au nombre de lignes figurant 
 Le 2° du II du présent article vise à supprimer la taxe affectée au Fonds national de promotion et de communication de l’artisanat (FNPCA), prévue à l’article 1601 A du CGI. En conséquence, le 25° du A du I supprime le plafond d’affectation.
 
 <!-- p. 645 -->
-<!-- entete-page: — 645 — -->
 
 Instituée par l’article 108 de la loi de finances pour 1994 (1), la taxe correspond à un droit égal à 10 % du montant du droit fixe revenant aux chambres régionales de métiers et de l’artisanat ou aux chambres de métiers et de l’artisanat de région.
 
@@ -16262,7 +15624,6 @@ Le présent article prévoit que « cette fraction est fixée à 375 millions d�
 (1) Loi n° 93-1352 du 30 décembre 1993 de finances pour 1994. (2) Décret n° 97-1040 du 13 novembre 1997 créant le Fonds national de promotion et de communication de l’artisanat.
 
 <!-- p. 646 -->
-<!-- entete-page: — 646 — -->
 
 Créé par la loi de finances pour 2016 (1), le FNAP est un établissement public à caractère administratif chargé de « contribuer, sur le territoire de la France métropolitaine, au financement des opérations de développement, d’amélioration et de démolition du parc de logements locatifs sociaux appartements aux organismes d’habitations à loyer modéré » (2).
 
@@ -16287,7 +15648,6 @@ Mme Émilie Bonnivard. Mon amendement I-CF129 vise à restaurer les moyens des a
 1er juillet 2016 portant création du Fonds national des aides à la pierre. (2) Article L. 435-1 du code de la construction et de l’habitation.
 
 <!-- p. 647 -->
-<!-- entete-page: — 647 — -->
 
 ## européens dédiés, qui sont les principaux pourvoyeurs de fonds de ces infrastructures d’envergure qui coûtent très cher.
 
@@ -16302,7 +15662,6 @@ M. Éric Coquerel. Notre amendement I-CF504 est identique : nous sommes ainsi pl
 M. Michel Castellani. Mon amendement I-CF664 a le même objet. L’abaissement de 195 millions d’euros du plafond annuel de ressources et l’article 54 compromettent gravement les capacités d’intervention des agences de l’eau, et viennent en contradiction avec l’accroissement objectif de leurs missions et la volonté du Gouvernement d’agir en faveur de la transition écologique. Les agences risquent d’être incapables d’honorer les engagements contractuels qu’elles ont pris.
 
 <!-- p. 648 -->
-<!-- entete-page: — 648 — -->
 
 M. le Rapporteur général. Le prélèvement sur fonds de roulement a été amorcé en 2014 et se poursuit car les recettes des agences de l’eau, supérieures à leurs dépenses, les ont conduites à stocker non pas de l’eau, mais des fonds... En dépit de prélèvements successifs, leur trésorerie s’établissait à 546 millions d’euros en 2016 contre 412 millions fin 2015, et leurs fonds de roulement continuent de progresser, à 769 millions au 31 décembre 2016 contre 631 millions fin 2015. S’il est des organismes qui doivent participer à l’effort de maîtrise de la dépense publique, ce sont bien les agences de l’eau.
 
@@ -16321,7 +15680,6 @@ M. le Rapporteur général. Le projet de loi de finances entend limiter le fract
 La commission examine ensuite, en présentation commune, l’amendement I-CF667 de M. Michel Castellani, les amendements identiques I-CF202 de Mme Sarah El Haïry et I-CF668 de M. Michel Castellani, ainsi que les amendements I-CF539 du Rapporteur général et I-CF669 de M. Michel Castellani.
 
 <!-- p. 649 -->
-<!-- entete-page: — 649 — -->
 
 M. Michel Castellani. Le Centre national pour le développement du sport (CNDS), établissement sous tutelle du ministère des sports, développe la pratique du sport, contribue à l’aménagement du territoire et soutient les grands événements sportifs internationaux comme les Jeux olympiques de Paris en 2024. Il contribue à l’emploi de plus de 5 000 personnes dans le secteur sportif. La perte de recettes prévue se justifie difficilement. Mes trois amendements visent à maintenir à budget constant les ressources du centre.
 
@@ -16340,7 +15698,6 @@ Elle examine en discussion commune les amendements identiques I-CF151 de Mme Vé
 Mme Véronique Louwagie. Mon amendement vise à proposer une solution autre qu’une nouvelle diminution des affectations aux chambres de commerce et d’industrie (CCI). Les CCI ont subi ces dernières années d’importantes diminutions : prélèvements sur fonds de roulement – 170 millions d’euros en 2014 et 500 millions en 2015 –, baisse sur la taxe affectée de 130 millions en 2016. Et ce budget propose une nouvelle baisse de 150 millions. Il faut tenir un débat sur les missions que nous souhaitons voir maintenues ou développées au niveau des CCI. On ne peut continuer ces ponctions sans donner un signal.
 
 <!-- p. 650 -->
-<!-- entete-page: — 650 — -->
 
 On se plaint régulièrement que des services disparaissent des territoires ruraux. Cette situation a conduit à des regroupements des services de CCI au niveau des grandes villes et les territoires ruraux ont perdu des personnels dont la mission était d’aider au développement économique et de soutenir le commerce local.
 
@@ -16357,7 +15714,6 @@ Mme Lise Magnier. L’amendement I-CF611 a le même objet. Le montant global du 
 M. le Rapporteur général. À la suite d’une négociation avec le Gouvernement, nous avons reçu l’engagement que cette baisse de plafond serait « one shot », autrement dit qu’elle ne serait pas renouvelée l’an prochain. Nous ne sommes donc plus dans une logique de baisse tendancielle : c’est un effort unique demandé cette année. Dans ce cadre, je propose par mon amendement I-CF538 de réduire de 20 millions d’euros la baisse du plafond d’affectation de la taxe additionnelle à la cotisation sur la valeur ajoutée, en miroir à l’amendement que nous avons déposé, et qui a la faveur du Gouvernement, dans lequel nous proposons d’augmenter la péréquation en faveur des CCI situées dans des secteurs ruraux où 66 % de des collectivités sont en zone de revitalisation rurale (ZRR).
 
 <!-- p. 651 -->
-<!-- entete-page: — 651 — -->
 
 Le fonds de péréquation et de modernisation mis en place dans la loi de finances pour 2016 à l’issue, là aussi, d’un bras de fer avec le gouvernement de l’époque, a permis de soutenir efficacement les chambres de commerce et d’industrie rurales qui gèrent parfois des centres de formation d’apprentis (CFA) en lieu et place des régions – la région Provence-Alpes-Côte d’Azur, par exemple, ne se rend pas compte qu’il est nécessaire d’implanter des CFA sur le tourisme dans les Alpes, preuve que les féodalités ne sont pas seulement nationales mais parfois aussi régionales...
 
@@ -16370,7 +15726,6 @@ Compte tenu de l’engagement du Gouvernement d’appliquer une procédure ponct
 M. Didier Martin, rapporteur pour avis de la commission des affaires économiques. L’amendement I-CF674 de la commission des affaires économiques est identique, mais je ne peux pas le retirer comme vient de le décider souverainement M. Giraud pour le sien. Nous avons entendu les arguments qu’il vient de développer de la part des représentants des CCI et de CCI
 
 <!-- p. 652 -->
-<!-- entete-page: — 652 — -->
 
 France. Le rôle et les missions actuelles des chambres de commerce sont connus, que ce soit en matière de formation, d’apprentissage – un véritable défi – ou encore s’agissant de l’accompagnement des entreprises à l’international, de leur modernisation, de leur numérisation, en somme de toutes leurs missions fondamentales. De même, la disparité des CCI territoriales les unes par rapport aux autres justifie cet amendement nécessaire à venir sur la péréquation. À l’évidence, ce n’était pas ce qu’attendaient les CCI, qui souhaitaient soit un étalement, soit un prélèvement unique d’un montant inchangé de 150 millions sans qu’il soit touché au plafond, mais si, comme le Rapporteur général vient de l’indiquer, l’engagement du Gouvernement est entendu, y compris dans l’hémicycle, CCI France pourra y trouver selon moi une satisfaction relative.
 
@@ -16383,7 +15738,6 @@ M. le Rapporteur général. Il est vrai que j’ai omis d’évoquer l’outre-m
 M. Philippe Latombe. Je retire mon amendement en souhaitant que l’on puisse débattre de l’application de la péréquation pour les CCI d’outre-mer, et que l’on envisage de gager le cas échéant cette exception par une taxe sur Infogreffe, peut-être pas cette année mais l’année prochaine.
 
 <!-- p. 653 -->
-<!-- entete-page: — 653 — -->
 
 ## L’amendement I-CF224 est retiré.
 
@@ -16400,7 +15754,6 @@ Mme Christine Pires Beaune. S’agissant des CCI, cela me semble incohérent, no
 M. Jean-Louis Bricout. Je me fais à mon tour l’avocat des CCI : comme toujours, les dispositions prises précédemment produisent un effet cumulatif, le siphonage de la trésorerie ayant posé certains problèmes, notamment aux plus petites chambres, de façon quelque peu injuste. Je rappelle qu’il s’agit d’enjeux essentiels : tous les élus locaux présents savent bien quel soutien ils peuvent attendre des CCI lorsqu’ils mettent en place des programmes tels que le fonds d’intervention pour les services, l’artisanat et le commerce (FISAC), qui ont de réelles incidences sur les villes centres et la ruralité, ou le programme Dinamic, développé dans ma circonscription, l’un des principaux enjeux économiques étant de faire grandir nos entreprises. Enfin, nous voulons développer l’apprentissage, ce qui ne saurait se faire tout en coupant les moyens dont les CCI ont besoin pour les CFA.
 
 <!-- p. 654 -->
-<!-- entete-page: — 654 — -->
 
 ## Mme Lise Magnier. L’engagement du Gouvernement concernant le caractère ponctuel de la mesure, monsieur le Rapporteur général, signifie-t-il que le niveau de 2017 sera rétabli en 2019 ?
 
@@ -16417,7 +15770,6 @@ Mme Cendra Motin. En tant qu’ex-chef d’entreprise et présidente d’une ass
 De plus, les procédures évoluent, notamment par une forte numérisation qui permet aux CCI de passer de moins en moins de temps sur ce type de process. Là encore, il est possible d’économiser de l’argent. Surtout, je voudrais que nous fassions confiance aux CCI et aux gens qui les gèrent : ce sont des chefs d’entreprise et des gens responsables qui savent gérer de l’argent. Ils sont capables de faire en sorte que les CCI qui ont besoin d’un soutien le trouvent grâce à un fonds de péréquation. Ils sauront sauver les CCI qui doivent rester présentes sur les territoires.
 
 <!-- p. 655 -->
-<!-- entete-page: — 655 — -->
 
 De notre côté, il est important – c’est ce que je soutiens par ces amendements – que nous donnions le signal fort qu’il s’agit du seul effort que nous demanderons aux CCI afin qu’elles puissent elles aussi, comme les entreprises, avoir de la visibilité sur notre quinquennat et qu’elles sachent où nous allons avec elles.
 
@@ -16436,7 +15788,6 @@ M. le président Éric Woerth. J’ai peu ou prou la même question : je trouve 
 Selon moi, ces réseaux sont très anciens et solides. Depuis une dizaine d’années, ils ont été réformés et soumis à des pressions fortes et nécessaires. Aujourd’hui, cette histoire s’achève. Il faut naturellement poursuivre leur modernisation et probablement clarifier leurs compétences ; c’est très important. Cependant, il n’y a pas que des petites CCI ; certaines sont grosses. Certes, la CCI d’Île-de-France et de Paris a sans doute encore un potentiel de productivité, comme toutes les institutions, mais elle consacre une part importante de son budget au financement d’écoles, y compris certaines des plus prestigieuses. En réalité, les ponctions ou réductions de crédits envisagées ont des répercussions dans des domaines très concrets : garder ou non une école, par exemple, fait partie des questions qui se posent. On en envisage toujours la possibilité jusqu’à ce qu’elle n’existe plus. Il faut donc de la visibilité pour les CCI.
 
 <!-- p. 656 -->
-<!-- entete-page: — 656 — -->
 
 Comme pour les autres taxes, l’État ne peut pas simplement considérer que ce qui est au-delà d’un certain plafond doit lui revenir – en l’occurrence, ce sera le cas en 2018 mais pas en 2019 ; dont acte. Dans les autres cas, cela revient à abonder le budget général alors que si ces mesures étaient assumées, elles devraient plutôt servir à baisser les prélèvements obligatoires.
 
@@ -16455,7 +15806,6 @@ Le retour au plafonnement prévu à l’article 19 du présent projet de loi de 
 M. Didier Martin, rapporteur pour avis. L’amendement I-CF676 vise à supprimer le plafonnement des contributions acquittées par les entreprises artisanales. L’amendement suivant de la commission des affaires économiques, le I-CF677, visera à supprimer le plafonnement des contributions acquittées par les entreprises indépendantes.
 
 <!-- p. 657 -->
-<!-- entete-page: — 657 — -->
 
 M. le Rapporteur général. Le sujet abordé par ces différents amendements me préoccupe également. J’ai donc cherché quel dispositif pourrait donner lieu à un consensus, et déposé l’amendement I-CF710, qui vise à relever de 54 à 61 millions d’euros le plafond d’affectation des contributions à la formation professionnelle au fonds d’assurance formation des chefs d’entreprise artisanale, c’est-à-dire à un niveau qui garantit que l’intégralité des ressources soit affectée au fonds de formation en question.
 
@@ -16482,7 +15832,6 @@ M. le Rapporteur général. Plutôt que de le supprimer, je propose par mon amen
 M. Benoit Simian. Cet amendement vise à reporter au 1er janvier 2019, plutôt qu’au 1er janvier 2018, la suppression du fonds national de promotion et de communication de l’artisanat. Ce fonds a pour mission de mettre en œuvre des actions de communication à caractère national en faveur de l’artisanat. C’est un outil de mutualisation qui existe depuis plus de vingt ans et qui a démontré toute son efficacité. Nous avons tous en tête les campagnes télévisuelles sur l’artisanat, première entreprise de France, ou encore les tournées dans les collèges en faveur de l’apprentissage et les salons d’orientation. Grâce à ce fonds, les TPE artisanales bénéficient d’une promotion collective essentielle à la valorisation de l’artisanat et à l’attractivité de ce secteur, notamment en termes de recrutement et d’apprentissage.
 
 <!-- p. 658 -->
-<!-- entete-page: — 658 — -->
 
 En outre, ce fonds est un établissement public administratif exclusivement financé par une majoration de 10 % du montant du droit fixe revenant aux CMA. Cette ressource, d’un montant de 11 euros seulement par entreprise artisanale et par an, permet de financer la création et la diffusion de campagnes de promotion qui, vous l’aurez compris, ont un réel impact.
 
@@ -16499,7 +15848,6 @@ Concrètement, cette proposition se traduira par deux écrans publicitaires sur 
 Je précise que cette proposition ne semble pas de nature à fragiliser les chaînes privées dans la mesure où l’interdiction de la publicité en soirée sur les chaînes publiques a principalement profité, le fait est avéré, au secteur de la publicité numérique, sur lequel se sont reportés les investissements publicitaires auparavant réalisés sur les chaînes de France Télévisions.
 
 <!-- p. 659 -->
-<!-- entete-page: — 659 — -->
 
 ## Les coupures publicitaires resteront naturellement proscrites pendant la diffusion d’œuvres audiovisuelles et les journaux télévisés. L’espace publicitaire serait limité à 8 minutes par heure.
 
@@ -16526,7 +15874,6 @@ L’amendement I-CF537 rectifié vise donc à augmenter la part du produit de la
 M. Didier Martin, rapporteur pour avis. L’amendement propose de supprimer le plafonnement de la part de la taxe sur les nuisances sonores aéroportuaires, dont le produit est affecté au financement des aides aux particuliers des communautés riveraines des aérodromes afin de soutenir des travaux de réduction des nuisances sonores. Aujourd’hui, la portée de cet amendement est réduite, car le plafond est supérieur à l’exécution ; cependant le principe du déplafonnement est pertinent et il importe de pouvoir l’inscrire dans la loi.
 
 <!-- p. 660 -->
-<!-- entete-page: — 660 — -->
 
 M. le Rapporteur général. Je ne suis pas sûr que cette demande soit fondée, car le plafond d’affectation est fixé à un niveau supérieur au rendement de la taxe, soit 55 millions d’euros. De ce fait aucun reversement au budget général de l’État n’est prévu pour cette taxe affectée. Il est encore moins utile de supprimer le plafond : les exploitants d’aérodromes ne percevront pas davantage de recettes. Je demande le retrait de cet amendement ; à défaut mon avis sera défavorable.
 
@@ -16555,7 +15902,6 @@ Mme Valérie Rabault. Il serait souhaitable que notre commission des finances re
 ## La commission est saisie de l’amendement I-CF254 de M. Jean-René Cazeneuve.
 
 <!-- p. 661 -->
-<!-- entete-page: — 661 — -->
 
 ## M. Jean-René Cazeneuve. C’est un amendement de péréquation qui ne coûte rien au budget de l’État.
 
@@ -16580,7 +15926,6 @@ Nous tenons compte de la baisse de plafond prévue par cet article ainsi que des
 Cet amendement propose donc de renforcer la dotation de ces deux fonds de péréquation afin d’amortir la diminution des ressources affectées pour les chambres financièrement les plus fragiles et d’encourager les projets de mutualisation et de modernisation du réseau. Car ce réseau demeure un atout considérable pour la formation professionnelle et l’apprentissage.
 
 <!-- p. 662 -->
-<!-- entete-page: — 662 — -->
 
 ## M. le Rapporteur général. Je ne peux qu’être favorable à un amendement qui est commun...
 
@@ -16609,7 +15954,6 @@ M. le Rapporteur général. Favorable à l’amendement qui demande une étude p
 Mme Amélie de Montchalin. Il s’agit précisément de limiter l’effet de tuyauterie : comment éviter de créer des doublons, et recentrer tous ces organismes sur leurs missions afin d’obtenir une bonne répartition des efforts et des moyens ?
 
 <!-- p. 663 -->
-<!-- entete-page: — 663 — -->
 
 Dans nos territoires, de nombreux acteurs s’occupent de l’accompagnement des entrepreneurs. C’est une mission essentielle. Mais est-ce bien organisé de la façon la plus efficace possible ? La question peut se poser. Cet amendement, monsieur le président, permettra également de travailler sur la tuyauterie...
 
@@ -16634,7 +15978,6 @@ Or, le dispositif de REP, qui doit entrer en vigueur prochainement, n’est à c
 ## La commission adopte cet amendement (amendement n° I-607).
 
 <!-- p. 664 -->
-<!-- entete-page: — 664 — -->
 
 ## * * *
 
@@ -16655,7 +15998,6 @@ M. le président Éric Woerth. Je n’ai pas envie de priver l’État d’une r
 ## Mme Valérie Rabault. Pour notre part, nous voterons votre amendement, monsieur le président. Il faut que l’on revienne au respect des engagements, car beaucoup sont pris, puis l’amnésie fait qu’ils ne sont pas tenus.
 
 <!-- p. 665 -->
-<!-- entete-page: — 665 — -->
 
 La TOCE avait effectivement été créée pour compenser la suppression de la publicité que vous aviez décidée sous la présidence de Nicolas Sarkozy, ce qui conduit chaque année France Télévisions à chercher des ressources, à plus forte raison si cette taxe est rognée. Et comme le Rapporteur général semble vous comprendre, au moins en privé, mais devant le micro...
 
@@ -16688,7 +16030,6 @@ Cet article a été adopté par la commission sans modification.
 ## Le principe d’universalité budgétaire impose l’exigence de non-affectation qui conduit à présenter les recettes et les dépenses de façon autonome sans affecter aucune de celles-ci à l’une quelconque de celles-là.
 
 <!-- p. 666 -->
-<!-- entete-page: — 666 — -->
 
 Toutefois, par exception à ce principe, l’article 16 de la LOLF dispose : « Certaines recettes peuvent être directement affectées à certaines dépenses. Ces affectations prennent la forme de budgets annexes, de comptes spéciaux ou de procédures comptables particulières au sein du budget général, d’un budget annexe ou d’un compte spécial. »
 
@@ -16713,7 +16054,6 @@ Les comptes d’opérations monétaires retracent les recettes et les dépenses 
 Les comptes de commerce retracent des opérations de caractère industriel et commercial effectuées à titre accessoire par des services de l’État non dotés de la personnalité morale. Les évaluations de recettes et les prévisions de dépenses de ces comptes ont un caractère indicatif. Seul le découvert fixé pour chacun d’entre eux présente un caractère limitatif.
 
 <!-- p. 667 -->
-<!-- entete-page: — 667 — -->
 
 ## Ainsi, sont reconduits pour 2018 :
 
@@ -16766,7 +16106,6 @@ Aucune création ou suppression de compte spécial n’est prévu par le présen
 <!-- /tableau -->
 
 <!-- p. 668 -->
-<!-- entete-page: — 668 — -->
 
 Source : présent projet de loi de finances.
 
@@ -16826,7 +16165,6 @@ Source : présent projet de loi de finances.
 <!-- /tableau -->
 
 <!-- p. 669 -->
-<!-- entete-page: — 669 — -->
 
 ## * * *
 
@@ -16851,7 +16189,6 @@ Cet article a été adopté par la commission sans modification.
 Le présent article porte de 419 à 477,85 millions d’euros le plafond de recettes du compte d’affectation spéciale (CAS) Contrôle de la circulation et du stationnement routiers -ci-après CAS Radar – au titre des amendes forfaitaires issues du système de contrôle– sanction automatisé (les radars automatisés routiers), soit une hausse de 58,85 millions d’euros.
 
 <!-- p. 670 -->
-<!-- entete-page: — 670 — -->
 
 Parallèlement, il affecte ce surplus de recettes à la première section du CAS – la section Contrôle automatisé –, en augmentant son plafond de recettes du même montant soit 58,85 millions d’euros, pour le porter à 307,85 millions d’euros au lieu de 249 millions d’euros précédemment.
 
@@ -16881,7 +16218,6 @@ FORFAITAIRES PERÇUES PAR LA VOIE DE SYSTÈMES AUTOMATIQUES
 (1) Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF). (2) Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006.
 
 <!-- p. 671 -->
-<!-- entete-page: — 671 — -->
 
 EXÉCUTION BUDGÉTAIRE DU CAS CONTRÔLE DE LA CIRCULATION
 
@@ -16931,7 +16267,6 @@ La première section finance l’installation et l’entretien des radars ainsi 
 (1) Loi n° 2017-1206 du 31 juillet 2017 de règlement du budget et d’approbation des comptes de l’année 2016, article 6.
 
 <!-- p. 672 -->
-<!-- entete-page: — 672 — -->
 
 ## Le tableau qui suit récapitule les recettes et les dépenses sur chacune des sections du CAS Radar telles qu’elles ont été constatées en 2016 et telles qu’elles sont prévues pour 2017.
 
@@ -16971,7 +16306,6 @@ DU COMPTE D’AFFECTATION SPÉCIALE CONTRÔLE DE LA CIRCULATION
 En recettes, le CAS Radar est alimenté par une fraction du produit des amendes forfaitaires perçues par la voie de systèmes automatisés de contrôle-sanction (les radars automatisés routiers), ainsi que par une fraction non plafonnée du produit des autres amendes forfaitaires et forfaitaires majorées de la police de la circulation.
 
 <!-- p. 673 -->
-<!-- entete-page: — 673 — -->
 
 ## Le tableau qui suit récapitule les règles de ventilation des recettes du CAS Radar.
 
@@ -17015,7 +16349,6 @@ AFFECTATION DES AMENDES FORFAITAIRES PERÇUES PAR LA VOIE DE SYSTÈMES
 <!-- /tableau -->
 
 <!-- p. 674 -->
-<!-- entete-page: — 674 — -->
 
 #### 2. Le produit des autres amendes forfaitaires et forfaitaires majorées de la police de la circulation
 
@@ -17051,7 +16384,6 @@ La deuxième section Circulation et stationnement routiers comprend les trois au
 ## Enfin, les dépenses du programme 755 Contribution au désendettement de l’État sont affectées au budget général de l’État en recettes non fiscales.
 
 <!-- p. 675 -->
-<!-- entete-page: — 675 — -->
 
 #### 2. Des dépenses majoritairement consacrées à la sécurité routière
 
@@ -17091,7 +16423,6 @@ Le comité interministériel de la sécurité routière (CISR) fixe les grandes 
 (1) Observatoire national interministériel de la sécurité routière, La sécurité routière en France, bilan de l’accidentalité 2016 (lien).
 
 <!-- p. 676 -->
-<!-- entete-page: — 676 — -->
 
 PRÉVISION BUDGÉTAIRE DU CAS CONTRÔLE DE LA CIRCULATION
 
@@ -17117,7 +16448,6 @@ Le dispositif proposé consiste à augmenter de 58,85 millions d’euros les rec
 Pour ne pas affecter la section Circulation et stationnement routiers, il est également prévu de relever de 58,85 millions d’euros le plafond global de recettes en provenance des amendes forfaitaires perçues par la voie de systèmes automatiques de contrôle et sanction.
 
 <!-- p. 677 -->
-<!-- entete-page: — 677 — -->
 
 PLAFOND DE RECETTES PAR SECTION DU CAS RADAR EN PROVENANCE DES AMENDES
 
@@ -17162,7 +16492,6 @@ DU COMPTE D’AFFECTATION SPÉCIALE CONTRÔLE DE LA CIRCULATION
 <!-- /tableau -->
 
 <!-- p. 678 -->
-<!-- entete-page: — 678 — -->
 
 #### IV. L’IMPACT ATTENDU
 
@@ -17189,7 +16518,6 @@ Cette mesure va consister à confier à des sociétés agréées la prestation d
 ## Il en est attendu une baisse de la mortalité routière et du nombre de blessés.
 
 <!-- p. 679 -->
-<!-- entete-page: — 679 — -->
 
 #### B. UN IMPACT BUDGÉTAIRE ET ÉCONOMIQUE FAVORABLE
 
@@ -17232,7 +16560,6 @@ AFFECTATION DU PRODUIT DES AMENDES FORFAITAIRES ET FORFAITAIRES MAJORÉES
 <!-- /tableau -->
 
 <!-- p. 680 -->
-<!-- entete-page: — 680 — -->
 
 ## * * *
 
@@ -17265,7 +16592,6 @@ Cet article a été adopté par la commission sans modification.
 Concernant les recettes, il porte de 42 à 141,2 millions d’euros le montant de la fraction de la taxe d’aménagement du territoire (TAT) affectée au CAS TET, soit une hausse de 99,2 millions d’euros. (1) Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF).
 
 <!-- p. 681 -->
-<!-- entete-page: — 681 — -->
 
 Concernant les dépenses, il ajoute les contributions que l’État doit verser aux régions, en application de six conventions signées en 2016 et 2017, au titre de sa participation aux coûts d’exploitation des services ferroviaires de transport de voyageurs conventionnés.
 
@@ -17296,7 +16622,6 @@ Depuis le 2 janvier 2012, l’ensemble de ces lignes sont exploitées sous la d�
 Cette taxe est due par les concessionnaires d’autoroutes à raison du nombre de kilomètres parcourus par les usagers. Le tarif de la taxe est fixé à 7,32 euros par 1 000 kilomètres parcourus. (1) Loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011. (2) Loi n° 94-1162 du 29 décembre 1994 de finances pour 1995.
 
 <!-- p. 682 -->
-<!-- entete-page: — 682 — -->
 
 ## Le produit de la taxe est affecté :
 
@@ -17331,7 +16656,6 @@ La taxe est due par les entreprises de transport ferroviaire. Elle est assise su
 (1) Loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012. (2) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, article 46. (3) Arrêté codifié à l’article 50 quaterdecies B de l’annexe IV au CGI.
 
 <!-- p. 683 -->
-<!-- entete-page: — 683 — -->
 
 <!-- tableau id=p683-t087 pages=683 -->
 - **Titre** : ÉVOLUTION DU TAUX DE LA CONTRIBUTION DE SOLIDARITÉ TERRITORIALE DEPUIS 2011
@@ -17373,7 +16697,6 @@ La taxe est assise sur le résultat imposable à l’impôt sur les sociétés. 
 (1) Arrêté codifié à l’article 23 M bis de l’annexe IV au CGI.
 
 <!-- p. 684 -->
-<!-- entete-page: — 684 — -->
 
 ÉVOLUTION DU TAUX ET DU PLAFOND DE LA TAXE SUR LE RÉSULTAT DES ENTREPRISES
 
@@ -17420,7 +16743,6 @@ PRODUIT DE LA TAXE SUR LE RÉSULTAT DES ENTREPRISES FERROVIAIRES
 - et les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d’études et de missions de conseil juridique, financier ou technique directement liés à l’exercice par l’État de ses responsabilités d’autorité organisatrice des services nationaux de transport conventionnés de voyageurs (crédits répartis, selon leur objet, sur les programmes 785 et 786).
 
 <!-- p. 685 -->
-<!-- entete-page: — 685 — -->
 
 #### C. EXÉCUTION BUDGÉTAIRE DEPUIS LA CRÉATION DU COMPTE
 
@@ -17462,7 +16784,6 @@ PRÉVISION D’EXÉCUTION DU CAS SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS
 L’exécution au cours de cet exercice a été marquée par de nombreuses opérations relatives à l’exercice 2016. En effet, les recettes de CST et de TREF au titre de 2016 ont été perçues en 2017. La CST et la TREF ont donc été prélevées deux fois d’où le total de 130 millions d’euros pour la CST (90 millions d’euros au titre de 2016 et 40 millions d’euros au titre de 2017) et de 452 millions d’euros pour la TREF (226 millions d’euros au titre de 2016 et 2017. De même, côté dépenses, le versement de la compensation relative à l’année 2016 est également intervenu pour un montant de 400 millions d’euros.
 
 <!-- p. 686 -->
-<!-- entete-page: — 686 — -->
 
 #### II. LE CONTEXTE
 
@@ -17495,7 +16816,6 @@ Une commission, composée de parlementaires, d’élus locaux et d’experts a �
 d’équilibre du territoire (lien).
 
 <!-- p. 687 -->
-<!-- entete-page: — 687 — -->
 
 ## limiter la progression du coût des TET par une adaptation de l’offre aux nouveaux besoins de mobilité.
 
@@ -17568,7 +16888,6 @@ Dans le cadre de sa feuille de route, l’État a prévu de continuer à investi
 <!-- /tableau -->
 
 <!-- p. 688 -->
-<!-- entete-page: — 688 — -->
 
 <!-- tableau id=p688-t454 pages=688 -->
 | Lignes de nuit | Nombre d’allers-retours (AR) par jour | Nombre annuel de voyageurs par km (2016) |
@@ -17585,7 +16904,6 @@ Desserte Paris-cerbère cofinancée par Occitanie jusqu’en juin 2019. Décisio
 Source : réponse du Gouvernement au questionnaire du Rapporteur général.
 
 <!-- p. 689 -->
-<!-- entete-page: — 689 — -->
 
 #### C. LA REPRISE DU CONVENTIONNEMENT DE CERTAINS TET PAR LES RÉGIONS
 
@@ -17616,7 +16934,6 @@ En effet, à ce jour, une seule convention a été signée avec la région Norma
 ## Les contraintes sur l’équilibre du CAS TET sont d’autant plus fortes que l’État s’est engagé à baisser la CST de 50 millions d’euros en 2017 et de 74 millions d’euros entre 2018 et 2022.
 
 <!-- p. 690 -->
-<!-- entete-page: — 690 — -->
 
 ## Son rendement devrait être de 40 millions d’euros au titre de l’année 2017 et de 16 millions d’euros à partir de 2018.
 
@@ -17653,7 +16970,6 @@ Le présent article ajoute une nouvelle catégorie de dépenses au CAS TET : « 
 ## Les dépenses prévues en faveur des régions pour 2018 s’élèvent à environ 73 millions d’euros.
 
 <!-- p. 691 -->
-<!-- entete-page: — 691 — -->
 
 #### IV. L’IMPACT ATTENDU
 
@@ -17686,7 +17002,6 @@ Le présent article prévoit d’affecter en recettes du compte d’affectation 
 Il prévoit en outre d’élargir les dépenses du compte d’affectation spéciale Transition énergétique :
 
 <!-- p. 692 -->
-<!-- entete-page: — 692 — -->
 
 - aux dépenses relatives à la préparation et la mise en œuvre des procédures de mise en concurrence concernant l’implantation d’installations produisant de l’électricité à partir d’une source d’énergie renouvelable ;
 
@@ -17724,7 +17039,6 @@ RECETTES FISCALES PRÉVISIONNELLES POUR 2018 DU COMPTE D’AFFECTATION
 <!-- /tableau -->
 
 <!-- p. 693 -->
-<!-- entete-page: — 693 — -->
 
 Source : réponse du Gouvernement au questionnaire du Rapporteur général.
 
@@ -17766,7 +17080,6 @@ DÉPENSES PRÉVISIONNELLES POUR 2018 DU COMPTE D’AFFECTATION SPÉCIALE
 (1) Loi n° 2015-1789 du 29 décembre 2015 de finances rectificative pour 2015.
 
 <!-- p. 694 -->
-<!-- entete-page: — 694 — -->
 
 <!-- tableau id=p694-t089 pages=694 -->
 - **Titre** : EXÉCUTION 2016 DU CAS TRANSITION ÉNERGÉTIQUE
@@ -17800,7 +17113,6 @@ La loi de finances pour 2017 (1) a supprimé les quotes-parts de TICFE et de TIC
 (1) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
 <!-- p. 695 -->
-<!-- entete-page: — 695 — -->
 
 <!-- tableau id=p695-t088 pages=695 -->
 - **Titre** : AFFECTATION DE LA TICPE 2016-2018
@@ -17848,7 +17160,6 @@ Le CAS Transition énergétique a été créé pour prendre en charge les dépen
 ### Les crédits de ce programme ont vocation à financer les compensations versées aux fournisseurs d’énergie au titre de charges de service public afférentes au soutien aux énergies renouvelables. Ces dépenses sont donc des dépenses contraintes puisqu’il s’agit de compensations des obligations de rachat de l’énergie produite.
 
 <!-- p. 696 -->
-<!-- entete-page: — 696 — -->
 
 La loi relative à la transition énergétique pour la croissance verte (1) a créé un nouveau dispositif de soutien aux énergies renouvelables fondé sur la possibilité de vendre directement sur le marché l’électricité produite tout en bénéficiant du versement d’une prime, appelée « complément de rémunération ». Les coûts qui résultent du versement de ce « complément de rémunération » font l’objet d’une compensation via le programme 764.
 
@@ -17871,7 +17182,6 @@ La création du CAS Transition énergétique a répondu à divers objectifs, don
 (1) Loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte.
 
 <!-- p. 697 -->
-<!-- entete-page: — 697 — -->
 
 #### A. UN FINANCEMENT DU SOUTIEN AUX ÉNERGIES RENOUVELABLES
 
@@ -17902,7 +17212,6 @@ La création du CAS Transition énergétique a permis de mettre un terme à ce f
 ## De ce point de vue, le CAS Transition énergétique remplit parfaitement son rôle puisqu’il permet au Parlement de se prononcer annuellement sur les dépenses de soutien aux énergies renouvelables et de débattre de la juste contribution des différentes sources d’énergie (électricité, énergies carbonées) au financement de cette politique.
 
 <!-- p. 698 -->
-<!-- entete-page: — 698 — -->
 
 #### 2. Un élargissement des sources de financement de la transition énergétique
 
@@ -17927,7 +17236,6 @@ Le rendement de la CSPE était insuffisant pour couvrir l’ensemble des charges
 ## La dynamique des dépenses provient essentiellement des dispositifs de soutien aux énergies renouvelables (1) mais aussi de l’augmentation des annuités de remboursement de la dette de l’État à l’égard d’EDF (2).
 
 <!-- p. 699 -->
-<!-- entete-page: — 699 — -->
 
 #### 1. Les dispositifs de soutien aux énergies renouvelables
 
@@ -17990,7 +17298,6 @@ SOUTIEN AUX ÉNERGIES RENOUVELABLES DEPUIS 2009 AU TITRE DES CHARGES DE
 ## Dans le même temps, les remboursements partiels de l’ancienne CSPE à la Caisse des dépôts et consignation devraient diminuer et s’élever à 20 millions d’euros.
 
 <!-- p. 700 -->
-<!-- entete-page: — 700 — -->
 
 #### III. LE DISPOSITIF PROPOSÉ
 
@@ -18015,7 +17322,6 @@ Les dépenses préalables aux appels d’offres ont pour objet de minimiser les 
 Selon des renseignements recueillis par le Rapporteur général, il est apparu que la réalisation de ces études, notamment celles ayant trait à la qualification de la zone, et leur mise à disposition au préalable à la mise en concurrence permet d’avoir des offres plus compétitives en levant un certain nombre de risques. En effet, cela permet aux candidats de disposer, avant de déposer leur offre, d’informations liées au site d’implantation ayant une influence directe sur le niveau de l’offre qu’ils sont susceptibles de déposer (il s’agit en particulier des caractéristiques du site, incluant notamment des données sur la sédimentologie, la houle, le courant, la bathymétrie, le vent et les enjeux environnementaux associés au site). Sans ces études, les candidats font des offres « à l’aveugle » et probablement à des prix plus élevés de façon à couvrir tout risque lié au site pour assurer dans tous les cas la rentabilité du projet. À l’inverse, s’ils font des offres à prix trop bas et qu’ils s’aperçoivent, une fois désignés
 
 <!-- p. 701 -->
-<!-- entete-page: — 701 — -->
 
 ## lauréats, que le prix n’est pas suffisant pour assurer la rentabilité du projet, les projets ne se réalisent pas.
 
@@ -18038,7 +17344,6 @@ Source : réponse du Gouvernement au questionnaire du Rapporteur général.
 ## Le présent article fixe un montant de recettes égal aux dépenses prévisibles du CAS Transition énergétique.
 
 <!-- p. 702 -->
-<!-- entete-page: — 702 — -->
 
 ## Les dépenses prévisibles du CAS Transition énergétique pour 2018 s’élèvent à 7 184,3 millions d’euros dont :
 
@@ -18067,7 +17372,6 @@ Le présent article propose de substituer un montant au pourcentage de la TICC e
 Les garanties d’origine permettent de prouver qu’une certaine quantité d’électricité est d’origine renouvelable ou produite par cogénération. Elles permettent ensuite à des fournisseurs, indépendamment de leurs sources d’approvisionnement, de vendre des quantités d’électricité « verte » à leurs clients. La garantie d’origine peut être vendue séparément lorsque l’électricité n’a pas été vendue comme étant « verte ».
 
 <!-- p. 703 -->
-<!-- entete-page: — 703 — -->
 
 Afin d’éviter que la garantie d’origine ne soit utilisée deux fois, ou à mauvais escient, il est important qu’un organisme indépendant et centralisé gère le système des certificats de garantie d’origine. Le système européen a été adopté par une directive 2001/77/CE du 27 septembre 2001 (1) et réformé par l’article 15 de la directive 2009/28/CE du 23 avril 2009 relative à l’utilisation de l’énergie produite à partir de sources renouvelables (2). Les garanties d’origine sont donc standardisées.
 
@@ -18088,7 +17392,6 @@ Source : réponse du Gouvernement au questionnaire du Rapporteur général.
 (1) Directive 2001/77/CE du Parlement européen et du Conseil du 27 septembre 2001 relative à la promotion de l’électricité produite à partir de sources d’énergie renouvelables sur le marché intérieur de l’électricité. (2) Directive 2009/28/CE du Parlement européen et du Conseil du 23 avril 2009 relative à la promotion de l’utilisation de l’énergie produite à partir de sources renouvelables et modifiant puis abrogeant les directives 2001/77/CE et 2003/30/CE.
 
 <!-- p. 704 -->
-<!-- entete-page: — 704 — -->
 
 #### IV. L’IMPACT ATTENDU
 
@@ -18125,7 +17428,6 @@ Les modifications relatives au bonus automobile ou à la prime de conversion son
 L’article 45 de la loi de finances pour 2017 a augmenté les tarifs du malus automobile tout en renforçant la progressivité du barème afin de limiter les effets de seuils et les comportements d’optimisation des industriels (passage de 11 à 66 tranches). En complément le décret du 30 décembre 2016 relatif aux aides à l’achat ou à la location des véhicules peu polluants a modifié les conditions d’attribution ainsi que le montant et les modalités de versement des aides à l’acquisition et à la location des véhicules peu polluants.
 
 <!-- p. 705 -->
-<!-- entete-page: — 705 — -->
 
 #### Principaux amendements adoptés par la commission des finances
 
@@ -18146,7 +17448,6 @@ Pour les autres véhicules faisant l’objet d’une première immatriculation e
 (1) Directive 2007/46/CE du Parlement européen et du Conseil du 5 septembre 2007 établissant un cadre pour la réception des véhicules à moteur, de leurs remorques et des systèmes, des composants et des entités techniques destinés à ces véhicules (directive-cadre).
 
 <!-- p. 706 -->
-<!-- entete-page: — 706 — -->
 
 ## de 2 000 euros pour les véhicules de 6 à 7 CV à 10 000 euros pour les véhicules de plus de 16 CV.
 
@@ -18165,7 +17466,6 @@ Le barème du malus automobile doit, du fait du progrès technologique et de la 
 (1) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
 <!-- p. 707 -->
-<!-- entete-page: — 707 — -->
 
 <!-- tableau id=p707-t098 pages=707 -->
 - **Titre** : ÉVOLUTION DU BARÈME DE TAUX D’ÉMISSION DE CO2
@@ -18191,7 +17491,6 @@ Le bonus automobile peut être complété par une prime à la conversion dont l�
 Enfin, les personnes non imposables peuvent bénéficier d’une prime à la conversion « thermique » pour l’achat d’un véhicule neuf (ou d’un véhicule d’occasion) moins polluant et roulant à l’essence, s’il s’accompagne de la mise au rebut d’un véhicule diesel ayant fait l’objet d’une première immatriculation avant le 1er janvier 2006. L’aide s’élève à 1 000 euros pour l’achat d’un véhicule émettant moins de 110 grammes de CO2 par kilomètre, s’il respecte la norme EURO 6.
 
 <!-- p. 708 -->
-<!-- entete-page: — 708 — -->
 
 #### II. LE CONTEXTE ÉCONOMIQUE ET BUDGÉTAIRE
 
@@ -18217,7 +17516,6 @@ L’analyse des tendances linéaires des courbes d’évolution des émissions m
 (1) Loi n° 2007-1824 du 25 décembre 2007 de finances rectificative pour 2007.
 
 <!-- p. 709 -->
-<!-- entete-page: — 709 — -->
 
 ÉVOLUTION DES ÉMISSIONS MOYENNES DE CO2 DES VÉHICULES NEUFS
 
@@ -18228,7 +17526,6 @@ Source : Agence de l’environnement et de la maîtrise de l’énergie (ADEME).
 Il s’agit d’une bonne performance au niveau européen puisque la moyenne des États de l’Union européenne en 2016 s’établit à 118 grammes de CO2 par kilomètre. Cette performance s’inscrit pleinement dans l’objectif de réduction de 40 % des émissions de gaz à effet de serre de l’Union européenne à l’horizon 2030 par rapport aux niveaux de 1990, engagement pris dans le cadre des accords de Paris et qui suppose de poursuivre les efforts de réduction dans le secteur des transports. Elle s’inscrit également dans les objectifs du règlement européen n° 443/2009 sur la réduction des émissions de CO2 des voitures neuves, qui établit des normes de performance d’émission pour les voitures de tourisme à 95 grammes de CO2 par kilomètre à l’horizon 2020. Ce dernier est toutefois en cours de révision.
 
 <!-- p. 710 -->
-<!-- entete-page: — 710 — -->
 
 ÉMISSIONS MOYENNES DE CO2 DES VÉHICULES NEUFS EN 2016
 
@@ -18245,7 +17542,6 @@ En 2016, le taux moyen d’émissions de CO2 pour les véhicules neufs vendus en
 (1) Mme Sophie Rohfritsch et Mme Delphine Batto, Rapport d’information fait au nom de la mission d’information sur l’offre automobile française dans une approche industrielle, énergétique et fiscale, Assemblée nationale, XIVe législature, n° 4109, 12 octobre 2016 (lien).
 
 <!-- p. 711 -->
-<!-- entete-page: — 711 — -->
 
 Enfin, le dispositif a également un effet positif sur les immatriculations de voitures particulières neuves en France : les immatriculations de voitures électriques neuves ont augmenté de 110 % entre 2016 et 2012, celles de voitures hybrides de 280 % sur la même période.
 
@@ -18258,7 +17554,6 @@ Source : service de l’observation et des statistiques du ministère de la tran
 Il est également observé une hausse très nette de la part des voitures neuves immatriculées fonctionnant à l’essence (44 % en 2016 contre 22 % en 2008) et des voitures électriques ou hybrides (4 % en 2016 contre moins de 1 % en 2008).
 
 <!-- p. 712 -->
-<!-- entete-page: — 712 — -->
 
 IMMATRICULATION DES VOITURES PARTICULIÈRES NEUVES PAR SOURCE D’ÉNERGIE
 
@@ -18271,7 +17566,6 @@ Source : service de l’observation et des statistiques du ministère de la tran
 Le dispositif du bonus-malus automobile fait l’objet d’un suivi budgétaire au sein du CAS Aides à l’acquisition de véhicules propre. Il retrace en recettes le produit du malus automobile et en dépenses les contributions versées à l’Agence de services et de paiements (ASP) chargée du versement des bonus et primes à la conversion.
 
 <!-- p. 713 -->
-<!-- entete-page: — 713 — -->
 
 En 2016, le CAS présente un solde d’exécution budgétaire excédentaire de 30,1 millions d’euros, portant le solde cumulé à la fin de l’année 2016 à 248,7 millions d’euros. En loi de finances pour 2017, le montant des crédits de paiement ouverts pour le CAS était de 347 millions d’euros, soit une hausse de 47 % par rapport à l’exécution 2016 qui s’élève à 235,45 millions d’euros. Cette hausse concerne principalement le programme 791 (+ 112,5 millions d’euros), en charge notamment de soutenir les achats de véhicules propres.
 
@@ -18296,7 +17590,6 @@ La Cour des comptes estimait, à propos de l’exécution budgétaire de 2016, q
 (1) Cour des comptes, Note d’analyse de l’exécution budgétaire, Compte d’affectation spéciale Aides à l’acquisition de véhicules propres, 2016 (lien).
 
 <!-- p. 714 -->
-<!-- entete-page: — 714 — -->
 
 #### III. LE DISPOSITIF PROPOSÉ ET LES ENJEUX JURIDIQUES
 
@@ -18317,7 +17610,6 @@ Les modifications envisagées permettent de dégager 121 millions d’euros de r
 (1) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
 <!-- p. 715 -->
-<!-- entete-page: — 715 — -->
 
 BARÈME CARBONE DU MALUS AUTOMOBILE EN 2017 ET 2018
 
@@ -18332,7 +17624,6 @@ B.  … QUI DOIT S’ACCOMPAGNER D’UN RENFORCEMENT RÉGLEMENTAIRE DU BONUS
 Un recentrage des bonus de niveau réglementaire doit venir compléter le présent article afin d’adapter la réglementation relative aux aides du bonus sur le soutien aux véhicules les moins émetteurs de CO2 et à la prime de conversion des véhicules polluants. En effet, le nouveau barème de malus proposé pour 2018 permet d’équilibrer budgétairement le CAS Aides à l’acquisition de véhicules propres, afin notamment de financer par ce compte la prime à la conversion du programme présidentiel au profit des ménages aux revenus modestes, tout en recentrant le bonus vers les véhicules les moins émetteurs de CO2.
 
 <!-- p. 716 -->
-<!-- entete-page: — 716 — -->
 
 Le ministre de la transition écologique et solidaire a annoncé, le 27 septembre 2017, la réforme de la prime à la conversion visant à accélérer la sortie du parc des véhicules essence et diesel les plus polluants en aidant, notamment les ménages non imposables, à acheter un véhicule neuf ou d’occasion en échange de la mise au rebut de leurs vieilles automobiles. Mise en place au 1er avril 2015, la prime à la conversion a permis de mettre au rebut près de 19 000 vieux véhicules diesel dont 95 % ont été remplacés par des voitures électriques. Néanmoins, le parc automobile compte encore plus de 3 millions de véhicules que leur niveau de pollution rend non éligibles à la vignette « Crit’air », qui concerne les voitures particulières d’avant 1997 et les camionnettes d’avant 1998. Les véhicules les plus anciens, dont les moteurs sont moins performants et qui ne sont pas équipés de dispositifs efficaces de réduction des émissions de particules, sont particulièrement polluants : c’est le cas des 3 millions de véhicules essence datant d’avant 1997 et des 7 millions de véhicules diesel datant d’avant 2006.
 
@@ -18345,7 +17636,6 @@ Seront désormais éligibles à la prime à la conversion les véhicules essence
 - un élargissement de la prime à la conversion « thermique » : tous les ménages pourront bénéficier d’une prime de 1 000 euros pour l’acquisition d’un véhicule neuf ou d’occasion qui affiche une vignette « Crit’air » 0 (électrique), 1 (gaz, hybride rechargeable, essences EURO 5 et 6) ou 2 (essence EURO 4, diesel EURO 5 et 6). Les ménages non imposables bénéficieront d’une surprime de 1 000 euros ;
 
 <!-- p. 717 -->
-<!-- entete-page: — 717 — -->
 
 - un élargissement de la prime à la conversion lors de la mise au rebut d’un véhicule (voiture particulière ou camionnette) essence ou diesel ancien pour l’acquisition d’un deux ou trois roues motorisés ou d’un quadricycle motorisé électrique. L’acquisition de ce type de véhicule sera alors aidée à hauteur de 1 000 euros en cumulant la prime à la conversion avec le bonus. De plus, les ménages non imposables bénéficieront d’une surprime de 1 000 euros.
 
@@ -18364,7 +17654,6 @@ Le durcissement progressif du malus comme le renforcement du bonus automobile pe
 (1) Résolution européenne de Mmes Danielle Auroi, Delphine Batho et M. Jean-Paul Chanteguet appelant à une réforme radicale de l’élaboration et du contrôle des normes régissant l’industrie automobile européenne, Assemblée nationale, XIVe législature, n° 4375, 17 février 2017 (lien).
 
 <!-- p. 718 -->
-<!-- entete-page: — 718 — -->
 
 ## prévisions : seuls 28 300 véhicules électriques ont été immatriculés en 2016, soit 4 700 de moins que prévu pour l’élaboration des prévisions de dépenses.
 
@@ -18389,7 +17678,6 @@ Mme Véronique Louwagie. Je maintiens mon amendement, car on observe que lorsqu�
 ## * * *
 
 <!-- p. 719 -->
-<!-- entete-page: — 719 — -->
 
 ## Article 25 Reconduction et actualisation du dispositif de garantie des ressources de l’audiovisuel public (compte de concours financiers Avances à l’audiovisuel public)
 
@@ -18418,7 +17706,6 @@ La commission a adopté cet article sans modification.
 ## L’impact financier du présent projet de loi de finances sur les opérateurs de l’audiovisuel public est retracé dans les deux tableaux ci-dessous.
 
 <!-- p. 720 -->
-<!-- entete-page: — 720 — -->
 
 <!-- tableau id=p720-t098 pages=720 -->
 - **Titre** : VENTILATION DE L’ACCROISSEMENT DES RESSOURCES DE CAP (2018/2017)
@@ -18467,7 +17754,6 @@ L’article 19 de la LOLF a créé la catégorie des comptes de concours financi
 Ces comptes, dont la LOLF prévoit expressément qu’ils sont dotés de crédits limitatifs, ont pour avantage de permettre la réalisation d’avances, la plupart du temps au bénéfice de personnes publiques, avec un taux d’intérêt bonifié aligné sur celui des obligations ou bons du Trésor de même échéance.
 
 <!-- p. 721 -->
-<!-- entete-page: — 721 — -->
 
 #### Le compte de concours financiers pour l’audiovisuel public
 
@@ -18498,7 +17784,6 @@ La Cour décrit en effet un compte de concours financiers fonctionnant de façon
 (1) Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006.
 
 <!-- p. 722 -->
-<!-- entete-page: — 722 — -->
 
 S’agissant d’abord des recettes du compte, la Cour des comptes indique que les remboursements en principe opérés par les bénéficiaires des avances « ne sont en aucune manière des remboursements réels par les organismes audiovisuels publics, mais un simple jeu d’écritures conduisant à alimenter le compte par deux flux » que sont d’une part le produit de la CAP et d’autre part le remboursement des dégrèvements.
 
@@ -18521,7 +17806,6 @@ Le régime de la CAP due par les particuliers se distingue de celui applicable a
 Sont concernées, en premier lieu, pour l’imposition des particuliers, les personnes physiques imposables à la taxe d’habitation au titre d’un local meublé affecté à l’habitation et détenant, au 1er janvier de l’année, un téléviseur à usage privatif.
 
 <!-- p. 723 -->
-<!-- entete-page: — 723 — -->
 
 ## L’article 1605 bis du CGI prévoit, par un renvoi aux dispositifs applicables à la taxe d’habitation, les personnes dégrevées de cette contribution.
 
@@ -18564,7 +17848,6 @@ Le tarif applicable est le même que celui en vigueur pour les particuliers. Il 
 Ce montant net résulte de l’addition des recettes brutes de CAP et du montant correspondant aux remboursements et dégrèvements de CAP opéré à partir des crédits de la mission Médias. Sont déduits les frais d’assiette et de recouvrement, des coûts de trésorerie, ainsi que la TVA au taux de 2,1 % pesant spécifiquement sur les subventions versées à partir de ce compte en application de l’article 257 du CGI.
 
 <!-- p. 724 -->
-<!-- entete-page: — 724 — -->
 
 ÉVOLUTION DU MONTANT DE LA CONTRIBUTION
 
@@ -18607,7 +17890,6 @@ Le compte de concours financiers est, par ailleurs, alimenté par un montant cor
 ## Ces dégrèvements correspondent, en premier lieu, au dispositif dit « de maintien des droits acquis » appliqué à compter de 2005, prévu par le 3° de l’article 1605 bis du CGI à destination des personnes qui étaient exonérées de la redevance audiovisuelle au 31 décembre 2004.
 
 <!-- p. 725 -->
-<!-- entete-page: — 725 — -->
 
 Ce dispositif, prévu par l’article 41 de la loi de finances pour 2005 (1), était destiné à accompagner une réforme en profondeur de l’ancienne taxe parafiscale pour la transformer en imposition de toute nature, conformément au nouveau cadre posé par la LOLF.
 
@@ -18628,7 +17910,6 @@ Afin de remédier à cette situation, l’article 75 de la loi de finances pour 
 (1) Loi n° 2004-1484 du 30 décembre 2004 de finances pour 2005. (2) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016.
 
 <!-- p. 726 -->
-<!-- entete-page: — 726 — -->
 
 - le second volet, qui concerne l’ensemble des contribuables, vise à lisser les effets de seuil lors de l’entrée dans l’imposition locale grâce à la mise en place d’un dispositif « en sifflet ». En effet, lorsqu’un contribuable perd son exonération de taxe d’habitation, de taxe foncière et de CAP, les montants d’imposition à acquitter du fait de cette perte peuvent être considérables, souvent supérieurs à la hausse de revenu ayant généré cette perte.
 
@@ -18655,7 +17936,6 @@ Afin de compenser le surcoût budgétaire lié à cette suppression, cette loi a
 Cette seconde taxe pèse sur les services de communications électroniques, c’est-à-dire sur toute prestation qui, au moins à titre principal, permet l’émission, la transmission ou la réception de signes, de signaux, d’écrits, d’images ou de sons, par voie électromagnétique. Cette définition exclut les services de télévision, de radios et de médias audiovisuels à la demande.
 
 <!-- p. 727 -->
-<!-- entete-page: — 727 — -->
 
 Elle est due par les opérateurs de communications électroniques tels que définis par l’article L. 32 du code des postes et communications électroniques, qui ont fait l’objet d’une déclaration préalable auprès de l’Autorité de régulation des communications électronique (ARCEP). La taxe est due à raison des services fournis en France, ce qui n’exclut pas les opérateurs dont le siège est installé à l’étranger.
 
@@ -18691,7 +17971,6 @@ Le financement de l’audiovisuel public par des crédits budgétaires, rendu en
 ## Il a été progressivement remplacé par des augmentations de la CAP au-delà de la seule revalorisation en fonction de l’inflation, ainsi qu’une affectation croissante du produit de la TOCE.
 
 <!-- p. 728 -->
-<!-- entete-page: — 728 — -->
 
 <!-- tableau id=p728-t090 pages=728 -->
 - **Titre** : LES RESSOURCES DE L’AUDIOVISUEL PUBLIC
@@ -18728,7 +18007,6 @@ MESURES LÉGISLATIVES RÉCENTES DANS LE DOMAINE DU FINANCEMENT
 LFI : loi de finances initiale. TOCE : taxe sur les services fournis par les opérateurs de communications électroniques. Source : commission des finances.
 
 <!-- p. 729 -->
-<!-- entete-page: — 729 — -->
 
 #### 2. Une part croissante du produit de la TOCE affectée à l’audiovisuel public depuis 2016
 
@@ -18771,7 +18049,6 @@ DE L’AUDIOVISUEL PUBLIC EN 2017
 <!-- /tableau -->
 
 <!-- p. 730 -->
-<!-- entete-page: — 730 — -->
 
 <!-- tableau id=p730-t071 pages=730 -->
 - **Titre** : Les modalités de financement à l’issue de la première lecture du PLF 2017
@@ -18815,7 +18092,6 @@ VENTILATION DU SURCROÎT DE RECETTES DE L’AUDIOVISUEL PUBLIC RÉSULTANT
 ## Le tableau ci-dessous présente par ailleurs une synthèse de l’évolution des ressources publiques des différents acteurs depuis 2013.
 
 <!-- p. 731 -->
-<!-- entete-page: — 731 — -->
 
 <!-- tableau id=p731-t098 pages=731 -->
 - **Titre** : LES RESSOURCES PUBLIQUES NETTES DE L’AUDIOVISUEL PUBLIC PAR BÉNÉFICIAIRE
@@ -18858,7 +18134,6 @@ En l’absence de disposition spécifique dans le présent projet de loi de fina
 Celui-ci prévoit en effet que le montant précité « est indexé chaque année sur l’indice des prix à la consommation hors tabac, tel qu’il est prévu dans le rapport économique, social et financier annexé au projet de loi de finances pour l’année considérée. Il est arrondi à l’euro le plus proche ».
 
 <!-- p. 732 -->
-<!-- entete-page: — 732 — -->
 
 ## Compte tenu d’une hypothèse d’augmentation de cet indice de 1 % retenue par le présent projet de loi de finances, la revalorisation devrait être de 1,38 euro, chiffre qui est arrondi à un euro.
 
@@ -18909,7 +18184,6 @@ LE PLAFOND DE REMBOURSEMENT DES DÉGRÈVEMENTS DE CAP FIXÉ
 <!-- /tableau -->
 
 <!-- p. 733 -->
-<!-- entete-page: — 733 — -->
 
 Cette forte augmentation résulte de la mise en œuvre, depuis 2015, des nouveaux mécanismes d’exonération de fiscalité locale mentionnés précédemment, et dont l’impact budgétaire est mis en évidence dans le tableau ci-dessous.
 
@@ -18942,7 +18216,6 @@ En pratique, une personne seule commencera à payer chaque mois, pour l’accès
 ## La commission adopte l’article 25 sans modification.
 
 <!-- p. 734 -->
-<!-- entete-page: — 734 — -->
 
 ## * * *
 
@@ -18973,7 +18246,6 @@ Le présent article vise à :
 (1) Article L. 131-7 du code de la sécurité sociale.
 
 <!-- p. 735 -->
-<!-- entete-page: — 735 — -->
 
 - Le présent article diminue l’affectation de la fraction de TVA à la CNAMTS de 7,03 % à 0,35 % et affecte une fraction de 5,64 % du produit de la TVA à l’Agence centrale des organismes de sécurité sociale (ACOSS).
 
@@ -19012,7 +18284,6 @@ L’article 7 du projet de loi de financement de la sécurité sociale pour 2018
 ## La hausse du taux de CSG s’appliquera à l’ensemble des revenus d’activité, de remplacement et du capital, à l’exception des allocations chômage et des indemnités journalières, visés à l’article L. 136-8 du code de la sécurité sociale.
 
 <!-- p. 736 -->
-<!-- entete-page: — 736 — -->
 
 <!-- tableau id=p736-t135 pages=736 -->
 - **Titre** : AUGMENTATION DES TAUX DE CSG
@@ -19053,7 +18324,6 @@ Selon les éléments transmis au Rapporteur général, un certain nombre de mesu
 (1) L’évaluation préalable de l’article 7 du projet de loi de financement de la sécurité sociale évalue le rendement de l’augmentation d’un point de CSG activité à plus de 13 milliards d’euros.
 
 <!-- p. 737 -->
-<!-- entete-page: — 737 — -->
 
 #### B. LES EXONÉRATIONS ET SUPPRESSIONS DE COTISATIONS SOCIALES MISES EN PLACE EN 2018
 
@@ -19084,7 +18354,6 @@ La mesure d’exonération entraînerait une perte de recettes évaluée à 9,4 
 (1) Article 4 de la convention.
 
 <!-- p. 738 -->
-<!-- entete-page: — 738 — -->
 
 #### 3. Les exonérations de cotisations des travailleurs indépendants (– 1,9 milliards d’euros)
 
@@ -19109,7 +18378,6 @@ Les exploitants agricoles seraient soumis à un régime identique d’exonérati
 (1) Décret n° 2016–392 du 31 mars 2016 relatif à la cotisation d’assurance maladie et maternité des travailleurs indépendants agricoles.
 
 <!-- p. 739 -->
-<!-- entete-page: — 739 — -->
 
 <!-- tableau id=p739-t098 pages=739 -->
 - **Titre** : TRANSFERTS DE CHARGES VERS LA SÉCURITÉ SOCIALE
@@ -19148,7 +18416,6 @@ Le I du présent article vise à supprimer les subventions versées par l’Éta
 (1) Loi n° 2004-800 du 6 août 2004 relative à la bioéthique.
 
 <!-- p. 740 -->
-<!-- entete-page: — 740 — -->
 
 Au titre de l’année 2018, la suppression de la subvention de l’État représenterait un transfert de charges de 14 millions d’euros vers l’assurance maladie (1). Le désengagement financier de l’État a pour objet une simplification et une clarification du financement des agences et dispositifs de la sphère sociale, selon l’évaluation préalable du présent article.
 
@@ -19171,7 +18438,6 @@ Les 1°, 2°, 5°, 6°, 7° et 8° du II et le III du présent article visent à
 (1) La subvention de l’État était retracée au sein du programme 204 Prévention, sécurité sanitaire et offre de soins de la mission Santé. (2) Projet annuel de performances Administration pénitentiaire, annexe au projet de loi de finances pour 2018, page 3. (3) Projet annuel de performances Handicap et dépendance, annexe au projet de loi de finances pour 2018, page 21. (4) Projet annuel de performances Prévention, sécurité sanitaire et offre de soins, annexe au projet de loi de finances pour 2018, page 24.
 
 <!-- p. 741 -->
-<!-- entete-page: — 741 — -->
 
 ## Les réductions de crédits budgétaires sont inscrites en seconde partie du présent projet de loi de finances à l’état B et détaillées au sein des différentes annexes budgétaires.
 
@@ -19196,7 +18462,6 @@ Enfin, le présent article tire les conséquences de divers transferts de charge
 (1) Article 18 du projet de loi de financement de la sécurité sociale pour 2018. (2) L’ensemble des frais d’assiette et de recouvrement a représenté un montant de plus de 170 millions d’euros en 2016 sur un montant d’environ 70 milliards d’euros d’impositions recouvrées par l’État pour le compte de la sécurité sociale. (3) Article 51 du projet de loi de financement de la sécurité sociale pour 2018.
 
 <!-- p. 742 -->
-<!-- entete-page: — 742 — -->
 
 - la prise en charge via la subvention pour charges de service public des agences régionales de santé (ARS) des conseillers techniques et pédagogiques régionaux en soins infirmiers, pour un montant de 2,6 millions d’euros (1).
 
@@ -19229,7 +18494,6 @@ L’article 34 de la loi de financement de la sécurité sociale pour 2017 a pro
 (1) Estimations issues de la fiche d’évaluation préalable de l’article 18 du projet de loi de financement de la sécurité sociale pour 2018, page 207. (2) Loi n° 2016-1827 du 23 décembre 2016 de financement de la sécurité sociale pour 2017. (3) Loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016. (4) Le montant de 836 millions d’euros correspond en réalité à 876 millions d’euros de réserves de la section III du FSV, minoré de 40 millions d’euros au titre de la charge prévisionnelle pour le financement du maintien à 65 ans de l’âge de départ à la retraite à taux plein des parents d’au moins trois enfants, transférés de la section III du FSV à la CNAV.
 
 <!-- p. 743 -->
-<!-- entete-page: — 743 — -->
 
 ## Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS) et créé par l’article 95 de la même loi de financement de la sécurité sociale.
 
@@ -19254,7 +18518,6 @@ L’article 112 de la loi de finances rectificative pour 2016 a instauré une co
 (1) Gérard Bapt, Rapport sur le projet de loi de financement de la sécurité sociale pour 2017, tome I, Assemblée nationale, XIVe législature, n° 4151, 19 octobre 2016, page 223 (lien).
 
 <!-- p. 744 -->
-<!-- entete-page: — 744 — -->
 
 charge finale supportée par la société étant inchangée. Le paiement de la contribution supplémentaire fait l’objet d’un acompte versé l’année de réalisation du chiffre d’affaires, au plus tard le 15 décembre, et portant sur 90 % de son montant estimé.
 
@@ -19286,7 +18549,6 @@ Au total, les trois mesures précédemment citées ont eu un impact positif sur 
 Le présent article et le projet de loi de financement de la sécurité sociale pour 2018 tirent les conséquences des mouvements positifs et négatifs analysés précédemment, afin d’en assurer la neutralité financière en prévoyant un transfert de recettes de 4,3 milliards d’euros de la sécurité sociale vers l’État.
 
 <!-- p. 745 -->
-<!-- entete-page: — 745 — -->
 
 <!-- tableau id=p745-t098 pages=745 -->
 - **Titre** : TRANSFERTS DE RECETTES VERS L’ÉTAT
@@ -19318,7 +18580,6 @@ Conformément à l’arrêt préjudiciel De Ruyter de la Cour de justice de l’
 (1) Loi n° 2012-1404 du 17 décembre 2012 de financement de la sécurité sociale pour 2013, article 3. (2) Annexe Évaluations des voies et moyens, tome I, au projet de loi de finances pour 2017, page 166. (3) CJUE, 26 février 2015, Ministère de l’économie et des finances c/ Gérard de Ruyter, aff. C-623/13. (4) Loi n° 2015-1702 du 21 décembre 2015 de financement de la sécurité sociale pour 2016, article 24.
 
 <!-- p. 746 -->
-<!-- entete-page: — 746 — -->
 
 #### B. L’AJUSTEMENT À LA BAISSE DE LA FRACTION DE TVA AFFECTÉE À LA SÉCURITÉ SOCIALE
 
@@ -19329,7 +18590,6 @@ Le IV du présent article prévoit qu’une fraction égale à 5,64 % du produit
 ## Au total, ces deux mouvements ont pour effet de réduire la fraction de TVA affectée à la sécurité sociale de 7,03 % en 2017 à 5,99 % en 2018, soit une perte de recettes évaluée à 1,7 milliard d’euros.
 
 <!-- p. 747 -->
-<!-- entete-page: — 747 — -->
 
 MESURES AYANT UN IMPACT SUR LES SOLDES
 
@@ -19364,7 +18624,6 @@ MESURES AYANT UN IMPACT SUR LES SOLDES
 <!-- /tableau -->
 
 <!-- p. 748 -->
-<!-- entete-page: — 748 — -->
 
 SCHÉMA RÉCAPITULATIF DES PRINCIPAUX MOUVEMENTS FINANCIERS
 
@@ -19409,7 +18668,6 @@ Transfert de recettes vers l’État :
 ## La commission adopte l’article 26 sans modification.
 
 <!-- p. 749 -->
-<!-- entete-page: — 749 — -->
 
 ## * * *
 
@@ -19445,7 +18703,6 @@ Le PSRUE est bien une dépense au sens de la comptabilité nationale même s’i
 Le PSRUE représente, en 2018, environ 5,2 % des dépenses nettes de l’État. Seules trois missions du budget général ont des crédits de paiement supérieurs : Enseignement scolaire, Défense et Recherche et enseignement supérieur.
 
 <!-- p. 750 -->
-<!-- entete-page: — 750 — -->
 
 #### I. LE BUDGET DE L’UNION EUROPÉENNE POUR 2017
 
@@ -19478,7 +18735,6 @@ Enfin, ce texte commun est soumis à l’approbation du Conseil et du Parlement 
 (1) Commission européenne, projet de budget général, juin 2017 (lien).
 
 <!-- p. 751 -->
-<!-- entete-page: — 751 — -->
 
 ## Le système actuel de financement de l’Union européenne repose sur quatre types de ressources :
 
@@ -19517,7 +18773,6 @@ VENTILATION DU PRÉLÈVEMENT SUR RECETTES
 Il est indiqué également dans l’exposé des motifs du présent article que la contribution française prend en compte un montant de 68 millions d’euros au titre du financement de la facilité pour les réfugiés en Turquie, conformément au certificat de contribution établissant l’échéancier de paiement envoyé par la France à la Commission européenne le 31 mars 2016.
 
 <!-- p. 752 -->
-<!-- entete-page: — 752 — -->
 
 ## Le tableau qui suit présente l’évolution depuis 2008 du prélèvement sur recettes au profit de l’Union européenne.
 
@@ -19557,7 +18812,6 @@ En première approche, il peut être anticipé une augmentation du PSRUE dans la
 La contribution de la France au budget de l’Union européenne n’est pas examinée en seconde partie du projet de loi de finances comme les autres crédits, mais en première partie puisqu’il s’agit d’un prélèvement sur recettes. Du coup, cette contribution ne fait pas l’objet d’un examen en commission élargie. Pourtant si le prélèvement sur recettes en faveur de l’Union européenne était une mission, celle-ci ne serait pas moins que la quatrième plus importante, après l’enseignement scolaire, la défense, la recherche et l’enseignement supérieur, ce qui n’est pas rien.
 
 <!-- p. 753 -->
-<!-- entete-page: — 753 — -->
 
 Le prélèvement sur recettes en faveur de l’Union européenne prévu pour 2018 s’élève à 20,2 milliards d’euros, contre 17,9 milliards d’euros en 2017, soit une hausse de 2,3 milliards d’euros. Cette hausse, qui n’a rien d’anormal, s’explique par le fait que le budget de l’Union européenne repose sur un cadre financier pluriannuel allant de 2014 à 2020.
 
@@ -19580,7 +18834,6 @@ Un débat particulier aura lieu le lundi 23 octobre prochain dans l’hémicycle
 ## * * *
 
 <!-- p. 755 -->
-<!-- entete-page: — 755 — -->
 
 #### TITRE II DISPOSITIONS RELATIVES À L’ÉQUILIBRE DES RESSOURCES ET DES CHARGES
 
@@ -19611,7 +18864,6 @@ Le IV prévoit les modalités d’affectation d’éventuels surplus de recettes
 2019.
 
 <!-- p. 756 -->
-<!-- entete-page: — 756 — -->
 
 #### Les chiffres clés de l’article d’équilibre du projet de loi de finances pour 2018 (arrondi au dixième)
 
@@ -19642,7 +18894,6 @@ Ces éléments sont récapitulés dans le tableau d’équilibre général, ment
 ## Contrairement aux dépenses, les éléments relatifs aux ressources constituent de simples évaluations et non pas des plafonds à ne pas dépasser.
 
 <!-- p. 757 -->
-<!-- entete-page: — 757 — -->
 
 ## L’autorisation de percevoir les recettes est délivrée par l’article 1er du présent projet de loi de finances.
 
@@ -19677,7 +18928,6 @@ Le montant net des ressources pour le budget général s’établirait à 241,5 
 En 2018, les recettes fiscales nettes du budget général s’établiraient à 288,8 milliards d’euros, en baisse de 1,3 milliard d’euros par rapport à la prévision actualisée pour 2017, et en hausse de 4,7 milliards d’euros par rapport l’exécution constatée en 2016.
 
 <!-- p. 758 -->
-<!-- entete-page: — 758 — -->
 
 <!-- tableau id=p758-t098 pages=758 -->
 - **Titre** : LES RECETTES FISCALES NETTES DU BUDGET GÉNÉRAL DE L’ÉTAT 2016-2018
@@ -19722,7 +18972,6 @@ En 2018, les recettes fiscales nettes du budget général s’établiraient à 2
 ## Contrairement aux recettes, les montants ainsi fixés ne sont pas des évaluations mais des plafonds.
 
 <!-- p. 759 -->
-<!-- entete-page: — 759 — -->
 
 Le détail des plafonds de charges est prévu aux états B (répartition des crédits par mission), C (répartition des crédits par budget annexe) et D (répartition des crédits par compte d’affectation spéciale et compte de concours financiers) visés respectivement par les articles 29, 30 et 31 du présent projet de loi de finances.
 
@@ -19747,7 +18996,6 @@ Le détail des plafonds de charges est prévu aux états B (répartition des cr�
 ## Après prise en compte du solde des budgets annexes (13 millions d’euros), et des comptes spéciaux (1,4 milliard d’euros), le déficit budgétaire de l’État est estimé à 82,9 milliards d’euros pour 2018.
 
 <!-- p. 760 -->
-<!-- entete-page: — 760 — -->
 
 #### III. LE BESOIN ET LES RESSOURCES DE FINANCEMENT DE L’ÉTAT
 
@@ -19778,7 +19026,6 @@ Le solde du besoin de financement est couvert par des variations de dépôt de c
 (1) Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
 <!-- p. 761 -->
-<!-- entete-page: — 761 — -->
 
 Par ailleurs, suite à la ratification du traité instituant le Mécanisme européen de stabilité (MES) et, à l’instar de ce qui est autorisé pour le Fonds européen de stabilité financière (FESF), le ministre des finances et des comptes publics est également autorisé à effectuer des opérations de trésorerie avec le MES.
 
@@ -19803,7 +19050,6 @@ En application du 6° du I de l’article 34 précité de la LOLF, la première 
 ## À la différence des plafonds de dépenses qui sont ventilés entre le budget général, chaque budget annexe et chaque catégorie de comptes spéciaux, ce plafond recouvre l’ensemble des emplois rémunérés par l’État.
 
 <!-- p. 762 -->
-<!-- entete-page: — 762 — -->
 
 ## Le III du présent article fixe ce plafond à 1 960 333 ETPT au lieu de 1 944 325 ETPT en loi de finances pour 2017 (1), soit une hausse de 16 008 ETPT.
 

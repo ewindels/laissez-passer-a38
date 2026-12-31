@@ -77,7 +77,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -160,7 +159,6 @@ Fin 2023, la mission Culture comptait 72 opérateurs, qui ont reçu 1 530 M€ (
 [^1]: 1 Cf. Note d’exécution budgétaire 2021 - Mission Culture
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Mission Culture
 
@@ -195,7 +193,6 @@ Source Chorus – retraitement Cour des comptes
 Comme les années précédentes, la préparation du projet de loi de finances (PLF) 2023 a été rythmée par la procédure interministérielle pilotée par la direction du budget :
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 - conférence technique au mois de mars permettant une première expression des besoins pour 2023, éclairée par un bilan de l’exécution 2022 et une première analyse de la programmation des crédits 2023 ;
 
@@ -224,7 +221,6 @@ JOP 2024 ;
 - une hausse de 5,3 M€ du plafond des crédits HT2 du programme 224 - Soutien aux politiques du ministère de la culture pour poursuivre la transformation numérique du ministère, auxquels s’ajoutent +0,7 M€ consacrés à la politique internationale du ministère ;
 
 <!-- p. 13 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 13 -->
 
 - une croissance de + 51 M€ du plafond du programme 361 - Transmission des savoirs et démocratisation de la culture pour permettre de renforcer les moyens de fonctionnement et d’investissement de la SAS Pass Culture (+9,5 M€) ; ce plafond tient également compte du rebasage des bourses sur critères sociaux (+7,5 M€) et du renforcement des crédits alloués à l’éducation artistique et culturelle (+5 M€), ainsi que de la progression des moyens alloués à l’enseignement supérieur culture (+18,3 M€).
 
@@ -247,7 +243,6 @@ Le budget 2023 s’est construit en tenant compte des priorités suivantes :
 Contrairement à 2022, les programmes de la mission Culture ont été affectés par de nombreux transferts intervenus en gestion avec un solde des décrets de transfert en faveur du ministère : 0,54 M€ en AE et 4,27 M€ en CP.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t152 pages=14 -->
 - **Titre** : Tableau n° 1 : modifications de périmètre de la mission Culture intervenues en gestion 2023
@@ -285,7 +280,6 @@ Enfin, le ministère participe au financement de projets interministériels, not
 [^2]: 2 *programme 180 Presse et médias, programme 334 Livre et industries culturelles
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 ###### 2 - Changements d’imputation
 
@@ -308,7 +302,6 @@ Parmi les autres préconisations et réserves, le visa du CBCM souligne que l’
 [^3]: 3 Les taux différenciés ont été précisés par la circulaire DF-1BE-24-4110 du 30 novembre 2022.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### 2 - Le document prévisionnel de gestion des emplois et des crédits de personnel (DPGECP)
 
@@ -335,7 +328,6 @@ L’avis sur le programme 224 (HT2) - Soutien aux politiques du ministère de la
 L’avis sur le programme 361 - Transmission des savoirs et démocratisation de la culture était favorable avec réserves concernant le financement du dispositif « Eté culturel ». Celui-ci présente un risque car non budgété en PLF alors qu’il devrait faire l’objet d’un financement en gestion de 17 M€.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 ### II - La gestion des crédits et sa régularité
 
@@ -354,7 +346,6 @@ Les reports de crédits de 2022 sur 2023 sont élevés pour la cinquième année
 - 55,7 M€ en AE et 68,1 M€ en CP de fonds de concours liés dont 36,8 M€ liés à la restauration de Notre-Dame de Paris.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### 2 - Les fonds de concours et attributions de produits apparus en gestion
 
@@ -389,7 +380,6 @@ Les dégels des réserves de précaution ont permis de couvrir les principaux be
 29,3 M€ en AE et en CP, compte tenu des conséquences durables de la crise sanitaire sur le secteur de la création artistique et en particulier de l’emploi artistique,
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 - assurer le renouvellement des marchés de fluides des services à compétence nationale (SCN) (14,1 M€ en AE et 4,8 M€ en CP), - couvrir les tensions sur le versement des subventions pour la gestion du Pass Culture (32,8 M€ en AE et en CP lors du dégel anticipé en novembre, 6,9 M€ en AE et 6,8 M€ en CP en décembre, 26,1 M€ en AE et en CP en ouverture de crédits en loi de fin de gestion), - honorer la participation de la France à l’Alliance internationale pour la protection du patrimoine dans les zones de conflit (ALIPH) et également pour organiser les Etats généraux de l’information souhaités par le Président de la République (3 M€ en AE et 2 M€ en CP).
 
@@ -406,7 +396,6 @@ Le dégel total de la réserve de précaution a permis de faire face au surcoût
 Le programme 175 a bénéficié d’un dégel partiel de la réserve de précaution (49,2 M€ en AE et 39,8 M€ en CP) afin de financer notamment le réengagement des marchés de fluides 2024-2026 des services à compétence nationale (SCN) à hauteur de 13,1 M€ en AE et 3,7 M€ en CP ainsi que des besoins spécifiques comme le lancement d’études pour le site d’Oradour sur Glane, contribution du ministère au GIP Libération (1,1 M€ en AE=CP). Le dégel a également permis de neutraliser la fiscalité appliquée au Loto du Patrimoine (15 M€), de financer les surcoûts liés au chantier de Villers-Cotterêts (16 M€ en AE=CP) et d’augmenter la subvention pour le Fonds national d'archéologie préventive (FNAP) afin d’éviter une rupture de trésorerie en 2024.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les décrets de virement intervenus en gestion 2023 ont permis également de financer les mesures catégorielles des établissements publics (EP) et la mise en œuvre d'une prime exceptionnelle pour les contractuels de ces EP (3,3 M€ en AE=CP), compléments qui ont été versés en fin de gestion. Les EP de Versailles et de Fontainebleau ont bénéficié de dérogations en fin de gestion (permises après remontée de crédits en provenance des DRAC) de respectivement de 5 M€ et de 2 M€ en CP destinées à leur schéma directeur, ces crédits venant ainsi minorer le montant des restes à payer.
 
@@ -431,7 +420,6 @@ Les différentes attributions de produits reposent toutes sur un décret simple 
 Le dialogue avec le CBCM s’est poursuivi sur le contrôle interne budgétaire en 2023, dans les conditions prévues par la Charte ministérielle de contrôle interne, validée dans sa dernière version à l’occasion du comité des responsables financiers (COREFI) du 29 janvier 2020. Ces échanges ont notamment eu pour objectifs de préparer le Comité de maîtrise des risques (CMR), dont la cartographie des risques financiers, présentée à cette instance.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 Le CMR s’est réuni le 20 novembre 2023. Il a validé l’actualisation de la cartographie des risques métier et financiers de niveau stratégique ainsi que la feuille de route en matière de contrôle interne pour l’administration centrale, les services déconcentrés et les organismes sous tutelle du ministère. La réunion a également permis de réaliser un premier bilan sur la mise en œuvre de la réforme de la responsabilité des gestionnaires publics, et de présenter le calendrier de préparation des demandes de remboursement des mesures du plan de relance auprès de la Commission européenne.
 
@@ -460,7 +448,6 @@ Le CBCM signale également qu’en dépit de la diffusion le 10 avril 2023 d’u
 Ces résultats contrastés témoignent d’une évolution des procédures et des pratiques au cours de l’année 2023 entre l’ordonnateur et le contrôle budgétaire et font ressortir le besoin de renforcer en 2024 les actions d’accompagnement de l’ensemble des acteurs de la chaine budgétaro-comptable. Pour autant, le contrôle budgétaire souligne la qualité du travail de la mission du contrôle interne pour la maîtrise des risques et ses efforts pour faire progresser l’ensemble des services ministériels dans la gestion des risques.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Enfin, le CBCM regrette le faible avancement (5% pour l’un des risques) du plan d’actions lié aux risques identifiés sur le processus « Pilotage et organisation de la fonction comptable » depuis 2021, alors que l’entrée en vigueur du nouveau régime de responsabilité financière des gestionnaires publics est effective depuis le 1er janvier 2023. A cela s’ajoute une demande d’échéance au printemps 2024 et non fin d’année du plan d’actions du nouveau risque relatif à la dégradation du DGP.
 
@@ -477,7 +464,6 @@ L’exécution 2023, tant en AE et en CP, a excédé les crédits ouverts en dé
 Source : Chorus, retraitement Cour des comptes
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 ###### Graphique n° 5 : LFI et Exécution 2019-2023 (CP, M€)
 
@@ -506,7 +492,6 @@ En 2023, si les crédits votés en LFI ont progressé de 7,5 %, passant de 3 460
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Le détail par programme permet de constater que tous les programmes sont concernés par cette hausse entre crédits votés et crédits disponibles.
 
@@ -548,7 +533,6 @@ La consommation quasi-totale des crédits ne laisse subsister que des reports ma
 [^4]: 4 Les rétablissements de crédits ne donnent lieu à aucun acte réglementaire ou disposition législative, mais, annulant une dépense, ils ont pour conséquence d’augmenter non pas le montant des crédits disponibles mais le solde restant disponible de chaque programme. Le recours aux rétablissements de crédits est une procédure en gestion qui permet de pallier les aléas de gestion. Le montant fluctue donc d’une année sur l’autre en fonction de la gestion et des potentielles difficultés rencontrées au cours de l’année.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 #### B - Les composantes de la dépense : analyse par titre
 
@@ -592,7 +576,6 @@ Source : ministère de la culture
 Deux titres représentent une part prépondérante des crédits consommés, les dépenses de fonctionnement (dont les subventions pour charge de service public des opérateurs du ministère) et les dépenses d’intervention qui, entre 2018 et 2023, ont augmenté respectivement de + 27,1 % et + 64,6 %. Ces augmentations s’expliquent d’une part, par les délégations de gestion au CNL et à l’INP en 2022 (respectivement 1 M€ et 1,2 M€), et au Mobilier national en 2023 (20,4 M€), qui ont eu pour effet de transférer des crédits T2 en catégorie 32, ainsi d’augmenter les enveloppes de fonctionnement, d’autre part, depuis 2021, la hausse des dépenses de guichet de type Pass Culture.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 L’évolution des dépenses d’investissement et des dépenses d’opérations financières résulte de la transformation de la catégorie 72 « dotations en fonds propres des opérateurs » en catégorie 53 « subventions pour charges d’investissement » prévu par la loi organique n°2021-1836 du 21 décembre 2021 de modernisation de la gestion des finances publiques.
 
@@ -607,7 +590,6 @@ Les dépenses de personnel (titre 2) ne représentent plus que 18 % des CP de la
 Depuis le 1er janvier 2023, l’établissement public du Mobilier national bénéficie d’une délégation de gestion des personnels titulaires et contractuels affectés en son sein. Cette délégation s’est traduite par le transfert, en provenance du programme 224 (Titre 2) et à destination du programme 131 (Titre 3), des agents qui étaient auparavant directement rémunérés par le ministère, soit 338 ETPT. Le ministère dresse un bilan positif de ce transfert sans tension sociale.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Si aucune nouvelle délégation de gestion n’est prévue pour 2024, le service des ressources humaines recense les établissements publics susceptibles de bénéficier d’une délégation de gestion à moyen terme.
 
@@ -633,7 +615,6 @@ Source : ministère de la culture
 En 2023, le plafond d’emplois ministériels autorisé par la LFI était de 9 111 ETPT, il a été diminué de -4,33 ETPT (soit -6 ETPT en transferts sortants et 1,67 ETPT en transferts entrants), ces mouvements étant retracés dans deux décrets portant transfert de crédits, n°2023-511 en date du 27 juin 2023 et n°2023-1061 du 20 novembre 2023.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le plafond exécuté présente une situation comparable à celle des trois années précédentes de sous-exécution de l’objectif législatif, l’écart étant de -148 ETPT.
 
@@ -662,7 +643,6 @@ Depuis plusieurs années, la Cour rappelle qu’il est indispensable que le mini
 Selon le ministère, elle le sera en mars, après la publication des comptes financiers des établissements. Pour autant, il n’est pas besoin de disposer des comptes financiers arrêtés pour obtenir des opérateurs l’information d’exécution au 31 décembre de leur plafond d’emploi, d’autant plus que leur capacité d’autofinancement à fin 2023 a pu être transmise à la Cour (cf. infra).
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 L’exécution du schéma d’emplois
 
@@ -686,7 +666,6 @@ La cible du schéma en ETP a été quasiment atteinte (+6,5 ETP au lieu de +7), 
 Comme l’an dernier, le ministère connaît des difficultés pour recruter sur les filières de surveillance, technique et scientifique, les soldes les plus négatifs pouvant être observés sur ces filières (voir tableau infra). La Cour réitère sa préoccupation à l’égard de cette perte d’attractivité. Or, les grands chantiers patrimoniaux exigent un contrôle scientifique et technique accru, que les services déconcentrés de l’État peinent aujourd’hui à fournir. Dans le même temps, les emplois administratifs continuent à progresser, du fait de l’imputation sur cette filière de l’ensemble des mouvements liés aux contractuels (à l’exception des enseignants des écoles d’architecture). Il convient néanmoins de fiabiliser ces imputations afin d’accroître la lisibilité du schéma d’emplois ministériels et la traçabilité des effectifs par filière.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t138 pages=30 -->
 - **Titre** : Tableau n° 9 :  exécution du solde de schéma d’emplois par filière (en ETP et ETPT)
@@ -727,7 +706,6 @@ La hausse de la valeur du point d’indice de la fonction publique, de +1,5%, in
 Ces mesures comprennent notamment la reconduction de la garantie individuelle du pouvoir d’achat (GIPA), le rehaussement des bas salaires via une attribution de points supplémentaires, le versement de la prime pouvoir d’achat, la prise en charge des transports collectifs à 75 %. Sont également financés par ce biais les mesures générales telles que les hausses de la valeur du SMIC intervenues au 1er janvier et 1er mai 2023, la hausse du forfait Navigo et celle du forfait mobilités durables.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 L’exécution 2023 du titre T2 s’est élevée finalement à 518,93 M€ en AE=CP hors CAS pensions. Ce montant est provisoire (même s’il retrace assez fidèlement les grands déterminants de la dépense) en raison du processus de consolidation : seule l’exécution présentée au rapport annuel de performance pourra être considérée comme définitive.
 
@@ -757,7 +735,6 @@ L’écart entre la prévision d’exécution des dépenses de personnel 2023 et
 Ainsi, la prévision 2023 figurant au PLF a été révisée pour tenir compte des mesures générales issues du rendez-vous salarial de juin 2023, comprenant la revalorisation du point d’indice de la fonction publique de +1,5 %, intervenue au 1er juillet 2023, le rehaussement des bas salaires via l’attribution de +1 à 9 points en bas de grille des catégories B et C, la reconduction de la garantie individuelle de pouvoir d’achat, le versement de la prime pouvoir d’achat et l’augmentation de la prise en charge des transports collectifs de 50 à 75 %. D’autres mesures générales, comme la hausse du SMIC, le surcoût du passe Navigo et la hausse du forfait mobilité durable, ne figuraient également pas en PLF 2023.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Ces dépenses supplémentaires sont compensées par un solde du glissement vieillesse-technicité (GVT, 1,68 M€) inférieur à la prévision (4,16 M€), et un moindre coût des mesures initialement prévues en projet de loi de finances (hausse des dépenses au titre de la protection sociale complémentaire, dépenses au titre de l’apprentissage, de l’indemnité pour télétravail, mesures de reclassement des catégories B et C).
 
@@ -798,7 +775,6 @@ La catégorie 31 comprend également beaucoup de dépenses « métier » qui ne 
 - la rationalisation des achats du ministère grâce à une meilleure anticipation (adéquation préalable de l’expression des besoins selon l’offre du marché économique) et par la mutualisation des procédures en interne et en interministériel ;
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 - le suivi des achats de prestations intellectuelles par le comité ministériel d’engagement (CME). En 2023, le ministère a réalisé une économie de 32% par rapport à l’objectif cible assigné sur 8 types de prestations intellectuelles. Un nouvel objectif devrait être fixé par la direction du budget pour 2024.
 
@@ -832,7 +808,6 @@ Sur le programme 175, la hausse des dépenses d’intervention traduit le soutie
 En 2021, le nouveau programme 361 a regroupé les crédits précédemment portés par le programme 186 - Recherche culturelle et culture scientifique et par le programme 224 (actions 01, 02 et 09 transférées vers le P 361).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t138 pages=34 -->
 - **Titre** : Tableau n° 14 : composantes des dépenses d’intervention (CP exécutés en M€)
@@ -872,7 +847,6 @@ La programmation de ces grands travaux n’est pas exhaustive puisque ne sont pr
 653,9 M€ de CP restent à verser sur des opérations engagées parfois depuis 2011, pour une participation globale du ministère de 956,6 M€. La capacité à réaliser ce programme de grands travaux dans les années à venir mérite d’être examinée.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 Certes, parmi les grands travaux, le projet de reconversion des ateliers Berthier en cité du théâtre (coût global 115,8 M€) a été déprogrammé en 2023 afin de participer au rééquilibrage de la programmation des grands investissements du ministère sur 2023-2027 et aux mesures d’économies demandées à partir de 2024. Néanmoins, la Cour s’interroge sur le processus de décisions, notamment sur l’échéancier des priorités.
 
@@ -909,7 +883,6 @@ Des surcoûts supplémentaires sont à prévoir du fait du renchérissement du c
 Concernant la soutenabilité du programme d’investissements, le ministère estime assurer « un suivi fin par les services financiers ». Ainsi, au PLF 2023, les crédits supplémentaires obtenus (+24,75 M€) afin de financer les grands projets d’investissement étaient adossés « sur un travail de recensement des différents projets en cours du ministère, et de construction d’une chronique de décaissement par programme correspondant à leurs échéanciers de paiement, partagé avec Bercy ». Le ministère indique également le financement intégral de la trajectoire de la LPFP 2023-2027, « suite aux arbitrages pris en 2023 ayant lissé certains schémas directeurs et déprogrammé des opérations dont les dépassements de coûts étaient jugés trop importants ».
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le ministère indique l’existence d’une programmation des grands projets (2023-2027) qui concerne toute opération d’un montant supérieur à 5 M€, qu’elle soit incluse ou non dans un schéma directeur, en cours ou à venir, sans préciser explicitement si elle intègre les grands travaux à l’étude et en préfiguration, comme la mission de préfiguration du musée-mémorial du terrorisme, dont la maîtrise d’ouvrage pour la réhabilitation du monument historique devant accueillir le musée-mémorial assurée par le ministère a bénéficié de 11,4 M€ d’AE et 1,2 M€ de CP en décrets de transfert au titre de l’exercice 2023.
 
@@ -936,7 +909,6 @@ Les charges à payer correspondent aux futures dépenses dont le service fait a 
 Le montant des charges à payer en fin d’exercice n’est pas encore disponible : il s’obtient par une restitution produite par l’Agence pour l’informatique financière de l’Etat (AIFE) détaillant les dépenses obligatoires, ensuite retraitées par les directions générales pour obtenir les charges à payer en fin d’exercice au moment des réunions de programmation initiale, soit en février.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 <!-- tableau id=p037-t171 pages=37 -->
 - **Titre** : Tableau n° 17 : charges à payer en fin d’exercice de 2016 à 2023 (en M€)
@@ -975,7 +947,6 @@ La Cour ne peut que formuler les mêmes constats que les années passées sur l�
 Néanmoins, il est noté que face à la reprise des grands chantiers patrimoniaux qui explique la hausse des restes à payer en 2022, le ministère a mis en place un comité des investissements semestriel, qui s’est réuni pour la première fois en décembre 2022, et dont la mission est de faire une revue systématique des autorisations d’engagement des années antérieures. « Le ministère de la culture dispose ainsi d’une vision consolidée des crédits dédiés à ses grands projets immobiliers, des AE déjà engagés et du calendrier de décaissement des CP correspondants sur les cinq prochaines années. »
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Plus spécifiquement, en 2023, l’utilisation de tranches fonctionnelles (TF) a été étendue à la convention-cadre liant le ministère de la culture et l’OPPIC pour la réalisation de travaux urgents ou d’entretien courant sur son patrimoine immobilier. « Les opérations portées sur la convention cadre font l’objet d’un suivi consolidé par l’OPPIC et d’une validation semestrielle par les différents services du ministère et le CBCM, permettant de suivre réajuster au besoin les échéanciers de CP. »
 
@@ -1006,7 +977,6 @@ Les crédits éligibles aux reports s’élèvent à 158,86 M€ en AE et 119,02
 Si la LPFP 2023-2027 a été promulguée le 18 décembre 2023, le projet de loi a été préparé en même temps que la loi de finances pour 2023. Les plafonds pluriannuels arbitrés dans le cadre de la LPFP 2023-2027 servent donc de référence pour la trajectoire pluriannuelle.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 <!-- tableau id=p039-t138 pages=39 -->
 - **Titre** : Tableau n° 20 : plafonds de crédits alloués
@@ -1049,7 +1019,6 @@ Le Rapport sur l’impact environnemental du budget de l’Etat estime que la mi
 [^5]: 5 https://www.ecologie.gouv.fr/services-publics-ecoresponsables
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Le ministère de la culture considère que cette cotation, à l’initiative de la direction du Budget, utilise une nomenclature ne correspondant pas à la nomenclature budgétaire ministérielle et, de fait, ne peut pas prendre en compte les différentes actions contribuant à la transition écologique en lien avec les cinq chantiers annoncés en septembre 2022 et déclinés dans le guide Transition écologique de la culture6 publié en décembre 2023, à savoir :
 
@@ -1074,7 +1043,6 @@ En 2023, le ministère de la culture et le Secrétariat général pour l’inves
 [^6]: 6 https://www.culture.gouv.fr/content/download/338815/6098806?version=43
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 Programme par programme, les enjeux spécifiques identifiés sont les suivants :
 
@@ -1091,7 +1059,6 @@ Quant aux opérateurs, lors du renouvellement des contrats d’objectifs et de p
 [^7]: 7 https://www.legifrance.gouv.fr/circulaire/id/44936
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t069 pages=42 -->
 |  |
@@ -1126,7 +1093,6 @@ De manière structurelle, il apparaît qu’un faible nombre d’indicateurs con
 Suite à la crise sanitaire, le ministère a procédé à une revue des indicateurs afin de tenir compte de l’impact du contexte sur la performance de l’action publique et les résultats des établissements publics (chiffres de fréquentation, taux de ressources propres, espaces ouverts à la visite, etc.). La normalisation de la situation au cours de l’exercice 2022 s’est accompagnée d’une redéfinition des cibles dans les Projets annuels de performance, avec un retour aux valeurs antérieures à 2020.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Hormis le changement relatif à l’indicateur 3.2 – Taux de ressources propres des institutions patrimoniales et architecturales du programme 175, les changements notables intervenues en 2023 concernent le programme 224. L’ensemble des indicateurs préexistants ont été supprimés : 1.1 – Coût des fonctions soutien par ETP (hors charges immobilières) ; 1.2 – Efficience de la gestion immobilière ; 1.3 – Indicateur transversal d'efficience de la fonction achats. Les indicateurs suivants s’y sont substitueront par création : 1.1 – Taux de féminisation dans les nominations ; 1.2 – Taux de dématérialisation des démarches de subvention et taux de satisfaction usager sur les démarches en ligne ; 1.3 – Délais de paiement.
 
@@ -1192,7 +1158,6 @@ L’apport des partenaires privés est estimé à 9 M€.
 Il est à noter qu’en 2022 les subventions au titre de la part collective ont été sous-consommées et ont donné lieu à des reports sur l’exercice 2023.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t138 pages=46 -->
 - **Titre** : Tableau n° 23 : consommation des subventions des autres ministères
@@ -1238,7 +1203,6 @@ Ce montant est évalué par le ministère selon les modalités suivantes, sur le
 [^11]: 11 DEPS, Enquête sur pratiques culturelles, 1973-2018, 2020.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t138 pages=48 -->
 - **Titre** : Tableau n° 24 : autres dispositifs (en M€)
@@ -1291,7 +1255,6 @@ La présentation de la créance fiscale mentionnée dans le tome 2 Voies et Moye
 [^12]: 12 Chiffrages PLF 2024 Évaluation des Voies et moyens tome 2 - dépenses fiscales.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t138 pages=50 -->
 - **Titre** : Tableau n° 25 : dépenses fiscales par programme (en M€)
@@ -1364,7 +1327,6 @@ Cette prorogation anticipée permet d’offrir aux entreprises une visibilité s
 L’article 59 de la loi de finances pour 2024 permet au producteur d’un artiste émergent de bénéficier d’une date dérogatoire dépassant la jauge définie par décret pour les concerts de musiques actuelles (fixée à 2 100 places) lors d’une tournée afin de conserver le bénéfice du crédit d’impôt. Afin de circonscrire le nombre de salles rendues éligibles, cette date dérogatoire est elle-même limitée par une jauge de 2 900 places.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 En effet, il est d’usage dans le secteur des musiques actuelles que pour la promotion d’un artiste, les producteurs choisissent de programmer une date dans une salle plus grande à forte visibilité médiatique. Cette date, pour des raisons de stratégie de vente, s’insère souvent au milieu de la tournée. Quand bien même la tournée se poursuit ensuite dans des salles plus modestes, cette seule date promotionnelle mettait fin à l’éligibilité des dépenses au crédit d’impôt, alors qu’elle ne permet pas d’affirmer que l’artiste a atteint un critère de notoriété. Il est également souligné que cette date est souvent financée à perte par le producteur.
 
@@ -1411,7 +1373,6 @@ Par ailleurs, ces données étant couvertes par le secret fiscal, seule une agr�
 Une avancée est néanmoins à saluer, avec l’obligation déclarative pour les dons d’entreprises supérieurs à 10 000 euros. En effet, en application du 6 de l'article 238 bis du code général des impôts (CGI), les entreprises qui effectuent au cours d'un exercice plus de 10 000 € de dons et versements ouvrant droit à la réduction d'impôt prévue à ce même article, doivent déclarer à l’administration fiscale le montant et la date de ces dons et versements, l'identité des bénéficiaires ainsi que, le cas échéant, la valeur des biens et services reçus, directement ou indirectement, en contrepartie. Cette obligation déclarative s’applique aux exercices ouverts depuis le 1er janvier 2019, conformément à l'article 149 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019. Toutefois, les données issues de cette déclaration n’ayant été mises à la disposition du ministère de la culture par la DGFIP qu’au dernier trimestre 2023, ce dernier a indiqué que leur exploitation était encore en cours15.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Eu égard aux enjeux financiers, l’évaluation du phénomène de dépenses fiscales devrait être poursuivie et amplifiée, dans une logique interministérielle accrue impliquant pleinement l’ensemble des services du ministère des comptes publics. A terme, l’objectif de sincérisation des dépenses fiscales culturelles, relevant à ce jour de la mission Sport, Jeunesse et Vie associative, doit être un objectif prioritaire avec en vue le r attachement à la mission Culture.
 
@@ -1469,7 +1430,6 @@ Le principal facteur d’évolution entre 2022 et 2023 est la délégation de ge
 Les concours exceptionnels octroyés aux opérateurs culturels leur ont permis de reconstituer leur trésorerie prudentielle. Néanmoins, la majorité d’entre eux ont une capacité d’autofinancement en 2023 inférieure à celle de 2019.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t138 pages=56 -->
 - **Titre** : Tableau n° 28 : équilibre financier des principaux opérateurs soutenus durant la crise
@@ -1538,7 +1498,6 @@ Les effets de l’inflation sur les dépenses du ministère et de ses opérateur
 La mission Culture a bénéficié de 71,68 M€ en LFI 2023 au titre des effets de l’inflation, laissant à la charge du ministère et de ses opérateurs un surcoût de 120,86 M€. Dans la mesure du possible, les surcoûts ont dû être absorbés en fonctionnement et en investissement par des économies, le développement des ressources propres (dont des mesures tarifaires adoptées en 2023 et qui produiront leurs effets en 2024) ou un lissage ou un décalage des dépenses.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Compte tenu de l’ampleur de ces surcoûts, malgré ces mesures d’économie ou de recettes nouvelles, le ministère a activé différents leviers budgétaires, non pérennes et contraints en gestion :
 
@@ -1603,7 +1562,6 @@ Outre les crédits budgétaires classiques, l’amortisseur électricité, mis e
 [^16]: 16 L’estimation a été réalisée par le ministère à partir des dépenses d’électricité des opérateurs en 2022, majorées des prévisions d’augmentation des prix de la DAE.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 A moyen terme, en dehors de l’amortisseur électricité, le seul mécanisme, certes indirect, mais pérenne, permettant de faire face à l’inflation, est le soutien aux investissements en faveur de la transition écologique. Le ministère a ainsi obtenu l’engagement qu’en 2024, 40 M€ seraient fléchés au sein des « fonds verts » du Gouvernement (appels à projets de la DIE, fonds vert à la main des préfets). La prolongation de l’engagement à financer les investissements permettant de générer des économies d’énergie sera donc sans doute un sujet de budgétisation dès le PLF 2025.
 
@@ -1640,7 +1598,6 @@ MOYENS CONSACRÉS PAR L’ETAT À LA POLITIQUE DE LA CULTURE
 - le Fonds stratégique pour le développement de la presse pour la compétitivité du secteur de la presse (7 M€).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATION ___________________________
 
@@ -1653,7 +1610,6 @@ La Cour maintient sa recommandation :
 ## Annexes
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1678,7 +1634,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Cette recommandation est formulée par la Cour depuis plusieurs années. Comme répété chaque année également, le ministère de la culture y souscrit pleinement, et a engagé plusieurs travaux permettant d’y répondre et d’améliorer le suivi des autorisations d’engagement (AE) des années antérieures et des prévisions de consommation de crédits de paiement (CP).
 
@@ -1719,7 +1674,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- tableau id=p068-t116 pages=68 -->
 | dans le temps les dépenses fiscales rattachées à la mission Culture. (Ministère de la culture). | industrielle et numérique, à partir de l’exploitation des déclarations fiscales des contribuables. Celles-ci étant couvertes par le secret fiscal, seule une agrégation statistique peut être transmise au ministère de la culture, rendant les exercices d’évaluation autonome des impacts économiques mal aisés, les agrégats transmis au ministère changeant par ailleurs d’une année sur l’autre, y compris lorsque la période d’étude reste identique. Le concours de l’IGF pour réaliser des évaluations ne peut être assuré de façon systématique, nombre de nos dispositifs fiscaux étant de trop faible envergure pour être intégrés au plan de charge de l’inspection. |
@@ -1774,7 +1728,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : bilan détaillé et commenté de plusieurs grandes opérations d’investissement
 
@@ -1841,7 +1794,6 @@ La phase 3 (2026-2031) est en cours de planification, et porte notamment sur la 
 Le secrétariat général pour l’investissement a confirmé que ce projet n’entrait pas dans le périmètre des investissements nécessitant une évaluation socio-économique, s’agissant d’un schéma directeur pluriannuel.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ###### 3. Le schéma directeur immobilier de l’EP de Versailles
 
@@ -1900,7 +1852,6 @@ L’avenir du Centre Pompidou s’articule autour de trois projets majeurs à sa
 porté par le schéma directeur technique (SDT). Le SDT, portant exclusivement sur des travaux de nature technique ou de mise en sécurité, nécessitera la fermeture du bâtiment principal de début 2026 à fin 2030. Ce SDT, sous MOA déléguée à l’OPPIC, a été présenté en CMPI les 5 juillet 2016 et 22 janvier 2021. Il a en outre fait l’objet d’un arbitrage en RIM le 15 décembre 2020 pour un coût prévisionnel de 210 M€ TTC TDC. Sa mise en œuvre a ensuite été décalée sur la période 2026-2030, à la demande du nouveau président de l'EP afin notamment de maintenir le musée ouvert pendant les JOP. Compte tenu des dernières prévisions d'inflation sur la période, le coût prévisionnel des travaux actualisé de cette opération s'établit désormais à 262 M€ TTC TDC (novembre 2022) dont le financement sera assuré par le ministère de la culture.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 - la requalification générale des espaces qui intègre notamment les travaux de réaménagement de la bibliothèque publique d’information (Bpi), portée par le schéma directeur culturel (SDC).
 
@@ -1943,7 +1894,6 @@ Le coût prévisionnel s’élève à 96 M€ TTC TDC en incluant le mobilier sp
 Le planning prévisionnel de l’opération prévoit un démarrage des travaux en octobre 2024 et une livraison du bâtiment fin 2027.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ###### Evaluation socio-économique (ESE)
 
@@ -2002,7 +1952,6 @@ Le schéma directeur, issu d’une étude de programmation réalisée en 2010/20
 La salle Firmin Gémier a été rénovée et a rouvert au public le 14 septembre 2017.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Le projet de rénovation de la salle Jean Vilar a démarré : le PC a été obtenu en janvier 2023. Le curage des installations est achevé, des travaux de désamiantage et déplombage sont en cours mais prendront plus de temps que prévu en raison de la nécessité d’obtenir des diagnostics plus poussés. Le chantier a pris du retard et sa livraison est repoussée à début août 2026.
 
@@ -2075,7 +2024,6 @@ Les principaux objectifs du projet d’extension-réhabilitation sont les suivan
 - inscrire le projet dans le patrimoine historique de Candilis et Malebranche, ainsi que dans le Projet de Renouvellement Urbain (PRU) Mirail Université ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 - allier la qualité patrimoniale à la qualité environnementale et la performance énergétique en inscrivant le projet dans une logique de développement durable ;
 
@@ -2148,7 +2096,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 <!-- tableau id=p082-t114 pages=82 -->
 | Numéro | Libellé législatif | Chiffrage 2022 PLF 2022 (M€) | Chiffrage 2023 PLF 2023 (M€) | Chiffrage 2024 PLF 2023 (M€) |

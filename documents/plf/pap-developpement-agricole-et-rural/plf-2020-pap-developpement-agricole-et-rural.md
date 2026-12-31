@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -85,7 +84,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Développement agricole et rural
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLF 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -118,7 +115,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Développement agricole et rural Mission 9 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -145,7 +141,6 @@ Le programme 775 soutient les chambres d’agriculture, les coopératives agrico
 Le programme 776 finance quant à lui des programmes annuels de développement agricole et rural des instituts techniques agricoles, des actions d’accompagnement en appui de ces programmes annuels, et des projets de recherche, d’innovation et de partenariats, sélectionnés dans le cadre d’appels à projets, qui se déroulent, en moyenne, sur 3,5 ans. Pour inciter les acteurs du développement agricole, de la recherche et de la formation à travailler ensemble, deux outils sont mis en œuvre : l'unité mixte technologique (UMT) regroupant les organismes de recherche et les instituts techniques, et le réseau mixte technologique (RMT) piloté par un organisme de développement (chambre d'agriculture, centre ou institut technique) en partenariat avec les organismes de recherche et de formation.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 <!-- tableau id=p010-t187 pages=10 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -182,7 +177,6 @@ Les appels à projets suivants sont mobilisés pour répondre aux enjeux de cett
 - l’appel à projets du programme « expérimentation » vise à renforcer l’efficacité économique des filières tout en contribuant à la transition agro-écologique de l’agriculture française. Il comprend des actions d’expérimentations conduites dans l’ensemble des filières. Il est opéré par FranceAgriMer ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Développement agricole et rural Mission 11 -->
 
 - l’appel à projets pour la constitution de Réseaux Mixtes Technologiques vise à mettre en réseau les acteurs de la recherche académique, de la recherche appliquée, du développement et de la formation afin de favoriser l’émergence de consortium à même de répondre aux appels à projets en lien avec leur thématique. Il est opéré par la DGER.
 
@@ -203,7 +197,6 @@ Les valeurs-cibles des indicateurs du PAP 2020 :
 - s'agissant des appels à projets, la « part des financements impliquant une unité mixte technologique (UMT) ou un réseau mixte thématique (RMT) » prévue à 57 %.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2020 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -222,7 +215,6 @@ Les valeurs-cibles des indicateurs du PAP 2020 :
 (+ : excédent ; - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Développement agricole et rural Mission 13 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -241,7 +233,6 @@ Il est encore trop tôt pour avoir une estimation fiable du chiffre d’affaires
 Comme tout compte d'affectation spéciale, le montant des engagements du CAS DAR en 2020 sera ajusté tout au long de l'année, à due concurrence des recettes réellement encaissées.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement agricole et rural Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -272,7 +263,6 @@ Comme tout compte d'affectation spéciale, le montant des engagements du CAS DAR
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Développement agricole et rural Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -305,7 +295,6 @@ Comme tout compte d'affectation spéciale, le montant des engagements du CAS DAR
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 775 -->
 
 # Développement et transfert en agriculture
 
@@ -323,7 +312,6 @@ Comme tout compte d'affectation spéciale, le montant des engagements du CAS DAR
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -356,7 +344,6 @@ OBJECTIF Orienter les structures chargées du conseil aux agriculteurs vers le d
 INDICATEUR Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement et transfert en agriculture Programme n° 775 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -385,7 +372,6 @@ Précisions méthodologiques
 Mode de calcul : Le numérateur tient compte du nombre d’ETP consacrés par les organismes bénéficiaires du programme 775 aux deux thématiques prioritaires suivantes du PNDAR : «Conception et conduite de systèmes de production basés sur les principes de l’agro-écologie  », et « Anticipation et adaptation aux dynamiques globales de changement». Le dénominateur comptabilise le nombre total d’ETP consacrés à la mise en œuvre des programmes de développement agricole et rural par les organismes bénéficiaires du programme 775. Sources des données  : Direction générale de la performance économique et environnementale des entreprises (DGPE) – Ministère de l’agriculture et de l'alimentation. Les données sont issues du logiciel DARWIN dans lequel les organismes exécutant des programmes pluriannuels cofinancés par le programme 775 inscrivent annuellement les informations concernant leurs programmes prévisionnels et réalisés. Les chambres d’agriculture, l’APCA, Coop de France et les ONVAR renseignent le logiciel DARWIN depuis 2009 sous le contrôle de la DGPE. Les données enregistrées sur la base de données DARWIN permettent aux services de calculer le ratio correspondant à l’indicateur.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -396,7 +382,6 @@ La valeur cible de l'indicateur a successivement été réévaluée : de 50% en 
 L’objectif d’affecter plus de 65% des effectifs financés par le programme 775 à des actions en faveur de l’agro-écologie traduit la volonté du ministre chargé de l’agriculture de mobiliser les moyens du programme au service de la transition écologique de l'agriculture française.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -423,7 +408,6 @@ L’objectif d’affecter plus de 65% des effectifs financés par le programme 7
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -448,7 +432,6 @@ L’objectif d’affecter plus de 65% des effectifs financés par le programme 7
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 23 -->
 
 <!-- tableau id=p023-t226 pages=23 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -463,7 +446,6 @@ L’objectif d’affecter plus de 65% des effectifs financés par le programme 7
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -506,7 +488,6 @@ Le programme 775 est défini en cohérence avec les objectifs du Programme natio
 - d'appels à projets nationaux et d'actions transversales.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 25 -->
 
 Le programme 775 permet ainsi aux différents acteurs du développement agricole et rural d'engager des actions de fond visant à décliner le projet agroécologique notamment dans les domaines de la protection des milieux, de la soutenabilité des modes de production ou encore de l'évolution des systèmes d'exploitation et des pratiques techniques vers la double performance économique et environnementale.
 
@@ -519,7 +500,6 @@ Le ministre chargé de l’agriculture arrête chaque année la répartition des
 - le conseil scientifique de l'APCA et d'autres comités scientifiques en tant que de besoin.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -555,7 +535,6 @@ Le ministre chargé de l’agriculture arrête chaque année la répartition des
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -601,7 +580,6 @@ les ONVAR sélectionnés par un appel à propositions conduisent des programmes 
 dans un souci de transversalité et de décloisonnement des réseaux, les différents bénéficiaires du CASDAR seront mobilisés afin de participer à des actions thématiques transversales et aux chantiers nationaux prévus dans la note d’orientation du Programme national de développement agricole et rural du 23 juin 2013.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les crédits de l’action 1 : « développement et transfert » assurent le financement, à hauteur de :
 
@@ -649,7 +627,6 @@ Les crédits de cette sous-action financent les actions supports du programme 77
 Les crédits de l’action 2 permettent de couvrir les frais de logistique afférents à la gestion et à la mise en œuvre des programmes et projets (organisation de réunions techniques, logiciels, frais de déplacements d'experts et membres de commissions et de jury, etc.).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 29 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -670,7 +647,6 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique affé
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PROGRAMME 776 -->
 
 # Recherche appliquée et innovation en agriculture
 
@@ -688,7 +664,6 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique affé
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -733,7 +708,6 @@ les programmes pluriannuels, mis en œuvre par les instituts techniques agricole
 - les actions thématiques transversales constituent une modalité, introduite dans le PNDAR 2014-2020. Elles représentent 8 % des dépenses, et visent à mieux coordonner et mutualiser les travaux sur certaines thématiques prioritaires d’intérêt commun au réseau des ITA, qui étaient initialement traitées dans le cadre des programmes pluriannuels et annuels des ITA ou dans les appels à projets ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 Recherche appliquée et innovation en agriculture PRÉSENTATION STRATÉGIQUE Programme n° 776 33 -->
 
 - les appels à projets sont publiés annuellement et portent sur des thématiques de recherche définies par le ministre chargé de l’agriculture, en tenant compte des besoins des filières professionnelles et des attentes de la société. Ils représentent 34 % des dépenses. Ils s’inscrivent dans le cadre de l’action 3.2 - Soutien aux projets d’innovations collaboratives et territoriales du volet agricole du grand plan d’investissement visant à accompagner le développement des filières de produits agricoles, agroalimentaires, de l’aquaculture et de la pêche et accélérer la transformation de ces secteurs. Le volet agricole du GPI correspond, au sein de l’axe 3 du GPI (« Recherche appliquée et innovation (Ancrer la compétitivité sur l’innovation »), à l’initiative 26 (« Stimuler la transformation des filières agricoles et agroalimentaires »). Ces appels à projets sont largement ouverts. Peuvent notamment y répondre les organismes de recherche, les instituts techniques, les établissements d’enseignement agricole, les chambres d’agriculture, les bureaux d’études, etc. Les opérations financées sont choisies après évaluation par un jury spécifique ou un conseil scientifique.
 
@@ -762,7 +736,6 @@ Afin de préserver la diversité de l’agriculture et sa capacité à produire,
 ### INDICATEUR Part des financements correspondant aux priorités retenues pour l'évolution qualitative
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -800,7 +773,6 @@ Pour les travaux financés par les appels à projets, l’amélioration de la qu
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche appliquée et innovation en agriculture Programme n° 776 35 -->
 
 Précisions méthodologiques
 
@@ -821,7 +793,6 @@ Pour 2019, il est envisagé que l’indicateur reste au niveau déjà atteint d�
 Concernant les appels à projets, les réseaux mixtes technologiques (RMT) actuels ont été agréés pour la période 2014-2019. Ils ont été à l'origine de projets de partenariat, notamment dans l'appel à projets "innovation et partenariat". Un appel à projets en cours permettra de renouveler les RMT sur la période 2020-2024. 2020 étant la dernière année du PNDAR actuel et la première année de fonctionnement des nouveaux RMT, il est proposé de maintenir la prévision 2019 à 57 % avec une prévision 2020 fixée au même niveau que la cible, 57 %.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -848,7 +819,6 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) actue
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 37 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -873,7 +843,6 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) actue
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p038-t226 pages=38 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -888,7 +857,6 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) actue
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -903,7 +871,6 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) actue
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -941,7 +908,6 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) actue
 Le programme 776 finance à la fois des programmes annuels de développement agricole et rural des instituts techniques, des actions d’accompagnement, qui se déroulent sur 2 ou 3 ans, et des projets de recherche, d’innovation et de partenariats sélectionnés dans le cadre d’appels à projets, qui se déroulent sur 4 à 5 ans. Pour mémoire, un écart persiste en 2019 entre la dotation disponible en crédits de paiement et celle des autorisations d’engagement, qui s'explique par le transfert de 6,65 M€ au CAS DAR en 2006 sans les CP associés à la suite à la cessation d’activité de l’Agence de développement agricole et rural (Adar).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -973,7 +939,6 @@ Des actions en accompagnement aux programmes pluriannuels et annuels des institu
 Pour l’ensemble de ces actions, les réalisations annuelles sont suivies par la direction générale de l’enseignement et de la recherche dans le cadre d’un dialogue régulier avec chaque institut, le conseil d’orientation scientifique et technique de l’ACTA et enfin par l’analyse systématique du rapport annuel de réalisation présenté pour paiement du solde.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Appels à projets
 
@@ -996,7 +961,6 @@ Les dossiers présentés aux appels à projets peuvent également s’inscrire d
 Chaque projet est suivi par un comité de pilotage et fait l’objet de rapports en cours de réalisation (annuels ou à mi-parcours) et d’un rapport final, systématiquement analysés par la direction générale de l’enseignement et de la recherche, la direction générale de l’alimentation ou FranceAgriMer dans leur domaine de compétence respective, avant versement du solde.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 43 -->
 
 <!-- tableau id=p043-t166 pages=43 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1038,7 +1002,6 @@ Comme en 2019, les appels à projets 2020 financés par le CASDAR sont inscrits 
 Pour ce qui concerne l'exécution 2019, les lauréats des appels à projets "Expérimentation" et "Lutte contre le dépérissement du vignoble", opérés par FranceAgrimer (FAM), ont été désignés entre avril et mai 2019. Les conventions avec FAM ont été signées en juin et les premiers versements ont eu lieu en juillet 2019. Les lauréats des autres appels à projets fléchés dans le GPI ont été désignés au mois de juillet et les engagements sont prévus à partir du mois de septembre. Ainsi, le montant total des engagements s'élève à 12,5 M€ en AE et 10 M€ en CP au 31 août 2019.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 02 0,4%
 
@@ -1072,7 +1035,6 @@ Les crédits de l’action 2 du programme 776 permettent de couvrir notamment :
 - les frais de développement et de maintenance du logiciel de gestion (DARWIN) des programmes pluriannuels de développement agricole et rural des organismes (chambres régionales d’agriculture et APCA, instituts techniques, ONVAR), logiciel commun aux deux programmes.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 45 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 

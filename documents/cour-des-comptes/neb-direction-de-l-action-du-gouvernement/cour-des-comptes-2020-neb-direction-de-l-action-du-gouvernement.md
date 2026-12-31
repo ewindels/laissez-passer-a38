@@ -30,7 +30,6 @@ errata: []
 # 2020
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 3 -->
 
 ## Avant-propos
 
@@ -39,7 +38,6 @@ En application des dispositions des articles L. 143-1 et L. 143-4 du code des ju
 La divulgation prématurée, par quelque personne que ce soit, des présentes observations provisoires, qui conservent un caractère confidentiel jusqu’à l’achèvement de la procédure contradictoire, porterait atteinte à la bonne information des citoyens par la Cour. Elle exposerait en outre à des suites judiciaires l’auteur de toute divulgation dont la teneur mettrait en cause des personnes morales ou physiques ou porterait atteinte à un secret protégé par la loi.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Direction de l’action du Gouvernement
 
@@ -50,7 +48,6 @@ La divulgation prématurée, par quelque personne que ce soit, des présentes ob
 ##### Graphique n° 1 : Mission Direction de l’action du Gouvernement - exécution 2020 (CP, en M€)
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 5 -->
 
 ## Synthèse
 
@@ -73,7 +70,6 @@ Au terme d’un processus de budgétisation particulièrement complexe, et aprè
 La hausse des AE, significativement plus importante que celle des CP, tient surtout à une mesure nouvelle de 33 M€ sur le BOP SGDSN pour le renouvellement du bail de la tour Mercure.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Les mouvements réglementaires de crédits, et surtout la loi de finances rectificative du 30 novembre 2020 ont porté les crédits disponibles pour la mission à 813,8 M€ en AE et 783,6 M€ en CP (soit une hausse de 6 ,2 % pour les AE et de 0,2 % pour les CP par rapport à 2019).
 
@@ -88,7 +84,6 @@ La réserve et la fongibilité ont été utilisées au mieux et ont permis de d�
 Au final, les crédits consommés sont de 755,1 M€ en AE (contre 698,4 M€ en 2019, soit une hausse de 8,1 %) et de 715,7 M€ en CP (contre 706,6 M€ en 2019, soit une hausse de 1,3 %) ; le taux d’exécution des crédits disponibles, en hausse par rapport à 2019, est de 92,8 % pour les AE et de 91,3 % pour les CP.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 7 -->
 
 ##### Communication gouvernementale face à la crise sanitaire
 
@@ -105,7 +100,6 @@ Au final, les crédits consommés sont de 755,1 M€ en AE (contre 698,4 M€ en
 ##### En fin de gestion, acquisition d’un stock stratégique interministériel de 50 000 PC portables (37,6 M€ d’AE consommées sur 2020, CP à prévoir pour début 2021)
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 9 -->
 
 ## Sommaire
 
@@ -126,7 +120,6 @@ Synthèse ......................................................................
 [^2]: 2 ANALYSE DE LA PERFORMANCE PAR PROGRAMME 55
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 3 MOYENS CONSACRÉS PAR L’ÉTAT À LA COORDINATION GOUVERNEMENTALE OU À LA PROTECTION DES DROITS ET LIBERTÉS ...................... 61
 
@@ -137,7 +130,6 @@ Synthèse ......................................................................
 Annexes .......................................................................................... 67
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 11 -->
 
 ## Introduction
 
@@ -154,7 +146,6 @@ La mission a connu en 2020 un recentrage de son périmètre puisque le programme
 [^1]: 1 Il s’agit du Défenseur des droits (DDD), autorité administrative dont l’indépendance est garantie par la Constitution, de la Commission nationale de l’informatique et des libertés (CNIL), du Contrôleur général des lieux de privation de liberté (CGLPL), de la Commission d’accès aux documents administratifs (CADA), de la Commission nationale de contrôle des techniques de renseignement (CNCTR), de la Commission du secret de la défense nationale (CSDN), de la Haute autorité pour la transparence de la vie publique (HATVP) et de l’Autorité de régulation de la distribution de la presse (ARDP). La loi n° 2019-1063 du 18 octobre 2019 relative à la modernisation de la distribution de la presse ayant prévu la fusion de l’ARCEP et de l’ARDP, cette dernière a vu en 2020 ses crédits intégralement transférés au programme 334 Développement des entreprises et régulations de la mission Économie. 2 Il regroupait principalement les emplois de direction des SGAR et des DDI, les crédits de fonctionnement courant des DDI et des directions régionales, ainsi que les crédits immobiliers de la majeure partie des services de l’État dans les territoires. En 2019, sa gestion était déjà déléguée au ministère de l’intérieur, qui a ainsi pu préparer le PLF 2020 sur ces nouvelles bases. 3 Crédits et emplois du réseau des préfectures et sous-préfectures.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Les comparaisons de 2020 avec 2019 seront effectuées sur la base du périmètre de la mission en 2020, donc sans tenir compte du programme 333 Moyens mutualisés des administrations déconcentrées.
 
@@ -179,7 +170,6 @@ Cependant, leur architecture repose sur les mêmes principes : chaque BOP (neuf 
 [^4]: 4 Les principaux acteurs en sont la DINUM, qui a absorbé la DINSIC (décret n° 2019-1088 du 25 octobre 2019 relatif au système d'information et de communication de l'État et à la direction interministérielle du numérique), et la CNIL, que la loi 2016-1321 du 7 octobre 2016 et le RGPD ont chargée de nouvelles missions. 5 Nouvelles missions et développement du réseau de délégués territoriaux du DDD, reprise par la HATVP des compétences de la commission de déontologie. 6 Voir en annexe la liste des actions/sous-actions et des BOP correspondants.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 13 -->
 
 Outre les nombreux transferts de crédits intervenus7, l’année 2020 a été marquée par l’absence de mesure de régulation budgétaire interministérielle au-delà du gel de la réserve de précaution, dont une partie a été annulée dans le cadre de la loi de finances rectificative du 30 novembre 2020 (LFR 4). Les multiples services et structures relevant de la mission « Direction de l’action du Gouvernement » ont ainsi pu, face aux conséquences de la crise sanitaire, gérer au mieux les crédits inscrits au sein des documents de répartition initiale puis actualisée des crédits et des emplois (DRICE et DRACE).
 
@@ -190,7 +180,6 @@ En dehors de la crise sanitaire, le changement de gouvernement du 3 juillet 2020
 [^7]: 7 Comme chaque année. 8 +18,4 M€ en AE et 17,4 M€ en CP. 9 Montant total de 37,6 M€ engagé en totalité en 2020 pour les AE. Cette opération a vocation à être neutre pour le programme 129 avec le remboursement des ministères en fonction des livraisons effectuées. 10 Le décret n° 2020-862 du 11 juillet 2020 a modifié le décret n° 2017-1063 du 18 mai 2017 relatif à la composition des cabinets ministériels.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 15 -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -221,7 +210,6 @@ Globalement, les crédits de titre 2 hors CAS pensions diminuent de 3,37 % pour 
 Mais la situation des deux programmes – les crédits du programme 129 représentent sept fois ceux du programme 308 - se présente de façon assez différente : les crédits de titre 2 hors CAS pensions diminuent de 5,10 % pour le programme 129 alors qu’ils augmentent de 4,93 % pour le 308 ; les crédits hors titre 2 sont quasiment stables pour le 308 (+0,27 %) alors qu’ils augmentent de 4,46 % pour le 129.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### 1.1.1 Programme 129 Coordination du travail gouvernemental
 
@@ -264,7 +252,6 @@ L’évolution des crédits de titre 2 (-10,23 M€ hors CAS pensions) s’expli
 - + 13 ETP au titre de la poursuite du renforcement des moyens du GIC, suite à l'adoption de la loi n° 2015-912 du 24 juillet 2015 relative au renseignement ;
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 17 -->
 
 - + 5 ETP dans le cadre de la mise en œuvre de la nouvelle stratégie nationale de communication gouvernementale du SIG ;
 
@@ -283,7 +270,6 @@ L’évolution des crédits de titre 2 (-10,23 M€ hors CAS pensions) s’expli
 Les 37 transferts à destination du ministère de l’intérieur ont déjà été réalisés en gestion 2019.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - les transferts entrants (20 ETPT hors opérateurs, 1, 88 M €) :
 
@@ -308,7 +294,6 @@ L’évolution (hausse de 48 M€ en AE et de 19,8 M€ en CP) par rapport à la
 - un transfert sortant à hauteur de 160 000 € en AE et CP au bénéfice du programme 217 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables pour la subvention de la Fondation pour la nature et l'Homme.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 19 -->
 
 - une baisse tendancielle de -2,06 M€ résultant de l’actualisation de la LPFP ainsi que de la consolidation de l’amendement « rabot » du PLF 2020 d’un montant de 2,5 M€ - des mesures nouvelles (en CP) :
 
@@ -339,7 +324,6 @@ MILDECA (- 0,4 M€) et sur les subventions accordées par le Premier ministre.
 En effet, pour les baux privés, la budgétisation en CP correspond au coût du loyer et des charges annuellement dus, qui seront consommés soit à partir d’un engagement antérieur, soit à partir d’un engagement passé au cours de l’exercice.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t170 pages=20 -->
 - **Titre** : Tableau n° 3 : Programme 308, de la LFI 2019 à la LFI 2020
@@ -392,7 +376,6 @@ pérenne de ses missions par la mise en application du règlement général sur 
 charge des déplacements de ses membres, notamment un nouveau membre résidant en Nouvelle-Calédonie, ainsi que pour les nouveaux mandats confiés par le Premier ministre à la CNCDH ;
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 21 -->
 
 •+ 100 000 € sur l’action 9 au profit du Défenseur des droits pour
 
@@ -419,7 +402,6 @@ Le diagramme ci-dessous résume, pour la mission, le passage de la LFI 2019 à l
 ##### Graphique n° 2 : De la LFI 2019 à la LFI 2020 (CP hors CAS pensions)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### 1.1.3 Visas et avis sur la programmation
 
@@ -436,7 +418,6 @@ Le 10 mars 2020, la CBCM des services du Premier ministre a rendu, pour le progr
 [^11]: 11 Outre les deux programmes de la mission Direction de l’action du Gouvernement objet de la présente NEB, on retrouve les deux programmes 623 et 624 de la mission Publications officielles et information administrative, les quatre programmes 126, 164, 165 et 340 de la mission Conseil et contrôle de l’État, les trois programmes 421, 422 et 423 de la mission Investissements d’avenir, deux programmes (137 et 157) de la mission Solidarité, insertion et égalité des chances, ainsi que les programmes 158 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale (mission Anciens combattants, mémoire et liens avec la nation) et 162 Interventions territoriales de l’État (mission Cohésion territoriale). 12 Les quatre autres BOP (Ségur, SIG, MILDECA et DINUM) n’ont que des crédits HT2.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 23 -->
 
 L’avis au BOP soutien13, lui aussi daté du 10 mars, est « favorable […] assorti de réserves résultant de son absence de soutenabilité en matière de financement des vols ETEC, des fonds spéciaux et de certaines dépenses d’informatique et de logistique ».Selon la CBCM, « Le BOP Soutien concentre une grande partie des risques significatifs du programme, à savoir les fonds spéciaux et le remboursement des vols ETEC. Ainsi, la programmation 2020 sur les fonds spéciaux est-elle inférieure de 14,2 M€ à l'exécution 2019. Les vols ETEC ne sont pas intégrés à la programmation (environ 4M€ en AE=CP). A ces insuffisances importantes et récurrentes vient s'ajouter la conséquence du mode de répartition des mises en réserve (précaution et aléas de gestion), qui s'appliquent sur toutes les activités, y compris sur des dépenses réellement inéluctables (exemples des fonds spéciaux : 5,3 M€ en AE = CP). »
 
@@ -449,7 +430,6 @@ Pour le programme 308, la CBCM a visé le DPGECP le 10 mars 202015 et rendu un a
 [^13]: 13 Le BOP soutien regroupe les crédits des cabinets du Premier ministre et des ministres rattachés, du Secrétariat général du gouvernement, de la DSAF, du SIG (hors crédits métier) et de diverses commissions. Il comprend également les crédits des fonds spéciaux (au sein de l'opération budgétaire « contributions financières ») et ceux destinés au versement de la subvention pour charges de service public à la Grande Chancellerie de la Légion d'honneur. 14 C’est aussi le cas du CIVEN, autorité administrative indépendante en vertu de l’article 53 de la loi n° 2013-1168 du 18 décembre 2013, qui constitue l’un des BOP du programme 129. 15 La CBCM précise au DSAF que, « les AAI non soumises au contrôle budgétaire [représentant] 98,7 % des emplois et 98,2 % des crédits du programme, il [lui] appartient d'exercer le suivi budgétaire et de préconiser toute mesure correctrice qui pourrait s'avérer nécessaire en cours de gestion, afin que l'exécution au programme au 31 décembre 2020 soit conforme à l'autorisation budgétaire ». 16 La CBCM rappelle la non fongibilité des crédits CAS et HCAS. Mais, les enveloppes limitatives étant fixées au niveau du programme, une réallocation de crédits T2 CAS au sein du programme est envisageable.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La qualité de la budgétisation initiale du programme 129 apparaît perfectible sur deux points déjà évoqués dans les NEB antérieures :
 
@@ -466,12 +446,10 @@ Les reports de l’exercice antérieur, les transferts et les attachements de fo
 L’exécution s’établit à 91 et 93 % des crédits disponibles, respectivement en AE et en CP.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 25 -->
 
 ##### Graphique n° 3 : De la LFI à l’exécution (CP, en M€)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### 1.2.1 L’exécution des crédits de la mission
 
@@ -513,7 +491,6 @@ Le calcul de la mise en réserve a néanmoins été modulé :
 Ainsi, la totalité des crédits LFI de la DINUM, soit 29,6 M€ en AE et 26,6 M€ en CP, ont été exonérés. De même, 900 000 € de crédits CNIL (400 000 € en titre 2 et 500 000 € pour les autres titres) ont été retirés de l’assiette.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 27 -->
 
 Comme le détaille le tableau suivant, le montant mis en réserve s’est élevé à 19,63 M€ en AE et 18,95 M€ en CP.
 
@@ -545,7 +522,6 @@ Pour faire face aux dépenses HT2 du programme 129 liées à la crise sanitaire,
 Le solde de la réserve en HT2 (1,22 M€ en AE, 7,15 M€ en CP) et la totalité de la réserve en T2 (1,29 M€ en AE et en CP) ont ensuite été dégelés pour être annulés par la loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020 (LFR n° 4).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### 1.2.3 Les mouvements effectués par voie réglementaire ou législative
 
@@ -574,7 +550,6 @@ Le solde des transferts entrants et sortants atteint -73,87 M€ en AE et -81,08
 [^17]: 17 Seuls l’arrêté de report du 7 février et le décret (global) de transfert du 7 août ont concerné, à la marge, le programme 308. 18 Il s’agit de crédits destinés à couvrir des projets informatiques du Défenseur des droits, la préfiguration du Comité pilote d’éthique du numérique du CCNE, ainsi que divers restes à payer. 19 Dont 1,37 M€ (en AE=CP) pour le titre 2.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 29 -->
 
 - le décret de transfert n° 2020-1448 du 24 novembre 2020 est le second décret de transfert « globalisé ». Il porte transfert de crédits d’un montant global de 94,85 M€ en AE et 92,92 M€ en CP, et de 180 ETPT, en provenance de 30 programmes et à destination de 39 programmes. Le résultat pour la mission DAG est l’ouverture de crédits à hauteur de 7,43 M€ en AE20 et de 3,43 M€ en CP, dont 0,46 M€ de titre 2 ;
 
@@ -589,7 +564,6 @@ Les très nombreux arrêtés d’attributions de produits et de fonds de concour
 [^20]: 20 Dont un transfert de 4 M€ d’AE hors titre 2 transférés du programme 352 Fonds pour l'accélération du financement des start-up d'État de la mission Action et transformation publiques au programme 129, pour le financement de la constitution d’un stock stratégique de PC portables pour le compte de l’État.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t170 pages=30 -->
 - **Titre** : Tableau n° 6 : Attributions de produits et fonds de concours 2020
@@ -620,7 +594,6 @@ La fongibilité (asymétrique) entre titres a été utilisée pour financer les 
 Autre exemple de fongibilité asymétrique : le mouvement des crédits T2 vers les crédits HT2 du programme 129 pour régler la pénalité due au non-respect de l’objectif de nominations équilibrées (180 000 €).
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 31 -->
 
 #### 1.2.5 La conformité aux principes et règles du droit budgétaire
 
@@ -643,7 +616,6 @@ Comme les années précédentes, la Cour constate que ce mécanisme revient à m
 Deuxièmement, la méthode d’estimation des crédits des fonds spéciaux en LFI n’apparaît pas satisfaisante.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Constatant, en 2020 comme en 2019, l’insuffisance de la programmation initiale pour faire face aux dépenses de l’exercice21 et le risque que l’exercice 2021 ne reproduise le même schéma22, la Cour regrettait que le socle 2020 n’ait pas été défini à partir, notamment, des exécutions précédentes.
 
@@ -660,7 +632,6 @@ Troisièmement, la dépense relative aux vols gouvernementaux du ministère des 
 [^21]: 21 En 2019, crédits initiaux 67,2 M€, exécution 85,2 M€. En 2020, crédits initiaux 76,8 M€, exécution 82,4 M€. 22 Les crédits du PLF 2021 ont été fixés à 76,4 M€ en AE et CP, soit une valeur légèrement inférieure à celle du PLF 2020. L’avis de la CBCM sur la programmation initiale 2021 du HT2 du programme 129 constate d’ailleurs que « la prévision d’exécution est supérieure aux ressources disponibles, notamment sur […], les fonds spéciaux, […] ».
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 33 -->
 
 ### 1.3 Analyse de l’évolution de la dépense et de ses composantes
 
@@ -703,7 +674,6 @@ Ce taux est également supérieur, pour les CP, à ce qu’il serait en rapporta
 - Le SIG est celui des services du Premier ministre qui a consommé le plus de CP du fait de la crise en 2020, notamment pour le numéro vert 24/7 activé de mars à juin, pour la création et la diffusion de supports de communication dédiés à la Covid 19, pour la réalisation de sondages sur le suivi de l’adoption des gestes barrières, la connaissance des Français sur l’épidémie, et pour la réponse aux besoins d’information qu’ils révèlent. à des économies ont été engendrées du fait de l’arrêt de campagnes de communication déjà initiées sur l’écologie ou la réforme des retraites par exemple.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 - Le CGSP n’a pas détaillé ses dépenses supplémentaires mais a évoqué comme source d’économies les moindres dépenses de restauration.
 
@@ -732,7 +702,6 @@ Ce taux est également supérieur, pour les CP, à ce qu’il serait en rapporta
 [^23]: 23 Système de téléphonie de niveau secret défense.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 35 -->
 
 - Les moindres dépenses citées par la HATVP sont les dépenses de déplacement ou de communication, le DDD cite également les dépenses de communication, la CNIL les dépenses de déplacement, restauration, et formation, la CNCDH les dépenses de frais de mission, de frais de réception et l’annulation de colloques.
 
@@ -743,7 +712,6 @@ L’impact de la crise sur les AAI du programme 308 semble avoir été assez lim
 Le tableau n° 10 et les graphiques n° 5 et n° 6 ci-dessous font apparaître, par titre, l’exécution 2020 comparée à la LFI ainsi que l’évolution des dépenses (CP) depuis 2016.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t170 pages=36 -->
 - **Titre** : Tableau n° 10 : LFI et exécution par titre (en M€)
@@ -781,14 +749,12 @@ Le tableau n° 10 et les graphiques n° 5 et n° 6 ci-dessous font apparaître, 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 37 -->
 
 ##### Graphique n° 5 : Dépenses 2016-2020 par titre (CP, M€)
 
 ##### Graphique n° 6 : Exécution 2016-2020 (Mds €)
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### 1.3.3 Emplois et dépenses de personnel
 
@@ -828,7 +794,6 @@ L’évolution du plafond d’emplois entre 2019 et 2020 résulte des éléments
 [^24]: 24 Voir supra, partie 1.1.1.1.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 39 -->
 
 - d’une correction technique de - 50 ETPT liée à l’application de l’article 11 de la LPFP25 ;
 
@@ -862,7 +827,6 @@ La consommation 2020 s’élève à 2 613 ETPT, soit 306 ETPT de moins que le pl
 [^25]: 25 « À compter de l'exercice 2019, le plafond des autorisations d'emplois prévu en loi de finances initiale, spécialisé par ministère, conformément à l'article 7 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, ne peut excéder de plus de 1 % la consommation d'emplois constatée dans la dernière loi de règlement, corrigée de l'incidence des schémas d'emplois, des mesures de transfert et des mesures de périmètre intervenus ou prévus. » 26 Voir supra, partie 1.1.1.1.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Programme 129 - Schéma d’emplois
 
@@ -883,7 +847,6 @@ La surexécution s’explique principalement par les dépassements conséquents 
 [^27]: 27 Comme indiqué en partie 1.1.1.1., ces 48 ETP correspondent à la différence entre 65 créations (42 pour l’ANSSI, 13 pour le GIC, 5 pour le SIC et 5 pour la DINUM) et 17 suppressions (2 dans les commissions, 4 à la DSAF, 2 à la MILDECA et 9 au CGSP). 28 Le dépassement du schéma d’emplois résulte du changement de la composition du Gouvernement et de l’accroissement de la taille des cabinets ministériels (décret n° 2020-682 du 11 juillet 2020). L’impact sur le schéma d’emplois n’avait pas pu être précisément évalué au moment de la lettre plafond. 29 Ce dépassement correspond au rattrapage de la sous-exécution du schéma d’emplois 2019. L’explication est la même pour le SGAE. 30 Les sous-consommations s’expliquent principalement par des vacances frictionnelles en fin d’année, notamment pour le SGG et les commissions (dont – 3,5 ETP pour le SGPI).
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 41 -->
 
 ###### Programme 308 – Plafond d’emplois
 
@@ -914,7 +877,6 @@ Le schéma d’emplois arbitré pour le programme 308 en 2020 est de + 19 ETP (h
 Postérieurement à la lettre plafond, + 5 ETP liés à des corrections techniques du plafond sont venus s’ajouter pour que le Défenseur des droits puisse recruter des personnels sur des crédits de titre 2, au lieu de procéder à leur remboursement sur des crédits hors titre 2.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Il a également été procédé à un transfert en gestion de + 4 ETP, et de 200 000 € de masse salariale depuis le programme 218 « Conduite et pilotage des politiques économiques et financières » au titre du transfert de la Commission de déontologie de la fonction publique à la Haute autorité pour la transparence de la vie publique (HATVP).
 
@@ -937,7 +899,6 @@ ETP arbitrés, soit une sous-exécution de - 3 ETP ;
 + 9 ETP arbitrés (y compris transfert) soit une sur-exécution de 1,1 ETP par rapport à l’arbitrage.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 43 -->
 
 ##### Graphique n° 7 : Plafond d’emplois et exécution (en ETPT pour la mission)
 
@@ -973,7 +934,6 @@ ETP arbitrés, soit une sous-exécution de - 3 ETP ;
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Les crédits T2, abondés par un report de fonds de concours, des transferts (deux décrets globalisés) au bénéfice de la DINUM (programme 129) et de la Commission de déontologie (programme 308), des rattachements de fonds de concours ainsi qu’une attribution de produits au bénéfice du CGSP, ont porté les crédits T2 ouverts à 277,24 M€, et permis l’annulation dans le cadre du schéma de fin de gestion de 6,53 M€ (incluant la réserve de précaution de 1,29 M€).
 
@@ -1000,7 +960,6 @@ PSOP, variation des remboursements relatifs aux agents mis à disposition, varia
 [^31]: 31 Le recours à la fongibilité asymétrique a été significatif en 2020.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 45 -->
 
 <!-- tableau id=p045-t182 pages=45 -->
 - **Titre** : Tableau n° 14 : Facteurs d’évolution de la masse salariale hors CAS pensions
@@ -1023,7 +982,6 @@ PSOP, variation des remboursements relatifs aux agents mis à disposition, varia
 ##### Graphique n° 8 : De la masse salariale 2019 à la masse salariale 2020 (hors CAS pensions)
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 #### 1.3.4 Dépenses de fonctionnement
 
@@ -1060,7 +1018,6 @@ Les actions mises en place par le SIG et la DINUM pour répondre à la crise san
 [^32]: 32 Et encore 45,5 % et 42,3 % si l’on exclut les subventions pour charges de service public versées aux opérateurs (compte budgétaire 32, alors que les dépenses de fonctionnement au sens strict sont enregistrées sous le compte 31).
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 47 -->
 
 Les subventions pour charges de service public, versées aux opérateurs, ne représentent qu’une part faible des dépenses de titre 3 : 37,73 M€, soit 11,1 % des CP, en 2020, et 37,05 M€, soit 10,3 %, en 2019.
 
@@ -1103,7 +1060,6 @@ En 2019, la consommation des crédits d’intervention est de 85,4 M€ en AE et
 Concernant le programme 129, quasiment toutes les dépenses d’intervention de la mission sont des subventions accordées à des associations, des fondations ou des instituts de recherche. Elles intègrent, des dépenses d’indemnisation des victimes d’essais nucléaires (CIVEN) pour un montant de 10,4 M€ en AE=CP (contre 10,1 M€ en 2019).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### 1.3.6 Dépenses d’investissement
 
@@ -1130,7 +1086,6 @@ Une annexe détaille les investissements réalisés, par programme (le programme
 [^33]: 33 Pour les seuls programmes 129 et 308.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 49 -->
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -1185,7 +1140,6 @@ Une annexe détaille les investissements réalisés, par programme (le programme
 Pour l’ensemble de la mission, les crédits disponibles non consommés s’élèvent à 58,67 M€ en AE (7,2 %) et 67,90 M€ en CP (8,7 %), dont 10,64 M€ de crédits de titre 2 (AE=CP).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 En 2019, les crédits disponibles non consommés s’élevaient à 68,01 M€ en AE (8,9 %) et 75,25 M€ en CP (9,6 %), dont 25,96 M€ de crédits de titre 2 (AE=CP).
 
@@ -1214,7 +1168,6 @@ Les deux programmes sont concernés par cette hausse sensible :
 - Pour le programme 308, les charges à payer se chiffrent à 0,78 M€ fin 2020, contre 0,44 M€ fin 2019.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 51 -->
 
 <!-- tableau id=p051-t170 pages=51 -->
 - **Titre** : Tableau n° 20 : Charges à payer par action fin 2019 et fin 2020
@@ -1264,7 +1217,6 @@ S’ajoute un report de charges de 2,3 M€ sur le programme 129 (BOP CIVEN), le
 [^34]: 34 Voir avis CBCM sur la programmation 2021 du programme 129.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 #### 1.4.4 Les restes à payer
 
@@ -1316,7 +1268,6 @@ L’évolution des restes à payer depuis 2018 est la suivante :
 Les restes à payer au 31 décembre 2020 sont très supérieurs à ce qu’ils étaient dans les dernières années. Ils sont très supérieurs aussi au montant qui a servi, au moment de l’élaboration du PLF 2021, à évaluer les engagements non couverts par des paiements au 31 décembre 2020 et à préparer l’échéancier des CP nécessaires pour les années 2021 et suivantes.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 53 -->
 
 #### 1.4.5 La soutenabilité à court et moyen termes
 
@@ -1327,7 +1278,6 @@ La CBCM relève ainsi, dans son avis au programme pour 2021, outre le caractère
 Au-delà de 2021, la perspective de l’extension de l’expérimentation DPU actuellement en cours sur le périmètre du MIN 12 devrait amener le RPROG à renforcer le dialogue avec les RBOP de façon à établir la programmation sur deux ans minimum que prévoit l’article 66 du décret GBCP.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 55 -->
 
 # 2 ANALYSE DE LA PERFORMANCE PAR PROGRAMME
 
@@ -1342,7 +1292,6 @@ Afin de permettre une meilleure lisibilité des dispositifs de performance du se
 L’indicateur porté par le SGDSN via l’ANSSI s’inscrit dans l’objectif global « Améliorer la sécurité et la performance des systèmes d’information de l’État » qui comporte également un indicateur relatif au niveau de maturité des SI ministériels, renseigné par la Direction interministérielle du numérique (DINUM). Ce dernier indicateur a été supprimé dans le PAP 2021 afin de mieux traduire les évolutions des missions de la DINUM dans les objectifs de performance. L’indicateur 5.2 « Niveau de maturité des systèmes d’information ministériels » a ainsi été remplacé par un nouvel indicateur : « Taux de sites sensibles ayant subi un incident dont la durée globale est supérieure à 4h ».
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Enfin, s’agissant du niveau de sécurité des systèmes d’information (SI), l’indicateur du SGDSN se décline en deux sous-indicateurs. Le premier rend compte de la maturité globale en sécurité des systèmes d’information de l’État, à travers une note de 0 à 5. Pour 2019, le résultat s’établit à 2,8/5, en augmentation par rapport à 2018 et 2017 (2,7). Le second sous-indicateur permet d’apprécier le niveau d’avancement des grands projets interministériels en matière de sécurité des systèmes d’information. Ce sous-indicateur progresse encore en 2019 pour s’établir à 92% contre 90% en 2018 et 89% en 2017.
 
@@ -1353,7 +1302,6 @@ La dotation des trois services concernés par un indicateur de mission n’est p
 Les « objectifs (2) et indicateurs (3) les plus représentatifs de la mission » sont surlignés en jaune dans le tableau ci-dessous.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 57 -->
 
 <!-- tableau id=p057-t165 pages=57 -->
 - **Titre** : Tableau n° 24 : Objectifs et indicateurs du programme 129
@@ -1409,7 +1357,6 @@ Les « objectifs (2) et indicateurs (3) les plus représentatifs de la mission �
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Cette maquette, en particulier certains indicateurs associés aux obejctifs5, 6 et 7, ont été modifiés en PLF 2021. Un 8ème objectif a également été créé, pour le CIVEN, qui formait déjà un BOP mais était dépourvu d’objectif et d’indicateur.
 
@@ -1424,7 +1371,6 @@ Les résultats en matière de transposition des directives européennes sont res
 La transposition de 23 directives a pu être achevée en 2019. 10 d’entre elles ont été transposées avant l’échéance, soit plus de 43 % (elles étaient 54 % en 2018, 42 % en 2017 et 20 % en 2016) et 8 l’ont été avec moins de six mois de retard (soit 34 % contre 39,6% en 2018, 47 % en 2016 et 89 % en 2015).
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 59 -->
 
 Plusieurs facteurs peuvent concourir aux retards de transposition qui peuvent être constatés: les délais et dates d’achèvement des procédures législatives qui ne permettent pas toujours l’adoption, sur leur fondement, des actes réglementaires nécessaires à l’achèvement de la transposition, les délais des consultations obligatoires et facultatives, ou encore la complexité des textes à transposer.
 
@@ -1433,7 +1379,6 @@ Plusieurs facteurs peuvent concourir aux retards de transposition qui peuvent ê
 Aucun des objectifs ni indicateurs du programme 308 ne figure parmi « les plus représentatif de la mission ».
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t170 pages=60 -->
 - **Titre** : Tableau n° 25 : Objectifs et indicateurs du programme 308
@@ -1487,7 +1432,6 @@ Aucun des objectifs ni indicateurs du programme 308 ne figure parmi « les plus 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 61 -->
 
 # 3 MOYENS CONSACRÉS PAR L’ÉTAT À LA COORDINATION GOUVERNEMENTALE OU À LA PROTECTION DES DROITS ET LIBERTÉS
 
@@ -1510,7 +1454,6 @@ Les opérateurs sont en 2020 au nombre de cinq tous sur le programme 129 Coordin
 [^35]: 35 Selon la DSAF, le rattachement au programme 129 de la dépense fiscale n° 120126 afférente aux exonérations des indemnités versées aux victimes des essais nucléaires français et à leurs ayants droit (actuellement rattachée au programme 158 de la mission Anciens combattants, mémoire et liens avec la Nation, estimée en 2020 à 155 M€) devrait être effectif en 2022. 36 Dernière modification en 1941.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 - L'Observatoire français des drogues et des toxicomanies, groupement d'intérêt public (GIP), a pour mission de documenter les phénomènes liés à la consommation de substances psychoactives et aux addictions ; cette mission couvre l’alcool, le tabac, les médicaments psychotropes, tous les produits illicites, les nouveaux produits de synthèse et les « addictions sans produit » (écrans, jeux d’argent et de hasard...) ;
 
@@ -1537,7 +1480,6 @@ Il s’agit des subventions versées :
 Il faut également tenir compte d’un versement fait à la Grande Chancellerie de la Légion d’honneur sous forme d’une dotation en capital (titre 7) :
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 63 -->
 
 <!-- tableau id=p063-t170 pages=63 -->
 - **Titre** : Tableau n° 26 : Versements aux opérateurs
@@ -1567,7 +1509,6 @@ Par ailleurs, l’OFDT voit ses missions élargies ; en application d’un décr
 Leurs plafonds d’emplois autorisés et exécutés des trois dernières années figurent dans le tableau ci-dessous :
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t182 pages=64 -->
 - **Titre** : Tableau n° 27 : Plafonds d’emplois des opérateurs de la mission (programme 129)
@@ -1599,7 +1540,6 @@ Leurs plafonds d’emplois autorisés et exécutés des trois dernières années
 ##### Plafond d’emplois et exécution (en ETPT pour les opérateurs)
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 65 -->
 
 ### 3.3 Les programmes d’investissements d’avenir
 
@@ -1630,7 +1570,6 @@ France Connect au règlement e-IDAS » à destination du BOP DINUM, non abondé 
 - le fonds n° 12-1-1-811 « Remboursement par le Conseil de l’Union européenne des frais de déplacement des délégués français aux réunions du conseil et de ses instances » à destination du BOP Secrétariat général aux affaires européennes (SGAE), non abondé en 2020 ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 - le fonds n° 12-1-2-336 « Participation au projet VITAM » à destination du BOP DINUM, abondé à hauteur de 0,2 M€ ;
 
@@ -1651,7 +1590,6 @@ SGPI et des grands défis », abondé en 2020 à hauteur de 0,6 M€ ;
 Chacun de ces fonds contribue aussi au financement d’une politique spécifique mise en œuvre par une entité rattachée aux services du Premier ministre.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 67 -->
 
 ## Annexes
 
@@ -1676,21 +1614,18 @@ Annexe n° 6 : Investissements réalisés en 2020 et investissements
 reportés ....................................................................................... 75
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 #### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
 La conduite des grands projets numériques de l’État, Communication à la commission des finances, de l’économie générale et du contrôle budgétaire du Sénat, juillet 2020.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 69 -->
 
 #### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 ##### Sans Objet
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- tableau id=p070-t196 pages=70 -->
 - **Titre** : Annexe n° 3 : Carte des BOP
@@ -1727,7 +1662,6 @@ La conduite des grands projets numériques de l’État, Communication à la com
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 71 -->
 
 <!-- tableau id=p071-t198 pages=71-72 -->
 - **Titre** : Annexe n° 4 :  Sigles et acronymes
@@ -1800,10 +1734,8 @@ La conduite des grands projets numériques de l’État, Communication à la com
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 73 -->
 
 #### Annexe n° 5 : Quelques dépenses de fonctionnement réalisées en 2020
 
@@ -1834,7 +1766,6 @@ o d’une sous-exécution par rapport à la LFI pour les postes suivants :
  une sous-exécution sur les dépenses de ressources humaines (-0,9 M€ en AE et - 1 M€ en CP), compte tenu de la modification du calendrier d’engagement des marchés de prestations de services (restauration, crèche, salle de sport) du site Ségur-Fontenoy, des effets de la crise sanitaire qui n’a pas permis la mise en œuvre des projets prévus, notamment en matière de politique handicap, ainsi que de retards de facturation en fin d’année.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
  une sous-exécution sur les déplacements, alors que ce poste de dépenses est traditionnellement sous-doté en LFI.
 
@@ -1843,7 +1774,6 @@ o d’une sous-exécution par rapport à la LFI pour les postes suivants :
 - + 13,4 M€ en AE et + 9,2 M€ en CP sur l’action 15 correspondant aux fonds de concours de la MILDECA ;
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 75 -->
 
 #### Annexe n° 6 : Investissements réalisés en 2020 et investissements reportés
 
@@ -1876,7 +1806,6 @@ Les dépenses d’investissement des BOP Soutien et Ségur portent sur l’actio
 Dépenses informatiques
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Entre la réalisation et la prévision, on observe un écart de 1,6 M€ en AE et 1,8 M€ en CP. Cet écart s’explique par le renouvellement en 2020 d’un contrat sur 3 ans à presque 1 M€ avec l’éditeur VMWare. Bien que non programmée à cette hauteur en LFI, cette dépense d’investissement a été réalisée car elle était économiquement plus avantageuse sur plusieurs années que si elle avait été souscrite de façon annuelle. Le reste de l’écart s’explique par le fait que des dépenses ont été immobilisées à un niveau qu’il n’avait pas été possible d’identifier en LFI.
 
@@ -1905,7 +1834,6 @@ En 2020, deux projets n’ont pu être réalisés :
 - la restauration des menuiseries du pavillon des 58 et 56 Varenne (0,7 M€ en AE).
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 77 -->
 
 Au niveau informatique, deux projets ont été reportés en 2021 du fait de la crise sanitaire :
 

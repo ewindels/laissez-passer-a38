@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -96,7 +95,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2012 Prêts et avances à des particuliers ou à des organismes privés Mission 7 -->
 
 ### COMPTE DE CONCOURS FINANCIERS
 
@@ -137,7 +135,6 @@ La première section ne comporte plus, à partir de 2012, que deux subdivisions 
 2° les « Avances aux agents de l’État à l’étranger pour la prise en location d’un logement » (ligne de recettes n° 04 et action n° 04 du programme n° 861).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PLF 2012 -->
 
 ### La seconde section correspond :
 
@@ -148,7 +145,6 @@ La première section ne comporte plus, à partir de 2012, que deux subdivisions 
 - aux « Prêts et avances au Fonds de prévention des risques naturels majeurs » (ligne de recette n° 08 et programme n° 865).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Prêts et avances à des particuliers ou à des organismes privés 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -174,7 +170,6 @@ La première section ne comporte plus, à partir de 2012, que deux subdivisions 
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2012 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -210,7 +205,6 @@ Au titre de l’action 2 du même programme 863, un crédit de 0,15 Md€ a ét�
 L’avance octroyée au FPRNM début 2011, à hauteur de 100 M€, a vocation à être remboursée dès le versement au fonds du dividende exceptionnel de la Caisse centrale de réassurance de même montant, dont l’affectation au fonds est prévue par l’article 38 du présent projet de loi de finances. Ce remboursement aura lieu au deuxième semestre 2011.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -235,7 +229,6 @@ L’avance octroyée au FPRNM début 2011, à hauteur de 100 M€, a vocation à
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -259,7 +252,6 @@ L’avance octroyée au FPRNM début 2011, à hauteur de 100 M€, a vocation à
 # PROGRAMME 861
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 Prêts et avances pour le logement des agents de l’État Programme n° 861 15 -->
 
 ### PROGRAMME 861
 
@@ -276,7 +268,6 @@ L’avance octroyée au FPRNM début 2011, à hauteur de 100 M€, a vocation à
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances pour le logement des agents de l’État Programme n° 861 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -297,7 +288,6 @@ Le programme, anciennement dénommé « Prêts et avances à des particuliers ou
 ### INDICATEUR 1.1 Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 861 Prêts et avances pour le logement des agents de l’État 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -324,7 +314,6 @@ Le programme, anciennement dénommé « Prêts et avances à des particuliers ou
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances pour le logement des agents de l’État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -353,7 +342,6 @@ Le programme, anciennement dénommé « Prêts et avances à des particuliers ou
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 861 Prêts et avances pour le logement des agents de l’État 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -366,7 +354,6 @@ Le programme, anciennement dénommé « Prêts et avances à des particuliers ou
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances pour le logement des agents de l’État Programme n° 861 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -387,7 +374,6 @@ Action n° 02 (10,00 %)
 Action n° 04 (90,00 %)
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 861 Prêts et avances pour le logement des agents de l’État 21 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -408,7 +394,6 @@ ACTION n° 02 : Avances aux agents de l’État pour l’amélioration de l’ha
 ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts et avances pour le logement des agents de l’État Programme n° 861 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -443,7 +428,6 @@ Le montant de l’avance est égal à un pourcentage de la somme exigée par le 
 Les dossiers sont traités par la mission économique concernée ; le comptable assignataire est le contrôleur budgétaire et comptable ministériel du ministère en charge du budget.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 861 Prêts et avances pour le logement des agents de l’État 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -470,7 +454,6 @@ Le délai de traitement des dossiers correspond au nombre de jours entre la date
 Source des données : DGFiP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts et avances pour le logement des agents de l’État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -485,7 +468,6 @@ Source des données : DGFiP.
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 Prêts et avances pour le logement des agents de l’État JUSTIFICATION AU PREMIER EURO Programme n° 861 25 -->
 
 <!-- tableau id=p025-t173 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -519,7 +501,6 @@ Source des données : DGFiP.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts et avances pour le logement des agents de l’État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -570,7 +551,6 @@ La dotation proposée pour 2012 permet de verser 20 avances. Le montant moyen de
 # PROGRAMME 862
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 Prêts pour le développement économique et social Programme n° 862 29 -->
 
 ### PROGRAMME 862
 
@@ -587,7 +567,6 @@ La dotation proposée pour 2012 permet de verser 20 avances. Le montant moyen de
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -612,7 +591,6 @@ Les prêts remboursables sont rémunérés. Ils permettent d’assurer un effet 
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 862 Prêts pour le développement économique et social 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -637,7 +615,6 @@ Les prêts remboursables sont rémunérés. Ils permettent d’assurer un effet 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -660,7 +637,6 @@ Les prêts remboursables sont rémunérés. Ils permettent d’assurer un effet 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 862 Prêts pour le développement économique et social 33 -->
 
 <!-- tableau id=p033-t237 pages=33 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -673,7 +649,6 @@ Les prêts remboursables sont rémunérés. Ils permettent d’assurer un effet 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -687,7 +662,6 @@ Les prêts remboursables sont rémunérés. Ils permettent d’assurer un effet 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 862 Prêts pour le développement économique et social 35 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -708,7 +682,6 @@ Le pilotage de ce programme est effectué par la direction générale du Trésor
 ACTION n° 01 : Prêts pour le développement économique et social
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -723,7 +696,6 @@ Le prêt pour le développement économique et social est rémunéré à un taux
 Depuis 2005, une vingtaine d’entreprises ont bénéficié d’un prêt.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 862 Prêts pour le développement économique et social 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -756,7 +728,6 @@ Nota : Afin d’adopter la convention usuellement retenue pour les effets de lev
 Source des données : CODEFI et CIRI (suivi des prêts pour le développement économique et social).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### INDICATEUR 1.2 : Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
@@ -777,7 +748,6 @@ Mode de calcul : nombre de prêts consentis en année n-3 sans incident de paiem
 Source des données : CODEFI et CIRI (suivi des prêts pour le développement économique et social).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -791,7 +761,6 @@ Source des données : CODEFI et CIRI (suivi des prêts pour le développement é
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p040-t173 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -825,7 +794,6 @@ Source des données : CODEFI et CIRI (suivi des prêts pour le développement é
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2012 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -859,7 +827,6 @@ Afin de gérer au mieux la sortie de la crise économique, l’État souhaite re
 # PROGRAMME 863
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2012 Prêts à la filière automobile Programme n° 863 43 -->
 
 ### PROGRAMME 863
 
@@ -876,7 +843,6 @@ Afin de gérer au mieux la sortie de la crise économique, l’État souhaite re
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à la filière automobile Programme n° 863 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -899,7 +865,6 @@ Le programme est désormais recentré sur les prêts pour le soutien à l’inno
 INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pour le soutien à l’innovation de la filière automobile.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 863 Prêts à la filière automobile 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -924,7 +889,6 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -947,7 +911,6 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 863 Prêts à la filière automobile 47 -->
 
 <!-- tableau id=p047-t237 pages=47 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -959,7 +922,6 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -973,7 +935,6 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 863 Prêts à la filière automobile 49 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -998,7 +959,6 @@ L’instruction des demandes de financement est assurée dans un cadre intermini
 ACTION n° 02 : Prêts pour le soutien à l’innovation de la filière automobile
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1007,7 +967,6 @@ ACTION n° 02 : Prêts pour le soutien à l’innovation de la filière automobi
 Les prêts pour le soutien à l’innovation visent à accompagner et à soutenir les acteurs de la filière automobile dans le développement de produits innovants. Ils permettent de renforcer leur capacité à financer les phases plus aval de développement de ces produits.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 863 Prêts à la filière automobile 51 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1030,7 +989,6 @@ Le montant des prêts octroyés est rapporté au montant des financements privé
 Source des données : DGCIS.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1044,7 +1002,6 @@ Source des données : DGCIS.
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 863 Prêts à la filière automobile 53 -->
 
 <!-- tableau id=p053-t173 pages=53 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1078,7 +1035,6 @@ Source des données : DGCIS.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1116,7 +1072,6 @@ Les projets comportant un volet R&D significatif ne sont pas éligibles et doive
 150 M€ ont été ouverts par la deuxième loi de finances rectificative pour 2009. Compte tenu de la limitation dans le temps du dispositif par l’encadrement communautaire (possibilité d’octroi avant le 31 décembre 2010 seulement), 100 M€ ont été ouverts en 2010. Suite à la prolongation d’octroi au 31 décembre 2011, les crédits non utilisés en 2010 ont été reportés en 2011 (89 M€ en AE et 247 M€ en CP). Aucun crédit budgétaire nouveau n’est prévu pour l’année 2012.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 863 Prêts à la filière automobile 55 -->
 
 Il est attendu que les constructeurs poursuivent les axes de recherche et développement et s’inscrivent notamment dans les processus mis en place dans le cadre du volet dédié au véhicule du futur des investissements d’avenir. L’articulation entre ces dispositifs assurera un effet de levier significatif aux moyens mobilisés grâce au pacte automobile.
 
@@ -1125,7 +1080,6 @@ Il est attendu que les constructeurs poursuivent les axes de recherche et dével
 # PROGRAMME 865
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2012 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 57 -->
 
 ### PROGRAMME 865
 
@@ -1141,7 +1095,6 @@ Il est attendu que les constructeurs poursuivent les axes de recherche et dével
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1166,7 +1119,6 @@ Ainsi, dans chaque contrat d’assurance multirisque habitation, multirisque ent
 La dynamique de ces ressources ne permet toutefois pas de répondre à des besoins ponctuels importants de trésorerie du FPRNM, notamment en matière de programmes d’ampleur d’expropriations et d’acquisitions amiables, comme cela a été prévu suite à la tempête Xynthia. C’est pourquoi, la mise en place d’un dispositif de prêts et avances, prévu à l’article L. 561-3 du code de l’environnement, est apparue nécessaire.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 865 Prêts et avances au Fonds de prévention des risques naturels majeurs 59 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1191,7 +1143,6 @@ La dynamique de ces ressources ne permet toutefois pas de répondre à des besoi
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1214,7 +1165,6 @@ La dynamique de ces ressources ne permet toutefois pas de répondre à des besoi
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 865 Prêts et avances au Fonds de prévention des risques naturels majeurs 61 -->
 
 <!-- tableau id=p061-t237 pages=61 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1227,7 +1177,6 @@ La dynamique de ces ressources ne permet toutefois pas de répondre à des besoi
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1241,7 +1190,6 @@ La dynamique de ces ressources ne permet toutefois pas de répondre à des besoi
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2012 Prêts et avances au Fonds de prévention des risques naturels majeurs PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 865 63 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1254,7 +1202,6 @@ Le programme comporte une action unique.
 ACTION n° 01 : Prêts et avances au Fonds de prévention des risques naturels majeurs
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1263,7 +1210,6 @@ ACTION n° 01 : Prêts et avances au Fonds de prévention des risques naturels m
 Ces prêts et avances ont été institués pour faire face aux besoins de trésorerie liés aux acquisitions amiables et expropriations rendues nécessaires par la tempête Xynthia.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2012 Prêts et avances au Fonds de prévention des risques naturels majeurs JUSTIFICATION AU PREMIER EURO Programme n° 865 65 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1277,7 +1223,6 @@ Ces prêts et avances ont été institués pour faire face aux besoins de tréso
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p066-t173 pages=66 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1310,7 +1255,6 @@ Ces prêts et avances ont été institués pour faire face aux besoins de tréso
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2012 Prêts et avances au Fonds de prévention des risques naturels majeurs JUSTIFICATION AU PREMIER EURO Programme n° 865 67 -->
 
 ### JUSTIFICATION PAR ACTION
 

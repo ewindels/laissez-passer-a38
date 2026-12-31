@@ -164,7 +164,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Avances à l'audiovisuel public
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -233,7 +232,6 @@ Le ministre chargé du budget est l’ordonnateur principal de ce compte, qui re
 - en dépenses : le montant des avances accordées aux sociétés et à l’établissement public visés par les articles 44, 45 et 49 de la loi n° 86-1067 du 30 septembre 1096 relative à la liberté de communication ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 - en recettes : un montant du produit de la taxe sur la valeur ajoutée déterminé chaque année par la loi de finances de l’année. La mission que constitue le volet « dépenses » du présent compte de concours financiers est composée de sept programmes :
 
@@ -252,7 +250,6 @@ Le ministre chargé du budget est l’ordonnateur principal de ce compte, qui re
 - le programme 848 : « Programme de transformation » retrace les crédits alloués aux entités de l’audiovisuel public pour la mise en œuvre de projets de transformation prioritaires ayant vocation à accroître la visibilité et l’impact des offres proposées par le secteur en matière de proximité, de numérique et d’information.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique de la mission
 
@@ -277,7 +274,6 @@ Par ailleurs, s’agissant de leurs dépenses consacrées aux programmes et aux 
 ##### OBJECTIF 2 : S'adresser au public le plus large dans un environnement numérique (P843)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -315,7 +311,6 @@ Par ailleurs, s’agissant de leurs dépenses consacrées aux programmes et aux 
 (+ : excédent ; - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -327,7 +322,6 @@ Par ailleurs, s’agissant de leurs dépenses consacrées aux programmes et aux 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -372,7 +366,6 @@ Par ailleurs, s’agissant de leurs dépenses consacrées aux programmes et aux 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
@@ -435,7 +428,6 @@ Par ailleurs, s’agissant de leurs dépenses consacrées aux programmes et aux 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
@@ -473,7 +465,6 @@ Par ailleurs, s’agissant de leurs dépenses consacrées aux programmes et aux 
 # PROGRAMME 841 : France Télévisions
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -512,7 +503,6 @@ En 2026, la dotation publique allouée à France Télévisions s’établit à 2
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -553,7 +543,6 @@ Mode de calcul :
 Les dépenses de programmes correspondent au coût de grille. Les dépenses totales correspondent aux charges d’exploitation du diffuseur.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -583,7 +572,6 @@ Mode de calcul :
 - Pour la qualité de l’information, les chiffres sont issus d’une étude annuelle initiée en 2016, réalisée par l’institut IFOP auprès d’un échantillon de 2 000 individus représentatif de la population de 15 ans et plus. Les répondants ont évalué les offres d’information de France Télévisions et de ses principaux concurrents par des notes de satisfaction (note sur 10). France Télévisions mesure au premier trimestre de l’année n+1 les résultats de l’année n.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -604,7 +592,6 @@ Ce deuxième objectif décline les différents résultats d’audience obtenus p
 La mesure de l’audience des offres de France Télévisions permet de s’assurer que la société prend en compte les attentes des publics en s’adressant au public le plus large, à travers une programmation de qualité, axée notamment sur la création française et européenne. Elle est analysée à travers :
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - des indicateurs de performance mesurant :
 
@@ -641,7 +628,6 @@ Audience cumulée hebdomadaire des chaînes de France Télévisions
 Source des données : Médiamétrie, France Télévisions.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 Mode de calcul : Pourcentage des téléspectateurs ayant eu au moins 1 contact de quinze minutes consécutives minimum avec au moins une des chaînes du groupe France Télévisions sur l’ensemble des 4 écrans pendant au moins ou non dans la semaine.
 
@@ -676,7 +662,6 @@ Mode de calcul : VAD inclut le preview et le replay. Pas de prise en compte du d
 Afin de mesurer la puissance de son offre et comme l’ont déjà fait la plupart des médias de service public en Europe, France Télévisions se réfère désormais à la couverture hebdomadaire 4 écrans, qui reflète de façon plus pertinente l’effectivité du contact régulier entre le public et les programmes de France Télévisions. France Télévisions pilote le contact hebdomadaire du public avec ses offres (ou reach), à la fois globalement et sur les cibles prioritaires qu’elle s’est assignées. La couverture des offres de France Télévisions, déclinée selon les âges, devrait ainsi devenir à l’avenir l’indicateur de suivi principal.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### Visionnage des offres numériques
 
@@ -721,7 +706,6 @@ Mode de calcul : Masse salariale de FTV S.A. correspondant au compte 64, retrait
 Indicateur de suivi 3.1.1 - Nombre d’ETP (du point de vue du contribuable)
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 <!-- tableau id=p025-t117 pages=25 -->
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Réalisation | 2024 Réalisation | 2025 Prévision (budget rectificatif) | 2026 Prévision |
@@ -776,7 +760,6 @@ Mode de calcul : Somme des lignes publicité et parrainage (y compris recettes a
 La réalisation 2024 correspond à l’arrêté des comptes 2024 tel qu’approuvé par le conseil d’administration du 13 mars 2025. Les chiffres 2025 proviennent du budget rectificatif voté par le conseil d’administration du 10 juillet 2025.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p026-t127 pages=26 -->
 - **Titre** : Indicateur de suivi 3-2-1 : Développement des recettes commerciales des filiales
@@ -825,7 +808,6 @@ France Télévisions déploie d’importants efforts, tant sur sa structure que 
 L’exercice 2026 se placera dans une dynamique visant un retour à l’équilibre du résultat d’exploitation. La prévision de résultat d’exploitation pour 2026 sera déterminée dans le cadre de la construction du budget 2026 qui interviendra à l’automne.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 #### INDICATEUR
 
@@ -852,7 +834,6 @@ L’index de l’égalité professionnelle a été instauré par la loi pour la 
 L’entreprise s’attachera à maintenir un résultat élevé à l’index égalité en 2026.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -881,7 +862,6 @@ L’entreprise s’attachera à maintenir un résultat élevé à l’index éga
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 <!-- tableau id=p029-t222 pages=29 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -912,7 +892,6 @@ L’entreprise s’attachera à maintenir un résultat élevé à l’index éga
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -928,7 +907,6 @@ L’entreprise s’attachera à maintenir un résultat élevé à l’index éga
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 ### Dépenses pluriannuelles
 
@@ -964,7 +942,6 @@ L’entreprise s’attachera à maintenir un résultat élevé à l’index éga
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -990,7 +967,6 @@ Les prévisions 2026 seront déterminées dans le cadre de la construction du bu
 # PROGRAMME 842 : ARTE France
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1039,7 +1015,6 @@ La dotation publique allouée à Arte en 2026 s’établit à 298,1 M€, un niv
 ##### INDICATEUR 3.2 : Index égalité femmes-hommes
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1078,7 +1053,6 @@ Précisions méthodologiques Les investissements dans les programmes sont compar
 Sources des données : ARTE France et ARTE GEIE.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1117,7 +1091,6 @@ Le maintien d’une part importante de programmes inédits, notamment en journé
 [^1]: [1] Pour rappel, ce projet vise à déménager le siège parisien de l’entreprise afin de tenir compte des conclusions d’un audit interne conduit début 2022 selon lesquelles les locaux d’ARTE France étaient de moins en moins adaptés aux méthodes de travail au sein de l’entreprise et subissaient une obsolescence croissante (vétusté des équipements de traitement informatique et de ventilation, faiblesses de sécurité etc.).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 #### OBJECTIF 2 – Diffuser cette offre de programmes au public le plus large, sur tous les supports, partout en Europe
 
@@ -1156,7 +1129,6 @@ En 2025, ARTE France anticipe à ce stade la stabilisation de la part d’audien
 En 2026, ARTE s’emploiera à développer encore ses audiences numériques, tout en consolidant ses performances en diffusion linéaire.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### OBJECTIF 3 – Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
@@ -1204,7 +1176,6 @@ Source : ARTE France, rapports de gestion (ETP permanents et non permanents, don
 En 2026, une augmentation des charges de personnel d’ARTE France devrait être constatée avec un niveau de charges de personnel prévu à 25,3 M€, en hausse de +0,5 M€ par rapport aux prévisions 2025. Cette évolution s’inscrit dans une dynamique de stabilisation progressive, résultant de la finalisation des transformations d’emplois temporaires en postes pérennes (principalement la transformation en CDI de postes de développement et de dissémination des offres numériques assurés jusqu’ici en CDD), et de la mise en œuvre de mesures salariales individuelles ciblées, visant à reconnaître les compétences clés et renforcer la fidélisation des collaborateurs.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 L’ensemble des effectifs ETP (permanents et non permanents, hors pigistes et intermittents) devrait atteindre fin 2025 288,9 ETP. L’année 2026 devrait voir une hausse modérée des effectifs, avec une cible à 291,6 ETP. Cette évolution s’inscrit dans la phase finale du plan d’accompagnement des moyens humains lié au projet de développement d’ARTE France. S’agissant des frais généraux de l’entreprise, une baisse significative de -1,9 M€ est attendue en 2025 par rapport à la cible inscrite au PLF 2025 ainsi qu’une diminution de -1,2 M€ par rapport aux réalisations 2024, pour atteindre 7,3 M€.
 
@@ -1235,7 +1206,6 @@ Détenant le label Égalité Professionnelle décerné par l’Association fran�
 En 2024, l’index égalité femmes-hommes reste très satisfaisant, à 99 sur 100, pour la troisième année consécutive. En 2026 et pour les années futures, ARTE France entend conserver un résultat supérieur ou égal à 98 sur 100 à l’index égalité femmes-hommes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1264,7 +1234,6 @@ En 2024, l’index égalité femmes-hommes reste très satisfaisant, à 99 sur 1
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 <!-- tableau id=p043-t222 pages=43 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -1295,7 +1264,6 @@ En 2024, l’index égalité femmes-hommes reste très satisfaisant, à 99 sur 1
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1315,7 +1283,6 @@ La situation dégradée des finances publiques et leur nécessaire redressement 
 La dotation publique allouée à Arte en 2026 s’établit à 298,1 M€, un niveau stable par rapport aux moyens inscrits en loi de finances initiale pour 2025.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 L’entreprise actualisera ses projections budgétaires 2026 sur la base de cette dotation. Elle présentera son budget initial 2026 à son conseil d’administration au mois de décembre 2025.
 
@@ -1338,7 +1305,6 @@ A ce stade, ARTE France anticipe les évolutions suivantes pour 2026 sur le plan
 - le projet immobilier d’ARTE France, qui vise à mettre l’environnement de travail des collaborateurs aux normes énergétiques et environnementales désormais applicables, ainsi qu’à adapter cet environnement aux évolutions récentes de l’organisation du travail, caractérisées en particulier par le développement des modalités dites « hybrides » (i.e. mélangeant travail sur site et à distance, de manière synchrone ou asynchrone). L’investissement total consacré à ce projet devrait avoisiner les 16 M€, étalés sur une dizaine d’années.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1374,7 +1340,6 @@ A ce stade, ARTE France anticipe les évolutions suivantes pour 2026 sur le plan
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 ### Justification par action
 
@@ -1396,7 +1361,6 @@ A ce stade, ARTE France anticipe les évolutions suivantes pour 2026 sur le plan
 # PROGRAMME 843 : Radio France
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1439,14 +1403,12 @@ La dotation publique allouée à Radio France en 2026 s’établit à 648,0 M€
 ##### INDICATEUR 3.2 : Ressources propres
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 ##### INDICATEUR 3.3 : Résultat d'exploitation
 
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1485,7 +1447,6 @@ Précisions méthodologiques
 Ces données constituent des moyennes sur une année civile ; elles concernent trois grilles de programmes successives (la seconde partie de la grille de l’année radiophonique n-1, de janvier à juin, la grille d’été de l’année n, ainsi que la grille de rentrée de l’année n, de septembre à décembre).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 53 -->
 
 Source des données : Yacast
 
@@ -1530,7 +1491,6 @@ Radio France continuera de s’affirmer comme un lieu de création et d’accès
 Au cours des dernières années, Radio France a renforcé la diversité de son offre en développant la complémentarité de ses antennes et la présence du groupe sur le numérique, afin de toucher tous les publics. Cette dynamique a reposé sur une affirmation de la singularité de chacune d’elles dans un souci constant du public, placé au cœur de la stratégie éditoriale. Cette stratégie s’est traduite par des résultats d’audience très satisfaisants au cours des dernières saisons, supérieurs aux objectifs, tant pour les audiences hertziennes que pour les audiences numériques.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Radio France s’efforcera de poursuivre cette stratégie en 2026, en concentrant ses efforts éditoriaux sur ses missions prioritaires – information, proximité, culture, jeunesse – avec l’objectif de favoriser l’accès de tous les publics et notamment des jeunes générations, aux contenus audios du service public.
 
@@ -1567,7 +1527,6 @@ L’indicateur de fréquentation des concerts produits à la Maison de la Radio 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 55 -->
 
 Précisions méthodologiques
 
@@ -1606,7 +1565,6 @@ Radio France a réalisé au cours des dernières années un travail important de
 En 2026, l’entreprise cible des résultats au moins équivalents à ceux enregistrés en 2025 s’agissant du nombre de visiteurs mensuels uniques sur la plateforme ICI et du nombre de visiteurs uniques sur la plateforme Radio France et au moins équivalents à ceux enregistrés en 2023 s’agissant de Franceinfo.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -1643,7 +1601,6 @@ La maîtrise des coûts de Radio France et l’optimisation de sa gestion suppos
 3.3 Évolution du résultat d’exploitation. Radio France s’efforcera d’atteindre un résultat d’exploitation à l’équilibre en 2026.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 57 -->
 
 3.4 Index égalité femmes-hommes. En tant qu’entreprise de service public qui touche chaque jour plus de 15 millions de Français, Radio France est particulièrement attentive au respect de l’égalité entre les femmes et les hommes. Elle est engagée dans une démarche d’amélioration continue dans ce domaine.
 
@@ -1700,7 +1657,6 @@ Les prévisions 2026 seront déterminées dans le cadre de la construction du bu
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Précisions méthodologiques
 
@@ -1757,7 +1713,6 @@ Cet indicateur est défini par la loi du 5 septembre 2018 et comporte cinq param
 L’index de l’égalité professionnelle a été instauré par la loi pour la liberté de choisir son avenir professionnel afin de lutter contre les inégalités salariales entre les femmes et les hommes. L’entreprise s’efforcera de maintenir cet index à un niveau élevé en 2026.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 59 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1786,7 +1741,6 @@ L’index de l’égalité professionnelle a été instauré par la loi pour la 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p060-t222 pages=60 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -1817,7 +1771,6 @@ L’index de l’égalité professionnelle a été instauré par la loi pour la 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 61 -->
 
 ## Justification au premier euro
 
@@ -1833,7 +1786,6 @@ L’index de l’égalité professionnelle a été instauré par la loi pour la 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1865,7 +1817,6 @@ L’index de l’égalité professionnelle a été instauré par la loi pour la 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 63 -->
 
 ### Justification par action
 
@@ -1891,7 +1842,6 @@ L’entreprise actualisera ses projections budgétaires 2026 sur la base de cett
 # PROGRAMME 844 : France Médias Monde
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1936,7 +1886,6 @@ L’entreprise devrait percevoir par ailleurs des financements complémentaires 
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 67 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1984,7 +1933,6 @@ Pour 2026, France Médias Monde s’efforcera de maintenir une part conséquente
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Précisions méthodologiques
 
@@ -2025,7 +1973,6 @@ Pour 2026, FMM s’emploiera à conserver des niveaux élevés d’opinions favo
 La combinaison d’indicateurs relatifs à l’audience des différents médias de FMM dans leurs zones de diffusion ainsi que sur les environnements numériques doit permettre de mesurer le succès de leur politique éditoriale, leur notoriété à l’étranger et leur capacité à contribuer au rayonnement de la France et de la francophonie dans le monde. La France dispose avec France 24 d’une chaîne d’information en continu désormais quadrilingue (depuis le lancement d’une déclinaison de France 24 en espagnol fin septembre 2017), avec RFI d’une radio internationale en français et en quinze langues étrangères à la qualité reconnue, et avec Monte-Carlo Doualiya (MCD) d’une radio universaliste en langue arabe. Vecteurs chargés de diffuser la culture, la langue et le regard français, y compris à travers une diffusion en langues étrangères, ces médias doivent maximiser leurs audiences dans des zones géographiques ciblées, en cohérence avec leur stratégie de diffusion. Pour apprécier l’atteinte de cet objectif, trois indicateurs de performance ont été retenus :
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 69 -->
 
 - Indicateur 2.1 : volume de contacts pour FMM (consolidation des audiences linéaires et numériques). Cet indicateur est complété par un indicateur de suivi de la notoriété de France 24 et de RFI (2.1.1) ;
 
@@ -2046,7 +1993,6 @@ Dans un contexte de mutations technologiques et d’évolution des modes de cons
 Suivi des audiences numériques de FMM sur ses environnements propres (2.3.1) En complément de l’indicateur de performance numérique ci-dessus, un indicateur de suivi permet de mesurer plus particulièrement l’audience numérique des environnements propres de FMM au travers du volume moyen mensuel du nombre de visites sur les environnements en question.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -2119,7 +2065,6 @@ Afrique francophone (Kantar –
 stable stable
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 71 -->
 
 <!-- tableau id=p071-t107 pages=71 -->
 |  |  |  |  |  |  |  |  |  |  |  |
@@ -2194,7 +2139,6 @@ Les cibles 2025 ont été actualisées par rapport au PAP 2025 sur la base des d
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2205,7 +2149,6 @@ FMM s’emploiera à conforter ses audiences « broadcast », étant entendu que
 Concernant plus particulièrement MCD, son audience hebdomadaire broadcast s’inscrit en baisse depuis 2021. Tout comme France 24, elle est impactée par l’instabilité de la zone et la polarisation observée au sein des paysages médiatiques locaux. Par ailleurs, en Libye son émetteur de Tripoli a été coupé (en raison d’une émission sur le sujet de l’homosexualité), entraînant mécaniquement une baisse importante de son audience. Par ailleurs, et plus fortement encore que dans d’autres zones, l’usage du média radio connaît une forte érosion. FMM s’efforcera toutefois de stabiliser l’audience de MCD dans les années à venir. L’ensemble des cibles en 2026 est attendu en stabilité par rapport à 2025.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 73 -->
 
 #### INDICATEUR
 
@@ -2258,7 +2201,6 @@ Pour les années 2026 et suivantes, FMM s’efforcera de soutenir la progression
 L’entreprise souligne par ailleurs un changement structurel important dans les usages des publics qui constitue un risque pour les audiences numériques de ses médias : le recours croissant aux outils d’intelligence artificielle qui ne redirigent pas nécessairement l’usager vers le média source de l’information consultée au détriment des moteurs de recherche.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### OBJECTIF 3 – Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
@@ -2315,7 +2257,6 @@ Indicateur de suivi 3-1-1 : Nombre d’ETP permanents et non permanents
 2018
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 75 -->
 
 <!-- tableau id=p075-t107 pages=75 -->
 |  |  |  |  |  |  |  |  |  | réalisation |  |  |
@@ -2366,7 +2307,6 @@ Précisions méthodologiques
 Les ressources propres sont constituées des recettes publicitaires et de parrainage, des abonnements auprès de câblo-opérateurs, des ressources liées aux activités de coproduction, syndication de contenus, partenariats, éditions musicales, prestations de services et techniques, droit d’auteurs, etc. (hors échanges de marchandises).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Conformément au périmètre retenu dans le COM en vigueur, les ressources propres intègrent également les subventions des bailleurs de fonds internationaux.
 
@@ -2421,7 +2361,6 @@ Précisions méthodologiques
 Source des données  : France Médias Monde.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 77 -->
 
 Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et comporte cinq paramètres : l’écart de rémunération entre les femmes et les hommes à poste égal et âge comparable, le nombre de femmes parmi les dix plus hautes rémunérations, le pourcentage de salariées ayant bénéficié d’une augmentation dans l’année de leur retour de congés maternité, l’écart de taux de promotions entre les femmes et les hommes ainsi que l’écart de taux d’augmentations individuelles de salaire.
 
@@ -2430,7 +2369,6 @@ Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et co
 Pour l’année 2026 et suivantes, FMM poursuivra sa politique volontariste en faveur de l’égalité entre les femmes et les hommes tant dans sa gestion interne avec l’objectif de maintien de son score quasi-maximal obtenu à l’index de l’égalité professionnelle que sur ses antennes avec un objectif de progression de la représentation des femmes expertes et intervenantes sur France 24 et RFI.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2459,7 +2397,6 @@ Pour l’année 2026 et suivantes, FMM poursuivra sa politique volontariste en f
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 79 -->
 
 <!-- tableau id=p079-t222 pages=79 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -2490,7 +2427,6 @@ Pour l’année 2026 et suivantes, FMM poursuivra sa politique volontariste en f
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -2508,7 +2444,6 @@ Pour l’année 2026 et suivantes, FMM poursuivra sa politique volontariste en f
 Sur la période 2024 – 2026, le compte de résultat analytique prévisionnel ci-dessous détaille les différentes évolutions des produits et charges telles que FMM peut les estimer à ce stade :
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 81 -->
 
 Pour 2026, le compte de résultat prévisionnel prend en compte principalement :
 
@@ -2517,7 +2452,6 @@ Pour 2026, le compte de résultat prévisionnel prend en compte principalement :
 - la prise en compte d’une subvention tirée du programme 209 d’aide publique au développement à hauteur de 10 M€ ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - la poursuite du financement par le même biais de projets de développement internationaux de proximité (hubs de Beyrouth, Dakar et Bucarest) ;
 
@@ -2534,7 +2468,6 @@ Pour 2026, le compte de résultat prévisionnel prend en compte principalement :
 L’entreprise actualisera ces projections à l’occasion de la présentation de son budget initial à son conseil d’administration au mois de décembre 2025.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 83 -->
 
 ### Dépenses pluriannuelles
 
@@ -2570,7 +2503,6 @@ L’entreprise actualisera ces projections à l’occasion de la présentation d
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -2592,7 +2524,6 @@ L’entreprise actualisera ces projections à l’occasion de la présentation d
 # PROGRAMME 845 : Institut national de l'audiovisuel
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2635,7 +2566,6 @@ Depuis 2006, l’INA est l’un des responsables du dépôt légal du web de la 
 Cette stratégie est cohérente avec les orientations retenues dans le projet de contrat d’objectifs et de moyens (COM) 2024-2028 négocié entre l’établissement et l’État et transmis à l’Arcom et au Parlement à l’été 2024. La situation dégradée des finances publiques et leur nécessaire redressement a toutefois entrainé le report de la finalisation du projet de COM, principalement en raison de la trajectoire de concours publics sous-jacente qui n’était plus cohérente avec cet impératif. L’actualisation du projet de COM de l’INA en cohérence avec le cadre budgétaire actuel sera prochainement conduite.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 87 -->
 
 La dotation publique allouée à l’INA en 2026 s’établit à 103,5 M€ HT. Ce niveau s’inscrit en retrait de -1,5 M€ par rapport aux moyens inscrits en loi de finances initiale pour 2025.
 
@@ -2660,7 +2590,6 @@ La dotation publique allouée à l’INA en 2026 s’établit à 103,5 M€ HT. 
 ##### INDICATEUR 3.3 : Index égalité femmes-hommes
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2683,7 +2612,6 @@ Jusqu’en 2024, l’indicateur qui était retenu dans le PAP était l’indicat
 La transformation de l’INA en média patrimonial de service public est un élément structurant du projet d’entreprise de l’établissement, et mobilise, de manière transverse, l’ensemble de ses directions. Cette stratégie d’hyperdistribution et d’éditorialisation des contenus, impulsée depuis 2015, permet à l’INA de proposer aujourd’hui son offre éditoriale sur plusieurs supports, et suivant une variété de modèles, dans le but de partager plus largement la culture populaire et d’éclairer l’actualité sur le temps long. L’indicateur retenu pour apprécier la performance de la valorisation des archives auprès du grand public mesure le nombre de vidéos vues sur l’ensemble du périmètre concerné.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 89 -->
 
 #### INDICATEUR
 
@@ -2722,7 +2650,6 @@ En 2026, cette démarche a vocation à se poursuivre, l’établissement ciblant
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Précisions méthodologiques
 
@@ -2755,7 +2682,6 @@ La « classe Alpha  » est un cursus d’un an qui s’adresse à tous les jeune
 Toutes ces activités de formation reposent sur deux centres de formation complémentaires : le site historique de Bry-sur-Marne, destiné aux formations technico-artistiques, et le site d’Issy-les-Moulineaux, au plus près des grands acteurs audiovisuels de l’ouest parisien, destiné aux formations sur la stratégie, la conception et le marketing des contenus. L’indicateur de performance retenu pour suivre la mise en œuvre de cet objectif est le taux d’insertion professionnelle des diplômés, l’Institut devant garantir l’adéquation de ses formations professionnelles avec les besoins des entreprises du secteur. Ce taux d’insertion professionnelle des diplômés d’INA Campus permet d’apprécier l’efficacité de la formation délivrée par l’école.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 91 -->
 
 #### INDICATEUR
 
@@ -2800,7 +2726,6 @@ L’Institut s’est engagé à poursuivre son effort de maîtrise de sa masse s
 Les dépenses de personnel constituent en effet le poste principal de charges de l’Institut. Leur suivi est complété par le suivi des effectifs permanents et non-permanents exprimés en équivalents temps plein (ETP) à fin d’année (indicateur de suivi 3.1.1).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - Frais généraux L’Institut prévoit de poursuivre l’effort de maîtrise des frais généraux engagé dans les précédents COM
 
@@ -2847,7 +2772,6 @@ Source des données : INA.
 ##### Maîtrise des charges de personnel
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 93 -->
 
 L’INA entend poursuivre sa politique de maîtrise de sa masse salariale. Pour mémoire, l’Institut a mis en place une stratégie visant à garantir la maîtrise de sa masse salariale, tout en assurant un suivi rigoureux de ses effectifs, en identifiant les ajustements et les leviers possibles de la gestion, puis en mesurant l’impact de ces mesures au fur et à mesure de leur mise en œuvre.
 
@@ -2887,7 +2811,6 @@ Source des données : INA, rapports d’exécution du COM 5 et rapports de gesti
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2922,7 +2845,6 @@ L’index de l’égalité professionnelle a été instauré par la loi pour la 
 Depuis son instauration en 2018, l’index d’égalité professionnelle femmes-hommes de l’INA se maintient à un niveau élevé (98/100). Ce niveau a été dépassé en 2022 et 2023 avec un résultat de 99/100. La cible de 98/100 est maintenue pour les années 2026 à 2028.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 95 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2951,7 +2873,6 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes-
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p096-t222 pages=96 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -2982,7 +2903,6 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes-
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 97 -->
 
 ## Justification au premier euro
 
@@ -3012,7 +2932,6 @@ En 2026, l’INA prévoit de :
 - maintenir le niveau d’investissement nécessaire à la poursuite de la mise en œuvre de son projet stratégique d’entreprise et à l’évolution de ses infrastructures informatiques, afin de garantir à moyen terme l’efficience et la robustesse des réseaux techniques et documentaires de l’établissement.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -3044,7 +2963,6 @@ En 2026, l’INA prévoit de :
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 99 -->
 
 ### Justification par action
 
@@ -3066,7 +2984,6 @@ En 2026, l’INA prévoit de :
 # PROGRAMME 847 : TV5 Monde
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3103,7 +3020,6 @@ La dotation publique allouée à TV5 Monde en 2026 s’établit à 84,2 M€. Ce
 ##### INDICATEUR 3.3 : Index égalité femmes-hommes
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 103 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3144,7 +3060,6 @@ La stratégie déployée par l’entreprise de renouvellement de sa programmatio
 La combinaison d’indicateurs relatifs à l’audience des antennes de TV5 Monde, dans leurs zones de diffusion ainsi que sur Internet, doit permettre de mesurer la réussite de leur politique éditoriale, leur notoriété à l’étranger et leur capacité à contribuer au rayonnement de la France et de la francophonie dans le monde. La France et la francophonie disposent avec TV5 Monde de huit chaînes de télévision généralistes régionales couvrant toute la planète et de deux chaînes thématiques Tivi5 pour la jeunesse (USA, Afrique, Monde arabe depuis 2022) et TV5MONDE Style pour l’Art de vivre (USA, Asie, Afrique, Monde Arabe), bénéficiant de l’un des premiers réseaux de diffusion au monde (à noter que les modalités de distribution de l’offre Art de vivre vont être progressivement optimisées entre 2023 et 2026 dans une logique d’économies notamment en migrant du satellite vers l’OTT). Vecteur chargé de diffuser la culture, la langue et les valeurs françaises et francophones, TV5 Monde doit maximiser son audience mondiale, en cohérence avec sa stratégie de diffusion.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ###### AUDIENCE RÉELLE
 
@@ -3178,7 +3093,6 @@ Cet indicateur mesure le nombre de vidéos de TV5 Monde vues sur les sites de TV
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 105 -->
 
 Précisions méthodologiques
 
@@ -3195,7 +3109,6 @@ Afrique du Nord et Moyen Orient – Kantar Africascope Maghreb ; Ipsos Lebanon A
 Le pourcentage de notoriété totale est obtenu en divisant le nombre de répondants qui déclarent avoir entendu parler de la marque TV5 Monde, ne serait-ce que de nom, par le nombre total de personnes interrogées. En Afrique francophone, 97 % des cadres et dirigeants interrogés, et 84 % des 15 ans et +, déclarent connaître TV5MONDE.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3233,7 +3146,6 @@ L’indicateur « consommation des contenus délinéarisés » correspond au nom
 Source des données : Piano Analytics, plateformes propriétaires tierces (Youtube, France.tv, Unis.tv et FAST). Pour les réseaux sociaux : jusqu’à la fin de l’année 2024, données plateformes Facebook, Twitter, Instagram et Tiktok. A compter de janvier 2025, les données issues des réseaux sociaux sont comptabilisées à l’aide d’un nouvel outil, Emplifi, sur la base d’une méthodologie de calculs améliorée. En effet, la définition des vidéos vues, notamment sur Meta, évoluant régulièrement, TV5 Monde a choisi d’homogénéiser et d’aligner les indicateurs des différents réseaux sociaux. De plus, ce nouvel outil permet désormais d’élargir la mesure à l’ensemble des comptes sociaux de l’entreprise, ce qui n’était pas possible jusqu’à présent.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 107 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3262,7 +3174,6 @@ Nombre d’ETP (équivalents temps plein) permanents et non permanents
 Cet indicateur permet de suivre l’évolution des effectifs.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ###### Frais généraux
 
@@ -3307,7 +3218,6 @@ TV5 Monde s’efforcera de présenter une trajectoire de ressources propres dyna
 L’indicateur 3-1-1 mesure la part des ressources propres élargies (ressources propres et financements hors France) sur l’ensemble des ressources totales. L’écart entre 2025 et 2026 provient de l’augmentation des ressources totales lié à la hausse des reprises de subvention d’investissement qui viennent accroître les produits d’exploitation de l’entreprise. Les ressources propres élargies s’inscriront quant à elles en légère augmentation
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 109 -->
 
 #### INDICATEUR
 
@@ -3364,7 +3274,6 @@ Concernant les effectifs permanents, la tendance devrait être à la baisse en 2
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Précisions méthodologiques
 
@@ -3377,7 +3286,6 @@ Mode de calcul  : Cet indicateur est défini par la loi du 5 septembre 2018 et c
 TV5 Monde s’emploiera à maintenir ses résultats d’index égalité femmes-hommes à un niveau ambitieux pour les années 2026 et suivantes.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 111 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3406,7 +3314,6 @@ TV5 Monde s’emploiera à maintenir ses résultats d’index égalité femmes-h
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p112-t222 pages=112 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -3437,7 +3344,6 @@ TV5 Monde s’emploiera à maintenir ses résultats d’index égalité femmes-h
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 113 -->
 
 ## Justification au premier euro
 
@@ -3461,7 +3367,6 @@ Les charges d’exploitation sont attendues en légère augmentation par rapport
 D’une manière générale, l’entreprise poursuivra sa démarche de redéploiements budgétaires au service des priorités définies par son nouveau plan stratégique. Cette démarche s’est notamment caractérisée en 2025 par l’arrêt de certaines productions propres (1,2 M€), la progression du recours à des solutions d’intelligence artificielle pour le sous-titrage (0,8 M€), la réduction de la distribution de la chaîne en Allemagne (0,4 M€), l’arrêt de la diffusion satellite de la chaîne TV5 Style en Afrique (-0,17 M€) ainsi que le développement des ressources propres.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -3497,7 +3402,6 @@ D’une manière générale, l’entreprise poursuivra sa démarche de redéploi
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 115 -->
 
 ### Justification par action
 
@@ -3519,7 +3423,6 @@ D’une manière générale, l’entreprise poursuivra sa démarche de redéploi
 # PROGRAMME 848 : Programme de transformation
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3536,7 +3439,6 @@ Les versements réalisés au titre de ces projets s’inscrivent dans une démar
 En raison de la situation contrainte des finances publiques, le « Programme de transformation » n’est pas doté en 2026.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 119 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3585,7 +3487,6 @@ En raison de la situation contrainte des finances publiques, le « Programme de 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p120-t222 pages=120 -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -3617,7 +3518,6 @@ En raison de la situation contrainte des finances publiques, le « Programme de 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 121 -->
 
 ## Justification au premier euro
 
@@ -3638,7 +3538,6 @@ En raison de la situation contrainte des finances publiques, le « Programme de 
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -3674,7 +3573,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 123 -->
 
 ### Justification par action
 
@@ -3711,7 +3609,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p124-t162 pages=124 -->
 - **Titre** : ACTION 05 – Institut national de l'audiovisuel

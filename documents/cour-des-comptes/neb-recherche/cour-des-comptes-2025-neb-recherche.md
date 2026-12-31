@@ -65,7 +65,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - B - Le cofinancement du campus hospitalo-universitaire Saint-Ouen Grand Paris Nord a été engagé en 2024 — p. 49
@@ -227,7 +226,6 @@ Avec 30,91 Md€ de crédits ouverts en loi de finances initiale (LFI) pour 2025
 [^3]: 3 Il est à noter que, depuis octobre 2025, le programme 193 est rattaché au MESRE. 4 Rapport sur les politiques nationales de recherche et de formations supérieures, annexé au PLF 2026.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : évolution de la part de la MIRES dans le budget général de l’État (2007-2025 en CP, hors variation de périmètre)
 
@@ -303,7 +301,6 @@ La loi du 24 décembre 2020 de programmation de la recherche pour les années 20
 La LFI 2025 a ouvert 31,33 Md€ d’AE et 30,91 Md€ de CP sur la MIRES, soit une baisse de 3,1 % en AE et de 2,3 % en CP par rapport à la LFI 2024 (à périmètre constant).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t158 pages=14 -->
 - **Titre** : Graphique n° 3 :  évolution de LFI à LFI des CP ouverts sur la MIRES 2007-2025 (périmètre LFI 2025 constant)
@@ -369,7 +366,6 @@ Concentrées pour 200,5 M€ sur le programme 190, elles concernent à titre pri
 Les autres mesures de transfert en LFI affectent d’abord le programme 172 – Recherches scientifiques et technologiques pluridisciplinaires (- 8,5 M€ en CP), principalement pour financer des mesures sur d’autres programmes de la mission. Par exemple, le transfert de 3,5 M€ vers le programme 150 pour financer de nouveaux lauréats de l’institut universitaire de
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 France, un transfert de 2,5 M€ vers le programme 190 découlant de la récupération par le Commissariat à l’énergie atomique et aux énergies alternatives (CEA) de la dosimétrie passive à la suite de la suppression de l’IRSN. Le programme 172 transfère aussi des crédits issus de la loi de programmation de la recherche (LPR) vers les autres programmes budgétaires auxquels sont rattachés des opérateurs de recherche avec au total 1,6 M€ pour six transferts (vers le programme 142 – Enseignement supérieur et recherche agricoles du MAASA, le programme 192 – Recherche et enseignement supérieur en matière économique et industrielle du MEF, les programmes 190, 159 – Expertise, information géographique et météorologie, et  217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables du MTE ainsi que le programme 224 – Soutien aux politiques du ministère de la culture).
 
@@ -418,7 +414,6 @@ Plusieurs initiatives méritent toutefois d’être signalées :
 [^5]: 5 Au sens du jaune « Opérateurs » annexé au PLF 2025.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - Aucune mesure de rationalisation du paysage des opérateurs n’a été mise en 2025.
 
@@ -485,7 +480,6 @@ Les sous-jacents du montant et de la répartition du rabot sont précisés dans 
 À noter toutefois une réduction ciblée de 100 M€ en AE=CP portant sur la SCSP du CNRS, dont la trésorerie a été jugée suffisante par le Gouvernement (1,53 Md€ au 31 décembre 2024 et 1,31 Md€ au 31 décembre 2025). Cependant, cette économie est considérée comme ponctuelle par le MESRE.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### 3 - La hausse des cotisations au CAS compensée pour le seul programme 150
 
@@ -551,7 +545,6 @@ En 2025, les trois programmes budgétaires du MESRE (150, 172 et 231) ont fait l
 Le programme 150 a été relativement préservé de la mise en réserve initiale (58 M€ de CP, soit environ 0,4 % des crédits ouverts en LFI). Composé essentiellement des SCSP versées aux établissements d’enseignement supérieur, il bénéficie de l’application du taux minoré de 0,5 % pour les crédits de personnel portés directement par le programme (soit 2,2 M€ en AE=CP) et, par dérogation, d’une mise en réserve forfaitaire de 30 M€ AE=CP sur la totalité du montant de SCSP, compte tenu du faible niveau de risque sur leur exécution. Un gel de 5,5 % a été appliqué sur les dépenses portant sur l’enseignement supérieur privé, les dépenses pilotées en administration centrale, et l’immobilier des opérateurs (contre un taux majoré de 8 % l’année dernière). Le décret du 25 avril 2025 a annulé la réserve de précaution initiale. En septembre et en novembre 2025, des surgels de crédits sont intervenus à hauteur de 66,0 M€ en CP, annulés en LFG 2025. Au total, les crédits annulés représentent 0,8 % des ouvertures en LFI.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le programme 172 a été plus fortement mis à contribution que les autres programmes du MESRE, mais moins qu’en 2024. La part de la SCSP versée aux opérateurs correspondant au financement de la masse salariale ainsi que les crédits relatifs aux remboursements de mises à disposition et aux conventions industrielles de formation par la recherche (CIFRE) bénéficient du taux réduit de 0,5 %, le reste des crédits supportant une mise en réserve égale à 5,5 % des crédits ouverts. La réserve initiale s’est élevée à 199,5 M€ en CP en 2025. Un surgel a été appliqué en avril 2025, mais seulement en AE (pour 90 M€ dont 70 M€ sur les crédits d’intervention de l’Agence nationale de la recherche – ANR). La totalité de la réserve initiale ainsi que ce surgel ont été annulés en avril 2025. Par la suite, deux nouveaux surgels sont intervenus, portant les crédits nouvellement mis en réserve à 50 M€ en AE=CP. À cette occasion, en septembre 2025, le MESRE a contesté la répartition du surgel. En effet, le MESRE avait identifié une sous-exécution potentielle sur le programme 231 (mesures d’accès à la restauration étudiante issues de la loi « Lévi ») et souhaitait positionner 10 M€ de surgel sur ce programme afin d’alléger le quantum applicable au programme 172. Le cabinet du Premier ministre a confirmé le sens de cette décision. Les 50 M€ de CP surgelés ont été annulés en LFG. Au total, le programme 172 a absorbé une annulation de 249,5 M€ de CP, soit deux fois moins qu’en 2024 (500,3 M€ de CP annulés). Cela représente 3,1 % des crédits initiaux du programme. Dans le détail, ces annulations ont porté à hauteur de 90,2 M€ sur les opérateurs de recherche (dont 36,8 M€ pour le CNRS, 13,3 M€ pour le CEA et 13,2 M€ pour l’INSERM) ; 82,5 M€ sur le financement des dépenses d’appel à projets de l’ANR ; 31,7 M€ pour le CERN7 ; 23,6 M€ sur le financement de diverses actions de recherche8 ; et 15,3 M€ sur le financement de la plateforme technologique du CEA et du CNRS « Soleil »9.
 
@@ -582,7 +575,6 @@ Le programme 193 a supporté comme l’an dernier une part importante des annula
 [^10]: 10 En effet, à titre expérimental, le MEFSIN présente au CBCM un document prévisionnel unique (DPU) commun à tous ses programmes budgétaires depuis 2022. C’est à l’échelle de l’ensemble de ces programmes, dont deux font partie de la MIRES (192, 193), que le respect du taux de gel annuel (5 % HT2 puis 6 % après surgel) est apprécié par le CBCM. Un tel dispositif est également appliqué au MASA, comme l’y autorise la circulaire annuelle de la direction du budget relative à la mise en œuvre de la réserve de précaution.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### E - Des reports en diminution, une augmentation des ouvertures en gestion
 
@@ -641,7 +633,6 @@ L’exécution 2025 de la mission est de 30,8 Md€ AE et 30,6 Md€ CP. L’ex�
 [^11]: 11 Décret n° 2025-1158 du 3 décembre 2025 portant transfert de crédits 12 Programme qui porte une part des fonctions supports du ministère de l'éducation nationale, du MESRE et du ministère des sports, de la jeunesse et de la vie associative.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : évolution des CP exécutés entre 2024 et 2025 (en M€, périmètre constant)
 
@@ -748,7 +739,6 @@ UNE EXÉCUTION 2025 MARQUÉE PAR UNE DIMINUTION DES CRÉDITS PROGRAMMÉS SUR LA 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Crédits disponibles : LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits + LFFG. Crédits consommés : Dépenses totales, y compris fonds de concours. Source : LFI 2025 et Chorus au 26/01/2025 pour l’exécution
 
@@ -805,7 +795,6 @@ En pratique, les ministères ont été sollicités par les CBCM pour établir de
 S’agissant du versement des subventions aux opérateurs, la FAQ précisait : « les opérateurs de l’État financés par subvention de l’État et/ou taxes affectés doivent établir une prévision de dépenses relatives aux services votés et la communiquer aux contrôleurs et aux tutelles. Sur cette base, les ministères calibreront le montant et le calendrier des versements des financements aux organismes, et notifieront, à titre provisoire, des décisions attributives des crédits et des emplois au titre des services votés ». S’agissant de la MIRES, les pratiques ont fortement divergé selon les programmes.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - Cette règle a été correctement mise en œuvre sur les programmes 142, 172, 190, 191 et 192.
 
@@ -882,7 +871,6 @@ Par rapport aux années précédentes, la gestion sous services votés a clairem
 Source : Cour des comptes, données d’exécution Chorus
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Le rythme de consommation des CP n’a été que marginalement affecté, les taux de consommation à la fin du mois de février étant proches (17 % en 2023, 20 % en 2024, 18 % en 2025).
 
@@ -960,7 +948,6 @@ En LFI 2025, le plafond d’emplois rémunérés par les opérateurs rattachés 
 [^14]: 14 Retrait du programme 190 des emplois de l’IRSN, transféré hors de la mission à partir de 2025.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t147 pages=34 -->
 - **Titre** : Tableau n° 5 : évolution et exécution du plafond d'emplois des opérateurs 2023-2025 et taux de vacance sous plafond (en ETPT et %)
@@ -1016,7 +1003,6 @@ La Cour observe que ce mécanisme ne s’applique pas aux emplois hors plafond, 
 [^15]: 15 Article 12 de la loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023 à 2027 : « II. - Le plafond des autorisations d'emplois des opérateurs de l'État prévu en loi de finances de l'année, spécialisé par mission, ne peut excéder de plus de 5 % en 2024, de 4 % en 2025 et 2026 et de 3 % en 2027 la consommation d'emplois constatée dans la dernière loi relative aux résultats de la gestion et portant approbation des comptes de l'année, corrigée de l'incidence des schémas d'emplois, des mesures de transfert et des mesures de périmètre intervenus ou prévus. »
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### 2 - Une masse salariale en hausse, portée par la LPR et par l’augmentation des cotisations au CAS
 
@@ -1063,7 +1049,6 @@ Par ailleurs, des écarts importants se font jour selon les opérateurs, y compr
 [^16]: 16 Addition des montants déclarés par les ministères pour le programme 150 (T2 et HT2), 172, 190 (UGE et CSTB uniquement), 192 (GMT et GENES), 142 (T2 uniquement) et 231.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t134 pages=38 -->
 - **Titre** : Tableau n° 6 :  coûts moyens salariaux des opérateurs de la MIRES en 2025
@@ -1115,7 +1100,6 @@ Afin d’améliorer la capacité des ministères à programmer et suivre l’ex�
 [^17]: 17 Seuls les CP traduisent un flux financier réel du programme budgétaire vers l’ANR. 18 PAP 2025 du programme 172 - Recherches scientifiques et technologiques pluridisciplinaires. 19 Il s’agit des dépenses de titre 5, soit le cumul des catégories 51 « dépenses pour immobilisations corporelles de l'État », 52 « dépenses pour immobilisations incorporelles de l'État » et 53 « subventions pour charges d'investissement » (SCI). 20 Les données 2025 n’ont pas été obtenues dans les délais impartis.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 - D’autre part, la dotation en fonds propres (DFP, titre 7, catégorie 72) correspond à la dotation en capitaux lors de la création d’un opérateur ou bien au financement d’investissements réalisés par des tiers privés (notamment dans les marchés de partenariat). L’utilisation de ce compte budgétaire était encore courante sur de nombreux programmes, ne permettant pas d’estimer la réalité de l’effort d’investissement réalisé par l’État à travers ses opérateurs.
 
@@ -1161,7 +1145,6 @@ De manière globale, les RAP augmentent de + 6,5 % sur la MIRES entre 2024 et 20
 L’évolution des RAP entre 2024 et 2025 recouvre des situations différentes selon les programmes. L’apurement se poursuit sur le programme 190 grâce à l’avancement du plan de relance aéronautique (- 30,8 M€). La situation est similaire sur le programme 150 (-69,9 M€) du fait de l’avancement des opérations immobilières, en particulier du CHU Saint-Ouen Grand-Paris-Nord (- 49,7 M€). À l’inverse, on observe une hausse des RAP sur deux programmes du MESRE : les RAP du programme 172 augmentent de 341,8 M€ sous l’effet de la hausse des engagements de l’ANR qui ne donnent pas tous lieu à des décaissements, et ceux du programme 231 progressent de 26,2 M€ en lien avec les opérations d’investissement des CROUS.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1194,7 +1177,6 @@ En effet, si, conformément à la LOLF, les crédits positionnés sur la mission
 Ce constat est au demeurant partagé au moins en partie par les responsables de programme, qui ont proposé de faire évoluer cette situation : à compter de 2026, le programme 190 ne financera plus que le CEA et l’IFPEN ainsi que les actions du BOP Aéro, ce qui le recentrera sur la recherche énergétique et aéronautique21 ; de même, le responsable du programme 192 a proposé de le recentrer sur les écoles d’ingénieurs, mais sans succès (cf. parties 2.5 et 2.7).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 L’architecture budgétaire présente également des défauts au regard du principe de spécialité en ce qui concerne le programme 191, puisqu’il ne regroupe qu’un pan des financements de l’État pour la recherche duale, soutenue par ailleurs sur d’autres programmes relevant parfois du même ministère.
 
@@ -1237,7 +1219,6 @@ AgroParisTech était implanté sur dix sites, dont quatre en Île-de-France (Cla
 [^22]: 22 EPSCP : Institut National des Sciences et Industries du Vivant et de l’Environnement (AgroParisTech) ; École Nationale Vétérinaire, Agroalimentaire et de l’Alimentation Nantes-Atlantique (ONIRIS) ; Institut National d’Enseignement Supérieur et de Recherche en alimentation, santé animale, sciences agronomiques et de l’environnement (VetAgroSup) ; Institut Agro. EPA : École Nationale du Génie de l’Eau et de l’Environnement de Strasbourg (ENGEES) ; École Nationale Vétérinaire de Toulouse ; École Nationale Vétérinaire d’Alfort ; École Nationale Supérieure des Sciences Agronomiques de Bordeaux Aquitaine (Bordeaux Sciences Agro) ; École Nationale Supérieure de Paysage de Versailles (ENSPV) ; École Nationale Supérieure de Formation de l’Enseignement Agricole (ENSFEA).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 - Le site de Massy n’a toujours pas non plus été cédé, malgré des discussions engagées avec la commune. Les frais de gardiennage en 2025 sont de l’ordre de 0,3 M€, à la charge de l’opérateur.
 
@@ -1280,7 +1261,6 @@ En effet, l’enseignement supérieur agricole était jusqu’à présent compos
 [^25]: 25 Cet objectif a pris force légale à l’article 7 de la loi n°2025-268 du 24 mars 2025 d’orientation pour la souveraineté alimentaire et le renouvellement des générations en agriculture 26 Ingénieur de recherche praticien hospitalier (IR-PH), professeur agrégé (PRAG), enseignant-chercheur (EC).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Le décret d’application a été pris en septembre 202527. Les effets sur le programme 142 ne se traduiront qu’à compter de 2026 (redéploiements en interne de dix ETPT).
 
@@ -1332,7 +1312,6 @@ Pour le volet universitaire, la notification au titulaire du marché global de p
 [^28]: 28 Les montants sont exécutés en AE=CP avec un échéancier de versement de 50 % en année n, 30 % en année n+1 et 20 % en année n+2 pour les deux premières vagues de COMP, et de 46 % en année n, 30 % en année n+1 et 24 % en année n+2 pour la troisième vague. La signature d’un COMP ne génère pas de restes à payer mais rigidifie toutefois la dépense sur la durée de sa mise en œuvre.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Sur le programme, 8,1 M€ d’AE ont été engagées en 2025 (444,2 M€ en 2024) et 57,8 M€ de CP ont été décaissés (68,9 M€ en 2024). Sur la base des données budgétaires transmises par les administrations, il est possible d’estimer le stock total de restes à payer au titre de cette opération à 328,7 M€, étant entendu que de nouveaux crédits sont prévus en 2026 et en 2027, en AE comme en CP, et feront donc évoluer ce montant. L’apurement de ces restes à payer constituera un enjeu pluriannuel sur le programme, ainsi que l’estimation au plus juste du besoin annuel en crédits de paiement. La livraison des bâtiments destinés à l’accueil d’activités de formation et de recherche est attendue pour 2029.
 
@@ -1379,7 +1358,6 @@ Du point de vue du bénéficiaire final, c’est-à-dire les lauréats des appel
 [^29]: 29 En 2021, les AE prévues puis exécutées sur le programme 172 sont majorées de + 428 M€. En effet, pour assurer la tenue de la première annuité de la LPR, le concours ponctuel du programme 363 – Cohésion de la mission Plan de relance s’est traduit par une majoration des AE consacrées à l’ANR de + 428 M€ AE et 286 M€ CP (puis 142 M€ CP en 2022). Source : PAP 2021 du programme 364.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : évolution du nombre de projets recevables et sélectionnés et du taux de succès des projets présentés à l’ANR entre 2009 et 2025 (tous appels à projet confondus)
 
@@ -1547,7 +1525,6 @@ Cette évolution est préoccupante. Elle appelle des décisions rapides, car la 
 [^30]: 30 Source : Cour des comptes, d’après les rapports de gestion de l’ANR.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### V - Programme 190 - Recherche dans les domaines de l’énergie du développement et de la mobilité durables
 
@@ -1596,7 +1573,6 @@ M€ en CP en 2025 ;
 [^32]: 32 La DGAC assure depuis 1976 la définition et la mise en œuvre de la politique de soutien à la R&D de la filière aéronautique. Pour appuyer et éclairer ses choix, la DGAC s’appuie depuis juillet 2008 sur le Conseil pour la recherche aéronautique civile (CORAC), instance de dialogue État-filière associant le Groupement des industries françaises aéronautiques et spatiales (GIFAS), des équipementiers et PME aéronautiques, le monde académique, les opérateurs de transport aérien, les opérateurs aéroportuaires, les services de la navigation aérienne ainsi que l’ensemble des ministères compétents. Le CORAC n’a pas de rôle décisionnaire en matière de soutien ni l’exclusivité de la présentation de projets à la DGAC.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t134 pages=56 -->
 - **Titre** : Tableau n° 10 :  soutien à la recherche et technologie de la filière aéronautique (en M€)
@@ -1658,7 +1634,6 @@ Cependant les économies affichées en LFI ne se sont pas entièrement concréti
 En outre, l’intégralité de la réserve de précaution du programme (3,3 M€) a été dégelée au profit du CNES. Comme l’a relevé la Cour dans la NEB 2024, le dégel systématique de la réserve, observé depuis plusieurs années, ne correspond pas à l’usage qui doit être fait de la réserve. Celle-ci doit en effet être mobilisable pour couvrir des aléas de gestion d’autant que ce programme ne présente pas de dépenses de nature à être exonérées. Cette situation confirme une forme de « droit de tirage » dont bénéficient le CEA et le CNES sur le programme 191.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 La gestion 2025 a mis en évidence l’absence de visibilité de la DGA sur la situation et l’action du CNES. La DGA a réalisé au cours de l’année plusieurs estimations des ressources complémentaires nécessaires pour financer ces projets. D’abord estimé à 45 M€, ce montant avait ensuite été évalué à 25 M€, avant qu’un arbitrage interministériel ne le fixe à 60 M€, sans que les sous-jacents ne soient explicités. De son côté, le CNES n’a pas fourni d’estimations. En cours d’exercice, le CNES indique avoir priorisé le paiement des restes à payer des projets déjà engagés les années précédentes, mais sans fournir d’échéancier permettant à la DGA de confirmer ce point. L’ouverture tardive de crédits en LFG aurait décalé en fin d’année les engagements nouveaux.
 
@@ -1697,7 +1672,6 @@ Les crédits du programme 192, placé sous la responsabilité de la DGE du MEF, 
 - Les subventions aux organismes de formation supérieure et de recherche, pour 318,3 M€ en AE et 322 M€ en CP, en baisse par rapport à 2024 (344,9 M€ en AE=CP) ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 - Le soutien et la diffusion de l’innovation technologique, qui comprend les crédits du laboratoire national de métrologie et d'essais (LNE - 22,2 M€ en AE=CP). La compensation JEI/JEC y figurait jusqu’en 2024 ;
 
@@ -1758,7 +1732,6 @@ Source : DGE, DB. L’exercice 2025 est une prévision
 Cependant, la LFI 2025 n’a pas inscrit sur le programme 192 les crédits nécessaires pour honorer la compensation prévue dans la loi. Il semble que le Gouvernement ait hésité entre deux approches lors des débats budgétaires : dans le PLF et le PLFSS 2025, le Gouvernement avait recentré le dispositif JEI/JEC sur le seul volet fiscal, les exonérations sociales étant supprimées au regard de « l’impact pour les finances publiques du coût de l’exonération de cotisations sociales, sa forte dynamique, l’effet de substitution de la dépense publique à la dépense privée qu’elle engendre, son efficacité marginale limitée sur la création d’emplois et la multiplicité des sous-catégories qui tendent à fragmenter le dispositif et à nuire à sa lisibilité ». Lors de l’examen du PLFSS 2025 au Sénat, le Gouvernement a déposé un amendement restaurant la niche sociale tout en la rendant plus sélective (cf. supra). Toutefois, le décalage des calendriers d’examen des textes budgétaires au début de l’année civile a eu pour conséquence que l’amendement de coordination au PLF 2025 rétablissant des crédits sur le programme 192 (à hauteur de 220 M€) a été rejeté par le Sénat à la demande de la commission des finances qui ne souhaitait pas préempter le vote définitif du PLFSS 2025.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Par conséquent, les exonérations accordées aux JEI/JEC se traduiront en 2025 par une dette de l’État vis-à-vis d’URSSAF Caisse nationale, auprès de laquelle aucun versement n’a eu lieu en gestion. La dette sera diminuée de la créance de 8,5 M€ que l’État avait constitué auprès de l’organisme, mais devrait être d’au moins 200 M€. La LFI pour 2026 a prévu des crédits, mais seulement pour les exonérations constatées en 2026. La question de l’apurement de la dette de l’État auprès des régimes de sécurité sociale reste entière. Cette compensation devra être budgétisée dans la prochaine loi de finances.
 
@@ -1793,7 +1766,6 @@ Pour faire face à la hausse de leurs dépenses, les opérateurs ont développé
 Ces arrêtés prévoient par ailleurs des droits majorés pour certains étudiants étrangers extra-européens. S’agissant des écoles de l’IMT, ils sont de 4 850 € pour les étudiants extra-européens commençant leur scolarité à partir de la rentrée 2024, en hausse de 50 % ou de 80 % selon les écoles. À l’École nationale supérieure des mines de Paris, ces droits ont été fixés à 6 350 € à partir de la rentrée 2024, soit environ 50 % de plus que les droits applicables aux élèves européens. La même différenciation est appliquée aux élèves extra-européens dans les écoles du GENES avec des droits portés de 4 150 € à 4 900 € pour les étudiants qui commenceront leurs études à partir de la rentrée 2026. La part des droits liée à la différenciation pour les étrangers extra-européens reste faible dans les ressources totales mais progresse : par exemple, pour l’IMT, cela représente 1,5 M€ en 2025 contre 0,6 M€ en 2024.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 L’effet-prix de ces augmentations combinées à l’effet-volume de l’augmentation du nombre d’élèves expliquent la progression des droits perçus par les écoles. Toutefois la dynamique constatée en 2025 ne compense que partiellement la baisse de la SCSP.
 
@@ -1841,7 +1813,6 @@ La DGE est favorable à une telle évolution, et a porté des propositions inté
 [^35]: 35 C’était aussi le cas jusqu’en 2022 du plan « Batteries », désormais achevé, qui n’a plus d’incidence budgétaire sur le programme depuis 2023. 36 Cour des comptes, Les aides publiques à l’innovation des entreprises, communication à la commission des finances de l’Assemblée nationale, mai 2021, disponible sur www.ccomptes.fr.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ### VIII - Programme 193 - Recherche spatiale
 
@@ -1894,7 +1865,6 @@ Dans sa réponse aux observations provisoires de la Cour, le SGDSN a jugé la re
 Les crédits ouverts en LFI s’éloignent significativement de la trajectoire prévue par la LPR, qui prévoyait une augmentation de 31 M€ entre la LFI 2024 et la LFI 2025. Or, la ressource diminue de 90 M€, sous l’effet conjugué d’une hausse de crédits en PLF 2025 correspondant à une demi-marche de la LPR (+ 15,5 M€) et d’une diminution de crédits prévue par amendement gouvernemental au PLF (- 106,5 M€). La DGE a concentré la baisse des moyens sur le CNES (- 102,9 M€) et dans une moindre mesure sur Eumetsat (- 3,6 M€). En revanche, le choix avait été fait au moment de la programmation initiale de préserver la contribution française à l’ESA, déjà fortement affectée par des mesures d’économies en 2024.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 En complément, la gestion 2025 été marquée par des annulations que le RPROG a cherché à faire porter de manière équilibrée sur les différentes briques :
 
@@ -1937,7 +1907,6 @@ Les bourses sur critères sociaux (BCS) ont été budgétisées à 2,36 Md€ en
 [^38]: 38 Au total, la contribution de la France au budget 2025 de l’ESA s’établissait en PLF 2025 à 1 081 M€, dont 996 M€ financés par le programme 193 et 85 millions d’euros par France 2030. L’exécuté total s’élève en 2025 à 982 M€ dont 897,1 M€ sur le P193. 39 Le montant du prélèvement de 8,8 M€ se décompose en un montant de 5,93 M€ pour la contribution hors EPS-Sterna et 2,86 M€ pour EPS-Sterna au titre de 2025. Au total, à l’issue de ce prélèvement, le solde de financement auprès d’Eumetsat à fin 2025 s’élève à 12,6 M€. Il s’élevait à 14,2 M€ fin 2024.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 La prévision du MESRE s’est fortement améliorée en 2025, les écarts entre la prévision et l’exécution n’étant plus que de l’ordre de 1 % à 2 % en 2025.
 
@@ -2012,7 +1981,6 @@ L’augmentation des moyens entre les LFI 2024 et 2025 est concentrée sur les d
 De nouvelles dépenses découlent également de la loi du 13 avril 2023 visant à favoriser l'accès de tous les étudiants à une offre de restauration à tarif modéré (loi Lévi) sur le fondement de laquelle de nouvelles conventions ont été conclues avec des structures partenaires afin de déployer progressivement une aide financière à la restauration (Care) au profit des étudiants en zone blanche41. Les dépenses supplémentaires en 2025, estimées à 13,2 M€ (montant des crédits inscrits au programme 231 par la LFI pour 2025), se sont finalement élevées à 15,7 M€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 S’est ajouté à cela l’impact de l’inflation sur le prix des denrées, résultant en partie de la conjoncture et en partie de la mise en œuvre de la loi EGALIM (+ 9,2 M€ en LFI 2025).
 
@@ -2069,7 +2037,6 @@ La décomposition des SCSP versées aux opérateurs et des dépenses de guichet 
 [^42]: 42 « Le réseau CNOUS-CROUS : points forts, points faibles et évolution possible du modèle » 43 Le CNOUS a notamment constitué et réparti en 2025 un fonds de solidarité de 15 M€ au bénéfice des CROUS dont la situation financière s’est avérée la plus fragile de manière conjoncturelle ou structurelle en fonction des résultats réels de l’année N-1.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Les dépenses budgétaires ayant un impact favorable sur les objectifs environnementaux représentent 5,56 Md€ CP en PLF 2025 (contre 5,38 Md€ en 2024), dont :
 
@@ -2136,7 +2103,6 @@ En 2025, la MIRES compte 13 dépenses fiscales à titre principal (comme en 2024
 [^44]: 44 Les chiffres présentés sont les estimations fournies par la direction de la législation fiscale (DLF) et les responsables de programmes retracées dans le « Voies et moyens – tome II » annexé aux PLF 2024, 2025 et 2026. Elles n’ont pas fait l’objet d’une contre-expertise dans le cadre du présent rapport.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ###### Graphique n° 17 : dépenses fiscales et budgétaires de la mission (Md€)
 
@@ -2215,7 +2181,6 @@ DES OPÉRATEURS ET DES DÉPENSES FISCALES QUI OCCUPENT UNE PLACE DÉTERMINANTE D
 [^45]: 45 Le Voies & Moyens Tome II annexé au PLF 2026 fournit une donnée d’exécution 2024 (montants et bénéficiaires), et une prévision d’exécution 2025 (montants uniquement).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- tableau id=p080-t114 pages=80 -->
 | Prog. N° Intitulé de la dépense fiscale | Exécution 2024 | Bénéficiaires 2024 | Prévision d’exécution 2025 |
@@ -2282,7 +2247,6 @@ En outre, la LFI 2025 a prolongé ou renforcé certaines dépenses fiscales :
 [^47]: 47 Le CII est une extension du CIR créée par l’article 71 de la LFI 2013. Destiné aux PME, il couvre des dépenses liées aux processus en aval de la R&D et en amont de la commercialisation, comme les opérations de conception de prototypes. En 2024, il concerne 11 387 entreprises pour 330 M€.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 - l’article 57 a prorogé pour trois ans la composante du CIR afférente à la part des dépenses des entreprises industrielles du secteur textile-habillement-cuir pour l’élaboration de nouvelles collections (crédit d’impôt collection).
 
@@ -2328,7 +2292,6 @@ DES OPÉRATEURS ET DES DÉPENSES FISCALES QUI OCCUPENT UNE PLACE DÉTERMINANTE D
 Instaurée en 1992, cette dépense fiscale permet aux contribuables domiciliés fiscalement en France de bénéficier d’une réduction d’impôt sur le revenu lorsque les enfants qu'ils ont à leur charge poursuivent des études secondaires ou supérieures. Pour sa part relative à l’enseignement supérieur, rattachée à la MIRES, cette dépense est égale à 183 € par enfant suivant une formation et a bénéficié à 1,51 million de ménages en 2024 pour un coût total de 217 M€. En 2025, cette dépense fiscale progresserait à 225 M€.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Un consensus existe entre ministères quant à l’absence de caractère incitatif de cette dépense fiscale pour les ménages, ainsi que sur l’absence d’effets redistributifs puisqu’elle ne bénéficie potentiellement qu’aux 45 % des foyers fiscaux assujettis à l’impôt sur le revenu. Ces constats rejoignent ceux du comité d’évaluation des dépenses fiscales, qui avait attribué à ce mécanisme la note de 1/3 (peu efficace) dans son rapport de 2011. Le Conseil des prélèvements obligatoires (CPO) a aussi relevé le caractère « symbolique » d’une telle dépense fiscale. Il a souligné que « ces avantages fiscaux constitu[aient] un bon exemple de dépenses inefficaces et inefficientes qui ne font l’objet d’aucun pilotage en termes de ciblage ou d’évaluation, et pour lesquelles la seule action publique est de les laisser s’éteindre progressivement, du fait de leur stabilité nominale depuis 1993 »48.
 
@@ -2381,7 +2344,6 @@ La situation financière des opérateurs de la mission peut être analysée sur 
 [^49]: 49 Jaune Opérateurs de l’État et PAP de la MIRES annexés au PLF 2025. 50 Hautes Écoles Sorbonne Arts et Métiers Université. 51 Sont pris en compte les dépenses de subventions pour charges de service public (SCSP, compte 32) et de subventions pour charges d’investissement (SCI, compte 53).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Il reste toutefois possible d’étudier un périmètre constant de 154 opérateurs sur 218 pour la période 2019-2025 (sept exercices), soit un taux de couverture de 71 %, et de 208 opérateurs pour la période 2019-2024 (six exercices), soit un taux de couverture de 94 %52. Sur ces deux périodes, il a été possible de répertorier a minima les données relatives à la trésorerie, au fonds de roulement et au besoin au fonds de roulement. Les données ayant trait aux charges, produits et comptes de tiers font parfois défaut et restreignent donc l’analyse à un ensemble plus réduit d’opérateurs. Il est malgré tout possible de produire de premiers constats.
 
@@ -2441,7 +2403,6 @@ Source : infocentre des établissements publics nationaux
 Hors-ANR, la trésorerie des opérateurs de la MIRES suit une trajectoire globalement haussière depuis plusieurs années (cf. graphique n° 19) : + 4,5 Md€ entre 2019 et 2024 à l’échelle de 207 des 218 opérateurs de la MIRES, soit + 63 %. La trésorerie totale des opérateurs de la MIRES se stabilise depuis 2022 entre 11,4 et 11,6 Md€, en dépit des pressions inflationnistes (augmentation du coût des fluides, croissance des dépenses de personnel). Il est possible de distinguer une première baisse de la trésorerie totale de 2024 à 2025 (- 658 M€), mais cette diminution s’observe sur un périmètre d’opérateurs plus restreint. Il est donc difficile de conclure qu’une baisse généralisée s’est amorcée, car certains des opérateurs pour lesquels les données ne sont pas disponibles en 2025 disposent d’une trésorerie très élevée (CEA :
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 809 M€ de trésorerie en 2024 ; Sorbonne Université : 241 M€ ; Université Paris-Saclay : 224 M€ ; IFREMER : 188 M€).
 
@@ -2501,7 +2462,6 @@ Le montant des avances visible dans les comptes des opérateurs de la MIRES a pr
 [^53]: 53 Inspection générale des finances, Analyse du niveau de trésorerie des opérateurs de l’État et du modèle de relations financières entre l’État et ses opérateurs juillet 2023 : « … certaines notions, y compris les plus récentes qui ont été introduites par les nouvelles règles de la gestion budgétaire et comptable publique, telles que la trésorerie fléchée, doivent être précisées et mieux maitrisées. » 54 Le projet d’application de gestion INFINOÉ (INformation FINancière des Organismes de l’État) devait voir le jour en 2023 mais n’entrera en fonctionnement que partiellement en 2026, et ne permettra pas de traiter les données du périmètre des opérateurs du MESRE dans un premier temps. En outre, l’entreprise en charge de la réalisation de l’outil de mise en conformité des systèmes d’information financière des opérateurs aux prescriptions d’INFINOE (Inficonnect) est en cours de liquidation judiciaire depuis un jugement du tribunal des activités économiques de Paris du 4 décembre 2025.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 - deuxièmement, la trésorerie résultant de financements consacrés à des opérations ciblées peut aussi être approchée au travers de comptes de tiers. Les opérations mises en œuvre dans le cadre de conventions de mandat, plus rares que les opérations fléchées mais pour lesquelles la trésorerie est aussi gagée, sont donc à déduire de la trésorerie totale. Le solde des comptes 467 – Autres comptes créditeurs et débiteurs est retranché de la trésorerie totale, ce solde représentant un montant de 252 M€ en 2019 et 567 M€ en 2024 (+ 125 %) ;
 
@@ -2526,7 +2486,6 @@ Ces évolutions révèlent des marges de manœuvre moindres dans les opérateurs
 [^55]: 55 L’arrêté du 5 décembre 2024 relatif aux seuils de soutenabilité budgétaire des établissements publics à caractère scientifique, culturel et professionnel du ministère chargé de l'enseignement supérieur exprime le seuil prudentiel sous la forme suivante : la trésorerie totale doit représenter 30 jours de crédits de paiement hors investissement de l'exercice concerné. Cet indicateur repose donc sur des données de comptabilité budgétaire (crédits de paiement) et non de comptabilité générale qui sont ici mobilisées. Par ailleurs, le périmètre des dépenses prises en compte dans l’indicateur de l’arrêté est plus restreint que les dépenses d’exploitation, qui recouvrent aussi les dépenses d’investissement.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ###### Graphique n° 22 : évolution de la trésorerie potentiellement mobilisable en nombre de jours de dépenses d’exploitation de 2019 à 2024, hors-ANR
 
@@ -2653,14 +2612,12 @@ En outre, ces données moyennes recouvrent des situations très disparates entre
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 <!-- p. 93 -->
 
 [^56]: 56 La méthode d’estimation de la CAF appliquée aux balances comptables disponibles dans l’infocentre est la suivante : Soldes crédits - soldes débits des comptes 7 et 6, sauf les comptes 756, 7672, 78, 68 et 656
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Source : infocentre des établissements publics nationaux. Périmètre des données : 207 opérateurs
 
@@ -2711,7 +2668,6 @@ Dans le cadre de la contradiction, le MESRE a souligné que l’hétérogénéit
 [^57]: 57 Le guide a été produit par les services de la DAF, de la DGESIP et de l’IGESR.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 #### B - La décomposition des dépenses de personnel et de leur évolution
 
@@ -2736,7 +2692,6 @@ Dans le détail, les écoles et universités rattachées au programme 150 ont co
 [^58]: 58 Opérateurs du programme 190 (IFPEN), du programme 193 (CNES) ou bien de certains opérateurs des programmes 150 et 172 pour lesquels des données manquent sur la période 2019-2024 59 Détail présenté en partie 1 du rapport.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ###### Graphique n° 25 : décomposition de l’évolution de la masse salariale des opérateurs de certains programmes de la MIRES sur 2019-2024
 
@@ -2802,7 +2757,6 @@ Elle s’inscrit dans un contexte où la LFI 2026, qui n’était pas encore ado
 [^61]: 61 Le plafond fixé par la LFI 2019 était de 95 M€. Il a ensuite été relevé à 140 M€ en LFR 2019 pour tenir compte d’encaissements supérieurs à la prévision et éviter un écrêtement
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Le MESRE indique enfin que conformément à la recommandation de la Cour, il étudiera en 2026 un mécanisme de plafonnement de la hausse du montant de la taxe. Un tel mécanisme serait bienvenu, et, compte tenu des reliquats, pourrait même passer par une stabilisation de son plafonnement le temps de solder les sommes non-utilisées. En toute hypothèse, il convient d’éviter toute modification infra-annuelle du plafonnement du produit.
 
@@ -2852,7 +2806,6 @@ La Cour formule les recommandations suivantes :
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 <!-- tableau id=p104-t161 pages=104 -->
 - **Titre** : Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2024
@@ -2882,7 +2835,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : méthodologie retenue pour l’analyse des principaux indicateurs comptables relatifs à la situation financière des opérateurs
 
@@ -2919,7 +2871,6 @@ ANNEXES
 Les délais impartis n’ont pas permis une analyse plus fine ni un contrôle individuel des données. Ces indicateurs doivent donc être analysés avec prudence, des corrections pouvant par ailleurs être encore demandées par les commissaires aux comptes pour les établissements concernés au moment de la rédaction du rapport et certains opérateurs étant manquants.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 <!-- tableau id=p108-t161 pages=108 -->
 - **Titre** : Annexe n° 3 :  liste des opérateurs retenus pour l’analyse des indicateurs financiers
@@ -3060,7 +3011,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 <!-- p. 111 -->
 
@@ -3155,7 +3105,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 <!-- p. 113 -->
 

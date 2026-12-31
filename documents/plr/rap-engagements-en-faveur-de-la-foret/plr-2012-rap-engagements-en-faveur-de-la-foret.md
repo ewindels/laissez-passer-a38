@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique
 
@@ -99,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### ENGAGEMENTS EN FAVEUR DE LA FORÊT DANS LE CADRE DE LA LUTTE CONTRE LE CHANGEMENT CLIMATIQUE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique Mission PRÉSENTATION DU COMPTE PLR 2012 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -124,7 +121,6 @@ Il est composé de deux programmes :
 Faute de recettes significatives, le compte a été abrogé par la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -142,7 +138,6 @@ Faute de recettes significatives, le compte a été abrogé par la loi n° 2012-
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -157,7 +152,6 @@ Faute de recettes significatives, le compte a été abrogé par la loi n° 2012-
 Du fait de déséquilibres entre l’offre et la demande, aucune recette significative issue de la vente de quotas carbone correspondant à une partie des unités de quantités attribuées (UQA, telles que définies par le protocole de Kyoto du 11 décembre 1997) n’a pu être versée sur ce compte en 2012.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -179,7 +173,6 @@ Du fait de déséquilibres entre l’offre et la demande, aucune recette signifi
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -200,7 +193,6 @@ Du fait de déséquilibres entre l’offre et la demande, aucune recette signifi
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -215,7 +207,6 @@ Du fait de déséquilibres entre l’offre et la demande, aucune recette signifi
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 781 -->
 
 # Projets de lutte contre la déforestation dans le cadre du financement précoce
 
@@ -233,7 +224,6 @@ Du fait de déséquilibres entre l’offre et la demande, aucune recette signifi
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Projets de lutte contre la déforestation dans le cadre du financement précoce Programme n° 781 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -246,7 +236,6 @@ Du fait de déséquilibres entre l’offre et la demande, aucune recette signifi
 A l’occasion de la conférence des Nations Unies pour le climat tenue à Copenhague en décembre 2009, les pays développés ont pris l’engagement collectif de financer sur la période 2010-2012 dans les pays en développement des actions en matière de lutte contre le changement climatique (engagements dits « fast start » ou mécanisme de financement précoce). Cet engagement a été réitéré dans les accords de Cancun, adoptés en décembre 2010 par l’ensemble des Parties à la Convention-cadre des Nations Unies pour les changements climatiques. D’un montant global de près de 30 Md$, cet engagement aura représenté pour l’Union européenne et ses États membres un effort sur la période de 7,2 Md€. Pour la France, l’engagement pris s’est élevé à 1,26 Md€, dont 20 % consacrés à la gestion durable de la forêt et à la lutte contre la déforestation, dans le cadre du mécanisme dit « REDD+ » envisagé par la Convention climat. Ce dernier engagement comportait un effort particulier de 150 M€ en faveur de la forêt sur la période 2011-2012. Il était prévu que cet effort soit financé par la cession d’une partie des quotas carbone correspondant aux unités de quantité attribuée (UQA) à la France dans le cadre du protocole de Kyoto, notamment et, pour un montant de 60 M€, à partir du programme 781, pour contribuer à différents projets identifiés par l’Agence française de développement (AFD). Néanmoins, en 2012 comme en 2011, aucune recette significative issue de la vente d’unités de quantité (UQA) n’a été constatée en raison de conditions de marché particulièrement difficiles. Dans ce contexte, pour ce qui concerne spécifiquement le programme 781, le non-financement des engagements précités a été compensé à nouveau en 2012 par un surcroît d’activité de l’AFD sur les crédits des programmes 110 et 209. Faute de recettes significatives, le programme 781 a été abrogé par la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 Projets de lutte contre la déforestation dans le cadre du financement précoce PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 781 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -279,7 +268,6 @@ A l’occasion de la conférence des Nations Unies pour le climat tenue à Copen
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projets de lutte contre la déforestation dans le cadre du financement précoce Programme n° 781 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -308,7 +296,6 @@ A l’occasion de la conférence des Nations Unies pour le climat tenue à Copen
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 782 -->
 
 # Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce
 
@@ -326,7 +313,6 @@ A l’occasion de la conférence des Nations Unies pour le climat tenue à Copen
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -341,7 +327,6 @@ A l’occasion de la conférence des Nations Unies pour le climat tenue à Copen
 [^1]: 1 Conclusions des Conseils européens du 11 décembre 2009 et des 25 et 26 mars 2010 et du conseil ECOFIN du 18 mai 2010. Cet engagement financier a été réitéré à plusieurs reprises depuis lors, notamment lors des conseils ECOFIN du 17 novembre 2010, du 7 décembre 2010, du 15 mars 2011 et du 17 mai 2011.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 782 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -376,7 +361,6 @@ A l’occasion de la conférence des Nations Unies pour le climat tenue à Copen
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Actions des fonds environnementaux contre la déforestation dans le cadre du financement précoce Programme n° 782 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 

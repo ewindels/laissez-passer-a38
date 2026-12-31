@@ -26,14 +26,12 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2021
 
 # RELATIONS FINANCIÈRES AVEC L’UNION EUROPÉENNE
 
 <!-- p. 3 -->
-<!-- entete-page: Introduction 1 -->
 
 ## Sommaire
 
@@ -86,7 +84,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 2 -->
 
 <!-- sommaire -->
       - 3.7.3. Les agences européennes et les autres organismes — p. 113
@@ -104,7 +101,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: Introduction 3 -->
 
 # INTRODUCTION
 
@@ -127,12 +123,10 @@ La présente annexe au projet de loi de finances pour 2021, prévue par l’arti
 Des encadrés thématiques et des annexes permettent de compléter les informations fournies. Un glossaire à la fin de ce document explicite les sigles utilisés.
 
 <!-- p. 6 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 4 -->
 
 # PARTIE 1. LE CADRE FINANCIER PLURIANNUEL ET SON FINANCEMENT
 
 <!-- p. 7 -->
-<!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 5 -->
 
 ### 1.1 LE CADRE FINANCIER PLURIANNUEL 2021-2027 ET LE PLAN DE RELANCE
 
@@ -151,7 +145,6 @@ La Commission a présenté le 2 mai 2018 une proposition initiale de cadre finan
 [^1]: 1 Si les négociations du CFP 2021-2027 ont été conduites en euros constants 2018, les montants effectivement engagés et décaissés seront en euros courants, sur la base d’un déflateur fixe de 2% par an. Par souci de cohérence budgétaire, les montants exprimés dans le présent document seront en euros courants, sauf mention explicite contraire. 2 Selon les données de référence pour le RNB des 27 États membres en 2018
 
 <!-- p. 8 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 6 -->
 
 -en décembre 2019, la présidence finlandaise de l’Union européenne a proposé un premier compromis de 1 226 Md€courants sous plafond, soit - 53 Md€courants par rapport à la proposition de la Commission, visant à ramener le volume global du CFP 2021-2027 à 1,07 % du RNB à 273 ; - en février 2020, le président du Conseil européen, Charles Michel, a proposé un nouveau compromis s’élevant à 1 234 Md€courants sous plafond, soit à nouveau 1,07% du RNB à 274. Cette dernière proposition, discutée notamment lors du Conseil européen du 19 février 2020, n’avait toutefois pas permis de finaliser un accord entre les chefs d’États et de gouvernements.
 
@@ -172,7 +165,6 @@ La proposition révisée de la Commission a été discutée par les chefs d’É
 [^3]: 3 Valeur arrondie (1,069 %) selon les données RNB de référence en 2018, et 1,08 % selon les données RNB actualisées en 2019. 4 Valeur arrondie (1,074%) selon les données RNB de référence en 2018, et 1,09% selon les données RNB actualisées en 2019. 5 Selon les données RNB actualisées en 2020, tenant compte de l’impact de la crise liée à la pandémie de COVID-19 6 Id. 7 Conclusions du Conseil européen des 17-21 juillet 2020
 
 <!-- p. 9 -->
-<!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 7 -->
 
 Ce plan de relance sera financé par un endettement commun, dont le remboursement devrait intervenir à compter de 2028, voire avant la fin du cadre financier 2021-2027 si le montant des intérêts sur le cadre s’avère moins élevé qu’anticipé ou si de nouvelles ressources propres étaient introduites d’ici là. Si cet accord acte le principe de l’introduction de nouvelles ressources propres, leur matérialisation est toutefois renvoyée à des négociations ultérieures. Des propositions sont ainsi attendues de la Commission sur un mécanisme d’ajustement carbone et une taxe numérique au premier semestre 2021, pour une introduction d’ici au 1er janvier 2023, ainsi que sur la taxe sur les transactions financières et l’extension du système ’ETS aux secteurs de l’aviation et du transport maritime, sans calendrier précis à ce stade.
 
@@ -205,7 +197,6 @@ Le Parlement européen a présenté, dans une résolution du 23 juillet 2020 en 
 https://www.consilium.europa.eu/media/45125/210720-euco-final-conclusions-fr.pdf
 
 <!-- p. 10 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 8 -->
 
 - l’augmentation du budget de certains programmes, notamment pour les programmes en faveur de la recherche, de l’environnement, de la jeunesse (Erasmus +) et de la santé ;
 
@@ -228,7 +219,6 @@ Source : Commission européenne
 Pour la période 2021-2027, les Chefs d’États et de gouvernement ont, lors de l’accord du 21 juillet 2020, porté cet objectif à 30 % du budget européen devant être consacré aux enjeux climatiques, soit 10 points de pourcentage au-dessus de l’objectif du précédent cadre. La Commission européenne avait pour sa part initialement proposé un objectif climatique transversal de 25 % pour le CFP 2021-2027.
 
 <!-- p. 11 -->
-<!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 9 -->
 
 La méthode de comptabilisation des dépenses en faveur du climat adoptée par la Commission européenne depuis 2014 est basée sur les coefficients dits « marqueurs de Rio » de l’Organisation de coopération et de développement économique (OCDE). Un coefficient de 100 % est attribué aux financements apportant une contribution importante aux objectifs climatiques ; un objectif de 40 % aux financements apportant une contribution modérée et 0 % aux financements dont la contribution est négligeable ou nulle. La Commission se base principalement sur les dépenses prévues, et non les dépenses ex-post, et ne prend pas en compte l’incidence négative sur le climat que peuvent avoir certaines dépenses.
 
@@ -271,7 +261,6 @@ L’accord du Conseil européen porte sur des plafonds en euros constants 2018, 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 10 -->
 
 Aux termes de l’article 312 TFUE : « les catégories de dépenses, d'un nombre limité, correspondent aux grands domaines d’intervention de l'Union ». Le cadre financier 2021-2027 prévoit ainsi une répartition du budget de l’Union en sept rubriques :
 
@@ -318,7 +307,6 @@ Chaque rubrique est divisée en enveloppes thématiques détaillant les grands d
 33%
 
 <!-- p. 13 -->
-<!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 11 -->
 
 <!-- tableau id=p013-t137 pages=13 -->
 - **Titre** : Comparaison de l’accord du Conseil européen du 21 juillet 2020 au CFP 2014-2020 en crédits d’engagement
@@ -363,7 +351,6 @@ Chaque rubrique est divisée en enveloppes thématiques détaillant les grands d
 L’accord obtenu lors du Conseil européen le 21 juillet 2020 prévoit, outre le CFP 2021-2027, un plan de relance européen Next Generation EU d’un montant de 750 Md€2018 ou 807 Md€courants, dont 360 Md€2018 de prêts aux États-membres et 390 Md€2018 de subventions. Ce plan sera financé par des émissions obligataires de l’Union sur les marchés. Les fonds ainsi empruntés viendront abonder plusieurs programmes portant sur les grandes priorités de l’UE (notamment la recherche, la transition verte et agricole) ainsi qu’un nouvel instrument dédié, la Facilité pour la reprise et la résilience (FRR), ayant notamment vocation à cofinancer une partie des dépenses engagées par les États membres entre le 1er février 2020 et le 31 décembre 2023 pour financer des investissements et des réformes structurelles en réponse à la crise liée à la COVID-19.
 
 <!-- p. 14 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 12 -->
 
 <!-- tableau id=p014-t136 pages=14 -->
 - **Titre** : Détail des montants du plan de relance Next Generation EU
@@ -389,7 +376,6 @@ Ces crédits européens seront versés entre 2021 et 2026 au fur et à mesure de
 En outre, lors de l’approbation initiale de son PNRR, chaque État membre peut solliciter un préfinancement à hauteur de 10% du montant de son enveloppe pré-allouée, soit environ 4,0 Md€ pour la France qui pourraient être versés dès le 2nd semestre 2021.
 
 <!-- p. 15 -->
-<!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 13 -->
 
 La quasi-totalité des crédits du plan de relance Next Generation EU (98 %) sont mis en œuvre à travers des enveloppes pré-allouées aux États Membres (FRR, REACT-EU, FTJ, FEADER). Au total, la France devrait bénéficier au titre du plan de relance Next Generation EU d’une enveloppe d’environ 45,8 Md€courants, dont environ 40,0 Md€ au titre de la FRR selon les données de prévisions macroéconomiques disponibles à date.
 
@@ -414,7 +400,6 @@ Afin de limiter l’impact budgétaire des remboursements incombant aux États m
 -l’introduction d’un mécanisme d’ajustement carbone aux frontières et d’une taxe sur le secteur du numérique, qui doivent faire l’objet d’une proposition de la Commission au cours du premier semestre 2021 dans  l’objectif d’une introduction « au plus tard le 1er janvier 2023 » ; - l’affectation au budget de l’UE du produit de la vente aux enchères des quotas d’émissions (ETS, pour l’instant affecté nationalement), et l’extension de ce système aux secteurs du transport aérien et maritime, sans toutefois plus de précision sur le calendrier ; - Enfin, d’autres ressources propres, notamment la taxe sur les transactions financières, sont mentionnées comme piste de travail « durant le CFP ».
 
 <!-- p. 16 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 14 -->
 
 ### 1.2. LE SYSTÈME DES RESSOURCES PROPRES DE L’UNION EUROPÉENNE
 
@@ -441,7 +426,6 @@ Seules les quatre premières catégories de ressources constituent stricto sensu
 Par ailleurs, des mécanismes de compensation continuent d’être accordés, par dérogation au régime de droit commun des ressources propres, à certains États membres dont la contribution a été considérée comme excessive au regard de leur prospérité relative, conformément aux conclusions du Conseil de Fontainebleau de 1984. C’est, sous l’empire de la décision relative aux ressources propres 2021-2027, le cas des Pays-Bas, de la Suède, de l’Allemagne, de l’Autriche et du Danemark (cf. infra).
 
 <!-- p. 17 -->
-<!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 15 -->
 
 #### 1.2.1. Le cadre juridique : la décision ressources propres
 
@@ -462,7 +446,6 @@ La nouvelle DRP ne prévoit pas, au-delà de l’introduction d’une ressource 
 Les ressources propres traditionnelles (RPT), introduites en 1970, sont actuellement composées des droits de douane perçus sur les importations de produits en provenance des pays extérieurs à l'Union. Jusqu’à fin 2017, elles comprenaient également les cotisations et autres droits prévus dans le cadre de l'organisation commune des marchés dans le secteur du sucre, qui ont été totalement supprimés en raison de la fin des quotas sucriers11. 8 Décision du Conseil du 26 mai 2014 relative au système des ressources propres de l’Union européenne (2014/335/EU, Euratom). 9 Règlement (UE, Euratom) n° 608/2014 du Conseil du 26 mai 2014 portant mesures d'exécution du système des ressources propres de l'Union européenne et règlement (UE, Euratom) n° 609/2014 du Conseil du 26 mai 2014 relatif aux modalités et à la procédure de mise à disposition des ressources propres traditionnelles, de la ressource propre fondée sur la TVA et de la ressource propre fondée sur le RNB et aux mesures visant à faire face aux besoins de trésorerie. 10 Avis du Parlement européen adopté en séance plénière du mercredi 16 septembre 2020. 11 Règlement (UE) n° 1308/2013 du Parlement européen et du Conseil du 17 décembre 2013 portant organisation commune des marchés des produits agricoles.
 
 <!-- p. 18 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 16 -->
 
 Jusqu’en 2007, elles comprenaient également les prélèvements agricoles, qui ne sont aujourd’hui plus distingués des droits de douane.
 
@@ -493,7 +476,6 @@ Comme dans le cas de la TVA, un taux uniforme est appliqué au RNB de chacun des
 [^12]: 12 Règlement (CEE, EURATOM) n°1553/89 du Conseil du 29 mai 1989 concernant le régime uniforme définitif de perception des ressources propres provenant de la taxe sur la valeur ajoutée. 13 Le principe d’équilibre est posé par l’article 17 du règlement (UE, EURATOM) n° 966/2012 du Parlement Européen et du Conseil relatif aux règles financières applicables au budget général de l’Union (dit « règlement financier »).
 
 <!-- p. 19 -->
-<!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 17 -->
 
 #### Les autres ressources
 
@@ -526,7 +508,6 @@ Le montant des RPT versé par chaque État membre (et donc, in fine, le montant 
 [^14]: 14 Les fonctionnaires européens sont exonérés de l’impôt sur le revenu national. Ils sont soumis à une imposition et à des cotisations sociales spécifiques. L’impôt sur le revenu qui leur est appliqué, défini dans le règlement n° 260/68 du Conseil du 29 février 1968, se décompose en 15 tranches. En outre, le Statut des fonctionnaires européens révisé en 2014 prévoit un prélèvement supplémentaire dénommé « prélèvement de solidarité », pour une période comprise entre le 1er janvier 2014 et le 31 décembre 2023 (article 66 bis du règlement n° 31 (C.E.E) 11 (C.E.E.A.) fixant le statut des fonctionnaires et le régime applicable aux autres agents de la Communauté économique européenne et de la Communauté européenne de l'énergie atomique). 15 Règlement (UE) n°2018/1046 du Parlement européen et du Conseil du 18 juillet 2018 relatif aux règles financières applicables au budget général de l’Union. 16 Les versements sur les comptes de la Commission interviennent deux mois après la perception par les États membres.
 
 <!-- p. 20 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 18 -->
 
 <!-- tableau id=p020-t114 pages=20 -->
 | de croissance pour les années N et N+1 des importations hors UE établies par la direction générale de la Commission |
@@ -556,7 +537,6 @@ Le montant des RPT versé par chaque État membre (et donc, in fine, le montant 
 [^17]: 17 En France, c’est la direction générale du Trésor qui produit les relevés TVA transmis à la Commission européenne. 18 Règlement (CEE, EURATOM) n° 1553/89 du Conseil du 29 mai 1989 concernant le régime uniforme définitif de perception des ressources propres provenant de la taxe sur la valeur ajoutée.
 
 <!-- p. 21 -->
-<!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 19 -->
 
 des États membres. Il est donc susceptible d’évoluer en cours d’exercice si un budget rectificatif modifie le besoin de ressource RNB (majoration ou minoration des dépenses non intégralement compensée par l’évolution des autres ressources ou modification du produit des autres ressources).
 
@@ -579,7 +559,6 @@ La compensation britannique trouve son origine dans les conclusions du Conseil e
 La charge financière que représentait la correction britannique était répartie entre les États membres au prorata de leur part dans le RNB de l’UE. Le Royaume-Uni était exclu du financement de sa propre correction. Certains États membres bénéficiaient toutefois d’une réduction de leur participation, compte tenu des déséquilibres qu’ils supportaient. Ainsi, dès la mise en place de la correction britannique, l’Allemagne s’était vue accorder une réduction d’un tiers de sa contribution à celle-ci. La France était le premier contributeur au financement de ce chèque, devant l’Italie, à hauteur de plus d’un quart.
 
 <!-- p. 22 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 20 -->
 
 ###### Historique de la compensation britannique
 
@@ -596,7 +575,6 @@ Le mécanisme de correction britannique a été adapté pour tenir compte de la 
 [^19]: 19 Source : Eurostat. Données 2019. 20 Source : Comité consultatif des ressources propres de mai 2020. 21 Part du développement rural financé par la section garantie du FEAGA avant 2007.
 
 <!-- p. 23 -->
-<!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 21 -->
 
 ###### Montant de la correction britannique depuis 1986
 
@@ -611,7 +589,6 @@ Ce dispositif accroît mécaniquement la part de la France dans le financement d
 Dès lors, le coût de la correction britannique pour la France augmente fortement : de 803 M€ en moyenne au cours de la période 1995-2001, il passe à 1 506 M€ au cours de la période 2002-2008, avant de décroître légèrement au cours de la période 2010-2020 en s’établissant à 1 304 M€ en moyenne par an.
 
 <!-- p. 24 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 22 -->
 
 ###### Part et participation de la France dans le financement de la correction britannique depuis 1986 (en Md€ et en %)
 
@@ -626,12 +603,10 @@ Avec un déficit net comptable de 9,5 Md€ en 2019 (contre 9,8 Md€ en 2018), 
 Les questions budgétaires et financières liées au Brexit ont été négociées dans le cadre prévu par l’article 50 du traité sur l’Union européenne (TUE) Le 23 juin 2016, les Britanniques se sont prononcés, par référendum, en faveur d’une sortie de l’Union européenne. Le 29 mars 2017, le Royaume-Uni a notifié au Conseil européen sa décision de se retirer de l’Union, conformément à l’article 50 du TUE, ouvrant ainsi une période de négociation de deux ans afin de déterminer les modalités de retrait et, le cas échéant, poser les jalons d’une relation future. Le Conseil européen (qui réunit les chefs d’État et de gouvernement) a établi, le 29 avril 2017, des orientations qui ont ensuite été détaillées, le 22 mai 2017, par des directives de négociation du Conseil (ministres chargés des affaires européennes). La Task Force Brexit (TF50), qui dépend de la Commission et qui est dirigée par Michel Barnier, a ensuite rendu public, le 24 mai 2017, un document sur les principes essentiels relatifs au volet financier de l’accord de retrait (le règlement financier). Dans ces documents, les 27 États membres indiquaient qu’ils souhaitaient mener la négociation en deux phases distinctes : la première phase devait traiter des questions liées au retrait, à savoir les droits des citoyens, la question de la frontière entre l’Irlande et l’Irlande du Nord et le règlement financier ; ce n’est que lorsque les deux parties auront atteint des « progrès suffisants » sur ces trois thèmes de négociation que pourraient débuter les négociations sur les relations futures. Le Conseil européen du 20 octobre 2017 a « demandé que les travaux continuent afin de consolider la convergence atteinte et de poursuivre les négociations pour pouvoir passer à la deuxième étape des négociations dès que possible. ». Un accord sur la première phase des négociations a été trouvé le 8 décembre 2017 entre la Commission et le Royaume Uni. Cet accord est conforme à l’essentiel du mandat de négociation initial de l’UE 27 : les Britanniques reconnaissent la quasi-intégralité de leurs engagements financiers vis à-vis de l’Union correspondant à leur participation aux budgets pour 2019 (neuf derniers mois) et 2020, à leur part des restes-à-liquider, aux retraites, aux passifs et aux passifs éventuels. Dans le cadre de la seconde phase des négociations, la Commission européenne a présenté, le 28 février 2018, un projet d’accord de retrait du Royaume-Uni. À l’issue de négociations intenses, le négociateur Michel Barnier (Task Force article 50) a annoncé, le 19 mars 2018, avoir obtenu un accord politique avec le Royaume-Uni portant notamment sur la période de transition, qui suivrait la date de sortie du Royaume-Uni et s’achèverait le 31 décembre 2020, et la formalisation du volet financier de l’accord de retrait. Ce texte correspond, dans l’ensemble, aux éléments agréés dans le cadre de la première phase des négociations. Le projet d’accord prévoit un échéancier de paiement des engagements britanniques et un mécanisme de contrainte relativement robuste pendant et après la période de transition. Le 14 novembre 2018, les 27 États membres et le gouvernement du Royaume-Uni se sont entendus sur le projet d’accord de retrait. Néanmoins, devant le refus du Parlement britannique d’accepter cet accord, le Royaume-Uni a sollicité une extension de la période de négociation de deux ans prévue à l’article 50 du TFUE, qui lui a été accordé jusqu’au 31 octobre 2019 puis jusqu’au 31 janvier 2020. Le 9 janvier 2020, la Chambre des Communes a adopté l’accord de retrait, suivie le 29 janvier 2020 du Parlement européen. L’accord de retrait est entré en vigueur le 31 janvier 2020. Les versements britanniques au budget de l’Union en vertu de l’accord financier du Brexit Conformément à l’accord de retrait entré en vigueur le 31 janvier 2020, le Royaume-Uni participe au-delà de 2020 au budget de l’Union au titre de ses engagements passés (part des restes-à-liquider, aux retraites, aux passifs et aux passifs éventuels). Le principal déterminant de cette contribution est le Reste-à-liquider (RAL) pré-2021. La part de contribution du Royaume-Uni dans ce RAL est calculée selon un niveau historique en tenant compte de la correction dont bénéficiait le Royaume-Uni ainsi que des autres montants de corrections accordés. Pour 2021, cette part est estimée de manière provisoire par la Commission à 12,24%. On peut de même estimer la contribution au titre des années futures du Royaume-Uni pour sa part de RAL pré-2021 :
 
 <!-- p. 25 -->
-<!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 23 -->
 
 L’article 148 de l’accord de retrait prévoit néanmoins un décalage dans les échéances de paiements. Celles-ci, pour un exercice n, sont fixées de juin de cet exercice n à juin de l’exercice n+1 et sont effectués le dernier jour ouvrable de chaque mois. Cette disposition entraîne une déformation du profil de contribution par rapport au RAL, qui a une forte importance pour les exercices 2021 et 2022 :
 
 <!-- p. 26 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 24 -->
 
 <!-- tableau id=p026-t145 pages=26 -->
 - **Titre** : Au titre de l’exercice 2021, la Commission a présenté dans son projet de budget une estimation de cette contribution :
@@ -670,7 +645,6 @@ Le taux d’appel normal de la ressource TVA est fixé à 0,30 %. Toutefois, pou
 La DRP 2021-2027 supprime formellement ces « rabais TVA », mais leur niveau au cours de l’exercice 2020 a servi de référence au cours de la négociation du cadre financier pluriannuel au calcul des réductions forfaitaires dont bénéficieront les trois États membres cités plus haut.
 
 <!-- p. 27 -->
-<!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 25 -->
 
 ###### Le versement de montants forfaitaires
 
@@ -699,7 +673,6 @@ La DRP 2014-2020 diminuait le taux de retenue sur les RPT de 25 % à 20 %, ce qu
 [^22]: 22 L’année de référence pour la population de ces États membres est 2017. 23 Les États membres bénéficiaires ont obtenu la clause qui leur était le plus favorable dans le calcul de leur réduction forfaitaire, c’est-à-dire le maximum entre l’arrondi au million d’euros près et l’arrondi avec quatre décimales de plus.
 
 <!-- p. 28 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 26 -->
 
 <!-- tableau id=p028-t131 pages=28 -->
 - **Titre** : Tableau comparatif des rabais accordés selon la DRP 2014-2020 et la DRP 2021-2027
@@ -719,7 +692,6 @@ Lors des négociations sur la précédente DRP, en parallèle de celles sur le C
 La France a par ailleurs indiqué, au cours des négociations sur le CFP 2021-2027, qu’elle était en faveur de l’introduction de nouvelles ressources propres assises sur des politiques européennes de manière à sortir du débat sur le « juste retour » (retour défini comme les montants perçus nationalement au titre des politiques européennes diminué de la contribution au budget de l’Union) et ainsi mettre un terme aux demandes de corrections de certains contributeurs nets.
 
 <!-- p. 29 -->
-<!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 27 -->
 
 #### 1.2.4. Structure et évolution des ressources de l’Union européenne
 
@@ -780,7 +752,6 @@ Sur le long terme, la diminution de la part des ressources propres traditionnell
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 28 -->
 
 ###### Composition des recettes du budget de l’Union européenne entre 1994 et 2020 (en %)
 
@@ -811,7 +782,6 @@ Ressources propres traditionnelles Ressource TVA Divers (dont solde de l’exerc
 * 2020 : prévisions. Source : Commission, rapport financier 2019 ; budget 2020 (dont BR 1 à 8)
 
 <!-- p. 31 -->
-<!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 29 -->
 
 #### Contribution des États membres au financement du budget de l’UE
 
@@ -854,7 +824,6 @@ Ressources propres traditionnelles Ressource TVA Divers (dont solde de l’exerc
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 30 -->
 
 ###### Part relative de la contribution de chaque État membre dans le financement du budget de l'Union (en %)
 
@@ -894,12 +863,10 @@ Ressources propres traditionnelles Ressource TVA Divers (dont solde de l’exerc
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 32 -->
 
 # PARTIE 2. LE CADRE ANNUEL : BUDGÉTISATION, RETOURS FRANÇAIS, EXÉCUTION ET CONTRÔLE
 
 <!-- p. 35 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 33 -->
 
 ### 2.1 ÉVOLUTION DE LA CONTRIBUTION ET DES RETOURS FRANÇAIS AU TITRE DES POLITIQUES DE L’UE
 
@@ -966,7 +933,6 @@ Part de la contribution française dans les recettes fiscales nettes
 * Avant prise en compte des frais de perception Source : direction du budget. Depuis 2010, les ressources propres traditionnelles (droits de douane et cotisation sucre et isoglucose) ne sont plus intégrées au périmètre du PSR-UE. Celui-ci comprend uniquement la ressource TVA, la ressource RNB et les autres versements. Avant 2010, le PSR-UE intégrait les RPT ; son périmètre correspondait donc à celui de la contribution brute. La contribution nette est égale à la contribution brute diminuée des frais de perception reversés sous forme de recettes non fiscales au budget de l’État. N.B. : les versements exceptionnels de 2016 à 2019 correspondent au paiement de la part française de la première tranche de la facilité en faveur des réfugiés en Turquie.
 
 <!-- p. 36 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 34 -->
 
 Alors que les RPT sont restées, en moyenne, globalement constantes au cours de la période – bien que connaissant des variations d’une année sur l’autre –, la part de la ressource assise sur la TVA a constamment diminué. Elle a été compensée par la montée en puissance de la ressource assise sur le RNB. La France est le premier financeur de la correction britannique, à hauteur de 26 % du montant total de la correction 2019 payée en 2020 (cf. partie 1.2.3), soit une participation bien supérieure à sa clé de contribution à 28 États membres (comprise entre 15 % et 16 %). Cela s’explique par le plafonnement de la ressource TVA et la moindre participation à la correction britannique accordée à certains contributeurs nets.
 
@@ -979,7 +945,6 @@ La part de la ressource RNB dans la contribution française à l’UE devrait re
 Source : direction du budget ; estimations pour 2020 (LFI) et 2021 (PLF). N.B. : les ressources propres traditionnelles (RPT) versées au budget de l’UE correspondent aux droits de douanes et aux cotisations sucre et isoglucose nettes des frais d’assiette et de perception.
 
 <!-- p. 37 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 35 -->
 
 L’évolution de la contribution française au budget de l’Union (i.e. le prélèvement sur recettes au profit de l’Union européenne et les ressources propres traditionnelles (RPT) nettes des frais d’assiette et de perception) dans les recettes fiscales nettes de l’État a logiquement suivi celle du budget européen dans le PNB/RNB des États membres :
 
@@ -996,7 +961,6 @@ L’évolution de la contribution française au budget de l’Union (i.e. le pr�
 Source : direction du budget ; estimations pour 2020 (LFI) et 2021 (PLF).
 
 <!-- p. 38 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 36 -->
 
 #### L’exécution du budget de l’UE est marquée par l’intervention d’éléments extérieurs, difficilement prévisibles au moment de l’élaboration du PLF
 
@@ -1021,7 +985,6 @@ Les hypothèses du CCRP de l’année N-1 font également chaque année l’obje
 Les actualisations des bases pour 2020 et du montant de la correction britannique au titre de 2019 payée en 2020 ont été présentées lors du CCRP de mai 2020 et ont été intégrées dans le projet de budget rectificatif n° 7 présenté par la Commission le 6 juillet 2020. Ce même CCRP a fourni les données utilisées pour l’estimation du PSR-UE sous-jacent à la loi de finances initiale (LFI) pour 2021 pour la ressource RNB et pour les ressources propres traditionnelles, les deux autres prévisions de ressources (TVA et plastique) étant issues de données exportées par la Commission dans le cadre des négociations sur le cadre financier pluriannuel. Compte tenu des effets encore très incertains de la crise de la COVID en avril et mai 2020 et de la nécessité d’assurer un traitement 24 L’appel de fonds est le document mensuel par lequel la Commission demande aux États membres la mise à disposition des ressources TVA (y.c financement de la correction britannique jusqu’en 2020), plastique et RNB (y compris les rabais forfaitaires) pour le mois correspondant.
 
 <!-- p. 39 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 37 -->
 
 harmonisé des effets économiques de cette crise pour l’ensemble des État-membres, la Commission a proposé que seules ses prévisions (contrairement aux autres années où les prévisions de RNB et de TVA effectuées par les États membres sont prises en compte au cours de l’harmonisation) soient prises en compte dans le calcul des contributions nationales, ce que les États membres ont tous accepté.
 
@@ -1042,7 +1005,6 @@ Le PSR-UE est également susceptible de varier à la suite des révisions des as
 [^25]: 25 Pour le solde 2019 reporté en 2020, il s’agit du projet de BR n° 3/2020 en date du 17 avril 2020. 26 Voire sur des années encore antérieures en cas de désaccord persistant entre les États membres et la Commission sur les montants d’assiette définitifs. Par exemple, fin 2015, les corrections ont porté sur les années 1995 à 2014. 27 Règlement (UE, Euratom) n° 609/2014 relatif aux modalités et à la procédure de mise à disposition des ressources propres traditionnelles, de la ressource propre fondée sur la TVA et de la ressource propre fondée sur le RNB
 
 <!-- p. 40 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 38 -->
 
 Enfin, la participation de la France au financement de la correction britannique était susceptible d’être réévaluée a posteriori28. En effet, en plus de l’effet des révisions des assiettes TVA et RNB sur le calcul de la correction britannique, il existe un aléa relatif à l’évolution de la part des dépenses réparties sur le sol britannique dans le total des dépenses réparties de l’Union. La DRP 2007 a introduit deux nouvelles variables dans ce calcul qui ont été maintenues par la DRP 2014 – l’ensemble disparaissant avec la nouvelle DRP 2021 – dont le montant est, au moment de l’élaboration du PLF, incertain ; il s’agit du montant des dépenses réparties dans les nouveaux États membres ayant intégré l’Union après le 30 avril 2004, qui vient en déduction du calcul des dépenses réparties, et du montant des dépenses au titre du développement rural et de la PAC dans les nouveaux États membres, qui, lui, est maintenu dans le montant des dépenses réparties.
 
@@ -1057,7 +1019,6 @@ Un historique des écarts constatés depuis 1982 entre la prévision établie en
 [^28]: 28 Le montant de la correction britannique à payer pour une année donnée est un montant provisoire, estimé par la Commission. Cette dernière procède ensuite, si nécessaire, à des mises à jour au cours des exercices N+1 à N+3. Le calcul définitif de la correction britannique n’est connu qu’en N+4, une fois que les données nécessaires au calcul sont définitives.
 
 <!-- p. 41 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 39 -->
 
 ###### Ecart entre l’exécution du PSR-UE et sa prévision en LFI (en M€)
 
@@ -1076,7 +1037,6 @@ En 2019, la Commission a proposé cinq projets de budgets rectificatifs, dont le
 -le budget rectificatif n° 3 mobilise le FSUE pour la Roumanie, l’Italie et l’Autriche à hauteur de +294 M€ en CE et en CP ;
 
 <!-- p. 42 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 40 -->
 
 -le projet de budget rectificatif n°4 met à jour les besoins en dépense à hauteur de -100 M€ en CE, conformément à l’accord en conciliation sur le budget 2019 prévoyant le financement de +100 M€ en faveur d’Erasmus et d’Horizon 2020 par redéploiements, et -56 M€ en CP (politique de cohésion, sécurité, frontières et administration). Il actualise également les prévisions de RPT, TVA et RNB ainsi que les montants 2018 et 2015 du rabais britannique, à la suite du CCP de mai 2019. Ce projet de budget rectificatif n’a pas été adopté.
 
@@ -1101,7 +1061,6 @@ Au 30 septembre 2020, huit projets de budgets rectificatifs ont été présenté
 -le budget rectificatif n°6 comprenait l’engagement des fonds envisagés dans le cadre du dispositif passerelle de Next Generation EU, soit +5 000 M€ en CE (+ 2500 M€ en CP) de cohésion supplémentaire (REACT-EU), +1040 M€ en CE et CP au titre de l’utilisation de l’utilisation du fonds européen de développement durable en réponse à la crise de la COVID-19 dans les Balkans, +500 M€ en CE et en CP pour le renforcement des capitaux propres de la BEI, +5 000 M€ en CE (+2500 M€ en CP) pour le déploiement de l’instrument de support au fonds européen pour les investissements stratégiques ;
 
 <!-- p. 43 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 41 -->
 
 -le budget rectificatif n°7 met à jour les recettes diverses par une budgétisation d’amendes nouvelles (+118 M€) et prend en compte l’effet des variations de taux de change des monnaies hors euro par rapport à celui-ci (moindres recettes de -401 M€) actualise également les prévisions de RPT (-3 600 M€ au niveau UE par rapport à la budgétisation initiale en raison de la baisse des importations hors UE), TVA et RNB ainsi que les montants 2019, 2018, 2017, 2016 et 2015 du rabais britannique, à la suite du CCRP de mai 2020 ;
 
@@ -1126,7 +1085,6 @@ Le ressaut important observé entre la prévision de PSR-UE inscrite en LFI pour
 -les conséquences de la crise économique de la COVID-19 sur les ressources propres traditionnelles de l’Union européenne.
 
 <!-- p. 44 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 42 -->
 
 ###### Calendrier relatif à la budgétisation du PSR-UE (du PLF à la LFI)
 
@@ -1185,7 +1143,6 @@ Le ressaut important observé entre la prévision de PSR-UE inscrite en LFI pour
 Source : direction du budget.
 
 <!-- p. 45 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 43 -->
 
 #### 2.1.2. Aperçu global des retours français au titre des différentes politiques de l’Union
 
@@ -1241,7 +1198,6 @@ En 2019, les dépenses réalisées en France se sont élevées à 15,1 Md€, ce
 La France était ainsi le deuxième bénéficiaire en volume des dépenses de l’Union européenne derrière la Pologne en 2019. Les dépenses provenant de la politique agricole commune (PAC) ont représenté 64 % du total des retours français (9,6 Md€), soit une baisse depuis le début des années 2000, où la PAC représentait 75 % des retours. La part de la France dans le total des dépenses agricoles réparties de l’UE s’élève à 17 % en 2019, légèrement supérieur à son taux de contribution, ce qui en fait le premier bénéficiaire en volume devant l’Espagne et l’Allemagne.
 
 <!-- p. 46 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 44 -->
 
 ###### Total des retours par pays de 2000 à 2019 (M€)
 
@@ -1252,7 +1208,6 @@ Cependant, en termes de retours par habitant, la France n’est que le 23ème b�
 [^29]: 29 Cf. annexe n° 3.
 
 <!-- p. 47 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 45 -->
 
 #### 2.1.2.1. Les retours français au titre des politiques de compétitivité
 
@@ -1300,7 +1255,6 @@ Il convient de souligner que la sous-rubrique est sensible à certains biais mé
 - certains projets financés au titre d’Horizon 2020 ou d’Euratom ont pour objectif de redistribuer les financements versés par la Commission à des bénéficiaires finaux dans toute l’Europe, toutefois le retour est comptabilisé comme bénéficiant uniquement au pays de résidence de l’entité gestionnaire du projet ;
 
 <!-- p. 48 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 46 -->
 
 - les trois programmes relatifs aux grands projets d’infrastructures sont également particulièrement sujets à ce biais de comptabilisation des retours auprès du pays de résidence de l’entité gestionnaire du programme. Ainsi, la France accueille le siège de l’Agence spatiale européenne, qui met en œuvre une part importante des programmes Galileo et Copernicus, ce qui se traduit par des taux de retour très importants pour ces programmes, qui toutefois ne bénéficient in fine pas seulement à la France.
 
@@ -1332,7 +1286,6 @@ S’élevant à 2,2 Md€ en 2019, les retours de la France connaissent une haus
 L’appréciation des retours par pays peut néanmoins être nuancée en rapportant leur volume à la population de chaque État membre. Ainsi, en 2019, l’Estonie est le premier État bénéficiaire de la politique de cohésion avec 548 € par habitant, soit 6 fois la moyenne européenne. La Hongrie, qui se situe à la deuxième place, bénéficie d’une allocation de près de 427 € par habitant. La France se classe en revanche à la 23e place (24e en 2018 et 23e en 2017) avec 33 € par habitant (contre 31 € en 2018 et 18 € en 2017), soit environ 36 % de la moyenne européenne. La moyenne européenne s’élève à 92 € par habitant en 2019, soit une hausse de +1€ par rapport à 2018 ; celle des pays de l’UE-15 diminue très légèrement, passant de 72 € par habitant en 2018 à 71 € par habitant en 2019.
 
 <!-- p. 49 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 47 -->
 
 <!-- tableau id=p049-t137 pages=49 -->
 - **Titre** : Retours en valeur absolue, en valeur relative et en euros par habitant en 2019
@@ -1376,7 +1329,6 @@ L’appréciation des retours par pays peut néanmoins être nuancée en rapport
 En 2019, les montants versés par le budget de l’Union au titre de la politique de cohésion représentaient près de 0,3 % du RNB de l’Union. La part que représentent les fonds de la politique de cohésion dans le RNB des États membres varie néanmoins fortement selon les pays. En Hongrie, par exemple, les fonds perçus au titre de la politique de cohésion représentaient, en 2019, près de 3 % du RNB contre seulement 1% pour la Roumanie et environ 0,1 % pour la France, le Luxembourg, la Belgique, la Finlande, le Royaume-Uni, l’Irlande, l’Autriche, la Suède, le Danemark, les Pays-Bas et l’Allemagne.
 
 <!-- p. 50 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 48 -->
 
 ###### Part des fonds perçus au titre de la politique de cohésion dans le RNB des États membres en 2019
 
@@ -1389,7 +1341,6 @@ Le solde net de la France au titre de la politique de cohésion s’est progress
 Source : Commission européenne, rapports financiers 2001 à 2019.
 
 <!-- p. 51 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 49 -->
 
 ## Encadré n° 6 : Réponse budgétaire à la crise du COVID-19 en 2020 (CRII, CRII+, ESI, FSUE)
 
@@ -1406,7 +1357,6 @@ Le paquet s’accompagne également de mesures ciblées sur le FEAD (cofinanceme
 [^30]: 30 Notamment 1 Md€ de garanties au Fonds européen d’investissement en faveur des PME, 94 M€ au sein d’Horizon 2020 vers des appels à projets liés au Covid-19 et 114 M€ de subvention à l’OMS.
 
 <!-- p. 52 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 50 -->
 
 #### La gestion des fonds structurels en France
 
@@ -1481,7 +1431,6 @@ Le paquet s’accompagne également de mesures ciblées sur le FEAD (cofinanceme
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 51 -->
 
 Le montant total de crédits européens alloué à la France au titre des fonds structurels (hors FEAD) pour financer ces programmes est de 16 Md€31 pour la période 2014-2020 :
 
@@ -1498,7 +1447,6 @@ Le montant total de crédits européens alloué à la France au titre des fonds 
 [^31]: 31 La France bénéficie également d’une enveloppe de 501 M€ au titre du FEAD pour la période 2014-2020. Le FEAD, bien qu’intégré à la politique de cohésion, n’est pas considéré à proprement parler comme un fonds structurel. Au total, près de 16,5 Md€ ont été alloués à la France entre 2014 et 2020 au titre de la politique de cohésion.
 
 <!-- p. 54 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 52 -->
 
 #### 2.1.2.3. Les retours français au titre de la rubrique « ressources naturelles »
 
@@ -1532,7 +1480,6 @@ Concernant le second pilier, les retours français s’élèvent pour 2019 à 2,
 [^32]: 32 Sur la période 2014-2020, le processus de convergence externe des paiements directs conduit les États dont le niveau d’aide moyen par hectare est inférieur à 90 % de la moyenne européenne à combler 1/3 de l’écart par rapport à ce niveau. Les enveloppes paiements directs des États membres qui ont un niveau d’aide par hectare supérieur à la moyenne sont ajustées proportionnellement.
 
 <!-- p. 55 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 53 -->
 
 ###### Évolution des taux de retours français au titre du 1er et du 2nd pilier de la PAC
 
@@ -1541,7 +1488,6 @@ entre 2007 et 2019 (prenant en compte les apurements et corrections financières
 Source : Commission européenne, rapports financiers 2007 à 2019. La hausse des retours français constatée depuis 2017 s’explique en partie par le rattrapage opéré dans le versement des aides de la PAC du 2nd pilier. Compte tenu du retard pris dans le lancement des campagnes PAC 2015 et 2016, certaines aides qui auraient normalement dû être rattachées à ces exercices ont finalement été rattachées aux exercices suivants. On observe ainsi un effet de report des retours suite au rattrapage des retards.
 
 <!-- p. 56 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 54 -->
 
 <!-- tableau id=p056-t134 pages=56 -->
 - **Titre** : Retours en valeur absolue, en valeur relative et en euros par habitant en 2019 au titre de la PAC
@@ -1586,7 +1532,6 @@ L’appréciation des retours par pays peut être nuancée en rapportant leur vo
 L’Italie (22e) et l’Allemagne (24e) apparaissent moins avantagées et ont un niveau d’aide inférieur à la moyenne européenne avec respectivement, 88 € et 73 € par habitant.
 
 <!-- p. 57 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 55 -->
 
 #### 2.1.2.4. La gestion de la politique agricole commune au niveau national
 
@@ -1630,7 +1575,6 @@ En France, depuis 2007, le préfinancement des dépenses de la PAC repose sur un
 [^33]: 33 La France a notamment dû effectuer une revue intégrale de son registre parcellaire graphique (RPG) avant de procéder au paiement des aides à la surface du 1er et du 2e pilier (ICHN, mesures agro-environnementales et climatiques, soutien à l’agriculture biologique notamment). 34 L’année 2014 était une année de transition au cours de laquelle les dispositions de la précédente programmation ont continué de s’appliquer pour ce qui concerne les paiements directs.
 
 <!-- p. 58 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 56 -->
 
 Ainsi, pour la campagne PAC 2019, afin de préfinancer le versement des aides aux agriculteurs entre le 16 octobre et le 31 décembre 2019, l’Agence de services et de paiement (ASP) a fait appel à 8,1 Md€ d’avances de trésorerie consenties par l’Agence France Trésor (AFT).
 
@@ -1649,7 +1593,6 @@ Le montant des refus d’apurement représente, pour l’exercice 2019, 1,3 % de
 [^35]: 35 Pour plus de précisions, voir Annexe 2 36 Source : Agence de services et de paiement.
 
 <!-- p. 59 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 57 -->
 
 #### 2.1.2.5. Les retours français au titre des politiques de liberté, sécurité et justice et de citoyenneté
 
@@ -1690,7 +1633,6 @@ Les taux de retour du FAMI et le FSI, au titre des enveloppes pré-allouées, so
 -70,1 M€ pour le volet « Police » du FSI (pour un total UE de 662 M€), soit un taux de retour de 10,6 %.Il convient néanmoins de relativiser cette baisse des taux de retour puisque les dépenses - et donc les retours associés – de ces programmes ont une dimension pluriannuelle forte : un même engagement peut donner lieu à plusieurs paiements, répartis sur plusieurs années, sans autre déterminant que les besoins du projet. Le taux de retour, apprécié annuellement, est ainsi susceptible de varier de façon importante du seul fait des dynamiques individuelles de projets ayant déjà donné lieu à des engagements les années précédentes.
 
 <!-- p. 60 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 58 -->
 
 <!-- tableau id=p060-t151 pages=60 -->
 - **Titre** : Retours par État membre en valeur absolue et en valeur relative en 2019
@@ -1737,7 +1679,6 @@ En 2019, la France se situe, en montant, au sixième rang des États bénéficia
 Compte tenu du poids important des agences au sein de cette rubrique, les premiers bénéficiaires en montant sont les pays dans lesquels sont implantées des agences ou des institutions européennes. Le classement en termes de montant par habitant traduit le même effet (par exemple, Malte accueille le bureau européen en matière d’asile et l’Estonie le siège de l’agence eu-LISA).
 
 <!-- p. 61 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 59 -->
 
 #### 2.1.3. La France était, en 2019, le troisième contributeur net
 
@@ -1762,7 +1703,6 @@ En 2019, selon la méthode de la Commission, la France est le troisième contrib
 [^37]: 37 Contribution théorique = (Contribution réelle hors RPT et hors correction britannique) / (Total contributions réelles hors RPT et hors correction britannique) * (Dépenses réparties) + Contribution française à la correction britannique.
 
 <!-- p. 62 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 60 -->
 
 <!-- tableau id=p062-t153 pages=62 -->
 - **Titre** : Solde net français de 2000 à 2019 (en M€ et en pourcentage du RNB)
@@ -1785,7 +1725,6 @@ Alors que le solde net de la France a été inférieur à -0,1 % du RNB jusqu’
 D’autres États membres ont connu une dégradation marquée de leur solde net sur la période 2007-2019, notamment la Suède, dont le solde net est passé de -0,21 % du RNB en 2007 à -0,33 % du RNB en 2019 et l’Allemagne (solde net de -0,30 % du RNB en 2007 contre -0,45 % du RNB en 2019) pour les pays contributeurs nets.
 
 <!-- p. 63 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 61 -->
 
 ###### Solde net français de 1998 à 2019 en milliards d’euros et en pourcentage du RNB
 
@@ -1796,7 +1735,6 @@ Source : Commission européenne, rapports financiers 2000-2019 et direction du b
 En 2019, la France se place au troisième rang des contributeurs nets en volume (derrière l’Allemagne et le Royaume-Uni) et au huitième rang en pourcentage du RNB selon la méthode dite « de la correction britannique ».
 
 <!-- p. 64 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 62 -->
 
 ###### Soldes nets de plusieurs États membres de 2006 à 2019
 
@@ -1805,12 +1743,10 @@ En 2019, la France se place au troisième rang des contributeurs nets en volume 
 Source : Commission européenne, rapports financiers 2006-2019.
 
 <!-- p. 65 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 63 -->
 
 ###### Les soldes nets en 2019, selon la définition de la correction britannique (en Md€)
 
 <!-- p. 66 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 64 -->
 
 ###### Les soldes nets en 2019, selon la définition de la correction britannique (en % du RNB)
 
@@ -1821,7 +1757,6 @@ Source : Commission européenne, rapport financier 2019.
 En 2019, les principaux bénéficiaires nets en volume et en pourcentage du RNB sont les États d’Europe centrale et orientale (Pologne, Hongrie, Roumanie) mais aussi la Grèce, le Portugal et la Belgique, du fait de la comptabilisation des dépenses administratives. En pourcentage de RNB, le Luxembourg dépasse la Lettonie et la Hongrie et reprend la première place. Suivent respectivement l’Estonie, la Croatie, la Bulgarie, la Lituanie et la Pologne.
 
 <!-- p. 67 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 65 -->
 
 ## Encadré n° 8 : L’impact sur le déficit public de la contribution française à l’UE et des retours au profit de la France
 
@@ -1850,7 +1785,6 @@ S’agissant de la part de subvention mise en œuvre par la Facilité de Résili
 Cette approche permettrait d’assurer une neutralité sur le solde public des dépenses financées par l’UE dans le cadre du plan de relance ; elle impliquera toutefois d’assurer à la fois une programmation en n-1 des financements européens attendus, afin de déterminer leur impact sur le solde budgétaire (ces ressources étant comptabilisées en recettes non fiscales) et sur le solde public, mais également un suivi fin en cours d’exécution n, afin de retraiter le cas échéant au regard des financements européens réellement encaissés.
 
 <!-- p. 68 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 66 -->
 
 ### 2.2 LA PROCÉDURE BUDGÉTAIRE 2021
 
@@ -1875,7 +1809,6 @@ Les modifications prévues par le Conseil permettent de refléter fidèlement l�
 -quatre déclarations ont été annexées à la position du Conseil notamment concernant les agences décentralisées et les effets liés au Brexit.
 
 <!-- p. 69 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 67 -->
 
 <!-- tableau id=p069-t114 pages=69 -->
 - **Titre** : Position Conseil sur le projet de budget 2021 - décomposition par rubrique
@@ -1895,7 +1828,6 @@ Les modifications prévues par le Conseil permettent de refléter fidèlement l�
 Les négociations sont désormais en cours avec le Parlement européen, un compromis sur le budget 2021 étant attendu, comme chaque année, en novembre.
 
 <!-- p. 70 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 68 -->
 
 ### 2.3 L’EXÉCUTION DES FONDS ET LEUR CONTRÔLE
 
@@ -1938,7 +1870,6 @@ En 2019, après prise en compte de l’ensemble des budgets rectificatifs, repor
 * Crédits ouverts : budget initial modifié par les budgets rectificatifs + reports + virements Source : Commission européenne, tableau d'exécution au 31/12/2019 Évolution du reste à liquider (RAL) Au 1er janvier 2020, la sous-rubrique 1a présentait un montant d’engagements restant à liquider (RAL) de 40,3 Md€, dont 55 % relevant du programme Horizon 2020. Au cours de l’exercice 2019, le RAL a augmenté de 3,3 Md€, soit +9 %, contre une augmentation au cours de l’exercice 2018 de 1,4 Md€ et de 364 M€ au cours de l’exercice 2017. La part du RAL de la sous-rubrique 1a dans le RAL total est relativement stable : il représente 13,6 % à la fin de l’exercice 2018 contre 13,2 % fin 2018.
 
 <!-- p. 71 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 69 -->
 
 <!-- tableau id=p071-t136 pages=71 -->
 - **Titre** : Le RAL de la rubrique 1a « Compétitivité pour la croissance et l'emploi »
@@ -1976,7 +1907,6 @@ En 2019, après prise en compte de l’ensemble des budgets rectificatifs, repor
 Conformément aux années précédentes, les crédits d’engagement de la politique de cohésion ont été consommés presque intégralement, à 58 M€ près. Le niveau très élevé d’exécution constaté résulte de l’engagement automatique en début d’exercice des tranches annuelles prévues dans les programmes opérationnels des États membres. En ce qui concerne les crédits de paiements, ceux-ci ont été exécutés à 100 %, à l’exception du programme « Assistance Technique » et des « projets pilotes et actions préparatoires » dont les crédits ont été respectivement consommés qu’à hauteur de 92,3 % et 96,4 %. À l’instar de l’année 2018, aucun budget rectificatif n’a été adopté afin de réviser le montant des besoins en crédits de paiements.
 
 <!-- p. 72 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 70 -->
 
 <!-- tableau id=p072-t136 pages=72 -->
 - **Titre** : Exécution de la rubrique 1b « Croissance économique, sociale et territoriale » en 2019
@@ -2000,7 +1930,6 @@ Conformément aux années précédentes, les crédits d’engagement de la polit
 * Crédits ouverts : budget initial modifié par les budgets rectificatifs + reports + virements Source : Commission européenne, tableau d'exécution au 31/12/2019
 
 <!-- p. 73 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 71 -->
 
 ## Encadré n° 9 : État des lieux de l’exécution de la politique de cohésion
 
@@ -2051,7 +1980,6 @@ Le retard accumulé depuis le début de la programmation 2014-2020 résulte de p
 S’agissant des années 2020-2021, une forte incertitude entoure les conditions d’exécution de la cohésion du fait des mesures adoptées en réponse à la crise du COVID-19. A ce titre, la proposition de projet de budget rectificatif n°8 propose un renforcement de la politique de cohésion de 5,1 Md€ en 2020 en ce qui concerne les paiements accélérés suite aux initiatives CRII et CRII+.
 
 <!-- p. 74 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 72 -->
 
 ###### Évolution du RAL
 
@@ -2085,7 +2013,6 @@ L’importance du montant des engagements restant à liquider pour les programme
 Conformément aux années précédentes, exception faite de l’année 2014 qui marquait le début de la nouvelle programmation 2014-2020, les crédits d’engagement de la rubrique 2 « Croissance durable : ressources naturelles » ont été consommés en quasi-intégralité (99,2 %). Concernant le FEADER et le FEAMP, le niveau très élevé d’exécution constaté sur ces deux lignes résulte de l’engagement automatique en début d’année des tranches annuelles prévues dans les programmations opérationnelles des États membres. Les crédits de paiement de la rubrique 2 ont été exécutés à 98,8 %.
 
 <!-- p. 75 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 73 -->
 
 <!-- tableau id=p075-t136 pages=75 -->
 - **Titre** : Exécution de la rubrique 2 « Croissance durable : ressources naturelles » en 2019
@@ -2126,7 +2053,6 @@ Conformément aux années précédentes, exception faite de l’année 2014 qui 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 74 -->
 
 #### Rubrique 3 : Sécurité et citoyenneté
 
@@ -2164,7 +2090,6 @@ En 2019, le taux d’exécution des crédits de paiement de la rubrique 3 s’é
 Le montant du RAL de la rubrique 3 était, au 1er janvier 2020, de 6,2 Md€. Ainsi, au 1er janvier 2020 le RAL de cette rubrique représentait environ deux fois plus que le montant des crédits de paiement inscrit au budget initial de 2020. Au cours de l’exercice 2019, il a augmenté de +349 M€ soit une hausse de +6 %. L’essentiel du RAL provient du FAMI et du FSI (respectivement 2 870 M€ et 1 711 M€), en raison de leurs parts prépondérantes au sein de la rubrique mais aussi du caractère pluriannuel des projets qu’ils financent.
 
 <!-- p. 77 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 75 -->
 
 <!-- tableau id=p077-t137 pages=77 -->
 - **Titre** : Le RAL de la rubrique 3 « Sécurité et Citoyenneté »
@@ -2199,7 +2124,6 @@ Le montant du RAL de la rubrique 3 était, au 1er janvier 2020, de 6,2 Md€. Ai
 En 2019, le taux d’exécution de la rubrique 4 s’élève à près de 100 % en crédits d’engagements, soit un taux similaire à celui constaté en 2018, et 99,5 % en crédits de paiements contre 98,8 % en 2018. Le taux d’exécution de la politique étrangère et de sécurité commune (PESC) atteint 99,9 % en engagements et en paiements, confirmant le mouvement d’augmentation initié depuis 2016 (95,6 % en 2016, puis 99,7 % en 2017 et enfin 100,0 % en 2018). L’assistance macro-financière voit son taux d’exécution en crédits de paiement remonter à 100 %, après avoir chuté à 50,1 % en 2018 (99,0 % en 2017).
 
 <!-- p. 78 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 76 -->
 
 <!-- tableau id=p078-t137 pages=78 -->
 - **Titre** : Exécution de la rubrique 4 « L’Europe dans le monde » en 2019
@@ -2236,7 +2160,6 @@ Le montant du RAL de la rubrique 4 était, au 1er janvier 2020, de 29 Md€. Ain
 Toutefois, la part du RAL de la rubrique 4 dans le montant du RAL total est de 9,8 %, inchangée par rapport à 2018 après une période de baisse depuis 2016 (10,5 %).
 
 <!-- p. 79 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 77 -->
 
 <!-- tableau id=p079-t134 pages=79 -->
 - **Titre** : Le RAL de la rubrique 4 « L’Europe dans le monde » en 2019
@@ -2298,7 +2221,6 @@ En 2019, le taux d’exécution des crédits de paiement de l’ensemble de la r
 * Budget initial + budgets rectificatifs + reports + virements (hors recettes affectées). Source: Commission européenne, tableau d'exécution au 31/12/2019 ; autres institutions : rapport sur les comptes annuels consolidés 2019 du 25 juin 2020
 
 <!-- p. 80 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 78 -->
 
 #### 2.3.2. Le contrôle de l’utilisation des fonds européens
 
@@ -2319,7 +2241,6 @@ La Cour des comptes et les chambres régionales et territoriales des comptes exe
 [^38]: 38 La Cour des comptes européenne examine les finances de l'Union. Elle a pour mission d'améliorer la gestion financière de l'UE, d’œuvrer au renforcement de l'obligation de rendre compte, d’encourager la transparence et de jouer le rôle de gardienne indépendante des intérêts
 
 <!-- p. 81 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 79 -->
 
 #### 2.3.3. La procédure de décharge
 
@@ -2338,7 +2259,6 @@ Cette procédure de décharge peut donner lieu à trois situations : l’octroi,
 financiers des citoyens de l'Union. Créée en 1975, elle a son siège à Luxembourg. Elle comprend un membre par pays de l'UE, désigné par le Conseil pour un mandat renouvelable de six ans. Les membres élisent parmi eux un président pour un mandat de trois ans, également renouvelable. 39 Article 348 du TFUE. Selon l’article 151 du règlement financier, le système comptable de l’Union européenne se compose d’une comptabilité générale et d’une comptabilité budgétaire, tenues par exercice, en euros. 40 « La Commission présente également au Parlement européen et au Conseil un rapport d'évaluation des finances de l'Union fondé sur les résultats obtenus notamment par rapport aux indications données par le Parlement européen et le Conseil en vertu de l'article 319 [décharge]. » 41 Article 287 du TFUE. 42 Article 258 du règlement financier. 43 Article 319 du TFUE et article 262 du règlement financier.
 
 <!-- p. 82 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 80 -->
 
 Année N 1er janvier Ouverture des comptes 31 décembre Clôture des comptes
 
@@ -2371,7 +2291,6 @@ Depuis 2017, la Cour des comptes a modifié son approche d’audit pour la rubri
 [^44]: 44 Rapport annuel de la Cour des comptes européenne sur l’exécution du budget 2018 (2018/C 340/01).
 
 <!-- p. 83 -->
-<!-- entete-page: Partie 2. Budgétisation, retours français, exécution et contrôle 81 -->
 
 Concernant la gestion budgétaire en 2018, la Cour constate que les crédits d’engagements et de paiements ont été presque intégralement consommés. Sur les 160,7 Md€ de crédits d’engagements disponibles dans le budget 2018 de l’UE, 159,9 Md€ (soit 99,5 %) ont été utilisés. De même, sur les 144,8 Md€ de crédits de paiement disponibles, 142,7 Md€ (soit 98,6 %) ont fait l’objet de paiements. La Cour note plus spécifiquement que les demandes de paiement transmises par les États membres ont considérablement augmenté pour les Fonds structurels et d’investissements européens (Fonds ESI) alors que ceux-ci représentent environ 43 % du CFP 2014-2020.
 
@@ -2394,12 +2313,10 @@ Le Parlement européen a également accordé la décharge aux dépenses des sect
 [^45]: 45 A l’exception des Pays-Bas et de la Suède, les États-membres du Conseil ont adopté le projet de recommandation lors du Conseil ECOFIN du 18 février 2020.
 
 <!-- p. 84 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 82 -->
 
 # PARTIE 3. LES POLITIQUES ET LE FONCTIONNEMENT DE L’UNION EUROPÉENNE - CFP 2021-2027
 
 <!-- p. 85 -->
-<!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 83 -->
 
 ## 3.1. RUBRIQUE 1 : MARCHÉ UNIQUE, INNOVATION ET NUMÉRIQUE
 
@@ -2455,7 +2372,6 @@ Marché unique Spatial
 [^4]: 4 989 11 286
 
 <!-- p. 86 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 84 -->
 
 <!-- tableau id=p086-t137 pages=86 -->
 - **Titre** : Ventilation des plafonds annuels de la rubrique 1 de 2021 à 2027 (en M€ courants)
@@ -2503,7 +2419,6 @@ Le programme Horizon Europe est structuré en « piliers » :
 - enfin, un axe transversal doit contribuer à accroitre la participation de l’ensemble des pays européens au programme. Il vise en outre à attirer des talents, à favoriser leur circulation et à prévenir le départ des compétences hors de l'Union européenne.
 
 <!-- p. 87 -->
-<!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 85 -->
 
 Le programme Horizon Europe continuera à être principalement mis en place à travers le lancement d’appels à projets concurrentiels, soit en gestion directe.
 
@@ -2528,7 +2443,6 @@ Sont également financés au sein de la rubrique 1 les programmes européens de 
 Le programme spatial européen finance les projets Galileo, Copernicus ainsi qu’EGNOS. L’accord du Conseil européen du 21 juillet 2020 fixe pour ce programme un plafond maximal de 14,9 Md€ pour 2021-2027, ce qui représente une hausse de +34 % par rapport au cadre 2014-2020.
 
 <!-- p. 88 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 86 -->
 
 ### 3.2. RUBRIQUE 2 : COHÉSION, RÉSILIENCE ET VALEURS
 
@@ -2564,7 +2478,6 @@ La rubrique 2 est une hausse de +6,6 % par rapport au cadre financier 2014-2020 
 L’essentiel des ressources de cette rubrique est affecté aux fonds de la politique de cohésion46 : le FEDER (226 Md€, soit +16,4 % par rapport au CFP 2014-2020) ; le Fonds de cohésion (48 Md€, soit -35,6 % par rapport au CFP 2014-2020) ; et le FSE+47 (98,5 Md€, soit +5,6 % par rapport au CFP 2014-2020) ainsi qu’à REACT EU 46 Une partie des crédits de la politique de cohésion est également dédiée au financement du fonds européen d’aide aux plus démunis (FEAD), qui a succédé au programme européen d’aide alimentaire aux plus démunis (PEAD) qui relevait de la politique agricole commune (PAC). 47 Il convient de noter que 762 M€ des 99 261 M€ du FSE+ sont dédiés au programme de l’UE et de l’innovation sociale.
 
 <!-- p. 89 -->
-<!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 87 -->
 
 au titre du plan de relance NGEU (50,6 Md€). Par ailleurs, un accent accru est mis au sein de cette rubrique sur la jeunesse à travers la très forte augmentation du programme Erasmus+ (+74,6 %) et le doublement de la dotation du Corps européen de solidarité.
 
@@ -2603,7 +2516,6 @@ L’enveloppe globale pour la politique de cohésion pour 2021-2027 s’élève 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 88 -->
 
 ###### Comparaison de la rubrique 2 du CFP 2021-2027 avec les programmes correspondants du CFP 2014-2020 (en M€ courants)
 
@@ -2625,7 +2537,6 @@ En France, le FEDER intervient principalement sur les thématiques suivantes :
 Le fonds de cohésion est doté d’un budget total de 48 Md€, soit une baisse de -35,6 % par rapport à la période 2014-2020. Cette forte réduction s’explique par le fait que les besoins en matière d’infrastructures et de transports des États membres, qui ont adhéré à l’Union en 2004 et en 2007, ont diminué. L’augmentation des dotations au titre du FEDER et du FSE+ accordées aux régions les moins développées vient toutefois contrebalancer cette réduction du financement au titre du fonds de cohésion.
 
 <!-- p. 91 -->
-<!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 89 -->
 
 ###### FSE+
 
@@ -2658,7 +2569,6 @@ Comme cela était le cas lors des programmations précédentes, les dotations na
 [^48]: 48 Conclusions du Conseil Européen du 21 juillet 2020, point A20 + annexe VIIa du projet de règlement REACT EU. 49 Conclusions du Conseil Européen du 21 juillet 2020, annexe rubrique 2 « cohésion, résilience et valeurs », points 46 à 67. Ce dernier a notamment élargi la catégorie des régions en transition, en faisant passer le plafond de 90 % à 100 % de la moyenne européenne. 50 Calculée à partir des données de l’UE 27 pour la période 2015-2017.
 
 <!-- p. 92 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 90 -->
 
 #### Retours français au titre de la politique de cohésion
 
@@ -2706,7 +2616,6 @@ La France se place ainsi en 10e position des pays bénéficiaires des crédits d
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 91 -->
 
 <!-- tableau id=p093-t148 pages=93 -->
 - **Titre** : Ventilation par fonds de la politique de cohésion 2021-2027
@@ -2738,7 +2647,6 @@ Dans les départements et régions d’outre-mer, le Gouvernement a choisi d’a
 L’Accord de partenariat, négocié entre l’État et les régions, est prévu d’être transmis pour validation à la Commission Européenne, à la fin du mois de décembre 2020.
 
 <!-- p. 94 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 92 -->
 
 #### 3.2.3 Sous-rubrique 2.b. : Résilience et valeurs
 
@@ -2775,7 +2683,6 @@ Le mécanisme de protection civile RescEU vise à renforcer la résilience aux c
 Le programme dédié à la santé « EU4health » est un programme créé en réponse à la pandémie de COVID-19, Géré directement par la Commission européenne, il sera mis en œuvre principalement à travers l’attribution de subventions et la passation de marchés publics. Le programme pourra notamment financer la prévention et la réponse aux menaces et crises sanitaires transfrontières (coordination, fourniture et déploiement de capacités de soins d'urgence, etc.), le stock de produits nécessaires en cas de crise ainsi que d’autres actions de coopération européenne en matière de santé.
 
 <!-- p. 95 -->
-<!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 93 -->
 
 Le programme est doté d’un budget de 1,9 Md€ pour 2021-2027.
 
@@ -2794,7 +2701,6 @@ La rubrique 2 comprend également le Fonds pour la « Justice, les droits et les
 Doté d’un budget de 193 M€, le programme « Soutien à la communauté chypriote turque » vise à faciliter la réunification de Chypre, en encourageant le développement économique de la communauté chypriote turque, l'accent étant mis en particulier sur l’intégration économique de l’île, l’amélioration des contacts entre les deux communautés et avec l’UE et la préparation en vue de la mise en œuvre de l'acquis de l’Union.
 
 <!-- p. 96 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 94 -->
 
 ### 3.3 RUBRIQUE 3 : RESSOURCES NATURELLES ET ENVIRONNEMENT
 
@@ -2856,7 +2762,6 @@ l'environnement
 [^6]: 6 139 3 453
 
 <!-- p. 97 -->
-<!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 95 -->
 
 <!-- tableau id=p097-t159 pages=97 -->
 - **Titre** : Ventilation des plafonds annuels de la rubrique 3 de 2021 à 2027 (en M€ courants)
@@ -2893,7 +2798,6 @@ La grande majorité de la PAC (98 %) est répartie en allocations pré-allouées
 [^52]: 52 Pour plus de précisions sur la gestion de la politique agricole, voir Partie 2.1.2.4. 53 Les Etats-Membres ont la possibilité d’effectuer des transferts entre leurs allocations du premier et du second pilier de la PAC.
 
 <!-- p. 98 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 96 -->
 
 Encadré n° 10 : Période de transition et mise en œuvre de la future PAC Les négociations européennes sur les règles de la prochaine programmation de la PAC sont actuellement encore en cours au niveau européen. Elles portent sur trois règlements proposés par la Commission européenne en juin 2018 :
 
@@ -2912,7 +2816,6 @@ Afin de finaliser ces négociations et de préparer au sein des États Membres l
 Les dépenses relatives au premier pilier de la PAC sont intégralement couvertes par le FEAGA. Il s’agit en grande majorité des aides directes versées aux agriculteurs, qui peuvent être couplées c’est-à-dire accordées pour une production spécifique ou découplées. Aux aides directes s’ajoutent les dépenses de marché (intervention publique, aide au stockage, etc.) qui visent à apporter un filet de sécurité en cas de fluctuation trop importante des marchés agricoles. Le FEAGA finance également le Programme d'options spécifiques à l'éloignement et à l'insularité (POSEI) qui soutient le secteur agricole des régions ultrapériphériques (RUP) ainsi que des programmes sectoriels répondant aux enjeux de certains secteurs (programme apicole, viticole, etc.).
 
 <!-- p. 99 -->
-<!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 97 -->
 
 Dans le cadre de l’Accord du Conseil européen du 21 juillet 2020 sur le CFP 2021-2027, le FEAGA a été doté de 291,1 Md€, ce qui représente une augmentation de 1,9 % par rapport aux plafonds du cadre 2014-2020 (285,6 Md€54).
 
@@ -2952,7 +2855,6 @@ Le FEADER a été doté pour 2021-2027 de 95,6 Md€, soit une légère augmenta
 [^54]: 54 Plafonds UE 27 FEAGA 2014-2020, après transferts effectués entre piliers. 55 Plafonds UE 27 FEADER 2014-2020, après transferts effectués entre piliers.
 
 <!-- p. 100 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 98 -->
 
 Selon l’accord du Conseil européen extraordinaire du 21 juillet 2020, l’enveloppe FEADER est répartie entre États-membres comme suit :
 
@@ -3000,7 +2902,6 @@ Pour 2021-2027, le pays ayant la plus grande allocation FEADER est la France ave
 Contrairement au FEAGA, les crédits FEADER font l’objet de cofinancements nationaux.
 
 <!-- p. 101 -->
-<!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 99 -->
 
 #### 3.3.3. Les autres politiques de la rubrique 3
 
@@ -3035,7 +2936,6 @@ Selon l’accord du Conseil européen sur le plan de relance et le CFP 2021-2027
 Le FTJ vise à atténuer les impacts socioéconomiques de la transition vers la neutralité climatique, à soutenir la reconversion des travailleurs, à aider les PME à créer de nouvelles opportunités économiques et à investir dans la transition vers une énergie propre. L’intervention du FTJ se concentre dans les territoires les plus impactés par la transition au sein de chaque État membre.
 
 <!-- p. 102 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 100 -->
 
 Le FTJ sera mis en œuvre par les États membre sur la base de plans territoriaux de transition juste détaillant la liste des territoires et des domaines d’investissement du fonds.
 
@@ -3086,7 +2986,6 @@ Des ajustements sont ensuite opérés à travers :
 -un plafonnement de l’enveloppe à 3,5 Md€2018 par État membre (concerne, dans les faits, uniquement l’enveloppe de la Pologne) ; - une prise en compte de la richesse à travers un ajustement du résultat de l’allocation obtenue par l’application des premiers critères, à la hausse ou à la baisse, par un coefficient de 1,5 fois l’écart entre le RNB/hab en parité de pouvoir d’achat (PPA) pour la période 2015-2017 et la moyenne européenne (sans effet sur les États plafonnés) ; - une majoration, le cas échéant, si la somme octroyée par les critères précédents conduit à une allocation inférieure à 16 € par habitant d’intensité d’aide sur la période. Le financement de ce critère est assuré proportionnellement aux enveloppes des autres États membres, sauf en cas de plafonnement des enveloppes des États membres.
 
 <!-- p. 104 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 102 -->
 
 ### 3.4 RUBRIQUE 4 : MIGRATION ET GESTION DES FRONTIÈRES
 
@@ -3120,7 +3019,6 @@ Le montant plafond de la rubrique 4, tel que fixé par les conclusions du Consei
 Le fonds asile et migration (FAM) a pour objectif de contribuer à la mise en place d’un système intégré de gestion des flux migratoires au sein de l’Union, notamment en renforçant les capacités mises en place dans l’ancien fonds asile, migration et intégration (FAMI). Il doit permettre de financer la création de nouvelles capacités d’hébergement et de fournir une assistance dans le domaine de l’asile, notamment grâce à des mesures d’intégration de ressortissants de pays tiers ou d’accompagnement pour le retour des personnes en situation irrégulière. Son enveloppe financière s’élève à 9,9 Md€ au cours de la période 2021-2027, dont 6,3 Md€ dans le cadre des enveloppes pré-allouées destinées aux États membres. Il s’agit donc du principal instrument budgétaire de l’Union européenne en réponse à l’augmentation des flux migratoires en Méditerranée depuis 2015.
 
 <!-- p. 105 -->
-<!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 103 -->
 
 Le fonds pour la gestion intégrée des frontières (FGIF) prend la suite du volet frontière du fonds de sécurité intérieure (FSI) et se compose également d’un instrument de soutien financier relatif aux équipements de contrôle douanier. Doté, de 6,2 Md€, il s’inscrit dans le prolongement des chantiers engagés sous le CFP 2014-2020 afin de protéger les frontières de l'UE, avec la mise en place du corps européen de garde-frontières et de garde-côtes, des vérifications systématiques aux frontières, de nouveaux systèmes informatiques à grande échelle et interopérables, y compris le futur système d'entrée/sortie. Le FGIF vise également à poursuivre l'évolution continue et la modernisation de la politique des visas de l'UE, tout en renforçant la sécurité et en atténuant les risques liés à la migration irrégulière.
 
@@ -3135,7 +3033,6 @@ L’Agence pour la gestion opérationnelle des systèmes d’information à gran
 [^56]: 56 Règlement (UE) 2016/1624 du 14 septembre 2016 relatif au corps européen de garde-frontières et de garde-côtes.
 
 <!-- p. 106 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 104 -->
 
 ### 3.5 RUBRIQUE 5 : SÉCURITÉ ET DÉFENSE
 
@@ -3197,7 +3094,6 @@ Le montant plafond de la rubrique 5, tel que fixé par les conclusions du Consei
 [^2]: 2 000
 
 <!-- p. 107 -->
-<!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 105 -->
 
 #### Les programmes et agences liés à la sécurité
 
@@ -3214,7 +3110,6 @@ Le Fonds européen pour la défense (FEDef) vise à financer des projets et acti
 Une enveloppe de 1,7 Md€ est également allouée dans le cadre du mécanisme pour l’interconnexion en Europe en vue d’améliorer les infrastructures stratégiques de transport de l’UE afin de les adapter à la mobilité militaire.
 
 <!-- p. 108 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 106 -->
 
 ### 3.6. RUBRIQUE 6 : VOISINAGE ET LE MONDE
 
@@ -3272,7 +3167,6 @@ CFP 2014-2020 CFP 2021-2027
 [^85]: 85 000
 
 <!-- p. 109 -->
-<!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 107 -->
 
 #### L’instrument de voisinage, de développement et de coopération internationale (NDICI)
 
@@ -3293,7 +3187,6 @@ La poursuite de la coopération avec les pays et territoires d’outre-mer (PTOM
 [^57]: 57 L’article 41 du TUE dispose notamment que : « Les dépenses opérationnelles entraînées par la mise en œuvre [de la PESC] sont également à la charge du budget de l'Union, à l'exception des dépenses afférentes à des opérations ayant des implications militaires ou dans le domaine de la défense et des cas où le Conseil en décide autrement à l'unanimité. Quand une dépense n'est pas mise à la charge du budget de l'Union, elle est à la charge des États membres selon la clé du produit national brut, à moins que le Conseil, statuant à l'unanimité, n'en décide autrement. Pour ce qui est des dépenses afférentes à des opérations ayant des implications militaires ou dans le domaine de la défense, les États membres dont les représentants au Conseil ont fait une déclaration formelle au titre de l'article 31, paragraphe 1, deuxième alinéa, ne sont pas tenus de contribuer à leur financement. » Dans le CFP 2021-2027, le financement des dépenses militaires de la PESC passe ainsi par la Facilité européenne de paix (FEP), placé hors du budget de l’UE et résultant de la fusion du mécanisme « Athéna » et de la Facilité africaine de paix (FAP).
 
 <!-- p. 110 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 108 -->
 
 ### 3.7. RUBRIQUE 7 : ADMINISTRATION
 
@@ -3324,7 +3217,6 @@ En 2020, les dépenses administratives (10,2 Md€ en crédits d’engagement et
 [^58]: 58 Commission, Conseil, Parlement européen, Cour de justice, Cour des comptes européenne, Médiateur européen, Comité économique et social, Comité des régions, Contrôleur européen de la protection des données et Service européen pour l’action extérieure.
 
 <!-- p. 111 -->
-<!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 109 -->
 
 ###### Structure des dépenses administratives et poids relatif des institutions européennes en 2020
 
@@ -3377,7 +3269,6 @@ Les institutions et organes de l’UE se sont engagés dans une dynamique de ré
 [^59]: 59 Accord interinstitutionnel du 2 décembre 2013 entre le Parlement européen, le Conseil et la Commission sur la discipline budgétaire, la coopération en matière budgétaire et la bonne gestion financière (2013/C 373/01).
 
 <!-- p. 112 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 110 -->
 
 -un contournement progressif de la cible initiale : la rédaction du point 27 de l’AII vise uniquement les personnels figurant au tableau des effectifs des institutions (soient les agents permanents et temporaires), ce qui exclut les agents contractuels, les experts nationaux détachés et les intérimaires. Ces catégories ont pu constituer un point de fuite dans la mise en œuvre de l’objectif de réduction des effectifs ;
 
@@ -3390,7 +3281,6 @@ Entre 201261 et 2020, les effectifs progresseraient ainsi de 4 % répartis entre
 [^60]: 60 Document de travail II annexé au projet de budget pour l’année 2021 concernant les ressources humaines de la Commission européenne. 61 Année de référence pour la mise en place de l’objectif de réduction des effectifs de 5 %. 62 Tout renforcement décidé par l’autorité budgétaire à compter de 2013 est traité hors suivi de l’objectif de réduction des - 5 %, de même que les renforcements liés à l’intégration de la Croatie et les effectifs des groupes politiques du Parlement Européen.
 
 <!-- p. 113 -->
-<!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 111 -->
 
 <!-- tableau id=p113-t148 pages=113 -->
 - **Titre** : Évolution des plafonds d'emplois du tableau des effectifs de fonctionnaires et agents temporaires des institutions et autres organismes entre 2012 et 2021
@@ -3422,7 +3312,6 @@ Entre 201261 et 2020, les effectifs progresseraient ainsi de 4 % répartis entre
 [^63]: 63 Document de travail II annexé au projet de budget pour l’année 2021 concernant les ressources humaines de la Commission européenne
 
 <!-- p. 114 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 112 -->
 
 ## Encadré n° 11 : les enjeux de la réforme du statut de la fonction publique
 
@@ -3435,7 +3324,6 @@ européenne Le statut de la fonction publique européenne64 regroupe les garanti
 [^64]: 64 Règlement n°31 (C.E.E) 11 (C.E.E.A.) fixant le statut des fonctionnaires et le régime applicable aux autres agents de la Communauté économique européenne et de la Communauté européenne de l'énergie atomique. 65 Accord interinstitutionnel du 2 décembre 2013 entre le Parlement européen, le Conseil et la Commission sur la discipline budgétaire, la coopération en matière budgétaire et la bonne gestion financière (2013/C 373/01). 66 Pour les deux plus hauts grades de fonctionnaires (AD 15 et 16) et de commissaires, le prélèvement de solidarité est de 7 %. 67 Annexe VI du règlement (UE, Euratom) n°1023/2013 du Parlement européen et du Conseil du 22 octobre 2013 modifiant le statut des fonctionnaires de l'Union européenne et le régime applicable aux autres agents de l'Union européenne.
 
 <!-- p. 115 -->
-<!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 113 -->
 
 #### 3.7.3. Les agences européennes et les autres organismes
 
@@ -3475,7 +3363,6 @@ Doté de 16,9 Md€ courants dans le CFP 2021-2027, le budget des agences décen
 [^68]: 68 L’office communautaire des variétés végétales, l’Agence ferroviaire européenne et l’Autorité européenne des marchés financiers sont localisés en France. Suite au retrait du Royaume-Uni, l’Autorité bancaire européenne sera relocalisée à Paris.
 
 <!-- p. 116 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 114 -->
 
 ###### Comparaison du budget des agences décentralisées entre le CFP 2014-2020 et le CFP 2021-2027
 
@@ -3498,7 +3385,6 @@ Certaines de ces entreprises communes sont chargées de mettre en œuvre des ini
 [^69]: 69 Règlement (CE) n° 58/2003 du Conseil du 19 décembre 2002 portant statut des agences exécutives chargées de certaines tâches relatives à la gestion de programmes communautaires.
 
 <!-- p. 117 -->
-<!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 115 -->
 
 Pour la période 2007-2013, sept entreprises communes avaient été créées et financées par le 7e programme-cadre de recherche, par la Communauté européenne de l’énergie atomique (Euratom) et par le programme « réseaux transeuropéens ». Pour la programmation 2014-2020, deux entreprises communes et six ITC ont été mises en place, pour la plupart issues de la programmation précédente :
 
@@ -3521,7 +3407,6 @@ Pour la période 2007-2013, sept entreprises communes avaient été créées et 
 Outre ces huit entreprises communes, a été créé en mars 2008, sur la base de l’article 173 du TFUE, l’Institut européen d’innovation et de technologie (EIT). Cet organisme, doté de la personnalité juridique et recevant une contribution du budget de l’UE, a pour objectif principal de contribuer à une croissance économique et une compétitivité européennes durables grâce au développement de la capacité d’innovation de l’Union et des États membres, en favorisant l’intégration du « triangle de la connaissance » (enseignement supérieur, recherche et innovation). L’EIT sélectionne et finance notamment des « communautés de la connaissance et de l’innovation », regroupant des établissements d’enseignement supérieur, des instituts de recherche, des entreprises et d’autres parties prenantes.
 
 <!-- p. 118 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 116 -->
 
 ### 3.8. LES INSTRUMENTS « HORS PLAFOND »
 
@@ -3555,7 +3440,6 @@ L’accord du 21 juillet 2020 sur le CFP 2021-2027 a simplifié l’architecture
 [^70]: 70 Règlement (CE) n° 1927/2006 du Parlement européen et du Conseil du 20 décembre 2006 portant création du Fonds européen d'ajustement à la mondialisation.
 
 <!-- p. 119 -->
-<!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 117 -->
 
 CFP 2021-2027, l’instrument de marge unique permettra de mobiliser la marge restant disponible en engagements et en paiements sous les plafonds des années précédentes, et en dernier recours la marge prévisionnelle de l’année en cours ou des années à venir. Les montants mobilisés permettront de dépasser le plafond annuel dans la limite de 0,04 % du RNB total des 27 États membres pour les engagements et 0,03 % pour les paiements, ainsi que du plafond total de ressources propres. Le montant d’ajustement à la hausse des paiements est en outre limité pour les dernières années du cadre à 8,0 Md€2018 pour 2025, 13,0 Md€2018 et 15,0 Md€2018 pour 2027.
 
@@ -3572,12 +3456,10 @@ La FEP constitue une réponse opérationnelle aux limites des instruments actuel
 [^71]: 71 L’article 41 du TUE dispose notamment que : « Les dépenses opérationnelles entraînées par la mise en œuvre [de la PESC] sont également à la charge du budget de l'Union, à l'exception des dépenses afférentes à des opérations ayant des implications militaires ou dans le domaine de la défense et des cas où le Conseil en décide autrement à l'unanimité. Quand une dépense n'est pas mise à la charge du budget de l'Union, elle est à la charge des États membres selon la clé du produit national brut, à moins que le Conseil, statuant à l'unanimité, n'en décide autrement. Pour ce qui est des dépenses afférentes à des opérations ayant des implications militaires ou dans le domaine de la défense, les États membres dont les représentants au Conseil ont fait une déclaration formelle au titre de l'article 31, paragraphe 1, deuxième alinéa, ne sont pas tenus de contribuer à leur financement. »
 
 <!-- p. 120 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 118 -->
 
 # PARTIE 4. ANNEXES
 
 <!-- p. 121 -->
-<!-- entete-page: Partie 4. Annexes 119 -->
 
 ### ANNEXE N° 1 : LA PROCÉDURE BUDGÉTAIRE EUROPÉENNE DANS LE CADRE DU TRAITÉ DE LISBONNE
 
@@ -3610,7 +3492,6 @@ Ce comité de conciliation « a pour objectif d’aboutir, dans un délai de 21 
 [^72]: 72 Accord interinstitutionnel du 2 décembre 2013 entre le Parlement européen, le Conseil et la Commission sur la discipline budgétaire, la coopération en matière budgétaire et la bonne gestion financière (2013/C 373/01).
 
 <!-- p. 122 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 120 -->
 
 Si la conciliation échoue, un nouveau projet de budget doit être établi par la Commission.
 
@@ -3635,7 +3516,6 @@ Un arrêt du 17 septembre 2013 de la CJUE a précisé que la procédure budgéta
 [^73]: 73 Arrêt de la CJUE du 17 septembre 2013, affaire C-77/11.
 
 <!-- p. 123 -->
-<!-- entete-page: Partie 4. Annexes 121 -->
 
 ###### La procédure budgétaire annuelle
 
@@ -3720,7 +3600,6 @@ ou L'un approuve et l'autre ne statue pas Projet réputé adopté
 Source : direction du budget, traité sur le fonctionnement de l’Union européenne.
 
 <!-- p. 124 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 122 -->
 
 #### Les budgets rectificatifs
 
@@ -3747,7 +3626,6 @@ Habituellement, la Commission transmet aux États membres une demande de verseme
 [^74]: 74 Règlement (UE, Euratom) 2016/804 du Conseil du 17 mai 2016 modifiant le règlement (UE, Euratom) n° 609/2014 relatif aux modalités et à la procédure de mise à disposition des ressources propres traditionnelles, de la ressource propre fondée sur la TVA et de la ressource propre fondée sur le RNB et aux mesures visant à faire face aux besoins de trésorerie.
 
 <!-- p. 125 -->
-<!-- entete-page: Partie 4. Annexes 123 -->
 
 ### ANNEXE N° 2 : LES SANCTIONS ET CORRECTIONS FINANCIÈRES PRONONCÉES CONTRE LA FRANCE AU COURS DE L’ANNÉE ÉCOULÉE (ART. 127 DE LA LOI DE FINANCES POUR 2016)
 
@@ -3762,7 +3640,6 @@ Il existe deux types d’apurement :
 -un apurement comptable, qui fait suite à un examen annuel des comptes de chaque organisme payeur et des différents systèmes de contrôle mis en place ; - un apurement de conformité, basé sur un suivi pluriannuel de la conformité aux règles de l’Union européenne (contrôle de la légalité et régularité des opérations). Il résulte d’une analyse ex post, par les services de la Commission, qui prend le plus souvent la forme d’une enquête sur le terrain, doublée d’une analyse des pièces au niveau de l’organisme payeur.
 
 <!-- p. 126 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 124 -->
 
 <!-- tableau id=p126-t165 pages=126 -->
 - **Titre** : Corrections financières pour la France pour la période 1999-2019 (exercice financier agricole)
@@ -3799,7 +3676,6 @@ Pour mémoire, en 2015, la Commission a notifié à la France un montant particu
 [^75]: 75 Source : Agence de services et de paiement.
 
 <!-- p. 127 -->
-<!-- entete-page: Partie 4. Annexes 125 -->
 
 Le montant des refus d’apurement intervenus en 2019 représente 1,3 % de l’ensemble des aides versées, soit un niveau en net recul par rapport aux cinq exercices précédents.
 
@@ -3841,7 +3717,6 @@ Le montant des refus d’apurement intervenus en 2019 représente 1,3 % de l’e
 La France demeure l’État membre dont le montant des corrections financières imputées entre 2008 et 2019 au titre des apurements de conformité est le plus élevé (2 697 Md€ au total). Le montant des corrections financières notifiées à la France au cours de cette période représente, en moyenne, 2,4 % des retours du pays au titre de la PAC, contre 1,8 % en moyenne pour l’ensemble des États de l’Union européenne. Après la Grèce, le Portugal et le Royaume-Uni, la France se situe au 4e rang des États pour lesquels les corrections financières représentent la part la plus élevée des soutiens reçus au titre de la PAC.
 
 <!-- p. 128 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 126 -->
 
 #### Corrections financières au titre des fonds structurels
 
@@ -3864,7 +3739,6 @@ Aucune sanction n’a été prononcée contre la France depuis l’entrée en vi
 Conformément à l’article 27 de la loi organique du 1er août 2001 relative aux lois de finances et au recueil des normes comptables de l’État (RCE) qui impose un principe de prudence, des provisions pour litiges du droit de l’Union européenne doivent, au regard des risques de sanctions pécuniaires susceptibles d’être imposées par la Cour de justice de l’Union européenne, être inscrites au passif du bilan de l’État. Ces sanctions peuvent résulter soit de l’inexécution d’un précédent arrêt en manquement de la Cour, soit d’un manquement pour absence de communication à la Commission européenne des mesures de transposition d’une directive, respectivement au titre des paragraphes 2 et 3 de l’article 260 TFUE.
 
 <!-- p. 129 -->
-<!-- entete-page: Partie 4. Annexes 127 -->
 
 Les sanctions pécuniaires prennent la forme d’une somme forfaitaire et/ou d’une astreinte, dont les montants sont évalués sur la base des communications de la Commission et de la jurisprudence de la Cour : il est fait application de coefficients propres à la capacité de paiement de l’État membre et aux circonstances de l’affaire (gravité et durée de persistance de l’infraction).
 
@@ -3877,7 +3751,6 @@ Le suivi de l’exécution de cinq arrêts en manquement est actuellement en cou
 À la clôture des comptes 2019, le montant total des provisions s’élevait à 89 506 107 € (contre 51 084 792 € en 2018).
 
 <!-- p. 130 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 128 -->
 
 ### ANNEXE N° 3 : LES RELATIONS FINANCIÈRES ENTRE L’UNION EUROPÉENNE
 
@@ -3919,7 +3792,6 @@ Le suivi de l’exécution de cinq arrêts en manquement est actuellement en cou
 Total 134 565 100,0% Total 130 436 Source : rapport financier 2019 * y compris retours au titre de la rubrique 4 « l’Europe dans le monde ».
 
 <!-- p. 131 -->
-<!-- entete-page: Partie 4. Annexes 129 -->
 
 ###### Soldes nets des États membres en 2019 (définitions comptable, correction britannique et opérationnelle)
 
@@ -4052,7 +3924,6 @@ Solde net 2019 définition comptable Solde net 2019 définition correction UK So
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 130 -->
 
 <!-- tableau id=p132-t136 pages=132 -->
 - **Titre** : Définition correction britannique
@@ -4127,7 +3998,6 @@ Solde net 2019 définition comptable Solde net 2019 définition correction UK So
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: Partie 4. Annexes 131 -->
 
 ###### Évolution des soldes nets par État membre 2014-2019
 
@@ -4203,7 +4073,6 @@ Solde net 2019 définition comptable Solde net 2019 définition correction UK So
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 132 -->
 
 <!-- tableau id=p134-t136 pages=134 -->
 Solde net par État membre 2014-2019 (définition opérationnelle, dite de la Commission) 2014 2015 2016 2017 2018 2019
@@ -4245,7 +4114,6 @@ Définition opérationnelle, dite de la Commission
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: Partie 4. Annexes 133 -->
 
 ### ANNEXE N° 4 : LES RESTES À LIQUIDER (RAL)
 
@@ -4284,7 +4152,6 @@ En 2020, le RAL devrait augmenter de + 11 Md€ par rapport à 2019 (+ 4 %), soi
 En 2021, le RAL devrait baisser de - 3 Md€ (- 1 %), mais ce montant reste, à date, sujet à de nombreuses incertitudes dans la mesure où il dépend de la procédure budgétaire annuelle, dont les principales étapes n’ont pas encore débuté en raison des négociations toujours en cours sur le cadre financier pluriannuel.
 
 <!-- p. 136 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 134 -->
 
 #### Historique du RAL 2007-2020
 
@@ -4329,7 +4196,6 @@ Depuis 2016, les CP sur engagements passés paient majoritairement du RAL du cad
 Pour les négociations du CFP 2021-2027, le RAL a également fait partie des enjeux techniques forts, son niveau ayant beaucoup augmenté au cours du cadre 2014-2020, à cause de retards pris dans la programmation de la politique de cohésion. Postérieurement à l’accord du Conseil européen du 21 juillet et en tenant compte de l’exécution des fonds européens jusqu’au BR n°8/2020, la Commission prévoit que 289 Md€ du RAL à fin 2020 seraient payés sur la période 2021-2027, ce qui représenterait 24% des CP du CFP 2021-2027.
 
 <!-- p. 137 -->
-<!-- entete-page: Partie 4. Annexes 135 -->
 
 ### ANNEXE N° 5 : LES INSTRUMENTS FINANCIERS ET LES GARANTIES
 
@@ -4360,7 +4226,6 @@ L’année 2019 est marquée par une augmentation du volume des garanties qui es
 [^76]: 76 L’AMF peut également prendre la forme d’un don à un pays tiers, qui est alors financé à partir du programme dédié au sein de la rubrique 4. 77 La Commission est autorisée par le TFUE à emprunter sur les marchés ou auprès d’institutions financières pour ces trois programmes uniquement. Euratom, représenté par la Commission, peut également emprunter et accorder des prêts. La CECA, en liquidation, détient des emprunts jusqu’à leur maturité. 78 Le mandat extérieur de la BEI, par lequel celle-ci voit ses financements à l’extérieur de l’UE garantis à hauteur de 65 % par le FGAE, a été défini par la décision n° 466/2014/UE du Parlement européen et du Conseil du 16 avril 2014. Il ne couvre pas toute l’activité de la BEI hors UE. En effet, pour les pays ACP (Afrique, Caraïbes, Pacifique), la BEI intervient en co-financement de la Facilité d’investissement de Cotonou, sur ses ressources propres avec la garantie des États membres de l’UE, donc, sans impliquer le FGAE ni le budget de l’UE
 
 <!-- p. 138 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 136 -->
 
 <!-- tableau id=p138-t137 pages=138 -->
 - **Titre** : Risque total supporté par le budget de l’Union européenne au 31 décembre 2019
@@ -4393,7 +4258,6 @@ Les instruments financiers concernent aussi la gestion partagée. L’article 38
 Le tableau ci-dessous présente un panorama des instruments financiers créés par la Commission par programme, par génération et par catégorie d’instruments ainsi que les montants du budget de l’Union mobilisés au 31 décembre 2019 depuis leur entrée en vigueur.
 
 <!-- p. 139 -->
-<!-- entete-page: Partie 4. Annexes 137 -->
 
 <!-- tableau id=p139-t137 pages=139 -->
 - **Titre** : Instruments financiers - Situation au 31 décembre 2019
@@ -4437,7 +4301,6 @@ Le tableau ci-dessous présente un panorama des instruments financiers créés p
 Les instruments financiers relevant du précédent cadre financier pluriannuel ne font plus l’objet de dotations nouvelles en CE. Beaucoup d’entre eux disposent d’instruments « successeurs » dans le nouveau cadre financier. En 2019, les crédits budgétaires consacrés aux instruments financiers ont augmenté de + 0,9 Md€ en engagements et de + 1,9 Md€ en paiements.
 
 <!-- p. 140 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 138 -->
 
 ### ANNEXE N° 6 : LE FONDS EUROPÉEN DE DÉVELOPPEMENT
 
@@ -4460,7 +4323,6 @@ Le FED ne fait pas partie du budget général de l’Union européenne. L’aide
 [^79]: 79 L’article 22 du règlement (UE) 2015/323 du Conseil du 2 mars 2015 portant règlement financier applicable au 11e Fonds européen de développement dispose que « les appels de contributions utilisent d'abord les montants prévus dans les Fonds européens de développement antérieurs, les uns après les autres ». L’intégralité des contributions correspondant aux 10e FED a été appelée au cours de l’année 2017. C’est à cette date que les contributions nationales ont commencé à être appelées en utilisant la clé du 11e FED.
 
 <!-- p. 141 -->
-<!-- entete-page: Partie 4. Annexes 139 -->
 
 ### ANNEXE N° 7 : LES FONDS FIDUCIAIRES
 
@@ -4487,7 +4349,6 @@ Au 31 décembre 2019, le budget de l’Union européenne participait à hauteur 
 Source : Commission européenne, projet de budget pour 2021 document de travail XI
 
 <!-- p. 142 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 140 -->
 
 <!-- tableau id=p142-t158 pages=142 -->
 - **Titre** : ANNEXE N° 8 : GLOSSAIRE
@@ -4536,7 +4397,6 @@ Source : Commission européenne, projet de budget pour 2021 document de travail 
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: Partie 4. Annexes 141 -->
 
 <!-- tableau id=p143-t117 pages=143 -->
 | DAS | Déclaration d'assurance |  |
@@ -4585,7 +4445,6 @@ Source : Commission européenne, projet de budget pour 2021 document de travail 
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 142 -->
 
 <!-- tableau id=p144-t117 pages=144 -->
 | FEP | Fonds européen de la pêche | EMFF |
@@ -4636,7 +4495,6 @@ Source : Commission européenne, projet de budget pour 2021 document de travail 
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: Partie 4. Annexes 143 -->
 
 <!-- tableau id=p145-t117 pages=145 -->
 | MES | Mécanisme européen de stabilité | ESMA |
@@ -4687,7 +4545,6 @@ Source : Commission européenne, projet de budget pour 2021 document de travail 
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 144 -->
 
 <!-- tableau id=p146-t117 pages=146 -->
 | RTE-E | Réseaux transeuropéens d'énergie | TEN-E |
@@ -4706,7 +4563,6 @@ Source : Commission européenne, projet de budget pour 2021 document de travail 
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: Partie 4. Annexes 145 -->
 
 <!-- tableau id=p147-t116 pages=147 -->
 | Sigle en anglais | Signification | Sigle en Français |
@@ -4756,7 +4612,6 @@ Source : Commission européenne, projet de budget pour 2021 document de travail 
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 146 -->
 
 <!-- tableau id=p148-t117 pages=148 -->
 | EBF | External Border Fund | FFE |
@@ -4808,7 +4663,6 @@ Source : Commission européenne, projet de budget pour 2021 document de travail 
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: Partie 4. Annexes 147 -->
 
 <!-- tableau id=p149-t117 pages=149 -->
 | EU-OSHA | European Agency for Safety and Health at Work | EU-OSHA |
@@ -4859,7 +4713,6 @@ Source : Commission européenne, projet de budget pour 2021 document de travail 
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: Relations Financières avec l’Union européenne 148 -->
 
 <!-- tableau id=p150-t117 pages=150 -->
 | OR | Outermost regions | RUP |

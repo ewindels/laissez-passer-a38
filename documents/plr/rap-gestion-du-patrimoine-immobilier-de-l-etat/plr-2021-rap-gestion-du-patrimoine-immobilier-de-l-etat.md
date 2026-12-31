@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -113,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Gestion du patrimoine immobilier de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l'État Mission Présentation du compte PLR 2021 -->
 
 ## Présentation du compte
 
@@ -162,7 +160,6 @@ Le compte retrace :
 - le produit des redevances domaniales ou des loyers perçus par l’État, provenant des concessions ou autorisations de toute nature de la compétence du représentant du ministre chargé du budget dans le département, des concessions de logement dont l’État est propriétaire ou locataire et des locations d’immeubles de son domaine privé, ainsi que les redevances et les loyers du domaine public et privé dont le ministre des armées est le gestionnaire.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Gestion du patrimoine immobilier de l'État Présentation du compte Mission 9 -->
 
 2° en dépenses :
 
@@ -177,7 +174,6 @@ Le compte retrace :
 - jusqu’au 31 décembre 2025, des dépenses d’investissement ou d’entretien du propriétaire réalisées par l’État sur les infrastructures opérationnelles de la défense nationale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l'État Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -216,7 +212,6 @@ Des actions de relance en matière immobilière avaient toutefois déjà été m
 Une première décision a été prise en juillet 2020 de procéder sur le programme 723 au financement d’un premier ensemble de projets pour une enveloppe de 15 M€. Puis, en octobre, un second volet de financement a été arbitré sur le même programme dans le cadre du plan de relance de l’économie. Ce second volet, dit «  TIGRE 2 » qui contribue effectivement au plan de relance, d’un montant de 19 M€, concerne tous les projets conformes aux critères de l’appel à projet TIGRE et non financés dans le cadre de la première enveloppe.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Gestion du patrimoine immobilier de l'État Mission 11 -->
 
 Dans ce cadre, dès 2020 une série d’opérations immobilières ont fait l’objet d’un engagement juridique et d’un paiement sur le programme 723 du compte d’affectation spéciale. Le programme 723 a ainsi préfinancé des dépenses immobilières relatives au plan relance, qui ne disposait pas encore de support budgétaire des crédits dédié.
 
@@ -261,7 +256,6 @@ Mode de calcul
 Les informations relatives aux surfaces utiles nettes (SUN) et au nombre de postes de travail sont extraites du référentiel technique (RT), outil de pilotage de la politique immobilière de l’État. Cet outil s’appuie sur les données socles de l’inventaire du parc immobilier de l’État et de ses opérateurs, suivies dans l'inventaire immobilier de l’État. La direction de l'immobilier de l’État exploite les données du RT pour calculer la moyenne du rendement d’occupation des surfaces (nombre de m² de SUN par poste de travail pour les immeubles de bureaux occupés par les services de l’État, en propriété ou en location).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l'État Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Le périmètre d’étude concerne plus précisément les bâtiments situés en France (France métropolitaine et d’outre-mer) dans lesquels la SUN représente plus de 50 % de la SUB du bâtiment (immeubles majoritairement de bureaux). Le périmètre retenu prend en compte l’occupation des surfaces par les services de l’État (hors opérateurs) en propriété ou en location.
 
@@ -276,7 +270,6 @@ Le ratio moyen de 14,15 m² SUN / poste de travail au 31 décembre 2021 s’ins
 En PLF 2022, la direction de l’immobilier de l’État a substitué à l’indicateur actuel un ratio basé sur la surface utile brute (SUB). Ce type de surface présente en effet l’avantage d’inclure des surfaces exclues du concept de surface utile nette, et dès lors d’être mieux représentatif.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Équilibre du compte et recettes Gestion du patrimoine immobilier de l'État Mission 13 -->
 
 ## Équilibre du compte et recettes
 
@@ -310,7 +303,6 @@ En 2021, les crédits budgétaires consommés sont nettement supérieurs aux enc
 D’une part, le niveau des recettes de ventes immobilières encaissées sur le CAS est très inférieur aux prévisions de la loi de finances initiale, d’autre part, la consommation en CP sur le programme est supérieure de 55,2 % à la prévision 2021 en raison du retour sur le CAS du ministère des armées dont les crédits n’avaient pas été intégrés initialement aux prévisions.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l'État Mission Équilibre du compte et recettes PLR 2021 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -353,7 +345,6 @@ En outre, la redevance capitalisée liée à un bail emphytéotique avec cession
 En 2021, 688 biens ont été cédés (567 en 2020 et 663 en 2019). Ce résultat est en hausse par rapport à 2020 (+21,3 %).
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Équilibre du compte et recettes Gestion du patrimoine immobilier de l'État Mission 15 -->
 
 Le prix de vente de ces 688 biens s’élève à de 194,40 M€. Le montant des recettes effectivement comptabilisées en 2021 sur le CAS s’élève à 194,97 M€ car il est constitué à la fois des encaissements réalisés en 2021 au titre de biens vendus antérieurement à 2021 (versement de soldes par exemples) et ceux réalisés, partiellement ou totalement, au titre des biens dont la vente est intervenue en 2021.
 
@@ -376,7 +367,6 @@ Le coût cumulé depuis la mise en place du dispositif en 2009 s’élève à p
 La loi de finances pour 2021 prévoyait 90 M€ de redevances domaniales, le montant des redevances encaissées au 31 décembre 2021 s’établit à 103,2 M€. L’objectif défini en LFI 2021 est ainsi dépassé.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion du patrimoine immobilier de l'État Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -409,7 +399,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Gestion du patrimoine immobilier de l'État Mission 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -431,7 +420,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Gestion du patrimoine immobilier de l'État Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -469,7 +457,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 721 : Contribution des cessions immobilières au désendettement de l'État
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -486,7 +473,6 @@ Aucune programmation de crédits n’a été envisagée pour 2021 et aucune cont
 Aucun indicateur de performance n’a été retenu pour ce programme.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Contribution des cessions immobilières au désendettement de l'État Présentation des crédits et des dépenses fiscales Programme n° 721 21 -->
 
 ## Présentation des crédits
 
@@ -519,7 +505,6 @@ Aucun indicateur de performance n’a été retenu pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -554,7 +539,6 @@ Total des CP consommés 0
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Contribution des cessions immobilières au désendettement de l'État Justification au premier euro Programme n° 721 23 -->
 
 ## Justification au premier euro
 
@@ -587,7 +571,6 @@ Total des CP consommés 0
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p024-t164 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -621,7 +604,6 @@ Total des CP consommés 0
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Contribution des cessions immobilières au désendettement de l'État Justification au premier euro Programme n° 721 25 -->
 
 ##### Estimation des restes à payer au 31/12/2021.
 
@@ -632,7 +614,6 @@ Le montant des engagements non couverts par des paiements au 31/12/2021 est éga
 Il n’y a donc pas de CP nécessaires pour 2022 et après 2022.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -652,7 +633,6 @@ Il n’y a donc pas de CP nécessaires pour 2022 et après 2022.
 # PROGRAMME 723 : Opérations immobilières et entretien des bâtiments de l'État
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -683,7 +663,6 @@ Le responsable de programme recherche une sélectivité accrue dans ses choix. I
 La charte de gestion du CAS « Gestion du patrimoine immobilier de l’État » recense les règles de gestion et le rôle de chaque intervenant dans un souci de clarté et de lisibilité. Une équipe dédiée de la direction de l’immobilier de l’État est en contact régulier avec les responsables de BOP dans une logique interministérielle de dialogue de gestion et dans le cadre de la procédure budgétaire classique.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Opérations immobilières et entretien des bâtiments de l'État Bilan stratégique Programme n° 723 29 -->
 
 Les principales opérations immobilières financées en 2021 sur le CAS sont les suivantes :
 
@@ -700,7 +679,6 @@ Les principales opérations immobilières financées en 2021 sur le CAS sont les
 ##### INDICATEUR 1.1 : Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -745,7 +723,6 @@ Toutefois, le responsable de programme est d’ores et déjà en mesure d’actu
 - la conjoncture économique actuelle est inégale en fonction des marchés : avant la crise sanitaire, elle était favorable aux transactions immobilières en Île-de-France et dans les régions dynamiques ; il n’en va pas de même dans les autres régions, où, de manière générale, l’immobilier professionnel se vend mal dès lors qu’il n’est pas neuf ou entièrement rénové. Cette tendance est d’autant plus prégnante pour l’État, dont les biens les plus liquides ont été cédés ces dernières années. Les effets de la crise sanitaire sur les cessions ne permettent pas pour le moment de bâtir des hypothèses définitives, mais il est très probable que les nouveaux modes de travail, notamment le télétravail, ne favorisent pas la valorisation de l’immobilier de bureau. En tout état de cause, l’État fait le choix de ne pas céder des biens emblématiques à forte valeur financière dès lors que ses intérêts financiers ne sont pas sauvegardés, dans l’attente d’un retour à un marché des bureaux plus favorable (ce type de cas vaut pour 19 points des 57,6 points de la réalisation 2021) ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Opérations immobilières et entretien des bâtiments de l'État Objectifs et indicateurs de performance Programme n° 723 31 -->
 
 - la mise en place progressive d’un dispositif de mise en location des biens immobiliers de l’État, visant à les valoriser de manière alternative à la cession et à transformer à terme des revenus ponctuels en revenus réguliers. C’est le cas notamment des valorisations de biens par des baux à très long terme (bail emphytéotique, bail à construction…). Ces baux constituent des cessions de droits immobiliers. L’État délivre le bail au preneur pour une longue durée, le titre étant constitutif de droits réels. Pendant la durée du titre, l’État reste propriétaire, le preneur ne peut céder le bien. Au terme du bail, l’État devient propriétaire des immeubles éventuellement édifiés sur la parcelle ;
 
@@ -756,7 +733,6 @@ L’exégèse de cet indicateur comporte un écueil : une évolution favorable 
 En dernier lieu, la direction de l’immobilier de l’État, à partir de ces éléments, développe progressivement une politique destinée à traiter les biens de tous types remis au Domaine, qui s’avèrent invendable ou insusceptibles d’être loués aux prix du marché. Il s’agit à la fois d’étudier de quelle manière ils peuvent être remployés pour d’autres politiques publiques tout en évitant de devenir une charge coûteuse pour les finances publiques.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -803,7 +779,6 @@ En dernier lieu, la direction de l’immobilier de l’État, à partir de ces �
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Opérations immobilières et entretien des bâtiments de l'État Présentation des crédits et des dépenses fiscales Programme n° 723 33 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -842,7 +817,6 @@ En dernier lieu, la direction de l’immobilier de l’État, à partir de ces �
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p034-t222 pages=34 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -879,7 +853,6 @@ En dernier lieu, la direction de l’immobilier de l’État, à partir de ces �
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Opérations immobilières et entretien des bâtiments de l'État Présentation des crédits et des dépenses fiscales Programme n° 723 35 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -919,7 +892,6 @@ En dernier lieu, la direction de l’immobilier de l’État, à partir de ces �
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p036-t136 pages=36 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -939,7 +911,6 @@ En dernier lieu, la direction de l’immobilier de l’État, à partir de ces �
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 37 -->
 
 ## Justification au premier euro
 
@@ -982,7 +953,6 @@ Il est indéniable, par ailleurs, que la priorité mise sur le Plan de relance a
 En CP, l’écart constaté avec la consommation en 2020 est - 95,1 M€ en CP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLR 2021 -->
 
 Tandis que les BOP ministériels présentent un niveau de consommation en CP en forte diminution par rapport à 2020 (428,7 M€ en 2020 et 318,6 M€ en 2021), les 22 BOP régionaux ont en revanche augmenté leur consommation passant de 93,4 M€ en 2020 à 108,3 M€ en 2021. La crise sanitaire avait pesé localement sur l’exécution 2020 des projets immobiliers et de nombreuses procédures avaient été interrompues pendant la période de confinement.
 
@@ -1032,7 +1002,6 @@ La répartition par BOP des crédits mis à disposition par le responsable de pr
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 39 -->
 
 Les crédits consommés représentent 68 % des autorisations d’engagement disponibles aux BOP et 95 % des crédits de paiement à disposition sur les BOP et UO.
 
@@ -1053,7 +1022,6 @@ Les rattachements de fonds de concours pour un montant total de 10,4 M€ conce
 Les autres rattachements portent sur le troisième versement, à titre d’acompte sur le paiement de la valeur d’apport de terrains par l’État à l'établissement public EPAMARNE, d’un montant annuel de 2  M€ par an (versement pendant 7 ans au profit du CAS « gestion du patrimoine immobilier de l’État », conformément à l’arrêté du 25 avril 2017) et un montant de 0,2 M€ dans le cadre d’un contrat de fortage.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p040-t164 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1087,7 +1055,6 @@ Les autres rattachements portent sur le troisième versement, à titre d’acomp
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 41 -->
 
 <!-- tableau id=p041-t158 pages=41 -->
 - **Titre** : Les restes à payer au 31 décembre 2021 du programme 723 s’élèvent à 300 366 888 € (cellule R6) après travaux de fin de gestion. Ils se ventilent par BOP comme suit :
@@ -1139,7 +1106,6 @@ Les crédits consommés en 2021 sur le programme s’élèvent à 337,4 M€ en
 Les restes à payer au 31 décembre 2021 s’élèvent au final à 300,4 M€ après travaux de fin de gestion, soit une baisse de 89,3 M€ entre 2020 et 2021.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLR 2021 -->
 
 Fin 2021, le solde des restes à payer est très inférieur à la prévision du projet annuel de performances pour 2021 (400 M€) et pour 2022 (360 M€). Cette dernière reposait, comme les années précédentes, sur l’hypothèse d’un rythme de consommation des AE et CP proche de celui observé, en moyenne, par le passé, ce que les opérations financées rendent en réalité très incertain. En effet, les rythmes d’apurement des restes à payer sont différents entre les dépenses réalisées par des BOP ministériels et celles réalisées par les BOP régionaux et selon qu’elles concernent des projets immobiliers ou des opérations d’entretien à la charge du propriétaire. Il avait donc été nécessaire de recourir dans les PAP à des moyennes des clés d’écoulement des CP des années précédentes.
 
@@ -1164,7 +1130,6 @@ Sur la même période, quatre BOP centraux (ministère des armées, ministère d
 Il est estimé que 225,5 M€ de CP (cellule P5) seront nécessaires en 2022 pour garantir le paiement des engagements non couverts au 31/12/2021. Mathématiquement, l’estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 s’élève à 74,9 M€ (cellule P6).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 43 -->
 
 ### Justification par action
 
@@ -1206,7 +1171,6 @@ Au cours de l’année 2021, le ministère de l’Europe et des affaires étrang
 En région, l’Île-de-France a présenté sur cette action la consommation de crédits la plus importante (7,3  M€ en AE et 8,4 M€ en CP), suivie par la Région Haut-de-France (2,4 M€ en AE et 2,5 M€ en CP).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLR 2021 -->
 
 Hormis ces exemples de financement, les opérations immobilières structurantes étant financées en tout ou partie par les produits de cessions encaissés, le montant d’AE engagées suit la tendance des encaissements de recettes de cessions, qui stagne depuis trois ans.
 
@@ -1248,7 +1212,6 @@ Elles concernent principalement :
 - des dépenses de prestations intellectuelles (études, assistance à la maîtrise d'ouvrage, etc.), de frais divers (publication, etc.) relatives à des opérations lorsqu’elles ne peuvent être rattachées à des acquisitions, constructions ou travaux structurants.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 45 -->
 
 Les dépenses d’opérations financières constatées en titre 7 plus particulièrement sur la ligne «  dotations en fonds propres » (2,7 M€ en AE et 3,3 M€ en CP) représentent plus marginalement 1,9 % en AE et 1,5 % en CP des dépenses de l'action 11. Elles ont concerné des dotations en fonds propres au profit d’opérateurs listés dans le tableau situé après le descriptif des actions.
 
@@ -1284,7 +1247,6 @@ La consommation sur cette action seule est en retrait par rapport à la LFI 2021
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLR 2021 -->
 
 La loi impose à l’État, comme à tout propriétaire, que les bâtiments occupés par ses services fassent régulièrement l’objet de contrôles et de diagnostics techniques afin de s’assurer du bon fonctionnement des installations et de leur conformité aux normes et réglementations.
 
@@ -1324,7 +1286,6 @@ Les dépenses de l’action 13 sont constituées très majoritairement de contr
 Les dépenses d’investissement représentent 6,7 % des dépenses de l'action 13. Relèvent principalement de l’investissement, les dépenses de maintenance corrective à la charge du propriétaire qui assurent la remise en état ou en fonction d’un composant ou d’un équipement suite à des défaillances ou détériorations constatées.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 47 -->
 
 Les dépenses d’opérations financières constatées en titre 7 plus particulièrement sur la ligne «  dotations en fonds propres » représentent moins de 1 % des dépenses de l'action 13.
 
@@ -1366,7 +1327,6 @@ Les dépenses de gros entretien renouvellement (GER), sur l’action 14, sont en
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLR 2021 -->
 
 Les dépenses de fonctionnement (titre 3) se révèlent majoritaires sur cette action et représentent 52 % en AE et 43,7 % en CP des dépenses de l'action 14.
 
@@ -1381,7 +1341,6 @@ Il s’agit d’un préfinancement correspondant à la prochaine cession, valori
 Les dépenses constatées en titre 7, et plus particulièrement sur la ligne «  dotations en fonds propres » ont concerné des dotations en fonds propres au profit d’établissements publics et opérateurs listés infra.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 49 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

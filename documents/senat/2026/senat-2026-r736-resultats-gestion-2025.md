@@ -58,7 +58,6 @@ Assemblée nationale (17ème législ.) : 2694, 2847 et T.A. 306
 Sénat : 726 (2025-2026)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -79,7 +78,6 @@ Sénat : 726 (2025-2026)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - III. LES OBSERVATIONS SUR LES PROGRAMMES « RECHERCHE » (M. JEAN-FRANÇOIS RAPIN, RAPPORTEUR SPÉCIAL) — p. 28
@@ -89,7 +87,6 @@ Sénat : 726 (2025-2026)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # LES PRINCIPALES OBSERVATIONS
 
@@ -108,7 +105,6 @@ Sénat : 726 (2025-2026)
 - la première étape de la réforme a permis de diminuer le montant de la sous-consommation des bourses sur critères sociaux. Néanmoins, la deuxième étape de la réforme a déjà été repoussée une première fois, alors que le nombre et la part de boursiers continuent de diminuer, ce qui est regrettable.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 \4. Concernant les programmes « Recherche » (M. Jean-François Rapin) :
 
@@ -117,7 +113,6 @@ Sénat : 726 (2025-2026)
 - en contradiction avec la volonté affichée par le Gouvernement de relancer la politique spatiale française, la cible de la LPR a été sous-exécutée à hauteur de 271 millions d’euros en CP en 2025 pour le programme 193, soit 14 % de la cible initiale. Le rapporteur spécial souligne que ce sous-financement fragilise la crédibilité de la stratégie nationale spatiale adoptée en novembre 2025 sans qu’aucune trajectoire financière sous-jacente n’ait été formalisée par le Gouvernement à ce jour.
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 ## I. L’EXERCICE 2025 CONFIRME LE RECUL DES CRÉDITS EXÉCUTÉS
 
@@ -144,7 +139,6 @@ Alors que l’exercice 2024 avait constitué la première année de recul dans l
 [^1]: 1 Loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 <!-- tableau id=p008-t137 pages=8 -->
 - **Titre** : Exécution des crédits de la mission
@@ -183,7 +177,6 @@ Le recul des crédits de paiement exécutés sur le périmètre de la mission en
 [^1]: 1 Décret n° 2025-374 du 25 avril 2025 portant annulation de crédits.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Évolution des crédits exécutés sur le périmètre de la mission depuis 2020
 
@@ -194,7 +187,6 @@ Source : commission des finances d’après la documentation budgétaire
 Tous les programmes n’ont cependant pas été affectés de la même manière. Le recul des crédits de paiement exécutés, qui correspond à une réduction de 399 millions d’euros à l’échelle de la mission, correspond à une compensation entre une baisse significative de plus de 20 % des crédits de paiement (CP) des programmes 190 et 192, qui n’a pas été entièrement compensée par la hausse contenue ou par la stabilisation des crédits des autres programmes de la mission.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Décomposition par programme de l’évolution du montant
 
@@ -211,7 +203,6 @@ Ainsi, alors que la loi de programmation avait été respectée pour ses trois p
 [^1]: 1 Loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 Cibles fixées par la LPR en 2025 au regard des crédits exécutés
 
@@ -226,7 +217,6 @@ La sous-exécution de la LPR pour les programmes 172 et 193 pendant deux exercic
 [^1]: 1 Loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Marches annuelles d’augmentation des crédits prévues par la LPR
 
@@ -247,7 +237,6 @@ Près de 263 millions d’euros été annulés en gestion sur le total de la mis
 Source : commission des finances d’après les documents budgétaires
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 Le décret d’annulation de 25 avril 20251 a impacté la mission en annulant 493 millions d’euros en AE et 387 millions d’euros en CP, soit respectivement 1,6 % et 1,3 % du montant total prévu en LFI 2025. L’ensemble des programmes de la mission, à l’exception des programmes 231 « Vie étudiante », 193 « Recherche spatiale » et 191 « Recherche duale (civile et militaire) » ont été touchés, quoi qu’à des échelles différentes.
 
@@ -266,7 +255,6 @@ La loi2 de finances de fin de gestion a quant à elle entrainé l’annulation d
 [^1]: 1 Décret n° 2025-374 du 25 avril 2025 portant annulation de crédits. 2 Loi n° 2025-1173 du 8 décembre 2025 de finances de fin de gestion pour 2025.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 Ventilation des annulations et ouvertures intervenues en loi de finances
 
@@ -281,7 +269,6 @@ Au global, le programme 172 « Recherches scientifiques et technologiques plurid
 [^1]: 1 Amendement II-2195, déposé par le Gouvernement au Sénat le 19 janvier 2025, sur le projet de loi de finances pour 2025. 2 Se référer au III.A pour une analyse des conséquences de ces annulations sur les dépenses des programmes.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 Impact des mouvements de gestion sur les programmes de la mission
 
@@ -290,7 +277,6 @@ Impact des mouvements de gestion sur les programmes de la mission
 Source : commission des finances d’après les documents budgétaires
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 ## II. LES OBSERVATIONS SUR LES PROGRAMMES « ENSEIGNEMENT
 
@@ -309,7 +295,6 @@ Après quelques années de hausse régulière des crédits dédiés à l’ensei
 Toutefois, en 6 ans, entre 2020 et 2025, les crédits exécutés des programmes « Enseignement supérieur » ont augmenté de 1,8 milliard d’euros en AE et en CP, soit une progression de 11 %.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 Évolution depuis 2020 du total des crédits des programmes relatifs
 
@@ -334,7 +319,6 @@ Source : commission des finances
 Dans l’ensemble, les programmes ont peu évolué en gestion par rapport aux crédits ouverts. Ainsi, seuls 0,4 % des crédits du programme 150 ont été annulés par le décret d’avril 2025, et aucun sur le programme 231.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 La loi de finances de fin de gestion a annulé 67,3 millions d’euros en AE et 66 millions d’euros en CP supplémentaires sur le programme 150. Le programme 231 a perdu 35,6 millions d’euros en AE et 33,9 millions d’euros en CP.
 
@@ -367,7 +351,6 @@ Exécution des crédits du programme 150
 Source : commission des finances d’après les documents budgétaires
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 ## 1. Une faible hausse des crédits de la mission liée partiellement au relèvement du taux du CAS « Pensions »
 
@@ -384,7 +367,6 @@ Source : commission des finances d’après les documents budgétaires
 En excluant les dépenses liées aux projets immobiliers, la hausse modérée des crédits de la mission est liée aux actions 1 « Formation initiale et continue du baccalauréat à la licence » et 2 « Formation initiale et continue de niveau master ». Celles-ci portent notamment la compensation aux universités de l’augmentation de 4 points du taux du compte d’affectation spéciale « Pensions », de respectivement 76,6 millions d’euros et 40,3 millions d’euros. L’action 15 « Pilotage et support du programme » a également porté une hausse de 22,2 millions d’euros. En effet, la commission mixte paritaire en janvier 2025 avait relevé le niveau des crédits du programme 150 afin d’assurer une compensation intégrale de la hausse du CAS « Pensions », soit 200 millions d’euros. Au global, seuls 139,1 millions d’euros ont véritablement compensé la hausse du taux du CAS « Pensions » aux universités.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 ## 2. Des moyens conséquents mais inférieurs à la prévision au titre de la loi de programmation
 
@@ -401,7 +383,6 @@ sur la période 2021-2025
 Source : commission des finances d’après les documents budgétaires
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 ## 3. Un financement des universités à revoir
 
@@ -422,7 +403,6 @@ Source : commission des finances d’après les documents budgétaires
 [^1]: 1 Loi n° 2007-1199 du 10 août 2007.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Ainsi, en 2025, la trésorerie des universités a diminué de 387 millions d’euros par rapport à 2024, soit 9,2 %, témoignant des difficultés de financement des universités.
 
@@ -445,7 +425,6 @@ D’une part, la part libre d’emploi de la SCSP est le plus souvent réduite, 
 [^1]: 1 Décret n° 2026-385 du 19 mai 2026 relatif aux modalités d’exonération des droits d’inscription des étudiants étrangers suivant une formation dans les établissements publics d’enseignement supérieur relevant du ministre chargé de l’enseignement supérieur. 2 Améliorer la performance de l’enseignement supérieur : un contrat qui reste à honorer, rapport fait par Mme Vanina Paoli-Gagin au nom de la commission des finances, juin 2025.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 D’autre part, les COMP actuels ont déjà permis de contractualiser sur des projets financés par de la SCSP (notamment sur le volet formation), d’autant plus que les financements des COMP ont été intégrés aux SCSP des établissements des vagues 1 et 2.
 
@@ -470,7 +449,6 @@ Jusqu’à plus de la moitié des étudiants en section de technicien supérieur
 [^1]: 1 Analyse de l’exécution budgétaire 2025 sur la mission « Recherche et enseignement supérieur », Cour des comptes, avril 2026. 2 Note flash du SIES n° 23 de septembre 2025, Les boursiers sur critères sociaux en 2024-2025.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Évolution du nombre d’étudiants boursiers depuis 2012
 
@@ -485,7 +463,6 @@ Le Gouvernement avait en effet annoncé le lancement d’une réforme des bourse
 En outre, le montant des bourses a été augmenté de 37 euros par mois pour l’ensemble des échelons, correspondant à une augmentation des montants de bourses de 34 % pour le premier échelon et de 6 % pour l’échelon le plus élevé. Concernant certains publics spécifiques, 30 euros supplémentaires sont attribués aux étudiants qui suivent leurs études dans les territoires ultramarins. Les étudiants en situation de handicap et les étudiants aidants de parents en situation de handicap bénéficient de 4 points de charge supplémentaires.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 <!-- tableau id=p025-t208 pages=25 -->
 - **Titre** : Répartition par échelon des bourses sur critères sociaux en 2025
@@ -516,7 +493,6 @@ Les établissements du réseau des œuvres universitaires font face à une hauss
 Plus particulièrement, les dernières années ont été caractérisée par la hausse du coût des denrées alimentaires, entraînant un double-mouvement : d’une part, la hausse du nombre de repas distribués et d’autre part, le renchérissement du coût du repas pour les Crous.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 S’agissant du premier aspect, le Crous met en avant une « hyperpression » des usagers, le nombre de repas servis ayant augmenté de 1,5 % entre 2024 et 2025. Avec plus de 44,2 millions de repas servis dans les restaurants universitaires des Crous en 2025, la fréquentation est en augmentation (+ 0,6 millions de repas) par rapport à 2024. Les repas à 1 euro représentent 51 % des repas servis.
 
@@ -535,14 +511,12 @@ Pour faire face au besoin de financement en fin de gestion, un complément de SC
 Une telle situation est vouée à s’aggraver, au vu de la généralisation des repas à 1 euro prévue en LFI 2026 et mise en œuvre depuis lors. Celle-ci est sans doute difficilement absorbable pour les CROUS du fait de l’afflux de repas qui en résulte. Or, le coût des repas pris par un étudiant est d’après le CNOUS de 1 500 euros par an en moyenne, mais ce chiffre ne doit pas dissimuler des « coûts cachés » très importants en amont : le montant par étudiant des investissements nécessaires à la construction et l’entretien des restaurants universitaires s’élève à 14 000 euros par an. En conséquence, l’universalisation du repas à un euro nécessite un renforcement conséquent du budget pour un montant bien supérieur au seul coût des repas.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Par ailleurs, sur le plan des principes, la généralisation du repas à un euro pourrait surtout s’assimiler à un effet d’aubaine pour les étudiants les plus aisés et avoir des conséquences en retour sur la qualité de service aux étudiants les plus précaires.
 
 En tout état de cause, une révision du mode de financement du réseau des œuvres universitaires et scolaires serait bienvenue, en vue de la signature du futur contrat d’objectif et de performance avec le CNOUS.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 ## III. LES OBSERVATIONS SUR LES PROGRAMMES « RECHERCHE »
 
@@ -567,7 +541,6 @@ En premier lieu, le programme 172 a connu une première réduction de ses crédi
 [^1]: 1 Décret n° 2025-374 du 25 avril 2025 portant annulation de crédits.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Ce décret d’annulation a eu un effet perturbateur sur l’exécution des crédits du programme, dès lors qu’une réserve de précaution a été reconstituée par deux mesures de surgel des crédits du programme à hauteur de 10 millions d’euros en avril puis de 40 millions d’euros en septembre.
 
@@ -582,7 +555,6 @@ Source : commission des finances, d’après la documentation budgétaire
 L’ampleur des mouvements de crédits en cours d’exercice, qui ont représenté en 2025 un montant total de 260 millions d’euros de crédits de paiement (CP) annulés sur le périmètre du programme 172 soit 3,2 % des crédits ouverts dans le cadre de la loi de finances initiale, souligne l’écart entre la trajectoire présentée au Parlement dans le cadre du projet de loi de finances et la trajectoire effective d’exécution des crédits du programme. Le rapporteur spécial relève à cet égard qu’il est regrettable que les conséquences des annulations décidées par le Gouvernement en cours de gestion ne fasse pas l’objet d’une communication transparente vis-à-vis des assemblées parlementaires en général, et des commissions des finances en particulier.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Si le montant des crédits annulés en cours d’exercice est en recul par rapport à l’exercice 2024, qui a été marqué par une gestion particulièrement cavalière du Gouvernement au regard de l’autorisation parlementaire, il n’en reste pas moins que le volume de crédits annulés est en augmentation de 25 % par rapport à l’exercice 2023 et qu’il reste largement supérieur, à hauteur de 14 millions d’euros, à la moyenne des volumes annuels d’annulation de crédits pendant la période 2021-2025.
 
@@ -599,7 +571,6 @@ Source : commission des finances
 [^1]: 1 Loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 B. LES PROGRAMMES DANS LE PÉRIMÈTRE DES MINISTÈRES ÉCONOMIQUES ET FINANCIERS ONT CONNU UN RALENTISSEMENT DE LEURS DÉPENSES EN 2025 SOUS L’EFFET DE LA RÉGULATION INFRA-ANNUELLE DES DÉPENSES DANS LE DOMAINE SPATIALE ET DE L’ABSENCE DE BUDGÉTISATION DU DISPOSITIF JEI
 
@@ -616,7 +587,6 @@ La LPR du 24 décembre 20201 inclut dans son périmètre le programme 193 avec u
 [^1]: 1 Loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Exécution de la LPR sur le programme 193 pour l’exercice 2025
 
@@ -633,7 +603,6 @@ Le non-respect persistant des cibles fixées par la LPR dans le domaine spatial 
 Premièrement, les annulations de crédits décidés en cours d’exercice ont porté en priorité sur la contribution française à l’Esa, ce qui a pour conséquence de réduire la trésorerie disponible de la France auprès de cette organisation et donc de reporter à plus tard les versements qui n’ont pas été réalisés en 2025. Ces annulations ont donc eu pour effet mécanique d’affaiblir la marge de manœuvre de la France dans le cadre de sa souscription triennale au programme de l’Esa lors de la conférence ministérielle de Brême en novembre 2025 à l’occasion de laquelle la France a souscrit un montant pluriannuel de 3,7 milliards d’euros, soit 27 % de moins que la souscription de l’Allemagne qui atteint 5,1 milliards d’euros.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Deuxièmement, le rapporteur remarque que les orientations fixées par la stratégie nationale spatiale de novembre 2025 ne sont appuyées sur aucune trajectoire budgétaire sous-jacente. Il existe par conséquent un risque important que les objectifs de la stratégie nationale spatiale ne puissent être atteints si le Gouvernement se borne à stabiliser les crédits dédiés à la politique spatiale en contradiction avec la volonté affichée à l’occasion de la LPR et réaffirmée depuis d’engager une dynamique de hausse du financement de la politique spatiale française.
 
@@ -650,7 +619,6 @@ Le rapporteur relève que pour l’exercice 2025, le versement par l’État à 
 Par conséquent, l’exercice 2025 s’est traduit par la constitution d’une dette de l’État vis-à-vis de l’Acoss dont le montant prévisionnel est de 200 millions d’euros et qui devra être apurée au cours des exercices à venir.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Coût des exonérations sociales des bénéficiaires du dispositif JEI
 
@@ -667,7 +635,6 @@ Le programme 142 « Enseignement supérieur et recherche agricole » est géré 
 Le programme 190 « Recherche dans les domaines de l’énergie du développement et de la mobilité durables » a bénéficié de 1 409 millions d’euros de crédits ouverts en CP par la loi de finances initiale pour 2025. Le montant final des crédits consommés en 2025 s’élève à 1 614 millions d’euros en CP, soit une sur-exécution de 205 millions d’euros. Cette sur-exécution s’explique par un financement additionnel au profit du programme par l’ouverture de 226 millions d’euros de crédits en CP par décret de transfert depuis la mission « Plan de relance » en cours d’année, ce qui correspond au circuit de financement du plan de soutien à la filière aéronautique par le plan
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 France Relance. Ce financement additionnel transféré depuis la mission « Plan de relance » a plus que compensé l’annulation de 21 millions d’euros sur le périmètre du programme par le décret d’annulation du 25 avril 20251.
 

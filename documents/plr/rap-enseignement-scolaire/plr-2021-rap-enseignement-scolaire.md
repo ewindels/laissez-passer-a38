@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -229,7 +228,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Enseignement scolaire
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Enseignement scolaire Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -254,7 +252,6 @@ La loi pour une École de la confiance a été publiée au Journal Officiel le 2
 L'année 2021 marque l’aboutissement de la mise en place des réformes pédagogiques engagées depuis le début du quinquennat, dont le point d'orgue est la mise en œuvre du nouveau baccalauréat 2021, mais aussi le début de leur évaluation, les résultats devenant significatifs quatre années après la mise en œuvre des premières mesures à la rentrée 2017. L'ensemble des mesures et leviers de progrès associés témoignent de la volonté du Gouvernement, non seulement d'assurer l'instruction et la formation de tous les élèves, mais aussi d'assurer le renouvellement du vivier d'enseignants sur le long terme, de permettre la réussite de chaque élève grâce à la culture de l’évaluation, le renouveau pédagogique par la contribution de la science, la comparaison internationale, les expérimentations et la formation initiale et continue des professeurs. Dans cette optique, l’enrichissement des enseignements au collège, la plus grande liberté donnée aux équipes éducatives pour construire des projets d’établissement au plus près des réalités du terrain et du profil des élèves, l’adaptation des organisations scolaires qui englobe la maternelle ont été et demeurent des leviers déterminants.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Enseignement scolaire Mission 11 -->
 
 L'École doit permettre à chaque élève de s’accomplir. La portée du tout premier objectif de la mission, conduire 100  % des élèves à la réussite dans le premier degré, conditionne l’atteinte de tous les objectifs suivants, qui recouvrent l'ensemble de la scolarité des élèves de la maternelle jusqu’à leur poursuite d’études dans l’enseignement supérieur ou leur insertion professionnelle.
 
@@ -273,7 +270,6 @@ Plusieurs mesures sont maintenant déployées : le dédoublement des classes de 
 Le dispositif « Devoirs faits » proposé au collège ainsi que dans les écoles des académies d’outre-mer depuis la rentrée 2019 a été renforcé, notamment pour pallier les difficultés rencontrées par les élèves du fait de la crise sanitaire. Il répond à l’enjeu de réduction des inégalités d’accès aux savoirs et de réussite de tous les élèves. Encadrés par des professeurs et des intervenants en dehors des heures de classe, les collégiens volontaires peuvent ainsi bénéficier gratuitement d’un temps de travail personnel accompagné, au sein de leur établissement, pour effectuer leurs devoirs, réviser et conforter leurs acquis, et progresser en autonomie. Enfin, les évaluations repères de début de CP et CE1 sont poursuivies et améliorées afin de faciliter le diagnostic des besoins pour une meilleure personnalisation des enseignements.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Enseignement scolaire Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### Garantir l'accueil de tous les élèves
 
@@ -294,7 +290,6 @@ L’organisation en PIAL de proximité, construit autour d’un secteur de coll�
 La création d'ULIS (unité localisée pour l'inclusion scolaire) se poursuit. Par ailleurs, la stratégie nationale 2018-2022 pour l'autisme vise à prendre en compte les besoins spécifiques des élèves et de leurs familles pour un accompagnement efficace. Les cinq engagements phares de cette stratégie sont maintenus pour assurer une scolarisation effective des enfants et des jeunes autistes de la maternelle au lycée. Lors de la Conférence nationale du handicap qui s’est tenue le 11 février 2020, l’engagement a été pris de réaliser d’ici 2022 "un effort supplémentaire de 45 unités d’enseignement autisme en école élémentaire" (UEEA) qui viendront renforcer l’offre de scolarisation en s’ajoutant aux mesures déjà prévues dans la stratégie nationale. À la rentrée 2021, 89 unités d’enseignement pour les élèves porteurs de troubles du spectre de l’autisme ont été créées.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Enseignement scolaire Mission 13 -->
 
 La diversification des modes de scolarisation des élèves en situation de handicap est également assurée par la création de nouvelles unités d’enseignement externalisées des établissements médico-sociaux dans l’école.
 
@@ -315,7 +310,6 @@ Accompagner et préparer les élèves vers leur avenir constitue le troisième o
 Les transformations du baccalauréat et du lycée concourent directement à cet objectif. Responsabilisés, dès la classe de première, par le choix de leur parcours personnalisé au travers du choix des spécialités, les élèves sont également mieux informés et orientés, grâce au suivi dont ils bénéficient et à la mise en place des actions d’orientation du parcours Avenir qui favorise un dialogue régulier entre les élèves, les parents, les professeurs les conseillers principaux d'éducation, la direction des établissements et les psychologues de l'Éducation nationale. Le parcours Avenir s'intègre dans l'accompagnement au choix de l'orientation au collège et au lycée et s'inscrit dans un horaire dédié, progressif tout au long de la scolarité. Les élèves peuvent ainsi construire une véritable compétence à s'orienter et développer un esprit d’initiative, au contact d’acteurs leur présentant différentes perspectives universitaires et professionnelles, pour préparer les choix de parcours et à terme l'entrée dans l'enseignement supérieur. De plus, l’intervention depuis la fin 2017 d’un second professeur principal, mieux formé aux enjeux de l'orientation des élèves, est pérennisée dans toutes les classes de terminale. Les élèves sont accompagnés selon les horaires prévus dans le cadre des marges d'autonomie des établissements (groupes à effectifs réduits, pédagogie différenciée, formation en ligne ouverte à tous, etc.).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Enseignement scolaire Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Pour renforcer et actualiser leurs connaissances du monde de l'entreprise, les élèves bénéficient des liens privilégiés, établis par le Ministère de l'Éducation nationale, de la Jeunesse et des Sports avec le monde économique, pour rapprocher l'École du monde professionnel et favoriser ainsi l'orientation et l'insertion sociale et professionnelle des jeunes. Les conventions signées avec les partenaires du monde professionnel formalisent des engagements réciproques entre le ministère et différents acteurs économiques.
 
@@ -332,7 +326,6 @@ Enfin, garantir un accès personnalisé à l’enseignement supérieur pour tous
 Ainsi, avec Parcoursup, le ministère de l'Enseignement supérieur, de la Recherche et de l'Innovation a engagé une profonde transformation de l’accès à l’enseignement supérieur pour lutter contre l’échec dans le premier cycle de l’enseignement supérieur. Le nouveau dispositif d'orientation a permis de : supprimer le tirage au sort pour l'accès à l'enseignement supérieur ; rendre aux candidats la liberté de formuler librement leurs vœux afin d’accéder aux formations de leur choix et leur donner le dernier mot ; lutter contre les inégalités d’accès à l’information et lever les freins à la démocratisation de l’accès à l’enseignement supérieur ; favoriser la mobilité géographique des étudiants, en particulier des plus modestes ; développer la personnalisation des parcours et accompagner la réussite des étudiants, en créant des parcours adaptés à ceux qui ne disposent pas de tous les atouts pour réussir.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Enseignement scolaire Mission 15 -->
 
 ##### Renforcer l’éducation artistique et culturelle
 
@@ -355,7 +348,6 @@ En complément de ces actions sur le temps scolaire, le « Plan mercredi » mis 
 La crise que nous traversons a conduit à penser l’après, l’école de demain. Il s’agit de dépasser les difficultés, pour franchir une étape nouvelle dans les améliorations que nous souhaitons pour notre système éducatif. Cette volonté se traduit immédiatement par un temps d’accompagnement, mais aussi de transformation, que le Plan de relance rend possible par un investissement massif de moyens, concentrés sur deux années. Elle nécessite également de rassembler et de faire aboutir toutes les réflexions engagées, par des concertations larges, autour de chantiers déjà initiés qui ont désormais pris une dimension nouvelle. Deux événements, les États généraux du numérique pour l’Éducation en novembre 2020, ainsi qu’un Grenelle de l’éducation, par la feuille de route qui en résulte, constituent de puissants leviers d’amélioration des conditions d’exercice de ses professeurs et de transformation de notre système éducatif. Ils ont rythmé les travaux du ministère tout au long de l’année 2021.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Enseignement scolaire Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### L’Éducation au cœur de la relance de notre pays
 
@@ -384,7 +376,6 @@ Le Grenelle de l’éducation qui doit se saisir de l’ensemble de ces question
 Le budget 2021 s’est donné les moyens d’engager, sur le plan matériel, le premier volet de cette ambition, qui ne saurait toutefois se limiter à cette seule dimension. Le budget 2021 a prévu ainsi un effort significatif de l’État en faveur des personnels de l’Éducation nationale, afin de reconnaître leurs missions et de renforcer l’attractivité des métiers de l’enseignement. Les revalorisations engagées en 2021 se sont élevées à 420 M€ (sans compter 26 M€ pour la poursuite de la mise en œuvre du PPCR). Leurs effets se poursuivront sur l'année 2022 pour 144  M€, soit une augmentation totale de 564 M€ au titre de l'année 2021, ce qui est conforme à la budgétisation et aux annonces sur l’impact du Grenelle au bénéfice des agents.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Enseignement scolaire Mission 17 -->
 
 Mise en œuvre depuis la rentrée scolaire 2018, la revalorisation progressive de la rémunération des personnels exerçant dans les écoles et établissements de réseaux d’éducation prioritaire renforcés (REP+) a été poursuivie en 2019 et s’achève, avec une dernière tranche attribuée en partie en fonction de l’engagement professionnel collectif des équipes.
 
@@ -407,7 +398,6 @@ Le numérique représente assurément un levier de transformation puissant pour 
 Le développement et l’usage du numérique dans tous les établissements scolaires permet d’enrichir et de varier les méthodes d’apprentissage pour répondre aux besoins de chaque élève tout en favorisant son autonomie. Ils reposent sur un principe de discernement et contribuent à la modernisation du système éducatif en permettant aux élèves de se familiariser avec des outils qui tiennent une place fondamentale dans notre tissu économique. C'est pourquoi une évaluation régulière des compétences numériques des élèves figure dans les livrets scolaires de la scolarité obligatoire à l’école, au collège et dans les bulletins au lycée. En outre, l’établissement scolaire délivre une certification du niveau de maîtrise des compétences numériques pour les élèves du cycle 4 des collèges et du cycle terminal des lycées.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Enseignement scolaire Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 La plate-forme d'évaluation et de certification en ligne des compétences numériques (Pix) est généralisée et prépare les élèves concernés à la certification obligatoire qui est intervenue dès l'année scolaire 2020-2021. Avec une première campagne de positionnement pour tous les élèves à partir de la cinquième, l'introduction d'une certification des compétences numériques, obligatoire pour les élèves de troisième et de terminale, et un accompagnement pédagogique innovant pour les professeurs au travers de la plateforme Pix Orga, le système éducatif se dote d'un ensemble cohérent d'outils de formation au numérique et d'évaluation des compétences indispensables à acquérir et à enseigner.
 
@@ -428,7 +418,6 @@ Ces conclusions, qui contribuent à la redéfinition de la stratégie numérique
 Les établissements scolaires doivent être des lieux d’épanouissement, de construction de la citoyenneté et d’apprentissage du respect d'autrui. Tous les acteurs sont mobilisés pour transmettre les valeurs de la République en lien avec le premier objectif du programme « Vie de l’élève » : « Faire respecter l'école, améliorer le climat scolaire et favoriser l'apprentissage de la responsabilité et de la citoyenneté ». De l’école élémentaire à la classe de terminale, l'école se mobilise avec ses partenaires pour la transmission des valeurs républicaines, laïcité, citoyenneté, culture de l’engagement et lutte contre toutes les formes de discrimination pour construire le parcours citoyenneté.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Enseignement scolaire Mission 19 -->
 
 Le plan national de formation aux « Valeurs de la République et laïcité », doit permettre de mobiliser les personnels et partenaires de l’éducation pour répondre aux problématiques liées à la recherche de la cohésion sociale nécessaire à la construction d’une société moderne et apaisée. Il permet aux professionnels et aux bénévoles de maîtriser le principe de laïcité, de mieux comprendre comment l’appliquer et l’expliquer, et ainsi contribuer à promouvoir la vie dans une société respectueuse de tous grâce au partage des valeurs de la République au quotidien.
 
@@ -449,7 +438,6 @@ Le budget 2021 a permis de concrétiser des mesures significatives, décidées d
 ##### Les revalorisations engagées en 2021 se sont élevées à 420 M€ (sans compter 26 M€ pour la poursuite de la mise en œuvre de PPCR). Leurs effets se poursuivront sur l'année 2022 pour 144 M€, soit une augmentation totale de 564 M€
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Enseignement scolaire Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 au titre de l'année 2021, ce qui est conforme à la budgétisation et aux annonces sur l’impact du Grenelle au bénéfice des agents. Ces revalorisations se poursuivront en 2022 avec 600 M€ supplémentaires.
 
@@ -472,7 +460,6 @@ Ces revalorisations ont notamment permis le déploiement de la prime Grenelle d'
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Enseignement scolaire Mission 21 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -512,7 +499,6 @@ L’indicateur relatif à l’évaluation de CE2 a été renseigné au RAP 2017 
 Les échantillons nationaux permettent de rendre les intervalles de confiance négligeables.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Enseignement scolaire Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### Indicateur 1.2 : Proportion d'élèves maîtrisant, à chaque fin de cycle d'enseignement, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (champ enseignement privé)
 
@@ -548,7 +534,6 @@ Entre 2018 et 2021, au niveau global les réalisations de l'enseignement public 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Enseignement scolaire Mission 23 -->
 
 Commentaires techniques
 
@@ -610,7 +595,6 @@ La population par âge est issue des estimations publiées chaque année par l�
 Cet indicateur mesure le taux d’accès d’une population théorique. Il ne s’agit pas du taux d’accès d’une génération réelle, qui ne peut être calculé que lorsque celle-ci a atteint 30 ans. En particulier, si les taux de redoublement évoluent et si les taux de réussite se modifient fortement, ce taux conjoncturel est déformé par rapport au taux d’accès réel d’une génération.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Enseignement scolaire Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Il est important d’éviter la confusion entre la notion de taux d’accès au baccalauréat, c’est-à-dire la proportion de bacheliers dans une génération (80  % en juin 2019) et les notions de :
 
@@ -652,7 +636,6 @@ Commentaires techniques
 Source des données  : MENJS– DEPP, à partir de l’enquête emploi en continu, réalisée par l’INSEE et de l’enquête EU-SILC de l’Union européenne pour les autres pays (European Union Statistics on Income and Living Conditions)
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Enseignement scolaire Mission 25 -->
 
 Mode de calcul :
 
@@ -675,7 +658,6 @@ Le nombre total de candidats présents à la session 2021 diminue de 13 000 (- 1
 Dans le contexte d’une année scolaire 2020-2021 perturbée par la crise sanitaire, les modalités d’organisation du baccalauréat ont été partiellement modifiées pour la session 2021. Mais contrairement à la session 2020, il n’a pas été nécessaire d’annuler l’ensemble des épreuves du premier groupe. 732 800 candidats, y compris des formations agricoles, se sont présentés à la session de juin 2021 du baccalauréat. 687 200 ont été reçus. Le taux de réussite global atteint 93,8 %. Il est en baisse de 1,9 point par rapport à 2020 (95,7 %), tout en restant supérieur à celui de 2019 (88,1 %). Depuis 2014, il oscillait autour de 88 %.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Enseignement scolaire Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Les réalisations 2019 peuvent être considérées comme valeurs de référence et comparables aux valeurs 2021 car les modalités de passation en 2019, bien que différentes de celles de 2021, correspondent à des conditions normales pour lesquelles les candidats sont préparés. En 2021, les candidats ont été préparés au format rénové du Baccalauréat. Pour l’heure, on ne considère pas qu’il y a rupture de série entre les sessions 2019 et 2021.
 
@@ -702,7 +684,6 @@ L’abandon scolaire est un facteur important d’exclusion sociale et professio
 Le premier objectif a été dépassé en France, mais le cadre stratégique Éducation et formation 2020 étant arrivé à son terme, l’Union européenne s’est fixé, au début de l’année 2021, de nouveaux objectifs à l’horizon 2030.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Enseignement scolaire Mission 27 -->
 
 En comparaison avec les résultats des pays de l’Union, la France présente moins de sorties précoces et un accès plus élevé à des diplômes du supérieur depuis plusieurs années.
 
@@ -757,7 +738,6 @@ Les « doubles inscriptions CPGE – université » concernent les bacheliers 
 Les remontées des effectifs d’étudiants dans l'enseignement supérieur sont réalisées à partir d’une dizaine d’enquêtes qui se déroulent en avril N+1. La synthèse de toutes les données recueillies concernant l’année scolaire N/N+1 (pour les élèves qui ont obtenu leur bac l’année N) est effectuée en juin N+1. C’est à partir de cette synthèse que l’on calcule le taux de poursuite des bacheliers dans l’enseignement supérieur, disponible en juin N+1.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Enseignement scolaire Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 - Proportion d’élèves de familles appartenant aux PCS défavorisées parmi les élèves de CPGE
 
@@ -774,7 +754,6 @@ Mode de calcul  : il s’agit de la proportion d’étudiants en classes prépa
 La proportion d'élèves de familles de PCS défavorisées qui poursuivent des études supérieures en CPGE a baissé de 0,5 point entre 2020 et 2021 sans retrouver sa valeur 2019. Aussi, les écarts à la prévision 2021 justifient le renforcement des politiques en faveur de l'égalité des chances, notamment l'extension du déploiement des cordées de la réussite, y compris en milieu rural avec augmentation du nombre de CPGE tête de cordée.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Enseignement scolaire Mission 29 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -832,10 +811,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Enseignement scolaire Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Enseignement scolaire Mission 31 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -967,10 +944,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Enseignement scolaire Mission 33 -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Enseignement scolaire Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -1066,7 +1041,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Enseignement scolaire Mission 35 -->
 
 <!-- p. 37 -->
 
@@ -1075,7 +1049,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 140 : Enseignement scolaire public du premier degré
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Enseignement scolaire public du premier degré Programme n° 140 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1098,7 +1071,6 @@ La maîtrise des connaissances et compétences revêt une importance toute parti
 Pour la rentrée 2021, la priorité a donc porté sur la consolidation des apprentissages des élèves, ce qui implique d’identifier leurs besoins et d’y apporter une réponse personnalisée. À cet effet, les évaluations repères de CP et de CE1 en français et en mathématiques, mises en place depuis la rentrée 2018, permettent aux enseignants d’identifier les élèves qui arriveraient en CP sans maîtriser les prérequis nécessaires à une entrée réussie dans la lecture et la numération ou en CE1 sans maîtrise suffisante de la lecture, de l’écriture ou des éléments fondamentaux de mathématiques. Par ailleurs, des outils de positionnement pour toutes les classes du CP au CM2 sont mis à la disposition des professeurs afin de s’assurer très rapidement que les élèves maîtrisent, dès les premiers jours de la rentrée, les connaissances réputées acquises et nécessaires à la poursuite de l’année scolaire dans de bonnes conditions, et de mettre en œuvre les réponses les plus pertinentes pour remédier aux éventuelles difficultés repérées et amener chacun de leurs élèves à progresser.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du premier degré Bilan stratégique Programme n° 140 39 -->
 
 Assurer l’acquisition des fondamentaux passe également par la mise en œuvre d’un accompagnement personnalisé des élèves. Ce dispositif est reconduit pendant l’année scolaire 2021-2022. Les heures d’activités pédagogiques complémentaires (APC), plus spécifiquement consacrées à des activités de lecture et de compréhension de l’écrit (compétences qui conditionnent l’acquisition de toutes les autres), sont destinées en priorité aux élèves dont les besoins de consolidation des connaissances et compétences sont les plus importants. Par ailleurs, des «  stages de réussite scolaire » ont à nouveau été proposés, et le dispositif renforcé en 2020-2021 est également reconduit. Les élèves volontaires du CP au CM2, peuvent en bénéficier à différentes périodes durant les vacances d’été (juillet-août), d’automne (octobre) et de printemps (mars-avril), dans le cadre des dispositions mises en place suite à la crise sanitaire. Les stages d’automne s’adressent notamment aux élèves éprouvant des difficultés d’apprentissage en français et / ou en mathématiques. Ils sont animés par des professeurs volontaires du premier degré qui en définissent le contenu en fonction des besoins de chaque élève.
 
@@ -1113,7 +1085,6 @@ Dans ce contexte, l’accompagnement et la formation continue des professeurs co
 Enfin, parce que la lecture conditionne la réussite de la scolarité et permet aussi d'acquérir des valeurs essentielles à l'accomplissement humain, l’opération « Un livre pour les vacances », destinée à renforcer le goût et la pratique de la lecture est organisée chaque année. Depuis son lancement ce dispositif a permis à près de 4 millions d’élèves de CM2 de quitter l’école avec un livre illustré (recueil des Fables de La Fontaine depuis 2018). Par ailleurs, le concours de lecture à voix haute « les petits champions de la lecture » initialement réservé aux élèves de CM2 a vu son audience s’élargir à ceux de CM1 à partir de la rentrée 2021. Avec 60 000 participants, la participation à ce concours a doublé entre 2016-2017 et 2020-2021. Ces deux dispositifs, s’inscrivent dans un ensemble d’actions pour soutenir la lecture dont le président de la République a fait une « grande cause nationale ».
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Enseignement scolaire public du premier degré Programme n° 140 Bilan stratégique PLR 2021 -->
 
 ##### Une école plus juste, attentive aux plus fragiles
 
@@ -1130,7 +1101,6 @@ Par ailleurs, la réduction des inégalités territoriales constitue un puissant
 Le numérique constitue également un moyen privilégié de rompre l'isolement géographique des écoles en secteur très peu dense. Le programme « Écoles numériques innovantes et ruralité », porté par le programme d’investissements d’avenir, permet de soutenir les projets numériques des équipes éducatives. L'appel à projets « Label écoles numériques 2020 » a permis de sélectionner en décembre 2020 près de 3 500 écoles. Grâce à un co-financement des collectivités, les écoles doivent bénéficier d'équipements numériques destinés à favoriser les apprentissages, à enrichir le lien avec les familles et à conforter l'attractivité de l'école et des territoires ruraux. En donnant à tous les élèves, quel que soit leur contexte géographique, social ou culturel, un accès à des informations variées et à des ressources pédagogiques de qualité (banques de ressources numériques pour l’école, Éduthèque, etc.), en permettant d’adapter l’enseignement aux besoins et au rythme de chaque élève, le numérique est un facteur important d’innovation, de réduction des inégalités et d’inclusion scolaire, notamment pour les élèves en situation de handicap auxquels les outils numériques peuvent apporter des réponses personnalisées et efficaces.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du premier degré Bilan stratégique Programme n° 140 41 -->
 
 L’ambition d’une école qui prend en compte les besoins éducatifs particuliers de chaque élève a été réaffirmée comme incontournable par le président de la République lors de la Conférence nationale du handicap du 11 février 2020. L’inclusion des élèves en situation de handicap au sein de l’école s’améliore de manière continue depuis la loi du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées : en 2020-2021, on comptait 200 421 élèves en situation de handicap scolarisés dans le premier degré public.
 
@@ -1147,7 +1117,6 @@ Cette culture de l’évaluation porte également sur les politiques publiques d
 Enfin, l’École de la confiance repose sur la mise en œuvre d’une méthode qui articule de manière souple l’action de l’État dans un cadre national, gage d’égalité et d’ambition collective, avec l’autonomie et la responsabilité des acteurs, gage de liberté. Pour les collectivités territoriales, c’est la liberté de choisir, avec l’ensemble des acteurs de la communauté scolaire, l’organisation du temps scolaire la plus adaptée à leur situation et de s’engager, depuis la rentrée 2018, dans la dynamique du « Plan mercredi » destinée à soutenir le développement d’accueils de loisirs de qualité pour une meilleure cohérence entre temps scolaire et temps périscolaire. Pour les professeurs, c’est le soutien total de l’institution dans l’exercice de leurs missions et l’encouragement à innover et expérimenter encore davantage dans leurs pratiques pour apporter les réponses les plus pertinentes aux besoins de leurs élèves, comme ils ont eu l’occasion de le démontrer lors de la crise sanitaire.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Enseignement scolaire public du premier degré Programme n° 140 Bilan stratégique PLR 2021 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1166,7 +1135,6 @@ Enfin, l’École de la confiance repose sur la mise en œuvre d’une méthode 
 ##### INDICATEUR 2.2 : Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Enseignement scolaire public du premier degré Programme n° 140 43 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1210,7 +1178,6 @@ Chaque évaluation au niveau national se décline sur quatre secteurs : total p
 Les quatre premiers sous-indicateurs indiquent le pourcentage d’élèves maîtrisant la composante «  Comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit (domaine 1) » : total (public), REP+, REP et hors REP+/REP. Les quatre sous-indicateurs suivants indiquent le pourcentage d’élèves maîtrisant la composante « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques (domaine 1) » : total (public), REP+, REP et hors REP+/REP.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Enseignement scolaire public du premier degré Programme n° 140 Objectifs et indicateurs de performance PLR 2021 -->
 
 Il est à noter que, du fait de la crise sanitaire qui a débuté au mois de mars 2020, l’enquête sur échantillon permettant de calculer cet indicateur n’a pu être réalisée en juin, comme c’est habituellement le cas. Le dispositif a été reporté à la rentrée 2020 sur un échantillon d’élèves en début de CM1.
 
@@ -1271,7 +1238,6 @@ Source des données  : MENJS – DEPP – DGESCO.
 Champ  : enseignement public, France métropolitaine + DROM.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Enseignement scolaire public du premier degré Programme n° 140 45 -->
 
 Mode de calcul :
 
@@ -1298,7 +1264,6 @@ Les évaluations du niveau de maîtrise des compétences du socle sont réalis�
 S’agissant de la « proportion d'élèves entrant en sixième avec au moins un an de retard » (indicateur 1.2), on observe en 2021 une nouvelle baisse par rapport à l’année précédente quel que soit le sous-indicateur considéré  : cette proportion s’élève à 5,1 % au « total » (-0,3 point), à 9,2 % en Rep+ (-1, point), à 7,05 %  en Rep (-0,3 point) et à 4,5 % hors Rep+ / Rep  (-0,1 point). En Rep+ et en Rep, les cibles 2020 avaient été atteintes dès 2018 ; mais, les prévisions 2021 actualisées au PAP 2022 (respectivement 9 % et 7 %), ne sont pas atteintes. De même, au niveau global et hors EP, les cibles 2021 (respectivement 4,5 % et 4 %) ne sont pas atteintes. Toutefois, les écarts entre EP et hors EP continuent à se réduire : ils passent de 5,7 points en 2020 à 4,77 points en 2021 en REP+ et de 3,2 points à 2,6 points en REP. Cette réduction résulte notamment de la baisse continue des taux de redoublement consécutive à la mise en œuvre du décret du 18 novembre 2014 relatif au suivi et à l'accompagnement pédagogique des élèves ; elle traduit par ailleurs les efforts portés en direction des élèves de l’éducation prioritaire.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Enseignement scolaire public du premier degré Programme n° 140 Objectifs et indicateurs de performance PLR 2021 -->
 
 La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées a consacré le droit à l’éducation pour tous les enfants, quel que soit leur handicap, et favorisé le développement de la scolarisation de ces derniers en milieu ordinaire. Depuis 2005, on observe ainsi chaque année une progression du nombre d’élèves en situation de handicap scolarisés dans les établissements scolaires publics du 1e degré : à la rentrée 2021, 192 107 élèves en situation de handicap sont scolarisés dans le premier degré.
 
@@ -1331,7 +1296,6 @@ Mode de calcul :
 Cet indicateur est construit à partir du taux d’encadrement en moyens d’enseignement, le nombre de postes d’enseignant pour cent élèves (P/E = 100 x nombre d’emplois d’enseignant au numérateur / nombre d’élèves au dénominateur).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Enseignement scolaire public du premier degré Programme n° 140 47 -->
 
 Le P/E constaté de chaque académie est confronté à un P/E théorique, calculé par un modèle de répartition élaboré par la DEPP et utilisant des critères externes au système éducatif :
 
@@ -1392,7 +1356,6 @@ Le champ comprend les enseignants en activité à la date d’observation, titul
 Un nouveau mode de calcul est intervenu à la rentrée scolaire 2019 pour déterminer l’ancienneté des enseignants  : celle-ci correspond à la différence entre la date d’observation (novembre année AAAA) et la première date d’arrivée dans l’établissement où se trouve cet enseignant (sans interruption). Pour rappel, l’ancien calcul correspondait à la différence entre la date de la rentrée scolaire et la date de début de l’affectation actuelle dans l’école ou l’établissement. Le nouveau mode de calcul permet ainsi de corriger le biais inhérent au type d’affectation  : le calcul est désormais similaire pour les personnes en affectation provisoire, à l’année ou en poste définitif, alors que, dans le mode de calcul précédent, l’ancienneté était réactualisée chaque année pour les enseignants en affectation provisoire ou à l’année.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Enseignement scolaire public du premier degré Programme n° 140 Objectifs et indicateurs de performance PLR 2021 -->
 
 Cette modification introduit une rupture de série : les réalisations pour les années 2019 et 2020 figurant dans le tableau ci-dessus ont été calculées selon les nouvelles modalités, alors que la cible 2020 fixée au PAP 2018 était fondée sur les anciennes modalités de calcul.
 
@@ -1411,7 +1374,6 @@ Le dédoublement des grandes sections de maternelle en éducation prioritaire, a
 Par ailleurs, le sous-indicateur mesurant la « proportion d’enseignants avec 5 ans et plus d’ancienneté dans une école en éducation prioritaire » renseigne sur la stabilité des équipes dans ces réseaux, facteur de réussite à long terme des élèves de l’éducation prioritaire. Aux niveaux national et académique, des actions ont été engagées depuis la rentrée 2015 pour stabiliser ces équipes au travers de mesures de revalorisation notable du régime indemnitaire spécifique des personnels exerçant dans les écoles et collèges de l’éducation prioritaire (Rep+ et Rep) prévues par le décret n° 2015-1087 du 28 août 2015 ; par ailleurs, depuis 2017, un nouveau grade a été créé – la classe exceptionnelle – qui est « prioritairement accessible » aux enseignants ayant exercé pendant au moins huit ans en éducation prioritaire.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Enseignement scolaire public du premier degré Programme n° 140 49 -->
 
 Enfin, une revalorisation indemnitaire de 3 000 euros nets annuels est déployée progressivement pour les agents des réseaux d’éducation prioritaire renforcés (Rep+) : après un premier complément de 1 000 euros par rapport au régime antérieur perçu en 2018-2019, les personnels exerçant en REP+ se sont vu octroyer  1 000 euros nets supplémentaires pour l’année 2019-2020 et l’effort de revalorisation a été poursuivi en 2021. La revalorisation de la part fixe de l'indemnité est effective dès le 1er septembre 2021, par versement mensuel et dès la paye de septembre 2021.
 
@@ -1420,7 +1382,6 @@ S'agissant de la part modulable, pour cette première année de mise en œuvre, 
 Ces différentes mesures portent aujourd’hui leurs fruits puisque, après plusieurs années marquées par une érosion du vivier d’enseignants expérimentés exerçant en EP, la « proportion d’enseignants avec 5 ans et plus d’ancienneté dans une école en éducation prioritaire » progresse pour la troisième année consécutive et davantage que celle des enseignants avec 5 ans et plus d'ancienneté dans une école hors éducation prioritaire : en hausse de 1,3 point par rapport à 2020 (contre +0,17 point hors EP), elle s’élève en 2021 à 44,1 %, une valeur quasiment identique à la prévision 2021 actualisée au PAP 2021 (+0,1 point) la prévision est même légèrement dépassée.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Enseignement scolaire public du premier degré Programme n° 140 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -1479,7 +1440,6 @@ Ces différentes mesures portent aujourd’hui leurs fruits puisque, après plus
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Enseignement scolaire public du premier degré Programme n° 140 51 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1530,7 +1490,6 @@ Ces différentes mesures portent aujourd’hui leurs fruits puisque, après plus
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Enseignement scolaire public du premier degré Programme n° 140 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p052-t376 pages=52 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1559,7 +1518,6 @@ Ces différentes mesures portent aujourd’hui leurs fruits puisque, après plus
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Enseignement scolaire public du premier degré Programme n° 140 53 -->
 
 <!-- tableau id=p053-t152 pages=53 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1603,7 +1561,6 @@ Ces différentes mesures portent aujourd’hui leurs fruits puisque, après plus
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Enseignement scolaire public du premier degré Programme n° 140 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p054-t136 pages=54 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -1652,7 +1609,6 @@ Ces différentes mesures portent aujourd’hui leurs fruits puisque, après plus
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 55 -->
 
 ## Justification au premier euro
 
@@ -1703,7 +1659,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 L’amendement AN-1250 du 14 décembre 2020 a minoré les crédits de 1 500 000 € afin de gager les crédits supplémentaires ouverts lors de l’examen du projet de loi de finances pour 2021.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2021 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1736,7 +1691,6 @@ Des arrêtés de rattachement de fonds de concours et d’attribution de produit
 - pour 22 367 € sur l’attribution de produits n° 2-2-00088 « Recettes provenant de la rémunération de prestations fournies par l’ensemble des services ».
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 57 -->
 
 <!-- tableau id=p057-t136 pages=57 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1782,7 +1736,6 @@ Plusieurs mouvements de fongibilité asymétrique, pour un montant total de 2 2
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p058-t152 pages=58 -->
 - **Unité** : (en ETPT)
@@ -1821,7 +1774,6 @@ L'écart à la LFI+LFR est de -1 497 ETPT (soit 0,4 %). Il se décompose en une
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 59 -->
 
 REPARTITION DES EFFECTIFS
 
@@ -1858,7 +1810,6 @@ Pour les psychologues de l’Éducation nationale les entrées s’élèvent à 
 Les entrées des "enseignants stagiaires" sont supérieures de +130 ETP par rapport à la LFI.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2021 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1910,7 +1861,6 @@ Sur les 13 103 ETPT de l’action 04 « Formation des personnels enseignants et
 L'action 06 "Pilotage et encadrement pédagogique" finance les inspecteurs de l'Éducation nationale du premier degré et les décharges des directeurs d'école. La hausse constatée par rapport à la LFI s'explique par l'amélioration des décharges des directeurs ainsi que par le dédoublement des classes de GS, CP et CE1 en REP et REP+ qui conduit à dépasser le seuil minimal de classes pour que le directeur bénéficie d'une décharge.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 61 -->
 
 <!-- tableau id=p061-t174 pages=61 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -1951,7 +1901,6 @@ PRESTATIONS SOCIALES EMPLOYEURS
 Le montant de l’allocation de retour à l’emploi (ARE) s’élève à 23,78 M€, en progression de +5,38 M€ par rapport à 2020. Cette progression s’explique par des reports de paiement imputables à des retards en gestion en 2020.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p062-t149 pages=62 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1997,7 +1946,6 @@ Le GVT solde s’élève à 150,00 M€ (hors CAS pensions), correspondant à 0
 La ligne « Rebasage de dépenses au profil atypique hors GIPA » (-23,96 M€) correspond notamment à des atténuations de dépenses relatives en 2021 aux retenues pour faits de grève (-9,52 M€) et aux rétablissements de crédits (-14,44 M€ HCAS).
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 63 -->
 
 La ligne « Autres variations des dépenses de personnel » (+49,22 M€) correspond principalement aux variations de la dépense entre 2020 et 2021 au titre :
 
@@ -2043,7 +1991,6 @@ S’agissant des coûts d’entrée et des coûts de sortie, la méthode de calc
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2021 -->
 
 En 2021, les personnels relevant du programme 140 ont bénéficié de mesures catégorielles à hauteur de 143 M€, en particulier de trois mesures principales, prises dans le cadre du Grenelle de l'éducation, visant à revaloriser le métier de professeur : la prime d'équipement informatique versée à compter de janvier 2021 (62  M€), la prime Grenelle d'attractivité servie à compter de mai 2021 (56 M€) et le relèvement du taux de promotion à la hors classe (1,3 M€).
 
@@ -2056,7 +2003,6 @@ Elle permet par ailleurs de financer la poursuite de la mise en oeuvre du protoc
 (12 M€).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 65 -->
 
 ### Dépenses pluriannuelles
 
@@ -2091,7 +2037,6 @@ Ces dépenses recouvrent :
 - la poursuite de la mise en œuvre du plan « bibliothèques d’école » amorcé à la rentrée 2018 dans le cadre de la politique interministérielle de mobilisation en faveur du livre et de la lecture. L’objectif de ce plan est de renforcer la place des livres dans les écoles rurales, prioritairement pour celles ne bénéficiant pas d’un service public du livre de proximité, ni de dotations récentes. Pour cela, selon la taille de l’école et les locaux disponibles, en lien avec les communes concernées, appelées à cofinancer, il est prévu la création ou la revitalisation d’une bibliothèque d’école et/ou de bibliothèques de classe par la dotation d’un fonds de 100 ou
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2021 -->
 
 200 livres. À cet effet, des crédits d’un montant de 2 M€ sont délégués chaque année aux académies, à charge pour celles-ci d’acheter directement les livres ou de transférer les crédits nécessaires aux collectivités territoriales qui les cofinancent. Les dépenses ont été imputées sur l’action 2 « enseignement élémentaire ».
 
@@ -2142,7 +2087,6 @@ Le coût moyen par agent a également augmenté (442 € au lieu de 388 € po
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 67 -->
 
 <!-- tableau id=p067-t164 pages=67 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2176,12 +2120,10 @@ Le coût moyen par agent a également augmenté (442 € au lieu de 388 € po
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2021 -->
 
 L’essentiel de la consommation de ce programme s’effectue en AE = CP. Néanmoins, des engagements tardifs notamment relatifs aux crédits pédagogiques et à la formation, sont intervenus en fin de gestion. Cela se traduit par un différentiel de la consommation en AE et en CP dont le volume est difficilement prévisible mais reste très marginal.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 69 -->
 
 ### Justification par action
 
@@ -2226,7 +2168,6 @@ Prévues en LFI à hauteur de 732 464 €, les dépenses de fonctionnement ont 
 (cf. autres coûts synthétiques).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2021 -->
 
 ##### DEPENSES D'INTERVENTION
 
@@ -2267,7 +2208,6 @@ Des dépenses d’intervention ont été réalisées pour un montant de 64 885�
 Les crédits de fonctionnement consommés sur cette action concernent les crédits pédagogiques et les frais de déplacement. Prévues en LFI à hauteur de 4 267 440 €, les dépenses se sont élevées à 5 503 212 € en AE et 5 516 112 € en CP.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 71 -->
 
 ##### Crédits pédagogiques : 3 417 552 € en AE et 3 425 527 € en CP (1 896 810 € prévus en LFI)
 
@@ -2302,7 +2242,6 @@ Les dépenses au titre des transferts aux autres collectivités ont été exécu
 La loi du 13 août 2004 dispose que l’État prend en charge les droits de reproduction par reprographie à usage pédagogique d’œuvres protégées dans les écoles élémentaires et maternelles. Le montant de la redevance versée en 2021 au titre de l’enseignement scolaire public du premier degré a été fixé par le contrat quadriennal 2017-2020, signé le 22 décembre 2016 avec le Centre français d’exploitation du droit de copie (CFC) et la Société des éditeurs et des auteurs de musique (SEAM). Ce contrat a été renouvelé par l’avenant du 22 décembre 2020 pour la période 2021-2024.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2021 -->
 
 - Droits d’auteur : 257 866 € en AE=CP
 
@@ -2339,7 +2278,6 @@ Le solde (918 952 € en AE et  910 952 € en CP) correspond à des subven
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 73 -->
 
 ##### DEPENSES DE FONCTIONNEMENT
 
@@ -2385,7 +2323,6 @@ Des dépenses d’intervention ont été réalisées pour un montant de 135 236
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2021 -->
 
 Les dépenses de formation effectuées sur le hors titre 2 se sont élevées à 7 477 816 € en AE et 7 302 284 € en CP.
 
@@ -2414,7 +2351,6 @@ Les crédits consommés sur le titre 6 pour un montant de 996 792 € en AE et 
 Ces crédits intègrent également le programme de recherche « Lecture » (572 000 €), conduit par l’association « Agir pour l’école », dont l’objectif est de favoriser la réussite de tous les élèves dans l’apprentissage de la lecture. Cette action a complété les différentes expérimentations conduites sur le territoire dans les classes de cours préparatoire dédoublées de l’éducation prioritaire. Étendue en 2020 aux classes de grande section de maternelle et de cours élémentaire 1ère année, elle a été reconduite en 2021.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 75 -->
 
 <!-- tableau id=p075-t161 pages=75 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Remplacement
@@ -2461,7 +2397,6 @@ Ces crédits intègrent également le programme de recherche « Lecture » (57
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2021 -->
 
 ##### DEPENSES DE FONCTIONNEMENT
 
@@ -2491,7 +2426,6 @@ Prévues en LFI à hauteur de 7 888 010 € en AE=CP, les dépenses se sont é
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 77 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2521,7 +2455,6 @@ Prévues en LFI à hauteur de 7 888 010 € en AE=CP, les dépenses se sont é
 # PROGRAMME 141 : Enseignement scolaire public du second degré
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Enseignement scolaire public du second degré Programme n° 141 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2550,7 +2483,6 @@ Scolariser et faire réussir tous les élèves, quels que soient leur lieu et le
 164 524 élèves en situation de handicap étaient scolarisés dans le second degré public à la rentrée scolaire 2021. Leurs parcours scolaires se diversifient et s’allongent. Priorité de l'action gouvernementale, le renforcement de l’école inclusive fait l’objet d’un ensemble de mesures importantes dans la loi du 26 juillet 2019 précitée. Depuis la rentrée 2019, tous les départements sont dotés d’un service public de l’école inclusive qui, au-delà des missions pédagogiques et d’accueil des familles, assurent la mise en œuvre de l’accompagnement des élèves en situation de handicap et la gestion des accompagnants exerçant dans les écoles et les établissements. Cette organisation s’appuie sur des pôles inclusifs d’accompagnement personnalisé (PIAL). Elle vise à mieux répondre aux besoins de chaque élève afin de développer son autonomie et l’acquisition des connaissances et compétences du socle commun. Ce service public de l’école inclusive et ces pôles permettent une plus grande réactivité dans l’organisation de l’accompagnement humain.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Bilan stratégique Programme n° 141 81 -->
 
 Les professeurs ont un rôle central dans l’adaptation de l’école aux besoins éducatifs particuliers des élèves en situation de handicap. Le professeur référent coordonne les équipes de suivi de la scolarisation et assure les échanges avec les familles pour la mise en place du projet personnalisé de scolarisation. À la rentrée 2020, la plateforme Cap école inclusive propose à tous des ressources pédagogiques directement mobilisables en classe et par les familles. Elle leur permet de contacter des professeurs ressources qui pourront les accompagner dans la mise en place d’adaptations et aménagements pédagogiques.
 
@@ -2569,7 +2501,6 @@ Depuis la rentrée 2017, les professeurs se réfèrent aux résultats des évalu
 Parce que la maîtrise des langues vivantes constitue un atout pour faciliter l’insertion professionnelle des jeunes mais aussi l’échange et la mobilité, l’apprentissage des langues vivantes et l’ouverture européenne et internationale des élèves constituent une priorité nationale. À cet effet, le Plan langues vivantes vise à continuer de développer les classes bilangues, qui permettent aux élèves d’étudier deux langues vivantes dès la classe de 6e. À partir de la classe de 5e, les élèves volontaires peuvent bénéficier d’un enseignement facultatif de langues et cultures européennes. À l’issue de l’année scolaire, un test de positionnement en anglais, en ligne, réalisé par France éducation international, pourra attester du niveau des élèves de 3e.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Enseignement scolaire public du second degré Programme n° 141 Bilan stratégique PLR 2021 -->
 
 Les apprentissages des élèves continueront d’être étayés par le numérique, qui a montré toute sa pertinence lors de la période de confinement. La plateforme Pix, généralisée, offre aux élèves une campagne de positionnement à partir de la 5e et prépare ceux de 3e et de terminale à la certification obligatoire de leurs compétences numériques. Depuis la rentrée 2019, le nouvel enseignement commun « sciences numériques et technologie » est suivi par tous les élèves de 2de générale et technologique et la spécialité « numérique et sciences informatiques » est proposée en classe de 1re générale. Cette spécialité a été étendue à la terminale générale à la rentrée 2020. L’éducation au et par le numérique, ainsi renforcée, est davantage encadrée avec notamment la création d’un comité d’éthique pour les données d’éducation.
 
@@ -2588,7 +2519,6 @@ Le lycée professionnel doit déboucher sur une insertion professionnelle rapide
 Dans la voie professionnelle, la qualité de l’offre de formation conditionne la bonne insertion des jeunes sortant du système éducatif. Après la création ou la rénovation de diplômes à la rentrée 2018, et la mise en place d'une nouvelle génération de campus des métiers et des qualifications, la transformation du lycée professionnel est entrée en vigueur à la rentrée 2019, en classe de seconde pour le baccalauréat professionnel, et en 1re année de CAP. En plus de répondre aux nouveaux besoins de compétences, cette transformation vise à renforcer l’attractivité de l’enseignement professionnel, en proposant des parcours plus progressifs et individualisés, à favoriser l’innovation pédagogique et la qualité des apprentissages grâce à une nouvelle organisation des enseignements et à développer une nouvelle génération de « campus des métiers et des qualifications », qui renforcent les liens entre l’école et l’entreprise. Les « campus d’excellence », construits en lien étroit avec les régions et les professionnels, créent de nouveaux lieux de vie et d’innovation.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Bilan stratégique Programme n° 141 83 -->
 
 Ainsi, parmi les nombreuses évolutions, le CAP peut être obtenu en un, deux ou trois ans, selon le parcours scolaire et le projet professionnel de chacun. Les parcours mixtes de formation permettant de terminer en apprentissage un parcours engagé sous statut scolaire faciliteront l'insertion professionnelle des jeunes apprentis. Dans ce cadre, tous les lycées professionnels et polyvalents ont désormais la possibilité d’accueillir des apprentis. Ils peuvent ainsi proposer aux élèves un parcours sécurisé en apprentissage, sans changer de structure. L’organisation de la 2de professionnelle en familles de métiers offre aux élèves une meilleure progressivité et une meilleure lisibilité des parcours envisageables, et permet de mieux éclairer le choix de la spécialité de baccalauréat professionnel effectué à l’issue de la classe de 2de.
 
@@ -2611,7 +2541,6 @@ Si la lutte contre les inégalités nécessite des mesures d'accompagnement péd
 ##### Tous les établissements, quelles que soient les caractéristiques des territoires dans lesquels ils se trouvent, doivent pouvoir offrir à leurs élèves les moyens nécessaires à leurs apprentissages, en zones urbaines comme en zones
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Enseignement scolaire public du second degré Programme n° 141 Bilan stratégique PLR 2021 -->
 
 rurales. La réduction des inégalités nécessite un effort spécifique en termes de taux d'encadrement et de stabilité des équipes enseignantes en faveur de l’éducation prioritaire et, plus généralement, des territoires connaissant des difficultés.
 
@@ -2656,7 +2585,6 @@ L’engagement des professeurs de l’éducation nationale, tant pour l’enseig
 ##### INDICATEUR 3.4 : Pourcentage d'heures d'enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 85 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2700,7 +2628,6 @@ Chaque évaluation au niveau national se décline sur quatre secteurs : total p
 L’échantillon national constitué de 15 000 élèves permet de rendre les intervalles de confiance négligeables.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLR 2021 -->
 
 Les quatre sous-indicateurs qui indiquent le pourcentage d’élèves maîtrisant la composante « Comprendre, s'exprimer en utilisant la langue française à l’oral et à l’écrit (domaine 1) » sont calculés de la manière suivante : nombre d’élèves qui maîtrisent la composante «  Comprendre, s'exprimer en utilisant la langue française à l’oral et à l’écrit » x 100 / nombre total d’élèves de 6e ayant participé à l’évaluation.
 
@@ -2746,7 +2673,6 @@ Limitée au domaine 1 du socle, cette évaluation porte sur deux composantes de 
 Chaque évaluation au niveau national se décline sur quatre secteurs : total public, REP+*, REP* et hors REP+*/REP*.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 87 -->
 
 Les quatre sous-indicateurs qui indiquent le pourcentage d’élèves maîtrisant la composante « Comprendre, s'exprimer en utilisant la langue française à l’oral et à l’écrit (domaine 1) » sont calculés de la manière suivante : nombre d’élèves qui maîtrisent la composante «  Comprendre, s'exprimer en utilisant la langue française à l’oral et à l’écrit » x 100 / nombre total d’élèves de 3e ayant participé à l’évaluation.
 
@@ -2796,7 +2722,6 @@ c : (Nombre d’admis au DNB dans les établissements hors EP) / (nombre de pr�
 Les réalisations 2020 pour cet indicateur ne seront connues qu’au deuxième trimestre 2021.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -2852,7 +2777,6 @@ Les sous-indicateurs relatifs à la terminale L et à la terminale S sont devenu
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 89 -->
 
 Commentaires techniques
 
@@ -2914,7 +2838,6 @@ Il est décliné par réseau REP+, REP, hors REP+/REP.
 *EP : éducation prioritaire.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -2960,7 +2883,6 @@ Cet indicateur est renseigné par l’enquête « Postes » de la DGESCO aupr�
 Le premier objectif du ministère de l’éducation nationale, de la jeunesse et des sports concernant l’enseignement scolaire public du second degré consiste à « conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants ». L’atteinte de cet objectif est vérifiée en premier lieu par la mesure de la proportion d’élèves maîtrisant les principales composantes du socle commun de connaissances, de compétences et de culture. Dans ce cadre, la direction de l'évaluation, de la prospective et de la performance (DEPP) procède chaque année à une évaluation standardisée d’un échantillon représentatif d’élèves sur la maîtrise de la langue française et sur la compréhension et l’utilisation des langages mathématiques, scientifiques et informatiques. Cette évaluation est pratiquée une fois tous les trois ans à chaque niveau scolaire de fin de cycle d’enseignement conformément aux précisions qui figurent dans les commentaires techniques, et donne lieu à une restitution dans le RAP. Pour la 6e, qui constitue la dernière année du cycle 3, la première mesure a eu lieu en 2018 et la deuxième en 2021.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 91 -->
 
 Les résultats de ces évaluations en 2021 montrent une baisse de la maîtrise des compétences liées à la langue française : -2,5 points entre 2018 et 2021 pour s’établir à 81,1 % (contre 83,6 % en 2018). Cette baisse est plus marquée pour les élèves scolarisés en REP+ (-2,9 points) et en REP (-5,8 points). Hors EP elle est de -2,4 points.
 
@@ -2987,7 +2909,6 @@ Dans ce contexte de situation de crise sanitaire en 2020 et 2021, entraînant de
 Des mesures d’accompagnement des élèves de BTS ont été déployées ces dernières années, à l’exemple du dispositif des classes-passerelles destinées aux bacheliers professionnels de l'année qui, malgré un avis favorable du conseil de classe, n'ont pas reçu de proposition d'admission en BTS. Le taux d’accès 2021 au BTS des élèves de première année de BTS par voie scolaire, qui avait augmenté de 6,6 points entre 2019 et 2020, ne sera pas connu avant le mois de juillet 2022.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLR 2021 -->
 
 La proportion d’élèves entrant en 3e avec un an de retard (indicateur 1.6) dont la baisse a été amorcée en 2018, continue à décroître (11,6 % contre 12,5 % en 2020). Cette baisse s’observe en éducation prioritaire :  en Rep+ la réalisation est de 20,7 % en baisse de 2,2 % par rapport à 2020 mais inférieure au 22 % de la prévision actualisée, et en Rep la baisse est de 1,6 % par rapport à la réalisation 2020 (contre 15 % pour la prévision actualisée). Au contraire, hors éducation prioritaire on observe une hausse de la proportion d’élèves entrant en 3e avec un an de retard : la réalisation 2021 de 10,2 % est supérieure au 8,2 % observé en 2020.
 
@@ -3028,7 +2949,6 @@ Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur
 Source des données  : MESRI-DGESIP-DGRI SIES et MENJS-DEPP
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 93 -->
 
 Champ  : bacheliers des établissements publics (y compris de ceux qui relèvent du ministère de l'agriculture) et privés France métropolitaine + DROM.
 
@@ -3099,7 +3019,6 @@ Numérateur : bacheliers professionnels, par voie scolaire ou par voie d'appren
 Dénominateur : bacheliers professionnels de l'académie de scolarisation session N. Ce taux ne tient pas compte des inscriptions en STS dans le cadre de poursuites d'études sous contrat de professionnalisation.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -3153,7 +3072,6 @@ Modalités d’interprétation : plus l’indicateur est proche de 0, plus les 
 Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire constitue le deuxième objectif du programme « Enseignement scolaire public du second degré ». Le taux d’emploi est en effet corrélé avec le niveau d’éducation. Par ailleurs, les jeunes qui sortent du lycée et ne poursuivent pas leurs études doivent être accompagnés pour une insertion professionnelle réussie.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 95 -->
 
 Les données relatives à l’indicateur 2.1 « Poursuite d’études des nouveaux bacheliers », décliné en sept sous-indicateurs, ne sont pas encore disponibles pour l’année 2021. Elles seront renseignées au PAP 2023.
 
@@ -3170,7 +3088,6 @@ L’indicateur 2.2 « Écarts de pourcentage entre les jeunes en situation d’
 Si les « écarts de pourcentage entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée selon le niveau de diplôme, et les 25-49 ans en situation d’emploi » n’est plus calculé, les taux d'emploi 6 mois des élèves après leur sortie du lycée (hors ceux qui poursuivent des études), selon le diplôme, sont disponibles pour 2020 et 2021 (système d’information InserJeunes). Ils évoluent à la baisse. En 2021, les titulaires d’un CAP, sont 24,7  % à être en emploi 6 mois après leur sortie du lycée (contre 27 % en 2020), les titulaires d’un Bac Pro, sont 35,7 % à être en emploi 6 mois après leur sortie du lycée (contre 39 % en 2020) tandis que les titulaires d’un BTS, sont 52,9 % à être en emploi 6 mois après leur sortie du lycée (contre 56 % en 2020).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 3 – Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
 
@@ -3219,7 +3136,6 @@ Pour une plus grande équité entre les académies, l’objectif prioritaire est
 Une dotation globale non équilibrée ne témoigne pas nécessairement d'un manque de moyens. L'absence d'équilibre peut en effet aussi bien résulter d'une sur-dotation que d'une sous-dotation par rapport au H/E théorique de l'académie.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 97 -->
 
 #### INDICATEUR
 
@@ -3267,7 +3183,6 @@ Cette modification introduit une rupture de série. Ainsi, les réalisations pou
 - 2019 : 42,1 %
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -3333,7 +3248,6 @@ Commentaires techniques
 Source des données : MENJS – DEPP.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 99 -->
 
 Champ : enseignement public, France métropolitaine + DROM.
 
@@ -3358,12 +3272,10 @@ La méthode de calcul du sous-indicateur « proportion des enseignants de 5 ans
 La crise sanitaire, et plus particulièrement la période de confinement entre mars et mai 2020, n’a pas permis de mener à bien l’enquête annuelle sur les heures d’enseignement non assurées sur laquelle repose l’indicateur 3.3 « Pourcentage d’heures d’enseignement non assurées (pour indisponibilité des locaux, absence d’enseignants non remplacés) ». En 2021, 3 % des heures d’enseignement n’ont pas été assurées pour cause d’indisponibilité des locaux ou des enseignants, en baisse de 1,5 % par rapport à 2019. Les heures d’enseignement non assurées pour cause de non remplacement des enseignants absents s’élèvent à 5,8 % en 2021 contre 4,8 % en 2019, notamment du fait de la situation sanitaire.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLR 2021 -->
 
 L’indicateur 3.4 « pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins » a pour vocation de refléter les efforts de rationalisation de l’utilisation des moyens, tout en tenant compte des impératifs pédagogiques propres à chaque type de structure du second degré. Ce pourcentage, apprécié en moyenne pour l’ensemble du second degré public, augmente en 2021 de +0,3 point : il passe de 7,9 % en 2020 à 8,2 % en 2021 et s’établit donc 0,7 point au-dessus de la prévision 2021 actualisée au PAP 2021. Cependant, cette augmentation s’explique en grande partie par une augmentation très importante en STS (+2,6 points pour atteindre 16,1  % en 2021) et dans une moindre mesure en CPGE (+0,9 % à 9,2 % en 2021). En LP, le « pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins » passe de 20,9 % à 21,4 % soit une augmentation de 0,4 point. Ce pourcentage est relativement stable dans les autres structures (Collège : +0,1 %, SEGPA : +0,2 %, LEGT : +0,0 %).
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Enseignement scolaire public du second degré Programme n° 141 101 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3408,7 +3320,6 @@ L’indicateur 3.4 « pourcentage d’heures d’enseignement délivrées devan
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Enseignement scolaire public du second degré Programme n° 141 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p102-t164 pages=102 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -3449,7 +3360,6 @@ L’indicateur 3.4 « pourcentage d’heures d’enseignement délivrées devan
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Enseignement scolaire public du second degré Programme n° 141 103 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3524,7 +3434,6 @@ L’indicateur 3.4 « pourcentage d’heures d’enseignement délivrées devan
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Enseignement scolaire public du second degré Programme n° 141 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p104-t495 pages=104 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3554,7 +3463,6 @@ L’indicateur 3.4 « pourcentage d’heures d’enseignement délivrées devan
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Enseignement scolaire public du second degré Programme n° 141 105 -->
 
 <!-- tableau id=p105-t206 pages=105 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3588,7 +3496,6 @@ L’indicateur 3.4 « pourcentage d’heures d’enseignement délivrées devan
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Enseignement scolaire public du second degré Programme n° 141 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p106-t164 pages=106 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -3638,7 +3545,6 @@ L’indicateur 3.4 « pourcentage d’heures d’enseignement délivrées devan
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Enseignement scolaire public du second degré Programme n° 141 107 -->
 
 <!-- tableau id=p107-t178 pages=107 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -3678,7 +3584,6 @@ L’indicateur 3.4 « pourcentage d’heures d’enseignement délivrées devan
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Enseignement scolaire public du second degré Programme n° 141 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3706,7 +3611,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 109 -->
 
 ## Justification au premier euro
 
@@ -3755,7 +3659,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Total des autorisations de fongibilité asymétrique délivrées au programme : 333 061 €.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p110-t136 pages=110 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -3798,7 +3701,6 @@ Divers mouvements sont intervenus en gestion :
 - un transfert sortant de - 78 116 € en AE=CP à destination du programme 143 « Enseignement technique agricole » de la mission « Enseignement scolaire » pour le financement de la revalorisation forfaitaire des conseillers principaux d’éducation de l’enseignement technique agricole, par transposition de la mesure prise par le ministère chargé de l’éducation nationale pour les autres programmes de l’enseignement scolaire ;
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 111 -->
 
 - le décret n°2021-1596 du 8 décembre 2021 portant virement de crédits a transféré - 13 000 000 € en AE=CP du programme 141 vers le programme 230 « Vie de l’élève » afin d’assurer la bonne exécution de la paie de décembre 2021 ;
 
@@ -3837,7 +3739,6 @@ Des arrêtés de rattachement de fonds de concours et d’attribution de produit
 - 21 401 € sur le fonds de concours n°1-2-00441 « Investissement d'avenir : innovation numérique pour l’excellence éducative ».
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p112-t174 pages=112 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -3878,7 +3779,6 @@ Un mouvement de fongibilité asymétrique de 333 061 € a été réalisé afi
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 113 -->
 
 <!-- tableau id=p113-t152 pages=113 -->
 - **Unité** : (en ETPT)
@@ -3913,7 +3813,6 @@ L'écart à la LFI est de -4 493,5 ETPT soit 0,99 % du plafond du programme (c
 - une baisse modérée de la consommation des emplois d’accompagnants.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p114-t149 pages=114 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -3959,7 +3858,6 @@ Les 8 064 sorties figurant dans la catégorie « enseignants stagiaires » corre
 Les 11 334 départs des personnels relevant de la catégorie « enseignants du second degré » comprennent 6 962 départs en retraite. Les départs en retraite dans cette catégorie d’emplois sont inférieurs à ceux prévus dans la LFI (-259 ETP). Les autres sorties (autres départs, définitifs ou temporaires, et sorties de personnels non titulaires) sont elles aussi inférieures à celles prévues en LFI (- 330 ETP). Les sorties de 2021 comptent 2 518 ETP de plus que celles de 2020. Elles sont ainsi plus proches de la LFI alors qu’elles étaient largement inférieures les années précédentes.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 115 -->
 
 Les sorties dans les autres catégories d’emplois (personnels d’encadrement, personnels d’accompagnement et de suivi des élèves et personnels administratifs, techniques et de service) s’établissent à 2  827, soit +94 ETP par rapport aux sorties prévues en LFI.
 
@@ -4001,7 +3899,6 @@ Sur l’ensemble des catégories de personnels, les entrées sont inférieures d
 La rubrique « Services régionaux » regroupe les effectifs des « services déconcentrés ».
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2021 -->
 
 Par convention, les enseignants du second degré affectés dans des établissements scolaires qui ne font pas partie des opérateurs de l’État, sont comptabilisés parmi les effectifs en services déconcentrés.
 
@@ -4060,7 +3957,6 @@ Le nombre d’apprentis pour l’année scolaire 2020-2021 est de 1 625 assistan
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 117 -->
 
 COMPTE D’AFFECTATION SPÉCIALE DES PENSIONS
 
@@ -4106,7 +4002,6 @@ Le montant de l'allocation de retour à l’emploi (ARE) s'élève à 136,12 M�
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2021 -->
 
 La ligne "Débasage de dépenses au profil atypique" (169,11 M€) correspond notamment à la dépense 2020 liée au paiement de l'indemnité de garantie individuelle du pouvoir d'achat (4,5 M€), aux retenues pour faits de grèves constatées en 2020 (+18,6 M€) et aux rétablissements de crédits (+34,8 M€ hors CAS pensions) ainsi qu’à diverses fongibilités vers le hors titre 2 (-0,3 M€).
 
@@ -4146,7 +4041,6 @@ Les coûts globaux sont calculés à partir du plafond d'emplois de chaque caté
 S'agissant des coûts d'entrée et de sortie, la méthode de calcul tient compte des indemnités perçues en moyenne par l'ensemble des agents de la catégorie d'emplois.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 119 -->
 
 <!-- tableau id=p119-t136 pages=119 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4176,7 +4070,6 @@ La troisième tranche de revalorisation de l'indemnité REP+ a également été 
 Elle permet par ailleurs de financer la poursuite de la mise en œuvre du protocole parcours, carrières et rémunérations (12 M€).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2021 -->
 
 ### Dépenses pluriannuelles
 
@@ -4212,7 +4105,6 @@ Sur le titre 3, 1 871 395 € ont été consacrés à l’acquisition de maté
 Les transferts directs aux EPLE permettent de couvrir les dépenses pédagogiques restant à la charge de l’État, conformément au 5° de l’article L. 211-8 du code de l’éducation. Il s’agit des dépenses de fonctionnement à caractère directement pédagogique dans les collèges, les lycées et les établissements d’éducation spéciale, dont celles afférentes aux ressources numériques, incluant les contenus et les services, spécifiquement conçues pour un usage pédagogique, ainsi que de la fourniture des manuels scolaires dans les collèges et les établissements d’éducation spéciale et des documents à caractère pédagogique à usage collectif dans les lycées professionnels.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 121 -->
 
 Outre l’achat de manuels scolaires, les subventions versées aux EPLE concernent notamment l’achat des carnets de correspondance destinés aux élèves de collège, le remboursement des frais de stage en entreprise (hébergement et restauration) pour les élèves sous statut scolaire des lycées professionnels, accueillis en entreprise dans le cadre de leur formation, le remboursement au centre français d’exploitation du droit de copie (CFC) des droits liés à la reproduction des œuvres protégées.
 
@@ -4262,7 +4154,6 @@ Les frais de déplacement ont notamment pour objet d’indemniser les personnels
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2021 -->
 
 Les services partagés, notamment en collège, ont une incidence sur les consommations des actions 01, 02, 03 et 05 (12 032 641 € contre ouverts 12 666 743 € en LFI).
 
@@ -4275,7 +4166,6 @@ Les dépenses imputées sur les autres actions s’élèvent à 442 848 € et 
 En 2021, le montant de crédits consommés en frais de déplacement a augmenté de près de 25  % par rapport à 2020. Cette évolution s’explique par un moindre impact de la crise sanitaire en 2021 par rapport à 2020. Ce montant est inférieur de 7 % par rapport aux dépenses constatées en 2019, avant la crise sanitaire.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 123 -->
 
 <!-- tableau id=p123-t164 pages=123 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4309,7 +4199,6 @@ En 2021, le montant de crédits consommés en frais de déplacement a augmenté 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -4340,7 +4229,6 @@ Ces crédits ont permis le financement en 2021 sur le programme 141 de deux mesu
 - « Cordées de la réussite » : ce dispositif propose un accompagnement des élèves dans leur parcours d’orientation. L’objectif est d’introduire une plus grande équité sociale dans l’accès aux formations de l’enseignement supérieur. La dépense 2021 s’est élevée à 4 000 500 € et a concerné 220 000 élèves (cible initiale de 200 000).
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 125 -->
 
 <!-- tableau id=p125-t152 pages=125 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4385,7 +4273,6 @@ Les transferts aux collectivités territoriales correspondent pour l’essentiel
 - à la subvention versée à la Polynésie française à hauteur de 2 279 388 € pour ce qui concerne les dépenses liées à l’enseignement général et technologique au collège (cf. autres coûts synthétiques transversaux).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2021 -->
 
 Les transferts aux autres collectivités recouvrent :
 
@@ -4422,7 +4309,6 @@ Ces crédits ont permis le financement en 2021 sur le programme 141 de deux mesu
 - « Cordées de la réussite » : ce dispositif propose un accompagnement des élèves dans leur parcours d’orientation. L’objectif est d’introduire une plus grande équité sociale dans l’accès aux formations de l’enseignement supérieur. La dépense 2021 s’est élevée à 4 000 500 € et a concerné 220 000 élèves (cible initiale de 200 000).
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 127 -->
 
 <!-- tableau id=p127-t172 pages=127 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4466,7 +4352,6 @@ Les transferts aux collectivités territoriales correspondent principalement, d�
 Les transferts aux autres collectivités correspondent à des subventions versées à des associations, à des établissements publics, à des GIP et s’élèvent à 759 317 € en AE=CP.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p128-t178 pages=128 -->
 - **Titre** : ACTION 03 – Enseignement professionnel sous statut scolaire
@@ -4495,7 +4380,6 @@ Ces crédits ont permis le financement en 2021 sur le programme 141 de deux mesu
 - « Cordées de la réussite » : ce dispositif propose un accompagnement des élèves dans leur parcours d’orientation. L’objectif est d’introduire une plus grande équité sociale dans l’accès aux formations de l’enseignement supérieur. La dépense 2021 s’est élevée à 4 000 500 € et a concerné 220 000 élèves (cible initiale de 200 000).
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 129 -->
 
 <!-- tableau id=p129-t152 pages=129 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4537,7 +4421,6 @@ Les transferts aux autres collectivités, à hauteur de 293 633 €, correspond
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p130-t152 pages=130 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4585,7 +4468,6 @@ La consommation correspond pour l’essentiel à des subventions versées à des
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 131 -->
 
 Le décret n°2021-1509 du 19 novembre 2021 portant transfert de crédits a opéré un mouvement de 28 661 753 € en AE=CP de titre 2 en provenance du programme 364 « Cohésion » de la mission « Plan de relance » vers le programme 141 « Enseignement public du second degré ».
 
@@ -4623,7 +4505,6 @@ Des réimputations et des rétablissements de crédits expliquent la consommatio
 Les transferts aux collectivités territoriales correspondent, d’une part, à la subvention versée à la Polynésie française à hauteur de 403 590 € pour ce qui concerne les dépenses liées à l’enseignement post-baccalauréat en lycée (cf. autres coûts synthétiques transversaux) et aux transferts directs aux EPLE pour le financement des crédits pédagogiques à hauteur de 308 642 €.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2021 -->
 
 Les transferts aux autres collectivités correspondent à des subventions versées à des établissements publics et à des associations qui apportent localement leur concours à des activités pédagogiques.
 
@@ -4670,7 +4551,6 @@ Cette action regroupe les crédits consacrés aux besoins éducatifs dans le cad
 - 83 500 € à des GIP.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 133 -->
 
 Concernant les dispositifs relais, près de 404 dispositifs relais (265 classes, 131 ateliers et 8 internats tremplins) ont été mis à la disposition des élèves au cours de l’année 2020 - 2021. Plus de 7 000 élèves ont bénéficié de ces dispositifs.
 
@@ -4709,7 +4589,6 @@ Le niveau de consommation de crédits constaté sur la seule action 06 ne reflè
 Les autres dépenses de fonctionnement (5 729 € en CP) correspondent à diverses dépenses pédagogiques pour l’aide à l’insertion professionnelle.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -4753,7 +4632,6 @@ Le dispositif « Ingénieurs pour l’école » (IPE) a bénéficié d’une s
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 135 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -4798,7 +4676,6 @@ Frais de déplacement : 83 811 € (cf. coûts synthétiques transversaux).
 Le montant exécuté sur le titre 3 (8 786 € en AE et 8 923 € en CP) s’explique par un rétablissement de crédits réalisé par l’académie de Créteil et correspondant à des remboursements d’avances.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -4848,7 +4725,6 @@ L’exécution 2021, en baisse de 51 % par rapport à 2020, s’explique essent
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 137 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -4892,7 +4768,6 @@ La répartition est la suivante :
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p138-t175 pages=138 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4936,7 +4811,6 @@ La répartition est la suivante :
 Les dépenses des frais de déplacement s’élèvent à 7 246 165 € en AE et 7 241 394 € en CP.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2021 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 139 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -4964,7 +4838,6 @@ Polynésie française : 17 159 € de CP ont été consommés au titre des fr
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5005,7 +4878,6 @@ Polynésie française : 17 159 € de CP ont été consommés au titre des fr
 # PROGRAMME 230 : Vie de l'élève
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Vie de l'élève Programme n° 230 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -5028,7 +4900,6 @@ Le premier objectif du programme « Vie de l’élève », « Faire respecter
 L’absentéisme, mesuré à partir de 4 demi-journées d’absence non justifiées dans le mois (indicateur 1.1) a baissé en janvier 2021 au collège (4,1 % ; -0,3 point), au lycée d’enseignement général et technologique (4,6 % ; -3 points) et au lycée professionnel (15,6 % ; -7,3 points).
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Programme n° 230 Vie de l'élève 143 -->
 
 Ces évolutions doivent être appréciées en tenant compte d’un contexte de gestion des absences plus complexe qu’en janvier 2020, du fait d’enseignements en partie à distance, surtout au lycée, ce qui a pu nuire à l’exhaustivité de la mesure de l’absentéisme.
 
@@ -5049,7 +4920,6 @@ Dans le cadre des mesures prises lors du Grenelle contre les violences conjugale
 Le soutien des écoles et établissements qui s’engagent dans la démarche d’amélioration du climat scolaire est assuré par les groupes académiques et départementaux dédiés, les ressources pédagogiques en ligne et l’application nationale d’enquête de climat scolaire.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Vie de l'élève Programme n° 230 Bilan stratégique PLR 2021 -->
 
 Le travail conjoint du Conseil des sages de la laïcité, de l’équipe nationale et des équipes académiques « Valeurs de la République », au sein du carré régalien, permet de répondre aux sollicitations des personnels confrontés à des atteintes au principe de laïcité, de diffuser des ressources, de concevoir et mettre en œuvre des formations. Suite aux préconisations d’un rapport de novembre 2019 d’inspecteurs généraux, un plan quadriennal de formation de l’ensemble des personnels aux valeurs de la République est déployé dans chaque académie, en vue d’une appropriation collective de ces valeurs par l’ensemble des membres d’un même établissement. Le vade-mecum «  La laïcité à l’École », régulièrement actualisé, constitue une aide à la résolution des difficultés. Les remontées d'informations et recensions d'incidents sont traitées et analysées.
 
@@ -5070,7 +4940,6 @@ La qualité de vie scolaire de plus de 400 000 élèves en situation de handicap
 Avec une hausse annuelle de 13 % du nombre d'élèves ayant une prescription d’aide humaine notifiée par les commissions des droits et de l’autonomie des personnes handicapés à fin décembre 2021 (+17,8  % en 2020, +12,3 % en 2019 ; +13,9 % en 2018), l’augmentation des moyens humains alloués par l’institution scolaire a permis d’accroître fortement le nombre d’élèves bénéficiant d’une aide humaine, mais le taux de couverture des prescriptions a légèrement baissé fin 2021, à 93 % (-0,8 point), le remplacement des absences d'AESH du fait de la pandémie pouvant s'avérer difficile.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Programme n° 230 Vie de l'élève 145 -->
 
 Afin de couvrir l’ensemble des besoins et mieux accompagner les élèves en situation de handicap 4 000 ETP supplémentaires ont été créés la rentrée 2021. Les AESH en dispositif collectif interviennent désormais auprès de l'ensemble des élèves bénéficiant d'une prescription d'aide humaine, notamment dans le cadre des pôles inclusifs d'accompagnement localisés (PIAL). L’effectif total mobilisé s’élève à 125 000 AESH, soit une augmentation de 35  % en cinq ans. Compte tenu des quotités de travail des personnels concernés, cet effectif atteint 77 502 ETP fin décembre 2021 et poursuivra sa hausse en 2022, avec 4 000 nouveaux recrutements prévus à la rentrée 2022.
 
@@ -5097,7 +4966,6 @@ Le téléservice bourses simplifie les démarches, accélère le traitement des 
 ##### INDICATEUR 2.3 : Taux de couverture des prescriptions des commissions des droits et de l'autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Vie de l'élève Programme n° 230 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5154,7 +5022,6 @@ Il s’agit de moyennes dont le niveau et l’évolution doivent être interpré
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 230 Vie de l'élève 147 -->
 
 Commentaires techniques
 
@@ -5215,7 +5082,6 @@ Les réalisations de 2021 correspondent à l'année scolaire 2021-2022, avec des
 Faire respecter l’école, améliorer le climat scolaire et favoriser l’apprentissage de la responsabilité et de la citoyenneté est le premier objectif du programme « Vie de l’élève ». L’école est à la fois le lieu de la transmission des connaissances et celui de l’apprentissage de la citoyenneté et du partage des valeurs de la République. L’ensemble de la communauté éducative doit ainsi prévenir et traiter les problèmes d’absentéisme, de violence entre élèves et vis-à- vis des personnels et favoriser l’implication des élèves dans la vie de leur école ou de leur établissement, en particulier l’implication des lycéens dans les conseils de vie lycéenne.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Vie de l'élève Programme n° 230 Objectifs et indicateurs de performance PLR 2021 -->
 
 L’indicateur 1.1 mesure le manquement à l’obligation scolaire constitué à partir de quatre demi-journées d’absence non justifiées par mois. Les établissements doivent suivre toutes les absences des élèves et prendre contact avec les familles pour rétablir l’assiduité.
 
@@ -5236,7 +5102,6 @@ L’indicateur 1.2 mesure la proportion d’actes de violence grave signalés pa
 Les atteintes aux personnes constituent 76 % des signalements des chefs d’établissement : la part des violences verbales (40 %) dans l’ensemble des déclarations est plus élevée que celle des violences physiques (27 %), quelle que soit la catégorie d’établissement, ce taux de violences physiques étant un peu plus important au collège (28  %) et au LEGT (26 %) qu'au LP (21 %) ; 9 % des signalements sont des violences sexuelles, racket, atteintes à la vie privée, notamment via les réseaux sociaux.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 230 Vie de l'élève 149 -->
 
 Les incidents graves ayant trait à la consommation d'alcool, de stupéfiants ou au trafic de stupéfiants représentent 9  % des incidents signalés au LP comme au LEGT (2 % au collège).
 
@@ -5278,7 +5143,6 @@ Mode de calcul :
 Cet indicateur est établi en rapportant le nombre d’élèves ayant bénéficié d’une visite médicale dans leur 6e année, à l’effectif total des élèves dont l’âge se situe entre 5 et 6 ans, d’une part dans les écoles appartenant à un réseau d’éducation prioritaire renforcé (REP+) – premier sous-indicateur -, d’autre part, dans les écoles appartenant à un réseau d’éducation prioritaire (REP) – second sous-indicateur -.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Vie de l'élève Programme n° 230 Objectifs et indicateurs de performance PLR 2021 -->
 
 L’indicateur est issu d’une enquête spécifique auprès des académies.
 
@@ -5324,7 +5188,6 @@ Proportion d’élèves déclarant aimer beaucoup leur collège : question uniq
 Proportion d’élèves qui trouvent les exigences scolaires excessives : calculée sur les réponses des élèves qui déclarent trouver le travail scolaire fatigant et difficile sur une échelle composite à partir d’une question sur chaque dimension, avec 5 modalités de réponse chacune.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 230 Vie de l'élève 151 -->
 
 Proportion d’élèves déclarant avoir été brimés au moins une fois au collège au cours des deux derniers mois. Depuis l'enquête de 2018, le terme de brimade a été remplacé par celui de harcèlement, désormais largement utilisé en contexte scolaire et présent dans toutes les enquêtes de climat scolaire et de victimation, la question étant précédée d’une définition du harcèlement. Les valeurs présentées correspondent à la modalité de réponse "C'est arrivé une ou deux fois" (au cours des deux derniers mois).
 
@@ -5370,7 +5233,6 @@ Le taux de couverture des notifications de mise à disposition de matériels pé
 Pour les deux ensembles de sous-indicateurs, l’année 2021 correspond à l’année scolaire 2021-2022.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Vie de l'élève Programme n° 230 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -5395,7 +5257,6 @@ L’indicateur 2.3 permet d’apprécier les conditions dans lesquelles l’éco
 Alors que le nombre d’élèves en situation de handicap scolarisés dans l’enseignement public et l’enseignement privé (environ 409 400 élèves à la rentrée 2021) progresse au rythme annuel de 6,6 % (6 % dans le premier degré et 7,3 % dans le second degré), les prescriptions d’aide humaine (279 099 au 31 décembre 2021) ont augmenté de 12,6  % par rapport à fin décembre 2020 (17,8 % l'année précédente). L’aide humaine mutualisée représente 65 % des prescriptions fin décembre 2021.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Programme n° 230 Vie de l'élève 153 -->
 
 Dans ce contexte, l’institution scolaire alloue des moyens humains d'accompagnement en hausse importante, dont l'organisation au sein de pôles inclusifs d'accompagnement localisés (PIAL) est généralisée dans l’ensemble des académies depuis la rentrée scolaire 2021. Le taux de couverture global des prescriptions a légèrement baissé fin 2021, à 93 % (-0,8 point), pour une prévision fixée à 100 %, dans un contexte où les absences des AESH résultant de la pandémie pouvaient être difficiles à remplacer.
 
@@ -5404,7 +5265,6 @@ Les accompagnants d'élèves en situation de handicap (AESH) bénéficient d’u
 Le taux de couverture des prescriptions de mise à disposition de matériels pédagogiques adaptés, qui répondent aux besoins particuliers d’enfants déficients sensoriels ou moteurs scolarisés, baisse en 2021 (67  %, -7,8 points), à un niveau inférieur de 18 points à la prévision, dans un contexte de forte hausse annuelle des prescriptions des CDAPH (+10 %), tandis que les commandes de matériels ont pu être perturbées par les effets de la crise sanitaire.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Vie de l'élève Programme n° 230 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5437,7 +5297,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 230 Vie de l'élève 155 -->
 
 <!-- tableau id=p155-t164 pages=155 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -5485,7 +5344,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Vie de l'élève Programme n° 230 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p156-t164 pages=156 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -5530,7 +5388,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 230 Vie de l'élève 157 -->
 
 <!-- tableau id=p157-t172 pages=157 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5571,7 +5428,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Vie de l'élève Programme n° 230 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p158-t136 pages=158 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -5621,7 +5477,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Programme n° 230 Vie de l'élève 159 -->
 
 <!-- tableau id=p159-t136 pages=159 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -5632,7 +5487,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Vie de l'élève Programme n° 230 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5669,7 +5523,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 230 Vie de l'élève 161 -->
 
 ## Justification au premier euro
 
@@ -5720,7 +5573,6 @@ L’écart entre le PLF et la LFI, soit -5 744 374 € en AE et en CP, s’expl
 - l’amendement AN II-1292 adopté par l’Assemblée nationale le 24 octobre 2020 qui a majoré les crédits hors titre 2 de 1 000 000 € AE=CP afin de renforcer le travail de la médecine scolaire dans l’accompagnement des élèves malades chroniques ;
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2021 -->
 
 - l’amendement Sénat II-653 adopté par l’Assemblée nationale le 25 novembre 2020 qui a majoré les crédits hors titre 2 de 300 000 € en AE=CP afin de renforcer l’éducation à la sexualité à hauteur de trois séances par an ;
 
@@ -5755,7 +5607,6 @@ Divers mouvements législatifs et réglementaires ont modifié le montant des cr
 - - 10 000 € en AE=CP du programme 230 à destination du programme 105 « Action de la France en Europe et dans le monde » de la mission Action extérieure de l’État , correspondant au ≪ ≫ financement pour l’année 2021 par le MENJS de l’association mémorielle « Ibuka » ;
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 230 Vie de l'élève 163 -->
 
 - +12 000 000 € en AE=CP du programme 304 « Inclusion sociale et protection des personnes » de la mission « Solidarité, insertion et égalités des chances » à destination du programme 230, permettant la mise en œuvre de la mesure « petits déjeuners à l’école » dans le cadre de la stratégie nationale de lutte contre la pauvreté ;
 
@@ -5793,7 +5644,6 @@ La réserve de précaution a été mouvementée au cours de l’année 2021 à p
 Le solde de crédits hors-titre 2 a été dégelé le 18 novembre 2021 pour un montant de 96 267 942 € en AE=CP.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2021 -->
 
 Les crédits de titre 2  mis en réserve (14 132 716 € en AE=CP) ont été intégralement dégelés le 18 novembre 2021 dans le cadre de la préparation des travaux de pré-liquidation de la paye.
 
@@ -5826,7 +5676,6 @@ Plusieurs mouvements de fongibilité asymétrique, pour un montant total de 5 7
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 230 Vie de l'élève 165 -->
 
 <!-- tableau id=p165-t127 pages=165 -->
 - **Unité** : (en ETPT)
@@ -5862,7 +5711,6 @@ L'écart à la LFI est de -1 446 ETPT soit 2,30 % du plafond du programme. Il p
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2021 -->
 
 ##### RÉPARTITION DES EFFECTIFS
 
@@ -5897,7 +5745,6 @@ Pour l'ensemble des personnels, ces entrées sont supérieures de 52 ETP aux pr�
 Globalement, compte tenu de sorties plus dynamiques, le solde des entrées et des sorties sur ce programme est inférieur de 250 ETP à la LFI. Ces moindres recrutements ont été rattrapés début 2022.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 230 Vie de l'élève 167 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5949,7 +5796,6 @@ L’action 01 « Vie scolaire et éducation à la responsabilité » comprend 
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p168-t164 pages=168 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -6015,7 +5861,6 @@ Le montant de l’allocation de retour à l’emploi (ARE) s’élève à 19,2 
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 230 Vie de l'élève 169 -->
 
 La ligne « Débasage de dépenses au profil atypique » (3,82 M€) correspond aux retenues pour faits de grèves constatées en 2020 (+0,8 M€), aux rétablissements de crédits (+6,3 M€ hors CAS pensions) et aux fongibilités (-0,2 M€).
 
@@ -6048,7 +5893,6 @@ La ligne « Autres variations des dépenses de personnel » (+17,97 M€) corre
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2021 -->
 
 Les coûts globaux sont calculés à partir du plafond d'emplois de chaque catégorie, sur l'ensemble des dépenses exécutées en 2021, hors prestations sociales et hors heures supplémentaires et vacations du dispositif de l'accompagnement qui peuvent être versées à des personnes émargeant sur les autres programmes de la mission.
 
@@ -6079,7 +5923,6 @@ La troisième tranche de revalorisation de l'indemnité REP+ a également été 
 L'enveloppe allouée permet par ailleurs de financer la poursuite de la mise en œuvre des mesures de revalorisation issues du protocole Parcours professionnels, carrières et rémunérations à hauteur de 0,4 M€.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 230 Vie de l'élève 171 -->
 
 ### Dépenses pluriannuelles
 
@@ -6126,7 +5969,6 @@ Depuis la transformation en 2020 des derniers contrats aidés sur mission d’as
 - amélioration des conditions d’accès à la validation des acquis de l’expérience.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2021 -->
 
 La masse salariale des AESH en 2021 se décompose en :
 
@@ -6161,7 +6003,6 @@ En 2021, la crise sanitaire a conduit le ministère à réaliser diverses dépen
 - Une avance de trésorerie de 1,2 M€ en faveur d’un GRETA dont la situation budgétaire a été mise en difficulté du fait de la crise sanitaire .
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 230 Vie de l'élève 173 -->
 
 <!-- tableau id=p173-t164 pages=173 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6195,12 +6036,10 @@ En 2021, la crise sanitaire a conduit le ministère à réaliser diverses dépen
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2021 -->
 
 L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion ; ce qui se traduit chaque année par un différentiel de la consommation en AE et CP dont le volume n’est pas prévisible mais qui reste très marginal.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 230 Vie de l'élève 175 -->
 
 ### Justification par action
 
@@ -6245,7 +6084,6 @@ Ces crédits de fonctionnement ont permis de financer les dépenses relatives à
 La prévision 2021 était estimée à 18 600 000 €. La dépense a été réalisée pour un montant de 17 309 930 € en AE et 17 222 182 € en CP.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2021 -->
 
 Cette dépense se décompose comme suit :
 
@@ -6286,7 +6124,6 @@ L’agrément n° NA-000-21-00235-00 délivré le 17 juin 2021 au ministère de 
 L’organisme d’accueil doit verser aux volontaires une prestation nécessaire à leur subsistance, leur équipement, leur hébergement ou leur transport. Cette prestation, dont le montant mensuel est fixé à 107,58  € par volontaire depuis le 1er février 2017, est versée par l’intermédiaire de l’ASP. Le montant de la subvention versée par le MENJS à l’ASP au titre de l’année 2021 s’élève à 15 343 609 €, dont 2 013 620 € sont issus de la trésorerie du dispositif « fonds de soutien au développement des activités périscolaires » détenue par l’ASP.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 230 Vie de l'élève 177 -->
 
 ##### Transferts aux collectivités locales (catégorie 63) : 1 490 128 923 € en AE et 1 490 099 092 € en CP.
 
@@ -6337,7 +6174,6 @@ Ces subventions sont versées aux EPLE sous forme de ressources globalisées. Il
 Les crédits ainsi affectés permettent de financer des actions d’information et de sensibilisation, ainsi que la diffusion de brochures et de supports pédagogiques.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2021 -->
 
 ##### Prise en charge de la rémunération des personnels mis à disposition de la Polynésie française : 4 577 000 € en AE=CP
 
@@ -6381,7 +6217,6 @@ Depuis la rentrée scolaire 2021, il ne subsiste que 1 500  contrats aidés cor
 Corrigée des erreurs d’imputation, l’exécution de l’action 2 s’élève à 4 673 496 € en AE et 4 695 773 € en CP.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 230 Vie de l'élève 179 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -6411,7 +6246,6 @@ En 2021, 8 villes ont été destinataires de cette subvention versée par les ac
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p180-t152 pages=180 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6454,7 +6288,6 @@ Ces dépenses de fonctionnement ont permis aux académies de financer l’organi
 Ces dépenses concernent les frais de déplacement des accompagnants des élèves en situation de handicap (AESH). La synthèse des frais de déplacement est présentée dans les coûts synthétiques transversaux.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 230 Vie de l'élève 181 -->
 
 ##### Gratification des stagiaires : 63 180 € en AE et 24 748 € en CP
 
@@ -6505,7 +6338,6 @@ Les subventions de fonctionnement versées aux maisons départementales des pers
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2021 -->
 
 Corrigée des erreurs d’imputation, l’exécution de l’action 4 s’élève à 763 109 459 € en AE et 762 719 772 € en CP.
 
@@ -6546,7 +6378,6 @@ Au 31 décembre 2021, il est constaté un reste à payer de 0,4 M€ au vue des
 Le constat de rentrée 2021 fait état d’une baisse du nombre d’élèves boursiers de -2,4 % au collège et -0,2 % en lycée par rapport à la rentrée scolaire 2020.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 230 Vie de l'élève 183 -->
 
 Dans le cadre du plan gouvernemental « égalité des chances » deux mesures ont été mises en œuvre à la rentrée 2021 :
 
@@ -6584,7 +6415,6 @@ Le coût forfaitaire d’un petit-déjeuner s’élève à 1,30 € en métropo
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p184-t152 pages=184 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6640,7 +6470,6 @@ Les établissements restant à la charge de l’État sont :
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 230 Vie de l'élève 185 -->
 
 <!-- tableau id=p185-t114 pages=185 -->
 | Saint-Pierre et Miquelon |  |  |
@@ -6691,7 +6520,6 @@ Conformément aux dispositions de la convention du 14 novembre 2011, il est pré
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2021 -->
 
 Corrigée des erreurs d’imputation, l’exécution de l’action 6 s’élève à 153 607 775 € en AE et 153 557 037 € en CP.
 
@@ -6730,7 +6558,6 @@ Ce versement a permis de financer deux campagnes d’aides :
 - en mars-juin, le versement du solde de l’aide 2020-2021 (soit 2/3 du montant total de l’aide et régularisation sur la base du nombre d’élèves scolarisés à la rentrée 2020). Les moyens financiers mobilisés pour le solde au titre de la campagne 2020-2021 s’élèvent à 41 M€ ;
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 230 Vie de l'élève 187 -->
 
 - en novembre-décembre, le versement de l’acompte de l’aide 2021-2022 aux communes et aux OGEP éligibles à l’aide de l’État, soit ceux ayant conclu un projet éducatif territorial (PEDT). L’acompte correspondant au tiers de l’aide totale est versé au cours du dernier trimestre de l’année n (sur la base des effectifs élèves scolarisés à la rentrée n-1).
 
@@ -6767,7 +6594,6 @@ La démarche des cités éducatives, initiée en 2019, concerne 126 cités éduc
 La part État du cofinancement (à parité avec les collectivités territoriales) est de 15 000 € par cité éducative.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2021 -->
 
 - Un livre pour les vacances : 1 063 440€
 
@@ -6810,7 +6636,6 @@ Les subventions attribuées aux associations assurant la mise en œuvre des poli
 Pour rappel, 330 000 € sont versés aux établissements publics au titre du soutien aux politiques éducatives (cf. subventions pour charge de service public mentionnées plus haut).
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 230 Vie de l'élève 189 -->
 
 En 2021, un financement d’un montant de 1 200 000 € a été alloué à l’Union nationale du sport scolaire (UNSS) au titre de la participation du MENJS à l’organisation de l’évènement culturel et sportif « Les Gymnasiades Normandie 2022 ».
 
@@ -6850,7 +6675,6 @@ Enfin, en 2021, la convention pluri annuelle d’objectifs SOS Racisme, qui se t
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p190-t114 pages=190 -->
 | ETABLISSEMENTS PUBLICS |  |  |
@@ -6889,7 +6713,6 @@ Enfin, en 2021, la convention pluri annuelle d’objectifs SOS Racisme, qui se t
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Programme n° 230 Vie de l'élève 191 -->
 
 <!-- tableau id=p191-t161 pages=191 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Scolarisation à 3 ans
@@ -6925,7 +6748,6 @@ Cet accompagnement financier ne concerne que les dépenses nouvelles de fonction
 En 2021, 257 communes ont effectué une demande de ressources complémentaires au titre de l’instruction obligatoire à 3 ans dans l'enseignement public et privé sous contrat. Au total, 15 119 759 € ont été délégués aux académies et 14 723 740 € ont donné lieu à une délégation aux communes. Le solde des crédits délégués aux académies (396 019 €) n’ayant pas pu être versé aux communes en fin de gestion 2021 en raison de la clôture budgétaire, sera versé en 2022.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6965,7 +6787,6 @@ En 2021, 257 communes ont effectué une demande de ressources complémentaires a
 # PROGRAMME 139 : Enseignement privé du premier et du second degrés
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Enseignement privé du premier et du second degrés Programme n° 139 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6988,7 +6809,6 @@ La mise à disposition de moyens complémentaires dans les établissements priv�
 En 2021, la priorité ministérielle donnée à l’école inclusive, dont l’enseignement privé sous contrat bénéficie au même titre que l’enseignement public, s’est traduite par la poursuite du recrutement d’accompagnants d’élèves en situation de handicap (AESH) et le déploiement des pôles inclusifs d’accompagnement personnalisé (PIAL), permettant une plus grande réactivité dans l’organisation de l’accompagnement humain.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Bilan stratégique Programme n° 139 195 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -7025,7 +6845,6 @@ En 2021, la priorité ministérielle donnée à l’école inclusive, dont l’e
 ##### INDICATEUR 4.3 : Nombre d'académies bénéficiant d'une dotation en personnels équilibrée
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7074,7 +6893,6 @@ L’indicateur relatif à l’évaluation de CE2 a été renseigné au RAP 2020.
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 197 -->
 
 Commentaires techniques
 
@@ -7125,7 +6943,6 @@ Les réalisations 2020 se situent, pour les deux composantes de cet indicateur, 
 Concernant l’indicateur 1.2 « Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun », la réalisation 2021 se situe là encore, pour les deux composantes de cet indicateur, en deçà de la prévision qui avait été réalisée.  Pour la composante « comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit », cette proportion, qui s’élève à 90,2 % sur le champ de l’enseignement privé sous contrat, est inférieure de 0,8 point à la prévision faite au PAP 2021, soit une réalisation très légèrement inférieure. Pour information, cette proportion s’élevait à 89,8 % lors de l’évaluation conduite en 2018.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLR 2021 -->
 
 S’agissant de la composante « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques », le résultat 2021 est, quant à lui, nettement en-dessous de la prévision effectuée puisque la proportion d’élèves qui la maitrise, en fin de sixième, est, pour l’ensemble des établissements privés sous contrat, de 84,9  %, soit 8,1 points de moins que la prévision qui avait été fixée au PAP 2021. Pour information, la réalisation s’élevait à 86,9  % lors de l’évaluation conduite en 2018.
 
@@ -7142,7 +6959,6 @@ Cette réalisation 2021 vient, en tout état de cause, renforcer la pertinence, 
 - des dispositifs innovants visant à inscrire les apprentissages dans une continuité avec les temps non scolaires tels que les stages de remise à niveau durant les vacances scolaires, les stages de réussite ou encore le dispositif dit « Vacances apprenantes - École ouverte » qui a fait l’objet d’une reconduction à l’été 2021 afin de permettre aux élèves (du CP à la terminale) de bénéficier de soutien scolaire et d’activités pédagogiques diversifiées pendant les vacances.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 199 -->
 
 #### OBJECTIF
 
@@ -7195,7 +7011,6 @@ Les indicateurs sont présentés avec leur intervalle de confiance à 95 %, ind
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLR 2021 -->
 
 Commentaires techniques
 
@@ -7255,7 +7070,6 @@ Les sous-indicateurs (CAP, baccalauréat professionnel et BTS) sont calculés se
 Il ne s’agit pas du taux d’accès au diplôme d’une cohorte réelle d’élèves, mais d’un taux fictif, obtenu en effectuant le produit de taux d’accès intermédiaires observés la même année, pour des élèves de niveaux différents.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 201 -->
 
 Ainsi, pour le CAP, l’indicateur se fonde sur les taux d’accès de 1ère année en 2ème année, et de 2ème année au diplôme du CAP l’année scolaire considérée : dire que le taux d’accès au CAP des élèves de 1ère année de CAP par la voie scolaire est de 72,9 % en 2019 signifie qu’un élève de 1ère année de CAP sous statut scolaire en 2018-2019 a 72,9 % de chances d’obtenir le CAP, s’il rencontre dans sa scolarité au lycée professionnel les mêmes taux de passage en classe supérieure et de réussite à l’examen que ceux constatés en 2019.
 
@@ -7294,7 +7108,6 @@ L’indicateur 2.1 « Proportion d’élèves maîtrisant, en fin de troisième
 Conformément à l’article L.121-1 du code de l’éducation, modifié par la loi n° 2013-595 du 8 juillet 2013 d'orientation et de programmation pour la refondation de l'école de la République, les collèges et les lycées doivent contribuer à favoriser la mixité et l’égalité entre les hommes et les femmes, notamment en matière d’orientation. Or, des différences persistent dans l’orientation et le choix des spécialités reste marqué par des stéréotypes. Les réalisations 2021 des différents sous-indicateurs de l’indicateur 2.2 « Mixité des filles et des garçons dans les formations technologiques et professionnelles » sont, comme observé en 2020, en progression à l’exception du sous-indicateur relatif à la proportion de filles en terminale professionnelle des spécialités de la production ( 11,6 % en 2021 contre 11,9 % en 2020). S’agissant des autres sous-indicateurs, ceux-ci connaissent tous des réalisations 2021 supérieures à celles observées en 2020 et dessinent une tendance de hausse progressive et structurelle. La proportion de filles en terminale STI2D (7,2 %) est en hausse de 0,7 point par rapport à la réalisation 2020 (6,5 %) et de 1 point par rapport à la réalisation 2019 (6,2 %). A l’instar de ce sous-indicateur, la réalisation 2021 de la proportion de garçons en terminale ST2S
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLR 2021 -->
 
 (15,4 %) connaît également une progression continue (+0,1 point par rapport à l’année 2020, +1,3 point par rapport à l’année 2019), de même que de la proportion de garçons en terminale professionnelle des spécialités plurivalentes sanitaires et sociales (10,9 % en 2021 soit +0,5 point par rapport à l’année 2020 et +1,3 point par rapport à l’année 2019).
 
@@ -7313,7 +7126,6 @@ La proportion d’élèves en retard à l’entrée en troisième a connu une di
 En outre, toujours dans ce but de favoriser la fluidité des parcours scolaires, l’article D. 331-62 du code de l’éducation prévoit que le redoublement ne peut être décidé par le chef d’établissement qu’à titre exceptionnel. Depuis 2018, le dispositif de prévention et d’accompagnement de la mise en œuvre du redoublement est déployé afin d’identifier et de résoudre les difficultés d’apprentissage le plus tôt possible (décret n° 2018-119 du 20 février 2018 relatif au redoublement). Ainsi, des mesures d’accompagnement pédagogique sont mises en place en cours d’année scolaire lorsque des difficultés importantes d’apprentissage sont détectées. Le redoublement ne peut intervenir que lorsque ces mesures n’ont pas permis de résoudre les difficultés constatées, et après une phase de dialogue avec les élèves concernés et leurs représentants légaux.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 203 -->
 
 #### OBJECTIF
 
@@ -7378,7 +7190,6 @@ Il s’agit des bacheliers inscrits dans un établissement d’enseignement sup�
 - Dénominateur : bacheliers session N appartenant à une PCS défavorisée, hors bacheliers agricoles.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLR 2021 -->
 
 Biais possibles  :
 
@@ -7442,7 +7253,6 @@ L’indicateur mesure l’écart entre le taux d’emploi des sortants de lycée
 Champ : France métropolitaine + DOM. Sont interrogés, en février de l’année suivant leur sortie, tous les élèves sortants de formation professionnelle (BTS inclus) dans un établissement du 2nd degré public ou privé (enquête IVA).
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 205 -->
 
 Mode de collecte des données de base : les établissements scolaires interrogent par voie postale les élèves n’étant plus scolarisés dans un établissement du second degré de l’académie. Les élèves ont également accès au questionnaire sur internet. Des relances sont effectuées par courrier ou téléphone (enquête IVA).
 
@@ -7475,7 +7285,6 @@ La circulaire n° 2013-0012 du 18 juin 2013 a eu pour objet de présenter les mo
 L’indicateur 3.2 « Écarts de pourcentage entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée selon le niveau de diplôme, et les 25-49 ans en situation d’emploi » était renseigné jusqu'en 2019 sur la base de l’enquête IVA. À partir de 2020, le dispositif d’enquête a été rénové, dans le but notamment de permettre, conformément aux dispositions de la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, la publication d’indicateurs sur le parcours scolaire et l’insertion dans l’emploi des jeunes en formation professionnelle, par la voie scolaire ou l’apprentissage, au niveau de chaque CFA et lycée professionnel. Le taux d’emploi des jeunes sortants du lycée (hors ceux poursuivant des études) n’est plus estimé sur une base déclarative 7 mois après la sortie du lycée, mais calculé grâce au rapprochement des bases de données administratives relatives à la scolarité et à l’emploi (notamment la déclaration sociale nominative) sur une semaine de référence 6 mois après la fin de la scolarité. Cette évolution permet de gommer les biais du dispositif précédent qui étaient liés à un taux de réponse moyen de 54 %.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLR 2021 -->
 
 Cet indicateur a fait l’objet d’une surppression, à compter du PAP 2022, il lui a été substitué un nouvel indicateur « Taux d'emploi 6 mois après la sortie de formation selon le diplôme préparé » basé sur le dispositif InserJeunes, qui permet de rendre compte de l'insertion professionnelle des sortants de formation professionnelle en lycée. La première mesure du taux d'emploi, utilisée pour cet indicateur, est réalisée 6 mois après la sortie de formation, puis renouvelée 12, 18 et 24 mois après cette sortie. Outre les taux d'emploi après la sortie de formation, le dispositif InserJeunes constitue un outil permettant aux jeunes de mieux préparer leur projet de formation, dans la mesure où il permet de calculer et de diffuser (sous réserve d'effectifs suffisants) pour chaque établissement des indicateurs relatifs aux taux de poursuite d'études, d'interruption en cours de formation, et à la valeur ajoutée de l'établissement sur le taux d'emploi.
 
@@ -7515,7 +7324,6 @@ Sous-indicateurs 1 et 4 : les taux de couverture des notifications d’affectat
 L’enquête en ligne DEPP – DGESCO sur la scolarisation des élèves en situation de handicap, remplies par les enseignants référents de ces élèves, permettent de savoir quels élèves étaient scolarisés en ULIS école ou en ULIS, et de comptabiliser le nombre des notifications correspondantes, nécessaire au calcul du taux de couverture. Cette enquête est arrêtée au 15 novembre de l’année N.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 207 -->
 
 Sous-indicateurs 2 et 5 : le nombre de notifications d’affectation en ULIS école ou en ULIS est donné pour information, de manière à pouvoir interpréter l’évolution du taux de couverture ; il est disponible en janvier n+1 pour l’année scolaire n/n+1.
 
@@ -7578,7 +7386,6 @@ On estime donc que lorsque l’ensemble des 30 académies disposera d’une dota
 Une dotation globale non équilibrée ne témoigne pas nécessairement d’un manque de moyens. L’absence d’équilibre peut en effet aussi bien résulter d’une sur-dotation que d’une sous-dotation par rapport au P/E théorique de l’académie.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -7591,7 +7398,6 @@ L’indicateur 4.2 avait pour objectif de mesurer la capacité des établissemen
 Bien que la réalisation 2021 soit inférieure de 1 point par rapport à 2020, les moyens de l’enseignement privé demeurent répartis équitablement sur l’ensemble du territoire (indicateur 4.3) : 21 académies sur 30 se situent dans les limites préconisées pour garantir un taux d’encadrement comparable à la moyenne nationale du secteur.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Enseignement privé du premier et du second degrés Programme n° 139 209 -->
 
 ## Présentation des crédits
 
@@ -7670,7 +7476,6 @@ Bien que la réalisation 2021 soit inférieure de 1 point par rapport à 2020, l
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Enseignement privé du premier et du second degrés Programme n° 139 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7708,7 +7513,6 @@ Bien que la réalisation 2021 soit inférieure de 1 point par rapport à 2020, l
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Enseignement privé du premier et du second degrés Programme n° 139 211 -->
 
 <!-- tableau id=p211-t326 pages=211 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -7744,7 +7548,6 @@ Bien que la réalisation 2021 soit inférieure de 1 point par rapport à 2020, l
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Enseignement privé du premier et du second degrés Programme n° 139 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p212-t152 pages=212 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7791,7 +7594,6 @@ Bien que la réalisation 2021 soit inférieure de 1 point par rapport à 2020, l
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Enseignement privé du premier et du second degrés Programme n° 139 213 -->
 
 <!-- tableau id=p213-t136 pages=213 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -7839,7 +7641,6 @@ Bien que la réalisation 2021 soit inférieure de 1 point par rapport à 2020, l
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -7894,7 +7695,6 @@ Bien que la réalisation 2021 soit inférieure de 1 point par rapport à 2020, l
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 215 -->
 
 L’écart entre le PLF et la LFI s’explique par l’amendement AN-1250, adopté le 14 décembre 2020 en seconde lecture, qui est venu minorer la dotation du programme de -1 380 000 € en AE=CP dans le cadre d’une taxation interministérielle.
 
@@ -7927,7 +7727,6 @@ En 2021, aucun rattachement n’a eu lieu sur le fonds de concours 1-2-00440 « 
 Aucune consommation n’a été effectuée en gestion 2021 sur ce fonds.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p216-t164 pages=216 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -7974,7 +7773,6 @@ En 2021, aucune mesure de fongibilité asymétrique n’a été mise en œuvre.
 Les réalisations retracées dans ces tableaux, exprimées en ETPT, intègrent l’effet en 2021 des mesures intervenues à la rentrée scolaire 2020 (2/3 d’année), l’effet des mesures intervenues à la rentrée scolaire 2021 (1/3 d’année) ainsi que l’impact des mesures intervenues en janvier 2021 en année pleine.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 217 -->
 
 Les réalisations retracent, au-delà de l’impact des schémas d’emplois, un effet frictionnel variable d’une année sur l’autre lié à des variations saisonnières (sous-consommation en contractuels durant les vacances scolaires, pics de remplacement…).
 
@@ -8023,7 +7821,6 @@ Les 4 779 départs des personnels enseignants des premiers et seconds degrés co
 Globalement, les sorties réalisées sont supérieures de 531 ETP aux prévisions de la LFI.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2021 -->
 
 ENTREES REALISEES EN 2021
 
@@ -8075,7 +7872,6 @@ Les enseignants affectés dans des établissements d’enseignement qui ne const
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 219 -->
 
 Certains enseignants interviennent au titre de plusieurs actions. Les systèmes d’information ne permettent pas de prendre en compte ces situations dans les ventilations par actions. Par exemple, il est fréquent que des enseignants qui enseignent dans les sections de BTS interviennent à la fois en enseignement général et en enseignement post baccalauréat.
 
@@ -8156,7 +7952,6 @@ Cette diminution s’écarte légèrement de la prévision inscrite en LFI 2021(
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2021 -->
 
 La ligne ''Débasage de dépenses au profil atypique" correspond principalement à la dépense 2020 liée au versement de l'indemnité de garantie individuelle du pouvoir d'achat (GIPA) (-0,45 M€), aux retenues pour faits de grèves constatées en 2020 (+0,51 M€), aux rétablissements de crédits (+9,52 M€) et à la compensation du versement exceptionnel au RETREP en 2020 (-33 M€).
 
@@ -8177,7 +7972,6 @@ La ligne "Autres" de la rubrique "Autres variations des dépenses de personnel" 
 - des variations sur diverses dépenses (prestations, autres indemnités et cotisations sociales).
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 221 -->
 
 <!-- tableau id=p221-t136 pages=221 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -8216,7 +8010,6 @@ Cette enveloppe a également permis de finaliser la convergence du taux d'accès
 Elle permet par ailleurs de financer la poursuite de la mise en œuvre du protocole parcours, carrières et rémunérations (3,9 M€).
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p222-t164 pages=222 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8250,12 +8043,10 @@ Elle permet par ailleurs de financer la poursuite de la mise en œuvre du protoc
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 223 -->
 
 L’essentiel des consommations de ce programme s’effectue en AE=CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion, ce qui se traduit chaque année par un différentiel de la consommation en AE et en CP dont le volume n’est pas prévisible mais reste très marginal.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -8294,7 +8085,6 @@ La consommation retracée ici au titre des dépenses de fonctionnement correspon
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 225 -->
 
 <!-- tableau id=p225-t152 pages=225 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8338,7 +8128,6 @@ La consommation retracée ici au titre des dépenses de fonctionnement correspon
 La consommation retracée ici au titre des dépenses de fonctionnement correspond à une erreur d’imputation.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p226-t161 pages=226 -->
 - **Titre** : ACTION 04 – Enseignement général et technologique en lycée
@@ -8383,7 +8172,6 @@ La consommation retracée ici au titre des dépenses de fonctionnement correspon
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 227 -->
 
 <!-- tableau id=p227-t180 pages=227 -->
 - **Titre** : ACTION 06 – Enseignement post-baccalauréat en lycée
@@ -8422,7 +8210,6 @@ Ces crédits ont permis le financement en 2021 sur le programme 139 d’une mesu
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p228-t161 pages=228 -->
 - **Titre** : ACTION 07 – Dispositifs spécifiques de scolarisation
@@ -8467,7 +8254,6 @@ Ces crédits ont permis le financement en 2021 sur le programme 139 d’une mesu
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 229 -->
 
 Les dépenses d’intervention s’élèvent à 82 437 066 € en AE et 82 383 715 € en CP (84 363 280 € en AE et en CP prévus en LFI).
 
@@ -8506,7 +8292,6 @@ Une dépense a été exécutée à hauteur de 0,04 M€ au titre de l’année 
 Pour l’année 2021, les fonds sociaux se sont élevés à 3 883 302 €, soit une exécution inférieure de 572 877 € à la prévision inscrite en LFI qui ont fait l’objet d’une annulation dans le cadre des lois de finances rectificatives pour 2021 (cf. supra).
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p230-t161 pages=230 -->
 - **Titre** : ACTION 09 – Fonctionnement des établissements
@@ -8546,7 +8331,6 @@ Le forfait d’externat, régi par l’article L. 442-9 du code de l’Éducatio
 La dépense au titre du forfait d’externat, soit 677,3 M€ pour l’année 2021, est inférieure de 2,8 M€ à la prévision inscrite en LFI.
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 231 -->
 
 - Part « personnels » : 677 256 589 € en AE et en CP ( 680 033 009 € en LFI ) :
 
@@ -8593,7 +8377,6 @@ Cette participation a couvert le financement des dispositifs pédagogiques suiva
 - l’achat de documents pédagogiques destinés aux élèves des lycées professionnels.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p232-t146 pages=232 -->
 - **Titre** : Ce financement se répartit de la façon suivante :
@@ -8635,7 +8418,6 @@ Le contrat en vigueur signé le 22 décembre 2016 entre l’État et le Centre f
 La circulaire du 19 mars 2021, relative à la mise en œuvre du contrat du 22 décembre 2016 concernant la reproduction par reprographie d’œuvres protégées dans les établissements d’enseignement du premier degré public et privé sous contrat, vient présenter et détailler les modalités de mise en œuvre de ce contrat.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 233 -->
 
 La prise en charge de ces droits pour les établissements privés sous contrat du premier degré, en application de la règle de parité, s’est élevée pour l’année 2021, à 1 025 118 € en AE et en CP, conformément à la prévision inscrite en LFI
 
@@ -8666,7 +8448,6 @@ L’État prend à sa charge le paiement des droits dus aux auteurs du fait de l
 La prise en charge de ces droits pour les établissements privés sous contrat, en application de la règle de parité, s’est élevée en 2021 à 172 255 € en AE et en CP, soit une réalisation très légèrement inférieure aux crédits inscrits en loi de finances initiale (175 100 €).
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p234-t161 pages=234 -->
 - **Titre** : ACTION 10 – Formation des personnels enseignants
@@ -8707,7 +8488,6 @@ Ces stages ont débuté au 1er septembre 2021 et sont prévus pour se dérouler 
 L’écart entre les AE et les CP s’explique par le fait que l’intégralité de la dépense a été engagée en 2021 pour la totalité des 10 mois, soit 156 905 €, alors que les CP (54 499 €) ne correspondent qu’à la mise en paiement des gratifications effectuées au titre du dernier trimestre de l’année 2021.
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 235 -->
 
 Par ailleurs, comme indiqué au niveau de la présentation de l’action 9, une dépense de 142 460 € en AE=CP a été exécutée dans le cadre de la convention entre l’État et la Polynésie française (convention n° 09916 du 22 octobre 2016) (cf supra).
 
@@ -8745,7 +8525,6 @@ Cette subvention a été versée à hauteur de 96 % à FORMIRIS, fédération d
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p236-t180 pages=236 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 12 – Soutien
@@ -8795,7 +8574,6 @@ La dépense pour les frais de déplacement se décompose de la manière suivante
 - frais de déplacement des stagiaires : 42 424 € en AE et 42 198 € en CP.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2021 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 237 -->
 
 - Action sociale : 321 292 € en AE et 330 245 € en CP
 
@@ -8806,7 +8584,6 @@ Ces dépenses d’action sociale financent les aides mises en place au bénéfic
 Les visites médicales obligatoires de contrôle, d’expertise et d’embauche des enseignants des établissements privés sous contrat (hors accidents de service et maladies professionnelles) effectuées par un médecin sans lien juridique avec l’État sont assimilées à des prestations de service.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8830,7 +8607,6 @@ Une subvention pour charges de service public a été versée au CNED pour un mo
 # PROGRAMME 214 : Soutien de la politique de l'éducation nationale
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Soutien de la politique de l'éducation nationale Programme n° 214 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -8871,7 +8647,6 @@ Pour une plus grande efficience du système éducatif, les trois objectifs du pr
 Les ressources du programme 214 ont pour finalité d’améliorer les résultats de notre système éducatif au service de la réussite de tous et de l’excellence de chacun des élèves.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Bilan stratégique Programme n° 214 241 -->
 
 ##### BILAN 2021
 
@@ -8904,7 +8679,6 @@ Pour ce qui concerne l’organisation des examens des élèves, les circonstance
 La qualité de la gestion des personnels enseignants est une condition indispensable à la réalisation des objectifs de la politique éducative. L’action du ministère en ce domaine est fondée sur la meilleure utilisation possible de la ressource humaine au service de la qualité pédagogique.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Soutien de la politique de l'éducation nationale Programme n° 214 Bilan stratégique PLR 2021 -->
 
 Plusieurs actions ont été mises en œuvre aux rentrées 2020 et 2021 afin d’améliorer la gestion et l’appui RH aux personnels enseignants:
 
@@ -8933,7 +8707,6 @@ Les surnombres disciplinaires demeurent à un niveau résiduel (indicateur 2.3).
 Les résultats 2021, fortement impactés par la crise sanitaire, traduisent la politique de maîtrise de la dépense, de modernisation des services et processus de gestion ainsi que le maintien de la qualité de service. Le service de l’action administrative et des moyens (SAAM) du secrétariat général a reconduit en 2021 avec les régions académiques et les services centraux le dialogue de gestion annuel spécifique au programme 214 instauré en 2019, qui contribue à renforcer la démarche de performance des fonctions support.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Bilan stratégique Programme n° 214 243 -->
 
 Les principales mesures conduites en 2021 sont les suivantes :
 
@@ -8978,7 +8751,6 @@ Les principales mesures conduites en 2021 sont les suivantes :
 ##### INDICATEUR 3.5 : Efficience de la fonction achat
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -9030,7 +8802,6 @@ Pour le second degré : le nombre de postes non pourvus le jour de la rentrée 
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 245 -->
 
 Commentaires techniques
 
@@ -9077,7 +8848,6 @@ Le nombre de postes d’enseignants non pourvus à la rentrée scolaire représe
 Pour ce qui concerne les examens des élèves, les sessions d’examens 2020 et 2021 ont été fortement marquées par la crise sanitaire.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLR 2021 -->
 
 Les coûts moyens des examens observés pour la session 2020 et restitués au PAP 2021, sont bien inférieurs à ceux des sessions précédentes en raison des annulations des épreuves, remplacées par des évaluations en contrôle continu.
 
@@ -9102,7 +8872,6 @@ Les coûts du second degré augmentent également compte tenu de l’évolution 
 Ainsi, les coûts hors-titre 2 des concours du premier et du second degré en 2021 s’élèvent à 15,3  M€ et sont en forte hausse par rapport à 2019 (+26 %). L’impact de la crise sanitaire en 2021 s’est traduit par une hausse des dépenses des frais de location de locaux de +104 % par rapport à la session 2019. En effet, l’organisation des concours a imposé le respect des recommandations sanitaires édictées par la direction générale de l’administration et de la fonction publique (DGAFP) emportant le recours à des surfaces plus importantes pour satisfaire les règles de distanciation. Ces contraintes ont également induit le renforcement des prestations de nettoyage et de sécurité pour fluidifier les arrivées et sorties des candidats.
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 247 -->
 
 Cette situation concerne en particulier l’Île-de-France qui concentre le plus grand nombre de candidats.   À titre d’exemple, les coûts de locations et frais afférents pour la phase d’admission du CRPE de Créteil et de Versailles sont passés de 0,5 M€ en 2019 à 1,2 M€ en 2021, le service interacadémique des examens et concours (SIEC) ayant été contraint de recourir plus massivement au parc privé.
 
@@ -9143,7 +8912,6 @@ Dans un souci d’harmonisation entre l’ensemble des ministères, les taux por
 Enfin, les personnels des services de la jeunesse et des sports transférés au 01/01/2021 seront intégrés en 2022 pour le calcul sur les effectifs 2021.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -9198,7 +8966,6 @@ Sont considérés comme surnombres disciplinaires les enseignants recensés au-d
 La date d’observation de cet indicateur est fixée en juin de l’année n pour une année scolaire de référence n-1/n afin de mesurer les actions menées au cours de l’année n, d’améliorer les délais de production (notamment dans le cadre du rapport annuel de performances) et d’harmoniser cet indicateur avec ceux présentés pour les programmes « Enseignement scolaire public du premier degré » et « Enseignement scolaire public du second degré ».
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 249 -->
 
 #### INDICATEUR
 
@@ -9254,7 +9021,6 @@ Taux d’optimisation du potentiel de professeurs remplaçants :
 - dénominateur : nombre total de jours dus par le potentiel « net » pour le remplacement et la suppléance (TZR, MAGE et contractuels en CDI).
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -9287,7 +9053,6 @@ Il convient de noter que ce ratio ne tient pas compte de la charge de gestion de
 Le ministère a initié des réformes ambitieuses impliquant des changements majeurs du système éducatif, telles que la réforme de la voie professionnelle et celle du baccalauréat général et technologique. Ces réformes peuvent avoir une incidence frictionnelle et temporaire sur le volume des surnombres disciplinaires. Ces effets sont conjoncturels et se résorberont dans les années à venir.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 251 -->
 
 Pour l’année scolaire 2020-2021, les surnombres disciplinaires totalisent 470 ETP, contre 501 en 2019-2020, soit une diminution de 6 % (-31 ETP). Ce résultat est conforme à la prévision 2021 et traduit une amélioration dans la durée du calibrage des ressources par rapport aux besoins dans le cadre des travaux de répartition pluriannuelle de la ressource enseignante.
 
@@ -9322,7 +9087,6 @@ Cet objectif implique :
 - l’expérimentation dans le premier degré d’une solution numérique (« SaaS Remplacement ») visant à améliorer l’efficience des remplacements, en jouant sur la rapidité de la mobilisation des moyens, le zonage des écoles et le partage des ressources entre zones. Cette solution informatique a fait l’objet d’une expérimentation réussie en 2021, préparant la généralisation de l’outil en 2022.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 3 – Optimiser les moyens des fonctions support
 
@@ -9379,7 +9143,6 @@ Mode de calcul : cet indicateur répond à la définition de la circulaire budg
 Depuis le PAP 2017, la méthode de calcul du ratio d’efficience bureautique évolue consécutivement au déploiement d’un nouveau référentiel d’activités informatiques au 1er janvier 2016. En effet, dans le cadre de l’objectif d’optimisation des dépenses du système d’information de l’État, la Direction interministérielle du numérique et des systèmes d’information et de communication de l’État (DINSIC), avec l’appui de la direction du budget, souhaite développer des instruments financiers adaptés au pilotage du système d’information.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 253 -->
 
 À ce titre, les dépenses informatiques font l’objet d’un suivi précis et rapproché de la DINSIC, qui en anime l’analyse interministérielle, en lien avec les secrétaires généraux des ministères, afin de dégager des objectifs collectifs et déclinés par ministère.
 
@@ -9444,7 +9207,6 @@ Depuis janvier 2016, les données utilisées sont extraites de deux nouveaux out
 - « Référentiel Technique » (RT) pour la saisie de données, alimentant CHORUS REFX ;
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLR 2021 -->
 
 - « Outil d’aide au diagnostic » (OAD) pour les restitutions des données RT et CHORUS REFX.
 
@@ -9500,7 +9262,6 @@ Le projet OP@LE (Outil de pilotage, financier et d’analyse des EPLE) concerne 
 Le projet OPER@ (Outil de pilotage et de rémunération en EPLE) (ex- SI Paie en EPLE) remplace « GOSPEL » et les autres applications de paie en EPLE pour assurer la paie des contrats aidés, des assistants d’éducation, des contractuels et des intervenants rémunérés à la vacation.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 255 -->
 
 <!-- tableau id=p255-t134 pages=255 -->
 - **Titre** : Projets immobiliers :
@@ -9557,7 +9318,6 @@ Concernant les projets de type « marchés ou assimilés », la méthode de ca
 Les prévisions et les constats d’économies achat sont suivis via le logiciel interministériel IMPACT déployé depuis 2010 par le SAE et maintenu par la DAE.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLR 2021 -->
 
 Depuis 2016, les hypothèses d’économies achat ne s’appuient plus seulement sur les données de la cartographie des dépenses réalisées par segment les années précédentes mais, en premier lieu, sur celles d’une programmation pluriannuelle des marchés établie sur 4 ans.
 
@@ -9612,7 +9372,6 @@ Le coût moyen national de fonctionnement courant 2021 s’élève à 1 679 �
 L’indicateur de coût moyen est composé de deux blocs de dépenses « fonctionnement courant » et « équipement informatique et téléphonie » dont les résultats affichent des variations contrastées.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 257 -->
 
 Au niveau national , les dépenses du bloc « fonctionnement courant » (fournitures de bureau, frais d’impression, frais postaux) sont en augmentation de 14 % par rapport à 2020 et représentent 35 % des dépenses. Les dépenses en informatique et téléphonie sont en augmentation de 3 % par rapport à 2020 et représentent 65 % des dépenses. Ce constat s’analyse différemment en administration centrale et dans les services déconcentrés et fait l’objet de suivis réguliers.
 
@@ -9639,7 +9398,6 @@ La gestion immobilière et le pilotage du parc s’inscrivent dans une stratégi
 Le ratio 2021 est établi à 12,6 m² de surface utile nette (SUN) par poste de travail. Il est en diminution par rapport aux réalisations 2020 et 2019. Ce résultat reflète les effets conjugués d’une politique de densification des bâtiments en propriété de l’État, d’abandon de surfaces louées, de rationalisation immobilière et de la prise en charge par le MENJS des CIO départementaux dont les départements se sont désengagés.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLR 2021 -->
 
 Pour les services déconcentrés, le ratio 2021 (12,5 m²/poste de travail) reste stable, dans le contexte de l’intégration des services jeunesse et sports en 2021 : la surface utile nette augmente dans les mêmes proportions que les effectifs (+5 %). La surface utile brute (SUB) globale augmente de 34 202 m² par rapport à 2020 et se décline comme suit :
 
@@ -9688,7 +9446,6 @@ Le détail des coûts et des durées de chacun des grands projets informatiques 
 Le coût à terminaison et la durée des grands projets immobiliers en 2021 sont conformes à la prévision actualisée 2021.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 259 -->
 
 ###### 1. Administration centrale
 
@@ -9709,7 +9466,6 @@ En lien avec les orientations de la direction des achats de l’État (DAE), la 
 La réalisation de la performance achats relève majoritairement de la mission des achats du MENJS (marchés nationaux et d’administration centrale) qui enregistre 87 % des gains achats sur le prorata temporis 2021 des marchés notifiés en 2021. Comme pour l’exercice 2020, la direction des achats de l’État (DAE) a décidé de ne pas décliner l’objectif global d’économie achats au niveau des ministères.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLR 2021 -->
 
 Le montant des économies achats en 2021 s’élève à 4,2 M€ réparti comme suit :
 
@@ -9738,7 +9494,6 @@ Il convient d’ajouter que les gains d’achats ministériels relatifs à l’a
 La totalité des marchés académiques notifiés en 2021 n’a pas pu être déclarée du fait de dysfonctionnements techniques liés au déploiement du SI APPACH.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Soutien de la politique de l'éducation nationale Programme n° 214 261 -->
 
 ## Présentation des crédits
 
@@ -9779,7 +9534,6 @@ La totalité des marchés académiques notifiés en 2021 n’a pas pu être déc
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Soutien de la politique de l'éducation nationale Programme n° 214 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p262-t164 pages=262 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -9816,7 +9570,6 @@ La totalité des marchés académiques notifiés en 2021 n’a pas pu être déc
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Soutien de la politique de l'éducation nationale Programme n° 214 263 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9868,7 +9621,6 @@ La totalité des marchés académiques notifiés en 2021 n’a pas pu être déc
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien de la politique de l'éducation nationale Programme n° 214 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p264-t446 pages=264 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9901,7 +9653,6 @@ La totalité des marchés académiques notifiés en 2021 n’a pas pu être déc
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Soutien de la politique de l'éducation nationale Programme n° 214 265 -->
 
 <!-- tableau id=p265-t185 pages=265 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -9955,7 +9706,6 @@ La totalité des marchés académiques notifiés en 2021 n’a pas pu être déc
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien de la politique de l'éducation nationale Programme n° 214 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p266-t336 pages=266 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -9994,7 +9744,6 @@ La totalité des marchés académiques notifiés en 2021 n’a pas pu être déc
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Soutien de la politique de l'éducation nationale Programme n° 214 267 -->
 
 <!-- tableau id=p267-t164 pages=267 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -10034,7 +9783,6 @@ La totalité des marchés académiques notifiés en 2021 n’a pas pu être déc
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -10089,7 +9837,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 269 -->
 
 La différence entre le projet de loi de finances et la loi de finances initiale fait suite à l’adoption de trois amendements pour un montant total de – 8 543 800 € en AE=CP :
 
@@ -10132,7 +9879,6 @@ Une nouvelle action (n°11) a été créée en 2021. Intitulée "Pilotage et mis
 - deux transferts de crédits entrants de +195 920 € en AE=CP en provenance du programme 351 « Fonds d’accompagnement interministériel Ressources humaines » de la mission « Transformation et fonction publiques », destiné au financement de l’accompagnement des agents dans le cadre de la centralisation et la restructuration des missions de ressources humaine du centre national d’enseignement à distance ;
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 - un transfert de crédits sortant de -468 614 € en AE=CP à destination du programme 302 « Facilitation et sécurisation des échanges » de la mission « Gestion des finances publiques » et destiné au financement de prestations d’hébergement dans le Centre serveur des Douanes à Osny ;
 
@@ -10161,7 +9907,6 @@ Une nouvelle action (n°11) a été créée en 2021. Intitulée "Pilotage et mis
 - deux transferts de crédits entrants d’un montant de +682 590 € en AE=CP et de +15,58 ETPT, en provenance du programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur », dont :
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 271 -->
 
 - 597 234 € et de 14 ETPT destinés au financement du transfert des emplois de la chancellerie de Lyon suite à sa dissolution ;
 
@@ -10198,7 +9943,6 @@ Des arrêtés de rattachement de fonds de concours et d’attributions de produi
 - 1-1-00331 « participation de la Commission européenne aux dépenses de personnel de l’antenne France d’Eurydice » : 160 559 € en AE=CP ;
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 - 1-2-00253 « participations de Santé publique France au financement de la campagne de lutte contre la covid-19 menée par le ministère de l’Éducation nationale, de la jeunesse et des sports (dépenses T2) » : 19 000 000 € en AE=CP ;
 
@@ -10250,7 +9994,6 @@ La réserve de précaution sur les crédits du T2 a été entièrement dégelée
 La réserve de précaution sur les crédits HT2 a été partiellement dégelée le 18 novembre 2021 à hauteur de 14 728 726 € en AE et 9 457 656 € en CP.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 273 -->
 
 - Fongibilités :
 
@@ -10281,7 +10024,6 @@ Le rendez-vous salarial du 6 juillet 2021 a acté la mise en place d’une conve
 Le taux d’emploi de personnes en situation de handicap dans la fonction publique est fixé à 6 %. Le Fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) accompagne les employeurs publics dans l’atteinte de cet objectif. Dans ce cadre, tout employeur public qui emploie plus de 20 équivalents temps plein est assujetti à l’obligation d’effectuer, chaque année, une déclaration permettant de calculer le taux de travailleurs handicapés et assimilés. Si ce taux n’est pas atteint, l’employeur doit verser une contribution au FIPHFP.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 La loi n°2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel a modifié les dispositions spécifiques à l’éducation nationale et mis fin au plafonnement des déductions qui lui étaient accordées, dispositions entrées en vigueur au 1er janvier 2020. Le MENJS a été redevable au FIPHFP d’un montant de 15,4 M€ au titre de la campagne 2020. Les crédits n’ayant pas été budgétés (le chiffrage du FIPHFP a été envoyé au MENJS en juillet 2021), une fongibilité asymétrique a été réalisée en accord avec la direction du Budget.
 
@@ -10321,7 +10063,6 @@ La loi n°2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir pr
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 275 -->
 
 Les consommations retracées dans ces tableaux, exprimées en ETPT, intègrent l’effet en 2021 des mesures intervenues à la rentrée scolaire 2020 (2/3 d’année), l’effet des mesures intervenues à la rentrée 2021 (1/3 d’année) ainsi que l’impact des mesures intervenues en 2021 en année pleine (transferts).
 
@@ -10358,7 +10099,6 @@ Les personnels du programme « Soutien de la politique de l’Éducation nation
 Le solde des entrées/sorties s’élève à + 911 ETP, pour un schéma d’emplois nul en LFI. Ce constat s’explique par le recrutement des contractuels dans le cadre du dispositif des « médiateurs de lutte anti-COVID » depuis mars 2021 (951 ETP en décembre 2021).
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 ##### SORTIES REALISÉES EN 2021
 
@@ -10398,7 +10138,6 @@ Les entrées réalisées sur ce programme s’élèvent à 1 726 ETP contre 732
 Dans la rubrique « Autres » figurent les emplois de l’Institut des hautes études de l’Éducation nationale et de la formation (IH2EF), service à compétence nationale, dont les personnels sont rémunérés par l’administration centrale.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 277 -->
 
 <!-- tableau id=p277-t136 pages=277 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -10449,7 +10188,6 @@ Le nombre moyen d’apprentis est plus élevé que l’hypothèse prévue en LFI
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 ##### COMPTE D’AFFECTATION SPÉCIALE DES PENSIONS
 
@@ -10499,7 +10237,6 @@ Le montant de l’allocation de retour à l’emploi (ARE) s’élève à 7,7 M
 La ligne « débasage de dépenses au profil atypique » (+49,75 M€) correspond notamment au rebasage des dépenses des examens qui n’ont exceptionnellement pas eu lieu en 2020 (+62,17 M€), aux rétablissements de crédits (+3,68 M€), aux mouvements de fongibilités vers le hors titre 2 (-13,24 M€), ainsi qu’aux retenues pour grèves constatés en 2020 (+0,43 M€).
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 279 -->
 
 Le schéma d’emplois 2021 est principalement impacté par les recrutements intervenus dans le cadre de la mise en œuvre du dispositif des « médiateurs Lutte Anti-Covid » (+14,8 M€).
 
@@ -10543,12 +10280,10 @@ Les coûts globaux sont calculés à partir du plafond d'emplois de chaque caté
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 En 2021, les personnels relevant du programme 214 ont bénéficié de mesures catégorielles à hauteur de 14  M€. Ces mesures ont notamment permis d'engager un plan de requalification de la filière administrative du ministère (0,5 M€) ainsi que la revalorisation de l'indemnité de fonctions, de sujétions et d'expertise de ces personnels (15,5  M€). Elles se sont également traduites par la revalorisation indemnitaire des agents de la filière ITRF, à l'occasion du réexamen triennal du RIFSEEP. Les agents de la filière santé (médecins, médecins conseillers techniques et infirmiers) ont également bénéficié d'une revalorisation de leur IFSE.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 281 -->
 
 ### Dépenses pluriannuelles
 
@@ -10590,7 +10325,6 @@ La trajectoire de Cyclades a été affectée sur l’exercice écoulé par les n
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p282-t130 pages=282 -->
 - **Titre** : Évolution du coût et de la durée
@@ -10634,7 +10368,6 @@ En 2015, une réflexion conduite avec la maîtrise d’ouvrage a permis de prend
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 283 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -10682,7 +10415,6 @@ Par ailleurs, la dématérialisation des processus financiers (commandes, factur
 - diminution des coûts de transport (essence et obsolescence des véhicules notamment) en lien avec la dématérialisation des EPLE ;
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 - diminution de la maintenance des copieurs proportionnelle au nombre de copies imprimées en EPLE ;
 
@@ -10735,7 +10467,6 @@ La phase de vérification d’aptitude (VA) menée pendant le 1er semestre 2019 
 Face à cette situation, le comité directeur du 25 mai 2019 a décidé de ne pas prononcer la vérification d’aptitude au bon fonctionnement (VA).
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 285 -->
 
 Toutes les fonctionnalités n’ayant pas pu être testées par les utilisateurs, le ministère a souhaité réaliser une phase de VA supplémentaire. Des commandes supplémentaires ont également été passées pour la prise en compte des évolutions.
 
@@ -10784,7 +10515,6 @@ Le MCO ayant démarré en 2020 et se terminant en 2021, il n'y a pas de montant 
 Le projet OPER@ offrira des gains métiers résultant de l’adaptation aux évolutions réglementaires (DSN et paie, notamment), d’une meilleure qualité de service pour les partenaires et d’une amélioration des processus.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p286-t164 pages=286 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -10818,7 +10548,6 @@ Le projet OPER@ offrira des gains métiers résultant de l’adaptation aux évo
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 287 -->
 
 ### Justification par action
 
@@ -10861,7 +10590,6 @@ L'exécution constatée en hors-titre 2 correspond à des erreurs d'imputation.
 L’action « Évaluation et contrôle » rassemble les crédits de rémunération de l’inspection générale de l’éducation, des sports et de la recherche (IGÉSR), ainsi que les crédits de rémunération et de fonctionnement du conseil d’évaluation de l’école (CEE), de la direction de l’évaluation, de la prospective et de la performance (DEPP) et des services statistiques académiques.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 Corrigée des erreurs d’imputation, l’exécution hors dépenses titre 2 s’élève à 7 826 623 € en AE et 7 596 499 € en CP.
 
@@ -10907,7 +10635,6 @@ Ces dépenses regroupent les dépenses de fonctionnement (3 150 800 € en AE
 - les évaluations PISA (Programme international pour le suivi des acquis des élèves) et TALIS (Teaching and Learning International Study), enquête internationale sur les enseignants, l’enseignement et l’apprentissage, en coordination avec l’OCDE ;
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 289 -->
 
 - les évaluations PIRLS (Programme international de recherche en lecture scolaire), TIMSS (Trends in International Mathematics and Science Study) et ICCS (International Civic and Citizenship Éducation Study) qui s’intéressent aux performances scolaires en compréhension de l’écrit, en mathématiques et en sciences, et dans les compétences sociales et civiques, sous l’égide de l’association internationale pour l’évaluation des compétences scolaires (IEA) ;
 
@@ -10942,7 +10669,6 @@ Les frais de déplacement des 277 membres de l’inspection générale de l'édu
 Le nombre de mission est de 2 770. Le coût moyen constaté est de 238  € par mission (contre 5 613 missions prévues en PAP 2021 pour un coût moyen prévisionnel de 253 €). Cet écart à la prévision est la conséquence directe des effets de la crise sanitaire restreignant les déplacements en 2021.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p290-t136 pages=290 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -10983,7 +10709,6 @@ L’action « Communication » rassemble les crédits de rémunération des p
 Corrigée des erreurs d’imputation, l’exécution hors dépenses de personnel de l’action 3 s’élève à 7 468 403 € en AE et 7 282 166 € en CP.
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 291 -->
 
 <!-- tableau id=p291-t152 pages=291 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11042,7 +10767,6 @@ Les dépenses de fonctionnement s’élèvent à 7 437 240 € en AE et 7 25
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 En 2021, des dépenses liées à la communication de crise se sont élevées à 88 745 € en CP et concernent les campagnes (59 525 € en CP) et les études (29 220 € en CP).
 
@@ -11075,7 +10799,6 @@ Ces dépenses correspondent à divers versements pour la participation des étab
 Cette action regroupe les crédits de rémunération (17 873 101 €) des personnels en charge de cette activité, les crédits de fonctionnement du médiateur de l’éducation nationale et de l’enseignement supérieur et de la direction des affaires juridiques et les crédits relatifs aux frais de justice et aux réparations civiles.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 293 -->
 
 <!-- tableau id=p293-t185 pages=293 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11121,7 +10844,6 @@ Les dépenses résultant des condamnations prononcées à l’encontre de l’É
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 L’infléchissement des dépenses en 2021 est principalement dû à un retard de l’activité des juridictions, très affectées depuis 2020 par la crise sanitaire.
 
@@ -11165,7 +10887,6 @@ Les dépenses de fonctionnement  se sont élevées à 3 974 360 € en AE et 
 Ces crédits financent les frais d’interprétariat et de traduction ainsi que de la mission d’audit relative à la déclaration annuelle de gestion de l’agence Erasmus + France / Éducation Formation.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 295 -->
 
 L’impact de la crise sanitaire s’est traduit par une baisse des dépenses de fonctionnement courant. Toutefois, le recours à la visioconférence a permis la réalisation à distance de deux événements avec un coût moindre par rapport à la prévision initiale : le séminaire sur la formation dans l’enseignement français à l’étranger (EFE) et la VIIIe rencontre des recteurs d’académie et des ministres de l’éducation des Länder.
 
@@ -11200,7 +10921,6 @@ Le ministère a financé, à titre d’exemple :
 - le fonctionnement de l’agence ProTandem de Sarrebruck et le programme franco-allemand d’échanges (13 en 2021 contre 26 en 2019) d’élèves en formation professionnelle initiale et continue. Le nombre d’échanges a été fortement impacté par la pandémie et se traduit par une baisse de 81 % des crédits mis à disposition des académies par rapport à 2019 ;
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 - l’organisation de la cérémonie de commémoration des victimes de la Shoah (Convoi 77) qui s’est tenue le 27 janvier 2022 ;
 
@@ -11229,7 +10949,6 @@ Le ministère a financé, à titre d’exemple :
 - la contribution au budget de l’observatoire de l’enseignement de l’histoire en Europe qui a pour but de promouvoir des pratiques encourageant l’enseignement et l’apprentissage de l’histoire en vue de renforcer et de promouvoir les valeurs du Conseil de l’Europe consacrées dans son statut. Ce nouveau financement, d’un montant annuel de 106 793 €, a vocation à se pérenniser.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 297 -->
 
 4) La valorisation et la diffusion de la langue française, une priorité réaffirmée du MENJS qui soutient les organismes suivants (163 000 € en AE et en CP) :
 
@@ -11268,7 +10987,6 @@ L’action « Politique des ressources humaines » regroupe les crédits de rém
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 Corrigée des erreurs d’imputation, l’exécution hors dépenses de personnel s’élève à 100 871 838 € en AE et 98 487 318 € en CP.
 
@@ -11309,7 +11027,6 @@ Les concours de recrutement de personnels : 19 343 857 € en AE et 18 931�
 18 931 636 € en CP ont été consommés au titre des concours de recrutement de personnels sur le titre 3. Ces dépenses couvrent les frais de déplacement des jurys (47 % correspondants aux remboursements ou paiements directs des frais de transports et d’hébergement) et les frais d’organisation des concours (53 % correspondants à des dépenses de locations de salles, de matériels, de copies, de sujets). Sur ce montant, la part exécutée par le service inter-académique des examens et concours (SIEC) d’Île-de-France s’élève à 3 289 257 €.
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 299 -->
 
 On constate une diminution de près de 18 % des postes offerts aux concours enseignants par rapport à la session précédente. Le nombre de postes offerts pour les sessions supplémentaires des concours de recrutement des académies de Versailles et Créteil baisse également de 400 postes au total.
 
@@ -11368,7 +11085,6 @@ Les dépenses de formation ont été fortement affectées en 2021 par la crise s
 La formation professionnelle statutaire des personnels de la jeunesse et des sports repose sur un partenariat conventionné avec le centre de ressources d’expertise et de performance sportive (CREPS) de Poitiers, opérateur national de la formation. Cette convention de formation (500 000 € par année scolaire) permet de financer les dépenses de conception et de mise en œuvre des actions de formation (coordination, ingénierie, organisation) ainsi que les charges de personnel relevant directement du dispositif de formation statutaire des agents concernés.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 Les frais d’hébergement, de restauration et de mise à disposition des installations pédagogiques, font l’objet d’un forfait journalier par stagiaire arrêté chaque année par le conseil d’administration du CREPS de Poitiers, fixé à 86 €.
 
@@ -11417,7 +11133,6 @@ Depuis le 1er septembre 2019, les frais de déplacement des formateurs de l’IH
 En 2021, 41 432 journées-stagiaires ont été dispensées au titre de la formation initiale (personnels d’encadrement notamment), de la formation continue et des autres dispositifs de formation soit une hausse de 54  % par rapport à 2020.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 301 -->
 
 Le coût moyen de la journée-stagiaire constaté en 2021 s’élève à 11 €, soit 14 € de moins qu’en 2020 (25 €). Cette diminution résulte principalement de la baisse des frais de déplacement, des coûts d’hébergement et de restauration en lien avec l’annulation d’un grand nombre d’actions de formation en présentiel remplacées par des sessions à distance pour s’adapter aux contraintes de la crise sanitaire.
 
@@ -11462,7 +11177,6 @@ La dépense est en augmentation par rapport à 2020 (+3,4 %). Cette évolution 
 La part imputée sur le hors titre 2 correspond principalement à des subventions à des associations ou mutuelles qui interviennent dans le domaine de l’action sociale, et à la réservation de logements sociaux.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p302-t126 pages=302 -->
 |  | RAP 2021 › Nombre de repas | Constat dépense 2021 en € | Coût moyen 2021 (en €) | RAP 2020 › Nombre d repas | e | Constat dépense 2020 en € | Coût moyen 2019 (en €) |
@@ -11503,7 +11217,6 @@ Une distinction est opérée sur les services déconcentrés entre la dépense r
 S'agissant des personnels de l'administration centrale, la dépense comprend la subvention interministérielle de 1,29  € par repas (prestation repas), les subventions complémentaires aux agents et la participation aux charges de fonctionnement des prestataires partenaires (associations du personnel, restaurant interentreprises ou Crous de Toulouse). La fréquentation des restaurants a diminué cette année de 48 % par rapport à l’année 2019 : elle a de nouveau été impactée par les mesures liées à la crise sanitaire Covid-19 (périodes de fermeture ou de limitation de la capacité d'accueil, travail à distance obligatoire) et par le développement croissant du télétravail. Comme l’an dernier, l'administration a versé une subvention complémentaire, gestionnaire de la restauration des principaux sites parisiens car les recettes de l'année n'ont pas permis de payer les charges fixes de fonctionnement des restaurants. Le montant des subventions exceptionnelles diminuant, le coût moyen d'un repas en administration centrale est ainsi passé à 10,71 € en 2021 contre 15,94 € en 2020.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 303 -->
 
 Si l’on compare l’année 2019 - année « normale » hors crise Covid, et l’année 2021, la dépense a diminué de 744 806 €, soit -18 %. Le coût du repas était alors à 6,87 € : il a donc augmenté de 56 % entre 2019 et 2021.
 
@@ -11528,7 +11241,6 @@ Une sous-exécution de 530 942 € en CP est constaté sur ce poste de dépens
 - 1 500 000 € à l’association PREAU pour le développement d’une offre de prestations culturelles, de loisirs, sportives et touristiques à destination de tous les personnels du ministère et correspondant à l’engagement n°5 du Grenelle pour l’éducation « Bénéficier de nouveaux avantages sociaux ».
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 - 1 128 365 € ont été payés au titre de la réservation de logements :
 
@@ -11561,7 +11273,6 @@ Ces dépenses, initialement budgétées en titre 3, correspondent à des subvent
 - 186 016 € en AE et 182 016 € en CP correspondent à des transferts directs à des ménages au titre de l’action sociale des personnels.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 305 -->
 
 <!-- tableau id=p305-t161 pages=305 -->
 - **Titre** : ACTION 07 – Établissements d'appui de la politique éducative
@@ -11613,7 +11324,6 @@ Cette variation résulte de :
 - de versements complémentaires pour un total de 0,10 M€ à l’ONISEP, au CNED et à Réseau Canopé au titre de la convergence indemnitaire des agents résidant en Île-de-France.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 Le CNED a également bénéficié de 0,65 M€ de dotations en fonds propres pour la rénovation des bâtiments domaniaux.
 
@@ -11654,7 +11364,6 @@ Après corrections des erreurs d’imputation, les dépenses hors titre 2 s’é
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 307 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -11694,7 +11403,6 @@ Les dépenses se répartissent ainsi :
 - 33 355 793 € en CP pour les services déconcentrés (soit 13 %).
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 Les principaux postes de dépense (CP) sont les suivants :
 
@@ -11749,7 +11457,6 @@ L’augmentation substantielle des surfaces et du coût du mètre carré en admi
 Le total des surfaces louées des services déconcentrés et des collectivités d’outre-mer (COM) (SUB) est passé de 238 275 m² à fin 2020 à 248 990 m² à fin 2021, soit une augmentation des surfaces louées de 10 715 m² (+4,5 %). Celle-ci résulte, entre autres, de l’installation des services jeunesse et sports mais également : d’une nouvelle implantation pour la délégation régionale à la formation professionnelle initiale et continue (DRAFPICA) de Montpellier, le CIO de Val-de-Briey, et le relogement d’IEN dans l’Aube pour libérer des surfaces au sein de la DSDEN afin d’accueillir le service départemental à la jeunesse, à l’engagement et aux sports (SDJES).
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 309 -->
 
 Le coût moyen des loyers a augmenté de 13,3 % par rapport à l’année 2020 (149,71 € le m²).
 
@@ -11804,7 +11511,6 @@ Les dépenses informatiques relevant de l’action 8 s’élèvent, tous titres 
 - 17 352 630 € en AE et € en 14 372 735 € en CP imputées sur le titre 6.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p310-t152 pages=310 -->
 - **Titre** : 4-1 Les grands projets informatiques hors nouvelle trajectoire SIRH (6 839 536 € en AE et 5 557 324 € en CP, en titre 3)
@@ -11851,7 +11557,6 @@ Tous titres confondus, la dépense s’élève à 34 991 215 € en AE et 31�
 - une première vague de migration fin 2022 pour les populations IATSS et de l’administration centrale (populations actuellement gérées dans AGORA – 115 000 agents) ;
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 311 -->
 
 - la deuxième vague de migration fin 2024 pour les populations PINS et PDIR (populations actuellement gérées dans SIRHEN – 18 000 agents).
 
@@ -11888,7 +11593,6 @@ Le second semestre 2021 a été marqué par l’intégration dans le plan de cha
 L’exercice 2021 a également été marqué par le lancement de nouveaux chantiers tel que la sécurisation des processus du mouvement de rentrée 2021 et de la gestion du remplacement des enseignants du 1er degré (SI COLIBRIS).
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 ##### COÛT ET DUREE DE LA NOUVELLE TRAJECTOIRE SIRH
 
@@ -11939,7 +11643,6 @@ La nouvelle trajectoire SIRH conduit à réduire les coûts de fonctionnement de
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 313 -->
 
 Tous titres confondus, la dépense exécutée en 2021 s’élève à 42 032 900 € en AE et 37 027 866 € en CP et se répartit de la manière suivante :
 
@@ -11973,7 +11676,6 @@ SI enseignement supérieur et recherche  : la mise en place des mesures excepti
 SI examens et concours : sur cette ligne ont été réglées des dépenses relatives à la réalisation de supports pour la formation des formateurs en académies.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 ##### Services applicatifs ressources humaines - SI RH (6 057 897 € en AE et 5 658 396 € en CP tous titres confondus)
 
@@ -12004,7 +11706,6 @@ SI Financiers :  les dépenses sur cette ligne ont porté principalement sur le 
 Autres SI (domaines référentiels, gestion documentaire, gestion des systèmes d’information et de communication…) : des études d’accès aux services numériques, des prestations d’assistance au pilotage des SI ou des audits d’accessibilités des sites web sous gestion du ministère, notamment des audits RGAA (référentiel général d’amélioration de l’accessibilité), ont été financés sur cette ligne.
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 315 -->
 
 <!-- tableau id=p315-t152 pages=315 -->
 - **Titre** : 4-4 Les systèmes d’information - services d’infrastructure (30 156 533 € en AE et 27 933 739 € en CP, en titre 3)
@@ -12055,7 +11756,6 @@ La pIateforme d’hébergement mutuaIisée (PHM) a bénéficié en 2021 d’une 
 Les coûts des prestations permettant d’assurer des expertises techniques en soutien des projets de systèmes d’information, des évoIutions technoIogiques s’éIèvent à 0,51 M€ et ceux pour assurer Ia prise en charge des activités de production nationaIe au travers du centre nationaI de services (CNS) se montent à 2,5 M€. Ces dépenses servent à renforcer Ies équipes nationaIes en charge des activités d’expertise et de production en académie.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 Les coûts de I’hébergement externe, au travers de Ia pIateforme d’hébergement externaIisée (PHE), s’éIèvent à 1,15 M€ (intégrant Ies dépenses de rénovation du socIe technique pour Ies sites institutionneIs, projet TANDEM).
 
@@ -12097,7 +11797,6 @@ Tous titres confondus, la dépense s’élève à 33 453 699 € en AE et 32 3
 - 10 521 € en AE et CP sur Ie titre 5 ;
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 317 -->
 
 - 12 622 € en AE et CP sur Ie titre 6.
 
@@ -12144,7 +11843,6 @@ Tous titres confondus, la dépense s’élève à 4 864 266 € en AE et 4 298 
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 Stratégie, Organisation, Qualité et management informatique : SI innovants
 
@@ -12196,7 +11894,6 @@ L’année 2021 a consacré Ia mise en œuvre d’un schéma stratégique articu
 - des modaIités de coopération renouveIées avec tous Ies acteurs du numérique éducatif.
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 319 -->
 
 La crise sanitaire a conduit Ie ministère à s’appuyer massivement sur Ies moyens numériques pour assurer Ia continuité pédagogique. Cette période a révéIé I’importance de Ia fracture numérique qui touche non seuIement Ies éIèves et Ieurs parents mais aussi Ies professeurs eux-mêmes.
 
@@ -12231,7 +11928,6 @@ La plateforme « Étincel » est ouverte. EIIe permet aux Iycéens d’être i
 Les outiIs numériques sont indispensabIes pour atteindre l’objectif d’une écoIe pIeinement incIusive. Les enseignants en charge d’éIèves en situation de handicap  en milieu ordinaire ont accès à une pIateforme numérique « Cap ÉcoIe incIusive » réaIisée par Réseau Canopé. En outre, Ie numérique contribue à répondre aux enjeux de fractures territoriaIes. C’est particuIièrement Ie cas pour I’écoIe ruraIe qui bénéficie d’un investissement important. ENIR, un appeI à projets financé par Ies crédits du PIA, est destiné à soutenir Ie déveIoppement de I’innovation numérique dans Ies  écoIes  des  communes ruraIes de  moins de 2 000 habitants. Ce sont pIus de 3 000 écoIes qui bénéficient d’aides à I’équipement.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 ##### Développer les compétences numériques des élèves et des enseignants (4 081 491 € en AE et 4 328 718 € en CP tous titres confondus)
 
@@ -12269,7 +11965,6 @@ Corrigée des erreurs d’imputation, l’exécution des dépenses d’investiss
 - dépenses informatiques : 51 669 370 € en AE et 50 083 928 € en CP.
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 321 -->
 
 ##### 1/ Les opérations immobilières (112 372 449 € en AE et 92 180 012 € en CP) :
 
@@ -12314,7 +12009,6 @@ Ces dépenses ont porté sur les travaux de réhabilitation/restructuration du l
 L’exécution constatée est inférieur, en AE, de 2,9 M€ à la LFI 2021.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 ##### 1-2 Dépenses du propriétaire (34 168 313 € en AE et 34 437 505 € en CP)
 
@@ -12362,7 +12056,6 @@ Cf. éléments transversaux au programme volet « Grands projets informatiques�
 En titre 5 Exécuté 2021
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 323 -->
 
 <!-- tableau id=p323-t114 pages=323 -->
 |  | AE | CP |
@@ -12425,7 +12118,6 @@ L’exécution des dépenses d’intervention est de 28 157 731 € en AE et 2
 - entretien lourd : 100 054 € en CP ;
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 - loyers et fonctionnement immobilier : 227 450 € en AE et 223 923 € en CP ;
 
@@ -12491,7 +12183,6 @@ Les dépenses au titre du numérique pour l’éducation (16 826 488 € en AE
 Cf. éléments détaillés en dépenses de fonctionnement.
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 325 -->
 
 <!-- tableau id=p325-t161 pages=325 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 09 – Certification
@@ -12533,7 +12224,6 @@ Les examens de niveau 2 (DEUG, BTS, DUT, etc.) et de niveau 4 (BAC) concentrent 
 L’exécution totale est inférieure de 3 397 593 € en CP par rapport à la LFI (29 568 760 € en AE et en CP). Cela s’explique par la mise en place d’épreuves en contrôle continu et à distance en raison de la crise sanitaire. En 2021, seules deux épreuves du baccalauréat général et technologique ont été organisées en présentiel  : la philosophie et le grand oral.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p326-t136 pages=326 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -12573,7 +12263,6 @@ Pour les diverses catégories d’examens, la baisse des coûts - résultant du 
 - sur les examens de brevets de technicien supérieur, qui nécessitent des déplacements plus nombreux des examinateurs, les coûts moyens affichent une baisse de 78,5 € par candidat présent (16,7 € pour la session 2020 contre 95,8 € en 2019).
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 327 -->
 
 <!-- tableau id=p327-t136 pages=327 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -12622,7 +12311,6 @@ L’État est compétent pour le financement des transports scolaires à Wallis-
 Il s’agit de dépenses imputées à tort sur le titre 3. Les crédits sont détaillés dans les dépenses d’intervention.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p328-t136 pages=328 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -12671,7 +12359,6 @@ Au niveau déconcentré, une délégation régionale académique à la jeunesse,
 La DRAJES assure l'animation et la coordination des politiques publiques du sport, de la jeunesse, de la vie associative, de l’engagement civique et de l'éducation populaire, ainsi que, dans ce champ de compétence, des politiques relatives à l'égalité et à la citoyenneté et au développement de l'emploi, en liaison, si besoin, avec la direction régionale de l’économie, de l’emploi, du travail et de la solidarité (DREETS).
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 329 -->
 
 Elle coordonne l’action des SDJES, qui assurent le secrétariat de la commission départementale de la jeunesse, des sports et de la vie associative et mettent en œuvre les politiques portées budgétairement par les programmes 163 (Jeunesse et vie associative) et 219 (Sport) et relatives :
 
@@ -12708,7 +12395,6 @@ Cette sous-exécution est en grande partie transitoire et devrait se résorber p
 L’exécution constatée en 2021 en hors titre 2 est une erreur d’imputation.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -12776,7 +12462,6 @@ L’exécution constatée en 2021 en hors titre 2 est une erreur d’imputation.
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 331 -->
 
 Le montant des financements du programme 214 versés aux opérateurs de l’enseignement scolaire (CEREQ, FEI, CNED, ONISEP et Réseau Canopé) s’élève à 150,49 M€ en 2021 dont 149,84 M€ de subventions pour charges de service public. Le montant versé est supérieur de 0,04 M€ au montant prévu en LFI 2021.Ce montant résulte de l'annulation de la mise en réserve -2,08 M€ et de versements complémentaires pour un total de 2,11 M€ :
 
@@ -12791,7 +12476,6 @@ Le montant des financements du programme 214 versés aux opérateurs de l’ense
 Au-delà des financements alloués par le MENJS à ses opérateurs, le programme 214 effectue des versements à d’autres opérateurs dans le cadre de partenariats en matière de numérique (en particulier avec des universités), de systèmes d’information (GIP Renater notamment), de dépenses d’évaluation ou encore de relations internationales (principalement en faveur de l’agence Erasmus+France/Éducation).
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2021 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -12845,7 +12529,6 @@ Cette sous-exécution résulte principalement de postes non-pourvus et du report
 L’écart entre prévision et exécution du schéma d’emplois concerne l’opérateur ONISEP: grace aux mesures d’accompagnement à la mobilité conduites par cet opérateur, le départ des agents dont les fonctions ont été transférées aux régions, s’est avéré plus important que prévu initialement en 2020 conduisant ainsi l’opérateur à réaliser un schéma d’emploi moindre que prévu en 2021 (-25 ETP).
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 333 -->
 
 <!-- tableau id=p333-t152 pages=333 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -12861,7 +12544,6 @@ L’écart entre prévision et exécution du schéma d’emplois concerne l’op
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2021 -->
 
 ## Opérateurs
 
@@ -12913,7 +12595,6 @@ Le déménagement du CEREQ permettra de progresser dans la rationalisation des f
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 335 -->
 
 L’écart de 0,098 M€ constaté entre le montant des crédits inscrits en loi de finances initiale 2021 et le montant effectivement versé sur le programme 214 s’explique par l’annulation la réserve de précaution initiale.
 
@@ -12946,7 +12627,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p336-t141 pages=336 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12995,7 +12675,6 @@ L’écart, en CP, de 0,006 M€ entre le tableau des financements de l’État
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 337 -->
 
 <!-- tableau id=p337-t130 pages=337 -->
 - **Unité** : (en milliers d'euros)
@@ -13057,7 +12736,6 @@ L’écart, en CP, de 0,006 M€ entre le tableau des financements de l’État
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p338-t127 pages=338 -->
 - **Unité** : (en milliers d'euros)
@@ -13114,7 +12792,6 @@ Le fonds de roulement a diminué de 0,31 M€ et s’élève à 6,73 M€.
 La consommation d’emplois du CEREQ s’établit à 90 ETPT sous plafond, pour une prévision initiale de 110 ETPT. L’écart de 20 ETPT s’explique par des difficultés de recrutement obligeant à en envisager le report sur l’année suivante.
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 339 -->
 
 #### OPÉRATEUR FEI – France éducation international
 
@@ -13162,7 +12839,6 @@ L’établissement maîtrise ses coûts de fonctionnement courant, notamment gr�
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2021 -->
 
 L’écart de 0,03 M€ entre la LFI 2021 et l’exécution résulte sur le programme 214 de :
 
@@ -13211,7 +12887,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 341 -->
 
 <!-- tableau id=p341-t141 pages=341 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13258,7 +12933,6 @@ FEI présente un bénéfice de 5,4 M€ alors qu’une perte de 1,6 M€ étai
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p342-t130 pages=342 -->
 - **Unité** : (en milliers d'euros)
@@ -13324,7 +12998,6 @@ FEI présente un bénéfice de 5,4 M€ alors qu’une perte de 1,6 M€ étai
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 343 -->
 
 <!-- tableau id=p343-t127 pages=343 -->
 - **Unité** : (en milliers d'euros)
@@ -13379,7 +13052,6 @@ La trésorerie s’élève à 18,4 M€.
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2021.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2021 -->
 
 L’opérateur a consommé 242 ETPT sous plafond (soit un taux d’exécution de 99 %) et a eu recours à 17 emplois hors plafond (majoritairement des apprentis) en 2021.
 
@@ -13418,7 +13090,6 @@ La rationalisation des fonctions support du CNED repose sur plusieurs leviers :
 - une poursuite de la rationalisation des surfaces utilisées et restitution des surfaces libérées sécables.
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 345 -->
 
 <!-- tableau id=p345-t149 pages=345 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13462,7 +13133,6 @@ Le CNED a également perçu des crédits issus du plan de relance : 0,21 M€ 
 L’écart entre le montant total des financements de l’État et les subventions de l’État du compte de résultat provient de la comptabilisation par l’opérateur de certains financements de l’État dans d’autres rubriques que celle des subventions d’État (certaines subventions reçues de l’État sont qualifiées en recettes commerciales et non en subventions d’État).
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -13519,7 +13189,6 @@ Le résultat du CNED est excédentaire (+7,6 M€), avec un écart de 5,7 M€
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 347 -->
 
 <!-- tableau id=p347-t167 pages=347 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -13584,7 +13253,6 @@ Le résultat du CNED est excédentaire (+7,6 M€), avec un écart de 5,7 M€
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p348-t164 pages=348 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13640,7 +13308,6 @@ Les recettes budgétaires sont en sur-exécution de + 9,3 M€ du fait :
 Au 31 décembre 2021, le fonds de roulement s’élève à 51,2 M€ (+11,3 M€ sur un an). Il reste grevé par un besoin en fonds de roulement positif structurellement élevé (20,2 M€). Le niveau de trésorerie a progressé de 14,6 M€ par rapport à celui enregistré au 31 décembre 2020 à 31 M€ (soit 142 jours de fonctionnement).
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 349 -->
 
 <!-- tableau id=p349-t136 pages=349 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13682,7 +13349,6 @@ Les trois axes stratégiques proposés par l’établissement sont les suivants 
 A travers ces axes, l’ONISEP a développé une logique de transformation de l’établissement en s’appuyant sur un changement culturel tourné vers une meilleure prise en compte des besoins de ses usagers.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2021 -->
 
 ##### Politique immobilière
 
@@ -13723,7 +13389,6 @@ L'écart entre le montant inscrit en loi de finances initiale 2021 au titre de l
 Sur le programme 150, l’écart de 0,250 M€ est destiné à compléter le financement du dispositif Parcoursup.
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 351 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -13780,7 +13445,6 @@ Le compte de résultat présente une perte de -0,37 M€ moins importante qu’
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p352-t177 pages=352 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -13843,7 +13507,6 @@ Le compte de résultat présente une perte de -0,37 M€ moins importante qu’
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 353 -->
 
 <!-- tableau id=p353-t273 pages=353 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13889,7 +13552,6 @@ Le compte financier 2021 de l'ONISEP fait apparaître, en CP, un taux d'exécuti
 - Les dépenses de fonctionnement ont été sous-exécutées (80 %) en raison des conséquences de la crise sanitaire : annulation des dépenses liées à l'organisation des salons, dépenses moindres pour l'élaboration des différents supports d'information et d'orientation et leur mise à disposition, baisse des dépenses pour les fonctions supports (dépenses de formation et de mission réduites) ;
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2021 -->
 
 - Les dépenses d'investissement ont été exécutées à 80 %. Cette moindre exécution est due aux reports du développement du logiciel documentaire MOEL, du projet de plan RATP et de la plateforme de connaissances scientifiques ;
 
@@ -13927,7 +13589,6 @@ La sous-consommation d'emplois hors plafond (8) par rapport à la prévision (20
 - d’agents permettant le suivi de projets financés par le PIA.
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 355 -->
 
 #### OPÉRATEUR Réseau Canopé
 
@@ -13958,7 +13619,6 @@ Réseau Canopé a poursuivi en 2021 son action de rationalisation de son patrimo
 Réseau Canopé continue sa démarche de rationalisation des fonctions supports, grâce notamment au lancement de marchés publics plus performants, à la maîtrise des dépenses administratives et à la réduction de son parc automobile. La baisse régulière des frais de missions témoigne des efforts de l’établissement dans sa gestion et de l’efficacité des outils et logiciels informatiques déployés.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p356-t149 pages=356 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -14008,7 +13668,6 @@ Réseau Canopé continue sa démarche de rationalisation des fonctions supports,
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 357 -->
 
 Sur le périmètre de la mission "enseignement scolaire", l’écart entre le montant exécuté et la LFI 2021 (+ 0,09  M€) s’explique par :
 
@@ -14061,7 +13720,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p358-t141 pages=358 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14108,7 +13766,6 @@ L’opérateur affiche une perte de 0,3 M€ moins importante que le montant pr
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 359 -->
 
 <!-- tableau id=p359-t130 pages=359 -->
 - **Unité** : (en milliers d'euros)
@@ -14172,7 +13829,6 @@ L’opérateur affiche une perte de 0,3 M€ moins importante que le montant pr
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p360-t140 pages=360 -->
 - **Unité** : (en milliers d'euros)
@@ -14231,7 +13887,6 @@ Le fonds de roulement s’élève à 35,9 M€ après un abondement de 2,4 M�
 La sous-exécution du plafond d’emplois (-143 ETPT par rapport à la LFI) résulte de la difficulté de recruter certains profils, des délais accrus pour constituer la cartographie des emplois adaptée aux nouvelles missions de l’opérateur et du contexte sanitaire.
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2021 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 361 -->
 
 L’écart entre la prévision (6) et l’exécution (10) s’explique par le recrutement de contrats CIFRE (convention industrielle de formation à la recherche) et d’une partie des contractuels recrutés, et fléchés hors plafond, pour l’accompagnement de projets PIA.
 
@@ -14242,7 +13897,6 @@ L’écart entre la prévision (6) et l’exécution (10) s’explique par le re
 # PROGRAMME 143 : Enseignement technique agricole
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Enseignement technique agricole Programme n° 143 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -14271,7 +13925,6 @@ Les défis actuels sont nombreux : souveraineté alimentaire, renouvellement des
 Les spécificités des formations de l’enseignement agricole, avec la volonté d’enseigner et d’éduquer ainsi que la reconnaissance des différentes formes de talents permettent à des jeunes de s’épanouir pleinement et de rapidement s’insérer dans des métiers du vivant qui ont tous en commun d’être « utiles aux autres ». Le choix de l’enseignement agricole garantit un emploi d’avenir dans des secteurs multiples qui, chaque année, recrutent. Près de 72 % des titulaires d’un BTS agricole sont en situation d’emploi 7 mois après leur diplomation et plus de 92 % le sont après 33 mois (indicateur 1.2).
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2021 Enseignement technique agricole Bilan stratégique Programme n° 143 365 -->
 
 Afin de permettre au grand public de connaître la qualité des formations et de l’environnement de formation ainsi que la diversité des métiers auxquels l’enseignement technique agricole forme, une action de communication digitale sur les métiers et sur les formations de l’enseignement agricole a été déployée en 2021 dans le cadre du plan «  France relance ». La campagne de communication "#entrepreneursduvivant" a permis de découvrir, principalement sur le réseau social Instagram, les métiers exercés par les femmes et les hommes qui ont notamment assuré l’approvisionnement et la sécurité alimentaire des Français durant la crise sanitaire. La campagne de communication « L’aventure du vivant » s’est quant à elle poursuivie pour présenter la large palette de formations à laquelle  prépare l’enseignement agricole : agriculture, nature, paysages, mais aussi métiers en contact avec les femmes et les hommes (services à la personne, commerce…). Ces campagnes ont porté leurs premiers fruits avec une augmentation de 0,8  % des effectifs d’élèves à la rentrée scolaire 2021 qui fait suite à plusieurs années de baisse.
 
@@ -14288,7 +13941,6 @@ Par ailleurs, le travail de collaboration entre le ministère de l'Éducation Na
 Enfin, dans le cadre du plan égalité des chances, deux mesures ont renforcé en 2021 l’aide apportée aux élèves boursiers, qui représentent un tiers des effectifs de l’enseignement technique agricole (43  % en BTSA) : d’une part, une nouvelle revalorisation de la prime d’internat, après celle intervenue en 2020 et, d’autre part, l’extension de la bourse au mérite aux élèves boursiers ayant obtenu la mention « bien » ou « très bien » au diplôme national du brevet qui s’engagent dans une formation conduisant au certificat d’aptitude professionnelle agricole (CAPA). Ce dispositif était auparavant réservé aux seuls élèves de seconde générale, technologique et professionnelle. En outre, conformément aux engagements du gouvernement, une indemnité inflation de 100 € a été versée en fin d’année pour préserver le pouvoir d’achat des personnes les plus vulnérables. Cette indemnité, versée automatiquement via les CROUS, a concerné les étudiants, boursiers et non boursiers autonomes, percevant une aide au logement.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Enseignement technique agricole Programme n° 143 Bilan stratégique PLR 2021 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -14303,7 +13955,6 @@ Enfin, dans le cadre du plan égalité des chances, deux mesures ont renforcé e
 ##### INDICATEUR 2.1 : Coût unitaire de formation par élève pour l'État (enseignement agricole public)
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Enseignement technique agricole Programme n° 143 367 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -14346,7 +13997,6 @@ Les taux de réussite sont calculés par type de diplôme. Un taux de réussite 
 Le brevet d’études professionnelles agricoles (BEPA) est devenu un diplôme délivré en CCF pendant les deux premières années du baccalauréat professionnel en 3 ans : il n’est donc plus publié depuis 2013. Les données ne prennent pas en compte les examens par unités capitalisables (relatifs seulement à l’apprentissage et à la formation continue) qui ne sont pas encore intégrés au logiciel de suivi des examens.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Enseignement technique agricole Programme n° 143 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -14408,7 +14058,6 @@ Mode de calcul :Taux net d’emploi
 L’enquête est effectuée auprès des diplômés de l’enseignement technique agricole par voie scolaire et par apprentissage (CAPA, Bac pro, Brevet professionnel et BTSA). Les diplômés de l’année N-3 sont interrogées sur leur situation au 31 mars de l’année N. L’indicateur est calculé hors élèves ou étudiants ayant poursuivi leurs études.
 
 <!-- p. 369 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Enseignement technique agricole Programme n° 143 369 -->
 
 Chaque diplôme fait l’objet d’une enquête tous les trois ans pour réduire le nombre de personnes à interroger annuellement. Dans le tableau de présentation des indicateurs, pour une année donnée, le taux d’insertion à 33 mois n’est renseigné que pour le diplôme enquêté cette année-là. L’enquête 2020 relative aux diplômés du CAPA n’a pu être réalisée compte tenu du contexte sanitaire.
 
@@ -14435,7 +14084,6 @@ Au-delà des variations annuelles, les résultats de l’enquête à 33 mois peu
 Plus généralement, ces résultats confirment que les sortant s’insèrent d’autant plus vite et mieux sur le marché du travail que leur niveau de qualification est élevé.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Enseignement technique agricole Programme n° 143 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 2 – Optimiser la gestion de la formation initiale scolaire
 
@@ -14468,7 +14116,6 @@ Les dépenses demeurent relativement contenues du fait de la légère hausse des
 La DGER fournira à l’occasion du prochain PAP une nouvelle méthode de calcul des dépenses de formation pour prendre notamment en compte les recommandations de la Cour des comptes sur le sujet.
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Enseignement technique agricole Programme n° 143 371 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -14497,7 +14144,6 @@ La DGER fournira à l’occasion du prochain PAP une nouvelle méthode de calcul
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Enseignement technique agricole Programme n° 143 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p372-t136 pages=372 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -14543,7 +14189,6 @@ La DGER fournira à l’occasion du prochain PAP une nouvelle méthode de calcul
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Enseignement technique agricole Programme n° 143 373 -->
 
 <!-- tableau id=p373-t136 pages=373 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -14594,7 +14239,6 @@ La DGER fournira à l’occasion du prochain PAP une nouvelle méthode de calcul
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Enseignement technique agricole Programme n° 143 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -14638,7 +14282,6 @@ La DGER fournira à l’occasion du prochain PAP une nouvelle méthode de calcul
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Enseignement technique agricole Programme n° 143 375 -->
 
 <!-- tableau id=p375-t136 pages=375 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -14659,7 +14302,6 @@ La DGER fournira à l’occasion du prochain PAP une nouvelle méthode de calcul
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Enseignement technique agricole Programme n° 143 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -14686,7 +14328,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Enseignement technique agricole Programme n° 143 377 -->
 
 ## Justification au premier euro
 
@@ -14731,7 +14372,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 L'amendement n°1250 du 14 décembre 2020 voté par l'Assemblée nationale procède à une minoration des crédits de la mission « Enseignement scolaire » afin de tenir compte des votes intervenus dans le cadre de l’examen du projet de loi de finances. Il se traduit, à l'échelle du programme 143 par une minoration à hauteur des crédits HT2 de 400  270 € en AE et en CP.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2021 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -14770,7 +14410,6 @@ De plus dans le cadre du versement de « l’indemnité inflation » aux élève
 - ouverture de crédits ht2 de 8 100 000 € en AE et en CP par la loi de finances rectificatives n°2021-1549 du 1er décembre 2021 pour le soutien aux établissements d’enseignement technique confrontés à des difficultés financières consécutives à la crise sanitaire, le renfort en moyens de surveillance pour répondre aux besoins supplémentaires en personnel de surveillance engendrés par la crise sanitaire, notamment dans la mise en œuvre de l’instruction interministérielle du 27 juillet 2021 relative à la vaccination contre la Covid-19 des élèves de 12 ans et plus, et l’accompagnement des élèves en situation de handicap plus nombreux que prévu.
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Enseignement technique agricole Programme n° 143 379 -->
 
 <!-- tableau id=p379-t136 pages=379 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -14823,7 +14462,6 @@ Au titre de l'exercice 2021, les mouvements de fongibilité asymétrique suivant
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2021 -->
 
 Le plafond d’emplois du programme 143 mis en œuvre par le ministère de l'agriculture et de l'alimentation a été exécuté à hauteur de 99,97 %, avec une consommation de 15 262 équivalents temps plein travaillés (ETPT) pour un plafond fixé à 15 266 ETPT en LFI, soit une sous-consommation de 4 ETPT.
 
@@ -14864,7 +14502,6 @@ Les entrées réalisées ont été supérieures aux prévisions (1 171 entrées
 Les primo-recrutements comprennent les seules entrées par concours.
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Enseignement technique agricole Programme n° 143 381 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -14909,7 +14546,6 @@ La ligne « Autres » correspond aux effectifs affectés dans les établissement
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2021 -->
 
 ##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -14973,7 +14609,6 @@ Les allocations de retour à l'emploi ont concerné 828 agents pour un montant d
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Enseignement technique agricole Programme n° 143 383 -->
 
 La masse salariale passe de 708,88 M€ en 2020 (retraité) à 724,89 M€ en 2021, soit une évolution de +2,26 %.
 
@@ -15015,7 +14650,6 @@ La ligne « Autres variations » de la rubrique « Autres variations des dépens
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2021 -->
 
 En 2021, l'impact de la mise en œuvre du protocole Parcours professionnels, carrières et rémunérations (PPCR) est de 1,07 M€ (hors contribution au CAS Pensions) pour le programme 143.
 
@@ -15038,7 +14672,6 @@ d'autre part , à la mise en place du "Grenelle de l'éducation"  :
 - la revalorisation indemnitaire des CPE pour 0,08 M€.
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Enseignement technique agricole Programme n° 143 385 -->
 
 <!-- tableau id=p385-t164 pages=385 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -15072,7 +14705,6 @@ d'autre part , à la mise en place du "Grenelle de l'éducation"  :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2021 -->
 
 Les restes à payer s'élèvent en 2021 à 8 819 139 € pour le programme 143, en augmentation importante par rapport à ceux constatés au 31/12/2020. Il s’explique à titre principal par l’engagement non suivi de paiement de :
 
@@ -15087,7 +14719,6 @@ Les restes à payer s'élèvent en 2021 à 8 819 139 € pour le programme 143,
 - 347 007 € de dépenses à caractère social (contrat à impact social dont le but est d'accompagner sur plusieurs années les jeunes issus de milieux modestes dans leur orientation).
 
 <!-- p. 387 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Enseignement technique agricole Programme n° 143 387 -->
 
 ### Justification par action
 
@@ -15125,7 +14756,6 @@ Les restes à payer s'élèvent en 2021 à 8 819 139 € pour le programme 143,
 Les dépenses de personnel représentent la grande majorité des crédits de cette action. Concernant les dépenses hors personnel relatives à la mise en œuvre de l'enseignement dans les établissements publics, l’écart à la prévision de la LFI, soit +13 % en AE (+6,67 M€) et +3 % en CP (+ 1,61 M€), s’explique principalement par la mise en œuvre d’un plan d’aide exceptionnel à destination d’établissements fragilisés par les conséquences financières de la pandémie (+5,09 M€ en AE et +1 M€ en CP). Comme en 2020, la crise sanitaire a également engendré dans les établissements des besoins supplémentaires en terme de surveillance (+1,65 M€ en AE et +1,62 M€ en CP).
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2021 -->
 
 ##### L’exécution hors titre 2, soit 58 916 085 € en AE et 53 855 860 € en CP, est la suivante sur cette action :
 
@@ -15156,7 +14786,6 @@ La crise sanitaire sans précédent du fait de la Covid-19 a des répercussions 
 En 2021, une aide a été allouée à 31 établissements publics locaux de l'enseignement et de formation professionnelle agricoles (EPLEFPA) en grande difficulté financière pour un montant de 5,09 M€. Les CP non mobilisés en gestion 2021, soit 4,08 M€, seront mis en place en 2022.
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Enseignement technique agricole Programme n° 143 389 -->
 
 ##### Charges de pensions pour les agents titulaires sur budget (ATB) des Centres de formation d’apprentis (CFA) et des Centres de formation professionnelle et de promotion agricoles (CFPPA) : 1 804 007 € en AE = CP
 
@@ -15191,7 +14820,6 @@ La dépense est destinée à prendre en charge les frais de déplacement des ens
 L’établissement est sous la tutelle du ministère de l'agriculture exercée par la DGER. Son activité est organisée au travers d’une convention annuelle relative à la mission nationale d’appui à l’enseignement agricole. L'exécution des crédits est conforme à la prévision de la LFI.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2021 -->
 
 ##### Fonctionnement des lycées agricoles des Collectivités d’Outre-mer et de Mayotte - HCPER : 1 197 000 € en AE et en CP
 
@@ -15236,7 +14864,6 @@ Cette dépense concerne la maintenance et l’aide à la maîtrise d’œuvre du
 L’écart entre LFI (8,10 M€ en AE=CP) et exécution s’établit à -1,69 M€ en AE et -2,64 M€ en CP. Il s’explique par des retards dans l’exécution de différents projets, notamment informatiques et de communication.
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Enseignement technique agricole Programme n° 143 391 -->
 
 <!-- tableau id=p391-t188 pages=391 -->
 - **Titre** : ACTION 02 – Mise en oeuvre des enseignements dans les établissements privés
@@ -15273,7 +14900,6 @@ Au total, l’exécution corrigée des erreurs d’imputation, soit 375 035 892
 Un protocole financier a été signé avec les fédérations du privé temps plein le 30 juillet 2018 pour la période 2018-2021. Un avenant à ce protocole a été signé le 7 décembre 2020 pour intégrer l’impact financier du transfert du lycée professionnel horticole privé Camille Godard du Haillan au sein de l‘enseignement agricole public à compter du 1er septembre 2020. Ainsi, pour 2021, le montant de la subvention est plafonné à 131,30  M€, auquel s'ajoutent des frais de déplacement et de visites médicales des enseignants pouvant être pris en charge dans la limite de 0,45 M€.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2021 -->
 
 Dans ce cadre, les taux de subvention appliqués en 2021 en fonction des différents régimes de scolarisation des élèves (interne, externe, demi pensionnaire) sont les suivants :
 
@@ -15312,7 +14938,6 @@ Le code rural et de la pêche maritime prévoit :
 S’agissant des subventions aux fédérations, l'enveloppe a été consommée en totalité conformément aux dispositions prévues dans les conventions annuelles signées entre le ministère de l'agriculture et de l'alimentation et les trois fédérations du privé, exception faite de l’application d’un gel budgétaire. En outre, la subvention destinée à la fédération UNMFREO a été augmentée de 0,13 M€ par application du protocole du 12 octobre 2021 qui prévoit une prise en charge par l’État des missions nationales (plan « Enseigner à produire autrement » 2 ,coopération internationale, numérique éducatif) conduites par les MFR.
 
 <!-- p. 393 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Enseignement technique agricole Programme n° 143 393 -->
 
 Concernant les subventions aux organismes de formation, l'exécution a été conforme aux dispositions des contrats quinquennaux gel déduit.
 
@@ -15356,7 +14981,6 @@ La dépense a été réalisée dans la limite du plafond prévu et autorisé, so
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2021 -->
 
 Sur cette action, la dépense augmente sensiblement par rapport à celle enregistrée en 2020 (+8  %, soit +6,50 M€ en CP) du fait de l’augmentation du nombre d’élèves en situation de handicap reconnus comme nécessitant un accompagnement (+6,98 M€) et du fonds social lycéen (+0,21 M€). L’exécution au titre des bourses sur critères sociaux s’est révélée, quant à elle, inférieure à celle enregistrée en 2020 (-0,69 M€).
 
@@ -15394,7 +15018,6 @@ En 2021, 43 164 élèves de l'enseignement secondaire agricole et 8 509 étudian
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Enseignement technique agricole Programme n° 143 395 -->
 
 <!-- tableau id=p395-t119 pages=395 -->
 | Supérieur court | Nombre de bénéficiaires | Total |  |
@@ -15428,7 +15051,6 @@ Cette ligne permet le financement de l'accompagnement humain et en matériel des
 Face au contexte sanitaire, le ministère chargé de l'agriculture a continué à financer des masques inclusifs à destination des équipes enseignantes et de vie scolaire, pour permettre aux élèves malentendants et aux élèves dont les troubles demandent ce type de matériel de suivre leur formation dans les meilleures conditions.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2021 -->
 
 Par rapport à l’exécuté 2020, la dépense augmente de 44 %. L'évolution de la dépense entre ces deux exercices, soit +6,98 M€ s’explique par :
 
@@ -15469,7 +15091,6 @@ Le nombre d’AESH en CDI, rémunérés sur le titre 2, était de 9,3 ETP au 1er
 L’action 4 « Evolution des compétences et dynamique territoriale » a été sous-exécutée de 1  % en AE et de 3 % en CP par rapport à la LFI 2021. Des moyens importants ont été consacrés à l’insertion et l’adaptation pédagogiques (+0,64 M€ en AE et +0,59 M€ en CP), tandis que d’autres dispositifs, comme celui relatif à l’apprentissage, ont été sous-exécutés (-0,17 M€ en AE et -0,22 M€ en CP). Concernant l’international, la dépense relative à la mise en œuvre de la mission de coopération s’est révélée moins importante que prévue (- 0,04 M€ en AE=CP, soit -17 %) et le programme de mobilité des jeunes de l’enseignement technique agricole a souffert de la crise sanitaire (-0,48  M€ en AE=CP, soit -73 %).
 
 <!-- p. 397 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Enseignement technique agricole Programme n° 143 397 -->
 
 L’exécution, soit 4 590 858 € en AE et 4 484 575 € en CP, est la suivante sur cette action :
 
@@ -15504,7 +15125,6 @@ En 2021 comme en 2020, les activités des réseaux ont été très fortement aff
 - l’animation des réseaux Europe et International, soit 24 réseaux géographiques, 2 réseaux thématiques et 5 réseaux d'appui au montage de projets Erasmus+ dont le travail s’est centré sur l’accompagnement à la mise en œuvre d’échanges entre les établissements français et les établissements européens et internationaux et le soutien à la formalisation des projets internationaux et européens (ERASMUS+) ;
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2021 -->
 
 - l’organisation des séquences d'appui et de formation à la mission de coopération internationale au bénéfice des établissements d’enseignement agricole ;
 
@@ -15540,7 +15160,6 @@ La diminution des mobilités a notablement impacté l’activité des réseaux d
 Sur cette action qui identifie les moyens communs à l'enseignement technique agricole (public et privé), l’écart à la prévision de la LFI, soit -20 % en AE et -21 % en CP, s’explique principalement par de moindres dépenses au titre des diplômes de l’enseignement agricole et de l’organisation des examens (-18 %). Compte tenu du contexte sanitaire, les inspecteurs de l’enseignement agricole se sont également moins déplacés (-36 %).
 
 <!-- p. 399 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Enseignement technique agricole Programme n° 143 399 -->
 
 L’exécution corrigée des erreurs d'imputation, soit 4 885 639 € en AE et 4 857 165 € en CP, est la suivante :
 
@@ -15559,7 +15178,6 @@ Les crédits ont assuré la couverture des dépenses liées aux frais de déplac
 Comme en 2020, de moindres déplacements ont été réalisés du fait de la crise sanitaire (-0,38 M€ par rapport à la LFI 2021).
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

@@ -101,7 +101,6 @@ RAPPORT de gestion p. 47
 # 1 CHRONIQUE d’hiver
 
 <!-- p. 6 -->
-<!-- entete-page: Rapport d’activité 2023 -->
 
 “Nous faisons
 
@@ -112,18 +111,14 @@ entrons chez eux !”
 Thierry Repentin
 
 <!-- p. 7 -->
-<!-- entete-page: 4 -->
 
 BILAN
 
 <!-- p. 8 -->
-<!-- entete-page: ’est l’hiver et je pense à ceux qui, cette année, n’auront CHIFFRES CLÉS -->
 
-C
+C’est l’hiver et je pense à ceux qui, cette année, n’auront plus froid. À ce ménage qui avait simplement prévu de nouvelles fenêtres et qui a pu, grâce aux aides de l’Anah, effectuer une rénovation d’ampleur. À ce jeune couple de Lille qui nous recevait, avec le ministre Patrice Vergriete, dans le pavillon de leurs rêves. Je pense avec émotion et fierté à cette mère et ses trois enfants à qui nous avons pu offrir des conditions de vie dignes.
 
-2023
-
-plus froid. À ce ménage qui avait simplement prévu de nouvelles fenêtres et qui a pu, grâce aux aides de l’Anah, effectuer une rénovation d’ampleur. À ce jeune couple de Lille qui nous recevait, avec le ministre Patrice Vergriete, dans le pavillon de leurs rêves. Je pense avec émotion et fierté à cette mère et ses trois enfants à qui nous avons pu offrir des conditions de vie dignes.
+CHIFFRES CLÉS 2023
 
 Au total près de 3,12 Mds€ d’aides distribuées par l’Anah dont 2,97 Mds€ aux propriétaires pour le financement de leurs travaux soit 623 790 logements rénovés
 
@@ -144,7 +139,6 @@ Elle est attendue par les générations plus installées, conscientes de ce que 
 Thierry Repentin, Président du Conseil d’administration de l’Anah
 
 <!-- p. 9 -->
-<!-- entete-page: 6 -->
 
 LA VIE DE L’AGENCE
 
@@ -173,11 +167,10 @@ Renouveler la marque employeur
 Pour recruter et attirer de nouveaux talents, l’Anah a travaillé sa marque employeur. Elle a pu compter pour cela sur son socle de valeurs et de missions et a investi dans de nouveaux outils. En 2023, la mise en place de partenariats avec les plateformes de recrutement Welcome to the Jungle et LinkedIn ont ainsi permis de gagner en visibilité auprès d’une cible élargie de candidats. Cette recherche d’une plus grande diversité a transformé en profondeur l’image et la composition de l’institution.
 
 <!-- p. 10 -->
-<!-- entete-page: Outiller l’interne et le réseau La formation en interne est tout à la fois un levier d’attractivité -->
 
-et d’agilité : elle permet d’envisager des recrutements plus ouverts, et participe plus globalement à la création d’un socle commun de compétences au siège et dans le réseau. En 2023, l’Anah a notamment été amenée à enrichir sa plateforme web de formations pour offrir un outil robuste à destination d’un public élargi : les agents du siège mais aussi les membres du réseau territorial, les conseillers France Rénov’, et bientôt les 7 000 agents France services.
+La formation en interne est tout à la fois un levier d’attractivité et d’agilité : elle permet d’envisager des recrutements plus ouverts, et participe plus globalement à la création d’un socle commun de compétences au siège et dans le réseau. En 2023, l’Anah a notamment été amenée à enrichir sa plateforme web de formations pour offrir un outil robuste à destination d’un public élargi : les agents du siège mais aussi les membres du réseau territorial, les conseillers France Rénov’, et bientôt les 7 000 agents France services.
 
-en structurant la formation
+Outiller l’interne et le réseau en structurant la formation
 
 2/3 des effectifs formés en 2023 soit 160 agents
 
@@ -194,7 +187,6 @@ Découvrez la vidéo de présentation de l’Anah
 \3.  Atelier fabrication d’un baby foot et moment de convivialité entre agents.
 
 <!-- p. 11 -->
-<!-- entete-page: 8 -->
 
 GRAND ANGLE
 
@@ -211,9 +203,8 @@ Les Accompagnateurs Rénov’ sont nés début 2023. Pourquoi cette réforme ?
 L’idée est de rééquilibrer les objectifs entre rénovations d’ampleur et rénovations par gestes. Les retours d’expérience sur les aides de l’Anah, mais aussi sur les dispositifs précédemment portés par l’Ademe convergent. Les rénovations de qualité ont besoin d’être accompagnées. C’est aussi un argument important auprès des ménages dans un contexte de fraude.
 
 <!-- p. 12 -->
-<!-- entete-page: L’accompagnateur permet ainsi d’aller plus loin -->
 
-que la mission d’information-conseil : il apporte de la réassurance aux ménages et des conseils techniques – Par où commencer ? Comment s’y prendre ?, c’est absolument crucial. Rénover une maison, on fait cela une fois ou deux dans sa vie, il y a l’isolation, la ventilation, le chauffage, les fenêtres à changer, cela peut faire peur. L’accompagnement, c’est de l’assistance à maîtrise d’ouvrage proposée aux ménages. Cela permet également de structurer les filières pour être au rendez-vous des objectifs fixés à l’Agence.
+L’accompagnateur permet ainsi d’aller plus loin que la mission d’information-conseil : il apporte de la réassurance aux ménages et des conseils techniques – Par où commencer ? Comment s’y prendre ?, c’est absolument crucial. Rénover une maison, on fait cela une fois ou deux dans sa vie, il y a l’isolation, la ventilation, le chauffage, les fenêtres à changer, cela peut faire peur. L’accompagnement, c’est de l’assistance à maîtrise d’ouvrage proposée aux ménages. Cela permet également de structurer les filières pour être au rendez-vous des objectifs fixés à l’Agence.
 
 Les accompagnateurs sont présentés comme des tiers de confiance. Quelles sont les garanties pour les ménages ?
 
@@ -224,7 +215,6 @@ L’ouverture de l’agrément à de nouveaux profils d’accompagnateurs en jui
 Clairement, la dynamique est très bonne ! Du côté des Accompagnateurs Rénov’, notre objectif était d’atteindre l’équivalent de 4 000 à 5 000 personnes à temps plein en 2024. À la fin mars 2024, 3 100 étaient déjà disponibles avec de nombreux dossiers en instruction. Les deux tiers des demandes émanent de nouveaux acteurs, ce qui témoigne de l’engouement d’une filière nouvelle pour accompagner et accélérer les rénovations de qualité. Les professionnels montrent un véritable intérêt pour ces sujets. Pendant l’année 2023, nous avons travaillé étroitement, à un rythme soutenu, avec l’Ordre des architectes comme avec les associations des bureaux d’études. Leur implication est évidente. Les mesures de simplifications décidées début 2024 et mises en œuvre le 15 mai 2024 ne remettent aucunement en cause l’enjeu de la massification de la rénovation globale.
 
 <!-- p. 13 -->
-<!-- entete-page: 10 -->
 
 BILAN
 
@@ -255,7 +245,6 @@ les opérateurs dits historiques (Espaces Conseil France Rénov’, opérateurs 
 Thierry Repentin, Président de l’Anah
 
 <!-- p. 14 -->
-<!-- entete-page: ACTUALITÉS -->
 
 Un budget en hausse en 2023
 
@@ -296,14 +285,12 @@ Visionnez le motion design des vœux 2023
 Accès à un logement adapté et décent.
 
 <!-- p. 17 -->
-<!-- entete-page: Rapport d’activité 2023 -->
 
 2 CHRONIQUE de printemps 2 CHRONIQUE de printemps 2 CHRONIQUE de printemps
 
 # 2 CHRONIQUE de printemps
 
 <!-- p. 18 -->
-<!-- entete-page: Rapport d’activité 2023 -->
 
 “ Nous sommes
 
@@ -318,16 +305,14 @@ et ultra-marins. ”
 Valérie Mancret-Taylor
 
 <!-- p. 19 -->
-<!-- entete-page: 14 -->
 
 BILAN
 
 <!-- p. 20 -->
-<!-- entete-page: e soleil était haut, les bergers et leurs brebis déjà partis CHIFFRES CLÉS -->
 
-L
+Le soleil était haut, les bergers et leurs brebis déjà partis dans l’aube frémissante du printemps quand nous avons rejoint la vallée de l’Ossau. À Pau, nous sommes montés dans un van bariolé qui nous donnait l’air de randonneurs à l’assaut des Pyrénées. Nous partions en fait à la rencontre du directeur de l’Espace Conseil France Rénov’. Jérémie Mounicou est l’exemple même du directeur ultra investi. Il va vers les usagers et les accompagne. Il rencontre des professionnels pour les fédérer et structurer une filière dans sa région. En compagnie des artisans, nous avons visité deux rénovations qui illustrent ce qu’il est possible de délivrer comme qualité avec des matériaux biosourcés, dans le respect du patrimoine.
 
-dans l’aube frémissante du printemps quand nous avons rejoint la vallée de l’Ossau. À Pau, nous sommes montés dans un van bariolé qui nous donnait l’air de randonneurs à l’assaut des Pyrénées. Nous partions en fait à la rencontre du directeur de l’Espace Conseil France Rénov’. Jérémie Mounicou est l’exemple même du directeur ultra investi. Il va vers les usagers et les accompagne. Il rencontre des professionnels pour les fédérer et structurer une filière dans sa région. En compagnie des artisans, nous avons visité deux rénovations qui illustrent ce qu’il est possible de délivrer comme qualité avec des matériaux biosourcés, dans le respect du patrimoine.
+CHIFFRES CLÉS
 
 Vallée d’Ossau
 
@@ -348,7 +333,6 @@ Saint-Denis de La Réunion 1er plan de sauvegarde sur une copropriété 14 M€ 
 Valérie Mancret-Taylor, Directrice générale
 
 <!-- p. 21 -->
-<!-- entete-page: 16 -->
 
 SUR LE TERRAIN
 
@@ -368,12 +352,13 @@ L’Anah anime un réseau désormais élargi aux Espaces Conseil France Rénov�
 
 Une trentaine de newsletters envoyées
 
-+ de 5 000 utilisateurs sur l’extranet repose en grande partie sur la montée en compétences de l’écosystème global de l’Agence. Sur le volet formation, la mise en place d’une unité dédiée au développement des compétences au sein de la Direction des stratégies et des relations territoriales (DSRT) a permis de structurer l’ensemble de l’offre en 2023
++ de 5 000 utilisateurs sur l’extranet
+
+L’accomplissement des objectifs fixés par le gouvernement repose en grande partie sur la montée en compétences de l’écosystème global de l’Agence. Sur le volet formation, la mise en place d’une unité dédiée au développement des compétences au sein de la Direction des stratégies et des relations territoriales (DSRT) a permis de structurer l’ensemble de l’offre en 2023
 
 <!-- p. 22 -->
-<!-- entete-page: Accompagner la montée L’accomplissement des objectifs fixés par le gouvernement -->
 
-en compétences de l’écosystème
+Accompagner la montée en compétences de l’écosystème
 
 : 18 modules thématiques répartis en 3 parcours métiers y sont proposés pour les chefs de bureau ou adjoints et les instructeurs dans les services déconcentrés de l’État et les collectivités délégataires, ainsi que pour les conseillers France Rénov’. Des formats spécifiques ont par ailleurs été développés pour tenir compte des nouveaux enjeux liés à l’accompagnement des ménages avec la mise en place des cafés « Mon Accompagnateur Rénov’ » en format webinaire ou la diffusion d’une mallette d’accueil destinée aux nouveaux Accompagnateurs.
 
@@ -396,7 +381,6 @@ Déplacement à Arudy dans le Béarn et visite de l’Espace Conseil France Rén
 17
 
 <!-- p. 23 -->
-<!-- entete-page: 18 -->
 
 GRAND ANGLE
 
@@ -413,9 +397,8 @@ L’adaptation du logement, à l’âge ou au handicap, est-elle un enjeu pour t
 Absolument ! Il suffit de quelques chiffres pour mesurer à quel point l’enjeu est important : en 2050, 35  % de la population française aura plus de 65 ans. 84  % des citoyens veulent vieillir chez eux mais seulement 6  % de l’habitat est adapté. Pour en finir avec les chiffres, je veux parler des chutes à domicile car elles sont souvent lourdes de conséquences chez les plus de 65 ans. En France, les chutes causent 135 000 hospitalisations par an et 10 000 morts, 2 fois plus que les accidents de la route !
 
 <!-- p. 24 -->
-<!-- entete-page: Le problème, c’est que la dépendance est un sujet -->
 
-qui fait peur et que l’image de l’appartement adapté est un repoussoir. Mais l’adaptation peut être à la fois fonctionnelle et esthétique, il faut rendre désirables ces travaux ! Les aides sont adaptées et permettent de transformer plusieurs pièces avec soin.
+Le problème, c’est que la dépendance est un sujet qui fait peur et que l’image de l’appartement adapté est un repoussoir. Mais l’adaptation peut être à la fois fonctionnelle et esthétique, il faut rendre désirables ces travaux ! Les aides sont adaptées et permettent de transformer plusieurs pièces avec soin.
 
 Découvrez la nouvelle aide MaPrimeAdapt’ avec Rose & Jean
 
@@ -432,7 +415,6 @@ La simplification est aussi un objectif. Nous avons fusionné 4 systèmes, celui
 Le dispositif est ouvert aux locataires, c’est une première. Il est aussi cumulable avec les aides locales. La vraie « bonne idée », lorsque c’est opportun, c’est de mutualiser les aides d’adaptation et de rénovation énergétique pour réaliser ainsi des travaux complets.
 
 <!-- p. 25 -->
-<!-- entete-page: 20 -->
 
 BILAN
 
@@ -461,11 +443,14 @@ Consultez le dossier
 [^144]: 144 809
 
 <!-- p. 26 -->
-<!-- entete-page: PERSPECTIVES EN CHIFFRES -->
+
+## PERSPECTIVES
 
 Action cœur de ville (ACV)
 
 Petites villes de demain (PVD)
+
+EN CHIFFRES
 
 Dans le cadre du programme PVD :
 
@@ -520,14 +505,12 @@ Zéro logement vacant »
 [^1]: 1 Opération programmée d’amélioration de l’habitat copropriétés dégradées
 
 <!-- p. 29 -->
-<!-- entete-page: Rapport d’activité 2023 -->
 
 3 CHRONIQUE d’été 3 CHRONIQUE d’été
 
 # 3 CHRONIQUE d’été
 
 <!-- p. 30 -->
-<!-- entete-page: Rapport d’activité 2023 -->
 
 “Aller vers, embarquer, accompagner.
 
@@ -538,7 +521,6 @@ mots de l’été.”
 Vincent Feuillette
 
 <!-- p. 31 -->
-<!-- entete-page: 24 -->
 
 BILAN
 
@@ -569,7 +551,6 @@ Sans les collectivités territoriales, le service public de la rénovation de l�
 Vincent Feuillette, Secrétaire général en charge du pilotage stratégique (SGPS)
 
 <!-- p. 33 -->
-<!-- entete-page: 26 -->
 
 SUR LE TERRAIN
 
@@ -592,9 +573,10 @@ en inter-direction
 : la Direction de la distribution des aides (DDA) a ainsi vu le jour. Mise à contribution dès l’été, cette direction a été officialisée au sein de l’organigramme en 2024. Elle vient répondre plus largement à l’enjeu de performance en matière de distribution des aides de l’Agence.
 
 <!-- p. 34 -->
-<!-- entete-page: Former les instructeurs Faire redescendre les éléments de doctrine tout le long -->
 
-de la chaîne d’instruction a été essentiel pour garantir la mise en œuvre opérationnelle de la réforme, avec un enjeu (nombre d’instructeurs à former dans un temps très court), mais aussi la question de la sécurité (points de contrôle des dossiers de demande d’aides). Un plan de formation a par conséquent été déployé au dernier trimestre afin d’accompagner les instructeurs de tous les territoires aux nouvelles règles en vigueur à partir du 1er janvier 2024.
+Former les instructeurs
+
+Faire redescendre les éléments de doctrine tout le long de la chaîne d’instruction a été essentiel pour garantir la mise en œuvre opérationnelle de la réforme, avec un enjeu (nombre d’instructeurs à former dans un temps très court), mais aussi la question de la sécurité (points de contrôle des dossiers de demande d’aides). Un plan de formation a par conséquent été déployé au dernier trimestre afin d’accompagner les instructeurs de tous les territoires aux nouvelles règles en vigueur à partir du 1er janvier 2024.
 
 <!-- p. 35 -->
 
@@ -643,7 +625,8 @@ Comme pour tout dispositif d’aide publique, les aides à la rénovation énerg
 [^0]: 0 808 800 700 CONTACTEZ-NOUS
 
 <!-- p. 36 -->
-<!-- entete-page: En 2023, l’Anah a lancé une campagne de sensibilisation des ménages rappelant les bons réflexes à adopter. -->
+
+En 2023, l’Anah a lancé une campagne de sensibilisation des ménages rappelant les bons réflexes à adopter.
 
 Quels sont les messages clés ?
 
@@ -656,7 +639,6 @@ En interne, quelle est votre stratégie pour lutter contre la fraude et veiller 
 Nous avons comme objectif premier de sécuriser les ménages au maximum pour qu’ils puissent s’engager sereinement dans un parcours de rénovation et bénéficier de l’aide de l’État dans les meilleures conditions. Mais nous sommes également responsables du bon usage des deniers publics. Notre stratégie se base donc sur la prévention des ménages, la détection des risques et la lutte contre les acteurs malveillants. La prévention, c’est précisément d’informer les ménages des bons réflexes à avoir quand on s’engage dans des travaux. Mieux le ménage sera informé, moins il sera victime de fraude. Par ailleurs, nous avons renforcé les contrôles que nous réalisons, que ce soit lors de l’instruction des dossiers ou en allant contrôler les chantiers. L’objectif : nous assurer de la réalité, de la conformité et de la cohérence des travaux. Enfin, l’État a renforcé la coopération de tous ses services qui luttent contre la fraude pour intervenir plus efficacement. L’Anah participe à ces travaux et nous avons pu en mesurer les effets : nous saisissons la justice lorsque la situation l’exige.
 
 <!-- p. 37 -->
-<!-- entete-page: 30 -->
 
 BILAN
 
@@ -741,14 +723,12 @@ Les chiffres France Rénov’
 [^88]: 88 860 emplois créés ou préservés
 
 <!-- p. 41 -->
-<!-- entete-page: Rapport d’activité 2023 -->
 
 4 CHRONIQUE d’automne 4 CHRONIQUE d’automne
 
 # 4 CHRONIQUE d’automne
 
 <!-- p. 42 -->
-<!-- entete-page: Rapport d’activité 2023 -->
 
 “Octobre marque
 
@@ -759,16 +739,14 @@ un tournant,
 Martin Lagane
 
 <!-- p. 43 -->
-<!-- entete-page: 34 -->
 
 BILAN
 
 <!-- p. 44 -->
-<!-- entete-page: e hâte le pas pour rejoindre le Grand Palais de Lille. CHIFFRES CLÉS -->
 
-J
+Je hâte le pas pour rejoindre le Grand Palais de Lille. Le hall est impressionnant, habillé de ces maisons flottantes et colorées. Notre Grand Palais n’a presque rien à envier à son voisin, le Zénith Arena
 
-Le hall est impressionnant, habillé de ces maisons flottantes et colorées. Notre Grand Palais n’a presque rien à envier à son voisin, le Zénith Arena
+CHIFFRES CLÉS
 
 Les Rencontres nationales de l’habitat privé
 
@@ -795,7 +773,6 @@ La rénovation et l’adaptation du logement sont devenues des sujets de débat 
 Martin Lagane, Directeur de la communication
 
 <!-- p. 45 -->
-<!-- entete-page: 36 -->
 
 SUR LE TERRAIN
 
@@ -817,12 +794,13 @@ Déployer des dispositifs de communication de plus
 
 L’année 2023 a été marquée en particulier par la multiplication des prises de parole institutionnelles lors d’auditions parlementaires, de déplacements sur le terrain ou sur les réseaux sociaux. Cette stratégie s’est accompagné de séquences de grande ampleur, notamment une campagne de communication grand public 360° (télévision, presse, quotidienne régionale, radio, vidéo, impression sur des sacs à pain) et la première édition des Rencontres nationales de l’habitat privé à Lille.
 
-en plus ambitieux est aussi un puissant levier de cohésion. En interne, l’adoption de l’outil Talkspirit en 2023 a en particulier permis de renouveler les modalités d’échanges via le canal vidéo et a facilité l’organisation de temps de rencontre plus informels entre les directions. Une centaine de nouveaux
+en plus ambitieux
+
+Face à un collectif qui croît et se diversifie, la communication est aussi un puissant levier de cohésion. En interne, l’adoption de l’outil Talkspirit en 2023 a en particulier permis de renouveler les modalités d’échanges via le canal vidéo et a facilité l’organisation de temps de rencontre plus informels entre les directions. Une centaine de nouveaux
 
 <!-- p. 46 -->
-<!-- entete-page: Fédérer un collectif autour Face à un collectif qui croît et se diversifie, la communication -->
 
-de valeurs partagées
+Fédérer un collectif autour de valeurs partagées
 
 agents accueillis
 
@@ -883,7 +861,6 @@ RCS Toulouse B 387 987 811 - Crédits photos : ©  iStock ; Shutterstock.
 [^0]: 0 808 800 700 CONTACTEZ-NOUS
 
 <!-- p. 47 -->
-<!-- entete-page: 38 -->
 
 GRAND ANGLE
 
@@ -904,9 +881,8 @@ Quels sont les objectifs du partenariat France Rénov’ et France services
 C’est un très beau partenariat, il nous permet d’aller chercher les usagers qui ont le plus besoin du service public et qui sont les plus éloignés du numérique et de l’administration. Il ne s’agit pas toujours des personnes âgées, certains jeunes sont très à l’aise sur un smartphone mais démunis pour accomplir des formalités administratives. Cet accompagnement humain de proximité est très important.
 
 <!-- p. 48 -->
-<!-- entete-page: Ce partenariat était inscrit dans la loi Climat et résilience -->
 
-de 2021, il découle d’une vraie logique, d’une vraie raison d’être. Il renforce notre proximité territoriale en nous apportant un maillage plus fin
+Ce partenariat était inscrit dans la loi Climat et résilience de 2021, il découle d’une vraie logique, d’une vraie raison d’être. Il renforce notre proximité territoriale en nous apportant un maillage plus fin
 
 : alors que France Rénov’ repose sur 577 Espaces Conseil, France services compte 2 700 agences, soit 7 000 agents au plus près du terrain. Nous pouvons ainsi atteindre davantage de ménages.
 
@@ -919,7 +895,6 @@ Il vous a fallu faire très vite puisque le dispositif a ouvert dès le 1er janv
 En effet ! Le partenariat a été signé à l’automne au Salon des maires. Nous avons formé notre réseau et les 7 000 agents de France services lors du dernier trimestre 2023. Cela représente 13,5 heures de webinaires et plus de 10 000 heures de formation individuelle ! Le besoin et l’attente des territoires étaient tellement forts que des partenariats informels existaient déjà, ici et là. Dans le cadre contractuel que nous avons posé, chaque territoire peut continuer à s’organiser de la façon la plus adaptée à sa démographie et sa géographie. Et, bien sûr, l’animation du réseau se poursuit avec des relais départementaux et des « cafés » en ligne pour mieux se connaître, continuer à échanger et capitaliser sur les bonnes pratiques. Dans les mois à venir, en 2024, nous continuerons à identifier les ménages, sourcer les besoins, aller chercher les usagers qui ont besoin du service public et de proximité.
 
 <!-- p. 49 -->
-<!-- entete-page: 40 -->
 
 BILAN
 
@@ -1000,7 +975,6 @@ Découvrez le nouveau site de l’Anah
 41
 
 <!-- p. 53 -->
-<!-- entete-page: 44 -->
 
 Composition
 
@@ -1067,13 +1041,16 @@ TITULAIRE Cheffe du bureau de l’écologie, du logement, du développement et d
 SUPPLÉANTE Adjointe à la cheffe du bureau de l’écologie, du logement, du développement et de l’aménagement durables
 
 <!-- p. 54 -->
-<!-- entete-page: Représentantes de l’Agence nationale pour la rénovation urbaine (Anru) Représentants des présidents de conseils départementaux – Mme Anne-Sophie PERRISSIN-FABERT SUPPLÉANTE -->
+
+Représentantes de l’Agence nationale pour la rénovation urbaine (Anru)
 
 - Mme Anne-Claire MIALOT
 
+Représentants des présidents de conseils départementaux
+
 - M. Christophe GUILLOTEAU
 
-Administratrice d’action logement groupe
+– Mme Anne-Sophie PERRISSIN-FABERT SUPPLÉANTE Administratrice d’action logement groupe
 
 TITULAIRE Directrice générale – Mme Mélanie LAMANT
 
@@ -1184,7 +1161,6 @@ TITULAIRE Administrateur d’action logement groupe – M. Thierry DABURON
 SUPPLÉANT Administrateur d’action logement
 
 <!-- p. 55 -->
-<!-- entete-page: 46 -->
 
 BILAN
 
@@ -1243,9 +1219,8 @@ milliards d’euros d’aides ont été distribuées en 2023 par l’Anah :
 Ces aides ont permis de créer ou de préserver 88 860 emplois.
 
 <!-- p. 58 -->
-<!-- entete-page: Consultez la brochure -->
 
-des chiffres clés 2023
+Consultez la brochure des chiffres clés 2023
 
 Au total, 623 790
 
@@ -1284,7 +1259,6 @@ Les dispositifs de l’Anah en faveur des copropriétés ont poursuivi leur augm
 quel que soit leur statut (copropriété en difficulté, fragile et saine) : on passe de 25 938 logements aidés pour des travaux de rénovation énergétique à 30 167. L’aide pour l’adaptation des copropriétés (travaux d’accessibilité des parties communes) progresse et devrait permettre de bénéficier de la visibilité plus large de MaPrimeAdapt’ dès 2024.
 
 <!-- p. 60 -->
-<!-- entete-page: TABLEAU 1 Les propriétaires occupants -->
 
 <!-- tableau id=p060-t041 pages=60 -->
 | TOTAL | 2023 | Nombre de logements aidés 548 648 | Montant des aides en M € 2 474 | Aide moyenne par logement en € 4 510 |
@@ -1348,7 +1322,8 @@ TABLEAU 3 Aides aux travaux en copropriété par typologie de copropriétés aid
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: Les structures d’hébergement VOIR TABLEAU 4 -->
+
+Les structures d’hébergement VOIR TABLEAU 4
 
 En 2023, l’Anah a augmenté son enveloppe d’autorisations d’engagements à hauteur de 10 M €. 9,8 M € ont pu être affectés (contre 4,9 M € en 2022) à 24 structures (contre 19 en 2022), pour rénover 861 places (contre 494 en 2022). Le coût moyen de subvention par place est de 11 469 € (contre 10 131 € en 2022),
 
@@ -1453,7 +1428,6 @@ Enfin, il convient de noter la hausse des financements aux rénovations d’ampl
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: TABLEAU 4 -->
 
 <!-- tableau id=p065-t034 pages=65 -->
 | BRégioInLs AN Auvergne-Rhône-Alpes | 2023 2022 | Nombre de logements aidés 59 575 72 964 |
@@ -1516,7 +1490,6 @@ TABLEAU 5 Le développement d’un parc à loyer maîtrisé à vocation sociale
 TABLEAU 6 L’adaptation des logements à la perte d’autonomie
 
 <!-- p. 66 -->
-<!-- entete-page: Le développement d’un parc à loyer maîtrisé à vocation sociale VOIR TABLEAU 5 -->
 
 Le nombre de conventionnements (avec et sans travaux) a diminué de 18 % par rapport à 2022. Alors que la part des logements conventionnés « très sociaux » reste stable (6 % contre 5 % en 2022), la part des « sociaux » perd 13 points (48 % contre 61 % en 2022, et 71 % en 2021) au profit des « intermédiaires » qui représentent 41 % des logements conventionnés (contre 33 % en 2022, et 24 % en 2021). Cette évolution découle de la réforme du dispositif Loc’Avantages (nouvelle définition des niveaux de loyers plafonds, et passage à une réduction d’impôt) qui incite préférentiellement les bailleurs à opter pour le niveau de loyer intermédiaire. En 2023, l’Anah a apporté son
 
@@ -1553,7 +1526,6 @@ VOIR TABLEAUX 1 ET 2
 de la part de logements aidés en milieu rural. Cela s’explique notamment par la forte progression de la mobilisation de l’aide MaPrimeRénov’ Copropriété, visant des logements essentiellement en milieu urbain.
 
 <!-- p. 68 -->
-<!-- entete-page: TABLEAU 1 -->
 
 <!-- tableau id=p068-t076 pages=68 -->
 - **Titre** : La répartition des aides en milieux rural et urbain
@@ -1684,7 +1656,6 @@ Les montants versés dans le cadre des aides à la pierre par région en secteur
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: Nombre de propriétaires -->
 
 <!-- tableau id=p070-t032 pages=70 -->
 | Régions | Nombre de PO éligibles (Filocom 2019*) | Nombre de programmes** |
@@ -1706,7 +1677,7 @@ Les montants versés dans le cadre des aides à la pierre par région en secteur
 | TOTAL | 5 555 407 | 1 092 |
 <!-- /tableau -->
 
-occupants éligibles et nombre de programmes par région en 2023
+Nombre de propriétaires occupants éligibles et nombre de programmes par région en 2023
 
 * MTE d’après DGFiP, Filocom 2019. Ménages propriétaires occupants sous plafonds de ressources Anah. * MTE d’après DGFiP, Filocom 2019. Ménages propriétaires occupants sous plafonds de ressource s Anah. ** Programmes vivants en 2023 enregistrés au 06/01/2024 – hors aides MaPrimeRénov’ ** Programmes vivants en 2023 enregistrés au 06/01/2024 – hors aides MaPrimeRénov’
 
@@ -1735,7 +1706,8 @@ En 2023, 58 Les résultats en logements aidés
 Hors aides MaPrimeRénov’
 
 <!-- p. 71 -->
-<!-- entete-page: Les aides accordées par public -->
+
+Les aides accordées par public en secteurs programmé et diffus
 
 <!-- tableau id=p071-t094 pages=71 -->
 - **Titre** : BILAN en secteurs programmé et diffus
@@ -1787,7 +1759,8 @@ Opah-CB : Opération programmée d’amélioration de l’habitat centres-bourgs
 * Programmes vivants en 2023 enregistrés au 15/01/2024
 
 <!-- p. 72 -->
-<!-- entete-page: Carte des programmes en 2023 -->
+
+## Carte des programmes en 2023
 
 332
 
@@ -1832,7 +1805,6 @@ Le bilan 2023 de l’activité de l’Anah s’inscrit dans la continuité des e
 La rénovation de l’habitat privé a continué d’atteindre des niveaux élevés, dans tous les champs d’intervention. Les aides aux propriétaires, qui incluent les propriétaires occupants, propriétaires bailleurs et syndicats de copropriétés, ont représenté 2 973 M € soit 95 % des moyens budgétaires mobilisés en 2023.
 
 <!-- p. 74 -->
-<!-- entete-page: VOIR TABLEAU 1 -->
 
 Le nombre de logements concernés par les dossiers de propriétaires bailleurs est légèrement inférieur par rapport à celui observé en 2022 (-9 %) pour s’établir à 4 113 logements.
 
@@ -1915,7 +1887,10 @@ TABLEAU 2 Tableau des crédits de paiement de l’enveloppe intervention (hors p
 TABLEAU 3 Tableau des recettes encaissées par l’Anah l’augmentation des décaissements de l’Agence
 
 <!-- p. 76 -->
-<!-- entete-page: Le montant des recettes a évolué afin d’accompagner VOIR TABLEAU 3 -->
+
+Le montant des recettes a évolué afin d’accompagner l’augmentation des décaissements de l’Agence
+
+VOIR TABLEAU 3
 
 Le total des recettes encaissées par l’Agence en 2023 s’élève à 2 955 Mds €, soit une augmentation de 5 % par rapport à l’exercice 2022 en raison des moyens supplémentaires mobilisés pour le financement de la massification de MaPrimeRénov’.
 

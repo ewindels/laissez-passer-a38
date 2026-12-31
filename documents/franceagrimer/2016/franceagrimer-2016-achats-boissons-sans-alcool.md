@@ -40,7 +40,6 @@ Le budget des ménages consacré à l’achat de boissons sans alcool (pour la c
 ## On notera que les jus de fruits apparaissent comme un substitut partiel à la consommation de fruits frais pour les ménages les plus jeunes et que la consommation de fruits que ce soit frais ou sous forme de jus apparait comme un marqueur social.
 
 <!-- p. 4 -->
-<!-- entete-page: > -->
 
 # Les boissons sans alcool occupent une part de plus en plus importante dans le budget alimentaire des ménages
 
@@ -173,7 +172,6 @@ En comparaison, les moyennes régionales sont plus proches les unes des autres e
 On estime au vu des déclarations d’achats des panélistes suivis par Kantar Worlpanel qu’un ménage français a dépensé en moyenne 196 euros en 2014 en boissons sans alcool pour sa consommation au domicile principal (hors vacances et hors restauration hors domicile) correspondant à l’achat de 207 litres d’eau en bouteille, 50 litres de BRSA gazeuses, 44 litres de jus de fruits, 13 litres de BRSA plates, 4,4 litres de sirops et concentrés, et 0,7 litre de jus de légumes.
 
 <!-- p. 6 -->
-<!-- entete-page: > -->
 
 # Chez les ménages les plus jeunes, les jus de fruits se substituent partiellement aux fruits frais
 
@@ -338,7 +336,6 @@ En comparaison, le statut financier semble avoir moins d’influence sur les ach
 Les ménages ayant les plus forts niveaux d’achats, aisés et moyen supérieur, sont sur consommateurs de jus de fruits et de fruits frais (cf. graphique 3) alors que les ménages les plus modestes sont sous consommateurs de jus et plus encore de fruits frais. Le phénomène de compensation observé sur les segments de population liés à l’âge de la personne responsable des achats ne se retrouve pas sur les segments de population définis par le statut financier. La consommation de fruits que ce soit frais ou sous forme de jus apparait comme un marqueur social lié au pouvoir d’achat.
 
 <!-- p. 8 -->
-<!-- entete-page: > -->
 
 ## Une forte consommation de jus de fruits frais en Région parisienne
 
@@ -439,7 +436,6 @@ Les ménages les plus âgés, ceux ayant le plus fort pouvoir d’achat, ceux de
 Le graphique 5 présente pour chaque catégorie de ménages, les quantités moyennes achetées par UC (en indice 100 sur la période 2010-2014) de légumes frais en abscisse et de jus de légumes en ordonnée. Cette représentation détermine quatre quadrants en fonction des profils de  sur ou sous consommation de légumes frais et de jus de légumes. Les ménages ayant les plus forts pouvoirs d’achat (ménages à statut financiers aisés ou moyen supérieur), les ménages les plus âgés (50 à 64 ans et 65 ans et +) et les foyers sans enfant de moins de 15 ans  (personnes seules et ménages sans enfant)  sont sur consommateurs tant de jus de légumes que de légumes frais. À l’inverse, les ménages à faible pouvoir d’achat, les ménages les plus jeunes et les ménages avec enfants sont sous consommateurs aussi bien de jus de légumes que de légumes frais. Enfin, au niveau de la région d’appartenance des ménages on enregistre tous les cas de figure possibles : ménages sur consommateurs de jus de légumes et de légumes frais (Région parisienne et Sud-est), ménages sur consommateurs de jus et sous consommateurs de légumes frais (Nord et Est), ménages sous consommateurs de jus de légumes et sur consommateurs de légumes frais (Centre-est et Sud-ouest) et enfin ménages sous consommateurs tant de jus que de légumes frais (Ouest et Centre-ouest).
 
 <!-- p. 10 -->
-<!-- entete-page: > -->
 
 Graphique 5 : Comparaison des achats de légumes frais et de jus de légumes selon les catégories de ménages
 
@@ -602,7 +598,6 @@ Les ménages avec enfants sont sous consommateurs d’eau en bouteille. Leurs ac
 Les achats d’eau en bouteille progressent avec la hausse du pouvoir d’achat, notamment pour les achats d’eau gazeuse. Les ménages les plus modestes ont une consommation par UC inférieure de 16 % à la moyenne nationale tous types d’eau confondus, de 12 % pour l’eau plate et de 23 % pour l’eau gazeuse. À l’opposé les deux classes de ménages aux statuts financiers les plus élevés affichent des niveaux de consommation moyens par UC supérieurs de 10 % à celui de l’ensemble des ménages. Les ménages aisés sont notamment fortement sur consommateurs d’eau gazeuse (+ 42 % vs la moyenne nationale), alors que les ménages de statut moyen supérieur affichent le plus fort indice de consommation d’eau plate par UC (+ 8 % vs la moyenne).
 
 <!-- p. 12 -->
-<!-- entete-page: > -->
 
 # Les BRSA, qu’elles soient gazeuses ou plates, sont surconsommées par les moins de 50 ans, les plus modestes, les ménages du Nord de la France et les ménages avec enfants
 
@@ -745,7 +740,6 @@ Les ménages de moins de 50 ans achètent de 16 à 27 % de BRSA plates de plus p
 En comparaison, les écarts de consommation selon la structure familiale sont dus principalement à des différences entre pourcen­ tages de ménages acheteurs au sein de chaque catégorie de ménages. Sur la période 2010-2014 on compte, en moyenne, 80 % de ménages avec enfants ayant acheté au moins une fois dans l’année des BRSA plates, contre 58 % de ménages sans enfant et 43 % de personnes seules.
 
 <!-- p. 14 -->
-<!-- entete-page: > -->
 
 # Les sirops et concentrés : une sous consommation chez les plus âgés, chez les ménages aisés et chez ceux résidant dans la région parisienne
 
@@ -874,7 +868,6 @@ Source : Données Kantar Worldpanel - estimation FranceAgriMer sur la période 2
 [^35]: 35 à 49 ans
 
 <!-- p. 16 -->
-<!-- entete-page: > -->
 
 La part des dépenses consacrées aux boissons sucrées (hors jus) à savoir BRSA plates, BRSA gazeuses, sirops et concentrés diminuent fortement avec l’âge de la PRA. Elle passe de près de 43 % chez les moins de 35 ans à 26 % chez les 65 ans et plus, traduisant vrai­ semblablement à la fois un effet « prescripteur » des enfants et des préoccupations de santé chez les ménages les plus âgés.
 
@@ -1131,7 +1124,6 @@ Sud-ouest
 Source : Données Kantar Worldpanel - estimation FranceAgriMer sur la période 2010-2014
 
 <!-- p. 18 -->
-<!-- entete-page: > -->
 
 Les ménages résidant en Région parisienne et dans le Sud ouest consacrent une part plus importante de leur « budget sans alcool » aux achats de jus que celle de l’ensemble des ménages toutes régions confondues (respectivement 34,2 % et 35,4 % vs 32,2 % au niveau national) et une part plus faible aux achats de boissons sucrées (34,5 % et 35,4% vs 37,3 %). De plus les ménages du Sud ouest réservent une part moindre (33,8 %) de leur budget « boissons sans alcool » aux achats de boissons gazeuses, en comparaison à la moyenne des ménages toutes régions confondues (35,8 %).
 

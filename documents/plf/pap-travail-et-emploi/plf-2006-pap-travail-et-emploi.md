@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNTB.doc 30/09/05 09:35 -->
 
 # Projet de loi de finances
 
@@ -118,12 +117,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Travail et emploi -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Travail et emploi -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Récapitulation des crédits et des emplois par programme
@@ -141,7 +138,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Travail et emploi -->
 
 <!-- tableau id=p007-t153 pages=7 -->
 - **Titre** : Récapitulation des crédits par programme et action
@@ -178,7 +174,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Travail et emploi -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par programme et titre
@@ -220,14 +215,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 # Programme 133 :
 
 # Développement de l’emploi
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -258,7 +251,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -283,7 +275,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 <!-- tableau id=p012-t131 pages=12 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -303,7 +294,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 #### Évaluation des dépenses fiscales1
 
@@ -340,7 +330,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -361,7 +350,6 @@ Action n°01 (64,63%)
 Action n°02 (35,37%)
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 ### Présentation du programme
 
@@ -396,7 +384,6 @@ Le soutien au développement des services complète cette action. L'abaissement 
 Le programme soutient ainsi l'émergence de nouvelles modalités de travail, permettant de stimuler la croissance de certaines activités porteuses de créations d'emplois (pluri-activité rurale, cumuls d'emplois, groupements d'employeurs, portage salarial etc.) susceptibles d’impliquer les acteurs de territoires (collectivités locales rurales notamment) et de mobiliser les contrats aidés de la politique de l’emploi.
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 ### Présentation des actions
 
@@ -435,7 +422,6 @@ Le plan de cohésion sociale fixe l’objectif d’atteindre 100.000 créations 
 Au cours de l’année 2003, 294 000 entreprises ont été créées dont 199 000 ex nihilo. L'élargissement du dispositif EDEN (encouragement au développement d’entreprises nouvelles) au profit de créateurs de plus de 50 ans et une simplification de l'utilisation des chéquiers conseil seront  mis en place.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 Il s'agit aussi d'assurer le maintien d'un tissu de très petites entreprises (TPE) ou de petites et moyennes entreprises (PME). L’aide (financière et d’accompagnement) concerne les porteurs de projets de création d’entreprises par des demandeurs d’emploi et des bénéficiaires de minima sociaux et des reprises par les salariés des entreprises en redressement ou liquidation judiciaire.
 
@@ -474,7 +460,6 @@ Les attentes de nouvelles modalités d'exécution du travail (temps partiel, cum
 Dans un contexte où coexistent des gisements d’emploi – en particulier dans les secteurs de services à la personne – et des difficultés de recrutement dans certains de ces secteurs, les politiques mises en œuvre dans ce programme visent à en faire profiter l’emploi. La logique est encore principalement de diminuer le coût du travail afin de permettre aux entreprises d’offrir des salaires et/ou des conditions de travail plus attractives permettant simultanément de résoudre leurs difficultés de recrutement et d’accroître l’emploi. Cette baisse de coût du travail peut également être affectée à une baisse des prix, et/ou être accompagnée par des mesures complémentaires (fiscales) destinées à la solvabilité de la demande, comme dans les services à la personne. In fine, ces différents canaux doivent mener à une croissance de l’emploi dans les secteurs bénéficiaires plus rapide que dans l’ensemble de l’économie, ce que permettent de vérifier les indicateurs sectoriels proposés.
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 Le développement de l’emploi résulte aussi du développement de l’activité, c’est à dire de l’aide à la création et au développement d’entreprises. Les indicateurs fournis permettent de cerner en quoi les aides directes ou les aides aux chômeurs créateurs ou repreneurs d’une entreprise contribuent au développement de l’activité à court terme, condition du développement de l’emploi escompté à moyen terme.
 
@@ -520,7 +505,6 @@ L’enquête ne concerne toutefois que les créations pures et les reprises (don
 Source des données : Enquête SINE de l’INSEE ; enquête conduite tous les 4 ans, la dernière étant celle de 2002, APCE.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 <!-- tableau id=p019-t122 pages=19 -->
 - **Titre** : Indicateur n° 2 : Taux de survie ou de pérennité à cinq ans des entreprises créées grâce aux mesures « emploi »
@@ -562,7 +546,6 @@ Avec les nouveaux textes de 2004 relatifs à la délivrance de l’aide aux chô
 L’indicateur retenu est la part des mesures d’aides aux chômeurs créateurs et repreneurs d’entreprises (ACCRE) attribuées par décision explicite d’octroi. Cet indicateur d’efficacité des services de l’emploi doit tendre à augmenter, il indiquera ainsi que les délivrances de l’ACCRE se réalisent après une instruction élaborée du dossier du créateur, utile pour améliorer la qualité de la création.
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 <!-- tableau id=p020-t107 pages=20 -->
 - **Titre** : Indicateur n° 1 : Part des aides aux chômeurs créateurs et repreneurs d’entreprises (ACCRE) attribuées par décision explicite d’octroi.
@@ -601,7 +584,6 @@ Chiffres en fin d’année. Le secteur des services à la personne est isolé à
 ###### Source des données : INSEE - DARES.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 ## Projet annuel de performances :
 
@@ -645,7 +627,6 @@ Les crédits de fonctionnement courant de cette action correspondent aux frais d
 Les éléments de justification de ces frais de gestion, prévus à hauteur de 7,842 M€ en PLF 2006, sont présentés dans la partie « Dépenses d’intervention » ci-dessous.
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 <!-- tableau id=p022-t120 pages=22 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -699,7 +680,6 @@ a) une aide à l’emploi dans le secteur des HCR. Les employeurs du secteur, d�
 - d’un montant maximal de 114,4 € par mois et par salarié à temps plein dont la rémunération est supérieure au salaire minimum de croissance.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 b) une aide au conjoint collaborateur consistant en une prise en charge de la moitié des cotisations d’assurance vieillesse et invalidité – décès des professions artisanales, industrielles et commerciales dues par les conjoints collaborateurs qui adhèrent volontairement à ce régime.
 
@@ -757,7 +737,6 @@ Le montant de la subvention pour charges de service public prévue pour l’éta
 - Démarches de professionnalisation, de certification : 1 M€
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 Les emplois prévisionnels de l’agence, exprimés en équivalents temps plein, sont au nombre de 10.
 
@@ -810,7 +789,6 @@ Les crédits prévus en PLF 2006 pour les dispositifs EDEN et chèque conseil s�
 1.3 Les crédits du fonds de garantie pour l’insertion économique qui accorde une garantie bancaire à des personnes physiques ou bancaires sont destinés à garantir à des fins sociales des :
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 - entreprises créées, reprises ou développées par des publics en difficulté ;
 
@@ -867,7 +845,6 @@ Ce dispositif bénéficie en outre de crédits contractualisés pour un montant 
 Crédits prévus en PLF 2006 : 2,24 M€
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 <!-- tableau id=p026-t078 pages=26 -->
 | Transfert aux autres collectivités : dispositifs locaux d’accompagnement, crédits d’ingénierie | Titre 6 – catégorie 2 | Titre 6 – catégorie 4 | Total |
@@ -905,7 +882,6 @@ Ces crédits relèvent des transferts aux ménages pour la compensation de la r�
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 ## Projet annuel de performances :
 
@@ -924,7 +900,6 @@ Ces crédits relèvent des transferts aux ménages pour la compensation de la r�
 Le programme « Développement de l’emploi » finance, à compter de 2006, l’agence nationale des services à la personne, établissement public administratif créé par la loi n°2005-841 du 6 juillet 2005 relative au développement des services à la personne et portant diverses mesures en faveur de la cohésion sociale. L’agence est chargée de promouvoir le développement des services à la personne.
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -977,7 +952,6 @@ Promotion de l’emploi
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 133 : Développement de l’emploi -->
 
 <!-- tableau id=p029-t091 pages=29 -->
 |  |  |
@@ -993,14 +967,12 @@ Les crédits en provenance du programme 155 "Conception, gestion et évaluation 
 une clé de répartition a été établie en première approximation pour cette année. Les modalités de déversement du programme 155 "Conception, gestion et évaluation des politiques de l'emploi et du travail" vers les autres programmes de la mission sont décrites dans la partie « Analyse des coûts » du programme 155 "Conception, gestion et évaluation des politiques de l'emploi et du travail" du projet annuel de performances.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 # Programme 102 :
 
 # Accès et retour à l’emploi
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -1035,7 +1007,6 @@ une clé de répartition a été établie en première approximation pour cette 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -1060,7 +1031,6 @@ une clé de répartition a été établie en première approximation pour cette 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p034-t131 pages=34 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -1085,7 +1055,6 @@ une clé de répartition a été établie en première approximation pour cette 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 #### Évaluation des dépenses fiscales2
 
@@ -1117,7 +1086,6 @@ Par ailleurs, un crédit d'impôt d'un montant maximum de 1000 euros a été ins
 [^2]: 2 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -1138,7 +1106,6 @@ Action n°01 (38,42%)
 Action n°02 (61,58%)
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 ### Présentation du programme
 
@@ -1186,7 +1153,6 @@ Un des objectifs du programme est d’adapter au mieux les moyens publics aux be
 - L’agence nationale pour l’emploi (ANPE), établissement public national à caractère administratif et son réseau de 797 agences locales pour l’emploi ont pour mission de développer les services offerts aux personnes à la recherche d'un emploi, d'une formation ou d'un conseil professionnel pour favoriser leur reclassement et d'apporter leur concours actif aux employeurs à la recherche de compétences pour répondre à leurs besoins de recrutements. L’ANPE gère pour le compte de l'Etat les mesures de la politique pour l'emploi. En 2004, l’ANPE a réalisé 7 219 906 entretiens PAP ; 12 794 633 mises en relation sur offres d'emploi ont été réalisées directement par les conseillers recevant des demandeurs d'emploi en PAP, dont 1 484 179 ont abouti à une embauche. 482 800 entreprises ont confié leurs recrutements à l'ANPE.
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 -L'association nationale pour la formation professionnelle des adultes (AFPA), association loi 1901, à gestion tripartite (Etat, régions, organisations représentatives d’employeurs et de salariés) a pour mission centrale de permettre à des demandeurs d'emploi adultes d'acquérir une qualification favorisant leur insertion dans l'emploi. Elle développe une offre de service sur quatre champs : l'appui au projet professionnel, dans le cadre du service intégré avec l'ANPE, la formation qualifiante et la validation des acquis de l'expérience, l’ingénierie. En 2004, elle a accueilli 154 990 stagiaires en formation, dont 70% ont trouvé un emploi dans les 6 mois suivant leur formation.
 
@@ -1225,7 +1191,6 @@ L’État en lien avec l’ANPE et l’Unédic est également chargé de vérifi
 La signature d’une convention tripartite entre l’Etat, l’Unédic et l’ANPE vise à mieux articuler l’action des partenaires du service public de l’emploi notamment en direction des demandeurs d’emploi dont les qualifications correspondent à celles des métiers en tension définis au plan régional. Ces demandeurs d’emploi pourront faire l’objet d’une action concertée visant à améliorer leur prise en charge et accélérer leur retour à l’emploi. Les suites données aux propositions d’emploi par le demandeur d’emploi pourront faire l’objet d’un suivi conjoint des deux réseaux et des services de suivi de la recherche d’emploi.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 Les services participant au suivi de la recherche d’emploi dans le cadre du service public de l’emploi devront améliorer la qualité et la pertinence de ces activités dans un cadre juridique rénové.
 
@@ -1260,7 +1225,6 @@ Cette action d’intermédiation s’effectue au plus près du territoire, grâc
 L’accès à l’emploi durable n’est souvent possible qu’après une mise en situation d’emploi et une adaptation à celui-ci. Dans la plupart des cas, une formation complémentaire est nécessaire. Dans d’autres cas, selon les problèmes particuliers rencontrés par les personnes concernées, ce sont des actions d’accompagnement personnalisées, le cas échéant dans des structures adaptées, qui sont indispensables. La mise en situation d’emploi nécessite bien souvent la mise en commun de tous les acteurs, en particulier une implication forte des collectivités territoriales.
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 ###### Sous-action 1 : construction de parcours vers l’emploi durable
 
@@ -1291,7 +1255,6 @@ Le CIVIS s'adresse aux jeunes d'un niveau de qualification inférieur ou égal a
 Les jeunes majeurs ayant signé un CIVIS peuvent bénéficier d'une allocation financière, incessible et insaisissable, versée par le CNASEA, pendant les périodes de leur contrat durant lesquelles ils ne perçoivent aucune rémunération ou allocation. Cette allocation est plafonnée à 900 € par an et à 300 € par mois.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 Pour les jeunes confrontés à l’addition d’obstacles multiples (familiaux, sociaux et culturels), le fonds pour l’insertion professionnelle des jeunes (FIPJ) permet d’intervenir en complément d’actions déjà existantes dès lors que le service public de l’emploi a repéré des besoins non couverts. Il vise en particulier les jeunes mineurs ou les jeunes en très grande exclusion. Il permettra notamment d’aider les jeunes apprentis ou signataires d’un CIVIS à financer leur permis de conduire.
 
@@ -1320,7 +1283,6 @@ Le rapprochement entre l’offre et la demande de travail nécessite une mobilis
 Les actions du programme impliquent des partenaires spécialisés pour certains publics et ciblent les ressources sur les différents types d'exclusion rencontrés.
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 En particulier, la place importante de partenaires tels que l'ANPE ou l'AGEFIPH conduit à mettre en place et à utiliser des outils spécifiques d’allocation et de gestion des deniers publics comme les contrats de progrès ou d’objectifs passés avec les acteurs de la chaîne du retour à l’emploi, qui déterminent les moyens nécessaires à l'exercice des missions qui leur sont confiées et permettent de les ajuster au vu d'un suivi régulier.
 
@@ -1371,7 +1333,6 @@ Précisions méthodologiques : Ratio (nombre d’allocataires bénéficiant d’
 ###### Source des données : DARES-CNASEA-Unédic
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p043-t122 pages=43 -->
 - **Titre** : Indicateur n° 2 : Taux de retour à l’emploi durable des allocataires de l’ASS
@@ -1432,7 +1393,6 @@ Source des données : DDTEFP, enquête BMO ANPE-Unédic.
 Explications sur l’indicateur: Indicateur à expertiser compte tenu du nouveau mode d’appariement de l’enquête revenus fiscaux avec l’enquête emploi en continu.
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 Précisions méthodologiques : Ratio (nombre de salariés bénéficiaires de la PPE au titre des revenus de l’année t qui étaient au chômage ou inactifs l’année t-1) / (nombre de salariés bénéficiaires de la PPE au titre des revenus de l’année t).
 
@@ -1479,7 +1439,6 @@ Précisions méthodologiques : Indicateur à construire. Les premières données
 ###### Source des données : DARES-INSEE.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p045-t097 pages=45 -->
 - **Titre** : Indicateur n° 3 : Taux de satisfaction des offres d’emploi à 6 mois
@@ -1536,7 +1495,6 @@ Précisions méthodologiques : Indicateur à construire dont le champ ne portera
 Les premières données, relatives à l'année 2006, seront disponibles dans le PAP joint au PLF 2008.
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p046-t107 pages=46 -->
 - **Titre** : Indicateur n° 7 : Proportion des entreprises qui ont été globalement satisfaites des candidats qui leur ont été adressés par l’ANPE
@@ -1582,7 +1540,6 @@ Délai moyen de retour à l’emploi pour les DE bénéficiaires d’un suivi re
 La variété des situations individuelles et des possibilités d'embauche conduit à mettre en place l'adéquation la plus fine possible entre les mesures proposées et les besoins des bénéficiaires. La diversité des outils permet une adaptation à la situation locale du marché du travail. Chaque fois que leur situation le permet, il convient de diriger les demandeurs d'emploi vers l'emploi classique ou les dispositifs du secteur marchand permettant de déboucher sur un emploi classique. Les dispositifs correspondant à une plus grande intensité, que ce soit en termes d'accompagnement, de durée ou de coût doivent être centrés sur les publics les plus éloignés de l'emploi qui pour autant ne nécessitent pas un parcours individualisé.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p047-t107 pages=47 -->
 - **Titre** : Indicateur n° 1 : Part des demandeurs d’emploi de longue durée (plus de deux ans) et des seniors dans les bénéficiaires des contrats aidés CIE et CAE
@@ -1621,7 +1578,6 @@ Précisions méthodologiques : Pour les sortants de CIE ou CAE demandeurs d’em
 ###### Sources de données : CNASEA / DARES
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p048-t107 pages=48 -->
 - **Titre** : Indicateur n° 3 : Taux d’insertion dans l’emploi durable 18 mois après la sortie des contrats aidés CIE et CAE, pour les demandeurs d’emploi de longue durée et les seniors, comparativement à une population témoin
@@ -1675,7 +1631,6 @@ Précisions méthodologiques : Cet indicateur nécessite une modélisation du pr
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 ###### Précisions méthodologiques : Ratio (nombre de sortants de CIE, CAE ou contrat d’avenir ayant rompu avant terme leur contrat) /
 
@@ -1729,7 +1684,6 @@ Ratio entre le nombre de jeunes sans qualification (VI et Vbis) en CIVIS (numér
 Précisions méthodologiques : Ratio entre le nombre de jeunes (ou de jeunes sans qualification) en CDI ou CDD de plus de 6 mois à la sortie du CIVIS (numérateur) et le nombre total de sortants (dénominateur).
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 ###### Source des données : DARES (logiciel Parcours 3)
 
@@ -1777,7 +1731,6 @@ Précisions méthodologiques : Ratio (nombre de demandeurs d’emploi travailleu
 ###### Source des données : ANPE
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 - 2ème sous- indicateur : Taux de sortie durable du chômage des demandeurs d’emploi travailleurs handicapés.
 
@@ -1819,7 +1772,6 @@ Les SIAE sont financièrement dépendantes. Leur viabilité économique et leur 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 Précisions méthodologiques : les informations sur la sortie vers l’emploi durable (CDI ou CDD de plus de 6 mois) ne sont pas disponibles sur le passé.
 
@@ -1854,7 +1806,6 @@ Précisions méthodologiques : Ratio entre le nombre de personnes accueillies de
 Source des données : DARES. Les données sont celles fournies par les employeurs.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 ## Projet annuel de performances :
 
@@ -1896,7 +1847,6 @@ Source des données : DARES. Les données sont celles fournies par les employeur
 Ces dépenses retracent les frais de gestion facturés par l'Unédic pour la gestion des dispositifs qui lui sont confiés. Les éléments de justification de ces frais de gestion sont retracés dans la partie relative à la justification au premier euro des différentes mesures pour lesquelles l’Unédic assure le versement des aides de l'Etat aux bénéficiaires (volet dépenses d’intervention de la justification eu premier euro de l'action « Indemnisation des demandeurs d'emploi et rapprochement de l'offre et de la demande d'emploi » du programme 102 « Accès et retour à l'emploi ») :
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 - allocation de fin de formation (1 M€) ;
 
@@ -1950,7 +1900,6 @@ Les missions de l’ANPE sont présentées dans la partie « Opérateurs » du p
 La subvention prévue pour l’agence se répartit, à titre prévisionnel, comme suit :
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p055-t115 pages=55 -->
 - **Titre** : Crédits prévus en PLF 2006 en M€. AE = CP
@@ -2039,7 +1988,6 @@ Les crédits d’intervention de cette action couvrent la participation de l'Eta
 Ces crédits correspondent à 1 398,979 M€ d’autorisations d’engagement et à 1 377,479 M€ de crédits de paiement.
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p056-t091 pages=56 -->
 | Dépenses d'intervention de l'action 1 | Titre 6 – catégorie 1 | Titre 6 – catégorie 4 | Total |
@@ -2089,7 +2037,6 @@ Le PLF 2006 prévoit le financement par le fonds de solidarité :
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p057-t082 pages=57 -->
 | Allocations contrat nouvelles embauches (CNE) |  |
@@ -2132,7 +2079,6 @@ Le financement de l’allocation au profit des demandeurs d’asile, des bénéf
 \3. Participation de l'Etat à l'indemnisation des chômeurs en formation : l’allocation de fin de formation (AFF), créée par la loi du 17 juillet 2001 se substitue à l’allocation de formation de fin de stage. Cette allocation permet aux demandeurs d’emplois de poursuivre leur formation lorsque leur indemnisation par le régime d’assurance chômage prend fin. Elle est entièrement prise en charge par l’Etat.
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p058-t107 pages=58 -->
 - **Titre** : Le montant prévu au PLF 2006 au titre de l’AFF est de 105 M€. Il se décompose ainsi :
@@ -2173,7 +2119,6 @@ Les crédits prévus en PLF 2006 reposent sur l’hypothèse d’un nombre de 20
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -2211,7 +2156,6 @@ Ainsi, le montant de la subvention prévue pour le CNASEA correspond au coût de
 Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances du programme 154 « Gestion durable de l’agriculture, de la pêche et développement rural » de la Mission « Agriculture, pêche, forêt et affaires rurales », ainsi que dans la partie « Opérateurs » du présent programme, notamment s'agissant du détail des mesures et dispositifs pour lesquels le paiement des aides aux bénéficiaires est confié au CNASEA dans le cadre de la convention du 28 janvier 1992.
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p060-t107 pages=60 -->
 - **Titre** : Mesures et dispositifs gérés par le CNASEA pour le compte de la mission Travail et emploi :
@@ -2241,7 +2185,6 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 Il est prévu une subvention pour charges de service public à l'AFPA d'un montant de 70,01 M€ en autorisations d’engagement et en crédits de paiement au titre de son action d'accompagnement individualisé vers l'emploi des publics spécifiques (programme d’activité subventionné à destination des publics spécifiques relevant de la solidarité nationale).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 Pour une présentation détaillée de l’AFPA, se reporter au programme 103 « Accompagnement des mutations économiques, sociales et démographiques » de la mission « Travail et emploi ».
 
@@ -2295,7 +2238,6 @@ Les crédits d’intervention de cette sous action couvrent le financement des m
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 1 278,5 M€ sont prévus en PLF 2006 pour les dispositifs suivants qui n’enregistreront pas de nouveaux bénéficiaires en 2006 (dispositifs en extinction) : les crédits prévus correspondent exclusivement à la couverture d’engagements juridiques antérieurs à 2006. Ils s’expriment en autorisations d’engagements et en crédits de paiement de mêmes montants.
 
@@ -2345,7 +2287,6 @@ Cette dépense constitue un transfert aux entreprises.
 Compte tenu de la durée maximale de 5 ans des conventions de contrat emploi consolidé, des entrées constatées, des taux de renouvellement constatés et prévisionnels, des taux de prise en charge dégressifs selon l’année d’exécution des contrats et d’un coût unitaire moyen en 2006 de 1 211,77 €, le montant de la dépense prévisionnelle associée à la couverture des engagements antérieurs pris au titre des CEC est le suivant.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p063-t078 pages=63 -->
 | Stock des présents au 1er janvier 2006 | Stock des présents au 31 décembre 2006 | Stock moyen | Taux moyen de prise en charge | Crédits prévus en 2006 |
@@ -2396,7 +2337,6 @@ Les crédits prévus en PLF 2006 pour les emplois jeunes s’élèvent au total 
 Cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 Remarque : Le projet de loi de finances 2006 prévoit le transfert des crédits afférents à la rémunération des emplois jeunes employés par le ministère de l’éducation nationale et le ministère de la justice, de la mission « Travail et emploi » vers les missions « Enseignement scolaire » à hauteur de 128,13 M€ et « Justice » à hauteur de 2,95 M€.
 
@@ -2448,7 +2388,6 @@ Le coût des entrées 2006 s’exprime :
 - en crédits de paiement correspondant au coût prévisionnel en 2006 des conventions de CIE signées en 2006 tenant compte d’un taux de rupture de 10%.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p065-t083 pages=65 -->
 | Nombre d'entrées en 2006 (1) | Coût pluriannuel unitaire moyen (€) (2) | Autorisations d’engagement prévues en PLF 2006 (1) × (2) |
@@ -2502,7 +2441,6 @@ Pour les entrées 2006, le montant moyen de l'aide attribuée est de 492,60 €,
 Le coût des entrées 2006 s’exprime :
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 - en autorisations d’engagements correspondant au coût total pluriannuel des conventions de CIE signées en 2006 tenant compte de la répartition prévisionnelle par durée de ces contrats.
 
@@ -2540,7 +2478,6 @@ Le coût mensuel moyen est de (300 + 150) / 2 = 225 €.
 Au titre des décisions antérieures, et en prenant en compte les taux de rupture constatés, le coût prévisionnel des cohortes 2003, 2004 et 2005, sur la base d'une prévision de 60 000 entrées nouvelles en 2005, est de 209,88 M€.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p067-t078 pages=67 -->
 | Année d'entrée | Semestre | Effectifs | part des effectifs encore présents en 2005 | Effectifs pris en charge | Taux de l'aide | incidence sur 2006 (mois) | Crédits prévus en PLF 2006 |
@@ -2590,7 +2527,6 @@ Le PLF 2006 prévoit la prise en charge par le Fonds de solidarité de l’aide 
 Les dépenses d’interventions prévues au titre du contrat d’avenir pour l’action « Mise en situation d’emploi des publics fragiles » correspondent uniquement à l’aide spécifique de l’État. Le taux de cette aide est fixé par le décret n° 2005-916 du 2 août 2005 à :
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 - 75% de la différence entre le coût mensuel pour l’employeur du contrat d’avenir et le montant de l'aide forfaitaire pendant la première année d'exécution du contrat d'avenir ;
 
@@ -2639,7 +2575,6 @@ Le coût en 2006 des entrées 2006 s’exprime en autorisations d’engagement e
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p069-t124 pages=69 -->
 Aide à 75% (embauches en ateliers et chantiers d'insertion, entrées de janvier et février 2006 pour les 6 premiers mois d'exécution)
@@ -2692,7 +2627,6 @@ Ces crédits d’intervention se décomposent en moyens consacrés :
 Cette allocation est servie au jeune inscrit dans un parcours d’insertion prévu par le CIVIS pendant les périodes durant lesquelles il ne perçoit ni une rémunération au titre d'un emploi ou d'un stage, ni une autre allocation. L’allocation ne peut excéder 300 € par mois ni 900 € par an. Elle ne peut être servie que pendant une année renouvelable une fois. Le montant moyen prévisionnel retenu est de 600 € par an.
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 Le PLF 2006 repose sur une hypothèse de 100.000 bénéficiaires du CIVIS en moyenne annuelle (50.000 bénéficiaires ayant conclu un CIVIS en 2005 et 50.000 ayant conclu un CIVIS en 2006) correspondant à la conclusion de 100.000 CIVIS en 2005 et en 2006.
 
@@ -2757,7 +2691,6 @@ Axes de la dépense :
 - Opérations de communication et de promotion pour le parrainage,
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 - Soutien financiers aux réseaux de parrains et constitution de nouveaux réseaux (pour chaque personne parrainée, l’Etat alloue une aide d’un montant ne pouvant excéder 305 euros),
 
@@ -2807,7 +2740,6 @@ Au total 140,207 M€ en autorisations d’engagement et en crédits de paiement
 Elle est d’un montant variable de 4 600 € à 30 000 € par an, déterminé après avis du conseil départemental d'insertion par l'activité économique (CDIAE), en prenant en compte différents critères : qualité de l’accompagnement, engagement dans une démarche de professionnalisation, nature des publics accueillis, nature du territoire (diversité et importance de l’offre d’insertion), autres sources de financement, etc.
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 Elle vise à renforcer la qualité des actions d’accompagnement réalisées pour les salariés mis à disposition auprès des entreprises, des collectivités ou des particuliers. Cette aide contribue à la structuration des réponses d’insertion offertes par les AI en fonction des besoins du territoire et à renforcer la coopération entre les acteurs.
 
@@ -2849,7 +2781,6 @@ Cette dépense constitue un transfert aux entreprises.
 4.1 La subvention d’accompagnement et de développement versée aux entreprises adaptées est désignée, dans la loi n°2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées, sous la dénomination « subvention spécifique ayant vocation, en termes de fonctionnement, à compenser le surcoût lié à l’emploi très majoritaire de personnes handicapées à efficience réduite ». Elle est complémentaire à l’aide au poste qui vient réformer la garantie de ressources des travailleurs handicapés en Atelier protégé. Cette aide au poste est une compensation salariale liée à l’emploi des personnes handicapées.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p073-t078 pages=73 -->
 | Coût moyen de fonctionnement des entreprises adaptées (1) | Effectifs pris en charge (2) | Crédits prévus au PLF 2006 (1) × (2) |
@@ -2894,7 +2825,6 @@ La loi pour l’égalité des droits et des chances, la participation et la cito
 Au total, 223,44  M€ en autorisations d’engagement et en crédits de paiement sont prévus en PLF 2006. Cette dépense constitue un transfert aux entreprises.
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p074-t125 pages=74 -->
 - **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
@@ -2910,7 +2840,6 @@ Au total, 223,44  M€ en autorisations d’engagement et en crédits de paiemen
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 ## Projet annuel de performances :
 
@@ -2956,7 +2885,6 @@ Seuls les emplois de l'ANPE et du Fonds de solidarité sont retracés. Ceux de l
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 ### Présentation des principaux opérateurs
 
@@ -3000,7 +2928,6 @@ La tutelle de l’établissement est exercée par le ministère en charge du tra
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 ###### Budget prévisionnel 2005
 
@@ -3062,7 +2989,6 @@ La tutelle de l’établissement est assurée par la délégation générale à 
 Le troisième contrat de progrès entre l’Etat et l’ANPE s’est achevé fin 2003 et a fait l’objet d’un rapport d’évaluation. L’élaboration du quatrième contrat de progrès devra prendre en compte l’exigence relative à la mesure des résultats portée tant par le plan de cohésion sociale que par la LOLF. Il devra traduire l’engagement de l’ANPE dans le cadre d’une démarche délibérée de territorialisation des politiques de l’emploi et de mutualisation des moyens du service public de l’emploi rénové.
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 Participation aux instances statutaires de l’ANPE : Conseil d’administration,
 
@@ -3135,7 +3061,6 @@ Budget prévisionnel 2005 de l’opérateur
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 La différence entre les ressources et les dépenses, soit 45 544 000 € correspond aux montants permettant la passation des écritures d’amortissement de provisions et de cessions d’actifs.
 
@@ -3176,7 +3101,6 @@ Les actions relevant de l'alinéa précédent sont mises en œuvre en tant que d
 ###### S’agissant de la mission Travail et emploi
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 Le CNASEA procède au paiement aux bénéficiaires  des aides dont l'Etat décide de lui confier le traitement dans le cadre des politiques qu'il conduit en matière de formation professionnelle et d'emploi. La gestion de ces aides publiques lui est confiée dans le cadre de la convention Etat - CNASEA du 28 janvier 1992. Il assure notamment :
 
@@ -3201,7 +3125,6 @@ Par ailleurs, en 2005, le CNASEA rémunère 1 993 équivalents temps plein (ETP)
 .
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p081-t107 pages=81 -->
 - **Titre** : Mesures et dispositifs gérés par le CNASEA pour le compte de la mission Travail et emploi :
@@ -3228,7 +3151,6 @@ Par ailleurs, en 2005, le CNASEA rémunère 1 993 équivalents temps plein (ETP)
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -3267,7 +3189,6 @@ Mise en situation des publics fragiles
 Mise en situation des publics fragiles
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2006 Programme 102 : Accès et retour à l’emploi -->
 
 <!-- tableau id=p083-t106 pages=83 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -3293,7 +3214,6 @@ Les crédits en provenance du programme 155 "Conception, gestion et évaluation 
 Les modalités de déversement du programme 155 "Conception, gestion et évaluation des politiques de l'emploi et du travail" vers les autres programmes de la mission sont décrites dans la partie « Analyse des coûts » du programme 155 "Conception, gestion et évaluation des politiques de l'emploi et du travail" du projet annuel de performances.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 # Programme 103 :
 
@@ -3302,7 +3222,6 @@ Les modalités de déversement du programme 155 "Conception, gestion et évaluat
 # démographiques
 
 <!-- p. 86 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -3339,7 +3258,6 @@ Les modalités de déversement du programme 155 "Conception, gestion et évaluat
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -3364,7 +3282,6 @@ Les modalités de déversement du programme 155 "Conception, gestion et évaluat
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 <!-- tableau id=p089-t131 pages=89 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -3385,7 +3302,6 @@ Les modalités de déversement du programme 155 "Conception, gestion et évaluat
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 #### Évaluation des dépenses fiscales3
 
@@ -3415,7 +3331,6 @@ Les modalités de déversement du programme 155 "Conception, gestion et évaluat
 [^3]: 3 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -3436,7 +3351,6 @@ Action n°01 (12,27%)
 Action n°02 (87,73%)
 
 <!-- p. 92 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 ### Présentation du programme
 
@@ -3481,7 +3395,6 @@ Action 1 : Anticipation des mutations et développement de la mobilité professi
 Action 2 : Amélioration de l'accès des actifs à la qualification.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 ### Présentation des actions
 
@@ -3518,7 +3431,6 @@ Le reclassement des salariés constituant une obligation légale de l'employeur,
 Au-delà, lorsque l'entreprise est confrontée à de graves difficultés financières ou est défaillante, l'Etat intervient pour mettre en œuvre des dispositifs visant au reclassement et à la reconversion des salariés (convention du fonds national de l'emploi - FNE).
 
 <!-- p. 94 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 Il s'assure enfin du déploiement et de l'efficacité, en termes de reclassement, de la convention de reclassement personnalisé (CRP) créée par la loi du 18 janvier 2005 et qui permet de bénéficier, pour une période de 8 mois, d'un accompagnement renforcé vers l'emploi.
 
@@ -3567,7 +3479,6 @@ L'Etat favorise la conclusion de ces contrats par une politique d'exonération d
 A l'instar des contrats de professionnalisation, le principe de l'alternance a été repris et adapté dans le dispositif de parcours d’accès aux fonctions publiques territoriale, hospitalière et de l’État (PACTE) qui doit favoriser l'accès des jeunes non qualifiés aux trois fonctions publiques.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 ###### Sous-action 2 : réduction des inégalités dans l'accès à la formation et à la qualification
 
@@ -3600,7 +3511,6 @@ Ainsi que le rappelle la présentation du programme, ce dernier repose très lar
 Le choix des objectifs et des indicateurs a répondu à la nécessité de rendre compte, sans prétendre à l'exhaustivité mais de la façon la plus équilibrée possible, de la performance des principaux leviers d'intervention dont disposent les pouvoirs publics au titre de ce programme.
 
 <!-- p. 96 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 A cet égard, il s'agit de témoigner de la pertinence par rapport aux objectifs généraux du programme des différents dispositifs d'incitation mis en œuvre en direction des branches, des entreprises ou des personnes, qu'ils soient ou non assortis de moyens d'intervention budgétaires, ou de l'activité des services chargés du contrôle des fonds de la formation professionnelle.
 
@@ -3641,7 +3551,6 @@ Précisions méthodologiques : Cet indicateur est calculé à partir du nombre d
 Sources des données : Les données sont à disposition de la sous direction du contrôle national de la formation professionnelle, elle sont liées aux contrôles et détenues par les services régionaux de contrôle.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 <!-- tableau id=p097-t097 pages=97 -->
 - **Titre** : Indicateur n° 2 : Part des redressements opérés sur masses financières contrôlées
@@ -3688,7 +3597,6 @@ Précisions méthodologiques : Part des cofinancements dans le financement total
 Sources des données : Collecte manuelle des informations à partir des conventions par les services déconcentrés, un système d'information sera construit en 2006.
 
 <!-- p. 98 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 <!-- tableau id=p098-t107 pages=98 -->
 - **Titre** : Indicateur n° 2 : Part des bas niveaux de qualification (BNQ) et des salariés expérimentés (seniors) dans les publics bénéficiaires de ce dispositif
@@ -3734,7 +3642,6 @@ Précisions méthodologiques : Les premières conventions n'arriveront à éché
 Sources des données : La circulaire à paraître sur le contenu de l'obligation de réactivation des territoires précisera les demandes d'informations à restituer pour le pilotage.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 ###### Objectif n° 4 (du point de vue du citoyen) : Faciliter le reclassement externe des salariés victimes d’un licenciement économique.
 
@@ -3783,7 +3690,6 @@ Les premières données relatives à l'année 2006 seront disponibles dans le PA
 Une instruction relative à ce nouveau dispositif apportera les précisions nécessaires.
 
 <!-- p. 100 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 Sources des données : L'ANPE, à travers des équipes dédiées dans chaque bassin d'emploi, est prestataire de la CRP pour le compte de l'Unédic.
 
@@ -3835,7 +3741,6 @@ Les premières données relatives à l'année 2006 seront disponibles dans le PA
 ###### Sources des données : DDTEFP
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 <!-- tableau id=p101-t097 pages=101 -->
 - **Titre** : Indicateur n° 4 : Part de l’apprentissage dans les entreprises de plus de 100 salariés
@@ -3888,7 +3793,6 @@ Les premières données relatives à l'année 2006 seront disponibles dans le PA
 Sources des données : Un système d'information sera alimenté par les OPCA. La bascule des OPCA d'un régime de gestion papier à un régime informatisé, aura lieu tout au long de l'année 2005.
 
 <!-- p. 102 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 <!-- tableau id=p102-t107 pages=102 -->
 - **Titre** : Indicateur n° 3 : Taux d’insertion dans l’emploi à l’issue du contrat de professionnalisation (par tranche d’âge de : -26 ans, 26-45 ans, +45 ans)
@@ -3940,7 +3844,6 @@ Précisions méthodologiques : Ce taux est lié à la conjoncture économique et
 Sources des données : Système d'information de l'AFPA et enquête de l'AFPA.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 <!-- tableau id=p103-t107 pages=103 -->
 - **Titre** : Indicateur n° 3 : Taux d’accès à une formation qualifiante à l’issue d’une formation en Ateliers Pédagogiques Personnalisés
@@ -3987,7 +3890,6 @@ Précisions méthodologiques : Cet indicateur sera calculé au niveau régional 
 Sources des données : Système d'information de l'AFPA, à partir de 2006 une enquête organisée par la DGEFP permettra de renseigner cet indicateur pour les candidats issus des centres agréés.
 
 <!-- p. 104 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 <!-- tableau id=p104-t107 pages=104 -->
 - **Titre** : Indicateur n° 3 : Taux d’insertion dans l’emploi durable (CDI ou CDD de plus de 6 mois) des personnes ayant obtenu un titre professionnel correspondant à des métiers en tension
@@ -4038,7 +3940,6 @@ Précisions méthodologiques : Ce pourcentage sera calculé au niveau national e
 Sources des données : Système d'information de l'AFPA. A partir de 2006 un nouveau système d'information (application VALCE) permettra de renseigner cet indicateur.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 ## Projet annuel de performances :
 
@@ -4073,7 +3974,6 @@ Sources des données : Système d'information de l'AFPA. A partir de 2006 un nou
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -4127,7 +4027,6 @@ La prévision de crédits du PLF 2006 à ce titre est calculée sur la base des 
 - Conventions interentreprises : 210 conventions × 50 000 € = 10,5 M€
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 - Conventions individuelles : 250 conventions × 12 000 € = 3M€
 
@@ -4168,7 +4067,6 @@ Ce dispositif bénéficie en outre de crédits contractualisés avec les région
 \2. Les crédits d’intervention prévus pour les dispositifs de mesures d’âges s’élèvent à 310,418 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 108 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 <!-- tableau id=p108-t078 pages=108 -->
 |  | Dispositifs de mesures d’âges | Titre 6 – catégorie 1 |
@@ -4222,7 +4120,6 @@ La justification des crédits prévus au titre de ces deux dispositifs est la su
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 2.3 Les conventions de cessation d’activité de certains travailleurs salariés (CATS) ont été mises en place par décret du 9 février 2000. Il s’agit d’un dispositif de préretraite réservé, lorsqu’il y a participation financière de l’Etat, à des salariés âgés de plus de 57 ans ayant travaillé pendant plus de 15 ans dans des conditions particulières de pénibilité ou ayant été reconnus travailleurs handicapés. Pour ouvrir droit à l’aide de l’Etat, cette cessation d’activité doit être organisée par un accord de branche et d’entreprise, avec des engagements sur la fixation de la durée du travail à 35 heures et sur des dispositions relatives à la gestion prévisionnelle des emplois et compétences.
 
@@ -4275,7 +4172,6 @@ Cette dotation globale est déconcentrée au niveau départemental pour permettr
 - Congés de conversion : 15 M€ pour 2 500 adhérents et un coût unitaire moyen de 6 000 €.
 
 <!-- p. 110 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 Crédits prévus en PLF 2006 : 57,28 M€.
 
@@ -4330,7 +4226,6 @@ Le PLF 2006 prévoit une subvention finançant à titre principal :
 Par ailleurs l’AFPA bénéficie d’une subvention contractualisée avec les régions dans le cadre des CPER pour un montant de 1,9 M€.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 Le coût unitaire des prestations de l’AFPA resteront au même niveau qu’en 2005. En effet, l’annexe 3 du contrat de progrès 2004-2008 signé entre l’État et l’AFPA prévoit que la valorisation de ses prestations reste stable pour contribuer au financement de la remise à niveau du patrimoine immobilier, soit pour les principales prestations :
 
@@ -4377,7 +4272,6 @@ L'agence est chargée d’assurer la promotion et la mise en œuvre décentralis
 - du programme Erasmus Mundus,
 
 <!-- p. 112 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 - du "label européen des langues".
 
@@ -4418,7 +4312,6 @@ Par l’effet des lois de décentralisation successives, l’action de l’Etat 
 1.1 Les contrats d’apprentissage ont pour but de permettre à leur bénéficiaire d’acquérir une qualification professionnelle sanctionnée par un diplôme ou un titre à finalité professionnelle, dans les conditions prévues à l’article L. 335-6 du Code de l’éducation nationale. Les contrats d’apprentissage associent des enseignements généraux, théoriques et pratiques dispensés dans des centres de formation d’apprentis ou des sections d’apprentissage avec l’acquisition d’une compétence professionnelle par l’exercice en entreprise d’une ou plusieurs activités professionnelles en relation directe avec les qualifications objet des contrats. Ils s’adressent à des jeunes âgés de seize ans à vingt-cinq ans.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 <!-- tableau id=p113-t078 pages=113 -->
 - **Titre** : EFFECTIFS
@@ -4461,7 +4354,6 @@ Pour les contrats de professionnalisation jeunes :
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 <!-- tableau id=p114-t078 pages=114 -->
 - **Titre** : COÛT
@@ -4513,7 +4405,6 @@ Cette dépense prévisionnelle de 15 M€ constitue un transfert aux autres coll
 - de la compensation des exonérations de cotisations patronales associées contrats de qualification jeunes conclus avant le 1er janvier 2005.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 <!-- tableau id=p115-t078 pages=115 -->
 | SMIC moyen prévisionnel pour 2006 (1) | Rémunération (%age du SMIC) (2) | Cotisations exonérées (3) | Durée du travail (4) | Coût mensuel moyen (5) = (1) × (2) × (3) × (4) | Nombre moyen mensuel de bénéficiaires (6) | Crédits prévus en PLF 2006 (5) × (6) × 12 |
@@ -4563,7 +4454,6 @@ Enfin, la rémunération des stagiaires à Mayotte est également prise en charg
 L’ensemble de ces dépenses constitue un transfert aux ménages.
 
 <!-- p. 116 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 ###### 2.2- Subventions à divers organismes :
 
@@ -4614,7 +4504,6 @@ La lutte contre l'illettrisme a concerné 24 800 personnes en France en 2003.
 La moyenne nationale d'une formation sur les savoirs de base est de 130 heures, seule une minorité des bénéficiaires est inscrite dans un parcours de formation intensif à temps plein.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 Le coût des formations est très variable selon le mode d’organisation retenu et la situation géographique (zones rurales notamment). La détermination du coût moyen (6,4 € / heure-stagiaire) n’est donc pas significative.
 
@@ -4661,7 +4550,6 @@ Les axes de financements sont :
 Par ailleurs, 2006 voit l’achèvement de la montée en charge de la compensation aux régions de la compétence qui leur a été transférée par la loi du 27 février 2002 en matière de versement de primes aux employeurs d’apprentis.
 
 <!-- p. 118 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 Enfin, la compensation des charges résultant de l’application de la loi n°83-8 du 7 janvier 1983 transférant aux régions la compétence de droit commun en matière d’apprentissage et de la loi n°87-572 du 23 juillet 1987 portant rénovation de l’apprentissage ne figure plus sur le budget de l’État ; elle est en effet  assurée en 2006 à part entière par l'affectation aux régions du produit de la contribution au développement de l'apprentissage créée en LFI 2005 et dont le taux est fixé en 2006 à 0,18 % de la masse salariale soumise à la taxe d’apprentissage.
 
@@ -4696,7 +4584,6 @@ Enfin, la compensation des charges résultant de l’application de la loi n°83
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 ## Projet annuel de performances :
 
@@ -4739,7 +4626,6 @@ Ce programme finance les subventions pour charges de service public des opérate
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 ### Présentation des principaux opérateurs
 
@@ -4806,7 +4692,6 @@ Programme 103 «Accompagnement des mutations économiques, sociales et démograp
 - indicateurs :
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 1/ Taux d'obtention de la qualification à l'issue d'une formation de l'AFPA
 
@@ -4859,7 +4744,6 @@ e) Justification au premier euro :
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 ###### Budget prévisionnel 2005
 
@@ -4904,7 +4788,6 @@ Des dépenses de transfert à hauteur de 143 M€ en LFI 2005 ne sont pas retrac
 L’évolution des emplois de l’AFPA s’inscrit dans le cadre posé par le 3ème contrat de progrès pour 2004/2008 visant à la réduction de 615 emplois de structure, administratifs et de gestion et se décline par le plan d'entreprise de l'AFPA. Sa mise en œuvre est assurée par les dispositions de l’accord d’entreprise signé le 29 mars 2005 entre la direction générale de l’AFPA et la majorité des organisations syndicales représentatives des salariés au niveau de l’opérateur ; de ce fait, le nombre de 11 302 emplois renseignés pour 2006 est une reconduction à titre indicatif et conservatoire des emplois prévus en 2005.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -4951,7 +4834,6 @@ Amélioration de l’action des actifs à la qualification
 Amélioration de l’action des actifs à la qualification
 
 <!-- p. 124 -->
-<!-- entete-page: PLF 2006 Programme 103 : Accompagnement des mutations économiques, sociales et démographiques -->
 
 <!-- tableau id=p124-t106 pages=124 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -4979,14 +4861,12 @@ ressources humaines qui vient d'être adapté, une clé de répartition a été 
 Les modalités de déversement du programme 155 "Conception, gestion et évaluation des politiques de l'emploi et du travail" vers les autres programmes de la mission sont décrites dans la partie « Analyse des coûts » du programme 155 "Conception, gestion et évaluation des politiques de l'emploi et du travail" du projet annuel de performances.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 # Programme 111 :
 
 # Amélioration de la qualité de l’emploi et des relations du travail
 
 <!-- p. 126 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -5017,7 +4897,6 @@ Les modalités de déversement du programme 155 "Conception, gestion et évaluat
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -5046,7 +4925,6 @@ Les modalités de déversement du programme 155 "Conception, gestion et évaluat
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 <!-- tableau id=p128-t131 pages=128 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -5066,7 +4944,6 @@ Les modalités de déversement du programme 155 "Conception, gestion et évaluat
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 #### Évaluation des dépenses fiscales4
 
@@ -5084,7 +4961,6 @@ Les modalités de déversement du programme 155 "Conception, gestion et évaluat
 [^4]: 4 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 130 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -5111,7 +4987,6 @@ Action n°03 (43,18%)
 Action n°04 (0,00%)
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 ### Présentation du programme
 
@@ -5148,7 +5023,6 @@ Leurs interventions conjointes ont pour objet de détecter des situations de tra
 Le responsable du programme est le directeur des relations du travail. Il s’appuie sur un réseau unique de services déconcentrés organisés en directions régionales et départementales du travail, de l’emploi et de la formation professionnelle (DRTEFP et DDTEFP), qui constituent les unités opérationnelles du programme. Les budgets opérationnels de programme sont établis à l’échelon régional, où la coordination et l’animation reviennent aux comités techniques régionaux et interdépartementaux (CTRI). Les 436 sections d’inspection du travail constituent l’échelon territorial d’intervention dans l’entreprise.
 
 <!-- p. 132 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 ### Présentation des actions
 
@@ -5201,7 +5075,6 @@ Le contrat de progrès conclu avec l’ANACT pour les années 2004-2008 fixe qua
 C’est à ce titre que l’ANACT est opérateur du présent programme, tout en contribuant simultanément à la mise en œuvre du programme « accompagnement des mutations économiques, sociales et démographiques ».
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 ##### Action n° 02 : Qualité et effectivité du droit
 
@@ -5244,7 +5117,6 @@ La politique du travail ne peut se construire et s’appliquer sans la participa
 Beaucoup dépend du dynamisme et de la qualité du dialogue social, qu’il s’agit d’encourager et de soutenir dans ses principaux champs (rémunérations, conditions de travail, temps de travail, représentation du personnel) et dimensions (nationale, professionnelle et territoriale). C’est pourquoi la priorité est au renforcement de l’implantation et de la légitimité de ses acteurs, et à l’élargissement de son champ et de ses thèmes. Dans le respect de l’autonomie des partenaires sociaux, l’État a un rôle déterminant d’intermédiation, d’accompagnement et d’appui à jouer en la matière.
 
 <!-- p. 134 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 ###### Activités
 
@@ -5295,7 +5167,6 @@ Elle repose de ce fait sur un dispositif spécifique de coordination interminist
 C’est l’efficacité de ce dispositif interinstitutionnel de contrôle et de répression des fraudes qu’il s’agit aujourd’hui d’améliorer. Amélioration d’autant plus nécessaire que le contrôle s’accompagne d’un engagement accru de l’État au profit des salariés et des entreprises des secteurs les plus affectés par le travail illégal : plan de soutien aux activités artistiques, mesures fiscales et sociales en faveur de l’hôtellerie et de la restauration, plan national d’action du ministère de l’emploi, de la cohésion sociale et du logement pour réduire les difficultés de recrutement.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 Cette amélioration s’effectue en particulier par :
 
@@ -5344,7 +5215,6 @@ Objets de la seconde action, la qualité et l’effectivité du droit appellent 
 Le dialogue social repose quant à lui sur l’autonomie des partenaires sociaux : l’État n’intervient que pour fixer le cadre de la négociation et appuyer ses acteurs, et c’est sur cette intervention procédurale, plutôt que substantielle, que portent les objectifs retenus pour cette action.
 
 <!-- p. 136 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 Échappant par définition au cadre normatif, le travail illégal constitue un manquement radical à l’effectivité du droit du travail, mais aussi aux obligations sociales et fiscales des employeurs. C’est pourquoi l’un des objectifs associés à cette action porte sur les recouvrements auxquels donne lieu la lutte contre le travail illégal.
 
@@ -5402,7 +5272,6 @@ Il s’agit d’une part d’identifier les risques actuels, émergents ou poten
 Il s’agit d’autre part de réduire les risques grâce à l’élaboration du droit par les services centraux  (transposition des directives européennes et adaptation du droit national) et au contrôle de son application par les sections d’inspection du travail (selon les priorités de la politique du travail).
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 Ces activités sont complétées par l’information et la sensibilisation des acteurs : entreprises, branches, organisations syndicales et patronales, partenaires institutionnels de la prévention.
 
@@ -5461,7 +5330,6 @@ L’indicateur évalue les conséquences des contrôles de l’inspection du tra
 ###### Sources des données : MECSL
 
 <!-- p. 138 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 <!-- tableau id=p138-t107 pages=138 -->
 - **Titre** : Indicateur n° 3 : Pourcentage d’études réalisées ou subventionnées par l’AFSSET au titre de la santé au travail citées dans les revues de référence
@@ -5524,7 +5392,6 @@ Cet indicateur évalue la notoriété des travaux édités ou suscités par l’
 ###### Source des données : ANACT
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 ###### Objectif n° 5 (du point de vue du citoyen et de l’usager) : Faciliter l’accès au droit du travail.
 
@@ -5583,7 +5450,6 @@ L’indicateur mesure la contribution apportée à la qualité de la justice pru
 Il s’agit du nombre de jours de formation rapporté à l’effectif total des conseillers prud’homaux.  Le chiffre varie selon que l’on se rapproche ou que l’on s’éloigne de l’année de l’élection (les jours de formation des conseillers prud’homaux sont en effet plus nombreux l’année suivant  immédiatement celle de l’élection).
 
 <!-- p. 140 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 ###### Sources des données : DRT / MECSL.
 
@@ -5647,7 +5513,6 @@ L’indicateur mesure la qualité du processus d’extension des textes conventi
 Cet indicateur est calculé sur la période comprise entre la demande d’extension et la publication de l’avis d’extension. Les accords donnant lieu à un refus d’extension sont exclus du calcul.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 ###### Sources des données : DRT / MECSL.
 
@@ -5706,7 +5571,6 @@ Cet indicateur se subdivise en trois sous indicateurs portant respectivement sur
 Source des données : Délégation interministérielle à la lutte contre le travail illégal (DILTI).
 
 <!-- p. 142 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 <!-- tableau id=p142-t107 pages=142 -->
 - **Titre** : Indicateur n° 2 : Part des interventions conjointes (deux services ou plus) dans l’ensemble des actions de lutte contre le travail illégal
@@ -5755,7 +5619,6 @@ Précisions méthodologiques : L’indicateur fournit la part de ces cotisations
 ###### Sources des données : MECSL / ACOSS
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 ## Projet annuel de performances :
 
@@ -5797,7 +5660,6 @@ Le plan Santé au travail prévoit qu'à son terme en 2010, l'agence atteindra u
 0,91 M€ doivent permettre le recrutement de ces scientifiques de haut niveau  (calculé sur la base de 10 postes à créer au coût unitaire de 91 000 €, toutes charges comprises).
 
 <!-- p. 144 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 2 M€ doivent permettre à l'État d’accroître sa commande d'expertises, avec une priorité forte sur les substances dangereuses, soit l'évaluation d'une dizaine de substances suspectées d'être cancérogènes. La durée ainsi que le montant moyen de ces évaluations sont variables selon le niveau de complexité de l'expertise (lié notamment à la connaissance déjà acquise, à l'étendue de la batterie de tests à réaliser et aux possibilités de co-financement). En retenant un coût moyen estimé à 0,2 M€ par an et par évaluation, le coût global de ces expertises est de l'ordre de 2 M€.
 
@@ -5834,7 +5696,6 @@ Les crédits de paiement prévus pour 2006 s’élèvent à 4,4 M€, dont 1,32 
 Une dotation de 2 M€ d’AE permettra l’engagement d’actions nouvelles en 2006, dont les deux tiers sont destinés aux services déconcentrés pour le financement d'études contribuant à l’amélioration des conditions de travail. Le solde sera affecté au financement des actions réalisées en administration centrale pour accompagner les branches professionnelles dans leurs actions contribuant à l'amélioration des conditions de travail.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 <!-- tableau id=p145-t149 pages=145 -->
 - **Titre** : La programmation pluriannuelle prévisionnelle associée est indiquée dans le tableau ci-dessous :
@@ -5885,7 +5746,6 @@ En 2006, un marché concernant l'impression et le routage des documents pour les
 En outre diverses actions et opérations liées à l’organisation des élections prud’homales donneront lieu, en 2006, à un engagement de 924 163 € qui se répartissent comme suit :
 
 <!-- p. 146 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 <!-- tableau id=p146-t091 pages=146 -->
 |  | Crédits prévus en PLF 2006 (AE = CP en euros) |
@@ -5936,7 +5796,6 @@ Enfin, les territoires d'Outre-mer bénéficient de 200 000 € pour financer la
 1,27M€ sont destinés aux services déconcentrés pour la prise en charge financière des conseillers du salarié prévue par les articles L122-14-14 à L122-14-18 du code du travail (remboursements aux entreprises des salaires et charges correspondant aux missions des conseillers du salarié, remboursement des frais de transports aux conseillers du salarié et attribution d'une indemnité forfaitaire sous conditions). Ainsi pourront être financées 47 000 interventions par an, le coût moyen d’une intervention étant de 27 € environ.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 En outre, 0,06 M€ sont prévus pour le paiement des cotisations pour la couverture des accidents du travail des conseillers du salarié (gestion centralisée).
 
@@ -5991,7 +5850,6 @@ Cotisations accidents du travail 0,06 0,06 0,00 0,00
 Les crédits d’intervention de cette action couvrent la formation syndicale et l’aide au développement de la négociation collective. Ces crédits correspondent à 55,81 M€ d’autorisations d’engagement et à 30,22 M€ de crédits de paiement.
 
 <!-- p. 148 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 ###### Formation syndicale :
 
@@ -6029,7 +5887,6 @@ Ces crédits permettent d’assurer les formations effectuées par les 5 organis
 La programmation pluriannuelle prévisionnelle associée est indiquée dans le tableau ci-dessous :
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 <!-- tableau id=p149-t078 pages=149 -->
 | M€ | AE 2006 | CP 2006 | CP 2007 issu des AE 2006 | Total CP |
@@ -6072,7 +5929,6 @@ Les crédits alloués au titre de l’année 2006 seront délégués suivant le 
 - 30 % en fonction des informations fournies au cours de l’été 2006 par les DRTEFP. Dans le cadre du bilan intermédiaire, il sera procédé, en seconde partie d’année, à la délégation de crédits complémentaires en fonction des actions qui auront été portées à la connaissance de la DRT.
 
 <!-- p. 150 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 ##### Action n° 04 : Lutte contre le travail illégal
 
@@ -6107,7 +5963,6 @@ Cette action ne comporte pas de crédits relevant du programme 111. Elle corresp
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 ## Projet annuel de performances :
 
@@ -6145,7 +6000,6 @@ Les crédits présentés ci-dessus retracent les subventions pour charges de ser
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 ### Présentation des principaux opérateurs
 
@@ -6200,7 +6054,6 @@ Budget prévisionnel 2005
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 <!-- tableau id=p153-t089 pages=153 -->
 - **Titre** : Dépenses de l’opérateur
@@ -6236,7 +6089,6 @@ L’écart entre les prévisions de dépenses 2005 (13,509 M€) et les prévisi
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -6269,7 +6121,6 @@ Dialogue social et démocratie sociale
 Lutte contre le travail illégal
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2006 Programme 111 : Amélioration de la qualité de l’emploi et des relations du travail -->
 
 <!-- tableau id=p155-t106 pages=155 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -6299,7 +6150,6 @@ ressources humaines qui vient d'être adapté, une clé de répartition a été 
 Les modalités de déversement du programme 155 "Conception, gestion et évaluation des politiques de l'emploi et du travail" vers les autres programmes de la mission sont décrites dans la partie « Analyse des coûts » du programme 155 "Conception, gestion et évaluation des politiques de l'emploi et du travail" du projet annuel de performances.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 # Programme 155 :
 
@@ -6308,7 +6158,6 @@ Les modalités de déversement du programme 155 "Conception, gestion et évaluat
 # travail
 
 <!-- p. 158 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -6343,7 +6192,6 @@ Les modalités de déversement du programme 155 "Conception, gestion et évaluat
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -6376,7 +6224,6 @@ Les modalités de déversement du programme 155 "Conception, gestion et évaluat
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 <!-- tableau id=p160-t131 pages=160 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -6403,7 +6250,6 @@ Les modalités de déversement du programme 155 "Conception, gestion et évaluat
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -6436,7 +6282,6 @@ Action n°05 (47,97%)
 Action n°06 (5,74%)
 
 <!-- p. 162 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 ### Présentation du programme
 
@@ -6493,7 +6338,6 @@ Le programme est structuré en six actions :
 -Action n°6 : Etudes, statistiques, évaluation et recherche.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 ### Présentation des actions
 
@@ -6532,7 +6376,6 @@ La fonction d’état-major correspond d’une part, aux fonctions d’orientati
 Les fonctions soutien correspondent aux fonctions transversales et mutualisées d’accueil du public et de gestion des moyens, à savoir la gestion du personnel, la formation, l’action sociale, la gestion administrative et financière, la gestion immobilière, la logistique, les systèmes d’information, la communication, le service juridique.
 
 <!-- p. 164 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 Conformément à la structure du ministère, l’action est organisée  de façon déconcentrée et mutualisée pour l’ensemble des programmes de la mission, à chacun des échelons de responsabilité, national, régional, départemental. Elle est répartie en 126 unités de gestion : Direction de l’administration générale et de la modernisation des services (DAGEMO) pour les moyens de l’administration centrale et 125 services déconcentrés du travail, de l’emploi et de la formation professionnelle, à savoir :
 
@@ -6601,7 +6444,6 @@ Aux termes du décret fondateur n° 86-399 du 12 mars 1986, sa mission est de pr
 Pour mener à bien sa mission, le CEE dispose de 78 emplois (76 ETP). Le personnel est placé en grande majorité sous le statut CNRS. Le budget du CEE en 2005 est de 7,5 M€. Il repose principalement sur une subvention de 6 M€ complétée par une convention cadre annuelle avec la DARES d’un montant de 700.000 €. L’ensemble de ces crédits qui relevait jusqu’en 2004, du budget civil de recherche et de développement technologique (BCRD), dépend désormais de la mission travail.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 Une démarche de contractualisation entre le CEE et ses tutelles est engagée, pour déboucher sur la signature d’un contrat d’objectifs précisant notamment la contribution du CEE à la performance du programme.
 
@@ -6648,7 +6490,6 @@ Le niveau régional, représenté par le comité technique régional et interdé
 Dans cette perspective, les responsables des programmes de la mission ont décidé de décliner les projets annuels de performance en budgets opérationnels de programme (BOP) dont le responsable est le directeur régional, président du CTRI. Afin d’assurer une programmation efficace au plan local, il convient que ces BOP soient dotés de moyens budgétaires suffisants en tout début d’exercice.
 
 <!-- p. 166 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 Par ailleurs, la mission Travail et emploi est caractérisée par l’importance des crédits de subvention aux opérateurs ou organismes tiers, qu’il s’agisse de subventions  pour charge de service public ou des  crédits d’intervention destinés aux entreprises, aux ménages, aux collectivités locales et aux associations. La mission dispose de neuf opérateurs, dont il convient de renforcer le pilotage, en établissant une contractualisation permettant notamment de vérifier leur efficience.
 
@@ -6708,7 +6549,6 @@ L’indicateur est en cours de construction ; les premières données relatives 
 L’indicateur porte sur l’ensemble des neuf opérateurs de la mission Travail et emploi.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 ###### Objectif n° 2 (du point de vue de l’usager) : Améliorer l’adaptation des processus d’affectation des personnels aux besoins des services et aux profils et attentes des agents.
 
@@ -6764,7 +6604,6 @@ L’indicateur mesure le nombre de formations réalisées dans l’année suivan
 Pour l’année 2006, les corps visés sont ceux qui sont spécifiques à la mission Travail et emploi : inspection du travail, attaché de l’emploi et de la formation professionnelle.
 
 <!-- p. 168 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 ###### Objectif n° 3 (du point de vue du citoyen et du contribuable) : Réduire les déséquilibres dans la répartition territoriale des agents du ministère.
 
@@ -6811,7 +6650,6 @@ L’indicateur est en cours de construction ; les premières données relatives 
 Eléments stratégiques retenus : élaboration et suivi des BOP, amélioration de la sécurité et de la protection des agents ou développement de l’action sociale.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 ###### Objectif n° 5 (du point de vue de l’usager) : Améliorer l’accueil et l’information des publics.
 
@@ -6865,7 +6703,6 @@ L’objectif vise l’amélioration de la qualité du service offert par le mini
 Le choix de cet objectif correspond à la nécessité de développer une politique de mise à disposition des informations afin de répondre à une demande croissante de connaissances de la part des décideurs publics, des collectivités territoriales et des partenaires sociaux, dans un contexte marqué par de profondes évolutions du cadre législatif et réglementaire (décentralisation) et une demande accrue d’évaluations. Au-delà de cette visée opérationnelle, elle doit également permettre d’alimenter, par la mise en commun d’informations fiables, le débat public sur les questions du travail, de l’emploi et de la formation professionnelle.
 
 <!-- p. 170 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 <!-- tableau id=p170-t097 pages=170 -->
 - **Titre** : Indicateur n° 1 : Taux de satisfaction concernant les travaux nationaux d’études, statistiques et de recherche
@@ -6935,7 +6772,6 @@ Concernant son fonctionnement courant, le ministère s’est engagé dans une d�
 ###### Précisions méthodologiques :
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 ###### Source des données : Dagemo
 
@@ -6950,7 +6786,6 @@ Mode de calcul :
 Cet indicateur ne peut être renseigné avant 2004, dans la mesure où il est lié à la définition du plafond d’emplois ministériel.
 
 <!-- p. 172 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 ## Projet annuel de performances :
 
@@ -6991,7 +6826,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 ##### Éléments sur les effets de structure
 
@@ -7040,7 +6874,6 @@ En outre, les entrées suivantes par transfert sont prévues :
 - 18 ETPT « A autres » depuis la mission « Solidarité et intégration » au titre d’un ajustement du périmètre des cabinets ministériels.
 
 <!-- p. 174 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 ##### AUTRES EFFETS DE STRUCTURE
 
@@ -7083,7 +6916,6 @@ En appui du Plan santé au travail, cette mesure vise à rendre plus attractive 
 D’autres mesures catégorielles et indemnitaires pourront être mises en œuvre en 2006 en fonction des disponibilités budgétaires, notamment la réforme des modalités d’avancement de grade par l’application de ratios promus / promouvables.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 <!-- tableau id=p175-t122 pages=175 -->
 - **Titre** : Effectifs et activité des services
@@ -7126,7 +6958,6 @@ Les agents de l’inspection du travail sont répartis en 469 sections d’inspe
 Les dépenses de titre 2 relevant des prestations sociales non familiales et de l’action sociale s’établissent globalement à 6,01 M€ en 2006.
 
 <!-- p. 176 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 Prestations sociales : Congés de fin d’activité (CFA), indemnité chômage, Congés de longue durée (CLD)…
 
@@ -7172,7 +7003,6 @@ La revalorisation des taux des prestations ministérielles et des plafonds de re
 Constitués d’une partie des effectifs de la direction générale de l’emploi et de la formation professionnelle (DGEFP), de ceux des services déconcentrés affectés en DRTEFP ou en DDTEFP, les effectifs de l’action 1 contribuent aux politiques publiques menées en faveur du soutien à la création d’emplois. Leur nombre est estimé à 4,5 % du plafond d’emplois autorisé pour 2006, soit 482 ETPT annuels.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 ##### Action n° 02 : Gestion du programme « accès et retour à l’emploi »
 
@@ -7222,7 +7052,6 @@ Constitués d’une partie des effectifs de la direction générale de l’emplo
 Les effectifs de l’action 4 sont les plus nombreux. Ils participent à l’action active de l’Etat en matière de santé et de sécurité au travail, d’amélioration de la qualité et de l’effectivité du droit, de développement du dialogue social et de démocratie sociale et de lutte contre le travail illégal Leur nombre est estimé à 30,5 % des ETPT du plafond d’emplois autorisé pour 2006, soit 3 221 ETPT annuels. Ils regroupent les effectifs de la direction des relations du travail (DRT), ceux de la délégation interministérielle à la lutte contre le travail illégal (DILTI), des agents des DDTEFP et des DRTEFP ainsi que les effectifs de l’inspection du travail affectés dans les 469 sections d’inspection.
 
 <!-- p. 178 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 ##### Action n° 05 : Soutien
 
@@ -7260,7 +7089,6 @@ Les crédits affectés à ces dépenses sont rapportés au nombre d’agents ré
 Parmi ces dépenses, 0,47 M€ doivent permettre le déploiement du plan de sécurité et de protection des agents de l’inspection du travail.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 <!-- tableau id=p179-t114 pages=179 -->
 - **Titre** : DÉPENSES D’IMMOBILIER
@@ -7305,7 +7133,6 @@ En 2006, les principales adaptations ou lancement de projets pour un montant pr�
 - le projet SIENE : système d’informations sur les entreprises destiné à l’inspection du travail.
 
 <!-- p. 180 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 Ces dépenses peuvent être rapportées aux nombres d’agents bénéficiant de ces systèmes d’information pour établir un coût prévisionnel par agent de 2 411 € en 2006.
 
@@ -7342,7 +7169,6 @@ Il est prévu une subvention pour charges de service public à L’Institut nati
 Cet institut, chargé de la formation initiale et continue des agents de la mission, sera transformé en établissement public administratif (EPA) en 2006, et deviendra dès lors opérateur de l’État (cf. infra).
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -7390,7 +7216,6 @@ Cet organisme mène au sein du ministère de l’emploi, de la cohésion sociale
 Les actions de coopération bilatérales mises en œuvre par le GIP-Inter, couvrent les domaines du travail, de l’emploi et de la formation professionnelle (appui technique à la rédaction de textes législatifs et réglementaires ; restructuration, réorganisation et formation de services d’inspection du travail ; appui technique à la définition de politiques de lutte contre le chômage ; mise en place de formations dans le domaine des relations individuelles et collectives du travail ; réorganisation et modernisation de services publics de l’emploi ; création et organisation de centres de formation ; …).
 
 <!-- p. 182 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 ##### Action n° 06 : Études, statistiques, évaluation et recherche
 
@@ -7436,7 +7261,6 @@ Le montant des crédits affectés aux opérations suivantes est de 7,19 M€ d�
 Les dépenses sont pluriannuelles. Les coûts correspondent à l’impression et au routage des questionnaires, à la saisie des données, au paiement des enquêteurs...
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 2 - les études évaluations et recherches nationales d’une durée moyenne de 18 mois commandées à des équipes de chercheurs ou universitaires  (2,6 M€ en AE 2,4M€ en CP dont 1,5M€ correspondent à des opérations engagées). En 2006, les thèmes développés  correspondent aux grands axes de la politique du ministère : Plan de cohésion sociale, santé au travail réforme de la formation professionnelle, dialogue social, fonctionnement du marché du travail.
 
@@ -7478,7 +7302,6 @@ IL est prévu une subvention pour charge de service public au Centre d’études
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 Les dépenses annuelles correspondent :
 
@@ -7489,7 +7312,6 @@ Les dépenses annuelles correspondent :
 - les marchés pluriannuels de fonctionnement à renouveler en 2006, - les dépenses de statistiques administratives et enquêtes permanentes, des enquêtes régulières obligatoires à périodicité pluriannuelle de la DARES. Pour les opérations anciennes ayant une incidence sur les CP 2006, il s’agit essentiellement d’enquêtes régulières obligatoires à périodicité pluriannuelle, de quelques enquêtes ponctuelles réalisées par la DARES (1,01M€ sur les 2,10M€ de CP 2006) et d’évaluations, études et recherches qui s’étalent sur 2 à 3 ans suivant les cas. Une partie a été engagée en 2004 (0,7M€), le reste correspond à l’incidence des AE 2005 sur les CP 2006.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 ## Projet annuel de performances :
 
@@ -7532,7 +7354,6 @@ Il pourvoit également à la formation professionnelle initiale et continue des 
 Il assure la mise en œuvre d’actions de partenariats et de coopération – notamment internationales – avec d’autres collectivités publiques et privées dans son domaine de compétence.
 
 <!-- p. 186 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 <!-- tableau id=p186-t125 pages=186 -->
 - **Titre** : Consolidation des emplois
@@ -7557,7 +7378,6 @@ Il assure la mise en œuvre d’actions de partenariats et de coopération – n
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -7604,7 +7424,6 @@ Soutien
 Études, statistiques, évaluation et recherche
 
 <!-- p. 188 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 <!-- tableau id=p188-t106 pages=188 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -7651,7 +7470,6 @@ Quatre actions miroir de gestion de politique :
 Ces actions correspondent aux moyens de personnels des programmes « Développement de l’emploi », « Accès et retour à l’emploi », « Accompagnement des mutations économiques, sociales et démographiques » et «Amélioration de la qualité de l’emploi et des relations du travail » et constituent les miroirs des programmes du même nom. Elles retracent les moyens en personnels associés à ces programmes de politique.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2006 Programme 155 : Conception, gestion et évaluation des politiques de l’emploi et du travail -->
 
 Deux actions de fonction de soutien et d’appui aux programmes de politiques :
 

@@ -71,7 +71,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - B - Dans le PLF 2024, un échéancier de paiement qui reporte bien au-delà de 2026 le terme de l’exécution — p. 68
@@ -100,7 +99,6 @@ Le niveau de ces reports, supérieur à la limite habituelle de 3 % des crédits
 [^1]: 1 Le montant des AE exécutées sur la mission entre 2021 et 2023 s’élève à 42,43 Md€ auxquels il convient d’ajouter 4 Md€ d’AE transférées sur les programmes de droit commun, soit un montant total de crédits portés par la mission budgétaire Plan de relance de 46,43 Md€. Ce montant inclut cependant 3,74 Md€ d’AE au titre de l’activité partielle d’urgence, irrégulièrement imputées sur le programme 364 en 2021, comme la Cour l’avait relevé dans sa note d’analyse de l’exécution de la mission en 2021.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Si la complexité structurelle de gestion des trois programmes a de nouveau été constatée en 2023, l’exercice n’a pas connu de difficultés majeures. Aucune modification des crédits disponibles après reports n’est intervenue. Des redéploiements de montants modestes ont été opérés entre BOP, après validation interministérielle selon les modalités spécifiques applicables aux redéploiements sur la mission. Enfin, trois transferts opérés à partir du programme 362 ont bénéficié à des dispositifs qui ne relevaient pas du plan de relance, contrevenant ainsi à l’article 12 de la Lolf.
 
@@ -139,7 +137,6 @@ Enfin, le programme a procédé à des transferts au profit de programmes « de 
 La consommation des crédits disponibles du programme 363 en 2023 s’est inscrite en nette baisse par rapport à 2022 : 98,94 M€ en AE (1 154,97 M€ en 2022) et 678,12 M€ en CP (1 944,27 M€ en 2022). Si ce ralentissement était attendu, il a été plus marqué que prévu : seuls
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 30 % des AE et 31 % des CP disponibles ont été consommés. L’exécution de plusieurs dispositifs est inférieure aux niveaux escomptés : de ce fait, seule une partie des ressources du programme (40 % des AE et 44,4 % des CP) a été déléguée au niveau des BOP.
 
@@ -208,7 +205,6 @@ En 2023, la mission est composée des mêmes trois programmes qu’à sa créati
 [^2]: 2 Estimés initialement à 9 Md€, ces crédits recouvrent le financement du volet investissement public des mesures du « Ségur de la santé » (6 Md€), la contribution de l’Unédic au financement de l’activité partielle et la majoration exceptionnelle de l’allocation de rentrée scolaire financée par la CNAF (0,5 Md€). 3 Ces crédits, estimés initialement à 5,5 Md€ sur toute la durée du plan, devaient notamment financer la distribution de nouveaux produits de financement tournés vers la transition climatique.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les trois programmes de la mission comportent des mesures relevant de politiques publiques très différentes, y compris au sein de chaque programme. La grande hétérogénéité des actions portées ne correspond pas au principe général de la loi organique relative aux lois de finances (Lolf) selon lequel une politique publique est associée à un programme budgétaire et réciproquement, quoique les avantages d’une mission dédiée soient réels.
 
@@ -290,7 +286,6 @@ L’année 2023 confirme la décroissance des crédits autorisés en loi de fina
 Les ouvertures de nouveaux crédits de paiement (4 397,50 M€) sont inférieures de deux tiers au montant des ouvertures autorisées par la LFI pour 2022.  Plus de 80 % de ces nouveaux CP sont portés par le programme 362 ‑ Écologie. L’évolution la plus significative concerne cependant le programme 364 - Cohésion, pour lequel les CP ouverts sont près de dix fois inférieurs à leur niveau en LFI 2022. L’arrêt du portage par le plan de relance des aides exceptionnelles à l’emploi en est la cause principale.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### B - Le report intégral des crédits de paiement 2022 non consommés a plus que doublé les crédits ouverts en LFI
 
@@ -350,7 +345,6 @@ Sans méconnaître ces spécificités, la Cour relève que la reconduction par p
 [^4]: 4 Voir les notes d’analyse de l’exécution budgétaire de la mission Plan de relance 2021 et 2022, Cour des comptes.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### II - Une exécution moins dynamique qu’attendu ; une absence de visibilité globale du déploiement des crédits
 
@@ -402,7 +396,6 @@ Les redéploiements de crédits opérés au sein des programmes de la mission Pl
 [^5]: 5 Circulaire du Premier ministre n° 6252 du 17 mars 2021
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les règles spécifiques applicables aux redéploiements des crédits budgétaires
 
@@ -453,7 +446,6 @@ Le nombre des mesures à suivre demeure élevé, bien qu’une simplification de
 Le positionnement des responsables de programmes au sein de la direction du budget demeure malaisé : tout en endossant en principe l’entièreté des responsabilités associées à cette fonction, ils signalent toujours une difficulté à obtenir des responsables de BOP les informations pertinentes en temps utile. Toute opération de consolidation à l’échelle du RPROG et de la sous-direction de synthèse de la direction du budget suppose la sollicitation des nombreux bureaux sectoriels qui interagissent habituellement avec les ministères responsables des BOP des programmes de la mission.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 La Cour relève à cet égard les efforts réalisés en 2023 par la direction du budget pour renforcer sa capacité de pilotage des programmes de la mission. Au sein du bureau de l’exécution financière de la 1ère sous-direction de la synthèse budgétaire, une personne a été recrutée, en charge, depuis fin 2022, du suivi transversal du plan de relance. Les difficultés signalées par la Cour lors de son précédent exercice de contrôle de l’exécution ont été levées.
 
@@ -524,7 +516,6 @@ Au regard des crédits disponibles (hors transferts), tous les programmes affich
 Au total, 526 M€ d’AE et 5 694 M€ de CP restaient disponibles fin 2023 à l’échelle de la mission. 58,6 % des CP non consommés l’étaient sur le programme 362 (3 335 M€), 26,2 % sur le programme 363 (1 490 M€) et 15,3 % sur le programme 364 (869 M€).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### 2 - Un niveau élevé de retraits d’engagements juridiques
 
@@ -571,7 +562,6 @@ En outre, les niveaux d’exécution consolidés entre 2021 et 2023 sur certaine
 - S’agissant du programme 362, des briques « investissements forestiers » et « dotation régionale d’équipement – mobilité du quotidien », - S’agissant du programme 363, des briques « facturation électronique » et « renforcement des fonds propres – dotations aux fonds régionaux d’investissement »,
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 - S’agissant du programme 364, des briques « cordées de la réussite » et « renforcement de la garantie de prêts étudiants ».
 
@@ -631,7 +621,6 @@ La Cour a été confrontée aux mêmes difficultés que celles déjà signalées
 Dans sa note d’analyse de l’exécution 2022, la Cour avait recommandé la réalisation d’un rapport spécifique sur le financement effectif des mesures du plan de relance, précisant notamment les modalités de reprise des crédits en cas de sous-consommation des dispositifs gérés par ces intermédiaires.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Dans le cadre du présent contrôle a été renouvelée auprès de la direction du budget la demande de disposer de données consolidées sur la consommation des crédits budgétaires de la mission, intégrant les données d’exécution des crédits transférés sur les programmes de droit commun et des crédits délégués aux opérateurs.
 
@@ -670,7 +659,6 @@ Au titre de la facilité de relance et de résilience (FRR), la France a sollici
 [^8]: 8 Les données d’exécution 2023 sont extraites du système d’information financière de l’État et appellent une corroboration par les ministères concernés, qui était en cours au moment du dépôt du présent rapport. 9 Ce montant a été revu à la baisse puis revalorisé pour tenir compte de l’ajout du chapitre REPower-EU.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - écologie, à hauteur de 22,2 milliards d'euros : rénovation énergétique, écologie et biodiversité, infrastructures et mobilités vertes, énergie et technologies vertes ;
 
@@ -734,7 +722,6 @@ opérateurs engendre dans les faits une perte d’informations et de précision,
 Au sein du rapport sur l’impact environnemental du budget de l’État annexé au PLF pour 2024 (« budget vert »), la cotation des programmes de la mission Plan de relance a évolué. Désormais, la quasi-totalité des crédits de paiement ouverts sur la mission en PLF 2024 est considérée par la direction du budget comme ayant un impact favorable sur l’environnement.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : évaluation globale de l’impact environnement des CP ouverts en PLF pour 2023
 
@@ -817,7 +804,6 @@ En CP, sur les 6,57 Md€ de crédits disponibles, près de la moitié, soit 3,0
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 37 -->
 
 Sur l’exercice 2023, ces crédits ont été exécutés sous forme de transferts et d’exécution directe tel que présenté sur le graphique ci-dessous. Le taux d’exécution incluant les transferts est de 44 % en AE et 49 % en CP (cf. Graphique n° 4).
 
@@ -852,7 +838,6 @@ D’autres retraits d’engagement ont pu être constatés sur certains disposit
 [^10]: 10 Par arrêtés du 16 juin 2023,du 8 novembre 2023 et du 19 décembre 2023 pris en application de l'article 160 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. 11 Défini par le décret n° 2021-1070 du 11 août 2021 fixant les modalités d'octroi de l'aide à la relance de la construction durable, qui prévoit le calcul du montant sur la base des autorisations d’urbanisme (art. 5), et le remboursement en cas de non achèvements des projets (cas listés à l’art. 7).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Ces recyclages ne concernent que les crédits exécutés directement sur le programme. Les crédits délégués aux opérateurs n’ont à ce jour donné lieu à aucun remboursement porté à la connaissance de la Cour.
 
@@ -882,15 +867,12 @@ Rapportés aux seuls crédits mis à disposition des responsables de BOP par le 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 39 -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 [^12]: 12 Un arrêté de report en date du 25 janvier 2024 réouvre 26,9 M€ en AE sur le P. 362 correspondant vraisemblablement à ces AENE. 13 Taux calculé sur la base des crédits disponibles défalqués des transferts.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 39 -->
 
 Source : Cour des Comptes, d’après Chorus et réponses responsable de programme * CDIE = Direction de l’immobilier de l’État ; CINT = ministère de l’intérieur ; CJUS = ministère de la justice ; CMAA =ministère de l’agriculture et de la souveraineté alimentaire ; ENER = Ministère de la transition énergétique (DGEC) ; TECO / TMER / MCTR =  ministère de la transition écologique et de la cohésion des territoires ; MEFR = Ministère de l'économie, des finances et de la souveraineté industrielle et numérique ; MENJ =  ministère de l’éducation nationale et de la jeunesse.
 
@@ -913,7 +895,6 @@ Le ministère de la transition écologique et de la cohésion des territoires re
 [^14]: 14 Participation française au « Projet Important d’Intérêt Européen Commun (PIIEC) hydrogène », financée par deux leviers : le plan « France Relance », à hauteur de 1,275 Md€, et le plan « France 2030 », à hauteur de 2 Md€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Ainsi, des sous-consommations importantes sont observées en 2023 sur les dispositifs suivants :
 
@@ -932,7 +913,6 @@ La sous-exécution des crédits ouverts sur l’année 2023 s’élève ainsi à
 Les restes à payer hors transferts s’élèvent à fin 2023 à 5,96 Md€, quand le PLF 2024 les évaluaient à 5,10 Md€, et concernent en majorité des opérations d’investissements de long terme s’agissant de l’industrie (BOP MEFR) et des infrastructures de transports (BOP TMER). Hors transferts, les restes à payer représentent le tiers de l’enveloppe du plan de relance et seuls trois des dix BOP présentent des restes à payer inférieurs à 5 % de l’enveloppe initiale, permettant d’envisager leur clôture à court terme.
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 41 -->
 
 <!-- tableau id=p041-t138 pages=41 -->
 - **Titre** : Tableau n° 13 :  évolution des restes à payer du P. 362
@@ -963,7 +943,6 @@ L’exécution a également été marquée par des versements moindres que prév
 Plus de 60 % des crédits du programme sont transférés à des opérateurs qui assurent la mise en œuvre de nombreux dispositifs du plan de relance ; il s’agit principalement de l’AFIT France, Bpifrance, l’Agence nationale de l’habitat (ANAH), l’Ademe et l’ASP.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 À fin 2023, sur 54 dispositifs15, dont 47 encore actifs, mis en œuvre par les opérateurs et dotés d’une enveloppe de 11,5 Md€, 7,3 Md€ ont été effectivement décaissés depuis le programme 362, soit près de 64 % de l’enveloppe, dont 1,5 Md€ sur l’exercice 2023.
 
@@ -986,7 +965,6 @@ En AE, l’agence disposait à fin 2022 de 364 M€ sur les 450 M€ du plan de 
 [^15]: 15 Cette notion de « dispositif » est cependant hétérogène dans les données remontées par les ministères, et n’est donnée qu’à titre illustratif. Ainsi, les crédits délégués à l’AFIT France sont comptabilisés comme un seul dispositif. 16 Ces risques sont avérés s’agissant de l’ANAH, et ont été notamment relevés par l’inspection générale des finances (Revue des aides à la transition écologique, avril 2023, p 60) qui souligne par ailleurs le volume de non-conformités et la faiblesse des suites données. 17 La Commission européenne mentionne ainsi un taux d’erreur de 32,26 % s’agissant des bonus écologiques accordés en 2021 dans son avis préliminaire sur la deuxième demande de remboursement au titre du PNRR (p 55). 18 Dont 124 M€ en CP seulement qui se sont ajoutés en 2022 pour couvrir des AE déjà engagées par l’AFITF pour l’essentiel antérieurement au plan de relance dans le cadre du financement de la ligne Lyon-Turin.
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 43 -->
 
 En CP, l’agence prévoyait dans son budget initial des paiements à hauteur de 409,5 M€, finalement exécutés à hauteur de 306,0 M€, du fait de sous-consommations sur les infrastructures de transports en commun et de transport ferroviaire.
 
@@ -1013,7 +991,6 @@ En CP, l’agence prévoyait dans son budget initial des paiements à hauteur de
 [^19]: 19 D’autres sources font état d’une enveloppe de 276 M€ de crédits non engagés, ces données restant provisoires dans l’attente de la consolidation des comptes de l’AFIT France. 20 Un premier retard est lié à la temporalité de l’appel à projet, donc les lauréats n’ont été annoncés que fin 2021 par le gouvernement ; un second retard vient du temps nécessaire pour la mise en place des conventions de financement.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### 2 - Ademe – un arrêt de certains versements en réponse à une trésorerie abondante, un échéancier jusqu’en 2037
 
@@ -1053,7 +1030,6 @@ Les décaissements prévisionnels bruts sont établis à 452 M€, le ministère
 [^21]: 21 Le BOP TECO est en charge de 7 de ces 11 dispositifs, à savoir : 22 Incluant l’appel à projet « Ecosystèmes poids lourds électriques », parfois rattaché au BOP ENER
 
 <!-- p. 45 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 45 -->
 
 ###### 3 - L’apurement des dispositifs portés conjointement avec le programme 174 – Énergie, climat et après-mines
 
@@ -1076,7 +1052,6 @@ Les transferts sortants exécutés en 2023 s’élèvent à 61,9 M€ en AE et 4
 [^23]: 23 Le solde de trésorerie fléchée de l’ANAH (crédits issus des programmes 174 et 362) s’élevait à 858 M€ au 31/12/2022 et s’élève à près de 480 M€ au 31/12/2023. 24 Voir Cour des Comptes, Analyse de l’exécution budgétaire de la mission Écologie, développement et mobilité durables pour l’année 2023 pour plus d’information sur ces dispositifs.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Sur les huit transferts exécutés en 2023, cinq sont constitués uniquement de CP, pour un total de 357,8 M€, au titre des restes à payer de transferts exécutés en 2021 et 2022.
 
@@ -1093,7 +1068,6 @@ Un troisième transfert sortant de 0,6 M€ en AE et CP est destiné au P.119 �
 [^25]: 25 Transferts datés des 28 mars, 20 novembre et 26 décembre 2023.
 
 <!-- p. 47 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 47 -->
 
 exceptionnelle ». Ce transfert, au regard de sa date d’exécution – le 26 décembre 2023 –, du montant concerné et de l’objet également porté directement par le P.362 s’apparente à une volonté de consommation intégrale des crédits.
 
@@ -1110,7 +1084,6 @@ La chronique d’exécution des crédits, reconstituée par la Cour s’agissant
 [^26]: 26 Conformément à la circulaire CCPB2100712C de gestion budgétaire du Plan de relance du 11 janvier 2021 et documents annexés.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t138 pages=48 -->
 - **Titre** : Tableau n° 16 :  exécution des crédits transférés vers le P. 135
@@ -1138,7 +1111,6 @@ Ce resserrement de périmètre a vocation à se poursuivre en 2024. La direction
 - Le soutien à l’innovation et à la transformation numérique de l’État (DITP), - La création d’un cloud souverain et sécurisé pour les Armées (CARM), - Deux dispositifs de mise à niveau numérique de l’État portés par le BOP DINUM, - Le soutien au secteur spatial, au travers du dernier versement au CNES, - Les dispositifs « livres » et « soutien à la création » du BOP géré par le ministère de la culture,
 
 <!-- p. 49 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 49 -->
 
 - La mise à niveau numérique portée par le ministère de l’éducation nationale, de la jeunesse et des sports.
 
@@ -1167,7 +1139,6 @@ Ces crédits nouveaux étaient fléchés :
 Le programme a bénéficié du report de l’intégralité des crédits 2022 non consommés (331,93 M€ en AE et 1 781,82 M€ en CP) et d’un report croisé en provenance du programme 362 à hauteur de 8,08 M€ en AE et 4 M€ en CP. Les reports représentent ainsi la totalité des AE et plus de 82 % des CP disponibles en 2023.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : évolution des reports de crédits entre 2022 et 2023
 
@@ -1223,7 +1194,6 @@ Aucun transfert sortant n’a concerné le programme, contrairement aux années 
 Le premier transfert, d’un montant de 1,27 M€, émane du programme 176 Police. Le second, d’un montant de 0,73 M€, provient du programme 354 - Administration territoriale de l’État. Tous deux ont visé à couvrir les restes à payer attachés à des opérations immobilières.
 
 <!-- p. 51 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 51 -->
 
 #### C - Un faible niveau d’exécution, des interrogations sur la capacité de certains dispositifs à atteindre les objectifs initiaux
 
@@ -1267,7 +1237,6 @@ Seule une part des crédits disponibles a été déléguée au niveau des RBOP (
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Source : direction du budget
 
@@ -1280,7 +1249,6 @@ L’analyse détaillée des dispositifs révèle cependant une situation plus co
 Le dispositif « Industrie du futur » présente un niveau d’exécution des CP inférieur de 354 M€ à ce qui était initialement programmé. Selon la direction du budget, cet écart résulte de l’extension de 24 à 36 mois du délai de réalisation des investissements inscrit dans les conventions, supposé permettre aux entreprises bénéficiaires d’absorber les conséquences de la crise énergétique. Il conduit à un étalement des paiements plus long qu’initialement prévu. Le fonctionnement du dispositif sous la forme d’un dispositif de guichet géré par l’ASP rend par ailleurs la prévision des dépenses moins aisée. En parallèle, et afin d’éviter des délégations de crédits par le RBOP, la trésorerie disponible sur ce dispositif a été utilisée, diminuant de 70,37 M€ fin 2022 à 27,24 M€ fin 2023.
 
 <!-- p. 53 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 53 -->
 
 <!-- tableau id=p053-t151 pages=53 -->
 - **Titre** : Tableau n° 21 :  évolution des ressources et dépenses du dispositif Industrie du futur sur BOP 0363-MEFR (M€)
@@ -1314,7 +1282,6 @@ Des retards expliquent également un décalage des consommations de CP au titre 
 Enfin, pour certains dispositifs, la question se pose de leur aptitude à atteindre les objectifs qui leur étaient assignés.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Les dotations aux fonds régionaux d’investissement visent à financer à parité avec les conseils régionaux les prises de participation dans les fonds en fonds propres dans les TPE, PME et ETI. Elles sont jusqu’à présent très éloignées de leur cible initiale. Sur les 250 M€ prévus au titre de la relance, 28 M€ ont été exécutés entre 2021 et 2022 et 19 M€ supplémentaires en 2023. La direction du budget rappelle la temporalité de déploiement relativement longue propre à ces dispositifs et les difficultés à anticiper de manière fiable la chronique de dépenses. Trois ans et demi après le lancement du Plan de relance, il est toutefois permis de s’interroger sur la réalité des besoins à venir. À cet égard, la direction du budget a indiqué à la Cour son intention de mener « une analyse […] à l’issue de l’exécution 2023 pour tirer les conséquences de retards manifestes et / ou en cas d’incapacité documentée à atteindre les objectifs initialement prévus, y compris une fois tenu compte des aléas et du contexte qui ont pu justifier un décalage dans la mise en œuvre ».
 
@@ -1341,7 +1308,6 @@ L’essentiel des besoins futurs sera donc couvert par les reports de crédits. 
 Le maintien du programme 363, au-delà de 2025, devra faire l’objet d’un examen attentif.
 
 <!-- p. 55 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 55 -->
 
 ### III - Programme n° 364 - Cohésion
 
@@ -1374,7 +1340,6 @@ Contrairement à l’année 2022, le programme 364 n’est pas doté en 2023 de 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Au total, les crédits nouveaux en LFI ne représentent que 30 % des crédits disponibles du programme, interrogeant sur l’opportunité de l’ouverture de crédits nouveaux en 2024.
 
@@ -1393,7 +1358,6 @@ L’arrêté ministériel du 8 février 2023 a procédé au report de l’intég
 Contrairement à l’année 2022, aucune ouverture d’AE ni de CP n’a été nécessaire pour l’année 2023. Le report d’AE de 2022 à 2023 est par ailleurs très limité au regard du report entre 2021 et 2022 où il représentait 2,10 Md€.
 
 <!-- p. 57 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 57 -->
 
 <!-- tableau id=p057-t138 pages=57 -->
 - **Titre** : Tableau n° 25 :  crédits disponibles sur le programme 364 pour la gestion 2023 (en M€)
@@ -1419,7 +1383,6 @@ Les avis des contrôleurs budgétaires et comptables ministériels sur la progra
 Comme en 2022, les crédits du programme ont été exécutés soit par transferts vers les programmes de missions budgétaires de droit commun, soit sur l’un des BOP du programme, dont la gestion est déléguée à des ministères.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : de la LFI 2023 à l’exécution (CP, en M€)
 
@@ -1434,7 +1397,6 @@ L’année 2023 a confirmé cette tendance à la baisse, avec des transferts de 
 En AE, le programme a bénéficié d’engagements du programme 103, visant à régulariser un ancien appel à projet en faveur des tiers-lieux dont le coût a été revu à la baisse. S’agissant des CP, le programme a, inversement, contribué au financement de restes à payer d’enveloppes complémentaires allouées en 2021 à plusieurs dispositifs du plan d'investissement dans les compétences, et des actions de soutien au développement local (CPET, PTIC). Le programme n’a bénéficié d’aucun CP entrant.
 
 <!-- p. 59 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 59 -->
 
 <!-- tableau id=p059-t151 pages=59 -->
 - **Titre** : Tableau n° 26 :  répartition par programme de destination des transferts opérés à partir du programme 364 (CP, en M€)
@@ -1460,7 +1422,6 @@ Contrairement à l’année 2022, les redéploiements entre BOP du programme n�
 Un seul redéploiement a été réalisé, afin d’assurer le financement d’un plan de formation dans le secteur médico-social de 95 M€, tant en AE qu’en CP. Ce redéploiement n’a pu être imputé sur 2023 en raison, selon la direction du Budget, de retards dans la rédaction des conventions, et sera mis en œuvre en gestion 2024. Il a été entièrement financé au sein du programme par une reprise de trésorerie excédentaire sur les contrats de professionnalisation (BOP MTEI), sur les mesures liées au renforcement de la garantie de prêts étudiants (BOP MESR) et les mesures relatives aux internats d’excellence (BOP MENJS).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t138 pages=60 -->
 - **Titre** : Tableau n° 27 :  redéploiements au sein du programme 364 pour l’année 2023 (en M€)
@@ -1500,7 +1461,6 @@ Ce niveau de consommation de 632 M€ en CP, correspond à 42 % des crédits ouv
 En CP, plus de la moitié de la consommation est portée par le « Plan jeunes – aides au recrutement (362 M€) ». Cette dépense comprend les crédits finançant une partie des aides exceptionnelles aux contrats d’apprentissage et les aides exceptionnelles au contrat de professionnalisation. L’exécution en CP sur ce dispositif s’établit à 361,57 M€ en CP, soit 57 % des dépenses exécutées sur le programme (contre 435,87 M€ sans cette remontée de trésorerie).
 
 <!-- p. 61 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 61 -->
 
 La prépondérance du dispositif et son maintien au sein de la mission Plan de relance interroge.  La bascule opérée en 2022 aurait dû impliquer une bascule complète de ces aides sur le programme 103. La pérennisation du dispositif fait de ces aides un outil de la politique de l’emploi et non de relance. La DGEFP précise que ces dépenses imputées sur le programme 364 ne valent que pour les contrats signés avant le 1er juillet 2022. Au-delà, les dépenses liées à cette aide sont imputées sur le programme 103.
 
@@ -1527,7 +1487,6 @@ A l’avenir, la trésorerie dont dispose l’ASP sur ces dispositifs devrait pe
 Les autres dispositifs présentant une consommation importante ont concerné le plan « développement et modernisation du réseau routier national et renforcement des ponts » (90 M€), le plan « très haut débit » (40 M€ CP), et le « soutien aux actions de développement local » (CPER, PTIC, fabriques de territoires et programmes ANCT) pour 32 M€.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t138 pages=62 -->
 - **Titre** : Tableau n° 30 :  niveaux de consommation des crédits, par BOP (CP, en M€)
@@ -1563,7 +1522,6 @@ Les autres dispositifs présentant une consommation importante ont concerné le 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 63 -->
 
 Source : direction du budget
 
@@ -1592,7 +1550,6 @@ En CP, les sous-consommations s’expliquent par une moindre consommation sur qu
 Les restes à payer au 31 décembre 2023 s’établissent à un niveau élevé mais en baisse par rapport à 2022 : - 1 452,5 M€, contre - 2 163, 96 M€ l’an passé. Ils résultent pour un peu moins des trois-quarts des restes à payer sur les dispositifs portés par le BOP MTEI.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t151 pages=64 -->
 - **Titre** : Tableau n° 31 :  niveau des restes à payer au 31 décembre 2023, détaillé par budget opérationnel de programme (en M€)
@@ -1662,7 +1619,6 @@ Le montant des charges à payer au 31 décembre 2023 s’établit à un peu moin
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Au 31 décembre 2023, les restes à payer de la mission27 s’élevaient à 8 581,74 M€. Ce montant s’inscrit en diminution de 4 108,8 M€ par rapport au montant constaté fin 2022. L’ampleur de la diminution (- 32 %) est similaire pour chacun des trois programmes.
 
@@ -1730,7 +1686,6 @@ Le niveau des reports démontre un travail de réévaluation a minima des besoin
 [^28]: 28 Arrêtés du 25 janvier et du 12 mars 2024.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ### II - La fin de la mission budgétaire Plan de relance : une anticipation nécessaire compte-tenu de la complexité des opérations de clôture
 
@@ -1789,7 +1744,6 @@ La Cour formule les recommandations suivantes :
 ## Annexes
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques portées par la mission Plan de relance
 
@@ -1875,7 +1829,6 @@ LES PERSPECTIVES DE LA MISSION PLAN DE RELANCE : UNE ANTICIPATION NÉCESSAIRE DE
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : comité d’évaluation du plan de relance - éléments du rapport final intéressant certains des dispositifs portés par la mission budgétaire Plan de relance
 
@@ -1914,7 +1867,6 @@ Le comité identifie des points de vigilance. Il juge insuffisant le ciblage de 
 Si le comité clôt ses travaux à travers ce rapport final, France Stratégies finance certains projets de recherche pour continuer d’évaluer, sur la durée, l’effet macroéconomique du plan de relance.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- tableau id=p080-t133 pages=80 -->
 - **Titre** : Annexe n° 4 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2022

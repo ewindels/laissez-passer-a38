@@ -67,7 +67,6 @@ P.200 P.201 Total mission
 Source : Chorus
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 3 -->
 
 ## Synthèse
 
@@ -84,7 +83,6 @@ Alors que la croissance spontanée des recettes fiscales brutes est exceptionnel
 Les remboursements et dégrèvements ont fortement diminué en 2021 pour atteindre 130,4 Md€ après 151,0 Md€ en 2020, soit ‑ 20,6 Md€ (-5,8 Md€ sur les impôts d’État et -14,8 Md€ sur les impôts locaux). Cette baisse a plusieurs origines. S’agissant des impôts d’État, le coût des contentieux diminue en 2021, de même que celui des crédits d’impôt sous l’effet de la disparition progressive des créances de CICE. Concernant les impôts locaux, la suppression progressive de la taxe d’habitation a pris en 2021 la forme d’une exonération et non plus d’un dégrèvement pris en charge par l’État. Il n’engendre donc plus de décaissements. Enfin, le dégrèvement barémique de CVAE baisse, conséquence de la chute de la valeur ajoutée des entreprises en 2020 et de la division par deux du taux de CVAE dans le cadre de la baisse des impôts de production.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 #### Les dispositifs de crise peuvent aussi expliquer la faible croissance des remboursements en comparaison des recettes fiscales brutes
 
@@ -101,7 +99,6 @@ La dégradation en 2021 du premier indicateur de performance, relatif à la rapi
 Ces constats conduisent la Cour à formuler deux recommandations afin de disposer dans les documents budgétaires de davantage d’informations sur le coût des engagements financiers de l’État liés aux crédits d’impôt et aux contentieux.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 5 -->
 
 # Recommandations
 
@@ -110,7 +107,6 @@ Ces constats conduisent la Cour à formuler deux recommandations afin de dispose
 \2. Enrichir les annexes budgétaires d’informations rétrospectives relatives aux contentieux et notamment aux contentieux de série (recommandation reconduite) DGFiP
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -132,7 +128,6 @@ Ces constats conduisent la Cour à formuler deux recommandations afin de dispose
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 7 -->
 
 # Introduction
 
@@ -151,7 +146,6 @@ Les raisons pour lesquelles l’État peut être amené à restituer des sommes 
 Cette dernière catégorie gestion de l’impôt rassemble également les situations dans lesquelles l’État effectue « l’apurement comptable » d’une créance sans l’avoir recouvrée. Cet apurement conduit à enregistrer une recette comme si la créance était recouvrée. Cette recette « pour ordre » est compensée par l’enregistrement d’une dépense « pour ordre » du même montant sur la mission Remboursements et dégrèvements. Cette procédure s’applique à différents types d’opérations :
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 - les admissions en non-valeur de créances jugées irrécouvrables ;
 
@@ -170,12 +164,10 @@ Les prévisions sont donc difficiles à réaliser. Pour les impôts au plus fort
 En conséquence de la difficulté de prévoir les dépenses et de les piloter en cours de gestion, les crédits de la mission Remboursements et dégrèvements sont des crédits évaluatifs (article 10 de la LOLF du 1er août 2001). En cours d’année, les plafonds de crédits des deux programmes peuvent être ajustés, parfois significativement, comme cela a été le cas en 2020, à l’occasion des lois de finances rectificatives, en fonction des dépenses constatées.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 9 -->
 
 Les remboursements et dégrèvements ont augmenté sur longue période passant de 69,4 Md€ en 2005 à 130,4 Md€ en 2021 après un pic de 151,0 Md€ en 2020. Cette croissance (+ 87,9 %) excède très largement celle du produit intérieur brut (+ 40,6 %). Sur cette période, ils ont connu une forte croissance depuis 2005 avec un pic en 2009, une phase de décrue jusqu’en 2013, et un nouveau pic en 2020 avant de diminuer en 2021.  Ils s’établissent en 2021 à 5,3 % du PIB.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # Chapitre I
 
@@ -190,7 +182,6 @@ Les remboursements et dégrèvements ont augmenté sur longue période passant d
 Les deux lois de finances rectificatives votées en 2021 n’ont pas conduit à revoir sensiblement les ouvertures de crédits de la mission dont la consommation est très proche des prévisions. Cette remarquable stabilité contraste avec les révisions successives apportées aux recettes fiscales brutes, qui ont cru de plus de 20 Md€ entre la LFR 1 et la LFR 2 et dont l’exécution est 39,0 Md€ plus élevée que la prévision de la LFI.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 11 -->
 
 #### Graphique n° 2 : Crédits ouverts et crédits exécutés de la mission Remboursements et dégrèvements
 
@@ -231,7 +222,6 @@ Les crédits ouverts sur la mission Remboursements et dégrèvements en LFI (129
 Les révisions successives sur les remboursements et dégrèvements d’impôts d’État sont faibles au global, mais masquent des mouvements d’ampleur différente selon les actions du programme.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t188 pages=12 -->
 - **Titre** : Tableau n° 1 : Crédits ouverts et consommés de la mission (Md€)
@@ -251,7 +241,6 @@ Les révisions successives sur les remboursements et dégrèvements d’impôts 
 L’action mécanique de l’impôt porte des révisions importantes de restitutions de TVA, revues progressivement en hausse (+3,3 Md€ entre la LFR II et la LFI) pour tenir compte de la hausse des demandes de remboursement en cohérence avec la reprise économique. Les restitutions d’excédents d’IS ont également été revues, afin de tenir compte de l’exploitation des données de solde à l’été 2021 : le bénéfice fiscal 2020 s’est avéré en effet meilleur qu’anticipé en LFI 2021. Enfin, les révisions successives de sens contraires sur le montant des remboursements et dégrèvements d’impôt sur le revenu traduit les difficultés à estimer ex ante le partage du solde d’IR entre IR brut et remboursements.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 13 -->
 
 <!-- tableau id=p013-t199 pages=13 -->
 - **Titre** : Tableau n° 2 : Crédits ouverts et consommés de l’action mécanique de l’impôt du programme 200
@@ -270,7 +259,6 @@ L’action mécanique de l’impôt porte des révisions importantes de restitut
 Les révisions sur l’action politiques publiques s’expliquent par la diminution du coût des crédits d’impôt d’IS : le coût du crédit d’impôt en faveur des bailleurs acceptant d’abandonner leurs loyers pendant la période de confinement et introduit par amendement en LFI est inférieur à 0,1 Md€ contre une estimation initiale de 0,8 Md€. Les restitutions de CIR sont également plus faibles qu’anticipé, de -0,4 Md€.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t201 pages=14 -->
 - **Titre** : Tableau n° 3 : Crédits ouverts et consommés de l’action politiques publiques du programme 200
@@ -304,7 +292,6 @@ Enfin, les révisions sur l’action gestion des produits de l’État s’expli
 S’agissant des remboursements et dégrèvements d’impôts locaux, la principale révision a été opérée entre la LFR I et la LFR II : elle résulte notamment de la prise en compte en dépenses de l’État de la moitié des restitutions de CVAE au titre de 2020, l’autre moitié restant affectée en moindres recettes du compte d’avance aux collectivités (+0,7 Md€ de remboursements et dégrèvements d’impôts locaux professionnels).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 15 -->
 
 <!-- tableau id=p015-t255 pages=15 -->
 - **Titre** : Tableau n° 5 : Crédits ouverts et consommés du programme 201- Remboursements et dégrèvements d’impôts locaux
@@ -329,7 +316,6 @@ Compte tenu des importantes incertitudes sanitaires, l’année 2021 a de nouvea
 Une mesure législative, votée à l’article 5 de la LFR III 2020, avait permis aux entreprises de mobiliser plus rapidement leur créance de report en arrière de déficits. Cette mesure s’applique à l’IS au titre de l’exercice 2020, principalement liquidé en 2021 : elle a donc une incidence essentiellement en 2021. Elle a été complétée en LFR I pour 2021 par une disposition permettant aux entreprises de reporter jusqu’au 30 septembre 2021, sans limitation de montant (contre un plafond de 1 M€ auparavant), le déficit en arrière sur les trois dernières années au lieu d’une seule.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Estimés initialement à 1,1 Md€ (dont 0,7 Md€ au titre de la mesure de LFR III 2020 et 0,4 Md€ au titre de la mesure de LFR I 2021), l’effet net de ces mesures ne s’élève finalement qu’à -0,3 Md€.
 
@@ -344,7 +330,6 @@ Il en résulte tout d’abord un ralentissement global des remboursements de cr�
 [^1]: 1 Source : rapport économique, social et financier annexé au PLF pour 2021.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 17 -->
 
 #### Graphique n° 3 : Évolution mensuelle des remboursements de crédits de TVA par rapport au même mois des années 2019 et 2020
 
@@ -376,7 +361,6 @@ En infra-annuel cependant, l’évolution des crédits d’impôt d’IS est heu
 Enfin, le rythme des remboursements d’excédents d’IS a également été chahuté mais différemment. En 2020, ils ont en effet été plus tardifs qu’usuellement car la date limite de dépôt de la déclaration de résultat avait été décalée face aux difficultés rencontrées par les entreprises.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### Graphique n° 4 : Évolution mensuelle des remboursements de crédits d’impôt à l’IS par rapport au même mois des années 2019 et 2020
 
@@ -421,7 +405,6 @@ Enfin, si le fonctionnement des services chargés du suivi des contentieux et de
 [^2]: 2 Décret n°2020-665 du 2 juin 2020.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 19 -->
 
 # CHAPITRE II
 
@@ -448,7 +431,6 @@ Les remboursements et dégrèvements ont fortement diminué en 2021 par rapport 
 La diminution des dépenses de remboursements et dégrèvements d’impôts d’État entre 2020 et 2021 (-5,8 Md€) s’explique principalement par la baisse sur l’action gestion des produits de l’État (-5,5 Md€) et dans une moindre mesure sur l’action politiques publiques (- 1,6 Md€).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### Tableau n° 7 : Crédits exécutés du programme 200 –
 
@@ -472,7 +454,6 @@ Les dépenses de l’action 200-11 - mécanique de l’impôt progressent de 1,3
 [^3]: 3 La LFR III pour 2020 a en effet autorisé les entreprises à demander, dès la liquidation en 2021 de l’IS au titre de 2020, le remboursement immédiat de leur stock de créances de reports en arrière de déficits et de celles constatées en 2020. La LFR I pour 2021 permet jusqu’au 30 septembre 2021 de reporter en arrière le déficit sur les trois dernières années au lieu d’une seule.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 21 -->
 
 <!-- tableau id=p021-t200 pages=21 -->
 - **Titre** : Tableau n° 8 : Crédits exécutés de l’action mécanique de l’impôt du programme 200
@@ -491,7 +472,6 @@ Les dépenses de l’action 200-11 - mécanique de l’impôt progressent de 1,3
 Les remboursements de crédit de TVA ont également progressé, mais dans une moindre mesure (+ 1,2 %) pour atteindre 60,7 Md€ (après 60,0 Md€ en 2020). Leur évolution est ainsi bien plus faible que l’évolution de la TVA brute totale (+10,5 % tous affectataires confondus) car le rythme de traitement des demandes de remboursements a ralenti en 2021 (- 1,9 Md€), contrecoup de l’accélération observée en 2020 (cf. supra). Une partie du ralentissement peut aussi s’expliquer en 2021 par une modification du comportement des entreprises : lorsqu’une entreprise présente une TVA déductible supérieure à sa TVA brute, elle peut, au choix, demander une restitution de TVA ou reporter son crédit et l’utiliser ultérieurement. En 2020, les entreprises ont choisi plutôt de demander des restitutions, tandis qu’en 2021, la part des entreprises reportant leurs crédits est plus traditionnelle, induisant de moindres décaissements sur le programme 200. Enfin, témoin du retour de la croissance, le pourcentage des crédits de TVA restitués diminue en 2021 : les entreprises en reprise d’activité voient en effet leur TVA brute augmenter plus vite que leur TVA déductible ce qui limite l’apparition de nouveaux droits à crédits de TVA.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### Graphique n° 5 : Part des crédits de TVA remboursés
 
@@ -532,7 +512,6 @@ Concernant l’IR, les restitutions de trop-versé de prélèvement à la source
 Les remboursements de l’action politiques publiques ont diminué (- 1,6 Md€) pour atteindre 21,9 Md€.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 23 -->
 
 <!-- tableau id=p023-t200 pages=23 -->
 - **Titre** : Tableau n° 9 : Crédits exécutés de l’action politiques publiques du programme 200
@@ -557,7 +536,6 @@ Les restitutions de crédits d’impôt sur les sociétés diminuent fortement (
 [^4]: 4 Articles 130 et 132 de la loi n° 2019-1479 de finances pour 2020 et article 135 de la loi n°2020-1721, qui modifient les modalités de calcul du forfait des dépenses de fonctionnement, en abaissant notamment le taux de prise en compte des dépenses de personnel de 50 % à 43 %.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t281 pages=24 -->
 - **Titre** : Tableau n° 10 : Crédits d’impôt à l’IS (en M€)
@@ -580,7 +558,6 @@ Recommandation n°1. (DGFiP) : Présenter dans le tome II de l’annexe d’éva
 Enfin, les remboursements de taxe intérieure de consommation sur les produits énergétiques sont affectés par le contrecoup des dépenses supplémentaires engendrées par le changement de périodicité des remboursements de TICPE (-0,3 Md€, cf. supra).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 25 -->
 
 ### C - Les dépenses de gestion des produits de l’État en baisse sous l’effet de la diminution des remboursements d’impôts suite à des contentieux
 
@@ -608,7 +585,6 @@ Les remboursements et dégrèvements d’IR ont baissé de près de 30 % (3,1 Md
 Ce même contentieux individuel avait conduit à un versement exceptionnel de 0,5 Md€ d’intérêts moratoires en 2020. L’année 2020 avait également été marquée par des décaissements particulièrement élevés de contentieux de série (2,2 Md€ pour le contentieux OPCVM et 1,5 Md€ pour le précompte, y compris les intérêts moratoires). En 2021, le coût du contentieux OPCVM est du même ordre de grandeur (2,1 Md€). En revanche, le coût du contentieux précompte est presque nul (0,03 Md€), dans l’attente de nouvelles décisions de justice. Au total, le coût des contentieux diminue donc, ce qui explique la baisse des remboursements et dégrèvements d’autres impôts directs (-1,2 Md€) et d’intérêts moratoires (-1,2 Md€). À l’inverse, les admissions en non-valeur ont été globalement plus élevées en 2021 qu’en 2020.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### Graphique n° 6 : Intérêts moratoires remises de débets et dations en paiement (en Md€)
 
@@ -633,7 +609,6 @@ La persistance de montants élevés de remboursements suite à des contentieux e
 Recommandation n°2. (DGFiP) : enrichir les annexes budgétaires d’informations rétrospectives relatives aux contentieux et notamment aux contentieux de série (recommandation reconduite).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 27 -->
 
 ## II - La chute des dégrèvements d’impôts locaux expliquée par les nouvelles modalités de suppression progressive de la taxe d’habitation
 
@@ -660,7 +635,6 @@ Tout d’abord, la suppression de la part régionale de CVAE à compter de 2021 
 [^5]: 5 En compte provisoire 2020, l’Insee estimait la baisse de la production à -7,3 % et la baisse de la valeur ajoutée à -5,3 %.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Les remboursements et dégrèvements des taxes foncières sur les propriétés bâties et non bâties sont stables entre 2020 et 2021 : l’effet de la réforme des impôts de production, qui devrait se traduire à terme par une baisse du coût des contentieux de taxe foncière7, n’est pas encore visible.
 
@@ -727,7 +701,6 @@ En 2020, le coût des contentieux d’attribution de taxes foncières avait augm
 [^6]: 6 Mais au taux de 1,5 % en 2020. 7 Et de cotisation foncière des entreprises, qui a un impact sur la première action du programme 201.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 29 -->
 
 <!-- tableau id=p029-t186 pages=29 -->
 - **Titre** : Tableau n° 13 : Coût du contentieux d’attribution (M€)
@@ -757,7 +730,6 @@ Les dégrèvements de taxe d’habitation ont chuté en 2021 (- 13,6 Md€) comp
 Enfin, les admissions en non-valeur sur les impôts locaux n’ont pas varié entre 2020 et 2021 (0,5 Md€).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 # CHAPITRE III
 
@@ -774,7 +746,6 @@ Sur longue période, les dépenses de la mission ont très fortement progressé.
 Les nouvelles modalités de financement des collectivités locales marquent un coût d’arrêt à cette tendance. En 2021, les dépenses de la mission ne représentent plus que 5,3 % du PIB et 30,6 % des recettes fiscales brutes.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 31 -->
 
 #### Graphique n° 8 : Croissance comparée des remboursements et dégrèvements, des recettes fiscales brutes et du PIB (base 100 en 2006)
 
@@ -803,7 +774,6 @@ En 2021, tous ces postes décroissent. Les effets de la suppression du CICE, qui
 [^8]: 8 Sous l’effet d’un bon taux de recouvrement du prélèvement à la source et parce que les acomptes versés ne prennent pas en compte l’intégralité des réductions et crédits d’impôts.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### Graphique n° 9 : Remboursements et dégrèvements liés à la gestion de l’impôt (en Md€)
 
@@ -842,7 +812,6 @@ Après une forte décroissance en 2021, la dépense devrait se stabiliser en 202
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 33 -->
 
 Les remboursements d’impôts liés à des politiques publiques devraient augmenter en 2022 compte tenu de la transformation du crédit d’impôt services à la personne en dispositif contemporain (impact estimé à 1,1 Md€).
 
@@ -874,12 +843,10 @@ Les remboursements suite à demande contentieuse devraient se stabiliser ou s’
 [^9]: 9 Le contentieux précompte comporte un volet fiscal et un volet indemnitaire. Le volet fiscal correspond aux contestations des contribuables sur le dispositif fiscal en lui-même. Les risques associés sont enregistrés en provisions pour litiges fiscaux. Sur le plan indemnitaire, des entreprises ont introduit des recours devant le juge administratif mettant en cause la responsabilité de l’État à raison de l’activité des juridictions. C’est ce second volet qui devrait faire l’objet de l’essentiel des décaissements en 2022.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Enfin, les remboursements et dégrèvements d’impôts locaux, en particulier ceux liés à des impôts locaux professionnels se replieront encore sous l’effet de la réforme des impôts de production. L’abaissement du taux de plafonnement de CET de 3 % à 2 % pour tenir compte de la baisse des recettes de CVAE et de CFE devrait réduire les recettes d’environ 0,6 Md€. Les restitutions de CVAE liées à des millésimes antérieurs à 2021 devraient s’éteindre, soit une baisse de 0,7 Md€.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 35 -->
 
 # CHAPITRE IV
 
@@ -898,7 +865,6 @@ Le premier indicateur s’était amélioré en 2020 car la rapidité des rembour
 L’indicateur 1.1 du programme 200 « Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d’IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours » passe à 91,9 % en 2021 après 92,5 % en 2020 : depuis dix ans, il évoluait alors dans une fourchette étroite (entre 88 % et 90 %). La hausse exceptionnelle constatée en 2020 retraçait la volonté de soutenir la trésorerie des entreprises dans un contexte de crise : l’indicateur avait d’ailleurs atteint 93,4 % en 2009, pour retomber à 91,5 % en 2010 et à 89,5 % en 2011.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t188 pages=36 -->
 - **Titre** : Tableau n° 18 : Valeurs de l’indicateur 1.1 du programme 200
@@ -983,7 +949,6 @@ La réalisation de l’indicateur reste durablement au-dessus de l’objectif fi
 L’indicateur 1.2 « Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours » s’est amélioré en 2021 (64,1 jours après 65,6 jours en 2020) mais reste sensiblement supérieur à 2019 (63,9 jours) et surtout 2018 (61,3 jours), et au-dessus de la cible de 60 jours.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 37 -->
 
 <!-- tableau id=p037-t186 pages=37 -->
 - **Titre** : Tableau n° 19 : Valeurs de l’indicateur 1.2 du programme 200
@@ -1022,7 +987,6 @@ Enfin, le seul indicateur du programme 201, le « Taux net de réclamations cont
 Compte-tenu de la suppression progressive de la taxe d’habitation sur les résidences principales, cet indicateur ne porte plus que sur la taxe d’habitation des résidences secondaires.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 # CHAPITRE V
 
@@ -1045,7 +1009,6 @@ L’administration s’est déclarée défavorable à cette recommandation pour 
 La Cour prend acte de la procédure d’information non publique des commissions parlementaires pour les contentieux en cours, mais rappelle que les enjeux budgétaires des contentieux de série sont devenus significatifs ces dernières années. Sans méconnaître les enjeux de confidentialité qui y sont attachés, il apparaît nécessaire de partager cette information avec le Haut conseil des finances publiques. Par ailleurs, la Cour recommande qu’a minima, dans les documents budgétaires, soient rappelées :
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 39 -->
 
 - la série historique des coûts engendrés par les principaux contentieux en cours, en comptabilité budgétaire et en comptabilité nationale. Des éléments en ce sens avaient été introduits dans le document Voies et Moyens du projet de loi de finances pour 2018, mais ont été retirés depuis ;
 
@@ -1074,7 +1037,6 @@ La DGFiP s’est déclarée défavorable à cette recommandation pour les raison
 - en comptabilité nationale les dégrèvements d’impôts locaux constituent des moindres recettes de l’État.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Toutefois, la loi organique du 28 décembre 202110 révisant la LOLF modifie le tableau d’équilibre dans le sens souhaité, en ne déduisant des recettes fiscales brutes que les seuls remboursements et dégrèvements des impôts d’État. Elle répond donc aux recommandations formulées les années précédentes dans le cadre des notes d’exécution budgétaires et à ce qui était préconisé dans le rapport sur la gouvernance des finances publiques11. La recommandation n’est donc pas reconduite.
 
@@ -1089,7 +1051,6 @@ Au titre de l’exercice 2021, la Cour formule ainsi deux recommandations :
 [^10]: 10 Loi organique n°2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques. 11 « Finances publiques : pour une réforme du cadre organique et de la gouvernance », novembre 2020.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 41 -->
 
 ### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participations financières de l’État
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PARTICIPATIONS FINANCIÈRES DE L’ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2012 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -134,7 +131,6 @@ d) les achats et souscriptions de titres, parts ou droits de sociétés ;
 e) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a) du 1° (recettes) ainsi qu’aux b) et au c) du 2° (dépenses).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 ÉQUILIBRE DU COMPTE ET RECETTES Mission Participations financières de l’État 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -153,7 +149,6 @@ e) les commissions bancaires, frais juridiques et autres frais qui sont directem
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l’État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -172,12 +167,10 @@ e) les commissions bancaires, frais juridiques et autres frais qui sont directem
 Pilotage et acteurs : Les cessions d’actifs sont réalisées principalement dans le cadre des lois du 6 août 1986 et du 19 juillet 1993, votées en application de l’article 34 de la Constitution. Lorsque la participation est inférieure à 20 % ou lorsque l’entreprise n’est pas inscrite sur la liste annexée à la loi de 1993, les cessions sont opérées par le ministre de l’économie et des finances. En application des lois du 6 janvier 1948 et du 25 juillet 1949, il a en effet compétence pour exercer les pouvoirs de l’État actionnaire ; il réalise au nom de l’État toutes les opérations patrimoniales intéressant le capital des entreprises. Le Commissaire aux participations de l’État, à ce titre directeur général de l’Agence des participations de l’État (APE), nommé par décret du 1er août 2012, est responsable des deux programmes rattachés au compte. Ce service à compétence nationale a pour mission de veiller aux intérêts patrimoniaux de l’État au sein des principales entreprises et principaux organismes contrôlés ou détenus, majoritairement ou non, directement ou indirectement, par l’État. Il a une mission d’animation de la politique actionnariale de l’État sous ses aspects économiques, industriels et sociaux. Les recettes retracées sur le compte sont de six types : 1. La cession de participations financières détenues directement : l’ouverture du capital d’une entreprise, la privatisation ou la cession d’une participation minoritaire sont des opérations retracées sur ce compte d’affectation spéciale ; ces cessions constituent une catégorie de ressources budgétaires de l’État distincte des revenus courants de ses participations financières (dividendes) et constituent de droit l’essentiel des recettes du compte. 2. Le reversement de produits de cession d’actifs détenus par l’intermédiaire d’entreprises ou d’entités contrôlées par l’État : lorsque la cession d’un actif est opérée par une entreprise contrôlée par l’État, le reversement de la recette sur le compte est possible mais doit soit être expressément autorisé par les organes sociaux, soit faire l’objet d’une disposition législative ; cette recette doit avoir une relation directe avec cette cession et ne pas constituer une opération de gestion courante à l’image du versement d’un dividende. 3. Les reversements de dotations en capital, produits de réduction de capital ou de liquidation. 4. Les remboursements des avances d’actionnaires et créances assimilées. 5. Les remboursements de créances résultant d’autres interventions financières de nature patrimoniale de l’État (telles que les retours sur investissement des fonds de capital risque). 6. Les versements du budget général.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 ÉQUILIBRE DU COMPTE ET RECETTES Mission Participations financières de l’État 11 -->
 
 Équilibre et synthèse des opérations du compte en 2012 : L’exécution 2012 a donné lieu à l’encaissement de 9 729 M€ de recettes, soit 4 729 M€ de plus que la prévision des recettes inscrites en LFI 2012. Deux opérations majeures sont intervenues au cours de l’année 2012 et ont nécessité à chaque fois un versement ad hoc depuis le budget général : la mise en place en octobre du Mécanisme européen de stabilité (MES) pour 6 523 M€ et la recapitalisation fin décembre de Dexia SA pour un montant de 2 585 M€. Ces deux réalisations mises à part, les recettes du compte sont constituées essentiellement de reversements de dotations de certaines action du programme des investissements d’avenir (PIA) et de La Monnaie de Paris, du produit de liquidation de l’Entreprise Minière et Chimique (EMC) ainsi que des retours sur investissement au profit de l’État émanant de fonds de capital risque. Le montant total des dépenses réalisées sur le programme 731 « Opérations en capital intéressant les participations financières de l’État » s’élève à 10 223 M€. Aucune dépense n’a été réalisée sur le programme 732 « Désendettement de l’État et d’établissements publics de l’État ». Le solde du compte au 31 décembre 2012 s’établit ainsi à 1 567 M€. Il correspond à la somme du solde du compte au 31 décembre 2011 tel qu’arrêté par l’article 6 de la loi n° 2012-926 du 31 juillet 2012 de règlement des comptes et rapport de gestion pour l’année 2011 (2 061 M€) et du solde de l’exercice 2012 (- 494 M€). Justification de l'écart entre le montant de recettes constaté et le montant de recettes prévu : Ligne 01 : Les produits (0,3 M€) proviennent de la cession de l’intégralité de la participation de l’État dans la Société d’économie mixte d’aménagement de Paris (SEMAPA). L’écart de 4 979 M€ entre la réalisation et la prévision de LFI s’explique par une situation économique fortement dégradée ne permettant pas de cession significative d’actifs. A titre d’illustration, la valeur du portefeuille des sociétés cotées de l’État a diminué de 16,4 % en 2012 (du 2 janvier au 31 décembre), soit une diminution de 10,6 Md€. Ligne 02 : Comme prévu en LFI 2012, aucun reversement de produits, sous toutes formes, résultant des cessions de titres, parts ou droits de sociétés détenus indirectement par l’État n’est intervenu en 2012. Ligne 03 : Le reversement de dotation en capital et de produits de réduction de capital ou de liquidation, pour un total de 606 M€, correspond d’une part aux reversements de certaines dotations en capital du PIA (530 M€) et de La Monnaie de Paris (36,5 M€), d’autre part au boni de liquidation de l’EMC (39 M€). Le reversement de dotation en capital du PIA a donné lieu à une inscription en loi de finances rectificative du 14 mars 2012 afin de financer la création de la Banque de l’industrie. Par ailleurs, le calendrier des deux opérations (Monnaie de Paris et EMC) n’était pas connu lors de l’élaboration du PLF 2012. Ligne 04 : Les 0,5 M€ correspondent à la première échéance du remboursement de l’avance d’actionnaire accordée à la Société immobilière de Guyane (SIGUY), via l’Agence Française de Développement (AFD). Cette recette n’était pas prévue en LFI pour 2012 car l’avenant ad hoc à la convention a été finalisé au mois de janvier 2012. Ligne 05 : L’écart de 5,7 M€ entre la prévision et la réalisation s’explique par des retours sur investissement au profit de l’État émanant de fonds de capital risque tels que le Fonds public pour le capital risque (FPCR), le Fonds de promotion pour le capital risque 2000 (FPCR 2000), le Fonds de fonds technologique 3 (FFT3), pour des montants inférieurs aux prévisions initiales. Les recettes afférentes dépendent des décisions prises par les gestionnaires des fonds en fonction des opportunités de réalisation de cessions de participations : leur prévision est donc par nature incertaine. Ligne 06 : Aucun versement du budget général n’était prévu lors de l’élaboration du PLF 2012. En effet, la création du MES (6 523 M€) n’a été envisagée qu’en décembre 2011 et la recapitalisation de DEXIA SA (2 585 M€) seulement au dernier trimestre 2012, donnant lieu à des inscriptions en loi de finances rectificative.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l’État Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -201,7 +194,6 @@ Pilotage et acteurs : Les cessions d’actifs sont réalisées principalement da
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS Mission Participations financières de l’État 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -221,7 +213,6 @@ Pilotage et acteurs : Les cessions d’actifs sont réalisées principalement da
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participations financières de l’État Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -236,7 +227,6 @@ Pilotage et acteurs : Les cessions d’actifs sont réalisées principalement da
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 731 -->
 
 # Opérations en capital intéressant les participations financières de l’État
 
@@ -254,7 +244,6 @@ Pilotage et acteurs : Les cessions d’actifs sont réalisées principalement da
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérations en capital intéressant les participations financières de l’État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -289,7 +278,6 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 ### INDICATEUR 2.2 Taux des commissions versées par l’État à ses conseils
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -352,7 +340,6 @@ Commentaires techniques
 * indicateur donné à titre d’estimation, les comptes combinés des entités relevant du périmètre de l’Agence des participations de l’Etat de l’année 2012 étant arrêtés à fin juin 2013.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### INDICATEUR 1.5 : Distribution de dividendes
 
@@ -381,7 +368,6 @@ Le ratio de l’indicateur 1.3, par construction et comme l’année précédent
 La détérioration du ratio de l’indicateur 1.4 est liée à l’augmentation de l’endettement sur la période, due principalement à la poursuite du développement opérationnel d’EDF en termes d’investissements opérationnels et à la prise de contrôle d’Edison. Cette augmentation ne se retrouve pas dans l’EBITDA qui reste stable sur la période.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 19 -->
 
 ### OBJECTIF n° 2 : Assurer le succès des opérations de cessions des participations financières
 
@@ -426,7 +412,6 @@ Commentaires techniques
 Les coûts incluent les études conduites pour le compte de l’État préalablement à une cession ainsi que les commissions versées par l’État dans le cadre des syndicats constitués pour la conduite des opérations de marché sur ses participations (commissions de placement, de garantie de placement, commissions de succès). Trois types de placements, qui présentent des degrés de complexité et de mobilisation des réseaux bancaires différents (très forts pour une opération de placement auprès de particuliers, très faibles dans le cadre d’une opération de placement sous la forme d’ABB), font chacun l’objet de deux lignes de valeurs de l’indicateur. Pour chacun des trois types de placements, deux calculs sont effectués : le premier est une moyenne simple des taux, le second rapporte le montant cumulé des commissions au produit annuel des opérations. Source des données : contrats d’études préalables aux placements et contrats de placements.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -439,7 +424,6 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 - pour 2012 : aucune cession n’a été effectuée en 2012 en raison des conditions de marché.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 Opérations en capital intéressant les participations financières de l’État 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -485,7 +469,6 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p022-t113 pages=22 -->
 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
@@ -498,7 +481,6 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 Opérations en capital intéressant les participations financières de l’État 23 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -537,7 +519,6 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p024-t236 pages=24 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -558,7 +539,6 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 (*) y.c. FDC et ADP
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 Opérations en capital intéressant les participations financières de l’État 25 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -589,7 +569,6 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -617,7 +596,6 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 27 -->
 
 <!-- tableau id=p027-t170 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -653,14 +631,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le compte d’affectation spéciale « Participations financières de l’État » et les deux programmes qui lui sont attachés sont intégralement gérés en AE=CP. Ainsi les engagements pris en 2012 ne conduisent pas à la constitution d’engagements à solder au cours des exécutions à venir.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2012 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -700,7 +676,6 @@ Les opérations de l’année 2012 intéressent principalement les entreprises s
 - Aéroport de la Martinique Aimé Césaire : l’État a souscrit à l’augmentation de capital de cet aéroport (0,09 M€) dans le cadre du changement de statut des aéroports de province.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p030-t199 pages=30 -->
 - **Titre** : ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
@@ -732,7 +707,6 @@ Différents achats de parts ont eu lieu au cours de l’année 2012 :
 - Achat d’une action OSEO Industrie : l’État a acquis une action de la société OSEO Industrie, filiale de la SA OSEO, d’une valeur nominale de 8 €, libérée à hauteur de la moitié de sa valeur nominale, afin de permettre à l’État, actionnaire majoritaire de la SA OSEO via la participation détenue par l’EPIC OSEO, d’être également représenté à l’Assemblée générale des actionnaires d’OSEO Industrie.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 31 -->
 
 <!-- tableau id=p031-t176 pages=31 -->
 - **Titre** : ACTION n° 04 : Autres investissements financiers de nature patrimoniale
@@ -781,7 +755,6 @@ Ces deux fonds sont gérés par CDC Entreprises qui est une société de gestion
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Pour toute acquisition à titre onéreux d’un titre de capital émis par une société figurant sur l’arrêté du 12 juillet 2012 établissant la liste des sociétés dont le siège social est situé en France et dont la capitalisation boursière dépasse un milliard d’euros au 1er janvier 2012, l’État est désormais redevable de la taxe sur les transactions financières. Cette taxe s’élève, pour tout achat réalisé après le 1er août 2012, à 0,2 % du prix d’acquisition, conformément à l’article 235 ter ZD du code général des impôts.
 
@@ -811,7 +784,6 @@ Cette action créée en octobre 2012 au sein du programme 731 a pour but de retr
 Conformément au traité signé le 2 février 2012, ratifié en France par la loi n° 2012-324 du 7 mars 2012 autorisant la ratification du traité instituant le mécanisme européen de stabilité, publiée au Journal Officiel du 8 mars 2012, et entré en vigueur le 27 septembre 2012, la France s’est engagée à souscrire aux parts libérées du capital social à hauteur de 16 308 720 000 €. Cette souscription s’effectuera en cinq versements identiques de 3 261 744 000 € chacun. Les deux premiers ont été effectués en 2012, pour un montant total de 6 523 488 000 €.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 732 -->
 
 # Désendettement de l’État et d’établissements publics de l’État
 
@@ -829,7 +801,6 @@ Conformément au traité signé le 2 février 2012, ratifié en France par la lo
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -854,7 +825,6 @@ Aucune opération n’a été enregistrée en 2012 sur ce programme.
 ### INDICATEUR 1.2 Réduction de la dette et des charges d’intérêts de l’État
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2012 Désendettement de l’État et d’établissements publics de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -903,7 +873,6 @@ Sources des données : Bloomberg, Consensus Forecast et Agence France Trésor (A
 En l’absence d’opérations de désendettement, les réalisations 2012 des deux indicateurs sont nulles.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -936,7 +905,6 @@ En l’absence d’opérations de désendettement, les réalisations 2012 des de
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 732 Désendettement de l’État et d’établissements publics de l’État 37 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -965,7 +933,6 @@ En l’absence d’opérations de désendettement, les réalisations 2012 des de
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p038-t236 pages=38 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -983,7 +950,6 @@ En l’absence d’opérations de désendettement, les réalisations 2012 des de
 (*) y.c. FDC et ADP
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 732 Désendettement de l’État et d’établissements publics de l’État 39 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1004,7 +970,6 @@ En l’absence d’opérations de désendettement, les réalisations 2012 des de
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1024,7 +989,6 @@ En l’absence d’opérations de désendettement, les réalisations 2012 des de
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2012 Désendettement de l’État et d’établissements publics de l’État JUSTIFICATION AU PREMIER EURO Programme n° 732 41 -->
 
 <!-- tableau id=p041-t170 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1060,7 +1024,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 

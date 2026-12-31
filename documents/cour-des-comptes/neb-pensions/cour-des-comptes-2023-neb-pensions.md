@@ -90,7 +90,6 @@ Les recettes du CAS ont été de 63,16 Md€ en 2023, en progression de 2,3 % (+
 Cette croissance des recettes est nettement supérieure à celle constatée en 2022 (+ 1,6 %). Elle provient principalement de la mise en œuvre des revalorisations du point d’indice de la fonction publique intervenues en juillet 2022 (+ 3,5 %) et juillet 2023 (+ 1,5 %), qui ont généré des recettes supplémentaires du fait de l’augmentation de l’assiette des cotisations et contributions. La dynamique des recettes a toutefois été freinée par la sous-réalisation des schémas d’emploi de certains ministères employeurs en 2022, dont les effets se sont prolongés en 2023.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Un équilibre financier à mieux justifier à moyen terme
 
@@ -135,7 +134,6 @@ La troisième section, correspondant au programme 743 – Pensions militaires d�
 [^2]: 2 Ces pensions concernent les seuls fonctionnaires titulaires. Les agents contractuels relèvent pour leur retraite de base du régime général de la sécurité sociale et de l’Ircantec pour leur retraite complémentaire.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t226 pages=10 -->
 - **Titre** : crédits ouverts en LFI pour 2023 par programme, en M€
@@ -242,7 +240,6 @@ Source : Cour des comptes
 [^10]: 10 000
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : variation annuelle du solde (en M€)
 
@@ -313,7 +310,6 @@ Contrairement à l’année dernière, les recettes ont progressé en 2023 même
 Les principales raisons de ces évolutions sont détaillées dans les parties II et III ci-dessous.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : dépenses et recettes du CAS Pensions (en M€)
 
@@ -383,7 +379,6 @@ L’évolution des dépenses et des recettes du CAS depuis 2021 illustre leur d�
 Le décalage observé sur les dépenses s’explique principalement par le mécanisme de revalorisation des pensions, réalisée le 1er janvier sur la base de l’inflation de l’année écoulée. De manière plus marginale, il résulte aussi du calcul du taux de revalorisation sur l’indice des prix hors tabac, dont la progression est légèrement plus faible que l’indice des prix de l’ensemble des produits.
 
 <!-- p. 15 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2023 15 -->
 
 Les recettes s’écartent plus nettement de la trajectoire d’inflation car elles dépendent principalement de la valeur du point d’indice de la fonction publique, dont la dynamique relève de décisions gouvernementales et n’est pas fonction de l’inflation.
 
@@ -413,7 +408,6 @@ Depuis 2003, les pensions sont revalorisées annuellement, au 1er janvier pour l
 [^3]: 3 Défini à l’article L. 161-25 du code de la sécurité sociale.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Dans le cadre de ses mesures de soutien au pouvoir d’achat, le gouvernement a procédé à une revalorisation exceptionnelle de 4 % des pensions de retraite et d’invalidité à l’occasion de la loi du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat. Cette revalorisation exceptionnelle a été appliquée de manière rétroactive à partir du 1er juillet 2022.
 
@@ -440,7 +434,6 @@ Une hausse de la valeur du point d’indice de la fonction publique augmente les
 [^4]: 4 Décret n° 2022-128 du 4 février 2022 modifiant les modalités de fixation de la valeur du point de pension militaire d'invalidité.
 
 <!-- p. 17 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2023 17 -->
 
 - en dépenses, elle se traduit par une hausse du niveau des pensions versées aux personnes qui liquident leurs droits à retraite après l’entrée en vigueur de la revalorisation.
 
@@ -459,7 +452,6 @@ Le ratio démographique5 pour les pensions des fonctionnaires civils était de 1
 [^5]: 5 Ratio entre le nombre de cotisants et le nombre de pensionnés de droits directs uniquement.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : évolution du nombre de cotisants et de pensionnés et du ratio démographique du régime PCMR
 
@@ -530,7 +522,6 @@ Source : SRE
 [^20]: 20 000
 
 <!-- p. 19 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2023 19 -->
 
 ### II - La programmation et l’exécution des recettes du CAS
 
@@ -553,7 +544,6 @@ Le taux des cotisations salariales est de 11,10 % depuis 2020. Il a augmenté ju
 [^6]: 6 Dont les corps de fonctionnaires ont été mis en extinction. 7 Hors fonctionnaires employés par Orange et La Poste, pour lesquels un taux d’équité concurrentielle est calculé chaque année. En 2023, il était respectivement de 51,45 % et 18,40 %.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : taux de cotisation salariale des fonctionnaires de l’État et des régimes de droit commun
 
@@ -596,7 +586,6 @@ Ces baisses ont été en partie compensées par des contributions des autres emp
 Ces écarts entre la prévision et l’exécution du produit des contributions employeurs sont expliquées par les choix de gestion des employeurs et les modalités de réalisation de leurs schémas d’emploi : gestion des effectifs, répartition entre titulaires et contractuels, entre les différentes catégories statutaires etc.
 
 <!-- p. 21 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2023 21 -->
 
 Les mêmes facteurs ont conduit à une sous-réalisation équivalente (0,8 %) du produit des cotisations salariales, de 62 M€ inférieur à la LFI.
 
@@ -637,7 +626,6 @@ Enfin, les recettes liées à la validation des services auxiliaires ont été d
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### B - Les recettes du programme 742 – Ouvriers des établissements industriels de l’État
 
@@ -705,7 +693,6 @@ En raison de cette réduction des effectifs cotisant, la LFI pour 2023 prévoyai
 [^8]: 8 Ratio entre le nombre de cotisants et le nombre de pensionnés de droits directs uniquement.
 
 <!-- p. 23 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2023 23 -->
 
 LFI. Des recettes liées aux compensions inter-régimes étaient attendues à hauteur de 96 M€ en 2023, en hausse de 5 M€, soit + 5 % par rapport à la LFI pour 2022.
 
@@ -737,7 +724,6 @@ Les recettes réalisées sur le programme 742 ont été de 2 029 M€, soit 31 M
 L’écart porte en particulier sur les cotisations salariales et employeurs et s’explique principalement par la revalorisation du point d’indice de la fonction publique intervenue au 1er juillet 2023, sur lequel sont indexés les salaires des ouvriers d’État. Cette revalorisation s’est traduite par des recettes de cotisations salariales et des contributions employeurs supérieures respectivement de 5 M€ et 20 M€ aux prévisions de la LFI.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### C - Les recettes du programme 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions
 
@@ -773,7 +759,6 @@ Les recettes réalisées sur le programme 743 ont été de 1 352 M€, soit 21 M
 [^9]: 9 Loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion 2023.
 
 <!-- p. 25 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2023 25 -->
 
 Les recettes couvrant exactement les dépenses réalisées, l’écart entre la prévision et la réalisation provient de l’actualisation des dépenses en cours d’année, en particulier l’inscription de 14,3 M€ supplémentaires sur la retraite du combattant et les pensions militaires d’invalidité.
 
@@ -798,7 +783,6 @@ Les crédits ouverts en LFI ont été abondés en cours d’exercice par le repo
 [^10]: 10 Article L. 16 du code des pensions civiles et militaires de retraite et articles L. 161-23-1 et L. 161-25 du code de la sécurité sociale. Le taux de revalorisation au 1er janvier de l’année N est calculé sur la base des douze derniers indices connus, de novembre N-2 à octobre N-1. 11 Articles L. 27 à L. 30 ter, L. 34 et L. 50 du code des pensions civiles et militaires de retraite.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### 2 - L’exécution des dépenses du programme 741
 
@@ -831,7 +815,6 @@ Ces écarts s’expliquent, d'une part, par des départs à la retraite de fonct
 D'autre part, les décès de pensionnés ont été plus nombreux qu'anticipé en LFI, ce qui augmente le nombre de sorties de pension mais également le nombre d’entrées en pension de réversion (droits dérivés). La sous-estimation des sorties de pension de droits directs ayant été moins importante que la sous-estimation des entrées en réversion, ceci entraîne une hausse de la dépense par rapport à la prévision.
 
 <!-- p. 27 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2023 27 -->
 
 La montée en charge progressive de la réforme des retraites de 202312
 
@@ -866,7 +849,6 @@ L’écart entre la prévision et la réalisation des entrées en pension est l�
 [^12]: 12 D’après des données du service des retraites de l’État. 13 Loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : prévisions et réalisations des entrées et sorties en paiement
 
@@ -907,7 +889,6 @@ Les autres dépenses du programme sont principalement constituées :
 - des rentes d’accident du travail des ouvriers civils des établissements militaires (RATOCEM) et des frais de gestion administrative facturés par la CDC au titre de ce régime (57,7 M€ prévus en 2023).
 
 <!-- p. 29 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2023 29 -->
 
 Les crédits ouverts en LFI ont été abondés en cours d’exercice par un report de crédits non consommés l’année précédente à hauteur de 95 M€. Au total, les crédits disponibles sur le programme étaient de 2 124 M€ en 2023.
 
@@ -942,7 +923,6 @@ La dépense correspondant aux rentes d’accident du travail des ouvriers civils
 Le programme couvre principalement les pensions militaires d’invalidité et des victimes de guerre et l’allocation de reconnaissance du combattant (auparavant appelée retraite du combattant), qui représentent 95 % du total des dépenses prévues. Plus marginalement, il comporte les traitements attachés à la Légion d’honneur et à la Médaille militaire ainsi que divers dispositifs spécifiques (pensions des ministres des cultes d’Alsace-Moselle, reconnaissance des anciens supplétifs, invalidité des sapeurs-pompiers etc.).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 En dépit de la revalorisation régulière des pensions, ces dépenses sont tendanciellement en baisse du fait de la diminution des effectifs de pensionnés. Les principaux déterminants des dépenses du programme 743 sont en effet le nombre de bénéficiaires des différents dispositifs et les modalités de calcul des pensions (valeur du point PMI, taux d’invalidité des bénéficiaires etc.).
 
@@ -976,7 +956,6 @@ En exécution, les dépenses du programme ont atteint 1 363 M€, soit un montan
 Une partie importante de la sur-exécution par rapport à la LFI est liée à la revalorisation de 3,85 % du point de pension militaire d’invalidité. Les reports de crédits non consommés en 2022 (87 M€) auraient été suffisants pour couvrir l’augmentation de dépenses afférente
 
 <!-- p. 31 -->
-<!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2023 31 -->
 
 (25 M€) mais 14 M€ de crédits supplémentaires ont été ouverts en loi de finances de fin de gestion.
 
@@ -1029,7 +1008,6 @@ Au 31 décembre 2023, le CAS affichait un solde cumulé de 7,80 Md€, en diminu
 [^2]: 2 000
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : évolution du solde cumulé au 31 décembre, en Md€
 
@@ -1181,7 +1159,6 @@ Le PLF pour 2024 présente une projection triennale actualisée, dont il ressort
 [^14]: 14 Loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023. 15 Cour des comptes, Compte d’affectation spéciale « Pensions », Analyse de l’exécution budgétaire 2022, avril 2023
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : prévisions de soldes annuels et cumulés du compte, en M€
 
@@ -1245,7 +1222,6 @@ Compte-tenu de l’importance des engagements financiers de l’État au titre d
 [^19]: 19 Dans son acte de certification des comptes de l’État portant sur l’exercice 2022, la Cour des comptes avait par ailleurs constaté des « insuffisances d’éléments probants » et en particulier que, « hors effet du changement du taux d’actualisation, les éléments produits par l’administration [n’avaient] pas permis à la Cour de confirmer que le montant des engagements de retraite et celui de l’excédent de financement du régime de retraite des fonctionnaires de l’État présentés au 31 décembre 2022 [étaient] exempts d’anomalies significatives » (Cour des comptes, Certification des comptes de l’État, exercice 2022, avril 2023). 20 Le taux d’actualisation retenu dans les CGE 2021 et 2022 est le taux de rendement de l’OAT€i 2036 au 31 décembre de l’année considérée. 21 Voir notamment le rapport annuel Évolutions et perspectives des retraites en France, juin 2023.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATION ___________________________
 
@@ -1282,7 +1258,6 @@ Les dépenses exécutées en 2023 ont été inférieures aux crédits disponible
 Chaque année, les crédits non consommés sont intégralement reportés sur l’exercice suivant en application de l’article 21 de la Lolf qui prévoit que, pour les comptes d’affectation spéciale, « les autorisations d'engagement et les crédits de paiement disponibles en fin d'année sont reportés sur l'année suivante » dans la limite du solde cumulé du compte.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t138 pages=40 -->
 - **Titre** : crédits non consommés et reportés sur l’exercice suivant, en M€
@@ -1359,7 +1334,6 @@ La mise en œuvre de la réforme a fait l’objet de nombreux décalages de cale
 Les effectifs consacrés à la gestion des retraites ont diminué de 643 ETP entre 2011 et 2022 : ils ont baissé de 525 ETP chez les employeurs et de 145 ETP dans les centres de gestion des retraites (CGR) tandis qu’ils ont progressé de 27 ETP au SRE pour accompagner sa montée en charge. L’effectif total consacré aux pensions est passé de 2 336 ETP en 2011 à 1 693 ETP en 2022, soit une réduction de 27 % sur la période. Les administrations ont majoritairement redéployé les agents concernés sur d’autres missions.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Les usagers civils et militaires ont accès, tout au long de leur carrière, à l’offre de conseil retraite
 
@@ -1418,7 +1392,6 @@ Le troisième indicateur du programme 741 mesure l’écart relatif entre la pr�
 [^23]: 23 Cour des comptes, Le service des retraites de l’État, juin 2023.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 - l’écart global entre la prévision et l’exécution ;
 
@@ -1491,7 +1464,6 @@ La rémunération de la CDC étant stable, la dépense de gestion pour 100 € d
 Le programme est assorti d’un indicateur portant sur le taux de recouvrement par la CDC des indus et trop-versés, qui s’établit à 96 % en prévision actualisée pour 2023, en hausse par rapport à l’année précédente.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t138 pages=46 -->
 - **Titre** : taux de récupération des indus et trop-versés
@@ -1540,7 +1512,6 @@ La Cour formule la recommandation suivante :
 ## Annexes
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1562,4 +1533,3 @@ ANNEXES 51
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->

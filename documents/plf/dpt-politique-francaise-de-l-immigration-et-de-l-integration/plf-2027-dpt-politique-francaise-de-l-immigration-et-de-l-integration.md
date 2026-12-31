@@ -94,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -115,14 +114,12 @@ La politique d’immigration poursuit ainsi le double objectif de piloter et de 
 L’administration des étrangers en France est largement déconcentrée, elle est donc prise en compte par le programme 354 « administration territoriale de l’État » qui finance notamment les crédits de fonctionnement et d’investissement du réseau des préfectures. Les crédits correspondent aux dépenses de rémunération des effectifs dont l’activité relève du droit des étrangers et à celles afférentes à la quote-part du temps de travail que les membres du corps préfectoral consacrent à cette politique.
 
 <!-- p. 9 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 9 -->
 
 La contribution du programme 354 à la politique d’immigration et d’intégration est en augmentation en 2026 (300,4 M€ contre 271,2 M€ en 2025) compte tenu de la hausse des effectifs affectés aux services étrangers au sein des préfectures. En outre, en 2026, à la faveur d’un plan exceptionnel de lutte contre les ruptures de droits des ressortissants étrangers, 500 ETPT supplémentaires ont été déployés pour résorber les stocks de titres de séjour en attente de traitement et faire baisser les délais d’instruction des demandes de titres. Indissociable de la politique de l’immigration légale, la lutte contre l’immigration irrégulière se caractérise par un renforcement des contrôles aux frontières extérieures et intérieures. Ces contrôles mis en œuvre par la police nationale sont financés, outre le P303, par les crédits de l’action 04 du programme 176 « Police nationale ». Le montant de ces crédits correspond aux emplois affectés aux fonctions de contrôle des flux migratoires, de sûreté des transports et de lutte contre l’immigration illégale. La totalité des ETPT de la police aux frontières (PAF) sont inscrits dans cette action. Un état-major opérationnel des frontières (EMOF), composé de représentants des divers services impliqués, a été créé le 1er janvier 2024 à la DNPAF afin d’assurer la coordination opérationnelle de la force « frontière » au niveau national, qui a été généralisée à l’ensemble du territoire national depuis le comité interministériel de contrôle de l’immigration du 26 février 2025. Cette coordination implique d’une part, une analyse quotidienne du risque afin de détecter les secteurs de la frontière qui méritent une mobilisation particulière et d’autre part, la force frontières d’intervention rapide (FFIR), qui a par exemple été activée à la frontière franco-espagnole en réponse à la crise migratoire de Ceuta des 29-30 juillet 2026, dispositif de projection de renforts nationaux ou zonaux (moyens humains et matériels), visant à augmenter les capacités de réaction des préfets frontaliers concernés. L’organisation, le fonctionnement et l’évaluation de la force frontière font l’objet d’un protocole interministériel spécifique élaboré sous l’égide de la DGEF. La frontière avec le Royaume-Uni fait l’objet d’une vigilance particulière. La pression migratoire dans la Manche s’est considérablement accrue ces dernières années. Ce flux est désormais structurel alors que les tentatives de traversée en 2025 (63 899 personnes) représentent plus d’un tiers du total des entrées irrégulières dans l’UE sur l’année (178 444 personnes). Sous l’impulsion de la France, l’UE a fait un premier pas vers l’européanisation de la problématique migratoire transmanche. Au-delà de renforts de Frontex obtenus en zone Nord, la Commission a présenté, le 17 juin 2026, un plan d’action européen pour la route de la Manche, autour de trois axes : i) l’approche globale par route migratoire et les coopérations à développer avec les pays d’origine et de transit ; ii) le renforcement de la coopération policière et judiciaire pour lutter efficacement contre les réseaux de passeurs ; iii) les moyens à mobiliser pour renforcer la gestion des frontières. La lutte contre l’immigration irrégulière se caractérise aussi par des mesures d’éloignement, de lutte contre la fraude documentaire et à l’identité et de lutte contre les filières. En 2025, 291 filières de trafic de migrants ont été démantelées, avec 54 % de déferrements, 14 millions d’euros de saisies ont été réalisées par le réseau OLTIM de la police aux frontières. 175 051 étrangers en situation irrégulière (ESI) ont été interpellés en métropole soit une progression de +19 % par rapport à 2024. La lutte contre l’immigration irrégulière se traduit, sauf circonstances humanitaires, par des refus d’admission au séjour, des renvois dans d’autres États membres de l’Union européenne et des retours dans les pays d’origine ou dans tout État où l’étranger est admissible au séjour - ces retours pouvant être assortis d’incitations financières ou d’aides à la réinsertion versées par l’Office français de l’immigration et de l’intégration (OFII) ou Frontex (pour l’aide à la réinsertion). Le potentiel des retours aidés est important, leur efficience aussi, dans la mesure où la Cour des comptes dans son rapport de janvier 2024 sur la politique de lutte contre l’immigration irrégulière a estimé qu’un retour aidé était quatre fois moins coûteux qu’un retour forcé.
 
 Cette lutte implique d’importants efforts afin d’améliorer le taux de délivrance des laissez-passer consulaires dans des délais utiles à l’éloignement. D’abord, un dialogue régulier est en permanence mené avec les principaux pays d’origine au plus haut niveau politique comme au niveau technique en utilisant les cadres existants (comité de suivi des accords de gestion concertée des flux migratoires avec la Tunisie par exemple) ou en créant ceux-ci sur une base ad hoc (groupe mixte migratoire permanent avec le Maroc). Le dialogue migratoire s’est réengagé avec l’Algérie depuis la visite du ministre de l’intérieur à Alger le 17 février 2026. Un représentant spécial du ministre de l’Intérieur chargé des migrations a pour mission d’accélérer la diplomatie migratoire avec la conclusion de nouveaux accords de réadmission avec les pays tiers (Kazakhstan, Ouzbékistan et Vietnam en 2025, Égypte et Rwanda en 2026). En second lieu, dans les cas où la coopération en matière de réadmission se dégrade ou se maintient à un niveau insuffisant et qu’un dialogue à haut niveau ne permet pas de rétablir ou d’améliorer la coopération, des mesures de sanction relatives aux visas peuvent être prises à l’encontre de ces pays. Sans rien enlever à la faculté, déjà mise en œuvre par le passé, de définir et mettre en œuvre des mesures relevant d’une logique de « levier visa réadmission », le législateur a entendu mettre l’accent sur les conséquences en matière de délivrance de visas d’un défaut de coopération des autorités étrangères dans le domaine migratoire, en donnant, par l’article 47 de la loi « CIAI », une base juridique à la possibilité de refuser un visa de long séjour, ainsi qu’un visa de court séjour, au titulaire d’un passeport diplomatique ou de service pour les ressortissants d’un État « coopérant insuffisamment en matière de réadmission de leurs ressortissants en situation irrégulière ou ne respectant pas un accord bilatéral ou multilatéral de gestion des flux migratoires ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Au niveau européen, l’Union s’est dotée en 2020 d’un levier visas-réadmission (article 25 bis du code communautaire des visas, entré en vigueur en 2020), qui permet de suspendre certaines dispositions du code communautaire des visas visant à faciliter la délivrance de visa de court séjour en cas de coopération insuffisante ou dégradée avec les pays tiers en matière de réadmission de leurs ressortissants. Cet article a été utilisé à l’encontre de la Gambie, de l’Éthiopie, de la Somalie et de la Guinée, à l’initiative notamment de la France.
 
@@ -133,7 +130,6 @@ Dans le cadre de la lutte contre l’immigration irrégulière, le plan ambitieu
 S’agissant de la politique d’asile, l’objectif du Gouvernement demeure de ramener le délai global de traitement des demandes d’asile à six mois en moyenne. En 2025, l’OFPRA a reçu 145 270 demandes d’asile (demandes ultérieures incluses), un volume en baisse de 5,5 % par rapport à 2024 (153 715). Cette évolution s’inscrit dans un contexte de baisse générale des demandes initiales dans l’Union Européenne : près de 670 000 demandes initiales ont été enregistrées en 2025, soit une diminution de 27 % par rapport à 2024. La France se situe au troisième rang des États membres, derrière l’Espagne et l’Italie mais devant l’Allemagne, qui a connu une baisse supérieure à 50 %. Après une amélioration continue depuis 2021, le délai global moyen de traitement des demandes d’asile, de la présentation à la décision définitive, recours inclus, s’établit à 10,9 mois en 2025, contre 9,8 mois en 2024. Cette évolution s’explique par le traitement à l’OFPRA d’une partie des demandes enregistrées lors du niveau historiquement élevé atteint en 2024 : le délai moyen d’instruction de l’Office s’établit ainsi à 163 jours en 2025, contre 138 jours en 2024, sous l’effet du déstockage de ces dossiers. L’objectif de tendre vers un délai global moyen de six mois est néanmoins maintenu eu égard à la tendance de la demande d’asile constatée en 2026 qui poursuit sa diminution (au 31 juillet, -18 % de demandes initiales et -12 % en intégrant les demandes ultérieures).
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 11 -->
 
 La garantie du droit d’asile et la soutenabilité du système d’asile nécessitent de poursuivre les efforts engagés pour réduire les délais d’instruction des demandes et maintenir des conditions d’accueil dignes. Cet effort sera donc poursuivi en 2027. L’OFPRA, dont les effectifs ont été significativement renforcés depuis 2020 (+200 ETP en 2020, +8 en 2023, +25 en 2024, +29 en 2025 et +48 en 2026), disposera des moyens nécessaires pour rendre jusqu’à près de 180 000 décisions si nécessaire en 2027. La réduction des délais d’instruction, conjuguée à l’optimisation du pilotage du parc d’hébergement, doit permettre d’accroître la part des demandeurs d’asile hébergés dans le parc spécialisé financé par la mission et de maîtriser le coût des conditions matérielles d’accueil.
 
@@ -148,7 +144,6 @@ Le parc d’hébergement s’établit depuis la LFI 2026 à 113 555 places, dont
 Dès l’obtention d’un premier titre de séjour lui donnant vocation à séjourner durablement en France ou l’obtention du statut de bénéficiaire de la protection internationale (BPI) dans le cas des demandeurs d’asile, l’étranger primo-arrivant s’engage dans un parcours personnalisé d’intégration républicaine, concrétisé par la signature d’un contrat d’intégration républicaine (CIR) dans les plateformes d’accueil de l’OFII. 102 871 CIR ont ainsi été signés en 2025, dont environ un tiers par des réfugiés. Le suivi des formations civiques et linguistiques constitue la première étape de ce parcours.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le niveau linguistique de référence était jusqu’en 2025 fixé au niveau A1 du cadre européen commun de référence pour les langues (CECRL). La loi contrôler l’immigration, améliorer l’intégration du 26 janvier 2024 a modifié significativement l’approche, en passant d’une obligation de formation à une obligation de résultat sur le modèle de nos principaux voisins européens.
 
@@ -165,7 +160,6 @@ Pour les personnes réfugiées, le programme AGIR, lancé en 2022, est opératio
 Les résultats sont positifs même s’ils doivent être consolidés pour les BPI bénéficiaires des 25 000 places autorisées. Pour ceux accompagnés depuis au moins 6 mois, le taux de sortie positive en emploi et en logement pérennes est de 36 %, le taux de sortie positive en emploi pérenne est de 42 % et le taux de sortie positive uniquement en logement pérenne atteint 64 %. Ces taux s’améliorent avec la durée d’accompagnement. La politique d’intégration étant fortement territorialisée, le partenariat avec les collectivités est essentiel pour assurer la complémentarité et l’efficacité des dispositifs de l’État et des collectivités. Les contrats territoriaux d’accueil et d’intégration (CTAI) permettent ainsi aux collectivités locales de mobiliser leurs compétences en faveur de l’intégration des primo-arrivants. Fin 2025, 103 CTAI étaient signés dans 65 départements, dont 31 nouvelles contractualisations. Le dispositif a poursuivi son déploiement en 2026 avec l’engagement de nouvelles collectivités.
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
 #### ORGANISATION DU DOCUMENT DE POLITIQUE TRANSVERSALE ET SA STRATÉGIE
 
@@ -204,7 +198,6 @@ Pour l’administration, la recherche de la simplification des processus interne
 La politique française de l’immigration et de l’intégration se déploie sur l’ensemble du territoire au travers des actions des intervenants des secteurs public et privé, dont des associations.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La gestion maîtrisée des flux migratoires s’inscrit dans un renforcement de la coordination de l’action interministérielle, notamment dans le domaine de la circulation des personnes ou dans celui de la lutte contre l’immigration irrégulière, en particulier la lutte contre les filières, le travail clandestin ou la fraude documentaire. De même, le renforcement du rayonnement de la France requiert une politique active et volontaire d’accueil des étudiants et des talents étrangers qui repose sur une action coordonnée de différents ministères. L’élaboration et la mise en œuvre de la politique d’intégration doit trouver un appui concret auprès de la société civile qui doit être sollicitée pour favoriser les initiatives dans ce domaine.
 
@@ -229,7 +222,6 @@ Les leviers européens et internationaux sont aussi mobilisés pour améliorer l
 #### OBJECTIF DPT-1432 : Réduire les délais de traitement des demandes d’asile OBJECTIF DPT-1431 : Renforcer l’efficience de la prise en charge des demandeurs d’asile dans les CADA
 
 <!-- p. 15 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 15 -->
 
 #### RECAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -248,7 +240,6 @@ OBJECTIF DPT-2206 : Offrir les conditions propices à une intégration réussie 
 OBJECTIF DPT-1432 : Réduire les délais de traitement des demandes d'asile OBJECTIF DPT-1431 : Renforcer l'efficience de la prise en charge des demandeurs d'asile dans les CADA
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -312,14 +303,12 @@ OBJECTIF DPT-1432 : Réduire les délais de traitement des demandes d'asile OBJE
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 17 -->
 
 <!-- p. 19 -->
 
 # AXE 1 : Assurer une gestion adaptée et équilibrée des flux migratoires
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -336,7 +325,6 @@ Compte tenu de la conjoncture économique et de ses conséquences en termes d’
 Pour remplir ces objectifs sont mis à contribution les programmes suivants : 150 – Formations supérieures et recherche universitaire, 151 – Français à l’étranger et affaires consulaires, 152 – Gendarmerie nationale, 176 – Police nationale, 183 – Protection maladie et 303 – Immigration et asile.
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 21 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -375,7 +363,6 @@ Le délai moyen de délivrance des visas de court séjour correspond à la moyen
 Le délai moyen de délivrance des visas de court séjour correspond à la moyenne des délais de délivrance des visas de court séjour qui ne nécessitent pas de consultation préalable (administration centrale, ministère de l’intérieur ou partenaires Schengen) établis dans l’ensemble des représentations consulaires françaises dans le monde. Ce délai est mesuré entre la date de dépôt de la demande auprès du poste diplomatique et consulaire ou auprès d’un prestataire de service (si externalisation) et la date d’édition de la vignette visa ou de la notification de refus. Le délai est estimé à 9 jours et tient notamment compte des délais incompressibles liés aux contrôles sécuritaires (hors consultations préalables Schengen).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P151-30-11497
 
@@ -431,7 +418,6 @@ Mode de calcul :
 Est rapporté le nombre d’étudiants étrangers en mobilité internationale inscrits dans des diplômes de cursus Licence, ou Master ou Doctorat à l’ensemble des étudiants de ces mêmes formations. Une augmentation de chacun de ces sous-indicateurs montre un accroissement de l’attractivité du système universitaire français pour les étudiants étrangers.
 
 <!-- p. 23 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 23 -->
 
 Pour approcher la population des étudiants étrangers venus en France spécifiquement pour étudier, on se limite aux seuls étudiants de nationalité étrangère titulaires d’un diplôme d’études secondaires étranger ou d’un baccalauréat français obtenu à l’étranger.
 
@@ -470,7 +456,6 @@ L’indicateur rapporte le nombre d’enseignants-chercheurs de nationalité ét
 Il est donc centré sur les flux de recrutements et non les stocks : il s’agit de mesurer la part d’enseignants-chercheurs de nationalité étrangère parmi les enseignants-chercheurs recrutés par concours dans l’année. Sont concernés les maîtres de conférences recrutés en application de l’article 26-1-1 du décret n° 84-431 du 6 juin 1984 et les professeurs des universités recrutés en application des articles 46-1 à 46-4 du même décret. A partir de 2023, pour le recrutement des professeurs des universités, ajout de l’article 46-3 et de l’agrégation.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Limites et biais connus :
 
@@ -509,7 +494,6 @@ Mode de calcul : Moyenne des délais enregistrés dans les caisses primaires d�
 Après la mise en place d’un quatrième pôle d’instruction des dossiers d’AME en métropole pour renforcer les équipes dédiées au dispositif, plusieurs améliorations opérées en octobre 2022 sur l’outil de gestion des demandes d’AME ont permis d’alléger le traitement des dossiers et par conséquent la réduction du délai d’instruction. La simplification de la gestion des dossiers AME se poursuit avec la mise en place d’automates de saisie, qui contribue à une maîtrise renforcée des délais.
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 25 -->
 
 Ainsi, le délai moyen d’instruction des demandes d’AME s’est établi à 19 jours en 2025, soit sensiblement en-deçà du délai anticipé pour cette année lors de la présentation du projet de loi de finances pour 2026, qui était de 24 jours. Il est toutefois proposé de conserver la cible initialement fixée à 22 jours pour cette année 2026 et pour les exercices 2027 à 2029, compte tenu du manque de recul sur les effets des décrets pris en février 2026, notamment sur une éventuelle augmentation du taux de retour des dossiers pour demande de pièces complémentaires.
 
@@ -542,7 +526,6 @@ Ainsi, les services de l’agent comptable de la CNAM effectuent des contrôles 
 Centralisés au sein des caisses d’assurance maladie de Paris, Bobigny, Marseille et Poitiers, les contrôles sont systématiquement menés a priori afin de limiter le risque d’indus. En 2025, la cible de 15 % a été dépassée puisque le taux de dossiers contrôlés s’établit à 16,24 %. 50 601 dossiers donnant lieu à un accord d’AME ont ainsi fait l’objet d’un contrôle a priori et, parmi eux, 1 241 ont présenté une anomalie menant à un rejet du dossier, soit 2,45 % des dossiers contrôlés.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Pour l’année 2026, il a été demandé aux services de l’agent comptable de contrôler 15 % des dossiers. La cible annuelle pour la période 2027-2029 est également fixée à 15 %, sachant que l’augmentation du volume des dossiers traités conduit dans les faits à une augmentation du nombre de dossiers contrôlés.
 
@@ -587,7 +570,6 @@ La continuité des efforts diplomatiques déployés ainsi que la dynamique très
 Le « plan CRA 3000 » prévoit une augmentation du nombre de places de rétention administrative. L’augmentation capacitaire du parc de rétention administrative et les efforts en termes de coopération diplomatique permettent de prévoir une cible de 70 % en 2027.
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 27 -->
 
 ### INDICATEUR P303-10293-14833
 
@@ -634,7 +616,6 @@ Pour 2028, la cible est portée à 12 000 éloignements et départs. Le dévelop
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Précisions méthodologiques
 
@@ -657,7 +638,6 @@ Pour maintenir à la hausse le nombre de procédures réalisées à l’encontre
 # AXE 2 : Réussir l'intégration des personnes immigrées en situation régulière
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -676,7 +656,6 @@ Cet axe de politique publique recouvre deux objectifs :
 Pour remplir ces objectifs, le programme 104 - Intégration et accès à la nationalité française est mis à contribution.
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 31 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -725,7 +704,6 @@ Base de données de l’Office français de l’immigration et de l’intégrati
 Sous-indicateur 1 : Le taux d’atteinte du niveau A1 est établi hors Mayotte compte tenu de la spécificité du territoire de Mayotte. Le taux cible d’atteinte du niveau A1 par les bénéficiaires hors Mayotte est de 90 % pour l’année 2027, ce qui représente un objectif ambitieux qui s’explique par le fait que l’objectif des nouveaux programmes de formation est désormais l’atteinte du niveau A2.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Sous-indicateur 2 :Le taux d’atteinte du niveau A2 hors Mayotte fixe une cible à 55 % pour l’année 2027 compte tenu des résultats constatés ces dernières années sur le taux d’atteinte du niveau A1 et d’un effet incitatif lié au rehaussement des exigences induites par l’application de l’article 20 de la loi du 26 janvier 2024 pour contrôler l’immigration, améliorer l’intégration, soit l’atteinte du niveau A2 pour la délivrance d’une carte de séjour pluriannuelle.
 
@@ -777,7 +755,6 @@ Pour 2026, il a été décidé une évolution notoire de ces indicateurs dont la
 # AXE 3 : Garantir l'exercice du droit d'asile
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -796,7 +773,6 @@ La politique d’asile s’inscrit dans un cadre européen en évolution. Entré
 Pour remplir ces objectifs sont mis à contribution les programmes suivants : 165 – Conseil d’État et autres juridictions administratives et 303 – Immigration et asile.
 
 <!-- p. 37 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 37 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -842,7 +818,6 @@ Les ressources de l’OFPRA, notamment son effectif d’officiers de protection,
 L’OFPRA dispose d’une capacité décisionnelle parmi les plus importantes et d’un délai d’instruction parmi les mieux maîtrisés au sein des États membres de l’Union européenne. Ce volume d’activité a permis d’abord une réduction significative des délais, passant d’environ 260 jours en 2020-2021 à 159 jours en 2022, puis 127 jours en 2023.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Cependant, en raison de la hausse des demandes enregistrées, le stock de dossiers a augmenté à partir de 2024. Par conséquent, le délai est reparti à la hausse, atteignant 138 jours en 2024 et 163 jours en 2025. Cette hausse intervient toutefois dans un contexte où l’OFPRA a rendu 156 509 décisions, soit de 10 % de plus qu’en 2024, permettant de réduire le stock de dossiers de 17 %. La hausse du délai moyen en 2025 s’explique principalement par le traitement d’un nombre important de dossiers anciens dans le cadre d’actions ciblées. Pour accroître le volume de décisions, réduire le stock et raccourcir les délais, l’Office mène une politique volontariste de gestion des ressources humaines, visant à diminuer la vacance des postes d’officiers de protection, fidéliser le personnel recruté et redéployer les effectifs vers les missions d’instruction des demandes d’asile.
 
@@ -878,7 +853,6 @@ Le délai moyen constaté de jugement des affaires devant la Cour nationale du d
 Devant la Cour nationale du droit d’asile, le délai moyen constaté global, de 5 mois et 15 jours en 2025 contre 5 mois et 9 jours en 2024, est stable. L’augmentation du nombre de recours en 2025 (+6 %), ses fluctuations au cours de l’année, ainsi que la part croissante des recours relevant des chambres territoriales, nécessiteront de poursuivre les efforts engagés pour maîtriser les délais de jugement et tenir la cible fixée à 5 mois à partir de 2027.
 
 <!-- p. 39 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 39 -->
 
 ### INDICATEUR P165-464-461
 
@@ -929,7 +903,6 @@ Mode de calcul :
 Le taux d’annulation par le Conseil d’État des décisions de la Cour nationale du droit d’asile correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les décisions de la Cour nationale du droit d’asile, donnant une satisfaction partielle ou totale au requérant.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -988,7 +961,6 @@ Les données sont issues de l’infocentre des juridictions administratives et d
 Mode de calcul :
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 41 -->
 
 Nombre d’affaires réglées devant la Cour nationale du droit d’asile au cours de l’année, divisé par le nombre moyen de rapporteurs à la Cour nationale du droit d’asile exprimé en ETPT.
 
@@ -1035,7 +1007,6 @@ Cet indicateur permet d’apprécier la part des demandeurs d’asile hébergés
 La fiabilité de cet indicateur est toutefois corrélée aux hypothèses d’évolution de la demande d’asile et aux délais de traitement des dossiers par l’OFPRA et la CNDA.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -1078,7 +1049,6 @@ Modalités d’interprétation :
 Cet indicateur permet d’apprécier si les places d’hébergement (en CADA et en HUDA) sont occupées par des demandeurs d’asile et par les personnes autorisées à y séjourner (c’est-à-dire par les bénéficiaires d’une protection dans un délai de six mois maximum après notification de la décision et les déboutés dans un délai d’un mois maximum après notification de la décision, selon l’article R. 552-13 du CESEDA). Ce faisant, cet indicateur évalue le taux de présence indue des bénéficiaires de la protection internationale et des déboutés qui sont présents au-delà du délai réglementaire qui les autorise à y séjourner. Une évolution à la hausse de l’indicateur traduit une diminution de la présence indue dans ces lieux d’hébergement. Les objectifs de présence indue ayant été fixés à 4 % pour les déboutés et à 3 % pour les réfugiés.
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 43 -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -1097,7 +1067,6 @@ La mise en œuvre progressive de ces mesures devrait contribuer à réduire les 
 # Présentation des crédits par programme
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P303 – Immigration et asile
 
@@ -1122,7 +1091,6 @@ L’action 01 finance les dispositifs concourant à la politique de circulation 
 Cette action contribue à faciliter la circulation des étrangers en situation régulière, tout en assurant un contrôle adapté aux enjeux migratoires et de sécurité. Elle accompagne notamment la modernisation et la sécurisation des procédures de délivrance des visas au sein du réseau diplomatique et consulaire.
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 47 -->
 
 Les crédits de l’action s’élèvent à 0,52 M€ en AE et en CP au PLF 2027, soit un niveau identique à celui prévu en LFI 2026. Ils permettent ainsi de couvrir les dépenses nécessaires à la mise en place de dispositifs visant à simplifier les procédures de délivrance des visas aux étrangers.
 
@@ -1155,7 +1123,6 @@ Les bénéficiaires de la protection temporaire (BPT) sont également éligibles
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Cette action porte l’ensemble des missions menées dans le domaine de la lutte contre l’immigration irrégulière. Elle couvre les activités de maintien en zone d’attente, de rétention et d’éloignement, ainsi que celles destinées à garantir aux étrangers en instance d’éloignement l’exercice effectif de leurs droits, à savoir l’accompagnement social, juridique et sanitaire des personnes non admises sur le territoire ou placées en rétention administrative. Elle intègre également une dimension sociale et humanitaire au travers des actions conduites par l’Office français de l’immigration et de l’intégration. Cette action inclut les opérations de réacheminement et d’éloignement du territoire des étrangers qui font l’objet d’une mesure de non admission, d’une obligation de quitter le territoire français, d’un arrêté préfectoral de reconduite à la frontière, d’un arrêté ministériel d’expulsion ou d’une interdiction de retour du territoire français. Elle finance également le dispositif d’aide au retour volontaire (DPAR). Au 31 décembre 2025, 33 DPAR sont ouverts pour une capacité de 1 973 places.
 
@@ -1188,7 +1155,6 @@ En 2025, les dépenses prises en charge par le programme 303 se sont élevées �
 - 61,9 M€ au titre de l’hébergement des BPT. Conformément à la circulaire du Premier ministre du 4 décembre 2024 relative aux orientations pour l’accueil des bénéficiaires de la protection temporaire en 2025, le parc d’hébergement dédié a été progressivement réduit, passant d’environ 8 000 à 9000 places en début d’année à 6 500 places en juin, puis à environ 4 000 places au 31 décembre 2025. Il comptait 3 419 places au 1er janvier 2026 ;
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 49 -->
 
 - 0,6 M€ au titre des accueils de jour et des transports liés aux opérations de desserrement interrégional.
 
@@ -1213,7 +1179,6 @@ Au total, 164,1 M€ en AE et 164,2 M€ en CP ont été disponibles et intégra
 Le programme 104 « Intégration et accès à la nationalité française » de la mission « Immigration, asile et intégration » du ministère de l’Intérieur regroupe les actions et les crédits consacrés aux politiques d’intégration en faveur des personnes étrangères autorisées à séjourner durablement en France. Il a pour finalités l’accueil des étrangers primo-arrivants et leur intégration dans la société française, y compris lorsqu’ils ont obtenu le statut de bénéficiaires de la protection internationale (réfugiés et bénéficiaires de la protection subsidiaire). Cette intégration repose sur un parcours personnalisé qui s’appuie notamment sur des dispositifs d’accueil, des formations civique et linguistique ainsi que sur un accompagnement social et professionnel. Elle peut aboutir, lorsque la personne le souhaite et en remplit les conditions, à l’acquisition de la nationalité française. Eu égard à sa vocation, l’ensemble des actions du programme contribue à la politique transversale « Politique française de l’immigration et de l’intégration ». Le programme 104 est principalement rattaché à l’axe n° 2 relatif à « l’intégration des personnes immigrées en situation régulière ».
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Depuis 2024, le périmètre du programme 104 a évolué : les dispositifs d’hébergement des réfugiés sont désormais financés par le programme 303 « Immigration et asile ».
 
@@ -1236,7 +1201,6 @@ L’action 12 vise à faciliter l’intégration des étrangers primo-arrivants,
 Cette action regroupe désormais l’ensemble des crédits destinés à l’intégration des étrangers primo-arrivants, incluant une grande part des crédits qui étaient jusqu’en 2021 inscrits sur l’action 15 pour l’accompagnement des réfugiés. Elle est la traduction budgétaire d’une mise en œuvre cohérente de la politique d’intégration, qui inclut tous les étrangers primo-arrivants en situation régulière en France, quel que soit le motif de leur admission au séjour. Cette action permet ainsi de rendre compte de l’ensemble des efforts consentis en faveur de l’intégration des étrangers de manière générale. Les crédits de l’action 15 dédiés aux dispositifs d’hébergement pour les réfugiés les plus vulnérables et au logement accompagné ont été intégrés, quant à eux, en 2024 sur le programme 303.
 
 <!-- p. 51 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 51 -->
 
 En complément du CIR et de ses formations délivrées sous la responsabilité de l’OFII (action 11), la politique d’intégration des étrangers primo-arrivants est mise en œuvre de manière territorialisée, de façon à répondre au mieux à leurs besoins. En 2026, près de 93 % des crédits de l’action 12 sont mis à disposition des préfets de région, responsables des budgets opérationnels de programme (BOP). Les services de l’État, au niveau local, déclinent les orientations stratégiques adressées chaque année aux préfets par le ministre de l’Intérieur pour mettre en œuvre les parcours d’intégration républicaine adaptés aux besoins des étrangers primo-arrivants.
 
@@ -1251,7 +1215,6 @@ Depuis le 1er janvier 2026, tout étranger majeur, signataire du contrat d’int
 La DGEF anime le travail interministériel conjointement avec la Délégation générale à l’emploi et à la formation professionnelle (DGEFP) pour améliorer les systèmes de reconnaissance des diplômes, des qualifications et des compétences professionnelles, favoriser l’insertion des femmes primo-arrivantes, qui sont particulièrement éloignées de l’emploi et renforcer à cette fin les partenariats et diffuser les bonnes pratiques. L’accompagnement à l’emploi pour l’insertion professionnelle des signataires du CIR est par ailleurs renforcé dans le cadre d’un partenariat entre l’État, l’OFII, France Travail, l’UNML, CHEOPS/Cap emploi et l’APEC. Ce partenariat a été renouvelé le 1er mars 2026 par un nouvel accord-cadre de coopération visant à structurer les relations et favoriser les synergies entre les signataires pour l’accès à l’emploi des étrangers primo-arrivants pour la période 2026-2030. Cet accord-cadre s’inscrit dans les dispositions de la loi du 18 décembre 2023 pour le plein emploi et la mise en œuvre de la circulaire conjointe du ministre d’État, ministre de l’Intérieur, et de la ministre chargée du Travail et de l’Emploi du 26 juin 2025 portant sur l’insertion professionnelle des étrangers, notamment dans les métiers en tension. Une expérimentation sur deux régions est en cours entre l’État, l’OFII et France Travail pour permettre l’inscription automatique des signataires du CIR à France Travail, l’objectif étant la généralisation de cette expérimentation à la fin de l’année 2026.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’engagement des acteurs économiques constitue à ce titre un enjeu clé pour favoriser le recrutement des étrangers primo-arrivants et leur insertion durable sur le marché du travail, tout en assurant une meilleure réponse aux besoins de recrutement des entreprises et de l’économie française. Il appartient également aux entreprises de mettre en œuvre le nouveau droit à la formation linguistique des salariés allophones créé dans le code du travail par l’article 23 de la loi CIAI.
 
@@ -1268,7 +1231,6 @@ Les crédits alloués à l’action 12 permettent ainsi de consolider :
 - les moyens mis à disposition des préfets de région pour l’intégration sociale et professionnelle des étrangers primo-arrivants, dont les BPI, en favorisant les partenariats mis en œuvre en complémentarité avec les formations linguistiques et civique prescrites par l’OFII dans le cadre du CIR et en recherchant les effets levier ;
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 53 -->
 
 - les moyens dédiés au niveau national pour mettre en œuvre des programmes et actions structurants : programme AGIR, déploiement des CTAI, et notamment les dispositifs favorisant la reconnaissance des acquis professionnels.
 
@@ -1295,7 +1257,6 @@ Le plan de traitement des foyers de travailleurs migrants s’appliquait en 1998
 Depuis 2025, la gestion de l’intégralité des crédits de l’action est déconcentrée aux préfets de région, afin de mieux prendre en compte la réalité des situations locales et de renforcer les synergies avec les autres dispositifs d’accompagnement.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### RESPONSABLE DU PROGRAMME, SERVICES ET OPÉRATEURS PARTICIPANT A CES ACTIONS
 
@@ -1329,7 +1290,6 @@ Le programme « Français à l’étranger et affaires consulaires » vise à fo
 Il s’appuie sur un réseau de 208 postes consulaires dans près de 140 pays, essentiellement tournés vers la communauté française résidant hors de France (près de 1,8 millions d’inscrits au registre mondial des Français établis hors de France), mais également vers les très nombreux Français de passage à l’étranger (plus de 10 millions par an) et les demandeurs de visas étrangers (plus de 3,5 millions par an).
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 55 -->
 
 CONTRIBUTION DU PROGRAMME À LA POLITIQUE FRANCAISE DE L’IMMIGRATION ET DE L’INTEGRATION Le programme 151 contribue à la politique de l’immigration et de l’intégration par l’intermédiaire d’une partie de ses dépenses au titre de l’action 3 « Instruction des demandes de visa ». A travers cette action, la sous-direction de la politique des visas (SDPV) de la DFAE participe à la définition et à la mise en œuvre de la politique en matière de délivrance des visas, conjointement avec le ministère de l’intérieur (MININT). Elle supervise le traitement des demandes et la délivrance des visas dans les 149 services des visas que compte le réseau consulaire.
 
@@ -1357,7 +1317,6 @@ Conformément au décret n° 2008-1176 du 13/11/2008 relatif aux compétences de
 - du ministère chargé de l’immigration pour les visas délivrés sur les passeports ordinaires ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - du ministère de l’Europe et des affaires étrangères pour les visas sur passeports officiels, les visas relatifs aux procédures internationales d’adoption et les visas de politique étrangère.
 
@@ -1392,7 +1351,6 @@ Depuis le 1er janvier 2025, l’ensemble des effectifs ainsi que la masse salari
 Cette action concerne le personnel mobilisé pour l’activité d’instruction et de délivrance des visas (instruction des dossiers par les postes consulaires, lutte contre la fraude, pilotage et suivi des prestataires de service extérieur, activité de directive et conseil aux postes, de gestion des recours et participation à l’élaboration des normes). Depuis la levée en France, le 1er août 2022, du dispositif de contrôle sanitaire aux frontières extérieures, la demande globale est repartie à la hausse, après une reprise de l’activité, déjà constatée fin 2021, même si elle était restée alors limitée et différenciée en fonction des situations sanitaires locales.
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 57 -->
 
 ### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
@@ -1421,7 +1379,6 @@ Le programme 216 « Conduite et pilotage des politiques de l’intérieur » por
 Ce programme porte, depuis l’exercice 2013, l’ensemble des effectifs de la direction générale des étrangers en France (DGEF) auparavant inscrits sur l’action n° 04 « Soutien » du programme 303 « Immigration et asile ».
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS Action 1 - État-major et services centraux
 
@@ -1448,7 +1405,6 @@ Par exception, conformément à la convention de répartition des charges commun
 L’action n° 08 « Immigration, asile et intégration » du programme 216 porte les effectifs participant à la mise en œuvre de la politique d’immigration et d’intégration et la masse salariale correspondante.
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 59 -->
 
 RESPONSABLE DU PROGRAMME, SERVICES ET OPÉRATEURS PARTICIPANT A CES ACTIONS Le responsable du programme est le secrétaire général du ministère de l’intérieur. SUIVI DES CRÉDITS LIES A L’ACCUEIL DES REFUGIES UKRAINIENS
 
@@ -1478,7 +1434,6 @@ Les élèves allophones bénéficient, pour une partie de leur emploi du temps, 
 L’accompagnement en UPE2A est limité dans la durée et doit correspondre aux besoins de l’élève : un an pour les élèves scolarisés antérieurement ou deux ans pour les élèves non scolarisés antérieurement. L’accompagnement linguistique peut se poursuivre au-delà de l’UPE2A.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les UPE2A et les modules français langue seconde (FLS) sont confiés à des enseignants formés à l’apprentissage du FLS qui ont la possibilité de passer une certification complémentaire dans ce domaine. Ces postes sont implantés dans des établissements et peuvent être des postes itinérants.
 
@@ -1511,7 +1466,6 @@ NSA : non scolarisés antérieurement *Hors Bouches du Rhône dont les données,
 Les nouvelles modalités d’enquête pour l’année 2016 - 2017 ont permis de distinguer le mode d’accompagnement (UPE2A = 12h/semaine minimum ; module de suivi = moins de 12h/semaine). En raison de la crise sanitaire, l’enquête 2019-2020 n’a pas pu être menée.
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 61 -->
 
 ### PROGRAMME P141 – Enseignement scolaire public du second degré
 
@@ -1545,7 +1499,6 @@ Dans le cas où la dispersion des élèves ne leur permet pas de bénéficier du
 Certains nouveaux arrivants, âgés de 16 à 18 ans, peuvent être accueillis dans le cadre de la mission de lutte contre le décrochage scolaire (MLDS) dans des dispositifs spécifiques visant l’apprentissage du français langue seconde et un parcours de pré-insertion professionnelle. En 2023-2024, 50 038 élèves allophones nouvellement arrivés relevant d’un besoin pédagogique d’enseignement en français langue seconde étaient scolarisés en France dans le second degré, soit une augmentation de plus de 3 % par rapport à l’année précédente.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p062-t153 pages=62 -->
 - **Titre** : Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le second degré au cours des six dernières années :
@@ -1586,7 +1539,6 @@ Le programme 230 « Vie de l’élève » regroupe l’ensemble des moyens affec
 Les actions du programme visent notamment à faire respecter l’école, promouvoir la santé des élèves, améliorer le climat scolaire et favoriser l’apprentissage de la responsabilité et de la citoyenneté.
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 63 -->
 
 Les crédits du programme 230 contribuant à la politique transversale concernent le financement (avec le ministère de l’intérieur – programme 104 « Intégration et accès la nationalité française ») du dispositif interministériel « Ouvrir l’école aux parents pour la réussite des enfants » (OEPRE). Le public visé est celui des parents étrangers allophones primo-arrivants.
 
@@ -1621,7 +1573,6 @@ Le programme est structuré en neuf actions. Les trois premières déclinent l�
 Précisions méthodologiques : Pour estimer la contribution financière du programme à la politique française de l’immigration et de l’intégration, on applique la proportion d’étudiants internationaux inscrits dans les opérateurs du programme à l’assiette globale des crédits du programme. Toutefois, comme les établissements privés d’enseignement supérieur dont le financement est isolé sur l’action 04 du programme n’entrent pas dans la catégorie des opérateurs du P150, leurs effectifs étudiants et les crédits de l’action 04 associés ne sont pas pris en compte dans le calcul.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Pour surmonter le problème posé par le décalage entre l’année universitaire et l’année civile, et pour pallier l’absence de données sur les effectifs touchant l’année du PLF, les solutions suivantes ont été retenues :
 
@@ -1638,7 +1589,6 @@ Depuis 2018, la stratégie « Bienvenue en France » a redéfini la projection e
 Parallèlement, se développe une demande des pays qui souhaitent accueillir sur place des établissements français ou créer des établissements d’enseignement supérieur en étroite coopération avec la France. Les stratégies de coopération des universités françaises ou des grandes écoles lorsqu’il s’agit de développement de formations à l’étranger, notamment via des campus délocalisés ou des universités franco-étrangères (« franco-x ») concourent également à la formation d’étudiants d’excellent niveau dont certains seront plus particulièrement enclins à achever leurs études en France et éventuellement à y travailler.
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 65 -->
 
 #### Les développements ci-après reflètent les tendances majeures de ces dernières années et se basent sur les derniers chiffres disponibles (2025-2026) :
 
@@ -1657,7 +1607,6 @@ Les étudiants en mobilité internationale à l’université, tous continents c
 Le responsable du programme est le Directeur général de l’Enseignement supérieur et de l’insertion professionnelle (DGESIP).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Au sein du MESRE, la Délégation aux affaires européennes et internationales (DAEI) est chargée de la définition et de la mise en œuvre de la politique européenne et internationale de la DGESIP et de la DGRI.
 
@@ -1686,7 +1635,6 @@ Les crédits inscrits sur l’action « Cour nationale du droit d’asile » cor
 Les évolutions des enveloppes dédiées à la CNDA sont conditionnées dans une majeure partie aux dépenses exceptionnelles des travaux de relogement, en 2026, de la CNDA et du tribunal administratif de Montreuil sur l’ancien site de l’AFPA. Les CP suivent ainsi une trajectoire décroissante — de 104,9 M€ en 2025 à 85,0 M€ en 2026 puis 73,9 M€ en 2027 — qui traduit l’achèvement progressif de l’échéancier de paiement de cette opération, le déménagement étant intervenu le 1er septembre 2026. A l’inverse, les AE progressent sur la période (59,3 M€ en
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 67 -->
 
 2025, 72,7 M€ en 2026, 73,7 M€ en 2027), la Cour engageant ses moyens de fonctionnement courant en année pleine à mesure que l’opération de relogement se stabilise.
 
@@ -1719,7 +1667,6 @@ Les décisions sont rendues sans audience (ordonnances) :
 - Soit en application des dispositions des 1° au 4° de l’article R. 532-3 du CESEDA, en cas de désistement, d’incompétence de la Cour, de non-lieu, d’irrecevabilité manifeste non susceptible d’être couverte en cours d’instance ou de recours non régularisé à l’expiration du délai imparti ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Soit en application du 5° de l’article R. 532-3 du CESEDA, lorsque le recours ne présente « aucun élément sérieux susceptible de remettre en cause la décision de l’Office français de protection des réfugiés et des apatrides », mais avec la possibilité pour le requérant de prendre connaissance des pièces du dossier, et après examen de ce dernier par un rapporteur.
 
@@ -1749,7 +1696,6 @@ Dans ce contexte, et compte tenu de la réforme territoriale de la Cour qui a n�
 La politique d’accès au droit et à la justice bénéficie aux usagers de nationalité française, comme aux ressortissants d’un État membre de l’Union européenne (UE) ou aux ressortissants d’un État tiers à l’UE, qu’ils soient demandeurs d’information, de diagnostic juridique ou d’aide aux démarches dans un domaine de la vie quotidienne (droit du travail, du logement, de la consommation, de la famille, etc.) ou qu’ils soient concernés par une action en justice ou par le règlement d’un contentieux. Composante essentielle de cette politique, l’aide juridictionnelle, par l’appui et le soutien qu’elle offre aux personnes étrangères dans la défense de leurs droits, apporte une contribution directe à la politique de l’immigration et de l’intégration.
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 69 -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE FRANÇAISE DE L’IMMIGRATION ET DE L’INTÉGRATION
 
@@ -1774,7 +1720,6 @@ En application de la directive 2003/8/CE du Conseil de l’Union européenne du 
 - Aide juridictionnelle accordée en matière pénale : En matière pénale, l’aide peut être accordée sans condition de résidence habituelle à l’étranger témoin assisté, mis en examen, prévenu, accusé, condamné ou partie civile ou lorsqu’il fait l’objet de la procédure de comparution sur reconnaissance préalable de culpabilité.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Aide juridictionnelle accordée en matière de contentieux relatif aux conditions d’entrée et de séjour : L’aide juridictionnelle est accordée sans condition de résidence habituelle aux personnes faisant l’objet de l’une des procédures prévues aux articles L. 222-1 à L. 222-6, L. 312-2, L. 511-1, L. 511-3-1, L. 512-1 à L. 512-4, L. 522-1, L. 522-2, L. 552-1 à L. 552-10 et L. 742-4 du code de l’entrée et du séjour des étrangers et du droit d’asile, ou lorsqu’il est fait appel des décisions mentionnées aux articles L. 512-1 à L. 512-4 du même code.
 
@@ -1805,7 +1750,6 @@ Précisions : Pour l’action 01, à partir de données fournies par l’UNCA (u
 Pour l’action 02, les dépenses correspondent au coût, au prorata des personnes accueillies dans les point-justice en matière de droit des étrangers, selon les données fournies par les conseils départementaux de l’accès au droit et les conseils de l’accès au droit.
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 71 -->
 
 #### RESPONSABLE DU PROGRAMME, SERVICES ET OPÉRATEURS PARTICIPANT A CES ACTIONS
 
@@ -1838,7 +1782,6 @@ Depuis le 1er janvier 2020, le programme 354 regroupe :
 - d’une part, les crédits de masse salariale et les emplois du réseau des préfectures et des sous-préfectures (y compris les membres du corps préfectoral en affectation territoriale), les personnels affectés au sein des SGAR (y compris les emplois DATE), les emplois des secrétariats généraux communs départementaux
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au projet de loi de finances : Document de politique transversale -->
 
 (SGCD) ainsi que les emplois des directeurs des directions départementales interministérielles et les crédits afférents,
 
@@ -1867,7 +1810,6 @@ La direction des étrangers en France du ministère de l’intérieur et des out
 Dans un contexte migratoire en tension, les services des préfectures en charge des ressortissants étrangers ont fait l’objet de plusieurs plans de renfort en personnel depuis 2017. La mise en place de services de l’immigration et de l’intégration (SII), au sein des préfectures les plus confrontées aux flux migratoires, a marqué le renforcement de la professionnalisation des personnels des préfectures dans le domaine du droit des étrangers. À la suite des annonces ministérielles de 2025 et 2026, plusieurs plans de renfort ont été mis en œuvre au sein des services étrangers. Le plus récent, le plan de lutte contre les ruptures de droits, a été lancé en mars 2026 afin de renforcer le traitement des demandes de renouvellement des titres de séjour.
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 73 -->
 
 ### PROGRAMME P176 – Police nationale
 
@@ -1900,7 +1842,6 @@ Programme « Police nationale » (176) action 06 La valorisation financière de 
 Le directeur général de la police nationale, responsable du programme 176 sous l’autorité du ministre de l’intérieur, met en œuvre, parmi ses actions prioritaires, la lutte contre l’immigration illégale et les trafics de migrants. Les actions menées dans ce domaine relèvent principalement de la police aux frontières (PAF) hors Paris et la petite couronne mais également de la sécurité publique, de la police judiciaire (via notamment les groupes d’intervention régionaux et l’office central pour la répression de la traite des êtres humains), des compagnies républicaines de sécurité et de la préfecture de police de Paris. Ces actions sont coordonnées par la direction nationale de la police aux frontières (DNPAF) au moyen de l’état-major, de la sous-direction de la rétention, de l’éloignement et des procédures, de la sous-direction du soutien et du pilotage territorial, du groupement aérien et maritime de la police nationale (GAM-PN), de la sous-direction des frontières et de l’office de lutte contre le trafic illicite de migrants (OLTIM).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Ces services procèdent à l’interpellation des personnes en situation irrégulière sur le territoire national et, s’agissant plus précisément de ceux de la PAF, exécutent les mesures d’éloignement, notamment par l’organisation matérielle des reconduites aux frontières.
 
@@ -1917,7 +1858,6 @@ Par ailleurs, les actions de lutte contre l’immigration irrégulière menées 
 La décision « ADDE » du Conseil d’État du 2 février 2024, faisant suite à la réponse à la question préjudicielle ayant donné lieu à l’arrêt de la CJUE du 21 septembre 2023, impose aux services en charge de la lutte contre l’immigration irrégulière d’adapter les procédures diligentées aux frontières intérieures. Ainsi, alors que, jusqu’à présent les ressortissants de pays tiers (RPT) majeurs se présentant sur une frontière intérieure et ne réunissant pas les conditions pour entrer sur le territoire national faisaient l’objet d’un simple refus d’entrée conduisant à leur maintien sur le territoire de l’État-membre de provenance, il est désormais nécessaire, pour chacun d’entre eux, de mettre en œuvre une procédure de vérification d’identité conformément aux dispositions de l’article 78-3 du Code de procédure pénale (CPP) pour une durée maximale de 4 heures ou une mesure de retenue pour vérification du droit au séjour, en application de l’article L 813-2 du Code de l’entrée et du séjour des étrangers et du droit d’asile (CESEDA), pour une durée maximale de 24 heures, le temps que les autorités de l’État membre (EM) de provenance rendent leur décision pour chaque demande de réadmission. Le déploiement du système européen Entry/Exit System (EES), engagé en France à compter du 12 octobre 2025, renforce la dématérialisation et la fiabilisation du contrôle des entrées et sorties des ressortissants de pays tiers aux frontières extérieures de l’espace Schengen. L’action de la Police nationale contribue également à l’exécution des mesures d’éloignement. En 2025, 23 549 éloignements d’étrangers en situation irrégulière ont été mis en œuvre, dont 14 133 éloignements forcés. La DNPAF assure notamment la coordination opérationnelle des éloignements et l’organisation des escortes et reconduites, en lien avec les services territoriaux et les autorités compétentes.
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 75 -->
 
 #### 2) L’efficacité de l’action de la PAF trouve son origine dans :
 
@@ -1938,7 +1878,6 @@ Par ailleurs, l’Office de lutte contre le trafic illicite de migrants (OLTIM) 
 - la déclinaison de la politique prioritaire gouvernementale « force frontière » : Un état-major opérationnel des frontières (EMOF), composé de représentants des divers services impliqués, a été créé le 1er janvier 2024 à la DNPAF afin d’assurer la coordination opérationnelle de la « force frontière » au niveau national. Cette coordination implique d’une part, une analyse du risque quotidienne afin de détecter les secteurs de la frontière qui méritent une mobilisation particulière et d’autre part, la force frontières d’intervention rapide (FFIR), dispositif de projection de renforts nationaux ou zonaux (moyens humains et matériels), visant à augmenter les capacités de réaction des préfets frontaliers concernés. L’organisation, le fonctionnement et l’évaluation de la force frontière font l’objet d’un protocole interministériel spécifique élaboré sous l’égide de la DGEF.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - la densification de l’emploi des moyens aériens : Les moyens aériens de la police nationale, coordonnés par la DNPAF, continuent d’être principalement engagés dans les missions de surveillance et de contrôle des frontières, notamment dans le cadre de la lutte contre l’immigration irrégulière sur la façade maritime Nord et de la surveillance des 210 km de littoral concernés par les traversées de la Manche. La DNPAF est désormais chargée de la définition des doctrines et du respect de la réglementation encadrant l’emploi des moyens aériens et maritimes de la police nationale et assure la coordination de ces moyens ; la montée en puissance du Groupement aérien et maritime de la Police nationale (GAM-PN) accompagne cette nouvelle organisation.
 
@@ -1955,7 +1894,6 @@ En 2025, 22 427 migrants ont été empêchés de rejoindre les côtes britanniqu
 1) Une action complémentaire des services de police : Grâce à son maillage territorial très dense, la sécurité publique joue un rôle essentiel dans le contrôle des flux de déplacement de personnes, quel que soit le vecteur utilisé : routier, ferroviaire mais aussi maritime et aérien puisqu’elle est compétente dans 15 aéroports et 32 ports.
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 77 -->
 
 La sécurité publique est un partenaire majeur de la police aux frontières dans la lutte contre l’immigration illégale. Ce partenariat se décline notamment sous les volets d’interpellation des étrangers en situation irrégulière (ESI), de la prise en charge des escortes d’éloignement, de la prise en compte de la spécificité des mineurs non-accompagnés (MNA), ainsi que de la mise en place de contrôles coordonnés en lien avec la DCCRS et la DNPAF.
 
@@ -1968,7 +1906,6 @@ Les mesures administratives prises à l’encontre des individus interpellés mo
 Pour répondre au défi des transferts de retenus de longue distance, la direction nationale de la sécurité publique a mis en place avec succès un schéma national basé sur la mutualisation des moyens et la désignation de zones de relais permettant de réduire les temps de trajets des équipages en charge de ces missions à la durée maximum d’une vacation.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P152 – Gendarmerie nationale
 
@@ -2000,7 +1937,6 @@ Les crédits dédiés à la politique transversale par le programme 152 correspo
 - L’activité consacrée au suivi et à l’escorte des étrangers incarcérés, placés en rétention ou assignés administrativement à résidence nécessitant l’intervention de la gendarmerie nationale selon les modalités décrites par le code de l’entrée et du séjour des étrangers et du droit d’asile (CESEDA) ;
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 79 -->
 
 - Les activités de contrôle des personnes aux frontières par des renforts octroyés au profit de la DGPN ou DGDDI aux frontières intérieures mais également dans certains outre-mer où la gendarmerie est en charge d’une telle mission. Plus largement, elle assure en parallèle une mission générale de surveillance aux frontières comme prévu par la réglementation européenne et notamment le code frontière Schengen.
 
@@ -2041,7 +1977,6 @@ Ainsi, on dénombre pour 2025 une nouvelle augmentation de l’activité, gendar
 - La mise en œuvre des accords de Sandhurst : compétente sur 62 % de la façade littorale dans le Nord de la France, la gendarmerie a mis en place un dispositif national innovant parmi les forces contributrices sur la thématique LIC. Ainsi, la gendarmerie mobilise quotidiennement des centaines de réservistes opérationnels pour endiguer les départs de « small boats » en Manche-Mer du Nord. En 2025, la Gendarmerie Nationale a mobilisé progressivement 461 réservistes/jour jusqu’à 493 réservistes/jour dès avril 2025 pour cette seule mission de lutte contre l’immigration irrégulière.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Emploi des EGM et réservistes : dans le cadre de la force frontières, mobilisée en particulier dans les départements des Hautes-Alpes (05) et Alpes-Maritimes (06), la gendarmerie a maintenu le dispositif de surveillance de la frontière par des réservistes pour renforcer l’imperméabilité de la frontière.
 
@@ -2072,7 +2007,6 @@ Afin d’étendre son réseau de spécialistes, la gendarmerie nationale a mis e
 - Sur la thématique de l’immigration irrégulière : depuis 2021, la formation de formateurs relais en immigration irrégulière (FRIIR) est dispensée par la gendarmerie nationale. Ces formateurs ont vocation à former des enquêteurs en immigration irrégulière (EIIR) qui constituent le niveau local de « sachants ». La gendarmerie dispose ainsi de 1 793 EIIR au 31/12/2025 dont 249 formés en 2025. L’objectif est ainsi de densifier le maillage territorial des militaires formés au contrôle des étrangers quelle que soit leur situation administrative. Afin de les accompagner dans cette mission, la gendarmerie s’est également dotée d’une application de gestion et d’aide au traitement des étrangers (@Gate) à destination des primo-intervenants, inédite au sein des forces de sécurité intérieure françaises.
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 81 -->
 
 De nouveaux outils sont également mis à la disposition des gendarmes pour améliorer leur efficacité dans la lutte contre l’immigration irrégulière avec :
 
@@ -2091,7 +2025,6 @@ Par ailleurs, la dématérialisation des formalités d’introduction de la main
 Dans son champ de compétence élargi à la fraude sociale et aux formes graves d’exploitation par le travail, l’OCLTI est également concerné par des situations dans lesquelles les victimes peuvent être des travailleurs que leur situation irrégulière rend particulièrement vulnérables, et qui sont exposés à des infractions allant de conditions de travail ou d’hébergement contraires à la dignité humaine jusqu’à la réduction en esclavage, en passant par le travail forcé. Le renforcement de la vigilance des services de contrôles sur cette thématique, le partenariat renforcé avec les associations d’aide aux victimes et la mise en œuvre des dispositions favorables du CESEDA à l’égard des victimes de TEH ont permis des progrès significatifs dans ce domaine et le jugement d’affaires emblématiques.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### RESPONSABLE DU PROGRAMME, SERVICES ET OPÉRATEURS PARTICIPANT A CES ACTIONS
 
@@ -2124,7 +2057,6 @@ Les montants indiqués dans le tableau ci-dessus regroupent le financement des t
 - la prise en charge des « soins urgents » prévue à l’article L. 254-1 du code de l’action sociale et des familles, dispensés aux personnes en situation irrégulière ne pouvant bénéficier de l’AME notamment parce qu’elles ne remplissent pas la condition de résidence en France ;
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 83 -->
 
 - les dispositifs dits d’« AME humanitaire », couvrant certains soins en France de Français expatriés et d’étrangers en court séjour, les médicaments et certains frais d’hospitalisation des étrangers placés en rétention, ainsi que les médicaments et soins infirmiers des gardés à vue.
 
@@ -2157,7 +2089,6 @@ Concernant les autres dispositifs :
 - les autres acteurs sont les établissements et les professionnels de santé.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P147 – Politique de la ville
 
@@ -2194,7 +2125,6 @@ La contribution du programme 147 de la mission « Cohésion des territoires » s
 Une partie des moyens de la politique de la ville contribue de manière indirecte à la politique d’intégration. En effet, les actions territorialisées dans les contrats de ville participent à la lutte contre les discriminations et facilitent l’accès aux droits des populations étrangères ou immigrées. Ces actions sont conduites, pour une partie d’entre elles, en partenariat avec des associations.
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 85 -->
 
 Les actions en faveur de l’accès à l’éducation, à la réussite scolaire, à l’insertion par l’économie, comme celles participant au développement culturel et au renforcement du lien social, contribuent à l’intégration sociale et économique de la population des QPV, et donc des populations étrangères résidant dans ces quartiers.
 
@@ -2215,7 +2145,6 @@ Depuis le 1er janvier 2020, la Direction générale des collectivités locales (
 Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction des territoires concernés, sur les préfets délégués pour l’égalité des chances, les sous-préfets chargés de la politique de la ville et les sous-préfets d’arrondissement, sur les services de l’État concernés et sur les 291 délégués du préfet. Les préfets, représentants de l’État, sont également les délégués territoriaux de l’ANCT.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables
 
@@ -2247,7 +2176,6 @@ Du fait de leur parcours d’exil et de la grande vulnérabilité de certains, l
 Le programme 177 porte également le co-financement du programme AGIR (accompagnement global et individualisé des réfugiés), co-porté par la Direction générale des étrangers en France (DGEF), la Délégation générale à l’emploi et à la formation professionnelle (DGEFP), l’Office français de l’immigration et de l’intégration (OFII) et la Dihal, à hauteur de 3 millions d’euros en 2025.
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 87 -->
 
 #### 2. L’encouragement des initiatives citoyennes pour l’accueil et l’hébergement des réfugiés
 
@@ -2276,7 +2204,6 @@ RESPONSABLE DU PROGRAMME, SERVICES ET OPÉRATEURS PARTICIPANT A CES ACTIONS Part
 - les services des préfectures
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Opérateurs concernés :
 
@@ -2289,7 +2216,6 @@ Dès le début de la guerre en Ukraine, le Gouvernement s’est organisé pour a
 En 2026, l’extinction progressive des dispositifs exceptionnels se poursuit, au profit d’une pleine intégration dans le droit commun. Une enveloppe de 10 M€ a ainsi été répartie et déléguée aux services déconcentrés, afin d’assurer la continuité de l’accompagnement vers le logement à destination des publics les plus fragiles. Cette dynamique s’inscrit en effet dans un cadre de vigilance renforcée, près de la moitié des publics encore accompagnés fin 2025 relevant de catégories de populations présentant au moins un facteur de vulnérabilités (mineurs, personnes seules avec enfant, âgées de plus de 65 ans ou en situation de handicap).
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 89 -->
 
 ### PROGRAMME P155 – Soutien des ministères sociaux
 
@@ -2324,7 +2250,6 @@ Au sein des directions régionales de l’économie de l’emploi du travail et 
 Les crédits de rémunération des personnels concourant à la politique transversale sont inscrits sur l’action 21 « Personnels mettant en œuvre les politiques sociales et de la santé » du programme 155.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au projet de loi de finances : Document de politique transversale -->
 
 CONTRIBUTION DU PROGRAMME À LA POLITIQUE FRANCAISE DE L’IMMIGRATION ET DE L’INTEGRATION Exécution 2025 : la contribution du programme 155 s’élève à 13,3 M€ en crédits de Titre 2, crédits CAS pensions compris et est établie sur la base des effectifs mobilisés (équivalents temps plein travaillés - ETPT), conformément aux résultats de l’enquête activité « Enquête sur les Affectations Opérationnelles » (EAO) de 2025. Ces effectifs ont été valorisés en crédits de Titre 2 au regard des coûts moyens par ETPT constatés dans les services.
 
@@ -2355,7 +2280,6 @@ L’action 17 du programme 304 « Protection et accompagnement des enfants, des 
 L’action 18 du programme 304 « Aide à la vie familiale et sociale » des anciens migrants dans leur pays d’origine (AVFS) porte le financement de l’AVFS. Les crédits dédiés à l’AVFS sont versés à la Caisse centrale de la mutualité sociale agricole (CCMSA) qui assure depuis 2021 la gestion de cette aide pour le compte de l’État.
 
 <!-- p. 91 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 91 -->
 
 <!-- tableau id=p091-t141 pages=91 -->
 - **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE DE L’IMMIGRATION ET DE L’INTEGRATION
@@ -2397,7 +2321,6 @@ La dotation attribuée à chaque conseil départemental est calculée à partir 
 Depuis 2019, le barème retenu est de 6 000 € par jeunes reconnus MNA supplémentaires pris en charge dans chaque département dans le cadre de « l’ASE » au 31/12/N-1 par rapport au 31/12/N-2 et pour 75 % des jeunes concernés.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### 3. L’Aide à la vie familiale et sociale des anciens migrants dans leur pays d’origine (AVFS)
 

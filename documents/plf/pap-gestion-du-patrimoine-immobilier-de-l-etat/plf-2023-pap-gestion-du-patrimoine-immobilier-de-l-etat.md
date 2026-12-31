@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -97,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Gestion du patrimoine immobilier de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l'État Mission Présentation du compte PLF 2023 -->
 
 ## Présentation du compte
 
@@ -146,7 +144,6 @@ Le compte retrace :
 - le produit des redevances domaniales ou des loyers perçus par l’État, provenant des concessions ou autorisations de toute nature de la compétence du représentant du ministre chargé du budget dans le département, des concessions de logement dont l’État est propriétaire ou locataire et des locations d’immeubles de son domaine privé, ainsi que les redevances et les loyers du domaine public et privé dont le ministre des armées est le gestionnaire.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Gestion du patrimoine immobilier de l'État Présentation du compte Mission 9 -->
 
 2° en dépenses :
 
@@ -161,7 +158,6 @@ Le compte retrace :
 - jusqu’au 31 décembre 2025, des dépenses d’investissement ou d’entretien du propriétaire réalisées par l’État sur les infrastructures opérationnelles de la défense nationale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l'État Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -194,7 +190,6 @@ Le compte d’affectation spéciale « Gestion du patrimoine immobilier de l’
 L’effort observé depuis plusieurs années doit cependant être maintenu et approfondi en s’appuyant notamment sur les opérations structurantes : les nouveaux projets immobiliers, ainsi que les prises à bail, doivent s’inscrire dans le cadre de cette réduction du ratio de surface, particulièrement dans les zones considérées comme tendues.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Gestion du patrimoine immobilier de l'État Mission 11 -->
 
 L’objectif est également particulièrement suivi dans le cadre de l’élaboration des schémas pluriannuels de stratégie immobilière (SPSI) des administrations centrales et des opérateurs, et des schémas directeurs immobiliers régionaux (SDIR), qui doivent décloisonner la gestion immobilière de l’État, en vue de mutualiser l’ensemble des opportunités.
 
@@ -239,7 +234,6 @@ L’indicateur fondé sur la surface utile brute est récent et mis en œuvre po
 A compter de 2023, l’indicateur est en baisse reflétant ainsi la politique de densification et d’optimisation des surfaces de la politique immobilière de l’État.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l'État Mission Équilibre du compte et évaluation des recettes PLF 2023 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -262,7 +256,6 @@ A compter de 2023, l’indicateur est en baisse reflétant ainsi la politique de
 (+ : excédent ; - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Équilibre du compte et évaluation des recettes Gestion du patrimoine immobilier de l'État Mission 13 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -293,7 +286,6 @@ Ce dernier insère un nouvel article R3211-32-7 au code général de la proprié
 Ce dispositif vise à éviter les usages s’écartant de l’esprit de la loi du 18 janvier 2013, et consiste pour l’État à ne pas subventionner disproportionnellement la construction de logements sociaux.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l'État Mission Équilibre du compte et évaluation des recettes PLF 2023 -->
 
 Au 31 décembre 2021, cinq biens ont été cédés à l’euro symbolique au cours de l’année. Ces ventes relèvent des dispositions spécifiques relatives aux terrains militaires pour un prix de cession fixe de 1 € et donc une remise sur la valeur vénale correspondante à 100 %. Sur ces cinq cessions, une vente à Drachenbronn-Birlenbach a été réalisée en application de l’article 39 de la loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015, les autres ayant été réalisées en application de l’article 67 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009. L’effort consenti par l’État, pour l’année 2021, est supérieur à 11 M€.
 
@@ -302,7 +294,6 @@ Le coût cumulé total depuis la mise en place du dispositif en 2009 s’élève
 S’agissant des redevances domaniales, la loi de finances pour 2022 prévoyait 90 M€ de produits rattachés au CAS immobilier. La prévision pour 2023 est présentée à la hausse (110 M€), dans la continuité de la politique dynamisation des redevances domaniales de l’État.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Gestion du patrimoine immobilier de l'État Mission 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -326,7 +317,6 @@ S’agissant des redevances domaniales, la loi de finances pour 2022 prévoyait 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion du patrimoine immobilier de l'État Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -375,7 +365,6 @@ S’agissant des redevances domaniales, la loi de finances pour 2022 prévoyait 
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -392,7 +381,6 @@ Aucune programmation de crédits n’est envisagée pour 2023.
 Il n’est donc pas retenu d’indicateur de performance pour ce programme.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Contribution des cessions immobilières au désendettement de l'État Présentation des crédits et des dépenses fiscales Programme n° 721 19 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -426,7 +414,6 @@ Il n’est donc pas retenu d’indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -453,7 +440,6 @@ En l’absence de programmation de crédits pour 2023, il n’y a pas de CP dema
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -484,7 +470,6 @@ S’agissant en particulier de l’entretien à la charge du propriétaire qui �
 La charte de gestion du CAS « Gestion du patrimoine immobilier de l’État » recense, de façon claire et lisible, les règles de gestion et le rôle de chaque intervenant. Une équipe dédiée de la direction de l’immobilier de l’État est en contact régulier avec les responsables de BOP dans une logique interministérielle de dialogue de gestion et dans le cadre de la procédure budgétaire classique.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Opérations immobilières et entretien des bâtiments de l'État Présentation stratégique Programme n° 723 23 -->
 
 ##### Objectifs du programme 723
 
@@ -497,7 +482,6 @@ Les objectifs du programme 723 visent à rendre compte pour partie de la perform
 ##### INDICATEUR 1.1 : Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -536,7 +520,6 @@ Valeur nette comptable bureaux remis au Domaine depuis 36 mois x     100
 Valeur nette comptable bureaux remis au Domaine au 31/12/N
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Opérations immobilières et entretien des bâtiments de l'État Objectifs et indicateurs de performance Programme n° 723 25 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -561,7 +544,6 @@ Cet aspect appelle les précisions suivantes :
 De façon plus globale, l’herméneutique de l’indicateur implique de le recontextualiser : les immeubles de bureau les plus aisément réemployables ont été cédés ou réutilisés à d’autres fins, et la valeur des biens plus difficilement réemployables est en tendance haussière. Dès lors, les prévisions d’évolution de l’indicateur demeurent relativement prudentes.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -602,7 +584,6 @@ De façon plus globale, l’herméneutique de l’indicateur implique de le reco
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Opérations immobilières et entretien des bâtiments de l'État Présentation des crédits et des dépenses fiscales Programme n° 723 27 -->
 
 <!-- tableau id=p027-t226 pages=27 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -649,7 +630,6 @@ De façon plus globale, l’herméneutique de l’indicateur implique de le reco
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -688,7 +668,6 @@ La décomposition par action permet de ventiler l’utilisation des crédits du 
 A date, il n’a pas été acté d’évolution du périmètre du programme 723.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 29 -->
 
 ### Dépenses pluriannuelles
 
@@ -728,7 +707,6 @@ Le solde prévisionnel des engagements non couverts par des paiements au 31 dé
 L’évaluation des restes à payer 2022 est réalisée sur la base des restes à payer 2021 des BOP ministériels et régionaux au titre de leurs projets immobiliers et de leurs dépenses d’entretien du propriétaire.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLF 2023 -->
 
 Les rythmes d’apurement des restes à payer sont différents selon que les dépenses sont réalisées au niveau ministériel ou déconcentré, et qu’elles concernent des opérations structurantes et de cessions ou des opérations d’entretien immobilier à la charge du propriétaire. Des clés d’écoulement des crédits de paiement ont été établies à titre indicatif à partir des données statistiques des années précédentes.
 
@@ -737,7 +715,6 @@ Sur cette base et compte tenu des prévisions de consommation en AE et en CP sur
 La prévision de dépenses 2023 du programme n° 723 s’élève à 340 M€ en CP, dont 170 M€ au titre des opérations structurantes et 170 M€ pour les dépenses d’entretien du propriétaire. La consommation en 2023 de CP se rapportant aux AE antérieures à 2023 est estimée à 170 M€. La consommation en 2023 de CP se rapportant aux AE nouvelles en 2023 s’élèverait à 170 M€, soit 35,42 % du total des AE.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 31 -->
 
 ### Justification par action
 
@@ -775,7 +752,6 @@ Les projets immobiliers étant financés en tout ou partie par les produits de c
 Les principales opérations à financer en AE sur l’action 11 en 2023 sont notamment : le projet Quai d’Orsay XXI du ministère de l’Europe et des affaires étrangères et le projet de Saint-Mandé mené par le ministère de la transition écologique.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p032-t156 pages=32 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -808,7 +784,6 @@ Elles concernent principalement :
 Les dépenses d’opérations financières représentent plus marginalement 1,8 % des dépenses de l’action 11. Elles concerneront des dotations en fonds propres au profit d’établissements publics nationaux (EPN) sous tutelle des BOP ministériels.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 33 -->
 
 #### ACTION (3,3 %)
 
@@ -852,7 +827,6 @@ Les audits, expertises et diagnostics peuvent être financés sur le programme d
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLF 2023 -->
 
 Les dépenses liées à l’action n° 12, qui concernent des contrats de prestations intellectuelles ou de service, relèvent très majoritairement des dépenses de fonctionnement (93,8 %) en raison de la part prépondérante des contrôles réglementaires. Ces contrôles peuvent porter sur l’électricité, la protection incendie, les installations de froid, les appareils de levage et élévateurs, les portes et portails, la qualité de l’air, de l’eau, le bruit, etc.
 
@@ -900,7 +874,6 @@ Les crédits de l’action n° 13 correspondent très majoritairement à des d�
 En effet, la maintenance préventive à la charge du propriétaire relève par nature des charges de fonctionnement : contrats de maintenance des appareils de levage, des installations de chauffage ou de climatisation, etc.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Opérations immobilières et entretien des bâtiments de l'État Justification au premier euro Programme n° 723 35 -->
 
 Quant à la maintenance corrective, elle peut aussi bien relever du titre 3 (travaux de peinture, de réparation ou de sécurisation par exemple) que du titre 5 (remplacement à fonction identique des équipements et matériels déficients de plomberie, chaufferie par exemple), mais en pratique 75 % de ces dépenses sont imputées sur le titre 3.
 
@@ -942,7 +915,6 @@ Pour l’année 2023, 21,5 % de l’enveloppe totale du programme seront consac
 Les dépenses programmées à l’action n° 14 correspondent aux travaux significatifs réalisés sur le bâti et les équipements qui ont pour but de restaurer le potentiel de services de ces derniers, mais pas d’augmenter le potentiel initial contrairement aux opérations structurantes portées par l’action 11.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 Justification au premier euro PLF 2023 -->
 
 Il s’agit, en pratique, de remédier à des situations de vétusté et d’obsolescence technique par :
 

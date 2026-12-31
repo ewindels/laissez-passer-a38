@@ -95,7 +95,6 @@ a) Des dépenses conformes à la prévision
 Les dépenses ont été supérieures de 38 M€ à la prévision (soit moins de 0,1 % des crédits prévus en LFI). C’est, par rapport aux exercices 2009 et 2010, caractérisés par des moindres dépenses importantes, un changement notable. Celui-ci traduit une amélioration de la prévision des départs en retraite qui, lors des exercices précédents, avait été rendue difficile par des modifications de comportement constatés chez les agents de la fonction publique : en 2011, les entrées de pensionnés civils dans le dispositif « pensions » (69 500 personnes), payés sur le programme 741, ont ainsi été conformes à la prévision (69 215). Néanmoins, des marges de progrès existent encore, particulièrement pour les prévisions relatives aux pensionnés militaires.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 En outre, l’impact de la réforme du 9 novembre 2010, portant réforme des retraites, sur le comportement des agents, demeure encore difficile à mesurer précisément.
 
@@ -108,7 +107,6 @@ La surévaluation des recettes n’est pas un phénomène nouveau. Il renvoie à
 [^1]: 1 Le versement de contributions exceptionnelles au CAS pensions ne correspond en effet pas aux actions des programmes d’origine de ces transferts (cf. analyses de l’exécution du budget de l’Etat relatives à la Mission Régimes sociaux et de retraite).
 
 <!-- p. 9 -->
-<!-- entete-page: CAS PENSIONS 9 -->
 
 ### 3 - La nécessaire reconstitution du « fonds de roulement » du CAS
 
@@ -123,7 +121,6 @@ Parallèlement, il importe que le projet de décret, en préparation depuis main
 Le service des retraites de l’Etat a engagé plusieurs chantiers visant à améliorer la connaissance du coût de liquidation d’une pension de retraite. Cette démarche se heurte pour le moment à l’absence de prise en compte véritable du coût correspondant à l’intervention des ministères employeurs qui préparent la liquidation en prévision du départ en retraite de leur agent. L’estimation de cette intervention en amont est aujourd’hui frappée d’une grande incertitude. Il n’existe donc pas pour le moment d’estimation fiable du coût complet de la fonction « pensions ». D’autre part, les coûts calculés ne permettent pas de comparaison avec les autres régimes de retraite. Ces chantiers doivent donc être poursuivis.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Il paraît également souhaitable, compte tenu des moindres recettes récurrentes enregistrées par le CAS, d’introduire un indicateur supplémentaire relatif à la prévision de l’assiette contributive à la mission Pensions.
 
@@ -136,7 +133,6 @@ Une telle situation n’est pas nouvelle et pose clairement le problème de la s
 Au regard de la régularité : l’irrégularité constatée sur l’exercice 2010, qui consistait à contracter en un solde les relations budgétaires entre l’Etat et la CNRACL a été corrigée durant l’exercice 2011. Cependant, le CAS a été le bénéficiaire final d’un mouvement de crédits destinés à augmenter ses recettes, qui a eu lieu irrégulièrement. Le transfert de crédits effectué entre les programmes du budget général ne répond en effet pas aux dispositions de l’article 12-II de la LOLF car l’emploi de ces crédits ne correspondait pas à des actions des programmes d’origine.
 
 <!-- p. 11 -->
-<!-- entete-page: CAS PENSIONS 11 -->
 
 Au regard de la performance : le CAS dispose de deux indicateurs qui « couvrent » la totalité des crédits de la mission : « coûts unitaires d’une primo-liquidation » et « dépenses de pensions civiles et militaires de retraites et allocations temporaires d’invalidité ». Ces indicateurs, comme indiqué plus haut, pourraient encore être améliorés ou complétés, de manière à être davantage illustratifs de la situation du CAS. ___________ PRINCIPALES RECOMMANDATIONS  __________
 
@@ -173,7 +169,6 @@ Le programme 742-Ouvriers des établissements industriels de l’Etat  (1 836 M�
 Le programme 743-Pensions militaires d’invalidité et des victimes de guerre et autres pensions  (2 546 M€ en LFI 2011) regroupe les crédits relatifs aux pensions militaires d’invalidité et des victimes de guerre, ainsi que diverses prestations au titre d’ « engagements historiques » et de « la reconnaissance de la Nation » (retraite du combattant, allocations de reconnaissance des anciens supplétifs d’Algérie, etc…). Ses crédits constituent 5 % de ceux du CAS. Ce programme est, comme le programme 741, sous la responsabilité du directeur du service des retraites de l’Etat.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Bien qu’aucun emploi ne soit positionné sur le CAS, les crédits de celui-ci sont très majoritairement constitués de crédits de titre 2 (dépenses de personnel), correspondant au paiement des pensions. La comptabilisation des crédits en titre 2 se conçoit dans la mesure où les prestations concernées peuvent être regardées comme des compléments ou des substituts de rémunération (pensions de retraite et d’invalidité). Seul le programme 743 présente des crédits d’intervention (titre 6) pour un total de 2,5 Md€.
 
@@ -194,7 +189,6 @@ Bien qu’aucun emploi ne soit positionné sur le CAS, les crédits de celui-ci 
 Les recettes se répartissent pour l’essentiel entre les contributions employeurs (principalement de l’Etat), les cotisations salariales et des versements du budget général sous forme de subvention d’équilibre notamment (cf. encadré ci-dessous). Les taux de contribution employeur (civils, militaires, allocations temporaire d’invalidité) sont déterminés chaque année en fonction des dépenses prévisionnelles du CAS, des autres recettes (versements du budget général, cotisations des salariés, etc.) et de l’assiette contributive auquel il s’applique, correspondant à une partie de la masse salariale des agents publics. Il s’agit donc de taux d’équilibre jouant le rôle de variables d’ajustement essentielles pour égaliser les recettes du compte à ses dépenses.
 
 <!-- p. 15 -->
-<!-- entete-page: CAS PENSIONS 15 -->
 
 #### Les principales recettes du CAS prévues dans la LFI 2011 :
 
@@ -207,14 +201,12 @@ Les versements du budget général (3 739 M€) recouvrent deux types de finance
 A l’occasion des notes d’exécution budgétaires (NEB) précédentes, la Cour avait relevé les difficultés rencontrées par le CAS pour établir des prévisions démographiques fiables sur le nombre d’entrées et de sorties dans les différents dispositifs « pensions ». En 2009 et 2010, le nombre d’entrées avait été surestimé, et des moindres dépenses avaient en conséquence été constatées en exécution par rapport 2 Le taux de contribution pour les pensions de retraite des agents civils progresse d’environ 3 points par an : 55,71 % en 2008, 58,47 % en 2009, 62,14 % en 2010, 65,39 % en 2011, 68,59 % en 2012.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 à la prévision faite en LFI. L’exercice 2011 marque à cet égard une rupture puisque les prévisions d’entrées, du moins pour les personnels civils, se sont révélées très proches du réalisé 2011. Ce sont désormais les recettes du CAS qui concentrent l’attention. Les contributions employeur ont été inférieures aux prévisions, et cette situation a rendu nécessaire la mise en place de mesures de redressement en fin d’année. Cet épisode soulève des interrogations quant à la qualité des prévisions relatives à l’assiette contributrice du CAS et, plus généralement, à sa soutenabilité.
 
 En ce qui concerne le pilotage du CAS, il avait été constaté lors des exercices précédents que celui-ci était très dépendant des retards de versement des ministères contributeurs. Une telle situation avait un impact non négligeable sur le respect du principe d’équilibre des dépenses du CAS avec ses recettes posé à l’article 21-II de la LOLF. Ce dernier dispose que « en cours d’année, le total des dépenses engagées ou ordonnancées au titre d’un compte d’affectation spéciale ne peut excéder le total des recettes constatées, sauf pendant les trois mois suivant sa création ». Le « total des recettes » s’entend des recettes de l’année en cours mais aussi du solde cumulé hérité des exercices précédents. Un différé momentané dans le versement des contributions au CAS contraint donc celui-ci, pour respecter l’article 21, à puiser dans cette réserve pour financer ses dépenses obligatoires qui ne souffrent, elles, d’aucun délai de paiement. La gestion du CAS sera d’autant plus facile que ces retards seront réduits et que le solde sera confortable. Or, celui-ci a été mis à contribution en 2011 et l’est encore en 2012, les deux lois de finances initiales reposant sur le parti pris d’un CAS déficitaire en construction (- 200 M€ en LFI 2011 et - 426 M€ en LFI 2012). Le solde cumulé (« fonds de roulement ») se trouve donc amputé de ce fait de près de 500 M€, ce qui rend plus délicat le pilotage du CAS dans le cadre du respect de l’article 21 de la LOLF. Dans ces conditions, la question du niveau « optimum » du solde cumulé se pose désormais.
 
 <!-- p. 17 -->
-<!-- entete-page: CAS PENSIONS 17 -->
 
 ## I - LA PROGRAMMATION ET L’EXECUTION
 
@@ -250,7 +242,6 @@ Cette lecture est toutefois trompeuse et doit intégrer deux paramètres : une m
 Ainsi présentées, la LFI et l’exécution ne se situent pas sur le même périmètre dans la mesure où elles ne prennent pas en compte de la même façon les mouvements financiers entre l’Etat et la CNRACL.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 L’acompte pour 2011 dû à la CNRACL par le CAS au titre de l’Etat (soit une dépense brute de 169 M€ pour le CAS) n’avait en effet pas été budgété en dépenses dans la LFI car celle-ci contractait en un solde les transferts financiers entre l’Etat et la CNRACL : 627 M€ dus par la CNRACL à l’Etat, 169 M€ dus par l’Etat à la CNRACL. La LFI n’avait inscrit, en conséquence, que 458 M€ en recettes du CAS. A la suite d’une observation de la Cour faite dans la NEB de l’an passé et dans le cadre des travaux de certification, ces transferts ont été « décontractés » dans la quatrième loi de finances rectificative de décembre 2011. Celle-ci a, en conséquence, ouvert 169 M€ en dépenses et autant en recettes.
 
@@ -283,7 +274,6 @@ Il doit cependant être neutralisé pour qu’une comparaison puisse être faite
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: CAS PENSIONS 19 -->
 
 A périmètre constant, c’est-à-dire avec une LFI retraitée3, les dépenses sont supérieures de 38 M€ à la prévision (moins de 0,1 %) et les recettes, inférieures de 3 M€.
 
@@ -308,7 +298,6 @@ Cette situation tient en partie aux difficultés rencontrées par le service des
 [^3]: 3 Ce retraitement consiste à augmenter les recettes et les dépenses de 169 M€.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 -la variation à la baisse des crédits de rémunération entraînant de façon mécanique des écarts sur l’assiette du CAS ;
 
@@ -329,7 +318,6 @@ Un versement du budget général au CAS, pour 237 M€, a donc été nécessaire
 Les crédits de titre 2 destinés aux pensions et ouverts en LFI mais non consommés (en raison de l’érosion de l’assiette rappelée plus haut) ont été ponctionnés sur 21 programmes du budget général (pour 156 M€) et ont fait l’objet d’un transfert4 sur l’action 9 « Contributions 4 Décret de transfert n°2011-1897 du 19 décembre 2011.
 
 <!-- p. 21 -->
-<!-- entete-page: CAS PENSIONS 21 -->
 
 exceptionnelles au compte d’affectation spéciale Pensions du programme 195-Régime de retraite des mines, de la SEITA et divers.
 
@@ -346,7 +334,6 @@ nécessaire reconstitution de son solde cumulé
 Une solution alternative aurait pu consister par un simple décret, à augmenter en fin d’année les taux de contribution civil et militaire au CAS. L’ajustement des taux avait été utilisé en 2009, applicable au seul mois de décembre, mais dans le sens d’une diminution de 20 points du taux de contribution civil. En 2011, une hausse générale aurait toutefois été difficilement praticable car la sous-exécution des contributions employeurs au CAS était très inégalement répartie entre les ministères (elle s’élevait à 58 M€ et 61 M€ pour les seuls ministères de l’éducation nationale et de l’intérieur). Elle aurait aussi eu pour effet de créer des insuffisances supplémentaires de crédits de titre 2 (dépenses de personnel) pour ceux des ministères déjà en difficulté. Au contraire, les autres ministères pour lesquels aucune insuffisance de crédits de titre 2 n’était constatée auraient pu conserver une fraction de leur marge de crédits. Une telle mesure transversale se serait donc révélée inadaptée à la plupart des ministères et n’aurait pas permis de cibler les mesures de redressement sur les responsables de la sous-exécution des contributions employeur (en raison d’une mauvaise appréciation de l’assiette contributive, ou d’une gestion insuffisamment maîtrisée de leurs dépenses de personnel).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 La solution retenue par l’administration s’avère pour autant problématique du point de vue de la régularité du décret de transfert. En effet, selon l’article 12-II de la LOLF, le transfert de crédits doit s’effectuer dans la mesure où leur emploi correspond à des actions du programme d’origine. En l’occurrence, cette condition n’était pas réalisée : le programme 195 « porte » une politique publique différente de celles des ministères dont les crédits provenaient5. La totalité des mouvements destinés à procurer des recettes au CAS auraient donc dû emprunter le vecteur de la loi de finances rectificative. Cette solution n’aurait pas empêché un traitement différencié des ministères en fonction de leur situation, mais il est vrai qu’elle n’aurait pu être mise en place que tardivement, en toute fin d’année 2011, compromettant de ce fait l’équilibre du CAS.
 
@@ -357,7 +344,6 @@ La seule option acceptable dans ces conditions aurait donc été, après avoir e
 [^5]: 5 Voir sur ce point l’analyse de l’exécution du budget de la mission Régimes sociaux et de retraite. 6 En cas de dépenses imprévues et de recettes inférieures à la prévision, la mobilisation du solde cumulé n’aurait pas permis de faire face à la totalité des dépenses du CAS.
 
 <!-- p. 23 -->
-<!-- entete-page: CAS PENSIONS 23 -->
 
 ### B - UN COMPTE BUDGETE EN DESEQUILIBRE
 
@@ -376,7 +362,6 @@ Pour les pensionnés militaires du programme 741, l’écart reste en revanche s
 Le taux de revalorisation des pensions au 1er avril (+2,1 %) a quant à lui été supérieur à la prévision initiale de 1,8 % pour tenir compte de l’inflation. Cette donnée d’ordre macro-économique est largement exogène aux modèles de simulation appliqués au CAS.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### 2 - En LFI, des recettes inférieures aux dépenses : un choix contestable
 
@@ -391,7 +376,6 @@ En résumé, des progrès ont été enregistrés dans la prévision des départs
 [^7]: 7 Les 0,2 Md€ sont en effet à rapprocher des 26,1 Md€ de contribution employeur de l’Etat pour les pensions de retraite – civils, inscrits dans la LFI 2011. 8 Le taux de cotisation patronale Etat pour les pensions civiles de retraite est de 65,39 % en 2011 (il était de 49,9 % en 2006), à comparer au taux patronal à la CNRACL (27,30 %) et au taux en vigueur pour le régime général (taux principal à 8,3 %), auquel il convient d’ajouter les régimes complémentaires ARRCO et AGIRC (5,70 %).
 
 <!-- p. 25 -->
-<!-- entete-page: CAS PENSIONS 25 -->
 
 ### C - ANALYSE PAR PROGRAMME : DES DEPENSES GLOBALEMENT CONFORMES A LA PREVISION, DES
 
@@ -423,7 +407,6 @@ Le solde d’exécution s’établit à –240 M€ (dépenses à 48 441 M€ et
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### Le surcroît de dépenses constaté par rapport à la LFI (+ 50 M€) est dû pour l’essentiel aux dépenses de pensions (+ 117 M€ par rapport à la LFI) sous l’effet de plusieurs facteurs :
 
@@ -444,7 +427,6 @@ Au total, pour les pensions (46,9 Md€ en exécution), l’écart à la prévis
 [^9]: 9 Le traitement continué prévoyait qu’un fonctionnaire partant en retraite en cours de mois perçoive son salaire jusqu’à la fin de ce mois, en attendant le versement de sa pension de retraite à la fin du mois suivant. Depuis le 1er juillet 2011, la rémunération du fonctionnaire est interrompue dès le jour de cessation de son activité. La pension est toujours versée à la fin du mois suivant mais son montant tient compte de la période qui n’est plus couverte par le traitement continué.
 
 <!-- p. 27 -->
-<!-- entete-page: CAS PENSIONS 27 -->
 
 Les dépenses relatives aux compensations inter-régimes sont globalement conformes à la prévision (1 144 M€ en LFI et 1 147 M€ en exécution, soit + 3 M€).
 
@@ -484,7 +466,6 @@ Les dépenses relatives aux compensations inter-régimes sont globalement confor
 Comme rappelé plus haut, l’exercice 2011 a principalement été caractérisé par des contributions employeur et des cotisations salariales inférieures à la prévision (respectivement – 288 M€ et – 38 M€). L’écart à la prévision, exprimé en pourcentage, est plus important encore pour les établissements publics et les collectivités locales que pour l’Etat. Ce constat peut s’interpréter, au moins en partie, comme la preuve des difficultés rencontrées pour estimer une assiette répartie entre de nombreux contributeurs d’importance inégale, dont une partie se situe hors des systèmes d’information et du dialogue budgétaire.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Les versements du budget général venus abonder le programme 741 se sont élevés à 214 M€ et figurent ci-dessus sur la ligne « autres » (cf. tableau ci-dessus).
 
@@ -503,7 +484,6 @@ Les deux principales sources d’écart entre la LFI et l’exécution concernen
 - les dépenses relatives aux rentes d’accidents du travail pour les ouvriers civils des établissements militaires (RATOCEM), 10 Ces 23 M€ sont compris dans les 226 M€ « centralisés » sur le programme 195 à la suite du décret de transfert déjà décrit.
 
 <!-- p. 29 -->
-<!-- entete-page: CAS PENSIONS 29 -->
 
 supérieures de 3,1 M€ à la LFI (+ 5,4% par rapport à la prévision). Les prestations versées par ce fonds sont en partie constituées de rentes versées en capital, dont les montants et le nombre sont difficilement prévisibles à l’avance, ce qui peut expliquer le surcroît de dépenses constaté11.
 
@@ -527,7 +507,6 @@ Certaines évolutions déjà constatées l’an passé se confirment en 2011.
 Les cotisations patronales et salariales sont en retrait de 23 M€ par rapport à la LFI (elles étaient à –11 M€ en 2010). Ce résultat a nécessité un abondement du budget général via le programme 195 pour 15 M€. Une contribution empruntant le même circuit budgétaire a abondé le fonds gérant les rentes d’accident du travail des ouvriers civils des établissements militaires (RATOCEM), pour 8 M€, en raison du non versement à la date prescrite de la cotisation due par le ministère de la défense qui, faute de ressources mobilisables, ne s’est finalement acquitté 11 Des moindres dépenses avaient au contraire été constatées sur cette action, pour 1,1 M€ (soit un écart 1,8 % à la LFI).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 que de 3,9 M€ à la fin de 2011. Le complément de 4,2 M€ a été versé en janvier 2012. Ces abondements du budget général figurent sur la ligne « recettes diverses »12.
 
@@ -542,7 +521,6 @@ L’exécution du programme 743, seul du CAS Pensions à comporter des crédits 
 [^12]: 12 Des recettes de produits financiers y figurent également. 13 Cette subvention augmente de 48,1 M€, passant de 1 193,2 M€ à 1 242,9 M€. 14 Ce dispositif vient s’ajouter à la compensation financière « généralisée » qui a pour objet de neutraliser les effets démographiques résultant des transferts de population entre régimes, et les effets résultant des inégalités de capacités contributives entre les différentes catégories de salariés
 
 <!-- p. 31 -->
-<!-- entete-page: CAS PENSIONS 31 -->
 
 ## II - LE PILOTAGE DES MOYENS ALLOUES A
 
@@ -567,7 +545,6 @@ Les reports devraient se situer au même ordre de grandeur en 2012 car les créd
 [^15]: 15 Il n’existe de ce fait pas de mise en réserve des crédits.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 [^16]: 16 Art. 21-II, alinéa 4 de la LOLF.
 
@@ -644,7 +621,6 @@ solde budgétaire solde cumulé au 31/12/2010 SRAI
 [^1]: 1 000
 
 <!-- p. 35 -->
-<!-- entete-page: CAS PENSIONS 35 -->
 
 Note : Le solde budgétaire correspond au solde budgétaire cumulé depuis le 1er janvier 2011. Le solde cumulé au 31/12/2010 correspond au plancher en deçà duquel le solde budgétaire cumulé de l’année 2011 ne peut descendre (il était de 1 253 Md€ au 31 décembre 2010). Le solde avec recettes en attente d'imputation correspond au SRAI cumulé depuis le 1er janvier 2011.
 
@@ -661,7 +637,6 @@ Sur le programme 743, le versement de la subvention du ministère de la défense
 [^17]: 17 Le ministère de l’intérieur verse 11,4 M€ et celui de l’économie 1,3 M€. Le ministère de la défense contribue pour 1 003,1 M€ et celui de l’écologie pour 109,8 M€.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ### 3 - Des mesures à intensifier pour sécuriser la « trésorerie » du CAS
 
@@ -676,7 +651,6 @@ Enfin, la direction du budget et le SRE travaillent depuis 2010 à un projet de 
 En dépit de ces nombreuses initiatives, il est peu probable que le solde cumulé prévu pour la fin 2012 (à moins de 600 M€ contre 1 253 M€ à la fin 2010) permette d’assurer le respect de la règle d’équilibre en 2013. Avec un tel solde au début de l’année 2011, le CAS n’aurait en effet pas pu respecter l’article 21-II de la LOLF.
 
 <!-- p. 37 -->
-<!-- entete-page: CAS PENSIONS 37 -->
 
 <!-- tableau id=p037-t191 pages=37 -->
 - **Titre** : Evolution du solde cumulé
@@ -704,7 +678,6 @@ Les objectifs et indicateurs des deux autres programmes de la mission Pensions s
 Deux indicateurs retiennent plus particulièrement l’attention, tous deux localisés sur le programme 741. L’un permet de mesurer la qualité de la prévision des dépenses des pensions (Dépenses de pensions civiles et militaires et allocations temporaires d’invalidité : écart entre la prévision et l’exécution). Cet écart s’est accru ces dernières années (0,27 % en 2007, 0,9 % en 2010, 0,5 % dans la prévision actualisée pour 2011), mais il s’explique en partie par la révision à la baisse du taux d’inflation (qui réduit de ce fait la dépense). Pour neutraliser cet effet exogène, le SRE a introduit un sous-indicateur mesurant l’écart hors effet de l’inflation. Pour 2011, il se situe à 0,3 % (prévision 2011 actualisée), traduisant une amélioration, déjà relevée, de la qualité de la prévision. Il n’existe pas d’indicateur relatif à la qualité de la prévision en matière de recettes, malgré l’intitulé de l’objectif 3 du programme 741 (Optimiser la prévision de dépenses et recettes des pensions). Or, comme le montre l’exercice 2011, le CAS est confronté à une érosion de ses assiettes. Il serait donc souhaitable de créer un indicateur qui permettrait, dans le PLF 2013, de mesurer l’écart entre la prévision et le réalisé des contributions employeurs au CAS ainsi que des cotisations salariales.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Un second indicateur mesure le coût unitaire d’une primo-liquidation. Il rapporte, pour une année considérée, les frais de gestion du régime aux nouvelles concessions en consolidant les données des services de la DGFIP : celles du SRE (chargé de l’enregistrement des droits, de leur contrôle, de leur liquidation et de la concession) avec celles relatives aux coûts supportés par les centres chargés du paiement.
 
@@ -713,7 +686,6 @@ Cet indicateur souffre traditionnellement de deux limites : d’une part, il ne 
 Le SRE s’est engagé dans deux initiatives importantes au cours de l’année 2011. En interne, il s’est efforcé d’affiner la mesure de ses coûts et d’approcher un ratio de productivité sur la totalité du périmètre (tous régimes confondus) et pour le seul régime des pensions civiles et militaires de retraite. Ce calcul incorpore une estimation des coûts relatifs au traitement des pensions par les ministères employeurs. Il ne s’agit encore là que d’une estimation qui doit être poursuivie et fiabilisée afin, selon la Cour, de parvenir à un coût complet de la gestion des pensions. Une telle mesure remplacerait alors avantageusement l’actuel indicateur. La seconde initiative prise par le SRE a consisté à participer aux travaux engagés sous les auspices de la direction de la sécurité sociale pour définir un indicateur de productivité mieux mesurable et susceptible de comparaison inter-régimes. Les avancées sont encore modestes en ce domaine, compte tenu de l’hétérogénéité des modes de gestion entre les différents régimes. Cette démarché mérite cependant d’être poursuivie18.
 
 <!-- p. 39 -->
-<!-- entete-page: CAS PENSIONS 39 -->
 
 ## III - ANALYSES SPECIFIQUES : PLURIANNUALITE ET DEPENSES
 
@@ -734,7 +706,6 @@ Les exercices 2009 et 2010 ont été marqués par des dépenses inférieures aux
 [^18]: 18 Voir plus généralement sur ce sujet le développement consacré par la Cour dans son Rapport public annuel de 2012 (« La gestion des pensions des fonctionnaires de l’Etat : le risque d’une réforme tronquée », II, p. 455 et suiv.).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Deux phénomènes se sont combinés pour expliquer cette situation :
 
@@ -764,7 +735,6 @@ Comme le montre le tableau ci-dessous, les contributions effectives du budget g�
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: CAS PENSIONS 41 -->
 
 Source : direction du budget
 
@@ -783,7 +753,6 @@ L’exercice 2011 a aussi été marqué par le dernier versement correspondant a
 Plus globalement, la LPFP pour les années 2011 à 2014 a prévu la suppression d’environ 98 000 ETP sur le budget de l’Etat. La masse salariale de titre hors CAS devrait selon la LPFP baisser de –0,4 % entre 2011 et 2013.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Face à cette situation, trois mesures ont été adoptées.
 
@@ -814,7 +783,6 @@ Les prévisions révisées de la direction du budget décrivent une montée en c
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: CAS PENSIONS 43 -->
 
 <!-- tableau id=p043-t174 pages=43 -->
 | Impact réforme de 2010 en Mds€ constant 2008 (sauf 2011 et 2012) | Projections actualisées › 2011 | Projections actualisées › 2012 | Projections actualisées › 2013 | Projections actualisées › 2014 | Rapport Sénat › 2018 | Rapport Sénat › 2020 |
@@ -840,7 +808,6 @@ Les crédits d’intervention de la mission Pensions sont concentrés sur le pro
 [^19]: 19 Voir NEB consacrée au CAS pensions en 2010.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t282 pages=44 -->
 - **Titre** : Evolution des dépenses (2007-2011)
@@ -870,7 +837,6 @@ L’évolution des dépenses est orientée à la baisse depuis la création du p
 L’action 1 « Reconnaissance de la nation », qui retrace les dépenses afférentes à la retraite du combattant et aux traitements attachés à la Légion d’honneur et à la médaille militaire, se singularise dans ce contexte général. Elle a en effet vu ses dépenses progresser (7 % en AE et CP). En dépit de la baisse du nombre de bénéficiaires de la retraite du combattant (1 487 095 en 2007 et 1 291 230 en 2011, soit –13 %), la revalorisation des points fonction publique et de la valeur du point ont très largement contribué à cette progression : la retraite du combattant est ainsi passée de 37 points, pour une valeur du point de 13,5 € en 2007, à 44 points pour une valeur de 13,86 € en 2011.
 
 <!-- p. 45 -->
-<!-- entete-page: CAS PENSIONS 45 -->
 
 L’action 2 « Réparation », relative aux pensions militaires d’invalidité et victimes de guerre, a en revanche enregistré une baisse très significative (-17 %). Représentant les 2/3 des dépenses du programme, cette action oriente de façon décisive la dynamique budgétaire de celui-ci. Le facteur déterminant à l’origine de cette évolution est la baisse du nombre d’allocataires (364 152 pensionnés en 2007, 304 272 en 2011, soit –16 %).
 
@@ -898,7 +864,6 @@ Le troisième dispositif à signaler, budgétairement moins important (de l’or
 Le solde se situe pour le programme 743 à un niveau comparable à celui constaté pour 2010 (il était alors de –15,8 M€).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Les dépenses de l’action 1 (« Reconnaissance de la Nation »), afférentes à la retraite du combattant et aux traitements attachés à la Légion d’honneur et à la Médaille militaire, sont légèrement supérieures à la prévision en LFI (+ 5,7 M€). Les sorties effectives (58 000) du dispositif se sont en effet révélées inférieures aux hypothèses de la LFI (62 000 prévues). A l’inverse, le nombre de bénéficiaires entrants a été de 9 500 contre 7 000 attendus, dont certains ont bénéficié d’un effet de rattrapage.
 
@@ -917,7 +882,6 @@ La Cour avait formulé en 2011 quatre recommandations. Trois ont été mises en 
 [^20]: 20 On comptait 364 152 pensionnés en 2007 et 304 272 en 2011.
 
 <!-- p. 47 -->
-<!-- entete-page: CAS PENSIONS 47 -->
 
 - Enrichir les PAP d’informations relatives aux hypothèses démographiques et de comportement à partir desquelles la trajectoire budgétaire a été construite ;
 

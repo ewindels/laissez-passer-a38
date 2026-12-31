@@ -541,7 +541,8 @@ CHAUFFE-EAU THERMODYNAMIQUE
 2 845
 
 <!-- p. 19 -->
-<!-- entete-page: Détail des gestes de travaux -->
+
+##### Détail des gestes de travaux
 
 ###### parmi les dossiers Ma Prime Rénov’ accordés au 1er semestre 2026
 

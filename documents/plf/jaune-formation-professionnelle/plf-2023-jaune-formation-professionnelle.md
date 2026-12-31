@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2023
 
@@ -108,7 +107,6 @@ SIXIÈME PARTIE : Le contrôle de la formation professionnelle
 ANNEXES 1. OPCO collecte 2020 2. Principaux textes publiés depuis septembre 2020 (décrets, arrêtés, avis) 3. Principales instances de la formation professionnelle 4. Sources et méthodes statistiques 5. Glossaire des principaux sigles
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 7 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -117,7 +115,6 @@ LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 # Les orientations, crédits et lois de finances
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 8 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -134,7 +131,6 @@ En 2021, il a financé des parcours de formation mieux structurés et plus longs
 Les actions de formation prennent la forme d’un parcours structuré pour le salarié, afin de permettre une reconversion au sein de l’entreprise, d’acquérir des compétences spécifiques en lien avec le contexte Covid-19,
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 9 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -153,7 +149,6 @@ Les titulaires du CPF peuvent désormais, à travers une application numérique 
 Plus de deux ans après le lancement de la plateforme Mon Compte Formation (MCF), 18,8 millions d’usagers ont validé les conditions générales d’utilisation. On dénombre plus 53,7 millions de visiteurs (non uniques) sur la plateforme service moncompteformation en 2022 dont 20 % sur l’application mobile et plus de 4,6 millions de téléchargements de l’application. Un total de 5,27 millions de demandes de formations ont été acceptées depuis la mise en place de la plateforme en 2019 dont 1,73 M en 2022, permettant à des actifs de monter en compétences, d’évoluer dans leurs carrières, de gagner en mobilité professionnelle ou de se reconvertir.
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 10 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -174,7 +169,6 @@ En parallèle, le ministère du Travail, du Plein emploi et de l’Insertion a r
 Plusieurs développements du CPF sont prévus pour en améliorer les usages comme les travaux en cours portant sur le processus des abondements automatisés des entreprises ou encore la mise en œuvre du passeport de compétences avec une première version disponible pour le printemps 2023. Par ailleurs, une modalité particulière d’utilisation du CPF – le projet de transition professionnelle ou « CPF de transition professionnelle » – est également bien identifiée comme un outil favorisant les reconversions professionnelles et l’accompagnement au développement économique des territoires. En effet, ce dispositif permet aux salariés qui le souhaitent de mobiliser leur CPF pour financer une formation certifiante visant un métier pour lequel des perspectives crédibles d’emploi sont identifiées par les associations Transitions Pro, qui instruisent les demandes de prise en charge et assurent la gestion administrative et financière du dispositif. Lorsque l’association Transitions Pro régionale accepte la prise en charge d’un projet de transition professionnelle, elle assure le financement de l’ensemble des frais pédagogiques liés à l’action de formation, de
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 11 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -189,7 +183,6 @@ Les Régions ne décident plus de la carte des formations par apprentissage ni d
 Les Centres de Formation d’Apprentis (CFA), dont la création est facilitée, sont donc désormais financés pour chaque contrat, en fonction de leur activité, et non plus par subvention. Conjugué à la dynamique en faveur de
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 12 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -204,7 +197,6 @@ Ces efforts ont permis de porter l’apprentissage à un niveau sans précédent
 Pour favoriser l’enseignement à distance, le forfait premier équipement peut également être utilisé par les CFA pour l'achat de matériel informatique (ordinateur portable, tablette, clé 4 G) mis à disposition des jeunes pour leur permettre de suivre leur enseignement à distance et ne disposant pas de ce matériel. La prise en charge des contrats d’apprentissage des apprentis handicapés a été majorée à compter du 1er janvier 2021. Des documents d’accompagnement à destination des acteurs de l’apprentissage, fruits des travaux du Gouvernement après consultation des partenaires institutionnels de l’apprentissage, ont été également publiés cette année, notamment le Précis de l’apprentissage qui constitue ainsi un document de référence en ce qui concerne les modalités applicables à l’apprentissage. Il permet d’harmoniser les pratiques et donne des repères juridiques et des clefs de compréhension communes. Dans le domaine règlementaire, un décret a été pris pour
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 13 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -227,7 +219,6 @@ Le Premier ministre a présenté le 25 septembre 2017 un grand plan d’investis
 Après une année d’amorçage, le plan est entré dans un régime de croisière en 2019 avec le déploiement de la trentaine de programmes définie dans ce cadre. Toutefois, la crise sanitaire persistante a freiné l’ensemble des initiatives. Pour autant, les objectifs ambitieux de formation ont été maintenus pour entretenir l’employabilité des chômeurs au moment du retour de la croissance. Dans ce cadre, la DGEFP a conduit durant l’année 2021, un intense travail de déploiement des mesures exceptionnelles prévues dans les Plans de relance et notamment un effort complémentaire de 100 000 formations qualifiantes à destination des jeunes de 16 à 29 ans, orientées vers les métiers d’avenir, et une priorisation sectorielle plus affirmée et alignée sur les priorités du Plan de relance des formations portées par les Pactes régionaux d’investissement dans les compétences. 1.5 Les acteurs au niveau national 1.5.1 L’Etat maintient son investissement massif pour faire face aux besoins nés des crises
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 14 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -242,7 +233,6 @@ Créé par la loi pour la liberté de choisir son avenir professionnel du 5 sept
 - Constitution d’une base de données des coûts des contrats d’apprentissage à partir de la remontée des données de la comptabilité analytique des centres de formation d’apprentis (CFA) ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 15 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -265,7 +255,6 @@ Enfin, France compétences a rempli sa mission en participant activement aux tra
 1.6 La territorialisation des mesures du plan de relance : le rôle des acteurs au plan régional Si les crédits du plan de relance relèvent du niveau national et européen, leur mise en œuvre est territorialisée, et pensée dans le cadre de bassins d’emploi, afin de favoriser les dynamiques et les mobilités locales, facteurs de maintien et de développement de l’activité économique.
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 16 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -288,7 +277,6 @@ En complément des crédits portés sur les programmes 102 et 103, la formation 
 Le programme 103 « Accompagnement des mutations économiques et développement de l'emploi » se fixe pour objectifs de sécuriser l'emploi par l'anticipation des mutations économiques, de contribuer à la revitalisation des territoires et au reclassement des salariés licenciés pour motif économique, de faciliter l'insertion dans l'emploi par le développement de l'alternance et de la formation professionnelle via le Plan d'investissement dans les compétences (PIC). Le programme 103 a également la charge du financement de mesures en faveur de la baisse du coût du travail et notamment les exonérations de cotisations sociales des contrats d'apprentissage.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 17 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -323,7 +311,6 @@ Il est à noter que 155 M€ en crédits de paiement sont prévus en PLF 2023 su
 ###### Plan d’investissement dans les compétences
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 18 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -353,7 +340,6 @@ Des outils d’identification de l’offre de formation correspondant aux besoin
 - Axe 2 : Repérer les publics : depuis 2019, le PIC finance la mise en place d’actions de repérage des jeunes décrocheurs qui ne bénéficient pas de l’accompagnement du service public de l’emploi, au travers
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 19 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -382,7 +368,6 @@ Enfin, le PIC finance les parcours de préparation et de sécurisation de l’en
 - Axe 4 : Expérimenter et transformer en profondeur, par le financement d’expérimentations, les modalités de formation et d’accompagnement pour les publics ciblés par le PIC. Dans ce cadre, plusieurs dispositifs seront déployés, notamment :
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 20 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -415,7 +400,6 @@ La création de cet établissement public, placé sous la tutelle conjointe des 
 La mise en œuvre du plan de transformation de l’opérateur permettant notamment un retour à une stabilité financière doit se poursuivre en 2023.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 21 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -446,7 +430,6 @@ Une convention de financement pour l’année 2021 entre la Délégation Génér
 Par ailleurs, la compétition internationale organisée en 2024 aura lieu à Lyon en France. L’association WordSkills Lyon 2024 a été créée pour l’organisation de cet événement sans précédent. La compétition internationale n’a, jusqu’alors, été organisée qu’une seule fois en France, à Lyon, en 1995. Par ailleurs, aucune
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 22 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -471,7 +454,6 @@ Le programme franco-allemand d’échanges de jeunes et d’adultes en formation
 Les écoles de production dispensent, sous statut scolaire, un enseignement général et un enseignement technologique et professionnel, en vue de l'obtention d'une qualification sanctionnée par un diplôme ou un titre à finalité professionnelle enregistré au répertoire national des certifications professionnelles mentionné à l'article L. 6113-1 du code du travail. La pédagogie proposée par les écoles de production, s’appuyant sur une mise en situation réelle de production sur une durée minimale de deux ans pour l’obtention d’un certificat d’aptitude professionnelle (CAP) et portée à trois ou quatre ans pour un bac professionnel, offre une troisième voie complémentaire en matière de formation professionnelle initiale. Depuis la loi n° 2018-771 du 5 septembre 2018 et l’inscription par son article 25 de l’article L. 443-6 du code de l’éducation, ces écoles de production font l’objet d’une reconnaissance par l’Etat. Conformément aux arrêtés du 23 novembre 2020 et du 3 novembre 2021, 26 nouvelles écoles ont été reconnues par les ministères chargés de l'éducation nationale et de la formation professionnelle, portant ainsi le total à 33 écoles. Il est prévu, l’ouverture de 13 nouvelles écoles en 2023 pour un besoin total estimé à 10,5 M€ en autorisation d’engagement et en crédit de paiement.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 23 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -504,7 +486,6 @@ Toutefois, en raison du dynamisme de l’apprentissage, cette hausse en recettes
 Une subvention exceptionnelle de 1 680 M€ est donc prévue dans le PLF 2023 afin de soutenir la trésorerie de l’opérateur.
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 24 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -541,7 +522,6 @@ Les dotations sont affectées et versées en tenant compte notamment des besoins
 ###### Poste de dépense par dispositif à chacun des attributaires, hors alternance
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 25 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -574,7 +554,6 @@ Les sources de financements et les dispositifs de la formation professionnelle s
 ###### Collectivité locale
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 26 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -609,7 +588,6 @@ En plus des contributions légales, les branches professionnelles peuvent déc
 Au-delà des contributions légales et conventionnelles gérées par les OPCO, les entreprises peuvent également compléter individuellement ce financement par le versement à leur OPCO de contributions volontaires. Ces fonds viennent compléter les financements légaux, conventionnels, ou les subventions obtenues pour le compte
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 27 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -640,7 +618,6 @@ A ce titre, la France bénéficie d'une enveloppe de 3,9 Md€ en 2021 et 2022 p
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 28 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -670,7 +647,6 @@ LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 29 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
@@ -687,12 +663,10 @@ La hausse prévue des recettes de l’opérateur ne sera cependant pas suffisant
 Enfin, le Président de la République, dans son discours de rentrée aux recteurs, a réitéré sa volonté d’engager une nouvelle réforme de la voie professionnelle sous statut scolaire en souhaitant une convergence de celle-ci vers le modèle de l’apprentissage.
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 30 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 31 -->
 
 LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE
 
@@ -701,7 +675,6 @@ LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTIS
 ### La dépense nationale pour la formation professionnelle continue et l’apprentissage
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 32 -->
 
 LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE
 
@@ -726,7 +699,6 @@ Les Régions financent les dépenses de formation professionnelle continue et d�
 [^1]: 1 Ces dépenses correspondent aux dépenses effectuées par les entreprises dans le cadre de leur plan de développement des compétences lorsqu’elles achètent ou réalisent elles-mêmes des formations pour leurs salariés sans faire intervenir leur opérateur de compétences (Opco). Elles ne sont plus couvertes par la dépense nationale depuis 2015 par manque de données. Depuis l’exercice 2020, l’enquête formation employeur – européenne (EFE-e) conduite par la Dares, le Céreq et France compétences permet à nouveau de les obtenir ; elles sont en cours de collecte pour l’exercice 2021. 2 Ces dépenses ne sont pas incluses dans l’agrégat de la dépense nationale depuis 2020, en raison de l’absence de données pour la fonction publique d’État depuis cette date. Les informations connues sur les dépenses des fonctions publiques territoriales et hospitalières sont détaillées dans la section 1.7 de cette partie. 3 La révision de 2020 tient compte de données actualisées, mais également de changements de source ou de méthode introduits pour l’estimation de la dépense 2021 et rétropolés sur 2020 pour disposer de données comparables. Les dépenses 2019 et 2020 publiées dans la précédente édition ne sont donc pas comparables avec les dépenses de cette édition. 4 À ces dépenses s’ajoutent des transferts vers les Régions et Pôle emploi dans le cadre du PIC (encadré 3). 5 Par ailleurs, les Régions délèguent une partie de leurs dépenses de formation à Pôle emploi (597 M€ en 2021), qui en est le financeur final.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 33 -->
 
 LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE
 
@@ -771,7 +743,6 @@ En 2021, ce sont les dépenses en faveur des dispositifs ciblés sur les jeunes 
 [^6]: 6 Ces dépenses ne ciblent pas un public spécifique ; elles peuvent cibler des actifs occupés ou des personnes en recherche d’emploi, de la formation initiale ou continue. Les sources disponibles ne permettent pas de les ventiler. Par ailleurs, certaines Régions reportent les dépenses au titre des formations sanitaires ou sociales dans les publics bénéficiaires (actifs occupés ou personnes en recherche d’emploi) ou dans le poste dédié.
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 34 -->
 
 <!-- tableau id=p034-t114 pages=34 -->
 - **Titre** : LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE
@@ -811,7 +782,6 @@ Les dépenses destinées aux personnes en recherche d’emploi sont principaleme
 La dépense en faveur des actifs occupés du secteur privé atteint 6,6 Mds€ en 2021, dont 2,8 Mds€ de dépense intermédiée des entreprises.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 35 -->
 
 LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE
 
@@ -828,7 +798,6 @@ Les dépenses des Opco en faveur des actifs occupés du secteur privé (2,8 Mds
 Les dépenses des Opco en faveur des personnes en recherche d’emploi (1,2 Md€) augmentent légèrement par rapport à 2020 (+2,1 %). Cette tendance est portée par le CPF de transition (416 M€ en 2021, soit +19,0 % sur un an), qui remplace le CIF-CDD, en cours d’extinction. Les dépenses en faveur des actions de professionnalisation, premier poste de dépenses des opérateurs de compétences pour les personnes en recherche d’emploi, baissent quant à elles de 6,4 %, en lien avec le recul des effectifs en contrats de professionnalisation.
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 36 -->
 
 LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE
 
@@ -870,7 +839,6 @@ Les dépenses ciblées sur les jeunes, exclusivement constituées de subventions
 [^7]: 7 Les Régions ne suivent pas la norme comptable M71 de manière homogène. Elles procèdent notamment différemment concernant les dépenses relatives aux formations sanitaires et sociales : suivant la méthodologie retenue par chaque Région, les dépenses de formation continue du secteur sanitaire et social peuvent apparaître dans la section formation continue des personnes en recherche d’emploi ou des actifs occupés, ou dans la section sanitaire et social. 8 Impulsée par la loi de 2018 sur la liberté de choisir son avenir professionnel, la réforme du financement de l’apprentissage transfère la majorité des prérogatives relative à l’apprentissage aux branches et aux opérateurs de compétences (Opco) à partir de 2020.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 37 -->
 
 LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE
 
@@ -913,7 +881,6 @@ Enfin, la dépense en faveur des dispositifs ciblés sur les personnes en recher
 [^9]: 9 En plus de ces dépenses, en 2021, l’État transfère 1,6 Md€ dans le cadre du Plan d’Investissement dans les Compétences (PIC), principalement à destination de Pôle emploi et des Régions (encadré 3, tableau B de l’encadré 2). L’État n’étant pas financeur final de ces dépenses, ces dernières ne sont pas prises en compte dans la dépense commentée de ce paragraphe.
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 38 -->
 
 <!-- tableau id=p038-t114 pages=38 -->
 - **Titre** : LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE
@@ -950,7 +917,6 @@ Les dépenses de formation ciblées sur les jeunes, qui ne représentent que 0,9
 [^10]: 10 Jaumont L. (2022) « La formation professionnelle financée par le CPF en 2021 : comment la consommation évolue-t-elle ? », QPS Brèves n°15, Caisse des dépôts et consignations, février 2022.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 39 -->
 
 LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE
 
@@ -996,7 +962,6 @@ Les dépenses pédagogiques en faveur des agents hospitaliers s’élèvent à 4
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 40 -->
 
 LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE
 
@@ -1009,7 +974,6 @@ LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTIS
 [3] Jaumont L. (2022) « La formation professionnelle financée par le CPF en 2021 : comment la consommation évolue-t-elle ? », QPS Brèves n°15, Caisse des dépôts et consignations, février 2022.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 41 -->
 
 LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE
 
@@ -1034,7 +998,6 @@ LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTIS
 - Les actifs occupés Les actifs occupés du secteur privé regroupent les salariés du secteur privé et les non-salariés. Les agents du secteur public regroupent les salariés des trois fonctions publiques (d'État, territoriale et hospitalière). Pour les actifs occupés, sont également prises en compte les dépenses en faveur des reprises d’études, qui concernent des étudiants salariés qui reviennent à l’université après une interruption significative dans le cours de leurs études ou bien qui y accèdent pour la première fois après une expérience professionnelle.
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 42 -->
 
 LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE
 
@@ -1053,7 +1016,6 @@ L’État aide directement les entreprises à financer la formation de leurs sal
 ###### Les transferts de l’État aux Régions
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 43 -->
 
 LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE
 
@@ -1084,7 +1046,6 @@ de CDC Régions Pôle emploi Autres (collectivités
 De
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 44 -->
 
 <!-- tableau id=p044-t114 pages=44 -->
 - **Titre** : LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE
@@ -1116,7 +1077,6 @@ La part la plus importante de ces ressources est consacrée aux parcours de form
 [^11]: 11 Cet encadré ne retrace que les dépenses du PIC au titre de la formation professionnelle et de l’apprentissage ; le PIC couvre également des dépenses au titre de l’accompagnement et de l’insertion professionnelle.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Formation professionnelle 45 -->
 
 LA DEPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE
 
@@ -1167,14 +1127,12 @@ Les chiffres de l'année 2021 sont susceptibles d'être révisés lors de la pro
 À la suite de l’actualisation d’un certain nombre de données (certaines dépenses ont été réévaluées à l'aide de données définitives ou recalculées), la dépense nationale a été révisée par rapport à l’édition 2022 de cet ouvrage. Au total, la dépense de l’année 2020 (hors fonctions publiques pour leurs propres agents) est révisée à la hausse de 1,11 Md€.
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 46 -->
 
 # TROISIÈME PARTIE
 
 ### Les financeurs de la formation professionnelle
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 47 -->
 
 ###### 1. Le financement des régions
 
@@ -1197,7 +1155,6 @@ En 2021, la dépense de formation professionnelle et d’apprentissage des conse
 Tous publics confondus, la formation professionnelle continue constitue le poste le plus important de dépense de formation professionnelle et d’apprentissage des Régions, avec 2,7 Mds€ en 2021, soit 63,1 % du total de leurs dépenses de formation professionnelle et d‘apprentissage. Ce montant est en hausse de + 13,7 % par rapport à 2020, sous l’effet d’une reprise de l’activité de formation à la suite de la levée des freins liés à la crise sanitaire. En outre, depuis 2019, les dépenses des Régions au titre de la formation professionnelle continue sont en hausse avec le déploiement du volet régional du plan d’investissement dans les compétences. Les dépenses consacrées aux formations sanitaires et sociales, qui couvrent à la fois des formations initiales et continues, représentent 1,2 Md€ en 2021, soit un montant équivalent à celui de 2020, et représentent 29,1 % des dépenses de formation professionnelle et d’apprentissage des Régions en 2021. Enfin, les dépenses d’apprentissage des Régions s’élèvent en 2021 à 0,3 Md€, soit 6,9 % des dépenses des Régions pour la formation professionnelle continue et l’apprentissage.
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 48 -->
 
 <!-- tableau id=p048-t115 pages=48 -->
 - **Titre** : Tableau 1. Dépenses des Régions pour la formation professionnelle et l'apprentissage en 2020 et 2021
@@ -1269,7 +1226,6 @@ La structure des dépenses consacrées à la formation professionnelle et à l�
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 49 -->
 
 Note : les données 2021 sont provisoires. Les règles de répartition des dépenses entre les différentes catégories peuvent différer selon les Régions. Source Comptes administratifs des Régions ; traitement Dares. Champ : France hors Mayotte.
 
@@ -1310,7 +1266,6 @@ Les dépenses de fonctionnement peuvent se décliner par public cible. Celles qu
 [^12]: 12 i.e., frais pédagogiques, frais de gestion, achats de biens non durables. 13 i.e., achats de biens durables et immobiliers, rénovations importantes.
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 50 -->
 
 Les dépenses de fonctionnement pour la formation professionnelle continue en faveur des actifs occupés représentent quant à elles une faible part du total des dépenses de fonctionnement (1,1 %). Enfin, les autres dépenses de fonctionnement, qui couvrent les dépenses d’orientation et d’accompagnement des jeunes non diplômés ainsi que les dépenses non ventilées par type de public, pèsent pour 9,8 % du total des dépenses de fonctionnement, mais cette part est très variable selon les régions : elle est de 27,7 % en Occitanie, contre 0,3 % en Martinique par exemple.
 
@@ -1352,7 +1307,6 @@ En 2021, les dépenses des conseils régionaux en faveur de l’apprentissage17 
 [^14]: 14 Formations donnant lieu à un diplôme, à un titre professionnel ou à une autre certification inscrite au Répertoire national des certifications professionnelles (RNCP). 15 Formations visant à l’acquisition de compétences opérationnelles (hors formations certifiantes). 16 Formations constituant la première étape d’un parcours de formation : formations de remobilisation et d’aide à la définition d’un projet professionnel, formations de remise à niveau et de maîtrise des savoirs de base. 17 Y compris prépa apprentissage et dispositifs assimilés.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 51 -->
 
 (182 M€), une répartition très variable selon les Régions (l’investissement représente 81,6 % des dépenses d’apprentissage dans le Grand Est, contre 1,1 % en Guyane) (tableau 6).
 
@@ -1417,7 +1371,6 @@ En 2021, les dépenses des Régions en faveur des formations sanitaires et socia
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 52 -->
 
 ###### 2. Les entreprises et les partenaires sociaux
 
@@ -1448,7 +1401,6 @@ Par ailleurs, les entreprises ont reçu en 2020 0,9 Md€ de remboursements et 
 18 Ce montant ne tient pas compte de la subrogation et du tiers payant.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 53 -->
 
 <!-- tableau id=p053-t084 pages=53 -->
 | Dépenses intermédiées** (2) | 2,0 4,7 0,4 8% 4,3 | 1,3 3,1 0,2 5% 3,0 | 1,2 3,3 0,1 4% 3,2 | 2,0 7,2 0,3 4% 7,0 | 6,5 18,4 0,9 5% 17,5 |
@@ -1484,7 +1436,6 @@ Plus précisément, ce sont les dépenses directes qui sont croissantes avec la 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 54 -->
 
 Champ : entreprises du secteur privé, France métropolitaine.
 
@@ -1520,7 +1471,6 @@ Le taux de participation financière varie également selon le secteur d’activ
 L’enquête européenne sur la formation continue « Enquête Formation Employeur – européenne (EFE-e) 2020 » ou, en anglais, « Continuing Vocational Training Survey » (CVTS 6) s’inscrit dans le cadre des statistiques de l’Union européenne sur la formation tout au long de la vie.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 55 -->
 
 Conduite auprès des entreprises, cette enquête vise à rassembler des informations statistiques comparables sur la formation professionnelle en entreprise. Ces informations portent sur les domaines suivants :
 
@@ -1549,7 +1499,6 @@ La CUFPA est composée de la contribution de formation professionnelle et de la 
 La contribution de formation professionnelle (5,2 Md€) : La CFP est assise sur la masse salariale des entreprises, et est fixée au taux de 0,55% pour les entreprises de moins de 11 salariés et au taux de 1 % pour les entreprises de 11 salariés et plus.
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 56 -->
 
 <!-- tableau id=p056-t085 pages=56 -->
 | Catégories d’entreprises | Nombres d’entreprises versantes | Collecte 2021 (en M€) |
@@ -1591,7 +1540,6 @@ Jusqu’en 2021, les OPCO ne collectaient que la part principale de la TA, le so
 Les OPCO ont comptabilisé, au titre de la masse salariale 2021 un montant global au titre de la CUFPA de 8,2 Md€.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 57 -->
 
 ###### La collecte de la taxe d’apprentissage :
 
@@ -1627,7 +1575,6 @@ Pour les collectes de 2015 à 2019, la CSA finance directement les organismes ge
 En 2021, la CSA a été versée par 3 836 entreprises pour un montant global de 194 M€, en progression de 5 % par rapport à l’exercice précédent. Ainsi, si le nombre d’entreprises redevables diminue de plus de 4,5 %, indiquant un recours plus important des entreprises de plus de 250 salariés à l’alternance, le montant de CSA augmente dans le cadre d’une reprise économique.
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 58 -->
 
 ###### La contribution au financement du CPF des CDD (0,2 Md€) :
 
@@ -1652,7 +1599,6 @@ A noter qu’à partir de 2024, les branches professionnelles pourront décider 
 Les OPCO collectent également les « contributions volontaires » versées par les entreprises, dans le cadre du financement d’offres de services de l’OPCO. Le montant collecté en 2021 progresse par rapport à 2020 et s’est élevé à 829 M€, soit +12 %. Ces versements volontaires ont été réalisés par 150 552 entreprises en 2021.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 59 -->
 
 ###### La collecte des contributions de formation professionnelle des non-salariés :
 
@@ -1683,7 +1629,6 @@ Au titre des contributions des travailleurs non-salariés de 2021, les URSSAF et
 ###### 2.2. L’activité de France compétences et des organismes de régulation
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 60 -->
 
 ###### 2.2.1. L’intervention de France compétences
 
@@ -1712,7 +1657,6 @@ Plus spécifiquement, bien qu’établissement public administratif, France comp
 -La Caisse des dépôts et consignations pour le financement du CPF ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 61 -->
 
 -Les opérateurs régionaux du conseil en évolution professionnelle (CEP) des actifs occupés, hors agents publics, sélectionnés par France compétences dans le cadre d’une procédure de marché public ;
 
@@ -1739,7 +1683,6 @@ Cette convention d’objectifs et de performance a été signée entre le minist
 Indicateurs / Jalons : 4. Un événement avec les observatoires de branches au travers de 3 webinaires en janvier 2021 regroupant plus de 200 participants ; 5. Réaliser une « enquête flash » auprès d’entreprises s’agissant de leurs attentes à l’égard de l’offre de services des OPCO et leur niveau de satisfaction, la collecte des données de l'enquête Formation Employeurs conjointe DARES-CEREQ-France compétences, portant sur l'année 2020, a été finalisée fin 2021. Elle permettra d'exploiter les réponses sur la satisfaction de 15 000 entreprises sur l'offre de services à l'égard de leurs OPCO avec une présentation des premiers résultats au cours du premier trimestre 2022.
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 62 -->
 
 3) La participation à l’émergence des « bons prix » de marché, notamment par la régulation des niveaux de prise en charge ;
 
@@ -1772,7 +1715,6 @@ Indicateurs / Jalons : 16. Compte-rendu annuel de l’application des règles d
 Le 7 mars 2021, s’est tenu le comité de suivi de la convention d’objectifs et de performance (COP) 2020-2022 entre France compétences et des représentants de l’Etat (délégation générale à l’emploi et à la formation professionnelle, direction du budget et le contrôleur général économique et financier placé près de l’opérateur).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 63 -->
 
 Au cours de ce comité de pilotage, l’opérateur a notamment présenté le rapport annuel de mise en œuvre de la COP sur 2020, matérialisant l’atteinte de 14 indicateurs sur 16, deux indicateurs étant partiellement atteints et le dernier, sans objet.
 
@@ -1803,7 +1745,6 @@ Après avoir assuré la transition du financement de l’apprentissage sur 2020 
 ###### Les ressources :
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 64 -->
 
 De 2019 à 2021, par dérogation au III de l'art. L. 6131-1 du code du travail qui prévoit le recouvrement par les URSSAF et Caisses de la MSA de la contribution unique à la formation professionnelle et à l’alternance (contribution à la formation professionnelle et part principale de la taxe d’apprentissage), de la contribution supplémentaire à l’apprentissage, et de la contribution au CPF des contrats à durée déterminés, la collecte des contributions a été réalisée par les OPCO.
 
@@ -1837,7 +1778,6 @@ Sur l’exercice, France compétences a réparti 10,8 Mds€ entre l’ensemble
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 65 -->
 
 La péréquation interbranches est calculée sur les engagements de l’année antérieure, elle permet de couvrir les OPCO dans leur financement des contrats d’alternance (contrats d’apprentissage, contrats de professionnalisation et promotion par l’alternance), ous réserve de respecter les dispositions prévues par le code du travail, complétées des décisions du conseil d’administration de France compétences.
 
@@ -1879,7 +1819,6 @@ En produits, France compétences a perçu 8 007 M€ sur l’exercice 2021 (cont
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 66 -->
 
 Le résultat de l’exercice 2021 (résultat d’activité, résultat de fonctionnement, résultat financier, résultat exceptionnel) est de -2 906 M€, contre un résultat de – 4 621 M€ en 2020, + 240 M€ sur 2019 et un report à nouveau au 31 décembre 2019 de 348 M€.
 
@@ -1906,7 +1845,6 @@ Chaque centre de formation d'apprentis à l'obligation de mettre en place une co
 Après une large concertation avec les réseaux de CFA, la première campagne de remontée des données des comptabilités analytiques s’est déroulée avec succès d’avril à juillet 2021.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 67 -->
 
 1 700 organismes ont remonté leurs éléments de charges et de produits 2020 (soit 95% des CFA), certification par certification, pour environ 660 000 apprentis déclarés. L’ensemble de ces éléments constitue une base solide d’environ 2,5 millions de données, permettant d’observer des charges moyennes par certification, par niveau et par domaine de spécialité, pour l’année 2020.
 
@@ -1937,7 +1875,6 @@ La plus forte mobilisation du CEP en 2021 résulte également de la plus forte m
 France compétences a par ailleurs rénové le site www.mon-cep.org.
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 68 -->
 
 Le pilotage des opérateurs régionaux par France compétences s’est renforcé en 2021, avec notamment un premier exercice d’audit, la continuité et le renforcement du contrôle de service fait, l’élaboration d’un référentiel de la qualité de la délivrance du service, un travail sur les délais et l’accessibilité des sites et un suivi resserré en continu de chacun des opérateurs par les référents régionaux de France compétences. Enfin, les taux de satisfaction restent très bons (91% pour le 1ier niveau de service, 87% pour le 2nd).
 
@@ -1970,7 +1907,6 @@ Enfin, 2022 sera marqué par le renouvellement de toutes les instances de France
 ###### 1.1 Une répartition financière sur 2022
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 69 -->
 
 <!-- tableau id=p069-t131 pages=69 -->
 - **Titre** : Le budget initial de France compétences est assis sur un total de prévision de dépenses de 13 336 M€, arrêtée par le CA du 25 novembre 2021 :
@@ -2003,7 +1939,6 @@ Ce nouvel emprunt, et les sujets financiers sous-jacents, feront l’objet d’u
 ###### 2.2.2 L’activité des opérateurs de compétences (OPCO)
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 70 -->
 
 ###### Fiche d’identité des OPCO :
 
@@ -2014,7 +1949,6 @@ Un contrôleur général des finances publiques et un commissaire du Gouvernemen
 Dans le cadre de la réforme de 2018, les branches professionnelles qui géraient antérieurement 20 organismes paritaires collecteurs agréés (OPCA) ont constitué, en remplacement, 11 opérateurs de compétences (OPCO). L’Etat a agréé ces 11 OPCO au 1er avril 2019. Le « périmètre » des entreprises adhérentes de chaque OPCO respecte un champ d’activités économiques cohérent et distinct de celui des autres OPCO.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 71 -->
 
 <!-- tableau id=p071-t096 pages=71 -->
 | Opérateurs de compétences | Secteurs économiques principaux | Nombre de branches adhérentes | Nombre d'entreprises adhérentes | Nombre de salarié(e)s associé(e)s | Fonds gérés en 2021 * (en millions d'€) |
@@ -2033,7 +1967,6 @@ Dans le cadre de la réforme de 2018, les branches professionnelles qui géraien
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 72 -->
 
 * Les fonds gérés regroupent les produits comptabilisés suivants : les contributions des entreprises au titre des sections financières développement des compétences, alternance, contribution conventionnelles et versements volontaires et les dotations de France compétences au titre du plan de développement des compétences et de la péréquation pour le financement de l’alternance. [NB : hors reliquats de financement du CPF en 2020]
 
@@ -2066,7 +1999,6 @@ La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel 
 Le niveau de prise en charge annuel est établi par diplôme ou titre professionnel ouvert à l’apprentissage, quels que soient le volume horaire de formation, la région ou le type d’établissement dans lequel la formation est délivrée. Le niveau de prise en charge est établi pour une période minimale de deux ans, sous réserve des modifications rendues nécessaires par la prise en compte des recommandations de France compétences.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 73 -->
 
 ###### Le processus de détermination des niveaux de prise en charge
 
@@ -2087,7 +2019,6 @@ Les nouveaux niveaux de prise en charge déterminés à la suite de cet exercice
 En sus du niveau de prise en charge, les opérateurs de compétences financent aussi un certain nombre de frais annexes aux contrats d’apprentissage en fonction de leur spécificité. Ces frais annexes peuvent inclure des frais de restauration, d’hébergement, de premier équipement pour les apprentis ou encore de mobilité européenne ou internationale.
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 74 -->
 
 De plus, il convient de noter que le niveau de prise en charge peut être majoré par l’opérateur de compétences dans deux cas distincts :
 
@@ -2117,7 +2048,6 @@ En 2021, les opérateurs de compétences ont aussi pris en charge financièremen
 ###### 2.2.2.2 Les dépenses des OPCO au titre du développement des compétences
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 75 -->
 
 ###### Le financement des plans de développement des compétences des entreprises de moins de 50 salariés
 
@@ -2156,7 +2086,6 @@ Ces financements supplémentaires aux contributions légales ne sont pas répart
 ###### Part des contributions conventionnelles sur la totalité de la collecte des OPCO :
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 76 -->
 
 Au titre de l’année 2021 (déclaration des OPCO)
 
@@ -2175,7 +2104,6 @@ Au titre de l’année 2021, les OPCO ont comptabilisé à ce titre un montant d
 ###### Financement de la section « Versements volontaires »
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 77 -->
 
 <!-- tableau id=p077-t094 pages=77 -->
 | en millions d'euros | 2020 | 2021 | Evolution 2021/2020 |
@@ -2213,7 +2141,6 @@ Pour ne pas avoir de rupture de gestion FNE dans certains secteurs fin 2021 (ind
 Pour l’année 2021, le nombre de parcours / salariés s’établit à 378 237, à la demande de 39 848 entreprises pour près de 12,8 millions d’heures de formation engagées.
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 78 -->
 
 Le budget engagé par les OPCO au 31/12 a fortement progressé en fin d’année 2021 à 451,2 M€ :
 
@@ -2236,12 +2163,10 @@ La catégorie d’entreprises en mutation économique et / ou reprise d’activi
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 79 -->
 
 #### Les 15 principaux secteurs d’activité ayant fait appel au FNE Formation sont les suivants en 2021 :
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 80 -->
 
 <!-- tableau id=p080-t086 pages=80 -->
 | Secteur (A38) | Nombre de salariés engagés | Répartition |
@@ -2274,14 +2199,12 @@ Le FNE reste ainsi en 2022 un outil souple, capable d’apporter des réponses d
 Par ailleurs, dans le champ industriel, l’accompagnement à la transition écologique est déjà un motif de recours au FNE formation. Pour preuve, les premiers dossiers permettant d’acquérir les compétences en matière de batteries électriques sont en cours d’instruction. Cela s’inscrit notamment dans le cadre de la convention conclue avec InnoEnergy soutenu par la Commission européenne. Le secteur automobile qui fait face à des mutations technologiques d’ampleur du fait notamment de la transition énergétique et de la généralisation des nouvelles énergies comme le gaz ou l’électricité, mobilise d’ores et déjà le FNE-formation.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 81 -->
 
 Enfin, le FNE formation est déjà un levier utilisé par les entreprises pour concourir au retour de la souveraineté industrielle.
 
 En prévision 2023, le FNE pourrait être davantage ciblé sur la transition écologique, la souveraineté énergétique et alimentaire, avec l’objectif de favoriser l’objectif de plein emploi par le maintien et le développement des compétences des salariés. Le FNE s’inscrit ainsi clairement dans la planification écologique, tout en restant capable d’apporter des réponses de formation adaptées en cas de crise. En complément, il est à noter que le FNE Formation financera les formations des agents de sécurité pour la tenue de la coupe du monde de rugby 2023 et les jeux olympiques 2024 en France.
 
 <!-- p. 82 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 82 -->
 
 ###### 2.2.3 L’activité des commissions paritaires interprofessionnelles régionales au titre du financement des projets de transition professionnelle ;
 
@@ -2308,7 +2231,6 @@ A l’issue de son parcours de formation, la suspension du contrat de travail du
 Les associations Transitions Pro disposent d’une gouvernance paritaire dont les membres sont les représentants des organisations syndicales de salariés et des organisations professionnelles d’employeurs. Agréées par l’administration dans chaque région métropolitaine ainsi qu’en Guadeloupe, en Guyane, en Martinique, à Mayotte et à La Réunion, les commissions paritaires interprofessionnelles régionales ont pour principale mission de procéder à l’instruction et à la prise en charge des projets de transition professionnelle (PTP) ainsi que l’examen du projet de reconversion professionnelle des démissionnaires.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 83 -->
 
 Les ressources dont disposent les commissions paritaires interprofessionnelles régionales pour l’accomplissement de leurs missions sont attribuées par décision du conseil d’administration de France compétences.
 
@@ -2347,7 +2269,6 @@ En 2020, les associations de Transitions Pro avaient perçu 495M€ destinés à
 7 FAF N-S ont été habilités par l’Etat en application de l’article R. 6332-68 du code du travail. 2 FAF sont créés au sein de deux OPCO. Statuts : Ce sont des fonds à la personnalité morale constitués par les branches des professions non-salariées, des travailleurs indépendants ou des professions libérales, ou créés au sein d’un opérateur de compétences. Champ d’intervention : national ETP : 181 Principaux textes applicables : articles L. 6332-9 à L. 6332-12, R. 6332-63 à R. 6332-77-1 du code du travail et L. 718-2-1 et R. 718-19 à R. 718-22 du code rural et de la pêche maritime.
 
 <!-- p. 84 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 84 -->
 
 La gestion des contributions versées par les travailleurs indépendants est assurée par les différents FAF, qui sont habilités soit par le ministère de l’économie et des finances (la Direction générale des entreprises), soit par le ministère chargé de la formation professionnelle (la Délégation générale à l’emploi et à la formation professionnelle).
 
@@ -2378,7 +2299,6 @@ A noter que la prise en charge des formations par les FAF est soumise à la livr
 Les charges de fonctionnement se sont levées globalement pour les 7 fonds à 28 M€ en 2021.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 85 -->
 
 ###### 2.2.5 La caisse des dépôts et consignation gère le financement du Compte personnel de formation (CPF).
 
@@ -2419,7 +2339,6 @@ La dynamique positive entamée en 2020 se poursuit en 2021 : plus de 2 millions 
 En 2021, France compétences a alloué 2,0Md€ au cours de l’année afin de financer les droits CPF mobilisés et donc payer les organismes de formation.
 
 <!-- p. 86 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 86 -->
 
 L’abondement par Pôle emploi : Au total, 1,18 million de dossiers de formation adressés par des demandeurs d’emploi ont été acceptés, pour un coût pédagogique total de 1,39 milliard €, dont 1,18 milliard € financés en autonomie (uniquement avec les montants disponibles sur les CPF), 115,6 millions € par Pôle emploi, et 98,3 millions € par d’autres financeurs. Au 31 décembre 2021, 72 496 dossiers ont été abondés par Pôle emploi, pour un montant total de 115,6 M€, soit un montant moyen pris en charge par Pôle emploi à hauteur de 1 600 €. Pour la seule année 2021, plus de 40 000 dossiers ont été abondés par Pôle emploi.
 
@@ -2444,7 +2363,6 @@ Droit correctif
 Droit supplémentaire TOTAL
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 87 -->
 
 <!-- tableau id=p087-t114 pages=87 -->
 |  |  |  |  |  |  |
@@ -2484,7 +2402,6 @@ AGORA représente l’unique référentiel national sur les parcours de la Forma
 - Simplifier la charge administrative des opérateurs de la Formation Professionnelle, autour du principe du « dites-le nous une fois » - Décloisonner les silos de données à travers la mise en place d’une unique source d’informations, fiable et exhaustive
 
 <!-- p. 88 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 88 -->
 
 - Améliorer le suivi et l’accompagnement dans le parcours des usagers à travers des échanges systématiques d’informations entre les opérateurs en charge de l’accompagnement et ceux en charge de la formation - Fournir aux pouvoirs politiques les informations incontournables sur les effets des politiques de formation en produisant des données consolidées sur les parcours de formation et leurs déterminants
 
@@ -2499,7 +2416,6 @@ Pensé comme un « hub » de données, le déploiement opérationnel du projet A
 Ce sont, dès lors, des règles d’alimentation en données d’Agora par les différents acteurs qui ont été fixées d’une part, des droits d’accès aux données pour les acteurs concernés d’autre part.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 89 -->
 
 ###### 2.3. L’Unédic
 
@@ -2536,7 +2452,6 @@ Le taux d’inflation pour les dépenses matérielles
 ###### Dépenses de formation statutaire et professionnelle et évolution depuis 2017
 
 <!-- p. 90 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 90 -->
 
 <!-- tableau id=p090-t114 pages=90 -->
 |  | Formation statutaire | Formation professionnelle | Ensemble |
@@ -2578,7 +2493,6 @@ Les dépenses de formation comprennent les dépenses de fonctionnement, les dép
 Sources : Enquêtes annuelles Formation, DGAFP - SDessi.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 91 -->
 
 ###### 3.2. Les agents territoriaux Synthèse :
 
@@ -2610,7 +2524,6 @@ Les contrats 2021 restant couverts par l’ancien dispositif, le Conseil d’adm
 Il convient enfin de souligner que le produit de la cotisation de formation des agents territoriaux finance d’autres missions statutaires confiées au CNFPT : transfert de ressources aux centres de gestion pour 24,3 M€, gestion de la carrière des agents A+ pour 5,1 M€ et dépenses de fonctionnement du Conseil supérieur de la fonction publique territoriale pour 0,1 M€. Le CNFPT a dépensé 27,7 M€ pour l’apprentissage.
 
 <!-- p. 92 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 92 -->
 
 Dépenses réelles de fonctionnement par fonction
 
@@ -2648,7 +2561,6 @@ Le CNFPT assure près de 2/3 des journées de formation des agents confiés à l
 [^19]: 19 Source : synthèse nationale des rapports sur l’état des collectivités territoriales au 31 décembre 2017 – document élaboré en partenariat par le CNFPT et la direction générale des collectivités locales (DGCL) - Décembre 2020.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 93 -->
 
 Concernant les formations payantes, on note une progression de près de 12,5 % de ces recettes entre 2020 et 2021 à 10,5 M€. Cette évolution est imputable principalement aux recettes générées par l’activité réglementaire de la filière Police municipale avec une progression de 46,5 % (8,2 M€ en 2021 contre 5,6 M€ en 2020).
 
@@ -2677,7 +2589,6 @@ Le plan de formation, auquel les établissements doivent consacrer au minimum 2,
 L’enveloppe du Congé de Formation Professionnelle (CFP), d’un montant de 0,20 % de la masse salariale du personnel non médical (y compris les sages-femmes), donne la possibilité aux agents hospitaliers de suivre des actions de formation à leur initiative (reconversion, réalisation d’un projet individuel…) en sollicitant auprès de leur employeur un congé de formation professionnelle. Cette enveloppe peut également financer des actions de formation permettant de réaliser un bilan de compétences (BC) ou une validation des acquis de l’expérience (VAE).
 
 <!-- p. 94 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 94 -->
 
 Depuis 2007, une contribution obligatoire des établissements au Fonds Mutualisé de financement des Études relatives à la Promotion professionnelle (FMEP) a été instaurée pour financer la promotion professionnelle des personnels hospitaliers. Depuis 2009, son taux s’établit à 0,60 % de la masse salariale du personnel non médical (y compris les sages-femmes).
 
@@ -2706,7 +2617,6 @@ De plus, la mobilisation de financements complémentaires constitue un levier im
 - 2 518K€ dans le cadre de partenariats avec les conseils régionaux, les collectivités territoriales et les agences régionales de santé.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 95 -->
 
 Par ailleurs, l’Opca ANFH met en œuvre depuis janvier 2013 le dispositif du développement professionnel continu (DPC) rénové par la loi n°2016-41 de modernisation du système de santé et le décret n°2016-942 du 8 juillet 2016 relatif à l'organisation du développement professionnel continu des professionnels de santé. La loi du 26 janvier 2016 a profondément réformé le dispositif de DPC en le recentrant sur la pratique et les processus de prise en charge des patients dans un objectif d’amélioration de la qualité et de la sécurité des soins. Ce dispositif vise les professionnels de santé  paramédicaux inscrits au code de la santé publique, les sages-femmes, les médecins, les chirurgiens-dentistes et les pharmaciens.
 
@@ -2725,7 +2635,6 @@ En 2021, l’ANFH compte 584 établissements publics de santé adhérant au DPC 
 3) Evolution notable : Dans le cadre du plan de relance européen pour la politique de cohésion 2014-2020, le règlement REACT-EU a permis d’allouer au programme national FSE 2014-2020 une enveloppe supplémentaire  de 800 M €  sur les années 2021 à 2023 pour faire face aux conséquences de la crise sanitaire de la Covid 19 sur le marché du travail et sur l’insertion professionnelle des personnes les plus fragiles.
 
 <!-- p. 96 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 96 -->
 
 ###### 4.1. Le Fonds social européen (FSE) et ses objectifs structurels
 
@@ -2791,7 +2700,6 @@ Pour la période 2014-2020, la France bénéficie d’un montant total de fonds 
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 97 -->
 
 L’Etat gère un montant de 4,4 milliards d’euros mis en œuvre au travers :
 
@@ -2814,7 +2722,6 @@ En 2021, un nouvel axe 5 a permis d’intégrer les crédits REACT-EU. Cet axe p
 Un peu plus de 1,9 Mds € (34% du montant du programme Emploi et inclusion gérés par l’Etat) sont alloués aux 127 Organismes intermédiaires (O.I) via des conventions de subventions globales.
 
 <!-- p. 98 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 98 -->
 
 Les principaux O.I sont d’une part les 79 conseils départementaux disposant d’une dotation en gestion déléguée de 519 M € et d’autre part les Plans Intercommunaux pour l’Insertion et l’Emploi (PLIE) qui disposent d’une enveloppe de l’ordre de 200M€. Pôle emploi est le troisième organisme intermédiaire avec une dotation à hauteur de 300 M€. Le Fonds paritaire de sécurisation des parcours professionnels (FPSPP), devenu France Compétences, a programmé plus de 200M € dédiés au financement du contrat de sécurisation professionnelle, mission qui a été reprise par Pôle Emploi à partir de 2019 et jusqu’à la fin de la période de programmation. Le montant des interventions du FSE dans le champ de la formation professionnelle s’élève à 829 M € en cumul au 31/12/2021 au titre du PON FSE et de l’IEJ. Les crédits FSE et IEJ dans ce périmètre sont mobilisés en particulier en soutien du contrat de sécurisation professionnelle et de la formation de salariés qui en bénéficient le moins via les opérateurs de compétences (OPCO) et de l’accueil et de l’orientation des jeunes par les missions locales. La formation professionnelle des demandeurs d’emploi relève des conseils régionaux.
 
@@ -2846,7 +2753,6 @@ Avec une enveloppe de 388 M € répartie sur 17 territoires éligibles, le vole
 ###### 4.3. Niveau d’exécution des programmes 2014-2020 au 31 décembre 2021
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 99 -->
 
 Sur le programme Initiative pour l’emploi des jeunes (IEJ), près de 113 % des crédits étaient programmés au 31 décembre 2021 (759 M€ pour 760 opérations), 557 M€ ont été déclarés à la Commission européenne.
 
@@ -2881,7 +2787,6 @@ Le nouveau programme 2021-2027 met l’accent sur l’inclusion sociale, les tra
 Le développement de la mobilité européenne et internationale des alternants, notamment la mobilité longue, demeure une priorité pour le ministère du travail. Dans le cadre de la présidence française de l’union européenne, une conférence ministérielle sur la mobilité des apprentis a été organisé le 19 janvier à la Sorbonne. Des travaux se poursuivent avec toutes les parties prenantes (OPCO, CFA).
 
 <!-- p. 100 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 100 -->
 
 ###### 2) Chiffres clés de l’agence Erasmus + France / Education formation
 
@@ -2916,17 +2821,14 @@ L’année 2021 a encore été marquée par la crise sanitaire et les restrictio
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 101 -->
 
 <!-- p. 102 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 102 -->
 
 # QUATRIÈME PARTIE
 
 ### Les interventions en matière de formation professionnelle
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 103 -->
 
 ###### 1. Les dispositifs
 
@@ -2947,7 +2849,6 @@ Le contrat d’apprentissage s’adresse à des jeunes de 16 à 29 ans souhaitan
 En 2021, 853 800 nouvelles entrées en contrats en alternance ont été comptabilisés : 733 200 nouveaux contrats d’apprentissage (dont 21 500 du secteur public) et 120 600 nouveaux contrats de professionnalisation (dont 66 900 concernant des jeunes de moins de 26 ans). Les entrées en alternance ont augmenté de 32,7 % entre 2020 et 2021 (+38,2 % pour l’apprentissage et +6,9 % pour les contrats de professionnalisation), une hausse nettement supérieure à celle enregistrée entre 2019 et 2020 (+9,4 % ; +43,8 % pour l’apprentissage et - 48,4 % pour les contrats de professionnalisation).
 
 <!-- p. 104 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 104 -->
 
 ###### 1..............................................................................................................................L’apprentissag e
 
@@ -2962,7 +2863,6 @@ En 2021, 711 700 nouveaux contrats d’apprentissage ont débuté dans le secteu
 Les nouveaux contrats sont par ailleurs de plus en plus courts : le nombre de nouveaux contrats privés de moins de 18 mois augmente de +52,0 %, contre seulement +28,6 % pour les contrats plus longs. Les embauches dans le privé sont en hausse pour l’ensemble des secteurs d’activité, avec un dynamisme particulièrement marqué dans le secteur tertiaire (+44,7 %, contre +22,2 % dans l’agriculture, +26,1 % dans l’industrie, +22,6 % dans la construction). Au sein du tertiaire, la hausse est plus forte encore pour l’information et la communication (+61,2 %), l’administration publique, enseignement, santé humaine et action sociale (+65,3%). Les nouveaux contrats d’apprentissage du privé progressent à nouveau en 2021 dans le secteur de l’hébergement et la restauration (+21,7 %) après avoir marqué le pas en 2020 du fait du contexte sanitaire (+3,6 %). Au final, en 2021, le tertiaire regroupe 71,4 % des entrées en apprentissage du privé.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 105 -->
 
 En 2021, dans le privé, la croissance du nombre d’entrées en contrat d’apprentissage est d’autant plus forte que la taille de l’entreprise est élevée. Elle est de +32,2 % pour les entreprises de moins de 10 salariés, contre +50,2 % pour celles de 250 salariés ou plus.
 
@@ -3007,7 +2907,6 @@ Lecture : 711 673 contrats d’apprentissage privés ont commencé en 2021. Au
 Source : Système d'information sur l'apprentissage (SIA), Dares
 
 <!-- p. 106 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 106 -->
 
 Tableau 1 : Évolution du nombre de contrats commencés dans l’année par caractéristiques et caractéristiques des contrats d’apprentissage commencés en 2021
 
@@ -3086,7 +2985,6 @@ Tableau 1 : Évolution du nombre de contrats commencés dans l’année par cara
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 107 -->
 
 (1) En formation au centre de formation d'apprentis avant signature d'un contrat d'apprentissage ou situation inconnue. (2) Hors Mayotte. (3) Pour les CDI, il s'agit de la durée prévue de la période d'apprentissage. (4) Nomenclature agrégée fondée sur la NAF rév.2 : le soutien aux entreprises couvre les activités scientifiques et techniques et les services administratifs et de soutien. Lecture : le nombre de contrats d'apprentissage commencés dans l'année par des hommes augmente de 31,4% entre 2020 et 2021. 56,4% des contrats d'apprentissage commencés en 2021 concernent des hommes. Champ : France ; entrées en apprentissage du secteur privé. Source : Dares, Système d'Information sur l'Apprentissage.
 
@@ -3101,7 +2999,6 @@ Depuis le 1er janvier 2019, les employeurs de salariés en contrat de profession
 En 2021, 120 600 nouveaux contrats de professionnalisation ont été comptabilisés, soit une hausse de 6,9 % par rapport à 2020. Les entrées en contrat de professionnalisation repartent ainsi à la hausse après avoir chuté en 2020 (-48,4 % par rapport à 2019) et en 2019 (-7,1 % par rapport à 2018). Avec 136 500 personnes en contrat de professionnalisation fin 2021, le nombre de bénéficiaires recule de 18,0 % sur un an. Cette baisse traduit avec retard la forte baisse des entrées enregistrée en 2020 dans la mesure où une part significative des contrats, environ un quart, sont d’une durée supérieure à un an.
 
 <!-- p. 108 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 108 -->
 
 La dynamique des entrées en contrat de professionnalisation diffère selon l’âge : les entrées des moins de 26 ans reculent de 5,0 % entre 2020 et 2021 alors que celles de leurs aînés ont augmenté de 26,8 %. En 2021, 33,7 % des entrants en contrat de professionnalisation sont âgés de 30 ans ou plus.
 
@@ -3142,7 +3039,6 @@ Contrats commencés dans l'année par des personnes de moins de 26 ans Contrats 
 Lecture : en 2021, 120 600 contrats de professionnalisation ont commencé, dont 66 900 pour des personnes de moins de 26 ans. Au 31 décembre 2021, le nombre de personnes en contrat de professionnalisation s’élève à 136 500. Champ : France
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 109 -->
 
 Sources : Extrapro et enquête auprès des Opco ; traitement Dares.
 
@@ -3224,12 +3120,10 @@ Tableau 2 : Évolution du nombre de contrats commencés dans l’année par car
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 110 -->
 
 (1) Inclut la qualification obtenue dans le cadre de l’expérimentation étendant le contrat de professionnalisation à l’acquisition de compétences définies par l’employeur et l’opérateur de compétences. (2) Dans le cas des contrats à durée indéterminée, la durée correspond à la période d’action de professionnalisation. Il s’agit de la première phase du contrat qui s’effectue en alternance, à l’issue de laquelle le contrat de travail se poursuit dans le cadre d’un contrat de travail à durée indéterminée de droit commun. (3) Nomenclature agrégée fondée sur la NAF rév.2 : le soutien aux entreprises couvre les activités scientifiques et techniques et les services administratifs et de soutien. Lecture : entre 2020 et 2021, le nombre de contrats de professionnalisation signés par des hommes augmente de 7,6 %. En 2021, 51,8 % des contrats de professionnalisation sont signés par des hommes. Champ : France ; entrées en contrat de professionnalisation. Source : Extrapro et enquête auprès des Opco ; traitement Dares.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 111 -->
 
 ###### 1..............................................................................................................................Sources
 
@@ -3260,7 +3154,6 @@ Des différences entre régions existent, avec notamment un poids des jeunes dan
 Entrées en formation, ensemble et jeunes de moins de 26 ans, commandées par les Conseils régionaux en 2021
 
 <!-- p. 112 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 112 -->
 
 <!-- tableau id=p112-t085 pages=112 -->
 |  | Ensemble des entrées (1) | Entrées de personnes de moins de 26 ans (2) | Part des moins de 26 ans dans les entrées (3) = (2)/(1) |
@@ -3295,7 +3188,6 @@ Les formations en centre de rééducation professionnelle (CRP) sont attribuées
 Source : Dares, Brest. Champ : France, entrées en formations commandées par les Conseils régionaux par des stagiaires de la formation professionnelle en 2021.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 113 -->
 
 ###### 1.1.3. L’accueil et l’orientation des jeunes en difficulté
 
@@ -3335,7 +3227,6 @@ Parmi les 348 556 jeunes sortis d’un parcours contractualisé d’accompagneme
 Le PACEA constitue l’un des cadres contractuels de l’accompagnement des jeunes mis en œuvre par les missions locales, en application de l’article L. 5131-4 du code du travail. À la suite d’un diagnostic permettant d’identifier les besoins et les attentes de chaque jeune, le PACEA est composé de phases d’accompagnement pouvant varier dans leur durée et leur intensité, dans la limite de 24 mois d’accompagnement consécutifs au total.
 
 <!-- p. 114 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 114 -->
 
 Un jeune accompagné dans ce cadre peut se voir accorder, en fonction de sa situation, de ses ressources et de ses besoins pendant le parcours, le bénéfice d’une allocation ponctuelle. Cette allocation ne peut excéder 520 euros par mois et est plafonnée à six fois ce montant mensuel par an. En 2021, 241 501 jeunes ont touché au moins une fois une allocation dans l’année.
 
@@ -3381,7 +3272,6 @@ Mis en œuvre depuis le 1er mars 2022 par Pôle emploi et les missions locales, 
 Dans la continuité du plan «1 Jeune,1 Solution », et succédant à la Garantie jeunes qui était mise en œuvre uniquement par les missions locales, le contrat d’engagement jeune propose en effet un accompagnement personnalisé, par un référent unique, global et intensif, qui se caractérise notamment par une mise en activité du jeune au moins 15 heures par semaine.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 115 -->
 
 L’appréciation du conseiller sur les besoins du jeune, leur adéquation avec les offres de services de Pôle emploi, des missions locales et plus généralement les offres mobilisables sur le territoire, et sa motivation constituent les critères de décision premiers d’orientation en CEJ.
 
@@ -3412,7 +3302,6 @@ Au 31 juillet 2022, 142 500 bénéficiaires sont entrés en accompagnement :
 Sur le plan budgétaire, il est prévu pour 2023 :
 
 <!-- p. 116 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 116 -->
 
 - 888 M€ pour l’allocation (CEJ et GJ), dont 153 M€ pour les jeunes suivis par Pôle emploi et 735 M€ pour les jeunes suivis par les missions locales ;
 
@@ -3443,7 +3332,6 @@ Par ailleurs, depuis 2018 et l’instruction relative au développement des éco
 En 2023, les crédits inscrits au PLF s’élèvent à 30,5M€, prenant en compte dans la budgétisation les crédits financés par le PIC pour soutenir les projets de création ou d’extension des E2C.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 117 -->
 
 <!-- tableau id=p117-t120 pages=117 -->
 - **Titre** : b. Bilan d’activité et des résultats
@@ -3479,7 +3367,6 @@ Par ailleurs, les E2C contribuent par le biais de leur offre d’accompagnement 
 L’EPIDE est un établissement public administratif créé par l’ordonnance n° 2005-883 du 2 août 2005, régi par les articles L. 3414-1 et suivants du code de la défense. L’EPIDE organise des formations et des actions d’insertion au profit de jeunes sans diplôme, sans titre professionnel ou en voie de marginalisation sociale, ayant souscrit un contrat dit de « volontariat pour l’insertion ». Il leur offre une remise à niveau scolaire ainsi qu’un accompagnement social et professionnel ; les volontaires bénéficient d’une offre d’hébergement de semaine et, pour les plus marginalisés, également un internat de week-end.
 
 <!-- p. 118 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 118 -->
 
 L’offre de service de l’EPIDE repose sur l’articulation d’une vie collective dans un cadre structurant d’inspiration militaire et d’un parcours citoyen en lien avec la vie civile. Cet accompagnement est délivré par des équipes chargées de mettre en œuvre une pédagogie originale, alliant le suivi individuel, la dynamique du collectif et un accompagnement pluridisciplinaire.
 
@@ -3518,7 +3405,6 @@ Le contrat d’objectifs et de performance (COP) récemment signé par les minis
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 119 -->
 
 ###### c. Moyens humaines et financiers
 
@@ -3533,7 +3419,6 @@ L’EPIDE bénéficie, en complément, d’un co-financement de l’Union europ�
 Opérateur de l’Etat, l’EPIDE se voit appliquer un plafond autorisé d’emplois établi à 1 136 ETPT dans la loi de finances pour 2022. En 2021, les effectifs de l’EPIDE représentaient 1065 ETPT.
 
 <!-- p. 120 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 120 -->
 
 <!-- tableau id=p120-t085 pages=120 -->
 |  | Exécution Ministère | Subvention pour charge de service public (SCSP) | Total SCSP | Contribution FSE | Dotation Plan d'Investissement dans les Compétences | Total |
@@ -3572,7 +3457,6 @@ Durant l’année 2022, 107 centres AFPA ont la possibilité de proposer 19 000 
 ###### 1.2. Les salariés
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 121 -->
 
 ###### 1.2.1 Le plan de développement des compétences
 
@@ -3606,7 +3490,6 @@ La diminution simultanée du nombre d’heures de formation et du taux d’accè
 20 Ce périmètre sera désigné comme le « champ réduit » dans la suite de cette partie.
 
 <!-- p. 122 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 122 -->
 
 formation dans l’année par salarié * entreprises de 10 salariés ou plus du secteur marchand non agricole. ** Données provisoires. Source : Céreq-Dares-France compétences, Enquête Formation Employeur – européenne (EFE-e) 2020 et enquêtes CVTS 4 et 5; traitements Dares. Données provisoires. Champ : Entreprises du secteur privé, France métropolitaine.
 
@@ -3638,7 +3521,6 @@ L’accès des salariés à la formation est fortement lié à la taille de l’
 21 Les analyses qui suivent portent sur le champ élargi de l’Enquête Formation Employeur (EFE-e) 2020, soit les entreprises de l’ensemble du secteur privé, toute taille confondue.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 123 -->
 
 <!-- tableau id=p123-t085 pages=123 -->
 |  |  |  |  |
@@ -3666,7 +3548,6 @@ Près de deux tiers des heures de formation suivies concernent des formations ex
 ###### Graphique 1. Répartition des heures de formation selon que la formation est dispensée en interne ou en externe selon la taille de l’entreprise
 
 <!-- p. 124 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 124 -->
 
 65% Heures de cours et stages in-ternes Heures de cours et stages ex-ternes
 
@@ -3743,7 +3624,6 @@ De 50 à 249 salariés
 1000 salariés et plus
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 125 -->
 
 Source : Céreq-Dares-France compétences, Enquête Formation Employeur – européenne (EFE-e) 2020 ; traitements Dares. Données provisoires. Champ : Heures de formation suivies dans l’année ; Entreprises du secteur privé, France métropolitaine.
 
@@ -3778,7 +3658,6 @@ Parmi ces prises en charge des plans de développement des compétences, les ent
 Les femmes représentent 42 % des stagiaires.
 
 <!-- p. 126 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 126 -->
 
 <!-- tableau id=p126-t122 pages=126 -->
 - **Titre** : La répartition des stagiaires par catégorie professionnelle est la suivante :
@@ -3823,7 +3702,6 @@ Il ressort de l’examen des actions de formation toutes catégories prises en c
 Pour les bénéficiaires, la formation profite principalement aux employés (37 %) et aux ouvriers (28 %). La catégorie d’âge des 35 à 44 ans est prépondérante (27 %) et celle de 25 à 34 ans représente 26 %.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 127 -->
 
 A noter que 48 % de ces financements sont alloués à la prise en charge de formations des salariés d’entreprises de plus de 50 salariés.
 
@@ -3868,7 +3746,6 @@ Pour pouvoir accéder à ce dispositif, ces salariés ne doivent pas avoir attei
 Organisation : La formation organisée au titre de Pro-A repose sur l’alternance entre des actions de formation ou des actions permettant de faire valider les acquis de l’expérience délivrés par l’organisme de formation (formation « théorique ») et des activités professionnelles en entreprise, en lien avec la formation suivie (formation « pratique »). Un avenant au contrat de travail du salarié doit être conclu pour la période de Pro-A. Lorsque la Pro-A se déroule sur le temps de travail, la rémunération doit être maintenue.
 
 <!-- p. 128 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 128 -->
 
 Certifications éligibles : Les listes des certifications éligibles à la Pro-A doivent être définies au sein d’accords de branche étendus. L'extension de ces accords est subordonnée au respect des critères de forte mutation de l'activité et de risque d'obsolescence des compétences pour les familles de métiers visées.
 
@@ -3896,7 +3773,6 @@ La liste ci-dessous indique le secteur des entreprises qui relèvent de chaque o
 -AFDAS – : Culture, médias, loisirs, sport - ATLAS :  services financiers et conseil - Uniformation : cohésion sociale - AKTO : entreprises à forte intensité de main d’œuvre - OCAPIAT : agriculture, pêche, agroalimentaire - 2I : interindustriel - Constructys : Construction - Mobilités : transports, voyages, distribution - Entreprises de proximité : artisanat professions libérales, services de proximité - Santé
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 129 -->
 
 -Opcommerce : commerce
 
@@ -3947,7 +3823,6 @@ Le nombre de parcours Pro-A a progressé sous l’effet combiné de trois dynami
 - En dernier lieu, les parcours sont de plus en plus nombreux car les partenaires sociaux, les salariés et les employeurs commencent à réellement s’approprier ce dispositif encore récent.
 
 <!-- p. 130 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 130 -->
 
 ###### 1.2.4. Le compte personnel de formation (CPF)
 
@@ -3984,7 +3859,6 @@ En 2021, un utilisateur du CPF sur trois est un demandeur d’emploi et un utili
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 131 -->
 
 Avec 82 heures en moyenne en 2021, les formations suivies par les demandeurs d’emploi sont plus longues que celles des salariés (50 heures en moyenne). La proportion des formations pour lesquelles la durée est renseignée a fortement augmenté entre 2020 et 2021, pour atteindre, sur le 2nd semestre 2021, 100 % pour les demandeurs d’emploi et 90 % pour les salariés & autres.
 
@@ -4019,7 +3893,6 @@ Il existe des différences de choix de formation entre les salariés et les dema
 Par ailleurs, en 2021, sur 10 formations financées par le CPF : - Six étaient liées à une certification enregistrée au répertoire spécifique - Trois visaient la mise en œuvre d’un projet professionnel tel que l’accompagnement à la validation des acquis de l’expérience (VAE), l’aide à la création ou la reprise d’entreprise (ACRE), la réalisation d’un bilan de compétences, ou encore la formation aux différents permis de conduire - Une préparait à un titre ou un diplôme attestant d’une qualification professionnelle enregistrée au répertoire national des certifications professionnelles (RNCP).
 
 <!-- p. 132 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 132 -->
 
 La certification des compétences complémentaires visées par le répertoire spécifique est en moyenne facturée 1 250 € en 2021, quand celle des compétences professionnelles visées par le RNCP atteint 2 060 €. Le coût moyen des formations hors répertoire national oscille autour de 1 100 € pour le permis de conduire et la VAE et atteint 1 470 € pour l’ACRE et 1 640 € pour le bilan de compétences.
 
@@ -4034,7 +3907,6 @@ Sources : Rapport annuel de gestion 2020. Mon compte formation. De la caisse de
 En 2021, l’enveloppe dédiée par France Compétences au financement des PTP s’est élevé à 554M€ (dont relance) et a permis de financer 19 921 projets de transition professionnelle. 488M€ ont directement permis de financer des parcours de reconversion, le reste de l’enveloppe représentant essentiellement les frais de gestion des Transitions Pro et les frais liés à la maintenance et au développement de leur système d’information.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 133 -->
 
 L’accompagnement des mutations économiques et des transitions professionnelles est devenu une priorité depuis l’éclatement de la crise sanitaire qui accentué et accéléré les évolutions des besoins en compétences. Dans ce contexte, une dotation de 100M€ a été versée aux Transitions Pro dans le cadre du Plan national de relance et de résilience afin de financer des projets de transition professionnelle visant exclusivement des métiers à forte perspective d’emploi et/ou des projets de salariés issus de secteurs d’activité dont le taux d’emploi diminue. Toutefois, malgré l’exécution de cette dotation complémentaire, 17% des PTP éligibles à la prise en charge par les Transitions Pro n’ont pu être financés.
 
@@ -4074,7 +3946,6 @@ Les projets de transition professionnelle financent le plus souvent des actions 
 2020 2021
 
 <!-- p. 134 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 134 -->
 
 <!-- tableau id=p134-t085 pages=134 -->
 | Durée de l'action de formation | Nombre de PTP | Proportion (%) | Nombre de PTP | Durée en % |
@@ -4120,7 +3991,6 @@ S’agissant de la mise en œuvre des PTP en 2022, 11 489 PTP ont fait l’obje
 Dans un contexte où les mutations économiques se sont accélérées pendant la crise sanitaire, « Transitions collectives » est un dispositif encadré en 2021 par l’instruction DGEFP/SDPFC/MDFF/2021/13 du 11 janvier 2021 qui s’adresse à des salariés dont l’emploi est menacé, qui se positionnent vers un métier porteur localement. Il a pour objectif d’organiser une transition d’un métier vers un autre en évitant un licenciement mais également de répondre efficacement aux besoins de recrutement dans tous les territoires. Une enveloppe de 200 M€ lui a été attribuée en 2021.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 135 -->
 
 Il doit se construire en s’appuyant sur des plateformes d’appui aux transitions professionnelles qui visent à faciliter la mise en relation des entreprises ayant des salariés qui souhaitent se reconvertir et des entreprises ayant des besoins de recrutement sur un même bassin d’emploi.
 
@@ -4161,7 +4031,6 @@ Un an après le lancement de ce dispositif, il est apparu nécessaire d’en fai
 ###### a. Description du dispositif
 
 <!-- p. 136 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 136 -->
 
 Le contrat de sécurisation professionnelle (CSP) a vocation à accompagner les salariés licenciés pour motif économique des entreprises non soumises à l'obligation de proposer un congé de reclassement (entreprises de moins de 1 000 salariés ou entreprises en redressement ou liquidation judiciaire, quelle que soit leur taille).
 
@@ -4190,7 +4059,6 @@ Par ailleurs, la crise sanitaire et le contexte économique ont eu des effets s�
 -Pour les salariés licenciés ayant adhéré au CSP au premier trimestre 2021, le taux de persistance à douze mois est en hausse : 65 % des entrants sont toujours inscrits à Pôle emploi un an après leur adhésion au CSP contre 53 % pour les entrants du quatrième trimestre 2018, dernière cohorte non affectée par la crise. En outre, la durée passée en CSP reste légèrement supérieure à celle observée avant crise (10 mois pour les entrants au troisième trimestre 2020 contre 9,1 mois pour ceux du quatrième trimestre 2018) ; - En 2020 et 2021, les entrées en formation ont été plus nombreuses en particulier depuis le deuxième trimestre 2020. Te taux de recours à une formation des nouveaux entrants se situe entre 30 % et 37 % selon les trimestres depuis le deuxième trimestre 2020, alors qu’il était inférieur à 30% en 2019 et compris entre 20 et 25% en 2018 ; - Le nombre de salariés licenciés pour motif économique ayant adhéré au CSP et qui ont connu une période travaillée en cours de CSP est en baisse pour les bénéficiaires entrés en CSP entre fin 2019 et début 2020. En 2021, l’accès à des périodes d’emploi s’est amélioré mais reste inférieur au niveau observé depuis 2015 (environ 25% des adhérents CSP ont connu une période travaillée en 2020 contre près d’un tiers au cours des années antérieures).
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 137 -->
 
 -
 
@@ -4213,7 +4081,6 @@ Les agents suivent en moyenne 3,4 jours de formation durant l’année 2020, con
 ###### Figure 1 : Effectifs en formation et nombre de jours de formation par ministère en 2020
 
 <!-- p. 138 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 138 -->
 
 <!-- tableau id=p138-t097 pages=138 -->
 | Ministère | Formation statutaire › Effectifs en formation | Formation statutaire › Nombre de jours | Formation statutaire › Nombre moyen de jours par agent(3) | Formation professionnelle › Effectifs en formation | Formation professionnelle › Nombre de jours | Formation professionnelle › Nombre moyen de jours par agent(3) | Ensemble › Effectifs en formation | Ensemble › Nombre de jours | Ensemble › Nombre moyen de jours par agent(3) |
@@ -4258,7 +4125,6 @@ Le nombre de jours de formation statutaire par agent est en moyenne plus faible 
 Le nombre de jours de formation statutaire est en moyenne de 5,1 jours par an pour les agents de catégorie B, de 3,1 jours par an par agent de catégorie C, contre 1 seul jour pour ceux de catégorie A. Ces écarts par catégorie hiérarchique s’expliquent par l’obligation de suivre une formation statutaire pour de nombreux corps de catégorie B et C (gardien de la paix, greffier, surveillant pénitentiaire, etc.).
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 139 -->
 
 ###### Figure 2 : Nombre moyen de jours de formation par agent selon la catégorie hiérarchique et le sexe en 2020
 
@@ -4277,7 +4143,6 @@ La formation professionnelle, en revanche, est une formation facultative, destin
 ###### Figure 3 : Nombre moyen de jours de formation professionnelle par agent selon le dispositif et la catégorie hiérarchique en 2020
 
 <!-- p. 140 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 140 -->
 
 <!-- tableau id=p140-t085 pages=140 -->
 | en nombre de jours | en nombre de jours › Catégorie A | en nombre de jours › Catégorie B | en nombre de jours › Catégorie C et ouvriers d’État | en nombre de jours › Ensemble des personnels | en nombre de jours › Répartition par dispositif (en %) |
@@ -4302,7 +4167,6 @@ La durée moyenne des actions de formation professionnelle baisse en 2020. En fo
 ###### c. Le compte personnel de formation (CPF)
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 141 -->
 
 Le compte personnel de formation (CPF) est entré en vigueur au 1er janvier 2017 en substitution au Droit individuel à la formation (DIF). Il permet à un agent désirant suivre une action de formation continue de prendre en charge tout ou partie du coût de la formation. En 2020, hors ministères de l’éducation nationale, de la jeunesse, des sports, de l’enseignement supérieur, de la recherche & de l’innovation et hors ministères sociaux, 4 250 stagiaires ont bénéficié de ce dispositif pour 22 720 jours de formation. Par rapport à 2019, à champ constant, le nombre de stagiaires mobilisant son CPF a été réduit de 15% et le nombre de jours mobilisés a été réduit de 2%.
 
@@ -4348,7 +4212,6 @@ La formation continue est destinée à maintenir ou à parfaire les compétences
 -leur adaptation immédiate au poste de travail ;
 
 <!-- p. 142 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 142 -->
 
 -leur adaptation à l'évolution prévisible des métiers ; - le développement de leurs qualifications ou l'acquisition de nouvelles qualifications.
 
@@ -4389,7 +4252,6 @@ Nombre moyen de jours de formation par agent en fonction : Nombre de jours de fo
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 143 -->
 
 ###### Les compétences du CNFPT en matière de formation
 
@@ -4412,7 +4274,6 @@ Le CNFPT accompagne les collectivités dans l’élaboration et la réalisation 
 Renforcée par la loi du 19 février 2007, l’action du CNFPT consiste également à inscrire l’apprentissage des fondamentaux dans le cadre des formations tout au long de la carrière. Le CNFPT déploie ainsi une offre d’accompagnement et de formation spécifique à la lutte contre l’illettrisme. 22 Les journées formation stagiaires (JFS) correspondent au nombre d’heures de présence des stagiaires, rapporté à la durée (en heures) fixée pour un jour. Les JFS représentent le rapport entre les journées formation (JF) et le nombre de stagiaires présents. Si 15 stagiaires sont présents à 5 journées de formation, cela représente 75 journées formation stagiaires.
 
 <!-- p. 144 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 144 -->
 
 L’accompagnement des agents dans l’élaboration de leur parcours individualisé de formation et de progression reste une préoccupation centrale pour le CNFPT. Il met à leur disposition différents outils et services pour faciliter cette progression : bilan professionnel, accompagnement à la validation des acquis de l’expérience (VAE) ou reconnaissance de l’équivalence des diplômes (RED).
 
@@ -4457,7 +4318,6 @@ En 2021, l’activité à distance représente 418 706 JFS sur les 1 820 388 JFS
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 145 -->
 
 ##### Répartition des formations du CNFPT par objectifs de formation stagiaires en JFS
 
@@ -4493,7 +4353,6 @@ La priorité donnée aux formations obligatoires et des préparations aux concou
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 146 -->
 
 ###### L’équilibre dynamique des offres de formations catalogues et des actions sur mesure
 
@@ -4558,7 +4417,6 @@ Les formations sur mesure (c’est-à-dire des formations construites sur demand
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 147 -->
 
 Source : rapport d’activité du CNFPT, INSEE, données SIASP au 31 décembre 2017 (retraitement CNFPT), Observatoire de l'emploi, des métiers et des compétences de la FPT du CNFPT. Autres : titulaires sans filière, contractuels, emplois aidés, inconnus
 
@@ -4613,7 +4471,6 @@ Les formations des policiers municipaux, et des sapeurs-pompiers professionnels 
 Plusieurs modifications réglementaires prises en application de la loi du 6 août 2019 ont ouvert la voie, en 2021, à de nouveaux dispositifs de formation pour les fonctionnaires actifs (policiers nationaux et gendarmes). Ces fonctionnaires d’État bénéficient à leur arrivée dans la police municipale, d’une formation initiale et d’une formation préalable à l’armement allégées.
 
 <!-- p. 148 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 148 -->
 
 Face à l’accroissement du recrutement des policiers municipaux et à l’évolution de leurs prérogatives, le CNFPT a décidé de renforcer les moyens qu’il dédie à cette filière. 25 postes spécifiques, dont deux affectés au siège, ont été créés. Parallèlement, la répartition des rôles entre les différentes structures de l’établissement (siège, espace de coopération interrégional et délégation) a été reconsidérée.
 
@@ -4644,7 +4501,6 @@ Les 54 e-communautés du CNFPT se sont imposées ces dernières années comme de
 [^23]: 23 Un stagiaire participant 1 heure à 1 séance webinaire à distance est comptabilisé une fois. Si la session comporte plus d’une séance webinaire à distance, il sera comptabilisé autant de fois que de séances.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 149 -->
 
 Le nombre d’inscrits est passé de 39 129 en 2018 à 77 661 en 2019, 113 342 en 2020 et 143 114 en 2021, soit une progression de 72,65 % sur quatre ans et de 20,80 % sur ces deux dernières années.
 
@@ -4676,7 +4532,6 @@ Espaces France Services Le CNFPT est depuis 2019 partie prenante des Espaces Fra
 Stratégie pauvreté
 
 <!-- p. 150 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 150 -->
 
 Les départements ont signé des accords avec l’État dans le cadre de la Stratégie nationale de prévention et de lutte contre la pauvreté. Pour accompagner leurs projets et l'évolution des compétences de leurs agents, le CNFPT déploie une offre de service conçue en délégation, en complément de l'offre nationale. Cette offre entend répondre aux besoins de formations sur mesure très spécifiques des collectivités et favoriser la mise en œuvre de formations inter-institutionnelles regroupant les travailleurs sociaux et leurs partenaires non territoriaux. Les délégations régionales disposent désormais d’un modèle de convention accompagné d’une boîte à outils, pour traduire opérationnellement cet engagement au plus près des territoires.
 
@@ -4699,7 +4554,6 @@ L'apprentissage territorial est essentiellement réalisé dans les communes (53�
 Pour assurer cette nouvelle compétence, l’établissement a renforcé les équipes administrative et comptable autour des coordonnateurs régionaux de l’apprentissage installés dans chacune de ses délégations régionales. Ce renforcement a fluidifié le traitement des procédures ou documents administratifs, financiers et budgétaires générés par la nouvelle compétence.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 151 -->
 
 Dès juillet 2021, une plateforme de services dématérialisés était ouverte aux organismes de formation pour engager sans délai l’ensemble des démarches liées à l’apprentissage (accréditations, dépôt des demandes de financement...). Un dossier complet reçoit un accord de prise en charge de la part du CNFPT trois à cinq jours ouvrables après le dépôt.
 
@@ -4722,7 +4576,6 @@ A noter qu'un agent peut partir plusieurs fois en formation au cours de l'exerci
 24 A l’initiative des agents. 25 Des actions de VAE peuvent également être prises en charge au titre du plan de formation de l’établissement.
 
 <!-- p. 152 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 152 -->
 
 <!-- tableau id=p152-t127 pages=152 -->
 - **Titre** : Chiffres clés de la formation des agents relevant de la fonction publique hospitalière en 2021 (source : données d’activité 2021 de l’ANFH complétées des données de l’Assistance Publique-Hôpitaux de Paris)
@@ -4763,7 +4616,6 @@ Etudes promotionnelles financées par l’ANFH en 2021 (ce chiffre n’inclut pa
 Les données présentées concernent 97,3 % des établissements de la FPH qui adhèrent à l’ANFH et sont représentatives de 97,7 % des agents de la FPH (hors AP-HP). En 2021, plus de 838 000 départs en formation ont été enregistrés au titre du plan de formation des établissements adhérents à l’ANFH et leur taux d’accès à la formation s’élève à 47,8%.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 153 -->
 
 Les taux d’accès à la formation et de départ en formation 2021 par catégorie de rémunération sont à appréhender avec précaution du fait du passage de plusieurs grades, notamment les Aides-soignants et Auxiliaires de puériculture, de la catégorie C à la catégorie B en cours d'année 2021. Cette évolution a nécessité un retraitement statistique des effectifs physiques au 31 décembre 2021. L’augmentation des départs en formation résulte de la reprise en 2021 des formations courtes, de la progression des charges de formation « EP » (encouragées par les mesures dérogatoires mises en place par l’ANFH depuis le 1er semestre 2020 et par la mise à disposition d’enveloppes complémentaires à hauteur de 28,4 M€) et de l’assouplissement, l’année dernière, des protocoles qui avaient fortement impacté l'organisation des formations en 2020.
 
@@ -4794,7 +4646,6 @@ Concernant le congé de formation professionnelle, 3 099 dossiers classiques son
 Pour la VAE,1 171 dossiers sont en cours de financement en 2021 dans le cadre du 0,2  % CFP/VAE/BC.
 
 <!-- p. 154 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 154 -->
 
 Pour la réalisation de bilans de compétences, 4 630 dossiers ont été accordés en 2021 ( 4 618 en 2020) et concernent majoritairement les agents de catégorie C (51 % catégorie C, 29 % catégorie A et 20 % catégorie B).
 
@@ -4835,7 +4686,6 @@ En 2021, 4 317 nouveaux dossiers ont été financés sur le FMEP 26, en premier 
 26 Une étude promotionnelle peut être cofinancée par une ou plusieurs enveloppes des agréments Plan de formation et/ou FMEP. Sont donc comptabilisés dans les chiffres relatifs à l'agrément FMEP, toutes les études promotionnelles financées partiellement ou en totalité sur le FMEP.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 155 -->
 
 Ces études promotionnelles financées par l’ANFH et l’AP-HP sont à compléter des études promotionnelles financées sur l’enveloppe dédiée au plan de formation par les employeurs publics hospitaliers hors AP-HP non adhérents à l’ANFH.
 
@@ -4862,7 +4712,6 @@ Les caractéristiques des formations financées par les FAF mentionnés dans le 
 ###### 1.5. Les personnes en recherche d'emploi
 
 <!-- p. 156 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 156 -->
 
 ###### 1.5.1. La formation professionnelle des personnes en recherche d’emploi27 : panorama 2021
 
@@ -4875,7 +4724,6 @@ La durée moyenne de formation a un peu diminué en 2021, pour atteindre 4,4 mo
 [^27]: 27 Plus précisément, il s’agit des personnes en recherche d’emploi, inscrites ou non à Pôle emploi, bénéficiant d’une rémunération ou d’une protection sociale au titre de leur formation. 28 C’est-à-dire le CPF ne bénéficiant pas d’un abondement de Pôle emploi. 29 Le commanditaire est celui qui achète la formation. Il peut être distinct du financeur. Ainsi certains conseils régionaux délèguent la gestion d’une partie de leur politique de formation à Pôle emploi, qui achète alors des formations avec des fonds du conseil régional. Dans ce cas, Pôle emploi est le commanditaire. 30 Hors POEC commanditées conjointement par Pôle emploi et les Opco
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 157 -->
 
 <!-- tableau id=p157-t085 pages=157-158 -->
 - **Titre** : Tableau 1 : Nombre d’entrées en formations suivies par des personnes en recherche d’emploi en 2021 par commanditaire de la formation
@@ -4912,7 +4760,6 @@ La durée moyenne de formation a un peu diminué en 2021, pour atteindre 4,4 mo
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 158 -->
 
 (1)   Les préparations opérationnelles à l'emploi (POE) collectives sont des formations commandées conjointement par Pôle emploi et les Opco. (2)   Les formations en centre de rééducation professionnelle (CRP) sont attribuées aux commandes État lorsqu’elles sont identifiables dans les bases de données, aux Conseils régionaux sinon. (3)   CPF Autonome des demandeurs d’emploi non-abondé par Pôle emploi. Les entrées en formation mobilisant le CPF abondé par Pôle emploi sont comptées avec les entrées Pôle emploi. (4)   Les financements classés "autres" sont essentiellement des financements de l'Agefiph et de collectivités territoriales autres que les Régions. (5) Le Conseil régional de Martinique délègue la quasi-totalité de ses formations à Pôle emploi.
 
@@ -4921,7 +4768,6 @@ Champ : personnes en recherche d'emploi ayant débuté un stage de formation pro
 Sources : Dares, Brest.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 159 -->
 
 <!-- tableau id=p159-t145 pages=159 -->
 - **Titre** : Tableau 2 : Caractéristiques des personnes et des formations pour les entrées en formation (hors CPF autonome) en 2020 et 2021
@@ -4954,7 +4800,6 @@ Sources : Dares, Brest.
 En 2021, dans les entrées en formation des personnes en recherche d’emploi, les femmes restent légèrement majoritaires. La répartition des entrées en formation par classe d’âge et niveau d’études reste très stable entre 2020 et 2021. En 2021, près d’un quart des entrées en formation de stagiaires de la formation professionnelle sont le fait de personnes âgées de 45 ans ou plus et un peu plus de la moitié de personnes qui n’ont pas le baccalauréat.
 
 <!-- p. 160 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 160 -->
 
 ###### 1.5.2. Les prestations et les publics : données 2020
 
@@ -4997,7 +4842,6 @@ En 2021, en France, 403 900 stagiaires ont bénéficié d’une formation comma
 1) Principaux éléments de contexte : loi du 5 septembre 2018, convention tripartite Etat-Unédic-Pôle emploi pour la période 2019-2022, plans gouvernementaux en 2018 avec le Plan d’amorçage du PIC et en 2019 avec le lancement du PIC et des PRIC, plan de lutte contre les tensions de recrutement en septembre 2021. 2) Chiffres clés :  781 779 entrées en formation de demandeurs d’emploi en 2021 (cf. tableau 2, soit une hausse de 23,8% par rapport à 2020 et une baisse de 7,6% par rapport à 2019 année de référence, hors formations réalisées via le CPF autonome) dont 397 297 financées par Pôle emploi (cf. tableau 1), en hausse de 22,2% par rapport à 2020 et en baisse de 18,5% par rapport à 2019, année de référence. 3) Evolutions notables : 1- évolution du rôle de Pôle emploi dans les modalités de mobilisation du CPF par les demandeurs d’emploi suite au lancement de Mon Compte Formation en novembre 2019 ; 2- transformation qualitative des achats de formation collective de Pôle emploi avec le lancement de nouveaux marchés d’actions de formations conventionnées (AFC 2019, FOAD, NUM) depuis 2019 et la refonte des modalités pédagogiques attendues des titulaires ; 3- contribution de la plupart des directions régionales Pôle emploi aux PRIC, plan de relance et plan de lutte contre les tensions de recrutement auprès des conseils régionaux (délégation de budgets et d’une partie des entrées supplémentaires en formation associées), avec un portage du PRIC à 100% par les directions régionales Pôle emploi de Provence Alpes Côte d’Azur et Auvergne Rhône-Alpes, en lien avec la DIRECCTE ; 4- portage de plusieurs dispositifs du PIC par la direction générale de Pôle emploi (subvention Etat :  POEC et accord-cadre pluriannuel avec les OPCO ; évaluations Cléa ; POEI en compensation de l’arrêt des co-financements des OPCO) ; 5- simplification de l’accès des bénéficiaires aux aides et rémunération facilitant le développement des compétences (dématérialisation de la demande d’aides à la formation avant embauche pour les entreprises ; automatisation de l’accès à la rémunération de formation Pôle emploi).
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 161 -->
 
 Pôle emploi poursuit ses actions de simplification et de dématérialisation, pour accompagner la montée en puissance des entrées en formation, faciliter le développement des compétences des publics visés par le Plan d’investissement dans les compétences (PIC) et tenir compte des transformations de l’écosystème de la formation professionnelle, apportées par la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel.
 
@@ -5014,7 +4858,6 @@ La réponse personnalisée de Pôle emploi aux besoins de développement de comp
 -Pôle emploi analyse, dès l’entretien de situation avec le demandeur d’emploi, ses besoins en matière de formation professionnelle, en procédant à l’évaluation de ses compétences, tant en termes de qualifications que d’expérience et de compétences transverses. Le conseiller peut mobiliser un panel de prestations utiles pour accompagner de manière personnalisée le demandeur d’emploi dans l’élaboration de son projet de formation (atelier formation, Activ’projet, Prépa compétence, valoriser son image professionnelle) ;
 
 <!-- p. 162 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 162 -->
 
 -Pôle emploi veille à informer et orienter le demandeur d’emploi sur les actions de formations disponibles correspondant à son besoin de développement des compétences, et à lui en faciliter l’accès. L’opérateur met à disposition le catalogue de formations centralisé par le réseau Carif-Oref sur son site Internet (www.pole-emploi.fr) et permet aux demandeurs d’emploi intéressés par une formation de prendre rendez-vous et se « pré-inscrire » directement en ligne (lorsque l’organisme de formation le permet) et/ou avec l’appui d’un conseiller. Pôle emploi propose l’ensemble des formations conventionnées proposées sur les territoires accessibles aux demandeurs d’emploi, quel qu’en soit le financeur (Pôle emploi, Conseil régional, OPCO, autres). Pôle emploi attribue par ailleurs de nombreuses aides individuelles à la formation (circuit dématérialisé depuis 2017) pour des formations nécessaires au développement des compétences du demandeur d’emploi et non conventionnées dans le cadre d’un marché. Il est, par ailleurs, spécifiquement en charge du marché national formations 100% à distance, financé par le PIC et lancé par l’Etat, qui propose environ 150 formations avec un appui pédagogique à distance personnalisé et adapté aux besoins des demandeurs d’emploi. Plus de 23 000 demandeurs d’emploi ont bénéficié de ces formations 100% à distance en 2021.
 
@@ -5023,7 +4866,6 @@ La réponse personnalisée de Pôle emploi aux besoins de développement de comp
 Enfin, Pôle emploi facilite l’investissement des demandeurs d’emploi dans les parcours de formation dont ils ont besoin en versant une rémunération pendant la formation : versement de l’ARE-Formation pour le compte de l’Unédic, versement sur le budget d’intervention de Pôle emploi (section III) de la rémunération de fin de formation (RFF) ou de la rémunération de formation Pôle emploi (RFPE) aux demandeurs d’emploi éligibles. Depuis juillet 2020, et dans le cadre d’une expérimentation se poursuivant jusque fin 2022, Pôle emploi peut, après validation du projet de formation, verser ces rémunérations lorsque la formation est financée par des tiers (un acteur privé, le demandeur d’emploi lui-même, autre).
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 163 -->
 
 ###### Encadré : Plan de réduction des tensions de recrutement – Zoom sur les formations avant embauche
 
@@ -5045,14 +4887,12 @@ Le Plan permet à la fois d’augmenter le nombre de ces formations et d’en si
 - La formation a lieu en situation de travail (AFEST) à chaque fois que cela est possible, ce qui permet aux deux parties, entreprise et demandeur d’emploi, de profiter de la période formative pour confirmer l’intérêt d’une embauche postérieure et garantit à l’employeur une formation tournée vers ses enjeux. Pour accompagner cette ambition, un marché AFEST innovant est mis en place par Pôle emploi avec des démarrages de formation qui seront mis en œuvre dès septembre 2022 et un objectif de 4 200 entrées sous cette forme.
 
 <!-- p. 164 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 164 -->
 
 Tableau 1 : Formations financées par Pôle emploi
 
 Source : Pôle emploi
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 165 -->
 
 Tableau 2 : Formations suivies par les demandeurs d’emploi (tous financeurs)
 
@@ -5076,7 +4916,6 @@ Jusqu’en 2018, cette allocation était financée par l’État et le Fonds par
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 166 -->
 
 ###### 1.5.2.2. La rémunération pendant la formation
 
@@ -5107,7 +4946,6 @@ Il existe également une rémunération des stagiaires de la formation professio
 Le RPS est exclusif du bénéfice de l'assurance chômage et concerne donc les demandeurs d'emploi non indemnisés et les bénéficiaires du régime de solidarité. La couverture sociale (maladie, maternité, invalidité, décès, vieillesse) est attachée à l'agrément. Les dispositions de l'article L.6342-3 du code du travail prévoient la prise en charge des cotisations de sécurité sociale pour les stagiaires non rémunérés. Par ailleurs, il est prévu la prise en charge des frais de transport et (ou) d'hébergement.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 167 -->
 
 Depuis le 1er mai 2021, le montant de la RPS est revalorisé et le barème simplifié :
 
@@ -5132,7 +4970,6 @@ Enfin, le gouvernement a investi dans les compétences à travers le plan d’in
 En 2021, l’Agefiph et le Fiphfp ont financé 39 792 actions de formation pour les personnes en situation de handicap, demandeurs d’emploi et salariés, (contrats d’alternance aidés compris) contre 39 059 en 2020 soit une hausse entre 2020 et 2021 de 1,9 % pour un budget 2021 de 82 M€ contre 72 M€ (+ 13,9% par rapport à
 
 <!-- p. 168 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 168 -->
 
 2020). Cette hausse plus que proportionnelle du coût s’explique par la mise en place d’Inclu Pro Formation, une offre de formation adaptée aux personnes handicapées, individualisée sur des durées plus longues et qui propose une aide financière pour sécuriser le parcours des personnes.
 
@@ -5172,7 +5009,6 @@ Suite à l’accord national interprofessionnel du 7 janvier 2009, la loi n° 20
 La loi n°2014-288 du 5 mars 2014 a créé le service public régional de l’orientation (SPRO), piloté conjointement par l’État et la Région, avec pour ambition de répondre à certains points faibles du SPO, tels que le manque de coordination entre les différents opérateurs. Depuis, l’État définit au niveau national la politique d'orientation des élèves et des étudiants dans les établissements scolaires et les établissements d'enseignement supérieur. La Région, quant à elle, coordonne sur son territoire l'action des organismes participant au service public régional de l'orientation, notamment les opérateurs du conseil en évolution professionnelle (défini et mis en place au niveau national). Elle assure, en outre, l'information sur la validation des acquis de l'expérience et anime le réseau des centres de conseil en validation des acquis de l'expérience.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 169 -->
 
 La loi n°2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel a redéfini les compétences attribuées à l’État et aux Régions en matière d’orientation.
 
@@ -5197,7 +5033,6 @@ Il garantit à toute personne :
 - un accueil en proximité et de qualité ;
 
 <!-- p. 170 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 170 -->
 
 - une information gratuite, complète et objective sur les métiers, les formations, les certifications, les débouchés et les niveaux de rémunération ;
 
@@ -5222,7 +5057,6 @@ Le nouveau cahier des charges national du conseil en évolution professionnelle 
 Le nombre de personnes accompagnées par un CEP sur les niveaux 2 et 3 s’est réparti ces dernières années de la manière suivante :
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 171 -->
 
 <!-- tableau id=p171-t136 pages=171 -->
 | Année | Nombre de bénéficiaires entrés en CEP depuis le début de l’année |
@@ -5276,7 +5110,6 @@ Le 6ème contrat d’objectifs et de moyens a été signé entre l’Etat et Cen
 Centre Inffo organisera la 18ème université d’hiver de la formation professionnelle les 25, 26 et 27 janvier 2023 à Cannes.
 
 <!-- p. 172 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 172 -->
 
 Le montant de la subvention pour charge de service public en 2022 s’élève à 3 768 260€ (3 826 125€ en 2021) avec une mise en réserve de précaution de 57 865€.  (Programme 103 – Accompagnement des mutations économiques et développement de l’emploi)
 
@@ -5319,7 +5152,6 @@ Le décret lui confie sept missions :
 - la représentation des CO auprès des instances et acteurs de l'emploi, de la formation et de l'orientation professionnelles au niveau national ;
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 173 -->
 
 - la mise en œuvre de toute autre action en matière d'information sur l'offre de formation confiée par les ministres chargés de l'orientation et de la formation professionnelles, en lien avec les représentants des régions.
 
@@ -5356,7 +5188,6 @@ Enfin, l’Onisep est pilote du programme d’investissement d’avenir (PIA) «
 Un cadre des qualifications clair et simple aide les employeurs à comprendre la valeur et le niveau d’une qualification. L’existence de qualifications professionnelles dont les employeurs ne perçoivent pas le sens, faute de transparence, peut constituer un facteur important de sous-utilisation des compétences des actifs et du mauvais rapprochement de l’offre et de la demande en compétences.
 
 <!-- p. 174 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 174 -->
 
 Le système français de certification professionnelle est structuré par le répertoire national des certifications professionnelles (RNCP) et le répertoire spécifique (RS).
 
@@ -5381,7 +5212,6 @@ La loi n’a en revanche pas remis en cause les deux types d’enregistrement au
 - Arrêté du 8 janvier 2019 fixant les critères associés aux niveaux de qualification du cadre national des certifications professionnelles.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 175 -->
 
 certification professionnelle. Ces certifications professionnelles sont enregistrées dans le RNCP sur décision du directeur de France compétences après avis conforme de la commission de France compétences en charge de la certification professionnelle.
 
@@ -5404,7 +5234,6 @@ Installée en mars 2019, la commission de la certification professionnelle prés
 Depuis 2021, l’accent est mis sur le renforcement du contrôle exercé par France compétences : 32 L’effectif de la direction de la certification professionnelle affecté à l’instruction des demandes d’enregistrement est de 19 ETP au 1 er juillet 2022 (sur un total de 26 ETP). 33 Note relative aux blocs de compétences, note sur les référentiels d’activités, de compétences et d’évaluation, note relative à l’évaluation de l’impact économique et social d’un projet de certification professionnelle, note relative au cadre national des certifications professionnelles, note relative au répertoire spécifique, note relative à la qualité d’organisme certificateur et note d’analyse relative à la prise en compte des situations de handicap, de l’accessibilité et de la conception universelle dans les référentiels de certification professionnelle ; préconisations relatives à l’évaluation des compétences professionnelles, vade-mecum relatif à l’enregistrement dans le RNCP. 34 Cette procédure exempte notamment le certificateur de justifier des données d’insertion professionnelle de deux promotions de titulaires du projet de certification professionnelle.
 
 <!-- p. 176 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 176 -->
 
 -En lien étroit avec la caisse des dépôts et consignations (CDC), un travail de recensement des organismes habilités à former ou à évaluer vise à harmoniser les données des répertoires nationaux avec les offres de formation certifiantes telles qu’elles sont présentées sur l’application « Mon compte formation » et à renforcer la fiabilité des informations figurant sur la base de données de France compétences, donnant lieu en cas d’irrégularités au déréférencement des formations sur EDOF, le système informatique de gestion du CPF. Cette mesure coordonnée avec la CDC commence à avoir un impact significatif sur la prévention des situations frauduleuses au titre des actions certifiantes du CPF.
 
@@ -5441,7 +5270,6 @@ Après une année 2019 marquée par une appropriation des nouveaux critères d�
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 177 -->
 
 Au 1er juillet 2022, 1 015 certifications et habilitations étaient enregistrées dans le répertoire spécifique contre 2 178 au 1er janvier 2019. Il est à noter dans ce domaine que les certifications inscrites au 1er janvier 2019 arrivant à échéance au 1er janvier 2022 en vertu de l’article 31 de la loi du 5 septembre 2018, leur renouvellement était conditionné à une nouvelle demande d’enregistrement et à un examen par la commission de la certification professionnelle, ce qui explique la diminution importante de leur nombre.
 
@@ -5464,7 +5292,6 @@ Les titres professionnels s’inscrivent en complémentarité des certifications
 Une nouvelle dimension a été donnée à la politique du titre professionnel en 2016, leur acquisition étant maintenant encouragée de manière généralisée par l’apprentissage.
 
 <!-- p. 178 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 178 -->
 
 Les sessions d’examen qui sanctionnent les titres professionnels sont organisées dans des centres agréés par les préfets de région. Le contrôle de conformité des sessions ainsi que la délivrance des titres obtenus sont assurés par les directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS).
 
@@ -5493,7 +5320,6 @@ Chaque domaine de compétences transférables présente au moins une corresponda
 [^35]: 35 Chiffres enquête devenir 2020. 36 Chiffres enquête entreprises 2021. 37 « Encadrement et animation d’équipe », « Gestion et traitement de l’information », « Assistance dans la prise en charge de projet » CSE, « Mise en œuvre d’un service de médiation sociale », « Prospection et négociation commerciale », « Suivi de dossier social d’entreprise ».
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 179 -->
 
 Le déploiement de la certification a réellement eu lieu en 2019, suite à une phase d’expérimentation menée en 2018 dans les Pays de la Loire. Dans un premier temps, les personnes présentes aux réunions d’information collective, bien qu’intéressées par la certification, ont majoritairement préféré attendre les résultats des élections des comités sociaux et économiques avant de s’engager dans le dispositif. Cette situation a beaucoup ralenti le déploiement initial de la certification. En 2020 et 2021, le dispositif a été très fortement impacté par la crise sanitaire de la Covid-19.
 
@@ -5520,7 +5346,6 @@ En 2021, on compte plus de 50 000 candidats jugés recevables pour l’obtention
 [^38]: 38 Le MESR représentait 8 % des dossiers recevables en 2019. 39 Leur dossier de recevabilité a pu être déposé en 2021 ou avant.
 
 <!-- p. 180 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 180 -->
 
 Par ailleurs, en 2021, 38 % des candidats qui se sont présentés devant un jury de VAE ont obtenu seulement une partie de la certification visée (validation partielle). Ils pourront éventuellement compléter leur certification ultérieurement en suivant une formation complémentaire ou en acquérant davantage d’expérience (Graphique 2).
 
@@ -5561,7 +5386,6 @@ Champ : candidats recevables, présentés et reçus à une certification déliv
 - Une hausse surtout portée par les deux principaux pourvoyeurs de VAE, le ministère chargé de la Santé et des Affaires Sociales et celui de l’Éducation nationale
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 181 -->
 
 L’augmentation du nombre des candidats recevables, présentés et reçus entre 2020 et 2021 est essentiellement portée par les deux ministères qui certifient le plus via la VAE : le ministère chargé de la Santé et des Affaires Sociales et le ministère de l’Éducation nationale (Tableau 1).
 
@@ -5603,7 +5427,6 @@ Le taux de réussite diffère selon le ministère certificateur : les Ministèr
 [^40]: 40 En 2017, le nombre de candidats était particulièrement élevé en raison d’une expérimentation initiée en 2016 dans le cadre du plan « 500 000 formations supplémentaires pour les personnes en recherche d’emploi ».
 
 <!-- p. 182 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 182 -->
 
 ###### Graphique 2 : Taux de validation totale et partielle de la certification visée pour les candidats présentés dans les différents ministères certificateurs hors MESR en 2021
 
@@ -5698,7 +5521,6 @@ En 2021, trois régions concentrent 44 % des candidats reçus : Ile-de-France 
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 183 -->
 
 - Des certifications de niveau plus élevé
 
@@ -5735,14 +5557,12 @@ Au niveau national, les ministères de l’Éducation nationale et de l’Enseig
 Afin de disposer de données homogènes pour les différents ministères certificateurs, la Dares collecte chaque année auprès de chaque ministère un ensemble d’indicateurs communs sur leurs candidats : nombre de candidats (recevables, présentés, reçus partiellement, reçus totalement), caractéristiques des candidats (âge, sexe, niveau de diplôme, situation sur le marché du travail), niveau des certifications présentées.
 
 <!-- p. 184 -->
-<!-- entete-page: PLF 2023 LES ORGANISMES DE FORMATION Formation professionnelle 184 -->
 
 # CINQUIÈME PARTIE
 
 # Les organismes de formation
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2023 LES ORGANISMES DE FORMATION Formation professionnelle 185 -->
 
 ###### 1. Les prestataires de formation continue en 2020 et 2021
 
@@ -5773,7 +5593,6 @@ Mais cette évolution traduit surtout le dynamisme de la formation professionnel
 [^41]: 41 Les CFA existant à la date du 6 septembre 2018 avaient jusqu’au 31 décembre 2021 pour se mettre en conformité avec les règles s’imposant aux organismes réalisant de la formation professionnelle.
 
 <!-- p. 186 -->
-<!-- entete-page: PLF 2023 LES ORGANISMES DE FORMATION Formation professionnelle 186 -->
 
 ###### Graphique 1. Nombre et chiffre d’affaires des organismes de formation de 1999 à 2021
 
@@ -5852,7 +5671,6 @@ En 2021, 98 % des organismes de formation relèvent du secteur privé, qu’ils
 Alors qu’ils ne représentent que 2 % des organismes de formation, les organismes publics et parapublics réalisent 20 % du chiffre d’affaires global.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2023 LES ORGANISMES DE FORMATION Formation professionnelle 187 -->
 
 ###### 1.3. Près d’un tiers des organismes publics et parapublics sous-traitent une partie de leur activité de formation
 
@@ -5910,7 +5728,6 @@ Après avoir diminué en 2020 sous l’effet de la crise sanitaire, le nombre d�
 (1) Données non disponibles suite à un changement de système d’information (2) Données provisoires Source : Bilans pédagogiques et financiers ; traitement Dares. Champ : Organismes de formation déclarant un bilan pédagogique et financier avec un chiffre d’affaires non nul pour l’année considérée.
 
 <!-- p. 188 -->
-<!-- entete-page: PLF 2023 LES ORGANISMES DE FORMATION Formation professionnelle 188 -->
 
 <!-- tableau id=p188-t180 pages=188 -->
 - **Titre** : Tableau 4. Entrées en formation en 2019, 2020 et 2021
@@ -5952,7 +5769,6 @@ Salariés Demandeurs d'emploi Particuliers Apprentis Autres
 Les formations visant à obtenir une certification (formations préparant directement à une certification ou préparant une validation des acquis de l’expérience – VAE) représentent 25 % de l’ensemble des formations dispensées par les organismes de formation en 2021 (tableau 5). Cette part est beaucoup plus élevée pour celles dispensées par des organismes du public ou du parapublic (44 %), et moins élevée pour celles délivrées par des formateurs individuels (18 %).
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2023 LES ORGANISMES DE FORMATION Formation professionnelle 189 -->
 
 Plus de la moitié des formations certifiantes dispensées par des organismes de formation visent un diplôme ou titre professionnel inscrit au répertoire national des certifications professionnelles (RNCP) ; cette part atteint 81 % pour les organismes du public ou du parapublic. Le niveau de ces formations varie selon le secteur de l’organisme de formation : les organismes du public ou du parapublic dispensent des formations de niveau plus élevé. Quand ils préparent à des formations certifiantes, les organismes du privé lucratif préparent plus souvent à des certifications ou habilitations inscrites au Répertoire Spécifique (51 %, contre 38 % pour l’ensemble).
 
@@ -5983,7 +5799,6 @@ Cette partie s’appuie sur les bilans pédagogiques et financiers (BPF) que les
 Sont retenus ici les organismes qui renseignent un bilan pédagogique et financier et dont le chiffre d’affaire pour l’année considérée est strictement positif.
 
 <!-- p. 190 -->
-<!-- entete-page: PLF 2023 LES ORGANISMES DE FORMATION Formation professionnelle 190 -->
 
 ###### 2. Les principaux prestataires
 
@@ -6008,7 +5823,6 @@ En qualité d’organisme de formation, l’Afpa dispense des formations ouverte
 La crise sanitaire a modifié durablement l’organisation du travail et l’offre de formations de l’Afpa : l’agence a adapté son organisation de manière à permettre le télétravail de ses salariés, l’hybridation des formations et le développement du 100% distanciel, entraînant l’adéquation de ses outils pour les formations à distance et la formation de ses formateurs. Par ailleurs, pour réussir la transformation de son activité après la transformation en établissement public, l’Afpa est sur le point d’achever un plan de transformation englobant plusieurs chantiers importants : la définition d’un cap stratégique dans son contrat d’objectifs et de performance 2020-2023, l’externalisation de la restauration à des prestataires spécialisés, la construction d’une stratégie sur son parc immobilier et la transformation de ses centres en « Villages de l’insertion et de l’emploi ».
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2023 LES ORGANISMES DE FORMATION Formation professionnelle 191 -->
 
 - Entrées en formation et heures de formation dispensées :
 
@@ -6021,7 +5835,6 @@ Les heures travaillées stagiaires (HTS), mesure quantitative de l’activité d
 [^42]: 42 MHTS : millions d’heures travaillées stagiaires.
 
 <!-- p. 192 -->
-<!-- entete-page: PLF 2023 LES ORGANISMES DE FORMATION Formation professionnelle 192 -->
 
 ###### 2.2. Le Conservatoire national des arts et métiers (Cnam)
 
@@ -6048,7 +5861,6 @@ Fort de son expérience en matière d'ingénierie de formation, le Conservatoire
 Le Conservatoire est aussi à l’écoute des grands enjeux sociétaux et économiques. À travers dix-neuf laboratoires, il contribue à la compétitivité des entreprises, à la création d’emplois et au développement de l’innovation scientifique et technologique dans des domaines variés couvrant les sciences de l’ingénieur, les sciences économiques, de gestion et sociales.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2023 LES ORGANISMES DE FORMATION Formation professionnelle 193 -->
 
 Le Cnam contribue enfin à la diffusion de la culture scientifique et technique à travers le Musée des arts et métiers ou le service commun de documentation mais aussi grâce à l’organisation d’expositions, de manifestations et de conférences destinées à tous les publics. Cette mission est aussi assurée par le Cnam mag et le Cnam blog qui se donnent pour objectif d’éclairer le débat public, de donner à penser le monde et de décrypter l’actualité grâce à l’expertise des enseignants-chercheurs et des personnels du Conservatoire.
 
@@ -6109,7 +5921,6 @@ Les cinq grandes régions, Hauts de France, Ile de France, Grand-Est, Auvergne-R
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: PLF 2023 LES ORGANISMES DE FORMATION Formation professionnelle 194 -->
 
 Champ : France métropolitaine + DOM (y compris Mayotte), réseau des Greta et des GIP-FCIP Réf. : Note d'information, n°20. © DEPP
 
@@ -6118,7 +5929,6 @@ Champ : France métropolitaine + DOM (y compris Mayotte), réseau des Greta et d
 La formation continue dans l’éducation nationale Historiquement, la formation continue dans les établissements du second degré du ministère de l’Éducation nationale, de la Jeunesse et des Sports (MENJS) s’articule principalement autour de groupements d’établissements (Greta) sans responsabilité juridique, constitués spécifiquement autour de la formation des adultes. Le réseau des Greta s’est mis en place progressivement à la suite des lois de 1971 qui font obligation aux employeurs de financer la formation continue de leurs salariés. Il permet de mettre un potentiel éducatif au service de la formation continue des adultes qui comprend l’orientation, les bilans de compétences et la validation des acquis de l’expérience (champ d’application des dispositions relatives à la formation professionnelle continue du code du travail, art. L. 6313-1). La carte des Greta s’est profondément transformée dans la dernière décennie avec des Greta plus polyvalents et moins nombreux (une centaine de moins en 2021 par rapport à 2010) qui couvrent des territoires plus étendus. Depuis 2002, chaque académie s’est progressivement dotée d’un groupement d’intérêt public formation continue et insertion professionnelle (GIP FCIP). Les GIP FCIP ont notamment intégré les missions de conseil, d’ingénierie et de formation des acteurs des centres académiques de formation continue (Cafoc), les dispositifs académiques de validation des acquis de l’expérience (DAVA) et parfois aussi les dispositifs académiques de bilan et de mobilité (DABM). Ils peuvent agir comme porteurs de conventions pour le compte des Greta et assurer la gestion de CFA académiques. L'apprentissage rejoint la formation des adultes dans le cadre de la La loi du 5 septembre 2018 "pour la liberté de choisir son avenir professionnel", qui modifie en profondeur la gouvernance et le financement du système de formation professionnelle. En particulier, cette réforme libéralise le marché de la formation professionnelle et autorise les Greta, dès lors que leurs statuts le précisent, à dispenser des formations en apprentissage, au même titre que les CFA académiques déjà existants. Cette réforme est donc l’occasion de réorganisations, certaines académies ayant fait le choix de transférer cette compétence aux Greta.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2023 LES ORGANISMES DE FORMATION Formation professionnelle 195 -->
 
 ###### Précisions
 
@@ -6131,14 +5941,12 @@ Les CFA historiques restent à titre transitoire exemptés de l'obligation de re
 Heures-stagiaires (Stagiaires) × (durée en heures des prestations)
 
 <!-- p. 196 -->
-<!-- entete-page: PLF 2023 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 196 -->
 
 # SIXIÈME PARTIE
 
 # Le contrôle de la formation professionnelle
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2023 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 197 -->
 
 <!-- tableau id=p197-t113 pages=197 -->
 |  |
@@ -6165,7 +5973,6 @@ Cette compétence de contrôle induit d’autres activités :
 En 2021, dans le prolongement de la mise en place en 2019 de la télé-déclaration des bilans pédagogiques et financiers, le système d’information des services a été modifié pour permettre aux organismes de procéder à la télé-déclaration de leur demande d’enregistrement comme organisme de formation. Cette évolution est venue compléter la phase de dématérialisation des procédures.
 
 <!-- p. 198 -->
-<!-- entete-page: PLF 2023 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 198 -->
 
 - Ils fournissent, dans le cadre de leur champ d’intervention, toutes les informations nécessaires aux prestataires de formation lors des différentes phases déclaratives inhérentes à la vie d’un organisme de formation (enregistrement, modification des éléments de la déclaration d’activité, bilan pédagogique et financier, obligations juridiques et comptables, droits des stagiaires et documents à leur remettre) et assurent l’information du public sur les questions d’accès à la formation.
 
@@ -6195,7 +6002,6 @@ Le contrôle des opérations cofinancées par le Fonds social européen fait l�
 Trois programmes ont été engagés en 2021, en conformité avec l’instruction DGEFP du 7 février 2020 qui définit des axes prioritaires de contrôle pour 2020 et 2021.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2023 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 199 -->
 
 1) Le programme annuel de contrôle des dispensateurs d’actions concourant au développement des compétences. Dans ce cadre, les services devaient vérifier la bonne exécution des formations conduites par les employeurs ou par les organismes de formation lorsqu’ils bénéficient de fonds publics ou mutualisés.
 
@@ -6226,7 +6032,6 @@ Les contrôles administratifs et financiers ont pour objet de s’assurer que le
 Les priorités de contrôle portaient en 2021 sur la vérification sur pièces ou sur place de la bonne exécution des actions de développement des compétences conduites par les dispensateurs d’actions concourant au développement des compétences (principalement les organismes de formation) lorsqu’ils bénéficient de fonds mutualisés en provenance des organismes gestionnaires des fonds de la formation, notamment les opérateurs de compétences, les commissions paritaires interprofessionnelles régionales, les fonds d’assurance formation des non-salariés et la Caisse des dépôts et consignations (CDC) ainsi que par l’Etat, les régions et Pôle Emploi.
 
 <!-- p. 200 -->
-<!-- entete-page: PLF 2023 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 200 -->
 
 Les critères à retenir dans les programmations régionales de contrôle étaient les suivants :
 
@@ -6290,7 +6095,6 @@ Nature de la prestation
 Source : Système d’information des services régionaux de contrôle.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2023 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 201 -->
 
 Ces dysfonctionnements ont été relevés dans 516 contrôles. En 2021, le nombre de contrôles achevés ayant donné lieu à des décisions préfectorales ou ministérielles est de 64. Les sanctions financières prononcées s’élèvent à 2,90 millions d’euros.
 
@@ -6324,7 +6128,6 @@ Conformément à l’article 1609 quinvicies du code général des impôts dont 
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: PLF 2023 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 202 -->
 
 Le but de la CSA est d’inciter les employeurs dont l’effectif est supérieur à 250 salariés à embaucher des alternants plutôt que de régler une taxe dès lors qu’ils n’atteignent pas le quota d’alternants visé ci-dessus. Cette cotisation est affectée au financement des centres de formation d’apprentis.
 
@@ -6371,7 +6174,6 @@ L’Etat gère un montant de 4,4 milliards d’euros dont 3,4 milliards d’euro
 Conformément aux règlements communautaires, des audits d’opérations doivent être réalisés par des unités fonctionnellement indépendantes désignées par les autorités de gestion. Ces audits sont menés sous l’autorité fonctionnelle de la Commission interministérielle de coordination des contrôles (CICC). Pour les PO « Emploi et Inclusion en métropole » et « Initiative pour l’emploi des jeunes », ils sont confiés aux SRC, à la mission organisation des contrôles (MOC) de la DGEFP et, sous la supervision de cette mission, à des cabinets prestataires retenus par voie de marché public. Ces audits interviennent après d’autres phases de vérifications (contrôles de service fait, contrôles de qualité gestion) pour permettre à la CICC de s’assurer du bon fonctionnement du système de gestion et de contrôle.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2023 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 203 -->
 
 Les audits sont sélectionnés par la CICC selon une méthode statistique. L’audit d’opération s’effectue auprès du service gestionnaire, dans le but d’analyser la conformité des modalités de traitement du dossier et, le cas échéant, auprès du bénéficiaire, en vue d’une vérification des documents, pièces justificatives et données afférentes à l’opération concernée. Les conclusions de l’audit font l’objet d’un rapport comprenant une analyse relative à la qualité de la gestion du dossier et aux résultats des investigations.
 
@@ -6406,7 +6208,6 @@ En 2021, la mission de l’organisation des contrôles a relevé 32 décisions r
 - 17 jugements de tribunaux administratifs (dont 11 favorables, 3 partiellement favorables et 3 défavorables).
 
 <!-- p. 204 -->
-<!-- entete-page: PLF 2023 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 204 -->
 
 Au total, 85 % des décisions sont favorables ou partiellement favorables à l’administration.
 
@@ -6438,7 +6239,6 @@ Les textes d’application de l’article 6 de la loi ont été publiés en juin
 Un guide de lecture du référentiel national qualité a été conçu et publié sur le site du Ministère dans un esprit pédagogique, pour une meilleure lecture et appropriation des indicateurs du référentiel par les prestataires de formation et les certificateurs. Il apporte des précisions sur les modalités d’audit, en indiquant pour chaque indicateur le niveau attendu, les éléments de preuves et le traitement des non conformités.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2023 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 205 -->
 
 Enfin, la marque de garantie Qualiopi, propriété de l’État, a été lancée le 7 novembre 2019 par la Ministre du Travail, pour mieux identifier les organismes certifiés, avec un logo dynamique et simple ; son règlement d’usage a été déposé à l’INPI le 24 novembre 2020.
 
@@ -6467,19 +6267,16 @@ La dynamique de certification s’est poursuivie, avec une montée en charge imp
 Le décret n°2021-1851 du 28 décembre 2021 a ainsi permis aux organismes de formation qui avaient signé un contrat de certification avant le 1er janvier 2022 et qui n’avaient pas encore obtenu leur certification d’être financés, à titre transitoire, jusqu’au 31 mars 2022. Le décret a également précisé que l’exigence de certification est appréciée à la date de contractualisation avec le financeur ou de l’accord de prise en charge, afin de sécuriser les financements engagés. Enfin, il a complété les dispositions existantes en octroyant un délai de six mois aux CFA nouvellement créés pour l’obtention de leur certification, afin de permettre le financement des premiers contrats d’apprentissage et ne pas entraver la création de leur activité.
 
 <!-- p. 206 -->
-<!-- entete-page: PLF 2023 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 206 -->
 
 Par ailleurs, les travaux de remontée des listes des organismes certifiés et des établissements d’enseignement supérieur réputés satisfaire à l’obligation de certification qualité se sont poursuivis, avec la mise en place d’une plateforme de dépôt pour les organismes certificateurs, les instances de labellisation et le ministère chargé de l’enseignement supérieur. La liste publique des organismes de formation a été complétée des données relatives à la certification qualité, diffusées à compter du 3 janvier 2022, afin d’assurer l’identification des organismes de formation certifiés ou réputés, à destination des financeurs et du grand public. (Disponible à l’adresse  : https://www.data.gouv.fr/fr/datasets/liste-publique-des-organismes-de-formation-l-6351-7-1-du-code-du-travail/ .)
 
 Au 1er août 2022, on comptait 40 214 organismes de formation certifiés, dont 39 420 sur la catégorie action de formation, 3735 sur la catégorie bilans de compétences, 2706 sur la catégorie VAE et 3238 sur la catégorie action de formation par apprentissage. Ces chiffres apparaissent en cohérence avec le nombre d’organismes de formation financés sur fonds publics ou mutualisés, estimé à 33 000 selon les données des bilans pédagogiques et financiers transmis en 2022. Ils témoignent également de la bonne appropriation du dispositif par l’ensemble de l’écosystème et de la visibilité de la marque Qualiopi qui tend à devenir une norme de marché, au-delà de l’obligation légale.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2023 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 207 -->
 
 # ANNEXES
 
 <!-- p. 208 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 208 -->
 
 ###### 1. OPCO collecte sur la masse salariale 2021
 
@@ -6513,7 +6310,6 @@ NB :
 - Ces montants diffèrent de ceux enregistrés dans les comptes des OPCO qui prennent en compte également les régularisations au titre des années antérieures ⇨ Ces montants correspondent au recouvrement des contributions appelées en mars 2021, arrêté fin avril 2021.
 
 <!-- p. 210 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 210 -->
 
 ###### 2. Principaux textes publiés depuis septembre 2020
 
@@ -6522,7 +6318,6 @@ NB :
 Loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 211 -->
 
 Loi n° 2022-172 du 14 février 2022 en faveur de l'activité professionnelle indépendante
 
@@ -6537,7 +6332,6 @@ Loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022
 ###### Textes réglementaires :
 
 <!-- p. 212 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 212 -->
 
 ###### Décrets du Président de la République :
 
@@ -6556,7 +6350,6 @@ chargé de la formation professionnelle des adultes – M. MARX (Jean-Marie)
 ###### Décrets en Conseil d’Etat :
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 213 -->
 
 Décret n° 2021-1850 du 28 décembre 2021 relatif à l'utilisation des ressources allouées aux régions pour les
 
@@ -6577,7 +6370,6 @@ professionnelle
 Décret n°2022-56 du 29 juin 2022 relatif à la formation professionnelle des travailleurs indépendants
 
 <!-- p. 214 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 214 -->
 
 ###### Décrets simples :
 
@@ -6602,7 +6394,6 @@ Décret n° 2021-1917 du 30 décembre 2021 relatif au recouvrement et à la rép
 employeurs dédiées au financement de la formation professionnelle et de l'apprentissage
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 215 -->
 
 Décret n° 2022-4 du 4 janvier 2022 modifiant le décret n° 2019-958 du 13 septembre 2019 instituant les
 
@@ -6629,7 +6420,6 @@ Décret n° 2022-649 du 22 avril 2022 portant modification des conditions d'éli
 formation des actions de formation dispensées aux créateurs ou repreneurs d'entreprises
 
 <!-- p. 216 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 216 -->
 
 Décret n° 2022-957 du 29 juin 2022 modifiant le décret n° 2021-1404 du 29 octobre 2021 relatif à l'aide à
 
@@ -6650,7 +6440,6 @@ Arrêté du 13 septembre 2021 modifiant l'arrêté du 24 aout 2020 fixant les ni
 contrats d'apprentissage
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 217 -->
 
 Arrêté du 16 septembre 2021 portant prorogation du titre professionnel de mécanicien et de mécanicienne
 
@@ -6675,7 +6464,6 @@ Arrêté du 17 septembre 2021 portant nomination au conseil d'administration de 
 la formation professionnelle des adultes
 
 <!-- p. 218 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 218 -->
 
 Arrêté du 22 septembre 2021 portant cessation de fonctions d'un commissaire du Gouvernement auprès du
 
@@ -6698,7 +6486,6 @@ Arrêté du 25 octobre 2021 portant nomination à la commission de France compé
 certification professionnelle
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 219 -->
 
 Arrêté du 26 octobre 2021 portant prolongation de la mission d'administrateur provisoire au sein de l'association
 
@@ -6721,7 +6508,6 @@ pyrotechnique
 Arrêté du 22 novembre 2021 relatif au titre professionnel de couvreur-zingueur
 
 <!-- p. 220 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 220 -->
 
 Arrêté du 22 novembre 2021 portant prorogation du titre professionnel de technicien supérieur géomètre
 
@@ -6794,7 +6580,6 @@ Arrêté du 17 janvier 2022 portant nomination à la commission de France compé
 certification professionnelle
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 221 -->
 
 Arrêté du 19 janvier 2022 portant renouvellement de la certification relative aux compétences acquises dans
 
@@ -6827,7 +6612,6 @@ Arrêté du 24 janvier 2022 portant nomination au conseil d'administration du Ce
 l'information sur la formation permanente
 
 <!-- p. 222 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 222 -->
 
 Arrêté du 31 janvier 2022 portant révision du titre professionnel de technicien en logistique d'entreposage
 
@@ -6838,7 +6622,6 @@ contemporains
 Arrêté du 1er février 2022 relatif au titre professionnel de tapissier garnisseur
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 223 -->
 
 Arrêté du 1er février 2022 relatif au titre professionnel de tapissier-couturier d'ameublement
 
@@ -6853,7 +6636,6 @@ Arrêté du 3 février 2022 relatif au titre professionnel de peintre en bâtime
 Arrêté du 3 février 2022 relatif au titre professionnel de solier moquettiste
 
 <!-- p. 224 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 224 -->
 
 Arrêté du 3 février 2022 portant prorogation du titre professionnel de technicien supérieur d'études en
 
@@ -6874,7 +6656,6 @@ Arrêté du 4 février 2022 portant prorogation du titre professionnel technicie
 production
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 225 -->
 
 Arrêté du 7 février 2022 modifiant l'arrêté du 29 octobre 2020 relatif au titre professionnel de technicien en
 
@@ -6895,7 +6676,6 @@ Arrêté du 3 mars 2022 modifiant l'arrêté du 13 janvier 2022 relatif à l'exp
 pour les sessions d'examen du certificat de compétences professionnelles « Accompagner différents publics vers l'autonomie dans les usages des technologies, services et médias numériques » du titre professionnel de responsable d'espace de médiation numérique
 
 <!-- p. 226 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 226 -->
 
 Arrêté du 31 mars 2022 portant prorogation du titre professionnel de technicien de maintenance d'engins et de
 
@@ -6922,7 +6702,6 @@ Arrêté du 13 avril 2022 portant nomination au conseil d'administration de l'é
 formation professionnelle des adultes
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 227 -->
 
 Arrêté du 13 avril 2022 portant nomination de la présidente par intérim du conseil d'administration de
 
@@ -6947,7 +6726,6 @@ Arrêté du 7 juin 2022 relatif à la mise en œuvre du traitement automatisé d
 dénommé « Service dématérialisé de l'apprentissage dans le secteur privé et le secteur public industriel et commercial »
 
 <!-- p. 228 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 228 -->
 
 Arrêté du 7 juin 2022 portant nomination au conseil d'administration du Centre pour le développement de
 
@@ -6968,7 +6746,6 @@ Arrêté du 15 juin 2022 relatif au format de diffusion des tables de correspond
 Arrêté du 15 juin 2022 portant nomination au conseil d'administration de France Compétences
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 229 -->
 
 Arrêté du 23 juin 2022 portant nomination au conseil d'administration de l'établissement public chargé de la
 
@@ -7021,7 +6798,6 @@ Arrêté du 31 août 2022 fixant les niveaux de prise en charge des contrats d'a
 Arrêté du 31 août 2022 fixant les niveaux d'amorçage des contrats d'apprentissage
 
 <!-- p. 230 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 230 -->
 
 ###### 3. Principales instances de la formation professionnelle
 
@@ -7058,14 +6834,12 @@ Enfin, pour remplacer le CNEFOP dans son rôle consultatif (avis sur les projets
 Le périmètre d’intervention du Conseil régional de l'emploi, de la formation et de l'orientation professionnelles (CREFOP), créé par la loi n°2014-288 du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie couvre les champs de l’emploi et de l’orientation et de la formation professionnelles. Il a pour mission d’organiser la coordination entre les acteurs de ces politiques et la cohérence des programmes de formation dans la région, avec des fonctions de diagnostic, d’étude, de suivi et d’évaluation. Enfin, il émet des avis, notamment sur le projet de carte régionale des formations professionnelles initiales hors apprentissage.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 231 -->
 
 Sa composition réunit les principaux acteurs en Région, notamment, l’Etat, le conseil régional, les partenaires sociaux, et les autres principaux acteurs des politiques de l’emploi, de la formation et de l’orientation professionnelles. Il intégrera un représentant de la commission paritaire interprofessionnelle régionale.
 
 Une commission paritaire interprofessionnelle régionale est agréée par région, dotée de la personnalité morale. Elle autorise et prend en charge financièrement les projets de transition professionnelle, atteste du caractère réel et sérieux des projets professionnels pouvant donner lieu à des demandes d’indemnisation des démissionnaires, exerce une mission de suivi de la mise en œuvre du CEP sur le territoire régional, procède à une analyse des besoins en compétences, en connaissance et en qualification sur le territoire et la conclusion de partenariats régionaux et organise des actions d’information et des sessions de validation de la certification CléA dans la région. A titre transitoire, les Fongecif ont assuré, en 2019, les missions des commissions paritaires interprofessionnelles régionales. Les 18 CPIR ont été agréées par l’Etat à compter du 1er janvier 2020.
 
 <!-- p. 232 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 232 -->
 
 ###### 4. Sources et méthodes statistiques
 
@@ -7094,7 +6868,6 @@ Le suivi des stagiaires de la formation professionnelle Les données sur la form
 - Pôle emploi, qui gère la rémunération des stagiaires indemnisés par l’assurance chômage, des stagiaires non indemnisés percevant la rémunération des formations de Pôle emploi (RFPE) et de ceux qui bénéficient du régime de solidarité ;
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 233 -->
 
 - l’Agence de services et de paiement (ASP), qui gère la rémunération ou la protection sociale des stagiaires non indemnisés par l’assurance chômage suivant une formation commandée par l’État ou par la région (hors cas cités ci-dessous), ou par un autre commanditaire (par exemple, les formations financées par l’Agefiph) ;
 
@@ -7131,7 +6904,6 @@ Les exonérations de cotisations sociales La principale source est constituée d
 Les sources du bilan économique : La comptabilité publique de la mission « Travail et emploi » et les rapports annuels de performance (RAP) des missions « Travail et emploi » et « Enseignement scolaire » pour les dépenses budgétaires et les mesures fiscales de l’État à l’exception de certaines données fournies par Pôle emploi (Allocation spécifique de solidarité – formation, aide forfaitaire à l’employeur pour les contrats de professionnalisation). Le compte de l’Éducation (ministère de l’Éducation nationale) pour les dépenses d’apprentissage.
 
 <!-- p. 234 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 234 -->
 
 Les données de la Direction de l'évaluation, de la prospective et de la performance (Depp) du ministère de l’Education et de la sous-direction des Systèmes d’Information et des Etudes Statistiques (Sies) du ministère de l’Enseignement Supérieur pour la formation post-scolaire (reprise d’études). Le compte des Greta et les chiffres clés du Cnam, pour les subventions qu’ils perçoivent de l’État au titre de la formation professionnelle continue. Les données transmises par la DSS sur le Fonds de solidarité vieillesse (FSV). Le Secrétariat général du Comité interministériel des villes (SG-CIV) et le Réseau des écoles de la deuxième chance pour les dépenses en faveur des écoles de la deuxième chance. Les comptes de l’Unédic et de Pôle emploi pour les différentes aides et allocations versées aux demandeurs d’emploi indemnisés ou non. Les comptes administratifs des régions. Les états statistiques et financiers des Opco pour les dépenses intermédiées des entreprises. Les données de la CDC pour les dépenses dans le cadre du compte personnel de formation (CPF). Les données Pôle emploi pour les dispositifs des plans de relance financés par l’Etat et gérés par Pôle emploi. Les données sur la formation des agents de l’État de la Direction générale de l’administration et de la fonction publique (DGAFP) pour la formation des agents civils de l’État. Les comptes des écoles sous tutelle du ministère de la Défense pour la formation des militaires. La comptabilité publique des collectivités territoriales (Direction générale des finances publiques). Les données de l’Association nationale pour la formation permanente du personnel hospitalier (ANFH) pour la formation du personnel hospitalier. Les bilans pédagogiques et financiers (BPF) des prestataires de formation pour la dépense directe des ménages auprès des organismes de formation. Les données spécifiques transmises par l’Agefiph pour la formation des personnes handicapées. Les données du Fonds Social Européen (FSE) transmises par la DGEFP pour les transferts effectués par le
 
@@ -7144,7 +6916,6 @@ Les dépenses pour les politiques du marché du travail Élaborées annuellement
 Le Compte de l'éducation Élaboré par la Direction des Études, de la Prospective et de la Performance (DEPP) du ministère de l'Éducation nationale, ce compte mesure l'effort consenti par la collectivité nationale pour le fonctionnement et le développement du système éducatif en France (y compris l'apprentissage). Il ne retient pas les exonérations de charges sociales ni la rémunération perçue par les stagiaires durant leur formation.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 235 -->
 
 - Principaux traitements ou fichiers concernant la formation professionnelle
 
@@ -7167,7 +6938,6 @@ Cette obligation s’élève à 1,23 % de la masse salariale pour les entrepris
 Ces contributions sont destinées à la formation des salariés du secteur privé. Elles peuvent faire l’objet d’une mutualisation par les 11 opérateurs de compétences (Opco). Les Opco sont des organismes agréés par l’État pour recevoir les fonds des entreprises et éventuellement être leur intermédiaire dans le contexte d’actions relevant du plan de formation, du compte personnel de formation, du congé individuel de formation ou de la professionnalisation. Une partie de la contribution est versée via les Opco à France Compétences, créée au 1er janvier 2019, afin de financer des actions pour des publics prioritaires.
 
 <!-- p. 236 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 236 -->
 
 Lorsque l’entreprise a cotisé auprès d’un organisme collecteur, ce dernier peut payer directement le prestataire de formation ou rembourser à l’entreprise les montants payés par l’entreprise. Depuis novembre 2019, une partie des fonds collectés sont également transmis à la Caisse des dépôts et consignations par l’intermédiaire de France compétences dans le but de financer le Compte personnel de formation. Par ailleurs, certains organismes sont agréés pour la formation continue des non-salariés.
 
@@ -7198,7 +6968,6 @@ Flux d’entrée Nombre d’entrées en formation au cours des douze mois de ré
 Effectifs rémunérés Ensemble des formations pendant lesquelles les stagiaires de la formation professionnelle ont été rémunérés ou pris en charge au titre de la protection sociale au cours de l’année considérée, année civile ou campagne.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 237 -->
 
 Heures-stagiaires Le nombre total d'heures-stagiaires se calcule comme le produit de l'effectif en formation et de la durée moyenne de chaque action (en centre de formation ou en entreprise) au cours des douze derniers mois considérés (année civile ou campagne).
 
@@ -7211,7 +6980,6 @@ Heures-stagiaires Le nombre total d'heures-stagiaires se calcule comme le produi
 Coût de fonctionnement Somme des montants versés aux organismes de formation pour la réalisation d'actions de formation au cours des douze derniers mois considérés (année civile ou campagne), hors rémunération des stagiaires.
 
 <!-- p. 238 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 238 -->
 
 ###### 5. Glossaire des principaux sigles
 
@@ -7302,7 +7070,6 @@ CJCE : Cour de justice des communautés européennes
 CNAM : Conservatoire national des arts et métiers
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 239 -->
 
 CNCP : Commission nationale de la certification professionnelle
 
@@ -7389,7 +7156,6 @@ FAF : Fonds d’assurance formation
 FEDER : Fonds européen de développement régional
 
 <!-- p. 240 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 240 -->
 
 FEM : Fonds européen d’ajustement à la mondialisation
 
@@ -7472,7 +7238,6 @@ PRIC : Pactes régionaux d’investissement dans les compétences
 PRITH : Plans régionaux pour l’insertion des travailleurs handicapés
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 241 -->
 
 ###### Q
 

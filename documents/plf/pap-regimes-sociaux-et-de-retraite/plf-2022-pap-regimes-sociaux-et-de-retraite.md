@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -139,7 +138,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉGIMES SOCIAUX ET DE RETRAITE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Régimes sociaux et de retraite Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -160,7 +158,6 @@ Ces régimes de retraite ne sont pas gérés directement par l’État mais par 
 L’État doit cependant s’assurer de la bonne gestion des différents dispositifs et régimes et veiller à ce qu’un service de qualité soit rendu à leurs bénéficiaires, au meilleur coût pour la collectivité nationale qui les finance majoritairement (à titre d’illustration, les ressources apportées par la mission représentent en 2022 environ 67 % des ressources cumulées des régimes des mines, de la SEITA, des marins, des agents de la SNCF et de la RATP), le reste provenant de cotisations sociales obligatoires.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Régimes sociaux et de retraite Mission 9 -->
 
 À ce titre, les indicateurs de performance de la mission sont destinés à mesurer l’efficience des organismes en charge de la gestion de ces régimes. En particulier, un indicateur de mission retrace l’évolution du coût d’une primo-liquidation dans les quatre principaux régimes de la mission (SNCF, RATP, marins et mines).
 
@@ -191,7 +188,6 @@ La baisse tendancielle du nombre de départs en retraite au sein des régimes de
 Note : les exercices 2020 et 2021 sont marqués par un changement de méthodologie. En effet, la CRP RATP a fait évoluer sa comptabilité analytique et a commencé à mesurer de manière plus rigoureuse et précise les coûts afférents à la seule activité de primo-liquidation d'une pension, contrairement aux chiffres remontées les années précédentes. C’est ce qui explique la baisse programmée du coût moyen d'une primo-liquidation entre 2020 et 2021.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Régimes sociaux et de retraite Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -226,7 +222,6 @@ Note : les exercices 2020 et 2021 sont marqués par un changement de méthodolog
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Régimes sociaux et de retraite Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -249,7 +244,6 @@ Note : les exercices 2020 et 2021 sont marqués par un changement de méthodolog
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Régimes sociaux et de retraite Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -279,7 +273,6 @@ Note : les exercices 2020 et 2021 sont marqués par un changement de méthodolog
 ### MINISTRE CONCERNÉE : BARBARA POMPILI, MINISTRE DE LA TRANSITION ÉCOLOGIQUE
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -314,7 +307,6 @@ L’obligation susmentionnée implique également l’adaptation du droit des r�
 De même, la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites a été transposée réglementairement à ces mêmes régimes. La mesure d’augmentation de l’âge de départ à la retraite prévue par cette réforme n’a toutefois pris effet qu’à partir du 1er janvier 2017, afin de respecter le rythme de montée en charge de la réforme de 2008.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 Régimes sociaux et de retraite des transports terrestres PRÉSENTATION STRATÉGIQUE Programme n° 198 15 -->
 
 Cette même loi de novembre 2010 a en revanche eu un effet immédiat sur les conducteurs routiers, salariés qui relèvent des régimes de retraite de droit commun, en particulier pour ce qui concerne le report progressif de l'âge légal de départ à la retraite de 60 à 62 ans (report accéléré par l'article 88 de la loi n° 2011-1906 du 21 décembre 2011 de financement de la sécurité sociale pour 2012). Ceci a conduit les partenaires sociaux à conclure l’accord du 30 mai 2011 portant adaptation des dispositions relatives aux congés de fin d’activité.
 
@@ -344,7 +336,6 @@ Les modalités d’équilibrage financier du régime spécial de la SNCF ont ét
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -381,7 +372,6 @@ L’article 88-1 de la loi du 21 décembre 2011 portant financement de la sécur
 - suppriment la dérogation « carrières longues » introduite par l’accord du 30 mai 2011.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 Régimes sociaux et de retraite des transports terrestres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 17 -->
 
 En dépit de la suppression de la dérogation « carrières longues » du régime du FONGECFA qui avait permis de mieux maîtriser la dynamique du dispositif, les dépenses d’allocations ont recommencé à augmenter du fait de la démographie (95,2 M€ en 2018, 97,38 M€ en 2019 et 128,12 M€ en 2020).
 
@@ -426,7 +416,6 @@ Pour cet indicateur, le gestionnaire des fonds - Klésia - prend en compte une h
 Au sein de la contrepartie d’embauche le pourcentage de jeunes embauchés reste stable depuis plusieurs années, un quart des nouveaux embauchés ont moins de 30 ans.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Les entreprises ont trois mois pour effectuer les contreparties d’embauche, ce qui implique toujours un décalage entre les prévisions et les réalisés. Les départs en CFA sur le quatrième trimestre seront compensés par des embauches sur le premier trimestre de l’année suivante.
 
@@ -471,7 +460,6 @@ Source des données  : Caisse de prévoyance et de retraite du personnel de la 
 Mode de calcul  : cet indicateur rapporte l’ensemble des coûts de gestion (frais de fonctionnement et de personnel) au montant global des prestations de retraite servies.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Régimes sociaux et de retraite des transports terrestres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 19 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -523,7 +511,6 @@ Source des données : Caisse de prévoyance et de retraite du personnel de la SN
 Mode de calcul : Cet indicateur rapporte le nombre d'indus récupérés sur l'exercice au nombre d'indus générés sur l'exercice.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -570,7 +557,6 @@ Malgré cette hausse, les coûts de gestion ont fortement diminué sur une péri
 A l'occasion de la COG 2022-2026, les coûts de gestion restent maîtrisés, malgré de forts enjeux de développement informatique dans le cadre de l'inter régime.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Régimes sociaux et de retraite des transports terrestres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 21 -->
 
 ### INDICATEUR 3.2 – Coût unitaire d'une primo liquidation de pension de retraite
 
@@ -620,7 +606,6 @@ Source des données : Caisse de retraites du personnel de la RATP.
 Mode de calcul : Il s’agit du pourcentage du montant des indus constatés et recouvrés au terme de 18 mois glissants (en montants financiers).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -629,7 +614,6 @@ Pour fixer les cibles des années 2018, 2019 et 2020, les ministères de tutelle
 Ainsi la nouvelle COG 2022 – 2026 devrait poursuivre l’effort d’augmentation du taux de récupération des indus en le fixant à 80 % en 2022 et à 85 % en 2024, sachant qu’il s’agira alors du pourcentage du montant des indus constatés et recouvrés au terme de 24 derniers mois et non plus des 18 derniers mois.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes sociaux et de retraite des transports terrestres Programme n° 198 23 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -658,7 +642,6 @@ Ainsi la nouvelle COG 2022 – 2026 devrait poursuivre l’effort d’augmentati
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -685,7 +668,6 @@ Ainsi la nouvelle COG 2022 – 2026 devrait poursuivre l’effort d’augmentati
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes sociaux et de retraite des transports terrestres Programme n° 198 25 -->
 
 <!-- tableau id=p025-t226 pages=25 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -699,7 +681,6 @@ Ainsi la nouvelle COG 2022 – 2026 devrait poursuivre l’effort d’augmentati
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -717,7 +698,6 @@ Ainsi la nouvelle COG 2022 – 2026 devrait poursuivre l’effort d’augmentati
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 27 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -753,7 +733,6 @@ Totaux 4 188 330 026 0 0 0
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -789,7 +768,6 @@ Par ailleurs, le régime de retraite du personnel du cadre permanent de la SNCF 
 La SNCF comptait environ 400 000 agents pour 316 000 pensionnés en 1947 alors que la CPRPSNCF ne compte plus que 126 557cotisants pour près de 249 310 pensionnés en 2020 (effectif moyen), année pour laquelle le ratio démographique cotisant/retraité s’établissait à environ 0.60 (pondéré des pensions de réversion).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 29 -->
 
 ### Financement de la CPRPSNCF :
 
@@ -831,7 +809,6 @@ Les ressources de la caisse se composent des cotisations des salariés et de l�
 en millions d’euros.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p030-t150 pages=30 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -878,7 +855,6 @@ Ainsi les effets significatifs de l'arrêt du recrutement au cadre permanent n'a
 La Convention relative aux transferts financiers entre la CPRPSNCF, la CNAV et l'AGIRC-ARRCO, du 18 janvier 2021, prise en application de l'article 25 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020 prévoit l’instauration d’une compensation entre le régime spécial de retraite du personnel de la SNCF et la Caisse nationale d’assurance vieillesse et l’AGIRC-ARRCO, afin de neutraliser la perte de ressources résultant, pour le régime spécial de retraite du personnel de la SNCF, de l’arrêt du recrutement au cadre permanent.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 31 -->
 
 Depuis 2020, les salariés sont recrutés à la SNCF sous un statut de droit commun et cotisent donc aux régimes de base et complémentaire de la Sécurité sociale. Ces régimes engrangeront ainsi des recettes à court terme qui n’engagent pas de versement de pensions. Par conséquent, ils devront effectuer un transfert de ces recettes auprès de la Caisse.
 
@@ -918,7 +894,6 @@ Par ailleurs, le régime de retraite RATP est également concerné par les mesur
 En 2020, la CRP RATP comptait 52 215 pensionnés pour 42 803 cotisants, soit un ratio démographique cotisant/retraité de 0,93 (pondéré des pensions de réversion).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p032-t147 pages=32 -->
 - **Titre** : Financement de la CRPRATP :
@@ -969,7 +944,6 @@ La demande de subvention de l’État a été de 732,1 M€, compte tenu de la p
 Il n’existe donc aucune dette en cours vis-à-vis de la CRP RATP.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 33 -->
 
 <!-- tableau id=p033-t160 pages=33 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1016,7 +990,6 @@ L’effectif des cotisants est stable sur l’horizon de projection compte tenu 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’État subventionne, par ailleurs, deux dispositifs d’aide au départ à la retraite spécifique au secteur des transports terrestres et plusieurs autres régimes de retraite :
 
@@ -1074,7 +1047,6 @@ Le montant de 143,3 M€ inscrit pour 2022 tient compte :
 - de la répartition 50 %/50 % entre l’État et les partenaires sociaux du surcoût issu de la modification par la loi de financement de la sécurité sociale pour 2012 du calendrier de la réforme des retraites issu de la loi du 9 novembre 2010 ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 35 -->
 
 - de la suppression par les accords du 11 mars 2014 de la dérogation « carrières longues » introduite par l’accord du 30 mai 2011 ;
 
@@ -1115,7 +1087,6 @@ L’État finance intégralement via la CARCEPT (Caisse Autonome de Retraites Co
 Le complément de pension est égal à la différence entre le montant de la pension d’assurance vieillesse que le bénéficiaire aurait obtenue s’il avait réuni les conditions pour bénéficier d’une pension au taux plein et celui de la pension qui lui est servie par le régime général de la sécurité sociale. Il prend effet à la même date que la pension de vieillesse de la sécurité sociale.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p036-t133 pages=36 -->
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
@@ -1137,7 +1108,6 @@ Pour 2021, il est prévu une population de 323 bénéficiaires pour le Titre II
 ### MINISTRE CONCERNÉE : ANNICK GIRARDIN, MINISTRE DE LA MER
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1168,7 +1138,6 @@ La démographie très déséquilibrée de la profession des marins et les droits
 L’activité du régime spécial s’exerce dans un cadre très contraint. Sur un budget d’environ 1,6 milliard d’euros, près de 98 % des dépenses de l’ENIM sont des dépenses obligatoires (prestations d’assurance maladie, de pensions de retraite et d’invalidité, participations au budget de dotation globale hospitalière et financement de divers fonds de protection sociale). La structure des dépenses et leur caractère obligatoire ne permettent pas à l’ENIM d’en contrôler directement ou indirectement l’évolution. En revanche, comme tout service public, l’ENIM doit optimiser les moyens dont il dispose afin d’assurer une qualité de service optimale à l’usager avec un coût pour le contribuable aussi réduit que possible.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Régimes de retraite et de sécurité sociale des marins PRÉSENTATION STRATÉGIQUE Programme n° 197 39 -->
 
 Dans le cadre de traitements de masse et de coûts obligatoires, l’optimisation reste le principal objectif vis-à-vis des bénéficiaires et cotisants, tout en garantissant la sécurité comptable des opérations et un raccourcissement des délais de paiement et de remboursement. L’adaptation des outils et des procédures suivies, ainsi que la sensibilisation et la qualification des personnels, sont les principaux leviers qu’il est possible d’actionner pour atteindre ces objectifs. Depuis 2012, l’ENIM s’est engagé dans la maîtrise de la qualité des prestations de services, et de l’efficience de ses dépenses de prestations, conformément aux objectifs de la première convention d’objectifs et de gestion 2013-2015. Un accent important a été mis dans la convention d'objectifs et de gestion (COG) 2016-2020 sur le développement d’outils informatiques et l’automatisation des processus ; il s’agit d’un enjeu particulièrement important pour poursuivre la transformation de l’établissement. C’est dans ce cadre que l’ENIM poursuit la modernisation de ses outils afin d’obtenir de meilleurs ratios entre les coûts de gestion et les prestations.
 
@@ -1185,7 +1154,6 @@ L’année 2021 devait être la première année de mise en application de la no
 ### INDICATEUR 1.3 Taux de recouvrement « global »
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1220,7 +1188,6 @@ Le troisième indicateur retrace l’efficacité de l’établissement dans le r
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Régimes de retraite et de sécurité sociale des marins Programme n° 197 41 -->
 
 Précisions méthodologiques
 
@@ -1261,7 +1228,6 @@ De plus, il convient de mentionner que les dépenses de gestion comprennent cell
 Cet indicateur est sensible aux évolutions des charges de fonctionnement liées aux efforts réalisés pour moderniser le système d'information et les outils de production; d’autant plus que certaines dépenses initialement programmées en investissements sont réalisées en fonctionnement compte tenu des modalités opérationnelles proposées par les prestataires. L’établissement a, en outre, renforcé le recours à l’AMOA afin de conduire de manière la plus efficiente possible les projets inscrits dans la COG. La trajectoire COG est néanmoins respectée. La prévision 2021 est établie en hypothèse haute, sur la base d’une reconduction du budget initial des dépenses de personnel pour 2021 dans un contexte de négociation de fin de COG avec les autorités de tutelles avec, parallèlement une baisse du volume de prestations.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 1.3 – Taux de recouvrement « global »
 
@@ -1291,7 +1257,6 @@ L’Établissement conserve cependant cette prérogative pour les COM. Sur ce p�
 Concernant le taux à 15 jours, eu égard aux volumes très modestes des créances COM (entre 5 et 6 M€ par an), une défaillance d’entreprise peut suffire à la non atteinte de l’objectif.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite et de sécurité sociale des marins Programme n° 197 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1316,7 +1281,6 @@ Concernant le taux à 15 jours, eu égard aux volumes très modestes des créanc
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1339,7 +1303,6 @@ Concernant le taux à 15 jours, eu égard aux volumes très modestes des créanc
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite et de sécurité sociale des marins Programme n° 197 45 -->
 
 <!-- tableau id=p045-t226 pages=45 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1354,7 +1317,6 @@ Concernant le taux à 15 jours, eu égard aux volumes très modestes des créanc
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1370,7 +1332,6 @@ Concernant le taux à 15 jours, eu égard aux volumes très modestes des créanc
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 47 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1408,7 +1369,6 @@ Totaux 791 309 370 0 0 0
 L'ensemble des crédits de l'enveloppe du 197 en AE et en CP sont transférés en gestion à l'opérateur ENIM, unique opérateur du programme. Ce schéma de consommation des crédits du programme ne permet pas de créer au 31/12/N de restes-à-payer à écouler sur les exercices suivants.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1436,7 +1396,6 @@ S’agissant des recettes 2022 (1 016 € M€ en prévision pour la branche vi
 Le programme ne perçoit pas de crédit au titre du plan de relance
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 49 -->
 
 <!-- tableau id=p049-t150 pages=49 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1483,7 +1442,6 @@ Les prévisions budgétaires sont basées sur les hypothèses d’évolution du 
 Source : Projection Budget Triannuel 2020, traitement DMRLF Janvier 2021.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Concernant les nouvelles pensions de droit direct sur la période 2020-2023, la prévision conduit à une augmentation de 1,37 % pour les effectifs, alors que le montant prévisionnel de ces nouvelles pensions serait en augmentation de 12,7 %. L’écart s’explique par l’augmentation de la valeur de la pension moyenne. Ces éléments reposent toutefois sur un nombre très limité de nouvelles primo-liquidations (1 976 en 2020, 2 003 en projection 2023) ce qui amplifie l’effet. En outre, la future réforme des retraites pourrait conduire à des évolutions au regard de la prévision. Il a été constaté une diminution du nombre de liquidation de pension supérieure à la moyenne et aux prévisions en 2020, l’analyse du bilan 2021 permettra de déterminer si cette diminution est conjoncturelle (en lien avec la crise sanitaire) ou le modèle de projection devra être revu au regard des nouveaux comportements des affiliés.
 
@@ -1520,14 +1478,12 @@ L’action sanitaire et sociale se traduit par des aides individuelles et des ai
 - Des aides financières individuelles aux marins et à leurs familles du fait des spécificités des métiers de la mer et particulièrement ceux de la pêche, marqués par une fréquence relativement élevée des accidents du travail. L’ENIM sert à leur famille, des secours ordinaires ou d’urgence, des secours pour frais d’obsèques ou des aides pour fourniture d’appareillage ou assistance ménagère, entre autres.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 51 -->
 
 - Des aides collectives via les institutions sociales maritimes, dont le Service Social Maritime, en contrepartie des prestations qu’il assure via son réseau d’assistantes sociales pour le compte de l’Établissement, ou à des associations menant des actions spécifiques, notamment. Une part importante est également versée à l’Institut Maritime de Prévention dans le cadre d’un marché public.
 
 Le budget de l’action sanitaire et sociale de l’ENIM a fait l’objet d’une attention particulière dans le cadre de la définition de la dernière COG 2016-2020 prolongée par avenant en 2021. Dans l’hypothèse d’un maintien à l’identique de la politique d’action sanitaire et sociale et de la poursuite du dispositif d’accompagnement des petits employeurs pour le passage à la DSN créé en 2021, ce budget s’élèverait à 7,5 M€ en 2022 pour les branches «  vieillesse » et « maladie » du régime. S’agissant des aides individuelles, leur montant sera en 2021 de 2,9 M€ pour la branche « vieillesse » et 2,1 M€ sur la branche « maladie » et « AT-MP ». Au regard de ce montant, modeste par rapport au volume de dépenses de l’ENIM, ce dispositif a démontré par le passé une utilité socio-économique élevée, notamment par l’aide au maintien à domicile et l’aide médicale. Le reliquat est constitué d’aides collectives.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -1561,7 +1517,6 @@ Le montant de la SCSP de l’ENIM a évolué entre PLF et la LFI 2021. Au titre 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 53 -->
 
 <!-- tableau id=p053-t140 pages=53 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -1580,7 +1535,6 @@ Le montant de la SCSP de l’ENIM a évolué entre PLF et la LFI 2021. Au titre 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -1619,7 +1573,6 @@ Bien qu’entamée dans le cadre des objectifs fixés par la dernière COG, l’
 Le budget global de l’ENIM, d’un peu moins de 1,6 Md€, recouvre l'ensemble des dépenses de ce régime social multi-risques, le programme de tutelle 197 ne contribuant qu’à la branche vieillesse mais représentant toutefois près de la moitié des produits de l’établissement. Les autres produits sont constitués des compensations en provenance de la sécurité sociale pour la branche maladie et la branche AT-MP, des cotisations et remboursement d’exonérations, des compensations et transferts, etc. À noter qu’un autre programme du budget général (le programme 205) contribue également aux produits de l’ENIM, s’agissant des compensations de contributions patronales (tous risques) dues par les armements de transport maritime soumis à concurrence internationale, représentant en moyenne 41 M€/an (environ 2,6 % des produits). Il convient de noter que l’année 2020 est atypique car il y a eu une diminution importante de l’activité maritime en raison de la crise sanitaire, ce qui a entraîné une baisse importante des cotisations et des exonérations correspondantes. A ce stade, il semble que les dispositifs d’aide au secteur maritime aient permis de limiter les conséquences de la prolongation de la crise sanitaire en 2021, le montant des exonérations accordées au titre de la concurrence internationale étant plus conforme à la moyenne.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 55 -->
 
 En dépenses, la branche « vieillesse » représente environ 2/3 du total des charges (pensions versées), et la « maladie» 1/3 des charges. S’agissant des dépenses de personnel et de fonctionnement administratif en général, la situation est inverse, la branche « vieillesse » représentant 1/3 des dépenses environ et la branche « maladie », environ 2/3 de ces dépenses administratives, en raison du volume d’actes plus importants à traiter pour la « maladie » ; une part significative de l’intervention des effectifs œuvrant pour la pension se réalise lors de la primoliquidation dans la mesure où la carrière du marin doit être reconstituée par ligne de service et non par trimestre cotisé.
 
@@ -1651,7 +1604,6 @@ L'opérateur ne perçoit pas de crédit qu titre du plan de relance
 Le montant de la SCSP de l’ENIM a évolué entre PLF et la LFI 2021. Au titre de l’amendement n°1251 adopté le 16 décembre 2020, le montant de la SCSP a été minoré de 21 216 €, faisant ainsi évoluer la SCSP de 10 195 K€ à 10 174 K€.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -1681,7 +1633,6 @@ Le montant de la SCSP de l’ENIM a évolué entre PLF et la LFI 2021. Au titre 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Régimes de retraite des mines de la SEITA et divers Programme n° 195 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1716,7 +1667,6 @@ A ce titre, au second semestre 2021, l'État engagera avec la Caisse autonome de
 ### INDICATEUR 2.1 Taux de récupération des indus et trop versés
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Régimes de retraite des mines de la SEITA et divers Programme n° 195 59 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1727,7 +1677,6 @@ L'activité principale des régimes de retraite des mines et de la SEITA réside
 La nature « fermée » de ces deux régimes conduit à une diminution mécanique du nombre de primo-liquidations (pension de droit direct). Le coût d'une primo-liquidation pour ces deux régimes sera donc amené à croître en raison de la présence de coûts fixes.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Régimes de retraite des mines de la SEITA et divers Programme n° 195 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -1781,7 +1730,6 @@ Mode de calcul : cet indicateur rapporte le montant de la rémunération de la C
 Les prévisions de cet indicateur sont le reflet des prévisions démographiques du régime dont le nombre d'affiliés diminue progressivement. les coûts de gestion sont, pour le régime d'assurance vieillesse des mines, encadrés par une convention d'objectifs et de gestion conclue pour la période 2020-2023.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Régimes de retraite des mines de la SEITA et divers Programme n° 195 61 -->
 
 ### INDICATEUR 1.3 – Dépenses de gestion pour 100€ de prestations servies (régime SEITA)
 
@@ -1831,7 +1779,6 @@ Toutefois, dans le cas de régimes comme ceux des mines ou de la SEITA, fermés 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Régimes de retraite des mines de la SEITA et divers Programme n° 195 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 <!-- tableau id=p062-t118 pages=62 -->
 | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
@@ -1854,7 +1801,6 @@ S'agissant de la SEITA, le solde total des indus au 31 décembre 2020 s'élève 
 C'est particulièrement le cas en 2020 : deux indus importants ont été constatés en fin d'année (connaissance tardive du décès) et impactent le taux de recouvrement global de l'exercice.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite des mines de la SEITA et divers Programme n° 195 63 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1887,7 +1833,6 @@ C'est particulièrement le cas en 2020 : deux indus importants ont été constat
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Régimes de retraite des mines de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1916,7 +1861,6 @@ C'est particulièrement le cas en 2020 : deux indus importants ont été constat
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite des mines de la SEITA et divers Programme n° 195 65 -->
 
 <!-- tableau id=p065-t226 pages=65 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1930,7 +1874,6 @@ C'est particulièrement le cas en 2020 : deux indus importants ont été constat
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Régimes de retraite des mines de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1950,7 +1893,6 @@ C'est particulièrement le cas en 2020 : deux indus importants ont été constat
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 Régimes de retraite des mines de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 67 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1988,7 +1930,6 @@ Totaux 1 078 412 475 0 0 0
 Les crédits du programme 195, de même que ceux de l'ensemble de la mission "Régimes sociaux et de retraite", sont budgétisés et consommés en AE=CP. Il s'agit en effet de subventions annuelles à des régimes présentant un besoin de financement, faisant l'objet d'engagements et de paiements la même année.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Régimes de retraite des mines de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2016,7 +1957,6 @@ En 2020, l'âge moyen des bénéficiaires (hors droits dérivés enfants) d'une 
 Avec les hypothèses arrêtées au 31 décembre 2020 et toutes choses égales par ailleurs, le régime devrait s’éteindre complètement vers 2100. La valeur du « besoin de financement cumulé et actualisé » à horizon 2120 (couvrant donc toute la phase d’extinction du régime) relatif à la CANSSM est estimée à 22,8 milliards d'euros au 31 décembre 2020. Les détails sont présentés dans le compte général de l'État annexé au projet de loi de règlement pour 2020.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 Régimes de retraite des mines de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 69 -->
 
 <!-- tableau id=p069-t150 pages=69 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2060,7 +2000,6 @@ La gestion opérationnelle du régime de retraite de la SEITA est confiée à l'
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Régimes de retraite des mines de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 0,1 %
 
@@ -2103,7 +2042,6 @@ Les bénéficiaires sont les agents permanents ayant appartenu au statut du pers
 A l'issue de la dissolution de l'ORTF (Office de radiodiffusion télévision française), le 1 er janvier 1975, la gestion des opérations de liquidation de l'office a été confiée, en 1976, au ministère de l'économie et des finances.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 Régimes de retraite des mines de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 71 -->
 
 A ce titre, un certain nombre d'avantages de pension est toujours versé à d'anciens agents de l'office, notamment :
 

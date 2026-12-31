@@ -168,7 +168,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Sécurités
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurités Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -201,7 +200,6 @@ La prise en compte des nouvelles frontières de la délinquance fera l’objet d
 Parallèlement, en lien direct avec l’actualité récente des feux de forêts souvent d’origine criminelle, un effort particulier sera entrepris sur la préservation des atteintes à l’environnement. La concrétisation des annonces concernant la « gendarmerie verte » se poursuivra en 2024 par le déploiement de gendarmes formés aux atteintes à l’environnement et la création d’un commandement unique sur cet enjeu de société impactant le quotidien des citoyens et des élus.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Sécurités Mission 9 -->
 
 Du point de vue judiciaire, la LOPMI œuvrera à la revitalisation de la filière investigation des deux forces grâce à plusieurs mesures permettant de décharger les enquêteurs des tâches administratives les plus chronophages pour réinvestir du temps dans les investigations. Il convient de mentionner la création des assistants d’enquête, la multiplication des infractions prises en charge par les amendes forfaitaires délictuelles (AFD), la suppression des réquisitions des services de police techniques et scientifiques ou bien encore l’extension des autorisations générales de réquisitions résultant d’instructions générales du procureur de la République. Ces avancées poursuivent la volonté de simplification de la procédure pénale et d’optimisation du temps des enquêteurs.
 
@@ -226,7 +224,6 @@ En matière de déminage, priorité sera donnée à la modernisation des équipe
 D’une manière générale, l’adaptation des moyens opérationnels face aux risques nucléaires, radiologiques, bactériologiques et chimiques (NRBC), par le renforcement des capacités opérationnelles lors des grands évènements sera particulièrement accélérée dans la continuité du contrat capacitaire interministériel lancé par le Secrétariat général de la défense et de la sécurité nationale (SGDSN).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurités Mission Présentation stratégique de la mission PLF 2024 -->
 
 En complément des moyens nationaux, l’État cofinancera des équipements stratégiques et mutualisés dans les territoires pour impulser et structurer l’investissement et l’innovation en matière de sécurité civile par le biais des pactes capacitaires des services départementaux d’incendie et de secours qui ont fait l’objet de conventions avec l’État en 2023.
 
@@ -249,7 +246,6 @@ L’année 2024 sera marquée par la tenue des Jeux Olympiques et Paralympiques 
 - En ce qui concerne la sécurité civile, dans la perspective de la sécurisation des sites des Jeux Olympiques et Paralympiques 2024, les moyens opérationnels dédiés à la recherche, la neutralisation et la destruction d’engins suspects seront renforcés au premier semestre 2024.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Sécurités Mission 11 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -293,7 +289,6 @@ L’année 2024 sera marquée par la tenue des Jeux Olympiques et Paralympiques 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurités Mission Présentation stratégique de la mission PLF 2024 -->
 
 <!-- tableau id=p012-t134 pages=12 -->
 - **Titre** : Indicateur 2.2 : Nombre d'heures de patrouille de voie publique rapporté à l'activité totale
@@ -344,7 +339,6 @@ L’année 2024 sera marquée par la tenue des Jeux Olympiques et Paralympiques 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Sécurités Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -453,10 +447,8 @@ L’année 2024 sera marquée par la tenue des Jeux Olympiques et Paralympiques 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurités Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Sécurités Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -551,10 +543,8 @@ L’année 2024 sera marquée par la tenue des Jeux Olympiques et Paralympiques 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurités Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Sécurités Mission 17 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -608,7 +598,6 @@ L’année 2024 sera marquée par la tenue des Jeux Olympiques et Paralympiques 
 ##### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Police nationale Programme n° 176 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -641,7 +630,6 @@ La police nationale continuera en outre de décliner en 2024 les mesures prévue
 ##### Les mesures prévues participent d’une politique RH plus qualitative, visant à valoriser l’action de l’ensemble des agents de la police nationale (actifs, administratifs, techniques, scientifiques) et à améliorer les conditions
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Police nationale Programme n° 176 21 -->
 
 d’exercice de la mission et de vie, tout en accompagnant l’évolution des métiers de la police nationale. Véritable feuille de route, le protocole RH prévoit notamment des actions destinées à mieux prendre en compte les difficultés particulières auxquelles sont confrontés les policiers sur le terrain et dans leur quotidien et à valoriser leurs compétences métiers (filière investigation, travail de nuit, mesure indemnitaire pour les personnels administratifs…).
 
@@ -658,7 +646,6 @@ La transformation numérique, qui est un des vecteurs de la réforme de la polic
 Enfin, les efforts seront maintenus sur l’ensemble des autres postes de dépenses (équipements, moyens mobiles, investissement immobilier) afin que les policiers soient en mesure d’exercer leurs missions dans les meilleures conditions. La LOPMI permettra ainsi de pérenniser durablement l’effort engagé depuis 2020 d’amélioration et de modernisation de l’environnement quotidien des agents de la police nationale et des conditions d’accueil et de prise en charge de la population.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Police nationale Programme n° 176 Présentation stratégique PLF 2024 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -711,7 +698,6 @@ Enfin, les efforts seront maintenus sur l’ensemble des autres postes de dépen
 ##### INDICATEUR 6.2 : Réserve opérationnelle
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Police nationale Programme n° 176 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -730,7 +716,6 @@ Pour suivre la montée en puissance de la réserve opérationnelle de la police 
 Enfin, deux autres indicateurs intégrés dans la maquette de performance du PLF 2023 ont été maintenus pour 2024 : il s’agit du « nombre de crimes et délits commis à l’encontre des personnels dépositaires de l’autorité publique dans l’exercice de leurs fonctions  » et en matière de transparence le « nombre de signalements externes reçus par l’IGPN via la plateforme dédiée durant l’année de référence ».
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 1 – Évaluer la prévention et l'activité répressive des forces de sécurité
 
@@ -768,7 +753,6 @@ Le nombre de victimes de violences physiques non crapuleuses et violences sexuel
 Les consolidations effectuées par le SSMSI après la remontée de données, ainsi que la requalification de procédures peuvent entraîner a posteriori des modifications de données des RAP et des PAP.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Police nationale Programme n° 176 25 -->
 
 Source des données : service statistique ministériel de la sécurité intérieure (SSMSI) — système de traitement de l’information criminelle : faits constatés élucidés (STIC-FCE) 4001.
 
@@ -797,7 +781,6 @@ Le décret n°  2022-337 du 10 mars 2022 a créé la plateforme numérique de 
 Enfin, le décret n° 2023-829 du 29 août 2023 crée l’Office mineurs (OFMIN), spécifiquement dédié aux mineurs victimes de viols, d’agressions sexuelles y compris incestueux, des faits de harcèlement et de cyber harcèlement scolaires ainsi que toutes formes d’exploitation des mineurs. Rattaché à la direction nationale de la police judiciaire, il vise à améliorer l’efficacité du traitement judiciaire des atteintes faites aux mineurs.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -842,7 +825,6 @@ Afin d’orienter à la baisse les atteintes aux biens et les cambriolages, la p
 - la lutte contre les réseaux et le blanchiment (offices centraux, services locaux et groupes interministériels de recherches – GIR).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Police nationale Programme n° 176 27 -->
 
 #### INDICATEUR
 
@@ -877,7 +859,6 @@ La police nationale accompagne et forme aussi les élus locaux à la gestion des
 Toutefois, en cas de nouveaux mouvements sociaux comme celui des gilets jaunes en 2018 ou lors des émeutes urbaines en 2023, le nombre de crimes et délits commis à l’encontre des personnes dépositaires de l’autorité publique dans l’exercice de leurs fonctions est susceptible d’augmenter.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 2 – Renforcer l'activité des services pour mieux combattre la délinquance
 
@@ -906,7 +887,6 @@ Pour la police nationale, sept indicateurs rattachés à cette mission permetten
 - le nombre d’officiers de police judiciaire (OPJ) habilités rapporté au nombre d’actifs. L’attribution de la prime OPJ est réservée aux fonctionnaires du corps d’encadrement et d’application (CEA) remplissant les conditions suivantes : être habilité dans les conditions prévues à l’article 16 du code de procédure pénale et être affecté sur un poste cartographié ou exercer des fonctions de formateur à la qualification d’OPJ et être affecté sur un poste identifié. Les fonctionnaires CCD et CC sont tous OPJ à leur sortie d’école. Dans le cadre de la LOPMI, il est prévu d’attribuer la prime OPJ aux CCD et CC qui sont plus particulièrement sollicités sur ces fonctions, soit un tiers des membres de chaque corps.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Police nationale Programme n° 176 29 -->
 
 - le nombre d’heures de formation continue individuelle ou collective par actif. Ce sous-indicateur revêt une importance particulière, en raison des prérogatives qui s’attachent aux missions de sécurité intérieure. La formation doit s’adapter à des priorités qui se multiplient, pour permettre à l’institution de faire face aux nouvelles menaces (terrorisme, cybercriminalité, contestations violentes) et de répondre aux attentes des citoyens (police de sécurité du quotidien, lutte contre les violences intrafamiliales). Un des objectifs de la LOPMI est d’augmenter de 50 % le temps de formation continue des policiers.
 
@@ -945,7 +925,6 @@ Afin de poursuivre les efforts concernant les taux d’élucidation des vols ave
 - accélère la diffusion et le recoupement des renseignements, en multipliant, dans le cadre de la police de sécurité du quotidien et des actions partenariales avec les acteurs locaux.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -992,7 +971,6 @@ Afin d’orienter à la hausse le nombre de personnes mises en cause, notamment 
 Pour maintenir à la hausse le nombre de procédures réalisées à l’encontre des trafiquants de migrants qui permettent le démantèlement des filières d’immigration clandestine, la police nationale peut s’appuyer sur le travail de collecte et d’enquête des services territorialement compétents et sur les brigades mobiles de la police aux frontières, notamment en matière de fraude documentaire et d’emploi d’étrangers sans titre. Depuis le 1er janvier 2023, l’Office de lutte contre le trafic de migrants (OLTIM) remplace l’office central pour la répression de l’immigration irrégulière et de l’emploi d’étrangers sans titre (OCRIEST) en renforçant sa dimension interministérielle et le pilotage opérationnel et stratégique. Placé sous l’autorité du directeur national de la police aux frontières, cet office rassemblera à terme des policiers, gendarmes, douaniers, fonctionnaires de la direction générale des finances publiques, de TRACFIN, du ministère de la Justice, de l’inspection du travail et de l’URSSAF, avec l’objectif de mieux partager les informations et renseignements criminels, d’intensifier la coopération nationale et internationale et de mieux identifier les flux financiers générés par ces trafics.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Police nationale Programme n° 176 31 -->
 
 Enfin, pour accroître la valeur des avoirs criminels saisis et pour lutter plus efficacement contre la criminalité organisée et l’économie souterraine, la police nationale a :
 
@@ -1039,7 +1017,6 @@ Afin de maintenir l’orientation à la hausse du taux de couverture des cambrio
 - de professionnaliser les personnels en charge de ces prélèvements (policiers polyvalents, techniciens des services départementaux de police technique et scientifique) et d’uniformiser le processus de collecte ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLF 2024 -->
 
 - d’améliorer les délais de signalisation et de mise à jour des fichiers de suivi des individus interpellés (FAED, FNAEG, fichier du traitement des antécédents judiciaires – TAJ) ;
 
@@ -1084,7 +1061,6 @@ La notion de mission périphérique s’entend comme un regroupement de mission 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Police nationale Programme n° 176 33 -->
 
 Précisions méthodologiques
 
@@ -1134,7 +1110,6 @@ Mode de calcul :
 Lors de leurs missions, les forces de sécurité assurent la sécurité du quotidien des citoyens présents sur le territoire national. Cet indicateur caractérise le sens que le gouvernement entend donner à la politique de sécurité du quotidien avec des forces de sécurité intérieure plus visibles dans l’espace public et proches de la population. Elles sont davantage à son contact et à son écoute pour comprendre et répondre à ses attentes et à ses besoins et elles se montrent capables par leur présence de prévenir et réprimer la délinquance. La cible de cet indicateur doit être «  en hausse  » conformément à une des mesures-clés de la LOPMI.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -1185,7 +1160,6 @@ Parallèlement à ces missions spécialisées, les CRS jouent également un rôl
 L’indicateur 3.1.1 «  part d’engagement des forces mobiles en prévention de proximité », permet de mesurer la capacité des forces mobiles à épauler les unités territorialisées dans leur lutte contre la délinquance de proximité.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Police nationale Programme n° 176 35 -->
 
 L’indicateur 3.1.2 «  part d’engagement des forces mobiles en maintien d’ordre public », permet de mesurer la capacité opérationnelle des forces mobiles à se recentrer vers son cœur d’activité, à savoir le maintien de l’ordre.
 
@@ -1229,7 +1203,6 @@ L’indicateur 4.1 « accidentologie, infractions et dépistages liés à l’
 L’indicateur 4.2 « accidentologie, infractions et dépistages liés à l’usage de stupéfiants » mesure les infractions de conduite sous influence de produits stupéfiants constatées par les policiers lors des opérations de contrôle et l’évolution des accidents mortels impliquant l’usage de stupéfiants. Les forces de police ont recours à des tests salivaires au même titre que ceux de l’alcoolémie, ce qui permet un gain de temps considérable dans les procédures et accentue l’action répressive.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -1284,7 +1257,6 @@ Les policiers formateurs anti-drogues (PFAD) constituent ainsi un maillon essent
 Fondée avant tout sur le développement des compétences psycho-sociales, l’action des PFAD consiste à prévenir, informer et sensibiliser tout type de public sur des thématiques variées  : les toxicomanies, les substances psychoactives, les comportements liés à la consommation de ces substances, les violences et actes déviants dont les mineurs peuvent être victimes, auteurs ou témoins.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Police nationale Programme n° 176 37 -->
 
 Ce dispositif regroupait en 2022, 227 PFAD au sein de la sécurité publique et 45 policiers formateurs à la préfecture de police de Paris. Les PFAD de la police nationale ont organisé au cours de cette même année, 22 056 actions de prévention sur la thématique des conduites addictives auprès de 573 401 personnes.
 
@@ -1333,7 +1305,6 @@ Afin de maintenir un délai de prise en charge de l’usager inférieur à 20 mi
 - la généralisation du dispositif de pré-plainte qui permet de réduire les délais d’obtention d’un rendez-vous.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -1386,7 +1357,6 @@ Mode de calcul :
 Somme des signalements externes reçus par l’IGPN sur la plateforme.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Police nationale Programme n° 176 39 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1425,7 +1395,6 @@ Mode de calcul :
 Somme des agents éligibles au 31/12/N à l’indemnité journalière d’absence temporaire : CC, CEA, ouvriers d’état et personnels administratifs et techniques (effectifs des unités de service général - compagnies de maintien de l’ordre -, des unités motocyclistes zonales et de leurs détachements).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1457,7 +1426,6 @@ Mode de calcul :
 Le nombre de vacations effectuées par les réservistes devrait augmenter avec la montée en puissance de la réserve opérationnelle dans les années à venir. L’objectif est de constituer un vivier de 30 000 réservistes au sein de la police nationale d’ici 2030.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 41 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1517,7 +1485,6 @@ Le nombre de vacations effectuées par les réservistes devrait augmenter avec l
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p042-t365 pages=42-43 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -1573,7 +1540,6 @@ Le nombre de vacations effectuées par les réservistes devrait augmenter avec l
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 43 -->
 
 <!-- tableau id=p043-t496 pages=43 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1604,7 +1570,6 @@ Le nombre de vacations effectuées par les réservistes devrait augmenter avec l
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p044-t225 pages=44 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -1646,7 +1611,6 @@ Le nombre de vacations effectuées par les réservistes devrait augmenter avec l
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 45 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1674,7 +1638,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Police nationale Programme n° 176 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -1711,7 +1674,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Police nationale Programme n° 176 47 -->
 
 Les crédits de titre 2 pour 2023 s’élèvent à 11 205,3 M€ en autorisation d’engagement (AE) et crédits de paiement (CP). Ils sont en augmentation de 3,4 % par rapport aux crédits inscrits en LFI 2023.
 
@@ -1760,7 +1722,6 @@ Ces crédits permettront également le financement des dépenses de fonctionneme
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Police nationale Programme n° 176 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p048-t322 pages=48 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1792,7 +1753,6 @@ Concernant les dépenses de personnel, le solde des transferts s’élève à +7
 - un « rétrotransfert » budgétaire de l’Agence du numérique des forces de sécurité intérieure (ANFSI) pour un montant de 8 968 756 € HCAS estimé pour +157 ETPT du programme 152 « Gendarmerie nationale » vers le programme 176 ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Police nationale Programme n° 176 49 -->
 
 - un transfert actant la participation de la gendarmerie au développement de l’activité de l’atelier central automobile, avec un transfert de +7 ETPT pour un montant de 263 941 € du programme 152 « Gendarmerie nationale » vers le programme 176 ;
 
@@ -1827,7 +1787,6 @@ Dans ce cadre, il est prévu en 2024 la rétrocession de crédits numériques po
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Police nationale Programme n° 176 Justification au premier euro PLF 2024 -->
 
 Le plafond d’emplois du programme est fixé à 151 959 ETPT, répartis dans neuf catégories d’emplois, par métiers et/ou par statut.
 
@@ -1877,7 +1836,6 @@ Note méthodologique : ce tableau ne recense pas les mouvements internes au pro
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Police nationale Programme n° 176 51 -->
 
 ###### Hypothèses de sortie
 
@@ -1921,7 +1879,6 @@ La catégorie « Services régionaux » regroupe les services interrégionaux 
 La catégorie « Services départementaux » rassemble les directions départementales, les secrétariats généraux pour l’administration de la police outre-mer, ainsi que la direction de la sécurité de proximité de l’agglomération parisienne (DSPAP) et la direction de l’ordre public et de la circulation de la préfecture de police de Paris.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Police nationale Programme n° 176 Justification au premier euro PLF 2024 -->
 
 Sont regroupés dans la catégorie « Autres », les compagnies républicaines de sécurité (CRS) dont la compétence est nationale, et les services tels que le centre automatisé de constatation des infractions (CACIR), la musique de la police nationale, l’office central pour la répression de l’immigration irrégulière et de l’emploi d’étrangers sans titre (OCRIEST) et les offices centraux de la police judiciaire. Cette catégorie compte aussi le service des forces d’interventions de la police nationale (FIPN).
 
@@ -1958,7 +1915,6 @@ La catégorie « Administration centrale » comprend les administrations centr
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Police nationale Programme n° 176 53 -->
 
 <!-- tableau id=p053-t164 pages=53 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -2003,7 +1959,6 @@ La contribution versée au titre de la subvention d’équilibre au fonds spéci
 La dépense prévisionnelle relative à l’allocation d’aide au retour à l’emploi est estimée à 14,1 M€ pour 1223 bénéficiaires en moyenne.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Police nationale Programme n° 176 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p054-t178 pages=54 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2051,7 +2006,6 @@ La ligne « Autres » des dépenses au profil atypique rebasées (-63,1 M€)
 Cette situation explique pour 2024 le niveau négatif de la ligne correspondant au « rebasage de dépenses au profil atypique – hors GIPA » en raison également d’un ajustement à la baisse du rebasage de l’enveloppe de crédits dédiés à la campagne d’indemnisation des heures supplémentaires à hauteur de 12,8 M€ (51,8 M€ en 2023) et d’une campagne CET à 58 M€, ramenée au niveau de celle 2022 (74,7 M€ en 2023). Ces ajustements à la baisse visent particulièrement à limiter l’effet d’éviction sur le HT2 et in fine à respecter l’épure de la trajectoire LOPMI.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Police nationale Programme n° 176 55 -->
 
 La ligne « Autres » de la catégorie de dépenses « Autres variations de dépenses de personnel » (-5,48 M€) comprend notamment :
 
@@ -2104,7 +2058,6 @@ Le GVT solde est donc de 30,24 M€, soit 0,40 % de la masse salariale hors CA
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Police nationale Programme n° 176 Justification au premier euro PLF 2024 -->
 
 Les coûts moyens par catégories d’emplois sont calculés à partir des dépenses de masse salariale constatées en 2022. Ils prennent en compte les mesures catégorielles, issues notamment du protocole d’accord du 19 décembre 2018 et du protocole pour la revalorisation des carrières, des compétences et des métiers dans la police nationale, signé le 11 avril 2016. Les coûts moyens tiennent également compte de la structure des entrées/sorties, à savoir la répartition des effectifs par catégorie statutaire (A, B et C) qui peut varier d’une année sur l’autre en fonction du schéma d’emplois et de la typologie des recrutements.
 
@@ -2174,7 +2127,6 @@ Les dépenses et réductions de recettes suivantes sont exclues du calcul des co
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Police nationale Programme n° 176 Justification au premier euro PLF 2024 -->
 
 Le montant des mesures catégorielles s’élève à 195,66 M€ hors CAS Pensions pour 2024, dont 96,92 M€ au titre du Protocole pour la modernisation des ressources humaines de la Police nationale signé le 2 mars 2022, avec notamment en 2024 la réforme du corps d’encadrement et d’application de la police, en vigueur depuis le 1er août 2023 et estimée à 47,66 M€ hors CAS en 2024.
 
@@ -2199,7 +2151,6 @@ Le montant des mesures catégorielles nouvelles s’élève à 81,5 M€ hors C
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Police nationale Programme n° 176 59 -->
 
 Les moyens consacrés à l’action sociale comprennent :
 
@@ -2232,7 +2183,6 @@ Les autres dépenses d’action sociale s’élèvent à 0,95 M€ en AE/CP et 
 - au financement de mesures d’aide à l’insertion des personnes handicapées au sein de la police nationale telles que la prise en charge des frais de transport domicile-travail ou des aides à la vie quotidienne.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Police nationale Programme n° 176 Justification au premier euro PLF 2024 -->
 
 ##### Subventions aux associations
 
@@ -2243,7 +2193,6 @@ Des subventions sont accordées aux opérateurs sociaux à hauteur de 3,5 M€ 
 Le programme de mobilisation contre le suicide (PMS) bénéficie d’un budget de 2,89 M€ pour permettre le financement des actions de prévention, de formation, d’amélioration des conditions de travail, des réseaux de soins et de soutien, de management et de partenariats, qui sont autant de ressources en matière de prévention contre le suicide.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Police nationale Programme n° 176 61 -->
 
 ### Dépenses pluriannuelles
 
@@ -2288,7 +2237,6 @@ Les équipements sont financés sur le P176, mais il s’agit d’un projet mult
 L’intégralité des kiosques commandés (541 unités et 250 tablettes), a été livrée dans les aéroports, gare et ports concernés. Cependant le calendrier de l’entrée en vigueur du règlement EES initialement fixé en octobre 2022 a été plusieurs fois repoussée. Actuellement la date de mise en œuvre du dispositif est prévue au second semestre 2024.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Police nationale Programme n° 176 Justification au premier euro PLF 2024 -->
 
 ##### MCIC2 - MODERNISATION DU SYSTÈME D'INFORMATION DES CENTRES D'INFORMATION ET DE COMMANDEMENT DE LA POLICE NATIONALE
 
@@ -2342,7 +2290,6 @@ La modernisation des centres d’informations et de commandement (MCIC2) vise à
 En 2023, le calendrier prévisionnel de la solution MCIC2 prévoit le déploiement de 11 murs d’image « MCIC2 » sur le territoire.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Police nationale Programme n° 176 63 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2384,7 +2331,6 @@ De la même manière, les estimations de CP 2024, 2025, et au-delà sur engageme
 S’agissant des dépenses financées par fonds de concours, les CP destinés à couvrir des engagements antérieurs à 2024 représentent la contribution de la ville de Nice à la construction de l’hôtel des polices de Nice (23,9 M€).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Police nationale Programme n° 176 Justification au premier euro PLF 2024 -->
 
 La police nationale est engagé dans des marchés de partenariats pour les emprises immobilières suivantes :
 
@@ -2409,7 +2355,6 @@ La police nationale est engagé dans des marchés de partenariats pour les empri
 Pour la période 2023-2027, les prévisions d’engagement d’AE et de décaissement de CP sont respectivement de 12,3 M€ et de 66,9 M€.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Police nationale Programme n° 176 65 -->
 
 ### Justification par action
 
@@ -2455,7 +2400,6 @@ La fonction « renseignement » intègre par convention la totalité des effec
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Police nationale Programme n° 176 Justification au premier euro PLF 2024 -->
 
 #### ACTION (27,9 %)
 
@@ -2506,7 +2450,6 @@ L’action 03 « Sécurité routière », dont l’objectif est d’améliorer
 - la police administrative de la route et les missions de police judiciaire liées à la répression des infractions et au traitement des accidents routiers ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Police nationale Programme n° 176 67 -->
 
 - les actions de communication et d’information à destination des usagers de la route et des futurs conducteurs (sensibilisation dans les écoles notamment).
 
@@ -2546,7 +2489,6 @@ L’action 04 « Police des étrangers et sûreté des transports internationau
 Par convention, la totalité des effectifs en charge de la police aux frontières (PAF) est affectée à cette action. Contribue également à cette action une partie des effectifs de la sécurité publique, de la préfecture de police (direction du renseignement), des CRS et des directions territoriales.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Police nationale Programme n° 176 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p068-t157 pages=68 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2598,7 +2540,6 @@ L’action 05 « Missions de police judiciaire et concours à la justice » in
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Police nationale Programme n° 176 69 -->
 
 #### ACTION (22,4 %)
 
@@ -2646,7 +2587,6 @@ La sous-action « gestion des moyens » concerne les activités centrées sur 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Police nationale Programme n° 176 Justification au premier euro PLF 2024 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2683,7 +2623,6 @@ Pour atteindre ces objectifs, trois contraintes doivent être surmontées : inc
 - La formation des gardiens de la paix et des policiers adjoints a été rénovée en 2023, avec la fusion des scolarités de gardien de la paix et de policier adjoint (les 16 premières semaines sont désormais communes).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Police nationale Programme n° 176 71 -->
 
 La formation OPJ (officier de policier judiciaire) est désormais intégrée à la formation initiale des gardiens de la paix qui comprend toujours une durée de 24 mois s’articulant autour de 12 mois en école et de 12 mois de formation d’adaptation au premier emploi dans le service d’affectation. Le déroulement de la formation des gardiens de la paix nécessite la mobilisation d’outils de suivi et d’évaluation des stagiaires par des tuteurs de professionnalisation, le suivi de modules de e-formation et l’organisation d’accès prioritaires à des stages de formation continue.
 
@@ -2708,7 +2647,6 @@ Dans le cadre du déploiement du plan PATS 2022-2024, l’Académie de police re
 Ce dispositif national, notamment mis en œuvre par les directions zonales pour les personnels administratifs affectés dans le périmètre « police », a permis de former plus de 1 000 agents en 2023. Ce volume devrait s’accroître en 2024 avec l’augmentation du vivier des formateurs internes occasionnels (FIO).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Police nationale Programme n° 176 Justification au premier euro PLF 2024 -->
 
 L’Académie de police, engagée depuis 2021 dans un processus de refonte du module de « tronc commun » de la formation des personnels scientifiques de la police nationale, poursuit la rénovation des contenus pédagogiques. Ainsi, le module management des techniciens principaux de la police scientifique sera actualisé fin 2023, pour une mise en œuvre en 2024.
 
@@ -2747,7 +2685,6 @@ Ces dépenses se répartissent entre les trois postes de dépenses suivants :
 - les dépenses de carburant (83,4 M€ en AE et CP). Les crédits alloués aux dépenses de carburant augmentent considérablement en 2024 en raison de l’inflation et l’accroissement de l’activité opérationnelle induite par la sécurisation des jeux olympiques de Paris.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Police nationale Programme n° 176 73 -->
 
 ##### Dépenses d’équipement des fonctionnaires de police : 306,5 M€ en AE et 173,7 M€ en CP
 
@@ -2774,7 +2711,6 @@ Enfin, les achats d’équipements et de fournitures pour la police technique et
 Dans la continuité de 2023, le programme police nationale poursuivra et amplifiera l’effort de transformation numérique et technologique de la police.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Police nationale Programme n° 176 Justification au premier euro PLF 2024 -->
 
 Depuis le 1er septembre 2023, l’agence du numérique des forces de sécurité intérieure (ANFSI) a été créée. Elle se substitue au STSI² et est chargée du développement, de la mise en œuvre et de la sécurité des systèmes d’information, des équipements numériques et des applications au profit des forces de sécurité intérieure. Elle est compétente en matière de construction et de pilotage des infrastructures, des terminaux et des équipements périphériques à destination des services et des unités, des personnels de la gendarmerie nationale et des agents de la police nationale.
 
@@ -2799,7 +2735,6 @@ Les crédits de fonctionnement regroupent également les dépenses liées à l�
 -35,6 M€ en AE et 30,7 M€ en CP sont dédiés à la maintenance d’infrastructures, notamment pour les RIE et la téléphonie. Ces opérations aujourd’hui gérées sur le programme 216 sont rétrocédées au P176, à la suite de la création de l’ANFSI.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Police nationale Programme n° 176 75 -->
 
 ##### Dépenses immobilières : 207,4 M€ en AE et 224,3 M€ en CP
 
@@ -2836,7 +2771,6 @@ Si ces évolutions impactent tous les segments du parc de la police nationale, c
 Pour l’année 2024, un montant de 2,5 M€ en AE et en CP est prévu pour les dépenses liées à l’acquisition de matériels/mobiliers lourds (notamment les cuisines des CRS, l’acquisition d’un stand de tir mobile) et l’investissement dans les laboratoires de police technique et scientifique (PTS).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Police nationale Programme n° 176 Justification au premier euro PLF 2024 -->
 
 ##### Dépenses numériques, informatiques et technologiques : 98,2 M€ en AE et 94 M€ en CP
 
@@ -2869,7 +2803,6 @@ Ces crédits s’inscrivent dans la continuité du financement d’opérations e
 Ces crédits intègrent la subvention pour charge d’investissement allouée à l’ENSP pour 2 M€.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Police nationale Programme n° 176 77 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -2920,7 +2853,6 @@ Attributions de produits :
 - 2-3-00845 – Rémunérations des prestations fournies par la direction générale de la police nationale outre-mer et à l’étranger (5 000 € en AE et CP).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Police nationale Programme n° 176 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2959,7 +2891,6 @@ Le P176 finance également l’École nationale supérieure de la police (ENSP).
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Police nationale Programme n° 176 79 -->
 
 <!-- tableau id=p079-t140 pages=79 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2981,7 +2912,6 @@ Le P176 finance également l’École nationale supérieure de la police (ENSP).
 Le schéma d’emplois 2024 de l’ENSP est de +1 ETP. En conséquence, les emplois sous plafond de l’ENSP augmentent d’un équivalent temps plein annuel travaillé (ETPT). Cette augmentation s’explique par la nécessité de conforter les moyens de l’opérateur pour faire face à un plan de charge en croissance.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Police nationale Programme n° 176 Opérateurs PLF 2024 -->
 
 ## Opérateurs
 
@@ -3022,7 +2952,6 @@ La satisfaction de ces différents mandats pédagogiques s’accompagne de la r�
 L’opérateur a proposé deux actions dans le cadre du plan de relance. Une a été retenue et est en cours d’exécution (opération d’isolation thermique des résidences d’hébergement des élèves et stagiaires de Cannes-Écluse pour 336 k€).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Opérateurs Police nationale Programme n° 176 81 -->
 
 <!-- tableau id=p081-t151 pages=81 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3070,7 +2999,6 @@ Les emplois sous plafond augmentent d’un équivalent temps plein annuel travai
 ##### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Gendarmerie nationale Programme n° 152 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3101,7 +3029,6 @@ A ce titre, le parcours victime sera rénové afin de proposer un accueil adapt�
 En parallèle, l’attention portée aux victimes de violences intra familiales demeurera une priorité. La prise en charge de ces victimes a été améliorée grâce à la création de 99 maisons de protection des familles depuis 2020. Ce dispositif est complété par un réseau de 260 intervenants sociaux en gendarmerie ayant vocation à monter en puissance, ainsi que par un doublement du nombre d’enquêteurs formés.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Gendarmerie nationale Programme n° 152 85 -->
 
 Enfin, face à la montée des violences contre des élus, la gendarmerie continuera de se mobiliser par la création du Centre d’analyse et de lutte contre les atteintes faites aux élus (CALAE) destiné à analyser le phénomène pour mieux l’appréhender, en complément de l’application Gend’Élus, prévue pour renforcer leur accompagnement via une offre de sécurité sur mesure.
 
@@ -3126,7 +3053,6 @@ Le schéma d’intervention repose sur une coordination étroite entre les unit�
 Compétente sur 94 % du linéaire frontalier national, la gendarmerie demeurera pleinement engagée dans la lutte contre l’immigration irrégulière. Par ailleurs, depuis janvier 2023, le fonctionnement du centre de rétention administrative de Lyon est placé sous la responsabilité de la gendarmerie. Les financements britanniques alloués dans le cadre des accords Sandhurst permettent un renforcement substantiel de l’action de la gendarmerie aux frontières.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gendarmerie nationale Programme n° 152 Présentation stratégique PLF 2024 -->
 
 ##### III - Investir les nouvelles frontières de la délinquance
 
@@ -3149,7 +3075,6 @@ En 2024, la gendarmerie luttera efficacement contre tous les types de menaces su
 Une réflexion sera menée avec le services du MESFIN sur le recours aux marchés de partenariat pour permettre la réalisation des projets immobiliers structurants et les premières études seront lancées en 2024.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Gendarmerie nationale Programme n° 152 87 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3204,7 +3129,6 @@ Une réflexion sera menée avec le services du MESFIN sur le recours aux marché
 ##### INDICATEUR 6.1 : Taux de disponibilité des flottes d’hélicoptères de la gendarmerie nationale
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3233,7 +3157,6 @@ Dans cette perspective, trois indicateurs permettent d’apprécier la réalisat
 L’indicateur 1.1 « Évolution du nombre de crimes et délits et de victimes en matière d’atteintes volontaires à l’intégrité physique (AVIP) constatés en zone gendarmerie » mesure le nombre de victimes en matière d’AVIP. Cet indicateur concerne les violences physiques crapuleuses (telles que les vols à main armée), les violences physiques non crapuleuses (telles que les violences au sein de la sphère familiale) et les violences sexuelles. Il permet une mesure globale des faits, et donne une vision de l’ampleur du phénomène rapporté à la population résidant en zone gendarmerie. Il contribue à l’évaluation de l’action de la gendarmerie en matière d’accueil et de prise en compte des victimes ainsi que des résultats obtenus dans la lutte contre toutes les formes de violences affectant physiquement les personnes, notamment dans la sphère familiale (avec en particulier un indicateur genré) mais aussi, par exemple, dans les transports en commun.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 89 -->
 
 L’indicateur 1.2 « Évolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone gendarmerie » mesure le niveau de délinquance en matière d’AAB enregistrées par la gendarmerie. Cet agrégat concerne tous les faits de vols avec ou sans violences (tels que les cambriolages, les vols simples, les vols liés à l’automobile), ainsi que les destructions et dégradations. Il permet de mesurer l’action de la gendarmerie dans la lutte contre la délinquance d’appropriation. L’indicateur 1.2 détaille notamment le niveau des cambriolages de résidences (principales et secondaires) et en présente le taux pour 1000 logements en zone gendarmerie.
 
@@ -3269,7 +3192,6 @@ Sous-indicateur 1.12 = (nombre annuel de victimes se présentant dans les unité
 Sous-indicateur 1.13 = nombre annuel de victimes se présentant dans les unités de gendarmerie pour des faits de violences physiques non crapuleuses (index 3, 5, 6, 7, 9, 10, 51, 52, 73 de l’état 4001) ou de violences sexuelles (index 46 à 49 de l’état 4001).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2024 -->
 
 Sous-indicateur 1.14 = (nombre annuel de victimes se présentant dans les unités de gendarmerie pour des faits de violences physiques non crapuleuses (index 3, 5, 6, 7, 9, 10, 51, 52, 73 de l’état 4001) ou de violences sexuelles (index 46 à 49 de l’état 4001)) / population en zone gendarmerie (dernier recensement INSEE)) * 1000.
 
@@ -3308,7 +3230,6 @@ La mesure de l’évolution du nombre de victimes de violences physiques non cra
 - la poursuite des actions partenariales notamment à travers des instances locales de coproduction de sécurité et de prévention (conseils locaux ou intercommunaux de sécurité et de prévention de la délinquance - CLSPD ou CISPD) et des groupes de suivi propres aux quartiers de reconquête républicaine (QRR) ou aux zones de sécurité prioritaires (ZSP) ;
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 91 -->
 
 - le travail étroit avec les plateformes de signalement dédiées aux femmes victimes de violences (3919) et aux mineurs en danger (SNATED-119) visant à faciliter l’intervention des forces de sécurité de l’État (FSE) lorsque les situations signalées en nécessitent une ;
 
@@ -3367,7 +3288,6 @@ Afin de lutter contre les AAB et particulièrement les cambriolages, la gendarme
 - renforce la sensibilisation et l’information des populations les plus exposées, en diffusant des notifications sur l’application Ma Sécurité par exemple ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2024 -->
 
 - développe les diagnostics de vulnérabilité (référent sûreté au niveau départemental) et les consultations de sûreté (correspondants sûreté dans les unités élémentaires) auprès des entreprises et professions sensibles (prévention technique de la malveillance) ;
 
@@ -3416,7 +3336,6 @@ Afin de lutter contre les AAB et particulièrement les cambriolages, la gendarme
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 93 -->
 
 Précisions méthodologiques
 
@@ -3473,7 +3392,6 @@ Dans cette perspective, huit indicateurs permettent d’apprécier la réalisati
 L’indicateur 2.1 « Taux d’élucidation ciblés » mesure les taux d’élucidation annuels des faits constatés en matière d’homicides, de vols avec violences, de cambriolages de résidences (principales et secondaires) et de crimes et délits d’atteintes à l’environnement. Directement lié au volume d’auteurs présumés et interpellés, il conditionne en partie la réponse pénale. L’indicateur permet d’apprécier l’efficacité de la gendarmerie en matière de police judiciaire pour des infractions particulièrement sensibles ou traumatisantes.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2024 -->
 
 L’indicateur 2.2 « Lutte contre les filières, l’économie souterraine et les profits illicites » mesure l’action de la gendarmerie en matière de démantèlement d’activités illégales, telles que le trafic de produits stupéfiants ou l’aide à l’entrée, à la circulation et au séjour irrégulier d’étrangers. Le haut niveau de porosité avec d’autres types de délinquance (appropriation, violences aux personnes, exploitation des victimes de la misère humaine mais aussi terrorisme et radicalisation) appelle un traitement et une réponse judiciaires forts, où la saisie des avoirs criminels est un levier puissant, massivement mis en œuvre. Mesurées dans cet indicateur, ces saisies donnent notamment lieu à des retours aux unités, soit par affectations de biens mobiliers, soit par attributions financières de la part de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués ou du fonds de concours drogue (AGRASC/MILDECA).
 
@@ -3490,7 +3408,6 @@ L’indicateur 2.7 « Délai moyen d’intervention » mesure le délai moyen 
 L’indicateur 2.8 « Effort de formation dans la lutte contre la délinquance » mesure la proportion d’officiers de police judiciaire (OPJ) habilités ainsi que le nombre moyen d’heures de formation dont bénéficient les gendarmes d’active. L’indicateur permet de suivre l’amélioration de la compétence globale des militaires de la gendarmerie nationale en matière d’investigation, de prise en compte des victimes, de sécurité des interventions, de protection des agents ou encore de service à la population.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 95 -->
 
 #### INDICATEUR
 
@@ -3544,7 +3461,6 @@ Afin d’orienter à la hausse les taux d’élucidation, la gendarmerie nationa
 - renforce les moyens et structures consacrés à la lutte contre la cybercriminalité (mobilisation du Commandement de la gendarmerie dans le cyberespace (ComCyberGend)).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2024 -->
 
 Concernant les vols et cambriolages, la gendarmerie nationale :
 
@@ -3585,7 +3501,6 @@ Concernant plus spécifiquement la lutte contre les atteintes à l’environneme
 - organise des opérations nationales et zonales thématiques sur le sujet.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 97 -->
 
 #### INDICATEUR
 
@@ -3646,7 +3561,6 @@ Afin d’améliorer la lutte contre les filières, la gendarmerie nationale :
 - assure au niveau européen le co-pilotage de la priorité criminalité environnementale du cycle EMPACT 2022-2025 et contribue au projet d’analyse criminalité environnementale.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2024 -->
 
 Afin de renforcer la lutte contre les stupéfiants, la gendarmerie nationale :
 
@@ -3693,7 +3607,6 @@ Mode de calcul
 Sous-indicateur 2.31 = nombre annuel de crimes et délits constatés relevant des index 27 à 30 de l’état 4001 pour lesquels au moins un transport a été réalisé aux fins d’investigations de police technique et scientifique (PTS) rapporté au nombre annuel de crimes et délits constatés pour les mêmes index.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 99 -->
 
 Sous-indicateur 2.32 = nombre annuel de prélèvements biologiques réalisés sur des mis en cause pour des faits relevant des index 1 à 12, 15 à 52, 55, 56, 62 à 68, 73 à 75 et 86 de l’état 4001 rapporté au nombre annuel de personnes mises en cause dans le cadre des infractions relevant de l’article 706-55 du code de procédure pénale.
 
@@ -3742,7 +3655,6 @@ Afin d’orienter à la hausse le taux de couverture des cambriolages et les tau
 - développe de la PTS cyber en finalisant la dotation de l’ensemble des compagnies de gendarmerie départementale d’outils de criminalistique numérique pour procéder à l’analyse de masse des téléphones portables des gardés à vue et des mis en cause (ComCyberGend).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -3785,7 +3697,6 @@ Il s’agit à la fois de mesures internes à l’institution mais aussi de mesu
 L’année 2023 et 2024 permettront d’approfondir la démarche notamment au niveau de l’administration centrale et de poursuivre la mise en œuvre des 430 mesures déjà décidées. La « hotline » reste disponible afin de permettre à tous les personnels de l’institution de proposer des pistes d’amélioration ou d’allègement des processus.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 101 -->
 
 #### INDICATEUR
 
@@ -3839,7 +3750,6 @@ Afin d’atteindre l’objectif fixé et d’améliorer l’empreinte au sol, la
 - renforce la notion de sécurité des flux et des mobilités, qui passe notamment par les transports en commun.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -3900,7 +3810,6 @@ Précisions méthodologiques
 Périmètre : Unités de gendarmerie départementale de métropole.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 103 -->
 
 Mode de calcul : Somme des délais des interventions de l’année, rapportée au nombre annuel d’interventions.
 
@@ -3954,7 +3863,6 @@ Dans le domaine de la formation, la gendarmerie nationale :
 - s’attache à augmenter la capacité d’accueil au sein des écoles en particulier dans le cadre de l’obtention de la qualification d’officier de police judiciaire (OPJ), avec une scolarité allongée d’un socle théorique OPJ d’un mois pour les futurs gendarmes départementaux, et un module de renforcement tactique d’un mois pour les futurs gendarmes mobiles ;
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2024 -->
 
 - développe les centres régionaux d’instruction (un CRI pour chaque RG13 et un CRI par COMGEND) afin d’assurer le complément de formation en police judiciaire, de développer les formations continues, de déconcentrer la formation aux poids lourds (PL) ;
 
@@ -3989,7 +3897,6 @@ Deux indicateurs permettent d’apprécier la réalisation de cet objectif :
 L’indicateur 3.1 « Engagement des forces mobiles » mesure la part de l’engagement des forces mobiles en prévention de proximité au profit de la gendarmerie départementale (GD), d’une part, et en matière d’ordre public et maintien de l’ordre d’autre part, en pourcentage du volume horaire total de la GM. Cet indicateur traduit la capacité de la GM à renforcer la visibilité de la gendarmerie sur le territoire et sa proximité avec la population. Les EGM constituent une ressource complémentaire à la manœuvre des unités territoriales. Ils constituent un levier précieux pour agir plus efficacement sur des phénomènes de délinquance et des situations ciblées lorsqu’ils sont dégagés de leur rôle dans le cadre du maintien de l’ordre public.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 105 -->
 
 L’indicateur 3.2 « Maintien en condition opérationnelle des escadrons de gendarmerie mobile » mesure la part des EGM ayant effectué le stage de perfectionnement et d’évaluation de la capacité opérationnelle (PECO) au centre national de formation des forces de gendarmerie (CNEFG) depuis moins de trois ans. Il permet de compléter l’analyse du niveau de sur-engagement des EGM au regard de la capacité à maintenir les formations de recyclage.
 
@@ -4035,7 +3942,6 @@ Lorsque les escadrons de gendarmerie mobile ne sont pas engagés sur des opérat
 L’analyse de 2023 permettra d’identifier les secteurs à privilégier pour 2024.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -4088,7 +3994,6 @@ Présente sur près de 87 % du réseau routier français et 96 % du territoire
 Si l’exécution de la mission de police sur la route repose en premier lieu sur le maillage des unités territoriales, celles-ci sont renforcées dans leur action par des unités motorisées regroupées au sein des escadrons départementaux de sécurité routière (EDSR).
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 107 -->
 
 L’objectif de la lutte contre l’insécurité routière demeure la réduction du nombre des tués, suivi par le programme sécurité routière. L’un des axes d’action de la gendarmerie nationale porte sur la lutte contre la consommation d’alcool et de produits stupéfiants, cause ou facteur aggravant de nombreux accidents.
 
@@ -4137,7 +4042,6 @@ La gendarmerie nationale :
 - maintient un niveau élevé de dépistages de l’alcoolémie en ciblant les lieux et les périodes correspondant aux comportements à risques. Des opérations de sécurité routière sont ainsi menées dans les zones accidentogènes, en fonction des pics de fréquentation, autour des établissements de nuit, des zones touristiques, et des périodes de fête en fonction des analyses réalisées au niveau local par les commandants d’unité.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -4192,7 +4096,6 @@ Trois indicateurs permettent d’apprécier la réalisation de cet objectif :
 L’indicateur 5.1 « Taux de satisfaction des usagers » mesure de manière globale la satisfaction des usagers ayant été accueillis dans une brigade de gendarmerie, que ce soit pour déposer plainte, effectuer une main courante, obtenir un renseignement ou pour les usagers ayant été en contact avec des personnels des centres opérationnels (appel 17).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 109 -->
 
 L’indicateur 5.2 « Efficacité du service magendarmerie.fr » (devenu masecurite.fr) mesure la qualité de ce service sur le plan de la satisfaction globale des usagers.
 
@@ -4252,7 +4155,6 @@ Les campagnes d’évaluation de la qualité de l’accueil se poursuivent. La c
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -4311,7 +4213,6 @@ La gendarmerie apporte une attention particulière aux signalements externes pou
 - valoriser les dispositifs (Dispositif de consultation et d’amélioration du service - DCAS) et les outils de redevabilité citoyenne (« Service Public + »).
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 111 -->
 
 #### OBJECTIF 6 – Assurer la disponibilité des moyens aériens et leur conformité aux besoins opérationnels
 
@@ -4355,7 +4256,6 @@ Périmètre
 National (métropole, outre-mer).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2024 -->
 
 Mode de calcul
 
@@ -4382,7 +4282,6 @@ Tout en étant soumise au vieillissement des flottes (notamment AS), aux difficu
 - accélère le renouvellement des flottes (H 145D3 et H 160).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Gendarmerie nationale Programme n° 152 113 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4428,7 +4327,6 @@ Tout en étant soumise au vieillissement des flottes (notamment AS), aux difficu
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Gendarmerie nationale Programme n° 152 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p114-t164 pages=114 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -4470,7 +4368,6 @@ Tout en étant soumise au vieillissement des flottes (notamment AS), aux difficu
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Gendarmerie nationale Programme n° 152 115 -->
 
 <!-- tableau id=p115-t227 pages=115 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -4500,7 +4397,6 @@ Tout en étant soumise au vieillissement des flottes (notamment AS), aux difficu
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Gendarmerie nationale Programme n° 152 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p116-t225 pages=116 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -4532,7 +4428,6 @@ Tout en étant soumise au vieillissement des flottes (notamment AS), aux difficu
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Gendarmerie nationale Programme n° 152 117 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4562,7 +4457,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -4604,7 +4498,6 @@ La gendarmerie mettra en œuvre l’annuité 2024 des objectifs présidentiels, 
 Le P152 bénéficie de 856 M€ d’autorisations d’engagements pluriannuels afin de couvrir les besoins de renouvellement des baux, des contrats d’énergie ainsi que les besoins de renouvellement des marchés, notamment d’habillement, de reprographie et des abonnements de télécommunications.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Gendarmerie nationale Programme n° 152 119 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -4641,7 +4534,6 @@ Le P152 bénéficie de 856 M€ d’autorisations d’engagements pluriannuels 
 Dans les évolutions du périmètre du programme, il est inclus notamment les transferts de crédits et d’ ETPT relatifs à la création de « Agence du numérique des forces de sécurité intérieure » (ANFSI) par arrêté du 14 août 2023. Cette agence est un service à compétence nationale rattaché conjointement au directeur général de la gendarmerie nationale et au directeur général de la police nationale.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2024 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -4701,7 +4593,6 @@ Entre 2023 et 2024, le plafond d’emplois du P152 varie de +461 ETPT pour atte
 - -7 ETPT au bénéfice du programme 176 « Police nationale » au titre de la participation de la gendarmerie au développement de l’activité de l’atelier central automobile ;
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Gendarmerie nationale Programme n° 152 121 -->
 
 - -157 ETPT au bénéfice du programme 176 « Police nationale » au titre de la création de l’ANFSI;
 
@@ -4739,7 +4630,6 @@ Ainsi, le plan de substitution d’emplois se poursuit à raison de 400 ETP pou
 Les écarts entre les sorties du programme et les départs en retraite enregistrés pour les personnels civils s’expliquent par les flux liés à la mobilité entre programmes. Pour les catégories militaires, l’écart s’explique également par cette mobilité entre programmes ainsi que par les départs des personnels qui n’ont pas une ancienneté de service suffisante pour bénéficier immédiatement d’une pension de retraite.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2024 -->
 
 Le nombre d’entrées prévues dans les catégories d’officiers et le nombre de sorties prévues dans les catégories de sous-officiers ne tiennent pas compte des recrutements effectués parmi les sous-officiers dans le cadre des concours « semi-direct » et « issus du rang ». Or, pour l’année 2024, il est prévu de recruter 113 officiers par ces voies internes (correspondant au recrutement sur concours de 67 officiers issus du rang et 46 semi-directs).
 
@@ -4793,7 +4683,6 @@ Dans la ligne « Autres » du plafond d’emplois figurent les emplois :
 - du commandement de la gendarmerie dans le cyberespace : 174,4 ETPT.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Gendarmerie nationale Programme n° 152 123 -->
 
 <!-- tableau id=p123-t164 pages=123 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -4833,7 +4722,6 @@ Le programme 152 prévoit d’atteindre la cible de 759 apprentis pour l’anné
 L’indicateur de gestion des ressources humaines du programme est porté par le programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État ».
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p124-t136 pages=124 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4906,7 +4794,6 @@ Concernant les prestations sociales et allocations diverses (catégorie budgéta
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Gendarmerie nationale Programme n° 152 125 -->
 
 Le solde des transferts en 2024 (-197 ETPT) est de –10,66 M€ hors CAS Pensions.
 
@@ -4947,7 +4834,6 @@ S’agissant des enveloppes en 2024, elles seront de :
 - 7 M€ pour la provision du surcoût de rémunérations liée aux opérations extérieures (OPEX).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2024 -->
 
 ##### Mesures générales
 
@@ -4997,7 +4883,6 @@ L’écart constaté entre les coûts d’entrée et de sortie des personnels ci
 Les coûts moyens chargés (d’entrée, global et de sortie) de la catégorie « ouvriers d’État » comprennent la contribution au fonds spécial des pensions des ouvriers des établissements industriels de l’État.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Gendarmerie nationale Programme n° 152 127 -->
 
 <!-- tableau id=p127-t136 pages=127 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5037,7 +4922,6 @@ Les coûts moyens chargés (d’entrée, global et de sortie) de la catégorie �
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2024 -->
 
 Une enveloppe de 155,54 M€ (hors CAS Pensions) dont 66,27 M€ de mesures nouvelles (dont 14,97 M€ au titre du protocole social lié à la mise en œuvre de la loi d’orientation et de programmation du ministère de l’intérieur - LOPMI), est prévue pour les mesures catégorielles statutaires et indemnitaires des effectifs du programme « Gendarmerie nationale ». Les mesures nouvelles seront mises en œuvre sous réserve de l’avis favorable du guichet unique.
 
@@ -5122,7 +5006,6 @@ Une enveloppe de 155,54 M€ (hors CAS Pensions) dont 66,27 M€ de mesures no
 - parcours de carrière rénovés des officiers (3,35 M€) ;
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Gendarmerie nationale Programme n° 152 129 -->
 
 - prime voie publique (4,02 M€) ;
 
@@ -5155,7 +5038,6 @@ Ces crédits correspondent :
 - au montant versé au titre du financement de la contribution de la gendarmerie au village des blessés. Cette infrastructure, offrira aux militaires blessés, porteurs d’une invalidité ou de séquelles durables, accompagnés de leurs familles, un cadre approprié pour permettre des activités de reconstruction par le sport. Elle facilitera également l’accès à la haute performance sportive pour les blessés militaires qui le peuvent et qui le souhaitent. Enfin, elle permettra de favoriser le retour à un plein emploi opérationnel des militaires se relevant d’une incapacité temporaire due à une blessure non invalidante.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -5198,7 +5080,6 @@ Ce projet d’un montant total de 14,02 M€ est lauréat du fonds pour la tran
 Toutes les dépenses sont réalisées entre 2021 et 2023. Aucune dépense n’est prévue pour 2024 et après
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Gendarmerie nationale Programme n° 152 131 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -5240,7 +5121,6 @@ En 2024, les CP demandés sur AE antérieures à 2024 représentent 839,2 M€,
 De la même manière, les estimations de CP 2025, 2026, et au-delà sur les engagements non couverts au 31/12/2023 concernent principalement l’immobilier tant en titre 3 (baux pluriannuels) qu’en titre 5.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -5291,7 +5171,6 @@ De la même manière, les estimations de CP 2025, 2026, et au-delà sur les enga
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Gendarmerie nationale Programme n° 152 133 -->
 
 #### ACTION (23,8 %)
 
@@ -5346,7 +5225,6 @@ De la même manière, les estimations de CP 2025, 2026, et au-delà sur les enga
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2024 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT (1764,1 M€ EN AE ET 1297,3 M€ EN CP)
 
@@ -5391,7 +5269,6 @@ La dotation 2023 est reconduite.
 ##### Carburant véhicules (48,5 M€ en AE et en CP)
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Gendarmerie nationale Programme n° 152 135 -->
 
 ##### ÉQUIPEMENT (185,2 M€ en AE et 72,8 M€ en CP)
 
@@ -5454,7 +5331,6 @@ La dotation est consacrée aux dépenses aux dépenses relatives au développeme
 La dotation en CP permet de couvrir le reste à payer.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2024 -->
 
 ##### IMMOBILIER (971,3 M€ en AE et 798,3 M€ en CP)
 
@@ -5507,7 +5383,6 @@ Cette dotation dédiée au carburéacteur demeure stable.
 Cette dotation permet le renouvellement d’une partie des véhicules de la gendarmerie nationale.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Gendarmerie nationale Programme n° 152 137 -->
 
 ##### ÉQUIPEMENT pour la police technique et scientifique (0 M€ en AE et 0,7 M€ en CP)
 
@@ -5556,7 +5431,6 @@ En hors titre 2, 61 M€ en AE et en CP devraient être perçus au cours de l�
 - la rémunération des prestations fournies par la direction générale de la gendarmerie nationale outre-mer et à l’étranger.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2024 -->
 
 #### ACTION (1,6 %)
 
@@ -5590,7 +5464,6 @@ En hors titre 2, 61 M€ en AE et en CP devraient être perçus au cours de l�
 ##### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Sécurité et éducation routières Programme n° 207 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5631,7 +5504,6 @@ Avec 3 267 personnes tuées sur les routes de France métropolitaine en 2022, l
 La structure de la mortalité a toutefois évolué, en raison notamment du développement des modes doux préférés aux transports en commun pendant la crise. Le nombre de décès dans les outre-mer a, pour sa part, augmenté de +11,4 % pour atteindre 283 décès, avec des disparités fortes selon les territoires.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Sécurité et éducation routières Programme n° 207 141 -->
 
 Pour répondre à cette tendance de l’accidentalité, un nouveau Comité interministériel de la sécurité routière s’est réuni le 17 juillet 2023 avec l’objectif à la fois « de faciliter la vie des usagers de la route, d’améliorer les dispositifs de prévention mais aussi de mieux détecter et de sanctionner plus fermement ceux qui conduisent sous l’emprise de la drogue ou de l’alcool ».
 
@@ -5672,7 +5544,6 @@ L’accès au permis de conduire poursuit, en outre, sa modernisation en 2024, a
 - la traduction en langue des signes, des questions de l’examen théorique général du code de la route.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Sécurité et éducation routières Programme n° 207 Présentation stratégique PLF 2024 -->
 
 Afin d’augmenter l’offre de place d’examens pour réduire le délai de présentation à l’examen pratique du permis de conduire, la Délégation à la sécurité routière a déployé en 2023, plusieurs leviers d’action qui se poursuivront en 2024 :
 
@@ -5697,7 +5568,6 @@ De surcroît, il est prévu de recruter, sur 4 ans (2023-2026), 100 inspecteurs 
 ##### INDICATEUR 2.1 : Délai d'attente médian aux examens et coût unitaire d'obtention du permis de conduire
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Sécurité et éducation routières Programme n° 207 143 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5743,7 +5613,6 @@ Les départements d’Outre-mer (DOM) correspondent à la Guadeloupe, la Guyane,
 En ce qui concerne le nombre de tués parmi les jeunes conducteurs (moins de 2 ans de permis), les conducteurs sans permis et les conducteurs dont la date d’obtention du permis n’est pas renseignée ne sont pas pris en compte.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Sécurité et éducation routières Programme n° 207 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -5784,7 +5653,6 @@ Les leviers d’actions sont :
 - la mise en place du dispositif des « examens supplémentaires ». Il permet d’augmenter l’offre d’unités B dans les départements en tension en termes de délais d’attente. Les examens supplémentaires sont réalisés par les inspecteurs volontaires les samedis ou pendant leur temps de récupération moyennant le paiement de vacations ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Sécurité et éducation routières Programme n° 207 145 -->
 
 - la possibilité pour les IPCSR retraités de réaliser des examens du permis de conduire : pour ce faire, une convention tripartite est signée entre la DSR, la DRH et l’intéressé. En 2023, 13 IPCSR retraités sont concernés ;
 
@@ -5826,7 +5694,6 @@ Mode de calcul :
 Sont pris en compte pour le calcul de l’indicateur annuel, les délais médians mensuels d’attente entre la première et la deuxième présentation à l’épreuve pratique B du permis de conduire, en nombre de jours calendaires, calculés de la manière suivante :
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Sécurité et éducation routières Programme n° 207 Objectifs et indicateurs de performance PLF 2024 -->
 
 - pour un mois M considéré d’une année N, il s’agit du délai médian d’attente des candidats se présentant pour la deuxième fois à l’épreuve pratique du permis B au cours de ce mois M et ayant échoué à leur première présentation au plus tôt une année avant ce mois M (mois M-1 de l’année N-1) ;
 
@@ -5855,7 +5722,6 @@ Pour les années suivantes, le recrutement d’examinateurs B de la Poste, l’a
 La diminution du coût unitaire d’obtention du permis de conduire a démarré en 2022 avec une baisse de plus de 13 €. Cette diminution devrait se confirmer dans les prochaines années grâce à la baisse du délai médian entre deux examens.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Sécurité et éducation routières Programme n° 207 147 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5892,7 +5758,6 @@ La diminution du coût unitaire d’obtention du permis de conduire a démarré 
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Sécurité et éducation routières Programme n° 207 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p148-t227 pages=148 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -5943,7 +5808,6 @@ La diminution du coût unitaire d’obtention du permis de conduire a démarré 
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Sécurité et éducation routières Programme n° 207 149 -->
 
 ## Justification au premier euro
 
@@ -5975,7 +5839,6 @@ La diminution du coût unitaire d’obtention du permis de conduire a démarré 
 En 2020, lors de la création de la direction du numérique, les crédits servant à financer les SI de la délégation à la sécurité routière ont été transférés sur le programme 216. En 2024, le programme 216 transfère sur le programme 207, des crédits qui correspondent aux SI historiques de la délégation à la sécurité routière.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -6015,7 +5878,6 @@ L’évaluation des restes à payer à fin 2023 a été établie à partir de la
 Les restes à payer que devrait présenter la comptabilité du programme 207 à la fin de l’année 2023 seront intégralement réglés en 2024, 2025 et 2026. Ils concernent principalement des dépenses de communication, d’études ou d’investissement dans les centres d’examen du permis de conduire et la nouvelle rubrique relative aux systèmes d’information.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Sécurité et éducation routières Programme n° 207 151 -->
 
 ### Justification par action
 
@@ -6057,7 +5919,6 @@ Les études et les expertises réalisées relèvent principalement des thèmes s
 L’action 1 comprend enfin l’activité support (hors titre 2) du programme.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p152-t157 pages=152 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6107,7 +5968,6 @@ Les observatoires locaux de l’accidentologie routière, mis en place en 2006, 
 - les outils de connaissance de l’insécurité routière, avec notamment la fiabilisation, la qualité et l’exploitation du fichier accidents, l’appariement des procès-verbaux avec les Bulletins d’Analyse des Accidents de la Circulation (BAAC), les mesures de l’exposition au risque et l’observation des comportements (vitesse et port de la ceinture) ;
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Sécurité et éducation routières Programme n° 207 153 -->
 
 - l’analyse de l’accidentalité au niveau départemental (diagnostic, études d’enjeux, évaluation des actions locales, notamment dans le cadre de la démarche SURE - Sécurité des Usagers sur les Routes Existantes) et la coordination des enquêtes accidents ECPA (ECPA - Enquête comprendre pour agir, fiche synthétique par accident mortel) ;
 
@@ -6136,7 +5996,6 @@ L’interdisciplinarité de la sécurité routière nécessite de faire travaill
 Un accord de consortium associant la DSR, l’université Gustave Eiffel, le CEREMA, le LAB de PSA-Renault (Laboratoire d’accidentologie, de biomécanique et d’études du comportement humain), le CEESAR (Centre européen d’études et de sécurité et d’analyse des risques) et l’institut VEDECOM (VÉhicule DÉcarboné COmmuniquant et sa Mobilité) permet de soutenir un projet de recherche sur le véhicule autonome (SURCA, « Sécurité des occupants et des autres usagers de la route avec le véhicule autonome »). Achevé en 2022, il s’impose comme fondement scientifique pour les chercheurs souhaitant travailler sur le sujet des véhicules à conduite automatisée sous l’angle des interactions avec les autres usagers de la route.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLF 2024 -->
 
 Pour fédérer des compétences complémentaires, l’ONISR développe ses partenariats avec des acteurs du monde académique comme l’Université de Bordeaux (équipe « Prévention et Prise en Charge des Traumatismes »), l’Université de Strasbourg (équipe « Multi-échelles et Biomécanique du laboratoire Icube ») et l’Université de Rennes 2 (laboratoire Mouvement, Sport, Santé « M2S »).
 
@@ -6177,7 +6036,6 @@ Des études liées à la sécurité routière sont également confiées au rése
 - la veille réglementaire ;
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Sécurité et éducation routières Programme n° 207 155 -->
 
 - les évaluations de politique de sécurité routière ;
 
@@ -6224,7 +6082,6 @@ Le pilotage et l’animation des politiques locales de sécurité routière sont
 Ces crédits sont consacrés à la communication grand public, à l’animation et au fonctionnement des actions locales, ainsi qu’au financement du partenariat associatif.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLF 2024 -->
 
 ##### 1) Communication grand public (15,54 M€ en AE et en CP)
 
@@ -6265,7 +6122,6 @@ En février 2023, une campagne de la sécurité routière soulignait le sur-risq
 En juillet, une campagne TV a rappelé l’importance du port de la ceinture, et une campagne radio a accompagné les grands trajets sur la route des vacances.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Sécurité et éducation routières Programme n° 207 157 -->
 
 A compter du 8 septembre, une campagne d’affichage sur les dangers de l’alcool est lancée en partenariat avec la Fédération Française de Rugby. Une campagne TV sur le même thème sera diffusée en décembre.
 
@@ -6296,7 +6152,6 @@ Enfin, la sécurité routière organise des événements en propre : prix et ch
 Les campagnes menées font systématiquement l’objet de deux types d’évaluations : les pré-tests, qui permettent de tester un projet préalablement à sa production, et les post-tests, enquêtes qui permettent de connaître l’impact d’une campagne sur les citoyens et de tirer des enseignements pour les campagnes à venir.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLF 2024 -->
 
 Des études d’opinion, sous forme de baromètres réguliers ou d’enquêtes ponctuelles, sont également conduites, afin de connaître l’état de l’opinion sur les enjeux et thématiques de la sécurité routière.
 
@@ -6335,7 +6190,6 @@ La diversité des actions constitue la richesse de la politique de sécurité ro
 - d’opérations de sensibilisation tous publics réalisées lors d’événements locaux rassemblant un nombre important de citoyens (festivals, salons, foires), organisation d’événements d’ampleur, de villages
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Sécurité et éducation routières Programme n° 207 159 -->
 
 « sécurité routière » organisés en lien avec les collectivités territoriales ou d’une participation à la semaine de la sécurité routière ;
 
@@ -6364,7 +6218,6 @@ En 2024. les crédits consacrés à l’outre-mer sont destinés à tous les ter
 Ayant acté le niveau de l’accidentalité dans ces territoires, le Comité interministériel de la sécurité routière du 17 juillet 2023 a adopté 4 mesures pour une meilleure sécurité routière dans les outre-mer.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLF 2024 -->
 
 Cette hausse des crédits permettra ainsi :
 
@@ -6401,7 +6254,6 @@ Cette activité créée pour l’examen du projet de loi de finances 2024 porte 
 Une partie de ces crédits provient de la mesure de périmètre mise en œuvre par le programme 216 et correspond à des crédits destinés à financer les SI historiques de la DSR préalablement transférés en 2020, lors de la création de la direction du numérique (4,32 M€ en AE et 3,7 M€ en CP). La prévision de dépense s’élève à 6 M€ en AE et 5,4 M€ en CP, elle couvre les SI suivants : HistoVec (historique des véhicules), Fourrière, Transports exceptionnels, Candilib (application destinée à l’inscription des candidats libres à l’examen du permis de conduire), Déclaration et identification de certains engins motorisés
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Sécurité et éducation routières Programme n° 207 161 -->
 
 Le reste des crédits (14,9 M€ en AE et en CP) doit financer les projets suivants :
 
@@ -6437,7 +6289,6 @@ Elle permet :
 - le suivi du permis probatoire, ainsi que l’incitation au développement des formations post-permis, en partenariat avec les collectivités territoriales et les assureurs ;
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLF 2024 -->
 
 - le renforcement, en liaison avec l’éducation nationale, des enseignements en milieu scolaire préalables aux attestations délivrées : attestation de première éducation à la route (APER), attestation scolaire de sécurité routière (ASSR), brevet de sécurité routière (BSR) et attestation de sécurité routière (ASR).
 
@@ -6474,7 +6325,6 @@ Dans le cadre du séjour de cohésion, réalisé à l’occasion du service nati
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Sécurité et éducation routières Programme n° 207 163 -->
 
 Ces crédits pour 2024 se décomposent en moyens consacrés :
 
@@ -6527,7 +6377,6 @@ Ces crédits permettent de financer les coûts de fonctionnement liés à l’or
 Ces crédits couvrent les dépenses liées à l’examen puis à la délivrance des attestations de sécurité routière destinées aux jeunes n’ayant pu obtenir cette attestation dans le cadre scolaire, notamment pour les jeunes qui ne sont plus scolarisés ou les étrangers arrivant en France. La production de cette attestation est en effet obligatoire pour la première obtention du permis de conduire, s’agissant des personnes nées à compter du 1er janvier 1988.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLF 2024 -->
 
 ###### 2) Formation des personnels et animation et fonctionnement du réseau « éducation routière » (4,72 M€ en AE et en CP)
 
@@ -6562,7 +6411,6 @@ Depuis le 1er juillet 2016, peuvent également souscrire un prêt « permis à 
 - les candidats au permis de conduire inscrits à une formation préparatoire au permis de conduire des catégories A1 et A2.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Sécurité et éducation routières Programme n° 207 165 -->
 
 L’enveloppe consacrée au financement de ce dispositif est fixée à 6,3 M€ en 2024, soit une progression de 1,2 M€ correspondant à la hausse des taux d’intérêts.
 
@@ -6571,7 +6419,6 @@ Pour les jeunes exclus du crédit bancaire et inscrits dans une démarche de for
 Toutes les dépenses relatives au « permis de conduire à un euro » relèvent du titre 6.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6602,7 +6449,6 @@ Ces opérateurs sont régulièrement sollicités pour mener des études sur les 
 ##### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Sécurité civile Programme n° 161 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -6635,7 +6481,6 @@ et seront confortés en 2024 par une 2e tranche de crédits au regard de l’ava
 La DGSCGC poursuivra la programmation pluriannuelle au titre de la LOPMI qui consacre une augmentation importante de ses moyens opérationnels avec la création de 200 emplois et 818 M€ de crédits supplémentaires sur 5 ans. Il s’agira de poursuivre l’adaptation des moyens nationaux en réponse à l’évolution des menaces et des risques, l’accélération des bouleversements climatiques, et dans la perspective des JOP de 2024.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Programme n° 161 Sécurité civile 169 -->
 
 Les principales actions se traduiront par :
 
@@ -6660,7 +6505,6 @@ En outre, plusieurs grands projets numériques relevant des politiques d’antic
 - Le projet de programme « réseau radio du futur » (RRF) : aux côtés des forces de sécurité intérieure, la DGSCGC contribue à la définition de cet outil de communication commun, sécurisé, résilient, adapté aux usages actuels.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité civile Programme n° 161 Présentation stratégique PLF 2024 -->
 
 Dans le domaine de la prévention, la journée annuelle de la résilience face aux risques consacrée par la loi du 10 juillet 2023 relative à la lutte contre l’intensification et l’extension des feux de forêt permet un appel à projets aux acteurs intéressés par la sensibilisation des publics aux risques majeurs et aux comportements appropriés à adopter.
 
@@ -6687,7 +6531,6 @@ Par ailleurs, la mise à jour du cadre réglementaire de la formation des sapeur
 Enfin, la protection contre les agressions reste une priorité pour 2024, avec la mise en œuvre des caméras individuelles pour les sapeurs-pompiers. Ces travaux seront déclinés pour les caméras embarquées à bord des véhicules.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Programme n° 161 Sécurité civile 171 -->
 
 L’action européenne et internationale de la France dans le domaine de la protection civile restera soutenue en 2024 avec plus de 500 actions pour valoriser le modèle français et les entreprises de la filière. Elle se décline :
 
@@ -6718,7 +6561,6 @@ L’action européenne et internationale de la France dans le domaine de la prot
 ##### INDICATEUR 4.1 : Taux de déploiement du système NEXSIS 18-112 au sein des SIS
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité civile Programme n° 161 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6754,7 +6596,6 @@ La surface de terrain brûlé est fonction de l’intensité de l’aléa climat
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Programme n° 161 Sécurité civile 173 -->
 
 Précisions méthodologiques
 
@@ -6795,7 +6636,6 @@ Le premier semestre 2023 a été principalement marqué par une sécheresse et u
 Les résultats définitifs, notamment la classification des différents types de feux, ne peuvent être rendus qu’à l’achèvement de la campagne estivale de lutte contre les feux de forêt et d’espaces naturels.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité civile Programme n° 161 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF mission 2 – Assurer la disponibilité des moyens aériens et leur conformité aux besoins opérationnels
 
@@ -6847,7 +6687,6 @@ Les nombres de jours de présence dans le parc et de disponibilité sont déterm
 Un appareil est réputé disponible s’il n’a pas subi une indisponibilité de 6 heures ou plus dans une journée. Toutes les sources d’indisponibilité sont comptabilisées (réparation, maintenance obligatoire sur base, visite périodique …). Un appareil subissant une réparation de longue durée est considéré indisponible.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Programme n° 161 Sécurité civile 175 -->
 
 Cet indicateur est une mesure technique de l’état du parc. Sa dégradation peut montrer des difficultés de maintenance, une surutilisation de la flotte entraînant une augmentation de la fréquence des périodes de maintenance obligatoire, un vieillissement accéléré de la flotte, une saturation des capacités de maintenance ou être le fruit d’incidents graves provoquant l’immobilisation d’appareils.
 
@@ -6890,7 +6729,6 @@ La montée en puissance de la flotte de DASH8 s’est achevée en 2023 avec le s
 L’objectif - porte sur l’action 12 relative à la neutralisation des engins explosifs par les démineurs de la sécurité civile. Le personnel du groupement d’intervention du déminage (GID) assure une disponibilité permanente pour les missions de protection de la population et de lutte anti-terroriste.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité civile Programme n° 161 Objectifs et indicateurs de performance PLF 2024 -->
 
 À ce titre, il assume deux activités principales :
 
@@ -6941,7 +6779,6 @@ Les cibles 2023-2026 ont été fixées en prenant en compte ces considérations 
 Les objectifs à partir de 2025 sont plus ambitieux et s’inscrivent dans la perspective de l’acquisition d’un site propre de destruction et du projet concernant le C4 (développement d’une chaîne mobile de neutralisation des munitions chimiques).
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Programme n° 161 Sécurité civile 177 -->
 
 #### INDICATEUR
 
@@ -6993,7 +6830,6 @@ Le dispositif de traitement des appels d’urgence NexSIS 18-112 consiste en un 
 Ce système d’information met en œuvre les outils et les applications numériques nécessaires au traitement des demandes de secours reçues sur les numéros d’appel d’urgence 18 et 112, ou au travers des communications d’urgence entre la population et les services de secours d’urgence. Ce système d’information permet également la gestion opérationnelle et la gestion de crise des interventions assurées par les services d’incendie et de secours et les moyens de la sécurité civile. Par ailleurs, la solution mise en œuvre par l’ANSC permet l’interopérabilité avec les systèmes d’information des SDIS et avec ceux des organismes publics et privés concourant aux missions de la sécurité civile, notamment ceux des services de sécurité publique et de santé.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité civile Programme n° 161 Objectifs et indicateurs de performance PLF 2024 -->
 
 L’agence bénéficie avec le décret n° 2021-970 du 21 juillet 2021 relatif au système d’information et de commandement unifié des services d’incendie et de secours et de la sécurité civile « NexSIS 18-112 » d’un droit exclusif pour ce système. Ce droit exclusif est prévu pour assurer la gestion du service d’intérêt économique général consistant à apporter aux services d’incendie et de secours et de sécurité civile un appui dans la gestion de leurs systèmes d’information, aux fins d’en améliorer l’efficacité et l’interopérabilité et d’en diminuer le coût.
 
@@ -7026,7 +6862,6 @@ Numérateur : nombre de SIS ayant déployé NexSIS 18-112
 Dénominateur : nombre total de SIS (pour information, 99)
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Programme n° 161 Sécurité civile 179 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -7041,7 +6876,6 @@ La liste des SIS pouvant bénéficier d’une mise en exploitation progressive d
 Elles sont également susceptibles d’évoluer en cas de réajustement acté par le conseil d’administration de l’agence.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7082,7 +6916,6 @@ Elles sont également susceptibles d’évoluer en cas de réajustement acté pa
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 181 -->
 
 <!-- tableau id=p181-t227 pages=181 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -7116,7 +6949,6 @@ Elles sont également susceptibles d’évoluer en cas de réajustement acté pa
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p182-t225 pages=182 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -7159,7 +6991,6 @@ Elles sont également susceptibles d’évoluer en cas de réajustement acté pa
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 183 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7190,7 +7021,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p184-t179 pages=184 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -7203,7 +7033,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 161 Sécurité civile 185 -->
 
 ## Justification au premier euro
 
@@ -7242,7 +7071,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 Le programme 161 est affecté par une mesure de périmètre de +1 ETPT compte-tenu de la transformation en janvier 2024 d’un emploi de personnel navigant relevant aujourd’hui du statut militaire de la brigade des sapeurs-pompiers de Paris, et mis à disposition du groupement des moyens aériens (titre 3) par un personnel technique (titre 2) ;
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Sécurité civile Programme n° 161 Justification au premier euro PLF 2024 -->
 
 ###### Hors Titre 2
 
@@ -7292,7 +7120,6 @@ Il est en hausse de 10,07 ETPT par rapport à celui de 2023 et traduit les mouv
 - effet d’une mesure de périmètre sur 2024 : le programme 161 est affecté par une mesure de périmètre de +1 ETPT compte-tenu de la transformation en janvier 2023 d’un emploi de personnel navigant relevant aujourd’hui du statut militaire de la brigade des sapeurs-pompiers de Paris, et mis à disposition du groupement des moyens aériens (titre 3) par un personnel technique (titre 2).
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 161 Sécurité civile 187 -->
 
 <!-- tableau id=p187-t178 pages=187 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -7326,7 +7153,6 @@ HYPOTHÈSES D’ENTRÉES
 669 entrées (agents arrivant sur le programme) sont prévues en 2024 dont 267 primo-recrutements (concernant 14 personnels administratifs de catégorie A, 10 personnels administratifs de catégorie B, 14 personnels administratifs de catégorie C, 38 personnels techniques et 191 contrats de volontaires de l’armée de terre).
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Sécurité civile Programme n° 161 Justification au premier euro PLF 2024 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -7372,7 +7198,6 @@ Sont comptabilisés dans la rubrique « Autres » les personnels des services 
 - l’action 13 « Soutien aux acteurs de la sécurité civile » comprend 24 ETPT dont 9 personnels administratifs de catégorie A, 7 personnels administratifs de catégorie B, 6 personnels administratifs de catégorie C, 2 personnels techniques.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 161 Sécurité civile 189 -->
 
 - l’action 14 « Fonctionnement, soutien et logistique » comprend 60 ETPT dont 13 personnels administratifs de catégorie A, 9 personnels administratifs de catégorie B, 7 personnels administratifs de catégorie C, 18 personnels techniques, 11 personnels militaires, 1 ouvrier ou ouvrière d’État et 1 personnel de la catégorie des fonctionnaires du corps de conception et de direction et corps de commandement de la police nationale.
 
@@ -7417,7 +7242,6 @@ Le montant de la cotisation employeur au FSP0EIE (subvention d’équilibre au f
 Concernant les prestations sociales et allocations diverses (catégorie budgétaire 23), le montant prévisionnel est de 641 800 €.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Sécurité civile Programme n° 161 Justification au premier euro PLF 2024 -->
 
 Ce montant intègre 147 006 € pour 15 personnels bénéficiaires au titre du versement de l’allocation d’aide au retour à l’emploi (ARE).
 
@@ -7473,7 +7297,6 @@ La ligne « Autres » de la rubrique « débasage de dépenses au profil atyp
 - la prime pouvoir d’achat (versement unique en 2023) (-0,62 M€).
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 161 Sécurité civile 191 -->
 
 La revalorisation de 10 % des indemnités forfaitaires des jours de CET.
 
@@ -7522,7 +7345,6 @@ Le GVT négatif (ou effet de noria) est la conséquence de l’effet de la rému
 Ainsi le GVT solde atteint 1,9 M€, soit 0,9 % de la masse salariale hors CAS Pensions.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Sécurité civile Programme n° 161 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p192-t136 pages=192 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -7569,7 +7391,6 @@ Des coûts d’entrées supérieurs aux coûts de sorties peuvent être observé
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 161 Sécurité civile 193 -->
 
 Une enveloppe catégorielle de 2 759 322 € hors CAS est prévue pour les personnels affectés sur le programme au titre des mesures statutaires et indemnitaires en 2024.
 
@@ -7596,7 +7417,6 @@ Les indicateurs immobiliers sont regroupés dans le PAP du programme 216 « Con
 Le ratio d’efficience bureautique figure dans le PAP du programme 216 « Conduite et pilotage des politiques de l’intérieur ».
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Sécurité civile Programme n° 161 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -7643,7 +7463,6 @@ Sur la période 2018 à 2027 (soit deux années supplémentaires par rapport à 
 55 % des dépenses du projet concernent directement la réalisation de la solution NexSIS 18-112 (développement de logiciel, acquisition, installation et maintien des infrastructures, déploiement de la solution) entre 2023 et 2027, ce qui correspond à un montant de 77,7 M€. A ces premières dépenses s’ajoutent celles relatives au projet SECOURIR (Service des Communications d’Urgence Intelligent et Résilient) visant à mettre en œuvre la nouvelle infrastructure nationale de collecte et d’acheminement intelligent des communications d’urgence de la sécurité civile, supervisée, sécurisée et permettant l’entraide entre les services d’incendie et de secours. Les charges associées au projet SECOURIR sont estimées à 41,4 M€, soit près de 30 % du montant total du projet sur la période 2023-2027.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 161 Sécurité civile 195 -->
 
 Les autres charges du projet (15 %) sont relatives aux postes de dépense liés au fonctionnement de l’agence et autres prestations des services.
 
@@ -7674,7 +7493,6 @@ La mise en œuvre de la solution NexSIS 18-112 au profit des SIS a pour effet de
 Depuis le lancement de NexSIS18-112, de nombreux SIS ont renoncé à leur projet de renouvellement de leur solution informatique dans l’attente de disposer de la solution NexSIS 18-112. Ainsi, sur la période 2018 à 2022, il est estimé que près de 50 SIS n’ont pas effectué ces dépenses soit un montant de moindre dépense pour l’État de 33 M€.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Sécurité civile Programme n° 161 Justification au premier euro PLF 2024 -->
 
 Selon un rythme régulier de renouvellement du parc informatique des SIS, le montant des économies au bénéficie de l’État est ainsi évalué à 66 M€ pour l’ensemble des SIS, soit un montant annuel moyen d’environ 6,6 M€ sur la période décennale indiquée.
 
@@ -7701,7 +7519,6 @@ C’est dans ce contexte qu’a été lancé le projet NexSIS 18-112. Ce projet 
 La solution NexSIS 18-112 est conçue comme une plateforme qui offre un ensemble complet de services aux centre de traitement de l’alerte des SIS et à la population, pour faciliter l’accès aux secours, le traitement des communications d’urgence et la mobilisation des ressources qui permettent, jour après jour, de répondre aux attentes de la population.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 161 Sécurité civile 197 -->
 
 Au bénéfice de l’État
 
@@ -7712,7 +7529,6 @@ Aussi, par son caractère unifié garantissant une interopérabilité verticale 
 A ce jour, le montant des économies apparaît difficilement quantifiable quant aux effets de l’amélioration du pilotage du réseau des SIS. Néanmoins, les marges de progression sont réelles.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Sécurité civile Programme n° 161 Justification au premier euro PLF 2024 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -7746,7 +7562,6 @@ A ce jour, le montant des économies apparaît difficilement quantifiable quant 
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 161 Sécurité civile 199 -->
 
 ### Justification par action
 
@@ -7776,7 +7591,6 @@ L’action n° 11 « Prévention et gestion de crises » comprend :
 L’action 11 ne contribue pas au plan de relance.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Sécurité civile Programme n° 161 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p200-t157 pages=200 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7812,7 +7626,6 @@ Les additifs, et plus particulièrement le retardant long terme terrestre mais s
 La limitation des superficies brûlées est indiscutablement liée à l’emploi d’additif retardant long terme par les moyens nationaux terrestres ou aériens. Si les coûts annuels liés à la maintenance des stations sont connus, ceux correspondant à la couverture opérationnelle nationale doivent s’adapter à l’appréciation du risque et son évolution nationale tandis que les coûts liés à la consommation d’additifs dépendent de l’intensité de la campagne estivale.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 161 Sécurité civile 201 -->
 
 ##### Carburant des avions et des hélicoptères (15 450 000 € en AE et en CP)
 
@@ -7845,7 +7658,6 @@ Le centre national civil et militaire de formation et d’entraînement aux év�
 Depuis 2017, le CNCMFE est installé au sein des locaux de l’École nationale supérieure des officiers de sapeurs-pompiers (ENSOSP).
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Sécurité civile Programme n° 161 Justification au premier euro PLF 2024 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -7874,7 +7686,6 @@ L’État dispose, au titre de la solidarité nationale, de crédits destinés �
 En complément de son action opérationnelle, l’État participe financièrement à diverses actions de préparation et de lutte contre les feux de forêt. Il soutient notamment l’Entente pour la forêt méditerranéenne, établissement public territorial.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 161 Sécurité civile 203 -->
 
 ##### Subvention aux organismes de recherche et acteurs de la gestion de crise (790 000 € en AE et en CP)
 
@@ -7906,7 +7717,6 @@ L’action 12 est structurée en cinq sous-actions représentatives des différe
 La sous-action 1 « Préparation et intervention des moyens nationaux aériens – Avions » recouvre le périmètre des avions de la base de la sécurité civile (BSC) : 12 bombardiers d’eau amphibies Canadair CL 415, 8 bombardiers d’eau ravitaillés au sol multi rôles DASH 8 Q400 et 3 avions d’investigation, de coordination et de liaison Beechcraft King Air 200. L’État, à travers la DGSCGC, pourvoit au maintien en condition opérationnelle des équipages et des aéronefs ainsi que du moyen d’avitaillement « Pélicandrome » de la BSC. L’exécution du marché d’acquisition de six DASH 8, conclu en 2018, est assurée par délégation de la direction générale de l’armement
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Sécurité civile Programme n° 161 Justification au premier euro PLF 2024 -->
 
 (DGA) du ministère des armées. La livraison du 6e appareil a été effectuée en mai 2023.
 
@@ -7929,7 +7739,6 @@ Enfin, un marché de location d’hélicoptères bombardiers d’eau pluriannuel
 La sous-action n° 4 « Préparation et intervention des moyens nationaux du déminage » englobe les missions de collecte, de neutralisation et de destruction des munitions de guerre, les interventions sur objets suspects, l’assistance aux services d’intervention spécialisés (RAID, BRI, DSGSI, DCPJ…) sur le territoire national et à l’étranger. Ces actions sont opérées dans le cadre de la lutte antiterroriste, la sécurisation des voyages officiels et des grands événements, les missions d’expertise au bénéfice des autorités judiciaires et des institutions internationales ainsi que la formation de services spécialisés français ou étrangers. Ces missions, dont la finalité est la protection de la population et la lutte antiterroriste, sont déclinées en deux principaux objectifs : réduire les stocks de munitions d’une part et intervenir dans les meilleurs délais sur les objets suspects notamment dans le cadre de la lutte antiterroriste d’autre part. Pour assurer ses missions et remplir ses objectifs, le groupement d’intervention du déminage est organisé en 25 sites de déminage compétents sur l’ensemble du territoire (hors Paris et petite couronne). Il dispose également d’un centre de stockage de munitions chimiques, d’un centre de formation et de soutien du déminage et d’une direction pour garantir la coordination du groupement.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 161 Sécurité civile 205 -->
 
 Au 31 juillet 2023, le déminage totalise 9 633 interventions dont 22 % concernent la levée de doute et/ou la neutralisation des objets suspects et engins explosifs improvisés. Le déminage a collecté 240.3 tonnes de munitions et détruit 213.7 tonnes de munitions.
 
@@ -7960,7 +7769,6 @@ Ce poste de dépenses concerne les MCO des avions et hélicoptères. Pour les av
 La maintenance de la flotte hélicoptères est assurée, à titre principal, en régie par l’organisme d’entretien du GHSC basé à Nîmes sur la base de la Sécurité civile. Dans un souci de rationalisation et d’optimisation des coûts de possession, la sécurité civile s’est associée pour l’essentiel de la couverture de ses besoins de réparation et de rechange d’équipements aéronautiques, aux marchés négociés de maintenance aéronautique des aéronefs du ministère des armées par la direction de la maintenance aéronautique d’État (DMAé). Huit marchés différents, en majorité mutualisés avec la gendarmerie nationale, permettent de couvrir ces besoins, dont le plus important concerne la fourniture de pièces de rechanges et l’assistance technique hors moteurs. Son renouvellement a été engagé en 2023 pour une tranche d’un an. La programmation 2024 doit tenir compte de l’engagement d’un nouveau marché dédié aux appareils actuels et de l’arrivée échelonnée des nouveaux appareils prévus dans le cadre du renouvellement de la flotte. Des crédits sont également mis en place pour assurer l’exécution du marché « moteur » SAFRAN notifié en mai 2022.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Sécurité civile Programme n° 161 Justification au premier euro PLF 2024 -->
 
 ##### Coopération au profit de tiers (567 770 en AE et en CP)
 
@@ -7993,7 +7801,6 @@ Concernant les formations militaires, ces crédits sont consacrés principalemen
 La dotation prévisionnelle doit permettre d’assurer le maintien en condition opérationnelle des matériels majeurs du déminage. Ils regroupent notamment matériels nécessaires à l’intervention incluant les véhicules, les équipements spécifiques et les robots d’intervention. La programmation 2024 inclut des crédits sollicités dans le cadre de la LOPMI dédiés au maintien en condition opérationnelle d’un nouvel équipement permettant la destruction des restes explosifs de guerre à chargement spécifique.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 161 Sécurité civile 207 -->
 
 Ces crédits permettent aussi d’assurer le maintien en condition opérationnelle des équipements d’intervention spécifiques ou à haute valeur ajoutée (véhicules opérationnels majeurs, capacités de détection et d’identification NRBC, module d’appui à la gestion de crise MAGEC) mis en œuvre par les FORMISC. Ils permettent également le maintien à niveau des outillages des ateliers de soutien matériel et mécanique.
 
@@ -8018,7 +7825,6 @@ Le budget de fonctionnement de la réserve nationale a pour objectif l’entreti
 Les crédits demandés permettent le maintien en condition opérationnelle de l’élément de sécurité civile rapide d’intervention médicalisée (ESCRIM) mis en œuvre conjointement par le SDIS30 et le groupement des moyens nationaux terrestres (UIISC 7). Les dépenses de fonctionnement recouvrent des vacations de sapeurs-pompiers du SDIS30 (maintien en condition du matériel et exercice annuel), le contrôle, les réparations ou le renouvellement du matériel du détachement d’appui chirurgical et des produits de santé et son stockage. L’ESCRIM est déployé à l’occasion des catastrophes de toute nature, tout particulièrement les tremblements de terre, afin d’apporter une réponse à la désorganisation des structures hospitalières locales. Classé Émergency Medical Team de niveau 2 par l’OMS depuis 2022, il a été mis en œuvre en Turquie en 2023 entraînant une augmentation des dépenses de réparation et de produits de santé.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Sécurité civile Programme n° 161 Justification au premier euro PLF 2024 -->
 
 ##### Fonctionnement courant des sites délocalisés des moyens nationaux (7 680 000 € en AE et en CP)
 
@@ -8059,7 +7865,6 @@ L’essentiel des crédits porte sur le renouvellement de la flotte hélicoptèr
 La programmation intègre également le paiement du solde des prestations sur bon de commande pour le marché d’acquisition MRBET (livraison du dernier appareil du marché en mai 2023).
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 161 Sécurité civile 209 -->
 
 ##### Modernisation et équipement terrestre des moyens nationaux (16 582 090 € en AE et 19 566 453 € en CP)
 
@@ -8112,7 +7917,6 @@ Les projets suivants sont en préparation :
 - Hub de la sécurité civile sur la base avions à Nîmes-Garons.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Sécurité civile Programme n° 161 Justification au premier euro PLF 2024 -->
 
 ##### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -8160,7 +7964,6 @@ Le ministère de l’Intérieur contribue également au financement de l’écol
 Il finance également le régime d’indemnisation des sapeurs-pompiers volontaires (RISP), géré par la Caisse des dépôts et consignations, qui vise à indemniser l’invalidité permanente et le décès en service des sapeurs-pompiers volontaires et participe, avec les SIS, au financement de la nouvelle prestation de fidélisation et de reconnaissance (NPFR), qui est la prestation de fin de service des mêmes sapeurs-pompiers volontaires.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 161 Sécurité civile 211 -->
 
 <!-- tableau id=p211-t157 pages=211 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8202,7 +8005,6 @@ Le projet « NexSIS 18-112 », système d’information et de commandement uni
 En application des dispositions de l’article L452-31 du code général de la fonction publique, qui prévoit que les charges résultant de l’organisation par les centres de gestion (CDG) des concours et des examens professionnels d’accès aux cadres d’emplois de sapeurs-pompiers professionnels des catégories A et B font l’objet d’une compensation financière à la charge de l’État, pour un montant équivalent aux dépenses consacrées, à la date du transfert, par l’État à l’exercice des missions ainsi transférées. En 2024, les centres de gestion (CDG) et le centre national de la fonction publique territoriale (CNFPT) bénéficieront au titre de l’organisation de ces concours et examens professionnels des officiers de sapeurs-pompiers professionnels d’une compensation de 850 000 € (800 000 € pour les CDG et 50 000 € pour le CNFPT) par voie de conventions.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Sécurité civile Programme n° 161 Justification au premier euro PLF 2024 -->
 
 Cette ligne budgétaire est également destinée au financement des dépenses liées au fonctionnement courant des services de la direction des sapeurs-pompiers. Il inclut principalement des engagements liés conventions et contrats d’abonnement, signés avec différents opérateurs dont l’agence française de normalisation (AFNOR) et le comité français d’accréditation (Cofrac).
 
@@ -8235,7 +8037,6 @@ Un régime d’indemnisation spécifique aux sapeurs-pompiers volontaires (RISP)
 A ce jour, la caisse des dépôts, gestionnaire du RISP, gère des pensions d’invalidité et de réversion (loi de 1962), des allocations et des rentes d’invalidité, des rentes de réversion et des pensions temporaires d’orphelins (loi de 1991).
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 161 Sécurité civile 213 -->
 
 Les ascendants de sapeurs-pompiers volontaires décédés en service commandé alors qu’ils étaient à leur charge bénéficient également d’une allocation spécifique.
 
@@ -8266,7 +8067,6 @@ Les frais de fonctionnement du service interdépartemental de la protection civi
 L’État verse à l’ENSOSP une dotation en fonds propres destinée à couvrir le remboursement du capital de l’emprunt contracté pour la construction des locaux à Aix-en-Provence.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Sécurité civile Programme n° 161 Justification au premier euro PLF 2024 -->
 
 #### ACTION (4,8 %)
 
@@ -8314,7 +8114,6 @@ Enfin, dans le cadre du PLF 2024, la rétrocession des crédits numériques pré
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 161 Sécurité civile 215 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -8353,7 +8152,6 @@ Ces crédits couvrent les dépenses de télécommunications (téléphonie fixe, 
 Les dépenses de fonctionnement liées aux applications métier de la DGSCGC correspondent aux besoins de maintien en conditions opérationnelles et de sécurité de celles-ci, auxquels s’ajoutent les coûts de licences aéronautiques des moyens aériens de la sécurité civile. Un travail régulier est mené pour assurer la maîtrise de ces coûts de fonctionnement, notamment par la résorption d’une dette technologique importante et le décommissionnement des anciennes applications.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Sécurité civile Programme n° 161 Justification au premier euro PLF 2024 -->
 
 ##### Services d’hébergements (285 000 € en AE et en CP)
 
@@ -8388,7 +8186,6 @@ Les investissements liés à l’Infrastructure nationale partagée de transmiss
 Le financement de l’INPT s’appuie sur des recettes collectées auprès des services d’incendie et de secours (SIS) et des SAMU, rattachées via fonds de concours évalué à 14 328 890 € pour 2024. Pour l’essentiel, la répartition des versements est basée sur le poids relatif de chaque SIS au regard de la population dont il assure la sécurité. S’agissant des SAMU, une convention détermine le montant de leur contribution de manière forfaitaire (1,5 M€).
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Programme n° 161 Sécurité civile 217 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8423,7 +8220,6 @@ Compte-tenu de la structuration des dépenses prévues sur 2024 et de la nature 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Sécurité civile Programme n° 161 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p218-t140 pages=218 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -8445,7 +8241,6 @@ Compte-tenu de la structuration des dépenses prévues sur 2024 et de la nature 
 Le plafond d’emploi de l’ANSC inscrit dans le PLF 2024 connaît une évolution à la hausse afin notamment de consolider les effectifs de fonctionnement de l’opérateur et de renforcer les équipes techniques portées sur la gestion et l’exploitation des données.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2024 Opérateurs Programme n° 161 Sécurité civile 219 -->
 
 ## Opérateurs
 
@@ -8480,7 +8275,6 @@ AML[i] en France. Les résultats prometteurs obtenus durant la phase d’expéri
 Opérateur de l’État, l’agence du numérique de la sécurité civile dispose de la particularité d’avoir une gouvernance partagée entre l’État et des représentants des services d’incendie et de secours (SIS) et des associations représentant les membres des conseils d’administration de ces établissements. Cette gouvernance partagée se matérialise par la composition de son conseil d’administration (5 membres de l’État, 5 membres représentants les
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Sécurité civile Programme n° 161 Opérateurs PLF 2024 -->
 
 SIS, dont les présidents de l’ADF et de l’AMF, associations des départements et des maires de France, et 1 membre représentant le personnel) et par la qualité des signataires du contrat d’objectif et de performance (COP) qui détermine la stratégie de l’établissement (le ministre de l’intérieur, les présidents de l’ADF et de l’AMF, la présidente du conseil d’administration de l’ANSC et le directeur de l’agence).
 
@@ -8513,7 +8307,6 @@ L’évolution de ces travaux sera régulièrement partagée avec la tutelle de 
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2024 Opérateurs Programme n° 161 Sécurité civile 221 -->
 
 Ce budget présente un engagement de l’État, pour l’exercice 2024, plus important (+6,7 M€), et ce toujours en raison de la « montée en puissance » de l’ANSC en sa qualité de concepteur, développeur, et exploitant de la solution NexSIS 18-112.
 
@@ -8549,7 +8342,6 @@ En 2024, le plafond d’emploi de l’ANSC connaît une évolution à la hausse 
 Dans un contexte de montée en puissance de l’activité administrative de l’agence (notamment conventionnement, tarification des prestations, recouvrement…), les fonctions dédiées au fonctionnement général de l’agence d’une part et au contrôle interne d’autre part doivent faire l’objet d’un renforcement eu égard à la faiblesse du plafond d’emplois actuel.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Sécurité civile Programme n° 161 Opérateurs PLF 2024 -->
 
 - la nécessité de renforcer les équipes techniques pour absorber la part toujours plus importante de gestion de la donnée, pour assurer les activités d’exploitation dans le cadre de mise en œuvre effective de NexSIS 18-112 au sein des services d’incendie et de secours et pour constituer des ressources contribuant aux activités du centre de service de l’agence (6 ETPT)
 

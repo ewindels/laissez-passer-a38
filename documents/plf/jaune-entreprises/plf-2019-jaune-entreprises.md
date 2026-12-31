@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2019
 
@@ -64,14 +63,12 @@ L’article 106 de la loi de finances pour 1996 impose au Gouvernement de prése
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 Effort financier de l’État en faveur des petites et moyennes entreprises INTRODUCTION PLF 2019 -->
 
 # INTRODUCTION
 
 ## La politique économique en faveur des petites et moyennes entreprises
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises INTRODUCTION 5 -->
 
 La politique du Gouvernement en faveur des PME vise à créer les conditions propices à leur développement et donc à l’emploi. Elle est construite pour répondre aux trois orientations suivantes :
 
@@ -98,12 +95,10 @@ La politique du Gouvernement en faveur des PME vise à créer les conditions pro
 [^1]: 1 Leur nature et leur coût sont détaillés dans le tome II du document budgétaire « Évaluation des voies et moyens »
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 # PRÉSENTATION PAR MINISTÈRE
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 7 -->
 
 Le présent chapitre décrit, ministère par ministère, les actions menées en faveur des PME et précise le montant des crédits budgétaires consacrés à ces actions en 2017 et 2018, ainsi que les crédits prévus en 2019. Les crédits explicitement et exclusivement destinés aux PME sont distingués de ceux s’adressant à un public plus large, qui comprend les PME, mais sans qu’il soit possible de les isoler.
 
@@ -135,7 +130,6 @@ Le présent chapitre décrit, ministère par ministère, les actions menées en 
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 ### AGRICULTURE ET ALIMENTATION
 
@@ -172,7 +166,6 @@ Le programme 149 s’intitule désormais « Compétitivité et durabilité de l'
 L’action 21 du programme, « Adaptation des filières à l’évolution des marchés », vise à accompagner l’organisation des filières et à promouvoir les produits de qualité sur les marchés nationaux et internationaux. Elle complète l’intervention du fonds européen agricole de garantie (FEAGA), dont l’objectif est de stabiliser les marchés et de réguler les revenus dans les limites fixées par le cadre communautaire. Les industries alimentaires, y compris l'artisanat commercial, constituant ainsi le premier secteur industriel au plan national en créant 20 % de la valeur ajoutée de l'industrie manufacturière. L'action 26 du programme, « Gestion durable et développement des filières bois », rassemble toutes les interventions de l'État en direction de la forêt (amélioration de la desserte et des peuplements, défense contre les incendies et l'érosion torrentielle ou éolienne), des établissements publics de gestion de la forêt publique (ONF) ou de conseil à la forêt privée (CNPF), du centre de recherche-développement de la filière bois (FCBA), ainsi que des entreprises d'exploitation forestière et de première transformation du bois.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 9 -->
 
 Les crédits destinés à l’animation des filières régionales ainsi que les crédits en faveur des investissements forestiers participent indirectement à l’économie des PME par l’incitation à la réalisation de travaux au sein des massifs forestiers afin d'assurer une meilleure exploitation des ressources forestières.
 
@@ -193,7 +186,6 @@ Concernant l’action 21, les crédits s’organisent au sein de la sous action 
 ❑Création d'un nouveau dispositif Accélérateur PME IAA. BpiFrance dispose aujourd'hui d'un accélérateur transversal pour les PME qui permettent d'accompagner les dirigeants d'entreprises à fort potentiel dans la définition de leur stratégie, l'ouverture du capital, l'internationalisation, le recrutement et la préparation de la transmission. En complément, Bpifrance a mis récemment en place un accélérateur sectoriel aéronautique lancé et financé pour partie par le GIFAS (Groupement des Industries Françaises Aéronautiques et Spatiale). Un accélérateur spécifique pour le secteur agroalimentaire est proposé aux PME de l'agroalimentaire dans le cadre du volet agricole du Grand plan d'investissement (GPI). Une enveloppe budgétaire de 5 M€ sur 5 ans permettrait d’accompagner une cible de 150 PME, à raison de 30 PME par promotion. Concernant l’action 26, les deux transferts en direction des PME se font au sein de la sous action 149-26-12 relative au fonds stratégique de la forêt et du bois. Cette sous action comprend le financement d’investissements forestiers et de la filière bois tournés notamment vers le développement de la desserte forestière, condition essentielle au développement de la filière. Par ailleurs, les crédits sont également destinés aux études et aux recherches visant à favoriser l’adaptation de la production forestière face aux demandes du marché.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 #### SERVICES ET OPERATEURS PARTICIPANT A LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -208,7 +200,6 @@ Concernant la charte pour l'emploi dans la filière alimentaire, la gestion des 
 Les deux partenariats avec Bpifrance (soutien à l'innovation dans les industries agroalimentaires d'une part, fondes de modernisation des scieries d'autre part) sont traités directement par l'échelon central (DGPE), par conventions signées entre le MAA et Bpifrance. L'échelon central rédige également les documents encadrant la mise en œuvre de ces mesures (décrets, arrêtés, instructions techniques, circulaires) délègue les dotations à partir des dotations budgétaires et des demandes prévisionnelles des régions, veille à la bonne utilisation des crédits distribués. Les deux transferts en direction des PME forestières sont rattachés à l'action 26-12 du programme 149 intitulée « Fond stratégique forêt bois ».
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 11 -->
 
 ### COHÉSION DES TERRITOIRES
 
@@ -255,7 +246,6 @@ Le CGET soutien ainsi les PME, structures très présentes au sein des clusters.
 Assurer l’intégration de ces entreprises au sein d’un cluster participe aux objectifs politiques du CGET que sont l’attractivité, la compétitivité, la cohésion et l’équilibre des territoires. Les clusters constituent en effet un élément majeur de la promotion des territoires et de leur attractivité économique. En 2018, une enveloppe de 2,6 M€ en AE et CP a été réservée sur le FNADT pour financer les dépenses d’animation des pôles de compétitivité et le soutien aux projets collectifs de développement. En outre, le programme 112 a participé en 2017 et  2018 au financement de l’association France Cluster, accompagnant réseau des pôles de compétitivité, clusters et réseaux d’entreprises. 0,3 M€ en CP ont également été versés en 2017 pour ce dispositif au titre de l’ancienne génération des contrats de projets État-région (CPER) 2007-2014. La prime d’aménagement du territoire
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 La prime d’aménagement du territoire (PAT) est l’un des derniers dispositifs nationaux d’aides directes à l’investissement des entreprises. Son objectif est de soutenir la création d’emplois et d’activités durables dans les territoires à enjeux, les zones d’aides à finalité régionale (AFR). Celles-ci sont définies dans le décret n° 2014-758 du 2 juillet 2014 relatif aux zones d’aide à finalité régionale et aux zones d’aide à l’investissement des petites et moyennes entreprises pour la période 2014-2020.
 
@@ -264,7 +254,6 @@ Le décret n° 2014-1056 du 16 septembre 2014 relatif à la prime d’aménageme
 En PLF 2019, 10 M€ en AE et 19.3 M€ en CP ont été prévus au titre de la PAT.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 13 -->
 
 ### TRANSITION ÉCOLOGIE ET SOLIDAIRE
 
@@ -293,12 +282,10 @@ En PLF 2019, 10 M€ en AE et 19.3 M€ en CP ont été prévus au titre de la P
 Les cellules économiques régionales de la construction (CERC) sont des associations présentes dans toutes les régions depuis plus de 40 ans. Elles rassemblent les fédérations professionnelles suivantes : Fédération Nationale des Travaux Publics (FNTP), Fédération Française du Bâtiment (FFB), Confédération de l’Artisanat et des petites Entreprises du Bâtiment (CAPEB), l’Union nationale des industries de carrières et matériaux de construction (UNICEM) et sont chargées de la veille et de l’observation économique et sociale du secteur du bâtiment et des travaux publics en partenariat avec les Directions régionales de l’équipement, de l’aménagement et du logement (DREAL) et en collaboration avec les collectivités et opérateurs publics comme l’Agence de l’Environnement et de la Maîtrise de l’Énergie (ADEME). Leur action est coordonnée au niveau national par un groupement d’intérêts économiques (GIE) « réseau des CERC » où siègent à parité l’État, par l’intermédiaire du Commissariat général au développement durable (CGDD), et les 4 fédérations professionnelles. Les moyens mobilisés par l’État pour les CERC (600 k€ prévus pour chaque année pleine jusqu’en 2018 selon la charte des CERC 2012 - 2018) permettent la réalisation d’études régionales en matière de construction et TP (observatoire bâtiment durable, TP durable, observation des déchets du bâtiment, schémas de carrières, études emploi formation, études et analyse achats publics régionaux, études ponctuelles...) et le renforcement du dialogue en faveur du développement durable avec les professionnels de la construction.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 Des analyses régulières et complètes (baromètres, études…) sont disponibles auprès des CERC dont l’annuaire peut être téléchargé sur : http://www.cerc-actu.com Il est prévu de reconduire à l’identique en 2019 ces moyens mobilisés par le CGDD. Pour 2017, les crédits du Commissariat général au développement durable (CGDD) étaient rattachés au programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables ». A compter de 2018, ils relèvent du P159 « Expertise, information géographique et météorologie ». Programme 190 – « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » 1) Le dispositif spécifique, via Bpifrance (ex OSEO), destiné aux avances consenties aux PME de la filière aéronautique, quelle que soit leur taille, a donné lieu entre 2007 et 2012 à un volume d’engagement de 78,73 M€. Aucun engagement supplémentaire n’a été effectué depuis 2012 pour ce dispositif. Le total payé depuis l’origine se monte à 63,3 M €. La part non couverte par des paiements fin 2017 (soit un montant de 15,43 M€) fera l’objet de paiements par des crédits issus de l’action 14 « Recherche et développement dans le domaine de l’aéronautique civile » du programme 190 en fonction du bilan annuel détaillé fourni par Bpifrance Financement et de la disponibilité budgétaire. 2) Par ailleurs, au titre de cette même action, les PME bénéficient directement de soutiens accordés par l’État, mais également des soutiens accordés aux grandes entreprises de la filière aéronautique par le biais de la sous-traitance réalisée dans le cadre des projets de recherche et développement.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 15 -->
 
 ### ÉCONOMIE
 
@@ -339,7 +326,6 @@ Les crédits budgétaires consacrés au développement des PME par le ministère
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 Le soutien aux PME du secteur du commerce, de l’artisanat et des services (programme 134)
 
@@ -370,7 +356,6 @@ En ce qui concerne les opérations collectives, la DGE a reçu 100 dossiers d’
 (1) Au titre de l’année 2017, sont prises en compte dans cette catégorie la dotation des pôles d'innovation de l'artisanat (2 M€)
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 17 -->
 
 #### Le soutien aux métiers d’art
 
@@ -405,7 +390,6 @@ Au-delà de son rôle institutionnel en matière de contribution à l'élaborati
 [^2]: 2 L’article 22 de la loi du 18 juin 2014 sur l’artisanat, le commerce et les PME définit les métiers d’art. La liste des métiers d’art est fixée par l’arrêté du 24 décembre 2015. Elle regroupe 198 métiers et 83 spécialités, répartis en 16 domaines. Au niveau économique, le secteur représente près de 38.000 entreprises, dont plus de 99 % sont des PME. Ces entreprises emploient près de 95.000 personnes (57.000 salariés et 38.000 non-salariés) et ont généré un chiffre d’affaires de 8 milliards d’euros en 2017 et un chiffre d’affaires total à l’export de 637 millions d’euros.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 Les priorités d’action sont :
 
@@ -426,7 +410,6 @@ Le soutien aux PME du secteur du tourisme (programme 134)
 - L’application de la mention « fait maison » dans la restauration Inscrite dans la loi relative à la consommation du 17 mars 2014, la mention « fait maison » s’impose, depuis le 15 juillet 2014, à tous les établissements de restauration commerciale, mais aussi aux traiteurs qui vendent des plats préparés. La mention « fait maison » identifie les plats élaborés sur place par le cuisinier et valorise ainsi son métier. Pour le consommateur, le « fait maison » permet de distinguer la cuisine d’assemblage de la cuisine confectionnée à partir de produits bruts. Le logo ou la mention désignant le « fait maison » doivent être placés de manière visible sur les supports d’information (menus, cartes, site internet, etc.). Le dispositif ne nécessite aucune procédure de certification ou de labellisation, aucun examen de passage, aucun contrôle préalable. Après consultation de tous les acteurs de la filière restauration, un nouveau référentiel a été adopté en mai 2015 afin de rendre le dispositif « fait maison » plus simple et plus clair pour tous. Il concerne les produits crus transformés sur place (non cuits et non dénaturés par quelque procédé que ce soit). Le dispositif « fait maison » est un gage de transparence pour le consommateur, en même temps qu’il valorise le travail des restaurateurs. Au printemps 2017, une enquête conduite par la DGE montre que 17% des établissements de restauration utilisent le logo « fait maison » (hors comptage des références « littéraires » aux « plats faits maison », « cuisine 100 % maison », etc.).
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 19 -->
 
 - La modernisation du titre de «maître-restaurateur» Le titre de maître-restaurateur (qui s’est vu conférer une valeur législative par la loi du 17 mars 2014 relative à la consommation) distingue l’excellence des meilleurs professionnels de la restauration traditionnelle, sur la base d’une qualification professionnelle et du respect d’un cahier des charges. Il s’affirme comme l’unique label public de référence pour la restauration traditionnelle et est délivré par le préfet du département, pour une durée de quatre ans, sur la base d’un audit de conformité réalisé par des organismes certificateurs indépendants. Le titre a été simplifié par décret du 26 mars 2015, ouvert dorénavant aux salariés de la restauration. Par ailleurs, le cahier des charges a été simplifié : réduction de moitié du nombre de critères exigés, recentrage sur une cuisine faite sur place à partir de produits acquis majoritairement frais. À ce jour, quelques 3 800 titres de maître-restaurateur ont été attribués sur l’ensemble du territoire national. Le crédit d’impôt associé a pris fin au 31 décembre 2017. Par ailleurs, des mesures seront proposées pour promouvoir davantage le dispositif, en lien avec l’Association française des maîtres-restaurateurs.
 
@@ -443,7 +426,6 @@ Des actions vont se poursuivre pour accompagner les établissements du secteur d
 - Les mesures de simplification dans la branche des hôtels, cafés et restaurants Malgré des efforts de simplification, les entreprises de restauration parviennent parfois difficilement à maintenir une rentabilité suffisante pour asseoir leur pérennité. Au-delà de l’audit des réglementations applicables dans le secteur, une étude d’impact économique portée par les entreprises − de l’obligation de mise en transparence des résultats des contrôles hygiène, de la mise en place du compte pénibilité et des investissements nécessaires à l’accueil des personnes en situation de handicap − a été réalisée. Par ailleurs, une simplification de l’affichage des prix dans les établissements de vente à consommer sur place est envisagée.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 - La mise en transparence des résultats des contrôles officiels en sécurité sanitaire des aliments Les résultats des contrôles officiels en sécurité sanitaire des aliments sont rendus disponibles sur les sites internet des ministères chargés de l’agriculture et de la consommation depuis le 1er juillet 2016. Ces données, sont rendues publiques pendant une durée maximale d’un an suivant la date de réalisation du contrôle de l’entreprise. Lorsque la mention relative au niveau d’hygiène de l’entreprise est liée à l’édiction de mesures administratives défavorables, les résultats du contrôle ne sont rendus publics qu’à l’issue du délai légal laissé à l’intéressé pour présenter des observations sur ces mesures. Ce dispositif permet à l’exploitant, lorsque des améliorations doivent être apportées, de corriger ses manquements, pour que sa note soit réévaluée. Il permet un délai de réponse au professionnel pour se mettre en conformité. Par ailleurs, l’affichage en devanture est facultatif, ce qui permet aux professionnels de la restauration de pouvoir afficher leur résultat, dans un souci de transparence vis-à-vis du consommateur.
 
@@ -468,7 +450,6 @@ Le soutien aux PME du secteur de l’industrie (programme 134)
 - augmenter de manière significative la part de l’accompagnement post-création.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 21 -->
 
 Depuis trois ans, l’action de l’Agence France Entrepreneur permet :
 
@@ -503,7 +484,6 @@ Le SCN bénéficie de 2015 à 2019 d’une contribution annuelle de l’Institut
 À cet effet, le service Guichet Entreprises assure la conception, le développement, le fonctionnement et la maintenance du système d’information du site www.guichet-entreprises.fr pour la création d’entreprise et l’accès aux activités de services et du site www.guichet-qualifications.fr pour la reconnaissance des qualifications professionnelles. Il accompagne le changement lié à la mise en œuvre du site www.guichet-partenaires.fr dédié aux partenaires, destinataires des dossiers déposés via le service électronique, à savoir les centres de formalités des entreprises et les autres autorités et organismes concernés par les formalités, procédures et exigences.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 Le programme de travail 2018 s’inscrit dans le cadre d’un premier objectif d’ouverture de l’ensemble des services aux usagers. Ce faisant, il répond à des enjeux structurants de rédaction et de mise à jour de plus de 365 fiches activités et professions réglementées (directive Services et directive Qualifications professionnelles), d’extension des formalités mises à disposition en ligne et de déploiement auprès des autorités habilitées (40 000 contacts potentiels). Le déploiement se concentre notamment sur le paramétrage des différents canaux de diffusion aux organismes destinataires des dossiers ainsi que sur la mise en place d’évolutions technologiques nécessaires à l’ouverture des services (système de paiement, création en masse de formalités…).
 
@@ -524,7 +504,6 @@ Ces travaux s’accompagnent d’activités d’amélioration continue des sites
 l’objectif est la modernisation de l’outil productif français (3e année) ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 23 -->
 
 - le projet « Réso », porté par la DIRECCTE Haut-de-France, dont l’objet est de construire un outil numérique visant à améliorer le partage d’informations sur les entreprises régionales entre les organismes publics concernés - DIRECCTE, maisons de l’Emploi, réseaux consulaires, régions, etc. - déployant sur le terrain des conseillers pour accompagner les entreprises ;
 - l’organisation de la deuxième édition du Stakeholder Forum lors du salon Global Industrie. Les actions pilotées et mises en œuvre par le réseau déconcentré.
@@ -561,7 +540,6 @@ Les entreprises, y compris les PME, n’éprouvent pas, en général, de difficu
 S’agissant plus particulièrement des TPE, on note une progression des encours de crédits d’équipement (investissement hors immobilier) depuis la fin de l’année 2016, et une forte variation des encours de crédit de trésorerie.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 <!-- tableau id=p024-t154 pages=24 -->
 - **Titre** : évolution des encours de crédits mobilisés des TPE (crédits de tous montants)
@@ -609,7 +587,6 @@ Créée en 1966 par les Chambres de métiers et de l’artisanat (CMA), la Soci�
 En 2017, la SIAGI a garanti 4 192 opérations cumulant un total de 786 M€ de crédits garantis, ce qui correspond à 229 M€ de prise de risques effective, compte tenu d’une quotité moyenne garantie de 29 % portée à 42 % grâce aux garanties complémentaires obtenues par la SIAGI auprès d’opérateurs publics (Bpifrance, FEI) ou privés (CAMCA) et de collectivités territoriales. La part des activités artisanales représente 38 % des crédits garantis.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 25 -->
 
 #### 2) Bpifrance Financement
 
@@ -649,7 +626,6 @@ En réponse à ces besoins, Bpifrance Financement propose des prêts de dévelop
 Les prêts de développement sont systématiquement associés à des crédits bancaires d’investissement ou à un apport de fonds propres contribuant au renforcement de la structure financière globale de l’entreprise. Ils permettent d’accélérer la réalisation d’investissements porteurs de croissance au sein d’entreprises financièrement saines et, pour l’essentiel, industrielles et sont déclinés (par exemple en « prêt numérique », « prêt robotique » ou « prêt vert ») pour accompagner les priorités de politiques publiques mises en œuvre telles que la conversion numérique robotique ou énergétique des entreprises, l’export, ou l’économie sociale et solidaire.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 L’étude d’évaluation de la première enveloppe de « prêts verts » distribuée en 2010-2013 a montré que plus de 2 Md€ d’investissements ont été réalisés, financés par 300 M€ de prêts verts, 100 M€ de prêts Bpifrance (hors prêts verts), 300 M€ de fonds propres et 1 400 M€ de prêts bancaires. Pour l’ensemble des prêts de développement, la production a été multipliée par huit et les encours par dix sur la période 2009-2017.
 
@@ -678,7 +654,6 @@ L’évaluation en continu du programme fait apparaître que 50 % des projets ac
 En 2017, 3 441 PME ont bénéficié de l’aide du programme CAP’TRONIC sous ses différents modes d’action. Environ 73 % des entreprises ayant bénéficié d’un conseil sont considérées comme hors secteur de l’électronique.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 27 -->
 
 - Les aides à l’innovation de Bpifrance Financement Dans le cadre de la politique volontariste du Gouvernement en faveur de l'innovation, Bpifrance Financement s'est vu confier une mission de service public, « promouvoir la croissance par l’innovation et le transfert de technologies ». Bpifrance Financement met en œuvre cette politique de soutien à l’innovation dans les PME au travers d’outils de financement : - le programme Aide à l’innovation (AI) consiste principalement en un accompagnement personnalisé du porteur de projet innovant et en un soutien financier (subventions en phase amont du projet, avances remboursables en cas de succès et prêts lorsque le projet est plus avancé) ; - depuis 2010, la gestion des appels à projets de recherche et développement du Fonds unique interministériel (FUI), qui finance des projets labellisés par les pôles de compétitivité et sélectionnés par l’État. Bpifrance Financement intervient sur la base de la dotation de l’État hors FUI (140 M€ en 2016, 110 M€ en 2017 complétés par 21,9 M€ provenant de reliquats de l’agence de l’innovation industrielle, soit environ 132 M€ au total) et sur les dotations de partenaires (Commission européenne, collectivités territoriales principalement). Les avances remboursables et les prêts à taux zéro accordés donnant lieu à remboursement, des coefficients multiplicateurs annuels, calculés selon une estimation des risques, sont appliqués à la dotation et aux redéploiements internes de l’ordre de 20 M€ issus de l’extinction des projets de l’Agence pour l’innovation industrielle (AII), et permettent d’investir des sommes plus élevées dans ces dispositifs. Ainsi, les aides individuelles à l’innovation financées par l’État se sont réparties en 2017 (après application des coefficients multiplicateurs par Bpifrance Financement) comme suit : - 200 M€ de prêts à taux zéro. - 120 M€ d’avances remboursables ; - 53 M€ de subventions ; Les subventions ont été accordées en 2017 aux programmes suivants : - l’émergence et le démarrage de projets individuels d’innovation des PME ; - la Bourse French Tech, destinée aux porteurs de projets de création d’entreprise innovante (complété par 3 M€ de l’INPI) ; - les aides aux partenariats technologiques, qui aident les PME à participer à des projets collaboratifs de R&D ; - la participation française au programme Eurostars, qui soutient les partenariats européens des PME à forte intensité de recherche et d’innovation, orientés vers le marché et à fort potentiel de croissance. Une fois les coefficients multiplicateurs appliqués, l’évolution en montant des aides depuis 2009 par type de financeur est la suivante :
 
@@ -700,7 +675,6 @@ En 2017, 3 441 PME ont bénéficié de l’aide du programme CAP’TRONIC sous s
 Sur l’année 2017, les subventions ont concerné, par secteur économique et en montants, les technologies de l’information et de la communication (57 %), les écotechnologies (14 %), la santé (19 %) et l’industrie (11 %). Les avances remboursables et les prêts à taux zéro ont bénéficié aux secteurs des technologies de l’information et de la communication (57 % et 56 %), des écotechnologies (12 % et 14 %), de l’industrie (11 % chacun) et de la santé (20 % et 19 %). Pour 2018, 139 M€ ont été prévus en LFI pour le soutien de l'État à Bpifrance pour l’aide à l'innovation. Sur cette base, le budget d’intervention de Bpifrance Financement pour les aides à l’innovation (dotation de l’État et dotations de partenaires) s’élèverait à 490 M€ pour 2018, compte tenu des coefficients multiplicateurs.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 - Les allègements de charges des jeunes entreprises innovantes (JEI)
 
@@ -725,7 +699,6 @@ Les grands programmes de recherche et développement (R&D) industriels ou les gr
 Le FCE héberge, depuis 2006, les contributions apportées par les différents départements ministériels au titre des aides aux projets de R&D collaboratifs des pôles de compétitivité (FUI). Les PME, qui possèdent la capacité à répondre rapidement aux évolutions technologiques, trouvent dans le cadre de ces programmes de R&D coopératifs entre recherche privée et publique élaborés par les grandes entreprises et les laboratoires publics un espace naturel de développement, dans une relation de confiance et de complémentarité. Leur participation est particulièrement encouragée.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 29 -->
 
 Le FCE intervient dans deux domaines principaux :
 
@@ -756,14 +729,12 @@ S’agissant du cofinancement de l’État, avec les Régions, des projets label
 [^4]: 4 Les « initiatives technologiques conjointes » (ITC) ENIAC et ARTEMIS avaient été lancées en 2008.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 sont, à compter de 2019, regroupés dans une enveloppe unique au sein du Programme d’investissements d’avenir (PIA).
 
 Ces financements sont en partie destinés à financer les projets des pôles de compétitivité. Au sein de cette enveloppe, 50 M€ seront fléchés annuellement vers les projets d’assiette inférieur à 4 M€ de dépenses, correspondant aux projets précédemment financés par le FUI. Une procédure spécifique sera mise en place pour permettre le cofinancement de ces projets par les Régions. 43,3 M€ de CP sont inscrits en PLF 2019 sur le programme 192 afin de faire face aux restes à payer du FUI sur les engagements des années précédant 2019.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 31 -->
 
 ### FINANCES ET COMPTES PUBLICS
 
@@ -798,14 +769,12 @@ Par l’intermédiaire de ses divisions de l’expertise et de l’action écono
 [^5]: 5 Les commissaires au redressement productif changent de nom pour devenir les commissaires aux restructurations et à la prévention des difficultés des entreprises (cf. circulaire du 20 juin 2018 relative à l’évolution du dispositif d’accompagnement des entreprises en diff iculté)
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 #### La DGFIP face aux situations d’urgence
 
 Les services de la DGFiP se sont mobilisés pour répondre aux difficultés causées par certains événements climatiques ou rencontrées par certains secteurs. L’année 2017 a été particulièrement marquée par le passage des ouragans Irma et Maria qui ont dévasté les îles de Saint-Martin et de Saint-Barthélemy, et ont également causé des dégâts considérables en Guadeloupe et Martinique.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 33 -->
 
 <!-- tableau id=p033-t146 pages=33 -->
 - **Titre** : ÉDUCATION NATIONALE, ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE
@@ -832,12 +801,10 @@ Les services de la DGFiP se sont mobilisés pour répondre aux difficultés caus
 La gestion du dispositif est confiée à l’Association nationale de la recherche et de la technologie (ANRT). Le calcul du coût total théorique des conventions se base sur la prise en compte du poids respectif sur l’année N de chacune des campagnes de recrutements, celles des années antérieures (N-1, N-2, N-3) et celle de l'année N. Une convention CIFRE ayant une durée de 36 mois, le poids des nouvelles conventions est de 3,25 mois en moyenne sur l’année N, les recrutements effectués les années N-1 et N-2 pesant  pour leur part intégralement (12 mois) sur la même année, et les recrutements effectués en N-3 pour 8,75 mois en moyenne sur l'année N. En raison du délai d’instruction des demandes, limité à deux mois depuis le 1er janvier  2017, le poids des nouvelles conventions devrait néanmoins être porté à 4 mois en année N et à 8 mois en N+3. Il convient de retrancher du coût budgétaire théorique un montant correspondant à l'attrition du volume de conventions CIFRE, correspondant à la différence entre l’engagement théorique en fin d’année et l’engagement réel en clôture d’exercice pour une année N. En 2017, le taux d’attrition était évalué à 0,43%. En 2018, il  est estimé par l’ANRT à 0,25 %. L'estimation du taux d'attrition reste néanmoins un exercice délicat, notamment en raison de plusieurs variables qui complexifi ent la prévision. Les abandons en cours de CIFRE se font néanmoins de plus en plus rares. Pour leur part, les frais de gestion de l’ANRT (salaires, frais généraux, frais d’animation et de formation) représentent 3,4 % du coût budgétaire sur l’exécuté 2017 et sont estimés à 3,7% pour l’année 2018. Ils restent ainsi maîtrisés.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 Sur l’exercice 2017, la convention annuelle conclue avec l’ANRT s’est élevée à 52,663 M€ en AE et 53,563 M€ en CP. À noter que ce décalage entre les AE et CP est lié au fait que le solde d’un millésime intervient en N+1 au moment de l’arrêt des comptes réalisé par l’ANRT. Une convention s’exécute de fait en CP sur deux exercices. Le nombre de demandes (1 813) a augmenté de 9% en 2017 par rapport à 2016.Tant les entreprises que les jeunes diplômés manifestent un intérêt réel pour ce dispositif. Les entreprises ont de plus en plus besoin de « hauts potentiels » bénéficiant de la double culture spécifique aux doctorants CIFRE : académique et monde de l'entreprise. 1 433 nouvelles CIFRE ont été acceptées en 2017. Les doctorants CIFRE représentent 10,6 % des doctorants bénéficiant d’un financement de thèse sur la première inscription en thèse pour 2017-2018. En 2018, l’objectif est d’octroyer 1450 Cifre pour un montant total de 54,61M€ en AE et CP, l’enveloppe ayant été abondée par rapport à la LFI en cours de gestion afin d’atteindre l’objectif fixé.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 35 -->
 
 ### TRAVAIL
 
@@ -875,7 +842,6 @@ Le programme 102 participe à l’effort financier en faveur des PME de façon i
 - Le dispositif de l’activité partielle L’activité partielle est un dispositif qui permet aux entreprises, confrontées à une conjoncture économique difficile ou à des circonstances exceptionnelles (difficultés économiques, sinistre, intempéries, etc.) de réduire ou suspendre temporairement leur activité afin de permettre le retour à une situation plus favorable. L’entreprise assure aux salariés une indemnisation en compensation de la perte de rémunération qui en découle : l’État et l’Unédic garantissent à l’employeur une prise en charge partielle de l’indemnisation des heures dites chômées.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 La loi de sécurisation de l’emploi (LSE) du 14 juin 2013 a profondément et durablement simplifié l’activité partielle pour :
 
@@ -898,7 +864,6 @@ La loi de sécurisation de l’emploi (LSE) du 14 juin 2013 a profondément et d
 - L’appui aux filières, aux branches et aux entreprises Les directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE) et les directions des entreprises, de la concurrence, de la consommation, du travail et de l’emploi en outre-mer (DIECCTE), services déconcentrés du ministère chargé de l’emploi, disposent d’une enveloppe budgétaire leur permettant de mettre en œuvre une offre de services RH à destination des TPE et des PME. Cette offre de service accompagne les conséquences des mutations économiques sur les emplois et les compétences via des plans d’actions à l’échelle des filières/branches professionnelles et des entreprises et de leurs salariés. Elle permet par ailleurs aux DIRECCTE d’accompagner les entreprises pour développer l’attractivité de certains métiers en tension et répondre en partie à la problématique de leurs difficultés de recrutement, prégnante aujourd’hui. Cette offre de services, qui articule davantage les différents dispositifs portés par le ministère du Travail, a été engagée depuis 2015, à la suite d’un diagnostic piloté par la délégation générale à l’emploi et à la formation professionnelle (DGEFP) avec l’appui du secrétariat général à la modernisation de l’action publique (SGMAP). Elle a permis de cartographier les besoins RH de ces entreprises et d’identifier les freins au développement de l’emploi. Une majorité de TPE/PME déclare être régulièrement en situation de sous-effectif, mais leur capacité d’anticipation et de structuration de la réponse à leur besoin est insuffisante pour déclencher un processus de recrutement. Ainsi, sur la base de ce diagnostic, les directions régionales ont été incitées à adopter une approche intégrée, en partenariat avec d’autres acteurs institutionnels, permettant d’allier information/orientation, conseil et accompagnement en matière de ressources humaines en direction des TPE-PME et de leurs salariés. La transformation digitale des entreprises et l’impact de la transition écologique constituent également des thématiques transverses portées par les DIRECCTE. Ces outils viennent compléter les actions conduites dans le cadre du Plan d’investissement dans les compétences (PIC) qui visent principalement l’accompagnement de la formation des personnes éloignées de l’emploi et ainsi de porter une démarche globale d’accompagnement et de développement de l’emploi.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 37 -->
 
 L’offre de services regroupe ainsi différents dispositifs que les DIRECCTE mobilisent et articulent au regard des besoins et priorités territoriales :
 
@@ -918,7 +883,6 @@ L’offre de services regroupe ainsi différents dispositifs que les DIRECCTE mo
 - un volet « aides » permettant d’encourager l’embauche de jeunes et l’embauche ou le maintien en emploi de salariés seniors. Toutefois, la négociation sur la question des âges apparait désormais bien intégrée dans les entreprises et la progression constante du taux d’emploi des seniors depuis 2013 en témoigne. Dès lors, dans le cadre d’une démarche de simplification des démarches des employeurs notamment de moins de 50 salariés et au regard du recours limité au dispositif depuis sa création (63 972 contrats enregistrés depuis 2013), il est apparu opportun de prévoir, dans le cadre des ordonnances pour le renforcement du dialogue social, une seule négociation portant sur la gestion prévisionnelle des emplois et des compétences (GPEC) qui intègrera également les enjeux intergénérationnels, ce qui a pour conséquence la suppression du volet conventionnel du contrat de génération. Par ailleurs, concernant le volet « aide » du contrat de génération, le dispositif n’a connu qu’un succès relatif avec un total de 63 972 « contrats de génération » enregistrés dans les entreprises de moins de 300 salariés depuis la mise en œuvre du dispositif en 2013. L’aide « contrat de génération », octroyée aux entreprises de moins de 300 salariés connait une baisse continue des demandes depuis le lancement du dispositif (-17 % de demandes entre 2014 et 2015 et -22 % entre 2015 et 2016). Cette baisse se poursuit en 2017 avec une chute de 24 % des demandes entre le premier semestre 2016 et le premier semestre 2017. Prenant acte de l’échec de ce dispositif, le gouvernement a décidé de le supprimer dans le cadre des ordonnances pour le renforcement du dialogue social. Des crédits continueront néanmoins à être mobilisés pour les demandes déposées et validées par l’employeur avant la publication des ordonnances qui verront la poursuite du versement de l’aide jusqu’au terme du « contrat de génération ».
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 - Les emplois francs Le dispositif des emplois francs a été conçu comme une réponse innovante aux barrières à l’emploi que rencontrent de nombreux habitants des quartiers prioritaires de la politique de la ville (QPV). En effet, parce qu’il s’agit d’une aide bénéficiant aux résidents d’un territoire, et non pas aux employeurs établis sur ce territoire, les emplois francs permettent d’encourager la mobilité professionnelle sur l’ensemble d’un bassin d’emploi et non au sein des seuls quartiers visés. Ainsi, une entreprise ou une association, quel que soit l’endroit où elle est située sur le territoire national, bénéficie d’une prime pour l’embauche en contrat à durée indéterminée (à hauteur de 5 000 euros par an sur 3 ans maximum) ou en contrat à durée déterminée de plus de six mois (à hauteur de 2 500 euros par an sur 2 ans maximum) d’un demandeur d’emploi résidant dans un quartier prioritaire de la politique de la ville. Le montant de l’aide, qui est versé semestriellement à terme échu, est proratisé le cas échéant selon la quotité de travail et la durée effective du contrat. Introduit par l’article 175 de la loi de finances pour 2018, sous la forme d’une expérimentation courant du 1 er avril 2018 au 31 décembre 2019, le dispositif des emplois francs est ciblé sur certains quartiers des départements suivants : Nord, Essonne, Seine-et-Marne, Seine-Saint-Denis, Val-d’Oise, Maine-et-Loire, Vaucluse et Bouches-du-Rhône. L’expérimentation constitue en effet une étape nécessaire pour conforter les conditions d’efficacité du dispositif et en stabiliser les paramètres, en lien avec les acteurs concernés. Il est prévu une évaluation de cette phase pilote, qui fera l’objet d’un rapport remis au Parlement au plus tard le 15 septembre 2019, avant la décision de généralisation du dispositif à l’échelle du territoire national.
 
@@ -929,7 +893,6 @@ L’offre de services regroupe ainsi différents dispositifs que les DIRECCTE mo
 - Les exonérations de cotisations sociales en faveur de l’alternance A compter de 2019, la transformation du crédit impôt pour la compétitivité et l’emploi en allégements supplémentaires de charges a conduit à une revue générale de l’ensemble des dispositifs d’exonérations spécifiques. Ainsi, les exonérations spécifiques de cotisations sociales patronales dont bénéficiaient les contrats de professionnalisation ainsi que les employeurs privés d’apprentis sont supprimées au 1erjanvier 2019 par le projet de loi de financement de la Sécurité sociale pour 2019, au profit des allègements généraux renforcés qui deviennent plus avantageux. Cela fait l’objet d’une mesure de périmètre sortante du budget général vers la Sécurité sociale.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 39 -->
 
 Bien que l’accroissement des allègements généraux pour les contrats de droit commun entre en vigueur en deux temps, pour partie au 1er janvier 2019 et pour partie au 1er octobre 2019, les contrats d’alternance bénéficieront de l’intégralité de l’accroissement dès le 1er janvier 2019. Les employeurs publics d’apprentis n’étant pas éligibles aux allègements généraux de cotisations sociales, leur exonération spécifique est quant à elle maintenue et continue de faire l’objet d’une compensation à la Sécurité sociale par des crédits du budget de l’emploi. Enfin, l’exonération de cotisations salariales dont bénéficiaient les apprentis est maintenue et adaptée pour la nouvelle catégorie d’apprentis rémunérés au moins au niveau du SMIC.
 
@@ -942,7 +905,6 @@ Bien que l’accroissement des allègements généraux pour les contrats de droi
 -des entreprises créées, reprises ou développées par des publics en difficulté ; - des structures d’insertion par l’activité économique ; - des associations employeurs de contrats aidés ; - des particuliers victimes de phénomènes d’exclusion bancaire qui sollicitent un prêt nécessaire au financement d’un projet personnel notamment en lien avec une démarche d’accès ou de retour à l’emploi.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 Travail
 
@@ -955,7 +917,6 @@ Sur la base des priorités annuelles d’affectation du FACT décidées entre la
 - Qualité de vie au travail et numérique (2016) - Prévention de l’usure professionnelle (2016) - Innovations organisationnelles et managériales (2017) - Dialogue social, territoire et conditions de travail (2017) - Agir en faveur de l’égalité professionnelle et de la mixité (2018) - Aider les entreprises à développer des stratégies d’actions en faveur du maintien en emploi des personnes fragilisées par des problèmes de santé (2018) Le fonds est doté d’une enveloppe d’environ 2,2 M€ en gestion 2018 (1,22 M€ de crédits votés en LFI (réserve de précaution déduite) et 0,97 M€ provenant du budget dédié de l’ANACT).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 41 -->
 
 <!-- tableau id=p041-t155 pages=41 -->
 - **Titre** : AFFAIRES SOCIALES, SANTÉ ET DROITS DE FEMMES
@@ -979,7 +940,6 @@ Un nouvel accord-cadre a été signé en octobre 2017 entre l’État, la Caisse
 - le développement des actions dans les territoires fragiles et auprès des publics jeunes. Des actions vont par ailleurs être menées, en partenariat avec l’Agence France entrepreneur et la Direction générale des entreprises, afin d’encourager l’accès des femmes chefs d’entreprise au mentorat. Les réseaux d’accompagnement dédiés à l’entrepreneuriat féminin seront réunis fin octobre afin de dresser un bilan des « 7 engagements pour améliorer l’accompagnement des créatrices d’entreprise » signés en 2016 et réfléchir sur la place du mentorat en tant que levier supplémentaire pour accompagner la croissance des entreprises dirigées par des femmes. En 2019, l’expérimentation de l’accompagnement « mentoral » de quinze femmes cheffes d’entreprises à potentiel de croissance sera en outre réalisée en lien avec les réseaux d’accompagnement. Les associations subventionnées, ainsi que les crédits du réseau déconcentré, participent également à la promotion de l’entrepreneuriat féminin. Certaines structures généralistes d’aide à la création sont soutenues afin d’accompagner les femmes créatrices dans les quartiers politique de la ville, en outre-mer et dans les zones rurales). C’est notamment le cas de des associations suivantes : 100 000 entrepreneurs (20 000 euros accordés en 2018), Premières (10 000 euros pour 2018), Force Femmes (25 000 euros pour 2018), Elles bougent (20 000 euros accordés en 2018) ou encore de l’Association pour le droit à l'initiative économique (20 000 euros accordés en 2018). Au niveau local, les associations soutenues sont adhérentes de réseaux nationaux ou sont des structures régionales bien implantées sur leur territoire et viennent compléter les missions exercées par les chambres consulaires ou réseaux généralistes qui n’intègrent pas encore suffisamment la dimension égalité femmes hommes à leurs pratiques. Elles bénéficient généralement de crédits du fonds social européenne (FSE).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 ### ARMÉES
 
@@ -1018,7 +978,6 @@ Elle s’assure du bon fonctionnement des dispositifs locaux mis en place par le
 Elle a construit, en liaison avec la direction des affaires financières, un système d’information sur la fonction achats du ministère et la place tenue par les PME (sur 28 150 entreprises fournisseurs du ministère en 2017, 23 550 étaient des PME y compris micro-entreprises) ainsi qu’un dispositif de reporting des délais de paiement qui permet de suivre l’évolution de ces derniers, notamment les délais de paiement concernant les PME.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 43 -->
 
 Enfin, chacune des 123 entités d’achats du ministère comporte un interlocuteur-entreprises, de niveau cadre, qui est à la disposition des entreprises, conformément à l’engagement de service et en vertu duquel une réponse doit être apportée sous un délai de 15 jours ouvrables à toute demande d’une entreprise (engagement d’écoute). Ces interlocuteurs-entreprises ont traité plus de 21 000 saisines en 2017.
 
@@ -1036,7 +995,6 @@ renforcer les liens avec le monde civil pour fédérer les initiatives et favori
 Le volet développement industriel concerne les crédits « Actions en faveur des PME-PMI », qui permettent de soutenir les actions des PME stratégiques pour le ministère des armées. Le développement de technologies innovantes par des PME françaises contribue à la sécurité d’approvisionnement du ministère et à la compétitivité des offres des industriels pour la réalisation des systèmes d’armes. Ces actions aux PME peuvent revêtir plusieurs formes principales :
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 -à l’échelon national, subventions à des associations regroupant des entreprises pour que des actions soient conduites auprès de leurs membres ; -à l’échelon régional, contributions financières à des actions collectives impliquant des PME ayant des activités intéressant la défense. -En 2017, les actions en cours ont été poursuivies, notamment avec l’association EDEN, l’association Agir pour l’emploi
 
@@ -1057,7 +1015,6 @@ mais n’appartiennent pas à un secteur relevant de règles communautaires spé
 2018 d’une demande instruite en 2017). Sur les 37 autres contrats clos, 10 sont soldés à plus de 85 %.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 45 -->
 
 ### CULTURE
 
@@ -1098,7 +1055,6 @@ Ce soutien prend la forme d’aides directes et indirectes prises en charge par 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 #### Programme 131 – Création
 
@@ -1119,7 +1075,6 @@ Dans le domaine musical, le ministère de la Culture soutient des structures qui
 Dans le secteur des arts plastiques, le ministère développe une politique d’acquisition importante auprès des artistes, mais également auprès des galeries d’art, et plus particulièrement auprès des galeries de promotion dont le travail est essentiel dans la construction de la notoriété des artistes émergents. Les dépenses d’acquisition ont représenté environ 4,03 M€ en 2017, réalisées par les Fonds régionaux d'art contemporain (FRAC) à hauteur de 2,27 M€, et le Centre national des arts plastiques (CNAP) à hauteur de 1,76 M€. Ces galeries (environ 500) sont installées sur l’ensemble du territoire et 240 sont regroupées au sein du comité professionnel des galeries d’art. En 2017, l’aide à la première exposition et au premier catalogue a été apportée par le CNAP à 20 d’entre elles pour un montant de 0,09 M€ et 26 galeries ont reçu un soutien du CNAP pour la participation à une foire à l’étranger (0,12 M€ en 2017) Les galeries ont également pu bénéficier de l'avance remboursable du CNAP (0,04 M€ en 2017). Le CNAP soutient aussi le secteur de l’édition imprimée et numérique qui a bénéficié d’aides du CNAP d’un montant de 0,23 M€ en 2017. Les structures de diffusion, au premier rang desquelles la cinquantaine de centres d’art contemporain à Paris et en région (Passerelle, à Brest, le Centre de création contemporaine Olivier Debré à Tours (CCCOD), Le Signe à Chaumont, Le Magasin à Grenoble, le Creux de l’enfer à Thiers, le Centre régional de la photographie à Douchy-les-Mines, le Consortium à Dijon, Le Crédac à Ivry-sur-Seine), ainsi que les 23 FRAC contribuent à l’emploi de milliers de salariés. Ces structures ont, pour la plupart, un statut associatif. Les fondations reconnues d’utilité publique, les fondations d’entreprises et les fonds de dotation financent l’achat d’œuvres, produisent des expositions et sont, dans une moindre mesure, pourvoyeurs d’emploi.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 47 -->
 
 De nombreux acteurs économiques dont des transporteurs, des assureurs, des petites et moyennes entreprises (graphistes, gestionnaires informatiques, éditeurs, imprimeurs, encadreurs, restaurateurs, fabricants, comptables, experts aux comptes, traiteurs, hôteliers-restaurateurs, autocaristes, etc.) développent une partie de leur chiffre d’affaires grâce au secteur des arts plastiques.
 
@@ -1140,7 +1095,6 @@ Elles forment un réseau très diversifié d’artisans, d’ateliers et de peti
 - 251,15 M€ en AE et 233,30 M€ en CP sont prévus en PLF 2019.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 Ces crédits soutiennent l’activité de l’ensemble des entreprises intervenant dans le champ des monuments historiques, PME comprises. En 2018, conformément à la stratégie pluriannuelle en faveur du patrimoine, un fonds incitatif et partenarial pour les monuments historiques des collectivités à faible potentiel financier a été mis en place afin de mieux aider, dès lors que la collectivité régionale intervient, les petites communes qui concentrent la majorité des monuments historiques tout en ayant les ressources les plus faibles. Il a été doté de 15 M€ en AE en LFI 2018 et de 15 M€ en AE et 5 M€ en CP en PLF 2019. À noter, l’action 7 – patrimoine linguistique est transférée en 2019 au P224 « Transmission des savoirs et démocratisation de la culture » qui concourra ainsi également à l’effort financier en faveur des PME dans le cadre de la politique de promotion de la langue française en apportant des aides à des projets en faveur de l’édition, de la traduction et de la création.
 
@@ -1155,7 +1109,6 @@ Ces crédits soutiennent l’activité de l’ensemble des entreprises intervena
 -des aides sélectives sur projet favorisant la diversité de la création et l’accompagnement de la transition numérique de certaines filières. Ces aides reposent également dans une large mesure sur des ressources extrabudgétaires (taxes affectées ou actions d’intérêt général des sociétés de répartition et de perception des droits). Les interventions prennent la forme de soutien en faveur d’organismes professionnels d’intérêt commun et d’aides ponctuelles et exceptionnelles aux entreprises. Leur objectif est la sauvegarde du tissu des PME présentes dans ces secteurs économiquement sensibles. Les politiques de soutien ne sont pas spécifiquement réservées aux PME, mais prioritairement destinées à des entreprises indépendantes. Ces dernières relèvent toutefois pour une grande partie d’entre elles de la catégorie des PME au sens où l’entend l'annexe I du règlement n° 800/2008 de la Commission du 6 août 2008. Dans le secteur de l’économie du livre, l’objectif général de soutien à la création éditoriale et à sa diffusion la plus larg e possible se traduit par des dispositifs de soutien directs ou indirects (on peut citer la loi de 1981 sur le prix du livre ou le code de la propriété littéraire et artistique). Cette politique est caractérisée par une attention soutenue aux librairies indépendantes, dans la mesure où ce réseau constitue le canal privilégié de la diffusion de la création éditoriale dans sa diversité. La direction générale des médias et des industries culturelles (DGMIC) et le CNL apportent ainsi leur soutien financier à des organismes d’intérêt commun de dimension nationale comme le Bureau international de l’édition française, la Centrale de l’édition ou l’Association pour le développement de la librairie de création (ADELC). Ces interventions visent à promouvoir l’édition française à l’étranger et à maintenir un réseau de librairies de qualité sur l’ensemble du territoire. Les aides du CNL au bénéfice des librairies sont accordées à des entreprises indépendantes (presque exclusivement des PME). En 2017, les aides directes du CNL à des entreprises de librairie en France ont représenté 2,2 M€ sous forme de subventions et 1,25 M€ sous forme de prêts sans intérêt. Les aides aux projets d’édition ont représenté quant à eux 4,8 M€ sous forme de subventions et 0,4 M€ sous forme de prêts économiques. Par ailleurs, pour permettre l'application de la loi du 10 août 1981 dans les départements d’Outre-Mer (DOM), le ministère de la Culture prend en charge un dispositif d’allègement du coût du transport des livres supporté par les libraires des DOM. En 2017, le coût s’est élevé à 4,8 M€, compte tenu du surcoût lié à l’acheminement des manuels
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 49 -->
 
 #### scolaires pour la mise en œuvre de la réforme des programmes scolaires pour le primaire et le collège programmée sur les rentrées 2016-2017 et 2017-2018.
 
@@ -1201,7 +1154,6 @@ représentent chaque année en moyenne 9 M€ et s’adressent pour une large pa
 - Enfin, le CNC accompagne la filière des entreprises des industries techniques, prestataires de la fabrication des œuvres, qui se constitue d'environ 700 entreprises, essentiellement des PME (une centaine de projets d'investissement ont été financés en 2017 pour un total de 4 M€). En outre, le CNC mène en parallèle une politique spécifique de soutien à l'innovation, opérant un fonds en partenariat avec Bpifrance. Il soutient les projets de R&D portés par des PME sur l’ensemble des thématiques de l’audiovisuel et du multimédia, en particulier les traitements innovants des images et du son, le jeu vidéo, la distribution numérique, la vidéo à la demande et la télévision interactive (32 projets soutenus en 2017 à hauteur d'environ 3,2 M€, dont 2,1 M€ en subventions du CNC).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 #### Pour ce qui intéresse les industries musicales, plusieurs dispositifs viennent en aide aux PME du secteur :
 
@@ -1216,12 +1168,10 @@ Le crédit d’impôt en faveur de la production phonographique, entré en vigue
 Par ailleurs, la DGMIC organise depuis 2015, le Forum « Entreprendre dans la culture » à Paris, puis en régions, afin de favoriser la professionnalisation des entrepreneurs culturels et d'accompagner la structuration des entreprises de la culture. Articulé autour de 72 ateliers et tables rondes, l'événement a accueilli en 2018 près de 2 500 participants. Cette manifestation se décline également en régions et s’est encore étoffée en 2018 grâce à des partenariats avec des manifestations internationales en Espagne, au Canada ou au Sénégal. Ainsi, le soutien de l’État en faveur des PME constitue une contribution majeure à la vitalité du tissu artistique et culturel national, à son attractivité et à sa compétitivité extérieure dans un contexte concurrentiel marqué par la mondialisation et la dématérialisation des supports.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS PLF 2019 -->
 
 # AUTRES TYPES DE CONCOURS
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS 53 -->
 
 Les réseaux des chambres de commerce et d’industrie et des chambres de métiers et de l’artisanat contribuent à la mise en œuvre de l’effort financier de l’État en faveur des PME, au travers d’actions financées par taxes affectées.
 
@@ -1256,7 +1206,6 @@ La loi n° 2010-853 du 23 juillet 2010 relative aux réseaux consulaires, au com
 Le 7e axe est spécifique à la rationalisation interne du réseau.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS PLF 2019 -->
 
 Ces engagements sont déclinés au niveau régional dans les conventions d’objectifs et de moyens dans les conditions prévues aux articles R.711-40-1 à 4 du code de commerce et aux articles 3 et 4 du décret n° 2014-1333 du 5 novembre 2014. Pour assurer leurs missions de conseil et d’information, les CCI disposent de 234 espaces « entreprendre en France », de divers sites internet d'information et de documentation et de personnels spécialisés (conseillers d’entreprises) : 1 000 conseillers au commerce, 600 conseillers à l'industrie, à l’innovation et à l’intelligence économique, 400 conseillers en développement international, 250 conseillers au tourisme, 200 conseillers en développement durable, 250 conseillers aux services aux entreprises et aux services à la personne. Les centres de formalités des entreprises traitent chaque année plus de 900 000 formalités et démarches liées à la vie de l'entreprise. 1 million de formalités internationales sont effectuées auprès des CCI. Le réseau des CCI est le deuxième formateur après l'État. Les formations dispensées par les chambres concernent autant la formation initiale, du niveau CAP-BEP au niveau BAC+5 et plus, que la formation continue. Les CCI délivrent chaque année 250 titres et diplômes. Le dispositif de formation mobilise 31 000 formateurs et un budget d’un milliard d’euros. Il permet de former chaque année 500 000 personnes, dont plus de 80 000 élèves dans 142 centres de formation d’apprentis (CFA) et  100 000 étudiants dans 150 écoles supérieures, avec un taux moyen de placement à 6 mois de 85 %. Gestionnaires de 65 plateformes aéroportuaires, 152 ports, 2 ponts (Normandie et Tancarville), de plates-formes multimodales, de complexes routiers, d’entrepôts, de palais des congrès et de parcs d'exposition, les CCI jouent un rôle de premier plan dans le domaine de l’aménagement et du développement des territoires.
 
@@ -1269,7 +1218,6 @@ Ces engagements sont déclinés au niveau régional dans les conventions d’obj
 [^6]: 6 L’article 33 de la loi de finances pour 2015 a par ailleurs institué un prélèvement exceptionnel de 500 M€ sur les CCI disposant d’un fonds de roulement de plus de 120 jours de charges de fonctionnement.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS 55 -->
 
 L’article 136 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016 a créé un fonds de péréquation et un fonds de modernisation du réseau, dotés respectivement en 2016, 2017 et 2018 de 18 M€, 22,5 M€ et 40,5 M€ (fonds de péréquation) et de 2 M€, 2,5 M€ et 4,5 M€ (fonds de modernisation), et a mis en place un financement autonome de CCI France.
 
@@ -1309,7 +1257,6 @@ L’article 136 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 20
 Les sections budgétaires « service général » (centres de formalités des entreprises, assistance technique, appui à la création d'entreprise, soutien au développement industriel, analyses économique…) et service « formation » (collecte taxe d'apprentissage, centres de formation des apprentis et écoles d’enseignement supérieur) sont les principaux bénéficiaires de la ressource fiscale. Le réseau peut en outre recourir à l’emprunt pour financer des investissements.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS PLF 2019 -->
 
 <!-- tableau id=p056-t114 pages=56 -->
 |  | 2014 › Total | 2014 › service général | 2014 › formation | 2014 › autres | 2015 › Total | 2015 › service général | 2015 › formation | 2015 › autres | 2016 › Total | 2016 › service général | 2016 › formation | 2016 › autres |
@@ -1348,7 +1295,6 @@ Garonne, Bourgogne, Franche-Comté ;
 - des centres d’aides à la décision (CAD), dont l’objet est l’accueil, l’information et l’orientation des jeunes, en synergie avec les autres organismes régionaux d'orientation, ainsi que la recherche d'une adéquation entre le besoin de compétence des entreprises et l'employabilité des personnes. Les CMA organisent également des stages de formation professionnelle continue. La formation professionnelle continue constitue en effet un enjeu essentiel pour la compétitivité des entreprises, afin d’améliorer la qualification des artisans chefs d’entreprise, de leurs conjoints et de leurs auxiliaires familiaux, par l’acquisition de nouvelles techniques et l’adaptation aux évolutions de l’économie et de la société. > Contribution au développement économique des entreprises en assurant une mission de conseil : la mission de conseil aux entreprises et aux collectivités locales que les CMA assurent par l'intermédiaire de leur réseau d'agents de développement économique vise à permettre au secteur de s'adapter aux mutations économiques et technologiques, en accompagnant les entreprises lors des différentes phases de leur vie (création, développement et transmission) et en les aidant à renforcer leurs potentiels et à améliorer leur compétitivité.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS 57 -->
 
 #### Comptes du réseau des chambres de métiers et de l’artisanat
 
@@ -1377,7 +1323,6 @@ La structure du budget de chaque composante du réseau est particulière : ainsi
 [^7]: 7 Dont les versements libératoires ouvrant droit à l’exonération de la taxe d’apprentissage.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS PLF 2019 -->
 
 ##### Budget consolidé du réseau des chambres de métiers et de l’artisanat (années 2006 à 2016)
 
@@ -1394,7 +1339,6 @@ Pour des raisons historiques, le financement public des CTI et des CPDE est éga
 Les CTI sont des établissements dont le statut est fixé par la loi n° 48-1228 du 22 juillet 1948 et codifié au code de la recherche (articles L521-1 à L521-13 modifiés par l’ordonnance n° 2014-135 du 17 février 2014).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS 59 -->
 
 Les CTI ont pour objectif de contribuer à la modernisation des structures productives de l’industrie et à la diffusion du progrès technologique, de favoriser l’adaptation des entreprises aux besoins du marché, d’encourager les progrès de la normalisation et de la qualité des produits. Les PME sont leur population industrielle cible. Au profit des entreprises industrielles de leur secteur, les CTI organisent et mènent des actions « collectives » de recherche et développement industriel, élaborent des projets collaboratifs, des actions de transfert et de diffusion technologiques. Ils sont aussi les conseillers des entreprises en matière de technologies et des agents actifs de la politique de normalisation. Ces organismes relaient l’action de modernisation menée par les pouvoirs publics dans les secteurs où le nombre des PME qui doivent faire face à des évolutions profondes de leur environnement est particulièrement important.
 
@@ -1439,7 +1383,6 @@ Les CPDE sous tutelle du ministère chargé de l’industrie sont des établisse
 Les missions des CPDE ont été redéfinies par la loi n° 2004-804 du 9 août 2004, puis étendues par la loi n° 2007-1544 du 29 octobre 2007 de lutte contre la contrefaçon. Ils ont pour objet d’assurer la compétitivité des entreprises, d’accroître leur productivité et d’améliorer leur adaptation aux besoins du marché. Les CPDE exercent leurs compétences respectivement dans les secteurs de l’habillement, du cuir, de l’ameublement et du bois industriel, et dans les domaines de l’horlogerie-bijouterie-joaillerie-arts de la table. Parmi ces CPDE, deux (Francéclat et CTC) exercent aussi les missions de CTI (recherche et développement industriel) pour leur secteur respectif. 8 dont 2, le CERIB et le CTMNC, sont passés sous tutelle du MTES depuis le 23 juin 2009.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS PLF 2019 -->
 
 Les CPDE sont au nombre de 4 :
 
@@ -1469,7 +1412,6 @@ En 2018, les 4 CPDE perçoivent tous des taxes affectées. Au total, sur ces 18 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS 61 -->
 
 <!-- tableau id=p061-t137 pages=61 -->
 - **Titre** : Part des taxes finançant des actions en faveur des PME
@@ -1498,19 +1440,16 @@ Le plafonnement institué par la loi de finances depuis 2012 (art.46 LFI 2012) e
 - La transformation numérique des entreprises constituent pour les CTI/CPDE un axe prioritaire de déploiement d’actions collectives : de nombreux travaux autour de la chaine numérique de conception des produits, avec notamment l’intégration des outils de simulation, l’adaptation et la validation des technologies numériques aux besoins et contraintes de la production ; pour le secteur de la construction, les nombreux travaux des CTI pour le Building Information Modeling (BIM), sa diffusion auprès des industriels ; la sensibilisation à la cybersécurité avec la publication d’un guide « PME et cybersécurité ».
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS PLF 2019 -->
 
 - La montée en compétences et la formation : aux côtés des fédérations, OPCA et parties prenantes de la formation professionnelle, les CTI/CPDE contribuent à traduire en formations, les besoins des métiers de demain, à valoriser auprès des jeunes ces métiers.
 
 - Le développement international des entreprises des filières : c’est l’une des missions des CPDE, qui vise à mieux faire connaître l'offre française aux acheteurs étrangers et à valoriser l'image et le savoir-faire attaché aux produits fabriqués en France. Bien implantés sur le territoire national, auprès des secteurs industriels, les CTI/CPDE constituent des instituts français de référence dans leur domaine de R&D, y compris à l’international. L’excellence scientifique des CTI est reconnue par le Label Carnot attribué à 14 CTI. Les CTI/CPDE font ainsi partie intégrante de l’écosystème de la R&D appliquée en France : avec plus de 60 participations dans des structures d’innovation, pôles de compétitivité, IRT, Instituts Carnot ou accords-cadres conclus avec des organismes de recherche de premier plan (CNRS, CEA, ADEME, etc.). Ils orientent leurs travaux de R&D selon les besoins des industriels, les analyses prospectives des filières (CSF et fédérations professionnelles) et les sujets défensifs guidés par les évolutions de la réglementation.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES PLF 2019 -->
 
 # DÉPENSES FISCALES
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES 65 -->
 
 #### L’action en faveur des PME comporte un important volet fiscal9
 
@@ -1531,7 +1470,6 @@ Sont reprises ici celles adoptées depuis le 1er janvier 2017. Il est toutefois 
 [^9]: 9 Pour toute précision sur le coût des mesures en cause, il convient de se reporter en tant que de besoin aux données figurant dans le tome II du fascicule budgétaire « Évaluation des voies et moyens ».
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES PLF 2019 -->
 
 #### En matière d’impôt sur les bénéfices
 
@@ -1572,7 +1510,6 @@ Le plafond de dépenses est porté de 20 000 € à 50 000 € par logement, et 
 - L’article 13 permet, en cas de prêt de main-d’œuvre, la déduction des charges de personnel supportées par l’entreprise prêteuse et ce afin que pour cette dernière, une telle opération ne soit pas qualifiée d'acte anormal de gestion. L’objectif est notamment de permettre aux PME de bénéficier des compétences de cadres de grandes entreprises sans supporter la totalité des coûts salariaux qui sont souvent trop élevés pour ces jeunes ou petites et moyennes entreprises.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES 67 -->
 
 - L’article 19 proroge d’une année le crédit d’impôt phonographique prévu à l’article 220 octies du CGI. Les entreprises de production cinématographique soumises à l’impôt sur les sociétés peuvent ainsi bénéficier d’un crédit d’impôt égal à 15 % des dépenses de productions des enregistrements et de développement des productions engagées jusqu’au 31 décembre 2019. Le crédit d’impôt est porté à 30 % pour les PME au sens européen.
 
@@ -1599,7 +1536,6 @@ En outre, le champ d'application du régime micro-social défini à l'article L.
 - L’article 25 proroge jusqu’au 31 décembre 2020 le taux réduit d’impôt sur les sociétés de 19 % applicable aux plus-values de cession de locaux professionnels en vue de leur transformation en locaux à usage d’habitation, prévu à l’article 210 F du CGI. Ce taux réduit est également étendu aux cessions de terrains à bâtir réalisées entre le 1 er janvier 2018 et le 31 décembre 2020 ainsi qu’aux promesses unilatérales ou synallagmatiques de vente conclues entre le 1er janvier 2018 et le 31 décembre 2020 inclus à condition que la cession soit réalisée au plus tard le 31 décembre 2022. Le dispositif est néanmoins recentré sur les zones tendues se caractérisant par un déséquilibre particulièrement important entre l’offre et la demande de logements.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES PLF 2019 -->
 
 - L’article 27 prévoit que les communes, autres que les communes de montagne, sortant du classement en zone de revitalisation rurale (ZRR) au 1er juillet 2017 continuent à bénéficier du dispositif jusqu’au 30 juin 2020. Par ailleurs, l’article 23 assouplit les dispositions anti-abus prévues au III de l’article 44 quindecies du CGI en autorisant le bénéfice de l’exonération dans le cadre de la première transmission intrafamiliale d’une entreprise individuelle.
 
@@ -1622,7 +1558,6 @@ En outre, le champ d'application du régime micro-social défini à l'article L.
 - L’article 93 allège les obligations déclaratives dans le cadre de la déduction des cotisations « Madelin agricole » en supprimant l’obligation de délivrer une attestation du respect des obligations au regard des régimes obligatoires d’assurance vieillesse.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES 69 -->
 
 - L’article 94 supprime l’exonération d’impôt sur le revenu prévue à l’article 93-0 A du CGI sur les suppléments de rétrocession d’honoraires perçus par les collaborateurs libéraux à l’occasion d’activités de prospection commerciale réalisées à l’étranger pour les périodes d’imposition et exercices ouverts à compter du 1 er janvier 2018.
 
@@ -1655,7 +1590,6 @@ Pour l'abattement de TFPB, le gel des taux et la prorogation de l'abattement jus
 - L’article 17 institue un nouveau régime zoné -les bassins urbains à dynamiser (BUD)- prévoyant, outre une exonération d’impôt sur les bénéfices, des exonérations temporaires en matière d’impôts locaux applicables à compter des impositions dues au titre de 2019. Ainsi, les PME qui se créent entre le 1 er janvier 2018 et le 31 décembre 2020 dans une commune classée en BUD bénéficient d’une exonération de CFE, de CVAE et de TFPB, pendant les sept années suivant la création de l’établissement, sur la moitié de la base nette imposable. Cette exonération est suivie de l’application d’un abattement dégressif pendant 3 ans.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES PLF 2019 -->
 
 #### EN MATIÈRE DE TAXE SUR LA VALEUR AJOUTÉE
 
@@ -1687,7 +1621,6 @@ L'assiette de ce nouvel impôt est constituée par la valeur nette au 1er janvie
 ❑Sont également exclues les parts ou actions à hauteur de leur valeur représentative de biens et droits immobiliers imposables affectés à l'activité industrielle, commerciale, artisanale, agricole ou libérale de certaines autres sociétés ou organismes appartenant au même groupe.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises DÉPENSES FISCALES 71 -->
 
 #### TAXE SUR LES VÉHICULES DE SOCIÉTÉS
 
@@ -1708,14 +1641,12 @@ L'assiette de ce nouvel impôt est constituée par la valeur nette au 1er janvie
 - L’article 87 supprime le crédit d’impôt de taxe sur les salaires (CITS) à compter du 1er janvier 2019.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Effort financier de l’État en faveur des petites et moyennes entreprises ANNEXE PLF 2019 -->
 
 # ANNEXE
 
 # Les PME dans l’économie nationale
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises ANNEXE 73 -->
 
 ### LES PME DANS L’ÉCONOMIE NATIONALE
 
@@ -1736,7 +1667,6 @@ On retient le concept de PME défini par l’article 51 de la loi n° 2008-776 d
 [^12]: 12 Le chiffre d’affaires à l’exportation est celui déclaré dans la liasse fiscale BIC, contrairement aux données issues des Douanes ; il peut s’agir de marchandises mais aussi de prestations de services
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Effort financier de l’État en faveur des petites et moyennes entreprises ANNEXE PLF 2019 -->
 
 Les PME comptent pour 36,7 % de l’investissement dans les activités immobilières, 75,6 % dans l’hébergement et la restauration, 75,8 % dans la construction  contre le cinquième dans l’industrie manufacturière (22,3 %) et 16,7 % dans les transports et entreposage.
 
@@ -1745,14 +1675,12 @@ Source : INSEE
 Source : INSEE
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises ANNEXE 75 -->
 
 Source : INSEE
 
 Source : INSEE
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Effort financier de l’État en faveur des petites et moyennes entreprises ANNEXE PLF 2019 -->
 
 Source : INSEE
 

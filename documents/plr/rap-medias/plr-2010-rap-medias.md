@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -91,7 +90,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 Mission Médias 7 -->
 
 #### MISSION
 
@@ -102,7 +100,6 @@ Bilan de la deuxième année de la programmation pluriannuelle 8
 Récapitulation des crédits 13
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -117,7 +114,6 @@ Dans un environnement de plus en plus concurrentiel et marqué par d’important
 La loi de programmation des finances publiques pour la période 2009-2011 a prévu que les crédits alloués à la mission « Médias » s’élèvent à 1 012,2 M€ en 2009, 1 000,6 M€ en 2010 et 989,1 M€ en 2011. Les crédits finalement votés en LFI pour 2010 pour cette mission se sont portés à 1 442,8 M€.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Médias 9 -->
 
 En ce qui concerne la presse, la mise en œuvre des mesures décidées par le Président de la République à l’issue des États généraux de la presse écrite se traduit par l’engagement financier de l’État sur trois ans à partir de 2009 en vue de permettre aux entreprises de presse la réalisation des réformes structurelles d’importance. L’effort consenti en 2009 s’est poursuivi en 2010 et s'est traduit par une ouverture de crédits à hauteur de 417,8 M€ en LFI 2010 contre 274,6 M€ initialement prévus par la loi de programmation triennale, soit une hausse de 52 %. Par ailleurs, 20,2 M€ ont été ouverts sur le programme « Presse » par la loi de finances rectificative du 29 décembre 2010, auxquels il convient d’ajouter 13,7 M€ de reports de crédits. Compte tenu de l’annulation de 6,5 M€ intervenue en loi de finances rectificative du 9 mars 2010, la dotation totale du programme « Presse » a finalement été portée à 445,2 M€ en 2010. Cet effort sera poursuivi au cours de l’année 2011, dernière année de mise en œuvre des États généraux de la presse. La consommation finale du programme « Presse » s’est élevée à 442,5 M€ en 2010. En ce qui concerne l'audiovisuel, l'exécution 2010 est inférieure de 19,7 M€ à la LFI 2010 (704,8 M€ de crédits ont été versés contre 724,5 M€ votés en LFI 2010). L'exécution du programme 313 « Contribution au financement de l’audiovisuel » est inférieure à la LFI 2010 :
 
@@ -130,7 +126,6 @@ En ce qui concerne la presse, la mise en œuvre des mesures décidées par le Pr
 La mission « Médias » est marquée par des réformes ambitieuses sur la période 2009-2011. Le programme « Presse » rassemble les crédits permettant de mettre en place le plan de réforme de la presse décidé à l’issue des États généraux de la presse écrite. Ce plan sur trois ans (2009-2011) comprend des mesures structurelles, destinées à surmonter les handicaps français en matière de distribution et d’impression, à favoriser la lecture de la presse et à inventer un cadre pour le développement numérique de la presse. Les mesures issues des États généraux de la presse écrite regroupent à la fois des dispositifs de soutien exceptionnel lié à la conjoncture économique et des réformes en profondeur des structures du secteur. La deuxième année de ce plan s’est traduite par la poursuite de la mise en œuvre de mesures phares telles que le plan massif d’aide au développement du portage ou l’invention d’un nouveau cadre au développement numérique, grâce à la création d’un statut d’éditeur de presse en ligne et du fonds d’aide au développement de services de presse en ligne. Ce fonds est ouvert aux sites de presse en ligne n’éditant pas de version papier, les « pure players », afin de contribuer au financement de leurs projets de développement numérique.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Médias Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 En matière de distribution, les réformes visent à augmenter la capillarité du réseau avec l’ouverture de points de vente supplémentaires et à mieux organiser les relations entre les différents niveaux de la chaîne de distribution (messageries, dépositaires et diffuseurs). L'année 2010 s'est traduite par un soutien d'urgence à la distribution de la presse quotidienne nationale. Les crédits du programme « Presse » permettent également de fidéliser ou de conquérir de nouveaux lecteurs pour la presse. Outre l’augmentation des crédits du fonds d’aide au portage qui permet d’assurer le développement de ce mode de diffusion, l’abonnement de chaque jeune de 18 ans à un quotidien de son choix, un jour par semaine pendant un an, constitue une mesure d’encouragement à la lecture pour les jeunes. Le programme « Action audiovisuelle extérieure », qui réunit les crédits destinés à la société holding Audiovisuel Extérieur de la France et à travers elle France 24, RFI et TV5 Monde, permet de regrouper les crédits nécessaires à la mise en œuvre de la réforme de l’audiovisuel extérieur de la France, décidée par le Président de la République. Cette réforme vise à améliorer la cohérence, la lisibilité et l’efficacité de la politique audiovisuelle extérieure française. Elle a également pour objectif de moderniser et mieux coordonner les actions des sociétés France 24, RFI et TV5 Monde, en particulier à travers la mise en place de synergies entre ces trois sociétés. Cette réforme est aujourd’hui largement engagée : la constitution du groupe audiovisuel extérieur de la France autour de la société holding AEF nécessitait des réorganisations capitalistiques. La société holding AEF, créée en avril 2008, détient à présent 100 % de RFI et France 24, ainsi que 49 % de TV5 Monde. En 2010, le groupe AEF, accompagné d'un effort financier important de l'Etat, a poursuivi son développement et sa modernisation en vue de réaliser les objectifs de la réforme. En s'appuyant sur la complémentarité de l'offre de ses sociétés filiales (RFI et France 24) et de sa chaîne partenaire (TV5 Monde), le groupe AEF a développé des synergies en 2010, qui ont permis de gagner en efficacité, notamment dans le domaine des mesures d'audience et de la distribution. Concernant le programme « Soutien à l’expression radiophonique locale », la réforme annoncée concernant la création d’aides spécifiques destinées aux radios associatives qui seront diffusées en mode numérique n'est pas intervenue dans la mesure où aucune autorisation de diffusion en mode numérique n'a encore été délivrée par le Conseil supérieur de l'audiovisuel. Enfin, le programme « Contribution au financement de l’audiovisuel » correspond à deux actions publiques majeures :
 
@@ -141,7 +136,6 @@ En matière de distribution, les réformes visent à augmenter la capillarité d
 Kaysersberg et le Nord-Cotentin, s'est poursuivi en 2010 conformément au calendrier de passage à la télévision tout numérique approuvé par le Premier ministre lors de la réactualisation du schéma national d’arrêt de la diffusion analogique, le 22 juillet 2009. Les opérations menées en 2010 ont ainsi concerné les régions suivantes : l'Alsace (2 février 2010), la Basse-Normandie (9 mars), les Pays de Loire (18 mai), la Lorraine et la Champagne-Ardenne (28 septembre), le Poitou-Charentes et le Centre (19 octobre), la Bourgogne et la Franche-Comté (16 novembre).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Médias 11 -->
 
 Dans l’ensemble de ces régions, aucune difficulté substantielle n’a été rencontrée. Ces opérations ont ainsi donné de nombreux motifs de satisfaction. Les foyers concernés se sont massivement équipés pour la réception de la TNT ; ils ont bénéficié d'un bon niveau d'information et de compréhension du processus, grâce à l'efficacité de l'action du Groupement d'intérêt public France télé numérique et au dispositif d'aide prévu par les pouvoirs publics à cette occasion. Une attention particulière a été portée sur l’aide et l’accompagnement des catégories sociales les plus fragiles et des foyers résidant dans des zones qui ne seront pas couvertes par la TNT. Dans chacune des régions concernées, le taux des foyers encore dépendants de la diffusion analogique hertzienne terrestre a été réduit à un niveau très faible au moment du passage à la télévision tout numérique, ce qui témoigne du succès du dispositif d’information et d’accompagnement mis en place par le GIP France Télé Numérique. Ce succès se traduit également par la forte pénétration de l’équipement numérique à l’échelle nationale. Cependant il convient de ne pas omettre quelques difficultés résiduelles dans certaines régions, qui continuent de mobiliser élus et représentants locaux. Il s'agit toutefois de zones limitées géographiquement et démographiquement (quelques centaines de foyers).
 
@@ -167,7 +161,6 @@ Dans l’ensemble de ces régions, aucune difficulté substantielle n’a été 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Médias Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 #### OBJECTIF : Développer la présence française et francophone dans le paysage audiovisuel mondial
 
@@ -208,7 +201,6 @@ Dans l’ensemble de ces régions, aucune difficulté substantielle n’a été 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS Mission Médias 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -244,7 +236,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Médias Mission RÉCAPITULATION DES CRÉDITS PLR 2010 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -276,7 +267,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS Mission Médias 15 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -319,7 +309,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 180
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 Programme n° 180 Presse 17 -->
 
 #### PROGRAMME 180
 
@@ -337,7 +326,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Presse Programme n° 180 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -350,7 +338,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 La presse écrite contribue de manière essentielle à l’information des citoyens et à la diffusion des courants de pensée et d’opinions. Ce support permet en effet une appropriation active de l’information, une mise en perspective des événements, une confrontation des commentaires et des analyses et, à travers cela, la construction d’une véritable conscience culturelle et politique. Sa vitalité et son avenir sont ainsi des enjeux majeurs de notre vie démocratique. C'est la raison pour laquelle l’État s’attache, de longue date, à soutenir ce secteur stratégique : une loi du 4 thermidor an IV posait déjà les principes de l’aide postale au transport de presse en reconnaissant à cette dernière un tarif privilégié. L’année 2010 a été marquée par la poursuite de la mise en œuvre des mesures en faveur de la presse décidées par le Président de la République en conclusion des États généraux de la presse écrite, visant à soutenir les réformes structurelles engagées par le secteur. L’effort de l’État s’est ainsi traduit par l’engagement sur trois ans d’un programme de modernisation et d’investissement dans le secteur de la presse permettant de mettre en œuvre des réformes structurelles d’importance. En 2010, l'accent mis sur les aides au projet s'est poursuivi, avec un soutien accru aux projets d'investissement dans les capacités de production et dans le numérique. Ainsi, au cours de cet exercice, 27,7 M€ ont été attribués après avis du comité de sélection du fonds d'aide au développement des services de presse en ligne. Par ailleurs, le plan massif d'aide au portage de la presse, engagé en 2009, s'est poursuivi à hauteur de 67,2 M€ en 2010 afin d’encourager ce mode de diffusion qui contribue à la fidélisation des lecteurs. S’agissant de l’Agence France-Presse, le contrat d’objectifs et de moyens (COM) liant l’Agence à l’État pour la période 2009-2013 a été signé le 18 décembre 2008. Il a pour objectif principal de l’aider à opérer un tournant stratégique et technologique important afin de conforter son statut d’agence d’information à vocation mondiale. Pour ce faire, le COM doit lui permettre d'une part d’améliorer sa rentabilité en accroissant notamment ses recettes commerciales, et d'autre part de se doter des moyens technologiques et financiers nécessaires pour affronter le nouvel environnement numérique et économique mondial.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 180 Presse 19 -->
 
 <!-- tableau id=p019-t189 pages=19 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -371,7 +358,6 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -410,7 +396,6 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 180 Presse 21 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -441,7 +426,6 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -458,7 +442,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 180 Presse 23 -->
 
 <!-- tableau id=p023-t236 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -481,7 +464,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -524,7 +506,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 180 Presse 25 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -558,7 +539,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p026-t137 pages=26 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -574,7 +554,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 180 Presse 27 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -595,7 +574,6 @@ Action n°01 (25,23%)
 Action n°02 (74,77%)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse Programme n° 180 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -616,7 +594,6 @@ ACTION n° 01 : Abonnement de l’État à l’AFP
 ACTION n° 02 : Aides à la presse
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -657,7 +634,6 @@ Les chiffres sur le réalisé sont donnés aux taux de change réels. NB : Le mo
 Le développement de l’AFP est mesuré par deux indicateurs destinés à évaluer le degré de réalisation du contrat d’objectifs et de moyens qui lie l’État et l’Agence jusqu’en 2013. Le premier indicateur rend compte des performances commerciales de l’Agence sur les produits et les marchés à fort potentiel de croissance. Il est mesuré au travers de deux sous-indicateurs : le chiffre d’affaires provenant des marchés à fort potentiel de croissance et le chiffre d'affaires provenant de l’offre multimédia. La comparaison entre 2009 et 2010 fait apparaître une progression brute de 11,6 % du chiffre d’affaires provenant des marchés à fort potentiel de croissance et de 11,8 % pour le chiffre d’affaires provenant de l’offre multimédia. Sur les marchés à fort potentiel de croissance, l’écart de 3,8 M€ par rapport à 2009 se décompose en : +1,7 M€ sur l’Amérique du Nord, + 0,4 M€ sur l’Amérique Latine, + 1,6 M€ sur l’Asie et + 0,1 M€ sur le Moyen-Orient.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Sur l’offre multimédia, l’écart de 2,1 M€ par rapport à 2009 se décompose en : + 0,1 M€ sur l’audio, + 0,6 M€ sur la vidéo et + 1,3 M€ sur le journal internet. Le second indicateur mesure l’impact financier de la dynamique commerciale engagée par l’Agence. La progression brute du chiffre d'affaires global entre 2009 et 2010 est de 3,9 % en incluant les recettes de la convention d’État, et de 5,4 % hors recettes de la convention d’État. Cette progression s'explique essentiellement par le fait que l'année 2010 a compté deux grands événements sportifs, qui ont généré des recettes additionnelles de l'ordre de 2,3 M€. Par rapport aux prévisions de mi-année 2010, le chiffre d'affaires présente un écart favorable de 4,3 %, s’expliquant notamment par la bonne performance des recettes liées aux événements spéciaux et par la hausse des recettes photo. Le résultat net pour 2010 est supérieur aux prévisions. Le fort écart entre les résultats nets de 2009 et 2010 s'explique par le fait que le résultat de 2009 intégrait une reprise de provision pour un plan de départs, à hauteur de 5 M€. OBJECTIF n° 2 : Contribuer au développement de la diffusion de la presse
 
@@ -699,7 +675,6 @@ L’indicateur mesure le rapport entre les exemplaires de presse d’IPG distrib
 Sources des données : tableaux de suivi des éditeurs pour les données relatives au portage et déclaration sur l'honneur de l'OJD ; La Poste : données relatives à la distribution de la presse par voie postale
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 31 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -723,7 +698,6 @@ Le nombre retenu est celui des publications d’information politique et génér
 Sources des données : commission paritaire des publications et agences de presse (CPPAP).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -763,14 +737,12 @@ L’indicateur relatif aux aides indirectes retrace les données concernant le t
 Sources des données : aides directes : DGMIC; aides indirectes : DGI, retraitement DGMIC à partir de l’enquête statistique de la DGMIC
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 33 -->
 
 #### ANALYSE DES RÉSULTATS
 
 Le souci de l’efficacité et du meilleur ciblage des dispositifs d’aides publiques à la presse est au cœur de la démarche du programme 180 "Presse". Deux indicateurs s’efforcent de mesurer le degré d’atteinte de cet objectif. Le premier mesure l’effet de levier des principales aides au projet accordées dans le cadre du programme « Presse » : l’aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale, l’aide au développement des services en ligne des entreprises de presse et l’aide à la modernisation des diffuseurs de presse. Les aides couvertes par cet indicateur représentent 17 % du montant des aides à la presse en 2010 contre 11,3 % en 2009. Cette progression s'explique par la dotation accordée aux services de presse en ligne à l'issue des États généraux de la presse écrite. On constate ainsi qu’avec un euro d’argent public, on finance des projets d’un montant trois fois supérieur, avec un impact déterminant sur la capacité du secteur à mettre en œuvre les réformes nécessaires de ses processus de production. Par rapport à 2009, on observe en 2010 une stabilisation de l’effet de levier. Le second indicateur mesure la part des aides attribuées chaque année aux quotidiens d’information politique et générale dans l’ensemble des aides. Faisant l’objet d’une adaptation constante afin de donner une vue plus complète de la politique de soutien à la presse, l’indicateur distingue aujourd’hui entre aides directes et aides indirectes. S’agissant des aides directes, 96 % des aides sont attribuées aux quotidiens d’information politique et générale. Ce taux est en augmentation par rapport à l’an passé du fait du resserrement progressif des dispositifs d’aide sur cette catégorie de titres. Cette évolution s'explique également par l'intégration dans le calcul de cet indicateur des services de presse en ligne d'information politique et générale reconnus par la commission paritaire, ces services étant assimilés aux quotidiens d'information politique et générale. En comparaison, à périmètre constant par rapport à 2009, c'est-à-dire dans l'hypothèse où les services de presse en ligne ne sont plus assimilés à des quotidiens, la valeur de l'indicateur pour 2010 serait de 85 %. La part des aides aux services de presse en ligne dans le total des aides en 2010 (15 %) explique cet écart (en 2009, ces aides représentaient 0,05 % du total). Le bénéfice des aides indirectes demeure en revanche moins concentré sur la presse quotidienne d’information politique et générale.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -793,7 +765,6 @@ Le souci de l’efficacité et du meilleur ciblage des dispositifs d’aides pub
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 35 -->
 
 <!-- tableau id=p035-t184 pages=35 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -843,7 +814,6 @@ Les crédits de paiement consommés en 2010 sur des engagements juridiques anté
 - 9 M€ de crédits qui ne donneront jamais lieu à des paiements et qui devront faire l’objet de retraits d'engagement, provenant majoritairement du fonds d'aide à la modernisation de la presse (5,9 M€) et de l’aide au transport postal (1,7 M€).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Concernant le fonds d’aide à la modernisation de la presse et l’aide aux services de presse en ligne, les subventions accordées et engagées au titre de ces aides ne sont effectivement payées, par tranches, qu’à réception des factures correspondantes. Les opérations de paiement s’étalent donc sur plusieurs mois, voire plusieurs années, en fonction du rythme d’investissement des entreprises. Les CP demandés sur les engagements non couverts au 31/12/2010 correspondent donc aux crédits de paiement prévisionnels nécessaires aux versements aux éditeurs des subventions après réalisation des projets aidés. S’agissant plus particulièrement du fonds d’aide à la modernisation, le montant de 54,2 M€ correspond à des engagements pris entre 2001 et 2010, répartis comme suit :
 
@@ -876,7 +846,6 @@ L’écart entre le montant de 54,2 M€ mentionné précédemment et le montant
 - certains projets sont parfois abandonnés par les éditeurs. S’agissant du fonds d'aide au développement des services de presse en ligne, les premiers paiements ayant été effectués en 2010, il n'est pas possible à ce stade d'avoir une visibilité permettant de déterminer un échéancier des paiements.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 37 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -921,7 +890,6 @@ Le nouveau contrat d'objectifs et de moyens qui lie l’État et l'Agence France
 Les dépenses de fonctionnement correspondent, en CP, au versement du solde des frais de gestion de l'organisme Deloitte, chargé de la gestion de l'aide exceptionnelle aux diffuseurs. Le montant en AE de -9 380 € correspond à des retraits d'engagement du fonds de modernisation de la presse.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p038-t150 pages=38 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -942,7 +910,6 @@ Les dépenses recensées sous la catégorie « transferts aux ménages » corres
 Le protocole d’accord signé le 23 juillet 2008 entre l’État, la presse et La Poste convient du futur cadre des relations entre la presse et La Poste pour le transport et la distribution de la presse jusqu’en 2015. L’État y confirme la mission de service public de transport postal de la presse confiée à La Poste et pérennise son engagement financier pour une durée, historiquement longue, de sept ans. L’État souhaite ainsi continuer à garantir le pluralisme de la presse et sa diffusion postale sur l’ensemble du territoire, à des tarifs compatibles avec les équilibres économiques des acteurs. Dans le cadre du nouveau protocole d’accord, des efforts sont demandés à la presse en termes d’augmentation tarifaire et à La Poste en termes de gain de productivité. Tout en proposant la création d’un tarif de service universel pour les éditeurs qui le souhaitent, le nouvel accord prévoit des tarifs différenciés pour la presse d’information politique et générale, qui contribue à la vitalité du débat démocratique dans notre pays. Afin de compenser les surcoûts de la mission de service public de transport postal de la presse, l’État s’engage à apporter à La Poste une contribution annuelle qui sera de 242 M€ en 2009, 2010 et 2011, et évoluera ensuite selon la séquence suivante : 232 M€ en 2012, 217 M€ en 2013, 200 M€ en 2014, 180 M€ en 2015. Cette contribution fait l’objet d’une répartition des crédits entre le programme « Presse » et le programme « Développement des entreprises et de l’emploi » de la mission « Économie ». En raison du changement radical du contexte économique depuis la signature des accords, le Président de la République a décidé le 23 janvier 2009, lors de la clôture des États généraux de la presse écrite, que « la mise en œuvre de l’accord presse – Poste [serait] reportée d’un an, le manque à gagner pour la Poste étant intégralement compensé par l’État ». Le report implique que les tarifs appliqués en 2010 ont été ceux prévus par les accords pour 2009. Cette disposition exceptionnelle en réponse à la situation d’urgence de la presse écrite, n'a pas remis en cause l’accord signé le 23 juillet entre l’État, les éditeurs et la Poste. En conséquence, les tarifs 2010 prévus par l’accord ont été appliqués mais les effets des hausses tarifaires (revalorisation et inflation) qui en résultent ont été neutralisés pour tous les éditeurs sur la facture, via l’application d’une remise. En 2010, le niveau des crédits de paiement consommés s'établit à 107,3 M€. Il correspond d'une part au montant versé au titre du reliquat de la compensation intégrale par l’État du moratoire sur les tarifs postaux de presse pour 2009 (0,4 M€), d'autre part au montant de la part forfaitaire de l'aide inscrite sur le programme « Presse » (83 M€), et enfin à la compensation intégrale du manque à gagner pour La Poste liée au  moratoire sur les tarifs postaux de presse en 2010 (23,9 M€). Le reliquat au titre de cette compensation, estimé à 0,6 M€, sera versé au cours du second trimestre 2011.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 39 -->
 
 #### - Sous action n° 1-2 : Réduction du tarif SNCF pour le transport de presse
 
@@ -955,7 +922,6 @@ L’aide à la distribution et à la promotion de la presse française à l’é
 nde section est destinée à soutenir les actions de promotion de la presse française à l’étranger. L’aide de l’État prend la forme de remboursements partiels de frais liés au manque à gagner dû à la baisse des prix de vente, ainsi que ceux liés à la prospection et à la promotion des titres à l’étranger. Le contexte international et géopolitique rend très difficile les prévisions sur la progression de la diffusion dans les différentes zones. Outre le soutien aux abonnements et ventes au numéro à tarif privilégié, le fonds apporte un soutien aux actions de promotion des éditeurs visant à maintenir ou à élargir la présence des publications françaises dans le monde. Les actions de promotion comprennent notamment l’achat de matériel promotionnel, des frais de publicité pour une présence dans les salons et foires, la création d’éditions spéciales pour certaines publications afin de couvrir l’actualité de la zone géographique de diffusion. Elles visent également à la mise en place de correspondants locaux chargés de promouvoir sur place les titres dans les pays prioritaires. Ces actions ne peuvent être pleinement efficaces que si elles s’inscrivent dans la durée. Le montant total de crédits nécessaires pour financer cette aide en 2010, fixé à 1,95 M€ en LFI, a été consommé en totalité : 0,85 M€ pour la 1ère section et 1,1 M€ pour la 2nde section.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p040-t113 pages=40 -->
 | Bénéficiaires de la 1ère section | Nombre de bénéficiaires | Aide totale versée en 2010 | Part de l’aide versée | Aide moyenne par bénéficiaire |
@@ -983,7 +949,6 @@ nde section est destinée à soutenir les actions de promotion de la presse fran
 L’aide au portage fait partie des dispositifs d’aide fortement renforcés à la suite des États généraux de la presse écrite : la dotation de l’aide est passée en 2009 de 8,25 M€ à 70 M€ par l’ouverture de crédits complémentaires en loi de finances rectificative du 20 avril 2009. Réservée jusqu’en 2008 aux quotidiens, cette aide est désormais accessible à tous les titres nationaux, régionaux et départementaux d’information politique et générale, ainsi qu’aux publications qui apportent régulièrement des informations et des commentaires sur l’actualité de l’ensemble des disciplines sportives. Elle est destinée à soutenir le développement de ce mode de distribution des journaux qui présente, en particulier pour la presse quotidienne, un intérêt évident, mais auquel sont liées des contraintes lourdes liées à une distribution régulière et très matinale. Les règles régissant le fonds d’aide au portage de la presse sont fixées par le décret n° 98-1009 du 6 novembre 1998 modifié. Le nouveau dispositif est mis en place pour une durée de trois ans, de 2009 à 2011. Cette aide est divisée en deux parts : la première est fonction de la progression du nombre d’exemplaires portés au cours des deux années précédant celle de l’attribution de l’aide (« aide au flux ») et la seconde est fonction du nombre total d’exemplaires portés au cours de l’année précédant celle de l’attribution de l’aide (« aide au stock »). Pour chaque part, un taux unitaire de subvention par exemplaire porté est fixé par arrêté. Les conditions d’attribution de l’aide ont été réformées afin de rendre plus incitative l’aide au portage, par une revalorisation du montant unitaire de subvention. Ainsi, pour 2010, la valeur unitaire de subvention reste de 0,27 € au titre de l’aide au flux, montant prévu par le décret susmentionné comme constant sur trois ans. En revanche, la valeur unitaire de l’aide au stock a été fixée par arrêté à 0,045 € en 2010 contre 0,055 € en 2009. Les titres éligibles au fonds d’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires et au fonds d’aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces bénéficient d’un taux aménagé au titre de l’aide au stock fixé à 0,17 € pour les trois années d'application du dispositif. En 2010, le décret n° 2010-1088 du 15 septembre 2010 relatif au développement et à la modernisation de la presse en Nouvelle-Calédonie, Polynésie française et dans les îles Wallis-et-Futuna a admis au bénéfice du fonds les journaux édités dans les collectivités d'outre-mer. Initialement fixée à 70 M€ en LFI 2010, l’aide au portage a finalement été consommée à hauteur de 67,2 M€.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 41 -->
 
 L’augmentation du nombre de bénéficiaires, de 126 en 2009 à 138 en 2010, est essentiellement due aux dix nouveaux hebdomadaires régionaux qui ont bénéficié d’une aide en 2010. La formule de calcul de l’aide retenue pour l’année 2010 (N) prend en compte le nombre d'exemplaires portés au cours des années 2007 (N-3) à 2009 (N-1) et se décompose comme suit : (nombre d’exemplaires portés en N-1 - nombre d’exemplaires portés en N-2) x taux d’aide au flux + (nombre d’exemplaires portés en N-2 - nombre d’exemplaires portés en N-3) x taux d’aide au flux + nombre d’exemplaires portés en N-1 x taux d’aide au stock. A cette formule de calcul est appliqué un écrêtement : un exemplaire porté ne peut toucher une aide supérieure à 0,30 €.
 
@@ -1012,7 +977,6 @@ L’augmentation du nombre de bénéficiaires, de 126 en 2009 à 138 en 2010, es
 - Sous-action n° 1-5 : Exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse En complément de l’aide au portage, le soutien massif au développement de ce mode de distribution s’est traduit par l’adoption en loi de finances rectificative du 20 avril 2009 d’un dispositif relatif à l’activité des vendeurs-colporteurs et porteurs de presse. Cette mesure vise à développer un réseau structuré de portage et conduit à exonérer de charges patronales les rémunérations des vendeurs-colporteurs et porteurs de presse. En 2010, le nombre d'établissements ayant bénéficié du dispositif s'est élevé à 389, pour un effectif moyen de 13 707 vendeurs-colporteurs et porteurs de presse, et pour un nombre moyen de 3 300 exemplaires portés mensuellement. La liquidation des cotisations exonérées sur l'exercice 2010 s'est élevée à 18,1 M€. Le montant de la compensation versée à l’Agence comptable des organismes de sécurité sociale (ACOSS) s'est élevé en 2010 à 17 M€. Une créance de 4,2 M€ ayant été constituée sur l’ACOSS en 2009, la créance réelle du programme 180 « Presse » à fin 2010 s’établit à 3,1 M€ compte tenu des liquidations de 2009 et 2010.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### SOUS-ACTION N° 2 : AIDES AU PLURALISME
 
@@ -1042,7 +1006,6 @@ L’aide aux quotidiens nationaux d’information politique et générale à fai
 L’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces a pour objet de concourir au maintien du pluralisme et à la préservation de l’indépendance des titres concernés. Les règles régissant le fonds d’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces sont fixées par le décret n° 89-528 du 28 juillet 1989 modifié. Ce fonds d’aide est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur général des médias et des industries culturelles.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 43 -->
 
 En 2010, le décret n° 2010-1088 du 15 septembre 2010 relatif au développement et à la modernisation de la presse en Nouvelle-Calédonie, Polynésie française et dans les îles Wallis-et-Futuna a admis au bénéfice du fonds les journaux édités dans les collectivités d'outre-mer. L’aide attribuée au titre de la 1
 
@@ -1071,7 +1034,6 @@ nde section peuvent se cumuler avec les aides versées au titre de la 1
 ère.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Cette aide a bénéficié en 2010 à 208 publications (contre 188 publications en 2009) qui ont perçu une aide moyenne de 6 827 €. La part des crédits allouée aux 3 premiers bénéficiaires s’élève à 5,84 %. Les crédits prévus pour financer l'aide à la presse hebdomadaire régional fixés, pour 2010, à 1,4 M€ en LFI ont été consommés en totalité : 98 % des crédits ont été alloués à la 1ère section, et 2 % à la 2nde section.
 
@@ -1090,7 +1052,6 @@ Cette aide a bénéficié en 2010 à 208 publications (contre 188 publications e
 L’aide à la modernisation sociale de la presse quotidienne d’information politique et générale, mise en place par l’article 135 de la loi de finances rectificative pour 2004 a pour objet d’accompagner le processus de modernisation professionnelle et sociale engagé par la presse quotidienne nationale, régionale et départementale, destiné à lui permettre de surmonter ses difficultés structurelles et conjoncturelles. S’agissant de la presse quotidienne nationale, le décret n° 2005-1096 du 2 septembre 2005 a déterminé les caractéristiques du dispositif spécifique de cessation d’activité mis en place pour les salariés de la presse parisienne. La convention cadre, qui précise les conditions d’âge des personnels éligibles, formalise l’engagement de non-embauche des entreprises et détermine la clé de répartition du dispositif entre l’État et la branche, a été signée le 30 septembre 2005. S’agissant de la presse quotidienne en régions, le décret n° 2006-657 du 2 juin 2006 a déterminé les caractéristiques du dispositif spécifique de cessation d’activité mis en place pour les salariés de la presse quotidienne régionale et départementale. Les conventions cadre précisant les conditions d’âge des personnels éligibles, formalisant l’engagement de non-embauche des entreprises et déterminant la clé de répartition du dispositif entre l’État et les branches ont été signées le 1 er août 2006. En 2010, la participation de l’État au coût des départs anticipés pour la presse quotidienne nationale et la presse quotidienne en région avait été estimé à 22,7 M€ en LFI. Elle s'est finalement élevée à 29,9 M€. Pour la première fois, le nombre de présents dans le dispositif de modernisation sociale diminue. Cette tendance est liée à l'entrée massive de cadres et d'ouvriers acquise au cours des périodes précédentes, et de mouvements de sortie qui s'amplifient. Des cadres peuvent cependant entrer dans le dispositif jusqu’au 31 décembre 2011 (58 cadres en PQN, 22 cadres de PQR-PQD). Le nombre d’allocataires en 2010 s'est élevé à 366 pour la presse quotidienne nationale et à 1 079 pour la presse quotidienne en régions, ce qui correspond à l'amorce de la décroissance  du dispositif. Ce nombre devrait diminuer ensuite de 2011 à 2019 en raison des départs à la retraite d’une partie des bénéficiaires même si la date initiale de départ est décalée en raison de l'impact de la loi n°2010-1330 du 9 novembre 2010 portant réforme des retraites. Finalement, 29,9 M€ ont été consommés et versés aux organismes gestionnaires (AUDIENS et CAPSAG) au titre de l’année 2010, auxquels s’ajoute un reliquat de dépense couvert par la trésorerie de ces organismes.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 45 -->
 
 <!-- tableau id=p045-t113 pages=45 -->
 |  | Nombre de bénéficiaires | Montant de l’aide pour 2010 | Montant moyen de l’aide en 2010 |
@@ -1106,7 +1067,6 @@ L’aide à la modernisation sociale de la presse quotidienne d’information po
 Les coûts propres à la distribution des quotidiens vendus au numéro sont actuellement assumés par une seule société de messageries, Presstalis (ex-NMPP). La société Presstalis supporte ainsi depuis plusieurs années d’importants déficits du fait des contraintes logistiques et d’urgence spécifiquement attachées à cette activité, auxquelles s’ajoutent les conditions d’emploi et de rémunération propres à la presse parisienne. La charge financière qui en résulte fragilise le système coopératif de distribution de la presse, qui repose sur la contribution solidaire des éditeurs de quotidiens et de publications. Dans ce contexte, le décret n° 2002-629 du 25 avril 2002 a institué une aide à la distribution de la presse quotidienne nationale d’information politique et générale. L’objectif initial de cette aide était d’accompagner le plan de modernisation mis en œuvre par Presstalis pour la période 2000-2003, en couvrant une partie des surcoûts spécifiques occasionnés par le traitement des quotidiens nationaux d’information politique et générale, lesquels concourent tout particulièrement à la défense du pluralisme et de la diversité de l’information. Malgré les progrès réalisés dans le cadre du plan de modernisation 2000-2003, le déficit de la branche « quotidiens » considérée isolément restait préoccupant. L’aide à la distribution a donc été reconduite à l’appui du nouveau plan de modernisation mis en œuvre par les NMPP pour la période 2004-2007 (décret n° 2004-1310 du 26 novembre 2004). Celui-ci n’a cependant pas permis d’atteindre les résultats escomptés. L’évolution défavorable du marché de la presse et le retournement de tendance pour les produits multimédias ont donc conduit Presstalis à engager une profonde réflexion stratégique débouchant sur la conception d’un nouveau plan, intitulé Défi 2010, dont les actions s’échelonnent jusqu’en 2012. La stratégie préconisée repose sur trois grands axes : la reconquête des ventes par un dimensionnement du réseau plus adapté aux attentes des lecteurs, la réforme des processus et la rationalisation des structures, le développement de nouvelles ressources. Ce plan implique un montant d’investissement de 150 M€ sur cinq ans. Alors que la situation financière de la messagerie se dégrade du fait de la baisse des ventes de quotidiens (-8 % en 2009), l’État a indiqué qu’il soutiendrait le plan Défi 2010 en continuant à prendre en charge une partie des surcoûts liés à la distribution des quotidiens nationaux d’information politique et générale. Les comptes d'exploitation de Presstalis traduisent nettement ces surcoûts. Ainsi en 2009, les résultats d'exploitation de la branche « quotidiens » au niveau 1 ont affiché un déficit de 14 M€, contre un excédent de 9,5 M€ pour la branche "publications". En 2010, le déficit de la branche "quotidiens" au niveau 1 a été réduit à 1,3 M€ en raison de l'augmentation de l'aide publique. En 2010, à la suite des préconisations du rapport de Bruno Mettling et David Lübek relatif à la situation de Presstalis, la messagerie s'est engagée dans un nouveau plan d'économies sur 2010 et 2011. L’État s'est alors engagé, d’une part, à porter et pérenniser le montant d’aide à la distribution à 18 M€ (avec effet rétroactif pour l’année 2009), et, d’autre part, à verser un complément exceptionnel de 20 M€ en 2010. Ainsi, alors que cette aide avait initialement été dotée de 12 M€ en LFI 2010, un montant total de 45 M€ a finalement été versé à Presstalis : 18 M€ au titre de l’aide à la distribution pour l’année 2010 (dont 6 M€ de revalorisation par rapport à la LFI), 7 M€ au titre de la revalorisation de la subvention versée en 2009 et 20 M€ au titre de l’aide exceptionnelle. En contrepartie, un dispositif de suivi a été mis en place pour évaluer l’état d’avancement du plan Défi 2010 et du nouveau plan d'action en 2010 et 2011. Ce suivi porte notamment sur les actions mises en œuvre à destination des quotidiens d’information politique et générale, ainsi que sur l’impact de ces mesures sur la réduction du déficit d’exploitation de l’activité de distribution de ces publications. Un accord cadre pour le redressement de Presstalis/TP a été signé le 27 mai 2010 entre les coopératives de presse et la société Lagardère. A la suite de cet accord, la totalité des mesures d’urgence prévues ont été mises en place : réforme des barèmes, participation des éditeurs aux augmentations de capital, apport des parts de Lagardère dans Médiakiosk et concours exceptionnel de l’État au titre de l’aide à la distribution de la presse quotidienne nationale. Un nouveau plan de réduction des charges d’exploitation a été engagé par Presstalis, portant notamment sur des réductions d'effectifs au siège et dans sa filiale de distribution SPPS.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### - Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse
 
@@ -1130,7 +1090,6 @@ Par ailleurs, le montant des crédits de paiement en 2010 au titre du reliquat d
 A l’issue des États généraux de la presse écrite, le fonds d’aide au développement des services de presse en ligne, institué par le décret n° 2009-1379 du 11 novembre 2009, créé pour une durée de trois ans, a succédé au fonds d’aide au développement des services en ligne des entreprises de presse. Peuvent bénéficier du fonds SPEL les structures juridiques dont les projets se rapportent à un service de presse en ligne reconnu par la commission paritaire des publications et agences de presse (CPPAP). Les services de presse en ligne doivent être publiés pour une part significative en langue française ou dans une langue régionale en usage en France. Les services de presse en ligne qui sont publiés dans une langue étrangère peuvent également être éligibles, si leur contenu est de nature à contribuer au rayonnement de la pensée et de la recherche scientifique française.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 47 -->
 
 Les aides accordées au titre du fonds prennent la forme de subventions et d’avances remboursables. La durée de l’avance remboursable est comprise entre 12 et 36 mois. L’aide au développement des services de presse en ligne a pour objet de soutenir les projets des entreprises de presse visant à offrir au public un accès aux contenus rédactionnels des journaux ou des revues sur support numérique. Au cours de l'exercice 2010, 158 projets ont reçu un avis favorable du comité au titre des sessions 2009 et 2010 pour un montant total de 29,9 M€, soit 5,4 M€ d'avances remboursables et 24,5 M€ de subventions. La consommation des crédits en 2010 s'est finalement élevée à 18,3 M€ en AE et 2,7 M€ en CP. Dans le détail, pour les AE, ce montant correspond à 2,6 M€ d'avances remboursables et 15,3 M€ de subventions. Un dossier engagé deux fois par erreur pour un montant de 0,4 M€ fera l'objet d'un retrait d'engagement en 2011. En CP, 2,4 M€ d'avances remboursables et 0,3 M€ de subventions ont été consommés en 2010. Le montant moyen de l'aide engagée en 2010 est de 226 167 €, l’aide allouée aux trois premiers bénéficiaires représentant 18 % des dépenses engagées. Les principaux postes de dépenses soutenus par le fonds concernent les dépenses relatives au recrutement ou à la réaffectation des journalistes dédiés au service de presse en ligne et les investissements immatériels (logiciels, développements informatiques...).
 
@@ -1156,7 +1115,6 @@ Les aides accordées au titre du fonds prennent la forme de subventions et d’a
 15 % à 20 % des crédits octroyés par la loi de finances au titre du FDM.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Par ailleurs, le décret n° 2009-1375 du 11 novembre 2009 relatif au fonds d'aide au développement des services de presse en ligne a modifié le décret du 5 février 1999 pour limiter aux agences de presse la possibilité de financer le développement de leur site internet. En effet, les éditeurs de presse ont désormais accès au fonds SPEL pour le développement de leur site de presse en ligne. La consommation des crédits en 2010 s'est élevée à 17,6 M€ en AE et 24,9 M€ en CP. 48 projets ont été aidés par le fonds, l’aide allouée aux trois premiers bénéficiaires représentant 44 % de la dotation du fonds. Le montant moyen des aides s’est élevé à 481 473 €. Il est à noter que la consommation nette d'AE en 2010 au titre de cette aide diffère du montant des AE réservés pour des projets soutenus par le fonds en 2010 dont le montant est de 23,1 M€. Cet écart de 5,5 M€ s'explique par des retraits d'engagement opérés en 2010 concernant des ressources engagées sur les exercices antérieurs, pour lesquels la dépense effective a été inférieure au montant engagé. Le nombre de dossiers aidés a diminué de 24 % entre 2009 et 2010. S'agissant de la répartition des aides par nature d'investissement, elle a sensiblement évolué en 2010 : les investissements relatifs à la chaîne de fabrication représentent 31,3 % des investissements aidés, contre 60,6 % en 2009 ; les investissements consacrés à la modernisation des rédactions ont progressé, représentant 22,7 % des investissements aidés en 2010 contre 8,3 % en 2009 ; ceux relatifs à la distribution ont connu une forte augmentation (16,5 % contre 0,8 % en 2009). La fidélisation des lecteurs, voire la conquête de nouveaux lecteurs, conduit les éditeurs à faire évoluer leur système de gestion des abonnés. Enfin, le comité d'orientation a soutenu le développement du réseau de kiosques à journaux. De manière générale, ces chiffres traduisent la volonté du secteur de faire évoluer ses outils de gestion éditoriale vers de nouvelles fonctionnalités d'aide à la conception (automatisation des processus de production, acquisition de logiciels permettant des couplages éditoriaux ou publicitaires), dans une logique de réduction des coûts et d'amélioration de la qualité rédactionnelle. Concernant les projets « jeunes » (opération Mon journal offert), la part des aides qui leur sont alloués est en légère augmentation (23,1 % en 2010 contre 20,9 % en 2009). La progression des projets collectifs intéressant plusieurs familles de presse doit être également mentionnée (26,24 % en 2010 contre 19,09 % en 2009).
 
@@ -1187,7 +1145,6 @@ Par ailleurs, le décret n° 2009-1375 du 11 novembre 2009 relatif au fonds d'ai
 Les prêts et avances correspondent aux dépenses relatives à la 3ème section du fonds d’aide aux quotidiens à faibles ressources publicitaires ainsi qu’aux avances faites au titre du fonds d’aide aux services de presse en ligne.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 180 Presse 49 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1242,7 +1199,6 @@ Aides à la presse
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Presse Programme n° 180 ANALYSE DES COÛTS PLR 2010 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1277,7 +1233,6 @@ Une ventilation différente des ETPT par programme a été adoptée en 2010. Seu
 Le montant des coûts déversés du programme 224 « Transmission des savoirs et démocratisation de la culture » vers le programme 180 « Presse » (1 892 190 €) progresse très nettement par rapport à celui indiqué dans le RAP 2009 (1 071 822 €) en raison de l’augmentation du nombre des ETPT inscrits sur le programme 180 en 2010. Alors que 15 ETPT avaient été inscrits au titre de ce programme dans le RAP 2009, soit l’effectif réel correspondant au nombre d’agents physiques gérant les aides à la presse au sein du bureau du régime économique de la presse, 35 ETPT sont désormais comptabilisés, soit l’ensemble des ETPT de la sous-direction de la presse écrite et des métiers de l'information. L’ensemble des ETPT de la sous-direction de la presse écrite et des métiers de l’information, composée de trois bureaux, a donc été comptabilisé sur ce seul programme.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 180 Presse 51 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1313,7 +1268,6 @@ Il convient de signaler le changement de méthode de comptabilisation des engage
 # PROGRAMME 312
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2010 Soutien à l’expression radiophonique locale Programme n° 312 53 -->
 
 #### PROGRAMME 312
 
@@ -1331,7 +1285,6 @@ Il convient de signaler le changement de méthode de comptabilisation des engage
 <!-- /sommaire -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Soutien à l’expression radiophonique locale Programme n° 312 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1352,7 +1305,6 @@ Créé en 1982, comme un élément essentiel de la politique de libéralisation 
 #### INDICATEUR 2.1 Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d’affaires
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2010 Soutien à l’expression radiophonique locale CRÉDITS DU PROGRAMME Programme n° 312 55 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1391,7 +1343,6 @@ Créé en 1982, comme un élément essentiel de la politique de libéralisation 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Soutien à l’expression radiophonique locale Programme n° 312 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1422,7 +1373,6 @@ Créé en 1982, comme un élément essentiel de la politique de libéralisation 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2010 Soutien à l’expression radiophonique locale CRÉDITS DU PROGRAMME Programme n° 312 57 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1439,7 +1389,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Soutien à l’expression radiophonique locale Programme n° 312 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p058-t236 pages=58 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1458,7 +1407,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2010 Soutien à l’expression radiophonique locale CRÉDITS DU PROGRAMME Programme n° 312 59 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1503,7 +1451,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Soutien à l’expression radiophonique locale Programme n° 312 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1524,7 +1471,6 @@ Action n°01 (99,97%)
 Action n°02 (0,03%)
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 312 Soutien à l’expression radiophonique locale 61 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1545,7 +1491,6 @@ ACTION n° 01 : Soutien à l’expression radiophonique locale
 ACTION n° 02 : Fonction support
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Soutien à l’expression radiophonique locale Programme n° 312 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1569,7 +1514,6 @@ Source des données : DGMIC ANALYSE DES RÉSULTATS
 Le soutien aux radios associatives tel que prévu à l’article 80 de la loi du 30 septembre 1986 a pour objectif d’aider les radios qui accomplissent une mission sociale de proximité. Une subvention d’exploitation leur est ainsi attribuée en fonction de leurs produits d’exploitation courante. Une subvention sélective à l’action radiophonique est attribuée aux radios en fonction de la diversification de leurs ressources, de leur participation à des actions collectives en matière de programmes, de la part de programmes propres au sein de leur grille, de leurs actions en matière de formation professionnelle et de consolidation des emplois, de leurs actions culturelles et éducatives, et de leurs efforts en faveur de l’intégration, de la lutte contre les discriminations, de l’environnement et du développement local. La part du budget du FSER consacrée aux subventions sélectives traduit le caractère incitatif du dispositif, étant souligné que cette part doit rester limitée, sauf à remettre en cause le principe posé par la loi de 1986 de soutien automatique aux radios. Depuis 2007, première année d’application de la réforme, le nombre de bénéficiaires de la subvention sélective à l’action radiophonique a fortement augmenté par rapport au système de majoration antérieure. Cette augmentation est notamment due à l’introduction de nouveaux critères d’attribution de la subvention sélective (notamment le critère de la part de programmes produits par la radio). Cette augmentation du nombre de bénéficiaires a conduit mécaniquement à l’augmentation du sous indicateur « Part des radios bénéficiant d’une subvention sélective » à partir de 2007 et l’a porté au-delà de la cible préalablement fixée à 80. Seule une modification du décret régissant le FSER permettrait de mettre fin à l’effet inflationniste mentionné ci-dessus, constaté depuis 2007 et confirmé en 2010.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 312 Soutien à l’expression radiophonique locale 63 -->
 
 #### OBJECTIF n° 2 : Diversifier les ressources des radios locales associatives
 
@@ -1592,7 +1536,6 @@ Contrairement à ce qu’indique le RAP 2009, la part moyenne des radios locales
 La part moyenne des ressources propres des radios dans les produits d’exploitation permet de prendre la mesure de l’importance de l’aide versée aux radios associatives. Il tend à circonscrire le niveau de subvention publique et à mesurer les efforts effectués par les radios pour diversifier leurs ressources.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Soutien à l’expression radiophonique locale Programme n° 312 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1615,7 +1558,6 @@ La part moyenne des ressources propres des radios dans les produits d’exploita
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 312 Soutien à l’expression radiophonique locale 65 -->
 
 <!-- tableau id=p065-t180 pages=65 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1650,7 +1592,6 @@ La part moyenne des ressources propres des radios dans les produits d’exploita
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Soutien à l’expression radiophonique locale Programme n° 312 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1694,7 +1635,6 @@ représentent en moyenne plus d’un tiers de leurs ressources ;
 - 4,4 M€ au titre de la subvention sélective à l’action radiophonique (en faveur de 576 radios), contre 4,4 M€ au titre de la majoration de la subvention de fonctionnement en 2009 pour 555 radios.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 312 Soutien à l’expression radiophonique locale 67 -->
 
 L'année 2010 est  marquée par la poursuite de l'augmentation du nombre de demandes de subventions (+ 15 par rapport à 2009, + 42 par rapport à 2008). Cette augmentation est liée aux nouvelles autorisations accordées par le Conseil supérieur de l'audiovisuel dans le cadre du plan FM + ainsi qu’au développement de nouveaux services radiophoniques éligibles au FSER par des radios existantes. Compte tenu du caractère automatique des subventions (à l'exception de la subvention sélective à l'action radiophonique), l'augmentation du nombre de bénéficiaires se traduit de nouveau par une augmentation du montant des subventions automatiques accordées (en l'absence de revalorisation du montant unitaire des subventions). Malgré cette augmentation, l'application des barèmes 2010 a permis de respecter l'enveloppe de crédits votée en loi de finances initiale, en faisant de la subvention sélective la variable d'ajustement. La différence entre le montant des AE consommées, 28,6 M€, et le montant des aides accordées au titre de 2010, 27 M€, correspond à un décalage de trésorerie hérité du fonctionnement du compte d’affectation spéciale qui abritait le FSER jusqu’au 31 décembre 2008. Il convient de souligner que si 7,3 M€ d’aides 2008 ont bien été versés par le biais de crédits 2009, l'octroi de 1,1 M€ supplémentaires en loi de finances rectificative et la gestion stricte des subventions (aucune revalorisation des barèmes) avait permis de diminuer ce décalage à 5,7 M€ début 2010. Au terme de la gestion 2010, il a donc été ramené à 4,1 M€. ACTION n° 02 : Fonction support
 
@@ -1720,7 +1660,6 @@ Le montant des frais de fonctionnement de la commission du FSER s’établit à 
 Les frais de déplacement des membres de la commission qui délibèrent sur les demandes de subventions sélectives à l’action radiophonique instruites pas les services de la direction générale des médias et des industries culturelles sont pris en charge par le FSER. Cette commission comprend onze membres, qui viennent siéger deux fois par mois, d’avril à février. Parmi eux, quatre représentants des radios associatives viennent de province ;  leurs frais de déplacement et de séjour sont pris en charge, sur justificatif, selon le droit commun des remboursements de frais dans l’administration. Par ailleurs, les dépenses de fonctionnement peuvent couvrir des frais d’études ou de fournitures courantes.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Soutien à l’expression radiophonique locale Programme n° 312 ANALYSE DES COÛTS PLR 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1775,7 +1714,6 @@ Fonction support
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2010 Soutien à l’expression radiophonique locale ANALYSE DES COÛTS Programme n° 312 69 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1808,7 +1746,6 @@ Modalités de déversement
 Justification du déversement L’action 07 « Fonctions de soutien du ministère » du programme 224 « Transmission des savoirs et démocratisation de la culture » porte l’ensemble des crédits de masse salariale et des fonctions de soutien du ministère. Ces crédits ont pour vocation de permettre la réalisation des projets et des politiques du ministère. Leur ventilation a posteriori sur l’ensemble des actions des missions « Culture », « Médias » et « Recherche et enseignement supérieur » dans le périmètre du ministère est nécessaire afin de mieux appréhender les crédits complets des actions et, ainsi, les crédits réels de mise en œuvre des politiques. Seuls les crédits relatifs à l’état-major et les crédits non imputables à un programme de la direction générale des médias et industries culturelles (soit ceux du programme 313 encore dénué de CAC) restent sur l’action 07 sur les recommandations de la direction du budget et du comité interministériel d’audit des programmes. Nature des crédits déversés La masse salariale et les fonctions de soutien du ministère ont été regroupées dans l’action 07 « Fonction de soutien du ministère » du programme 224 « Transmission des savoirs et démocratisation de la culture ». Les crédits se répartissent comme suit : 1 - Masse salariale (Titre 2) : la masse salariale représente plus de 85 % des crédits déversés depuis l’action 07. Il s’agit de l’ensemble des crédits de rémunération des agents du ministère ; 2 - Fonctionnement (Titre 3) : les crédits de fonctionnement prennent en compte les crédits de fonctionnement centraux et déconcentrés (tels que les crédits informatiques, de communication, de formation, d’action sociale, juridiques, d’études …) ; 3 - Investissement (Titre 5) : composé de crédits d’investissement des fonctions de soutien des services déconcentrés et centraux du ministère, des crédits de numérisation, la prise en compte de travaux, des investissements informatiques (sécurité, anti-virus…) ; 4 - Les fonds de concours : il s’agit essentiellement de participations de tiers aux opérations de communication engagées par le ministère.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Soutien à l’expression radiophonique locale Programme n° 312 ANALYSE DES COÛTS PLR 2010 -->
 
 Le ministère a déterminé 3 clés de répartition principales (affinées selon les besoins et les crédits à ventiler) :
 
@@ -1852,7 +1789,6 @@ Les coûts directs du programme 312 « Soutien à l’expression radiophonique l
 # PROGRAMME 313
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2010 Contribution au financement de l’audiovisuel Programme n° 313 73 -->
 
 #### PROGRAMME 313
 
@@ -1869,7 +1805,6 @@ Les coûts directs du programme 312 « Soutien à l’expression radiophonique l
 <!-- /sommaire -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Contribution au financement de l’audiovisuel Programme n° 313 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1892,7 +1827,6 @@ puisqu’il apporte depuis 2009 un complément de financement à France Télévi
 #### INDICATEUR 1.2 Information de la population
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2010 Contribution au financement de l’audiovisuel CRÉDITS DU PROGRAMME Programme n° 313 75 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1931,7 +1865,6 @@ puisqu’il apporte depuis 2009 un complément de financement à France Télévi
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Contribution au financement de l’audiovisuel Programme n° 313 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1960,7 +1893,6 @@ puisqu’il apporte depuis 2009 un complément de financement à France Télévi
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2010 Contribution au financement de l’audiovisuel CRÉDITS DU PROGRAMME Programme n° 313 77 -->
 
 <!-- tableau id=p077-t236 pages=77 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1979,7 +1911,6 @@ puisqu’il apporte depuis 2009 un complément de financement à France Télévi
 (*) y.c. FDC et ADP
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Contribution au financement de l’audiovisuel Programme n° 313 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2013,7 +1944,6 @@ puisqu’il apporte depuis 2009 un complément de financement à France Télévi
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2010 Contribution au financement de l’audiovisuel CRÉDITS DU PROGRAMME Programme n° 313 79 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -2043,7 +1973,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Contribution au financement de l’audiovisuel Programme n° 313 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2064,7 +1993,6 @@ Action n°01 (91,37%)
 Action n°02 (8,63%)
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 313 Contribution au financement de l’audiovisuel 81 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -2077,7 +2005,6 @@ ACTION n° 01 : France Télévisions
 ACTION n° 02 : Passage à la télévision tout numérique
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Contribution au financement de l’audiovisuel Programme n° 313 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2117,7 +2044,6 @@ Les deux sous-indicateurs ont été modifiés en cours d'année 2010 pour reflé
 - connaissance de la date de passage à la télévision tout numérique dans sa région (30,3 % à fin 2010). Source : « baromètre de suivi du passage au tout numérique » ; observatoire mis en place par France Télévision Numérique
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 313 Contribution au financement de l’audiovisuel 83 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -2177,7 +2103,6 @@ Malgré un changement de calendrier en cours d'année pour des raisons technique
 - 93,9% des foyers savent que leur région va passer au tout numérique.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Contribution au financement de l’audiovisuel Programme n° 313 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2200,7 +2125,6 @@ Malgré un changement de calendrier en cours d'année pour des raisons technique
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 313 Contribution au financement de l’audiovisuel 85 -->
 
 <!-- tableau id=p085-t184 pages=85 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2238,7 +2162,6 @@ Malgré un changement de calendrier en cours d'année pour des raisons technique
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Contribution au financement de l’audiovisuel Programme n° 313 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2264,7 +2187,6 @@ Malgré un changement de calendrier en cours d'année pour des raisons technique
 Les crédits versés à France Télévisions depuis le présent programme en 2010 s'élèvent à 423,28 M€ et non à 457,88 M€ prévus en LFI 2010. Comme en 2009, le surplus de ressources propres par rapport aux prévisions du plan d'affaires 2009-2012 de l'avenant au contrat d'objectifs et de moyens de la société ayant servi de base au calibrage de la LFI 2010 a justifié une réduction de la dotation budgétaire. L'abattement de la dotation budgétaire 2010 de France Télévisions voté en LFR de fin d’année s'élève à 34,6 M€ par rapport à la LFI 2010. La reprévision présentée au conseil d'administration de France Télévisions du 26 octobre 2010 anticipait en effet un niveau de recettes de publicité et de parrainage s’élevant à 428 M€, soit +89 M€ par rapport au budget 2010. L'écart sur les recettes nettes disponibles après prélèvements s'élevait donc à +65,2 M€. Pour préserver l'incitation à la performance et la présence de marges de manœuvre pour les orientations de la nouvelle équipe de direction de France Télévisions, le surplus des recettes nettes disponibles a été partagé à parité entre la société et l'Etat. Les recettes nettes de France Télévisions devaient donc être augmentées de 32,6 M€. En tenant compte des prélèvements s'exerçant sur les ressources de la société (qui diminuent lorsque la ressource publique est réduite), l'abattement correspondant de la dotation publique s'est ainsi établi à 34,6 M€. Les comptes 2010 de France Télévisions sont détaillés dans la JPE du programme 841 « France Télévisions », qui assure l'essentiel du financement de la société.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 313 Contribution au financement de l’audiovisuel 87 -->
 
 <!-- tableau id=p087-t147 pages=87 -->
 - **Titre** : ACTION n° 02 : Passage à la télévision tout numérique
@@ -2306,7 +2228,6 @@ La dotation de 40 M€  en 2010 pour l’action « Passage à la télévision to
 # PROGRAMME 115
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2010 Action audiovisuelle extérieure Programme n° 115 89 -->
 
 #### PROGRAMME 115
 
@@ -2323,7 +2244,6 @@ La dotation de 40 M€  en 2010 pour l’action « Passage à la télévision to
 <!-- /sommaire -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Action audiovisuelle extérieure Programme n° 115 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2342,7 +2262,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 - TV5 Monde a renforcé sa présence dans le paysage audiovisuel mondial et a développé son offre « média global » dans le cadre de la deuxième année de la mise en œuvre de son plan stratégique 2009-2012.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 115 Action audiovisuelle extérieure 91 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2363,7 +2282,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 #### INDICATEUR 2.4 Frais généraux rapportés aux dépenses totales
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Action audiovisuelle extérieure Programme n° 115 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2398,7 +2316,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 115 Action audiovisuelle extérieure 93 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2425,7 +2342,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Action audiovisuelle extérieure Programme n° 115 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p094-t236 pages=94 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2444,7 +2360,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 (*) y.c. FDC et ADP
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 115 Action audiovisuelle extérieure 95 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2480,7 +2395,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Action audiovisuelle extérieure Programme n° 115 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2494,7 +2408,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 115 Action audiovisuelle extérieure 97 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -2515,7 +2428,6 @@ Ayant pour mission de véhiculer les valeurs de la France, la chaîne a élabor�
 Radio France Internationale est chargée de contribuer à la diffusion de la culture française, par la conception et la programmation d’émissions de radio en français ou en langue étrangère destinées aux auditoires étrangers ainsi qu’aux Français résidant à l’étranger. Cette société assure une mission d’information relative à l’actualité française, francophone, européenne et internationale. La radio diffuse essentiellement de l’information, des magazines d’actualité et des programmes musicaux.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Action audiovisuelle extérieure Programme n° 115 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 #### TV5 Monde
 
@@ -2530,7 +2442,6 @@ Née d’une volonté commune franco-marocaine, Médi1 (Radio Méditerranée Int
 ACTION n° 01 : Action audiovisuelle extérieure
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 99 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2577,7 +2488,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 Commentaires techniques
 
@@ -2611,7 +2521,6 @@ Etudes réalisées pour l'Europe : France 24 et TV5 Monde souscrivent à EMS, é
 Le pourcentage de notoriété totale est obtenu en divisant le nombre de répondants qui déclarent avoir entendu parler de la marque France 24, ne serait-ce que de nom, par le nombre total de personnes interrogées. Source des données : a) Afrique francophone : 2008 à 2009  : TNS Sofres Baromètre FRANCE 24 - Leaders d’opinion. 2010  : TNS Sofres - Africascope 2010 - Base : Cadres et dirigeants. b) Europe : Source : EMS Survey / Synovate. c) Maghreb : 2008 à 2009: TNS Sofres Baromètre FRANCE 24 - Leaders d’opinion. 2010 : TNS Sofres – Maghreboscope 2010 – Base : Cadre et dirigeants. d) Egypte : Source : TNS Sofres Baromètre France 24 – Leaders d'opinion.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 101 -->
 
 <!-- tableau id=p101-t137 pages=101 -->
 - **Titre** : Indicateur de contexte 1.1.2 : Pour TV5 Monde, notoriété totale :
@@ -2665,7 +2574,6 @@ Les chiffres fournis correspondent à un nombre de visites établi par les mesur
 - TV5 Monde : E-stat, outil de Médiamétrie pour 2008 et 2009, Nedstat pour 2010.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -2692,7 +2600,6 @@ En Afrique sub-saharienne où TV5 Monde a été pendant longtemps la seule chain
 Sur des zones comme les États-Unis, l’Amérique latine ou l’Asie, si TV5 Monde dispose de peu de mesures d’audience, la progression de ses recettes d’abonnements est un baromètre de ses performances : en 2 ans, les recettes ont progressé de 165% en Asie, de 40% en Amérique latine, et de 27% aux États-Unis où le montant des abonnements collectés par TV5 Monde atteint 5,13M$ par an.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 103 -->
 
 #### NOMBRE DE VISITEURS UNIQUES DU OU DES SITES INTERNET
 
@@ -2737,7 +2644,6 @@ Cet indicateur n’a pas été retenu pour la société Audiovisuel Extérieur d
 L’indicateur de contexte des « ressources propres élargies » ci-dessus a pour objectif de prendre en compte le mode de financement spécifique de TV5 Monde qui bénéficie de financements complémentaires provenant de ses partenaires francophones. Ce ratio permet de suivre l’évolution des ressources provenant des financements belges, suisses, canadiens et québécois qui sont pris en compte en complément des ressources propres puis rapportés aux ressources totales.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### INDICATEUR 2.2 : Part de la masse salariale dans les charges d’exploitation
 
@@ -2800,7 +2706,6 @@ TV5 Monde : les chiffres 2008 et 2009 ont été corrigés (satellites nord amér
 Le total des effectifs permanents prend uniquement en compte les salariés de RFI en CDI. Source des données  : RFI. NB : Le ratio 2009 a été corrigé. Il convient  en effet de noter que le nombre d'heures qui avait été communiqué en 2009  était sous évalué (15 171 heures annuelles contre 19 452 heures en réalité)
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 105 -->
 
 #### INDICATEUR 2.4 : Frais généraux rapportés aux dépenses totales
 
@@ -2840,7 +2745,6 @@ L’augmentation de cet indicateur par rapport à 2009 s'explique par l’améli
 Les recettes propres de TV5 Monde progressent de 26% entre 2009 et 2010, et de 42% entre 2008 et 2010. Par ailleurs, la part de financement de TV5 Monde ne faisant pas appel à la contribution publique française progresse fortement : elle représente, en 2010, 29,5% des besoins de financements, contre moins de 23% en 2008. Conformément aux termes de l'entente intergouvernementale d'avril 2008, les gouvernements partenaires francophones ont poursuivi le rééquilibrage du financement des frais communs de TV5 Monde. A horizon 2012, chaque pays contribuera aux frais communs à hauteur de sa part dans le capital de la chaîne.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### PART DE LA MASSE SALARIALE DANS LES CHARGES D'EXPLOITATION
 
@@ -2875,7 +2779,6 @@ La stabilité du poids des dépenses de programmes témoigne de l’objectif de 
 Conformément à son plan stratégique, TV5 Monde poursuit l’investissement sur ses antennes : près de 65% du budget total sont consacrés aux dépenses de programmes en 2010 contre 63 % en 2009. La chaine a accru son volume d’heures diffusées avec son neuvième signal (TV5 Monde pacifique) lancé en septembre 2009, amélioré la qualité de ses signaux, avec le passage au 16/9e pour certains d’entre eux, et renforcé l’accessibilité de ses programmes grâce à une montée en puissance du sous-titrage. La chaîne a par ailleurs lancé de nouvelles émissions. NB : les chiffres fournis sont à apprécier en tenant compte du fait que 45% des programmes diffusés sont fournis gratuitement à la chaîne et ne sont donc pas valorisés dans les coûts de programmes, alors que les dépenses associées à ces programmes concernant le personnel, la gestion, l’exploitation et le sous-titrage sont à la charge de TV5 Monde.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 107 -->
 
 #### FRAIS GÉNÉRAUX RAPPORTÉS AUX DÉPENSES TOTALES
 
@@ -2892,7 +2795,6 @@ L'évolution à la baisse de ce ratio pour les deux filiales témoigne des effor
 Le ratio des frais de fonctionnement de TV5 Monde est en baisse en 2010. Les loyers sont restés stables en 2010 du fait de la stagnation de l’indice du coût à la construction. Les efforts de la chaîne pour réduire ses dépenses de fonctionnement en renégociant ses contrats de prestations portent leurs fruits.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2913,7 +2815,6 @@ Le ratio des frais de fonctionnement de TV5 Monde est en baisse en 2010. Les loy
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 109 -->
 
 <!-- tableau id=p109-t180 pages=109 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2948,7 +2849,6 @@ Le ratio des frais de fonctionnement de TV5 Monde est en baisse en 2010. Les loy
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2981,7 +2881,6 @@ En 2010, les ressources du programme 115 « Action audiovisuelle extérieure » 
 La société de l’Audiovisuel Extérieur de la France (AEF), holding de tête détenant 100% de France 24 et RFI et 49% de TV5 MONDE, a un rôle de coordination et d'animation de ses filiales. Elle comprend les grandes fonctions nécessaires au pilotage du groupe (stratégie et développement, finances, ressources humaines, juridiques, etc.) représentées chacune par un directeur, les services opérationnels restant ceux des sociétés filiales. En 2010, la holding AEF est restée une structure très légère (15 personnes). Par ailleurs, dans le cadre de la réforme de l’audiovisuel extérieur de la France, la redevance et les subventions publiques destinées au financement de l’audiovisuel extérieur sont versées dans leur totalité à la holding AEF qui les redistribue aux sociétés qui lui sont rattachées. A ce titre, des conventions de subvention ont été signées en 2010 entre la société AEF et ses filiales afin de définir les modalités de reversement des ressources publiques.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 111 -->
 
 #### 2. L'activité de France 24 en 2010 : 3 antennes diffusées 24h/24 et une poursuite de la stratégie media global
 
@@ -2994,7 +2893,6 @@ L’année 2010 a été marquée par l’accélération de la mise en œuvre de 
 - le développement du multimédia : sur les nouveaux médias, France 24 diffuse ses programmes gratuitement, en direct et en 3 langues sur iPhone et iPad. En 2010, l'application France 24 a compté plus de 150 000 téléchargements sur les terminaux iPad et près de 1,5 millions de téléchargements sur mobiles. Le site internet de France 24 rencontre un vif succès avec une moyenne mensuelle de 5,4 millions de visiteurs uniques dont 80% hors de France. Fin 2010, France 24 évalue son audience hebdomadaire à 27,9 millions de visiteurs. 3. L'activité de RFI en 2010 : la mise en place d'une nouvelle grille et la poursuite de la stratégie de media global Pour RFI, 2010 est une année de consolidation après une année 2009 marquée par le plan global de modernisation et le plan de sauvegarde de l’emploi (PSE) qui s'est traduit par 206 suppressions de postes. Le plan global de modernisation (PGM) lancé en 2009 prévoyait notamment la réorganisation des rédactions en langues étrangères avec l'abandon de certaines langues jugées non stratégiques et, a contrario, le renforcement des langues jugées prioritaires. A l'été 2010, RFI a ainsi lancé la langue swahili sur la zone Tanzanie/Kenya grâce à une rédaction spécifique basée à Dar es Salam. RFI a également consolidé ses audiences en 2010 (+3% par rapport à 2009), notamment en Afrique. En moyenne, RFI touche 31 millions d’auditeurs hebdomadaires en 2010, dont 26,4 millions en Afrique et 4,6 millions dans le reste du monde. RFI a également étendu sa couverture avec la réouverture de nouveaux émetteurs FM comme au Cameroun et au Rwanda. Sur le multimédia, 2010 est une année record pour RFI, qui a enregistré 53 millions de visites sur le site internet (+26% par rapport à 2009) avec un niveau de fréquentation historique en décembre (7,4 millions de visites) et 2,3 millions de visites sur le mobile de RFI. Par ailleurs, RFI a accompagné le développement de sa filiale Monte Carlo Doualiya (MCD). L’année 2010 a en effet été marquée par une forte remontée des audiences de MCD. En effet, MCD était confrontée depuis 2004 à une évolution négative de son audience, celle-ci ayant baissé en 2008 à 5 millions d’auditeurs hebdomadaires, soit une baisse de 5,5 millions d’auditeurs depuis 2004. En 2010, le nombre d’auditeurs hebdomadaires est de 7,6 millions (+52% par rapport à 2009). Sur le plan éditorial, une nouvelle grille plus riche et plus interactive a été mise en place le 19 janvier 2010 avec un accent particulier porté sur la matinale entre 4 heures et 8 heures du matin (heure de Paris). Une fusion du site internet de MCD avec le site de France 24 en arabe a été opérée le 15 mars 2010. Sur le plan de la diffusion, MCD a ouvert la réception FM sur l’ensemble du Liban en couvrant les 4 villes principales (Beyrouth, Saida, Tripoli et Tyr) dès le début de l’année 2010. Depuis le 15 avril 2010, MCD est aussi présent aux Emirats Arabes Unis avec un émetteur qui couvre une grande partie de cette région où MCD était absente. Le nombre d’émetteurs FM en place est passé de 14 fin 2009 à 22 fin 2010. Enfin, les synergies avec le pôle arabophone de France 24 ont été renforcées pour améliorer les deux antennes, et les négociations sur la convention collective se poursuivent.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### 4. L'activité de TV5 MONDE en 2010 : la poursuite de la mise en œuvre du plan stratégique
 
@@ -3025,7 +2923,6 @@ En 2010, la mise en œuvre du plan stratégique a permis :
 Les programmes partenaires représentent 45% de la programmation de la chaîne, les acquisitions de programmes (films, TV films, documentaires) 36% et la production propre 19%. La chaîne a lancé de nouvelles émissions emblématiques de ses valeurs (« Coup de pouce pour la planète », « le Bar de l’Europe », « Quoi de neuf doc? ») et réalisé des opérations spéciales pour marquer son engagement dans les grandes causes humanitaires (Haïti, la « magie du Handisport ») ou illustrer la Francophonie (couverture du Sommet de Montreux, les 40 ans de l’OIF, diffusion du concert « 40 ans, 40 tubes », et nombreuses opérations dans le cadre de la couverture du Cinquantenaire des Indépendances africaines). Elle a par ailleurs organisé de nombreuses délocalisations d’émissions pour aller à la rencontre de ses publics.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 113 -->
 
 ##### Une marque globale qui communique localement : s'adresser à tous et à chacun
 
@@ -3062,7 +2959,6 @@ En 2010, les ressources publiques allouées à AEF se sont élevées à 326,4 M�
 La société de l’Audiovisuel Extérieur de la France (AEF) a procédé en 2010 à une augmentation de capital de 18,5 M€, intégralement souscrite par l’État. Cette augmentation de capital a permis à AEF de recapitaliser sa filiale RFI à hauteur du même montant, afin de financer une partie du plan de modernisation et du plan de sauvegarde de l’emploi mis en œuvre par RFI en 2010 mais dont les coûts ont été comptabilisés dans les comptes 2009 de la radio. En 2010, la holding AEF est restée une structure très légère (15 personnes pour un budget annuel net limité à 5,2 M€, en baisse de 0,6 M€ par rapport à 2009). L’activité de la société holding AEF a bénéficié en 2010 d’un financement public de 5,2 M€. Cette ressource a été affectée notamment à la couverture des charges de personnel à hauteur de 3,4 M€, le solde des charges comprenant principalement des honoraires d’avocats et de conseil, des frais d’études et de communication et d’autres frais de fonctionnement.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### 2. La situation financière de France 24 en 2010 : un résultat net à l'équilibre
 
@@ -3079,7 +2975,6 @@ En 2010, le montant de la subvention publique s'est élevé à 102,5 M€. Les r
 En 2010, RFI a bénéficié d’une augmentation de capital de 18,5 M€ de sa maison mère, la société holding AEF, afin de financer une partie du plan de sauvegarde de l’emploi  dont la totalité des coûts ont été comptabilisés dans les comptes de RFI en 2009. Cette augmentation de capital a été financée intégralement par l'État. Le résultat net de RFI consolidé s’établit à 12,9 M€ au 31 décembre 2010, compte tenu d’une subvention publique exceptionnelle de 12,8 M€ au titre du financement du PSE, l’intégralité des coûts de celui-ci ayant été provisionnée dans les comptes de l’exercice 2009. Hors cette subvention, le résultat net de RFI s’élève à 0,1 M€ et traduit la volonté de RFI d’atteindre l’équilibre budgétaire après des années de déficits structurels jusqu’en 2008. Le résultat d’exploitation s’élève à 1,2 M€. Les produits d’exploitation s'élèvent à 142,6 M€ dont 145,2 M€ de ressources publiques, 5,9 M€ de ressources propres et refacturation (dont publicité 2,1 M€) et -8,5 M€ correspondant aux « autres produits d’exploitation » (le transfert des 12,8 M€ consacrés au financement du PSE enregistrés en résultat exceptionnel justifie que ce montant soit négatif). A noter par ailleurs que la subvention exceptionnelle de 1 M€ consacrée au projet immobilier n’est pas enregistrée en produits d’exploitation mais figure directement dans le résultat exceptionnel. Les charges sont maîtrisées et s’élèvent à 141,3 M€. Elles sont marquées par les conséquences du plan de sauvegarde de l’emploi (baisse des charges de personnel) et par un effort accentué pour accroître la notoriété de RFI via des campagnes de communication et le développement du référencement sur internet (achats de mots clés). Les charges d’exploitation tiennent compte de la diminution des frais de diffusion (notamment une baisse de 0,5 M€ du contrat TDF entre 2009 et 2010), d’une actualisation limitée des frais de fonctionnement, du financement des filiales (accompagnement du développement de la filiale MCD) et des projets de développement (swahili, nouveaux émetteurs…). Elles se décomposent en 35% liés à la rédaction, 16% de charges techniques, 17% de charges liées à la distribution, 12% de charges liées aux fonctions support, 10% de dépenses communes, 10% de charges liées aux filiales.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 115 -->
 
 Le coût de la masse salariale (hors coût du PSE) s’élève à 67 M€ contre 73 M€ en 2009. La diminution de 6 M€ par rapport à 2009 est due aux économies réalisées par les départs de personnel dans le cadre du plan de sauvegarde de l'emploi, compensées en partie par les augmentations inéluctables de masse salariale (glissement vieillesse technicité, accords Servat, etc.). Le résultat financier s’établit à –0,4 M€. Il prend en compte la charge liée à la part financière de la dotation aux provisions sur indemnités de départs en retraite, en partie compensée par la réalisation de produits financiers. Le résultat exceptionnel s'élève à 12,1 M€ et est lié quasi exclusivement à la subvention exceptionnelle reçue pour 12,8 M€ au titre du PSE. La subvention exceptionnelle complémentaire de 1 M€ au titre du déménagement de RFI est compensée en totalité par les charges de déménagement encourues.
 
@@ -3088,7 +2983,6 @@ Le coût de la masse salariale (hors coût du PSE) s’élève à 67 M€ contre
 Le montant de la ressource française s’élève à 72,5 M€ en 2010, soit une progression de 2,76 % par rapport à 2009. Conformément à l’Entente intergouvernementale d’avril 2008, les partenaires suisse et belge ont poursuivi leur effort de rééquilibrage des financements en frais communs, (le Québec et le Canada avaient procédé à l’intégralité du rééquilibrage dès 2009) et ont contribué au financement du plan stratégique. Globalement, les contributions des partenaires non français ont augmenté de 9% entre 2009 et 2010. Les ressources commerciales de la SA TV5 MONDE ont connu une croissance très importante entre 2009 et 2010 : +27% pour les recettes publicitaires et +49% pour les ressources liées à la distribution. Le budget 2010 consolidé de TV5 MONDE, qui s’élevait à 102,7 M€, incluant un montant de 6,8 M€ au titre des mesures nouvelles liées au plan stratégique, a été exécuté à l’équilibre, à hauteur de 105,4 M€, dégageant un résultat positif de 0,1 M€. Le résultat de la SA TV5 MONDE est également légèrement positif (+46 K€). Les principales dépenses de TV5 MONDE en 2010 ont porté sur l’antenne et les programmes (multimédia inclus) pour 57,9% avec, notamment, une progression du sous-titrage de 34%. Les frais techniques représentent 26,3% des dépenses courantes, les frais liés au réseau commercial et à la distribution 10,4%, et enfin les frais de structure 5,4%. Le résultat d’exploitation de la SA TV5 MONDE (structurellement déficitaire du fait de la comptabilisation des amortissements en charges d’exploitation alors que les reprises de subvention d’investissement sont comptabilisées en produits exceptionnels) est en amélioration par rapport à l’exercice précédent (0,08 M€ en 2010 contre -0,3 M€ en 2009). Le compte de résultat présente un montant stable au titre des traitements et salaires, alors que les charges d’exploitation progressent de 2,9%. Le résultat financier reste positif mais s’est, en revanche, dégradé (+ 59 K€ contre + 255 K€ en 2009), en raison de la baisse des taux des placements et des différences de change sur les dépenses en devises. Le résultat exceptionnel positif de 157 K€, essentiellement lié aux reprises de subventions d’investissement, est relativement stable. Les comptes 2010 de la SA TV5 MONDE sont arrêtés avec un résultat net positif de 46 K€.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p116-t118 pages=116 -->
 | produits / (charges) › Montants en millions d'euros | AEF | Comptes prévisionnels 2010 (hors coût projet immobilier) › France 24 | Comptes prévisionnels 2010 (hors coût projet immobilier) › RFI Conso | Comptes prévisionnels 2010 (hors coût projet immobilier) › Total (hors TV5) | Comptes prévisionnels 2010 (hors coût projet immobilier) › TV5 MONDE | Total consolidé |

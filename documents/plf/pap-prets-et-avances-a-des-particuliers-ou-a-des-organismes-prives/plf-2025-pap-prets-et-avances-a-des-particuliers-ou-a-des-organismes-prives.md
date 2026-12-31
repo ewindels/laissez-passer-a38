@@ -131,7 +131,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Prêts et avances à des particuliers ou à des organismes privés
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -188,14 +187,12 @@ La deuxième section correspond :
 - aux « Prêts pour le développement économique et social », (ligne de recette n° 06 et programme n° 862 qui retracent le versement et le remboursement de prêts consentis aux entreprises rencontrant des difficultés ponctuelles de financement) ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 - aux « Prêts octroyés dans le cadre des programmes des investissements d’avenir » (programme n° 876) ;
 
 - aux « Prêts en soutien à la filière nickel en Nouvelle Calédonie » (programme n° 878). La troisième section comporte une unique action : « Prêts à la société concessionnaire de la liaison express entre Paris et l’aéroport Paris-Charles de Gaulle » (programme n° 869). La quatrième section comporte une unique action : « Avances remboursables et prêts bonifiés aux entreprises touchées par la crise du Covid-19 » (programme n° 877) qui retrace en dépenses et en recettes les versements et les remboursements des avances remboursables et des prêts bonifiés destinés à soutenir la liquidité des petites et moyennes entreprises.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique de la mission
 
@@ -208,7 +205,6 @@ Elle retrace par ailleurs des prêts accordés en soutien à la filière nickel 
 Enfin, la mission retrace les avances remboursables et des prêts bonifiés destinés à soutenir la liquidité des petites et moyennes entreprises touchées par la crise de la Covid-19.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -255,7 +251,6 @@ Enfin, la mission retrace les avances remboursables et des prêts bonifiés dest
 (+ : excédent ; - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -279,7 +274,6 @@ Enfin, la mission retrace les avances remboursables et des prêts bonifiés dest
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -309,7 +303,6 @@ Enfin, la mission retrace les avances remboursables et des prêts bonifiés dest
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -351,7 +344,6 @@ Enfin, la mission retrace les avances remboursables et des prêts bonifiés dest
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
@@ -381,7 +373,6 @@ Enfin, la mission retrace les avances remboursables et des prêts bonifiés dest
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -394,7 +385,6 @@ Responsable du programme n° 861 : Prêts et avances pour le logement des agents
 Afin de faciliter la prise de fonctions des agents de l’État servant à l’étranger, un dispositif d’avances a été créé par l’article 65 de la loi de finances initiale pour 1979, facilitant les démarches relatives à la location d’un logement à proximité du poste d’affectation, dans les pays où les bailleurs privés locaux demandent des montants pouvant aller jusqu’à deux ans de loyer, lors de la prise à bail. Le programme « Prêts et avances pour le logement des agents de l’État » porte les crédits permettant le financement de ces avances.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -438,7 +428,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p020-t152 pages=20 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -454,7 +443,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 ## Justification au premier euro
 
@@ -470,7 +458,6 @@ Afin de faciliter la prise de fonctions des agents de l’État servant à l’�
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -508,7 +495,6 @@ Totaux 50 000 0 0 0
 Les dépenses du programme 861 sont mises en œuvre en AE=CP.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ### Justification par action
 
@@ -536,7 +522,6 @@ Chaque avance porte intérêt au taux de 1 % et est remboursable par mensualité
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -561,7 +546,6 @@ Il est rappelé que les dispositifs mis en place dans le contexte de crise écon
 ##### INDICATEUR 1.2 : Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -602,7 +586,6 @@ L’effet de levier est apprécié hors prêts participatifs pour le développem
 Source des données : CODEFI et CIRI (suivi des prêts pour le développement économique et social).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -646,7 +629,6 @@ Source des données : CODEFI et CIRI (suivi des prêts pour le développement é
 Pour 2025 et pour les années suivantes (comme pour 2023 et 2024), la cible est fixée à 50 % afin de tenir compte des données historiques, du contexte macroéconomique et du contexte particulier dans lequel les prêts du FDES sont mobilisés, à savoir celui d’entreprises en difficultés ou en phase de retournement.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 Il convient de noter que cet indicateur mesure la réalisation d’incidents de paiement, lesquels n’obèrent pas définitivement la possibilité d’un recouvrement. Il peut s’agir en effet d’un non-respect du calendrier initial agréé par l’État, lequel peut être régularisé ou donner lieu à la négociation d’un nouvel échéancier permettant d’assurer le remboursement de la dette.
 
@@ -655,7 +637,6 @@ Il convient de noter que cet indicateur mesure la réalisation d’incidents de 
 En cohérence avec le sous-indicateur 1, la cible est fixée à 50 % pour les exercices 2025 et suivants (comme pour 2024), étant rappelé que cela ne préjuge pas définitivement de la possibilité d’un recouvrement.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -699,7 +680,6 @@ En cohérence avec le sous-indicateur 1, la cible est fixée à 50 % pour les ex
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 <!-- tableau id=p031-t152 pages=31 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -715,7 +695,6 @@ En cohérence avec le sous-indicateur 1, la cible est fixée à 50 % pour les ex
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -731,7 +710,6 @@ En cohérence avec le sous-indicateur 1, la cible est fixée à 50 % pour les ex
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 ### Dépenses pluriannuelles
 
@@ -769,7 +747,6 @@ Totaux 25 000 000 0 0 0
 Les prêts du FDES sont soumis au décret n° 60-703 du 15 juillet 1960 portant organisation du compte spécial « Prêts du fonds de développement économique et social ». Ils peuvent se composer de plusieurs tranches dont le paiement peut être prévu sur plusieurs années. Ce paiement peut être conditionné à la réalisation d’événements en fonction du plan de restructuration envisagé. Le versement de l’intégralité du montant peut être suspendu si l’entreprise a trouvé une solution à ses difficultés (cession d’actifs, nouveaux actionnaires…) ou si elle est entrée en procédure collective. Ainsi, certaines tranches ne sont pas encore tirées par les entreprises alors qu’elles ont été engagées.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 ### Justification par action
 
@@ -799,7 +776,6 @@ Entre 2020 et 2022, le cadre d’intervention a évolué avec un assouplissement
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -812,7 +788,6 @@ Responsable du programme n° 878 : Soutien à la filière nickel en Nouvelle Cal
 Le programme 878 contribue à soutenir les activités de la filière nickel en Nouvelle-Calédonie. Dans ce cadre, deux prêts ont été accordés en 2021 (200 M€) et en 2022 (220 M€) à l’entreprise VALE Nouvelle Calédonie SAS (aujourd’hui dénommée PRONY RESOURCES NEW CALEDONIA). Aucun prêt n’est prévu pour 2025.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -851,7 +826,6 @@ Le programme 878 contribue à soutenir les activités de la filière nickel en N
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p040-t152 pages=40 -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -863,7 +837,6 @@ Le programme 878 contribue à soutenir les activités de la filière nickel en N
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 ## Justification au premier euro
 
@@ -879,7 +852,6 @@ Le programme 878 contribue à soutenir les activités de la filière nickel en N
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -909,7 +881,6 @@ Le programme 878 contribue à soutenir les activités de la filière nickel en N
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 ### Justification par action
 
@@ -930,7 +901,6 @@ Il n’est pas prévu de dépenses ni de remboursements sur ce programme pour 20
 ##### MINISTRE CONCERNE : MICHEL BARNIER, PREMIER MINISTRE, CHARGE DE LA PLANIFICATION ECOLOGIQUE ET ENERGETIQUE
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -957,7 +927,6 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 - le soutien à l’innovation et à la compétitivité des filières situées en aval, ainsi que la sécurisation de leur approvisionnement en composants.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -999,7 +968,6 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p048-t152 pages=48 -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -1012,7 +980,6 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 ## Justification au premier euro
 
@@ -1028,7 +995,6 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1064,7 +1030,6 @@ Le soutien public à ce plan entraînera de nombreux effets positifs pour les é
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 ### Justification par action
 
@@ -1085,7 +1050,6 @@ Ce prêt d’un montant de 200 M€ ouvert en loi de finances pour 2020 a pour b
 ##### MINISTRE CONCERNEE : CATHERINE VAUTRIN, MINISTRE DU PARTENARIAT AVEC LES TERRITOIRES ET DE LA DECENTRALISATION
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1114,7 +1078,6 @@ En période d’exploitation, le service de la dette sera assuré grâce aux rec
 - les versements de l’exploitant du service ferroviaire, en contrepartie de l’utilisation de la section de l’infrastructure comprise entre Mitry-Mory et l’aéroport dont le concessionnaire est gestionnaire d’infrastructure, l’exploitant tirant lui-même ses recettes de la vente des titres de transport auprès du public ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 55 -->
 
 - les versements de SNCF Réseau et SNCF Gares & Connexions, rétrocédant au concessionnaire une partie du produit des péages perçus auprès de l’exploitant au titre de l’utilisation des voies et espaces utilisés par l’exploitant et financés par le projet ;
 
@@ -1123,7 +1086,6 @@ En période d’exploitation, le service de la dette sera assuré grâce aux rec
 À terme, les recettes du concessionnaire permettront de rembourser le prêt consenti par l’État. Les remboursements s’inscriront en recettes du compte de concours financiers, selon un échéancier défini lors de la signature de la convention de prêt. Le remboursement de ce prêt, sur une durée de 40 ans, assurera la neutralité financière de ce projet pour les finances de l’État. Par ailleurs, le paiement des intérêts constituera une recette non fiscale du budget général. La réalisation du projet a été impactée, en 2020, par la crise sanitaire et l’annulation partielle de l’autorisation environnementale du projet par le tribunal administratif de Montreuil le 9 novembre. L’annulation partielle de cette autorisation, dont la légalité a par la suite été confirmée par la Cour administrative d’appel de Paris le 18 avril 2022, a entraîné une suspension des travaux de plus de quatre mois dont le retard n’a pas pu être rattrapé. Compte tenu de l’imbrication des calendriers de réalisation des projets ferroviaires sur l’axe Nord, un scénario de reprogrammation reposant sur un report de la mise en service commerciale du projet CDG Express début 2027, au lieu de décembre 2025, a été retenu en novembre 2021. Les conséquences techniques, financières et juridiques de ce nouveau report sur le contrat de concession nécessitent la conclusion d’un deuxième avenant au contrat qui devrait être signé à la fin de l’année 2024. Cet avenant prévoit notamment une augmentation des investissements du concessionnaire de l’ordre de 300 M€ ; en tenant compte du décalage de la perception des recettes et du coût de financement induit, le coût total de l’avenant est de l’ordre de 500 M€. Ce surcoût sera financé par une augmentation de l’ordre de 500 M€ du prêt de l’État. Ce besoin de financement du programme sera couvert, à la fin de l’année 2024, par les 200 M€ d’AE ouvertes en 2023 et reportées en 2024 qui compléteront les 300 M€ d’AE ouvertes en LFI 2024.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1167,7 +1129,6 @@ En période d’exploitation, le service de la dette sera assuré grâce aux rec
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 57 -->
 
 <!-- tableau id=p057-t152 pages=57 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -1183,7 +1144,6 @@ En période d’exploitation, le service de la dette sera assuré grâce aux rec
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1199,7 +1159,6 @@ En période d’exploitation, le service de la dette sera assuré grâce aux rec
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 59 -->
 
 ### Dépenses pluriannuelles
 
@@ -1235,7 +1194,6 @@ Totaux 225 500 000 150 728 119 96 268 973 0
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -1263,7 +1221,6 @@ Il est prévu pour l’année 2025 une dépense de 225,5 M€ de CP pour le prog
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1302,7 +1259,6 @@ Le décret n° 2022-1601 du 21 décembre 2022 d’application du dispositif de p
 ##### INDICATEUR 1.2 : Taux de recouvrement
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 63 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1339,7 +1295,6 @@ Le taux de défaillance prévu pour 2025 s’établit à 40 % du fait de l’aug
 Ainsi, 88 dossiers sont déjà entrés en procédure collective, 70 d’entre eux ont fait l’objet d’une liquidation judiciaire.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -1366,7 +1321,6 @@ Mode de calcul : Montant annuel des sommes dues et échues impayées / Total du 
 En 2023, le taux de recouvrement a été de 41 %. Les aides octroyées bénéficient le plus souvent d’un différé de remboursement du capital de 1 à 3 ans, de sorte qu’une partie des entreprises bénéficiaires ne rembourse encore trimestriellement que des intérêts. Il est attendu que cet indicateur poursuive sa baisse en 2024 voire 2025, et ce, en raison du maintien du contexte inflationniste (taux et matières premières) et de la concurrence internationale se traduisant par la hausse des défaillances d’entreprises et de leurs difficultés pour rembourser les sommes dues.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 65 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1405,7 +1359,6 @@ En 2023, le taux de recouvrement a été de 41 %. Les aides octroyées bénéfic
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p066-t152 pages=66 -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -1417,7 +1370,6 @@ En 2023, le taux de recouvrement a été de 41 %. Les aides octroyées bénéfic
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 67 -->
 
 ## Justification au premier euro
 
@@ -1433,7 +1385,6 @@ En 2023, le taux de recouvrement a été de 41 %. Les aides octroyées bénéfic
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1463,7 +1414,6 @@ En 2023, le taux de recouvrement a été de 41 %. Les aides octroyées bénéfic
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 69 -->
 
 ### Justification par action
 

@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: Année 2017. – No 56 [3] A.N. (C.R.) ISSN 0242-6765 Vendredi 27 octobre 2017 -->
 
 # ASSEMBLÉE NATIONALE
 
@@ -37,7 +36,6 @@ errata: []
 http://www.assemblee-nationale.fr
 
 <!-- p. 2 -->
-<!-- entete-page: 3914 ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 -->
 
 # SOMMAIRE
 
@@ -172,7 +170,6 @@ Amendements nos 68 rectifié, 1077 rectifié, 633 rectifié
 \2. Ordre du jour de la prochaine séance (p. 3946)
 
 <!-- p. 3 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 3915 -->
 
 # COMPTE RENDU INTÉGRAL
 
@@ -241,7 +238,6 @@ M. Olivier Véran, rapporteur général. Avis favorable.
 M. le président. La parole est à M. le rapporteur général, pour soutenir l’amendement no 119 rectifié.
 
 <!-- p. 4 -->
-<!-- entete-page: 3916 ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 -->
 
 M. Olivier Véran, rapporteur général. Cet amendement, adopté en commission, a pour objet de permettre au personnel des caisses héritières du RSI de signer les actes nécessaires à l’exercice de leurs missions exercées pour le compte du régime général, pendant la période transitoire de deux ans.
 
@@ -304,7 +300,6 @@ M. le président. La parole est à M. Jean-Hugues Ratenon.
 M. Jean-Hugues Ratenon. Madame la ministre, vous soulevez le problème de l’inégalité de traitement, mais, dans le département de La Réunion dont je suis l’élu, par exemple, plus de 50 % des entreprises sont aujourd’hui endettées auprès du RSI, car ce régime est inadapté à la situation locale. Le tissu économique réunionnais est composé essentiellement d’indépendants et de très petites entreprises. Avec l’alignement du RSI sur le régime général de la Sécurité sociale, si toutes les dettes doivent être payées, les entreprises risquent de traverser une crise sans précédent dans les départements et les territoires d’outre-mer. Je souhaite que cette demande soit étudiée de façon appro­ fondie, car la situation des outre-mer est loin d’être identique à celle de l’Hexagone, et nous sommes véritablement en grande difficulté. La France insoumise votera cet amende­ ment, qui dépasse les clivages politiques. (Applaudissements sur les bancs du groupe FI.)
 
 <!-- p. 5 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 3917 -->
 
 (L’amendement no 1218 n’est pas adopté.)
 
@@ -363,7 +358,6 @@ M. le président. Quel est l’avis de la commission ?
 M. Olivier Véran, rapporteur général. Nous avons en effet débattu en commission des conditions de reprise des salariés du RSI dans le régime général. Des engagements forts oraux et écrits ont été pris par les ministres concernés. Cet amende­ ment, qui prévoit de limiter les capacités de transfert au département de la circonscription, peut poser des problèmes d’ordre pratique. Imaginons un centre du régime général situé à cinq kilomètres d’une caisse du RSI mais dans le département voisin : la contrainte géographique prévue dans l’amendement nuirait à la reprise des salariés.
 
 <!-- p. 6 -->
-<!-- entete-page: 3918 ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 -->
 
 Même si j’ai bien compris que vous n’avez pas été rassuré par les propos que les ministres ont tenus en commission, j’émets un avis défavorable sur cet amendement.
 
@@ -424,7 +418,6 @@ M. le président. La parole est à Mme la ministre.
 Mme Agnès Buzyn, ministre. Le conseil sera chargé de la gestion de la retraite complémentaire et des commissions d’action sociale – CAS. Concernant la question d’ordre géographique, à ma connaissance, seuls deux sites du RSI n’ont pas de CPAM dans un rayon très proche. Ce problème concerne donc très peu de salariés sur les 6 000 du RSI. Nous devrons traiter leur cas de manière spécifique.
 
 <!-- p. 7 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 3919 -->
 
 (L’amendement no 1214 est adopté.)
 
@@ -501,7 +494,6 @@ M. Jean-Luc Reitzer. Vous siégiez sur les mêmes bancs, à l’époque !
 M. Christian Hutin. Le rapport que nous demandons ici porte sur un objet dangereux, un objet qui présente à nos yeux un risque. Et l’ensemble des amendements que vous avez déposés montrent que vous en êtes conscient, monsieur le rapporteur général. D’une certaine manière, et je peux le comprendre, on essaie de régler les problèmes le mieux possible en fonction de l’urgence de la situation. Tous les députés ici présents ont dû intervenir auprès des CARSAT ou du RSI individuellement pour nombre de nos conci­ toyens, et pour des situations dramatiques.
 
 <!-- p. 8 -->
-<!-- entete-page: 3920 ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 -->
 
 M. Jean-Luc Reitzer. Absolument !
 
@@ -574,7 +566,6 @@ La parole est à M. Thibault Bazin, pour soutenir l’amen­ dement no 90.
 M. Thibault Bazin. Madame la ministre, M. Brun, de très nombreux collègues et moi-même vous faisons une proposi­ tion concrète, qui n’a rien à voir avec l’aide à l’installation, pour lutter contre la désertification médicale : que les médecins exerçant au-delà de l’âge légal de départ en retraite bénéficient d’un abaissement de charges sociales.
 
 <!-- p. 9 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 3921 -->
 
 Cet amendement vise ainsi à renforcer le bénéfice du cumul emploi-retraite pour les territoires sous-dotés qui en ont le plus besoin. Cela permettrait d’agir à court terme et, « en même temps », de vous laisser déployer les mesures attendues.
 
@@ -637,7 +628,6 @@ M. Olivier Véran, rapporteur général. Monsieur le député, tel que vous le p
 La commission a néanmoins émis un avis défavorable sur cet amendement, car l’affaire est moins simple qu’il n’y paraît. Dans un rapport rendu public en juillet 2016, l’inspection générale des affaires sociales, l’IGAS, émet plusieurs propositions, dont l’une, la dixième, s’intitule : « Écarter le scénario d’une mise en œuvre de l’auto-liquida­ tion, même sous forme expérimentale. »
 
 <!-- p. 10 -->
-<!-- entete-page: 3922 ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 -->
 
 Trois raisons sont avancées. Tout d’abord, l’auto-liquida­ tion présente un intérêt limité par rapport au nouveau dispo­ sitif « 3 en 1 » instauré depuis 2015.
 
@@ -704,7 +694,6 @@ M. le président. La parole est à M. Thibault Bazin.
 M. Thibault Bazin. Je vais vous faire confiance et retirer cet amendement.
 
 <!-- p. 11 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 3923 -->
 
 M. Jean-Luc Reitzer. Quelle grandeur d’âme !
 
@@ -765,7 +754,6 @@ Mme Agnès Buzyn, ministre. Défavorable.
 M. le président. La parole est à Mme Marie-Noëlle Battistel, pour soutenir l’amendement no 41 rectifié.
 
 <!-- p. 12 -->
-<!-- entete-page: 3924 ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 -->
 
 Mme Marie-Noëlle Battistel. Monsieur le rapporteur, je me permets d’insister, car la réponse que vous avez donnée à propos du micro-social ne correspond pas du tout à cette situation, compte tenu des frais professionnels très impor­ tants supportés dans le cas de figure que j’ai évoqué. Le dispositif en vigueur n’est donc pas du tout adapté à la situation et votre réponse n’est pas satisfaisante.
 
@@ -820,7 +808,6 @@ M. le président. Pour la clarté des débats, pouvez-vous préciser le numéro 
 M. Joël Aviragnet. Il s’agit de l’amendement no 1223.
 
 <!-- p. 13 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 3925 -->
 
 M. le président. Cet amendement sera examiné après l’article 44. J’espère que nous parviendrons à l’examiner au cours de la présente séance.
 
@@ -881,7 +868,6 @@ Il s’agit d’une véritable inquiétude : les indépendants veulent une réfo
 M. le président. La parole est à M. Thibault Bazin, pour soutenir l’amendement no 590.
 
 <!-- p. 14 -->
-<!-- entete-page: 3926 ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 -->
 
 M. Thibault Bazin. Cet amendement propose de mener une étude – encore un rapport ! – sur l’indemnisation des naufragés du RSI, qui en ont subi les dysfonctionnements. La suppression du RSI prévue par le PLFSS pour 2018 ne résoudrait en rien les dysfonctionnements du passé, dont les victimes doivent être décemment indemnisées ; nous devons tous y être attentifs.
 
@@ -940,7 +926,6 @@ M. le président. La parole est à M. Jean-Luc Reitzer.
 M. Jean-Luc Reitzer. L’article 12 vise en effet à augmenter par paliers le prix du paquet de cigarettes pour qu’il atteigne le 1er novembre 2020 la somme symbolique de dix euros.
 
 <!-- p. 15 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 3927 -->
 
 Si cette disposition peut paraître louable du point de vue d’une lutte contre le tabagisme que personne ne remet en cause, elle semble néanmoins, madame, par sa rapidité et par sa brutalité, faire peu de cas d’acteurs économiques impor­ tants pour le monde rural – je veux bien sûr moi aussi parler des buralistes.
 
@@ -987,7 +972,6 @@ L’autre problème touche ceux qui vendent ces paquets de cigarettes, parmi bie
 M. le président. La parole est à Mme Caroline Fiat.
 
 <!-- p. 16 -->
-<!-- entete-page: 3928 ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 -->
 
 Mme Caroline Fiat. Cet article visant à inciter les fumeurs à arrêter de fumer est insuffisant. En effet, plusieurs études prouvent que les augmentations progressives du prix du paquet de cigarettes n’ont qu’un impact minime sur la consommation de tabac. En outre, ce sont encore une fois les plus pauvres qui vont en faire les frais, car ce n’est pas chose simple que d’arrêter de fumer.
 
@@ -1040,7 +1024,6 @@ M. le président. La parole est à Mme Marie Tamarelle-Verhaeghe.
 Mme Marie Tamarelle-Verhaeghe. Avec 78 000 morts par an, 200 décès par jour, le tabac est un meurtrier effroyable ; le coût estimé du tabac en tant qu’impôt indirect s’élève à 1 846 euros par Français ; il fait peser chaque année 15 milliards d’euros sur les finances publiques.
 
 <!-- p. 17 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 3929 -->
 
 La lutte contre le tabagisme se doit d’être implacable et c’est ce à quoi concourt cette politique de hausse des prix, laquelle doit être importante pour être efficace. Une augmen­ tation des prix particulièrement nette en 2003 et 2004 a fait chuter la vente des cigarettes de 14 % et 20 %. Un accrois­ sement de 10 % du prix entraîne une diminution de la consommation de 4 %.
 
@@ -1085,7 +1068,6 @@ Le tabac est aussi un marqueur d’inégalités sociales, puisque 50 % des deman
 Pour autant, le tabagisme n’est pas une fatalité. Des pays européens, dont le Royaume-Uni, par exemple, ont montré qu’ils pouvaient obtenir une réduction forte, drastique, de la consommation de tabac grâce à des mesures volontaristes. Voilà ce qu’il faut : un arsenal de mesures et du volontarisme, du courage politique.
 
 <!-- p. 18 -->
-<!-- entete-page: 3930 ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 -->
 
 Au moment où nous parlons de dépassement des clivages, s’il est un sujet qui devrait tous nous rassembler, c’est bien celui-là, celui de la santé publique, de la lutte contre le tabagisme. C’est d’ailleurs le courage politique de Jacques Chirac qui a permis d’interdire la consommation de tabac dans les lieux publics, c’est le courage politique de Marisol Touraine qui a permis que le paquet neutre soit mis en place et c’est aussi le courage politique dont vous faites preuve avec le Président de la République, madame la ministre, qui permettra de parvenir à une très forte hausse du prix du tabac. Si, dans notre arsenal, une mesure peut avoir un peu plus d’effets que les autres, c’est bien celle de la fiscalité, à condition que celle-ci augmente fortement et très rapide­ ment, comme en dispose ce texte.
 
@@ -1134,7 +1116,6 @@ Depuis dix ans, le tabac est un peu le monstre du Loch Ness qui donne lieu à de
 Le problème, c’est que, à travers les taxes qu’il prélève, l’État est le premier commerçant de tabac. Et cette hypocrisie, qui ne date pas d’hier, est totale. Nous allons parler du tabac pendant deux heures ! Sur l’article concernant le RSI, on a compté dix fois moins d’orateurs inscrits que sur celui-ci !
 
 <!-- p. 19 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 3931 -->
 
 Je vous soutiens pleinement : mettez le prix du paquet à 50 ou 60 euros. Si je peux arrêter de fumer, je mets des patchs, je les retire lorsque la majorité m’énerve et je fume à nouveau (Sourires) – et je ne demande jamais leur remboursement à la Sécurité sociale. J’essaie donc de faire des efforts.
 
@@ -1179,7 +1160,6 @@ J’entends certains collègues regretter la hausse du prix du tabac, mais il fa
 Le deuxième sujet, c’est celui des buralistes. Madame la ministre, la question de l’équilibre de ces bars tabac est une vraie question, même si elle dépasse sans doute les attribu­ tions de votre ministère. Ces établissements, dans un certain nombre de communes, sont le dernier lieu de commerce, à la fois bar, tabac, maison de la presse, voire multiservices – et leur équilibre économique tient beaucoup à la taxe sur les tabacs. Puisque nous allons augmenter ces taxes, il faudrait que le Gouvernement s’interroge sur l’éventuelle évolution de la répartition entre ce qui revient à l’État et ce qui revient au buraliste. Par ailleurs, je pense qu’il faudrait que nous ayons avec les buralistes une réflexion plus profonde sur la façon dont ils pourront équilibrer leur activité, grâce à d’autres ressources, comme la taxe sur les jeux, par exemple. Il importe en effet que ces établissements, qui sont un élément structurant dans de nombreux territoires, puissent être maintenus.
 
 <!-- p. 20 -->
-<!-- entete-page: 3932 ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 -->
 
 M. le président. Merci de conclure, cher collègue.
 
@@ -1228,7 +1208,6 @@ Mme Agnès Buzyn, ministre. On peut le faire : les buralistes en sont d’accord
 Certains me disent que la France n’est pas une île : ce sont ceux qui, soutenant le gouvernement Chirac en 2003, avaient autorisé l’augmentation du prix du tabac de 28 %, grâce au premier plan cancer, ce qui avait abouti à une réduction de 20 % du tabagisme. Il y a un lien absolu entre l’augmenta­ tion du prix et la réduction du tabagisme. À cette époque-là, cette augmentation du prix ne vous avait pas choqués et vous n’aviez pas peur de la fraude transfrontalière. (Applaudisse­ ments sur les bancs du groupe REM.)
 
 <!-- p. 21 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 3933 -->
 
 M. Patrick Hetzel. Cela va encourager le marché parallèle !
 
@@ -1261,7 +1240,6 @@ Mme Jeanine Dubié. Madame la ministre, le tabagisme est bien un fléau. C’est
 Le vrai sujet est là : nous avons autour de nous des pays qui vendent des cigarettes qui sont quasiment moitié moins chères. Depuis mon département des Hautes-Pyrénées, si vous allez en Espagne ou en Andorre, vous trouverez des cigarettes moitié moins chères. Cela signifie que la consom­ mation hors réseau va augmenter, que ce soit par le biais d’achats sur internet, de la contrebande ou de réseaux illicites. Madame la ministre, pouvez-vous nous donner des éléments précis sur votre plan pour lutter contre les ventes illicites ? Par ailleurs, où en sommes-nous de la ratification du protocole européen de l’OMS pour éliminer le commerce illicite dans l’Union européenne ?
 
 <!-- p. 22 -->
-<!-- entete-page: 3934 ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 -->
 
 M. le président. La parole est à M. Patrick Hetzel, pour soutenir l’amendement no 102.
 
@@ -1296,7 +1274,6 @@ Par ailleurs, augmenter le prix du tabac pénalise les catégo­ ries sociales d
 Cela aggrave donc doublement les inégalités sociales, en pénalisant le pouvoir d’achat et la santé des plus démunis. Pour lutter efficacement contre le tabagisme, davantage de moyens devraient être consacrés à la prévention, en particu­ lier auprès des jeunes, afin d’obtenir une réelle baisse de la consommation du tabac. Il est également nécessaire de promouvoir l’éducation pour la santé. Cet amendement propose donc la suppression de la hausse du prix du tabac, laquelle aurait pour conséquence première d’aggraver les inégalités sociales. Vous savez que je suis également médecin, madame la ministre…
 
 <!-- p. 23 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 3935 -->
 
 M. le président. La parole est à Mme Béatrice Descamps, pour soutenir l’amendement no 1033.
 
@@ -1325,7 +1302,6 @@ Mme Caroline Fiat. Nous avions proposé dans un autre amendement de reconnaître
 Selon l’OMS, une baisse de la consommation n’est vérita­ blement observée que lors d’augmentations des prix brutales et significatives, dès lors qu’il y a une rupture ne permettant pas une adaptation immédiate des budgets, et renforçant l’incitation, voire la motivation des personnes souhaitant arrêter. Notre idée était de rembourser à 100 % toutes les solutions existantes – substituts nicotiniques, hypnose, réfle­ xologie… – pour que tout le monde puisse arrêter de fumer très facilement. Il faut laisser aux gens six mois pour arrêter de fumer ; en parallèle, il faut passer le paquet à 20 euros dans toute l’Europe – et tant pis si les industriels du tabac sont vexés et en colère. Mme la ministre a raison de souligner qu’à un moment donné, il faut choisir entre faire plaisir aux industriels et en finir avec le tabagisme !
 
 <!-- p. 24 -->
-<!-- entete-page: 3936 ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 -->
 
 M. le président. Quel est l’avis de la commission ?
 
@@ -1388,7 +1364,6 @@ Mme Agnès Buzyn, ministre. Lors des rencontres entre les buralistes et Gérald 
 M. le président. La parole est à M. Thibault Bazin, pour soutenir l’amendement no 410.
 
 <!-- p. 25 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 3937 -->
 
 M. Thibault Bazin. Vous vous demanderez peut-être en quoi cet amendement diffère du précédent, mais il faut savoir être imaginatif au cas où vous auriez changé d’avis ! (Sourires.) Ce nouvel amendement propose une nouvelle écriture. Je pourrais en appeler à la sagesse de notre collègue Marc Fesneau et à son témoignage quant à la néces­ sité d’être accompagné, mais je voudrais plutôt revenir sur la stratégie que vous avez déployée, madame la ministre. Nous sommes d’accord sur les objectifs de santé publique – moi-même, je n’ai pas envie que mes filles se mettent à fumer ! – mais vous faites totalement abstraction du marché parallèle. Or ce problème va s’amplifier avec la hausse du prix. On ne prévoit ni mesures concrètes ni délais certains ; l’horizon européen semble aujourd’hui mystérieux. C’est pourquoi nous vous proposons à nouveau cet amendement, en espérant que vous puissiez nous rassurer sur les objectifs que vous vous êtes fixés et les garanties que vous avez obtenues de la part de vos homologues européens.
 
@@ -1433,7 +1408,6 @@ M. Joël Aviragnet. Je voudrais vous faire remarquer, madame la ministre, qu’i
 (L’amendement no 410 n’est pas adopté.)
 
 <!-- p. 26 -->
-<!-- entete-page: 3938 ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 -->
 
 M. le président. La parole est à M. le rapporteur général, pour soutenir l’amendement no 122.
 
@@ -1502,7 +1476,6 @@ M. Jean-Paul Dufrègne. Ça s’arrose !
 Mme Caroline Fiat. J’en reviens à l’article. Cette mesure va dans le bon sens : face aux enjeux climatiques et de pollution, il convient de valoriser les bons comportements et de sanctionner les mauvais par des mesures telles que la taxe sur les véhicules polluants. Mais nous ne sommes pas complètement dupes : vos explications sur cet article sont décevantes.
 
 <!-- p. 27 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 3939 -->
 
 Vous dites encourager l’achat de véhicules électriques ou hybrides. Vous profitez ainsi de la méconnaissance des gens sur le sujet, en leur faisant croire que ces véhicules représen­ tent une solution. Les études sur le sujet montrent au contraire que ces voitures dites écologiques sont loin d’être une panacée : elles comprennent des matériaux issus des « terres rares », non durables et dont l’extraction est très polluante. Elles utilisent en outre de l’électricité produite par des centrales nucléaires, et leurs coûts de construction et de démantèlement sont très élevés. Ce culte de la voiture dans lequel vous persistez satisfait les attentes des compagnies automobiles, des publicitaires et des industries du BTP, mais porte atteinte à notre santé, à notre environnement, et aux générations futures.
 
@@ -1555,7 +1528,6 @@ M. le président. Quel est l’avis du Gouvernement ?
 Mme Agnès Buzyn, ministre. J’ajouterai, en grande spécia­ liste des voitures, que les redevables pourraient ainsi bénéfi­ cier de l’avantage fiscal lié au superéthanol sans que l’administration n’ait aucune garantie que le conducteur utilise effectivement ce type de carburant. En outre, les voitures qui fonctionnent au superéthanol bénéficient déjà d’autres avantages fiscaux en matière de taxe sur les certificats d’immatriculation ou par rapport au malus pour les véhicules d’occasion. L’avis est défavorable.
 
 <!-- p. 28 -->
-<!-- entete-page: 3940 ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 -->
 
 (Les amendements identiques nos 81 et 874 ne sont pas adoptés.)
 
@@ -1616,7 +1588,6 @@ M. le président. La parole est à M. Dominique Da Silva, pour soutenir l’amen
 M. Dominique Da Silva. S’agissant de la taxe sur les véhicules de société, derrière le mot « société », il y a plusieurs millions d’entrepreneurs employant moins de dix salariés. Ils sont comme nous nombreux à utiliser un véhicule de tourisme pour se déplacer dans le cadre de leurs besoins de représentation. Comme nous, pour le bien du pays, ils créent chaque jour de la valeur ; c’est la richesse de la France. Rien, chers collègues, ne justifie que nous ne soyons pas, nous aussi, assujettis à la TVS – qu’il conviendrait, je l’ai expliqué, de rebaptiser TVP. Mais j’ai bien compris la logique du rapporteur, et je pense qu’il y a de la bonne foi dans la volonté de répondre ainsi à l’enjeu écologique. Je préfère donc, même si je tiens à ce que l’on soit sensibilisés à la cause des entreprises, retirer mon amendement. (Applau­ dissements sur quelques bancs du groupe REM.)
 
 <!-- p. 29 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 3941 -->
 
 (L’amendement no 1138 est retiré.)
 
@@ -1675,7 +1646,6 @@ On est encore loin de l’objectif de pénétration de 50 % de véhicules élect
 M. le président. La parole est à M. Bruno Fuchs, pour soutenir l’amendement identique no 1141.
 
 <!-- p. 30 -->
-<!-- entete-page: 3942 ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 -->
 
 M. Bruno Fuchs. Il est défendu.
 
@@ -1748,7 +1718,6 @@ Cette démarche traduit bien le consensus qui s’était dégagé en commission 
 Il existe aujourd’hui une taxe qui frappe l’ensemble des boissons rafraîchissantes non alcoolisées, mais elle n’est pas modulée en fonction de leur teneur en sucre. Or l’OMS – qui disait encore il y a dix jours que l’obésité infantile avait été multipliée par dix en quarante ans dans le monde – recommande la mise en place de dispositifs de taxes modulés en fonction des taux de sucre sur les sodas ou, plus généralement, les boissons rafraîchissantes non alcoolisées.
 
 <!-- p. 31 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 3943 -->
 
 Nous avons travaillé avec un seul objectif, celui d’améliorer la santé des enfants, en prenant une précaution particulière : qu’il n’y ait pas de taxation additionnelle, de façon à ce que le dispositif ne coûte pas plus cher demain aux Françaises et aux Français.
 
@@ -1813,7 +1782,6 @@ M. le président. La parole est à M. Joël Aviragnet, pour soutenir l’amendem
 M. Joël Aviragnet. Cet amendement prévoit une taxation en fonction du taux de sucre dans les boissons concernées, et également un fléchage du produit de la taxe, qu’il s’agit d’affecter à la mise en œuvre d’actions déployées dans un objectif de prévention et de santé publique, afin de sensibi­ liser notamment les plus jeunes à la nécessité de réduire leur consommation.
 
 <!-- p. 32 -->
-<!-- entete-page: 3944 ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 -->
 
 M. le président. La parole est à M. Jean-Paul Dufrègne, pour soutenir l’amendement no 1216.
 
@@ -1864,7 +1832,6 @@ Mme Martine Wonner. Puisqu’il est question d’audace, je voudrais évoquer un
 Les Français consomment en moyenne vingt-cinq kilos de sucre par an. Le coût de l’obésité représente pour la France 2,6 % du PIB, soit 54 milliards d’euros. Il est clair qu’il est important de diminuer la quantité de sucre ingérée ; mais il est tout aussi important de se bouger. Il convient de pratiquer une activité physique régulière adaptée si l’on veut lutter contre le surpoids et les maladies chroniques.
 
 <!-- p. 33 -->
-<!-- entete-page: ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 3945 -->
 
 Pour vous maintenir en éveil (Sourires), je voudrais vous présenter un projet strasbourgeois : 300 médecins généralistes ont signé une charte d’engagement « sport-santé sur ordon­ nance ». Dans le cadre de ce dispositif, ils peuvent prescrire à leurs patients une activité physique modérée et régulière. L’impact sur la santé a été démontré scientifiquement : cela contribue à la prévention primaire et secondaire des maladies chroniques.
 
@@ -1925,7 +1892,6 @@ Mme Sarah El Haïry. Nous avons adopté en commission des finances, après la ta
 Madame la ministre, nous vous interpellons : une maladie guette nos villes et nos villages ; cette maladie, c’est la ville-dortoir. Les collectivités territoriales luttent ensemble contre ce fléau et pour revitaliser nos bourgs. Dans ces bourgs, il y a des soldats : ce sont les boulangeries et les pâtisseries. C’est parce que nous les aimons, parce que nous tenons à elles et parce que, encore une fois, nous défendons la philosophie du « en même temps » que nous proposons la suppression de la taxe sur les farines, mesure qui a fait l’unanimité en commis­ sion des finances. De surcroît, cette taxe est l’une des plus coûteuses à recouvrir – à hauteur de presque 20 % – et elle n’est plus justifiée.
 
 <!-- p. 34 -->
-<!-- entete-page: 3946 ASSEMBLÉE NATIONALE – 3e SÉANCE DU 26 OCTOBRE 2017 -->
 
 M. Thibault Bazin. Excellente défense de l’amendement !
 

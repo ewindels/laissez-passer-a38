@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2008
 
@@ -76,7 +75,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS Mission Remboursements et dégrèvements 7 -->
 
 ### RÉCAPITULATIONS DES CRÉDITS DE LA MISSION
 
@@ -102,7 +100,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Remboursements et dégrèvements Mission RÉCAPITULATIONS DES CRÉDITS PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -134,7 +131,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS Mission Remboursements et dégrèvements 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -165,7 +161,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 200
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 11 -->
 
 ### PROGRAMME 200
 
@@ -182,7 +177,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -203,7 +197,6 @@ Les crédits du programme “ remboursements et dégrèvements d’impôts d’�
 ### INDICATEUR 1.3 Taux de réclamations contentieuses en matière d’IR traitées dans le délai d’un mois
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 200 13 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -303,10 +296,8 @@ Les crédits du programme “ remboursements et dégrèvements d’impôts d’�
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 200 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -400,10 +391,8 @@ Les crédits du programme “ remboursements et dégrèvements d’impôts d’�
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 200 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -424,7 +413,6 @@ Les crédits du programme “ remboursements et dégrèvements d’impôts d’�
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -447,7 +435,6 @@ Les crédits du programme “ remboursements et dégrèvements d’impôts d’�
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 200 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -477,7 +464,6 @@ Action n°04 (63,53%)
 Action n°05 (9,16%)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -496,7 +482,6 @@ ACTION n° 04 : Taxe sur la valeur ajoutée
 ACTION n° 05 : Autres produits directs indirects et divers
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -541,7 +526,6 @@ Exprimé en jours, cet indicateur mesure l’ancienneté moyenne des demandes de
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 Commentaires techniques
 
@@ -550,7 +534,6 @@ Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contenti
 Les réalisations des indicateurs de performance du programme " Remboursements et dégrèvements d'impôts d'État " sont supérieures aux niveaux cibles inscrits dans le projet annuel de performance (PAP). Pour ce qui est de l'indicateur portant sur la célérité de remboursement des crédits de TVA non imputable et de restitution d'impôt sur les sociétés (indicateur n° 1), la DGFIP s'est engagée depuis plusieurs années dans une démarche résolue d'accélération de ses délais de traitement pour faire bénéficier les usagers de leurs droits le plus rapidement possible. L'objectif prioritaire de traiter, dans un délai inférieur ou égal à 30 jours, 80 % des demandes de remboursements de crédits de TVA et des restitutions d'acomptes ou de trop versé d'impôt sur les sociétés est réaffirmé, compte tenu des enjeux de trésorerie pour les entreprises. Le processus de traitement des demandes de remboursements de crédits de TVA poursuit toutefois un double objectif qui est, d'une part, de permettre aux usagers de bénéficier de leur droit dans les meilleurs délais et, d'autre part, de garantir le bien-fondé des décisions au regard de la législation. Ainsi, le niveau cible de cet indicateur est un point d'équilibre entre ces deux axes, garant à la fois de la qualité de service et du respect de la législation et donc de l'intégrité budgétaire. Approcher ou atteindre une performance de 100 % serait inapproprié du fait du risque budgétaire que représentent des remboursements insuffisamment contrôlés, dans un contexte où la fraude portée par des demandes de remboursement de crédits de TVA doit être surveillée avec attention. En 2008, 89,5% des demandes de remboursement de crédit TVA et d'acomptes ou de trop versé d'IS ont été remboursés en moins de 30 jours, soit le niveau atteint en 2006 (90,7% en 2007). Ce mouvement traduit la volonté de se rapprocher du point d'équilibre évoqué supra. Pour les seules demandes de remboursement de crédit TVA, 88,8% des remboursements versés en 2008 l'ont été dans un délai inférieur ou égal à 30 jours, confirmant un rééquilibrage favorable des objectifs de qualité de service et de contrôle. En effet, ce résultat est inférieur à ceux de 2006 (91,0%) et 2007 (90,3%) et s'inscrit dans la tendance observée l'an passé. S'agissant des restitutions d'IS, des remboursements d'acomptes ou de trop versé réalisés en 2008, 93,3% ont été effectués dans un délai inférieur ou égal à 30 jours ; ce pourcentage en augmentation par rapport à 2007 (92,5 %) témoigne de la maîtrise de la procédure de remboursement des excédents par les services. La part des remboursements d'excédents d'IS effectuée au-delà du délai de 30 jours semble aujourd'hui incompressible puisqu'elle concerne essentiellement des demandes incomplètes, pour lesquelles les justificatifs manquants sont présentés très tardivement par les redevables. Le second indicateur  mesure l'ancienneté, exprimée en jours, des demandes de remboursement de crédit de TVA non imputable ayant fait l'objet d'un remboursement total ou partiel dans un délai strictement supérieur à 30 jours. Il figure pour la première fois au PAP pour 2008. Au titre de cet exercice, l'indicateur atteint 60,2 jours contre 58,2 jours en 2007. Cette légère dégradation s'explique par une explosion des demandes (2 fois supérieures à celles de 2007) qui n'a pas pu être absorbée dans les mêmes conditions de célérité malgré une forte proportion de demandes traitées en moins de 40 jours (près de 39%). L'indicateur portant sur les réclamations contentieuses relatives à l'impôt sur le revenu atteint 95,7%, améliorant ainsi l'excellent résultat enregistré en 2007 (95,3%). Pour mémoire, les objectifs avaient été fixés pour les trois années du CPP 2006-2008, d'où le décalage observé entre les cibles et les excellents résultats enregistrés.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -619,10 +602,8 @@ Les réalisations des indicateurs de performance du programme " Remboursements e
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 27 -->
 
 <!-- tableau id=p027-t113 pages=27 lignes="Prévision LFI|Consommation" -->
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
@@ -660,7 +641,6 @@ Les réalisations des indicateurs de performance du programme " Remboursements e
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p028-t170 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -690,7 +670,6 @@ Les réalisations des indicateurs de performance du programme " Remboursements e
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -735,7 +714,6 @@ Pour l’exercice 2008, la consommation de crédits de cette action se monte à 
 En 2008, la consommation de crédit de cette action s’élève à 3 362 843 326 €, alors que l’autorisation d’engagement inscrite en LFI était de 3 607 000 000 €. En 2008 les restitutions d’impôts, jusqu’alors retracées au sein de la sous- action 200-05-03, ont été intégrées à cette action. Cette adjonction a contribué à proposer une cible en forte progression. L’écart entre l’estimation et la réalisation est inhérent au caractère statistique de cette estimation, mais il convient de préciser toutefois que le montant des dégrèvements réalisés, sensiblement inférieur au volume prévu, explique en grande partie l’écart à la cible. Les effets conjugués d’une meilleure couverture du tissu fiscal, d’un renforcement des contrôles, plus rapides et efficaces, de l’évolution comportementale des contribuables permettent de réduire in fine le niveau des dégrèvements. ACTION n° 03 : Impôt sur les sociétés
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p030-t259 pages=30 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -764,7 +742,6 @@ La consommation de crédit de cette action au titre de l’exercice 2008 s’ét
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 31 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -808,7 +785,6 @@ L’autorisation d’engagement inscrite en LFI pour 2008 s’élevait à 44 400
 L’autorisation d’engagement de l’action 05 du programme 2008 inscrite en LFI s’élevait à 6 179 700 000 €. Au cours de l’exercice 2008, l’exécution de cette action atteint 6 960 535 602 €. La consommation de crédits à l’échelle de l’action couvre de grandes disparités au niveau des sous-actions. La consommation de crédit au titre des remboursements et dégrèvements des autres impôts directs (sous-action 26) est supérieure de 900 M€ à la prévision initiale.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 À l’inverse, plusieurs sous-actions affichent un niveau de réalisation inférieur aux montants inscrits en LFI. L’exécution de la sous-action 27 (admissions en non-valeur) est inférieure de 175 M€ à l’autorisation d’engagement en raison de l’amélioration constante des taux d’apurement des restes à recouvrer. La sous-action 23 (plafonnement des impositions directes : bouclier fiscal) atteint 463 M€ pour une cible initiale de 810 M€. Les chiffrages ont été réalisés sur la base de micro-simulations. Pour 2007 ont été prises en compte les impositions éligibles au plafonnement ; pour le bouclier 2008, en plus des impositions au plafonnement, les traitements ont reconstitué les cotisations sociales éligibles, avec comme double hypothèse un niveau minimum de revenus exonérés et un seuil minimal de restitution. Il en ressort un coût potentiel maximum estimatif de la totalité des droits à restitution découlant du dispositif, sans préjuger du comportement des contribuables qui peuvent ne pas savoir ou souhaiter faire valoir ce droit, ce qui explique la différence entre la prévision et la consommation. Par ailleurs, l'évaluation a été revue à la baisse pour 2009, à 650 M€, à législation constante.
 
@@ -817,7 +793,6 @@ L’autorisation d’engagement de l’action 05 du programme 2008 inscrite en L
 # PROGRAMME 201
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 35 -->
 
 ### PROGRAMME 201
 
@@ -834,7 +809,6 @@ L’autorisation d’engagement de l’action 05 du programme 2008 inscrite en L
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -851,7 +825,6 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 ### INDICATEUR 1.1 Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 201 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -878,7 +851,6 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -900,7 +872,6 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 201 39 -->
 
 <!-- tableau id=p039-t236 pages=39 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -918,7 +889,6 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 (*) y.c. FDC et ADP
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -939,7 +909,6 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 201 41 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -966,7 +935,6 @@ Action n°03 (18,89%)
 Action n°04 (3,18%)
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -981,7 +949,6 @@ ACTION n° 03 : Taxe d’habitation
 ACTION n° 04 : Admission en non valeur d’impôts locaux
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 201 43 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1004,7 +971,6 @@ Commentaires techniques
 La réalisation de l'indicateur est supérieure au niveau cible inscrit dans le projet annuel de performance (PAP). Pour mémoire, les objectifs avaient été fixés pour les trois années du CPP 2006-2008, d'où le décalage observé entre les cibles et les excellents résultats enregistrés. Le nombre de réclamations contentieuses en matière de taxe d'habitation reçues en 2008 s'établit à environ 926 000, soit 10 000 de plus qu'en 2007. A l'inverse, le nombre de demandes gracieuses en matière de taxe d'habitation diminue légèrement en 2008 (-1,6%) et se situe à 283 700. En 2008, le taux des réclamations contentieuses traitées dans le délai d'un mois en matière de taxe d'habitation a légèrement progressé, atteignant 96,8% (96,4 % en 2007).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1031,7 +997,6 @@ La réalisation de l'indicateur est supérieure au niveau cible inscrit dans le 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 45 -->
 
 <!-- tableau id=p045-t173 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1055,7 +1020,6 @@ La réalisation de l'indicateur est supérieure au niveau cible inscrit dans le 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1100,7 +1064,6 @@ L’autorisation d’engagement inscrite dans la LFI pour 2008 s’élevait à 1
 L’autorisation d’engagement inscrite en LFI était de 640 000 000 €. En exécution, la consommation de crédit s’établit à 725 519 915 €. L’écart entre la consommation prévue et la consommation effective est liée à une opération exceptionnelle de dégrèvement intervenue en cours d’exercice.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 47 -->
 
 <!-- tableau id=p047-t147 pages=47 -->
 - **Titre** : ACTION n° 03 : Taxe d’habitation

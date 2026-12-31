@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -100,7 +99,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Prêts à des États étrangers 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -129,7 +127,6 @@ La première section est :
 Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts à des États étrangers Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -172,7 +169,6 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Prêts à des États étrangers 9 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -199,14 +195,12 @@ Les recettes constatées sur la section 2 « Prêts à des États étrangers pou
 Il avait été prévu en LFI 2007 482,65 M€ de recettes, dont 203,60 M€ de recettes directes et 279,05 M€ de recettes par refinancement. Les recettes directes enregistrées sur la gestion 2007 s’élèvent à 200,83 M€ - montant assez proche de la prévision. Les recettes par refinancement ne sont en revanche que de 1,05 M€. Cette différence s’explique par le fait que certains traitements de dette prévus sur 2007 n’ont pu intervenir (Angola pour 1,26 M€, Argentine pour 61,94 M€, Côte d’Ivoire pour 165 M€ et Togo pour 49,39 M€) en raison d’un avancement insuffisant de ces pays dans leur processus avec le FMI.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts à des États étrangers Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n° 3 :
 
 Provenant uniquement de remboursements sur des prêts à taux fixe et dix ans de différé, les recettes de cette section sont déterminées sur la base des engagements effectués (environ 1,1 milliard €) sur l’ensemble des vingt années antérieures à 1998. Aussi le montant prévu pour 2007 demeure-t-il proche de celui de 2006.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Prêts à des États étrangers 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -233,7 +227,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts à des États étrangers Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -252,7 +245,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 PRÉSENTATION DU COMPTE Mission Prêts à des États étrangers 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -275,7 +267,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 851
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 15 -->
 
 ### PROGRAMME 851
 
@@ -292,7 +283,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -343,7 +333,6 @@ Transports Eau & Environnement
 Asie centrale/Caucase Balkans
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure RAPPORT ANNUEL DE PERFORMANCES Programme n° 851 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -352,7 +341,6 @@ Asie centrale/Caucase Balkans
 - INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature (mesuré l’année de l’imputation)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -385,7 +373,6 @@ Asie centrale/Caucase Balkans
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure CRÉDITS DU PROGRAMME Programme n° 851 19 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -412,7 +399,6 @@ Asie centrale/Caucase Balkans
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -430,7 +416,6 @@ Asie centrale/Caucase Balkans
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -444,7 +429,6 @@ Asie centrale/Caucase Balkans
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -461,7 +445,6 @@ En 2007 les pays suivants étaient éligibles : Algérie, Azerbaïdjan, Chine, �
 ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 851 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -500,7 +483,6 @@ En 2007, l’indicateur se situe à 67 %, pour une prévision à 60 % et une cib
 Différents facteurs exogènes, indépendants de l’activité du programme (évolution de la conjoncture économique dans les pays concernés, forte concurrence internationale, déroulement des procédures d’approbation locales, délais de passation des marchés, etc.), conditionnent pour une large part la concrétisation de ces décisions, notamment en termes de délais. Ces circonstances expliquent également la variabilité annuelle du nombre de projets concernés. Le levier d’action du responsable de programme réside dans la sélection, l’instruction et le suivi des projets.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -521,7 +503,6 @@ Différents facteurs exogènes, indépendants de l’activité du programme (év
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure JUSTIFICATION AU PREMIER EURO Programme n° 851 25 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -584,7 +565,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -626,7 +606,6 @@ Pour les AE comme pour les CP, il faut par ailleurs garder en mémoire que la co
 # PROGRAMME 852
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 29 -->
 
 ### PROGRAMME 852
 
@@ -643,7 +622,6 @@ Pour les AE comme pour les CP, il faut par ailleurs garder en mémoire que la co
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -668,7 +646,6 @@ Pour ces raisons, la France continue de travailler avec les institutions financi
 - INDICATEUR 1.1 : Pourcentage des pays qui ont bénéficié, avec succès, de l’initiative en faveur des pays pauvres très endettés
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 Prêts à des États étrangers pour consolidation de dettes envers la France CRÉDITS DU PROGRAMME Programme n° 852 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -701,7 +678,6 @@ Pour ces raisons, la France continue de travailler avec les institutions financi
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -728,7 +704,6 @@ Pour ces raisons, la France continue de travailler avec les institutions financi
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 Prêts à des États étrangers pour consolidation de dettes envers la France CRÉDITS DU PROGRAMME Programme n° 852 33 -->
 
 <!-- tableau id=p033-t237 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -746,7 +721,6 @@ Pour ces raisons, la France continue de travailler avec les institutions financi
 (*) y.c. FDC et ADP
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -760,7 +734,6 @@ Pour ces raisons, la France continue de travailler avec les institutions financi
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 Prêts à des États étrangers pour consolidation de dettes envers la France RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 852 35 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -787,7 +760,6 @@ S'agissant des opérations d'annulation de créances, des crédits budgétaires 
 ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -812,7 +784,6 @@ A fin 2007, 20 pays sur les 22 ayant atteint le point d’achèvement de l’ini
 Ces 20 pays doivent aujourd’hui mener des politiques de réendettement prudentes, tant en termes de montant que de niveau de concessionnalité.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -833,7 +804,6 @@ Ces 20 pays doivent aujourd’hui mener des politiques de réendettement prudent
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p038-t170 pages=38 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -863,7 +833,6 @@ Ces 20 pays doivent aujourd’hui mener des politiques de réendettement prudent
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 39 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -899,7 +868,6 @@ L’écart de 690 M€ avec les prévisions s’explique par l’anticipation en
 # PROGRAMME 853
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États Programme n° 853 étrangers 41 -->
 
 ### PROGRAMME 853
 
@@ -915,7 +883,6 @@ L’écart de 690 M€ avec les prévisions s’explique par l’anticipation en
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -938,7 +905,6 @@ La stratégie du programme vise à assurer une gestion optimale des crédits qu�
 Compte tenu de la proximité entre les actions de prêt de l’AFD menées au moyen de crédits du budget général de celles menées au moyen des crédits du présent programme, il a été choisi de les intégrer en totalité dans le projet annuel de performances du programme « Aide économique et financière au développement » de la mission « Aide publique au développement » (budget général), précisément dans le cadre des objectifs et indicateurs intéressant l’AFD.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États CRÉDITS DU PROGRAMME Programme n° 853 étrangers 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -972,7 +938,6 @@ Compte tenu de la proximité entre les actions de prêt de l’AFD menées au mo
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -999,7 +964,6 @@ Compte tenu de la proximité entre les actions de prêt de l’AFD menées au mo
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États CRÉDITS DU PROGRAMME Programme n° 853 étrangers 45 -->
 
 <!-- tableau id=p045-t237 pages=45 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1017,7 +981,6 @@ Compte tenu de la proximité entre les actions de prêt de l’AFD menées au mo
 (*) y.c. FDC et ADP
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1038,7 +1001,6 @@ Compte tenu de la proximité entre les actions de prêt de l’AFD menées au mo
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États Programme n° 853 étrangers 47 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1052,7 +1014,6 @@ Compte tenu de la proximité entre les actions de prêt de l’AFD menées au mo
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1085,14 +1046,12 @@ Les objectifs structurants définis dans le programme du budget général préci
 Les indicateurs représentatifs de l'activité de prêt de l’AFD, qui figurent dans le programme « Aide économique et financière au développement » intéressent la performance de l'ensemble de cette activité, y compris celle menée au moyen des crédits du présent programme de la mission « prêts à des États étrangers ».
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États Programme n° 853 étrangers 49 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
 ACTION n° 01 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR 2007 -->
 
 <!-- tableau id=p050-t052 pages=50 -->
 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |
@@ -1119,7 +1078,6 @@ ACTION n° 01 : Prêts à l’Agence française de développement en vue de favo
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2007 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États JUSTIFICATION AU PREMIER EURO Programme n° 853 étrangers 51 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -1182,7 +1140,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 

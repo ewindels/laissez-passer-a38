@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: Novembre 2026 Résultats Bilan Marc-Antoine Douchet -->
 
 Méthode
 

@@ -127,7 +127,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Régimes sociaux et de retraite
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -148,7 +147,6 @@ De fait, le PLF 2024 prévoit le transfert du financement des régimes de retrai
 À l’échelle de la mission RSR, l’exécution 2023 s’élève à 5 932,3 M€, contre 6 136,9 M€ initialement prévu par la LFI  2023. On observe ainsi une sous-exécution de 203,1 M€, inférieure de 3,3 % à la LFI 2023. Cette sous-exécution résulte essentiellement d’une augmentation des produits de 123 M€ et d’une baisse des charges à hauteur de 87,5 M€ pour la CPRP SNCF (soit des évolutions favorables d’un montant total de 210 M€ par rapport à la LFI) qui ont conduit à diminuer la subvention d’équilibre au régime spécial de la SNCF à 3 244,23 M€ (-205,8 M€).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 Ainsi, on peut noter les faits marquants suivants :
 
@@ -183,14 +181,12 @@ Commentaires techniques
 L’indicateur est calculé, abstraction faite du changement de calcul pour la CRP RATP, afin de ne pas induire de rupture de série
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
 Le coût unitaire moyen d’une primo-liquidation s’établit à 413 € en 2023, soit un niveau relativement stable depuis 2021 (410 €). S’agissant d’un indicateur rapportant les moyens consacrés au processus de primo-liquidation, au nombre de ces dernières, il est directement corrélé au nombre de départs annuels et à l’ajustement des moyens afférents, par nature relativement incompressibles (a fortiori dans des régimes de cette taille). Compte tenu de la démographie des régimes (nombre de primo-liquidations en baisse), et du contexte inflationniste ayant conduit à des revalorisations salariales dans la sphère des OSS ainsi qu’en matière de coût des marchés, une tendance légèrement haussière de cet indicateur est attendue à l’avenir.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -228,7 +224,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -260,7 +255,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -294,7 +288,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 198 : Régimes sociaux et de retraite des transports terrestres
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -327,7 +320,6 @@ De même, la loi n° 2010-1330 du 9 novembre 2010 a été appliquée, par des d�
 La mesure d’augmentation de l’âge de départ prévue par cette réforme prend à ce titre effet à partir du 1er janvier 2017 afin de respecter le rythme de montée en charge prévu par la réforme de 2008.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 17 -->
 
 Les mesures générales de la loi n° 2014-40 du 20 janvier 2014 - dite loi Touraine - garantissant l’avenir et la justice du système de retraites ont été également appliquées aux régimes de la SNCF et de la RATP, selon les modalités définies par les décrets n° 2014-668 du 23 juin 2014 relatif au régime spécial de retraite du personnel de la RATP et n° 2014 - 772 du 27 juin 2014 relatif au régime spécial de retraite du personnel de la SNCF (hausses des cotisations et augmentation progressive de la durée d’assurance). Par ailleurs, en vertu de cette même loi, la revalorisation des
 
@@ -362,7 +354,6 @@ précédentes, soit à partir du 1er janvier 2025.
 ##### INDICATEUR 3.3 : Taux de récupération des "indus"
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -397,7 +388,6 @@ Pour rappel, les accords relatifs au dispositif CFA prévoient des embauches de 
 Ce délai postérieur de trois mois à l’entrée du conducteur en CFA implique que le nombre de contreparties pour l’année 2023 sera revu à la hausse d’ici la fin du premier semestre 2024 (en incluant le temps de traitement des dossiers et de remontée d’information de la part du gestionnaire). L’année calendaire ne permet donc pas de rendre compte précisément du nombre de contreparties réalisées par les entreprises sur l’exercice.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 Le délai de traitement des dossiers de contreparties d’embauche par l’organisme gestionnaire peut accentuer cette problématique. S’il est prévu en cible un très fort taux de contreparties d’embauche (puisque seule une difficulté économique de l’entreprise assimilable à un licenciement économique peut donner lieu à exonération de la contrepartie d’embauche), un tel taux ne peut être atteint qu’à l’achèvement du traitement de l’ensemble des dossiers reçus pour un exercice donné. La réalisation sur l’année n étudiée en début d’année n+1 sera donc par nature inférieure à la cible. C’est d’autant plus vrai au titre des exercices 2020 et 2021 car la crise sanitaire s’est d’abord traduite par une suspension des relances de contrepartie d’embauche et une part significative de dossiers a fait l’objet de relances fin 2021 puis tout au long de l’exercice 2022. Ceci étant, en l’état de l’indicateur, au 31 décembre 2023, on constate que :
 
@@ -434,7 +424,6 @@ Mode de calcul : rapport (exprimé en % et non pas en € comme indiqué en case
 A la suite de travaux d’homogénéisation menés en 2021 et 2022 concernant différents indicateurs de la mission RSR, le ratio de cet indicateur n’est plus exprimé en centimes d’euro pour 1 € de prestation servie, mais en euro pour 100 € de prestations servies.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -486,7 +475,6 @@ Source des données : CPRPSNCF
 Mode de calcul du taux de récupération des indus : nombre d’indus récupérés / nombre d’indus générés
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -533,7 +521,6 @@ La COG 2022-2026 signée entre la CRP-RATP et la tutelle fixe les dépenses à c
 Par ailleurs, et au regard des évolutions règlementaires en cours ou à venir, d’importants projets informatiques ont été menés en 2023 pour renforcer la robustesse et la sécurité du système d’information (budget exceptionnel de 1,4 M€). Ces travaux se poursuivront en 2024 (budget exceptionnel de 1,2 M€) avec notamment une évolution du système de production destinée à anticiper la mise en œuvre de grands projets (ouverture à la concurrence, DSN, RGCU). Les coûts de gestion retenus pour le calcul de l’indicateur n’intègrent pas les dépenses exceptionnelles liées aux projets informatiques.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 Le volume réel des prestations servies en 2023 est très proche du montant prévisionnel et en augmentation de 4,12 % par rapport aux prestations servies en 2022. Cette évolution traduit un effectif d’allocataire stable mais un montant annuel de pensions servies en hausse, notamment en raison des revalorisations intervenues durant l’année.
 
@@ -585,7 +572,6 @@ Source des données : CRPRATP
 Mode de calcul du taux de récupération des indus : nombre d’indus récupérés / nombre d’indus générés
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -596,7 +582,6 @@ En 2023, la CRP-RATP a amélioré son taux de recouvrement de 12 points mais le 
 Une attention particulière sera apportée au suivi de cet indicateur en 2024 afin d’atteindre l’objectif de 85 % fixé par la COG.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -639,7 +624,6 @@ Une attention particulière sera apportée au suivi de cet indicateur en 2024 af
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -674,7 +658,6 @@ Une attention particulière sera apportée au suivi de cet indicateur en 2024 af
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p026-t222 pages=26 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -720,7 +703,6 @@ Une attention particulière sera apportée au suivi de cet indicateur en 2024 af
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 ## Justification au premier euro
 
@@ -761,7 +743,6 @@ Il faut préciser que, après levée de réserve, la CPRP-SNCF a appelé un mont
 La répartition programmée en LFI 2023 est identique à la programmation qui avait été établie en projet de loi de finances pour 2023.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p028-t151 pages=28 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -777,7 +758,6 @@ La répartition programmée en LFI 2023 est identique à la programmation qui av
 Le programme, au-delà de la mise en réserve initiale de 222 487 506 €, a fait l’objet d’un surgel de 44 497 501 € en cours d’exercice, portant la réserve disponible avant mise en place du schéma de fin de gestion (LFG de fin d’année) à 266 985 007 €. Cette réserve a été partiellement levée en fin de gestion parallèlement à l’annulation de 190 342 429 € en LFG.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 <!-- tableau id=p029-t171 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -811,7 +791,6 @@ Le programme, au-delà de la mise en réserve initiale de 222 487 506 €, a fai
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -852,7 +831,6 @@ Les crédits inscrits sur cette action financent la dotation d’équilibre vers
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 ##### Justification des écarts
 
@@ -894,7 +872,6 @@ La contribution de l’État, qui permet d’assurer l’équilibre du régime d
 Les crédits inscrits sur cette action financent la dotation d’équilibre versée par l’État à la CRP-RATP. Le montant de cette subvention est calculé sur la base du compte de résultat prévisionnel de la caisse figurant ci-dessous. Les charges de pensions et les produits de cotisations sont les éléments principaux de ce compte de résultat.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p032-t128 pages=32 -->
 | Charges | Charges › LFI 2023 (A) | Charges › Exécution (B) | Charges › Écarts (A – B) | Produits | Produits › LFI 2023 (A) | Produits › Exécution (B) | Produits › Écarts (A – B) |
@@ -939,7 +916,6 @@ En ce qui concerne les charges, l’évolution des dépenses est relativement «
 # PROGRAMME 197 : Régimes de retraite et de sécurité sociale des marins
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -966,7 +942,6 @@ En 2023, l’Énim est rentré dans sa deuxième année d’application de la tr
 ##### INDICATEUR 1.3 : Taux de recouvrement « global »
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1013,7 +988,6 @@ Source des données : Énim
 Mode de calcul : cet indicateur représente la totalité des coûts de soutien de l’action pension de retraite divisée par la totalité des dépenses de pensions (pensions légales vieillesse, compte 65614). La méthode de calcul des coûts de gestion est basée sur celle de l’indicateur CG100 du catalogue des indicateurs cibles communs des organismes de sécurité sociale. Le périmètre pris en compte à ce titre est celui des frais directs et indirects de personnel et de fonctionnement hors charges non décaissables.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1059,7 +1033,6 @@ NB : Les données comptables sont provisoires au moment où les résultats sont 
 L’Établissement conserve cependant cette prérogative pour les COM. Sur ce périmètre, les résultats indiqués rendent compte de cette activité : taux recouvrement COM au 31/12/N+1 arrêté au 31/12/2023 et taux recouvrement COM DLP +15j 2023 arrêté au 31/12/2023.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 ## Présentation des crédits
 
@@ -1092,7 +1065,6 @@ L’Établissement conserve cependant cette prérogative pour les COM. Sur ce p�
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1135,7 +1107,6 @@ L’Établissement conserve cependant cette prérogative pour les COM. Sur ce p�
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 ## Justification au premier euro
 
@@ -1183,7 +1154,6 @@ Il n’y a pas eu d’amendement sur le programme 197 en 2023.
 La mise en réserve sur les crédits ouverts du programme s’est élevée à 47,7 M€ en AE et en CP à l’issue du surgel (soit 39,8 M€ de mise en réserve initiale majorée d’un surgel en gestion de 7,95 M€). Elle a entièrement été mobilisée à la fin de l’année pour permettre à l’ENIM de faire face aux dépenses de la branche vieillesse.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p040-t171 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1217,7 +1187,6 @@ La mise en réserve sur les crédits ouverts du programme s’est élevée à 47
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 ### Justification par action
 
@@ -1249,7 +1218,6 @@ Au regard de cet enjeu, l’action 01 du programme a apporté 792 M€ en recett
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t152 pages=42 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1283,7 +1251,6 @@ Si la tendance des dépenses de gestion de l’Énim est à l’augmentation cel
 La subvention transférée à l’Énim par le programme 197 vise à apporter un soutien financier aux pensions versées aux ayants droit du régime spécial. Les caractéristiques démographiques représentent ainsi les principaux déterminants de la budgétisation de la subvention. Les prévisions du régime des marins sont basées sur l’analyse statistique des évolutions récentes, et sur des hypothèses d’évolution du nombre des actifs, des retraités et du niveau moyen des pensions. Le budget de branche vieillesse est couvert par la solidarité interprofessionnelle (compensation inter-régimes) et par une subvention versée par l’État (P197) au titre des pensions. Cette subvention s’est établie en 2023 à 791,8 M€ (contre 793 M€ en 2022), pour des dépenses de pensions se chiffrant à 1 009,75 M€ en 2023 (1001,6 M€ en 2022, 990,5 M€ en 2021, 1 006,4 M€ en 2020, 1 018 en 2019, 1 035,4 en 2018, 1 044 M€ en 2017, 1 054 M€ en 2016), soit un taux de couverture des dépenses de pensions par le budget de l’État de 78,4 % (80,7 % en 2022, 80,7 % en 2021, 80,8 % en 2020, 80 % en 2019, 79,6 % en 2018, 78 % en 2017, 77 % en 2016). En regard, le résultat de la branche a été excédentaire de 32,41 M€ en 2023 (excédent de 15,3 M€ en 2022, 25,3 M€ en 2021, 12 M€ en 2020 et de 17,4 M€ en 2019, déficit de 3 M€ en 2018 et de 2,5 M€ en 2017).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1336,7 +1303,6 @@ La subvention transférée à l’Énim par le programme 197 vise à apporter un
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p044-t157 pages=44 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -1348,7 +1314,6 @@ La subvention transférée à l’Énim par le programme 197 vise à apporter un
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 ## Opérateurs
 
@@ -1381,7 +1346,6 @@ La maîtrise des dépenses de gestion est un objectif prioritaire pour l’Énim
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 Le montant LFI 2023 correspond aux exonérations de charges prévoyance vieillesse dont le volet métropolitain transite par l’ACOSS avant d’être reversé à l’ENIM. Le montant de l’exécution 2023 correspond au volet ultramarin des exonérations de charges prévoyance vieillesse versé directement à l’ENIM et au dispositif « Aides carburant à la filière pêche » géré par l’établissement.
 
@@ -1429,7 +1393,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t151 pages=47 -->
 - **Titre** : TRÉSORERIE
@@ -1481,7 +1444,6 @@ La trésorerie de l’Énim à 201,175 M€ est la trésorerie globale de l’é
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p048-t151 pages=48 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -1545,7 +1507,6 @@ La trésorerie de l’Énim à 201,175 M€ est la trésorerie globale de l’é
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 Le remboursement de la CSG mentionné dans le compte de résultat ne relève pas du budget limitatif et des autorisations budgétaires.
 
@@ -1569,7 +1530,6 @@ Le remboursement de la CSG mentionné dans le compte de résultat ne relève pas
 # PROGRAMME 195 : Régimes de retraite des mines, de la SEITA et divers
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1600,7 +1560,6 @@ En contrepartie du financement par la solidarité nationale, l’État demande a
 ##### INDICATEUR 2.1 : Taux de récupération des indus et trop versés
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1644,7 +1603,6 @@ Régime de retraite de la Seita : le coût unitaire de la primo-liquidation en t
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -1685,7 +1643,6 @@ S’agissant de l’acte de gestion le plus complexe du processus « retraite »
 Les chiffres de l’indicateur 1.3 s’expliquent principalement par les évolutions à la hausse des dernières revalorisations des pensions (dont 4 % en juillet 2022) et de l’inflation pour les fonds de gestion.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 #### OBJECTIF 2 – Optimiser le taux de recouvrement
 
@@ -1719,7 +1676,6 @@ En matière de recouvrement, deux caractéristiques sont à prendre en compte po
 Pour le Régime SEITA Retraite, le solde total des indus au 31 décembre 2022 s’élève à 130 671,39 € provisionnés à hauteur de 89 634,22 €. La provision est constituée selon la méthode suivante : créances N provisionnées à 0 %, créances N-1 provisionnées à 50 %, créances N-X et antérieures provisionnées à 100 %. Le recouvrement des indus s’effectue généralement de manière échelonnée par prélèvement sur les échéances de la pension de réversion. Les indus constatés en fin d’année N dégradent mécaniquement le taux de recouvrement de l’exercice N.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -1770,7 +1726,6 @@ Pour le Régime SEITA Retraite, le solde total des indus au 31 décembre 2022 s�
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1813,7 +1768,6 @@ Pour le Régime SEITA Retraite, le solde total des indus au 31 décembre 2022 s�
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t222 pages=58 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1850,7 +1804,6 @@ Pour le Régime SEITA Retraite, le solde total des indus au 31 décembre 2022 s�
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 ## Justification au premier euro
 
@@ -1902,7 +1855,6 @@ Pour le Régime SEITA Retraite, le solde total des indus au 31 décembre 2022 s�
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t166 pages=60 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1936,12 +1888,10 @@ Pour le Régime SEITA Retraite, le solde total des indus au 31 décembre 2022 s�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 Les crédits du programme 195, de même que ceux de l’ensemble de la mission « Régimes sociaux et de retraite », sont budgétisés et consommés en AE=CP. Il s’agit en effet de subventions annuelles à des régimes présentant un besoin de financement, faisant l’objet d’engagements et de paiements la même année.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1977,7 +1927,6 @@ Les comptes de résultat ne seront connus qu’après la clôture des comptes, s
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 Le montant de la subvention d’équilibre inscrit en LFI au titre du régime spécial des mines est de 918,91 M€ pour 2023.
 
@@ -2007,7 +1956,6 @@ Le régime spécial de retraite de la Seita est un régime fermé : les salarié
 Au 1er janvier 2024, le régime de retraite de la Seita comptait 6 386 pensionnés pour, désormais, plus aucun actif cotisant. Sur la base d’une réduction des effectifs d’environ 4 % par an, d’une pension moyenne d’environ 24 000 € par an, le besoin de financement du régime s’élèvera à près de 130 M€ en 2024. La valeur du « besoin de financement cumulé et actualisé » à l’horizon 2122 (couvrant donc toute la phase d’extinction du régime) du régime de retraite de la Seita est estimée à 1,6 Md€ au 31 décembre 2022. Les détails sont présentés dans le compte général de l’État annexé au projet de loi de règlement pour 2022.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p064-t157 pages=64 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2041,7 +1989,6 @@ La gestion de la CRRFOM (Caisse des retraites des régies ferroviaires d’outre
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 <!-- tableau id=p065-t161 pages=65 -->
 - **Titre** : ACTION 07 – Versements liés à la liquidation de l'ORTF

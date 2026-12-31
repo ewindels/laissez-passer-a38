@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -65,7 +64,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pouvoirs publics
 
@@ -76,7 +74,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -108,7 +105,6 @@ Récapitulation des crédits 8
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2012 -->
 
 ### PRÉSENTATION DES COMPTES DE LA PRÉSIDENCE
 
@@ -149,7 +145,6 @@ La participation de la Présidence de la République à l'effort de réduction d
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 11 -->
 
 ### DESCRIPTION DES CHARGES
 
@@ -174,7 +169,6 @@ Depuis 2009 la Présidence de la République s'est engagée dans une double dém
 Depuis 2010, l’achat des denrées alimentaires est réalisé sous la forme de marchés publics (ils représentent 88 % des achats de denrées de l'intendance). Après une baisse très importante en 2011 sur les achats de viande (boucherie, volailles, gibier, poissons), ce sont les fruits et légumes (-5,3 %) et la crèmerie (-4,3 %) qui sont orientés à la baisse en 2012. Les autres produits sont quasi stables. Les achats de vin ont été réduits de plus de 40 % en 2012.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2012 -->
 
 S'agissant des fluides, les dépenses d'énergie conservent un niveau stable malgré la hausse des dépenses d'électricité (+ 8%) et de gaz (+24 %).
 
@@ -217,7 +211,6 @@ Si la dépense 2011 (17,68 M€) traduisait déjà une inflexion par rapport aux
 - l'élection présidentielle qui a ralenti sensiblement l'activité diplomatique sur les quatre premiers mois de l'année, – le renforcement des mesures de contrôle des dépenses avec notamment l'adoption d'une politique de transport plus restrictive tant pour ce qui concerne l'utilisation des avions à usage gouvernemental qu'en ce qui concerne les classes de transport autorisées. Un certain nombre de mesures ont été prises dès le début du mandat afin de réduire significativement les dépenses en matière de déplacements.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 - le mode de transport : s'agissant du Chef de l'État, le moyen de transport le moins onéreux est privilégié à chaque fois que cela est possible. Le recours à l’Airbus 330 est limité aux longues distances et le Président utilise prioritairement le train pour se rendre à Bruxelles et le Falcon 7X pour rejoindre Rome ou Berlin.
 
@@ -254,7 +247,6 @@ En 2012, la masse salariale se répartit entre :
 - 10,9 M€ pour les contractuels dont 0,45 M€ au titre des allocations d’aide au retour à l’emploi, – 49 M€ pour les fonctionnaires et agents publics mis à disposition, – 7,6 M€ au titre des indemnités de sujétions. La part des dépenses de personnels dans le budget de la Présidence représente 66,5 % de l’ensemble des dépenses de fonctionnement. Elle s'accroît mécaniquement compte tenu de la forte réduction sur les autres postes de dépenses.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2012 -->
 
 ### IMPÔTS ET TAXES (222 046 €)
 
@@ -265,7 +257,6 @@ Les impôts et taxes représentent 0,21 % des dépenses de fonctionnement et pro
 En réponse à une recommandation de la Cour des comptes, les charges enregistrées précédemment en charges exceptionnelles (dons, subventions et secours des services sociaux) ont été reclassées dans la rubrique "charges de fonctionnement courant" pour un montant de 202 922 €, ce qui explique une réduction à due concurrence par rapport au montant de 2011.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 15 -->
 
 ### DESCRIPTION DES PRODUITS
 
@@ -286,7 +277,6 @@ Font l'objet d'une reprise en 2012 :
 - les provisions constituées au titre des ARE versées en 2012 pour un montant de 421 472 €, – les provisions pour charges devenues sans emploi pour 1 290 681 €.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2012 -->
 
 ### RÉSULTAT
 
@@ -301,7 +291,6 @@ Dans le cadre de la politique conduite par le gouvernement de réduction de la d
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2012 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -314,7 +303,6 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 19 -->
 
 ## SÉNAT
 
@@ -330,7 +318,6 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2012 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -351,7 +338,6 @@ L'utilisation de la dotation de la chaîne parlementaire et les résultats des s
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil constitutionnel ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2012 -->
 
 ### SITUATION D’ENSEMBLE
 
@@ -396,7 +382,6 @@ Les dépenses sont inférieures aux prévisions (-11,02 %), dans la mesure où, 
 Les dépenses consacrées aux relations extérieures sont inférieures au budget alloué (-11,61 %). L’importance de l’activité contentieuse a limité les actions de représentation et de relations extérieures.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 ÉLÉMENTS RELATIFS AUX DOTATIONS Conseil constitutionnel 23 -->
 
 <!-- tableau id=p023-t131 pages=23 -->
 - **Titre** : Action IV : Entretien et travaux
@@ -442,7 +427,6 @@ La dotation budgétaire allouée en 2012 est déficitaire de 1 618 248,38 €. C
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2012 -->
 
 ### DOTATION 2012 : COMPARATIF PRÉVISIONS / DÉPENSES RÉELLES COURANTES
 

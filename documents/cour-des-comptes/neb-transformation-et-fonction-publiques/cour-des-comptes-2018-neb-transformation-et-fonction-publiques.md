@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Action et transformation publiques
 
@@ -41,12 +40,10 @@ errata: []
 ###### Graphique n° 1 : Écart entre le vote et l’exécution 2018 des crédits de paiement (en M€)
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 3 -->
 
 ###### Graphique n° 2 : Écart entre le vote et l’exécution 2018 des autorisations d’engagement (en M€)
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -63,7 +60,6 @@ La montée en charge de la mission attendue pour 2019 est entourée d’incertit
 La mission doit monter en charge en 2019 (1 202 M€ en autorisations d’engagement, 312 M€ en crédits de paiement), compte tenu de l’objectif d’une accélération des actions engagées dans le cadre des programmes 348 et 349. S’agissant de la rénovation des cités administratives, la montée en charge suppose le respect d’un calendrier très contraint de passation de marchés de travaux et le recours très large aux marchés globaux de performance, un instrument juridique récent de la commande publique. S’agissant du FTAP, elle exige la signature de contrats de transformation et un lancement des projets lauréats dans des délais particulièrement brefs.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 5 -->
 
 La montée en charge passe aussi par l’élargissement du périmètre de la mission à deux nouveaux fonds, l’un destiné à accompagner le volet ressources humaines des plans ministériels de transformation, l’autre visant à soutenir la croissance de start-up d’État. Bien que la multiplication des fonds ad hoc et temporaires participent de l’ambition de soutenir des réformes structurelles par une administration de projets, elle n’est toutefois pas dénuée de risques tenant à la lisibilité des leviers financiers disponibles et à l’efficience des procédures administratives.
 
@@ -80,7 +76,6 @@ L’ambition de mettre en œuvre rapidement le programme de rénovation des cit�
 [^1]: 1 Ces objectifs sont d’ordre énergétique, bâtimentaire et budgétaire pour le programme 348, de rentabilité financière et d’amélioration du service rendu aux usagers ou des conditions de travail des agents pour le programme 349.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 En raison de son caractère récent, cette modalité de la commande publique ne fait toutefois pas encore l’objet d’une doctrine d'emploi aboutie, notamment en matière de bonnes pratiques sur les modalités de partage des risques avec le titulaire du marché. Compte tenu des montants financiers en jeu (900 M€), la Cour souligne la nécessité d’examiner attentivement, en amont de la passation des marchés globaux de performance, les risques financiers et juridiques pesant sur les pouvoirs adjudicateurs.
 
@@ -93,14 +88,12 @@ Sa gouvernance semble avoir permis des échanges itérés entre les administrati
 L’ambition initiale du fonds, d’accompagner des projets de transformation générant des économies pérennes, demeure toutefois à concrétiser. L’exercice 2019 constituera à cet égard une année pivot pour le FTAP. Afin de respecter la programmation volontariste qui lui a été fixée, le fonds devra faire l’objet d’une accélération très nette dans sa mise en œuvre.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 7 -->
 
 # Recommandation
 
 #### Recommandation n° 1 (direction de l’immobilier de l’État, direction du budget, direction interministérielle de la transformation publique) : dans les PAP et les RAP, rapprocher les indicateurs de performance des outils de pilotage ministériels pour renforcer leur cohérence avec les objectifs de la mission.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -119,7 +112,6 @@ Introduction ...................................................................
 ###### 3.1 Une ambition de pilotage des projets par la performance .... 34 3.2 Une information du Parlement à compléter en la rapprochant des outils de pilotage ministériels ........................................ 37
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 9 -->
 
 ## Introduction
 
@@ -136,14 +128,12 @@ Le programme 349 – Fonds pour la transformation de l’action publique vise à
 [^2]: 2 Présentation stratégique de la mission annexée à la loi de finances pour 2018. 3 Le projet annuel de performances 2018 précise que les crédits du programme 348 « contribueront ainsi à diminuer la dépense publique sur le long terme » et que ceux du programme 349 tendent à « réduire structurellement la dépense publique ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 La création de la mission Action et transformation publiques pose la question de la cohérence des programmes 348 et 349, qui ont trait pour l’un à la politique immobilière de l’État et pour l’autre au financement de réformes dites structurelles4 dont les seuls points communs reposent sur la gouvernance en mode projet conduite à un niveau interministériel, la durée de vie prévisionnelle limitée et la labellisation grand plan d’investissement. En particulier, les crédits de rénovation des cités administratives auraient pu être portés par l’un des 70 autres programmes budgétaires5 concourant à la politique immobilière, tel le programme 156 – Gestion fiscale et financière de l’État et du secteur public.
 
 [^4]: 4 La loi organique relative aux lois de finances (LOLF) définit en son article 7 la mission comme « un ensemble de programmes concourant à une politique publique définie ». 5 Document de politique transversale annexé au projet de loi de finances pour 2018, Politique immobilière de l’État.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 11 -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -162,7 +152,6 @@ Selon la programmation initiale votée en loi de finances pour 2018, la mission 
 Les financements portés par la mission n’ont pas vocation à être pérennisés au-delà de 2022. L’engagement des crédits est en conséquence appelé à suivre un calendrier contraint, qui diffère selon le programme et la nature des crédits. Après une phase d’installation de la gouvernance, il est prévu que la mission temporaire monte rapidement en charge afin qu’elle produise ses effets dans les brefs délais impartis. La performance de la mission se trouve donc conditionnée à la réalisation de cette trajectoire pluriannuelle.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Les moyens attribués à la mission présentent enfin la particularité d’être labellisés au titre du GPI6, dont il résulte l’application de règles budgétaires particulières7. Aucune mise en réserve n’est appliquée aux crédits de la mission, qui peuvent néanmoins faire l’objet de réallocations vers d’autres enveloppes du GPI en cas de sous-efficience.
 
@@ -177,7 +166,6 @@ Pour chacune des initiatives du GPI, la gouvernance est assurée par un ministre
 [^6]: 6 Ils ne relèvent pas des programmes d’investissements d’avenir (PIA). 77 Circulaire du Premier ministre du 3 janvier 2018 relative à la mise en œuvre du GPI. 8 Jean Pisani Ferry, rapport au Premier ministre sur le Grand plan d’investissement 2018-2022, septembre 2017, disponible en ligne sur le site du gouvernement. 9 Dossier de présentation du GPI. 10 Annexe au projet de loi de finances pour 2018. 11 Circulaire du Premier ministre du 3 janvier 2018 relative à la mise en œuvre du GPI.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 13 -->
 
 ###### 1.1.1.2 Des procédures d’appels à projets
 
@@ -192,7 +180,6 @@ Le champ des appels à projets des deux programmes diffère. L’éligibilité a
 [^12]: 12 L’instruction n° 07-035-D8 du 19 juillet 2007 de la direction générale de la comptabilité publique définit la notion de cité administrative « comme un ensemble immobilier où sont logés au moins trois services administratifs, cette condition devant s’apprécier, au regard de départements ministériels différents. » 13 Par souci de simplification, il est recouru dans cette note au terme de rénovation pour désigner les opérations de restructuration immobilière, l’acquisition ou la construction de bâtiments nouveaux ainsi que des travaux lourds qui peuvent être financés par le P 348. 14 Cahier des charges du 3ème appel à projets du FTAP, 8 février 2019.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### 1.1.1.3 Un portage interministériel dédié
 
@@ -205,7 +192,6 @@ La gouvernance stratégique du programme 349 est assurée par un « comité de p
 [^15]: 15 Le secrétariat général du conseil de l’immobilier de l’État et le ministère de la transition écologique et solidaire y sont notamment représentés.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 15 -->
 
 #### 1.1.2 Des moyens financiers limités en 2018
 
@@ -218,7 +204,6 @@ Les crédits votés au titre du programme 349 pour 2018, se sont établis à 200
 [^16]: 16 Parmi les 56 cités administratives, deux ne sont pas inclues dans le marché national d’audits en raison du niveau de connaissance jugé suffisant de leur état.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### 1.2 Une sous-consommation des crédits, principalement due à la sous-estimation des délais d’installation de la gouvernance des programmes
 
@@ -247,7 +232,6 @@ Source : DIE, traitement Cour des comptes
 [^17]: 17 Le bureau gestion et expertise immobilière ministérielle au sein du service des affaires financières et immobilières (SAFI-GIM) a notamment passé le marché d’audits nationaux pour le compte de la DIE.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 17 -->
 
 À la suite de la publication du rapport Pisani Ferry18 en septembre 2017, le premier appel à projets du programme 349 a été lancé en février 2018. Les 122 dossiers de candidature, pré-instruits par le secrétariat du FTAP en avril, pré-sélectionnés par les personnalités qualifiées membres du comité de pilotage le même mois, ont donné lieu à une sélection de 17 lauréats en mai. Le second appel à projets, lancé en juin, a suivi un calendrier similaire jusqu’au comité de pilotage décisionnaire d’octobre, lors duquel 16 projets sur 61 ont été sélectionnés.
 
@@ -282,7 +266,6 @@ Seule une part minoritaire des crédits de la mission Action et transformation p
 [^18]: 18 Jean Pisani Ferry, rapport au Premier ministre sur le Grand plan d’investissement 2018-2022, septembre 2017, disponible en ligne sur le site du gouvernement. 19 Lorsque les porteurs de projet sont des administrations déconcentrées, le conventionnement n’est pas requis car le préfet est ordonnateur secondaire (art. 75 du décret relatif à la gestion budgétaire et comptable publique).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : Écart entre le vote et l’exécution 2018 des crédits de la mission Action et transformation publiques (en M€)
 
@@ -291,7 +274,6 @@ La sous-consommation des crédits enregistrée en 2018 est principalement imputa
 Dans une moindre mesure, la sous-consommation des crédits de la mission est aussi expliquée par celle du programme 348, dont 28 % des AE ouverts ont été mobilisés, contre 9 % pour les CP. Cette évolution est principalement due à des économies de gestion de l’ordre de 10 M€, soit 50 % des crédits votés, en raison d’une charge plus faible qu’estimée des études préalables (audits énergétiques et bâtimentaires). Par ailleurs, le glissement modéré de calendrier et le chevauchement temporel de la mise en œuvre des différents projets expliquent la demande de report d’autorisations d’engagement affectées non engagées pour un montant total de 3,6 M€. Les charges à payer au 31 décembre 2018 se sont établies à un niveau limité (0,4 M€). Par arrêté du 7 mars 2019, 10,8 M€ d’AE et 18,2 M€ de CP ont été reportés sur l’exercice 2019.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 19 -->
 
 ### 1.3 Une montée en charge et un élargissement de la mission attendus en 2019
 
@@ -308,7 +290,6 @@ Source : DIE, DITP et DINSIC, traitement Cour des comptes
 Les crédits alloués au programme 348 par la loi de finances pour 2019 sont en nette augmentation par rapport à 2018. Ils s’élèvent ainsi à 100 M€ (+ 400 %) en crédits de paiement et 900 M€ (+ 4400 %) en autorisations d’engagement pour 2019, soit près de l’intégralité du montant que le gouvernement a prévu d’attribuer d’ici 2022 à la rénovation des cités administratives. L’engagement des crédits du programme de rénovation des cités administratives enregistre deux changements, l’un prévu dès la loi de finances pour 2018, l’autre inscrit en loi de finances pour 2019. D’une part, il avait été prévu dès la création du programme que le lancement des premiers travaux de rénovation interviendrait en 2019. D’autre part, la loi de finances pour 2019 a procédé à la révision de l’échéancier de financement en anticipant la consommation des autorisations d’engagement prévues sur la période 2019-2022 et en étalant celle des crédits de paiement. L’ouverture anticipée des autorisations d’engagement reflète la volonté de recourir aux marchés globaux de performance pour la rénovation des cités administratives20.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t366 pages=20 -->
 - **Titre** : Tableau n° 1 :  Programmation des crédits du programme 348 pour l’exercice 2019
@@ -326,7 +307,6 @@ Les crédits du programme 349 connaissent également une nette augmentation par 
 [^20]: 20 Par dérogation aux règles classiques des marchés publics, qui appellent des engagements juridiques échelonnés, les marchés globaux de performance peuvent nécessiter l’engagement, dès signature, de l’ensemble des autorisations d’engagement. 21 Arrêté du 7 mars 2019 portant report de crédits.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 21 -->
 
 <!-- tableau id=p021-t194 pages=21 -->
 - **Titre** : Tableau n° 2 :  Crédits ouverts pour le programme 349
@@ -355,7 +335,6 @@ La loi de finances pour 2019 a procédé à l’élargissement du périmètre de
 Le programme 351 – Fonds d’accompagnement interministériel Ressources humaines est destiné à accompagner les plans ministériels de transformation en contribuant au financement des « coûts de transition nécessaires à la mise en œuvre de réformes structurelles ayant une forte dimension ressources humaines »22. Placé sous la responsabilité de la direction générale de l’administration et de la fonction publique, le programme est doté de 50 M€ de crédits en 2019.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le programme 352 – Fonds pour l'accélération du financement des start-up d'État, créé par voie d’amendement, a pour objet « d’appuyer la croissance de start-up d’État prometteuses » en prenant « des risques de manière ambitieuse pour mener une transformation radicale de l’action publique »23. Les crédits ouverts pour 2019, s’élevant à 7,2 M€ en AE et à 2,1 M€ en CP, proviennent en totalité de redéploiements budgétaires24.
 
@@ -366,7 +345,6 @@ La multiplication des fonds ad hoc et temporaires n’est toutefois pas dénuée
 [^22]: 22 Projet annuel de performances pour 2019. 23 Amendement N°1255 au PLF pour 2019 présenté par le Gouvernement. 24 Ils proviennent pour partie du programme 129 – Coordination du travail gouvernemental (2,2 M€ en AE et 2,1 M€ en CP) et pour partie du programme 349 – Fonds pour la transformation de l’action publique (5 M€ en AE). 25 Cour des comptes, Rapport sur le budget de l’État en 2017, 23 mai 2018, 224 p., disponible sur www.ccomptes.fr 26 Les réponses aux questionnaires de la Cour fournissent à cet égard une illustration concrète des délais incompressibles : « le lancement d’une initiative novatrice comme le FTAP comporte nécessairement une dimension d’expérimentation qui a sans doute contribué à allonger les délais aux différentes phases » (janvier 2019).
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 23 -->
 
 <!-- tableau id=p023-t194 pages=23 -->
 - **Titre** : Tableau n° 3 : Gouvernance des procédures d’appels à projets
@@ -382,7 +360,6 @@ La multiplication des fonds ad hoc et temporaires n’est toutefois pas dénuée
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -399,7 +376,6 @@ Les crédits budgétaires portés par le programme sont en revanche ciblés sur 
 [^27]: 27 Les crédits de paiement consommés s’élevaient à 3,1 Md€. Source : document de politique transversale annexé au PLF pour 2019, Politique immobilière de l’État. 28 L’année 2017 est exclue en raison de l’évolution du périmètre budgétaire.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 25 -->
 
 Source : DIE à partir de données Chorus, traitement Cour des comptes
 
@@ -418,7 +394,6 @@ Sur l’ensemble des 55 projets de rénovation des cités administratives éligi
 [^29]: 29 Cour des comptes, Certification des comptes de l’État (pp. 31 à 33), mai 2018, 63 p., disponible sur www.ccomptes.fr 30 Cour des comptes, Référé, Bilan de la politique immobilière de l’État. 30 décembre 2014, 20 p., disponible sur www.ccomptes.fr 31 Le programme contribue en cela de l’initiative 2 du grand plan d’investissement. 32 Le décret n° 2017-918 du 9 mai 2017 relatif aux obligations d'amélioration de la performance énergétique dans les bâtiments existants à usage tertiaire fixe des objectifs chiffrés de diminution de la consommation énergétique totale.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 En outre, les « autres sites multi-occupants » éligibles en droit au programme 348 selon la documentation budgétaire ne pourront, dans les faits, faire l’objet de rénovations financées par l’enveloppe programmée d’1 Md€ d’ici 2022.
 
@@ -435,7 +410,6 @@ La Cour relève toutefois la nouveauté de cet instrument juridique. Il ne fait 
 [^33]: 33 Source : direction de l’immobilier de l’État, réponses au questionnaire de la Cour des comptes, janvier 2019.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 27 -->
 
 Dès lors, si cette nouvelle modalité de la commande publique est susceptible de présenter des avantages dans le cadre de la rénovation thermique des cités administratives, la Cour souligne la nécessité d’examiner attentivement, en amont de la passation des marchés globaux de performance, les risques financiers et juridiques pesant sur les pouvoirs adjudicateurs. Compte tenu des montants financiers en jeu (près d’1 Md€), la maîtrise des risques tenant à ces nouveaux instruments juridiques doit être renforcée.
 
@@ -450,7 +424,6 @@ Cette ambition de financer des réformes structurelles n’est pas entièrement 
 [^34]: 34 Jean Pisani Ferry, rapport au Premier ministre sur le Grand plan d’investissement 2018-2022, septembre 2017, disponible en ligne sur le site du gouvernement.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### ENCADRÉ – Bilan du fonds pour la réforme de l’État, dédié au financement de la modernisation de l’administration (1997-2002)
 
@@ -467,7 +440,6 @@ Sources : Cour des comptes et rapport d’information n°383 du Sénat (2001).
 [^35]: 35 Circulaire du Premier ministre 26 juillet 1995 relative à la préparation et à la mise en œuvre de la réforme de l'État et des services publics 36 Il s’agissait du commissariat à la réforme de l’État, créé par décret du 13 septembre 1995, et de son successeur, la délégation interministérielle à la réforme de l’État, instituée par décret du 8 juillet 1998.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 29 -->
 
 Le FTAP comporte quatre particularités :
 
@@ -484,7 +456,6 @@ S’il est trop tôt pour mesurer l’impact du fonds sur les modes d’action p
 [^37]: 37 À titre d’exemple, le dossier porté par l’opérateur Business France visant à installer la « Team France export », refusé dans un premier temps, a ensuite été sélectionné par le renforcement des informations portant sur la gouvernance du projet et les économies attendues.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le contenu attendu des contrats de transformation vise également la consolidation de la gouvernance des projets accompagnés par le FTAP, particulièrement dans le domaine numérique en raison de l’association de la DINSIC38.
 
@@ -509,7 +480,6 @@ Afin de respecter cette programmation volontariste et éviter de nouveaux report
 [^38]: 38 La DINSIC se trouve ainsi associée à des projets qui ne lui auraient pas été soumis dans le cadre de la procédure d’avis conforme fixée, pour les projets numériques dont le coût total excède 9 M€, par le décret n° 2014-879 du 1er août 2014. 39 Il convient d’ajouter 24 M€ d’AE qui doivent être reportées au titre de l’année 2018, pour un total d’AE mobilisables s’élevant à 269 M€.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 31 -->
 
 ‐ la gestion des deux sessions de l’appel à projets de 2019, pour un volume financier accru ; ‐ le parachèvement de la contractualisation et la délégation effective des crédits pour les lauréats des trois appels à projets ; ‐ le suivi des projets lauréats tout au long de leur exécution.
 
@@ -522,7 +492,6 @@ Pour réussir cette montée en charge, le secrétariat du fonds indique qu’il 
 [^40]: 40 Hypothèses de calcul : augmentation de l’enveloppe de financement en AE de 200 M€ à 245 M€ ; montant constant des projets financés à 6,3 M€ ; contractualisation de la totalité des projets lauréats au titre de 2018 et de 2019 ; suivi des lauréats des deux premiers appels à projets ainsi que de la 1ère session du 3ème appel à projets. 41 Réponse aux questionnaires de la Cour, janvier 2019.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Toutefois, l’hypothèse d’une telle accélération dans la mise en œuvre du programme constitue un défi important. Au total, afin de compenser le retard pris dans l’exécution 2018, 425 M€ d’AE devraient être consommées en 2019, contre 20 M€ l’année précédente. Par ailleurs, si la gouvernance tenant à la sélection des lauréats et à la contractualisation est désormais effectivement établie, les modalités de suivi des projets demeurent à consolider.
 
@@ -537,7 +506,6 @@ L’analyse des lauréats de l’exercice 2018 révèle une diversité partielle
 [^42]: 42 Les projets portés par plusieurs étant comptabilisés au titre de chacun des ministères, la somme excède le nombre de 32 lauréats des deux premiers appels à projets. Dans ce graphique, le projet de « pôle de l’État bisontin » est inclus dans le périmètre des services du Premier ministre.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 33 -->
 
 présentent une vocation interministérielle, quatre périmètres ministériels ne sont pas directement représentés43 parmi les projets lauréats de 201844.
 
@@ -546,7 +514,6 @@ Les deux premiers appels à projets ont par ailleurs enregistré un fort déséq
 [^43]: 43 Il s’agit des périmètres : armées, Europe et affaires étrangères, outre-mer et sports. 44 Si la diversité des ministères porteurs de projets ne saurait constituer en elle-même un objectif pour la sélection des projets lauréats, elle représente un levier d’amélioration de la sélectivité des projets et de l’efficacité des projets financés.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 # 3 DÉMARCHE DE PERFORMANCE
 
@@ -565,7 +532,6 @@ S’agissant du programme 348, le tableau de bord constitué par l’équipe pro
 [^45]: 45 L’annexe du PLF pour 2018 portant sur le GPI mentionne : « pour chaque action du GPI, ceci impliquera […] des procédures exigeantes de sélection ex ante des projets et programmes, de suivi en cours de mise en œuvre et d’évaluation ex post ». 46 Il est estimé à 17,4 ans en moyenne pour les projets sélectionnés en CNIP en 2018.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 35 -->
 
 <!-- tableau id=p035-t194 pages=35 -->
 - **Titre** : Tableau n° 4 :  Critères de sélection des projets de rénovation
@@ -592,7 +558,6 @@ Pour le programme 348, le groupe projet de la DIE a prévu de fournir tout au lo
 [^47]: 47 L’un des 33 projets qui avaient été sélectionnés par le comité de pilotage a fait l’objet d’un désistement faute d’accord sur le montant et la nature des économies attendues.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Pour le programme 349, le secrétariat du fonds devrait procéder au suivi pluriannuel des projets lauréats qui ont fait l’objet d’une contractualisation. À cette fin, la DITP doit s’appuyer sur un tableau de bord d’indicateurs complété par le porteur de projet à un rythme au minimum trimestriel. Ce tableau de bord comporte à la fois des indicateurs communs à tous les projets sélectionnés et des indicateurs spécifiques, pour faciliter le suivi individualisé des projets. La bonne mise en œuvre des actions de transformation devrait conditionner l’engagement des nouvelles tranches de financement. En tant que responsable de programme, la DB est chargée du pilotage des crédits du budget opérationnel de programme et doit assurer leur mise à disposition séquencée et progressive aux porteurs de projets48. Selon l’évolution des indicateurs de projet, les versements sont susceptibles d’être adaptés voire suspendus ou interrompus en cours de projet.
 
@@ -612,7 +577,6 @@ Cette démarche de performance in itinere n’a pas été pleinement opérationn
 [^48]: 48 La convention de délégation de gestion prévoit que « le délégataire rend compte de sa gestion au délégant à une fréquence régulière […] Il s’engage à fournir toutes les informations qui seraient nécessaires au délégant, en particulier : les informations de nature à éclairer la consommation des crédits et leur programmation ».
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 37 -->
 
 #### 3.1.3 Les modalités d’une analyse ex post de la performance à affiner
 
@@ -642,7 +606,6 @@ En raison du recours aux marchés globaux de performance, cette exigence revêt 
 Les deux indicateurs du programme 348 ne répondent pas aux exigences fixées par la loi organique relative aux lois de finances en matière de performance.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 L’indicateur de « performance énergétique », qui tend à apprécier la performance énergétique des cités administratives une fois rénovées, est inopérant à court et même à moyen terme. L’impact des travaux de rénovation ne pourra effectivement être observable qu’au-delà de 2022. L’absence de cible inscrite dans les projets annuels de performances (PAP) au titre des exercices 2018 et 2019 en est l’illustration. En outre, compte tenu du caractère temporaire de la mission et, partant, de sa documentation budgétaire, l’indicateur est appelé à disparaître à compter de 2022 alors même que sa pertinence se matérialisera. Dès lors, l’indicateur « performance énergétique » ne permet la mesure, ni des résultats obtenus, ni des résultats pour les années à venir49.
 
@@ -655,7 +618,6 @@ D’une part, si l’information fournie par le sous-indicateur de « taux de s�
 [^49]: 49 L’article 51 de la loi organique relative aux lois de finances dispose que les PAP précisent les « résultats obtenus et attendus pour les années à venir mesurés au moyen d'indicateurs précis dont le choix est justifié. » 50 Source : prévision 2018 actualisée en projet annuel de performances pour 2019. 51 Il correspond au ratio nombre de projets sélectionnés / nombre de projets déposés.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 39 -->
 
 D’autre part, le périmètre du sous-indicateur de « délai d'instruction moyen des projets à compter de l'accusé de réception des dossiers complets par le comité de sélection » apparaît trop étroit pour fournir une information sur l’efficience du FTAP. Le sous-indicateur exclut effectivement du processus d’appel à projets les délais de négociation et de signature des contrats de transformation, alors même que cette étape de contractualisation se trouve à l’origine du retard observé dans la consommation des crédits du programme 349.
 
@@ -686,7 +648,6 @@ Dès lors, la gouvernance par appel à projets emporte des exigences particuliè
 [^52]: 52 Au contraire, un ratio faible dénote un choix plus strict des projets.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 La documentation budgétaire actuelle ne permet donc pas au Parlement d’appréhender correctement la performance globale de la mission Action et transformation publiques. Les indicateurs de performance du programme 349 ont trait principalement au processus d’appel à projets, tandis que ceux du programme 348 – en dépit de leur ambition – ne permettent pas de rendre compte de la performance des différentes phases d’exécution budgétaire (cf. 3.2.1).
 
@@ -708,7 +669,6 @@ La documentation budgétaire actuelle ne permet donc pas au Parlement d’appré
 [^53]: 53 En effet, le PAP 2019 précise que « le calcul de l’indicateur est réalisé sur la base des déclarations des porteurs de projets avant la réalisation effective des projets ».
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 41 -->
 
 #### 3.2.3 Un rapprochement souhaitable avec les outils de pilotage ministériels
 
@@ -721,7 +681,6 @@ Recommandation n°1 (DIE, DB, DITP) : Dans les PAP et les RAP, rapprocher les in
 [^54]: 54 De telles informations semblent moins pertinentes pour le programme 348 au vu de l’horizon de moyen ou long-terme de la performance, notamment thermique, des cités administratives rénovées.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -744,7 +703,6 @@ Cour des comptes, Rapport sur la situation et les perspectives des finances publ
 Cour des comptes, Certification des comptes de l’État (pp. 31 à 33), mai 2018, 63 p., disponible sur www.ccomptes.fr
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 43 -->
 
 #### Annexe n° 2 : les marchés globaux de performance, un instrument juridique nouveau de la commande publique
 
@@ -761,7 +719,6 @@ Le titulaire du marché est en conséquence incité à respecter les objectifs d
 [^55]: 55 L’ordonnance du 23 juillet 2015 précitée a substitué les marchés de partenariat aux contrats de partenariat et aux autres formes dites de « contrats complexes », notamment de contrats domaniaux. A compter du 1er avril 2019, leur cadre est posé par le code de la commande publique en son article L.1112-1.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Trois autres aspects contractuels fondamentaux distinguent toutefois les MGP des marchés de partenariat. À l’inverse de ces derniers, qui confient à l’opérateur économique ou à un groupement d'opérateurs économiques tout ou partie du financement de l’opération, l’administration ne recourt pas à un financement privé externe dans le cadre des MGP. Le pouvoir adjudicateur conserve par ailleurs la maîtrise d’ouvrage de l’opération et, en conséquence, les responsabilités civiles et pénales attachées à cette qualité. Les sous-traitants du titulaire d’un MGP bénéficient enfin du droit au paiement direct.
 

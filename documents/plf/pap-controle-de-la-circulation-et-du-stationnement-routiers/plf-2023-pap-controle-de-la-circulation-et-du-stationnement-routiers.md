@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -127,7 +126,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Contrôle de la circulation et du stationnement routiers
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission Présentation du compte PLF 2023 -->
 
 ## Présentation du compte
 
@@ -162,7 +160,6 @@ Loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020, arti
 Loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021, article 2.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Contrôle de la circulation et du stationnement routiers Présentation stratégique de la mission Mission 9 -->
 
 ## Présentation stratégique de la mission
 
@@ -195,7 +192,6 @@ En 2021, année encore marquée par les restrictions de déplacements dans le ca
 Ainsi, sur l’exercice précédemment mentionné, la France métropolitaine s’est classée au 14 e rang de l’Union européenne (27) en termes de mortalité routière rapportée à la population : 45 personnes ont été tuées par million d’habitants. Ce ratio est en augmentation par rapport à 2020 mais reste inférieur à celui de 2019 (50 tués/Mhab).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle de la circulation et du stationnement routiers Mission Présentation stratégique de la mission PLF 2023 -->
 
 Au sein du compte d’affectation spéciale (CAS) « Contrôle de la circulation et du stationnement routiers », le programme 751 « Structures et dispositifs de sécurité routière » participe directement à la lutte contre l’insécurité routière en contribuant à réduire le nombre de personnes tuées ou blessées sur les routes. Ce programme finance notamment le système de contrôle automatisé (radars) et l’Agence nationale de traitement automatisé des infractions (ANTAI).
 
@@ -216,12 +212,10 @@ Dans le cadre de la loi n° 2016-1547 du 18 novembre 2016 de modernisation de l
 Après la généralisation de l’AFD sur l’usage illicite de stupéfiants, l’Agence poursuivra la forfaitisation de nouveaux délits en l’étendant aux délits d’installation illicite sur le terrain d’autrui et d’occupation illicite des parties communes d’immeubles d’habitation.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Contrôle de la circulation et du stationnement routiers Présentation stratégique de la mission Mission 11 -->
 
 Enfin, le programme 754 contribue à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières et le programme 755 contribue au désendettement de l’État via un versement au budget général.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Contrôle de la circulation et du stationnement routiers Mission Équilibre du compte et évaluation des recettes PLF 2023 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -254,7 +248,6 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 (+ : excédent ; - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Équilibre du compte et évaluation des recettes Contrôle de la circulation et du stationnement routiers Mission 13 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -272,7 +265,6 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Contrôle de la circulation et du stationnement routiers Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -308,7 +300,6 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Contrôle de la circulation et du stationnement routiers Récapitulation des crédits et des emplois Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -365,10 +356,8 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contrôle de la circulation et du stationnement routiers Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Contrôle de la circulation et du stationnement routiers Récapitulation des crédits et des emplois Mission 17 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -415,7 +404,6 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 ##### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Structures et dispositifs de sécurité routière Programme n° 751 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -448,7 +436,6 @@ Au niveau national, concourent à la mise en œuvre du programme :
 Enfin, au niveau départemental, les préfectures, en liaison avec les directions départementales interministérielles, indiquent à la DSR les lieux susceptibles de devoir être équipés de dispositifs de contrôle automatisé. Elles indiquent également les itinéraires à sécuriser via la création de zones de contrôle de la vitesse, toujours signalées par un panneau, au sein desquelles des radars sont susceptibles d’être ou non présents. Elles organisent l’expression de besoin concernant les radars déplaçables, ainsi que les radars mobiles à compter de l’externalisation de leur conduite. Ces services déconcentrés sont également les interlocuteurs de la DSR pour le déploiement et l’entretien des équipements.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Structures et dispositifs de sécurité routière Présentation stratégique Programme n° 751 21 -->
 
 La hausse de la mortalité constatée en 2014 et 2015 a conduit le Premier ministre à convoquer un comité interministériel de la sécurité routière (CISR). Ce dernier a décidé, le 2 octobre 2015, d’un plan d’actions ambitieux de 22 mesures fortes comprenant notamment une refonte majeure de la stratégie radar. Cette nouvelle stratégie a pour objectif d’augmenter le nombre de zones sécurisées par des dispositifs de contrôle automatisé, en installant notamment des radars « leurres », mais également en augmentant le nombre de radars autonomes déplaçables et en augmentant l’utilisation des radars embarqués dans des véhicules banalisés en confiant leur conduite à des prestataires.
 
@@ -473,7 +460,6 @@ L’Agence poursuivra également le développement et l’exploitation des trait
 Parallèlement, l’innovation sera au cœur de l’enrichissement de l’offre de services fournie par l’ANTAI et favorisera la politique de dématérialisation et de simplification des services rendus à l’usager en améliorant les interfaces et plus généralement, l’utilisation des applicatifs afin d’en augmenter la valeur d’usage.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Structures et dispositifs de sécurité routière Programme n° 751 Présentation stratégique PLF 2023 -->
 
 La trajectoire stratégique poursuivie à moyen terme dans le cadre des marchés de prestation (programme CNT5) s’articule autour de quatre axes de modernisation, d’innovation et d’efficience :
 
@@ -498,7 +484,6 @@ Ces crédits ont également permis de faire évoluer l’application « Télép
 Les crédits du programme permettront, essentiellement en 2022 et 2023, de poursuivre la modernisation du système d’information de l’éducation routière et du permis de conduire (SI ERPC) engagée en 2020. Ce projet, approuvé par la Direction du numérique de l’État en 2019, repose sur un marché public dédié et vise à répondre au développement rapide des usages numériques, au risque d’obsolescence des différentes applications (SNPC, PGA, SPD, RESPER, AURIGE, APEP, RAFAEL, ICER, etc) et à la raréfaction des compétences disponibles pour le maintien en conditions opérationnelles de technologies vieillissantes. L’aboutissement de ce programme est indispensable pour disposer d’un système à l’état de l’art, plus évolutif et apte à répondre aux nouveaux enjeux de sécurité routière.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Structures et dispositifs de sécurité routière Présentation stratégique Programme n° 751 23 -->
 
 Enfin, et dans l’attente de l’achèvement de la refonte du SI ERPC, ils permettront également de financer les dépenses de maintenance courante et évolutive du système national du permis de conduire (SNPC).
 
@@ -513,7 +498,6 @@ Enfin, et dans l’attente de l’achèvement de la refonte du SI ERPC, ils perm
 ##### INDICATEUR 1.3 : Disponibilité des radars
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Structures et dispositifs de sécurité routière Programme n° 751 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -548,7 +532,6 @@ Mode de calcul : l’ONISR fait réaliser des mesures de vitesse sur un panel de
 Les cibles tiennent compte de l’effet sur les comportements des usagers de la route du déploiement des radars mobiles de nouvelle génération.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Structures et dispositifs de sécurité routière Programme n° 751 25 -->
 
 L’évolution de l’indicateur depuis 2009 est la suivante :
 
@@ -563,7 +546,6 @@ Les taux de dépassement de la vitesse maximale autorisée sont très élevés s
 Le bilan sur les 7 premiers mois 2022 présente une augmentation de la mortalité routière par rapport à 2019. Le nombre de morts sur les routes au 2e semestre 2019 ayant été particulièrement bas, il faut s’attendre à ce que le nombre de tués en 2022 soit plus élevé qu’en 2019. Par ailleurs, près de la moitié des départements a décidé de relever la vitesse maximale autorisée à 90 km/h sur tout ou partie de leur réseau. Le bilan 2021 a permis d’identifier une augmentation des vitesses moyennes et une différence de tendance de la mortalité routière entre les départements restés à 80 km/h et ceux avec une vitesse maximale autorisée à 90 km/h. Avec un retour à la normale des déplacements, il faut donc s’attendre à ce que les vitesses moyennes en 2022 soient plus élevées qu’en 2019.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Structures et dispositifs de sécurité routière Programme n° 751 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -609,7 +591,6 @@ Le ratio ACO/DIF vitesse pour les immatriculations françaises s’élève à 73
 Il s’inscrit en légère baisse par rapport à 2020 (-2,2 points) principalement en raison de lenteurs de l’interface de constatation des infractions : l’allongement des délais de traitement au second semestre a entraîné un report au début 2022 des envois d’ACO initiaux correspondant aux infractions relevées au dernier trimestre 2021. Les problèmes de lenteurs ont été résolus fin décembre 2021, il n’y a donc plus de retard de traitement en 2022. Toutefois, ce ratio reste tout de même très supérieur à celui de 2019 (+8,3 points) grâce à la poursuite de la réhabilitation des radars dégradés en marge des mouvements sociaux et à la modernisation du parc des radars.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Structures et dispositifs de sécurité routière Programme n° 751 27 -->
 
 #### INDICATEUR
 
@@ -634,7 +615,6 @@ En 2018 et 2019, le taux moyen de disponibilité des radars a été inférieur �
 Pour 2023 et les années suivantes, la cible de disponibilité des radars reste fixée à 93 %.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Structures et dispositifs de sécurité routière Programme n° 751 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -675,7 +655,6 @@ Pour 2023 et les années suivantes, la cible de disponibilité des radars reste 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Structures et dispositifs de sécurité routière Programme n° 751 29 -->
 
 <!-- tableau id=p029-t226 pages=29 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -723,10 +702,8 @@ Pour 2023 et les années suivantes, la cible de disponibilité des radars reste 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Structures et dispositifs de sécurité routière Programme n° 751 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 31 -->
 
 ## Justification au premier euro
 
@@ -745,7 +722,6 @@ Pour 2023 et les années suivantes, la cible de disponibilité des radars reste 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -784,7 +760,6 @@ La modernisation du système d’information de l’éducation routière et du p
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 33 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -820,7 +795,6 @@ La modernisation du système d’information de l’éducation routière et du p
 Les restes à payer concernent principalement les dépenses de maintenance, de déploiement et de pilotage des dispositifs de contrôle automatisé.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -866,7 +840,6 @@ Par ailleurs, la DSR gérait jusque-là directement un parc de radars pédagogiq
 En 2023, la DSR devra préparer une rétrocession de ces équipements aux collectivités, en s’appuyant sur le réseau territorial de l’État. Dans la continuité de ce dispositif, cette action se poursuivra, par un financement et une gestion locale de ces équipements.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 35 -->
 
 La dotation demandée pour 2023 doit permettre de financer les dépenses liées :
 
@@ -919,7 +892,6 @@ Ce poste permet d’assurer :
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLF 2023 -->
 
 ##### 2. Déploiement de nouveaux dispositifs de contrôle en remplacement de dispositifs anciens (46,3 M€ en AE et en CP)
 
@@ -972,7 +944,6 @@ Le pilotage du déploiement et du maintien en condition opérationnelle se décl
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 37 -->
 
 #### ACTION (26,4 %)
 
@@ -1022,7 +993,6 @@ La subvention pour charges de service public de 74,8 M€ permettra à l’ANTA
 La subvention pour charges d’investissement de 15 M€ permettra à l’ANTAI d’assurer la maintenance évolutive de ses applications informatiques afin d’y intégrer de nouvelles fonctions ou d’en améliorer le fonctionnement. Ces crédits étaient perçus sous la forme d’une dotation en fonds propres avant 2023.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLF 2023 -->
 
 #### ACTION (1,8 %)
 
@@ -1068,7 +1038,6 @@ Depuis la LFI 2013, le programme 751 participe aux frais de fonctionnement que s
 - les frais d’huissiers (1,32 M€ en AE et en CP).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 39 -->
 
 #### ACTION (13,0 %)
 
@@ -1110,7 +1079,6 @@ En 2023, les crédits de cette action ont pour objet de financer :
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLF 2023 -->
 
 ##### 1) Fichier national du permis de conduire (19,4 M€ en AE et en CP)
 
@@ -1137,7 +1105,6 @@ La modernisation et le fonctionnement de l’écosystème de l’éducation rout
 - Dépenses de mise en œuvre du projet d’évolution : 13,45 M€ en AE et en CP. Ces dépenses portent sur la modernisation du SI du permis de conduire et notamment le déploiement progressif du dispositif Rdv permis (plateforme de réservation permettant aux écoles de conduite et aux candidats libres de réserver en ligne des places d’examen).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 41 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1184,7 +1151,6 @@ La modernisation et le fonctionnement de l’écosystème de l’éducation rout
 ##### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1217,7 +1183,6 @@ Au total, près de 13,6 millions d’ACO initiaux PVe – hors stationnement pay
 En 2017, l’ANTAI a participé à la modernisation des équipements des forces de l’ordre en finançant 12 722 appareils smartphones/tablettes dans le cadre du projet NEO (Nouvel Équipement Opérationnel) porté par les directions générales de la gendarmerie et de la police nationales. À ce titre, l’ANTAI a signé une première convention pluriannuelle de partenariat 2017-2020 avec les deux directions générales prévoyant le financement par l’Agence de la location des nouveaux terminaux. La nouvelle convention tripartite 2021-2024 relative au financement de la location et du fonctionnement de terminaux NEO au titre du PVe, tient compte de l’augmentation de l’activité PVe (en contraventionnel et en délictuel) entre 2016 et 2020 sur la base du nombre de messages d’infraction intégrés dans le système d’information (SI) de l’ANTAI. Le nombre de terminaux dont le financement de la location et du fonctionnement est assuré par l’ANTAI passe ainsi à 16 578.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Contrôle et modernisation de la politique de la circulation et du Présentation stratégique stationnement routiers Programme n° 753 45 -->
 
 Au 1er janvier 2018, la décentralisation et la dépénalisation du stationnement payant sont entrées en vigueur en application de l’article 63 de la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM). Cette réforme donne aux collectivités la pleine compétence en matière de réglementation du stationnement payant et implique la suppression du procès-verbal (PV) à 17 euros en cas de non-respect des règles de paiement du stationnement. Le stationnement payant sur voirie est dépénalisé et l’usager qui ne règle pas son stationnement doit désormais s’acquitter d’une redevance pour occupation du domaine public appelée «  forfait de post-stationnement » ou FPS. Dans le cadre de cette réforme, l’ANTAI a développé un nouveau système d’information et mis en place un conventionnement avec les collectivités qui se sont engagées dans la décentralisation du stationnement payant.
 
@@ -1240,7 +1205,6 @@ La déléguée interministérielle à la sécurité routière, responsable de pr
 ##### INDICATEUR 1.1 : Taux de transformation des infractions relevées par les dispositifs de verbalisation électronique de l’État en avis de contravention
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1283,7 +1247,6 @@ Mode de calcul :
 - Une cible de 100 % ne peut être atteinte dans la mesure où le taux demeure tributaire de la saisie initiale des données effectuées lors de la verbalisation ainsi que des retours d’informations des fichiers d’immatriculation interrogés lorsqu’il n’y a pas d’interception par l’agent de la personne en infraction.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Contrôle et modernisation de la politique de la circulation et du Présentation des crédits et des dépenses fiscales stationnement routiers Programme n° 753 47 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1312,7 +1275,6 @@ Mode de calcul :
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p048-t226 pages=48 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1349,7 +1311,6 @@ Mode de calcul :
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Contrôle et modernisation de la politique de la circulation et du Justification au premier euro stationnement routiers Programme n° 753 49 -->
 
 ## Justification au premier euro
 
@@ -1365,7 +1326,6 @@ Mode de calcul :
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1401,7 +1361,6 @@ Mode de calcul :
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Contrôle et modernisation de la politique de la circulation et du Justification au premier euro stationnement routiers Programme n° 753 51 -->
 
 ### Justification par action
 
@@ -1449,14 +1408,12 @@ La subvention pour charges de service public permettra de couvrir les charges li
 - à la généralisation des AFD,
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Justification au premier euro PLF 2023 -->
 
 La dotation en fonds propres permettra de financer la maintenance évolutive des applications informatiques.ainsi que les développements informatiques liés à la généralisation des AFD.
 
 En 2023, l’ANTAI bénéficiera au total d’un financement de l’État de 122,2 M€, en tenant compte des dotations versées par les programmes de la Délégation à la sécurité routière.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Contrôle et modernisation de la politique de la circulation et du Justification au premier euro stationnement routiers Programme n° 753 53 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1489,7 +1446,6 @@ En 2023, l’ANTAI bénéficiera au total d’un financement de l’État de 122
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p054-t140 pages=54 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -1509,7 +1465,6 @@ En 2023, l’ANTAI bénéficiera au total d’un financement de l’État de 122
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Contrôle et modernisation de la politique de la circulation et du Opérateurs stationnement routiers Programme n° 753 55 -->
 
 ## Opérateurs
 
@@ -1546,7 +1501,6 @@ Au titre de la subvention versée par le programme 751, l’ANTAI est chargée 
 L’ANTAI assure également le déploiement du procès-verbal électronique (PVe) au sein des services de l’État et des collectivités ainsi que le traitement des messages d’infractions émis par ce biais. L’objectif principal de cette réforme était de moderniser substantiellement, au profit des forces de l’ordre et des polices municipales, la gestion des amendes en substituant au carnet à souche des outils nomades plus performants.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Opérateurs PLF 2023 -->
 
 L’achèvement du déploiement des outils de verbalisation électronique auprès des forces de l’ordre est effectif depuis juin 2012. Le déploiement du dispositif auprès des collectivités territoriales et les partenariats de l’agence ne cessent quant à eux de progresser.
 
@@ -1581,7 +1535,6 @@ En 2021, l’ANTAI a envoyé 11 millions d’avis de paiement initiaux de FPS po
 siècle, l’ANTAI a désormais pour mission de traiter les contraventions pour non-désignation des conducteurs par les personnes morales ainsi que les nouveaux délits forfaitisés.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Contrôle et modernisation de la politique de la circulation et du Opérateurs stationnement routiers Programme n° 753 57 -->
 
 Depuis novembre 2018, l’ANTAI met en œuvre la procédure de forfaitisation des délits pour trois infractions routières  : conduite sans assurance, conduite sans permis ou avec un permis ne correspondant pas à la catégorie du véhicule.
 
@@ -1608,7 +1561,6 @@ Le rapport annuel d’activité portant sur l’exercice 2021 a été adopté p
 L’ANTAI poursuivra en 2023 la modernisation et la sécurisation de la chaîne de traitement des infractions ainsi que son adaptation à de nouvelles natures d’infraction ou à de nouveaux équipements afin de lui permettre de répondre de manière efficace et réactive aux nouveaux besoins de l’État et des collectivités locales.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Opérateurs PLF 2023 -->
 
 À ce titre, après le déploiement de l’AFD sur l’usage illicite de stupéfiants, l’installation illicite sur le terrain d’autrui et l’occupation illicite des parties communes d’immeubles d’habitation, l’Agence devra répondre à la demande gouvernementale de généralisation des amendes forfaitaires délictuelles (AFD) à l’ensemble des délits sanctionnés par des peines inférieures à un an d’emprisonnement, sous réserve de la version définitive du texte (LOPMI) qui sera adoptée .
 
@@ -1644,7 +1596,6 @@ Le PLF 2023 prévoit le maintien de la subvention du programme 751 (89,8 M€) 
 En 2022, le financement de l’État à l’agence nationale de traitement automatisé des infractions (ANTAI) au titre des investissements est de 16 M€ alors que le financement de l’actif par l’État dans le tableau de sa situation patrimoniale est de 17 M€. Cet écart s’explique par le financement de 1 M€ par le MTE au titre de la provision LOM.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Contrôle et modernisation de la politique de la circulation et du Opérateurs stationnement routiers Programme n° 753 59 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -1676,7 +1627,6 @@ S’agissant des emplois hors plafond financés sur recettes propres, il est pr�
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BECHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1701,7 +1651,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 1Le montant de 71 M€ correspond aux 170 M€ reversés en application du b) du 2° du B du I de l’article 49 de la loi n° 2005-1719 du 30 novembre 2005 de finances pour 2006, minorés de 99 M€ représentant la compensation de la perte nette de recettes de l’État constatée en application du VI de l’article 63 de la loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour Présentation des crédits et des dépenses fiscales Programme n° 754 routières 63 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1730,7 +1679,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p064-t226 pages=64 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1761,7 +1709,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour Justification au premier euro Programme n° 754 routières 65 -->
 
 ## Justification au premier euro
 
@@ -1777,7 +1724,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1813,7 +1759,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour Justification au premier euro Programme n° 754 routières 67 -->
 
 ### Justification par action
 
@@ -1857,7 +1802,6 @@ Le montant de ces dépenses correspond au niveau estimé des recettes encaissée
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Désendettement de l'État Programme n° 755 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1874,7 +1818,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 Ce versement intègre également une fraction du produit des amendes forfaitaires perçues par la voie de systèmes automatiques de contrôle et de sanction qui compense la perte de recettes pour l’État à la suite de la mise en œuvre de la décentralisation du stationnement payant en application de la loi du 27 janvier 2014 de modernisation de l’action publique territoriales et d’affirmation des métropoles.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Désendettement de l'État Programme n° 755 71 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1903,7 +1846,6 @@ Ce versement intègre également une fraction du produit des amendes forfaitaire
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Désendettement de l'État Programme n° 755 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p072-t226 pages=72 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1934,7 +1876,6 @@ Ce versement intègre également une fraction du produit des amendes forfaitaire
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Désendettement de l'État Programme n° 755 73 -->
 
 ## Justification au premier euro
 
@@ -1950,7 +1891,6 @@ Ce versement intègre également une fraction du produit des amendes forfaitaire
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Désendettement de l'État Programme n° 755 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1986,7 +1926,6 @@ Ce versement intègre également une fraction du produit des amendes forfaitaire
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Désendettement de l'État Programme n° 755 75 -->
 
 ### Justification par action
 

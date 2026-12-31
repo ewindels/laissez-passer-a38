@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -167,7 +166,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Sécurités
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurités Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -194,7 +192,6 @@ Enfin, le déploiement d’outils de travail en mobilité sera poursuivi, à l�
 Au-delà de la prise en charge de la délinquance du quotidien, qui reste la priorité absolue du gouvernement, les forces de sécurité intérieure seront dotées de moyens supplémentaires pour faire face aux nouveaux enjeux. À ce titre, des mesures particulières seront prises pour améliorer encore le traitement des violences intrafamiliales et la prise en charge des victimes. Au sein de la gendarmerie, la généralisation des maisons de protection des familles (MPF) sera achevée à la fin de l’année 2022, à raison d’une par département. L’effort de formation à l’accueil et au recueil de la parole des victimes, mais aussi l’attention portée par les forces de l’ordre aux suites judiciaires données à ces actes inqualifiables, seront également poursuivis, tandis que des enquêteurs dédiés à cette problématique seront créés au sein de la police nationale.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Sécurités Mission 9 -->
 
 Le renouvellement des moyens de maintien de l’ordre et d’intervention sera poursuivi, à l’image de la densification des pelotons de surveillance et d’intervention de la gendarmerie, du renouvellement de l’équipement de la police nationale et des moyens mobiles des deux forces, notamment les blindés de la gendarmerie.
 
@@ -215,7 +212,6 @@ Une meilleure conciliation des obligations professionnelles et de l’impératif
 La fidélisation des agents et des militaires passera également par la reconnaissance de leur engagement au service de la sécurité des Français. Les protocoles prévoient ainsi des revalorisations de grilles indiciaires mais également l’augmentation de primes et d’indemnités, à l’image de l’augmentation de la prime attribuée aux officiers de police judiciaire, de l’indemnité journalière d’absence temporaire ou de la prime pour le travail de nuit des policiers. Au-delà, la prise de responsabilité sera mieux reconnue, grâce notamment à des parcours de carrières fluidifiés pour les encadrants de la police scientifique et une augmentation de l’indemnité de responsabilité et de performance des officiers de la police nationale et des commissaires. Concernant la gendarmerie, la prime de qualification supérieure sera déplafonnée et l’indemnité de fonction et de responsabilité revalorisée.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurités Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### Préparer la sécurité civile aux défis de demain
 
@@ -242,7 +238,6 @@ En outre, ce budget permettra à la sécurité civile de structurer ses système
 Une autre ambition majeure de la sécurité civile vise à renforcer la position centrale du ministère de l’Intérieur dans la gestion des crises. La persistance de la menace terroriste ou l’occurrence accélérée des risques naturels rendent nécessaire la définition d’une position centrale du ministère dans la gestion des crises, comme l’organisateur incontournable de la gestion de crise au sein d’une CIC « augmentée » avec des préfets confortés comme pilotes uniques de la gestion des crises sur le territoire et grâce à des mesures de professionnalisation d’une véritable filière des acteurs de la gestion de crise.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Sécurités Mission 11 -->
 
 ##### Lutter contre l’insécurité routière pour sauver des vies
 
@@ -276,7 +271,6 @@ La lutte contre l’insécurité routière demeure une préoccupation majeure du
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurités Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### OBJECTIF 2 : (P176.2/P152.2) Renforcer l'activité des services pour mieux combattre la délinquance
 
@@ -327,7 +321,6 @@ La lutte contre l’insécurité routière demeure une préoccupation majeure du
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Sécurités Mission 13 -->
 
 ##### OBJECTIF 5 : Assurer l'efficacité et l'efficience des dispositifs de lutte contre les feux de forêt (P161)
 
@@ -343,7 +336,6 @@ La lutte contre l’insécurité routière demeure une préoccupation majeure du
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurités Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -453,10 +445,8 @@ La lutte contre l’insécurité routière demeure une préoccupation majeure du
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Sécurités Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurités Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -551,10 +541,8 @@ La lutte contre l’insécurité routière demeure une préoccupation majeure du
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Sécurités Mission 17 -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sécurités Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -606,7 +594,6 @@ La lutte contre l’insécurité routière demeure une préoccupation majeure du
 ##### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Police nationale Programme n° 176 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -641,7 +628,6 @@ La programmation budgétaire prend également en compte la montée en puissance 
 Cette stratégie est déclinée dans le protocole pour la modernisation des ressources humaines de la police nationale signé à l’unanimité par l’ensemble des organisations syndicales représentatives de la police nationale le 2 mars 2022, dont la mise en œuvre a débuté en 2022 et se poursuit en 2023 et au-delà. Cette feuille de route prévoit notamment des actions destinées à mieux prendre en compte les difficultés particulières auxquelles sont confrontés les policiers sur le terrain et dans leur quotidien et à valoriser leurs compétences métiers (valoriser la filière investigation, le travail de nuit, instaurer une indemnité de sujétion spéciale pour les personnels administratifs et techniques…). Elle vise également à renforcer l’encadrement en valorisant mieux la prise de responsabilités (conforter les fonctions d’encadrement du corps d’encadrement et d’application, fluidifier les parcours des encadrants de la police scientifique, revaloriser l’indemnité de responsabilité et de performance des officiers et des commissaires...), à améliorer les règles de mobilité pour assurer une meilleure répartition des effectifs sur le territoire (poursuite de l’expérimentation de l’indemnité temporaire de mobilité, à revaloriser l’indemnisation de fidélisation pour les agents CEA en Île-de-France, gratuité sur les lignes ferroviaires nationales dans le cadre de l’offre dite «  loisirs » accompagnée d’une contribution à la sécurisation des transports). Enfin, il s’agit de faciliter la conciliation vie professionnelle / vie privée tout en améliorant la qualité de vie au travail des agents. Ce protocole vise notamment à faciliter l’installation des agents par une offre de services élargie en matière de logement (renforcement de la politique du prêt à taux zéro facilitant l’acquisition d’une résidence principale, augmentation du nombre de réservations de logements auprès des bailleurs sociaux, création d’une offre de colocation pour l’accueil des jeunes policiers) et à développer les solutions en matière de garde d’enfants (mise à disposition de places de crèche supplémentaires et généralisation à l’ensemble du territoire de l’offre de garde dédiée aux enfants des agents travaillant en horaires atypiques). Les mesures du protocole sont financées par les crédits alloués dans le cadre de la LOPMI.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Police nationale Programme n° 176 21 -->
 
 ##### La deuxième priorité consiste à pérenniser l’effort de modernisation des conditions de travail des policiers engagé ces dernières années.
 
@@ -662,7 +648,6 @@ La programmation budgétaire 2023-2027, enfin, prend en compte la tenue en Franc
 ##### INDICATEUR 1.3 : Évolution du nombre de crimes et délits commis à l’encontre des personnes dépositaires de l’autorité publique
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Police nationale Programme n° 176 Présentation stratégique PLF 2023 -->
 
 ##### OBJECTIF 2 : Renforcer l'activité des services pour mieux combattre la délinquance
 
@@ -703,7 +688,6 @@ La programmation budgétaire 2023-2027, enfin, prend en compte la tenue en Franc
 ##### INDICATEUR 6.1 : Nombre de bénéficiaires de l’indemnité journalière d’absence temporaire (IJAT)
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Police nationale Programme n° 176 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -732,7 +716,6 @@ Deux autres indicateurs sont également intégrés dans la maquette de performan
 La finalité de cet objectif est d’évaluer la performance du service de la police nationale en matière de lutte contre l’insécurité. Pour la police nationale, deux indicateurs sont associés à cet objectif :
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLF 2023 -->
 
 L’indicateur 1.1 « évolution du nombre de crimes et délits de victimes en matière d’atteintes volontaires à l’intégrité physique (AVIP) constaté en zone police » mesure les faits relatifs aux violences aux personnes, qu’il s’agisse de vols à main armée, de violences physiques non crapuleuses (telles les violences intrafamiliales) ou de violences sexuelles, notamment dans les transports en commun.
 
@@ -772,7 +755,6 @@ Mode de calcul :
 Les données (nature d’infraction et indexation 4001) sont renseignées directement par les agents lors de la prise de plainte ou lors de la rédaction du procès-verbal de la constatation d’une infraction dans le logiciel de rédaction des procédures de la police nationale (LRPPN), qui alimente la base STIC-FCE 4001. Le ministère de la justice ne participe pas à l’alimentation du STIC-FCE, mais communique des décisions quant à la destination d’un individu mis en cause dans une procédure (laissé libre ou écroué). Les indicateurs sont construits sur la base du lieu d’enregistrement des infractions. Les données concernent la France entière, DOM COM compris.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Police nationale Programme n° 176 25 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -813,7 +795,6 @@ Les consolidations effectuées par le SSMSI après la remontée de données, ain
 Sources des données : DCPJ, SSMSI — STIC-FCE 4001.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLF 2023 -->
 
 Mode de calcul :
 
@@ -862,7 +843,6 @@ Les données (nature d’infraction et indexation 4001) sont renseignées direc
 Plusieurs actions peuvent contribuer à la baisse du nombre de crimes et délits commis à l’encontre des personnes dépositaires de l’autorité publique dans l’exercice de leurs fonctions. Le ministre de l’intérieur a généralisé le port de la caméra-piéton au sein des forces de sécurité intérieure. Ainsi, 14 953 caméras ont été déployées en 2021. À compter de 2022, il est prévu l’acquisition de caméras sur trois ans afin d’équiper l’ensemble des agents de voie publique. L’usage des caméras piétons peut-être dissuasif. Il permet également de prouver une infraction, la conformité de l’action des policiers et de prévenir une escalade.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Police nationale Programme n° 176 27 -->
 
 La police nationale accompagne et forme aussi les élus locaux à la gestion des comportements agressifs et à la désescalade des conflits. Ce dispositif conjugue l’expertise des négociateurs du RAID et la maîtrise des problématiques des zones police. L’école nationale supérieure de la police nationale (ENSP) assure la formation des élus des grandes métropoles. La sécurité publique est chargée d’accompagner les élus des circonscriptions de son ressort de compétence. L’objectif est de fournir aux élus l’ensemble des clés de compréhension pour anticiper et désamorcer les conflits, faciliter le dialogue et rétablir la communication avec la ou les personnes en cause.
 
@@ -889,7 +869,6 @@ Pour la police nationale, sept indicateurs rattachés à cette mission permetten
 - les indicateurs 2.4 et 2.5 (respectivement « recentrage des forces sur leur cœur de métier » et « délai moyen d’intervention ») permettent de mesurer la performance opérationnelle des forces de police sur le terrain.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLF 2023 -->
 
 - L’indicateur 2.6 « nombre d’heures de patrouille de voie publique effectuées par la police nationale » mesure la présence des policiers sur la voie publique ainsi que dans les transports en commun. À noter, le service national de la police ferroviaire (SNPF) et les brigades des chemins de fer (BCF), effectifs de la DCPAF, passent plus de 50 % de leur activité en patrouille et opérations de sécurité dans les différents réseaux ferrés de métropole et dans les différentes gares de transport en commun. La présence des effectifs de la police nationale sur la voie publique a un effet préventif et dissuasif.
 
@@ -932,7 +911,6 @@ Afin de poursuivre les efforts concernant les taux d’élucidation des vols ave
 - renforce ses capacités d’action par la formation de policiers « polyvalents » capables des constatations et le développement de bases techniques départementales pour un recours plus systématique à la police technique et scientifique ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Police nationale Programme n° 176 29 -->
 
 - accélère la diffusion et le recoupement des renseignements, en multipliant, dans le cadre de la police de sécurité du quotidien et des actions partenariales avec les acteurs locaux.
 
@@ -979,7 +957,6 @@ Mode de calcul :
 Afin d’orienter à la hausse le nombre de personnes mises en cause, notamment dans le domaine des trafics et reventes de produits stupéfiants, la police nationale mobilise l’ensemble de ses unités (sûretés départementales et urbaines, renseignement territorial, offices centraux et groupes interministériels de recherches – GIR) contre les acteurs de cette économie souterraine et concentre ses efforts dans les secteurs les plus exposés, notamment dans les zones de sécurité prioritaires (ZSP) et les quartiers de reconquête républicaine (QRR). Pour lutter contre le trafic de stupéfiants et agir au plus près des territoires, une série de mesures concrètes ont été mises en place  : création d’un office anti-stupéfiant, l’OFAST, déploiement des cellules du renseignement opérationnel sur les stupéfiants (CROSS), renforcement des brigades cynophiles de recherche en matière de stupéfiants, cartographie des points de deal, généralisation de l’amende forfaitaire délictuelle. En ciblant les consommateurs aux abords des points de vente, les forces de sécurité intérieure exercent une pression constante sur les réseaux de distribution de stupéfiants. Par ailleurs, elles contribuent par leur présence à l’occupation de l’espace public ainsi qu’à la réappropriation des quartiers les plus défavorisés.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLF 2023 -->
 
 Pour maintenir à la hausse le nombre de procédures réalisées à l’encontre des trafiquants de migrants qui permettent le démantèlement des filières d’immigration clandestine, la police nationale peut s’appuyer sur le travail de collecte et d’enquête des services territorialement compétents et sur les brigades mobiles de la police aux frontières, notamment en matière de fraude documentaire et d’emploi d’étrangers sans titre. Elle dispose également de l’office central pour la répression de l’immigration irrégulière et de l’emploi d’étrangers sans titre (OCRIEST). De nouvelles mesures en matière de sécurisation des frontières doivent être adoptées avec la loi d’orientation et de programmation du ministère de l’intérieur (LOPMI).
 
@@ -1032,7 +1009,6 @@ Afin de maintenir l’orientation à la hausse du taux de couverture des cambrio
 - de poursuivre la modernisation des plateaux techniques et des laboratoires de police scientifique (LPS). De nouveaux équipements, actuellement ou prochainement déployés, sont susceptibles d’influer sur le niveau de ces taux en 2023.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Police nationale Programme n° 176 31 -->
 
 #### INDICATEUR
 
@@ -1085,7 +1061,6 @@ Mode de calcul :
 Somme des délais d’interventions/Nombre d’interventions effectuées.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1137,7 +1112,6 @@ Lors de leurs missions, les forces de sécurité assurent la sécurité du quoti
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Police nationale Programme n° 176 33 -->
 
 Précisions méthodologiques
 
@@ -1189,7 +1163,6 @@ L’indicateur 3.1.2 «  part d’engagement des forces mobiles en maintien 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -1238,7 +1211,6 @@ Source des données : DCSP, PP et DCCRS
 Mode de calcul : Somme au 31/12/N
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Police nationale Programme n° 176 35 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1283,7 +1255,6 @@ L’objectif est de renforcer la communication de la police nationale sur la qua
 - l’indicateur 5.1.2 « taux d’obtention d’un rendez-vous dans les 10 jours après une préplainte en ligne » mesure la capacité des services de police à finaliser l’enregistrement des plaintes dans des délais réduits.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLF 2023 -->
 
 - l’indicateur 5.1.3 « Nombre de signalements externes reçus par l’IGPN via la plateforme dédiée ». La plate-forme de signalements (PFS) permet aux usagers de saisir l’IGPN. Créée en 2013 dans une logique d’amélioration du lien entre la police et la population, cette plateforme est un service administratif proposé à l’usager sur internet via un formulaire en ligne, accessible sur le site du ministère de l’Intérieur. La PFS ne constitue ni un service de plainte, ni un service d’enquête, ni un service d’urgence.
 
@@ -1342,7 +1313,6 @@ Sources des données  : Extraction du logiciel de rédaction des procédures L
 Mode de calcul : (Nombre de préplaintes en ligne pour lesquelles le délai avant enregistrement de la plainte est inférieur ou égal à 10 jours/Nombre des préplaintes en ligne ayant donné lieu à plainte)*100.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Police nationale Programme n° 176 37 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1387,7 +1357,6 @@ Le décret 61-1066 du 26 septembre 1961 institue l’indemnité journalière d�
 Le protocole pour la modernisation des ressources humaines de la police nationale signé le 2 mars 2022 prévoit l’intégration de l’IJAT à la rémunération. Elle sera également revalorisée.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Police nationale Programme n° 176 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1416,7 +1385,6 @@ Somme des agents éligibles au 31/12/N à l’indemnité journalière d’absenc
 Le nombre d’unités de force mobile devant s’accroître, le nombre de bénéficiaire de l’indemnité journalière d’absence temporaire (IJAT) va évoluer.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 39 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1476,7 +1444,6 @@ Le nombre d’unités de force mobile devant s’accroître, le nombre de béné
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p040-t372 pages=40-41 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -1532,10 +1499,8 @@ Le nombre d’unités de force mobile devant s’accroître, le nombre de béné
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 41 -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p042-t226 pages=42 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1609,10 +1574,8 @@ Le nombre d’unités de force mobile devant s’accroître, le nombre de béné
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Police nationale Programme n° 176 43 -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1640,7 +1603,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 45 -->
 
 ## Justification au premier euro
 
@@ -1677,7 +1639,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
 Les crédits de titre 2 pour 2023 s’élèvent à 10 833,7 M€ en autorisation d’engagement (AE) et crédits de paiement (CP). Ils sont en augmentation de 4,97 % par rapport aux crédits inscrits en LFI 2022.
 
@@ -1723,7 +1684,6 @@ Ces crédits permettront également le financement des dépenses de fonctionneme
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 47 -->
 
 <!-- tableau id=p047-t164 pages=47 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1759,7 +1719,6 @@ Concernant les dépenses de personnel, le solde des transferts s’élève à -1
 - le recrutement d’un conducteur au profit du cabinet du secrétariat général (SG) avec le transfert d’un ETPT et 31 226 € HCAS du programme 176 vers le programme 216 « Conduite et pilotage des politiques de l’intérieur ».
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1812,7 +1771,6 @@ L’évolution du plafond d’emplois du programme 176 est la suivante :
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 49 -->
 
 En 2023, les effectifs de la police nationale progresseront de 1 907 emplois, à périmètre constant, ces créations d’emplois participant au renfort des forces de sécurité intérieure. La politique de substitution des personnels actifs affectés sur des fonctions administratives par des personnels administratifs et techniques se poursuit.
 
@@ -1858,7 +1816,6 @@ Le schéma d’emplois négatif sur la catégorie des actifs A+ comprenant les c
 La catégorie « Services régionaux » regroupe les services interrégionaux et supra régionaux (SGAMI Île-de-France) et directions zonales ainsi que les directions territoriales de la police nationale (DTPN), la préfecture de police de Paris, exception faite de la direction de la sécurité de proximité de l’agglomération parisienne (DSPAP) et de la direction de l’ordre public et de la circulation (DOPC).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
 La catégorie « Services départementaux » rassemble les directions départementales de la sécurité publique et de la police aux frontières (DDSP et DDPAF), les secrétariats généraux pour l’administration de la police outre-mer, ainsi que la direction de la sécurité de proximité de l’agglomération parisienne (DSPAP) et la direction de l’ordre public et de la circulation de la préfecture de police de Paris.
 
@@ -1899,7 +1856,6 @@ La prévision d’exécution en ETP tient compte du retrait des apprentis dans 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 51 -->
 
 <!-- tableau id=p051-t136 pages=51 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -1948,7 +1904,6 @@ La contribution versée au titre de la subvention d’équilibre au fonds spéci
 La dépense prévisionnelle relative à l’allocation d’aide au retour à l’emploi est estimée à 13,9 M€ pour 1 309 bénéficiaires.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p052-t150 pages=52 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2000,7 +1955,6 @@ La ligne « Autres » de la catégorie de dépenses « Autres variations de d
 - la diminution de -0,8 M€ est attendue en 2023 sur la dépense au titre l’indemnité de départ volontaire compte tenu de son remplacement par le dispositif de la rupture conventionnelle depuis 2021 ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 53 -->
 
 - l’augmentation de la prévision de dépenses liées à la réserve civile à hauteur de +8,4 M€. Les crédits ouverts au titre de la rémunération des réservistes s’élèvent à 37,5 M€ en 2023 ;
 
@@ -2049,7 +2003,6 @@ Les dépenses et réductions de recettes suivantes sont exclues du calcul des co
 - les dépenses de rémunération des cadets pour 3,2 M€ (incluses dans la catégorie d’emplois des policiers adjoints), correspondants à l’allocation d’études et aux charges afférentes.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p054-t161 pages=54-55 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -2103,14 +2056,12 @@ Les dépenses et réductions de recettes suivantes sont exclues du calcul des co
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 55 -->
 
 Le montant des mesures catégorielles s’élève à 84,70 M€ hors CAS Pensions pour 2023, dont 72,40 M€ au titre du Protocole pour la modernisation des ressources humaines de la Police nationale signé le 2 mars 2022 qui comprend la réforme de la rémunération des psychologues de la police nationale (3,74 M€). Les mesures nouvelles seront mises en œuvre sous réserve de l’avis favorable du guichet unique.
 
 Le PLF pour 2023 poursuit la mise en œuvre des protocoles précédents. Le protocole de 2016 pour la valorisation des carrières, des compétences et des métiers dans la police nationale est estimé à 4,21 M€ en 2023. Le protocole social signé le 19 décembre 2018 par le ministre de l’intérieur avec les organisations représentatives du corps d’encadrement et d’application est estimé à 0,66 M€ en 2023, au titre de la poursuite de la réforme de la filière d’investigation et des mesures en faveur de la police technique et scientifique.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
 Les mesures du Beauvau de la sécurité, présentées en 2021, sont également suivies et s’élèvent à 5,24 M€ en 2023, correspondant notamment à la poursuite de la mise en œuvre du plan en faveur des personnels administratifs, techniques et scientifiques (1,28 M€) et de la revalorisation des policiers adjoints (1,64 M€).
 
@@ -2145,7 +2096,6 @@ Ces deux mesures en faveur du logement contribuent à une fidélisation des pers
 En 2023, l’enveloppe prévue s’élève à 25,19 M€ en AE et 24,32 M€ en CP.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 57 -->
 
 ##### Dépenses pour la famille
 
@@ -2162,7 +2112,6 @@ Les autres dépenses sociales (dépenses diverses liées au logement, AIPH, sout
 Le programme de mobilisation contre le suicide (PMS) bénéficie d’un budget d’1 M€ pour permettre le financement des actions de prévention, de formation, d’amélioration des conditions de travail, des réseaux de soins et de soutien, de management et de partenariats, qui sont autant de ressources dans la lutte contre le suicide.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -2209,7 +2158,6 @@ L’opération de Meaux comprend la construction d’une annexe des services de 
 L’opération de Saint-Louis correspond à la construction d’un hôtel de police pour 65 agents. Cet immeuble de 1 700 m² de surface hors œuvre nette pour un montant de 11,87 M€ a été livré le 1er mars 2011.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 59 -->
 
 <!-- tableau id=p059-t155 pages=59 lignes=AE|CP -->
 - **Titre** : La convention-cadre a été signée en 2007 et la LOA est conclue jusqu’en 2041.
@@ -2256,7 +2204,6 @@ L’opération de Voiron, pour un montant total de 15,3 M€ TTC, comprend la c
 L’opération de Meyzieu concerne la construction d’un commissariat de police de 2 324 m² de SHON, pour 90 agents, pour une dépense totale de 16,3 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p060-t141 pages=60 lignes=AE|CP -->
 - **Unité** : (en millions d'euros)
@@ -2290,7 +2237,6 @@ L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond �
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 61 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2328,7 +2274,6 @@ En 2023, les CP demandés sur AE antérieures à 2023 représentent 468,7 M€,
 De la même manière, les estimations de CP 2023, 2024, et au-delà sur engagements non couverts au 31/12/2021 concernent principalement l’immobilier tant en titre 3 (baux pluriannuels) qu’en titre 5.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -2366,7 +2311,6 @@ Les effectifs des compagnies républicaines de sécurité, sécurité publique e
 La fonction « renseignement » intègre par convention la totalité des effectifs de la direction générale de la sécurité intérieure (DGSI) et du service national des enquêtes administratives de sécurité (SNEAS). À Paris et dans les départements de la petite couronne, la fonction « renseignement » est en outre assurée par une partie des effectifs de la direction du renseignement de la préfecture de police. Dans le reste du territoire, les effectifs des services du renseignement territorial de la sécurité publique et des directions territoriales ultra-marines y concourent également.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 63 -->
 
 <!-- tableau id=p063-t156 pages=63 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2424,7 +2368,6 @@ Cette répartition indicative des effectifs est issue des données restituées p
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
 #### ACTION (3,1 %)
 
@@ -2472,7 +2415,6 @@ Cette répartition indicative des effectifs est issue des données restituées p
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 65 -->
 
 #### ACTION (8,2 %)
 
@@ -2510,7 +2452,6 @@ Par convention, la totalité des effectifs de la police aux frontières (PAF) es
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
 #### ACTION (21,8 %)
 
@@ -2552,7 +2493,6 @@ Par convention, la totalité des effectifs de la direction centrale de la police
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 67 -->
 
 #### ACTION (32,8 %)
 
@@ -2576,7 +2516,6 @@ La sous-action « Gestion des ressources humaines, formation et soutien des per
 La sous-action « Gestion des moyens » concerne les activités centrées sur les équipements et les infrastructures, l’informatique et la gestion financière centralisée du programme. Le service concerné est principalement la direction des ressources et des compétences de la police nationale (DRCPN) et la préfecture de police de Paris.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p068-t156 pages=68 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2629,7 +2568,6 @@ Les dépenses de fonctionnement des services concernent les postes suivants :
 - en termes de recrutement, l’enjeu est de disposer de candidats en nombre suffisant, et en qualité affirmée. S’agissant des incorporations en écoles, les objectifs restent élevés en 2023. En effet, l’annonce récente d’un recrutement supplémentaire de 1 900 effectifs (notamment gardiens et PA) en 2023 aura un impact pour les structures de formation initiale de la DCRFPN.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 69 -->
 
 Un premier concours interne d’accès au corps d’encadrement et d’application (CEA) destiné aux agents des 3 fonctions publiques (d’État, territoriale et hospitalière) est ouvert depuis septembre 2020.
 
@@ -2654,7 +2592,6 @@ La mise à disposition de nouveaux systèmes d’information européens (EES, ET
 La réforme des voies d’avancement du corps d’encadrement et d’application a eu pour conséquence la suppression de l’ancienne formation préalable aux examens de brigadier chef. Dorénavant dispensée à l’issue de l’obtention du grade, cette nouvelle formation sera suivie par des milliers de promus en 2023. Elle intégrera les dernières mises à jour en matière de management, avec notamment l’intégration d’un nouveau référentiel et offrira une initiation aux formations « la coordination d’équipe » et « les sentinelles ». Les formations de major et de major RULP seront, elles aussi, intégralement révisées.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
 Concernant la formation continue des psychologues, elle continuera à être déployée en 2023 autour des techniques de traitement du syndrome de stress post-traumatique (dite EMDR : désensibilisation et retraitement par le mouvement des yeux) et la mise en œuvre de séances de supervision. Par ailleurs, un projet est à l’étude concernant une formation des psychologues de la DCRFPN à l’animation d’ateliers « d’affirmation de soi », destinés aux élèves gardiens de la paix.
 
@@ -2683,7 +2620,6 @@ Une formation de référent maintien de l’ordre (MO) a été conçue, dispens�
 Une formation « d’intervenants dits de premier niveau » (une journée) dispensée par les référents MO permet aux policiers généralistes de s’approprier les manœuvres élémentaires et l’utilisation des équipements de protection les plus courants (casques, boucliers).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 71 -->
 
 Une formation au profit des personnels spécialisés (compagnies départementales d’intervention, compagnies d’intervention parisiennes...), actuellement en cours de finalisation, va par ailleurs compléter la formation des intervenants, laquelle intégrera l’utilisation tactique et rationalisée des moyens lacrymogènes.
 
@@ -2722,7 +2658,6 @@ Les autres dépenses concernent l’alimentation des écoles, l’alimentation d
 - les frais d’investigation, de renseignement, de protection et d’intervention (4,71 M€ en AE et en CP). Ces frais liés aux missions d’investigation, de renseignement, de protection et d’intervention (FIRPI-FRIJ) sont constants.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
 ##### Dépenses relatives aux moyens mobiles : 119,71 M€ en AE et 119,26 M€ en CP
 
@@ -2753,7 +2688,6 @@ Par ailleurs, 43,86 M€ en AE et 40,48 M€ en CP sont prévus pour les achat
 Enfin, les achats d’équipements et de fournitures pour la police technique et scientifique représentent 8,13 M€ en AE et 7,82 M€ CP.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 73 -->
 
 ##### Dépenses numériques, informatiques et technologiques : 170,59 M€ en AE et 170,45 M€ en CP
 
@@ -2788,7 +2722,6 @@ cf. ci-dessus.
 Ces dépenses concernent principalement : des subventions (T3) versées aux associations de la police nationale (FLAG !, Fédération sportive de la police nationale) dans le cadre de conventions d’objectifs et de moyens signées avec le ministère de l’intérieur, qui correspondent à la subvention de fonctionnement et la masse salariale (N-1) des personnes mises à disposition ; une subvention est également allouée à la fondation Jean Moulin.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -2823,7 +2756,6 @@ Le programme portera en outre une attention particulière au développement des 
 - le développement des SI métiers et plateforme en ligne de la police (dématérialisation de la procédure pénale, développement des applications en ligne à destination des usagers, investissement sur les SI métiers) ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 75 -->
 
 - l’investissement dans les réseaux (RIE, WIFI, TOIP), dans les capacités d’hébergement et dans la sécurisation de l’environnement numérique de la police ;
 
@@ -2872,7 +2804,6 @@ Fonds de concours :
 - 1-3-00672 – Participation des États membres aux vols communs de reconduites et au fonctionnement des CCPD (0,1 M€).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
 Attributions de produits :
 
@@ -2891,7 +2822,6 @@ Attributions de produits :
 - 2-3-00845 – Rémunérations des prestations fournies par la direction générale de la police nationale outre-mer et à l’étranger (0,005 M€).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Police nationale Programme n° 176 77 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2930,7 +2860,6 @@ En PLF 2023, l’ENSP bénéficie d’une subvention pour charges d’investisse
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Police nationale Programme n° 176 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p078-t140 pages=78 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2952,7 +2881,6 @@ En PLF 2023, l’ENSP bénéficie d’une subvention pour charges d’investisse
 Les emplois sous-plafond augmentent de 2 ETPT pour le PLF 2023.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Opérateurs Police nationale Programme n° 176 79 -->
 
 ## Opérateurs
 
@@ -2995,7 +2923,6 @@ L’ENSP s’inscrit dans une démarche pérenne de valorisation et de diversifi
 Afin de garantir l’adéquation entre son offre de formation et l’évolution des environnements professionnels, l’ENSP poursuivra la mise à jour des contenus pédagogiques en fonction des besoins opérationnels des directions d’emploi.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Police nationale Programme n° 176 Opérateurs PLF 2023 -->
 
 Elle mettra en œuvre par ailleurs de nouvelles modalités d’apprentissages partagés bénéficiant aux trois corps de la police nationale.
 
@@ -3028,7 +2955,6 @@ La participation au dispositif d’égalité des chances via le déploiement des
 Le rayonnement de l’École à l’international sera conforté par la poursuite et l’approfondissement des partenariats internationaux avec les agences européennes et internationales (CEPOL, FRONTEX, INTERPOL...), les académies européennes et les services de police étrangers. Encore plus exigeante dans l’admission des cadres de police étrangers, l’ENSP veillera à consolider le niveau des résultats obtenus par ce public dans leur scolarité.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Opérateurs Police nationale Programme n° 176 81 -->
 
 \4. Poursuivre les objectifs de modernisation et de performance :
 
@@ -3065,7 +2991,6 @@ Outre les objectifs de performance que l’établissement public entend poursuiv
 Un des projets présentés par l’opérateur dans le cadre du plan de relance a été positivement accueilli  : le remplacement des fenêtres des bâtiments administratifs et pédagogiques de son site de Cannes-Écluse, pour un montant total de 336 k€.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Police nationale Programme n° 176 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p082-t150 pages=82 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3113,7 +3038,6 @@ Les emplois sous plafond augmentent de 2 ETPT.
 ##### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Gendarmerie nationale Programme n° 152 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3138,7 +3062,6 @@ Au-delà de la disponibilité, inhérente au statut militaire, comme rappelé pa
 A ce titre, le projet de loi d’orientation et de programmation du ministère de l’Intérieur (LOPMI) prévoit la création, à partir de 2023, de 200 brigades, essentiellement en milieu rural afin de densifier le maillage territorial de la gendarmerie et empêcher la formation de zones blanches sécuritaires en métropole et en outre-mer. La mise en place de ces nouvelles brigades induit un véritable changement de paradigme de l’approche opérationnelle. Une logique de service de sécurité proposé directement sur le « pas de porte » des citoyens se substituera à la logique d’accueil « au guichet » des unités. Ainsi, un tiers de ces nouvelles unités prendra la forme d’unités itinérantes qui se déplaceront dans les communes les plus éloignées des autres services publics de proximité. D’autres modèles d’organisation, souples et innovants, seront valorisés tels que les GendTruck (véhicules aménagés dédiés au contact avec la population) ou les dispositifs d’appui interdépartemental (DAI) qui permettent aux militaires d’intervenir au-delà des limites de leur circonscription, pour peu qu’ils soient les plus proches du lieu de commission des faits.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Gendarmerie nationale Programme n° 152 85 -->
 
 Fondamentalement, le maillage augmenté de la gendarmerie est indissociable de l’enjeu du renforcement de la présence de l’État sur l’ensemble du territoire, qui s’est également matérialisé par le processus de démétropolisation de certains services et centres de formation jusqu’alors installés dans la petite couronne parisienne.
 
@@ -3157,7 +3080,6 @@ Au-delà de ces abondements en effectifs et afin d’entretenir la relation de c
 La volonté de redevabilité se traduit également par l’association étroite des concitoyens et responsables politiques locaux. En effet, l’offre de sécurité ne peut être que co-construite avec les élus et la population afin d’apporter une réponse adaptée aux problématiques de chaque territoire. La gendarmerie s’attache ainsi à recueillir les attentes des acteurs locaux en matière de sécurité et à proposer des réponses sur mesure pour chaque territoire. Le dispositif de consultation et d’amélioration du service (DCAS) permet ainsi d’échanger avec les élus et la population sur leur taux de satisfaction vis-à-vis de l’action des gendarmes qui s’élève actuellement à 82 %.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gendarmerie nationale Programme n° 152 Présentation stratégique PLF 2023 -->
 
 ##### La gendarmerie au cœur des enjeux de souveraineté et gardien de l’ordre républicain
 
@@ -3178,7 +3100,6 @@ Compétente sur 800 000 km de route et déployée sur l’ensemble du territoi
 De plus, les espaces périurbains situés en zone gendarmerie sont confrontés au phénomène des rodéos urbains qui met gravement en péril la sécurité des riverains. Le renforcement récent du cadre législatif (loi du 24 janvier 2022) doit permettre à la gendarmerie d’identifier et d’interpeller plus facilement les auteurs de ces faits.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Gendarmerie nationale Programme n° 152 87 -->
 
 La stratégie de lutte contre la délinquance du quotidien inclut également les trafics de stupéfiants en métropole, comme dans les territoires ultramarins. 236 opérations ont permis de démanteler 656 points de deal au premier semestre 2022. L’action de la gendarmerie s’inscrit dans le cadre du plan national de lutte contre les stupéfiants, piloté par l’Office antistupéfiants (OFAST), dont une version actualisée sera validée à l’automne 2022.
 
@@ -3197,7 +3118,6 @@ Cette montée en puissance des capacités est d’autant plus nécessaire que la
 Plus globalement, l’action de la gendarmerie, qui s’inscrit sur la totalité du spectre « compétition, contestation, affrontement », prend en compte les nouvelles menaces géopolitiques et l’accroissement des risques de conflit de haute intensité. Grâce à la rusticité de ses personnels, la gendarmerie dispose d’une capacité d’intervention dans des conditions sécuritaires très dégradées et, de facto, projetable sur les théâtres d’opération extérieure, notamment dans le cadre de la guerre en Ukraine (protection des emprises diplomatiques françaises par le GIGN, escortes de 514 ressortissants français, assistance technique d’experts de l’IRCGN). Des unités sont d’ailleurs spécifiquement amenées à exercer leurs missions dans des conditions dégradées tel que l’OCLCH (enquêtes sur des crimes de guerre) ou l’IRCGN (intervention sur des scènes de catastrophe).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Gendarmerie nationale Programme n° 152 Présentation stratégique PLF 2023 -->
 
 - Continuer à investir les nouvelles frontières de la délinquance
 
@@ -3216,7 +3136,6 @@ Afin d’améliorer les conditions de travail des personnels, l’effort sera to
 La mise à niveau de l’équipement des militaires participera à l’amélioration des conditions d’exercice de leurs missions. Cela se traduira notamment en matière d’équipement et de protection, par l’acquisition de nouveaux gilets tactiques 4 en 1. Des outils d’amélioration de l’agilité et de l’interopérabilité de la gendarmerie sont en cours de développement. PC STORM (Plateforme Convergée pour les Services Très haut débit Opérationnels Résilients et Mobiles), dont la généralisation est prévue à la fin de l’année 2022 et au début de l’année 2023, permettra aux forces de sécurité intérieure de communiquer via un outil unique et sécurisé. A l’issue des JOP 2024, PC STORM s’inscrira sur le réseau radio du futur (RRF). Les forces de sécurité et unités de secours échangeront alors via un même réseau, renforçant ainsi l’interopérabilité des différents abonnés.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Gendarmerie nationale Programme n° 152 89 -->
 
 L’innovation est également un levier important de la stratégie de la gendarmerie en faveur de l’amélioration des conditions de travail. Cette dynamique en faveur de la transformation se concrétise par le renforcement de la démarche capacitaire (création du pôle capacitaire) ainsi que la densification des partenariats avec le monde industriel (journées AGIR organisées à la station F), académique et l’international.
 
@@ -3235,7 +3154,6 @@ Les défis pour poursuivre son adaptation à un environnement en perpétuelle mu
 Être une force humaine de proximité, accessible, visible, bienveillante et à l’écoute de tous nos concitoyens d’une part, et être une force armée réactive, robuste et maîtresse de sa coercition, aguerrie aux menaces sur l’ordre public et sur la sécurité de la Nation, d’autre part ; tels sont les deux atouts majeurs que la gendarmerie entretient et renforce pour toujours mieux servir ceux qu’elle protège.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Gendarmerie nationale Programme n° 152 Présentation stratégique PLF 2023 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3284,7 +3202,6 @@ Les défis pour poursuivre son adaptation à un environnement en perpétuelle mu
 ##### INDICATEUR 5.3 : Perception de l'action des forces de gendarmerie nationale
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 91 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3315,7 +3232,6 @@ Elle prend également en compte quatre modifications et deux suppressions visant
 - le délai de prise en charge des demandes par la brigade numérique (magendarmerie.fr) n’est plus suivi comme indicateur à part entière, mais sera évoqué dans les éléments explicatifs associé au taux de satisfaction des usagers (objectif 5, suppression d’un sous-indicateur).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 1 – Evaluer la prévention et l'activité répressive des forces de sécurité
 
@@ -3338,7 +3254,6 @@ L’indicateur 1.2 « Évolution du nombre de crimes et délits en matière d�
 L’indicateur 1.3 « Évolution du nombre de crimes et délits commis à l’encontre des personnes dépositaires de l’autorité publique », créé pour le projet annuel de performances 2023, mesure le niveau de délinquance visant cette population spécifique (dont les élus, les magistrats, les gendarmes et policiers, les pompiers, les enseignants et les soignants) enregistré par la gendarmerie. Son suivi vise à prendre en compte le sujet prégnant des atteintes aux principes républicains, en cohérence avec les actions spécifiques conduites par la gendarmerie auprès des élus notamment (opération #présentpourlesélus).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 93 -->
 
 #### INDICATEUR
 
@@ -3392,7 +3307,6 @@ Afin de lutter contre les violences physiques crapuleuses, la gendarmerie nation
 - développe les actions de sensibilisation et d’information des personnes ou des professions les plus exposées, comme les victimes de violences intrafamiliales, sexuelles et sexistes, les mineurs, les seniors (plan tranquillité seniors reconduit en 2023), les personnes en situation de handicap (prévention situationnelle), y compris par de nouveaux outils (application GEND ELUS), et appuie les collectivités territoriales dans le déploiement de la vidéo protection ;
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2023 -->
 
 - concentre l’essentiel des services externes sur les lieux et périodes sensibles pour une action dissuasive, notamment dans les lieux de vie quotidienne et à l’occasion des mobilités quotidiennes ou saisonnières (dispositif estival de protection des populations (DEPP), dispositif hivernal de protection des populations (DHPP), protection des lieux de cultes, protection des commerces en fin d’année, opération tranquillité entreprises et commerces (OTEC), dispositif de sanctuarisation globale de l’espace scolaire (SAGES), dispositif global de protection des élections (DGPE), etc.) ;
 
@@ -3431,7 +3345,6 @@ La mesure de l’évolution du nombre de victimes de violences physiques non cra
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 95 -->
 
 Précisions méthodologiques
 
@@ -3490,7 +3403,6 @@ Afin de lutter contre les AAB et particulièrement les cambriolages, la gendarme
 - concourt à la lutte contre la réitération des infractions par l’amélioration du suivi des détenus libérés et la mise à exécution rapide des extraits de jugement ;
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2023 -->
 
 - assurera au niveau européen le pilotage de la première phase 2022-2023 de la priorité atteintes aux biens du cycle EMPACT 2022-2025 ;
 
@@ -3541,7 +3453,6 @@ Afin de lutter contre les faits commis à l’encontre des personnes dépositair
 Ce deuxième objectif vise à renforcer la qualité de l’action opérationnelle et la production de sécurité des unités en permettant au gendarme de travailler plus efficacement.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 97 -->
 
 L’atteinte de cet objectif suppose :
 
@@ -3574,7 +3485,6 @@ L’indicateur 2.6 « Délai moyen d’intervention » mesure le délai moyen
 L’indicateur 2.7 « Effort de formation dans la lutte contre la délinquance » mesure la proportion d’officiers de police judiciaire (OPJ) habilités ainsi que le nombre moyen d’heures de formation dont bénéficient les gendarmes d’active. L’indicateur permet de suivre l’amélioration de la compétence globale des militaires de la gendarmerie nationale en matière d’investigation, de prise en compte des victimes, de sécurité des interventions, de protection des agents ou encore de service à la population.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -3634,7 +3544,6 @@ Concernant les vols et cambriolages, la gendarmerie nationale :
 - mobilise les moyens nécessaires pour distinguer la délinquance occasionnelle de la délinquance organisée, dont l’action est massive et géographiquement plus large, en s’appuyant notamment sur l’office central de lutte contre la délinquance organisée (OCLDI) ;
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 99 -->
 
 - fait preuve de vigilance concernant les faits qualifiés « de basse intensité » (vols à l’étalage commis en série), qui ne font pas toujours l’objet d’un dépôt de plainte alors qu’une recrudescence de ce type de faits peut être révélatrice de l’implantation temporaire de groupes criminels organisés itinérants (GCOI) étrangers, également actifs en matière de cambriolages ;
 
@@ -3687,7 +3596,6 @@ Sous-indicateur 2.21 = nombre annuel de personnes mises en cause, par la gendarm
 Sous-indicateur 2.22 = nombre annuel de procédures réalisées par la gendarmerie pour l’index de l’état 4001 relatif à l’aide à l’entrée, à la circulation et au séjour irrégulier d’un étranger (index 70).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2023 -->
 
 Sous-indicateur 2.23 = somme annuelle de la valeur des avoirs criminels saisis dans le cadre de procédures traitées par la gendarmerie.
 
@@ -3742,7 +3650,6 @@ Afin de renforcer la lutte contre l’économie souterraine et les profits illic
 - sollicite l’affectation des biens mobiliers confisqués ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 101 -->
 
 - consolide sa réponse à la montée de la cybercriminalité par la création du ComCyberGend, opérationnel depuis le 1er août 2021. Sa vocation est de placer toutes les unités de gendarmerie exerçant une mission dans le cyberespace sous une bannière de coordination unique parfaitement identifiable selon quatre lignes fortes : simplification, performance, lisibilité, cohérence. Rattaché directement au DGGN, son positionnement transverse lui permet d’animer l’ensemble des structures nationales et territoriales de la gendarmerie. Intervenant en appui des unités sur l’ensemble du territoire, il s’inscrit pleinement dans la démarche de proximité de l’action de la gendarmerie. Fort de 189 ETP, il s’appuie sur le réseau CyberGEND qui regroupe 7 000 militaires disposant de compétences cyber dans les unités, principalement territoriales.
 
@@ -3793,7 +3700,6 @@ Afin d’orienter à la hausse le taux de couverture des cambriolages et les tau
 - l’approvisionnement en kits de signalisation génétique et de prélèvements, en liaison avec le service de l’achat, de l’innovation et de la logistique du ministère de l’intérieur (SAILMI) ;
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2023 -->
 
 - la modernisation de la capture d’empreintes digitales par le développement d’une solution pouvant être utilisée sur poste fixe comme en mobilité pour signaliser les personnes (NeoDK).
 
@@ -3852,7 +3758,6 @@ Les prévisions et la cible ont été déterminées en tenant compte des orienta
 Afin d’orienter à la baisse le taux des missions périphériques, la gendarmerie nationale poursuit son effort de transformation et de modernisation à travers la démarche GEND 20.24, visant à recentrer le travail du gendarme sur le service public de sécurité : en améliorant ses outils et ses processus, tout en réduisant ses charges de soutien et d’administration, la gendarmerie dégage du temps d’activité qu’elle consacre en présence préventive et dissuasive sur le terrain, au contact de la population.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 103 -->
 
 Cette démarche se traduit concrètement par des séries de mesures qui visent notamment à :
 
@@ -3906,7 +3811,6 @@ Afin d’atteindre l’objectif fixé et d’améliorer l’empreinte au sol, la
 - mobilise la gendarmerie mobile et la réserve opérationnelle en renfort des unités de la gendarmerie départementale dans les secteurs les plus touchés par la délinquance (zones de sécurité prioritaires, plan anti-cambriolages, plan tourisme, etc.) ;
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2023 -->
 
 - décline la mobilité numérique au niveau national notamment par l’outil numérique individuel « Néogend », qui permet aux militaires d’accéder aux informations nécessaires à l’accomplissement de leurs missions et de conduire un certain nombre de procédures depuis le terrain. En parallèle, la gendarmerie équipe actuellement ses militaires d’un ordinateur portable, par le dispositif « Ubiquity », permettant de poursuivre en mobilité les opérations effectuées jusqu’alors au sein d’une brigade.
 
@@ -3955,7 +3859,6 @@ Afin de maintenir un délai moyen d’intervention inférieur à 14 minutes, la 
 - met en place le dispositif de gestion des événements (DGE). Le DGE est un label qui regroupe l’ensemble des procédés permettant de mutualiser et de rationaliser les effectifs dédiés à la fonction « intervention ». Ces dispositifs visent à renforcer la réponse opérationnelle de la gendarmerie, tout en permettant de dégager des marges de manœuvre réinvesties au profit des missions de sécurité du quotidien.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 105 -->
 
 #### INDICATEUR
 
@@ -4007,7 +3910,6 @@ Force militaire spécialisée dans le maintien de l’ordre public, elle intervi
 Réserve gouvernementale, les escadrons de gendarmerie mobile (EGM) sont engagés sur l’ensemble du territoire sur toutes les situations de crise et de trouble à l’ordre public. Sans considération de zone de compétence, ils agissent notamment face aux manifestations violentes, aux ZAD, aux mouvements de contestations radicaux, aux violences urbaines, à l’occasion de grands événements politiques et sportifs ou de visites officielles.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2023 -->
 
 En outre, la GM assure de nombreuses autres missions telles la sécurisation d’édifices publics, les escortes de convois sensibles, la participation aux plans gouvernementaux, ou encore la protection de certaines ambassades françaises. Enfin, elle apporte un appui aux unités territoriales dans la lutte contre la délinquance. Le concours des EGM constitue à ce titre un élément essentiel des dispositifs de lutte contre les atteintes aux biens, de renforcement des zones de sécurité prioritaires (ZSP) ou des quartiers de reconquête républicaine (QRR) ainsi que des dispositifs estivaux et hivernaux de protection des populations (DEPP – DHPP). Dans le contexte actuel de lutte contre l’immigration clandestine et de menace terroriste, cet appui des EGM aux unités territoriales s’intègre totalement dans le dispositif de contrôle des flux et des frontières.
 
@@ -4057,7 +3959,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN).
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 107 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -4112,7 +4013,6 @@ La cible de trois ans entre deux stages de recyclage se justifie par :
 - le fait que l’entraînement au maintien de l’ordre pour les cas les plus complexes se réalise sur un seul site et la nécessité d’adapter le plan de charge au regard du turn-over en personnels des EGM.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2023 -->
 
 Afin d’atteindre l’objectif de 100 % d’unités recyclées, la gendarmerie nationale :
 
@@ -4165,7 +4065,6 @@ Sous-indicateur 4.12 = nombre d’infractions à l’alcoolémie relevées par l
 Sous-indicateur 4.13 = nombre de dépistages d’alcoolémie réalisés par les forces de gendarmerie.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 109 -->
 
 Sources des données
 
@@ -4224,7 +4123,6 @@ La gendarmerie nationale :
 - développe les dépistages de produits stupéfiants en ciblant les lieux et les périodes correspondant aux comportements à risques. Une attention particulière sera portée sur les jeunes conducteurs.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 5 – Renforcer la transparence du service public de sécurité intérieure
 
@@ -4274,7 +4172,6 @@ Direction générale de la gendarmerie nationale (DGGN).
 Les prévisions et la cible ont été déterminées en tenant compte des orientations données par la Direction Interministérielle pour la Transformation Publique (DITP), chargée du pilotage du programme «  Transparence sur la qualité et l’efficacité des services publics » et de son intégration au programme Services Publics +.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Gendarmerie nationale Programme n° 152 111 -->
 
 Les campagnes d’évaluation de la qualité de l’accueil se poursuivent. La cible est de maintenir les résultats obtenus les années précédentes, notamment :
 
@@ -4335,7 +4232,6 @@ Des actions sont mises en place pour envisager à la hausse la note donnée par 
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Gendarmerie nationale Programme n° 152 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -4364,7 +4260,6 @@ Afin de parvenir à une réduction du nombre de signalements, la gendarmerie :
 - valorise les dispositifs (Dispositif de consultation et d’amélioration du service - DCAS) et les outils de redevabilité citoyenne (« Service Public + »).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Gendarmerie nationale Programme n° 152 113 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4410,7 +4305,6 @@ Afin de parvenir à une réduction du nombre de signalements, la gendarmerie :
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Gendarmerie nationale Programme n° 152 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p114-t136 pages=114 lignes="LFI 2022|PLF 2023" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -4452,7 +4346,6 @@ Afin de parvenir à une réduction du nombre de signalements, la gendarmerie :
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Gendarmerie nationale Programme n° 152 115 -->
 
 <!-- tableau id=p115-t226 pages=115 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -4511,10 +4404,8 @@ Afin de parvenir à une réduction du nombre de signalements, la gendarmerie :
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Gendarmerie nationale Programme n° 152 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Gendarmerie nationale Programme n° 152 117 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4544,7 +4435,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -4582,7 +4472,6 @@ Le schéma d’emplois s’établit à +950 ETP en 2023 pour le programme 152 �
 En HT2, les crédits accordés au P152 visent à financer le fonctionnement courant de l’institution et à répondre aux enjeux sécuritaires et territoriaux définis dans la loi d’orientation et de programmation du ministère de l’intérieur (LOPMI).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Gendarmerie nationale Programme n° 152 119 -->
 
 Ainsi par rapport à la LFI 2022 (hors plan de relance), le P152 bénéficie de crédits complémentaires (+55,3  M€ en CP) qui permettront de financer, notamment, les mesures suivantes :
 
@@ -4631,7 +4520,6 @@ Le P152 bénéficie d’un milliard d’euros d’autorisations d’engagements 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2023 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -4691,7 +4579,6 @@ Entre 2022 et 2023, le plafond d’emplois du P152 varie de +814 ETPT pour atte
 - -5 ETPT au bénéfice du programme 212 « Soutien à la politique de défense » au titre de la capacité de captation à distance.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Gendarmerie nationale Programme n° 152 121 -->
 
 - -23 ETPT correspondant à la correction technique liée au redéploiement de 23 ETPT au profit du plafond d’emplois du programme P216 CPPI (3 ETPT dans le cadre du Brexit et 20 ETPT dans le cadre de la lutte contre la radicalisation).
 
@@ -4735,7 +4622,6 @@ Par ailleurs, ces créations s’accompagnent d’une mise en œuvre d’une pol
 Ainsi, le plan de substitution d’emplois se poursuit à raison de 400 ETP pour 2023. Pour les catégories des personnels civils administratifs et techniques, des officiers du corps technique et administratif (OCTA) et des sous-officiers du corps de soutien technique et administratif de la gendarmerie nationale (CSTAGN), les créations pour 2023 sont portées respectivement à 200 ETP personnels civils et à 200 ETP corps militaires de soutien.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2023 -->
 
 Les écarts entre les sorties du programme et les départs en retraite enregistrés pour les personnels civils s’expliquent par les flux liés à la mobilité entre programmes. Pour les catégories militaires, l’écart s’explique également par cette mobilité entre programmes ainsi que par les départs des personnels qui n’ont pas une ancienneté de service suffisante pour bénéficier immédiatement d’une pension de retraite.
 
@@ -4791,7 +4677,6 @@ Dans la ligne « Autres » figurent les emplois :
 - du commandement de la gendarmerie dans le cyberespace : 147,1 ETPT.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Gendarmerie nationale Programme n° 152 123 -->
 
 <!-- tableau id=p123-t174 pages=123 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -4853,7 +4738,6 @@ L’indicateur de gestion des ressources humaines du programme est porté par le
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2023 -->
 
 Le montant de la contribution employeur au CAS Pensions est de 3 722,64 M€, dont 3 634,51 M€ pour les personnels militaires (taux de 126,07 %) et 88,14 M€ pour les fonctionnaires civils (taux de 74,60 % incluant l’allocation temporaire d’invalidité).
 
@@ -4903,7 +4787,6 @@ Concernant les prestations sociales et allocations diverses (catégorie budgéta
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Gendarmerie nationale Programme n° 152 125 -->
 
 Le solde des transferts en 2023 (-11 ETPT) est de – 0,89 M€ hors CAS Pensions.
 
@@ -4948,7 +4831,6 @@ L’extension en année pleine de l’augmentation du point de la fonction publi
 Le GVT positif est déterminé par comparaison de la masse salariale des présents-présents, corrigée des mesures de budgétisation liées à l’évolution de la valeur du point d’indice et aux mesures catégorielles.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2023 -->
 
 Le GVT positif est estimé à +72,89 M€, soit 1,57 % de la masse salariale hors CAS Pensions (le taux de GVT positif indiciaire est de 2,12 %).
 
@@ -5021,7 +4903,6 @@ L’écart constaté entre les coûts d’entrée et de sortie des personnels ci
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Gendarmerie nationale Programme n° 152 127 -->
 
 Une enveloppe de 71,8 M€ (hors CAS Pensions) dont 61,8 M€ de mesures nouvelles (48,6 M€ au titre du protocole social lié à la mise en œuvre de la loi d’orientation et de programmation du ministère de l’intérieur - LOPMI), est prévue pour les mesures catégorielles statutaires et indemnitaires des effectifs du programme « Gendarmerie nationale ». Les mesures nouvelles seront mises en œuvre sous réserve de l’avis favorable du guichet unique.
 
@@ -5032,7 +4913,6 @@ Une enveloppe de 71,8 M€ (hors CAS Pensions) dont 61,8 M€ de mesures nouve
 - IFR – extension du nombre d’emplois (0,05 M€) ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2023 -->
 
 - renforcement de l’encadrement opérationnel (5,02 M€) ;
 
@@ -5103,7 +4983,6 @@ Une enveloppe de 71,8 M€ (hors CAS Pensions) dont 61,8 M€ de mesures nouve
 Ces crédits correspondent au montant annuel versé au titre de la convention pluriannuelle d’objectifs et de moyens conclue entre la gendarmerie nationale et la fondation maison de la gendarmerie. Cette convention s’inscrit dans le cadre de la politique sociale mise en œuvre par le ministère des Armées. Elle permet de contribuer à l’action sociale de la fondation. Les crédits sont notamment employés pour les stages de reconstruction des blessés par le sport et pour le financement de prestations sociales diverses telles que l’aide à l’hébergement et l’aide financière.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Gendarmerie nationale Programme n° 152 129 -->
 
 ### Dépenses pluriannuelles
 
@@ -5146,7 +5025,6 @@ Date de signature des documents contractuels : 18 février 2008.
 Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2023 -->
 
 Coût total de l’opération sur la durée du contrat : 64,5 M€ courants.
 
@@ -5197,7 +5075,6 @@ Partenaire : SAS Claude Decaen.
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Gendarmerie nationale Programme n° 152 131 -->
 
 ##### AOT-LOA / AOT DE CHÂTEAUROUX – CONSTRUCTION DE LOGEMENTS ET D’HÉBERGEMENTS AU PROFIT DES UNITÉS DU GROUPEMENT DE GENDARMERIE DÉPARTEMENTALE
 
@@ -5243,7 +5120,6 @@ Mise à disposition du bien immobilier : Mai 2012
 Partenaire : SAS Auréa.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p132-t155 pages=132 lignes=AE|CP -->
 - **Titre** : Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
@@ -5288,7 +5164,6 @@ Partenaire : Sathonay Camp Services SAS.
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Gendarmerie nationale Programme n° 152 133 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -5330,7 +5205,6 @@ La hausse prévisionnelle de 131,9 M€ de CP, par rapport au reste à payer au
 - la mise en provision d’une somme permettant, sous couvert d’un accord politique, l’acquisition de nouveaux aéronefs.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2023 -->
 
 Les 3 107,8 M€ en AE non couvertes pas des paiements au 31/12/2022 concernent :
 
@@ -5371,7 +5245,6 @@ Fin 2023, 1 228,4 M€ en AE ouvertes en 2023 ne seront pas couvertes par des 
 - l’immobilier, les marchés d’énergie et d’entretien ménager (936 M€).
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Gendarmerie nationale Programme n° 152 135 -->
 
 ### Justification par action
 
@@ -5422,7 +5295,6 @@ Fin 2023, 1 228,4 M€ en AE ouvertes en 2023 ne seront pas couvertes par des 
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2023 -->
 
 #### ACTION (23,3 %)
 
@@ -5477,7 +5349,6 @@ Fin 2023, 1 228,4 M€ en AE ouvertes en 2023 ne seront pas couvertes par des 
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Gendarmerie nationale Programme n° 152 137 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT (1 751,7 EN AE ET 1 287,7 M€ EN CP)
 
@@ -5518,7 +5389,6 @@ Ce poste concerne les frais liés à l’enquête et non rattachés à l’activ
 La dotation 2022 en matière d’entretien et de réparation de véhicules est reconduite.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2023 -->
 
 ##### Prestations véhicules (hors entretien et réparation) (1,6 M€ en AE et en CP)
 
@@ -5569,7 +5439,6 @@ Ces dotations connaissent un double phénomène :
 L’acquisition, le fonctionnement et la maintenance des moyens informatiques et de communication contribuent à la coordination des unités et à l’exploitation d’applications « métier ».
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Gendarmerie nationale Programme n° 152 139 -->
 
 La dotation allouée à ces activités est en augmentation de 10,5 M€ en AE et 9,9 M€ en CP pour financer :
 
@@ -5626,7 +5495,6 @@ Ces dépenses concernent l’entretien du casernement (27,7 M€ en AE et 26,9�
 Les crédits attribués à l’entretien du casernement augmentent de 3,6 M€ en AE et de 3,4 M€ en CP dans le cadre du plan de remise à niveau de l’entretien de proximité du parc immobilier de la gendarmerie nationale.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2023 -->
 
 ##### Énergie et fluides (89,8 M€ en AE et 94,4 M€ en CP)
 
@@ -5675,7 +5543,6 @@ La dotation en CP permet de couvrir le reste à payer généré par les grandes 
 Dans le cadre de la LOPMI, de nouveaux projets seront lancés tels que la réhabilitation du centre national de formation des forces mobiles et de l’EOGN, la création de nouvelles unités (EGM, brigades) et le renforcement des capacités de formation des écoles.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Gendarmerie nationale Programme n° 152 141 -->
 
 ##### Opérations immobilières PPP – Investissement (11,4 M€ en CP)
 
@@ -5712,7 +5579,6 @@ En hors titre 2, 55 M€ en AE et en CP devraient être perçus au cours de l�
 - la rémunération des prestations fournies par la direction générale de la gendarmerie nationale outre-mer et à l’étranger (0,5 M€).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Gendarmerie nationale Programme n° 152 Justification au premier euro PLF 2023 -->
 
 #### ACTION (1,5 %)
 
@@ -5746,7 +5612,6 @@ En hors titre 2, 55 M€ en AE et en CP devraient être perçus au cours de l�
 ##### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Sécurité et éducation routières Programme n° 207 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5785,7 +5650,6 @@ Ces mesures concernent notamment :
 - la protection des piétons, cyclistes et usagers des deux-roues en aménageant les infrastructures, en développant les formations et en recommandant le port d’équipements adéquats.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Sécurité et éducation routières Programme n° 207 145 -->
 
 Le CISR du 9 janvier 2018 a également décidé de renforcer le dispositif contre la vitesse inadaptée en réduisant de 90 km/h à 80 km/h, les vitesses maximales autorisées sur les routes à double-sens sans séparateur central. La loi d’orientation des mobilités dite LOM du 24 décembre 2019 prévoit néanmoins, la possibilité pour les présidents de conseil départemental et pour le maire, de relever à 90 km/h, la vitesse maximale autorisée après avis de la commission départementale de sécurité routière.
 
@@ -5820,7 +5684,6 @@ L’accès au permis de conduire poursuit, en outre, sa modernisation en 2023, a
 - la traduction en langue des signes, des questions de l’examen théorique général du code de la route.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Sécurité et éducation routières Programme n° 207 Présentation stratégique PLF 2023 -->
 
 Afin d’augmenter l’offre de place d’examens pour réduire le délai de présentation à l’examen pratique du permis de conduire, la Délégation à la sécurité routière a déployé en 2022, plusieurs leviers d’action qui se poursuivront en 2023 :
 
@@ -5863,7 +5726,6 @@ méthode, le coût total de l’insécurité routière est de 46,3 Md€ en 20
 [^1]: [1] Le coût total de l’insécurité routière est établi depuis 2014 selon les recommandations de la mission Quinet. Selon cette
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Sécurité et éducation routières Programme n° 207 147 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5911,7 +5773,6 @@ Les départements d’Outre-mer (DOM) correspondent à la Guadeloupe, la Guyane,
 En ce qui concerne le nombre de tués parmi les jeunes conducteurs (moins de 2 ans de permis), les conducteurs sans permis et les conducteurs dont la date d’obtention du permis n’est pas renseignée ne sont pas pris en compte.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Sécurité et éducation routières Programme n° 207 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -5946,7 +5807,6 @@ Les leviers d’actions sont :
 - la mise en œuvre de la réforme initiée en mai 2019. Cette réforme, qui s’articule autour de dix mesures, vise à moderniser l’apprentissage de la conduite (abaissement de l’âge pour passer le permis dans le cadre de l’apprentissage anticipé de la conduite, développement de l’usage des simulateurs, de l’apprentissage sur boîte automatique...), à permettre un passage plus simple et rapide du permis de conduire (modernisation de l’inscription à l’examen expérimentée en mars 2020 dans cinq départements en Occitanie, mise en place d’une plateforme gouvernementale dédiée au choix de son auto-école, création d’un livret numérique de suivi de la formation), à favoriser de nouveaux modes d’apprentissage de la conduite (développement de la conduite encadrée, favoriser l’accès à la conduite supervisée, adaptation des questions du Code de la route). Enfin, pour le passage de l’épreuve théorique de l’examen du permis de conduire, un accès à une plateforme de formation et un droit de passage de l’examen sont offerts aux participants au Service National Universel (SNU). La mise en place d’un livret d’apprentissage numérique permettra un meilleur suivi de la formation des élèves.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Sécurité et éducation routières Programme n° 207 149 -->
 
 Les indicateurs retenus sont :
 
@@ -5996,7 +5856,6 @@ Ne sont pas pris en compte dans les dépenses HT2, les crédits consacrés par l
 Le dénominateur (nombre de permis) correspond au nombre de permis moto, lourd, et permis B délivrés après réussite aux examens pratiques au cours de l’année considérée.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Sécurité et éducation routières Programme n° 207 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -6013,7 +5872,6 @@ Les années 2022 et 2023 seront encore perturbées par les effets de la crise sa
 A partir de 2023, voire de 2022, la diminution du délai médian entre deux examens se traduira par une hausse du nombre de permis de conduire ce qui mécaniquement devrait contribuer à diminuer le coût unitaire du permis de conduire.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Sécurité et éducation routières Programme n° 207 151 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -6050,7 +5908,6 @@ A partir de 2023, voire de 2022, la diminution du délai médian entre deux exam
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Sécurité et éducation routières Programme n° 207 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p152-t226 pages=152 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -6101,7 +5958,6 @@ A partir de 2023, voire de 2022, la diminution du délai médian entre deux exam
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Sécurité et éducation routières Programme n° 207 153 -->
 
 ## Justification au premier euro
 
@@ -6119,7 +5975,6 @@ A partir de 2023, voire de 2022, la diminution du délai médian entre deux exam
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -6157,7 +6012,6 @@ A partir de 2023, voire de 2022, la diminution du délai médian entre deux exam
 Les restes à payer que devrait présenter la comptabilité du programme 207 fin 2022 seront intégralement réglés en 2023 et en 2024. Ils concernent principalement des dépenses de communication, d’études ou d’investissement dans les centres d’examen du permis de conduire.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Sécurité et éducation routières Programme n° 207 155 -->
 
 ### Justification par action
 
@@ -6199,7 +6053,6 @@ Les études et les expertises réalisées relèvent principalement des thèmes s
 L’action 1 comprend enfin l’activité support (hors titre 2) du programme.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p156-t156 pages=156 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6249,7 +6102,6 @@ Les observatoires locaux de l’accidentologie routière, mis en place en 2006, 
 - l’analyse de l’accidentalité au niveau départemental (diagnostic, études d’enjeux, évaluation des actions locales, notamment dans le cadre de la démarche SURE - Sécurité des Usagers sur les Routes Existantes) et la coordination des enquêtes accidents ECPA (ECPA - Enquête comprendre pour agir, fiche synthétique par accident mortel) ;
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Sécurité et éducation routières Programme n° 207 157 -->
 
 - la production et la diffusion notamment sur internet de la connaissance (publication de baromètres mensuels et bilans annuels de l’accidentalité, réalisation de cartographies des accidents, valorisation et capitalisation de la connaissance, réponse à des demandes d’études) ;
 
@@ -6278,7 +6130,6 @@ L’interdisciplinarité de la sécurité routière nécessite de faire travaill
 Un accord de consortium associant la DSR, l’université Gustave Eiffel, le CEREMA, le LAB de PSA-Renault (Laboratoire d’accidentologie, de biomécanique et d’études du comportement humain), le CEESAR (Centre européen d’études et de sécurité et d’analyse des risques) et l’institut VEDECOM (VÉhicule DÉcarboné COmmuniquant et sa Mobilité) permet de soutenir un projet de recherche sur le véhicule autonome (SURCA, « Sécurité des occupants et des autres usagers de la route avec le véhicule autonome »).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLF 2023 -->
 
 Pour fédérer des compétences complémentaires, l’ONISR développe ses partenariats avec des acteurs du monde académique comme l’Université de Bordeaux (équipe « Prévention et Prise en Charge des Traumatismes »), l’Université de Strasbourg (équipe « Multi-échelles et Biomécanique du laboratoire Icube ») et l’Université de Rennes 2 (laboratoire Mouvement, Sport, Santé « M2S »). Ces études référencées sont toujours en cours.
 
@@ -6327,7 +6178,6 @@ Des études liées à la sécurité routière sont également confiées au rése
 - la diffusion de connaissances en sécurité routière (contribution au bilan annuel de l’ONISR et production d’études des grands enjeux de sécurité routière).
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Sécurité et éducation routières Programme n° 207 159 -->
 
 #### ACTION (51,4 %)
 
@@ -6370,7 +6220,6 @@ Ces crédits sont consacrés à la communication grand public, à l’animation 
 La communication constitue un levier fondamental de la lutte contre l’accidentalité routière. Elle agit dans un axe de prévention, d’éducation, d’information et de changement de comportement. Elle permet également de faire la pédagogie de la règle et de favoriser l’acceptabilité sociale des mesures. Les thèmes de la communication sont déterminés en fonction de l’analyse de l’accidentalité : thèmes génériques (cohabitation sur la route, risques spécifiques aux périodes de déconfinement...), facteurs de risque (vitesse, alcool, drogue, distracteurs, port de la ceinture…) ou communication à destination de populations spécifiques (cyclistes, deux-roues motorisé, jeunes…).
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLF 2023 -->
 
 La communication passe par des campagnes de communication et d’information diffusées sur les différents médias (télévision, radio, presse, affichage, internet), la participation à des événements, des relations presse et des relations publiques soutenues, l’utilisation d’internet et des réseaux sociaux, et la mobilisation de relais (réseau public local, entreprises, associations...).
 
@@ -6409,7 +6258,6 @@ En 2023, les thèmes de campagne et les publics visés seront notamment définis
 Tout au long de l’année, des communications dites « fil rouge » permettent de traiter une grande variété de risques en radio (spots), relations presse ou digital.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Sécurité et éducation routières Programme n° 207 161 -->
 
 L’accent est aussi mis sur les actions de communication digitale, notamment la dynamisation des réseaux sociaux, pour offrir un contenu éditorial riche, créatif et disposer d’une plus grande réactivité face à l’actualité. Ces moyens de communication permettent aussi d’agir avec plus de force et d’efficacité auprès des jeunes, qui constituent une cible prioritaire en termes de prévention. Pour sensibiliser ce jeune public, les campagnes de promotion de « Sam, celui qui conduit c’est celui qui ne boit pas » sont pérennisées (partenariats avec des radios jeunes, présence sur les festivals, réseaux sociaux…).
 
@@ -6448,7 +6296,6 @@ Les DGO doivent décliner localement les quatre enjeux majeurs retenus au niveau
 - le risque routier professionnel, première cause de la mortalité au travail.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLF 2023 -->
 
 En s’appuyant sur un diagnostic territorial des risques liés à la route, diagnostic partagé avec l’ensemble des acteurs locaux, les préfets proposent, en collaboration avec les collectivités territoriales et avec les autres acteurs de la prévention de l’insécurité routière, une stratégie locale d’actions et de priorités au plus près de la réalité des territoires dont ils ont la charge.
 
@@ -6477,7 +6324,6 @@ L’année 2022 est marquée par une reprise très forte des actions en présenc
 Dans le domaine de la communication locale, des efforts de rationalisation ont été maintenus depuis 2013 pour assurer une meilleure cohérence des messages de prévention entre les campagnes nationales et locales.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Sécurité et éducation routières Programme n° 207 163 -->
 
 Les préfectures sont donc incitées à recourir en priorité aux supports de communication nationaux réalisés par la DSR et mis à leur disposition. Pour satisfaire à des besoins locaux en lien avec l’analyse locale de l’accidentalité, elles peuvent soumettre au département de la communication et de l’information (DCI) de la DSR, des demandes complémentaires de communications locales.
 
@@ -6508,7 +6354,6 @@ Afin d’accroître le dépistage, un effort important supplémentaire est réal
 La DSR accorde également des subventions à des associations nationales œuvrant en faveur de la sécurité routière. Actuellement, une vingtaine d’associations à vocation nationale bénéficient d’une dotation sur la base de projets d’actions d’envergure nationale instruits par la DSR. Ce soutien assure un échange constructif entre le monde associatif, premier acteur de la prévention de l’insécurité routière, et la DSR. Ce dialogue se poursuit aussi au sein du Conseil national de la Sécurité routière où ces grandes associations nationales co-construisent avec l’État et les collectivités territoriales les nouvelles priorités de la politique de sécurité routière de demain.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLF 2023 -->
 
 #### ACTION (34,4 %)
 
@@ -6550,7 +6395,6 @@ Enfin, les volontaires du service national universel (SNU) bénéficient de la g
 Dans le cadre du séjour de cohésion, réalisé à l’occasion du service national universel (SNU) la délégation à la sécurité routière a élaboré un module de 2 heures intitulé : « Sur ma route » qui, s’adresse à des groupes de 20 personnes.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Sécurité et éducation routières Programme n° 207 165 -->
 
 <!-- tableau id=p165-t193 pages=165 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6607,7 +6451,6 @@ Ces crédits doivent permettre :
 - et d’améliorer les conditions d’accueil et de sécurité des centres existants.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité et éducation routières Programme n° 207 Justification au premier euro PLF 2023 -->
 
 ###### Fonctionnement lié à l’organisation des commissions médicales (0,19 M€ en AE et en CP)
 
@@ -6642,7 +6485,6 @@ Mis en œuvre par l’État depuis 2005, ce dispositif permet aux jeunes de 15 �
 Il existe quatre niveaux de prêts : 600, 800, 1 000 ou 1 200 euros.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Sécurité et éducation routières Programme n° 207 167 -->
 
 Depuis le 1er juillet 2016, peuvent également souscrire un prêt « permis à un euro par jour » :
 
@@ -6667,7 +6509,6 @@ Toutes les dépenses relatives au « permis de conduire à un euro » relèven
 ##### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité civile Programme n° 161 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -6710,7 +6551,6 @@ L’année 2023 marque ainsi l’inscription de cette ambition dans le projet de
 La DGSCGC bénéficiera dans le cadre de cette programmation pluriannuelle (2023-2027), de la création d’emplois et de l’augmentation de ses moyens afin de renforcer les moyens opérationnels de la sécurité civile face à l’évolution rapide des risques.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 161 Sécurité civile 171 -->
 
 Ainsi, en ce qui concerne les moyens nationaux, l’année 2023 marquera le lancement du plan de renouvellement de la flotte d’hélicoptères de la sécurité civile. Plus globalement, il s’agira d’adapter et d’accroître la capacité des moyens nationaux à répondre à l’évolution des menaces et des risques auxquels ils doivent faire face, en particulier l’accélération des bouleversements climatiques, et dans la perspective des rendez-vous internationaux de 2023 et 2024.
 
@@ -6741,7 +6581,6 @@ Ces mesures s’inscrivent notamment dans un contexte d’élargissement du cham
 ##### En matière de préparation à la gestion des crises et d’appui aux acteurs de la crise, la DGSCGC pilote des actions interministérielles destinées à améliorer la réponse de l’État face aux crises.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité civile Programme n° 161 Présentation stratégique PLF 2023 -->
 
 Dans ce domaine, une ambition majeure de la sécurité civile vise à renforcer la position centrale du ministère de l’Intérieur dans la gestion des crises. La persistance de la menace terroriste ou l’occurrence accélérée des risques naturels rendent nécessaire la définition d’une position centrale du ministère dans la gestion des crises, comme l’organisateur incontournable de la gestion de crise au sein d’une CIC « augmentée » et grâce à des mesures de professionnalisation, d’une véritable filière des acteurs de la gestion de crise. Ainsi, les travaux en inter-service initiés en 2022 pour doter la CIC d’un état-major permanent vont se poursuivre et s’accélérer en 2023.
 
@@ -6766,7 +6605,6 @@ La LOPMI porte également le renforcement des dispositifs d’alerte des populat
 - La mise en œuvre en cours de la déclinaison réglementaire du « contrat territorial de réponse aux risques et aux effets de menace » (CoTRRiM), démarche multisectorielle de préparation à la gestion des crises. Cet outil inter-acteurs et inter-secteurs permet de disposer de l’analyse partagée des risques et des effets potentiels des menaces ainsi que des réponses capacitaires associées, optimisant ainsi l’emploi et la mutualisation des capacités en matière de gestion de crise. Les conclusions des COTTRIM d’une même zone contribueront à l’élaboration du COTTRIM zonal, celles de l’ensemble des COTTRIM zonaux à l’évaluation capacitaire nationale par risque ;
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 161 Sécurité civile 173 -->
 
 - L’actualisation de la planification ORSEC (organisation territoriale de la gestion de crise, chaîne de direction et de commandement…) sous la forme de guides et de procédures mis à disposition des préfectures de zone et de département afin qu’elle corresponde aux nouveaux enjeux et prenne en compte les enseignements des crises intervenues ces dernières années ;
 
@@ -6797,7 +6635,6 @@ La loi n° 2021-1520 du 25 novembre 2021 visant à consolider notre modèle de 
 - S’agissant de la normalisation des tenues et des équipements, le développement des mutualisations entre SIS doit être poursuivi. Favorisé par l’essor des référentiels techniques portant label de sécurité civile française inhérents aux équipements de protection individuelle, son extension aux équipements et matériels roulant s’amplifiera en 2023. Forte des travaux qu’elle mène depuis plusieurs années dans le champ des matériels et équipements, la DGSCGC poursuivra ses efforts autour des approches innovantes. Ces actions constituent des avancées majeures pour les services d’incendie et de secours, tant pour la sécurité des personnels que pour la réduction des coûts d’équipement et la valorisation de l’industrie textile française.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité civile Programme n° 161 Présentation stratégique PLF 2023 -->
 
 - En matière de formation, qui constitue l’un des principaux vecteurs de déploiement de la doctrine, le contenu de la formation aux gestes de soins d’urgence pouvant être réalisés par les sapeurs-pompiers vient d’être défini.
 
@@ -6820,7 +6657,6 @@ En ce qui concerne l’action européenne et internationale de la France dans le
 - Au niveau des échanges et de la coopération internationale : la coopération bilatérale restera également soutenue avec les pays membres de l’Union européenne ainsi qu’avec les pays du bassin méditerranéen, l’Afrique subsaharienne, la zone Indopacifique mais également la communauté andine. Par ailleurs de nouveaux partenariats ambitieux se poursuivront avec des pays tels que le Canada, Singapour ou les États-Unis.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 161 Sécurité civile 175 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -6845,7 +6681,6 @@ En ce qui concerne l’action européenne et internationale de la France dans le
 ##### INDICATEUR 4.1 : Taux de déploiement du système NEXSIS 18-112 au sein des SIS
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité civile Programme n° 161 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6889,7 +6724,6 @@ Pourcentage des incendies ne dépassant pas 5 hectares  :
 - Dénominateur : nombre d’incendies recensés en été dans les départements méditerranéens.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 161 Sécurité civile 177 -->
 
 Les départements méditerranéens sont :
 
@@ -6928,7 +6762,6 @@ Pour les hélicoptères, le cycle de programmation des visites de chaque apparei
 Pour les avions, le suivi de cet indicateur dépend étroitement de l’adéquation entre le risque et le niveau d’alerte, et de la capacité du titulaire (Sabena technics) du marché de MCO (maintenance en condition opérationnelle) à tenir ses engagements en termes de performance dans la réalisation des interventions sur les appareils pour assurer leur disponibilité.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité civile Programme n° 161 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR mission
 
@@ -6989,7 +6822,6 @@ Dénominateur : Nombre d’alertes demandées
 La montée en puissance de la flotte de DASH8 s’est poursuivie sur les années 2021 et 2022, avec des appareils livrés en novembre 2021 et juillet 2022. Le sixième et dernier DASH8 MRE du marché rentrera en service en juin 2023, portant ainsi, avec les deux anciens DASH8 MR, cette flotte à huit appareils.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 161 Sécurité civile 179 -->
 
 #### OBJECTIF
 
@@ -7044,7 +6876,6 @@ La destruction effective des munitions anciennes est surtout fonction de la disp
 Les nouvelles cibles 2023-2035 ont été fixés en prenant en compte la problématique propre des stocks de munitions chimiques.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité civile Programme n° 161 Objectifs et indicateurs de performance PLF 2023 -->
 
 L’objectif pour 2025 est plus ambitieux et s’inscrit dans la perspective de l’acquisition d’un site propre de destruction, capable de supporter la destruction de munitions dont la charge explosive est importante, et du projet concernant le C4 (neutralisation des munitions chimiques).
 
@@ -7096,7 +6927,6 @@ Cet objectif vise à promouvoir l’orientation prioritaire de la sécurité civ
 Le dispositif de traitement des appels d’urgence NexSIS 18-112 consiste en un système unique et interopérable de traitement des appels du 18 et du 112 et de gestion des opérations de secours. Sa conception, son déploiement et sa maintenance sont assurées par l’agence du numérique de la sécurité civile, créée en 2018, dont la tutelle est assurée conjointement par la direction du numérique et par la direction générale de la sécurité civile et de la gestion des crises du ministère de l’intérieur.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 161 Sécurité civile 181 -->
 
 Ce système d’information met en œuvre les outils et les applications numériques nécessaires au traitement des demandes de secours reçues sur les numéros d’appel d’urgence 18 et 112, ou au travers des communications d’urgence entre la population et les services de secours d’urgence. Ce système d’information permet également la gestion opérationnelle et la gestion de crise des interventions assurées par les services d’incendie et de secours et les moyens de la sécurité civile. Par ailleurs, la solution mise en œuvre par l’ANSC permet l’interopérabilité avec les systèmes d’information des SDIS et avec ceux des organismes publics et privés concourant aux missions de la sécurité civile, notamment ceux des services de sécurité publique et de santé.
 
@@ -7131,7 +6961,6 @@ Numérateur : nombre de SIS ayant déployé NexSIS 18-112
 Dénominateur : nombre total de SIS (pour information, 99)
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité civile Programme n° 161 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -7144,7 +6973,6 @@ Pour 2025, nous proposons de retenir 16 nouveaux SIS, pour un total de 35 SIS.
 Les cibles proposées pour 2023 (9 %) et 2024 (21 %) s’appuient sur la délibération du conseil d’administration de l’agence en date du 5 juillet 2022. Elles sont susceptibles d’évoluer en cas de réajustement ultérieur acté par un prochain conseil d’administration. La liste des SIS à raccorder en 2025 n’a pas encore été actée dans une délibération. La cible (35 %) est donc donnée à titre indicatif.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 183 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7185,7 +7013,6 @@ Les cibles proposées pour 2023 (9 %) et 2024 (21 %) s’appuient sur la déli
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p184-t226 pages=184 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -7259,10 +7086,8 @@ Les cibles proposées pour 2023 (9 %) et 2024 (21 %) s’appuient sur la déli
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 161 Sécurité civile 185 -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Sécurité civile Programme n° 161 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7300,7 +7125,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 161 Sécurité civile 187 -->
 
 ## Justification au premier euro
 
@@ -7338,7 +7162,6 @@ Les crédits du P161 ne sont affectés par aucune modification de maquette en 20
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Sécurité civile Programme n° 161 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p188-t136 pages=188 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -7378,7 +7201,6 @@ Le programme 161 « Sécurité civile » est affecté par une mesure de périm
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 161 Sécurité civile 189 -->
 
 Le plafond d’emploi 2023 du P161 est réparti en 8 catégories d’emplois par métier et/ou statut :
 
@@ -7428,7 +7250,6 @@ Le schéma d’emplois du programme s’établit à +17 ETP, à périmètre con
 Les hypothèses d’entrées et de sorties détaillées ci-dessous s’entendent en ETP hors transferts.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Sécurité civile Programme n° 161 Justification au premier euro PLF 2023 -->
 
 HYPOTHESES DE SORTIES
 
@@ -7476,7 +7297,6 @@ Sont comptabilisés dans la rubrique « Autres » les personnels des services 
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 161 Sécurité civile 191 -->
 
 La répartition par action par catégorie d’emplois est la suivante :
 
@@ -7523,7 +7343,6 @@ Aucune dépense sociale en hors titre 2 n’a été budgétée en 2023 sur le pr
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Sécurité civile Programme n° 161 Justification au premier euro PLF 2023 -->
 
 Le montant de la contribution employeur au CAS Pensions est de 56 017 573 M€, dont 41 566 227 M€ pour les personnels militaires (taux de 126,07 %) et 14 451 346 M€ pour les fonctionnaires civils (taux de 74,60 % incluant l’allocation temporaire d’invalidité).
 
@@ -7569,7 +7388,6 @@ Ce montant intègre 67 375 € pour 13 personnels bénéficiaires au titre du 
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 161 Sécurité civile 193 -->
 
 La prévision d’exécution 2022 a été ajustée à la suite des mesures interministérielles intervenues en 2022, dont la revalorisation du point de la fonction publique, soit 1,5 M€ en 2022.
 
@@ -7618,7 +7436,6 @@ Le GVT négatif (ou effet de noria) est estimé à -0,41 M€, soit 0,28 % de 
 Le GVT solde est donc de 0,42 M€.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Sécurité civile Programme n° 161 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p194-t136 pages=194 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -7665,7 +7482,6 @@ Des coûts d’entrées supérieurs aux coûts de sorties peuvent être observé
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 161 Sécurité civile 195 -->
 
 Une enveloppe catégorielle de 3 460 991 € hors CAS est prévue pour les personnels affectés sur le programme au titre des mesures statutaires et indemnitaires en 2023.
 
@@ -7688,7 +7504,6 @@ Par ailleurs, une enveloppe de 2 572 516 € s’y ajoute dans le cadre de de
 Aucune dépense sociale en hors titre 2 n’a été budgétée en 2023 sur le programme 161, les crédits étant supportés par le programme 216 « Conduite et pilotage des politiques de l’Intérieur ».
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Sécurité civile Programme n° 161 Justification au premier euro PLF 2023 -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -7701,7 +7516,6 @@ Les indicateurs immobiliers sont regroupés dans le PAP du programme 216 « Con
 Le ratio d’efficience bureautique figure dans le PAP du programme 216 « Conduite et pilotage des politiques de l’intérieur ».
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 161 Sécurité civile 197 -->
 
 ### Dépenses pluriannuelles
 
@@ -7748,7 +7562,6 @@ Les coûts détaillés par nature font apparaître un montant total du projet é
 Par ailleurs, il est à noter l’intégration dans les coûts (2023 à 2025) des dépenses associées à un projet supplémentaire prise en charge par l’ANSC : projet SECOURIR (SErvice des COmmunications d’URgence Intelligent et Résilient). Ce projet a pour objet la mise en œuvre d’une nouvelle infrastructure nationale de collecte et d’acheminement intelligent des communications d’urgence de la sécurité civile, supervisée, sécurisée et permettant l’entraide entre les services d’incendie et de secours. Ce projet SECOURIR permet une mise en œuvre optimale de la solution NexSIS 18-112 et répond aux attentes de la task-force interministérielle relative aux appels d’urgence mise en œuvre suite à la panne majeur d’orange du 2 juin 2021. Sur la période 2023 à 2025, le coût du projet SECOURIR est estimé à 16 M€.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Sécurité civile Programme n° 161 Justification au premier euro PLF 2023 -->
 
 Les évolutions du coût et de la durée du projet sont en revanche déterminés par rapport à une estimation initiale produite à l’occasion de la MAREVA, attendue pour chaque grand projet informatique. L’estimation initiale de 52  M€, produite en 2018 porte sur une période s’écoulant de l’exercice 2018 à février 2022 (réalisation de la solution) à laquelle s’ajoute deux années de maintien en condition opérationnelle de cette solution.
 
@@ -7779,7 +7592,6 @@ Selon un rythme régulier de renouvellement du parc informatique des SIS, le mon
 En outre, l’État n’a pas eu à subventionner ces investissements structurants pour les SIS qui ont pu par le passé bénéficier de la Dotation Globale d’Équipement exceptionnelle des SIS, du Fonds d’Aide à l’Investissement ou de la DSIS².
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 161 Sécurité civile 199 -->
 
 ###### Gains qualitatifs
 
@@ -7802,7 +7614,6 @@ Aussi, par son caractère unifié garantissant une interopérabilité verticale 
 A ce jour, le montant des économies apparaît difficilement quantifiable quant aux effets de l’amélioration du pilotage du réseau des SIS. Néanmoins, les marges de progression sont réelles.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Sécurité civile Programme n° 161 Justification au premier euro PLF 2023 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -7836,7 +7647,6 @@ A ce jour, le montant des économies apparaît difficilement quantifiable quant 
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 161 Sécurité civile 201 -->
 
 ### Justification par action
 
@@ -7866,7 +7676,6 @@ L’action n° 11 « Prévention et gestion de crises » comprend :
 L’action 11 du programme 161 ne contribue pas au plan de relance.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Sécurité civile Programme n° 161 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p202-t156 pages=202 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7910,7 +7719,6 @@ Le centre national civil et militaire de formation et d’entraînement aux év�
 Ces crédits sont destinés au financement des exercices de gestion de crise dans les préfectures de département, ainsi que dans les préfectures de zone de défense et de sécurité. Dans le cadre de la programmation trisannuelle régie par une instruction ministérielle, plus de 500 exercices sont réalisés chaque année.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 161 Sécurité civile 203 -->
 
 ##### Activités des centres opérationnels de zone (COZ), des états-majors interministériels de zone (EMIZ) (75 600 € en AE et CP)
 
@@ -7939,7 +7747,6 @@ Ces crédits sont planifiés dans le cadre du volet NRBC du contrat capacitaire 
 Ils correspondent à l’acquisition par la DGSCGC de matériels majeurs mis à disposition des SIS, en réponse à la stratégie de défense des onze agglomérations prioritaires définies dans le Livre blanc sur la défense et la sécurité nationale de 2013. Garantissant une capacité d’intervention minimale dans les 20 minutes, les moyens déployés permettent de prévenir, de protéger et de prendre en charge au plus tôt les victimes d’un accident ou d’un acte de malveillance à caractère radiologique, chimique ou biologique, de détecter et d’identifier les substances auxquelles elles ont été exposées.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Sécurité civile Programme n° 161 Justification au premier euro PLF 2023 -->
 
 Ce contrat a également pour objectif de consolider la réponse opérationnelle NRBC en vue des grands évènements dont les JOP 2024. Cela explique l’effort important en AE prévu sur 2023.
 
@@ -7972,7 +7779,6 @@ Ces crédits sont destinés à permettre le versement de subventions à des orga
 Ces crédits sont également mobilisés dans le cadre de partenariats indispensables avec des opérateurs de l’État. Ainsi, Météo-France participe à l’analyse et à l’anticipation de la situation météorologique, apporte un soutien en gestion de crise et diffuse de la vigilance météorologique. Le bureau de recherche géologique et minière fournit un appui aux scénarios d’exercices, grille d’analyse des tsunamis. Le service hydrographique et océanographique de la marine participe à la prévision des risques de submersion marine et au développement des marégraphes pour l’aide à la détection de tsunamis. L’institut national de l’environnement industriel et des risques soutient une cellule d’appui en situation d’urgence en vue d’une analyse et d’une anticipation des situations en cas d’incident ou d’accident industriel.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 161 Sécurité civile 205 -->
 
 La DGSCGC finance chaque année la Croix-Rouge française pour assurer sa mobilisation dans le cadre du dispositif Infopublic, destiné à assurer par téléphone l’information et l’aide aux victimes en cas d’évènement majeur.
 
@@ -8012,7 +7818,6 @@ L’action 12 est structurée en cinq sous-actions représentatives des différe
 - La sous-action 1 « Préparation et intervention des moyens nationaux aériens – Avions » recouvre le périmètre des avions de la base de la sécurité civile (BSC) : 12 bombardiers d’eau amphibies Canadair CL 415, 7 bombardiers d’eau ravitaillés au sol multi rôles DASH 8 Q400 et troisavions d’investigation, de coordination et de liaison Beechcraft King Air 200. L’État, à travers la DGSCGC, pourvoit au maintien en condition opérationnelle des équipages et des aéronefs ainsi que du moyen d’avitaillement « Pelicandrome » de la BSC. L’exécution du marché d’acquisition de six DASH 8, conclu en 2018, est assurée par délégation à la direction générale de l’armement (DGA) du ministère des armées. Le 5e appareil a été livré en juillet 2022 et la livraison du 6e appareil est prévue en mai 2023. Le paiement du solde du 5e exemplaire est programmé sur le budget 2022, le paiement du solde du 6e exemplaire sur 2023.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Sécurité civile Programme n° 161 Justification au premier euro PLF 2023 -->
 
 - La sous-action 2 « Préparation et intervention des moyens nationaux terrestres » correspond à l’ensemble du spectre des missions des formations militaires de la sécurité civile (ForMISC). Elle regroupe les crédits nécessaires au maintien en condition opérationnelle des trois unités (Nogent-le-Rotrou, Corté et Brignoles) et de leur état-major, à l’entretien et à l’acquisition des véhicules et matériels (renouvellement annuel du parc) et au maintien d’une capacité de projection de 262 militaires en trois heures et jusqu’à 600 militaires en 72 heures, pour intervenir en métropole, outre-mer et à l’international. Les missions confiées peuvent résulter de catastrophes naturelles, technologies, NRBC, de crises sanitaires, d’un besoin d’assistance aux populations et prendre diverses formes de participation à la gestion de crises en France ou à l’étranger. À titre d’illustration, l’année 2022 a été marquée par les missions de production d’eau potable à Madagascar, d’escortes de convoi au profit de l’Ukraine, de sécurisation NRBC dans le cadre de la PFUE, de bâchages de toitures suite aux orages en juin ou de missions de lutte contre les feux de forêts. Ces moyens nationaux assurent également l’armement de la totalité des modules d’interventions français proposés dans le cadre du mécanisme de protection civile de l’Union et régulièrement certifiés par les instances européennes. L’augmentation du rythme du renouvellement et de l’adaptation des moyens matériels des formations militaires de la sécurité civile (ForMISC) et de la réserve nationale, doit permettre de conserver leur niveau d’efficacité dans un contexte d’élargissement de leur champ de première intervention lié à la récurrence d’évènements de grande ampleur, notamment climatiques, au niveau national et international.
 
@@ -8033,7 +7838,6 @@ Pour assurer ses missions et remplir ses objectifs, le groupement d’interventi
 En 2021, le niveau de l’action des démineurs a légèrement augmenté par rapport à 2020 tant par son volume (446 tonnes de munitions collectées en 2021, soit +6 % par rapport à 2020) que par le nombre d’interventions (11 881 interventions en 2020, en augmentation de 4 % par rapport à 2020). Fin 2021, le stock reste encore élevé (480 tonnes au 31 décembre) même si des campagnes de destruction massives ont permis la destruction d’environ 382 tonnes tout au long de l’année. L’acquisition d’un terrain de destruction national est un sujet prioritaire pour le groupement d’intervention du déminage afin de diminuer le stock de munitions.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 161 Sécurité civile 207 -->
 
 - La sous-action 5 « Préparation et Intervention des moyens nationaux de soutien » regroupe les crédits nécessaires à l’activité des établissements de soutien opérationnel et logistique (ESOL) de Méry-sur-Oise et de Marseille : mise en œuvre des flux logistiques de matériels commandés par la DGSCGC à destination des services opérationnels, maintien en condition opérationnelle des véhicules des moyens nationaux et des matériels de la réserve nationale (RN), mise en œuvre des matériels de la RN en intervention. Outil essentiel concourant à une capacité de soutien et d’intervention nationale, les ESOL permettent ainsi, en complément des autres moyens nationaux, d’apporter une réponse adaptée lors du déroulement de crises. Cette sous-action comprend également les dépenses relatives à l’immobilier des moyens nationaux ainsi que les dépenses d’équipement de la réserve nationale et de l’ESCRIM.
 
@@ -8072,7 +7876,6 @@ Enfin, le déploiement progressif du programme « réseau radio du futur » qu
 Pour palier partiellement la réduction capacitaire liée à l’arrêt de la flotte Tracker en février 2020, il a été décidé d’avoir recours à une prestation de location d’hélicoptères bombardiers d’eau lourds « super puma ». Durant la saison feux 2022, un premier hélicoptère a ainsi été loué du 1er juillet au 15 juillet avec intervention sur le continent et un second du 15 juillet au 15 septembre avec un positionnement en Corse. Leur action durant la saison feu 2022 a, une fois de plus, démontré la pertinence du concept hélicoptères multi missions dans le cadre de la diversification de la flotte hélicoptères, notamment dans le cadre de la lutte contre les feux de forêt en complémentarité des moyens aériens existants et des moyens au sol.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Sécurité civile Programme n° 161 Justification au premier euro PLF 2023 -->
 
 ##### Maintenance des aéronefs (72 300 000 € en AE et 88 580 000 € en CP)
 
@@ -8103,7 +7906,6 @@ Les crédits demandés doivent permettre de couvrir les dépenses d’achat de f
 Ces crédits sont consacrés à l’acquisition d’effets d’habillement nécessaires aux sapeurs sauveteurs et aux démineurs. Une bonne partie de ces équipements de protection individuelle (EPI) concerne par exemple l’achat de tenues d’interventions, de vestes ou de chaussures adaptées (terrain montagneux, accidenté...).
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 161 Sécurité civile 209 -->
 
 ##### Entretien courant des bâtiments (1 764 000 € en AE et en CP)
 
@@ -8150,7 +7952,6 @@ Ces dépenses concernent les taxes aéroportuaires des aéronefs. Une médiation
 Ces dépenses correspondent aux interventions réalisées par l’ensemble des moyens opérationnels du GMNT en France et à l’étranger en fonction des aléas rencontrés et des sollicitations retenues.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Sécurité civile Programme n° 161 Justification au premier euro PLF 2023 -->
 
 ##### ESCRIM fonctionnement (131 040 € en AE et en CP)
 
@@ -8203,7 +8004,6 @@ Afin de pourvoir au remplacement des Tracker, un marché public d’acquisition 
 Le marché d’acquisition passé auprès de Airbus hélicoptère par la DGA laissait la possibilité de commander deux hélicoptères de type H145 supplémentaires au travers des tranches optionnelles (en plus des deux acquis via le plan de relance). Ces options ont été affermies en décembre 2021. La livraison est prévue fin 2022, l’échéancier de paiement s’étalant jusqu’en 2024. Les crédits inscrits au titre de 2023 permettront d’acquitter l’annuité à venir.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 161 Sécurité civile 211 -->
 
 En outre, l’année 2023 permettra le lancement du programme de renouvellement de la flotte hélicoptères EC145 qui compte actuellement 33 appareils particulièrement sollicités dans le cadre des missions de secours à personne. Les AE inscrites au programme pour 2023 sont destinées à ce programme d’acquisition dont une partie des CP programmés est dévolue au paiement de l’acompte sur le futur marché. Les livraisons s’étaleront selon un cadencement qui reste à définir en lien avec l’industriel qui sera sélectionné pour la construction des appareils.
 
@@ -8249,7 +8049,6 @@ L’action n° 13 " Soutien aux acteurs de la sécurité civile " correspond au
 - l’agrément des associations qui concourent à la sécurité civile ;
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Sécurité civile Programme n° 161 Justification au premier euro PLF 2023 -->
 
 - la promotion des réserves des services d’incendie et de secours et des réserves communales de sécurité civile ;
 
@@ -8295,7 +8094,6 @@ L’action 13 du programme 161 ne contribue pas au plan de relance.
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 161 Sécurité civile 213 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -8338,7 +8136,6 @@ A ce jour, la Caisse des dépôts et consignations, gestionnaire du RISP, gère 
 Les ascendants de sapeurs-pompiers volontaires décédés en service commandé alors qu’ils étaient à leur charge bénéficient également d’une allocation spécifique.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Sécurité civile Programme n° 161 Justification au premier euro PLF 2023 -->
 
 L’activité de sapeur-pompiers volontaire est à but non lucratif. Elle ouvre droit à des indemnités horaires ainsi qu’à des prestations sociales et de fin de service. La prestation de fidélisation et de reconnaissance des sapeurs-pompiers volontaire (NPFR) est une prestation de fin de service créée par la loi du 27 septembre 2016 relative aux sapeurs-pompiers professionnels et aux sapeurs-pompiers volontaires, en remplacement de la prestation de fidélisation et de reconnaissance (PFR). Le code général des collectivités territoriales dispose que l’État participe au financement de la NPFR. Son montant est fixé annuellement par arrêté du ministre chargé de la sécurité civile.
 
@@ -8367,7 +8164,6 @@ Le coût de la participation au financement du fonctionnement du CNR114 est, en 
 La contribution 2021 a été versée en 2022, d’un montant de 403 274 € et la contribution 2022 sera versée en 2023 d’un montant de 425 109 €.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 161 Sécurité civile 215 -->
 
 ##### Dotation de soutien à l’investissement structurant des SDIS – Pactes capacitaires (8 000 000 € en AE et 1 000 000 € en CP) :
 
@@ -8411,7 +8207,6 @@ L’action n° 14 « Soutien la politique de sécurité civile » comprend l
 L’action n° 14 supporte également la veille des événements de sécurité civile et la mobilisation des chaînes opérationnelles appropriées en cas de crise, de par l’activité du centre opérationnel de gestion interministérielle des crises (COGIC), du centre de crise Beauvau et de la cellule interministérielle de crise (CIC) lorsque celle-ci est activée mais également de la cellule interministérielle d’information du public et d’aide aux victimes (cellule Infopublic).
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Sécurité civile Programme n° 161 Justification au premier euro PLF 2023 -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE
 
@@ -8462,7 +8257,6 @@ Ces crédits sont utilisés pour le paiement du carburant de l’ensemble du par
 Ces crédits sont utilisés pour les dépenses nécessaires au maintien en condition opérationnelle (dans les SGAMI ou dans le secteur privé) des véhicules légers des groupements opérationnels de la sous-direction des moyens nationaux et de ceux de l’administration.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 161 Sécurité civile 217 -->
 
 ##### Dépenses informatiques et télécom mutualisées - sac à dos numérique (1 738 640 € en AE et en CP)
 
@@ -8481,7 +8275,6 @@ Cette ligne budgétaire est destinée au renouvellement du parc automobile des s
 ##### Subvention aux organismes qui concourent aux métiers de la sécurité civile (200 000 € en AE et en CP)
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Sécurité civile Programme n° 161 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8517,7 +8310,6 @@ Les crédits inscrits au PLF à verser aux opérateurs concernent uniquement l�
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 161 Sécurité civile 219 -->
 
 <!-- tableau id=p219-t140 pages=219 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -8537,7 +8329,6 @@ Les crédits inscrits au PLF à verser aux opérateurs concernent uniquement l�
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Sécurité civile Programme n° 161 Opérateurs PLF 2023 -->
 
 ## Opérateurs
 
@@ -8570,7 +8361,6 @@ Les résultats prometteurs obtenus durant la phase d’expérimentation ont abou
 Opérateur de l’État, l’agence du numérique de la sécurité civile dispose de la particularité d’avoir une gouvernance partagée entre l’État et des représentants des services d’incendie et de secours (SIS) et des associations représentant les membres des conseils d’administration de ces établissements. Cette gouvernance partagée se matérialise par la composition de son conseil d’administration (5 membres de l’État, 5 membres représentants les SIS, dont les présidents de l’ADF et de l’AMF, associations des départements et des maires de France, et 1 membre représentant le personnel) et par la qualité des signataires du contrat d’objectif et de performance (COP) qui détermine la stratégie de l’établissement (le ministre de l’intérieur, les présidents de l’ADF et de l’AMF, la présidente du conseil d’administration de l’ANSC et le directeur de l’agence).
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2023 Opérateurs Programme n° 161 Sécurité civile 221 -->
 
 Conformément aux dispositions du décret constitutif de l’agence, le conseil d’administration est chargé de fixer les orientations stratégiques et budgétaires de l’ANSC. Chaque tenue de séance du conseil d’administration est l’opportunité notamment d’acter les conditions de réalisation et de déroulé du programme NexSIS18-112.
 
@@ -8611,7 +8401,6 @@ L’agence ne participe pas de manière directe au plan de relance de l’État.
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Sécurité civile Programme n° 161 Opérateurs PLF 2023 -->
 
 Pour l’exercice 2023, l’engagement de l’État est renforcé, (+2,91 M€ par rapport à 2022), et ce en raison de la « montée en puissance » de l’ANSC en sa qualité de concepteur, développeur, et exploitant de la solution NexSIS 18-112. En 2023, l’agence aura pour mission de mettre à disposition et de maintenir le système NexSIS 18-112 au profit des SIS tout en poursuivant ses travaux d’amélioration continue de la solution NexSIS 18-112. Le rythme des migrations est en grande partie lié aux capacités financières de l’agence. Lorsque ces migrations sont moins importantes que prévu, elles ont pour effet de réduire également le niveau des redevances des SIS.
 

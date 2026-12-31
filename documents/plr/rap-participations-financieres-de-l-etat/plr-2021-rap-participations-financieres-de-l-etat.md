@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -116,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Participations financières de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l'État Mission Présentation du compte PLR 2021 -->
 
 ## Présentation du compte
 
@@ -163,7 +161,6 @@ Les opérations retracées sur le compte sont de deux types :
 Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Équilibre du compte et recettes Participations financières de l'État Mission 9 -->
 
 ## Équilibre du compte et recettes
 
@@ -197,7 +194,6 @@ Par la suite, le ralentissement dans la mise en œuvre effective des opérations
 Parallèlement, cette annulation de crédits a conduit en cours de gestion à réduire à due concurrence (soit 7 200 M€) le niveau d’intervention théorique pour les opérations typées COVID financées depuis le Programme 731. Enfin une dernière annulation de crédits sur le Programme 358 est intervenue en loi de finances rectificatives pour 2021 à hauteur de  429 M€ (Loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l'État Mission Équilibre du compte et recettes PLR 2021 -->
 
 Indépendamment des opérations COVID, le CAS PFE a été confronté au début de l’été 2021 à des besoins d’intervention pour des opérations sur son périmètre classique d'intervention excédant largement les disponibilités du compte en l’absence de recettes de cession, le solde comptable du compte risquant ainsi de devenir déficitaire. Or ces dépenses nouvellement identifiées ne pouvaient être rattachées, en termes de spécialité, au programme 358, dès lors que les opérations envisagées ne relevaient pas, par nature, du soutien à des entreprises stratégiques fragilisées du fait des conséquences économiques de la crise sanitaire.
 
@@ -218,7 +214,6 @@ b) 441,35 M€ au titre des opérations hors périmètre APE.
 Le solde prévisionnel du compte, tel que présenté lors des différentes lois de finances, étant le fruit de deux montants notionnels de recettes et de dépenses, la variation par rapport à la prévision s’explique principalement par le niveau de réalisation des opérations envisagées et la survenue d’opérations non prévues lors de l’élaboration de la LFI.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Équilibre du compte et recettes Participations financières de l'État Mission 11 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -263,7 +258,6 @@ A) Au titre du périmètre APE :    0 €
 Le calendrier et les montants de ces opérations ne sont pas connus lors de l’élaboration des PLF.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l'État Mission Équilibre du compte et recettes PLR 2021 -->
 
 ###### Ligne 03 :
 
@@ -320,7 +314,6 @@ Des versements de programmes du budget général sur le CAS PFE ont été effect
 Tandis que des versements du programme 358 étaient envisagés à hauteur de 11 000 M€ pour 2021 en LFI, seuls 671,82 M€ ont réellement été effectués, en raison d’un ralentissement dans la mise en œuvre effective des opérations de soutien à des entreprises stratégiques fragilisées dans le contexte de la crise sanitaire.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Équilibre du compte et recettes Participations financières de l'État Mission 13 -->
 
 ###### B) Au titre du périmètre Hors APE :
 
@@ -337,7 +330,6 @@ Tandis que des versements du programme 358 étaient envisagés à hauteur de 11 
 Tandis que le niveau d’abondement avait été évalué initialement à hauteur de 1 713  M€, ce dernier s’est finalement élevé à 2 535 M€ (avec notamment une révision à la hausse de la dotation en capital de l’AFD et des versements au titre des PIA).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participations financières de l'État Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -371,7 +363,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Participations financières de l'État Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -395,7 +386,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Participations financières de l'État Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -427,7 +417,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 731 : Opérations en capital intéressant les participations financières de l'État
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -464,7 +453,6 @@ Ainsi, sur la période 2020-2021, l’ensemble des opérations de renforcement e
 A cette occasion, l’État a souscrit intégralement à l’émission par la société Air France-KLM de titres super subordonnés à durée indéterminée (TSDI) à hauteur de 3 000 M€ par conversion en TSDI de l’avance en compte courant d’actionnaire accordée en 2020 ;
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Opérations en capital intéressant les participations financières de l'État Bilan stratégique Programme n° 731 19 -->
 
 - 1 027,63 M€ au titre de la souscription par l’État le 8 décembre 2020 à près de 88 millions d’obligations vertes à option de conversion et/ou d’échange en actions nouvelles ou existantes («OCEANE ») permettant ainsi au Groupe de faire face aux difficultés rencontrées lors du premier confinement ayant fortement perturbé le programme de maintenance du parc nucléaire et la production de l’année 2020, pesant ainsi sur la notation financière de sa dette.
 
@@ -501,7 +489,6 @@ C’est ainsi que le CAS PFE a bénéficié en août 2021 d’un abondement en r
 ##### INDICATEUR 2.2 : Taux des commissions versées par l'État à ses conseils
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -550,7 +537,6 @@ Source des données  : comptes combinés (article 142-II de la loi n°2001-420 
 Mode de calcul  : les données contribuant à la formation de l’endettement net, de l’EBITDA et des capitaux propres sont issues des entités qui entrent dans le périmètre des comptes combinés de l’APE.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Opérations en capital intéressant les participations financières de l'État Objectifs et indicateurs de performance Programme n° 731 21 -->
 
 #### INDICATEUR
 
@@ -596,7 +582,6 @@ Cette performance du portefeuille coté de l’État se révèle être la conjon
 - Le secteur « Énergie » (hors Eramet), qui compte pour 52,6 % de la valeur du portefeuille coté de l’État, a enregistré des performances contrastées. EDF, en forte baisse (-19,9 % en 2021, contre +5,4 % pour l’indice sectoriel européen), a pâti des incertitudes sur le calendrier de la réforme du nucléaire existant, malgré l’indexation favorable des prix de marché. ENGIE, dont les interrogations se sont concentrées depuis le début de l’année 2021 sur les évolutions de l’organisation, les choix stratégiques de long terme en matière de mix énergétique et les objectifs d’économie du groupe, a pour sa part gagné 3,9 % de sa valeur boursière.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Objectifs et indicateurs de performance PLR 2021 -->
 
 - Le secteur des matières premières a été très recherché (+20,3 % pour l’indice sectoriel européen en 2021). Eramet, en fort rebond (+67,6 %), a bénéficié des perspectives d’évolution des prix des minerais et alliages de manganèse et du nickel dans un contexte de fort intérêt des investisseurs pour les métaux de la transition énergétique.
 
@@ -619,7 +604,6 @@ Sur les dix dernières années (2012-2021), le TSR moyen du portefeuille coté d
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Opérations en capital intéressant les participations financières de l'État Objectifs et indicateurs de performance Programme n° 731 23 -->
 
 #### OBJECTIF 2 – Assurer le succès des opérations de cessions des participations financières
 
@@ -673,7 +657,6 @@ De par leur nature (titres non cotés), ces opérations de cessions ne sont pas 
 En 2021,  aucune opération de cession n’est intervenue.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -726,7 +709,6 @@ Les cessions prises en compte sont les suivantes :
 - au titre de 2020 et 2021 : aucune opération de cession n’est retenue dans le calcul de l’indicateur.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Opérations en capital intéressant les participations financières de l'État Présentation des crédits et des dépenses fiscales Programme n° 731 25 -->
 
 ## Présentation des crédits
 
@@ -777,7 +759,6 @@ Les cessions prises en compte sont les suivantes :
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -812,7 +793,6 @@ Les cessions prises en compte sont les suivantes :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Opérations en capital intéressant les participations financières de l'État Présentation des crédits et des dépenses fiscales Programme n° 731 27 -->
 
 <!-- tableau id=p027-t222 pages=27 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -853,7 +833,6 @@ Les cessions prises en compte sont les suivantes :
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p028-t136 pages=28 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -864,7 +843,6 @@ Les cessions prises en compte sont les suivantes :
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 29 -->
 
 ## Justification au premier euro
 
@@ -911,7 +889,6 @@ L'amendement n°1153 adopté lors du débat parlementaire s'est traduit par une 
 - une majoration de 500 000 000 € en AE et CP, afin de renforcer les fonds propres de l'Agence française de développement, en coordination avec l'amendement déposé sur le mission "Aide publique au développement".
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p030-t164 pages=30 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -945,7 +922,6 @@ L'amendement n°1153 adopté lors du débat parlementaire s'est traduit par une 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 31 -->
 
 ### Justification par action
 
@@ -984,7 +960,6 @@ L’État peut également procéder à des opérations en capital dans deux autr
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLR 2021 -->
 
 ###### Les opérations retracées à l’action 1 au titre de l’année 2021 intéressent les entités suivantes :
 
@@ -1019,7 +994,6 @@ Afin de poursuivre l’accompagnement du LFB dans sa stratégie de développemen
 Puis, conformément à l’arrêté du 19 avril 2021 autorisant l’État à souscrire à l’augmentation de capital de la société anonyme Laboratoire Français de Fractionnement et des Biotechnologies, l’État a souscrit, le 4 mai 2021, à une première augmentation de capital au titre de 2021 pour un montant total de 210 M€, entièrement libérée le jour de la souscription.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 33 -->
 
 Conformément à l’arrêté du 9 décembre 2021, l’État a souscrit à une seconde augmentation de capital le 22 décembre 2021 pour un montant total de 290 M€. Une première libération d’un montant de 189,900 M€ est intervenue le jour de la souscription dont :
 
@@ -1054,7 +1028,6 @@ En application de l’arrêté du 20 novembre 2017 autorisant l’État à sousc
 En tant que société de financement, l’AFD est soumise au respect (i) du ratio « grands risques » l’obligeant à ne pas exposer plus du quart de ses fonds propres sur une seule contrepartie (ii) du ratio de solvabilité qui impose que ses fonds propres représentent près de 14 % (seuil interne) des actifs pondérés par le risque. Plusieurs raisons ont rendu nécessaire l’augmentation des fonds propres de l’AFD en 2021 pour respecter ces ratios, dont, entre autres, l’entrée en vigueur du règlement européen dit « CRR2 » (cadre prudentiel auquel est soumise l’AFD en tant que société financière). Afin de renforcer les fonds propres de l’AFD, l’État a procédé au versement d’une dotation en capital à l’AFD, le 24 juin 2021, pour un montant de 1 420 M€. Préalablement au versement, le CAS « Participations financières de l’État » a bénéficié d’un abondement du programme 365 « Renforcement des fonds propres de l’Agence française de développement » à due concurrence.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLR 2021 -->
 
 ##### - Programmes d’Investissement d’Avenir (PIA 3 et PIA 4) : 450 M€
 
@@ -1093,7 +1066,6 @@ Les parts appelées d’un montant total de 284 155 742,50 USD sont libérées s
 En application de la résolution n°272 adoptée le 16 avril 2020 par le Conseil des Gouverneurs de la Société Financière Internationale, la France s’est engagée à participer à l’augmentation générale de capital 2018 de la Société Financière
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 35 -->
 
 Internationale et a signé, le 4 mars 2021, un instrument de souscription par lequel la France a souscrit dans le cadre de l’augmentation générale de capital 2018 à 261 749 nouvelles parts de 1 000,00 USD chacune, intégralement appelées. Les parts appelées d’un montant total de 261 749 000,00 USD sont libérées sur cinq ans à compter de 2021. Le montant de chaque versement s’élève à 52 349 800,00 USD. Afin de couvrir l’engagement du premier versement (2021), soit 52 349 800,00 USD, l’AFT a acheté par anticipation les dollars nécessaires pour un montant de 43 777 836,87 €. Le versement est intervenu le 24 mars 2021. A la suite de ce paiement, 52 349 actions ont été émises le 26 mars 2021 par la Société Financière Internationale en faveur de la France.
 
@@ -1118,7 +1090,6 @@ La France a décidé de participer  à l’augmentation de capital de la Socié
 La mise en place du Campus Cyber répond à un besoin de structuration de l’écosystème français de la cybersécurité. Une SAS dénommé Campus Cyber sera en charge de la gestion quotidienne et de l’animation du Campus Cyber. Une entrée de l’État au capital de la SAS Campus Cyber est apparue nécessaire pour assurer la viabilité du projet. Le 7 juillet 2021, l’État a souscrit à une augmentation de capital de la SAS Campus Cyber qui a été intégralement libérée en numéraire le jour de la souscription, pour un montant total de 3,5 M€.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p036-t161 pages=36 -->
 - **Titre** : ACTION 03 – Achats ou souscriptions de titres, parts ou droits de société
@@ -1154,7 +1125,6 @@ Un troisième achat de 24 830 361 actions a été réalisé le 1er octobre 2021
 Par ailleurs, dans le cadre d’accords signés en 2018, les créanciers d’AREVA SA ont la possibilité d’exercer un droit de cession prioritaire des titres Orano SA détenus dans des fiducies pour sécuriser leurs créances. A la suite de l’exercice de ce droit de cession prioritaire par la Caisse des dépôts et consignations en qualité de fiduciaire des banques, l’État a acquis le 12 juillet 2021, auprès de la Caisse des dépôts et consignations, 12 121 953 actions de la société Orano SA, pour un prix initial de 275 M€. Ce prix initial pourra donner lieu, le cas échéant, à un complément de prix déterminé par voie d’expert d’un montant maximum de 14,47 M€.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 37 -->
 
 <!-- tableau id=p037-t161 pages=37 -->
 - **Titre** : ACTION 04 – Autres investissements financiers de nature patrimoniale
@@ -1187,7 +1157,6 @@ A] Les sociétés concernées par les opérations financées d’une part sur l�
 La création du Fonds avenir automobile 2 (FAA2) a été annoncée par le Président de la République dans le cadre du plan de soutien automobile annoncé le 26 mai 2020. Le FAA2, fonds professionnel spécialisé d’une durée de 15 ans géré par Bpifrance Investissement, a pour objet principal d’apporter un soutien en fonds propres aux sous-traitants de la filière automobile ayant subi l’impact de la crise. Il aura également vocation à intervenir dans des projets de croissance, d’innovation, de diversification, de consolidation et également dans des fonds de retournement. L’objectif est ainsi d’aider les sous-traitants français à faire face à la crise, et de soutenir l’émergence de futurs leaders à l’échelle européenne ou internationale sur les technologies clés de l’automobile du futur. Afin d’accroître les capacités d’intervention du Fonds, l’État a souhaité y souscrire aux côtés d’autres investisseurs comme Bpifrance et des constructeurs automobiles. L’État a donc souscrit le 18 janvier 2021 au FAA2 à hauteur de 105  M€. Le versement de la tranche initiale d’un montant de 31,5 M€ est intervenu le 5 février 2021. Préalablement à ce versement de 31,5 M€, le CAS « Participations financières de l’État » a bénéficié d’un abondement préalable du programme 358 « Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire » à hauteur du montant total souscrit, soit 105 M€.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLR 2021 -->
 
 ##### - Fonds France Nucléaire : 10 M€
 
@@ -1212,7 +1181,6 @@ d) 70 M€ au titre PIA 3 - Action « Accompagnement et transformation des fili
 Par ailleurs, dans le cadre du redéploiement des programmes d’investissements d’avenir, 20 M€ ont été redéployés de l’Action "Sociétés universitaires et de recherche " (Action 1 du P.731) vers l'Action "Innovation numérique et excellence éducative" en faveur du Fonds EDTECH (Action 4 du P.731). Ce reversement de 20 M€ sur le CAS PFE a été effectué par la Caisse des dépôts et consignations (CDC) et enregistré comptablement en tant que rétablissement de crédits sur le Programme 731 (-20 M€ au titre de l’Action 1 du P.731) préalablement à un nouveau reversement de 20  M€ auprès de la CDC au titre de l’Action "Innovation numérique et excellence éducative" (+20 M€ au titre de l’Action 4 du P.731) .
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 39 -->
 
 De la même façon, 95,53 M€ ont été ont été redéployés de l’Action « Fonds à l'internalisation des PME » vers l'Action « Accompagnement et transformation des filières » volet "Sociétés de projets industriels". Ce  reversement de 95,53 M€ sur le CAS PFE a été effectué par la CDC et enregistré comptablement en tant que rétablissement de crédits sur le Programme 731 (-95,53 M€ au titre de l’Action 4 du P.731) préalablement à un nouveau reversement de 95,53 M€ auprès de l’EPIC Bpifrance au titre de l’Action « Accompagnement et transformation des filières » volet "Sociétés de projets industriels".  (+95,53 M€ au titre de l’Action 4 du P.731).
 
@@ -1235,7 +1203,6 @@ Aux côtés du Fonds Défense, l’État a souscrit le 1er décembre 2021 à hau
 80 M€ sont attendus au titre des prochaines libérations dans le cadre de cette première souscription. Une seconde souscription sera susceptible d’intervenir à hauteur de 100 M€ supplémentaires.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLR 2021 -->
 
 #### ACTION
 
@@ -1260,7 +1227,6 @@ En l’absence de cession, aucune commission n’a été versée. Par ailleurs, 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 41 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1282,7 +1248,6 @@ En l’absence de cession, aucune commission n’a été versée. Par ailleurs, 
 # PROGRAMME 732 : Désendettement de l'État et d'établissements publics de l'État
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1311,7 +1276,6 @@ Dans ces conditions les opérations de désendettement via le programme 732 ont 
 ##### INDICATEUR 1.2 : Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Désendettement de l'État et d'établissements publics de l'État Objectifs et indicateurs de performance Programme n° 732 45 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1362,7 +1326,6 @@ Mode de calcul : l’indicateur mesure la part des recettes du compte affectée
 Aucune opération de désendettement n'est intervenue en 2021, les crédits initialement ouverts en loi de finances initiale pour 2021 au titre du Programme 732 ayant été annulés en loi de finances rectificative pour 2021 (loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -1397,7 +1360,6 @@ Aucune opération de désendettement n'est intervenue en 2021, les crédits init
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Désendettement de l'État et d'établissements publics de l'État Présentation des crédits et des dépenses fiscales Programme n° 732 47 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1438,7 +1400,6 @@ Total des CP prévus en LFI 2 000 000 000 2 000 000 000 2 000 000 000
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1460,7 +1421,6 @@ Total des CP prévus en LFI 2 000 000 000 2 000 000 000 2 000 000 000
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Désendettement de l'État et d'établissements publics de l'État Justification au premier euro Programme n° 732 49 -->
 
 ## Justification au premier euro
 
@@ -1493,7 +1453,6 @@ Total des CP prévus en LFI 2 000 000 000 2 000 000 000 2 000 000 000
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p050-t164 pages=50 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1527,7 +1486,6 @@ Total des CP prévus en LFI 2 000 000 000 2 000 000 000 2 000 000 000
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Désendettement de l'État et d'établissements publics de l'État Justification au premier euro Programme n° 732 51 -->
 
 ### Justification par action
 

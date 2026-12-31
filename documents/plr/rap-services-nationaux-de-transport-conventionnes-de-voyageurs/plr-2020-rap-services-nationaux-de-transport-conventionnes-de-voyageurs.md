@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -121,7 +120,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS DE VOYAGEURS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Services nationaux de transport conventionnés de voyageurs Mission PRÉSENTATION DU COMPTE PLR 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -152,7 +150,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 d) les contributions versées par l’État aux régions au titre de sa participation aux coûts d’exploitation des services nationaux de transports de voyageurs conventionnés par les régions à compter de 2017 et antérieurement conventionnés par l’État. Cette dernière catégorie de dépenses a été instaurée par la loi de finances initiale pour 2018 et permet à l’État de verser les contributions auxquels il s’est engagé dans les accords conclus avec les régions.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 Services nationaux de transport conventionnés de voyageurs BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -171,7 +168,6 @@ Trois objectifs ont été définis pour cette mission :
 - « l’amélioration de l'utilisation du matériel roulant », dont l’atteinte est mesurée par le nombre de trains fortement impactés à cause d’une défaillance de matériel roulant.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Services nationaux de transport conventionnés de voyageurs Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -210,7 +206,6 @@ NB : Un désengagement de 900 000 € d’AE antérieures à 2020 relatives à l
 Pour 2020, les recettes allouées au compte d’affectation spéciale s’élèvent à 312,8 M€ réparties en 226 M€ de taxe sur le résultat des entreprises ferroviaires (TREF), 70,7 M€ de taxe d’aménagement du territoire (TAT) et 16,1 M€ de contribution de solidarité territoriale (CST).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -243,7 +238,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Services nationaux de transport conventionnés de voyageurs Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -296,7 +290,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## EXPLOITATION DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Exploitation des services nationaux de transport conventionnés Programme n° 785 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -313,7 +306,6 @@ Cette amélioration est notamment la résultante :
 Le présent programme (n° 785) a essentiellement vocation à couvrir le financement de la part de la compensation relative à l’exploitation des trains d’équilibre du territoire. La part de la compensation relative à la contribution de l’État aux investissements relatifs à la maintenance et à la régénération du matériel roulant existant, relève du second programme (n° 786) du compte d’affectation spéciale.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 Exploitation des services nationaux de transport conventionnés BILAN STRATÉGIQUE Programme n° 785 15 -->
 
 Il retrace plus précisément en dépenses :
 
@@ -338,7 +330,6 @@ Ce programme permet donc de contribuer au financement de l’exploitation des tr
 ### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés à 5 minutes
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -387,7 +378,6 @@ Les contributions à l’exploitation prises en compte pour le calcul des indica
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 17 -->
 
 Commentaires techniques
 
@@ -428,7 +418,6 @@ L’augmentation observée par ailleurs par rapport au taux de remplissage 2019 
 La valeur de cet indicateur reste ainsi à confirmer sur la base des éléments qui seront communiqués par SNCF Voyageurs à l’autorité organisatrice dans le cadre du rapport annuel d’activité pour l’année 2020, qui doit être transmis au plus tard le 31 mai 2021. Le projet annuel de performances qui sera établi pour le projet de loi de finances pour 2022 permettra ainsi, comme pour l’indicateur précédent, de communiquer la valeur exacte de cet indicateur pour l’année 2020.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -461,7 +450,6 @@ Après deux mois d’interruption totale des circulations sur la quasi-totalité
 La régularité mesurée sur l’année 2020 est légèrement inférieure aux prévisions communiquées dans le cadre du PAP 2020 (71,4 %) et dans le cadre du PAP 2021 (72,8 %). Les nombreuses causes de retard pèsent en effet toujours sur la circulation des TET. Les principales causes de retard sont celles liées au gestionnaire d’infrastructure qui sont en hausse (37 %), du fait de dérangements d’installations (21 %), de nombreuses limitations temporaires de vitesse mises en place plus particulièrement sur les lignes Paris-Limoges-Toulouse, Bordeaux-Marseille et le train de nuit Paris-Briançon en raison de travaux non prévus initialement la plupart du temps (9 %), et des travaux sur les voies (7 %). Les autres causes de retard sont celles liées à l’exploitant (27 %), en particulier le matériel roulant, puis celles externes à l’exploitant (environ 22 %), en particulier des actes de malveillance et les intempéries, et enfin celles liées aux autres entreprises ferroviaires (11 %).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 19 -->
 
 La régularité moyenne de chacune des lignes du périmètre conventionné sur les mois de janvier à décembre 2020 est précisée à titre indicatif dans le tableau ci-après :
 
@@ -490,7 +478,6 @@ PARIS - BRIANÇON 53,90 %
 Un plan d’action est en cours sur la ligne Bordeaux-Marseille (meilleure articulation avec l’offre TER, nettoyage à bord, etc.) afin de diminuer le nombre de trains en retard et de renforcer la robustesse de l’ensemble de la ligne.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -533,7 +520,6 @@ Un plan d’action est en cours sur la ligne Bordeaux-Marseille (meilleure artic
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 21 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -586,7 +572,6 @@ Un plan d’action est en cours sur la ligne Bordeaux-Marseille (meilleure artic
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -617,7 +602,6 @@ Un plan d’action est en cours sur la ligne Bordeaux-Marseille (meilleure artic
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -659,7 +643,6 @@ Le total des autorisations d’engagement réellement disponibles à fin 2020 es
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -679,7 +662,6 @@ La loi de finances rectificative du 30 novembre 2020 (LFR 2020) a annulé enviro
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 25 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -716,14 +698,12 @@ La loi de finances rectificative du 30 novembre 2020 (LFR 2020) a annulé enviro
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En case E2 : + 900 k€ (blocage des 900 k€ d’AE antérieures à 2019 désengagés début 2020 et qui réduisent la consommation d’AE). Ce montant se répercute sur la case P6.
 
 Les engagements non couverts au 31/12/2020 (P5) comprennent les AE enragées en 2018 pour couvrir le paiement du solde de la compensation 2018. Or, le paiement du solde de cette compensation 2018 en 2019 a été d’un montant de 7 866 036 €, inférieur à l’engagement initial (30 850 000 €). Les AE engagées en excédent (22 983 615 €) n’ont pas été désengagées. Elles n’ont cependant pas vocation à être couvertes par des paiements. Le chiffre en P6 est donc virtuel. L’estimation des CP 2021 (P5) sur engagements non couverts au 31/12/2020 est donc de 26 365 187 € (49 348 802 - 22 983 615).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -757,7 +737,6 @@ Un premier acompte correspondant à 90% de du montant de cette compensation conv
 * l’écart par rapport au tableau correspond au désengagement de 900 000 € d’AE relatives à la compensation d’exploitation 2019 opéré en 2020
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -800,7 +779,6 @@ Depuis l’année 2018, le programme n° 785 du compte d’affectation spéciale
 Les crédits de l’action n° 03 correspondent ainsi aux contributions qui ont été versées aux régions Centre-Val de Loire (39,2 M€), Nouvelle Aquitaine (5,0 M€), Occitanie (4,5 M€), Grand Est (13 M€) et Hauts-de-France (15 M€).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 29 -->
 
 <!-- tableau id=p029-t155 pages=29 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -821,7 +799,6 @@ Les crédits de l’action n° 03 correspondent ainsi aux contributions qui ont 
 ## MATÉRIEL ROULANT DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -844,7 +821,6 @@ Le financement des opérations de renouvellement du matériel roulant des lignes
 ### INDICATEUR 1.1 Nombre de trains fortement impactés à cause d'une défaillance du matériel roulant
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 Matériel roulant des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 786 33 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -886,7 +862,6 @@ Sur la base des éléments transmis par SNCF Voyageurs, le sous-indicateur du no
 - de la crise sanitaire liée à la Covid-19 qui a conduit à l’immobilisation du matériel roulant pendant près de deux mois au printemps à cause de l’interruption des circulations, et qui a eu pour conséquence d’engendrer nombreuses pannes lors du déconfinement de mai. Le nombre de circulations étant par ailleurs plus faible, du fait de la réduction globale du plan de transport sur l’année (-35 % environ par rapport à l’année 2019 sur l’ensemble du périmètre conventionné, à périmètre comparable), la part des suppressions pour cause matériel roulant augmente ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 - de problèmes de matériel roulant particulièrement importants sur la ligne de nuit Paris – Occitan (en particulier sur les pattes Brive – Rodez et Toulouse – Latour-de-Carol) pour laquelle 3,4 % des trains ont été supprimés pour cause de matériel roulant, du fait de pannes de locomotives.
 
@@ -944,7 +919,6 @@ Lignes de nuit
 PARIS - BRIANÇON 3,9%
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 Matériel roulant des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 35 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -981,7 +955,6 @@ PARIS - BRIANÇON 3,9%
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1023,7 +996,6 @@ PARIS - BRIANÇON 3,9%
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1058,7 +1030,6 @@ PARIS - BRIANÇON 3,9%
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1095,7 +1066,6 @@ PARIS - BRIANÇON 3,9%
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 39 -->
 
 ### JUSTIFICATION PAR ACTION
 

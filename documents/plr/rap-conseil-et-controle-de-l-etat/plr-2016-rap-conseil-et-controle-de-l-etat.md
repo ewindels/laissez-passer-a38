@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -106,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Conseil et contrôle de l'État
 
@@ -121,7 +119,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Conseil et contrôle de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -162,7 +159,6 @@ La mobilisation des moyens affectés au programme 164 en 2016, qui a été confo
 Les ressources affectées au programme 164 ont contribué à la mise en œuvre de ces évolutions. Elles ont pu être optimisées au service des objectifs assignés grâce à une gestion attentive des dépenses de fonctionnement et à l’approfondissement de la mise en œuvre, au sein des juridictions financières, de la politique de mutualisation des achats.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 9 -->
 
 ### Programme 340 « Haut Conseil des finances publiques »
 
@@ -193,7 +189,6 @@ Par ailleurs, afin de poursuivre et renforcer la réduction des délais de jugem
 Enfin, le Conseil d’État veille au maintien de la qualité de son activité consultative. Face à un volume de normes qui a doublé en 15 ans, le Conseil d’État a su réformer ses procédures et ses méthodes de travail. Ces mesures ont permis aux sections administratives de dépasser, dès 2012, les objectifs cible pour 2015 (95 % des lois et ordonnances et 80 % des décrets examinés en moins de deux mois), alors même que la complexité et le volume des textes soumis à l’examen du Conseil d’État se sont accrus.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Conseil et contrôle de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ### Programme 164 « Cour des comptes et autres juridictions financières »
 
@@ -227,7 +222,6 @@ Dans le cadre de la mission Conseil et contrôle de l’État, l'indicateur de p
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Conseil et contrôle de l'État Mission 11 -->
 
 ### OBJECTIF MCA.2 (P164.2) : Contribuer à l'amélioration de la gestion publique et des politiques publiques
 
@@ -255,7 +249,6 @@ Dans le cadre de la mission Conseil et contrôle de l’État, l'indicateur de p
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Conseil et contrôle de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -299,7 +292,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Conseil et contrôle de l'État Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -352,7 +344,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Conseil et contrôle de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -408,10 +399,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Conseil et contrôle de l'État Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Conseil et contrôle de l'État Mission ANALYSE DES COÛTS PLR 2016 -->
 
 ## ANALYSE DES COÛTS
 
@@ -434,7 +423,6 @@ Les dépenses complètes sont comparées aux crédits prévisionnels complets de
 Au niveau du programme, les dépenses complètes progressent très légèrement (+0,2 %) par rapport aux dépenses directes en raison de l’intégration des crédits déversés par le programme 309 « Entretien des bâtiments de l’État » sur le programme 165.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Conseil et contrôle de l'État Mission 17 -->
 
 Au niveau des actions, l’évolution entre dépenses directes et dépenses complètes se situe essentiellement dans une fourchette allant de +31,6 % à +38,1 %. Cette progression résulte de la répartition des dépenses de fonctionnement et de soutien portées par l'action 06 qui s’opère en fonction des ETPT de chaque action. La Cour nationale du droit d’asile (CNDA) présente une évolution plus marquée (+49,8 %), notamment en raison de l’intégration des dépenses de frais de justice qui représentent à eux seuls 36 % des dépenses hors titre 2 de cette juridiction.
 
@@ -461,7 +449,6 @@ Les programmes 126 « Conseil économique, social et environnemental » et 340 �
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Conseil et contrôle de l'État Mission ANALYSE DES COÛTS PLR 2016 -->
 
 ### ANALYSE DES ÉCARTS ENTRE DÉPENSES COMPLÈTES ET CRÉDITS LFI COMPLETS
 
@@ -516,7 +503,6 @@ L'écart (-9,52 M€) constaté entre les dépenses complètes exécutées en 20
 L’action 27 « Pilotage et soutien des juridictions financières » du programme 164, déversée sur les actions 21 à 26 au prorata de leurs effectifs réalisés, fournit tous les moyens de fonctionnement (à l’exception notamment des marchés d’expertise relatifs à la certification des comptes de l’État et du régime général de sécurité sociale, imputés sur l’action 21) et d’investissement indivis de la Cour des comptes et des chambres régionales et territoriales des comptes
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Conseil et contrôle de l'État Mission 19 -->
 
 (CRTC), soit 50,16 M€ dont 26 M€ sur le titre 2 et 24,16 M€ hors titre 2. L’action 27 représente 18,93 % des effectifs (soit 327 ETPT) et 24,39 % des dépenses du programme (dont 14,41 % de la masse salariale). Les dépenses de titre 2 de cette action correspondent à la masse salariale des personnels de direction (pilotage) et des personnels affectés à la gestion des moyens (soutien) des juridictions financières.
 
@@ -572,7 +558,6 @@ Par rapport à l’exécution 2015, la baisse des dépenses complètes exécuté
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Conseil et contrôle de l'État Mission ANALYSE DES COÛTS PLR 2016 -->
 
 <!-- tableau id=p020-t254 pages=20 -->
 - **Unité** : (en milliers d’euros)
@@ -613,7 +598,6 @@ Cette différence, entre comptabilité budgétaire et comptabilité générale, 
 - Les dotations aux amortissements s’élèvent à 2,6 M€ (dont 1,7 M€ sur immobilisations corporelles) sur le programme 165 et à 0,9 M€ (dont 0,7 M€ sur immobilisations incorporelles) sur le programme 164.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Conseil et contrôle de l'État Mission 21 -->
 
 \2. Les événements patrimoniaux sans impact immédiat en caisse ne sont retracés qu’en comptabilité générale. La comptabilité budgétaire ignore les événements qui affectent le patrimoine de l’État quand ils n’ont pas donné lieu à un décaissement pendant l’exercice.
 
@@ -630,7 +614,6 @@ Les charges à rattacher à l’exercice 2016 expliquent l’écart restant. Ell
 - Le montant de charges à rattacher diminue de 1,9 M€ pour le programme 165 alors qu’il augmente de 0,9 M€ pour le programme 164.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 165 -->
 
 # Conseil d'État et autres juridictions administratives
 
@@ -646,7 +629,6 @@ Les charges à rattacher à l’exercice 2016 expliquent l’écart restant. Ell
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil d'État et autres juridictions administratives Programme n° 165 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -671,7 +653,6 @@ Cependant, en dépit de ces bons résultats, la situation des juridictions admin
 Tout laisse donc à penser que les juridictions administratives seront confrontées dans les prochaines années à de nouveaux défis en raison du dynamisme des contentieux.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 Conseil d'État et autres juridictions administratives RAPPORT ANNUEL DE PERFORMANCES Programme n° 165 25 -->
 
 La Cour nationale du droit d’asile (CNDA) a réussi à diminuer le délai moyen constaté, qui est passé de 7 mois et 17 jours en 2015 à 5 mois et 15 jours en 2016, malgré une augmentation significative des entrées. La CNDA a, en effet, connu une nouvelle hausse de 3,4 % de ses entrées en 2016, après avoir enregistré une augmentation de 3,5 % en 2015.
 
@@ -706,7 +687,6 @@ INDICATEUR 3.1 Nombre d’affaires réglées par membre du Conseil d’État, pa
 ### INDICATEUR 4.1 Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'Etat
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -751,7 +731,6 @@ Commentaires techniques
 Source des données : Pour le Conseil d’État, les cours administratives d’appel et les tribunaux administratifs, les données sont issues de l’infocentre des juridictions administratives. Pour la Cour nationale du droit d’asile, les données statistiques sont établies par le secrétariat général de la Cour nationale du droit d’asile, avec l’assistance des services du secrétariat général du Conseil d’État.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 27 -->
 
 Mode de calcul : Pour chaque niveau de juridiction, la proportion d’affaires en stock enregistrées depuis plus de deux ans correspond au nombre de dossiers enregistrés depuis plus de deux ans divisé par le nombre total de dossiers en stock en fin d’année. Pour la Cour nationale du droit d’asile, la proportion d’affaires en stock enregistrées depuis plus d’un an correspond au nombre de dossiers enregistrés depuis plus d’un an, divisé par le nombre total de dossiers en stock en fin d’année.
 
@@ -762,7 +741,6 @@ Devant le Conseil d’État 1.1 Le délai prévisible moyen de jugement des affa
 1.2 La politique de réduction des stocks anciens, engagée depuis plusieurs années à la CNDA, s’est traduite par une réduction de la proportion des affaires de plus d’un an à la Cour. Les résultats obtenus en 2016 sont conformes aux objectifs actualisés lors de l'élaboration du PAP 2017.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 2
 
@@ -806,7 +784,6 @@ Le taux d’annulation par le Conseil d’État des arrêts des cours administra
 Le taux d’annulation par le Conseil d’État des jugements des tribunaux administratifs a légèrement augmenté par rapport à l’année 2015. Il reste inférieur aux prévisions actualisées lors de l’élaboration du PAP 2017 et se rapproche ainsi de l’objectif fixé pour 2017.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 29 -->
 
 Le taux d’annulation par le Conseil d’État des décisions de la Cour nationale du droit d’asile est en légère diminution par rapport à 2015 et a ainsi atteint l’objectif fixé pour 2017.
 
@@ -853,7 +830,6 @@ Source des données : Les données sont issues de l’infocentre des juridiction
 Mode de calcul : Nombre d’affaires réglées par le Conseil d’État au cours de l’année (en données brutes, hors requêtes d’appel relatives aux arrêtés de reconduite à la frontière), divisé par l’ETPT annuel d’agents de greffe consommé à la section du contentieux du Conseil d’État. Nombre d’affaires réglées par les cours administratives d’appel au cours de l’année (en données brutes), divisé par l’ETPT annuel d’agents de greffe consommé dans les cours administratives d’appel. Nombre d’affaires réglées par les tribunaux administratifs au cours de l’année (en données brutes), divisé par l’ETPT annuel d’agents de greffe consommé dans les tribunaux administratifs.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Nombre d’affaires réglées par la Cour nationale du droit d’asile au cours de l’année (en données brutes), divisé par l’ETPT annuel d’agents de greffe consommé à la Cour nationale du droit d’asile. Les données brutes désignent l’ensemble des requêtes enregistrées et traitées dans les juridictions au cours d’une période. Les données nettes désignent l’ensemble des requêtes enregistrées et traitées dans les juridictions au cours d’une période hormis celles référencées comme appartenant aux séries (affaires relatives à une question ayant déjà fait l’objet d’une décision juridictionnelle et n’appelant pas de nouvelle appréciation ou qualification de faits). Pour ce qui concerne les agents de greffe, l’utilisation de données brutes dans le mode de calcul est plus pertinente que l’utilisation des données nettes, dans la mesure où le temps passé sur une affaire est le même (en termes d’enregistrement, de suivi et de notification), qu’il s’agisse d’une affaire de série ou d’une affaire normale. Il paraît donc plus significatif de mesurer leur productivité à partir des données brutes.
 
@@ -884,7 +860,6 @@ Pour les agents de greffe, l’indicateur est calculé en tenant compte des agen
 L’augmentation de la productivité des rapporteurs emporte mécaniquement une hausse du taux d’affaires réglées par les agents de greffe : 275 contre 241 fin 2015. Les rapporteurs recrutés en 2016 produisant de façon pleinement opérationnelle en 2017 devraient permettre d’atteindre la cible fixée pour 2017.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 31 -->
 
 ### OBJECTIF N° 4
 
@@ -910,7 +885,6 @@ Source des données : les données sont issues de l’application informatique I
 Les résultats 2016 dépassent les objectifs fixés. L’activité des sections administratives a connu une d’activité record en 2016 : les sections ont examiné 1 371 projets ou propositions de texte. Ce chiffre s’inscrit dans une tendance de progression constante : en 2015, 1 250 textes avaient déjà été examinés, nombre qui n’avait non plus jusqu’alors été atteint puisqu’il dépassait déjà les données historiques enregistrées pour les années 2009 à 2011. En 2016, le Conseil d’État a ainsi examiné 111 projets de loi et 3 propositions de loi, 87 projets d’ordonnance et 911 décrets réglementaires. La hausse tendancielle d’activité est particulièrement marquée pour les projets d’ordonnance – +28 % par rapport à 2015 – et pour les projets de décret – +13 % par rapport à 2015. Les formations administratives ont néanmoins adapté leur rythme d’activité à l’augmentation de leur charge afin de maîtriser les délais d’examen des textes qui leur étaient soumis : elles ont ainsi rendu près de 89 % de leurs avis – correspondant à l’examen de 987 textes – dans un délai inférieur à deux mois, ce délai correspondant, en 2015, à l’examen de 868 textes. L’aridité des chiffres ne doit pas dissimuler la complexité croissante du travail des sections, saisies de textes techniques et sensibles qui traduisent la nature des problématiques auxquelles notre pays fait actuellement face. D’importants projets de texte proposant des évolutions essentielles de politiques publiques majeures ont ainsi été soumis à l’examen du Conseil d’État. Tel est notamment le cas des projets réformant le droit financier, des textes intervenus dans le domaine de la défense et de la sécurité du territoire, des réformes entreprises dans le domaine du droit du travail… La tendance, qui semble s’ancrer, de l’élargissement du périmètre et de la complexification des dispositions juridiques envisagées, conduit le Conseil d’État à adapter son travail d’analyse et d’expertise : l’examen des projets de texte s’inscrit, de plus en plus, dans le cadre d’un examen conjoint par plusieurs sections administratives.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -943,7 +917,6 @@ Les résultats 2016 dépassent les objectifs fixés. L’activité des sections 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 33 -->
 
 <!-- tableau id=p033-t256 pages=33 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -972,7 +945,6 @@ Les résultats 2016 dépassent les objectifs fixés. L’activité des sections 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1023,7 +995,6 @@ Les résultats 2016 dépassent les objectifs fixés. L’activité des sections 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 35 -->
 
 <!-- tableau id=p035-t237 pages=35 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1060,7 +1031,6 @@ Les résultats 2016 dépassent les objectifs fixés. L’activité des sections 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1113,7 +1083,6 @@ Les résultats 2016 dépassent les objectifs fixés. L’activité des sections 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 37 -->
 
 <!-- tableau id=p037-t257 pages=37 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1124,7 +1093,6 @@ Les résultats 2016 dépassent les objectifs fixés. L’activité des sections 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1173,7 +1141,6 @@ Plusieurs amendements parlementaires (+0,15 M€ concernant les crédits de titr
 En LFI 2016, le budget du programme 165 « Conseil d’État et autres juridictions administratives » a donc été fixé, hors fonds de concours et attributions de produits, à 399,24 M€ en AE et 387,15 M€ en CP.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 39 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1214,7 +1181,6 @@ Au titre de l’exercice 2016, aucune opération de fongibilité asymétrique n�
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p040-t126 pages=40 -->
 - **Unité** : (en ETPT)
@@ -1256,7 +1222,6 @@ Au-delà de la volatilité des populations, particulièrement au sein des membre
 - des recrutements initialement prévus n'ont finalement pas été réalisés au 31 décembre 2016 (report de certains recrutements parmi les agents de greffe, dont les mouvements sont gérés par le ministère de l'intérieur ; procédures de recrutement et de sélection allongées pour les agents du Conseil d’État et de la CNDA).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 41 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1308,7 +1273,6 @@ Les emplois répartis en « Administration centrale » correspondent aux membres
 Les agents de greffe (hors assistants de justice) sont gérés conjointement par le Conseil d’État et le ministère de l'intérieur et figurent, à ce titre, dans la colonne des effectifs partiellement gérés. Ainsi, une part importante des activités de gestion des ressources humaines est réalisée pour le compte du ministère de l'intérieur.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p042-t114 pages=42 -->
 | Effectifs inclus dans le plafond d’emplois › intégralement gérés | Effectifs inclus dans le plafond d’emplois › partiellement gérés (agents en détachement, en MAD) (1) | Effectifs hors plafond d’emplois › gérés pour un autre ministère | Effectifs hors plafond d’emplois › gérés pour des organismes autres que les ministères | Effectifs hors plafond d’emplois › gérés pour le ministère (CLD, CFA) (2) |
@@ -1375,7 +1339,6 @@ L'allocation d’aide au retour à l'emploi a concerné 62 personnes en 2016 pou
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 43 -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » intègre une dépense de +1,4 M€ au titre du remboursement perçu en 2015 pour les personnels mis à disposition par le programme 165.
 
@@ -1423,7 +1386,6 @@ Plusieurs mesures ont impacté la masse salariale du Conseil d’État :
 2- La revalorisation des rémunérations des contractuels de la CNDA, afin de garantir une cohérence des rémunérations avec l’OFPRA. Le coût de cette mesure, appliquée dès janvier 2016, s'est élevé à près de 400 000 €.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 3- La revalorisation du versement exceptionnel de fin d'année des agents du Conseil d’État et de la Cour nationale du droit d'asile (+170 000 €).
 
@@ -1469,7 +1431,6 @@ La ligne « Autres » correspond aux dépenses d'action médicale et sociale (t�
 L’année 2016 a été marquée par la poursuite de la sécurisation des locaux de la juridiction administrative sur la base du programme amorcée en 2015. À la fin de l’année, moins de dix juridictions restaient à équiper, indépendamment de compléments ultérieurs et ponctuels. L’année a été celle de la mise en œuvre de plusieurs opérations d’importance : Rénovation des façades de l’aile Colette au Palais Royal, construction d’un nouveau bâtiment dans le patio du TA de Melun, Traitement de l’accessibilité du TA de Cergy. Mais également au lancement d’études dont découleront des opérations importantes : Création de salles de réunion au sous-sol et restructuration de l’aile Colette au Palais Royal, Aménagement des futurs locaux du TA de Nice…
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 45 -->
 
 En outre, La Direction de l’équipement s’est fortement impliquée en 2016 sur l’enrichissement du nouvel outil – le Référentiel Technique – de la Direction de l’Immobilier de l’État visant à mieux connaître le patrimoine immobilier de l’État. Cet outil, ergonomique et pertinent, complète utilement celui déjà utilisé par la Direction de l’équipement et qui est désormais au cœur de la plupart de ses processus métiers.
 
@@ -1485,7 +1446,6 @@ En outre, La Direction de l’équipement s’est fortement impliquée en 2016 s
 Le renouvellement des licences bureautiques s'est établi sur la base d'une augmentation du périmètre fonctionnel.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p046-t161 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1521,7 +1481,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 47 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1532,7 +1491,6 @@ Le montant des engagements non soldés au 31 décembre 2016 s'élève à 91,9 M�
 - en investissement : aux marchés pluriannuels passés dans le cadre des opérations immobilières relatives au Palais Royal et aux bâtiments occupés par les juridictions administratives et aux projets de modernisation informatique, soit 4,7 M€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1564,7 +1522,6 @@ Le président de la section du contentieux fixe, en liaison avec le vice-présid
 En 2016, 200 ETPT ont été affectés à cette action, soit 116 membres du Conseil d’État et 84 agents et assistants de justice. La consommation des crédits est légèrement inférieure à la prévision, essentiellement en raison de l'impact des entrées et sorties au sein des agents et assistants de justice.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 49 -->
 
 <!-- tableau id=p049-t162 pages=49 -->
 - **Titre** : ACTION N° 02 Fonction juridictionnelle : Cours administratives d'appel
@@ -1605,7 +1562,6 @@ L'action 3 recouvre l’ensemble de l’activité contentieuse des tribunaux adm
 Il existe 42 tribunaux, dont 31 en France métropolitaine (Amiens, Bastia, Besançon, Bordeaux, Caen, Cergy-Pontoise, Châlons-en-Champagne, Clermont-Ferrand, Dijon, Grenoble, Lille, Limoges, Lyon, Marseille, Melun, Montpellier, Montreuil, Nancy, Nantes, Nice, Nîmes, Orléans, Paris, Pau, Poitiers, Rennes, Rouen, Strasbourg, Toulon, Toulouse, Versailles), auxquels s’ajoutent 11 tribunaux administratifs d’outre-mer (Guyane, Martinique, La Réunion, Nouvelle-Calédonie, Guadeloupe, Saint-Pierre-et-Miquelon, Polynésie française, Mayotte, Wallis et Futuna, Saint-Barthélémy et Saint-Martin). Ils ont succédé, avec de profonds changements, aux conseils de préfecture qui avaient été créés dans chaque département par la loi du 28 pluviôse an VIII.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les tribunaux administratifs sont organisés et se prononcent conformément aux dispositions du code de justice administrative. Ils sont composés d’un président, de présidents de chambre, de premiers conseillers et de conseillers qui exercent les fonctions de rapporteur ou de rapporteur public. Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues.
 
@@ -1641,7 +1597,6 @@ L'action 4 recouvre l’ensemble de l’activité consultative du Conseil d’É
 L’activité consultative du Conseil d’État a été notablement renforcée par les dispositions issues de la révision constitutionnelle du 23 juillet 2008, qui permettent au président d'une assemblée parlementaire de soumettre pour avis au Conseil d'État, avant son examen en commission, une proposition de loi déposée par l'un des membres de cette assemblée.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 51 -->
 
 L’action consultative du Conseil d’État relève de cinq sections administratives : la section de l’intérieur, la section des finances, la section des travaux publics, la section sociale et la section de l’administration, qui a été créée par le décret n° 2008-225 du 6 mars 2008. Les affaires sont réparties entre ces cinq sections, conformément aux dispositions d’un arrêté du Premier ministre et du garde des sceaux, ministre de la justice, pris sur proposition du vice-président du Conseil d’État. Les textes les plus importants, notamment la plupart des projets de loi et des projets d’ordonnance (ainsi que les propositions de loi), sont soumis à l’Assemblée générale, après avoir été examinés par la section compétente. Enfin, les affaires urgentes sont soumises à la commission permanente.
 
@@ -1679,7 +1634,6 @@ La fonction « services rendus aux administrations de l’État et des collectiv
 Cette action comprend également les tribunaux interrégionaux de la tarification sanitaire et sociale et la Cour nationale de la tarification sanitaire et sociale rattachés à la gestion de la juridiction administrative depuis le 1 er avril 2012.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### EFFECTIFS
 
@@ -1717,7 +1671,6 @@ Les présidents des tribunaux administratifs participent à la fonction soutien 
 Dans chaque juridiction, le greffier en chef et le secrétaire du chef de juridiction sont affectés à la fonction soutien à hauteur de ½ ETPT chacun. Les agents chargés du budget, les correspondants informatiques, les documentalistes, les personnels d’accueil, les agents chargés de la maintenance et les chauffeurs participent également à l’action « soutien ». Au total, ce sont 231 ETPT d’agents de greffe qui ont été affectés à l’action « soutien » en 2016.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 53 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1775,7 +1728,6 @@ En 2016, ces dernières dépenses représentent 40,1 M€ en AE et 49,7 M€ en 
 Les dépenses d’investissement affectées à la sous-action 06-02 regroupent les dépenses réalisées dans le cadre d’opération immobilières, d’acquisition de biens mobiliers dont la valeur unitaire est supérieure à 10 000 €, ainsi que les dépenses d’investissement informatique réalisées par les services du secrétariat général du Conseil d’État pour le compte du Conseil d’État, de la Cour nationale du droit d’asile, des tribunaux administratifs et des cours administratives d’appel.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 En 2016, les dépenses d’investissement ont ainsi financé les travaux immobiliers (4,6 M€ d’AE et 3,5 M€ de CP), les systèmes d’information (0,6 M€ d’AE et 1,7 M€ de CP) et les achats de véhicules (0,09 M€ d’AE et 0,16 M€ de CP).
 
@@ -1811,7 +1763,6 @@ La CNDA concentre la totalité du contentieux provoqué par les décisions de re
 La Cour a rejoint au 1er janvier 2009 l’espace commun au Conseil d’État, aux cours administratives d’appel et aux tribunaux administratifs, sa gestion étant reprise par le secrétariat général du Conseil d’État. Des changements organisationnels forts ont accompagné cette modification institutionnelle.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2016 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 55 -->
 
 Les enjeux actuels de la Cour sont doubles :
 
@@ -1826,7 +1777,6 @@ En 2016, 380 ETPT ont été affectés à cette action, dont 1 membre du Conseil 
 La réalisation est légèrement supérieure à la prévision (361 ETPT en PAP 2016) et s'explique par l'impact des entrées et sorties au sein des agents de la CNDA. La consommation des crédits est cependant inférieure à la prévision essentiellement en raison de l'impact des coûts moyens d'entrée.
 
 <!-- p. 57 -->
-<!-- entete-page: PROGRAMME 126 -->
 
 # Conseil économique, social et environnemental
 
@@ -1842,7 +1792,6 @@ La réalisation est légèrement supérieure à la prévision (361 ETPT en PAP 2
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Conseil économique, social et environnemental Programme n° 126 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1877,7 +1826,6 @@ Enfin, pour pallier son manque de ressources sur le titre 3, a été conforté l
 ### INDICATEUR 2.3 Gestion environnementale de l'institution
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil économique, social et environnemental Programme n° 126 59 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1917,7 +1865,6 @@ Enfin, pour pallier son manque de ressources sur le titre 3, a été conforté l
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conseil économique, social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 2
 
@@ -1963,7 +1910,6 @@ Enfin, pour pallier son manque de ressources sur le titre 3, a été conforté l
 Le bilan carbone des déplacements des membres enregistre une hausse de 6 % sur la cible 2016. Cette hausse est due essentiellement à l’augmentation des déplacements des conseillers par voie aérienne et à un de taux de présence des conseillers en hausse aux réunions d’assemblées. Sur la base de la réalisation 2015, la hausse est très modérée avec 1 % seulement. La consommation de gaz 2016 connaît une légère augmentation de 2 % par comparaison à l’année 2015. Cette augmentation s’explique essentiellement par une météo plus froide qui a accru le nombre de jours de chauffe moyens annuels. La consommation d’électricité est également en baisse, -3 % sur la consommation 2015. Ce bon résultat s’explique par un plan d’envergure de remplacement des ampoules classiques par des ampoules basses consommations qui a été lancé au premier trimestre 2016. La consommation d’eau connaît une baisse de 3 % sur 2015, ce résultat est lié au remplacement de nombreux robinets par des mitigeurs automatiques.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique, social et environnemental Programme n° 126 61 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2004,7 +1950,6 @@ Le bilan carbone des déplacements des membres enregistre une hausse de 6 % sur 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conseil économique, social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2037,7 +1982,6 @@ Le bilan carbone des déplacements des membres enregistre une hausse de 6 % sur 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique, social et environnemental Programme n° 126 63 -->
 
 <!-- tableau id=p063-t237 pages=63 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2073,7 +2017,6 @@ Commentaire sur la consommation du titre 2 : pour des raisons techniques, la ven
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conseil économique, social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2114,7 +2057,6 @@ Commentaire sur la consommation du titre 2 : pour des raisons techniques, la ven
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique, social et environnemental Programme n° 126 65 -->
 
 <!-- tableau id=p065-t138 pages=65 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2125,7 +2067,6 @@ Commentaire sur la consommation du titre 2 : pour des raisons techniques, la ven
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2165,7 +2106,6 @@ En 2016, première année de la mandature, le CESE a adopté 7 avis sur saisine 
 À l’issue d’un retour d’expérience sur la pétition citoyenne relative au projet de loi ouvrant le mariage aux couples de personnes de même sexe et sur la décision d’irrecevabilité prise par le bureau en février 2013, le CESE s’est attaché à clarifier sur son site internet les conditions et la procédure applicables au droit de pétition. Dans le prolongement du jugement du Tribunal administratif de Paris du 30 juin 2014 et de l’appel formé par la partie adverse devant la cour administrative d’appel, le CESE appelle de ses vœux une clarification du droit applicable afin de faciliter l’exercice du droit de pétition par les citoyens dans le respect de l’équilibre des pouvoirs fixé par la Constitution.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2016 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 67 -->
 
 Enfin, dans le cadre de sa fonction consultative, le CESE est désormais appelé à contribuer à l’évaluation des politiques publiques. Cette implication a justifié la création de la délégation à la prospective et à l’évaluation des politiques publiques, laquelle a été chargée par le bureau de préparer un avis sur les modalités concrètes de mise en œuvre de cette évaluation par le CESE.
 
@@ -2208,7 +2148,6 @@ Les opérations d’investissement – pour l’essentiel financées grâce aux 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p068-t148 pages=68 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -2248,7 +2187,6 @@ Les corrections techniques, qui concernent les contractuels, correspondent à l�
 Dans l’attente du vote de la stratégie emploi 2016, validée par le comité technique du 13 juin 2016, plusieurs postes ont été gelés au début de l’exercice afin de permettre à la nouvelle mandature de disposer des moyens nécessaires à la mise en œuvre de sa stratégie. Les recrutements et les mouvements internes ont donc été lancés au second semestre.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2016 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 69 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2300,7 +2238,6 @@ Dans l’attente du vote de la stratégie emploi 2016, validée par le comité t
 La contribution au CAS Pensions s’est élevée en 2016 à 2 461 377 € contre 2 399 667 € inscrit au PLF. Cette surconsommation du CAS Pensions est récurrente depuis 2014 et devrait se rétablir lors de l'exécution 2017.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p070-t141 pages=70 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2352,7 +2289,6 @@ La ligne « Autres » de la rubrique « Autres variations des dépenses de perso
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2016 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 71 -->
 
 <!-- tableau id=p071-t135 pages=71 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -2383,7 +2319,6 @@ Certains agents bénéficiant de la restauration n’entrent pas dans le plafond
 La ligne «Autres» comprend les dépenses d’action sociale spécifiques au CESE dans le cadre de l’accompagnement de ses personnels ou de leurs enfants pour leur scolarité.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p072-t161 pages=72 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2419,7 +2354,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2016 Conseil économique, social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 73 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2466,7 +2400,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p074-t162 pages=74 -->
 - **Titre** : ACTION N° 03 Communication et international
@@ -2486,7 +2419,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PROGRAMME 164 -->
 
 # Cour des comptes et autres juridictions financières
 
@@ -2502,7 +2434,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 <!-- /sommaire -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Cour des comptes et autres juridictions financières Programme n° 164 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2531,7 +2462,6 @@ Par ailleurs, l'année 2016 a également été consacrée, notamment en matière
 Concernant les objectifs et indicateurs, certaines valeurs prévisionnelles ont été actualisées mi-2016 pour tenir compte des tendances observées depuis la préparation du projet annuel de performances 2016.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2016 Cour des comptes et autres juridictions financières RAPPORT ANNUEL DE PERFORMANCES Programme n° 164 77 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2568,7 +2498,6 @@ Concernant les objectifs et indicateurs, certaines valeurs prévisionnelles ont 
 ### INDICATEUR 6.1 Efficience de la gestion des ressources humaines
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2612,7 +2541,6 @@ Source des données : Cour des comptes Mode de calcul : Le taux est constitué p
 - au dénominateur, le montant total des corrections (en valeur absolue) demandées par la Cour sur la situation nette (hors résultat) et le résultat, qu'elles aient été acceptées ou non par le producteur des comptes.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 79 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2637,7 +2565,6 @@ S’agissant des comptes du régime général de la sécurité sociale, le nivea
 De manière générale, la méthodologie de cet indicateur devra être revue dans la mesure où globalement le volume financier des anomalies détectées et des corrections demandées s’inscrit dans une baisse durable qui témoigne de l’effet sur le long terme des travaux de certification. Cette baisse est corrélée avec un taux de prise en compte des corrections structurellement plus faible, compte tenu du caractère systémique des réserves formulées.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 2
 
@@ -2691,7 +2618,6 @@ Pour les chambres régionales et territoriales des comptes, l’indicateur mesur
 L’indicateur 2.1 de suivi des recommandations connaît une légère amélioration en 2016 : 72 % des recommandations sont totalement ou partiellement mises en œuvre. Ainsi, sur 1 623 recommandations suivies en 2016, 1 168 ont été partiellement ou totalement mises en œuvre. Après une augmentation significative du nombre de recommandations formulées et suivies par la Cour jusqu’en 2014, le nombre de recommandations suivies en 2016 est en baisse par rapport à 2015 (1 623 contre 1 792), du fait d'une légère baisse du nombre de publications en 2015 impactant ainsi le nombre de recommandations suivies.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 81 -->
 
 En ce qui concerne l'indicateur 2.2, il est précisé que la durée d’un contrôle de la gestion varie selon les caractéristiques de l’entité ou de l’activité examinées. Du fait de la procédure contradictoire qui induit un double examen par la formation délibérante, elle est en moyenne supérieure à un an. Les contrôles particulièrement complexes, ou portant sur un périmètre large, peuvent avoir une durée plus longue.
 
@@ -2732,7 +2658,6 @@ Commentaires techniques
 Source des données :  Cour des comptes Mode de calcul : Nombre d'auditions de membres de la Cour ou des chambres régionales et territoriales des comptes durant l'année calendaire considérée. Les membres des chambres régionales et territoriales des comptes peuvent notamment être entendus par le Parlement dans le cadre de leurs travaux au sein des formations interjuridictions.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2782,7 +2707,6 @@ Source des données : Cour des comptes
 Mode de calcul : Nombre de visiteurs uniques sur le site internet de la Cour des comptes durant l’année. Cet indicateur est composé à partir des statistiques disponibles dans le cadre de l’exploitation technique du site Internet.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 83 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2821,7 +2745,6 @@ Commentaires techniques
 Source des données : Cour des comptes, chambres régionales et territoriales des comptes et Cour de discipline budgétaire et financière.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Mode de calcul : Pour la Cour et pour les chambres régionales et territoriales des comptes, le délai est calculé entre la notification du réquisitoire (acte par lequel la procédure de mise en jeu de la responsabilité est lancée par le Parquet) et la lecture de l’arrêt (Cour des comptes) ou du jugement (chambres régionales et territoriales des comptes).
 
@@ -2870,7 +2793,6 @@ Ratio entre :
 Les cibles fixées pour ce ratio correspondent aux effectifs permettant de prendre en charge la gestion courante des personnels, notamment celle des magistrats.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 85 -->
 
 Au numérateur, sont comptabilisés les effectifs « gérants » (soit 40,7 ETP) chargés :
 
@@ -2883,7 +2805,6 @@ Au dénominateur, ne sont comptabilisés que les effectifs inclus dans le plafon
 L’exécuté 2016 (2,35 %) est supérieur à la prévision des PAP 2016 et 2017 (2,28 %) en raison d’un dénominateur en baisse. La consommation annuelle 2016 des ETPT est, en effet, inférieure à la prévision, principalement en raison de la mise en œuvre de la réforme territoriale. Celle-ci s’est notamment traduite par le reclassement de 124 magistrats et personnels administratifs qui ont vu leur poste transféré, générant un flux de sorties important sur l’exercice. La charge d’accompagnement et de gestion liée à ces reclassements a en outre été lourde et réalisée à effectifs « gérants » constants.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2916,7 +2837,6 @@ L’exécuté 2016 (2,35 %) est supérieur à la prévision des PAP 2016 et 2017
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 87 -->
 
 <!-- tableau id=p087-t256 pages=87 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -2945,7 +2865,6 @@ L’exécuté 2016 (2,35 %) est supérieur à la prévision des PAP 2016 et 2017
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2996,7 +2915,6 @@ L’exécuté 2016 (2,35 %) est supérieur à la prévision des PAP 2016 et 2017
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 89 -->
 
 <!-- tableau id=p089-t237 pages=89 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3033,7 +2951,6 @@ L’exécuté 2016 (2,35 %) est supérieur à la prévision des PAP 2016 et 2017
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3075,7 +2992,6 @@ L’exécuté 2016 (2,35 %) est supérieur à la prévision des PAP 2016 et 2017
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 91 -->
 
 <!-- tableau id=p091-t138 pages=91 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -3120,7 +3036,6 @@ L’exécuté 2016 (2,35 %) est supérieur à la prévision des PAP 2016 et 2017
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3167,7 +3082,6 @@ L'évolution entre les crédits inscrits au PLF 2016 et ceux ouverts en LFI 2016
 Cet amendement majore les crédits de titre 2 afin de financer la mise en œuvre du protocole relatif aux parcours professionnels, carrières et rémunérations et à l’avenir de la fonction publique (PPCR) au bénéfice des agents de la catégorie B.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 93 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -3212,7 +3126,6 @@ Pour ce qui concerne les recettes encaissées en 2016 par voie d’attribution d
 - des produits de cession de biens mobiliers par la Cour des comptes et les chambres régionales et territoriales des comptes, au titre du décret n° 2006-1004 du 10 août 2006 portant attributions de produits des cessions de biens mobiliers provenant des services de l’État.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p094-t150 pages=94 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -3262,7 +3175,6 @@ La consommation 2016 du plafond d'emplois, établie à 1 727 ETPT, a fait l'obje
 La consommation du plafond d’emplois des juridictions financières est, en moyenne mensuelle annualisée, en baisse par rapport à 2015 (-29 ETPT). Comme pour la consommation d'ETPT, la diminution de la dépense (-1 %) s’explique par l’effet « année pleine » du solde d’entrées et de sorties négatif de 40 ETP constaté en 2015 suite au gel des recrutements dans la perspective de la réforme territoriale afin de favoriser le reclassement, au sein des juridictions financières, des agents concernés.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 95 -->
 
 En moyenne mensuelle annualisée 2016, la consommation du plafond d'emplois pour les catégories A+ et A, s'établit respectivement à -10 ETPT et +16 ETPT par rapport à 2015 (y compris les corrections techniques).
 
@@ -3308,7 +3220,6 @@ En catégorie A, le nombre de sorties effectivement réalisées s’élève à 5
 Les sorties en catégorie B s’établissent à 47 (dont 15 départs à la retraite, 11 fins de détachement, 15 départs en détachement, 1 fin de contrat, 4 démissions dont 3 liées à la réforme territoriale et 1 congé de solidarité familiale) pour une prévision initiale de 22 (dont 15 départs à la retraite, conformes à la réalisation).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Enfin, la catégorie C a enregistré 29 sorties (dont 8 à la retraite, 5 fins de détachement, 1 démission, 14 départs en détachement et 1 départ en disponibilité). Le PAP 2016 prévoyait 16 départs dont 12 à la retraite.
 
@@ -3351,7 +3262,6 @@ Les volumes d’entrées constatés en catégories A, B et C sont liées aux con
 - à la reprise des recrutements suite au gel temporaire, décidé en 2015, des recrutements externes afin de permettre l’affectation prioritaire en interne des agents concernés par la réforme.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 97 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3406,12 +3316,10 @@ Les effectifs de la Cour des comptes sont positionnés sur la ligne « Administr
 (2) Hors dépenses de la catégorie 23, hors indemnités d’accompagnement des restructurations et hors charges et contributions employeur.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le poids de chacune des actions est globalement conforme à la prévision initiale.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 99 -->
 
 <!-- tableau id=p099-t138 pages=99 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -3474,7 +3382,6 @@ Les prestations relatives aux allocations d'aide au retour à l'emploi (ARE) ont
 La ligne « Autres » inscrite à la rubrique « Débasage de dépenses au profil atypique » du socle d'exécution 2015 comprend le remboursement des mises à disposition de magistrat à l'extérieur des juridictions financières en 2015 (0,65 M€).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La ligne « Autres » (Rebasage de dépenses au profil atypique – hors GIPA), soit -3,17 M€, correspond aux atténuations de dépenses 2016 résultant, d'une part, de mises à disposition, contre remboursement, de magistrat à l'extérieur des juridictions financières (2,82 M€) et, d'autre part, au remboursement d'indus de paye (0,35 M€).
 
@@ -3530,7 +3437,6 @@ Les dépenses catégorielles correspondent à la mise en œuvre du protocole rel
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 101 -->
 
 La restauration est le principal poste de dépenses au titre de l'action sociale. La variation de la dépense d'un exercice à l'autre s'explique par le rythme, lui-même variable, de rattachement des recettes correspondant à la participation des agents bénéficiaires.
 
@@ -3578,7 +3484,6 @@ Sur l’occupation
 Le coût de l’entretien courant (ligne 8) correspond aux consommations sur le titre 3 en crédits de paiements. Il est fléché exclusivement sur le programme 164.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Sur ce dernier, la consommation afférente à la Cour des comptes est due aux réalisations en matière d’entretien des locaux ou d’aménagement des espaces de travail afin d’optimiser les surfaces et les configurations spatiales. Par ailleurs, divers travaux de rénovation électrique ou de remplacement des réseaux filaires numériques ont été effectués au cours de l’exercice 2016.
 
@@ -3616,7 +3521,6 @@ Le ratio d’efficience bureautique a été établi en prenant en compte :
 Le coût bureautique par poste est en baisse par rapport à l’exercice 2015 dans la mesure où l’anticipation du renouvellement du matériel engagé en 2015 s’est arrêté en 2016, pour retrouver un rythme de renouvellement normal.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 103 -->
 
 <!-- tableau id=p103-t161 pages=103 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3652,7 +3556,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3661,7 +3564,6 @@ Le montant total des engagements non couverts par des paiements au 31/12/2016 s'
 Les charges à payer au 31 décembre 2016 s’élèvent à 1,17 M€ et progressent de 50 % par rapport à 2015 où elles s’établissaient à 0,78 M€.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 105 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3704,7 +3606,6 @@ Les crédits de fonctionnement exécutés sur cette action (soit 1,07 M€ en CP
 Les autres dépenses de fonctionnement du programme sont intégralement imputées sur l’action n° 27.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p106-t162 pages=106 -->
 - **Titre** : ACTION N° 22 Contrôle des finances publiques
@@ -3762,7 +3663,6 @@ Le coût moyen annuel, par ETPT, s'élève à 71 547 € hors charges et à 108 
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 107 -->
 
 ### EFFECTIFS
 
@@ -3825,7 +3725,6 @@ La mise en jeu de la responsabilité des comptables publics et des gestionnaires
 Le coût moyen annuel, par ETPT, s'élève à 74 180 € hors charges et à 112 638 € charges incluses.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p108-t162 pages=108 -->
 - **Titre** : ACTION N° 27 Pilotage et soutien des juridictions financières
@@ -3883,7 +3782,6 @@ La dépense se répartit comme suit (en M€) :
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2016 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 109 -->
 
 Les dépenses immobilières qui s'élèvent à 9,68 M€ diminuent de 1,74 M€ par rapport à 2015 (-15 %). En 2016, les dépenses relatives aux loyers budgétaires (0,51 M€) ont diminué de 1,02 M€ par rapport à 2015 (1,53 M€) du fait de la sortie progressive des locaux des sièges de certaines CRC du dispositif de loyers budgétaires à la suite de la révision des conventions d’occupation intervenue en 2015. En outre, 1 M€ a été consacré en 2016 aux fluides (+0,1 M€ par rapport à 2015), 1,02 M€ au nettoyage des locaux (+0,1 M€), 0,6 M€ au gardiennage (-0,1 M€) et 2,2 M€ à l’entretien courant, à l’aménagement et à la mise aux normes (-0,7 M€), y compris dans les CRC. Les dépenses informatiques et de télécommunications soit 4,08 M€ enregistrent une baisse de 0,76 M€ (-16 %). Le schéma stratégique des systèmes d’information (S2SI) 2012-2015 a été prolongé jusqu’en 2016, avec pour objectif de consolider les derniers projets en cours. Ce fut le cas notamment d’ARGOS, projet au cœur du métier de la Cour et de l'application DOCJF. Les ressources ont été aussi mobilisées sur le projet Bureau Virtuel, l’espace de travail numérique des personnels. Des actions de maintenance corrective ont été également menées sur le parc d’application. Du point de vue des infrastructures, l’année 2016 a été marquée par la mise en œuvre de plusieurs projets structurants. Les infrastructures réseaux des juridictions financières (JF) ont été basculées sur le réseau interministériel de l’État (RIE) de manière progressive au cours de l’année 2016. Le marché relatif au réseau des JF arrivant à son terme le 1er octobre 2016, la Cour a décidé de s’appuyer sur le support interministériel proposé par la DINSIC pour bénéficier d’un service réseau de qualité. En ligne avec la prévision initiale (6,16 M€), les dépenses de fonctionnement (soit 6,21 M€) connaissent une légère baisse par rapport l'exercice 2015 (0,25 M€). Les frais de déplacement des personnels de contrôle (2,1 M€) représentent près de 35 % de la dépense de ce poste. Le fonctionnement courant intègre également les dépenses liées à la documentation (papier et multimédias) en appui aux missions de contrôle, à la communication, à la gestion des archives, à la maintenance de matériels techniques, aux frais postaux, aux travaux d'impression, ainsi qu'à diverses dépenses courantes (fournitures, mobilier, petit équipement, etc.). Le poste dédié aux ressources humaines (soit 2,21 M€) augmente de 0,17 M€ (+8 %). Les dépenses liées aux actions de formation (0,94 M€) ont connu une augmentation en 2016 qui s’explique par la réforme territoriale qui a nécessité un accompagnement des agents concernés par une mobilité fonctionnelle et des agents nouvellement recrutés. Les dépenses d’action sociale (0,95 M€) sont stables en 2016.
 
@@ -3912,7 +3810,6 @@ La dépense se répartit comme suit :
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Au titre des travaux immobiliers, la dépense (1,41 M€) correspond d'une part, aux travaux réalisés dans le cadre de la réforme territoriale et d'autre part, à la mise en œuvre du schéma directeur immobilier qui a notamment permis de réaliser l’aménagement de bureaux de passage dans les locaux de l’ancienne cafétéria qui a été financée à hauteur de 0,12 M€ en AE=CP, à partir des crédits reportés de FDC et d’ADP.
 
@@ -3931,7 +3828,6 @@ Les investissements rattachés au fonctionnement courant (0,34 M€) ont notamme
 L’unique dépense d’intervention du programme 164, d’un montant de 0,04 M€, correspond aux cotisations d’adhésion versées aux organisations internationales d’institutions supérieures de contrôle.
 
 <!-- p. 111 -->
-<!-- entete-page: PROGRAMME 340 -->
 
 # Haut Conseil des finances publiques
 
@@ -3947,7 +3843,6 @@ L’unique dépense d’intervention du programme 164, d’un montant de 0,04 M�
 <!-- /sommaire -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Haut Conseil des finances publiques Programme n° 340 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3970,7 +3865,6 @@ La loi organique du 17 décembre 2012 transpose en droit français les dispositi
 ### INDICATEUR 1.1 Avis rendus dans les délais
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Haut Conseil des finances publiques Programme n° 340 113 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3997,7 +3891,6 @@ Au cours de l’année 2016, le Haut Conseil des finances publiques (HCFP) a ren
 En dépit des délais très contraints laissés au HCFP pour prendre connaissance et analyser les éléments des saisines, tous ces avis ont été transmis au Secrétariat Général du Gouvernement dans les délais prévus par la loi organique du 17 décembre 2012. L’objectif est donc pleinement atteint.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4032,7 +3925,6 @@ En dépit des délais très contraints laissés au HCFP pour prendre connaissanc
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Haut Conseil des finances publiques Programme n° 340 115 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4059,7 +3951,6 @@ En dépit des délais très contraints laissés au HCFP pour prendre connaissanc
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p116-t237 pages=116 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4081,7 +3972,6 @@ En dépit des délais très contraints laissés au HCFP pour prendre connaissanc
 (*) y.c. FDC et ADP
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Haut Conseil des finances publiques Programme n° 340 117 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4102,7 +3992,6 @@ En dépit des délais très contraints laissés au HCFP pour prendre connaissanc
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4155,7 +4044,6 @@ Les crédits disponibles ont été modifiés :
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 119 -->
 
 Le programme 340 n'a pas été impacté par la réserve de précaution. Par ailleurs, il n'a pas été recouru à la fongibilité asymétrique.
 
@@ -4195,7 +4083,6 @@ Aucune sortie n'a été constatée en 2016.
 Aucune entrée n'a été constatée en 2016.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4247,7 +4134,6 @@ Aucune entrée n'a été constatée en 2016.
 Le montant de la dépense réalisée au titre de la contribution employeur au compte d'affectation spéciale « Pensions » est de 0,08 M€ pour un taux de 74,6 %.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 121 -->
 
 <!-- tableau id=p121-t141 pages=121 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4296,7 +4182,6 @@ Le montant de la dépense réalisée au titre de la contribution employeur au co
 Le Haut Conseil des finances publiques est installé au sein des locaux de la Cour des comptes dont les surfaces sont comptabilisées dans les documents budgétaires relatifs au programme 164 « Cour des comptes et autres juridictions financières » : il utilise notamment une salle de réunion pour accueillir les séances de son collège.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p122-t161 pages=122 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4332,14 +4217,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 123 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le montant des engagements non couverts par des paiements au 31 décembre 2016 s'élève à 625 €.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 

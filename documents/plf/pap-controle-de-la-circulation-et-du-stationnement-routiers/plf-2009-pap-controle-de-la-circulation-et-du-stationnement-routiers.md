@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -89,7 +88,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2009 Contrôle et sanction automatisés des infractions au code de la route Mission 7 -->
 
 ### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -106,7 +104,6 @@ Objet : Ce compte d’affectation spéciale retrace principalement :
 - en dépenses : les coûts relatifs à la conception, à l’entretien, à la maintenance, à l’exploitation et au développement de systèmes automatiques de contrôle et sanction, y compris les frais d’impression, de personnalisation, de routage et d’expédition des lettres relatives à l’information des contrevenants sur les points dont ils disposent sur leur permis de conduire et des lettres relatives à la restitution de points y afférents, ainsi que les dépenses d’investissement au titre de la modernisation du fichier national du permis de conduire.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle et sanction automatisés des infractions au code de la route Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2009 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -126,7 +123,6 @@ Objet : Ce compte d’affectation spéciale retrace principalement :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2009 Contrôle et sanction automatisés des infractions au code de la route ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -143,7 +139,6 @@ Objet : Ce compte d’affectation spéciale retrace principalement :
 Le produit des amendes résultant des infractions au code la route, perçu par la voie des systèmes automatisés de contrôle, est affecté, en priorité et dans la limite de 212,05 millions € - sous réserve du vote de l’article du PLF relatif à la répartition du produit des amendes des radars automatiques -, au compte d’affectation spéciale « Contrôle et sanction automatisés des infractions au code la route », pour le financement des dépenses des deux programmes inscrits au compte, « Radars » et « Fichier national du permis de conduire ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle et sanction automatisés des infractions au code de la route Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -161,7 +156,6 @@ Le produit des amendes résultant des infractions au code la route, perçu par l
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2009 Contrôle et sanction automatisés des infractions au code de la route RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -180,7 +174,6 @@ Le produit des amendes résultant des infractions au code la route, perçu par l
 # PROGRAMME 751
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2009 Programme n° 751 Radars 13 -->
 
 ### PROGRAMME 751
 
@@ -197,7 +190,6 @@ Le produit des amendes résultant des infractions au code la route, perçu par l
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Radars Programme n° 751 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -228,7 +220,6 @@ Les actions à mener pour 2009 afin de renforcer la politique de contrôle autom
 - Accroître l'efficacité du système de contrôle automatisé L'acceptabilité sociale d’un tel projet est principalement basée sur la notion d'égalité de traitement. Il convient donc de poursuivre l'accroissement de l'efficacité du système en particulier en augmentant le pourcentage d'avis de contravention envoyés par rapport au nombre d'infractions relevées. De même, des négociations européennes devraient permettre de faciliter la poursuite des contrevenants européens et cela renforcera l'acceptabilité sociale du dispositif.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2009 PROJET ANNUEL DE PERFORMANCES Programme n° 751 Radars 15 -->
 
 <!-- tableau id=p015-t189 pages=15 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -243,7 +234,6 @@ Les actions à mener pour 2009 afin de renforcer la politique de contrôle autom
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Radars Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -272,7 +262,6 @@ Les actions à mener pour 2009 afin de renforcer la politique de contrôle autom
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 751 Radars 17 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -299,7 +288,6 @@ Les actions à mener pour 2009 afin de renforcer la politique de contrôle autom
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Radars Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -315,7 +303,6 @@ Les actions à mener pour 2009 afin de renforcer la politique de contrôle autom
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 751 Radars 19 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -339,7 +326,6 @@ Action n°02 (44,52%)
 Action n°03 (3,47%)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Radars Programme n° 751 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -372,7 +358,6 @@ ACTION n° 02 : Centre National de Traitement
 ACTION n° 03 : Soutien au programme
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 751 Radars 21 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -401,7 +386,6 @@ L'action « Centre national de traitement » a pour finalité de retracer l'ense
 L'action « Soutien au programme » a pour finalité de retracer l'ensemble des dépenses d'études, de communication et de fonctionnement courant relatif au programme de contrôle automatisé.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -426,7 +410,6 @@ Objectif repris dans le document de politique transversale « Sécurité routiè
 Précisions méthodologiques : Depuis plusieurs années, l’Observatoire national interministériel de sécurité routière (ONISR) fait réaliser des mesures de vitesse sur les différents réseaux routiers (autoroutes, routes nationales, routes départementales, voies urbaines). Ces données représentent environ 200 000 observations par an réalisées à partir de 362 points d’observation. Elles font l’objet de publications régulières, notamment tous les quatre mois sur le site internet de l’observatoire (« L’observatoire des vitesses ») ainsi que dans le cadre du bilan annuel de l’ONISR. Elles permettent un éclairage sur les vitesses moyennes pratiquées par les différentes catégories d’usagers, sur les différents réseaux routiers français urbains et de rase campagne, de jour comme de nuit, ainsi que sur les dépassements de la vitesse maximale autorisée. Les mesures de vitesse exploitées pour ce bilan sont issues de sondages effectués pour le compte de l’observatoire par des enquêteurs d’une société d’études spécialisée. Ces relevés sont totalement indépendants de ceux pratiqués par les forces de l’ordre et en particulier des relevés effectués par les dispositifs de contrôle automatisé. Sur les routes nationales et départementales et en agglomérations, les relevés de vitesse sont réalisés à l’aide de cinémomètres (radars MESTA 208) placés dans le coffre des véhicules banalisés des enquêteurs stationnant sur le bord de la chaussée. Sur les autoroutes, les mesures sont réalisées en positionnant le cinémomètre sous la rambarde d’un pont surplombant l’autoroute. Si tous les automobilistes respectaient les limitations de vitesse, la vitesse moyenne baisserait à 77 km/h. Source des données : ONISR
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 23 -->
 
 Évolution des vitesses moyennes pratiquées de jour par les véhicules de tourisme en rase campagne, hors intempéries
 
@@ -468,7 +451,6 @@ A LIAISON A Dégagement RN 2x2 voies (110 km/h) RN 2 ou 3 voies (90km/h) Départ
 Précisions méthodologiques : Pour mesurer les vitesses, 362 points d’observation (285 le jour, 77 la nuit) représentatifs du réseau routier français ont été retenus. Les enquêteurs se rendent successivement, tous les quatre mois, sur les points à observer. Pour chaque point d’observation, le jour dans le mois et la tranche horaire d’observation sont fixes. Les observations sont réparties de manière à s'étaler uniformément sur les quatre mois, à couvrir tous les types de jours et toutes les tranches horaires entre 9h30 et 16h30 le jour et entre 22h00 et 2h00 la nuit. La quasi-totalité des mesures de jour, ainsi que la totalité des mesures de nuit sont donc réalisées pendant les heures creuses. Par ailleurs, étant donné que chaque point d’observation nécessite une séquence de mesures par sens et par voie, ce sont plus de 2 000 sessions d’observations qui sont pratiquées chaque année et 200 000 mesures de vitesse qui sont saisies et traitées. Sur les routes nationales et départementales et en agglomérations, les relevés de vitesse sont réalisés à l’aide de cinémomètres (radars MESTA 208) placés dans le coffre des véhicules banalisés des enquêteurs stationnant sur le bord de la chaussée. Sur les autoroutes, les mesures sont réalisées en positionnant le cinémomètre sous la rambarde d’un pont surplombant l’autoroute. Le niveau de réalisation atteint en 2007 a été actualisé sur la base du bilan annuel 2007 de la sécurité routière paru en juin 2008. La cible 2011 a été réajustée en conséquence. Source des données : ONISR
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 Évolution des excès de vitesse de plus de 30 km/h et de plus de 40 km/h
 
@@ -519,7 +501,6 @@ Précisions méthodologiques : Il s’agit du ratio entre le nombre d’infracti
 Précisions méthodologiques : Il s’agit du ratio moyen annuel entre le nombre d’équipements de terrain fixes et mobiles en état de fonctionnement et le nombre d’équipements de terrains mis en service. Ce ratio est calculé tous les jours de l’année et fait l’objet d’une moyenne arithmétique. Cet indicateur a été mis en place à compter du PAP 2008. Source des données : DPICA
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -535,7 +516,6 @@ Précisions méthodologiques : Il s’agit du ratio moyen annuel entre le nombre
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p026-t173 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -558,7 +538,6 @@ Précisions méthodologiques : Il s’agit du ratio moyen annuel entre le nombre
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -584,7 +563,6 @@ Précisions méthodologiques : Il s’agit du ratio moyen annuel entre le nombre
 \1.  Maintien en condition opérationnelle des dispositifs de contrôle : 43,82 M€ en AE=CP Radars fixes 16,87 M€, dont  2,51 M€ concernent les dispositifs installés en 2009, sont consacrés à la maintenance préventive, curative et évolutive des 1.615 radars fixes estimés en état de fonctionnement qu 3 décembre 2009 et connectés au centre national de traitement (CNT). De même, cette enveloppe prévoit la modification du positionnement des radars (en approche / en éloignement) ou de leur implantation à la suite d'aménagement de la voirie. 17,24 M€, dont 2,57 M€ concernent les dispositifs installés en 2009, sont consacrés au traitement du vandalisme des radars fixes. Radars mobiles 7,72 M€, dont 0,95 M€ concerne les dispositifs installés en 2009, sont consacrés à la maintenance préventive, curative et évolutive des 900 radars mobiles, estimés en état de fonctionnement au 31 décembre 2009, dédiés au contrôle automatisé ainsi que des véhicules. Dispositifs de contrôle du respect des feux rouges 1,25 M€, concernant dans la quasi-intégralité des dispositifs installés en 2009, est consacré à la maintenance préventive, curative et évolutive des 275 dispositifs de contrôle du respect des feux rouges qui seront déployés sur le territoire d'ici la fin de l'année 2009. 0,50 M€, concernant dans la quasi-intégralité des dispositifs installés en 2009, est consacré au traitement du vandalisme de l'intégralité des dispositifs de contrôle du respect des feux rouges. Dispositifs de contrôle des interdistances 0,24 M€ est consacré à la maintenance préventive, curative et évolutive des 20 dispositifs de contrôle du respect des interdistances qui seront installés d'ici la fin de l'année 2009.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### 2. Déploiement des nouveaux dispositifs de contrôle : 5,68 M€ en AE=CP
 
@@ -603,7 +581,6 @@ Ces crédits correspondent aux dépenses de fonctionnement, en terme comptable, 
 Ces crédits correspondent aux dépenses d’investissement, en terme comptable, liées au maintien en condition opérationnelle des dispositifs de contrôle à la suite d’actes de vandalisme. Ces dépenses regroupent l’achat de pièces détachées dont le prix unitaire nécessite leurs inscriptions à l’inventaire du ministère. Radars fixes 4,15 M€, dont 0,62 M€ concernent les dispositifs installés en 2009, sont consacrés au traitement du vandalisme (vitres brisées, tags, destruction partielle ou totale du radar, etc.) de l'ensemble des radars fixes. Dispositifs de contrôle du respect des feux rouges 0,13 M€, concernant dans la quasi-intégralité des dispositifs installés en 2009, est consacré au traitement du vandalisme (vitres brisées, tags, destruction partielle ou totale du dispositif de contrôle, etc.) de l'intégralité des dispositifs de contrôle du respect des feux rouges. 2. Déploiement des nouveaux dispositifs de contrôle : 51,12 M€ en AE=CP Radars fixes 165 radars fixes supplémentaires seront déployés sur le territoire national dans les zones accidentogènes et pour compléter l’implantation des radars selon la logique d’axe (sur un axe routier important, un conducteur aura sa vitesse contrôlée une fois par heure). De même, il est prévu d'étudier de déployer une partie de ces radars aux abords des passages à niveaux pour répondre à la politique de sécurisation de ces derniers. Le coût, en investissement, d'installation de ces radars s'élève à 10,40 M€. Radars mobiles 100 radars mobiles supplémentaires, véhicules compris, seront livrés aux forces de l'ordre en 2009 (police et gendarmerie). Le coût, en investissement, de livraison des véhicules, dotés d'un radar, s'élève à 6,30 M€. Dispositifs de contrôle du respect des feux rouges 275 dispositifs de contrôle du respect des feux rouges seront déployés en 2009 essentiellement dans les zones urbaines. Le coût, en investissement, d'installation de ces dispositifs s'élève à 27,22 M€. Dispositifs de contrôle du respect des interdistances 20 dispositifs de contrôle du respect des distances de sécurité, dans les tunnels monotubes bidirectionnels, devraient être déployés en 2009. A la fin de l’année 2008, les conclusions de l’expérimentation effectuée dans le tunnel d’Orelle devraient permettre le lancement d’une procédure d’appel d’offres relative à l’installation de ce type de dispositif dans une petite dizaine de tunnels. Le coût d’investissement relatif à l’installation de ces dispositifs s'élève à 7,20 M€. COÛTS SYNTHÉTIQUES
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 29 -->
 
 Une présentation des coûts synthétiques des dépenses liées aux dispositifs de contrôle est effectuée ci-dessous. Cette présentation distingue les coûts rattachés au maintien en condition opérationnelle des dispositifs de contrôle et ceux rattachés au déploiement des nouveaux dispositifs de contrôle. Ces dépenses sont étroitement liées au programme de déploiement des dispositifs et notamment au nombre moyen de dispositifs en service pour le maintien en condition opérationnelle et au nombre de dispositifs qui seront déployés en 2009 pour le déploiement. Le tableau ci-dessous détaille ces données (nombre moyen de dispositifs sur l’année, nombre de dispositifs installés en 2009 et à al fin de l’année) par type de dispositif.
 
@@ -620,7 +597,6 @@ Une présentation des coûts synthétiques des dépenses liées aux dispositifs 
 Les dépenses de maintien en condition opérationnelle recouvrent les dépenses de maintenance préventive (nettoyage des vitres et vérifications réglementaires), les dépenses de maintenance curative pour faire face aux pannes et aux accidents et l’évolution des logiciels. Ce poste intègre également les dépenses relatives au traitement du vandalisme.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p030-t153 pages=30 -->
 - **Titre** : Elles se répartissent comme suit :
@@ -652,7 +628,6 @@ Le coût plus faible du traitement du vandalisme pour les dispositifs feux rouge
 Le coût d'installation d'un radar fixe comprend l'équipement de contrôle (radar, cabine, etc) ainsi que les coûts relatifs au génie civil (y compris raccordement aux différents réseaux). Si le coût de l'équipement est globalement stable (sauf en cas de blindage de la cabine) celui relatif aux travaux de génie civil varie sensiblement en fonction du site retenu. Le coût de livraison du véhicule comprenant un radar mobile recouvre l'équipement de contrôle (radar mobile), le véhicule transformé (avec un contrat d’entretien de 3 ans), les travaux de génie civil relatifs au raccordement au réseau ADSL des services des forces de l'ordre ainsi que le coût relatif à la formation des forces de l’ordre. Le coût d'installation d'un dispositif de contrôle du respect des feux rouges comprend l'équipement de contrôle (dispositif, cabine) ainsi que les coûts relatifs au génie civil (y compris raccordement aux différents réseaux). Le marché d'assistance à maitrise d'ouvrage a pour objet de coordonner l'ensemble du déploiement, ce dernier faisant l'objet d'un marché décomposé en 4 lots géographiques. Le coût d'installation d'un dispositif de contrôle du respect des distances de sécurité est estimé à 400.000 €. Néanmoins, il convient de préciser qu’un dispositif de contrôle est composé en moyenne de 3 dispositifs similaires. Les deux premiers dispositifs ont pour objet d’informer le conducteur, le troisième ayant pour objet de sanctionner ce dernier. Le coût d’installation d’un dispositif comprend l'équipement de contrôle ainsi que les coûts relatifs au génie civil (y compris raccordement aux différents réseaux). Ces dispositifs seront installés dans les tunnels monotubes bidirectionnels (une voie dans chaque sens) et cela afin de ne pas sanctionner le conducteur surpris par le rabattement du véhicule le doublant. ACTION n° 02 : Centre National de Traitement
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 31 -->
 
 <!-- tableau id=p031-t266 pages=31 -->
 |  | Titre 2 | Hors titre 2 | Total |
@@ -680,7 +655,6 @@ Exploitation générale du CNT : 0,74 M€ L’exploitation générale du CNT re
 - aide aux utilisateurs dans le cadre des adaptations apportées à Minos (élaboration d’une de notice d'utilisation et mise en place d’une assistance téléphonique) : 0,74 M€. WinA (Système informatique d'application de gestion des amendes forfaitaires) : 0,55 M€ L’application WinA assure la gestion des amendes forfaitaires. Les 0,55 M€ sont uniquement consacrés à l'aide fournie aux utilisateurs à la suite des adaptations apportées à WinA (élaboration d’une de notice d'utilisation et mise en place d’une assistance téléphonique).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 WinOMP (Système informatique d'application de gestion des décisions de l'officier du ministère public) : 2,41 M€ L’application WinOMP assure la gestion des décisions prises par l’officier du ministère public, notamment dans le cadre du contrôle automatisé. Les dépenses relatives à l'exploitation de WinOMP se décomposent de la manière suivante :
 
@@ -705,7 +679,6 @@ WinOMP (Système informatique d'application de gestion des décisions de l'offic
 Développement des applications dédiées au CNT : 0,16 M€ Une enveloppe de 0,16 M€ est prévue pour financer les études d'impact liées aux évolutions, non prévues lors du lancement de l'appel d'offres du marché CNT2, des applications dédiées à la chaîne du contrôle automatisé. Minos : 3,68 M€ Les importantes modifications apportées à l'application Minos nécessitent la formation d’une partie des personnels du Ministère de la justice. Une enveloppe de près de 3,68 M€ est prévue à cet effet. Cela représente la formation de près de 1.000 agents aussi bien à l'application Minos qu'au logiciel d’interrogation statistique de Minos.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 33 -->
 
 WinA : 4,20 M€ Les dépenses relatives au développement de WinA se décomposent de la manière suivante :
 
@@ -738,7 +711,6 @@ La verbalisation assistée par ordinateur (VAO) vise à moderniser le processus 
 - aides apportées aux utilisateurs (élaboration d’une notice d'utilisation et mise en place d’une assistance téléphonique) : 0,50 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p034-t167 pages=34 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -772,7 +744,6 @@ Développement des applications dédiées au CNT : 1,20 M€ Une enveloppe de 1,
 Une enveloppe de 0,25 M€ est prévue pour financer la maintenance évolutive et adaptive, non identifiée lors du lancement du marché CNT2, de l'infocentre ICAM hébergé par le ministère du budget, des comptes publics et de la fonction publique.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 35 -->
 
 ### 3. Dépenses liées au développement des structures liées au CNT : 6,62 M€ en AE=CP
 
@@ -795,7 +766,6 @@ L'exploitation du CNT prend en compte l'ensemble des dépenses relatives au bon 
 hébergement et exploitation : 25,78 M€ ; maintenance : 3,29 M€ ; aides aux utilisateurs ; 1,76 M€ ; fourniture des consommables : 0,76 M€ ; télécommunications : 4,90 M€ ; centre d’appels : 4 M€ ; AMOT : 1 M€.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### 2. Développement du Centre National de Traitement de Rennes : 19,59 M€ en AE=CP
 
@@ -818,7 +788,6 @@ Les dépenses d'éditique et d'affranchissement de la chaîne du contrôle autom
 La verbalisation assistée par ordinateur (VAO) vise à moderniser le processus de constatation et de traitement des infractions à la circulation routière relevant de l’amende forfaitaire. En 2009, les besoins nécessaires à l'expérimentation s'élèvent à 3,22 M€.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 37 -->
 
 <!-- tableau id=p037-t190 pages=37 -->
 - **Titre** : ACTION n° 03 : Soutien au programme
@@ -860,7 +829,6 @@ L’une des composantes essentielles de la politique de développement des dispo
 # PROGRAMME 752
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2009 Fichier national du permis de conduire Programme n° 752 39 -->
 
 ### PROGRAMME 752
 
@@ -877,7 +845,6 @@ L’une des composantes essentielles de la politique de développement des dispo
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Fichier national du permis de conduire Programme n° 752 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -902,7 +869,6 @@ Outre l’amélioration de la gestion des droits à conduire, les objectifs stra
 ### INDICATEUR 1.1 Taux de réalisation du programme de modernisation du système informatique du FNPC
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 752 Fichier national du permis de conduire 41 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -927,7 +893,6 @@ Outre l’amélioration de la gestion des droits à conduire, les objectifs stra
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -950,7 +915,6 @@ Outre l’amélioration de la gestion des droits à conduire, les objectifs stra
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 752 Fichier national du permis de conduire 43 -->
 
 <!-- tableau id=p043-t237 pages=43 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -963,7 +927,6 @@ Outre l’amélioration de la gestion des droits à conduire, les objectifs stra
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -977,7 +940,6 @@ Outre l’amélioration de la gestion des droits à conduire, les objectifs stra
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 752 Fichier national du permis de conduire 45 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -992,7 +954,6 @@ Pilotage et acteurs : Le responsable du programme s’appuie, pour l’exercice 
 ACTION n° 01 : Fichier national du permis de conduire
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2009 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1021,7 +982,6 @@ Lors de ces rencontres, il a été demandé à chaque partenaire de présenter s
 La nouvelle application devrait être opérationnelle à partir de 2012.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 752 Fichier national du permis de conduire 47 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1040,7 +1000,6 @@ La nouvelle application devrait être opérationnelle à partir de 2012.
 L’indicateur permet de mesurer l’avancement à la fois de la modernisation de l’actuel fichier national du permis de conduire (FNPC) qui permet de gérer le droit de conduire (retraits et restitutions de points) ainsi que du développement du nouveau système national des permis de conduire (projet Faeton). Modalités de calcul : engagements juridiques de l’année, rapportés au coût total du projet.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1054,7 +1013,6 @@ L’indicateur permet de mesurer l’avancement à la fois de la modernisation d
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 49 -->
 
 <!-- tableau id=p049-t173 pages=49 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1077,7 +1035,6 @@ L’indicateur permet de mesurer l’avancement à la fois de la modernisation d
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 

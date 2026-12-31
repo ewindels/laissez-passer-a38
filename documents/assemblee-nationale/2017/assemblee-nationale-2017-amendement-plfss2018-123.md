@@ -62,7 +62,6 @@ b) Le premier alinéa du II est supprimé ;
 « 4° Dont le titre alcoométrique n’excède pas 1,2 % vol. ou, dans le cas des bières au sens de l’article 520 A, 0,5 % vol.
 
 <!-- p. 2 -->
-<!-- entete-page: APRÈS ART. 13 N° 123 -->
 
 « Sont exclus du périmètre de cette contribution les laits infantiles premier et deuxième âges, les laits de croissance, les produits de nutrition entérale pour les personnes malades et les boissons à base de soja avec au minimum 2,9 % de protéines issues de la graine de soja.
 
@@ -97,7 +96,6 @@ b) Le premier alinéa du II est supprimé ;
 « IV. – Les montants fixés aux II et III sont relevés au 1er janvier de chaque année à compter du 1er janvier 2019, dans une proportion égale au taux de croissance de l’indice des prix à la consommation hors tabac de l’avant-dernière année. Ces montants sont exprimés avec deux chiffres après la virgule, le deuxième chiffre étant augmenté d’une unité si le chiffre suivant est égal ou supérieur à cinq. Ils sont constatés par arrêté du ministre chargé du budget, publié au Journal officiel.
 
 <!-- p. 3 -->
-<!-- entete-page: APRÈS ART. 13 N° 123 -->
 
 « V. – Pour son application à Mayotte, le montant de la contribution mentionnée au I est fixé à 7,31 euros par hectolitre au-dessus de 5 kilogrammes de sucres ajoutés par hectolitre.
 
@@ -120,7 +118,6 @@ b) Le premier alinéa du II est supprimé ;
 II. – Le I entre en vigueur le 1er avril 2018.
 
 <!-- p. 4 -->
-<!-- entete-page: APRÈS ART. 13 N° 123 -->
 
 III. – Les pertes de recettes pour les organismes de sécurité sociale sont compensées à due concurrence par la majoration des droits mentionnés aux articles 575 et 575 A du code général des impôts.
 
@@ -147,7 +144,6 @@ Les boissons ne seront plus taxées en dessous de 5g de sucres pour 100mL (soit 
 Un seuil de 2,5 grammes, utilisé par l’observatoire de la qualité de l’alimentation, (INRA - l’ANSES)[1], est le seul qui autorise la mention « faible teneur en sucre ». Toutefois ces produits sont en net recul (moins de 24 % de l’ensemble des boissons commercialisées y compris les eaux aromatisées et sont tendanciellement en recul), alors que la priorité doit être la diminution des produits les plus sucrés, alors que la teneur moyenne d’une boisson gazeuse était de 5,5 grammes de sucres en 2013, située autour de 10g pour 100mL pour les boissons aux fruits, les boissons énergisantes et les colas.
 
 <!-- p. 5 -->
-<!-- entete-page: APRÈS ART. 13 N° 123 -->
 
 Le seuil de 5 grammes permet ainsi de distinguer les boissons aromatisées (en moyenne 3,6 g/100mL) et des boissons fortement sucrées se situant légèrement au-dessus de ce seuil (thés glacés, boissons pour le sport). C’est également celui qui déclenche la taxation au Royaume-Uni.
 
@@ -170,6 +166,5 @@ Cette mesure témoigne s’il en était besoin, que la réflexion qui soutient c
 - Par cohérence avec le renforcement du caractère comportemental de cette taxation, le produit de la nouvelle contribution sur les boissons sucrées est affectée par le présent amendement à la branche maladie du régime général, en vue notamment de financer des actions de prévention, qui doivent compléter la diminution de la consommation de sucre recherchée.
 
 <!-- p. 6 -->
-<!-- entete-page: APRÈS ART. 13 N° 123 -->
 
 [1] L’OQALI a produit un rapport en 2015 (Etude du secteur des Boissons rafraîchissantes sans alcool – Oqali – Comparaison 2010/2013-Edition 2015) sur lequel s’appuie l’exposé des motifs.

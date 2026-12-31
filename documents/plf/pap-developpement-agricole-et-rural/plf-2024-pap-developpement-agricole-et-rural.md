@@ -102,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Développement agricole et rural
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission Présentation du compte PLF 2024 -->
 
 ## Présentation du compte
 
@@ -119,7 +118,6 @@ Le compte d’affectation spéciale développement agricole et rural (CASDAR) se
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Développement agricole et rural Mission 9 -->
 
 ## Présentation stratégique de la mission
 
@@ -148,7 +146,6 @@ Deux thèmes prioritaires ont pour objectif d’apporter une meilleure contribut
 ##### Trois autres thèmes prioritaires ont pour objet d’améliorer la résilience de l’agriculture et des systèmes alimentaires face aux changements globaux et aux aléas biotiques, climatiques et économiques, dans une
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission Présentation stratégique de la mission PLF 2024 -->
 
 perspective de double performance économique et environnementale mobilisant les solutions fondées sur la nature, la gestion des régulations naturelles, la génétique, la robotique, etc. et réduisant l’utilisation d’intrants de synthèse :
 
@@ -173,7 +170,6 @@ Trois modalités sont retenues pour la mise en œuvre de la mission :
 - Des programmes pluriannuels, conduits en mode projet, qui permettent d’accompagner durablement et sur le moyen terme les transitions et l’évolution des pratiques. Ils assurent un rôle central dans la détection des innovations de terrain, la capitalisation de connaissances, la consolidation des compétences, ainsi que la mobilisation massive des savoirs issus des travaux de recherche.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Développement agricole et rural Mission 11 -->
 
 - Des projets sélectionnés dans le cadre d’appels à projets, qui permettent d’explorer des sujets nouveaux dans un pas de temps plus court et prédéterminé afin de produire des connaissances, outils ou méthodes appliqués à l’agriculture, de stimuler l’innovation partagée entre réseaux d’acteurs et le renforcement des collaborations entre les acteurs d’une part et entre les différentes filières et les territoires ruraux d’autres part, et enfin de déployer les innovations en identifiant des leviers et conditions permettant d’intensifier et de massifier l’adoption par les agriculteurs.
 
@@ -184,7 +180,6 @@ Une attention particulière sera portée à la mise en œuvre d’actions d’an
 Les études de cas et le développement d’une culture de l’impact au niveau des acteurs du CASDAR vont continuer à se développer en 2024. A titre d’illustration, l’adaptation de l’analyse de l’impact sociétal de la recherche (méthode ASIRPA) au CASDAR a permis de mettre en lumière en 2022 une première série d’impacts avérés du CASDAR, notamment l’impact positif sur la lutte contre le dépérissement de la lavande et du lavandin, l’augmentation des surfaces de grandes cultures en agriculture biologique en Eure-et-Loire et la fourniture d’aliments certifiés AB pour l’élevage de volailles biologiques.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission Équilibre du compte et évaluation des recettes PLF 2024 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -217,7 +212,6 @@ Les études de cas et le développement d’une culture de l’impact au niveau 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Développement agricole et rural Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -243,7 +237,6 @@ Les études de cas et le développement d’une culture de l’impact au niveau 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement agricole et rural Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -281,7 +274,6 @@ Les études de cas et le développement d’une culture de l’impact au niveau 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Développement agricole et rural Mission 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -307,7 +299,6 @@ Les études de cas et le développement d’une culture de l’impact au niveau 
 ##### MINISTRE CONCERNÉ : MARC FESNEAU, MINISTRE DE L’AGRICULTURE ET DE LA SOUVERAINETÉ ALIMENTAIRE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -330,7 +321,6 @@ L’objectif est de faire évoluer les systèmes de production agricoles en util
 L’objectif stratégique du programme 775 pour la programmation 2022-2027 du PNDAR est d’orienter l’action des structures chargées du conseil aux agriculteurs et de l’accompagnement des démarches collectives de développement, en cohérence avec les objectifs principaux du PNDAR : accompagner les transitions des exploitations agricoles vers des systèmes plus résilients et sobre en intrants, tenant compte des besoins des agriculteurs, des consommateurs et des attentes des citoyens, par le conseil dans le cadre de démarches collectives, le transfert de connaissances, de méthodes et d’outils actionnables par les agriculteurs, le développement des compétences.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Développement et transfert en agriculture Présentation stratégique Programme n° 775 19 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -341,7 +331,6 @@ L’objectif stratégique du programme 775 pour la programmation 2022-2027 du P
 ##### INDICATEUR 1.2 : Nombre d'agriculteurs impliqués dans des groupes en transition agro-écologique (GIEE- 30 000)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -380,7 +369,6 @@ Cette augmentation sans précédent du nombre de documents déposés sur RD-Agri
 Pour tenir compte de cette forte augmentation, la cible à atteindre fin 2024 est révisée à 7 000 documents.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Développement et transfert en agriculture Programme n° 775 21 -->
 
 #### INDICATEUR
 
@@ -409,7 +397,6 @@ L’augmentation entre 2020 et 2022 du nombre d’agriculteurs en transition agr
 Après deux années de suivi de cet indicateur, sa croissance annuelle moyenne peut être plus précisément estimée (+2 500), ce qui permet d’ajuster la cible à atteindre fin 2024 à 30 500 agriculteurs, au lieu des 42 000 prévus par le PAP 2023.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -442,7 +429,6 @@ Après deux années de suivi de cet indicateur, sa croissance annuelle moyenne p
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Développement et transfert en agriculture Programme n° 775 23 -->
 
 <!-- tableau id=p023-t227 pages=23 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -481,7 +467,6 @@ Après deux années de suivi de cet indicateur, sa croissance annuelle moyenne p
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -508,7 +493,6 @@ Pour le contrôle de l’utilisation des crédits attribués, il s’appuie sur 
 - le conseil scientifique de l’assemblée permanente des Chambres d’agriculture (APCA) et d’autres comités scientifiques en tant que de besoin.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Développement et transfert en agriculture Programme n° 775 25 -->
 
 ### Dépenses pluriannuelles
 
@@ -544,7 +528,6 @@ Totaux 62 930 000 10 761 939 630 000 0
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement et transfert en agriculture Programme n° 775 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -594,7 +577,6 @@ Les crédits de l’action 1 : « développement et transfert » assurent le 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Développement et transfert en agriculture Programme n° 775 27 -->
 
 #### ACTION (0,1 %)
 
@@ -620,7 +602,6 @@ Les crédits de cette sous-action (74 400 € en AE = CP) financent les action
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement et transfert en agriculture Programme n° 775 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -661,7 +642,6 @@ Les crédits du programme 775 ont été engagés auprès des opérateurs dans le
 ##### MINISTRE CONCERNÉ : MARC FESNEAU, MINISTRE DE L’AGRICULTURE ET DE LA SOUVERAINETÉ ALIMENTAIRE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recherche appliquée et innovation en agriculture Programme n° 776 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -680,7 +660,6 @@ Le nouveau PNDAR s’appuie sur le financement d’actions structurantes sur la 
 Dans les années à venir, les ITA connaîtront de nombreux départs à la retraite d’ingénieurs qui nécessiteront de porter une attention particulière à la pérennité des compétences au sein de leur réseau, dans une approche collective. Les programmes pluriannuels des ITA sont développés en mode projet et soumis à l’approbation préalable du ministère chargé de l’agriculture. Ce dernier s’assure de l’adéquation de ces programmes aux objectifs du PNDAR, de leur cohérence avec le contrat d’objectifs de l’ACTA, de la pertinence des impacts visés, et en réalise un suivi annuel.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Recherche appliquée et innovation en agriculture Présentation stratégique Programme n° 776 31 -->
 
 Le financement apporté par le programme 776 permet un effet de levier pour obtenir des financements européens : un point d’attention particulier est ainsi porté à l’ancrage de l’action des ITA dans un cadre européen. Les ITA sont fortement incités à développer leur participation au programme cadre « Horizon Europe », en particulier dans le cadre du Partenariat européen pour l’innovation en agriculture (PEI Agri). De la même manière, les ITA sont également incités à s’inscrire dans les dynamiques de projet suscitées par le plan d’investissement « France 2030 », qui vise à investir massivement dans les technologies innovantes et à soutenir la transition écologique, et dont certains dispositifs ciblent le développement d’innovations par la recherche appliquée et l’expérimentation.
 
@@ -699,7 +678,6 @@ Les programmes annuels et les appels à projets sont complétés par le disposit
 Des actions transversales à l’ensemble de la mission « Développement agricole et rural » sont mises en place progressivement dans le cadre du programme 776 « Recherche appliquée et innovation en agriculture », de manière à assurer une animation des neuf thèmes et enjeux prioritaires du PNDAR, une capitalisation des connaissances produites, leur consolidation pour une mise en œuvre concrète sur le terrain et enfin pour renforcer l’évaluation des résultats des programmes et des projets. Les thèmes de l’adaptation au changement climatique et de l’autonomie protéique et azotée sont les premiers à bénéficier de ces animations, qui seront progressivement étendues aux autres thèmes.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 Présentation stratégique PLF 2024 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -712,7 +690,6 @@ Des actions transversales à l’ensemble de la mission « Développement agric
 ##### INDICATEUR 1.3 : Audience des actions de diffusion et formation organisées par le réseau des instituts techniques agricoles
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Recherche appliquée et innovation en agriculture Programme n° 776 33 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -752,7 +729,6 @@ Le taux de succès du réseau ACTA-ITA rapporte le nombre annuel de projets laur
 La subvention prévisionnelle indique la valeur absolue de la somme des subventions prévisionnelles attribuées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -785,7 +761,6 @@ La méthode de calcul de cet indicateur a été revue avec la nouvelle programma
 Cet indicateur reflète la capacité du réseau ACTA-ITA à diffuser largement les résultats obtenus via les médias traditionnels et numériques. Le travail d’harmonisation du mode de calcul de l’indicateur mené en 2022, première année de mise en œuvre du PNDAR 2022-2027, s’est traduit par une révision des cibles répondant à des critères plus restrictifs. En cohérence avec les objectifs du PNDAR 2022-2027, les objectifs en termes de diffusion sont à la hausse jusqu’en 2026, 2022 constituant la valeur « zéro » de référence pour les années à venir.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Recherche appliquée et innovation en agriculture Programme n° 776 35 -->
 
 #### INDICATEUR
 
@@ -817,7 +792,6 @@ En cohérence avec les objectifs du PNDAR 2022-2027, une progression régulière
 Les outils de mesure de la fréquentation des sites internet ont été adaptés en 2022 pour se mettre en conformité avec la règlementation européenne (RGPD), ce qui a entraîné une baisse du nombre de visiteurs « tracés ». Aussi une progression de la fréquentation est attendue sur les années suivantes, 2022 constituant la valeur « zéro ».
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -850,7 +824,6 @@ Les outils de mesure de la fréquentation des sites internet ont été adaptés 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Recherche appliquée et innovation en agriculture Programme n° 776 37 -->
 
 <!-- tableau id=p037-t227 pages=37 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -889,7 +862,6 @@ Les outils de mesure de la fréquentation des sites internet ont été adaptés 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -906,7 +878,6 @@ Les outils de mesure de la fréquentation des sites internet ont été adaptés 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 39 -->
 
 ### Dépenses pluriannuelles
 
@@ -942,7 +913,6 @@ Totaux 78 070 000 15 574 509 7 603 653 36 074 865
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -1002,7 +972,6 @@ Le soutien financier apporté par le programme 776 porte sur les actions relevan
 Le montant de ce soutien financier pour 2024 sera maintenu au même niveau qu’en 2023.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 41 -->
 
 ##### Appels à projets
 
@@ -1027,7 +996,6 @@ Une partie de l’augmentation des crédits en PLF 2024 par rapport à la LFI 20
 Les projets commissionnés ont pour objectif de répondre de manière réactive à des besoins émergents prioritaires ciblés. L’augmentation des crédits en PLF 2024 par rapport à la LFI 2023 permettra de soutenir de nouveaux projets commissionnés, sur des thématiques à enjeux forts, comme par exemple l’adaptation au changement climatique des exploitations.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p042-t175 pages=42 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1067,7 +1035,6 @@ Les crédits de l’action 2 du programme 776 permettent de couvrir notamment :
 Le maintien des crédits de la fonction support à 500 000 € en AE = CP permettra de couvrir des besoins en développements informatiques.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 43 -->
 
 <!-- tableau id=p043-t157 pages=43 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1080,7 +1047,6 @@ Le maintien des crédits de la fonction support à 500 000 € en AE = CP perm
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

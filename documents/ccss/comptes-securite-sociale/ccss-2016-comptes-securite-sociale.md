@@ -164,7 +164,6 @@ Le rapport n’est rendu possible que par la qualité de la collaboration apport
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: Table des matières -->
 
 <!-- sommaire -->
 - 6. LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL — p. 185
@@ -222,7 +221,6 @@ Le second volet des mesures du PLFSS pour 2017 comporte les mesures de redressem
 Enfin, dans le but de rationaliser l’affectation des recettes, un troisième volet du PLFSS pour 2017 prévoit plusieurs transferts internes entre les branches du régime général et le FSV. Ces transferts seront opérés sur le champ des impôts, taxes et autres contributions sociales. De plus, afin de réduire progressivement le déficit du FSV, la prise en charge par le fonds du minimum contributif sera diminuée dès 2017.
 
 <!-- p. 8 -->
-<!-- entete-page: Avant-propos -->
 
 ###### Soldes par branches du régime général, des régimes de base et du FSV
 
@@ -303,7 +301,6 @@ Pour 2017, le gouvernement prévoit une croissance identique à la prévision po
 Le Haut Conseil des finances publiques rendra son avis sur ces prévisions macroéconomiques au moment de la présentation du PLF pour 2017 au conseil des ministres.
 
 <!-- p. 11 -->
-<!-- entete-page: Synthèse -->
 
 ###### Tableau 2 ● Sensibilité des résultats aux hypothèses de prévision
 
@@ -376,7 +373,6 @@ Le compte tendanciel 2016 est établi sur la base des hypothèses macroéconomiq
 ##### Synthèse
 
 <!-- p. 12 -->
-<!-- entete-page: Synthèse -->
 
 ###### Le déficit du régime général diminuerait de 3,4 Md€ en 2016
 
@@ -414,7 +410,6 @@ Le déficit du FSV se réduirait à peine en 2016, s’établissant à 3,8 Md€
 ##### Synthèse
 
 <!-- p. 13 -->
-<!-- entete-page: Synthèse -->
 
 ###### Les aléas des prévisions
 
@@ -463,7 +458,6 @@ La mise en place de la PUMa affecte fortement les comptes des branches maladie d
 Les autres régimes de base (régimes des indépendants et autres régimes de salariés) sont à l’équilibre en 2016 (+0,2 Md€) même si leur excédent global s’est réduit par rapport à 2015 (+0,5 Md€). Du fait de son intégration financière complète au régime général, le RSI serait à l’équilibre. Après avoir dégagé une capacité de financement le régime des salariés agricoles enregistrerait à nouveau un déficit en 2016. Le régime des exploitants agricoles verrait son déficit se réduire légèrement en 2016. L’excédent de la CNRACL, qui avait redressé ses comptes après un déficit record en 2009 (-0,5 Md€), se réduirait progressivement du fait du dynamisme plus faible de la masse salariale qui pèse sur le rendement des cotisations sociales.
 
 <!-- p. 14 -->
-<!-- entete-page: Synthèse -->
 
 ###### Tableau 5 ● Principaux régimes de base autres que le régime général 2014-2017
 
@@ -508,7 +502,6 @@ La situation financière des autres régimes de base resterait positive avec un 
 ##### Synthèse
 
 <!-- p. 15 -->
-<!-- entete-page: Synthèse -->
 
 ###### Les limites des projections tendancielles
 
@@ -541,7 +534,6 @@ Les recettes du régime général et du FSV devraient s’élever à 366,3 Md€
 ##### Synthèse
 
 <!-- p. 16 -->
-<!-- entete-page: Synthèse -->
 
 <!-- tableau id=p016-t054 pages=16 -->
 | Tableau 7 ● Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) |
@@ -592,7 +584,6 @@ Les prestations nettes versées par le régime général, qui constituent l’es
 ##### Synthèse
 
 <!-- p. 17 -->
-<!-- entete-page: Synthèse -->
 
 Encadré ● La mise en place de la protection universelle maladie L’article 59 de la loi de financement de la sécurité sociale pour 2016 institue la protection universelle maladie (PUMa). Poursuivant la logique initiée avec la mise en place de la couverture maladie universelle (CMU) de base en 1999, la réforme simplifie, pour les assurés comme pour les organismes gestionnaires, les démarches d’affiliation à l’assurance maladie et de mutation entre régimes. Elle garantit ainsi la continuité des droits. La notion d’ayant-droit majeur est également progressivement supprimée, tous les adultes devenant des assurés à part entière, ce qui permettra aux personnes qui sont actuellement ayant-droit d’un assuré de disposer de leur propre compte d’assuré. Cette réforme ne modifie pas le niveau des droits à prise en charge des assurés sociaux. Les personnes qui travaillent restent affiliés à leur régime de sécurité sociale actuel, les autres étant maintenues dans le dernier régime auquel elles étaient affiliées. A la faveur de cette réforme, les comptes de la branche maladie du régime général sont profondément modifiés : la branche maladie devient ainsi universelle sur le modèle de la branche famille. Comme le précise l’article 32 de la LFSS pour 2016, elle retrace désormais d’autres prestations des autres régimes. Ces changements comptables rapprochent très fortement le périmètre des prestations du champ de l’ONDAM présentées dans le compte de la CNAM de celui de l’ONDAM. Le compte de la CNAM retrace également l’ensemble des frais de gestion afférents au service des prestations maladie. Afin d’assurer une cohérence financière, les cotisations, la CSG et les recettes fiscales des autres régimes dédiées au financement de ces dépenses sont intégrées dans les comptes du régime général. Ces opérations ont pour effet de l’accroître de près de 23 Md€ en 2016 les produits et les charges de la branche maladie du régime général. Elles sont en revanche quasiment neutres sur son solde. Enfin, les transferts d’équilibrage entre la CNAM et les autres régimes d’assurance maladie et les transferts de compensation bilatérale disparaissent du compte de la CNAM. Désormais, seules les dotations spécifiques versées par le régime général aux autres régimes figurent dans les comptes de la branche maladie. Dans l’ensemble du rapport, les comptes 2016 sont présentés selon ces nouvelles modalités. Une colonne dite pro forma 2015 est présentée pour permettre de comparer la prévision 2016 aux comptes 2015 sur un périmètre comparable. La fiche 4.2, qui présente les comptes de la branche maladie du régime général, détaille les principales évolutions liées à la mise en place de ce nouveau périmètre. Les comptes des autres régimes ne sont pas modifiés par cette nouvelle présentation des comptes du régime général. En effet, ces régimes continuent à retracer dans leurs comptes les prestations qu’ils servent à leurs assurés et les cotisations qu’ils recouvrent. Toutefois le produit de CSG qu’ils reçoivent correspond désormais au montant recouvré sur leurs assurés. Le régime général assure l’équilibre de ces régimes sur le champ relevant de la PUMa et verser, dans certains cas, une dotation spécifique. Ainsi les comptes de la MSA et du RSI présentées dans cette synthèse retracent quasi intégralement des éléments pris en compte de la branche maladie du régime général. La nouvelle affectation de la CSG par attributaire découlant de la PUMa a cependant pour conséquence la constatation d’un produit exceptionnel de 0,7 Md€ dans les comptes des autres régimes maladie, correspondant à la fraction du produit à recevoir 2015 qui n'avait pas été affecté à ces régimes jusqu'ici, ceux-ci bénéficiant jusqu'en 2015 d'un montant forfaitaire défini par arrêté. La Cour des comptes a estimé « discutable »l’inscription de ce produit exceptionnel dans le compte de résultat 2016.
 
@@ -609,7 +600,6 @@ En revanche, les départs en retraite anticipée pour longues carrières (RALC),
 ##### Synthèse
 
 <!-- p. 18 -->
-<!-- entete-page: Synthèse -->
 
 ###### Les prestations familiales
 
@@ -642,7 +632,6 @@ Enfin les dépenses au titre de l’ONDAM médico-social se sont élevées à 17
 En 2016, les dépenses d’assurance maladie dans le champ de l’ONDAM ont été fixées à 185,2 Md€ en loi de financement de la sécurité sociale pour 2016.
 
 <!-- p. 19 -->
-<!-- entete-page: Synthèse -->
 
 La prévision retenue en juin dernier tablait sur un respect de l’ONDAM, avec un risque de dépassement de 60 M€ des soins de ville compensé par une sous-exécution des « autres prises en charge » d’un montant équivalent. Dans son avis 2016-2 du 27 mai 2016, sur la base des informations alors disponibles, le comité d’alerte estimait qu’il n’y avait pas lieu de mettre en œuvre la procédure d’alerte défini par l’article 144-4-1 du code de la sécurité sociale car « si les dépassements sur les soins de ville et les établissements hospitaliers sont toujours possibles, ils devraient être d’ampleur suffisamment limités pour pouvoir être compensés par une annulation partielle des crédits mis en réserve. »
 
@@ -663,7 +652,6 @@ Le comité d’alerte de l’ONDAM rendra, début octobre, son avis sur la prév
 ##### Synthèse
 
 <!-- p. 20 -->
-<!-- entete-page: Synthèse -->
 
 ##### Les résultats des branches du régime général en 2016 et 2017 avant mesures nouvelles
 
@@ -700,7 +688,6 @@ En 2017, le solde se dégraderait substantiellement pour s’établir à -8,3 Md
 ##### Synthèse
 
 <!-- p. 21 -->
-<!-- entete-page: Synthèse -->
 
 ###### Tableau 9 ● Charges et produits de la branche maladie du régime général (2013-2016)
 
@@ -727,7 +714,6 @@ En 2016, l’excédent de la branche se réduirait de 0,1 Md€. En effet, malgr
 ##### Synthèse
 
 <!-- p. 22 -->
-<!-- entete-page: Synthèse -->
 
 Avant prise en compte des mesures nouvelles, l’excédent se maintiendrait en 2017 à un niveau légèrement inférieur, avec une progression des charges et des produits inférieure à 1%.
 
@@ -768,7 +754,6 @@ Les produits ralentiraient légèrement (+3,2%) par rapport à 2015. Avec des ha
 ##### Synthèse
 
 <!-- p. 23 -->
-<!-- entete-page: Synthèse -->
 
 ###### Graphique 6 ● Évolution du solde de la branche retraite du régime général (2004-2017)
 
@@ -815,7 +800,6 @@ En 2015, le déficit de la branche famille s’est établi à 1,5 Md€, en amé
 ##### Synthèse
 
 <!-- p. 24 -->
-<!-- entete-page: Synthèse -->
 
 En 2016, le déficit se réduirait à nouveau de 0,5 Md€. En application de la deuxième phase du pacte de responsabilité, la baisse du taux de cotisation d’allocations familiales a été étendue le 1er avril 2016 aux salaires compris entre 1,6 et 3,5 SMIC. Afin de compenser cette perte, la CNAF a transféré au budget de l’État l’allocation de logement familiale. Par ailleurs, en vue d’équilibrer les effets du pacte entre organismes, la CNAF a transféré certaines de ses recettes, notamment une partie de la CSG dont elle était affectataire.
 
@@ -828,7 +812,6 @@ En 2017, avant toutes mesures de compensation et d’économies, le solde de la 
 ##### Synthèse
 
 <!-- p. 25 -->
-<!-- entete-page: Synthèse -->
 
 ###### Tableau 12 ● charges et produits de la branche famille du régime général (2012-2016)
 
@@ -861,7 +844,6 @@ La structure de financement du FSV a été profondément modifiée suite à la m
 ##### Synthèse
 
 <!-- p. 26 -->
-<!-- entete-page: Synthèse -->
 
 ###### Graphique 8 ● Évolution du solde du FSV (2006-2016)
 
@@ -907,7 +889,6 @@ Le solde de trésorerie de l’ACOSS devrait se réduire pour atteindre -16,3 Md
 ##### Synthèse
 
 <!-- p. 27 -->
-<!-- entete-page: Synthèse -->
 
 sur une plus longue période et de réduire le besoin de trésorerie du régime général dès le début de l’année avec un premier versement de 4 Md€ intervenu le 9 février 2016.
 
@@ -972,7 +953,6 @@ En application de la loi de financement pour 2016 qui a supprimé le plafond ann
 La dette totale transférée à la CADES depuis sa création jusqu’à fin 2016, s’établira ainsi à 260,5 Md€. Compte tenu de l’importance de la reprise de 2016, le montant de dette restant à rembourser en fin d’année serait de 135,8 Md€, soit un niveau supérieur à celui de fin 2015.
 
 <!-- p. 28 -->
-<!-- entete-page: Synthèse -->
 
 Néanmoins, si l’on ajoute à la dette de la CADES le déficit de trésorerie de l’ACOSS, le montant de la dette sociale s’élèverait à 152,1 Md€ fin 2016, soit 3,1 Md€ de moins qu’en 2015 (155,2 Md€).
 
@@ -983,7 +963,6 @@ Cependant le déficit de trésorerie de l’ACOSS fin 2016, soit 16,3 Md€, ne 
 ##### Synthèse
 
 <!-- p. 29 -->
-<!-- entete-page: Synthèse -->
 
 ###### ANNEXES
 
@@ -1034,7 +1013,6 @@ Cependant le déficit de trésorerie de l’ACOSS fin 2016, soit 16,3 Md€, ne 
 ##### Synthèse
 
 <!-- p. 30 -->
-<!-- entete-page: Synthèse -->
 
 ###### Tableau 15 ● Charges nettes, produits nets et soldes de l’ensemble des régimes de base, par branche (2013-2017)
 
@@ -1108,7 +1086,6 @@ La CSG sur revenus d’activité progresserait de 2,8% en 2016 en raison de l’
 [^1]: 1 Les cotisations effectives sont assises sur les salaires bruts (part patronale et part salariale), sur des revenus non salariaux ou sur des prestations (pensions de retraite, indemnités de chômage…). Les contributions d’équilibre de l’employeur représentent la contrepartie, versée par l’employeur, des prestations de protection sociale non couvertes par des cotisations effectives. 2 L’essentiel des donnés présentées ici sont nettes des charges liées au non recouvrement.
 
 <!-- p. 33 -->
-<!-- entete-page: 1 • Les recettes -->
 
 ###### Tableau 1 ● Ressources nettes des régimes de base de sécurité sociale, par catégorie de recettes
 
@@ -1198,7 +1175,6 @@ Autres cotisations sociales
 Source : DSS/SDEPF/6A
 
 <!-- p. 34 -->
-<!-- entete-page: 1 • Les recettes -->
 
 En 2016 puis en 2017, l’évolution du rendement de la CSG remplacement serait plus en ligne avec l’hypothèse d’évolution des pensions (2,7% et 2,3%, respectivement). La CSG sur les revenus du patrimoine a augmenté en 2015 alors que celle sur les revenus de placement a stagné.
 
@@ -1223,7 +1199,6 @@ Ces recettes, en légère hausse en 2015, devraient reculer en 2016 et 2017 (res
 La baisse en 2016 et 2017 serait liée en premier lieu à de moindres transferts en provenance du FSV. Le passage à une prise en charge proportionnelle du MICO diminuerait de près de 0,4 Md€. Les prises en charge de cotisations seraient peu dynamiques en raison d’une stabilité du nombre de chômeurs pris en charge. Par ailleurs, la subvention d’équilibre de l’Etat serait en légère baisse sur la période 2016-2017 (cf. fiche 5.4).
 
 <!-- p. 35 -->
-<!-- entete-page: 1 • Les recettes -->
 
 ###### Tableau 3 ● CSG nette par assiette de revenus (ensemble des attributaires*)
 
@@ -1319,7 +1294,6 @@ Par ailleurs, à périmètre constant, les cotisations de la branche maladie cro
 [^1]: 1 Pour les travailleurs indépendants dont le revenu excède ce seuil, le taux augmente ensuite linéairement pour atteindre 5,25 % lorsque les revenus sont équivalents à 140 % du plafond.
 
 <!-- p. 37 -->
-<!-- entete-page: 1 • Les recettes -->
 
 ###### Tableau 1 ● Cotisations brutes par branche et par catégorie de régime
 
@@ -1402,7 +1376,6 @@ Vieillesse
 Source : DSS/SDEPF/6A
 
 <!-- p. 38 -->
-<!-- entete-page: 1 • Les recettes -->
 
 La hausse de 0,04 point du taux de cotisation maladie en 2016 rapportera à la branche un supplément de cotisation de l’ordre de 240 M€. En contrepartie, la baisse de 0,05 point du taux de cotisation AT-MP entraînera en une perte pour la branche AT-MP de l’ordre de 260 M€.
 
@@ -1444,7 +1417,6 @@ Les pertes de recettes pour la sécurité sociale liées aux allégements et exo
 Depuis 2011, les allégements généraux en faveur des bas salaires, qui ont représenté près de trois quarts des exonérations totales en 2015, sont compensés par l’affectation de recettes fiscales réparties entre les branches selon des clés définies par arrêté. 1 Cette fiche est consacrée aux cotisations et aux recettes affectées en compensation des dispositifs d’exonérations et d’allégements de cotisations. Ces dispositifs sont décrits en détail dans l’annexe 5 au PLFSS et dans la fiche 1.3 de ce rapport, qui présente également la dynamique propre des dispositifs ne faisant pas l’objet d’une compensation.
 
 <!-- p. 39 -->
-<!-- entete-page: 1 • Les recettes -->
 
 ###### Tableau 2 ● Evolution de la valeur d’un point de cotisation (régime général)
 
@@ -1500,7 +1472,6 @@ Depuis 2011, les allégements généraux en faveur des bas salaires, qui ont rep
 Source : DSS/SDEPF/6A
 
 <!-- p. 40 -->
-<!-- entete-page: 1 • Les recettes -->
 
 Les dynamiques propres à chacune de ces taxes induisent des évolutions différentes des recettes affectées à chaque branche bénéficiaire, et ne reflètent donc pas nécessairement celles des exonérations.
 
@@ -1525,7 +1496,6 @@ D’autres dispositifs ne font l’objet d’aucune compensation. Ils constituen
 ##### 1.2 • Les cotisations
 
 <!-- p. 41 -->
-<!-- entete-page: 1 • Les recettes -->
 
 ###### Tableau 5 ● Exonérations compensées par des dotations budgétaires de l’Etat et exonérations compensées par affectation de TVA nette, ensemble des régimes
 
@@ -1585,7 +1555,6 @@ Pour les travailleurs indépendants et les exploitants agricoles, le pacte de re
 Ainsi, le montant total des allégements généraux (y compris application du taux réduit de cotisation d’allocations familiales) progresserait de 11,5% en 2016, et de 2,9% en 2017, pour atteindre respectivement 29,3 Md€ puis 30,2 Md€.
 
 <!-- p. 43 -->
-<!-- entete-page: 1 • Les recettes -->
 
 ###### Tableau 1 ● Evolution des montants des allégements généraux et des exonérations ciblées
 
@@ -1662,7 +1631,6 @@ Ciblées sur certains publics - non compensé
 Source : DSS/SDEPF/6C sur données fournies par l’ACOSS, les régimes de sécurité sociale et la DARES
 
 <!-- p. 44 -->
-<!-- entete-page: 1 • Les recettes -->
 
 ##### Les exonérations ciblées augmenteraient en 2016, mais seraient en repli en 2017
 
@@ -1681,7 +1649,6 @@ Enfin, compte tenu de la fermeture progressive, depuis 2014, du dispositif appli
 [^1]: 1 Les modalités d’application de l’ensemble des mesures d’exonérations présentées ici sont détaillées dans l’annexe 5 au PLFSS.
 
 <!-- p. 45 -->
-<!-- entete-page: 1 • Les recettes -->
 
 ###### Tableau 3 ● Montant des principales mesures d’exonérations ciblées entre 2014 et 2017
 
@@ -1739,7 +1706,6 @@ La part de la CNAF dans les recettes de CSG est restée stable en 2015 (11% envi
 [^1]: 1 La réduction de la part de CSG attribuée à la branche maladie a pesé directement sur la CNAM en 2014 puisque le montant attribué aux autres régimes maladie était prédéterminé par l’évolution de la valeur de point de la CSG activité en N-2 (cf. encadré 2 de la fiche 1.5 du rapport de septembre 2015). En 2015, l’effet inverse s’est produit : l’évolution du montant de CSG attribuée aux autres régimes a été inférieure au rendement total de la CSG, jouant ainsi favorablement sur le rendement de la CNAM.
 
 <!-- p. 47 -->
-<!-- entete-page: 1 • Les recettes -->
 
 ###### Tableau 1 ● Rendement de la CSG par attributaire*
 
@@ -1864,7 +1830,6 @@ En 2015, l’évolution globale des exonérations et des allégements n’a eu q
 En 2016, le léger recul des exonérations globales contribuerait significativement (0,4 point) à la croissance des cotisations. Les allégements généraux sur les bas salaires progresseraient à un rythme inférieur à celui de la masse salariale et joueraient positivement sur la croissance des cotisations. 1 Le reste de ses recettes provient du secteur public, des travailleurs indépendants, des particuliers employeurs, des grandes entreprises nationales, des salariés agricoles. Les prélèvements sur les revenus d’activité relatifs à ces autres assiettes sont présentés dans la fiche 1.6 du rapport.
 
 <!-- p. 49 -->
-<!-- entete-page: 1 • Les recettes -->
 
 ###### Tableau 1 ● Prélèvements sur l’ensemble des revenus d’activité et sur les salaires du secteur privé
 
@@ -2000,7 +1965,6 @@ Champ : secteur privé hors EPM et GEN
 Source : DSS/SDEPF/6A
 
 <!-- p. 50 -->
-<!-- entete-page: 1 • Les recettes -->
 
 La progression du SMIC, plus faible de près d’un point à celle du salaire moyen, explique la faible croissance des allégements généraux. Les autres dispositifs d’exonération affectent peu la dynamique des cotisations.
 
@@ -2027,7 +1991,6 @@ Le plafond de la sécurité sociale a été revalorisé de 1,5% (cf. encadré 1)
 Le transfert des taux de cotisations entre la branche AT-MP et la branche maladie contribuerait légèrement négativement à la croissance des cotisations en 2016. En effet, en contrepartie de la baisse de 0,05 point du taux AT-MP, le taux maladie n’a été augmenté que de 0,04 point, l’écart restant n’étant pas affecté au régime général. L’amélioration de la lutte contre la fraude et le travail dissimulé ainsi que l’intégration des cotisations des affiliés de la caisse de sécurité sociale de Mayotte dans le champ des cotisations du secteur privé du régime général contribueraient positivement à la croissance des cotisations pour 0,2 point.
 
 <!-- p. 51 -->
-<!-- entete-page: 1 • Les recettes -->
 
 ###### Tableau 5 ● Impact estimé des modifications des taux de cotisation prévues par les LFSS et LFRSS pour 2013 et 2014 sur le champ du secteur privé
 
@@ -2084,7 +2047,6 @@ La catégorie « non-salariés » est constituée des travailleurs indépendants
 La catégorie « autres actifs » est constituée principalement des salariés agricoles (qui représentent respectivement plus de 80% de ces autres actifs pour les masses de CSG et de cotisations). En 2015, l’évolution de la masse des salaires agricoles a fortement ralenti conduisant à une nette baisse des cotisations (-12,2%) et de la CSG (-6,2%). Les produits de cotisations devraient reculer en 2016 en raison de la poursuite de la baisse du taux de cotisation famille (-1,4%). Le rendement de CSG devrait fortement augmenter en 2016 et diminuer en 2017, pour les mêmes raisons qu’évoquées ci-dessus (+19,7% et -15,1%, cf. fiche 1.4). 1 Les produits de cotisations du secteur public qui bénéficient au régime général sont les cotisations versées aux quatre branches par les agents non titulaires des trois fonctions publiques et les cotisations maladie et famille des agents titulaires. La CSG est, quant à elle, assise sur l’ensemble des agents de la fonction publique, quel que soit l’attributaire de CSG.
 
 <!-- p. 53 -->
-<!-- entete-page: 1 • Les recettes -->
 
 ###### Tableau 1 ● Evolution des prélèvements sur les revenus d’activité par catégorie de cotisants
 
@@ -2223,7 +2185,6 @@ La taxe spéciale sur les contrats d’assurance maladie fusionne l’ancienne T
 [^1]: 1 Ce préciput n’est plus affecté préalablement à la CNAF, et réintègre l’assiette des prélèvements sur les revenus de placement. Il est désormais réparti entre les différents prélèvements, et se retrouve in fine dans le rendement de chacun des prélèvements sur les revenus du capital (principalement en CSG, cf. fiche 1.8).
 
 <!-- p. 55 -->
-<!-- entete-page: 1 • Les recettes -->
 
 ###### Tableau 1 ● Rendement total des principales contributions sociales (hors CSG), impôts et taxes dont bénéficient les organismes de sécurité sociale
 
@@ -2269,7 +2230,6 @@ La taxe spéciale sur les contrats d’assurance maladie fusionne l’ancienne T
 Source : DSS/SDEPF/6A
 
 <!-- p. 56 -->
-<!-- entete-page: 1 • Les recettes -->
 
 La TVA nette joue le rôle d’une variable d’ajustement dans les transferts entre l’Etat et la sécurité sociale. Au-delà de la fraction qui avait été transférée par l’Etat au titre de la compensation des allégements de cotisation sur les bas salaires, les recettes de TVA nette attribuées en 2014 à la CNAM avaient augmenté de 32% pour atteindre 11,8 Md€. Cette progression avait pour objectif de compenser la perte de recettes induite par la baisse du taux de cotisation famille et de réattribuer le rendement supplémentaire de l’impôt sur le revenu découlant de la baisse du plafond du quotient familial ainsi que de la fiscalisation des contributions des employeurs aux contrats d’assurance santé complémentaire. La fraction qui revient à la CNAM a par ailleurs été modifiée en 2015 et 2016 pour ajuster la compensation à la sécurité sociale des pertes occasionnées par la mise en œuvre des phases successives du pacte de responsabilité. L’ajustement via la TVA a toutefois été limité, la compensation des pertes ayant transité essentiellement par un transfert des dépenses d’aide au logement au budget de l’Etat.
 
@@ -2296,7 +2256,6 @@ En 2016, le rendement des contributions sociales diminuerait, notamment du fait 
 Le produit des recettes fiscales diminuerait de 1% en 2016. Cette baisse s’explique principalement par la diminution du rendement de la taxe spéciale sur les conventions d’assurance automobile (TSCA automobile, cf. supra), et par le deuxième abattement sur la CSSS décidé en LFSS pour 2016, minorant d’environ 1 Md€ le produit de cette taxe.
 
 <!-- p. 57 -->
-<!-- entete-page: 1 • Les recettes -->
 
 ###### Tableau 3 ● Contributions sociales (hors CSG), impôts et taxes par affectataire du régime général et du FSV
 
@@ -2363,7 +2322,6 @@ Le produit des recettes fiscales diminuerait de 1% en 2016. Cette baisse s’exp
 ##### 1.7 • Les autres contributions, impôts et taxes
 
 <!-- p. 58 -->
-<!-- entete-page: 1 • Les recettes -->
 
 Le rendement attendu en 2017 augmenterait de 1,4%. Le produit de la TVA, de la taxe sur les salaires, de la CSSS et des taxes tabac serait relativement dynamique en raison d’une amélioration de la conjoncture. La légère contraction du rendement des taxes médicaments d’une part, et des droits sur les alcools d’autre part, viendrait toutefois tempérer la progression du produit des recettes fiscales.
 
@@ -2394,7 +2352,6 @@ L’année 2016 voit s’éteindre définitivement le préciput en faveur de la 
 Enfin, le FSV verrait ses recettes fiscales et contributions fortement augmenter en 2016 (+25,3%). Le fonds récupère en effet l’intégralité du prélèvement de solidarité sur le capital et une fraction du prélèvement social sur le capital (+3,35 points) pour un total de 6,7 Md€. Il perd en revanche l’intégralité de ses parts de forfait social, de CSSS et 26 points de sa part de taxe sur les salaires pour une perte totale de 5,2 Md€, et n’est plus désormais affectataire de la CSG sur les revenus d’activité et de remplacement.
 
 <!-- p. 59 -->
-<!-- entete-page: 1 • Les recettes -->
 
 Encadré 1 ● Les taxes sur le tabac Les paramètres de la fiscalité et les prix n'ont pas évolué depuis le 1er janvier 2014. En 2015, pour la première fois depuis 2010, a été constatée une augmentation simultanée des volumes des cigarettes et de tabac à rouler mis à la consommation, respectivement de +1% et de +5,9%. Les droits de consommation sur le tabac en résultant se sont établis à 11,42 Md€ en 2015, en augmentation de 1,6% (dont 0,5 point imputable à une erreur de rattachement comptable). Pour 2016 et 2017, en l'absence d'augmentation de la fiscalité applicable, et compte tenu de l'évolution constatée en début d'année, il est fait l'hypothèse de la poursuite de cette hausse tendancielle. Néanmoins, le contrecoup de l'erreur comptable aboutit à une prévision de rendement pour 2016 de 11,40 Md€ (en évolution de -0,2% par rapport à 2015) et de 11,58 Md€ pour 2017 (+1,6%). Tableau 4 ● Clés de répartition des droits tabacs et évolution des volumes mis à la consommation
 
@@ -2438,7 +2395,6 @@ Inversement, l’évolution spontanée de l’assiette des revenus de placement 
 L’effet négatif des mesures nouvelles (cf. encadré 2) proviendrait essentiellement de la poursuite du contrecoup de l’assujettissement au fil de l’eau depuis 2011 des produits acquis sur les compartiments en euros des contrats d’assurance-vie (-0,2 Md€, cf. encadré 2) et des remboursements opérés dans le cadre des contentieux consécutifs à l’arrêt de la Cour de justice de l’Union européenne de février 2015 (arrêt « de Ruyter »). Suite à cet arrêt, les prélèvements acquittés par des personnes affiliées à un régime de sécurité sociale de l’Union européenne (ou de l’Espace économique européen) au titre des impositions non prescrites peuvent être demandées en remboursement.
 
 <!-- p. 61 -->
-<!-- entete-page: 1 • Les recettes -->
 
 Encadré 1 ● Les prélèvements sociaux assis sur les revenus du capital Les prélèvements sociaux sur les revenus du capital, recouvrés par les services fiscaux et reversés à l’ACOSS (pour le régime général et les autres attributaires – FSV, CNSA, CADES), sont de deux types. Les prélèvements sociaux sur « revenus de placement » font l’objet d’un précompte par les établissements payeurs ou les notaires. L’assiette est principalement composée des produits de placement entrant dans le champ du prélèvement forfaitaire (libératoire ou obligatoire depuis le 1er janvier 2013 pour les intérêts et dividendes) à l’impôt sur le revenu (intérêts des comptes sur livrets, revenus obligataires, dividendes…), des plus-values immobilières, des intérêts et primes d’épargne des comptes et plan d’épargne logement, des produits d’assurance-vie, des produits des plans d’épargne populaire et des plans d’épargne en actions. Les prélèvements sociaux sur « revenus du patrimoine » sont calculés à partir des éléments de la déclaration de revenus et sont acquittés de manière similaire et, depuis 2013, concomitamment à l’impôt sur le revenu. Compte tenu de ce processus de recouvrement, les différentes contributions sont prélevées avec un décalage d’un an par rapport à la réalisation des revenus taxés. L’assiette de ces prélèvements est principalement composée des revenus fonciers et des plus-values sur valeurs mobilières.
 
@@ -2489,7 +2445,6 @@ Encadré 1 ● Les prélèvements sociaux assis sur les revenus du capital Les p
 Note 1 : Les données relatives aux prélèvements sur les produits du patrimoine sont bruts des frais d'assiette et de recouvrement (FAR) et des frais de dégrèvements et de non valeur (FDNV) prélevés au profit de l’Etat. Les FAR, au taux de 0,5%, couvrent les frais engagés par les services de l’Etat pour liquider, mettre en recouvrement et contrôler le montant des prélèvements sociaux dus. Les FDNV, au taux de 3,6%, sont la contrepartie de la garantie par l’Etat de l’affectation du montant total des émissions et correspond donc au risque de non recouvrement assumé par l’Etat. Les données relatives aux prélèvements sur les produits de placement sont brutes de FAR, les risques de non recouvrement et de non valeur étant assumés par les affectataires. Note 2 : Jusqu'en septembre 2013, les données présentées dans les rapports de la CCSS n'étaient pas homogènes selon les affectataires et selon les années. Certains organismes inscrivaient dans leurs comptes des produits bruts de FAR mais nets des FNDV, et d'autres des produits nets de FAR et de FDNV. Afin de répondre à une demande de la Cour des comptes visant à déconsolider les produits et les frais mis à la charge des affectataires, ceux-ci sont désormais présentés bruts de FAR et de FDNV. Par souci de cohérence, les données de l’exercice 2012 sont également présentées brutes de FAR et de FDNV (qui ont été recalculés a posteriori).
 
 <!-- p. 62 -->
-<!-- entete-page: 1 • Les recettes -->
 
 ##### En 2017, une évolution des prélèvements sociaux de nouveau positive
 
@@ -2510,7 +2465,6 @@ Encadré 2 ● Principales modifications législatives et réglementaires affect
 ##### 1.8 • Les prélèvements sur les revenus du capital
 
 <!-- p. 63 -->
-<!-- entete-page: 1 • Les recettes -->
 
 <!-- tableau id=p063-t081 pages=63 -->
 - **Titre** : Tableau 2 ● Estimation de l’évolution à législation constante et de l’évolution due aux mesures nouvelles relatives aux prélèvements sociaux sur le capital
@@ -2595,7 +2549,6 @@ Sur l’ensemble de la période 2014-2017, deux facteurs tirent à la baisse la 
 Ainsi, le ralentissement des prestations en 2015 (+1,7% après +1,9% en 2014) provient de la plus faible revalorisation des pensions de retraite (+0,03% après +0,33%), les effets liés à l’évolution des effectifs ou à la pension moyenne demeurant relativement stables.
 
 <!-- p. 67 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 Encadré ● Précisions méthodologiques et présentation du chapitre Certains choix de présentation ont été faits pour cette fiche et l’ensemble du rapport. Les charges et produits sont présentés en net. Ils sont obtenus à partir des charges et des produits comptabilisés par les caisses après neutralisation symétrique de certaines écritures (transferts entre la CNSA et la CNAM portant sur l’ONDAM médico-social, reprises de provisions sur prestations et autres charges techniques, dotations aux provisions sur actifs circulants ; pour plus de précisions sur ces retraitements se référer à l’annexe 4 du PLFSS 2016). Ces neutralisations, sans impact sur les soldes, visent à approcher une évolution économique des charges et des produits. Les charges et produits sont en outre consolidés des transferts entre régimes (AVPF, congés paternité, prise en charge des cotisations des PAM et des gardes d’enfants dans le cadre de la PAJE, prise en charge des majorations de pensions pour trois enfants et sous-déclaration AT-MP) et des transferts entre le FSV et les régimes vieillesse de base. Pour plus de détail sur le passage des comptes bruts aux comptes nets, se référer à l’annexe 4 du PLFSS 2017. Par ailleurs, la décomposition des charges présentées dans cette fiche s’avère différente de la présentation des transferts faite dans la fiche 5.2. Dans la présente fiche, la dotation au FNAL qui finance les aides au logement pour les logements conventionnés versées aux ménages avec enfants est regroupée avec les prestations. Cette dotation est également présentée dans les transferts dans d’autres fiches du rapport afin d’avoir une vision d’ensemble des flux financiers entre le régime général et les autres organismes de sécurité sociale. De la même manière, les prises en charge de cotisations et de CSG par la CNAF au titre du complément mode de garde versés au régime général et à d’autres organismes de sécurité sociale figurent dans cette fiche comme prestations de la CNAF et non en tant que transferts. Il convient de noter que désormais les dépenses du fonds d’intervention régional (FIR) de la branche maladie sont présentées comme un transfert à un fonds et non comme des prestations d’assurance maladie. Il en est de même dans la fiche d’analyse des prestations (fiche 2.4) et du compte (fiche 4.2) de la branche maladie. Enfin, la prime exceptionnelle de 40 € versée aux retraités modestes en 2014, prise en charge par le FSV, est traitée comme une dépense de prestation. La présente fiche décrit globalement les dépenses des régimes de base et du FSV, leur décomposition par branche et par poste et leur évolution. Pour plus de précision sur les déterminants spécifiques à un poste de dépense, il convient de se référer aux autres fiches du chapitre 2 mais également du chapitre 3. Ainsi, les dépenses de la branche maladie et de la branche AT-MP sont décrites au travers de plusieurs fiches. La fiche 2.2  apporte une analyse de l’évolution économique des dépenses de l’ensemble des régimes intégrés au champ de l’ONDAM. La fiche 2.4 permet de rapprocher la vision économique de l’ONDAM de la vision comptable des prestations en ce qui concerne le régime général. La fiche 2.3 présente les principaux déterminants de l’évolution des dépenses de soins de ville et la fiche 2.5 porte sur les dépenses n’entrant pas dans le champ de l’ONDAM. Par ailleurs, certaines fiches du chapitre 3 apportent une analyse complémentaire et spécifique des dépenses. Ainsi dans cette édition, l’analyse des soins de ville est enrichie par une analyse de l’'activité de soins de suite et de réadaptation (fiche 3.4) ainsi que par une étude sur le bilan 2015 du médicament (fiche 3.3). L’analyse de la dépense de l’ONDAM est complétée par la fiche 3.4 qui apporte un éclairage sur les prescriptions hospitalières exécutées en ville. Enfin, la fiche 3.2 est une comparaison européenne des traitements contre l’hépatite C. Les dépenses de la branche vieillesse sont abordées notamment dans la fiche 2.6 qui présente les prestations de retraite de l’ensemble des régimes  de base et les déterminants de leur évolution. Dans cette édition, une fiche éclairage porte en outre sur les bénéficiaires du minimum contributif (cf. fiche 3.6). Les dépenses de la branche famille sont étudiées dans la fiche 2.7 qui présente leur évolution que ce soit pour les prestations familiales d’entretien ou les aides à la garde d’enfants. La fiche 3.6 est un éclairage spécifique sur les bénéficiaires du plan pauvreté.
 
@@ -2616,7 +2569,6 @@ Encadré ● Précisions méthodologiques et présentation du chapitre Certains 
 (*) Le FNAL est intégré aux prestations légales et déduit des transferts, cf. encadré. (*) La prime exceptionnelle de 40 € versée en 2014 aux retraités modestes (cf. fiche 4.6) a été intégrée à la ligne « autres prestations nettes » Source: DSS/SD EPF/6A.
 
 <!-- p. 68 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 En 2016 et 2017, les prestations progresseraient à un rythme similaire à 2015 (respectivement +1,7% et +1,6%). La revalorisation des pensions serait légèrement plus élevée (respectivement +0,08% et +0,15%), ainsi que l’augmentation du niveau moyen des pensions en raison d’un effet « noria » plus élevé. Toutefois, les évolutions d’effectifs contribueraient au ralentissement des prestations, notamment en 2017 avec un effet plus marqué du recul de l’âge légal et du taux plein (cf. fiche 2.6).
 
@@ -2651,7 +2603,6 @@ Les transferts diminueraient en 2016 (-2,1%) suite à l’intégration comptable
 Après avoir diminué en 2015 (-1,9%), les charges de gestion courante augmenteraient légèrement en 2016 (+0,7%) et diminueraient à nouveau en 2017 (-1%).
 
 <!-- p. 69 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 ###### Graphique 1 ● Répartition des dépenses en 2015
 
@@ -2788,7 +2739,6 @@ Enfin, les dotations hospitalières sont également minorées de 35 M€, dont 5
 [^1]: 1 Clause de sauvegarde créée dans la LFSS 2015.
 
 <!-- p. 71 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 <!-- tableau id=p071-t054 pages=71 -->
 - **Titre** : Tableau 1 ● Réalisations dans le champ de l’ONDAM en 2015
@@ -2815,7 +2765,6 @@ Encadré 1 ● Quelques précisions sur la révision des réalisations de l’ON
 ##### 2.2 • L’ONDAM en 2015, 2016 et 2017
 
 <!-- p. 72 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 ###### L’ONDAM médico-social et les dépenses relatives au fonds d’intervention régional ont été inférieurs à l’objectif
 
@@ -2846,7 +2795,6 @@ Outre un effet base d’environ 140 M€, conséquence d’une partie de la sur-
 Ainsi, les dépenses de médicaments remboursés, nettes de l’ensemble des remises pharmaceutiques, contribueraient à minorer la sur-exécution de 120 M€, la forte dynamique en volume des médicaments de ville et, plus particulièrement, de la rétrocession étant plus que compensée par un rendement de remises pharmaceutiques supérieur à ce qui avait été prévu en LFSS 2016.
 
 <!-- p. 73 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 <!-- tableau id=p073-t067 pages=73 -->
 - **Titre** : Tableau 2 ● Réalisations prévisionnelles dans le champ de l’ONDAM en 2016
@@ -2939,7 +2887,6 @@ Coefficient prudentiel
 La croissance des médicaments est principalement portée par les dépenses de rétrocession hospitalière. De nouvelles molécules admises au remboursement connaissent une montée en charge rapide : c’est notamment le cas pour Imbruvica® et Lumacaftor®. Par ailleurs, la dynamique des prestations en officine de ville est supérieure à ce qui avait été anticipé.
 
 <!-- p. 74 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 En contrepartie de ces dépenses de médicaments supérieures à la prévision, le rendement des remises pharmaceutiques devrait également être supérieur aux prévisions. En effet, lorsque le prix des nouvelles molécules actuellement en autorisation temporaire d’utilisation (ATU) aura été fixé, les entreprises productrices seront tenues de reverser la différence entre le prix actuel et le prix négocié dans le cadre des remises ATU/post-ATU, ces remises venant en minoration des dépenses de soins de ville.
 
@@ -2974,7 +2921,6 @@ A l’inverse, les dépenses dites « non régulées » devraient être inférie
 Les risques sur l’ONDAM hospitalier s’élèvent donc à 500 M€ mais ce dépassement serait gagé par des réserves prudentielles et  le cas échéant des mesures complémentaires.
 
 <!-- p. 75 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 ###### Une annulation de 170 M€ de crédits de l’ONDAM médico-social, une sous-exécution des dépenses relatives au fonds d’intervention régional et des « autres prises en charge »
 
@@ -3023,7 +2969,6 @@ La croissance des remboursements de dispositifs médicaux resterait très souten
 Les indemnités journalières ont connu en 2014 et 2015 une croissance particulièrement marquée (+4,4% puis 3,6%) après deux années de baisse (-0,6% en 2012 et -1,0% en 2013). En 2016, les indemnités journalières devraient connaître une croissance similaire à 2015, soit 3,6 %, contribuant pour environ 18,1% à la croissance des prestations de soins de ville. Cette croissance serait portée par les arrêts inférieurs à trois mois, qui augmentent de 6,7% à fin mai 2016. Les arrêts longs et les arrêts pour accidents du travail restent néanmoins très dynamiques à fin mai 2016 (respectivement +4,1% et +4,2%).
 
 <!-- p. 77 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 <!-- tableau id=p077-t068 pages=77 -->
 - **Titre** : Tableau 1 ● Évolution des prestations de soins de ville
@@ -3078,7 +3023,6 @@ Source : CNAM
 [^1]: 1 050 000
 
 <!-- p. 78 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 ##### Une croissance dynamique des honoraires médicaux et de la biologie médicale
 
@@ -3117,7 +3061,6 @@ Enfin, bien que représentant des dépenses moins importantes, les remboursement
 Après avoir connu une croissance de 3,7% en 2014 et 3,9% en 2015, les transports sanitaires devraient croître de 3,2%. Ce ralentissement par rapport à 2015 est principalement lié à la quasi-absence de revalorisation tarifaire des taxis sanitaires en 2016. En effet, l’augmentation des tarifs a été de 1,0% en 2015 et nulle en 2016. A l’inverse, les volumes notamment de taxis sanitaires devraient connaître une croissance supérieure à ce qui a été observé ces dernières années.
 
 <!-- p. 79 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 ###### Graphique 2 ● Dépenses remboursées d’actes paramédicaux
 
@@ -3322,7 +3265,6 @@ Par ailleurs, les charges comptables 2015 ont été minorées d’environ 80 M�
 [^1]: 1 En miroir, les montants au titre des remises conventionnelles, sont également retraités dans l’approche économique, les produits à recevoir d’un exercice étant actualisés au vu des produits recouvrés l’année suivante.
 
 <!-- p. 81 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 Enfin, les recettes des remises conventionnelles enregistrées en comptabilité en 2015 sont supérieures de plus de 0,2 Md€ aux montants comptabilisés dans l’ONDAM. En effet, les recettes comptables ont été majorées par l’inscription dans le compte 2015 d’environ 160 M€ de remises conventionnelles au titre de l’année 2014 et d’une surestimation de produits à recevoir au titre des remises conventionnelles de 2015 de 50 M€. A l’inverse, les recettes comptables 2015 ont été minorées par l’inscription dans les comptes 2015 d’une dotation aux provisions constituée au titre des crédits de remises octroyés pour l’année 2015 nets des crédits utilisés par les entreprises du secteur pharmaceutique au cours de cette même année pour un montant d’environ 30 M€1. En 2016, les recettes comptables seraient en revanche minorées de 50 M€ par rapport aux recettes de l’approche économique, du fait de la surestimation des produits à recevoir en 2016 au titre de 2015 dans les comptes 2015.
 
@@ -3404,7 +3346,6 @@ En 2015, les indemnités journalières de maternité et les indemnités de pater
 En 2015, les dépenses à la charge de la branche AT-MP relatives aux fonds amiante ont diminué de près de 0,1 Md€, sous les effets combinés de la diminution de la dotation au fonds d’indemnisation des victimes de l’amiante (FIVA) et de la baisse des allocations de cessation anticipée d’activité des travailleurs de l’amiante (ACAATA). En 2016, ces charges continueraient de diminuer, la baisse des dépenses de préretraite étant supérieure à la hausse de la dotation au FIVA (+50 M€). Cette baisse se poursuivrait en 2017. 1 Les pensions d’invalidité sont revalorisées chaque année au 1er avril en fonction de l’inflation prévisionnelle pour l’année N et d’un correctif corrigeant l’erreur de prévision d’inflation N-1 utilisée pour la revalorisation en N-1. Les pensions d’invalidité ont été revalorisées de +0,6% au 1er avril 2014. En 2015, les pensions d’invalidité n’ont pas été revalorisées au 1er avril du fait d’une inflation prévisionnelle nulle pour l’année 2015. En 2015, la revalorisation en moyenne annuelle est donc de +0,15%. 2 Source : INSEE, nombre de naissances vivantes. Champ : France entière.
 
 <!-- p. 83 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 ###### Tableau 1 ● Décomposition des prestations hors ONDAM
 
@@ -3501,7 +3442,6 @@ En 2015, les dépenses à la charge de la branche AT-MP relatives aux fonds amia
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 ###### Une décroissance continue du nombre d’allocataires de l’ACAATA
 
@@ -3526,7 +3466,6 @@ Le résultat annuel du FIVA s’établirait ainsi à +29 M€ en 2016 puis à -1
 [^1]: 1 Les revalorisations prévues des allocations ACAATA sont alignées sur les règles de revalorisation prévues pour les pensions de retraite. 2 Le fonds de roulement d’une année donnée correspond ici au résultat de l’exercice majoré des provisions et auquel on soustrait les reprises sur provisions et les investissements.
 
 <!-- p. 85 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 Encadré 1 ● Le fonds d'indemnisation des victimes de l'amiante (FIVA) Le fonds d’indemnisation des victimes de l’amiante (FIVA) a été mis en place par la LFSS 2001 et le décret d'application du 23 octobre 2001 pour prendre en charge l'indemnisation (en réparation intégrale de leurs préjudices) des personnes atteintes de maladies liées à l’amiante (contractées ou non dans un cadre professionnel). Le fonds prend en charge les maladies d'origine professionnelle occasionnées par l'amiante reconnues par la sécurité sociale, les maladies spécifiques figurant dans l'arrêté du 5 mai 2002 (pour lesquelles le constat vaut justification de l'exposition à l'amiante) et enfin toute maladie pour laquelle le lien avec une exposition à l'amiante est reconnu par le FIVA après examen par la commission d'examen des circonstances de l'exposition à l'amiante. Les personnes atteintes de maladies professionnelles ou de maladies spécifiques peuvent demander à recevoir du fonds des provisions (entendues comme des acomptes avant la fixation de l’indemnisation). Le fonds est un établissement public qui a commencé à opérer à partir du 1er juillet 2002. Il instruit les dossiers et verse les indemnisations selon un barème qui se décompose en deux parties : l’indemnisation des préjudices patrimoniaux (préjudice économique) (et l’indemnisation des préjudices extrapatrimoniaux. Par décision du conseil d’administration du FIVA le 22 avril 2008, la partie extrapatrimoniale du barème du fonds a été revalorisée de 8,7% pour les dossiers parvenant au FIVA après le 1er juin 2008.
 
@@ -3586,7 +3525,6 @@ La contribution des effectifs de retraités à la progression des droits propres
 Cette progression du nombre de nouveaux mois en paiement a été cependant contrebalancée par une hausse importante des flux de décès (+33 000 au régime général en 2015), avec un pic en début d’année suite à une forte épidémie grippale.
 
 <!-- p. 87 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 ###### Tableau 1 ● Prestations légales de la branche vieillesse des régimes de base
 
@@ -3690,7 +3628,6 @@ Effectifs CNAV en millions
 Source : DSS/SDEPF/6A - CNAV
 
 <!-- p. 88 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 Si le recul par palier de l’âge légal freine l’évolution des droits propres, les assouplissements successifs de départs en retraite anticipée l’accélèrent. La masse des pensions pour retraite anticipée pour carrières longues continue d’augmenter, plus d’un quart des flux de départs à la CNAV étant concernés par ce dispositif. Les dépenses au titre de la retraite anticipée ont atteint 2,4 Md€ en 2015 (après 2 Md€ en 2014) et ont contribué pour 0,5 point à la progression des droits propres du régime général (soit à un niveau identique à 2014, cf. tableau 6). Les quatre cinquièmes de cette dépense seraient liés aux différentes réformes récentes (cf. encadré 3 et graphique 3).
 
@@ -3722,7 +3659,6 @@ Encadré 1 ● La revalorisation des pensions La date de revalorisation a été 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 Encadré 2 ● Des flux de départ heurtés, conséquence du relèvement de l’âge par génération Avant 2011, les flux de départ en retraite à l’âge légal ou plus correspondait à 12/12e d’une génération par année civile. Suite au relèvement progressif et par palier de l’âge légal de départ en retraite, les flux des départs en retraite d’une année donnée, sur la période de montée en charge de la réforme, sont ainsi inférieurs à 12/12e d’une génération et connaissent des évolutions non linéaires d’une année sur l’autre par rapport à une situation hors réforme (cf. graphique 2). En effet, bien que le relèvement de l’âge légal soit linéaire pour chaque génération, l’effet sur les masses de pensions annuelles ne l’est pas. La montée en charge se traduit par des décalages de départ à l’âge légal d’une année sur l’autre (cf. tableau 4). Par exemple, l’âge légal de départ à la retraite pour la génération née en 1953 est de 61 ans et 2 mois (relèvement de 14 mois). Les personnes nées entre janvier et septembre 1953, correspondant à 9/12e de la génération, ont pu partir à la retraite entre avril et décembre 2014 (hors retraite anticipée et dispositifs dérogatoires). Les assurés nés entre octobre et décembre 1953, avec un âge légal de départ équivalent, pourront partir à la retraite entre janvier et mars 2015. Cependant, l’âge légal de départ pour la génération 1954 est de 61 ans et 7 mois, par conséquent, seules les personnes nées entre janvier et avril 1954 pourront liquider leurs droits à la retraite en 2015 (entre septembre et décembre), les individus nés après le mois d’avril devront reporter leur départ l’année suivante. Ainsi, en 2015, seulement 7/12e d’une génération glissante pourrait partir en retraite, entraînant un ralentissement des flux de départs. Les évolutions différenciées sur les flux ne reflètent pas nécessairement les évolutions d’effectifs de retraités en moyenne annuelle compte tenu du profil infra-annuel des liquidations à l’âge légal. Le nombre de nouveaux mois en paiement à l’âge légal est ainsi plus élevé en 2015 (106) par rapport à 2014 (90) alors même que le nombre de mois de départ à l’âge légal est plus faible (respectivement 7 et 9). Le creux des départs à l’âge légal entre novembre 2013 et mars 2014 affecte fortement à la baisse le nombre de nouveaux mois en paiement pour l’année 2014, tandis que la possibilité de partir à l’âge légal entre avril 2014 et mars 2015 conduit à majorer le nombre total de nouveaux mois en paiement sur l’année 2015. Tableau 4 ● Mois de départ à l’âge légal par génération
 
@@ -3795,7 +3731,6 @@ paiement
 ##### 2.6 • Les prestations de retraite
 
 <!-- p. 90 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 ##### Des dépenses de prestations en progression de 1,7% en 2016 comme en 2015, mais en ralentissement en 2017
 
@@ -3822,7 +3757,6 @@ L’augmentation du montant de la pension moyenne résulte à la fois de la reva
 [^1]: 1 Afin de capter uniquement l’impact lié au renouvellement des générations sans intégrer l’effet lié aux revalorisations, les pensions moyennes sont exprimées en euros constants 2014 pour leur montant annuel.
 
 <!-- p. 91 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 Encadré 3 ● Les évolutions récentes du dispositif de retraite anticipée pour carrière longue La réforme de 2010 élargit le périmètre du dispositif de retraite anticipée : parallèlement au relèvement de l’âge légal de départ, les bornes d’âge pour bénéficier d’une retraite anticipée sont translatées de 56-59 ans à 58-60 ans et lissées. En outre, les conditions de départ avant l’âge légal ont été assouplies en permettant un départ aux assurés ayant débuté leur activité à 18 ans (contre 17 auparavant). Le décret du 2 juillet 2012 assouplit doublement les conditions d’accès à la retraite anticipée à partir du 1er novembre 2012. D’une part, l’âge de début d’activité est relevé à 20 ans sous réserve de remplir les conditions de durée d’activité cotisée1 : les assurés qui justifient d’une carrière complète cotisée peuvent donc partir à 60 ans, sans devoir justifier d’une durée d’assurance supérieure à celle requise pour leur génération (le nouveau dispositif annule la condition de durée d’assurance validée majorée de huit trimestres pour un départ à 60 ans). D’autre part, le décret élargit le champ des trimestres retenus dans la durée cotisée (cf. tableau 5). La loi du 20 janvier 2014 entraîne un nouvel élargissement du champ des trimestres pouvant être pris en compte dans la période cotisée. En plus des trimestres spécifiés dans le tableau 5, les trimestres de majoration de durée d’assurance attribués au titre du compte personnel de prévention de la pénibilité seront réputés cotisés (dans la limite de 8 trimestres pour ces derniers). Par ailleurs, en allongeant la durée de cotisation requise pour bénéficier d’une retraite à taux plein à l’âge légal (un trimestre supplémentaire toutes les trois générations à partir de la génération 1958 et jusqu’à la génération 1973), la loi du 20 janvier 2014 conduit mécaniquement à modifier la condition de durée d’assurance cotisée du dispositif de retraite anticipée pour carrière longue. Tableau 5 ● Évolution des trimestres « réputés cotisés »
 
@@ -3937,7 +3871,6 @@ Note de lecture : le tendanciel représente la situation actuelle après prise e
 [^1]: 1 Se reporter à l’encadré de la CCSS de septembre 2015 pour obtenir le détail des conditions à remplir pour un départ anticipé à partir du 1er novembre 2012.
 
 <!-- p. 92 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 ##### Une forte disparité de l’évolution des prestations selon les régimes
 
@@ -3958,7 +3891,6 @@ Encadré 4 ● La liquidation unique des régimes alignés (LURA) Les régimes a
 [^1]: 1 Pour l’essentiel des régimes spéciaux, le relèvement de l’âge légal commencera à toucher les générations 1957 et suivantes et affectera ainsi les masses de pensions versées à partir de 2017.
 
 <!-- p. 93 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 ###### Tableau 7 ● Prestations légales nettes des régimes de base
 
@@ -4028,7 +3960,6 @@ La LFSS pour 2015 a mis en œuvre, à compter du 1er juillet 2015, la modulation
 L’effet en année pleine de la modulation des allocations familiales en fonction des ressources sera atteint en 2016, contribuant pour 3 points à la baisse de la dépense d’AF. Ces dernières constituant 40% de l’ensemble des prestations légales, cela pèserait pour 1,2 point à la baisse sur l’ensemble de la dépense. Toutefois, cet effet serait atténué par la poursuite de la montée en charge sur cinq ans (à compter d’avril 2014) des revalorisations du complément familial et de l’allocation de soutien familial (ASF) prévues par le plan de lutte contre la pauvreté et pour l’inclusion sociale (cf. fiche 3.7) : à terme, le montant du complément familial serait ainsi majoré de 50% pour les familles nombreuses dont les ressources sont inférieures au seuil de pauvreté et le montant de l’ASF en faveur des familles monoparentales serait revalorisé de 25%. En 2016, la mise en œuvre du plan contribue à hauteur de 0,5 point à la hausse des dépenses. Au total, l’ensemble des mesures portant sur les prestations d’entretien en faveur de la famille contribuerait ainsi pour 0,7 point à la baisse de la dépense globale en 2016 (cf. graphique 1b).
 
 <!-- p. 95 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 ###### Tableau 1 ● Dépenses de prestations financées par la CNAF
 
@@ -4117,7 +4048,6 @@ Source : DSS/SDEPF/6A – CNAF.
 Champ : tous régimes, France entière. Les dépenses de prestations de Mayotte sont intégrées à partir de 2016 (« effet champ »).
 
 <!-- p. 96 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 L’effet global des mesures d’aménagement de la prestation d’accueil du jeune enfant amorcées en 2014 ne pèserait presque pas sur la dépense en 2016, contribuant seulement pour 0,1 point. Entre autres mesures1, la LFSS pour 2015 avait décalé la date de versement de la prime à la naissance avant la fin du second mois suivant la naissance et non plus au septième mois de grossesse. Cette disposition a entraîné une économie ponctuelle en 2015, ce qui explique le rebond de la dépense en 2016. Au total, l’effet du rebond accroîtrait les dépenses consacrées à la PAJE pour 0,7 point en 2016, alors qu’inversement les autres mesures d’aménagement réduiraient leur progression à hauteur de 0,6 point.
 
@@ -4148,7 +4078,6 @@ La faible inflation sur la période récente conduit à limiter la revalorisatio
 [^1]: 1 Depuis la LFSS pour 2014, le montant de l’allocation de base (AB), des primes à la naissance et à l’adoption est figé jusqu’à ce qu’il soit rattrapé par le montant du complément familial. De plus, les modalités de plafonnement et de majoration de l’AB et du complément libre choix d’activité ont été modifiées. 2 L’effet de la natalité sur l’évolution des prestations est variable par prestation. L’effet de la natalité est ainsi plus important sur laPAJE, dont l’évolution de certaines aides est directement liée à la natalité récente, que sur les prestations d’entretien dont la dynamique dépend de la taille des cohortes d’enfant étalée sur plusieurs années. 3 La prestation partagée d’éducation de l’enfant (PREPAREE), issue de la loi sur l’égalité réelle entre les femmes et les hommes, se substitue au complément libre choix d’activité (CLCA) pour les enfants nés ou adoptés à compter du 1er janvier 2015. Cette réforme consiste à réserver une partie de la durée de la prestation au second parent. . Pour que la famille bénéficie de la durée de versement maximale de la prestation, il est nécessaire que chaque parent fasse valoir son droit successivement ou simultanément.
 
 <!-- p. 97 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 ###### Tableau 2 ● Contribution à l’évolution de la dépense, par prestation
 
@@ -4212,7 +4141,6 @@ Pour faire face à ces contraintes, le maintien d’un haut niveau de qualité d
 - la rénovation du maillage territorial, dans un contexte de fort développement des échanges dématérialisés, en mobilisant les partenariats pour assurer l’accessibilité de tous aux services ;
 
 <!-- p. 99 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 <!-- tableau id=p099-t054 pages=99 -->
 | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAMTS › 2014 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAMTS › 2015 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAMTS › 2016 (p) | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAMTS › évol. 15-16 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAF › 2014 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAF › 2015 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAF › 2016 (p) | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAF › évol. 15-16 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAVTS › 2014 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAVTS › 2015 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAVTS › 2016 (p) | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAVTS › évol. 15-16 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › ACOSS › 2014 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › ACOSS › 2015 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › ACOSS › 2016 (p) | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › ACOSS › évol. 15-16 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › REGIME GENERAL › 2014 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › REGIME GENERAL › 2015 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › REGIME GENERAL › 2016 (p) | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › REGIME GENERAL › évol. 15-16 |
@@ -4265,7 +4193,6 @@ Note de lecture : les chiffres de la branche maladie intègrent les effectifs du
 Source : DSS/caisses
 
 <!-- p. 100 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 - la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les URSSAF ;
 
@@ -4292,7 +4219,6 @@ Après un ralentissement en 2014 lié au renouvellement de trois COG, qui s’es
 ##### 2.8 • La gestion administrative
 
 <!-- p. 101 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 ###### Graphique 1 ● Evolution 2007-2016 des dépenses de gestion du régime général (base 100 en 2007), hors investissements
 
@@ -4337,7 +4263,6 @@ L’action sanitaire et sociale du régime général représenterait 6 Md€ en 
 Au sein de ces 6 Md€, il faut distinguer les dépenses d’investissement, qui financent pour l’essentiel les plans de construction de crèches, l’aide aux logements-foyers et les unions de gestion des établissements des caisses d’assurance maladie (UGECAM). Elles ont mobilisé environ 251 M€ en 2015 et devraient s’élever à 267 M€ en 2016. Cet accroissement correspond, d’une part, à la progression des dépenses au titre du plan crèches de la CNAF et, d’autre part, à la poursuite d’un rattrapage en 2015 des investissements non engagés en 2014 par la CNAM et la CNAV dans le champ de l’action sociale, compte tenu de la signature tardive de la COG.
 
 <!-- p. 103 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 ###### Tableau 1 ● Dépenses prévisionnelles d’action sociale, de prévention et d’investissement pour 2016
 
@@ -4384,7 +4309,6 @@ Source : DSS/SD4/4A à partir de données CNAM, CNAV et CNAF
 Note de lecture : En 2016, la CNSA s’est substituée à la CNAV pour recevoir les produits de la CSG conformément à l’article L245-16 CSS. Afin de garantir une neutralité financière, la contribution versée à la CNSA par la CNAV a été supprimée (article L14-10-4 modifié du CASF) et le FNASSPA n’intègre donc plus cette contribution entraînant un écart de périmètre avec l’année 2015 de 44,6M€. En 2013, une partie des dépenses budgétaires du FNASS de la CNAV sont neutralisées, entraînant un écart de périmètre avec l’année 2012 de 40M€.  Ce changement de périmètre budgétaire est sans effet au plan comptable.
 
 <!-- p. 104 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 Les dépenses 2016 d’action sociale de la CNAF s’inscrivent dans le cadre de la convention d’objectifs et de gestion (COG) de la branche famille pour la période 2013-2017.
 
@@ -4409,7 +4333,6 @@ Ainsi, les dépenses d’intervention dans le champ de l’action sanitaire et s
 Dans le cadre de la COG CNAM 2014-2017, la branche maladie déploie sa politique d’action sanitaire et sociale pour faciliter l’accès aux soins des populations les plus fragiles et contribuer ainsi à réduire les inégalités sociales de santé. Au travers d’aides financières individuelles, notamment des aides additionnelles à l’aide légale pour l’acquisition d’une complémentaire santé, l’action sanitaire et sociale vise à réduire les freins financiers à l’accès aux soins. La CNAM poursuivra sa politique d’aide au retour et au maintien à domicile à travers des aides et un accompagnement social des personnes malades en sortie d’hospitalisation. Elle continuera également ses actions de prévention de la désinsertion professionnelle pour les assurés en arrêt de travail ou en situation de handicap.
 
 <!-- p. 105 -->
-<!-- entete-page: 2 • Les dépenses -->
 
 En 2016, les dépenses d’action sanitaire et sociale de la branche maladie, comprenant des dépenses d’intervention et d’investissement, devraient s’élever à 191 M€, soit une augmentation de 10,7% par rapport à 2015. Les seules dépenses d’intervention devraient s’élever à 135 M€, (cf. tableau 2) en croissance de 16,6%. Cette hausse intervient après une année 2015 marquée par une faible exécution budgétaire. La moindre consommation en 2015, notamment de la « dotation paramétrique de retour et maintien à domicile », résultait de facteurs conjoncturels : d’une part, des décisions des conseils qui avaient revu, dans un contexte budgétaire contraint, leurs barèmes d’attribution à la baisse et rendu plus contraignantes les conditions d’octroi et, d’autre part, la diminution du nombre de demandes d’aides probablement liée à l’augmentation du nombre de bénéficiaires de la CMU-C en 2015. En tendance l’évolution est néanmoins maîtrisée, avec une hausse limitée à 4% depuis la première année de la COG qui avait été marquée par une sous-consommation notable.
 
@@ -4456,7 +4379,6 @@ Le rapport d’assujettissement moyen à la TS a légèrement diminué sur cette
 [^1]: 1 Les montants indiqués dans cette fiche, fournis par la DGFiP, correspondent aux déclarations annuelles de liquidation de la TS, ils ne peuvent être comparés directement aux montants comptables indiqués dans le présent rapport, ces derniers étant présentés en droits constatés, intégrant d’éventuels montants supplémentaires suite à contrôle, ainsi que des frais d’assiette et de recouvrement. 2 D’autres organismes y sont éligibles, notamment les syndicats, et certaines mutuelles de moins de 30 salariés (article 1679 A du CGI).
 
 <!-- p. 109 -->
-<!-- entete-page: 3 • Eclairages -->
 
 <!-- tableau id=p109-t067 pages=109 -->
 - **Titre** : Tableau 1 ● Barème d’imposition de la taxe sur les salaires depuis 2010, France métropolitaine*
@@ -4547,7 +4469,6 @@ Source : DSS/SDEPF/6C sur données DGFiP/GF-3C
 Note de lecture : le rendement brut du taux majoré 2 de TS (9,35%, après déduction du taux normal, soit 13,6%-4,25%), avant application du rapport d’assujettissement à la TS de l’entreprise et des franchises, décotes et abattements, s’élevait en 2014 à 6,6 Md€ en France métropolitaine. Le rendement brut de TS hors France métropolitaine est rassemblé dans une catégorie « autres » compte tenu de son faible montant, inférieur à 0,1 Md€ en 2014.
 
 <!-- p. 110 -->
-<!-- entete-page: 3 • Eclairages -->
 
 ###### … sous l’effet notamment des changements de législation récents
 
@@ -4576,7 +4497,6 @@ La hausse de l’abattement spécial bénéficiant à certains organismes a eu p
 [^1]: 1 Mesure de la loi de finances rectificative (LFR) pour 2012 = s’appliquant à compter du 1er janvier 2014. Au-delà du relèvement de l’abattement, la franchise et la décote ont-elles aussi été rehaussées, bien que dans des proportions moindres (cf. précisions tableau 2). Le coût engendré par le rehaussement de ces deux dernières en est donc limité (inférieur à 10 M€).
 
 <!-- p. 111 -->
-<!-- entete-page: 3 • Eclairages -->
 
 <!-- tableau id=p111-t084 pages=111 -->
 - **Titre** : Tableau 2 ● Montant de taxe nette sur les salaires due en 2014 selon le secteur d’activité1
@@ -4685,7 +4605,6 @@ Cette entrée précoce sur le marché a permis à la France de traiter une part 
 [^1]: 1 Agence italienne du médicament, Communiqué 367, 2014. 2 Ministère de la santé, Plan stratégique national pour lutter contre l’hépatite C dans le système de santé national espagnol, 2015. 3 NHS, List of Hepatitis C Operational Delivery Networks in England as at 1st August 2015, Nursing in Practice, The treatment of hepatitis, 2016. 4 GKV-Spitzenverband, Communiqué de presse – Négociation du remboursement pour les traitements de l’hépatite C, 2015. 5 Dtsch Med Wochenschr, Hepatitis C in Germany: an analysis of statutory sickness funds claims data, 2015.
 
 <!-- p. 113 -->
-<!-- entete-page: 3 • Eclairages -->
 
 <!-- tableau id=p113-t077 pages=113 -->
 - **Titre** : Tableau 1 ● Prévalence de l’hépatite C, population remboursable et population traitée à fin 2015
@@ -4786,7 +4705,6 @@ France Royaume-Uni Allemagne Espagne Italie
 Source : Données IMS Health –Traitement DSS/6B : les comprimés comptabilisés pour ce graphique correspondent à des traitements où ces produits sont utilisés seuls, ou en combinaison avec d’autres produits
 
 <!-- p. 114 -->
-<!-- entete-page: 3 • Eclairages -->
 
 ##### Avant l’extension de la diffusion du traitement, la France présente en 2015 des structures de prix et de marché différentes par rapport aux pays étudié
 
@@ -4809,7 +4727,6 @@ En Italie et en Espagne, deux pays européens à forte prévalence, une envelopp
 Avec une très forte part de marché du Daklinza®, la France présente une structure de marché originale des médicaments contre l’hépatite C comparée aux pays étudiés. Cette originalité a un coût. En effet, en appliquant
 
 <!-- p. 115 -->
-<!-- entete-page: 3 • Eclairages -->
 
 ###### Graphique 3 ● Comparaison des prix unitaires moyens (PFHT) par comprimé et produit en 2015, en €
 
@@ -4986,7 +4903,6 @@ Le taux de pénétration des génériques dans le répertoire en volume, fixé a
 [^37]: 37 Cette mesure incitative à la distribution de génériques pour garantir le maintien du tiers payant a conduit non seulement à une montée en charge rapide mais aussi à une part élevée des génériques au sein du répertoire.
 
 <!-- p. 117 -->
-<!-- entete-page: 3 • Eclairages -->
 
 ###### Graphique 1 – Croissance du CAHT de médicaments en officine de ville et dépense de médicaments remboursée par la CNAM (y compris rétrocession)
 
@@ -5107,7 +5023,6 @@ Note de lecture : L’évolution globale du CAHT est le produit d’un effet pri
 Encadré ● Les honoraires de dispensation L’avenant n°5 à la convention nationale pharmaceutique publié au Journal Officiel le 2 décembre 2014 constitue l’un des axes majeurs de la réforme du mode de rémunération des pharmaciens. Il définit les honoraires et fixe les modalités de leur mise en œuvre conformément aux dispositions de l’article 26 de la convention nationale. En pratique, les honoraires de dispensation sont facturés lors de l’exécution d’une prescription de médicament remboursable, identifié par un code CIP et facturé aux organismes de prise en charge. Le remboursement des honoraires est subordonné à leur inscription sur une liste qui figure en annexe II.4 de la convention nationale. Cette liste, révisable par voie d’avenant, définit le tarif des honoraires et les conditions de facturation. Entré en vigueur le 1er janvier 2015, ce dispositif conventionnel définit deux catégories d’honoraires. D’une part, les pharmaciens perçoivent un honoraire par conditionnement. Ce dernier est facturé à l’occasion de la délivrance de chaque conditionnement de médicaments remboursables et est facturé à l’assurance maladie. Pour les conditionnements mensuels, le tarif s’élève à 0,82 € TTC par boîte sur l’ensemble de l’année 2015, puis de 1,02 € TTC à partir du 1er janvier 2016. Pour les conditionnements trimestriels, le tarif est fixé à 2,21 € TTC sur l’ensemble de l’année 2015, puis s’élève à 2,76 € TTC à compter du 1er janvier 2016. Dans le cas de délivrance fractionnée, cet honoraire est facturé sur la base du conditionnement utilisé pour le fractionnement et n’est donc pas proratisé. D’autre part, ce dispositif prévoit la mise en place d’un honoraire par ordonnance dite complexe. Celui-ci est prévu pour toute ordonnance donnant lieu à l’exécution d’une prescription comportant au moins cinq lignes différentes de médicaments remboursable facturée à l’assurance maladie en une seule délivrance. Son tarif est fixé à 0,51 € TTC par ordonnance et se cumule avec l’honoraire au conditionnement. En 2015, le montant total des honoraires de dispensation s’est élevé à 1,5 Md€.
 
 <!-- p. 118 -->
-<!-- entete-page: 3 • Eclairages -->
 
 ###### Des remboursements par l’assurance maladie au titre de la rétrocession en décroissance
 
@@ -5138,7 +5053,6 @@ La classe ayant le plus contribué à ralentir la croissance en 2015 est celle d
 En 2015, alors que les baisses de prix et les mesures prises par le CEPS sur le répertoire ont permis une économie de 801 M€, les économies réalisées au titre de la maîtrise médicalisée sur les volumes de médicaments représentent au total 352 M€ d’économies d’après les estimations de la CNAM, soit 91% des objectifs (après 348 M€ de rendement en 2014, cf. tableau 3). En 2015, les économies engendrées sur les statines ont été supérieures de près d’un tiers à celles attendues (73 M€ contre 55 M€). De même, les économies sur les anti-TNF et les anti-hypertenseurs ont dépassé les objectifs (respectivement 35 M€ contre 32 M€ prévus et 50 M€ contre 30 M€ attendus). En revanche, les économies réalisées sur les antibiotiques et l’érythropoïétine (EPO) ont été inférieures aux objectifs (23 M€ d’économies contre 48 M€ attendus). De même, les antiagrégants plaquettaires, les antidépresseurs et les anxiolytiques enregistrent des montants d’économies inférieures aux objectifs.
 
 <!-- p. 119 -->
-<!-- entete-page: 3 • Eclairages -->
 
 <!-- tableau id=p119-t068 pages=119 -->
 - **Titre** : Tableau 1 – Top 5 des classes thérapeutiques ayant le plus contribué à la croissance du CAHT en 2015
@@ -5230,7 +5144,6 @@ Encadré 1 ● La source de données PMSI-SSR A l’origine, le programme de mé
 [^1]: 1 Soit le nombre de journées calculé pour les séjours clos dans l’année (par ailleurs, pour une année donnée N, sont exclues les journées antérieures à cette année N pour les séjours ayant déjà commencé avant N). 2 Les premiers éléments chiffrés pour 2015 font état de 37,4 millions de journées de présence en SSR en France entière, pour 1,4 million de séjours et plus de 1 million de patients. Ces données ne peuvent directement être comparées à celles de cette fiche, car le champ des établissements y est différent. De fait, en toute rigueur, il ne faut se fonder que sur les établissements en activité ayant transmis leurs données sur l’ensemble de chacune des années, ce qui a été effectué dans cette fiche afin de pouvoir calculer des évolutions ; c’est pourquoi nous nous limitons à l’année 2014 ici. 3 Auparavant, des données du PMSI-SSR étaient parfois pondérées pour tenir compte de la non-réponse de certains établissements. 4 Ces situations relèvent principalement d’hospitalisations partielles, mais également d’hospitalisations complètes si la date d’entrée est identique à la date de sortie.
 
 <!-- p. 121 -->
-<!-- entete-page: 3 • Eclairages -->
 
 ###### Graphique 1 ● Nombre moyen de journées par patient de 2012 à 2014 et nombre de patients en 2014 selon la classe d’âge des patients en SSR
 
@@ -5383,7 +5296,6 @@ Public Privé lucratif Privé non lucratif Total
 Note : le bordereau de la SAE renseignant sur les capacités d'accueil en SSR a été modifié entre les enquêtes de 2010 et 2011, ce qui a pu impacter le comportement de réponses des établissements. Ainsi, cette hypothèse peut en partie expliquer les fluctuations marquées observées entre ces deux années en termes de nombre de lits et de places.
 
 <!-- p. 122 -->
-<!-- entete-page: 3 • Eclairages -->
 
 ###### Une activité en hospitalisation partielle plus dynamique, portée par le secteur OQN
 
@@ -5414,7 +5326,6 @@ En se fondant sur les dix principales catégories majeures, les plus fortes évo
 [^1]: 1 L’enquête de la SAE, dont les données sont collectées par la direction de la recherche, des études, de l'évaluation et des statistiques (DREES), est une enquête administrative exhaustive et obligatoire réalisée auprès des établissements de santé sur le champ de la France entière, y compris les structures qui ne réalisent qu'un seul type d'hospitalisation ou qui ont une autorisation pour une seule activité de soins. 2 Dans la suite de cette fiche, un focus est effectué sur cette catégorie de diagnostic, car des établissements ont été mis sous accord préalable pour six actes de chirurgie orthopédique relevant de cette dernière, afin notamment de limiter le nombre d’hospitalisations en SSR non justifiées.
 
 <!-- p. 123 -->
-<!-- entete-page: 3 • Eclairages -->
 
 Graphique 5 ● Répartition du nombre de journées de présence en SSR en 2014 selon la classe d’âge des patients, tout type d’hospitalisation
 
@@ -5521,7 +5432,6 @@ Age moyen         56,5           67,1          65,3         73,9            59,1
 Source : ATIH, PMSI-SSR 2014, France entière - Traitement DSS/6B
 
 <!-- p. 124 -->
-<!-- entete-page: 3 • Eclairages -->
 
 ##### …en lien avec les capacités d'accueil en HC et HP
 
@@ -5544,7 +5454,6 @@ Afin de limiter le nombre d’hospitalisations non justifiées et d’harmoniser
 Concernant le financement des activités de SSR, les deux modèles actuels s’avèrent perfectibles. D’une part, la dotation annuelle de financement (DAF) entraîne une déconnection entre volume et nature d’activité, d’autre part le système fondé sur des prix de journée ne reflète que sommairement l’activité dans le secteur OQN. Ces mécanismes impliquent, qui plus est, une inégalité de traitement entre les deux secteurs, voire au sein de chaque secteur entre région et au sein de chaque région entre établissements, du fait du poids de l’historique dans les niveaux actuels de DAF et de prix de journée des établissements. Une réforme du financement des activités de SSR a été décidée par la LFSS 2016, qui consiste en la mise en place d’une « dotation modulée à l’activité » (cf. encadré 2), pour une entrée en vigueur en 2017. 1 Le taux d’entrée correspond à la proportion des séjours des non-résidents d’une région pris en charge dans la région. A l’inverse, le taux de fuite est la proportion des séjours des résidents d’une région pris en charge dans une autre région. 2 La MSAP SSR consiste à mettre sous accord préalable des établissements de SSR pour lesquels des établissements de MCO leur adressent des patients ayant subi une intervention orthopédique. 3 Ces actes ont été ciblés en fonction de l’existence de recommandations de la Haute autorité de santé (HAS) et d’un taux de recours aux SSR élevé. 4 Les six gestes chirurgicaux concernés par la procédures de MSAP SSR sont : arthroplastie de genou par prothèse totale de genou en 1ère intention, chirurgie réparatrice des ruptures de coiffe de l'épaule, ligamentoplastie du ligament croisé antérieur du genou, arthroplastie de hanche par prothèse totale de hanche en 1ère intention hors fracture du col du fémur, ostéosynthèse d'une fracture trochantérienne du fémur, pose d'une prothèse totale de hanche suite à une fracture du col du fémur.
 
 <!-- p. 125 -->
-<!-- entete-page: 3 • Eclairages -->
 
 Carte 1 ● Taux de recours aux SSR standardisés par région, en 2014, en hospitalisation complète, en nombre de journées pour 1 000 habitants
 
@@ -5640,7 +5549,6 @@ L’innovation joue un rôle clef dans la croissance des dépenses de médicamen
 [^1]: 1 Les données de cette fiche – y compris les dépenses de ville du champ de l’ONDAM – proviennent de l’entrepôt de données des dépenses d’assurance maladie inter-régimes (DAMIR), qui permet d’obtenir les prestations prises en charge par l'assurance maladie obligatoire. Ces données, en date de remboursement, ne correspondent pas exactement aux montants de l’ONDAM qui sont en date de soins ; elles n’incluent notamment pas les dépenses hors prestations, dont la prise en charge des cotisations des professionnels de santé et les remises portant sur les médicaments. Les éléments présentés ici ne sont pas calculés nets de ces remises. Cette fiche inclut les prescriptions réalisées en établissement médico-social ; toutefois, leur part est faible au sein des PHEV (environ 5%). 2 Les médicaments rétrocédés sont vendus par les pharmacies à usage intérieur (PUI) des établissements de santé dûment autorisées à des patients en ambulatoire. Leur prise en charge par l’assurance maladie relève de l’enveloppe « soins de ville » de l’ONDAM.
 
 <!-- p. 127 -->
-<!-- entete-page: 3 • Eclairages -->
 
 <!-- tableau id=p127-t081 pages=127 -->
 - **Titre** : Tableau 1 ● Dépenses prescrites à l’hôpital comptabilisées dans l’enveloppe de « soins de ville » de l’ONDAM et poids de ces dépenses dans le total des soins de ville par nature de prestation, en 2015
@@ -5828,7 +5736,6 @@ Part des PHEV dans l'enveloppe de soins de ville
 Source : DAMIR, données en date de remboursement, France entière, tous régimes – Traitement DSS/6B
 
 <!-- p. 128 -->
-<!-- entete-page: 3 • Eclairages -->
 
 En conséquence de ces évolutions, la part des dépenses des PHEV dans le total des dépenses de l’enveloppe de « soins de ville » est passée de près de 19% en 2010 à un peu plus de 22% en 2015 (cf. courbe graphique 2).
 
@@ -5861,7 +5768,6 @@ Le dernier bilan en date portant sur les CAQOS transports fait état des résult
 [^1]: 1 Ce champ inclut donc les praticiens exerçant au sein des cliniques. 2 Il s’agit de contrats de trois ans conclus entre les agences régionales de santé (ARS) et l’assurance maladie d’une part, et les établissements ciblés d’autre part, fixant des objectifs à atteindre par établissement sur les thèmes des médicaments et des transports. 3 Sur les 60 établissements de santé n’ayant pas atteint leurs objectifs. Données en cours de consolidation.
 
 <!-- p. 129 -->
-<!-- entete-page: 3 • Eclairages -->
 
 ###### Graphique 4 ● Evolution 2014-2015 des dépenses des PHEV par nature de prestation
 
@@ -6045,7 +5951,6 @@ Jusqu’en 2004, le montant du minimum contributif versé aux retraités dépend
 La LFSS pour 2009 a en outre introduit deux dispositions applicables au 1er janvier 2012, visant à exclure du MICO les assurés polypensionnés qui avaient perçu des revenus relativement élevés sur une grande partie de leur carrière en dehors du régime général ou d’un régime aligné, leur ouvrant droit à une retraite globale importante. Une condition de subsidiarité a donc été introduite – le versement du MICO est conditionné au fait que l’assuré ait liquidé toutes ses retraites – et un plafond portant sur l’ensemble des pensions de retraite (de base et complémentaire) a été instauré.
 
 <!-- p. 131 -->
-<!-- entete-page: 3 • Eclairages -->
 
 ###### Graphique 1 ● Montant et plafond du minimum contributif depuis 2002 (en euros)
 
@@ -6166,7 +6071,6 @@ Encadré : exemples de calcul du minimum contributif Cas 1 : monopensionné part
 - montant de l’écrêtement : 1 266,83 € (sommes des retraites, MICO inclus) – 1 128,96 € (plafond) = 137,87 € La prestation de 101,83 € est totalement écrêtée. *Les montants du MICO et du plafond autorisé correspondent aux valeurs appliquées entre octobre et décembre 2015. ** Pour une explication plus formalisée et plus détaillée du MICO, voir les travaux de Chantel et Plouhinec, « La réforme du minimum contributif applicable en 2012 », Dossiers solidarité et santé, n°54, avril 2014.
 
 <!-- p. 132 -->
-<!-- entete-page: 3 • Eclairages -->
 
 ###### Depuis janvier 2012, le nombre de bénéficiaires du dispositif a sensiblement diminué
 
@@ -6191,7 +6095,6 @@ La part des polypensionnés bénéficiaires du MICO parmi les nouveaux retraité
 Par ailleurs, les modifications mises en œuvre depuis le 1er janvier 2012 se sont également traduites par une hausse de la part des femmes parmi les bénéficiaires du minimum contributif. Les hommes étant plus fréquemment polypensionnés que les femmes, la nouvelle mesure d’écrêtement les a principalement concernés. En 2011, 76,6% des hommes bénéficiaires du dispositif étaient polypensionnés contre 47,2% pour les femmes. Entre 2012 et 2014, parmi les potentiels bénéficiaires du dispositif, en moyenne 30% des hommes et 15% des femmes ont vu leur prestation potentielle réduite à zéro après application du calcul. En conséquence, la part des femmes parmi les bénéficiaires du dispositif a augmenté de 10 points entre 2011 et 2012 en passant de 67,3% à 77,5% (cf. graphique 5).
 
 <!-- p. 133 -->
-<!-- entete-page: 3 • Eclairages -->
 
 ###### Graphique 2 ● Flux des bénéficiaires du minimum contributif au régime général
 
@@ -6474,7 +6377,6 @@ En outre, un dispositif de garantie contre les pensions alimentaires impayées a
 [^1]: 1 « Les niveaux de vie en 2013 », Insee Première n°1556, septembre 2015. 2 Dans cette fiche, seul le CF métropolitain est commenté. En effet, le CF en vigueur dans les DOM est une prestation dont les critères d’attribution et les barèmes sont différents.
 
 <!-- p. 135 -->
-<!-- entete-page: 3 • Eclairages -->
 
 ###### Graphique 1 ● Taux de pauvreté selon la tranche d’âge et situation parentale des familles
 
@@ -6545,7 +6447,6 @@ Encadré 1 ● Rapprochement des plafonds de ressources du CF et du seuil de pau
 Plafonds en vigueur en France métropolitaine  en 2014 pour permettre la comparaison au seuil de pauvreté. Le nombre d’UC est calculé sur la base d’enfants de moins de 14 ans. Les prestations incluses dans le revenu pour la comparaison au seuil de pauvreté sont ici les allocations familiales, le CF et l’allocation de rentrée scolaire.
 
 <!-- p. 136 -->
-<!-- entete-page: 3 • Eclairages -->
 
 ##### Près de 1 million de familles ont déjà bénéficié des mesures de revalorisations exceptionnelles
 
@@ -6578,7 +6479,6 @@ Si ces travaux ne font pas ressortir précisément la contribution individuelle 
 [^1]: 1 Dossier Réformes socio-fiscales de 2014, France, Portrait social édition 2015 2 « Les effets redistributifs des réformes récentes des politiques sociales et familiales », l’e-ssentiel 155, avril 2015. 3 Insee, données 2014.
 
 <!-- p. 137 -->
-<!-- entete-page: 3 • Eclairages -->
 
 <!-- tableau id=p137-t077 pages=137 -->
 - **Titre** : Tableau 1 ● Effectifs de familles bénéficiaires du complément familial
@@ -6677,7 +6577,6 @@ Les produits assis sur les revenus du capital diminueraient légèrement en rais
 [^1]: 1 Pour plus d’informations sur les consolidations opérées sur les agrégats, se référer à l’annexe 4 au PLFSS pour 2016.
 
 <!-- p. 141 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 <!-- tableau id=p141-t054 pages=141 -->
 | Tableau 1 ● Principaux agrégats consolidés du régime général et du FSV (M€) | - Tableau 1<br>- Principaux agrégats consolidés du régime général et du FSV (M€) | - Tableau 1<br>- Principaux agrégats consolidés du régime général et du FSV (M€) |  | - Tableau 1<br>- Principaux agrégats consolidés du régime général et du FSV (M€) | - Tableau 1<br>- Principaux agrégats consolidés du régime général et du FSV (M€) | - Tableau 1<br>- Principaux agrégats consolidés du régime général et du FSV (M€) |
@@ -6729,7 +6628,6 @@ Les produits assis sur les revenus du capital diminueraient légèrement en rais
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 ##### En 2017, le déficit tendanciel du régime général et du FSV s’établirait à 10,3 Md€
 
@@ -6756,7 +6654,6 @@ Le rendement agrégé des recettes fiscales et autres contributions sociales pro
 Les transferts reçus par le régime général et le FSV seraient stables. La baisse du produit reçu de la CNSA pour financer les prestations médico-sociales n’entrant pas dans le champ de l’ONDAM serait compensée par la hausse des transferts reçus du régime des salariés agricoles. Ce dernier recevrait davantage de transferts au titre de la compensation démographique (cf. fiche 5.3).
 
 <!-- p. 143 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 <!-- tableau id=p143-t054 pages=143 -->
 | Tableau 3 ● Produits consolidés du régime général et du FSV (M€) | - Tableau 3<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 3<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 3<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 3<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 3<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 3<br>- Produits consolidés du régime général et du FSV (M€) |
@@ -6822,7 +6719,6 @@ Les prestations hors ONDAM ont été particulièrement dynamiques en 2015. En 20
 Les charges de gestion courante de la CNAM ont fortement baissé en 2015 et devrait continuer de diminuer à l’horizon 2017, à périmètre constant, sous l’effet des mesures d’encadrement des rémunérations et de la réduction progressive des effectifs (cf. fiche 2.8). En 2015, les charges de transferts ont été gonflées du fait de l’intégration financière du RSI.
 
 <!-- p. 145 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 Encadré 1 ● Modification de la structure des recettes et de la présentation des comptes Suite à la LFRSS 2014, le RSI a été intégré financièrement au régime général. Cette loi prévoit également l’augmentation du coefficient maximal d’exonération du barème des allégements généraux de cotisation, qui minore les produits de cotisations de la CNAM, un abattement de CSSS, et une baisse des taux de cotisation de la branche famille. La LFSS pour 2015 a prévu des transferts de recettes entre l’Etat et la CNAM, et entre la CNAM et les autres régimes de sécurité sociale destinés à compenser financièrement les pertes de recettes pour la sécurité sociale induites par le pacte de responsabilité. Ainsi, une fraction (22%) de la CSSS, qui permettait initialement de financer le besoin de financement du RSI, a été transférée à la CNAM. Par ailleurs, la CNAM a reçu l’intégralité du prélèvement de solidarité assis sur les revenus du capital et a bénéficié du prélèvement à la source des caisses de congés payés. En contrepartie, sa fraction de TVA nette a été diminuée et elle prend désormais en charge le financement des formations initiales des médecins. L’ajustement de la fraction de TVA nette prend également en compte le fait que la compensation des exonérations sur les heures supplémentaires passe, à compter de 2015, par une dotation budgétaire. La CNAM a également transféré 8,7% de sa fraction de CSSS au FSV et 2,47% de droits tabacs à la CNSA et à la MSA. La LFSS pour 2016 a mis en œuvre la deuxième phase du pacte de responsabilité : elle relève le niveau de l’abattement de CSSS et étend aux salaires compris entre 1,6 et 3,5 SMIC le bénéfice de la baisse de 1,8 point du taux de cotisation d’allocations familiales. A ces pertes s’ajoute l’extinction progressive de la recette issue du prélèvement à la source des caisses de congés payés. Dans le cadre de la compensation de ces pertes pour la sécurité sociale, la fraction de TVA affectée à la CNAM a été relevée pour un montant de 0,14 Md€. Par ailleurs, afin de réaffecter les produits assis sur les revenus du capital au FSV pour que ces produits soient dédiés au financement de prestations de nature non contributives, la CNAM a transféré au fonds la totalité de ces produits. En compensation, sa quote-part de CSG assise sur les revenus d’activité et de remplacement a été relevée. Il lui a également été attribué une fraction de taxe sur les salaires et sa part de CSSS a été relevée. L’ensemble des transferts de recettes entre organismes est abordé en détail dans l’annexe de la synthèse du rapport de la CCSS de juin 2016. L’article 32 de la LFSS pour 2016 a également modifié le champ des comptes de la CNAM. En instituant la protection universelle maladie (PUMa), la branche maladie devient universelle sur le modèle de la branche famille. Ses comptes retracent désormais l’ensemble des comptes des régimes maladie pour la partie relative au financement des frais de santé. Le périmètre des prestations du champ de l’ONDAM présenté dans le compte de la CNAM se rapproche très fortement du périmètre de l’ONDAM. Les produits de la CNAM retracent désormais l’ensemble des cotisations, produits de CSG des autres régimes et recettes fiscales des autres régimes. Les transferts d’intégration financière ou de compensation bilatérale n’apparaissent plus. Seules subsistent des dotations spécifiques versées par la CNAM aux autres régimes pour financement des prestations spécifiques servies par ces régimes. Ces opérations ont eu pour effet d’accroître de 23 Md€ en 2016 les charges et les produits de la CNAM. Afin de pouvoir analyser l’évolution de la situation financière de la CNAM les évolutions 2016 sont calculées par rapport à un compte 2015 construit au format de la présentation 2016.
 
@@ -6845,7 +6741,6 @@ Encadré 1 ● Modification de la structure des recettes et de la présentation 
 Source : DSS/SDEPF/6A.
 
 <!-- p. 146 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 ###### L’amélioration de la conjoncture économique stimulerait les recettes sur revenus d’activité
 
@@ -6868,7 +6763,6 @@ Les produits assis sur les revenus de remplacement ont augmenté fortement en 20
 L’amélioration des conditions de recouvrement d’un certain nombre de recettes a concouru à la hausse des charges nettes. Ainsi, la hausse des produits nets de recours contre tiers tient notamment à une amélioration du taux de recouvrement qui a conduit à diminuer le niveau des provisions. Le remboursement de dettes anciennes de certains pays étrangers a conduit en 2015 à constater des remboursements nets de soins des étrangers supérieurs aux charges. Enfin, les charges liées au non recouvrement (CLNR) des cotisations et de la CSG ont également diminué en 2015, du fait d’une diminution des provisions pour litiges et pour dépréciation de créances portant sur le secteur privé. En 2016, à périmètre constant, les CLNR diminueraient encore du fait d’un moindre provisionnement des créances portant sur le secteur privé et sur les travailleurs indépendants.
 
 <!-- p. 147 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 ###### Tableau 1 ● Charges et produits nets de la CNAM
 
@@ -6921,7 +6815,6 @@ En 2015, ces dépenses ont progressé de 4,8%, contribuant pour 1,2 point à la 
 [^1]: 1 Depuis l’année 2012, les comptes du fonds de cessation anticipée des travailleurs de l’amiante (FCAATA) sont combinés dans les comptes de la CNAM AT-MP. Les charges et produits du fonds se retrouvent désormais dans les comptes de la branche en lieu et place d’une dotation de la branche destinée à financer ce fonds.
 
 <!-- p. 149 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 ###### Tableau 1 ● Evolution des charges et des produits nets
 
@@ -6998,7 +6891,6 @@ En 2015, ces dépenses ont progressé de 4,8%, contribuant pour 1,2 point à la 
 ##### 4.3 • Les comptes de la branche AT-MP
 
 <!-- p. 150 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 En 2016, ces autres dépenses progresseraient à un rythme sensiblement inférieur à celui de 2015. La hausse de 50 M€ de la dotation au FIVA en 2016 serait atténuée par la baisse des transferts versés à d’autres régimes de sécurité sociale. Ces dépenses diminueraient en 2017, principalement au titre des dépenses de gestion courante.
 
@@ -7021,7 +6913,6 @@ Les impôts et taxes de la branche ont diminué substantiellement en 2015 suite 
 [^1]: 1 Les taux de cotisation AT-MP varie d’une entreprise à l’autre. Le taux d’une entreprise correspond à la couverture de la sinistralité propre de cette entreprise majorée par des coefficients calculés au niveau national. Les entreprises peuvent contester les taux qui leurs sont appliqués. Si le litige est reconnu en leur faveur, la branche procède à des remboursements de cotisations qui amputent ses propres produits. 2 La révision à la baisse de la provision pour contentieux est à mettre en lien avec les changements règlementaires limitant l’effet des contentieux. En effet, selon le CNAMTS, la réforme de la tarification ainsi que celle de l’instruction des déclarations d’accidents du travail (décret n°2009-938) conduisent à réduire le poids des contentieux.
 
 <!-- p. 151 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 ###### Tableau 2 ● Contribution des principaux facteurs à l’évolution des charges et des produits nets
 
@@ -7087,7 +6978,6 @@ Les cotisations sociales ont contribué pour 1,9 point à la croissance des prod
 Le transfert d’équilibrage de la MSA a atteint 0,6 Md€ en 2015 après 0,4 Md€ en 2014 en raison d’une forte hausse des prises en charge de cotisation au titre du chômage par le FSV, en lien avec un changement de clé de répartition des effectifs de chômeurs entre la CNAV et la MSA (cf. fiche 6.1). A l’inverse, les transferts de cotisations entre la CNAV et les régimes spéciaux ont diminué de 0,2 Md€ suite au remboursement d’un abondement exceptionnel versé à la CNAV en 2014 au titre des affiliations rétroactives des militaires (cf. fiche 6.4). Les prises en charge de cotisation au titre du chômage ont diminué de 3,7% en 2015 en raison de l’alignement de l’assiette de cette cotisation sur 35 heures hebdomadaires qui a entraîné une diminution de la cotisation forfaitaire de 8,5%. Par ailleurs, la loi du 20 janvier 2014 a prévu la mise en place de cotisations prises en charge par le FSV pour les chômeurs stagiaires de la formation professionnelle et les apprentis : ces prises en charge ont représenté un produit supplémentaire de 0,3 Md€ pour la CNAV en 2015.
 
 <!-- p. 153 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 ###### Tableau 1 ● Evolution des charges et produits nets
 
@@ -7186,7 +7076,6 @@ Source : DSS/SDEPF/6A – CNAV
 Note de lecture : les prises en charge des majorations de pensions pour enfants sont désormais directement financées par la CNAF au lieu d’être prises en charge par le FSV, cette opération étant neutre sur le solde des deux régimes et du fonds.
 
 <!-- p. 154 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 ###### La faible progression des prestations, le dynamisme de la masse salariale et les hausses de taux permettraient au régime d’atteindre l’excédent en 2016 et de le renforcer en 2017
 
@@ -7209,7 +7098,6 @@ Par ailleurs, les transferts reçus progresseraient de 0,6% en 2016 et 1,6% en 2
 [^1]: 1 Contribution à champ constant hors liquidation unique des régimes alignés (LURA).
 
 <!-- p. 155 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 ###### Tableau 2 ● Contribution des principaux facteurs à l’évolution des charges et produits nets
 
@@ -7299,7 +7187,6 @@ L’ensemble des autres postes de dépenses contribuerait pour 0,2 point à l’
 La mise en œuvre de la seconde phase du pacte de responsabilité ainsi que les transferts internes à la sécurité sociale opérés dans le cadre de la LFSS pour 2016 expliqueraient l’intégralité de la diminution des produits de la CNAF en 2016 (-7,8%). Les cotisations sociales des salariés diminueraient de 7,5%, sous le double effet de l’extension de la baisse de taux de cotisations et du tarissement de la recette issue des caisses de congés payés. Sans cet effet, les cotisations auraient augmenté en raison d’une masse salariale plus dynamique.
 
 <!-- p. 157 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 ###### Tableau 1 ● Charges et produits nets de la CNAF
 
@@ -7346,7 +7233,6 @@ Source: DSS/SD EPF/6A.
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 De plus, le transfert au FSV de l’intégralité des produits assis sur les revenus du capital en 2016 diminue les produits de CSG affectés à la CNAF ; hors prélèvements sur le capital, ces derniers demeureraient stables en 2016. Ceci est la conséquence de la rétrocession à la CNAM d’une fraction de CSG assise sur les revenus d’activité et de remplacement dans le cadre des transferts internes à la sécurité sociale visant à neutraliser l’impact du pacte par branche et, dans une moindre mesure, du moindre rendement de la CSG prélevée sur les caisses de congés payés.
 
@@ -7373,7 +7259,6 @@ Enfin, les charges liées au non-recouvrement des cotisations progresseraient se
 L’ensemble des charges de la CNAF croîtrait de 0,7% en 2017. La hausse des prestations légales serait de nouveau limitée par la faible inflation – qui conduirait à une revalorisation de 0,2% en moyenne annuelle. De plus, l’effet des mesures de réforme de la politique familiale jouerait encore en 2017, malgré la fin de montée en charge de la modulation des allocations familiales. Au total, les prestations légales demeureraient stables (0,1%). Seules les prestations extralégales contribueraient positivement à l’évolution des charges, les transferts versés ainsi que les dépenses de gestion administratives demeurant quasi stables.
 
 <!-- p. 159 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 Encadré ● Modification du financement de la CNAF induite par la mise en œuvre du pacte de responsabilité depuis 2015 La mise en œuvre du pacte de responsabilité en 2015 a consisté en une baisse des cotisations famille pour les salaires inférieurs à 1,6 SMIC ainsi que pour les travailleurs indépendants. Ces mesures d’allégements du coût du travail ont été compensées à la branche par un transfert au budget de l’Etat de charges de logement (allocation personnalisée au logement) en 2015 (cf. graphique 1). De plus, une recette nouvelle de cotisations et de CSG, prélevée à la source des caisses de congés payés, a été affectée à la sécurité sociale. Enfin, la part des cotisations familiales dans les allègements généraux a été diminuée. Toutefois, la baisse des charges attendues étant supérieure à la baisse prévue des recettes, une fraction de la taxe sur les salaires correspondant au gain attendu de la fiscalisation des majorations de pensions a été transférée au FSV –. Dans le cadre de la seconde phase du pacte de responsabilité, la LFSS pour 2016 a étendu la baisse de taux de cotisations famille aux salaires compris entre 1,6 et 3,5 SMIC. Identiquement à 2015, un transfert de charges vers l’Etat  a neutralisé cette perte de recettes. Les allocations logement à caractère familial ainsi que les dépenses afférentes à la protection juridique des majeurs ne font donc dorénavant plus partie du périmètre des dépenses de la CNAF. A l’instar de 2015, le transfert de charges étant supérieur à la perte prévue de recettes, des transferts internes à la sécurité sociale ont été prévus par la LFSS pour 2016 : la CNAF a ainsi rétrocédé tous les prélèvements assis sur les revenus du capital. Ces transferts permettaient en outre de se mettre en conformité avec le droit européen quant à l’affectation des recettes assises sur les revenus du capital à des prestations non-contributives. En 2017, avant mesure de compensation ou transferts, l’évolution des charges comme des produits ne serait quasiment plus affectée par les mesures du pacte de responsabilité. Graphique 1 ● Impact de la mise en œuvre des principales mesures du pacte de responsabilité sur les charges et les produits de la CNAF (Md€)
 
@@ -7474,7 +7359,6 @@ Le rendement des recettes fiscales s’est contracté de 8,9%. Les recettes de C
 [^1]: 1 La CASA, assise sur les revenus de remplacement a été créée par la LFSS 2013 afin de financer les mesures de la loi d’adaptation de la société au vieillissement, alors en préparation. En attente de l’adoption de cette loi, le rendement de cette recette a été affecté au FSV en 2013 et 2014¸ via une modification des clés d’affectation de la CSG. Le rendement de cette recette, qui est mise en place le 1er avril 2013, a mécaniquement augmenté en 2014 (par effet d’année pleine), conduisant à un second transfert de CSG entre la CNSA et le FSV en 2014. 2 En application de la loi de finances initiale pour 2014, les majorations de pension pour enfants ont été assujetties à l’impôt sur le revenu. Le rendement estimé de cette mesure (1,2 Md€) est affecté au FSV en 2015 par le biais de la taxe sur les salaires.
 
 <!-- p. 161 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 Encadré 2 ● Le fonds de solidarité vieillesse (FSV) Le fonds de solidarité vieillesse assure le financement d’avantages vieillesse non contributifs relevant de la solidarité nationale servis par les régimes de retraite de base de la sécurité sociale. Les charges du FSV sont principalement :
 
@@ -7545,7 +7429,6 @@ Encadré 2 ● Le fonds de solidarité vieillesse (FSV) Le fonds de solidarité 
 Source : DSS/SDEPF/6A
 
 <!-- p. 162 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 ##### Le déficit du FSV se maintiendrait au même niveau en 2016 et 2017
 
@@ -7574,7 +7457,6 @@ En 2017, les produits du fonds progresseraient à hauteur de +0,6% parallèlemen
 [^1]: 1 Cette modification du mode de prise en charge découle de l’article 87 de la LFSS pour 2015. En prévision, le FSV prendrait en charge 3,5 Md€ de minimum contributif (soit une économie de 0,4 Md€ pour le fonds), dont 3,1 Md€ au titre du régime général (contre 3,4 Md€ précédemment) et 0,4 Md€ au titre des autres régimes alignés (respectivement 0,5 Md€).
 
 <!-- p. 163 -->
-<!-- entete-page: 4 • Les comptes du régime général et du fsv -->
 
 ###### Tableau 2 ● Contribution des principaux facteurs à l’évolution des charges et produits nets
 
@@ -7666,7 +7548,6 @@ Le tableau 1 est consacré au seul régime général, caractérisé par sa taill
 Note de lecture : Les tableaux reposent sur la notion de branche, et non de risque. Il en résulte notamment que le risque invalidité est conventionnellement inclus dans la branche maladie pour les personnes avant l’âge légal de départ à la retraite, et dans la branche vieillesse après. Les risques couverts correspondent dans les tableaux à une case notée du symbole « ● », les risques non couverts à une case vide. Par exemple, les fonctionnaires civils de l’État sont assurés à la CNAM en maladie (tableau 1). Ils sont affiliés à un régime spécial en AT / MP et en vieillesse (tableau 2).
 
 <!-- p. 167 -->
-<!-- entete-page: 5 • DU REGIME GENERAL AUX AUTRES REGIMES DE BASE -->
 
 <!-- tableau id=p167-t054 pages=167 -->
 - **Titre** : Tableau 2 ● Population couverte par les autres régimes de base en 2015
@@ -7719,7 +7600,6 @@ Note de lecture : Les tableaux reposent sur la notion de branche, et non de risq
 les comptes de la branche, la case est notée du symbole "○". ** Les régimes parlementaires (Sénat et Assemblée nationale) sont des régimes obligatoires, mais ne sont plus traités dans les rapports de la CCSS depuis 1997.
 
 <!-- p. 168 -->
-<!-- entete-page: 5 • DU REGIME GENERAL AUX AUTRES REGIMES DE BASE -->
 
 ##### Le poids du régime général dans l’ensemble des dépenses de sécurité sociale a continué de progresser en 2015
 
@@ -7744,7 +7624,6 @@ En 2016, le déficit des ROBSS se réduirait de moitié et s’établirait à -3
 En 2017, avant toute mesure d’économie, le déficit de l’ensemble des ROBSS atteindrait 6,2 Md€. La branche AT-MP serait excédentaire de 0,7 Md€ et la branche famille en déficit de 1,3 Md€. La branche vieillesse serait largement excédentaire (2,7 Md€) ; toutefois, contrairement à 2014 et 2015, l’excédent serait intégralement porté par la CNAV : la branche vieillesse des autres régimes de base serait tout juste à l’équilibre et ne permettrait plus d’améliorer le solde des ROBSS (cf. graphique 1b). En conséquence, les régimes spéciaux ne permettraient plus de contenir la hausse tendancielle du déficit, et le déficit des ROBSS se creuserait à nouveau en raison de la hausse du déficit tendanciel de la CNAM (-8,3 Md€ avant toute mesure d’économie).
 
 <!-- p. 169 -->
-<!-- entete-page: 5 • DU REGIME GENERAL AUX AUTRES REGIMES DE BASE -->
 
 ###### Graphiques 1 ● Décomposition des charges et produits nets et du solde des régimes de base depuis 2013 et poids du régime général (Md€)
 
@@ -7898,7 +7777,6 @@ Les mécanismes de solidarité démographique conduisent à des flux financiers 
 Les régimes de base bénéficient également de près de 11,9 Md€ de transferts permettant d’équilibrer leur compte. L’Etat en verse 7,7 Md€ sous forme de dotations d’équilibre à certains régimes et le régime général 4,1 Md€ (cf. fiche 5.4). La CNAM finance également des fonds maladie et hospitaliers (4 Md€) et la CNAM-AT finance le fonds d’indemnisation des victimes de l’amiante (FIVA, pour 0,4 Md€).
 
 <!-- p. 171 -->
-<!-- entete-page: 5 • DU REGIME GENERAL AUX AUTRES REGIMES DE BASE -->
 
 ###### Tableau 1 ● Panorama des flux financiers en 2014 par catégorie d’organismes
 
@@ -7958,7 +7836,6 @@ Source : DSS/SD6A.
 Précisions méthodologiques Dans cette fiche, les flux présentés sont les flux financiers qu’échangent les régimes de base de sécurité sociale et les régimes complémentaires entre eux et avec d’autres organismes de sécurité sociale, principalement le fonds de solidarité vieillesse (FSV), la caisse nationale de solidarité pour l’autonomie (CNSA) ou l’Unédic, mais aussi avec des organismes rattachés au budget de l’Etat, comme le fonds national d’aide au logement (FNAL) ou le fonds de modernisation des établissements publics et privés (FMESPP), et avec l’Etat. Les flux considérés sont pour la plupart comptabilisés comme des transferts comme le stipule le plan de compte des organismes de sécurité sociale. Néanmoins certains des flux traités ici ne sont pas comptabilisés comme des transferts mais correspondent à des prestations, comme la prise en charge de cotisations et de CSG pour assistantes maternelles et garde à domicile dans le cadre de la PAJE, ou des cotisations, comme la prise en charge des cotisations vieillesse des préretraités pour amiante. Les transferts présentés dans cette fiche sont répartis, pour chaque grande catégorie d’organismes (cf. tableau 1), entre transferts internes et transferts externes. Les transferts internes sont neutralisés dans la construction des agrégats de charges nettes et de produits nets de chaque grande catégorie (cf. fiche 7.3).  Dans ces agrégats seuls restent les transferts externes versés et reçus. Enfin, les totaux des transferts externes des régimes de base figurant dans cette fiche peuvent s’avérer différer différents des totaux présentés en fiche 1.1 et 2.1 du fait que certains flux considérés ici sont à la base comptabilisés comme des prestations ou des cotisations.
 
 <!-- p. 172 -->
-<!-- entete-page: 5 • DU REGIME GENERAL AUX AUTRES REGIMES DE BASE -->
 
 Les régimes vieillesse échangent 1,6 Md€ de transferts spécifiques à la branche, qui visent à faire correspondre au mieux les cotisations perçues par un régime aux retraites qu’il devra financer. Ainsi, des transferts au titre de validations de service sont versés par la CNAV aux régimes de fonctionnaires et des transferts pour affiliations rétroactives sont versés par ces régimes à la CNAV. Enfin, le transfert du personnel de l’Etat à la fonction publique territoriale conduit à d’importants transferts de cotisations et de prestations entre la CNRACL et la FPE (cf. fiche 6.6).
 
@@ -7987,7 +7864,6 @@ Les transferts internes aux régimes de base s’élèvent à près de 32 Md€ 
 En 2016, la suppression de la compensation bilatérale est en partie compensée par l’augmentation des transferts d’équilibrage dans les transferts internes à la branche maladie.
 
 <!-- p. 173 -->
-<!-- entete-page: 5 • DU REGIME GENERAL AUX AUTRES REGIMES DE BASE -->
 
 ###### Tableau 2 ● Evolution des transferts versés et reçus par les régimes de base
 
@@ -8063,7 +7939,6 @@ Encadré 1 ● Présentation générale des mécanismes et rappels réglementair
 Encadré 2 ● Des calculs de compensation aux comptes des régimes Les montants de transferts de compensation au titre des différentes années, qui figurent dans les tableaux de cette fiche sont les montants versés au titre d’une année dont les versements se répartissent sur deux exercices. Ils diffèrent de ceux qui apparaissent dans les comptes, lesquels recensent pour chaque exercice comptable un acompte au titre de cet exercice et la régularisation au titre de l’exercice précédent. Ces montants sont donc corrigés des erreurs de prévision qui peuvent être importantes : les acomptes pour une année N calculés en fin d’année N ne sont régularisés qu’en fin d’année N+1. Les seuls résultats définitifs sont donc ceux de 2014, la régularisation définitive de l’exercice 2015 sera connue fin 2016. Les transferts comptabilisés dans les comptes correspondent donc aux acomptes au titre de l’exercice en cours et à la régularisation de l’exercice précédent. Les acomptes pour 2015 présentés dans le rapport correspondent à des transferts de compensation provisoires au titre de l'année 2015.
 
 <!-- p. 175 -->
-<!-- entete-page: 5 • DU REGIME GENERAL AUX AUTRES REGIMES DE BASE -->
 
 ###### Tableau 1 ● Les prévisions de transferts de compensation généralisée vieillesse par étage
 
@@ -8156,7 +8031,6 @@ Source : Direction de la sécurité sociale (SDEPF/6A)
 Les régimes spéciaux contributeurs regroupent la RATP, la CNIEG, la SNCF et la Banque de France. Les régimes spéciaux bénéficiaires regroupent le FSPOEIE, la CANSSM, l’ENIM et la CRPCEN. L'Etat regroupe les pensions civiles et militaires. Les professions libérales sont la CNAVPL et la CNBF.
 
 <!-- p. 176 -->
-<!-- entete-page: 5 • DU REGIME GENERAL AUX AUTRES REGIMES DE BASE -->
 
 ##### Les transferts de compensation vieillesse représentent près de 8 Md€
 
@@ -8181,7 +8055,6 @@ La compensation entre le bloc salarié et les régimes de non salariés (second 
 En 2015, le régime général a versé 5 Md€ de transferts de compensation, soit 64% de l’ensemble des versements (cf. graphique 2). La CNRACL (fonctionnaires territoriaux et hospitaliers), les régimes de professions libérales et le régime des pensionnés de l’Etat, avec respectivement 18%, 9% et 8% des transferts versés, sont les autres grands régimes contributeurs. 1 Compte tenu de la difficulté à établir les capacités contributives des régimes de non salariés dans des conditions identiques à celles des salariés, ce second étage de la compensation a été défini avec pour seul objectif de corriger les différences de structure démographique. 2 Le volume des transferts de compensation correspond à la somme des transferts versés. Le volume total des transferts de compensation est inférieur à la somme des volumes de transferts du premier et du second étage car les transferts versés par certains régimes salariés dans le second étage sont diminués des transferts reçus par ces régimes dans le premier étage.
 
 <!-- p. 177 -->
-<!-- entete-page: 5 • DU REGIME GENERAL AUX AUTRES REGIMES DE BASE -->
 
 ###### Graphique 3 ● Evolution du coefficient démographique des régimes contributeurs et des régimes bénéficiaires du second étage de la compensation démographique vieillesse
 
@@ -8241,7 +8114,6 @@ Les régimes bénéficiaires ont des montants négatifs
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 5 • DU REGIME GENERAL AUX AUTRES REGIMES DE BASE -->
 
 Le principal bénéficiaire est le régime des exploitants agricoles (43% des compensations reçues) du fait de l’importance du nombre de ses bénéficiaires au regard du nombre de ses cotisants. Le régime des salariés agricoles bénéficie de 29% des transferts et le RSI de 23%.
 
@@ -8266,7 +8138,6 @@ En effet, la modification des règles de répartition entre branches des cotisat
 La hausse du nombre de cotisants du RSI et de la CNAVPL se traduirait par une amélioration de leur ratio démographique (cf. graphique 3) et donc une plus forte contribution (ou un moindre bénéfice) aux transferts de compensation. Les transferts de compensation étant un jeu à somme nulle, ces évolutions se traduiraient par une baisse de la contribution des régimes salariés de l’ordre de 9%.
 
 <!-- p. 179 -->
-<!-- entete-page: 5 • DU REGIME GENERAL AUX AUTRES REGIMES DE BASE -->
 
 ###### Tableau 4 ● L’effet des transferts de compensation sur le solde de la CNAV et de l’Etat en 2015
 
@@ -8326,7 +8197,6 @@ Enfin, de nombreux régimes spéciaux bénéficient d’une subvention versée p
 En dehors du régime général, les régimes de base qui ne bénéficient d’aucun mécanisme d’équilibrage sont notamment la CNRACL, la CNAVPL, la CNBF et la branche vieillesse de la CRPCEN. Certains régimes n’en bénéficient que pour une partie des branches, tel que le régime des exploitants agricoles dont les branches AT et vieillesse ne bénéficient pas de mécanismes d’équilibrage, ou la CNIEG pour le financement de certains droits de retraite (cf. fiche 6.10).
 
 <!-- p. 181 -->
-<!-- entete-page: 5 • DU REGIME GENERAL AUX AUTRES REGIMES DE BASE -->
 
 Le cas particulier de la branche famille Contrairement aux autres branches de la protection sociale qui sont éclatées entre de multiples régimes, les comptes de la branche famille sont consolidés dans les comptes de la CNAF, bien que cette caisse partage la gestion de la branche avec d’autres régimes. Depuis 2014, la branche famille de la MSA est totalement intégrée dans les comptes de la CNAF. Les charges de prestations extralégales et de gestion administrative, ainsi que les cotisations qui les financent, qui apparaissaient encore dans les comptes de la branche famille de la MSA en 2013 ont été intégrées au compte de la CNAF.
 
@@ -8373,7 +8243,6 @@ Source : Direction de la Sécurité sociale (SDEPF/6A).
 Les zones grisées bleues indiquent que le risque n’est pas couvert par le régime ; les cases blanches indiquent qu’aucun mécanisme d’équilibrage n’est prévu. La branche famille ne figure pas dans ce tableau, ses comptes étant tous intégrés au régime général (voir encadré). (1) Plusieurs régimes ont une branche maladie qui ne comporte que des prestations d'invalidité. Pour le risque maladie, les bénéficiaires de ces régimes sont rattachés à la CNAM. Ainsi, à compter du 1er janvier 2008, les agents titulaires actifs et retraités de la banque de France sont affiliés au régime général. (2) Ces transferts ne sont pas des dispositifs d’équilibrage au sens strict. Leurs montants reposent en effet sur des méthodes de calcul qui ne garantissent pas que l’équilibre des comptes soit rigoureusement atteint, même si le solde est proche de zéro. (3) Jusqu'en 2014, le RSI était équilibré par la Contribution de solidarité des sociétés (CSSS). Depuis 2015, avec la disparition progressive de cette recette fiscale, décidée dans le cadre de la LFRSS pour 2014, le RSI est intégré financièrement au régime général (4) Les transferts du FSV pour le SASPA fonctionnent sous forme d’acomptes prévisionnels et de régularisations relatives à l’exercice N mais comptabilisés en N+1. (5) L'article 59 de la Loi de Financement de la Sécurité Sociale pour 2016 institue la protection universelle maladie (PUMa). Ainsi à partir de 2016, la branche maladie de ces régimes est intégrée dans le compte de la CNAMTS. Les transferts d'équilibrage entre la CNAMTS et ces régimes et les mécanismes de compensation bilatérale disparaissent suite à l'intégration de leur branche maladie au Régime Général.
 
 <!-- p. 182 -->
-<!-- entete-page: 5 • DU REGIME GENERAL AUX AUTRES REGIMES DE BASE -->
 
 ##### Le principal mécanisme d’équilibrage est celui à la charge de l’employeur principal ; il représente 40 Md€ de flux financiers
 
@@ -8400,7 +8269,6 @@ A partir de 2016, le mécanisme de compensation bilatérale disparaît au profit
 [^1]: 1 Le fonds RATOCEM assure le rôle de payeur pour le compte du Ministère de la Défense des rentes accidents du travail et maladies professionnelles attribuées par le service des pensions des armées de La Rochelle aux ouvriers civils des établissements militaires.
 
 <!-- p. 183 -->
-<!-- entete-page: 5 • DU REGIME GENERAL AUX AUTRES REGIMES DE BASE -->
 
 ###### Tableau 2 ● Evolution des mécanismes d’équilibrage
 
@@ -8485,7 +8353,6 @@ Outre l’évolution spontanée de l’assiette, plusieurs autres facteurs ont d
 Par ailleurs, la légère baisse des exonérations ciblées a contribué positivement à l’évolution des cotisations. Cette baisse porte essentiellement sur les exonérations relatives aux travailleurs occasionnels – demandeurs d’emploi (TO-DE, 80% de l’ensemble des exonérations prises en charge par l’Etat) qui ont diminué de 7,4%. En 2015, l’emploi saisonnier a présenté une activité bien plus faible qu’en 2014 occasionnant une baisse considérable de ces exonérations. Un certain nombre de mesures décidées en loi de finances pour 2015 concernant les saisonniers (suppression du contrat vendange et exclusion des entreprises de travaux agricoles, ruraux et forestiers du champ TO-DE) alimentent également la baisse des exonérations.
 
 <!-- p. 187 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 1 ● Données générales
 
@@ -8548,7 +8415,6 @@ Source : DSS/SDEPF/6A – MSA
 Note : Suite au changement de mode de compensation de l’exonération sur les heures supplémentaires, les cotisations prises en charge par l’Etat à partir de  2015 intègrent cette exonération pour un montant de 40 M€.
 
 <!-- p. 188 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 En l’absence de progression du rendement des cotisations, l’évolution des produits est restée dynamique grâce à la CSG (cf. fiche 1.1) et à l’augmentation des impôts et taxes affectés au régime des salariés agricoles (+5,0%). Cette évolution reflète notamment la modification de la clé de répartition des droits de consommation sur les tabacs en faveur du régime, destinée à compenser les pertes de cotisations liées à l’augmentation des allégements généraux. La hausse des produits est également portée par la progression du transfert de compensation démographique vieillesse, en raison d’une dégradation plus marquée du ratio démographique du régime des salariés agricoles que dans les autres régimes, et des prises en charge de cotisations au titre du chômage par le FSV.
 
@@ -8573,7 +8439,6 @@ En 2016 et 2017, le besoin de financement devrait augmenter pour atteindre 0,9 M
 Les charges ont augmenté de 2,9% en 2015 (après une baisse de 1,4% en 2014). L’augmentation des prestations légales de la branche maladie (+4,1%) s’explique notamment par la croissance du nombre d’assurés (+2,5%). Les prestations exécutées dans les établissements sanitaires publics ont progressé de 6,0%, en raison du contrecoup de la régularisation négative sur la répartition des dépenses hospitalières inscrites en 2014 au titre de 2013. Les prestations exécutées en ville ont également progressé (+3,5%).
 
 <!-- p. 189 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 3 ● Branche maladie – maternité – invalidité – décès
 
@@ -8647,7 +8512,6 @@ Les charges ont augmenté de 2,9% en 2015 (après une baisse de 1,4% en 2014). L
 Source : DSS/SDEPF/6A – MSA
 
 <!-- p. 190 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 Elles sont portées par la hausse des honoraires et le versement d’indemnités journalières ainsi que par l’augmentation des dépenses de transports sanitaires. Le dynamisme des prestations d’invalidité (+3,4%), déjà observé en 2014 (+3,7%), s’explique par le relèvement progressif de 60 à 62 ans de l’âge minimal de départ en retraite. Celui-ci se traduit par des flux d’entrée en invalidité aux âges élevés plus importants et des durées plus longues de perception de la pension d’invalidité. Les charges de gestion courante ont diminué en 2015 (-7,0%) suite à un changement de clé de répartition en faveur de la branche maladie.
 
@@ -8676,7 +8540,6 @@ Au sein des prestations vieillesse, les évolutions sont contrastées : celles l
 En 2016, les prestations sociales de la branche devraient être orientées à la baisse (-0,8% en 2016). Cela s’expliquerait par une baisse de la pension moyenne plus forte que la hausse du nombre des bénéficiaires (+0,5%). En 2017, la croissance des prestations serait quasiment nulle : la revalorisation serait de 0,15% en moyenne annuelle ; la baisse du nombre de bénéficiaires serait importante (-1,4%) mais elle serait compensée par une augmentation de la pension moyenne imputable à la mise en œuvre, à compter du 1er juillet 2017, de la liquidation unique dans les régimes alignés qui tire à la hausse la pension des nouveaux retraités.
 
 <!-- p. 191 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Les produits de la branche sont favorisés par le dynamisme des transferts reçus et des hausses de taux de cotisation
 
@@ -8725,7 +8588,6 @@ En 2014, la situation financière du régime, toutes branches confondues, s’é
 En 2015, malgré la baisse des charges, la forte diminution des produits (-2,4%) a dégradé la situation financière du régime. Celle-ci résulte en premier lieu d'une baisse des cotisations : l’assiette s’est contractée significativement en raison de la diminution tendancielle des cotisants (-1,8% en 2015), mais surtout d’une baisse de l’assiette triennale moyenne de cotisation (-11%). Après avoir augmenté en 2011 et 2012, les revenus agricoles ont sensiblement diminué en 2013 (-11,6%) et en 2014 (-21%). A cette baisse s’ajoute plusieurs mesures d’aménagement des prélèvements sur les exploitants agricoles. L’abaissement de la cotisation minimale maladie s’est traduite par une perte de 48 M€ pour la branche maladie.
 
 <!-- p. 193 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 1 ● Données générales
 
@@ -8781,7 +8643,6 @@ En 2015, malgré la baisse des charges, la forte diminution des produits (-2,4%)
 Source : DSS/SDEPF/6A - MSA
 
 <!-- p. 194 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 De plus, dans le cadre du plan de soutien aux agriculteurs en difficulté, les exploitants agricoles ayant eu des revenus très faibles en 2014 ont eu la possibilité en 2015 d’opter pour le calcul de leurs cotisations sur la base des revenus de l’année précédente, à la place de l’assiette triennale de droit commun. Ce droit d’option a entraîné une baisse de 40 M€ des produits de cotisations. Les hausses des taux de cotisations vieillesse, issues du décret de décembre 2014, n’ont que très peu atténué ces pertes ; elles représentent un supplément de produit de l’ordre de 7 M€.
 
@@ -8808,7 +8669,6 @@ L’année 2015 a été une année atypique puisque malgré la baisse des béné
 Les produits de la branche ont par ailleurs été orientés en baisse plus marquée que pour les autres branches (-13,2%). Le recul des cotisations s’explique par les mesures d’allègements de cotisations qui ont principalement concerné la branche maladie : abaissement de l’assiette minimale de 800 SMIC à 11% du PASS au 1er janvier 2015 et mise en place d’un droit d’option pour les exploitants en difficulté dans le cadre des plans de soutien aux crises agricoles.
 
 <!-- p. 195 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 3 ● Branche maladie – maternité – invalidité
 
@@ -8862,7 +8722,6 @@ Les produits de la branche ont par ailleurs été orientés en baisse plus marqu
 Source : DSS/SDEPF/6A - MSA
 
 <!-- p. 196 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 Cette dernière mesure donne la possibilité pour les exploitants ayant eu de très faibles revenus en 2014 d’opter en 2015 et 2016 pour le calcul de leurs cotisations sur la base des revenus de l’année précédente, à la place d’un calcul fait sur l’assiette triennale.
 
@@ -8883,7 +8742,6 @@ En 2016 et 2017, le déficit devrait se réduire, les charges diminuant plus for
 ##### 6.2 • Régime des exploitants agricoles
 
 <!-- p. 197 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 Encadré 1 ● Branche AT-MP : un excédent en baisse depuis 2014 Le montant des prestations légales a fortement diminué en 2015 (-5,6% après +13,5% en 2014) en raison de la contraction des prestations exécutées en établissement. Elles avaient fortement augmenté en 2014 du fait d’une régularisation défavorable à la branche de 7 M€ au titre de l’exercice précédent. En 2015, en l’absence de régularisation, ces charges diminueraient fortement. Les prestations exécutées en ville qui intègrent les soins de santé et le versement d’indemnités journalières, sont en baisse (­3,0%), malgré l’extension du dispositif d’indemnités journalières aux collaborateurs de chefs d’exploitation. En 2016 et 2017, les prestations légales continueraient de diminuer (respectivement de -0,3% et -1,1%) en raison notamment de la baisse des effectifs de bénéficiaires (-2,7% et -2,5% respectivement). Les cotisations de la branche AT sont calculées de manière forfaitaire selon les catégories de risques ; après avoir stagné en 2014, elles ont diminué en 2015 (-1,8%) du fait de la baisse des effectifs de cotisants (-1,4%). Elles diminueraient moins fortement en 2016 et 2017, la baisse des effectifs de cotisants (-1,5% et -1,7%) étant partiellement compensée par une hausse de 1,0 % du montant forfaitaire de la cotisation.
 
@@ -8955,7 +8813,6 @@ Le besoin de financement du RSI a diminué en 2015 de près de 0,3 Md€. Cette 
 [^1]: 1 Dans le cas d’un paiement mensuel, le cotisant s’acquitte sur les premiers mois de l’année N (de janvier à avril) de ses cotisations prévisionnelles correspondant au douzième de sa cotisation annuelle de N-1, puis (de mai à décembre) d’un huitième du montant de cotisation ajustée dans le cas où il est débiteur vis-à-vis du régime (c’est à dire le cas où ses cotisation définitives calculées sur n-1 s’avèrent supérieures à la somme de ses cotisations prévisionnelles assises sur n-1 et qui sont déjà payées). S’il est créditeur, le RSI reverse au cotisant une régularisation unique en mai.
 
 <!-- p. 199 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 1 ● Données générales (y compris auto-entrepreneurs)
 
@@ -9038,7 +8895,6 @@ Le besoin de financement du RSI a diminué en 2015 de près de 0,3 Md€. Cette 
 ##### 6.3 • Régime social des indépendants (RSI)
 
 <!-- p. 200 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Une chronique des cotisations heurtée par l’impact des effets réglementaires et la modification du calendrier d’appel des cotisations
 
@@ -9065,7 +8921,6 @@ Le changement des modalités d’affectation de la CSG maladie assise sur les re
 En 2017, le rendement de CSG serait en diminution en contrecoup de l’inscription dans les comptes en 2016 d’un produit exceptionnel de CSG de 0,3 Md€. La contribution représenterait néanmoins toujours plus du tiers des produits du régime.
 
 <!-- p. 201 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 3 ● RSI – Charges et produits nets de la branche maladie
 
@@ -9096,7 +8951,6 @@ En 2017, le rendement de CSG serait en diminution en contrecoup de l’inscripti
 ##### 6.3 • Régime social des indépendants (RSI)
 
 <!-- p. 202 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Les prestations de la branche maladie
 
@@ -9117,7 +8971,6 @@ Les pensions de droits dérivés ont légèrement augmenté en 2015 (+0,1%, dont
 Encadré 2 ● Une situation contrastée entre branches en 2015 et 2016 La situation de la branche maladie du régime social des indépendants en 2015 doit s’apprécier avant son équilibrage par transfert de la CNAM qui compense son déficit hors indemnités journalières (jusqu’en 2014, c’était le produit de la contribution sociale de solidarité des sociétés, CSSS, qui jouait ce rôle). Le besoin de financement de la branche maladie du RSI s’est élevé en 2015 à 1,2 Md€ (+85 M€), en hausse par rapport à 2014. Les cotisations de la branche ont progressé plus faiblement que celle de l’ensemble du régime du fait de l’absence de hausse de taux et de l’impact baissier de la réforme des minimales. En 2016, l’importante augmentation du rendement de CSG affecté à la branche maladie du RSI (cf. supra) lui permettrait de dégager une capacité de financement de l’ordre de 1,6 Md€ et entraînerait l’inscription d’un transfert d’équilibrage vers la CNAM dans les charges de la branche. De manière équivalente, l’analyse de la situation de la branche vieillesse en 2015 doit se faire indépendamment du transfert d’équilibrage de la CNAV (ou du rendement de CSSS jusqu’à 2014). Après avoir augmenté en 2014, le besoin de financement des régimes vieillesse a fortement diminué en 2015 (­26%). C’est essentiellement le dynamisme du transfert de compensation généralisée qui explique l’amélioration de la situation de cette branche du RSI (+21% pour 320 M€). En 2016, c’est également la diminution de ce transfert de compensation (pour 180 M€ environ, cf. fiche 5.3) en parallèle avec la diminution des cotisations brutes (cf. supra) qui expliquerait un besoin de financement de la branche vieillesse à 1,4 Md€, en augmentation de 285 M€ par rapport à 2015.
 
 <!-- p. 203 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 3 ● RSI – Charges et produits nets de la branche vieillesse
 
@@ -9201,7 +9054,6 @@ Encadré 1 ● Présentation générale Le régime spécial de retraite des fonc
 Les droits des ressortissants du régime, définis par le CPCMR, ont fait l’objet de plusieurs réformes récentes. La loi du 9 novembre 2010 a prévu le relèvement progressif de deux ans des bornes d’âge à partir de juillet 2011, la mise en extinction du départ anticipé des parents de trois enfants et le rapprochement des règles du minimum garanti sur celles applicables au minimum contributif. En outre, la réforme de 2010 a abaissé la condition minimale d’accomplissement des services de 15 à 2 ans pour les personnels civils depuis 2011. Enfin, la réforme supprime, à compter de 2013, la faculté de validation des services accomplis en tant que non titulaire pour les agents civils titularisés. Toutefois, le décalage dans le traitement des dossiers explique la présence de charges et de produits sur la période. La loi du 20 janvier 2014 garantissant l’avenir et la justice du système de retraites a notamment prévu l’augmentation progressive de la durée de services et des durées exigées pour bénéficier de bonifications, le décalage d’avril à octobre de la date de revalorisation des pensions à l’exception des pensions d’invalidité, la création d’un abattement forfaitaire permettant de réduire le coût du rachat des années d’études pour les jeunes actifs et l’élargissement de la retraite anticipée pour les fonctionnaires handicapés. De plus, la réforme prolonge l’abaissement de condition minimale d’accomplissement des services de 15 à 2 ans pour les personnels militaires, cette mesure ayant un impact sur les comptes du régime à compter de 2017.
 
 <!-- p. 205 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 1 ● Données générales – Ensemble des risques
 
@@ -9266,7 +9118,6 @@ Source : DSS/SDEPF/6A- SRE et Direction du budget
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ##### Un net ralentissement de la cotisation d’équilibre de l’employeur en 2015
 
@@ -9291,7 +9142,6 @@ Les cotisations patronales, uniquement acquittées par les établissements publi
 [^1]: 1 La réforme de 2010 a entraîné 0,9 Md€ d’économies en 2015 et devrait en produire 1,2 Md€ en 2016. 2 Les affiliations rétroactives correspondent aux versements de cotisations de la FPE à la CNAV et l’IRCANTEC pour les agents titularisés n’ayant pas accompli le nombre minimum d’années de service pour bénéficier d’une retraite à la FPE. 3 La CNRACL a versé à l’Etat 573 M€ de cotisations perçues pour ces personnels. En contrepartie, l’Etat lui a versé 258 M€ dont 182 M€ au titre des pensions de retraite versées et 76 M€ au titre de la compensation démographique.
 
 <!-- p. 207 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 4 ● Contribution des principaux facteurs à l’évolution des cotisations d’équilibre
 
@@ -9353,7 +9203,6 @@ En 2015, les produits du régime sont constitués à hauteur de 40% de cotisatio
 Les prestations devraient demeurer stables en 2016 et progresser en 2017 (+1%). Les cotisations devraient augmenter de 1,3% en 2016 en lien avec une hausse du nombre de cotisants (+0,7%), qui se poursuivrait, mais à un rythme ralenti, en 2017. La CSG, désormais affectée aux régimes en fonction des sommes dues par les cotisants des régimes, chuterait de plus de 0,3 Md€. Toutefois, l’affectation au régime d’un produit exceptionnel en 2016 (cf. fiche 1.1) limiterait cette baisse. Compte tenu de ces éléments, le régime qui était jusqu’alors excédentaire deviendrait déficitaire en 2016 en raison essentiellement de la baisse de la CSG. En 2017, la baisse des recettes due à la diminution de la CSG et à la stagnation des cotisations accroîtrait le montant du transfert d’équilibrage versé au régime par la CNAM, qui passerait de 167 M€ en 2016 à 262 M€.
 
 <!-- p. 209 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 1 ● CNMSS – Effectifs de cotisants et de bénéficiaires
 
@@ -9467,7 +9316,6 @@ Encadré 1 ● Présentation générale Les agents titulaires des collectivités
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 2 ● CNRACL et FATIACL – Tous risques
 
@@ -9531,7 +9379,6 @@ Encadré 1 ● Présentation générale Les agents titulaires des collectivités
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ##### Un excédent qui se contracte
 
@@ -9550,7 +9397,6 @@ Le transfert de compensation démographique représente une charge de 1,5 Md€ 
 [^1]: 1 Fonds de compensation de la cessation progressive d'activité 2 La mise en extinction du départ anticipé pour les parents de trois enfants suite à la réforme de 2010 conduit toutefois à une baisse des dépenses en retraite anticipée pour le régime.
 
 <!-- p. 213 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 4 ● Branche vieillesse
 
@@ -9646,7 +9492,6 @@ Source : DSS/SDEPF/6A - Caisse des dépôts et consignations
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 Enfin, le transfert de cotisations versé à la FPE afin de neutraliser le coût de la décentralisation des agents de l’Etat vers les collectivités locales s’est élevé à 572 M€ en 2015 (-1%). Il est structurellement décroissant pour le régime à mesure que les agents décentralisés atteignent l’âge de la retraite (cf. encadré 2).
 
@@ -9667,7 +9512,6 @@ Représentant 96% des charges du régime, les allocations temporaires d’invali
 [^1]: 1 En effet, à salaire brut inchangé, en transformant une partie des primes versées aux fonctionnaires en traitement indiciaire, les cotisations sociales versées par ces derniers progresseraient mécaniquement et ce sur l’ensemble des agents concernés dès l’entrée en vigueur de la mesure. Par ailleurs, la pension de retraite étant calculée sur la base du traitement indiciaire lors de la liquidation, la transformation automatique des primes en points se traduirait également par une hausse de la pension versée aux futurs retraités. Toutefois, la hausse des prestations qui découle de cette mesure porte sur les flux des nouveaux liquidants ; l’impact est négligeable à court terme mais conséquent à moyen terme, contrairement à l’effet sur les cotisations qui joue dès le court terme. 2 Le transfert de cotisations en provenance de la CNAV s’élèverait à 225 M€, celui en provenance de l’IRCANTEC à 76 M€ et 185 M€ seraient des cotisations directement versées par les agents.
 
 <!-- p. 215 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Encadré 2 ● Le transfert de décentralisation
 
@@ -9783,7 +9627,6 @@ Source : DSS/SDEPF/6A - Caisse des dépôts et consignations
 Note de lecture : la distinction entre les deux branches du FSPOEIE, vieillesse et invalidité, étant conventionnelle, la présentation des résultats et des prévisions est faite toutes branches confondues.
 
 <!-- p. 217 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 2 ● Compte de résultat du FSPOEIE - Tous risques
 
@@ -9845,7 +9688,6 @@ Note de lecture : la distinction entre les deux branches du FSPOEIE, vieillesse 
 ##### 6.7 • Le FSPOEIE
 
 <!-- p. 218 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ##### Un régime démographiquement déficitaire financé en grande partie par une subvention d’équilibre
 
@@ -9876,7 +9718,6 @@ En 2016 et 2017, le transfert de compensation démographique augmenterait à nou
 [^1]: 1 Décret n° 2014-456 du 6 mai 2014 : sur 4 099 ouvriers des parcs et ateliers, 1 961 se sont affiliés à la CNRACL au 1er janvier 2015.
 
 <!-- p. 219 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 4 ● Branche vieillesse
 
@@ -9947,7 +9788,6 @@ Le régime de la SNCF est un régime démographiquement déficitaire avec une ba
 Le besoin de financement du régime a baissé en 2015 (cf. tableau 3) en raison d’une diminution des charges (-0,8%) combinée à une légère hausse des produits (0,5%). La contraction du nombre de bénéficiaires de l’ensemble des branches (-1,8% pour la maladie et -1,6% pour la vieillesse) explique la baisse simultanée de l’ensemble des prestations. Le recul des prestations maladie est amplifié par le contrecoup d’une régularisation des charges hospitalières l’année précédente. En 2015, les produits ont légèrement augmenté, soutenus par les hausses de taux de cotisation et la progression du produit forfaitaire de CSG.
 
 <!-- p. 221 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 1 ● Données générales
 
@@ -10037,7 +9877,6 @@ Le besoin de financement du régime a baissé en 2015 (cf. tableau 3) en raison 
 Source : DSS/SDEPF/6A et CPRPSNCF
 
 <!-- p. 222 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 La croissance des produits de cotisations en 2015 est entièrement imputable à la hausse des taux de cotisation vieillesse. La masse salariale a en effet diminué, la hausse du salaire moyen n’ayant pas suffi à compenser la diminution du nombre de cotisants. Les recettes de CSG affectées à la SNCF ont quant à elles progressé de 1,7% en 2015 après 3,0% en 2014 (cf. fiche 1.5).
 
@@ -10060,7 +9899,6 @@ En 2015, les produits ont augmenté de 0,9% portés par le montant de CSG affect
 Les cotisations sociales de la branche ont augmenté de 0,8%, reflétant la diminution de la part des cotisations couvrant les dépenses de gestion courante du régime. L’assiette des cotisations de la branche a quant à elle été stable, la diminution des effectifs de cotisants (-2,0%) étant compensée par une hausse (+2,0%) du salaire moyen. En 2016, les cotisations sociales de la branche devraient reculer (-1,3%) du fait d’une stabilité de la masse salariale et d’une hausse de la part des cotisations affectées à la gestion administrative. De même, les cotisations « invalidité » poursuivent leur recul (-11,7% en 2015 après -15,7% en 2014) du fait de la diminution des prestations invalidité servies. Elles devraient rester orientées à la baisse en 2016 et 2017. La contribution d’équilibre versée par l’entreprise et destinée à financer les charges relatives au service médical d’entreprise a augmenté en 2015 (+7,7% après +2,7% en2014). Cette hausse est liée à celle des dépenses du service médical de la SNCF (+3,9%) et à des dépenses en augmentation au titre du congé de paternité, la quote-part à la charge de la SNCF n’ayant pas été refacturée à la CNAF en 2015.
 
 <!-- p. 223 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 3 ● Branche maladie – maternité – invalidité – décès
 
@@ -10141,7 +9979,6 @@ Les cotisations sociales de la branche ont augmenté de 0,8%, reflétant la dimi
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Une branche équilibrée par la CNAMTS
 
@@ -10172,7 +10009,6 @@ Le besoin de financement est comblé par une subvention d’équilibre versée p
 [^1]: 1 Les pensions sont versées à terme à échoir. Toutefois, le passage, au 1er janvier 2016, d’un versement trimestriel à un versement mensuel des pensions entraîne une économie pour le régime lors du décès de l’assuré, les sommes versées postérieurement au décès ne donnant pas lieu à restitution au régime.
 
 <!-- p. 225 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 5 ●Branche vieillesse
 
@@ -10248,7 +10084,6 @@ Encadré 1 ● Présentation générale Le régime spécial des agents de la RAT
 ##### 6.9 • Régime spécial des agents de la RATP
 
 <!-- p. 227 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 1 ● Données générales
 
@@ -10303,7 +10138,6 @@ Encadré 1 ● Présentation générale Le régime spécial des agents de la RAT
 Source : DSS/SDEPF/6A et RATP
 
 <!-- p. 228 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ##### Jusqu’en 2015, la branche maladie était équilibrée par une contribution de la RATP
 
@@ -10332,7 +10166,6 @@ La RATP équilibre la branche AT-MP via une contribution en hausse de 2% en 2015
 [^1]: 1 Décret n° 2015-1881 du 30 décembre 2015 relatif au régime spécial de sécurité sociale de la Régie autonome des transports parisiens modifié.
 
 <!-- p. 229 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 3a ● Branche maladie
 
@@ -10404,7 +10237,6 @@ Source : DSS/SDEPF/6A et RATP.
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ##### La branche vieillesse est équilibrée par une subvention de l’État qui constitue plus de la moitié de ses recettes
 
@@ -10431,7 +10263,6 @@ A partir de 2016, les effectifs de cotisants demeureraient stables, et la masse 
 [^1]: 1 Les textes fondateurs du régime de la RATP ont acté l’alignement des taux de cotisations du Régime Spécial avec ceux du régime général et des régimes AGIRC et ARRCO.
 
 <!-- p. 231 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 5a ● Branche vieillesse
 
@@ -10508,7 +10339,6 @@ Présentation générale Depuis la loi du 8 avril 1946 de nationalisation de l�
 - les droits spécifiques passés relatifs aux activités régulées, mais également la soulte versée à la CNAV et les charges financières liées au décalage de trésorerie de la seule contribution tarifaire d’acheminement (CTA), sont financées par le produit de CTA perçue sur les prestations de transport et de distribution de gaz naturel et d’électricité régulées par l’État. Comme les autres régimes spéciaux, le régime spécial de retraite des IEG a été réformé en 2008 (allongement progressif de la durée d’assurance, création d’un mécanisme de décote/surcote, création d’un dispositif de retraite anticipée pour carrière longue) puis en 2011 lors de la transposition au régime spécial des mesures adoptées pour la fonction publique dans le cadre de la réforme des retraites de 2010 (relèvement progressif des âges de départ en retraite de deux ans, mis en œuvre à compter du 1er janvier 2017, mise en extinction du départ anticipé des parents de trois enfants). Le régime de retraite des IEG est également concerné par le décret du 2 juillet 2012, qui a assoupli le dispositif de retraite anticipée pour carrières longues mais ce dernier ne produira ses effets pour les assurés du régime qu’à partir du report progressif de l’âge de départ en retraite de 60 à 62 ans qui débutera en 2017. Les mesures adoptées dans le cadre de la loi du 20 janvier 2014 garantissant l’avenir et la justice du système de retraites ont été transposées au régime spécial des IEG par le décret n°2014-698 du 25 juin 2014. Elles prévoient notamment une augmentation progressive de la durée des services et des bonifications nécessaire à l'obtention du pourcentage maximum de la pension, le décalage d’avril à octobre de la date de revalorisation des pensions à l’exception des pensions d’invalidité et la création d’un abattement forfaitaire permettant de réduire le coût du rachat des années d’études pour les jeunes actifs, ou rendus applicables dans le cadre de décrets communs à l’ensemble des régimes (élargissement de la retraite anticipée pour longue carrière et pour les fonctionnaires handicapés). Par ailleurs, les cotisations des employeurs sont relevées chaque année entre 2012 et 2017 afin de prendre en compte les hausses de cotisations patronales et salariales prévues pour la CNAV dans le cadre du décret du 2 juillet 2012 (les cotisations salariales augmenteront en 2017). L’accord du 18 mars 2013 AGIRC-ARRCO et la loi portant sur les retraites du 20 janvier 2014 prévoient également des hausses de taux de cotisations salariales et patronales à compter de 2014 qui seront répercutées sur les taux du régime. Enfin, l’accord du 30 octobre 2015 se répercute sur le montant des prises en charge de prestations par l’AGIRC-ARRCO dans le cadre de l’adossement du régime en minorant notamment la revalorisation des pensions à court terme.
 
 <!-- p. 233 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 1 ● Données générales
 
@@ -10570,7 +10400,6 @@ Cotisations (1,1 Md€)
 Source : DSS/SDEPF/6A
 
 <!-- p. 234 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ##### Après plusieurs années excédentaires, la CNIEG serait en déficit à compter de 2016
 
@@ -10595,7 +10424,6 @@ A compter de 2017, le début de la montée en charge du relèvement de l’âge 
 [^1]: 1 L’accord du 18 mars 2013 s’est traduit par des revalorisations en moyenne annuelle en 2014 de 0,2% pour l’ARCCO et pour l’AGIRC de 0,13% en 2014. Le transfert reversé par l’AGIRC-ARCCO au titre de l’adossement des prestations est revalorisé selon les hypothèses du régime de l’AGIRC-ARCCO alors que les prestations adossées versées par la CNIEG sont revalorisées comme les pensions des régimes de base. Par conséquent, une partie de la revalorisation des pensions de la CNIEG n’est pas financée par les équivalents de pensions des régimes complémentaires et sera financée en 2014 au titre des droits spécifiques à la charge de la CNIEG. 2 Sachant que la revalorisation ne peut être négative, l’accord du 30 octobre 2015 entraînerait une absence de revalorisation des pensions servies par les régimes complémentaires en 2016 et en 2017 compte tenu de la sous indexation de 1 point par rapport à l’inflation qui évoluerait à hauteur de 0,1% et 0,8% respectivement.
 
 <!-- p. 235 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 2 ● Ensemble des risques
 
@@ -10663,7 +10491,6 @@ Source : DSS/SDEPF/6A et CNIEG
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### La progression des droits spécifiques conduit à un fort dynamisme des cotisations patronales
 
@@ -10690,7 +10517,6 @@ En 2016, la CNIEG serait en déficit et celui-ci se creuserait en 2017. La dynam
 Enfin, les risques invalidité et AT-MP, représentant 1,5% des charges nettes totales de la CNIEG en 2015, sont équilibrés par les cotisations des employeurs relevant de la CNIEG.
 
 <!-- p. 237 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Schéma 2 ● Décomposition des prestations vieillesse versées en 2015 selon leur mode de financement
 
@@ -10805,7 +10631,6 @@ Encadré 1 ● Présentation générale La protection sociale des mineurs a fait
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ##### Le besoin de financement de toutes les branches atteint 2,6 Md€ en 2015
 
@@ -10840,7 +10665,6 @@ Cependant, la baisse des effectifs de cotisants n’affecte que peu les recettes
 [^1]: 1 Décret n° 2010-975 du 27 août 2010.
 
 <!-- p. 240 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ##### La structure de financement de la branche maladie est profondément modifiée en 2016
 
@@ -10867,7 +10691,6 @@ En 2016, la mise en œuvre de la PUMa conduit à la suppression du mécanisme de
 Enfin, compte tenu du poids marginal des cotisations, la branche AT-MP est presque intégralement financée par un transfert de compensation en provenance de la CNAM-AT-MP.
 
 <!-- p. 241 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 3 ● Branches maladie et AT-MP
 
@@ -10899,7 +10722,6 @@ Enfin, compte tenu du poids marginal des cotisations, la branche AT-MP est presq
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ##### La branche vieillesse tendrait vers l’équilibre dès 2016
 
@@ -10932,7 +10754,6 @@ L’absence de produits exceptionnels en 2014 explique la forte progression de l
 [^1]: 1 Cette évolution s’entend après neutralisation partielle faite des charges exceptionnelles de la branche vieillesse en 2014 et en 2015, portant pour un montant de 84,6 M€ sur le provisionnement en 2014 – et symétriquement la reprise sur provision – d’un contentieux avec l’URSSAF. La comptabilisation du redressement Urssaf atteint 61,3 M€ en 2015. Compte tenu que la reprise de provision au titre du litige Urssaf en 2015 a atteint 50 M€, le contentieux entraîne une hausse des charges nettes du régime de 11 M€. Les charges et produits nets présentés ici sont consolidés de cette écriture quasi-symétrique. Hors consolidation, les charges brutes ont progressé de 0,9% et les produits bruts de 1% en 2014 (respectivement -5,3% et -4,8% en 2015).
 
 <!-- p. 243 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 4 ● - Branche vieillesse
 
@@ -11048,7 +10869,6 @@ Encadré 1 ● Présentation générale Les marins français bénéficient d’u
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ##### Le besoin de financement, toutes branches confondues, a sensiblement augmenté en 2015
 
@@ -11085,7 +10905,6 @@ Au total, la légère hausse des charges combinée à la diminution des produits
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ##### En 2015, le besoin de financement des branches maladie et AT-MP s’est à nouveau creusé, revenant à son niveau de 2013
 
@@ -11112,7 +10931,6 @@ Compte tenu de ces éléments, le besoin de financement a augmenté de près de 
 [^1]: 1 A titre d’illustration, la charge de prestations légales brutes maladie a progressé de 1,2% en 2015 ; nette des provisions et reprises sur provisions, ces dépenses ont progressé de 7,2% en 2015.
 
 <!-- p. 247 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 3 ● Branches maladie et AT-MP
 
@@ -11143,7 +10961,6 @@ Compte tenu de ces éléments, le besoin de financement a augmenté de près de 
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ##### Le besoin de financement de la branche vieillesse s’est stabilisé en 2015, et le déficit constaté en 2014 a été résorbé
 
@@ -11170,7 +10987,6 @@ Hors subvention d’équilibre, les produits de la branche se sont contractés d
 En 2016, après le contrecoup de la régularisation de 2015, le transfert de compensation augmenterait de nouveau, permettant de tirer à la hausse la progression des produits de la branche (+3,9% au total), dans un contexte de stabilité des cotisations sociales. En 2017, les ressources de la branche vieillesse demeureraient globalement stables.
 
 <!-- p. 249 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 4 ● Branche vieillesse
 
@@ -11222,7 +11038,6 @@ Le régime a connu en 2014 une deuxième année consécutive de déficit, la bai
 En 2015, la conjoncture du secteur s’est révélée nettement plus favorable pour les produits de la CRPCEN. La forte augmentation des cotisations sur émoluments des notaires reflète la croissance du chiffre d'affaires du secteur (+8,3%), tiré à la hausse par un marché immobilier particulièrement dynamique. Celui-ci a été favorisé par des prix de l'immobilier et des taux d'intérêt favorables aux acquéreurs, mais aussi par la mise en place, à compter du 1er septembre 2014, d’une réduction d’impôt en faveur de l’achat d’un logement neuf ou réhabilité destiné à la location (dispositif « Pinel »). Cette conjoncture favorable s'est également traduite par une croissance importante des effectifs de clercs de notaires (+1,5%). Les cotisations assises sur la masse salariale des clercs de notaire ont ainsi crû plus fortement qu'en 2014 alors que les hausses de taux de cotisations ont été plus faibles.
 
 <!-- p. 251 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 1 ● CRPCEN – Effectifs de cotisants et de bénéficiaires
 
@@ -11282,7 +11097,6 @@ En 2015, la conjoncture du secteur s’est révélée nettement plus favorable p
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 En 2016 et 2017, le marché de l'immobilier devrait rester bien orienté. Les chiffres du premier semestre 2016 montrent que les émoluments des notaires continuent de croître à un rythme soutenu et les embauches de clercs de notaire restent dynamiques. Les cotisations sur émoluments devraient croître de 3% en 2016 et 2,4% en 2017. La masse salariale augmenterait de 3% en 2016 et 2,3% en 2017. En conséquence, les produits de cotisations, qui continueraient de bénéficier des hausses du taux vieillesse, croîtraient à un rythme proche de 3%.
 
@@ -11309,7 +11123,6 @@ La santé financière du régime s’est nettement améliorée en 2015. Après u
 En 2016 et 2017, la hausse des produits de cotisations du régime demeurerait supérieure à celle des prestations et l’excédent dégagé par la branche vieillesse perdurerait.
 
 <!-- p. 253 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 3 ● Branche maladie
 
@@ -11421,7 +11234,6 @@ Les charges de prestations du régime des professions libérales progressent à 
 La dynamique des prestations est principalement portée par la croissance du nombre de bénéficiaires du régime, très rapide compte tenu du départ à la retraite des générations nombreuses du « baby-boom ». Le nombre de retraités de droit direct a ainsi augmenté de 6,6% en 2015. Toutefois, la réforme de 2010, qui occasionne des flux de départ heurtés d’une année sur l’autre, s’est traduite en 2014 et 2015, et se traduira encore en 2016, par de moindres départs en retraite qu’en 2013. Les effectifs de retraités de droit dérivé ont progressé de façon modérée en 2014 et 2015 mais devraient croître plus rapidement en 2016 et 2017, à un rythme légèrement supérieur à 2%.
 
 <!-- p. 255 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 1 Données générales
 
@@ -11500,7 +11312,6 @@ La dynamique des prestations est principalement portée par la croissance du nom
 Source : DSS/SDEPF/6A
 
 <!-- p. 256 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 La contribution de la pension moyenne à la hausse des droits propres a été légèrement négative en 2015 (-0,55 point) et le resterait en 2016 et 2017 (-0,5 point par an environ). Celle de la pension de réversion a été également légèrement négative en 2015 et le resterait en 2016 (-0,52 point) ; elle serait en revanche positive en 2017.
 
@@ -11525,7 +11336,6 @@ En 2016, le rendement des cotisations augmenterait de 10% principalement en rais
 En 2017 les cotisations seraient en diminution de 1,2%, du fait du contrecoup du double appel de cotisations de 2016. Compte tenu de l’augmentation des masses de prestations versées (+6,2%) et surtout de la hausse du versement effectué au titre de la compensation (+15%), le résultat net du régime s’établirait à 83 M€, en diminution importante par rapport à 2016 (-206 M€).
 
 <!-- p. 257 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 3 ● Contribution des facteurs à l’augmentation des charges et des produits
 
@@ -11672,7 +11482,6 @@ en millions d’euros et effectifs en fin d’année
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 3 ● Charges et produits nets, toutes branches, des autres régimes « spéciaux »
 
@@ -11764,7 +11573,6 @@ en millions d’euros et effectifs en fin d’année
 * Le régime de l’imprimerie nationale a été clôturé au cours de l’année 2014 suite au décès du dernier bénéficiaire. Le régime du port autonome de Bordeaux sera intégré à la CNAM au cours de l'année 2017.
 
 <!-- p. 260 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ##### Banque de France : la contribution de l’employeur continuerait à progresser
 
@@ -11789,7 +11597,6 @@ En 2016, le transfert d’équilibrage repartirait à la hausse. Les prestations
 Le solde du régime de la caisse nationale des barreaux français s’est dégradé parce que les dépenses, notamment les prestations sociales, ont progressé plus rapidement que les recettes. Il s’établit à 63 M€ contre 74 M€ en 2014. En 2016, l’excédent du régime (77 M€) serait en augmentation : la baisse des charges serait essentiellement imputable à la diminution du transfert que le régime verse au titre de la compensation démographique (83 M€ contre 89 M€ en 2015). L’excédent serait ramené à 72 M€ en 2017 en raison d’une plus forte augmentation des charges que des recettes (cf. tableau 8).
 
 <!-- p. 261 -->
-<!-- entete-page: 6 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 
 ###### Tableau 5 ● Banque de France – Évolution des charges et produits nets
 
@@ -11917,7 +11724,6 @@ Le solde prévisionnel du compte de l’ACOSS au 31 décembre devrait s’établ
 En 2016, les tirages devraient augmenter de 1,6 %, après 2,0 % en 2015. Les encaissements devraient quant à eux augmenter de 1,6 %, après 2,6% en 2015. Le ralentissement des encaissements globaux intervient notamment du fait de la mise en œuvre de la deuxième phase du pacte de responsabilité et de solidarité, et ce malgré l’augmentation de la masse salariale (+2,6% en 2016), la progression du salaire moyen par travailleur (+1,6%) et une amélioration du taux de restes à recouvrer dans le champ métropole.
 
 <!-- p. 265 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 <!-- tableau id=p265-t067 pages=265 -->
 - **Titre** : Tableau 1  ● Principales données de trésorerie de l’ACOSS depuis 2010
@@ -11954,7 +11760,6 @@ Source : ACOSS – prévision à fin juillet 2016
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 Au total, les encaissements s’élèveraient à 496,4 Md€ en 2016 alors que les tirages atteindraient 507,8 Md€, soit une variation de trésorerie hors reprise de dette de -11,4 Md€. Il s’agit toutefois de soldes prévisionnels arrêtés à fin juillet et sujets à évoluer en fonction des réalisations mensuelles.
 
@@ -11973,7 +11778,6 @@ Les charges financières prévisionnelles (environ 10 M€) proviennent essentie
 [^1]: 1 Arrêté du 3 mars 2011 relatif aux conditions de placement des disponibilités de l’Agence centrale des organismes de sécurité sociale.
 
 <!-- p. 267 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 <!-- tableau id=p267-t054 pages=267 -->
 - **Titre** : Tableau 3 ● Structure de financement depuis le début de l’année 2016
@@ -12041,7 +11845,6 @@ Concours de la CDC
 Source : DSS/ACOSS
 
 <!-- p. 268 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 Encadré 1 ● Les instruments de financement de l’ACOSS Avec un besoin moyen de financement prévisionnel de 25,3 Md€, en baisse par rapport à l’exercice 2015, la structure de financement de l’ACOSS pour 2016 fait une large place, comme lors des exercices précédents, aux instruments de marché, ce qui lui a permis de bénéficier du niveau exceptionnellement bas des taux d’intérêt à court terme. Les concours de la Caisse des dépôts et consignations Les relations entre l’ACOSS et la CDC sont régies par une convention couvrant la période 2015-2018 qui prévoit une structuration en trois niveaux pour les prêts accordés à l’ACOSS :
 
@@ -12054,7 +11857,6 @@ Encadré 1 ● Les instruments de financement de l’ACOSS Avec un besoin moyen 
 ##### 7.1 • Le financement des besoins de trésorerie de l’ACOSS
 
 <!-- p. 269 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 <!-- tableau id=p269-t054 pages=269 -->
 | Tableau 4 ● Résultats nets financiers 2015 et prévisions 2016 › en millions d'euros | - Tableau 4<br>- Résultats nets financiers 2015 et prévisions 2016 | - Tableau 4<br>- Résultats nets financiers 2015 et prévisions 2016 › en millions d'euros › 2014 | - Tableau 4<br>- Résultats nets financiers 2015 et prévisions 2016 › en millions d'euros › 2015 | - Tableau 4<br>- Résultats nets financiers 2015 et prévisions 2016 › 2016 (p) |
@@ -12131,7 +11933,6 @@ L’écart de 5,9 Md€ observé en 2016 entre la variation de trésorerie du r�
 [^1]: 1 Conformément à ce qui a toujours été pratiqué, la reprise de la dette des branches maladie, famille et vieillesse et du FSV par la CADES, prévue dans la loi de financement de la sécurité sociale de 2011, s’est traduite par des versements qui ne sont pas comptabilisés dans son résultat comptable : l’ACOSS a reçu 23,6 Md€ en 2016. 2 La variation de trésorerie de l’année N est la différence de la situation de trésorerie de l’ACOSS entre le 31/12 de l’année N et le 31/12 de l’année N-1. 3 Par rapport à la période d’emploi, les cotisations sur salaires sont le plus souvent encaissées le mois suivant pour les cotisants « mensuels » et le 1er mois du trimestre suivant pour les cotisants « trimestriels ».
 
 <!-- p. 271 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 -l’enregistrement comptable de certaines dotations du régime général à des fonds a lieu l’année de la parution du texte qui en fixe le montant, alors que les versements interviennent au rythme de leurs besoins ; en 2016 les dotations seraient proches des versements ;
 
@@ -12238,7 +12039,6 @@ Les prêts et dépôts de garantie (1,6 Md€, en diminution de 49 M€) compren
 [^1]: 1 L’acquisition d’un terrain et le démarrage de la construction du futur siège de la CCMSA ainsi que l’acquisition ou le développement de logiciels (MSA et RSI) expliquent l’essentiel de l’évolution à la hausse de ce poste en 2015 (+44 M€).
 
 <!-- p. 273 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 Encadré 1 ● Eclairages méthodologiques L’élaboration du tableau patrimonial repose sur une consolidation comptable des bilans des organismes compris dans son périmètre, après neutralisation des soldes réciproques au titre des relations financières entre ces organismes. Ces bilans sont établis selon les principes de la comptabilité générale (droits constatés), conformément au plan comptable unique des organismes de sécurité sociale, et font l’objet d’un audit annuel par la Cour des comptes (régime général) ou par des commissaires aux comptes (autres organismes). Pour des raisons techniques, les données utilisées pour l’établissement du tableau patrimonial ne recouvrent pas l’exhaustivité des régimes obligatoires de base de sécurité sociale qui figurent dans la liste triennale annexée au PLFSS en application de l’article L.O. 111-4 du code de la sécurité sociale. D’une part, cinq régimes n’ont pas de bilan, le principal étant le régime des agents de l’Etat qui ne donne pas lieu à l’établissement d’un bilan séparé de celui de l’Etat. D’autre part, en accord avec la Cour des comptes, ont été exclus les régimes dont le total du bilan est inférieur à 200 M€, à la condition qu’ils ne soient pas autorisés par la LFSS à recourir à des ressources non permanentes. Cette exclusion a un impact négligeable (0,1% du total du bilan avant retraitements). Par ailleurs, l’ACOSS est intégrée dans le périmètre du tableau patrimonial afin de retracer l’endettement du régime général dont l’agence centrale assure la gestion. Ces considérations de périmètre expliquent les écarts, d’un montant limité (107 M€), constatés entre le solde du tableau d’équilibre des régimes de base du dernier exercice clos présenté en LFSS et le résultat des régimes de base qui figure dans les capitaux propres du tableau patrimonial. Par ailleurs, les retraitements de consolidation effectués pour neutraliser les soldes réciproques entre organismes portent à titre principal sur :
 
@@ -12286,7 +12086,6 @@ Source : DSS/MCP
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 ###### 2.2 L’actif financier
 
@@ -12313,7 +12112,6 @@ Conformément au plan comptable unique des organismes de sécurité sociale (PCU
 [^1]: 1 Si dans la majorité des cas, les assurés relèvent à la fois d’un régime de base et d’un régime complémentaire, dans certains régimes spéciaux cette distinction n’a pas lieu et c’est le régime dit « de base » qui assure la totalité de la couverture obligatoire et enregistre à ce titre l’équivalent de réserves de régimes complémentaires (régime de la banque de France et CRPCEN, notamment).
 
 <!-- p. 275 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 <!-- tableau id=p275-t054 pages=275 -->
 | Tableau 2 ● Actif (en M€) en M€ | 2015 › Brut | 2015 › Amort. Dépréc. | 2015 › Net | 2014 › Net | variation 2014/2015 |  |
@@ -12360,7 +12158,6 @@ Source : DSS/MCP
 Encadré 2 ● Le traitement comptable de la soulte versée dans le cadre de l’adossement partiel du financement du régime des IEG à la CNAVTS Conformément au traitement défini en 2005 par le Haut Conseil de la comptabilité des organismes de sécurité sociale, la fraction de 40% de la soulte versée à la CNAVTS en 2005 par les employeurs des IEG, dont le FRR assure la gestion, n’a pas été enregistrée en produits au compte de résultat de la CNAVTS mais en produits constatés d’avance au bilan (PCA). Les conditions de reprise de ces PCA au compte de résultat seront fonction des modalités, qui seront à définir par convention avec la CNAVTS, de reversement de cette soulte par le FRR à compter de 2020. Le montant des PCA inscrits à ce titre dans le tableau patrimonial correspond à la valeur d’origine de la soulte (3 060 M€), majorée des gains réalisés et latents dans le cadre de sa gestion par le FRR (1 522 M€ au 31 décembre 2015). La fraction de 60% de la soulte qui fait l’objet d’un versement annuel de la CNIEG à la CNAVTS jusqu’en 2025 figure, pour la partie qui demeure à verser au 31 décembre 2015, dans les engagements hors bilan des deux organismes pour 2 583 M€. Les versements annuels sont enregistrés en produits et charges de l’exercice.
 
 <!-- p. 276 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 . Auparavant basée sur la prévision des encaissements de trésorerie de début d’année N+1, la nouvelle méthode d’estimation combine une partie certaine, correspondant aux produits réellement constatés en comptabilité en janvier N+1, et une partie estimative pour les produits rattachables à l’année N constatés postérieurement à janvier N+1, basée sur les données observées sur les exercices précédents. Ce changement de méthode explique plus de la moitié de l’augmentation constatée en 2015 (1,6 Md€).
 
@@ -12389,7 +12186,6 @@ En 2015, les déficits des régimes de base et du FSV ont continué à se rédui
 [^1]: 1 Les modalités d’enregistrement comptable ont été modifiées pour tenir compte du fait que ces opérations impactent directement et immédiatement la comptabilité de la CNAMTS. Ainsi, du côté des créances, les produits sont comptabilisés au moment de leur introduction auprès des organismes de liaison étrangers ou en produits à recevoir.
 
 <!-- p. 277 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 <!-- tableau id=p277-t068 pages=277 -->
 - **Titre** : Tableau 3 ● Passif  (en M€)
@@ -12436,7 +12232,6 @@ En 2015, les déficits des régimes de base et du FSV ont continué à se rédui
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 Le report à nouveau du régime général et du FSV, qui reflète les déficits des années antérieures à 2015, évolue dans son ensemble négativement en 2015 en raison de l’affectation des déficits 2014. S’agissant de la branche vieillesse du régime général et du FSV, le report à nouveau reste positif au 31 décembre 2015 (2,9 Md€) suite à la reprise des déficits 2014 par la CADES. Pour la branche famille du régime général, le report à nouveau est redevenu négatif du fait des résultats déficitaires de 2013 et 2014, non repris par la CADES (-3.2 Md€). Le report à nouveau de la branche maladie, du fait des résultats déficitaires 2013 et 2014, est négatif à hauteur de 13,1 Md€. Concernant la branche AT-MP, le montant des déficits antérieurs cumulés, qui ne sont pas repris par la CADES, s’est réduit de 1,8 Md€ à 1,0 Md€ en raison de l’excédent de 0,7 Md€ dégagé en 2014.
 
@@ -12463,7 +12258,6 @@ Au-delà de l’endettement stricto sensu, le passif financier de la CADES compr
 L’endettement financier brut de l’ACOSS s’établit à 32,5 Md€ au 31 décembre 2015 contre à 32,1 Md€ à fin 2014. Cette variation de 0,4 Md€ € traduit l’accroissement du financement apporté par l’ACOSS aux branches du régime général et du FSV au titre de leurs déficits 2015 (10,7 Md€), déduction faite de la reprise des déficits 2014 par la CADES à hauteur de 10 Md€ intervenue en 2015.
 
 <!-- p. 279 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 Encadré 3 ● Le schéma de reprise de dette par la CADES à compter de 2011 La loi organique relative à la gestion de la dette sociale précitée a autorisé à titre dérogatoire un schéma de reprise de dette susceptible de conduire à un allongement de 4 ans de la durée de vie prévisionnelle de la CADES. Dans ce cadre, la LFSS pour 2011 a prévu la reprise par la CADES d’un montant maximal de 130 Md€ de dette supplémentaire selon les modalités suivantes :
 
@@ -12476,7 +12270,6 @@ Même si la reprise des déficits de la branche vieillesse et du FSV reste prior
 ##### 7.3 • La situation patrimoniale des organismes de sécurité sociale
 
 <!-- p. 280 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 Les comptes des caisses nationales du régime général, qui n’ont pas la capacité d’emprunt et dont la trésorerie est gérée par l’ACOSS, affichent par ailleurs des dettes bancaires (4,6 Md€) qui correspondent aux ordres de paiements de prestations de janvier émis avant le 31 décembre mais non encore exécutés à cette date.
 
@@ -12493,7 +12286,6 @@ Les dettes à l’égard des entités publiques et organismes de protection soci
 Les autres passifs (14,2 Md€) comprennent principalement des produits constatés d’avance (5,5 Md€), au titre de la soulte versée à la CNAVTS dans le cadre de l’adossement des IEG (4,6 Md€, cf. encadré 2) et du dispositif de mise en réserve de recettes par le FSV prévu par la LFSS pour 2011 dans le cadre de la réforme des retraites de 2010 (0,9 Md€, cf. 2.2 supra). Ils comprennent également des dettes de gestion administrative et des comptes de créditeurs divers.
 
 <!-- p. 281 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 Encadré 4 ● La variation des capitaux propres en 2015 Les capitaux propres négatifs retracés dans le tableau patrimonial représentent le passif net de la sécurité sociale, c'est-à-dire la somme des déficits passés restant à amortir ou encore le montant des passifs – essentiellement financiers – qui demeureraient impayés si l’actif était entièrement réalisé. Pour l’essentiel, ce sont les résultats annuels – négatifs ou positifs – des régimes et organismes qui font varier les capitaux propres. D’autres éléments peuvent concourir à leur évolution mais ils sont strictement encadrés : il s’agit des changements de méthode et corrections comptables, des variations latentes de valeur du portefeuille du FRR dans le cadre des règles comptables qui lui sont propres et enfin des apports externes de ressources (dotations). Le tableau ci-dessous (en Md€) récapitule l’évolution des capitaux propres du tableau patrimonial en 2015 :
 
@@ -12547,7 +12339,6 @@ Les principales réserves qui demeurent concernent pour l’essentiel des élém
 Si une large part des régimes de base ainsi que le FSV voient leurs comptes certifiés sans réserve depuis plusieurs exercices, les comptes des régimes de base et des organismes concourant à leur financement sont tous certifiés, avec ou sans réserves, pour la deuxième année consécutive. Les réserves qui demeurent concernent pour l’essentiel leur dispositif de contrôle interne. Elles feront également l’objet de travaux approfondis au cours des prochains exercices.
 
 <!-- p. 283 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 <!-- tableau id=p283-t103 pages=283 -->
 - **Titre** : Tableau 1 ● Evolution des opinions sur les comptes depuis 2009
@@ -12585,7 +12376,6 @@ Les produits nets de la CNSA se sont élevés à 22,2 Md€ en 2015, en hausse d
 [^1]: 1 A l’exception de quelques structures relatives notamment à l’addictologie qui n’entrent pas dans le champ de la CNSA. 2 En 2006 est mis en place un objectif global de dépenses (OGD) délégué à la CNSA et financé par le montant d’ONDAM transféré par l’assurance maladie et par une partie des recettes dont bénéficie la CNSA (cf. encadré 1). 3 Article 70 de la loi de finances rectificative pour l’année 2015.
 
 <!-- p. 285 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 ###### Graphique 1 ● Répartition des produits nets de la CNSA en 2015
 
@@ -12644,7 +12434,6 @@ Encadré 2 ● Financement des établissements et services médico-sociaux pour 
 ##### 7.5 • Les comptes de la CNSA
 
 <!-- p. 286 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 Hormis cette contribution, la CNSA dispose aussi de recettes propres, à savoir en 2015, la contribution de solidarité pour l’autonomie (CSA), une fraction de CSG et, depuis 2013, la contribution additionnelle de solidarité pour l’autonomie (CASA), assise sur les revenus de remplacement. La LFSS pour 2013 a en effet instauré cette dernière contribution afin de financer les dépenses découlant de l’application de la loi d’adaptation de la société au vieillissement (loi ASV).
 
@@ -12669,7 +12458,6 @@ Par ailleurs, les dépenses au titre de l’objectif global de dépenses médico
 Les recettes propres de la CNSA progresseraient de 1,6%. Les recettes sur revenus d’activité serait portées par une progression de la masse salariale du secteur privé de 2,7%. Les recettes assises sur les revenus du capital progresseraient de 0,6%.
 
 <!-- p. 287 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 ###### Tableau 1 ● Evolution des charges et des produits nets de la CNSA
 
@@ -12763,7 +12551,6 @@ Le décret du 4 février 2016 a procédé à la régularisation du transfert eff
 Ont ainsi été repris en application du décret 2016-110 du 4 février 2016 et de l’arrêté de régularisation correspondant : les déficits 2015 de la CNAV et du FSV (4,2 Md€ minorés de 0,7 Md€ au titre de la reprise 2015) ; le reliquat du déficit 2013 de la CNAMTS (6,5 Md€) et le déficit 2013 de la CNAF (3,2 Md€) ; le déficit 2014 de la CNAMTS (6,5 Md€) et le déficit 2014 de la CNAF (2,7 Md€) ; une partie du déficit 2015 de la CNAM (1,2 Md€).
 
 <!-- p. 289 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 ###### Tableau 1 ● Reprises de dette par la CADES depuis l’origine
 
@@ -12813,7 +12600,6 @@ CRDS : 6,8 Md€
 CSG : 6,1 Md€
 
 <!-- p. 290 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 La dette totale transférée à la CADES depuis sa création jusqu’à fin 2016, s’établira ainsi à 260,5 Md€. Le dynamisme des ressources affectées à la CADES, (cf. encadré 1), associé aux opérations de reprise de dette mentionnées ci-dessus, devrait conduire à un résultat net de 14,4 Md€ en 2016, correspondant à l’amortissement de sa dette, ce qui porterait le montant total de la dette amortie à fin 2016 à 124,7 Md€. A la fin 2016, compte tenu de l’importance de la reprise de 2016, le montant de dette restant à rembourser serait de 135,8 Md€, soit un niveau supérieur à celui de fin 2015.
 
@@ -12852,7 +12638,6 @@ Encadré 2 ● Stratégie de financement de la CADES Pour faire face à ses enga
 Les dernières simulations réalisées par la CADES indiquent que l’intégralité de la dette transférée pourrait être remboursée en 2024 alors que la date d’extinction de la caisse était estimée à 2025 dans les prévisions réalisées à l’occasion de la LFSS pour 2011, puis ramenée à 2024 en LFSS pour 2013. En effet, le rendement des recettes affectées à la CADES, le niveau exceptionnellement bas des taux d’intérêt, ainsi que la gestion active de la dette ont permis à la caisse de réduire la durée prévisionnelle d’accomplissement de sa mission.
 
 <!-- p. 291 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 ###### Tableau 2 ● Historique des reprises et de l’amortissement de la dette sociale
 
@@ -12920,7 +12705,6 @@ La performance du FRR, moins élevée en 2015 que les années précédentes, s�
 La performance globale depuis l’origine du fonds s’est ainsi en moyenne élevée à 4,1% par an, à un niveau stable par rapport à celle constatée à fin 2014 (4,2%). Depuis la date de démarrage du nouveau modèle de gestion (fin 2010), la performance annualisée s’établit à 5,5%.
 
 <!-- p. 293 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 ###### Graphique 1 ● Evolution de la structure de l’actif du FRR
 
@@ -12963,7 +12747,6 @@ La performance globale depuis l’origine du fonds s’est ainsi en moyenne éle
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 Source : DSS/FRR
 
@@ -12990,7 +12773,6 @@ Au 22 juillet 2016, une fois déduit le sixième versement de 2,1 Md€ à la CA
 A cette date, le portefeuille se décompose de la façon suivante : 49,4% d’actifs de performance (actions, obligations à haut rendement, dette des pays émergents) et 50,6% d’actifs obligataires et de trésorerie. La performance annuelle estimée depuis le 31 décembre 2015 s’élève à 2,5%, portant la performance nominale annualisée depuis l’origine du fonds à 4,1%. La poche de performance enregistre une progression de 1,6% tandis que la poche de couverture, composée majoritairement d’actifs obligataires, affiche une performance de 3,2%.
 
 <!-- p. 295 -->
-<!-- entete-page: 7 • ELEMENTS COMPLEMENTAIRES -->
 
 <!-- tableau id=p295-t094 pages=295 -->
 - **Titre** : Tableau 3 ● Résultat du FRR depuis 2012
@@ -13056,7 +12838,6 @@ Le solde technique des régimes complémentaires est largement déficitaire sur 
 En raison d’excédents financier et exceptionnel élevés (respectivement +4,7 Md€ et +1 Md€), les régimes complémentaires ont largement couvert leur déficit technique en 2015. Compte tenu d’une hypothèse prudente sur les produits financiers, le déficit de ces régimes atteindrait 2,7 Md€ en 2016.
 
 <!-- p. 299 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 <!-- tableau id=p299-t071 pages=299 -->
 - **Titre** : Tableau 1 ● Prestations servies et population couverte par les régimes complémentaires obligatoires
@@ -13168,7 +12949,6 @@ En 2017, le déficit se résorberait sensiblement (+0,8 Md€) : d’une part le
 [^1]: 1 Le recul de l’âge légal a été transposé, pour l’ARRCO et l’AGIRC, par l’accord de mars 2011. Pour plus de détail sur ce dernier, se reporter à l’encadré 2 du rapport de la CCSS de septembre 2015. 2 Dans cette fiche, le résultat net est décomposé en un solde financier, un solde exceptionnel et un solde technique. Ce dernier correspond à la différence entre cotisations et prestations augmentée des transferts reçus et versés, ainsi que des charges et produits de gestion courante. 3 A la fin de l’année 2015, le niveau des réserves de l’ARRCO était de 56 Md€.
 
 <!-- p. 301 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ###### Tableau 1 ● Données générales
 
@@ -13226,7 +13006,6 @@ Encadré 1 ● Présentation générale Suite à l’accord du 8 décembre 1961,
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ##### Après une diminution importante en 2015, le déficit technique s’améliorerait à nouveau en 2016 et 2017
 
@@ -13249,7 +13028,6 @@ Encadré 2 ● Masse salariale privée et assiettes de cotisation Les cotisants 
 ##### 8.2 • ARRCO
 
 <!-- p. 303 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ###### Graphique 1 ● Evolution de l’assiette des cotisations ARRCO et AGIRC et de la masse salariale du secteur privé
 
@@ -13325,7 +13103,6 @@ Source : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC-ARRCO.
 Note de lecture : La moindre revalorisation des pensions en 2016 et le décalage au 1er novembre permettrait à l’AGIRC-ARRCO d’économiser 0,1 Md€ en 2016. La sous-indexation et le décalage en 2017 générerait une économie supplémentaire de 0,6 Md€.
 
 <!-- p. 304 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ###### Des produits en augmentation parallèlement à la progression de l’assiette et des transferts croissants en provenance de l’AGFF
 
@@ -13348,7 +13125,6 @@ Encadré 4 ● Evolution des transferts reçus de l’AGFF La réforme des retra
 ##### 8.2 • ARRCO
 
 <!-- p. 305 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ###### Graphique 3 ● Transferts de l’AGFF vers l’ARRCO et l’AGIRC et évolution du résultat de l’AGFF
 
@@ -13442,7 +13218,6 @@ En 2017, le résultat net s’améliorerait légèrement parallèlement au ralen
 [^1]: 1 Se reporter à l’encadré 2 de la fiche 7.3 de la CCSS de septembre 2015 pour plus d’informations.
 
 <!-- p. 307 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 Encadré 1 ● Présentation générale Le régime de retraite complémentaire des cadres (AGIRC, association générale des institutions de retraite des cadres) a été créé par la convention collective nationale du 14 mars 1947. Il est géré paritairement par les partenaires sociaux. L'assiette des cotisations est constituée de la « tranche B » des salaires, pour les rémunérations comprises entre le plafond de la sécurité sociale et quatre fois celui-ci, et de la « tranche C »,  pour la partie des rémunérations entre quatre et huit fois le plafond. L’AGIRC reçoit un transfert pour prise en charge de cotisation des chômeurs de l’UNEDIC, pour ses chômeurs indemnisés, et du FSV, pour les chômeurs indemnisés par l’allocation de solidarité spécifique. L’AGFF verse une prise en charge de prestations à l’AGIRC. L’AGFF finance les retraites complémentaires des retraités entre l’âge légal de départ en retraite (ou avant cet âge, en cas de retraite anticipée) et l’âge du taux plein automatique. Par ailleurs, à l’issue de chaque exercice annuel, l’excédent financier du fonds, après apurement de sa dette, est redistribué à l‘AGIRC et à l’ARRCO. Les recettes du fonds sont alimentées par une cotisation supplémentaire des assurés, dite cotisation AGFF, qui ne donne pas droit à points supplémentaires (cf. encadré 4, fiche 8.2). L’AGIRC entretient des transferts avec la CNIEG pour son adossement financier aux régimes de droit commun (cf. fiche 6.10). Ainsi, l’AGIRC prend en charge une partie des pensions versées par la CNIEG et la CNIEG lui reverse une partie des cotisations qu’elle recouvre. Enfin, l’AGIRC reçoit de l'ARRCO un transfert appelé « solidarité AGIRC-ARRCO » depuis 2004. Il s’agit d’une prise en charge du solde technique du régime de l’AGIRC au titre des opérations relevant de diverses branches professionnelles (et concernant les agents de maîtrise affiliés à l’AGIRC). Deux accords récents (accord du 13 mars 2013 et accord du 30 octobre 2015) ont modifié les règles en vigueur des deux régimes complémentaires AGIRC et ARRCO. Une présentation détaillée de ces accords et de leurs impacts financiers est présentée dans l’encadré 2 et le tableau 3 de la fiche 8.2.
 
@@ -13480,7 +13255,6 @@ Encadré 1 ● Présentation générale Le régime de retraite complémentaire d
 [^1]: 1 Faute de données infra-annuelles disponibles, les effectifs de retraités présentés ici correspondent en réalité à la demie-somme des stocks de bénéficiaires présents au 31 décembre de l’année et de l’année précédente. Le résultat de cette opération n’est égal à la moyenne annuelle que sous l’hypothèse que le flux entrant (liquidation) et sortant (décès) sont répartis linéairement sur l’année. Cette hypothèse n’est toutefois absolument pas réaliste en période de relèvement progressif de l’âge l’égal qui induit des effets non linéaires sur les dates de liquidations. Les évolutions présentées ici ne sont donc pas représentatives des fluctuations réelles des effectifs de bénéficiaires en moyenne annuelle.
 
 <!-- p. 308 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ##### Le déficit technique du régime se maintiendrait à un niveau important
 
@@ -13507,7 +13281,6 @@ Les transferts reçus de l’AGFF sont en baisse constante depuis 2010 (cf. enca
 ##### 8.3 • AGIRC
 
 <!-- p. 309 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ###### Tableau 2 ● Contribution à la croissance des charges et produits techniques
 
@@ -13626,7 +13399,6 @@ Parallèlement, l’assiette des cotisations a continué de progresser en 2015 (
 [^1]: 1 Les niveaux relativement élevés atteints en 2013 (84 M€) et en 2014 (78 M€) étaient liés à des plus-values découlant de cessions de titres d’OPCVM, dans le cadre des opérations de réallocation d’actifs, et en 2013, à des plus-values suite à des cessions immobilières.
 
 <!-- p. 311 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ###### Tableau 1 ● Données générales
 
@@ -13691,7 +13463,6 @@ locales (salariés)
 Source : Traitement Caisses des dépôts et consignations sur données IRCANTEC.
 
 <!-- p. 312 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 La croissance des cotisations dans leur ensemble a toutefois été réduite par la baisse des cotisations rétroactives. Ces cotisations  sont reversées à l’IRCANTEC pour le compte des fonctionnaires qui ne disposent pas d’une période suffisante pour ouvrir des droits à la retraite dans un régime de fonctionnaire. Le versement de ces cotisations leur permet d’acquérir des points qui leur serviront au moment du calcul de leur pension par l’IRCANTEC. La loi retraite de 2010 a ramené de 15 à 2 ans la durée minimale de service nécessaire pour ouvrir des droits à pension dans les régimes de titulaires de la fonction publique. Cette réduction se traduit par une diminution du montant des cotisations rétroactives.
 
@@ -13720,7 +13491,6 @@ Les transferts nets versés au titre de la validation de services auxiliaires so
 [^1]: 1 L’allocation moyenne dépend en premier lieu du nombre de points accumulés et d’autre part de la valeur d’acquisition du point. La première dépend de la carrière de l’assuré, alors que la seconde est revalorisée comme les pensions du régime général, donc en fonction de l’inflation.
 
 <!-- p. 313 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ###### Tableau 3 ● Evolution des charges et des produits nets
 
@@ -13778,7 +13548,6 @@ Encadré 1 ● Présentation générale Outre les régimes d’assurance vieille
 Encadré 2 ● Les fortes progressions des charges et produits constatées à compter de 2013 pour le RCI et RID  s’expliquent essentiellement par la modification du schéma comptable La très forte progression des charges et des produits nets en 2013 et 2014 résulte essentiellement des hausses notables observées sur les postes de charges et de produits exceptionnels. La croissance des charges exceptionnelles explique ainsi 44,7 points de la progression de 49,1% des charges nettes, tandis que la hausse des produits exceptionnels a contribué pour 36,5 points à la croissance de 32,8% de l’ensemble des produits nets. Ces très fortes évolutions résultent essentiellement du changement, au 1er janvier 2013, du schéma de comptabilisation des cessions et des remboursements de titres immobilisés. Cette modification vise à faire ressortir la sortie d’actifs et le prix de cession.
 
 <!-- p. 315 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ###### Tableau 1 ● RSI-RCI ● Régime complémentaire des indépendants (y compris auto-entrepreneurs)
 
@@ -13857,7 +13626,6 @@ effectifs en moyenne annuelle, montants en millions d’euros
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ##### Malgré une baisse de son résultat technique, le régime complémentaire des indépendants resterait fortement excédentaire en 2016 et en 2017
 
@@ -13880,7 +13648,6 @@ Le régime complémentaire des indépendants est caractérisé par une progressi
 Les charges de prestations seraient plus dynamiques en 2016 (+5,7%) et 2017 (+5,1%), en raison de la hausse des effectifs (3,7% en 2016 et 3,2% en 2017) et de mesures visant à améliorer les droits issus des anciens régimes, suite à leur fusion. Les revalorisations de la valeur de service du point de 0,08% en 2016 puis 0,15% en 2017 joueraient dans le même sens mais plus marginalement.
 
 <!-- p. 317 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ###### Tableau 4 ● RCI ● Régime complémentaire des indépendants
 
@@ -13950,7 +13717,6 @@ Les charges de prestations seraient plus dynamiques en 2016 (+5,7%) et 2017 (+5,
 ##### 8.5 • RSI complémentaire vieillesse et invalidité - décès
 
 <!-- p. 318 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ##### Des régimes invalidité-décès en déficit à partir de 2016
 
@@ -13975,7 +13741,6 @@ Les dépenses de ce régime, fermé depuis le 1er janvier 1998, sont en diminuti
 Jusqu’en 2014, les ressources étaient presque exclusivement composées de la CSSS, qui équilibrait le compte du régime depuis 2010. Suite à l’abattement de CSSS décidé dans le cadre du pacte de responsabilité, le RCEBTP ne reçoit plus de CSSS.
 
 <!-- p. 319 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ###### Tableau 6 ● RSI-AVA ● Régime invalidité-décès
 
@@ -14101,7 +13866,6 @@ Présentation générale Trois types de régimes viennent compléter la pension 
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ###### CNAVPL ● Régimes d’assurance vieillesse complémentaire obligatoire
 
@@ -14186,7 +13950,6 @@ Source : DSS/SDEPF/6A
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ##### Le solde des régimes vieillesse complémentaires est tributaire de leur solde financier et exceptionnel
 
@@ -14209,7 +13972,6 @@ Par contrecoup, l’agrégat des cotisations nettes diminuerait de 2,4% en 2016.
 Ainsi, l’écart de dynamique entre les prestations et les cotisations, la forte baisse des produits financiers et un résultat exceptionnel nul en prévision conduiraient, en 2016 et 2017, à une dégradation importante du résultat du régime.
 
 <!-- p. 323 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ###### CNAVPL ● Régimes d’assurance invalidité-décès
 
@@ -14267,7 +14029,6 @@ Ainsi, l’écart de dynamique entre les prestations et les cotisations, la fort
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ##### Hors solde financier, l’excédent des régimes invalidité-décès s’est établi à 0,1 Md€ en 2015 et serait quasi nul en 2016 et 2017
 
@@ -14292,7 +14053,6 @@ En 2016 et 2017, les prestations connaîtraient une progression plus dynamique q
 Ainsi, le rétablissement de la situation financière des régimes PCV se poursuivrait sur l’ensemble de la période : après 80 M€ d’excédents en 2014, ces régimes ont présenté un solde comptable positif de 156 M€ en 2015. En 2016 et 2017, ce solde s’établirait respectivement à 109 puis 117 M€.
 
 <!-- p. 325 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 Les régimes des prestations complémentaires de vieillesse (PCV) Les caisses en charge des régimes de retraite des professions de santé gèrent également les régimes des prestations complémentaires de vieillesse pour les professions de santé conventionnées. Le montant des cotisations appelées et celui des droits qu'elles engendrent sont très variables d'un régime à l'autre. Les cotisations sont en partie prises en charge par l’assurance maladie. Le cadre juridique des cinq régimes PCV (médecins, chirurgiens-dentistes, auxiliaires médicaux, directeurs de laboratoire et sages-femmes) a été modifié par la loi de financement de la sécurité sociale pour 2006 de la manière suivante:
 
@@ -14373,7 +14133,6 @@ Présentation générale Le régime de retraite additionnelle de la fonction pub
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ##### Un régime au tout début de sa montée en charge
 
@@ -14430,7 +14189,6 @@ Les réserves accumulées par la CNBF lui permettent de dégager d’importants 
 L’excédent technique est compris entre 20 et 30 M€ sur la période considérée. La progression des prestations demeure dynamique compte tenu de la hausse des effectifs de bénéficiaires (+6,6% par an en moyenne entre 2014 et 2017) et de la hausse du nombre moyen de points acquis. Le régime complémentaire est jeune (créé en 1979) et donc la durée de carrière des nouveaux retraités augmente d’année en année. Cela se traduit par une hausse du nombre moyen de points acquis. Les cotisations progresseraient à un rythme soutenu parallèlement à l’évolution des effectifs. Les produits techniques seraient en forte hausse en 2016 (+10%) en raison du relèvement progressif des taux de cotisations prévu par la réforme de 2015.
 
 <!-- p. 329 -->
-<!-- entete-page: 8 • LES REGIMES DE RETRAITE COMPLEMENTAIRES -->
 
 ###### Tableau 1 ● Les comptes et les effectifs de la MSA exploitants (RCO)
 
@@ -14624,7 +14382,6 @@ m) Le président du conseil d'administration de l'Association générale des ins
 n) Un représentant désigné par la Fédération nationale de la mutualité française ;
 
 <!-- p. 334 -->
-<!-- entete-page: 9 • ANNEXES -->
 
 6° Le président du Centre national des professions de santé ainsi que cinq représentants des organisations professionnelles de médecins et trois représentants des établissements de soins désignés par le ministre chargé de la sécurité sociale ;
 
@@ -14719,7 +14476,6 @@ N. Membre du Conseil économique et social
 M. Jean-Pierre LABOUREIX Conseiller maître à la Cour des comptes
 
 <!-- p. 336 -->
-<!-- entete-page: 9 • ANNEXES -->
 
 ###### IV - ORGANISATIONS PROFESSIONNELLES, SYNDICALES ET SOCIALES
 
@@ -14748,7 +14504,6 @@ M. Alain FERETTI Administrateur de l’Union nationale des associations familial
 ##### ANNEXE 3
 
 <!-- p. 337 -->
-<!-- entete-page: 9 • ANNEXES -->
 
 ###### V - ORGANISMES DE SÉCURITÉ SOCIALE
 
@@ -14783,7 +14538,6 @@ M. Thierry BEAUDET Président de la Fédération nationale de la mutualité fran
 ##### ANNEXE 3
 
 <!-- p. 338 -->
-<!-- entete-page: 9 • ANNEXES -->
 
 ###### VI - CENTRE NATIONAL DES PROFESSIONS DE SANTÉ
 
@@ -14830,7 +14584,6 @@ M. Christian CHARPY Conseiller-maître à la Cour des comptes
 ##### ANNEXE 3
 
 <!-- p. 339 -->
-<!-- entete-page: 9 • ANNEXES -->
 
 <!-- tableau id=p339-t090 pages=339 -->
 - **Titre** : ADMINISTRATIONS INVITÉES

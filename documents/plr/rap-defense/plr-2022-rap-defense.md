@@ -28,7 +28,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -218,7 +217,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Défense
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Défense Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -237,7 +235,6 @@ Enfin, les efforts engagés pour améliorer les infrastructures et les condition
 Concernant la masse salariale, le titre 2 a présenté en fin d’exercice un solde à l’équilibre sur le périmètre hors CAS « Pensions », conséquence d’un pilotage fin de la masse salariale tout au long de l’année ainsi que d’abondements complémentaires en fin de gestion destinés à couvrir les surcoûts liés aux augmentations du SMIC et à celle du point d’indice de la fonction publique. Conformément à la LPM, l’année 2022 a vu la réalisation de la deuxième «  marche » de la nouvelle politique de rémunération des militaires (NPRM), caractérisée par la mise en œuvre de l’indemnité de sujétions d’absence opérationnelle (ISAO) et la mise en place des primes de commandement et de responsabilité militaire (PCRM) et de performance (PERF). S’agissant des effectifs, le niveau de recrutement a été exceptionnel en 2022 (27 707 ETP), signe de l’attrait des français pour les missions portées par le ministère. Il ne permet toutefois pas de compenser un volume de départs élevé, conduisant à la sous-réalisation du schéma d’emploi ministériel.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Défense Mission 11 -->
 
 ##### BILAN DES RÉFORMES
 
@@ -252,7 +249,6 @@ Dans le cadre de l’ambition opérationnelle 2030 fixée par la LPM 2019-2025, 
 - l’adaptation et le développement des systèmes numériques ministériels, dont notamment Source Solde (adaptation à la mise en œuvre de la NPRM) et SPARTA (système d’information relatif au recrutement des armées).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Défense Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 <!-- tableau id=p012-t149 pages=12 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU PLAN FRANCE RELANCE
@@ -295,7 +291,6 @@ Le troisième vise à renforcer l’utilisation des résultats de comptabilité 
 Enfin, le ministère des armées souhaite poursuivre ses efforts de professionnalisation de ses effectifs, notamment dans le cadre de la formation académique comptable et financière développée en interne.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Défense Mission 13 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -333,7 +328,6 @@ Enfin, le ministère des armées souhaite poursuivre ses efforts de professionna
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Défense Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -378,7 +372,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Défense Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -480,10 +473,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Défense Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Défense Mission 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -549,7 +540,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Défense Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 <!-- p. 19 -->
 
@@ -558,7 +548,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 144 : Environnement et prospective de la politique de défense
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Environnement et prospective de la politique de défense Programme n° 144 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -591,7 +580,6 @@ Par ailleurs, le programme d’investissement immobilier du service s’est pour
 La direction du renseignement et de la sécurité de la défense (DRSD) poursuit sa transformation en vue d’accélérer le cycle du renseignement et répondre aux nouveaux défis liés au retour de la confrontation entre États-puissances tout en maintenant sa vigilance sur l’ensemble du spectre des menaces.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Bilan stratégique Programme n° 144 21 -->
 
 Le chantier du nouveau bâtiment de 646 places de la direction centrale à donné lieu à la fin des travaux préparatoires et au début du gros œuvre. Après les travaux de démolition et de terrassement, la réalisation des fondations et du sous-sol a marqué le dernier trimestre.
 
@@ -628,7 +616,6 @@ Le plan d’engagements 2022 des études amont est conforme aux attendus du docu
 - des études concernant le démonstrateur de planeur hypersonique ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Environnement et prospective de la politique de défense Programme n° 144 Bilan stratégique PLR 2022 -->
 
 - des études préparatoires au renouvellement des capacités de la dissuasion ;
 
@@ -663,7 +650,6 @@ En 2022, au titre des relations internationales, la DGRIS a financé :
 - les dépenses de fonctionnement des missions et des représentations militaires auprès des organisations internationales.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Bilan stratégique Programme n° 144 23 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -682,7 +668,6 @@ En 2022, au titre des relations internationales, la DGRIS a financé :
 ##### INDICATEUR 3.1 : Délai de traitement des dossiers d'exportation de matériels de guerre
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Environnement et prospective de la politique de défense Programme n° 144 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -751,7 +736,6 @@ Numérateur : nombre de sites et d’entreprises inspectés dans la période co
 Dénominateur : nombre total de sites et de sociétés titulaires de marchés classés de défense à périodicité de contrôle échue dans la même période.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Objectifs et indicateurs de performance Programme n° 144 25 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -794,7 +778,6 @@ Mode de calcul :
 L’indicateur mesure chaque année la somme pondérée des augmentations de TRL démontrées par le franchissement de jalons effectivement atteints dans l’année, rapportée à la même quantité calculée sur les jalons prévus.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Environnement et prospective de la politique de défense Programme n° 144 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -839,7 +822,6 @@ Parmi les 9 jalons non validés :
 - 2 n’ont pas été franchis et nécessitent des essais complémentaires pour atteindre le niveau de maturité requis correspondant au TRL visé.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Objectifs et indicateurs de performance Programme n° 144 27 -->
 
 #### OBJECTIF 3 – Contribuer à l'autorisation et au contrôle des transferts des biens et technologies sensibles
 
@@ -868,7 +850,6 @@ Mode de calcul  : cet indicateur mesure le délai écoulé entre la date à laq
 L’amélioration de la performance de traitement des demandes d’exportation de matériels de guerre s’est poursuivie en 2022 et traduit l’effet de la simplification de l’instruction des demandes dans un contexte d’augmentation globale des demandes (+8 %). Le rééquilibrage constaté depuis 2021 entre le nombre de nouvelles licences, les modificatifs et les prorogations se poursuit au profit de ces deux dernières ce qui induit une instruction simplifiée des demandes.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Environnement et prospective de la politique de défense Programme n° 144 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -936,7 +917,6 @@ L’amélioration de la performance de traitement des demandes d’exportation d
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Environnement et prospective de la politique de défense Programme n° 144 29 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -969,7 +949,6 @@ L’amélioration de la performance de traitement des demandes d’exportation d
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Environnement et prospective de la politique de défense Programme n° 144 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p030-t136 pages=30 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -1024,7 +1003,6 @@ L’amélioration de la performance de traitement des demandes d’exportation d
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Environnement et prospective de la politique de défense Programme n° 144 31 -->
 
 <!-- tableau id=p031-t152 pages=31 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1064,7 +1042,6 @@ L’amélioration de la performance de traitement des demandes d’exportation d
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Environnement et prospective de la politique de défense Programme n° 144 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p032-t136 pages=32 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -1116,7 +1093,6 @@ L’amélioration de la performance de traitement des demandes d’exportation d
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Environnement et prospective de la politique de défense Programme n° 144 33 -->
 
 <!-- tableau id=p033-t136 pages=33 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1137,7 +1113,6 @@ L’amélioration de la performance de traitement des demandes d’exportation d
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -1177,7 +1152,6 @@ L’amélioration de la performance de traitement des demandes d’exportation d
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 35 -->
 
 <!-- tableau id=p035-t698 pages=35-36 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT (EN €)
@@ -1193,7 +1167,6 @@ L’amélioration de la performance de traitement des demandes d’exportation d
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p036-t245 pages=36 -->
 | Niveau | Description | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
@@ -1235,7 +1208,6 @@ L’amélioration de la performance de traitement des demandes d’exportation d
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 37 -->
 
 <!-- tableau id=p037-t136 pages=37 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1284,7 +1256,6 @@ La loi de finances rectificative n° 2022-1157 du 16 août 2022 a ouvert 50 M�
 La loi de finances rectificative n° 2022-1499 du 1er décembre 2022 a annulé 25,8 M€ en AE/CP sur le programme.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -1311,7 +1282,6 @@ Les rattachements de fonds de concours (20 M€ en AE/CP) et d’attributions d
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 39 -->
 
 ### Dépenses pluriannuelles
 
@@ -1327,7 +1297,6 @@ Les rattachements de fonds de concours (20 M€ en AE/CP) et d’attributions d
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p040-t164 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1361,7 +1330,6 @@ Les rattachements de fonds de concours (20 M€ en AE/CP) et d’attributions d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 41 -->
 
 ### Justification par action
 
@@ -1398,7 +1366,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 #### SOUS-ACTION
 
@@ -1447,7 +1414,6 @@ Les dépenses d’alimentation intègrent aussi bien les frais liés à l’alim
 L’OS AOP présente une sous-consommation de 34 % par rapport à la LFI en AE et en CP, soit respectivement 4 M€ et 4,1 M€.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 43 -->
 
 La consommation de l’OB « Déplacements et transports » porte habituellement des dépenses exécutées par le programme 178 « préparation et emploi des forces », couvert par un décret de virement sortant de l’ordre de 4 à 5 M€ suivant les années. En 2022, un changement de procédure est intervenu dans le calcul des remboursements. Par conséquent, le décret de virement n’a porté que sur la régularisation de l’année 2021 (0,3 M€), justifiant ainsi l’écart de consommation au regard de la LFI. Les crédits rendus disponibles ont ainsi été redéployés sur l’OS FAS.
 
@@ -1486,7 +1452,6 @@ L’exécution des crédits de l’OS FAS présente un écart par rapport à la 
 L’OS « Renseignement » se compose des investissements concourant aux activités opérationnelles de la DGSE positionnées sur les OB « Appui au renseignement » et « Renseignement ». Elle constitue son cœur de métier et l’essentiel de ses budgets exécutés, soit plus de 86 % en AE/CP. Il est à signaler que le solde des mouvements réalisés par décrets de virement et de transfert (abondements ministériels et interministériels) pour financer ces investissements représente près de 20 % du montant total exécuté hors TF sur ce périmètre budgétaire dédié aux activités du renseignement.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 ##### 2. ASPECTS FINANCIERS
 
@@ -1531,7 +1496,6 @@ Le service a procédé aux affectations sur TF des AE suivantes :
 - 76,4 M€ au titre de deux projets d’infrastructure sur différents sites franciliens.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 45 -->
 
 <!-- tableau id=p045-t142 pages=45 -->
 - **Titre** : À titre indicatif, le tableau ci-dessous récapitule les fonds de concours et les attributions de produits perçus :
@@ -1575,7 +1539,6 @@ Ces mouvements ont porté la ressource disponible à 25 M€ en AE et 36,1 M�
 L’OS AOP comprend les crédits de fonctionnement liés aux déplacements des personnels de la DRSD par voie aérienne ainsi qu’une partie des missions en métropole (billets de train).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 ##### 2. ASPECTS FINANCIERS
 
@@ -1620,7 +1583,6 @@ L’OS FAS supporte les dépenses de fonctionnement courant directement liées �
 L’OS FAS présente une sous-consommation de 0,1 M€ en AE (soit -5 %) et de 0,1 M€ en CP (soit -3 %) par rapport à la programmation initiale.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 47 -->
 
 L’augmentation de l’OB « Communication et relations publiques » de 0,1 M€ en AE (+17 %) et de 0,1 M€ en CP (+31 %) est liée à l’organisation de cérémonies non prévues.
 
@@ -1660,7 +1622,6 @@ La devise de la DRSD est « renseigner pour protéger ». Cette devise traduit
 Par rapport à la LFI, l’OS « Renseignement » présente une surconsommation de 1,5 M€ en AE (+7 %) et 1,3 M€ en CP (+4 %)
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 La surconsommation sur l’OB « Enquêtes – contrôles – sécurisation » s’élève à 0,4 M€ en AE (+11 %) et à 0,5 M€ en CP (+15 %). Elle est liée d’une part à une augmentation des dépenses de télécommunication sur les équipements radio et les systèmes de télécommunication en OPEX, et d’autre part, aux dépenses de carburant supérieures à la prévision en raison de l’augmentation des prix.
 
@@ -1686,7 +1647,6 @@ L’écart entre les prévisions et les recettes perçues est lié à des ventes
 ##### SYNTHÈSE ACTION 03
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 49 -->
 
 <!-- tableau id=p049-t136 pages=49 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2022 (EN €)
@@ -1733,7 +1693,6 @@ L’écart entre les prévisions et les recettes perçues est lié à des ventes
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p050-t161 pages=50 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Prospective de défense
@@ -1788,7 +1747,6 @@ L’écart entre les prévisions et les recettes perçues est lié à des ventes
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 51 -->
 
 #### SOUS-ACTION
 
@@ -1838,7 +1796,6 @@ Les besoins de la sous-action 07-01 « analyse stratégique » sont couverts p
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 ##### OB « EPS »
 
@@ -1883,7 +1840,6 @@ Ces mouvements ont porté la ressource disponible à 23,1 M€ en AE et 17,3 M
 Les crédits portés par l’opération stratégique « Dissuasion » permettent de financer des études opérationnelles et technico-opérationnelles au profit des deux composantes de la dissuasion.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 53 -->
 
 ##### 2. ASPECTS FINANCIERS
 
@@ -1928,7 +1884,6 @@ En AE, les principales évolutions entre les prévisions LFI et l’exécution s
 - pour l’OB « Engagement-combat » (+0,9 M€), par le rattachement des études liées à la menace aux études capacitaires « TITAN » impliquant un nivellement depuis l’activité « études transverses » ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 - pour l’OB « Études transverses » (-1,2 M€), par le nivellement vers l’activité « Engagement-combat » et par le report en 2023 de travaux sur la menace capteurs ;
 
@@ -1981,7 +1936,6 @@ Un triple objectif est poursuivi :
 - susciter et accompagner l’innovation dans les domaines intéressant la défense, au travers de dispositifs de recherche coordonnés avec l’agence nationale pour la recherche (ANR), ou en favorisant la compétitivité et l’accès au marché de la défense aux PME/PMI et aux entreprises de taille intermédiaire (ETI).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 55 -->
 
 ##### 2. ASPECTS FINANCIERS
 
@@ -2021,7 +1975,6 @@ Dans le domaine du combat aérien, l’année 2022 a été marquée par la clôt
 Les études contribuant à la préparation des évolutions du Rafale se sont poursuivies et de nouveaux travaux d’études sur les capteurs ont été lancés.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 Dans le domaine des hélicoptères de combat et des aéronefs de transport, l’année 2022 a été marquée par le démarrage des essais en vol aux fins d’évaluation du système d’aide au pilotage. Par ailleurs, des résultats très prometteurs ont été obtenus sur les capacités d’autoprotection.
 
@@ -2064,7 +2017,6 @@ Dans le domaine terrestre, la suite des études d’architecture du futur systè
 Les résultats obtenus sur des études de traitement intelligent d’informations multi-capteurs permettent d’envisager une amélioration des capacités de détection à distance d’engins explosifs improvisés. D’autres résultats très encourageants ont été réalisés à la fois dans le domaine de la protection active embarquée et lors des évaluations du démonstrateur de camouflage adaptatif.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 57 -->
 
 Les résultats technologiques lancés dans le cadre d’une étude européenne d’un missile de combat doté d’une capacité de tir au-delà de la vue directe ont permis d’atteindre les objectifs fixés, la démonstration finale a pu être réalisée.
 
@@ -2093,7 +2045,6 @@ Les travaux de la « Red Team » se sont poursuivis en 2022, afin d’élabore
 Le soutien à l’innovation interne au ministère des Armées et la prise de participation au capital de PME stratégiques via le fonds Definvest ont été maintenus en 2022. Au total, 10 M€ ont été versés sur ce fonds. Le fonds a investi dans les entreprises HPM (usineur), MASA (Simulation), Reflex CES (ingénierie des systèmes électroniques embarqués complexes), U-SPACE (solutions clé en main pour opérateurs de constellations satellitaires), OBSAM (expert de la gestion de l’obsolescence), Greenwaves Tech (processeurs à très faible consommation) et Agenium (intelligence artificielle embarquée).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 ##### OPÉRATION STRATÉGIQUE : DISSUASION
 
@@ -2140,7 +2091,6 @@ Par rapport à la LFI (294,6 M€ en AE/CP), la ressource a été modifiée en 
 - des mouvements internes au programme de 5 M€ en AE/CP ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 59 -->
 
 Ces mouvements ont porté la ressource disponible à 299,7 M€ en AE/CP.
 
@@ -2189,7 +2139,6 @@ La part de la sous-action n° 4 supportée par l’opération stratégique PPA 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 ##### Commentaires
 
@@ -2233,7 +2182,6 @@ Niveau OS Prévision LFI Consommation
 Prévisions
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 61 -->
 
 <!-- tableau id=p061-t161 pages=61 -->
 - **Titre** : ACTION 08 – Relations internationales et diplomatie de défense
@@ -2284,7 +2232,6 @@ En complément de la LFI (41,3 M€ en AE/CP), la ressource a été modifiée �
 - l’annulation de crédits par la loi de finances rectificative : -0,6 M€ en AE et -0,5 M€ en CP.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 Ces mouvements ont porté la ressource à 37,4 M€ en AE/CP.
 
@@ -2328,7 +2275,6 @@ Les crédits de l’OS FAS comprennent notamment :
 - les frais de mutation du personnel relevant de la direction générale de l’armement (DGA) affecté dans les missions de défense près des ambassades et plus généralement en poste permanent à l’étranger.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 63 -->
 
 ##### 2. ASPECTS FINANCIERS
 
@@ -2372,7 +2318,6 @@ En 2022, les ressources allouées ont permis de financer :
 - la participation du ministère des Armées (35 k€) au financement du fonctionnement de la Commission nationale pour l’élimination de mines antipersonnel (CNEMA).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 La sous-consommation sur l’OB (-1,4 M€ en AE/CP) est liée d’une part à l’annulation de crédits en loi de finances rectificative et d’autre part au retard pris suite à la crise sanitaire (limitation des déplacements, contraintes logistiques) dans la mise en œuvre et le renouvellement des études et projets menés dans le cadre du PMG7.
 
@@ -2381,7 +2326,6 @@ La sous-consommation sur l’OB (-1,4 M€ en AE/CP) est liée d’une part à 
 ##### AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2022 (EN €)
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 65 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2463,7 +2407,6 @@ La sous-consommation sur l’OB (-1,4 M€ en AE/CP) est liée d’une part à 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 Les subventions financées par le P144 et attendues par les opérateurs ont été obtenues dans leur intégralité, la levée partielle de la réserve du programme ayant été priorisée vers les opérateurs.
 
@@ -2476,7 +2419,6 @@ Au-delà des opérateurs dont le programme est chef de file, des financements on
 - des cofinancements de thèses.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 67 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2533,7 +2475,6 @@ L’écart à la prévision s’explique principalement par la sous consommation
 L’évolution à la baisse du schéma d’emplois des établissements du programme 144 est principalement imputable à l’École polytechnique (-29) qui connaît des vacances de postes en 2022 liés aux difficultés suivant la crise sanitaire et une baisse des ETP associés aux élèves polytechniciens en césure ou rentrés dans les corps.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p068-t152 pages=68 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -2550,7 +2491,6 @@ L’évolution à la baisse du schéma d’emplois des établissements du progra
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 69 -->
 
 ## Opérateurs
 
@@ -2585,7 +2525,6 @@ Si la première année d’exercice du COP est conforme aux principaux objectifs
 2022 est aussi pour l’établissement l’année de démarrage effectif du nouveau plan État-Région et plus particulièrement de sa partie immobilière (plan de rénovation énergétique, rénovation de la résidence des élèves et construction d’un bâtiment d’essais pour la robotique) pour laquelle toutes les conventions ont été signées avec les collectivités et des avances perçues.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p070-t149 pages=70 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2616,7 +2555,6 @@ Les ressources obtenues sont conformes aux prévisions suite à la levée de la 
 Des crédits supplémentaires sur le P144 ont été versés au titre de la revalorisation du point d’indice (155  k€) et de l’aide exceptionnelle de solidarité attribuée aux étudiants boursiers non bénéficiaires d’une aide personnalisée au logement (20 k€).
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 71 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -2666,7 +2604,6 @@ Le résultat est positif. Il est très au-dessus des prévisions et s’explique
 Ce bénéfice permet de dégager une capacité d’autofinancement de 2 930 k€ et ouvre la possibilité pour l’établissement de financer une partie des travaux prévus sur le campus.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p072-t141 pages=72 -->
 - **Titre** : TRÉSORERIE
@@ -2740,7 +2677,6 @@ Ce bénéfice permet de dégager une capacité d’autofinancement de 2 930 k�
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 73 -->
 
 <!-- tableau id=p073-t338 pages=73 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2793,7 +2729,6 @@ Ce bénéfice permet de dégager une capacité d’autofinancement de 2 930 k�
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLR 2022 -->
 
 (1) La réalisation reprend la présentation du RAP 2021.
 
@@ -2820,7 +2755,6 @@ Dans le domaine scientifique, elle est particulièrement investie dans le domain
 A l’international, l’école est engagée dans deux campus offshore :
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 75 -->
 
 - en Chine, à Shanghai l’école d’ingénieurs franco-chinoise SPEIT, programme international associant une des toutes meilleures universités de technologie chinoise SJTU et quatre partenaires français que l’ENSTA Paris représente (Ecole polytechnique, Telecom Paris, Mines Paris et ENSTA Paris) ;
 
@@ -2863,7 +2797,6 @@ Les ressources obtenues sont conformes aux prévisions suite à la levée de la 
 Des crédits supplémentaires sur le P144 ont été versés au titre de la revalorisation du point d’indice (159  k€) et de l’aide exceptionnelle de solidarité attribuée aux étudiants boursiers non bénéficiaires d’une aide personnalisée au logement (29 k€).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -2911,7 +2844,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 La capacité d’autofinancement 2022 est de 4 772 k€, à comparer à 3 112 k€ en 2021. Son niveau s’explique par le résultat d’exploitation et le niveau de dotations aux amortissements (3 949 k€), après déduction de la quote-part des subventions rattaches aux actifs (2 800 k€). Cette capacité d’autofinancement montre que l’ENSTA Paris est en mesure de financer son programme ambitieux d’investissement dans les infrastructures et les équipements de formation et de recherche.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 77 -->
 
 <!-- tableau id=p077-t141 pages=77 -->
 - **Titre** : TRÉSORERIE
@@ -2965,7 +2897,6 @@ La capacité d’autofinancement 2022 est de 4 772 k€, à comparer à 3 112
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p078-t141 pages=78 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3027,7 +2958,6 @@ La capacité d’autofinancement 2022 est de 4 772 k€, à comparer à 3 112
 La trésorerie et le fonds de roulement d’ENSTA Paris se situent au -delà de 15 000 k€. Cette situation permet de sécuriser l’école dans ses différents projets qui se poursuivront en 2023
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 79 -->
 
 <!-- tableau id=p079-t136 pages=79 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3071,7 +3001,6 @@ Le campus s’est enrichi avec la mise en service de l’Aérothèque Marie Marv
 L’institut a mis en place sa nouvelle organisation afin de répondre aux enjeux du COP (fusion des directions de formation, création d’une direction du développement et de l’innovation) tout en continuant à développer ses ressources propres.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p080-t149 pages=80 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3116,7 +3045,6 @@ Des crédits supplémentaires sur le P144 ont été versés au titre de la reval
 La SCSP allouée au titre du Ministère de l’Enseignement Supérieur de la Recherche et de l’Innovation a été augmentée au titre de la prolongation des contrats doctoraux, pour tenir compte des impacts de la crise sanitaire.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 81 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -3168,7 +3096,6 @@ Par symétrie, les ressources internes ont atteint en fin d’année un niveau p
 A noter, par ailleurs, la prise en compte dans les autres ressources d’un remboursement de crédit de TVA relatif à des droits acquis sur les années 2017 et 2018 pour un montant total de 2,26 M€.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLR 2022 -->
 
 Pour autant, et bien qu’en-dessous de la prévision, la capacité d’autofinancement (CAF) de l’exercice demeure confortable puisqu’elle atteint 2,8 k€ et permet à l’établissement, avec l’appui de la subvention pour charges d’investissement, de financer ses investissements et d’abonder le fonds de roulement en fin d’année d’un peu plus d’1 M€.
 
@@ -3212,7 +3139,6 @@ Le niveau de trésorerie atteint en fin d’exercice s’élève bien au-delà d
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 83 -->
 
 <!-- tableau id=p083-t130 pages=83 -->
 - **Unité** : (en milliers d'euros)
@@ -3276,7 +3202,6 @@ Le niveau de trésorerie atteint en fin d’exercice s’élève bien au-delà d
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p084-t127 pages=84 -->
 - **Unité** : (en milliers d'euros)
@@ -3324,7 +3249,6 @@ A noter une correction intervenue en 2022 pour tenir compte d’une mauvaise com
 L’institut a ainsi consommé le plafond d’emploi (595.72 ETPT) à hauteur de 96 %, grâce à un pilotage en amélioration constante de son processus RH, et dans la logique des Responsabilités et Compétences Élargies (RCE) mises en œuvre depuis 2021. Le taux de rigidité (Dépenses de personnels/recettes encaissés) reste stable à 59 %.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 85 -->
 
 #### OPÉRATEUR ONERA - Office national d'études et de recherches aérospatiales
 
@@ -3363,7 +3287,6 @@ Même si le niveau de la trésorerie non fléchée est faible à la fin de l’a
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLR 2022 -->
 
 En 2022, le programme 144 aura versé une subvention pour charges de service public (SCSP) de l’ordre de 111,5 M€ à l’ONERA, tenant compte d’une redotation de l’opérateur associée au contexte économique et à la renégociation salariale intervenue en 2022.
 
@@ -3415,7 +3338,6 @@ En 2022, le résultat net comptable et la capacité d’autofinancement associé
 Le niveau des investissements est inférieur à la prévision, la sous exécution étant principalement portée par des décalages dans l’exécution des deux opérations suivantes : PRISME et ATP.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 87 -->
 
 Cette sous exécution associée à une capacité d’autofinancement en ligne avec le résultat net comptable a conduit à une diminution du fond de roulement inférieur au niveau initialement prévu.
 
@@ -3469,7 +3391,6 @@ L’ONERA dispose en fin de gestion 2022 d’une trésorerie de 66,3 M€, prin
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p088-t141 pages=88 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3531,7 +3452,6 @@ Le tableau d’équilibre financier met en évidence les besoins et les moyens d
 En besoins de trésorerie, sur la ligne emprunts, l’ONERA n’a pas mobilisé les 12  M€ de l’emprunt BEI prévu au budget destinés à couvrir les dépenses du programme de rénovation des souffleries. Les opérations au nom et pour le compte de tiers recouvrent les opérations relatives à la TVA collectée et déductible. Elles retracent également les sommes qui transitent dans le cadre de programmes dont l’ONERA est coordinateur et qui sont à destination des autres partenaires, essentiellement sur programmes européens.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 89 -->
 
 Les opérations impactant la trésorerie dite fléchée concerne les travaux de renforcement du bâtiment de la soufflerie S1 à Modane-Avrieux, au plan ATP de rénovation des souffleries, le projet PRISME  et les travaux financés par le volet énergétique du plan de relance.
 
@@ -3565,7 +3485,6 @@ L’année 2022 marque le retour à la normale pour la vie de l’établissement
 En adéquation avec l’ambition du COP de démultiplier les impacts de la recherche, l’année 2022 a permis d’accélérer le développement des centres interdisciplinaires : E4C a bénéficié d’un don exceptionnel de 8 M€ de la part d’un mécène particulier, Hi ! PARIS a vu de nouveaux mécènes entreprises lui apporter leur soutien et E4H a été lancé. Les chercheurs de l’École ont été distingués pour leur excellence scientifique avec l’attribution de 8 ERC. Concernant l’innovation, le Drahi-X a incubé 35 startups.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLR 2022 -->
 
 Concernant le plan pluriannuel d’investissement, les deux opérations immobilières en cours ont connu des retards dus à des difficultés techniques : le bâtiment d’enseignement mutualisé devrait être livré au 2e semestre 2023 et le Pôle mécanique à l’automne 2023. L’école a signé fin 2022 un contrat de financement avec la Banque européenne d’investissement pour un emprunt à hauteur de 70 M€ dont les tranches de tirages s’étaleront entre 2023 et 2027. Cet emprunt permettra de compléter le financement de la rénovation du cœur historique de l’École et des laboratoires, en cohérence avec le schéma pluriannuel de stratégie immobilière 2022-2026 validé en septembre.
 
@@ -3609,7 +3528,6 @@ Enfin, l’École a poursuivi la modernisation de ses fonctions d’appui avec l
 Les ressources obtenues sont conformes aux prévisions suite à la levée de la réserve en fin d’année 2022.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 91 -->
 
 Des crédits supplémentaires sur le P144 ont été versés au titre de la revalorisation du point d’indice (835 k€).
 
@@ -3661,7 +3579,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 L’École polytechnique termine l’année 2022 avec un résultat comptable excédentaire de +4.6 M€, fruit du travail de redressement de ses comptes engagés depuis 2020. L’École est en croissance tant sur ses produits que sur ses charges par rapport à 2021 mais en deçà de sa prévision initiale. L’École demeure en 2022 dans une période d’investissement avec le développement des cursus Bachelors et MScT, la création de centres interdisciplinaires de recherche, la rénovation et la construction de nouveaux bâtiments sur le campus (cf : Schéma Pluriannuel de la Stratégie Immobilière approuvé fin 2022), la transformation de ses fonctions d’appui, la participation au développement de l’Institut Polytechnique de Paris.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p092-t213 pages=92 -->
 - **Titre** : TRÉSORERIE
@@ -3715,7 +3632,6 @@ L’École polytechnique termine l’année 2022 avec un résultat comptable exc
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 93 -->
 
 <!-- tableau id=p093-t141 pages=93 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3779,7 +3695,6 @@ L’École polytechnique termine l’année 2022 avec un résultat comptable exc
 Les opérations pour compte de tiers intègrent notamment : les encaissements et décaissements de TVA, le CIEDS pour les établissements partenaires (ENSTA et Télécom Sud Paris) et les travaux immobiliers conduits au profit de l’ENSTA (rénovation du centre de l’Yvette sur le plateau de Saclay).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLR 2022 -->
 
 La trésorerie s’élève à 53.0 M€ à fin 2022 dont 36.0 M€ de trésorerie fléchée. Avec un résultat comptable est de +4,4 M€, l’intégration du changement de méthode comptable relatif aux frais de scolarité qui vient porter une correction de -5,7 M€ au report à nouveau, une CAF de 14,2 M€, la capacité de l’École est confirmée dans la perspective d’un emprunt de 70 M€ (cf : SPSI) dont le premier tirage est prévu en 2023.
 
@@ -3813,7 +3728,6 @@ Créé par un décret du 31 mai 2019, l’Institut polytechnique de Paris (IP Pa
 Les écoles-membres ont adapté leurs modalités d’enseignement dans le contexte de crise sanitaire, en développant l’hybridation des formations notamment grâce à un financement du MESRI. IP Paris met l’accent sur le développement de la formation par la recherche, via notamment la mise en place de master PhD Tracks, grâce aux 4 financements Écoles Universitaires de Recherche (EUR) dont il a été lauréat. Après la création du centre interdisciplinaire E4C (Énergy for Climate) en 2019, du centre interdisciplinaire Hi ! Paris dédié à l’intelligence artificielle et à la science des données a lancé avec HEC Paris et le support d’entreprises et du CIEDS financé pour partie par le MINARM en 2020, IP Paris a lancé un nouveau centre interdisciplinaire Engineering for Health (E4H) en 2022. Le développement de ces centres commence à se traduire dans la trajectoire financière d’IP Paris via leurs contributions aux ressources propres de l’établissement.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 95 -->
 
 L’année 2022 est la troisième année d’exécution budgétaire de l’Institut Polytechnique de Paris. Le compte financier 2022 se caractérise par des recettes globalement en ligne avec le budget rectificatif 2022 approuvé par le conseil d’administration en septembre 2022, mais des dépenses décalées sur 2022, notamment des dépenses fléchées correspondant à des financements reçus en toute fin d’année (AMI Compétences et métiers d’avenir – Intelligence artificielle).
 
@@ -3839,7 +3753,6 @@ Les ressources obtenues sont conformes aux prévisions suite à la levée de la 
 Des crédits supplémentaires sur le P144 ont été versés au titre de la revalorisation du point d’indice (31  k€) et de l’aide exceptionnelle de solidarité attribuée aux étudiants boursiers non bénéficiaires d’une aide personnalisée au logement (3 k€).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -3893,7 +3806,6 @@ L’apport au fonds de roulement s’établit à 1 M€ ce qui conduit à un ni
 La trésorerie qui s’élève à 10,2 M€ fin 2022 se répartit entre 3,3 M€ de trésorerie fléchée et 6,9 M€ de trésorerie globalisée. Cet excédent de trésorerie permet de couvrir à la fois le niveau final de restes à payer qui s’inscrit à 5,1  M€ et le déficit budgétaire de 2,8 M€ inscrit au budget initial 2023, tout en ciblant un niveau de trésorerie de l’ordre de 4 mois de dépenses récurrentes en 2023.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 97 -->
 
 <!-- tableau id=p097-t201 pages=97 -->
 - **Titre** : TRÉSORERIE
@@ -3947,7 +3859,6 @@ La trésorerie qui s’élève à 10,2 M€ fin 2022 se répartit entre 3,3 M�
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p098-t141 pages=98 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -4001,7 +3912,6 @@ La trésorerie qui s’élève à 10,2 M€ fin 2022 se répartit entre 3,3 M�
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 99 -->
 
 <!-- tableau id=p099-t136 pages=99 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4031,7 +3941,6 @@ Le développement des emplois hors plafond financés sur ressources propres, per
 # PROGRAMME 178 : Préparation et emploi des forces
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Préparation et emploi des forces Programme n° 178 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4056,7 +3965,6 @@ En Méditerranée orientale, au Proche et au Moyen-Orient, les armées ont pours
 En océan Indien, le porte-avions Charles de Gaulle et son groupe aéronaval ont été déployés dans le cadre de la mission Antares, pour resserrer les liens avec nos partenaires stratégiques en Indopacifique.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Préparation et emploi des forces Bilan stratégique Programme n° 178 103 -->
 
 Sur fond d’enjeux climatiques croissants pour tous les petits pays du Pacifique Sud, les armées françaises ont été présentes dans la région, grâce à la complémentarité des forces de souveraineté et des moyens projetés. A titre d’exemple, en septembre 2022, un dispositif aérien d’envergure de sept appareils (chasseurs, ravitailleurs et avions de transports) a été déployé en Nouvelle-Calédonie, en moins de soixante-douze heures. Enfin, les armées françaises ont poursuivi, en 2022, leur contribution à la protection des Français sur le territoire national. Outre le dispositif Sentinelle, les armées ont contribué aux opérations Harpie de lutte contre l’orpaillage clandestin et Titan de protection du centre spatial guyanais lors des lancements de fusées, et ont été engagées durant l’été 2022 dans 23 départements au titre de l’opération Héphaïstos de lutte contre les feux de forêt, qui a d’ailleurs été renforcée devant l’ampleur des incendies dans des zones initialement non couvertes par cette opération comme en Gironde ou en Bretagne.
 
@@ -4085,7 +3993,6 @@ Enfin, le troisième impératif est de s’adapter aux mutations, afin de garder
 ##### INDICATEUR 3.1 : Taux de satisfaction des contrats opérationnels permettant d'assurer la fonction stratégique de protection
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Préparation et emploi des forces Programme n° 178 Bilan stratégique PLR 2022 -->
 
 ##### OBJECTIF 4 : Assurer la fonction stratégique intervention
 
@@ -4110,7 +4017,6 @@ Enfin, le troisième impératif est de s’adapter aux mutations, afin de garder
 ##### INDICATEUR 6.4 : Efficience bureautique
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 105 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4156,7 +4062,6 @@ Celui-ci s’appuie également sur les échanges réguliers qu’il entretient a
 En outre, la révision régulière des stratégies militaires opérationnelles par zone permet, à intervalles rapprochées, une revue des grands facteurs régionaux d’instabilité et de nos intérêts, augmentant encore notre appréciation globale de la situation, et autorisant ainsi une meilleure anticipation des aléas.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLR 2022 -->
 
 Toutes les crises ayant trait aux intérêts français font l’objet d’une vigilance accrue. Les risques d’extension de la menace terroriste font également l’objet d’analyses approfondies permettant de définir des mesures préventives, dans une approche interministérielle et interalliée. En dehors des zones de crises dans lesquelles les armées françaises sont directement impliquées, un travail d’anticipation formel est conduit pour préparer des options stratégiques en cas de dégradation sécuritaire, en particulier en Afrique centrale et occidentale.
 
@@ -4186,7 +4091,6 @@ Dans le contexte exigeant de la guerre en Ukraine, la baisse du taux de réactiv
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 107 -->
 
 Commentaires techniques
 
@@ -4227,7 +4131,6 @@ Plusieurs facteurs expliquent ce résultat :
 - enfin, le choix de privilégier la montée en gamme des formations dispensées, notamment pour répondre aux besoins croissants des partenaires en formations de leurs formateurs, a conduit à allonger la durée des DIO, privilégiant la qualité à la quantité.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 3 – Assurer la fonction stratégique de protection (sauvegarde)
 
@@ -4280,7 +4183,6 @@ Source des données  :
 Les états-majors d’armée et directions centrales.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 109 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -4321,7 +4223,6 @@ Le taux de réalisation de la couverture des zones de surveillance en mer est en
 En 2022, 331 décollages sur alerte ont été réalisés (avions de chasse et hélicoptères) avec un taux de réussite des interceptions de 100 %. Le nombre de décollages en nette hausse reflète la reprise du trafic aérien civil professionnel et de loisir. S’agissant de la couverture des zones de surveillance, le plan d’actions majeur lancé fin 2019 afin de consolider la posture permanente de sûreté aérienne (PPS-A) se poursuit et fait l’objet d’une attention particulière.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 4 – Assurer la fonction stratégique intervention
 
@@ -4376,7 +4277,6 @@ Source des données  :
 Les états-majors d’armée et les directions centrales.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 111 -->
 
 #### INDICATEUR
 
@@ -4435,7 +4335,6 @@ Les difficultés rencontrées se concentrent sur le parc artillerie. Cette situa
 Courant 2022, la méthode de calcul de l’indicateur a été modifiée pour prendre en compte une recommandation de la Cour des comptes. Cette modification, qui porte sur le périmètre HEM, explique l’essentiel de l’écart entre la prévision 2022 et le réalisé 2022. En effet, la quasi-totalité des moyens HEM étant mutualisée pour l’ENU ou la prévention et la gestion des crises, l’activation de l’HEM ne laissera qu’un nombre d’unités très limité en mesure de conduire une opération de gestion de crise. Des réductions temporaires de capacités (RTC) sont toutefois constatées sur les segments des bâtiments ravitailleurs, des FREMM et des SNA, et seront résorbées progressivement d’ici 2030 avec l’arrivée de nouveaux bâtiments (bâtiments ravitailleur de force (BRF), frégate de défense et d’intervention (FDI), SNA de type Suffren). Une disponibilité moyenne du parc des avions atlantique 2 est aussi constatée (montée en puissance du Standard 6).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLR 2022 -->
 
 Une amélioration du taux de satisfaction du contrat opérationnel pour cette fonction stratégique devrait ainsi intervenir à partir de 2030.
 
@@ -4476,7 +4375,6 @@ La crise liée au conflit russo-ukrainien a également eu pour conséquence une 
 Ce niveau d’activité et la priorisation de la tenue des alertes Dissuasion sur toutes les autres alertes ne permettent pas de tenir de façon nominale les alertes ENU (QRF1 et FIRI).
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 113 -->
 
 1 quick reaction force
 
@@ -4520,7 +4418,6 @@ La réalisation affichée de 99 % répond au niveau de disponibilité requis.
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commentaires techniques
 
@@ -4579,7 +4476,6 @@ Les données chiffrées proviennent de l’armée de Terre, de la Marine nationa
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 115 -->
 
 Commentaires techniques
 
@@ -4628,7 +4524,6 @@ Journée de préparation opérationnelle (JPO) et Journées de formation et d’
 Normes d’entraînement sur matériels terrestres majeurs  : l’année 2022 n’a pas connu de difficulté et a permis d’atteindre 63 % du taux de la norme d’entraînement. L’écart de 1 % s’explique par le contexte opérationnel du début d’année 2022 (décisions de ré-articulation du dispositif au Sahel et projection en Roumanie déjà mentionnées supra) qui a nécessité des adaptations rapides de la programmation de la préparation opérationnelle des unités.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLR 2022 -->
 
 Heures de vol des hélicoptères Terre  : cette année 2022 a permis la poursuite de l’amélioration du niveau de préparation opérationnelle des équipages de l’armée de Terre conformément aux ambitions de la LPM 2019-2025.
 
@@ -4667,7 +4562,6 @@ La modernisation du MCO terrestre se poursuit avec la mise en œuvre des systèm
 Chars LECLERC : le marché de soutien en service (MSS) n° 2 signé en 2021 permet de poursuivre le soutien de ce parc dans de bonnes conditions. Mais dans le même temps, l’entrée dans la phase de rénovation XLR avec une première tranche de 50 chars engendre un volume additionnel d’engins indisponibles avec des effets sur la DTO.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 117 -->
 
 EBRC dont AMX 10 RCR : la livraison des premiers JAGUAR a débuté en février 2022 (38 JAGUAR au standard RPQ0 livrés en décembre 2022). Si le vieillissement du parc AMX 10 RCR génère des tensions sur l’approvisionnement en rechanges, tensions accrues par les cessions récentes, le marché de soutien en service a cependant permis de faire progresser le niveau de disponibilité.
 
@@ -4696,7 +4590,6 @@ Autres bâtiments : la DTO est globalement conforme à la prévision (78 % pou
 Frégates : la DTO des frégates est restée globalement conforme à la prévision (57 % pour 59 % prévus) grâce à la très bonne tenue des frégates de défense aérienne compensant les conséquences des avaries rencontrées sur les frégates multi-missions (notamment sonar et système de combat) et sur les frégates de type La Fayette (usine électrique). La performance globale est toutefois limitée par la sensibilité des bâtiments aux aléas du domaine des armes- équipements. Un plan d’actions sur la performance du MCO des armes-équipements, incluant des acquisitions de rechanges critiques, a été lancé.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### Matériel aéronautique :
 
@@ -4723,7 +4616,6 @@ Hélicoptères de manœuvre et de combat : la performance des flottes Fennec et
 Systèmes de défense sol air (DSA) : la disponibilité de cet agrégat a été en tension du fait de l’engagement opérationnel fort en Roumanie et de pannes (maintenances curatives) au sein des unités de maintenance de l’AAE, lesquelles ont été confrontées à des difficultés RH et logistiques.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 119 -->
 
 #### OBJECTIF 6 – Renforcer l'efficience du soutien
 
@@ -4786,7 +4678,6 @@ L’indicateur de coût du maintien en condition opérationnelle (MCO) est déso
 Mode de calcul : la méthode de calcul de ces indicateurs fait l’objet d’un modèle transitoire qui aura vocation à s’affiner et se compléter au fil des ans.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLR 2022 -->
 
 MCO terrestre  :
 
@@ -4843,7 +4734,6 @@ Source des données  :
 Les données proviennent du service du commissariat des armées.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 121 -->
 
 #### INDICATEUR
 
@@ -4895,7 +4785,6 @@ Le coût moyen de la fonction MCO par jour de disponibilité est en hausse. Cett
 Le coût moyen constaté du MCO aéronautique à l’heure de vol en 2022 est resté maîtrisé, l’évolution étant essentiellement due à la hausse des indices économiques.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### Indicateur 6.3 « améliorer le soutien du combattant »
 
@@ -4908,7 +4797,6 @@ L’augmentation du ratio d’efficience bureautique s’explique par l’inflat
 Le nombre de postes bureautiques est en constante augmentation et la cible fixée pour 2023 (204  236 postes) devrait être atteinte.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Préparation et emploi des forces Programme n° 178 123 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4999,7 +4887,6 @@ Le nombre de postes bureautiques est en constante augmentation et la cible fixé
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Préparation et emploi des forces Programme n° 178 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p124-t596 pages=124-126 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -5086,7 +4973,6 @@ Le nombre de postes bureautiques est en constante augmentation et la cible fixé
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Préparation et emploi des forces Programme n° 178 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5172,7 +5058,6 @@ Le nombre de postes bureautiques est en constante augmentation et la cible fixé
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Préparation et emploi des forces Programme n° 178 127 -->
 
 <!-- tableau id=p127-t713 pages=127-129 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -5256,7 +5141,6 @@ Le nombre de postes bureautiques est en constante augmentation et la cible fixé
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Préparation et emploi des forces Programme n° 178 129 -->
 
 <!-- tableau id=p129-t436 pages=129 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5286,7 +5170,6 @@ Le nombre de postes bureautiques est en constante augmentation et la cible fixé
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Préparation et emploi des forces Programme n° 178 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p130-t152 pages=130 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5341,7 +5224,6 @@ Le nombre de postes bureautiques est en constante augmentation et la cible fixé
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Préparation et emploi des forces Programme n° 178 131 -->
 
 <!-- tableau id=p131-t309 pages=131 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -5380,7 +5262,6 @@ Le nombre de postes bureautiques est en constante augmentation et la cible fixé
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Préparation et emploi des forces Programme n° 178 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p132-t136 pages=132 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -5422,7 +5303,6 @@ Le nombre de postes bureautiques est en constante augmentation et la cible fixé
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Préparation et emploi des forces Programme n° 178 133 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5450,7 +5330,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -5543,10 +5422,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 135 -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 137 -->
 
 <!-- tableau id=p137-t141 pages=137 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2022 (EN €)
@@ -5583,7 +5460,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p138-t164 pages=138 -->
 - **Titre** : ÉCHÉANCIERS DES PAIEMENTS (EN €)
@@ -5631,7 +5507,6 @@ Report de crédits . En AE, les reports de crédits s’élèvent à 3 746,6 M
 Décrets de transfert. Le solde des transferts s’élève à 33,4 M€ en AE et 33 M€ en CP et concerne principalement :
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 139 -->
 
 - quatre transferts pour un montant total de 35,3 M€ en AE/CP en provenance du programme 105 « Action de la France en Europe et dans le monde », destinés notamment aux financements de formations et du pilier 2 de la facilité européenne de paix ;
 
@@ -5678,7 +5553,6 @@ Le rattachement des fonds de concours (13,6 M€ en AE et 47,3 M€ en CP) et 
 - la valorisation du patrimoine immatériel du ministère de la défense (9 M€ en AE/CP).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p140-t136 pages=140 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -5692,7 +5566,6 @@ Le rattachement des fonds de concours (13,6 M€ en AE et 47,3 M€ en CP) et 
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 141 -->
 
 <!-- tableau id=p141-t164 pages=141 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5726,7 +5599,6 @@ Le rattachement des fonds de concours (13,6 M€ en AE et 47,3 M€ en CP) et 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -5784,7 +5656,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 143 -->
 
 #### SOUS-ACTION
 
@@ -5827,7 +5698,6 @@ Les crédits d’activités opérationnelles (AOP) de la sous-action 10 financen
 Les crédits de fonctionnement et d’activités spécifiques (FAS) financent principalement :
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 - les contributions de la France au fonctionnement de la structure de commandement de l’OTAN ainsi que les contributions versées dans le cadre de l’UE (Facilité européenne pour la paix et Centre satellitaire de l’Union européenne) ;
 
@@ -5877,7 +5747,6 @@ L’écart entre la programmation et l’exécution pour les déplacements de pe
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 145 -->
 
 ###### OB « relations bilatérales et états-majors interalliés »
 
@@ -5916,7 +5785,6 @@ L’opération stratégique « Équipements d’accompagnement et de cohérence
 - équipements au profit de la politique des cessions.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p146-t142 pages=146 -->
 - **Titre** : 2. ASPECTS FINANCIERS
@@ -5959,7 +5827,6 @@ L’écart s’explique par des remboursements de prestations non planifiées.
 En 2022, la Direction du Renseignement Militaire (DRM) a intensifié ses actions dans le sens d’un meilleur traitement des données reçues (capteurs plus performants, accords avec les partenaires nationaux et internationaux), ce qui a imposé un changement de technologie d’hébergement et une extension à de nouveaux sites militaires pour mettre en œuvre de véritables outils de traitement de données massives. Les ressources allouées ont permis à la DRM d’héberger l’ensemble des données collectées et de faire du multi-Int (Renseignement d’origine image – Renseignement d’origine cyber – Renseignement d’origine humaine – Intelligence géospatiale – Renseignement d’origine électromagnétique), c’est-à-dire le croisement automatique de données du renseignement d’intérêt militaire provenant de différents capteurs par l’ajout d’outils performants tout en améliorant la disponibilité et la sécurité de l’accès à l’information pour la fonction interarmées du renseignement (FIR) et les théâtres d’opérations. Les efforts ont également porté sur les capacités d’exploitation avec le renforcement des moyens permettant de traiter la croissance des données liée à l’arrivée de nouveaux capteurs.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 147 -->
 
 Enfin, les ressources ouvertes en loi de finances rectificative (LFR) de fin de gestion au titre de la crise ukrainienne ont permis de financer le renforcement de la capacité de traitement d’images par intelligence artificielle, rendu nécessaire par le conflit.
 
@@ -6036,7 +5903,6 @@ u Description
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ##### Commentaires
 
@@ -6071,7 +5937,6 @@ Cette OS regroupe l’ensemble des dépenses liées aux acquisitions et à l’e
 La surconsommation en AE et CP constatée sur l’OS « Renseignement » résulte principalement de l’acquisition de licences supplémentaires pour le traitement automatisé d’images par intelligence artificielle, couverte par les ressources ouvertes en LFR de fin de gestion au titre de la crise ukrainienne et par une réallocation de 0,8  M€ provenant de l’OS « AOP ».
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 149 -->
 
 <!-- tableau id=p149-t155 pages=149 -->
 - **Titre** : FONDS DE CONCOURS, ATTRIBUTIONS DE PRODUITS
@@ -6112,7 +5977,6 @@ Outre les activités courantes dédiées à la mise en œuvre et la gestion des 
 Les crédits de l’OS AOP visent à assurer la disponibilité des SIC du ministère, ils se composent pour une large part de crédits de déplacement du personnel. Les crédits de l’OS FAS garantissent la disponibilité du matériel informatique des entités de la DIRISI. L’essentiel des crédits de cette OS financent les dépenses de soutien des ressources humaines et de fonctionnement courant.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ##### 2. ASPECTS FINANCIERS
 
@@ -6149,7 +6013,6 @@ L’agrégat fonctionnement affiche un écart positif de 0,9 M€ en AE et nég
 L’OS AOP présente une sous-consommation (-3,1 M€ en AE et -2,7 M€ en CP) qui traduit les arbitrages et les mesures d’efforts mises en œuvre par la DIRISI pour financer les dépenses supplémentaires portées par l’OS FAS.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 151 -->
 
 La sous-consommation de l’OB « déplacements et transports » (-1,8 M€ en AE et -1,5 M€ en CP) s’explique notamment par la généralisation des moyens de vidéoconférence mis en place suite à la crise sanitaire et ses conséquences en termes budgétaire des moindres déplacements et transport des matériels.
 
@@ -6186,7 +6049,6 @@ Les crédits liés à cette opération stratégique permettent à la DIRISI d’
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p152-t114 pages=152 -->
 | Niveau | Description | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écarts Consommat./ prévisions (4) = (3) - (1) - (2) |
@@ -6217,7 +6079,6 @@ L’OB « Sécuriser » présente une sous-consommation en AE (-2,8 M€). El
 La surconsommation en CP (3,7 M€) sur l’exercice résulte du règlement de commandes de matériel passées en 2020 et 2021 ayant fait l’objet de retard/ report de livraison du fait des crises internationales successives. Ces commandes sont liées à l’infrastructure de la passerelle du CTID (Centre Technique d’Interface DIRISI) pour un montant de 2,7 M€ et à la solution de supervision des actes d’administration du SI OSACA (Outils de Sécurisation des ACtes d’Administration du socle technique commun (STC) interarmées(IA)) à hauteur de 1,6 M€.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 153 -->
 
 L’OB « Soutenir » fait état d’une sous-consommation (-1,2 M€ en AE et -1,9 M€ en CP) qui s’explique pour l’essentiel par un transfert vers l’OS EPM destiné à répondre au besoin supplémentaire du soutien DESCARTES (1,5 M€) priorisé par la DIRISI.
 
@@ -6264,7 +6125,6 @@ La DIRISI a notamment à sa charge :
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ##### Commentaires
 
@@ -6314,7 +6174,6 @@ Cette opération stratégique permet la réalisation d’infrastructure opérati
 Niveau Description
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 155 -->
 
 <!-- tableau id=p155-t114 pages=155 -->
 |  |  |  |  |  |  |  |  |  |  |
@@ -6353,7 +6212,6 @@ Il n’y a pas eu de recette sur fonds de concours, attributions de produits ré
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p156-t141 pages=156 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS SUR TRANCHE FONCTIONNELLE
@@ -6403,7 +6261,6 @@ Il n’y a pas eu de recette sur fonds de concours, attributions de produits ré
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 157 -->
 
 <!-- tableau id=p157-t152 pages=157 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6444,7 +6301,6 @@ Il n’y a pas eu de recette sur fonds de concours, attributions de produits ré
 L’armée de Terre a maintenu, cette année encore, un haut niveau d’engagement avec près de 25 000 soldats en posture opérationnelle, soit le tiers de la force opérationnelle terrestre (FOT). En particulier, la ré-articulation du dispositif au Sahel ainsi que le renforcement de la posture dans l’Est de l’Europe, décidés en début d’année 2022, ont prouvé la polyvalence et la réactivité de l’armée de Terre dont les unités ont, dans le même temps, maintenu un entraînement exigeant et leur engagement actif dans l’opération Sentinelle. En effet, la projection sur court préavis d’un Groupement tactique interarmes (GTIA) en Roumanie, dès février, puis son renforcement avec une composante plus lourde en fin d’année, illustrent la capacité de l’armée de Terre à honorer son contrat opérationnel même si des réserves subsistent toujours sur certaines capacités (soutien, logistique, C2) dans le cadre de l’Hypothèse d’Engagement Majeur (HEM). Cette situation volatile du début d’année 2022 a nécessité des adaptations rapides du rythme des activités d’entraînement des unités. Ainsi, les indicateurs liés à la préparation opérationnelle atteignent, voire dépassent, les prévisions initiales : journées de préparation opérationnelle (JPO), journée de formation et d’entraînement (JFE), normes d’entraînement sur matériels majeurs, heures de vol des équipages d’hélicoptères. Sans remettre en cause l’entraînement, ni les missions opérationnelles, seule la disponibilité technique globale des parcs terrestres ne progresse pas en 2022, du fait de l’effet cumulé de trois facteurs : cessions de matériels « bons de guerre », moindre cadence de livraison de la génération SCORPION et révision du mode de calcul de la disponibilité technique.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES DE L’AGRÉGAT FONCTIONNEMENT
 
@@ -6491,7 +6347,6 @@ Autorisations d’engagement et crédits de paiement (en €)
 Les crédits exécutés en AOP sont supérieurs de 67,2 M€ à la ressource initiale en AE et de 57 M€ en CP. Le différentiel s’explique essentiellement par la participation de l’armée de Terre au renforcement de la posture dans l’Est de l’Europe, ainsi que par la hausse des coûts des carburants opérationnels.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 159 -->
 
 ###### OB « Activités et entraînement des forces »
 
@@ -6536,7 +6391,6 @@ Les dépenses de carburants opérationnels en 2022 sont supérieures à la prév
 Les crédits exécutés en FAS sont supérieurs de 26,1 M€ à la ressource initiale en AE et de 17,1 M€ en CP.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ###### OB « Mobilité des personnels »
 
@@ -6577,7 +6431,6 @@ Cette OB trace depuis 2022 les dépenses de fonctionnement du CNSD dans le cadre
 ##### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 161 -->
 
 ##### OPÉRATION STRATÉGIQUE : EPM (ENTRETIEN PROGRAMMÉ DES MATÉRIELS)
 
@@ -6612,7 +6465,6 @@ L’année 2022 a permis de soutenir la hausse de l’activité, tout en poursui
 Pour les autorisations d’engagement, les crédits exécutés en EPM sont inférieurs de 283 M€ à la ressource initiale. Cette présentation masque toutefois deux réalités distinctes. En premier lieu, il y a eu un sous-engagement notable en EPM aérien, compensé, en second lieu, par un sur-engagement important liés aux surcoûts OPEX, MISSINT, MISSOPS et à la mise en place de ressources supplémentaires en LFR.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 La surconsommation en CP est directement liée à la couverture des surcoûts OPEX, MISSINT et MISSOPS.
 
@@ -6659,7 +6511,6 @@ L’écart observé en AE (+105 M€) s’explique principalement par un rench�
 Concernant les CP, l’écart (+80 M€) est lié notamment à l’avancement de paiements initialement planifiés en 2023 (appels de fond des agences de l’OTAN).
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 163 -->
 
 ###### ACT « EPM matériel terrestre : TIGRE »
 
@@ -6709,7 +6560,6 @@ Le montant des engagements en EAC a atteint en AE un niveau de 442 M€, en hau
 Concernant les CP, la consommation des EAC est en baisse cette année (-20 M€). En effet, malgré la bonne couverture des besoins supplémentaires en OPEX, MISSINT et MISSOPS (+80 M€), l’armée de Terre a subi de nombreux retards sur son plan de livraison classique, essentiellement dans le domaine des munitions ( -70 M€) mais aussi dans le cadre de la transformation numérique (-14 M€).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ##### OPÉRATION STRATÉGIQUE : INFRA (INFRASTRUCTURES DE DÉFENSE)
 
@@ -6750,7 +6600,6 @@ Cette OB affiche une surconsommation de 1 M€ en AE et 0,7 M€ en CP qui s�
 - des études et travaux préparatoires pour l’opération de construction du bâtiment état-major de la 12 e BSMAT à Neuvy-Pailloux.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 165 -->
 
 ###### OB « Préparation opérationnelle du milieu aéroportuaire »
 
@@ -6811,7 +6660,6 @@ ainsi qu’à des opérations prioritaires et non programmées de mise aux norme
 En CP, la surconsommation de 13,2 M€ s’explique par l’actualisation du reste à payer en début de gestion 2022, dont l’écoulement est plus rapide que les prévisions réalisées en programmation militaire.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ##### Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en €)
 
@@ -6887,7 +6735,6 @@ Elle s’explique en outre par des attributions de produits résultant :
 - de cessions onéreuses de matériels plus importantes que programmées.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 167 -->
 
 ##### SYNTHÈSE ACTION 2
 
@@ -6927,7 +6774,6 @@ Elle s’explique en outre par des attributions de produits résultant :
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p168-t142 pages=168 -->
 - **Titre** : INFRA
@@ -6963,7 +6809,6 @@ Elle s’explique en outre par des attributions de produits résultant :
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 169 -->
 
 <!-- tableau id=p169-t161 pages=169 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Préparation des forces navales
@@ -7023,7 +6868,6 @@ Elle s’explique en outre par des attributions de produits résultant :
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -7040,7 +6884,6 @@ En 2022, la Marine nationale a contribué aux six fonctions stratégiques (diss
 - Asie – Pacifique (ASIE) : la Marine a déployé ponctuellement des unités de surface jusqu’en mer de Chine méridionale et orientale afin de faire valoir la liberté de navigation et de garantir une appréciation autonome de situation. La Marine a également contribué ponctuellement à hauteur d’une frégate et d’un avion de surveillance maritime à la mission ECC qui vise à faire appliquer l’embargo contre la Corée du Nord.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 171 -->
 
 ##### DÉPENSES DE L’AGRÉGAT FONCTIONNEMENT
 
@@ -7082,7 +6925,6 @@ En AE, l’écart est principalement dû à la notification anticipée d’une n
 En CP, la sous consommation s’explique principalement par une réception tardive des factures ne permettant pas leur paiement en fin de gestion 2022.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ###### OB « système d’information et de commandement »
 
@@ -7136,7 +6978,6 @@ Les paiements 2022 intègrent un report de facturation au titre l’année 2021,
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 173 -->
 
 L’OS FAS présente un différentiel entre la prévision LFI et la consommation de -2,0 M€ en AE et de +5,2 M€ en CP.
 
@@ -7179,7 +7020,6 @@ Cette dernière finance :
 - l’adaptation, la rénovation et le maintien en condition opérationnelle des servitudes communes aux différentes installations implantées sur les sites de la marine concourant à la composante sous-marine de la dissuasion ;
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 - l’entretien des infrastructures de la FANu concourant à la composante aéroportée de la dissuasion.
 
@@ -7222,7 +7062,6 @@ En 2022, la prise en compte d’un avenant sur un marché en cours d’exécutio
 L’opération stratégique « EPM » regroupe les ressources destinées aux opérations d’entretien des matériels de la force d’action navale, de l’aéronautique navale, des forces sous-marines, et des fusiliers marins et commandos, hors dissuasion.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 175 -->
 
 <!-- tableau id=p175-t154 pages=175 -->
 - **Titre** : 2. ASPECTS FINANCIERS
@@ -7267,7 +7106,6 @@ L’écart de – 0,5 M€ en AE et de – 0,4 M€ en CP est lié au décalag
 L’écart de -27,1 M€ en AE et -2,9 M€ en CP est lié au report en 2023 du contrat M9 de déconstruction de frégates et bâtiments de combat désarmés.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ###### OB « EPM terrestre Marine »
 
@@ -7312,7 +7150,6 @@ L’écart entre la LFI et l’exécution est de – 91,6 M€ en AE et – 6,8
 L’opération stratégique « EAC » regroupe l’ensemble des dépenses liées à l’acquisition et au suivi des petits équipements ou véhicules spécialisés des forces, et au recomplètement des stocks de munitions utilisés pour la préparation des forces.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 177 -->
 
 <!-- tableau id=p177-t140 pages=177 -->
 - **Titre** : 2. ASPECTS FINANCIERS
@@ -7349,7 +7186,6 @@ L’opération stratégique INFRA regroupe les ressources destinées à l’ense
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p178-t114 pages=178 -->
 | Niveau | Description | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) - (2) |
@@ -7395,7 +7231,6 @@ En CP l’écart de -7.9 M€ est lié à une facturation tardive et à la ré-
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 179 -->
 
 ##### FONDS DE CONCOURS, ATTRIBUTIONS DE PRODUITS
 
@@ -7436,7 +7271,6 @@ La réaffectation de recettes issues d’opérations d’assistance menées par 
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ##### AUTORISATIONS D’ENGAGEMENTS SUR TRANCHE FONCTIONNELLE
 
@@ -7492,7 +7326,6 @@ La réaffectation de recettes issues d’opérations d’assistance menées par 
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 181 -->
 
 <!-- tableau id=p181-t161 pages=181 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Préparation des forces aériennes
@@ -7561,7 +7394,6 @@ La réaffectation de recettes issues d’opérations d’assistance menées par 
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -7584,7 +7416,6 @@ L’opération stratégique AOP regroupe les ressources dédiées au soutien dir
 L’opération stratégique FAS regroupe les ressources destinées au soutien spécifique des forces et du commandement, distinct du soutien commun et du soutien général des forces, réalisés par les bases de défense et financés par la chaîne interarmées du soutien.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 183 -->
 
 ##### 2. ASPECTS FINANCIERS
 
@@ -7635,7 +7466,6 @@ Pour l’OB « déplacement et transports » : les dépenses de déplacement 
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 Pour l’OB « mobilité des personnels » : l’augmentation se justifie principalement par la hausse des coûts et du nombre de dossiers de changement de résidence.
 
@@ -7668,7 +7498,6 @@ Pour l’OB « flottes aéronautiques » : les écarts en AE et en CP résult
 Cette opération stratégique regroupe les crédits consacrés à l’entretien programmé des matériels des forces aériennes (hors dissuasion).
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 185 -->
 
 <!-- tableau id=p185-t140 pages=185 -->
 - **Titre** : 2. ASPECTS FINANCIERS
@@ -7709,7 +7538,6 @@ Pour l’OB « munitions aériennes » : la surconsommation en AE est justifi
 Pour l’OB « matériel terrestre » : la sous-consommation en AE s’explique par une notification du marché de soutien MARTHA prévu en 2022, qui a pu être réalisée en fin de gestion 2021 sur les crédits 2021. La surconsommation en CP correspond à la mise à disposition des surcoûts OPEX.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 Pour l’OB « FA RAFALE » : la surconsommation en AE et CP est due aux attributions de produits issues de la cession d’avions à la Croatie. Ces produits issus de cession ont permis l’acquisition de pièces de rechange, de pièces majeures et d’équipements pour le Rafale. La surconsommation est également en lien avec la ressource OPEX (EPM Rafale) et aux surcoûts liés aux missions de police du ciel menées à la forntière orientale de l’OTAN du fait de la crise ukrainienne (acquisition de lots de pièces de rechange pour les Rafales engagés) non prévue en LFI.
 
@@ -7752,7 +7580,6 @@ En CP, un décalage de livraison en munitions AASM a engendré une sous consomma
 L’opération stratégique « INFRA » recouvre les dépenses pour la construction, la modernisation et le maintien en condition (partie maintenance lourde) des infrastructures opérationnelles de l’armée de l’air et de l’espace. Il s’agit :
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 187 -->
 
 - des infrastructures opérationnelles destinées à la mise en œuvre des unités de l’armée de l’air et de l’espace, hormis les programmes d’infrastructure liés aux opérations d’armement, financés par le programme P146 ;
 
@@ -7796,7 +7623,6 @@ Pour l’OB « Préparation opérationnelle du milieu aéroportuaire » : sou
 La surconsommation en CP est liée aux ressources supplémentaires non prévues en LFI (utilisation de CP du fonds de concours C130J, réallocation de CP en provenance d’une autre unité opérationnelle du BOP air), à un transfert de ressources (décret de virement) depuis le programme 212 au titre de la « REORG AIR » qui porte sur les opérations de transformation de l’armée de l’air et de l’espace dans les domaines de la résilience des emprises, de la cohérence opérationnelle des sites, des opérations de transformation et de la condition du personnel.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p188-t208 pages=188 -->
 - **Titre** : Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en €)
@@ -7839,7 +7665,6 @@ Cet écart s’explique en particulier par les ADP croates Rafale non programmé
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 189 -->
 
 <!-- tableau id=p189-t128 pages=189 -->
 | Niveau | Description | Code | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
@@ -7902,7 +7727,6 @@ Cet écart s’explique en particulier par les ADP croates Rafale non programmé
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p190-t316 pages=190 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Logistique et soutien interarmées
@@ -7970,7 +7794,6 @@ Cet écart s’explique en particulier par les ADP croates Rafale non programmé
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 191 -->
 
 #### SOUS-ACTION
 
@@ -7985,7 +7808,6 @@ En 2022, le SSA poursuit la réalisation de ses deux programmes d’infrastructu
 En parallèle à ces programmes d’envergure, les opérations de sécurisation des hôpitaux militaires des armées (HIA) se sont poursuivies.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -8032,7 +7854,6 @@ Une ressource complémentaire de 17 M€ a servi à financer les opérations ma
 - HIA Percy : climatisation et réhabilitation du service de chirurgie orthopédique, réhabilitation du bâtiment 122, changement du réseau d’eau chaude sanitaire du monobloc hospitalier dans le cadre de la lutte contre la légionellose (10,8 M€).
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 193 -->
 
 Le PI « Médecine des forces » a consommé 14,2 M€ d’AE dont 12,4 M€ via des engagements sur TF. Cette ressource a servi à financer des opérations de :
 
@@ -8084,7 +7905,6 @@ Cette ambition a été mise en œuvre au travers des mesures principales suivant
 Dans un contexte de tension nationale hospitalière et de crise internationale, le SSA a ainsi préservé l’excellence du soutien sanitaire au profit des forces armées.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES DE L’AGREGAT FONCTIONNEMENT
 
@@ -8135,7 +7955,6 @@ Deux OB présentent des écarts significatifs en AE et/ou en CP.
 Cette opération supporte les dépenses relatives à l’acquisition de produits pharmaceutiques nécessaires à l’activité de soins. Par rapport à la prévision, l’exécution porte une hausse de +7,2 M€ en AE et +5,5 M€ en CP.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 195 -->
 
 L’écart est principalement consécutif à une hausse de l’activité liée aux molécules onéreuses et dispositifs médicaux implantables.
 
@@ -8180,7 +7999,6 @@ Si l’exécution est globalement conforme à la prévision en AE, la hausse de 
 L’OS FAS affiche une consommation supérieure de 9 M€ en AE et 13,3 M€ en CP, avec notamment deux principales OB concernées par les écarts :
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ###### OB « fonctionnement courant »
 
@@ -8224,7 +8042,6 @@ Cette OB correspond aux achats d’équipement opérationnels logistiques santé
 L’exécution 2022 affiche une consommation inférieure à la prévision initiale de 3,6  M€ en AE et en CP, qui s’explique principalement par :
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 197 -->
 
 - une baisse des recettes de -0,9 M€ sur cet OB en lien avec la baisse générale constatée sur les activités de soins (cf. fonds de concours, attributions de produits) ;
 
@@ -8272,7 +8089,6 @@ Les dépenses réalisées par les bases de défense couvrent des domaines très 
 Le nombre des BdD n’évolue plus depuis l’année 2020. Il est de 55 BdD (chacune correspondant à une unité opérationnelle), dont 45 en métropole et 10 en outre-mer et à l’étranger.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 La sous-action 05-82 porte aussi le soutien non spécifique des organismes de la direction générale de l’armement
 
@@ -8303,7 +8119,6 @@ Les crédits relevant de l’opération stratégique FAS, destinés à financer 
 Autorisations d’engagement et crédits de paiement (en €)
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 199 -->
 
 <!-- tableau id=p199-t142 pages=199 -->
 - **Titre** : AOP
@@ -8354,7 +8169,6 @@ Ces dépassements sont la conséquence de l’augmentation de l’activité opé
 Cette OB est constituée essentiellement de l’ameublement pour les logements en outre-mer et à l’étranger. Des écarts de +1,1 M€ en AE et +0,4 M€ en CP sont constatés. Cette hausse est liée au renouvellement plus important que prévu de l’ameublement des familles compte tenu du contexte sanitaire et de la vétusté du matériel existant.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ###### OB « Communication et relations publiques »
 
@@ -8401,7 +8215,6 @@ S’agissant des CP, les écarts s’expliquent principalement par :
 - 30 M€ de dépenses prévues sur l’OB « maintien et soutien des sites », mais imputées en gestion sur l’OB « soutien courant des structures ».
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 201 -->
 
 ###### OB « Location de logements familiaux »
 
@@ -8435,7 +8248,6 @@ L’allocation de la LFI (15,0 en AE et 14,7 M€ en CP) a été transférée 
 Cette OS recouvre les crédits destinés au maintien en condition (MeC) de l’infrastructure des formations et unités rattachées aux bases de défense ainsi que celui de la DGA autres que les opérations élémentaires de type locatif courant, dont le financement est positionné sur l’OS FAS. Elle finance, hors opérations de maintenance lourde, les opérations individualisées de maintien en condition d’un montant inférieur à 500 k€ TTC relatives aux composants, installations et constituants techniques du patrimoine immobilier des formations et unités rattachées.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ##### 2. ASPECTS FINANCIERS
 
@@ -8478,7 +8290,6 @@ L’écart est de -6,4 M€ en AE et -4,1 M€ en CP par rapport à la LFI. Ce
 La collecte est conforme aux prévisions.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 203 -->
 
 #### SOUS-ACTION
 
@@ -8519,7 +8330,6 @@ Les dépenses de l’OS AOP permettent de financer les besoins générés dans l
 Les dépenses de l’OS FAS permettent d’honorer les besoins liés au fonctionnement courant des forces et d’organismes interarmées, dans des domaines transverses, ne relevant pas des chaînes chargées du soutien au sein du ministère des armées. Parmi ces postes de dépenses, figurent les tarifs réduits ferroviaires, les services de la poste interarmées et services bancaire de légion étrangère, les prestations intellectuelles, la formation, les dépenses SIC, l’informatique/ bureautique et le fonctionnement courant.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ##### 2. ASPECTS FINANCIERS
 
@@ -8562,7 +8372,6 @@ Cette OB n’est pas dotée de crédits budgétaires en LFI car, depuis 2016, el
 L’écart de -9,9 M€ en AE et -7,8 M€ en CP entre la LFI et la consommation de la compensatrice SNCF (tarifs réduits ferroviaires) est liée à surévaluation de la fréquentation des trains par le personnel du ministère et une facturation sous-estimée pour le mois de décembre. Le reliquat de la facturation réelle de 2022 sera connu courant 1er semestre 2023.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 205 -->
 
 ###### OB « Prestations intellectuelles »
 
@@ -8605,7 +8414,6 @@ Les crédits de cette opération stratégique permettent de financer l’entreti
 Cette OB couvre l’entretien des installations désactivées de l’OTAN. Elle couvre aussi les dépenses relatives aux acquisitions de certains matériels du SEO et à l’entretien de ses infrastructures qui n’ont pas fait l’objet de programmation en crédits budgétaires d’infrastructures. Elles ne peuvent être imputées directement sur le compte de commerce du SEO et font l’objet de remboursements à partir de celui-ci.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ##### Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en €)
 
@@ -8640,7 +8448,6 @@ Autorisations d’engagement et crédits de paiement (en €)
 ##### AOP
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 207 -->
 
 <!-- tableau id=p207-t114 pages=207 -->
 | Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévisions (4) = (3) - (1) - (2) |
@@ -8682,7 +8489,6 @@ Cette opération stratégique regroupe l’intégralité des dépenses de la sou
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ###### OB « Démantèlement des munitions »
 
@@ -8725,7 +8531,6 @@ Cette opération stratégique regroupe l’intégralité des dépenses de la sou
 Ce rattachement de crédits par voie d’attribution de produits est attendu d’une part au titre des recettes provenant de la rémunération des prestations de production et de transformation de torpilles effectuées par le SIMu au profit d’industriels (Thalès, DCNS) et d’autre part de prestations de stockage de matières pyrotechniques au profit de tiers.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 209 -->
 
 #### SOUS-ACTION
 
@@ -8768,7 +8573,6 @@ Dans ce contexte, l’année 2022 a été marquée par :
 - la poursuite du soutien apporté à la mission intérieure Sentinelle.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 Enfin, dans le prolongement du projet « SCA 22 », la mise en œuvre de la feuille de route SCA 2030 a débuté, elle place le service en capacité de rallier la vision stratégique à horizon 2030 du CEMA sur trois axes :
 
@@ -8821,7 +8625,6 @@ Cette OB, qui supporte les dépenses relatives aux compléments alimentaires et 
 Cette OB, qui supporte les frais de déplacement du personnel du SCA en mission, la prise en charge directe (PCD) des dépenses d’alimentation du personnel des armées, directions et services en mission et le transport des colis dans le cadre de la distribution par correspondance des effets d’habillement, présente une sous-consommation de -1,0 M€ en AE et de -1,3 M€ en CP. Cet écart s’explique principalement par la diminution des dépenses de transport des matériels en raison de la ré- internalisation de l’acheminement des colis liés à la distribution par correspondance des effets d’habillement (-3,8 M€ en AE et -3,5 M€ en CP), compensée en partie par l’augmentation des frais de déplacement des personnels liée principalement à la reprise des missions après la crise sanitaire
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 211 -->
 
 ###### OB « Alimentation »
 
@@ -8862,7 +8665,6 @@ La sous-consommation de -9,1 M€ en AE et de -11,0 M€ en CP, constatée sur
 Cette opération stratégique finance la majeure partie des dépenses « métier » des organismes du SCA (direction centrale, centres interarmées du soutien, plateformes commissariat, organismes opérateurs et GSBdD), ainsi que certaines dépenses au profit des aumôniers militaires, hors entretien programmé du personnel (EPP). Elle supporte également la manœuvre de transformation du service du commissariat des armées, notamment l’aménagement des espaces ATLAS, de l’ELOCA de Châtres et des GS socles. Enfin, elle inclut les dépenses liées à la mise en œuvre de la mesure du plan famille relative au Wifi gratuit en enceintes militaires.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ###### OB « Communication et relations publiques »
 
@@ -8907,7 +8709,6 @@ Cette OB, qui supporte les frais de mutations pour la métropole, l’outre-mer 
 L’OS EPP recouvre les dépenses relatives à l’habillement du personnel militaire des armées, directions et services, au soutien de l’homme (vivres opérationnels et matériels de vie en campagne) ainsi qu’à l’acquisition et à la maintenance du matériel de restauration collective des cercles interarmées de base de défense et des centres de production alimentaires (CPA).
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 213 -->
 
 ##### 2. ASPECTS FINANCIERS
 
@@ -8950,7 +8751,6 @@ L’OB « soutien individuel combattant » présente un écart de +37,4 M€ 
 L’OS EAC recouvre à titre principal les dépenses relatives à l’acquisition et à la maintenance des véhicules légers de la gamme commerciale (VLGC) destinés aux déplacements des unités et entités soutenues par les bases de défense. Elle comprend également les dépenses dédiées à l’achat et au maintien en condition opérationnelle du matériel de levage destiné aux ELOCA.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ##### 2. ASPECTS FINANCIERS
 
@@ -8993,7 +8793,6 @@ Cette OB présente une surconsommation de +39,1 M€ en AE et de +42,3 M€ en
 L’écart sur les attributions de produits et fonds de concours perçus en gestion 2022 s’explique principalement par le surcroît de recettes réalisé sur les OB « achat et entretien de véhicules spécialisés » et « alimentation ».
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 215 -->
 
 #### SOUS-ACTION
 
@@ -9032,7 +8831,6 @@ La sous-consommation en AE (-42,6 M€) s’explique principalement par un red�
 La sur-consommation en CP (10,6 M€) s’explique par des paiements plus importants que prévus initialement. Certaines opérations ont généré des consommations supérieures comme la construction du dépôt de munitions à
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 Abidjan (+4,0 M€), la construction d’une installation pétrolière spécifique de l’accueil MRTT à Évreux (+1,5  M€) ou encore la modernisation du dépôt de munitions du 4e RMAT à Miramas (+2,3 M€).
 
@@ -9066,7 +8864,6 @@ La sous-consommation en CP (-8,0 M€) s’explique principalement par un trans
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 217 -->
 
 <!-- tableau id=p217-t114 pages=217 -->
 | Niveau | Description | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
@@ -9108,7 +8905,6 @@ La sous-consommation en CP (-8,0 M€) s’explique principalement par un trans
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p218-t167 pages=218 -->
 - **Titre** : ACTION 06 – Surcoûts liés aux opérations extérieures
@@ -9146,7 +8942,6 @@ Au Levant (opération Chammal), le niveau de dépense est porté par l’importa
 Au Liban (opération Daman), l’engagement de la France au sein de la FINUL est stable mais avec une tendance à la hausse des surcoûts en raison de l’inflation constatée localement, et de l’effort consenti sur l’entretien du matériel terrestre.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 219 -->
 
 Pour autant, la bande sahélo-saharienne reste la première des zones d’engagement des armées françaises  : ce théâtre, à forte composante aéroterrestre, représente les deux tiers de l’effectif total déployé et du montant total des surcoûts OPEX en 2022 (967 M€ contre 940 M€ en 2021).
 
@@ -9189,7 +8984,6 @@ OB « transports »
 Cette OB (122,2 M€ en 2022) ne rend compte que des surcoûts liés à l’externalisation des transports. Elle ne rend pas compte des coûts liés à l’utilisation des moyens patrimoniaux, portés par d’autres OB.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 Le transport regroupe, d’une part, le transport stratégique et d’autre part, le transport intra-théâtre, réalisés dans le cadre de marchés de transports maritimes, aériens et routiers.
 
@@ -9240,7 +9034,6 @@ Les flux de soutien des OPEX en phase stabilisée (flux d’entretien) sont assu
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 221 -->
 
 Les surcoûts OPEX sont détaillés, par armée ou service et type de dépense, dans les tableaux suivants.
 
@@ -9283,7 +9076,6 @@ Les surcoûts OPEX sont détaillés, par armée ou service et type de dépense, 
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ##### FONDS DE CONCOURS, ATTRIBUTIONS DE PRODUITS
 
@@ -9323,7 +9115,6 @@ Les surcoûts OPEX sont détaillés, par armée ou service et type de dépense, 
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 223 -->
 
 <!-- tableau id=p223-t152 pages=223 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9381,7 +9172,6 @@ Cette OB a porté en 2022 des dépenses pour un montant de 0,05 M€.
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p224-t208 pages=224 -->
 | Répartition des dépenses par nature | Imputation | Consommation |
@@ -9429,7 +9219,6 @@ Cette OB a porté en 2022 des dépenses pour un montant de 0,05 M€.
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 225 -->
 
 <!-- tableau id=p225-t114 pages=225 -->
 | Répartition des dépenses par nature | Imputation | Consommation |
@@ -9457,7 +9246,6 @@ Cette OB a porté en 2022 des dépenses pour un montant de 0,05 M€.
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -9503,7 +9291,6 @@ Cette OB a porté en 2022 des dépenses pour un montant de 0,05 M€.
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 227 -->
 
 <!-- tableau id=p227-t136 pages=227 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -9528,7 +9315,6 @@ Cette difficulté affecte plus particulièrement l’École navale l’écart co
 Concernant l’École de l’air et de l’espace malgré un schéma d’emplois nul en 2022 le solde en fin d’année est positif (+3.5 ETP).
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Préparation et emploi des forces Programme n° 178 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -9559,7 +9345,6 @@ La dynamique de remise en l’état des outils d’enseignement initiée en 2020
 Le mastère spécialisé « Defsis » vient étoffer l’offre de formation de l’EAE, en partenariat avec l’IEP d’Aix-en-Provence.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2022 Préparation et emploi des forces Opérateurs Programme n° 178 229 -->
 
 <!-- tableau id=p229-t149 pages=229 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -9586,7 +9371,6 @@ Sur le volet recettes, la principale source de financement des dépenses de pers
 La différence entre les AE et CP prévus en LFI et ceux réalisés constitue les mises en réserve. Leur non-levée en fin d’année 2022 n’a pas eu de conséquence sur la soutenabilité budgétaire de l’École.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Préparation et emploi des forces Programme n° 178 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -9640,7 +9424,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2022 Préparation et emploi des forces Opérateurs Programme n° 178 231 -->
 
 <!-- tableau id=p231-t144 pages=231 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -9703,7 +9486,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Préparation et emploi des forces Programme n° 178 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p232-t141 pages=232 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9762,7 +9544,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2022 Préparation et emploi des forces Opérateurs Programme n° 178 233 -->
 
 #### OPÉRATEUR Ecole navale
 
@@ -9795,7 +9576,6 @@ L’année 2022 a connu la mise en service de la Médiathèque et le démarrage 
 L’écart en CP entre les prévisions LFI et la réalisation 2022 provient essentiellement d’une non-levée de la réserve de précaution de l’École Navale, ce qui a diminué les ressources de l’établissement, sans conséquence sur la satisfaction de ses besoins compte tenu de son niveau de trésorerie.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Préparation et emploi des forces Programme n° 178 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -9850,7 +9630,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2022 Préparation et emploi des forces Opérateurs Programme n° 178 235 -->
 
 <!-- tableau id=p235-t144 pages=235 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -9917,7 +9696,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Préparation et emploi des forces Programme n° 178 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p236-t319 pages=236 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9971,7 +9749,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2022 Préparation et emploi des forces Opérateurs Programme n° 178 237 -->
 
 (1) La réalisation reprend la présentation du RAP 2021.
 
@@ -9988,7 +9765,6 @@ Le schéma d’emploi de l’École réalisé est de -7 ETP pour l’année 202
 # PROGRAMME 212 : Soutien de la politique de la défense
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Soutien de la politique de la défense Programme n° 212 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -10025,7 +9801,6 @@ La politique de défense « à hauteur d’homme » s’est poursuivie en 2022
 - l’ouverture de la crèche de Cayenne.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de la défense Bilan stratégique Programme n° 212 241 -->
 
 Les initiatives en faveur de l’emploi des conjoints se sont intensifiées en 2022, de même que la structuration de l’offre de prestations sociales (enrichissement du portail e-social V2, digitalisation de quatre nouvelles prestations).
 
@@ -10056,7 +9831,6 @@ S’agissant des perspectives du PAA, l’un des enjeux majeurs porte sur la ple
 Au final, si le bilan de ce PAA est très satisfaisant, il n’en reste pas moins que quelques actions, dont la mise en œuvre a été retardée, doivent être poursuivies afin d’atteindre l’objectif fixé. Aussi, il a été acté en comité ministériel des achats (CMA) du 1er février 2023 de prolonger d’une année sa mise en œuvre.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Soutien de la politique de la défense Programme n° 212 Bilan stratégique PLR 2022 -->
 
 ##### La politique immobilière : un effort toujours soutenu sur l’amélioration des conditions de vie et de travail
 
@@ -10083,7 +9857,6 @@ L’année 2022 a été marquée par :
 - la modernisation du service historique de la défense, premier service d’archives nationales en France, avec la poursuite du développement de systèmes de gestion et d’information des archives et des bibliothèques (Archipel pour les archives, CLADE pour les bibliothèques).
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de la défense Bilan stratégique Programme n° 212 243 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -10112,7 +9885,6 @@ L’année 2022 a été marquée par :
 ##### INDICATEUR 4.4 : Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Soutien de la politique de la défense Programme n° 212 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -10150,7 +9922,6 @@ Mode de calcul :
 - 1.1.2. Nombre de militaires ayant quitté le ministère l’année A dans le cadre d’un départ « utile » et ayant accédé à l’emploi dans les six mois suivant leur départ à la suite d’un accompagnement par Défense mobilité / Nombre de militaires ayant quitté le ministère l’année A dans le cadre d’un départ « utile » et ayant bénéficié d’un accompagnement par Défense mobilité avant leur départ.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Soutien de la politique de la défense Programme n° 212 245 -->
 
 #### INDICATEUR
 
@@ -10208,7 +9979,6 @@ En 2022, le volume de militaires ayant recours à l’offre de service de Défen
 Par catégories d’emploi, les résultats sont satisfaisants s’agissant des officiers, sous-officiers, et militaires du rang, dont la durée de service leur permet de bénéficier d’un congé de reconversion. Néanmoins, l’offre de service de DM reste faiblement mobilisée par les plus jeunes des militaires du rang, qui ne possèdent pas la durée de services nécessaire pour bénéficier de ce congé ou du financement d’une formation professionnelle, et dont les départs sont faiblement pilotés. Ces départs non anticipables (départs hors avis préalable, hors agrément, hors décision individuelle ou hors levier d’incitation) concernent majoritairement, en volume, les militaires les plus jeunes. DM cherche donc à optimiser son action au profit de cette population souvent fragile face au retour à l’emploi.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Soutien de la politique de la défense Programme n° 212 Objectifs et indicateurs de performance PLR 2022 -->
 
 En 2022, le taux d’accès à l’emploi des militaires accompagnés par DM s’élève à 48,4  % (48,2 % pour les femmes et 48,4 % pour les hommes), quasiment stable par rapport à l’annuité 2021. La stabilité de ce taux, mesuré sur une cohorte de militaires ayant quitté le ministère entre le 1er juillet 2021 et le 30 juin 2022, s’explique par plusieurs facteurs :
 
@@ -10235,7 +10005,6 @@ Le taux d’acceptation de renouvellement de contrat des officiers sous contrat 
 L’objectif de renouvellement du premier contrat pour l’ensemble des catégories a été tenu en 2022 (91  %) par rapport aux prévisions fixées au PAP 2022. Ces résultats viennent démontrer les effets positifs du dispositif de fidélisation, ambitieux mais indispensable, soutenu par l’armée de l’air et de l’espace. Ainsi, pour la catégorie des officiers, le taux de renouvellement (97 %) est en augmentation par rapport à 2021. Néanmoins, s’agissant des sous-officiers dont le résultat (88 %) est en baisse de 1 point par rapport au résultat de 2021 et à la prévision 2022, les spécialités les plus impactées concernent les domaines réseaux informatiques/sécurité des SIC et du MCO (techniciens de maintenance vecteur et moteur), spécialités très recherchées par le secteur privé, en particulier les profils expérimentés. Concernant les militaires du rang, bien que le résultat (91 %) reste stable par rapport à 2021 et en hausse par rapport à la prévision initiale, la spécialité la plus fortement impactée concerne les équipiers fusiliers commandos.
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Soutien de la politique de la défense Programme n° 212 247 -->
 
 #### OBJECTIF 2 – Mettre les infrastructures à la disposition des forces armées en maîtrisant les coûts et les délais.
 
@@ -10285,7 +10054,6 @@ L’écart calendaire est supérieur à l’objectif. Cet écart est très conce
 - découverte de pollution pyrotechnique ayant nécessité la réalisation d’une étude de sécurité pyrotechnique suivie d’un chantier de dépollution pyrotechnique.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Soutien de la politique de la défense Programme n° 212 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 3 – Rationaliser le développement des projets informatiques
 
@@ -10335,7 +10103,6 @@ Le taux d’écart budgétaire réalisé, également en augmentation, s’expliq
 - parallèlement, le coût du projet SOURCE SOLDE incrément 2 a été revu à la baisse en raison de la restitution d’une partie des provisions pour risques non consommées à fin 2022.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Soutien de la politique de la défense Programme n° 212 249 -->
 
 #### OBJECTIF 4 – Renforcer l'efficience du soutien sur des fonctions cibles
 
@@ -10392,7 +10159,6 @@ Mode de calcul : « Ratio surface utile nette (SUN) / poste de travail » : 
 S’agissant de l’entretien, la spécificité de la notion de maintenance dans le PPP Balard ne permet pas de renseigner les ratios portant sur l’entretien courant et sur l’entretien lourd. Cependant, l’annexe 30 du PPP permet d’évaluer le coût de la maintenance, en prenant en compte la sous-redevance « Exploitation maintenance », une partie de la sous-redevance « mobilière » portant sur la maintenance et une partie de la sous-redevance « SIC ». Le montant réalisé en 2022 s’élève à 134,74 €/m² pour une cible à 133,32 €/m².
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Soutien de la politique de la défense Programme n° 212 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -10457,7 +10223,6 @@ Source des données  : les données relatives aux effectifs civils rémunérés
 Mode de calcul : ce dernier résulte du rapport entre les effectifs civils bénéficiaires d’une obligation d’emploi et les effectifs civils des agents rémunérés (effectifs rémunérés et en activité au ministère des armées).
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Soutien de la politique de la défense Programme n° 212 251 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -10490,7 +10255,6 @@ Le taux de « Bénéficiaires de l’Obligation d’Emploi » « (BOE) s’é
 Les actions de sensibilisation et d’information déployées en ce sens par la délégation nationale du handicap devraient avoir pour effet une hausse du nombre d’agents éligibles au dispositif. Il n’est cependant pas sûr que le taux de BOE puisse augmenter sensiblement, eu égard au départ progressif à la retraite d’une partie de la population bénéficiaire (1 200 anciens militaires devenus fonctionnaires par la voie des emplois réservés) et aux effets de la réforme de l’accès des militaires dans la fonction publique (seuls les militaires détenteurs d’une pension militaire d’invalidité sont recrutés par la voie des emplois réservés et sont désormais pris en compte en tant que BOE).
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Soutien de la politique de la défense Programme n° 212 253 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -10665,7 +10429,6 @@ Les actions de sensibilisation et d’information déployées en ce sens par la 
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Soutien de la politique de la défense Programme n° 212 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p256-t685 pages=256-260 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -10834,7 +10597,6 @@ Les actions de sensibilisation et d’information déployées en ce sens par la 
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Soutien de la politique de la défense Programme n° 212 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -10982,7 +10744,6 @@ Les actions de sensibilisation et d’information déployées en ce sens par la 
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien de la politique de la défense Programme n° 212 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p264-t328 pages=264-267 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -11134,10 +10895,8 @@ Les actions de sensibilisation et d’information déployées en ce sens par la 
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Soutien de la politique de la défense Programme n° 212 267 -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien de la politique de la défense Programme n° 212 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p268-t152 pages=268 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -11180,7 +10939,6 @@ Les actions de sensibilisation et d’information déployées en ce sens par la 
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Soutien de la politique de la défense Programme n° 212 269 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -11231,7 +10989,6 @@ Les actions de sensibilisation et d’information déployées en ce sens par la 
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien de la politique de la défense Programme n° 212 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p270-t136 pages=270 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -11282,7 +11039,6 @@ Les actions de sensibilisation et d’information déployées en ce sens par la 
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Soutien de la politique de la défense Programme n° 212 271 -->
 
 <!-- tableau id=p271-t136 pages=271 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -11313,7 +11069,6 @@ Les actions de sensibilisation et d’information déployées en ce sens par la 
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien de la politique de la défense Programme n° 212 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -11342,7 +11097,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Soutien de la politique de la défense Programme n° 212 273 -->
 
 <!-- tableau id=p273-t149 pages=273 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -11365,7 +11119,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -11539,12 +11292,10 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 277 -->
 
 Total des autorisations de fongibilité asymétrique délivrées au programme : 194 180 €.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p278-t428 pages=278 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2022 (EN €)
@@ -11569,7 +11320,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 279 -->
 
 <!-- tableau id=p279-t136 pages=279 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS SUR TRANCHE FONCTIONNELLE (EN M€)
@@ -11621,7 +11371,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 En AE, les reports de crédits s’élèvent à 15,7 M€, dont 9,3 M€ par arrêté du 25 janvier 2022 (reports sur TF) et 6,4 M€ par arrêté du 17 février 2022. En CP, 6,4 M€ ont été reportés via l’arrêté de reports du 17 février 2022.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 ##### Loi de finances rectificative
 
@@ -11684,7 +11433,6 @@ Le solde des transferts s’élève à -4,3 M€ en AE et -5 M€ en CP et con
 - deux transferts pour un montant total de 3,7 M€ en AE/CP vers le programme 152 « Gendarmerie nationale », dont un transfert destiné au remboursement d’un versement excédentaire de l’indemnité compensatrice due au titre de la société nationale des chemins de fer français (-7,2 M€ en AE/CP) et un transfert destiné au remboursement de la cession d’une emprise (3,5 M€ en AE/CP) ;
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 281 -->
 
 - deux transferts pour un montant total de 1,2 M€ en AE/CP vers le programme 224 « Transmission des savoirs et démocratisation de la culture » destiné au financement de la maintenance et l’amélioration continue (MAC) du projet d’archivage numérique « Valeurs immatérielles transmises aux archives pour mémoire » (VITAM) et au financement de la rémunération, par l’opérateur du patrimoine et des projets immobiliers de la culture, d’emplois mis à disposition.
 
@@ -11727,7 +11475,6 @@ Les rattachements de fonds de concours (2,3 M€ en AE/CP) et d’attributions 
 - de recettes provenant de prestations diverses effectuées dans le cadre de l’exécution du partenariat public-privé Balard (0,7 M€ en AE/CP).
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p282-t136 pages=282 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -11772,7 +11519,6 @@ Un mouvement de fongibilité a été réalisé en fin de gestion du titre 2 vers
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 283 -->
 
 <!-- tableau id=p283-t127 pages=283 -->
 - **Unité** : (en ETPT)
@@ -11831,7 +11577,6 @@ La consommation moyenne pour l’année de 266 777 ETPT comprend les personnel
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p284-t210 pages=284 -->
 - **Titre** : RÉPARTITION DE L’EMR PAR BOP
@@ -11882,7 +11627,6 @@ La consommation moyenne pour l’année de 266 777 ETPT comprend les personnel
 Le schéma d’emplois réalisé à fin 2022 s’élève à -1018 ETPE, soit un écart de -1 510 ETPE par rapport aux prévisions du PAP 2022. Cet écart s’explique par la hausse du volume de départs subis par le ministère des armées, avec un marché de l’emploi dynamique pour de nombreux secteurs professionnels, dans lesquels peuvent s’exprimer les compétences professionnelles détenues au ministère. Cette hausse des sorties n’a été compensée que partiellement par l’augmentation des entrées et un volume de recrutements inédit sur la période de l’actuelle LPM.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 285 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -11973,7 +11717,6 @@ La catégorie « autres » correspond aux unités stationnées en province ou 
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 287 -->
 
 Au global, l’EMR 2022 est en sous réalisation (-4 595,02 ETPT) par rapport à la programmation 2022, qui tient compte de l’amendement inscrivant les apprentis hors PMEA.
 
@@ -12018,7 +11761,6 @@ L’indicateur de gestion des ressources humaines figure dans la partie « Perf
 Au 31/12/2022, la dépense T2 chômage s’élève à 129,8 M€, pour un effectif moyen de 13 040 allocataires (dont 11 961 militaires). La distribution de la dépense est la suivante :
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 - personnels civils restructurés : 5,2 M€ de dépenses pour un effectif moyen de 282 allocataires ;
 
@@ -12097,7 +11839,6 @@ La consommation 2022 est inférieure de 22,5 M€ à la ressource initiale éta
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 289 -->
 
 Le socle d’exécution 2021 retraitée inclut notamment le débasage des dépenses de plans d’accompagnement aux transformations des personnels civils et militaires (PAT PM/PC) (-36,4 M€), de CET (-7,6 M€), de GIPA (-0,4 M€) ainsi que les surcoûts OPEX (-305,9 M€) et MISSINT (-84,0 M€).
 
@@ -12118,7 +11859,6 @@ Les dépenses suivantes, propres à 2022, sont ajoutées au socle d’exécution
 Les mesures de transfert s’élèvent à -0,13 M€, et correspondent au transfert de 4 ETP vers l’École de l’air et de l’espace initié fin 2021 et poursuivi en 2022 (-36,8 k€), et au transfert de 2 ETP vers l’École navale (-93,3 k€).
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p290-t136 pages=290 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -12189,7 +11929,6 @@ Les coûts globaux sont les coûts moyens par tête (per capita). Ces coûts est
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 Les mesures catégorielles présentent une exécution globale de 74,5 M€ hors nouvelle politique de rémunération des militaires, répartie de la manière suivante :
 
@@ -12228,7 +11967,6 @@ La revalorisation des contractuels à hauteur de 8,5 M€ tient compte des repo
 Enfin, la mise en œuvre du deuxième volet NPRM au 1er janvier 2022 se traduit par un impact budgétaire sur 2022 de 62 M€.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 293 -->
 
 <!-- tableau id=p293-t136 pages=293 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -12255,7 +11993,6 @@ En 2022, les paiements s’élèvent à 103,1 M€ (contre 90,5 M€ en 2021).
 L’agrégat « Autres » recouvre prioritairement les actions sociales communautaires et culturelles (9,0 M€), l’entretien locatif immeuble (1,8 M€), les aménagements de postes de travail au profit des personnes en situation de handicap (1,7 M€), les subventions aux associations (1,7 M€), les frais de déplacement (0,6 M€) et les chèques sociaux (0,4 M€).
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -12306,7 +12043,6 @@ Le projet ARCHIPEL s’inscrit dans la mise en œuvre d’une politique d’arch
 Le projet a été lancé en avril 2015. La fin du projet, qui correspond à la dernière livraison de jalon de la solution, est estimée à juin 2023, soit une prolongation de 18 mois sur la durée du projet (de 81 mois constatés en novembre 2019 à 99 mois relevés en octobre 2022). Cet allongement s’explique par le report de la recette des premiers livrables et par le réajustement du planning opérationnel en raison de la période de confinement due au COVID -19. La durée de référence du projet est donc de 8 ans et 3 mois.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 295 -->
 
 Le surcoût lié au développement prévu au PAP 2022 (coût total du projet estimé à 15,2  M€) relatif à la conduite du changement ne s’étant pas réalisé, le projet est revenu à son coût initial (14,3 M€). Il ne présente donc plus de dérive de coût.
 
@@ -12350,7 +12086,6 @@ Le projet EUREKA s’inscrit dans le cadre général de la transformation numér
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -12404,7 +12139,6 @@ Le gain moyen annuel T2 (105 ETPT) correspond aux gains de productivité des pe
 Compte tenu de l’augmentation du devis initial, le délai de retour s’est légèrement dégradé (de 7 à 8 ans).
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 297 -->
 
 Le gain total (+ 97,4 M€) correspond à l’ensemble des gains sur une durée de vie prévisionnelle de 16 ans.
 
@@ -12451,7 +12185,6 @@ Le projet a été lancé en mars 2016. La fin du projet correspond à la derniè
 Le coût de l’opération SI ROC a été ajusté de +0,1 M€ en 2020 (de 15,5 à 15,6 M€) suite à une augmentation du coût de tierce maintenance applicative. Le surcoût prévu lors de l’exercice du PAP 2022 (coût total du projet alors estimé à 16,1 M€ soit +0,5 M€) relatif au coût de tierce maintenance d’exploitation (infogérance) ne s’est pas avéré nécessaire. Le coût total du projet est ainsi revenu à son niveau de 2020 (15,6 M€).
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 ##### GAINS DU PROJET
 
@@ -12495,7 +12228,6 @@ La Nouvelle Politique de Rémunération des Militaires (NPRM) entraîne une nouv
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 299 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -12540,7 +12272,6 @@ Le projet SOURCE-WEB vise à réaliser une interface simplifiée et sécurisée 
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -12592,7 +12323,6 @@ L’augmentation du coût initial est due à la dématérialisation des fonction
 Les gains annuels totaux et le délai de retour sont issus de la dernière mise à jour de l’analyse de la rentabilité du projet Source-Web au titre des actualisations des projets relevant du Top 50.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 301 -->
 
 L’estimation du gain moyen annuel HT2 sur la durée de vie du projet et du SI est nul car il s’agit d’un nouveau SI ne remplaçant pas de SI historiques. Il génère ainsi des coûts de fonctionnement, minorés toutefois des gains légèrement à la baisse en matière d’éditique.
 
@@ -12638,7 +12368,6 @@ Avec le dernier paiement concernant le CPER de Givet, les financements pour les 
 Le paiement et les retraits d’autorisations d’engagement effectués en 2021 concernant le CPER de Lorraine, le seul encore actif en 2021, ont soldé les financements des CPER 2007-2014 suivis dans le cadre des restructurations de défense.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 ##### MARCHÉS DE PARTENARIAT
 
@@ -12689,7 +12418,6 @@ Les ressources nécessaires au financement de la redevance, dans la durée, deva
 - des loyers budgétaires des emprises parisiennes du ministère, hors Balard, pouvant être affectés au financement de l’opération ;
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 303 -->
 
 - de la dotation dont bénéficiera le ministère au titre du mécanisme interministériel de compensation du surcoût de la TVA sur les prestations externalisées.
 
@@ -12711,7 +12439,6 @@ La sous-exécution en AE des dépenses d’investissements par rapport au PLF 20
 - un redéploiement de 7 M€ en cours d’exercice pour faire face à l’accroissement des besoins de fonctionnement.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p304-t164 pages=304 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -12745,7 +12472,6 @@ La sous-exécution en AE des dépenses d’investissements par rapport au PLF 20
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 305 -->
 
 ### Justification par action
 
@@ -12791,7 +12517,6 @@ L’opération stratégique FAS comprend deux opérations budgétaires : « lo
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 ##### Commentaires par OB
 
@@ -12832,7 +12557,6 @@ L’OB « logement familial » agrège les loyers afférents aux logements en 
 Cette OB a été également marquée, tant en AE qu’en CP, par une augmentation des coûts liés à l’entretien courant des logements domaniaux (énergie, matières premières, inflation, etc.).
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 307 -->
 
 ##### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -12867,7 +12591,6 @@ La consommation d’AE est supérieure aux prévisions initiales, notamment en r
 ##### OB « Réaliser les opérations centralisées d’adaptation des sites »
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 Cette OB est exclusivement constituée des dépenses effectuées au titre du PPP ENSTA dont l’exécution est conforme aux prévisions.
 
@@ -12912,7 +12635,6 @@ Les montants engagés sur l’OB « Maintenir et soutenir les sites » ont ét
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 309 -->
 
 <!-- tableau id=p309-t136 pages=309 -->
 - **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN €)
@@ -12965,7 +12687,6 @@ Les principales mesures réalisées en 2022 sont :
 - la reconduction de l’acquisition globalisée de logiciels et de services à travers des accords-cadres négociés avec les éditeurs Microsoft, SAP-BO, Oracle ;
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 - l’effort porté par la direction générale du numérique et des systèmes d’information (DGNUM) sur l’accompagnement de la transformation numérique ;
 
@@ -13014,7 +12735,6 @@ L’opération stratégique « Équipements d’accompagnement et de cohérence
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 311 -->
 
 ##### Activité « Achat public »
 
@@ -13063,7 +12783,6 @@ La surconsommation de 1,3 M€ en CP est due à une accélaration des paiements
 ##### Activité « Prestations et équipements »
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 Engagé en 2021, le déploiement de lots techniques à courte durée de réalisation permettant la modernisation et l’amélioration de la qualité de l’application de gestion des affaires en ligne (GAEL) de la DGA a entraîné un consommation de CP plus importante que celle prévue initialement.
 
@@ -13112,7 +12831,6 @@ Le succès du déploiement du portail unique d’appel au soutien EUREKA a eu po
 Cette activité nouvelle a été créée en janvier 2022.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 313 -->
 
 <!-- tableau id=p313-t152 pages=313 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -13160,7 +12878,6 @@ Cette activité nouvelle a été créée en janvier 2022.
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p314-t161 pages=314 -->
 - **Titre** : ACTION 06 – Politiques des ressources humaines
@@ -13200,7 +12917,6 @@ Le programme 212 « Soutien de la politique de la défense », sous la respons
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 315 -->
 
 #### SOUS-ACTION
 
@@ -13241,7 +12957,6 @@ L’année 2022 a été marquée par une hausse de l’activité liée à l’au
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 ##### Commentaires par OB
 
@@ -13280,7 +12995,6 @@ Enfin, elle comprend les crédits visant à couvrir les frais de gestion versés
 - à Pôle emploi en charge de l’indemnisation du chômage des personnels civils et militaires non restructurés du ministère des armées (confiée à Pôle emploi depuis le 1er octobre 2011).
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 317 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -13332,7 +13046,6 @@ A ces missions principales, s’ajoute la couverture des frais de gestion pour p
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 ##### Commentaires par OB
 
@@ -13369,7 +13082,6 @@ La surconsommation de 3,9 M€ en AE et 3,3 M€ en CP s’explique par :
 - la reprise du dispositif du compte personnel de formation (CPF).
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 319 -->
 
 <!-- tableau id=p319-t138 pages=319 -->
 - **Titre** : À titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources exceptionnelles (en €) est la suivante :
@@ -13418,7 +13130,6 @@ L’écart s’explique par le décalage du versement des fonds de concours en p
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 ##### CONTENU DE L’ACTION
 
@@ -13466,7 +13177,6 @@ Les trois musées des armées (établissements publics administratifs placés so
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 321 -->
 
 #### SOUS-ACTION
 
@@ -13521,7 +13231,6 @@ La sous-consommation de 0,8 M€ en AE et en CP s’explique par :
 - un transfert vers le programme 178 pour des prestations de conservation préventive et restauration (45 k€).
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 ##### OB « Subventions et transferts »
 
@@ -13572,7 +13281,6 @@ Les dépenses comprennent :
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 323 -->
 
 ##### Commentaires par OB
 
@@ -13620,7 +13328,6 @@ La sous-consommation de crédits en CP de 1,3 M€ résulte d’un engagement t
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 ##### CONTENU DE L’ACTION
 
@@ -13653,7 +13360,6 @@ En CP, 91 projets, opérations ou tranches d’opérations, ont été réalisés
 ##### OPÉRATION STRATÉGIQUE : FONCTIONNMENT ET ACTIVITÉS SPÉCIFIQUES
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 325 -->
 
 <!-- tableau id=p325-t150 pages=325 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT (EN €)
@@ -13688,7 +13394,6 @@ Sur les 64 contrats signés dans le cadre des restructurations depuis 2008, plus
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 ##### OB « Formation et instruction »
 
@@ -13732,7 +13437,6 @@ La moindre consommation de 22,5 M€ en AE et 3,2 M€ en CP s’explique nota
 Des économies ont été réalisées sur la préparation des cessions immobilières et sur le gardiennage des emprises libérées permettant le redéploiement de ressource vers l’action 04.
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 327 -->
 
 ##### SYNTHÈSE ACTION 10
 
@@ -13786,7 +13490,6 @@ Des économies ont été réalisées sur la préparation des cessions immobiliè
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p328-t364 pages=328 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 11 – Pilotage, soutien et communication
@@ -13826,7 +13529,6 @@ Les crédits de cette action permettent principalement au ministère des Armées
 Outre les actions menées annuellement au titre de cette action, la principale mesure de l’année concerne la refonte du site internet du ministère des Armées, lancée en cours d’année 2021. L’année 2022 constitue la deuxième et dernière année de la refonte, avec la montée en version et le mise en place de fonctionnalités complémentaires (0,6  M€ en AE et 1 M€ en CP). Certains paiements initialement prévus en 2022 sont reportés en 2023 (0,4 M€).
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 329 -->
 
 ##### DÉPENSES DE L’AGRÉGAT FONCTIONNEMENT
 
@@ -13871,7 +13573,6 @@ L’écart de 0,2 M€ en CP s’explique par une réduction des activités de 
 Les différents mouvements de grèves, en particuliers ceux de fin décembre 2021 et de juillet 2022, se sont traduits par une moindre consommation de 4 M€ en AE/CP.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 ##### OB « Dépenses de contentieux dont frais de justice »
 
@@ -13919,7 +13620,6 @@ L’écart s’explique par un montant de recettes provenant des prestations ou 
 ##### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 331 -->
 
 ##### OPÉRATION STRATÉGIQUE : DISSUASION
 
@@ -13970,7 +13670,6 @@ La sous-consommation de 0,4 M€ en AE/CP s’explique par le moindre besoin de
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p332-t292 pages=332 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14002,7 +13701,6 @@ La sous-consommation de 0,4 M€ en AE/CP s’explique par le moindre besoin de
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 333 -->
 
 <!-- tableau id=p333-t152 pages=333 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14049,7 +13747,6 @@ La sous-consommation de 0,4 M€ en AE/CP s’explique par le moindre besoin de
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p334-t161 pages=334 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 52 – Relations internationales
@@ -14097,7 +13794,6 @@ La sous-consommation de 0,4 M€ en AE/CP s’explique par le moindre besoin de
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 335 -->
 
 <!-- tableau id=p335-t152 pages=335 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14126,7 +13822,6 @@ La sous-consommation de 0,4 M€ en AE/CP s’explique par le moindre besoin de
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p336-t152 pages=336 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14175,7 +13870,6 @@ La sous-consommation de 0,4 M€ en AE/CP s’explique par le moindre besoin de
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 337 -->
 
 <!-- tableau id=p337-t152 pages=337 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14226,10 +13920,8 @@ La sous-consommation de 0,4 M€ en AE/CP s’explique par le moindre besoin de
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 339 -->
 
 #### ACTION
 
@@ -14271,7 +13963,6 @@ Les dépenses imputées sur la sous-action « 0212-57-02 » (487 126 €) ag
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 #### ACTION
 
@@ -14330,7 +14021,6 @@ Les dépenses imputées sur la sous-action « 0212-57-02 » (487 126 €) ag
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 341 -->
 
 #### ACTION
 
@@ -14365,7 +14055,6 @@ Les dépenses imputées sur la sous-action « 0212-57-02 » (487 126 €) ag
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p342-t161 pages=342 -->
 - **Titre** : ACTION 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière"
@@ -14404,7 +14093,6 @@ Les dépenses imputées sur la sous-action « 0212-57-02 » (487 126 €) ag
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 343 -->
 
 <!-- tableau id=p343-t152 pages=343 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14449,7 +14137,6 @@ Les dépenses imputées sur la sous-action « 0212-57-02 » (487 126 €) ag
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p344-t161 pages=344 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 63 – Restructurations - RH
@@ -14498,7 +14185,6 @@ Les dépenses imputées sur la sous-action « 0212-57-02 » (487 126 €) ag
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 345 -->
 
 <!-- tableau id=p345-t152 pages=345 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14545,7 +14231,6 @@ Les dépenses imputées sur la sous-action « 0212-57-02 » (487 126 €) ag
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p346-t161 pages=346 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 66 – Rayonnement et contribution extérieure
@@ -14599,7 +14284,6 @@ Les dépenses imputées sur la sous-action « 0212-57-02 » (487 126 €) ag
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 347 -->
 
 #### ACTION
 
@@ -14613,7 +14297,6 @@ Les dépenses imputées sur la sous-action « 0212-57-02 » (487 126 €) ag
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p348-t152 pages=348 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14649,7 +14332,6 @@ Les dépenses imputées sur la sous-action « 0212-57-02 » (487 126 €) ag
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 349 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -14693,7 +14375,6 @@ Les dépenses imputées sur la sous-action « 0212-57-02 » (487 126 €) ag
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLR 2022 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -14735,7 +14416,6 @@ MNM : fin 2022, trois recrutements étaient prévus (un chargé de programmatio
 SHOM : en 2022, l’effectif réalisé est de 499,4 ETPT sous plafond et 43,12 ETPT hors plafond. Les écarts constatés correspondent d’une part à des recrutements décalés et des ralliements tardifs ; et d’autre part à des démissions d’agents contractuels. Le schéma d’emplois du SHOM exécuté en 2022 est de -5 ETP.
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Soutien de la politique de la défense Programme n° 212 351 -->
 
 <!-- tableau id=p351-t136 pages=351 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -14754,7 +14434,6 @@ SHOM : en 2022, l’effectif réalisé est de 499,4 ETPT sous plafond et 43,1
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Soutien de la politique de la défense Programme n° 212 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -14791,7 +14470,6 @@ Au titre de l’année 2022, l’établissement a perçu du Ministère des Armé
 - 0,02 M€ au titre des évolutions de la plateforme.
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de la défense Opérateurs Programme n° 212 353 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -14839,7 +14517,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 A l’issue de la gestion 2022, le fonds de roulement de l’établissement s’établit à 14,3  M€. Il tient compte d’un prélèvement de 0,46 M€ qui sera arrêté par le compte financier 2022 présenté au prochain conseil d’administration. Ce fonds de roulement permettra en 2023 de couvrir les investissements programmés par l’établissement et notamment le reste à payer 2022 à hauteur de 1,8 M€ en fonctionnement et 2,1 M€ en investissement.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Soutien de la politique de la défense Programme n° 212 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p354-t141 pages=354 -->
 - **Titre** : TRÉSORERIE
@@ -14913,7 +14590,6 @@ La trésorerie finale est de 15,4 M€ dont 6,4 M€ de trésorerie fléchée 
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de la défense Opérateurs Programme n° 212 355 -->
 
 <!-- tableau id=p355-t338 pages=355 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -14955,7 +14631,6 @@ La trésorerie finale est de 15,4 M€ dont 6,4 M€ de trésorerie fléchée 
 Le solde budgétaire après investissement est déficitaire de 0,86 M€. La trésorerie finale s’élève à 15,4 M€. La situation financière de l’établissement est satisfaisante au vu de la trésorerie finale mais doit cependant être relativisée au regard du reste à payer 2022 (3,9 M€) et des projets à financer dans le cadre des prochaines annuités du COP.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Soutien de la politique de la défense Programme n° 212 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p356-t136 pages=356 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -15005,7 +14680,6 @@ Le musée de l’air et de l’espace a poursuivi la mise en œuvre des opérati
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de la défense Opérateurs Programme n° 212 357 -->
 
 Le montant total de la subvention pour charges de service public (SCSP) (7,7  M€) prend en compte le montant prévu en LFI (6,7 M€), ainsi que la participation complémentaire de l’État à la SCSP pour l’année 2022 pour le catalogue de l’exposition « Les années folles de l’aviation. L’aéronautique au cœur de la modernité (1919-1939)" (22 000 €) et pour le fonctionnement (1 M€).
 
@@ -15016,7 +14690,6 @@ L’écart constaté entre le montant en autorisation d’engagement prévu par 
 Le musée de l’air et de l’espace a bénéficié d’une subvention de 1 000 € depuis le P172 au titre de la Fête de la science.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Soutien de la politique de la défense Programme n° 212 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -15070,7 +14743,6 @@ Cette évolution est à mettre en relation avec le versement d’une participati
 Les revenus d’activité et autres produits sont en baisse de 5 % par rapport aux prévisions du BI 2022.
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de la défense Opérateurs Programme n° 212 359 -->
 
 <!-- tableau id=p359-t141 pages=359 -->
 - **Titre** : TRÉSORERIE
@@ -15122,7 +14794,6 @@ La trésorerie globale du musée de l’air et de l’espace atteint 17,9 M€ 
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Soutien de la politique de la défense Programme n° 212 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p360-t141 pages=360 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -15186,7 +14857,6 @@ Au compte financier 2022, le solde budgétaire est excédentaire (1,33 M€) et
 Cette variation se décompose en un abondement de la trésorerie fléchée de 3,79 M€ et un prélèvement sur la trésorerie non-fléchée de 2,24 M€.
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de la défense Opérateurs Programme n° 212 361 -->
 
 <!-- tableau id=p361-t136 pages=361 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -15232,7 +14902,6 @@ Cette année témoigne d’une sortie progressive de la crise sanitaire et d’u
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Soutien de la politique de la défense Programme n° 212 Opérateurs PLR 2022 -->
 
 Le montant de la subvention pour charges de service public (SCSP) versée au musée (9,16  M€) intègre le montant prévu en LFI (8,0 M€) diminué du transfert de 200 000 € versé au ministère de la culture pour les 2 ETPT dans le cadre de la convention de mandat de maîtrise d’ouvrage OPPIC. Ce montant prend en compte la subvention attribuée au musée (1,2 M€) au titre de la participation complémentaire de l’État à la SCSP pour l’année 2022 pour son fonctionnement courant. La SCSP comprend également le soutien financier pour l’organisation de la saison musicale des Invalides (50 000 €) et les catalogues édités dans le cadre de l’exposition temporaire « Forces spéciales » (75 000 €).
 
@@ -15243,7 +14912,6 @@ Le musée a perçu une subvention de 38 000 € en provenance du programme 169
 Le Fonds du patrimoine du Ministère de la Culture a également participé en 2022 à hauteur de 30  000 € à l’acquisition du Portrait de la comtesse Lasalle et de sa fille, par Antoine-Jean Gros, présenté lors de l’exposition Toute une Histoire : les collections du musée de l’armée.
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de la défense Opérateurs Programme n° 212 363 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -15295,7 +14963,6 @@ L’écart de SCSP de 5 M€ entre le budget initial et la réalisation 2022 co
 Le montant total des produits s’élève à 27,0 M€ soit une augmentation de 87 % par rapport au montant affiché au budget initial 2022 (14,4 M€).
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Soutien de la politique de la défense Programme n° 212 Opérateurs PLR 2022 -->
 
 Cette croissance s’explique par le versement de la subvention pour charges de service public (13,0  M€) et un revenu d’activité multiplié par deux par rapport à celui estimé dans le budget initial 2022 du fait du redressement des recettes de billetterie.
 
@@ -15349,7 +15016,6 @@ Le niveau final de trésorerie atteint au 31 décembre 2022 8,53 M€. Il se co
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de la défense Opérateurs Programme n° 212 365 -->
 
 <!-- tableau id=p365-t141 pages=365 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -15408,7 +15074,6 @@ Le niveau final de trésorerie atteint au 31 décembre 2022 8,53 M€. Il se co
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Soutien de la politique de la défense Programme n° 212 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p366-t141 pages=366 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -15470,7 +15135,6 @@ Au compte financier 2022, le solde budgétaire est excédentaire (4,3 M€) et 
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de la défense Opérateurs Programme n° 212 367 -->
 
 En 2022, le musée de l’armée a atteint son plafond d’emplois autorisés, à 162 ETPT. L’exécution des emplois hors plafond est supérieure à la prévision 2022 (39 ETPT contre 33 ETPT) et a été régularisée à l’occasion du vote du compte financier 2022 par le conseil d’administration du musée de l’armée.
 
@@ -15503,7 +15167,6 @@ Le montant de la subvention pour charges de service public versée au musée (11
 Le montant de la dotation en fonds propres (6 M€) comprend le montant prévu en LFI (5 M€) et la subvention complémentaire (1 M€) pour le financement de la première phase des travaux de rénovation de l’hôtel de Cheusses à Rochefort.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Soutien de la politique de la défense Programme n° 212 Opérateurs PLR 2022 -->
 
 L’écart constaté entre le montant des autorisations d’engagement prévues par la LFI et la réalisation 2022 provient d’une révision à la baisse du besoin en AE du musée sur son programme d’investissement et l’engagement de l’avenant n° 4 au titre de la convention OPPIC.
 
@@ -15553,7 +15216,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le montant des charges pour l’exercice 2022 s’élève à 12,9 M€ soit une diminution de 28 % par rapport au montant affiché au budget initial (17,8 M€). Cette sous-exécution s’explique par l’annulation et la reprogrammation d’opérations liées au fonctionnement courant, et par la difficulté du musée à engager ses dépenses.
 
 <!-- p. 369 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de la défense Opérateurs Programme n° 212 369 -->
 
 Le montant des produits s’élève à 14,0 M€. L’augmentation constatée de 18 % des produits par rapport aux prévisions du BI 2022 résulte de la hausse des revenus d’activité et autres produits, qui témoigne d’une fréquentation dynamique des musées des ports.
 
@@ -15607,7 +15269,6 @@ Le niveau final de trésorerie se compose de 17,2 M€ de trésorerie fléchée
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Soutien de la politique de la défense Programme n° 212 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p370-t141 pages=370 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -15669,7 +15330,6 @@ Le niveau final de trésorerie se compose de 17,2 M€ de trésorerie fléchée
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de la défense Opérateurs Programme n° 212 371 -->
 
 <!-- tableau id=p371-t127 pages=371 -->
 - **Unité** : (en milliers d'euros)
@@ -15717,7 +15377,6 @@ Fin 2022, trois recrutements étaient prévus (un chargé de programmation cultu
 Le service hydrographique et océanographique de la marine (SHOM) est un établissement public à caractère administratif depuis 2007. Son expertise dans le domaine de l’hydrographie et de l’océanographie lui permet d’assurer des missions de soutien à la défense, d’être un acteur des politiques publiques de la mer et du littoral et de partager ses compétences dans la sphère du privé dans le cadre de recherches et d’études. Son budget de fonctionnement
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Soutien de la politique de la défense Programme n° 212 Opérateurs PLR 2022 -->
 
 (63 M€) est couvert à 72 % par la subvention pour charges de service public (SCSP) et à 28 % par ses recettes issues de son activité commerciale (ventes d’ouvrages et cartes) et des études et recherches réalisées pour l’État, les services publics ou les organismes privés.
 
@@ -15759,7 +15418,6 @@ Le COP 2021-2024 a été officiellement signé par la ministre des Armées le 20
 En 2022, le montant de la subvention pour charges de service public du SHOM pour 2022 (42,6  M€) est conforme à celui prévu en loi de finances, l’établissement ayant bénéficié de la levée de la réserve ministérielle en fin d’année. Il convient de préciser que le montant des rémunérations et charges de personnels en 2022 (43,7 M€) est supérieur au montant de la SCSP.
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de la défense Opérateurs Programme n° 212 373 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -15816,7 +15474,6 @@ La croissance des ressources commerciales du SHOM se poursuit ; le report de ce
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Soutien de la politique de la défense Programme n° 212 Opérateurs PLR 2022 -->
 
 Le niveau de la trésorerie de l’établissement augmente au final de 1 673 k€ pour atteindre un montant de 23 119 k€ au 31 décembre 2022. Le niveau final de la trésorerie (majoritairement composé de trésorerie non-fléchée) est suffisant pour faire face à tous les paiements et décaissements prévisionnels du premier trimestre 2023.
 
@@ -15885,7 +15542,6 @@ Le niveau de la trésorerie de l’établissement augmente au final de 1 673 k
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de la défense Opérateurs Programme n° 212 375 -->
 
 <!-- tableau id=p375-t354 pages=375 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -15929,7 +15585,6 @@ Le solde budgétaire au 31 décembre 2022 présente un excédent de 1 451 k€
 La variation nette de trésorerie sur l’exercice est positive (+1 674 k€). Cette variation résulte d’un abondement de la trésorerie fléchée d’un montant de 1 553 k€ cumulé à un abondement de la trésorerie non fléchée s’élevant à un montant de 121 k€.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Soutien de la politique de la défense Programme n° 212 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p376-t136 pages=376 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -15957,7 +15612,6 @@ Les effectifs sous plafond s’inscrivent en retrait par rapport à la prévisio
 # PROGRAMME 146 : Équipement des forces
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Équipement des forces Programme n° 146 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -15986,7 +15640,6 @@ Dans le domaine « engagement-combat », l’effort de modernisation et de ré
 L’année 2022 a enfin été marquée par la reprise des livraisons de Rafale, ainsi que par la livraison d’une Frégate Multi-missions (FREMM), d’aéronefs Atlantique 2 rénovés, de Mirage 2000D rénovés, de missiles SCALP et de missiles de croisière naval (MDCN).
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Équipement des forces Programme n° 146 379 -->
 
 Dans le domaine « projection - mobilité – soutien », les livraisons d’avions de transport A400M, d’avions de ravitaillement en vol et de transport (MRTT) et d’hélicoptères NH90 se sont poursuivies à un rythme soutenu. La livraison de 1100 véhicules légers de transport polyvalents (VLTP) est également à retenir.
 
@@ -16011,7 +15664,6 @@ Les mesures prises au cours de l’année 2022 s’inscrivent dans le maintien d
 ##### INDICATEUR 2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d'armement principales
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Équipement des forces Programme n° 146 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -16049,7 +15701,6 @@ L’indicateur de progression dans la réalisation est la moyenne non pondérée
 L’indicateur taux de réalisation des livraisons valorisées donne le rapport entre le montant total des livraisons valorisées réalisées et le montant total des livraisons valorisées prévues en construction du PLF.
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Équipement des forces Programme n° 146 381 -->
 
 #### INDICATEUR
 
@@ -16110,7 +15761,6 @@ Les jalons franchis en 2022 sont les suivants :
 - SCCOA 4.2 : commande d’un radar fixe d’approche et d’un centre ACCS de remplacement ainsi que la livraison d’un radar fixes M/BA 3D, de la rénovation du radar de surveillance spatial GRAVES et d’un radar fixe d’approche ;
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Équipement des forces Programme n° 146 Objectifs et indicateurs de performance PLR 2022 -->
 
 - Réno SAIM : commande de 29 systèmes et livraison de 55 systèmes ;
 
@@ -16197,7 +15847,6 @@ Les jalons franchis en 2022 sont les suivants :
 - ASTER 30 Block 1NT : commande de 218 missiles.
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Équipement des forces Programme n° 146 383 -->
 
 La progression dans la réalisation des équipements en 2022 atteint 73,8 % pour un objectif inscrit au PAP 2022 de 85 %. Ce résultat global est en progression de 4,3 points par rapport à l’année dernière (69,5  % en 2021 et 60,6 % en 2020). Il demeure en deçà des objectifs que s’assignent les responsables de programme pour les systèmes de forces « Projection- Mobilité- Soutien » et « Engagement et Combat ».
 
@@ -16233,7 +15882,6 @@ Le taux de progression atteint 70 % à fin 2022. La progression enregistrée ti
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Équipement des forces Programme n° 146 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commentaires techniques
 
@@ -16284,7 +15932,6 @@ Sur le périmètre des 10 BOP Armement, le montant des intérêts moratoires ver
 L’évolution annuelle brute des devis à terminaison enregistre en 2022 une augmentation de +0,76  %. Cette évolution résulte principalement de la prise en compte de la commande des Aster pour la Marine sur le programme FSAF Aster 30 B1NT et la conversion des avions 13 à 15 s
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Équipement des forces Programme n° 146 385 -->
 
 ## Présentation des crédits
 
@@ -16477,7 +16124,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2022 une au
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Équipement des forces Programme n° 146 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p388-t405 pages=388-391 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -16655,7 +16301,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2022 une au
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Équipement des forces Programme n° 146 391 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -16822,10 +16467,8 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2022 une au
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Équipement des forces Programme n° 146 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Équipement des forces Programme n° 146 395 -->
 
 <!-- tableau id=p395-t136 pages=395-398 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -16986,7 +16629,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2022 une au
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Équipement des forces Programme n° 146 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p398-t311 pages=398 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -17021,7 +16663,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2022 une au
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Équipement des forces Programme n° 146 399 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -17066,7 +16707,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2022 une au
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Équipement des forces Programme n° 146 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p400-t136 pages=400 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -17115,7 +16755,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2022 une au
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Équipement des forces Programme n° 146 401 -->
 
 <!-- tableau id=p401-t136 pages=401 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -17146,7 +16785,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2022 une au
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -17342,10 +16980,8 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2022 une au
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 405 -->
 
 <!-- p. 407 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 407 -->
 
 <!-- tableau id=p407-t150 pages=407 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2022 (EN €)
@@ -17394,7 +17030,6 @@ L’évolution annuelle brute des devis à terminaison enregistre en 2022 une au
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p408-t136 pages=408 -->
 - **Titre** : ÉCHEANCIERS DES PAIEMENTS (EN M€)
@@ -17449,7 +17084,6 @@ En CP, les reports de crédits s’élèvent à 24,5 M€, dont 18,5 M€ par 
 Le décret d’avance n° 2022-512 du 7 avril 2022 a annulé 202,3 M€ en AE et en CP afin de contribuer au financement du plan de résilience économique et sociale déployé suite au déclenchement de la guerre en Ukraine. Dans le cadre de la loi de finances rectificative du 16 août 2022, la situation économique a conduit à faire le choix de reconstituer les marges en gestion afin de faire face à d’éventuels aléas d’ici la fin de l’année
 
 <!-- p. 409 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 409 -->
 
 ###### Décrets de transfert
 
@@ -17496,7 +17130,6 @@ Les rattachements de fonds de concours (12,7 M€ en AE et 83,2 M€ en CP) et
 - produits des cessions de biens mobiliers (200,6 M€).
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p410-t136 pages=410 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -17511,7 +17144,6 @@ Les rattachements de fonds de concours (12,7 M€ en AE et 83,2 M€ en CP) et
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 411 -->
 
 <!-- tableau id=p411-t164 pages=411 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -17545,7 +17177,6 @@ Les rattachements de fonds de concours (12,7 M€ en AE et 83,2 M€ en CP) et
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -17593,7 +17224,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 413 -->
 
 #### SOUS-ACTION
 
@@ -17620,7 +17250,6 @@ II – CIBLE
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -17672,7 +17301,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 415 -->
 
 <!-- tableau id=p415-t140 pages=415 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -17725,7 +17353,6 @@ II – CIBLE
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 La maîtrise d’œuvre est assurée par Naval Group avec comme principal sous-traitant la société CNIM.
 
@@ -17781,7 +17408,6 @@ V – ASPECTS FINANCIERS
 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 417 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 417 -->
 
 <!-- tableau id=p417-t114 pages=417 -->
 | Niveau | Opérations | AEANE fin 2021 | Retraits sur affectations | Affectations 2022 | Total | Engagements 2022 sur TF | AEANE fin 2022 |
@@ -17831,7 +17457,6 @@ Cette sous-action concerne :
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -17892,7 +17517,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 419 -->
 
 <!-- tableau id=p419-t140 pages=419 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -17937,7 +17561,6 @@ III – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p420-t140 pages=420 -->
 - **Titre** : 3.2 – Tableau des engagements et des paiements (en M€)
@@ -17990,7 +17613,6 @@ Elle comprend notamment :
 - l’entretien et l’adaptation des moyens d’essai à terre de la propulsion nucléaire navale.
 
 <!-- p. 421 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 421 -->
 
 - Pour la composante aéroportée :
 
@@ -18040,7 +17662,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Pour l’ASN4G, l’échéancier commandes-livraisons sera défini lors du lancement de la phase de réalisation.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 V – ASPECTS FINANCIERS
 
@@ -18088,7 +17709,6 @@ Pour l’OB « Dissuasion : composante aéroportée », une affectation parti
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 423 -->
 
 Pour l’OB « Dissuasion : composante océanique », les principaux engagements 2022 ont couvert les évolutions techniques sur les SNLE en service, les travaux de déconstruction des coques des SNLE type «  Le Redoutable » et de démantèlement des missiles M45, les investissements et mises à hauteur des installations du port de Cherbourg destinées aux sous-marins nucléaires, ainsi que des travaux de modernisation des moyens d’essais étatiques.
 
@@ -18137,7 +17757,6 @@ La sous-action comprend le soutien en service :
 - des moyens de transport spéciaux.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 En ce qui concerne les transports spéciaux, la sous-action intègre également le renouvellement des moyens.
 
@@ -18192,7 +17811,6 @@ L’écart constaté sur le reste à payer à fin 2021 s’explique :
 - et par la prise en compte de l’exécution 2021 décrite dans le RAP 2021.
 
 <!-- p. 425 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 425 -->
 
 Pour l’OB « Dissuasion : composante aéroportée, les principaux engagements 2022 ont couvert le soutien en service de l’ASMPA.
 
@@ -18239,7 +17857,6 @@ III - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 3.1 – Calendrier
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p426-t114 pages=426 -->
 | Opérations › TRANSOUM › SYDEREC NG | Évènements › Lancement du stade de réalisation › Lancement du stade d’orientation › Lancement du stade d’élaboration › Lancement du stade de réalisation | PLF avril 2013 août 2012 août 2015 décembre 2018 | PLR avril 2013 août 2012 août 2015 décembre 2018 | Écart en mois |
@@ -18279,7 +17896,6 @@ Sur l’OB « Transmissions stratégiques », la moindre affectation en 2022 p
 4.3 – Tableau des engagements et des paiements (en M€)
 
 <!-- p. 427 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 427 -->
 
 <!-- tableau id=p427-t114 pages=427 -->
 | Niveau | Opérations | PLF/PLR | Engagements › Eng restant à payer à fin 2021 | Engagements › Eng 2022 | Paiements › 2022 | Paiements › 2023 | Paiements › 2024 | Paiements › >2024 | Paiements › Total |
@@ -18327,7 +17943,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Le calendrier sera défini lors du lancement de la réalisation – étape 2.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p428-t114 pages=428 -->
 | Évènements | PLF | PLR | Écart en mois |
@@ -18377,7 +17992,6 @@ Les engagements 2022 ont couvert la poursuite des travaux de réalisation du SNL
 Les moindres engagements 2022 font suite à un report d’engagements de 2022 sur 2023, sans impact sur le déroulement du programme.
 
 <!-- p. 429 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 429 -->
 
 <!-- tableau id=p429-t161 pages=429 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Commandement et maîtrise de l'information
@@ -18435,7 +18049,6 @@ Les moindres engagements 2022 font suite à un report d’engagements de 2022 su
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p430-t152 pages=430 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -18484,7 +18097,6 @@ Les paiements relatifs à la contribution du programme 146 au plan de relance on
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 431 -->
 
 <!-- tableau id=p431-t114 pages=431 -->
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 153 346 550 |
@@ -18537,7 +18149,6 @@ Les paiements relatifs à la contribution du programme 146 au plan de relance on
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p432-t114 pages=432 -->
 | Titre et catégorie aériens | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 27 527 265 10 800 416 3 611 602 |
@@ -18572,7 +18183,6 @@ Après des travaux de préparation (phases 1 et 2) conduits au titre des études
 L’opération ARTEMIS.IA fait l’objet d’une démarche incrémentale pour sa réalisation. L’incrément 1, lancé en 2022, porte le développement d’un socle technique logiciel et de fonctions métiers «  renseignement », le déploiement d’une configuration ARTEMIS.IA (matériel + socle technique logiciel) et des applications métiers associées sur un réseau classifié du ministère ainsi que le soutien à la mise en exploitation. L’incrément 1 prépare également les incréments ultérieurs au bénéfice de l’ensemble des métiers du Ministère.
 
 <!-- p. 433 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 433 -->
 
 II – CIBLE
 
@@ -18624,7 +18234,6 @@ V – ASPECTS FINANCIERS
 5.1 - Autorisations d’engagement et crédits de paiement année 2022 (en €)
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p434-t140 pages=434 -->
 | Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Affectation sur TF (3) | AE › Engagement s hors TF (4) | AE › Écart Utilisation / Prévisions (5)=(3)+(4)-(1)-(2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommati on (3) | CP › Écarts Consommati on/ prévisions (4)=(3)-(1)-(2) |
@@ -18669,7 +18278,6 @@ Les principaux engagements pour 2022 couvrent :
 Les écarts en CP sur le reste à payer à fin 2021 et les paiements 2022 ainsi que les augmentations en AE s’expliquent par le décalage du lancement en réalisation de l’incrément 1 de fin 2021 au 1er semestre 2022.
 
 <!-- p. 435 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 435 -->
 
 #### SOUS-ACTION
 
@@ -18710,7 +18318,6 @@ L’incrément 2022 SCCOA 5 comprend notamment :
 - la sécurisation du champ de tir de Linès Bégo,
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 - la poursuite de la coordination de l’opération d’ensemble.
 
@@ -18742,7 +18349,6 @@ Il combine à la fois des opérations lourdes, selon un mode d’action traditio
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 437 -->
 
 La cible SCCOA 5 incrément 2022 a été déterminée à son lancement en réalisation fin 2022.
 
@@ -18779,7 +18385,6 @@ Le calendrier SCCOA 5 incrément 2022 a été déterminé à son lancement en r�
 4.2 - Échéancier commandes-livraisons
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p438-t126 pages=438-439 -->
 | Opération | C/L | PLF / PLR | Avant 2021 | 2021 | 2022 | Après 2022 | Total |
@@ -18855,7 +18460,6 @@ Le calendrier SCCOA 5 incrément 2022 a été déterminé à son lancement en r�
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 439 -->
 
 CLA 2000 : la réception du 2e site en 2022 a été reportée suite à la mise en place d’une feuille de route permettant de prioriser les déploiements et la validation.
 
@@ -18881,7 +18485,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p440-t140 pages=440 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -18952,7 +18555,6 @@ Les principaux engagements pour 2022 ont notamment couvert :
 Les moindre engagements et paiements 2022 sur les infrastructures SCCOA s’explique par la reprise de la feuille de route des infrastructures du SCCOA suite à la nouvelle architecture budgétaire et par le report de l’engagement des risques.
 
 <!-- p. 441 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 441 -->
 
 Les moindres engagements et paiements sur AOA s’expliquent principalement par les moindres engagements 2022 suite à l’annulation partiel de la réserve de précaution fin 2022.
 
@@ -18989,7 +18591,6 @@ L’opération SI TERRE a pour finalité de poursuivre la numérisation des forc
 [^1]: [1] PPS-AIR : posture permanente de sûreté AIR
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Cette sous-action comprend également :
 
@@ -19036,7 +18637,6 @@ Opérations
 SI TERRE
 
 <!-- p. 443 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 443 -->
 
 Prise en compte d’un nouveau jalon suite au lancement de l’incrément 2 de C-NUMTACT au second semestre 2021.
 
@@ -19080,7 +18680,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p444-t140 pages=444 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -19121,7 +18720,6 @@ Après des travaux de préparation (phases 1 et 2) conduits au titre des études
 L’opération ARTEMIS.IA fait l’objet d’une démarche incrémentale pour sa réalisation. L’incrément 1, lancé en 2022, porte le développement d’un socle technique logiciel et de fonctions métiers «  renseignement », le déploiement d’une configuration ARTEMIS.IA (matériel + socle technique logiciel) et des applications métiers associées sur un réseau classifié du ministère ainsi que le soutien à la mise en exploitation. L’incrément 1 prépare également les incréments ultérieurs au bénéfice de l’ensemble des métiers du Ministère.
 
 <!-- p. 445 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 445 -->
 
 II – CIBLE
 
@@ -19167,7 +18765,6 @@ Le lancement en réalisation a été décalé de fin 2021 à début 2022 en rais
 <!-- /tableau -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Lors du PAP 2022, les échéanciers du programme ARTEMIS n’étaient pas indiqués car ils devaient être établis lors de son lancement en réalisation.
 
@@ -19208,7 +18805,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 La maîtrise d’œuvre de CERBERE est assurée par un groupement industriel entre Thales AVS France et Thales Simulation & Training SAS (ex-Ruag Defence France).
 
 <!-- p. 447 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 447 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -19269,7 +18865,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p448-t140 pages=448 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -19314,7 +18909,6 @@ Le SIA v1, en privilégiant le recours à des systèmes existants, consiste à 
 - assurer la mise en cohérence des SIOC participant aux capacités opérationnelles assignées au SIA (architecture, rationalisation et convergence par inflexion des SIOC existants, qualification d’ensemble, appui aux structures de gouvernance, etc.).
 
 <!-- p. 449 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 449 -->
 
 Par sa logique interarmées, le SIA reprend les niveaux capacitaires des systèmes qu’il remplace en apportant une interopérabilité technique et fonctionnelle et un partage des doctrines d’emploi et des stratégies de soutien.
 
@@ -19366,7 +18960,6 @@ La livraison de 9 modules projetables a été décalée à 2023 en raison de ret
 V – ASPECTS FINANCIERS
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p450-t154 pages=450 -->
 - **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2022 (en €)
@@ -19417,7 +19010,6 @@ Les écarts constatés sur le reste à payer à fin 2021 s’expliquent principa
 Les moindres paiements 2022 sur les trois activités sont la conséquence de retards dans les commandes et développements liés à des obsolescences imprévues et à des retards de livraison de matériels informatiques.
 
 <!-- p. 451 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 451 -->
 
 Les moindres engagements 2022 sur le système d’information des Armées font suite à un report des engagements en 2023.
 
@@ -19464,7 +19056,6 @@ L’acquisition de moyens techniques pour la lutte informatique défensive (MTLI
 Les acquisitions de chiffreurs de nouvelle génération, d’équipements informatiques sécurisés et le développement d’un composant cryptographique ont été confiés au maître d’œuvre industriel Thales SIX GTS (anciennement Thales Communications & Security).
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -19512,7 +19103,6 @@ L’écart sur les paiements CYBER est lié à des marchés réactifs qui ont pe
 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 453 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 453 -->
 
 <!-- tableau id=p453-t114 pages=453 -->
 | Niveau | Opérations | AEANE fin 2021 | Retraits sur affectations | Affectations 2022 | Total | Engagements 2022 sur TF | AEANE fin 2022 |
@@ -19560,7 +19150,6 @@ Cette sous-action regroupe l’ensemble des opérations du domaine « communica
 ###### RDIP (réseau de desserte IP)
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 L’opération RDIP vise à fournir une offre de service de réseaux de desserte informatique rénovés, au standard IP, sur les emprises métropolitaines du ministère des armées principalement affectées aux activités de l’armée de l’air. Le réseau fournit une disponibilité contractuelle garantie.
 
@@ -19597,7 +19186,6 @@ L’opération RDIP est réalisée au travers d’un contrat de partenariat publ
 ###### RIFAN :
 
 <!-- p. 455 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 455 -->
 
 L’étape 2 de RIFAN a été attribuée à un groupement constitué d’Airbus Defense and Space SAS, Naval group, Rohde & Schwarz.
 
@@ -19642,7 +19230,6 @@ L’augmentation du nombre de livraisons RIFAN en 2022 résulte du retard indust
 Pour GESA, le décalage de la commande de 250 injecteurs est lié au regroupement en 2023 avec une autre commande à la demande du fournisseur.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 V – ASPECTS FINANCIERS
 
@@ -19694,7 +19281,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 457 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 457 -->
 
 Les principaux engagements pour 2022 ont notamment couvert :
 
@@ -19737,7 +19323,6 @@ Le programme CONTACT vise à doter les forces d’un réseau de radiocommunicati
 La première étape du programme couvre la réalisation du système pour les forces terrestres et navales (opérations amphibies) avec une première tranche de production composée de postes portatifs et de postes pour véhicules correspondant à l’équipement de deux brigades interarmes, la préparation opérationnelle et le soutien initial associés.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 L’incrément aéronautique 1, lancé en 2018 en anticipation de l’étape 2, en cohérence avec le calendrier de développement des principaux programmes aéronautiques et notamment le RAFALE F4, a pour objet la réalisation du système pour les forces aéronautiques ainsi que des travaux de préparation des incréments ultérieurs.
 
@@ -19774,7 +19359,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 4.1 – Calendrier
 
 <!-- p. 459 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 459 -->
 
 <!-- tableau id=p459-t114 pages=459 -->
 | Opérations | Évènements | PLF | PLR | Écart en mois |
@@ -19824,7 +19408,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Le décalage des commandes CONTACT équipements portatifs prévues en 2022 résulte du décalage de l’entrée en qualification de la version système CONTACT de 2022 à 2023. L’écart sur le nombre de commandes de nœuds de communication tactiques CONTACT est lié au décalage de la commande de tranches de production de postes radio relatives à l’incrément 2 de l’étape 2 du programme CONTACT.
 
@@ -19871,7 +19454,6 @@ L’affectation non prévue en 2022 fait suite au lancement en réalisation fin 
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 461 -->
 
 L’écart constaté sur le reste à payer à fin 2021 s’explique principalement par la prise en compte de l’exécution 2021 décrite dans le RAP 2021.
 
@@ -19906,7 +19488,6 @@ Le programme d’armement DESCARTES doit fournir aux armées les services de té
 - les besoins spécifiques d’échanges intersites de la défense aérienne (posture permanente de sûreté aérienne ou PPS-Air), offrant des fonctions de transport de la voix, des données et des images au profit du programme
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 SCCOA, ainsi que l’interconnexion avec d’autres réseaux, notamment ceux de l’aviation civile (DGAC) et de communication satellitaire (SATCOM) SYRACUSE.
 
@@ -19954,7 +19535,6 @@ Les contrats de réalisation du programme d’infrastructures sont notifiés apr
 Les aspects industriels de DESCARTES Étape 2 seront précisés lors de son lancement en réalisation.
 
 <!-- p. 463 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 463 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -20001,7 +19581,6 @@ Le lancement de DESCARTES Étape 2 a été décalé en 2023 du fait de l’instr
 <!-- /tableau -->
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Le rééchelonnement des livraisons des cages de Faraday et le décalage en 2022 de l’adaptation des sites (périmètre Étape 1 Incrément 1 du programme Infra Descartes) résulte principalement de difficultés de réalisation et de la prise en compte d’impératifs opérationnels.
 
@@ -20050,7 +19629,6 @@ Sur l’opération d’infrastructure DESCARTES, une affectation complémentaire
 <!-- /tableau -->
 
 <!-- p. 465 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 465 -->
 
 Les principaux engagements pour 2022 ont notamment couvert :
 
@@ -20095,7 +19673,6 @@ Le programme CELESTE (Capacité ELEctromagnétique SpaTiaLE) a pour objectif d�
 - l’amélioration des capacités opérationnelles et techniques (gammes de fréquences, délais de revisite, réactivité) ;
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 - l’élargissement du spectre des missions (dont part accrue de l’appui aux opérations, le cyberespace, l’accès au contenu des communications, la couverture géographique) ;
 
@@ -20149,7 +19726,6 @@ Le décalage du lancement des satellites est dû à un léger glissement dans la
 Le calendrier de CELESTE sera défini au lancement en réalisation.
 
 <!-- p. 467 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 467 -->
 
 <!-- tableau id=p467-t142 pages=467 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -20200,7 +19776,6 @@ Le lancement de la phase A de CELESTE est reporté en 2023, aucun engagement ni 
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Les principaux engagements pour 2022 ont notamment couvert pour CERES :
 
@@ -20237,7 +19812,6 @@ SYRACUSE III (système de radiocommunications utilisant un satellite) est le sys
 COMCEPT (besoins complémentaires en communications d’élongation de projection et de théâtre) :  réalisée en coopération avec l’Italie, cette capacité vise à apporter aux forces un système de communication satellitaire non durci, à haut débit et à garantie d’accès, venant compléter les capacités satellitaires du « noyau dur » pour satisfaire les besoins des opérations en réseau. Le système COMCEPT (durée du service : de 2014 à 2029) est constitué d’un satellite ATHENA-FIDUS comportant une charge utile italienne et une charge utile française en bande Ka/EHF, des moyens de contrôle sol associés, de stations au sol fixes et de terminaux utilisateurs déployables. La composante sol utilisateur est issue du marché commercial de la bande Ka et intègre également des stations visant à équiper de moyens de communications par satellites civils de nouveaux bâtiments de la marine nationale.
 
 <!-- p. 469 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 469 -->
 
 SYRACUSE IV  est le programme successeur de SYRACUSE III. Il vise à renouveler les satellites SYRACUSE 3A et 3B tout en modernisant et complétant les moyens SATCOM existants au sol. Il répond aux besoins des forces en capacités de télécommunications par satellite nécessaires à l’engagement des armées et au commandement des forces déployées, sur le territoire national et dans les zones prioritaires d’intérêt. Il assurera la cohérence avec l’existant et répondra à l’évolution du besoin et de la menace, en particulier en matière de débits, d’utilisations tactiques des stations (encombrement réduit, robustesse, facilité d’emploi, etc.), de capacité à communiquer en mouvement (drones, porteurs terrestres et aéronautiques, etc.) et d’interopérabilité avec l’OTAN. Le segment spatial est en cours de réalisation. Les segments sols seront réalisés selon une démarche incrémentale, le premier incrément du segment sol a été lancé en 2019, le deuxième fin 2020.
 
@@ -20272,7 +19846,6 @@ Cette opération génère une activité pour des PME comme ACTIA TÉLÉCOM, IN-S
 Pour honorer des accords bilatéraux, le programme national SYRACUSE III a été complété par des coopérations, notamment avec l’Italie (satellite SICRAL2 dont la maîtrise d’œuvre est assurée par Thales Alenia Space France et Telespazio Italie), le Royaume-Uni et l’OTAN.
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 ###### COMCEPT :
 
@@ -20329,7 +19902,6 @@ Le décalage du lancement du premier satellite SYRACUSE IV est lié au glissemen
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 471 -->
 
 Des livraisons de stations sol SYRACUSE IV ont été décalées du fait de retards industriels. Le décalage de 2 commandes est en cohérence avec les déploiements sur les navires de surface, dépendants de leurs arrêts techniques.
 
@@ -20367,7 +19939,6 @@ Les écarts en paiement sur COMCEPT et SYRACUSE III sont la conséquence du trai
 <!-- /tableau -->
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p472-t140 pages=472 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -20410,7 +19981,6 @@ Les écarts constatés sur le reste à payer à fin 2021 s’expliquent principa
 Les écarts constatés par rapport aux prévisions correspondent aux ajustement opérés au cours de l’année.
 
 <!-- p. 473 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 473 -->
 
 #### SOUS-ACTION
 
@@ -20447,7 +20017,6 @@ Le programme IRIS a été lancé en phase de préparation en 2019.
 Les autres opérations couvrent notamment l’ensemble des activités connexes au domaine de l’observation satellitaire, telles le MCO du segment sol optique (SSO).
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p474-t146 pages=474 -->
 - **Titre** : II – CIBLE
@@ -20503,7 +20072,6 @@ Le calendrier du programme IRIS sera défini au moment de son lancement en réal
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 475 -->
 
 Le décalage du lancement de la mise en orbite de CSO-3 est lié au changement de lanceur suite à la crise ukrainienne.
 
@@ -20556,7 +20124,6 @@ MUSIS : l’engagement du MCO SARah en hors TF a été décalé à 2023.
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Les principaux engagements pour 2022 ont notamment couvert :
 
@@ -20603,7 +20170,6 @@ La feuille de route prévoyait dès 2021 des travaux concernant la montée en ma
 À cet effet, l’incrément 0 du programme lancé en juillet 2021 inclut notamment le développement d’une première version du système d’information de recueil et de traitement des données spatiales pour le C2 spatial et des études pour préparer les incréments ultérieurs. La réalisation de la station TM/TC est pilotée en délégation de maîtrise d’ouvrage par le CNES.
 
 <!-- p. 477 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 477 -->
 
 <!-- tableau id=p477-t146 pages=477 -->
 - **Titre** : II – CIBLE
@@ -20659,7 +20225,6 @@ Le calendrier des incréments ultérieurs du programme sera défini à leur lanc
 L’échéancier des incréments ultérieurs du programme sera défini à leur lancement en réalisation.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 V – ASPECTS FINANCIERS
 
@@ -20714,7 +20279,6 @@ Les écarts en CP sont dus essentiellement :
 Les écarts constatés sur le reste à payer à fin 2021 s’expliquent principalement par la prise en compte de l’exécution 2021 décrite dans le RAP 2021.
 
 <!-- p. 479 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 479 -->
 
 #### SOUS-ACTION
 
@@ -20765,7 +20329,6 @@ OMEGA
 Le décalage du premier prototype de récepteur bi-constellation résulte du retard de fourniture d’un composant spécifique.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p480-t154 pages=480 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -20819,7 +20382,6 @@ L’augmentation des paiements 2022 résulte principalement de la prise en compt
 Les principaux engagements pour 2022 ont notamment couvert des travaux de développement d’un récepteur pour aéronefs et la mise en place d’un outil de production.
 
 <!-- p. 481 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 481 -->
 
 L’augmentation des paiements 2022 résulte principalement de la prise en compte du solde entrant de la gestion 2021 non déterminé lors des travaux préparatoires à la construction du PLF.
 
@@ -20852,7 +20414,6 @@ Il permet des communications de très grande élongation pour un débit multipli
 Le programme Radio HF Future vise à poursuivre les travaux dans le domaine des communications HF en particulier dans la lignée du système MELCHIOR. Il s’appuiera sur les dernières avancées technologiques en matière de robustesse de liaison et de débit dans une recherche de convergence interarmées.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p482-t146 pages=482 -->
 - **Titre** : II – CIBLE
@@ -20913,7 +20474,6 @@ La livraison des stations MELCHIOR VS2 a été réalisée en 2022 au lieu de 202
 <!-- /tableau -->
 
 <!-- p. 483 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 483 -->
 
 Le rétrofit des stations MELCHIOR VS1 en VS2 est décalé en 2023 pour permettre des travaux complémentaires de sécurisation des systèmes d’information.
 
@@ -20951,7 +20511,6 @@ La baisse de l’affectation pour ASTRIDE est liée au choix du périmètre pour
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p484-t140 pages=484 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -21001,7 +20560,6 @@ L’acquisition de ces aéronefs a pour objectif de disposer d’une capacité, 
 La charge utile doit permettre notamment de recueillir et de réaliser une première exploitation à bord de renseignement d’origine électromagnétique (ROEM) ainsi que de renseignement d’origine image (ROIM).
 
 <!-- p. 485 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 485 -->
 
 Chaque système ALSR est composé d’un vecteur aérien et d’un segment sol.
 
@@ -21054,7 +20612,6 @@ La commande du 3e système ALSR s’inscrit dans le cadre du plan de soutien à 
 La cible des capacités complémentaires passe à 3, car elles seront intégrées aux trois systèmes ALSR déjà commandés. La commande des capacités complémentaires a été notifiée en 2022 pour le 3 e système ALSR. La commande est prévue ultérieurement pour les 2 autres systèmes ALSR en service.
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 V – ASPECTS FINANCIERS
 
@@ -21097,7 +20654,6 @@ La baisse des paiements en 2022 est due principalement au report en 2023 de paie
 L’écart constaté sur le reste à payer à fin 2021 s’explique principalement par la prise en compte de l’exécution 2021 décrite dans le RAP 2021.
 
 <!-- p. 487 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 487 -->
 
 #### SOUS-ACTION
 
@@ -21160,7 +20716,6 @@ Opération
 CUGE : système ARCHANGE
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 V – ASPECTS FINANCIERS
 
@@ -21199,7 +20754,6 @@ Les principaux engagements pour 2022 ont notamment couvert des compléments de d
 L’augmentation des engagements 2022 correspond à des compléments de développement non prévus initialement.
 
 <!-- p. 489 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 489 -->
 
 #### SOUS-ACTION
 
@@ -21240,7 +20794,6 @@ A l’issue d’une étude de définition initiée en 2016 et des négociations 
 <!-- /tableau -->
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 *La dénomination des cibles pour le SDT a évolué lors du PAP 23 pour refléter l’objectif opérationnel à l’horizon 2030 (5 systèmes opérationnels) tout en restant conforme aux dispositions de la LPM 2019-2025. Si la cible était initialement exprimée en nombre de système aérien, l’objectif est désormais exprimé en nombre de système opérationnel.
 
@@ -21283,7 +20836,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 491 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 491 -->
 
 <!-- tableau id=p491-t142 pages=491 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -21332,7 +20884,6 @@ Pour SDT, l’écart en affectation résulte de la transaction réalisée pour t
 Pour SDAM, l’écart d’autorisations d’engagement et crédits de paiement résulte du décalage en 2023 de la démonstration en mer.
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p492-t140 pages=492 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -21391,7 +20942,6 @@ Principaux écarts 2022 :
 - pour SDAM : les engagements non réalisés correspondent au report de travaux de montée en maturité du démonstrateur.
 
 <!-- p. 493 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 493 -->
 
 <!-- tableau id=p493-t144 pages=493 -->
 - **Titre** : Fonds de concours et attributions de produits
@@ -21435,7 +20985,6 @@ Afin d’accueillir les aéronefs Advanced Hawkeye E-2D à l’horizon 2028, cet
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -21485,7 +21034,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Les échéanciers de l’opération infrastructure Hawkeye seront établis lors du lancement de sa réalisation.
 
 <!-- p. 495 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 495 -->
 
 V – ASPECTS FINANCIERS
 
@@ -21532,7 +21080,6 @@ Les principaux engagements 2022 concernent notamment la mise à niveau du syst�
 Pour le programme « Hawkeye : Mise à Niveau », la diminution des engagements 2022 fait suite au décalage en 2023 de travaux. L’augmentation des engagements en 2022 correspond à des commandes complémentaires et à un rattrapage de parité € - $. Les moindres paiements en 2022 font suite au retard de réalisation de la L22 et du changement des radios.
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Pour le programme « Hawkeye : Remplacement E2C par E2D », l’augmentation des paiements 2022 résulte principalement d’un rééchelonnement des paiements consécutif à la signature des FMS portant sur l’acquisition des simulateurs et du système de soutien notifiés fin 2021.
 
@@ -21585,7 +21132,6 @@ La cible du 1er incrément du système interarmées ROEM tactique lancé en 2020
 - prédispositions de 25 porteurs à l’accueil d’une cellule de ROEM tactique.
 
 <!-- p. 497 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 497 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -21639,7 +21185,6 @@ Pour la composante CLOVIS, le système est déployé pour l’ensemble du minist
 Concernant les cellules ROEM tactiques, l’armée de Terre a ajusté son besoin en demandant l’acquisition d’une cellule renforcée au lieu de trois cellules simples.
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 V – ASPECTS FINANCIERS
 
@@ -21687,7 +21232,6 @@ Les principaux engagements pour 2022 ont notamment couvert :
 Pour ROEM Stratégique, l’écart sur les engagements et les paiements est dû au report du lancement de l’incrément 6 à 2023.
 
 <!-- p. 499 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 499 -->
 
 Pour ROEM Tactique, l’écart sur les engagements est dû à la réalisation avancée fin 2021 du principal engagement qui était envisagé en 2022.
 
@@ -21732,7 +21276,6 @@ L’opération SDCA Interopérabilité comprend plusieurs phases :
 - phase 2 : traitement d’obsolescences du système de mission et intégration d’une capacité satellitaire souveraine.
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 ###### SDCA REMPLACEMENT
 
@@ -21784,7 +21327,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 501 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 501 -->
 
 <!-- tableau id=p501-t142 pages=501 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -21842,7 +21384,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Les principaux engagements pour 2022 ont notamment couvert :
 
@@ -21888,7 +21429,6 @@ Anciennement dénommée SEVI (système d’exploitation et de valorisation des i
 <!-- /tableau -->
 
 <!-- p. 503 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 503 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -21943,7 +21483,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p504-t140 pages=504 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -21994,7 +21533,6 @@ Les écarts constatés sur le reste à payer à fin 2021 s’expliquent principa
 <!-- /tableau -->
 
 <!-- p. 505 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 505 -->
 
 <!-- tableau id=p505-t434 pages=505 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -22058,10 +21596,8 @@ Les paiements relatifs à la contribution du programme 146 au plan de relance on
 <!-- /tableau -->
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- p. 507 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 507 -->
 
 #### SOUS-ACTION
 
@@ -22106,7 +21642,6 @@ L’étape 2 vise à couvrir le complément d’infrastructures nécessaire à l
 - la sous-opération 10 (en phase de préparation) : surface de maintenance NSO et entretien des matériels de ravitaillement en vol.
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p508-t142 pages=508 -->
 - **Titre** : II – CIBLE
@@ -22148,7 +21683,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Le décalage du lancement des sous-opérations 9 et 10 de l’étape 2 est imputable à un retard de la maîtrise d’œuvre dans la fourniture des études d’avant-projet.
 
 <!-- p. 509 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 509 -->
 
 <!-- tableau id=p509-t142 pages=509 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -22200,7 +21734,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Les engagements hors TF réalisés pour l’activité « Réaliser l’infrastructure d’accueil A 400M » concernent des travaux de préparation des sous-opérations 9 et 10 (dépollution, études et diagnostics).
 
@@ -22244,7 +21777,6 @@ L’écart en engagements sur l’opération d’infrastructure d’accueil est 
 Les écarts constatés sur le reste à payer à fin 2021 s’expliquent principalement par la prise en compte de l’exécution 2021 décrite dans le RAP 2021.
 
 <!-- p. 511 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 511 -->
 
 #### SOUS-ACTION
 
@@ -22287,7 +21819,6 @@ L’objectif de cette opération est de renouveler les flottes d’avions tactiq
 L’opération « Hélicoptères à usage gouvernemental » a pour objet le renouvellement des 3 Super PUMA de la flotte d’hélicoptères à usage gouvernemental. L’opération couvre également l’acquisition des éléments de soutien initial.
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p512-t146 pages=512 -->
 - **Titre** : II – CIBLE
@@ -22348,7 +21879,6 @@ Les calendriers des opérations ATASM, HUG et MEDEVAC seront définis au lanceme
 Le décalage de la livraison du 1er avion modernisé C130 résulte de retards industriels principalement liés au développement et à des difficultés techniques rencontrées sur l’avion.
 
 <!-- p. 513 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 513 -->
 
 <!-- tableau id=p513-t140 pages=513 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -22392,7 +21922,6 @@ Falcon 900 :  le décalage de la livraison du 1er avion est conforme au calendri
 L’échéancier commande-livraison des opérations ATASM et MEDEVAC sera défini au lancement de leur réalisation.
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 V – ASPECTS FINANCIERS
 
@@ -22460,7 +21989,6 @@ MEDEVAC :  L’écart en affectation est la conséquence du décalage du lanceme
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 515 -->
 
 EPC :  les moindres engagements et paiements font suite au report en 2023 d’actes contractuels.
 
@@ -22491,7 +22019,6 @@ Les écarts en engagements et en paiements résultent du décalage du lancement 
 HUG :  l’absence d’engagement en 2022 s’explique par le report de la commande des 3 hélicoptères gouvernementaux.
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 #### SOUS-ACTION
 
@@ -22536,7 +22063,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Le maître d’œuvre du VLTP NP commandement-liaison est Arquus.
 
 <!-- p. 517 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 517 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -22594,7 +22120,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p518-t140 pages=518 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -22643,7 +22168,6 @@ Le programme d’infrastructure accueil HIL vise à mettre à disposition les in
 Les cibles des différents incréments de l’opération INFRA HIL seront définies lors de leur lancement en réalisation. Pour l’incrément 0 en phase de réalisation, la cible est de 4 bâtiments simulateur de vol, conforme à la cible initiale.
 
 <!-- p. 519 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 519 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -22694,7 +22218,6 @@ La commande de 2 hélicoptères H160 supplémentaires, portant la flotte intéri
 L’échéancier commandes-livraisons de l’incrément 0 de l’opération INFRA HIL a été défini lors du lancement en réalisation du programme d’infrastructure.
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 V – ASPECTS FINANCIERS
 
@@ -22747,7 +22270,6 @@ Pour le programme d’infrastructure HIL, les écarts sur 2022 s’expliquent :
 - en paiement, par la mise à jour des calendriers de paiement suite à la notification du marché HIL en fin d’année 2021 pour la commande des bâtiments simulateurs ainsi que du marché d’AMO pour les EF.
 
 <!-- p. 521 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 521 -->
 
 Les écarts constatés sur le reste à payer à fin 2021 s’expliquent principalement par la prise en compte de l’exécution 2021 décrite dans le RAP 2021.
 
@@ -22786,7 +22308,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 La maîtrise d’œuvre industrielle est assurée par Airbus Helicopters.
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -22844,7 +22365,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 523 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 523 -->
 
 Le retrait d’engagement réalisé en 2022 correspond aux pénalités liées au retard de livraison des tuyères de remplacement des déviateurs de jet.
 
@@ -22888,7 +22408,6 @@ L’opération « Infrastructure HNG » vise à réaliser l’infrastructure d
 <!-- /tableau -->
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -22938,7 +22457,6 @@ NH90
 Le report de la livraison de deux TTH en 2023 fait suite à des retards industriels.
 
 <!-- p. 525 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 525 -->
 
 V – ASPECTS FINANCIERS
 
@@ -22993,7 +22511,6 @@ Les écarts en engagement 2022 résultent essentiellement du report de provision
 Pour l’opération d’infrastructure d’accueil HNG, les principaux engagements pour 2022 ont notamment couvert les travaux de la phase de préparation de l’étape 2 dont l’objet est de préparer l’accueil de NH90 TTH sur la base d’Étain.
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Les écarts constatés sur le reste à payer à fin 2021 s’expliquent principalement par la prise en compte de l’exécution 2021 décrite dans le RAP 2021.
 
@@ -23040,7 +22557,6 @@ II – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 527 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 527 -->
 
 3.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
@@ -23089,7 +22605,6 @@ L’Hélicoptère de manœuvre nouvelle génération est prévu pour le remplace
 L’incrément 1 de l’opération « HMNG » couvre l’acquisition de 8 hélicoptères de type CARACAL qui s’inscrit dans le cadre du remplacement anticipé d’une partie de la flotte d’hélicoptères PUMA de l’armée de l’air et de l’espace.
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 En complément, l’opération prévoit l’acquisition de 4 hélicoptères de manœuvre pour remplacer des Puma de l’armée de l’air et de l’espace.
 
@@ -23152,7 +22667,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 529 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 529 -->
 
 <!-- tableau id=p529-t154 pages=529 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -23204,7 +22718,6 @@ Les performances opérationnelles principales sont :
 Une approche incrémentale est prévue pour s’adapter à l’évolution du besoin capacitaire, de la menace, du vieillissement du parc en service et l’arrivée des nouvelles technologies. En cohérence avec les priorités capacitaires, le premier incrément vise à acquérir des camions citernes de nouvelle génération (CC NG). Les autres besoins seront satisfaits dans le cadre des incréments ultérieurs.
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p530-t208 pages=530 -->
 - **Titre** : II – CIBLE
@@ -23247,7 +22760,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 531 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 531 -->
 
 <!-- tableau id=p531-t154 pages=531 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -23297,7 +22809,6 @@ L’opération relève d’un double objectif :
 Elle fournit une flotte de nouveaux aéronefs, des moyens de simulation et des moyens pédagogiques pour une implantation sur la base de Cognac.
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 ###### MENTOR
 
@@ -23353,7 +22864,6 @@ Le CPE Dax a été confié à la société HELIDAX.
 Le contrat MENTOR étape 1, comprenant la fourniture des avions PC-21 et des systèmes de préparation et restitution de mission (SPRM), a été attribué à la société Cognac Formation Aéro (coentreprise filiale à 90  % de Babcock International France et à 10 % de Dassault Aviation). La fourniture des simulateurs FMS et PTT de l’opération MENTOR étape 1, acquis par avenant au marché FoMEDEC, est également confiée à la société Cognac Formation Aéro, titulaire du marché FoMEDEC.
 
 <!-- p. 533 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 533 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -23398,7 +22908,6 @@ Le calendrier de MENTOR étape 2 sera défini lors de son lancement en réalisat
 Les échéanciers de commandes et de livraisons de l’opération MENTOR étape 2 seront définis lors de son lancement en réalisation.
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 V – ASPECTS FINANCIERS
 
@@ -23452,7 +22961,6 @@ Justification des écarts 2022 :
 - MENTOR : le moindre engagement 2022 est lié à la non consommation des provisions pour aléas.
 
 <!-- p. 535 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 535 -->
 
 #### SOUS-ACTION
 
@@ -23501,7 +23009,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 L’industriel retenu pour la réalisation des MRTT est Airbus Defence and Space. Les avions sont réalisés à partir d’A330-200 assemblés par Airbus à Toulouse. Leur transformation en MRTT est réalisée par Airbus Defence and
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Space en Espagne. Le projet fait également intervenir Thales Avionics pour la conception et la réalisation du système avionique ainsi que Rolls Royce pour la fourniture des moteurs.
 
@@ -23549,7 +23056,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Les échéanciers de commandes et de livraisons de l’ensemble 3 du programme d’infrastructure MRTT seront établis lors du lancement de sa réalisation.
 
 <!-- p. 537 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 537 -->
 
 V – ASPECTS FINANCIERS
 
@@ -23598,7 +23104,6 @@ Les principaux engagements pour 2022 ont notamment couvert :
 - pour l’opération « Réaliser l’infrastructure d’accueil MRTT » : la poursuite du financement des prestations intellectuelles et des travaux des infrastructures de l’ensemble 2 dont notamment l’engagement des marchés du terminal passager, des travaux modificatifs sur les marchés en cours et les premiers travaux concernant la voie de circulation VC5.
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Pour l’opération « MRTT » : la commande du 1er incrément du 2e standard du MRTT a été reportée en 2023. A l’inverse, la commande de la conversion du premier A330-200 a été réalisée. L’écart sur les paiements réalisés en 2022 s’explique par le décalage de la commande de l’incrément 1 du standard 2, ainsi que par le décalage en 2023 du solde de la réception du MRTT N° 9.
 
@@ -23635,7 +23140,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Le contrat Flotte logistique a été notifié par l’OCCAR en janvier 2019 aux Chantiers de l’Atlantique et à Naval Group.
 
 <!-- p. 539 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 539 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -23693,7 +23197,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p540-t154 pages=540 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -23752,7 +23255,6 @@ Les écarts sur les paiements 2022 sont liés à la bascule d’une partie des p
 <!-- /tableau -->
 
 <!-- p. 541 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 541 -->
 
 <!-- tableau id=p541-t424 pages=541-543 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -23841,7 +23343,6 @@ Les écarts sur les paiements 2022 sont liés à la bascule d’une partie des p
 <!-- /tableau -->
 
 <!-- p. 543 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 543 -->
 
 #### SOUS-ACTION
 
@@ -23887,7 +23388,6 @@ Opérations
 MDCN
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p544-t140 pages=544 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -23938,7 +23438,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 545 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 545 -->
 
 Les principaux engagements réalisés en 2022 sont relatifs au paiement des hausses économiques
 
@@ -23977,7 +23476,6 @@ L’objectif de ce programme est de réaliser les infrastructures d’accueil de
 - Intégration du missile METEOR, clos au premier semestre 2017, dernière description présentée au RAP 2018.
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p546-t160 pages=546 -->
 - **Titre** : II – CIBLE
@@ -24018,7 +23516,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Les qualifications des standards F4.1 et F4.2 ont été reportées en raison des effets de la crise sanitaire.
 
 <!-- p. 547 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 547 -->
 
 <!-- tableau id=p547-t140 pages=547 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -24070,7 +23567,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 548 -->
-<!-- entete-page: 548 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p548-t140 pages=548 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -24122,7 +23618,6 @@ Les principaux engagements pour 2022 ont notamment couvert :
 Les écarts constatés sur le reste à payer à fin 2021 s’expliquent principalement par la prise en compte de l’exécution 2021 décrite dans le RAP 2021.
 
 <!-- p. 549 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 549 -->
 
 <!-- tableau id=p549-t144 pages=549 -->
 - **Titre** : Fonds de concours et attributions de produits
@@ -24169,7 +23664,6 @@ Le CAESAR (camion équipé d’un système d’artillerie) est un canon de 155 �
 Lancé en réalisation fin 2021, l’incrément 0 de l’étape 2 du programme CAESAR est un standard de nouvelle génération (NG) disposant d’une mobilité accrue et d’un haut niveau de protection. Cet incrément prévoit :
 
 <!-- p. 550 -->
-<!-- entete-page: 550 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 - la livraison de 33 CAESAR NG neufs ;
 
@@ -24221,7 +23715,6 @@ Le maître d’œuvre industriel de l’opération PDL NG est la société Thale
 Le maître d’œuvre industriel de l’opération RMV SCALP EG est la société MBDA
 
 <!-- p. 551 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 551 -->
 
 ###### CAESAR
 
@@ -24274,7 +23767,6 @@ Le décalage de la livraison du dernier PDL NG de série est lié à la commande
 <!-- /tableau -->
 
 <!-- p. 552 -->
-<!-- entete-page: 552 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 * La cible de 109 comprend 33 acquisitions neuves de CAESAR NG, correspondant à la cible initiale augmentée d’un CAESAR pour compenser une attrition et la mise à hauteur au standard NG des 76 CAESAR restant livrés au titre de l’étape 1.
 
@@ -24306,7 +23798,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 553 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 553 -->
 
 <!-- tableau id=p553-t142 pages=553 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -24368,7 +23859,6 @@ Justification des écarts 2022 :
 - Pour CAESAR, les écarts en AE et CP 2022 sont induits par la commande en urgence opérations des 18 CAESAR de l’incrément 1.
 
 <!-- p. 554 -->
-<!-- entete-page: 554 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 - Pour les AOA, les écarts en AE et CP 2022 sont induits par la commande en urgence opérations de munitions de 155 mm pour CAESAR.
 
@@ -24401,7 +23891,6 @@ Pour dépasser les difficultés à obtenir un accord des industriels partie pren
 Les travaux en cours portent sur le développement d’un programme de démonstrations technologiques visant à apporter des ruptures capacitaires dans le domaine de l’aviation de combat et qui se décline selon sept piliers couvrant l’ensemble des invariants technologiques nécessaires au SCAF (avion de nouvelle génération ( NGF), moteur, « Remote Carriers », Cloud de combat, démonstrations des architectures en laboratoire, capteurs et très haute furtivité). Ce projet est piloté à ce stade par la France et les coûts de pilotage conjoints devront être partagés entre les nations participantes conformément aux accords en vigueur. Par la suite, il a vocation à être ouvert à d’autres pays.
 
 <!-- p. 555 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 555 -->
 
 II – CIBLE
 
@@ -24442,7 +23931,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 556 -->
-<!-- entete-page: 556 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p556-t140 pages=556 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -24489,7 +23977,6 @@ Dans le cadre du prochain arrêt technique pour entretien majeur du porte-avions
 L’opération vise à disposer d’un porte-avions successeur au porte-avions Charles De Gaulle disponible avant le retrait de service de ce dernier. Des études préparatoires ont été lancées en octobre 2018. Une nouvelle phase de travaux (études de levée de risques, avant-projet sommaire) a débuté début 2021 à la suite de l’annonce du choix d’une propulsion nucléaire.
 
 <!-- p. 557 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 557 -->
 
 ###### Infra accueil PA-NG
 
@@ -24546,7 +24033,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 558 -->
-<!-- entete-page: 558 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 La phase de préparation de l’infra PA-NG a été décalée de fin 2022 à début 2023.
 
@@ -24587,7 +24073,6 @@ L’affectation PA-NG initialement prévue fin 2022 a été reportée à début 
 <!-- /tableau -->
 
 <!-- p. 559 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 559 -->
 
 #### SOUS-ACTION
 
@@ -24639,7 +24124,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 La maîtrise d’œuvre est assurée par un groupement momentané d’entreprises constitué des sociétés Nexter Systems (mandataire) et Arquus.
 
 <!-- p. 560 -->
-<!-- entete-page: 560 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -24700,7 +24184,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 561 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 561 -->
 
 Les engagements sur VBCI pour 2022 ont concerné des traitements d’obsolescence et les hausses économiques
 
@@ -24741,7 +24224,6 @@ Le programme est réalisé en coopération avec l’Allemagne et à partir de 20
 Le maître d’œuvre industriel est Airbus Helicopters TIGER GmbH.
 
 <!-- p. 562 -->
-<!-- entete-page: 562 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -24790,7 +24272,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 563 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 563 -->
 
 <!-- tableau id=p563-t140 pages=563 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -24840,7 +24321,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 La torpille F21 est destinée à détruire ou à neutraliser des bâtiments de surface ou des sous-marins dont la plupart sont dotés de système de détection et de contre-mesure anti-torpille. Intégrée sur tous les sous-marins, elle remplacera la F17 mod 2 en apportant une amélioration des performances face aux nouvelles menaces.
 
 <!-- p. 564 -->
-<!-- entete-page: 564 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Le programme ARTEMIS comprend l’acquisition de torpilles de combat F21, le système de soutien associé, les moyens d’essai et l’intégration à bord des SNLE type « Le Triomphant » et des SNA type « Rubis » et « Suffren ».
 
@@ -24898,7 +24378,6 @@ La décision du lancement en réalisation du standard Mk2 de la F21 (améliorati
 L’évolution du calendrier des livraisons est principalement liée aux conséquences des aléas techniques rencontrés lors des essais à la mer. L’évolution des livraisons en 2022 est lié à la non réalisation d’un tir d’acceptation pour raisons météorologiques et aux contraintes de disponibilité du sous-marin nécessaire pour réaliser ce tir préalablement à la réception des lots de torpilles.
 
 <!-- p. 565 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 565 -->
 
 V – ASPECTS FINANCIERS
 
@@ -24935,7 +24414,6 @@ Les principaux engagements pour 2022 ont notamment couvert la commande de compl�
 Les principaux écarts de paiements de 2022 sont liés au décalage de livraison de torpilles Mk2.1 initialement prévues en 2022.
 
 <!-- p. 566 -->
-<!-- entete-page: 566 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 #### SOUS-ACTION
 
@@ -24977,7 +24455,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 La maîtrise d’œuvre industrielle est confiée à la société MBDA. La société Thales est un équipementier majeur de l’opération.
 
 <!-- p. 567 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 567 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -25020,7 +24497,6 @@ Le décalage de la date de livraison de la première munition MM40 Block 3c et d
 Le décalage des livraisons des missiles MM40 Block 3c est lié au retards industriels présentés au 4.1.
 
 <!-- p. 568 -->
-<!-- entete-page: 568 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 V – ASPECTS FINANCIERS
 
@@ -25065,7 +24541,6 @@ Ces frégates embarquent l’hélicoptère NH90.
 L’objectif de ce programme est de réaliser les infrastructures nécessaires au stationnement, à l’entretien et à l’avitaillement en munitions des nouvelles frégates multi-missions (FREMM) dans les bases navales de Brest et de Toulon. Quatre FREMM sont basées à Brest et quatre autres à Toulon. Pour chaque site, il est prévu de réaliser ou d’adapter deux lignes de stationnement, deux quais industriels dédiés aux opérations de maintenance « légère », deux bassins pour les interventions de maintenance lourde et un quai pyrotechnique pour effectuer et sécuriser l’avitaillement en munitions.
 
 <!-- p. 569 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 569 -->
 
 <!-- tableau id=p569-t154 pages=569 -->
 - **Titre** : II – CIBLE
@@ -25126,7 +24601,6 @@ FREMM
 Concernant les infrastructures FREMM, chaque site comporte 7 installations (cf. paragraphe I.), soit un total de 14 installations suivies au titre de l’échéancier commandes-livraisons.
 
 <!-- p. 570 -->
-<!-- entete-page: 570 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 V – ASPECTS FINANCIERS
 
@@ -25187,7 +24661,6 @@ Pour les infra FREMM :
 - les études et diagnostics.
 
 <!-- p. 571 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 571 -->
 
 Les écarts constatés sur les engagements pour l’infrastructure d’accueil des FREMM proviennent principalement du report de travaux d’adaptation, initialement prévus en 2022, d’un quai sur la base navale de Toulon.
 
@@ -25234,7 +24707,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Naval Group et TechnicAtome sont regroupés au sein d’un groupement momentané d’entreprises, dans lequel la maîtrise d’œuvre d’ensemble du navire est confiée à Naval Group. Dans le domaine spécifique de la chaufferie nucléaire, sous responsabilité de la société TechnicAtome, le commissariat à l’énergie atomique et aux énergies alternatives (CEA) assure une maîtrise d’ouvrage déléguée.
 
 <!-- p. 572 -->
-<!-- entete-page: 572 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 ###### ACCUEIL ET SOUTIEN BARRACUDA (ASB) INCLUANT LA REFONTE ET L’ADPATATION DE L’INBS - MISSIESSY
 
@@ -25289,7 +24761,6 @@ SNA BARRACUDA
 <!-- /tableau -->
 
 <!-- p. 573 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 573 -->
 
 La livraison du deuxième sous-marin, le Duguay-Trouin, initialement prévue fin 2022 a été décalée en 2023 à la suite d’aléas techniques rencontrés par l’industrie et de la prise en compte du retour d’expérience du premier sous-marin, le SNA Suffren, sur la série.
 
@@ -25336,7 +24807,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 574 -->
-<!-- entete-page: 574 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Pour l’opération SNA Barracuda , les principaux engagements pour 2022 ont notamment couvert les travaux sous la maîtrise d’ouvrage déléguée au CEA et la prise en compte du retour d’expérience du premier sous-marin, le SNA Suffren.
 
@@ -25383,7 +24853,6 @@ Le missile ANL est destiné à équiper les hélicoptères de la marine national
 Cette sous-action comprend également au titre des autres opérations :
 
 <!-- p. 575 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 575 -->
 
 - les travaux relatifs à l’armement d’infanterie, des blindés et de cavalerie et aux munitions associées. Ces travaux permettent :
 
@@ -25438,7 +24907,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Le décalage de la revue finale de présentation en qualification de l’ANL résulte de retards industriels de développement. Ce décalage n’a pas d’impact sur les livraisons de missiles à la France.
 
 <!-- p. 576 -->
-<!-- entete-page: 576 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p576-t142 pages=576 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -25499,7 +24967,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 577 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 577 -->
 
 Pour les AOA,  les principaux engagements 2022 ont notamment couvert :
 
@@ -25536,7 +25003,6 @@ Les écarts en engagement et en paiement sur l’opération ANL s’expliquent p
 L’écart est dû au décalage du versement de la contribution de l’Union européenne sur l’OP AOA-EC, désormais attendu en 2024.
 
 <!-- p. 578 -->
-<!-- entete-page: 578 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 #### SOUS-ACTION
 
@@ -25577,7 +25043,6 @@ Les trois premiers ensembles de cette première étape ont été lancés en réa
 L’ensemble 4 a été lancé en réalisation en avril 2022 et concerne les formations suivantes : 4e RE de Castelnaudary, 1er RCP de Pamiers, 1er REC de Carpiagne, 68e RAA/RMED de Cisat-Beligneux, 17e RGP de Montauban, 1 er REG de Laudin. L’ensemble 5 est en phase de préparation et est prévu d’être lancé en réalisation en 2023. Les sites identifiés pour l’ensemble 5 sont le 3e RAMa de Canjuers, le 1er RIMa d’Angoulême, le 3e RH de Metz, et le 13e RG de Valdahon.
 
 <!-- p. 579 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 579 -->
 
 ###### RMV Leclerc
 
@@ -25633,7 +25098,6 @@ Opérations
 SCORPION
 
 <!-- p. 580 -->
-<!-- entete-page: 580 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p580-t114 pages=580 -->
 |  |  |  |  |  |
@@ -25684,7 +25148,6 @@ Les écarts sur les programmes Scorpion et RMV Leclerc sont principalement liés
 Les écarts sur les infrastructures Scorpion sont principalement liés aux nouvelles directives d’application de la réglementation ICPE 2930 qui ont nécessité un ajustement du calendrier de réalisation des opérations.
 
 <!-- p. 581 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 581 -->
 
 V – ASPECTS FINANCIERS
 
@@ -25733,7 +25196,6 @@ L’augmentation des engagements et des paiements sur les infrastructures du PI 
 Pour l’opération Scorpion, les moindres engagements sont principalement liés à des reports de travaux et d’engagements relatifs aux incréments ultérieurs. Les paiements prévus en 2022 ont été intégrés au solde sortant de la gestion 2022 et ont été payés début 2023.
 
 <!-- p. 582 -->
-<!-- entete-page: 582 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Les écarts d’engagement sur RMV Leclerc sont liés au report du lancement en réalisation de la rénovation du char. L’absence de paiements en 2022 sur cette activité est due à l’ouverture tardive de l’imputation sur cette activité nouvelle en 2022.
 
@@ -25766,7 +25228,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Le maître d’œuvre industriel retenu pour la rénovation des M2000D est la société Dassault Aviation en cotraitance avec MBDA France et Thales en sous-traitant. Le SIAé intervient également, notamment sur les chantiers de rénovation des avions.
 
 <!-- p. 583 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 583 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -25826,7 +25287,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 584 -->
-<!-- entete-page: 584 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p584-t140 pages=584 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -25879,7 +25339,6 @@ En 2016, une opération de régénération d’une partie de la composante VBL a
 L’objectif de ce programme est de doter les forces spéciales et la brigade parachutiste de nouveaux véhicules dont les performances portent sur la mobilité (vitesse en tout terrain et autonomie), l’aptitude à la projection stratégique, l’armement, la résistance aux fortes sollicitations, la discrétion et une protection modulaire adaptée aux missions des opérateurs.
 
 <!-- p. 585 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 585 -->
 
 Ils seront déclinés en 3 versions :
 
@@ -25929,7 +25388,6 @@ Cette sous-action comprend également au titre des autres opérations :
 <!-- /tableau -->
 
 <!-- p. 586 -->
-<!-- entete-page: 586 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -26002,7 +25460,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 587 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 587 -->
 
 Concernant le programme VBL, les retards de livraison sont principalement liés à des retards de mise à disposition de véhicules à régénérer et des difficultés avérées d’Arquus à produire à la cadence prévue.
 
@@ -26031,7 +25488,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 588 -->
-<!-- entete-page: 588 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Les écarts d’affectation sur le programme VFS sont dus au report de la commande des VLFS et PLFS.
 
@@ -26077,7 +25533,6 @@ Pour l’opération Démantèlement SNA , les principaux engagements pour 2022 o
 Pour l’opération VFS , les principaux engagements pour 2022 ont notamment couvert la commande de 180 Fardier et 104 remorques dans le cadre du programme VFS. Les moindres engagements et paiements 2022 font suite au report de la commande de VLFS et PLFS en 2023.
 
 <!-- p. 589 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 589 -->
 
 Pour l’opération de RMV FLF, les principaux engagements pour 2022 ont notamment couvert les hausses économiques, des prestations d’expertise et d’essais et la commande de compléments de travaux principalement pour la troisième frégate « Aconit ». Les moindres engagements 2022 sur l’activité font suite au le nouveau calendrier de CSA (commission supérieure d’armement) a entraîné le décalage en 2022 de certains engagements, conformément au RAP 2021. De plus, conformément au RAP 2021, une partie des paiements 21 a été décalée en 2022. Par ailleurs, une avarie opérationnelle a nécessité la livraison anticipée d’un rechange de grande prévoyance, et donc d’avancer son paiement.
 
@@ -26112,7 +25567,6 @@ II – CIBLE
 La cible de l’opération sera déterminée au lancement en réalisation.
 
 <!-- p. 590 -->
-<!-- entete-page: 590 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -26156,7 +25610,6 @@ Sans objet
 <!-- /tableau -->
 
 <!-- p. 591 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 591 -->
 
 #### SOUS-ACTION
 
@@ -26220,7 +25673,6 @@ Opération
 Missiles MHT
 
 <!-- p. 592 -->
-<!-- entete-page: 592 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Les évolutions des commandes-livraisons correspondent aux évolutions de cibles décrites au paragraphe II.
 
@@ -26259,7 +25711,6 @@ Les principaux engagements pour 2022 ont notamment permis la commande du complé
 L’augmentation des engagements 2022 fait suite aux évolutions de cibles décrites au paragraphe II.
 
 <!-- p. 593 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 593 -->
 
 #### SOUS-ACTION
 
@@ -26312,7 +25763,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 594 -->
-<!-- entete-page: 594 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p594-t140 pages=594 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -26366,7 +25816,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 595 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 595 -->
 
 Les principaux engagements pour 2022 ont notamment couvert :
 
@@ -26413,7 +25862,6 @@ L’ATL2 est un avion assurant essentiellement les missions de patrouille mariti
 <!-- /tableau -->
 
 <!-- p. 596 -->
-<!-- entete-page: 596 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -26475,7 +25923,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 597 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 597 -->
 
 <!-- tableau id=p597-t140 pages=597 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -26517,7 +25964,6 @@ Le système de missile moyenne portée (MMP) est destiné à équiper les unité
 <!-- /tableau -->
 
 <!-- p. 598 -->
-<!-- entete-page: 598 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -26566,7 +26012,6 @@ La livraison de 10 postes de tirs initialement prévue fin 2022 a été reporté
 Une part des munitions a été livrée en avance, sans modification des cibles totales de livraison.
 
 <!-- p. 599 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 599 -->
 
 V – ASPECTS FINANCIERS
 
@@ -26609,7 +26054,6 @@ Les principaux engagements pour 2022 ont notamment couvert :
 La baisse des engagements résulte du report en 2023 d’un acte contractuel initialement prévu en 2022.
 
 <!-- p. 600 -->
-<!-- entete-page: 600 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 #### SOUS-ACTION
 
@@ -26658,7 +26102,6 @@ FTI
 En mars 2022, la Grèce a signé avec Naval Group un contrat portant sur l’acquisition de 3 FDI construites à Lorient et livrables en 2025 et 2026. Le calendrier de commande et de livraison des frégates de série a été recalé en conséquence, sans modifier l’élongation du programme. Une option pour une quatrième FDI grecque pourrait être affermie avant l’été 2023. Dans ce cas, un ajustement du calendrier de livraison des FDI françaises pourrait être réalisé.
 
 <!-- p. 601 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 601 -->
 
 <!-- tableau id=p601-t140 pages=601 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -26718,7 +26161,6 @@ Les principaux engagements pour 2022 ont notamment couvert :
 - des provisions pour hausses économiques et aléas.
 
 <!-- p. 602 -->
-<!-- entete-page: 602 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 La baisse des engagements 2022 résulte notamment du report de l’acquisition des rechanges et d’une partie des matériels embarqués.
 
@@ -26734,7 +26176,6 @@ Par ailleurs, une partie des paiements prévus en 2022 a basculé dans le solde 
 <!-- /tableau -->
 
 <!-- p. 603 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 603 -->
 
 <!-- tableau id=p603-t152 pages=603-604 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -26783,7 +26224,6 @@ Par ailleurs, une partie des paiements prévus en 2022 a basculé dans le solde 
 <!-- /tableau -->
 
 <!-- p. 604 -->
-<!-- entete-page: 604 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 #### SOUS-ACTION
 
@@ -26818,7 +26258,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Le maître d’œuvre industriel retenu pour la réalisation de l’installation SECOIA est la société ArianeGroup, avec pour sous-traitants majeurs les sociétés KOBE STEEL et TREDI.
 
 <!-- p. 605 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 605 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -26868,7 +26307,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 606 -->
-<!-- entete-page: 606 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p606-t140 pages=606 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -26910,7 +26348,6 @@ En anticipation de la réalisation de ce programme :
 - des patrouilleurs océaniques (renommés patrouilleurs hauturiers) destinés à renouveler le segment patrouilleurs de haute mer et patrouilleurs de service publics sur l’ensemble du spectre de leurs missions et notamment : les missions de soutien à la Dissuasion ; les missions de protection d’unités précieuses militaires faiblement armées ou de navires civils vulnérables ; les missions d’évacuation de ressortissants et les missions de l’État en mer en métropole dévolues à la Marine Nationale. Le programme de renouvellement des patrouilleurs hauturiers a été notifié fin 2020 sous la forme d’un accordcadre (lancement de l’analyse de la valeur et de la conception).
 
 <!-- p. 607 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 607 -->
 
 <!-- tableau id=p607-t186 pages=607 -->
 - **Titre** : II – CIBLE
@@ -26959,7 +26396,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 La livraison du premier POM est décalée en 2023 en raison de la crise COVID et d’un retard fournisseur.
 
 <!-- p. 608 -->
-<!-- entete-page: 608 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Le calendrier Patrouilleurs hauturiers sera défini lors du lancement en réalisation.
 
@@ -27007,7 +26443,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 609 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 609 -->
 
 <!-- tableau id=p609-t140 pages=609 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -27046,7 +26481,6 @@ La rénovation à mi vie du missile permettra de traiter la nécessaire régén�
 L’opération « Successeur MICA » doit permettre de consolider la capacité d’interception, de combat rapproché et d’autodéfense des avions de combat de l’armée de l’air et de l’espace et de la marine nationale face aux menaces aériennes actuelles et futures. Elle comprend le développement et la production d’un missile de combat nouvelle génération, le MICA NG, destiné à équiper les Rafale à partir du standard F3-R en complément du missile d’interception à domaine élargi MIDE, ainsi que la remotorisation d’une partie du parc des MICA actuels au profit des Rafale et des Mirage 2000 (D et -5) assurant la transition avec le MICA NG
 
 <!-- p. 610 -->
-<!-- entete-page: 610 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Divers PEM
 
@@ -27106,7 +26540,6 @@ Opération
 MIDE
 
 <!-- p. 611 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 611 -->
 
 <!-- tableau id=p611-t114 pages=611 -->
 |  |  |  |  |  |  |  |  |
@@ -27156,7 +26589,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 612 -->
-<!-- entete-page: 612 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p612-t140 pages=612 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -27203,7 +26635,6 @@ L’activité AVSIMAR comprend en outre l’opération simplifiée SURMAR, en co
 L’objectif de cette opération est de réaliser les infrastructures d’accueil des avions AVSIMAR sur les bases de Lorient, Tahiti et Nouméa.
 
 <!-- p. 613 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 613 -->
 
 <!-- tableau id=p613-t140 pages=613 -->
 - **Titre** : II – CIBLE
@@ -27257,7 +26688,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 614 -->
-<!-- entete-page: 614 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Les échéanciers de l’opération d’infrastructure AVSIMAR seront établis lors du lancement de sa réalisation.
 
@@ -27304,7 +26734,6 @@ Pour l’opération AVSIMAR, la baisse des engagements 2022 résultent essentiel
 Pour l’opération d’infrastructure AVSIMAR, la baisses des engagements et paiements 2022 correspond au décalage de l’engagement du marché de maîtrise d’œuvre sur Nouméa sans impact sur le planning général de l’opération.
 
 <!-- p. 615 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 615 -->
 
 <!-- tableau id=p615-t144 pages=615 -->
 - **Titre** : Fonds de concours et attributions de produits
@@ -27353,7 +26782,6 @@ La stratégie ministérielle de maîtrise des fonds marins prévoit l’acquisit
 Au titre des autres opérations, la sous-action comprend également l’acquisition de petits bâtiments divers pour la Marine nationale (servitude, etc.).
 
 <!-- p. 616 -->
-<!-- entete-page: 616 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p616-t146 pages=616 -->
 - **Titre** : II – CIBLE
@@ -27408,7 +26836,6 @@ L’acquisition de la capacité exploratoire MFM a commencé en août 2022 et a 
 Les échéanciers de commandes-livraisons de l’opération CHOF seront définis lors du lancement en réalisation
 
 <!-- p. 617 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 617 -->
 
 V – ASPECTS FINANCIERS
 
@@ -27462,7 +26889,6 @@ Les principaux engagements pour 2022 ont notamment couvert :
 - pour l’opération MFM, une expérimentation de drone sous-marin avec des opérations conduites en grands fonds.
 
 <!-- p. 618 -->
-<!-- entete-page: 618 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Pour l’opération BSAH, l’augmentation des engagements 2022 provient de prestations techniques, non prévues initialement.
 
@@ -27509,7 +26935,6 @@ L’activité budgétaire SAMP-T NG comprend :
 - l’opération ASTER 30 Block 1 NT qui traite des obsolescences des munitions ASTER et des lanceurs des SAMPT combinée à une amélioration de performances de l’ASTER 30 B1 face à l’évolution des menaces aérobies et missiles balistiques de théâtre ;
 
 <!-- p. 619 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 619 -->
 
 - l’opération SAMPT NG qui vise à intégrer le successeur du radar multifonction ARABEL et de la conduite de tir associée aux sections SAMP-T. Cette opération est passée en phase de réalisation en novembre 2020.
 
@@ -27547,7 +26972,6 @@ Le programme ASTER 30 Block 1 NT, lancé à l’initiative de la France et inté
 Le programme SAMP-T NG a été lancé en réalisation en coopération avec l’Italie en novembre 2020. La maîtrise d’œuvre industrielle du système SAMP-T NG est confiée au GIE Eurosam tandis que le développement français de la composante radar du SAMP-T NG, préalablement lancé fin 2019, a été confié à Thales.
 
 <!-- p. 620 -->
-<!-- entete-page: 620 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -27598,7 +27022,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 (*) : les 100 missiles ont été répartis en 80 missiles Aster 30 et 20 Aster 15 suite à l’analyse capacitaire menée par la Marine.
 
 <!-- p. 621 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 621 -->
 
 V – ASPECTS FINANCIERS
 
@@ -27653,7 +27076,6 @@ Les principaux engagements pour 2022 ont notamment couvert :
 - les besoins liés au paiement des hausses économiques.
 
 <!-- p. 622 -->
-<!-- entete-page: 622 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Pour l’opération SAMPT-NG, une partie des paiements prévus en 2022 a basculé dans le solde sortant de la gestion 2022 et a été payée début 2023. Les écarts en engagements résultent de l’avance en 2022 de la commande de 100 missiles ASTER pour FDI.
 
@@ -27694,7 +27116,6 @@ La sous action comprend également les activités suivantes :
 - les évolutions des véhicules du Génie de lutte contre les EEI (leurre) ;
 
 <!-- p. 623 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 623 -->
 
 - NRBC (nucléaire, radiologique, bactériologique et chimique) : opérations visant à répondre aux enjeux de la défense NRBC au travers d’expérimentations, de développements à cycle court et de compléments d’acquisition ;
 
@@ -27748,7 +27169,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 624 -->
-<!-- entete-page: 624 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Le calendrier de l’opération RMV FDA sera définie lors de son lancement en réalisation.
 
@@ -27804,7 +27224,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 625 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 625 -->
 
 <!-- tableau id=p625-t140 pages=625 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -27847,7 +27266,6 @@ Pour l’activité RMV FDA (Refonte CMS HORIZON), le report de certaines études
 <!-- /tableau -->
 
 <!-- p. 626 -->
-<!-- entete-page: 626 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 #### SOUS-ACTION
 
@@ -27899,7 +27317,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 627 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 627 -->
 
 L’incrément 0 a été lancé en réalisation en 2022.
 
@@ -27951,7 +27368,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 628 -->
-<!-- entete-page: 628 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Les principaux engagements pour 2022 ont notamment couvert :
 
@@ -28000,7 +27416,6 @@ Le calendrier du programme sera défini lors de son lancement en réalisation.
 L’échéancier du programme sera défini lors de son lancement en réalisation.
 
 <!-- p. 629 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 629 -->
 
 V – ASPECTS FINANCIERS
 
@@ -28035,7 +27450,6 @@ Les principaux engagements pour 2022 ont notamment couvert des études environn
 Les moindres engagements et paiements font suite à l’introduction d’un jalon supplémentaire de choix en phase de préparation et aux aménagements contractuels afférents sur l’année 2022.
 
 <!-- p. 630 -->
-<!-- entete-page: 630 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 #### SOUS-ACTION
 
@@ -28082,7 +27496,6 @@ Pour l’incrément 0, les principaux maîtres d’œuvre sont :
 L’incrément 1 s’appuie principalement sur le marché PARADE dont la maîtrise d’œuvre est assurée par le groupement Thales LAS - CS Group. Les fusils brouilleurs seront fournis par MC2 Technologies. Le développement du prototype opérationnel de système LAD laser est confié à CILAS.
 
 <!-- p. 631 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 631 -->
 
 ##### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -28134,7 +27547,6 @@ Le décalage de la livraison des 4 systèmes ARLAD Standard 1 est dû à des ret
 De plus, les optimisations de production mises en œuvre par l’industriel ont permis de livrer en une seule fois les 50 fusils brouilleurs commandés au titre de l’incrément 0, permettant ainsi une livraison anticipée des 20 fusils brouilleurs dont la livraison était initialement prévue en 2022.
 
 <!-- p. 632 -->
-<!-- entete-page: 632 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 ##### V – ASPECTS FINANCIERS
 
@@ -28183,7 +27595,6 @@ Concernant les engagements, les écarts sont dus à la commande des 100 fusils b
 En matière de paiements, les écarts sont dus à la commande différée des évolutions MILAD  (incrément 0) afin de tenir compte de façon exhaustive du retour d’expérience des premiers déploiements opérationnels.
 
 <!-- p. 633 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 633 -->
 
 <!-- tableau id=p633-t161 pages=633 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 11 – Préparation et conduite des opérations d'armement
@@ -28226,7 +27637,6 @@ En matière de paiements, les écarts sont dus à la commande différée des év
 <!-- /tableau -->
 
 <!-- p. 634 -->
-<!-- entete-page: 634 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 #### SOUS-ACTION
 
@@ -28275,7 +27685,6 @@ L’OS recouvre les dépenses réalisées pour fournir à un client public ou p
 <!-- /tableau -->
 
 <!-- p. 635 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 635 -->
 
 <!-- tableau id=p635-t248 pages=635 -->
 - **Titre** : Pour l’OS AOP  :
@@ -28307,7 +27716,6 @@ Les AE et les CP de l’OS AOP sont en augmentation du fait de la reprise des fo
 L’OS FAS est en forte augmentation en AE du fait de la crise énergétique et de la forte hausse des prix du gaz et de l’électricité au moment du renouvellement de nombreux marchés d’énergie.
 
 <!-- p. 636 -->
-<!-- entete-page: 636 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p636-t142 pages=636 -->
 - **Titre** : Pour l’OS DHDB :
@@ -28361,7 +27769,6 @@ La baisse sur les attributions de produits résulte principalement de l’arrêt
 <!-- /tableau -->
 
 <!-- p. 637 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 637 -->
 
 Les principales évolutions des paiements et des engagements 2022 sont présentées par OS au paragraphe 1.
 
@@ -28408,7 +27815,6 @@ Les principales structures bénéficiaires de cette sous-action sont les centres
 L’expertise technique de la DGA, ainsi que ses capacités d’essais, reposent sur des moyens humains et matériels répartis dans les 10 centres d’expertise et d’essais qui interviennent à tous les stades des programmes et opérations d’armement (des études préliminaires au retrait du service). Couvrant un large spectre de compétences, ils jouent un rôle essentiel dans la maîtrise des risques techniques et le suivi en service des matériels.
 
 <!-- p. 638 -->
-<!-- entete-page: 638 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 Leur activité est conduite au profit des opérations d’armement (programme 146), des études amont (programme 144), de l’entraînement des forces et d’autres organismes étatiques, et comprend également des prestations payantes.
 
@@ -28445,7 +27851,6 @@ En 2022, DGA Techniques hydrodynamiques a réalisé des prestations techniques l
 En 2022, DGA Techniques navales a réalisé des prestations techniques liées aux programmes d’armement notamment pour les essais à la mer et la réception du SNA Suffren dans le cadre du programme d’ensemble BARRACUDA, les avant-projets et essais de lever de risque pour le programme SNLE3G, les expertises et évaluations opérationnelles pour le SLAM-F, les essais à la mer et la réception des FREMM, l’expertise et les essais de lever de risque pour FDI et la préparation de l’opération RMV FLF, des travaux de préparation du futur porte-avions, des essais et expertises sur les systèmes de communication de la marine nationale, ainsi que des prestations de soutien à l’export.
 
 <!-- p. 639 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 639 -->
 
 ###### DGA Techniques terrestres
 
@@ -28484,7 +27889,6 @@ III - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 640 -->
-<!-- entete-page: 640 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p640-t213 pages=640 -->
 - **Titre** : 3.2 – Tableau des engagements et des paiements (en M€)
@@ -28542,7 +27946,6 @@ Les principaux engagements de l’année 2022 ont couvert :
 - les moyens radars, optiques et de télémesures de DGA Essais de missiles, DGA Essais en vol, DGA Techniques navales et DGA Techniques terrestres ;
 
 <!-- p. 641 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 641 -->
 
 - les installations d’essais en vol simulé des moteurs d’aéronefs et les premiers travaux liés au système de combat aérien du futur de DGA Essais des propulseurs ;
 
@@ -28586,7 +27989,6 @@ Justification des écarts 2022 :
 <!-- /tableau -->
 
 <!-- p. 642 -->
-<!-- entete-page: 642 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p642-t152 pages=642 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -28636,7 +28038,6 @@ Elle contient actuellement :
 <!-- /tableau -->
 
 <!-- p. 643 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 643 -->
 
 Compte tenu de sa modalité de fonctionnement cette sous action ne fait l’objet d’aucune prévision initiale.
 
@@ -28668,7 +28069,6 @@ Compte tenu de sa modalité de fonctionnement, cette sous action ne fait l’obj
 La notion d’écart est ici sans objet.
 
 <!-- p. 644 -->
-<!-- entete-page: 644 Équipement des forces Programme n° 146 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p644-t161 pages=644 -->
 - **Titre** : ACTION 13 – Soutien à l’effort de défense de pays tiers
@@ -28710,7 +28110,6 @@ Sur ces 200 millions d’euros :
 <!-- /tableau -->
 
 <!-- p. 645 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Équipement des forces Programme n° 146 645 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

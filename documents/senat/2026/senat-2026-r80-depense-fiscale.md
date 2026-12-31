@@ -40,7 +40,6 @@ Sénateur
 (1) Cette commission est composée de : M. Thierry Cozic, président ; Mme Christine Lavarde, rapporteur général ; MM. Jean-François Husson, Michel Canévet, Mme Florence Blatrix Contat, MM. Pascal Savoldelli, Raphaël Daubet, Jean-Baptiste Lemoyne, Grégory Blanc, Emmanuel Capus, Christopher Szczurek, Albéric de Montgolfier, Mme Nathalie Goulet, M. Bruno Belin, vice-présidents ; Mme Marie-Carole Ciuntu, M. Vincent Delahaye, Mmes Frédérique Espagnac, Sophie Primas, secrétaires ; MM. Rodolphe Alexandre, Gabriel Amard, Pierre Barros, Arnaud Bazin, Pierre Boileau, Mme Isabelle Briquet, M. Vincent Capo-Canellas, Mmes Maryse Carrère, Marie-Claire Carrère-Gée, Karine Daniel, M. Bernard Delcros, Mme Edwige Diaz, MM. Thomas Dossus, Daniel Fargeot, Rémi Féraud, Stéphane Fouassin, Édouard Fritch, Daniel Gibbs, Jacques Grosperrin, Jean-Raymond Hugonet, Antoine Lefèvre, Victorin Lurel, Alain Marc, Jean-Marie Mizzon, Alexandre Ouizille, Olivier Paccaud, Mme Vanina Paoli-Gagin, MM. Stéphane Sautarel, Simon Uzenat, Mme Sylvie Vermeillet, M. Jean Pierre Vogel.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -70,7 +69,6 @@ Sénateur
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - III. LA DÉFINITION DES DÉPENSES FISCALES DOIT COMPOSER AVEC UN ENVIRONNEMENT ÉCONOMIQUE ET UN CADRE NORMATIF QUI ÉVOLUENT — p. 74
@@ -96,7 +94,6 @@ Sénateur
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # L’ESSENTIEL
 
@@ -109,7 +106,6 @@ Le rapporteur spécial Pascal Savoldelli a donc souhaité s’intéresser à la 
 Dans son rapport présenté devant la commission des finances le 20 octobre 2026, il formule 8 recommandations tendant à définir les contours d’une grande revue des dépenses fiscales françaises et à parfaire la gestion de ces dernières.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 ## I. LA FRANCE A ACCOMPAGNÉ UN MOUVEMENT GÉNÉRAL DE RECOURS CROISSANT AUX DÉPENSES FISCALES, NOTAMMENT POUR SOUTENIR LA RECHERCHE
 
@@ -126,7 +122,6 @@ Parmi les pays considérés, seule l’Italie a plus de dépenses fiscales que l
 La comparaison reste toutefois intéressante et montre une appétence diverse pour la dépense fiscale. À titre d’exemple, malgré le nombre limité de dépenses fiscales en Suède, le service économique de Stockholm indique « qu’au fil des années, les gouvernements en place (…) ont multiplié les dérogations à l’objectif central de proposer une fiscalité simple et uniforme (…) aujourd’hui un grand nombre d’observateurs locaux considèrent qu’il est temps de réformer le système à nouveau ».
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 Ce qui est vrai pour la Suède, avec une centaine de dépenses fiscales, l’est d’autant plus pour la France, avec un nombre quatre fois supérieur : près de 20 ans après le rapport Migaud-Carrez, le rapporteur spécial estime qu’il est temps de passer en revue le stock de dépenses fiscales, pour ramener leur nombre à un niveau plus proche de celui observé dans les grands pays européens. Le maintien et la prorogation de chaque dispositif devraient être subordonnés à une évaluation publique et régulière de son efficacité, appréciée au regard de ses effets économiques, sociaux et environnementaux.
 
@@ -143,7 +138,6 @@ De nouveau, le niveau particulièrement élevé des dépenses fiscales dans cert
 Les Pays-Bas adoptent ainsi une définition très stricte de la norme fiscale de référence, comptabilisant comme dépense fiscale des dispositifs que la France inclut dans la norme. À l’inverse, la France fait le choix de ne pas inclure différents dispositifs comme la décote sur l’impôt sur le revenu, l’application du quotient conjugal et familial, les taux réduits de TVA résultant d’une obligation communautaire, etc.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Si le rapporteur spécial ne remet aucunement en question la pertinence de ces dispositifs, essentiels au fonctionnement de notre pays, il estime que leur coût pourrait être rendu public, afin que la population française et sa représentation nationale puissent mesurer pleinement l’importance des écarts à la norme fiscale, en s’inspirant de la communication de l’administration fiscale britannique.
 
@@ -156,7 +150,6 @@ Les incitations fiscales présentent l’avantage de réduire le coût de la R&D
 Le recours aux incitations fiscales à la R&D s’est fortement développé : en 2025, 34 des 38 pays de l’OCDE en proposaient, contre seulement quelques pays au début des années 2000. Parmi les économies les plus proches de la France, le Royaume Uni soutient largement la recherche de ses entreprises par des dépenses fiscales, pour un coût total proche de 10 milliards d’euros en 2025. Quant à l’Allemagne, longtemps réticente, elle a à son tour instauré en 2020 un crédit d’impôt recherche, principalement destiné aux PME, dont le coût progresse, pour passer d‘un peu plus d’un milliard d’euros, initialement à 4 milliards d’euros désormais. Pour mémoire, le coût anticipé du CIR français est de 7,4 milliards d’euros dans le projet de loi de finances pour 2027. Dans le reste de l’Europe, les dispositifs sont d’ampleur moindre, de l’ordre du milliard d’euros.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 ## II. LA THÉORIE ÉCONOMIQUE ET LA PRATIQUE DE NOS PAIRS EUROPÉENS PEUVENT INSPIRER LA DÉFINITION DE NOS DÉPENSES FISCALES EN FAVEUR DE LA RECHERCHE
 
@@ -177,7 +170,6 @@ La commission d’enquête du Sénat sur l’aide publique aux entreprises1 a r�
 [^1]: 1 Commission d'enquête sur l'utilisation des aides publiques aux grandes entreprises et à leurs sous-traitants, rapport adopté n° 808 (2024-2025) du 1er juillet 2025.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Le rapporteur spécial a identifié plusieurs exemples intéressants dans le cadre de ses travaux. À titre d’exemple, le Royaume Uni a introduit un plafond de son aide fiscale à la recherche (PAYE cap) fixé à 20 000 livres sterling + 300 % des obligations de PAYE de l’entreprise, (Pay As You Earn) qui désignent les sommes qu’un employeur doit déclarer et verser à l’administration fiscale au titre de la paie de ses salariés (l’impôt sur le revenu et les cotisations sociales retenues sur les salaires).
 
@@ -198,7 +190,6 @@ B. LA PLACE DES AIDES DIRECTES DANS LE SOUTIEN À LA RECHERCHE EST PROGRESSIVEME
 La France figure au troisième rang de l’OCDE pour le soutien public à la R&D des entreprises, avec 0,4167 % du PIB, contre 0,2568 % en moyenne et 0,1302 % en Allemagne. Pourtant, son effort privé de R&D demeure en retrait, inférieur à la moyenne de l’OCDE, ce qui conduit à interroger l’efficacité et l’équilibre de sa stratégie de soutien à l’innovation.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 En effet, les limites des dépenses fiscales plaident pour un recours plus mesuré à ces dernières. Les crédits d’impôt restituables fonctionnent en pratique comme des subventions, mais sont plus difficiles à piloter et à réduire. Les dispositifs fiscaux peuvent également favoriser les entreprises disposant des ressources administratives nécessaires, créer des effets de seuil et, dans le cas du CIR, orienter les recrutements vers la R&D plutôt que vers la production.
 
@@ -217,7 +208,6 @@ La France dispose d’un socle d’information solide et transparent, permettant
 Cette information est jugée relativement complète par l’économiste Agustin Redonda, spécialiste des comparaisons internationales de dépenses fiscales, auditionné par le rapporteur spécial. La France obtient ainsi de bons résultats dans le Global Tax Expenditures Transparency Index (GTETI), où elle se classe 9e sur 116 juridictions. Elle obtient notamment d’excellents résultats pour le cadre institutionnel et pour l’étendue et la qualité des informations descriptives publiées.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 B. DES MARGES DE PROGRESSION DEMEURENT
 
@@ -236,7 +226,6 @@ Source : www.rijksfinancien.nl/fiscale-regelingen
 [^1]: 1 Rapport général n° 128 (2023-2024), tome I, déposé le 21 novembre 2023.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 ## 3. La France doit se doter d’un véritable cadre d’évaluation
 
@@ -247,7 +236,6 @@ Le cadre irlandais d’évaluation constitue en effet un modèle de référence,
 Enfin, le cadre irlandais prévoit une proportionnalité de l’évaluation, les dispositifs les plus coûteux faisant l’objet d’une analyse plus approfondie.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 # LES RECOMMANDATIONS DU RAPPORTEUR SPÉCIAL
 
@@ -270,7 +258,6 @@ Recommandation n° 4 : en s’inspirant de l’exemple néerlandais, rendre acce
 Recommandation n° 5 : en s’inspirant de l’exemple irlandais, définir et mettre en œuvre un cadre effectif d’évaluation publique et indépendante des dépenses fiscales (Gouvernement).
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 ## I. LA FRANCE A SUIVI LA TENDANCE GÉNÉRALE, AU NIVEAU
 
@@ -289,7 +276,6 @@ Selon l’annexe « Voies et moyens, tome II », qui accompagne chaque projet de
 Les notions de dépenses fiscales et de remboursements et dégrèvements se croisent sans se recouvrir complètement. En effet, la première renvoit à un écart à la norme fiscale là où la seconde porte sur une modalité de recouvrement de l’impôt. « À titre d’exemple, la dépense fiscale « Crédit d’impôt au titre de l’emploi d’un salarié à domicile », qui constitue un crédit d’impôt, se traduit pour une part par une minoration des recettes d’impôt sur le revenu au regard de la quotité d’impôt qui aurait résulté de l’application de la norme. Cette minoration n’est pas retracée par la comptabilité budgétaire. Le crédit d’impôt donne lieu d’autre part, pour la part excédant l’impôt effectivement dû, à un remboursement en numéraire au profit de contribuables. Seul ce remboursement, à l’instar de l’ensemble des remboursements et dégrèvements sur impôts d’État, constitue une « dépense en atténuation de recette » imputée sur les recettes fiscales brutes de l’État. Le coût de la dépense fiscale constitue la somme de ces deux composantes. »
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 Le recours aux crédits d’impôt présente un double intérêt. D’une part, il permet de cibler directement un comportement ou une catégorie de bénéficiaires, sans nécessairement créer une dépense budgétaire classique. D’autre part, lorsqu’ils sont remboursables, les crédits d’impôt peuvent atteindre des contribuables dont l’impôt est faible ou nul : ils sont ainsi généralement moins régressifs que les crédits non remboursables et, a fortiori, que les déductions fiscales.
 
@@ -304,7 +290,6 @@ Le nombre et le coût des dépenses fiscales ont fortement augmenté au cours de
 [^1]: 1 Cf. INSEE, « L’enregistrement des crédits d’impôt en base 2020 », mars 2024.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 Face à cette dynamique, une première inflexion est intervenue à la fin des années 2000, notamment à la suite du rapport Migaud-Carrez de 20082 et des premiers travaux de la Cour des comptes consacrés au sujet. La loi de programmation des finances publiques (LPFP) 2009-20123 a notamment prévu l’évaluation du stock existant : sur les 470 dépenses fiscales et 68 niches sociales recensées, 72 % des mesures avaient été évaluées. Des mécanismes d’encadrement et de plafonnement ont ensuite été introduits dans les lois de programmation successives.
 
@@ -313,7 +298,6 @@ La commission d’enquête sur l’aide publique aux grandes entreprises4 a tout
 [^1]: 1 François Ecalle rappelle que l’institution d’une norme de dépenses de l’État remonte à 1996. Le projet de loi de finances pour 2004 a ensuite pour la première fois prévu une croissance nulle en volume (en euros constants) des dépenses du budget général, nettes des « remboursements et dégrèvements » de recettes fiscales, ce qui est devenu la « norme zéro volume ». 2 « Les niches fiscales », rapport d’information n°946 déposé par la commission des finances de l’Assemblée nationale par MM. Didier Migaud, Gilles Carrez, Jean-Pierre Brard, Jérôme Cahuzac, Charles de Courson et Gael Yanno, enregistré le 5 juin 2008. 3 Loi n° 2009-135 du 9 février 2009 de programmation des finances publiques pour les années 2009 à 2012. 4 Commission d’enquête sur l’utilisation des aides publiques aux grandes entreprises et à leurs sous-traitants, MM. Olivier Rietmann et Fabien Gay, juillet 2025. 5 L’article 20 de la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022 fixe un plafond des dépenses fiscales sous forme de ratio par rapport aux recettes fiscales nettes. 6 Cour des comptes, Analyse de l’exécution budgétaire 2024, avril 2025. 7 L’article 6 de la loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023 à 2027 prévoit que la croissance du coût des dépenses fiscales ne peut excéder 500 millions d’euros par an entre 2023 et 2026, puis 1 milliard d’euros en 2027. Son article 7 prévoit, pour les dépenses fiscales nouvelles instituées après le 1er janvier 2024, une durée d’application maximale de trois ans, avec une possibilité de prorogation de trois ans sous condition d’évaluation. 8 Cour des comptes, Analyse de l’exécution budgétaire 2024, avril 2025.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Ces mécanismes ont davantage permis de freiner la progression des dépenses fiscales. Après une stabilisation, voire une légère diminution jusqu’en 2013, leur coût a de nouveau augmenté, notamment sous l’effet de la création du crédit d’impôt pour la compétitivité et l’emploi (CICE). En excluant ce dispositif, on observe néanmoins que le niveau des dépenses fiscales se situe globalement autour de 3,5 % du PIB depuis 2009, avec des fluctuations liées notamment aux mesures exceptionnelles prises pendant la crise sanitaire. Le PLF 2026 recensait encore 465 dépenses fiscales1, contre 451 en 2017, tandis que leur coût est estimé à environ 88 milliards d’euros en 2026.
 
@@ -328,7 +312,6 @@ Les deux dépenses fiscales les plus coûteuses pour 2026 sont le crédit d’im
 [^1]: 1 À noter que la comparaison du nombre de dispositifs doit être interprétée avec prudence, le périmètre du recensement évoluant dans le temps : certains dispositifs peuvent être retirés de la liste sans être véritablement supprimés et d'autres peuvent être intégrés plusieurs années après leur création.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 ## 3. Un recours important aux dépenses fiscales régulièrement dénoncé pour son coût et sa relative opacité
 
@@ -343,7 +326,6 @@ Exemple le plus criant de la fragilité de ces chiffrages : Jean-François Husso
 [^1]: 1 Cour des comptes, Analyse de l’exécution budgétaire 2024, avril 2025. 2 Rapport général n° 139 (2025-2026), tome II, fascicule 1, déposé le 24 novembre 2025. 3 C'est le cas pour certaines dépenses fiscales dont le coût est supérieur à 1 milliard d'euros au titre de 2025, comme l'exonération de taxe sur la masse en ordre de marche des véhicules de tourisme (« malus automobile ») pour les véhicules dont la source d'énergie est exclusivement l'électricité, l'hydrogène ou une combinaison des deux (1,4 milliard d'euros en 2025). 4 Rapport général n° 128 (2023-2024), tome I, déposé le 21 novembre 2023.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 ## B. LA FRANCE, COMME L’ENSEMBLE DES PAYS EUROPÉENS, A VU
 
@@ -362,7 +344,6 @@ La Commission européenne relevait déjà en 2014 que « les pratiques de public
 [^1]: 1 OCDE, “Tax expenditures in OECD countries”, 2010. 2 Commission européenne, “Tax expenditures in direct taxation in EU Member States”, 2014. 3 FMI, “How to evaluate tax expenditures”, 2022. 4 IFRAP, « Niches fiscales : la France dans la moyenne en pourcentage de PIB », 12 mars 2024.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 ## 2. Les dépenses fiscales françaises rapportées au PIB se situent dans la moyenne européenne
 
@@ -379,7 +360,6 @@ François Ecalle qui a lui-même contribué à la base GTED en rédigeant le rap
 [^1]: 1 Tax expenditures Lab, Rapport sur les dépenses fiscales en France, novembre 2024. 2 L’écart entre ces deux estimations tient notamment à l’inclusion, ou non, dans les dépenses fiscales d’un « earned income tax credit » qui correspondrait approximativement en France à une combinaison du quotient familial, de la décote de l’impôt sur le revenu, du RSA et de la prime d’activité.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Afin d’affiner cette analyse et de mettre en perspective l’utilisation que la France fait de ses dépenses fiscales, le rapporteur spécial s’est donc appuyé sur le réseau des services économiques de la Direction générale du Trésor, dans les grandes économies européennes, suivant l’importance de leur PIB, afin d’apporter un point de comparaison à la France. Les enseignements de ces retours parcourent tout ce rapport à commencer par un premier panorama, exposé ci-après.
 
@@ -428,7 +408,6 @@ Source : commission des finances d’après la direction générale du Trésor
 On constate tout d’abord sur la forme que tous les pays ne disposent pas d’un chiffrage précis du nombre de dépenses fiscales en vigueur pour chaque année étudiée.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 Sur le fond, surtout, la France s’illustre par le nombre de ses dépenses fiscales, où elle n’est surpassée que par l’Italie. S’agissant de cette, dernière, le service économique de Rome indique que « le nombre de mesures de dépenses fiscales a augmenté de plus de 40 % entre 2017 (466 mesures) et 2023 (625 mesures) ». Cette dynamique est expliquée par une succession de créations de nouveaux avantages fiscaux, en particulier les crédits d’impôt liés à la construction et à la transition énergétique, mais aussi par une utilisation croissante des crédits d’impôt comme instrument de soutien économique (crise sanitaire, inflation énergétique, relance).
 
@@ -439,7 +418,6 @@ Mais en règle générale, ces statistiques illustrent simplement un recours moi
 Ce qui est vrai pour la Suède, avec une centaine de dépenses fiscales, l’est d’autant plus pour la France, avec un nombre quatre fois supérieur : près de 20 ans après le rapport Migaud-Carrez, le rapporteur spécial estime qu’il est temps de passer en revue le stock de dépenses fiscales, pour ramener leur nombre à un niveau plus proche de celui observé dans les grands pays européens, dans un souci de bon usage des deniers publics et de simplification de la norme fiscale. Cette revue ne saurait toutefois se limiter à une logique de simplification : le maintien et la prorogation de chaque dispositif devraient être subordonnés à une évaluation publique et régulière de son efficacité, appréciée au regard de ses effets économiques, sociaux et environnementaux.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Recommandation : mener une revue des dépenses fiscales existantes en vue de simplifier la norme fiscale française et conditionner le maintien et la prorogation de chaque dispositif à une évaluation publique et régulière de son efficacité économique, sociale et environnementale (Gouvernement).
 
@@ -492,7 +470,6 @@ Les retours des services économiques confirment les tendances longues dégagée
 [^1]: 1 « Niches fiscales : la France dans la moyenne en pourcentage de PIB », fondation IFRAP, 12 mars 2024
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Quelques précisions complémentaires s’imposent : le niveau particulièrement élevé des dépenses fiscales dans certains pays peut être expliqué pour partie par l’utilisation d’une norme fiscale plus stricte. En effet, comme vu précédemment, le coût d’une dépense fiscale correspond à un écart par rapport à une norme fiscale de référence : sa définition aura donc un impact crucial sur le coût mesuré des dépenses fiscales.
 
@@ -509,7 +486,6 @@ D’autres exemples de divergences dans la définition de la norme fiscale peuve
 Le rapporteur spécial ne remet aucunement en question la pertinence de ces dispositifs essentiels au fonctionnement de notre pays, comme l’application de taux réduits de TVA pour les produits de première nécessité ou l’existence d’un quotient familial. Il estime toutefois que le coût de ces dispositions pourrait être rendu public, afin que la population française et sa représentation nationale puissent mesurer pleinement l’importance des écarts à la norme fiscale. Ceci faciliterait en outre la comparaison avec les autres États européens et aiderait à calibrer les dispositifs français.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 À titre de comparaison, au Royaume-Uni, l’autorité fiscale, HM Revenue & Customs (HMRC) distingue explicitement les « structural tax reliefs » des « non-structural tax reliefs » , les premiers étant considérés comme partie intégrante de la norme fiscale de référence quand les seconds sont des allégements délibérément conçus pour poursuivre un objectif économique ou social1. En France, la direction de la législation fiscale pourrait ainsi mieux communiquer sur le nombre et le coût de ces « dépenses fiscales structurelles ».
 
@@ -522,7 +498,6 @@ Recommandation : mieux communiquer sur le nombre et le coût des allègements fi
 1C'est cette seconde catégorie qui se rapproche le plus de la notion française de dépense fiscale.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 c) Des dépenses fiscales donnant lieu à des restitutions souvent utilisées pour
 
@@ -554,7 +529,6 @@ En Allemagne, aucune dépense fiscale donnant lieu à des restitutions n’a ét
 De manière générale, la recherche et l’innovation constituent le principal domaine d’utilisation des crédits restituables. Dans les pays qui recourent à cet instrument, la recherche et développement occupe une place importante. C’est le cas en France, où le CIR donne lieu aux restitutions les plus importantes. En Belgique, le crédit d’impôt pour la recherche et le développement représente 315 millions d’euros en 2023. Au Royaume-Uni, les dispositifs de R&D constituent le principal ensemble de crédits d’impôt comportant un élément remboursable : le R&D Expenditure Credit, qui représente 4,7 milliards de livres et les dispositifs de R&D en faveur des PME, qui s’élèvent respectivement à 3,0 milliards de livres en 2024-2025. En Italie, le crédit d’impôt en faveur de la recherche, du développement et de l’innovation représente 2,5 milliards d’euros en 2024.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Les crédits restituables constituent également un instrument de soutien à l’investissement. L’Italie en fournit l’illustration la plus importante avec le crédit d’impôt Industria 4.0, destiné à favoriser la modernisation de l’appareil productif par l’acquisition de technologies numériques et de systèmes de production durables, dont le coût total atteint 4,5 milliards d’euros en 2024. Le crédit d’impôt en faveur des investissements dans le Mezzogiorno représente, quant à lui, 2,2 milliards d’euros. En Belgique, un crédit d’impôt relatif aux nouveaux fonds propres est également recensé, pour un montant toutefois beaucoup plus limité de 6,2 millions d’euros en 2023.
 
@@ -567,7 +541,6 @@ Les crédits restituables peuvent enfin poursuivre des objectifs de soutien aux 
 Dans une logique de comparaison des systèmes d’incitation fiscale pouvant donner lieu à des restitutions, le rapporteur spécial a donc souhaité cibler son analyse en particulier sur les aides fiscales à la recherche et à l’innovation, qui sont les plus répandues sur le continent.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 ## C. LES AIDES FISCALES EN FAVEUR DE LA R&D SE SONT
 
@@ -586,7 +559,6 @@ Sur le plan théorique2, la justification du soutien à l’innovation s’est d
 [^1]: 1 “Les incitations fiscales à la recherche et développement et à l’innovation : état des lieux, effets et alternatives », Simon Bunel, Michaël Sicsic, Laboratoire interdisciplinaire dévaluation des politiques publiques (LIEPP), avril 2024. 2 Cf. notamment l’analyse développée dans l’article suivant : “R&D tax incentives under pillar two : empirical evidence and best practices” - Jost H. Heckemeyer, Katharina Nicolay, Christoph Spengel, Daniela Steinbrenner & Sophia Wickel, tax expenditures lab flagship report, 2025.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Ces arguments ont toutefois leur revers. La neutralité de l’incitation fiscale revient à laisser aux entreprises le choix des orientations de la recherche soutenue, et le dispositif profite d’abord à celles qui disposent déjà des capacités pour le mobiliser. Quant à la concurrence fiscale, elle peut nourrir une surenchère d’avantages sans garantir d’emplois durables ni de capacités de recherche nationales. Les subventions directes et le financement pérenne de la recherche publique permettent, à l’inverse, de soutenir des priorités scientifiques et industrielles, des projets de long terme à la rentabilité privée incertaine, et d’assortir les aides de contreparties vérifiables. Les deux instruments ne s’excluent pas, mais l’incitation fiscale ne saurait tenir lieu de stratégie de recherche.
 
@@ -597,7 +569,6 @@ Les dépenses fiscales liées à la R&D se sont diffusées rapidement au cours d
 [^1]: 1 « Le Crédit Impôt Recherche », Philippe Thiria, Revue française des finances publiques 2021/4 N° 156 , pages 31 à 39. 2 OCDE, Le soutien public à la R-D des entreprises se rapproche de niveaux records dans les pays de l’OCDE, porté par l’essor des incitations fiscales, 25 juin 2026.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Évolution du taux de subvention fiscale implicite des PME
 
@@ -608,7 +579,6 @@ En France, le soutien repose principalement sur le crédit d’impôt recherche 
 Philippe Thiria identifie quelques grandes questions auxquelles les États doivent répondre au moment de définir une incitation fiscale à l’innovation. En premier lieu, ils doivent notamment arbitrer entre une aide simple fondée sur le volume des dépenses de R&D, plus simple et prévisible mais plus coûteuse, et une prise en compte de leur accroissement, moins coûteuse mais plus complexe et susceptible de favoriser une approche de court terme. Pour illustrer l’importance de ce choix, le coût du CIR, resté proche de 500 millions d’euros par an entre 1991 et 2003, a fortement augmenté après 2004, puis à nouveau après 2008, avec le passage à une assiette reposant exclusivement sur le volume des dépenses de R&D.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Progression du coût du crédit impôt recherche
 
@@ -629,7 +599,6 @@ Les conditions d’éligibilité du CIR sont strictement et précisément défin
 [^1]: 1 Article 67 de la loi n° 82-1126 du 29 décembre 1982 de finances pour 1983.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 Les activités concernées par le crédit d’impôt recherche sont les suivantes :
 
@@ -650,7 +619,6 @@ Le CIR peut également couvrir certaines dépenses de recherche externalisée. I
 [^1]: 1 Le taux applicable aux dépenses de personnel était auparavant de 43 % ; il a été abaissé à 40 % par la loi de finances pour 2025.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 L’attribution du CIR peut donner lieu à des remboursements, dans les conditions décrites par la doctrine fiscale.
 
@@ -673,7 +641,6 @@ Le CIR a connu plusieurs réformes depuis sa création, dont les principales son
 [^1]: 1 Loi n° 2025-127 du 14 février 2025 de finances pour 2025. 2 Exorbitant du droit commun, dont l’application actuelle aboutit à ce que le montant de l’aide versée à l’entreprise dépasse, dans certains cas, le coût supporté par l’entreprise. 3 Exclusion de l’assiette du crédit d’impôt des frais liés aux brevets, des dépenses de normalisation et des dépenses de veille technologique, qui ne constituent pas des dépenses de recherche et développement selon la définition retenue par l’OCDE
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 L’amendement de la commission des finances précise toutefois qu’« il ne remet pas en cause la logique du crédit d’impôt recherche qui est un instrument essentiel de soutien à la recherche privée sur le territoire national, la réforme proposée réduisant de 5 % seulement la dépense fiscale associée »
 
@@ -688,7 +655,6 @@ En complément, un éclairage particulier est apporté avec un focus sur des exe
 Le Royaume-Uni est l’un des pays développés ayant le recours le plus massif aux dépenses fiscales. Comme vu précédemment, elles représentent, depuis près de 10 ans, environ 7 à 8 % du PIB, soit près de 180 milliards d’euros par an en 2023-2024, un niveau très supérieur à la moyenne européenne.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 Principales dépenses fiscales britanniques sur l’année fiscale 2023-2024
 
@@ -701,7 +667,6 @@ Parmi la diversité de dispositifs existants, on observe que comme la France, le
 Sur une période récente, ces dépenses fiscales ont connu des évolutions divergentes, avec une hausse du soutien aux grandes entreprises, expliquée par la hausse du taux de remboursement, et une baisse du soutien aux PME.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Évolutions du coût du crédit d’impôt recherche pour les grandes (au-dessus)
 
@@ -716,7 +681,6 @@ En effet, ce dispositif a fait l’objet de réformes liées à l’identificati
 [^1]: 1 Cf. AEF, « Royaume-Uni : sur 7,6 Md£ de crédits d’impôts pour la R&D en 2021-2022, 17,6 % sont liés à des fraudes et des erreurs », 12 novembre 2024.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Le contexte de la mise en place de ces dispositifs de soutien et leurs caractéristiques sont donc présentés ci-après.
 
@@ -735,7 +699,6 @@ En 2002, l’aide à la R&D a été étendues aux grandes entreprises avec un fo
 [^1]: 1 Source pour cette sous-partie : Chambre des Lords, Enquête sur la réforme fiscale de R&D de 2022-2023 (Finance Bill 2022–23 Research and Development (R&D) tax relief reforms), Select Committee on Economic Affairs, Finance Bill Sub-Committee, Research and development tax relief and expenditure credit, 3rd Report of Session 2022-23, 31 janvier 2023 (site du Parlement braitannique).
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 En 2008, la portée de l’aide aux PME a été élargie pour inclure les entreprises comptant jusqu’à 500 employés (au lieu de 250). Parallèlement, un plafond global (de 7,5 millions d’euros1) sur le montant d’aide disponible a été établi.
 
@@ -754,7 +717,6 @@ Le phénomène était encore plus marqué en 2021-2022 : le taux d’erreur et d
 [^1]: 1 Le rapport d’enquête précité se réfère bien à la monnaie européenne dans cette partie de l’annexe 4 consacrée à l’histoire de l’allègement fiscal (Appendix 4: History of R&D relief). 2 Source : “HMRC’s approach to Research and Development tax reliefs”, Corporate report, juillet 2023, site gov.uk.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Impact de la non-conformité et justification de la fusion des régimes
 
@@ -777,7 +739,6 @@ Le bénéfice de ce dispositif peut être sollicité par les entreprises en cour
 [^1]: 1 Source : “Research and Development (R&D) tax relief: the merged R&D expenditure credit scheme and enhanced R&D intensive support”, Guidance, mars 2024 (mis à jour Janvier 2026), site gov.uk.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 Toutes les entreprises perçoivent désormais un taux de crédit de dépenses de 20 % calculé sur les coûts de recherches éligibles.
 
@@ -800,7 +761,6 @@ Dans l’ensemble, cette réforme a donné lieu à une légère hausse du coût 
 [^1]: 1 En cas de dépassement, la fraction excédentaire est automatiquement reportée sous forme de crédit sur l’exercice suivant.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Évolution du coût total des dispositifs de soutien fiscal à la R&D
 
@@ -827,7 +787,6 @@ Par dérogation, une entreprise demeure éligible si elle satisfait à ce critè
 [^1]: 1 Ibid.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 L’avantage financier consenti se déploie selon deux modalités successives :
 
@@ -848,7 +807,6 @@ Sur le plan géographique, on constate des écarts importants au profit de Londr
 [^1]: 1 Source: House of Commons library, “Research and development spending”, Research briefing, 11 septembre 2023.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Dépenses de R&D engagées au Royaume-Uni par secteur d’activité en 2021
 
@@ -859,7 +817,6 @@ Source : traduction de la commission des finances, d’après le rapport de la H
 De même, on observe que 3 secteurs concentrent près de 60 % de la recherche britannique. Les principales entreprises britanniques au regard des investissements en R&D sont la société pharmaceutique AstraZeneca (6,1 milliards de livres sterling en 2021), suivie par la société pharmaceutique GSK (4,7 milliards de livres). Les banques représentaient trois des dix plus grands dépensiers en R&D au Royaume-Uni.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 d) La lutte contre la fraude : une préoccupation récurrente
 
@@ -878,7 +835,6 @@ Ce bilan a mis en évidence une baisse de 7,7 points du taux d’erreur et de fr
 [^1]: 1 Source: “HMRC’s approach to Research and Development tax reliefs”, Corporate report, juillet 2023, site gov.uk. 2The Relief for Research and Development (Content of Claim Notifications, Additional Information Requirements and Miscellaneous Amendments) Regulations 2023 (site legislation.gov.uk). 3 Chambre des Lords, Enquête sur la réforme fiscale de R&D de 2022-2023 (Finance Bill 2022– 23 Research and Development (R&D) tax relief reforms), Select Committee on Economic Affairs, Finance Bill Sub-Committee, Research and development tax relief and expenditure credit, 3rd Report of Session 2022-23, 31 janvier 2023 (site du Parlement braitannique). 4 Finance Act 2024 ; The Research and Development Relief (Information Requirements etc.) Regulations 2024 (site legislation.gov.uk). 5 HMRC, Annual Report and Accounts 2024 to 2025, 2025. 6 Ibid.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 ## 4. En Allemagne, un crédit d’impôt recherche plus récent et plus restreint, accompagné de dispositifs temporaires plus importants
 
@@ -899,7 +855,6 @@ Le schéma ci-dessus met ainsi en évidence une répartition différente entre l
 À titre de comparaison, au sein de l’Union européenne, le financement public direct représente en moyenne 0,0895 % du PIB, tandis que les incitations fiscales atteignent 0,1051 % du PIB.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Dans le détail, le principal dispositif existant est le crédit d’impôt recherche (Forschungszulage), dont le coût annuel est estimé à environ 1,4 milliard d’euros par an de 2021 à 20241, même si, depuis 2025, celui-ci n’est plus considéré comme une dépense fiscale. En effet, La Cour des comptes et les autorités budgétaires allemandes estiment que le versement d’une prime en espèces (lorsque l’allocation excède la dette fiscale) s’apparente économiquement à une subvention directe (Finanzhilfe) et doit être comptabilisé comme tel.
 
@@ -920,7 +875,6 @@ De même nature que le CIR français, il s’agit d’une réduction d’impôt 
 [^1]: 1 D’après le ministère de l’économie allemand (Bundeswirtschaftsministerium). 2 Loi relative à l’incitation fiscale à la recherche et au développement, abrégée loi sur l’allocation de recherche (Gesetz zur steuerlichen Förderung von Forschung und Entwicklung (Forschungszulagengesetz - FZulG)) du 14 décembre 2019 (dernière version 22 décembre 2025). 3 Voir l’annexe sur l’articulation entre l’allocation de recherche et la taxe sur le chiffre d’affaires. 4 Bescheinigungsstelle Forschungszulage (BSFZ), Steuerliche Forschungsförderung für Unternehmen, mai 2025. 5 Voir l’annexe sur l’articulation entre l’allocation de recherche et la taxe sur le chiffre d’affaires.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 - l’allocation de recherche est fixée par un avis séparé (Forschungszulagenbescheid) puis imputée sur l’impôt sur le revenu (Est.) ou l’impôt sur les sociétés (KSt.) lors de la prochaine liquidation.
 
@@ -943,7 +897,6 @@ Malgré ces réformes, le rapporteur spécial note que le plafond des dépenses 
 [^1]: 1 Pour les entreprises liées (verbundene Unternehmen), cette limite s’apprécie globalement. 2 En vertu de l’article 244 quater B du code général des impôts français, le crédit d’impôt recherche en France applique un taux de 30 % jusqu’à 100 millions d’euros de dépenses de recherche, puis 5 % au-delà. 3 L’impôt sur le revenu (Einkommensteuer) et l’impôt sur les sociétés (Körperschaftsteuer) constituent des impôts communs (Gemeinschaftsteuern) dont le produit revient conjointement à la Fédération et aux Länder, conformément à l’article 106, alinéa 3, de la Loi fondamentale pour la République fédérale d’Allemagne (Grundgesetz für die Bundesrepublik Deutschland) du 23 mai 1949 (dernière modification le 22 mars 2025). 4 Bundesministerium der Finanzen (BFM), Steuerliche Förderung von Forschung und Entwicklung, 14 février 2025.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 Les règles applicables impliquent de fait l’introduction d’un plafond par groupe à un niveau relativement bans. Ainsi, à compter de 2026 :
 
@@ -956,7 +909,6 @@ Les règles applicables impliquent de fait l’introduction d’un plafond par g
 Ce système conduit à donner plus aux petites structures qui ont le plus besoin de ces fonds.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 Deux modifications de la loi de 2019 en 2024 et 2025
 
@@ -985,7 +937,6 @@ Selon les estimations financières figurant dans l’exposé des motifs du proje
 [^1]: 1 Loi visant à renforcer les opportunités de croissance, les investissements et l’innovation, ainsi que la simplification et l’équité fiscale (Gesetz zur Stärkung von Wachstumschancen, Investitionen und Innovation sowie Steuervereinfachung und Steuerfairness), abrégée loi relative aux opportunités de croissance (Wachstumschancengesetz), 14 mars 2024. 2 Loi relative au programme immédiat d’investissement pour le renforcement de l’Allemagne comme lieu économique (Gesetz für ein steuerliches Investitionssofortprogramm zur Stärkung des Wirtschaftsstandorts Deutschland), abrégée loi relative au programme immédiat d’investissement (Investitionssofortprogramm) du 18 juillet 2025. 3 Deutscher Bundestag, Beschlussempfehlung und Bericht des Finanzausschusses (7. Ausschuss), Drucksache 21/629, 25 juin 2025. 4 Deutscher Bundestag, Entwurf eines Gesetzes zur steuerlichen Förderung von Forschung und Entwicklung (Forschungszulagengesetz – FZulG), Drucksache 19/1090, 17 juin 2019.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Le policy brief du Centre Leibniz pour la recherche économique européenne (Leibniz-Zentrum für Europäische Wirtschaftsforschung), publié en juillet 20251, expose une synthèse de l’évolution de l’allocation de recherche (Forschungszulage) depuis son introduction en 2020. Le document souligne que les différentes réformes intervenues depuis 2020 ont considérablement augmenté le volume de soutien (Fördervolumen) par rapport au cadre initial (+ 124 %).
 
@@ -1002,7 +953,6 @@ Compte tenu des modalités de la réforme, avec un rehaussement des plafonds, la
 [^1]: 1 Leibniz-Zentrum für Europäische Wirtschaftsforschung (ZEW), Forschungszulage: Ein neues Förderinstrument wächst und gedeiht, juillet 2025.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 Part des PME dans le volume potentiel de soutien de l’allocation de recherche
 
@@ -1027,7 +977,6 @@ La modestie du dispositif ne le prémunit pas des critiques virulentes de la jur
 [^1]: 1 Bundesrechnungshof, « Steuerfreiheit der steuerlichen Forschungszulage fraglich » et « Mangelnde Zielgenauigkeit der steuerlichen Forschungszulage », 4 mars 2021.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 Le service économique de l’ambassade de France à Berlin retient notamment les limites suivantes :
 
@@ -1048,7 +997,6 @@ Selon le Policy Paper intitulé « Trois ans d’allocation de recherche : premi
 [^1]: 1 Les répondants pouvaient citer plusieurs motifs. 2 Leibniz-Zentrum für Europäische Wirtschaftsforschung (ZEW), Erfahrungen mit der Umsetzung der Forschungszulage im Maschinen‐ und Anlagenbau, page 13, janvier 2023 3 Stifterverband für die Deutsche Wissenschaft e.V., Drei Jahre Forschungszulage: ein erstes Fazit zur Resonanz, mai 2023.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 (3) Un dispositif complexe, pouvant créer des effets d’aubaine
 
@@ -1061,7 +1009,6 @@ Par ailleurs, l’article 17 de la loi sur l’allocation de recherche (Forschun
 [^1]: 1 Deutscher Bundestag, Stellungnahme des Bundesrates und Gegenäußerung der Bundesregierung, Drucksache 19/11728, 17 juillet 2019. 2 Deutscher Bundestag, Wirtschaft begrüßt geplante steuerliche Forschungsförderung. 3 Loi relative à l’incitation fiscale à la recherche et au développement, abrégée loi sur l’allocation de recherche (Gesetz zur steuerlichen Förderung von Forschung und Entwicklung (Forschungszulagengesetz - FZulG)) du 14 décembre 2019 (dernière version 22 décembre 2025). 4 Deutscher Gewerkschaftsbund, Stellungnahme des Deutschen Gewerkschaftsbundes zu dem Gesetzentwurf der Bundesregierung, Entwurf eines Gesetzes für ein steuerliches Investitionssofortprogramm zur Stärkung des WirtschaȨsstandorts Deutschland, Drucksache 21/516, 25 juin 2025.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 e) Perspectives d’évolution du dispositif
 
@@ -1084,7 +1031,6 @@ Le service économique à Berlin insiste toutefois sur le fait, qu’au-delà de
 [^1]: 1 Vereinigung der Bayerischen Wirtschaft e. V. (vbw), Forschungszulage optimieren – einfacher und besser fördern, mai 2025. 2 Expertenkommission Forschung und Innovation (EFI), Gutachten 2026, janvier 2026. 3 Projet de loi fiscale annuelle 2026 (Entwurf eines Jahressteuergesetzes 2026 – JStG 2026), 19 mai 2026.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 - ce dispositif sera remplacé à compter de 2028 par une diminution progressive du taux de l’impôt sur les sociétés (à hauteur de 1 point par an sur cinq ans, ramené ainsi de 15 % aujourd’hui à 10 % en 2032) ;
 
@@ -1114,7 +1060,6 @@ Le paquet comprend par ailleurs le renforcement d’avantages fiscaux en faveur 
 [^1]: 1 Y compris diminution du taux d’imposition des revenus non distribués des sociétés de personnes soumises à l’IR (impact de -0,6Md€ en 2029 uniquement).
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 Pour mémoire, le paquet fiscal prévoyait aussi le renforcement du crédit d’impôt recherche (Forschungszulage) à compter de janvier 2026, à travers (i) l’élargissement du périmètre des dépenses éligibles3 et (ii) l’augmentation du plafond de dépenses éligibles de 10 millions d’euros à 12 millions d’euros.
 
@@ -1131,7 +1076,6 @@ Les retours des services économiques dans les grandes capitales européennes on
 [^2]: 2 Les salariés qui bénéficient de la mise à disposition d’un véhicule d’entreprise doivent payer des impôts sur cet avantage en nature. En règle générale, ils doivent payer 1% du prix de revient brut par mois. Ce taux est ramené à 0,25% pour les véhicules électriques, à condition de respecter un plafond de prix fixé actuellement à 70 000 €. 3 Le paquet fiscal élargit le périmètre des dépenses éligibles aux autres frais d'exploitation engagés dans le cadre de projets de recherche-développement lancés à compter du 1er janvier 2026. Ces frais d’exploitations seront pris en compte à hauteur de 20% de leur montant (contre 25 % pour les autres dépenses éligibles, porté à 35% s’agissant des PME). 4 Prévu à l'article 39 A du CGI, il permet aux entreprises industrielles d'accélérer la déduction fiscale de certains investissements, par l’application d’un coefficient, compris entre 1,25 et 2,25 fois, au taux linéaire selon la durée d’usage du bien.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 a) Au Pays-Bas, un dispositif budgété, plus modeste et centré sur les PME
 
@@ -1142,7 +1086,6 @@ Pour les entreprises employeuses, le WBSO prend la forme d’une réduction des 
 Les travailleurs indépendants qui consacrent au moins 500 heures par exercice fiscal à des activités de R&D bénéficient d’une déduction forfaitaire de 16 000 euros sur leur propre impôt. Pour les indépendants qualifiés de start-up, cet avantage est majoré de 8 000 euros.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 <!-- tableau id=p061-t119 pages=61 -->
 - **Titre** : Comparaison entre le WBSO et le CIR
@@ -1167,7 +1110,6 @@ b) En Espagne, un dispositif moins coûteux mais plus incitatif
 Le service économique de Madrid précise que « plusieurs dispositions fiscales espagnoles visent à favoriser la recherche et le développement, sans qu’il y ait d’équivalent au dispositif français du CIR. »
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 <!-- tableau id=p062-t119 pages=62 -->
 - **Titre** : Comparaison entre le CIR et plusieurs dépenses fiscales s’en approchant
@@ -1193,7 +1135,6 @@ Ceci est peut-être expliqué par la structure de taux intéressante, à la fois
 [^1]: 1 Équivalent espagnole du Haut conseil pour les finances publiques.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Recommandation : évaluer l’opportunité d’adopter pour le CIR, sur le modèle de la déduction espagnole au titre des activités de recherche et développement, une structure de taux qui tienne compte aussi bien du volume des dépenses que de leur accroissement, afin de mieux cibler le soutien public sur les dépenses de recherche supplémentaires (Gouvernement).
 
@@ -1210,7 +1151,6 @@ Depuis 2024, le crédit italien au titre de la recherche fondamentale et du dév
 [^1]: 1 Des taux réduits sont appliqués pour les dépenses en matière d’innovation technologique, de design et d’idéation esthétique
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 L’originalité du dispositif italien tient à son périmètre. À côté de la R&D proprement dite, il comprend un crédit d’impôt pour l’innovation technologique, au taux de 5 %, porté à 10 % lorsque l’innovation poursuit des objectifs écologiques ou de numérisation. Il comprend également un crédit de 5 % pour le design et l’idéation esthétique, notamment dans les secteurs de la mode et de l’ameublement.
 
@@ -1236,7 +1176,6 @@ Le dispositif italien n’est pas sans rappeler le crédit d’impôt collection
 [^1]: 1 Le crédit est imputable en trois tranches annuelles d’égal montant, à compter de l’exercice suivant celui au cours duquel les dépenses ont été engagées. En cas de déficits successifs, le reliquat peut être reporté sans limitation dans le temps. L’accès au dispositif suppose en outre une certification des dépenses par un réviseur légal des comptes.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 ## II. L’ANALYSE DES EXEMPLES ÉTRANGERS, À LA LUMIÈRE DE LA
 
@@ -1255,7 +1194,6 @@ D’autre part, les dispositifs fondés sur les résultats (output-based) rédui
 [^1]: 1 Source: “R&D tax incentives under pillar two: empirical evidence and best practices” - Jost H. Heckemeyer, Katharina Nicolay, Christoph Spengel, Daniela Steinbrenner & Sophia Wickel, tax expenditures lab flagship report, 2025.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Un exemple d’IP box : le régime français
 
@@ -1278,7 +1216,6 @@ Les régimes d’IP box réduisent le taux d’imposition applicable aux revenus
 [^1]: 1 Article 37 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019. En application de cette réforme, le taux réduit est passé de 15 % à 10 % pour tenir compte de l’application aux bénéfices concernés d’un « coefficient Nexus », qui est un ratio visant à éviter l’optimisation fiscale. Ce faisant, les contribuables qui bénéficient du régime de l’IP box sont effectivement ceux qui ont engagé des dépenses de recherche et développement (R&D) associées.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 Les résultats concernant les IP boxes sont cependant beaucoup plus mitigés. Les premières évaluations ont montré qu’ils stimulaient peu la R&D supplémentaire et pouvaient surtout conduire à la localisation des brevets et des revenus correspondants dans les pays offrant ces régimes (Hall, 2019). Cette différence s’explique par le fait que les IP boxes récompensent principalement les résultats des activités de R&D et non les dépenses engagées pour les produire. L’OCDE recommande dès lors de limiter leur bénéfice aux revenus provenant d’actifs incorporels commerciaux susceptibles de générer des retombées positives grâce à une activité réelle de R&D (Müller et al., 2022).
 
@@ -1297,7 +1234,6 @@ L’ampleur de l’effet dépend notamment de la conception du dispositif. L’O
 [^1]: 1 En plus de l’article précédemment citée, les analyses s’appuient également sur la revue de littérture figurant dans l’article suivant : “Les incitations fiscales à la recherche et développement et à l’innovation : état des lieux, effets et alternatives », Simon Bunel, Michaël Sicsic, Laboratoire interdisciplinaire dévaluation des politiques publiques (LIEPP), avril 2024.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 En outre, l’effet apparaît plus important pour les PME et les entreprises jeunes. Selon l’OCDE (2020), le multiplicateur atteint 1,4 pour les entreprises employant entre 10 et 49 salariés, contre 1 pour celles comptant de 50 à 249 salariés et 0,4 pour celles de plus de 250 salariés. Les entreprises qui réalisent initialement peu de R&D bénéficient également davantage des incitations fiscales. Cette sensibilité accrue des petites et jeunes entreprises s’explique notamment par des contraintes de financement plus fortes. Les travaux de Appelt et al. (2025), Dechezleprêtre et al. (2023) et Rao (2016) confirment la sensibilité particulière des jeunes PME aux dispositifs fiscaux. Agrawal et al. (2020) montrent en outre que les crédits remboursables peuvent avoir un effet particulièrement important pour les PME qui ne disposent pas d’une dette d’impôt suffisante pour imputer leur avantage fiscal.
 
@@ -1310,7 +1246,6 @@ Le second enseignement est l’effet renforcé de tels dispositifs sur les PME e
 [^1]: 1 Commission d'enquête sur l'utilisation des aides publiques aux grandes entreprises et à leurs sous-traitants, Sénat, rapport n° 808 (2024-2025) du 1er juillet 2025. 2 Projet de loi de finances pour 2025, annexe générale, « Rapport sur les politiques nationales de recherche et de formations supérieures ». La concentration des montants du CIR s’explique par le volume de dépenses de R&D engagé par certaines entreprises. Ainsi, 28 groupes déclarent le tiers des dépenses de R&D et bénéficient de 27 % de créances de CIR, quand les petites et moyennes entreprises (PME), représentent 80 % des bénéficiaires mais seulement 27 % des montants de CIR.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 Cette même commission observe que ce sont ces grandes entreprises qui exploitent le mieux, fiscalement, le bénéfice de ce dispositif : « les crédits d’impôt en faveur de l’activité des entreprises ont permis de réduire le taux d’imposition des bénéfices des entreprises en portant le taux d’impôt sur les sociétés net1 supportés effectivement par les entreprises à 80 % pour les grandes entreprises et à 95 % pour les petites et moyennes entreprises ».
 
@@ -1339,7 +1274,6 @@ Le ciblage des entreprises nouvellement créées est encore plus marqué : les s
 [^1]: 1 Le « taux d’IS net » est calculé en divisant l’IS net (effectivement payé par la société) par l’IS brut (calculé sans prendre en compte les crédits et réductions d’impôt).
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 Enfin, le WBSO repose sur une procédure d’autorisation préalable : l’entreprise décrit son projet et reçoit une déclaration attestant son éligibilité. Cette logique permet de sécuriser l’accès au dispositif pour les petites entreprises avant qu’elles n’engagent leurs dépenses.
 
@@ -1364,7 +1298,6 @@ La commission d’enquête du Sénat sur l’aide publique aux entreprises a ré
 Sur le plan statistique, le nombre de personnes s’inscrivant à France Travail après un licenciement économique est en effet en augmentation constante depuis 2022.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 Inscriptions à France travail pour motif de licenciement économique
 
@@ -1379,7 +1312,6 @@ Source : Commission d’enquête d’après les données de la DGEFP.
 Dans un souci de protection de l’emploi et de bon usage des aides publiques, la commission d’enquête s’est penchée sur la question de la conditionnalité des aides publiques, aboutissant toutefois à la conclusion que celle-ci trouve encore « une place marginale, ou peu opérante, dans le droit français ».
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 b) Des pratiques qui divergent grandement selon les États
 
@@ -1408,7 +1340,6 @@ La pratique est plus généralisée en Italie, où le service économique de Rom
 [^1]: 1 Par exception, les aides énergétiques mises en place à la suite du déclenchement de la guerre en Ukraine se sont accompagnées d’une conditionnalité sociale, sous la forme d’un engagement au maintien de l’emploi. Cette exigence s’appliquait aux entreprises ayant perçu un montant cumulé d’aides supérieur à 2 millions d’euros. Ces entreprises devaient alors s’engager à préserver 90 % de leur effectif total moyen entre février 2022 et janvier 2023 jusqu’au 30 avril 2025. À défaut, et sauf circonstances particulières, l’entreprise devait rembourser tout ou partie des aides perçues – le remboursement étant proportionnel à un taux de non-conformité à l’obligation de maintien de l’emploi. 2 A titre d’exemple, plusieurs dépenses fiscales environnementales vont nécessiter l’investissement dans un actif issu d’une liste prédéfinie par les autorités.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 Le rapporteur spécial note avec intérêt ce dernier exemple, qui s’inscrit parfaitement dans la problématique française de défense de l’emploi.
 
@@ -1427,7 +1358,6 @@ Ainsi, par construction, les entreprises qui localisent une part plus importante
 Recommandation : étudier la prise en compte de la défense de l’emploi dans l’octroi d’aides fiscales en faveur des entreprises, et l’opportunité d’introduire un plafond sur le modèle du PAYE cap britannique, ou de clauses de remboursement, sur le modèle du crédit d’impôt pour les investissements dans le Mezzogiorno (Gouvernement).
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 ## III. LA DÉFINITION DES DÉPENSES FISCALES DOIT COMPOSER
 
@@ -1448,7 +1378,6 @@ Le mécanisme repose sur un impôt complémentaire (« top-up tax ») lorsque le
 [^1]: 1 Les règles s’appliquent aux groupes dont le chiffre d’affaires cumulé s’élève à plus de 750 millions d’euros par an. Elles s’appliquent à tous les grands groupes, nationaux ou internationaux, qui disposent d’une société mère ou d’une filiale située dans un État membre de l’UE. 2 Directive (UE) 2022/2523 du 14 décembre 2022. 3 Article 33 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024. Cette transposition est analysée dans le détail à l’article 4 du rapport suivant : Les conditions générales de l'équilibre financier (article liminaire et première partie de la loi de finances) (Projet de loi de finances pour 2024), Rapport général (2023-2024) du 23 novembre 2023, Tome II, Fascicule 1 - par M. Jean-François Husson, rapporteur général. 4 Projet de loi autorisant l’approbation de l’accord multilatéral entre autorités compétentes portant sur l’échange des informations GloBE, rapport n° 780 (2025-2026) du 24 juin 2026 par M. Emmanuel Capus.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Le « bénéfice GloBE » correspond au bénéfice comptable ajusté, notamment pour tenir compte de la charge fiscale, des dividendes exclus et des crédits d’impôts.
 
@@ -1469,7 +1398,6 @@ L’impact des dépenses fiscales sur le TEI dépend de leur prise en compte com
 [^1]: 1 “R&D tax incentives under pillar two: empirical evidence and best practices” - Jost H. Heckemeyer, Katharina Nicolay, Christoph Spengel, Daniela Steinbrenner & Sophia Wickel, tax expenditures lab flagship report, 2025. 2 Respectivement les « Qualified Refundable Tax Credits » (QRTCs) et les « Marketable Transferable Tax Credits » (il s’agit dans ce dernier cas d’un crédit qu'un contribuable peut céder à un tiers indépendant sur un marché pour une valeur au moins égale à 80 % de sa valeur actualisée).
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Ainsi, pour des raisons techniques1, les mécanismes d’amortissement accéléré sont relativement préservés par les règles GloBE quand ils portent sur des actifs corporels, moins pour les actifs incorporels2.
 
@@ -1482,7 +1410,6 @@ Enfin, l’effet est négatif, mais plus nuancé pour les dispositifs fondés su
 [^1]: 1 Les dispositifs d’amortissement accéléré des actifs corporels réduisent l’impôt acquitté au cours des premières années, mais créent généralement une différence temporaire entre résultat fiscal et résultat comptable. Cette différence est prise en compte dans le Pilier 2 au moyen des impôts différés, souvent inclus dans les impôts couverts (Bammens et Bettens, 2023 ; OCDE, 2022). 2 Les règles de récupération rendent les dispositifs d’amortissement accéléré des actifs incorporels à long terme davantage susceptibles de générer un impôt complémentaire (OCDE, 2022).
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 ## 2. Les États doivent revoir leurs dépenses fiscales, au bénéfice notamment des dispositifs d’amortissement accéléré ou de crédits d’impôts remboursables
 
@@ -1507,7 +1434,6 @@ L’application de ces principes aux dépenses fiscales en faveur de la R&D cond
 [^1]: 1 « Tax incentives principles », Platform for Collaboration on Tax, 2025.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 Un agrément préalable peut, malgré son coût administratif, améliorer la prévisibilité en précisant à l’avance les projets et dépenses éligibles.
 
@@ -1528,7 +1454,6 @@ Le WBSO néerlandais est présenté comme le dispositif présentant le plus de c
 [^1]: 1 Prévu par le le II de l’article 199 ter B du code général des impôts.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 Le rapporteur spécial prend acte que les caractéristiques du crédit d’impôt recherche le rendent plutôt adapté à l’instauration du pilier 2. Si le WBSO néerlandais présente assurément des caractéristiques intéressantes en termes de rapidité de décaissement, qui pourraient inspirer la France, il note néanmoins la différence de volume des deux dispositifs (1,8 milliard d’euros pour le WBSO contre 8,0 milliards d’euros pour le CIR) qui rend plus ardu des décaissements rapides, a fortiori dans un contexte budgétaire contraint. Au demeurant, l’existence de décaissements accélérés pour les PME et les JEI montre que le législateur français a déjà anticipé ces problématiques.
 
@@ -1539,7 +1464,6 @@ ENTRE DÉPENSES FISCALES ET AIDES DIRECTES POUR SOUTENIR LA RECHERCHE
 La publication statistique de l’OCDE du 25 juin 2026, intitulée « Le soutien public à la R-D des entreprises se rapproche de niveaux records dans les pays de l’OCDE, porté par l’essor des incitations fiscales », montre que les incitations fiscales représentent désormais 60 % du soutien public à la R&D des entreprises dans les pays de l’OCDE, contre 28 % en 2004. Ces incitations représentent en moyenne 0,155 % du PIB (0,1018 % du PIB pour le financement public direct).
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Financement public direct et incitations fiscales pour les dépenses de R&D
 
@@ -1554,7 +1478,6 @@ La France se distingue par l’importance générale de son soutien. Selon le gr
 Pourtant, malgré ce niveau élevé de soutien public, Bunel et Sicsic notent que la France demeure en retrait par rapport à plusieurs pays de l'OCDE en matière de dépenses privées de R&D. Pour mémoire, l'OCDE évalue l'effort des pays à travers l'indicateur de la DIRDE (Dépenses Intérieures de Recherche et Développement des Entreprises ou BERD en anglais). D’après les dernières données publiées, relatives à l’année 2024, les DIRDE de la France se situent à 1,4 % du PIB, bien en deçà de la moyenne de l’OCDE (2,0 %) et de pairs comme le Royaume-Uni (1,9 %), l’Allemagne (2,1 %) ou les Etats-Unis (2,7 %). Ces statistiques amènent à interroger la stratégie française de soutien à l’innovation.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 ## 1. L’importance des dépenses fiscales dans le soutien à la R&D n’est pas sans conséquences pour la France
 
@@ -1569,7 +1492,6 @@ Deuxièmement, la montée en puissance des dépenses fiscales peut générer des
 Troisièmement, lors de son audition par le rapporteur spécial, Simon Bunel a mis en avant que la place centrale accordée au CIR en France a pu favoriser une spécialisation de l’économie française dans les activités de recherche, au détriment de la production, sans garantir pour autant une valorisation suffisante de la propriété intellectuelle. Le CIR crée en effet un soutien différencié selon l’affectation des ingénieurs : ceux employés dans la R&D bénéficient d’un avantage fiscal important, contrairement à ceux travaillant dans la production, ce qui peut influencer la localisation et l’allocation des ressources des entreprises sur le continent européen.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 Le rapporteur spécial appelle donc le Gouvernement à réinterroger l’articulation entre le soutien à l’effort de recherche et l’effort de production. Le recours croissant à ces aides ne saurait se traduire par une socialisation des coûts et une privatisation des bénéfices sans garanties suffisantes quant aux retombées collectives. Dans cette perspective, les subventions budgétaires directes pourraient présenter des avantages par rapport aux dispositifs fiscaux, en permettant aux pouvoirs publics de cibler des priorités scientifiques et industrielles, de fixer des objectifs précis et d’associer les financements à des contreparties vérifiables. Le rapporteur spécial estime ainsi nécessaire de réévaluer la place respective de ces différents instruments, non au regard de leur seule attractivité pour les entreprises, mais de leur capacité à orienter l’effort privé vers des objectifs d’intérêt général.
 
@@ -1580,7 +1502,6 @@ Le soutien public à la R&D s’est progressivement déplacé des aides directes
 [^1]: 1 Source : revue de littérature de l’article : “Les incitations fiscales à la recherche et développement et à l’innovation : état des lieux, effets et alternatives », Simon Bunel, Michaël Sicsic, Laboratoire interdisciplinaire dévaluation des politiques publiques (LIEPP), avril 2024.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 Aides directes et incitations fiscales dans 19 pays européens
 
@@ -1593,7 +1514,6 @@ L’efficacité comparée des deux instruments ne fait toutefois pas l’objet d
 Les effets semblent cependant différer selon la taille des entreprises et la nature des projets. Pless (2019) montre que les aides directes et les crédits d’impôt sont complémentaires pour les petites entreprises, mais plutôt substituables pour les grandes entreprises. David et al. (2000) soulignent par ailleurs que les effets des crédits d’impôt peuvent se manifester plus rapidement que ceux des aides directes.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 La complémentarité apparaît également selon le degré de proximité des projets avec le marché. Selon l’OCDE (2020), une baisse du coût de la R&D induite par les incitations fiscales produit un effet plus important sur le développement expérimental que sur la recherche fondamentale (0,7 point contre 0,4), tandis que les aides directes produisent l’effet inverse (0,04 point contre 0,02). Les incitations fiscales paraissent ainsi davantage adaptées aux projets proches de la commercialisation, tandis que les aides directes sont plus appropriées aux recherches plus éloignées du marché. Busom et al. (2014) constatent également que les entreprises sans expérience préalable de R&D recourent davantage aux aides directes, alors que celles ayant déjà une activité de R&D utilisent davantage les crédits d’impôt.
 
@@ -1606,7 +1526,6 @@ Par ailleurs, Bunel et Sicsic rappellent que le financement de la recherche publ
 Cette évolution intervient alors même que l’effort public en faveur de la recherche publique a diminué. Les dépenses intérieures de R&D de l’État sont passées de 0,36 % du PIB en 2000 à 0,27 % en 2019, tandis que les soutiens à la R&D privée ont progressé.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 Le modèle américain figure parmi les sources d’inspiration de dispositifs comme le programme France 2030. D’autres aides directes françaises peuvent être mentionnées comme celles mises en œuvre par Bpifrance, les programmes d’investissements d’avenir, les conventions Cifre et les appels à projets collaboratifs. Leur montée en puissance récente marque un rééquilibrage après plusieurs années de prédominance des aides fiscales.
 
@@ -1625,7 +1544,6 @@ La mise en œuvre de cette stratégie a été confiée à l’agence UK Research
 [^1]: 1 Source : “UK Research and Development Roadmap”, Policy paper, juillet 2021, site GOV.UK. 2 Selon une note publiée en septembre 2023 par la Chambre des Communes, un changement de méthode de calcul des dépenses consacrées à la R&D mis en œuvre en 2022 par l’Office for National Statistics (ONS) a conduit à une augmentation substantielle de ces dépenses : pour l’année 2016, l’estimation des dépenses en R&D est passée de 38,5 milliards de livres sterling avec l’ancienne méthode à 59,7 milliards de livres sterling avec la nouvelle méthode, ce qui équivalait à 2,9 % à 3 % du PIB, ce qui correspondait à l’objectif fixé pour 2027 (source : House of Commons library, “Research and development spending”, Research briefing, 11 septembre 2023).
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 Dans le cadre du budget de 2021 et de la stratégie de recherche, le gouvernement britannique a décidé d’allouer un montant de 22 milliards de livres sterling à la R&D à l’échéance de 2026-20272. L’un des axes de cette priorité passe par un effort particulier destiné aux universités et organismes de recherche britanniques. Cette priorité s’est également illustrée par la création d’une agence de financement de la recherche visant à fournir un soutien à long terme à des « recherches à haut risque et à haute valeur » (high-risk, high-reward), pour lesquelles les applications immédiates ne sont pas toujours évidentes (for which immediate applications are not always apparent)3. Cette agence, dénommée Advanced Research & Invention Agency (ARIA), a été créée par une loi entrée en vigueur en 2022 et en activité en janvier 20234. Ses moyens, destinés à la recherche de pointe, visaient 800 millions de livres sterling jusqu’à 2025-2026, et 50 millions de livres sterling en 2021-20225. L’objectif de « stimuler la R&D dans le secteur privé et de renforcer l’activité d’innovation des entreprises » a été confirmé en 20236.
 
@@ -1636,7 +1554,6 @@ La mise en place d’un allègement fiscal en faveur de la recherche et du déve
 [^1]: 1 Source : site de l’UKRI. 2 British Treasury, “Autumn budget and spending review 2021 – A stronger economy for the british people”, 27 octobre 2021. 3 Source : House of Commons library, “Research and development funding policy, 2019-2024”, Research briefing, 3 février 2026. 4 Advanced Research and Invention Agency Act 2022 (source : site legislation.gov.uk). 5 Source : “Build Back Better: our plan for growth”, Policy paper, site gov.uk, mars 2021. Document retiré en juin 2025 au profit de la « Stratégie industrielle moderne du Royaume-Uni ». 6 [Withdrawn] UK Science and Technology Framework – GOV.UK. 7 Ibid. 8 Chambre des Lords, Enquête sur la réforme fiscale de R&D de 2022-2023 (Finance Bill 2022– 23 Research and Development (R&D) tax relief reforms), Select Committee on Economic Affairs, Finance Bill Sub-Committee, Research and development tax relief and expenditure credit, 3rd Report of Session 2022-23, 31 janvier 2023 site du Parlement britannique.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 Enfin, à l’occasion d’une question parlementaire au Gouvernement sur la situation des universités, en novembre 2025, la secrétaire d’État à la Science, à l’Innovation et à la Technologie a insisté sur le rôle décisif des universités en matière de recherche et d’innovation, faisant valoir qu’« en moyenne, chaque livre sterling d’investissement public en recherche et développement génère huit livres sterling de bénéfices économiques pour le Royaume-Uni sur le long terme. C’est pourquoi ce gouvernement investit 86 milliards de livres sterling pendant la période de révision des dépenses – le plus important investissement jamais réalisé en R&D par un gouvernement »2.
 
@@ -1655,7 +1572,6 @@ Le service économique de la Haye indique que, dans un rapport de 2023 sur la ge
 [^1]: 1 Source : House of Commons library, Research briefing, « Spending Review 2025: A summary », 12 juin 2025. 2 “Universities: Research and Development”, Parlement britannique, Hansard, 12 novembre 2025.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 Toutefois, parmi les dépenses fiscales destinées aux entreprises, certains régimes ont reçu une évaluation positive, notamment le WBSO, le crédit d’impôt pour la R&D.
 
@@ -1674,14 +1590,12 @@ Elles représentent un montant très supérieur aux subventions budgétaires dir
 [^1]: 1 Notamment la suppression de l’avantage fiscal pour les entrepreneurs débutants (startersaftrek) pendant les cinq premières années d’activité, et la réduction structurelle de 100 millions d’euros du dispositif de déductibilité fiscale pour les investissements de petite échelle (KIA), à compter du 1er janvier 2027. 2 Observatoire sur la croissance.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 Le rapport met toutefois en évidence un système de soutien très fragmenté : 66 des 350 agences nationales interviennent directement ou indirectement auprès des entreprises, sans cadre stratégique commun ni définition partagée du soutien public aux entreprises. Cette organisation entraîne des risques de chevauchement et une complexité administrative susceptible de pénaliser les PME, moins bien armées que les grandes entreprises pour accéder aux dispositifs.
 
 Le rapporteur spécial prend note de ce constat de foisonnement et de complexité, justifié par une fiscalité comprenant 116 dépenses fiscales. Ceci donne une mesure de l’effort qui attend la France avec ses 465 dispositifs fiscaux.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 ## IV. L’INFORMATION PUBLIÉE SUR LES DÉPENSES FISCALES PEUT
 
@@ -1706,7 +1620,6 @@ La France dispose donc d’un socle d’information solide et transparent, perme
 Si dans le projet de loi de finances pour 2025, 387 des 474 dépenses fiscales recensées faisaient l’objet d’un chiffrage, pour 125 d’entre elles, l’évaluation se limitait cependant à un simple ordre de grandeur. Ceci limite fortement les possibilités de suivi et de contrôle de l’évolution du coût de l’ensemble des dépenses fiscales.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Agustin Redonda juge en outre que la France pourrait mieux documenter les changements de méthode et de norme fiscale de référence, afin de pouvoir distinguer les évolutions réelles du coût des dispositifs des évolutions résultant d’un changement de périmètre ou de méthodologie.
 
@@ -1725,7 +1638,6 @@ Dans le cadre de l’examen du projet de loi de finances pour 2026, le rapporteu
 La définition des dépenses fiscales relève en partie des choix méthodologiques propres à chaque pays. L’enjeu essentiel réside dès lors dans la transparence du système fiscal de référence, les autorités devant expliciter les principes retenus pour le définir et signaler clairement toute modification susceptible d’affecter l’identification ou le chiffrage des dépenses fiscales. En outre, la continuité et la comparabilité des séries chronologiques doivent également être préservées, afin que les évolutions observées reflètent les changements réels plutôt que des modifications de méthode.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 Dans ses réponses écrites au rapporteur spécial, Agustin Redonda fait état de plusieurs désaccords majeurs avec la norme fiscale de référence française.
 
@@ -1744,7 +1656,6 @@ Recommandation : revenir sur le choix méthodologique de ne comptabiliser les d�
 [^1]: 1 Rétropoler : recalculer des données historiques en remontant le temps pour les adapter à de nouvelles normes, méthodes ou classifications.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 ## B. SI LA FRANCE N’A PAS À ROUGIR DE SON SUIVI DES DÉPENSES
 
@@ -1767,7 +1678,6 @@ b) L’insuffisance des évaluations demeure malgré tout une constante
 Comme pour la France, le principal retard au niveau mondial concerne l’évaluation. La plupart des États, y compris ceux considérés comme les plus avancés, évaluent encore peu ou pas leurs dépenses fiscales, ou seulement de manière ponctuelle.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 À titre d’exemple, le service économique de Berlin note que « le rapport sur les subventions du gouvernement fédéral communique directement certains éléments d’évaluation des dépenses fiscales, mobilisant pour cela des évaluateurs externes (par exemple des instituts économiques). Le caractère non-systématique de ces évaluations constitue néanmoins une critique récurrente de la Cour des comptes (…) ; celle-ci relève que parmi les 108 dépenses fiscales identifiées par le gouvernement, près de la moitié (52), représentant environ 30 % du coût total des dépenses fiscales, n’ont pas été évaluées. »
 
@@ -1790,7 +1700,6 @@ a) Une information qui peut être plus accessible
 Si la France dispose d’un rapport d’information annuel relativement complet, à travers l’annexe Voies et moyens – tome II au projet de loi de finances, la visibilité et l’accessibilité de cette information pourraient être sensiblement améliorées. Pour Agustin Redonda, « la publication d’un document PDF de plus de 250 pages constitue aujourd’hui un format relativement dépassé. »
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 S’appuyant sur sa pratique personnelle, il recommande ainsi à la France de s’inspirer de sites internet, comme ceux développés aux Pays-Bas et au Canada, qui permettent de faciliter l’accès à l’information, tant pour les décideurs publics que pour le grand public.
 
@@ -1805,7 +1714,6 @@ Le Canada met également à disposition un site permettant de consulter le rappo
 Le rapporteur spécial recommande donc au ministère des finances de rendre ces informations accessibles sur son site internet, en s’inspirant de l’exemple hollandais. Une telle fonctionnalité permettrait en outre un suivi budgétaire qui traite plus aisément les questions de normes fiscales de référence précédemment identifiées.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 Recommandation : en s’inspirant de l’exemple néerlandais, rendre accessibles, sur le site budget.gouv.fr, les informations sur les différentes dépenses fiscales, notamment l’évolution du nombre de bénéficiaires et de leur coût, en isolant les chocs externes et les ajustements techniques (Gouvernement).
 
@@ -1826,7 +1734,6 @@ Le cadre irlandais prévoit également une proportionnalité de l’évaluation 
 - au-delà de 50 millions d’euros : analyse coûts-bénéfices ex ante complète, définition de la méthode d’évaluation ex post et, si possible, expérimentation préalable ; évaluation ex post complète et examen intermédiaire après trois ans.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 Illustration du cadre de d’évaluation irlandais en matière de proportionnalité
 
@@ -1843,7 +1750,6 @@ Compte tenu du manque d’évaluation des dépenses fiscales constaté année ap
 Recommandation : en s’inspirant de l’exemple irlandais, définir et mettre en œuvre un cadre effectif d’évaluation publique et indépendante des dépenses fiscales (Gouvernement)
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 ## EXAMEN EN COMMISSION
 
@@ -1862,7 +1768,6 @@ Mes travaux se sont appuyés sur les contributions des services économiques en 
 Certes, les comparaisons internationales doivent être interprétées avec prudence, car j’ai constaté que les pays ne retiennent pas tous la même définition de la dépense fiscale. Comme le dit l’adage, comparaison n’est pas raison. Ces comparaisons apportent néanmoins un éclairage précieux. À titre d’exemple, on observe que, si la France se distingue par le nombre de ses dispositifs, n’étant surpassée en ce domaine que par l’Italie, sa pratique, à l’inverse, ne se détache pas particulièrement de celle de ses pairs si l’on rapporte le coût de ces dépenses au PIB. C’est pourquoi je recommande, près de vingt ans après le rapport de Didier Migaud et Gilles Carrez – j’ai d’ailleurs toujours eu, en dépit de nos désaccords politiques, d’excellentes relations avec ce dernier, qui était député de mon département –, de mener de nouveau une revue exhaustive des dépenses fiscales, pour simplifier notre norme fiscale en se fondant sur des critères rationnels, objectifs, d’efficacité économique, sociale et environnementale.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 Dans le cadre de cette revue, une attention particulière pourra être portée au crédit d’impôt recherche (CIR), première dépense fiscale française depuis 2022 et principale dépense fiscale donnant lieu à des remboursements. En outre, j’ai pu constater que la plupart de nos pairs disposaient d’un mécanisme équivalent, ce qui fournit un point de comparaison intéressant.
 
@@ -1879,7 +1784,6 @@ La littérature économique montre que l’effet d’additionnalité du crédit 
 L’Allemagne et les Pays-Bas proposent également des mécanismes plus favorables aux petites et moyennes entreprises (PME). Le dispositif néerlandais présente un autre avantage : une procédure d’autorisation préalable qui sécurise les entreprises quant à l’éligibilité de leurs dépenses. Il s’agit là d’une piste intéressante pour améliorer la prévisibilité du soutien fiscal et faciliter son utilisation par les entreprises qui disposent de moyens administratifs plus limités.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 Le deuxième enseignement est qu’il faut mieux encadrer les aides et prévoir des contreparties.
 
@@ -1902,7 +1806,6 @@ La France dispose d’un suivi budgétaire relativement complet et reconnu dans 
 L’Irlande propose, à cet égard, un cadre intéressant, qui prévoit de préparer l’évaluation dès la création du dispositif, en définissant des objectifs explicites, des critères de réussite et les données nécessaires à son suivi. C’est exactement ce que nous réclamons tous, dans nos débats, quelles que soient nos opinions politiques, lorsque nous votons sur un nouveau dispositif.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 Nous devons nous inspirer de ces pratiques pour mettre en place un cadre d’évaluation régulier, proportionné au coût des dispositifs et suffisamment indépendant de l’administration qui les pilote.
 
@@ -1923,7 +1826,6 @@ En tout cas, je remercie notre rapporteur spécial de souligner, à l’attentio
 Mme Florence Blatrix Contat. – Merci pour ce travail éclairant. Chaque année nous débattons, lors de l’examen du projet de loi de finances, de l’efficacité des mesures fiscales. Dans un contexte budgétaire, où nous devrons réaliser des efforts pour ramener notre déficit à un niveau soutenable, toutes les pistes doivent être examinées, y compris celles qui concernent les dépenses fiscales. La question du ciblage de ces dernières est essentielle. Notre collègue Vanina Paoli-Gagin intervient d’ailleurs régulièrement sur ce sujet chaque année, pour démontrer que le CIR est plus efficace dans les PME que dans les grands groupes, où il peut donner lieu parfois à des effets d’aubaine. Nous devons donc mener une réflexion pour définir avec précision les dépenses de R&D éligibles au CIR.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 Le travail de comparaison internationale de notre rapporteur spécial nous éclaire sur la démarche que nous devrons suivre pour améliorer l’efficacité de la dépense publique, afin de faire face au mur budgétaire qui se dresse devant nous, car tel est bien notre vœu à tous, quelles que soient nos opinions politiques.
 
@@ -1938,7 +1840,6 @@ Mme Sophie Primas. – Même si comparaison n’est pas raison, ce rapport fourn
 M. Pascal Savoldelli, rapporteur spécial. – Ce rapport constitue une première étape modeste. Il faut savoir faire preuve d’humilité. J’ai fait un choix. Le but était de présenter un rapport susceptible d’exprimer la position de la commission des finances. Il ne s’agissait pas pour moi d’ouvrir la discussion sur le CIR ou sur d’autres dispositifs, sur lesquels nos appréciations peuvent diverger. Nous aurons l’occasion d’en débattre lors de l’examen du projet de loi de finances. En l’occurrence, j’y insiste, j’ai surtout voulu essayer de prendre de la hauteur, ce qui n’est pas toujours simple.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 J’ai voulu lever deux tabous. Tout d’abord, on peut débattre des dépenses fiscales, discuter de leur évaluation. Il suffit, pour cela, d’en avoir la volonté. Ensuite, j’ai voulu ouvrir la réflexion sur la conditionnalité des dispositifs. J’ai voulu ouvrir ces deux champs de réflexion, que l’on ne devrait pas éluder en démocratie.
 

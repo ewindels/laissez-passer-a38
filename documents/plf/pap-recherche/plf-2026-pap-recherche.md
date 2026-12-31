@@ -268,7 +268,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Recherche et enseignement supérieur
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -299,7 +298,6 @@ A partir de la rentrée 2026, l’État réforme au sein des universités la for
 ##### Le ministère de l’enseignement supérieur et de la recherche accentue dans le PLF pour 2026 l’effort public pour favoriser la réussite du plus grand nombre. Ainsi, les dispositifs de propédeutique initiés en 2025 seront consolidés
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 en 2026. Ces dispositifs consistent en une étape de scolarité intermédiaire entre l’enseignement secondaire et l’enseignement supérieur en vue de permettre à leurs bénéficiaires de conforter leur socle de connaissances et d’aborder leur parcours universitaire dans des conditions optimisées.
 
@@ -322,7 +320,6 @@ S’agissant des crédits de la recherche spatiale (programme 193), qui permette
 ##### Au-delà des trois programmes du MESR et de la recherche spatiale, l’effort national en faveur de la recherche et de l’enseignement supérieur intègre près de 2,6 Md€ de crédits en 2026 qui se répartissent entre quatre programmes
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 du budget général. Ainsi, les crédits de l’enseignement supérieur et de la recherche agricoles (programme 142) atteignent un montant total de 428 M€ en 2026. Ceux des domaines de l’énergie, du développement et de la mobilité durables (programme 190) atteignent un montant total de 1,5 Md€ en 2026. Ces moyens permettront notamment de soutenir l’innovation dans le secteur du nucléaire, dont les start-ups lauréates de l’appel à projets « Réacteurs nucléaires innovants » de France 2030. Les crédits proposés en PLF 2026 au titre de la recherche duale civile et militaire (programme 191), qui contribuent au financement du CNES et du CEA pour la part de leurs activités susceptibles d’avoir des retombées dans le domaine militaire, s’élèvent à 150 M€. Enfin, les crédits de la recherche et de l’enseignement supérieur en matière économique et industrielle (programme 192), qui financent notamment les écoles d’ingénieurs relevant du ministère de l’économie, des finances et de l’industrie, s’élèvent à un montant total de 542 M€ en 2026.
 
@@ -337,7 +334,6 @@ Les principales mesures s’articulent autour de la continuité entre enseigneme
 La formation diplômante, s’appuyant sur le savoir-faire des établissements d’enseignement supérieur, bénéficie d’un avantage comparatif sur le marché de la formation. La demande des entreprises pour leurs salariés ou du service public de l’emploi pour les demandeurs d’emploi est plus orientée vers des formations courtes, pas toujours sanctionnées par la délivrance d’un diplôme. Depuis la crise sanitaire et le développement de ressources numériques, la formation touche un public plus large. Les indicateurs relatifs aux diplômés de l’enseignement supérieur, à l’insertion professionnelle et à l’admission dans l’enseignement supérieur sont désormais présentés au niveau de l’objectif 1 de la mission interministérielle recherche et enseignement supérieur (Mires).
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ##### Indicateur 1.1 : Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale
 
@@ -382,7 +378,6 @@ Afin de favoriser l’obtention d’un diplôme de l’enseignement supérieur e
 - le décret du 8 février 2024 relatif aux modalités d’admission dans une section de techniciens supérieurs ou dans une section de techniciens supérieurs agricoles et portant modification du code de l’éducation et du code rural et de la pêche maritime généralise l’expérimentation conduite de 2017 à 2023 et prévoit que l’admission des bacheliers professionnels dans une section de techniciens supérieurs fait l’objet d’un examen prioritaire. Les candidatures des bacheliers professionnels ayant reçu un avis positif du chef d’établissement pour la poursuite d’études en section de techniciens supérieurs doivent être classées par les commissions d’admission en section de techniciens supérieurs.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 Les cibles 2026, 2027 et 2028 tiennent compte de ces éléments et de la hausse du nombre de bacheliers et du taux élevé de poursuite d’études dans l’enseignement supérieur.
 
@@ -430,7 +425,6 @@ Après la crise sanitaire liée à la Covid-19 marquée par une situation d’in
 ##### Le cadre national des nomenclatures des formations donne une lisibilité renforcée aux diplômes universitaires de licence, licence professionnelle et master, et la professionnalisation des formations fait l’objet d’une attention
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 particulière. Au total, l’objectif est de favoriser une meilleure adéquation entre l’offre de travail pour les jeunes diplômés de ces formations et les compétences pour lesquelles ils ont été formés. Les mesures de valorisation du doctorat engagées depuis 2016 commencent à porter leurs fruits avec une hausse significative du taux d’insertion en 2023 toutefois une stabilité est visée entre 2026 et 2028 compte tenu du contexte mondial global.
 
@@ -471,7 +465,6 @@ La légère diminution constatée en 2024 aux niveau licence et doctorat s’exp
 Les cibles indiquées pour 2026, 2027 et 2028 visent une augmentation des mobilités conformément à l’ambition d’atteindre 500 000 étudiants étrangers en France en 2027 affichée par le plan « Bienvenue en France », tout en tenant compte du caractère incertain de la conjoncture internationale : si certains facteurs de ralentissement de la tendance haussière de la mobilité persistent (en particulier les crises géopolitiques, notamment en Afrique), les tensions qui traversent actuellement le système américain pourraient bénéficier aux autres grands pays d’accueil des étudiants en mobilité internationale.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Indicateur 1.4 : Accès à l'enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale
 
@@ -508,7 +501,6 @@ Le ministère a mis en place plusieurs mesures en faveur de l’égalité des ch
 Depuis la loi du 24 décembre 2020, concernant l’accès à l’enseignement supérieur, les lycéens de terminale candidats sur Parcoursup sont identifiés lorsqu’ils ont participé à une Cordée. Ils étaient près de 36 000 en 2024, soit une progression de 10 % par rapport à la session 2023. 35,4 % d’entre eux étaient boursiers. Les formations présentes sur Parcoursup peuvent retenir cette participation parmi les critères d’analyse et de classement des dossiers. En 2024, près de 40 % des formations sous statut étudiant ont pris en compte la participation à une Cordée de la réussite dans leur analyse des candidatures sur Parcoursup, soit presque 3 points de plus qu’en 2023.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 Parmi les lycéens qui ont participé à une Cordée et qui ont souhaité en 2023 que cette caractéristique figure dans leur dossier, 95,6 % ont reçu une proposition et 84,2 % d’entre eux l’ont acceptée. Les candidats dont le parcours dans les Cordées a été mentionné, avec leur accord, disposent d’un taux de proposition d’admission supérieur au reste de la population lycéenne de terminale : 92,8 %, soit +2,8 points d’écart.
 
@@ -555,7 +547,6 @@ La part des néo-bacheliers qui reçoivent une proposition à la clôture de Par
 - mise en place d’un pilotage des données d’appel, en optimisant notamment les possibilités de surbooking, permettant ainsi d’anticiper les désistements connus sur certaines formations. Il s’agit donc, pour l’avenir, de maintenir le meilleur taux possible en agissant sur le dispositif de pilotage, dans un contexte néanmoins marqué par la progression importante de la démographie des lycéens de terminales inscrits sur Parcoursup, en particulier les bacheliers professionnels et l’amélioration des taux de réussite au baccalauréat, ainsi que la progression forte du nombre d’étudiants qui souhaitent se réorienter, générant une pression supplémentaire importante sur les capacités d’accueil des formations de l’enseignement supérieur. Ces capacités connaissent des restructurations voire des mesures de régulation dans le champ de l’apprentissage.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 2 : Accroître la production scientifique des opérateurs de recherche et leur dynamisme autour des priorités nationales de recherche
 
@@ -585,7 +576,6 @@ Précisions méthodologiques
 Les données sont désormais calculées sur des années individuelles (avec les publications du « Emerging Sources Citation Index » ou ESCI), ce qui augmente le nombre de publications mondiales d’environ 9 %, mais fait un peu baisser la part de la France. En revanche, l’impact des publications est un peu plus élevé car les publications supplémentaires sont plus souvent de diffusion nationale ou dans d’autres langues que l’anglais. La catégorie ESCI existe depuis 2010.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 Cet indicateur agrégé porte sur la production scientifique de la France entière et non sur la production des seuls opérateurs de la mission. Cependant, les opérateurs de recherche de la MIRES constituent la quasi-totalité du corpus de publication de la France.
 
@@ -624,7 +614,6 @@ Précisions méthodologiques
 Les indicateurs sont calculés sur chaque année individuelle, publications de l’index ESCI désormais prises en compte.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 « Réalisations provisoires » : valeur issue de la base, celle-ci n’étant complète qu’à 95 %. Seules les citations dans les publications de la même année sont prises en compte.
 
@@ -653,7 +642,6 @@ Par ailleurs, le classement de Shanghai publié le 15 août 2025, qui dans sa co
 [^1]: [1] Voir le rapport de l’OST intitulé « La position scientifique de la France dans le monde et en Europe : analyse de différents corpus de publications et de projets européens », paru en février 2025.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 ##### Indicateur 2.3 : Performance de la production scientifique française mesurée par la part dans le décile des publications les plus citées au monde (Top 10%) des corpus thématiques définis par les clusters du pilier 2 du programme-cadre européen Horizon Europe (part UE 27)
 
@@ -692,7 +680,6 @@ L’Union européenne constitue un espace de référence pour la France, qu’il
 L’analyse par thématiques (« clusters ») d’Horizon Europe révèle un tassement de la visibilité française et de son impact dans la plupart des domaines, à l’exception du cluster « Culture, créativité et société inclusive » où sa position reste stable. Le fort taux de co-publications internationales des chercheurs français (62 % en 2022, selon le rapport d’OST de février 2025[1]) reflète cependant un ancrage collaboratif solide, supérieur à celui de l’Allemagne ou de l’Italie. Ce haut niveau de coopération réduit mécaniquement la part française en compte fractionnaire, mais illustre sa capacité à jouer un rôle d’intégrateur scientifique et de partenaire privilégié. A noter que la France a obtenu 11,4 % des financements européens au titre du programme cadre Horizon Europe, tandis que sa position dans les publications européennes se situe entre 6 et 10 %. Ce décalage met en évidence une distorsion entre financement obtenu et production scientifique.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 [1] « La position scientifique de la France dans le monde et en Europe : analyse de différents corpus de publications et de projets européens », février 2025.
 
@@ -731,7 +718,6 @@ Division du « nombre de publications scientifiques de la France parmi les 10 % 
 Dans l’espace restreint des pays historiquement intensifs en recherche, la France voit son poids relatif reculer. L’Allemagne maintient la dynamique la plus soutenue, notamment dans des secteurs liés à l’innovation industrielle et à la transition énergétique. Le Royaume-Uni, malgré le Brexit, conserve une forte visibilité scientifique, en particulier grâce à son attractivité académique internationale. La France, dans ce trio, tend à se positionner en retrait depuis les années 2010, même si elle demeure un partenaire scientifique incontournable tant pour l’Allemagne que pour le Royaume-Uni. En conséquence, les cibles fixées pour 2025-2027 prennent en considération le contexte international actuel, marqué par la collaboration et la concurrence. Parmi les leviers d’action engagés, nous pouvons souligner que dans le secteur des administrations, les effectifs de R&D, exprimés en ETP (équivalent temps plein), progressent de 1,8 %, après les hausses de 1,5 % en 2022 et de 3,2 % en 2021. Cette hausse masque des évolutions contrastées déjà observées les années précédentes : les effectifs des chercheurs augmentent plus rapidement (+2,1 %) que ceux des personnels de soutien (+1,3 %).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 Par ailleurs, le plan France 2030 et l’impact attendu de l’effort consenti au titre du crédit d’impôt recherche visent à renforcer la dynamique scientifique du pays. Ces mesures ont pour ambition de remédier au tassement de la visibilité et de l’impact scientifiques de la France, ainsi que la diminution de la part de ses publications dans la production mondiale et européenne.
 
@@ -762,7 +748,6 @@ Le programme cadre de recherche et d’innovation (PCRI) est l’instrument fina
 L’indicateur mesure la participation aux projets sélectionnés par le PCRI, qui traduit l’existence de collaborations européennes pour la réalisation de projets de recherche de qualité et l’intérêt des équipes à candidater à ces appels d’offre. Au-delà, la coordination des projets sélectionnés marque une implication des équipes dans la conception et la conduite de ces projets.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Indicateur 3.1 : Présence des opérateurs de la mission dans les projets financés par le PCRI de l'Union européenne
 
@@ -810,7 +795,6 @@ Un « Plan d’action national d’amélioration de la participation française 
 - mettant en place une équipe dédiée d’experts référents par programme du PCRI ;
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 - initiant la création de Comités de Liaison Europe, à l’échelle des régions (échelon pertinent en termes de proximité et d’accompagnement) ;
 
@@ -844,7 +828,6 @@ Précisions méthodologiques
 La dépense intérieure de R&D (DIRD) correspond à la somme des moyens financiers nationaux et étrangers pour des travaux de recherche et développement expérimental (R&D) exécutés sur le territoire national (métropole et outre-mer) quelle que soit l’origine des fonds. On note DIRDE, les dépenses de R&D des entreprises et DIRDA, les dépenses de R&D des administrations, c’est-à-dire des secteurs de l’État, de l’enseignement supérieur et des institutions sans but lucratif. La projection de l’évolution du PIB utilisée pour les années 2025 à 2027 a été établie par la Banque de France (projections macroéconomiques pour la France effectuées dans le cadre de l’Eurosystème – juin 2025).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 Mode de calcul :
 
@@ -890,7 +873,6 @@ Sources des données :
 Base OST, Web of Science, calculs OST-Hcéres
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 Remarques relatives aux calculs des indicateurs du PAP 2026
 
@@ -915,7 +897,6 @@ La production scientifique française constatée par l’Observatoire des scienc
 En parallèle, le travail de fond sur la mise à disposition à la communauté scientifique des données spatiales, avec en particulier les pôles de données au sein de l’Infrastructure de Recherche Data Terra et avec l’ouverture fin 2024 du portail d’information et d’accès aux données spatiales GEODES, contribue à maintenir une position reconnue de la production scientifique française.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -1055,10 +1036,8 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
@@ -1206,10 +1185,8 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
@@ -1255,7 +1232,6 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -1278,7 +1254,6 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 # PROGRAMME 150 : Formations supérieures et recherche universitaire
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1305,7 +1280,6 @@ Le projet de loi de finances 2026 maintient une trajectoire de la loi de program
 Le projet de loi de finances 2026 s’inscrit dans la continuité de la loi de finances 2025 pour permettre d’ajuster le déploiement des actions en vue d’adapter l’offre de formation. Ainsi le financement des actions déjà engagées dans le domaine de la santé sera assuré, de même que les dispositifs en faveur de l’accès aux études que constituent notamment les campus connectés ou la propédeutique, sas intermédiaire permettant une remise à niveau pour une meilleure entrée dans l’enseignement supérieur. Les dispositifs de soins aux étudiants sont également maintenus, tandis que le transfert des crédits immobiliers du programme 231 vers le programme 150 permettra une gestion plus dynamique des projets immobiliers au plan territorial.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 De même, les travaux qui ont été lancés pour développer des outils de pilotage de l’offre de formation seront poursuivis. Dans le prolongement des actions mises en place depuis trois ans, l’accueil de nouveaux profils d’étudiants sera favorisé, dans le cadre du plan Égalité des chances.
 
@@ -1320,7 +1294,6 @@ Le dispositif permettra en effet de mettre en place une logique de contractualis
 La feuille de route stratégique de l’établissement sera construite avec les partenaires principaux de l’université, notamment les régions et les collectivités territoriales, les organismes nationaux de recherche, ou encore les CROUS et les acteurs socio-économiques : le contrat entre l’État et l’établissement pourra être complété de volets spécifiques pour chaque partenaire (notamment pour les ONR).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1363,7 +1336,6 @@ La feuille de route stratégique de l’établissement sera construite avec les 
 ##### INDICATEUR 5.6 : Efficience environnementale
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1388,7 +1360,6 @@ Avec la loi relative à l’orientation et à la réussite des étudiants (ORE) 
 La loi ORE et le cadre national des formations (CNF) permettent ainsi une meilleure information préalable à l’entrée en formation, une meilleure orientation du baccalauréat au diplôme de premier cycle, la réorganisation des parcours pour favoriser la progressivité des apprentissages, la rénovation de la pédagogie et la préparation à l’insertion professionnelle, avec notamment le contrat pédagogique pour la réussite étudiante. La spécialisation du parcours de l’étudiant en licence et la mise en place de socles de compétences pluridisciplinaires communs à plusieurs mentions de licences et/ou licences professionnelles permet à l’étudiant d’élaborer progressivement son projet personnel et professionnel. L’amélioration des conditions d’accès des bacheliers technologiques et professionnels dans les instituts universitaires de technologie et en section de technicien supérieur participe également à la réussite étudiante. La réussite passe également par l’innovation pédagogique : le numérique révolutionne l’art d’enseigner, et le CNF place cette question au centre des préoccupations des universités.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1442,7 +1413,6 @@ La réussite en 1er cycle commence dès le processus d’orientation en lycée. 
 L’autorité académique a toute latitude pour fixer des objectifs en lien avec le vivier disponible sur chaque territoire. Pour l’admission en IUT, le taux de bacheliers technologiques doit être en moyenne de 50 % pour l’ensemble de l’établissement. Par ailleurs, une pédagogie innovante, axée sur la mise en pratique, facilite la réussite des bacheliers technologiques en BUT. Les 1ers effets pourront être mesurés à compter de la session 2024.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 L’indicateur de mesure de la réussite en BTS permet désormais une analyse en cohorte comme pour les mesures de réussite en BUT, licence ou master. La cible ambitieuse traduit la volonté d’une efficience renforcée, notamment avec la mise en place d’aide à la réussite et d’une augmentation très forte du taux de réussite des bacheliers professionnels.
 
@@ -1487,7 +1457,6 @@ Tout examen est susceptible d’être pris en compte, et pas seulement ceux de v
 Cet indicateur est disponible en septembre de l’année N+1 pour l’année universitaire N-1/N : les résultats de l’année 2023-2024 seront disponibles en septembre 2025
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1518,7 +1487,6 @@ Deux indicateurs déclinés sur les deux programmes recherche du MESR (172 et 15
 Pour le programme 150, les deux premiers sous-indicateurs mesurent la « part des publications de référence internationale produites par les opérateurs du programme » d’une part dans l’Union européenne et d’autre part dans le monde.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 Le sous-indicateur « Impact des opérateurs du programme » mesure l’influence de la production scientifique d’un opérateur sur l’élaboration des connaissances nouvelles par la communauté internationale des chercheurs. Depuis trois ans, une érosion de l’impact global de la France est observée.
 
@@ -1564,7 +1532,6 @@ Limites et biais connus :
 - Concernant le quatrième sous-indicateur, la pertinence des mots clefs permettant de définir le corpus devra être contrôlée au cours du temps.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 Commentaires :
 
@@ -1595,7 +1562,6 @@ La production de connaissances par les universités constitue une source d’inn
 Dans le cadre des contrats passés entre les établissements et le ministère, les complémentarités et les partenariats entre les différents établissements (universités, écoles publiques ou privées mais aussi grands organismes de recherche, CHU, etc.) sont examinés dans une logique de site. De plus, la valorisation de la recherche est accompagnée depuis plusieurs années par la mise en place des SATT (sociétés d’accélération du transfert de technologie) dont la mission est de stimuler et d’accélérer le transfert des résultats de la recherche vers leurs applications. Afin d’accélérer davantage la diffusion des résultats de la recherche au profit de la société, France 2030 soutient 29 pôles universitaires d’innovation (PUI) depuis l’été 2023. Ces PUI, qui rassemblent à l’échelle locale les acteurs de la recherche et de l’innovation, participent à la transformation de l’écosystème d’innovation en développant, à l’échelle d’un site universitaire, une organisation à même de rendre plus lisible l’offre de transfert de connaissances et de technologies, de fluidifier les relations et les partenariats public-privé et de renforcer le flux de projets innovants. Une évaluation à mi-parcours des PUI est prévue au premier semestre 2026, mais les premiers éléments disponibles montrent, pour une grande majorité de PUI, des évolutions positives concernant l’organisation locale du soutien à l’innovation.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 Par ailleurs, la loi de programmation de la recherche (LPR) a renforcé les incitations à la coopération entre recherche académique et le monde socio-économique, avec en particulier une augmentation des budgets dédiés aux dispositifs CIFRE (conventions industrielles de formation par la recherche), Carnot, ainsi qu’aux outils opérés par l’ANR soutenant les projets de partenariats (LabCom, Chaires industrielles, projets collaboratifs de recherche avec les entreprises – PRCE).
 
@@ -1636,7 +1602,6 @@ Pour certains organismes, les redevances sur brevets et logiciels ne sont pas af
 Les délais de collecte et de traitement par la SD-SIES font que la valeur de l’année N (résultat définitif) n’est disponible qu’en août N+2 et en analyse au RAP N+2.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1677,7 +1642,6 @@ Cet indicateur se calcule en faisant le rapport entre :
 - l’ensemble des ressources « recherche » des opérateurs du programme (y compris salaires et allocations) calculées à partir d’informations provenant d’une part de l’enquête sur les ressources globales des universités, d’autre part des autres enquêtes sur les dépenses et ressources de R&D.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 Limites et biais connus :
 
@@ -1702,7 +1666,6 @@ L’accueil d’enseignants-chercheurs étrangers est une condition et un indica
 Au niveau doctoral, les partenariats institutionnels doivent être encouragés à travers les diplômes conjoints entre établissements français et étrangers. Quant aux publications écrites en collaboration avec des pays membres de l’UE, elles traduisent notre capacité à construire des synergies scientifiques européennes de qualité. L’engagement des laboratoires français dans la construction de l’espace européen de la recherche est mesuré, d’une part, par la participation aux projets sélectionnés par le programme-cadre européen pour la recherche et le développement, et d’autre part par la coordination de ces projets sélectionnés, qui marque une implication des équipes dans la conception et la conduite du projet.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1741,7 +1704,6 @@ Des mesures en faveur de l’attractivité sont inscrites dans la loi n° 2016-2
 La proportion d’étrangers dans les recrutements d’enseignants-chercheurs a connu une augmentation entre 2021 et 2022, qui pouvait s’expliquer par la sortie de la crise sanitaire liée au COVID-19, mais que les années 2023 et 2024 sont venues confirmer. Les cibles proposées pour la période 2026-2028 tiennent compte de cette trajectoire et sont fixées pour répondre à l’ambition d’attractivité de la recherche universitaire.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 #### INDICATEUR
 
@@ -1793,7 +1755,6 @@ Depuis 2018, le déploiement du plan Bienvenue en France concourt à l’augment
 Les cibles définies pour la période 2026-2028 en tiennent compte, de même que de l’augmentation des inscriptions constatées en 2024. Les cibles 2026, 2027 et 2028 du sous-indicateur 4.2.2 « part des articles co-publiés avec des pays de l’UE » mettent en avant l’intérêt des collaborations scientifiques entre les équipes de recherche françaises et celles des pays membres de l’Union européenne, à travers les co-publications. Il est demandé aux opérateurs de continuer à jouer un rôle central actif dans les réseaux scientifiques européens et de s’investir dans des recherches partenariales qui contribueront directement à préserver le rôle de l’Union européenne comme acteur majeur de la recherche dans le monde. Les recherches collaboratives sont favorisées par le déploiement des programmes bilatéraux ou régionaux, comme les Partenariats Hubert Curien (PHC) et assimilés, ainsi que par le soutien apporté par le ministère de l’Enseignement supérieur et de la Recherche à la participation au programme européen pour la recherche et l’innovation « Horizon Europe ».
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 Le niveau d’ores et déjà élevé des co-publications européennes, l’impact du Brexit et les efforts pour diversifier les collaborations avec des acteurs hors Europe (Canada, États-Unis, Corée, Japon…) conduisent à privilégier l’hypothèse conservatrice d’une trajectoire stable pour les données du sous-indicateur portant sur les co-publications avec des pays membres de l’UE.
 
@@ -1843,7 +1804,6 @@ Dans le cas des institutions académiques pour lesquelles des UMR sont impliqué
 En juillet 2016 était publié un rapport sur la participation française au 7e PCRD et aux premiers appels d’Horizon 2020. Après cette publication, un « Plan d’action national d’amélioration de la participation française aux dispositifs européens de financement de la recherche et de l’innovation » a été déployé de 2018 à 2022.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 Ses effets ne pourront se mesurer qu’à travers la participation française tout au long du programme Horizon Europe. Ce plan d’action nécessite une mobilisation importante et coordonnée de l’ensemble des forces françaises à tous les niveaux pour impulser cette nouvelle dynamique en :
 
@@ -1872,7 +1832,6 @@ En matière d’offre de formation, l’instauration du dispositif LMD a contrib
 Cette politique d’amélioration de l’offre de formation est complétée par une politique d’amélioration de l’accès aux services et ressources documentaires de l’ESR. Prenant acte du volume croissant de documentation électronique et de l’évolution des pratiques, le MESR s’est engagé dans une politique de soutien au développement des ressources numériques : coordination des acquisitions en licence, appui à la numérisation, l’accès ouvert aux publications scientifiques, aux données, codes et logiciels de recherche. Parallèlement, l’amélioration des conditions d’accueil (adaptation des horaires d’ouverture, optimisation des espaces) témoigne du positionnement des bibliothèques universitaires pour la réussite étudiante.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 L’optimisation de la gestion des établissements constitue le corollaire de l’autonomie. Elle implique le développement d’une culture de la programmation stratégique et de l’évaluation ex post, notamment avec le déploiement progressif des COMP depuis 2023, et qui se renforcera. Elle conduit aussi à développer les instruments de connaissance des coûts et le suivi du patrimoine immobilier des établissements, ainsi que de leurs ressources propres.
 
@@ -1914,7 +1873,6 @@ La dernière enquête sur le sujet a été réalisée en 2022 et portait sur la 
 La loi liberté pour choisir son avenir professionnel du 5 septembre 2018 favorise l’accès à la formation professionnelle par le salarié lui-même. Elle donne à ce dernier la possibilité de définir son projet de formation dans le cadre d’un compte personnel de formation (CPF) rénové, défini désormais en unité monétaire. Le CPF continue à être conservé tout au long de la vie professionnelle, et peut s’accompagner d’un conseil en évolution professionnelle pour assurer l’information, le conseil et l’accompagnement des personnes qui envisagent de mobiliser leur compte personnel de formation.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 Ce dispositif, qui facilite l’accès à la formation professionnelle, a suscité un engouement y compris vers l’enseignement supérieur. Toutefois, la baisse des financements publics et la conjoncture économique peuvent impacter le recours à la formation continue.
 
@@ -1962,7 +1920,6 @@ Les cibles 2026 à 2028 sont fixées dans le cadre des nomenclatures de formatio
 Concernant le sous-indicateur « Part des mentions à faibles effectifs en licence », la loi ORE de 2018, promouvant les formations en petits groupes, et la transformation de l’offre de formation, favorisant la professionnalisation au 1er cycle, a redéfini sa trajectoire. En effet, si avant 2018, l’objectif était une diminution générale de la part de ces mentions dans un souci d’efficience, il se conjugue depuis avec la valorisation de certaines mentions à faible effectif, et notamment celles répondant aux enjeux de formation aux métiers en tension et de transformation de leur offre de formation. Les cibles 2026-2028 tiennent compte de ces facteurs mais tablent sur une un niveau proche de la réalisation 2024. Après avoir régulièrement diminué de 2006 à 2013, la « Part des mentions à faibles effectifs en master » a cependant augmenté annuellement de façon quasi automatique depuis 2014 (avec une exception en 2020 et 2022), avec l’accroissement du nombre global de mentions de master. Les cibles 2026-2028 restent ambitieuses.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 La mise en place, depuis la rentrée 2023, d’une plateforme unique de candidature en 1re année de master permet une meilleure attribution des places disponibles. L’introduction d’une phase complémentaire dès la campagne 2024 permet d’accroître encore le taux de remplissage de l’ensemble des formations et une quasi-stagnation de mentions à faible effectif sur la période.
 
@@ -2005,7 +1962,6 @@ INFINOE devrait remonter l’ensemble des données comptables et budgétaires, d
 Le développement des ressources propres constitue un vecteur d’évolution des pratiques et des outils de gestion ainsi que de l’organisation et de la culture des établissements. C’est pourquoi et compte tenu de la dynamique de progression des ressources propres ces six dernières années (+4,5 % de 2018 à 2024), le ministère fixe pour objectif aux établissements une augmentation annuelle de leur taux de ressources propres de 1 point de base pour chacune des trois prochaines années.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 #### INDICATEUR
 
@@ -2047,7 +2003,6 @@ On peut citer à titre d’exemple l’université Bordeaux-Montaigne qui a vu l
 Pour les trois années suivantes (2026 – 2028), les cibles restent fixées à un niveau prudent basé sur une croissance faible des entrées de 1 % par an légèrement supérieure à la progression du nombre d’étudiants de 0,46 % en moyenne annuelle. L’indicateur progresserait ainsi à un rythme lent : 38,4 en 2025, 38,6 en 2026, 38,9 en 2027 et 39,2 en 2028.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 La valeur de l’indicateur de la consultation des ressources numériques s’établit à 86,9 consultations de ressources électroniques par usager en 2024 (85,2 en 2023). Près de 166 millions de consultations ont été recensées en 2024, en progression de 3,3 % par rapport à 2023.
 
@@ -2096,7 +2051,6 @@ Les spécificités géographiques, pédagogiques ou organisationnelles des étab
 Les cibles fixées traduisent la volonté d’inciter les opérateurs à l’optimisation de la fonction immobilière, qui est un des piliers de l’autonomie accrue qui leur a été donnée. Au regard de la mise en place de la politique de site, les schémas directeurs immobiliers et d’aménagement (SDIA) vont articuler la politique immobilière entre les établissements et les sites, dans le cadre du dialogue de gestion avec le MESR, en complément des schémas pluriannuels de stratégie immobilière (SPSI) pilotés par la direction de l’immobilier de l’État (DIE) et la DGESIP. L’optimisation de la gestion immobilière des établissements est également encouragée par un dialogue contractuel renouvelé entre les établissements et le ministère dans le cadre de la politique de site mais aussi pour certains d’entre eux, dans le cadre des contrats d’objectifs, de moyens et de performance.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 Concernant le sous-indicateur relatif au taux d’occupation des locaux, une certaine prudence reste de mise.
 
@@ -2139,7 +2093,6 @@ Limites et biais :
 - Hétérogénéité des bâtiments : la variation des caractéristiques des bâtiments, telles que l’année de construction, la superficie, le taux d’occupation, le type d’énergie utilisé et l’usage prévu, peut avoir un impact sur leur classification énergétique, introduisant ainsi une certaine variabilité dans les résultats.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 - Facteurs externes : tels que les variations climatiques, les changements dans les habitudes d’utilisation des espaces, ou les modifications apportées aux systèmes énergétiques peuvent influencer les résultats de l’indicateur indépendamment des efforts déployés pour améliorer la performance énergétique des bâtiments.
 
@@ -2150,7 +2103,6 @@ La progression des cibles de cet indicateur traduit une stratégie d’améliora
 Ces dispositifs soutiennent des opérations concrètes de rénovation énergétique, qui contribuent à faire évoluer favorablement la répartition du parc vers les classes les plus performantes. La cible de 51 % à l’horizon 2028 prend en compte les dynamiques en cours tout en intégrant la réalité des délais techniques et financiers nécessaires à la réhabilitation du bâti existant. Elle s’appuie également sur l’amélioration continue de la qualité des données renseignées sur le RT ESR, rendue possible par une meilleure appropriation de l’outil et un renseignement plus régulier de la part des opérateurs. L’indicateur permet ainsi de suivre l’impact des politiques mises en œuvre sur la performance énergétique réelle du parc immobilier de l’ESR.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2184,7 +2136,6 @@ Ces dispositifs soutiennent des opérations concrètes de rénovation énergéti
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p062-t128 pages=62 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : CREDITS DE PAIEMENTS
@@ -2214,7 +2165,6 @@ Ces dispositifs soutiennent des opérations concrètes de rénovation énergéti
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 <!-- tableau id=p063-t222 pages=63 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -2285,10 +2235,8 @@ Ces dispositifs soutiennent des opérations concrètes de rénovation énergéti
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 <!-- tableau id=p065-t222 pages=65 -->
 - **Titre** : TAXES AFFECTEES PLAFONNEES
@@ -2299,7 +2247,6 @@ Ces dispositifs soutiennent des opérations concrètes de rénovation énergéti
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -2331,7 +2278,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 ## Justification au premier euro
 
@@ -2371,7 +2317,6 @@ Sur le titre 2, les crédits augmentent de +12,7 M€ par rapport à la LFI 2025
 En matière immobilière, le budget 2026 intègre le transfert des opérations immobilières sur les CPER du programme 231 vers le programme 150 pour +17,7 M€ en AE et +1,8 M€ en CP. Ce transfert permettra une gestion plus souple et optimisée des crédits territorialisés.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 La variation à périmètre courant (+82 M€ en AE et -24 M€ en CP) tient compte de l’évolution tendancielle de la dépense, incluant notamment le financement du Campus hospitalo-universitaire de Saint-Ouen Grand Paris-Nord (CHUSOGPN). Les opérations des CPER qui ont déjà été lancées se poursuivront.
 
@@ -2415,7 +2360,6 @@ Un mouvement au sein du programme 150 : Un mouvement du titre 2 vers le hors tit
 Un virement sortant du programme 150 T2 : Un mouvement est opéré vers le programme 214 :
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 - le transfert d’un emploi au sein des délégations régionales académiques à la recherche et l’innovation (DRARI) vers le programme 214 à hauteur de -1 ETPT et -0,02 M€, dont -0,01 M€ hors CAS Pensions. Outre ces transferts, un mouvement de -21 ETPT et de -1,3 M€ de crédits en AE et CP hors CAS Pensions est opéré en phase de répartition du PLF 2026 au sein du programme 150 du titre 2 vers le hors titre 2 à la suite de la dissolution de la ComUE Bourgogne Franche Comté le 1er janvier 2025.
 
@@ -2454,7 +2398,6 @@ En gestion 2026, est également prévu un transfert en provenance des Services d
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 Après la prise en compte des transferts et des mesures de périmètre (-28 ETPT), le plafond des emplois rémunérés sur titre 2 s’établit à 5 076 ETPT en 2026.
 
@@ -2500,7 +2443,6 @@ Après la prise en compte des transferts et des mesures de périmètre (-28 ETPT
 La rubrique « Autres » regroupe trois structures n’ayant pas la qualité d’opérateur : l’Institut de France, l’Académie de Médecine et le Bureau des Longitudes.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 <!-- tableau id=p071-t142 pages=71 -->
 - **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -2551,7 +2493,6 @@ Le nombre d’apprentis rémunérés par l’administration centrale s’élève
 Le montant des cotisations et contributions sociales prend en compte l’augmentation de 4 points à compter du 1er janvier 2026 de la contribution au CAS Pensions au titre des personnels civils et du financement des allocations temporaires d’invalidité (ATI). Le coût de cette augmentation s’élève à 6,5 M€ sur le périmètre T2 du programme 150.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 Il est prévu un versement d’allocations d’aides au retour à l’emploi (ARE) à hauteur de 0,47 M€ pour environ 28 bénéficiaires.
 
@@ -2597,7 +2538,6 @@ La dissolution de la ComUE de Bourgogne-Franche-Comté et le rattachement de la 
 Les mesures catégorielles programmées en 2026 en faveur des agents rémunérés par le programme se limitent exclusivement aux mesures qui résultent de l’application des dispositions réglementaires qui sont déjà en vigueur avant le début de l’exercice 2026, conformément à l’orientation transversale à l’ensemble du budget de l’État en matière de mesures catégorielles. Dans le détail, les mesures catégorielles maintenues en 2026 comptent pour 0,7 M€ de dépenses nouvelles programmées et elles relèvent toutes de l’application de la loi du 24 décembre 2020 de programmation de la recherche (LPR). Elles consistent en l’amélioration des modalités de classement indiciaire des chercheurs titulaires en début de carrière, à la revalorisation pluriannuelle de la rémunération des doctorants et au financement de promotions statutaires en faveur des personnels non-enseignants des établissements d’enseignement supérieur. L’impact du schéma d’emploi sous-jacent aux crédits inscrits en titre 2 dans le PLF 2026 est valorisé à 0, en cohérence avec une stabilité des effectifs du programme en 2026.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 Le glissement vieillesse technicité (GVT) s’élève à 2,4 M€ en dépenses de personnel hors CAS. Ce concept traduit le dynamisme spontané de la masse salariale qui est lié aux avancements indiciaires automatiques et aux promotions statutaires. L’évolution des dépenses de « Prestations sociales et allocations diverses - catégorie 23 » pour 1,4 M€ correspond au coût occasionné par la prise en charge partielle par l’État des cotisations des agents du programme au contrat collectif de protection sociale complémentaire (PSC) conclu par le ministère qui entre en vigueur le 1er mai 2026.
 
@@ -2628,7 +2568,6 @@ Les montants inscrits dans la ligne « Autres variations des dépenses de person
 Les mesures catégorielles maintenues en 2026 relèvent de l’application de la loi du 24 décembre 2020 de programmation de la recherche (LPR). Elles consistent en l’amélioration des modalités de classement indiciaire des chercheurs titulaires en début de carrière, à la revalorisation pluriannuelle de la rémunération des doctorants et au financement de promotions statutaires en faveur des personnels non-enseignants des établissements d’enseignement supérieur.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 ### Dépenses pluriannuelles
 
@@ -2676,7 +2615,6 @@ L’enveloppe contractualisée par le MESR au titre du volet enseignement supér
 Le taux d’exécution du volet enseignement supérieur de cette génération de CPER, à son échéance au 31 décembre 2020, a atteint 91 % en autorisations d’engagement (soit 931,8 M€ d’AE mises à disposition entre 2015 et 2020 par le MESR sur les programmes 150 et 231 au titre des opérations immobilières inscrites dans les CPER 2015-2020).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 Pour ce qui concerne spécifiquement le programme 150, le montant total des AE mises à disposition entre 2015 et 2020 a été de 834,66 M€. Les CP consommés entre 2015 et 2025 pour couvrir ces AE (hors fonds de concours) représentent un montant total de 812,43 M€ (dont une prévision de consommation de CP pour 2024 de 40,69 M€), soit un taux de couverture en CP des AE ouvertes de 97,4 %. L’enveloppe de 40,69 M€ en CP ouverte en 2025 solde les AE ouvertes sur cette génération de CPER étant donné le coût final des opérations engagées.
 
@@ -2718,7 +2656,6 @@ Par ailleurs, un transfert de 17,7 M€ en AE et 1,77 M€ en CP du programme 23
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 <!-- tableau id=p077-t226 pages=77 -->
 - **Titre** : Contrat de convergence et de transformation 2024-2027
@@ -2748,7 +2685,6 @@ Extension des CCT 2019-2023 à la Polynésie française et à la Nouvelle-Caléd
 La nouvelle génération de CCT pour la période 2024-2027 fait l’objet d’une enveloppe du MESR à hauteur de 33,54 M€ sur le programme 150 en raison du transfert des crédits CPER/CCT prévus pour le logement étudiant en 2026 (1,43 sur le P231 d’après les projets de maquettes budgétaires des CCT) pour financer des opérations immobilières pour les établissements d’enseignement supérieur implantés en Outre-mer sur les 6 territoires ultramarins suivants : Guadeloupe, Martinique, Mayotte, Nouvelle-Calédonie, La Réunion et Polynésie française. Cette enveloppe correspond à la reconduction de l’enveloppe du précédent CCT sauf pour Mayotte dont l’enveloppe augmente de 85 % en raison du besoin en locaux universitaires pour accompagner la pression démographique. Comme pour la précédente génération de CCT, par exception, la gestion des crédits relatifs au
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 CCT de la Guyane ont été transférés sur le programme 162 « Programme d’interventions territoriales de l’État » (PITE). Le taux d’exécution en AE des CCT (hors Guyane) à fin 2024 est de 37,8 % (12,66 M€ d’AE mises à disposition depuis 2024 sur le programme 150 uniquement). Ces AE sont couvertes en CP fin 2025 à hauteur de 2,72 M€ correspond à la prévision 2025. Une enveloppe de 10,5 M€ en AE et de 4,36 M€ en CP est prévue en 2026 à ce titre.
 
@@ -2776,7 +2712,6 @@ CCT de la Guyane ont été transférés sur le programme 162 « Programme d’in
 La prévision de solde des engagements non couverts au 31 décembre 2025 par des crédits de paiement du programme 150 est évaluée à 1 199,47 M€ au 31 décembre 2025 et provient de l’exécution de l’action 14 « Immobilier ». Il résulte du total cumulé des engagements non couverts en crédits de paiement fin 2024 (données RAP) et de la prévision des engagements de l’année 2025 diminué de celle de la consommation de CP pour 2025 ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 ce calcul tient compte des mouvements budgétaires intervenus sur les crédits ouverts au titre de la LFI 2025 (comme la mise en réserve ou les annulations) connus à ce jour. Les engagements non couverts concernent les dispositifs suivants :
 
@@ -2789,7 +2724,6 @@ Contrats de partenariat public-privé et opération Campus (PPP et MOP) : Le mon
 HCPER : Le montant du besoin en CP pour couvrir les engagements relatifs à ces opérations immobilières hors CPER (hors PPP et Campus), qui résulte de l’avancement des opérations, est estimé à 356,30 M€ au 31 décembre 2025, dont 321,26 M€ pour l’opération campus hospitalo-universitaire Saint-Ouen Grand Paris Nord (CHUSO GPN) dont le marché global de performance (MPGP) a été signé en 2024.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2834,7 +2768,6 @@ Les crédits prévus au titre des subventions pour charges de service public de 
 ##### Les moyens nouveaux de masse salariale (34,1 M€) sont notamment consacrés au financement :
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 - de la poursuite de la mise en œuvre, en 2026, des dispositions ressources humaines prévues par la trajectoire définie par la loi de programmation pour la recherche (mesures jeunes chercheurs pour l’amélioration des modalités de classement et pour le financement de l’indemnité différentielle, progression des carrières et le repyramidage des ITFR, création de chaires de professeurs juniors) ;
 
@@ -2875,7 +2808,6 @@ Au titre de l’année universitaire 2024-2025, en France métropolitaine et dan
 DÉPENSES DE FONCTIONNEMENT
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 ###### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -2900,7 +2832,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 Les dépenses d’intervention s’élèvent à 1,7 M€ en autorisations d’engagement et en crédits de paiement. Ces crédits sont dédiés au financement du fonctionnement et de la masse salariale de l’école des hautes études en santé publique (EHESP).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 #### ACTION (3,5 %)
 
@@ -2943,7 +2874,6 @@ Les moyens nouveaux de masse salariale (23,5 M€) sont, notamment, consacrés a
 - de la poursuite de la mise en œuvre, en 2026, des dispositions ressources humaines prévues par la trajectoire définie par la loi de programmation pour la recherche (mesures jeunes chercheurs pour l’amélioration des modalités de classement, et pour le financement de l’indemnité différentielle, progression des carrières et le repyramidage des ITFR, création de chaires de professeurs juniors dans le respect du schéma d’emploi du programme) ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 - de la revalorisation de la rémunération des contrats doctoraux au 1er janvier 2025 en application de l’arrêté modifié du 29 août 2016 fixant le montant de la rémunération du doctorant contractuel ;
 
@@ -2984,7 +2914,6 @@ Instaurée par la loi du 22 juillet 2013 relative à l’enseignement supérieur
 La première qualification d’EESPIG ou son renouvellement sont accordés après évaluation d’une instance nationale (haut conseil de l’évaluation de la recherche et de l’enseignement supérieur, commission des titres d’ingénieurs ou commission d’évaluation des formations et diplômes de gestion) et examen d’un dossier, comprenant un rapport d’audit de non-lucrativité établi par un cabinet d’audit externe, par le comité consultatif pour l’enseignement supérieur privé (CCESP). La qualification est accordée pour une durée maximale de 5 ans, en fonction du calendrier des vagues contractuelles et renouvelée dans les mêmes conditions. Des contrats pluriannuels sont conclus avec chaque EESPIG qui reçoit par ce biais un soutien financier imputé sur le titre 6 de l’action 04 du programme 150 du MESR, exception faite des 4 EESPIG placés sous la tutelle du ministère de l’agriculture et de la souveraineté alimentaire qui s’inscrivent dans les termes de la loi Rocard. Les contrats s’inscrivent dans le cadre des politiques de sites et rendent compte des engagements des établissements sur l’ensemble des priorités nationales en matière d’enseignement supérieur (formation, recherche, politique sociale, internationalisation, vie étudiante, etc.).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 Avec la loi n° 2018-166 du 8 mars 2018 relative à l’orientation et à la réussite des étudiants, les EESPIG bénéficient d’un traitement similaire à celui des établissements publics d’enseignement supérieur. En effet, les EESPIG, comme les établissements publics et les écoles consulaires, bénéficient depuis 2018 de la contribution vie étudiante, acquittée par l’ensemble des étudiants, et destinée à favoriser l’accueil et l’accompagnement social, sanitaire, culturel et sportif des étudiants et à conforter les actions de prévention et d’éducation à la santé réalisées à leur intention. Par ailleurs, l’ensemble de leurs formations accessibles après le baccalauréat est visible dans le cadre de la procédure nationale de préinscription « Parcoursup ».
 
@@ -3003,7 +2932,6 @@ Les associations assurant la formation initiale des enseignants Quatre associati
 Conformément à la législation en vigueur (article L. 914-1 du code de l’éducation), la formation des enseignants de l’enseignement privé est financée par l’État au même niveau et dans les mêmes limites que celle des enseignants de l’enseignement public dans le cadre de conventions passées avec les organismes de formation. Ces conventions ont été signées en 2014, le montant de la subvention étant fixé chaque année par voie d’avenant assorti d’une annexe financière. Dans ce cadre sont pris en compte au titre de la formation initiale les effectifs étudiants inscrits dans les masters destinés aux métiers de l’enseignement. La subvention accordée à l’association
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 FORMIRIS tient compte également de la rémunération des tuteurs et des stagiaires bénéficiant d’un contrat ou d’un agrément provisoire.
 
@@ -3038,7 +2966,6 @@ DÉPENSES DE FONCTIONNEMENT
 Les crédits prévus au titre des subventions pour charges de service public de l’action 05 s’élèvent à 457,3 M€ en autorisations d’engagement et en crédits de paiement dont 2,6 M€ de moyens nouveaux. Ils sont détaillés comme suit :
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 - crédits de masse salariale (356,8 M€) mobilisés pour financer la masse salariale des personnels en charge des bibliothèques et de la documentation des établissements ayant accédé ou non aux responsabilités et compétences élargies.
 
@@ -3069,7 +2996,6 @@ L’objectif est de consolider les réseaux thématiques et de compétence en co
 DÉPENSES D’INTERVENTION
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -3122,7 +3048,6 @@ Les crédits prévus au titre des subventions pour charges de service public de 
 - crédits de masse salariale (54,1 M€) mobilisés pour le financement de la totalité de la masse salariale destinée, au sein des établissements concernés (RCE ou non), aux personnels en charge de la diffusion des savoirs et des musées.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 ##### Les moyens nouveaux de masse salariale (0,40 M€) sont, notamment, consacrés au financement :
 
@@ -3161,7 +3086,6 @@ TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
 DÉPENSES D’INVESTISSEMENT
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 ###### SUBVENTIONS POUR CHARGES D’INVESTISSEMENT
 
@@ -3197,7 +3121,6 @@ La politique immobilière du MESR vise à améliorer l’attractivité des étab
 Les enjeux du MESR dans ce domaine sont que ses opérateurs disposent d’un parc immobilier dans un état satisfaisant, répondant à leurs différentes missions (enseignement, recherche, documentation, vie étudiante), fonctionnel et adapté à l’évolution des usages en vue d’offrir de bonnes conditions de travail et de vie à l’ensemble de la communauté universitaire. Ce patrimoine doit respecter les normes en vigueur (notamment en termes de sécurité et de sûreté) et favoriser l’inclusion (mise en place des agendas programmés d’accessibilité, les Ad’AP).
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 La politique portée par le MESR doit également accompagner la nécessaire évolution de l’immobilier universitaire vers des campus durables qui prennent en compte la transition écologique et énergétique (rénovation énergétique des bâtiments, notamment dans le cadre des obligations du décret éco-énergie tertiaire) et la transition numérique (mise en place de bâtiments intelligents).
 
@@ -3226,7 +3149,6 @@ Les crédits de l’action 14 (hors titre 2 et masse salariale versée aux étab
 Ils permettent aussi le financement des dotations de dévolution des universités ayant bénéficié d’un transfert de propriété du patrimoine de l’État en 2011.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3271,7 +3193,6 @@ Les crédits pour les études et travaux des opérations réalisées sous maîtr
 Le montant total des participations versées par le MESR en subventions pour charges d’investissement pour des opérations du CPER 2021-2027 pour lesquelles la maîtrise d’ouvrage est confiée à un opérateur de l’État, établissement public d’enseignement supérieur est de 168,96 M€ en AE et 63,88 M€ en CP.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 Les participations de l’État au financement des opérations inscrites dans les CPER 2021-2027 pour lesquelles la maîtrise d’ouvrage est confiée à une collectivité territoriale s’élèvent à 13,23 M€ en AE et 5,43 M€ en CP, correspondant à des dotations en fonds propres.
 
@@ -3294,7 +3215,6 @@ Les cinq Écoles françaises à l’étranger sont des instituts de recherche, d
 - la construction de l’institut de recherche en santé IRS 2020 sur l’Île de Nantes, dans le nouveau quartier hospitalier (financement de l’État hors CPER de 7,83 M€ pour un coût total de 47 M€) ;
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 - le regroupement des activités d’enseignement supérieur et recherche situées à Saint-Nazaire, actuellement dispersées sur trois sites, en une implantation unique, le site Heinlex (2,5 M€ financés au titre du Contrat d’avenir en complément des crédits inscrits dans le CPER 2015-2020).
 
@@ -3341,7 +3261,6 @@ Treize marchés de partenariat (PPP) financés sur le programme 150 ont été co
 - campus Lorrain - opération biologie-santé sur le campus Brabois à Nancy, Campus prometteur Paris- Est - réhabilitation énergétique du bâtiment Copernic - université Paris-Est Marne-la-Vallée et Campus Grand Lille - recherche-cité scientifique : trois PPP Campus signés en 2016.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 Toutes les opérations immobilières faisant l’objet de ces contrats de partenariat ont été mises en service. Le MESR participe au financement des redevances dues au titre de ces contrats (part investissement, frais financiers, gros-entretien-renouvellement - GER et éventuellement frais de gestion) à l’exception du PPP du parc zoologique de Paris, porté par le MNHN. Le montant de sa participation financée sur le programme 150 en 2026 pour les douze PPP concernés est estimé à 33,75 M€ en AE et 59,62 M€ en CP.
 
@@ -3366,7 +3285,6 @@ Ces crédits d’un montant de 406,44 M€ en AE et CP imputés en dépenses de 
 La mise en sécurité du parc immobilier des établissements publics d’enseignement supérieur est un enjeu depuis plusieurs années pour le MESR, qui accompagne ceux-ci depuis plusieurs années dans le financement des travaux de mise en conformité réglementaire de leur parc immobilier (sécurité incendie, sanitaire, etc.). Depuis 2019, le MESR s’est engagé dans une politique visant à améliorer la sûreté des campus universitaires et a décidé de contribuer au financement d’actions de sécurisation (pose de clôtures, mise en place de système de contrôle d’accès, vidéosurveillance, installation d’alarmes anti-intrusion, etc.). En 2026, l’enveloppe de 22,6 M€ en AE et CP, versés en subvention pour charges de service public, sera répartie entre les établissements publics d’enseignement supérieur en fonction des besoins les plus prioritaires de mise en sécurité et sûreté identifiés par le MESR et de leur capacité à mobiliser des fonds propres pour financer ce type de travaux.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 ##### DÉVOLUTION DU PATRIMOINE IMMOBILIER : 21,94 M€ en AE et en CP
 
@@ -3416,7 +3334,6 @@ Cette action comprend essentiellement les moyens consacrés :
 DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 Les crédits de fonctionnement courant sur cette action s’élèvent à 10,1 M€ en autorisations d’engagement et en crédits de paiement. Cette enveloppe permet le financement de plusieurs organismes, tels que l’Institut des hautes études de l’éducation et de la formation (IH2EF), Parcoursup, le Conseil national des universités (CNU) et l’organisation de concours, ou encore de certains moyens de documentation et de fonctionnement des services centraux du ministère.
 
@@ -3449,7 +3366,6 @@ Par ailleurs, ces crédits de fonctionnement intègrent une mesure de transfert 
 - Développer la dimension internationale de l’enseignement supérieur : 1,3 M€
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 Ces crédits financent des actions destinées notamment à soutenir la mobilité et les échanges internationaux des étudiants, des enseignants et des chercheurs, et à développer des formations vers l’international. DÉPENSES D’INTERVENTION
 
@@ -3474,7 +3390,6 @@ Ces crédits couvrent la compensation versée par l’État à l’agence centra
 - Financer la lutte contre les violence sexistes et sexuelles (1,8 M€).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 #### ACTION (28,0 %)
 
@@ -3516,7 +3431,6 @@ Le rôle des alliances était d’améliorer la coordination entre les acteurs d
 DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits ouverts au PLF au titre des dépenses de fonctionnement autres que celles de personnel, d’un montant de 0,2 M€, sont destinés à financer notamment le fonctionnement de l’institut universitaire de France, hors indemnisation de ses membres.
 
@@ -3539,7 +3453,6 @@ Les crédits prévus au titre des subventions pour charges de service public de 
 TRANSFERTS AUX AUTRES COLLECTIVITÉS 0,5 M€ de dépenses d’intervention sont destinés au financement de l’École supérieure de physique et de chimie industrielles de la ville de Paris (ESPCI Paris).
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3601,7 +3514,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS 0,5 M€ de dépenses d’intervention sont
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -3637,7 +3549,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS 0,5 M€ de dépenses d’intervention sont
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 Le solde des transferts T2/T3 (27 ETPT) correspond aux opérations relatives à :
 
@@ -3652,7 +3563,6 @@ Pour l’année 2026, les prévisions d’emplois rémunérés par les opérateu
 - d’une enquête effectuée auprès des opérateurs n’ayant pas accédé aux RCE. La prévision 2026 des ETPT hors plafond (39 650 ETPT) est en hausse (+7,6 %) par rapport à la prévision inscrite au PLF 2025 (36 849 ETPT). Cette hausse prévisionnelle se fonde notamment sur l’augmentation du nombre d’emplois contractuels. Elle s’explique également par l’augmentation du nombre d’apprentis.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -3697,7 +3607,6 @@ Les différents établissements regroupés au sein de cette catégorie peuvent d
 - ils dispensent un savoir ou un enseignement spécialisé, professionnalisant ;
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 - ils interviennent dans un domaine scientifique ciblé (INHA, EHESS, IPGP, ENSATT, ENS Louis Lumière, ENSSIB, INALCO, Observatoires de Paris et de la Côte d’Azur, INSHEA) ou sur une aire géographique déterminée (écoles françaises à l’étranger) ;
 
@@ -3746,7 +3655,6 @@ La majorité des contrats de ces établissements s’inscrivent dans le contrat 
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p106-t332 pages=106 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -3776,7 +3684,6 @@ Les COMUE ont la qualité d’opérateurs de l’État depuis le 1er janvier 201
 Les COMUE assurent la coordination des politiques de leurs membres, en particulier leur offre de formation et leur stratégie de recherche et de transfert mais peuvent aussi exercer toute autre compétence transférée par leurs membres et inscrite dans leurs statuts.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 Un contrat de site, qui remplace les contrats d’établissement, est conclu entre l’État et chaque COMUE. Ces contrats comportent, d’une part, un volet commun correspondant au projet partagé par les membres et aux compétences partagées ou transférées et, d’autre part, des volets spécifiques à chacun des établissements qu’elle regroupe.
 
@@ -3812,7 +3719,6 @@ Cette catégorie comprenait en 2025 5 EPSCP dont 4 expérimentaux : Normandie Un
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p108-t162 pages=108 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -3866,7 +3772,6 @@ Ces 33 établissements sont réglementairement classifiés comme suit :
 -1 association (Institut d’optique théorique appliquée - IOTA).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 Les principales missions dévolues aux écoles d’ingénieurs sont les suivantes :
 
@@ -3907,7 +3812,6 @@ Les principales missions dévolues aux écoles d’ingénieurs sont les suivante
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p110-t162 pages=110 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -3939,7 +3843,6 @@ La chancellerie de l’académie de Paris administre en application de l’artic
 Le centre informatique national de l’enseignement supérieur (CINES) qui assure, pour le compte des établissements publics d’enseignement supérieur et des organismes de recherche, une offre de services dans les domaines suivants : calcul numérique intensif en lien notamment avec la société GENCI (grand équipement national de calcul intensif), archivage pérenne de données électroniques pour la préservation du patrimoine scientifique national et hébergement de matériels informatiques à vocation nationale. L’Académie des sciences d’outre-mer (ASOM) qui, dans son champ de compétence et en toute indépendance, examine les questions qui lui sont soumises, pour avis, par le Gouvernement et correspond directement avec les institutions et associations nationales ou étrangères qui s’occupent de problèmes analogues. Placée sous la présidence d’honneur du ministre chargé de l’éducation nationale, l’académie est composée de cent membres titulaires, de vingt-cinq « membres libres », de cinquante membres associés et de cent correspondants. Elle comprend cinq sections qui correspondent à ses principaux domaines d’études. L’EPAURIF (Établissement Public d’Aménagement Universitaire de la Région Île-de-France) est un établissement public à caractère administratif, instauré par décret le 26 août 2010, et placé sous la tutelle du ministère en charge de l’enseignement supérieur. Il contribue à mettre en œuvre le schéma d’implantation immobilière des activités d’enseignement supérieur et de recherche et des équipements de vie étudiante dans la région Île-de-France. Son rôle prédominant est d’accompagner les établissements universitaires dans la concrétisation de leur stratégie immobilière. Cette assistance englobe notamment la maîtrise d’ouvrage, la conduite d’opérations, depuis les études préliminaires jusqu’à l’achèvement des travaux et les déménagements post-opérationnels. En parallèle, l’EPAURIF a également pour mission de réaliser des études pour le compte du ministère, ayant par exemple conduit à la refonte du guide des constructions universitaires en 2019. -5 groupements d’intérêt public (GIP) qui interviennent dans des domaines variés :
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 - Le GIP RENATER, créé en 1993 pour une durée de 6 ans puis prolongé à plusieurs reprises depuis sa création, est composé de 13 membres, dont l’État et France Universités, ainsi que de plusieurs organismes de recherche. Ses missions sont les suivantes :
 
@@ -3964,7 +3867,6 @@ Le centre informatique national de l’enseignement supérieur (CINES) qui assur
 - La Bibliothèque universitaire des langues et civilisations (BULAC) est une bibliothèque universitaire et patrimoniale, ouverte à tous, et spécialisée dans les langues et civilisations des aires culturelles du monde non occidental. La convention constitutive du GIP, approuvée en septembre 2003, a été renouvelée plusieurs fois et notamment pour 3 ans à compter du 4 novembre 2024. Ce GIP est composé de 10 membres, dont l’État et plusieurs EPSCP. Elle rassemble 23 entités documentaires, réparties sur quinze sites à Paris et en proche banlieue, qui composent le noyau initial de la bibliothèque. Elle est partie intégrante du pôle des langues et civilisations du monde qui réunit la majorité des acteurs et des moyens consacrés, en Île-de-France, à l’orientalisme (documentation, enseignement et recherche).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 - L’Agence Erasmus+ France/ Éducation Formation (anciennement « Socrates/Leonardo da Vinci ») a été créée en 2000 pour assurer la gestion coordonnée de la mise en œuvre des actions du programme communautaire intégré pour l’éducation et la formation tout au long de la vie dès le 1er janvier 2007, ainsi que des programmes « Erasmus Mundus » et « Tempus » et des dispositifs « Europass » et « Euroguidance ». Elle a été prorogée pour une durée indéterminée par un arrêté du 1er décembre 2020. Ce GIP, qui regroupe l’État, le centre national des œuvres universitaires et scolaires (CNOUS), France Éducation international, Sorbonne Université, l’université Bordeaux, l’université de Chambéry, la région Centre-Val de Loire, l’association des régions de France et l’association des villes universitaires de France et France Universités, a comme mission première de promouvoir et de mettre en œuvre des programmes et dispositifs communautaires relatifs à l’éducation et à la formation professionnelle initiale et continue sur l’ensemble du territoire national et de rapprocher les dispositifs nationaux d’éducation et de formation susceptibles de bénéficier des programmes communautaires. L’agence est prestataire pour l’Union européenne au titre des programmes d’échange (ERASMUS, Léonardo, etc.) : ces crédits d’interventions transitent par le GIP et constituent une partie importante des recettes.
 
@@ -3994,7 +3896,6 @@ Le centre informatique national de l’enseignement supérieur (CINES) qui assur
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
 <!-- tableau id=p113-t162 pages=113 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -4038,7 +3939,6 @@ Elles définissent leur politique de formation, de recherche et de documentation
 ##### Les établissements expérimentaux :
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 Des établissements expérimentaux sont créés sur le fondement de l’ordonnance n° 2018-1131 du 12 décembre 2018 relative à l’expérimentation de nouvelles formes de rapprochement, de regroupement ou de fusion des établissements d’enseignement supérieur et de recherche.
 
@@ -4105,7 +4005,6 @@ Au nombre de deux, ces établissements sont régis par les articles L. 715-1 à 
 - L’Université de Mayotte.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 <!-- tableau id=p115-t142 pages=115 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4156,7 +4055,6 @@ Au nombre de deux, ces établissements sont régis par les articles L. 715-1 à 
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p116-t162 pages=116 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -4186,7 +4084,6 @@ La hausse prévisionnelle des emplois « hors plafond » se fonde notamment sur 
 # PROGRAMME 231 : Vie étudiante
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -4213,7 +4110,6 @@ La santé des étudiants constitue un enjeu majeur des politiques en faveur de l
 En matière de logement, le plan national annoncé dès le début de l’année 2025, vise un objectif de 45 000 logements étudiants à loyer abordable sur la période 2025-2027, dont 30 000 logements sociaux. Une circulaire du Premier ministre du 28 août 2025 a décliné ces objectifs par territoire afin de donner la priorité à ceux où le déséquilibre entre offre et demande est le plus marqué. L’amélioration et la simplification de l’accès aux droits et à l’information sur le logement sont également des priorités qui se concrétisent avec le lancement à la rentrée 2025 d’une nouvelle plateforme numérique « Mon Logement Étudiant », qui met en visibilité l’ensemble de l’offre de logement social étudiant (CROUS et hors CROUS), avec déjà 160 résidences hors CROUS recensées soit plus de 30 000 logements. Elle propose également des outils pratiques pour construire son budget.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 - Améliorer l’accueil des étudiants en situation de handicap (ESH) ou à besoins particuliers L’objectif du MESR est de garantir à chacun un accompagnement adapté, quel que soit son parcours ou ses besoins.
 
@@ -4238,7 +4134,6 @@ Le PLF 2026 vise à conforter les moyens de fonctionnement du CNOUS et à prése
 L’activité de restauration a connu depuis la rentrée universitaire 2024, comme en 2023, une évolution particulièrement significative. Le nombre de repas sociaux (à 3,30 € ou 1 €) avait augmenté de 24 % entre 2022 et 2024. Ce sont ainsi au total près de 43 millions de repas servis par les structures des CROUS en 2024 soit près de 10 millions de repas supplémentaires servis aux étudiants en 2 ans.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 La compensation de 2,30 € par repas à 1 € (accessible aux étudiants boursiers et aux étudiants en situation de précarité financière) représente un coût total de 57,4 M€, toutes structures confondues, soit une hausse de 4,1 M€ par rapport à 2023 (coût pour 2023 de +19 % par rapport à 2022).
 
@@ -4269,7 +4164,6 @@ Les établissements sont accompagnés dans leurs démarches par les rectorats da
 ##### INDICATEUR 2.2 : Bilan des enquêtes de satisfaction sur le logement et la restauration relevant du réseau des œuvres
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 ##### INDICATEUR 2.3 : Taux de couverture des dépenses d'hébergement et de restauration par des ressources propres
 
@@ -4280,7 +4174,6 @@ Les établissements sont accompagnés dans leurs démarches par les rectorats da
 ##### INDICATEUR 3.2 : Ratio entre le nombre d'étudiants en situation de handicap inscrits à l’université et le nombre d’étudiants inscrits à l’université
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4313,7 +4206,6 @@ Mode de calcul : Le calcul s’effectue sur la France entière, incluant les col
 Les études longues à l’université sont plus le fait d’enfants de cadres : leur part passe de 30,7 % en cursus licence à 42,2 % en cursus doctorat. Inversement, les enfants d’ouvriers représentent 10,3 % des effectifs en cursus licence et 3,6 % en cursus doctorat. Chaque année, le soutien financier du ministère de l’enseignement supérieur et de la recherche, d’un montant de 1,5 M€, permet le défraiement des frais de transport des tuteurs étudiants et des coordonnateurs référents dans les établissements d’enseignement supérieur. Les présidents d’université et directeurs de grandes écoles peuvent également attribuer une rémunération complémentaire à ces référents. Les aides directes permettent également de réduire la proportion d’étudiants dont les chances de réussite sont restreintes par la nécessité de travailler concurremment à leur formation dans des conditions moins favorables.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 123 -->
 
 #### INDICATEUR
 
@@ -4362,7 +4254,6 @@ Précisions méthodologiques
 Source des données : sous-direction des systèmes d’information et des études statistiques. DGESIP/DGRI.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
 Mode de calcul : le calcul s’effectue sur la France métropolitaine et les départements d’outre-mer. Il découle par appariement sur l’identifiant national étudiant (INE) entre les deux systèmes Aglaé (gestion des bourses) et Scolarité. L’année n correspond à l’année universitaire n-1/n.
 
@@ -4393,7 +4284,6 @@ En proposant un repas à tarif social à 3,30 € ou très social à 1 €, la r
 Par ailleurs, une politique volontariste d’agréments est menée dans le cadre de la loi du 13 avril 2023 afin d’élargir le maillage territorial et permettre à davantage d’étudiants d’accéder à une restauration à tarif social.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 125 -->
 
 L’objectif de la contribution de vie étudiante et de campus (CVEC) est d’assurer des moyens financiers supplémentaires aux établissements d’enseignement supérieur pour qu’ils développent les actions déjà menées et, le cas échéant, en créent de nouvelles en matière de vie étudiante et de vie de campus.
 
@@ -4428,7 +4318,6 @@ La projection 2026 est construite en appliquant le taux moyen d’évolution du 
 Dès lors, le nombre de places pour 100 étudiants boursiers projeté en 2026 s’établit à 26,4.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -4458,7 +4347,6 @@ S’agissant de l’hébergement d’autre part, la poursuite de la réhabilitat
 En 2024, la note attribuée sur la qualité des logements universitaires accuse une légère baisse (-0,3 point). Si les logements Crous sont largement appréciés du fait du faible montant des loyers, la proximité avec le lieu d’études reste le premier critère de choix des étudiants qui apprécient également tout particulièrement l’accueil, les horaires d’ouverture, la bienveillance, l’amabilité du personnel et leur professionnalisme, ainsi que les services de maintenance dont la qualité est soulignée avec 69,1 % d’avis positifs. La vie en résidence est considérée comme « tranquille » et « sécurisée » par une grande majorité des logés. Les points à améliorer concernent les équipements à disposition dans les résidences : les laveries (51,6 % des répondants peu ou pas satisfaits), les salles de musique (41,6 % de peu ou pas satisfaits) ou encore les salles de sport (43,4 % de peu ou pas satisfaits) ; l’insonorisation de certaines résidences (plus anciennes) reste aussi un axe de progression pour 59,6 % d’entre eux. Ces sujets de préoccupation font partie des priorités d’intervention des Crous lors des opérations de maintenance et de réhabilitation de résidences pour les prochaines années. Le plan de réhabilitation des logements étudiants, annoncé dans le cadre du Conseil National de la Refondation Jeunesse, contribuera ainsi à améliorer le niveau de satisfaction des étudiants.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 127 -->
 
 #### INDICATEUR
 
@@ -4510,7 +4398,6 @@ Pour mémoire : depuis 2022 (changement de méthode 2021), le taux de couverture
 La cible pour 2025 a été revue par rapport à l’affichage en PAP 2025 au vu des résultats financiers réalisés en 2024, des prévisions 2025 en tenant compte de l’ouverture des nouvelles structures et du développement de l’activité en hébergement et en restauration. Les projections 2025 tiennent compte des facteurs suivants :
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLF – PAP – Budget général / Budget annexe -->
 
 - L’augmentation des dépenses de personnel liées notamment à la hausse de la consommation des emplois sous plafond liée à l’ouverture de nouvelles structures ou à l’augmentation de la fréquentation des restaurants et dans l’accompagnement social des étudiants ; à la prise en compte des mesures RH fonction publiques inscrites en LFI 2025 (revalorisation catégorie C, révision des grilles indiciaires DAPOOUS, mesures indemnitaires ISF PO DAPOOUS, passage CMO 90 % au 1er mars 2025) ou encore à l’augmentation de la part employeur CAS Pensions (78,60 %) au 1er janvier 2025 ;
 
@@ -4537,7 +4424,6 @@ En coopération avec les SSE, les services handicap des établissements évaluen
 L’action du MESR pour l’inclusion des ESH vise à :
 
 <!-- p. 129 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 129 -->
 
 - Accompagner et outiller les établissements pour répondre aux besoins des ESH ;
 
@@ -4590,7 +4476,6 @@ Le nombre de consultations réalisées par étudiant inscrit à l’université 
 Ces résultats correspondent à l’année universitaire 2023-2024. L’augmentation de l’indicateur traduit le besoin des étudiants en accompagnement au sens large. Les résultats de l’année 2024 sont impactés par le contexte de dégradation de la santé mentale qui représente une large part de l’accompagnement en santé des étudiants. Le calcul du nombre total de consultations assurées par les services de santé étudiante prend en compte la globalité de l’activité du service, en réponse aux besoins des étudiants sur ces différents champs : la prévention, l’accès aux soins et l’accompagnement social.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLF – PAP – Budget général / Budget annexe -->
 
 L’indicateur prend en compte la réalisation des missions obligatoires des services de santé dont l’examen de santé prévu par le code de l’éducation ainsi que les actions de prévention sur les thématiques de santé mentale, santé sexuelle, addictions, vaccination... Il prend en compte le soin et les consultations spécialisées proposées aux étudiants (médecine générale, psychiatrie, gynécologie, nutrition…).
 
@@ -4625,7 +4510,6 @@ Numérateur (1)  : Nombre total d’étudiants en situation de handicap inscrits
 Dénominateur (2) : Nombre total d’étudiants inscrits en formation initiale (inscriptions principales et hors double inscriptions en CPGE)
 
 <!-- p. 131 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 131 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -4640,7 +4524,6 @@ Les cibles sont déterminées en fonction des éléments suivant :
 - Au déploiement de la stratégie nationale pour l’autisme au sein des troubles du neuro-développement, qui a pu améliorer l’accès à l’enseignement secondaire et à l’enseignement supérieur des jeunes avec autisme et troubles du neuro-développement. Ces étudiants sont mieux identifiés et accompagnés, y compris dans leur démarche d’accès au diagnostic. À partir de la rentrée universitaire 2024, les cohortes d’élèves entrants à l’université auront connu les effets de la Loi du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées. Pendant leur scolarité pré-Bac, l’accès aux aménagements a été facilité pour les élèves en situation de handicap. En arrivant à l’université, ces nouveaux étudiants devraient demander l’accès à des aménagements d’études, ce qui influera à la hausse l’indicateur.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -4681,7 +4564,6 @@ Les cibles sont déterminées en fonction des éléments suivant :
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 133 -->
 
 <!-- tableau id=p133-t222 pages=133 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -4708,7 +4590,6 @@ Les cibles sont déterminées en fonction des éléments suivant :
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p134-t143 pages=134 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -4744,7 +4625,6 @@ Les cibles sont déterminées en fonction des éléments suivant :
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 135 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -4774,7 +4654,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p136-t142 pages=136 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (2)
@@ -4788,7 +4667,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 137 -->
 
 ## Justification au premier euro
 
@@ -4820,7 +4698,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -4866,7 +4743,6 @@ CPER 2021-2027
 Pour la nouvelle génération de CPER pour la période 2021-2027, le MESR s’engage à soutenir une politique d’investissement volontariste pour l’enseignement supérieur, notamment le développement d’une offre de logement social étudiant de qualité. Le montant contractualisé sur le programme 231 est de 118,5 M€, soit environ 10 % de l’enveloppe allouée par le MESR pour l’enseignement supérieur (programmes 150 et 231) de 1 176,5 M€. Il correspond à la participation du MESR sur le programme 231 au financement des opérations de logements étudiants inscrites dans les CPER signés. Au titre du CPER 2021-2027, le montant des AE mises à disposition de 2021 à 2024 est 63,99 M€ et le montant des CP consommés est de 49,10 M€ auquel s’ajoute les crédits inscrits en loi de finances 2025 de 17,7 M€ en AE et 16,4 M€ en CP (montant qui tient compte de l’exécution des CCT).
 
 <!-- p. 139 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 139 -->
 
 Une enveloppe est inscrite dans le cadre du projet de loi de finances 2026 au titre de l’exécution de cette génération de CPER à hauteur de 16,3 M€ en AE et 17 M€ en CP (montants qui tiennent compte des crédits redéployés au profit du financement des contrats de convergence et de transformation - CCT - pour les territoires ultramarins détaillés ci-dessous).
 
@@ -4901,7 +4777,6 @@ CCT 2019-2023 : Dans le cadre des contrats de convergence et de transformation d
 Dans les projets de contrats de convergence et de transformation des territoires d’outre-mer (Guadeloupe, Guyane, Martinique, Mayotte et La Réunion) pour la période 2024-2025, le volet « logement étudiant » ne concerne que La Réunion pour une enveloppe de 1,4 M€ sur le programme 231. Pour 2024 et 2025, il n’a pas été prévu la mise à disposition de crédits. Pour 2026, un montant de 1,4 M€ en AE et 0,14 M€ en CP sera programmé pour le CCT de La Réunion sur l’enveloppe de crédits du programme 231 transférés sur le programme 150.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4935,7 +4810,6 @@ Dans les projets de contrats de convergence et de transformation des territoires
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 141 -->
 
 ### Justification par action
 
@@ -4978,7 +4852,6 @@ Les bourses sur critères sociaux de l’enseignement supérieur sont attribuée
 Les crédits ouverts au PLF 2026 au titre des subventions pour charges de service public, d’un montant de 39,3 M€ en AE et en CP, correspondent principalement à la part du financement allouée par l’État au réseau des œuvres universitaires pour la couverture de la rémunération (39,1 M€). Ce montant prend en compte la contribution au CAS pension ainsi que le transfert au titre de l’action sociale interministérielle. DÉPENSES D’INTERVENTION
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLF – PAP – Budget général / Budget annexe -->
 
 Cette catégorie de dépenses regroupe les crédits destinés aux aides directes en faveur des étudiants suivant des études dans les établissements d’enseignement supérieur relevant du ministère chargé de l’enseignement supérieur et de la recherche, pour un montant de 2 464,5 M€ en AE et CP.
 
@@ -5019,7 +4892,6 @@ L’aide au mérite est accordée aux étudiants ayant obtenu une mention « tr�
 Les aides à la mobilité internationale : 28,9 M€
 
 <!-- p. 143 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 143 -->
 
 D’un montant mensuel de 400 €, les aides à la mobilité internationale, compléments aux bourses sur critères sociaux, sont accordées pour une durée de 1 à 10 mois aux étudiants boursiers suivant une formation d’enseignement supérieur à l’étranger dans le cadre d’un programme d’échanges au cours de leur cursus d’études. Cette dotation permet de verser 72 250 mensualités d’aide. Les crédits inscrits au projet de loi de finances 2026 sont stables par rapport à la LFI 2025.
 
@@ -5042,7 +4914,6 @@ La Grande École du Numérique : 2,4 M€
 Pour favoriser l’insertion des jeunes en décrochage scolaire dans une filière d’avenir, la Grande École du numérique (GEN), constituée sous la forme d’un groupement d’intérêt public (GIP), labellise sur le territoire national des formations courtes et qualifiantes. Ces formations préparent aux métiers du numérique et permettent d’acquérir un socle professionnalisant de compétences numériques susceptibles d’offrir des débouchés aux apprenants. Ces formations s’adressent à des personnes diplômées en situation de recherche d’emploi ou dépourvues de qualification professionnelle ou de diplôme. Des aides peuvent être accordées aux apprenants de la GEN ne disposant pas par ailleurs d’aides au titre de la formation et de l’insertion professionnelles, selon les mêmes modalités d’attribution que pour les bourses sur critères sociaux. Le dispositif est en cours d’extinction et n’intègre plus de nouvel effectif depuis le 15 février 2025, il prendra fin lorsque les derniers bénéficiaires auront terminé leurs formations en cours.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLF – PAP – Budget général / Budget annexe -->
 
 TRANSFERT AUX ENTREPRISES
 
@@ -5079,7 +4950,6 @@ Cette action concerne essentiellement le logement étudiant et la restauration u
 Une enveloppe de 35,2 M€ est destinée à la poursuite de la mise en œuvre des orientations de la loi n° 2023-265 du 13 avril 2023 visant à favoriser l’accès de tous les étudiants à une offre de restauration à tarif modéré. Cette enveloppe permet d’étendre l’offre de restauration proposée par le réseau des œuvres universitaires et scolaires grâce à la conclusion de nouvelles conventions avec des structures partenaires et de mettre progressivement en œuvre une aide financière pour les étudiants n’ayant pas accès à une structure de restauration universitaire à tarif modéré. Depuis la rentrée 2023, le repas à 1 € est pérennisé dans les restaurants universitaires gérés par les Crous pour l’ensemble des étudiants boursiers sur critères sociaux et pour certains étudiants non boursiers en situation de précarité. Les autres étudiants bénéficient d’un tarif social dont le montant restera gelé à 3,30 € pour la prochaine année universitaire 2025-2026.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 145 -->
 
 - la politique du logement étudiant engagée par le ministère en charge de l’enseignement supérieur, en lien avec le ministère chargé du logement, est de proposer à des étudiants dont la situation sociale le justifie, une offre de logements de qualité à tarification sociale, à proximité des sites de formation.
 
@@ -5110,7 +4980,6 @@ CONTRATS DE PLAN ÉTAT-REGIONS 2015-2020 et 2021-2027 - CCT 2019-2022 et 2024-20
 Le logement et la restauration étudiants : 117,3 M€ en AE et 86,8 M€ en CP Le réseau des œuvres universitaires est l’un des principaux acteurs en matière de politique de logement étudiant et participe au financement de réhabilitations en assurant le premier équipement des nouveaux logements. Il poursuit ses actions de réhabilitation, de modernisation et de mise aux normes d’hygiène et de sécurité des restaurants universitaires.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLF – PAP – Budget général / Budget annexe -->
 
 A l’occasion des « Rencontres Jeunesse de Matignon » tenues le 21 juin 2023 dans le cadre du Conseil national de la refondation, la Première ministre a annoncé la réhabilitation de 12 000 logements en résidences étudiantes. Conformément à ces annonces, l’enveloppe prévue en LFI 2025 est reconduite dans le PLF 2026 pour poursuivre les opérations de réhabilitation. Cette enveloppe permet également de financer la construction de places neuves.
 
@@ -5147,7 +5016,6 @@ La santé des étudiants constitue une dimension importante de l’intégration 
 À cet effet, les 62 services de santé étudiants (SSE), pivots de la santé étudiante prennent une part active dans la réalisation de campagnes de prévention, de sensibilisation et d’éducation sanitaire. Ils conduisent des actions visant notamment à favoriser l’adaptation des étudiants en situation de difficultés psychologiques et proposent des prestations, individuelles (consultations médico-psychologiques…) ou collectives, de prise en charge du stress, de l’anxiété et de l’isolement. Ils incluent tous les étudiants d’un territoire, inscrits ou non à l’université qui porte le service, par convention avec leur établissement de formation. Les SSE en relation avec les acteurs de santé sur leur territoire mettent en place une offre socle définie au niveau national ainsi qu’une offre répondant aux enjeux identifiés localement.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 147 -->
 
 Les services de santé étudiants, non constitués en centre de santé, peuvent, depuis le décret de février 2019, prescrire des moyens de contraception, des traitements de substitution nicotinique, de radiographies du thorax, le dépistage, le diagnostic et le traitement ambulatoire des infections sexuellement transmissibles ainsi que la prescription et la réalisation des vaccinations. Une dérogation au parcours de soins permet aux étudiants qui consultent un médecin en service de santé universitaire de ne pas se voir appliquer de majoration. En outre, les médecins exerçant dans ces services peuvent être choisis comme médecin traitant par l’étudiant. L’intégration et la réussite des étudiants handicapés passent par la mise en œuvre de moyens permettant d’assurer de meilleures conditions d’accueil et un suivi personnalisé de ces étudiants. Les travaux de mise en accessibilité des locaux, tant dans les établissements d’enseignement supérieur que dans les résidences et les restaurants universitaires, se poursuivent.
 
@@ -5168,7 +5036,6 @@ Les dépenses de fonctionnement de cette action s’élèvent à 3,4 M€.
 Le financement des dépenses de fonctionnement autres que celles de personnel comprend également le dispositif des « cordées de la réussite » consistant à établir un partenariat entre des établissements d’enseignement supérieur et des établissements de l’enseignement secondaire (collèges et lycées). Celui-ci met l’accent sur les actions de tutorat assurées par des étudiants, sur la base du volontariat, au bénéfice de lycéens ou d’étudiants de classes préparatoires aux grandes écoles (CPGE).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLF – PAP – Budget général / Budget annexe -->
 
 En outre un montant de 0,9 M€ est prévu pour le financement des prestations offertes par la coordination nationale d’accompagnement des étudiants qui comprend un marché de réponse téléphonique pour tous les étudiants. Ce dispositif existant pour les étudiants en santé est ouvert à tous les étudiants. Il constitue une porte d’entrée pour signaler des situations relevant de problèmes sociaux, de violences sexistes et sexuelles, d’harcèlement voire d’emprise et pour réorienter ces étudiants vers les acteurs locaux pouvant assurer une prise en charge. Les étudiants en santé bénéficieront de leur côté d’un site dédié ainsi que de formations de formateurs référents au sein des établissements.
 
@@ -5201,7 +5068,6 @@ Le financement des travaux immobiliers de mise en accessibilité des établissem
 Les travaux financés permettent la mise en œuvre dans les agendas d’accessibilité programmée (Ad’AP) des établissements et concernent tous les handicaps. Ces travaux peuvent consister notamment en l’installation ou la mise en conformité d’ascenseurs, en l’aménagement des circulations dont les escaliers, la création de rampes d’accès, ou l’automatisation d’ouverture des portes, l’adaptation des sanitaires ou la mise en place d’une signalétique.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 149 -->
 
 Ces crédits seront répartis en fonction des besoins les plus prioritaires recensés par le MESR auprès des établissements publics d’enseignement supérieur. En ce qui concerne le projet de construction d’un système de données relatives à la réussite et à la vie étudiante : 2,1 M€ sont consacrés :
 
@@ -5236,7 +5102,6 @@ Un montant de 5,6 M€ est alloué à la Fédération Française du Sport Univer
 Cette enveloppe comprend également les crédits au titre des heures de district afin de développer les compétitions sur des sites éloignés des grandes villes universitaires, proposer des activités nouvelles hors programmes traditionnels et pallier au manque d’encadrement universitaire.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (3,7 %)
 
@@ -5276,7 +5141,6 @@ L’enveloppe de 116,3 M€ prend en compte :
 Une enveloppe de 2,9 M€ est allouée au Cnous pour le financement de ses dépenses liées à l’informatique, à la sécurité des locaux (2,7 M€) et au pilotage des projets d’investissement (0,2 M€).
 
 <!-- p. 151 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 151 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5320,7 +5184,6 @@ Une enveloppe de 2,9 M€ est allouée au Cnous pour le financement de ses dépe
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p152-t142 pages=152 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -5339,7 +5202,6 @@ Une enveloppe de 2,9 M€ est allouée au Cnous pour le financement de ses dépe
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 153 -->
 
 ## Opérateurs
 
@@ -5378,7 +5240,6 @@ Le Centre national des œuvres universitaires et scolaires (Cnous) et les 26 Cen
 Le réseau des Crous, principal opérateur du programme « Vie étudiante », concourt de façon importante à deux objectifs sur les trois du programme, à travers l’ensemble de ses missions. Ainsi la gestion des bourses et des aides contribue à « promouvoir l’égalité des chances pour l’accès aux formations de l’enseignement supérieur des différentes classes sociales ». De même, l’objectif n° 2 du programme « améliorer les conditions de vie et de travail des étudiants en optimisant les coûts » est réalisé essentiellement par le réseau à travers ses deux activités principales : le logement étudiant et la restauration universitaire (depuis 2021, l’efficacité de l’action du réseau qui était évaluée par une enquête de satisfaction conduite par l’Observatoire de la vie étudiante (OVE) est présentée à partir d’une enquête conduite chaque année par le réseau).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Logement et restauration
 
@@ -5403,7 +5264,6 @@ La vie de campus, dans son acception large, inclut l’ensemble des services pro
 Aussi, pour amplifier le développement de toutes ces politiques dans le domaine de la vie de campus, la loi du 8 mars 2018 relative à l’orientation et à la réussite des étudiants a créée « une contribution destinée à favoriser l’accueil et l’accompagnement social, sanitaire, culturel et sportif des étudiants et à conforter les actions de prévention et d’éducation à la santé réalisée à leur intention ». L’objectif de la contribution de vie étudiante et de campus (CVEC) est d’assurer des moyens financiers supplémentaires aux établissements d’enseignement supérieur pour qu’ils développent les actions déjà menées et, le cas échéant, en créent de nouvelles en matière de vie étudiante et de vie de campus.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 155 -->
 
 En juillet 2025, au titre de l’année universitaire 2024-2025, 177,5 millions d’euros ont été collectés. 150,9 millions sont affectés aux établissements d’enseignement supérieur prévus dans la loi (universités, établissements publics d’enseignement supérieur, établissements d’enseignement supérieur privés d’intérêt général) pour qu’ils mettent en place des actions en matière de vie étudiante. Par ailleurs, 26,6 millions d’euros sont alloués au réseau des Crous pour qu’il finance à la fois des actions en propre et des actions au profit des étudiants inscrits dans des établissements ne recevant pas la ressource CVEC.
 
@@ -5412,7 +5272,6 @@ En juillet 2025, au titre de l’année universitaire 2024-2025, 177,5 millions 
 L’exercice 2026 s’inscrit dans le contexte de forte demande d’intervention du réseau au titre des deux activités marchandes que sont le logement étudiant et la restauration universitaire. Le développement d’une offre de logement social étudiant de qualité est une priorité en matière de vie étudiante. L’objectif est de permettre au plus grand nombre d’étudiants qui en font la demande – et prioritairement aux étudiants boursiers – d’accéder à un hébergement de qualité et à un moindre coût. A ce titre, le réseau des Crous est fortement mobilisé à la fois pour finaliser la réhabilitation de son parc et pour développer l’offre sur les territoires les plus en tension, objectifs majeurs pour le ministère de l’enseignement supérieur. La poursuite de la réhabilitation du parc de logements des Crous constitue le principal facteur d’amélioration et l’effort du réseau des Crous ira croissant, au regard notamment des annonces du CNR Jeunesse de 2023 visant à réhabiliter 12 000 places d’ici la fin du quinquennat. Parallèlement, le réseau des Crous poursuit aussi ses travaux visant à renforcer la qualité de service au sein de ses résidences et notamment quant à la qualité de l’accueil quotidien et à la rapidité des délais d’intervention. Les nouveaux outils, dont le déploiement est à venir, et l’engagement global du réseau dans cette démarche (en lien avec le programme « Services Publics + ») doivent permettre une hausse de la satisfaction des étudiants. En outre, des étudiants référents ont été recrutés à la suite de l’annonce du Premier ministre en novembre 2020 afin d’assurer une relation individuelle et suivie avec les autres étudiants logés dans les résidences, avec pour objectif de veiller à ce qu’ils ne rencontrent pas de difficultés et de faire le lien le cas échéant avec les services susceptibles d’apporter le soutien approprié. L’effort de production se poursuit avec la perspective de livraisons par le réseau des Crous, entre 2025 et 2028, de plus de 7 300 places nouvelles auxquelles viendront s’ajouter des prises à bail d’un volume équivalent. Pour soutenir ce rythme et renforcer sa capacité à concourir à l’effort de production, le réseau des Crous diversifie ses modalités d’intervention, construit de nouveaux partenariats et élargit la palette des montages. Cette stratégie globale, coordonnée au niveau national, doit se traduire par une augmentation de son parc propre, mais dont le périmètre final demeure conditionné aux arbitrages sur les futurs moyens financiers et leviers opérationnels dont le réseau disposera. La rénovation des logements vétustes au sein du parc des Crous est soutenue par un programme ambitieux de réhabilitation des résidences historiques ; ainsi la réhabilitation de plus de 5 300 places est d’ores-et-déjà programmée ou engagée. De plus, le réseau travaille à la programmation de la réhabilitation de 3 475 places supplémentaires avec l’objectif d’atteindre le volume cible de 12 000 places réhabilitées. S’agissant de la restauration, l’accent en 2026 porte à la fois sur le développement de l’offre, avec de nouvelles ouvertures programmées ou l’extension de structures existantes, permettant de répondre à la hausse de la fréquentation des restaurants universitaires, de limiter les temps d’attente lorsque certaines structures sont saturées, mais également sur le travail partenarial avec les établissements d’enseignement quant à la meilleure organisation des emplois du temps afin d’augmenter la pause méridienne (le temps d’attente étant le principal critère d’insatisfaction). Depuis septembre 2021, le repas à 1 € est attribué aux étudiants boursiers ainsi qu’aux étudiants non boursiers en situation de précarité. Cela a notamment conduit à une hausse significative de l’activité de restauration du réseau. Sur l’année universitaire 2024-2025, hors restauration agréée, le nombre de repas sociaux (à 3,30 € ou 1 €) a encore augmenté de 3 % après une hausse de 17 % l’année précédente. Ce sont ainsi plus de 1,3 million de repas supplémentaires qui ont été servis par les structures des Crous grâce à la hausse de la fréquentation et l’ouverture de nouvelles structures (plus de 44 millions de repas servis au total en 2024-2025).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLF – PAP – Budget général / Budget annexe -->
 
 Le réseau poursuit également le développement continu d’une offre végétarienne quotidienne de qualité, atteignant d’ores et déjà le taux de prise cible de 30 %. Participation de l’opérateur au plan de relance
 
@@ -5452,7 +5311,6 @@ Les opérations du plan de relance ont pris fin en 2023.
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 157 -->
 
 <!-- tableau id=p157-t162 pages=157 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -5475,7 +5333,6 @@ Les opérations du plan de relance ont pris fin en 2023.
 # PROGRAMME 172 : Recherches scientifiques et technologiques pluridisciplinaires
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5516,7 +5373,6 @@ Par ailleurs, la dépense fiscale que constitue le crédit d’impôt recherche 
 La loi de programmation de la recherche (LPR), promulguée le 24 décembre 2020, a pour objectif de donner à la recherche publique les leviers permettant de relever les principaux défis scientifiques des décennies à venir qu’il s’agisse, par exemple, de la transition écologique, de la santé, du numérique et du vivre-ensemble, en s’appuyant sur une recherche attractive et bien dotée financièrement. Elle devrait permettre à la France de tenir son rang parmi les grandes nations scientifiques. La programmation porte un investissement inédit de 25 Md€ sur la période 2021-2030. L’année 2025 a notamment concentré les priorités de financement sur les orientations suivantes :
 
 <!-- p. 161 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 161 -->
 
 - le financement de mesures d’attractivité salariale pour les métiers de la recherche ;
 
@@ -5557,7 +5413,6 @@ Le ministère est également pleinement mobilisé vers l’objectif interminist�
 ##### INDICATEUR 4.2 : Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5586,7 +5441,6 @@ L’indicateur 1.1 qui porte sur les publications scientifiques des opérateurs 
 Le positionnement au meilleur niveau scientifique international des organismes de recherche du programme 172 se mesure notamment par la capacité de leurs chercheurs à publier dans les revues internationales à comité de lecture les plus prestigieuses dans leur domaine de recherche.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 163 -->
 
 Les deux premiers sous-indicateurs portent sur le volume des publications scientifiques : ils évaluent la part des publications scientifiques des opérateurs de recherche rattachés au programme 172 parmi les publications de référence internationale produites au niveau mondial (part mondiale) et au niveau européen (UE 27).
 
@@ -5631,7 +5485,6 @@ Chaque opérateur identifie les publications des unités de recherche dont il es
 Sous-indicateur « Part des publications » Les cibles 2026-2027 s’inscrivent dans un contexte international collaboratif et concurrentiel, caractérisé par la croissance rapide du volume de publications mondiales.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLF – PAP – Budget général / Budget annexe -->
 
 Depuis le début du 21ème siècle, si la France connaît une érosion modérée de sa position dans les productions scientifiques, toutefois plus prononcée que celle d’autres pays européens comme l’Italie, elle occupe la 8e place mondiale dans le classement des revues les plus citées (pour la période 2017-2022) et possède des spécialisations reconnues notamment en recherche médicale. Par ailleurs, son taux élevé des copublications (62 % en 2022), supérieur à l’Allemagne ou l’Italie1, traduit la reconnaissance de la France comme partenaire scientifique privilégié et son effort constant pour maintenir et renforcer son potentiel scientifique. Ainsi, depuis 2018, la valeur absolue du volume de publications des opérateurs reste stable, avec 33 000 publications en compte fractionnaire, et 70 000 en compte entier.
 
@@ -5660,7 +5513,6 @@ L’indicateur 2.1 mesure :
 - l’impact des politiques publiques en matière de valorisation en mesurant financièrement l’intensité de la recherche contractuelle entre les organismes et les entreprises.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 165 -->
 
 Les entreprises sont, quant à elles, symétriquement incitées à accroître leurs dépenses de R&D au profit de l’innovation. Le principal instrument d’incitation à la R&D des entreprises reste le crédit d’impôt recherche (CIR), dispositif fiscal rattaché au programme 172 : l’indicateur 2.2 vise à rendre compte de ses effets.
 
@@ -5719,7 +5571,6 @@ Limites et biais connus :
 Les efforts pour favoriser le transfert des résultats de la recherche publique se poursuivent, notamment grâce à l’appel à projets « Maturation – pré-maturation », le déploiement des Pôles Universitaires d’Innovation (PUI) et des
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLF – PAP – Budget général / Budget annexe -->
 
 Bourses French Tech Lab de Bpifrance, fournissant des moyens supplémentaires aux établissements pour financer des projets d’innovation transférables. 2025 a été marquée par l’évolution du mode de financement des SATT, avec une transition en cours d’un financement France 2030 vers un financement venant du P172 (qui s’élève à 42,5 M€ en 2025). La transformation des SATT vise à disposer de structures agiles capables de soutenir les dynamiques territoriales d’innovation avec des financements publics plus limités et de donner une responsabilité accrue aux chefs de file d’un PUI dans la définition et la conduite d’une stratégie territoriale d’innovation. En complément, un travail visant la simplification et l’accélération de la contractualisation est en cours. Un guide des bonnes pratiques de transfert a été publié en juillet 2025 et des contrats-types sont en cours d’élaboration.
 
@@ -5755,7 +5606,6 @@ Sources des données :
 L’impact du crédit d’impôt recherche, Avis de la Commission nationale d’évaluation des politiques d’innovation, mars 2019 et juin 2021.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 167 -->
 
 Modalités d’interprétation : un indicateur supérieur à 0 indique que 1 € de CIR se traduit par un accroissement des dépenses de R&D ; un indicateur égal à 1 signifie que 1 € de CIR est utilisé pour de nouvelles dépenses de R&D ; un indicateur supérieur à 1 indique que les entreprises ont accru leurs dépenses de R&D au-delà du CIR perçu.
 
@@ -5794,7 +5644,6 @@ Sous-indicateur « Indice de rotation des entreprises déclarant du CIR »
 L’indicateur peut être interprété comme un indicateur de la stabilité des structures de recherche privées. En 2022, près de 20 % des déclarants au CIR sont renouvelés par rapport à 2021. La cible est fixée à 20 % en attente de comparaisons internationales disponibles.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -5840,7 +5689,6 @@ Sous-indicateur « Taux d’insertion des doctorants CIFRE à 1 an »
 Les cibles fixées pour les années à venir visent à maintenir un très haut taux d’insertion professionnelle des doctorants CIFRE à 1 an. L’enquête de l’ANRT sur le devenir des anciens doctorants CIFRE réalisée en 2023 montre une forte augmentation de ce taux qui reflète un meilleur accès à l’emploi dans les 3 premiers mois après la fin de la CIFRE. Il faut toutefois noter que le taux d’insertion professionnelle dépend en partie de facteurs exogènes et en particulier de la conjoncture économique.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 169 -->
 
 #### OBJECTIF 3 – Participer activement à la construction de l'Europe de la recherche
 
@@ -5882,7 +5730,6 @@ Un cadre de suivi et d’évaluation pour la mise en œuvre de l’EER doit perm
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -5931,7 +5778,6 @@ Les cibles tiennent compte de :
 [^1]: 1 Provisoire
 
 <!-- p. 171 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 171 -->
 
 - ainsi que d’une action interministérielle pilotée par le Secrétariat général aux affaires européennes (SGAE) depuis 2024. Un « Plan d’action national d’amélioration de la participation française aux dispositifs européens de financement de la R&I » a été déployé de 2018 à 2022, dont les effets ne peuvent se mesurer que sur la participation française dans le programme Horizon Europe.
 
@@ -5967,7 +5813,6 @@ Mode de calcul :
 Sous-indicateur « Part de financement du PCRI attribuée à l’ensemble des équipes françaises »  : observe le montant total des financements obtenus par les participants français dans les projets lauréats divisé par le montant total des financements obtenus par l’ensemble des participants au PCRI, tous pays confondus.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLF – PAP – Budget général / Budget annexe -->
 
 Sous-indicateur « Part des entreprises sur l’ensemble des participations françaises.
 
@@ -6000,7 +5845,6 @@ Part des entreprises sur l’ensemble des participations françaises
 Dans le cadre du plan d’action national de renforcement de la participation française au PCRI déployé entre 2018 et 2022, plusieurs mesures ciblaient spécifiquement le secteur privé. En particulier, la mesure 7 a permis de renforcer le ciblage de l’accompagnement envers le secteur privé et reposait sur une implication renforcée d’acteurs tels que Bpifrance ou les pôles de compétitivité dans cet accompagnement. Cette mesure avait pour objectif d’augmenter la participation des entreprises françaises au PCRI en favorisant la bonne articulation entre les acteurs de l’accompagnement au niveau local, régional, national, voire européen. L’analyse de la performance des entreprises françaises au programme Horizon Europe nous place en première position devant l’Allemagne. Les entreprises françaises bénéficient d’une belle dynamique de participation en particulier depuis 2016. La prévision pour 2026 s’inscrit ainsi dans cette dynamique, étant entendu que les résultats peuvent varier fortement d’une année à l’autre. Le transfert des Points de contacts nationaux (PCN) des clusters 4 et 5 à Bpifrance, effectif depuis juin 2025, s’inscrit également dans cette logique. Il vise à renforcer l’accompagnement des entreprises privées et à accroître leur participation à Horizon Europe, notamment sur les thématiques numérique, spatiale, industrielle, climatique, énergétique et de mobilité du pilier 2.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 173 -->
 
 #### INDICATEUR
 
@@ -6033,7 +5877,6 @@ La méthodologie utilisée pour le calcul de l’indicateur peut également en a
 Enfin, les effets différés de la crise sanitaire continuent de se faire sentir, notamment à travers des retards dans le lancement ou le renouvellement des projets. Parallèlement, l’évolution des priorités scientifiques, vers des thématiques comme la santé, le climat ou le numérique, peut recentrer les collaborations vers d’autres acteurs ou réseaux, parfois extérieurs à l’UE. Dans ce contexte, une évolution modérée de l’indicateur apparaît comme réaliste et plaide en faveur de cibles prudentes.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -6080,7 +5923,6 @@ Tous les résultats des appels à propositions clôturés ne sont pas disponible
 L’European Research Council (ERC), pilier d’Horizon Europe, finance des projets de recherche exploratoires de très haut niveaux, sélectionnés sur la seule base de l’excellence scientifique, portés par des chercheurs et chercheuses individuels (principal investigators) ou de petites équipes de porteurs. La France présente traditionnellement un volume important de projets, avec un bon taux de succès. Si 2024 marque un léger recul, la trajectoire souhaitée prévoit un redressement et une progression régulière du nombre de projets déposés, avec un taux de succès stabilisé autour de 18 % en 2026. La part des femmes dans les projets déposés et parmi les lauréats est un critère suivi de près : en 2024, elles représenteraient un peu plus d’un tiers des lauréats français (données provisoires), et l’objectif pour 2026 est de progresser encore pour atteindre 45 %.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 175 -->
 
 #### OBJECTIF 4 – Développer le rayonnement international de la recherche française
 
@@ -6113,7 +5955,6 @@ Précisions méthodologiques
 Mode de calcul :
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLF – PAP – Budget général / Budget annexe -->
 
 Nombre de chercheurs étrangers recrutés dans l’année divisé par nombre total des recrutements externes de personnels permanents (lauréats externes de concours ou recrutements en CDI), hors promotions par concours.
 
@@ -6156,7 +5997,6 @@ Sources des données : Base OST, Web of Science (y compris les publications réf
 Observations méthodologiques :
 
 <!-- p. 177 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 177 -->
 
 Cet indicateur permet de mesurer la part des publications des opérateurs du programme en co-publication avec uniquement des partenaires des pays du Sud.
 
@@ -6171,7 +6011,6 @@ La mise en place de nouveaux programmes de mobilité de chercheurs de type Progr
 Les mesures mises en place face à la crise sanitaire et le lancement d’initiatives nouvelles en Afrique et dans la zone indopacifique permettent d’envisager une tendance relativement stable sur la période 2026-2028.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -6209,7 +6048,6 @@ Les mesures mises en place face à la crise sanitaire et le lancement d’initia
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 179 -->
 
 <!-- tableau id=p179-t128 pages=179 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : CREDITS DE PAIEMENTS
@@ -6243,7 +6081,6 @@ Les mesures mises en place face à la crise sanitaire et le lancement d’initia
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p180-t222 pages=180 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -6269,7 +6106,6 @@ Les mesures mises en place face à la crise sanitaire et le lancement d’initia
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 181 -->
 
 <!-- tableau id=p181-t143 pages=181 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -6303,7 +6139,6 @@ Les mesures mises en place face à la crise sanitaire et le lancement d’initia
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -6334,7 +6169,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 183 -->
 
 ## Justification au premier euro
 
@@ -6366,7 +6200,6 @@ Avant prise en compte des transferts, la dotation du programme 172 diminue de -4
 Après prise en compte des transferts (-1,88 M€ en AE et CP), la dotation du programme 172 diminue de 45,47 M€ en AE et augmente de 44,31 M€ en CP, soit -0,53 % en AE et +0,54 % en CP par rapport à la LFI 2025.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
@@ -6407,7 +6240,6 @@ En PLF 2026, le programme 172 est concerné par 3 transferts sortants en crédit
 En PLF 2026, le programme 172 est concerné par un transfert sortant de 7 emplois (-7 ETPT) à partir du CEA au bénéfice du Secrétariat général de la défense et de la sécurité nationale (SGDSN) (programme 129 « Coordination du travail gouvernemental ») dans le cadre du rattachement du Haut-commissaire à l’énergie atomique (HCEA) au SGDSN.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 185 -->
 
 ### Dépenses pluriannuelles
 
@@ -6449,7 +6281,6 @@ En PLF 2026, le programme 172 est concerné par un transfert sortant de 7 emploi
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p186-t313 pages=186 -->
 - **Titre** : Total des crédits de paiement pour ce programme
@@ -6485,7 +6316,6 @@ En cohérence avec les objectifs de la loi du 22 juillet 2013 relative à l’en
 - soutenir une politique de site dynamique et cohérente.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 187 -->
 
 Le MESR souhaite que le CPER demeure un outil d’investissement et de structuration, dans une vision de long terme, de l’offre d’équipements scientifiques mi lourds de haut niveau pour les chercheurs et le monde scientifique. C’est pourquoi les priorités stratégiques d’investissement pour la programmation du nouveau CPER demeurent identiques à celles de la programmation 2015-2020.
 
@@ -6523,14 +6353,12 @@ La nouvelle programmation est dotée d’une enveloppe de 244,5 M€, hors contr
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLF – PAP – Budget général / Budget annexe -->
 
 Les restes-à-payer fin 2025 sur le programme 172 représentent 1 815,85 M€ et sont constitués des crédits à destination de l’Agence nationale de la recherche (ANR) dans le cadre de ses appels à projets pour 1 673,09 M€, des crédits au titre de la mesure « LPR équipement » pour 138,26 M€ ainsi que des dispositifs imputés sur l’action 01 (CPER, marchés divers) pour 4,50 M€.
 
 Les estimations des CP 2026 sur AE antérieures à 2026 (991,41 M€) et de CP 2027 sur AE antérieures à 2026 (824,43 M€) concernent pour l’essentiel des crédits à verser à l’ANR (908,34 M€ de CP 2026 sur AE antérieures à 2026 et 764,75 M€ de CP 2027 sur AE antérieures à 2026) ainsi que, dans une moindre mesure, des crédits au titre de la mesure « LPR équipement » (78,57 M€ de CP 2026 sur AE antérieures à 2026 et 59,68 M€ de CP 2027 sur AE antérieures à 2026) et des crédits de dispositifs imputés sur l’action 01 (4,5 M€ de CP 2026 sur AE antérieures à 2026). Les estimations de CP 2026 sur AE nouvelles 2026 (7 220,98 M€) et de CP 2027 sur AE nouvelles 2026 (1 342,93 M€) contiennent notamment des crédits à destination de l’ANR (34,77 M€ de CP 2026 sur AE nouvelles 2026 et de 178,36 M€ de CP 2027 sur AE nouvelles 2026) et des crédits au titre de la mesure « LPR équipement » (1,43 M€ de CP 2026 sur AE nouvelles 2026 et 20,32 M€ de CP 2027 sur AE nouvelles 2026).
 
 <!-- p. 189 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 189 -->
 
 ### Justification par action
 
@@ -6565,7 +6393,6 @@ Elle fixe les orientations de la politique scientifique et les priorités nation
 Les dispositifs relevant de l’action 01 PRI « Pilotage, recherche et innovation » concourent à ces objectifs. On y trouve notamment les conventions industrielles de formation par la recherche (CIFRE), les crédits consacrés au volet recherche des contrats de projets État-régions (CPER), les incitations à la recherche en entreprise, les soutiens aux plans nationaux, et plus particulièrement dans le domaine de la santé et de l’intelligence artificielle, ainsi que le financement d’organismes, notamment l’Institut des hautes études scientifiques et l’Académie des technologies. Cette action assure également le financement du fonctionnement de l’administration centrale du ministère. En écart à la LFI 2025, à périmètre courant, les crédits inscrits sur cette actions progressent de +3,1 M€.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLF – PAP – Budget général / Budget annexe -->
 
 ##### SOUS ACTION N° 1 – PROSPECTIVES, ÉTUDES : 27,16 M€ en AE et 10,43 M€ en CP Observatoire des sciences et des techniques (OST) : 1,20 M€
 
@@ -6592,7 +6419,6 @@ Cette sous-action contribue également au soutien du dispositif des « points de
 ##### Soutien aux programmes de recherche (équipement scientifique) via des CPER : 32,45 M€
 
 <!-- p. 191 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 191 -->
 
 Le dispositif de financement et de conventionnement de projets financés dans le cadre des contrats de projets État régions (CPER) reçoit 32,45 M€, soit une dotation équivalente à 2025. Près de la moitié des crédits du dispositif sont délégués par l’intermédiaire des BOP locaux gérés par les DRARI.
 
@@ -6627,7 +6453,6 @@ Cette enveloppe regroupe les crédits de fonctionnement des services du ministè
 Les crédits de fonctionnement correspondent aux dépenses suivantes : fluides, gardiennage, nettoyage, chauffage, frais de bureautique (impression, routage, reprographie), frais de déplacement des services (direction générale pour la recherche et l’innovation et direction générale pour l’enseignement supérieur et l’insertion professionnelle) et du cabinet du ministre ainsi que les dépenses de la sous-direction des systèmes d’information et des outils statistiques (SIES pour 0,46 M€). Les activités d’information et de communication conduites par le ministère (veille documentaire, revue de presse, abonnements, sites Internet, actions de communication) sont également financées sur cette enveloppe (2,24 M€).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLF – PAP – Budget général / Budget annexe -->
 
 Ces crédits ne comprennent pas les dépenses d’investissement, portées par le programme 214 « Soutien de la politique de l’éducation nationale ». Remboursement des mises à disposition : 8,30 M€
 
@@ -6650,7 +6475,6 @@ Ces crédits d’intervention relatifs au transfert de technologie s’inscriven
 ##### SATT : 45 M€
 
 <!-- p. 193 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 193 -->
 
 Ce dispositif vise à prendre le relais du financement des sociétés d’accélération du transfert de technologie (SATT), précédemment assuré par des moyens relevant des plans d’investissement d’avenir. Concours de création d’entreprises « i-LAB » : 1,16 M€ en CP
 
@@ -6687,7 +6511,6 @@ En outre, un montant de 0,37 M€ est prévu au titre de l’ADP 2-2-000492 « R
 Sciences, recherche et société (SRS) et actions de diffusion de la culture scientifique, technique et industrielle (CSTI) : 10,94 M€ En 2026, l’enveloppe budgétaire attribuée au titre du dialogue entre sciences, recherche et société (SRS) permettra de favoriser les actions de culture scientifique, de promouvoir la participation des citoyens dans les projets de recherche, d’encourager l’engagement des chercheurs dans des actions de médiation, de communication scientifique, d’appui à la décision publique, et de lutte contre la désinformation. Les dispositifs « récurrents » financés par le MESR dans ce domaine sont les suivants :
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLF – PAP – Budget général / Budget annexe -->
 
 - La mobilisation et la mise en cohérence des acteurs du dialogue SRS dans les territoires à travers un pilotage partagé, qui s’appuie : sur le soutien aux associations œuvrant au développement du dialogue SRS et sur la politique de labélisation « Science avec et pour la société » (SAPS) décernée aux établissements déployant, au cœur des territoires, une politique publique partenariale en faveur de la culture scientifique et du dialogue SRS ;
 
@@ -6727,7 +6550,6 @@ Il s’agit de la subvention pour charge de service public SCSP versée par le M
 L’Agence nationale de la recherche (ANR) oriente son action vers les établissements publics de recherche et les entreprises, dans le cadre d’une double mission : soutenir des projets pour produire de nouvelles connaissances et savoir-faire, en cohérence avec les priorités nationales en matière de recherche ainsi qu’avec la politique européenne et internationale du Gouvernement en matière d’enseignement supérieur, de recherche et d’innovation, et favoriser les interactions entre laboratoires publics et laboratoires d’entreprises en développant les collaborations.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 195 -->
 
 Les choix qui président chaque année à la programmation de l’ANR sont faits en concertation avec les acteurs de la recherche regroupés dans les cinq alliances thématiques ainsi qu’avec les ministères partenaires. Ils prennent en compte la nécessité :
 
@@ -6763,7 +6585,6 @@ Cette variation correspond d’une part à l’inscription au sein de l’action
 La démarche scientifique porte en soi le besoin de croisements et d’interactions entre les connaissances, les méthodes et les outils que les progrès scientifiques ont permis de développer pour l’étude de chaque objet et champ disciplinaire. S’appuyant sur une expertise approfondie et renouvelée dans chaque domaine, la dynamique interdisciplinaire est ainsi, une des grandes caractéristiques de la recherche scientifique du XXIe siècle. Elle répond à la mobilisation de l’ensemble des compétences et outils scientifiques pour contribuer aux réponses aux grands enjeux auxquels notre société est confrontée. La définition d’objectifs ambitieux, accompagnée de politiques incitatives adaptées, est nécessaire pour mobiliser une partie de l’activité des diverses communautés scientifiques sur des sujets communs et leur offrir un cadre de travail adapté. Les efforts des opérateurs (CNRS, CEA, universités intensives en recherche notamment) sont orientés en ce sens dans leurs contrats d’objectifs, de moyens et de performance (COMP).
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Les crédits programmés sur l’action 11 du programme 172 correspondent à des :
 
@@ -6795,7 +6616,6 @@ Une partie du budget alloué à la politique de science ouverte abonde le Fonds 
 Inauguré en juillet 2022, Recherche Data Gouv se renforcera en 2023, avec le déploiement d’un dispositif complet d’accompagnement des équipes de recherche pour la gestion des données, la gestion d’un entrepôt de données pluridisciplinaire et la création d’un catalogue des données de la recherche française. De nouvelles actions seront lancées en lien avec les objectifs d’ouverture et de valorisation des codes et logiciels de la recherche, de transformation des pratiques et d’évolution des compétences.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 197 -->
 
 En dehors des fonds alloués au FNSO, les moyens consacrés à la science ouverte permettent de financer des actions telles que la publication de guides pratiques, la conduite d’études et l’animation de réseaux professionnels dans les établissements d’enseignement supérieur et de recherche.
 
@@ -6845,7 +6665,6 @@ Les très grandes infrastructures de recherche permettent d’accéder à des é
 La mise à jour de la stratégie nationale des infrastructures de recherche (ou feuille de route, FdR) est actuellement en cours. Les grandes étapes sont la préparation, le travail en groupes de travail nationaux (GT), l’examen par les responsables thématiques de DGRI/SSRI et le département des grandes infrastructures de recherche de la DGRI ainsi que la concertation par le Comité directeur des infrastructures de recherche, (CD-IR), suivie d’une validation finale par le DGRI. Il est prévu que la phase d’homogénéisation et de publication du document ou autre média mieux adapté se termine fin 2026.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLF – PAP – Budget général / Budget annexe -->
 
 Le livrable FdR 2026 comprendra :
 
@@ -6876,7 +6695,6 @@ Pour chaque opérateur, les subventions pour charges de service public destinée
 ##### Dépenses d’investissement : subvention pour charges d’investissement (titre 5, catégorie 53) : 120 M€ en AE et 80 M€ en CP
 
 <!-- p. 199 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 199 -->
 
 Le PLF 2026 met en œuvre la vague 2026-2029 de la mesure « LPR équipement » permettant des investissements dans des infrastructures d’importance stratégique nationale à hauteur de 120 M€ en AE et de 80 M€ en CP. Pour rappel, les LFI 2022 à 2025 ont ouvert 340 M€ en autorisations d’engagement (AE) et 220 M€ de CP au titre de la mesure « LPR Équipement ».
 
@@ -6931,7 +6749,6 @@ Ces cinq nouveaux projets lancés en 2024 ont reçu un premier versement de 40 M
 La LFI 2025 a ouvert 120 M€ en AE et 80 M€ en CP au profit de la mesure « LPR équipement ». L’échelonnement des AE et des CP des projets est en cours de finalisation.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Dépenses d’intervention : transferts aux autres collectivités (titre 6, catégorie 62) : 15,93 M€ en AE et en CP
 
@@ -6981,7 +6798,6 @@ Dépenses de fonctionnement : subventions pour charges de service public (titre 
 Les opérateurs du programme bénéficiaires de subventions pour charges de service public (SCSP) font l’objet d’une présentation spécifique dans le volet « Opérateurs » du projet annuel de performance.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 201 -->
 
 #### ACTION (16,6 %)
 
@@ -7011,7 +6827,6 @@ Dépenses de fonctionnement : subventions pour charges de service public (titre 
 - INSERM : 546,68 M€ ;
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLF – PAP – Budget général / Budget annexe -->
 
 - CEA : 112,55 M€ ;
 
@@ -7050,7 +6865,6 @@ La Conférence européenne de biologie moléculaire (CEBM), organisation intergo
 - L’EMBO est aussi directement engagé dans l’édition scientifique au travers d’EMBO Press qui publie 5 revues scientifiques en sciences du vivant, dont EMBO Journal, de très haute réputation internationale.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 203 -->
 
 La contribution française est fixée à 13,45 % du total des contributions des États membres pour un budget prévisionnel 2026 de l’organisation s’établissant à un peu plus de 32,27 M€ en dépenses.
 
@@ -7081,7 +6895,6 @@ Le budget initial 2026 de l’Institut Pasteur de Lille n’étant pas encore ad
 ##### - Institut Curie : 9,34 M€
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLF – PAP – Budget général / Budget annexe -->
 
 Fondation à but non lucratif créée par Marie Curie en 1909 et reconnue d’utilité publique en 1921, l’Institut Curie a pour mission de proposer aux malades atteints de cancer des traitements innovants et de mener des recherches contre le cancer grâce aux dons et legs qu’il reçoit.
 
@@ -7117,7 +6930,6 @@ La contribution du MESR au financement de la stratégie décennale de lutte cont
 Cette action a pour but d’intensifier des recherches fondamentales et appliquées en mathématiques, en sciences et techniques de l’information, en développement technologique, jusqu’à leur application et leur transfert par différents acteurs du monde académique et du monde socio-économique. Ces acteurs comprennent l’ensemble des producteurs et utilisateurs des technologies du numérique. La santé, le transport, l’environnement, la gestion de crise, l’éducation, la sécurité s’appuient sur ce pilier pour répondre à des défis économiques et sociétaux majeurs. Cette action concourt aussi au développement des méthodes, techniques et infrastructures numériques mises au service de toutes les communautés scientifiques. Dans ce contexte, des efforts accrus seront nécessaires notamment dans le domaine de l’intelligence artificielle (IA) et dans le domaine du quantique. Les problématiques liées à l’IA pour la science sont prépondérantes (données, infrastructures de calcul).
 
 <!-- p. 205 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 205 -->
 
 Les principaux opérateurs de cette action sont le CEA, le CNRS et l’INRIA, particulièrement engagés dans la coordination de la recherche avec les universités et les écoles d’ingénieurs. Les sciences et techniques de l’information sont traitées dans les deux agences de programme, l’agence de programmes « Numérique - Algorithmes, logiciels et usages » pilotée par Inria et l’agence de programme « ASIC, du composant aux systèmes et infrastructures numériques » pilotée par le CEA. Ces deux agences coordonnent différents programmes de recherche pour les sciences du numérique comme l’intelligence artificielle et le calcul intensif, l’Internet des objets et l’informatique en nuage, la robotique et la réalité augmentée. L’institut des sciences mathématiques et de leurs interactions du CNRS, est quant à lui investi des missions nationales d’animation et de coordination dans le domaine des mathématiques.
 
@@ -7142,7 +6954,6 @@ Dépenses d’intervention : transferts aux autres collectivités (titre 6, cat�
 Centre de l’UNESCO, le CIMPA est une association internationale créée à Nice en 1978 et hébergée par Université Côte d’Azur. Son objectif est de promouvoir la coopération internationale au profit des pays en développement, dans le domaine de l’enseignement supérieur et la recherche en mathématiques et dans les disciplines connexes, l’informatique notamment.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (10,3 %)
 
@@ -7172,7 +6983,6 @@ Ces disciplines font largement appel aux infrastructures de recherche européenn
 ##### Dépenses de fonctionnement : subventions pour charges de service public (titre 3, catégorie 32) : 415,43 M€
 
 <!-- p. 207 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 207 -->
 
 - CNRS : 316,06 M€ ;
 
@@ -7209,7 +7019,6 @@ Le projet ITER vise à démontrer la faisabilité d’une électricité sûre, d
 Le projet ITER est actuellement dans une phase de reprogrammation y compris financière. A partir de 2022, de graves difficultés techniques sont apparues, notamment des non-conformités sur plusieurs secteurs de la chambre à vide, entraînant un ralentissement important de l’assemblage et un gel de certaines opérations sous autorisation de l’ASN. En réponse, l’organisation ITER a lancé un exercice de revue de trajectoire (rebaselining), accompagné d’une évaluation indépendante et d’un scénario de référence révisé décomposé en 3 phases entre 2028 et 2035. La France est le premier pays contributeur européen, avec une contribution directe via le programme 172 et une part indirecte via sa contribution à Euratom (6,5 %). Le Cadre financier pluriannuel (CFP) 2021-2027 est stabilisé à 5,541 Md€. Par contre, le CFP 2028-2034 doit encore être consolidé.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLF – PAP – Budget général / Budget annexe -->
 
 Les besoins en CP pour 2026 seront pour l’essentiel affectés aux contrats pour la finalisation de la construction du Tokamak et des bâtiments techniques associés. Afin de coordonner les engagements français, l’Agence ITER-France a été créée pour assurer la mise en œuvre du projet au niveau local et jouer un rôle d’interface vis-à-vis des instances internationales. Bien qu’émanant du CEA, l’Agence dispose de l’autonomie de gestion et d’un budget propre. Les crédits d’intervention sont versés au CEA, qui est chargé de rassembler, au sein du budget de l’Agence ITER-France, l’ensemble des participations financières nationales (État, collectivités territoriales, CEA). De point de vue stratégique, ITER demeure un projet vitrine pour la recherche mondiale sur la fusion, avec un enjeu fort de leadership scientifique et industriel pour l’Europe et la France. Les retombées industrielles du projet ITER pour l’économie française sont particulièrement significatives.
 
@@ -7234,7 +7043,6 @@ La France contribue à une hauteur effective de l’ordre de 9 % (soit environ 3
 ##### - IR* internationale : Observatoire Européen Gravitationnel-VIRGO (EGO-VIRGO) : 8,45 M€
 
 <!-- p. 209 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 209 -->
 
 L’Observatoire Européen Gravitationnel (EGO) a construit et opère l’instrument Advanced VIRGO, un interféromètre géant destiné à l’observation des ondes gravitationnelles. Ces ondes courbent légèrement l’espace-temps selon la théorie de la relativité générale et sont produites lors d’évènements violents sur les corps célestes. Le consortium scientifique de VIRGO et LIGO (Laser Interferometry Gravitational Wave Observatory, basé aux États-Unis) a, depuis la première détection d’ondes gravitationnelles qui a conduit au prix Nobel 2017, détecté de nombreux évènements (étoiles à neutrons, trous noirs, etc.). Afin d’améliorer la sensibilité de l’interféromètre et de rester au niveau mondial, un programme d’amélioration en deux phases, appelé Advanced Virgo+, a été lancé depuis 2019. Lors de la campagne d’observation O4, le détecteur Virgo a rejoint le réseau LVK et, au 19 mars 2025, le réseau LIGO-Virgo-KAGRA a annoncé la 200ᵉ détection candidate d’ondes gravitationnelles.
 
@@ -7259,7 +7067,6 @@ L’expérience DUNE (Deep Underground Neutrino Experiment), aux États-Unis, pr
 Le CEA et le CNRS, organismes portant la contribution française dans cette IR*, se verront verser sous forme de subvention fléchée en titre 6 un montant de 4,05 M€ pour le CEA et de 1,11 M€ pour le CNRS.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (14,7 %)
 
@@ -7283,7 +7090,6 @@ Les recherches contribuent à approfondir les connaissances permettant d’appor
 L’action s’appuie largement sur de grandes infrastructures de recherche nationales, européennes et internationales pour les observations et expérimentation des milieux naturels (terre interne, atmosphère, océans, eaux, surfaces continentales, écosystèmes et biodiversité) et sur des programmes de recherche internationaux (World Climate Research Programme - WCRP et le programme mondial « Future Earth » dont une partie du secrétariat exécutif est porté par la France). Les crédits programmés sur l’action 18 du programme 172 correspondent à des :
 
 <!-- p. 211 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 211 -->
 
 Dépenses de fonctionnement : subventions pour charges de service public (titre 3, catégorie 32) : 1 183,30 M€ - CNRS : 258,59 M€ ;
 
@@ -7320,7 +7126,6 @@ Le Square Kilometre Array (SKA) est un projet de radiotélescope géant, dont la
 L’opportunité pour la France de rejoindre l’organisation intergouvernementale SKA Observatory a été rigoureusement étudiée (deux avis du Haut Conseil des infrastructures de recherche, instruction par la DGRI, plusieurs discussions en Comité directeur des infrastructures de recherche) et finalement arbitrée dans un cadre interministériel en décembre 2020, avec une participation financière prévisionnelle portée par le programme 172.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLF – PAP – Budget général / Budget annexe -->
 
 L’adhésion de la France a fait l’objet d’un vote unanimement favorable des membres de SKAO au mois de mai 2021. Le président de la République a annoncé lors d’un déplacement en Afrique du Sud (28 mai 2021) l’entrée de la France dans SKAO. Depuis, un accord d’adhésion à SKAO a été signé en avril 2022 à l’ambassade de France à Londres par l’ambassadrice, Catherine Colonna, et le Directeur Général de SKAO, Phil Diamond.
 
@@ -7351,7 +7156,6 @@ La création de Mercator OSI implique la construction d’un nouveau siège esti
 L’IRAM est une infrastructure de recherche internationale, dont le siège est à Grenoble. La France, l’Allemagne et l’Espagne en sont membres. Cet institut exploite deux observatoires travaillant sur les longueurs d’onde millimétriques et submillimétriques : une antenne de 30 mètres à Pico Veleta (Espagne) et l’interféromètre du plateau de Bure (Hautes- Alpes, France), qui permet d’observer des détails très fins dans les objets étudiés. Après la mise en service complète de l’interféromètre ALMA, l’IRAM reste désormais compétitif pour au moins 10 ans, en particulier avec la jouvence NOEMA (l’interféromètre du plateau de Bure est ainsi passé de 6 à 12 antennes et est doté d’une nouvelle génération de détecteurs et de corrélateurs associés à une augmentation de la ligne de base ; l’inauguration de NOEMA a eu lieu le 30 septembre 2022), complémentaire d’ALMA, qui offre un large champ de vue et permet de grands programmes pluriannuels. L’IRAM offre par ailleurs l’accès à l’hémisphère Nord et est donc complémentaire d’ALMA.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 213 -->
 
 Le CNRS représente la France au sein de cet organisme.
 
@@ -7383,7 +7187,6 @@ Le CEA et le CNRS, porteurs des parts françaises dans cette IR*, se verront ver
 Les sciences humaines et sociales (SHS) sont indispensables pour comprendre les enjeux et les évolutions des sociétés ainsi que les relations qu’elles entretiennent avec leur environnement physique et social. La structuration du domaine SHS est une priorité qui suppose une coordination et une répartition des rôles entre les établissements d’enseignement supérieur (universités et écoles) et les organismes de recherche (e.g. CNRS, INED), et donc une politique active de contractualisation. Pour accomplir leurs missions de recherche, accroître le caractère vérifiable de leurs hypothèses et augmenter leur impact économique, sociétal et culturel, les SHS doivent pouvoir s’appuyer, non seulement sur l’accès aux « terrains » et aux bibliothèques, mais aussi sur des banques de données textuelles, iconographiques et statistiques (enquêtes, expérimentations, archives, etc.). Les recherches en SHS permettent de répondre aux grands défis sociétaux (transformation des sociétés, crises économiques et climatiques, lutte contre la désinformation, etc.) ainsi que d’accompagner les transformations technologiques (appropriation de nouvelles technologies, usages, etc.).
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Les crédits programmés sur l’action 19 du programme 172 correspondent à des :
 
@@ -7410,7 +7213,6 @@ Dépenses d’intervention : transferts aux autres collectivités (titre 6, cat�
 Le CEPREMAP est une association née en 1967 de la fusion de deux centres, le CEPREL et le CERMAP pour éclairer la planification française grâce à la recherche économique. Sa mission est d’assurer une interface entre le monde académique et les administrations économiques. Il est à la fois une agence de valorisation de la recherche économique après des décideurs, et une agence de financement de projets dont les enjeux pour la décision publique sont reconnus comme prioritaires. Il est organisé sous la forme de deux observatoires : « l’observatoire Macroéconomie » et « l’observatoire du Bien-être » et de trois programmes de recherche : « Bien-être, travail et politiques publiques », « Macroéconomie », « Mondialisation, développement et environnement ».
 
 <!-- p. 215 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 215 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7460,7 +7262,6 @@ Le CEPREMAP est une association née en 1967 de la fusion de deux centres, le CE
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLF – PAP – Budget général / Budget annexe -->
 
 Le projet de loi de finances pour 2026 prévoit pour le programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » 8 563 913 527 € en autorisations d’engagement (AE) et 8 212 392 870 € en crédits de paiement (CP) :
 
@@ -7493,7 +7294,6 @@ En CP, le total des transferts s’établit à 1 879,28 M€ dans le PLF 2026, d
 Le tableau ci-dessous récapitule la ventilation par actions des crédits du P172 financés en titre 3 (dépenses de fonctionnement) à destination principalement des opérateurs du P172 :
 
 <!-- p. 217 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 217 -->
 
 - Les crédits d’intervention (T6) prévus par le PLF 2026 s’établit à 2 173,44 M€ en AE et 1 879,28 M€ en CP. Ils se répartissent comme suit :
 
@@ -7514,14 +7314,12 @@ Le tableau ci-dessous récapitule la ventilation par actions des crédits du P17
 Le tableau ci-dessous récapitule la ventilation par actions des crédits du P172 financés en titre 6 (dépenses d’intervention) à destination notamment de :
 
 <!-- p. 219 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 219 -->
 
 - Les crédits d’investissement (T5) prévus par le PLF 2026 pour le P172 s’établit 175,70 à M€ en AE et 118,47 M€ en CP. Ils ne sont pas ventilés à ce stade.
 
 - En somme :
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -7566,7 +7364,6 @@ Le tableau ci-dessous récapitule la ventilation par actions des crédits du P17
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 221 -->
 
 Le plafond annuel des emplois des opérateurs augmente de +88 ETPT par rapport au plafond de 2025 sous l’effet notamment de plusieurs mesures de périmètre.
 
@@ -7577,7 +7374,6 @@ Le plafond d’emploi intègre également deux mesures de périmètre pour un to
 La ventilation du plafond annuel par opérateur pour 2026 présentée dans le tableau ci-dessus pourra être amenée à évoluer d’ici la présentation des budgets initiaux des opérateurs afin d’intégrer d’éventuels redéploiements de plafonds d’emploi pour tenir compte de l’exécution réelle du schéma d’emploi 2025 prévu par la loi de programmation pour la recherche.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -7618,7 +7414,6 @@ Autour de sa devise « pour un progrès raisonné, choisi et partagé », elle m
 L’Académie des technologies a la volonté d’augmenter son impact et de bien définir ses cibles : appui aux politiques publiques, grand public, publics spécialisés. L’alliance avec des structures externes (France Stratégie, CESE, ensemble des académies, etc.) nous permet de renforcer les aspects plus sociétaux.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 223 -->
 
 Il s’agit aussi de prioriser nos coopérations internationales (Royaume-Uni, Allemagne, Italie, États-Unis, en particulier) pour accroître en Europe mais aussi sur le territoire national par comparaison. Un effort important de « faire savoir » : intégration du « marketing » de nos productions dès les phases initiales des projets, puis professionnaliser la communication vers les media transitionnels et les media en ligne de qualité. La présence de l’Académie des technologies sur les réseaux sociaux, encore modeste doit croître sensiblement. Accroître la mobilisation des académiciens
 
@@ -7635,7 +7430,6 @@ L’Académie des technologies poursuit ses efforts de diversité thématiques (
 Participation de l’opérateur aux politiques publiques L’Académie des technologies propose son appui aux politiques publiques afin de contribuer à un futur « Plan 2040 » avec le Haut-commissariat à la Stratégie et au Plan, le Secrétariat général pour l’investissement (SGPI), le Comité de surveillance des investissements d’avenir (CSIA) et les Comités Stratégiques de Filières concernés (CSF). .
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p224-t142 pages=224 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -7681,7 +7475,6 @@ Participation de l’opérateur aux politiques publiques L’Académie des techn
 L’Agence nationale de la recherche (ANR) est l’agence publique de financement de la recherche sur projets en France. Elle a pour mission de financer et de promouvoir le développement de la recherche sous toutes ses formes et dans l’ensemble des domaines scientifiques. Elle accompagne toutes les recherches, fondamentales à appliquées, de niveaux de maturité technologique variés. L’agence soutient des équipes de recherche des organismes de recherche publics comme privés, des universités et des grandes écoles, des petites, moyennes et grandes entreprises.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 225 -->
 
 Elle encourage des partenariats entre équipes de recherche et noue des coopérations étroites avec les principaux financeurs et acteurs de la recherche tant sur le plan national, européen qu’international.
 
@@ -7716,7 +7509,6 @@ Les six axes du COP 2021-2025 sont :
 L’ANR, établissement public au service des politiques de l’État dans le domaine de la recherche, est dotée de plusieurs instances de gouvernance :
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLF – PAP – Budget général / Budget annexe -->
 
 - Le conseil d’administration, qui règle, par ses délibérations, les affaires de l’établissement. Il est présidé par la présidente de l’agence ;
 
@@ -7773,7 +7565,6 @@ En outre, en tant qu’opérateur chargé de la mise en œuvre du plan « France
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 227 -->
 
 <!-- tableau id=p227-t332 pages=227 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -7811,7 +7602,6 @@ Ses statuts lui confèrent la mission de service géologique national visant à 
 - contribuer au dialogue entre la science et la société ;
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLF – PAP – Budget général / Budget annexe -->
 
 - assurer une gestion opérationnelle et technique de la surveillance et des travaux relevant de l’État, sur les anciens sites miniers n’ayant plus d’exploitant. Le BRGM remplit ainsi une double mission, d’une part, de recherche, pour mieux connaître, comprendre et modéliser le sous-sol, ses ressources et ses risques, et d’autre part, de valorisation de cette connaissance au service des acteurs publics comme économiques, avec le souci permanent d’une synergie et d’un dialogue entre ces deux missions.
 
@@ -7834,7 +7624,6 @@ Le BRGM a conclu en mars 2023 son nouveau Contrat d’Objectifs, de Moyens et de
 Afin d’assoir son ambition scientifique, le BRGM mène également une politique active de partenariats concrétisée par de nombreux accords signés avec des universités, des établissements publics, des collectivités territoriales, des industriels et des États. Cette politique de site conduit à mettre en place des partenariats forts avec les acteurs locaux comme en région Centre Val de Loire où le BRGM est cotutelle de l’UMR ISTO, en région Occitanie où le BRGM est cotutelle de l’UMR G-Eau, et en région Nouvelle Aquitaine avec la création récente d’une nouvelle unité dédiée aux risques côtiers. Outre son rôle historique de coordinateur du RGF (Référentiel Géologique de la France), il participe depuis 2023 au travail de réflexion au sein de trois agences de programmes en lien avec INRAE, le CEA et le CNRS. Il dirige également au côté du CNRS trois programmes nationaux de recherches (PEPR) représentant 176 M€. Il reste également actif et présent dans les appels d’offre ANR et Horizon Europe dont il continue à être un acteur reconnu et performant.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 229 -->
 
 - Gouvernance et pilotage stratégique Le BRGM a déployé en janvier 2025 une nouvelle organisation dans un souci de modernisation et de meilleure efficacité de l’établissement, avec un double objectif :
 
@@ -7857,7 +7646,6 @@ L’année 2026 sera également une année clé pour les programmes scientifique
 - Utiliser le sous-sol pour la transition énergétique et la décarbonation : Grâce à sa nouvelle direction de l’énergie et de la décarbonation, le BRGM continuera à apporter un soutien plus visible et conséquent aux initiatives nationales pour faciliter la caractérisation des potentiels de géothermies et de stockages de CO2. En outre, le BRGM continuera à soutenir le transfert industriel et le développement d’un démonstrateur industriel de son concept de stockage du CO2 en aquifère salin profond couplé à de la géothermie.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLF – PAP – Budget général / Budget annexe -->
 
 - Connaître et modéliser la géologie des territoires : le BRGM continuera à collecter et bancariser l’ensemble des informations disponibles sur la structure et les propriétés du sous-sol national. L’enjeu 2026 sera de développer une première version simplifiée d’un nouveau modèle numérique 3D intégré de l’ensemble du territoire national appelé à terme à constituer le référentiel du sous-sol français pour l’ensemble des parties prenantes.
 
@@ -7899,7 +7687,6 @@ Conformément à son COMP, le BRGM continuera à déployer activement sa politiq
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 231 -->
 
 <!-- tableau id=p231-t162 pages=231 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -7933,7 +7720,6 @@ Dans le cadre des lois de programmation militaire (LPM), la Direction des applic
 Le CEA contribue, d’une part, à la formation initiale et continue (professionnelle) pour toutes les disciplines associées non seulement aux énergies bas carbone – nucléaire et renouvelables – mais également dans les domaines en lien avec ses orientations stratégiques (technologies pour la santé, transition numérique, maîtrise des risques, matériaux …) via l’institut national des sciences et techniques nucléaires (INSTN) et, d’autre part, à la formation par la recherche avec plus de 1 700 doctorants et post-doctorants travaillant au sein de ses équipes.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLF – PAP – Budget général / Budget annexe -->
 
 Le CEA contribue au renforcement de la compétitivité de la France, que ce soit à travers sa politique de partenariats industriels (plus de 700 partenaires) ou de création de propriété intellectuelle (premier déposant public de brevets en Europe), et d’entreprises innovantes (plus de 250 start-ups créées depuis 1972).
 
@@ -7952,7 +7738,6 @@ Le CEA a pour principal objectif de contribuer dans toute la diversité de ses a
 En soutien au développement des filières industrielles des nouveaux systèmes énergétiques, le CEA œuvre à deux horizons temporels. D’abord, il concentre ses efforts de recherche technologique sur un nombre limité de filières (photovoltaïque, batteries et hydrogène) pour lesquelles il apporte une valeur ajoutée significative dans un objectif de reconquête industrielle et de souveraineté nationale. Ces travaux de recherche dans le domaine des NTE portent sur l’ensemble de la chaîne de valeur, du matériau au composant, jusqu’à son intégration dans un système.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 233 -->
 
 Des approches transverses, telles que la simulation numérique ou l’économie circulaire des matières, permettent de structurer et d’accélérer l’éco-innovation des composants, des systèmes et des procédés. Les synergies entre les activités nucléaire et NTE sont renforcées afin d’exploiter au mieux les complémentarités qui peuvent exister avec la biologie, la chimie, la physique fondamentale dans des actions qui visent à préparer les ruptures de demain. A titre d’exemple, des travaux ont débuté sur optimisation de l’interconversion énergétique, notamment vers la production d’hydrogène et à plus long terme la production de molécules d’intérêt.
 
@@ -7965,7 +7750,6 @@ Le CEA s’attache, aux côtés de ses partenaires académiques, cliniques et in
 Le CEA s’est fortement impliqué dans la dynamique créée par le plan France 2030, notamment dans le cadre du projet « NextGen FDSOI » et en accompagnement de l’action autour du nucléaire innovant (accompagnement des start-up lauréates de l’appel à projet). Il est copilote des dix PEPR de stratégies d’accélération suivants : Hydrogène décarboné, Technologies quantiques, Cybersécurité, Batteries, Technologies avancées pour les systèmes énergétiques, Électronique 5G et futures technologies de réseaux de télécommunications, Intelligence artificielle, Cloud, Biothérapie et bioproduction de thérapies innovantes, en outre il participe à des projets sur sept autres PEPR de stratégies d’accélération. En complément, le CEA est copilote des huit PEPR exploratoires suivants : DIADEM, O2R, ATLASea, LUMA, NUMPEX, SPIN, SUPRAFUSION et MEDOOC.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p234-t239 pages=234 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -8001,7 +7785,6 @@ Le CEA s’est fortement impliqué dans la dynamique créée par le plan France 
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 235 -->
 
 <!-- tableau id=p235-t162 pages=235 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -8041,7 +7824,6 @@ La gouvernance du CIRAD s’appuie principalement sur trois instances : un conse
 Le CIRAD comprend 29 unités de recherche parmi lesquelles des unités mixtes de recherche (UMR), des unités propres de recherche (UPR), et une unité de services (US), réparties dans trois départements scientifiques : Systèmes biologiques (BIOS), Performances des systèmes de production et de transformation tropicaux (PERSYST) et Environnements et sociétés (ES).
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLF – PAP – Budget général / Budget annexe -->
 
 Depuis ses directions régionales établies dans les pays tropicaux et méditerranéens, dans l’outre-mer français, à Montpellier et Paris, le CIRAD mène des activités de coopération avec plus d’une centaine de pays. Celles-ci s’appuient sur un portefeuille de près de 900 projets conduits chaque année. Les outre-mer occupent une place importante au sein de l’établissement tant par le nombre de salariés qui y travaillent (environ 350) que par la diversité des projets menés, l’étendue des partenariats et la présence d’infrastructures innovantes.
 
@@ -8060,7 +7842,6 @@ L’action du CIRAD dans ce cadre s’articule autour de trois axes stratégique
 - Enfin, le troisième axe est centré sur le renforcement de la gouvernance et de la politique de moyens, afin de garantir la soutenabilité à long terme du CIRAD. Le COMP met en exergue l’attractivité de l’établissement pour recruter de nouveaux talents. Tout en réaffirmant l’engagement social, humain et environnemental du CIRAD, notamment par la réduction de l’empreinte écologique de ses infrastructures et de ses activités, le COMP acte également plusieurs mesures de modernisation et de simplification de la gestion et de la gouvernance, parmi lesquelles le renforcement de la visibilité pluriannuelle de l’équilibre économique et la mise en place d’un comité d’audit des risques. Ce comité, opérationnel depuis la mi-2025, est chargé de sécuriser et pérenniser les actions de l’établissement. Ces objectifs apparaissent déterminants pour garantir la continuité de la soutenabilité financière du CIRAD.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 237 -->
 
 ##### Participation de l’opérateur au plan de relance
 
@@ -8095,7 +7876,6 @@ Dans le cadre du plan France Relance, le CIRAD a bénéficié d’un budget de 2
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p238-t162 pages=238 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -8141,7 +7921,6 @@ L’établissement a pour missions :
 Par essence, le CNRS mène une politique dynamique et ambitieuse visant à effectuer une recherche fondamentale au meilleur niveau international, et à la mettre au service de la société. Le CNRS a ainsi identifié trois composantes de la société qu’il cible en priorité : les grands défis sociaux, le monde économique et l’aide à la décision et à la compréhension. Le CNRS conduit de manière complémentaire des recherches thématiques dans tous les champs du savoir et des recherches interdisciplinaires et pluridisciplinaires. Cette politique est mise en œuvre au niveau des instituts mais aussi par des actions transverses dans le cadre de la direction générale déléguée à la science, notamment au sein de la mission pour les initiatives transverses et interdisciplinaires (MITI). Des outils adéquats (appels à projets, colloques, accompagnement des chercheurs, des unités, des réseaux) permettent de détecter et de soutenir des projets émergents et/ou à risques et de se positionner sur les défis identifiés et les questions scientifiques du futur.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 239 -->
 
 L’action du CNRS s’inscrit par ailleurs pleinement dans les priorités du plan France 2030. À titre d’exemple, le CNRS pilote ou copilote plus de 2/3 de tous les programmes et équipements prioritaires de recherche (PEPR) qui ont été lancés, et particulièrement l’intégralité des 22 PEPR dits « exploratoires ». Il s’est également vu confier en 2024 l’une des sept agences de programmes : « Climat, biodiversité, sociétés durables ».
 
@@ -8166,7 +7945,6 @@ En matière immobilière, le CNRS poursuivra en 2026 la mise en œuvre des orien
 - l’adaptation des locaux d’activités aux évolutions des organisations et des modes de travail ;
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLF – PAP – Budget général / Budget annexe -->
 
 - l’amélioration de la performance environnementale et sobriété énergétique, en ligne avec les ambitions de la transition écologique.
 
@@ -8204,7 +7982,6 @@ En matière immobilière, le CNRS poursuivra en 2026 la mise en œuvre des orien
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 241 -->
 
 <!-- tableau id=p241-t162 pages=241 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -8235,7 +8012,6 @@ En support de ces fonctions, pour en assurer l’efficacité, GENOPOLE remplit a
 Genopole est un groupement d’intérêt public (GIP) créé en 2002, et dont la convention constitutive a été renouvelée en 2014. Il est composé de douze membres : l’État (représenté par le ministère de l’Enseignement supérieur et de la Recherche), la Région Île-de-France, le département de l’Essonne, la communauté d’agglomération Grand Paris Sud, la ville d’Évry-Courcouronnes, l’Université Paris-Saclay, l’Université d’Évry Paris-Saclay, le Commissariat à l’énergie atomique et aux énergies alternatives (CEA), l’Institut national de la santé et de la recherche médicale (Inserm), l’association française contre les myopathies-Téléthon, le Centre hospitalier sud-francilien et la société d’économie mixte Genopole. La gouvernance et le pilotage stratégique de Genopole ont fait l’objet d’un large travail de réflexion en 2024 et 2025, incluant plusieurs études et évaluations, dans la perspective du renouvellement de la convention constitutive du groupement en février 2026. Genopole appuie son pilotage stratégique sur deux conventions d’objectifs et de moyens portant sur la période 2024-2026, signées l’une avec la Région Île-de-France et l’autre avec la Communauté d’agglomération Grand Paris-
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLF – PAP – Budget général / Budget annexe -->
 
 Sud, ainsi que sur une convention cadre de partenariat avec l’Université Paris-Saclay signée en 2024 avec pour objectif de renforcer les liens, développer la coordination et la concertation, et définir les conditions d’une collaboration plus étroite et plus structurée.
 
@@ -8274,7 +8050,6 @@ Après le doublement de ses capacités d’incubation en 2025, Genopole assurera
 - Acteur d’activités de vie de site et d’animation de campus (interface labos / entreprises)
 
 <!-- p. 243 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 243 -->
 
 Avoir une vie de campus et des activités d’animation dynamiques et de qualité sont des éléments essentiels pour créer les synergies et asseoir l’identité unique d’un cluster. Ils permettent la mise en relation des différents acteurs du cluster, : restaurant interentreprises, l’espace d’animation « L’Escale », la crèche, les activités Gen’envie ainsi que des initiatives comme les Welcome Sessions.
 
@@ -8301,7 +8076,6 @@ La force d’un cluster réside aussi dans sa capacité à faciliter les échang
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p244-t162 pages=244 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -8337,7 +8111,6 @@ L’institut est structuré autour des composantes suivantes :
 - le volet appui à la recherche composé de l’agence comptable et de directions fonctionnelles : Direction des ressources humaines, Direction administrative juridique et financière, Direction de la communication,
 
 <!-- p. 245 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 245 -->
 
 Direction des affaires européennes et internationales, Direction du développement, de la valorisation et des partenariats économiques.
 
@@ -8403,7 +8176,6 @@ Par ailleurs, l’Institut polaire français Paul-Émile Victor (IPEV), l’IFRE
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p246-t432 pages=246 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -8428,7 +8200,6 @@ Par ailleurs, l’Institut polaire français Paul-Émile Victor (IPEV), l’IFRE
 Fondé en 1945, l’Institut national d’études démographiques (INED) est un établissement public à caractère scientifique et technologique (EPST) régi par les articles R.327-1 et suivants du Code de la Recherche, placé sous la tutelle des ministères chargés de la recherche et des affaires sociales. Acteur incontournable de la recherche en sciences de la population, au niveau national comme au niveau international, ses travaux visent à décrire et à comprendre les dynamiques démographiques, qu’il s’agisse de fécondité, de formation et dissolution des unions, de mobilités et migrations ou de mortalité. Ils interrogent aussi les rapports de genre, les équilibres entre les générations, ainsi que les inégalités sociales ou territoriales. Si une part importante des recherches portent sur la France, l’INED accorde une place essentielle à la comparaison internationale et dispose d’une longue tradition d’études sur les pays du Sud. L’appartenance disciplinaire des chercheurs de l’INED est plurielle (démographie, sociologie, économie, histoire, géographie, statistique, anthropologie ou épidémiologie).
 
 <!-- p. 247 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 247 -->
 
 Conformément à ses missions, l’INED conduit des travaux de recherche en sciences de la population, assure le transfert et la diffusion des connaissances au grand public, et contribue à la formation par et à la recherche en accueillant et encadrant des doctorants. En application de l’article L.2214-3 du Code de la Santé publique et dans le respect des dispositions de l’article L.2212-10, l’Institut établit chaque année, en liaison avec l’Institut national de la santé et de la recherche médicale (INSERM) le bilan de la situation démographique de la France et analyse les statistiques relatives aux interruptions volontaires de grossesse (IVG). Ces analyses font notamment l’objet d’un article de conjoncture publié chaque année dans la revue Population.
 
@@ -8443,7 +8214,6 @@ L’INED dispose de deux infrastructures d’enquêtes pluridisciplinaires et l�
 Sur le plan européen, l’INED est partenaire de deux projets inscrits sur la feuille de route du European Strategy Forum on research infrastructure (ESFRI). Il s’agit du projet GUIDE (Growing Up in Digital Europe : Eurocohort) qui ambitionne de mettre en place la première cohorte d’enfants à l’échelle européenne ; et le Programme Generations and
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLF – PAP – Budget général / Budget annexe -->
 
 Gender (GGP) qui analyse les interactions entre rapports de genre, relations intergénérationnelles et parcours familiaux, et qui est également reconnu comme une infrastructure nationale via Progedo. L’INED joue un rôle d’animation dans la structuration du champ des sciences de la population en France à travers des partenariats académiques et de formation. Le laboratoire d’excellence iPOPs « individus, POPulations, sociétés » porté par l’INED en association avec plusieurs universités françaises, en est une illustration marquante. Il bénéficie d’un financement prolongé jusqu’en décembre 2026. L’INED est également co-porteur avec l’université Paris 1 Panthéon-Sorbonne de l’École des Hautes Études en Démographie (HED), lauréate du programme d’investissements d’avenir, qui réunit six universités, huit écoles doctorales et dix unités de recherche. L’Institut est également partenaire de l’EHESS dans le cadre de l’EUR Gender and sexuality studies (GSST) et de l’EUR Paris graduate school of Economics (PGSE) de la Paris School of Economics. L’INED se distingue également par une production éditoriale riche. Ses Éditions disposent d’un catalogue ancien et diversifié, et d’une politique de traduction pionnière. La revue trimestrielle bilingue Population s’impose comme une référence scientifique tandis que le bulletin Population et sociétés, diffusé chaque mois, joue un rôle essentiel de vulgarisation et bénéficie d’une forte reprise médiatique. Six collections d’ouvrages complètent ce dispositif éditorial. Le site Internet de l’INED, consulté près de 4 millions de fois par an, renforce encore sa visibilité auprès du grand public. Sa refonte, en cours, sera finalisée d’ici la fin de l’année 2025.
 
@@ -8460,7 +8230,6 @@ Plusieurs projets de recherche retenus en 2025 bénéficieront d’un lancement 
 L’année 2026 sera également celle du bilan du Contrat d’objectifs et de performance (COP) 2021-2025 : ce bilan permettra de mesurer le degré d’atteinte des objectifs réalisés et de définir de nouvelles orientations pour la période 2026-2030. Ces perspectives déjà largement élaborées dès 2025 s’articuleront autour d’un projet scientifique consolidé et de stratégies renforcées en matière de coopération scientifique nationale et internationale, de formation, de diffusion et de valorisation des connaissances, d’édition et de communication ainsi que d’organisation interne. Dans la continuité des orientations précédentes, l’INED visera à maintenir un haut niveau de coopération scientifique, à stabiliser la qualité et le volume de formation doctorale, à renforcer l’appui aux acteurs publics, et à poursuivre la modernisation de son organisation dans une logique de responsabilité sociale et environnementale.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 249 -->
 
 <!-- tableau id=p249-t192 pages=249 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -8506,7 +8275,6 @@ L’année 2026 sera également celle du bilan du Contrat d’objectifs et de pe
 L’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public national à caractère scientifique et technologique placé sous la tutelle conjointe du ministre chargé de la recherche et du ministre chargé de l’agriculture. Les missions d’INRAE sont définies par les articles R. 831-1 à R. 831-14 du code rural et de la pêche maritime. L’institut a pour missions de réaliser, d’organiser et de coordonner, à son initiative ou à la demande de l’État, tous travaux de recherche scientifique et technologique dans les domaines de l’agriculture, de l’alimentation, de la forêt, de l’environnement, de l’eau, de la biodiversité, de la bioéconomie, de l’économie circulaire, de la gestion durable des territoires et des risques dans les champs de compétence précités.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -8519,7 +8287,6 @@ Par l’intermédiaire notamment de ses deux filiales, l’INRAE Transfert et Ag
 L’INRAE s’implique également de manière significative pour soutenir l’innovation via 2 consortiums de maturation et de prématuration entre la filiale INRAE Transfert, des SATT et des universités. INRAE est partenaire dans 19 PUI (pôles universitaires d’innovation).
 
 <!-- p. 251 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 251 -->
 
 L’INRAE est membre fondateur de l’Université Paris Saclay et partenaire de 34 sites universitaires au niveau national. Afin de valoriser, pour le bénéfice du collectif les acquis de l’ancien Agreenium, l’INRAE est en outre l’hébergeur de la structure de coopération et d’animation de l’enseignement supérieur agronomique.
 
@@ -8550,7 +8317,6 @@ Afin de mieux répondre à certaines attentes sociétales fortes, ces orientatio
 - OP3. Accroître l’attractivité et l’efficience d’INRAE en s’appuyant sur la dynamique RSE.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 PLF – PAP – Budget général / Budget annexe -->
 
 L’année 2026 sera à la fois la dernière année du contrat d’objectifs 2022-2026 entre l’établissement et ses ministères de tutelle et l’année de préparation du prochain contrat d’objectifs.
 
@@ -8599,7 +8365,6 @@ Enfin, l’agence de programmes Agralife pilotée par l’INRAE orchestrera le l
 Compte de résultat Le montant des subventions de l’État indiqué dans le compte de résultat prévisionnel, correspond à la somme des SCSP des deux ministères de tutelle (P.142 et 172) , aux recettes de l’ANR, à l’imputation des crédits des programmes 113, 181, 206 et à des subventions globalisées correspondant à des subventions PAC.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 253 -->
 
 Situation patrimoniale Le montant de la ligne « financement de l’actif par l’État » (14 M€) correspond aux crédits du P. 348 (non-inscrits en LFI) relevant de l’appel à projet performance et résilience des bâtiments de l’État.
 
@@ -8635,7 +8400,6 @@ Dans ce contexte, la mission principale d’Inria est de contribuer à la souver
 Pour réaliser ces missions, Inria conçoit sa stratégie et la met en œuvre au cœur d’un écosystème de partenaires, académiques (au premier rang desquels les universités), économiques (entrepreneurs, entreprises de la base industrielle nationale, capital-risque) ou acteurs publics en charge de politiques publiques transformées par le numérique, dont la politique de Défense. De par son histoire, son mode d’organisation en projets et les transformations engagées en 2018, une valeur ajoutée majeure d’Inria est de pouvoir être un des moteurs de cet écosystème, qui recouvre aussi une diversité d’écosystèmes territoriaux. L’ambition d’Inria doit être l’impact collectif de cet écosystème, que cet impact soit scientifique ou technologique, économique via l’innovation, sur les politiques publiques, de leur conception à leur mise en œuvre, ou encore sur la disponibilité pour la Nation de compétences numériques de qualité et en nombre. C’est tout le sens de la construction de l’Agence de programmes Numérique - algorithmes, logiciels, usages dans le numérique confiée à Inria par l’État en 2024.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 PLF – PAP – Budget général / Budget annexe -->
 
 Pour répondre à cette ambition, le socle de la légitimité d’Inria et sa crédibilité reposent sur sa capacité à être un institut de recherche au meilleur niveau international dans les sciences et technologies du numérique, informatique et mathématiques appliquées, engagé dans la compétition mondiale. Gouvernance et pilotage stratégique
 
@@ -8672,7 +8436,6 @@ L’année 2026 sera caractérisée par la poursuite de la mise en œuvre du COM
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 255 -->
 
 <!-- tableau id=p255-t176 pages=255 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -8706,7 +8469,6 @@ L’INSERM est entièrement dédié à la recherche biologique, médicale et à 
 C’est dans un contexte de profondes mutations et de crise sanitaire qui nécessitaient d’adapter l’action de l’Institut aux nouveaux défis de la recherche biomédicale qu’ils soient fondamentaux, conceptuels, technologiques ou cliniques, que le contrat d’objectifs, de moyens et de performance (COMP) pour 2021 - 2025 a été établi. Signé le 4 février 2022 en présence des deux ministres de tutelles, ce contrat vise à donner une nouvelle impulsion à la recherche en biologie santé. Il matérialise une vision partagée de la recherche biomédicale et en particulier de la feuille de route de l’INSERM ainsi que l’engagement à la rendre concrète. Il s’inscrit dans les missions de l’Institut et dans les orientations stratégiques définies par ses tutelles, notamment par la loi de programmation de la recherche et la stratégie nationale de santé ainsi que le plan France 2030. Il fait également écho à la priorité donnée à la santé publique et à la prévention et reprend les objectifs de l’axe dédié à la recherche dans la stratégie nationale de santé, que ce soit en matière de développement des connaissances, de soutien aux innovations médicales, technologiques et organisationnelles ou encore d’accélération de l’innovation numérique.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 PLF – PAP – Budget général / Budget annexe -->
 
 Le contrat, qui est le miroir opérationnel du Plan stratégique de l’INSERM, décline quatre priorités qui sont encore poursuivies en 2025, assorties d’actions et de moyens dédiés : 1. Renforcer le continuum de la recherche en santé, tout en favorisant les recherches en rupture 2. Renforcer la capacité de l’INSERM à mettre en œuvre ses choix en synergie avec ses partenaires publics et privés sur le territoire, à l’Europe et à l’international
 
@@ -8725,7 +8487,6 @@ A ce titre, l’INSERM participe activement au pilotage des volets recherche de 
 L’INSERM est également fortement impliquée dans la structuration de la recherche française, et de sa valorisation, via les programmes d’Investissements d’avenir/France 2030 en participant à plus de 150 actions dont la mise en œuvre d’infrastructures nationales en biologie-santé pour lesquelles l’INSERM coordonne HIDDEN, F-CRIN, Ingestem et France Cohortes ; d’Instituts Hospitalo-Universitaires (IHU), de cohortes, des Instituts de Recherche Technologique (IRT), de démonstrateurs préindustriel étroitement associés aux projets portés par les universités (Initiatives d’excellence (IDEX) et de laboratoires d’excellence (LABEX)) dans les domaines concernant l’institut. De la même manière, l’INSERM participe très activement à la mutualisation de la recherche au niveau européen au travers des projets financés par l’union européenne (UE) pour lesquels on peut mettre en avant les partenariats public-privés portés par les programmes européens IMI (Innovative Medicines Initiative) et les programmes d’excellence scientifique ERC. Depuis le lancement du 9e programme cadre de l’Union européenne (UE) pour la recherche et l’innovation, Horizon Europe, l’INSERM est présent dans 247 projets dont 129 coordinations (72 ERC, 54 Marie Skłodowska-Curie, 67 Cluster santé…). En 2024, les équipes INSERM ont ainsi obtenu 12 projets ERC, 21 projets MSC, et au niveau du Cluster santé, l’INSERM représentait 60 % des coordinations françaises des appels 1 et 2 étapes.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 257 -->
 
 Dans le cadre du plan d’investissement France 2030, l’INSERM s’est vu confier le pilotage ou copilotage de l’ensemble des programmes et équipements prioritaires de recherche (PEPR) relatifs à la santé, dont :
 
@@ -8744,7 +8505,6 @@ Par ailleurs, le premier Programme de Coopération Thématique (PCT) Interaging 
 En matière de valorisation, l’INSERM et sa filiale INSERM-Transfert participent activement aux SATT (sociétés d’accélération du transfert de technologie) tout en gérant par ailleurs un portefeuille de brevets conséquent dans le cadre des mandats de valorisation confiés à l’Institut. En 2024, le portefeuille de brevets de l’INSERM à travers sa filiale compte ainsi plus de 2 698 familles de brevets actives avec 206 nouvelles familles de brevets déposées par rapport à 2023 ce qui positionne l’INSERM en Europe comme le 1er déposant dans le secteur pharmaceutique et le 4e déposant concernant le secteur des biotechnologies ainsi que le 1er organisme académique en recherche biomédicale. L’Institut se démarque aussi par sa capacité à amener les découvertes jusqu’à un développement industriel, avec 7 médicaments (dont un traitement pour l’hépatite D) et 1 complément alimentaire (contrôle de l’appétit) récemment mis sur le marché, l’année 2024 ayant entrainé environ 62 M€ de royalties pour l’INSERM et ses partenaires. L’INSERM a contribué par ailleurs en 2024 à la création de 14 nouvelles start-up, portant à près de 168 M€ les fonds levés en 2024 pour l’ensemble des start-up issues de l’INSERM. Le pipeline de l’INSERM comporte aujourd’hui plus de 200 produits en développement dont plus de 90 en phase clinique qui font pour la plupart l’objet d’un partenariat industriel.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Perspectives 2026
 
@@ -8778,7 +8538,6 @@ L’année 2026 devrait être l’occasion de la signature d’un nouveau contra
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 259 -->
 
 <!-- tableau id=p259-t162 pages=259 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -8815,7 +8574,6 @@ Au niveau des projets scientifiques : 54 projets sont en cours (incluant les obs
 Objet d’une collaboration à parité entre la France et l’Italie, la station Concordia constitue l’une des trois seules stations permanentes présentes sur le plateau continental antarctique (les deux autres stations appartiennent aux russes et aux américains). Son exploitation a permis le lancement de projets de recherche à forts impacts sociétaux, en lien en particulier avec les changements climatiques
 
 <!-- p. 260 -->
-<!-- entete-page: 260 PLF – PAP – Budget général / Budget annexe -->
 
 L’Institut polaire participe activement aux travaux du comité de pilotage de l’initiative internationale « Antarctica INSYNC » visant à synchroniser les recherches menées en Antarctique et dans l’océan Austral. La France, via le CNRS et l’Institut polaire français, est actuellement moteur dans les réflexions prospectives.
 
@@ -8840,7 +8598,6 @@ La rénovation et la modernisation de la station côtière antarctique Dumont d�
 Le 30 juin 2025 a été annoncée l’intégration de l’Institut polaire français au sein de l’IFREMER sous la forme d’une direction dédiée en 2027. Cette intégration s’accompagne du renforcement de la mission de coordination de l’animation scientifique de la recherche polaire confiée au CNRS, et s’exprimera notamment en matière de prospective et de développement d’une vision programmatique.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 261 -->
 
 <!-- tableau id=p261-t205 pages=261 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -8877,7 +8634,6 @@ Le 30 juin 2025 a été annoncée l’intégration de l’Institut polaire fran�
 (1) LFI et LFR le cas échéant
 
 <!-- p. 262 -->
-<!-- entete-page: 262 PLF – PAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR IRD - Institut de recherche pour le développement
 
@@ -8896,7 +8652,6 @@ La stratégie scientifique de l’institut s’appuie sur des départements scie
 Première action du COMP, le « plan d’orientation stratégique » (POS 2015 - 2031) de l’IRD a été révisé en décembre 2023 pour répondre aux évolutions nationales et internationales, aux enjeux actuels de recherche. Il repose sur 3 piliers : construire ensemble (partenariat avec les Suds), comprendre ensemble (science de la durabilité), transformer ensemble (des solutions durables adaptées aux contraintes locales). Perspectives 2026
 
 <!-- p. 263 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 263 -->
 
 L’année 2026 marquera le lancement du nouveau COMP.
 
@@ -8927,7 +8682,6 @@ Il a également bénéficié de financements dans le cadre des mesures de prése
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p264-t162 pages=264 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -8953,7 +8707,6 @@ Il a également bénéficié de financements dans le cadre des mesures de prése
 # PROGRAMME 193 : Recherche spatiale
 
 <!-- p. 266 -->
-<!-- entete-page: 266 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -8974,7 +8727,6 @@ Dans cet environnement spatial en recomposition, l’État et le CNES ont signé
 Le programme 193 couvre :
 
 <!-- p. 267 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 267 -->
 
 - la subvention du Centre national d’études spatiales pour ses activités nationales et bilatérales. A noter que compte-tenu du caractère intrinsèquement dual des activités spatiales, la coopération avec le ministère des armées est particulièrement importante, et celui-ci finance également le CNES par l’intermédiaire du programme 191 « Recherche duale » (civile et militaire) ;
 
@@ -8987,7 +8739,6 @@ Le programme 193 couvre :
 Par ailleurs, à travers le CNES, la France mène des programmes spatiaux ambitieux en coopération bilatérale directe avec plusieurs autres agences, notamment la NASA aux États-Unis ou d’autres partenaires étrangers (Chine, Inde, Japon, etc.), en tenant compte du contexte géopolitique et de ses orientations en matière de politique extérieure. L’excellence française se traduit par des participations françaises de premier plan aux programmes d’exploration (missions martiennes Perseverance et MMX) ou d’observation de la Terre (Microcarb, CO3D) et de sciences spatiales
 
 <!-- p. 268 -->
-<!-- entete-page: 268 PLF – PAP – Budget général / Budget annexe -->
 
 (SVOM, Athena, etc.). Lors de la troisième conférence des Nations Unies sur l’Océan (UNOC) à Nice en juin 2025, l’Alliance Space4Ocean (S4O) initiée par le CNES et composée de vingt-sept membres fondateurs a officiellement été lancée et vise à mieux connecter le secteur spatial aux acteurs marins et maritimes. Dans ce cadre-là, les partenaires sont invités à réfléchir à de nouvelles missions d’océanographie en coopération.
 
@@ -9014,7 +8765,6 @@ Par ailleurs, à travers le CNES, la France mène des programmes spatiaux ambiti
 ##### INDICATEUR 3.2 : Accompagnement des start-up
 
 <!-- p. 269 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 269 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -9056,7 +8806,6 @@ Remarques relatives aux calculs des indicateurs du PAP 2026
 La production scientifique française constatée par l’Observatoire des sciences et techniques (OST), avec des chiffres quasiment définitifs pour 2023 et encore estimés pour 2024, continue de faire état de bons résultats globaux. Ceux-ci montrent toutefois une tendance à une légère diminution de la part française dans la production mondiale et européenne depuis plusieurs années, qui est matérialisée également dans les cibles des prochaines années et dont une des raisons provient de l’intérêt et de l’investissement croissants dans le domaine spatial des pays en Europe et dans le monde, comme indiqué dans les rapports annuels de performance précédents. Malgré l’arrêt en opérations de missions comme INSIGHT (sismologie martienne) ou MEGHATROPIQUES (étude du cycle de l’eau), le renouvellement de la contribution française en coopération à des missions d’ampleur, comme EUCLID (étude la matière noire) ou SVOM (lancée en mi-2024 pour l’étude des sursauts gamma) qui commencent à produire des résultats scientifiques, permet d’entretenir un bon positionnement des équipes françaises en termes de publications. Les lancements en 2025 de BIOMASS (suivi de végétation), Microcarb (mesure du CO2 dans l’atmosphère) et du sondeur atmosphérique IASI-NG sur METOP-SG ouvrent de belles perspectives.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 PLF – PAP – Budget général / Budget annexe -->
 
 Le programme alimente un secteur de recherche qui, quoique concurrentiel, est un domaine dans lequel la France reste un acteur de référence avec une valeur d’indicateur de « reconnaissance scientifique », très bonne depuis plusieurs années. Celui-ci illustre ainsi la grande qualité des publications et des recherches effectuées au niveau des organismes français. La communauté scientifique française contribue par exemple à de nombreux résultats scientifiques de premier plan au niveau international à l’aide des données du James Webb Space Telescope, de GAIA en science de l’univers ou encore de la mission SWOT en océanographie.
 
@@ -9095,7 +8844,6 @@ Mode de calcul : Somme des montants contractualisés avec des acteurs français 
 Limites et biais connus :
 
 <!-- p. 271 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 271 -->
 
 La disponibilité des données sur Galileo et Copernic peut constituer une difficulté dans la consolidation de cet indicateur
 
@@ -9114,7 +8862,6 @@ L’accès à l’espace est un élément essentiel à toute politique spatiale.
 Les indicateurs choisis s’appliquent, en conséquence, aux lanceurs mis en œuvre depuis le Centre spatial guyanais par l’opérateur européen Arianespace. Ils reflètent la compétitivité et la complémentarité des systèmes de lancement européens.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -9152,7 +8899,6 @@ Les indicateurs de performances de coûts et délais des principaux projets en d
 Pour autant, plusieurs bonnes nouvelles sont à signaler avec des aboutissements majeurs concernant des projets très novateurs : celui de la mission franco-chinoise SVOM, d’étude des sursauts gamma, qui fonctionne très bien depuis sa mise en orbite mi-2024, ou encore ceux des lancements de Microcarb, des satellites CO3D (constellation optique 3D) ainsi que du premier instrument IASI-NG (Interféromètre Atmosphérique de Sondage Infrarouge Nouvelle Génération) sur METOP-SG1 (satellite Eumetsat) cet été 2025, montrant une fois de plus, la qualité du management des projets opérés par le CNES. Ces résultats, encore assez satisfaisants, ne doivent toutefois pas faire oublier les difficultés techniques inhérentes à des programmes spatiaux innovants qui sont assimilables à des développements de prototypes, comme sur la mission MMX (retour d’échantillons de Phobos) avec la JAXA qui a décidé d’en décaler le lancement de deux années, ainsi que la complexité apportée par des coopérations multiples comme sur ATHENA (mission scientifique d’étude de l’univers « chaud et énergétique ») ou LISA (étude des ondes gravitationnelles) dont l’ESA a essayé de maîtriser les surcoûts. Les cibles au-delà de 2025 de ces deux sous-indicateurs, en termes de coûts (< 5 % de surcoût) et de délais (6 mois), restent en ligne avec les objectifs du Contrat d’Objectifs et de Performances État-CNES actuel mais continuent d’être ambitieuses dans un contexte industriel et d’évolution des coûts qui reste pénalisant et handicape dans la durée le coût complet à achèvement des projets.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 273 -->
 
 #### INDICATEUR transversal *
 
@@ -9198,7 +8944,6 @@ L’année 2024 marque donc un renouveau en ce qui concerne la souveraineté eur
 L’année 2025 sera encore une période transition pour l’exploitation des lanceurs Ariane 6 ainsi que VEGA C, ce dernier n’étant plus opéré par Arianespace suite aux accords du sommet européen de Séville fin 2023. S’agissant d’Ariane 6, deux lancements commerciaux ont été réussis à mi-2025, pour satellite français de défense CSO3 ainsi que satellite météorologique Metop-SG-A1 d’EUMETSAT. Une paire de lancements est encore prévue en 2025 avec en particulier 2 satellites Galileo et une grappe de satellites pour la mégaconstellation de télécommunication Kuiper. Trois lancements de VEGA C sont prévus au cours de 2025, dont les deux premiers ont déjà permis de lancer avec succès le satellite scientifique BIOMASS (pour cartographier la biomasse), ainsi que les missions CO3D d’observation de la Terre et Microcarb (précurseur de mesure du CO2).
 
 <!-- p. 274 -->
-<!-- entete-page: 274 PLF – PAP – Budget général / Budget annexe -->
 
 Pour les raisons explicitées ci-avant, le coût du kilogramme lancé (indicateur 2.2) pour l’année 2024 ne peut pas être représentatif et n’adresserait que VEGA C. Le résultat de cet indicateur est amené à évoluer après la phase de transition de 2025-2026. Engagé dès 2014, le programme Ariane 6 permettra à l’Europe de disposer d’un lanceur plus compétitif qu’Ariane 5 et mieux adapté à l’évolution des missions. Ce nouveau lanceur devrait ainsi permettre un gain au kilo lancé de près de 40 % et servir aussi les orbites basses. La cible de 13 000 € au kilogramme, à atteindre par l’opérateur Arianespace à l’horizon 2027, permet de refléter cette baisse attendue du prix moyen du lancement qui devrait permettre à la filière européenne des lanceurs de rester compétitive dans un marché de plus en plus concurrentiel.
 
@@ -9237,7 +8982,6 @@ Celle-ci s’explique en particulier par une activité de lancements conjoncture
 Toutefois, les réussites du vol inaugural d’Ariane 6 à l’été 2024 et du retour en vol de Vega-C fin 2024, ainsi que les succès des vols du premier semestre 2025 permettent d’entrevoir une amélioration si les objectifs de montée en cadence de ces nouveaux lanceurs sont au rendez-vous. Sur les prochaines années, le Centre Spatial Guyanais (CSG) poursuit également sa transformation pour accueillir des futurs micro et mini-lanceurs.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 275 -->
 
 Il en va de même concernant le marché commercial des systèmes orbitaux, même si les prévisions pour 2025 et au-delà, dans le domaine des télécommunications comme de l’observation de la Terre, demeurent encore hypothétiques en fonction notamment de l’évolution du contexte international et de la concurrence. A l’horizon de 2026-2027, les premiers FLEXSAT devraient cependant être livrés en orbite à leurs clients ainsi que les premiers satellites de démonstrations LEO-PNT (positionnement et navigation par satellite en orbite basse) commandés par l’ESA aux industriels Thales Alenia Space France et GMV-Espagne.
 
@@ -9280,7 +9024,6 @@ Valeur estimée ne pouvant être affermie que l’année suivante, avec les dép
 Le soutien à la préparation du futur est une très haute priorité du CNES depuis de nombreuses années, qui est réaffirmée dans les objectifs stratégiques du Contrat d’objectifs et de performance (COP) État-CNES 2022-2025. En plus des crédits du programme budgétaire P193, ce thème de préparation du futur bénéficie par ailleurs ces dernières années de financements apportés par les mises en œuvre du volet spatial du Plan de relance et de France 2030 mais aussi de recettes pour des activités d’innovation et des programmes préparatoires tels que l’avant-projet IRIS en Défense.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 PLF – PAP – Budget général / Budget annexe -->
 
 Ces crédits additionnels expliquent d’ailleurs la forte augmentation en termes de soutien à la préparation du futur depuis 2022, alors que la cible fixée par le COP État-CNES 2022-2025 prévoit un investissement moyen de 370 M€ par an sur cette période. L’exécution des actions décidées du volet spatial du plan France 2030 devrait aider à maintenir sur le court terme un niveau élevé le financement de la préparation du futur (examiné ici en crédits de paiement). Par ailleurs, l’innovation et la préparation du futur resteront sans aucun doute une des très fortes priorités du prochain Contrat d’Objectifs et de performance État-CNES.
 
@@ -9319,12 +9062,10 @@ Depuis la mise en place en place en 2022 d’un Comité des nouveaux entrants au
 Par ailleurs, les ESABIC-nord et sud, dont la création a été motivée par le CNES, ainsi que l’accélérateur SpaceFounders, qui a été fondé par le CNES et le DLR, ou encore le dispositif Tech the Moon, en lien avec les sujets d’exploration, continuent de soutenir l’incubation de plusieurs dizaines de jeunes pousses.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 277 -->
 
 Compte-tenu de l’effort de renouvellement des différentes initiatives exposées ci-dessus, l’excellent résultat 2023 s’est poursuivi en 2024 avec 79 start-up encore soutenues. Au vu de la conjoncture économique globale, la cible pluriannuelle reste en revanche calée sur l’objectif du COP État-CNES actuel, avec une moyenne d’au moins 40 start-up soutenues annuellement dans les prochaines années.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -9377,7 +9118,6 @@ Compte-tenu de l’effort de renouvellement des différentes initiatives exposé
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 279 -->
 
 <!-- tableau id=p279-t222 pages=279 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -9424,7 +9164,6 @@ Compte-tenu de l’effort de renouvellement des différentes initiatives exposé
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -9446,7 +9185,6 @@ Compte-tenu de l’effort de renouvellement des différentes initiatives exposé
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 281 -->
 
 ### Dépenses pluriannuelles
 
@@ -9482,7 +9220,6 @@ Compte-tenu de l’effort de renouvellement des différentes initiatives exposé
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -9510,7 +9247,6 @@ Les principaux programmes (ATHENA, LISA, JUICE ou PLATO notamment) sont menés a
 En complément, le CNES mène des programmes nationaux ou en coopération bilatérale dans le cadre de missions d’ampleur et d’intérêt scientifique majeur telles que MMX (retour d’échantillons de Phobos) avec la JAXA ou Mars2020 avec la NASA pour lesquelles le CNES et ses partenaires académiques et industriels fournissent le plus souvent des ensembles instrumentaux, comme respectivement MIRS servant à l’étude de lunes joviennes ou SUPERCAM embarqué sur le rover Persévérance afin d’analyser l’environnement martien. Les crédits titre 5 pour cette action correspondent à la part de la production immobilisée et investissements du CNES pour les projets de développement de la technologie spatiale au service de la science financés par la subvention pour charge d’investissement introduite au PLF 2026.
 
 <!-- p. 283 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 283 -->
 
 #### ACTION (21,9 %)
 
@@ -9536,7 +9272,6 @@ Les activités concernées peuvent être menées dans le cadre d’un programme 
 Un des axes forts de cette thématique porte sur la compréhension et le suivi du changement climatique, pour lequel les observations spatiales ont intrinsèquement un apport majeur, permettant de surveiller plus de la moitié des variables climatiques essentielles (ECV). Au-delà des contributions à des programmes d’infrastructure en orbite innovants dans un cadre de coopération bilatérale ou européen, le CNES et ses partenaires au niveau national ont mis en place des pôles de données (Data Terra, Aeris, etc.) afin de permettre une meilleure diffusion des données spatiales et favoriser leur utilisation et le développement de traitement novateurs. Par ailleurs, la France et le CNES ont pris depuis le « One Planet Summit » fin 2017 le leadership au niveau des agences spatiales sur la mobilisation de ces observations pour lutter contre les conséquences du changement climatique avec notamment la mise en place d’un Space Climate Observatory, auquel adhèrent à présent près de 40 organismes et agences spatiales au niveau international, afin de maximiser l’utilisation de la donnée spatiale au profit de cet enjeu sociétal. Les crédits titre 5 pour cette action correspondent à la part de la production immobilisée et investissements du CNES pour les projets de développement de la technologie spatiale au service de l’observation de la Terre financés par la subvention pour charge d’investissement introduite au PLF 2026.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (9,2 %)
 
@@ -9560,7 +9295,6 @@ L’effort technologique entrepris permet également de renforcer la position de
 Les activités de télécommunications peuvent être conduites sous l’égide de l’ESA ou au niveau national. Combiné aux financements des Programmes d’investissements d’avenir (PIA), de France 2030, du plan de relance spatial et aux contributions françaises à l’ESA, le programme multilatéral du CNES sert, entre autres, au développement de la nouvelle génération des satellites de télécommunications. Les travaux de R&D engagés portent sur les plateformes (NEOSAT), la propulsion électrique, les charges utiles Internet très haut débit et le segment sol associé (THD-SAT), les processeurs numériques ou encore les communications optiques et autres technologies permettant d’intégrer une flexibilité d’usage accrue dans les satellites Internet (filières SPACE INSPIRE, ONESAT dont déjà plus d’une douzaine de satellites ont été commandés à Airbus Defence & Space et Thales Alenia Space). Grâce aux efforts de soutien technologique et à la compétitivité, le plus gros satellite géostationnaire commandé en Europe KONNECT VHTS (Very High Throughput Satellite ou satellite de télécommunications de très grande capacité) a été réalisé par Thales Alenia Space pour l’opérateur Eutelsat avec les dernières technologies mises au point en R&D, de même que son segment sol utilisateur en s’ouvrant ainsi un nouveau segment commercial d’avenir. Le marché des télécommunications par satellites reste toutefois fragilisé par une baisse tendancielle de la demande de services de diffusion de télévision par satellite aggravée par les conséquences de la crise sanitaire, puisqu’une partie du modèle économique des opérateurs reposait sur l’expansion des besoins de connectivité en mobilité. En parallèle de commandes de satellites géostationnaires qui peinent à rebondir, la transformation du marché voit également des solutions de méga-constellations de télécommunications en orbite basse se développer comme STARLINK (SpaceX), KUIPER (Amazon) ou encore ONEWEB (conçue par ADS). Enfin, de nouvelles solutions pour l’internet des objets se développent comme par exemple la constellation de nanosatellites KINEIS.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 285 -->
 
 Le programme GNSS (Global Navigation Satellite System) européen « GALILEO » de navigation-localisation-synchronisation, mené initialement conjointement par l’ESA et l’Union Européenne avec son agence EUSPA, marque l’implication de cette dernière dans ce domaine. Depuis 2007, le programme GALILEO est ainsi intégralement financé par l’Union Européenne ; des activités de R&T sont toutefois encore menées sur financement national (par le CNES ou via l’ESA) pour préparer les futures générations de satellites. La constellation GALILEO compte désormais 24 satellites opérationnels en orbite et ses services sont progressivement ouverts avec plus de 3 milliards de smartphones qui sont à présent compatibles avec GALILEO. Plus de deux ans après le lancement de l’appel d’offre – financé par l’Union européenne – pour le premier batch de 12 satellites de deuxième génération, l’ESA a notifié au premier semestre 2021 deux contrats à Airbus Defence & Space et Thales Alenia Space pour un total de 1,6 Md€. GALILEO est complété par le programme européen « EGNOS » qui améliore la qualité et la performance des signaux des constellations de positionnement GNSS. EGNOS apporte une garantie d’intégrité et une précision de mesure suffisante pour autoriser l’usage de ces systèmes par l’aviation civile comme moyen exclusif. Le CNES promeut l’adoption de ces technologies par d’autres secteurs comme le transport ferroviaire ou automobile, le maritime, ou l’agriculture. L’établissement coordonne également des consortia regroupant des entités de nombreux États membres afin de contribuer à la caractérisation et à la surveillance des performances des systèmes stratégiques GALILEO et EGNOS.
 
@@ -9586,7 +9320,6 @@ Les développements et les qualifications des lanceurs « Ariane » et « Vega �
 L’ouverture du CSG, afin d’accueillir des mini et micro-lanceurs en réponse à une diversification des besoins de lancement, a été dernièrement initiée par le démarrage de la réhabilitation de l’ancien pas de tir Diamant, qui doit se poursuivre pour devenir un ensemble multi-lanceurs, en bénéficiant notamment du soutien du volet spatial de France 2030.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (13,7 %)
 
@@ -9620,7 +9353,6 @@ Ces objectifs induisent de partager les besoins et de nouer des partenariats ave
 Enfin, la récente mise en place d’un observatoire d’économie spatiale contribue aux objectifs de réflexion stratégique et de politique industrielle en amont des activités d’innovation et permet de partager des analyses avec les acteurs de l’écosystème. Hormis la station spatiale internationale, qui est un programme international auquel la France contribue principalement au travers de l’ESA, les travaux sont menés essentiellement dans un cadre national.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 287 -->
 
 #### ACTION (8,0 %)
 
@@ -9668,12 +9400,10 @@ Toutes deux font l’objet de développements délégués par EUMETSAT à l’ES
 Les États contribuent au prorata de leur PNB, il n’y a pas de retour géographique contrairement à l’ESA. Les industriels français sont particulièrement bien placés sur les nouvelles générations de satellites en cours de développement : MTG et METOP-SG. Fruit d’un accord avec EUMETSAT, le CNES exerce par ailleurs la maîtrise d’ouvrage du sondeur atmosphérique IASI-NG au profit de ce dernier programme, dont une partie du développement a été financée par la programmation budgétaire propre du CNES, couverte par les actions ci-dessus.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 PLF – PAP – Budget général / Budget annexe -->
 
 S’ajoutent à cela quelques programmes facultatifs, tels que JASON-CS (satellite océanographique altimétrique), en coopération entre EUMETSAT, l’ESA et l’Union européenne et qui a été lancé fin 2020.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 289 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -9708,7 +9438,6 @@ S’ajoutent à cela quelques programmes facultatifs, tels que JASON-CS (satelli
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 290 -->
-<!-- entete-page: 290 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p290-t142 pages=290 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -9728,7 +9457,6 @@ S’ajoutent à cela quelques programmes facultatifs, tels que JASON-CS (satelli
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 291 -->
 
 ## Opérateurs
 
@@ -9761,7 +9489,6 @@ Il établit ainsi quatre priorités stratégiques au service des grands enjeux d
 - Soutenir la compétitivité de l’écosystème spatial, et plus particulièrement l’industrie nationale des satellites et du secteur applicatif. Pour cela, il est proposé de favoriser l’innovation et l’expérimentation de technologies disruptives, de faire émerger de nouveaux usages et services en développant une économie de la donnée, d’augmenter l’offre en moyens et plateformes techniques et d’accompagner la diversification des acteurs de l’écosystème.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 PLF – PAP – Budget général / Budget annexe -->
 
 - Et s’engager pour un monde durable, avec l’ambition de mettre en œuvre la stratégie de responsabilité sociale de l’établissement, alignée sur l’agenda 2030 de l’ONU, de réduire l’empreinte environnementale du CNES et de consolider nos actions en ce sens grâce à nos programmes d’observation de la Terre et au développement de l’observatoire spatial du climat.
 
@@ -9776,7 +9503,6 @@ Au niveau de l’accès à l’espace, des jalons importants de développement d
 En matière de défense et d’autonomie stratégique, plusieurs jalons importants seront franchis. Le programme dual de production massive et à forte revisite de modèles numériques de surface CO3D, développé avec Airbus Defence & Space, fournira ses premiers volumes de données. Les nanosatellites YODA, destinés à démontrer une capacité de protection de satellites stratégiques en préparation au programme à effet majeur ARES, seront en fin de développement pour un lancement au plus tôt. Une troisième station sol miniMUM sera déployée à La Réunion, consolidant ainsi la couverture et la résilience du réseau. Le CNES poursuivra également son soutien à la DGA dans la préparation des futures capacités opérationnelles de défense CELESTE et IRIS, ainsi que dans le déploiement d’une feuille de route technologique hyperspectrale.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 293 -->
 
 S’agissant du domaine scientifique, plusieurs évènements en sciences spatiales, en exploration et en observation de la Terre devraient jalonner l’année. La mission MMX, réalisée avec la JAXA, devrait être lancée pour explorer des lunes de Mars et la mission PLATO, inscrite au programme Cosmic Vision de l’ESA et dédiée à la détection d’exoplanètes, pourrait être lancée en toute fin 2026 par une Ariane 62. De même, la campagne ballons Stratéole2 devrait avoir lieu sur cette même période et la mission Sentinel 3C, 3e satellite multi-instruments de ce type pour le programme européen Copernicus, sera lancée au deuxième semestre 2026 afin de prendre le relai de Sentinel 3A, lancé en 2016. La mission d’observation de la Terre TRISHNA, développée en coopération avec l’Inde, abordera quant à elle sa dernière phase réalisation et le CST recevra les premières parties instrumentales de la mission LISA, troisième grande mission du programme Cosmic Vision, pour y être testées.
 
@@ -9791,7 +9517,6 @@ Enfin, l’accent continuera d’être mis sur l’innovation et le développeme
 Dans le prolongement des précédents Programmes d’investissement d’avenir (PIA), le plan France 2030 a pour objectif de renforcer la compétitivité industrielle nationale et de soutenir l’émergence des technologies stratégiques de demain. Placé sous l’autorité du Premier ministre, il est piloté par le Secrétariat général pour l’investissement (SGPI), en coordination avec les filières, les ministères concernés et les opérateurs de l’État. Afin de consacrer l’ambition spatiale française et de l’ancrer pleinement dans la dynamique de la ’nouvelle aventure spatiale’, un volet spatial spécifique du plan France 2030 a été doté d’une enveloppe de 1,35 milliard d’euros (objectif 9). La convention signée le 30 septembre 2022 entre l’État, Bpifrance et le CNES désigne ces deux institutions comme opérateurs associés pour le compte de l’État. Elles assurent conjointement, sous l’autorité du Comité de pilotage, le déploiement et l’instruction des dispositifs de soutien aux projets, en cohérence avec une feuille de route définie avec l’ensemble des ministères parties prenantes. Depuis 2022, près d’une trentaine d’appels à manifestation d’intérêt, d’appels d’offres et d’appels à propositions ont été publiés, conformément aux priorités gouvernementales. Trois domaines stratégiques d’intervention structurent principalement ce volet : l’accès autonome à l’espace (petits lanceurs, services de lancement, systèmes de sauvegarde), les constellations (connectivité, observation de la Terre, signaux), les nouveaux marchés du spatial (services en orbite, surveillance de l’espace, climat, valorisation des données…). Le volet spatial de France 2030 est désormais presque entièrement engagé contractuellement ou en passe de l’être. À ce jour, une trentaine de dispositifs pilotés par le CNES et Bpifrance (appels à projets, appels d’offres, etc.) ont permis le financement de près de 120 projets, pour un montant d’engagements supérieur à 1,2 milliard d’euros (décisions du Premier ministre – DPM). Il revient désormais aux entreprises sélectionnées de mettre en œuvre les projets retenus. Continuant à être moteurs, le CNES – pour la commande publique – et Bpifrance – pour les subventions – assureront un suivi rigoureux des activités en cours, en lien étroit avec le comité de pilotage ministériel. Un bilan des effets sur l’écosystème spatial sera effectué notamment dans le cadre des études d’impact pilotées par le SGPI.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p294-t241 pages=294 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -9840,7 +9565,6 @@ Dans le prolongement des précédents Programmes d’investissement d’avenir (
 # PROGRAMME 190 : Recherche dans les domaines de l'énergie, du développement et de la mobilité durables
 
 <!-- p. 298 -->
-<!-- entete-page: 298 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -9869,7 +9593,6 @@ Les travaux sont menés en partenariat étroit avec les milieux industriels et a
 Dans le domaine de l’aéronautique civile, le programme soutient des recherches à long terme, déterminantes pour les performances notamment environnementales des appareils de nouvelle génération et pour la compétitivité de l’ensemble de la filière aéronautique française. L’industrie aéronautique se caractérise par la longueur de ses cycles et l’intensité capitalistique des projets, le marché seul ne peut dès lors répondre aux besoins de financement des industriels pour les phases de recherche technologique et de développement. Les soutiens sont accordés sous forme soit de subventions à la recherche, soit d’avances récupérables. La filière française et européenne dispose d’un pouvoir de marché représentant la moitié de la flotte mondiale : son impact sur la décarbonation du transport aérien mondial est donc considérable. L’aéronautique est le premier poste excédentaire de notre balance commerciale et l’un des tout premiers contributeurs à la création d’emplois industriels sur notre territoire, offrant en outre des emplois à haute valeur ajoutée (techniciens et ingénieurs).
 
 <!-- p. 299 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 299 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -9900,7 +9623,6 @@ Dans le domaine de l’aéronautique civile, le programme soutient des recherche
 ##### INDICATEUR 5.3 : Montant d’autofinancement des dépenses de R&T de la filière aéronautique civile
 
 <!-- p. 300 -->
-<!-- entete-page: 300 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -9950,7 +9672,6 @@ Nombre de publications d’après l’OST – année N-2
 Le calcul est en compte de présence sur les instituts de recherche du programme pour assurer la robustesse de l’indicateur au niveau du programme (compte de présence : dès qu’un article comporte une adresse des opérateurs du P190, il compte pour une publication pour le programme).
 
 <!-- p. 301 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 301 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -10005,7 +9726,6 @@ Montant des recettes provenant des industriels concernés (contrats de collabora
 Le nouvel indicateur « NTE » correspond dans la nomenclature au segment « Énergies non nucléaires décarbonées hors bioénergie et matières et matériaux ».
 
 <!-- p. 302 -->
-<!-- entete-page: 302 PLF – PAP – Budget général / Budget annexe -->
 
 Sous-indicateur 2.1.3 concernant l’IFPEN dans les NTE :
 
@@ -10054,7 +9774,6 @@ IFPEN
 Mode de calcul  :
 
 <!-- p. 303 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 303 -->
 
 Numérateur : le chiffre d’affaires réalisé par l’IFPEN au titre de l’ensemble des redevances qu’il perçoit.
 
@@ -10112,7 +9831,6 @@ L’indicateur 3.1.2 consiste en un ratio entre les coûts dits de SENEX (« sur
 Sous-indicateur 3.1.1 :
 
 <!-- p. 304 -->
-<!-- entete-page: 304 PLF – PAP – Budget général / Budget annexe -->
 
 Afin de renforcer la maîtrise des coûts, délais et performance des projets, le CEA poursuit ses actions pour expertiser finement le coût à terminaison en amont du lancement des grands projets d’investissements, en particulier sur les volets risques et planning en prenant en compte le retour d’expériences des projets terminés.
 
@@ -10150,7 +9868,6 @@ Précisions méthodologiques
 Sous-indicateurs 4.1.1 et 4.1.2 :
 
 <!-- p. 305 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 305 -->
 
 Source des données :
 
@@ -10187,7 +9904,6 @@ L’objectif n° 5 porte sur l’efficacité globale de l’action de soutien de
 L’indicateur 5.1 mesure la part des crédits de soutien dédiés à la préparation technologique et au développement des avions de transport « zéro émission » ou « ultra sobres », afin de rendre compte du niveau de contribution de l’action à la décarbonation de l’aviation, et plus généralement à la réduction des impacts climatiques et environnementaux du secteur. En effet, les avions de transport (régionaux et commerciaux) représentent environ 95 % des émissions de CO2 du secteur et, du fait de leur altitude de vol, leurs émissions génèrent également des effets « non-CO2 » sur le climat, à travers notamment la formation de traînées de condensation. La nécessité de soutenir les autres segments de l’aviation (hélicoptères, aviation d’affaires et légère) dans leurs efforts de transition écologique reste néanmoins établie. L’indicateur 5.2 comptabilise les brevets déposés dans le cadre des travaux de R&D soutenus, afin de rendre compte du potentiel de valorisation de ces travaux sous forme d’innovation technologique. Il s’agit d’un indicateur usuel de performance des travaux de R&D, utilisé aussi bien par les acteurs industriels que par les acteurs académiques.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 PLF – PAP – Budget général / Budget annexe -->
 
 L’indicateur 5.3 porte sur le montant d’autofinancement par la filière de ses dépenses de recherche et technologie (R&T), dans le but de mesurer l’effet de levier de l’action sur l’investissement privé des industriels dans la R&T. L’évolution de cet indicateur doit permettre de démontrer l’effet incitatif du financement public vis-à-vis du financement privé ou, autrement dit, l’absence d’effet de substitution.
 
@@ -10230,7 +9946,6 @@ La cible de 75 % a été atteinte sur l’ensemble du Plan de relance et ensuite
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 307 -->
 
 Précisions méthodologiques
 
@@ -10275,7 +9990,6 @@ L’indicateur est validé par la DGAC qui vérifie la cohérence des données c
 Selon les données récentes issues des plans moyen terme (PMT) des principaux industriels de la filière, l’effort d’autofinancement s’est intensifié depuis 2022 et restera très important sur les cinq prochaines années, en cohérence avec les fortes ambitions de la filière sur la préparation technologique des prochaines générations d’aéronefs « bas carbone ». Compte tenu de cette dynamique forte et d’une baisse du taux soutien global à R&T après les années exceptionnelles de France Relance, les cibles de l’indicateur pour les années 2026 et 2027 sont élevées et un important effort d’autofinancement devrait se maintenir jusqu’en 2028, lorsque la phase de préparation de programme approchera de son terme.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -10323,7 +10037,6 @@ Selon les données récentes issues des plans moyen terme (PMT) des principaux i
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 309 -->
 
 <!-- tableau id=p309-t128 pages=309 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : CREDITS DE PAIEMENTS
@@ -10367,7 +10080,6 @@ Selon les données récentes issues des plans moyen terme (PMT) des principaux i
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p310-t222 pages=310 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -10390,7 +10102,6 @@ Selon les données récentes issues des plans moyen terme (PMT) des principaux i
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 311 -->
 
 <!-- tableau id=p311-t143 pages=311 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -10416,7 +10127,6 @@ Selon les données récentes issues des plans moyen terme (PMT) des principaux i
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p312-t222 pages=312 -->
 - **Titre** : TAXES AFFECTEES PLAFONNEES
@@ -10429,7 +10139,6 @@ Selon les données récentes issues des plans moyen terme (PMT) des principaux i
 En 2026, une part (175 M€) de la taxe sur les installations nucléaires de base sera affectée au Commissariat à l’énergie atomique et aux énergies alternatives (CEA) pour contribuer au financement du projet de réacteur Jules Horowitz (RJH), en complément des crédits budgétaires détaillés dans ce projet annuel de performance. Pour rappel, ce réacteur permettra de tester le comportement des matériaux sous irradiation, renforçant ainsi les connaissances associées au fonctionnement des réacteurs actuels et futurs.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 313 -->
 
 ## Justification au premier euro
 
@@ -10466,7 +10175,6 @@ En 2026, une part (175 M€) de la taxe sur les installations nucléaires de bas
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
@@ -10490,7 +10198,6 @@ Le programme 190 voit sa maquette modifiée comme suit :
 Ces évolutions permettent de rationaliser la maquette budgétaire, en rapprochant les établissements publics de leurs directions de tutelle et en facilitant les synergies et la gestion.
 
 <!-- p. 315 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 315 -->
 
 ### Dépenses pluriannuelles
 
@@ -10528,7 +10235,6 @@ Ces évolutions permettent de rationaliser la maquette budgétaire, en rapprocha
 Les crédits de soutien à la recherche aéronautique civile représentent la totalité des engagements antérieurs à couvrir. En effet, le programme est pour l’essentiel constitué de subventions pour charges de service public versées en AE=CP.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -10563,7 +10269,6 @@ La construction aéronautique est un secteur à haute intensité technologique e
 Par ailleurs, compte tenu du duopole Airbus-Boeing, la filière française et européenne dispose d’un pouvoir de marché représentant la moitié de la flotte mondiale et plus encore sur les appareils court- et moyen-courriers. Son impact sur la décarbonation du transport aérien mondial est donc considérable. La décarbonation de la flotte contribuera également à la prospérité économique de notre pays, puisque l’aéronautique est le premier poste excédentaire de notre balance commercial et l’un des tout premiers contributeurs à la création d’emplois industriels sur notre territoire.
 
 <!-- p. 317 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 317 -->
 
 #### SOUS-ACTION
 
@@ -10592,7 +10297,6 @@ De mi 2020 à fin 2024, au titre du Plan de relance et de France 2030 :
 - 13 % en valeur, soit environ 360 M€ de soutien (720 M€ d’activité d’innovation), bénéficient en part directe à des PME et ETI. Ce montant est en croissance depuis 2020 et atteint 20 % en 2024. De plus, 40 % des paiements reçus par les intégrateurs reviennent en sous-traitance à des PME-ETI.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 PLF – PAP – Budget général / Budget annexe -->
 
 Devant les enjeux d’accélération des efforts de préparation technologique de l’avion bas carbone, d’inclusivité et de compétitivité de la filière ainsi que d’ouverture aux acteurs, le Gouvernement poursuit son soutien à la feuille de route du CORAC pour l’avion bas carbone.
 
@@ -10628,7 +10332,6 @@ L’action 15 « Charges nucléaires de long terme des installations du CEA » e
 La programmation du CEA relative à ses activités d’assainissement et de démantèlement prend principalement en compte les investissements nécessaires pour les équipements et installations dédiées à la reprise du terme source mobilisable (TSM) non directement évacuable, la disponibilité et le coût des filières de gestion définitive des déchets, ainsi que les évolutions des données d’entrées pour le déroulement des opérations. Ce TSM s’entend comme la quantité de matière radioactive susceptible d’être impliquée dans un accident ou incident. La stratégie du CEA mise en œuvre depuis 2018 consiste à suivre une logique de priorisation par ordre décroissant du terme source mobilisable. Pour les prochaines années, le CEA identifie cinq enjeux majeurs : (i) la poursuite et la fin des évacuations des principaux termes sources évacuables, (ii) la poursuite ou le lancement des réalisations des prérequis pour l’évacuation des principaux termes sources « non directement évacuables », (iii) le renforcement de l’avancement sur les chantiers de démantèlement principaux, (iv) la consolidation des filières de traitement d’effluents et de déchets irradiants et (iv) la fin de la réversibilité de certaines installations du CEA. L’élaboration de la programmation du CEA se base sur des hypothèses sous-jacentes à son cadrage financier, à savoir le maintien de la subvention versée au CEA (action 15 du programme 190) correspondant au montant de 780 M€ courants.
 
 <!-- p. 319 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 319 -->
 
 #### ACTION (31,5 %)
 
@@ -10656,7 +10359,6 @@ Le CEA est également engagé dans la construction du projet du réacteur Jules 
 Pour les systèmes nucléaires de deuxième et de troisième générations, les activités du CEA sont entièrement dédiées au soutien des acteurs industriels de la filière nucléaire pour assurer l’exploitation des réacteurs du parc actuel et des usines du cycle du combustible, jusqu’aux déchets. Au-delà de l’exploitation actuelle, l’objectif est d’améliorer la sûreté des installations industrielles, accroître la compétitivité et envisager l’exploitation des réacteurs et des usines du cycle associées jusqu’à une durée de vie de 60 ans et au-delà, dans le respect des règles de sûreté. Ces activités contribuent au maintien de la compétitivité et de la disponibilité du parc nucléaire français actuel.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 PLF – PAP – Budget général / Budget annexe -->
 
 Concernant le cycle du combustible, la R&D menée par le CEA pour le compte des industriels du nucléaire vise à améliorer les procédés d’extraction utilisés par Orano, à optimiser le fonctionnement des usines de traitement des combustibles usés de La Hague et de fabrication de combustibles recyclés de Mélox ainsi qu’à caractériser pour EDF et l’Agence nationale pour la gestion des déchets radioactifs (ANDRA) le comportement sur le long terme des déchets. Dans une perspective à moyen terme, le CEA étudie une option de multi-recyclage des combustibles en réacteurs à eau pressurisée (REP). En ce qui concerne les réacteurs de puissance intermédiaire, le CEA développe un programme sur les concepts de SMR pour des usages non électrogènes purs, tels que la production d’hydrogène ou des applications calogènes industrielles, usages pouvant être combinés à une production électrique.
 
@@ -10686,7 +10388,6 @@ Le CEA vise à accompagner et accélérer la transition énergétique en contrib
 Dans le domaine des NTE, le CEA concentre ses efforts de recherche technologique sur les filières du photovoltaïque, des batteries et de l’hydrogène pour lesquelles il apporte une valeur ajoutée technologique et scientifique significative. Ces travaux de recherche portent sur l’ensemble de la chaîne de valeur, du matériau jusqu’à son intégration dans un système. Ces développements s’inscrivent dans une logique d’économie circulaire des matières et d’écoconception, en s’appuyant sur des analyses de cycle de vie et des études approfondies en technico-économie. L’ambition des projets portés par le CEA est à court et moyen termes de réaliser le transfert des développements technologiques aux industriels de la filière NTE dans un objectif de relocalisation industrielle en France et en Europe.
 
 <!-- p. 321 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 321 -->
 
 En 2026, cette subvention financera entre autres les activités suivantes de R&D dans le domaine des NTE :
 
@@ -10707,7 +10408,6 @@ Les actions de l’IFPEN se déploient selon trois axes structurants : la recher
 L’établissement élabore et propose des solutions technologiques innovantes, démontrées et efficaces pour accompagner la triple transition écologique, énergétique et numérique. Les solutions bas-carbone développées peuvent prendre la forme de technologies, de procédés, de produits, de logiciels, d’équipements ou de services. L’éco-conception et les analyses de cycle de vie sont des dimensions systématiquement prises en compte dans les développements de technologies. L’IFPEN agit de la recherche fondamentale à la recherche appliquée, du dépôt de brevet à la mise sur le marché des innovations, de la formation des ingénieurs d’aujourd’hui à l’acquisition des compétences pour demain. Les travaux de l’IFPEN sont menés en partenariat étroit avec les milieux industriels et académiques, comme dans le cadre de ses instituts Carnot ou à travers son implication dans les stratégies d’accélération pour l’innovation, avec le copilotage de trois programmes et équipements prioritaires de recherche (PEPR).
 
 <!-- p. 322 -->
-<!-- entete-page: 322 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits alloués pour 2026 participeront au financement des activités détaillées ci-dessous. Recherche et innovation en énergie :
 
@@ -10738,7 +10438,6 @@ Recherche et innovation en mobilité : L’établissement mènera des travaux vi
 Recherche et innovation en environnement : Face à l’enjeu climatique et aux impacts négatifs des activités humaines sur l’environnement et la disponibilité des ressources, L’IFPEN mènera des travaux dans les domaines suivants :
 
 <!-- p. 323 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 323 -->
 
 - Le captage et l’utilisation ou le stockage du CO2 : il s’agira de poursuivre le développement de procédés de captage du CO2, d’optimiser son transport et son stockage dans le sous-sol et d’assurer l’intégrité des sites notamment grâce à des outils de surveillance des gaz. Les voies de transformation du CO2 en produits chimiques d’intérêt (carburants, plastiques) seront également investiguées ;
 
@@ -10761,7 +10460,6 @@ L’IFPEN conduit une politique de soutien à la création ou au développement 
 Formation des acteurs de la transition énergétique et écologique : Cette activité est assurée par IFP School, école d’ingénieurs partie intégrante de l’IFPEN. IFP School délivre à des étudiants et jeunes professionnels une formation de niveau Master ou Doctorat leur permettant de relever les défis techniques, économiques et environnementaux des secteurs de l’énergie et de la mobilité durable. L’École apporte aux élèves les compétences et l’expertise nécessaires pour être immédiatement opérationnels dès l’obtention du diplôme. IFP School poursuivra l’adaptation et l’amélioration permanente de son offre de formation et de ses méthodes pédagogiques, afin de répondre à l’évolution des besoins de l’industrie en lien avec la transition écologique et aux attentes des étudiants.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -10809,12 +10507,10 @@ Formation des acteurs de la transition énergétique et écologique : Cette acti
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 325 -->
 
 Le PLF 2026 prévoit un plafond d’emplois de 1 666 ETPT sous plafond pour l’IFPEN, soit un schéma d’emplois de -20 ETP par rapport à la LFI 2025.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -10845,7 +10541,6 @@ La stratégie de l’IFPEN est approuvée et suivie par le conseil d’administr
 - Le conseil de perfectionnement d’IFP School qui évalue notamment l’évolution de l’offre de formation, l’orientation des programmes et les réformes pédagogiques. Le comité exécutif oriente et contrôle l’ensemble des dispositifs stratégiques et opérationnels. Cette instance est composée de la direction générale, des directeurs des centres de résultats, de la directrice scientifique, de la directrice des ressources humaines, ainsi que du directeur de la direction des sciences et technologies du numérique, du digital office et du système d’information.
 
 <!-- p. 327 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 327 -->
 
 ##### Perspectives 2026 :
 
@@ -10868,7 +10563,6 @@ L’établissement co-pilote les PEPR MOBIDEC dédié à la digitalisation et à
 - 30 projets ciblés, en exécution ou en cours de contractualisation intégrés dans les différents PEPR, dont 9 dans SPLEEN, 7 dans B-BEST, et 3 dans MOBIDEC ;
 
 <!-- p. 328 -->
-<!-- entete-page: 328 PLF – PAP – Budget général / Budget annexe -->
 
 - 12 projets obtenus en réponse à des appels à projets de différents PEPR (hydrogène décarboné, batteries, TASE, Diadem, One Water, SPLEEN, B-BEST, Recyclage) ;
 
@@ -10897,7 +10591,6 @@ Autres dispositifs En marge de ces axes principaux, l’IFPEN a bénéficié d�
 - Au titre de l’appel à projets « Rénovation thermique établissements publics Recherche et Enseignement Supérieur ».
 
 <!-- p. 329 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 329 -->
 
 <!-- tableau id=p329-t142 pages=329 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -10941,7 +10634,6 @@ Autres dispositifs En marge de ces axes principaux, l’IFPEN a bénéficié d�
 # PROGRAMME 192 : Recherche et enseignement supérieur en matière économique et industrielle
 
 <!-- p. 332 -->
-<!-- entete-page: 332 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -10968,7 +10660,6 @@ Le soutien à l’innovation et au transfert de technologies est essentiel dans 
 Le soutien aux PME innovantes constitue également un pilier essentiel de l’intervention de l’État en matière de soutien à l’innovation. Ainsi, l’objectif 2 du programme 192 vise au renforcement de leur compétitivité et à leur développement, au travers du dispositif « Jeunes entreprises innovantes » (JEI) qui accorde une exonération de cotisations sociales et d’impôt sur les sociétés ou sur le revenu à destination des entreprises créées récemment et à forte intensité de R&D. Le Crédit d’impôt innovation (CII), réservé aux PME, leur permet de bénéficier d’un crédit d’impôt de 20 % des dépenses nécessaires à la conception et/ou à la réalisation de prototypes ou d’installations pilotes de produits nouveaux, dans la limite d’une assiette de dépenses de 400 000 € par an et par entreprise. Elle est complémentaire aux financements par subventions, avances remboursables ou prêts notamment mis en œuvre par Bpifrance dans le cadre du plan France 2030.
 
 <!-- p. 333 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 333 -->
 
 Au-delà du soutien à l’innovation, un second axe d’action de l’État consiste à soutenir la formation et la recherche. Cet axe est mis en œuvre par plusieurs établissements publics sous tutelle du ministère de l’économie, des finances et de l’industrie (MEFI), qui :
 
@@ -10989,7 +10680,6 @@ Le programme 192 soutient d’autres établissements sur lesquels le MEFI exerce
 ##### Le Laboratoire national de métrologie et d’essais (LNE) est à la fois un laboratoire de référence pour la mise au point de méthodes de mesures, d’analyses et d’essais pour les autorités publiques et un prestataire de services agissant
 
 <!-- p. 334 -->
-<!-- entete-page: 334 PLF – PAP – Budget général / Budget annexe -->
 
 dans un cadre commercial et concurrentiel. Il réalise des études, des recherches et des prestations relatives à la qualité et à la sécurité des produits industriels. En 2026, les projets dans lesquels le LNE s’impliquera en particulier sont les suivants :
 
@@ -11016,7 +10706,6 @@ dans un cadre commercial et concurrentiel. Il réalise des études, des recherch
 ##### INDICATEUR 1.5 : Taux d'insertion des diplômés dans les 6 mois suivant l'obtention du diplôme
 
 <!-- p. 335 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 335 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -11051,7 +10740,6 @@ Source des données : consolidation des informations apportées par les organism
 Mode de calcul : l’ensemble des ressources consacrées à la recherche comprend d’une part les ressources propres en recherche et d’autre part la partie de la subvention pour charges de service public qui est affectée aux activités de recherche des écoles.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 PLF – PAP – Budget général / Budget annexe -->
 
 Les ressources propres en recherche comprennent les ressources sur financement privé et les ressources sur financement public (financement public des projets de recherche par l’ANR, l’État ou les collectivités locales dans les pôles de compétitivité, par l’Union européenne dans le cadre du programme Horizon 2020, abondement Institut Carnot, etc.). Les ressources propres sur financement privé comprennent principalement des contrats de recherche avec les entreprises, des recettes de valorisation de la recherche, les dotations apportées aux écoles par des fondations et le financement de chaires de recherche par les entreprises.
 
@@ -11097,7 +10785,6 @@ Cet indicateur, ainsi que l’indicateur 1.1 sur les contrats de recherche et pa
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 337 -->
 
 Précisions méthodologiques
 
@@ -11152,14 +10839,12 @@ Source des données : Ces indicateurs sont calculés sur la base de réponses ob
 Mode de calcul : Le ratio concerne les jeunes ingénieurs et managers diplômés des écoles en année n-1 et divise le nombre de ces diplômés qui sont en activité (CDI, CDD thèse ou volontariat) sur le total des diplômés.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
 La cible des années 2026 à 2028 est fixée à 94 %, en léger recul par rapport à l’année 2025, étant donné la dégradation conjoncturelle du marché de l’emploi des jeunes ingénieurs, constatée au niveau national par la Conférence des grandes écoles.
 
 <!-- p. 339 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 339 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -11196,7 +10881,6 @@ La cible des années 2026 à 2028 est fixée à 94 %, en léger recul par rappor
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p340-t222 pages=340 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -11222,7 +10906,6 @@ La cible des années 2026 à 2028 est fixée à 94 %, en léger recul par rappor
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 341 -->
 
 <!-- tableau id=p341-t143 pages=341 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -11248,7 +10931,6 @@ La cible des années 2026 à 2028 est fixée à 94 %, en léger recul par rappor
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -11283,7 +10965,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 343 -->
 
 Les principales mesures fiscales contribuant au soutien de l’innovation sont :
 
@@ -11296,7 +10977,6 @@ Le PLFSS 2025 a relevé le seuil d’intensité en R&D pour être éligible au d
 - Réduction d’impôt au titre de la souscription de parts de fonds communs de placement dans l’innovation. Ce dispositif permet à des personnes physiques de bénéficier d’une réduction d’impôt sur le revenu égale à 18 % du montant des souscriptions en numéraire de parts de FCPI dans les limites annuelles de 12 000 € pour un célibataire et 24 000 € pour un couple dans la limite du plafonnement global des niches fiscales par foyer fiscal qui s’élève à 10 000 €. Les porteurs de parts doivent s’engager à conserver les parts pendant 5 ans et répondre à certaines conditions comme ne pas détenir plus de 10 % du fonds et, directement ou indirectement, plus de 25 % des droits dans les bénéfices des sociétés dont les titres figurent à l’actif du fonds. Les FCPI ont vocation à investir dans les sociétés innovantes et à soutenir la recherche industrielle nationale. Depuis la loi de finances du 29 décembre 2015, le périmètre des sociétés éligibles à la réduction d’impôt dans le cadre des FCPI a été recentré sur les seules PME au sens de la réglementation européenne. L’article 12 de la loi de finances pour 2025 a porté ce taux à 25 % pour les FCPI agréés entre le 1er janvier 2024 et le 31 décembre 2025. Cependant, cette disposition nécessite toutefois l’aval de la Commission européenne. Elle s’appliquera donc aux versements effectués à compter d’une date fixée par décret, qui ne peut être postérieure de plus de deux mois à la date de réception par le Gouvernement de la réponse de la Commission européenne. Pour rappel, ce taux majoré de 25 % s’est déjà appliqué aux versements effectués du 9 mai au 31 décembre 2021, du 18 mars au 31 décembre 2022 et du 12 mars 2023 au 31 décembre 2023. Il n’avait pas été reconduit par la loi 2023-1322 du 29 décembre 2023 et avait donc cessé de s’appliquer pour les versements réalisés à compter du 1er janvier 2024.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 PLF – PAP – Budget général / Budget annexe -->
 
 Deux nouvelles mesures créées par l’article 48 de loi n° 2023-1322 de finances pour 2024 constituent un volet du dispositif IR-PME prévu à l’article 199 terdecies-0 A du CGI (dépense n° 110216 du programme 134) dans le domaine de l’innovation :
 
@@ -11309,7 +10989,6 @@ Ainsi, sont visées les trois catégories de jeunes entreprises innovantes : les
 - Réduction d’impôt sur le revenu au titre des souscriptions au capital de jeunes entreprises innovantes qui réalisent un pourcentage de dépenses de recherche supérieur à 30 % (dépense n° 110271). Ce dispositif instaure une réduction d’impôt sur le revenu pour les contribuables qui souscrivent au capital des jeunes entreprises innovantes qui réalisent un pourcentage de dépenses de recherche supérieur ou égal à 30 %. Pour le calcul de la réduction d’impôt, les versements sont retenus dans la limite annuelle de 50 000 € pour les contribuables célibataires, veufs ou divorcés et de 100 000 € pour les contribuables mariés ou liés par un Pacs et soumis à imposition commune.
 
 <!-- p. 345 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 345 -->
 
 ## Justification au premier euro
 
@@ -11327,7 +11006,6 @@ Ainsi, sont visées les trois catégories de jeunes entreprises innovantes : les
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -11352,7 +11030,6 @@ Ainsi, sont visées les trois catégories de jeunes entreprises innovantes : les
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 347 -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -11381,7 +11058,6 @@ Ainsi, sont visées les trois catégories de jeunes entreprises innovantes : les
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -11429,7 +11105,6 @@ Le programme 192 finance également trois autres établissements sur lesquels le
 Ces grandes écoles ont des activités de formation et de recherche, de diffusion de l’innovation et de transfert technologique au service du développement et de la compétitivité des entreprises, notamment petites et moyennes. Elles forment des ingénieurs et des cadres possédant des compétences scientifiques, techniques, humaines et organisationnelles de haut niveau, reconnues dans tous les secteurs d’activité. Qu’elle soit fondamentale ou finalisée, l’activité de recherche des écoles est orientée sur des sujets de rupture intéressant le développement économique et social et est largement menée en partenariat avec les entreprises. La production de résultats scientifiques donne par ailleurs lieu à de nombreuses publications de niveau international.
 
 <!-- p. 349 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 349 -->
 
 Les financements des entreprises s’ajoutent à ceux apportés par l’État, ainsi qu’aux contributions des collectivités locales et aux financements sur projets nationaux et européens.
 
@@ -11468,7 +11143,6 @@ Elle repose désormais sur deux types d’interventions : 1 - des mesures fiscal
 - le développement de la métrologie et la promotion de la qualité dans les entreprises au travers du Laboratoire national de métrologie et d’essais (LNE).
 
 <!-- p. 350 -->
-<!-- entete-page: 350 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits budgétaires présentées dans cette action 02 se ventilent de la façon suivante :
 
@@ -11499,7 +11173,6 @@ Les crédits de l’action « Soutien de la recherche industrielle stratégique 
 Depuis 2019, l’ensemble des projets du FUI sont couverts par le Programme d’investissements d’avenir (PIA), au sein duquel figurent l’ensemble des dispositifs de soutien à la recherche et développement collaborative. À cette occasion, le FUI a été renommé « PSPC-Régions », puis « i-Démo régionalisé » en 2021. Le programme 192 couvre donc uniquement les frais de gestion du paiement des projets qui avaient été sélectionnés et engagés jusque fin 2018. Ces paiements sont opérés par Bpifrance.
 
 <!-- p. 351 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 351 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -11533,7 +11206,6 @@ Depuis 2019, l’ensemble des projets du FUI sont couverts par le Programme d’
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: 352 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -11576,7 +11248,6 @@ Le schéma d’emploi de -8 ETP en 2026 se décline au niveau des opérateurs :
 - -1 ETP pour le GENES.
 
 <!-- p. 353 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 353 -->
 
 ## Opérateurs
 
@@ -11599,7 +11270,6 @@ Recherche et innovation Le Crest est un centre de recherche pluridisciplinaire d
 L’ENSAE-ENSAI Formation continue forme entre 700 et 1 000 stagiaires par an. Sa mission est de dispenser des formations de qualité à destination des professionnels, dans les principaux domaines d’excellence du groupe : la data science, les statistiques, l’économie et la finance. En plus de la centaine de formations courtes proposées en inter ou en intra-entreprises, l’ENSAE-ENSAI Formation continue dispose également de plusieurs cursus certifiants.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 PLF – PAP – Budget général / Budget annexe -->
 
 Enfin, il intervient également dans le domaine de la formation à distance, notamment par le biais d’un « MOOC »[1] développé avec OpenClassrooms.
 
@@ -11640,7 +11310,6 @@ Perspectives 2026 Le contrat d’objectifs et de performances 2022-2026 fixe au 
 L’État contribue au financement du GENES à hauteur de 24 M€ pour 2026, dont 23 M€ et SCSP et 1 M€ au titre des bourses.
 
 <!-- p. 355 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 355 -->
 
 <!-- tableau id=p355-t162 pages=355 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -11673,7 +11342,6 @@ Positionné sur les enjeux majeurs des transitions numérique, énergétique et 
 En 2024, les écoles du groupe comptaient 15 763 élèves, dont 11 926 élèves ingénieurs et 1 601 doctorants. Elles ont délivré 5 408 diplômes, dont 3 123 diplômes d’ingénieur et 337 diplômes de manager, 878 diplômes de master, 638 mastères spécialisés et 411 doctorats.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 PLF – PAP – Budget général / Budget annexe -->
 
 La proximité avec les entreprises et l’ouverture internationale garantissent un excellent taux de placement des étudiants, y compris pour les doctorants dont la majorité s’oriente vers les secteurs industriels et économiques. Les écoles ont été pionnières dans le développement de la formation d’ingénieur par la voie de l’apprentissage ou de la formation continue diplômante. Plus de 30 % des ingénieurs et managers diplômés par les écoles en sont issus.
 
@@ -11700,7 +11368,6 @@ Les objectifs ambitieux des contrats d’objectifs et de performance (COP) 2018-
 Les écoles du Groupe participent aux programmes du PIA et de France 2030 (l’Institut Mines-Télécom est par exemple co-leader du projet PEPR 5G et Réseaux du futur avec le CEA et le CNRS, du projet RéCLasSIF (Réseau des Campus Labellisés Solutions Industrie du Futur) avec les Arts et Métiers) et lauréat de l’AAP « Compétences et Métiers d’Avenir » (CMA). Elles sont également très impliquées dans le programme cadre de recherche et de développement technologique Horizon Europe de l’Union européenne et comptent plusieurs lauréats de bourses prestigieuses ERC (European Research Council) ; elles participent enfin à plusieurs pôles de compétitivité dans le cadre de politiques mettant en valeur le développement des territoires.
 
 <!-- p. 357 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 357 -->
 
 ##### Perspectives 2026
 
@@ -11748,7 +11415,6 @@ L’État contribue au financement du GMT à hauteur de 289 M€ pour 2026, dont
 (1) LFI et LFR le cas échéant
 
 <!-- p. 358 -->
-<!-- entete-page: 358 PLF – PAP – Budget général / Budget annexe -->
 
 Le plafond d’emploi du GMT est de 2877 ETPT pour l’année 2026, avec un schéma d’emploi 2026 de -4 ETP. Le GMT prévoit 1556 ETPT hors plafond pour 2026.
 
@@ -11779,7 +11445,6 @@ Dans le Schéma prévisionnel de stratégie immobilière (SPSI) 2021-2025 du LNE
 La gouvernance du LNE est assurée par un conseil d’administration composé de 21 membres : 7 représentants de l’État, 7 personnalités qualifiées représentant les activités scientifiques, industrielles et économiques et commerciales, ainsi que 7 représentants du personnel. Un commissaire du Gouvernement est placé auprès du LNE. Comme indiqué ci-dessus, les actions menées par le LNE sont encadrées par un contrat d’objectifs et de performance. Au-delà du suivi du contrat d’objectifs et de performance, la participation active de la tutelle au conseil d’administration lui permet d’assurer un pilotage stratégique efficace.
 
 <!-- p. 359 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 359 -->
 
 ##### Perspectives 2026
 
@@ -11818,7 +11483,6 @@ La participation du LNE au plan de relance s’est poursuivie en 2025, notamment
 Le niveau de la SCSP qui sera versé au LNE en 2026 est stable par rapport à 2025.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p360-t162 pages=360 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
@@ -11841,7 +11505,6 @@ Le niveau de la SCSP qui sera versé au LNE en 2026 est stable par rapport à 20
 # PROGRAMME 191 : Recherche duale (civile et militaire)
 
 <!-- p. 362 -->
-<!-- entete-page: 362 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -11874,7 +11537,6 @@ Concernant le CEA, les recherches prévues en 2026 portent sur les technologies 
 ##### INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- p. 363 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 363 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -11913,7 +11575,6 @@ Pour le CNES, les montants des projets labellisés « Sécurité et Défense » 
 La cible de l’indicateur est fixée à un niveau correspondant au financement de projets labellisés « Sécurité et Défense ». Elle intègre 100 % de la subvention attribuée au CEA et 80 % du montant de la subvention attribuée au CNES. Les cibles 2023 et suivantes tiennent compte de la valeur moyenne constatée sur les années précédentes et notamment du fait qu’une part de la subvention P191 est affectée au maintien en compétence du personnel du CNES. Si le niveau des crédits en LFI 2025 contribue à un ajustement à la baisse de la cible pour 2026, les cibles pour les années suivantes évoluent à la hausse.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -11950,7 +11611,6 @@ La cible de l’indicateur est fixée à un niveau correspondant au financement 
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 365 -->
 
 <!-- tableau id=p365-t222 pages=365 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -11988,7 +11648,6 @@ La cible de l’indicateur est fixée à un niveau correspondant au financement 
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -12038,7 +11697,6 @@ La cible de l’indicateur est fixée à un niveau correspondant au financement 
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 367 -->
 
 <!-- tableau id=p367-t132 pages=367 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -12059,7 +11717,6 @@ Le ministère des Armées n’est pas chef de file pour les deux opérateurs fin
 Le tableau récapitulatif des subventions de ces opérateurs sera complété par le ministère de l’Enseignement supérieur et de la Recherche dans le projet annuel de performance de leur programme chef de file (programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » pour le CEA, programme 193 « Recherche spatiale » pour le CNES).
 
 <!-- p. 368 -->
-<!-- entete-page: 368 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -12095,7 +11752,6 @@ Le tableau récapitulatif des subventions de ces opérateurs sera complété par
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 369 -->
 
 ### Justification par action
 
@@ -12141,7 +11797,6 @@ Les projets de recherche prévus pour débuter en 2025 et gelés suite aux restr
 - décontamination de la peau : développement de nouvelles solutions de décontamination (liquides, solides ou gels) permettant d’assurer une décontamination de la peau vis-à-vis des agents chimiques par transfert et catalyse, en vue de remplacer la solution actuellement en dotation (gant poudreur) qui n’assure qu’une décontamination par transfert.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 PLF – PAP – Budget général / Budget annexe -->
 
 ##### II - ASPECTS FINANCIERS
 
@@ -12194,7 +11849,6 @@ Pour le PLF 2026, les financements dédiés reviennent à un niveau de 127,7 M�
 L’année 2025 a été marquée par un amendement qui a réduit de 77,4 M€ en AE/CP les ressources du programme 191 en début d’année. Sous le régime des services votés, les engagements nouveaux ont été suspendus. Le scénario de reprise des activités en 2026 sera défini en fin d’année.
 
 <!-- p. 371 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 371 -->
 
 Les principaux projets du programme 191 sont pluriannuels et identifiés dans les documents de programmation budgétaire du CNES :
 
@@ -12232,7 +11886,6 @@ Les principaux projets du programme 191 sont pluriannuels et identifiés dans le
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p372-t154 pages=372 -->
 - **Titre** : ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2
@@ -12276,7 +11929,6 @@ Les travaux du CEA dans le domaine des sciences du vivant couvrent les domaines 
 En ce qui concerne la cybersécurité, les actions se poursuivent autour des trois axes d’effort suivants :
 
 <!-- p. 373 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 373 -->
 
 - le développement d’architectures sécurisées destinées à assurer la cybersécurité des systèmes industriels (sécurité des dispositifs pour l’IoT – Internet of Things ou internet des objets – industriel et systèmes critiques, systèmes avancés de détection d’intrusion réseau basés sur le machine learning) ;
 
@@ -12320,7 +11972,6 @@ Dans le domaine des systèmes énergétiques, les recherches sont orientées sel
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -12362,7 +12013,6 @@ Dans le domaine des systèmes énergétiques, les recherches sont orientées sel
 # PROGRAMME 142 : Enseignement supérieur et recherche agricoles
 
 <!-- p. 376 -->
-<!-- entete-page: 376 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -12385,7 +12035,6 @@ Les formations et les travaux de l’enseignement supérieur agronomique, vété
 L’enseignement supérieur agricole est, par nature, un enseignement professionnalisant, dont l’efficacité est mesurée par l’objectif n° 1 du programme : « Former des ingénieurs, des vétérinaires et des paysagistes répondant aux besoins des milieux économiques, formés aux pratiques de la recherche et ouverts sur l’international ». Des parcours et des référentiels de formation adaptés aux besoins et à la diversité des étudiants (travaux pratiques, formation clinique en milieux hospitaliers vétérinaires, projets, stages en milieu professionnel, apprentissage, innovations pédagogiques, etc.) sont établis sur la base des besoins et enjeux du secteur et d’échanges réguliers avec les opérateurs socio-économiques concernés. Il en résulte un excellent taux net d’emploi après 12 mois dépassant 90 % pour les diplômés de l’enseignement supérieur agricole, dont plus de 70 % en contrat à durée indéterminée.
 
 <!-- p. 377 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 377 -->
 
 Concernant la recherche et le transfert agricoles, l’organisme public de recherche qu’est l’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE), les instituts techniques agricoles et agro-industriels fédérés respectivement au sein des réseaux de l’Association de coordination technique agricole (ACTA) et de l’Association de coordination technique pour l’industrie agroalimentaire (ACTIA), ainsi que les établissements d’enseignement supérieur agricole sont mobilisés pour contribuer à répondre aux enjeux précités, notamment par des collaborations ciblées sous forme d’unités mixtes technologiques (UMT) et par un appui aux politiques publiques.
 
@@ -12402,7 +12051,6 @@ D’autres actions concourant à l’atteinte de cet objectif seront mises en pl
 L’enseignement supérieur agricole s’insère dans les regroupements territoriaux ainsi que dans les dispositifs du Programme d’investissements d’avenir (PIA), devenu France 2030. Les établissements sont membres à part entière, ou associés, aux regroupements de sites et participent à la mise en place des Initiatives d’excellence (Idex) et Initiative-Science-Innovation-Territoire-Économie (I-SITE). Ils contribuent activement aux deux stratégies de France 2030 « Systèmes agricoles durables et équipements agricoles contribuant à la transition écologique » et « Alimentation durable et favorable à la santé ».
 
 <!-- p. 378 -->
-<!-- entete-page: 378 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -12419,7 +12067,6 @@ L’enseignement supérieur agricole s’insère dans les regroupements territor
 ##### INDICATEUR 3.1 : Nombre d’opérations collectives portées par INRAE mobilisant une expertise scientifique en appui aux politiques publiques par an
 
 <!-- p. 379 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 379 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -12465,7 +12112,6 @@ Les diplômés élèves-fonctionnaires sont exclus du calcul.
 Les formations de l’enseignement supérieur agronomique, vétérinaire et de paysage sont reconnues et attractives grâce à leurs excellents taux d’insertion professionnelle et les places obtenues dans les classements thématiques internationaux. Les taux nets d’emploi, 24 mois après la diplomation, dépassent les 95 %. Les cibles pour les prochaines années visent à stabiliser et consolider ces taux d’insertion.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Organiser les formations dans des conditions optimales de coût et de qualité de service
 
@@ -12508,7 +12154,6 @@ Les cibles fixées pour les prochaines années tiennent compte de cette évoluti
 - L’augmentation du nombre d’étudiants
 
 <!-- p. 381 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 381 -->
 
 #### OBJECTIF 3 – Développer la valorisation de la recherche vers les secteurs professionnels et l'appui aux politiques publiques
 
@@ -12556,7 +12201,6 @@ Par ailleurs, deux opérations ont démarré en 2025 et devraient être restitu�
 - Une expertise scientifique collective sur le thème de la diversification des forêts à la demande de l’ADEME, du MASA, du MTBFMP,
 
 <!-- p. 382 -->
-<!-- entete-page: 382 PLF – PAP – Budget général / Budget annexe -->
 
 - Une prospective sur l’émergence des zoonoses aux échelles globale et régionale à la demande du PEPR PREZODE. Un autre projet de prospective sur la gestion des socio-écosystèmes forestiers est en phase d’instruction dans le cadre du PEPR FORESTT, avec un démarrage prévu fin 2026 - début 2027 à la suite de l’expertise sur la diversification des forêts et une restitution en 2028/2029.
 
@@ -12571,7 +12215,6 @@ Des travaux se poursuivent pour la formalisation de nouveaux DPAPP sur les incen
 Pour mémoire, cet indicateur ne rend pas complètement compte de toute la diversité des actions d’appui aux politiques publiques conduites dans les unités de recherche d’INRAE mais seulement de celles directement coordonnées par la direction générale d’INRAE et ayant une dimension collective. Il ne rend pas compte non plus de l’appréciation des pouvoirs publics commanditaires sur l’adéquation de l’appui apporté par rapport aux besoins.
 
 <!-- p. 383 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 383 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -12604,7 +12247,6 @@ Pour mémoire, cet indicateur ne rend pas complètement compte de toute la diver
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p384-t222 pages=384 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -12634,7 +12276,6 @@ Pour mémoire, cet indicateur ne rend pas complètement compte de toute la diver
 <!-- /tableau -->
 
 <!-- p. 385 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 385 -->
 
 <!-- tableau id=p385-t143 pages=385 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -12670,7 +12311,6 @@ Pour mémoire, cet indicateur ne rend pas complètement compte de toute la diver
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -12709,7 +12349,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 387 -->
 
 ## Justification au premier euro
 
@@ -12750,7 +12389,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 Une mesure de transfert de 5 ETPT vers le programme 143 « Enseignement technique agricole » concernant les ingénieurs « chef de projet de partenariat dans l’enseignement agricole ».
 
 <!-- p. 388 -->
-<!-- entete-page: 388 PLF – PAP – Budget général / Budget annexe -->
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
@@ -12795,7 +12433,6 @@ Par catégorie :
 La catégorie A inclut aussi des chargés d’enseignement issus de corps techniques non classés parmi les enseignants.
 
 <!-- p. 389 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 389 -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -12851,7 +12488,6 @@ Le plafond total s’élève à 2 840 ETPT, répartis comme suit :
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 PLF – PAP – Budget général / Budget annexe -->
 
 ##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -12915,7 +12551,6 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 391 -->
 
 <!-- tableau id=p391-t348 pages=391 -->
 - **Titre** : COUTS ENTREE-SORTIE
@@ -12942,7 +12577,6 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 Les mesures statutaires de la réforme de la haute fonction publique (IPEF) concernant les ingénieurs des ponts, des eaux et des forêts (catégorie A) mises en œuvre en 2025, entraînent un coût de 97 000 € en 2026, réparti sur 12 mois. Les mesures indemnitaires associées à cette réforme s’élèvent à 480 000 € pour l’année 2026.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -12978,7 +12612,6 @@ Les mesures statutaires de la réforme de la haute fonction publique (IPEF) conc
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 393 -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -13013,7 +12646,6 @@ Pour le programme142, les engagements non couverts par des paiements corresponde
 - à la régularisation en 2026 des engagements liés aux établissements sous contrat. L’augmentation des AE en 2026 est purement technique et correspond à l’engagement des sommes restant dues au 1e janvier 2026 aux établissements sous contrat. A partir de 2027, les AE ne correspondront plus qu’aux contrats à renouveler dans l’année.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -13054,7 +12686,6 @@ Cette enveloppe, qui représente 20 % des ressources des établissements publics
 Les établissements organisateurs des concours étudiants reçoivent une subvention pour organiser ces concours.
 
 <!-- p. 395 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 395 -->
 
 ##### Gestion des élèves fonctionnaires : AE : 353 000 € CP : 353 000 €
 
@@ -13099,7 +12730,6 @@ Les étudiants de l’enseignement supérieur agricole bénéficient d’aides �
 Contrairement aux bourses, les aides d’urgence et les aides à la mobilité internationale inscrites sur le programme 142 ne concernent que les étudiants inscrits dans un établissement d’enseignement supérieur agricole. Les étudiants inscrits en BTS dans un lycée technique (enseignement supérieur agricole court) émargent à des dispositifs analogues portés par le programme 143 (non gérées par les CROUS). TRANSFERTS AUX AUTRES COLLECTIVITÉS AE : 72 863 571 € CP : 33 067 117 €
 
 <!-- p. 396 -->
-<!-- entete-page: 396 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Financement des établissements supérieurs agricoles sous contrat : AE : 65 323 489 € CP : 26 427 035 €
 
@@ -13128,7 +12758,6 @@ Les crédits financeront la poursuite des travaux de mise en sécurité (réhabi
 Investissements des établissements d’enseignement supérieur publics (CPER) : AE : 8 601 745 € CP : 6 105 071 € Dans le cadre du contrat de plan État-région 2021-2027, l’État à travers le programme 142 s’est engagé à poursuivre le financement de l’entretien, dont la mise aux normes en matière de sécurité, ainsi que le renouvellement du patrimoine immobilier et scientifique des établissements publics d’enseignement supérieur, de façon à préserver la qualité des implantations dans les territoires.
 
 <!-- p. 397 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 397 -->
 
 #### ACTION (7,3 %)
 
@@ -13165,7 +12794,6 @@ De plus, de nombreux chercheurs d’établissements publics, particulièrement d
 Il est prévu une subvention à l’Association de coordination technique agricole (ACTA) et à l’Association de coordination technique pour l’industrie agroalimentaire (ACTIA) d’un montant de 0,7 M€ en AE et en CP. Ces crédits regroupent les moyens budgétaires du ministère affectés à la politique de soutien des activités des instituts techniques agricoles et agro-industriels dans le cadre des contrats d’objectifs signés avec l’ACTA (réseau des instituts techniques agricoles) et l’ACTIA (réseau des instituts techniques agroalimentaires).
 
 <!-- p. 398 -->
-<!-- entete-page: 398 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Bourses de thèses AE : 482 357 € CP : 482 357 €
 
@@ -13184,7 +12812,6 @@ Ils permettent :
 Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performance du présent programme budgétaire.
 
 <!-- p. 399 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 399 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -13226,7 +12853,6 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 400 -->
-<!-- entete-page: 400 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p400-t142 pages=400 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -13246,7 +12872,6 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 401 -->
 
 ## Opérateurs
 
@@ -13265,7 +12890,6 @@ Le ministère de l’Agriculture, de la Souveraineté Alimentaire et de la Forê
 L’ACTA et l’ACTIA animent les réseaux, respectivement des instituts techniques agricole et des instituts techniques agro-industriels dans l’implémentation opérationnelle du nouveau programme national de développement agricole et rural (PNDAR 2022-2027). L’ACTA a été sollicitée pour la mise en œuvre du processus de qualification des instituts techniques agricoles arrivant à échéance en 2023. L’ACTIA, par la mise en œuvre de son contrat d’objectif et de performance (COP), renforce, entre autres, la pertinence et l’efficience de son réseau comme le réseau de référence en recherche technologique agro-alimentaire et réaffirme sa spécificité dans l’écosystème de l’innovation.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p402-t142 pages=402 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13311,7 +12935,6 @@ L’ACTA et l’ACTIA animent les réseaux, respectivement des instituts techniq
 Les dix établissements publics d’enseignement supérieur agricole placés sous la tutelle du ministère chargé de l’agriculture sont des établissements d’enseignement supérieur au sens des articles L. 123-1 et suivants du Code de l’éducation. Ils exercent des missions d’enseignement et de recherche dans les domaines de la formation d’ingénieurs en sciences et techniques agronomiques, environnementales, agroalimentaires, horticoles et forestières, de vétérinaires, de paysagistes, de cadres spécialisés, d’enseignants, de chercheurs prévues à l’article L. 812-1 du Code rural et de la pêche maritime.
 
 <!-- p. 403 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 403 -->
 
 Ils constituent une catégorie particulière d’établissements publics créés en application de l’article L. 812-3 du code rural et de la pêche maritime. Six d’entre eux revêtent la forme d’établissement public à caractère administratif (EPA) régis par les articles R.812-3 à R.812-24 du code rural et de la pêche maritime. Les quatre établissements issus de regroupements d’écoles ont pris la forme d’établissements publics à caractère scientifique, culturel et professionnel (EPSCP). Ces établissements sont constitués sous la forme de « grand établissement », au sens de l’article L.717-1 du code de l’éducation. Leurs règles d’organisation et de fonctionnement sont fixées par un décret en Conseil d’État.
 
@@ -13330,7 +12953,6 @@ Les établissements d’enseignement supérieur agricole publics, énumérés à
 Les établissements publics d’enseignement supérieur sont principalement financés par l’action 01 « Enseignement supérieur » du programme 142. Cette action permet de soutenir leur fonctionnement ainsi que leurs investissements. Par ailleurs, les établissements bénéficient de subventions destinées à favoriser la formation des étudiants par la recherche : ces financements sont attribués à des unités de recherche, soit relevant en propre des établissements, soit associées à des organismes de recherche, formant ainsi des unités mixtes de recherche (UMR). Ces subventions sont inscrites sur l’action 2 « Développement et transfert de technologie ».
 
 <!-- p. 404 -->
-<!-- entete-page: 404 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p404-t142 pages=404 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13385,6 +13007,5 @@ Les établissements publics d’enseignement supérieur sont principalement fina
 (1) LFI et LFR le cas échéant
 
 <!-- p. 405 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 405 -->
 
 Le schéma d’emplois pour 2026 est de -10 ETP.

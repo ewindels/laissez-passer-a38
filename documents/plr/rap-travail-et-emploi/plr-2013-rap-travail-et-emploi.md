@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -111,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Travail et emploi
 
@@ -127,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Travail et emploi Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2013 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -164,7 +161,6 @@ mission, dont le responsable est le Directeur des finances, des achats et des se
 - les exonérations spécifiques de cotisations sociales qui représentent une dépense de 1 439,8 M€ en 2013. Au total, le financement de la politique d’intervention au profit de l’emploi s’est maintenu en 2013 à un haut niveau, soit 9,68 Md€ sur les deux programmes 102 et 103. En ce qui concerne le volet travail, les actions de politique publique dont l’objectif est l’amélioration des conditions de travail des salariés du secteur concurrentiel sont menées sur plusieurs champs : la santé au travail et la prévention des risques professionnels, la qualité et l’effectivité du droit, notamment à travers les actions d’information et de contrôle de l’inspection, et le renforcement du dialogue social et de la démocratie sociale.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Travail et emploi 9 -->
 
 L’année 2013 a confirmé la place des partenaires sociaux dans la conduite des chantiers ouverts lors des conférences sociales : ainsi en est-il de l’accord majoritaire du 11 janvier 2013 traduit dans la loi du 14 juin 2013 relative à la sécurisation de l’emploi, ou de l’accord national interprofessionnel conclu le 19 juin 2013 sur la qualité de vie au travail et sur l’égalité professionnelle. La légitimité des organisations syndicales a été confortée avec la publication en 2013 des premiers arrêtés fixant celles reconnues représentatives au niveau national et interprofessionnel, ainsi qu’au niveau des branches professionnelles ; ces publications sont l’aboutissement du 1er cycle de mesure de l’audience des organisations syndicales auprès des salariés, critère essentiel pour définir la représentativité syndicale telle que réformée par les lois du 20 août 2008 et du 10 octobre 2010. La question de la représentativité des organisations patronales a également fait l’objet d’avancées importantes en 2013, traduites dans les préconisations du rapport remis au ministre par le Directeur général du travail. S’agissant des fonctions supports portées par le programme 155 « conception, gestion et évaluation des politiques de l’emploi et du travail », un double objectif a été poursuivi : rationaliser les dépenses de fonctionnement et des effectifs, s’inscrivant ainsi pleinement dans les orientations gouvernementales en matière de redressement des finances publiques, tout en veillant au maintien de la qualité des prestations fournies. Au plan des ressources humaines, le déploiement du projet « pour un ministère fort » qui vise à mettre le ministère en capacité de répondre aux attentes du monde du travail et de la société, a conduit à engager l'évolution du système d'inspection du travail. Enfin, dans le cadre de la démarche de modernisation de l’action publique, l’année 2013 a vu, le 16 octobre, la réalisation de la réorganisation des administrations centrales support des ministères en charge du travail, de l’emploi et du dialogue social, des affaires sociales et de la santé, de la jeunesse et des sports. Des trois directions supports, la DAGEMO, la DRH et la DAFIIS sont nées les trois directions métiers suivantes : la direction des finances, des achats et des services (DFAS), la direction des ressources humaines (DRH) et la direction des systèmes d’information (DSI). Cette mutualisation des services a pour objectif, tout en continuant d’affirmer l’identité des trois ministères, de mutualiser les moyens entre les ministères pour assurer une qualité de service optimale en réduisant les coûts de gestion.
 
@@ -181,7 +177,6 @@ En 2013, les orientations de politiques publiques retenues en cohérence avec le
 - la réforme de l’apprentissage et de la gouvernance en matière de formation professionnelle par la signature en fin d’année d’un accord national interprofessionnel.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Travail et emploi Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2013 -->
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -224,7 +219,6 @@ En 2013, les orientations de politiques publiques retenues en cohérence avec le
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Travail et emploi 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -269,7 +263,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2013 -->
 
 <!-- tableau id=p012-t230 pages=12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -317,7 +310,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Travail et emploi 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -373,10 +365,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2013 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 102 -->
 
 # Accès et retour à l’emploi
 
@@ -398,7 +388,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Accès et retour à l’emploi Programme n° 102 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -411,14 +400,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 Le programme vise deux objectifs principaux : d’une part, favoriser l’accès ou le retour à l’emploi des demandeurs d’emploi, notamment ceux qui rencontrent des difficultés spécifiques sur le marché du travail, et, d’autre part, améliorer les taux d’emploi en se focalisant notamment sur les jeunes et les seniors. La fin de l’année 2013 a été marquée par une baisse du chômage en France. Le taux de chômage au sens du BIT s’établit en effet au 4e trimestre 2013 à 9,8 % en France métropolitaine soit une diminution de 41.000 chômeurs par rapport au trimestre précédent. Cette évolution est encore plus marquée pour la population active jeune dont le taux de chômage s’établit à 22 % au 4e trimestre 2013, soit une diminution de 85.000 jeunes fin 2013. Dans un contexte de chômage élevé, Pôle emploi a déployé début 2013 sa nouvelle offre de services à destination des demandeurs d’emploi et des entreprises. Cette nouvelle offre de services, prévue dans le projet stratégique de l’opérateur « Pôle emploi 2015 » pour les trois prochaines années découle des orientations qui avaient été fixées dans la convention tripartite 2012-2014 signée entre l’Etat, l’Unedic et Pôle emploi le 11 janvier 2012. Les grandes orientations de sa nouvelle offre de services consistent en la personnalisation de l’offre de services aux demandeurs d’emploi, la différenciation de l’offre de services aux entreprises et l’adaptation de l’action de Pôle emploi aux besoins des territoires. Cette nouvelle offre est destinée à renforcer la qualité de service de l’opérateur en la ciblant au plus près des besoins des demandeurs d’emploi et des entreprises. Pour accompagner cette personnalisation de l’offre de services aux demandeurs d’emploi, le renforcement des effectifs de Pôle emploi a été poursuivi avec le recrutement de 2 000 ETP annoncé en mars 2013 par le Premier ministre en complément du recrutement de 2 000 ETP au titre de 2012. Suite à la grande Conférence sociale des 20 et 21 juin 2013, l’Etat, les Régions et les partenaires sociaux ont conjointement mis en place un plan en direction des formations prioritaires, destiné à mobiliser la formation professionnelle pour aider à pourvoir les offres d’emploi non satisfaites faute de candidats ayant les compétences adaptées. Le plan « formations prioritaires pour l’emploi » lancé dès le mois de juillet 2013 et destiné à permettre au moins 30 000 entrées en formation supplémentaires de demandeurs d’emploi avant la fin de l’année 2013 dans des secteurs et des métiers offrant des opportunités d’emploi à court ou moyen terme a largement atteint son objectif. En 2013, les contrats aidés ont également constitué un outil essentiel dans la lutte contre le chômage en particulier à destination des jeunes. La forte mobilisation des services déconcentrés et des prescripteurs de contrats aidés a permis la réalisation de près de 550 000 recrutements en emplois aidés (93 % de l’objectif) soit environ 404 000 contrats d’accompagnement dans l’emploi (92 %, l’objectif ayant été accru de 92 000 CAE en juin), environ 51 000 contrats initiative-emploi (100 %) et environ 92 000 emplois d’avenir (92 %) dont 6000 emplois d’avenirs professeur. La durée moyenne des CAE initiaux a été portée à près de 12 mois afin de favoriser l’acquisition d’une expérience valorisable et l’accès à la formation.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 102 Accès et retour à l’emploi 17 -->
 
 Le dispositif des emplois d’avenir, lancé en novembre 2012, a constitué en 2013 le principal levier de la bataille pour l’emploi des jeunes peu ou pas qualifiés. Ce dispositif, conçu pour offrir à ces jeunes une première expérience professionnelle et une formation, devait se traduire par des recrutements dans des activités présentant un caractère d’utilité sociale ou environnementale ou ayant un fort potentiel de développement et de création d’emplois. L’objectif quantitatif a été atteint à 92 %. La dynamique du dispositif s’est affirmée à la mi-année, après un démarrage progressif qui résulte des fortes exigences qualitatives en matière de ciblage des bénéficiaires, d’accompagnement par le service public de l’emploi et de formation demandée aux employeurs. Les recrutements ont été effectués dans des conditions conformes aux ambitions du dispositif. Les emplois d’avenir ont été conclus à 82 % dans le secteur non-marchand (dont les deux tiers par des collectivités territoriales ou des associations) et 18 % dans le secteur marchand. 90 % des contrats sont à temps plein. En ce qui concerne les formations proposées dans le cadre du dispositif, 79 % des jeunes, soit près de 75 000, ont d’ores et déjà fait l’objet d’au moins un engagement, dont 18 500 pour une formation qualifiante. En 2013, les travaux du conseil national de l’insertion par l’activité économique (CNIAE), sur la base du rapport de l’inspection générale des affaires sociales et de l’inspection générale des finances, ont permis d’aboutir à une importante réforme des modalités de financement de l’IAE. Cette réforme vise à mettre en place, dès 2014, un système de financement harmonisé entre les 4 types de structures (Entreprises d’Insertion, Entreprise de Travail Temporaire d’Insertion, Associations Intermédiaires et Ateliers et Chantiers d’Insertion) pour plus de lisibilité et de stabilité des interventions des différents financeurs. Au-delà d’un alignement du système de financement sur l’aide au poste, l’objectif est de valoriser les structures qui accueillent les personnes les plus en difficulté, leur proposent un parcours de qualité et obtiennent des résultats en matière d’accès à l’emploi ou à la formation à l’issue du parcours. Ainsi, plusieurs critères pour mesurer les efforts d’insertion des structures permettront de définir une part modulée de leur financement. Dans ce nouveau contexte, il est également attendu une fiabilisation des données relatives aux sorties des publics accueillis dans les SIAE et donc une meilleure appréciation des résultats obtenus. En matière d’emploi des personnes handicapées, l’Etat et l’AGEFIPH ont continué à mobiliser des ressources importantes pour soutenir la politique d’insertion, de maintien dans l’emploi et de formation des personnes handicapées : 333 M€ pour l’Etat et 446 M€ pour l’AGEFIPH en 2013. La mobilisation du service public de l’emploi envers le public des travailleurs handicapés est plus que jamais nécessaire. Dans un contexte économique difficile, le nombre de bénéficiaires de l’obligation d’emploi des travailleurs handicapés (OETH) inscrits sur les listes de Pôle emploi a continué d’augmenter en 2013. Ils étaient plus de 413 000 inscrits en catégorie A, B et C sur les listes de Pôle emploi au 31 décembre 2013. Leur nombre a augmenté de 11 % sur un an, contre une hausse de 6 % pour l’ensemble des inscrits, et leur taux de chômage (21 %) représente plus du double de celui de l’ensemble de la population en âge de travailler (9 %). Concernant la politique menée en 2013, la mise en œuvre des dispositifs de droit commun s’est poursuivie en articulation, chaque fois que nécessaire, avec les dispositifs spécifiques. A ce titre, les bornes d’âge des nouveaux outils de lutte contre le chômage ont été adaptées afin de prendre en compte les spécificités des parcours des travailleurs reconnus handicapés : pour les jeunes, la borne des moins de 26 ans est élargie aux moins de 30 ans (emplois d’avenir, contrats de génération). Pour les seniors, dans le cadre des contrats de génération, la borne de 57 ans est abaissée à 55 ans. En termes de renforcement du pilotage de la politique d’emploi des travailleurs handicapés, deux évènements ont marqué l’année 2013 :
 
 -la tenue du premier Comité interministériel du handicap (CIH) en septembre 2013 qui comporte de nombreuses mesures en cours de mise en œuvre pour améliorer l’accès à l’emploi et à la formation des travailleurs handicapés ; - la signature de la convention nationale multipartite d’objectifs et de moyens pour l’emploi des travailleurs handicapés le 27 novembre dernier entre l’Etat, l’AGEFIPH, le FIPHFP, la CNSA, Pôle emploi, l’ARF, la CNAMTS, la CCMSA. Cette première convention multipartite définit les orientations partagées par les acteurs nationaux, qui ont vocation à être déclinées sur le territoire.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Accès et retour à l’emploi Programme n° 102 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 <!-- tableau id=p018-t151 pages=18 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -444,7 +431,6 @@ Le dispositif des emplois d’avenir, lancé en novembre 2012, a constitué en 2
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 102 Accès et retour à l’emploi 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -485,7 +471,6 @@ Les bénéficiaires de l’allocation de solidarité spécifique (ASS) correspon
 Les bénéficiaires du revenu du solidarité active (RSA) correspondent ici aux personnes ayant un droit ouvert au RSA, c'est-à-dire ayant soit un droit payable au RSA ou un droit suspendu pendant 4 mois maximum (notamment pour non-respect des devoirs qui leur incombent, non renouvellement de déclaration trimestrielle de ressources, dépassement du seuil de ressources, ou parce que leur demande est en cours de traitement). Les bénéficiaires du RSA concernent aussi bien les bénéficiaires du RSA socle, qui remplace depuis juin 2009 le revenu minimum d’insertion (RMI) et l’allocation de parent isolé (API), que ceux du RSA activité. Le champ est donc plus large, à double titre, que celui de l’indicateur 1.1. figurant dans le PAP 2009 qui ne concernait que les bénéficiaires du RMI.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### INDICATEUR 1.2 : Part des demandeurs d’emploi encore inscrits sur les listes de Pôle emploi douze mois après leur inscription
 
@@ -520,7 +505,6 @@ Des travaux complémentaires sont conduits dans le cadre du comité technique tr
 Le taux de persistance en situation de chômage a augmenté de 3,2 points pour les jeunes de moins de 25 ans et de 2,2 points pour les seniors de plus de 50 ans entre 2012 et 2013, ces indicateurs étant fortement impactés par les évolutions de la conjoncture économique. Les données sont toutefois meilleures pour les jeunes de moins de 25 ans (taux inférieur de 10,2 points par rapport à l’ensemble de la population), ce qui reflète l’impact de l’ensemble des mesures dédiées à ce public. Le taux de persistance au chômage des seniors est supérieur de 15,7 points au taux de persistance de l’ensemble de la population. Cet écart peut à la fois s’expliquer par les spécificités de ces personnes, qui peuvent avoir des besoins importants de reconversion et de plus fortes contraintes en matière de mobilité ou de rémunération, par certaines pratiques de recrutement des employeurs, ainsi que par le nombre croissant de séniors en activité réduite. Le taux de retour à l'emploi des travailleurs handicapés baisse de 0,2 point de pourcentage sur 1 an. En comparaison, celui du tout public baisse de 0,1 point. Les publics en situation de handicap étant déjà fragilisés sur le marché du travail, la crise ne fait qu'accentuer les inégalités nécessitant des politiques publiques volontaristes en la matière (mobilisation notamment des contrats aidés, des emplois d'avenir et du contrat de génération).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 102 Accès et retour à l’emploi 21 -->
 
 ### OBJECTIF n° 2 : Améliorer l’efficacité du service rendu à l’usager par Pôle emploi
 
@@ -571,7 +555,6 @@ Champ : les régimes concernés sont les régimes d’assurance chômage et de s
 Numérateur : nombre de premiers paiements dans les délais, c’est-à-dire nombre de dossiers pour lesquels une décision a été prise avant le 7 du mois suivant le premier jour indemnisable (ex : décision prise le 1er octobre, pour un premier jour indemnisable le 25 septembre et une date de paiement le 7octobre). Il comprend les dossiers complets et les dossiers non complets.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Pour les dossiers non complets :
 
@@ -628,7 +611,6 @@ Les fonctions support (production de services) couvrent :
 Dans l’effectif retenu, sont comptés les CDI, les CDD et les contrats aidés.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 102 Accès et retour à l’emploi 23 -->
 
 ### INDICATEUR 2.5 : Part des effectifs consacrés au suivi et à l’accompagnement des demandeurs d’emplois
 
@@ -686,7 +668,6 @@ Commentaires : Le périmètre de mesure de l’indicateur concerne les agences d
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Commentaires techniques
 
@@ -717,7 +698,6 @@ Le taux des premiers paiements dans les délais a augmenté d’1,7 point entre 
 La présentation des réalisations chiffrées mesurant le nombre d’ ETP mobilisés sur les fonctions support plutôt que la part que représentent ces mêmes ETP au sein des effectifs totaux de Pôle emploi vise une mise en cohérence avec les objectifs inscrits dans la convention tripartite. Par ailleurs, le PAP 2014 prend en compte ce changement d’indicateur. Le recrutement de 4000 conseillers entre 2012 et la fin d’année 2013, entièrement dédiés à l’accompagnement, a en effet pour conséquence d’accroître mécaniquement la part des effectifs dédiés à la production de services de plus d’un point en trois ans. Le suivi du nombre d’ ETP mobilisés sur les fonctions support permet d’isoler les effets liés à ces recrutements et de mesurer les efforts qui ont porté sur la diminution des fonctions support à périmètre constant.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 102 Accès et retour à l’emploi 25 -->
 
 ### Indicateur 2.5 : Part des effectifs consacrés au suivi et à l’accompagnement des demandeurs d’emplois
 
@@ -751,7 +731,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Commentaires techniques
 
@@ -810,7 +789,6 @@ Les données sont obtenues en faisant le rapport entre le nombre de jeunes entr�
 Les données couvrent le périmètre de la France entière.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 102 Accès et retour à l’emploi 27 -->
 
 Commentaires : Pour l’EPIDE, l’indicateur reprend l’ensemble des sorties positives c'est-à-dire tout type d’emploi (CDD, CDI, contrat aidé) ou formation quelles que soient leurs durées. Les résultats ne sont pas disponibles avant leur présentation au conseil d’administration courant mai.
 
@@ -860,7 +838,6 @@ Pour les ACI, les informations sur la sortie sont recueilles auprès des salari�
 Commentaires : Cet indicateur livre une image de la situation vis-à-vis de l’emploi à très court terme et ne préjuge pas de l’évolution de la situation future de l’individu (sauf dans les ACI où la situation est connue 6 mois après la fin du contrat aidé). L’évolution de cet indicateur est sensible à la conjoncture. L’information relative à la situation au regard de l’emploi des sortants des SIAE n’est pas disponible pour environ 35% à 40% des sortants (personnes sans nouvelles et autre situation connue).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### INDICATEUR 3.4 : Nombre de travailleurs handicapés placés dans l’emploi
 
@@ -916,7 +893,6 @@ Sur l’EPIDE, les résultats ne sont pas disponibles avant leur présentation a
 Pour le CIVIS, les résultats sont donnés sur trois trimestres compte tenu du décalage lié à la consolidation des informations par les Direccte (résultats sur une année pleine disponibles à partir de mars).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 102 Accès et retour à l’emploi 29 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -933,7 +909,6 @@ Malgré la conjoncture économique, l’ensemble des placements réalisés par l
 La dynamique de prescription des emplois d’avenir s’est accompagnée d’un ciblage strict vers les jeunes les plus éloignés de l’emploi. 83 % des jeunes embauchés n’avaient pas le baccalauréat. Le décalage entre la cible de jeunes non qualifiés dans le total des entrées en emploi d’avenir et la réalisation 2013 est lié à l’absence des jeunes de niveaux V avec diplôme et IV sans diplôme bien que ceux-ci fassent partie de la cible définie du dispositif : si on intègre cette catégorie, on obtient un ratio de 80,3 % dans le total des entrées en emploi d’avenir. Parmi les jeunes recrutés, 17,5 % résident en zone urbaine sensible (ZUS) et 13,3 % en zone de revitalisation rurale (ZRR). Pour ces deux catégories, la part des non titulaires d’un baccalauréat est d’environ les deux tiers et la part des jeunes de niveau V sans diplôme et infra résidant en ZUS est de 34 %. S’agissant de la part de jeunes peu ou pas qualifiés devant bénéficier du dispositif CIVIS (50 %), cet objectif est maintenu malgré la baisse constatée en 2013 (44,7 % contre 45,6 % en 2012) compte tenu de la priorité donnée à ce public.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Accès et retour à l’emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -964,7 +939,6 @@ La dynamique de prescription des emplois d’avenir s’est accompagnée d’un 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 102 Accès et retour à l’emploi 31 -->
 
 <!-- tableau id=p031-t254 pages=31 lignes="Prévision LFI 2013|Consommation 2013" -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -991,7 +965,6 @@ La dynamique de prescription des emplois d’avenir s’est accompagnée d’un 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Accès et retour à l’emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1038,7 +1011,6 @@ La dynamique de prescription des emplois d’avenir s’est accompagnée d’un 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 102 Accès et retour à l’emploi 33 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1055,7 +1027,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Accès et retour à l’emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p034-t236 pages=34 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1088,7 +1059,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 102 Accès et retour à l’emploi 35 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1136,7 +1106,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Accès et retour à l’emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p036-t137 pages=36 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1155,7 +1124,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 102 Accès et retour à l’emploi 37 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1194,7 +1162,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1233,7 +1200,6 @@ Les écarts entre le PLF 2013 et la LFI 2013 correspondent au vote des amendemen
 - +10 M€ sur les entreprises d’insertion compensé par une réduction des crédits du programme 103 (ATPE).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 39 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1256,7 +1222,6 @@ Le décret d’avance du 28 novembre 2013 a ouvert des crédits à destination d
 Le montant de la réserve de précaution initiale s’est élevé à 418,5 M€ en AE et 292 M€ en CP. Après le recours à la fongibilité des moyens disponibles au sein de chaque BOP et plus particulièrement pour les dispositifs gérés en administration centrale, la levée de la réserve de précaution a permis de couvrir tous les besoins de financement de fin de gestion.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1377,14 +1342,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^1]: 1 137 807 428
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 41 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La forte croissance des restes à payer entre 2012 et 2013 est imputable aux contrats aidés. La création des emplois d’avenir dont la durée peut atteindre 36 mois donne lieu à des engagements importants rapportés aux crédits de paiement effectivement décaissés. L’allongement de la durée des contrats d’accompagnement dans l’emploi donne lieu au même phénomène. Par ailleurs, cette augmentation ne correspond pas à un report de charge équivalent en crédits de paiement. Les engagements sont en effet réalisés sans prendre en compte certains paramètres comme les ruptures anticipées de contrats. Une part substantielle des engagements sera donc clôturée sans occasionner aucun paiement.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1427,7 +1390,6 @@ Le montant total des frais de gestion facturés par Pôle emploi s’élève à 
 Les éléments précis de justification de ces frais de gestion sont retracés dans la partie relative à la justification au premier euro des différentes mesures pour lesquelles Pôle Emploi assure le versement des aides de l'État aux bénéficiaires (volet dépenses d’intervention de la justification au premier euro de l'action « indemnisation des demandeurs d'emploi et rapprochement de l'offre et de la demande d'emploi » du programme 102 « Accès et retour à l'emploi »). D’autres dépenses sont recensées pour environ 0,02 M€.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 43 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1464,7 +1426,6 @@ Ces crédits couvrent la participation de l’État :
 -de l’accompagnement formation des demandeurs d’emploi pour un montant de 34,23 M€ en autorisations d’engagement et en crédits de paiement ; - des maisons de l'emploi pour un montant de 41,87 M€ en autorisations d’engagement et de 53,29 M€ en crédits de paiement.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SOUS ACTION 1 : INDEMNISATION DES DEMANDEURS D’EMPLOI
 
@@ -1499,7 +1460,6 @@ Les éléments de justification, par dispositif, de la participation de l'État 
 Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’ASS en 2013 ont passé 349 jours en moyenne dans le dispositif. L’allocation de solidarité spécifique (ASS) peut être attribuée, sous certaines conditions d'activité antérieure et de ressources, à certaines catégories de demandeurs d'emploi : - travailleurs privés d'emploi qui ont épuisé leurs droits à l'allocation d’aide au retour à l'emploi (ARE) ou à la rémunération de fin de formation (RFF ou R2F) ; - bénéficiaires de l'ARE, âgés d'au moins 50 ans, qui choisissent cette allocation, si son montant est supérieur à celui de l'ARE ; - artistes non-salariés, non bénéficiaires de l'assurance chômage. Le demandeur doit justifier de 5 ans d'activité salariée (à temps plein ou à temps partiel) au cours des 10 ans précédant la fin du contrat de travail à partir de laquelle il a bénéficié de l'assurance chômage. Pour les personnes ayant interrompu leur activité salariée pour élever un enfant, cette durée est réduite, dans la limite de 3 ans, d'un an par enfant à charge. Les périodes d'activité prises en compte sont : - les périodes d'activité accomplies quel que soit le type de contrats de travail (notamment, CDI, CDD, contrats en intérim, contrats en alternance), - les périodes assimilées à des périodes de travail effectif (service national, formation professionnelle).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 45 -->
 
 L’attribution de l’ASS est subordonnée notamment à une condition de ressources, celles-ci ne devant pas excéder un plafond, calculé à partir du montant journalier de l’ASS, fixé pour un mois de 30 jours à : - 70 fois le montant journalier de l’ASS au taux simple, soit 1113 € pour une personne seule ; - 110 fois le montant journalier de l’ASS au taux simple, soit 1749 € pour un couple. La dépense 2013 s’établit à 2 361,7 M€, soit près de 250 M€ au-dessus des crédits prévus en LFI. La différence entre budgétisation et exécution provient de l’augmentation du nombre de bénéficiaires moyens sur l’année 2013 au titre de l’allocation spécifique de solidarité (ASS). Cette croissance s’explique à la fois par une hausse des flux d’entrée ainsi que par une chute des taux de sortie du dispositif.
 
@@ -1540,7 +1500,6 @@ Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre 
 Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’ASS-ACCRE en 2013 ont passé 343 jours en moyenne dans le dispositif. La dépense est légèrement inférieure aux crédits prévus en loi de finances initiale, du fait d’un nombre de bénéficiaires inférieur à celui prévu en LFI.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### (E) Intéressement ASS
 
@@ -1582,7 +1541,6 @@ Les crédits inscrits en LFI pour 2013 s’élevaient à 54 M€ en autorisation
 L’écart entre LFI et l’exécution 2013 résulte d’un stock de bénéficiaires demeurant éligible plus important que celui prévu en LFI. Pôle emploi a versé aux bénéficiaires de l’AFDEF 67 M€ (1,6 M€ pour l’AFDEF 2009 et 65,5 M€ pour l’AFDEF 2010).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 47 -->
 
 <!-- tableau id=p047-t117 pages=47 -->
 | AFDEF (stock 2009 et 2010 ) | LFI 2013 | Réalisé 2013 |
@@ -1620,7 +1578,6 @@ Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’a
 Cette dépense constitue un transfert aux ménages.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### 3. ALLOCATION ÉQUIVALENT RETRAITE (AER) 2009 ET 2010 ET ALLOCATION TRANSITOIRE DE SOLIDARITÉ (ATS) ● L’allocation équivalent retraite (AER)
 
@@ -1655,7 +1612,6 @@ C’est ainsi que la nouvelle ATS bénéficiera désormais aux demandeurs d’em
 Le montant de l’allocation et les conditions de ressources pour y ouvrir droit sont en revanche inchangés par rapport à l’ATS dite 2011. Le nouveau dispositif est entré en vigueur au début du mois de mars 2013.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 49 -->
 
 La dépense 2013 s’est ainsi élevée à 43,94 M€ en autorisations d’engagement et en crédits de paiement. L’écart entre prévision et exécution s’explique donc par la réactivation du dispositif.
 
@@ -1706,7 +1662,6 @@ Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’a
 L’écart entre la prévision initiale et l’exécution s’explique par une hausse observée des flux d’entrées dans le dispositif. Cette dépense constitue un transfert aux ménages.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### 5. PARTICIPATION DE L'ÉTAT À L'INDEMNISATION DE CERTAINES CATÉGORIES DE PUBLICS (ALLOCATION COMPLÉMENTAIRE)
 
@@ -1731,7 +1686,6 @@ Les maisons de l’emploi (MDE) sont des structures de mobilisation et de coopé
 La déconcentration de la gestion des subventions accordées par l’État en 2010 explique la répartition des crédits entre une gestion déconcentrée de droit commun (BOP T – DIRECCTE) et une gestion centralisée (BOP C - DGEFP) pour certains dossiers résiduels comme l’investissement.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 51 -->
 
 La dépense d’intervention en 2013 pour les maisons de l’emploi s’est élevée à 39,28 M€ en autorisations d’engagement et 50,81 M€ en crédits de paiement. A cette dépense constatée en titre 6 sur l’action, doivent être ajoutées d’autres consommations de crédits imputées par erreur dans Chorus :
 
@@ -1779,7 +1733,6 @@ Subventions de fonctionnement : La dépense s’est élevée à 1,08 M€ en cr�
 Les crédits inscrits en LFI pour 2013 s’élevaient à 117,37 M€ en autorisations d’engagement et en crédits de paiement. La consommation finale s’élève à 110,56 M€ en autorisations d’engagement et à 149,92 M€ en crédits de paiement. Toutefois, après retraitement des erreurs d’imputation, la consommation s’élève à 102,2 M€ en autorisations d’engagement et à 141,24 M€ en crédits de paiement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -1792,7 +1745,6 @@ Les dépenses de fonctionnement courant se sont élevées, après retraitement d
 Les contrats d’autonomie, lancés en 2008, sont destinés aux jeunes de moins de 26 ans, résidant dans les villes sous contrat urbain de cohésion sociale (CUCS) et suivis ou non par le service public de l’emploi. D’une durée maximum de 18 mois, cette prestation est confiée, par marché public, à des opérateurs privés de placement (OPP). La rémunération du prestataire est fonction de ses résultats : il perçoit 35 % d’un montant forfaitaire par bénéficiaire à l’entrée dans le dispositif, 45 % de ce montant en cas de signature d’un contrat de travail par ce dernier, et le solde soit 20% si le bénéficiaire est toujours en poste six mois après son placement dans l’emploi. Un premier marché, de 45 000 contrats a couvert les années 2008-2011. Un second marché a été conclu en 2011 pour un minimum de 4 650 contrats et un maximum de 14 000 contrats. L’Ile-de-la Réunion fait l’objet d’un marché spécifique. Aucun crédits n’étaient prévus en LFI pour 2013 en raison de la couverture financière relevant désormais exclusivement des fonds communautaires en remboursement des avances réalisées par l’Etat. L’exécution s’établit à - 19,57 M€ en autorisations d’engagement et à 26,67 M€ en crédits de paiement. Ces autorisations d’engagement négatives correspondent à des clôtures définitives d’engagements juridiques du premier marché. Cela correspond à la clôture de 12 des 35 lots que comprend ce marché. Le détail par lot de factures de 2013 du second marché est donné ci-dessous :
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 53 -->
 
 ### 2. MISE EN SITUATION DES PUBLICS SPÉCIFIQUES
 
@@ -1813,7 +1765,6 @@ La LFI pour 2013 a prévu une subvention pour charges de service public (SCSP) �
 La subvention versée s’établit à 46,20 M€ en autorisations d’engagement et 50,32 M€ en crédits de paiement. L’écart à la LFI se justifie à la fois par un surcoût du solde (sur des engagements réalisés en 2012) de l’année précédente (celui-ci subissant un effet s’expliquant par une gestion des contrats aidés toujours marquée par une forte volumétrie) et par un changement des modalités de financement entrainant une avance du paiement dû au titre de 2013 (par rapport à un versement de 10% en N+1 qui se faisait jusque-là).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### 2. L’ÉTABLISSEMENT PUBLIC D’INSERTION DE LA DÉFENSE (EPIDE)
 
@@ -1840,7 +1791,6 @@ La dotation inscrite en LFI pour 2013 s’établissait à 5 115,9 M€ en autori
 - au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » pour un montant de 3 943,22 M€ en autorisations d’engagement et de 1 985,07 M€ en crédits de paiement : - aux contrats aidés en extinction pour un montant de 0,07 M€ en autorisations d’engagement et de 0,09 M€ en crédits de paiement. - aux contrats uniques d’insertion pour un montant de 2 258,28 M€ en autorisations d’engagement et de 1 641,26 M€ en crédits de paiement ; - aux emplois d’avenir pour un montant de 1 660,15 M€ en autorisations d’engagement et de 319,10 M€ en crédits de paiement ; - aux contrats aidés en faveur des départements d’outre-mer pour un montant de 24,72 M€ en autorisations d’engagement et de 24,62 M€ en crédits de paiement.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 55 -->
 
 - au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » pour un montant de 802,30 M€ en autorisations d’engagement et de 805,48 M€ en crédits de paiement : - de l’accompagnement renforcé des jeunes vers l’emploi pour un montant de 266,79 M€ en autorisations d’engagement et de 269,68 M€ en crédits de paiement ; - de mesures en faveur de l’emploi des personnes handicapées pour un montant de 332,76 M€ en autorisations d’engagement et de 333,05 M€ en crédits de paiement ; - de mesures en faveur de l’insertion par l’activité économique pour un montant de 202,75 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -1867,7 +1817,6 @@ La dépense relative au CIE, soit 125,88 M€ en autorisations d’engagement et
 Il convient de préciser que le taux de prise en charge du SMIC effectivement constaté dans les contrats prescrits s’avère supérieur à celui utilisé lors de la construction de la LFI (31,58 % en moyenne en 2013 contre 30,7 % en LFI 2013).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### Autorisations d’engagement
 
@@ -1909,7 +1858,6 @@ En LFI pour 2013, les contrats d’accompagnement dans l’emploi étaient doté
 Une enveloppe supplémentaire de 92 000 contrats a été décidée par le Gouvernement au second semestre. La prescription de CAE en 2013 s’est finalement élevée à 404 211. Il en résulte une exécution de 2 132,40 M€ en autorisations d’engagement et à 1 577,48 M€ en crédits de paiement. L’écart entre la prévision et la réalisation s’explique par plusieurs facteurs : - le volume mobilisé de contrats aidés a engendré un fort niveau d’engagement en dépassement de la LFI, cette dernière étant bâtie sur une volumétrie de 340 000 entrées ; - outre l’enveloppe complémentaire susmentionnée, le Gouvernement a décidé d’allonger la durée des conventions initiales en vue d’atteindre une durée de 12 mois. C’est ainsi que les contrats prescrits en 2013 s’établissaient à 7,14 mois au premier semestre et à 9,48 mois au second semestre contre une LFI prévoyant une durée de 8,58 mois. De plus, les taux de prise en charge du SMIC s’établissent à 83 % au premier semestre et à 81,1 % au second semestre pour un taux retenu en budgétisation de 78,8 %.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 57 -->
 
 ### Autorisations d’engagement
 
@@ -1951,7 +1899,6 @@ Le dispositif concerne les jeunes de 16 à 25 ans, sans emploi et sans qualifica
 Il s’agit pour l’essentiel de contrats qui s’exécutent dans le secteur non-marchand. Le contrat peut être signé sous la forme d’un CDD ou d’un CDI. Par exception, les employeurs du secteur marchand peuvent bénéficier de ces emplois mais sous des conditions d’appartenance sectorielle et de garanties en termes de parcours des jeunes bénéficiaires. La LFI 2013 prévoyait 2 320,57 M€ en autorisations d’engagement et 466,64 M€ en crédits de paiement, se décomposant ainsi : - 2 290,57 M€ en autorisations d’engagement et 436,64 M€ en crédits de paiement au titre de l’aide à la rémunération ; - 30 M€ en autorisations d’engagement et en crédits de paiement, au titre de l’accompagnement personnalisé de chaque bénéficiaire pendant son parcours, assuré par les missions locales.* La LFI 2013 prévoyait 100 000 entrées (dont 6 000 emplois d ‘avenir professeur).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 La dépense 2013 s’élève à 1 660,15 M€ en autorisations d’engagement et à 319,10 M€ en crédits de paiement, se répartissant ainsi : - 1 633,79 M€ en autorisations d’engagement et 294,68 M€ en crédits de paiement au titre de l’aide à la rémunération ; - 26,36 M€ en autorisations d’engagement et 24,42 M€ en crédits de paiement, au titre de l’accompagnement. Il convient de préciser que des erreurs d’imputations ont été réalisées au titre des crédits d’accompagnement. En effet, ces derniers ont été rattachés en exécution en dépenses de fonctionnement pour 2,17 M€.
 
@@ -1991,7 +1938,6 @@ L’écart entre la dépense réalisée par l’ASP (296,30 M€) et les paiemen
 En nomenclature, ces dépenses constituent un transfert aux entreprises et aux autres collectivités.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 59 -->
 
 ### 4 - LES CONTRATS AIDÉS D’OUTRE-MER
 
@@ -2030,7 +1976,6 @@ En nomenclature, ces dépenses constituent un transfert aux autres collectivité
 Le contrat d’accompagnement dans l’emploi est destiné aux personnes sans emploi rencontrant des difficultés sociales et professionnelles d’accès à l’emploi dans le secteur non-marchand. La dépense s’établit à 0,05 M€ en autorisations d’engagement et en crédits de paiement qui correspondent à des restes à payer sur le dispositif. En nomenclature, cette dépense constitue un transfert aux autres collectivités
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### Le congé de solidarité
 
@@ -2069,7 +2014,6 @@ La justification de l’emploi des crédits se décline de la façon suivante : 
 Le réseau des missions locales et des permanences d'accueil, d'information et d'orientation est chargé de définir et de mettre en œuvre des parcours personnalisés d’insertion au profit des jeunes confrontés à des difficultés d’ordre social ou professionnel.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 61 -->
 
 La dotation prévue en LFI pour 2013 s’élevait à 179,30 M€ en autorisations d’engagement et en crédits de paiement. Ces crédits ont contribué au financement du fonctionnement du réseau et des postes de référents CIVIS recrutés au titre de l’accompagnement renforcé des jeunes (460 missions locales)
 
@@ -2118,7 +2062,6 @@ Les aides directes constituent des transferts aux ménages, les aides indirectes
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 -Enfin, des mesures d’accompagnement des jeunes ont occasionné une dépense de 0,50 M€ en autorisations d’engagement et 0,94 M€ en crédits de paiement.
 
@@ -2141,7 +2084,6 @@ En 2013, 13 036 jeunes ont été accueillis dans l’un des 107 sites des Ecoles
 Mise en place par le décret n°2013-880 du 1er octobre 2013, la garantie jeunes repose sur une démarche expérimentale qui est mise en œuvre au démarrage, d’octobre 2013 à fin 2014, dans dix territoires pilotes. Ce dispositif vise à amener les jeunes en situation de grande précarité vers l’autonomie par l’organisation d’un parcours d’accompagnement global, social et professionnel, vers et dans l’emploi ou la formation. Elle comprend, d’une part, un accompagnement assuré par les missions locales, en partenariat avec les autres acteurs susceptibles de détenir des réponses adaptées aux jeunes, en vue de construire ou de consolider un projet professionnel et d’autre part, une garantie de ressources venant en appui de cet accompagnement. Le coût de ce dispositif se compose de crédits différenciés selon ces deux volets. Les crédits dédiés à l’accompagnement sont destinés à permettre aux missions locales de mettre en œuvre l’offre de service spécifique inscrite dans le cahier des charges de l’accompagnement global et intégré des jeunes. Les premiers versements d’allocation sont intervenus sur 2013 pour un volume de 338 dossiers enregistrés par l’Agence de Services et de Paiement (ASP). Les factures correspondantes seront présentées à la DGEFP en gestion 2014. Les dépenses engagées sur cette période concernent le volet accompagnement et s’établissent à 1,51 M€ en AE et 0,92 M€ en CP. Ils ont permis un conventionnement avec 41 missions locales.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 63 -->
 
 ### 2 - FINANCEMENT DE MESURES EN FAVEUR DE L'EMPLOI DES PERSONNES HANDICAPÉES
 
@@ -2181,7 +2123,6 @@ Les PRITH, plans d’actions de l’État et de ses partenaires au niveau des te
 Un budget de 7 M€ en autorisations d’engagement et en crédits de paiement était prévu en LFI pour 2013 pour le financement de ces mesures, soit 6 M€ au titre des PRITH et 1 M€ au titre des aides individuelles.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 La dépense d’intervention s’élève à 4,62 M€ en autorisations d’engagement et 4,88 M€ en crédits de paiement dont 1,24 M€ en autorisations d’engagement et 1,59 M€ en crédits de paiement rattachés par erreur en dépenses de fonctionnement. Cette dépense constitue un transfert aux ménages et un transfert aux autres collectivités.
 
@@ -2210,7 +2151,6 @@ Une dotation de 20,84 M€ en autorisations d’engagement et en crédits de pai
 En nomenclature, cette dépense représente un transfert aux entreprises.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 65 -->
 
 ### 3.3 Associations intermédiaires (AI)
 
@@ -2225,7 +2165,6 @@ Les ACI ont vocation à accueillir les publics les plus éloignés de l’emploi
 Les structures agréées au titre de l’aide sociale bénéficient d’une exonération de la totalité des cotisations patronales de sécurité sociale soit sur une base forfaitaire de 40 % du SMIC, soit sur la rémunération réelle inférieure au SMIC. Les crédits prévus en LFI 2013 étaient de 10,30 M€ en autorisations d’engagement et en crédits de paiement au titre de ce régime. La consommation finale pour 2013 s’est élevée à 9,68 M€ en autorisation d’engagement et en crédits de paiement. En nomenclature, cette dépense constitue un transfert aux entreprises.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLR 2013 -->
 
 ## OPÉRATEURS
 
@@ -2259,7 +2198,6 @@ Les transferts sont à destination de Pôle emploi, du fonds de solidarité et d
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2013 fait référence aux plafonds votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificative 2013.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 102 Accès et retour à l’emploi 67 -->
 
 <!-- tableau id=p067-t150 pages=67 -->
 - **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
@@ -2285,7 +2223,6 @@ Les transferts sont à destination de Pôle emploi, du fonds de solidarité et d
 (*) Source : plafond voté en LFI 2012 ou le cas échéant en LFR pour la prévision et RAP 2012 pour la réalisation
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLR 2013 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2319,7 +2256,6 @@ La LFI pour 2013 a prévu une subvention pour charges de service public à l’A
 Des éléments de justification complémentaires figurent dans la partie « opérateurs » du projet annuel de performances du programme 154 « gestion durable de l’agriculture, de la pêche et développement rural » de la mission « agriculture, pêche, forêt et affaires rurales ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 102 Accès et retour à l’emploi 69 -->
 
 <!-- tableau id=p069-t159 pages=69 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2359,7 +2295,6 @@ En 2012, le maillage territorial de l'EPIDe a été aménagé dans le cadre de l
 Le nombre d'ETP au 31 décembre 2013 était de 9 516 en dessous du plafond fixé à 9 536.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLR 2013 -->
 
 La subvention de l’État votée en LFI pour 2013 s’élève à 45 M€ en autorisations d’engagement et en crédits de paiement. La réserve de précaution a été versée à l’établissement en fin d’année 2013 et inscrite au budget primitif (BP) 2013, en produit constaté d’avance. La consommation des crédits s’est élevée à 46 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -2400,7 +2335,6 @@ Le déficit du compte financier 2013 s’élève à 3 124 894 € et le prélèv
 (1) cf. commentaires ci-après
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 102 Accès et retour à l’emploi 71 -->
 
 <!-- tableau id=p071-t131 pages=71 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2449,7 +2383,6 @@ Les allocations de solidarité sont versées aux demandeurs d’emploi qui ne pe
 La loi n°2006-339 du 23 mars 2006 relative au retour à l’emploi et sur les droits et devoirs des bénéficiaires de minima sociaux a confié au fonds de solidarité la charge de la prime forfaitaire mensuelle d’intéressement, versées aux bénéficiaires de l’allocation de solidarité spécifique (ASS) qui reprennent sous certaines conditions une activité professionnelle.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLR 2013 -->
 
 Pour financer l’ensemble de ces mesures, le fonds de solidarité reçoit : - une contribution exceptionnelle de solidarité (1 % payé par les agents du secteur public) qu’il collecte ; - un prélèvement de solidarité sur les revenus du patrimoine et les produits de placement depuis le PLFSS 2013, en remplacement d’une fraction des droits d’accise sur le tabac ; - une subvention d’équilibre de l’État pour un montant de 1 128 M€ en autorisations d’engagement et en crédits de paiement en 2013. L’activité du fonds de solidarité se rattache à l’action 1 « Indemnisation des demandeurs d'emploi et rapprochement de l’offre et de la demande d’emploi » du programme 102 « Accès et retour à l’emploi » de la mission Travail et emploi. La tutelle de l’établissement est exercée par le ministère en charge de l’économie, le ministère en charge de l’emploi et le ministère en charge du budget. Les ressources propres du fonds, principalement issues du produit de la contribution exceptionnelle de solidarité prévue à l’article L. 5423-26 du code du travail, sont en diminution cette année d’environ 40 M€ : - la contribution de solidarité a diminué de 1,8 % par rapport à 2012 ; - les droits d’accise sur le tabac s’élevaient à hauteur de 139,36 M€ en 2012 quand le prélèvement de solidarité sur les revenus du patrimoine et de placement s’établit à 124,12 M€ en 2012, soit une diminution de recettes de près de 11 %.
 
@@ -2467,7 +2400,6 @@ La subvention d’équilibre de l’État progresse pour sa part de 32,5 % entre
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 102 Accès et retour à l’emploi 73 -->
 
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
@@ -2529,7 +2461,6 @@ Avertissement
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLR 2013 -->
 
 ### PÔLE EMPLOI
 
@@ -2556,7 +2487,6 @@ La consommation finale pour 2013 s’établit à 1 487M € en autorisations d�
 Les crédits gérés en compte de tiers par l’opérateur pour le compte de l’Etat sont retracés dans le tableau suivant :
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 102 Accès et retour à l’emploi 75 -->
 
 <!-- tableau id=p075-t114 pages=75 -->
 |  |  |  |
@@ -2619,7 +2549,6 @@ Les transferts présentés dans le tableau des financements de l’Etat qui prov
 (1) soumis à certification du commissaire aux comptes
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p076-t157 pages=76 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2663,7 +2592,6 @@ Avertissement
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. Le dépassement du plafond d’ETP prévu au PAP 2013 est lié à l’autorisation de recrutement de 2000 ETP supplémentaires accordée en gestion 2013.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 102 Accès et retour à l’emploi 77 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2704,7 +2632,6 @@ GOUVERNEMENT
 P333 Moyens mutualisés des administrations déconcentrées
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Accès et retour à l’emploi Programme n° 102 ANALYSE DES COÛTS PLR 2013 -->
 
 <!-- tableau id=p078-t183 pages=78 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -2747,7 +2674,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 102 Accès et retour à l’emploi 79 -->
 
 <!-- tableau id=p079-t123 pages=79 -->
 - **Unité** : (en milliers d’euros)
@@ -2786,7 +2712,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 Afin de présenter les dépenses et les coûts complets d’un programme de politique publique, il est ajouté aux dépenses et coûts de ce programme, après ventilation par application de clés de déversement, les dépenses et coûts liés d’une part, aux fonctions de soutien et d’autre part, aux activités des services polyvalents. Il peut être également ajouté les dépenses et coûts d’une activité contribuant à la politique publique de ce programme mais portée par un autre programme. Le périmètre d’analyse des coûts des actions du programme 102 « Accès et retour à l’emploi » (Mission Travail et Emploi) se compose : - du déversement des crédits correspondant aux fonctions dites de soutien, en provenance du programme 155 «Conception, gestion et évaluation des politiques de l’emploi et du travail » (Mission Travail et Emploi), soit : - les dépenses de personnel (action 2 du P155), - les moyens de fonctionnement, y compris les subventions pour charge de service public (action 5 du P155), - et les crédits d’études (action 6 du P155) ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Accès et retour à l’emploi Programme n° 102 ANALYSE DES COÛTS PLR 2013 -->
 
 -du déversement des crédits de personnel correspondant aux fonctions transversales des services polyvalents des ministères sociaux comme le Secrétariat général, l’Inspection générale des affaires sociales (IGAS), la Délégation aux affaires européennes et internationales (DAEI) et le Haut Fonctionnaire de Défense, en provenance du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » (Mission Solidarité, Intégration et Egalité des chances) ;
 
@@ -2820,7 +2745,6 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 102 Accès et retour à l’emploi 81 -->
 
 <!-- tableau id=p081-t123 pages=81 -->
 - **Unité** : (en milliers d’euros)
@@ -2867,14 +2791,12 @@ Les charges constatées d’avance qui viennent atténuer les charges comptabili
 -Le contrat d’accompagnement dans l’emploi (CAE) Passerelle et le CAE gérés par l’Agence de Service et de Paiement (ASP) pour 17 340  K€ ; - L’allocation transitoire solidarité (ATS) instituée en 2011 géré par Pôle Emploi pour 9 625 K€.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Accès et retour à l’emploi Programme n° 102 ANALYSE DES COÛTS PLR 2013 -->
 
 Par ailleurs, les charges à payer se décomposent comme suit : 28 187 K€ constatés au titre des contrats aidés gérés par Pôle Emploi tels que l’allocation équivalent retraite (AER), l’allocation transitoire solidarité (ATS) et l’allocation temporaire d’attente (ATA) ; - 126 348 K€ pour les dispositifs dont la gestion a été confiée à l’ASP dont 97 000 K€ pour les entreprises d’insertion FSE et 28 000 K€ pour les entreprises adaptées. Le recensement des dotations aux provisions n’est pas significatif. En revanche, les reprises de provisions s’élèvent à 47 750 K€ et s’expliquent pour l’essentiel par :
 
 -une reprise avec utilisation de 17 050 K€ sur le contrat d’insertion dans la vie sociale (CIVIS) géré par l’ASP, - une reprise de 7 286 K€ visant à annuler une annulation de reprise comptabilisée à tort en 2012 et portant sur divers dispositifs ; - une reprise avec utilisation de 9 569 K€ comptabilisée par la région Pays de Loire, au titre du financement des missions locales dans le cadre de l’accompagnement des publics en difficultés.
 
 <!-- p. 83 -->
-<!-- entete-page: PROGRAMME 103 -->
 
 # Accompagnement des mutations économiques et développement de l’emploi
 
@@ -2896,7 +2818,6 @@ Par ailleurs, les charges à payer se décomposent comme suit : 28 187 K€ cons
 <!-- /sommaire -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2913,14 +2834,12 @@ L’année 2013 a été marquée par la tenue de la seconde grande Conférence s
 - sécuriser les parcours professionnels des salariés par l’adaptation de leurs compétences ou la préparation de leur reconversion, en évitant qu’ils ne connaissent une période de chômage. Les moyens employés permettent de faire jouer un effet levier important en orientant des fonds privés (OPCA/branches, entreprises) vers la réalisation d’actions jugées stratégiques pour l’Etat. L’Etat ne finance que 30 % en moyenne du coût des actions. Par ailleurs, l’aide financière apportée par l’Etat est tournée en priorité vers les TPE/PME d’une branche ou d’une filière qui ont besoin d’un accompagnement pour anticiper les besoins en emplois et en compétences de demain et orienter les salariés faiblement qualifiés vers les secteurs et les filières porteurs d’avenir, en particulier pour les filières du numérique, du recyclage, des bassins en transition verte. En 2013, la mise en place du contrat de génération (loi n° 2013 –185 du 1er mars portant création du contrat de génération) dès le 17 mars apporte une solution nouvelle à deux enjeux majeurs: permettre à des jeunes d’intégrer durablement le marché de l’emploi via des recrutements en CDI, et maintenir les seniors dans l’emploi, dans un contexte d’allongement de la durée de cotisations pour tous les actifs et du recul de l’âge de départ à la retraite. Le contrat de génération s’adresse à l’ensemble des entreprises et de leurs salariés selon trois modalités différentes d’incitation : - Les entreprises de moins de 50 salariés peuvent bénéficier de l’aide d’un montant de 4 000 € par an pendant trois ans sans condition de couverture par un accord collectif.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi RAPPORT ANNUEL DE PERFORMANCES Programme n° 103 85 -->
 
 -Les entreprises et groupes de 50 à moins de 300 salariés peuvent bénéficier d’une aide financière d’un montant de 4 000 € par an pendant trois ans pour les recrutements en CDI de jeunes de moins de 26 ans ( ou moins de 30 ans pour les travailleurs reconnus handicapés). Pour obtenir cette aide, ces entreprises doivent avoir négocié un accord ou établi un plan d’action au niveau de l’entreprise ou être couvertes par un accord de branche étendu. - Les entreprises et groupes de 300 salariés et plus sont tenus de négocier un accord collectif d’entreprises ou de groupe reprenant les enjeux du contrat de génération, sous peine de devoir verser une pénalité financière.
 
 La loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, la démocratie sociale et l’emploi a modifié les conditions d’application du contrat de génération afin de faciliter sa mise en œuvre dans les entreprises et groupes de 50 à 299 salariés. Ainsi, pour les entreprises de 50 à 299 salariés, ou appartenant à un groupe de 50 à 299 salariés, les conditions d’accès direct à l’aide sont désormais identiques à celles définies pour les entreprises de moins de 50 salariés : une aide individuelle de 4 000 € versée pour l’embauche d’un jeune en CDI et le maintien en emploi d’un senior. Parallèlement, ces entreprises sont incitées à négocier sur le contrat de génération : elles devront être couvertes par un accord ou plan d’action d’entreprise ou un accord de branche ; à défaut, elles seront pénalisées. Les modalités de mise en œuvre de cette pénalité seront fixées ultérieurement. Enfin, en vue de faciliter la transmission d’entreprises de moins de 50 salariés, la borne d’âge du jeune est relevée à 30 ans, au lieu de 26 ans. Fin 2013, près de 20 000 aides à l'embauche ont été demandées depuis la mise en place du contrat de génération en mars 2013 représentant 40 000 emplois créés ou maintenus. Plus de 5 000 accords et plans d’action d’entreprise avaient été conclus et plus de 40 branches professionnelles ou d'interbranches, représentant 5 millions de salariés, étaient couvertes par des engagements sur le contrat de génération. L’accord national interprofessionnel du 11 janvier 2013 relatif à la sécurisation de l’emploi s’est traduit par la loi du 14 juin 2013 relative à la sécurisation de l’emploi. La mesure la plus emblématique de ce texte est la réforme de l’activité partielle, en vigueur depuis le 1er juillet 2013. Alternative au licenciement économique, l’activité partielle peut être mobilisée par les entreprises faisant face à des difficultés conjoncturelles les contraignant à réduire leur activité. Né de la fusion des dispositifs antérieurs, ce nouveau dispositif simplifié, offre, outre des facilités d’accès à des formations pendant les périodes de sous-activité, une augmentation de la contribution publique à l’indemnisation des heures chômées. En 2014, les demandes des entreprises seront gérées de façon dématérialisée. Les premières tendances observées au 2ème semestre 2013 font apparaître une augmentation du recours à la mesure (+27 % par rapport à la même période 2012) ainsi qu’une diversification des secteurs mobilisant la mesure, notamment de la part des entreprises du secteur tertiaire (+14 % par rapport à la même période 2012). La part des TPE/PME ayant eu recours à la mesure est également en hausse (+ 4 points) par rapport à la même période en 2012. La diversification des secteurs d’activité ayant recours à l’activité partielle est significative, avec notamment une régression de l’industrie manufacturière (- 11 points au second semestre 2013 par rapport à la même période 2012) et une progression du secteur tertiaire. La loi du 14 juin 2013 a vocation à favoriser l’anticipation négociée des mutations économiques, notamment par une refonte complète de l’encadrement des restructurations et prévoit la rénovation des procédures de licenciements économiques afin d’améliorer le contenu des Plans de Sauvegarde de l’Emploi (PSE), y compris lorsque les moyens de l’entreprises sont limités. L’objectif essentiel est de sauvegarder le dialogue social et d’améliorer les mesures d’accompagnement des PSE, en évitant les conflits et les recours au juge, préjudiciables aux salariés concernés. Depuis le 1er juillet 2013, il appartient aux services déconcentrés de l’Etat (DIRECCTE) de décider de l’homologation ou de la validation d’un PSE. Ainsi, dans 2 cas sur 3, un accord collectif majoritaire a été conclu à l’issue de la négociation. Les accords collectifs représentent 30 % des décisions d’homologation/validation. La poursuite de la démarche « former plutôt que licencier » vise tous les publics : dans ce cadre, tous les instruments disponibles doivent être mobilisés pour favoriser l'accès à une qualification professionnelle répondant aux besoins des entreprises et des bassins d’emploi et pour sécuriser les trajectoires professionnelles en facilitant l'accès ou le retour à un emploi durable.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 A titre d’exemple, le contrat de sécurisation professionnelle (CSP) a pour objectif de garantir au bénéficiaire un niveau de ressources et un accompagnement renforcé vers l’emploi, notamment par un accès favorisé à la formation. Depuis le début du dispositif jusqu’à fin décembre 2013, on dénombre environ 261 000 personnes entrées dans ce parcours ; à fin décembre 2013, 110 900 personnes sont bénéficiaires du CSP. La tranche d’âge la plus représentée parmi les bénéficiaires est la tranche 25/44 ans, aussi bien chez les femmes qui représentent 42 % des bénéficiaires que chez les hommes. Au-delà de la sécurisation de l’emploi, le défi de la sécurisation des parcours professionnels nécessite la mobilisation de différents dispositifs de formation destinés à ceux qui en ont le plus besoin : - Pour les jeunes, la formation en alternance qui représente un moyen efficace d’insertion dans l’emploi. Le développement de l'apprentissage constitue une voie privilégiée, complémentaire à la voie de la formation professionnelle sous statut scolaire, qui offre également aux jeunes l’accès à une qualification professionnelle et souvent à une insertion durable dans l’emploi. Ainsi, au 31 décembre 2013, on dénombre 273 000 entrées en contrat d’apprentissage et 146 000 entrées en contrats de professionnalisation. - Pour les demandeurs d’emploi les actions collectives et les aides individuelles à la formation ; suite à la deuxième grande conférence sociale l’Etat, les régions et les partenaires sociaux ont ainsi mobilisé leurs moyens respectifs pour lancer un plan 30 000 formations prioritaires pour l’emploi, qui au 31 décembre 2013 a permis l’entrée en formation de plus de 35 000 demandeurs d’emploi supplémentaires. La signature le 14 décembre 2013 d’un accord national interprofessionnel relatif à la formation professionnelle traduit ensuite dans la loi relative à la formation professionnelle, à l’emploi et à la démocratie sociale du 5 mars 2014 qui prévoit la création, à compter du 1er janvier 2015, d’un compte personnel de formation. Il se substituera au DIF et permettra à l’ensemble des actifs, salariés comme demandeurs d’emploi, de suivre une formation qualifiante au moment le plus opportun de leur parcours. Le développement de l’emploi se traduit, dans le cadre du programme 103, par des actions de promotion d’activité, le soutien au développement d’emplois dans les structures associatives ou relevant du secteur de l’économie sociale et solidaire, vivier d’emplois non délocalisables, et l’accompagnement à la création ou à la reprise d’entreprise. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2941,7 +2860,6 @@ A titre d’exemple, le contrat de sécurisation professionnelle (CSP) a pour ob
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi RAPPORT ANNUEL DE PERFORMANCES Programme n° 103 87 -->
 
 ### INDICATEUR 4.2 Taux d’insertion dans l’emploi à l’issue du contrat de professionnalisation (par tranche d’âge de : -26 ans, 26-45 ans, +45 ans)
 
@@ -2954,7 +2872,6 @@ A titre d’exemple, le contrat de sécurisation professionnelle (CSP) a pour ob
 ### INDICATEUR 5.1 Améliorer la viabilité des entreprises accompagnées dans le parcours nacre
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3005,7 +2922,6 @@ Dénominateur : Nombre total de structures contrôlables ; il s’agit du cumul 
 Commentaires : Les éléments constitutifs de cet indicateur sont saisis par les services régionaux de contrôle des DIRECCTE et de l’Administration centrale dans l’application Pactole. Mis en place en 2006, ce système d’information a fait l’objet d’une bonne appréciation par les services utilisateurs et constitue ainsi une garantie importante quant à la fiabilité du processus de production des valeurs. Les données concernent la France entière et la période de référence est l’année civile.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 89 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3041,7 +2957,6 @@ Nombre d’entreprises directes : nombre d’entreprises engagées dans une dém
 Les bénéficiaires indirects : nombre de salariés et d’entreprises appartenant à une branche qui a réalisé un contrat d’études prospectives (CEP).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### INDICATEUR 2.2 : Part des salariés bénéficiaires directs des actions de développement de l’emploi et des compétences (ADEC)
 
@@ -3083,7 +2998,6 @@ Les notions de salariés de premier niveau de qualification (employés, ouvriers
 Les indicateurs retenus rendent compte du nombre de salariés et du nombre d’entreprises couverts par une démarche d’anticipation et de développement d’emploi. D’une part, les actions en faveur des bénéficiaires directs  permettent de sécuriser les parcours professionnels des salariés et de maintenir leur employabilité (accompagnement des mobilités et des évolutions professionnelles, constructions de passerelles inter-filières, cohérence formation initiale formation continue, accès à la qualification reconnue et transférable…). D’autre part, les bénéficiaires indirects sont couverts par une démarche prospective d’une branche ou d’une filière (contrat d’études prospectives, appui technique). Cette démarche vise à établir un diagnostic économique et social et des préconisations d’actions pour accompagner les évolutions de l’emploi et des compétences. Il est à noter que le résultat de l’indicateur relatif aux bénéficiaires directs tendra à diminuer car la formation professionnelle des salariés dans le cadre des ADEC sera financée par l’Etat à titre exceptionnel. Le financement par les instances de droit commun (OPCA, FPSPP et conseils régionaux) sera privilégié. Le résultat de l’indicateur relatif aux bénéficiaires indirects risque de fluctuer fortement d’une année sur l’autre, compte tenu de la taille de la branche signataire d’un CEP (en termes de salariés et d’entreprises) et du nombre de CEP conclus dans l’année considérée. Pour exemple, un CEP conclu avec une branche de taille moyenne (exemple de la vente à distance) mais dans un secteur qui recrute présente un intérêt fort pour l’Etat même si le nombre de salariés couverts est moins important.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 91 -->
 
 ### OBJECTIF n° 3 : Contribuer à la revitalisation des territoires et au reclassement des salariés licenciés pour motif économique
 
@@ -3144,7 +3058,6 @@ Dénominateur : nombre de sortants du CSP, dont le motif de sortie est connu, pe
 A la différence des autres dispositifs visant à un retour à l’emploi, l’indicateur est calculé sur les cohortes d’entrées en CSP.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Commentaires : Le contrat de sécurisation professionnelle résulte de la fusion de deux dispositifs précédents (CTP et CRP), votée par le Parlement dans la loi dite «loi Cherpion » du 28 juillet 2011 pour le développement de l’alternance et la sécurisation des parcours professionnels. Le dispositif est national et s’applique aux procédures de licenciement économique engagées à compter du 1er septembre 2011. Il est applicable dans les entreprises ou groupes in bonis de moins de 1000 salariés ainsi que dans les entreprises en situation de redressement ou liquidation judiciaire, quelle que soit leur taille. Pour le bénéficiaire, il garantit un niveau de ressources et un accompagnement renforcé vers l’emploi, notamment par un accès favorisé à la formation. L’indicateur s’attache à mesurer le taux de sortie en emploi durable (CDI, CDD et CTT de plus de 6 mois et création/reprise d’entreprise) par cohorte à l’issue du contrat de sécurisation professionnelle (CSP). Ce taux est calculé en faisant le rapport entre le nombre de bénéficiaires ayant retrouvé un emploi durable et les effectifs de la cohorte mensuelle de bénéficiaires à laquelle ils appartiennent. Il est rappelé que la réalisation 2012 est indicative compte tenu du manque d’exhaustivité des informations disponibles dans l’extranet dédié au CSP, à l’époque.
 
@@ -3179,7 +3092,6 @@ Dénominateur : Nombre de sortants de CFA ou de section d’apprentissage au cou
 Commentaires : Le taux d’insertion dans l’emploi est mesuré 7 mois après la fin de l’année scolaire ; il prend en compte les apprentis sortis de CFA ayant ou non obtenu le diplôme préparé, qu’ils aient ou non rompu avant le terme leur contrat. Les sortants d’apprentissage sont les personnes qui ont déclaré lors de l’enquête réalisée au 1er février ne plus être inscrites l’année scolaire suivante et ne pas poursuivre d’études (sous statut scolaire ou non).
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 93 -->
 
 ### INDICATEUR 4.2 : Taux d’insertion dans l’emploi à l’issue du contrat de professionnalisation (par tranche d’âge de : -26 ans, 26-45 ans, +45 ans)
 
@@ -3235,7 +3147,6 @@ Dénominateur : Nombre total d’apprenants ayant achevé une formation compéte
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Commentaires techniques
 
@@ -3264,7 +3175,6 @@ Pour le 2e sous indicateur, la donnée relative à la cible 2015 (6 200) corresp
 En permettant à des personnes de profils variés d’accéder à une formation associant enseignements théoriques et expérience professionnelle, les contrats en alternance participent à l’accès à la qualification et à l’emploi. A l’instar des autres chercheurs d’emploi, les apprentis ayant finalisé leur formation se trouvent confrontés au recul des embauches par les employeurs et notamment par les petites et moyennes entreprises. De plus, les apprentis suivent de plus en plus fréquemment des formations complémentaires à leur formation initiale, et ce dans le cadre d’un nouveau contrat d’apprentissage. Les contrats de professionnalisation ont diminué de plus de 5 % pour atteindre 146 000 entrées. Parmi ces entrées, 117 000 nouveaux contrats de professionnalisation destinés à des jeunes de 16 à 25 ans ont été comptabilisés, soit une baisse de presque 6 % par rapport à 2012. Le taux d’insertion dans l’emploi à l’issue du contrat de professionnalisation des moins de 26 ans et celui des plus de 45 ans s’élève respectivement à 57,2 % % et 59,6 % %, soit presque 10 points de moins que le taux d’insertion des salariés de 26 à 45 ans. Le public des moins de 26 ans et des plus de 45 ans reste touché fortement par les variations de la conjoncture économique. Concernant le programme compétences clés, l’extranet Rosace permet à Pôle emploi, aux missions locales et à Cap emploi de prescrire la formation compétences clés très facilement et de suivre en temps réel l’apprenant tout au long de son parcours de formation. Grâce à l’efficacité de la procédure et à la finesse du maillage territorial, plus de 55 000 apprenants ayant besoin de développer leurs compétences fondamentales pour concrétiser leur projet d’insertion professionnelle sont entrés en formation entre le 1er janvier et le 31 décembre 2013. Le taux d’accès à l’emploi ou à une formation qualifiante six mois après une formation compétences clés s’élève à 42 %, soit deux points de moins qu’en 2012, dans un contexte général difficile pour l’emploi. S’agissant de la politique de validation des acquis de l’expérience (VAE), pour les certifications délivrées au nom de l’Etat, l’analyse des résultats porte sur l’année 2012, les valeurs 2013 n’étant disponibles qu’au troisième trimestre de l’année n+1. Environ 28 000 candidats ont obtenu une certification (validation complète) par VAE en 2012, soit une baisse de 6 % par rapport à 2011. Le nombre de candidats affiché en 2012 ne comprend pas les données du Ministère de l’enseignement supérieur ; le nombre de candidats ayant obtenu une validation complète était stable entre 2010 et 2011 et avait diminué de 7 % entre 2009 et 2010.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 95 -->
 
 ### OBJECTIF n° 5 : Promouvoir par l’accompagnement la création et la reprise des TPE
 
@@ -3296,7 +3206,6 @@ Le 1er sous indicateur – taux de création – mesure la part des projets acco
 Depuis le lancement du dispositif en 2009, 105 932 créateurs/repreneurs ont été accompagnés (2009/2013). En 2013, 19 033 nouveaux bénéficiaires ont été accompagnés et à fin 2013, ce sont 42 407 personnes qui étaient en cours d’accompagnement. On constate que 84 % des créateurs/repreneurs bénéficiaires de nacre sont demandeurs d’emploi. On observe en 2013 une augmentation de la part des demandeurs d’emploi inscrits depuis plus de 6 mois à Pôle Emploi : 43,4 % en 2013 contre 40,3 % en 2012. La part des créateurs/repreneurs bénéficiaires de minima sociaux s’élève à 13,6 % ; leur nombre se stabilise en 2013. La part des bénéficiaires détenant un niveau de formation inférieur ou égal au baccalauréat (inférieur ou égal au niveau IV) est de 59,1 % en 2013. En 2013, 10 925 prêts à taux zéro nacre ont été décaissés pour un montant total de 62,5 millions d’euros, soit un prêt moyen de 6 720 €. Depuis le début du dispositif, près de 1,8 milliards d’euros de prêts bancaires complémentaires ont été attribués aux créateurs/repreneurs accompagnés, confirmant ainsi l’effet levier du prêt à taux zéro nacre, mesuré à 6,3 toutes cohortes confondues et l’impact positif du dispositif nacre sur la bancarisation des porteurs accompagnés. Outre l’augmentation de 3 % du nombre de nouveaux bénéficiaires en 2013 par rapport à 2012 et la poursuite de la bancarisation des bénéficiaires de nacre, l’amélioration des outils de pilotage et de suivi mis à disposition des services et des opérateurs d’accompagnement ont permis de constater une stabilisation du taux de création d’entreprise malgré une conjoncture économique défavorable à la création d’activités. La baisse du taux de pérennité des entreprises créées il y a 3 ans et plus peut s’expliquer par la conjoncture économique. Cependant, ce taux de pérennité reste très supérieur au taux de pérennité de l’ensemble des entreprises créées par des demandeurs d’emploi mesuré autour de 62 % par l’enquête SINE 2009 réalisée par l’INSEE.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3333,7 +3242,6 @@ Depuis le lancement du dispositif en 2009, 105 932 créateurs/repreneurs ont ét
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 97 -->
 
 <!-- tableau id=p097-t254 pages=97 lignes="Prévision LFI 2013|Consommation 2013" -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -3366,7 +3274,6 @@ Depuis le lancement du dispositif en 2009, 105 932 créateurs/repreneurs ont ét
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3398,7 +3305,6 @@ Depuis le lancement du dispositif en 2009, 105 932 créateurs/repreneurs ont ét
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 99 -->
 
 <!-- tableau id=p099-t254 pages=99 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
@@ -3428,7 +3334,6 @@ Depuis le lancement du dispositif en 2009, 105 932 créateurs/repreneurs ont ét
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3446,7 +3351,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 101 -->
 
 <!-- tableau id=p101-t236 pages=101 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3481,7 +3385,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3526,7 +3429,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 103 -->
 
 <!-- tableau id=p103-t137 pages=103 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -3575,7 +3477,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p104-t137 pages=104 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -3586,7 +3487,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 105 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -3680,20 +3580,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 107 -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 105 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 107 -->
 
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3734,7 +3630,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 Les écarts entre le PLF 2013 et la LFI 2013 correspondent au vote des amendements parlementaires, minorant le programme 103 à hauteur de 11,4 M€ au titre de l’aide aux très petites entreprises (ATPE) en vue notamment de compenser une hausse des crédits sur le programme 102.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 109 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -3763,7 +3658,6 @@ Le montant de la réserve de précaution initiale s’est élevé à 246,97 M€
 La gestion de cette réserve s’est ensuite faite tout au long de l’année par la fongibilité des moyens disponibles au sein de chaque BOP et plus particulièrement pour les dispositifs gérés en administration centrale.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3884,14 +3778,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^165]: 165 591 045
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 111 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’augmentation des restes à payer entre 2012 et 2013 est imputable au contrat de génération. La création de ce dispositif dont la durée est de 3 ans donne lieu à des engagements importants rapportés aux crédits de paiement effectivement décaissés.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3926,7 +3818,6 @@ La dépense s’élève à 0,62 M€ en autorisations d’engagement et en créd
 En plus de l’aide au conseil et à la gestion prévisionnelle des emplois et des compétences, le service public de l’emploi doit être en capacité : - d’analyser les situations et de réaliser des diagnostics ; - d’accompagner la reconversion des personnes par une mobilité professionnelle pouvant impliquer un changement de métier ; - d’aider les entreprises à mobiliser les compétences du territoire en adaptant leurs pratiques de recrutement et les organisations du travail aux métiers en tension et les accompagner dans leurs politiques RH.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 113 -->
 
 Les prestations suivantes peuvent être mobilisées pour permettre aux services déconcentrés de répondre à ces objectifs : - l’appui individuel au projet de reconversion ; - le diagnostic collectif d’employabilité et de transfert de compétences ; - la journée d’appui au SPE ; - le bilan à mi carrière ; - les actions de formation / sensibilisation.
 
@@ -3959,7 +3850,6 @@ DÉVELOPPEMENT DE L’EMPLOI ET DES COMPÉTENCES (EDEC)
 L’aide au conseil et à la gestion prévisionnelle des emplois et des compétences, prévue par le décret n°2007-101 du 25 janvier 2007, incite et aide les petites et moyennes entreprises à anticiper leurs besoins en matière de gestion des ressources humaines.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 De plus, les organisations professionnelles ou interprofessionnelles peuvent mettre en œuvre avec l’État, dans un cadre contractuel, les engagements de développement de l’emploi et des compétences (EDEC) pour anticiper et accompagner l’évolution des emplois et des qualifications. L’objectif des accords ainsi conclus, qui peuvent être annuels ou pluriannuels, est d’anticiper les effets sur l’emploi des mutations économiques, de prévenir les risques d’inadaptation à l’emploi des actifs occupés et de répondre aux besoins de développement des compétences des salariés comme des entreprises. La dotation de la LFI pour 2013 prévoyait un financement à hauteur de 25 M€ en autorisations d’engagement et de 60 M€ en crédits de paiement. L’exécution 2013 s’établit à 43,91 M€ en autorisations d’engagement et 74,12 M€ en crédits de paiement. Cette dépense couvre : - des accords gérés au niveau national (textile, spectacle vivant, BTP, transports, vente à distance), soit 15,53 M€ en autorisations d’engagement et 38,90 M€ en crédits de paiement ; - des accords gérés au niveau régional, soit 28,19 M€ en autorisations d’engagement et 35,24 M€ en crédits de paiement. L’écart entre prévision et exécution s’explique par des dépenses importantes au niveau des accords régionaux traduisant la volonté de doter cette politique d’anticipation de manière conséquente en vue d’accompagner les secteurs et bassins d’emploi en difficulté. Une mauvaise imputation de 3,47 M€ en autorisations d’engagement et de 0,09 M€ en crédits de paiement sur l’action 2 du présent programme conduit à un montant d’exécution à hauteur de 40,44 M€ en autorisations d’engagement et 74,04 M€ en crédits de paiement sur l’action 1. Cette dépense constitue, en nomenclature, un transfert aux ménages, aux entreprises, aux collectivités territoriales et aux autres collectivités.
 
@@ -3972,7 +3862,6 @@ Instauré par la loi 2013-185 en date du 1er mars 2013, le contrat de générati
 - au niveau régional, des conventions sont passées avec un organisme relais territorial, un collectif d’entreprises de moins de 300 salariés ou une entreprise de moins de 300 salariés. La LFI 2013 ne prévoyait pas de crédits au titre de ce dispositif, son entrée en vigueur étant intervenue postérieurement au vote de la LFI. L’exécution 2013 s’établit à 22,66 M€ en autorisations d’engagement et à 9,44 M€ en crédits de paiement. En nomenclature, cette dépense constitue un transfert aux entreprises.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 115 -->
 
 ### 1.3 LES CONTRATS DE PROFESSIONNALISATION SENIORS
 
@@ -4001,7 +3890,6 @@ La dotation de la LFI pour 2013 au titre de ce dispositif était de 48,51 M€ e
 La dépense d’allocations proprement dite s’est élevée à 51,18 M€ en autorisations d’engagement et en crédits de paiement en 2013 S’y ajoutent des dépenses de fonctionnement représentant 0,62 M€, au titre des frais de gestion Pôle emploi. Il est à noter que 1,7 M€ en autorisations d’engagement et en crédits de paiement ont été rattachés en tant que fonds de concours au titres de contributions des bénéficiaires et des entreprises au financement du dispositif.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p116-t117 pages=116 -->
 | Allocations spéciales du Fonds national pour l’emploi (ASFNE) | LFI 2013 | Réalisé 2013 |
@@ -4031,7 +3919,6 @@ Cette dépense constitue, en nomenclature, un transfert aux ménages.
 Les CATS constituent un dispositif de préretraite réservé, lorsqu’il y a participation financière de l’État, à des salariés âgés de plus de 57 ans ayant travaillé pendant plus de 15 ans dans des conditions particulières de pénibilité ou ayant été reconnus travailleurs handicapés. Pour ouvrir droit à l’aide de l’État, cette cessation d’activité doit être organisée par un accord de branche et d’entreprise, avec des engagements sur la fixation de la durée du travail à 35 heures et sur des dispositions relatives à la gestion prévisionnelle des emplois et compétences. Les crédits relatifs aux CATS s’élevaient en LFI pour 2013 à 17,45 M€ en autorisations d’engagement et en crédits de paiement. La dépense au titre de l’année 2013 s’est établie à 11,22 M€ en autorisations d’engagement et 11,23 M€ en crédits de paiement. L’écart entre l’estimation et l’exécution s’explique par la diminution du stock de bénéficiaires plus rapide que prévue. Cette dépense constitue, en nomenclature, un transfert aux ménages.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 117 -->
 
 ### 1.4 LE CONTRAT DE GÉNÉRATION
 
@@ -4054,7 +3941,6 @@ Les pénalités sont déclarées et versées par l'employeur auprès de l'organi
 En ce qui concerne les crédits de paiement d’un montant de 34,04 M€ : - une avance de 8 M€ a été effectuée en début d’exercice en vue d’amorcer le dispositif ; - deux versements complémentaires d’un montant de 26,04 M€.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Par ailleurs, un dispositif d’appui conseil a été mis en place afin de faciliter la mise en œuvre du contrat de génération, dont la justification se retrouve en Action n°1, et dont l’exécution 2013 s’élève à 22,66 M€ en autorisations d’engagement et à 9,44 M€ en crédits de paiement. En nomenclature, cette dépense constitue un transfert aux entreprises.
 
@@ -4083,7 +3969,6 @@ Elle recouvre, jusqu’au 1er juillet 2013, deux dispositifs :
 - d’autre part, face aux difficultés économiques rencontrées par les entreprises, il a été prévu la mise en œuvre d’un dispositif alternatif au chômage partiel dit d’activité partielle de longue durée (APLD). L’APLD, définie par les articles D.5122-43 à D.5122-50 du code du travail, est devenue l’une des modalités du chômage partiel. Elle donne lieu à un conventionnement entre le représentant de l’État dans le département et soit une organisation professionnelle ou interprofessionnelle, soit un employeur, selon les modalités suivantes : une convention d’activité partielle pour les salariés subissant une réduction d’activité en dessous de la durée légale pendant une période de longue durée peut être conclue pour une période de 3 mois minimum renouvelable sans que la durée totale ne puisse excéder 12 mois. En outre, cette activité partielle donne lieu au versement au salarié d’une allocation complémentaire à l’allocation spécifique de chômage partiel, définie par les articles R.5122-1 et suivants du code du travail.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 119 -->
 
 L’APLD est financée partiellement par l’État et par l’Unedic, sur la base du nombre d’heures effectivement chômées au titre de la convention d’activité partielle. Le montant et les modalités de la participation de l’Unedic ont été fixés par une convention conclue entre l’État et l’Unedic le 1er mai 2009. Cette convention garantit le versement au salarié en APLD d’une indemnisation horaire égale à 75 % de sa rémunération brute antérieure, celle-ci ne pouvant être inférieure à la rémunération mensuelle minimale telle que définie par l’article L.3232-3 du code du travail.
 
@@ -4108,7 +3993,6 @@ L’écart entre prévision et exécution s’explique par un recours croissant 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### 2.3. LA DOTATION GLOBALE DE RESTRUCTURATION DÉCONCENTRÉE
 
@@ -4152,7 +4036,6 @@ La dépense 2013 pour l’Etat s’est élevée à 106,8 M€ en autorisations d
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 121 -->
 
 Des imputations sur le volet fonctionnement conduisent à une dépense d’intervention globale de 103,52 M€ en autorisations d’engagement et 101,13 M€ en crédits de paiement. Cette dépense a permis in fine de financer près de 118 000 entrées en CSP.
 
@@ -4179,7 +4062,6 @@ Les crédits inscrits en LFI 2013 s’élevaient à 30,87 M€ en autorisations 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p122-t163 pages=122 -->
 - **Titre** : ACTION n° 02 : Amélioration de l’insertion dans l’emploi par l’adaptation des qualifications et la reconnaissance des compétences
@@ -4219,7 +4101,6 @@ La dépense 2013 s’est élevée à 42,76 M€ en autorisations d’engagement 
 Cette dépense constitue, en nomenclature, un transfert aux autres collectivités.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 123 -->
 
 ### AUTRES
 
@@ -4257,7 +4138,6 @@ Ces crédits ont été utilisés pour couvrir la participation de l’État dans
 - au niveau de la sous action 2 : « amélioration de l’accès à la qualification par le développement de l’alternance et de la certification » : - les dispositifs de développement de l’alternance à tous les âges, à hauteur de 1 164,47 M€ en autorisations d’engagement et en crédits de paiement ; - la réduction des inégalités dans l’accès à la formation et à la qualification, à hauteur de 179,07 M€ en autorisations d’engagement et 187,51 M€ en crédits de paiement ; - le programme annuel de service public de l’association pour la formation professionnelle des adultes (AFPA), à hauteur de 15,75 M€ en autorisations d’engagement et 32,97 M€ en crédits de paiement ; - le groupement d’intérêt public Europe Éducation France Formation (dit « 2e2f »), à hauteur de 0,34 M€ en autorisations d’engagement et 0,52 M€ en crédits de paiement ; - les dotations de décentralisation, à hauteur de 1 452,82 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SOUS ACTION 1 - RECONNAISSANCE DES COMPÉTENCES ACQUISES PAR LES PERSONNES
 
@@ -4294,7 +4174,6 @@ Les contrats d’apprentissage permettent d’acquérir une qualification profes
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 125 -->
 
 La justification de la dépense est la suivante :
 
@@ -4346,7 +4225,6 @@ Cette dépense constitue, en nomenclature, un transfert aux autres collectivité
 Les crédits en faveur de la réduction des inégalités dans l’accès à la formation et à la qualification financent : - la rémunération des stagiaires de la formation professionnelle (2.2.1) ; - les subventions à divers organismes de formation professionnelle (2.2.2) ; - les dispositifs d’accès aux savoirs de base (2.2.3) ; - l’aide à la mobilité des jeunes (2.2.4) ; - le programme national de formation professionnelle (2.2.5) ; - les reliquats de dépense au titre des dispositifs en extinction (2.2.5).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### 2.1 RÉMUNÉRATION DES STAGIAIRES DE LA FORMATION PROFESSIONNELLE
 
@@ -4397,7 +4275,6 @@ La dépense s’est établie à 9,53 M€ en autorisations d’engagement et 9,0
 Cette dépense constitue, en nomenclature, un transfert aux entreprises et aux autres collectivités.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 127 -->
 
 ### Compétences clés
 
@@ -4436,7 +4313,6 @@ Cette dépense constitue, en nomenclature, un transfert aux autres collectivité
 L’agence a été créée en août 2000 sous forme de groupement d’intérêt public (GIP) placé sous la double tutelle du ministère de l'éducation nationale, de l'enseignement supérieur et de la recherche et du ministère en charge de l'emploi. Elle est chargée d’assurer la promotion et la mise en œuvre décentralisée : - des deux programmes d’action communautaire en matière d’éducation et de formation professionnelle, le programme Socrates et le programme Leonardo da Vinci ; - du dispositif Europass – formation ; - du programme Erasmus Mundus ; - du "label européen des langues".
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 La dépense effectivement constatée est de 0,34 M€ en autorisations d’engagement et 0,52 M€ en crédits de paiement, conforme à la LFI 2013. L’écart entre AE et CP est lié au fait que le solde de l’année n est versé en n+1 sur présentation du rapport financier de l’année n approuvé par le conseil d’administration de l’agence.
 
@@ -4478,7 +4354,6 @@ Cette imputation correspond au rétablissement de crédits qui a été opéré e
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 129 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4523,7 +4398,6 @@ Ces crédits couvrent la participation de l’État aux dispositifs suivants :
 - au niveau de la sous action 1 : « baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emplois» : - les exonérations spécifiques en fonction des territoires ou des secteurs d’activité, à hauteur de 170,03 M€ en autorisations d’engagement et en crédits de paiement ; - l’aide ATPE à hauteur de 32,67 M€ en autorisations d’engagement et en crédits de paiement ;
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 - au niveau de la sous action 2 : « promotion de l’activité » : - les aides à la création et à la reprise d’entreprise à hauteur de 93,66 M€ en autorisations d’engagement et de 93,79 M€ en crédits de paiement ; - le développement des nouvelles formes d’emploi à hauteur de 26,76 M€ en autorisations d’engagement et 26,94 M€ en crédits de paiement ; - les dispositifs propres à l’outre-mer, à hauteur de 0,94 M€ en autorisations d’engagement et 1,85 M€ en crédits de paiement.
 
@@ -4556,7 +4430,6 @@ La dépense 2013 au titre de cette exonération a été de 153,42 M€ en autori
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 131 -->
 
 ### 1.3. L’AIDE À L’EMBAUCHE DANS LES TRÈS PETITES ENTREPRISES
 
@@ -4591,7 +4464,6 @@ Le fonds de cohésion sociale apporte une garantie de prêts à certaines person
 S’agissant de la garantie dite « classique » (garantie des microcrédits professionnels et personnels), les données de bilan pour l’ensemble des fonds ne sont pas disponibles à ce stade de l’exercice (notamment pour les Fonds Galland et le microcrédit personnel). Pour le seul FOGEFI (Fonds solidaire de garantie pour l’entreprenariat féminin et l’insertion, géré par France Active Garantie et composé de 3 fonds distincts), qui représente en moyenne 60 % des dotations pour la garantie du fonds de cohésion sociale, 12 530 projets ont été financés en 2013 (-4 % par rapport à 2012) pour un montant global de prêts garantis de 87,325 M€. Les dotations du FOGEFI ont permis en 2013 de créer 13 739 emplois et d’en consolider 13 872 soit un total de 27 611 emplois concernés (contre 27 551 en 2012).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 En ce qui concerne la garantie des prêts NACRE, l’activité du fonds de cohésion sociale a permis le décaissement, en 2013, de 10.925 prêts, d’un montant moyen unitaire de 5 724 €, soit un montant global décaissé de 62,53 M€. Cette ressource a permis de mobiliser auprès des réseaux bancaires 411,72 M€ de prêts complémentaires, soit un effet levier de 6,6.
 
@@ -4628,7 +4500,6 @@ La dépense totale relevant d’une gestion déconcentrée s’est élevée à 1
 Cette dépense constitue un transfert aux entreprises et un transfert aux collectivités.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 133 -->
 
 ### 2.2. DISPOSITIFS LOCAUX D’ACCOMPAGNEMENT (DLA)
 
@@ -4671,7 +4542,6 @@ La dépense réalisée par l’opérateur, hors Saint-Pierre et Miquelon, s’é
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### Les primes à la création d’emploi
 
@@ -4680,7 +4550,6 @@ Ces primes sont versées aux employeurs dans les départements d’outre-mer, à
 La dépense s’établit à 0,35 M€ en autorisations d’engagement et 0,36 M€ en crédits de paiement pour une budgétisation initiale de 0,82 M€ en autorisations d’engagement et crédits de paiement.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi OPÉRATEURS Programme n° 103 135 -->
 
 ## OPÉRATEURS
 
@@ -4721,7 +4590,6 @@ En réalisation 2013, le montant réel de subvention pour charges de service pub
 (*) Source : plafond voté en LFI 2012 ou le cas échéant en LFR pour la prévision et RAP 2012 pour la réalisation
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 OPÉRATEURS PLR 2013 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4741,7 +4609,6 @@ Le Centre-INFFO est une association de loi 1901 à but non lucratif créée par 
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi OPÉRATEURS Programme n° 103 137 -->
 
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
@@ -4803,7 +4670,6 @@ Avertissement
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. Le dépassement du plafond d’emplois est lié au fait que certains départs prévus (retraites..) ont été différés.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 ANALYSE DES COÛTS PLR 2013 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4851,7 +4717,6 @@ GOUVERNEMENT
 P333 Moyens mutualisés des administrations déconcentrées
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi ANALYSE DES COÛTS Programme n° 103 139 -->
 
 <!-- tableau id=p139-t157 pages=139 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -4900,7 +4765,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 ANALYSE DES COÛTS PLR 2013 -->
 
 <!-- tableau id=p140-t143 pages=140 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -4925,7 +4789,6 @@ Afin de présenter les dépenses et les coûts complets d’un programme de poli
 -les dépenses de personnel (action 2 du P155), - les moyens de fonctionnement, y compris les subventions pour charge de service public (action 5 du P155), - et les crédits d’études (action 6 du P155) ; - du déversement des crédits de personnel correspondant aux fonctions transversales des services polyvalents des ministères sociaux comme le Secrétariat général, l’Inspection générale des affaires sociales (IGAS), la Délégation aux affaires européennes et internationales (DAEI) et le Haut Fonctionnaire de Défense, en provenance du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » (Mission Solidarité, Intégration et Egalité des chances) ; - du déversement des crédits de fonctionnement et d’investissement relatifs à l’entretien des bâtiments dont l’Etat est le propriétaire en provenance du programme 309 « Entretien des bâtiments de l’État » (Mission Gestion des finances publiques et ressources humaines) ; - du déversement des crédits de fonctionnement correspondant aux loyers et charges immobilières des services déconcentrés au titre de l’État occupant, en provenance du programme 333 « Moyens mutualisés des administrations déconcentrées » (Mission Direction de l’action du gouvernement). La méthodologie utilisée pour les déversements du RAP 2013 est identique à celle retenue en PAP 2013 : la ventilation des crédits de soutien à destination du programme 103 s’effectue au prorata du poids des effectifs mobilisés sur les actions.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi ANALYSE DES COÛTS Programme n° 103 141 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -4967,7 +4830,6 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 ANALYSE DES COÛTS PLR 2013 -->
 
 ### CHARGES ET PRODUITS CALCULÉS OU RATTACHÉS
 
@@ -4992,7 +4854,6 @@ Sont présentés ci-après, les éléments du programme qui illustrent la dimens
 Les charges constatées d’avance s’élèvent à 31 862 K€ et concernent à hauteur de 60 % divers dispositifs gérés par Pôle Emploi et à hauteur de 40 % divers dispositifs gérés par l’ASP. Les montants les plus significatifs sont les suivants : - S’agissant des dispositifs gérés par Pôle Emploi : 6 175 K€ pour le contrat de génération ; 4 811 K€ pour les alternants supplémentaires dans le cadre du plan emploi ; 3 391 K€ pour le contrat de professionnalisation pour les plus de 45 ans et 2 658 K€ pour le contrat de transition professionnel (CTP) ; - S’agissant des dispositifs gérés par l’ASP : 3 259 K€ pour l’activité partielle ; 2 809 K€ pour la prime à l’embauche d’un jeune stagiaire (PEJS) et 2 010 K€ pour la rémunération des stagiaires AFPA. Ces charges constatées d’avance ont été comptabilisées suite à la réconciliation des dettes et créances réciproques entre l’Etat et les deux organismes. Les charges à payer du programme 103 s’élèvent à 456 897 K€ et s’expliquent principalement par la prise en charge par l’Etat des exonérations des cotisations apprentis au profit des organismes de sécurité sociale pour 379 621 K€. Enfin, s’agissant des dotations aux provisions, aucune opération significative n’a été comptabilisée.
 
 <!-- p. 143 -->
-<!-- entete-page: PROGRAMME 111 -->
 
 # Amélioration de la qualité de l’emploi et des relations du travail
 
@@ -5014,7 +4875,6 @@ Les charges constatées d’avance s’élèvent à 31 862 K€ et concernent à
 <!-- /sommaire -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5027,7 +4887,6 @@ Les charges constatées d’avance s’élèvent à 31 862 K€ et concernent à
 L’année 2013 a été marquée par de nombreux chantiers et avancées dans le champ d’intervention du programme 111 et plus largement de la politique du travail. De nombreux chantiers ont été ouverts ou déployés dans le prolongement des Conférences sociales annuelles inaugurées en 2012 dans un cadre tripartite ou à l’issue de négociation des partenaires sociaux. En matière de dialogue social et de démocratie sociale, l’année 2013 a été marquée par des avancées majeures. En premier lieu, l’année 2013 a permis pour la première fois de mesurer l’audience syndicale des organisations représentant les salariés dans le cadre du déploiement de la loi du 20 août 2008. Au terme d’un cycle quadriennal entre 2009 et 2012, l’audience syndicale au niveau national interprofessionnel ainsi qu’au niveau des branches a pu être mesurée reposant sur un total de plus de 5 millions de suffrages exprimés dans les élections professionnelles au sein des entreprises, dans le scrutin particulier des très petites entreprises, ou dans les élections aux chambres d’agriculture. Dans un contexte marqué par la place croissante du dialogue social à tous les niveaux, la mesure de l’audience, critère central pour établir la représentativité, constitue une évolution majeure dans le sens du renforcement de la légitimité des acteurs. Le chantier de la représentativité patronale a également connu des avancées significatives grâce à la remise d’un rapport du Directeur général du travail au ministre sur la mise en œuvre d’une mesure de la représentativité patronale (parachevée dans la loi du 5 mars 2014). L’année 2013 a également été marquée par la poursuite de nombreux chantiers de dialogue social au niveau national interprofessionnel, et tout particulièrement celui relatif à la sécurisation de l’emploi qui a été conclu le 11 janvier 2013 et a été traduit dans la loi du 14 juin 2013. Traduisant cet accord majoritaire, la loi relative à la sécurisation de l’emploi ouvre de nouvelles perspectives pour la préservation ou l’encouragement à la création d’emplois avec notamment des dispositions portant sur les plans de sauvegarde de l’emploi, les accords de maintien dans l’emploi, le temps partiel, etc. La mobilisation persistante des partenaires sociaux et l’action menée au travers du Comité de suivi de la négociation et du réseau des présidents de commission mixte ont continué de porter leurs fruits concernant la dynamique de la négociation salariale. En ce qui concerne la thématique de l’égalité entre les hommes et les femmes, le dispositif de pénalité pour les entreprises d’au moins cinquante salariés non couvertes par un accord relatif à l’égalité professionnelle ou, à défaut d’accord, un plan d’action unilatéral, a fait l’objet d’un suivi attentif de la part des services des Direccte. Une réelle dynamique a pu être observée en 2013 avec un nombre élevé d’accords ou de plans d’actions déposés. En matière de santé au travail et de prévention des risques professionnels, l’année 2013 s’est traduite par la poursuite du déploiement de la réforme de la médecine du travail.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2013 Amélioration de la qualité de l’emploi et des relations du travail RAPPORT ANNUEL DE PERFORMANCES Programme n° 111 145 -->
 
 Les partenaires sociaux ont également été très actifs sur ce sujet avec l’accord sur la Qualité de vie au travail du 19 juin 2013, et leur participation au groupe de travail tripartite sur l’avenir de l’Agence nationale pour l’amélioration des conditions de travail et du réseau régional des ARACT qui figurait dans la feuille de route sociale de 2012. Sur ce dernier point, l’aboutissement de ce travail a permis la finalisation d’un contrat d’objectifs et de performance avec l’ANACT en novembre dernier traduisant un resserrement des priorités de cet opérateur au service de la politique d’amélioration des conditions de travail. L’année 2013 a également été marquée par la préparation et la signature de la nouvelle convention d’objectifs et de gestion liant l’Etat à la branche AT-MP de la CNAMTS, convention qui met l’accent sur l’effort de prévention et le partenariat avec l’ensemble des acteurs en charge de la santé et de la sécurité au travail. Enfin, la réforme des retraites comporte un volet important relatif à la mise en place d’un compte personnel de prévention de la pénibilité, qui devra se déployer en 2015. La lutte contre le travail illégal demeure une priorité de l’activité des services, tant en terme de prévention par la sensibilisation des acteurs qu’en terme de contrôle des situations non conformes d’emploi le plus souvent engagées dans le cadre interministériel mis en place en 2011. Afin de conforter ce positionnement et de renforcer l’efficacité de ces actions, le plan national de lutte contre le travail illégal élaboré en novembre 2012 pour les années 2013–2015 tend à renforcer la lutte contre les fraudes complexes et organisées. Ce plan a donné lieu à de nombreuses déclinaisons opérationnelles tant au niveau régional que départemental en 2013. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5053,7 +4912,6 @@ Les partenaires sociaux ont également été très actifs sur ce sujet avec l’
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5089,7 +4947,6 @@ Une légère reprise de la saisie globale dans l’outil dédié SITERE au cours
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2013 Amélioration de la qualité de l’emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 147 -->
 
 Commentaires techniques
 
@@ -5131,19 +4988,16 @@ Source des données : DGT / DICOM Mode de calcul : S’agissant du nombre de vis
 L’objectif est d’identifier les risques actuels, émergents ou potentiels (par la recherche, l’appui aux dispositifs d’observation et les enquêtes statistiques) et de les réduire par l’élaboration et l’application effective d’un droit adapté résultant de ces travaux ainsi que par la transposition des directives européennes. La prévention, quant à elle, s’effectue par l’information et la sensibilisation des acteurs : entreprises, branches, organisations syndicales et patronales, partenaires institutionnels de la prévention. L’indicateur 2.1 mesure la part des interventions du réseau ANACT consacrées aux priorités poursuivies dans le cadre du programme. La gouvernance de l’opérateur et ses missions principales dont détaillées dans la partie « opérateurs » du programme 111, programme de rattachement du réseau ANACT.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 En 2013, année de transition entre deux contrats d’objectifs, l’Agence s’est plus particulièrement investie sur : - l’appui à la négociation, via le dispositif TEMPO (travail, emploi, population), démarche innovante visant à faire travailler les partenaires sociaux sur l’égalité professionnelle, le maintien en activité des seniors et la prévention de la pénibilité. Ce dispositif, qui couvre la période 2011-2013, a en 2013 concerné 18 régions et a permis d’accompagner 300 PME dans la mise en place d’accords ou de plans d’action pour réduire la pénibilité au travail ou développer l’égalité professionnelle ; - la réalisation et la publication, en coopération avec l’Institut de Recherches Economiques et sociales (Ires), d’une étude sur la construction et la mise en œuvre d’accords et de plans d’action en faveur de l’emploi des salariés âgés issus de la loi du 17 décembre 2008 ; - la prévention des risques psychosociaux (RPS), sujet sur lequel l’ANACT a cette année formé près de 400 personnes et mis à disposition en ligne le kit DU-RPS, aide méthodologique destinée aux entreprises pour l’intégration des RPS dans leur document unique d’exposition aux risques (DUER) ; - la poursuite des actions d’accompagnement d’entreprises et de filières professionnelles telles que, plus particulièrement cette année, l’agroalimentaire, dans la prévention des troubles musculo-squelettiques (TMS). En 2013, la diffusion de l’outil logiciel d’aide en ligne Muska TMS a par exemple été fortement accrue. En outre, l’ANACT gère pour le compte du Ministère du travail le Fonds pour l’Amélioration des Conditions de Travail (FACT). En 2013, l’ANACT a à ce titre sélectionné 102 projets d’amélioration des conditions de travail, dont 64 % ont porté sur la prévention de l’usure, de la pénibilité et de la gestion des âges. Les niveaux élevés atteints par l’indicateur 2.1 en 2013 marquent un net recentrage opéré par l’Agence ainsi que son réseau (ARACT) sur son champ d’action privilégié qu’est l’amélioration des conditions de travail, pour laquelle la promotion et la protection de la santé au travail, d’une part, et l’étude des populations au travail, d’autre part, constituent de puissants leviers. Dans ce contexte, l’année 2013 a été marquée par une réaffirmation forte des priorités gouvernementales dans les missions de l’ANACT. Dans le prolongement de la Conférence sociale de 2012, et suite à la concertation au sein d’un groupe de travail tripartite constitué de représentants des organisations patronales et syndicales, des administrations concernées, de l’ANACT et du réseau des ARACT, les grandes orientations stratégiques de l’Agence ont été fixées dans le contrat d'objectifs et de performance (COP) pour 2014-2017, signé entre l'Etat et l'ANACT le 26 novembre 2013. Ce COP fixe pour l’ANACT l’objectif de se recentrer sur son cœur de métier, l'amélioration des conditions de travail, et en particulier sur la qualité de vie au travail, la prévention des risques professionnels et de la pénibilité. Il enjoint également l’ANACT d’inscrire le réseau des ARACT dans cette démarche. En fixant des objectifs nouveaux assortis d’indicateurs, le COP permettra d’optimiser le pilotage de l’opérateur. L’indicateur 2.2 mesure le nombre de substances chimiques évaluées par l’ANSES hors procédures Reach et biocides. Les missions principales de l’ANSES dans le champ de la politique publique mise en œuvre par le programme 111 est détaillée dans la partie « opérateurs » du programme 111. En matière de santé au travail, l’Agence a poursuivi en 2013 les principales actions suivantes :
 
 -Le comité d’experts scientifiques relatif aux valeurs limites d’exposition professionnelle a appuyé le ministère chargé du travail dans sa mission de protection de la santé des travailleurs en élaborant notamment un document repère pour prévenir les effets de la coexposition professionnelle au bruit et aux substances chimiques. - L’Agence a poursuivi ses travaux de recherche visant à développer les données et les exemples de substitution possibles de produits cancérogènes, mutagènes et toxiques pour la reproduction, utilisés dans la sphère professionnelle.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2013 Amélioration de la qualité de l’emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 149 -->
 
 -Suite à des signaux d’alerte quant aux effets des bitumes sur la santé des travailleurs, l’ANSES a procédé à l’évaluation et conclu à l’existence d’un risque sanitaire associé à une exposition des travailleurs aux liants bitumineux et à leurs émissions. Elle a également formulé des recommandations en matière de prévention. - L’ANSES a publié en avril 2013 les résultats de l’évaluation des risques sanitaires associés au bisphénol A ainsi qu’un état des lieux des alternatives potentielles au bisphénol. Cette évaluation a permis d’identifier des situations d’exposition professionnelle présentant des risques particuliers. En 2013, 45 substances ont fait l’objet d’une expertise et d’une publication : - 7 substances chimiques évaluées au titre des valeurs limites d’exposition professionnelle (VLEP) incluant les valeurs limites de court terme (VLCT), les valeurs biologiques d’exposition (VBE) et métrologie : TCE, EGEE et EGEEA, cobalt et ses composés (hors association avec le carbure de tungstène), BBP, DBP, cadmium ; 3 substances chimiques évaluées au titre des VLCT (sans VLEP) : acide acétique, anhydre acétique, KOH ; - 8 au titre de l’expertise produite pour le compte du SCOEL : 4-aminotoluène, 1,3-propane sultone, bisphénol A, cuivre et composés inorganiques, dichlorobenzène, trichlorure de phosphoryle, dioxyde d’azote, monoxyde d’azote); - 6 au titre des valeurs toxiques de référence (VTR) : n-hexane, naphtalène, benzène, perchloroéthylène, trichloroéthylène, DEHP; - 2 au titre des valeurs guides de l’air intérieur (VGAI) : acroléine (court terme et long terme), NO2 (court terme et long terme) ; - 11 au titre des perturbateurs endocriniens (PE) : rapport d’évaluation des risques sanitaires du bisphénol A, évaluation des substituts au bisphénol A (Bisphénol S, F, M, AF et BADGE) : données de toxicité et usages, évaluations de risques sanitaires sur toluène, hexane, o-phénylphénol, Cis-CTAC et MTBE ; - 8 substances pour valeurs biologiques : DEHP, acrylamide, styrène, cadmium, cobalt, chrome VI, BBP, DBP. L’indicateur 2.3 mesure la notoriété du site internet www.travailler-mieux.gouv.fr Le site internet www.travailler-mieux.gouv.fr est issu du constat fait par l’ensemble des partenaires sociaux et des organismes de prévention que, face à la dispersion et à la méconnaissance des informations et des outils de prévention des risques professionnels, il était essentiel de donner des outils simples et concrets aux salariés, à leurs représentants et aux employeurs, notamment ceux des très petites, petites et moyennes entreprises (TPE/PME) qui paraissent les plus démunis dans ce domaine. Outre la mise en commun des ressources disponibles présentées de manière simple et pédagogique à l’intention de ses utilisateurs, la plus-value de ce site réside dans le fil d’actualités qu’il propose, la mise à jour régulière de la réglementation à laquelle il procède et l’introduction de nouvelles rubriques thématiques au fil de l’évolution des politiques publiques (création d’une rubrique pénibilité en 2011, enrichissement des entrées « amiante » et « jeunes » en 2012-2013). L’année 2013 a été marquée par l’adoption de réformes réglementaires importantes, telles que celle relative à la protection de la santé et de la sécurité des jeunes travailleurs. Les deux décrets et la circulaire interministérielle ainsi que les formulaires types et des notices d’utilisation de ces formulaires ont notamment été mis à disposition des usagers afin de les accompagner dans la mise en œuvre du dispositif. La dynamique de fréquentation du site, en hausse continue, ainsi que le recensement des pages les plus fréquentées – qui sont en 2013 : le risque amiante, la pénibilité, les risques psycho-sociaux et le CHSCT - valident ce positionnement comme centre de ressources.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### OBJECTIF n° 3 : Garantir l’effectivité du droit du travail
 
@@ -5182,7 +5036,6 @@ Mode de calcul : L’indicateur consiste à mettre en rapport le nombre total d�
 A l’instar de l’indicateur 1.1, l’analyse de ces données est rendue difficile par la non exhaustivité de la saisie de l’activité par les agents, même si un léger redressement peut être constaté par rapport à 2012.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2013 Amélioration de la qualité de l’emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 151 -->
 
 ### OBJECTIF n° 4 : Dynamiser la négociation collective et améliorer les conditions du dialogue social
 
@@ -5231,7 +5084,6 @@ Ces sous-indicateurs sont calculés sur la période comprise entre la réception
 Précision sur la série : les réalisations 2011 et 2012 de l’indicateur 4.2 sont respectivement de 106 et de 131 jours. Le délai de 96 jours en 2011, tel qu’inscrit dans le PAP 2013, correspond à une erreur technique. Les réalisations 2011 et 2012 renseignées dans le PAP 2014 concernent l’ancien indicateur 4.2 qui ne portait que sur la procédure normale.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### INDICATEUR 4.3 : Pourcentage de branches dont le coefficient de bas de grille atteint au moins le niveau du SMIC
 
@@ -5252,7 +5104,6 @@ Source des données : DGT Mode de calcul : Cet indicateur porte sur un échantil
 S’agissant de l’indicateur 4.1, l’évolution du nombre de salariés couverts par des accords pour 2012 reflète une négociation collective dynamique qui s’explique notamment par la mise en œuvre de plusieurs dispositifs de négociation dite « administrée », où l’Etat encourage voire contraint à la négociation à travers la législation, notamment sur les questions d’égalité professionnelle entre les hommes et les femmes et de pénibilité au travail. A partir du second semestre, la nouvelle méthode de concertation issue de la Grande conférence sociale a encore accru le rôle dévolu aux partenaires sociaux, ce qui explique également la vitalité de la négociation à tous les niveaux. S’agissant du sous-indicateur 4.2 relatif au délai moyen d’extension des accords de branche, le délai a diminué : il s’établit au terme de l’année 2013 à 122 jours, alors qu’il était de 131 jours en 2012. Il est à noter que la cible de cet indicateur avait été estimée à 94 jours dans le PAP 2013 mais a été revue dans le cadre du PAP 2014 à 105 jours pour tenir compte de l’effet structurel lié à la part plus élevée d’accords de branche examinés dans le cadre de la procédure dite « normale ». Cet effet structurel s’est concrétisé en 2013 avec un nombre d’accords examinés dans le cadre de la procédure « normale » légèrement supérieur au nombre d’accords examinés dans le cadre de la procédure dite « accélérée ». Le délai d’extension se réduit néanmoins graduellement : le résultat est proche de la prévision actualisée 2013, établie à 120 jours, et s’inscrit dans la perspective de la cible 2015. S’agissant du sous-indicateur indicateur 4.2 relatif à la part des accords de branche étendus en moins de six mois par l’administration du travail, le résultat 2013 a augmenté pour s’établir à  78 % contre 77% en 2012. Ce résultat est proche de la prévision actualisée 2013 estimée à 79 %. Pour ces deux sous-indicateurs, les résultats 2013 s’expliquent en partie par des évolutions dans la mise en œuvre de la procédure d’extension des accords de branche au sein de la Direction générale du travail. Elles se concrétisent par des priorisations dans l’examen des accords de branche (notamment ceux portant sur les contrats de génération, les classifications…) et par la rationalisation de l’examen juridique des accords portant sur plusieurs thématiques de négociation. Ces évolutions qui concernent notamment la procédure « normale », permettent d’améliorer les délais d’examen des accords de branche, tout en garantissant la sécurité juridique des accords particulièrement complexes qui nécessitent  un délai plus long. Ces évolutions ont vocation à se poursuivre en 2014 avec l’amélioration des outils de suivi utilisés dans la mise en œuvre de la procédure d’extension (application informatique, tableaux de bord…), afin de renforcer le pilotage de l’examen des accords de branche.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2013 Amélioration de la qualité de l’emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 153 -->
 
 S’agissant de l’indicateur 4.3, la réalisation 2013 est légèrement en-deçà de la prévision pour des raisons essentiellement conjoncturelles qui tiennent notamment, cette année encore, aux effets de la revalorisation du SMIC de 2 % intervenue au 1er juillet 2012.
 
@@ -5299,14 +5150,12 @@ La donnée affichée résulte comme les années précédentes, non pas de l’ap
 Précision sur la série : la prévision 2013 actualisée dans le PAP 2014 est sans objet, cet indicateur ayant été remplacé dans le PAP 2014.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le résultat de l’indicateur 5.2 ne peut être renseigné faute de disponibilité des données ; les données en cours de traitement pourront être présentées à compter du 31 mai 2014. Pour autant, l’implication des services d’inspection du travail sur le sujet de la lutte contre le travail illégal se renforce qualitativement, en s’inscrivant dans le cadre des orientations définies par le plan d’action interministériel de lutte contre le travail illégal (PNLTI). Ce dernier prévoit en effet un renforcement des actions interministérielles en vue d’une plus grande efficacité et un ciblage vers les situations les plus complexes, en particulier de fraudes à la prestation de service internationale. Les indicateurs du PAP 2014 ont été modifiés pour prendre en compte ces nouvelles réalités.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 Amélioration de la qualité de l’emploi et des relations du travail 155 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5353,7 +5202,6 @@ Le résultat de l’indicateur 5.2 ne peut être renseigné faute de disponibili
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5396,7 +5244,6 @@ Le résultat de l’indicateur 5.2 ne peut être renseigné faute de disponibili
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 Amélioration de la qualité de l’emploi et des relations du travail 157 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -5415,7 +5262,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p158-t236 pages=158 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5440,7 +5286,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 Amélioration de la qualité de l’emploi et des relations du travail 159 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5461,7 +5306,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -5511,20 +5355,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 Amélioration de la qualité de l’emploi et des relations du travail 161 -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 Amélioration de la qualité de l’emploi et des relations du travail 161 -->
 
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5563,7 +5403,6 @@ En cours de gestion, le programme 111 a bénéficié d’un report de crédits d
 La mise en réserve initiale, d’un montant de 4 154 349 € en AE et de 4 169 353 € en CP, a été augmentée en AE et CP de 3 710 000 € au titre d’une mesure de mise en réserve complémentaire transversale intervenue en début d’année.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2013 Amélioration de la qualité de l’emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 163 -->
 
 <!-- tableau id=p163-t170 pages=163 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5599,14 +5438,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Au préalable, il convient de noter que la consommation renseignée pour les AE en 2013, à hauteur de 37 570 929 €, intègre 2 675 091 € d’AE correspondant aux clôtures d’engagement juridiques d’années antérieures qui ont eu pour effet de minorer la consommation d’AE : la consommation nette du programme 111 en 2013 est donc de 40 246 020 € d’AE. Les engagements restant à couvrir (8 274 979 €) par des paiements en 2014, et ultérieurement, incluent 3,5 M€ correspondant au solde du Fonds national de soutien relatif à la pénibilité ; en effet, ce solde n’était susceptible d’être versé que jusqu’au 31 décembre 2013, terme de ce dispositif expérimental. Les autres engagements restant à couvrir en 2014 et au-delà correspondent principalement à la formation des conseillers prud’hommes (1,8 M€), au projet de mesure de l’audience syndicale (0,9 M€) et aux conventions passées en matière de santé et sécurité au travail (0,9 M€).
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2013 Amélioration de la qualité de l’emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 165 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5649,7 +5486,6 @@ Les crédits du FACT, qui en nomenclature constituent un « transfert aux entrep
 Les autres dépenses d’intervention concernent les études qui visent à l’amélioration des connaissances dans le champ de la santé et de la sécurité au travail, notamment dans les domaines des risques psychosociaux ; ils permettent également de contribuer à l’appropriation, par les entreprises, d’une meilleure démarche de prévention en matière de risques professionnels considérés comme prioritaires, parmi lesquels ceux liés à l’amiante. La consommation de ces crédits renseignée pour les AE est minorée de 86 721 € d’AE, montant qui correspond aux clôtures d’engagements juridiques d’années antérieures auxquelles il a été procédé sur la ligne « Recherche et exploitation des études ». L’exécution est conforme aux prévisions : le taux de consommation des dépenses d’intervention de la ligne « Recherche et exploitation des études » sur laquelle émargent tant les services d’administration centrale que ceux des services déconcentrés est de 91 % des crédits inscrits dans la LFI.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p166-t147 pages=166 -->
 - **Titre** : ACTION n° 02 : Qualité et effectivité du droit
@@ -5686,7 +5522,6 @@ Les crédits de fonctionnement de cette action, qui intéresse la ligne « Elect
 Il convient au préalable de noter que le montant des AE engagées en 2013 sur cette action (8 730 750 €) est diminué du montant des AE libérées en 2013 à la suite de la clôture d’engagements juridiques antérieurs opérés sur la ligne « Formation des conseillers prud’hommes ». Ainsi, le montant réel des AE engagées en 2013 est de 9 386 786 €. Ces crédits d’intervention concernent les actions relatives à la formation des conseillers prud’hommes, ainsi que les dépenses liées aux conseillers du salarié et aux subventions aux associations. La consommation ne présente pas d’écart notable avec la prévision, à l’exception des dépenses relatives à la ligne « Conseiller du salarié et subvention aux groupements et associations », légèrement supérieures aux prévisions (+ 3 %).
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2013 Amélioration de la qualité de l’emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 167 -->
 
 <!-- tableau id=p167-t147 pages=167 -->
 - **Titre** : ACTION n° 03 : Dialogue social et démocratie sociale
@@ -5710,7 +5545,6 @@ Il convient au préalable de noter que le montant des AE engagées en 2013 sur c
 Les crédits de fonctionnement de cette action sont destinés à couvrir les dépenses relatives à la conduite du projet de mesure de l’audience des organisations syndicales, nouveau critère central pour établir la représentativité d’une organisation syndicale depuis la réforme introduite par les lois des 20 août 2008 et 15 octobre 2010. Cette audience est mesurée selon un cycle de quatre ans à l’issue duquel sont publiés les arrêtés de représentativité des organisations syndicales, au niveau national interprofessionnel et au niveau des branches professionnelles. L’année 2013, qui clôt le premier cycle de mesure de l’audience des organisations syndicales, a permis la publication des premiers arrêtés de représentativité des organisations syndicales. Au niveau national interprofessionnel, l’arrêté de représentativité a été publié le 1er juin 2013 au Journal officiel après avis du Haut Conseil du dialogue social du 25 avril 2013 ; il fixe la liste des organisations syndicales représentativités, ainsi que leur poids pour la négociation collective. Cette liste est la suivante : - la Confédération générale du travail (CGT) : 30,63 % ; - la Confédération française démocratique du travail (CFDT) : 29,71 % ; - la Confédération générale du travail – Force ouvrière (CGT-FO) : 18,28 % ; - la Confédération française de l’encadrement – Confédération générale des cadres (CFE-CGC) : 10,76 % ; - la Confédération française des travailleurs chrétiens (CFTC) : 10,62 %. Au niveau des branches professionnelles, la publication des arrêtés de représentativité s’est déroulée de façon échelonnée à partir du second semestre 2013. La consommation renseignée des autorisations d’engagement (AE) sur cette action est minorée de 1 919 315 € d’AE, lesquels correspondent aux clôtures d’engagements juridiques antérieurs effectués en 2013. L’écart existant entre la consommation et la prévision s’explique par la difficulté à évaluer à l’avance avec précision le coût d’un projet inédit et dont l’année 2013 représentait à la fois le règlement des dernières dépenses relatives au 1er cycle de mesure de l’audience des organisations syndicales (1er janvier 2009 – 31 décembre 2012) et le lancement du deuxième cycle (1er janvier 2013 – 31 décembre 2016).
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p168-t150 pages=168 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5743,7 +5577,6 @@ Ces dépenses d’intervention concernent la ligne « Formation économique, soc
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2013 Amélioration de la qualité de l’emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 169 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5758,7 +5591,6 @@ Ces dépenses d’intervention concernent la ligne « Formation économique, soc
 Le Fonds national de soutien relatif à la pénibilité relève a été créé par l’article 86 de la loi du 9 novembre 2010 portant réforme des retraites ; il s’agit d’un dispositif expérimental, créé jusqu’au 31 décembre 2013, ayant vocation à soutenir les actions déployées dans le champ de la prévention de la pénibilité par les branches et les entreprises couvertes par un accord collectif de branche ou d’entreprise. La convention du 27 mars 2012 conclue entre l’Etat et la caisse nationale d’assurance maladie des travailleurs salariés prévoyait la possibilité que, après un premier versement de 5 M€ de CP en 2012, l’Etat opère un versement du même montant en 2013. Compte tenu des dossiers reçus dans le cadre de l’appel à projets « pénibilité au travail », ouvert du 12 avril 2012 au 2 septembre 2013, un versement de 1,5 M€ de CP a été effectué en 2013. Aucun crédit n’ayant été inscrit sur cette action dans la loi de finances initiale pour 2013, les crédits correspondants ont été obtenus dans le cadre de l’arrêté du 28 mars 2013 portant report de crédits.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2013 -->
 
 ## OPÉRATEURS
 
@@ -5807,7 +5639,6 @@ Les transferts sont composés des crédits versés à l’ANACT au titre du FACT
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2013 fait référence aux plafonds votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificative 2013. (4) Selon les informations fournies dans le RAP du programme chef de file
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2013 Amélioration de la qualité de l’emploi et des relations du travail OPÉRATEURS Programme n° 111 171 -->
 
 <!-- tableau id=p171-t150 pages=171 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -5821,7 +5652,6 @@ Les transferts sont composés des crédits versés à l’ANACT au titre du FACT
 (*) Source : plafond voté en LFI 2012 ou le cas échéant en LFR pour la prévision et RAP 2012 pour la réalisation
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2013 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5830,7 +5660,6 @@ Les transferts sont composés des crédits versés à l’ANACT au titre du FACT
 L’ANACT est depuis le 1er janvier 2006 opérateur du programme 111 du budget de l’État. A ce titre, elle participe à la mise en œuvre de l’action 1 « Santé et sécurité au travail ». La tutelle de l’ANACT est assurée par la Direction générale du travail. Les missions de l’Agence sont définies à l’article L.4642-1 du code du travail. Ses priorités et ses objectifs sont formalisés par la signature de contrats de progrès pluriannuels en fonction de l’évolution des priorités gouvernementales et après négociations avec les partenaires sociaux. Les activités de l’ANACT et du réseau d’associations régionales pour l’amélioration des conditions de travail (ARACT), telles que définies dans le contrat de progrès 2009/2013 conclu le 23 juin 2009 avec l’État, s’articulent autour des champs d’action suivants : - la promotion de la santé au travail ; - les mutations du travail, les changements techniques et organisationnels ; - les liens entre travail, compétences et développement des personnes tout au long de la vie ; - la gestion des âges, l’approche par genre et la prise en compte de la pluralité des populations au travail ; - les pratiques de pilotage des conditions de travail en entreprise ; - les conditions de travail, la performance durable des entreprises et le développement économique. En 2013, l’activité du réseau s’est inscrite dans un contexte de transition fort. Le précédent contrat de progrès s’est achevé cette année et a donné lieu à une activité de bilan et de capitalisation importante, doublée d’une dynamique de renouvellement des méthodes et outils. Dans le prolongement des travaux du groupe tripartite sur l’ANACT et son réseau (constitué de représentants des organisations patronales et syndicales, des administrations concernées, de l’ANACT et du réseau des ARACT), la réflexion sur les orientations stratégiques de l’Agence basée sur la « feuille de route sociale » adoptée à l’issue de la Grande conférence sociale pour l’emploi a débouché sur la signature le 26 novembre 2013 du premier contrat d’objectifs et de performance COP1 entre l’Etat et l’ANACT, qui couvre la période 2014-2017. Les orientations de la programmation 2013 ont été déclinées sur 3 axes complémentaires, qui visent à accompagner la mise en œuvre de la réglementation et des politiques publiques en matière de santé sécurité au travail au sein des entreprises : - produire des connaissances et expérimenter des outils utiles en matière d’amélioration des conditions de travail ; - déployer, diffuser, transférer et accompagner auprès des cibles que sont les partenaires sociaux, les entreprises notamment les TPE/PME, les acteurs relais (Opca, consultants, SST…) et les acteurs institutionnels ; - apporter un appui méthodologique aux relations sociales. Dans ce cadre, l’ANACT et le réseau des ARACT ont développé ou poursuivi 14 projets dont 8 d’entre eux coïncident directement avec les politiques publiques, portées notamment par le deuxième Plan santé au travail ou la dynamique impulsée par les négociations collectives en lien avec les conditions de travail : - la qualité de vie au travail (QVT) : en construisant une action de soutien envers les partenaires sociaux et les entreprises, l’action de l’ANACT en la matière consiste à rendre disponible des matériaux produits par l’agence permettant de favoriser le débat et l’appropriation des enjeux de la QVT. Le déploiement de l’accord national interprofessionnel QVT, signé le 19 juin 2013, s’appuiera sur ces actions et ces expérimentations menées au sein des entreprises par l’ANACT; - Construire des démarches régionales d’égalité et d’amélioration des conditions de travail : le dispositif TEMPO (travail, emploi, population) a permis d’accompagner 300 PME dans la mise en place d’accords ou de plans d’actions pour réduire la pénibilité au travail ou développer l’égalité professionnelle ;
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2013 Amélioration de la qualité de l’emploi et des relations du travail OPÉRATEURS Programme n° 111 173 -->
 
 -Soutenir l’action pour la prévention de la pénibilité : le réseau des ARACT a choisi d’accompagner les entreprises dans leurs projets en mettant à leur disposition des supports et ressources ; - Evaluer les démarches et interventions en matière de risques psycho-sociaux (RPS) ; - Accompagner les entreprises et les branches dans la préparation de leur négociation d’accords collectifs/contrats de génération : les clusters sociaux organisés par les ARACT ont vocation à optimiser les processus de négociation ou de mise en œuvre de plans d’action tels qu’ils résultent des obligations décidées par le législateur ; - Animer les réseaux de consultants intervenant auprès des entreprises dans le domaine de la prévention des RPS. Enfin, l’ANACT gère pour le compte du ministère du travail le Fonds pour l’amélioration des conditions de travail (FACT). En 2013, 103 projets ont été sélectionnés, représentant un montant total de 1,73 M€ ; en moyenne, les projets ont été subventionnés à hauteur de 17 000 €, avec une fourchette variant de 3 000 € à 330 000 €.
 
@@ -5881,7 +5710,6 @@ L’ANACT est depuis le 1er janvier 2006 opérateur du programme 111 du budget d
 (1) voté
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2013 -->
 
 S’agissant du compte de résultat, les « ressources de l’Etat » comprennent principalement la subvention pour charges de service public et les mandats émis au titre de la dotation de l’Etat pour le FACT qui avait été positionnée dans la catégorie « Autres subventions » dans le budget prévisionnel. Les « autres subventions » correspondent à un financement du Fonds social européen.
 
@@ -5919,7 +5747,6 @@ Avertissement
 Le programme 206 est le programme « chef de file » : il récapitule l’ensemble des emplois et des crédits alloués à l’Agence. Les données de réalisation 2013 relatives à cet opérateur sont donc intégrées au rapport annuel de performance de ce programme. L’ANSES, instance scientifique indépendante, a pour rôle central d’évaluer les risques sanitaires afin d’éclairer l’action publique et ainsi contribuer à assurer la sécurité des populations, des travailleurs et des consommateurs. Elle intervient à ce titre dans le domaine du travail. L’Anses a également pour mission de contribuer à l’anticipation des risques en accompagnant la recherche et en se dotant de structures adaptées à l’analyse des risques émergents. Les orientations stratégiques pour 2013 s’appuient sur celles du COP 2012/2015 et sur le Plan Santé-Travail 2010-2014. En matière de santé au travail, l’Agence a poursuivi en 2013 les principales actions suivantes. Le risque chimique demeure la grande priorité pour l’orientation des travaux et concerne : - les pesticides : des méthodes d’évaluation sont en développement et s’orientent vers le regroupement de substances ayant des effets sur les mêmes organes et/ou partageant des mécanismes d’action. Les travaux de l’ANSES sur l’évaluation de l’exposition des travailleurs agricoles aux pesticides ont apporté des avancées importantes en 2013 et permettent d’envisager la publication d’un rapport à la fin de l’année 2014 ;
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2013 Amélioration de la qualité de l’emploi et des relations du travail OPÉRATEURS Programme n° 111 175 -->
 
 -les substances cancérogènes, mutagènes et reprotoxiques et/ou les perturbateurs endocriniens : depuis 2009, l’ANSES mène à la demande des pouvoirs publics une expertise d’ampleur sur une trentaine de substances identifiées comme reprotoxiques de catégorie 3 ou/et perturbateurs endocriniens pour la reproduction et la fertilité. Dans ce cadre, après trois années de travail, l’ANSES a publié en avril 2013 les résultats de l’évaluation des risques sanitaires associés au bisphénol A. L’ANSES a créé un groupe de travail dédié ; - les nanomatériaux : lancé en mars 2010 et coordonné par l’ANSES, le programme NANOGENOTOX a rassemblé 30 partenaires (organismes scientifiques et ministères) issus de 11 Etats membres de l'Union européenne. Son objectif était de fournir à la Commission européenne et aux Etats membres une méthode rigoureuse et fiable de détection du potentiel génotoxique des nanomatériaux manufacturés susceptibles d'engendrer des cancers ou une reprotoxicité chez l'Homme. La conférence finale de NANOGENOTOX s'est tenue le 22 février 2013 au Ministère des Affaires sociales et de la Santé à Paris. Plusieurs travaux spécifiques d’évaluation des risques ou de caractérisation d’expositions professionnelles se sont achevés en 2013. C’est le cas de l’évaluation des risques liés à l’exposition aux bitume et produits bitumineux ainsi que les travaux sur l’état des connaissances sur les applications biotechnologiques en milieu industriel et dans les activités de maintenance, de réparation, de recyclage ou d’élimination des déchets et la réglementation applicable pour protéger la santé des travailleurs. Ces travaux peuvent donner lieu à des suites potentielles. On peut également citer, parmi les travaux qui feront l’objet d’avancées importantes ou de la publication d’un rapport, l’évaluation des risques sanitaires des travailleurs liés à la pollution de l’air des enceintes ferroviaires, l’évaluation des risques des égoutiers, l’identification des situations d’exposition professionnelles en milieu hyperbare, l’évaluation des risques sanitaires pour les professionnels exposés à des horaires atypiques, notamment le travail de nuit et posté. L’agence a par ailleurs engagé, des phases de consultation et d’échanges avec les parties prenantes autour des travaux menés pour la fixation de valeurs limites d’exposition professionnelle (VLEP).
 
@@ -5945,7 +5772,6 @@ Le programme 206 est le programme « chef de file » : il récapitule l’ensemb
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p176-t137 pages=176 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5960,7 +5786,6 @@ Le programme 206 est le programme « chef de file » : il récapitule l’ensemb
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. (3) Selon les informations fournies dans le RAP du programme chef de file pour cet opérateur (206 / Sécurité et qualité sanitaires de l’alimentation).
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2013 Amélioration de la qualité de l’emploi et des relations du travail ANALYSE DES COÛTS Programme n° 111 177 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6007,7 +5832,6 @@ GOUVERNEMENT
 P333 Moyens mutualisés des administrations déconcentrées
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 ANALYSE DES COÛTS PLR 2013 -->
 
 <!-- tableau id=p178-t183 pages=178 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -6060,7 +5884,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2013 Amélioration de la qualité de l’emploi et des relations du travail ANALYSE DES COÛTS Programme n° 111 179 -->
 
 <!-- tableau id=p179-t153 pages=179 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -6095,7 +5918,6 @@ Afin de présenter les dépenses et les coûts complets d’un programme de poli
 -du déversement des crédits de fonctionnement correspondant aux loyers et charges immobilières des services déconcentrés au titre de l’Etat occupant, en provenance du programme 333 « Moyens mutualisés des administrations déconcentrées » (Mission Direction de l’action du gouvernement). La méthodologie utilisée pour les déversements du RAP 2013 est identique à celle retenue en PAP 2013 : la ventilation des crédits de soutien à destination du programme 111 s’effectue au prorata du poids des effectifs mobilisés sur les actions.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 ANALYSE DES COÛTS PLR 2013 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -6139,7 +5961,6 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2013 Amélioration de la qualité de l’emploi et des relations du travail ANALYSE DES COÛTS Programme n° 111 181 -->
 
 ### CHARGES ET PRODUITS CALCULÉS OU RATTACHÉS
 
@@ -6164,7 +5985,6 @@ Sont présentés ci-après, les éléments du programme qui illustrent la dimens
 Les reprises de provisions s’élèvent à 29 247 K€ et s’expliquent principalement par une reprise avec utilisation de 22 787 K€ comptabilisée à l’initiative de la Direction Générale du Travail et concernant des actions de formation économique, sociale et syndicale destinés aux salariés appelés à exercer des fonctions syndicales.
 
 <!-- p. 183 -->
-<!-- entete-page: PROGRAMME 155 -->
 
 # Conception, gestion et évaluation des politiques de l’emploi et du travail
 
@@ -6186,7 +6006,6 @@ Les reprises de provisions s’élèvent à 29 247 K€ et s’expliquent princi
 <!-- /sommaire -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6209,12 +6028,10 @@ Le programme 155, support des politiques publiques de la mission « Travail et e
 -accroître le degré de satisfaction des utilisateurs des statistiques, études et évaluations. La performance du programme s’évalue relativement à ces missions essentielles : la qualité de l’allocation des ressources ; la mise à disposition d’outils stratégiques pour les responsables territoriaux, et notamment de systèmes d’information « métier », afin d’accompagner la rationalisation et l’optimisation de l’action des services. En parallèle, le renforcement du pilotage régional repose sur la professionnalisation des acteurs des fonctions support, le développement d’outils d’aide à la décision (contrôle de gestion et contrôle interne) et l’appui des opérateurs du programme. Le bilan stratégique du programme en 2013 traduit ainsi un double objectif - poursuivre le processus de rationalisation des dépenses de fonctionnement et des effectifs – qui s’inscrit pleinement dans les orientations gouvernementales en matière de redressement des finances publiques, tout en veillant au maintien de la qualité des prestations fournies.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail RAPPORT ANNUEL DE PERFORMANCES Programme n° 155 185 -->
 
 Dans le cadre de la démarche de modernisation de l’action publique, l’année 2013 a vu, le 16 octobre, la réalisation de la réorganisation des administrations centrales support des ministères en charge du travail, de l’emploi, de la formation professionnelle, du dialogue social, de la santé, des affaires sociales, du sport, de la jeunesse, de l’éducation populaire et de la vie associative. Des trois directions supports, la DAGEMO, la DRH et la DAFIIS sont nées les trois directions métiers suivantes : la direction des finances, des achats et des services (DFAS), la direction des ressources humaines (DRH) et la direction des systèmes d’information (DSI). Cette mutualisation des services a pour objectif, tout en continuant d’affirmer l’identité des trois ministères, de mutualiser les moyens pour assurer une qualité de service optimale en réduisant les coûts de gestion. Les efforts réalisés en matière de réduction de l’emploi public ont permis de respecter les engagements gouvernementaux. Le ministère a en effet pleinement respecté le schéma d’emplois qui lui avait été fixé et les autorisations d’emplois votées par le Parlement. Il a également respecté les crédits de titre 2 autorisés avec un taux de consommation à 99,8 % des crédits disponibles. Par ailleurs, au plan des ressources humaines, dans le cadre du déploiement du projet "pour un ministère fort", qui vise à mettre le ministère en capacité de répondre aux attentes du monde du travail et de la société, l'évolution du système d'inspection du travail a été engagée. Dans ce cadre, un plan de requalification des contrôleurs du travail en inspecteur du travail a commencé à être mis en œuvre en 2013. Enfin, la Direction de l’animation de la recherche, des études et des statistiques (DARES) assure la production de statistiques pour le ministère du travail et de l’emploi. Elle consacre une part importante de ses moyens aux travaux d’évaluation des politiques publiques. La notoriété des travaux d’études, statistiques et de recherche a enregistré une forte progression en 2013, démontrant la particulière nécessité de ces études dans un contexte économique en forte mutation.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 <!-- tableau id=p186-t190 pages=186 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -6246,7 +6063,6 @@ Dans le cadre de la démarche de modernisation de l’action publique, l’anné
 ### INDICATEUR 4.2 Notoriété des travaux d’études, statistiques, recherche et évaluation
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 187 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6286,7 +6102,6 @@ indicateur transversal
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Commentaires techniques
 
@@ -6349,7 +6164,6 @@ Mode de calcul : La SHON n’étant pas une donnée communiquée pour les biens 
 Sur le plan budgétaire, les dépenses immobilière des DIRECCTE, relatives à l’entretien courant, sont regroupées, depuis le PLF 2011, sur le programme 333 « moyens mutualisés des administrations déconcentrées » de la mission « direction de l’action du Gouvernement ». Les coûts d’entretien courant définis jusqu’en prévision 2013 (actualisée au PAP 2014) intègrent les coûts d’exploitation et les coûts des fluides et des énergies.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 189 -->
 
 Suite à la réorganisation des services supports centraux, il a été décidé d’harmoniser les modes de calculs du programme 155 avec ceux du P 124 qui applique la norme interministérielle de l’indicateur de 2.3. En conséquence, les coûts d’exploitation et les coûts des fluides et des énergies sont exclus du mode de calcul de la réalisation 2013.
 
@@ -6394,7 +6208,6 @@ Le périmètre des effectifs de référence est le suivant :
 -Régions métropolitaines et départements d’outre-mer (Saint-Pierre-et-Miquelon et Mayotte ne rentrent pas dans le calcul de l’indicateur en raison de leur spécificité).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### INDICATEUR 3.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
@@ -6437,7 +6250,6 @@ Mode de calcul : Chaque début d’année, un calendrier prévisionnel des princ
 L’indicateur 4.1 mesure, pour les publications faisant l’objet d’une programmation, le respect du calendrier mis en ligne en début d’année. Sa valeur correspond à la part des publications diffusées au plus tard le mois suivant la date programmée par rapport au total des publications programmées. La publication est considérée comme ayant respecté la programmation initiale si elle a été publiée, à un mois près le mois annoncé dans le calendrier.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 191 -->
 
 ### INDICATEUR 4.2 : Notoriété des travaux d’études, statistiques, recherche et évaluation
 
@@ -6460,7 +6272,6 @@ Mode de calcul : L’indicateur mesure la notoriété des travaux d'études, sta
 Les résultats affichés par l’indicateur 4.1 « Part des publications programmées diffusées au plus tard le mois suivant la date indiquée » montrent un allongement des délais par rapport aux réalisations de 2012, et sont en deçà de l’objectif retenu pour 2013. Les publications les plus importantes n’ont toutefois pas été impactées par cet allongement des délais. Les résultats devraient connaître une amélioration significative en 2014. L’indicateur 4.2 montre une augmentation significative des retombées média en 2012, qui s’est poursuivie en 2013. Cette forte progression est liée à l’augmentation du nombre moyen de retombées issues du Web (reprises sur les sites internet). La conjoncture économique et sociale depuis deux ans, ainsi que l’accent mis sur les politiques de l’emploi dans le cadre de la nouvelle législature qui ont renforcé l’intérêt porté par les médias aux travaux diffusés sur ces sujets, contribuent vraisemblablement à expliquer en partie ces résultats.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6491,7 +6302,6 @@ Les résultats affichés par l’indicateur 4.1 « Part des publications program
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 193 -->
 
 <!-- tableau id=p193-t254 pages=193 lignes="Prévision LFI 2013|Consommation 2013" -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -6518,7 +6328,6 @@ Les résultats affichés par l’indicateur 4.1 « Part des publications program
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6544,7 +6353,6 @@ Les résultats affichés par l’indicateur 4.1 « Part des publications program
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 195 -->
 
 <!-- tableau id=p195-t254 pages=195 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
@@ -6568,7 +6376,6 @@ Les résultats affichés par l’indicateur 4.1 « Part des publications program
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -6589,7 +6396,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 197 -->
 
 <!-- tableau id=p197-t236 pages=197 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6629,7 +6435,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6671,7 +6476,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 199 -->
 
 <!-- tableau id=p199-t137 pages=199 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -6726,7 +6530,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p200-t137 pages=200 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -6745,7 +6548,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 201 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6792,7 +6594,6 @@ Les écarts entre le PLF 2013 et la LFI 2013 correspondent à une majoration de 
 Plusieurs mesures de transferts ont impacté le programme 155.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 S’agissant des transferts sortants :
 
@@ -6817,7 +6618,6 @@ Deux décrets d’annulation sont intervenus en 2013 :
 La loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013, porte annulation de crédits de titre 2 du programme 155 d’un montant de 5 533 777 € en AE et en CP. Ils correspondent aux crédits de titre 2 relatifs au CAS « Pensions » de la réserve de précaution et aux crédits de titre 2 relatifs au CAS « Pensions » non consommés.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 203 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -6854,7 +6654,6 @@ Une fongibilité asymétrique de 2 000 000 € en AE et en CP a été effectuée
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p204-t113 pages=204 -->
 | Catégorie d’emplois | Mesures de transfert 7 | Mesures de périmètre 8 | Corrections techniques 9 | Total 6 = 7 + 8 + 9 |
@@ -6907,7 +6706,6 @@ Par ailleurs, des corrections techniques, à hauteur de -27 ETPT, ont été intr
 Le plafond de la mission « Travail et emploi » pour 2013, porté par le programme 155, était fixé à 10 072 ETPT en loi de finances initiale (LFI) et a été porté à 10 086 ETPT en gestion à la suite du transfert entrant de 14 emplois mis à disposition des Préfets pour la mise en œuvre du plan « Espoir Banlieue », (décret n°2013-989 du 5 novembre 2013). En effet, de par leur mode de gestion, ces emplois ont vocation à être compensés aux administrations au sein desquelles ils sont affectés. Au terme de l’exercice 2013, la consommation annuelle moyenne s’élève à 9 986 ETPT, soit un taux de consommation des autorisations d’emplois de 99,01 %.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 205 -->
 
 La vacance sous plafond au 31 décembre 2013 s’élève à 100 ETPT. Elle s’explique principalement par les éléments suivants : - le niveau de la suppression technique appliquée au plafond d’emplois de la mission « Travail et emploi » entre 2010 et 2011 afin de prendre en compte les différences de modalités de décompte des ETPT PSOP entre Chorus et INDIA ODE. Celui-ci avait été fixé à 59 ETPT sur la base de la typologie réelle des emplois rémunérés au 31 décembre 2010 alors que la valeur de la correction réelle constatée depuis est d’environ 93 ETPT, soit un écart de 34 ETPT. - les départs importants constatés sur les premiers mois de l’année dans le contexte de réorganisation de l’administration centrale (directions support et délégation générale à l’emploi et à la formation professionnelle - DGEFP) et pour lesquels, le remplacement n’est intervenu que très tardivement ou pas dans l’année 2013, soit une vacance frictionnelle estimée à environ 50 ETPT.
 
@@ -6934,7 +6732,6 @@ Les entrées prévues en 2013 (hors promotions vers la catégorie d’emplois su
 Au terme de l’exercice 2013, les entrées s’élèvent à 425 (319 recrutements par concours et autres entrées et 106 réintégrations de droit).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -6979,7 +6776,6 @@ Compte tenu de leur polyvalence, 10 % des effectifs n’ont pu être directement
 En 2013, la consommation des autorisations d’emplois de la mission « Travail et emploi » s’élève à 9 986 ETPT, correspondant à la moyenne annuelle de prise en charge des agents titulaires, des agents contractuels et des agents contractuels occasionnels ou saisonniers de l’administration centrale (y compris DGEFP), des cabinets ministériels et des services déconcentrés.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 207 -->
 
 Ces agents contribuent à la conception et à la mise en œuvre des politiques du travail, de l’emploi, de la formation professionnelle et du dialogue social qui visent à : - soutenir structurellement la création de l’emploi, - lutter contre le chômage et l’exclusion durable du marché du travail, - prévoir et prévenir l’impact des restructurations et permettre aux personnes, aux entreprises et aux territoires de gérer au mieux leur nécessaire reconversion, - améliorer les conditions de l’emploi et du travail des salariés.
 
@@ -7012,7 +6808,6 @@ Les agents de l’inspection du travail sont répartis en sections d’inspectio
 Les 1,3 M€ inscrits sur le poste « Rebasage de dépenses au profil atypique - hors GIPA » correspondent aux dépenses non reconductibles que sont les crédits versés pour l’indemnisation des jours épargnés sur les comptes épargne temps (0,9 M€) et la mise en œuvre des mesures de restructuration (0,4 M€). Les 0,6 M€ inscrits sur le poste « Autres variations des dépenses de personnels » regroupent notamment : - la variation par rapport à 2012 des dépenses relatives aux prestations sociales (catégorie 23), à la rémunération des agents contractuels occasionnels ou saisonniers, à la nouvelle bonification indiciaire (NBI) et à l’indemnisation des jurys ; - l’impact des jours de grèves recensés en 2013 et celui de la suspension du versement aux agents publics de leur rémunération durant le premier jour de leurs congés maladie. L’écart constaté entre le PLF 2013 (447,5 M€) et l’exécution (443,4 M€) relève de la réserve de précaution (2,2 M€) constituée en début de gestion. Des économies réalisées en gestion ont également contribué à cette sous-exécution.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p208-t135 pages=208 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -7050,7 +6845,6 @@ L’indemnité dite de garantie individuelle du pouvoir d’achat (GIPA), instit
 Les mesures catégorielles exécutées en 2013, dont le montant total s’établit à 2,9 M€, sont les suivantes : a) Mesures statutaires : - l’adhésion au nouvel espace statutaire (NES) du corps des contrôleurs du travail à partir du 1er octobre 2013, pour un montant de 0,92 M€ ; - la première vague du plan de requalification des contrôleurs du travail en inspecteurs du travail ayant conduit à la promotion de 130 agents au 9 décembre 2013, pour un montant de 0,02 M€. b) Mesures indemnitaires : - la revalorisation des rémunérations accessoires des agents du ministère visant au maintien de leur pouvoir d’achat, à hauteur de 1,52 M€ ; - une mesure indemnitaire complémentaire en faveur des contrôleurs du travail afin de compenser partiellement le décalage au 1er octobre 2013 de l’adhésion au NES de leur corps initialement prévue au 1er juillet 2013, pour un montant de 0,40 M€.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 209 -->
 
 <!-- tableau id=p209-t137 pages=209 -->
 - **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
@@ -7100,12 +6894,10 @@ Les prestations sociales versées aux agents en 2013 sur les crédits de titre 2
 Les dépenses d’action sociale hors titre 2 s’élèvent à 6,18 M€ et financent sur le titre 3 toutes les prestations collectives d’action sociale visant à améliorer les conditions de vie des agents de l’Etat et de leurs familles, notamment dans les domaines de la restauration, du logement, de l’enfance et des loisirs.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Elles recouvrent notamment 3,18 M€ au titre de la participation du ministère à la restauration collective des agents, 1,07 M€ au titre des prestations collectives pour les agents (bons cadeaux, organisation du spectacle de Noël, Chèque emploi service universel (CESU), etc.), 1,65 M€ de subventions aux associations culturelles et sportives des personnels du ministère, dont 0,57 M€ correspondant aux dépenses liées à la protection sociale complémentaire des agents dans le cadre de convention de référencement qui lie le ministère à la mutuelle générale des affaires sociales (MGAS) pour une durée de sept ans (2011-2017).
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 211 -->
 
 <!-- tableau id=p211-t170 pages=211 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -7141,14 +6933,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les engagements non couverts par des paiements au 31/12/2013 d’un montant de 125 M€ se répartissent ainsi : - 106,75 M€ pour l’action 5 « Soutien », dont : - 72,5 M€ pour les dépenses immobilières, comprenant le bail de la Tour Mirabeau (bail renouvelé en 2011 pour neuf ans : qui héberge les services centraux du ministère (DGT, DARES, DAGEMO) ; - 17,3 M€ pour les dépenses informatiques comprenant les dépenses d’infrastructures SI et des projets pluriannuels SI tels que le SI de gestion des ressources humaines et le SI des services d’inspection (SITERE) ; - 17 M€ les dépenses de fonctionnement courant et autres dépenses de fonctionnement courant ; - 5,25 M€ pour l’action 6 « Etudes, statistiques, évaluations et recherches » qui s’expliquent par le caractère pluriannuel des opérations statistiques, études et recherches telles que les enquêtes ACEMO et REPONSE ; - 13 M€ pour l’action 7 « Fonds social européen – Assistance technique ».
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 213 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7188,7 +6978,6 @@ Constitués d’une partie des effectifs de la DGEFP et d’une partie des effec
 Les effectifs de l’action 04 sont les plus nombreux. Ils participent à l’action de l’Etat en matière de santé et de sécurité au travail, d’amélioration de la qualité et de l’effectivité du droit, du développement du dialogue social et de démocratie sociale, ainsi que de lutte contre le travail illégal. Ils regroupent les effectifs de la direction générale du travail (DGT) et des agents des services déconcentrés, notamment les effectifs de l’inspection du travail affectés dans les sections d’inspection. Leur nombre s’élève à 46,4 % des emplois consommés en 2013, soit 4 635 ETPT annuels. ACTION n° 05 : Soutien
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p214-t182 pages=214 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -7230,7 +7019,6 @@ Précision méthodologique : 204 918 € ont été imputés sur les dépenses de
 Ces dépenses correspondent à l’achat de matériel et fournitures de bureau, à l’achat de mobilier, aux frais de correspondance et frais de déplacements, de représentation et de réception, de télécommunications (des services déconcentrés), d’abonnements et documentation, de communication interne, de formation ainsi que des services et autres dépenses (notamment assistance informatique aux utilisateurs, travaux d’impressions hors communication, redevance audiovisuelle, blanchissage, collecte et traitement des déchets) des services centraux et déconcentrés.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 215 -->
 
 La maîtrise des dépenses porte sur le fonctionnement quotidien des services : frais de correspondance, de télécommunication, matériels et fournitures de bureau. Des économies sont dégagées grâce à une politique d’achat cohérente avec les objectifs fixés par le Service des achats de l’État (SAE) et renforcée par un recours systématisé à la mutualisation : à chaque renouvellement, la possibilité d’adhérer à des accords-cadres interministériels est examinée en vue de réaliser des économies d’échelle.
 
@@ -7263,7 +7051,6 @@ Ces dépenses comprennent les prestations de services informatiques, notamment d
 Concernant les dépenses d’administration centrale, les services d’infrastructure représentent 60 % de la dépense en AE et en CP, les services applicatifs représentent quant à eux un quart des dépenses.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p216-t139 pages=216 -->
 - **Titre** : LES AUTRES DÉPENSES
@@ -7290,7 +7077,6 @@ En 2013, la subvention pour charges de service public versée à l’Institut na
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 217 -->
 
 Les dépenses d’investissement relatives à l’informatique en administration centrale s’élèvent en 2013 à 2,86 M€ en AE et en CP. Il s’agit de dépenses gérées en immobilisations corporelles (matériels informatiques) et incorporelles (logiciels acquis et logiciels produits en interne). Il convient de distinguer les dépenses d’investissement portées au compte de l’activité « projets » d’un montant de 1,6 M€ qui concernent pour l’essentiel le SI de gestion des ressources humaines et le SI des services d’inspection (SITERE), des dépenses d’investissement portées sur les activités bureautiques et infrastructures à hauteur de 1,2 M€. Les dépenses d’investissement des DIRECCTE concernent principalement les achats de véhicule à hauteur de 1,7 M€ en AE et 1,6 M€ en CP. Diverses dépenses d’investissement ont été réalisées à hauteur 0,2 M€.
 
@@ -7312,7 +7098,6 @@ Les dépenses d’intervention comprennent : - la subvention versée au groupeme
 L’application de la loi du 4 mai 2004, dans sa partie relative au dialogue social, a conduit le ministère à mettre en place un système de suivi des accords d’entreprise et d’établissement dérogatoires aux accords de branche dont ils relèvent. Depuis 2005, les unités territoriales disposent d’une application « Gestion des Accords » qui permet l’enregistrement du dépôt de tous les accords, notamment ceux relatifs à l’épargne salariale, et permet de saisir les données relatives au caractère dérogatoire de l’accord. La refonte du système d’information des accords d’entreprise a pour objectif de mettre à disposition des services : - un outil de gestion du dépôt des accords destiné aux agents en UT en charge du dépôt des accords, - un outil de consultation des accords destiné aux agents des DIRECCTE rendant possible la consultation par les inspecteurs du travail et les gestionnaires de l'ensemble des accords d'une entreprise donnée sans barrière géographique, - une télé-procédure permettant aux entreprises de préparer le dépôt d’un accord, - un portail décisionnel permettant le pilotage et l’analyse des textes déposés. L’outil de gestion et de consultation a été réalisé en 2013, les sites pilotes sont opérationnels depuis février 2014. Un déploiement national de ces deux outils est planifié pour juin 2014. La télé procédure a été réalisée en 2013 et doit être déployée en septembre 2014. Le portail décisionnel doit être déployé en juin 2014.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p218-t126 pages=218 -->
 | Consommations hors titre 2 (en milliers d’euros) | 2011 et avant (réalisé) | 2012 | 2013 | 2014 | 2015 | 2016 et après | Total achevé prévisionnel |
@@ -7346,7 +7131,6 @@ Les effectifs de l’action 06 participent, en administration centrale (directio
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 219 -->
 
 Après retraitement de la consommation suite à la prise en compte des retraits d’autorisation d’engagement sur des engagements juridiques antérieurs dans le calcul du montant des AE, les dépenses de fonctionnement de l’action 6 élèvent à 10 901 564 € en AE et 10 567 136 € en CP, dont :
 
@@ -7391,7 +7175,6 @@ CEE : le montant de la subvention versée en 2013 est de 3,98 M€, dont 76 % co
 CEREQ : le montant de la subvention versée en 2013 est de 1,08 M€, dont 70 % correspond à des charges de personnel.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p220-t150 pages=220 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -7427,7 +7210,6 @@ L’action 07 est une action qui permet d’accueillir et d’assurer la traçab
 Les 6 M€ de prévision correspondent exclusivement aux prévisions de rattachements de fonds de concours alors que les réalisations sont constituées des rattachements de l’année en cours ainsi que des reports de l’année précédente Les crédits de fonctionnement de l’action 07 sont consommés par la Sous-direction du Fonds Social Européen de la Délégation générale à l’emploi et à la formation professionnelle (DGEFP) et par les services FSE des DIRECCTE et des DIECCTE. En 2013, la sous-direction du FSE et les services FSE régionaux ont consommé respectivement : - 5 408 086 € en AE et 3 191 517 € en CP pour la SDFSE, - 10 486 889 € en AE et 8 604 125 € en CP pour les services FSE déconcentrés.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 221 -->
 
 Par ailleurs, des dépenses diverses ont été réalisées à hauteur de 92 457 € en CP. Les crédits FSE inscrits sur cette action concourent au financement d’opérations telles que : - l’appui à la gestion et au contrôle des programmes communautaires (prestations de contrôle de service fait, de contrôle d’opérations, de contrôles « qualité gestion », prise en charge des déplacements liés à la gestion des programmes, prestations de formation et d’appui aux porteurs de projets, ….) ; - la communication et l’évaluation des programmes (études générales d’évaluation et d’impact, colloques, séminaires, publications…) ; - l’assistance à maîtrise d’ouvrage informatique.
 
@@ -7442,7 +7224,6 @@ Par ailleurs, des dépenses diverses ont été réalisées à hauteur de 92 457 
 Aucune dépense d’intervention n’est financée sur l’action 07. Il s’agit  d’une erreur d’imputation ; les dépenses imputées sur cette action relèvent uniquement du titre 3.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OPÉRATEURS PLR 2013 -->
 
 ## OPÉRATEURS
 
@@ -7483,7 +7264,6 @@ Les subventions pour charges de service public sont versées :
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2013 fait référence aux plafonds votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificative 2013.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail OPÉRATEURS Programme n° 155 223 -->
 
 <!-- tableau id=p223-t150 pages=223 -->
 - **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
@@ -7512,7 +7292,6 @@ Les subventions pour charges de service public sont versées :
 (*) Source : plafond voté en LFI 2012 ou le cas échéant en LFR pour la prévision et RAP 2012 pour la réalisation
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OPÉRATEURS PLR 2013 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -7533,7 +7312,6 @@ Le contrat d’objectifs et de performance (COP) du CEE pour 2011-2013, adopté 
 En termes d’organisation, le gouvernement a décidé en 2013, suite au rapport de Mme Mireille Elbaum, professeure au CNAM, l’intégration du CEE au sein de l’université de paris Est Marne la Vallée.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail OPÉRATEURS Programme n° 155 225 -->
 
 <!-- tableau id=p225-t159 pages=225 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -7595,7 +7373,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p226-t150 pages=226 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7644,7 +7421,6 @@ La présentation détaillée du CEREQ est portée par le programme « Soutien de
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. (3) Selon les informations fournies dans le RAP du programme chef de file pour cet opérateur (214 / Soutien de la politique de l’éducation nationale).
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail OPÉRATEURS Programme n° 155 227 -->
 
 ### INTEFP - INSTITUT NATIONAL DU TRAVAIL, DE L’EMPLOI ET DE LA FORMATION PROFESSIONNELLE
 
@@ -7687,7 +7463,6 @@ Un contrat d’objectif et de moyens, signé pour la période 2011-2013, défini
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p228-t157 pages=228 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -7729,7 +7504,6 @@ Avertissement
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail ANALYSE DES COÛTS Programme n° 155 229 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7775,7 +7549,6 @@ INTÉGRATION
 P303 Immigration et asile
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 ANALYSE DES COÛTS PLR 2013 -->
 
 <!-- tableau id=p230-t157 pages=230 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -7826,7 +7599,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail ANALYSE DES COÛTS Programme n° 155 231 -->
 
 <!-- tableau id=p231-t241 pages=231 -->
 - **Unité** : (en milliers d’euros)
@@ -7866,7 +7638,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 Le programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » est le programme soutien de la mission « Travail et emploi ». Il regroupe l’ensemble des moyens de personnel, de fonctionnement courant des services, de statistiques et d’études de la mission.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 ANALYSE DES COÛTS PLR 2013 -->
 
 Les coûts et dépenses de ce programme support ont vocation à être ventilés sur les trois programmes de politique publique de la mission, soit les programmes 102 « Accès et retour à l’emploi », 103 « Accompagnement des mutations économiques et développement de l’emploi » et 111 « Amélioration de la qualité de l’emploi et des relations du travail ». Le programme 155 se compose de six actions :
 
@@ -7891,7 +7662,6 @@ Le programme 155 contribue au soutien du programme 303 « Immigration et asile �
 Enfin, l’analyse des coûts du programme 155 inclut un déversement vers le programme 134 « Développement des entreprises et de l’emploi » couvrant les dépenses de fonctionnement (hors dépenses de personnel) au titre de la participation des ministères financiers aux moyens de fonctionnement des DIRECCTE (Direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l’emploi) ; ce déversement est la contrepartie du décret de transfert réalisé en gestion (cf supra, tableau « Mouvement de crédits impactant le programme »).
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2013 Conception, gestion et évaluation des politiques de l’emploi et du travail ANALYSE DES COÛTS Programme n° 155 233 -->
 
 <!-- tableau id=p233-t136 pages=233 -->
 - **Titre** : ANALYSE DES ÉCARTS
@@ -7933,7 +7703,6 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 ANALYSE DES COÛTS PLR 2013 -->
 
 <!-- tableau id=p234-t123 pages=234 -->
 - **Unité** : (en milliers d’euros)

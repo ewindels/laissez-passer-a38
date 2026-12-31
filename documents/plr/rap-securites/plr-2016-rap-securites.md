@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -107,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Sécurités
 
@@ -122,7 +120,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurités Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -141,7 +138,6 @@ La lutte contre l’immigration irrégulière a été poursuivie à un niveau sa
 Par ailleurs, la police et la gendarmerie nationales sont restées pleinement mobilisées face à l'ensemble du spectre de la délinquance afin de répondre 24h/24 aux divers besoins des citoyens. Dans le cadre, notamment, du plan sécurité publique annoncé le 26 octobre 2016 par le ministre de l'intérieur, plusieurs mesures ont été engagées au profit des forces de sécurité intérieure, notamment en matière de remise à niveau des équipements et des doctrines d'emploi et de recentrage des personnels sur leur cœur de métier. La suppression de missions de gardes statiques des tribunaux et des préfectures a été engagée en 2016. Une adaptation fine des réponses aux spécificités et aux enjeux propres à certains territoires a également été entreprise, avec la poursuite du travail de fond mené au sein des Zones de sécurité prioritaires (ZSP) (notamment en matière de lutte contre la délinquance de proximité et les trafics de produits stupéfiants) et le lancement des plans spécifiques dédiés à Mayotte et aux Outre-mers. Au titre de ces deux volets de mesures présentés le 2 juin 2016, figurent notamment l’adaptation des effectifs et équipements des forces aux nouveaux enjeux sécuritaires, le renouvellement des structures de gouvernance et de coordination des forces, ainsi que le renforcement de la lutte contre des formes ciblées d’insécurité, telles que l’usage et le trafic de stupéfiants, la détention illégale d’armes à feu, et les phénomènes de radicalisation. Une conférence nationale se réunira deux fois par an pour dresser le bilan des actions mises en œuvre dans le cadre du plan de sécurité Outre-mers.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Sécurités Mission 9 -->
 
 Face au niveau d'engagement et aux sujétions spécifiques des forces de sécurité intérieure, l'adoption de deux protocoles pour la valorisation des carrières, des compétences et des métiers, l'un pour la police nationale, l'autre pour la gendarmerie nationale, a permis la mise en œuvre dès l'année 2016 d'une feuille de route sociale pluriannuelle. Celle-ci rassemble un ensemble cohérent de mesures statutaires et indemnitaires qui ont vocation à permettre un déroulement de carrière plus fluide et à réconcilier les grades et les missions. Le montant de la prime dont bénéficient les officiers de police judiciaire habilités de la police et de la gendarmerie a ainsi été augmenté à partir du 1 er octobre 2016. Les agents des forces de sécurité ont également bénéficié de l’ensemble des mesures du protocole parcours professionnels carrières et rémunération (PPCR).
 
@@ -160,7 +156,6 @@ La DGSCGC a par ailleurs poursuivi en 2016 la modernisation des capacités organ
 Cette dynamique de modernisation a été étendue à l'organisation de la DGSCGC, qui a fait l'objet de plusieurs réformes structurelles à l'instar de la création de centres régionaux de déminage dans les grandes agglomérations et du repositionnement de cette direction comme tête de réseau des services départementaux d'incendie et de secours (SDIS) et des autres acteurs du secours.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurités Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -213,7 +208,6 @@ Cette dynamique de modernisation a été étendue à l'organisation de la DGSCGC
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Sécurités Mission 11 -->
 
 ### OBJECTIF MSB.4 (P161.2) : Assurer l'efficacité et l'efficience des opérations de secours aux personnes en hélicoptère en milieux difficiles
 
@@ -237,7 +231,6 @@ Cette dynamique de modernisation a été étendue à l'organisation de la DGSCGC
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurités Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -283,7 +276,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Sécurités Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -337,7 +329,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurités Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -410,10 +401,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Sécurités Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurités Mission ANALYSE DES COÛTS PLR 2016 -->
 
 ## ANALYSE DES COÛTS
 
@@ -438,7 +427,6 @@ Les programmes de la mission « Sécurités » font l’objet de plusieurs déve
 Pour mener à bien les politiques publiques qui lui incombent en matière de sécurité et d’éducation routières, le programme 207 nécessite la participation active des fonctions support des programmes 216 « Conduite et pilotage des politiques de l’intérieur » du ministère de l’intérieur et 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » du ministère de l’écologie, du développement durable et de l’énergie. Il bénéficie à ce titre d’un déversement de crédits en provenance de ces programmes pour plus de 68,1 M€.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Sécurités Mission 17 -->
 
 ### Programme 161 « Sécurité civile »
 
@@ -469,7 +457,6 @@ Ainsi, le montant du programme 176 « Police nationale » en dépenses complète
 Le montant total des dépenses complètes exécutées en 2016 de la mission « Sécurités » s’établit à 19,5 Md€ contre un montant direct de 18,7 Md€. Pour mémoire les dépenses complètes en 2015 s’élevaient à 19 Md€.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sécurités Mission ANALYSE DES COÛTS PLR 2016 -->
 
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
@@ -486,7 +473,6 @@ En titre 2, les évolutions par action sont très disparates entre prévision et
 Enfin, l’action support 06 « Commandement, ressources humaines et logistique », ventilée entre les cinq autres actions, connaît également une diminution des crédits consommés par rapport au prévisionnel, ce qui illustre le redéploiement des crédits au profit des actions opérationnelles dédiées à la sécurité et à la protection des personnes, dans un contexte de menace terroriste.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Sécurités Mission 19 -->
 
 Sur le programme 161 « Sécurité civile » les résultats reflètent la mise en place d’une nouvelle règle de calcul et de répartition du déversement, par rapport à ce qui avait été prévu en LFI. Ainsi cette nouvelle règle de calcul génère des écarts entre les crédits complets issus de la LFI et les dépenses complètes exécutées.
 
@@ -537,7 +523,6 @@ Sur le programme 161 « Sécurité civile » les résultats reflètent la mise e
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sécurités Mission ANALYSE DES COÛTS PLR 2016 -->
 
 ### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -583,7 +568,6 @@ L’écart de -11 M€ entre les coûts directs et les dépenses directes du pro
 - des charges à payer supérieures de 4 M€ par rapport à l’année précédente, soit 15 M€, dont 10 M€ sur le fonctionnement ; des dotations et reprises sur amortissements et dépréciations sur immobilisations pour 29 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 176 -->
 
 # Police nationale
 
@@ -600,7 +584,6 @@ L’écart de -11 M€ entre les coûts directs et les dépenses directes du pro
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Police nationale Programme n° 176 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -625,7 +608,6 @@ L'action judiciaire des services de lutte contre le terrorisme a donné lieu, en
 En 2016, la lutte contre l’immigration irrégulière a été poursuivie à un niveau sans précédent. Ainsi, 286 filières d’immigration clandestine ont été démantelées par l’ensemble des services de police (parmi lesquelles 28 filières à destination de la Grande-Bretagne), plus de 7 000 trafiquants ont été interpellés, ainsi que plus de 100 000 étrangers en situation irrégulière. Ces résultats ont pu être obtenus dans un contexte de forte mobilisation des effectifs par le rétablissement des contrôles aux frontières intérieures, qui a entraîné une augmentation des refus d’admission sur le territoire national.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Police nationale Programme n° 176 23 -->
 
 Pour faire face à ce niveau d’activité, le plan de lutte contre l’immigration clandestine (PLIC) a été mis en œuvre en 2016, avec un renfort de 530 effectifs supplémentaires au profit de la direction centrale de la police aux frontières (DCPAF), de la direction centrale des compagnies républicaines de sécurité (DCCRS) et de la préfecture de police de Paris. Par ailleurs, la coordination des forces de la direction centrale de la sécurité publique (DCSP) et de la police aux frontières (PAF) a été renforcée par :
 
@@ -654,7 +636,6 @@ Les forces de police ont pleinement œuvré au renforcement de la lutte contre l
 La loi n°2016-41 du 26 janvier 2016 de modernisation de notre système de santé a, quant à elle, facilité les actions de dépistage d’alcoolémie et de stupéfiants en élargissant les prérogatives des officiers de police judiciaire, des agents de police judiciaire et de leurs adjoints. La modification du code de la route permet dorénavant aux OPJ et APJ d'effectuer un dépistage de l'alcoolémie suite à la constatation de toute infraction policière. Par ailleurs, les dépistages de conduite sous stupéfiants peuvent se faire à l'initiative de l'OPJ.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Police nationale Programme n° 176 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ### Un agenda de sécurité 2016 exceptionnel pour les forces de sécurité
 
@@ -681,7 +662,6 @@ Sur la même période, 3 621 adjoints de sécurité (ADS) sont sortis d’école
 Les moyens matériels ont été adaptés aux nouvelles formes de délinquance, notamment les plus violentes, dans le cadre du plan BAC-PSIG 2016 et des plans de renfort anti-terroriste. Ces mesures ont concerné la protection des policiers (casques G3 avec visière pare-balles, boucliers balistiques souples, gilets pare-balles individuels pour les nouvelles recrues et réservistes, gants de sécurisation pour le maintien de l’ordre),le renforcement de l’armement (fusils HKG36, lanceurs de balles de défense, pistolets automatiques, pistolets subcompacts) et des moyens mobiles. Un total de 2 000 véhicules a été commandé en 2016 pour l’ensemble de la police nationale, parmi lesquels 194 véhicules ont été affectés aux unités des brigades anti-criminalité (BAC). Parmi ces 194 véhicules, 125 viennent augmenter le parc. L’armement et la protection de la force d’intervention de la police nationale ont été renforcés à hauteur de 1,5 M€.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Police nationale Programme n° 176 25 -->
 
 Par ailleurs, certaines des mesures du plan de sécurité publique (250 M€ pour la police et la gendarmerie nationales), décidé en octobre 2016 au profit des forces de police dédiées à la sécurité générale, ont été mises en œuvre dès 2016 : systématisation des patrouilles à trois policiers dans les zones particulièrement difficiles, travaux d’entretien et de maintenance les plus urgents dans les commissariats, suppression ou remplacement des gardes statiques par des gardes dynamiques, notamment pour les tribunaux et pour les préfectures,
 
@@ -708,7 +688,6 @@ Cette mesure concerne l’ensemble des corps de la police nationale et représen
 - pour le corps de conception et de direction de la police nationale : la création d’un grade à accès fonctionnel de commissaire général, pour lequel les premières nominations ont eu lieu en fin d’année 2016 ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Police nationale Programme n° 176 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 - pour le corps de commandement : la création d’un grade à accès fonctionnel de commandant divisionnaire, dès l’année 2017 ; la fusion des grades de lieutenant et de capitaine de police ; l’inscription des grilles indiciaires dans le « A-type » fonction publique ;
 
@@ -759,7 +738,6 @@ Cette mesure concerne l’ensemble des corps de la police nationale et représen
 ### INDICATEUR 5.1 Taux de disponibilité technique des véhicules
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -802,7 +780,6 @@ Les données concernent la France entière, DOM-COM compris.
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Commentaires techniques
 
@@ -819,7 +796,6 @@ Alors que l’ensemble des atteintes volontaires à l’intégrité physique se 
 Les atteintes aux biens et les cambriolages ont diminué conjointement en 2016 par rapport à 2015. En zone sécurité publique, cette évolution s’est concentrée en particulier sur les vols à main armée avec arme à feu, qui présente une variation de - 17,33 % (- 438 faits) entre 2015 et 2016. Ces résultats encourageants résultent notamment des dispositifs opérationnels spécifiques déployés par les services de police (plan de lutte contre les cambriolages et vol à main armée, implication des référents sûreté des DDSP auprès des établissements financiers, plan de lutte contre les vols par effraction dans l’agglomération parisienne), et de la progression dans l’identification des réseaux criminels. Il repose aussi sur des actions menées au plus près des citoyens, comme les campagnes de prévention à destination des populations (opérations tranquillité vacances), et la coopération avec les acteurs institutionnels locaux dans le cadre de conventions dédiées.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 29 -->
 
 ### OBJECTIF N° 2
 
@@ -863,7 +839,6 @@ Source des données : La collecte des données statistiques est réalisée au ni
 Mode de calcul : Nombre de personnes mises en cause (PMC) enregistrées pour les index 55 et 56 pour l'année N (stupéfiants). Nombre de procédures enregistrées pour l’index 70 pour l'année N (immigration clandestine). Commentaires : Une personne est mise en cause (MEC) lorsqu'elle fait l'objet d'une procédure référencée au 4001. Il s’agit d'une personne à l'encontre de laquelle il existe une ou plusieurs raisons plausibles de soupçonner qu'elle a commis une des infractions enregistrées dans le STIC-FCE, à l’index 70. Nombre de procédures réalisées (organisateurs, passeurs, logeurs, employeurs, fournisseurs, conjoints de complaisance) : enregistrées dans le STIC – FCE 4001 à l’index 70. Les données concernent la France entière, DOM-COM compris.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 2.3 Bilan des avoirs criminels saisis
 
@@ -917,7 +892,6 @@ Commentaires techniques
 La notion de mission périphérique s’entend comme un regroupement de missions accomplies hors cœur de métier ou pour lesquelles un prescripteur extérieur recourt légalement aux moyens des forces de sécurité. Le total des heures fonctionnaires consacrées aux missions opérationnelles est constitué par l’addition des heures répertoriées au sein de la main courante informatisée des services de la police nationale sous le code TEP 132. Source des données : DCSP et PP
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 31 -->
 
 Mode de calcul : Volume des missions périphériques : nombre d’heures fonctionnaires consacrées à des missions périphériques. Taux de missions périphériques dans l’activité totale : nombre d’heures fonctionnaires consacrées à des missions périphériques / nombre d’heures fonctionnaires consacrées aux missions opérationnelles.
 
@@ -966,7 +940,6 @@ Mode de calcul : Somme des délais d’interventions entre 18h et 6h / Nombre d�
 Les taux d’élucidation des vols avec violence et des cambriolages ont connu une progression en 2016 par rapport à la valeur de l’année précédente (+1,92 points pour l’élucidation des vols avec violence, et +0,26 points pour l’élucidation des cambriolages).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Il convient de souligner que le taux d’élucidation des homicides a été établi rétrospectivement à 79,70 % pour l’année 2015, suivant la nouvelle méthodologie du SSMSI. Le résultat est donc ici en diminution de 9,4 points. Hors attentat, le taux était de 73,5 % en 2015, et de 65,5 % en 2016.
 
@@ -987,7 +960,6 @@ La saisie des avoirs criminels par les services de police est un outil de lutte 
 D'un point de vue global, les bons résultats enregistrés révèlent le dynamisme du réseau de la police nationale en matière de police technique et scientifique (PTS)et la qualité de son pilotage.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 33 -->
 
 En 2016, le taux de couverture des cambriolages a atteint 84,10 % contre 82,17 % en 2015, représentant une progression de 1,93 points.
 
@@ -1022,7 +994,6 @@ Il est également lié à la mobilisation d’effectifs sur des missions de séc
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Commentaires techniques
 
@@ -1061,7 +1032,6 @@ L'indice d'engagement des forces mobiles en prévention de proximité a connu un
 En 2016, le nombre de jours de déplacements de longue distance s'élève à 1 063 121 contre 1 001 881 en 2015, soit une hausse de 6 %. Celle-ci résulte de la présence permanente de compagnies sur le site de Calais, des renforts Vigipirate suite aux attentats de Bruxelles, ainsi que d'une présence permanente dans la zone Sud-est, important vecteur d'immigration via l'Italie.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 35 -->
 
 ### OBJECTIF N° 4
 
@@ -1118,7 +1088,6 @@ Sources des données : DCSP, DCCRS et Préfecture de Police.
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Commentaires techniques
 
@@ -1155,7 +1124,6 @@ Mode de calcul :Nombre d'infractions vitesse relevées dans les zones accidentog
 Le nombre de tués en zone police a augmenté en 2016, malgré une baisse observée en agglomération parisienne (-10,37 %) et en zone autoroutière de la compétence CRS (-22 %). Par contraste avec l'augmentation globale du nombre de tués, les accidents corporels ont été moins nombreux en hors agglomération parisienne et autoroutes. Les conducteurs de deux roues et les piétons restent les usagers de la route les plus exposés, et les principales causes identifiées sont partagées entre la vitesse excessive, les refus de priorité, l'alcoolémie et les stupéfiants. Sur l'agglomération parisienne, le nombre de tués a fortement baissé (-10,37 %), dans un contexte de hausse du nombre d'accidents. La part des piétons dans les victimes d'accidents mortels est désormais supérieure à 50 %, les usagers vulnérables (piétons, conducteurs de cycles et de deux roues motrices) représentant plus de 87 % des tués. Pour faire face à ces enjeux, les policiers des directions actives de la préfecture de police ont participé à plus de 2 000 actions de sensibilisation en 2016, à destination de 150 000 personnes (concours d'affiches sécurité routière pour les étudiants, opération totems sur les Champs Élysées, Quinzaine régionale des usagers vulnérables...). Les services de police ont également été mobilisés en matière de prévention ou de formation à la sécurité routière, avec une participation à plus de 750 actions, essentiellement à destination des enfants en milieu scolaire.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 37 -->
 
 ### Indicateur 4.2
 
@@ -1186,7 +1154,6 @@ Le résultat global pour cet indicateur est inférieur à celui de l’année pr
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Commentaires techniques
 
@@ -1201,7 +1168,6 @@ On constate entre 2015 et 2016 un léger tassement du taux de disponibilité des
 Le travail de mutualisation avec les garages de la gendarmerie nationale, engagé les années précédentes, permet de bénéficier d’un maillage territorial important et ainsi de réduire les délais d’immobilisation.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1256,7 +1222,6 @@ Le travail de mutualisation avec les garages de la gendarmerie nationale, engag�
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1303,7 +1268,6 @@ Le travail de mutualisation avec les garages de la gendarmerie nationale, engag�
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 41 -->
 
 <!-- tableau id=p041-t237 pages=41 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1345,7 +1309,6 @@ Le travail de mutualisation avec les garages de la gendarmerie nationale, engag�
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1393,7 +1356,6 @@ Le travail de mutualisation avec les garages de la gendarmerie nationale, engag�
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 43 -->
 
 <!-- tableau id=p043-t150 pages=43 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -1452,7 +1414,6 @@ Le travail de mutualisation avec les garages de la gendarmerie nationale, engag�
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p044-t221 pages=44 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1471,7 +1432,6 @@ Le travail de mutualisation avec les garages de la gendarmerie nationale, engag�
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 45 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1494,7 +1454,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1549,7 +1508,6 @@ Compte tenu de ces éléments, le montant ouvert en LFI hors titre 2 s’élève
 [^646]: 646 539
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 47 -->
 
 Le PLF titre 2, d’un montant initial de 8 785 532 288 € (en AE et CP) a bénéficié de plusieurs amendements :
 
@@ -1592,7 +1550,6 @@ Les crédits hors titre 2 du programme ont été modifiés par plusieurs textes 
 - le décret n° 2016-1603 du 25 novembre 2016 portant virement de crédits pour un montant total de 35 222 248 € en AE et 2 477 243 € en CP. Ces montants se décomposent entre : plusieurs abondements de crédits en AE et en CP (70 000 € pour des subventions syndicales, 141 000 € pour le financement de la base nautique à Mayotte, 28 000 € pour le remboursement de frais avancés à un sommet africain, 44 000 € pour des dépenses liées à la réserve parlementaire et mal orientées), ainsi que plusieurs contributions du programme 176 vers d’autres programmes (304 000 € pour la création du commandement spécialisé pour la sécurité nucléaire (COSSEN) de la gendarmerie nationale, 2 456 000 M€ en CP pour le remboursement au programme « Conduite et pilotage des politiques de l’intérieur » de loyers et 35,2 M€ en AE pour des marchés de la gendarmerie nationale).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les mouvements de crédits réglementaires intervenus en gestion 2016 en hors titre 2 ont diminué les ressources du programme de 43,5 M€ en AE et de 16,2 M€ en CP.
 
@@ -1633,7 +1590,6 @@ L’essentiel des crédits de fonds de concours 2016 provient de trois fonds de 
 Ce fond intègre une contribution de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC) relative à la prise en charge des frais afférents au dispositif dit des « collaborateurs de justice » prévu par l’article 706-63-1 du code de procédure pénale, d’un montant de 450 000 €. Cette dernière permet au service interministériel d’assistance technique (SIAT) de la direction centrale de la police judiciaire (DCPJ) de mettre en œuvre les programmes préalablement validés par la commission nationale de protection et de réinsertion (CNPR). L’AGRASC a également financé à hauteur de 2,161 M€ des mesures de lutte contre la délinquance et la criminalité, notamment des projets d’acquisition d’équipements dans les domaines du renseignement et de l'investigation (acquisition d'équipements spécifiques de lutte contre la criminalité organisée (1,299 M€), acquisition d'équipements permettant d'améliorer le délai de traitement des urgences criminelles en biologie (0,175 M€), acquisition d'équipements permettant d'améliorer le délai de traitement et la qualité des dossiers d'analyse de résidus de tir (0,120 M€), acquisition d'équipements destinés à la lutte contre les filières clandestines (0,017 M€), acquisition de 91 678 kits buccaux ADN (0,550 M€).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 49 -->
 
 Enfin, dans le cadre de la convention relative au plan de vidéo-protection de la ville de Paris (PVPP) qui lie la ville de Paris avec la préfecture de police de Paris, la ville de Paris a versé 3,290 M€ au titre de ce fonds de concours. Le versement de la contribution prévue en 2017 (3,0 M€) a été versée en fin d’année 2016, venant ainsi augmenter le niveau d’exécution des recettes prévues sur ce fonds de concours.
 
@@ -1666,7 +1622,6 @@ Enfin, en 2016, la communauté d’agglomération d’Annemasse a versé 100 000
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Sur le hors titre 2, le montant initial de la réserve en 2016 était de 86 735 785 € en AE et de 86 938 230 € en CP.
 
@@ -1705,7 +1660,6 @@ Une fongibilité asymétrique de 646 539 € CAS compris a été effectuée vers
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 51 -->
 
 <!-- tableau id=p051-t126 pages=51 -->
 - **Unité** : (en ETPT)
@@ -1741,7 +1695,6 @@ Les corrections techniques apportées en colonne 8 tiennent compte :
 Les mesures de transfert prévues ont été exécutées comme suit :
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p052-t162 pages=52 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1776,7 +1729,6 @@ En ce qui concerne la réalisation des plans, si tous les recrutements de gardie
 Les évolutions du schéma d’emplois, mouvements internes au programme et transferts compris, se présentent comme suit :
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 53 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1831,7 +1783,6 @@ Sont notamment regroupés dans la catégorie « autres » :
 - le nouveau service des forces d'interventions de la police nationale (FIPN) regroupant les GIPN et le RAID depuis le 1er janvier 2014 (334 ETPT).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La catégorie « administration centrale » comprend notamment les administrations centrales des directions actives, la direction des ressources et des compétences, le cabinet du directeur général ainsi que l’inspection générale de la police nationale.
 
@@ -1885,7 +1836,6 @@ Les taux appliqués en 2016 ont été les suivants :
 La dépense relative aux allocations pour perte d’emploi s’est élevée à 14,4 M€ pour une prévision de 14,6 M€ (2 502 bénéficiaires).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 55 -->
 
 <!-- tableau id=p055-t141 pages=55 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1955,7 +1905,6 @@ La ligne « autres » dans la catégorie « rebasage de dépenses au profil atyp
 - les rétablissements de crédits (- 57,3 M€).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La catégorie « autres variations des dépenses de personnels » d’un montant de 6,7 M€ comprend :
 
@@ -2008,7 +1957,6 @@ La variation de +9,4 M€ hors CAS pensions recouvre des variations à la hausse
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 57 -->
 
 Le coût moyen de l'ETPT du programme 176 s'établit à 41 427 euros hors CAS pensions et 61 460 euros contributions au CAS pensions comprises. Les dépenses et réductions de dépenses suivantes sont exclues du calcul des coûts moyens par catégorie :
 
@@ -2047,7 +1995,6 @@ Le coût moyen de l'ETPT du programme 176 s'établit à 41 427 euros hors CAS pe
 Dans le cadre du protocole pour la valorisation des carrières, des compétences et des métiers dans la police nationale du 11 avril 2016, des mesures nouvelles non inscrites dans le PLF ont été mises en œuvre à compter du 1 er octobre 2016, pour un montant de 1,3 M€ hors CAS pensions, soit +5,1 M€ hors CAS pensions en année pleine. Il a été ainsi procédé à la revalorisation de l’indemnité de la police scientifique (IPTS) pour 116 k€, à la création de l’indemnité de sujétions spéciales de la police technique et scientifique à hauteur de 404 k€ et à la revalorisation de la prime versée aux officiers de police judiciaire à hauteur de 734 k€. La prime versée aux officiers de police judiciaire n’exerçant plus ces missions n’a pas eu d’impact en gestion 2016 en raison d’un retard dans sa mise en œuvre. Son impact en 2016 est évalué à 300 k€.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 En gestion, il a été également décidé de revaloriser l’indemnitaire des personnels administratifs de catégorie B et C pour un montant de 909 910 € et de verser, à titre exceptionnel, un complément indemnitaire annuel majoré de 100 € pour un montant global de +1,6 M€ HCAS.
 
@@ -2086,7 +2033,6 @@ Les fonctions « Famille, vacances », « Subventions aux associations » et « 
 - l’arbre de Noël au bénéfice de 90 830 enfants** ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 59 -->
 
 - la subvention de la fédération sportive de la police nationale ;
 
@@ -2115,7 +2061,6 @@ Dans le domaine des systèmes d’information et de communication, ces crédits 
 Afin de répondre aux défis technologiques auxquels sont d’ores et déjà confrontés les forces de sécurité, le ministère de l’intérieur a décidé, dans une perspective stratégique qui s’inscrit sur les cinq prochaines années, de concentrer son effort sur un certain nombre d’actions susceptibles de constituer des leviers de transformations fortes.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Ces projets s’articulent autour de quatre axes stratégiques :
 
@@ -2157,7 +2102,6 @@ Dialogue est le système d'information des ressources humaines (SIRH) ministéri
 Le SIRH DIALOGUE 2 a vocation à répondre à l’obsolescence programmée du SIRH DIALOGUE 1 dont la version actuelle du progiciel (HRA V5) ne sera plus maintenue par l’éditeur à compter de juillet 2019. Il s'appuie sur le noyau RH suite 9FPE qui répond aux référentiels réglementaires interministériels pilotés par le Centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH). Plus moderne dans sa conception, il offre aux utilisateurs une ergonomie optimisée et une IHM (interface homme / machine) plus fluide via un navigateur internet.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 61 -->
 
 L'année 2016 a notamment été consacrée à la validation du socle suite 9FPE, à la définition et aux spécifications détaillées (recours à une assistance à maîtrise d'ouvrage qui épaule la DRH), aux développements spécifiques réalisés pour le ministère de l’intérieur dans le cadre de la tierce maintenance applicative. Parallèlement, ce projet DIALOGUE 2, pour lequel le ministère de l’intérieur est désigné comme pilote, nécessite de maintenir le SIRH DIALOGUE 1 en condition opérationnelle de fonctionnement. Ainsi, chaque année, le ministère a recours à des prestations de maintenance des logiciels et des matériels et à de la tierce maintenance applicative (TMA).
 
@@ -2192,7 +2136,6 @@ Dans le cadre du projet du nouveau système d’information d’investigation (N
 Enfin ,la nouvelle main courante informatisée (N-MCI), qui participe aux nouveaux indicateurs statistiques, a continué son déploiement en 2016. Des crédits de maintien en condition opérationnelle corrective et évolutive ont été dépensés pour 0,71 M€ en AE et 0,6 M€ en CP. Une réflexion doit être engagée afin de rationaliser les différentes fonctions couvertes par ce logiciel ainsi que les liens logiques qui existent afin de réaliser un vrai système de gestion de l’activité et du temps de travail.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### MARCHÉS DE PARTENARIAT
 
@@ -2242,7 +2185,6 @@ L’opération de Meaux comprend la construction d’une annexe des services de 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 63 -->
 
 ### AOT-LOA / MONTEREAU, CHATEAU-THIERRY, VOIRON ET MEYZIEU
 
@@ -2287,7 +2229,6 @@ L’opération de Saint Cyr au Mont-d’Or, d’une surface totale de 1 962 m² 
 L’opération de Mulhouse correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). La livraison de cette construction de 8 383 m2 de surface hors œuvre nette (SHON) a été effectuée le 3 octobre 2011. La convention cadre a été signée en 2006. La LOA est conclue jusqu’en 2054.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p064-t114 pages=64 lignes=AE|CP -->
 |  |  | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
@@ -2320,7 +2261,6 @@ L’opération de Mulhouse correspond à la construction d’un hôtel de police
 La subvention pour charge de service public est de 8 835 K€. Elle progresse de 0,7 M€ par rapport à la LFI afin de tenir compte des besoins de financement de l’établissement et de son niveau de trésorerie. Les dotations en fonds propres correspondent à 666K€ au compte financier 2016 (0,4 M€ de crédits au titre du pacte de sécurité et 0,266 M€ de crédits en provenance de la Mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 65 -->
 
 <!-- tableau id=p065-t161 pages=65 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2356,7 +2296,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 +reports 2015 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2367,7 +2306,6 @@ En 2016, les CP consommés sur AE antérieures à 2016 s’élèvent à 292,5 M�
 De la même manière, les estimations des CP 2017 et au-delà sur engagements non couverts au 31/12/2016 concernent les titre 3 et titre 5 de l’immobilier (dont les opérations de réhabilitation d’hôtels de police), l’informatique et les réseaux de télécommunication.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 67 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2407,7 +2345,6 @@ La consommation de crédits hors titre 2 sur les actions 1 à 4 correspond à di
 Ces 2000 € correspondent à la réserve parlementaire du député Jean-Michel COUVE votée en LFI pour le programme 176. Ces crédits ont été exécutés sur l’action 6.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p068-t162 pages=68 -->
 - **Titre** : ACTION N° 02 Sécurité et paix publiques
@@ -2454,7 +2391,6 @@ Ces 5 000 € regroupent quatre subventions relatives à des réserves parlement
 Toutes ces dépenses ont été effectuées sur le titre 6 de l’action 6 au bénéfice d’associations.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 69 -->
 
 <!-- tableau id=p069-t162 pages=69 -->
 - **Titre** : ACTION N° 04 Police des étrangers et sûreté des transports internationaux
@@ -2499,7 +2435,6 @@ Ces dépenses concernent des factures de fluides (eau et électricité) pour 3 8
 Cette consommation négative d’AE correspond à la clôture d’un engagement juridique qui avait été imputé par erreur sur l’action 5.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p070-t162 pages=70 -->
 - **Titre** : ACTION N° 06 Commandement, ressources humaines et logistique
@@ -2541,7 +2476,6 @@ Les crédits de soutien comprennent notamment :
 Cependant, ces dépenses de fonctionnement comprennent également les dépenses liées à l’indemnisation des gardiens de fourrières qui ont été financées par redéploiement.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 71 -->
 
 - les dépenses de formation ont été exécutées à hauteur de 19 515 677 € en AE et 18 939 051 € en CP
 
@@ -2562,7 +2496,6 @@ La mise en œuvre des différents plans s’est accompagnée d’un accroissemen
 - les dépenses d’alimentation des forces pour 15 231 197 € en AE et 15 086 398 € en CP Il s’agit principalement des dépenses d’alimentation des forces mobiles à hauteur de 11 401 282 € en AE (soit 74,85 % des dépenses d’alimentation) et de 11 427 319 € en CP (soit 75,75 %), contre une consommation en 2015 de 9 002 199 € en AE et de 9 004 994 € en CP.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les autres dépenses concernent l’alimentation des écoles et l’achat de rations pour les gardes à vue pour 3 829 915 € en AE et 3 659 079 € en CP en 2016, contre 2 071 678 € en AE et 1 965 249 € en CP en 2015.
 
@@ -2597,7 +2530,6 @@ Les dépenses consacrées aux moyens d’intervention et de protection des force
 - 9,7 M€ en AE et 7,5 M€ en CP pour l’amélioration du matériel des unités d’intervention existantes (RAID et BRI DCPJ) ou nouvellement créées.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 73 -->
 
 Enfin, dans le cadre du plan de sécurité publique (PSP), 24 558 véhicules seront équipés d’un extincteur, d’une couverture anti-feu et d’une trousse de secours d’urgence absolue, matériels acquis fin 2016 pour 2 M€ en AE et en CP.
 
@@ -2630,7 +2562,6 @@ Le reste des dépenses correspond aux achats effectués par les SGAMI dont notam
 Les crédits de titre 3 afférents à la modernisation technologique et aux systèmes d’information et de communication (SIC) regroupent principalement des dépenses de maintien à niveau du patrimoine SIC de la police, à savoir l’ensemble des éléments d’infrastructure et les applications informatiques qui doivent prendre en compte de nombreuses évolutions juridiques et statistiques.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Ce montant comprend, par convention de budgétisation, la part imputée en dépenses de fonctionnement du loyer du partenariat concernant le projet de vidéo-protection de Paris (11,87 M€ en AE et 12,31 M€ en CP).
 
@@ -2667,7 +2598,6 @@ La consommation des crédits relatifs aux 2 dispositifs CESU a également progre
 L’arbre de Noël a bénéficié à 90 830 enfants contre 89 342 enfants en 2015, ce qui représente une évolution positive de 2 %, soit une dépense de 2,65 M€ en AE et 2,46 M€ en CP.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 75 -->
 
 Au titre de l’aide à l’insertion des personnes handicapées, 83 équipements ont été financés sur 2016 contre 57 en 2015, ce qui représente une progression de 46 % (0,20 M€ en AE et 0,17 M€ en CP).
 
@@ -2702,7 +2632,6 @@ Par ailleurs, le solde des dépenses de fonctionnement correspond à des montant
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 En 2016, les dépenses d’investissement du programme « Police nationale » s’élèvent au total à 147,11 M€ en AE et 234,15 M€ en CP contre 185,76 M€ en AE et 168,17 M€ en CP en 2015, soit une augmentation en CP de plus de 65,98 M€. Ces crédits qui sont destinés à financer des dépenses d’informatique, d’immobilier et d’équipement, dont l’achat de véhicules ont enregistré une forte augmentation de consommation de crédits :
 
@@ -2737,7 +2666,6 @@ Par ailleurs, en 2016, un effort de maintenance a été poursuivi avec la mise e
 L’écart constaté entre programmation et exécution provient notamment d’une budgétisation uniquement en titre 5 des dépenses immobilières de maintenance lourde, alors qu’une partie des dépenses a été exécutée en titre 3, suite aux réimputations effectuées par le comptable.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 77 -->
 
 ### ACQUISITION DE MOYENS MOBILES : 52,45 M€ EN AE ET 49,07 M€ EN CP
 
@@ -2770,7 +2698,6 @@ Enfin, 0,27 M€ en AE et 0,14 M€ en CP ont permis de renouveler les équipeme
 Par ailleurs des dépenses de fonctionnement courant concernant des études ont été exécutées à tort en titre 5 pour un montant de 0,13 M€ en AE et 1,23 M€ en CP.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p078-t150 pages=78 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2807,7 +2734,6 @@ Par ailleurs, l’écart constaté entre la programmation des dépenses d’inte
 Ce montant dû au titre de l’exercice 2015, pour le paiement d’un loyer, a fait l’objet d’un règlement en 2016.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Police nationale Programme n° 176 79 -->
 
 ## OPÉRATEURS
 
@@ -2838,7 +2764,6 @@ Ce montant dû au titre de l’exercice 2015, pour le paiement d’un loyer, a f
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Police nationale Programme n° 176 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p080-t138 pages=80 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -2863,7 +2788,6 @@ Schéma d’emplois 2016 en ETP 3
 Le schéma d’emploi en LFI de l'ENSP est de 0. Les trois recrutements correspondent à un rattrapage de la sous-exécution du plafond d'emplois en 2015.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Police nationale Programme n° 176 81 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2906,7 +2830,6 @@ Enfin de contractualisation, puisqu'en 2016, l’établissement a signé un cont
 - poursuivre les objectifs de modernisation et de performance dans le cadre de la gouvernance mise en place par la tutelle.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Police nationale Programme n° 176 OPÉRATEURS PLR 2016 -->
 
 Au total, ces dispositions ont permis d'exécuter le plafond d’emplois à 246 ETPT, en dessous du plafond d’emplois fixé en LFI 2016 à 272 ETPT. L'établissement s'est engagé dans un plan d'action achat respectant les prescriptions interministérielles relatives à la professionnalisation des achats. L’ENSP s’est notamment adossée aux marchés ministériels ou interministériels (marché multi-technique, UGAP, marché carburant…). Enfin, le schéma pluriannuel de stratégie immobilière (SPSI) de l’ENSP a été approuvé par France Domaine le 31 mars 2011. il fera l'objet d'un renouvellement dans le courant de l'année 2017.
 
@@ -2960,7 +2883,6 @@ Au titre de la régulation budgétaire et de la maîtrise des coûts, la subvent
 (1) cf. commentaires ci-après
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Police nationale Programme n° 176 83 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3026,7 +2948,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 138 3 025
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Police nationale Programme n° 176 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p084-t150 pages=84 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3082,7 +3003,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 138 3 025
 L’ENSP s’est engagée depuis plusieurs exercices dans une démarche de maîtrise de ses moyens de fonctionnement, et en particulier des emplois consacrés au soutien des activités de formation. Il convient de rappeler à cet égard l’évolution du plafond d’emplois de cet établissement : de 308 en 2013 à 267 en LFI 2017. De fait, l’écart entre la prévision et la réalisation des ETPT ne cesse de se réduire.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Police nationale Programme n° 176 85 -->
 
 ### INPS - Institut national de police scientifique
 
@@ -3111,7 +3031,6 @@ L’immobilier : Le programme de relogement des laboratoires parisiens sur le si
 Par ailleurs, des travaux très lourds de remplacement de la centrale de traitement de l’air, pour un montant de 856 K€, ont été lancés en fin d’année au laboratoire de police technique et scientifique de Lille et devraient se terminer au printemps 2017. Par ailleurs, des travaux de réaménagements visant à optimiser les espaces dédiés aux analyses ont été réalisés au laboratoire de police technique et scientifique de Lyon pour un montant de 205 K€, financés par le budget de l’institut.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Police nationale Programme n° 176 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p086-t157 pages=86 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3166,7 +3085,6 @@ Au plan des ressources propres l’INPS a enregistré une hausse sensible des pa
 (1) voté
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Police nationale Programme n° 176 87 -->
 
 Les dotations aux amortissements augmentent de 100 000 € entre le budget initial et le budget rectificatif n°1 pour 2016 afin de tenir compte de l’évolution des investissements réalisés durant cet exercice (de 1,164 M€ au budget initial à 1,401 M€ au budget rectificatif n°1). Au plan des ressources propres, l’INPS a enregistré en 2016 une hausse sensible des paiements en provenance du ministère de la justice à hauteur de 4 735 K€ (contre 4 200 K€ au BI 2016), faisant considérablement baisser les créances détenues. Au 31 décembre 2016, la créance de l'INPS envers le ministère de la justice s’élève à 2 M€. Elle était de 3,4 M€ au 1erjanvier 2016. Ces recettes ont permis de couvrir les besoins générés par la hausse de l’activité analytique.
 
@@ -3211,7 +3129,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Police nationale Programme n° 176 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p088-t125 pages=88 -->
 - **Unité** : (en milliers d’euros)
@@ -3271,7 +3188,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 550
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Police nationale Programme n° 176 89 -->
 
 <!-- tableau id=p089-t148 pages=89 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3292,7 +3208,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 550
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016.
 
 <!-- p. 91 -->
-<!-- entete-page: PROGRAMME 152 -->
 
 # Gendarmerie nationale
 
@@ -3308,7 +3223,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 550
 <!-- /sommaire -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gendarmerie nationale Programme n° 152 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3333,7 +3247,6 @@ Engagée chaque jour dans la lutte contre toutes les formes de délinquance, dan
 - la baisse des vols de véhicules et deux roues s’est poursuivie en 2016 (-1,2 %) ;
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Gendarmerie nationale Programme n° 152 93 -->
 
 - la généralisation de la police technique et scientifique se consolide encore mais ne se ressent pas pleinement au travers des taux d’élucidation s’agissant du traitement de la délinquance de masse ;
 
@@ -3362,7 +3275,6 @@ Le contexte sécuritaire exceptionnel a conduit à un engagement sans précéden
 Pour donner corps à l’engagement du 22 octobre 2015 du président de la République, un protocole pour la « valorisation des carrières, des compétences et des métiers dans la gendarmerie nationale » a été signé le 11 avril 2016 entre le ministre de l'intérieur, le secrétaire général du conseil de la fonction militaire gendarmerie (CFMG) et le secrétaire du groupe de liaison du CFMG, puis solennellement validé le 12 avril 2016 à l’Élysée.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gendarmerie nationale Programme n° 152 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 Ce protocole entérine la transposition du protocole parcours professionnels, carrières et rémunérations (PPCR) aux personnels militaires de la gendarmerie ainsi qu’un ensemble de mesures catégorielles, dans le respect des grands équilibres entre les deux forces de sécurité intérieure, destinées à reconnaître le fort engagement opérationnel des militaires de la gendarmerie, à valoriser les responsabilités exercées et les efforts de formation et les qualifications détenues par les militaires. La première mesure, commune avec la police nationale, est entrée en vigueur dès le 1er octobre 2016 : elle consiste à augmenter progressivement le montant de la prime dont bénéficient les officiers de police judiciaire habilités. Les autres mesures seront mises en œuvre à compter du 1 er janvier 2017 selon un calendrier pluriannuel.
 
@@ -3400,7 +3312,6 @@ Ce protocole entérine la transposition du protocole parcours professionnels, ca
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 95 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3443,7 +3354,6 @@ Source des données Direction générale de la gendarmerie nationale (DGGN), mis
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Commentaires techniques
 
@@ -3470,7 +3380,6 @@ En 2016, les atteintes aux biens enregistrées par la gendarmerie sont en diminu
 Le bilan 2016 de cet indicateur doit cependant être nuancé par la hausse des cambriolages (+3,4 %, soit +5 341 faits). Le poids du contexte sécuritaire ambiant depuis deux ans et la multiplication des sollicitations n’ont pas permis en effet aux unités de retrouver leur niveau de performance de 2014 et 2015. Pour autant, ce phénomène a fait l’objet d’un investissement permanent et d’efforts constants, dans le cadre d’une manœuvre nationale basée sur le plan d’action ministériel contre les cambriolages, renforcés par l’engagement redoublé des escadrons de gendarmerie mobile et de réservistes sur les départements les plus impactées.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 97 -->
 
 ### OBJECTIF N° 2
 
@@ -3516,7 +3425,6 @@ Mode de calcul Sous-indicateur 2.21 = nombre annuel de personnes mises en cause,
 Source des données Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 2.3 Bilan des avoirs criminels saisis
 
@@ -3568,7 +3476,6 @@ Source des données Pôle Judiciaire de la Gendarmerie Nationale (PJGN)
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 99 -->
 
 Commentaires techniques
 
@@ -3619,7 +3526,6 @@ Source de données Direction générale de la gendarmerie nationale (DGGN), miss
 Cet objectif vise à renforcer la qualité de l'action opérationnelle et la production de sécurité des unités de gendarmerie en recentrant le militaire sur son cœur de métier. Malgré une mobilisation sans relâche et la multiplication des sollicitations, dans un contexte sécuritaire dégradé, les unités n’ont pas cessé en 2016 de poursuivre leurs efforts pour accomplir au mieux leurs missions principales et améliorer leurs résultats dans plusieurs registres d’activité.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### Indicateur 2.1
 
@@ -3644,7 +3550,6 @@ Afin de lutter efficacement contre la criminalité organisée, la gendarmerie re
 La gendarmerie se maintient en cible avec un taux de 95,5 % de scènes de cambriolages couvertes par les opérations de police technique et scientifique (PTS). Celles-ci sont systématiquement mises en œuvre en ce domaine. Le taux de signalisation au fichier national automatisé des empreintes génétiques (FNAEG) poursuit sa progression avec un peu plus de 8 points en 2016. L’optimisation des chaînes logistiques d’approvisionnement en kits génétiques conduite avec le service de l’achat, de l’équipement et de la logistique de la sécurité intérieure (SAELSI), et le recours systématique à la signalisation par simple mise à jour (sans prélèvement biologique, la personne mise en cause étant déjà connue au FNAEG) à chaque fois que cela est possible, expliquent ce bon résultat. Le taux de signalisation papillaire au fichier automatisé des empreintes digitales (FAED) a également connu une nouvelle amélioration notable (+5,6 points), notamment grâce à la définition d'un schéma directeur de simplification du traitement des relevés décadactylaires réalisés par les unités élémentaires.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 101 -->
 
 La gendarmerie a privilégié la mise en œuvre d'une PTS de proximité via la formation de nouveaux techniciens en identification criminelle de proximité (TICP), dès la scolarité pour les sous-officiers.
 
@@ -3683,7 +3588,6 @@ Mode de calcul Evolution annuelle du volume horaire consacré par la gendarmerie
 Source des données Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 3.2 Nombre de jours de déplacements de longue distance
 
@@ -3722,7 +3626,6 @@ L'indice d'engagement des forces mobiles en prévention de proximité se situe �
 Malgré la recrudescence des missions d'ordre public qu’elle se voit confier, la GM demeure une ressource précieuse, manouvrière et adaptable dont les savoir-faire lui valent aussi d’être particulièrement sollicitée dans la sécurisation des zones de sécurité prioritaires (ZSP) et zones d’affluence saisonnière (ZAS).
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 103 -->
 
 ### Indicateur n°3.2
 
@@ -3769,7 +3672,6 @@ Mode de calcul Evolution annuelle du nombre d’infractions d’alcoolémie rele
 Sources des données Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 4.3 Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants
 
@@ -3816,7 +3718,6 @@ La gendarmerie nationale est un acteur majeur de la sécurité routière. En 201
 Le bilan de la mortalité routière en 2016 s’établit à 2 630 tués. Les actions mises en œuvre par les unités de gendarmerie ont ainsi permis de stabiliser ce nombre de tués (+7 tués par rapport à l’année 2015). Malgré une activité particulièrement soutenue, la gendarmerie a mis en œuvre des mesures ciblées pour réprimer fermement les infractions les plus accidentogènes en ciblant les lieux, les créneaux horaires et les périodes les plus sensibles en fonction des analyses de l'accidentalité conduites en amont des opérations. En 2016, la gendarmerie a finalisé la montée en puissance de sa capacité d'analyse des accidents en expérimentant dans seize groupements de gendarmerie départementale son logiciel modernisé de saisie et de remontée des statistiques des accidents corporels de la route. Le déploiement national du logiciel est intervenu le 3 janvier 2017, permettant ainsi de simplifier le travail des militaires de la gendarmerie dans leurs missions liées à la sécurité routière et de fiabiliser les statistiques des accidents de la route.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 105 -->
 
 ### Indicateur 4.2
 
@@ -3853,7 +3754,6 @@ Mode de calcul Somme annuelle des véhicules opérationnels dont l'indisponibili
 Source des données : Service de l’achat des équipements et de la logistique de la sécurité intérieure (SAELSI)
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 5.2 Taux de vacance moyen des logements
 
@@ -3900,7 +3800,6 @@ En 2016, la gendarmerie a bénéficié d’importants moyens dans le cadre du pl
 Le taux de disponibilité des véhicules est supérieur à la prévision (92 %) et s’améliore de 6,9 points pour s’établir à 93,2 %. Si la disponibilité des véhicules repose sur la performance des centres de soutien automobile (CSAG), elle dépend aussi de l'injection régulière de véhicules neufs, indispensables au rajeunissement du parc. En 2016, le service de l’achat, des équipements et de la logistique de la sécurité intérieure (SAELSI) a ainsi pu commander 3 378 nouveaux véhicules au profit de la gendarmerie, alors que 3 645 véhicules avaient atteint le double critère de réforme.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 107 -->
 
 ### Indicateur 5.2
 
@@ -3941,7 +3840,6 @@ Mode de calcul Volume horaire annuel d’activités consacrées à des missions 
 Source des données Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 6.2 Nombre de jours OPEX
 
@@ -3996,7 +3894,6 @@ Le nombre de jours OPEX se contracte considérablement pour atteindre 36 897 jou
 Le maintien de cet investissement concrétise le concours apporté par la gendarmerie nationale à l'action extérieure de la France en matière de stabilisation de pays en crise, de retour à l’État de droit, de respect des droits de l'Homme, de sécurité des représentants et ressortissants, et de défense des intérêts économiques nationaux à l’étranger. Cette participation aux opérations extérieures contribue à la sécurité intérieure de la France et de l’Europe. Par ailleurs, la gendarmerie déploie désormais des personnels au sein de l’agence européenne Frontex dans le cadre de la crise migratoire affectant les frontières extérieures de l’espace Schengen. En 2016, 125 militaires de la gendarmerie ont ainsi été engagés dans les hotspots grecs et italiens, pour un total de 4 351 jours-gendarme.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 109 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4049,7 +3946,6 @@ Consommations sur le titre 4 : -1 217
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4094,7 +3990,6 @@ Consommations sur le titre 4 : -1 217
 Consommations sur le titre 4 : -1 217
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 111 -->
 
 <!-- tableau id=p111-t237 pages=111 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4136,7 +4031,6 @@ Consommations sur le titre 4 : -1 217
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4185,7 +4079,6 @@ Consommations sur le titre 4 : -1 217
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 113 -->
 
 <!-- tableau id=p113-t164 pages=113 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -4241,7 +4134,6 @@ Consommations sur le titre 4 : -1 217
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -4265,7 +4157,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 115 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4320,7 +4211,6 @@ En hors titre 2, le PLF 2016 a été majoré de 103 159 732 € en AE et 93 599 
 - +9 560 330 € AE au titre de l’amendement n° 245 du 10 décembre 2015 relatif à l’évolution des règles d’engagement des AE des baux de la gendarmerie nationale ;
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - +93 437 230 € en AE et en CP au titre de l’amendement n° II-256 du 26 novembre 2015 pour le financement du pacte de sécurité ;
 
@@ -4363,7 +4253,6 @@ Reports de crédits entre 2015 et 2016 : +25 880 925 M€ en AE et +6 200 000 M�
 - +304 875 € en AE et en CP : décret de virement n° 2016-1603 du 25/11/2016 provenant du programme 176 « Police nationale » relatif à la participation du ministère de l’intérieur au financement de l'installation et du fonctionnement du commandement spécialisé pour la sécurité nucléaire (COSSEN) ;
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 117 -->
 
 - +247 240 € en AE et en CP : décret de virement n° 2016-1603 du 25/11/2016 provenant du programme 216 « Conduite et pilotage des politiques de l'intérieur » relatif à la participation financière du programme d’investissements d’avenir (PIA) au projet de centre d’hébergement sécurisé interministériel du ministère de l’intérieur (CHSI-MI) pour des travaux au service du traitement de l'information de la gendarmerie (STIG) ;
 
@@ -4408,7 +4297,6 @@ Le titre 2 a perçu 79 728 933 €  CAS Pensions compris d'attributions de produ
 - +163 609 € au titre de produit des cessions de biens mobiliers ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - +192 528 € au titre de la rémunération des prestations fournies par la gendarmerie nationale (augmentation des effectifs des PSPG) ;
 
@@ -4453,7 +4341,6 @@ Concernant le hors titre 2 : 118 140 525 €  en AE et 105 546 304 € en CP ont
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 119 -->
 
 <!-- tableau id=p119-t126 pages=119 -->
 - **Unité** : (en ETPT)
@@ -4503,7 +4390,6 @@ La colonne « mesures de périmètre en LFI » correspond à - 1 ETPT au titre d
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Répartition des effectifs
 
@@ -4538,7 +4424,6 @@ L’écart entre le nombre de sorties réalisées parmi les personnels administr
 L’incorporation en école d’un nombre important de lauréats des concours de sous-officiers parmi la population des volontaires explique le phénomène d’aspiration de cette dernière catégorie d’emplois et, par conséquent, l’augmentation du nombre de sorties réalisées. Un changement de comportement de départ a été constaté chez les officiers et les sous-officiers, catégories d’emplois au sein desquelles s’est produit un accroissement du nombre de départs en retraite et de reconversions qui explique la différence avec le nombre de sorties prévu dans le PAP.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 121 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4593,7 +4478,6 @@ Cette répartition tient compte des règles suivantes. Pour les unités dont l'a
 Les apprentis sont inclus dans l’action 4.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p122-t138 pages=122 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4661,7 +4545,6 @@ Le montant de l’allocation pour le retour à l’emploi au titre de 2016 est d
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 123 -->
 
 L’indemnité dite de garantie du pouvoir d’achat (GIPA), prévue par le décret n° 2008-539 du 6 juin 2008, a représenté une dépense de 0,3 M€ et a été versée à 1 396 personnels.
 
@@ -4712,7 +4595,6 @@ La ligne « autres » de la catégorie « rebasage de dépenses au profil atypiq
 La ligne « autres » de la catégorie « autres variations des dépenses de personnel » comprend principalement l’économie liée à la suppression de l’indemnité exceptionnelle de compensation de la contribution sociale généralisée (IECSG) en application du décret n° 2015-492 du 29 avril 2015 (- 5,59 M€), les attributions de produits (42,02 M€) et les rétablissements de crédits non perçus en gestion 2016 (12,83 M€).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p124-t136 pages=124 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4773,7 +4655,6 @@ Les coûts de sortie peuvent être supérieurs aux coûts d’entrée dans la me
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 125 -->
 
 29 M€ ont été dépensés pour les mesures catégorielles statutaires, indiciaires et indemnitaires.
 
@@ -4812,7 +4693,6 @@ Agorha Solde permettra à la gendarmerie de disposer, avant le 1er janvier 2019,
 - de renforcer la maîtrise de la programmation et du pilotage des effectifs et de la masse salariale.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p126-t150 pages=126 -->
 - **Titre** : Coût détaillé par nature (en millions d’euros)
@@ -4853,7 +4733,6 @@ L’AOT concerne un ensemble immobilier à usage de logements (194 logements et 
 Date de signature des documents contractuels : 19 décembre 2007. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 91 M€ courants. Mise à disposition du bien immobilier : 19 janvier 2010. Partenaire : Centor 36 SNC Modification du contrat : le contrat n'a pas été modifié depuis sa signature.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 127 -->
 
 <!-- tableau id=p127-t114 pages=127 lignes=AE|CP -->
 |  |  | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
@@ -4890,7 +4769,6 @@ L’AOT concerne un ensemble immobilier à usage de locaux de service et techniq
 Date de signature des documents contractuels : 18 juillet 2008. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 139 M€ courants. Mise à disposition du bien immobilier : 6 mai 2011. Partenaire : SAS Claude Decaen Modification du contrat : le contrat n'a pas été modifié depuis sa signature.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p128-t114 pages=128 lignes=AE|CP -->
 |  |  | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
@@ -4927,7 +4805,6 @@ L’AOT concerne une caserne comprenant notamment le groupe de commandement de l
 Date de signature des documents contractuels : 24 mars 2010. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 59 M€ courants. Mise à disposition du bien immobilier : Mai 2012 Partenaire : SAS Auréa Modification du contrat : le contrat n'a pas été modifié depuis sa signature.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 129 -->
 
 <!-- tableau id=p129-t126 pages=129 lignes=AE|CP -->
 |  |  | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
@@ -4958,7 +4835,6 @@ Date de signature des documents contractuels : septembre 2012. Durée du contrat
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p130-t161 pages=130 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4994,7 +4870,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 +reports 2015 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 131 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5029,7 +4904,6 @@ Le paiement du reste à payer hors fonds de concours à fin 2016 devrait s'éche
 - 51 % entre 2021 et 2042 (AOT), soit 440,60 M€.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5070,7 +4944,6 @@ Toutes les dépenses de hors titre 2 du programme sont positionnées sur l’act
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 133 -->
 
 <!-- tableau id=p133-t162 pages=133 -->
 - **Titre** : ACTION N° 03 Missions de police judiciaire et concours à la justice
@@ -5129,7 +5002,6 @@ Cette sous-unité de budgétisation regroupe les dépenses suivantes :
 Par rapport à une prévision de 43,35 M€ en AE et en CP, la dépense s'élève à 67,46 M€  en AE et 46,10 M€ en CP, soit une différence de 24,11 M€ en AE et 2,75 M€ en CP.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Cette surconsommation résulte principalement de la modification des règles de comptabilité budgétaire obligeant les responsables de programme à engager la totalité des AE des nouveaux marchés pluriannuels. Cette modification a nécessité l'engagement de 23,10 M€ AE au titre du nouveau marché de reprographie (SOLIMP).
 
@@ -5162,7 +5034,6 @@ Deux catégories de personnel bénéficient d’une alimentation partiellement o
 - les gendarmes adjoints volontaires (GAV), sous forme d’une prestation en deniers. Pour une prévision de 39,5 M€ AE et CP, la dépense s'élève à 37,4 M€ AE et CP. L’écart entre la prévision de dépenses et la consommation résulte principalement d'une baisse de 3,5 % entre 2015 et 2016 de l’effectif de gendarmes adjoints volontaires.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 135 -->
 
 ### Frais d'enquêtes et de surveillance (0,35 M€ en AE et 0,36 M€ en CP)
 
@@ -5195,7 +5066,6 @@ Ce poste couvre les dépenses d'acquisition des kits salivaires ADN, de maintena
 79,95 M€ en AE et 68,50 M€ en CP ont été consacrés à cette ligne de dépense pour une prévision de 35,40 M€ en AE et 45,93 M€ en CP.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L'écart constaté entre la prévision et la consommation s'explique par :
 
@@ -5235,7 +5105,6 @@ Au 31 décembre 2016, le parc de la gendarmerie compte 75 584 logements dont 64 
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 137 -->
 
 Pour les 9 297 prises à bail individuel, il y a autant de baux que de logements. Toutefois, pour les casernes louées et les ensembles immobiliers locatifs, chaque bail compte plusieurs logements. Par exemple, la caserne de La Verpillière est couvert par un unique bail mais totalise 21 logements pour les gendarmes, les locaux de services et 12 hébergements pour les gendarmes volontaires. Dans ce cas, il est impossible de corréler le nombre de baux aux logements.
 
@@ -5266,7 +5135,6 @@ Par rapport à une prévision de 17,48 M€ AE et CP, 17,93 M€ AE et 20,11 M�
 La dépense de carburant est inférieure de 0,83 M€ en AE et 0,50 M€ en CP par rapport aux crédits prévus en loi de finance initiale (3,62 M€ en AE et en CP). Elle s'élève à 2,79 M€ en AE et à 3,12 M€ en CP. Cette sous-consommation s’explique par la baisse significative du coût du carburant en 2016.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Maintien en condition opérationnelle (MCO) des hélicoptères (21,54 M€ en AE et 20,78 M€ en CP)
 
@@ -5313,7 +5181,6 @@ En 2016, la consommation s'élève à 8,71 M€ AE et 8,11 M€ CP pour une pré
 -0,08 M€ en AE et 6,90 M€ en CP ont été consommés sur l'investissement des opérations en AOT de la gendarmerie pour une prévision de 1,03 M€ en AE et 10,24 M€ en CP.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 139 -->
 
 L'écart constaté entre la prévision et la consommation (-1,11M€ en AE et -3,34 M€ en CP) s'explique par la consommation de 1,30 M€ en AE et 3,30 M€ en CP initialement prévue sur les loyers AOT au titre des dépenses du propriétaire mais dont l’imputation a été réalisée sur les loyers AOT de titre 3, suite à une modification des normes comptables de l’État. Constructions domaniales (16,02 M€ en AE et 11,90 M€ en CP)
 
@@ -5338,7 +5205,6 @@ La consommation de crédits constatée sur cette unité de budgétisation (4,48 
 En application du décret n° 93-130 du 28 janvier 1993, une subvention d'investissement peut être accordée aux collectivités territoriales qui financent des opérations immobilières de construction de casernements de gendarmerie. Cette aide en capital représente 20 % du montant des coûts plafonds pour les opérations réalisées par les communes dont la population est inférieure ou égale à 10 000 habitants et qui ne bénéficient pas du concours financier d’une ou plusieurs autres collectivités territoriales. Le programme est alors limité à 20 EUL (équivalents unité-logement). Elle est de 18 % dans les autres cas, le programme ne pouvant alors excéder 40 EUL. Le coût de référence utilisé pour le calcul de la subvention est le coût-plafond de l’EUL. Cet EUL correspond à un logement nu pour 75 % et à une quote-part de locaux de service et techniques pour 25 %. Il est compté un EUL par gendarme d'active et un EUL par fraction de 3 gendarmes adjoints volontaires. Revalorisé trimestriellement selon l’indice INSEE du coût de la construction (ICC), ce coût-plafond est fixé au 21 décembre 2014 à 187 793 € pour le cas général et à 205 056 € pour l’Île-de-France, les îles et les départements, régions et collectivités d’outre-mer. L'autorisation d'engagement correspond au montant de subvention attribué à la collectivité territoriale, sur demande de celle-ci, avant le début des travaux. L’autorisation revêt un caractère définitif. Les crédits de paiement correspondent au paiement des engagements antérieurs à 2014. Les modalités de paiement peuvent prendre deux formes. La première est un paiement en deux fractions : les deux tiers sont réglés à la mise hors d’eau des bâtiments et le tiers restant à la livraison. La seconde est un paiement global à la livraison.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les dépenses de titre 6 consacrées à l’immobilier s'élèvent à 6,16 M€ en AE et 6,38 M€ en CP pour une prévision de consommation de 6,00 M€ en AE et 8,90 M€ en CP. L'écart constaté de -2,52 M€ en CP s’explique par une baisse des dépenses réalisées dans le cadre du reste à payer.
 
@@ -5374,7 +5240,6 @@ En 2016, 21 projets ont été engagés et ont bénéficié des financements suiv
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PROGRAMME 207 -->
 
 # Sécurité et éducation routières
 
@@ -5390,7 +5255,6 @@ En 2016, 21 projets ont été engagés et ont bénéficié des financements suiv
 <!-- /sommaire -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Sécurité et éducation routières Programme n° 207 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5417,7 +5281,6 @@ Les mesures arrêtées et aujourd’hui mises en œuvre soulignent à la fois un
 Les mesures arrêtées et aujourd’hui mises en œuvre soulignent à la fois une plus grande fermeté des pouvoirs publics face à des comportements inacceptables, tout en affirmant une approche nouvelle du déplacement routier, qui doit tenir compte des nouvelles technologies mais aussi répondre aux aspirations légitimes des Français en matière d’acceptabilité des contraintes et d’égalité devant la règle.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Sécurité et éducation routières Programme n° 207 143 -->
 
 En termes de résultats, l'année 2016 s’inscrit dans la stabilisation. En effet, selon les premières estimations pour 2016 de l’Observatoire national interministériel de sécurité routière (ONISR), 3 469 personnes ont perdu la vie sur la route, soit 8 victimes de plus par rapport à 2015 (+0,2 %). Ces résultats doivent cependant être replacés dans le contexte plus large de ces cinq dernières années. Depuis 2012, une diminution de -12,5 % du nombre de tués sur la route a été enregistrée. Il y a eu ainsi en 2016, près de 500 victimes en moins qu’en 2011, ce sont donc près de 500 vies préservées en plus. S’agissant des accidents corporels, ils s’élèvent à 57 251 contre 56 603 en 2015 (+1,1 %, +648) et 65 024 en 2011 (-12 %, -7 773).Le nombre de personnes blessées est estimé à 72 199 en 2016 contre 70 802 en 2015 (+2 %, +1 397) et 81 251 en 2011 (-11,1 %, -9 052). Les résultats définitifs seront connus au printemps 2017 et déclinés selon les types d’usagers de la route.
 
@@ -5436,7 +5299,6 @@ Pour atteindre cet objectif, l’activité des inspecteurs du permis de conduire
 Enfin, l’État veille à moderniser et à consolider les outils informatiques mis à la disposition des inspecteurs et délégués du permis de conduire et de la sécurité routière, tant en termes de système d’information que de matériel, pour améliorer le service public du permis de conduire. Les inspecteurs sont désormais équipés de nouvelles tablettes permettant de moderniser le passage de l’examen pratique.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Sécurité et éducation routières Programme n° 207 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5453,7 +5315,6 @@ Enfin, l’État veille à moderniser et à consolider les outils informatiques 
 ### INDICATEUR 2.3 Taux de conducteurs novices parmi les conducteurs impliqués dans un accident corporel
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et éducation routières Programme n° 207 145 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5487,7 +5348,6 @@ En revanche, la mortalité 2016 des motocyclistes serait stable (- 2 tués), et 
 Les résultats définitifs seront connus en mai 2017 et déclinés par type d’usagers de la route.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Sécurité et éducation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 2
 
@@ -5533,7 +5393,6 @@ Source ces données : DSCR Mode de calcul : le numérateur (coût total) intègr
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et éducation routières Programme n° 207 147 -->
 
 ### INDICATEUR 2.3 Taux de conducteurs novices parmi les conducteurs impliqués dans un accident corporel
 
@@ -5566,7 +5425,6 @@ Le coût unitaire d’obtention du permis de conduire pour l’administration es
 Le montant des dépenses prises en compte est en hausse par rapport à 2015 (+2,1 % entre 2015 et 2016) notamment en raison du recrutement exceptionnel d’inspecteurs du permis de conduire et de la sécurité routière sur l’exercice 2016. Il reste toutefois inférieur à la prévision actualisée 2016.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Sécurité et éducation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 L’offre de places d’examen pratique du permis de conduire a augmenté depuis 2014 (+8 %) grâce à la mise en œuvre de la réforme du permis de conduire annoncée par le ministre de l’intérieur en juin 2014 visant, notamment, à recentrer l’activité des inspecteurs du permis de conduire sur le passage des examens pratiques B pour augmenter le nombre de places d’examen et, par voie de conséquence, le nombre de permis délivrés. Cette réforme a été renforcée par l’externalisation de l’épreuve théorique générale du permis qui a débuté en juin 2016. En revanche, le nombre de permis délivrés a diminué entre 2015 et 2016 (-1 %), en raison de la baisse du taux de réussite à l’examen pratique sur cette période.
 
@@ -5577,7 +5435,6 @@ Les conducteurs novices sont généralement considérés comme les personnes les
 Les données pour 2016 ne seront connues qu’à partir de mai 2017.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et éducation routières Programme n° 207 149 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5620,7 +5477,6 @@ Les données pour 2016 ne seront connues qu’à partir de mai 2017.
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5657,7 +5513,6 @@ Les données pour 2016 ne seront connues qu’à partir de mai 2017.
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et éducation routières Programme n° 207 151 -->
 
 <!-- tableau id=p151-t237 pages=151 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5693,7 +5548,6 @@ Les données pour 2016 ne seront connues qu’à partir de mai 2017.
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5737,7 +5591,6 @@ Les données pour 2016 ne seront connues qu’à partir de mai 2017.
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et éducation routières Programme n° 207 153 -->
 
 <!-- tableau id=p153-t138 pages=153 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -5748,7 +5601,6 @@ Les données pour 2016 ne seront connues qu’à partir de mai 2017.
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5798,7 +5650,6 @@ Au cours de la gestion 2016, sont intervenus les mouvements réglementaires suiv
 - arrêté du 29 mars 2016 portant report de crédits (crédits budgétaire hors AE affectées non engagées) : 239 373 € en AE et 600 000 € en CP ;
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 155 -->
 
 - décret n° 2015-1545 du 2 juin 2016 portant annulation de crédits à hauteur de 4 062 505 € en AE et en CP, ces annulations ayant été permises par la rationalisation des dépenses de communication ainsi que par des économies sur le permis à un euro par jour (baisse des taux d’intérêt) ;
 
@@ -5831,7 +5682,6 @@ Les reports, hors fonds de concours et AE affectées non engagées, ont été «
 Les crédits de la réserve de précaution et du « surgel » ont été annulés par le décret n° 2016-1652 du 2 décembre 2016 portant annulation de crédits à titre d’avance.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p156-t161 pages=156 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5867,7 +5717,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 +reports 2015 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 157 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5890,7 +5739,6 @@ Ces restes à payer se ventilent ainsi :
 Ils seront réglés en 2017.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5924,7 +5772,6 @@ Par ailleurs, lors de la phase de budgétisation, la distinction entre les diff�
 Les observatoires locaux participent, avec l’appui des outils de connaissance de l’insécurité routière, à la qualité et à l’exploitation du fichier accidents, aux mesures de l’exposition au risque et à l’observation des comportements, à l’analyse de l’accidentologie au niveau départemental, à la diffusion de la connaissance, à la définition des actions locales et à leur évaluation. Des délégations de crédits sont faites aux responsables des BOP régionaux du programme pour la prise en charge du fonctionnement de ces observatoires locaux.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 159 -->
 
 - L’Observatoire national interministériel de sécurité routière (ONISR) : 17 123 € en AE et 1 440 € en CP
 
@@ -5961,7 +5808,6 @@ Ce poste permet la prise en charge des dépenses suivantes :
 Des dépenses d’investissement ont été imputées sur le poste « Études de recherche du réseau scientifique et technique » au titre de l’acquisition de logiciels informatiques pour la mise en œuvre du projet TEnet (transports exceptionnels).
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p160-t150 pages=160 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5996,7 +5842,6 @@ Une partie des cotisations de la DSCR à divers organismes œuvrant dans le doma
 Les données ci-dessus ne tiennent pas compte des erreurs d’imputation comptable commises en gestion 2016 ni de l’impact des retraits d’AE opérés après clôture d’engagements juridiques antérieurs à 2016. Après correction, le montant des dépenses relevant en réalité de l’action 02 est de 11 479 795 € en AE et de 12 573 747  € en CP. L’écart entre la prévision initiale en LFI et la consommation s’explique principalement par les différentes annulations de crédits intervenues au cours de l’exercice 2016 et qui, tous titres confondus, atteignent un montant de 3 417 051 € en AE et 2 323 099 € en CP.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 161 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6044,7 +5889,6 @@ Des actions spécifiques ont aussi été développées sur les thématiques 2 RM
 - études ou sondages en appui des actions de communication.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### 2. Actions locales et partenariats : 3 474 979 € en AE et 3 311 379 € en CP
 
@@ -6077,7 +5921,6 @@ Après correction, les dépenses d’investissement relevant de l’action 02 s�
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 163 -->
 
 Après corrections, le montant des dépenses d’intervention considérées comme relevant, en 2016, de l’action 02 est estimé à 3 541 728 € en AE et à 3 560 005 € en CP. Comme évoqué supra, la distinction entre titre 3 ou titre 6 des dépenses relatives aux actions PDSAR n’est pas faite au stade de la budgétisation, la répartition évolue donc au cours de la gestion, ce qui génère des écarts entre la LFI et l’exécution. 1. Plans départementaux d’actions de sécurité routière : 3 155 391 € en AE et 3 173 668 € en CP
 
@@ -6109,7 +5952,6 @@ Après corrections, le montant des dépenses relevant en réalité de l’action
 L’écart entre la prévision initiale en LFI et la consommation s’explique principalement par les différentes annulations de crédits intervenues au cours de l’exercice 2016 et qui, tous titres confondus, atteignent un montant de 2 692 872 € en AE et 4 407 002  € en CP sur l’action 3.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6146,7 +5988,6 @@ Les données ci-dessus ne tiennent pas compte des erreurs d’imputation comptab
 - Formation initiale des DPCSR et IPCSR : 1 562 452 € en AE et 1 036 560 € en CP Il s'agit des dépenses relatives à la formation initiale post-concours des délégués au permis de conduire et à la sécurité routière (DPCSR) et des inspecteurs du permis de conduire et de la sécurité routière (IPCSR) assurée dans le cadre de deux conventions signées avec l'institut national de sécurité routière et de recherches (INSERR). En 2016, 9 DPCSR et 46 IPCSR ont suivi cette formation initiale.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 165 -->
 
 Le coût moyen de la formation initiale pour un DPCSR est de 28 274 € et pour un IPCSR de 25 656 €. Ces coûts n’intègrent pas les frais de déplacement des stagiaires qui sont comptabilisés ci-dessus dans les frais de déplacement des cellules éducation routière des services déconcentrés d’affectation.
 
@@ -6188,7 +6029,6 @@ Après correction, le montant des dépenses d’investissement considérées com
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Après correction, le montant des dépenses d’intervention considérées comme relevant, en 2016, de l’action 03 est estimé 2 851 997 € en AE et à 2 534 292 € en CP. 1. Permis à un euro par jour : 2 851 997 € en AE et 2 534 292 € en CP
 
@@ -6230,7 +6070,6 @@ Lors de l’élaboration du PAP, l’ensemble des crédits destinés à ces opé
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 167 -->
 
 <!-- tableau id=p167-t130 pages=167 -->
 - **Titre** : Les centres concernés par les dépenses présentées ci-dessus figurent dans le tableau ci-dessous.
@@ -6259,7 +6098,6 @@ Lors de l’élaboration du PAP, l’ensemble des crédits destinés à ces opé
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PROGRAMME 161 -->
 
 # Sécurité civile
 
@@ -6275,7 +6113,6 @@ Lors de l’élaboration du PAP, l’ensemble des crédits destinés à ces opé
 <!-- /sommaire -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité civile Programme n° 161 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6294,7 +6131,6 @@ L’année 2016 a été une année d’intense activité pour la DGSCGC, aussi b
 La saison « feux de forêt » 2016 a été particulièrement intense au mois d’août en raison de températures élevées et d’une pluviométrie déficitaire. Les incendies les plus importants se sont développés dans la région méditerranéenne, confrontée à une situation de risque météorologique très élevé résultant d’une sécheresse extrême dans certains secteurs soumis à des régimes de vents violents. Les surfaces brûlées recensées se sont établies à 12 100 hectares en 2016 et sont nettement supérieures à la moyenne décennale établie à cette date (5 100 hectares, 3 050 hectares en 2015). Une telle situation n’avait pas été atteinte depuis 2005 (17 300 hectares). Outre la végétation, de nombreuses infrastructures ont été touchées par les feux (150 bâtiments touchés lors du seul feu de Rognac, près d’une trentaine de ceux-ci ont été détruits). Du fait du niveau de danger élevé, le dispositif de renfort national a été fortement sollicité pour soutenir les moyens locaux. 280 interventions des avions bombardiers d’eau ont été effectuées (dans plus d’une centaine de cas à l’occasion de missions de guet aérien armé), dont une trentaine en Nouvelle-Aquitaine. Avec 7 937 heures de vol sur l’année, dont 3 764 heures en intervention pour les feux de forêts (47,42 %), l’activité des avions de la sécurité civile s’établit à un niveau supérieur à la moyenne décennale. On notera que ce total a été réalisé malgré une immobilisation de la flotte Canadair pendant une semaine début août. Lors de ces missions, 1 750 tonnes de produit retardant ont été consommées. Les détachements des formations militaires de sécurité civile (FORMISC) ont pour leur part été engagés à plus de 130 reprises durant l’été et ont effectué près de 500 missions de quadrillage du terrain.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Programme n° 161 Sécurité civile 171 -->
 
 Enfin, des colonnes de renfort de sapeurs-pompiers ont été déployées à titre prévisionnel (près de 50 % du total) ou curatif pour renforcer les dispositifs locaux. Les zones Est, Nord, Ouest, Sud-Est, Sud-Ouest et Île-de-France ont ainsi été mobilisées pour renforcer les moyens méditerranéens. Cette mobilisation représente un volume de 19 400 hommes-jours. Depuis 2003, leur engagement n’avait pas été aussi important.
 
@@ -6323,7 +6159,6 @@ Plusieurs grands projets ont été poursuivis en 2016 tels que le développement
 Au titre de sa mission de gestion des crises, la DGSCGC a poursuivi son travail d’animation interministérielle et a fortement contribué à l’amélioration de l’organisation et du fonctionnement de la cellule interministérielle de crise, lorsqu’elle est activée par le Premier ministre au sein du centre de crise Beauvau, lors des crises majeures (inondations de mai-juin 2016, suivi de l’Euro 16, attentat du 14 juillet, suivi du démantèlement de la jungle de Calais…).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité civile Programme n° 161 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 L’amélioration de la prise en compte des nouveaux risques et nouvelles menaces par les différents acteurs concernés fait partie des objectifs assignés à la DGSCGC. C’est l’objet de la feuille de route commune « post-attentats » des ministères de l’intérieur et de la santé comportant 12 actions prioritaires, dont 10 ont été réalisées et 2 sont toujours en cours. Dans le même ordre d’idée, la généralisation du « contrat territorial de réponse aux risques et aux effets des menaces » (CoTRRiM) a été décidée par le Premier ministre fin 2016. Outil interministériel, interacteurs et intersectoriels, à la main des préfets de département et de zone de défense et de sécurité, le CoTRRiM permet l’analyse partagée des risques et des effets potentiels des menaces entre l’ensemble des acteurs de la gestion des crises, ainsi que des réponses capacitaires associées. Enfin, les travaux pour la construction d’une capacité nationale d’intervention à bord des navires (CAPINAV) copilotés par la direction générale et l’état-major de la marine ont abouti par le décret portant création de la CAPINAV du 2 novembre 2016.
 
@@ -6338,7 +6173,6 @@ Par ailleurs, en 2016, a été publié la loi n° 2016-1867 du 27 décembre 2016
 La DGSCGC, soucieuse de s’adapter aux nouveaux enjeux, a poursuivi, en 2016, les chantiers de réorganisation structurelle ou organisationnelle.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Programme n° 161 Sécurité civile 173 -->
 
 S’agissant des moyens aériens, le maintien en condition opérationnelle (MCO) de tous les avions de la sécurité civile est désormais assuré via un support juridique unique depuis le 1 er février 2016. Par ailleurs, les travaux de la nouvelle base de sécurité civile de Nîmes se sont poursuivis dans le respect du calendrier budgétaire initial, en cohérence avec l’objectif de transfert avant la saison feux 2017.
 
@@ -6377,7 +6211,6 @@ Enfin, les services centraux de la DGSCGC ont été réorganisés par l’arrêt
 ### INDICATEUR 4.1 Taux d'adhésion des SDIS à l'infrastructure complémentaire Acropole-Antarès
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6442,7 +6275,6 @@ En 2016, durant la période de référence, 10 400 ha de végétation ont été 
 Cette situation s’explique par l’intensité du danger météorologique qui a prévalu sur le littoral méditerranéen : sécheresse intense qui, dans certains secteurs (Roussillon, Languedoc occidental, vallée du Rhône, littoral varois), a atteint un niveau record, vents violents fréquents dans les vallées du Rhône et de l’Aude, fortes chaleurs. Le niveau de danger mesuré par Météo France n’avait pas été atteint depuis 2004 : le cumul des secteurs classés en risques très sévères ou exceptionnels s’élève à 949 alors qu’il est en moyenne sur les 10 derniers étés de 338.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 175 -->
 
 La suspension de l’exploitation de la flottille de 12 CL415 de la sécurité civile pour procéder à des vérifications à la suite d’un accident survenu à l’un des appareils qui la compose et sa remise en service progressive, a également pénalisé durant la première partie du mois d’août la réponse du dispositif d’intervention, alors même que les risques étaient particulièrement élevés.
 
@@ -6491,7 +6323,6 @@ Cet indicateur permet de mesurer la capacité des hélicoptères de la sécurit�
 Source des données : Les données sont issues de l’exploitation informatisée des comptes rendus de vol (CRV) établis par les pilotes à l’issue de chaque mission.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Mode de calcul :
 
@@ -6528,7 +6359,6 @@ La hausse constatée en 2016 s’explique par une optimisation des moyens mis à
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 177 -->
 
 Commentaires techniques
 
@@ -6586,7 +6416,6 @@ Nombre total d’interventions des équipes non prépositionnées
 Pour la lisibilité de l’historique celui-ci a été converti, par soustraction des anciennes valeurs prises par l’indicateur à 100 % (exemple : le premier sous-indicateur qui prenait la valeur de 7 % en 2011 (cf. RAP 2012 et PAP 2013), il doit être converti en 93 % (100-7) pour être comparable aux valeurs 2013 à 2015).
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6627,7 +6456,6 @@ Nombre total de sapeurs-pompiers (SDIS, BSPP, BMPM, Moyens nationaux) soit 250 0
 Le déploiement d’ANTARES évolue favorablement, les SDIS rejoignant progressivement l’infrastructure nationale partageable des transmissions (INPT). Au 31 décembre 2016, 82 SDIS étaient raccordés à l’INPT et en avaient l’usage opérationnel. Le taux d’adhésion des SDIS, qui s’élève à 87,7 % pour 2016, est légèrement inférieur à la prévision dans la mesure où les SDIS rejoignent l’INPT sur le fondement de leur autonomie de gestion, l’État ne pouvant les y contraindre.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 179 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6674,7 +6502,6 @@ Le déploiement d’ANTARES évolue favorablement, les SDIS rejoignant progressi
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6713,7 +6540,6 @@ Le déploiement d’ANTARES évolue favorablement, les SDIS rejoignant progressi
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 181 -->
 
 <!-- tableau id=p181-t237 pages=181 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6756,7 +6582,6 @@ Le déploiement d’ANTARES évolue favorablement, les SDIS rejoignant progressi
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6798,7 +6623,6 @@ Le déploiement d’ANTARES évolue favorablement, les SDIS rejoignant progressi
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 183 -->
 
 <!-- tableau id=p183-t138 pages=183 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -6853,7 +6677,6 @@ Le déploiement d’ANTARES évolue favorablement, les SDIS rejoignant progressi
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p184-t138 pages=184 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -6864,7 +6687,6 @@ Le déploiement d’ANTARES évolue favorablement, les SDIS rejoignant progressi
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 185 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -6888,7 +6710,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6935,7 +6756,6 @@ Les crédits du PLF ont été modifiés par trois amendements gouvernementaux se
 - une majoration non-reconductible de 327 600 € en AE et en CP au titre des réserves parlementaires de l’Assemblée nationale et du Sénat.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 187 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -6984,7 +6804,6 @@ Les attributions de produits s’élèvent à 414 380 € :
 - 306 552 € au titre de la rémunération des services rendus par la DGSCGC.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p188-t138 pages=188 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -7036,7 +6855,6 @@ Sur le titre 2, la réserve de précaution s’élevait à 0,5 % des crédits al
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 189 -->
 
 L’ETPT annuel moyen est de 2 379 pour un plafond de 2 402 ETPT en 2016, soit un écart au plafond d’emplois de -23 ETPT.
 
@@ -7080,7 +6898,6 @@ Le schéma d’emplois initial de - 10 ETP présenté en PLF a été revu à la 
 - pour les personnels relevant du corps d’encadrement et d’application de la police nationale, 4 départs ont été réalisés pour une prévision de 20.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 S’agissant des primo-recrutements, 248 ETP sont concernés, principalement chez les personnels militaires au titre des recrutements des VDAT. Pour les personnels administratifs et techniques, ces recrutements correspondent aux entrées suite à la réussite d’un concours ou à des recrutements de contractuels. Enfin, pour les personnels relevant du corps d’encadrement et d’application de la police nationale, les 3 primo-recrutements correspondent à l’arrivée de 3 emplois réservés d’anciens personnels militaires.
 
@@ -7123,7 +6940,6 @@ Sont comptabilisés dans la rubrique « autres » les personnels des services d�
 La réorganisation de l’administration centrale de la direction générale de la sécurité civile et de la gestion des crises, intervenue par arrêté du 23 novembre 2016, n’a pas produit ses effets au cours de l’année. La répartition par action et par catégorie d’emplois présentée ci-dessous ne prend pas en compte les mouvements de personnels y afférent.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 191 -->
 
 La répartition est la suivante :
 
@@ -7192,7 +7008,6 @@ Le montant de l’allocation pour le retour à l’emploi exécuté au titre de 
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n° 2008-539 du 6 juin 2008, a été versée à 222 agents relevant du programme 161 pour un coût total de 191 880 €.
 
@@ -7229,7 +7044,6 @@ La ligne « dont autres » de la rubrique « autres variations des dépenses de 
 - le remboursement par le programme gendarmerie nationale de la rémunération de personnels rémunérés à tort en 2016 pour -0,02 M€.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 193 -->
 
 <!-- tableau id=p193-t136 pages=193 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -7285,7 +7099,6 @@ Pour les personnels relevant du corps d’encadrement et d’application, le co�
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L’enveloppe catégorielle annuelle exécutée en 2016 pour les personnels affectés sur le programme au titre des mesures statutaires et indemnitaires est de 877 965 € hors CAS Pensions. L’enveloppe catégorielle prévue en LFI était de 245 808 €, soit une différence de 679 357 € en raison de mesures nouvelles intervenues en gestion.
 
@@ -7308,7 +7121,6 @@ Les mesures concernant les personnels actifs de la police nationale affectés su
 - l’adaptation de la nouvelle grille indiciaire des corps d’encadrement et d’application, prévue pour un montant de 26 479 €, a été exécutée pour un montant de 38 295 € en raison d’un plus grand nombre de personnels concernés eu égard aux recrutements opérés en 2016.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 195 -->
 
 En outre, un complément, non prévu en LFI, de 100 € par agent a été versé à titre exceptionnel dans le cadre du complément indemnitaire annuel. Le montant total pour le programme est de 26 200 € pour 262 personnels concernés.
 
@@ -7339,7 +7151,6 @@ La commande publique relative au programme ANTARES s’appuie sur deux marchés 
 À ce stade, le programme est entré dans sa phase de généralisation à l’ensemble du territoire. Fin 2012, les collectivités territoriales ont équipé 70 % des SDIS de terminaux ANTARES et, en 2013, le taux de migration a été de 79 %, conformément au plan de montée en charge du dispositif. Fin 2014, le taux d’adhésion s’est élevé à 81,9 %, soit un taux légèrement supérieur à la prévision de 81,5 %. Pour 2015, le taux d’adhésion est de 83,5 %, et pour 2016, il s’élève à 87,7 %.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Concernant les optimisations et compléments de couverture radio en métropole, la situation à la fin 2016 est la suivante :
 
@@ -7369,7 +7180,6 @@ L’écart entre les montants mentionnés dans la loi de finances initiale et le
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 197 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -7417,7 +7227,6 @@ Le principe essentiel est celui de la redondance et de la multi-diffusion de l�
 En 2016, le déploiement des sirènes sur le territoire s’est poursuivi avec l’installation de 400 sirènes, soit 903 sites mis en place au total, soit près de la moitié de la vague 1.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les travaux de vérification d’aptitude au bon fonctionnement du logiciel pilote se sont poursuivis ainsi que les différentes phases de test. La phase de vérification de service régulier (VSR) et le début de la mise en production sont prévus en 2017.
 
@@ -7452,7 +7261,6 @@ Son développement et sa mise en production ont pu être financés grâce à des
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 199 -->
 
 <!-- tableau id=p199-t161 pages=199 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -7488,7 +7296,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 +reports 2015 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7497,7 +7304,6 @@ Les CP consommés en 2016 sur les engagements antérieurs à 2016 sont en hausse
 L’augmentation de l’estimation du montant maximal des CP nécessaires après 2017 pour couvrir les engagements non couverts au 31 décembre 2016 est principalement due à la consommation de CP du marché MCO des avions.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 201 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7533,7 +7339,6 @@ L’action 11 « Prévention et gestion de crises » comprend :
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les crédits de fonctionnement de l’action 11 s’élèvent à 16,13 M€ en AE et 16,25 M€ en CP et ont servi à financer les dépenses relatives :
 
@@ -7582,7 +7387,6 @@ En 2016, 5 480 agents des services de l’État ont bénéficié d’une séquen
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 203 -->
 
 Enfin, le CNCMFE a diversifié son offre par la réalisation d’une formation décentralisée au profit des préfectures accueillant l’Euro 2016. Il prépare une offre ouverte aux personnels des préfectures (SIDPC) et au corps préfectoral pour renforcer la cohésion de l’ensemble de ses actions et enregistrer déjà de nouvelles demandes suite notamment aux attentats de 2015 et 2016. Les dépenses totales imputées tous titres confondus sur le programme 161 représentent 0,41 M€ en AE et 0,22 M€ en CP, dont notamment 0,08 M€ en AE et en CP pour le déménagement du centre dans les locaux de l’école nationale supérieure des officiers de sapeurs pompiers. Cette somme correspond à la contribution nette du programme 161 après remboursement des autres contributeurs.
 
@@ -7609,7 +7413,6 @@ L’utilisation de produits retardants, notamment aériens, constitue un des pil
 Ce protocole est conçu pour faire face à une aggravation des risques « feux de forêts » dans la zone méditerranéenne (régions Provence-Alpes-Côte-d’Azur, Languedoc-Roussillon, Corse et départements de l’Ardèche et de la Drôme). Il permet la mise à disposition par le ministère de la défense de moyens militaires au profit du ministère de l’intérieur, en complément des formations militaires de la sécurité civile. En application de ce protocole, les moyens sont mis à disposition du préfet de zone Sud, en fonction du niveau de risque. Les effectifs mis à disposition peuvent atteindre une cinquantaine de militaires qui contribuent au quadrillage du terrain en Corse, assurent des missions de génie opérationnel sur le terrain et permettent d'engager 3 hélicoptères pour le transport de personnels en terrain accidenté (mission que les moyens aériens propres au ministère de l’intérieur ne peuvent pas assurer, du fait de leurs caractéristiques techniques). La contribution du ministère de l’intérieur prévue en LFI 2016 sera finalement versée en gestion 2017.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Colonnes de renfort (72 676 € en AE et 75 360 € en CP)
 
@@ -7638,7 +7441,6 @@ Ces dépenses concernent la partie fonctionnement des acquisitions de véhicules
 Ces montants correspondent à des erreurs d’imputation.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 205 -->
 
 <!-- tableau id=p205-t164 pages=205 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -7679,7 +7481,6 @@ Ces crédits ont été consacrés à la partie immobilisable des systèmes d’i
 Les dépenses d’intervention de l’action 11 s’élèvent à 7,58 M€ en AE et 6,59 M€ en CP.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L’écart avec la LFI s’explique principalement parla forte activité opérationnelle causée par les inondations survenues au printemps et par l’intensité des feux de forêts.
 
@@ -7706,7 +7507,6 @@ En complément de son action opérationnelle, l’État participe financièremen
 - le développement des systèmes d’information géographique (SIG) (0,25 M€ en AE et en CP) : un SIG « défense de la forêt contre l’incendie » est développé en zone Sud grâce à une démarche fédératrice associant les principaux utilisateurs. Le ministère de l’intérieur contribue à hauteur de 25 % au financement de ce service, qui apporte une plus-value déterminante à l’appréciation des risques et à la capitalisation des données sur le risque « feu de forêts ». Il contribue également au financement du service de même nature, mis en place en zone Sud-Ouest, par le GIP ATEGERI (groupement d’intérêt public aménagement du territoire et gestion des risques).
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 207 -->
 
 ### Transfert au profit du service hydrographique et océanographique de la marine (SHOM) (100 000 € en AE et en CP)
 
@@ -7732,7 +7532,6 @@ L’action 12 « Préparation et Interventions spécialisées des moyens nationa
 - La sous-action 3 « Préparation et intervention des moyens nationaux aériens – Hélicoptères » présente l’activité de secours à personne par hélicoptère en milieux difficiles (littoral, montagne) ;
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - La sous action 4 « Préparation et intervention des moyens nationaux du déminage » englobe les missions de neutralisation et de destruction des munitions de guerre, les interventions sur objets suspects, la sécurisation des voyages officiels et des grands rassemblements, les missions d’expertise au bénéfice des autorités judiciaires ou la réalisation de missions de sensibilisation ou de formation au bénéfice des services spécialisés français ou étrangers ;
 
@@ -7770,7 +7569,6 @@ L’ensemble du support du maintien en condition opérationnel (MCO) des quatre 
 - la prise en compte de plusieurs incidents d’exploitation et consignes de navigabilité. Flotte hélicoptère (19,05 M€ en AE et 20,34 M€ en CP) La flotte de la sécurité civile se compose de 35 EC145. Le groupement d’hélicoptères possède la capacité technique pour assurer l’essentiel de la maintenance en ligne et en atelier de ces 35 appareils. Le marché MCO hélicoptères est principalement composé d’un support logistique (approvisionnement et réparation des pièces de rechange) et du support (logistique et réparation) des moteurs. Dans un souci de rationalisation, la DGSCGC s’est associée avec le ministère de la défense, au travers de la SIMMAD, pour l’animation de l’ensemble des contrats MCO, afin de mutualiser les coûts de fonctionnement avec la gendarmerie nationale pour les cellules et avec toutes les flottes d’État pour les moteurs et pour d’autres équipements optionnels. L’exercice 2016 se caractérise par une diminution de 2,3 % des heures de vol réalisées par rapport à 2015.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 209 -->
 
 L’écart constaté avec les prévisions de la LFI 2016 (41,6 M€ en AE et 27,2 M€ en CP) s’explique notamment par :
 
@@ -7801,7 +7599,6 @@ Cette dépense correspond à l’acquisition de matériels spécialisés pour le
 Ces crédits participent directement à l’activité opérationnelle des services du déminage (destruction des munitions collectées et réduction des stocks pour la sécurité des intervenants et de la population). Les capacités de destruction des munitions historiques par le bureau du déminage, qui dispose en propre de très peu de terrains de destruction dépendent étroitement des créneaux de tir accordés par les autorités militaires. Le classement des munitions historiques en déchets et l’application du décret 2013-814 du 11 septembre 2013 modifiant la nomenclature des installations classées pour la protection de l’environnement ont entraîné le classement des terrains de destructions en installations de traitement de déchets de produits explosifs soumises à la rubrique 2793-3, alors qu’ils étaient auparavant régis par le régime de champ de tir. Ceci implique de déposer un dossier de demande d’autorisation d’exploiter pour chaque terrain. Cette disposition, longue et coûteuse, conditionne le renouvellement des conventions avec le ministère de la défense. Actuellement, les sites de Souge et de Fontevraud ne sont plus accessibles. Le polygone de destruction du camp de Canjuers n’est quant à lui plus accessible, en raison du changement d’activité de cette zone (entraînement des forces et ciblerie mobile).
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Gestion de crises / grands rassemblements (420 722 € en AE et 423 439 € en CP)
 
@@ -7826,7 +7623,6 @@ Cette ligne budgétaire comprend les dépenses immobilières de l’occupant, pr
 Ces crédits couvrent le paiement des formations de maintien des compétences ainsi que les contrôles médicaux obligatoires au profit des pilotes, des démineurs, des agents des ESOL et des militaires des UIISC afin de permettre l’exécution des missions en toute sécurité. Ces crédits ont également couvert le paiement de formations initiales pour les 26 nouveaux démineurs recrutés en 2016, dont 15 au titre du Pacte de sécurité.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 211 -->
 
 ### Fonctionnement de la réserve nationale (1 197 526 € en AE et 886 206 € en CP)
 
@@ -7863,7 +7659,6 @@ Le budget prévu initialement (0,1 M€) est une évaluation théorique des inte
 L’ESCRIM (élément de sécurité civile rapide d’intervention médicale) est un hôpital de campagne projetable sur le lieu d’une catastrophe ou d’un sinistre de grande ampleur. Il est principalement composé de deux ensembles indissociables : le détachement d’appui médical et d’hospitalisation (DAMHO) et le détachement d’appui chirurgical (DAC) dont les matériels ont été principalement acquis par l’État soit directement, soit par une subvention versée au SDIS 30. Les dépenses imputées en titre 3 sont consacrées aux acquisitions non-immobilisables et au fonctionnement (maintien en condition opérationnelle, exercices) de l’ESCRIM.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 82 526 € en AE et 81 439 € en CP correspondent à des erreurs d’imputation : il s’agit de dépenses de télécommunications ayant vocation à s’imputer sur l’action 14.
 
@@ -7923,7 +7718,6 @@ En ce qui concerne les UIISC, les consommations de cette ligne budgétaire corre
 - divers (dont équipement des infirmeries des unités, citernes souples, tronçonneuses, sacs de premier secours, aérocordage, etc.). Concernant le bureau du déminage, cette dotation a été utilisée pour l’acquisition de véhicules et de matériels sensibles. Ces matériels ont été pour partie, financés par les crédits du pacte de sécurité comme notamment, les tenues lourdes et légères, des brouilleurs de fréquences, gilets pare-balles et casques lourds.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 213 -->
 
 ### Modernisation et équipement des aéronefs (6 874 464 € en AE et 1 722 449 € en CP)
 
@@ -7959,7 +7753,6 @@ Les crédits d’intervention consommés en 2016 s’élèvent à 19 687 € en 
 L’action 13 « Soutien aux acteurs de la sécurité civile » correspond aux activités de coordination et de formation des autres acteurs de sécurité civile : services départementaux d’incendie et de secours (SDIS) et associations de sécurité civile.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La coordination des autres acteurs de la sécurité civile comprend :
 
@@ -8002,7 +7795,6 @@ Les crédits de fonctionnement de l’action 13 relative à la coordination des 
 Sur ces dépenses figurent la quote-part des services de secours au fonctionnement de l’infrastructure nationale partagée de transmission (INPT). Hors fonctionnement, ces montants incluent aussi la partie non-immobilisable des travaux d’optimisation du réseau ANTARES, le paiement de la dernière annuité du crédit-bail ANTARES (budgété en titre 5) et les travaux de maintenance adaptative (traitement de l’obsolescence) de l’INPT prévus dans le cadre du plan de modernisation de la sécurité intérieure (PMSI), et le paiement de la dernière annuité. Les trois derniers éléments sont suivis dans la partie « Grands projets informatiques ».
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 215 -->
 
 ### Activité de la direction des sapeurs-pompiers (265 383 € en AE et 332 074 € en CP)
 
@@ -8032,7 +7824,6 @@ Ces montants correspondent à des erreurs d’imputation relatives à des subven
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Projet ANTARES (6 638 812 € en AE et 6 976 967 € en CP)
 
@@ -8069,7 +7860,6 @@ Un régime d’indemnisation spécifique aux sapeurs-pompiers volontaires (RISP)
 Le fonds d’aide à l’investissement des SDIS, instauré par la loi de finances pour 2003, est destiné à soutenir ces établissements publics dans leurs efforts d’investissement en équipements et matériels. En 2016, c’est un montant de 0,36 M€ qui a été attribué aux SDIS en crédits de paiement. En effet, à partir de l’année 2003, l’État ayant pour objectif prioritaire d’améliorer la qualité de la couverture du réseau opérationnel des transmissions ANTARES, n’a inscrit aucune autorisation d’engagement au titre du FAI ; seuls des crédits de paiement ont été inscrits afin de permettre aux SDIS d’achever les opérations subventionnées au titre des exercices précédents. En 2016, le fonds était doté de 1,5 M€ en crédits de paiement ; toutefois, seuls 8 SDIS ont formulé des demandes de crédits de paiement pour un montant total de 0,36 M€.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 217 -->
 
 ### Participation de l’État au budget spécial de la ville de Paris – Brigade de sapeurs-pompiers (81 195 326 € en AE et en CP)
 
@@ -8100,7 +7890,6 @@ Subventions à des associations et organismes concourant à la mission de sécur
 Dotation en fonds propres au profit de l’ENSOSP (2 524 224 € en AE et en CP) 2,52 M€ ont été versés au titre de la participation de l’État au remboursement du capital de l’emprunt contracté par l’ENSOSP pour financer la construction de son implantation à Aix-en-Provence.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 883 € en CP correspondent à des dépenses de fonctionnement de l’INPT (erreur d’imputation).
 
@@ -8141,7 +7930,6 @@ Ces dépenses correspondent à la maintenance des réseaux des systèmes d’inf
 Ces crédits correspondent aux dépenses de téléphonie initialement prévues dans les dépenses de fonctionnement courant du PAP 2016.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 219 -->
 
 ### Informatique – radio (2 488 210 € en AE et 1 760 213 € en CP)
 

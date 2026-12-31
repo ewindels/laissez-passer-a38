@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -130,7 +129,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Pensions
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pensions Mission Présentation du compte PLR 2021 -->
 
 ## Présentation du compte
 
@@ -171,7 +169,6 @@ Le programme 742 retrace :
 Le programme 743 retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Pensions Mission 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -192,7 +189,6 @@ Le programme 742, « Ouvriers des établissements industriels de l’État »,
 Le programme 743, « Pensions militaires d’invalidité et des victimes de guerre et autres pensions » retrace les dépenses et recettes consacrées aux pensions militaires d’invalidité et des victimes de guerre et à d’autres allocations viagères. En 2021, la dépense du programme représentait 2,5 % de la dépense totale du CAS « Pensions ». Ce taux est décroissant : en 2016, il était de 3,5 %.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pensions Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### Graphique : Répartition entre programmes des dépenses du CAS « Pensions » en 2021 ( M€)
 
@@ -211,7 +207,6 @@ Sur la période 2012/2021, marquée notamment par la montée en charge du décal
 - Une augmentation temporaire en 2021 des dépenses liées à la compensation démographique inter-régimes (+313 M€ par rapport à 2020), du fait des effets de la crise sanitaire sur la masse salariale du secteur privé (cf. infra).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Pensions Mission 11 -->
 
 ##### Graphique : Répartition entre programmes des recettes du CAS « Pensions » en 2021 ( M€)
 
@@ -236,7 +231,6 @@ Par rapport à 2020, les recettes du compte ont diminué de 48 M€ (-0,1 %), 
 Le solde d’exercice du CAS Pensions est excédentaire en 2021 de 370 M€, ce qui porte le solde cumulé du CAS Pensions à 9 490 M€ à fin 2021.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pensions Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Le programme 741 est consacré aux régimes de retraite et d’invalidité des fonctionnaires de l’État et est alimenté essentiellement par des contributions et cotisations.
 
@@ -261,7 +255,6 @@ Trois taux de contribution de l’État-employeur sont distingués, en lien avec
 Le programme 741 reçoit également d’autres recettes : cotisations salariales et versements des affiliés pour le rachat d’années d’études, recettes de validations de services, reversement par la CNRACL des cotisations et contributions d’agents transférés aux collectivités locales dans le cadre du dispositif de neutralisation financière susmentionné.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Pensions Mission 13 -->
 
 Le programme 742 retrace les mouvements du régime spécial de retraite des ouvriers d’État et des rentes d'accident du travail d'une partie des ouvriers d’État (RATOCEM).
 
@@ -288,7 +281,6 @@ Ce programme présente la particularité de retracer des dépenses de pensions e
 En 2021, les pensions militaires d’invalidité et les retraites du combattant représentent 96,9  % de la dépense du programme.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pensions Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### Graphique : Ventilation des dépenses du programme 743 en 2021 ( M€)
 
@@ -307,7 +299,6 @@ L’obligation d’équilibre porte sur l’ensemble du compte. Toutefois, les d
 Note : L'année 2006 a donné lieu à une dépense exceptionnelle de 3 Md€ liée à la comptabilisation d'un mois supplémentaire de dépenses de pension (celles de décembre 2005), en lien avec la réforme comptable de la LOLF.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Pensions Mission 15 -->
 
 Les dépenses du CAS « Pensions » ont progressé fortement jusqu’en 2013 : en euros courants, elles sont passées de 46 475 M€ en 2007 à 55 602 M€ en 2013 (+3,0 % par an en moyenne). Toutefois, depuis 2014, cette progression est atténuée par les effets des réformes des retraites de 2003 et 2010, ainsi que par le décalage du calendrier de revalorisation des pensions et les mesures de sous-indexation intervenues en 2019 et 2020. Les impacts sur les dépenses du CAS « Pensions » des réformes sont présentés en détail dans le Rapport sur les pensions de retraite de la fonction publique (« Jaune Pensions ») annexé au PLF.
 
@@ -334,7 +325,6 @@ Source  : DGFIP \ Service des retraites de l’État ; Caisse des dépôts et 
 Note  : L’évolution des prix est mesurée à partir de l’indice des prix à la consommation des ménages hors tabac (France entière) de l’Insee. Les effectifs de pensionnés (droits directs et droits dérivés) comprennent les bénéficiaires de l’ATI. Les dépenses de pension et la pension moyenne sont présentées en euros courants. Les données détaillées sont présentées dans l’annexe statistique du « Jaune Pensions » annexé au PLF.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pensions Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Concernant le programme 742, l’augmentation des dépenses de pensions des ouvriers d’État est plus lente que celle du régime des PCMR (+1,9 % par an en moyenne depuis 1990, contre +3,7 % pour la fonction publique d’État sur la même période), en raison d’une diminution régulière des effectifs de pensionnés (-0,4 % en moyenne par an).
 
@@ -365,7 +355,6 @@ Depuis 2015, ces taux tiennent compte de la combinaison des augmentations prévu
 Concernant le programme 743, la spécificité de ses dépenses (pensions et allocations non soumises à cotisation) entraîne mécaniquement un ajustement des recettes provenant du budget général.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Équilibre du compte et recettes Pensions Mission 17 -->
 
 ## Équilibre du compte et recettes
 
@@ -410,7 +399,6 @@ Le montant correspondant au niveau du solde cumulé ne traduit par une immobilis
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pensions Mission Équilibre du compte et recettes PLR 2021 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -495,7 +483,6 @@ Le montant correspondant au niveau du solde cumulé ne traduit par une immobilis
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pensions Mission Équilibre du compte et recettes PLR 2021 -->
 
 ##### Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n° 1
 
@@ -508,7 +495,6 @@ L’exécution des recettes, à 57 290 M€, a été inférieure de 214 M€ s
 Ces lignes correspondent à la cotisation salariale (ou retenue pour pension) versée par l’ensemble des fonctionnaires civils, hors ceux employés par Orange SA et La Poste, calculée sur le traitement indiciaire brut et les primes ouvrant droit à pension. Le taux de cotisation était de 11,10 % depuis 2020, après 10,83 % en 2019 et 10,56 % en 2018. Ce taux demeure plus faible que celui du secteur privé (11,31 %), les accords Agirc-Arrco de 2013 et 2015 n'ayant pas été répercutés sur la trajectoire de convergence du taux de cotisation salarial des fonctionnaires sur celui des salariés du secteur privé.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Équilibre du compte et recettes Pensions Mission 21 -->
 
 Conformément à l’article 3 du décret n° 2019-133 du 25 février 2019 portant application aux agents publics de la réduction de cotisations salariales et de l'exonération d'impôt sur le revenu au titre des rémunérations des heures supplémentaires ou du temps de travail additionnel effectif, l’exonération de cotisations salariales sur les heures supplémentaires, cotisées au régime additionnel de la fonction publique (RAFP) est imputée sur les cotisations salariales versées au CAS Pensions. En 2021, le coût de cette exonération est estimé à 80  M€ sur le périmètre des agents civils propres ou détachés de l'État.
 
@@ -547,7 +533,6 @@ Les sources d’écarts entre les assiettes soumises à cotisations et contribut
 Les recettes encaissées sont supérieures de 13 M€ aux montants inscrits en LFI (+2,7 %), en raison d’une augmentation du taux employeur intervenue au mois de février 2021 (passage de 48,85 % à 50,60 %).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pensions Mission Équilibre du compte et recettes PLR 2021 -->
 
 ###### Cotisations salariales et contributions employeur de La Poste (lignes 12+32) :
 
@@ -586,7 +571,6 @@ Les transferts de cotisations et contributions des fonctionnaires ayant intégr�
 Ces versements en provenance de la CNRACL, de 483 M€ en 2021, ont été inférieurs de 5 M€ aux prévisions budgétaires (-1,0 %). Cette différence provient de l’écart entre le montant final de l’acompte pour l’année 2021 (fixé par l’arrêté du 23 décembre 2020, NOR : CCPB2031191A) et son estimation réalisée lors de la préparation de la loi de finances 2021, et de la régularisation du montant dû au titre de l’exercice 2020 (l’arrêté du 17 décembre 2021, NOR : CCPB2136746A).
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Équilibre du compte et recettes Pensions Mission 23 -->
 
 ###### Versements du Fonds de solidarité vieillesse (lignes 63 et 64) :
 
@@ -619,7 +603,6 @@ Sur l’ensemble du programme 742, les recettes constatées au titre de la gesti
 Comme pour les fonctionnaires d’État, le taux de la retenue pour pension (cotisation salariale) des personnels ouvriers de l’État s'élève à 11,10 % depuis 2020. L’article 42 du décret n° 2004-1056 du 5 octobre 2004 relatif au régime des pensions des ouvriers des établissements industriels de l’État prévoit que l’assiette sur laquelle est appliquée cette retenue correspond au traitement indiciaire brut augmenté, s’il y a lieu, des primes d’ancienneté, de fonction, de rendement ainsi que des heures supplémentaires, à l’exclusion de tout autre avantage.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pensions Mission Équilibre du compte et recettes PLR 2021 -->
 
 La contribution employeur est assise sur les mêmes éléments de rémunération que la cotisation salariale. Depuis le 1 er janvier 2012, ce taux de contribution employeur progresse en fonction de l’évolution de celui en vigueur pour un salarié non cadre sur la première tranche de salaire. Les cotisations prises en compte sont énumérées à l’article 1 er du décret n° 2008-1328 modifié du 15 décembre 2008.
 
@@ -650,7 +633,6 @@ Cette ligne correspond aux produits financiers, aux produits techniques, ainsi q
 Cette ligne isole les financements en provenance des FSV, FSI et cotisations rétroactives (Ircantec). Les montants enregistrés en 2021 s’élèvent à 0,1 M€ contre 0,7 M€ prévus en LFI.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Équilibre du compte et recettes Pensions Mission 25 -->
 
 ##### Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n° 3
 
@@ -693,7 +675,6 @@ Les opérations de recette constatées par la Caisse des dépôts et consignatio
 En exécution, le montant des recettes est en phase avec la prévision LFI (-7 K€).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pensions Mission Équilibre du compte et recettes PLR 2021 -->
 
 ###### Financement des pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident (lignes 93 et 96) :
 
@@ -714,7 +695,6 @@ Les versements de ce programme et les opérations de recettes constatées par l�
 En exécution, le montant des recettes est en phase avec la prévision LFI (+2 K€).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Pensions Mission 27 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -753,7 +733,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pensions Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -797,7 +776,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Pensions Mission 29 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -851,7 +829,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 741 : Pensions civiles et militaires de retraite et allocations temporaires d'invalidité
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -886,7 +863,6 @@ Aujourd'hui, toutes les pensions sont liquidées par le SRE sur la base des comp
 Le réseau des centres de gestion des retraites (CGR) assure mensuellement le paiement à destination de 3,4 millions de pensionnés. Deux centres de services retraites (CSR à Rennes et Bordeaux), assurent l’ensemble des relations téléphoniques et de messagerie avec les retraités, par un numéro d’appel unique et une messagerie sur le site internet du SRE. Différentes réorganisations sont en cours et s’inscrivent dans la trajectoire ministérielle de relocalisations des services de l’État et concourent à l’objectif de revitalisation des territoires. L’enjeu est d’assurer le contrôle et le paiement de pensions et d’accessoires dans des délais rapides et avec un haut niveau de sécurité. Composé depuis 2011 de 17 CGR (12 métropolitains, 4 outre mer, 1 chargé du paiement des pensionnés résidant à l’étranger), une réorganisation du réseau est prévue ces deux prochaines années pour aboutir à une nouvelle structuration autour de cinq CGR et de trois antennes. Le SRE prépare également le regroupement de l'activité des 2 centres de service retraite actuels, situés à Rennes et Bordeaux, sur un seul site à Laval. Ce dernier devient ainsi l’unique acteur compétent pour conduire la mission nationale d’accueil à distance, téléphonique et électronique, de la population des pensionnés de l’État.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Pensions civiles et militaires de retraite et allocations temporaires Bilan stratégique Programme n° 741 d'invalidité 33 -->
 
 Dans une logique de rationalisation des infrastructures informatiques et de coopération inter-régimes, un projet de mutualisation des systèmes d’information concernant la tenue des comptes individuels, la liquidation et le paiement des pensions a été lancé avec la CDC en 2019 et se développe à un rythme soutenu depuis.
 
@@ -915,7 +891,6 @@ INDICATEUR 2.1 : Dépenses de pensions civiles et militaires de retraites et all
 ##### écart entre la prévision et l'exécution
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -966,7 +941,6 @@ Source des données : Direction du budget / DGFiP - Service des retraites de l�
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Pensions civiles et militaires de retraite et allocations temporaires Objectifs et indicateurs de performance Programme n° 741 d'invalidité 35 -->
 
 Commentaires techniques
 
@@ -1009,14 +983,12 @@ Cet indicateur porte sur les dépenses de pensions civiles et militaires stricto
 Source des données  : DGFIP – service des retraites de l’État
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
 Les dépenses de pensions du programme 741 (pensions civiles et militaires de retraite et allocations temporaires d’invalidité) sont proches de la LFI. Elles se sont élevées à 55 832 M€ contre 55 849 M€ votées en LFI, soit un écart de -16,7 M€ (-0,03 %). L’exécution est proche de la prévision pour les civils (sur-exécution de 11,4 M€), l’écart est plus important pour les militaires (sous-exécution de -29,4 M€). Les dépenses d'ATI sont en phase avec la prévision LFI (sur-exécution de 1,3 M€).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Pensions civiles et militaires de retraite et allocations temporaires Présentation des crédits et des dépenses fiscales Programme n° 741 d'invalidité 37 -->
 
 ## Présentation des crédits
 
@@ -1059,7 +1031,6 @@ Les dépenses de pensions du programme 741 (pensions civiles et militaires de re
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1094,7 +1065,6 @@ Les dépenses de pensions du programme 741 (pensions civiles et militaires de re
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Pensions civiles et militaires de retraite et allocations temporaires Présentation des crédits et des dépenses fiscales Programme n° 741 d'invalidité 39 -->
 
 <!-- tableau id=p039-t222 pages=39 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1137,7 +1107,6 @@ Les dépenses de pensions du programme 741 (pensions civiles et militaires de re
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1182,7 +1151,6 @@ Contrairement aux programmes du budget général de l’État et aux budgets ann
 Le montant des reports est identique en autorisations d’engagement et crédits de paiement et s’élève à 1 233 081 719 €, dont 1 227 869 422 € pour le titre 2.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Pensions civiles et militaires de retraite et allocations temporaires Justification au premier euro Programme n° 741 d'invalidité 41 -->
 
 <!-- tableau id=p041-t164 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1216,7 +1184,6 @@ Le montant des reports est identique en autorisations d’engagement et crédits
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -1274,7 +1241,6 @@ Les dépenses de pensions civiles s’élèvent à 45 924 M€ et restent en li
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Pensions civiles et militaires de retraite et allocations temporaires Justification au premier euro Programme n° 741 d'invalidité 43 -->
 
 Les dépenses de compensation démographique pour le personnel civil (258 M€) sont supérieures de 204 M€ au montant inscrit en LFI. L’année 2021 a en effet été marquée par une contribution plus élevée de l’État en raison des effets de la crise sanitaire sur la masse salariale du secteur privé : la révision de l'acompte versé au titre de l'exercice 2020, fixée par l'arrêté du 18 décembre 2020 (NOR : SSAS2035728A) postérieurement à la préparation de la LFI, a été particulièrement importante. L'établissement du montant du solde définitif pour l'exercice 2020, fixé par l’arrêté du 16 décembre 2021 (NOR : SSAS2136492A), a néanmoins donné lieu à une recette de 135 M€ au titre des personnels civils.
 
@@ -1301,7 +1267,6 @@ Les autres dépenses s’élèvent à 6 M€ et correspondent à des remboursem
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p044-t161 pages=44 -->
 - **Titre** : ACTION 02 – Militaires relevant du code des pensions civiles et militaires de retraite
@@ -1359,7 +1324,6 @@ Les tableaux suivants détaillent les écarts entre prévision et réalisation r
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Pensions civiles et militaires de retraite et allocations temporaires Justification au premier euro Programme n° 741 d'invalidité 45 -->
 
 Les dépenses de compensation démographique pour le personnel militaire (215 M€) sont supérieures de 35 M€ au montant inscrit en LFI. Comme pour les civils, l'année 2021 a été marquée par une contribution plus élevée de l’État en raison des effets de la crise sanitaire et de la fixation par arrêté des montants de transfert postérieurement à la préparation de la LFI. Le montant des acomptes 2021 a été fixé par l’arrêté du 18 décembre 2020 (NOR : SSAS2035728A) pour un montant de 215 M€ et celui du solde définitif pour 2020 a été fixé par l’arrêté du 16 décembre 2021 (NOR : SSAS2136492A). La régularisation au titre de l'exercice 2020 a donné lieu à une recette pour le régime de 18 M€ au titre des personnels militaires, versée en fin d'année 2021.
 
@@ -1383,7 +1347,6 @@ Les autres dépenses de l’action 2 s’élèvent à 156 K€ et correspondent 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p046-t161 pages=46 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Allocations temporaires d'invalidité
@@ -1418,7 +1381,6 @@ Les autres dépenses correspondent aux intérêts moratoires et frais de justice
 # PROGRAMME 742 : Ouvriers des établissements industriels de l'État
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Ouvriers des établissements industriels de l'État Programme n° 742 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1451,7 +1413,6 @@ Les dépenses de pensions sur le FSPOEIE sont inférieures à la prévision (- 
 Ces écarts de prévision expliquent un montant total de prestations de droit direct inférieur de 12,4  M€ par rapport à la prévision et un montant des prestations de droit dérivé supérieur de 0,8 M€ à la prévision.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Ouvriers des établissements industriels de l'État Bilan stratégique Programme n° 742 49 -->
 
 Sur le fonds Rentes d’accident du travail des ouvriers civils des établissements militaires (RATOCEM), la dépense est inférieure de 3,4 M€ à la prévision indiquée par le service gestionnaire (53,2 M€ en exécuté contre 56,6 M€ en LFI). Cet écart s’explique par les moindres effectifs de bénéficiaires faisant diminuer les dépenses de rentes d’accidents du travail ainsi que les frais de gestion du fonds RATOCEM.
 
@@ -1484,7 +1445,6 @@ Enfin, les transferts effectués entre organismes de sécurité sociale se sont 
 ##### INDICATEUR 3.1 : Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Ouvriers des établissements industriels de l'État Programme n° 742 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1535,7 +1495,6 @@ Source des données  : Caisse des dépôts et consignations (CDC)
 Mode de calcul  : La rémunération de la CDC au titre de sa gestion correspond à la valorisation des moyens ETP engagés selon des coûts standards ainsi qu’à l’amortissement des investissements informatiques mis en œuvre pendant l’année de référence.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Ouvriers des établissements industriels de l'État Programme n° 742 51 -->
 
 La maîtrise de cette dépense, sur la durée, est recherchée. Cette dépense est pour partie corrélée aux volumétries à traiter mais recouvre également les dépenses d’investissements, notamment informatiques. Elle intègre aussi des paramètres exogènes (taux d’inflation, taux de cotisation du personnel, revalorisation du point fonction publique et impact sur les cotisations employeur de l’accord relatif à la modernisation des parcours professionnels, des carrières et des rémunérations).
 
@@ -1560,14 +1519,12 @@ Les investissements informatiques sont facturés au régime dans le respect de l
 Le flux de demandes de contrôle de liquidations atteint 4 010 à fin décembre 2021, soit une hausse de 28 % par rapport à 2020 (3 145 demandes). En 2021, on constate un retour à la normale du nombre de demandes, 2020 étant une année exceptionnellement faible du fait du décalage des départs à la retraite compte tenu de la crise sanitaire.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Ouvriers des établissements industriels de l'État Programme n° 742 Objectifs et indicateurs de performance PLR 2021 -->
 
 Les nouveaux retraités sont d’abord payés sous forme d’avances : en effet, le contrôle de la liquidation et la liquidation définitive de la pension par la CDC étant impossible avant la transmission des dossiers par les ministères employeurs. Fin 2021, le stock de pensions versées sous avance est de 1 248 dossiers, soit une hausse de 10 % par rapport à 2020.
 
 La mise en œuvre du contrôle de liquidation dépend structurellement des dossiers communiqués par les ministères. La production du nombre de contrôle de liquidation pour 2021 ressort à 3 652 dossiers, en baisse de 4 % par rapport à 2020 (3 795 dossiers).
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Ouvriers des établissements industriels de l'État Programme n° 742 53 -->
 
 #### OBJECTIF 2 – Optimiser le taux de recouvrement
 
@@ -1596,7 +1553,6 @@ Les applications informatiques ne permettent pas d’isoler les montants recouvr
 Le taux de récupération des indus et trop-versés de 2021 s’établit à 98,8 %, en hausse par rapport à 2020 (94,6 %). En revanche, le montant recouvré s’établit à 334,4 K€, en baisse par rapport à l’exercice précédent dont les résultats étaient très élevés (406,3 K€). Cela s’explique par une baisse sensible du nombre de dossiers mis en recouvrement : 86 en 2021 contre 102 en 2020.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Ouvriers des établissements industriels de l'État Programme n° 742 Objectifs et indicateurs de performance PLR 2021 -->
 
 Par ailleurs, 11 créances ont été abandonnées ou remisées pour un montant de 3,9  K€ (contre 23,3 K€ en 2020) pour des motifs dus à :
 
@@ -1637,7 +1593,6 @@ Les résultats de cet indicateur ne sont pas disponibles au moment de la product
 À date, toutefois, la prévision actualisée de l’écart entre la prévision de dépenses de pensions des ouvriers des établissements industriels de l’État du PAP et la prévision d’atterrissage, estimée à 1 861,8 M€, est en adéquation par rapport aux prévisions inscrites dans le PAP 2021 (<= 1,0 %).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Ouvriers des établissements industriels de l'État Programme n° 742 55 -->
 
 ## Présentation des crédits
 
@@ -1684,7 +1639,6 @@ Les résultats de cet indicateur ne sont pas disponibles au moment de la product
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Ouvriers des établissements industriels de l'État Programme n° 742 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1723,7 +1677,6 @@ Les résultats de cet indicateur ne sont pas disponibles au moment de la product
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Ouvriers des établissements industriels de l'État Programme n° 742 57 -->
 
 <!-- tableau id=p057-t222 pages=57 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1763,7 +1716,6 @@ Les résultats de cet indicateur ne sont pas disponibles au moment de la product
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Ouvriers des établissements industriels de l'État Programme n° 742 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1806,12 +1758,10 @@ Les résultats de cet indicateur ne sont pas disponibles au moment de la product
 Par arrêté en date du 17 février 2021 (NOR : CCPB2103773A), le programme 742 a bénéficié du report des crédits disponibles en fin d’année 2020 conformément aux dispositions du II de l’article 21 de la LOLF, applicables aux comptes d’affectation spéciale (CAS) : « Les autorisations d’engagement et les crédits de paiement disponibles en fin d’année sont reportés sur l’année suivante dans les conditions prévues aux II et IV de l’article 15, pour un montant qui ne peut excéder le solde du compte ». Contrairement aux reports des programmes du budget général de l’État et des budgets annexes, les reports de crédits de paiement disponibles sur un CAS ne sont pas soumis à la limitation de 3 % des crédits de la loi de finances initiale.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Ouvriers des établissements industriels de l'État Justification au premier euro Programme n° 742 59 -->
 
 Le montant des reports est identique en autorisations d’engagement et crédits de paiement et s’élève à 67  541 130 € (dont titre 2 : 65 479 888 €).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Ouvriers des établissements industriels de l'État Programme n° 742 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p060-t164 pages=60 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1845,7 +1795,6 @@ Le montant des reports est identique en autorisations d’engagement et crédits
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Ouvriers des établissements industriels de l'État Justification au premier euro Programme n° 742 61 -->
 
 ### Justification par action
 
@@ -1884,7 +1833,6 @@ L’exécution est inférieure à la LFI en raison d’une légère surestimatio
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Ouvriers des établissements industriels de l'État Programme n° 742 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p062-t152 pages=62 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1925,7 +1873,6 @@ Les dépenses de fonctionnement de cette action regroupent en 2021 les frais d�
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Ouvriers des établissements industriels de l'État Justification au premier euro Programme n° 742 63 -->
 
 Les crédits consommés au titre de cette action correspondent notamment aux dépenses dévolues à la gestion administrative du FSPOEIE et engagées par la Caisse des dépôts et consignations. Ces dépenses sont pour partie corrélées aux volumétries à traiter mais recouvrent également des dépenses d’investissements notamment informatiques. Les frais de gestion du régime en 2021 s’élèvent à 5,9 M€ (contre 6,1 M€ prévus en LFI).
 
@@ -1965,7 +1912,6 @@ Les dépenses de titre 3 visent les coûts de gestion du fonds RATOCEM par la Ca
 # PROGRAMME 743 : Pensions militaires d'invalidité et des victimes de guerre et autres pensions
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2002,7 +1948,6 @@ Ce programme fait intervenir plusieurs gestionnaires et comptables :
 - l’Association pour la prévoyance collective (APC), qui assure la gestion, pour le compte de l’État, des allocations surcomplémentaires de retraite versées à certains anciens agents de l’ORTF non-journalistes.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Bilan stratégique Programme n° 743 67 -->
 
 ##### Structuration en actions
 
@@ -2031,7 +1976,6 @@ La dépense du programme est en diminution tendancielle en raison de la baisse d
 La dépense s'est établie à -5 M€ en dessous de la prévision faite en LFI. Cet écart provient d'une difficulté récurrente à prévoir la mortalité des bénéficiaires des dépenses de pensions militaires d'invalidité et de retraite du combattant. Pour améliorer la qualité de la prévision, les méthodes utilisées par le SRE pour les prévisions du programme 741 seront progressivement étendues au programme 743.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -2064,7 +2008,6 @@ La dépense s'est établie à -5 M€ en dessous de la prévision faite en LFI.
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Présentation des crédits et des dépenses fiscales Programme n° 743 69 -->
 
 <!-- tableau id=p069-t164 pages=69 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -2118,7 +2061,6 @@ La dépense s'est établie à -5 M€ en dessous de la prévision faite en LFI.
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p070-t164 pages=70 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -2163,7 +2105,6 @@ La dépense s'est établie à -5 M€ en dessous de la prévision faite en LFI.
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Présentation des crédits et des dépenses fiscales Programme n° 743 71 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2185,7 +2126,6 @@ La dépense s'est établie à -5 M€ en dessous de la prévision faite en LFI.
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -2232,7 +2172,6 @@ Les seules dépenses du programme 743 imputées en titre 2 concernent les pensio
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Justification au premier euro Programme n° 743 73 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2243,7 +2182,6 @@ Contrairement aux programmes du budget général de l’État et aux budgets ann
 Le montant des reports est identique en autorisations d’engagement et crédits de paiement et s’élève à 75  882 553 €, dont 3 206 067 € pour le titre 2.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p074-t164 pages=74 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2277,7 +2215,6 @@ Le montant des reports est identique en autorisations d’engagement et crédits
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Justification au premier euro Programme n° 743 75 -->
 
 ### Justification par action
 
@@ -2313,7 +2250,6 @@ La justification des crédits consommés afférents à cette action est dévelop
 - pour les traitements de la Légion d’honneur et de la médaille militaire : au programme n° 129 du budget général « Coordination du travail gouvernemental », relevant de la mission « Direction de l’action du Gouvernement ».
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p076-t161 pages=76 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Réparation
@@ -2349,7 +2285,6 @@ Des données statistiques détaillées sur les effectifs et les pensions versée
 https://retraitesdeletat.gouv.fr/portal/rest/jcr/repository/collaboration/sites/eppe/documents/stats/diffusion/ 09_pmivgat.html
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Justification au premier euro Programme n° 743 77 -->
 
 <!-- tableau id=p077-t161 pages=77 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Pensions d'Alsace-Moselle
@@ -2381,7 +2316,6 @@ Des données statistiques détaillées sur les effectifs et les pensions versée
 https://retraitesdeletat.gouv.fr/portal/rest/jcr/repository/collaboration/sites/eppe/documents/stats/diffusion/ 11_autres_regimes.html#Pensions_d'Alsace-Moselle
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p078-t178 pages=78 -->
 - **Titre** : ACTION 04 – Allocations de reconnaissance des anciens supplétifs
@@ -2418,7 +2352,6 @@ Les dépenses 2021 s'élèvent à 18,7 M€, soit -0,9 % par rapport à la pr�
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Justification au premier euro Programme n° 743 79 -->
 
 <!-- tableau id=p079-t152 pages=79 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2458,7 +2391,6 @@ Les dépenses d’intervention correspondent strictement aux pensions des ancien
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLR 2021 -->
 
 Les dépenses de fonctionnement correspondent aux frais de gestion de la Caisse des dépôts et consignations qui assure, pour le compte de l’État, la gestion du régime des pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident.
 

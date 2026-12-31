@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -81,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2013 Gestion du patrimoine immobilier de l’État Mission 7 -->
 
 ### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -110,7 +108,6 @@ C’est l’un des instruments de la politique immobilière de l’État, laquel
 Le service France Domaine de la Direction générale des finances publiques (DGFiP) est représenté au sein de chaque département par un service local placé auprès du directeur régional des finances publiques ou du directeur départemental des finances publiques. Dans le cadre de la mise en œuvre de la politique immobilière de l’État (notamment les deux circulaires du Premier ministre du 16 janvier 2009), le service France Domaine a renforcé l’encadrement de son réseau, par la mise en place de responsables de la politique immobilière de l’État (RPIE). L’une des missions essentielles des RPIE a consisté à assister les préfets pour la mise en œuvre du volet immobilier de la réforme de l’Administration territoriale de l’État, dans le cadre plus global des schémas pluriannuels de stratégie immobilière (SPSI) finalisés et mis en œuvre au niveau territorial.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l’État Mission PLF 2013 -->
 
 La mise en place d’une gestion unifiée par l’État propriétaire, sous la responsabilité du Ministre du Budget, a permis de donner une nouvelle dynamique à la politique immobilière de l’État.
 
@@ -137,7 +134,6 @@ Deuxième secteur : les services déconcentrés de l’État sont engagés, sous
 .
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2013 Gestion du patrimoine immobilier de l’État Mission 9 -->
 
 Troisième secteur d’application de la nouvelle politique immobilière de l’État : les opérateurs. Le travail d’évaluation de leur parc a été mené à son terme. Il est valorisé à 54,5 Mds € (au 31 décembre 2011). La totalité des SPSI des opérateurs a fait l’objet d’une approbation (ou d’un avis) par France Domaine au cours de l’année 2012. S’appuyant sur le constat que les opérateurs de l’État sont devenus un enjeu déterminant de gestion et de finances publiques, l’exercice des SPSI des opérateurs a permis de détecter de nombreuses situations immobilières qui pourraient faire l’objet d’une analyse locale conjointe avec les services de l’État afin de mettre en œuvre des synergies qui permettent d’optimiser l’utilisation du parc immobilier de l’État tant domanial que locatif.
 
@@ -156,7 +152,6 @@ En premier lieu, il a rappelé que les principes de meilleure connaissance, de m
 Il a également annoncé un renforcement de la professionnalisation de la fonction immobilière : la qualité des évaluations et des cessions, le pilotage de la programmation, l’analyse économique des projets doivent faire l’objet d’actions spécifiques, grâce notamment au déploiement d’outils informatiques adaptés. L’ensemble des moyens consacrés à l’immobilier public devra être mieux identifié et recensé, pour permettre une mutualisation renforcée des compétences, gage de plus grande efficacité. La réforme pourra passer par un renforcement de l’échelon régional en termes de stratégie et de programmation des opérations immobilières, échelon territorial, mieux adapté à l’identification d’opportunités de rationalisation des implantations immobilières.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l’État Mission PLF 2013 -->
 
 Plus généralement, l’ensemble de ces mesures vise à transformer la politique immobilière, jusqu’ici conçue comme une simple « fonction support » de l’action publique, en un véritable vecteur de politiques publiques et, en premier lieu, de la mobilisation du foncier public en faveur du logement. La réforme de la politique immobilière s’inscrit ainsi dans la démarche de modernisation de l’action publique, et l’ensemble des acteurs concernés (administrations occupantes, agents, usagers) seront consultés sur ces orientations.
 
@@ -187,12 +182,10 @@ L’année 2014 sera mise à profit pour expertiser et amorcer la mise en œuvre
 - la professionnalisation de l’action de l’État en matière immobilière. Il s’agit notamment de professionnaliser la prise de la décision publique, qui doit reposer sur une analyse économique des projets immobiliers (au-delà du critère actuel de respect du ratio d’occupation de 12 m² par poste de travail). Cette action doit permettre d’aboutir à une « doctrine d’emploi » sur les questions structurantes et récurrentes de l’immobilier public (arbitrage entre acquisition et location : opportunité du recours aux montages immobiliers complexes ; alternative entre la cession ou la valorisation par un bail emphytéotique). L’enrichissement du document de politique transversale (DPT) consacré à la politique immobilière de l’État (dont la seconde édition sera annexée au PLF 2014) doit permettre de mieux recenser et identifier les compétences de maîtrise d’ouvrage publique au sein de l’État et leur répartition.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2013 Gestion du patrimoine immobilier de l’État Mission 11 -->
 
 - la modernisation du système d’information de l’immobilier de l’État. La professionnalisation doit s’appuyer sur le développement d’un système d’information mieux adapté aux besoins de la fonction immobilière de l’État. Si Chorus Re-Fx fournit l’information relative aux inventaires physiques et comptables de l’immobilier de l’État et de ses opérateurs, il doit être complété de fonctions visant à aider l’État propriétaire à élaborer sa stratégie. Des fonctionnalités nouvelles ou des études détaillées seront ainsi mises en œuvre, en partenariat avec l’agence pour l’informatique financière de l’État (AIFE), pour compléter ou enrichir le système d’information de l’immobilier de l’État. Un travail commun et partagé avec l’AIFE a ainsi permis d’élaborer une stratégie consistant à ouvrir immédiatement un infocentre (une première version est opérationnelle depuis l’été 2013 sur un périmètre restreint) et à programmer le développement rapide d’outils métiers partagés avec les utilisateurs et articulés avec le référentiel unique porté par le module immobilier de Chorus.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l’État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2014 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -212,7 +205,6 @@ L’année 2014 sera mise à profit pour expertiser et amorcer la mise en œuvre
 (+ : excédent ;   - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2014 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Gestion du patrimoine immobilier de l’État 13 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -224,7 +216,6 @@ L’année 2014 sera mise à profit pour expertiser et amorcer la mise en œuvre
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l’État Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -240,7 +231,6 @@ L’année 2014 sera mise à profit pour expertiser et amorcer la mise en œuvre
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2014 RÉCAPITULATION DES CRÉDITS Mission Gestion du patrimoine immobilier de l’État 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -254,7 +244,6 @@ L’année 2014 sera mise à profit pour expertiser et amorcer la mise en œuvre
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 721 -->
 
 # Contribution au désendettement de l’État
 
@@ -272,7 +261,6 @@ L’année 2014 sera mise à profit pour expertiser et amorcer la mise en œuvre
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au désendettement de l’État Programme n° 721 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -315,7 +303,6 @@ L’estimation de la contribution au désendettement 2014 se calcule en appliqua
 Compte tenu des exonérations précitées, alors que le taux réel de contribution au désendettement en 2012 a été de 12,4 % des produits de cessions, le taux de contribution 2014 a été évalué à 17 % des recettes estimées, soit une assiette de 470 M€. Ce montant tient compte des prévisions de cessions faites par ministère et de l’impact estimé de la mise en œuvre de la loi n°2013-61 du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement. La contribution correspondante est de 80 M€.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 721 Contribution au désendettement de l’État 19 -->
 
 ### Objectifs
 
@@ -334,7 +321,6 @@ Depuis 2012, un logiciel, l’outil de suivi des cessions (OSC) recense l’ense
 ### INDICATEUR 1.2 Ecart type des écarts relatifs entre prix de cession et estimation domaniale
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au désendettement de l’État Programme n° 721 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -361,7 +347,6 @@ Mode de calcul : différence entre la somme du prix de vente et la somme de l’
 Le périmètre de cet indicateur porte sur les ventes de l’année recensées dans l’Outil de suivi des cessions, hors cessions aux collectivités territoriales et aux cessions auxquelles une décote est appliquée dans le cadre de la loi du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement. Les éventuelles indemnisations résultant de changement d’utilisation internes à l’État sont également exclues. Les résultats obtenus doivent tendre à la baisse.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 721 Contribution au désendettement de l’État 21 -->
 
 Cet indicateur vise à s’assurer que les estimations domaniales des biens de l’État mis en vente ne sont pas éloignées des prix du marché. L’objectif d’amélioration de la qualité des évaluations domaniales répond au souci de renforcer la pertinence des estimations domaniales.
 
@@ -416,7 +401,6 @@ L’indicateur « écart type des écarts relatifs entre prix de cession et esti
 Cet indicateur ayant été créé à compter de 2014, les valeurs ci-dessus indiquées pour les années 2012 et 2013 (« prévision PAP 2013 ») correspondent à l’indicateur précédent « mesure de l’écart type des prix réalisés à la vente et évaluations domaniales ». La modification de méthode de calcul de l’indicateur, entre la période 2011 à 2013 et les exercices 2014 et 2015, explique la rupture dans la continuité de la série. La réalisation 2012, reconstituée a posteriori sur la base du nouvel indicateur, verrait sa valeur s’établit à 0,52. La prévision 2013, actualisée selon les mêmes modalités, à 0,45. L’amélioration de la qualité des évaluations par rapport aux prix constatés se traduit par une évolution de l’indicateur vers 0. Après une phase de consolidation en 2014 de la qualité des évaluations, la cible visée en 2015 s’améliore (diminution de 0,05).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -441,7 +425,6 @@ Cet indicateur ayant été créé à compter de 2014, les valeurs ci-dessus indi
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 Contribution au désendettement de l’État 23 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -464,7 +447,6 @@ Cet indicateur ayant été créé à compter de 2014, les valeurs ci-dessus indi
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p024-t237 pages=24 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -477,7 +459,6 @@ Cet indicateur ayant été créé à compter de 2014, les valeurs ci-dessus indi
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -491,7 +472,6 @@ Cet indicateur ayant été créé à compter de 2014, les valeurs ci-dessus indi
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p026-t170 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -530,7 +510,6 @@ Le montant des engagements non couverts par des paiements au 31/12/2013 est éga
 Pour les motifs indiqués ci-dessus, il n’y a pas d’engagements non couverts par des paiements au 31/12/2013 pour les années 2014 à 2016 et au-delà de 2016. Il n’y a pas de CP demandés sur les années 2015 et suivantes au titre des AE nouvelles de 2014.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -554,7 +533,6 @@ Pour les motifs indiqués ci-dessus, il n’y a pas d’engagements non couverts
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 723 -->
 
 # Contribution aux dépenses immobilières
 
@@ -572,7 +550,6 @@ Pour les motifs indiqués ci-dessus, il n’y a pas d’engagements non couverts
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution aux dépenses immobilières Programme n° 723 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -593,7 +570,6 @@ Le chef du service France Domaine de la DGFiP est la responsable du présent pro
 Les objectifs du programme 723 visent à rendre compte de la performance du service France Domaine de la DGFiP dans la gestion du patrimoine immobilier de l’État. Ils sont centrés sur l’optimisation du parc immobilier (indicateur 1.1), notamment la rapidité des procédures de cessions, et sur le resserrement des surfaces de bureau occupées par les services au travers de la mesure du rendement d’occupation des surfaces (indicateur 1.2) exprimée en nombre de m² de surface utile nette (SUN) par poste de travail (dans les immeubles de bureaux). Au-delà de ces objectifs, un indicateur mérite d’être présenté ici, dans la mesure où il témoigne de l’action de l’État propriétaire sur l’évolution des surfaces occupées.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 723 Contribution aux dépenses immobilières 31 -->
 
 Depuis 2007, le service France Domaine de la DGFiP procède en effet à une étude sur l’évolution des surfaces de bureaux utilisés par les services de l’État sur l’ensemble du territoire métropolitain. Les résultats des dernières années illustrent les effets de la politique immobilière de l’État : la réduction des surfaces a été engagée à partir de 2007 après une croissance observée jusqu’en 2006. Le tableau ci-après présente ces résultats par ministère.
 
@@ -645,7 +621,6 @@ Depuis 2007, le service France Domaine de la DGFiP procède en effet à une étu
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution aux dépenses immobilières Programme n° 723 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 <!-- tableau id=p032-t116 pages=32 -->
 |  | Ministères | Année | Accroissement | Diminution des | Différence | Évolution |
@@ -687,7 +662,6 @@ Les résultats 2012 sont satisfaisants et aboutissent à une diminution de 63 04
 ### INDICATEUR 1.2 Rendement d’occupation des surfaces : nombre de m2 de SUN par poste de travail
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 723 Contribution aux dépenses immobilières 33 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -696,7 +670,6 @@ Les résultats 2012 sont satisfaisants et aboutissent à une diminution de 63 04
 France Domaine poursuit son objectif de rapidité d’exécution des cessions en s’appuyant sur l’indicateur « Durée moyenne de vente d’un bien immobilier» et enrichit son analyse sur l’amélioration de la performance immobilière par l’indicateur « Rendement d’occupation des surfaces ». L’indicateur 1.1 « Durée moyenne de vente d’un bien immobilier » vise à évaluer la rapidité des services dans l’exécution des procédures de cessions. Il s’agit de déterminer l’intervalle de temps, pour les cessions de l’année, entre la date de décision d’inutilité d’un bien immobilier et la date de la vente de ce bien. Ce calcul s’appuie sur un logiciel dédié, dénommé « Outil de suivi des cessions » servi directement par les services locaux des domaines tout au long de la procédure de cession, et qui est à disposition de France Domaine depuis 2012. La détermination de cet intervalle de temps sur l’ensemble des biens recensés dans cet outil permet d’établir une moyenne de la durée de vente. Il est à noter que l’inscription d’une date d’inutilité ne correspond pas nécessairement au point de départ effectif de la procédure de vente. En effet, si la donnée relative à la date de signature de l’acte de vente est certaine, la date de décision d’inutilité peut être considérée comme un élément biaisant, en partie, le calcul de l’indicateur. Un « tour de table » conduit, en effet, à rallonger les délais entre la décision d’inutilité et le lancement de la procédure de cession, en raison de la nécessité de s’assurer que le bien, remis aux services locaux du domaine, ne peut pas être réutilisé par un autre service administratif. Ce « tour de table », réalisé à l’initiative du préfet, représentant local de l’État propriétaire, s’inscrit dans la mise en œuvre d’une forme de « bourse des immeubles vacants » qui doit être préalablement purgée avant d’engager la procédure de vente. Il est aussi apparu que certains biens cédés en 2012 avaient été déclarés inutiles bien avant que ne soit entamée la procédure de cession. Cette nouvelle analyse a ainsi conduit à une révision de la cible de l’indicateur pour 2015. Les cibles annuelles ont été ajustées pour tenir compte de la conjoncture immobilière, tout en restant ambitieuses afin de maintenir le niveau élevé d'engagement du service en matière de cessions immobilières. Ces objectifs restent d’autant plus ambitieux que le stock des biens facilement cessibles diminue au fil des années, ce qui risque parallèlement de freiner la progression de l’indicateur. Bien évidemment, cet indicateur est sensible à la conjoncture du marché immobilier puisque les biens restent plus longtemps en vente dans l’attente d’acheteurs lorsque la conjoncture est peu porteuse. L’indicateur 1.2 « Rendement d’occupation des surfaces » vise à constater les évolutions liées à la mise en œuvre de la nouvelle politique immobilière de l’État dans un contexte de réduction des effectifs et de maîtrise des dépenses publiques. La faible actualisation des données des fiches SPSI en 2012 a conduit au maintien à 15,75 m² de SUN par poste de travail la cible à atteindre en 2013. Les résultats de la nouvelle campagne générale de fiabilisation des données immobilières relatives au parc de bâtiments composés majoritairement de bureaux seront connus à la fin de l’année 2013. Cette actualisation permettra une mise à jour complète des ratios d’occupation et la fiabilisation des données immobilières utilisées par France Domaine et par les services utilisateurs. Il s’agit d’une exigence forte à laquelle le service France Domaine, avec le concours de son réseau (responsables de la politique immobilière de l’État) et des services utilisateurs va s’attacher en priorité, dans le cadre de la mise à jour du système d’information immobilier de l’État et de l’actualisation du tableau de bord de l’immobilier de l’État.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution aux dépenses immobilières Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 1.1 : Durée moyenne de vente d’un bien immobilier
 
@@ -749,7 +722,6 @@ Chaque année, les fiches SPSI permettront d’obtenir la moyenne des nombres de
 La cible ultime que l’État se doit d’atteindre est de 12 m² par poste de travail. Le dernier résultat connu est relatif à l’année 2012, avec un ratio de 15,98 m² SUN / poste de travail. La fiabilisation de cette enquête en 2011 n’a pas été renouvelée en 2012, mais un exercice de fiabilisation dont les résultats seront connus à la fin de l’année 2013 est en cours. Au vu du résultat 2012, des prévisions et une cible réalistes ont été fixées pour la période 2013-2015, permettant de tendre progressivement vers le ratio de 12 m².
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 723 Contribution aux dépenses immobilières 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -774,7 +746,6 @@ La cible ultime que l’État se doit d’atteindre est de 12 m² par poste de t
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -797,7 +768,6 @@ La cible ultime que l’État se doit d’atteindre est de 12 m² par poste de t
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 723 Contribution aux dépenses immobilières 37 -->
 
 <!-- tableau id=p037-t237 pages=37 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -810,7 +780,6 @@ La cible ultime que l’État se doit d’atteindre est de 12 m² par poste de t
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -824,7 +793,6 @@ La cible ultime que l’État se doit d’atteindre est de 12 m² par poste de t
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 39 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -887,7 +855,6 @@ Totaux 470 000 000 155 112 775 43 598 824 48 665 470
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -933,7 +900,6 @@ Les principales opérations recensées, classées pour les ministères par ordre
 [^1]: 1 Ces programmations sont données à titre indicatif, sous réserve de validation par les comités de politique immobilière organisés entre les ministères, France Domaine et la direction du Budget.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 41 -->
 
 - Ministère des Affaires étrangères : la programmation 2014 est ici présentée à titre indicatif sous réserve des avis de la commission interministérielle sur les opérations immobilières de l’État à l’étranger (CIME) prévue par les articles D. 1221-3 à D. 1221-6 du code général de la propriété des personnes publiques (CG3P). Construction du nouveau campus diplomatique à Bagdad (16 M€), réalisation à l’étranger de dépenses d’entretien du propriétaire tous sites confondus (13 M€), projets de rationalisation de l'ambassade de Séoul (11,4 M€), relocalisation de l'ambassade de Nairobi au Kenya (9,1 M€), acquisition foncière en vue du relogement de la chancellerie à Khartoum et de sa construction (8,4 M€), acquisition des locaux de la chancellerie de Kiev (7 M€), réorganisation « cœur de réseau » au Quai d’Orsay (5,8 M€) et projet de rationalisation du parc immobilier à Édimbourg (3,5 M€).
 

@@ -30,7 +30,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission santé
 
@@ -39,7 +38,6 @@ errata: []
 ###### Programme 204 – Prévention, sécurité sanitaire et offre de soins
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION SANTÉ 3 -->
 
 ## Synthèse
 
@@ -48,7 +46,6 @@ errata: []
 ###### 0,4 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Nombre de dépenses fiscales : 10
 
@@ -67,7 +64,6 @@ errata: []
 - Institut national du cancer (INCa)
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 #### Les principales observations
 
@@ -90,7 +86,6 @@ Par ailleurs, les annulations de crédits en gestion ont parfois conduit à une 
 L’année 2016 avait été marquée par la fusion de l’EPRUS, l’INPES, l’INVS et le GIP Adalis au sein de l’Agence nationale de santé publique
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SANTÉ 7 -->
 
 (ANSP)1. Ce regroupement avait pour vocation de remédier au morcellement de l’action des différentes agences compétentes en matière de santé publique et de veille épidémiologique et de générer à terme des gains d’efficience et des économies.
 
@@ -115,7 +110,6 @@ Ainsi que la Cour le préconisait, le décroisement des financements des opérat
 [^1]: 1 Créée par l’ordonnance n° 2016-462 du 14 avril 2016 portant création de l'Agence nationale de santé publique.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Toutefois, ces transferts de financement ne semblent pas procéder d’une vision globale du partage des responsabilités en matière de politique de santé entre État et assurance maladie. À ce titre, la recommandation mérite d’être reconduite au titre de l’année 2017.
 
@@ -138,7 +132,6 @@ Recommandation n°1 : améliorer la budgétisation de la dotation destinée à f
 Recommandation n°2 : mieux déterminer la dotation destinée à l’agence de Wallis-et-Futuna, afin de couvrir ses dépenses à due concurrence de besoins mieux maîtrisés et éviter ainsi toute reconstitution de dettes ;
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SANTÉ 9 -->
 
 Recommandation n° 3 : procéder à la revue des dépenses fiscales rattachées à la mission santé afin de pouvoir évaluer leur efficacité, et étudier le cas échéant leur suppression ou leur évolution ;
 
@@ -147,7 +140,6 @@ Recommandation n° 4 : procéder à un renouvellement de la maquette de performa
 Recommandation n° 5 : donner à la répartition des compétences entre l’État et l’assurance maladie et au décroisement des financements des opérateurs une plus grande transparence, dans le cadre d’un schéma de financement rationnalisé.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -170,7 +162,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2016... 41 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2017 ......................................................................... 43
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SANTÉ 11 -->
 
 ## Introduction
 
@@ -187,12 +178,10 @@ Les crédits de la mission ne résument toutefois pas l’effort financier en ma
 La mission santé se caractérise par la réduction de son périmètre depuis plusieurs années, qui affecte principalement le programme 204, à l’inverse du programme 183 dont les composantes sont restées stables.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Entre 2014 et 2017, les moyens affectés au programme ont ainsi diminué de 31 % et cette baisse se poursuit en 2018, avec la débudgétisation du financement de deux opérateurs qui seront désormais intégralement financés par l’assurance maladie. La réduction du périmètre de la mission pose la question de la taille critique de cette dernière pour permettre à l’État de disposer d’une capacité de pilotage de la politique de santé publique.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SANTÉ 13 -->
 
 # 1 LA MAITRISE DES DEPENSES
 
@@ -213,7 +202,6 @@ Ces mesures de périmètre s’inscrivent dans un contexte de simplification du 
 La méthode retenue pour construire les hypothèses de dépenses n’est pas toujours explicitée, particulièrement pour les dépenses que l’État ne contrôle qu’imparfaitement car dépendant de facteurs exogènes.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 La programmation du programme 183 repose d’après le projet annuel de performance (PAP) sur une hypothèse de hausse de 10 % des dépenses de l’aide médicale d’État (AME), qui représentent 99,1 % des dépenses du programme.
 
@@ -234,7 +222,6 @@ Le programme 183 est pourvu à hauteur de 823 213 193 € en AE=CP en LFI 2017, 
 La hausse du montant des crédits ouverts bénéficie surtout à l’AME de droit commun, à hauteur de 772,6 M€, soit une hausse de 76,2 M€ par rapport à 2016. Les montants alloués à l’AME « soins urgents », pour 40 M€, et aux autres dispositifs relevant de l’AME, pour 2,65 M€, demeurent quant à eux inchangés.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SANTÉ 15 -->
 
 Le Fonds d’indemnisation des victimes de l’amiante (FIVA) connaît en revanche une diminution des crédits lui étant attribués, alimenté à hauteur de 8 M€ en 2017, contre 13,4 M€ en 2016. L’année 2016 avait en effet conduit à une contribution exceptionnelle de l’État visant à apurer la situation d’ayant droits contraints au remboursement après avoir bénéficié d’un trop perçu.
 
@@ -255,7 +242,6 @@ En dépit d’une baisse conjoncturelle du nombre de bénéficiaires ayant permi
 En premier lieu, les crédits ouverts en LFI 2017 pour les dépenses d’AME, de 815,2 M€, sont inférieurs aux crédits consommés en 2016, à hauteur de 825,4 M€, alors que la programmation repose sur une hypothèse de hausse des ces dépenses. Il semblerait en effet que le coefficient multiplicateur correspondant à la hausse anticipée des dépenses d’AME ait été appliqué aux crédits ouverts en LFI 2016 et non aux crédits consommés. Comme en attestent les comptes rendus de gestion du CBCM, le gouvernement était pourtant informé, au moment de la programmation pour 2017, que les dépenses d’AME en 2016 seraient très probablement supérieures au montant ouvert en LFI.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 L’insuffisance manifeste du montant alloué aux dépenses d’AME a dès lors conduit le CBCM à alerter régulièrement le gouvernement sur le risque de dépenses supérieures aux crédits ouverts en LFI. L’avis de début d’exercice de février estime le besoin de financement à 11,1 M€ en plus du dégel de la réserve et le premier compte rendu de gestion de juin à 64,7 M€.
 
@@ -274,7 +260,6 @@ Si le risque s’est réduit effectivement au cours de l’année grâce au repo
 Les crédits de paiement ouverts en LFI 2017 sur le programme 204 sont supérieurs aux autorisations d’engagement à hauteur de 1,3 M€. Ce montant correspond à la deuxième annuité de remboursement par l’Agence de santé de Wallis-et-Futuna du prêt consenti en 2015 par l’Agence française de développement (AFD), afin d’apurer la dette de l’agence à l’égard du centre hospitalier de Nouméa et de la caisse de protection sociale de Nouvelle-Calédonie.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SANTÉ 17 -->
 
 ### 1.2 Une gestion marquée par des annulations de crédits parfois trop ambitieuses
 
@@ -303,7 +288,6 @@ Le programme 183 a ainsi fait l’objet d’une mise en réserve de 65,86 M€ e
 La réserve de précaution a été répartie proportionnellement entre les BOP « AME », pour 65,21 M€, et « FIVA », pour 0,65 M€. Au sein du
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 BOP « AME », la participation de l’État au financement des soins urgents a certes été exemptée de mise en réserve en raison de sa nature forfaitaire. Ce choix n’a cependant pas eu d’incidence sur le montant de crédits mis en réserve au niveau du BOP, compensé par un surcroît de mise en réserve sur les crédits d’AME de droit commun.
 
@@ -332,7 +316,6 @@ Ce taux correspond à l’application d’un taux de 8 % aux crédits du program
 Concernant les opérateurs, un taux de 0,5 % a été appliqué à la part des SCSP destinée à financer des dépenses de personnel, ainsi que le prévoit la circulaire du 24 août 2016 relative aux opérateurs. Le taux de mise en réserve a de surcroît été adapté à la situation de chaque opérateur afin de tenir compte des efforts demandés.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SANTÉ 19 -->
 
 Quant à l’Agence de santé de Wallis-et-Futuna, une dérogation a été accordée par la direction du budget afin d’appliquer les taux en vigueur pour les opérateurs.
 
@@ -363,7 +346,6 @@ Les annulations de crédits sur le programme 183, pour un montant de 9,15 M€ e
 Ces annulations, seul mouvement de crédits du programme en 2017, contrastent avec les exercices précédents, qui avaient donné lieu à des ouvertures de crédits en LFR pour financer l’AME de droit commun. Elles font suite à la baisse constatée en conférence de gestion de septembre du nombre de bénéficiaires consommants de l’AME de droit commun au premier semestre 2017 et reposent sur une hypothèse de baisse globale du nombre de bénéficiaires consommants sur l’ensemble de l’année 2017.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Cependant, cette hypothèse a vraisemblablement conduit à une prise de risque excessive, dans la mesure où elle s’appuie sur une baisse du nombre de bénéficiaires consommants que l’administration ne parvient toujours pas à expliquer.
 
@@ -393,7 +375,6 @@ Les deux principaux mouvements de crédits du programme concernent l’annulatio
 Les autres mouvements de crédits portent sur des opérations de moindre ampleur. Il s’agit du transfert de 0,8 M€ du programme 129 vers le programme 204 pour l’achat de malles amorces, du transfert de 19 k€ du programme 148 vers le programme 204 pour la formation des apprentis et du redéploiement en LFR d’une réserve parlementaire à hauteur de 8 k€.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SANTÉ 21 -->
 
 Le programme 204 a enfin été abondé par fonds de concours à hauteur de 18 M€, afin d’accompagner les établissements de santé à se désengager des emprunts structurés.
 
@@ -412,7 +393,6 @@ Les taux d’exécution atteints sur le programme 204, 99,6 % des AE et 99,9 % d
 Pour le programme 183, en revanche, les taux d’exécution sont dépourvus de signification, dans la mesure où la dette de l’État à l’égard de l’assurance maladie sert en pratique de variable d’ajustement entre les dépenses d’AME réalisées et les crédits disponibles. La hausse non anticipée des dépenses d’AME observée en fin d’année a ainsi conduit à un accroissement de cette dette à hauteur de 37,8 M€, portant le stock de dette au titre de l’AME à 58,9 M€.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### 1.3 Des dépenses quasiment stables à périmètre constant
 
@@ -437,7 +417,6 @@ Entre 2016 et 2017, les crédits de paiement consommés sont ainsi passés de 1,
 Malgré la baisse des dépenses de la mission à périmètre courant, celles-ci s’écartent encore de 1 M€ en CP hors fonds de concours du plafond de 1,23 Md€ prévu par la LPFP 2014-2019 pour 2017. Cet écart atteint 68 M€ après retraitement du plafond LPFP pour tenir compte du changement de périmètre et s’établirait même à 106 M€ si l’on intégrait le surcroît de dette de l’État à l’égard de l’assurance maladie au titre de l’AME
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SANTÉ 23 -->
 
 ###### Tableau n° 6 : Comparaison de l’exécution aux plafonds prévus dans
 
@@ -467,7 +446,6 @@ L’accroissement des dépenses du programme 204 résulte principalement de la d
 Ce surcroît de dépenses a cependant été atténué par les mouvements de crédits opérés en gestion, permettant une baisse des crédits consommés de 5,8 M€ par rapport aux crédits ouverts en LFI. Les économies réalisées proviennent pour l’essentiel de l’annulation de 24,5 M€ en CP par décret d’avance du 20 juillet 2017, portant notamment sur des crédits devenus sans objet pour l’École des hautes études en santé publique (EHESP).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### 1.4 Une soutenabilité fragile compte tenu des différents risques à venir
 
@@ -499,7 +477,6 @@ Les restes à payer résultent de dossiers à portée pluriannuelle dans le cadr
 S’agissant du programme 204, il s’agit d’une part des crédits nécessaires à la relocalisation et la construction du Centre international de recherche sur le cancer (CIRC), localisé à Lyon, qui à la suite d’une réunion interministérielle le 5 octobre 2017, a fait l’objet d’une décision de co-financement entre le ministère de la santé, le ministère de la recherche et de l’enseignement supérieur, le ministère des affaires étrangères et la métropole de Lyon. La partie du financement qui revient au programme 204 devra être assurée par les crédits du programme, sans mesure de compensation.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SANTÉ 25 -->
 
 Une enveloppe de 5,3 M€ crédits en AE a ainsi été débloquée en totalité fin 2017. Les crédits de paiements sont quant à eux répartis selon un échéancier de paiements courant sur quatre ans, de 2018 à 2021. Le premier paiement doit intervenir en 2018 pour un montant de 333 000 €, après la transmission de livrables par la métropole de Lyon, avec laquelle une convention a été signée2.
 
@@ -522,7 +499,6 @@ Comme la Cour l’a souligné à plusieurs reprises, l’agence de santé de Wal
 [^2]: 2 Puis 1 M€ en 2019 et 2 M€ en 2020 et 2021.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Nouvelle-Calédonie et d’une masse salariale élevée (42% du budget de l’agence).
 
@@ -551,7 +527,6 @@ La LFI 2017 avait prévu une dotation de 9,2 M€ à destination de l’ONIAM vi
 [^3]: 3 Chiffre prévisionnel.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SANTÉ 27 -->
 
 En 2017, compte tenu du temps d’instruction nécessaire à chacun des dossiers et du retard dans l’installation du comité d’experts4, seuls 500 000 € ont été dépensés au titre de l’indemnisation des victimes de la Dépakine. Les crédits restants ont été pour une part redéployés en interne pour financer des dépenses non prévues (cf. infra) et, pour une autre part, annulés lors du décret d’avance du 20 juillet 2017.
 
@@ -566,7 +541,6 @@ Comme indiqué dans la partie 1.1., la mission a vu son périmètre se réduire 
 [^4]: 4 Décret n° 2017-810 du 5 mai 2017 relatif à la prise en charge et à l'indemnisation des victimes du valproate de sodium et de ses dérivés.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### 1.4.3.4 Une hausse prévisible du nombre de bénéficiaires de l’AME
 
@@ -575,7 +549,6 @@ En 2018, la DSS prévoit une hausse de 4,8 % des effectifs de bénéficiaires de
 Cette hausse peut représenter un risque pour la soutenabilité du programme 183, qui devra financer des dépenses croissantes, qui risquent de l’éloigner de la norme de dépense fixée dans la LPFP 2018-2022.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SANTÉ 29 -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -609,7 +582,6 @@ Cette hausse s’explique par l’augmentation des dépenses d’AME de droit co
 [^5]: 5 Le RAP 2017 indique des dépenses de l’ordre de 801,1 M€ pour l’aide médicale d’Etat en 2017.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 De surcroît, les dépenses d’AME n’ont pas bénéficié en 2017 d’économies qui auraient pu être générées par de nouvelles mesures structurelles, alors que l’année 2015 avait vu la suppression progressive des coefficients de majoration des tarifs hospitaliers au titre de l’AME et la suppression du remboursement des médicaments à service médical rendu (SMR) faible.
 
@@ -640,7 +612,6 @@ Les autres dépenses d’intervention, qui recouvrent les subventions aux associ
 Concernant les associations, la dotation de l’État était relativement stable en 2015 et 2016, puis en légère baisse en 2017 (13,6 M€ contre
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SANTÉ 31 -->
 
 14,4 M€ en 2016, en CP). Cette baisse tient notamment à la mise en place de l’Union nationale des associations agréées d’usagers des systèmes de santé (UNAASS) dont une partie du financement est désormais assurée par les crédits du Fonds national pour la démocratie sanitaire (FNDS). Les associations subventionnées en 2017 sont au nombre de 136, ce qui témoigne du caractère très fragmenté de ce financement et interroge sur l’efficacité des actions menées.
 
@@ -668,7 +639,6 @@ La DGS a indiqué que dans le cadre de la mise en place d’un comité stratégi
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ### 2.2 Des économies qui se font attendre sur les dépenses allouées aux opérateurs
 
@@ -691,7 +661,6 @@ Les 6 M€ d’économies obtenues en programmation sur les opérateurs devaient
 [^6]: 6 Mise en cohérence des projets stratégiques des agences, raccordement au RIE, centralisation des achats, mutualisation des moyens de gestion.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SANTÉ 33 -->
 
 ###### Tableau n° 12 : Évolution de la SCSP depuis 2016, en euros (en
 
@@ -720,7 +689,6 @@ S’agissant des cinq opérateurs qui n’ont pas évolué entre 2016 et 2017, o
 Lors des années précédentes, la réduction des crédits s’était traduite par des prélèvements importants sur les fonds de roulement des opérateurs
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 (70 M€ en tout en 2016). Or, d’après le dernier compte rendu de gestion de septembre 2017, aucune alerte sur la trésorerie de ces opérateurs n’a été signalée lors de l’exercice 2017, hormis l’ABM dont le fonds de roulement a dû être prélevé à hauteur de 242 000 € en cours de gestion.
 
@@ -749,7 +717,6 @@ Le programme 204 a porté en 2017 d’importantes baisses d’effectifs sous pla
 -Une réduction de 28 ETPT pour l’ANSP, compensée par le transfert de 21 ETPT relevant des effectifs CIRE, soit une baisse de 7 ETPT en tout ; - Des réductions de 4 ETPT pour l’ABM et de 15 ETPT pour l’ANSM ;
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SANTÉ 35 -->
 
 -Des réductions de 4 ETPT pour l’INCa et de 12 ETPT pour l’EHESP.
 
@@ -780,7 +747,6 @@ En exécution, les effectifs hors-plafond sont de 95,81 ETPT, contre 93 inscrits
 [^7]: 7 Ce chiffre tient compte du transfert du financement de l’ABM et de l’EHESP vers l’assurance maladie.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t194 pages=36 -->
 - **Titre** : Tableau n° 15 :  Évolution des effectifs hors-plafond de la mission
@@ -815,7 +781,6 @@ Ces économies sont encore insuffisantes, comme en témoigne le solde déficitai
 Les dépenses de fonctionnement de la mission santé relèvent principalement des subventions pour charges de service public (catégorie
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SANTÉ 37 -->
 
 32) versées aux opérateurs du programme 204, à hauteur de 329,9 M€ en CP en 2017. En comparaison, les dépenses de fonctionnement hors opérateurs portent sur un montant plus modeste, de 14,7 M€ en CP pour le programme 204, dont 8,9 M€ alloués aux frais de justice, et 464 k€ pour le programme 183.
 
@@ -842,14 +807,12 @@ Concernant le programme 183, les trois dépenses fiscales qui lui sont rattaché
 Quant au programme 204, il compte sept dépenses fiscales, contre 6 en 2016. Une nouvelle dépense fiscale permet l’exonération des indemnités journalières (IJ) servies au titre des maladies longues et coûteuses, à compter du 1er janvier 2017 (cf. article 154 bis A du code général des impôts).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 L’utilité et l’efficacité de certaines dépenses fiscales sont sujettes à caution. Ainsi, la réduction de TVA à 10 % sur les prestations réalisées dans les établissements thermaux mérite d’être revue, dans la mesure où sa cible est extrêmement réduite. De même, la déduction forfaitaire de l’impôt sur le revenu accordé aux médecins conventionnés peut doublonner avec les dispositifs incitatifs déjà en vigueur dans la convention médicale.
 
 La Cour recommande depuis plusieurs années de procéder à l’évaluation de l’efficacité des dépenses fiscales. Cette évaluation, à caractère nécessairement interministériel, implique d’associer l’administration fiscale dans la mesure où elle détient la majorité des données. Interrogée à ce sujet, la direction du budget indique vouloir privilégier, non pas une évaluation globale de l’ensemble des dépenses fiscales, mais plutôt une évaluation thématique, en lien avec l’évaluation d’une politique publique. À ce jour toutefois, aucune des deux options n’a été mise en œuvre.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SANTÉ 39 -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -882,7 +845,6 @@ Comme lors des exercices précédents, la budgétisation initiale des crédits d
 Après la refonte de la maquette intervenue en 2016 afin de mettre en conformité les indicateurs de la mission avec les axes de la loi de modernisation de notre système de santé, la maquette de performance est restée stable en 2017 et n’a pas fait l’objet d’évolutions majeures.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Les six indicateurs de performance du programme 183 n’ont pas évolué par rapport à l’exercice 2016. Ils visent chacun à évaluer la performance du service rendu lors de la liquidation des prestations servies dans le cadre du programme 183 (indemnisation via le FIVA ou accès à l’AME de droit commun). À ce titre, ils sont davantage des indicateurs de qualité de service. En revanche, ils n’ont aucun lien avec la qualité de la programmation budgétaire et de son exécution.
 
@@ -897,7 +859,6 @@ L’indicateur relatif à l’état de santé perçu de la population paraît to
 En termes de résultats, les indicateurs de la mission apparaissent conformes aux cibles définies.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SANTÉ 41 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -916,7 +877,6 @@ Les transferts en 2017 de la part de financement par l’assurance maladie de l�
 En revanche, rien n’indique que ces nouveaux transferts concourent effectivement à la simplification du partage des responsabilités entre État et assurance maladie. La répartition de l’enveloppe du FIR en témoigne, effectuée par le secrétaire général des ministères sociaux et les DG d’ARS, en dépit d’un financement intégralement assuré par l’assurance maladie et qui n’évite pas que certaines actions de la CNAMTS aient le même objet que d’autres assignées au FIR.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 À ce titre, la recommandation mérite d’être à nouveau formulée au titre de l’année 2017.
 
@@ -937,7 +897,6 @@ Cette recommandation n’a donc pas été mise en œuvre en 2017.
 Recommandation n° 5 : procéder à un renouvellement de la maquette de performance du programme 183, dont certains indicateurs paraissent peu opérants.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION SANTÉ 43 -->
 
 Cette recommandation n’a pas été mise en œuvre. Elle visait la mise à jour d’indicateurs de performance du programme 183 jugés peu pertinents, à l’image de l’indicateur 1.2 correspondant au pourcentage des dossiers d’AME présentant des ressources nulles, ayant toujours atteint 100 % sur les quatre dernières années. Aucune évolution de la maquette de performance n’a cependant eu lieu en 2017.
 

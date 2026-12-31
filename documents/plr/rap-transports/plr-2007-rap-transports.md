@@ -34,7 +34,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -162,7 +161,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # ÉTATS RÉCAPITULATIFS
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Transports 9 -->
 
 #### RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -223,12 +221,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Transports Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Transports 11 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -346,10 +342,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Transports 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Transports Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -456,14 +450,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Transports 15 -->
 
 <!-- p. 16 -->
 
 # PROGRAMME 203
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 Réseau routier national Programme n° 203 17 -->
 
 #### PROGRAMME 203
 
@@ -483,7 +475,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Réseau routier national Programme n° 203 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -496,7 +487,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 L’année 2007 a été marquée par le Grenelle de l’environnement, la poursuite du transfert aux départements des routes nationales d’intérêt local, la mise en action des nouveaux services routiers et le renforcement du contrôle du respect par les sociétés concessionnaires d’autoroutes de leurs obligations, notamment en matière tarifaire. Dans le domaine routier, le Grenelle de l’environnement s’est traduit essentiellement par les études préalables à la mise en place d’une tarification de l’usage par les poids lourds du réseau routier non concédé et la préparation d’une nouvelle politique qui devrait être finalisée en 2008. Un linéaire supplémentaire de routes nationales de 340 km environ a été transféré en 2007 aux départements, après le transfert de 16 947 km réalisé en 2006. Au 1er janvier 2008, 574 km restent à reclasser dans la voirie départementale ou communale pour atteindre le linéaire définitif de routes nationales de  11870 km. Les services routiers ont été adaptés au nouveau périmètre du réseau routier national non concédé. Ils sont désormais organisés en 11 directions interdépartementales des routes (DIR) assurant l’entretien, l’exploitation et la gestion du réseau et 21 services chargés, au sein des directions régionales de l’équipement, de la maîtrise d’ouvrage des opérations d’investissement de développement. Un an après leur mise en place, ces services sont maintenant pleinement opérationnels. Cette nouvelle organisation, fondée sur un nombre fortement réduit de services déconcentrés dédiés, mieux structurés et mobilisés sur des missions précises, permet un meilleur pilotage d’ensemble au niveau national et une efficacité opérationnelle renforcée. Dans le domaine de la sécurité, l’année 2007 a vu l’achèvement du programme de mise aux normes de la plus grande partie des tunnels hors de l’Ile-de-France qui nécessitaient des travaux et la poursuite des études des aménagements lourds à réaliser dans les tunnels de l’Ile-de-France au-delà des mesures déjà prises. Au rythme actuel, l’achèvement de ce programme est envisagé à l’horizon 2012. Par ailleurs, la mise en œuvre de la démarche SURE (sécurité des usagers sur les routes existantes), portant sur les itinéraires présentant une accidentalité anormalement élevée, a été relancée par les DIR. Enfin, une nouvelle action préventive a été étudiée et expérimentée. Elle consiste à faire réaliser régulièrement des inspections de sécurité sur l’ensemble du réseau par des auditeurs différents des gestionnaires habituels des routes concernées. Cette nouvelle procédure sera finalisée en 2008 et devrait permettre d’améliorer encore la sécurité sur le réseau routier national qui représente environ 12% du nombre total de tués et de blessés hospitalisés et 15% des tués alors qu’il écoule environ le tiers de la circulation routière française totale. Le programme de régénération des chaussées, qui constitue une des priorités des années à venir, a été engagé en commençant par l’autoroute A25 entre Lille et Dunkerque. Les résultats mesurés à l’aide des indicateurs caractérisant l’état des chaussées et des ouvrages d’art soulignent une dégradation progressive s’agissant des chaussées. Ceci implique de maintenir nos efforts en la matière. La progression de l’indice de satisfaction des usagers sur le réseau autoroutier tant au titre des services que de l’état physique du réseau constitue une première reconnaissance des actions engagées. Dans un souci d’une meilleure homogénéité du niveau de service, l’effort doit également porter sur le réseau non autoroutier où la satisfaction des usagers est moindre.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 203 Réseau routier national 19 -->
 
 Dans le cadre de la certification des comptes de l’Etat, un effort particulier a été entrepris en 2007 pour la fiabilisation de l’évaluation du patrimoine routier de l ‘Etat portant à la fois sur les voies en service et sur celles en construction compte tenu des transferts intervenus au profit des collectivités territoriales. La dégradation de l’état du réseau routier national s’est par ailleurs traduite par une augmentation de la dépréciation du patrimoine de l’Etat. S’agissant du développement du réseau, l’avancement des volets routiers des contrats Etat-régions 2000-2006 s’établit à 92% fin 2007 et s’est notamment concrétisé par la mise en service de la section Argentan-Sées de l’autoroute A88, de la déviation de Bellac en Haute-Vienne, de la déviation de la RN 66 à Rupt-sur-Moselle dans les Vosges, du tunnel du Lioran dans le Cantal et de la déviation d’Embrun dans les Hautes-Alpes, ainsi que par l’achèvement de la couverture de l’autoroute A3 à Montreuil et Bagnolet. Le réseau à péage a quant à lui été complété par la mise en service de la section Coynelle – Col de Fau qui achève le tronçon Grenoble – Coynelle de l’A51, le contournement Nord de Langeais et la section Druye – Saint–Romain sur Cher de l’autoroute A85. Les résultats en matière de coûts de construction sont tout à fait satisfaisants, la différence pour l’ensemble des opérations mises en service en 2007 entre les coûts finaux observés et les estimations lors de la déclaration d’utilité publique, ramenés dans les mêmes conditions économiques, étant quasi nulle. Cette maîtrise d’ensemble s’accompagne néanmoins de variations sensibles opération par opération. Pour ce qui concerne le réseau concédé, le contrôle des modalités d’application des hausses de tarif de péage a été très sensiblement renforcé. En particulier, la direction générale des routes a veillé à ce que le principe de neutralité financière des modulations tarifaires permises par les contrats de concession soit strictement respecté. L’année 2007 a enfin été marquée par la tenue en septembre du Congrès de l’Association mondiale de la route qui revenait à Paris 100 ans après sa première édition. Cette manifestation centrée sur le thème du développement durable a rassemblé plus de 3000 acteurs du secteur de la route, venant de 119 pays. Elle a eu un rayonnement particulier consacré par une réunion de 61 ministres étrangers qui ont échangé sur les différentes finalités de la tarification routière. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -519,7 +509,6 @@ Dans le cadre de la certification des comptes de l’Etat, un effort particulier
 - INDICATEUR 3.2 : État des ouvrages d’art.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Réseau routier national Programme n° 203 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -564,7 +553,6 @@ Dans le cadre de la certification des comptes de l’Etat, un effort particulier
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 203 Réseau routier national 21 -->
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -601,7 +589,6 @@ Dans le cadre de la certification des comptes de l’Etat, un effort particulier
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Réseau routier national Programme n° 203 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -619,7 +606,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 203 Réseau routier national 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -662,7 +648,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Réseau routier national Programme n° 203 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -706,7 +691,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 203 Réseau routier national 25 -->
 
 <!-- tableau id=p025-t137 pages=25-26 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -794,7 +778,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Réseau routier national Programme n° 203 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p026-t518 pages=26 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -813,7 +796,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 203 Réseau routier national 27 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -837,7 +819,6 @@ Action n°02 (28,61%)
 Action n°03 (3,92%)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Réseau routier national Programme n° 203 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -856,7 +837,6 @@ ACTION n° 02 : Entretien et exploitation
 ACTION n° 03 : Politique technique, action internationale et soutien au programme
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 203 Réseau routier national 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -901,7 +881,6 @@ Commentaires techniques : Cet indicateur a été abandonné à partir du RAP 200
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Réseau routier national Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 <!-- tableau id=p030-t113 pages=30 -->
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
@@ -930,7 +909,6 @@ Les résultats mettent en évidence  une augmentation de la satisfaction des usa
 Commentaires techniques : Cet indicateur reflète le coût kilométrique théorique reconstitué d’une route neuve à 2x2 voies de 10 kilomètres de longueur aux caractéristiques normalisées représentatives d’une moyenne nationale en termes d’éléments fonctionnels (échangeurs, rétablissements routiers, …). Les opérations d’investissement sur le réseau non concédé prises en compte sont celles qui sont mises en service sur une période glissante de deux ans entre juillet de l’année n-2 et juin de l’année n d’établissement du rapport annuel de performance (soit de juillet 2005 à juin 2007 au titre du rapport annuel de performance 2007) permettant ainsi de tenir compte du délai d’établissement des bilans financiers des opérations et de disposer d’un nombre plus important d’opérations prises en compte afin de constituer un échantillon statistiquement plus représentatif. Les coûts sont actualisés à l’aide de l’index TP01 (index général des travaux publics) et ramenés à la même base de référence, en valeur janvier 2006, aux fins de comparaison possible des valeurs annuelles successives de l’indicateur. Les coûts internes à l’administration au titre notamment du suivi et de la maîtrise d’œuvre ne sont pas pris en compte dans le coût des opérations.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 203 Réseau routier national 31 -->
 
 #### INDICATEUR 2.2 : Maîtrise des coûts: variation des coûts de construction des opérations par rapport aux prévisions.
 
@@ -971,7 +949,6 @@ Commentaires techniques : Le calcul est fondé sur une modélisation fonction de
 Commentaires techniques : Cet indicateur reflète l’intérêt socio-économique des opérations d’investissement mises en service dans l’année. Son calcul fait intervenir le montant de l’investissement et le bénéfice actualisé (tel que défini dans l’instruction n°98-99 du 20 octobre 1998 relative aux méthodes d’évaluation économique des investissements routiers en rase campagne modifiée par l’instruction cadre du 25 mars 2004 relative aux méthodes d’évaluation économique des grands projets d’infrastructures de transport complétée par la lettre circulaire du 27 mai 2005 du ministre de l’équipement modifiant principalement la valeur du taux d’actualisation à appliquer à l’évaluation des investissements publics). Le premier sous-indicateur est le rapport entre la somme des bénéfices actualisés et la somme des coûts d’investissements des opérations mises en service dans l’année 2007. Le second, relatif à la médiane des bénéfices actualisés rapportés aux montants des investissements (médiane des bénéfices sur investissement) a été ajouté afin de mieux prendre en compte les opérations de faible montant peu représentées dans le premier sous-indicateur. Ces opérations d’un coût limité peuvent présenter des bénéfices actualisés faibles en valeur absolue mais une rentabilité socio-économique importante. La valeur cible à l’horizon 2010 correspond à la prévision afférente aux opérations dont la mise en service est prévue à cet horizon, ceci compte tenu du degré de connaissances ou d’anticipation des programmations annuelles et de l’achèvement des contrats de plan notamment.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Réseau routier national Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -990,7 +967,6 @@ La congestion sur les principaux corridors de circulation ( A1 Paris-Belgique ; 
 L’évolution des résultats 2006 et 2007 montre une forte variabilité liée aux spécificités des opérations mises en service dans l’année. La cible à l’horizon 2010 représente une valeur moyenne qui semble pertinente compte tenu des opérations dont la mise en service est envisagée. A plus long terme, pour les opérations qui restent à engager et qui devront faire l’objet d’une sélection dans le cadre du dispositif post contrat Etat-Régions, la valeur cible correspond aussi à un objectif de rentabilité économique dans la sélection des investissements à venir.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 203 Réseau routier national 33 -->
 
 #### OBJECTIF n° 3 : Entretenir et exploiter le réseau routier national au meilleur coût
 
@@ -1023,7 +999,6 @@ Commentaires techniques : Cet indicateur caractérise l’état des ouvrages d�
 On observe une poursuite de la dégradation de l’état des chaussées et un maintien de celui des ouvrages d'art. L’analyse fine des notes IQRN des différentes catégories de voies confirme cette tendance qui se traduit par une augmentation de la valeur de la dépréciation du réseau routier national dans la comptabilité patrimoniale de l’Etat au titre des comptes 2007. Aujourd’hui, les couches de roulement sont renouvelées en moyenne tous les 20 ans (5% par an) pour une durée de vie moyenne de 12 ans. Les efforts sensibles consentis à partir de 2008 pour l'entretien du réseau devraient permettre d'inverser la tendance. Pour les ouvrages d’art, les efforts portent d'une part sur la réparation des ouvrages gravement altérés et pouvant poser des problèmes de sécurité publique, et d'autre part, sur l'entretien préventif afin d’éviter, dans une logique économique, l’apparition de désordres majeurs dont les coûts de réparation sont alors beaucoup plus importants.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Réseau routier national Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1066,7 +1041,6 @@ On observe une poursuite de la dégradation de l’état des chaussées et un ma
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 203 Réseau routier national 35 -->
 
 #### ÉVOLUTION DES EMPLOIS
 
@@ -1095,7 +1069,6 @@ Les mesures catégorielles mises en œuvre en 2007 par la Direction Générale d
 En 2007, la contribution employeur au compte d’affectation spéciale « Pensions » s’est élevée à 2,558 M€, dont 2,542 M € au titre des agents titulaires civils (taux de 50,74 %) et 0,015 M € au titre des allocations temporaires d'invalidité (taux de 0,31%). Le montant de la cotisation employeur à la Caisse nationale d'allocations familiales (taux de 5,4%) a été de 0,334 M €. Le montant de la cotisation employeur au Fonds national d'aide au logement (taux de 0,3%) a été de 0,017 M €.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Réseau routier national Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p036-t170 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1126,7 +1099,6 @@ En 2007, la contribution employeur au compte d’affectation spéciale « Pensio
 Le chiffre des autorisations d’’engagement non affectées au 31/12/2007 est constitué en totalité de fonds de concours.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 203 Réseau routier national 37 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1159,7 +1131,6 @@ La quasi-totalité des ressources de cette action est constituée de fonds de co
 Dépenses de fonctionnement autres que celles de personnel Au cours de l’exercice 2007, 18.664.183 euros d’autorisations d’engagement ont été engagés et 34.725.797 euros de crédits de paiement ont été mandatés sur des dépenses de fonctionnement alors que ces crédits avaient été inscrits dans la catégorie des dépenses d’investissement. Ces montants comprennent principalement les études générales, les études d’évaluation et d’impact, les frais juridiques et de contentieux (indemnités et honoraires d’avocats) et les dépenses de fonctionnement participant à la réalisation des opérations d’investissement.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Réseau routier national Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Ils représentent 1,7 % en autorisations d’engagement et 3 % en crédits de paiement consommés sur cette action contre respectivement 2,5 % et 4 % en 2006. Subventions pour charges de service public Aucune subvention pour charge de service public n’a été versée par le programme Réseau routier national en 2007. Les dépenses inscrites dans cette catégorie concernent des opérations engagées au titre des contrats Etat-régions et qui auraient dues être à ce titre imputées dans la catégorie des dépenses d’intervention.
 
@@ -1195,7 +1166,6 @@ L’écart entre la réalisation et la prévision s’explique notamment par : 2
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 203 Réseau routier national 39 -->
 
 #### EFFECTIFS
 
@@ -1231,7 +1201,6 @@ L’écart entre la réalisation et la prévision s’explique par :
 La sur-consommation de crédits de fonctionnement par rapport à la prévision du projet annuel de performance s’explique notamment par l’imputation entre le titre 3 des dépenses des sous-actions « Chaussées : entretien préventif et réhabilitation et autres équipements » alors qu’en prévision l’ensemble de ces dépenses avaient été inscrites dans la catégorie des dépenses d’investissement.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Réseau routier national Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p040-t150 pages=40 -->
 - **Titre** : CHARGES DE LA DETTE DE L’ÉTAT
@@ -1276,7 +1245,6 @@ Au cours de l’exercice 2007, 13.135.515 euros et 23.628.778 euros ont été re
 Par souci de simplification, les effectifs du programme Réseau routier national sont regroupés au sein de cette action. Il convient de rappeler que la masse salariale des personnels des services déconcentrés et des services techniques concourant au programme Réseau routier national figure dans le programme Soutien et pilotage des politiques de l’équipement : ainsi la masse salariale du programme «  Réseau routier national » correspond à la masse salariale des seuls agents de la direction générale des routes. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 203 Réseau routier national 41 -->
 
 <!-- tableau id=p041-t231 pages=41 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -1307,7 +1275,6 @@ Par souci de simplification, les effectifs du programme Réseau routier national
 Annulations de crédits Une annulation de crédits à hauteur de 800.000 euros sur les dépenses de personnel est intervenue en loi de finances rectificative. Redéploiement de crédits 27 millions d’euros en autorisations d’engagement et en crédits de paiement ont été redéployés au profit de l’action 3 « Politique technique, action internationale et soutien au programme » en cours de gestion pour participer au financement des dépenses de fonctionnement des directions interdépartementales des routes. Rattachement de fonds de concours Les rattachements de fonds de concours ont été en 2007 plus faibles que la prévision inscrite dans le projet annuel de performance. En effet, 4.443.185 euros d’autorisations d’engagement préalables et de fonds de concours ont été rattachés au cours de l’exercice alors que la prévision s’élevait à 9.000.000 d’euros.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Réseau routier national Programme n° 203 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1365,7 +1332,6 @@ L’ÉQUIPEMENT
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 203 Réseau routier national 43 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1406,7 +1372,6 @@ Soutien et pilotage des politiques de l’équipement (Mission
 Les régles de déversement des actions du programme « Soutien et pilotage des politiques de l’équipement » sont identiques à celle exposées dans le projet annuel de performance 2007.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Réseau routier national Programme n° 203 ANALYSE DES COÛTS PLR 2007 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1441,7 +1406,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 # PROGRAMME 207
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 Programme n° 207 Sécurité routière 47 -->
 
 #### PROGRAMME 207
 
@@ -1461,7 +1425,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sécurité routière Programme n° 207 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1474,7 +1437,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 Pour l'année 2007, le bilan provisoire s'élève à 4 841 personnes tuées sur les routes (France métropolitaine et départements d’outre mer), soit une baisse de 2% par rapport à l'année précédente. Il s'agit de la sixième année consécutive de baisse, ce qui correspond, depuis 2002, à une réduction de 43% du nombre de personnes tuées. Au total, ce sont près de 11 000 vies qui ont été sauvées et 130 000 personnes blessées épargnées, soit le meilleur résultat parmi les pays européens. Ces performances ont été reconnues et récompensées lors de la première Conférence du « Road Safety PIN » à Bruxelles en juin 2007. Toutefois, ce bilan est à nuancer puisque le nombre annuel d'accidentés corporels a augmenté de 1,3% en 2007 (81 378 accidents contre 80 309 en 2006) ainsi que le nombre de personnes blessées (+ 2,4%, soit 104 601 en 2007 contre 102 125 en 2006). Il n'y a également pas eu d'amélioration pour les piétons et les usagers de deux-roues motorisés, la baisse de la mortalité concernant surtout les conducteurs et les passagers de véhicules légers. La baisse de la mortalité sur la route en 2007 est moins importante que les années précédentes. Ce ralentissement des progrès s’explique notamment par le fait que toutes les opérations sur la vitesse, principal levier d’action contre la mortalité ces dernières années, ont porté leurs fruits. Les baisses les plus significatives entre 2006 et 2007 ont eu lieu en août (-10,5%) et en octobre (- 19,6%). Le mois le moins meurtrier reste celui de février, comme en 2006, avec 277 tués. A ce jour, on peut noter que février 2006 et février 2007 sont les deux mois, depuis la mise en place des statistiques, où le nombre de tués n’atteint pas 300. En revanche, la plus forte augmentation concerne le mois de janvier 2007 (+ 13% de tués) qui fait suite à un mois de décembre 2006 particulièrement mauvais. Cette tendance, dès le début de l'année, a conduit le gouvernement à réagir très vite et à organiser, le 7 mars 2007, des Rencontres nationales de la Sécurité routière. Elles se sont déroulées en présence du Premier ministre, et ont été introduites par le ministre des Transports et le vice-président de la Commission européenne en charge des Transports. Elles ont permis de dégager un premier bilan des actions nécessaires pour progresser en France et de rechercher des pistes de progrès au travers des expériences étrangères. Ainsi, des représentants de la société civile dans différents domaines -sport, médias, santé, association des maires de France, universités et grandes écoles, Medef, constructeurs automobiles, associations de jeunes, monde des loisirs et de la nuit, …- ont solennellement rappelé leur mobilisation et leurs engagements dans la lutte contre l’insécurité routière. Les axes d’intervention retenus en 2007 ont porté sur la lutte contre la mortalité des jeunes, la réduction de l’hécatombe des conducteurs des deux-roues motorisés et la baisse des accidents en milieu urbain. Ainsi, la sécurité routière a été présente lors de manifestations estivales, fréquentées essentiellement par les 15-24 ans, sur le thème de « SAM, le conducteur désigné ». Le lancement, en juillet, du site « sortez-revenez.fr » à destination des jeunes a complété ce dispositif. L'effort envers les deux-roues motorisés s'est porté sur la campagne de communication « restez motard à moto », largement développée lors du Mondial du deux-roues du 29 septembre au 7 octobre. Enfin, la huitième Semaine de la Sécurité routière du 15 au 22 octobre, a mis l'accent sur le « partage de la route » afin que chacun respecte les règles en toutes circonstances et se mette, à chaque instant, à la place des autres usagers. En effet, même s'il est en baisse, le bilan des personnes vulnérables reste encore trop lourd, tout comme l'accidentologie en milieu urbain.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 207 Sécurité routière 49 -->
 
 Concernant les axes d'amélioration énoncés pour 2007 :
 
@@ -1503,7 +1465,6 @@ Concernant les axes d'amélioration énoncés pour 2007 :
 - INDICATEUR 4.1 : Temps perdu dans les encombrements sur les réseaux de voies rapides urbaines des deux principales agglomérations françaises - INDICATEUR 4.2 : Rapport des taux de satisfaction comparés des usagers sur les actions de gestion de trafic et d’information routière sur les autoroutes gratuites et à péage.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sécurité routière Programme n° 207 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1552,7 +1513,6 @@ Concernant les axes d'amélioration énoncés pour 2007 :
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 207 Sécurité routière 51 -->
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1595,7 +1555,6 @@ Concernant les axes d'amélioration énoncés pour 2007 :
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sécurité routière Programme n° 207 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1614,7 +1573,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 207 Sécurité routière 53 -->
 
 <!-- tableau id=p053-t237 pages=53 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1655,7 +1613,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sécurité routière Programme n° 207 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1712,7 +1669,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 207 Sécurité routière 55 -->
 
 <!-- tableau id=p055-t278 pages=55 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -1731,7 +1687,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sécurité routière Programme n° 207 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1758,7 +1713,6 @@ Action n°03 (19,20%)
 Action n°04 (34,70%)
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 207 Sécurité routière 57 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1773,7 +1727,6 @@ ACTION n° 03 : Éducation routière
 ACTION n° 04 : Gestion du trafic et information des usagers
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sécurité routière Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1806,7 +1759,6 @@ Commentaires techniques : Il s’agit là d’un résultat provisoire donné ave
 On assiste en 2007, après cinq ans de fortes et très fortes baisses du nombre de personnes tuées à 30 jours (indicateur 1.1), à un ralentissement des progrès qui avait été annoncé en janvier 2007 lors de la présentation des résultats provisoires de 2006. L’évolution intra-annuelle analysée en données corrigées des variations saisonnières montre une très forte stabilité tout au long de l’année 2007 si l’on exclut l’exceptionnel mois d’avril. Décembre 2007 est un bon mois mais la baisse par rapport à décembre 2006  (– 16,5%) est accentuée par le fait que décembre 2006 présentait un mauvais bilan. A partir de données partielles sur les cinq premiers mois de l’année et qui ne représentent que 38 % du bilan estimé de l’année entière, il est possible de livrer une première analyse qui devra être confirmée en mai 2008 par l’Observatoire National Interministériel de Sécurité Routière (www.securiteroutiere.gouv.fr/infos-ref/observatoire) Par rapport à l’évolution globale, le bilan est plus favorable pour les usagers de véhicules à quatre roues mais moins favorable pour les piétons et les usagers de deux-roues motorisés ou non ; plus favorable pour la classe des 15-17 ans et celle des 45-64 ans mais l’est nettement moins pour celle des moins de 15 ans. Par types de réseaux, il n’apparaît pas d’évolution particulière.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité routière 59 -->
 
 Ces résultats s’expliquent essentiellement par la grande stabilité des vitesses moyennes pratiquées (– 0,5  %  au cours des huit premiers mois), une légère dégradation en matière d’alcoolémie et le retour à une progression de la circulation proche de celle observée dans le passé. Ces résultats se situent dans la tendance européenne des pays comparables En effet, l’Allemagne, comme la France, a connu une baisse de la mortalité sur la route de 2 % entre 2006 et 2007 alors que la Grande-Bretagne stagne dans ce domaine. L’Italie présente une baisse sur cette même période de 4%. Depuis 2001, la France est le pays européen qui a connu la plus importante baisse du nombre de tués sur la route avec -43%, la moyenne européenne étant sur la même période de - 20% (GB : -9% ; Allemagne : -29% ; Italie : -18%). OBJECTIF n° 2 : Mobiliser l’ensemble de la société sur la sécurité routière
 
@@ -1841,7 +1793,6 @@ Commentaires techniques : Ces données sont issues du baromètre gouvernemental 
 Commentaires techniques : Indicateur en cours de construction dans le PAP 2007 et abandonné dans le PLF 2008.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sécurité routière Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -1860,7 +1811,6 @@ Campagne (« Restez motard, à moto. ») engagée dès le printemps et reprise �
 L'enracinement de cette démarche a été renforcé par la création d'un site Internet dédié à l'information et l'échange avec les entreprises (www.risque-routier-professionnel.fr). Semaine de la sécurité routière (15-22 octobre 2007) Actions au niveau local (3 000 événements) consacrées au partage de l'espace de circulation entre les différentes catégories d'usagers. Campagne nationale de prévention « Juste un peu » dénonçant les petites libertés que chacun s'accorde avec le Code de la route (récompensée dans le cadre du prix citoyen décerné par l'assemblée nationale). L’alcool (devenu  le premier facteur de risque d’accident mortel) Grande campagne de sensibilisation promouvant le message « Soufflez, vous saurez. » avec la promotion d'éthylotests sur tout le territoire. L'évolution de l'opinion et des comportements en 2007 L'enquête menée en octobre 2007 par la société de sondage IFOP dans le cadre du baromètre gouvernemental indique certaines améliorations dans le comportement des Français au volant tout en constatant certains fléchissements. Ainsi, ces derniers font preuve d’une plus grande prudence sur les routes. Ils respectent notamment davantage les vitesses autorisées et les distances de sécurité. Plus précisément, la communication faite sur le thème de la sécurité routière affecte positivement les conducteurs malgré quelques disparités selon les régions et la catégorie socioprofessionnelle. Le nombre de personnes interrogées estimant avoir modifié leur comportement du fait de ces campagnes reste à un niveau élevé (68% en 2007) tout en marquant un léger recul (- 5 points en deux ans). Le premier effet de ces campagnes de sensibilisation quant aux dangers encourus sur les routes est la plus grande responsabilité affichée par les conducteurs. 82%  des personnes interrogées (+ 2 points en 1 an) déclarent mettre leur ceinture de sécurité à l’arrière et  seulement 24 %  (-1 point en 1 an)  déclarent encore ne pas respecter les limites de vitesse. Pourtant, les personnes interrogées déclarent être moins bien informées qu’auparavant sur les questions relatives à la sécurité routière. En effet, si 84 % des personnes interrogées se souviennent des campagnes de communication, seules 54% des personnes interrogées déclarent avoir connaissance de l’évolution de la réglementation routière (–6 points en 1 an). Cela milite pour un développement des campagnes de communication mais aussi d'information. Par ailleurs, les sources d’information dites classiques comme Bison futé, la Sécurité routière et les préfectures sont toujours les plus connues des usagers, mais on observe une évolution sensible de la hiérarchie des organismes contactés. En effet, les sites Internet spécialisés sont jugés très satisfaisants et sont pour la première fois cités comme la source principale d’information.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité routière 61 -->
 
 Enfin, il convient de noter que les Français continuent de juger la mise en place de radars automatiques efficace pour réduire le nombre d’accidents sur les routes mais ce chiffre est en baisse constante depuis deux ans. De plus, ils sont encore assez nombreux à estimer que ces radars automatiques ne modifieront pas durablement leur rapport à la vitesse sur les routes. OBJECTIF n° 3 : Améliorer le service du permis de conduire dans le cadre du développement de l’éducation routière tout au long de la vie
 
@@ -1899,7 +1849,6 @@ Commentaires techniques : Calcul du coût moyen : CM = S + FD + FF + FIC/total d
 Commentaires techniques : Le chiffre de la réalisation 2007 demeure un pourcentage provisoire (7 premiers mois de l’année 2007). Il reste lié au bilan définitif de l’insécurité routière à paraître en mai 2008.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sécurité routière Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### INDICATEUR 3.4 : Ecart entre le taux de réussite en première présentation au permis de conduire des écoles de conduite participant au dispositif du permis à 1 euro par jour (écoles conventionnées), et le taux de réussite en première présentation au permis de conduire des écoles de conduite
 
@@ -1922,7 +1871,6 @@ Pourcentage des auto-écoles ayant un taux de réussite en 1re présentation au 
 - d’autre part, le dispositif du « permis à un euro par jour » qui impose une charte de qualité relative à l’enseignement dispensé aux établissements ayant signé une convention. Ces leviers témoignent de la volonté d’améliorer la qualité de la formation dispensée par les établissements de la conduite et de la prise de conscience qui a conduit à présenter de plus en plus de candidats mieux préparés à la réussite en première présentation. La prévision pour 2007 a été dépassée de 2,78%, ces mesures ayant eu un impact plus important que prévu. Une progression linéaire permettrait d’atteindre la cible fixée pour 2010. Dépense moyenne d’un examen pratique du permis de conduire pour l’administration relevant du ministère élargi des Transports La dépense moyenne d’un examen pratique du permis de conduire relevant du ministère de l’Ecologie, du développement et de l’aménagement durables est passée de 25 à 26 € entre 2006 et 2007. Cette légère hausse s’explique du fait de l’augmentation du coût de la formation initiale et continue et de la revalorisation des indemnités de déplacement (augmentation de la nuitée et du prix de remboursement du km). Le second facteur représente 75% de l’augmentation. Toutefois, la création ou la réhabilitation de cinq centres d’examen du permis de conduire en 2007 et l’affectation d’inspecteurs sur ces sites ont permis de maîtriser le coût d’un examen du permis de conduire pour l’administration (moins de déplacements des inspecteurs et délégués). En outre, un meilleur accueil des candidats sur ces nouveaux centres a permis de diviser par cinq, en quatre ans, le nombre d’agressions à l’encontre des examinateurs.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité routière 63 -->
 
 Nombre de conducteurs de moins de 2 ans de permis impliqués dans un accident corporel sur le nombre de conducteurs impliqués dans un accident corporel La tendance à la baisse du nombre de conducteurs de moins de 2 ans de permis impliqués dans un accident corporel, sur les 7 premiers mois de l’année, s’explique par le permis probatoire qui incite le conducteur novice à être plus vigilant sur la route s’il veut bénéficier de l’intégralité de ses points après 2 ou 3 ans selon s’il a ou non bénéficié de la conduite accompagnée. Globalement, dans le cadre de l'éducation routière, les chiffres de l’année 2007 sont encourageants et permettent d’envisager d’autres mesures pour améliorer le service du permis de conduire. OBJECTIF n° 4 : Garantir la sécurité des déplacements routiers et améliorer la fluidité du trafic routier
 
@@ -1958,7 +1906,6 @@ Commentaires techniques : Cet objectif se décline selon les thèmes suivants :
 Commentaires techniques : Les données figurant dans le tableau ci-dessus concernent l’information des usagers, prévisionnelle et en temps réel, pour leur permettre de préparer, d'adapter leur déplacement et leur comportement de conduite. Remarque : Le ratio concerne le rapport des taux de satisfaction comparés des usagers sur les actions de gestion de trafic et d'information routière des autoroutes gratuites et à péage et non le pourcentage des usagers interrogés satisfaits des services suivants d’information des usagers
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sécurité routière Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -1969,7 +1916,6 @@ Temps perdu dans les encombrements Pour l’agglomération parisienne :  Le volu
 - les conditions météorologiques favorables (hiver 2006/2007 peu rigoureux) et l'étalement des départs en week-end des Franciliens. Pour l’agglomération lyonnaise (longueur du réseau équipé de systèmes d'aide à la gestion du trafic : 170 km), la mesure du temps perdu dans les encombrements en 2007 s'élève à 79 918 h.km. La valeur de l'indicateur, conforme aux prévisions, est en augmentation de 5% par rapport à 2006. Les systèmes de gestion dynamique du trafic déployés sur l'agglomération lyonnaise permettent néanmoins de limiter l'augmentation du volume des encombrements. Il n'y a pas eu, en 2007, de déploiement significatif d'équipements dynamiques ni de nouvelles mesures de régulation dynamique de trafic sur le réseau Coraly. L'augmentation du volume d'encombrement est donc liée principalement à l'augmentation du trafic. Taux de satisfaction comparés des usagers sur les services d’information routière, respectivement sur les autoroutes gratuites et à péage. L’indicateur est issu de l’enquête statistique qui mesure la satisfaction ressentie à l’égard des grands axes routiers. Le taux de satisfaction* des usagers quant aux services d’information routière a été de 83% (+ 3 points par rapport à 2006) sur les autoroutes gratuites (linéaire concerné : environ 2 500 km) et de 91% (+ 3 points par rapport à 2006) sur les autoroutes payantes (linéaire concerné : environ 8 000 km), soit un ratio de 83/91 = 0,91. Cet indicateur est légèrement inférieur à l'objectif fixé au PAP 2007 (0,92). Ce résultat montre que l'écart de satisfaction entre le réseau non concédé et les autoroutes concédées ne se réduit pas, ce qui est cohérent avec le niveau des crédits dédiés à l'entretien et au développement de nouveaux systèmes de recueil de données et d'information aux usagers (panneaux à messages variables, radio autoroutières,...).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 65 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2012,7 +1958,6 @@ Le tableau ci-dessous résume les mouvements opérés en cours de gestion, les c
 (1) Données ACCORD R01 – LFI + report + Fdc - annulation (2) Données INDIA – CDB05 du 16/01/2008
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Action n° 1 «Observation, prospective, réglementation et soutien au programme Les crédits délégués aux services déconcentrés pour la conduite des études ont été engagés tardivement et les CP n’ont pas pu être utilisés en totalité (0,74 M€ non utilisés). Action n° 2 « Démarches interministérielles et communication » Les campagnes de communication ont été amplifiées au cours du deuxième semestre sur les thèmes des petites infractions et de l’alcool, désigné en novembre 2007 comme la première cause de mortalité sur la route (Opération « Souffler, vous saurez »). Ce renforcement des campagnes de communication a entraîné un une consommation supérieure de 2,44 M€ par rapport au budget initialement prévu pour cette action. Action n° 3 « Education routière » Le dispositif du permis à un euro par jour est entré en 2007 dans sa deuxième année d’application et a été étendu au permis A (moto). Il était prévu d’y consacrer la somme de 10,05 M€. Son coût réel s’élève à 7,66 M€. Le budget 2007, préparé en août 2006, avait été dimensionné sur la base de 102 000 prêts et réévalué en août 2007 à environ 85 000 prêts. La période couverte du 1er octobre 2006 au 30 septembre 2007 s’est conclue par le financement de 79 281 permis. Cet écart de prévision est dû à trois facteurs difficiles à évaluer en début d’exercice que sont :
 
@@ -2041,7 +1986,6 @@ La réserve de précaution (hors titre 2) au titre de l’exercice 2007 est de :
 En 2007, la fongibilité des crédits a permis leur redéploiement d’une action vers une autre en cours d’exercice, en réponse aux aléas de gestion rencontrés. Ainsi, le redéploiement des crédits à partir du permis à 1 euro par jour a contribué au financement de campagnes de communication et d’opérations d’investissement dans les centres d’examen du permis de conduire. Il n’y a pas eu de fongibilité asymétrique.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 67 -->
 
 <!-- tableau id=p067-t143 pages=67 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -2091,7 +2035,6 @@ Le GVT positif a été de 1,71%, représentant une dépense de 0,113 M € (hors
 En 2007, la contribution employeur au compte d’affectation spéciale « Pensions » s’est élevée à 1,979 M€, dont 1,967 M € au titre des agents titulaires civils (taux de 50,74 %) et 0,012 M € au titre des allocations temporaires d'invalidité (taux de 0,31%). Le montant de la cotisation employeur à la Caisse nationale d'allocations familiales (taux de 5,4%) a été de 0,313 M €. Le montant de la cotisation employeur au Fonds national d'aide au logement (taux de 0,3%) a été de 0,017 M €.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p068-t170 pages=68 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2120,7 +2063,6 @@ En 2007, la contribution employeur au compte d’affectation spéciale « Pensio
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 69 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2159,7 +2101,6 @@ En AE, l’écart entre la LFI et la consommation s’explique à hauteur de 2,3
 L’écart entre le montant des AE de la LFI et celui de la consommation s’explique par des erreurs techniques. Il n’avait pas été prévu de crédits d’AE en titre 5 dans le PAP 2007 néanmoins la dépense correspond à la poursuite d’études antérieures imputées sur le titre 5
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p070-t150 pages=70 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2195,7 +2136,6 @@ Communication Nationale La totalité des crédits de la communication nationale 
 - Génération sécurité routière : « sortez-revenez » (3,34 M€), - Motards / automobilistes (0,43 M€), - Entreprises et sécurité routière (0,26 M€), - Somnolence (0,33 M€), - Complaisance : « juste un peu » (3,17 M€) - Alcool/éthylotests : « autotestez-vous (3,92 M€), - le conducteur désigné Sam (1,07 M€). Le coût des campagnes est constitué des études préalables, de l’élaboration des supports et de l’achat d’espace de diffusion (TV, presse, internet, presse, affichage). Ces campagnes ont été accompagnées par des actions hors média à hauteur de 3,9 M€ (relation presse/relations publiques, conseil stratégique, organisation de manifestations, participation à des événements nationaux notamment la Coupe du Monde de Rugby -0,26 M€- ).
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 71 -->
 
 Actions locales et de partenariat Le budget prévu en loi de finances initiale pour les actions locales et de partenariat (14,71 M€ en AE et CP) a été réparti à hauteur de 1/4 en dépenses de fonctionnement et 3/4 en dépenses de titre 6 dans la LFI. Or, en 2007, comme cela avait déjà été le cas en 2006, les AE et CP ont été consommés dans des proportions inversées (3/4 en titre 3 et 1/4 en titre 6). Cette inversion a été corrigée dans le PLF 2008 pour correspondre à la réalité de ces natures de dépenses Ainsi, les crédits de fonctionnement destinés aux actions locales et de partenariat ont été consommés à hauteur de 9,50 M€ en AE et 9,7 M€ en CP. Les crédits pour les actions locales et le partenariat ont permis de financer les actions locales dans le cadre des Plans Départementaux d'Actions de Sécurité Routière (PDASR) notamment des actions de communication de proximité et la formation des acteurs locaux (chefs de projets, coordinateurs, intervenants départementaux de sécurité routière). 90 % de ces crédits sont délégués aux services déconcentrés (PDASR). Les écarts entre prévisions et consommations s’expliquent de la manière suivante :
 
@@ -2232,7 +2172,6 @@ Le montant des dépenses dans le cadre des actions locales et de partenariat s�
 - la communication nationale (14,79 M€ en AE et en CP) - les actions locales et de partenariat (14,71 M€ en AE et en CP)
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Compte-tenu de l’importance de la communication nationale et de la fongibilité entre actions, ces dépenses ont finalement été les suivantes :
 
@@ -2263,7 +2202,6 @@ L’écart entre la LFI et la consommation, constaté en AE et en CP, s’expliq
 - la poursuite de la réécriture du logiciel AURIGE/EUCLIDE (affectation des places d’examen, statistiques des résultats d’examen), - remise à niveau partielle des postes de travail des IPCSR (inspecteurs du permis de conduire et de la sécurité routière) et des DPSCR (délégués du permis de conduire et de la sécurité routière) due à la nouvelle application, - renouvellement de certains postes d’administration centrale pour l’installation de Windows XP, - s’y ajoutent les fournitures informatiques, la documentation, etc. Le total des dépenses informatique s’élèvent à 882 840 €, soit 8,99% du titre 3.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 73 -->
 
 Les frais de déplacement Ces frais concernent les déplacements des IPCSR et des DPCSR dans leur périmètre administratif et ceux occasionnés pour effectuer le remplacement des agents ponctuellement absents dans d’autres départements (maternité, congés de longue maladie…). Ils sont plus importants que la prévision car le niveau de remboursement a augmenté (nuitée de 60 euros au lieu de 38 euros et augmentation du prix du km). Ils représentent 45,80% des dépenses de fonctionnement, soit 4 496 965 €. La formation initiale et continue Les prévisions ont été basées sur la formation de 14 IPCSR et de 2 DPCSR. Or, en 2007, 55 IPCSR et 7 DPCSR en ont bénéficié. Le coût moyen s’élève à 13 742 € pour un IPCSR et à 19 519 € pour un DPCSR, hors frais de déplacement, soit un surcoût de 0,7 M€. La formation représente 14,01 % des dépenses de fonctionnement, soit 1 375 759 €. La dépense, inscrite au PAP 2007 en titre 6 a été exécutée en titre 3 car la formation est assurée principalement par l’INSERR (Institut National de la Sécurité Routière et de Recherches). Enfin, la différence entre AE et CP correspond, principalement, à l’engagement du marché relatif à la formation des formateurs du nouveau logiciel Aurige/Euclide, qui sera soldé en 2008. Diverses dépenses Elles représentent 102 146 €, soit 1,04% du titre 3. A noter que la somme de 35 000 € apparaissant en négatif sur les subventions pour charges de service public correspond à un retrait d’engagement sur une opération antérieure basculée sur l’action 1 (dépense pour un organisme d’action sociale).
 
@@ -2311,7 +2249,6 @@ En AE, l’écart entre la LFI et la consommation s’explique à hauteur de 1,8
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Afin de payer les dépenses relatives aux centres d’examen, la fongibilité entre actions a été utilisée, compte tenu de l’avancement des travaux réalisés.
 
@@ -2327,7 +2264,6 @@ Afin de payer les dépenses relatives aux centres d’examen, la fongibilité en
 Les 1 167 000 € prévus pour les transferts aux autres collectivités ont été consommés en titre 3. Le dispositif  « permis à un euro par jour » est ouvert, depuis le 3 octobre 2005, à tous les jeunes de 16 à 25 ans révolus, soit 700 000 jeunes passant chaque année leur permis de conduire de la catégorie B (formation traditionnelle et conduite accompagnée). Il a été mis en place afin de faciliter le financement de la formation à la conduite et à la sécurité routière des jeunes et de favoriser l’accès au permis de conduire qui peut être un obstacle fort à l’obtention d’un emploi, en poursuivant l’amélioration de la qualité générale de la formation pour une meilleure sécurité routière. En effet, le coût de la formation du permis à un euro par jour est étalé sur plusieurs mois, au travers d’un prêt à taux zéro accordé sans conditions de ressources, l’État prenant en charge les frais financiers en payant directement les intérêts aux banques. Quatre niveaux de prêts sont proposés : 600 €, 800 €, 1 000 € et 1 200 €. Cette opération est partenariale et repose sur des conventions, entre, d'une part, l'État et les écoles de conduite et, d'autre part, l'État et les établissements financiers. La prévision de 102 000 prêts prévue au PAP 2007 a été révisée en cours de gestion à 85 000 prêts. Le financement du permis à 1 € par jour a donc pu faire l’objet d’un redéploiement des crédits vers les actions du programme, notamment pour le financement de campagnes nationales de l’action 2 et de dépenses d’investissement pour les centres d’examen (action 3). Sur le budget de 2007, 79 281  prêts à 1€ par jour ont pu être financés pour un coût moyen de 96,64 €,  soit 18,9% d’augmentation par rapport à l’année précédente.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 75 -->
 
 <!-- tableau id=p075-t147 pages=75 -->
 - **Titre** : ACTION n° 04 : Gestion du trafic et information des usagers
@@ -2371,7 +2307,6 @@ Les dépenses d'investissement réalisées en 2007 sont :
 Fonds de concours - 5 695 765 €  (7 194 235 € au lieu de 12 890 000 €) Crédits non consommés - 1 202 385 € L'écart en CP est lié à des recettes en fonds de concours inférieures aux prévisions et à l’absence d’utilisation d'une partie des CP État, concernant principalement les investissements sur la Région Île-de-France (R-BOP).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p076-t139 pages=76 -->
 - **Titre** : Le bilan des fonds de concours perçus en 2007 est détaillé ci-dessous :
@@ -2404,7 +2339,6 @@ Fonds de concours - 5 695 765 €  (7 194 235 € au lieu de 12 890 000 €) Cr�
 Les compensations financières  liées à la décentralisation ont été versées aux collectivités locales en titre 6 pour un montant de 757 412 € (688 858 € en fonctionnement et 68 554  € en investissement)  à déduire respectivement des prévisions de dépenses de fonctionnement et d'investissement.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 207 Sécurité routière 77 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2459,7 +2393,6 @@ L’ÉQUIPEMENT
 L’ÉQUIPEMENT
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sécurité routière Programme n° 207 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p078-t184 pages=78 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -2494,7 +2427,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Les dépenses de soutien de l’action « Observation, prospective, réglementation et soutien au programme » du programme « Sécurité routière » concernent pour partie les dépenses dites transversales de soutien des actions de politique portées par ce programme. Il s’agit des dépenses de fonctionnement courant et d’études. Comme pour le Projet Annuel de Performances, ces dépenses se déversent donc sur toutes les actions du programme en fonction des ETP de chacune d’elles. Les dépenses de fonctionnement (notamment dépenses réservées aux crédits d’études) sont, le cas échéant, rattachées aux actions d’origine.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 207 Sécurité routière 79 -->
 
 <!-- tableau id=p079-t143 pages=79 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -2522,7 +2454,6 @@ Soutien et pilotage des politiques de l’équipement (Mission
 Le programme « Soutien et pilotage des politiques de l’équipement » est le programme de soutien des programmes relevant du ministère des transports, de l’équipement, du tourisme et de la mer (MTETM) dans les missions « Transports », « Politiques de territoires », « Recherche et enseignement supérieur » et « Régimes sociaux et de retraite ». Le programme « Soutien et pilotage des politiques de l’équipement » mène des actions mutualisées pour le compte de tous les programmes à travers ses actions thématiques et contribue, à ce titre, à la mise en œuvre du programme « Sécurité routière ». Le périmètre d’analyse des coûts du programme de soutien est celui décrit dans le Projet Annuel de Performance. Les principes retenus pour la ventilation des crédits sont les mêmes que ceux décrits dans le Projet Annuel de Performance. Toutefois, les clés de répartition des différentes actions ont, au cours de l’année 2007, été affinées, permettant une estimation plus exacte des ventilations, des actions supports à opérer. L’identification des ETP par programme et action de politique a été également précisée grâce au développement de référentiel d’activités dont s’est doté le ministère dès cette année 2007. La ventilation des dépenses de l’action « Programmation économique et financière » a été faite au prorata des volumes budgétaires de chaque programme bénéficiaire géré par le ministère, tous titres confondus. En raison des différentiels entre la prévision et l’exécution de chacun des programmes, notamment dus aux rattachements de fonds de concours, l’équilibre calculé en Projet annuel de performance a été profondément modifié, entraînant des différences parfois notables sur les déversements vers les destinataires. Les actions « Formation juridique » et « gestion opérationnelle des ressources humaines » donnent lieu à une ventilation en fonction des ETP affectés aux différents programmes, soir directement, soit par le biais des actions miroirs. Le calcul des clés de répartition a été fait en distinguant l’administration centrale des servies déconcentrés, contrairement à ce qui avait pu être fait dans le PAP, ce qui peut modifier l’équilibre des déversements opérés. Les actions « politique et gestion des moyens généraux et de l’immobilier », « Politique et gestion des systèmes d’information et des réseaux » et « Documentation et archives » sont répartis selon les ETP pondérés. Le calcul des clés de répartition a été fait en distinguant l’administration centrale des services déconcentrés, contrairement à ce qui avait pu être fait dans le PAP, ce qui peut modifier l’équilibre des déversements opérés. Enfin, l’action « Personnel œuvrant pour les politiques du programme Sécurité routière » (3 170 ETP réalisés) est déversée sur le programme cible.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sécurité routière Programme n° 207 ANALYSE DES COÛTS PLR 2007 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2560,7 +2491,6 @@ L’identification des coûts comlets par action a été réalisée sur la base 
 - les charges à payer de l’exercice 2006 non ventilées par programme / action ont été réparties dans les coûts directs des actions selon une clé statistique au prorata du poids par sous-action de l’ensemble des charges à payer identiques au bilan de clôture. Ces charges viennent en déduction des charges à payer 2007 (charges à payer 2007 directement fléchées sur la destination et auxquelles s’joutent les charges à payer de personnel ventilées statistiquement).
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 207 Sécurité routière 81 -->
 
 Pour faciliter l’exercice d’identification des coûts complets, les clés de déversement, tant en ce qui concerne les déversements internes que les déversements externes, sont identiques à celles retenues pour la partie dépenses complètes de l’analyse des coûts. Les coûts qui n’ont pas pour origine une opération budgétaire ont pu être, au même titre que les dépenses, imputés directement sur les actions en fonction de leur destination, ou ventilés depuis l’action de soutien en utilisant les mêmes clés de répartition que les dépenses.
 
@@ -2569,7 +2499,6 @@ Pour faciliter l’exercice d’identification des coûts complets, les clés de
 # PROGRAMME 226
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2007 Transports terrestres et maritimes Programme n° 226 83 -->
 
 #### PROGRAMME 226
 
@@ -2590,7 +2519,6 @@ Pour faciliter l’exercice d’identification des coûts complets, les clés de
 <!-- /sommaire -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Transports terrestres et maritimes Programme n° 226 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2615,7 +2543,6 @@ M. Daniel Bursaux a été nommé directeur général de la mer et des transports
 - autoroutes ferroviaires (lancement du service Perpignan-Bettembourg) et maritime (lancement de l'appel à projets franco-espagnol sur l'axe atlantique). Ces moyens ont également permis la signature dans toutes les régions de « contrats de projets » prenant le relais des contrats de plan antérieurs. Ces contrats visent à concentrer l'effort public sur un certain nombre de grands projets structurants dans le domaine des transports en commun interurbains, des déplacements de la vie quotidienne dans les grandes agglomérations et du transport de fret ferroviaire, fluvial et portuaire. Ce volet transport des contrats de projets constitue le premier poste de contractualisation pour cette génération de contrats, puisque les engagements cumulés de l'État à ce titre s'élèveraient au total à 3 678 M€, uniquement consacrés aux modes alternatifs à la route. En cela, ils constituent déjà une importante contribution au développement durable. Pour accélérer la modernisation des réseaux en utilisant au mieux les moyens de la mission, les procédures de recours aux partenariats public-privé se sont accélérées dans les domaines ferroviaires et fluviaux : poursuite de la dévolution par l'État de la liaison CDG-Express, lancement des avis d’appel public à candidatures et sélection des candidats par RFF pour la réalisation de la liaison à grande vitesse Tours-Bordeaux, du système de radio sol-train "GSM-R", préparation d'un contrat de partenariat pour la liaison ferroviaire Nîmes-Montpellier et pour la liaison fluviale Seine-nord, après enquête publique sur le projet... L'exécution budgétaire du programme « Transports terrestres et maritimes » a permis de mettre en œuvre de façon prioritaire le plan de rénovation du réseau ferroviaire national, qui doit assurer la préservation de notre patrimoine ferroviaire ainsi que la sécurité des circulations dans une logique de maîtrise des coûts et de recherche de productivité. Dans ce même objectif, une convention de gestion, renouvelée sur une base désormais pluriannuelle, a été signée par RFF et SNCF ; elle sera complétée par un contrat de performance entre l’État et RFF en cours de mise au point.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 226 Transports terrestres et maritimes 85 -->
 
 C’est au travers d’un contrat de ce type signé pour la période 2005/2008 que Voies Navigables de France (VNF) a poursuivi la remise en état et l’aménagement du réseau fluvial à grand gabarit permettant notamment la poursuite de la croissance du trafic de conteneurs. Le développement des aides au transport combiné a favorisé la restructuration des trafics autour des dessertes portuaires et incité au regroupement des flux transportés sur de longues distances, action complétant l'investissement dans la mise en place des autoroutes ferroviaires pour le passage des Alpes ou la traversée nord-sud du territoire. En ce qui concerne les transports publics locaux, après leur décentralisation complète, l’État a veillé à la mise en place d’outils renforçant le rôle des autorités organisatrices et leur coordination, a soutenu un certain nombre de projets innovants dans les contrats de projets et promu le développement de la mobilité durable (promotion des modes doux, accessibilité, etc.). L'évolution du régime juridique des transports collectifs en Île-de-France et du devenir de la RATP dans la perspective de l'entrée en vigueur du règlement sur les obligations de services publics (dit « OSP ») publié en décembre 2007 a également fait l'objet de réflexions qui se poursuivront en 2008 en liaison avec le Syndicat des transports d’Île-de-France et les acteurs concernés. Enfin, l’ouverture progressive du marché des transports de marchandises à la concurrence s'est poursuivie au travers de la  transposition des directives et de l'application des règlements européens. Cette ouverture doit s’accompagner de la mise en place d'un cadre social harmonisé sur la durée et les conditions de travail, défini par le dialogue et la concertation entre les partenaires sociaux, à la SNCF et dans le reste du secteur. Par ailleurs, l’État s’est employé à développer son action indispensable en matière de sécurité, soit par ses services, soit au travers de l’Établissement public de sécurité ferroviaire (EPSF) créé à cet effet. Le respect de la réglementation par les opérateurs et le renforcement du contrôle des transports routiers par l’Inspection du travail des transports et les contrôleurs des transports terrestres, mettant en œuvre des moyens renouvelés de contrôle, viennent assurer l'effectivité de l'application des règles édictées. La DGMT, au travers de la mise en œuvre efficiente du programme « Transports terrestres et maritimes » en cette année de transition, s'est préparée à assurer, dans les domaines relevant de sa responsabilité, sa part de l'ambition gouvernementale en matière de développement durable telle qu'elle s'est formalisée dans la démarche du Grenelle Environnement en fin d'année. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2632,7 +2559,6 @@ C’est au travers d’un contrat de ce type signé pour la période 2005/2008 q
 - INDICATEUR 3.1 : Intensité du contrôle des transports routiers de matières dangereuses
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Transports terrestres et maritimes Programme n° 226 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 #### OBJECTIF 4 : Veiller à une concurrence loyale et harmonisée dans chaque mode de transport dans un cadre européen
 
@@ -2643,7 +2569,6 @@ C’est au travers d’un contrat de ce type signé pour la période 2005/2008 q
 - INDICATEUR 5.1 : Volume de transport combiné par fer, voie fluviale et cabotage maritime rapporté aux aides en transport combiné - INDICATEUR 5.2 : Part de marché des ports autonomes métropolitains français sur leurs façades respectives
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Transports terrestres et maritimes Programme n° 226 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2674,7 +2599,6 @@ C’est au travers d’un contrat de ce type signé pour la période 2005/2008 q
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 226 Transports terrestres et maritimes 89 -->
 
 <!-- tableau id=p089-t254 pages=89 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -2701,7 +2625,6 @@ C’est au travers d’un contrat de ce type signé pour la période 2005/2008 q
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Transports terrestres et maritimes Programme n° 226 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2748,7 +2671,6 @@ C’est au travers d’un contrat de ce type signé pour la période 2005/2008 q
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 226 Transports terrestres et maritimes 91 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2769,7 +2691,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Transports terrestres et maritimes Programme n° 226 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p092-t237 pages=92 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2810,7 +2731,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 226 Transports terrestres et maritimes 93 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2853,7 +2773,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Transports terrestres et maritimes Programme n° 226 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p094-t137 pages=94-95 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -2936,7 +2855,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 226 Transports terrestres et maritimes 95 -->
 
 <!-- tableau id=p095-t458 pages=95 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -2955,7 +2873,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Transports terrestres et maritimes Programme n° 226 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -2994,7 +2911,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 226 Transports terrestres et maritimes 97 -->
 
 <!-- tableau id=p097-t131 pages=97 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
@@ -3025,7 +2941,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Transports terrestres et maritimes Programme n° 226 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3058,7 +2973,6 @@ Action n°05 (0,00%)
 Action n°06 (1,27%)
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 226 Transports terrestres et maritimes 99 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -3077,7 +2991,6 @@ Le programme « Transports terrestres et maritimes », dont le responsable est l
 - l’Agence de financement des infrastructures de transport de France (AFITF) déjà citée. Les acteurs du programme ayant la qualité d’opérateurs de l’État (VNF, EPSF et AFITF) font l’objet d’une présentation à la fin de ce rapport annuel de performance. Il faut également citer de nombreux autres partenaires, parmi lesquels : les collectivités territoriales et les autorités organisatrices de transport, notamment les régions qui ont conclu des contrats de projet comportant un important volet transport, mais aussi les entreprises organisatrices ou utilisatrices de transport et les partenaires sociaux.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Transports terrestres et maritimes Programme n° 226 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 #### RÉCAPITULATION DES ACTIONS
 
@@ -3094,7 +3007,6 @@ ACTION n° 05 : Inspection du travail des transports
 ACTION n° 06 : Soutien au programme
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 226 Transports terrestres et maritimes 101 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3135,7 +3047,6 @@ l’amélioration de l’offre dans la métropole rémoise
 Commentaires techniques : L’indicateur évalue l’intérêt global pour la collectivité des grands projets d’infrastructures de transports par le bénéfice socio-économique actualisé des projets (différence entre les avantages socio-économiques pour la collectivité intégrant notamment les effets en termes de temps de transports, de bruit, de pollution atmosphérique, et les coûts d’investissement et d’entretien) rapporté aux fonds publics investis.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Transports terrestres et maritimes Programme n° 226 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -3162,7 +3073,6 @@ Cet indicateur concerne les opérations devant faire l'objet d'une évaluation e
 Commentaires techniques : Les opérations de renouvellement et de mise aux normes du réseau ferré font l’objet d’une subvention versée à RFF. La régénération des voies ferrées représente environ la moitié des dépenses totales de renouvellement et de mise aux normes de sécurité de Réseau Ferré de France (49 % prévu en 2005), les principales autres dépenses concernent la régénération des ouvrages d’art et la régénération de la signalisation. Cet indicateur est calculé en rapportant le coût total des opérations de régénération des voies au nombre de kilomètres de voies concernées. Il n’intègre pas à ce stade les renouvellements de voies sur les lignes à grande vitesse, ni ceux des appareils de voies qui ne sont pas comparables à la moyenne des travaux de renouvellement des voies. La diversité de la consistance des travaux et des conditions de leur réalisation peut être à l’origine de variations importantes.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 226 Transports terrestres et maritimes 103 -->
 
 #### INDICATEUR 2.2 : Coût kilométrique moyen des opérations d’entretien (rémunération acquittée par Réseau ferré de France - RFF rapportée au périmètre de voies et installations faisant l’objet d’opérations d’entretien)
 
@@ -3201,7 +3111,6 @@ Commentaires techniques : Cet indicateur mesure le nombre moyen de minutes perdu
 Commentaires techniques : Le nombre de jours d’ouverture prévus est établi à 360 (nombre de jours calendaires moins 5 jours fériés). Le nombre de jours réels correspond à la moyenne du nombre de jours d’ouverture constatés par itinéraire, compte tenu des chômages pour entretien et des éventuels incidents de fonctionnement des ouvrages. Les méthodes de collecte des données ont été affinées depuis l’année 2005 ce qui conduit a une légère érosion des résultats et cibles par rapport au projet annuel de performance annexé au projet de loi de finance pour 2007 Sources de données : Voies Navigables de France (VNF)
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Transports terrestres et maritimes Programme n° 226 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### INDICATEUR 2.5 : Evolution du coût du dragage dans les ports autonomes
 
@@ -3236,7 +3145,6 @@ La réalisation est conforme à la dernière prévision ; celle-ci avait été r
 Cet indicateur concerne l’ensemble des voies confiées à VNF et toutes les indisponibilités recensées, qu’elles soient programmées pour raison de service ou totalement accidentelles et inopinées.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 226 Transports terrestres et maritimes 105 -->
 
 Avec 90,6% de disponibilité, le résultat 2007 est en progression de 2.4% par rapport à 2006. Bien qu’il n’ait pas atteint le taux prévisionnel de 93,8 % prévu au PAP 2007 compte tenu d’aléas imprévus et notamment de crues importantes sur le Canal des Ardennes (branche Nord), ce taux reflète une forte disponibilité sur les itinéraires à fort trafic : en pondérant par la densité de trafic, l’indicateur de disponibilité du réseau atteint 96.8% Indicateur 2-5 « Évolution du coût du dragage dans les ports autonomes » Ces chiffres portent uniquement sur les dragages des Ports autonomes, les prévisions sont en monnaie courante et calculées à environnement juridique constant notamment par rapport aux contraintes environnementales. Ils dépendent de plusieurs facteurs qui échappent au GIE Dragages-Ports, et notamment : -le prix unitaire du combustible : hypothèse retenue de 470€/m3 de 2008 à 2010 contre 437,22€/m3 constatés en 2006 alors qu’il existe de fortes variations du coût du carburant. (N.B : une variation de 10% du prix du combustible entraîne, toutes choses égales par ailleurs, une variation du coût unitaire de dragage de près de 2 centimes/m3) -les variations conjoncturelles des besoins de dragage : la grande majorité des coûts de revient sont des charges fixes ; le coût unitaire est donc très dépendant du volume des besoins -un éventuel déplacement des zones de vidage des sédiments OBJECTIF n° 3 : Assurer la sécurité et la sûreté des personnes et des biens dans les transports terrestres et fluviaux
 
@@ -3255,7 +3163,6 @@ Commentaires techniques : L’intensité du contrôle des transports routiers de
 La part des contrôles de transports routiers de matières dangereuses est restée en 2007 légèrement inférieure au pourcentage que représentent ces transports par rapport à la totalité des véhicules (5 %). L’année 2006 avait été affectée par l’appropriation des nouveaux outils de contrôle liés à l’entrée en vigueur du chronotachygraphe électronique, qui a encore mobilisé les services en 2007. Mais l’augmentation constatée de 2006 à 2007 de l'indicateur "matières dangereuses" fait suite aux efforts de formation continue dans ce domaine, mise en place par la DGMT à destination des agents de contrôle. La poursuite de ces efforts de formation devrait permettre une augmentation progressive vers la cible de cet indicateur
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Transports terrestres et maritimes Programme n° 226 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### OBJECTIF n° 4 : Veiller à une concurrence loyale et harmonisée dans chaque mode de transport dans un cadre européen
 
@@ -3287,7 +3194,6 @@ Explications sur la construction de l’indicateur : les obligations réglementa
 Indicateur 4.1 : Taux de respect par les entreprises de transports de leurs obligations en matières d’évaluation / prévention des risques professionnels Les évolutions de cet indicateur ont été très favorables ces deux dernières années, en raison de l’impact de l’action du service d’inspection du travail des transports auprès des entreprises. Il est raisonnable de penser, au vu de ces résultats, que l'impact de l'action du service va atteindre ses limites en ne permettant plus que des évolutions marginales. En conséquence cet indicateur a vocation à être abandonné.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 226 Transports terrestres et maritimes 107 -->
 
 #### Indicateur 4.2 : Taux d’infractions à la réglementation sociale européenne / nombre de journées de travail contrôlées
 
@@ -3322,7 +3228,6 @@ Commentaires techniques : UTI = unité de transport intermodal type conteneur ou
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Transports terrestres et maritimes Programme n° 226 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Précisions méthodologiques : résultats établis au 15/03/2008 (chiffres 2007 provisoires) Les parts de marchés sont exprimés en pourcentage concrétisant les parts de tonnage de marchandises embarquées, débarquées ou transbordées annuellement dans chacun des ports autonomes métropolitains français par rapport au 32 ports européens pris pour référence Sources des données : les données proviennent de 32 ports européens et des ports autonomes métropolitains. La fréquence d’obtention des résultats est annuelle ANALYSE DES RÉSULTATS
 
@@ -3335,7 +3240,6 @@ Sur le sous-indicateur ferroviaire, le ratio en 2007 s’améliore par rapport a
 Les écarts négatifs enregistrés par rapport aux prévisions portent sur les trafics totaux. Ils s’expliquent essentiellement en raison de la mauvaise conjoncture qui a affecté au cours de l’année 2007 certaines filières qui caractérisent précisément l’activité de certains ports autonomes français (baisse des importations de produits pétroliers, des importations de minerais destinés à la sidérurgie et des importations de charbon, ainsi que la baisse des exportations de céréales). Les trafics conteneurisés sont par contre très proches des prévisions.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 109 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3378,7 +3282,6 @@ Les crédits ouverts en LFI ont été complétés par les ressources apportées 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p110-t134 pages=110 -->
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
@@ -3420,14 +3323,12 @@ La valeur moyenne du point fonction publique a augmenté de 0,98% en 2007 par ra
 Les mesures catégorielles mises en œuvre en 2007 par la Direction générale du personnel et de l’administration pour le compte de l’ensemble des programmes du ministère de l’Ecologie, du développement et de l’aménagement durables sont décrites au programme 217 «  Soutien et pilotage des politiques de l’équipement (SPPE) ».
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 111 -->
 
 #### CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
 
 En 2007, la contribution employeur au compte d’affectation spéciale « Pensions » s’est élevée à 4,971 M€, dont 4,941 M€ au titre des agents titulaires civiles (taux de 50,74%), et 0,030M€ au titre des allocations temporaires d’invalidité (taux de 0,31%). Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (taux de 5,4%) a été de 0,616M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (taux de 0,3%) a été de 0,032M€.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p112-t174 pages=112 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3454,7 +3355,6 @@ En 2007, la contribution employeur au compte d’affectation spéciale « Pensio
 L’échéancier présenté ci-dessus contient l’ensemble des engagements et paiements faits sur les crédits ouverts à la fois sur le budget général et par voie de fonds de concours. Le solde des engagements non couverts par des paiements au 31 décembre 2007 a donc vocation à être pris en charge en tout ou partie par rattachement de fonds de concours sur les prochaines années. Ce sera plus particulièrement le cas pour les actions « Infrastructures de transports collectifs et ferroviaires » et « Infrastructures fluviales et portuaires et aménagement du littoral », qui bénéficient du financement notamment de l’Agence de financement des infrastructures de transport de France.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 113 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -3504,7 +3404,6 @@ L’échéancier présenté ci-dessus contient l’ensemble des engagements et p
 Les crédits d’investissements proviennent aujourd’hui quasi intégralement de l’AFITF. Cependant, alors que les subventions dédiées aux grands projets (LGV notamment) sont versées directement au maître d’ouvrage par l’AFITF, les crédits consacrés aux contrats de plan Etat-Régions ou aux contrats de projet qui leur ont succédé abondent le budget de l’Etat par voie de fonds de concours. C'est ainsi que l’enveloppe 2007 destinées aux projets ferroviaires des CPER a été de 207,32 M€ en AE et 175,18 M€ en CP.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les dotations destinées au financement du volet « transports collectifs » du CPER Ile-de-France se sont élevées à 90 M€ en AE et 74 M€ en CP, celles destinées à la province à 26 M€ en AE et 79,88 M€ en CP. Les investissements de transport combiné ont par ailleurs bénéficié de 14,7 M€ en AE et 12 M€ en CP. Les autres crédits budgétaires ont été utilisés pour les opérations de rénovation des gares dans le cadre de la dernière année du programme de cinq ans prévu par la loi sur la solidarité et le renouveau urbain (SRU) et pour le paiement des opérations de transports collectifs urbains en site propre de province. Ces crédits ont été intégralement mis en place au niveau régional. Pour ce qui concerne les dotations d’exploitation et d’entretien, l’année 2007 est marquée par la poursuite du plan de rénovation du réseau ferré national. L’enveloppe de 985,21 M€ en AE et CP prévue en LFI a été intégralement utilisée, après levée de la mise en réserve de crédits initiale ; elle contribue à augmenter les ressources affectées à la régénération et à rééquilibrer ainsi la part de la régénération par rapport aux dépenses consacrées à l'entretien. En 2007, 160 millions d'euros supplémentaires ont été investis dans la rénovation du réseau et la mise aux normes et 534 km de voies ont pu être régénérés, contre 470 en 2006. Outre les ressources qu’y consacre RFF, ces moyens supplémentaires proviennent des concours de l’Etat et de l’AFITF (51 M€) ; la mobilisation des moyens inscrits dans les contrats de projet 2007-2013 pour la modernisation, faible la première année du contrat, va monter en puissance au cours des années. La contribution aux charges d’infrastructures s'est pour sa part élevée à 813,04 M€ en AE et CP. Cette contribution n'étant pas assujettie à la TVA en 2007, le montant de 1 089,3 M€ prévu en LFI a été diminué de 192,55 M€. Elle a également fait l'objet d'une mise en réserve initiale de 42,11 M€ et une complémentaire de 41,6 M€, cette dernière afin de lever la mise en réserve appliquée à la régénération. ACTION n° 02 : Régulation, contrôle, sécurité et sûreté des services de transports terrestres
 
@@ -3536,7 +3435,6 @@ Les dotations destinées au financement du volet « transports collectifs » du 
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 115 -->
 
 <!-- tableau id=p115-t150 pages=115 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3551,7 +3449,6 @@ Les dotations destinées au financement du volet « transports collectifs » du 
 La régulation des transports terrestres (fer, transports collectifs urbains, transports routiers) constitue une dimension importante de l’activité de la DGMT; à ce titre elle concentre une part importante des effectifs d’administration centrale relevant du programme TTM. Cette activité se décline budgétairement sur de nombreux postes de valeurs très diverses mais qui peuvent se structurer sur quelques axes détaillés ci-après. S'agissant de la sécurité ferroviaire, les opérations financées à partir de crédits de l’AFITF ceux-ci se répartissent entre la sécurisation de passages à niveaux et les interventions sur les tunnels. Concrètement en 2007, 30 passages à niveau ont connu des travaux en vue de leur suppression et une soixantaine ont fait l’objet d’amélioration. En ce qui concerne les tunnels, le programme de mise en sécurité portait sur 31 opérations ; un des trois derniers chantiers engagés dans ce programme s’est terminé en 2007. Cette action se complète par l’activité d’expertise et de certification conduite par le Service technique des remontées mécaniques et des transports guidés (STRMTG) dans le domaine des transports guidés et des remontées mécaniques et celle de participation à l’élaboration des normes pour le transport de marchandises de la mission des matières dangereuses. L'Établissement public de sécurité ferroviaire (EPSF), établissement public administratif sous la tutelle du ministère des transports, a poursuivi son activité en 2007. Il fait l’objet d’une présentation dans le volet « opérateurs » de ce rapport. En ce qui concerne la régulation de l'activité de transport ferroviaire et plus spécialement de l'exercice du droit d'accès à l'infrastructure du réseau ferré national, le ministre dispose depuis 2003 de l'appui de la Mission de contrôle des activités ferroviaires (MCAF) qui au delà de son secrétariat général pris en charge par le programme TTM peut librement faire appel aux services du ministère. En ce qui concerne l’activité de contrôle des transports routiers les crédits utilisés ont été de 3,48 M€ en AE et 4,08 M€ en CP. Cette enveloppe est principalement destinée aux services déconcentrés (1,89 M€ en AE et 2,36 M€ en CP) pour le financement des équipements du contrôle et la réalisation d’aires dédiées à cette activité sur les axes de transit. L’effort d’équipement est lié à la mise en service des chronotachygraphes électroniques qui nécessitent un renouvellement de l’informatique, l’acquisition de nouveaux instruments et l’adaptation des véhicules des contrôleurs (un véhicule pour deux agents) et à l’acquisition de matériels de contrôle dynamique novateurs. Le dernier axe est celui de la promotion des modes complémentaires à la route qui constitue le principal vecteur des dépenses d’intervention. Dans le domaine des transports de personnes, les crédits utilisés en 2007 (2,35 M€ en AE et 1,85 M€ en CP) ont permis de financer des actions de promotion des modes doux (vélo notamment), des actions pilotes en matière d’accessibilité des transports aux personnes à mobilité réduite et de contribuer au financement d’enquêtes ménages déplacements conduites sur les agglomérations de province. En ce qui concerne ce dernier thème, le financement de l’État reste important car ces subventions permettent d’imposer une méthodologie stable et transversale, ce qui permet des comparaisons entre agglomérations mais aussi dans le temps. Pour ce qui concerne le transport de marchandises, le programme met en œuvre une enveloppe conséquente pour l’aide aux transports combinés, rejoignant ainsi les préoccupations en matière de développement durable. La part des aides au combiné ferroviaire est de 13,33 M€ sur un montant total de 19,23 M€ en CP (12,86 M€ sur un total de 21,36 M€ en AE). Enfin, l’État a poursuivi son soutien à l’expérimentation d’une autoroute ferroviaire alpine entre Aiton et Orbassano, la subvention versée en 2007 s'est élevée à 5,49 M€ en CP (5,9 en AE).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 La subvention versée à la SNCF au titre de la compensation des tarifs sociaux imposés par l'État s'est élevée en 2007 à 74 M€ en AE et CP. 9 M€ en AE et CP ont été versés à l’ACOSS pour le financement du chèque-transport, après mise en réserve initiale de 1 M€. Enfin, en application de l’article 127 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbain, dite loi SRU, 22,33 M€ en AE et CP en provenance de l’AFITF ont été versés aux régions concernées par la modification de leurs dessertes ferroviaires suite à la mise en service de la liaison à grande vitesse LGV Est. ACTION n° 03 : Infrastructures fluviales et portuaires et aménagement du littoral
 
@@ -3598,7 +3495,6 @@ La subvention versée à la SNCF au titre de la compensation des tarifs sociaux 
 L’action 3 présente une structure et des caractéristiques générales semblables à celle de l’action 1, dans le sens où elle combine crédits consacrés à l’investissement et des crédits consacrés à l’exploitation des infrastructures. Les ressources dédiées aux investissements proviennent en quasi-totalité de l’AFITF, les crédits budgétaires couvrant les investissements hors contrat de plan.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 117 -->
 
 Ainsi, le secteur portuaire a disposé de deux familles de crédits :
 
@@ -3624,7 +3520,6 @@ Ainsi, le secteur portuaire a disposé de deux familles de crédits :
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p118-t150 pages=118 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3676,7 +3571,6 @@ La principale enveloppe de crédits sur cette action est dédiée aux aides au t
 Cette action, non dotée en LFI et supprimée dans le Projet annuel de performance pour 2008 ne devrait pas connaître de mouvement. En effet, les dépenses de l’Inspection du travail des transports, notamment en matière informatique, de documentation et de formation, sont regroupées avec celles des autres agents du programme, au sein de l’action 6 ci-après. ACTION n° 06 : Soutien au programme
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 119 -->
 
 <!-- tableau id=p119-t198 pages=119 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -3699,7 +3593,6 @@ Le taux de vacance des emplois constaté à la Direction générale de la mer et
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p120-t150 pages=120 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3713,7 +3606,6 @@ Le taux de vacance des emplois constaté à la Direction générale de la mer et
 Les crédits de fonctionnement ont été maîtrisés en ce qui concerne les principaux postes de dépense : déplacements, formation, informatique, communication, contentieux… Les dépenses réalisées sont supérieures aux dotations de la loi de finances initiale en raison du rattachement de quelques fonds de concours ou attributions de produits bénéficiant soit à des services à compétence nationale (services techniques centraux), soit à des organismes à caractère professionnels rattachés au programme (dont le Conseil national des transports).
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2007 Transports terrestres et maritimes OPÉRATEURS Programme n° 226 121 -->
 
 ## OPÉRATEURS
 
@@ -3753,14 +3645,12 @@ Ni l’AFITF, ni l’EPSF ne reçoivent de subventions pour charges de service p
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT. (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Transports terrestres et maritimes Programme n° 226 OPÉRATEURS PLR 2007 -->
 
 #### ANALYSE DES RÉSULTATS
 
 Globalement, l’exécution a été conforme aux prévisions de la loi de finances initiale pour ce qui concerne les versements aux opérateurs. Les subventions pour charge de service public prévues pour Voies Navigables de France ont été intégralement versées, après levée de la mise en réserve initiale des crédits. Les deux autres opérateurs ne bénéficient pas de subventions pour charge de service public en 2007.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2007 Transports terrestres et maritimes OPÉRATEURS Programme n° 226 123 -->
 
 #### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -3773,7 +3663,6 @@ L’Agence de financement des infrastructures de transport de France (AFITF) est
 - enfin la mobilisation d’une partie de la dotation de 4 milliards d’Euros prélevée sur le produit des cessions des parts de l’État dans les recettes d’autoroutes fin 2005 ; Ce budget a permis le financement de grandes opérations d'infrastructures prévues au CIADT de décembre 2003, des contrats de plan État-Région (2000-2006) dont la réalisation a été accélérée en 2006 et des nouveaux contrats de projet (2007-2013).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Transports terrestres et maritimes Programme n° 226 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p124-t160 pages=124 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3829,7 +3718,6 @@ Commentaires techniques :
 Le budget primitif voté en début d’exercice a connu des évolutions puisque cinq décisions modificatives ont été votées en cours d’année. Mais ces DM ne modifient guère le volume d’ensemble : elles opèrent généralement de simples redéploiements entre projets pour optimiser l’exécution du budget.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2007 Transports terrestres et maritimes OPÉRATEURS Programme n° 226 125 -->
 
 <!-- tableau id=p125-t127 pages=125 -->
 - **Titre** : Exécution 2007 (En milliers d’euros)
@@ -3875,7 +3763,6 @@ Conformément au programme prévu, les grands chantiers qui se sont déroulés g
 - l'achèvement de la première phase de la LGV Est et sa mise en service opérationnelle au milieu de l'année, la poursuite de la liaison grande vitesse transfrontalière Perpignan-Figueras et la réalisation des installations terminales à Perpignan, la poursuite de la LGV Rhin-Rhône (branche est), - la poursuite des études et le lancement des appels d’offres de la LGV Sud-Europe-Atlantique en concession et du contournement de Nîmes-Montpellier, - la poursuite des études et travaux préparatoires (galerie de reconnaissance) de Lyon-Turin - la poursuite de la modernisation de la liaison classique Dijon-Modane vers l'Italie, - les études du projet de canal Seine-Nord-Europe après l’enquête publique, - le lancement des travaux portuaires de Fos 2XL à Marseille, - la mise en service de l'autoroute ferroviaire Perpignan-Luxembourg, le lancement de l’appel à projet franco-espagnol d'autoroute de la mer atlantique, - le lancement de la procédure de concession du projet de liaison ferroviaire express Charles-de-Gaulle-Express, - le lancement des travaux de prolongation de l’autoroute A 34 entre Charleville-Mézières et la frontière belge, la poursuite de l’aménagement des autoroutes A75 et A750 et de la mise à 2x2 voies de la RN7 et de la Route Centre Europe Atlantique, - les études et procédures préalables à la réalisation, grâce à des contrats de partenariat, de divers projets routiers (tronc commun A4-A86 en Île-de-France, rocade L2 à Marseille, liaison est-ouest d’Avignon), - la poursuite de la réalisation d’infrastructures routières et ferroviaires dans le cadre du plan exceptionnel d’investissement pour la Corse, - la poursuite ou l'achèvement des projets routiers figurant dans les « contrats de plan » 2000-2006 ; le taux d’avancement de ces volets routiers atteint dorénavant 92%, - l'engagement des premiers chantiers des « contrats de projet » qui ont été conclus avec les régions pour 2007-2013 en matière de transports ferroviaires, fluviaux, maritimes ou combinés et de transports collectifs en site propres. Conformément aux orientations du CIACT du 6 mars 2006 relatives à la mise en œuvre des programmes de développement et de modernisation d’itinéraires, les investissements sur le réseau routier national sont dorénavant réalisés selon une logique d’itinéraire qui prend le relais des volets routiers des anciens CPER.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Transports terrestres et maritimes Programme n° 226 OPÉRATEURS PLR 2007 -->
 
 Ainsi, en grandes masses, près de 700 M€ ont été consacrés à la réalisation des grands projets du CIADT de décembre 2003 (79 % aux modes ferroviaire, fluvial et maritime, 21 % au mode routier), 1 160 M€ pour les projets contractualisés et 310 M€ à d'autres projets d'investissements.
 
@@ -3900,7 +3787,6 @@ L’exercice 2007 de l’Agence de financement des infrastructures de transport 
 Voies navigables de France (VNF), établissement public industriel et commercial sous la tutelle du ministère de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire (MEEDDAT), entretient, exploite, modernise et développe le plus grand réseau européen de voies navigables, constitué de 6 700 km de canaux et rivières aménagés, de plus de 2 000 ouvrages d’art et de 40 000 hectares de domaine public en bordure de la voie d’eau. VNF agit en étroite collaboration avec ses partenaires institutionnels et les usagers de la voie d’eau et concourt ainsi à l’ensemble des politiques liées à sa préservation et à son développement durable.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2007 Transports terrestres et maritimes OPÉRATEURS Programme n° 226 127 -->
 
 Organisées autour du siège, treize directions territoriales veillent chaque jour à la disponibilité de la voie d’eau, grâce à près de 5 000 agents de l’établissement et des services de l’État exerçant plus de 80 métiers. VNF et l’État ont signé le 16 septembre 2004 un contrat d’objectifs et de moyens qui prend en compte la situation nouvelle introduite par la décentralisation en distinguant le réseau magistral, où se concentre le transport de marchandises, du réseau régional, à vocation touristique, décentralisable. Ce contrat arrive à échéance fin 2008. Ce contrat clarifie les relations entre l’établissement et l’État, - en précisant les missions confiées à VNF. Sur l’ensemble du réseau de voies navigables qui lui est confié, VNF est chargé d’assurer la sécurité des ouvrages et des hommes et d’en améliorer la gestion environnementale et patrimoniale. Sur le réseau magistral, l’établissement a pour objectif de renforcer la disponibilité de la voie d’eau et de développer le trafic fluvial selon un programme de travaux, des niveaux de services et des actions de coordination et de développement en faveur du secteur fluvial.
 
@@ -3926,7 +3812,6 @@ Organisées autour du siège, treize directions territoriales veillent chaque jo
 L’essentiel du financement de l’Etat à l’opérateur est constitué par la subvention prévue au contrat d’objectifs et de moyens afin d’assurer la réalisation des opérations prévues au contrat. Cette subvention a porté comme prévu pour 50 M€ sur l’investissement et pour 4,648 M€ sur le fonctionnement. Elle a donc contribué au maintien du niveau de service et surtout à l’engagement d’un important programme de travaux de remise à niveau de l’infrastructure (sécurité des barrages notamment). S’ajoute pour la seconde et dernière année le financement d’un différend ancien entre VNF et la CNR (Compagnie nationale du Rhône) que l’État a dû compenser : les 3,5 M€ de CP versés au cours de l’exercice 2007 en constituent le solde. Les crédits de transfert mentionnés correspondent à la participation de l’État au plan d’aide à la batellerie et aux allocations de départ des bateliers, interventions économiques et sociales dont le service est assuré par VNF, qui n’intègre pas en fait ces crédits à son budget mais les conserve sur un compte d’attente puis les reverse aux bénéficiaires dont il a instruit les demandes.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Transports terrestres et maritimes Programme n° 226 OPÉRATEURS PLR 2007 -->
 
 #### RESSOURCES DE L’OPÉRATEUR
 
@@ -3985,7 +3870,6 @@ Le budget de l’établissement s’exécute en droits constatés. Le montant in
 L’écart entre les ressources et les emplois (3 M€) représente l’apport en fonds de roulement de l’exercice. La structure des dépenses de 2007 met en évidence l’effort particulier réalisé pour la remise à niveau et le développement de l’infrastructure, conformément au contrat d’objectifs et de moyens, puisque l’ensemble de ces dépenses d’infrastructure représente 89% des dépenses de l’établissement.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2007 Transports terrestres et maritimes OPÉRATEURS Programme n° 226 129 -->
 
 <!-- tableau id=p129-t137 pages=129 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4004,7 +3888,6 @@ Voies navigable de France (VNF) a contribué, conformément à ses statuts et à
 L'établissement public de sécurité ferroviaire (EPSF), créé par la loi du 5 janvier 2006 relative à la sécurité et au développement des transports, constitue l'autorité nationale de sécurité ferroviaire au sens des directives européennes. Il constitue le noyau d'un nouvel équilibre dans le système de sécurité ferroviaire : dans un contexte d'ouverture du marché, la sécurité ferroviaire repose au quotidien sur les opérateurs eux-mêmes et sur la qualité des équipements produits par les fournisseurs. Par la délivrance de certificats de sécurité et d’autorisations, le suivi et le contrôle des activités ferroviaires, l'EPSF s'assure qu'à tout moment les acteurs respectent la réglementation (le plus souvent communautaire) pour atteindre les objectifs de sécurité fixés par le ministère chargé des transports. A cette fin, l'EPSF est un établissement public administratif placé sous la tutelle du ministère chargé des transports et administré par un conseil d'administration. Il dispose donc de la personnalité morale et est doté de ressources financières et humaines propres. Il perçoit en effet un droit de sécurité ferroviaire représentant un faible pourcentage (0,5%) des péages versés à RFF par les exploitants ferroviaires. Cette ressource est complétée par les redevances payées à l'occasion de l'instruction de certains dossiers.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Transports terrestres et maritimes Programme n° 226 OPÉRATEURS PLR 2007 -->
 
 Son activité se rapporte à l'action « Régulation, contrôle, sécurité et sûreté des services de transports terrestres » du programme « Transports terrestres et maritimes ». Le programme ne prévoit pas de subvention pour charges de service public pour cet établissement public, compte tenu de ses ressources propres. L’EPSF recrute et gère ses personnels de façon autonome, quelle que soit leur origine. Il s'est appuyé au départ sur quelques fonctionnaires mis à disposition et les personnels qui exerçaient ces fonctions de sécurité auparavant à la SNCF, mais la loi l’autorisant à recruter du personnel de droit privé, l’origine des personnels se diversifie rapidement. L’objectif est d’atteindre 110 collaborateurs d’ici mars 2009, date de l’implantation de l’EPSF à Amiens.
 
@@ -4037,7 +3920,6 @@ L’Etablissement public de sécurité ferroviaire est financé par un droit de 
 La masse salariale (salaires bruts + charges + taxes liées aux rémunérations) dépensée correspond à un effectif moyen de 83 personnes, soit une montée en charge progressive de 75 personnes fin 2006 à 92 personne fin 2007. C’est essentiellement le rythme de recrutement plus faible que celui qui était prévu qui a contribué à une réalisation inférieure au budget prévisionnel 2007. Les charges de fonctionnement correspondent aux postes classiques : location, frais postaux et de télécommunications, impôts et taxes.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2007 Transports terrestres et maritimes OPÉRATEURS Programme n° 226 131 -->
 
 <!-- tableau id=p131-t141 pages=131 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4052,7 +3934,6 @@ La constitution du personnel de l'EPSF correspond à une montée en régime prog
 Les moyens dont a disposé l’EPSF en 2007 lui ont permis de poursuivre sa croissance et de développer les missions pour lesquelles il a été créé. Il est d’ores et déjà un acteur incontournable et reconnu de la sécurité du système ferroviaire en France.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Transports terrestres et maritimes Programme n° 226 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4111,7 +3992,6 @@ L’ÉQUIPEMENT
 L’ÉQUIPEMENT
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 226 Transports terrestres et maritimes 133 -->
 
 <!-- tableau id=p133-t184 pages=133 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -4152,7 +4032,6 @@ L’action soutien du programme «Transports Terrestres et Maritimes» comprend 
 - les dotations de fonctionnement des organismes suivants (notamment les fonds de concours ou attributions de produit perçus à leur intention) : Secrétariat général pour le tunnel sous la Manche (SGTM), Bureau enquêtes accident Terre (BEA-Terre), Service technique des remontées mécaniques et des transports guidés (STRMTG), Conseil supérieur du service public ferroviaire (CSSPF) et Centre d’études technique et fluvial (CETMEF) sont ventilées sur l’action de politique adéquate. ANALYSE DES RÉSULTATS
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Transports terrestres et maritimes Programme n° 226 ANALYSE DES COÛTS PLR 2007 -->
 
 L’analyse de la dépense exécutée après ventilation interne de l’action soutien ne modifie guère celle résultant de l’exécution budgétaire et détaillée dans la partie « justification au premier euro ». Globalement, les écarts à la prévision les plus sensibles tiennent à deux facteurs :
 
@@ -4182,12 +4061,10 @@ L’analyse de la dépense exécutée après ventilation interne de l’action s
 Le programme « Soutien et pilotage des politiques de l’équipement » (SPPE)  constitue le programme support de la mission « Transports » . Il mène des actions mutualisées pour le compte de tous les programmes du ministère et contribue, à ce titre, à l’action du programme «Transports terrestres et maritimes» (dépenses de fonctionnement transversales à l’administration centrale, dépenses de fonctionnement des services déconcentrés et masse salariale des agents qui y sont affectés). A ce titre, le programme SPPE se déverse sur toutes les actions du programme «Transports terrestres et maritimes», à part l’action soutien du programme. Le périmètre d’analyse des coûts du programme de soutien est celui décrit dans le Projet annuel de performance. Les principes retenus pour la ventilation des crédits sont les mêmes que ceux décrits dans le Projet annuel de performance. Les clés de répartition des différentes actions ont pu être affinées, permettant une estimation plus exacte des ventilations des actions supports à opérer. L’identification des ETP par programme et action de politique a été également précisée grâce au développement du référentiel d’activités dont s’est doté le ministère (SAM). La ventilation des dépenses de l’action « Programmation économique et financière » a été faite au prorata des volumes budgétaires de chaque programme bénéficiaire géré par le ministère, tous titres confondus. Les actions « Fonction juridique » et « gestion opérationnelle des ressources humaines » donnent lieu à une ventilation en fonction des ETP affectés aux différents programmes, soit directement, soit par le biais des actions miroirs. Le calcul des clés de répartition a été fait en distinguant l’administration centrale des services déconcentrés. Les actions « Politique et gestion des moyens généraux et de l’immobilier » (exception faite de la partie relative au réseau des services déconcentrés des services navigation), « Politique et gestion des systèmes d’information et des réseaux » et « Documentation et archives » sont réparties selon les ETP pondérés. Le calcul des clés de répartition a été fait en distinguant l’administration centrale des services déconcentrés. Ne sont pas intégrés dans la clef les ETP relevant du programme « Transports terrestres et maritimes » travaillant dans les services navigation pour le compte de Voies navigables de France, les frais de fonctionnement qui leur sont associés étant inscrits budgétairement sur le programme TTM. Enfin, le programme «Soutien et pilotage des politiques d’équipement» comporte les dépenses de personnel de tous les agents du programme «Transports terrestres et maritimes» travaillant en services déconcentrés ou dans le réseau scientifique et technique, sur une action miroir du programme. La masse salariale correspondante est déversée sur le programme «Transports terrestres et maritimes». ANALYSE DES RÉSULTATS
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 226 Transports terrestres et maritimes 135 -->
 
 Le déversement depuis le programme support (Soutien et pilotage de politiques de l’équipement – SPPE) du ministère illustre la répartition non homogène des effectifs des services déconcentrés entre les différentes actions. En effet, l’action « infrastructures fluviales et portuaires et aménagement du littoral » rassemble 75 % des agents des services déconcentrés, dont 90 % exercent au sein des services de navigation (SN) mis à disposition de Voies Navigables de France, établissement public chargé du développement et de l’exploitation du réseau fluvial magistral. Les quatre autres actions regroupent 25 % des effectifs, rattachés dans leur quasi-totalité aux missions de contrôle dévolues à la direction générale de la mer et des transports, le plus souvent assurées par des corps spécifiques (de catégorie A ou B) qui représentent environ 1000 agents. Les missions de développement du réseau des transports terrestres assurées par l’action « infrastructures de transports collectifs et ferroviaires » (réseau ferroviaire, transports en commun, transport combiné) ne représentent que 1 % des effectifs des services déconcentrés. Dans ce domaine, contrairement aux routes, l’Etat n’est jamais maître d’ouvrage, les opérations relèvent de la compétence des établissements publics (RFF, SNCF) ou des collectivités locales. Les missions de planification et de surveillance confiées aux services déconcentrés de l’Etat (principalement en DRE) ne sont donc pas de nature à mobiliser d’importants effectifs. Il est évident que cette ventilation des effectifs n’est pas symétrique à celle rencontrée en administration centrale, où par exemple l’action « Régulation, contrôle, sécurité et sûreté des services de transports terrestres » concentre bien plus d’agents que l’action « infrastructures fluviales et portuaires et aménagement du littoral ».
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Transports terrestres et maritimes Programme n° 226 ANALYSE DES COÛTS PLR 2007 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -4219,7 +4096,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 L’identification des coûts complets par action a été réalisée sur la base des restitutions issues de la comptabilité générale, retraitées dans un premier temps pour parvenir à identifier les coûts directs par action. Le périmètre des coûts directs correspond aux charges de personnel, de fonctionnement (y compris les subventions pour charges de service public), aux charges d’intervention ainsi qu’aux opérations de fin d’exercice (charges à payer, dotations aux amortissements, aux dépréciations et aux provisions pour risques et charges…). Pour faciliter l’identification des coûts complets, les clés de déversement, tant en ce qui concerne les déversements internes que les déversements externes, sont identiques à celles retenues pour la partie « dépenses complètes » de l’analyse des coûts. Les coûts qui n’ont pas pour origine une opération budgétaire ont pu être, au même titre que les dépenses, imputés directement sur les actions en fonction de leur destination ou ventilés depuis l’action de soutien en utilisant les mêmes clés de répartition que les dépenses.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 226 Transports terrestres et maritimes 137 -->
 
 L'architecture du programme support « Conduite et pilotage des politiques de l’équipement », devenu « Soutien et pilotage des politiques de l’équipement » en 2007 a évolué. Les principes de déversement de ce programme de soutien ont toutefois été maintenus, mais les comparaisons au titre de l’analyse des coûts ne peuvent être optimales à ce stade. Ces comparaisons seront encore plus difficiles en 2008, puisque ce programme est profondément  reformaté pour correspondre à l’ensemble du ministère en charge de l’écologie, du développement et de l’aménagement durables. Sous ces réserves, l’analyse des coûts complets par action de politique publique pour le programme « Transports terrestres et maritimes » reste assez proche de l’analyse des dépenses après ventilations internes et externes. La prise en compte des charges à payer et des provisions pour charges constituent les apports principaux de ces tableaux par rapport aux données budgétaires et a pour effet d’accentuer encore le poids relatif de l’action 1 « Infrastructures de transports collectifs et ferroviaires » et dans une moindre mesure de l’action 3 « Infrastructures fluviales et portuaires et aménagement du littoral ». Les charges à payer correspondent essentiellement aux crédits de paiement nécessaires pour couvrir les autorisations d’engagement ouvertes et concernent massivement au sein du programme le financement des interventions au titre des contrats de plan ou contrats de projet, donc les actions 1 et 3, ainsi que les engagements du plan de rénovation du réseau ferroviaire (action 1). Les provisions pour charges correspondent pour leur part au provisionnement par l'Etat de certains engagements de ses opérateurs : à la demande de la Cour, l'Etat a provisionné dans ses propres écritures trois opérations portées par l'AFITF : la LGV Est (mise en service, solde des crédits de paiement), la LGV Rhin-Rhône (travaux en cours) et Lyon-Turin-Ferroviaire (études et galeries expérimentales). Toutes relèvent de l’action 1. L’action 1 « Infrastructures de transports collectifs et ferroviaires » domine donc le programme en terme de coûts complets, en raison tant de la masse des crédits budgétaires mis en œuvre en faveur du système ferroviaire que des provisions générées par le haut niveau des investissements actuels, et ceci même s’il mobilise de fait peu d’ETP au sein du ministère. Les autres actions n’ont pas le même niveau de crédits au départ, mais mettent en œuvre des effectifs parfois importants sur le terrain, dont l’action 3 « Infrastructures fluviales et portuaires et aménagement du littoral » qui regroupe notamment l’ensemble des personnels mis à disposition de VNF pour l’exploitation du réseau fluvial, ce qui en fait la seconde action du programme en terme de coûts complets.
 
@@ -4228,7 +4104,6 @@ L'architecture du programme support « Conduite et pilotage des politiques de l�
 # PROGRAMME 173
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2007 Passifs financiers ferroviaires Programme n° 173 139 -->
 
 #### PROGRAMME 173
 
@@ -4248,7 +4123,6 @@ L'architecture du programme support « Conduite et pilotage des politiques de l�
 <!-- /sommaire -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Passifs financiers ferroviaires Programme n° 173 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4265,7 +4139,6 @@ M. Daniel Bursaux a été nommé directeur général de la mer et des transports
 - INDICATEUR 1.1 : Coût moyen du stock de dette
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 173 Passifs financiers ferroviaires 141 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4304,7 +4177,6 @@ M. Daniel Bursaux a été nommé directeur général de la mer et des transports
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Passifs financiers ferroviaires Programme n° 173 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4335,7 +4207,6 @@ M. Daniel Bursaux a été nommé directeur général de la mer et des transports
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 173 Passifs financiers ferroviaires 143 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -4352,7 +4223,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Passifs financiers ferroviaires Programme n° 173 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p144-t237 pages=144 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4370,7 +4240,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 173 Passifs financiers ferroviaires 145 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4391,7 +4260,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Passifs financiers ferroviaires Programme n° 173 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -4412,7 +4280,6 @@ Action n°01 (59,28%)
 Action n°02 (40,72%)
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 173 Passifs financiers ferroviaires 147 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -4433,7 +4300,6 @@ ACTION n° 01 : Désendettement de RFF
 ACTION n° 02 : Désendettement de la SNCF
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Passifs financiers ferroviaires Programme n° 173 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4461,7 +4327,6 @@ Entre les prévisions de juillet 2006 et juillet 2007, la prévision de soulte v
 L’écart entre la prévision de juillet 2007 à 5,08 % et le taux définitif à 5.05% résulte de l’accentuation de la hausse de la soulte due à une baisse, plus marquée que prévu, du taux de charge de la dette à la charge de la SNCF en raison d’encaissements de primes d’options supplémentaires (4 M€).
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 173 Passifs financiers ferroviaires 149 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4486,7 +4351,6 @@ L’écart entre la prévision de juillet 2007 à 5,08 % et le taux définitif �
 La mise en réserve initiale sur le programme d’un montant de 5 % (soit 67,86 M€) qui a été annulée en loi de finances rectificative. Les conséquences sur l’action 2 (désendettement de la SNCF) de la reprise par l’État de la dette cantonnée dans le SAAD a conduit à limiter les versements effectifs à la SNCF à  la couverture des frais financiers de la dette cantonnée dans le SAAD.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Passifs financiers ferroviaires Programme n° 173 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p150-t170 pages=150 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4518,7 +4382,6 @@ La mise en réserve initiale sur le programme d’un montant de 5 % (soit 67,86 
 Comme cela est expliqué dans la justification par action, 43 040 000 € reversés en décembre par la SNCF dans le cadre de la reprise par l’Etat de la dette du SAAD n’ont pas pu être rattachés à temps dans les outils comptables et le dernier versement à RFF correspondant à cette somme n’a été effectué qu’en janvier 2008.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 173 Passifs financiers ferroviaires 151 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -4563,12 +4426,10 @@ Les crédits prévus pour le désendettement de RFF ont été concernés par la 
 Les crédits disponibles pour le désendettement de la SNCF lui ont été versés par trimestres égaux jusqu'au troisième trimestre inclus.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Passifs financiers ferroviaires Programme n° 173 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Entre temps, l'INSEE a, sur la recommandation d’Eurostat, modifié le traitement en comptabilité nationale de la dette du SAAD et le Gouvernement a en conséquence été décidé de reprendre, par l'intermédiaire de la caisse de la dette publique, la dette de la SNCF cantonnée au sein du SAAD. Les versements de l'État ont été ajustés en sorte qu'ils couvrent les frais financiers de la dette cantonnée dans le SAAD, nets de la soulte d'égalisation de taux versée par la SNCF au SAAD. Ces frais financiers se sont élevés à 403,84 millions d'euros. Le solde des crédits disponibles a été annulé en loi de finances rectificative, y compris 43,04 millions d'euros que la SNCF a été invitée à reverser en décembre 2007 sur les crédits reçus au titre des trimestres précédents.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 173 Passifs financiers ferroviaires 153 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4603,7 +4464,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Passifs financiers ferroviaires Programme n° 173 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p154-t143 pages=154 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -4616,7 +4476,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 173 Passifs financiers ferroviaires 155 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -4641,7 +4500,6 @@ Les coûts complets de l'exécution 2006 n'ont pas été saisis dans le RAP 2006
 # PROGRAMME 205
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2007 Sécurité et affaires maritimes Programme n° 205 157 -->
 
 #### PROGRAMME 205
 
@@ -4661,7 +4519,6 @@ Les coûts complets de l'exécution 2006 n'ont pas été saisis dans le RAP 2006
 <!-- /sommaire -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité et affaires maritimes Programme n° 205 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4674,7 +4531,6 @@ Les coûts complets de l'exécution 2006 n'ont pas été saisis dans le RAP 2006
 La sécurité maritime, le contrôle des activités en mer et en particulier de la pêche, mais aussi le soutien au pavillon français et à l’emploi, ont constitué les principales priorités de l’administration des Affaires maritimes en 2007 (comme en 2006). Au travers de ces principaux domaines d’activité, qui sont le cœur du programme « Sécurité et affaires maritimes », les actions qui ont été conduites en 2007 ont eu pour but de répondre aux préoccupations des citoyens et usagers en matière de prévention des accidents, de soutien à l’économie du secteur, du développement de la formation en faveur de l’emploi et de la protection de l’environnement marin, ainsi que de la ressource halieutique. Concernant la mesure de la performance, il faut d'abord rappeler que les objectifs et les indicateurs du programme SAM ont été légèrement revus en 2007. Certaines thématiques ont été regroupées, faisant passer les objectifs de 7 à 5 et les indicateurs de 12 à 10 ; cette modification n'a pas posé de problème particulier dans l’évaluation des résultats. Comme en 2006, on peut considérer que les objectifs ont été globalement atteints. De même, la collecte des données relatives aux indicateurs nationaux  a pu être réalisée de manière satisfaisante, même si, dans certains cas la mesure reste difficile à appréhender de manière fine (contrôle des pêches, taux des actifs maritimes parmi les anciens élèves des établissements d'enseignement maritime, aides à la flotte de commerce). Les cibles intermédiaires 2007 sont atteintes ou dépassées sauf dans deux cas (contrôle des pêches, disponibilité des moyens de surveillance), et certaines valeurs « cible » devront être affinées pour  2009-2011, au vu des réalisations observées. 1/ La sécurité maritime, tout d’abord, a connu de nouvelles avancées : les radars des centres régionaux opérationnels de surveillance et de sauvetage (CROSS) de la Manche ont tous été remplacés. Le développement du système d’informations « Spationav » pour l’amélioration du suivi du trafic maritime a également été poursuivi en partenariat avec le ministère de la Défense. Des récepteurs AIS (Automatic Identification System) sont installés sur les trois CROSS de la Manche ; ce dispositif sera entièrement déployé en fin d’année 2008 sur la côte atlantique et en Méditerranée. De plus, un système de surveillance par AIS a été installé à La Réunion. En 2007 et 2008, l’effort soutenu en matière de surveillance du trafic maritime se poursuit par la modernisation des équipements, notamment de communication, et de l’immobilier des CROSS et l’extension de leur périmètre opérationnel en Polynésie Française et en Nouvelle-Calédonie. En matière de signalisation maritime (phares et balises), de nouveaux efforts d’investissement pour l’adaptation des moyens ont été faits : remplacement de bouées par des bouées de nouvelle génération, installation de feux à diodes de nouvelle technologie, livraison d'un bateau de travaux et commande d'un autre. Parallèlement, une démarche d'évaluation de l'état du génie civil a été lancée et le contrôle de gestion a été conforté. Les efforts au titre du contrôle des navires ont été poursuivis en ce qui concerne le pavillon national tout d’abord, puisque environ 14 000 inspections ont été réalisées en 2007 dans ce domaine, mais aussi au titre du contrôle des navires étrangers avec près de 30% des navires étrangers faisant escale dans les ports français, qui ont fait l’objet d’inspections. Par ailleurs, 90 détentions de navires ont été mises en œuvre, ce qui reflète un approfondissement du ciblage et des inspections. 2/ Les bons résultats de la formation maritime sont confirmés puisqu’une nouvelle fois la mesure des actifs maritimes parmi les anciens élèves des établissements d’enseignement maritime après 5 ans d’activité fait apparaître un taux d’actifs satisfaisant malgré les résultats trop partiels de l’enquête 2007 (45% de remontées d’informations). La promotion de l’emploi maritime a été poursuivie notamment par la création de 2 nouvelles classes de baccalauréats professionnels et par la mise en place de nouvelles formations à destination des nouveaux professeurs de l’enseignement maritime.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 205 Sécurité et affaires maritimes 159 -->
 
 3/ En 2007, la montée en puissance du Registre International Français (RIF) instauré par la loi du 5 mai 2005 et effectif depuis le 11 février 2006 se confirme. Au 1er janvier 2008, le registre compte 258 navires, contre 188 navires au 1er janvier 2007. Les mesures de soutien au pavillon français ont été complétées par l’entrée en vigueur au 1er janvier 2007 du dispositif d’exonération des charges patronales relatives au chômage et aux allocations familiales pour les navires transportant des passagers. 4/ L’effort initié en 2006 en matière de contrôle des activités maritimes et en particulier de la pêche s’est poursuivi en 2007. L’accent a porté sur l’amélioration qualitative du dispositif, en termes de formation des agents, d’évolutions des systèmes d’informations. Ces derniers permettent une meilleure coordination des moyens et du contrôle. Le ciblage et la portée des contrôles s’en sont trouvés améliorés. En 2007 comme en 2006, les unités littorales des affaires maritimes (ULAM) ont privilégié les contrôles à terre ainsi que les contrôles approfondis des navires. Par ailleurs, la politique des contrôles définie par la direction des pêches maritimes et de l’aquaculture (DPMA) du ministère de l’agriculture et de la pêche, ainsi que l’avancée des programmes de développement de systèmes d’informations dédiés, participent d’un renforcement du ciblage. Dans ce contexte, la tendance à l’augmentation du ratio du nombre d’infractions à la pêche par rapport au nombre de contrôles observés ces dernières années pourrait se maintenir. 5/ Enfin, le ratio des effectifs opérationnels par rapport aux effectifs administratifs témoigne d’un renforcement des moyens affectés aux missions opérationnelles au détriment des effectifs administratifs (sur lesquels s’applique l’essentiel des réductions d’effectifs de la direction). Ce mouvement devra néanmoins être stabilisé en 2008, de manière à ne pas dépasser un seuil au delà duquel le bon fonctionnement des services serait menacé. En conclusion, les objectifs fixés ont été atteints. A l’avenir, il y aura une tension de plus en plus forte sur les moyens du Dispositif de Contrôle et de Surveillance (DCS) compte tenu du double effet d’une part des demandes accrues du Ministère de l’Agriculture et de la Pêche et d’autre part de la réduction des effectifs au titre de la Revue Générale des Politiques Publiques. Enfin, l’action d’accompagnement de la plaisance a été particulièrement active en 2007, notamment avec la réforme des permis de conduire les bateaux de plaisance à moteur. Une réflexion est en cours sur le lancement d’un indicateur spécifique sur ce domaine. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4699,7 +4555,6 @@ parmi les anciens élèves des établissements d’enseignement maritime après 
 - INDICATEUR 3.1 : Evolution de l’emploi dans la filière du transport maritime - INDICATEUR 3.2 : Expérimentation fiscale : Evolution du nombre de navires de commerce sous pavillon français armés par des compagnies ayant opté pourla taxe au tonnage comparée au nombre total de navires de commerce sous pavillon français
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité et affaires maritimes Programme n° 205 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 #### OBJECTIF 4 : Mieux contrôler les activités maritimes et en particulier la pêche
 
@@ -4710,7 +4565,6 @@ parmi les anciens élèves des établissements d’enseignement maritime après 
 - INDICATEUR 5.1 : Pourcentage des personnes affectées à des missions opérationnelles par rapport au nombre de personnes affectées à des missions de gestion administrative.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 205 Sécurité et affaires maritimes 161 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4761,7 +4615,6 @@ parmi les anciens élèves des établissements d’enseignement maritime après 
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité et affaires maritimes Programme n° 205 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4804,7 +4657,6 @@ parmi les anciens élèves des établissements d’enseignement maritime après 
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 205 Sécurité et affaires maritimes 163 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -4824,7 +4676,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité et affaires maritimes Programme n° 205 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p164-t237 pages=164 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4864,7 +4715,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 205 Sécurité et affaires maritimes 165 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4968,10 +4818,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité et affaires maritimes Programme n° 205 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 205 Sécurité et affaires maritimes 167 -->
 
 <!-- tableau id=p167-t162 pages=167 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -4990,7 +4838,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Sécurité et affaires maritimes Programme n° 205 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -5029,7 +4876,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 205 Sécurité et affaires maritimes 169 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -5059,7 +4905,6 @@ Action n°04 (5,66%)
 Action n°05 (19,40%)
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité et affaires maritimes Programme n° 205 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -5076,7 +4921,6 @@ ACTION n° 04 : Action interministérielle de la mer
 ACTION n° 05 : Soutien au programme
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 205 Sécurité et affaires maritimes 171 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5110,7 +4954,6 @@ Source des données : Direction des Affaires Maritimes (DAM) à partir des stati
 Source des données : Direction des Affaires Maritimes (DAM) à partir des statistiques des CROSS, des subdivisions des phares et balises, des directions départementales de l’équipement (DDE) et des services maritimes spécialisés (SM). Commentaires techniques : Le taux de disponibilité des moyens de surveillance est un ratio pondéré entre la durée en heures de fonctionnement permettant l’accomplissement de la mission de chacun des systèmes de détection (radars, AIS, radiogoniomètres), de transmission d’informations (VHF, MHF, ASN, STI, NAVTEX, enregistreurs) et de contrôle des missions (AIE et T2K), et le nombre total d’heures de l’année. Ces systèmes représentent respectivement 48%, 38%, et 14% du taux de disponibilité. Le calcul effectué prend partiellement en considération la disponibilité du système AIS, nouvellement installé en 2007 (considéré dans les résultats des CROSS Jobourg et Corsen, mais non intégré aux résultats du CROSS Gris-Nez). Le taux de disponibilité des aides à la navigation est calculé comme un ratio, pour un établissement de signalisation maritime, (ESM) à partir de la somme des durées des pannes sur l’année de référence. L’Association Internationale de Signalisation Maritime (AISM) recommande un suivi de ce ratio sur 1 000 jours, avec un taux de disponibilité d’au moins 95%. Les aides à la navigation concernées sont les aides actives, c’est à dire lumineuses (phares, bouées, feux) ou radioélectriques.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### INDICATEUR 1.3 : Taux d’identification des navires à l’origine de rejets illicites et polluants en mer.
 
@@ -5141,7 +4984,6 @@ Source des données : Direction des affaires maritimes (DAM) à partir d’une p
 Les résultats de l’objectif 1 sont dans l’ensemble satisfaisants, puisque les nivaux de réalisations de 3 indicateurs sur les 4 présentés sont conformes ou supérieures à la prévision, et que le quatrième n’en diffère que de très peu. Le taux global de succès des opérations de sauvetage en mer (indicateur 1.1) est élevé et en progression. Ces opérations de recherche et de sauvetage des personnes en détresse en mer sont dirigées par les CROSS et mobilisent l’ensemble des moyens disponibles (SNSM, marine nationale, gendarmerie, sécurité civile, douanes, affaires maritimes, moyens privés). L’obtention en 2007 par l’ensemble des CROSS de la certification ISO 9002.2000, délivrée par la société AFAQ/AFNOR, témoigne de la qualité des procédures utilisées. Les évolutions technologiques en cours de réalisation dans le cadre du plan pluriannuel de modernisation des CROSS, le renforcement de la formation des opérateurs, ainsi que des campagnes d’information en matière de sécurité (campagne annuelle de sécurité des loisirs nautiques, plan pluriannuel de sécurité à la pêche) permettent d’envisager à l’avenir le maintien d’un niveau élevé de réalisation sur cet indicateur.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 205 Sécurité et affaires maritimes 173 -->
 
 En matière de disponibilité des moyens de surveillance (sous-indicateur 1 de l’indicateur 1.2), l’écart entre prévision et réalisation s’explique en partie par les difficultés de maintenance de certains matériels vieillissants (radiogoniomètres en Manche et aux Antilles, MHF à Corsen, à la Réunion et aux Antilles). L’indisponibilité de stations VHF, dues à des pertes de ligne de communication, ainsi que le déploiement du programme RECORAM, qui a rendu indisponibles en 2007 certaines chaînes de traitement radar ont également pesé sur la faible réalisation constatée sur cet indicateur. Cependant, la modernisation des CROSS par la mise en place d’équipements plus performants est en cours, et permettra à terme l’amélioration durable de la disponibilité des moyens de surveillance. La réalisation en matière de disponibilité des aides à la navigation (sous-indicateur 2 de l’indicateur 1.2)  s’établit à 97,27% soit un niveau légèrement inférieur à la prévision (97,5%). La cible 2007 était en effet ambitieuse par rapport à la réalisation 2006 ; le maintien du service rendu à l’usager à son niveau actuel reste lié à la capacité qu’aura l’Etat d’assurer une continuité au plan de modernisation de la flottille et des aides à la navigation lancé en 1998, tout en réduisant les coûts. Le résultat 2007 s’explique par les difficultés liées à la réorganisation des services déconcentrés, les problèmes techniques rencontrés par les bouées de nouvelle génération, ainsi que l’indisponibilité de longue durée d’un baliseur océanique. La réactivité des services a cependant permis d’atteindre un résultat satisfaisant au regard des recommandations de l’AISM (95%). La réalisation en matière d’identification des navires à l’origine de pollutions marines (indicateur 1.3) est conforme à la prévision. Les mesures de répression des auteurs de pollution marine, renforcée depuis 2002 (juridictions spécialisées, déroutement et immobilisation systématique des navires, accroissement considérable des amendes prononcées, en nombre comme en montant) portent leurs fruits en termes de dissuasion. En conséquence, le nombre de flagrants délits constatés est en constante diminution (18 en 2007 contre 44 en 2000), alors que le nombre de missions de surveillance exécutées par les aéronefs de l’Etat s’est maintenu sur la période. L’année 2007 confirme le changement de comportement des capitaines de navires constaté lors de ces deux dernières années, dans les eaux sous juridiction française, et notamment en Atlantique, où le nombre de pollutions confirmées par hydrocarbures est en baisse par rapport à ceux des années antérieures (139 en 2004 contre 39 en 2007).Une baisse d’identification des sources de pollution pourrait également traduire un changement de pratiques des navires, visant à éviter l’identification (déversements nocturnes, par exemple). Le nombre de pollutions par hydrocarbures dites « orphelines » (pollutions observées sans possibilité de les rattacher à un navire) reste en effet constant. La mise en service d’un système de détection des pollutions en mer par satellite, (CleanSeaNet) dont la France bénéficie depuis juin 2007, a permis d’accroître le nombre de détections de pollutions par hydrocarbures en mer, mais ne permet pas encore de détecter ni d’identifier un navire en infraction. Pour apporter les améliorations technologiques à CleanSeaNet, la Direction des affaires maritimes participe au programme de recherche et développement Marcoast de l’Agence Spatiale Européenne. L’objectif est d’intégrer la détection de navires par satellite aux systèmes d’identification existants. Le taux de contrôle de navires étrangers faisant escale dans les ports français (indicateur 1.4) s’établit à un niveau supérieur à la prévision, mais toutefois en deçà du résultat 2006. Si le nombre moyen sur trois ans de navires étrangers faisant escale dans les ports français a légèrement diminué entre 2006 et 2007, le nombre d’inspections a également diminué sur la période, passant de 1800 à 1704. Cependant, on constate un meilleur ciblage des contrôles réalisés, dans la mesure où le taux de détention pour raisons de sécurité s’élève à 5 % des contrôles en 2007, contre 4% en 2006. OBJECTIF n° 2 : Promouvoir l’emploi maritime par la qualité de la formation et des conditions de travail
 
@@ -5158,7 +5000,6 @@ En matière de disponibilité des moyens de surveillance (sous-indicateur 1 de l
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Source des données : Direction des affaires maritimes, bureau de l’emploi et de la formation maritime Commentaires techniques : Le taux des actifs maritimes parmi les anciens élèves des établissements d’enseignement maritime est le résultat d’une enquête annuelle sur le devenir des élèves cinq années après leur sortie du lycée ou de l’école. Le taux de retours est aléatoire faute de pouvoir tenir à jour les fichiers d’adresse. En 2007, les résultats ne concernent qu’une école nationale de la marine marchande (ENMM) sur les 4 existantes et 8 lycées professionnels maritimes (LPM) sur 12, cependant 649 questionnaires ont été remplis (44 réponses en ENMM et 605 réponses en LPM) pour environ 1 400 élèves sortis en 2002. Le taux de réponse s’établit ainsi à 46 % ce qui constitue un échantillonnage conforme à la moyenne des années précédentes (entre 35 et 55%). Malgré la difficulté pour les établissements de retrouver leurs anciens élèves, l’enquête permet de prendre en compte une partie des anciens marins qui ont quitté la profession.
 
@@ -5178,7 +5019,6 @@ Source des données : Direction des affaires maritimes d’après les données d
 Les réalisations des indicateurs rattachés à l’objectif de promotion de l’emploi maritime par la qualité de la formation et des conditions de travail sont satisfaisantes. Le taux d’activité dans le domaine maritime des personnes formées par les établissements d’enseignement professionnel maritime (LPM-ENMM) (indicateur 2.1), qui se maintient à un niveau élevé montre que la qualité de la formation dispensée  est reconnue par les armements, mais également par l’ensemble des secteurs maritimes et para-maritimes, où le nombre de reconversions à moyen terme est important. Le résultat 2007 confirme la contribution de l’enseignement maritime à une très bonne insertion professionnelle de ses anciens élèves, dans un contexte économique favorable à l’emploi maritime. De manière plus générale, l’insertion professionnelle des élèves sortis des établissements maritimes est satisfaisante, dans la mesure où la proportion d’actifs maritimes ou terrestres inoccupés cinq ans après leur sortie de lycée ou d’école atteint seulement 3,8 %. Le taux d’accident du travail constaté pour 1 000 ETP affiliés à l’ENIM (indicateur 2 .2) est proche de la prévision. Le secteur de la pêche reste celui où l’occurrence des accidents est la plus élevée. Cependant les actions de prévention menées par l’ensemble des intervenants du monde maritime (Inspection du Travail, Institut Maritime de Prévention, CSN, SSGM) ont contribué à la baisse tendancielle de l’accidentologie depuis 2000. Le SSGM, en tant qu’interlocuteur médical du marin, joue un rôle d’observateur et de collecte d’information qui lui permet d’orienter l’action de l’ensemble des protagonistes de la prévention dans le domaine maritime. Le lancement en 2008 d’un outil de collecte de données sur les causes et circonstances des accidents permettra à terme de cibler encore plus finement les actions de prévention à mener. La cible 2010 fixée au PAP 2007 demeure pour autant quelque peu ambitieuse, la prévention ne pouvant éliminer tout risque dans la pratique d’une activité professionnelle maritime. OBJECTIF n° 3 : Améliorer l’efficacité des dispositifs d’aide à la flotte de commerce
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 205 Sécurité et affaires maritimes 175 -->
 
 #### INDICATEUR 3.1 : Evolution de l’emploi dans la filière du transport maritime
 
@@ -5207,7 +5047,6 @@ Source des données : Direction des affaires maritimes, sous-direction des syst�
 Source des données : DTMRF (direction des transports maritimes, routiers et fluviaux) Commentaires techniques : Cet indicateur s’appuie en ce qui concerne la flotte de commerce, sur le décompte effectué au 1er janvier de chaque année des navires de transport maritime de plus de cent unités de jauge brute (hors flotte de travaux et services auxiliaires)  naviguant sous pavillon français comparé au nombre de navires de même type naviguant  sous pavillon français auxquels s’applique le dispositif de taxation forfaitaire au tonnage. Les données concernant la taxe au tonnage n’ont pu être collectées en temps utile pour figurer au rapport. Le mécanisme de la taxe au tonnage s’appliquant à l’ensemble des navires d’un groupe ayant opté pour le dispositif, l’indicateur peut utilement être complété par le décompte effectué au 31/12/2002 (avant la mise en place de la mesure taxation au tonnage au 1er janvier 2003) du nombre de navires sous pavillon français des principales compagnies ayant opté pour la taxe au tonnage.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -5230,7 +5069,6 @@ Source des données : Direction des affaires maritimes, d’après les données 
 La réalisation 2007 est supérieure à la prévision de réalisation 2007 actualisée dans le PAP 2008. L’évolution à la hausse du taux d’infraction constaté entre 2005 et 2006 est confirmée par le résultat 2007. L’amélioration sensible du
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 205 Sécurité et affaires maritimes 177 -->
 
 « ciblage » des objectifs, en mer comme à terre, ainsi que la mise en œuvre de contrôles plus approfondis, donc plus longs à réaliser, sont à l’origine de ces résultats et expliquent la diminution du nombre de contrôles constatée en 2007. L’objectif de moyen terme poursuivi dans le cadre du contrôle des pêches reste pourtant celui de la diminution de l’occurrence délictuelle, par la présence de terrain des administrations habilitées et le renforcement du caractère dissuasif des sanctions. A ce titre, les unités du dispositif de contrôle et de surveillance jouent également un rôle pédagogique de sensibilisation à la gestion durable de la ressource halieutique et à la protection des milieux marins. OBJECTIF n° 5 : Renforcer les moyens consacrés aux missions opérationnelles ou au contact des usagers, par une rationalisation des tâches administratives
 
@@ -5252,7 +5090,6 @@ Source des données : Direction Générale du Personnel et de l’Administration
 Plusieurs éléments peuvent être avancés pour expliquer la réalisation 2007 sur cet indicateur, qui résulte à la fois d’une diminution du total des ETPT et des ETPT affectées à des missions de gestions administratives, et d’une relative stabilité des ETPT affectés à des missions opérationnelles. La diminution du nombre total d’ETPT attribués au programme « Sécurité et affaires maritimes » résulte du rendu d’emploi réalisé en 2007, de l’existence de postes non pourvus en services déconcentrés, ainsi que du temps consacré par les agents à des missions relevant d’autres programmes (Aménagement, urbanisme et ingénierie publique et Transports terrestres et maritimes pour l’essentiel). L’évolution différenciée en matière d’effectifs affectés à des missions opérationnelles ou de gestion administrative est le résultat de créations de postes supplémentaires dans les domaines stratégiques de la sécurité maritime (CROSS...) et du dispositif de contrôle et de surveillance (création d’une ULAM en Manche), et de la priorité donnée au remplacement des postes opérationnels au détriments de ceux purement administratifs. Le pourcentage est donc en augmentation et excède la cible 2010. Cependant, hormis dans le cas d’un mouvement de mutualisation accru entre services du Ministère de l’Ecologie, de l’Energie, du Développement Durable et de l’Aménagement du Territoire, la révision de la cible n’est pas envisagée, cette dernière figurant déjà une répartition optimale entre gestion administrative et missions opérationnelles.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5283,7 +5120,6 @@ Plusieurs éléments peuvent être avancés pour expliquer la réalisation 2007 
 Le caractère global des enveloppes a permis en 2007 encore d'améliorer notablement les conditions de l'exécution budgétaire. Le responsable de programme et celui du BOP « Stratégie, développement et pilotage » ont pu réarbitrer et réagir beaucoup plus rapidement et facilement que par le passé en fonction de la réalité de l'avancement des projets inscrits dans la loi de finances. Il en résulte à ces deux niveaux une amélioration du pilotage budgétaire du fait d'une meilleure possibilité d'adaptation et de réaction aux éléments extérieurs au programme non prévus au PLF. Au regard de la justification au premier euro, des écarts seront bien sûr constatés entre la prévision de réalisation des projets présentés lors du PLF et la réalité de leur exécution sans que cela ne remette en cause la qualité de la prévision. L'exercice de la JPE, en dehors de problématiques de fonctionnement de services, porte sur des projets bien identifiés et portés par le programme, tant en matière d'investissement que d'interventions économiques et sociales, dont l'opportunité n'a pas été remise en cause mais dont l'exécution a pu être modifiée en termes de montants ou de délais pour des raisons conjoncturelles. Il convient de noter l’effort fourni par le programme pour abonder l’action « Soutien à la flotte de commerce » : l’exécution 2007 a vu la mise en place du dispositif d’exonération de charges sociales patronales chômage et allocations familiales, et également la progression des montants consacrés à l’exonération de charges patronales ENIM (maladie, vieillesse et accident du travail) et au remboursement des charges patronales des navigants non-marins. En sus, une levée partielle de la réserve de précaution a été demandée et obtenue pour parfaire l’exécution des mesures de soutien à la flotte pour le remboursement des contributions patronales des armements pour leur personnel non marin. Enfin le programme a d’ores et déjà assuré dès 2007 la couverture pluriannuelle d’un certain nombre de dépenses en faveur de la couverture des liaisons radio des CROSS Outre mer (Polynésie française et Nouvelle Calédonie) mais aussi dans l’optique de l’entrée en vigueur au 1er janvier 2008 de la réforme des permis plaisance par l’engagement d’un marché informatique pluriannuel pour la production de permis de navigation de plaisance sécurisés auprès de l’imprimerie nationale. Il est par ailleurs précisé que sur les 3,665 M€ de fonds de concours rattachés au programme « Sécurité et affaires maritimes » en 2007, 1,419 M€ l’ont été tardivement et ont fait l’objet d’un report sur l’exercice 2008. DÉPENSES DE PERSONNEL
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 179 -->
 
 <!-- tableau id=p179-t293 pages=179 -->
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › LFI 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation 2007 |
@@ -5320,12 +5156,10 @@ Le caractère global des enveloppes a permis en 2007 encore d'améliorer notable
 Le GVT positif a été de 1,717%, représentant une dépense de 0,129 M € (hors cotisation au CAS Pensions) Mesures générales La valeur moyenne du point fonction publique a augmenté de 0,98% en 2007 par rapport à 2006, ce qui représente une dépense de 0,093 M€ hors CAS Pensions. Mesures catégorielles Les mesures catégorielles mises en œuvre en 2007 par la Direction Générale du Personnel et de l’Administration pour le compte de l’ensemble des programmes du ministère de l’équipement sont décrites au programme 217 « Soutien et Pilotage des Politiques d’Equipement ».
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Autres éléments En 2007, la contribution employeur au compte d’affectation spéciale « Pensions » s’est élevée à 2,965 M€, dont 2,947 M € au titre des agents titulaires civils et militaires (taux respectifs de 50,74 % et 101,05%) et 0,018 M € au titre des allocations temporaires d'invalidité (taux de 0,31%). Le montant de la cotisation employeur à la Caisse nationale d'allocations familiales (taux de 5,4%) a été de 0,253 M €. Le montant de la cotisation employeur au Fonds national d'aide au logement (taux de 0,3%) a été de 0,014 M €.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 181 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -5390,7 +5224,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -5417,7 +5250,6 @@ sur 2008
 Surveillance du trafic maritime : Les dotations de fonctionnement ont principalement permis la couverture à l'échelon central et déconcentré des dépenses afférentes aux systèmes de communications et d'information utilisés dans les CROSS. Le fonctionnement courant et technique des CROSS a représenté en 2007 1,8 M€ conformément à la prévision. A l’échelon central, les opérations de maintenance des équipements, et les conventions avec la MCA, COSPAR SARSAT ont représenté une dépense de 1,4 millions d’euros en AE contre les 1,835 millions d’euros prévus initialement. Les dépenses de maintien du capital immobilier, pour un montant d’un million d’euros ont été considérées en exécution comme des dépenses d’investissement, contrairement à ce qui avait été annoncé au PAP. Les conventions passées entre l'Etat et l'Office des Télécommunications de Nouvelle-Calédonie et Polynésie française pour le maintien de la veille radio dans ces pays, ont été engagées en totalité respectivement pour quatre et trois ans, pour la période devant précéder la mise en service opérationnelle des deux futurs CROSS. Les dépenses en matière d’extension du périmètre opérationnel, prévues à hauteur de 1,2 millions d’euros  en AE=CP au PAP 2007, ont en fait représenté 3,762 millions d’euros  en AE et 600 000 € en CP. En raison d’erreurs d’imputation, ces consommations de crédits n’apparaissent pas dans le total des dépenses de fonctionnement réalisées au titre de l’action 1 ; elles ont été selon les cas soit typées en dépenses d’intervention de l’action 1, soit imputées sur l’action 3« flotte de commerce». Centre de sécurité des navires : Les crédits de fonctionnement consommés pour les 14 centres de sécurité des navires ont été légèrement supérieurs à la prévision (440 000€ contre 364 000 € prévus au PAP). Ils ont couvert les achats de documentation technique, de matériels, tenues, ainsi que les frais de déplacement pour la conduite de visites au titre de l’Etat du port et de l’Etat du pavillon. Signalisation maritime : Les Directions départementales de l'Equipement (DDE) en charge de la mise en oeuvre de la politique de signalisation maritime disposent de crédits dits de fonctionnement technique, issus du programme SAM qui permettent, outre le fonctionnement des structures support (ateliers, engins), la réalisation de la maintenance et des travaux de maintien en capacité opérationnelle des établissements de signalisation maritime (ESM). En 2007, la consommation des crédits a été affectée notamment par les réorganisations des services et une ouverture différée des crédits, d'où un total de crédits non consommés de 210 867,41 €. Les crédits consommés se répartissent de manière conforme au PAP 2007 entre études, renouvellement de matériel, maintien du capital investi et fonctionnement technique. Les fonds de concours versés par des tiers, soit pour participer au financement des ESM, qui font partie du domaine public de l'Etat, soit pour des prestations réalisées grâce aux moyens nautiques spécifiques des DDE, constituent toujours une part importante du budget (l'apport équivaut à 51 % des crédits ouverts aux services au titre des fonds du Trésor dans le cadre des BOP déconcentrés de métropole et du BOP outre-mer ). En 2007, 1,828 million d’euros de fonds de concours ont été perçus et distribués, contre 2,1 millions d’euros prévus au PAP 2007. BEA Mer : L’exécution 2007 est proche de la prévision en AE (0,23 M€) ; en CP, des charges à payer ont été reportées sur l’exercice 2008. Ces crédits de fonctionnement ont permis de couvrir les frais afférents à la réalisation d’expertises (achat de matériel, paiement d’honoraires, d’études et de frais de déplacement).
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 183 -->
 
 <!-- tableau id=p183-t350 pages=183 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5431,7 +5263,6 @@ Surveillance du trafic maritime : Les dotations de fonctionnement ont principale
 Surveillance du trafic maritime : La réalisation des projets d’investissement en matière de surveillance du trafic maritime s’est avérée sensiblement différente de la prévision au PAP 2007. L'année 2007 a vu l'achèvement du remplacement de la chaîne radar des CROSS de la Manche (programme RECORAM) avec l'installation des radars principaux de Saint-Frieux (mars 2007), Jobourg (juillet 2007), Gris-Nez (novembre 2007) et du radar de secours de Corsen (novembre 2007). Dans le cadre de SPATIONAV, les stations AIS du CROSS Atlantique ont été installées. Un transfert de crédits de paiement au ministère de la défense d’un montant de 1,45 M€, permettant de couvrir les engagements antérieurs, a été effectué. Plus globalement, la réalisation des programmes RECORAM, SPATIONAV et Trafic 2000 en 2007 a représenté une consommation de 3 M€ en CP, contre 1,35 M€ prévus au PAP 2007. Cette différence provient d’une réalisation 2006 inférieure à la prévision. Les charges correspondantes ont été en réalité exécutées en 2007. 2007, comme première tranche du plan de modernisation des CROSS, a vu débuter les programmes de modernisation du système de gestion des télécommunications, de refonte des équipements du système mondial de détresse (réseau radio MHF – Medium High Frequency). Ces projets ont représenté en 2007 une consommation de 5,1 millions d’euros en AE et de 0,3 million d’euros en CP. Ces réalisations divergent de la prévision du PAP, en raison du report sur 2007 d’opérations initialement prévues en 2006. Les dépenses de modernisation de l'immobilier, prévues au PAP 2007 au titre du fonctionnement, ont en réalité été exécutées en investissement. L’effort réalisé à ce titre a été largement supérieur à la prévision (1 M€ en AE = CP), et a représenté  2,5 M€ en AE et 1,6 M€ en CP. Le projet d’installations de suivi du trafic à Guernesey initialement prévu pour 2007 est en cours de redéfinition, pour répondre aux souhaits du parlement local. Le programme d’installation de radiogoniomètres a également été retardé, la direction des affaires maritimes recherchant une mutualisation des besoins avec les programmes de la Marine Nationale. Ces réflexions sont toujours en cours, et les 5,45 M€ en AE et 0,85 M€ en CP prévus n’ont ainsi pas été utilisés à la réalisation de ces projets.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Outre-mer, les études pour la création d'un CROSS en Polynésie française et les échanges de partenariat avec le Ministère de la Défense ont été initiés. Ces avancées préalables ne se sont pas traduites par une consommation de crédits à la hauteur de la prévision du PAP. En revanche, l'installation de deux stations AIS à la Réunion s'est achevée fin 2007 et est opérationnelle (0,2 million d’euros en AE et 0,3 million d’euros en CP).  Les CROSS Fort de France et la Réunion ont par ailleurs été connectés à Trafic 2000 pour le suivi des navires transportant des cargaisons dangereuses. Signalisation maritime : Les Directions départementales de l'Equipement (DDE) en charge, avec le support du Centre d'Etudes Techniques et Maritimes et Fluviales (CETMEF), de la mise en oeuvre de la politique de signalisation maritime disposent de crédits dits d'investissement , dans le cadre du BOP Stratégie et des BOP déconcentrés du programme SAM, qui permettent d'assurer la nécessaire modernisation des établissements de signalisation maritime (ESM), pour garantir le niveau de service rendu. Ces progrès technologiques conduisent à des baisses de coût de fonctionnement du dispositif tout en garantissant un niveau de service équivalent à l'usager. En 2007, la consommation des crédits a été impactée notamment par les réorganisations des services et une ouverture différée des crédits, et les crédits de paiement non consommés se sont élevés à 873 309,66 € pour les DDE (dont 530 000 € du fait de la non-signature de deux marchés), et à 651 112,40 € pour le CETMEF. L'année 2007 est caractérisée par la fin du programme de mise à l'eau des bouées nouvelle génération, la livraison du bateau de travaux de Lézardrieux (DDE des Côtes d'Armor), et la poursuite des travaux de transformation du baliseur du Verdon. Des décalages dans les projets de construction des autres bateaux de travaux n’ont pas permis une exécution conforme au PAP (3 bateaux pour un total de 2 millions d’euros en AE et 2,4 millions d’euros en CP initialement prévus). Au titre de la modernisation du dispositif, dans le cadre du BOP Stratégie :
 
@@ -5461,7 +5292,6 @@ Outre-mer, les études pour la création d'un CROSS en Polynésie française et 
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 185 -->
 
 Contrairement à ce qu’indique le tableau ci-dessus, l’exécution 2007 en dépenses d’intervention est conforme à la prévision. La seule dépense de ce type sur cette action est la subvention annuelle à la SNSM, qui représente 2,217M€. Les autres dépenses affichées ici correspondent à des erreurs d’imputation de titres : convention OPT Polynésie pour 1,761 million d’euros, convention passée avec le Danemark en matière de signalisation maritime pour un montant de 321 000 €, qui auraient dû figurer en titre 3. La dotation de la SNSM a été abondée de 44 000 € en 2007 au titre de la réserve parlementaire. Ce complément de dotation a été utilisé conformément à la prévision pour un investissement à la station d'Auray-la Trinité. Elle a également contribué au fonctionnement des stations du Conquet, d'Argenton-Landunvez, du Havre, de Ploudalmezeau et de l'île Molene, de la section Pyrénées-Orientales et du centre de formation de Toulon. ACTION n° 02 : Gens de mer et enseignement maritime
 
@@ -5495,7 +5325,6 @@ La consommation est inférieure à la prévision, certaines dépenses imputées 
 Les investissements 2007 concernent d'une part le lycée professionnel maritime de Nantes (participation à l'achat d'un simulateur machine) à hauteur de 75 000 €  dans le cadre du contrat de plan Etat Région (CPER). Ils concernent d'autre part l'ENMM de Marseille à hauteur de 56 000 € (report de charges à payer), l'ENMM de Saint-Malo à hauteur de 61 826 € (au titre du Centre d'Entraînement à la Survie et au Sauvetage en MEr), et l'Institut National de la Plaisance Professionnelle (INPP) à hauteur de 161 000 € (reports de charges à payer).
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p186-t175 pages=186 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5518,7 +5347,6 @@ La consommation est supérieure à la prévision, les subventions de fonctionnem
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 187 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5558,7 +5386,6 @@ L’exécution sur cette action s’est avérée supérieure à la prévision. L
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5573,7 +5400,6 @@ L’exécution sur cette action s’est avérée supérieure à la prévision. L
 Les dépenses de fonctionnement imputées sur l’ « action interministérielle de la mer » sont relatives au dispositif de contrôle et de surveillance (DCS) et à la mise en œuvre des dispositifs de prévention des pollutions marines. Dispositif de Contrôle et de Surveillance : L’exécution sur cette sous-action diffère de la prévision du PAP 2007, à la fois en matière de répartition entre fonctionnement et investissement, mais également dans les montants exécutés. Deux phénomènes expliquent ces différences. En matière de dépenses d’entretien des moyens nautiques, la répartition en gestion entre dépenses de fonctionnement et dépenses d’investissement a été différente de la prévision en raison des règles d’imputation comptable. Les dépenses de fonctionnement du DCS, dont notamment les dépenses d'entretien et/ou d'optimisation des moyens nautiques et la prise en charge des réparations suite à des avaries ou d’autres aléas (65 navires de 5 m à 52 m, dont 5 unités de plus de 30 m et 7 de plus de 15 m) atteignent ainsi un montant inférieur à la prévision du PAP (1,2 M€ prévus). A titre d’exemple, ont été considérées comme dépenses de fonctionnement au titre de l’entretien     du DCS en 2007 la révision du patrouilleur des affaires maritimes IRIS, pour un montant de 105 000 €, et les travaux sur la propulsion des vedettes côtières Phobos et Telesto pour 64 000€ . Par ailleurs, certaines dépenses de fonctionnement des moyens nautiques (carburant, indemnités de sortie en mer, etc.), exécutées en services déconcentrés, ont été imputées en dépenses soutien, d’où une sous-consommation artificielle sur l’action 4. Le dispositif de surveillance des pêches par satellite dans la zone des terres australes et antarctiques françaises (RADARSAT) constitue l’un des principaux postes de dépenses de la sous-action. Il a été financé à hauteur de 2,38 millions d'euros (soit 46% du budget de fonctionnement du DCS), pour 2,072 millions d'euros annoncés au PAP 2007. Enfin, en matière de formation au contrôle des pêches, 50 000 € ont été exécutés, contre 100 000 € prévus. En effet, compte tenu de l’effort produit dans ce domaine en 2006, mais également des contraintes relatives à l’activité des personnels embarqués, les besoins ont été inférieurs à la prévision. Polmar-Terre : La consommation en AE est inférieure à la prévision du PAP (635 000 € contre 900 000€ prévus). En effet, plusieurs exercices d'entraînement annoncés pour 2007 ont dû être reportés : alors que 10 exercices ont été budgétisés, seuls 6 ont été réalisés. Cet écart s’explique par un manque de disponibilité des moyens humains en DDE ou des partenaires principaux tels que la  préfecture ou la Marine Nationale. Par ailleurs, certaines dépenses étaient prévues au niveau départemental, comme les frais liés aux annexes techniques réalisées pour le plan Orsec/Polmar, les initiatives éventuelles en formation ou la communication. Les besoins ont été inférieurs à la prévision. En revanche, les projets en formation Polmar et en études sur le BOP « Stratégie, développement et pilotage » se sont réalisés au niveau de dépenses prévu au PAP 2007. La DAM a cofinancé 8 stages délivrés par le Cedre : 4 de niveau national, et 4 autres formations délivrées localement à l'instigation des services maritimes.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 189 -->
 
 <!-- tableau id=p189-t150 pages=189 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5588,7 +5414,6 @@ Les dépenses de fonctionnement imputées sur l’ « action interministérielle
 Dispositif de Contrôle et de Surveillance : Dans le domaine du contrôle des activités maritimes, les dépenses d’investissement consacrées à l'acquisition de moyens nautiques se sont élevées à 400 000 € en AE et 200 000€ en CP, couvrant notamment la passation d'un marché pluriannuel (sur 4 ans) de fourniture d'embarcations de type "semi-rigide" pour lequel, compte tenu de l'aboutissement tardif de la procédure, aucune commande n'a pu être passée en 2007. L'achat prévu de jumelles à vision nocturne destinées aux opérations de contrôle anti-braconnage a bien été réalisé pour un montant global de 90 000 euros en AE et CP, contre 50 000€ en prévision. Divers projets d’équipement des moyens nautiques ont été réalisés en 2007, comme par exemple le remplacement d’un radar sur le patrouilleur des affaires maritimes IRIS pour 40 000€, ou le remplacement d’un moteur sur la vedette régionale de surveillance MAUVE pour 110 000€. Le développement des systèmes d'information à la pêche s'est poursuivi (programmes ALIDADE - application de gestion de l'activité des unités du DCS - et FMC/VMS - système de suivi satellite de la flotte de pêche - ), et constitue la majeure partie des crédits d’investissement consommés, notamment en matière de dépenses pour immobilisations incorporelles. La répartition entre immobilisations corporelles et incorporelles diffère de la prévision. Le rattachement des fonds de concours prévus au PAP 2007 s’est réalisé en toute fin d’exercice 2007, et ces montants ont été reportés sur l’exercice 2008. Le rattachement des fonds de concours prévus au PAP 2007 s’est réalisé en toute fin d’exercice 2007, et ces montants ont été reportés sur l’exercice 2008. Polmar-Terre : Concernant la sous-action Polmar-Terre, on constate un retard dans l'engagement des AE d'investissement déléguées en 2007 mais, en revanche, une consommation de crédits de paiement conforme à la prévision du PAP. Les marchés prévus en faveur des stocks outre-mer (Martinique et la Réunion) ont été effectivement engagés pour des montants conformes au PAP (165 000€ en AE =CP). Les multiples besoins exprimés par les centres interdépartementaux de stockage Polmar-terre ont été réalisés pour un montant légèrement supérieur à la prévision du PAP 2007 (578 000 € en CP). Les CP 2007 ont été en grande partie utilisés pour solder des opérations d’achat post-Erika de barrages flottants, d’où un décalage dans la consommation d’autorisations d’engagement. L'objectif 2007 du Centre d’études technique maritime et fluvial (CETMEF) en linéaire de barrage flottant a été parfaitement réalisé : fin 2007, les stocks Polmar disposaient comme prévu de 44 800 mètres linéaires (dont 37 200 en métropole). Plaisance : Un certain nombre de dépenses relevant de cette action ont été portés par la sous direction en charge des systèmes d’information et donc ont été imputés sur l’action 5 « soutien au programme » bien que relevant de la sous-action Plaisance. Il s’agit principalement de l’acquisition des matériels, logiciels et banque de données pour les nouveaux questionnaires du futur Permis Plaisance qui doit entrer en vigueur le 1er janvier 2008. De même, comme évoqué plus haut, un marché pluriannuel pour l’édition sécurisée des futurs permis par l’Imprimerie nationale a été conclu pour cinq ans et pour un montant global de 1 750 000 €.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p190-t150 pages=190 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5639,12 +5464,10 @@ L’effort, entamé en 2006, pour la rénovation du parc immobilier des services
 - sur les autres titres, comme signalé en commentaires de la consommation de crédits sur l’action 04 « action interministérielle de la mer » des règles comptables qui ont nécessité l’imputation sur cette action des dépenses concernant le permis plaisance ;
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 191 -->
 
 - cette même règle d’imputation comptable prévaut pour l’ensemble des applications développées par la sous- direction des systèmes d’information pour le compte des services opérationnels (IMPALA, OEDIPP, ITEM, GINA etc…). C’est donc une correction à apporter aux consommations de crédits ci-dessus par rapport à leur destination réelle qui a vocation à être imputée sur les actions opérationnelles 1 et 2 .
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Sécurité et affaires maritimes Programme n° 205 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5723,7 +5546,6 @@ PÊCHE ET DÉVELOPPEMENT DURABLE
 PÊCHE ET DÉVELOPPEMENT DURABLE
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 205 Sécurité et affaires maritimes 193 -->
 
 <!-- tableau id=p193-t184 pages=193 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -5760,7 +5582,6 @@ L’action « soutien au programme » du programme Sécurité et affaires mariti
 Les dépenses directes de l’action « Soutien au programme » sont globalement conformes à la prévision. La budgétisation des dépenses de personnel, supérieure à l’exécution, compense une exécution en dépenses de fonctionnement et d’investissement supérieure à la prévision. Certaines dépenses opérationnelles ont en effet été imputées sur l’action « soutien au programme » au cours de l’exercice (cf. justification au premier euro). Sur les actions opérationnelles, les écarts entre prévision et exécution ont été commentés dans la partie justification au premier euro. L’effort réalisé par le programme « Sécurité et affaires maritimes en faveur de l’action  « Flotte de commerce » apparaît nettement dans le tableau de dépenses après ventilation interne.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Sécurité et affaires maritimes Programme n° 205 ANALYSE DES COÛTS PLR 2007 -->
 
 L’écart important entre l’exécution 2006 et l’exécution 2007 sur l’action « Action interministérielle de la mer » s‘explique par le paiement en 2006 de l’astreinte consécutive à la condamnation européenne de la France pour le contentieux de la pêche du poisson sous taille. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
@@ -5793,14 +5614,12 @@ Trois déversement externes sont identifié pour le programme « Sécurité et a
 - le déversement vers le programme « Régimes de retraite et de sécurité sociale des marins » de la mission « Régimes sociaux et de retraite » pour les moyens mis en œuvre par les affaires maritimes au profit du régime de santé et de retraite des marins géré par l’établissement national des invalides de la marine. Déversement en provenance du programme « Soutien et pilotage des politiques de l’équipement » : Le programme «Soutien et pilotage des politiques de l’équipement» mène des actions mutualisées pour le compte de tous les programmes à travers ses actions thématiques et contribue, à ce titre, à l’action du programme «Sécurité et affaires maritimes» Les règles de déversement des actions du programme « Soutien et pilotage des politiques de l’équipement » sont identiques à celles exposées dans le projet annuel de performance, mais une approche distinguant les dépenses d'administration centrale des dépenses des services déconcentrés a permis d'affiner les clés de répartition, modifiant ainsi l'équilibre des déversements opérés depuis le programme soutien. La ventilation des dépenses de l’action « Programmation économique et financière » a été faite au prorata des volumes budgétaires de chaque programme bénéficiaire géré par le ministère, tous titres confondus. En raison des différentiels entre la prévision et l’exécution de chacun des programmes, notamment dus aux rattachements de fonds de concours, l’équilibre calculé en Projet annuel de performance a été profondément modifié, entraînant des différences parfois notables sur les déversements vers les programmes destinataires. Les actions « Fonction juridique » et « gestion opérationnelle des ressources humaines » donnent lieu à une ventilation en fonction des ETP affectés aux différents programmes, soit directement, soit par le biais des actions miroirs. Le calcul des clés de répartition a été fait en distinguant l’administration centrale des services déconcentrés, contrairement à ce qui avait pu être fait dans le PAP, ce qui peut modifier l’équilibre des déversements opérés. Les actions « Politique et gestion des moyens généraux et de l’immobilier », « Politique et gestion des systèmes d’information et des réseaux » et « Documentation et archives » sont répartis selon les ETP pondérés. Le calcul des clés de répartition a été fait en distinguant l’administration centrale des services déconcentrés, contrairement à ce qui avait pu être fait dans le PAP, ce qui peut également modifier l’équilibre des déversements opérés. Enfin, l’action « personnel oeuvrant pour les politiques du programme «Sécurité et affaires maritimes» » (2.749 ETP réalisés) se déverse en totalité sur le programme cible. Déversement vers les programmes « Gestion durable de l’agriculture, de la pêche et développement rural » et « Régimes de retraite et sécurité sociale des marins » : les règles de déversement sont identiques à celles présentées dans le projet annuel de performance.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 205 Sécurité et affaires maritimes 195 -->
 
 #### ANALYSE DES RÉSULTATS
 
 En exécution, le déversement des crédits de soutien et de pilotage en provenance du programme « Soutien et pilotage des politique de l’équipement » de la mission Transports a été largement inférieur à la prévision du PAP 2007. Le total ventilé est ainsi très inférieur aux prévisions 2007. Les déversements de l’action « Soutien au programme » du programme « Sécurité et affaires maritimes » vers les programmes « Gestion durable de l’agriculture, de la pêche et développement rural » de la mission « Agriculture, pêche, forêt et affaires rurales »  et « Régimes de retraite et de sécurité sociale des marins » de la mission « Régimes sociaux et de retraite » ont été supérieurs à la prévision, l’exécution en dépenses de fonctionnement liées aux ETP contribuant à ces programmes ayant été plus importante que prévu. En revanche, les dépenses de fonctionnement et d’investissement ventilées au titre de la participation du dispositif de contrôle et de surveillance à la politique de contrôle des pêches sont conformes à la prévision.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Sécurité et affaires maritimes Programme n° 205 ANALYSE DES COÛTS PLR 2007 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -5833,7 +5652,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 L’identification des coûts complets par action a été réalisée sur la base des restitutions issues de la comptabilité générale, retraitée dans un premier temps pour parvenir à identifier les coûts directs par action. Le périmètre des coûts directs correspond aux charges de fonctionnement (y compris les charges de personnel), aux charges d’intervention, ainsi qu’aux opérations de fin d’exercice (charges à payer, dotations aux amortissements, aux dépréciations et aux provisions pour risques et charges, etc.) Les clés de déversement utilisées pour les ventilations internes et externes sont identiques à celles retenues pour la partie dépenses complètes de l’analyse des coûts. Les coûts qui n’ont pas pour origine une opération budgétaire ont pu être, au même titre que les dépenses, imputés directement sur les actions en fonction de leur destination, ou ventilées depuis l’action soutien en utilisant les mêmes clés de répartition que les dépenses.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 205 Sécurité et affaires maritimes 197 -->
 
 Les charges identifiées au travers des déversements externes en provenance ou vers le programme « Sécurité et affaires maritimes » sont les suivantes :
 
@@ -5844,7 +5662,6 @@ Les charges identifiées au travers des déversements externes en provenance ou 
 # PROGRAMME 225
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2007 Transports aériens Programme n° 225 199 -->
 
 #### PROGRAMME 225
 
@@ -5864,7 +5681,6 @@ Les charges identifiées au travers des déversements externes en provenance ou 
 <!-- /sommaire -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Transports aériens Programme n° 225 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5877,7 +5693,6 @@ Les charges identifiées au travers des déversements externes en provenance ou 
 Le programme Transports aériens a pour vocation d’élaborer la politique de sécurité et de sûreté de l’aviation civile et de veiller à ce que le développement du transport aérien se déroule dans un environnement économique équilibré qui préserve le cadre de vie des citoyens. L’analyse des résultats du programme est effectuée à la lumière des événements qui ont marqué l’année 2007. La croissance du transport aérien au cours de l’année écoulée souligne la forte nécessité d’inscrire cette croissance dans une démarche de réflexion prospective et stratégique pour assurer son développement durable en harmonie avec différentes contraintes. En matière environnementale, l’objectif est de limiter les impacts du transport aérien par la mise en œuvre de sanctions en cas de non respect de la réglementation, par une modulation de la taxe sur les nuisances sonores aériennes adaptée aux besoins des aérodromes pour indemniser les riverains des grandes plateformes et par l’établissement de plans d’exposition au bruit pour limiter l’urbanisme autour des aérodromes. Ainsi, pour la première fois en 2007, les sanctions environnementales ont quelque peu diminué, ce qui traduit un meilleur respect de la réglementation. Cependant, le montant des amendes est en légère progression : le produit de la taxe de nuisance sonore aéroportuaire a continué d’augmenter, réduisant ainsi considérablement les délais d’attente des riverains pour l’insonorisation de leur logement, à l’exception de ceux au voisinage des aéroports d’Orly et de Nantes. En outre, les plans d’exposition au bruit de Roissy et  de Toulouse ont été approuvés, contribuant ainsi à assurer un développement maîtrisé de ces aéroports, conforme aux exigences environnementales actuelles. Enfin, la déclaration d’utilité publique en vue de la réalisation du nouvel aéroport de Notre Dame des Landes, destiné à remplacer celui de Nantes, a été transmise au Conseil d’État. Ce projet, qui prend en compte les conclusions du Grenelle de l’environnement, réduit fortement la population soumise aux nuisances sonores et améliore la sécurité. Les actions en matière de facilitation de l’insertion du secteur aérien dans un cadre plus concurrentiel ont été particulièrement significatives en matière de droits des passagers et de négociations internationales. Ainsi, concernant le respect des droits des passagers aériens, les évolutions intervenues au plan communautaire ont conduit à la prise d’un décret du 14 mai 2007 prévoyant des sanctions en cas d’infractions dans ce domaine. Le champ de la Commission administrative de l’aviation civile, qui intervient notamment pour les infractions aux créneaux horaires, a été en conséquence élargi avec la création de formations supplémentaires, dont les premières sessions interviendront avant la fin du premier semestre 2008. Par ailleurs, la rapidité de traitement des réclamations des clients du transport aérien est en nette amélioration en 2007, dans un contexte d’augmentation des plaintes de 35% entre 2006 et 2007 en raison à la fois de l’entrée en vigueur de nouveaux textes et d’une meilleure connaissance par les passagers de la procédure de recours auprès de la DGAC. En matière de négociations internationales, l’année 2007 a vu la conclusion de l’accord historique, au mois d’avril, entre l’Union européenne et les États-Unis, et dont la mise en œuvre interviendra en 2008. Au plan bilatéral, il faut signaler le remarquable succès de la négociation franco-coréenne au terme de nombreuses sessions, qui, à la satisfaction des deux parties permet un élargissement de la concurrence par l’arrivée de la compagnie Asiana, en plus des compagnies Air France et Korean Airlines, membres de l’alliance Skyteam. Dans le domaine aéroportuaire, l’année 2007 a vu dans la continuité de 2006 des évolutions significatives pour permettre notamment plus de réactivité face aux enjeux futurs du transport aérien. Trois sociétés aéroportuaires ont été créées, à Lyon, Toulouse, et Bordeaux. Le processus de décentralisation des aéroports est totalement achevé. Au plan social, un accord portant extension du champ d’application de la convention collective des personnels au sol du transport aérien aux personnels des entreprises et établissements qui exercent l’activité d’exploitant aéroportuaire a été signé en novembre 2007, de telle sorte qu’une couverture conventionnelle leur a été assurée avant même l’expiration du délai fixé par l’article 7 de la loi du 20 avril 2005 relative aux aéroports. L’année 2007 a été en outre la deuxième année de mise en œuvre du contrat de régulation économique passé entre l’État et Aéroports de Paris. Dans ce cadre, la société a su procéder aux investissements importants et attendus : les projets majeurs ont concerné l’ouverture du satellite S3 (210 M€), la reconstruction de la jetée du terminal 2E (85 M€) pour mise en service au premier semestre 2008, ainsi que la poursuite de la rénovation de CDG1 et la modernisation de l’aéroport d’Orly. Afin de contribuer à la sécurité de l’activité aérienne, la DGAC a participé à la mise au point du règlement d'extension des compétences de l'Agence européenne de la sécurité aérienne (AESA) aux licences de pilotes et à l'exploitation des aéronefs (publication en début 2008), ainsi que du règlement créant l'entreprise commune SESAR, chargée de définir et développer les futurs systèmes du contrôle aérien en Europe. La DGAC a en outre finalisé la transposition de la directive européenne sur les licences de contrôleur aérien, ainsi que de nombreuses obligations formulées par l'OACI, dont celles relatives aux exigences linguistiques pour les pilotes et contrôleurs aériens. Elle a participé activement aux études de faisabilité du bloc d'espace aérien fonctionnel qui associe les services de navigation aérienne  ainsi que les autorités civiles et militaires de la France, de l’Allemagne, de la Belgique, des Pays-Bas, du Luxembourg et de la Suisse. S’agissant de l’amélioration de l’efficacité dans la conduite des enquêtes techniques sur les accidents et les incidents d’aviation civile, le Bureau d’Enquêtes et d’Analyses pour la sécurité de l’aviation civile a clôturé 641 rapports d’accidents et d’incidents d’aviation civile en 2007, ce qui représente  une augmentation de plus de 112 % par rapport au nombre de rapports clôturés en 2006. L’effort visant à assurer ces clôtures d’enquêtes dans le délai requis de douze mois à compter de la survenance de l’événement a pu être maintenu malgré cette forte augmentation d’activité et l’ouverture de deux enquêtes majeures à l’occasion des accidents de transport public survenus à Pau le 25 janvier 2007 et en Polynésie française le 9 août 2007. Ces deux enquêtes ont donné lieu à la publication de rapports d’enquête préliminaires dans le délai prescrit. Enfin, en matière de renforcement de la sûreté du transport aérien, la Commission interministérielle de la sûreté aérienne et le Conseil national de la sûreté aéroportuaire ont été créés en 2007 afin, d’une part, d’améliorer la coordination interministérielle en matière de sûreté aérienne au plus haut niveau et, d’autre part, de débattre de la sûreté aéroportuaire avec tous les acteurs représentant les métiers de l’aérien. Par la suite, le décret en Conseil d’État du 9 mai 2007 a mis en œuvre sur le plan réglementaire les préconisations des derniers rapports interministériels. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 225 Transports aériens 201 -->
 
 #### OBJECTIF 1 : Limiter les impacts environnementaux du transport aérien
 
@@ -5900,7 +5715,6 @@ Le programme Transports aériens a pour vocation d’élaborer la politique de s
 - INDICATEUR 4.2 : Ratio du nombre de recommandations de sécurité émises dans l’année qui ont été prises en considération par un acte d’approbation de leur destinataire rapporté au nombre de recommandations de sécurité émises dans l’année.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Transports aériens Programme n° 225 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5951,7 +5765,6 @@ Le programme Transports aériens a pour vocation d’élaborer la politique de s
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 225 Transports aériens 203 -->
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5994,7 +5807,6 @@ Le programme Transports aériens a pour vocation d’élaborer la politique de s
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Transports aériens Programme n° 225 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -6014,7 +5826,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 225 Transports aériens 205 -->
 
 <!-- tableau id=p205-t237 pages=205 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6054,7 +5865,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Transports aériens Programme n° 225 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6098,7 +5908,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 225 Transports aériens 207 -->
 
 <!-- tableau id=p207-t137 pages=207 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -6117,7 +5926,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Transports aériens Programme n° 225 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -6145,7 +5953,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 225 Transports aériens 209 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -6175,7 +5982,6 @@ Action n°04 (6,77%)
 Action n°05 (0,65%)
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Transports aériens Programme n° 225 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -6192,7 +5998,6 @@ ACTION n° 04 : Enquêtes de sécurité aérienne
 ACTION n° 05 : Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA)
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 225 Transports aériens 211 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6215,7 +6020,6 @@ Les prévisions 2007 et 2008 ont été revues à la hausse dans le projet annuel
 - Nombre d’infractions sanctionnées par l’ACNUSA - Taux de vols réalisés sur les 10 plus grandes plates-formes avec les avions les plus performants en terme d’émissions sonores
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Transports aériens Programme n° 225 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### OBJECTIF n° 2 : Améliorer le désenclavement des territoires par une desserte aérienne adaptée
 
@@ -6250,7 +6054,6 @@ La baisse du montant moyen de l’intervention de l’État pour faire gagner un
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 225 Transports aériens 213 -->
 
 Commentaires techniques : L’indicateur mesure le taux de récidive des compagnies aériennes ayant, malgré une première notification et dans l’année qui suit, commis une ou plusieurs nouvelles infractions aux règles relatives à l’attribution des créneaux horaires. L’évolution de l’indicateur en 2007 est liée au rythme de notification des relevés d’infractions par la DGAC, lui-même dépendant des informations transmises par COHOR. Ainsi, l’indicateur 2007 n’a pas pris en compte certains manquements intervenus à l’été 2007. De ce fait, il se trouve minoré en 2007 mais devrait remonter en 2008, année qui prendra également en compte les infractions relevées sur l’aéroport de Lyon-Saint-Exupéry.
 
@@ -6281,7 +6084,6 @@ Commentaires techniques : L’année 2005 a été particulièrement riche en né
 L’efficacité du dispositif de sanction visant au respect de la réglementation sur le transport aérien, qui se limite cette année aux sanctions concernant l’attribution des créneaux horaires, est considérée comme satisfaisante, le taux de récidive s’élevant à 12,7%, pour une prévision fixée à 15%. L’évolution de ce taux doit cependant s’apprécier dans une perspective pluriannuelle, à horizon 2010. Un bilan qualitatif permettra alors de bien décrire les effets de l’action menée par la DGAC. Les améliorations apportées au dispositif de traitement des réclamations des clients du transport aérien ont permis une diminution sensible du délai de traitement malgré une augmentation conséquente du nombre de réclamations. Il est prévu de mettre en place de nouveaux outils en 2008. La Cour des comptes avait également signalé en octobre 2006 qu’il y « aurait lieu d’examiner plus avant s’il est bien cohérent avec les objectifs généraux de la direction de la régulation économique d’organiser un service de réponse aux réclamations des usagers du transport aérien ». Un audit de modernisation réalisé en 2007 avait conclu que « le nombre actuel des réclamations reçues par la DGAC ne justifie pas la mise en place d’une telle structure ». Néanmoins, le rapport  n’excluait pas à terme une externalisation.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Transports aériens Programme n° 225 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Enfin, le taux de négociations aéronautiques conclusives impliquant la France est légèrement moins élevé que prévu. Pour mémoire, la cible 2010 a été revue à 10% dans le Projet annuel de performance 2008 pour tenir compte du caractère exceptionnel de 2005. OBJECTIF n° 4 : Contribuer à la sécurité de l’activité aérienne par l’amélioration de l’efficacité dans la conduite des enquêtes techniques sur les accidents et les incidents d’aviation civile
 
@@ -6310,14 +6112,12 @@ Commentaires techniques : L’indicateur traduit l’effort de production et de 
 Commentaires techniques : Sont qualifiés d’actes d’approbation des recommandations de sécurité, les actes de forme écrite attestant de l’existence et du contenu de ces recommandations et ne concluant pas à leur rejet, explicitement ou par silence gardé. Constituent ainsi des actes d’approbation, ceux qui concluent à l’adoption de la recommandation de sécurité avec application immédiate ou différée des mesures de mise en œuvre ou à l’adoption partielle de la recommandation. La directive 94/56 CE du Conseil prévoit que les États membres prennent les mesures nécessaires pour s’assurer que les recommandations de sécurité formulées par l’organisme d’enquête sont dûment prises en considération et, le cas échéant, suivies d’effet. Par application des dispositions de l’article R.731-2 du code de l’aviation civile, le BEA doit disposer d’éléments de réponse relatifs à toute recommandation directement adressée à la DGAC dans un délai de trois mois. D’autres pays, comme les États-Unis, l’Australie ou le Royaume-Uni, ont mis en place des dispositifs similaires associant systématiquement les réponses aux recommandations à leur niveau national. L’indicateur mesure l’influence du BEA sur les actions engagées par les acteurs du milieu aéronautique pour améliorer les conditions de la sécurité aérienne. Le nombre réduit de recommandations de sécurité émises dans une année rend erratique son taux d’évolution. Ainsi le BEA a émis 31 recommandations de sécurité en 2005, 8 en 2006 et 11 en 2007. Sur les 11 recommandations de sécurité émises en 2007, seulement 5 ont fait l’objet d’une approbation formelle. La prévision 2009 a été revue à la baisse dans le PAP 2009 à 69%.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 225 Transports aériens 215 -->
 
 #### ANALYSE DES RÉSULTATS
 
 En 2007, le taux de clôture des enquêtes dans le délai prescrit de douze mois est en légère augmentation par rapport à celui de 2006. Il doit être apprécié au regard de la forte augmentation de la production du BEA qui a clôturé en 2007 641 rapports d’accidents et d’incidents d’aviation civile en 2007, ce qui représente une augmentation de plus de 112 % par rapport au nombre de rapports clôturés en 2006. La prévision 2007 concernant le nombre de recommandations de sécurité émises dans l’année se révèle un peu trop élevée. Néanmoins, la mission du BEA ne se mesure pas seulement à l’établissement de recommandations de sécurité mais aussi à la fourniture rapide aux autorités de la DGAC d’informations validées et à sa participation à l’établissement de recommandations de sécurité dans le cadre des enquêtes internationales auxquelles le BEA participe.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6364,7 +6164,6 @@ En 2007, le taux de clôture des enquêtes dans le délai prescrit de douze mois
 Le programme « Transports aériens » regroupe les fonctions régaliennes exercées par la DGAC. Il comprend 854 ETPE au 31/12/2007 (y compris les agents transférés en décembre sur le P 217)
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 217 -->
 
 Il a accueilli en 2007 27 agents à statut DGAC en provenance du budget annexe et 31 agents à statut Equipement des ESBA (équipes spécialisées des bases aériennes).
 
@@ -6393,7 +6192,6 @@ La masse salariale a été consommée à hauteur de 59 503 139 €, soit un mont
 Le taux appliqué au compte d’affectation spéciale « pensions civiles » était de 50,74 % et au titre des allocations temporaires d’invalidité  de 0,31%. Le montant de la subvention au programme n° 742 « ouvriers des établissements industriels de l’Etat » du compte d’affectation spéciale « Pensions » a été  de 0,917 M€.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p218-t170 pages=218 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -6422,7 +6220,6 @@ Le taux appliqué au compte d’affectation spéciale « pensions civiles » ét
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 219 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -6474,7 +6271,6 @@ Les dépenses de fonctionnement en matière de moyens des services et études on
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Le mouvement de redéploiement de 135 K€ en AE et de 152 K€ en CP du BOP « Affaires techniques et prospectives » vers le BOP « Soutien au programme » correspond à un complément de financement au projet d’outil informatique destiné à gérer la nouvelle taxe sur les nuisances sonores aériennes. Le mouvement de redéploiement de 360 K€ du BOP « Régulation économique » vers le BOP « Soutien au programme » se rapporte à la couverture en CP du projet d’outil informatique TAWEB destiné à gérer les taxes aéronautiques. Le décret de transfert de 93 K€ en AE/CP au profit du Ministère de la défense correspond au financement par la DPAC d’une opération de coopération entre l’OTAN et la Russie dans le domaine de la navigation aérienne. Par rapport aux crédits prévus au bleu des montants de 533 K€ en AE et de 158 K€ en CP ont été imputées en investissement réduisant de ce fait les dépenses de fonctionnement.
 
@@ -6507,7 +6303,6 @@ La maintenance des matériels concerne principalement les dépenses d’entretie
 L’écart en CP sur le poste « Maintenance des installations et des bâtiments » résulte d’un étalement des dépenses. L’écart sur le poste « gardiennage et nettoyage » en AE et en CP résulte d’une modification en gestion de la répartition des dépenses, rendue nécessaire par une sous-estimation initiale des besoins sur ce poste. La maintenance des installations et des bâtiments correspond principalement à des dépenses liées au chauffage et à la climatisation des sites.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 221 -->
 
 Les consommations d’AE sont sensiblement équivalentes à celles observées en CP. Les seules différences notables concernent la maintenance des installations et des bâtiments pour laquelle des engagements pluriannuels ont renforcé la consommation d’AE. 3) Les dépenses indivises liées au domaine informatique en K€
 
@@ -6544,7 +6339,6 @@ L’écart entre la réalisation et la prévision correspond principalement à l
 Les crédits d’investissement ont bénéficié de montants de reports élevés (10,6 millions d’euros uniquement en crédits de paiement) qui expliquent la sur consommation apparente des crédits, alors qu’ils ont en réalité été sous consommés. Ces reports ont été octroyés d’une part, pour financer des opérations immobilières lancées fin 2005 mais qui n’ont pu être consommés en 2006 (8 millions d’euros) et d’autre part, pour couvrir des opérations basculées tardivement du budget annexe vers le budget général en 2005 ; en effet, avant le passage en mode LOLF, le budget général était exécuté par délégation au budget annexe où étaient positionnées les autorisations de programme (2,6 millions d’euros). En crédits de paiement, le solde non consommé de 7,5 millions d’euros correspond à des délégations de crédits non consommés par les unités opérationnelles, relatifs à des programmes immobiliers pour le compte de la gendarmerie des transports aériens (GTA), qui ont été retardés, à Roissy, Orly, Figari, Metz (ces opérations devront être poursuivies et, en principe, achevées en 2008) et pour le compte de la construction de la brigade de la gendarmerie des transports aériens (BGTA) de Guyane, retardé, qui devrait être achevée en 2009. En autorisations d’engagement, les sous-consommations constatées, de 1,9 million d’euros, correspondent également à des crédits non utilisés relatifs à des programmes immobiliers de la gendarmerie des transports aériens.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 2 – Moyens des services et études
 
@@ -6583,7 +6377,6 @@ Pour la DAST, les crédits concernent les subventions aux aéroclubs pour favori
 a-Fonctionnement de la direction de la régulation économique : Le principal poste de dépenses est constitué par les frais de missions et de déplacements. La consommation a été de 61 K€ en AE et 140 K€ en CP. b-CNCA (conseil national des clients aériens) : La dépense a consisté principalement en la publication de l’observatoire des retards du transport aérien  et de la lettre trimestrielle du passager aérien, soit 7 K€ en AE et 32 K€ en CP. La sous-consommation résulte de la non réactivation du CNCA en 2007. c-Etudes : Certaines études, estimées non prioritaires, n’ont finalement pas été lancées comme celles sur la comparaison des charges air-fer et la compétitivité du pavillon français. La consommation a ainsi été de 300 K€ en AE et 493 K€ en CP.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 223 -->
 
 d-Dépenses informatiques : La consommation a été de 155 K€ en AE et 467 K€ en CP. La dépense concerne le futur système statistique (STATS) de la DGAC ainsi que la maintenance des applications existantes comme le système IMMAT. La nouvelle application "base des vols autorisés" n’a pu être lancée en 2007. e-La division du travail et des affaires sociales : 65 K€ en AE et 43 K€ en CP ont été consommés pour le marché de remise à niveau en anglais des pilotes demandeurs d’emploi et pour le fonctionnement (hébergement et maintenance) du serveur emploi-aviation géré entre la DGAC et l’agence nationale pour l’emploi. Ainsi, la consommation totale des dépenses en fonctionnement a été de 588 K€ en AE et de 1 175 K€  en CP. La différence avec les consommations annoncées dans le tableau ci-dessus s’explique par des erreurs d’imputation en local de l’action 3 vers l’action 2.
 
@@ -6615,7 +6408,6 @@ S’agissant des lignes d‘aménagement du territoire, la consommation s’éta
 La LFI 2007 prévoyait une consommation de 38,6 M€ d’AE. Ces AE étaient inscrites pour renouveler quatre conventions triennales concernant les liaisons entre Paris d’une part, Agen, Béziers, Brive et Tarbes d’autre part, ainsi qu’une convention quinquennale relative à la desserte internationale de Saint-Pierre-et-Miquelon.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Un montant total de 30,77 M€ d’AE a été consommé en 2007. L’écart, de 7,8 M€, se décompose de la manière suivante : L’échec à la fin novembre 2006 du renouvellement de la convention pour la desserte intérieure à la Guyane a eu pour effet une économie de 1,7 M€ d’AE en 2007 car il a :
 
@@ -6641,7 +6433,6 @@ La LFI 2007 prévoyait une consommation de 19,5 M€ de CP. Les paiements en 200
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 225 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6669,7 +6460,6 @@ Globalement, pour l’action 3, la consommation réelle relevée dans les systè
 - par ailleurs, certaines opérations requalifiées en dépenses de fonctionnement par le comptable étaient programmées en investissement (0,5 M€ de crédits de paiement notamment pour des opérations de dépollution ou de démolition effectuées à l’occasion du transfert de propriété de certains aérodromes). Au final, ce sont donc 5,2 M€ d’autorisations d’engagement et 5,4 M€ de crédits de paiement qui ont été réellement consommés en fonctionnement, à comparer aux crédits ouverts en loi de finances initiale, soit 5,37 M€ en autorisations d’engagement et crédits de paiement. Il en ressort une réalisation très proche de la budgétisation. Ces dépenses recouvrent, d’une part, une réalité opérationnelle (1) et, d’autre part, une mission traditionnelle de soutien des services (2). Elles comprennent, pour une faible proportion, les études en lien avec l’activité aéroportuaire (3). 1 - En effet, ces crédits permettent à l’État d’assurer son rôle d’exploitant d’aérodromes sur les plateformes d’outre-mer gérées en régie (Mayotte-Dzaoudzi-Pamanzi, Saint-Pierre-Pointe-Blanche et Wallis-Hihifo) et de métropole (Aix-les-Milles) et de contribuer à maintenir le niveau de sécurité sur les plateformes d’aviation légère en intervenant avec les équipes spécialisées des bases aériennes. Ces crédits opérationnels se sont élevés à 2,58 M€ en autorisations d’engagement et crédits de paiement.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 2 - Ensuite, 2,52 M€ de crédits ont été consacrés au soutien des services oeuvrant dans le domaine de la régulation des aéroports dont 1,77 M€ pour les Services Spécialisés des Bases Aériennes. Les services de l’Aviation civile et les services des Directions Départementales de l’Équipement  ont, pour leur part, consommé 0,75 M€ en autorisations d’engagement et crédits de paiement. 3 - Enfin, 0,1 M€ en autorisations d’engagement et 0,3 en crédits de paiement ont été utilisés par l’administration centrale, notamment pour la réalisation d’études (comparatif des coûts de toucher des aérodromes régionaux).
 
@@ -6686,7 +6476,6 @@ Globalement, pour l’action 3, la consommation réelle relevée dans les systè
 Les consommations de crédits restituées ne correspondent pas aux dépenses effectuées sur cette action, telles qu’elles ont été suivies au niveau central, en raison d’erreurs d’imputations entre actions au niveau local. S’agissant des dépenses d’investissement de l’action 3, la consommation s’établit  à 4,51 millions d’euros en autorisations d’engagement et 4,36 millions d’euros en crédits de paiement, à rapprocher des crédits ouverts en loi de finances initiale soit respectivement 8,28 M€ et 7,06 M€. La faible consommation des crédits d’investissement est à relativiser compte tenu de ce que le contrat de développement de Nouvelle-Calédonie prévu en loi de finances initiale en investissement (2,64 M€ en autorisations d’engagement et 0,4 M€ en crédits de paiement) n’a pas été imputé en réalisation sur ce titre (il l’a été sur du titre 3), ce qui ramène la référence de dotation à 5,64 M€ en autorisations d’engagement et 6,66 M€ en crédits de paiement. En raison des impératifs sur les différents titres de l’action 3, c’est sur les dépenses d’investissement qu’a porté l’essentiel de la régulation budgétaire, du fait, notamment, des difficultés locales, rencontrées dans le processus de transfert de trois plateformes de l’État à la collectivité, des opérations programmées en Polynésie française ont été différées (1,35 M€  de crédits de paiement). Cependant, alors que le passage du budget annexe de l’Aviation civile en 2005 au budget général en 2006 avait entraîné d’importantes difficultés de gestion des opérations d’investissement (réouverture des autorisations d’engagement en novembre 2006 par le truchement d’un décret pour dépenses accidentelles ou imprévisibles) plusieurs opérations planifiées en crédits de paiement en loi de finances initiale pour 2007 ont été réalisées en 2006. La justification des dépenses d’investissement réalisées en 2007 recouvre la traditionnelle distinction des  opérations en cours (1) et des opérations nouvelles (2) : 1 - La poursuite des opérations antérieures a nécessité 2,41 M€ de crédits de paiement principalement pour les aérodromes d’outre-mer gérés en régie ainsi que pour les plateformes d’outre-mer concédées (Cayenne-Rochambeau et Fort-de-France). 2 - Les opérations nouvelles d’investissement ont représenté 4,5 M€ en autorisations d’engagement et 1,95 M€ de crédits de paiement, d’abord pour des opérations menées sur les aérodromes en régie (1,3 M€ en autorisations d’engagement et 0,7 M€ en crédits de paiement), ensuite pour satisfaire les engagements internationaux concernant l’aéroport binational de Bâle-Mulhouse, pour participer au développement de l’aéroport de Lyon-Saint-Exupéry, et, enfin, pour le renouvellement progressif des engins de travaux publics pour les équipes spécialisées des bases aériennes. Par ailleurs, le fonds de concours n’a pas été perçu en 2007.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 227 -->
 
 <!-- tableau id=p227-t150 pages=227 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -6709,7 +6498,6 @@ Les consommations de crédits restituées ne correspondent pas aux dépenses eff
 - ensuite, le versement de la participation financière de l’État à des travaux d’allongement de piste sur l’aérodrome de Béziers-Vias prévue en 2008 (1,25 M€ de crédits de paiement) a pu être anticipé ;
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - par ailleurs, les opérations de construction de l’aérogare de Grand Santi et la réfection de la piste de Saül, aérodromes départementaux de Guyane, financées par l’État à hauteur de 50 % dans le cadre du contrat de plan État Région 2000-2006, ont débuté en 2007 (0,48 M€ en autorisations d’engagement et 0,29 M€ de crédits de paiement) ;
 
@@ -6733,7 +6521,6 @@ Les consommations de crédits restituées ne correspondent pas aux dépenses eff
 La détermination à hauteur de 10 K€ du seuil en dessous duquel les dépenses du budget général doivent être imputées comme des charges de fonctionnement a conduit le BEA, financé avant 2006 sur le budget annexe de l’aviation civile et soumis à ce titre à un seuil inférieur, à ré-imputer un certain nombre de dépenses initialement prévues au titre des immobilisations. Cette ré-imputation de dépenses a conduit à reporter du titre 5 (dépenses d’investissement) sur le titre 3 (dépenses de fonctionnement) 620 K€ en AE et en CP. Afin par ailleurs de permettre au BEA de financer les opérations maritimes d’enquête consécutives à l’accident aérien de transport public survenu entre Tahiti et Moorea le 9 août 2007, un transfert de crédits de 1 190 K€ en AE et en CP a permis d’abonder les crédits du titre 3. Dans ces conditions, les données ci-dessus font apparaître un écart de consommation d’AE de l’ordre de 260 K€ et de CP d’environ 500 K€, dont les raisons sont précisées ci-dessous : 1- l’activité d’enquête du BEA est soumise aux aléas des accidents et des incidents aériens, de leur lieu de survenance et de la complexité variable des actes d’expertise technique, ce qui a un impact fort sur les dépenses de fonctionnement, en particulier sur les postes de dépenses relatifs aux déplacements professionnels et aux examens techniques. Le service, en prévision d’un accident majeur de transport public en fin d’année s’est garanti une disponibilité d’AE de l’ordre de 10% du budget, soit 260 K€ environ, ces crédits étant provisionnés sur l’opération des déplacements professionnels. Cette mesure a été rendue possible en annualisant l’affectation des crédits d’engagement nécessaires au règlement du marché passé avec l’agence de voyages qui assiste le BEA pour les déplacements de ses agents. 2- l’écart de consommation de CP s’explique par la non affectation des 260 K€ d’AE et par des reports de charges sur 2008 de l’ordre de 250 K€.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 229 -->
 
 <!-- tableau id=p229-t150 pages=229 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -6766,7 +6553,6 @@ La détermination à hauteur de 10 K€ du seuil en dessous duquel les dépenses
 Le taux de consommation s’élève à 93% en AE et 90% en CP de la LFI diminuée du gel de précaution (5%). Le montant des crédits de fonctionnement courant de l’ACNUSA s’est élevé à environ 140 000€, soit une moyenne de 8 000 €/personne, pour un total de 9 agents et 7 membres. Outre les dépenses courantes, une partie de cette somme a permis le renouvellement du petit matériel technique et la mise en place d’une solution de sauvegarde des données informatiques. En raison de l’inflation du poste « contentieux », l’ACNUSA a freiné ses engagements en matière d’études. En effet, le nombre de sanctions prononcées étant en progression, les contentieux engagés se sont également multipliés. Les crédits nécessaires ayant été dégagés en fin de gestion sur l’action 1 au sein du programme « transports aériens », c’est une somme de 22 000 € qui a été consacrée au conseil juridique et au suivi du contentieux (frais d’avocats et frais irrépétibles). L’enveloppe destinée aux études a été moins élevée que prévu (40 000€ en AE au lieu des 89 000€ annoncés). En revanche l’ACNUSA a bien consacré une somme d’environ 85 000 euros au poste documentation et communication, dans le cadre de sa mission d’information du public. En particulier l’Autorité s’est engagée dans une démarche particulière d’information destinée au grand public sous la forme des «Rencontres de l’ACNUSA». Organisées sur le thème du «développement du transport aérien et la gestion de son environnement sonore», elles regroupent les différents acteurs concernés par l’activité aéroportuaire : gestionnaires, élus, riverains, industriels. Marseille a été la première plateforme choisie.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p230-t224 pages=230 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -6779,7 +6565,6 @@ Le taux de consommation s’élève à 93% en AE et 90% en CP de la LFI diminué
 L’ACNUSA ne dispose pas de crédits d’investissement en LFI. Or, le tableau des dépenses d’investissement fait apparaître une consommation en AE de 138 K€ qui s’explique par une erreur d’imputation. En effet, des dépenses prévues initialement sur l’action 3 ont été payées sur l’action 5.
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 225 Transports aériens 231 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6868,7 +6653,6 @@ L’ÉQUIPEMENT ET DE L’HABITAT
 L’ÉQUIPEMENT ET DE L’HABITAT
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Transports aériens Programme n° 225 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p232-t184 pages=232 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -6914,7 +6698,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 225 Transports aériens 233 -->
 
 <!-- tableau id=p233-t138 pages=233 -->
 |  |  |
@@ -6925,7 +6708,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Transports aériens Programme n° 225 ANALYSE DES COÛTS PLR 2007 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -6957,7 +6739,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 # PROGRAMME 170
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2007 Programme n° 170 Météorologie 237 -->
 
 #### PROGRAMME 170
 
@@ -6978,7 +6759,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 <!-- /sommaire -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Météorologie Programme n° 170 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6999,7 +6779,6 @@ Les objectifs fixés au programme météorologie ont été à nouveau atteints e
 - après une année 2006 en demi-teinte les recettes commerciales de Météo-France ont progressé de 5,5% en 2007 ce qui montre la dynamique du développement des utilisations de la météorologie par les professionnels et le grand public. Au-delà de ces résultats, les actions prioritaires prévues par le contrat d’objectifs conclu entre l’État et Météo-France ont été menées à bien dans le calendrier prévu. Celles-ci devraient notamment conduire pour fin 2008 à la mise en œuvre opérationnelle d’un nouveau système de prévision numérique à courte échéance et à fine échelle (projet AROME) réalisé en coopération internationale et visant à améliorer la prévision et le suivi des phénomènes dangereux. Il faut enfin mentionner que ces actions ont pu être menées en maîtrisant les coûts au-delà du cadre fixé par le contrat d’objectifs entre l’État et Météo-France qui prévoit un financement, déjà en réduction de 0,3% par an en euros constants, de la subvention versée par l’État. Afin maintenir de telles performances et la satisfaction de ses usagers, l’année 2007 a été mise à profit pour renouveler la prospective stratégique du programme et définir de nouvelles priorités pour les dix années à venir en termes scientifique, de métiers, de missions et d’organisation. Ce travail servira de base à la préparation d’un futur contrat de performance.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 170 Météorologie 239 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7026,7 +6805,6 @@ Les objectifs fixés au programme météorologie ont été à nouveau atteints e
 - INDICATEUR 4.2 : Nombre de contrats de recherche, en tant que chef de file et en tant que partenaire associé.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Météorologie Programme n° 170 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7065,7 +6843,6 @@ Les objectifs fixés au programme météorologie ont été à nouveau atteints e
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 170 Météorologie 241 -->
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7096,7 +6873,6 @@ Les objectifs fixés au programme météorologie ont été à nouveau atteints e
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Météorologie Programme n° 170 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -7113,7 +6889,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 170 Météorologie 243 -->
 
 <!-- tableau id=p243-t237 pages=243 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7131,7 +6906,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Météorologie Programme n° 170 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7160,7 +6934,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 170 Météorologie 245 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -7181,7 +6954,6 @@ Action n°01 (88,75%)
 Action n°02 (11,25%)
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Météorologie Programme n° 170 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -7208,14 +6980,12 @@ Les crédits inscrits sur le programme assurent le financement de la recherche e
 - la recherche, qui est essentielle pour améliorer la qualité des prévisions qui sont réalisées quotidiennement et pour mieux appréhender le changement climatique et ses conséquences. Au-delà de ses activités vers le grand public, Météo-France intervient ainsi en faveur des services de l’État en charge des transports (maritimes, terrestres et aériens), de la sécurité civile, de la prévention des risques naturels, de la défense nationale et de la sécurité nucléaire. Météo-France est par ailleurs l’opérateur en charge des services météorologiques à l’aéronautique civile. Ces prestations aéronautiques (un peu moins d’un quart du budget de l’établissement) sont notamment financées par le budget annexe « Contrôle et exploitation aériens », au niveau du coût du service rendu. Il exerce enfin une activité commerciale auprès des professionnels et du grand public qui représente environ 15% de ses ressources. RÉCAPITULATION DES ACTIONS
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 170 Météorologie 247 -->
 
 ACTION n° 01 : Observation et prévision météorologiques
 
 ACTION n° 02 : Recherche dans le domaine météorologique
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Météorologie Programme n° 170 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7251,7 +7021,6 @@ Nota : Les résultats atteints par les autres services météorologiques nationa
 Commentaires techniques : Plusieurs sous-indicateurs sont mis en place pour évaluer l’évolution de la productivité du service public de la météorologie. Le premier évalue l’évolution en euros constants du coût de la mission de service public de Météo-France, en prenant pour référence l’exercice 2005 et pour inflation l’indice des prix à la consommation hors tabac.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 170 Météorologie 249 -->
 
 Le deuxième évalue l’évolution de la productivité des produits et services vendus par Météo-France en calculant l’évolution par rapport à la référence de 2005 (indice 100) du ratio entre les recettes générées par ces produits et services d’une part et le coût de ces produits et services d’autre part. Ces données sont fournies par la comptabilité analytique de l’établissement dont les résultats 2007 ne seront disponibles qu’à l’été 2008, après exploitation du compte financier de l’établissement. Ils pourront donc être intégrés au projet annuel de performances pour 2009. L’objectif est de parvenir à partir de 2009 (pour le rapport annuel de performances 2008) à produire ces résultats en même temps que le compte financier de Météo-France et de les rendre disponibles pour la parution du rapport annuel de performances.
 
@@ -7273,7 +7042,6 @@ Commentaires techniques : Le taux de fiabilité à 3 jours de la prévision au n
 Les performances atteintes en 2007 en matière de fiabilité des prévisions météorologiques sont en amélioration par rapport à 2006 et sont conformes aux objectifs visés. L’année 2007, qui a été marquée par l’installation du nouveau supercalculateur de Météo-France qui joue un rôle central dans la performance du système de prévision, peut donc être considérée comme satisfaisante. En matière de prévision numérique, la qualité du modèle ARPEGE à 48 h d'échéance s’est encore améliorée, comme le montre la diminution de 1,2% de l’erreur sur l’ensemble de l’année. L’objectif pour 2007 de 17m d’écart a donc été dépassé, la performance (16,9m) se situant au-dessus de celle atteinte en 2006 qui était elle-même en nette amélio-ration sur 2005. Il est à noter que cette amélioration a eu lieu alors que l’année 2007 a été une année moins favorable pour les modèles de prévision numérique puisque l’erreur moyenne des différents modèles a augmenté en 2007 (de 20 à 20,5m). À noter également qu’ARPEGE maintient sa position dans le peloton de tête au niveau mondial des modèles de prévision numérique des services météorologiques nationaux, en deuxième position derrière celui du CEPMMT et avec un écart important avec la moyenne des différents modèles (20,5m). Le taux de fiabilité des prévisions départementales pour le lendemain s’est amélioré en 2007 puisqu’il est passé de 82% en 2006 à 85% en 2007, se situant ainsi au-dessus de l’objectif. On peut noter que cette valeur est généralement stable d’un mois à l’autre avec cependant un très bon résultat sur le mois de décembre 2007 (89%). Le taux de fiabilité à 3 jours de la prévision au niveau national a atteint 86% en moyenne en 2007, marquant là aussi une amélioration très satisfaisante et nettement au-dessus de la cible. Il en est de même pour l’indicateur du taux de fiabilité à 7 jours de la prévision de niveau national qui atteint le niveau de 50%.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Météorologie Programme n° 170 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Les résultats devraient poursuivre leur amélioration en 2008 avec la montée en puissance du nouveau super-calculateur de l’établissement dont l’utilisation a permis la mise en œuvre dès le mois de février d’une nouvelle version du modèle ARPEGE à résolution encore plus fine sur la France. OBJECTIF n° 2 : Améliorer la prévention des risques d’origine météorologique
 
@@ -7295,7 +7063,6 @@ Commentaires techniques : Depuis 2006 l’anticipation de la vigilance est éval
 Au cours de l’année 2007, Météo-France a géré 40 épisodes de vigilance orange à l’échelle nationale, soit un nombre légèrement inférieur à ceux des deux exercices précédents (46 en 2007, 45 en 2006), correspondant à 73 journées distinctes de vigilance avec au moins un département en situation orange. L’année 2007 fait apparaître de très bons résultats en matière de non-détection, avec un taux très faible de non-détection au niveau départemental (2%) et aucun événement non détecté à l’échelle nationale. On notera par ailleurs le résultat satisfaisant atteint en matière de délai d’anticipation des événements qui constitue un élément essentiel de la performance de la procédure de vigilance avec 80% d’événements détectés avec un préavis supérieur à 3 heures. Ces deux bons résultats ont logiquement pour contrepartie un taux de fausses alarmes qui dépasse à nouveau l’objectif (26% de fausses alarmes pour un objectif de 19%) avec un niveau comparable à celui de l’exercice 2006. Ce résultat doit cependant être relativisé par le fait que ce taux de fausses alarmes au niveau départemental résulte notamment d’une série d’événements orageux en mai et juin 2007 qui se sont bien déroulés mais pour lesquels plusieurs départements placés en vigilance orange n’ont pas été concernés par l’événement. Or la prévision de ces phénomènes reste encore aujourd’hui approximative et constitue bien un des axes prioritaires des recherches conduites sur le programme météorologie. Rappelons en effet qu’un des axes majeurs du contrat d’objectifs conclu entre Météo-France et l’État porte sur l’amé-lioration de la prévision des phénomènes dangereux et donc des performances atteintes sur cet indicateur qui repose sur :
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 170 Météorologie 251 -->
 
 - le développement en coopération internationale d’un nouveau modèle de prévision numérique à aire limitée Arome spécifiquement centré sur la prévision de ces événements extrêmes et dont les premiers résultats sont particulièrement encourageants, qui devrait être opérationnel fin 2008 ;
 
@@ -7339,7 +7106,6 @@ Commentaires techniques : Le périmètre comptable des activités commerciales d
 - la sortie du périmètre de l’activité commerciale de conventions de recherche et des SAF EUMETSAT pour un montant de -1,5 M€.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Météorologie Programme n° 170 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Le niveau des recettes commerciales 2007 (47,4 M€ au compte financier) a été retraitée pour tenir compte de ces mesures de périmètres (+2,5 M€ au total) pour la rendre directement comparable aux réalisations 2005 et 2006 (valeur déjà retraitée dans le cadre du RAP 2006). ANALYSE DES RÉSULTATS
 
@@ -7369,14 +7135,12 @@ Le bilan commercial de l’exercice 2007 est très positif pour Météo-France a
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 170 Météorologie 253 -->
 
 #### ANALYSE DES RÉSULTATS
 
 L’année 2007 a été particulièrement importante pour Météo-France sur le plan de la recherche avec la publication du quatrième rapport du groupe intergouvernemental d’experts sur le changement climatique (GIEC) qui a été un des événements marquants de l’année. Les simulations climatiques réalisées par le Centre national de recherche météorologiques (CNRM) de Météo-France font en effet partie de la vingtaine de simulations retenues par le GIEC pour la préparation de ce rapport ce qui atteste bien le niveau d’excellence de ses équipes. Sur le plan de la recherche sur les modèles de prévision numérique, qui constitue l’autre axe de recherche prioritaire de l’établissement, il faut mentionner la poursuite en coopération internationale et selon le calendrier prévu du projet AROME. Ce projet qui vise fin 2008 à mettre en service opérationnel un nouveau modèle de prévision numérique à aire limitée centrée sur la prévision et le suivi des phénomènes météorologiques extrêmes (orages, tempêtes, brouillard, neige…), avance conformément au calendrier établi par le contrat d’objectifs et avec des premiers résultats très encourageants. On peut noter en 2007 le maintien à un niveau élevé du ratio de publication par chercheur (1,27) ainsi que le maintien du nombre des publications. Le nombre de contrats de recherche en cours se maintient également à un niveau élevé (51) dont 4 en tant que chef de file. 19 de ces contrats proviennent des programmes cadre de recherche communautaire (18 en 2006).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Météorologie Programme n° 170 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7399,7 +7163,6 @@ L’année 2007 a été particulièrement importante pour Météo-France sur le 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 170 Météorologie 255 -->
 
 <!-- tableau id=p255-t174 pages=255 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -7423,7 +7186,6 @@ L’année 2007 a été particulièrement importante pour Météo-France sur le 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Météorologie Programme n° 170 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -7468,12 +7230,10 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 Il a été versé en 2007 au titre des deux actions du programme une subvention pour charges de service public à Météo-France de 165 103 599 € en AE = CP. Cette subvention assure le financement des activités de service public de Météo-France (cf « Présentation du programme et des actions »). Ce versement correspond à l’application du contrat d’objectifs conclu pour la période 2005-2008 entre l’État et Météo-France qui prévoit une réduction de 0,3% par an en euros constants des subventions versées par l’État, avec une réduction supplémentaire des crédits de 1,2 M€. À noter que la forte croissance de la subvention par rapport à 2006 résulte d’une évolution de périmètre commune à l’ensemble des établissements publics de l’État correspondant à l’accroissement de leur taux de cotisation pensions qui traduit un transfert du budget de l’État vers les budgets des opérateurs des charges de pensions.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 170 Météorologie 257 -->
 
 La croissance de la subvention (+10 M€) reste cependant inférieure à la progression des dépenses de personnel constatée en 2007 dont le montant élevé (+14,3 M€ soit +6,85%) résulte principalement du transfert des charges de pensions évoqué précédemment. Cette évolution à la baisse de la subvention de l’État est rendue possible par la progression des autres sources de recettes mais se traduit par une dégradation du résultat courant de l’établissement (+0,85 M€ de bénéfice courant contre 4 M€ de bénéfice en 2006). Des éléments complémentaires relatifs aux résultats financiers 2007 de Météo-France figurent dans la partie « Opérateurs » du projet annuel de performances.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Météorologie Programme n° 170 OPÉRATEURS PLR 2007 -->
 
 ## OPÉRATEURS
 
@@ -7511,7 +7271,6 @@ La croissance de la subvention (+10 M€) reste cependant inférieure à la prog
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT. (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 170 Météorologie 259 -->
 
 #### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -7536,7 +7295,6 @@ Météo-France a été créé en 1994 par transformation de l’ancienne directi
 - une augmentation en euros constants des autres sources de recettes de l’établissement (redevances de navigation aérienne et recettes commerciales). En 2007, le budget de Météo-France est de 339,4 millions d’euros et ses effectifs de 3 692 ETP (3 610 en ETPT) dont un peu plus de 10% pour l’outre-mer. Le montant de la subvention pour charges de service public représente en 2007 un peu moins de 50% des ressources de l’établissement, la subvention versée sur le programme recherche spatiale pour la contribution à l’organisation internationale EUMETSAT environ 8% des ressources. Météo-France est par ailleurs l’opérateur en charge des services météorologiques à l’aéronautique civile. Ces prestations aéronautiques sont notamment financées par le budget annexe « Contrôle et exploitation aériens », au niveau du coût du service rendu (pour 79,1 M€ en 2007). Il exerce enfin une activité commerciale auprès des professionnels et du grand public qui représente environ 15% de ses ressources (48,5 M€ au compte financier 2007). Météo-France reçoit par ailleurs des subventions de l’Union européenne et des collectivités locales pour des activités ou des programmes d’investissement spécifiques. Le volet « Performance » du programme « météorologie » retrace la performance de l’établissement.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Météorologie Programme n° 170 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p260-t236 pages=260 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -7585,7 +7343,6 @@ Commentaires : L’établissement public administratif Météo-France, opérateu
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 170 Météorologie 261 -->
 
 <!-- tableau id=p261-t232 pages=261 -->
 - **Titre** : Exécution 2007 (En milliers d’euros)
@@ -7626,14 +7383,12 @@ Le bilan financier 2007 se solde pour Météo-France par un résultat courant b�
 - le maintien de la stagnation des services spécifiques aux mobiles ; concernant ce domaine il convient de souligner que le modèle économique de ces services est en train d’évoluer avec un passage progressif à une diffusion gratuite et une rémunération des éditeurs de service par la publicité, ce qui devrait se traduire dans un premier temps par une diminution de cette source de recettes puis à sa remontée progressive ;
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Météorologie Programme n° 170 OPÉRATEURS PLR 2007 -->
 
 - la poursuite du développement des recettes Internet (publicité et ventes en ligne) qui représentent aujourd’hui la principale source de croissance et plus de 8% des recettes ;
 
 - la très bonne dynamique des recettes professionnelles à 20,5 M€, après une année 2006 un peu en retrait. Les autres recettes d’un montant de 10,6 M€ supérieur à la prévision (9,2 M€) concernent à la fois des produits de gestion courante (prestations rendues aux personnels ou à des tiers en dehors du champ de l'activité commerciale de Météo-France), des financements spécifiques apportés par d’autres administrations (notamment la direction de l’eau du ministère de l’écologie) ou collectivités, les produits financiers. Les contrats européens représentent 2,5 M€ en recettes comme en dépenses. La subvention pour EUMETSAT s’est établie à 27,8 M€ en diminution par rapport à 2006 et au montant prévu au budget primitif. Complétée sur les autres ressources de Météo-France, la contribution totale à EUMETSAT en 2006 s’est élevée à 29,8 M€. Cette évolution à la baisse résulte de l’évolution des besoins de l’organisation internationale du fait de la fin des grands programmes de développement de nouveaux satellites (notamment METOP et MSG) réalisés au cours des dernières années. Elle devrait se poursuivre en 2008 qui représente un point bas dans les besoins de l’organisation puis repartir à la hausse à partir de 2009. Du côté des charges, la principale évolution vient de la progression très importante des dépenses de personnel (+6,85% à 222,5 M€) en raison de la progression de la contribution aux charges de pensions. Au-delà de ces éléments financiers, le bilan de l’exercice 2007 est largement positif pour Météo-France avec l’avancement conformément au calendrier prévu des différentes actions prévues par le contrat d’objectifs et notamment la préparation de la mise en service opérationnel du nouveau modèle de prévision numérique AROME, la publication du quatrième rapport du groupe intergouvernemental d’experts sur le changement climatique (GIEC) qui prend en compte les simulations climatiques du Centre de recherche de Météo-France, le renouvellement des certification « Ciel unique européen » et « Qualité selon la norme ISO 9001 » et un fonctionnement opérationnel satisfaisant comme le mettent en évidence les différents indicateurs de performance du programme et la mise en service de la vigilance « pluies-inondations ».
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 170 Météorologie 263 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7676,7 +7431,6 @@ L’ÉQUIPEMENT
 L’ÉQUIPEMENT
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Météorologie Programme n° 170 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p264-t184 pages=264 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -7722,14 +7476,12 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Le programme « Soutien et pilotage des politiques de l’équipement » (SPPE) est en 2007 le programme de soutien des programmes relevant du ministère des transports, de l’équipement, du tourisme et de la mer (MTETM) dans les missions « Transports », « Politique des territoires », « Recherche et enseignement supérieur » et « Régimes sociaux de retraite ». Le programme SPPE mène des actions mutualisées pour le compte de tous les programmes du ministère à travers ses actions thématiques et contribue, à ce titre, à l’action du programme « Météorologie ». Le programme Météorologie bénéficie d’un déversement spécifique de l’action « Stratégie et fonctions d’état-major » du programme SPPE. Cette action regroupe les dépenses indivises liées à la gestion financière et budgétaire des programmes dont le MTETM a la charge, notamment pour l’exécution de la LFI.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 170 Météorologie 265 -->
 
 La ventilation du déversement en provenance du programme SPPE sur les actions du programme Météorologie s’est effectuée selon les mêmes clés qu’en prévision (volume budgétaire des actions). ANALYSE DES RÉSULTATS
 
 L’écart par rapport à la prévision s’explique par une exécution inférieure à la prévision pour l’action « Stratégie et fonctions d’état-major » du programme SPPE, qui se ventile au prorata des dépenses exécutées de chaque program-me, et par une meilleure identification des ETP supports, inscrits sur le programme SPPE et contribuant à la mise en œuvre de cette action. L’architecture du programme SPPE a évolué suite à la fusion, en 2007, des programmes « Stratégie en matière d’équipement » et « Conduite et pilotage des politiques d’équipement ». Les périmètres de déversement ont logiquement changé, ce qui eut expliquer des écarts substantiels d’une année sur l’autre pour certains programmes. L’exercice de comparaison ne peut donc être optimal à ce stade.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Météorologie Programme n° 170 ANALYSE DES COÛTS PLR 2007 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -7765,7 +7517,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 # PROGRAMME 217
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement Programme n° 217 269 -->
 
 #### PROGRAMME 217
 
@@ -7786,7 +7537,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 <!-- /sommaire -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien et pilotage des politiques de l’équipement Programme n° 217 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7807,7 +7557,6 @@ L’année 2007 a vu la mise en œuvre de la première étape du contrat de perf
 - INDICATEUR 2.1 : Dépenses liées à la fonction immobilière par m² rapportées à l’indice de référence des loyers - INDICATEUR 2.2 : Frais de gestion de ressources humaines - ETP gestionnaire de personnel / ETP gérés - INDICATEUR 2.3 : Coût de la formation initiale d’un élève diplômé des écoles (ENTE, ENPC)
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 217 Soutien et pilotage des politiques de l’équipement 271 -->
 
 #### OBJECTIF 3 : Respecter les prévisions du schéma des emplois et des recrutements ministériel (SERM) en affectant la bonne personne au bon endroit au bon moment
 
@@ -7818,7 +7567,6 @@ L’année 2007 a vu la mise en œuvre de la première étape du contrat de perf
 - INDICATEUR 4.1 : Croissance du nombre de consultations des informations publiées
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien et pilotage des politiques de l’équipement Programme n° 217 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7879,10 +7627,8 @@ L’année 2007 a vu la mise en œuvre de la première étape du contrat de perf
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement CRÉDITS DU PROGRAMME Programme n° 217 273 -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien et pilotage des politiques de l’équipement Programme n° 217 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p274-t254 pages=274-275 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -7939,10 +7685,8 @@ L’année 2007 a vu la mise en œuvre de la première étape du contrat de perf
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement CRÉDITS DU PROGRAMME Programme n° 217 275 -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien et pilotage des politiques de l’équipement Programme n° 217 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7990,10 +7734,8 @@ L’année 2007 a vu la mise en œuvre de la première étape du contrat de perf
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement CRÉDITS DU PROGRAMME Programme n° 217 277 -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien et pilotage des politiques de l’équipement Programme n° 217 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p278-t254 pages=278-279 lignes="Prévision LFI 2006|Consommation 2006" -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -8039,10 +7781,8 @@ L’année 2007 a vu la mise en œuvre de la première étape du contrat de perf
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement CRÉDITS DU PROGRAMME Programme n° 217 279 -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien et pilotage des politiques de l’équipement Programme n° 217 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -8078,7 +7818,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement CRÉDITS DU PROGRAMME Programme n° 217 281 -->
 
 <!-- tableau id=p281-t237 pages=281 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8121,7 +7860,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien et pilotage des politiques de l’équipement Programme n° 217 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8165,7 +7903,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement CRÉDITS DU PROGRAMME Programme n° 217 283 -->
 
 <!-- tableau id=p283-t137 pages=283 -->
 - **Titre** : ARRÊTÉ DE REPORT
@@ -8253,7 +7990,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien et pilotage des politiques de l’équipement Programme n° 217 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p284-t530 pages=284 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -8272,7 +8008,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 217 Soutien et pilotage des politiques de l’équipement 285 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -8306,7 +8041,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Soutien et pilotage des politiques de l’équipement Programme n° 217 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 Répartition par action des autorisations d'engagement consommées pour 2007
 
@@ -8353,7 +8087,6 @@ Action n°21 (0,03%)
 Action n°22 (22,19%)
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 217 Soutien et pilotage des politiques de l’équipement 287 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -8394,7 +8127,6 @@ Le programme assure, pour l’ensemble du ministère et au profit des services q
 - de la gestion de la masse salariale du ministère, hors personnels des directions centrales du tourisme et de l’aviation civile (action 7). Les actions 8 à 14 comportent les crédits de personnel liés aux agents du ministère concourant à ses politiques publiques, dans les services déconcentrés et les services techniques centraux. Ces actions miroirs permettent aux services déconcentrés, multi-programmes par essence, une gestion plus souple de leur masse salariale sur un programme unique, alors qu’ils connaissent de profondes restructurations. Cette disposition est applicable pour 2006 et 2007. Par ailleurs, les actions 15 à 21 visent la gestion, après transfert en gestion, des agents relevant d’autres ministères inscrits dans les programmes des ministères correspondants. S’agissant de l’action 22, elle vise les personnels transférés aux collectivités territoriales qui restent mis à disposition par l’État et donc rémunérés avant exercice de leur droit d’option.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien et pilotage des politiques de l’équipement Programme n° 217 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 #### 4. Modalités de gestion du programme
 
@@ -8445,7 +8177,6 @@ ACTION n° 21 : Personnels relevant du programme "Conduite et soutien des politi
 ACTION n° 22 : Personnels des services transférés aux collectivités territoriales
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 217 Soutien et pilotage des politiques de l’équipement 289 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8474,7 +8205,6 @@ Commentaire des résultats d’amélioration poursuivis par l’indicateur : L�
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien et pilotage des politiques de l’équipement Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -8495,7 +8225,6 @@ Commentaire des résultats d’amélioration poursuivis par l’objectif : Cet o
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 217 Soutien et pilotage des politiques de l’équipement 291 -->
 
 <!-- tableau id=p291-t127 pages=291 -->
 - **Titre** : INDICATEUR 2.2 : Frais de gestion de ressources humaines - ETP gestionnaire de personnel / ETP gérés
@@ -8513,7 +8242,6 @@ Commentaire des résultats d’amélioration poursuivis par l’objectif : Cet o
 Commentaire des résultats d’amélioration poursuivis par l’objectif : En pleine réorganisation de ses services, le ministère a poursuivi en 2007 son objectif de maîtriser les dépenses de fonctionnement des fonctions support en essayant de garantir des économies d’échelle dans les coûts tout en maintenant une très bonne qualité de service. La mutualisation des activités support au niveau régional constitue un levier pertinent qui a permis, par le regroupement des services et par une meilleure définition de la politique immobilière par exemple, d’obtenir des résultats très encourageants. Commentaires des résultats des indicateurs de l’objectif : L’indicateur 2-1 démontre une performance très positive, elle est le fruit d’une animation très dynamique du domaine immobilier avec la mise en place par exemple d’un réseau de gestionnaires immobilier par région, de la poursuite d’actions de formation des gestionnaires, du développement des systèmes d’information (GPI2) et du développement des tableaux de bords physico-financiers. Les résultats obtenus pour le ratio « ETP gestionnaire de personnel/ETP gérés »  sont très proches  de la prévision. Compte tenu des évolutions en cours de l'organisation relative aux ressources humaines tendant à la  mutualisation de certaines fonctions supports,  permet de confirmer la valeur cible de 2,8 dans une organisation stabilisée à terme. Explication de l’écart entre prévision et exécution : Une optimisation des personnels affectés sur les activités du parc immobilier associée aux regroupements des services ont permis de limiter sensiblement les hausses inévitables des coûts globaux induits par la progression importante des coûts des fluides et des prestations externes d’entretien des bureaux par la majoration forte du SMIC en 2007. Évolutions envisagées : Conformément à ce qui a été précisé dans le PAP 2008, la  nature des choix opérés en 2007  par les agents du ministère travaillant dans les services transférés aux collectivités territoriales en application de la loi LRL du 13 août 2004, aura pour effet de diminuer le nombre d'ETP géré ; par ailleurs ce nombre sera également  impacté par le changement d'assiette de calcul dû à la création du MEDAD. Le nombre d'ETP gérants sera également impacté tant par les transferts que par le changement d'assiette. Toutefois, la finalité recherchée sera  de maintenir la performance actuelle  à terme, même si les évolutions organisationnelles génèrent une période transitoire avant stabilisation qui risque de différer quelque peu l'atteinte de la cible recherchée. Entre 2005 et 2007, il est constaté que les résultats de l’indicateur 2-3 sont d’une grande stabilité et qu’ils ne permettent donc pas de mesurer la performance ; en conséquence,  cet indicateur n’a pas été retenu dans l’élaboration du PAP 2008.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien et pilotage des politiques de l’équipement Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### OBJECTIF n° 3 : Respecter les prévisions du schéma des emplois et des recrutements ministériel (SERM) en affectant la bonne personne au bon endroit au bon moment
 
@@ -8542,7 +8270,6 @@ Commentaire des résultats d’amélioration poursuivis par l’objectif : En pl
 Commentaires techniques : L’indicateur de performance 3.1 du programme CPPEDAD vise à évaluer la capacité du programme à fournir à chaque programme de politique publique les effectifs qui lui ont été accordés par le secrétaire général, par catégorie d’emploi. Il mesure, pour chaque programme de politique publique et dans chaque catégorie d’emploi, l’écart entre le plafond d’autorisation d’emploi (PAE) inscrit en loi de finance initiale et les ETPT effectivement consommés, mesurés par l’outil de suivi des activités du ministère (SAM). C’est la moyenne de ces écarts relatifs pondérée par les effectifs de chaque programme qui constitue l’indicateur. L’analyse des écarts par catégorie et par programme permet de vérifier si les divergences portent ou non sur les politiques prioritaires du gouvernement. Il permet également d’évaluer globalement et par macrograde le schéma des effectifs et des recrutements du ministère, qui vise à recruter dans les corps correspondant aux besoins des directions de programme.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 217 Soutien et pilotage des politiques de l’équipement 293 -->
 
 Commentaires des résultats des indicateurs 3.1 et 3.2 : L'écart moyen en masse salariale entre la prévision en LFI et la réalisation est de 0.839%, celui en ETP est de 1.04%. Globalement, les cibles ont été respectées, malgré un contexte rendu particulièrement complexe par le transfert simultané de près de 28000 ETP vers les collectivités territoriales dans le cadre de la mise en oeuvre de la loi LRL. L’indicateur 3.1 met en exergue une sous-consommation qui s’explique par des départs d'agents qui ont été sensiblement plus nombreux que prévu, en raison d'un niveau exceptionnellement élevé de départs en détachement ou en disponibilité (le nombre des départs définitifs -retraite principalement- ayant été conforme aux estimations) et par la difficulté rencontrée au cours de l’année 2007 pour le lancement des recrutements dans certains corps du ministère ce qui a eu pour effet de retarder l’embauche en 2008 de 250 agents pourvus en 2007. L’année 2007 a été marquée par les suites des réorganisations des services liées à la décentralisation et aux autres réformes structurelles du ministère (création des DIR). Les évolutions en matière de RH (mobilité fonctionnelle et géographique des agents) sont plus lentes à mettre en œuvre que les décisions administratives. Ce qui explique le décalage temporel entre les objectifs et les réalisations dès lors que les réformes sont de grande ampleur. Les résultats de 2007 confirment le phénomène relevé en 2006 d’une mobilisation plus importante des services en faveur du logement et de la sécurité routière qui sont des priorités politiques du gouvernement. Commentaire des résultats d’amélioration poursuivis par l’indicateur 3.3 : Cet indicateur permet de rapporter la capacité du ministère à produire des actions de formation aux dépenses engagées pour la formation, pour toutes les thématiques du ministère (politiques publiques ou métiers support) et tous niveaux de maîtrise d’ouvrage confondus, et pour les actions de face-à-face pédagogique (nombre de journées x stagiaires  / dépenses de formation continue dans l’année (en millier d’euros)), dans le contexte suivant :
 
@@ -8553,7 +8280,6 @@ Commentaires des résultats des indicateurs 3.1 et 3.2 : L'écart moyen en masse
 - piloter, professionnaliser, ouvrir et moderniser le système de formation. Commentaires des résultats de l’indicateur: Il est précisé, dans la fiche de présentation de l’indicateur, que les « données ainsi fiabilisées sont disponibles au début du mois de mai de l’année n ». La réalisation de l’année 2007 ne sera disponible qu’en mai 2008. Toutefois, on peut pressentir que l’effort des directions de programme maîtres d’ouvrage ont été soutenus, particulièrement sur les évolutions de métiers faisant suite aux réorganisations des services. Les services s’appuient en outre sur un réseau de formateurs internes important, entraînant des coûts de formation moindre que dans le cas de la sous-traitance. Évolutions envisagées pour 2008 et 2009 : L’indicateur évolue pour 2008. Il devient « coût de la formation continue par journée x stagiaire ». Il figure dans l’objectif n°4: « Respecter les prévisions du schéma des emplois et des recrutements ministériel en affectant la bonne personne au bon endroit au bon moment». Il est rattaché à l'action 5 – Politique des ressources humaines et de la formation. Les évolutions possibles de cet indicateur découleront d’une part des réorganisations en cours, qui définissent un nouveau périmètre ministériel, et d’autre part de la mise à disposition d’un système d’information plus réactif et fiable.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien et pilotage des politiques de l’équipement Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### OBJECTIF n° 4 : Accentuer la diffusion des éléments stratégiques, prospectifs et statistiques au public, aux pouvoirs publics et aux acteurs des politiques du ministère et du débat public
 
@@ -8573,7 +8299,6 @@ Commentaires des résultats des indicateurs 3.1 et 3.2 : L'écart moyen en masse
 Analyse des résultats : Le nombre de connexions est en constante évolution depuis 2005. L’année 2007 a quant à elle enregistré une augmentation de 23% sur le nombre de connexions par rapport à 2006. Précisions méthodologiques : Cet indicateur permet de mesurer la pertinence des éléments fournis aux pouvoirs publics et aux différents acteurs de la politique dans les domaines des transports, de la construction, des travaux publics, de l’habitat et de l’aménagement du territoire, en matière stratégique, prospective et statistique pour leur permettre de fonder leurs décisions sur une base objective. Il s’agit des consultations, des observations économiques et des données statistiques dans les domaines de compétence du ministère, mesurées par la fréquentation des sites internet concernés et le lectorat des publications. L’indicateur comporte deux sous-indicateurs : nombre de visites et nombre de documents téléchargés, interrogation de bases de données relatives à la stratégie, la prospective, l’observation économique et des données statistiques sur les sites de l’administration centrale et des services déconcentrés, en fonction de la disponibilité des outils de suivi. La cible est exprimée en taux de croissance annuel. Sources des données : Secrétariat général, DAEI, Service Economie, Statistiques et prospective.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 295 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8625,7 +8350,6 @@ Analyse des résultats : Le nombre de connexions est en constante évolution dep
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Total des autorisations de fongibilité asymétrique délivrées au programme : 65 313 950
 
@@ -8650,7 +8374,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 297 -->
 
 #### ÉVOLUTION DES EMPLOIS
 
@@ -8684,7 +8407,6 @@ Les transferts de services aux collectivités territoriales en application de la
 Les effectifs des services de l'Etat connaissent une sous-consommation de 812 ETPT, qui s'explique essentiellement par des flux de départs plus importants que prévus, auxquels les recrutements n'ont pas permis de faire face.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - Des écarts dans les prévisions de flux : les flux de départs se sont révélés plus importants que prévus, en raison du contexte de réorganisation des services, alors que les flux d'entrées hors recrutements étaient plus faibles (voir infra).
 
@@ -8701,7 +8423,6 @@ Les flux d'entrées et de sorties sont ceux observés dans les services de l'Eta
 Les flux de sorties sont présentés ci-dessous par catégorie d’emploi auquel ont été distingué les ouvriers des parcs et ateliers employés dans les parcs de l’équipement (OPA CC). En effet, cette catégorie d’agents présente la particularité de consommer des emplois du plafond ministériel mais pas de crédits du budget ministériel car leur rémunération est prise en charge par le compte de commerce n°801.
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 299 -->
 
 <!-- tableau id=p299-t117 pages=299 -->
 |  | Prévus (LFI) | Prévus (LFI) | CATEGORIE A › Réalisés | CATEGORIE A › Réalisés | Ecarts |  | CATEGORIE B › Prévus (LFI) Réalisés | CATEGORIE B › Prévus (LFI) Réalisés | Ecarts |
@@ -8741,7 +8462,6 @@ Dans toutes les catégories, les flux sortants ont été plus importants que pr�
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p300-t126 pages=300 -->
 | TOTAL | Prévus (LFI) | Réalisés | Ecarts |
@@ -8786,7 +8506,6 @@ Pour le ministère, le GVT positif a été de 1,3 %, représentant une dépense 
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 301 -->
 
 #### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -8827,7 +8546,6 @@ Remarque liminaire : Les éléments et montants indiqués ci-dessous corresponde
 - Tourisme
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - Soutien et Pilotage des Politiques d’Équipement (SPPE)
 
@@ -8856,7 +8574,6 @@ Une importante partie de l’enveloppe dédiée aux personnels de catégorie A a
 L’enveloppe dédiée aux personnels de catégorie B a été employée notamment pour l’harmonisation des régimes indemnitaires de la filière administrative issus de la fusion des deux ministères Environnement et Équipement (1,59 M€), pour la revalorisation de la prime de service et de rendement des techniciens supérieurs de l’équipement (1,08 M€) ainsi qu’à la revalorisation indemnitaire du corps des contrôleurs des travaux publics de l’Etat (0,83 M€). Les autres mesures nouvelles (1,41 M€) ont bénéficié aux secrétaires administratifs, inspecteurs du permis de conduire et de la sécurité routière et personnels contractuels SNEPC, personnels non titulaires, contrôleurs des transports terrestres, contrôleurs des affaires maritimes, contrôleurs du travail, contrôleurs de l’INSEE, assistants de service social et infirmiers. S’agissant des poursuites de plans initiés aux précédents PLF, à hauteur de 0,7 M€, ils ont permis d’une part la réalisation de la 5ème et avant-dernière tranche du plan relatif à l’augmentation du nombre d’emplois de contrôleurs principaux et divisionnaires des travaux publics de l’Etat, en application de la réforme de ce corps et, d’autre part, la revalorisation du régime indemnitaire des contrôleurs des affaires maritimes.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 303 -->
 
 #### Mesures pour les corps de catégorie C
 
@@ -8875,7 +8592,6 @@ Le ministère a connu, depuis l’an dernier, sa première grande transformation
 En 2007, la contribution employeur du ministère au compte d’affectation spéciale « Pensions » s’est élevée à 901,587 M€, dont 878,745 M€ au titre des agents titulaires civils (taux de 50,74 %), 17,109 M€ au titre des militaires (taux de 101,05 %) et 5,733 M€ au titre des allocations temporaires d'invalidité (taux de 0,31%). Au titre du programme SPPE, la contribution employeur au compte d’affectation spéciale « Pensions » s’est élevée à 871,903 M€, dont 849,238 M€ au titre des agents titulaires civils (taux de 50,74 %), 17,109 M€ au titre des militaires (taux de 101,05 %) et 5,555 M€ au titre des allocations temporaires d'invalidité (taux de 0,31%). La contribution versée par le ministère (budget général) au titre de la subvention d'équilibre au Fonds spécial des pensions des ouvriers des établissements industriels de l'Etat (FSPOEIE) s'est élevée à 72,905 M € dont 71,99 M € pour le programme SPPE.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Le montant de la cotisation employeur à la Caisse nationale d'allocations familiales (taux de 5,4%) a été de 108,54 M€. Au titre du programme SPPE, cette dépense s’est élevée à 104,703 M€. Le montant de la cotisation employeur au Fonds national d'aide au logement (taux de 0,3 %) a été de 6,177 M€. Au titre du programme SPPE, cette dépense s’est élevée à 5,967 M€. Les dépenses d’action sociale au profit de l’ensemble du personnel du ministère de l’équipement (hors DGAC) sont inscrites sur ce programme. Le montant des crédits de titre 2 destinés à ces dépenses s’est élevé à 5,03 M€ d’AE et de CP pour 2007. Les prestations d’action sociale relevant du titre 2 ont participé aux sous-actions suivantes : 1) politique en faveur des enfants : Les dépenses au titre de ces prestations se sont élevées à 3 217 893 €.
 
@@ -8888,7 +8604,6 @@ Le montant de la cotisation employeur à la Caisse nationale d'allocations famil
 - Prestation ministérielle : prestation de l'aide à la scolarité dont les dépenses pour 2007 se sont élevées à 1 672 442 €. Cette prestation ministérielle est servie pour les agents dont les enfants suivent des études professionnelles ou supérieures. L’exécution supérieure aux prévisions de l’ordre de 250 000 € s’explique principalement par la dérogation accordée aux services pour verser cette prestation au cours du dernier trimestre 2007 aux agents qui ont opté pour un détachement ou une intégration dans la Fonction Publique Territoriale à compter du 1er janvier 2008. 2) politique de service social : Le montant des dépenses en matière d’aides destinées aux agents en difficulté a été, pour 2007, de 1 815 292 €. Les aides matérielles et les secours d’urgence ou exceptionnels sont accordés en fonction des situations financières des agents après examen en commission du Comité Local d’Action Sociale. De par leur nature, il est difficile d’évaluer le montant prévisible des dépenses dans ce domaine. Les dépenses sont en constante augmentation depuis 2002. De plus, un dispositif exceptionnel d'aides financières pour l'accompagnement à la mobilité des agents mis en place pour 2007 (circulaire ministérielle du 16 mai 2007) explique l'exécution de la dépense bien supérieure aux prévisions.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 305 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -8953,7 +8668,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -8996,7 +8710,6 @@ Ces dépenses se sont élevées à 2 120 000 € en AE et 2 239 000 € en CP, e
 - la mise en œuvre du projet Géokit 3 a nécessité 250 000 € en AE et 25 000 € en CP. Géokit 3 regroupe un ensemble de bases de données statistiques communales permettant des analyses dans les domaines de la construction, de la rénovation urbaine, et de l’habitat.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 307 -->
 
 #### 4) Le fonctionnement des structures d’état-major
 
@@ -9038,7 +8751,6 @@ La principale opération concerne la refonte de l’application informatique et 
 Les dépenses d’intervention de l’action 1 « Stratégie et fonctions d’état-major » concernent principalement la participation de l’Etat aux financements d’études engagées par des collectivités territoriales ou des entreprises sélectionnées dans le cadre du Guichet unique des études transports.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Des crédits sont également délégués aux cellules économiques régionales de la construction (CERC). Le rôle des CERC a été renforcé en 2007 par la mise en place d’un dispositif de veille et d’observation économique et sociale spécifique aux PME du BTP. Des crédits de l’action ont également permis la formation du réseau des chargés de communication des services déconcentrés du SIC pour un montant de  116 200 € en AE et CP. ACTION n° 02 : Fonction juridique
 
@@ -9079,7 +8791,6 @@ Les crédits inscrits sur l’action 2 visent à couvrir les dépenses et intér
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 309 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -9117,7 +8828,6 @@ Pôle immobilier – périmètre administration centrale La consommation des cr�
 - périmètre des services déconcentrés La consommation des crédits immobiliers des services du ministère de l'équipement a été conforme aux prévisions. Les opérations financées sur cette ligne suivent le cours du planning prévisionnel et sont en voie d'achèvement pour certaines d'entre elles. Comme en 2006 il convient de souligner l'étroite complémentarité du programme « gestion du patrimoine immobilier de l'Etat » (compte d' affectation spécial) et des crédits de titre 5 du programme SPPE qui auront permis de maximiser la prise en compte des besoins exprimés. Enfin, le volume constaté des dépenses immobilisables est supérieur aux prévisions du fait de l'imputation sur le titre 5 des dépenses supérieures à 10 000€.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p310-t150 pages=310 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -9161,7 +8871,6 @@ Les dépenses de fonctionnement de cette action comprennent les 2 sous-ensembles
 Quantitativement, 96,3 % des 17,528 M€ d’AE ouverts en LFI ont été affectés ou engagés. Sur un budget équivalent, le niveau de consommation des CP atteint 93,5 %. Les dépenses relatives aux technologies de l'information ont été marquées par les points suivants : Sur la sous-action de la politique informatique commune ministérielle, le développement des systèmes d’information géographiques s’est poursuivi notamment par le renouvellement des marchés d’acquisition des référentiels géographiques de base passé avec l’IGN sur un périmètre élargi et co-financé par les différentes DG (contribution
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 311 -->
 
 DGPA : 800 K€). Par ailleurs différents outils communs et dispositifs d’infrastructures ont été mis au point en support des systèmes d’information géographiques ou des téléprocédures. Concernant la sous-action «Infrastructures informatiques et hébergements des applications», la politique d’investissement significative a été menée en 2007 pour faire face à la montée en charge des SI sur les nouvelles technologies et architectures en réseau et répondre aux exigences croissantes des maîtres d’ouvrage en terme de qualité de service et d’ouverture vers l’extérieur du ministère. Elle s’est traduite par le lancement ou l’aboutissement d’importants chantiers de renforcement, de rénovation technologique ou de migration vers les « logiciels libres » sur différents systèmes matériels et logiciels communs. Ce contexte général a par ailleurs imposé de renforcer de manière appropriée les dispositifs de sécurité. Parallèlement les politiques de réorganisation des services déconcentrés (mise en place des DIR et DDE-DDA), passant en phase opérationnelle, ont nécessité des adaptations d’infrastructures. Concernant la sous- action «Fonctionnement informatique courant et soutien informatique de l'administration centrale», l’objectif a été de maîtriser le niveau de dépenses tout en rendant le meilleur service aux administrations centrales. Hormis l’impact de l’installation des nouveaux cabinets, le ratio / agent constaté s’établit à –0,5% sous l’objectif fixé. On peut signaler un impact financier lié à un développement des outils « nomades » en informatique et en téléphonie.
 
@@ -9176,7 +8885,6 @@ La différence entre les crédits programmés et les crédits consommés en titr
 - Domaine des systèmes d'information documentation et archives Concernant ce domaine les crédits ouverts ont permis de réaliser de nouveaux projets ou des projets en cours : refonte du système d’informations archivistiques global, numérisation des fonds photographiques et filmiques des services et constitution du patrimoine informationnel numérique des services.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p312-t150 pages=312 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -9212,7 +8920,6 @@ Les travaux de refonte du système d’information des ressources humaines (SI R
 Le renforcement de la politique d'action sociale menée en faveur des agents s'est traduit budgétairement en 2007 par une hausse significative de la LFI par rapport à l'année 2006. Les résultats de la consommation des crédits pour l'année 2007 (données INDIA) en AE et en CP ne sont pas à la hauteur des dotations obtenues en LFI. Cette sous-consommation peut s'expliquer par plusieurs facteurs :
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 313 -->
 
 -le rejet par le DCM près le ministère de l'Équipement d'un dossier contentieux opposant le ministère et la Société Nationale Immobilière (450 K€) ; - la clôture de la gestion 2007 prévue assez tôt au début du mois de décembre a desservi le domaine de l'action sociale notamment pour le fonctionnement des crèches et celui des restaurants administratifs et inter-administratifs (non prise en compte des factures arrivées tardivement après la clôture de la gestion) ; - la gestion des crédits d'action sociale destinés aux DIR, nouvellement créées en 2007, notamment la mutualisation des actions collectives au niveau local, n'as pas permis la consommation escomptée. Il faut par ailleurs considérer que les dépenses de restauration des personnels des CEI devaient être imputées sur le programme RRN, ce qui n'a peut-être pas facilité la tâche des gestionnaires de ces nouveaux services.
 
@@ -9231,14 +8938,12 @@ La totalité des crédits affectés à la politique de prévention (2,99 M€ ) 
 - Ecole nationale des travaux publics de l'Etat (ENTPE): Cette école est un nouvel opérateur en 2007 mais non pris comme tel dans le PAP 2007.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 En effet, lors de la construction du PAP 2007, l'incertitude pesant sur l'aboutissement avant le 31/12/2006 de la création de l'ENTPE comme opérateur de l'Etat, l'ENTPE n'a pas été présentée comme un opérateur suite à l'abitrage du responsable du Programme. L'ENTPE est devenue opérateur de l'Etat par décret n° 2006-1545 du 07/12/2006 mais suivant le parallélisme des formes entre PAP et RAP d'un même exercice, cette école n’est pas intégrée en tant qu’opérateur dans le RAP 2007. Cependant, il convient de noter que les montants de la subvention de l'ENTPE sont intégrés en consommation à ceux de la subvention de l'ENPC, qui elle est un opérateur de l'Etat depuis 1994 (tableaux automatiquement renseignés par la Direction du Budget par des extractions INDIA). L’école nationale des travaux publics de l’Etat (ENTPE), implantée à Vaulx-en-Velin, est une grande école d'ingénieurs, établissement d'enseignement supérieur et de recherche, doté, depuis le 1er janvier 2007, du statut d'établissement public à caractère scientifique, culturel et professionnel (EPSCP) de type Ecole extérieure aux universités. Elle est membre de l’établissement public de coopération scientifique « Université de Lyon », créé par décret du 21 mars 2007. Ce Pôle de recherche et d'enseignement supérieur regroupe 12 établissements d’enseignement supérieur . L’ENTPE a pour vocation de former les ingénieurs du corps des ingénieurs des travaux publics de l'Etat du ministère chargé de « l'équipement », mais elle assure également la formation d’ingénieurs ayant vocation à intégrer d'autres départements ministériels, et celle d'ingénieurs 'civils' amenés à travailler dans les collectivités territoriales, les organismes para-publics ou des entreprises publics ou privées. Sa mission principale concerne la formation initiale et continue d’ingénieurs possédant des compétences scientifiques, techniques et générales dans le domaine de l’aménagement durable des territoires. Dans les domaines de sa compétence, l’ENTPE mène des actions de recherche et participe à la diffusion des connaissances et règles de l’art. L’ENTPE exerce ses activités sur les plans national et international. Les formations  de l’ENTPE concernent :
 
 - la formation initiale d’ingénieur conduisant à la délivrance du diplôme d'ingénieur de l'Ecole nationale des travaux publics de l'Etat,- équivalent au grade master (en 3 ans pour les élèves recrutés sur concours à l'issue des classes préparatoires aux grandes écoles, en 4 ans – stage probatoire d'un an – pour les élèves recrutés sur concours interne, en 2 ans pour les élèves admis sur titre au niveau « maîtrise » (Master 1 de l'université). Sont également accueillis en 2ème année des élèves de l’ENSAL (Ecole nationale supérieure d’architecture de Lyon) en double cursus ingénieur-architecte. L'ENTPE forme chaque année plus de 600 élèves dont deux tiers d'élèves fonctionnaires du corps des ingénieurs des travaux publics de l'Etat. - des formations spécialisées qui conduisent à la délivrance de 11 masters en co-habilitation avec d’autres établissements de l’enseignement supérieur : 7 masters à finalité recherche et 4 masters à finalité professionnelle ; - à compter de 2007, l’ENTPE est associée à l’école doctorale MEGA (mécanique, énergétique, Génie Civil, acoustique) et délivre le doctorat conjointement avec l’INSA de Lyon, établissement support de l’école doctorale ; - la formation continue, orientée vers l’actualisation des savoirs, l’adaptation aux nouveaux métiers et à la conduite du changement. Parmi les activités de formation continue, il est à noter que l’ENTPE est maître d’œuvre du Cycle Supérieur du Management, qui accueille les futurs cadres dirigeants des services déconcentrés de plusieurs ministères. L’ENTPE dispose de 6 laboratoires de recherche, pour la plupart communs ou associés à d'autres organismes d'enseignement supérieur et de recherche (CNRS, INRETS), dont les thèmes sont très diversifiés : bâtiment (caractérisation des matériaux, consommation des ressources, ambiance de l’habitat ), génie civil (caractérisation des matériaux, conception et dimensionnement des structures), ville et environnement (les politiques publiques, les usages de l’expertise dans la décision publique, la prévention des risques et leur gestion), les sciences de l’environnement , l’économie des transports, la modélisation dynamique et la régulation des flux de transport. L’ENTPE travaille en lien étroit avec le réseau scientifique et technique du MEDAD au sein duquel les échanges sont très nombreux. L’ENTPE participe à l’objectif n°5 du programme : « S’assurer de l’adaptation de la formation aux demandes des employeurs ». L’école est un opérateur financé par un seul programme : Soutien et pilotage des politiques de l’équipement.
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 315 -->
 
 #### L'Ecole nationale des techniciens de l'équipement (ENTE)
 
@@ -9265,7 +8970,6 @@ L'Ecole nationale des techniciens de l'équipement (ENTE) a été créée en 197
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p316-t149 pages=316 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -9297,7 +9001,6 @@ L'Ecole nationale des techniciens de l'équipement (ENTE) a été créée en 197
 Cette action est dédiée au développement du rayonnement international de la France, au suivi et à la coordination des affaires européennes, tant communautaires que bilatérales, dans les domaines de compétence du ministère. Ces crédits sont consacrés à la réalisation d’études destinées à améliorer la connaissance de l'environnement international du ministère et à contribuer à la prise en compte des évolutions du contexte européen dans l’élaboration de la stratégie du ministère. Pour comprendre l’écart entre la programmation initiale et la consommation constatée, il est à noter qu’une partie des dépenses faites au titre de cette action (activité économique) a été supportée essentiellement par l’action 1. Ainsi en 2007, ont été notamment réalisées pour un montant de 102 370 € en AE et 145 800 € en CP : . une étude prospective sur le développement ferroviaire des passagers en Inde, . une assistance à l’organisation de trois séminaires dans le cadre d’une étude de la desserte longue distance des sites touristiques alpins, . une mise à jour de l’inventaire des textes relatifs au droit social, . la réalisation d’un guide export « construire développement durable », Par ailleurs il a également été engagé 276 530 € en AE et 313 839 € en CP pour : . les frais de représentation du ministère dans le dispositif international et communautaire et les frais de réception des délégations étrangères, . la diffusion de l’information relative à l’Europe et aux questions communautaires à destination de l’ensemble des agents du ministère, . le financement des Journées de l’Équipement à l’étranger, et le financement des activités de la Mission des Alpes et des Pyrénées
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 317 -->
 
 <!-- tableau id=p317-t150 pages=317 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -9345,7 +9048,6 @@ Un financement de 50 000 € (AE=CP) a été attribué à l'Institut des Science
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p318-t147 pages=318 -->
 - **Titre** : ACTION n° 11 : Personnels oeuvrant pour les politiques du programme "sécurité et affaires maritimes"
@@ -9393,7 +9095,6 @@ Un financement de 50 000 € (AE=CP) a été attribué à l'Institut des Science
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement JUSTIFICATION AU PREMIER EURO Programme n° 217 319 -->
 
 <!-- tableau id=p319-t159 pages=319 -->
 - **Titre** : ACTION n° 17 : Personnels relevant du programme "conduite et pilotage des politiques de l’agriculture" de la mission "agriculture, pêche, forêt et affaires rurales"
@@ -9441,7 +9142,6 @@ Un financement de 50 000 € (AE=CP) a été attribué à l'Institut des Science
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Soutien et pilotage des politiques de l’équipement Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p320-t147 pages=320 -->
 - **Titre** : ACTION n° 22 : Personnels des services transférés aux collectivités territoriales
@@ -9453,7 +9153,6 @@ Un financement de 50 000 € (AE=CP) a été attribué à l'Institut des Science
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement OPÉRATEURS Programme n° 217 321 -->
 
 ## OPÉRATEURS
 
@@ -9491,7 +9190,6 @@ Un financement de 50 000 € (AE=CP) a été attribué à l'Institut des Science
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT. (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Soutien et pilotage des politiques de l’équipement Programme n° 217 OPÉRATEURS PLR 2007 -->
 
 #### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -9537,7 +9235,6 @@ L'Ecole nationale des ponts et chaussées, EPSCP de type Grand établissement, e
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement OPÉRATEURS Programme n° 217 323 -->
 
 Commentaires techniques :
 
@@ -9560,7 +9257,6 @@ L’Ecole Nationale des Ponts et Chaussées est un opérateur de l’Etat ; dans
 - une consommation maîtrisée des dépenses des services.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Soutien et pilotage des politiques de l’équipement Programme n° 217 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -9669,7 +9365,6 @@ Personnels des services transférés aux collectivités locales
 - Les actions du type « Personnels relevant d’un autre programme » ne sont pas dotées de crédits en PLF (v. infra Observations).
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement ANALYSE DES COÛTS Programme n° 217 325 -->
 
 2- Vers des programmes relevant du ministère dans d’autres missions.
 
@@ -9894,7 +9589,6 @@ PÊCHE ET DÉVELOPPEMENT RURAL
 ### BIODIVERSITÉ
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Soutien et pilotage des politiques de l’équipement Programme n° 217 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p326-t171 pages=326 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -9927,7 +9621,6 @@ PÊCHE ET DÉVELOPPEMENT RURAL
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Soutien et pilotage des politiques de l’équipement Programme n° 217 ANALYSE DES COÛTS PLR 2007 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -9964,10 +9657,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement ANALYSE DES COÛTS Programme n° 217 329 -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Soutien et pilotage des politiques de l’équipement Programme n° 217 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p330-t143 pages=330 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -10000,7 +9691,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement ANALYSE DES COÛTS Programme n° 217 331 -->
 
 <!-- tableau id=p331-t113 pages=331 -->
 |  |  |
@@ -10038,7 +9728,6 @@ Le programme « Soutien et pilotage des politiques de l’équipement », né de
 - L’action « Politique et programmation de l’immobilier et des moyens généraux » mutualise les dépenses de fonctionnement courant pour tout le ministère (administration centrale et services déconcentrés) et, notamment, toutes les dépenses indivises liées à la gestion mobilière et immobilière (loyers, fluides, maintenance des locaux communs, …), à l’exception de celles de la direction générale de l’aviation civile, de la direction du tourisme, du réseau des services déconcentrés des affaires maritimes et des services navigation. Elle comprend également les dépenses relatives au pilotage de la politique immobilière et patrimoniale du ministère.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Soutien et pilotage des politiques de l’équipement Programme n° 217 ANALYSE DES COÛTS PLR 2007 -->
 
 - L’action « Politique et gestion des systèmes d'information et des réseaux informatiques » regroupe les dépenses concernant l’informatique transverse (systèmes d’information ressources humaines, maintenance et maîtrise d’ouvrage informatiques, etc.), l’informatique de type métier étant prise en charge par chaque programme sectoriel.
 
@@ -10047,7 +9736,6 @@ Le programme « Soutien et pilotage des politiques de l’équipement », né de
 - L’action « Action européenne et internationale » concentre les dépenses liées au développement de l’influence et de la présence du ministère dans les relations communautaires, tant en ce qui concerne le prolongement de l’action du ministère que le soutien à l’action extérieure de l’Etat. L’action « Personnels oeuvrant pour les politiques du programme « Soutien et pilotage des politiques de l’équipement » regroupe les rémunérations des personnels assurant les fonctions énoncées ci-dessus
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement ANALYSE DES COÛTS Programme n° 217 333 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -10084,7 +9772,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Soutien et pilotage des politiques de l’équipement Programme n° 217 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p334-t316 pages=334 -->
 |  |  |
@@ -10118,7 +9805,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 L’identification des coûts complets par action a été réalisée sur la base des restitutions issues de la comptabilité générale, retraitées dans un premier temps pour parvenir à identifier les coûts directs par action. Le périmètre des coûts directs correspond aux charges de fonctionnement (y compris les charges de personnel et les subventions pour charges de service public), aux charges d’intervention ainsi qu’aux opérations de fin d’exercice (charges à payer, dotations aux amortissements, aux dépréciations et aux provisions pour risques et charges…).
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2007 Soutien et pilotage des politiques de l’équipement ANALYSE DES COÛTS Programme n° 217 335 -->
 
 Afin de travailler sur des bases fiables, les retraitements suivants ont été réalisés :
 

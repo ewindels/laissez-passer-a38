@@ -54,7 +54,6 @@ Rédiger ainsi cet article :
 1/3
 
 <!-- p. 2 -->
-<!-- entete-page: ART. 13 BIS N° 321 (Rect) -->
 
 <!-- tableau id=p002-t086 pages=2 -->
 | Quantité de sucre (en kg de sucres ajoutés par hl de boisson) | Tarif applicable (en euros par hl de boisson) |
@@ -95,7 +94,6 @@ Rédiger ainsi cet article :
 2/3
 
 <!-- p. 3 -->
-<!-- entete-page: ART. 13 BIS N° 321 (Rect) -->
 
 « 2° L’article 1613 quater est ainsi modifié :
 

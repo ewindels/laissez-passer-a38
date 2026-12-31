@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -84,7 +83,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2009 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien Mission 7 -->
 
 ### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -107,7 +105,6 @@ En effet, les réseaux de télécommunication évoluent très vite et l’introd
 Une autre part des dépenses contribue au désendettement de l’État.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2009 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -127,7 +124,6 @@ Une autre part des dépenses contribue au désendettement de l’État.
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2009 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -144,7 +140,6 @@ Une autre part des dépenses contribue au désendettement de l’État.
 Le montant des prévisions de recettes du compte d’affectation spéciale correspond au produit des redevances acquittées par les opérateurs privés pour l’utilisation des bandes de fréquences qui ont été libérées par les ministères affectataires et cédées.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien Mission RÉCAPITULATION DES CRÉDITS PLF 2009 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -161,7 +156,6 @@ Le montant des prévisions de recettes du compte d’affectation spéciale corre
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2009 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -180,7 +174,6 @@ Le montant des prévisions de recettes du compte d’affectation spéciale corre
 # PROGRAMME 761
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2009 Désendettement de l’État Programme n° 761 13 -->
 
 ### PROGRAMME 761
 
@@ -195,7 +188,6 @@ Le montant des prévisions de recettes du compte d’affectation spéciale corre
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Désendettement de l’État Programme n° 761 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -208,7 +200,6 @@ Le montant des prévisions de recettes du compte d’affectation spéciale corre
 La finalité du programme est de contribuer, grâce à la meilleure valorisation possible du domaine public que constituent les fréquences hertziennes, au désendettement de l’État. Cette contribution correspond à une part du produit des redevances versées par les opérateurs privés pour l’utilisation des fréquences libérées par les ministères.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 761 Désendettement de l’État 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -233,7 +224,6 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Désendettement de l’État Programme n° 761 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p016-t237 pages=16 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -246,7 +236,6 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 761 Désendettement de l’État 17 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -264,7 +253,6 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 # PROGRAMME 762
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2009 Optimisation de l’usage du spectre hertzien Programme n° 762 19 -->
 
 ### PROGRAMME 762
 
@@ -280,7 +268,6 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Optimisation de l’usage du spectre hertzien Programme n° 762 PROJET ANNUEL DE PERFORMANCES PLF 2009 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -293,7 +280,6 @@ La finalité du programme est de contribuer, grâce à la meilleure valorisation
 Les dépenses supportées par ce programme sont, d’une part, des dépenses liées aux services de télécommunications visant à optimiser l’emploi des fréquences qui sont encore attribuées aux ministères et, d’autre part, des dépenses liées à l’interception et au traitement des émissions électromagnétiques à des fins de surveillance ou de renseignement.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 762 Optimisation de l’usage du spectre hertzien 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -322,7 +308,6 @@ Les dépenses supportées par ce programme sont, d’une part, des dépenses li�
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Optimisation de l’usage du spectre hertzien Programme n° 762 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -337,7 +322,6 @@ Les dépenses supportées par ce programme sont, d’une part, des dépenses li�
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2009 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 762 Optimisation de l’usage du spectre hertzien 23 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -358,7 +342,6 @@ Action n°01 (81,33%)
 Action n°02 (18,67%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Optimisation de l’usage du spectre hertzien Programme n° 762 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -373,7 +356,6 @@ Action n°02 (18,67%)
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 762 Optimisation de l’usage du spectre hertzien 25 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -438,7 +420,6 @@ engagements non couverts au 31/12/2009 **
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Optimisation de l’usage du spectre hertzien Programme n° 762 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -474,7 +455,6 @@ Les éléments de la dépense inscrite à cette action sont précisés dans le p
 Les crédits de titre 3 correspondent aux dépenses de maintien en condition opérationnelle (MCO) des systèmes existants.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 762 Optimisation de l’usage du spectre hertzien 27 -->
 
 <!-- tableau id=p027-t196 pages=27 -->
 - **Titre** : ACTION n° 02 : Interception et traitement des émissions électromagnétiques

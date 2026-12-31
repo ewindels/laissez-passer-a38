@@ -59,7 +59,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: Modifications des périmètres d’intervention entre la sécurité sociale et les autres collectivités publiques -->
 
 L’article LO 111-4 III-6° du code de la sécurité sociale prévoit qu’est joint au projet de loi de financement de l’année une annexe « détaillant les mesures ayant affecté les champs respectifs d’intervention de la sécurité sociale, de l’Etat et des autres collectivités publiques, ainsi que l’effet de ces mesures sur les recettes, les dépenses et les tableaux d’équilibre de l’année des régimes obligatoires de base de sécurité sociale, du régime général et des organismes concourant au financement de ces régimes, et présentant les mesures destinées à assurer la neutralité des opérations pour compte de tiers effectuées par les régimes obligatoires de base de sécurité sociale et les organismes concourant à leur financement pour la trésorerie desdits régimes et organismes ».
 
@@ -76,7 +75,6 @@ Ces mesures de périmètre peuvent revêtir différentes formes. Il peut s’agi
 Les relations financières entre les organismes de sécurité sociale et les autres administrations publiques peuvent également correspondre à la prise en charge du service de prestations pour compte de tiers, à la compensation par l’Etat de dispositifs d’exonération ou encore au recouvrement par l’Etat de contributions, impôts et taxes pour le compte de la sécurité sociale. En vertu du principe de neutralité en trésorerie posé par l’article L.139-2 du code de la sécurité sociale, ces relations financières font l’objet de conventionnements qui sont précisés au 3 de la présente annexe. Les relations en trésorerie entre l’Etat et la sécurité sociale sont plus particulièrement abordées au point 4.
 
 <!-- p. 5 -->
-<!-- entete-page: Modifications des périmètres d’intervention entre la sécurité sociale et les autres collectivités publiques -->
 
 ## 1. Modifications des périmètres d’intervention entre la sécurité sociale et les autres collectivités publiques
 
@@ -107,7 +105,6 @@ Cette mesure affecte donc également les relations entre la sécurité sociale e
 Le PLFSS porte un projet de rationalisation, à l’horizon 2016, de la fiscalité des contrats d’assurance maladie. En effet, actuellement, les contrats d’assurance maladie sont assujettis à deux contributions distinctes dont l’assiette est pourtant quasiment identique et dont l’objet est similaire : la taxe de solidarité additionnelle (TSA) et la taxe sur les conventions d’assurance (TSCA). Le PLFSS pour 2015 prévoit donc de rassembler, au sein d’un même vecteur législatif, la fiscalité portant sur les contrats d’assurance maladie et les garanties qui y sont assimilées. Dans un objectif de cohérence et de lisibilité, la totalité de la nouvelle TSA sera affectée à la sphère sociale, y compris donc la part de la TSCA sur les contrats non « solidaires et responsables » actuellement affectée aux départements. Une compensation est prévue pour les départements par une affectation d’une part de la TSCA complémentaire créée sur les contrats d’assurance des véhicules terrestres à moteur (VTM) en remplacement de la contribution sur les VTM (réforme également portée à l’horizon 2016 dans ce PLFSS).
 
 <!-- p. 6 -->
-<!-- entete-page: Modifications des affectations de recettes entre les différentes administrations publiques -->
 
 ### 1.3. Modifications des champs d’intervention entre les organismes de sécurité sociale eux-mêmes
 
@@ -138,7 +135,6 @@ La LFI et la LFSS 2014 ont procédé à des réaffectations de recettes entre l�
 En effet, 3,03 Md€ ont été affectés à la sécurité sociale dans le cadre de la loi de finances pour 2014 en vue du redressement des soldes des différentes branches. Ces sommes correspondaient aux gains attendus de la réforme du quotient familial (1,03 Md€), de la fiscalisation des participations des employeurs aux contrats collectifs (0,96 Md€) ainsi qu’à la compensation, à la branche famille, de la perte de 0,15 point de cotisation destinée à assurer la neutralité de l’augmentation des cotisations patronales vieillesse sur le coût du travail. Dans un souci de lisibilité, l’intégralité de ces ressources affectées depuis le budget de l'Etat est passée par un accroissement de la part de TVA affectée à la CNAMTS, cette recette constituant la seule recette partagée entre Etat et sécurité sociale. La LFSS 2014  a donc dû prévoir, par ailleurs, des réaffectations de recettes vers les autres branches et caisses de sécurité sociale. Ces transferts sont résumés dans le tableau ci- dessous.
 
 <!-- p. 7 -->
-<!-- entete-page: Modifications des affectations de recettes entre les différentes administrations publiques -->
 
 CNAF
 
@@ -233,7 +229,6 @@ généraux
 [^1]: 1 point d’allégements
 
 <!-- p. 8 -->
-<!-- entete-page: Modifications des affectations de recettes entre les différentes administrations publiques -->
 
 La nouvelle répartition des cotisations entre les branches suite aux modifications de taux de cotisations successives (décret du 2 juillet 2012, loi sur les retraites et baisse annoncée du taux de cotisation patronale famille) a ainsi été prise en compte.
 
@@ -270,7 +265,6 @@ Le projet de loi de finances pour 2015 prévoit les modalités globales de la co
 Les mouvements prévus dans le projet de loi de finances sont résumés dans le tableau ci-dessous.
 
 <!-- p. 9 -->
-<!-- entete-page: Modifications des affectations de recettes entre les différentes administrations publiques -->
 
 <!-- tableau id=p009-t056 pages=9 -->
 |  |  |  |  |
@@ -298,7 +292,6 @@ Il en va de même pour la CNAF. Le transfert à l’Etat de la part des aides pe
 Les modifications des clés de répartition nécessaires pour parvenir à ces réaffectations de recettes - contribution sociale de solidarité des sociétés (C3S), taxe sur les salaires (TS), droits de consommation sur les tabacs (DCT) - sont synthétisées dans le tableau ci-après.
 
 <!-- p. 10 -->
-<!-- entete-page: Dispositifs permettant d’assurer la neutralité financière des opérations réalisées pour compte de tiers -->
 
 <!-- tableau id=p010-t083 pages=10 -->
 - **Titre** : Transferts de recettes
@@ -340,7 +333,6 @@ Le 17 décembre 2007, une circulaire du ministère du budget, des comptes public
 Les conventions passées entre l’Etat et les organismes pour les exonérations ciblées et les prestations servies par les régimes pour le compte de l’Etat ont été revues afin de respecter, dès 2008, les termes de cette circulaire. Les principales modifications portent sur le mode de calcul des versements (basé sur les dotations en loi de finances initiale minorées au plus du taux de réserve mentionné dans l’exposé des motifs de celle-ci) et sur la périodicité des versements, ramenés de 12 à 3 pour les dispositifs supérieurs à 150 M€, et à un versement unique au 30 juin pour les autres dispositifs.
 
 <!-- p. 11 -->
-<!-- entete-page: Dispositifs permettant d’assurer la neutralité financière des opérations réalisées pour compte de tiers -->
 
 A noter qu’en 2011, la prise en charge par l’Etat des cotisations des personnes détenues écrouées a été intégrée au champ du conventionnement à la faveur d’une clarification supplémentaire des relations Etat - sécurité sociale.
 
@@ -367,7 +359,6 @@ La neutralité financière s’apprécie également par rapport à la couverture
 [^1]: 1 A la fois sur le champ des prestations versées par les régimes pour le compte de l’Etat, sur le champ des exonérations de cotisations sociales ainsi que sur divers autres dispositifs tels que la prise en charge par l’Etat de certaines pensions et cotisations.
 
 <!-- p. 12 -->
-<!-- entete-page: Dispositifs permettant d’assurer la neutralité financière des opérations réalisées pour compte de tiers -->
 
 Enfin, la neutralité financière implique la couverture, s’agissant du service des prestations pour compte de tiers, des frais de gestion engagés par les régimes. En la matière, les règles de remboursement de ces charges sont variables en fonction des dispositifs.
 
@@ -386,7 +377,6 @@ Les principales conventions portent sur les contributions sociales prélevées s
 − En 2011, une convention spécifique a été signée entre l’Etat et les différents affectataires de la CSG et de la CRDS afin de garantir à la CNAF l’attribution du produit du prélèvement annuel des prélèvements sociaux sur les compartiments en euros des contrats d’assurance-vie multi-supports. Elle fixe, jusqu’en 2019, les échéanciers et les montants qui seront déduits des versements de la DGFiP aux affectataires en faveur de la CNAF. Cette convention devra être remaniée pour intégrer une disposition de la LFSS pour 2014, afin de permettre de déduire le préciput sur l’ensemble des contributions d’un même affectataire et non plus exclusivement sur les prélèvements dont il était affectataire en 2011.
 
 <!-- p. 13 -->
-<!-- entete-page: Dispositifs permettant d’assurer la neutralité financière des opérations réalisées pour compte de tiers -->
 
 ### 3.3. Dispositifs de conventionnement entre la sécurité sociale et les départements
 
@@ -405,7 +395,6 @@ S'agissant de la rémunération de la gestion du RSA par les CAF et CMSA, le pri
 La loi n 2008-1249 du 1er décembre 2008 généralisant le RSA et réformant les politiques d’insertion (article L. 262-25 du CASF) a réaffirmé en outre le principe de neutralité en trésorerie. En application de ce principe, l’article D. 262-61 du CASF dispose que les conventions de gestion entre les départements et les caisses doivent prévoir le versement d’acomptes mensuels, calculés à partir des dépenses de RSA constatées le mois précédent, et versés au plus tard le dernier jour de chaque mois. En cas d’absence de versement des acomptes dans les délais, il est prévu que les charges financières résultant pour les caisses de ces retards de versements soient remboursées par le département, au moins une fois par an.
 
 <!-- p. 14 -->
-<!-- entete-page: Relations de trésorerie entre l’Etat et la sécurité sociale -->
 
 ## 4. Relations de trésorerie entre l’Etat et la sécurité sociale
 
@@ -452,7 +441,6 @@ La situation nette au 31 décembre 2013 présentée dans l’état semestriel r�
 [^2]: 2 Solde au 31 décembre 2013, tel que présenté dans l’Etat semestriel au 30 juin 2014 (après prise en compte de corrections techniques).
 
 <!-- p. 15 -->
-<!-- entete-page: Relations de trésorerie entre l’Etat et la sécurité sociale -->
 
 − le bilan net des opérations effectuées au cours du deuxième semestre 2013 au titre de 2012 et des périodes antérieures s’est élevé à 34 M€. Il résulte de 62 M€ d’apurements de dette de l’État et de 28 M€ de consommation de créances ;
 
@@ -481,7 +469,6 @@ Si l’Etat est créditeur vis-à-vis de la CNAM-AT, il présente une dette de 7
 [^3]: 3 Le solde net au 31 décembre 2013 présenté dans l’état semestriel de juin 2014 intègre des corrections techniques qui expliquent l’écart avec le solde retenu initialement dans l’état semestriel présenté en début d’année.
 
 <!-- p. 16 -->
-<!-- entete-page: Relations de trésorerie entre l’Etat et la sécurité sociale -->
 
 <!-- tableau id=p016-t086 pages=16 -->
 - **Titre** : Tableau 1 - Situation arrêtée au 30 juin 2014 au titre des exercices 2013 et antérieurs, par caisse ou régime (en M€)
@@ -524,7 +511,6 @@ Si l’Etat est créditeur vis-à-vis de la CNAM-AT, il présente une dette de 7
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: Relations de trésorerie entre l’Etat et la sécurité sociale -->
 
 ### 4.2. Evolution de la situation nette de l’État par catégorie de dispositifs
 
@@ -557,7 +543,6 @@ Les dispositifs présentant une dette de l’Etat sont principalement les suivan
 [^4]: 4 Solde exonérations TEPA et déduction forfaitaire pour les particuliers employeurs.
 
 <!-- p. 18 -->
-<!-- entete-page: Relations de trésorerie entre l’Etat et la sécurité sociale -->
 
 <!-- tableau id=p018-t086 pages=18-20 -->
 - **Titre** : Tableau 2 - Situation arrêtée au 30 juin 2014 au titre des exercices 2013 et antérieurs, par nature de dispositif (en M€)
@@ -690,7 +675,6 @@ Les dispositifs présentant une dette de l’Etat sont principalement les suivan
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: Relations de trésorerie entre l’Etat et la sécurité sociale -->
 
 <!-- p. 21 -->
 
@@ -726,7 +710,6 @@ prévisions
 2015
 
 <!-- p. 22 -->
-<!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
 
 <!-- tableau id=p022-t060 pages=22 -->
 | 2015 › 2014 › 2012 2013 › 2010 2011 | CNAMTS › CNAMTS CCMSA RSI-maladie au prorata du montant des prestations en nature de l'assurance maladie et maternité servies | CNAMTS › CNAMTS CCMSA RSI-maladie au prorata du montant des prestations en nature de l'assurance maladie et maternité servies | CNAMTS › CNAMTS : 90 % HAS : 10 % | CNAMTS › CNAMTS : 56 % HAS : 44 % | CNAMTS | CNAF › CNAMTS | Fonds "CMU" |
@@ -738,7 +721,6 @@ prévisions
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
 
 <!-- tableau id=p023-t059 pages=23 -->
 | 2015 › 2014 › 2012 2013 › 2010 2011 |  | CNAMTS : 13,3 % CNAVTS : 41,7 % FSV : 14 % CCMSA non salariés : 31 % › RSI de base : maladie, vieillesse commerçants, vieillesse artisans FSV CCMSA non salariés - maladie | CNAMTS : 13,3 % CNAVTS : 41,7 % FSV : 14 % CCMSA non salariés : 31 % › FSV | CNSA | CNAVTS | CNAVTS | CNAF › AM | Taux 8 % CNAV : 6,4 pts FSV : 1,6 pts Taux 20 % CNAVTS : 16 pts FSV : 4 pts › Taux 8 % CNAV : 6,4 pts FSV : 1,6 pts (dt 0,5 pt section 2) Taux 20 % CNAVTS : 16 pts FSV : 4 pts (dt 0,5 pt section 2) › Taux 8 % CNAM : 5 pts FSV : 3 pts (dt 0,5 pt section 2) Taux 20 % CNAMTS : 6,1 pt CNAVTS : 5,6 pt FSV : 8,3 pt (dt 0,5 pt section 2) › Taux 8 % CNAMTS : 5 pts FSV : 3 pts (dt 0,5 pt section 2) Taux 20 % CNAMTS : 5 pts CNAVTS : 6 pts FSV : 9 pts (dt 0,5 pt section 2) › CNAMTS : 1,65 pts FSV : 4,35 pts (dt 0,77 pt section 2) |
@@ -750,7 +732,6 @@ prévisions
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
 
 <!-- tableau id=p024-t063 pages=24 -->
 | 2015 › 2014 › 2012 2013 › 2010 2011 | CNAMTS | FSV | FSV | CNSA |
@@ -762,7 +743,6 @@ prévisions
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
 
 ### 5.2. Impositions collectées par les services de l’Etat ou ses operateurs
 
@@ -782,7 +762,6 @@ Les prévisions de produit pour 2015 font référence à des montants nets de fr
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
 
 <!-- tableau id=p026-t065 pages=26 -->
 | 2015 › 2013 2014 › 2011 2012 | ETAT › CNAMTS | ETAT › CNAMTS | ETAT › Organismes de sécurité sociale concernés par les allègements généraux de cotisations "heures supplémentaires" (art. L131-8 CSS + art. 53 loi 2007-1822) | CNAMTS | CNAV : 53,5 % CNAF : 18 % FSV : 28,5 % › CNAV : 53,5 % CNAF : 27,5 % FSV : 19,0 % › CNAV : 56,8 % CNAF : 27,1 % FSV : 16,1 % › CNAV : 59,03 % CNAF : 24,27 % FSV : 16,7 % › CNAV : 59,9 % CNAF : 23,4 % FSV : 16,7 % | ETAT › Organismes de sécurité sociale concernés par les allègements généraux de cotisations "heures supplémentaires" (art. L131-8 CSS + art. 53 loi 2007-1822) : 42,11 % ETAT : 57,89 % › Organismes de sécurité sociale concernés par les allègements généraux de cotisations "heures supplémentaires" (art. L131-8 CSS + art. 53 loi 2007-1822) | CNAF › CCMSA non salariés - maladie | CCMSA non salariés - vieillesse › CCMSA non salariés - maladie : 65,60 % CCMSA non salariés - vieillesse : 34,40 % | CCMSA non salariés - maladie : 57,8% CCMSA non salariés - vieillesse : 42,2% › CCMSA non salariés - maladie : 43,7 % CCMSA non salariés - vieillesse : 56,3 % › CCMSA non salariés - vieillesse | CCMSA non salariés - vieillesse › CCMSA non salariés - maladie | CCMSA non salariés - vieillesse › CCMSA non salariés - maladie |
@@ -794,7 +773,6 @@ Les prévisions de produit pour 2015 font référence à des montants nets de fr
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
 
 <!-- tableau id=p027-t070 pages=27 -->
 | 2015 › 2013 2014 › 2011 2012 | CCMSA non salariés - vieillesse › CCMSA non salariés - maladie | CCMSA non salariés - maladie › 50% Etat 50% CNAM | CCMSA non salariés - maladie › ETAT | CNAMTS | CCMSA non salariés - maladie : 17,60 % CCMSA non salariés - vieillesse RCO : 1,89 % CCMSA salariés : 7,99 % CNAMTS : 57,53 % CNAF : 8,97 % CNSA : 1,96 % Autres régimes : 0,60 % Fonds CMUC: 3,15 % FCAATA : 0,31 % (hors DOM et Corse)* › CCMSA non salariés - maladie : 17,60 % CCMSA non salariés - vieillesse RCO : 1,89 % CCMSA salariés : 7,48 % CNAMTS : 60,00 % CNAF : 8,97 % Autres régimes : 0,60 % Fonds CMUC: 3,15 % FCAATA : 0,31 % (hors DOM et Corse)* › CCMSA non salariés - maladie : 9,46 % CCMSA non salariés - vieillesse RCO : 1,89 % CCMSA salariés : 9,18 % CNAMTS : 68,14 % CNAF : 7,27 % Autres régimes : 0,60 % Fonds CMUC: 3,15 % FCAATA : 0,31 % (hors DOM et Corse)* › CCMSA non salariés - maladie : 15,44 % CCMSA non salariés - vieillesse RCO : 1,89 % CCMSA salariés : 10,00 % CNAMTS - Maladie : 52,33 % CNAMTS - AT-MP : 1,58 % CNAF : 11,17 % Autres régimes : 0,66 % Financement des heures supplémentaires (art. L241-17 et 18 CSS) : 3,89 % FNAL : 1,48 % Fonds de solidarité : 1,25% FCAATA : 0,31 % (hors DOM et Corse)* › CCMSA non salariés - maladie : 15,44 % CCMSA non salariés - vieillesse RCO : 1,89 % CCMSA salariés : 10,00 % CNAMTS - Maladie : 53,52 % CNAMTS - AT-MP : 1,58 % CNAF : 12,57 % Autres régimes : 0,66 % Financement des heures supplémentaires (art. L241-17 et 18 CSS) : 1,30 % FNAL : 1,48 % Fonds de solidarité : 1,25% FCAATA : 0,31 % (hors DOM et Corse)* | CCMSA non salariés - maladie | CCMSA non salariés - maladie | CNAF : 50 % CNAMTS : 50 % › CNAF | CNAMTS |
@@ -806,7 +784,6 @@ Les prévisions de produit pour 2015 font référence à des montants nets de fr
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
 
 <!-- tableau id=p028-t063 pages=28 -->
 | 2015 › 2013 2014 › 2011 2012 | AM : 5,90 pt CNAF : 0,87 pt FSV : 0,85 pt CNSA : 0,1 pt CADES : 0,48 pt › AM : 5,90 pt CNAF : 0,87 pt FSV : 0,892 pt CNSA : 0,058 pt CADES : 0,48 pt › AM : 5,95 pt CNAF : 0,82 pt FSV : 0,886 pt CNSA : 0,064 pt CADES : 0,48 pt › AM : 5,95 pt CNAF : 0,82 pt FSV : 0,85 pt CNSA : 0,1 pt CADES : 0,48 pt | AM : 5,90 pt CNAF : 0,87 pt FSV : 0,85 pt CNSA : 0,1 pt CADES : 0,48 pt › AM : 5,90 pt CNAF : 0,87 pt FSV : 0,892 pt CNSA : 0,058 pt CADES : 0,48 pt › AM : 5,95 pt CNAF : 0,82 pt FSV : 0,886 pt CNSA : 0,064 pt CADES : 0,48 pt › AM : 5,95 pt CNAF : 0,82 pt FSV : 0,85 pt CNSA : 0,1 pt CADES : 0,48 pt | CADES | CADES | CADES : 1,3 % CNAVTS : 1,15 % CNAM: 2,05 % › CADES : 1,3 % CNAVTS : 1,15 % CNAMTS: 2,05 % › CADES : 1,3 % FSV : 0,1 % CNAVTS : 2,75% CNAF : 0,35 % › 1er semestre : CADES : 1,3 % FSV : 0,3 % CNAVTS : 1,2 % CNAF : 2,0 % 2nd semestre : CADES : 1,3 % FSV : 0,3 % CNAVTS : 1,85% CNAMTS : 0,6 % CNAF : 1,0 % FNSA : 0,35 % › CADES : 1,3 % FSV : 0,3 % CNAVTS : 0,6 % | CADES : 1,3 % CNAVTS : 1,15 % CNAM: 2,05 % › CADES : 1,3 % FSV : 0,1 % CNAVTS : 2,75% CNAF : 0,35 % › CADES : 1,3 % FSV : 0,3 % CNAVTS : 2,9% CNAMTS : 0,6 % CNAF : 0,3 % › CADES : 1,3 % FSV : 0,3 % CNAVTS : 0,6 % | CNAMTS › FNSA : 1,37 pt FNAL : 0,53 pt FS : 0,1 pt › FNSA : 1,45 pt FNAL : 0,45 pt FS : 0,1 pt › FNSA | CNAMTS › FNSA : 1,37 pt FNAL : 0,53 pt FS : 0,1 pt › FNSA : 1,45 pt FNAL : 0,45 pt FS : 0,1 pt › FNSA | CNSA | CNSA |
@@ -818,7 +795,6 @@ Les prévisions de produit pour 2015 font référence à des montants nets de fr
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
 
 <!-- tableau id=p029-t061 pages=29 -->
 | 2015 › 2013 2014 › 2011 2012 | AM : 4,80 pt CNAF : 0,87 pt FSV : 0,85 pt CNSA : 0,1 pt CADES : 0,28 pt › AM : 4,80 pt CNAF : 0,87 pt FSV : 0,892 pt CNSA : 0,058 pt CADES : 0,28 pt › AM : 4,85 pt CNAF : 0,82 pt FSV : 0,886 pt CNSA : 0,064 pt CADES : 0,28 pt › AM : 4,85 pt CNAF : 0,82 pt FSV : 0,85 pt CNSA : 0,1 pt CADES : 0,28 pt |  | AM : 66 % CNAF : 18 % FSV : 14 % CNSA : 2 % | CADES | CNAMTS | INPES : 5 % dans la limite de 5 M€ CNAF : solde › INPES : 5 % dans la limite de 5 M€ AM : solde | CADES | CNAF › AM | CNAF › AM | CNAF | FSV | FSV |
@@ -830,7 +806,6 @@ Les prévisions de produit pour 2015 font référence à des montants nets de fr
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
 
 <!-- tableau id=p030-t074 pages=30 -->
 |  |  |  |  |
@@ -853,7 +828,6 @@ NATURE IMPOSITION Produits
 prévisions
 
 <!-- p. 31 -->
-<!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
 
 <!-- tableau id=p031-t074 pages=31 -->
 - **Titre** : 5.3. Paniers de recettes fiscales compensant les allègements de cotisations de sécurité sociale

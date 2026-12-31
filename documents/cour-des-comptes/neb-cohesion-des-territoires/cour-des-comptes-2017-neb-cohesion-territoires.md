@@ -30,7 +30,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Egalité des territoires et logement
 
@@ -43,7 +42,6 @@ errata: []
 ###### Programme 337 – Conduite et pilotage des politiques du logement et de l’habitat durable
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 3 -->
 
 ## Synthèse
 
@@ -52,7 +50,6 @@ errata: []
 ###### 5,5 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Nombre de dépenses fiscales : 53
 
@@ -67,7 +64,6 @@ errata: []
 - Fonds national des aides à la pierre (FNAP)
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 5 -->
 
 #### Les principales observations
 
@@ -78,7 +74,6 @@ La sincérité de la programmation budgétaire en LFI 2017 n’est pas suffisant
 [^1]: 1 Soit en excluant les crédits du programme 337 qui ne sont pas exécutés au sein de la mission.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 (184,88 M€ en AE et 130,5 M€ de CP, soit environ 37 % des CP ouverts par la LFI) n’a cependant pas suffi à gager les ouvertures réalisées.
 
@@ -89,7 +84,6 @@ Enfin, l’exécution 2017 soulève des enjeux de régularité budgétaire : d�
 [^2]: 2 Décret n°2017-1182 du 20 juillet 2017.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 7 -->
 
 <!-- tableau id=p007-t076 pages=7 -->
 |  |
@@ -109,7 +103,6 @@ Au titre de la gestion 2016, la Cour avait formulé trois recommandations :
 [^3]: 3 Groupes homogènes d’activité et de mission. 4 Centres d’hébergement et de réinsertion sociale.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### Les recommandations formulées au titre de la gestion 2017
 
@@ -130,7 +123,6 @@ Une recommandation de l’exercice 2016 est actualisée et cinq nouvelles recomm
 - Recommandation n°6 (DHUP) : définir un indicateur de performance des aides personnelles au logement illustrant leur effet solvabilisateur, par une comparaison du taux d’effort médian des ménages locataires et propriétaires-accédants avant et après octroi des aides.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 9 -->
 
 ## Sommaire
 
@@ -153,7 +145,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2016... 87 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2017 ......................................................................... 88
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -174,7 +165,6 @@ La caractéristique principale de la mission est l’importance de ses ressource
 [^5]: 5 Dont l’intitulé a été modifié en LFI 2017, puisqu’il s’intitulait précédemment « Conduite et pilotage des politiques du logement et de l’égalité des territoires ». Le périmètre budgétaire concerné n’a pas connu de modification.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 11 -->
 
 # 1 LA MAITRISE DES DEPENSES
 
@@ -187,7 +177,6 @@ La sous-budgétisation initiale de la mission a donc été confirmée : en gesti
 [^6]: 6 L’analyse de l’exécution 2017 doit être réalisée en neutralisant les crédits du programme 337, dans la mesure où ces crédits sont transférés en gestion vers un autre programme. Voir infra 2.1 Les emplois et les dépenses de personnel.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t122 pages=12 -->
 - **Titre** : Tableau n° 1 : Exécution 2017 en AE sur la mission ETL
@@ -216,7 +205,6 @@ La sous-budgétisation initiale de la mission a donc été confirmée : en gesti
 [^7]: 7 Ce montant ne tient pas compte des « AE techniques » bloquées en gestion en 2016, non reportées en 2017 et qui feront l’objet d’une annulation en loi de règlement 2016. 8 Ce montant ne tient pas compte des AE qui ont été bloquées en gestion et qui seront annulées en loi de règlement 2017 (voir partie relative au FNAP). 9 Reste à payer de 6 500 euros au titre de crédits engagés sur la réserve parlementaire au bénéfice d’une association. 10 Les données Chorus indiquent un niveau de consommation d’AE de 541,14 M€. Il s’agit d’un montant de consommation brute qui ne tient pas compte des retraits d’engagement effectués en 2017 (50,3 M€) dont 24,03 M€ ont été recyclés puisqu’intervenant sur un exercice non-antérieur. Le chiffre de consommation de 567,41 M€ a été validé par le CBCM.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 13 -->
 
 <!-- tableau id=p013-t122 pages=13 -->
 - **Titre** : Tableau n° 2 : Exécution 2017 en CP sur la mission ETL
@@ -251,7 +239,6 @@ Concernant le programme 177, comme les années précédentes, la dotation initia
 [^11]: 11 Ce montant contient de facto un « double compte », puisqu’il comptabilise deux fois la participation de l’Etat au financement des aides à la pierre (84 M€), une fois au titre du versement de la participation de l’Etat au budget du FNAP, et une fois au titre du montant de fond de concours versé par le FNAP au programme 135 pour exécution.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : Programmation et exécution du programme 177, de 2014 à 2017 en M€
 
@@ -282,7 +269,6 @@ Plusieurs facteurs explicatifs doivent être avancés, notamment la difficulté 
 [^12]: 12 L’enquête capacitaire AHI, réalisée deux fois par an, permet d’avoir des informations mais elle s’appuie sur les déclarations des structures, sans intervention des directions régionales. 13 Création et pérennisation de 2 300 places hivernales supplémentaires ; participation aux programmes européens de relocalisation et de réinstallation devant se traduire par la prise en charge d’ici à fin 2017 de près de 30 000 personnes relocalisées en provenance de Grèce et d’Italie dont 10 000 personnes d’origine syrienne en provenance du Liban, de Jordanie et de Turquie.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 15 -->
 
 Les enjeux de sous-budgétisation du programme 177 se concentrent, en 2017 comme en 2016, sur certains BOP, notamment celui de la région Ile-de-France porté par la DRIHL16. Pour rappel, en 2017, 99 % de la consommation de crédits sont réalisés par les services déconcentrés.
 
@@ -293,7 +279,6 @@ En 2017, comme les années précédentes, le BOP de la DRIHL s’avère sous-dot
 [^14]: 14 Suite à la Conférence nationale du Handicap du 19 mai 2016, des moyens supplémentaires ont été programmés en 2017 pour l’ouverture de places en pensions de famille pour des publics en situation d’exclusion et présentant un handicap psychique. 15 Allocation de logement temporaire. 16 Direction régionale et interdépartementale de l’hébergement et du logement d’Ile-de-France. 17 577,423 M€ dans le cadre du DRICE initial, auxquels doivent être ajoutés les 32,5 M€ ouverts au titre de la LFR 2016 et qui ont été reportés par arrêté du 29 mars 2017. 18 Montant auquel il faut ajouter les 22,37 M€ du BOP de la DRJSCS pour la grande couronne, afin d’avoir une idée de la consommation totale de la région Ile-de-France (918,45 M€, soit quasiment la moitié du programme 177). Pour la DRIHL, le réalisé 2017 s’élève à 875,7 M€ (896,07 M€ - 32,5 M€ correspondant aux reports 2016 sur 2017, auxquels s’ajoutent 12,2 M€ reportés en 2018).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### 1.1.2 La détermination de la programmation 2017 pour le programme 109 : une-budgétisation adaptée en gestion
 
@@ -308,7 +293,6 @@ En 2017, la programmation initiale du programme 109 prévoit 15,47 Md€ en AE=C
 [^23]: 23 Note n°2016-157/DSPA transmise à la DHUP en octobre 2016.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 17 -->
 
 Cette budgétisation initiale s’appuyait sur une prévision de revalorisation des paramètres entrant dans le calcul des aides personnelles au logement. Conformément aux données publiées par l’INSEE en juillet 2017, cette revalorisation a été de 0,75 %, appliquée au 1er octobre 2017. Elle avait été correctement anticipée et budgétée.
 
@@ -329,7 +313,6 @@ Néanmoins, les hypothèses sous-jacentes au PLF 2017 intégraient la possibilit
 [^24]: 24 - 107 M€ contre – 123 M€ en PLF. L’écart s’explique d’une part, par la modification des modalités de mise en œuvre de la mesure dans le cadre des débats parlementaires sur le PLF 2016 (fixation par le parlement d’un seuil « d’excessivité du loyer » au-delà du projet initial) et d’autre part, par l’exclusion des ménages bénéficiaires de l’AAH ou de l’AEEH par amendement parlementaire sur la LFR 2016. 25 - 40 M€ en conformité avec la prévision du PLF. 26 Barèmes et méthodes d’évaluation au 31 décembre 2014, mesures LFI 2016 et 2018 non prises en compte.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Enfin, la programmation budgétaire initiale envisageait une augmentation des recettes du FNAL, hors dotation d’équilibre versée par le programme 109, projection qui a été confirmée en gestion.
 
@@ -344,7 +327,6 @@ Selon la DHUP, il n’existe pas de « tendanciel » global réalisé pour le pr
 [^27]: 27 Agence centrale des organismes de Sécurité sociale. 28 Caisse centrale de mutualité sociale agricole.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 19 -->
 
 Les crédits ouverts en LFI 2017 diffèrent dans le montant inscrit en en AE (398,76 M€) et en CP (353,16 M€). A la différence des exercices antérieurs29, la différence de budgétisation en AE/CP du programme ne provient pas de l’action 1 « Construction locative et amélioration du parc », mais de l’action 7 « Urbanisme et Aménagement ». L’action 1 du programme 135, qui porte les aides à la pierre, est budgétée en LFI d’un montant équivalent en AE et en CP (204,8 M€) : 180,18 M€ pour la participation de l’Etat au Fonds national des Aides à la Pierre (FNAP), qui a fonctionné pour la première fois en 2017 en année pleine après sa création à l’été 2016, le solde étant constitué de divers financements plus marginaux30. En 2017, les aides à la pierre de l’Etat et des bailleurs sociaux sont centralisées au sein du FNAP, lequel les réalloue au programme 135 par voie de fonds de concours, pour exécution par les services déconcentrés du ministère chargé du logement31. La Loi de Finances initiale prévoyait ainsi un rattachement approximatif de 466 M€ en AE=CP au titre de l’action 1 « Construction locative et amélioration du parc », correspondant au budget 2017 voté par le FNAP en décembre 2016 (462,19 M€ en AE=CP). Le décalage entre les AE et CP du programme 135 provient en 2017 de l’action 7 « Urbanisme et Aménagement » et de l’absence de budgétisation en crédits de paiement du dispositif « aide aux maires bâtisseurs ». En effet, 64,4 M€ étaient ouverts en AE, mais uniquement 22,45 M€ en CP, correspondant en réalité aux crédits dus au titre de l’année 2016 (restes-à-payer, pour 17 M€ environ) et à la réserve de précaution « standard » de 8 % appliquée au programme.
 
@@ -353,7 +335,6 @@ De manière pluriannuelle, les crédits inscrits en LFI 2017 sont nettement inf�
 29 Jusqu’en 2016, la programmation était différente en autorisations d’engagement et en crédits de paiement sur cette action, le programme 135 portant directement tout ou partie des crédits d’aide à la pierre : or, les opérations de construction de logements sociaux s’étalent sur des cycles de huit années entre la consommation des AE et les versements annuels des subventions en CP lors de la livraison des tranches de logements. Ainsi les CP finançaient principalement les restes à payer des opérations engagées les années précédentes. L’avenant n° 1 à la convention du 28 septembre 2016 relative au financement par le FNAP des actions prévues à l’article L 435-1 du CCH fixe ainsi des clés de décaissement prévisionnelles sur 8 ans, avec un versement nul de CP l’année d’ouverture de l’opération (N) et un décaissement variable les 7 années suivantes (5 % en N+1 ; 10 % en N+2 ; 15 % en N+3 ; 15 % en N+4 ; 20 % en N+5 ; 20 % en N+6 et 15 % en N+7). 30 Financement du GIP SNE pour environ 2,81 M€ ; financement du système d’enregistrement de la demande en lui-même pour environ 1 M€ ; financement de l’action « gens du voyage » pour environ 4 M€; réserve de précaution fixée à 16 M€. 31 Les DREAL sont les RBOP délégués du programme 135. Elles répartissent les crédits d’aides à la pierre entre les territoires de gestion, qu’il s’agisse des DDT(M) ou des EPCI et départements ayant opté pour la délégation des aides à la pierre.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 après, présentent davantage de pertinence qu’une comparaison de leur budgétisation initiale.
 
@@ -372,7 +353,6 @@ La DGCS comme les services déconcentrés sont, en théorie, soumis à des injon
 [^32]: 32 Article L345-2-2- du code de l’action sociale et des familles : « Toute personne sans abri en situation de détresse médicale, psychique et sociale, a accès à tout moment à un dispositif d’hébergement d’urgence. » 33 Personne établie sans titre sur le territoire, mais difficilement expulsable, notamment en cas de présences d’enfants scolarisés, au titre de l’application de la convention internationale des droits de l’enfant. 34 Le premier compte-rendu de gestion du 30 avril 2017 fait état d’une insuffisance budgétaire de 284,4 M€ dont une grande majorité destinée au financement de l’hébergement d’urgence (242,2 M€) et qui ne tient pas compte des besoins des services déconcentrés non remontés à cette date. Les insuffisances prévisionnelles sont confirmées lors du second compte-rendu de gestion du 31 août 2017 et s’axent principalement sur l’hébergement d’urgence (+ 271,84 M€ en AE=CP) et notamment en Ile-de-France (+ 217,1 M€). Le besoin a été ramené après levée de la réserve de précaution et abattement technique à une fourchette entre 90 M€ et 100 M€ orientés vers le BOP de la DRIHL. 35 Rectification technique. Le décret de report d’AE et de CP pour 2017 a, par erreur, minoré le montant des AE de 2 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 21 -->
 
 - du dégel partiel, pour 69 M€36 en AE=CP, de la réserve de précaution le 3 août 2017, ayant permis le financement des mesures nouvelles pour 2017. Pour rappel, le programme bénéficie d’un taux dérogatoire de réserve, fixé à 4,51 % des crédits inscrits en LFI, soit un montant de réserve initiale de 78,51 M€ en AE=CP. Le dégel du solde de la réserve de précaution est intervenu le 2 novembre 2017.
 
@@ -385,7 +365,6 @@ Cependant, l’ampleur de la tension budgétaire des services prescripteurs, et 
 36 Sur ce montant, 25 M€ ont été consacrés au financement de la pérennisation des places d’hébergement hivernale, et le solde (44 M€) au comblement de la sous-budgétisation initiale en LFI. Les crédits dégelés ont été délégués aux responsables de BOP régionaux le 17 août 2017. 37 Deux avances et un préfinancement avaient alors été réalisés en gestion. 38 Les deux autres redéploiements sont plus minimes : 19,4 M€ en mai 2017 de redéploiement de la ligne Hébergement d’urgence vers la ligne CHRS afin d’être conforme au montant des dotations régionales limitatives fixées par arrêté du 7 mai 2017 ; redéploiement de 1,8 M€ de la ligne ALT 1 vers la ligne « maison-relais » dans le cadre du plan de relance des maisons relais/résidence d’accueil. 39 Caisse nationale des allocations familiales. 40 Allocation versée aux organismes logeant à titre temporaire des personnes défavorisées, financée jusqu’en 2016 conjointement par l’Etat et par la branche famille de la Sécurité Sociale. L’arrêté ministériel de versement à l’ACOSS, établi le 29 décembre 2017, pour un montant de 2,5 M€, concernait le paiement des dettes résiduelles constituées les années antérieures à la gestion 2017. 41 Ces crédits d’ALT 1 composent pour partie les 90,93 M€ de crédits non répartis en janvier 2017 (DRICE), le solde étant constitué d’un « matelas » de précaution interne.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 leur consommation au titre « d’avance » sur les crédits hébergement d’urgence.
 
@@ -396,7 +375,6 @@ leur consommation au titre « d’avance » sur les crédits hébergement d’ur
 [^42]: 42 Le 2 novembre 2017, aux 120 M€ de CP dégelés, se sont ajoutés 10 M€ correspondant au solde de la réserve initiale et 12 M€ mobilisés par la DGCS, soit un total de 142 M€ délégués aux BOP régionaux. 43 Effectivement, le besoin de trésorerie des responsables de BOP a été avéré dès la fin octobre : selon les données chiffrées de la DGCS, l’exécution des crédits délégués aux BOP du programme 177 était de 89,04 % en AE au 31 octobre et 86,27 % en CP. Au surplus, la consommation mensuelle en AE/CP de crédits sur ce programme s’accélère traditionnellement en fin d’exercice. 44 Il reste cependant difficile de chiffrer précisément l’impact budgétaire des mesures relatives à la « campagne hivernale » compte tenu de la suppression de la ligne budgétaire dédiée, au profit d’une ligne « Mesures exceptionnelles » sur laquelle les UO imputent des dépenses de nature différente. 45 Ce pourcentage porte sur les crédits ayant été délégués à cette date (1,56 Md€ en AE = CP), et non sur la totalité des crédits disponibles.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 23 -->
 
 ##### 1.2.2 Le programme 109 : le souci de maintenir constant le niveau de dette de l’Etat vis-à-vis du FNAL
 
@@ -407,7 +385,6 @@ En cours de gestion, le programme 109 n’a fait l’objet d’aucune ouverture 
 Le montant ouvert en LFR est issu d’un arbitrage visant à maintenir approximativement le niveau de dette de l’Etat vis-à-vis du FNAL en fin d’exercice 2017 : il s’établissait provisoirement à 252 M€ réactualisé à 261 M€, contre 258 M€ au 31 décembre 201651. En effet, la budgétisation initiale du programme 109 est calibrée de façon à permettre l’équilibre du FNAL en ce qui concerne les dépenses relatives aux prestations de 46 Comptable budgétaire régional. 47 Régions des Hauts-de-France, de Normandie et du Grand Est. 48 Compte rendu de gestion (CRG) du ministère du logement et de l’habitat durable du 10 mai 2017. 49 Constituées des cotisations employeurs, de l’attribution de la taxe sur les plus-values immobilières, et de la subvention d’équilibre versée par l’Etat. 50 Remboursement à l’ACOSS par le FNAL des dépenses d’aide au logement distribuées en cours de gestion par les CAF. 51 Ce reste-à-charge peut être, selon les années, apuré dans le cadre des relations financières plus générales entre l’Etat et la Sécurité Sociale.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 l’exercice considéré. A ce titre, la dette à résorber n’est pas prise en compte. Les éventuels besoins de financement complémentaires, notamment pour résorber toute ou partie de la dette du FNAL vis-à-vis de l’ACOSS, sont arbitrés dans le cadre de la réflexion globale sur la dette État/Sécurité sociale.
 
@@ -416,7 +393,6 @@ Malgré une sous-budgétisation initiale, la LFR n’ouvre donc qu’un montant 
 [^52]: 52 75 M€ pour la direction du budget. 53 64 M€ pour la direction du budget.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 25 -->
 
 <!-- tableau id=p025-t125 pages=25 -->
 - **Titre** : Tableau n° 3 : Le financement des aides au logement en 2017
@@ -459,7 +435,6 @@ La dépense du programme 135 est caractérisée par son origine « extrabudgéta
 [^54]: 54 Au 8 janvier 2018.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 - des crédits de fonds de concours reportés de 2016 à 2017, par l’arrêté du 27 février 2017. Les crédits disponibles sont ainsi abondés de 125,26 M€ en CP56 et de 14,21 M€ en AE57, dont 123,71 M€ de CP et 12,92 M€ d’AE au titre des différents fonds du FNAP.
 
@@ -472,7 +447,6 @@ Alors que le FNAP apporte tout au long de l’année les « crédits frais » qu
 55 Sur le montant de 366,12 M€ de versement du FNAP au programme 135, il convient cependant de retrancher la participation que l’Etat verse lui-même à l’opérateur, de 84,13 M€ en AE = CP. 56 Dont 109,21 M€ au titre du financement des « restes-à-payer » classiques (fonds 1 du FNAP) et 14,5 M€ au titre du fond 3 « opérations PLAI/MOUS/IML », le solde provenant de reports de divers fonds de concours marginaux. 57 Cet arrêté porte report d’un montant d’AE de 384,73 M€, retranscrit dans Chorus. Cependant, sur ce montant, 370 M€ d’AE « techniques » ouvertes en 2017 mais gelées en gestion n’ont pas vocation à être consommées : elles seront annulées en loi de règlement 2017, au printemps 2018. Le solde d’AE reportées se compose de 2,06 M€ d’AE non consommées en 2016 et reportées au titre des opérations nouvelles votées en 2016 (fonds 2), de 10,86 M€ d’AE reportées au titre du fonds 3 (PLAI/MOUS/IML) et de quelques AE de fonds de concours marginaux hors FNAP. 58 Arrêté du 28 février 2017 portant ouverture de fonds de concours de 364 € en AE = CP ; Arrêté du 5 avril 2017 portant ouverture de fonds de concours de 10 000 € en AE = CP ; Arrêté du 26 mai 2017 portant ouverture de fonds de concours de 19 930,87 € en AE = CP ; Arrêté du 6 juin 2017 portant ouverture de fonds de concours de 12 000 € en AE=CP ; Arrêté du 23 août 2017 portant ouverture de fonds de concours pour 13 410 € ; Arrêté du 27 septembre 2017 portant ouverture de fonds de concours pour 110 000 € en AE=CP ; Arrêté du 8 novembre 2017 portant ouverture de fonds de concours pour 15 000 € ; Arrêté du 27 décembre 2017 portant ouverture de fonds de concours pour 52 320 €. Ces arrêtés portent participations diverses aux études locales menées dans le domaine de l’urbanisme, participation des partenaires du ministère chargé du logement à la mise en œuvre de la politique du logement, participation d’organismes européens à des études dans le domaine du logement, participation de l’ANRU aux frais de déplacement des architectes, conseils, paysagistes, etc.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 27 -->
 
 crédits, soit 31,9 M€ en AE et 28,25 M€ en CP. Deux « sur-gels » ont été ensuite appliqués, le 3 avril 2017 sur les crédits budgétaires reportés59 et le 24 avril 2017 au titre de l’aide aux maires bâtisseurs60. Un dégel est intervenu le 3 mai 2017, en AE uniquement, pour 1,63 M€61 .
 
@@ -491,7 +465,6 @@ La conséquence principale du décret d’annulation du 20 juillet 2017 a été 
 59 15 000 € en AE et 6 235 214 € en CP correspondant à des crédits reportés par arrêté du 29 mars 2016. 60 15 000 € en AE/CP au titre de la réserve parlementaire et 6 220 ;214 € de CP au titre de l'aide aux maires bâtisseurs. 61 Au titre de la contribution du ministère au "contrat à impact social AILSI - Alternative à l'incarcération par le logement et le suivi intensif". 62 Le solde des crédits alloués aux « aides à la pierre » de l’action 1 non destinés au FNAP est constitué de la part « Etat » du financement du GIP SNE pour 2,81 M€ en AE=CP et au fonctionnement du Système National d’Enregistrement de la Demande de Logement social au niveau territorial pour 1 M€ en AE=CP. 63 Une part du « surgel » d’avril 2017 ayant été appliqué pour 20,06 M€ en AE = CP, à la contribution de l’Etat au FNAP. 64 Pour rappel, ces deux montants sont corrélés : le FNAP ne peut solliciter plus d’AE pour opérations nouvelles qu’il ne transfère de CP au programme 135 pour couvrir les restes-à-payer des opérations antérieures, qu’elles aient été engagées par lui ou par l’Etat. Référence : article R. 435-3 du CCH « Le montant annuel de ces nouvelles opérations et actions ne peut être supérieur au montant total des versements effectués par le Fonds national des aides à la pierre au profit de l'Etat au cours de l'exercice. »
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 En revanche, la DHUP a, de sa propre initiative, adressé une lettre de notification rectificative, visant à diminuer de 19,8 % le montant des AE et CP notifiés à chaque responsable de BOP pour 2017. Les objectifs de développement de l’offre ont été maintenus, faute de délibération rectificative du FNAP. Ainsi, la création du FNAP n’a pas conduit, pour l’instant, à une « sécurisation » des montants d’aides à la pierre programmés, comme cela était initialement envisagé.
 
@@ -508,7 +481,6 @@ Pour le programme 177, la hausse des dotations initiales ne parvient pas à « r
 [^65]: 65 Si les objectifs avaient été réévalués, ils auraient fixé une cible à 113 942 LLS, pour tenir compte de la baisse uniforme des crédits de 19,8 %.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 29 -->
 
 Taux de progression de la consommation de CP annuelle
 
@@ -548,7 +520,6 @@ La hausse continue de la dépense globale du programme 177 porte en réalité su
 [^66]: 66 Principalement des allocations sociales pour les personnes âgées ou handicapées hébergées, ainsi que les aides à destination des gens du voyage, qu’il s’agisse des aides sociales ou de l’aide dite « ALT 2 », toujours versée par la CAF et remboursé aux organismes sociaux par l’Etat.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 1.3.1.1 Un pilotage renforcé des structures « CHRS », la poursuite des réformes relatives à la « veille sociale ».
 
@@ -561,7 +532,6 @@ Les dispositifs de veille sociale70 ont représenté une dépense moindre en 201
 [^67]: 67 A la différence des structures d’hébergement d’urgence, qui doivent simplement être déclarées, les établissements sociaux que sont les CHRS doivent faire l’objet d’une autorisation, laquelle suit généralement un appel à projets lancée par l’Etat. 68 Dépenses d’accompagnement, d’hébergement d’urgence, d’hébergement « classique », de stabilisation et réinsertion. 69 Arrêté du 25 avril 2017 fixant le montant de dotation régionale limitative, publié au JO le 5 mai 2017. 70 La veille sociale permet d’établir le contact et de proposer un premier accueil aux personnes sans abri (réception des besoins et orientations des demandeurs vers des structures d’hébergement). 71 Les crédits programmés en LFI 2017 étaient fixés à 121,7 M€ en AE = CP. 72 Accueil de jour, SAMU social et équipes mobiles, veille sociale exceptionnelle, Service Intégré d’Accueil et d’Orientation dit SIAO, 115, Services d’Accueil et d’Orientation.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 31 -->
 
 ###### 1.3.1.2 Des dépenses non maitrisées sur l’hébergement d’urgence et les nuitées hôtelières
 
@@ -572,7 +542,6 @@ En ce qui concerne les crédits alloués aux dispositifs de « logement adapté7
 73 Service intégré d’accueil et d’orientation. 74 Depuis le 3 avril 2017, le volet « 115 » de l’application du SI SIAO permet aux écoutants du 115, c'est-à-dire le service d’accueil téléphonique, d’orienter rapidement les personnes vers la structure la plus adaptée. 75 La réforme des « SIAO », Services Intégrés d’Accueil et d’orientation, a permis de consolider une forme de « guichet unique » de l’hébergement : l’intégration du 115 au sein du SIAO permet de mettre en place, progressivement, un numéro d’appel unique, et une plateforme d’orientation unique pour les usagers, en centralisant l’ensemble de l’offre (connaissance des vacances dans le parc) et de la demande. 76 L’orientation d’une personne sans abri par un acteur de la veille sociale en s’adressant directement à un gestionnaire de structure d’hébergement. 77 Maisons relais et pensions de famille, dont le tarification journalière est plafonnée à 16 € par place ; dépenses d’intermédiation locative, permettant la sous-location à des tarifs très sociaux et l’accompagnement des ménages bénéficiaires ; aide à la gestion locative sociale, qui finance des projets sociaux portés par les structures ; etc. 78 Plan quinquennal 2018-2022, annoncé par le Président de la république le 11 septembre 2017, dont les appels à manifestation d’intérêt ont été lancés en fin d’exercice. Il vise à réorienter rapidement et durablement les personnes sans abri de l’hébergement vers le logement. Il prendra le relais du Plan de réduction des nuitées hôtelières, avec la création envisagée de 10 000 pensions de famille et 40 000 places d'intermédiation locative.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 encore atteints79. Or, ces solutions alternatives permettent un accueil dans de meilleures conditions et pour un coût inférieur à celui des nuitées hôtelières80. La LFI avait anticipé cette évolution, en ouvrant 53 M€ de crédits supplémentaires par rapport à la dotation 2016 (soit une budgétisation à hauteur de 282,87 M€ en AE = CP). Selon les informations du Préfet d’Ile-de-France, le plan de réduction du recours aux nuitées hôtelières de la région Ile-de-France prévoyait également la création de 2 700 places d’hébergement dites « alternatives à l’hôtel », un objectif atteint.
 
@@ -589,7 +558,6 @@ Les autres dispositifs associés à l’hébergement d’urgence (hébergement d
 [^79]: 79 Les données provisoires font état de l’ouverture de 5 414 places d’intermédiation locative, 1 139 places de résidences sociales et 6 940 places en CHRS, selon les chiffres fournis par la DGCS. 80 Selon les chiffres de la DGCS : 6,65 euros par jour en moyenne en intermédiation locative, contre 17,08 euros par jour pour une nuit à l’hôtel. 81 Le différentiel en AE=CP s’expliquant par la mise en place du marché dit HUAS, voir infra. 82 En incluant les dépenses de nuitées hôtelières dites « exceptionnelles ». 83 Selon les estimations fournies, le coût moyen d’une évacuation en Ile-de-France pour 2 000 personnes est de 2 M€ et comporte la mise à disposition de bus, l’indemnisation pour la réquisition de structures d’hébergement, la sollicitation de travailleurs sociaux, l’emploi de sociétés privées de sécurité et de surveillance, etc., l’ensemble étant pris en charge par le programme 177.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 33 -->
 
 - La pérennisation des 4 200 places d’hébergements d’urgence ouvertes à l’hiver 2016-2017 dont le principe a été annoncé en mars 2017. L’impact budgétaire de cette mesure est évalué à 25 M€. Une décision semblable de pérennisation des places hivernales avait déjà été prise en mars 2016 (2 300 places). Le caractère imprédictible de cette mesure « nouvelle » est donc à nuancer.
 
@@ -634,7 +602,6 @@ L’évolution des dépenses d’aides personnelles au logement connait une lég
 [^84]: 84 En théorie, les structures temporaires d’accueil des migrants mineurs ont été fermées en 2017, leur prise en charge, quel que soit le territoire concerné, étant confiée aux conseils départementaux dans le cadre de leur compétence « prise en charge des mineurs isolés ».
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 2017, il n’avait pu être constaté dans l’exercice précédent les 528 M€ de droits ALF de 2015 versés en 2016. Ils correspondaient à des droits comptabilisés en décembre 2015 mais payés en janvier 2016 et également à des indus et des rappels sur droits 2015 régularisés au cours de l’année 2016 et étaient alors pris en charge par le FNPF85 et non par le FNAL. Au titre de la gestion 2017, l’intégralité des droits constatés, quelle que soit l’année de rattachement est prise en charge par le FNAL ce qui explique le montant des prestations 2017 de 18,37 Md€ correspondant peu ou prou au montant des prestations 2016 de 17,93 Md€ (déduction faite alors des 528 M€ pris en charge par le FNPF).
 
@@ -653,7 +620,6 @@ Le montant de crédits consommés du programme 135 s’établit à 567,41 M€ e
 [^85]: 85 Fonds national des prestations familiales géré par la CNAF. 86 INSEE, enquête Emploi. Taux de chômage trimestriel au sens du Bureau International du Travail en France (hors Mayotte) – troisième trimestre 2017 provisoire.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 35 -->
 
 La consommation du programme provient, pour plus de 78 %, de l’action 1 « Construction locative et amélioration du parc88 », l’action 4 (règlementation de l’Habitat, contentieux DALO) comptant pour plus de 7 % des crédits exécutés, tout comme l’action 7 « Urbanisme et Aménagement », qui porte notamment les crédits issus des Contrats de Plan Etat-Régions. Cette action 7 porte l’économie structurelle issue de la suppression du dispositif d’aide aux maires bâtisseurs, pour lequel la LFI prévoyait 64,4 M€ en AE et 22,45 M€ en CP (hors réserve de précaution). En cours de gestion, ce dispositif a été suspendu, en raison des contraintes générales pesant sur le budget 201789. Les crédits de paiements versés en 2017 correspondent aux restes-à-payer dus au titre de 2016, pour 16,63 M€ de CP, et aux sommes dues suite au recours gracieux déposés90, pour un total de 17,46 M€ en CP. Pour rappel, ce dispositif prévoyait en 2016 une aide forfaitaire de 1320 €/logement social construit, pour les communes en situation de rattrapage de leurs obligations « SRU » mais n’étant toutefois pas en constat de « carence ». Au final, ce dispositif n’aura existé que le temps de deux exercices budgétaires (2015-2016), et aucune évaluation n’aura été porté sur son efficience.
 
@@ -662,7 +628,6 @@ En ce qui concerne les dépenses d’aides à la pierre, qui composent la majori
 [^87]: 87 Le décret d’avance du 2 juin 2016 augmentait de 150 M€ les crédits de l’action 4 du programme 135 et annulait la même somme sur l’action 1. Ce montant avait été ensuite versé au FART, de manière exceptionnelle. 88 Où l’exécution s’élève à 447, 92 M€ en AE et 480, 51 M€ en CP. 89 D’après la DHUP, des mesures sont à l'étude pour soutenir de manière pérenne l'effort de construction, dans le cadre de la stratégie logement et du groupe de travail relatif à la taxe d'habitation issu de la conférence nationale des territoires. 90 0,39 M€ en AE = CP. 91 Pour rappel, la consommation d’AE était de 442 M€ en 2016. 92 Pour rappel, cette enveloppe budgétaire est issue d’une « dépense fléchée » : elle est alimentée par le produit des majorations du prélèvement financier opéré sur les
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ### 1.4 La soutenabilité budgétaire
 
@@ -677,7 +642,6 @@ Malgré la hausse continue des capacités d’hébergement, dont atteste le grap
 communes déficitaires en logements sociaux et ne respectant pas le rythme de rattrapage imposé par leur triennal (communes carencées SRU). 93 20 000 € par logement en Ile-de-France par exemple. 94 716 logements, dont 287 logements ordinaires et 429 résidences sociales, en 2017 contre 181 logements ordinaires en 2016. 95 Ces places correspondent à des réquisitions de bâtiments entiers (gymnases) dont la capacité théorique est grande mais qui en pratique accueillent un nombre moindre de personnes.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 37 -->
 
 ###### Graphique n° 4 : La hausse continue des capacités d’hébergement des principales structures d’accueil, en milliers de places financées
 
@@ -712,7 +676,6 @@ La documentation des éléments permettant d’objectiver les déterminants de l
 [^96]: 96 Selon la DHUP, « les régions ont participé activement à la mise en place de ce projet en animant un dialogue contradictoire soutenu avec les DDT/UT, mais la traduction au niveau macro-économique n’est à ce jour pas entièrement satisfaisante ».
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : Des coûts marginaux particulièrement élevés entre juin 2016 et juin 2017 pour les nuitées hôtelières (en €)
 
@@ -755,7 +718,6 @@ Selon la DRIHL99 et la DGCS, le phénomène d’urgence et les raisons impérieu
 [^97]: 97 D’autres indicateurs ont pu être en revanche élaborés en Ile-de-France, notamment sur les flux des publics sortant de l’hébergement vers le logement social (environ 1000 personnes par mois). Des consignes ont pu être données aux services pour établir d’autres indicateurs relatifs au ratio de fluidité dans le parc. 98 Ces données ne tiennent donc pas compte des places ouvertes en CAO ou en CHUM (dispositif Migrants, DRIHL). 99 Le préfet de la région Ile de France précise que le coût moyen des nuitées hôtelières en 2016 s’élevait à 5722€ (soit 15,68€ par jour) et à 7069€ (soit 19,37€ par jour) en 2017. Ce qui fonde un coût marginal pour les nouvelles nuitées de 20 921€. Ces données ne sont pas en cohérence avec les coûts constatés en Ile-de-France malgré la part que représente le territoire francilien dans le nombre de nuitées réalisées. En 2017 en Ile-de-France, le coût moyen des nuitées hôtelières s’élève à 18€ sans augmentation de ce coût par rapport à l’année 2016. 100 Travaux de mises aux normes importants, recrutements d’intérimaires, mise en place de gardiennage.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 39 -->
 
 ##### 1.4.2 Un programme 109 stabilisé qui cherche à contenir l’augmentation de la dépense obligatoire
 
@@ -770,7 +732,6 @@ La LFI 2018 prévoit une dotation de 14,25 Md€ pour le programme 109, soit une
 - La création d’une réduction de loyer de solidarité pour les logements conventionnés à l’APL, hors logements-foyers, gérés par les organismes mentionnés à l’article L. 411-2101 du code de la construction et de l’habitation. Le montant et le plafond de ressources pour son bénéficiaire sont fixés par arrêté102. Pour les ménages bénéficiant de l’aide personnalisée au logement, cette réduction de loyer est répercutée à la baisse, à hauteur de 98%103, dans le calcul de l’aide. La mesure entre en application au 1er février 2018 et son rendement est estimé à 800 M€ pour 2018.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 - La mise en extinction, à compter du 1er janvier 2018, du bénéfice des aides personnelles au logement pour les accédants à la propriété. Une dérogation reporte cette extinction au 1er janvier 2020 pour les ménages qui accéderaient dans l’ancien en zone III à l’aide d’un prêt conventionné à l’APL. Le rendement attendu de la mesure est d’environ 50 M€ en 2018.
 
@@ -787,7 +748,6 @@ En 2016, la DHUP avait réalisé une « enquête » visant à évaluer l’impac
 [^101]: 101 Les offices publics de l’habitat, les sociétés anonymes d’habitation à loyer modéré, les sociétés anonymes coopératives de production, ou d’intérêt collectif, d’habitations à loyer modéré et les fondations d’habitations à loyer modéré. 102 Arrêté NOR TERL1801551A. 103 Décret NOR TERL1801557D. 104 Décret n° 2017-1859 du 29 décembre 2017.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 41 -->
 
 Loin de poser un enjeu de soutenabilité budgétaire à court terme, le programme 135 se caractérise par un retrait des crédits budgétaires en provenance de l’Etat, la majeure partie du financement des aides à la pierre étant portée, de manière de plus en plus significative, par le monde HLM lui-même :
 
@@ -820,7 +780,6 @@ Au final, en 2017, sur les 384,86 M€ de CP consommés au titre des aides à la
 [^105]: 105 Ces derniers ont versé, en 2016, plus de 50 % des aides à la pierre attribuées par l’Etat et le FNAL. Les données de 2017 ne sont pas encore disponibles en mars 2018. Cette part a tendance à diminuer au cours de la période 2013-2016, comme en témoigne l’annexe 7 du présent rapport.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### Graphique n°7 : origine des crédits d’aides à la pierre « classiques »
 
@@ -841,7 +800,6 @@ crédits FDC "frais" 2017 (184,89 M€)
 Source : Cour des comptes à partir des données d’exécution du programme 135 de la DHUP.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 43 -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -860,7 +818,6 @@ Les chiffres et les commentaires adossés sont présentés sur le fondement des 
 [^106]: 106 Nom du programme modifié en 2017 sans explication particulière recueillie auprès des services ou du CBCM. Si ce n’est que le programme 337 disparaît en tant que tel en 2018 pour être intégré au programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t137 pages=44 -->
 - **Titre** : Tableau n° 4 : Evolution des plafonds d’emploi et des dépenses programmées (T2) du programme 337107
@@ -888,7 +845,6 @@ Entre 2016 et 2017, les crédits de titre 2 alloués au ministère du logement s
 [^107]: 107 Chiffres présentés au périmètre du programme 337.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 45 -->
 
 -la mesure de -18ETPT dans le cadre du transfert des parties de services de l’Etat participant aux missions de gestion du fonds européen de développement en application de la loi MAPTAM108.
 
@@ -903,7 +859,6 @@ L’exécution des crédits du programme 217 fait l’objet d’une analyse dist
 [^108]: 108 Loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles. 109 Le décret porte transfert de crédits pour un montant de 780,74 M€ en titre 2 et de 12 288 ETPT du programme 337 « Conduite et pilotage des politiques du logement et de l’habitat durables » de la mission Egalité des territoires et logement vers le programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » de la mission « Ecologie, développement, mobilité durables »
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Il faut cependant noter que la structure par action-miroir du programme 217 permettra de rendre compte au niveau du rapport annuel de performance (RAP) 2017 de la consommation effective des moyens de chaque ministère (MTES et MCT). Conformément à la recommandation de la Cour de simplifier la maquette budgétaire de la mission en réunissant les programmes 217 et 337 dès le stade de la budgétisation de la LFI 2018, les effectifs œuvrant pour les politiques du programme « Urbanisme, aménagement, logement et habitat » relèveront de l’action 15 du programme 217. Les effectifs « support » du ministère de la cohésion des territoires seront intégrés à l’action 7 du programme 217.
 
@@ -926,7 +881,6 @@ Les dépenses restantes sont adossées également à des marchés dans le cadre 
 [^111]: 111 0,48 % en 2016. 112 Marché dit « HUAS ».
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 47 -->
 
 Pour rappel, les ministères chargés de l’intérieur et du logement ont, chacun, lancé à l’automne 2016, un appel d’offres national destiné pour le premier aux publics migrants et pour le second aux personnes en situation de grande précarité (5 000 places pour chaque marché). S’agissant de l’hébergement d’urgence, le marché dit « HUAS » géré par la DGCS a pour objectif d’ouvrir une offre supplémentaire113, mobilisable de manière alternative à l’offre de nuitée hôtelière, qui ne constitue pas une réponse satisfaisante, en raison de son coût et de son manque d’accompagnement social. La DGCS, suite à l’appel d’offres, a retenu quatre prestataires permettant l’ouverture de 3 675 places d’hébergement réparties en 11 lots correspondant chacun à une zone géographique. Six lots ont cependant été déclarés infructueux. Au 31 décembre 2017, 3 575 places ont été mises à disposition par les prestataires114. Les crédits à l’engagement global du marché ont été engagés dans leur totalité mais sa liquidation a connu des difficultés notamment pour les deux premiers trimestres non exécutés de la première tranche affermie.
 
@@ -947,7 +901,6 @@ Les dépenses de fonctionnement du programme 135 s’élèvent à 66,28 M€ en 
 [^113]: 113 Ces places visent à accueillir des personnes isolées ou des familles sollicitant le 115, en situation de détresse médicale, psychique ou sociale, quelle que soit leur situation administrative. Il ne s’adresse pas aux demandeurs d’asile qui sont orientés par l’OFII et ont vocation à rejoindre le dispositif national d’hébergement des demandeurs d’asile. 114 Ces places d’hébergement d’urgence sont installées dans le diffus (appartements) ou regroupées dans des résidences hôtelières à vocation sociale (RHVS).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 - 6,5 M€, pour les dépenses de l’action 7 « Urbanisme et
 
@@ -974,7 +927,6 @@ La LFI 2017 prévoyait un montant de dépenses de fonctionnement supérieur à 7
 [^115]: 115 La loi n° 2007-290 du 5 mars 2007 instituant le droit au logement opposable a en effet prévu un contentieux spécifique pouvant être introduit par les foyers reconnus comme « prioritaires » pour un droit au logement, auquel l’Etat ne peut proposer de solution de relogement adapté. Une astreinte, prononcée par le juge administratif, peut alors être imposée par l’Etat, le montant total des condamnations pécuniaires étant reversé au profit du FNAVDL. 116 Année d’apurement d’une partie du stock d’astreintes liquidées par les tribunaux administratifs en 2015. 117 Données fournies par la DHUP, sur la base des statistiques adressées par la Direction de la prospective et des finances du Conseil d’Etat.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 49 -->
 
 ### 2.3 Les dépenses d’intervention
 
@@ -993,7 +945,6 @@ Parmi les autres dépenses de guichet, se trouvent les dépenses de l’action 1
 [^119]: 119 Comme en 2016, le ministère gestionnaire et le CBCM ne partagent pas la même appréciation concernant le classement des dépenses de ce programme.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Les seules dépenses « réglementées » du programme portent sur les financements consacrés aux CHRS, en raison de leur mode de financement fondé sur une tarification spécifique et réglementée.
 
@@ -1030,7 +981,6 @@ En termes de « catégories de dépenses », l’année 2017 est marquée par l�
 Ainsi, alors que les dépenses d’aides à la pierre ou d’aménagement sont prévues dans des contrats pluriannuels conclus avec les partenaires de l’Etat (conventions de délégations, CPER, convention Etat-FNAP, etc.), elles sont catégorisées comme des « dépenses discrétionnaires ». Ces engagements pluriannuels ne sont d’ailleurs pas honorés de manière exhaustive : via des avenants annuels, l’Etat revient ainsi sur le montant des engagements prévus, afin d’en diminuer le plus souvent le montant.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 51 -->
 
 ###### Graphique n° 8 : Les dépenses d’intervention du programme 135 en 2017
 
@@ -1053,7 +1003,6 @@ Les dépenses du programme 109 et notamment de son action 1 relèvent de dépens
 [^120]: 120 Loi n°2017-1775 du 28 décembre 2017. 121 Le seuil de non-versement des aides est ramené de 15 € à 10 € afin d’éviter l’exclusion de bénéficiaires actuels du dispositif du fait de la mesure d’abattement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Les prévisions de dépenses et recettes du FNAL sont établies par la CNAF puis reprises par la DHUP. Les dépenses du FNAL sont constituées des remboursements à l’ACCOSS des allocations logement qui, bien que rebudgétisées, continuent à être versées par les CAF. Pour rappel, les prévisions de dépenses d’allocation logement établies par la CNAF à l’été 2016 pour le PLF 2017 indiquaient 8, 50 Md€ pour l’APL, 5, 22 Md€ pour l’ALS et 4, 38 Md€ pour l’ALF. Les prévisions inscrites au PAP 2017 et les montants d’exécution connus à ce stade confirment plutôt la fiabilité globale de la programmation rendue par l’agence centrale des organismes de sécurité sociale (ACOSS) et par la caisse centrale de la mutualité sociale agricole (CCMSA). CNAF. Ainsi, le PAP 2017 envisageait bien une augmentation des APL, certes moindre que les prévisions d’exécution (8,34 Md€, pour 8,43 Md€ en exécutés122 soit + 90 M€), une augmentation des ALS (5,22 Md€ au PAP 2017 et +3 M€ en prévision d’exécution) et une baisse de l’ALF (4,40 Md€ au PAP 2017 et – 45 M€ en prévision d’exécution). Frais de gestion inclus, et compte tenu des réformes introduites en 2017, la prévision d’exécution des dépenses d’allocations logement se montre moins favorable que les prévisions initiales de + 4 M€ (hors 3 M€ de régularisation d’AL virtuelles sur les prévisions de charges 2017).
 
@@ -1064,7 +1013,6 @@ Au final, la dotation d’équilibre au FNAL versée par le programme 109 a vu s
 [^122]: 122 Exécution provisoire au 8 janvier 2018-données DHUP. Cette prévision ne correspond pas à l’exécution définitive, les données comptables relatives à l’aide personnalisée au logement versée par la CCMSA en décembre 2017 n’étant pas connues au moment de la réalisation de cette prévision, de même que les montants définitifs des recettes de cotisations employeurs. 123 Données CHORUS programme 109 action 1.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 53 -->
 
 160 M€ entre 2016 et 2017. Cette situation s’explique par la hausse plus importante des dépenses d’allocations logement, remboursées par le FNAL à l’ACCOSS, que des recettes extrabudgétaires du FNAL. L’introduction des mesures d’économies124 et l’ouverture en LFR d’une dotation complémentaire ont permis de ne pas dégrader sensiblement la dette du FNAL vis-à-vis des régimes sociaux (estimée à 261 M€ à l’heure actuelle au 31 décembre 2017).
 
@@ -1079,7 +1027,6 @@ L’article L.342-2 du CCH confère à l’ANCOLS la mission de contrôler et d�
 [^124]: 124 de l’ordre de 140 M€ qui ont été ramenées à 78 M€ après le glissement calendaire au 1er octobre 2017 des mesures d’abattement de cinq euros des aides personnelles au logement et la remontée des seuils de non versement de ces aides.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ##### 2.4.2 L’agence nationale de l’habitat (Anah)
 
@@ -1094,14 +1041,12 @@ Le principal enjeu concernant les ressources de l’Anah est lié à la volatili
 La participation des énergéticiens via le rachat de Certificats d’économie d’énergie (CEE), dans le cadre du programme « Habiter mieux » est réalisée conformément à la convention du 21 juillet 2016. Les trois obligés EDF, ENGIE et TOTAL ont versé à l’agence 37,4 M€, le complément provenant de la participation d’EDF au programme sur les copropriétés fragiles. A compter de 2018, l’Anah négociera en bilatéral avec chaque énergéticien leur participation au programme « Habiter Mieux ». La contribution de l’enveloppe spéciale « transition énergétique » exceptionnelle s’est élevée à 50 M€ en 2017. Elle ne sera pas renouvelée en 2018. La contribution de la Caisse nationale de solidarité pour l’autonomie (CNSA), prévue à hauteur de 40 M€, a été ramenée à 20 M€.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 55 -->
 
 Ce montant est reconduit en 2018. La contribution d’Action Logement a été fixée dans la convention du 15 février 2015 entre l’Anah et l’Union des entreprises et des salariés pour le logement (UESL) à 100 M€ par an sur la période 2015-2017, mais l’Anah a bénéficié d’une avance en 2016 de 50 M€. Cette contribution ne sera en principe pas renouvelée en 2018.
 
 À noter qu’en 2018, l’agence bénéficiera d’une contribution du programme 135. La période d’investissement du FART arrive à échéance le 31 décembre 2017 et il a été décidé que l’aide à la solidarité énergétique versée à partir de ce fonds serait fusionnée au sein des aides distribuées sur le budget de l’Anah, afin d’assurer la continuité du programme « Habiter mieux ». En 2018 et en application de l’avenant n°4 du 19 décembre 2017 à la convention du 14 juillet 2010 entre l’Etat et l’Anah relative au PIA, le FART accompagnera la montée en puissance du programme « unifié » en mobilisant le reliquat des crédits non engagés au 31 décembre 2017 (estimé à 30 M€ lors de l’établissement du budget initial et figurant dans la ligne « Reversements de subventions et divers », mais qui atteindra finalement près de 57 M€). Néanmoins, conformément à l’avenant n°4 du 9 décembre 2017 à la convention Etat/Anah relative au PIA, les crédits qui n’auront pas été engagés par l’Anah fin 2018 seront reversés au budget de l’Etat.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t125 pages=56 -->
 - **Titre** : Tableau n° 7 : Recettes de l’Anah en 2017
@@ -1130,7 +1075,6 @@ Au 31 décembre 2017, le montant des engagements nouveaux au titre du FART en 20
 La caisse de garantie du logement locatif (CGLLS) dont la mission est de garantir les prêts consentis aux organismes de logement social et d’accorder des aides aux organismes en difficulté, est restée financée en 2017 par deux contributions spécifiques (une cotisation principale assise sur les loyers appelés par les bailleurs sociaux et une cotisation additionnelle assise sur le nombre de logements et l’autofinancement net des organismes). Ces cotisations sont versées par les organismes de logement social, et relèvent de la catégorie des impôts et taxes affectés. Depuis 2016, la CGLLS verse au fonds national des aides à la pierre (FNAP) une fraction des cotisations qu’elle recouvre des bailleurs sociaux.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 57 -->
 
 Le budget initial de la CGLLS prévoit l’augmentation de sa contribution au Fonds national des aides à la pierre en 2018 à hauteur de 375 M€ contre 270 M€ en 2017 (+ 105 M€). A cette fin, la loi de finances n° 2017-1837 du 30 décembre 2017 a relevé, dans son article 126, le plafond de la cotisation principale (passage de 2,5 % en 2017 à 5 % en 2018, article L 452-4 du CCH) ) ainsi que les modalités de calcul de la cotisation additionnelle (L 452-4-1 du CCH) rendu possible par l’exception à l’encadrement des affectations d’imposition à des tiers dès lors que les prélèvements financent des actions de mutualisation ou de solidarités sectorielles au sein de leur activité.
 
@@ -1149,7 +1093,6 @@ La convention du 28 septembre 2016 a été modifiée par l’avenant n° 1, adop
 [^125]: 125 Fonds National de développement de l’Offre de Logements Locatifs Très Sociaux.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Si l’Etat reste présent dans la gouvernance du FNAP, notamment au sein de son conseil d’administration126, il se retire progressivement du financement des aides à la pierre, comme le montre l’évolution des recettes de cet opérateur entre 2016 et 2018.
 
@@ -1174,7 +1117,6 @@ Le budget 2017 voté par l’opérateur est le premier budget voté en année pl
 [^126]: 126 Le décret n° 2016-901 du 1er juillet 2016 dispose que le conseil d’administration comprend : cinq représentants de l’Etat, cinq représentants d’organismes intervenant dans le domaine du logement social, cinq représentants du Parlement, des collectivités territoriales et de leurs groupements. 127 Deux recettes ont été en revanche plus dynamiques que prévues : la majoration « SRU », budgétée à 12 M€, qui a été plus élevée en exécution (14,55 M€) ainsi que l’encaissement d’une recette nouvelle, issue de l’application de la loi Egalité et citoyenneté du 27 janvier 2017, pour un montant de 2,17 M€. 128 Considérant que l’Etat s’engage par ailleurs à financer, en LFI 2018, le fonctionnement du GIP SNE, du système d’information dédié et des gestionnaires territoriaux du SI SNE, pour un montant total de 4,85 M€.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 59 -->
 
 Au final, la substitution des crédits budgétaires par les crédits extrabudgétaires devrait s’accentuer en 2018, avec la participation d’Action Logement au budget du FNAP.
 
@@ -1238,7 +1180,6 @@ Concernant les dépenses de l’opérateur, elles s’effectuent en cinq lignes 
 L’exercice de programmation du FNAP s’effectue dans le cadre du Fonds n°2, qui a vocation à solliciter auprès de l’Etat l’ouverture « d’AE préalables » visant à répartir, sur les territoires, le montant des engagements nouveaux que pourront accorder les services déconcentrés. Dans le cadre du budget 2017, cinq scenarii de répartition entre les BOP régionaux avaient été envisagés. Le scenario adopté conduit à s’appuyer à 75 % sur la méthode de répartition 2016, mais en pondérant l’enveloppe budgétaire de 20 % en fonction de la tension non frictionnelle de la région, et de 5 % en fonction du taux de pauvreté. Par ailleurs, l’évolution de l’enveloppe allouée doit être limitée à + ou – 10 % par rapport à l’exercice 2016.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 La programmation 2018 a été réalisée dans un cadre rénové. Tout d’abord, un groupe de travail « programmation » s’est réuni à dix reprises sur l’exercice 2017 et a proposé au conseil d’administration une nouvelle méthode répartition129, visant notamment à orienter les aides directes à la production de logements vers les territoires où le coût des opérations est le plus cher et où la demande de PLAI est la plus forte. Au final, 141 097 LLS ont été programmés, dont 40 000 PLAI, 66 353 PLUS, et 34 744 PLS. Ensuite, une nouvelle ligne budgétaire, consacrée aux financements des opérations de démolition en territoires détendus, a été ouverte pour un montant de 10 M€. Enfin, afin de mettre en œuvre les objectifs du plan quinquennal « Le Logement d’abord », une enveloppe supplémentaire de 12 M€ a été ouverte pour le financement d’opérations très sociales.
 
@@ -1249,7 +1190,6 @@ Le FNAP applique la procédure prévue par l’article 5 du décret n°2007-44 r
 [^129]: 129 Selon les informations transmises par la DHUP, elle se fonde sur « l’analyse d’indicateurs sous-jacents de la répartition des enveloppes proposées (méthode des coûts-indexation partielle des montants de subvention sur leurs coûts, complétée de deux critères socio-économiques : demande potentielle de logement des ménages sous plafond PLAI et taux d’effort des ménages allocataires CAF dans le parc privé) et sur les remontées d’objectifs formulées par les régions, dans le cadre du dialogue de gestion et de la concertation locale ».
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 61 -->
 
 ### 2.5 Les programmes d’investissement d’avenir (PIA)
 
@@ -1264,7 +1204,6 @@ En 2017, la mission ETL comportait 53 mesures fiscales rattachées à titre prin
 [^130]: 130 Programme 177 : une mesure principale rattachée sur impôt d’Etat et aucune mesure sur impôts locaux. Programme 109 : deux mesures principales sur impôt d’Etat et une mesure sur impôts locaux. Programme 135 : 47 mesures sur impôts d’Etat et deux mesures sur impôts locaux. 131 Leur coût de 12,58 Md€ représente près de 95,37 % des dépenses fiscales rattachées à titre principal à la mission ETL en 2017.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ##### 2.6.2 La dynamique des dépenses fiscales
 
@@ -1294,7 +1233,6 @@ La diminution du coût global des dépenses fiscales entre 2016 et 2017 s’expl
 De nombreuses dépenses fiscales ne font pas l’objet d’une prévision pour l’année 2017 et en particulier la déduction spécifique sur les revenus 132 Treize dépenses fiscales sont rattachées à titre subsidiaire. 133 Dernières estimations du PAP 2018.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 63 -->
 
 des logements loués sous condition de loyer et de ressources du locataire : dispositif BESSON ancien, (dépense fiscale n°130023 cf.infra)
 
@@ -1307,7 +1245,6 @@ En contrepartie, plusieurs dispositifs fiscaux ont vu leur coût réévalué en 
 - Le coût de l’application d’un taux de 10% pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien, autres que ceux mentionnés à l’article 278-0 ter du code général des impôts portant sur les logements achevés depuis plus de deux ans augmentent de 90 M€. Selon la DLF, cette croissance s’explique par la bonne santé financière des entreprises du secteur du bâtiment en 2016 (dépense fiscale n°730213). Le coût de la dépense fiscale n° 730213 a été estimé :
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 - à 3 280 M€ en 2015 et à 3 280 M€ en 2016 en PLF 2016 ;
 
@@ -1328,7 +1265,6 @@ Un réajustement à la hausse des dépenses fiscales pour 2017 a été opéré. 
 Ainsi, pour la dépense fiscale n°73021, taux de 10 % pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien […] portant sur des logements achevés depuis plus de deux ans, 134 Modification des zones d’éligibilité du dispositif et période transitoire aménagée.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 65 -->
 
 l’estimation du coût pour 2017 était de 3,41 Md€ alors que son estimation par le PAP 2018 est de 3,54 Md€ au titre de 2017 et de 3,64 Md€ au titre de 2018, soit une augmentation de 130 M€ au titre de 2017. L’hypothèse pour le chiffrage 2017 au PLF 2017 pariait sur une stabilité de l’activité et du chiffre d’affaires du secteur du bâtiment. Le PLF 2018 intègre une hypothèse de hausse du chiffre d’affaires. Concernant la mesure fiscale n°730210, relative au taux de TVA réduits pour certaines opérations d’amélioration, d’aménagement, et d’entretien des logements sociaux et assimilés, son coût 2017 a été réévalué entre le PLF 2017 et le PLF 2018 de 1 800 M€ à 2 155 M€. Cette forte augmentation du coût de la dépense fiscale résulte non pas du dynamisme de l’assiette mais de la prise en compte des sociétés d’économie mixte dans le calcul de la dépense fiscale suite aux recommandations formulées par la Cour.
 
@@ -1345,7 +1281,6 @@ Ces gains fiscaux seront cependant contrebalancés par la hausse attendue du co�
 [^135]: 135 Dépenses fiscales n°730 210, n°730 213 et n°730 223.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Ainsi, les dépenses fiscales réalisées en 2018 pourraient être supérieures à celles réalisées en 2017 pour la mission ETL.
 
@@ -1382,7 +1317,6 @@ Enfin, une dépense fiscale a été créée dans le cadre de la loi n° 2017-285
 - la dépense fiscale n° 550104 relative à l’exonération du droit de partage de 2,5 % pour les actes de partage de succession et les licitations de biens héréditaires survenus entre le 1er janvier 2017 et le 31 décembre 2027 à la hauteur de la valeur des immeubles situés en Corse. Son coût est non chiffré.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 67 -->
 
 Des mesures ont consisté à prolonger le fait générateur de dispositifs sur l’exercice 2018 et au-delà. Il s’agit tout d’abord de la prorogation du dispositif PINEL qui est de nouveau recentré sur certaines zones et qui est prolongé jusqu’au 31 décembre 2021136. Le PLF 2018 estimait à 7,4 Md€ le coût de la prorogation de quatre années du dispositif PINEL produisant ainsi des effets jusqu’en 2035.
 
@@ -1401,7 +1335,6 @@ De nouvelles mesures fiscales pour 2018 ont également un effet sur le secteur d
 [^136]: 136 Article 68 de la loi n°2017-1837 du 30 décembre 2017 de finances pour 2018. 137 Crédit d’impôt pour la transition énergétique rattaché à titre subsidiaire au programme 135. 138 Article 79 de la même loi. 139 Chaudières à haute performance énergétique utilisant le fioul, les volets isolants, les portes d’entrée et les vitrages autres que simples.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 La location meublée non professionnelle (LMNP) bénéficie d’un rehaussement du plafond de ressources foncières déclarables dans le cadre du régime dit « micro-BIC » (70 000 € au lieu de 33 200 €)140.
 
@@ -1426,7 +1359,6 @@ L’annexe au PLF 2018, « Rapport évaluant l’efficacité des dépenses fisca
 [^140]: 140 Article 22 de la même loi.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 69 -->
 
 sans jamais entrer dans la véritable évaluation, ni l’étude d’impact des dispositifs et des propositions de modification en la matière.
 
@@ -1443,7 +1375,6 @@ La Cour renouvelle la recommandation émise de façon récurrente au cours des d
 Conformément aux observations formulées dans le cadre du référé n° S2017-1737 relatif aux dépenses fiscales en faveur du logement social, elle recommande de supprimer les dépenses fiscales dont l’efficience n’aurait pas été démontrée, notamment les mesures d’exonération de l’impôt sur les sociétés en faveur du secteur du logement social et le régime d’exonération de la taxe foncière sur les propriétés bâties en faveur du secteur immobilier social.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -1462,7 +1393,6 @@ Cependant, cet exercice a été conduit sur la base d’une reconduction d’un 
 [^141]: 141 Estimation fiabilisée des besoins de la DRIHL établie à hauteur de 738,1 M€ : la DRIHL estime ainsi qu’un manque de 66 M€ existe en dotation « socle ». 142 Elles s’élèvent à plus de 7 000 places, par exemple, pour la seule DRIHL. 143 Le montant des « charges-à-payer » du programme 177 ne serait que de 23 M€ selon la DGCS (source Chorus).
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 71 -->
 
 ##### 3.1.2 Le principe d’annualité budgétaire
 
@@ -1481,7 +1411,6 @@ Le taux de consommation annuelle des crédits disponibles du programme 135 s’�
 144Le programme 177 a bénéficié, dans le cadre de l’arrêté du 27 avril 2017, de reports 2016 sur 2017 sur fonds de concours (240 391 €) dans le cadre du fonds pour le retour LAO Taverny, compris dans le montant total de reports mentionné. 145Gel des crédits ouverts au titre des reports généraux le 29 mars 2017 par tamponné n°28, pour un montant de 0,68 M€ en AE et 2,36 M€ en CP. 14699,98 % en AE et 99,97 % en CP selon les données Chorus INFBUD 40 transmises par la DHUP.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 l’exercice budgétaire annuel. Ainsi, l’exécution sur le programme 135 porte-elle, pour une partie significative, sur la consommation des fonds de concours attribués en 2016 et reportés en début de gestion 2017. Les reports de crédits de 2016 à 2017 concernent d’ailleurs quasi exclusivement des crédits issus de fonds de concours, les reports de crédits « budgétaires » étant limités (6,22 M€ de CP au titre de l’aide aux maires bâtisseurs principalement), gelés puis annulés147.
 
@@ -1498,7 +1427,6 @@ La consommation « d’aides à la pierre » du programme 135 s’inscrit en ré
 [^147]: 147 0,7 M€ en AE par arrêté de report du 30 janvier 2017, au titre des crédits affectés et non engagés les années antérieures (AENE) ; 15 000 € en AE/CP au titre de la réserve parlementaire et 6 220 214 € de CP au titre de l'aide aux maires bâtisseurs par arrêté de report du 29 mars 2017. Ces crédits ont été gelés le 3 avril au programme puis annulés dans le cadre du décret n°2017-1182 du 20 juillet 2017 portant ouverture et annulation de crédits à titre d’avance.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 73 -->
 
 366,12 M€ en AE/CP148 et correspond exactement aux dépenses exécutées du FNAP en 2017149.
 
@@ -1526,7 +1454,6 @@ Les deux tableaux ci-après synthétisent ces mouvements pluriannuels et montren
 [^148]: 148 Réintégration faite des 11,64 M€ d’AE dues au titre de la première tranche de paiement en 2017 des opérations nouvelles engagées en 2016 par le FNAP (5 % de 232 M€, selon les clefs de paiements convenues). L’arrêté du 10 novembre 2017, pris en compte tel quel dans Chorus, n’intègre pas cet aspect qui a été revu par la DHUP et le CBCM. 149 Le différentiel de 0,5 M€ en AE/CP avec le budget exécuté du FNAP (366,62 M€) étant dû aux dépenses diverses de l’opérateur (frais de fonctionnement, remboursements de pénalités indus à certaines communes au titre de la loi SRU, etc.), soit aux dépenses « hors » versements au programme 135.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ###### Tableau n° 12 : origine de la consommation de CP d’aides à la pierre du programme 135 sur 2017
 
@@ -1554,7 +1481,6 @@ La dynamique des dépenses du programme 177 est, pour partie, la résultante des
 [^150]: 150 En amont du dépôt de la demande d’asile en préfecture, ces personnes relèvent du programme 177, quel que soit le délai de traitement du dossier. Pendant la durée d’instruction de demande d’asile, les individus relèvent du programme 303 et sont en théorie principalement hébergés en Centres d’Accueil des Demandeurs d’Asile (CADA). Une fois la décision rendue, positive (octroi du statut de réfugié) ou négative (débouté du statut de réfugié), les personnes relèvent de nouveau du programme 177, quelle que soit leur situation juridique.
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 75 -->
 
 Ce sujet a conduit les deux Ministères151, de l’intérieur et de la cohésion des territoires, à publier conjointement une instruction relative à « l’examen des situations administratives dans l’hébergement d’urgence » en date du 12 décembre 2017. Cette dernière rappelle que, s’agissant des ressortissants étrangers, le principe d’inconditionnalité de l’accueil s’applique, même en cas de situation irrégulière, mais que cette situation contribue à la saturation du dispositif d’hébergement généraliste. Sans remettre en cause le caractère inconditionnel de l’accueil, cette circulaire engage les préfets à « bâtir localement un dispositif de suivi administratif robuste des personnes étrangères en hébergement d’urgence152 ».
 
@@ -1563,7 +1489,6 @@ La frontière de compétence entre les deux programmes est par ailleurs évoluti
 [^151]: 151 La nécessaire articulation entre les deux programmes a d’ailleurs conduit les services des deux ministères à renforcer leur concertation notamment en raison des objectifs fixés aux services territoriaux de l’Etat en matière de relogement des bénéficiaires de la protection internationale en vertu de la circulaire du 12 décembre 2017 relative au relogement des réfugiés. 152 Des équipes mobiles devraient intervenir dans les structures financées notamment par le programme 177 pour identifier les statuts administratifs et proposer, selon les situations, un parcours vers le logement adapté, un dépôt de demande d’asile, une aide au retour pour les personnes visées par une OQTF, etc. 153 Dans le cadre de la déclaration sur les migrations du 3 mars 2016 lors du 34ème sommet franco-britannique, le Royaume-Uni s’est engagé à verser à la France 22 M€ afin de participer à la sécurité à Calais et d’affecter une partie de ces crédits à l’hébergement et à la relocalisation des personnes. Une enveloppe de 5,7 M€ a été ciblée pour contribuer au financement des CAO. Cette enveloppe n’a jamais été versée au programme 177.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 D’autres enjeux de spécialité budgétaire pourraient d’ailleurs exister sur le public « migrants », concernant la gestion des mineurs isolés. Les CAO pour mineurs isolés (CAOMI) restaient du ressort du programme 177. Cependant, dès 2016, l’orientation des publics concernés vers les dispositifs de droits communs relevant de la compétence des départements (protection de l’enfance et de la famille) a permis de fermer plusieurs structures154. La DGCS note cependant que certains départements refusent désormais d’assumer cette responsabilité financière croissante : certains préfets utiliseraient alors les crédits du programme 177, régulièrement abondés, pour une prise en charge.
 
@@ -1578,7 +1503,6 @@ Les montants inscrits dans Chorus au titre des « charges-à-payer » sont infé
 [^154]: 154 Ces structures temporaires avaient été créées au moment de l’évacuation de la Lande de Calais. Ensuite, les départements n’ont pas repris les CAOMI mais ont placé les jeunes dans les structures d’Aide sociale à l’enfance. Le coût 2016 s’est élevé à 10,6 M€. La dépense 2017 est évaluée à 5,6 M€.
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 77 -->
 
 ###### 3.1.4.1 L’absence d’engagement juridique préalable de la dépense par certaines UO du programme 177
 
@@ -1597,7 +1521,6 @@ Face à cet enjeu, dont l’ampleur n’est pas connue à l’heure actuelle, Ch
 [^155]: 155 Le service fait ne pouvant évidemment pas être certifié, ni la facture émise, faute d’engagement juridique préalable de la dépense. 156 Tableur Excel tenu par le chargé de mission sur la base des remontées des dialogues de gestion locaux entre les CBR et les DRDJSCS.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 3.1.4.2 Programme 135 : un montant de « restes-à-payer » et de « charges-à-payer » à préciser
 
@@ -1614,7 +1537,6 @@ exercice, pour un montant de 192,49 M€160, signifiant que les services déconc
 [^157]: 157 Audit Partenarial portant sur le processus ordonnateur et comptable des subventions « aides à la pierre » du programme 135, action 1, hors délégation de compétences, CGEDD, décembre 2017. 158 Elles correspondent à des dettes certaines inscrites au passif du bilan (comptabilité générale). Il s’agit normalement des charges qui correspondent à des prestations effectuées en matière d’aides à la pierre (par exemple, réalisation de la tranche de travaux annuelles qui devrait donner lieu à versement de l’acompte prévu en CP, mais pour laquelle la facture n’a pas été encore enregistrée par le service prescripteur l’attestation de service fait n’a pas encore été réalisée, la facture n’est pas encore parvenue, etc.). 159 Notion de comptabilité budgétaire : les restes-à-payer correspondent aux autorisations d’engagement consommées et non soldées par un paiement (AE consommées – CP consommés). 160 Ecart entre les restes-à-payer constatés et les restes-à-payer théoriques.
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 79 -->
 
 - La présence d’engagements juridiques « anciens » qui ne seraient pas « nettoyés » par les services des DDT(M), ainsi que l’avance le rapport du CGEDD : concrètement, les AE devenues sans objet, par exemple suite à l’annulation161 ou à la modification d’un programme de construction, ne seraient pas toutes annulées162 ou rectifiées, conduisant à gonfler artificiellement le montant de restes-à-payer au « hors bilan » de l’Etat163. Le contrôle sur échantillon du CGEDD souligne que 60 % d’entre eux sont irréguliers et 40 % pourraient être clôturés. La question se pose alors de savoir si le degré de fiabilité est aussi peu performant sur les engagements plus récents (AE non mouvementées au bout de deux, trois ans).
 
@@ -1625,7 +1547,6 @@ Du point de vue de la gestion publique, des erreurs dans le nettoyage des « AE 
 [^161]: 161 Concrètement, la DHUP prévoit d’ailleurs, dans ses statistiques, un taux de « chute » de 5 % des opérations. Ce taux de chute était intégré dans la clé de décaissement retenue par la DHUP avant création du FNAP, puisque le total des décaissements s’élevait à 95 % des engagements. La clé de décaissement retenue par le FNAP porte sur 100 % des engagements. 162 Les annulations d’AE en 2017 ont représenté environ 50 M€, preuve que certains engagements juridiques sont bien rectifiés, mais également de l’importance de la modification en cours d’exercice de la « vie » des programmes de construction, ce qui rend indispensable une traduction budgétaire dans les systèmes d’informations. 163 La DHUP avait effectué un signalement en mai 2017 auprès des DREAL sur cette question. 164 Départements du 91,94 et 93.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Concernant la DRIHL en particulier, et compte tenu des observations déjà formulées au titre du programme 177, une revue spécifique des règles juridiques et budgétaires, en matière d’engagement et de paiement de la dépense, serait justifiée.
 
@@ -1638,7 +1559,6 @@ Pour le programme 177, la démarche de performance a porté en 2017 sur l’inst
 [^165]: 165 La DHUP tient à jour un échéancier des restes-à-payer, lequel détermine, en application des clefs de décaissements, le besoin annuel en CP de chaque exercice, en fonction des opérations votées avant et depuis l’installation du FNAP. En l’état actuel, si aucune opération nouvelle n’avait été votée en 2018, l’apurement des restes-à-payer sur l’opération antérieure devrait intervenir en 2022. 166 Recommandation n°16 (DRH) du rapport du CGEDD: « Améliorer l’attractivité des postes de la filière budgétaire-comptables en DDT et en CPCM, par une meilleure valorisation de ces métiers notamment en terme de recrutement et de déroulement de carrière ; renforcer le nombre d’autorisation de recrutement locales attribuées dans certaines zones de gouvernance, les gestionnaires comptables étant recrutés essentiellement par cette voie ».
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 81 -->
 
 ###### 3.2.1.1 Un pilotage de la dépense des CHRS accru en 2019, grâce à la systématisation de l’enquête nationale ENC-AHI en 2018
 
@@ -1651,7 +1571,6 @@ Un recours plus important à cet outil devrait cependant être possible en 2018 
 [^167]: 167 Celui-ci fournit des fiches de restitution automatisées, permettant un descriptif de chaque établissement, mais aussi des données agrégées pouvant donner lieu à des comparaisons départementales, régionales et nationales sur les données d’activité (publics, prestations, budgets). 168 81 % des publics accueillis sont des adultes sans enfant, 59 % ont entre 25 et 59 ans. 169 91 % de la ressource des établissements déclarants proviennent du P177. 170 GHAM. 171 Source : PAP 2018 du programme 177. 172 L’enquête ENC se déroule du 1er mai 2017 au 31 mars 2018. 173 15 085 € en 2015, 15 310 € en 2014, 15 583 € en 2013 et 15 658 € en 2012, selon les données de la DGCS. 174 1 200 ont participé à l’enquête sur les 1 717 recensés. Le préfet de la région Ile-de-France rappelle que 83 % des structures de la région participent à cette étude. 175 Les déclarations effectives et finalisées prises en compte ne représentaient que 64 % des déclarations. Par ailleurs, certaines structures n’étaient pas couvertes par le champ de l’ENC-AHI (995 établissements sont pris en compte dans l’ENC).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ###### 3.2.1.2 Une contractualisation sur moyens et objectifs qui demeure difficile à mettre en œuvre (indicateur 2.1)
 
@@ -1662,7 +1581,6 @@ Néanmoins, le résultat de cet indicateur souligne la difficulté persistante �
 [^176]: 176 Nouvel article L 322-8-1 du CASF « Chaque établissement qui est ouvert plus de neuf mois dans l'année remplit chaque année une enquête nationale de coûts relative au secteur de l'accueil, de l'hébergement et de l'insertion, pour le recueil des données relatives à l'année précédente » Le non-respect de cette obligation peut entrainer, en fonction des situations, le non versement de la subvention (pour les établissements « déclarés », la tarification d’office (pour les établissements « autorisés ». 177 Le renforcement de la contractualisation pluriannuelle (finalisation de nouveaux contrats pluriannuels avec les opérateurs du secteur AHI) est une priorité rappelée dans l’instruction du 29 avril 2017 relative à la campagne budgétaire du secteur « accueil, hébergement et insertion » pour 2017.
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 83 -->
 
 ###### 3.2.1.3 Des indicateurs de performance qui témoignent peu de l’augmentation de la pression sur les services
 
@@ -1679,7 +1597,6 @@ Parce qu’ils sont construits sous la forme de ratio, principalement à destina
 [^178]: 178 108 en 2016, contre 94 CPOM en 2015, 65 en 2014 et 54 en 2013. 179 Le PAP 2018 indique que pour le programme 177, l’indicateur le plus représentatif serait celui-ci. 180 La réalisation 2015 était de 31 %. 181 Le PAP 2018 évoque juste, par exemple, l’augmentation de + 114 % de demandes reçues par les SIAO entre 2014 et 2016, sans qu’il soit expliqué d’ailleurs dans quelles proportions cette hausse relève de la pression de la demande ou de la réforme du système (centralisation de la demande par les SIAO).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 L’enquête réalisée par la DGCS via le SI-SIAO devrait permettre de connaître, en 2018, l’augmentation précise de la demande adressée aux SIAO, ces derniers étant censés être les « guichets uniques » des demandes de logement et d’hébergement. Cependant, le postulat selon lequel le SIAO est désormais un « guichet unique » n’est pas vérifié : aucun indicateur ne mesure la part des « hébergements à la porte » (accueil direct par une structure), ni de ceux qui font l’objet d’une information au SIAO. Si toutes les analyses et indicateurs devaient se fonder sur les seules données traitées par le SI-SIAO, il conviendrait formellement de s’assurer, de manière préalable, que le SIAO recueille bien la totalité des demandes. La Cour recommande à ce titre de prévoir un indicateur ou un suivi particulier de ce point.
 
@@ -1698,7 +1615,6 @@ En matière d’aides à la pierre, l’un des indicateurs les plus significatif
 [^182]: 182 Calculée comme étant le rapport du nombre de demandeurs de logement social de la fin de l’année sur le nombre de relogements de demandeurs de l’année n.
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 85 -->
 
 La Cour maintient donc la suggestion formulée lors de la note d’exécution budgétaire précédente : un indicateur qui serait bâti de manière plus simple, mesurant le nombre de nouveaux demandeurs de l’année n et le nombre de nouveaux logements entrés en service dans la même année et les mettant en rapport permettrait de mesurer que la politique de stimulation de la construction par le biais des aides à la pierre permet de répondre à l’évolution de la demande nouvelle. Le second sous-indicateur permettrait de considérer la part de « desserrement » de la demande qui pourrait provenir de l’amélioration du taux de rotation du parc existant.
 
@@ -1709,7 +1625,6 @@ Le volet performance du programme 109 s’est recentré ces dernières années s
 [^183]: 183 Qui correspond au nombre d’emménagements dans les logements locatifs proposés à la location en service depuis au moins un an rapporté au nombre de logements locatifs loués ou proposés à la location depuis au moins un an. 184 Le logement social face au défi de l’accès des publics modestes et défavorisés, janvier 2017. 185 Taux d’effort net (TEN) = loyer + charges locatives - aides au logement / revenus bruts + prestations sociale hors aides au logement.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 L’indicateur de « part des personnes logées dans l’année dans le parc social et provenant d’un centre d’hébergement » figurait déjà dans le programme 177, celui-ci avait par conséquent été supprimé au PLF 2015 du programme 109. L’indicateur relatif au « taux de satisfaction des usagers ayant consulté une association départementale pour l’information sur le logement (ADIL) », supprimé au PLF 2015, représentait des crédits en jeu très faibles et son évolution ne devenait plus perceptible d’année en année.
 
@@ -1724,7 +1639,6 @@ Il pourrait dès lors être envisagé de définir un indicateur de performance d
 [^186]: 186 Projet de lois de financement de la Sécurité sociale. 187 Inspection générale des affaires sociales. 188 Parc locatif public ou dit « social ».
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 87 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -1743,7 +1657,6 @@ Le responsable de programme a mis en place en cours d’année 2017 de nouveaux 
 3) Poursuivre le processus de contractualisation avec les opérateurs du programme 177 et exploiter les résultats de l’enquête nationale des coûts pour mettre en œuvre une politique de convergence tarifaire des structures d’hébergement (DGCS).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Cette recommandation a été mise en œuvre en 2017 pour ce qui concerne les CHRS (hébergement « classique »): les travaux conduits en 2017 devraient permettre une mise en œuvre opérationnelle dès 2018. En effet, la programmation 2018 intègre désormais des tarifs plafond par GHAM selon l'enquête ENC-AHI, dont le renseignement devient obligatoire. Cette évolution tarifaire est accompagnée en parallèle de l’établissement systématique de contrats pluriannuels d’objectifs et de moyens (CPOM) entre l’État et les opérateurs. En revanche, il n’est pas encore prévu d’appliquer cette recommandation pour l’hébergement d’urgence : la recommandation a donc été partiellement mise en œuvre.
 
@@ -1762,14 +1675,12 @@ Recommandation n°5 (DHUP, DLF, DB) : évaluer régulièrement les dépenses fis
 Recommandation n°6 (DHUP) : définir un indicateur de performance des aides personnelles au logement illustrant leur effet solvabilisateur, par une comparaison du taux d’effort médian des ménages locataires et propriétaires-accédants avant et après octroi des aides.
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 89 -->
 
 ##### Annexe n° 1 : Ecarts types entre GHAM des CHRS entre régions
 
 Source : DGCS.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : L’enjeu des restes-à-payer sur le programme 135
 
@@ -1816,7 +1727,6 @@ Sur cette répartition, plusieurs facteurs soulignent la responsabilité des UO 
 - Dans 25 % des cas, la part de responsabilité des UO est difficile à établir au vu de l’enquête DHUP : l’opération aurait été livrée, mais les DDT seraient en attente de pièce : cependant l’organisme n’aurait pas forcément été relancé pour les faire parvenir afin d’obtenir le solde ; l’engagement juridique serait « à clôturer », sans plus de précision.
 
 <!-- p. 91 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 91 -->
 
 Au final, l’absence de « nettoyage » des AE anciennes pourrait concerner entre 20 % et 60 % des AE « anciennes » non mouvementées depuis plus de quatre ans :
 
@@ -1845,7 +1755,6 @@ Source : Cour des comptes, à partir des données DHUP.
 Dans cet ensemble, la DRIHL prend une importance particulière, puisque ces « AE » non mouvementées depuis plus de quatre ans représentent près de 72 % de l’ensemble. Il en ressort que l’absence de justification fournie est plus élevée que la moyenne nationale, et que le manque de CP n’y est clairement pas une raison pouvant justifier de l’absence de nettoyage des AE.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ###### Tableau n° 3 : les motifs d’absence de mouvement sur les AE de plus de 4 ans du BOP 135 de la DRIHL
 
@@ -1874,7 +1783,6 @@ Source : Cour des comptes, d’après les données DHUP.
 L’enquête de la DHUP aura donc permis de confirmer l’existence d’un enjeu de régularité budgétaire : une opération de régularisation budgétaire du montant d’AE ouvertes mais non mouvementées par les UO s’avère nécessaire, au vu du pourcentage d’incertitude qui pèse sur les raisons de cette persistance, mais aussi en raison de la responsabilité non négligeable que détiendraient les services financiers sur le non-nettoyage de ces engagements juridiques.
 
 <!-- p. 93 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 93 -->
 
 <!-- tableau id=p093-t147 pages=93 -->
 - **Titre** : Annexe n° 3 :  Part des délégataires dans la production de LLS
@@ -1892,7 +1800,6 @@ L’enquête de la DHUP aura donc permis de confirmer l’existence d’un enjeu
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : Evolution des coûts moyens et marginaux des capacités d’hébergement d’urgence entre 2016 et 2017 en €
 
@@ -1949,19 +1856,16 @@ L’enquête de la DHUP aura donc permis de confirmer l’existence d’un enjeu
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 95 -->
 
 Sur l’exploitation de ces données, il convient de souligner que le calcul de la capacité des places s’effectue via l’enquête AHI, au mois de juin de chaque exercice, tandis que le niveau d’exécution de crédits est constaté au 31 décembre de l’année ; par ailleurs, la DRIHL indique que « L’année 2016 a été marquée par les ouvertures progressives de places en CAO : la plupart des régions ont imputé les crédits sur les lignes HU hors CHRS, alors que ces places ne font pas parties du parc pérenne ». Enfin, la DGCS souligne que les places ouvertes par la DRIHL dans le cadre du plan Migrants (places en CHUM notamment) ne sont pas comptabilisées dans le parc pérenne.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : Consommation mensuelle d’AE et de CP des BOP 177
 
 Source : Graphiques fournis par le CBCM du ministère de la santé et des affaires sociales.
 
 <!-- p. 97 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 97 -->
 
 <!-- tableau id=p097-t169 pages=97 -->
 - **Titre** : Annexe n° 6 :  Le financement de nouvelles opérations de LLS en 2017
@@ -2006,7 +1910,6 @@ Source : Graphiques fournis par le CBCM du ministère de la santé et des affair
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 <!-- tableau id=p098-t160 pages=98 -->
 - **Titre** : Annexe n° 7 :  Liste des dépenses fiscales majeures rattachées à la mission ETL en 2017 (coût supérieur à 100 M€)
@@ -2041,7 +1944,6 @@ Source : Graphiques fournis par le CBCM du ministère de la santé et des affair
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 99 -->
 
 ##### Annexe n° 8 : Les fonds sans personnalités juridiques sur le périmètre de la mission ETL
 
@@ -2066,7 +1968,6 @@ Le produit des cotisations employeurs n’est pas plafonné, le FNAL pouvant êt
 Dans le cadre du Programme d’investissements d’avenir (PIA), le Gouvernement a décidé de réserver des crédits au Fonds d’aide à la rénovation thermique des logements privés (FART) et signé une convention avec l’Anah le 14 juillet 2010 pour lui confier la gestion de ce fonds. Le FART est uniquement alimenté par des crédits issus du PIA, étant précisé qu’aucun nouvel engagement ne sera pris par le FART postérieurement au 31 décembre 2017. L’avenant n°4 à la convention du 14 juillet 2010 prévoit qu’au titre de l’exercice 2018, les financements prévus pour accompagner le développement de la nouvelle prime « Habiter mieux » mentionnés au 2.3.3. font l’objet d’un transfert trimestriel à l’Anah sur la base d’un récapitulatif des engagements effectués sur les aides du programme « Habiter Mieux ».
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ###### Le Fonds de garantie de prêts au logement social
 
@@ -2085,6 +1986,5 @@ Le fonds précité n’est pas un fonds autonome géré par la CGLLS pour le com
 La Société de gestion des financements et de la garantie à l’accession sociale (SGFGAS) assure, pour le compte de l’État, le suivi et le contrôle des prêts à l’accession sociale, des prêts conventionnés, des prêts à taux zéro et de l’épargne-logement. La SGFGAS dispose de la personnalité morale puisqu’il s’agit d’une société anonyme dont les statuts sont approuvés par décret ; deux commissaires du gouvernement (un représentant du ministre chargé de l’économie et un représentant du ministre chargé du logement) assistent au conseil d’administration avec droit de veto sur les décisions affectant l’engagement financier de l’État.
 
 <!-- p. 101 -->
-<!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 101 -->
 
 Dans le périmètre du ministère, existe également le fonds d’urgence en faveur du logement (FUL) créé par l’article 12 de la loi de finances rectificative du 30 décembre 2008 et placé par le même article auprès de la Caisse des dépôts et consignations. Le FUL a été activé une seule fois depuis sa création suite à une tornade intervenue sur la commune d’Hautmont (59) : le dernier versement est intervenu en date du 19 juillet 2013.

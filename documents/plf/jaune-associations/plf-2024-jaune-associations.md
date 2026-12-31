@@ -76,7 +76,6 @@ D’autre part, la liste des crédits attribués diffusée dans un format élect
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2024 Effort financier de l’État en faveur des associations Orientations stratégiques 7 -->
 
 ## Orientations stratégiques
 
@@ -97,7 +96,6 @@ La deuxième série d’axes de travail du Gouvernement portera sur le développ
 Favoriser l’engagement passe enfin par le fait de faciliter le quotidien des associations en permettant la tenue d’instances et de consultations par voie électronique, d’étendre le mécénat de compétence aux entreprises de moins de 5 000 salariés et de le développer dans la fonction publique dans le cadre expérimental fixé par la loi relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Effort financier de l’État en faveur des associations Orientations stratégiques PLF 2024 -->
 
 ### Analyse statistique de l’effort financier de l’État en faveur des associations
 
@@ -121,7 +119,6 @@ Un peu plus de 109 500 versements aux associations au niveau des programmes con
 70,6 % des versements aux associations au niveau des programmes sont des subventions et leur montant représente 77,3 % des montants versés, soit 8,5 milliards d’euros. Les prestations de services s’élèvent à 491 millions d’euros, soit 4,5 % du total des montants versés mais correspondent à 23,7 % des versements. Le montant moyen des prestations de service par association est proche de 19 000 euros, mais la moitié des prestations de service sont inférieures à 1 680 euros et 10 % sont supérieures à 21 310 euros.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Effort financier de l’État en faveur des associations Orientations stratégiques 9 -->
 
 <!-- tableau id=p009-t162 pages=9 -->
 - **Titre** : Répartition des versements des programmes aux sièges des associations ou à leurs établissements par tranche de montant verse
@@ -145,12 +142,10 @@ Un peu plus de 109 500 versements aux associations au niveau des programmes con
 72,1 % de l’ensemble des versements aux associations au niveau des programmes sont constitués de montants inférieurs à 20 k€. Le montant de ces versements aux associations au niveau des programmes compte pour 3,6 % dans le montant total des versements aux associations. À l’opposé, 9,7 % des versements aux associations au niveau des programmes sont constitués de montants supérieurs ou égaux à 100 k€ (3,3 % sont mêmes constituées de montants supérieurs à 500 k€) et représentent 88,6 % du montant total des versements aux associations au niveau des programmes (74,6 % pour les versements supérieurs ou égaux à 500 k€). La part des versements de subventions dont le montant est inférieur à 20 k€ est un peu plus faible (66,9 %) et 12,3 % des versements de subventions sont supérieurs ou égaux à 100 k€. Le montant moyen des versements de subventions (110 200 €) est ainsi légèrement supérieur à celui de l’ensemble des versements (100 600 €).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Effort financier de l’État en faveur des associations Orientations stratégiques PLF 2024 -->
 
 #### Répartition des versements au niveau des programmes
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Effort financier de l’État en faveur des associations Orientations stratégiques 11 -->
 
 <!-- tableau id=p011-t148 pages=11-12 -->
 - **Titre** : Répartition des montants versés par politique publique
@@ -195,7 +190,6 @@ Un peu plus de 109 500 versements aux associations au niveau des programmes con
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Effort financier de l’État en faveur des associations Orientations stratégiques PLF 2024 -->
 
 La segmentation des versements par mission du budget de l’État, ainsi qu’aux programmes budgétaires correspondants, témoigne de leur articulation avec les politiques publiques mises en œuvre. Leur classement par ministère n’a pas été retenu dans la mesure où les changements de périmètres ministériels compliquent la lecture des données.
 
@@ -204,7 +198,6 @@ Comme l’indique le tableau ci-dessus, cinq missions du budget général se dé
 Concernant les subventions, cinq missions du budget général se détachent en ce qui concerne le montant versé aux associations par l’État sont « Égalité territoire », avec 2237 M€, « Enseignement » (1165 M€), « Immigraton, asile et intégration » (981 M€), « Solidarité, insertion » (882 M€) et « Travail et emploi » (708 M€). Ces cinq missions représentent 70 % du total de subventions versées en faveur des associations et 24 % du nombre de versements de subventions.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Effort financier de l’État en faveur des associations Orientations stratégiques 13 -->
 
 #### Répartition géographique des associations ou de leurs établissements bénéficiaires
 
@@ -238,7 +231,6 @@ Les associations dont le siège ou un établissement est situé en Île-de-Franc
 Globalement, les versements sont principalement localisés au lieu du siège social. Elle dépend en réalité du territoire où l’association exerce son activité qui peut être bien plus large que le département ou la région du siège social. Ainsi, certaines associations, notamment parmi les plus important récipiendaires, disposent de leur siège social en région Île-de-France alors que leurs activités se déroulent sur l’ensemble du territoire national, voire au-delà.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Effort financier de l’État en faveur des associations Orientations stratégiques PLF 2024 -->
 
 ### Fonds pour le développement de la vie associative
 
@@ -257,24 +249,20 @@ Au titre du soutien à la formation des bénévoles plus de 2 000 associations 
 Les secteurs soutenus pour la formation des bénévoles sont les suivants :
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Effort financier de l’État en faveur des associations Orientations stratégiques 15 -->
 
 La répartition territoriale est la suivante :
 
 S’agissant du fonctionnement général d’une association ou de la mise en œuvre de projets ou d’activités qu’une association a créés dans le cadre du développement de nouveaux services à la population, 14 294 associations et 15 131 actions (une association peut présenter plusieurs demandes) ont été soutenues.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Effort financier de l’État en faveur des associations Orientations stratégiques PLF 2024 -->
 
 Les secteurs soutenus pour sont les suivants :
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Effort financier de l’État en faveur des associations Orientations stratégiques 17 -->
 
 La répartition territoriale est la suivante :
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Effort financier de l’État en faveur des associations Orientations stratégiques PLF 2024 -->
 
 ### Liste des dépenses fiscales relatives aux associations
 
@@ -313,10 +301,8 @@ Les dépenses fiscales relatives aux associations sont celles qui peuvent concer
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Effort financier de l’État en faveur des associations Orientations stratégiques 21 -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement PLF 2024 -->
 
 ## Politiques ministérielles de subventionnement
 
@@ -351,7 +337,6 @@ Ces subventions couvrent aussi :
 Le ministère des Armées contribue au financement des associations à travers des subventions participant à la mise en œuvre des politiques publiques de chaque programme concerné, à partir de crédits relevant de programmes de la mission « Anciens combattants, mémoire et liens avec la nation » et de la mission « Défense ».
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement 23 -->
 
 #### Mission « Anciens combattants, mémoire et liens avec la nation »
 
@@ -396,7 +381,6 @@ En 2022, l’effort consacré aux associations s’est élevé à 0,94 M€. L�
 (1,44 M€) s’explique par la diminution de versement de subventions à des associations œuvrant dans le domaine de la normalisation.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement PLF 2024 -->
 
 ##### Programme 178 « Emploi et préparation des forces »
 
@@ -427,7 +411,6 @@ Les associations constituent des partenaires essentiels pour la mise en œuvre d
 Quatorze associations nationales de défense des consommateurs bénéficient de l’agrément prévu par le livre VIII du Code de la consommation. Cinq d’entre elles bénéficient d’une reconnaissance spécifique, prévue aux articles R. 812-1 et suivants de ce code, accordée aux associations les plus actives et les plus représentatives qui en font la demande. Il existe en outre plusieurs centaines d’associations locales de défense des consommateurs, affiliées le plus souvent à l’une des associations nationales agréées, et disposant parfois de leur propre agrément, délivré au niveau départemental.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement 25 -->
 
 ##### Présentation des associations de défense des consommateurs agréées
 
@@ -456,7 +439,6 @@ Par ailleurs, le dispositif de répartition par les associations nationales des 
 Les subventions accordées par la DGE aux associations s’inscrivent dans le cadre de leurs missions d’intérêt général ou d’accompagnement. Il s’agit principalement de subventions de fonctionnement versées via des conventions annuelles.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement PLF 2024 -->
 
 Par ailleurs, des subventions ont été versées à des associations concourant à des actions de politique publique, principalement des actions de politique industrielle visant à améliorer la performance et la compétitivité des filières professionnelles, des actions de promotion touristique et de soutien à l’artisanat.
 
@@ -485,7 +467,6 @@ Les subventions attribuées par la DGFiP (P156) et le Secrétariat général (P2
 Celles allouées par la DGDDI (P302) concernent essentiellement les domaines de la culture, du sport et de l’action sociale. Ainsi, les principales associations bénéficiaires des subventions versées en 2021 sont  : l’œuvre des orphelins des douanes (ODOD), l’association de gestion des résidences des écoles nationales des douanes (AGRENAD), l’association sportive nationale des douanes (ASND), l’association sportive de la direction générale des douanes (ASDGD), l’association pour l’histoire de l’administration des douanes (AHAD), l’union sportive et culturelle de l’école nationale des douanes (USCEND), l’association nationale des anciens combattants des douanes (ANAC) et l’association sportive et culturelle du centre informatique douanier.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement 27 -->
 
 #### IV/ Mission « Transformation et fonction publiques »
 
@@ -526,7 +507,6 @@ Pour la mission « Sport, jeunesse et vie associative », la contribution, au 
 Le MENJ se fixe comme priorité d’aider les associations à porter leur projet associatif. La direction de la jeunesse, de l’éducation populaire et de la vie associative (DJEPVA) apporte un appui aux têtes de réseaux et coordinations (9,3 M€ en 2022) ainsi qu’à la structuration du tissu associatif (36,2 M€ versés aux associations par l’intermédiaire du fonds de coopération de jeunesse et d’éducation populaire – FONJEP - en 2022). Au niveau local, il aide les projets portés par des organismes agréés de jeunesse et d’éducation populaire (9,3  M€ en 2022).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement PLF 2024 -->
 
 Le programme 163 « Jeunesse et vie associative » soutient également les actions de formation organisées par les associations à destination de leurs bénévoles. Il favorise l’émergence de projets ou d’activités créés par les associations au service de la population et répondant aux enjeux territoriaux dans une logique de développement de la vie associative locale.
 
@@ -545,7 +525,6 @@ Il soutient aussi des associations au service de la coopération internationale 
 Aux termes de l’article L811-3 du code de l’éducation, les premières siègent au CNESER ou au conseil d'administration du CNOUS. Les autres relèvent de la qualification d’association étudiante car leurs responsables et gestionnaires sont étudiants, leurs objectifs visent à animer la vie étudiante, leur action est destinée aux étudiants (réalisation de projets civiques, culturels ou de solidarité).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement 29 -->
 
 Les relations partenariales entre le MESRI et ces associations s’appuient en général sur des conventions annuelles ou des conventions pluriannuelles d’objectifs. Même si le dispositif de recherche s’appuie principalement sur le financement de ses opérateurs au travers de subventions pour charges de service public, un certain nombre d’opérations sont exécutées par des associations sur l'action Pilotage de la recherche et de l’innovation du programme 172 avec des objectifs divers dont les principaux sont la promotion de la science à tous les âges et à chaque niveau de la société, l’accompagnement des projets de création d’entreprises (incubateurs) ou la mise en œuvre du dispositif des conventions industrielles de formation par la recherche (Cifre).
 
@@ -568,7 +547,6 @@ La DGAFP contribue au soutien d'associations œuvrant dans ses domaines d’acti
 - La promotion du rôle de DRH de l’État en nouant des partenariats avec des organismes promouvant des démarches innovantes en matière de gestion des ressources humaines de formation professionnelle et d’amélioration des conditions de travail.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement PLF 2024 -->
 
 ### Intérieur et outre-mer
 
@@ -607,7 +585,6 @@ Au niveau national, la délégation à la sécurité routière (DSR) travaille a
 Au niveau local, la DSR accompagne les associations nationales en région et soutient des associations locales au travers d’actions financées par les plans départementaux d’actions de sécurité routière (PDASR) qui sont établis chaque année dans les préfectures.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement 31 -->
 
 ### Justice
 
@@ -630,7 +607,6 @@ Programme 182 « Protection judiciaire de la jeunesse » : la direction de la
 Programme 310 « Conduite et pilotage politique de la justice »  : ce programme participe à la politique du gouvernement en faveur du développement de la vie associative et de l’engagement citoyen, via le versement de subventions, la commande de prestations et plus rarement le règlement des cotisations auprès des associations dont le ministère de la Justice est membre.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement PLF 2024 -->
 
 ### Services du Premier ministre
 
@@ -657,7 +633,6 @@ Le programme 304 subventionne des associations et fédérations œuvrant dans le
 - Dispositif d’aide alimentaire pour faire face aux situations d’insécurité alimentaire, elles-mêmes liées à des situations de pauvreté ou d’exclusion sociale ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Effort financier de l’État en faveur des associations Politiques ministérielles de subventionnement 33 -->
 
 - Qualification des professionnels du travail social qui interviennent auprès des personnes en situation de fragilité ;
 
@@ -678,7 +653,6 @@ Les crédits sont également attribués aux associations de la société civile 
 Voir le texte du ministère de la Transition écologique et de la cohésion des territoires.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Effort financier de l’État en faveur des associations Description de la liste des crédits attribués PLF 2024 -->
 
 ## Description de la liste des crédits attribués
 
@@ -703,7 +677,6 @@ L’administration utilise le service public des données de référence prévu 
 Les établissements situés dans les collectivités d'outre-mer et à l’étranger ne sont pas immatriculés avec un SIRET. Il peut toutefois exister des exceptions.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Effort financier de l’État en faveur des associations Description de la liste des crédits attribués 35 -->
 
 <!-- tableau id=p035-t138 pages=35 -->
 - **Titre** : Interprétation des colonnes dans leur ordre d’apparition de gauche à droite

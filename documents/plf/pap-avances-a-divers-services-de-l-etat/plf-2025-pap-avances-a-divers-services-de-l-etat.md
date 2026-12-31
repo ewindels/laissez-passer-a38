@@ -143,7 +143,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Prêts et avances à divers services de l'État ou organismes gérant des services publics
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -178,7 +177,6 @@ Ce compte de concours financiers retrace :
 Il est débité du montant des avances accordées et crédité des remboursements obtenus.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Présentation stratégique de la mission
 
@@ -217,7 +215,6 @@ L’objectif est le strict respect de la durée initiale pour tous les prêts et
 Enfin, les avances sont accordées à titre principal pour couvrir des besoins de trésorerie de courte durée, inférieure à un an, ou, pour des besoins d’investissement d’organismes divers d’administration centrale ne pouvant s’endetter à plus d’un an, pour une durée de deux ans renouvelable une fois. Les prêts et avances ne sont accordés qu’en contrepartie de l’existence d’une ressource certaine qui assurera leur remboursement.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRESENTATIFS DE LA MISSION
 
@@ -262,14 +259,12 @@ Les prêts accordés entre 2020 et 2022, en complément du financement des inves
 (c) La dette du Fonds pour la société numérique (FSN) dont le montant s’élève à 50 M€ est en cours de rééchelonnement. Alors que la cible était 0, le nombre de rééchelonnements devrait atteindre 1 en 2024.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 Des rééchelonnements sont également en cours de discussion pour les prêts aux exploitants d’aéroports (programme 826) mais le nombre de décisions devant intervenir dans ce domaine en 2024 n’est pas arrêté.
 
 Source des données : Direction générale du Trésor.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -310,7 +305,6 @@ Source des données : Direction générale du Trésor.
 (+ : excédent ; - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -345,7 +339,6 @@ Le montant des recettes attendues en 2025 s’élève à 471,7 M€. Il comprend
 - Un remboursement de 3,9 M€ de la Cité de la Musique au titre de l’avance accordée en 2009, correspondant au montant inscrit dans le nouvel échéancier à la suite de la décision de rééchelonnement de mars 2020.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - Un remboursement de 186,6 M€ du Gouvernement de Nouvelle-Calédonie au titre de deux avances de 100 M€ et 86,6 M€ accordées en 2024 à la collectivité sui generis de Nouvelle-Calédonie afin de couvrir les besoins urgents de trésorerie consécutifs aux émeutes de mai 2024.
 
@@ -380,7 +373,6 @@ Il est également fait l’hypothèse que l’enveloppe d’avance de 100 M€ r
 Ligne n° 4 : Depuis 2005, le Budget Annexe Contrôle et Exploitation Aériens (BACEA) bénéficie de prêts du Trésor. Le remboursement du capital des prêts est étalé sur plusieurs années selon des échéanciers établis chaque année. Les montants de recettes prévus entre 2025 et 2027 correspondent au remboursement par le BACEA d’une partie des prêts octroyés depuis 2013.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 Le montant des recettes attendues en 2025 s’élève à 365,4 M€. Les montants de recettes attendues en 2026 et en 2027 s’élèvent respectivement à 352,1 M€ et 339,3 M€. Compte tenu des avances qu’il est prévu d’accorder en 2024 et en 2025, les recettes prévues au titre des remboursements entre 2025 et 2035 sont détaillées dans le tableau ci-dessous :
 
@@ -426,7 +418,6 @@ De 2020 à 2022, les exploitants d’aéroports touchés par la crise du Covid-1
 ###### Ligne n° 7 :
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 En 2020 et 2021, Île-de-France Mobilités a bénéficié de prêts du Trésor au titre d’un soutien face aux conséquences de l’épidémie de Covid-19. Le remboursement du capital des prêts débute en 2023 et sera étalé jusqu’en 2036 selon les échéanciers établis chaque année au titre des facultés d’amortissement accordées à l’organisme. Le montant de recettes prévu en 2025 s’élève à 40 M€. Les montants de recettes prévus en 2026 et en 2027 s’élèvent respectivement à 60 M€ et à 80 M€. Les recettes prévues au titre des remboursements entre 2025 et 2036 sont détaillées dans le tableau ci-dessous :
 
@@ -455,7 +446,6 @@ Un remboursement de 6 M€ par FranceAgriMer est attendu en 2026 au titre d’un
 Un remboursement de 10 M€ correspondant à la première échéance du prêt accordé à FranceAgriMer dans le cadre du préfinancement du Fonds social européen plus (FSE+) est attendu en 2027.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -489,7 +479,6 @@ Un remboursement de 10 M€ correspondant à la première échéance du prêt ac
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -543,7 +532,6 @@ Un remboursement de 10 M€ correspondant à la première échéance du prêt ac
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
@@ -581,7 +569,6 @@ Un remboursement de 10 M€ correspondant à la première échéance du prêt ac
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -606,7 +593,6 @@ Les conditions de recours à une avance du Trésor tiennent :
 L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fait l’objet d’un vote par le Parlement et d’une décision d’ouverture de crédits par le ministre chargé des finances. Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maximale et le montant des sommes prêtées.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -650,7 +636,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p024-t152 pages=24 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -666,7 +651,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ## Justification au premier euro
 
@@ -682,7 +666,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -712,7 +695,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 ### Justification par action
 
@@ -738,7 +720,6 @@ Le montant de crédits ouverts pour l’exercice 2025 pour le préfinancement de
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -759,7 +740,6 @@ Les avances de moyen terme doivent financer exclusivement des dépenses d’inve
 L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Elle veille, dans la limite de ses prérogatives, au respect des règles d’utilisation des avances du Trésor, notamment leur remboursement à la date prévue. Cependant, elle n’assure pas la tutelle des organismes bénéficiaires de l’avance. Les avances font l’objet de décisions du ministre chargé des finances. Chaque décision détermine le bénéficiaire, le taux de l’avance, sa durée maximale et le montant des sommes avancées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -803,7 +783,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p032-t152 pages=32 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -819,7 +798,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 ## Justification au premier euro
 
@@ -835,7 +813,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -871,7 +848,6 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 ### Justification par action
 
@@ -909,7 +885,6 @@ Ainsi qu’exposé dans la présentation stratégique du présent programme, les
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -934,7 +909,6 @@ Les conditions de recours à un prêt du Trésor tiennent :
 L’Agence France Trésor est chargée de mettre en œuvre les prêts et les avances ayant fait l’objet d’un vote par le Parlement et d’une décision d’ouverture de crédits par le ministre chargé des finances. Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maximale et le montant des sommes prêtées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement du prêt.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -978,7 +952,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les prêts et les ava
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p040-t152 pages=40 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -994,7 +967,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les prêts et les ava
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 ## Justification au premier euro
 
@@ -1010,7 +982,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les prêts et les ava
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1046,7 +1017,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les prêts et les ava
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 ### Justification par action
 
@@ -1072,7 +1042,6 @@ Pour couvrir son besoin de financement, le budget annexe « Contrôle et exploit
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1097,7 +1066,6 @@ La loi de finances rectificative pour 2011 a instauré un mécanisme spécifique
 L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fait l’objet d’un vote par le Parlement et d’une décision d’ouverture de crédits par le ministre chargé des finances.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1141,7 +1109,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p048-t152 pages=48 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -1157,7 +1124,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 ## Justification au premier euro
 
@@ -1173,7 +1139,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1209,7 +1174,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les avances ayant fai
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 ### Justification par action
 
@@ -1235,7 +1199,6 @@ Le montant inscrit correspond à une estimation du plafond permettant de finance
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1256,7 +1219,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les prêts votés par
 Les prêts font l’objet de décisions du ministre chargé des finances. Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maximale et le montant des sommes prêtées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 55 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1295,7 +1257,6 @@ Les prêts font l’objet de décisions du ministre chargé des finances. Chaque
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p056-t152 pages=56 -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -1307,7 +1268,6 @@ Les prêts font l’objet de décisions du ministre chargé des finances. Chaque
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 57 -->
 
 ## Justification au premier euro
 
@@ -1323,7 +1283,6 @@ Les prêts font l’objet de décisions du ministre chargé des finances. Chaque
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1353,7 +1312,6 @@ Les prêts font l’objet de décisions du ministre chargé des finances. Chaque
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 59 -->
 
 ### Justification par action
 
@@ -1374,7 +1332,6 @@ Des crédits ont été ouverts en troisième loi de finances rectificative pour 
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1397,7 +1354,6 @@ Les conditions de recours à un prêt du Trésor tiennent :
 - à la neutralité financière du prêt pour l’État ; cette neutralité étant assurée par la facturation d’un taux d’intérêt au moins égal à celui du titre de dette de l’État de même échéance, conformément à l’article 24 de la LOLF qui prévoit que : « [Les prêts et avances] sont assortis d’un taux d’intérêt qui ne peut être inférieur à celui des obligations ou bons du Trésor de même échéance ou, à défaut, d’échéance la plus proche ». Cet article précise toutefois qu’il peut être dérogé à ce principe de neutralité budgétaire par décret en Conseil d’État. Par exception, le choix d’un taux d’intérêt nul est inscrit dans le protocole liant l’État et IDFM et dans le décret autorisant la dérogation.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 63 -->
 
 ##### Pilotage et acteurs
 
@@ -1406,7 +1362,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les prêts ayant fait
 Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maximale et le montant des sommes prêtées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement du prêt. Un premier remboursement est intervenu en 2023. L’échéancier prévoit des remboursements à un rythme annuel.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1431,7 +1386,6 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 65 -->
 
 <!-- tableau id=p065-t236 pages=65 -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -1457,7 +1411,6 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1473,7 +1426,6 @@ Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maxim
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 67 -->
 
 ### Dépenses pluriannuelles
 
@@ -1509,7 +1461,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -1550,7 +1501,6 @@ La quatrième loi de finances rectificative pour 2020 a ouvert des crédits pour
 ##### MINISTRE CONCERNE : LAURENT SAINT-MARTIN, MINISTRE AUPRES DU PREMIER MINISTRE, CHARGE DU BUDGET ET DES COMPTES PUBLICS
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1571,7 +1521,6 @@ Le programme n° 828 « Prêts destinés à soutenir les autorités organisatric
 ##### INDICATEUR 1.2 : Taux de remboursement des crédits par les AOM bénéficiaires au 31/12/2021, 31/12/2022 et suivant jusqu'à la date limite de remboursement du 31/12/2030
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 71 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1614,7 +1563,6 @@ Le remboursement ne doit intervenir qu’à compter de l’année suivant celle 
 Le rythme de remboursement dépend donc de l’activation de la clause de retour à meilleure fortune. Les créances s’éteindront progressivement jusqu’au 31 décembre 2030.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1627,7 +1575,6 @@ Pour les AOM n’ayant pas débuté leur remboursement, l’étendue des annuit�
 Au total, sur 647 M€ d’avances versées, le capital restant dû s’élève à 584 M€.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 73 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1652,7 +1599,6 @@ Au total, sur 647 M€ d’avances versées, le capital restant dû s’élève 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p074-t236 pages=74 -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -1678,7 +1624,6 @@ Au total, sur 647 M€ d’avances versées, le capital restant dû s’élève 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 75 -->
 
 ## Justification au premier euro
 
@@ -1694,7 +1639,6 @@ Au total, sur 647 M€ d’avances versées, le capital restant dû s’élève 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1724,7 +1668,6 @@ Au total, sur 647 M€ d’avances versées, le capital restant dû s’élève 
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 77 -->
 
 ### Justification par action
 
@@ -1745,7 +1688,6 @@ Les dépenses de ce programme temporaire ayant fait l’objet d’un versement a
 ##### MINISTRE CONCERNE : ANTOINE ARMAND, MINISTRE DE L'ECONOMIE, DES FINANCES ET DE L'INDUSTRIE
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1768,7 +1710,6 @@ Les crédits du programme 830 sont octroyés à FranceAgrimer en tant qu’organ
 L’Agence France Trésor est chargée de mettre en œuvre les prêts ayant fait l’objet d’un vote par le Parlement et d’une décision d’ouverture de crédits par le ministre chargé des finances. Chaque décision détermine le bénéficiaire, le taux du prêt, sa durée maximale et le montant des sommes prêtées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement du prêt.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 81 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1812,7 +1753,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les prêts ayant fait
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p082-t152 pages=82 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -1828,7 +1768,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les prêts ayant fait
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 83 -->
 
 ## Justification au premier euro
 
@@ -1844,7 +1783,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les prêts ayant fait
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1880,7 +1818,6 @@ L’Agence France Trésor est chargée de mettre en œuvre les prêts ayant fait
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 85 -->
 
 ### Justification par action
 

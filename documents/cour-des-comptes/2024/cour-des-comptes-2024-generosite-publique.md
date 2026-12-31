@@ -64,7 +64,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - CHAPITRE III UNE COHÉRENCE D’ENSEMBLE DU CADRE DE LA PHILANTHROPIE À PARFAIRE — p. 67
@@ -105,7 +104,6 @@ Le rapport a été adressé pour contradiction à la direction générale des fi
 Des échanges ont eu lieu avec France générosités, le centre français des fondations et des fonds de dotation, et la compagnie nationale des commissaires aux comptes.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’ordonnance du 23 mars 2022 portant régime de responsabilité unifiée a créé un nouvel article
 
@@ -134,7 +132,6 @@ Les différents contrôles menés attestent également de la prise en compte par
 La pratique de la Cour consiste ainsi à accompagner les organismes vers une plus grande transparence vis-à-vis des donateurs et à donner l’assurance à ces derniers que les dons sont employés conformément à leur volonté. Introduite en 2009, la possibilité d’une déclaration de non-conformité par la Cour, qui ouvre la possibilité pour le ministre chargé du budget de suspendre l’avantage fiscal, n’a été utilisée que cinq fois, principalement en raison de frais de collecte trop élevés et d’information lacunaire ou biaisée des donateurs. En revanche, la Cour formule de manière pratiquement systématique des recommandations à l’occasion de ses contrôles, afin de permettre aux organismes de progresser et assortit son avis sur la conformité, dans un nombre significatif de cas, de réserves.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ###### Des observations qui permettent de dégager un corpus de bonnes et de mauvaises pratiques
 
@@ -167,7 +164,6 @@ Les articles L. 111-29 et L. 111-103 du CJF fondent respectivement le contrôle 
 [^1]: 1 Loi n° 91-772 du 7 août 1991 relative au congé de représentation en faveur des associations et des mutuelles et au contrôle des comptes des organismes faisant appel à la générosité publique. 2 « La Cour des comptes peut contrôler, dans des conditions fixées par décret en Conseil d'État, le compte d'emploi des ressources collectées auprès du public par les organismes visés à l'article 3 de la loi n° 91-772 du 7 août 1991, afin de vérifier la conformité des dépenses engagées par ces organismes aux objectifs poursuivis par un appel à la générosité du public ». 3 « La Cour des comptes peut contrôler, dans des conditions fixées par un décret en Conseil d'État, la conformité entre les objectifs des organismes bénéficiant de dons, legs ou versements ouvrant droit à un avantage fiscal et les dépenses financées par ces ressources, lorsque le montant annuel de ceux-ci excède un seuil fixé par un décret en Conseil d'État ».
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le présent rapport remet en perspective, dans un premier chapitre, le contrôle de la Cour, son périmètre, et l’évolution de la manière dont celle-ci l’a appréhendé au fil du temps. Le deuxième chapitre dégage des lignes directrices sur différents sujets, à partir de l’ensemble des contrôles réalisés depuis 1991. Enfin, le troisième chapitre rend compte de la variété des véhicules juridiques parfois nouveaux qui, en contribuant au dynamisme de la philanthropie en France, s’est accompagnée de certains usages qui mettent en question la cohérence d’ensemble du paysage juridique. La Cour des comptes engage enfin une réflexion sur la pertinence des mécanismes actuels de sanction.
 
@@ -200,7 +196,6 @@ Le champ de compétences de la Cour, initialement défini en 1991 en réaction a
 Au fil du développement du secteur de la philanthropie, le législateur a construit et complété la compétence de la Cour. Celle-ci, sans pour autant être identique à celle qui s’applique à l’emploi des fonds publics, va bien au-delà d’un simple contrôle des comptes et a permis d’aborder des problématiques diverses. L’opinion de la Cour se matérialise, de manière singulière, en une appréciation de la conformité de l’emploi des fonds aux objectifs de l’appel à dons ou à ceux poursuivis par l’organisme, le cas échéant avec des réserves sur des thèmes variés.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### A - Le secteur philanthropique en France
 
@@ -249,7 +244,6 @@ Ce développement avait alors été encouragé par des dispositions fiscales6 et
 [^5]: 5 En 1989, les sommes recueillies correspondaient à environ 1,68 Md€ (dons manuels, mécénat et parrainage, legs et donations). 3,4 millions de foyers étaient recensés comme donateurs par les services des impôts en 1989. 6 Articles 200 et 238 bis du code général des impôts.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Ce mode de développement de l’appel à dons présentait le risque de conduire à financer
 
@@ -290,7 +284,6 @@ Compétente initialement au premier euro, la Cour ne l’est plus, depuis l’or
 [^11]: 11 Dans une insertion au rapport public annuel 2011 sur « les organismes faisant appel à la générosité publique », la Cour rappelait qu’elle avait « toujours eu pour priorité le contrôle du respect de la volonté du donateur », et qu’elle avait « toujours considéré le donateur (…) comme le premier destinataire » de ses travaux « en matière de générosité publique ». Cour des comptes, rapport public annuel 2011, tome II. 12 Par la même occasion, le législateur a mis fin au régime dans lequel la déclaration en préfecture était exigée non pas au regard d’un critère financier, mais en cas d’appel à la générosité du public lors d’une « campagne nationale », notion ne correspondant plus à la réalité des associations qui utilisent désormais majoritairement leur site internet pour promouvoir leur action et solliciter des dons tout au long de l’année.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### 2 - L’instauration d’un « droit de suite » en 1996.
 
@@ -329,7 +322,6 @@ En matière de générosité publique, la Cour est compétente au titre de l’a
 [^14]: 14 Fondations de coopération scientifique (création en 2006) ; fondations partenariales et universitaires (création en 2007) ; fondations hospitalières (création en 2009) ; fonds de dotation (création en 2008) cf. annexe n° 2. 15 La Fondation Areva, 2011, la Fondation Nicolas Hulot pour la nature et l’homme, 2012, la Fondation d’entreprise Vinci pour la Cité, 2013, l’Institut Curie, 2015, la Fondation Louis Vuitton et la Fondation Agir contre l’exclusion, ces deux derniers contrôles ayant été engagés dans le cadre d’une enquête sur le mécénat effectuée à la demande de la commission des finances de l’Assemblée nationale (2018). De nombreux autres contrôles ont été notifiés à la fois au titre des articles L. 111-9 et L. 111-10 du CJF. 16 La Cour n’a donc pas compétence sur les associations cultuelles au sens du contrôle effectué sur l’appel à la générosité du public. Elle conserve cependant une compétence sur ce type d’associations au titre de sa mission générale de contrôle des dons ouvrant droit à avantage fiscal. Par ailleurs, s’agissant des associations dites mixtes qui exercent à la fois des activités cultuelles et non cultuelles (relevant à ce titre de la loi du 2 janvier 1907), la Cour est compétente en matière d’appel à la générosité du public finançant des activités cultuelles, en vertu de l’article 73 de la loi n° 2021-1109 du 24 août 2021 confortant les principes de la République.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 En matière de dons ouvrant droit à avantage fiscal, dont il est rappelé qu’ils bénéficient à toute
 
@@ -384,7 +376,6 @@ Par ailleurs, le règlement emporte un niveau d’exigence accru dans la quantif
 [^18]: 18 Cour des comptes, référé du Premier président, Le compte d’emploi des ressources des organismes faisant appel à la générosité publique, juillet 2015 https://www.ccomptes.fr/fr/publications/le-compte-demploi-des-ressources-des-organismes-faisant-appel-la-generosite-publique
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Pour autant, la vigilance doit rester de mise dans la comparaison des CER entre eux, en raison de conventions de comptabilité analytique souvent complexes et parfois discutables adoptées par les organismes, qui se permettent d’afficher un ratio de missions sociales plus élevé, et de minorer en parallèle les frais de collecte et de fonctionnement. Ces conventions font systématiquement l’objet d’une analyse approfondie par la Cour (voir chapitre II.).
 
@@ -429,7 +420,6 @@ Ainsi, sur la base de l’analyse du compte d’emploi des ressources (CER) et d
 [^21]: 21 « Le fait de délivrer sciemment des documents, tels que certificats, reçus, états, factures ou attestations, permettant à un contribuable d'obtenir indûment une déduction du revenu ou du bénéfice imposables, un crédit d'impôt ou une réduction d'impôt entraîne l'application d'une amende. Le taux de l'amende est égal à celui de la réduction d'impôt ou du crédit d'impôt en cause et son assiette est constituée par les sommes indûment mentionnées sur les documents délivrés au contribuable. Lorsque ces derniers ne mentionnent pas une somme ou lorsqu'ils portent sur une déduction du revenu ou du bénéfice, l'amende est égale au montant de l'avantage fiscal indûment obtenu ». 22 « Si l'autorité administrative constate que l'objet du fonds de dotation méconnaît les dispositions du I, que des dysfonctionnements affectent la réalisation de son objet, que l'une de ses activités ne relève pas d'une mission d'intérêt général ou qu'il méconnaît les obligations prévues au deuxième alinéa du VI, elle peut, après une mise en demeure non suivie d'effet dans un délai de deux mois, suspendre, par décision motivée, l'activité du fonds pendant une durée pouvant aller jusqu'à six mois, renouvelable deux fois, et, le cas échéant, saisir l'autorité judiciaire aux fins de sa dissolution. ».
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 - restitue dans le CER, en cas de pluralité de financements, l’affectation des seules ressources collectées auprès du public, et rend compte des ressources issues de la générosité publique restant à utiliser sur les exercices ultérieurs ;
 
@@ -466,7 +456,6 @@ La Cour vérifie par ailleurs que l’organisme présente suffisamment de garant
 [^26]: 26 Cour des comptes, rapport public thématique, L’aide française à Haïti après le séisme du 12 janvier 2010, 2013. 27 Cour des comptes, rapport sur des organismes bénéficiant de dons, le parrainage international. La Documentation française, mars 2012. 28 https://www.ccomptes.fr/fr/publications/la-fondation-agir-contre-lexclusion 29https://www.ccomptes.fr/fr/publications/la-fondation-nicolas-hulot-pour-la-nature-et-lhomme; https://www.ccomptes.fr/fr/publications/la-federation-francaise-des-associations-de-chiens-guides-daveugles
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Ici encore, la Cour ne s’immisce pas dans les choix de gestion ou de gouvernance des organismes. En revanche, lorsque ceux-ci engendrent des dysfonctionnements tels que l’organisme n’est pas en mesure d’assurer un emploi des fonds conforme à ses objectifs, elle est fondée à les exposer et à recommander qu’il y soit mis fin.
 
@@ -509,7 +498,6 @@ La pratique d’un avis explicite sur la conformité s’est systématisée à p
 [^30]: 30 Article 20 de la loi n° 2009-1674 du 30 décembre 2009 de finances rectificatives pour 2009.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 L’expression d’un tel « avis » n’a pas de portée juridique, puisque les textes applicables évoquent seulement le cas contraire d’une « déclaration de non-conformité », sans requérir ni définir la notion « d’avis de conformité ». Il s’agit donc seulement d’une pratique qui permet à la Cour de synthétiser commodément son opinion sur la conformité de l’emploi des dons à l’ensemble des règles applicables et relevant de son contrôle, le cas échéant en soulignant plus particulièrement les limites de ses investigations, ou les lacunes observées dans le respect de la réglementation.
 
@@ -552,7 +540,6 @@ S’agissant de l’Union nationale des aveugles et déficients visuels (UNADEV 
 [^33]: 33 https://www.ccomptes.fr/fr/publications/lassociation-aides 34 https://www.ccomptes.fr/fr/publications/lunion-nationale-des-aveugles-et-deficients-visuels-unadev-exercices-2008-2011
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 S’agissant du fonds de dotation Lucie Care (2022)35, « les dépenses engagées au titre des frais d’appel public à la générosité ont représenté 62 % en 2017, 60 % en 2018 et 62 % en 2019 du montant des ressources comptabilisées ».
 
@@ -603,7 +590,6 @@ Ce diagnostic, réalisé sur une période de treize ans, permet de conclure dans
 [^37]: 37 https://www.ccomptes.fr/fr/publications/fondation-assistance-aux-animaux 38 https://www.ccomptes.fr/fr/publications/la-fondation-agir-contre-lexclusion 39 Une seule réserve a été émise avant 2009, ce mode d’expression des constats de la Cour n’ayant pas été retenu de manière étendue avant cette date.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 La chronique de la proportion des réserves et des non-conformités énoncées par la Cour se présente ainsi :
 
@@ -659,7 +645,6 @@ En application des b) et c) du I de l’article L. 312-1 du code des juridiction
 Cette disposition se combinait avec la compétence de la Cour au titre des articles L. 111-9 et L. 111-10 du CJF, et avec celles prévoyant la mise en cause possible des personnes visées à l’article L. 131-1 qui auraient enfreint les règles relatives à l’exécution des recettes et des dépenses des organismes mentionnés à ce même article ou à la gestion des biens leur appartenant, ou octroyé un avantage injustifié à autrui, pour permettre la sanction par la CDBF des responsables associatifs concernés au titre de ce dernier article.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Dans le nouveau régime de responsabilité des gestionnaires publics, issu de l’ordonnance du 23 mars 2022, qui a refondu les infractions passibles de la nouvelle chambre du contentieux de la Cour, est justiciable de cette chambre, de la même manière, « Tout représentant, administrateur ou agent des autres organismes qui sont soumis soit au contrôle de la Cour des comptes, soit au contrôle d'une chambre régionale des comptes ou d'une chambre territoriale des comptes » (L. 131-1-3), ce qui inclut les responsables associatifs. Les infractions concernées sont définies de manière plus détaillée puisqu’elles concernent désormais :
 
@@ -714,7 +699,6 @@ Les inspections (inspection générale des affaires sociales40 depuis 1996, insp
 [^40]: 40 L’IGAS contrôle régulièrement les organismes bénéficiant de la générosité publique. Parmi les rapports qu’elle a produits, on peut citer : Association Handicap international France (2019) ; Fondation Raoul Follereau (2014) ; Association Valentin Haüy au service des aveugles et malvoyants (2015). Par ailleurs, l’IGAS a établi en 2017 un « rapport de capitalisation » intitulé « appel à la générosité publique : quelle transparence de l’emploi des fonds ? ».
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### B - Le développement d’enquêtes transversales ou liées à d’autres contrôles
 
@@ -763,7 +747,6 @@ Les contrôles ont concerné des organismes actifs dans la plupart des thématiq
 [^44]: 44 Hors organismes contrôlés dans le cadre des enquêtes transversales. 45 Hors organismes cultuels. 46 AFM-Téléthon, ARC, Ligue nationale contre le cancer, Fondation de France, Société protectrice des animaux, Restaurants du cœur, Perce-Neige, France Alzheimer, UNADEV, Institut de France, Fondation assistance aux animaux.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : la répartition des contrôles par type de cause défendue47 (en nombre)
 
@@ -810,7 +793,6 @@ Les constats ci-dessous illustrent les attentes de la Cour sur ces sujets et son
 Pour établir la promesse d’emploi des dons faite au donateur, la Cour se réfère au contenu des appels à dons (pour les organismes faisant appel à la générosité du public) ou à défaut des objectifs statutaires de l’organisme (pour ceux bénéficiant de dons ouvrant droit à avantage fiscal), puisque la volonté du donateur se manifeste le plus souvent par une adhésion à leur libellé.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### A - La forme et la précision des appels à dons
 
@@ -845,7 +827,6 @@ Les organismes doivent être attentifs à la stricte coïncidence entre les obje
 [^53]: 53 Le règlement comptable n° 99-01 du 16 février 1999 donne la définition suivante d’une collecte affectée : « Dans le cadre de leurs appels à la générosité du public, les dirigeants des associations ou fondations sollicitent dans certaines circonstances leurs donateurs, pour la réalisation de projets définis préalablement à l’appel par les instances statutairement compétentes. Les sommes ainsi reçues sont considérées comme des produits perçus et affectées aux projets définis préalablement ». 54 La collecte affectée faisait l’objet de lignes spécifiques dans les CER relevant de l’arrêté de 1993 et du règlement 2008-12. Désormais, elle relève de la réglementation sur les fonds dédiés dans le compte d’emploi des ressources en application du nouveau règlement.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 #### B - La sélection et le suivi des projets par les organismes
 
@@ -882,7 +863,6 @@ Le dispositif de mesure des résultats des actions financées dans le cadre des 
 [^57]: 57 Comme évoqué ci-dessus, elle ne se prononce pas sur la conformité dans le cas des flux financiers d’un organisme vers une organisation faîtière internationale (par exemple Fondation WWF Fonds mondial pour la nature-France, 2018 ; Comité Français pour l’UNICEF, 2004) dont il est l’émanation française. 58 Il est rappelé que pour que les donateurs bénéficient d’avantages fiscaux, la doctrine fiscale pose différentes conditions qui sont similaires à la grille de lecture employée par la Cour : « Pour être éligibles, ces organismes doivent satisfaire aux trois conditions cumulatives suivantes : - ils doivent définir et maîtriser le programme à partir de la France ou de l'État-membre où ils ont leur siège ; - ils doivent financer directement les actions entreprises ; - enfin, ils doivent être en mesure de justifier des dépenses qu'ils ont exposées pour remplir leur mission. (...) Dans l'hypothèse où l'organisme a recours à la coopération d'organismes étrangers présents sur place pour réaliser le programme qu’il a défini et qu'il maîtrise, il doit être en mesure de justifier auprès de l'administration de l'affectation et de l'utilisation des sommes transférées sur les comptes des structures locales partenaires conformément au programme qu'il a préétabli et qu'il entend développer. Ainsi, l'organisme français ou européen doit pouvoir produire, sur demande de l'administration, les conventions écrites ou tout document en tenant lieu, permettant de justifier du respect de ces obligations » (BOI-BIC-RICI-20-30-10-10). ».
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Dans les faits ce suivi est très inégalement mis en œuvre par les organismes financeurs.
 
@@ -917,7 +897,6 @@ Ce contrôle impose de s’assurer de l’exactitude des données affichées dan
 [^63]: 63 « Cette conception des frais de collecte ne tient pas compte du rôle d’information sur ses actions que Greenpeace France assigne à ses recruteurs de rue et qui fait partie des missions statutaires : si elle a le mérite de la simplicité, une telle présentation a pour effet de majorer les frais de collecte au détriment des frais de missions sociales. ».
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 La difficulté posée par la communication, les actions de sensibilisation et de plaidoyer
 
@@ -950,7 +929,6 @@ L’arrêté du 30 juillet 1993 portant fixation des modalités de présentation
 [^69]: 69 Article 432-13 : ces frais « comprennent les charges affectées aux activités suivantes : gouvernance, communication, ressources humaines comptabilité et gestion financière y compris les frais de gestion de la tarification pour les établissements et services sociaux et les établissements de santé, juridique, moyens généraux et informatique ».
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Ce principe ne fait pas obstacle à une affectation, par exception et sous conditions, de charges de fonctionnement en frais de collecte ou en missions sociales, sinon sous l’empire de l’arrêté de 1993, du moins sous celui des deux règlementations suivantes.
 
@@ -989,7 +967,6 @@ Elle considère ainsi, dans le cas général, que le coût de fonctionnement des
 74 « Le compte d’emploi établi par la SPA ne rend pas exactement compte de leur répartition entre les rubriques définies par l’arrêté du 30 juillet 1993. Ainsi, une partie des dépenses du siège classées au poste des « missions sociales » trouverait mieux sa place en frais de gestion. ». 75:« La question de l’imputation des frais administratifs trouve une acuité particulière sous l’empire des dispositions du règlement n° 2008-12 qui autorise l’affectation aux missions sociales des seuls coûts « qui disparaîtraient si la mission sociale n’était pas réalisée », disposition qui contraint davantage la pratique d’affectation intégrale des coûts d’un centre aux missions sociales telle qu’en vigueur à la fondation. ». 76 « Au titre des exercices 2007 et 2008, les clefs de répartition des structures locales et de l’association nationale étaient appliquées a posteriori, au moment des travaux de clôture de l’exercice comptable » et lors du contrôle de l’association. 77 « La grille de ventilation des coûts salariaux de chaque collaborateur de la direction générale et du département administration et finances qui est utilisée pour construire le CER n’est étayée par aucun relevé d’activités, qu’il soit quotidien, hebdomadaire ou même mensuel ce que l’association a reconnu lors de la contradiction. Dans bon nombre de cas, les pourcentages d’affectation retenus paraissent manifestement forfaitaires ou peuvent révéler des incohérences (...) La méthode suivie ne peut être considérée comme valide et acceptable en l’état ». 78 Il convient ainsi d’« exclure des missions sociales présentées dans le compte d’emploi des ressources les charges correspondant aux coûts de fonctionnement des instances statutaires ». 79 [l’association] « impute donc la totalité de ses charges de fonctionnement général, c'est-à-dire celles des services administratifs, à la rubrique des frais de fonctionnement, et respecte donc, sous réserve de l’interrogation relative à l’imputation de la rémunération du directeur général, les principes exposés dans le règlement comptable n° 2008-12, qui précise que les frais de fonctionnement sont ceux qui « correspondent aux frais de direction générale, financière, comptable, personnel, informatique, frais généraux. » ».
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Fédération française de cardiologie, 2013, Fédération française de cardiologie, 2023), d’assurance, de commissariat aux comptes (WWF, 201880), constituent des exemples de coûts qui ne peuvent faire l’objet d’aucune autre imputation qu’en frais de fonctionnement.
 
@@ -1024,7 +1001,6 @@ Le niveau des réserves doit donc être justifié, en règle générale, soit pa
 [^83]: 83 Voir notamment Fédération française de cardiologie, 2013 ; le rapport notait que « La FFAC dispose d’un niveau très élevé de réserves qui a reflété jusqu’en 2010 l’absence de projet spécifique de développement du mouvement. ».
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 En toute hypothèse, le donateur doit pouvoir être informé clairement de l’origine, du montant, de l’évolution et de la destination de ces réserves. La Cour est ainsi amenée, dans certains cas, non pas à contester la croissance des réserves en tant que telle, mais à rappeler que leur existence, leur dynamique et leurs perspectives d’emploi doivent être portées à la connaissance des donateurs de manière intelligible, c’est-à-dire sous forme d’explications littérales dans la communication au grand public, et non pas seulement sous forme d’une ligne dans leurs états comptables. Cet exercice suppose aussi une valorisation sincère des réserves : si les organismes détenteurs d’un patrimoine immobilier historique dans les grandes villes n’ont pas l’obligation de le réévaluer à mesure que les prix de l’immobilier s’apprécient, il a pu être constaté une déconnexion importante entre les valeurs comptables dans les états financiers de certains d’entre eux et le prix de marché (voir par exemple Association Valentin Haüy, 2023). Ainsi, si la comptabilisation en valeur historique respecte la réglementation, une connaissance de la valeur de marché est indispensable à une bonne gestion, et une information transparente du donateur sur ce point dans les documents de communication adéquats donne une connaissance plus juste de la situation patrimoniale de l’organisme. À l’inverse, dans son contrôle sur la FACE, c’est une surévaluation des immeubles qui avait été constatée par la Cour.
 
@@ -1059,7 +1035,6 @@ Ils concernent à titre principal la présentation de tableaux ou de ratios ne r
 86: Ils permettent de décrire la ventilation des dépenses, l’utilisation des ressources, la part des ressources issues de la générosité du public ou encore le coût de la collecte (Cour des comptes, rapport public thématique La qualité de l’information financière communiquée aux donateurs, octobre 2007). 87 Cour des comptes, référé du Premier président, Le compte d’emploi des ressources des organismes faisant appel à la générosité publique, juillet 2015 https://www.ccomptes.fr/fr/publications/le-compte-demploi-des-ressources-des-organismes-faisant-appel-la-generosite-publique
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Ainsi, les modalités de calcul des ratios ne sauraient relever d’un « choix de gestion », puisqu’elles mettent en jeu l’exigence de transparence et d’honnêteté envers le donateur.
 
@@ -1102,7 +1077,6 @@ Il en ressort que si les sites internet des organismes permettent immédiatement
 [^89]: 89 A contrario, voir SOS Éducation (2020), et certaines fédérations locales du Secours populaire (2012). 90 L’Essentiel des comptes de l’année.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Plus globalement, même si au fil des contrôles des améliorations ont été constatées, la Cour a eu l’occasion de rappeler la rigueur qui doit s’attacher à la diffusion d’une information financière complète et transparente.
 
@@ -1159,7 +1133,6 @@ La Cour s’est cependant, dans l’ensemble, peu portée sur le terrain du resp
 [^91]: 91 Les possibilités de rémunération des membres du conseil d’administration sont strictement encadrées selon un principe de bénévolat – article 2614-1 1° d) du code général des impôts.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Dans des situations de dysfonctionnement et d’instabilité caractérisées, préjudiciables aux intérêts de l’organisme et au meilleur emploi des ressources issues de la générosité du public, la Cour a néanmoins pu aller jusqu’à recommander une révision des textes régissant le fonctionnement de l’organisme (Section française d’Amnesty international, 2008 ; France Alzheimer, 2009 ; Fondation agir contre l’exclusion, 2019 ; Armée du Salut, 2019 ; Fondation assistance aux animaux, 2021).
 
@@ -1194,7 +1167,6 @@ S’agissant du contrôle de leur mise en œuvre, la Cour a considéré qu’une
 [^92]: 92 Cour des comptes, rapports sur des organismes bénéficiant de dons Ligue nationale contre le cancer, 1999 ; SPA, 2002 ; Restaurants du cœur, 2003 ; France Alzheimer, 2006 ; UNADEV, 2014 ; SOS Éducation, 2020. 93 Cour des comptes, Rapports sur des organismes bénéficiant de dons Fondation Action Enfance, 2018, Fondation Brigitte Bardot, 2019 ; Vaincre la Mucoviscidose, 2021. 94 Cour des comptes, rapports sur des organismes bénéficiant de dons Ligue nationale contre le cancer, 2015, (pour un exemple ayant trait à la procédure de financement des équipements de diagnostic et de traitement), Fondation Abbé Pierre, 2022, pour un défaut de documentation des processus délégués aux prestataires). 95 Cour des comptes, rapports sur des organismes bénéficiant de dons Armée du Salut, 2019, page 36. 96 Il était recommandé que l’Institut de France et les académies se dotent d’un service d’audit interne dont les attributions s’étendraient aux opérations des fondations et qui agirait de manière indépendante. 97 Cour des comptes, rapports sur des organismes bénéficiant de dons Secours catholique, 2007 ; Amnesty international section France, 2008 ; Greenpeace, 2012 ; Fondation du patrimoine, 2013. 98 Cour des comptes, rapports sur des organismes bénéficiant de dons, Société protectrice des animaux, 2002 ; Secours Populaire, 2012 ; Fondation Action Enfance, 2018 ; Armée du Salut, 2019.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 - concernant la faiblesse des moyens alloués, notamment avec un seul collaborateur dans des organisations de grande taille (Armée du Salut, 2019 ; Vaincre la mucoviscidose, 2021) ;
 
@@ -1235,7 +1207,6 @@ Par ailleurs, une sécurisation du dispositif s’impose pour la remise de docum
 Dans leur très grande majorité les organismes sont attentifs à une bonne gestion des reçus fiscaux, même si la Cour a observé certaines lacunes (Ligue des droits de l’homme, 2021, Fondation assistance aux animaux, 2022), et dû rappeler dans certains cas la nécessité de sécurisation de l’accès aux reçus fiscaux (Fédération française de cardiologie, 2013), ou du respect de la séquentialité de leur numérotation (UNADEV, 2014 et 2018). A été rappelée la nécessité d’assurer un contrôle des opérations sous-traitées à des prestataires (Vaincre la mucoviscidose, 2021) et de procéder aux réconciliations entre les dons comptabilisés et les reçus fiscaux émis (SOS Éducation, 2020, Fondation assistance aux animaux, 2022).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### 2 - L’acceptation et la réalisation des libéralités
 
@@ -1270,7 +1241,6 @@ Sont examinées les conditions de vente et plus particulièrement la cohérence 
 [^106]: 106 Cas de baux en cours, de démembrement de propriété, de contentieux etc. 107 Loi du 1er juillet 1901 relative au contrat d'association, article 6 : « Toute association régulièrement déclarée peut… posséder et administrer… 3°) Les immeubles strictement nécessaires à l'accomplissement du but qu'elle se propose ». 108 Page 19 : cas d’appartements loués à des administrateurs. 109 Décret n° 2007-807 du 11 mai 2007 : Suppression de l’obligation d’estimation des biens immobiliers par le service des domaines. 110 Ventes par l’intermédiaire d’une SCI.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### _______________________________ CONCLUSION ______________________________
 
@@ -1303,7 +1273,6 @@ Sans même évoquer les différents types de fondations spécialisées (universi
 Les organismes ont tiré parti de cette possibilité dans des conditions qui n’avaient pas forcément toutes été anticipées par le législateur. De ce point de vue, les fonds de dotation, les fondations abritées, et la coexistence au sein d’un même ensemble de plusieurs entités (associations, fondation, fonds de dotation) sans respect de leur gouvernance propre soulèvent le plus de questions.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 #### A - Les fonds de dotation : un accès aisé à la perception de libéralités en contrepartie d’obligations minimales
 
@@ -1338,7 +1307,6 @@ Le fonds de dotation est également une alternative de plus en plus utilisée à
 [^115]: 115 La question était « dans le cas où un fonds de dotation est contrôlé par une ou plusieurs associations, les ressources du fonds peuvent être allouées à ces associations pour remplir leurs missions d'intérêt général sans que cela ne remette en cause la gestion désintéressée du fonds de dotation ? ». Le ministère a répondu que « rien n'interdit qu'il y ait identité de dirigeant avec l'organisme adossé dans le statut juridique et fiscal du fonds de dotation, cette situation étant même au contraire assez logique dès lors que celui-ci est simplement collecteur et a pour objet de redistribuer les revenus tirés de la capitalisation des dons qui lui sont consentis pour assister un organisme d'intérêt général. Dans ce cas, le fonds de dotation a naturellement pour objet de stimuler l'activité de l'organisme adossé (en l'espèce l'association) sans que l'on puisse en conclure, en cas d'identité de dirigeants entre les deux structures partenaires, que le fonds a une gestion intéressée de ce seul fait. S'il en allait ainsi, tout le dispositif mis en place par l'article 140 de la loi n° 2008-776 du 4 août 2008 de modernisation de l'économie, qui a institué des nouvelles structures, serait privé de portée. En conclusion, les ressources d'un fonds de dotation créé par une association peuvent être reversées à cette association, sans que cela risque de remettre en cause la gestion désintéressée du fonds de dotation. ». Question de Mme Mme Muriel Marland-Militello, réponse publiée au JO le 17/05/2011.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 À cet égard, la Cour a constaté, dans une de ses enquêtes, qu’il pouvait s’écouler un temps anormalement long entre le moment où l’administration fiscale constatait qu’un fonds de dotation avait en réalité une activité lucrative, et celui où le ministère de l’intérieur a indiqué que le fonds ne pouvait être qualifié d’intérêt général et devait par conséquent changer de forme juridique.
 
@@ -1381,7 +1349,6 @@ Ces considérations ne remettent pas en question l’intérêt de ces véhicules
 Les fondations abritées, ou sous égide, permettent à leurs créateurs porteurs d’un projet philanthropique de bénéficier de l’agrément, de l’expertise et des moyens de la fondation abritante, et de ses capacités (notamment, à nouveau, celle de percevoir des dons autres que manuels et des legs), en contrepartie de la perte de leur personnalité juridique propre. Leur création ne suppose pas de contrôle autre que celui effectué par la fondation abritante. Plus largement le contrôle de la conformité, d’une part, de leur activité à l’intérêt général et d’autre part, des dépenses aux objectifs repose en premier lieu sur cette structure abritante. Ce mécanisme suppose une qualité de gestion et de contrôle interne de haut niveau au sein de la fondation abritante.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 À différentes reprises, la Cour a constaté que des fondations abritantes ne réalisaient pas l’ensemble des contrôles qui leur incombent pour se prémunir des risques juridiques liés au non-respect, par les fondations sous égide, de leurs propres obligations, qui deviennent les leurs en raison de l’unicité des personnes morales.
 
@@ -1416,7 +1383,6 @@ Lors du même contrôle, la fondation Valentin Haüy [FVH]121 avait estimé que 
 [^121]: 121 https://www.ccomptes.fr/fr/publications/la-fondation-valentin-hauy
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 D’une manière générale, la Cour est attentive à ce que les flux financiers entre parties d’un même ensemble philanthropique ne conduisent pas à priver les donateurs initiaux de l’information sur l’emploi de leurs dons.
 
@@ -1451,7 +1417,6 @@ Dans la plupart des cas, à ce jour, la Cour n’est pas compétente sur ces col
 - les collectes sont généralement organisées par des individus au bénéfice d’autres individus, sans constitution d’un « organisme ». Or le contrôle de la Cour porte sur des organismes et l’état actuel des textes exclut la possibilité de constater la compétence de contrôle la Cour sur des individus, dès lors qu’ils ne seraient pas justiciables au titre de l’article L. 131-1 du code des juridictions financières. Ainsi, la Cour peut se déclarer compétente quand une association a été constituée, voire sur des fonds sans personnalité juridique s’ils sont gérés par des associations, mais il ne lui est pas loisible de décider l’ouverture d’un contrôle sur une personne physique qui aurait, sans créer de structure porteuse, appelé à collecter des fonds. Certes, pour l’exercice par la Cour de sa mission contentieuse, les justiciables peuvent être des individus122, mais seulement ceux exerçant des fonctions bien déterminées, dans des cas qui la plupart du temps n’ouvrent pas de compétence sur l’organisateur ou le bénéficiaire d’une cagnotte. Dans le cas peu fréquent où le destinataire des fonds collectés par l’intermédiaire d’une cagnotte est un organisme, la Cour pourrait néanmoins être compétente sur celui-ci si les autres conditions mises à sa compétence sont remplies.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 - les « cagnottes » en faveur d’un individu n’ouvrent pas droit à avantage fiscal, ce qui exclut la compétence de la Cour au titre de l’article L. 111-10 du code des juridictions financières123. Elles ne relèvent la plupart du temps pas non plus de la générosité publique (au titre de l’article L. 111-9124) car celle-ci suppose le soutien à une cause « scientifique, sociale, familiale, humanitaire, philanthropique, éducative, sportive, culturelle ou concourant à la défense de l’environnement ». Or, le soutien à une personne déterminée qui est en jeu la plupart du temps ne semble pas pouvoir s’analyser comme le soutien à une « cause sociale », mais seulement à un individu, bien que dans l’esprit des donateurs, une cause sous-jacente puisse déterminer le geste de soutien125. En particulier, l’objet même du contrôle, qui est de vérifier « la conformité de l’emploi des fonds aux objectifs de l’appel » serait sans effets ni utilité dans le cas d’une cagnotte destinée à un individu, puisque cette conformité serait réputée assurée par le fait que l’emploi des fonds ne laisse place à aucun acte discrétionnaire par les personnes à l’initiative de la collecte et les plateformes gestionnaires, en l’absence de toute sélection à opérer entre différents emplois possibles des fonds, et dans un contexte de frais de fonctionnement minimes prélevés par l’opérateur de la cagnotte (de l’ordre de 1,5 % à 3 % de commission) : par construction, les fonds collectés sont nécessairement alloués à l’individu concerné, sauf cas d’escroquerie relevant du droit pénal.
 
@@ -1476,7 +1441,6 @@ En sens inverse, le principe de gestion prudente ne doit pas être appliqué san
 [^126]: 126 « État des lieux et évolutions de la fiscalité des dons et du soutien à la philanthropie », direction de l’éducation populaire et de la vie associative – direction de la législation fiscale, novembre 2022. 127 Exigence posée par le décret n° 2009-158 du 11 février 2009 relatif aux fonds de dotation qui le définit comme un comité consultatif, « composé de personnes qualifiées extérieures au conseil d’administration, et chargé de lui faire des propositions de politiques d’investissement et d’en assurer le suivi ».
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Par ailleurs, le cas des associations faisant appel à la générosité du public et gérant par ailleurs des établissement sociaux et médicaux-sociaux (ESMS) financés par subventions, rencontré à diverses reprises (Armée du Salut, Association Valentin Haüy, Perce-Neige) soulève une question spécifique. Comme évoqué ci-dessus, la Cour a déjà, dans quelques cas, pu contrôler à la fois dans une même structure l’emploi de fonds issus de la générosité publique ou ouvrant droit à avantage fiscal, et celui de subventions (Armée du Salut par exemple). Mais, cette approche peut rarement être mise en œuvre pour des raisons pratiques. Pour autant, la Cour a pu constater un traitement financier et comptable très variable de la coexistence de ces financements. Dans certains cas, ils font l’objet de distinctions très claires, et sont affectés à des missions différentes. Ainsi, l’association Aides gère des ESMS grâce à des subventions accordées sur la base d’un prix de journée, et finance par ailleurs d’autres actions, notamment de prévention, avec les fonds issus de la générosité publique ; les flux financiers correspondants sont étanches. Dans d’autres cas, la générosité publique permet de financer une partie de l’offre des ESMS : soit en permettant un surcroît de qualité que le prix de journée ne couvre pas, soit en finançant l’investissement initial. Tel est en particulier le cas de la Fondation Perce-Neige.
 
@@ -1509,7 +1473,6 @@ En pratique, dans ses réponses à la Cour, le ministre chargé du budget s’es
 [^129]: 129 Ou à d’autres autorités administratives. Ainsi, considérant que la SPA « trahissait la confiance de ses donateurs », la Cour a alerté le ministère de l’intérieur, investi d’une responsabilité particulière à l’égard des associations reconnues d’utilité publique ; des poursuites pénales ont été engagées et un administrateur judiciaire a été désigné. 130 Comme indiqué au chapitre I, existait une possibilité de déférer en CDBF un responsable d’association faisant appel à la générosité du public ou bénéficiant de dons au titre du maniement de ces fonds. Mais ceux-ci (faute lourde de gestion, octroi d’avantage indu…) ne correspondent pas aisément aux situations de non-conformité relevées par la Cour.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Les motifs retenus par le ministre chargé du budget pour la non suspension
 
@@ -1580,7 +1543,6 @@ La Cour constate un usage parcimonieux de la faculté de sanction à la main du 
 [^132]: 132 Voir à ce sujet les interventions retracées dans les actes du colloque « Garantir le bon emploi des dons des citoyens – La Cour des comptes et la générosité publique : 30 ans de mise en œuvre de la loi du 7 août 1991 - www.ccomptes.fr).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 D’autres possibilités de sanction à la main des administrations ou du ministre
 
@@ -1629,7 +1591,6 @@ La possibilité d’une amende fiscale est déjà prévue à l’article 1 740 A
 [^134]: 134 L’alinéa 2 du III de l’article 1 378 du CGI prévoit que « à compter du quinzième jour qui suit la notification de l'arrêté, l'organisme visé par celui-ci indique expressément dans tous les documents, y compris électroniques, destinés à solliciter du public des dons, legs, versements et cotisations, que ceux-ci ne peuvent plus ouvrir droit à aucun avantage fiscal ». 135 « En cas de condamnation, le tribunal ordonne, par tous moyens appropriés, l'affichage ou la diffusion de l'intégralité ou d'une partie de la décision ou d'un communiqué informant le public des motifs et du dispositif de celle-ci. Il peut, de plus, ordonner la diffusion, aux frais de la personne condamnée, d'une ou de plusieurs annonces rectificatives. Le jugement fixe les termes de ces annonces et les modalités de leur diffusion et impartit à la personne condamnée un délai pour y faire procéder » (article L. 132-4 du code de la consommation).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 À nouveau, la mobilisation d’une telle sanction pourrait pénaliser tout autant les causes défendues par les donateurs que l’organisme lui-même, posant la question de sa pertinence pour le cas de manquements à l’obligation d’emploi conforme des fonds.
 
@@ -1670,7 +1631,6 @@ Par ailleurs, la possibilité pour les fonds de dotation de bénéficier de dona
 Cet encadrement des fonds de dotation pourrait être renforcé seulement pour les fonds les plus importants par leur surface financière ; un mécanisme spécial d’instruction préalable pourrait être instauré pour qu’un fonds de dotation puisse percevoir des donations et des legs.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Enfin, le droit de suite devrait être assuré aussi bien pour les contrôles au titre de l’article L. 111-10 que pour ceux au titre de l’article L. 111-9 : comme évoqué plus haut, il n’y a aucune justification à ce que la Cour ne puisse pas aller vérifier l’emploi des fonds chez le bénéficiaire d’un financement octroyé par un organisme faisant appel à la générosité du public, et non chez le bénéficiaire d’un financement octroyé par un organisme recevant des dons ouvrant droit à avantage fiscal.
 
@@ -1697,7 +1657,6 @@ AFM .............. Association française contre les myopathies AP-HP ..........
 Annexe n° 1 : liens vers les publications ................................................................................................ 92 Annexe n° 2 : tableau comparatif des véhicules de la philanthropie ...................................................... 95
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liens vers les publications
 
@@ -1746,7 +1705,6 @@ ANNEXES
 2015 https://www.ccomptes.fr/fr/publications/linstitut-curie https://www.ccomptes.fr/fr/publications/la-ligue-nationale-contre-le-cancer-0 https://www.ccomptes.fr/fr/publications/lorphelinat-mutualiste-de-la-police-nationale-assistance https://www.ccomptes.fr/fr/publications/linstitut-de-france-et-les-cinq-academies-un-patrimoine-exceptionnel-une-gestion
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 2016 https://www.ccomptes.fr/fr/publications/association-francaise-contre-les-myopathies-telethon https://www.ccomptes.fr/fr/publications/les-petits-freres-des-pauvres https://www.ccomptes.fr/fr/publications/fondation-assistance-aux-animaux https://www.ccomptes.fr/fr/publications/la-fondation-notre-dame
 
@@ -1784,7 +1742,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 <!-- tableau id=p096-t114 pages=96 -->
 |  | Association avec ou sans rupture | Fondation FRUP | Fondation sous égide ou abritée | Fonds de dotation | Fondation entreprise | Fondation coopération scientifique | Fondation partenariale | Fondation universitaire | Fondation hospitalière |
@@ -1825,7 +1782,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 <!-- p. 99 -->
 

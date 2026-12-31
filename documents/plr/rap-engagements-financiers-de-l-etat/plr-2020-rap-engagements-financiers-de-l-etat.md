@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -174,7 +173,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## ENGAGEMENTS FINANCIERS DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Engagements financiers de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -201,7 +199,6 @@ En 2020, la mission a été largement mobilisée face aux conséquences économi
 La mission a ainsi supporté sur le programme 114 le financement de dépenses d’appel en garantie au titre du dispositif de prêts garantis par l’État.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Engagements financiers de l'État Mission 9 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -240,7 +237,6 @@ La mission a ainsi supporté sur le programme 114 le financement de dépenses d�
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Engagements financiers de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -293,7 +289,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Engagements financiers de l'État Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -337,7 +332,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Engagements financiers de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -391,7 +385,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## CHARGE DE LA DETTE ET TRÉSORERIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -414,7 +407,6 @@ En 2020, les conditions de financement de l’État sont restées particulièrem
 Le programme de contrats d'échange ("swaps") de taux, qui avait comme objectif de tirer avantage de l’évolution de la courbe des taux pour diminuer la charge globale d’intérêt, reste suspendu, les conditions macroéconomiques ne s’y prêtant plus. Du fait de l’arrêt de toute nouvelle opération depuis l’été 2002, l’encours des swaps décroît régulièrement. Leur impact financier reste positif (recette budgétaire nette de 25 M€ en 2020).
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 Charge de la dette et trésorerie de l'État (crédits évaluatifs) BILAN STRATÉGIQUE Programme n° 117 15 -->
 
 ### GESTION DE LA TRÉSORERIE
 
@@ -453,7 +445,6 @@ La notation du système de contrôle, réalisée par un auditeur externe, sera d
 ### INDICATEUR 4.2 Incidents d'exécution des opérations de dette et de trésorerie
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -503,7 +494,6 @@ Sur 51 adjudications de BTF en 2020, le taux de couverture moyen atteint un nive
 Sur 34 adjudications d’OAT en 2020, le taux de couverture moyen s'établit à 218 %. Les taux de couverture les plus bas ont été enregistrés le 3 septembre pour une adjudication de titres à long terme (176 %), le 19 mars pour une adjudication de titres à moyen terme (157 %) et le 19 mars pour une adjudication de titres indexés (226 %).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 Charge de la dette et trésorerie de l'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 17 -->
 
 ### OBJECTIF
 
@@ -550,7 +540,6 @@ Concernant le solde du compte à la Banque de France, dans un contexte de liquid
 Concernant la rémunération des placements, la faible quantité d’offres recevables (voir ci-dessus) affaiblit également la pertinence de cet indicateur.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -583,7 +572,6 @@ Historiquement, la qualité des annonces faites à l’AFT a bénéficié :
 (ii) de l’ajout en 2011 à l’application de tenue du compte à la Banque de France d’un module dit de « supervalidation », qui offre la possibilité de bloquer les virements supérieurs à un million d’euros initiés par les comptables publics et qui n’ont pas été annoncés la veille. Le dispositif de « supervalidation » concourt à l’amélioration des taux d’annonce : les auteurs de défauts d’annonce sont systématiquement rappelés à leur obligation, et le report au jour suivant des opérations non annoncées dont l’exécution a été refusée par l’AFT constitue une incitation au respect de l’obligation d’annonce.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 Charge de la dette et trésorerie de l'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 19 -->
 
 ### OBJECTIF
 
@@ -652,7 +640,6 @@ Cette évaluation est retranscrite par une note allant de 1 à 4 :
 - note 4 le dispositif existant ne permet pas de couvrir les risques identifiés engendrés par les opérations de l’agence.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 4.2 – Incidents d'exécution des opérations de dette et de trésorerie
 
@@ -683,7 +670,6 @@ Les incidents qui améliorent le solde du compte du Trésor sont majoritairement
 Le nombre d’incidents sans impact sur le compte unique du Trésor a progressé en revanche. Ce sont, la plupart du temps des incidents techniques ponctuels, intervenus d’une part sur les applications internes (15  sur 76), et d’autre part, dans les systèmes informatiques de nos partenaires (SVT) ou prestataires (Banque de France), 32 sur 76, occasionnant parfois des décalages dans le traitement des flux ou des opérations, ou encore des dysfonctionnements sur les réseaux de télécommunication (15 sur 76), en hausse cette année dans un contexte de crise sanitaire et d’augmentation du travail à distance.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 21 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -722,7 +708,6 @@ Le nombre d’incidents sans impact sur le compte unique du Trésor a progressé
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -753,7 +738,6 @@ Le nombre d’incidents sans impact sur le compte unique du Trésor a progressé
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 23 -->
 
 <!-- tableau id=p023-t226 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -791,7 +775,6 @@ Le nombre d’incidents sans impact sur le compte unique du Trésor a progressé
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -832,7 +815,6 @@ Les crédits figurant à ce programme 117 ne tiennent pas compte du résultat de
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 25 -->
 
 ### CONTEXTE DE TRÉSORERIE
 
@@ -881,7 +863,6 @@ L’encaissement de primes et de décotes concerne à la fois les émissions de 
 Concernant les souches nouvellement créées, l’écart entre le taux de marché et le taux de coupon provient de deux effets. En premier lieu, les nouveaux titres sont créés avec un taux de coupon arrondi au quart de pourcent, soit tous les 0,25 % (les taux de coupons des titres indexés sur l'inflation est arrondi au dixième de pourcent, soit 0,1 %). Il existe donc généralement un écart entre le taux de coupon et celui qui est demandé par le marché. En second lieu, le taux de coupon est toujours positif ou nul. L’émission à un taux d’intérêt négatif entraîne donc l’encaissement de primes à l’émission.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Concernant l’émission de titres sur des souches anciennes, l’écart provient du fait que le taux de marché au moment de la réémission correspond rarement au taux de coupon de cette souche. Celui-ci est en effet fixé lors de la création du titre pour toute sa durée de vie. Or, d’une part les taux d’intérêt varient, d’autre part la durée d’emprunt à la réémission est inférieure à la durée initiale du titre (les taux d’intérêt sont en général différents selon les maturités).
 
@@ -900,7 +881,6 @@ Taux à l’émission des titres à long terme (10ans) Courbe des taux d’État
 source : Banque centrale européenne source : Bloomberg
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 27 -->
 
 Taux courts. Les taux courts sont restés négatifs et inférieurs au taux de la facilité de dépôt de la BCE, dans un contexte d'abondance de liquidités provoqué par les achats d’actifs de la BCE. En moyenne sur 2020, les taux à l’émission de court terme ont été de -0,56 % pour l’ensemble des BTF, après -0,58 % en 2019.
 
@@ -915,7 +895,6 @@ Taux d’intérêt à long terme
 source : Banque de France ; Agence France Trésor
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Inflation. En 2020, les prix à la consommation ont moins augmenté qu'en 2019. L’évolution des références qui servent au calcul des provisions budgétaires pour charge d’indexation des titres indexés a été de +0,08  % pour l’inflation française et de +0,02 % pour l’inflation en zone euro, après respectivement +0,86 % et +1,38 % en 2019. Contrairement aux taux, qui affectent uniquement les émissions, l’inflation se répercute sur la totalité de l’encours de titres indexés. Elle peut donc induire des variations rapides de la charge de la dette. À raison d’un encours de l’ordre de 200 Md€, une variation de l’inflation de +/- 0,1 % se traduit par une variation de la charge d’indexation de +/- 200 M€.
 
@@ -950,7 +929,6 @@ source : Insee ; Agence France Trésor source : Eurostat ; Agence France Trésor
 La charge nette de la dette a diminué en 2019 (35,8 Md€, après 40,3 Md€ en 2019). L’effet de la baisse des taux de ces dernières années, auquel s'ajoute la baisse de la charge d'indexation, fait plus que compenser l’effet haussier dû à l’accroissement du volume de dette (voir détails ci-après en « justification par action »).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 29 -->
 
 ### CHARGE DE LA DETTE EN COMPTABILITÉ GÉNÉRALE
 
@@ -982,7 +960,6 @@ Le tableau suivant compare les résultats selon les deux approches, depuis 2016,
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p030-t136 pages=30 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1024,7 +1001,6 @@ Les révisions ont porté sur la dette négociable, pour tenir compte notamment�
 - du maintien à un niveau bas des taux courts : la LFI était bâtie sur une hypothèse de relèvement progressif des taux courts. Or en 2020, les taux des BTF se sont maintenus à très bas niveau (taux à l’émission de - 0,56 % en moyenne sur 2020, après -0,58 % en 2019). Ceci se traduit par un allègement de la charge de 0,3 Md€ par rapport à la LFI, du fait des BTF.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 31 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1061,7 +1037,6 @@ Les révisions ont porté sur la dette négociable, pour tenir compte notamment�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1101,7 +1076,6 @@ Charge d’intérêts des OAT. D’une année à l’autre, la charge nette budg
 Provision pour indexation du capital des titres indexés. L’augmentation des prix en 2020 a été inférieure à celle attendue en LFI. La charge budgétaire d’indexation du capital a ainsi été moins élevée de 2,2 Md€ qu’anticipé en LFI. D'une année à l'autre, elle a diminué de 2,3 Md€.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 33 -->
 
 BTF. Les BTF ont à nouveau produit une recette budgétaire en 2020, du fait du maintien des taux courts en territoire négatif. Le taux à l’émission des BTF s’est élevé à -0,56 % en moyenne en 2020, après -0,58 % en 2019.
 
@@ -1145,7 +1119,6 @@ Autres charges. Les frais de gestion de la dette, essentiellement composés des 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En 2020, l’encours nominal de la dette négociable a progressé de 184 Md€, après +65 Md€ en 2019. La dette à moyen-long terme (OAT) a augmenté de 129,5 Md€ et l’encours de BTF a été augmenté de 54,7 Md€.
 
@@ -1190,7 +1163,6 @@ L’impact budgétaire de la gestion de trésorerie de l’État correspond, d�
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 35 -->
 
 En 2020, les placements de trésorerie ont généré une charge nette, comme depuis 2015, du fait de taux de court terme négatifs. Cette charge sur les placements de trésorerie est le miroir des recettes sur BTF à taux négatifs.
 
@@ -1215,7 +1187,6 @@ Enfin, la rémunération des fonds non consommables des investissements d’aven
 ## APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1244,7 +1215,6 @@ Plusieurs considérations ont guidé la définition du dispositif de performance
 Du fait des contraintes fortes qui pèsent sur le responsable de programme et de l’hétérogénéité des garanties octroyées, il ne peut ainsi être défini un indicateur synthétique de performance des garanties de l’État permettant d’apprécier à la fois l’effet de levier des garanties et le risque encouru par l’État. Les objectifs et indicateurs du programme portent donc sur l’action n°4 « Développement international de l’économie française », sur laquelle la DG du Trésor exerce une action directe et continue.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 Appels en garantie de l'État (crédits évaluatifs) BILAN STRATÉGIQUE Programme n° 114 39 -->
 
 Depuis le 1er janvier 2017, la gestion des garanties publiques à l’export autrefois gérées par la Coface pour le compte de l’État est mise en œuvre par le groupe Bpifrance, au sein d’une entité dédiée, Bpifrance Assurance Export. Ce transfert de la Coface à Bpifrance a coïncidé avec le passage à un schéma de garantie directe. Ainsi, depuis 2017, l'ensemble des flux relatifs aux garanties publiques à l’export est retracé sur un compte de commerce intitulé « Soutien financier au commerce extérieur », qui reproduit – à l’exception de la ligne Garantie de taux d’intérêt Natixis – la présentation de l’action 4 du programme 114. Ce compte porte également les flux relatifs au dispositif de garantie à la construction navale géré par la caisse française de développement industriel (CFDI), prévu par l’article 119 de la loi n° 2005-1720 du 30 décembre 2005 de finances rectificative pour 2005 et porté par l’action 3 de ce programme.
 
@@ -1269,7 +1239,6 @@ L'octroi des garanties suivantes a été autorisé :
 - aux avances remboursables sans intérêt accordées aux personnes sans emploi ou rencontrant des difficultés pour s'insérer durablement dans l'emploi qui créent ou reprennent une entreprise avec la garantie d'un fonds, constitué à cet effet au sein du fonds de cohésion sociale mentionné au III de l'article 80 de la loi n° 2005-32 du 18 janvier 2005 de programmation pour la cohésion sociale. La garantie de l’État est accordée, dans la limite de 600 M€, au titre des avances remboursables octroyées avant le 31 décembre 2020 ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 BILAN STRATÉGIQUE PLR 2020 -->
 
 - dans le cadre de la loi n° 2020-473 du 25 avril 2020 de finances rectificative pour 2020 :
 
@@ -1298,7 +1267,6 @@ Les entreprises peuvent souscrire un prêt garanti par l'État auprès de leur �
 Le montant du prêt peut atteindre jusqu’à 3 mois de chiffre d'affaires 2019 ou 2 années de masse salariale pour les entreprises innovantes ou créées depuis le 1er janvier 2019. Aucun remboursement n'est exigé la 1re année. 2 à 4 mois avant la date anniversaire du PGE, le chef d'entreprise prendra la décision sur le remboursement : il pourra décider de rembourser immédiatement son prêt, de l'amortir sur 1 à 5 ans supplémentaires, ou de mixer les 2. Dans le cadre du dialogue approfondi et régulier auquel les banques invitent leurs clients avant qu'ils ne prennent cette décision, les banques s'engagent à proposer de façon personnalisée les modalités d'amortissement qui correspondent le mieux à la situation du client et à ses besoins. Ainsi, il est possible d'intégrer dans la phase d'amortissement une nouvelle période d'un an où seuls les intérêts et le coût de la garantie d'État seront payés, en restant dans une durée totale de prêt de 6 ans (durée maximale voulue par la Commission européenne).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 Appels en garantie de l'État (crédits évaluatifs) BILAN STRATÉGIQUE Programme n° 114 41 -->
 
 S’agissant des taux, les petites et moyennes entreprises qui souhaitent étaler le remboursement de leurs PGE pourront bénéficier de taux bancaires compris entre 1 % et 2,5 % en fonction du nombre d'années de remboursement. Dans les conditions actuelles de taux, les banques se sont engagées à proposer une tarification maximale de :
 
@@ -1335,7 +1303,6 @@ Aucune dépense n’est intervenue en 2020 au titre de la garantie de l’État 
 Quatre produits de réassurance publique des risques d’assurance-crédit (CAP, CAP+, Cap Francexport et Cap Francexport+) ont été mis en place en 2020 pour maintenir ou renforcer les couvertures d’assurance-crédit individuelles. Ils couvrent à la fois le marché domestique, à travers les deux produits CAP et CAP+, réassurés par la Caisse centrale de réassurance, et le marché à l'export avec les dispositifs de soutien public à l’assurance-crédit Cap Francexport et Cap Francexport+, mis en œuvre, pour ce qui concerne ces derniers, par Bpifrance Assurance Export. Ces dispositifs aident les entreprises françaises à répondre à leur besoin de trésorerie en permettant à celles qui font face à des refus ou à des réductions de garanties en matière d’assurance-crédit, de continuer à être couvertes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 BILAN STRATÉGIQUE PLR 2020 -->
 
 Afin de renforcer l’efficacité de ces premières mesures, un programme complémentaire de réassurance publique des encours d’assurance-crédit, dit « CAP Relais », a également été mis en œuvre par la Caisse centrale de réassurance, agissant avec la garantie de l’État. Il couvre les marchés de l’assurance-crédit domestique et à l’export et les risques portant sur toutes les entreprises françaises quelle que soit leur taille. Le programme, qui portait initialement sur les risques nationaux et les PME et les ETI, a en effet été étendu aux grandes entreprises pour les opérations domestiques ainsi qu’à l’ensemble des opérations à l’export, dans le cadre de la loi de finances rectificative n°3 pour 2020. Le dispositif offre, de manière transitoire, une réassurance globale des portefeuilles des assureurs-crédit, permettant à ces derniers de maintenir, dès la prise d’effet du dispositif, les encours assurés, et de préserver ainsi un climat de confiance dans les relations interentreprises, indispensable au rebond de l’économie. CAP Relais prend la forme d’un schéma de réassurance proportionnelle avec une répartition des pertes et une cession des primes selon une quote-part de 75 % pour le réassureur public et de 25 % pour les assureurs-crédit (respectivement 20 % et 80 % dans le cadre de la prorogation du dispositif en 2021). Les assureurs conservent ainsi une part significative des risques réassurés. En outre, le schéma intègre un plafond de pertes en fonction de la sinistralité maximale, pouvant être prises en charge par le dispositif. Ce plafond est défini à un niveau de sinistralité équivalent à cinq fois les primes cédées par les assureurs-crédit. Jusqu’à ce plafond, les pertes seront portées par le réassureur public et par l’assureur-crédit en proportion de leur quote-part du risque détenu. Au-dessus de ce plafond, les pertes issues des sinistres seront entièrement portées par les assureurs-crédit.
 
@@ -1356,7 +1323,6 @@ Ce Fonds de garantie est de nature temporaire avec une période d'investissement
 Aucune dépense n’est intervenue en 2020 au titre de la garantie de l’État sur ce dispositif en raison du retard de son opérationnalisation, les premières opérations ayant été signées fin 2020.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 Appels en garantie de l'État (crédits évaluatifs) BILAN STRATÉGIQUE Programme n° 114 43 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1379,7 +1345,6 @@ OBJECTIF 4 Répondre aux besoins des entreprises en garanties du risque exportat
 ### INDICATEUR 4.1 Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1419,7 +1384,6 @@ L’indice moyen pondéré du portefeuille des risques de l’assurance-crédit 
 L’indice moyen pondéré du portefeuille des risques de l’assurance-crédit baisse en flux (passant de 3,58 fin 2019 à 2,81 fin 2020). Cette baisse s’explique notamment par la prise en garantie d’opérations représentant plusieurs milliards d’euros d’encours (aéronautique et énergie) vers les États-Unis, les Pays-Bas et le Royaume-Uni, trois pays de catégorie OCDE 0, abaissant mécaniquement l’indice pondéré.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 45 -->
 
 #### Synthèse sur l’objectif :
 
@@ -1468,7 +1432,6 @@ Mode de calcul : Nombre de PME ayant bénéficié d’au moins un contrat de ga
 L’indicateur de « position nette réévaluée » (PNR) mesure la performance des couvertures mises en place pour limiter le risque pris par l’État au titre de la procédure de garantie de change. En effet, afin de mettre en place une couverture contre les évolutions défavorables des taux de change, Bpifrance Assurance Export acquiert sur le marché, dans le cadre de la gestion de la garantie de change, des couvertures qui limitent les effets des variations indésirables du cours des devises qu’elle couvre. La PNR représente la valeur de marché du portefeuille de garanties de change (elle mesure l’écart entre les couvertures mises en place et les obligations de paiements contractées par Bpifrance Assurance Export pour le compte de l’État). L’objectif de moyen terme est de conserver chaque année une valeur positive à cet indicateur pour être en permanence potentiellement bénéficiaire dans le cadre de cette procédure.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 L’indicateur de « nombre de PME ayant bénéficié d’une garantie de change » a pour but de refléter l’attrait de ce produit pour les exportateurs. Cet indicateur traduit l’objectif de réponse à la demande des PME en matière de couverture de change pour leurs opérations d’exportation. Il peut donc être impacté négativement par une baisse de la demande affectant cette garantie liée au niveau des cours de change. La catégorie des PME est plus vulnérable aux effets des variations du cours des devises dans le cadre de leurs opérations d’exportation que les grands groupes, habitués à gérer ce type de problématique et disposant de plus de moyens pour y faire face. A ce titre, les PME constituent une cible importante pour cet instrument.
 
@@ -1507,7 +1470,6 @@ La méthode de calcul a été modifiée au 1er janvier 2017. Alors que l’anci
 Le seul sous-indicateur retenu depuis 2019, pour rendre compte de la performance de la procédure d’assurance prospection est le « taux de retour global ». Il concerne les contrats s’achevant au cours de l’année considérée. Cet indicateur permet de mesurer le résultat des actions de prospection conduites par les bénéficiaires. Il est calculé à l’échéance de la période d’amortissement sur laquelle l’entreprise et Bpifrance Assurance Export se sont accordées contractuellement. L’objectif de moyen terme est de maintenir cet indicateur aux alentours de 50  % et, si possible, d’en faire augmenter graduellement le niveau.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 47 -->
 
 #### Synthèse sur l’objectif :
 
@@ -1552,7 +1514,6 @@ La garantie du risque exportateur est composée de deux instruments : la garanti
 L’introduction en 2013 d’un objectif relatif aux procédures de garantie du risque exportateur répondait au besoin d’évaluer la performance de cet outil très important dans le processus d’exportation des entreprises, en particulier des petites et moyennes entreprises (PME) et des entreprises de taille intermédiaire (ETI). Cet objectif consiste à répondre aux besoins des exportateurs en matière de garanties de cautions et de préfinancements, tout en maîtrisant le risque pris par l’État dans le cadre de ces procédures.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Afin d’évaluer ce risque, un indicateur portant sur la proportion de « bons risques » (entreprises notées BBB- ou mieux) et de « moins bons risques » (entreprises notées CCC ou moins) parmi les entreprises bénéficiaires de la garantie du risque exportateur a été introduit. Cet indicateur porte sur les exportateurs qui sollicitent la mise en place des cautions et des crédits de préfinancement et non sur les établissements bancaires qui octroient ces concours financiers et qui, à ce titre, sollicitent la garantie de Bpifrance Assurance Export agissant pour le compte et avec la garantie de l’État. En effet, la garantie du risque exportateur couvre le risque pris par les banques que les exportateurs ne remboursent pas les crédits de préfinancement ou les cautions si celles-ci sont appelées par l’acheteur. C’est donc sur les exportateurs – et non sur les banques bénéficiaires de la garantie – que porte le risque pris par l’État.
 
@@ -1567,7 +1528,6 @@ En 2020, la répartition du portefeuille du risque exportateur reste relativemen
 Au regard des éléments présentés ci-dessus, l’objectif d’une réponse aux besoins des entreprises exportatrices en matière de garanties de cautions et de préfinancements dans le respect de l’intervention des acteurs du marché privé et sous contrainte d’une limitation de l’exposition de l’État aux entreprises les moins bien notées continue d’être rempli.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 49 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1640,7 +1600,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1670,7 +1629,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 51 -->
 
 <!-- tableau id=p051-t372 pages=51 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -1698,7 +1656,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p052-t152 pages=52 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1737,7 +1694,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 53 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1792,7 +1748,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1801,7 +1756,6 @@ Le programme 114 a bénéficié de l'ouverture de 182 M€ en AE et CP dans la 
 La loi n° 2020-1473 du 30 novembre 2002 de finances rectificative pour 2020 a finalement annulé 159,84 M€ d'AE et CP sur le programme 114, au regard de la cible de dépense retenue pour la fin d'année 2020.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 55 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1838,7 +1792,6 @@ La loi n° 2020-1473 du 30 novembre 2002 de finances rectificative pour 2020 a f
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1872,7 +1825,6 @@ Un appel en garantie de 76 289,78 € a été effectué en 2020, en application
 S’agissant de la garantie des emprunts destinés à financer des compléments de primes à l’arrachage des vignes, les articles 120 et 121 de la loi n° 2005-1720 de finances rectificative pour 2005 ont accordé la garantie de l’État au Conseil interprofessionnel du vin de Bordeaux (CIVB) et à l’Interprofession du Beaujolais pour les emprunts destinés au financement de compléments de primes à l’arrachage des vignes. La garantie à l’Interprofession du Beaujolais n’a pas été mise en place car les viticulteurs de cette région n’ont finalement pas été intéressés par cette procédure. La garantie concernant le CIVB porte sur un total de tirages de 16,5 M€ en capital. Le montant de l’encours en capital restant dû est en cours d'actualisation.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 57 -->
 
 ### ACTION
 
@@ -1914,7 +1866,6 @@ En 2020, la SGFGAS a versé 36,2 M€ aux établissements de crédit au titre d
 La dépense budgétaire a été de 40 M€, proche des crédits inscrits en loi de finances pour 2020 (43 M€) et a permis de maintenir le fonds de roulement pour l’indemnisation de sinistres FGAS à un niveau satisfaisant pour assurer la bonne gestion des procédures de fin d’année 2020 et de début de l’année 2021. Le solde comptable, d’un montant initial de 15,7 M€, diminué des indemnisations de sinistres et augmenté des quatre abondements de l’État intervenus en 2020 (9 M€ en mai, juillet et octobre et 13 M€ en décembre), est à la fin de l’année 2020 de 19,6 M€.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le coût du dispositif pour 2020 (36,2 M€) a conduit à une dépense d’indemnisation des sinistres plus faible que celle constatée en 2019 (39 M€). Les facteurs structurels suivants restent pour leur part à l’origine des sinistres enregistrés :
 
@@ -1937,7 +1888,6 @@ Si la sinistralité augmente de manière dynamique depuis 2010 (en lien avec la 
 Source SGFGAS
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 59 -->
 
 Les garanties concernant les fonds d’épargne (garanties données aux épargnants et à la CDC) n’ont donné lieu à aucun appel en garantie en 2020.
 
@@ -1977,7 +1927,6 @@ Dans le cadre d’une garantie de passif, l’État s’est en effet engagé, da
 Dans le cadre du plan de relance créé par l’article 6 de la loi n° 2009-122 du 4 février 2009 de finances rectificative pour 2009 puis modifié par l'article 101 de la loi n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010, le ministre chargé de l’économie a été autorisé à octroyer, à titre onéreux, la garantie de l’État aux prêts accordés aux entreprises signataires d’un contrat de partenariat et destinés à financer des projets dont la réalisation est jugée prioritaire (dans la limite de 10 Md€ et pour les contrats déclarés éligibles au dispositif de garantie avant le 10 novembre 2010).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le seul projet pour lequel ce dispositif a été utilisé concerne la construction de la ligne à grande vitesse Sud Europe Atlantique. L’État avait accordé deux garanties : une première de 1,06 Md€ sur des prêts commerciaux ; la seconde de 400 M€ sur un prêt long terme de la BEI.
 
@@ -2014,7 +1963,6 @@ A fin décembre 2020, les encours souscrits par les entreprises assurées au tit
 Dans ce contexte, les trois dispositifs n’ont donné lieu à aucun appel en garantie en 2020.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 61 -->
 
 ### ACTION
 
@@ -2065,7 +2013,6 @@ Le programme 114 compense en année N, pour chacune des procédures, l’éventu
 La dépense 2020 de 45,5 M€ correspond au déficit enregistré en 2019 au titre de l’assurance prospection (41,5 M€) et de la garantie du risque exportateur (4 M€), la garantie du risque de change ayant été bénéficiaire en 2019.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### Dispositifs créés en 2020 pour répondre à la crise issue de la pandémie de Covid-19 : CAP Francexport et CAP Francexport +
 
@@ -2103,7 +2050,6 @@ Une dotation de 0,5 M€ était prévue en 2020 pour couvrir les appels en gara
 L’encours garanti par la France au titre des activités de prêt de la Banque Européenne d’Investissement (BEI) en ACP (Afrique-Caraïbe-Pacifique) s’élève au 31 décembre 2020 à 224,0 M€ (210,9 M€ fin 2019), dont 1,4 M€ au titre des anciennes conventions de Lomé.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 63 -->
 
 Aucun appel en garantie n’est intervenu en 2020 et le dernier appel en garantie de l’État a été constaté en 2013. Toutefois, la BEI pourrait procéder à compter du mois de mars 2021 à un appel en garantie au titre de la convention de Cotonou I, qui ne serait que partiellement absorbé par les comptes-tampon dont la France dispose auprès de la BEI (le solde du compte  MSCA – Member State Call Account – était de 11,3 M€ au 31 décembre 2020)
 
@@ -2126,7 +2072,6 @@ Le taux brut de sinistralité prévu par la BEI est de 33,6 % de la garantie ap
 ## ÉPARGNE
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Épargne Programme n° 145 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2155,7 +2100,6 @@ En 2020, la collecte nette de livret A et de LDDS a connu une croissance excepti
 Une partie des dépôts effectués sur ces produits d’épargne réglementée est centralisée au Fonds d’épargne géré par la Caisse des dépôts et consignations (CDC) et constitue une ressource privilégiée pour le financement de missions d’intérêt général (prioritairement le logement social). Les dépôts effectués sur le livret A et le LDDS et non centralisés au Fonds d’épargne sont employés au financement des PME (au moins 80 %), au financement de projets contribuant à la transition énergétique ou à la réduction de l'empreinte climatique (au moins 10 %) et au financement de l’économie sociale et solidaire (au moins 5 %).
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Programme n° 145 Épargne 67 -->
 
 En matière d’épargne-logement, les produits concernés (CEL et PEL) sont destinés à soutenir l’effort d’épargne des ménages souhaitant réaliser un investissement immobilier. Ils permettent notamment aux ménages de se constituer un apport personnel pour souscrire un prêt immobilier d’épargne logement destiné à l’acquisition de leur résidence principale. Pour les PEL et CEL ouverts jusqu’au 31 décembre 2017, l’épargne logement est bonifiée par une prime d’État, selon la génération du PEL soit lors de la fermeture du produit soit, comme pour tous les CEL, lorsqu'un prêt d’épargne-logement est réalisé. Le paiement de ces primes est imputé sur le budget de l’État. En 2020, la collecte d’épargne-logement a été de 9 Md€ (avec capitalisation des intérêts) contre 6,4 Md€ en 2019. L’encours de PEL et de CEL a ainsi atteint 326 Md€ en 2020 contre 317 Md€ fin 2019 (source SGFGAS).
 
@@ -2180,7 +2124,6 @@ Cette stratégie a pour objectifs principaux :
 Le prélèvement forfaitaire unique (PFU), entré en vigueur  au 1er janvier 2018, a amélioré la lisibilité et la neutralité du système fiscal français, mettant fin à un système à la fois complexe, fragmenté et instable, mais aussi caractérisé par des taux d’imposition élevés. Depuis 2018, le PFU permet ainsi aux ménages d’investir dans des produits offrant un meilleur couple rendement-risque, suivant leur horizon de placement, ce qui devrait in fine se traduire par des gains de pouvoir d’achat.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Épargne Programme n° 145 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2197,7 +2140,6 @@ Le prélèvement forfaitaire unique (PFU), entré en vigueur  au 1er janvier 20
 ### INDICATEUR 2.1 Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 69 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2249,7 +2191,6 @@ Sources des données : les données sont issues de la direction générale du Tr
 Mode de calcul : il s’agit du rapport entre le prélèvement effectué par l’État sur le Fonds d’épargne et l’encours de livrets réglementés garantis par l’État. Le numérateur correspond au versement de la CDC à l’État au titre de la rémunération de la garantie du passif du Fonds d’épargne ; le dénominateur représente le total des encours de livrets A et LDDS en fin d’année.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 1.3 – Taux de clôtures de PEL donnant lieu à un prêt d'épargne logement
 
@@ -2290,7 +2231,6 @@ Au titre de l’année 2020, il a été décidé de ne pas réaliser de prélèv
 La dépense budgétaire liée au paiement des primes d’épargne-logement dépend essentiellement de la manière dont les détenteurs de produits d’épargne-logement les utilisent et de la décision de mobiliser leur compte ou de clôturer leur plan. Le taux de transformation des dépôts d’épargne-logement en prêts d’épargne-logement permet de mesurer dans quelle proportion ces produits sont utilisés conformément à leur vocation initiale, c’est-à-dire pour financer principalement l’acquisition d’une résidence principale ou la réalisation de travaux, et de juger de l’impact de la réforme intervenue en 2002, qui a conditionné l’octroi de la prime à la souscription d’un prêt d’épargne-logement. Les primes PEL représentent la quasi-totalité des primes versées (soit 99 %).
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 71 -->
 
 Le taux de transformation de l’épargne-logement en prêt d’épargne-logement en 2020 (0,3 %) est globalement stable depuis 2018, comme prévu dans le PAP 2020.
 
@@ -2327,7 +2267,6 @@ Cet indicateur a été modifié en 2016 afin de permettre un suivi plus fin des 
 Entre 2018 et 2019, la dégradation de l'indicateur de financement des sociétés non financières UE par les assureurs découle d'effets de conjoncture exceptionnels en 2019. La baisse des taux d'intérêt a en effet eu des répercussions significatives sur les ratios prudentiels, que les assureurs ont redressé en vendant des actions à hauteur de plusieurs milliards d’euros - ce qui se traduit par des indicateurs à la baisse. Cette baisse s’est poursuivie en 2020, notamment en raison du maintien d’un environnement de taux bas et d’une situation économique dégradée (marquée par exemple par la décollecte nette historique en assurance-vie).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2366,7 +2305,6 @@ Entre 2018 et 2019, la dégradation de l'indicateur de financement des société
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 73 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2397,7 +2335,6 @@ Entre 2018 et 2019, la dégradation de l'indicateur de financement des société
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p074-t226 pages=74 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2435,7 +2372,6 @@ Entre 2018 et 2019, la dégradation de l'indicateur de financement des société
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 75 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2490,7 +2426,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p078-t624 pages=78 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -2503,7 +2438,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 79 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2544,7 +2478,6 @@ Les crédits du programme « Épargne » ont été minorés de 1,5 M€ en AE e
 La loi n° 2019-1473 du 30 novembre 2020 de finances rectificative pour 2020 a annulé 24,44 M€ de crédits en AE et en CP sur le programme 145.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p080-t136 pages=80 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2560,7 +2493,6 @@ La loi n° 2019-1473 du 30 novembre 2020 de finances rectificative pour 2020 a a
 La réserve de précaution s’élevait en début de gestion à 12,4 M€ en AE et CP. Ces crédits ont été annulés en totalité en loi de finances rectificative de fin de gestion.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 81 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2597,7 +2529,6 @@ La réserve de précaution s’élevait en début de gestion à 12,4 M€ en AE
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L’exécution de ce programme s’effectue très majoritairement en AE égales aux CP. Le montant de 515 390 € correspond à des engagements en fin d'année 2020 qui donneront lieu à paiements en 2021.
 
@@ -2608,7 +2539,6 @@ Ceci s’explique principalement par la baisse des primes d’épargne-logement 
 Concernant les opérations gérées au sein de l’action 2, l’exécution 2020 se traduit par un montant de frais de gestion de 0,1 M€, en baisse par rapport à 2019 (0,55 M€).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 83 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2648,7 +2578,6 @@ Enfin, la SGFGAS a été désignée le 28 mai 2020 attributaire du marché publ
 Les crédits de l’action 1 inscrits en loi de finances initiale pour 2020, soit 85,5 M€, incluent un montant de 1,5 M€ au titre des crédits de fonctionnement (frais de gestion liés aux opérations d’épargne-logement).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les frais de gestion rémunèrent la prestation du CFF chargé de verser les primes d’épargne-logement aux établissements bancaires et de centraliser l’information portant notamment sur la répartition en nombre et en montant des primes d’épargne-logement demandées, versées et restituées au titre des PEL et des CEL. Cette dépense est corrélée au niveau de primes versées aux établissements bancaires.
 
@@ -2673,7 +2602,6 @@ Les prêts PEL sont actuellement peu compétitifs par rapport au taux des crédi
 L’encours global de l’épargne logement s’élève à 326 Md€ en 2020 (317 Md€ en 2019 et 311 Md€ en 2018) (données SGFGAS au 3 février 2021).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 85 -->
 
 ### ACTION
 
@@ -2721,7 +2649,6 @@ Les frais de gestion de la SGFGAS relatifs aux contrôles des prêts conventionn
 ## DOTATION DU MÉCANISME EUROPÉEN DE STABILITÉ
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Dotation du Mécanisme européen de stabilité Programme n° 336 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2760,7 +2687,6 @@ Les interventions du MES sont subordonnées à une stricte conditionnalité, ada
 Le MES repose sur un capital souscrit par les États membres de l’Union européenne dont la monnaie est l’euro selon une clé de contribution fixée à l’annexe I du traité instituant le MES (légèrement supérieure à 20  % pour la France). Suite à l’adhésion de la Lituanie fin 2014, le capital autorisé du MES est fixé à 704,8  Md€, et se compose de parts libérées (80,5 Md€) et de parts appelables (624,3 Md€). La souscription de la France au capital autorisé est de 142,6 Md€, dont 16,3 Md€ de parts libérées. Le MES dispose d’une capacité d’engagement de 500 Md€.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2020 Dotation du Mécanisme européen de stabilité BILAN STRATÉGIQUE Programme n° 336 89 -->
 
 Les instruments d’assistance du MES disponibles sont :
 
@@ -2793,7 +2719,6 @@ La souscription de la France aux parts libérées du capital autorisé du MES, d
 En 2017, la dérogation permettant au MES de ne pas payer les intérêts négatifs sur les facilités de dépôt placées auprès de l’Eurosystème a été levée. Le MES a donc commencé à verser des intérêts sur son dépôt placé auprès de l’Eurosystème.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Dotation du Mécanisme européen de stabilité Programme n° 336 BILAN STRATÉGIQUE PLR 2020 -->
 
 Au cours de l'année 2017, le MES a transféré 31 Md€ de la Bundesbank à la Banque de France. Afin d’assurer la neutralité de ce placement sur le capital du MES, dont la préservation est essentielle pour la stabilité financière de la zone euro, le Gouvernement français s'est engagé à procéder à la rétrocession au MES des intérêts perçus par la Banque de France tant que ceux-ci resteraient négatifs et sous réserve que d'autres États prennent un engagement similaire. Les intérêts rétrocédés par la France au MES se sont ainsi établis à 86,71 M€ en 2017. Pour l'année 2018, le Gouvernement a remboursé au total 102,5 M€ au titre des intérêts perçus par la Banque de France. Les autorités allemandes ont pris un engagement similaire et ont effectué les versements nécessaires pour couvrir les intérêts perçus en 2017 et 2018. A noter que de telles rétrocessions n’ont pas le caractère d’une dotation en capital accroissant la quote-part de la France au MES.
 
@@ -2826,7 +2751,6 @@ Aujourd’hui, le MES est engagé dans le financement de trois programmes d’as
 La situation macro-économique de Chypre et de l’Espagne fait l’objet d’une surveillance post-programme régulière biannuelle par la Commission européenne et par la BCE afin d’identifier d’éventuels risques dans la capacité à rembourser les prêts. Les derniers rapports de surveillance post-programme de la Commission, publiés après les missions réalisées à l’été et à l'automne 2020, respectivement auprès de Chypre et de l'Espagne, concluent à la capacité de ces pays à rembourser leurs prêts à court terme.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dotation du Mécanisme européen de stabilité Programme n° 336 91 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -2861,7 +2785,6 @@ La situation macro-économique de Chypre et de l’Espagne fait l’objet d’un
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Dotation du Mécanisme européen de stabilité Programme n° 336 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2902,7 +2825,6 @@ La situation macro-économique de Chypre et de l’Espagne fait l’objet d’un
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dotation du Mécanisme européen de stabilité Programme n° 336 93 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2924,7 +2846,6 @@ La situation macro-économique de Chypre et de l’Espagne fait l’objet d’un
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Dotation du Mécanisme européen de stabilité Programme n° 336 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2961,7 +2882,6 @@ La situation macro-économique de Chypre et de l’Espagne fait l’objet d’un
 Les crédits ont été ouverts par la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020, pour permettre la rétrocession des intérêts dus au titre de l’exercice 2019.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2020 Dotation du Mécanisme européen de stabilité JUSTIFICATION AU PREMIER EURO Programme n° 336 95 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2998,7 +2918,6 @@ Les crédits ont été ouverts par la loi n° 2020-935 du 30 juillet 2020 de fin
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Dotation du Mécanisme européen de stabilité Programme n° 336 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3038,7 +2957,6 @@ Après notification par le MES des intérêts définitifs payés en 2019 sur son
 ## AUGMENTATION DE CAPITAL DE LA BANQUE EUROPÉENNE D'INVESTISSEMENT
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3071,7 +2989,6 @@ En outre, le 1er mars 2020, est entrée en vigueur une autre opération, la mont
 Il convient par ailleurs de noter que, en dépit des conséquences financières importantes pour la banque de la crise liée à la Covid-19, aucune dépense n’a dû intervenir sur le programme 338 pour restaurer la situation financière de la BEI.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2020 Augmentation de capital de la Banque européenne d'investissement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 338 99 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -3104,7 +3021,6 @@ Il convient par ailleurs de noter que, en dépit des conséquences financières 
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3131,7 +3047,6 @@ Il convient par ailleurs de noter que, en dépit des conséquences financières 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2020 Augmentation de capital de la Banque européenne d'investissement JUSTIFICATION AU PREMIER EURO Programme n° 338 101 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3164,7 +3079,6 @@ Il convient par ailleurs de noter que, en dépit des conséquences financières 
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3201,7 +3115,6 @@ Il convient par ailleurs de noter que, en dépit des conséquences financières 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2020 Augmentation de capital de la Banque européenne d'investissement JUSTIFICATION AU PREMIER EURO Programme n° 338 103 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3229,7 +3142,6 @@ Aucune dépense n'est intervenue sur ce programme en 2020.
 ## FONDS DE SOUTIEN RELATIF AUX PRÊTS ET CONTRATS FINANCIERS STRUCTURÉS À RISQUE
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3266,7 +3178,6 @@ Ce transfert a été juridiquement acté par une délégation de gestion signée
 2Créé par le décret 2014-810 du 16 juillet 2014.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2020 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque BILAN STRATÉGIQUE Programme n° 344 107 -->
 
 ### Constats et évolutions au 31 décembre 2020
 
@@ -3307,7 +3218,6 @@ Les axes principaux de travail seront, pour les années à venir :
 - la mise en œuvre, en 2021, d’une nouvelle campagne de versement en une fois du solde des aides dites de « petit montant ».
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3316,7 +3226,6 @@ OBJECTIF 1 Assurer un versement efficient des aides aux collectivités territori
 ### INDICATEUR 1.1 Part (en nombre) des rejets de virement
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2020 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 344 109 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3351,7 +3260,6 @@ Comme attendu dans les prévisions et conformément à l’objectif fixé à l�
 Cet indicateur permet ainsi d’attester de la qualité du service rendu aux entités bénéficiaires et de l’efficacité de la gestion.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -3386,7 +3294,6 @@ Cet indicateur permet ainsi d’attester de la qualité du service rendu aux ent
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2020 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 344 111 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3413,7 +3320,6 @@ Cet indicateur permet ainsi d’attester de la qualité du service rendu aux ent
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p112-t226 pages=112 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3443,7 +3349,6 @@ Cet indicateur permet ainsi d’attester de la qualité du service rendu aux ent
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2020 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 344 113 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3483,7 +3388,6 @@ Cet indicateur permet ainsi d’attester de la qualité du service rendu aux ent
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3528,7 +3432,6 @@ La consommation de crédits de paiement étant de 179,406 M€, le montant des 
 3À noter que 11,5 M€ d'AE initialement non affectées ont été techniquement désengagées en 2020 pour permettre l’engagement de ces AE « fléchées » fonds de concours. L’opération est donc neutre budgétairement sur le montant total des AE dont a bénéficié le programme
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2020 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque JUSTIFICATION AU PREMIER EURO Programme n° 344 115 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -3560,7 +3463,6 @@ Outre la réserve de précaution à hauteur de 6,996 M€, le programme 344 n�
 Suite à l’annulation en novembre 2020 des crédits mis en réserve, la réserve disponible en fin de gestion était donc nulle.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3597,7 +3499,6 @@ Suite à l’annulation en novembre 2020 des crédits mis en réserve, la réser
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2020 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque JUSTIFICATION AU PREMIER EURO Programme n° 344 117 -->
 
 Au global, ce sont 3 milliards d’euros d’engagements qui ont été ouverts sur le fonds de soutien, dont 50  M€ ouverts en loi de finances initiale 2014, 1,427 milliards d’euros en loi de finances initiale pour 2015 et 1,5 milliard d’euros en loi de finances rectificative pour 2015, le reste provenant d’attributions de fonds de concours à hauteur 11,5  M€ par année depuis 2014 (soit au total 80,5 M€). Ces engagements sont suffisants pour couvrir, sur la durée de vie du fonds jusqu’en 2028, le versement de l’ensemble des aides notifiées.
 
@@ -3622,7 +3523,6 @@ c) 7 544,12 € ont été consommés au titre de la convention signée avec l�
 Au total, le montant d’engagements non couverts par des paiements au 31 décembre 2020 s’élève à 1 707,53 M€.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3666,7 +3566,6 @@ En matière d’autorisations d’engagements :  une consommation d’AE à haut
 - 30 000 € en octobre 2020 au titre de la reconduction annuelle de la convention signée avec la Banque de France pour la période 2020-2021.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2020 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque JUSTIFICATION AU PREMIER EURO Programme n° 344 119 -->
 
 Compte tenu du niveau des engagements en 2020, le programme 344 pourra bénéficier d’un montant de report d’AE de 551 300 € nécessaires pour faire face en 2021 et les années suivantes aux besoins de fonctionnement du fonds de soutien.
 
@@ -3697,7 +3596,6 @@ Le niveau des aides effectivement versées en 2020 s’est élevé à 177,807 M
 En conséquence, l’ASP disposera au 1er janvier 2021 d’un solde de trésorerie à hauteur de 3,742 M€ pour le règlement des échéances d’aide en début d’année 2021.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 

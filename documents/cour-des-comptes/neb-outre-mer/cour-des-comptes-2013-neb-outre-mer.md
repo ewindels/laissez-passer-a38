@@ -89,7 +89,6 @@ Le programme 138 est caractérisé par une difficulté récurrente : la sous-est
 La soutenabilité des politiques pluriannuelles, en l’occurrence contrats de projets et aides au logement, demeure fragile, estimée à travers le montant important des restes à payer en fin d’année, de l’ordre de 1 630 M€ au 31 décembre 2013. La Cour incite donc la DGOM et les services déconcentrés à poursuivre la fiabilisation de la comptabilité des engagements et à procéder au retrait des AE prévues pour des projets qui ne se réalisent pas.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION OUTRE-MER 5 -->
 
 ##### ___________ PRINCIPALES RECOMMANDATIONS __________
 
@@ -122,7 +121,6 @@ Les crédits de la mission outre-mer sont pour l’essentiel des dépenses d’i
 Le ministère chargé de l’outre-mer est, depuis le 16 mai 2012, le ministère des Outre-mer (MOM), ministère de plein exercice. A compter du 2 octobre 2013, la DéGéOM (délégation générale à l’outre-mer) devient la Direction Générale des Outre-mer (DGOM). Cette évolution s’inscrit dans le cadre de la réorganisation de l’administration centrale du ministère de l’intérieur. Les missions de la DGOM sont inscrites à l’article 10 du décret n° 2013-728 du 12 août 2013 portant organisation de l’administration centrale du ministère de l’intérieur et du ministère des Outre-mer. Ministère de plein exercice depuis 2013, le ministère des outre-mer ne relève plus de la DEPAFI qui n’intervient plus dans le processus d’élaboration du PLF et de programmation du budget. Le budget du ministère fait désormais l’objet d’échanges directs avec la Direction du Budget, en présence du CBCM.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION OUTRE-MER 7 -->
 
 #### 3 - La place de la mission Outre-mer par rapport à l’ensemble des crédits de l’Etat pour l’outre-mer
 
@@ -149,7 +147,6 @@ La politique transversale de l’Etat outre-mer est portée par 89 programmes re
 La mise en place du nouveau gouvernement a entrainé une réorganisation des axes de la politique transversale (toujours au nombre de six), l’axe relatif à l’égalité des chances de la jeunesse ultramarine devient l’axe 2. Outre cette modification, le DPT Outre-mer 2013 n’a pas fait l’objet de modifications majeures.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Les dépenses de l’exercice et la gestion des I - crédits
 
@@ -178,7 +175,6 @@ Le tableau ci-dessous présente les montants des crédits initiaux alloués à l
 [^1]: 1 Ce tableau d’ensemble ne comprend pas les montants du titre 2.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION OUTRE-MER 9 -->
 
 #### 2 - Une ouverture des crédits moindre par rapport à 2012
 
@@ -203,7 +199,6 @@ Le taux de consommation du programme 123 est de 94,6 % en AE et 97,3 % en CP. Ce
 Les taux de consommation en 2013 sont similaires à ceux de 2012 (98,5 % en AE ; 98,2 % en CP). Les montants des crédits restants disponibles sont raisonnablement modérés et le niveau de consommation demeure élevé, ce qui est convenable.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ### B - La programmation des crédits
 
@@ -230,7 +225,6 @@ crédits en loi de finances
 Sur le programme 138, les crédits ouverts en lois de finances initiale et rectificative pour 2013 ont permis de couvrir l’ensemble des engagements du ministère sur les différents dispositifs du programme au titre de l’exercice 2013, à l’exception de 10,1 M€ sur le dispositif de compensation de charges sociales correspondant à la revalorisation du montant initial du bonus 2012 (montant issu des prévisions de réalisation transmises le 17 décembre 2013 par les organismes de sécurité sociale).
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION OUTRE-MER 11 -->
 
 Au sens strict de la comptabilité publique, il n’existe pas de charges à payer envers les organismes de sécurité sociale dans la mesure où la présence d’un éventuel différentiel entre les prévisions et les réalisations ne correspond pas à un engagement juridique initial faisant grief pour le ministère des outre-mer. La présence d’un écart témoigne cependant bel et bien d’un service fait par les organismes de sécurité sociale qu’il conviendrait d’honorer. Le tableau ci-dessous présente les écarts constatés chaque année entre les besoins exprimés par les organismes de sécurité sociale et les versements effectués par le ministère des outre-mer :
 
@@ -252,7 +246,6 @@ Tableau n° 3 :  Ecarts entre les besoins exprimés et les versements
 S’agissant des « dettes » antérieures à l’exercice 2013 du ministère des outre-mer à l’égard des organismes de sécurité sociale (77 M€ au 31 décembre 2012), ces dernières n’ont pas été honorées par des versements effectués en 2013. Elles sont constituées en grande majorité de la  dette contractée à l’égard du RSI2, laquelle reste encore à affiner dans la mesure où il inclut la compensation de taxations d’office des employeurs n’ayant pas satisfait à leurs obligations déclaratives. Les 2 Dette contractée en 2009 envers le RSI : le montant annoncé (55,8 M€) est contesté par l’État et demeure en cours d’expertise (imputation à l’État des cotisations dues par les indépendants du fait de taxations d’office pour les employeurs n’ayant pas satisfait à leurs obligations déclaratives).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 démarches entreprises conjointement par la DSS, la direction du budget et la DGOM auprès de l’ACOSS et du RSI pour que soit expertisée la réalité de cette dette, dont une partie est virtuelle dans la mesure où elle concerne des entrepreneurs ayant cessé leur activité, n’ont pas encore abouti.
 
@@ -263,7 +256,6 @@ Bien que des efforts soient consentis depuis quelques années dans le sens d’u
 À l’intérieur du programme 123, alors même que des crédits restent disponibles en fin d’exercice (41 M€ en AE, 18 M€ en CP, cf. page 8), force est de constater que, depuis plusieurs années, la ligne affectée à la desserte maritime de Saint-Pierre-et-Miquelon (4 039 000 € budgétés en LFI, alors que le coût accepté par l’État est supérieur et évolue à la hausse) n’a pas permis d’honorer l’ensemble des dépenses dues au titre des marchés conclus pour la desserte internationale, qui s’élevaient en 2013 à 4,8 M€ en AE et 6,1 M€ en CP. Cela a été traité en gestion : d’une part, les besoins pour la couverture du marché « amont/aval » ont quant à eux été intégralement couverts en gestion ; d’autre part, les besoins pour la couverture des sommes dues au titre de la DSP ont été couverts pour les trois premiers trimestres de 2013, les besoins du quatrième trimestre feront l’objet d’une régularisation courant 2014 une fois notifiés.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION OUTRE-MER 13 -->
 
 ### C - La gestion des crédits en cours d’exercice
 
@@ -286,7 +278,6 @@ a) Les crédits complétant ceux ouverts en LFI
 Les crédits ouverts en LFI pour 2013 pour la mission outre-mer (2 188 238 650 € en AE et 2 038 863 758 € en CP) ont été abondés en gestion par voie de fonds de concours et attributions de produits à hauteur de 22,7 M€ en AE/CP. Par ailleurs, 24,88 M€ en AE et 33,78 M€ en CP ont été obtenus au titre des reports de crédits de 2012 sur 2013.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 b) Les mouvements opérés en cours d’année
 
@@ -305,7 +296,6 @@ Un certain nombre d’actions de globalisation entre actions d’un programme on
 Sur le programme 123, des redéploiements à partir des crédits affectés aux opérations contractualisées sont venus abonder la LBU en CP (environ 8 M€). Par ailleurs, 4,3 M€ ont été redéployés au profit du Fonds de continuité territoriale (action n°03) du fait des surconsommations des dispositifs d’aide à la continuité territoriale et du passeport mobilité études dans le périmètre des DOM. Ce redéploiement au profit de LADOM a été complété par une ouverture de crédits en LFR à hauteur de 2,6 M€.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION OUTRE-MER 15 -->
 
 Sur le programme 138, un redéploiement a été effectué au sein du programme 138 suite au dégel intervenu en fin de gestion. L’affectation du dégel, tout d’abord calquée sur les montants des crédits gelés au titre de la réserve initiale, a ensuite due être modifiée de sorte qu’il soit affecté dans son intégralité aux compensations des exonérations de charges patronales. De plus, des mesures d’économies à hauteur de 14,5 M€ en CP sur plusieurs dispositifs (SMA T5, formation professionnelle, aide au fret et autres mesures d’aides aux entreprises) ont pu être affectées au dispositif de compensation d’exonérations.
 
@@ -328,7 +318,6 @@ Dans le cadre du contentieux lié aux dispositifs du fonds de continuité territ
 Le plafond d’emploi du P138 a atteint 5086 ETPT en 2013, soit une hausse de 220 ETPT par rapport à 2012. Le plafond a été consommé dans son intégralité ; cela est en conformité avec le niveau fixé dans le projet annuel de performance.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t245 pages=16 -->
 - **Titre** : Tableau n° 4 : calendrier de mise en œuvre du SMA 6000
@@ -352,7 +341,6 @@ S’agissant des crédits du titre 2, le programme 138 a consommé 136 779 960 �
 - d’avancer au 12 décembre 2013, la date de reversement des « avances de trésorerie solde» (ATS), avance à partir desquelles les volontaires du SMA sont rémunérés. Pour mémoire, la date de reversement était fixée à fin décembre lorsque le SMA était rattaché au MININT et la solde était comptabilisée à m+1 ;
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION OUTRE-MER 17 -->
 
 - de comptabiliser pour la seule année 2013, 13 mois de solde (décembre 2012 et les 12 mois de 2013), soit un surcoût de 1,07 M€. A compter du 1er janvier 2014, seuls les 12 mois de solde de 2014 seront comptabilisés.
 
@@ -373,7 +361,6 @@ Les montants des dépenses de fonctionnement (titre 3 – catégorie 31), pour l
 Alors que sur l’exercice 2012, à l’échelle de la mission, la décrue des dépenses de fonctionnement telle que visée par la loi de programmation pour les finances publiques (LPFP) 2011-2014 était amorcée, l’exercice 2013 révèle une croissance des dépenses sur cette ligne. L’évolution du montant de ces crédits, essentiellement portés par le programme 138 pour le fonctionnement du service militaire adapté (SMA), est à relier avec la montée en puissance du SMA.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### 2 - Des dépenses toutefois contenues
 
@@ -396,7 +383,6 @@ En 2013, le SMA a consommé 47,8 M€ en T3. La consommation augmente de 3 % par
 Sur le programme 138, l’action n° 03 « Pilotage des politiques des outre-mer » a été créée (2,9 M€ AE/CP). Cette action est destinée à porter certaines dépenses de fonctionnement individualisables du ministère des outre-mer en tant que ministère de plein exercice. En LFI 2013, le ministère de l’Intérieur a transféré au ministère des outre-mer une partie de ses crédits de fonctionnement portée jusqu’alors par le programme 216 « Conduite et pilotage des politiques de l’intérieur ». Une convention de gestion passée entre les deux ministères détermine les conditions de fonctionnement global du ministère des outre-mer s’agissant des domaines non transférés. Ces crédits de fonctionnement et d’intervention concernent les services du cabinet du ministre, ceux de la Direction générale des outre-mer (DGOM) et ceux de la Délégation interministérielle à l’égalité des chances des français d’outre-mer (DIECFOM). Il s’agit des dépenses courantes, de type fournitures et matériels de bureau, déplacements, documentation, frais de communication et de représentation, et plus généralement toutes les dépenses individualisables. Les dépenses lourdes d’infrastructures de réseaux de communication et informatiques ainsi que les dépenses immobilières sont exclues de cette dotation dans la mesure où elles continuent d’être assurées par le ministère de l’Intérieur dans une logique de mutualisation et de rationalisation de ces dépenses.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION OUTRE-MER 19 -->
 
 ### C - Les dépenses d’intervention (titre 6)
 
@@ -436,7 +422,6 @@ Les dépenses d’intervention se répartissent entre dépenses de guichet, dép
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le programme 138 est essentiellement constitué de dépenses de guichet (à 97 %) ; le programme 123 est constitué à 67 % de dépenses discrétionnaires.
 
@@ -479,7 +464,6 @@ Tableau n° 8 : Montants des AE consommés en 2013 par dispositifs
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION OUTRE-MER 21 -->
 
 Source : DGOM
 
@@ -498,7 +482,6 @@ Certaines dépenses, même si elles ne relèvent pas d’une obligation juridiqu
 Sur le programme 123, en matière de logement, les programmations sont arrêtées annuellement par les comités départementaux de l’habitat et les subventions ne sont décidées qu’après instruction des dossiers présentés par les opérateurs, dans le cadre d’objectifs fixés annuellement par le responsable de programme. Les consommations de la LBU s’étaient élevées en 2012 à 245,77 M€ en AE et 225,36 M€ en CP. En 2013, le niveau de consommation s’établit 233,71 M€ en AE et 243,35 M€ en CP soit une baisse de 4,9 % des AE et une hausse de 8 % des CP par rapport à l’exercice précédent. En ce qui concerne les CPER et contrats de développement ils peuvent être considérées comme « semi-rigides » dans la mesure où elles sont inscrites dans un document contractuel. Les consommations pour l’ensemble de ces opérations (action n°02) au titre de l’exercice 2012 s’étaient élevées à 225,32 M€ en AE et 126,61 M€ en CP. En 2013, le niveau de consommation s’établit à 177,95 M€ en AE et 149,22 M€ en CP soit une baisse de 21 % des AE et  une hausse de 17,9 % des CP par rapport à l’exercice précédent.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Sur le programme 138, les aides à l’insertion et emploi COM regroupent un grand nombre de dispositifs dont les principaux sont les CDL (chantiers de développement local) permettant d’assurer un salaire aux plus démunis en échange d’un travail d’intérêt général, et le programme « cadres avenir » en Nouvelle-Calédonie destiné à assurer la formation en métropole de cadres d’origine mélanésienne et leur permettre à leur retour d’intégrer des postes à responsabilités. Les consommations pour ces opérations au titre de l’exercice 2012 s’étaient élevées à 10,96 M€ en AE et 10,95 M€ en CP. En 2013, le niveau de consommation s’établit à 9,22 M€ en AE et 9,22 M€ en CP soit une baisse de 15,8 % des AE et 15,7 % des CP.
 
@@ -507,7 +490,6 @@ Sur le programme 138, les aides à l’insertion et emploi COM regroupent un gra
 Sur le programme 138, le nombre de dispositifs du périmètre des dépenses d’intervention est resté à onze, entre 2011 et 2013. Sur le programme 123, il est passé en 2013 de dix-huit à dix-sept dispositifs. En effet, le financement de l’agence de santé des îles Wallis-et-Futuna était supporté jusqu’en 2012 par l’action 4 du programme 123. Inscrit pour un montant de 25 971 230 € en AE et CP, il fait l’objet d’un transfert sur le programme 204 « Prévention sanitaire et offres de soins » du ministère chargé de la santé, à compter de 2013 dans la logique d’une plus grande cohérence entre le portage budgétaire et l’exercice de la tutelle technique et opérationnelle des établissements de soins.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION OUTRE-MER 23 -->
 
 #### 4 - Un niveau de consommation en 2013 globalement similaire à celui de 2012
 
@@ -537,7 +519,6 @@ En 2013, les dépenses d’intervention ont décru de 10,8% sur le programme 123
 La loi de programmation des finances publiques pour 2011-2014 prévoit la réduction de 10 % des dépenses d’intervention à l’horizon 2013. Cependant, les annexes de cette loi précisent que « les crédits de la mission « Outre-mer », destinés à financer des dispositifs spécifiques à destination des populations ultramarines, progresseront légèrement sur la période de programmation. », en précisant les dispositifs concernés, notamment la mise en œuvre des décisions du conseil interministériel de l’outre-mer (CIOM) du 6 novembre 2009, justifiant cette dérogation. Ainsi, les programmes de la mission « outre-mer », supportant pour l’essentiel des dispositifs d’intervention dont la majorité constitue des dépenses de guichet ou des dépenses obligatoires, n’ont pas été soumis au cours du triennal 2011-2013 aux normes visant à une réduction de 10 %.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### D - Les dépenses d’investissement (titre 5)
 
@@ -568,7 +549,6 @@ L’exécution en AE doit être consolidée de 5,3 M€ qui ont été affectés 
 En 2013, aucune opération n’a été annulée, une a été reportée (d’un montant de 3,2 M€) et deux ont été ajoutées pour un montant total de moins d’1 M€. Le montant des AE affectées non engagées reportées sur l’exercice 2014 est 5,36 M€.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION OUTRE-MER 25 -->
 
 #### 2 - Des investissements soutenables
 
@@ -601,7 +581,6 @@ Le montant des dépenses fiscales sont les suivants pour 2013 :
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Sur le programme 123, le solde de la dépense fiscale a cru entre 2012 et 2013 (+ 34 M€) principalement du fait d’un volume plus important de réductions d’impôts au titre des investissements effectués dans le secteur du logement social dans les DOM et COM (+ 92 M€). En 2014, les dépenses fiscales augmenteront par rapport à 2013 notamment par le biais de régimes de TVA particuliers en Guadeloupe, Martinique et à la Réunion dont le chiffrage pour 2014 est estimé à 1260 M€ contre 1160 M€ en 2013. Concernant le programme 138, la dépense fiscale est quasiment stable entre 2012 et 2014. En 2013, le dispositif d’abattement applicable aux bénéfices des entreprises provenant d’exploitations situées dans les départements d’outre-mer a été plus largement sollicité qu’en 2012 (+ 3 M€). En 2014, les exonérations concernant certaines matières premières ainsi que des produits pétroliers devraient s’élever à 195 M€ contre 190 M€ en 2013.
 
@@ -614,7 +593,6 @@ Parallèlement à ces travaux interministériels, deux évaluations inscrites au
 - l'évaluation de la défiscalisation dans le cas du secteur de la plaisance ;
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION OUTRE-MER 27 -->
 
 - l'évaluation de la production de logements sociaux neufs. Cette évaluation a été conduite dans les départements le Guyane et de La Réunion et portait sur les années 2009 à 2011.
 
@@ -635,7 +613,6 @@ a) Un périmètre élargi depuis 2011
 Les politiques publiques du ministère des outre-mer en matière de formation professionnelle et d’inclusion dans l’emploi (relevant du programme 138) et de continuité territoriale (programme 123) font l’objet pour ce qui concerne les départements d’outre-mer d’une délégation au bénéfice d’un opérateur unique : l’agence de l’outre-mer pour la mobilité (LADOM). A cet effet, il lui est versé d’une part une subvention pour charges de service public (catégorie 32 – 8,3 M€ en AE/CP) laquelle a vocation à payer les frais de personnel de l’agence ainsi qu’une partie de ses frais de fonctionnement relatifs à la mise en œuvre de ses missions qui lui sont confiées dans le cadre de la loi pour le développement économique de l’outre-mer (LODEOM). D’autre part, l’État lui verse, conformément à la convention de gestion du 9 décembre 2010 et du contrat d’objectifs et de performance du 15 avril 2013, des crédits d’intervention (T6) pour assurer tant la mise en œuvre des dispositifs de formation professionnelle et d’inclusion dans l’emploi que l’exercice de la continuité territoriale. Ces crédits (56,1 M€ en AE ; 48,1 M€ en CP) représentent la grande majorité des fonds perçus par l’opérateur.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Au regard de la finalité du programme 138, les dépenses directement liées à la formation professionnelle en mobilité (prise en charge des frais pédagogiques, de l’indemnisation des stagiaires et d’une allocation d’installation) sont rattachées au programme 138 « Emploi outre-mer » (14,5 M€ en AE, 6,5 M€ en CP). En revanche, sont rattachées au programme 123 « Conditions de vie outre-mer » les aides mises en œuvre dans le cadre de la continuité territoriale - aide à la continuité territoriales (ACT), passeport mobilité études (PME), passeport mobilité formation professionnelle (PMFP). Lors de la mise en œuvre de la LODEOM, la question du rattachement au programme 138 de ces aides au transport directement liées à la formation en mobilité (PMFP) s’est posée mais n’a pas, jusqu’à ce jour, été retenue dans le cadre des arbitrages budgétaires.
 
@@ -648,7 +625,6 @@ c) Des effectifs réduits
 En 2013, en périmètre constant, le plafond d’emplois de LADOM est passé de 138 à 134 ETP. En périmètre courant, le plafond d’emplois est passé de 150 ETP à 134. Cette réduction du nombre d’emplois respecte le triennal 2011-2013. En 2013, LADOM a bénéficié comme en 2012 de la possibilité d’embauche de jeunes volontaires du service civique lesquels ne rentrent pas dans leur plafond d’emplois.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION OUTRE-MER 29 -->
 
 #### 2 - Les subventions
 
@@ -679,7 +655,6 @@ Au sein de la maquette de performance 2013 de la mission « outre-mer », trois 
 - l’indicateur 1.1 du P138, « Emploi outre-mer » : « Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM » ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - l’indicateur 2.1 du P138, « Emploi outre-mer » : « Taux d’insertion des volontaires du SMA en fin de contrat » ;
 
@@ -700,7 +675,6 @@ Dans le PAP 2013, l’indicateur 2.1, « Taux d’insertion des volontaires du S
 Ces nouveaux sous-indicateurs permettent de renforcer la sincérité de la maquette de performance.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION OUTRE-MER 31 -->
 
 -Sur le programme 123 – « conditions de vie outre-mer » :
 
@@ -727,7 +701,6 @@ Cet indicateur répond au deuxième objectif du programme 123, « Accompagner le
 Il s’agit de l’unique indicateur du troisième objectif du programme 123, « Optimiser l’efficience des dispositifs favorisant la continuité territoriale ». Il traduit la nécessité de maîtriser les coûts du transport aérien dans le cadre de la politique de continuité territoriale, qui est une priorité du ministère chargé de l’outre-mer.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 c) Une maquette reconduite en 2014
 
@@ -750,7 +723,6 @@ Le tableau ci-dessous dresse les résultats en 2011, 2012 et 2013 pour les trois
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION OUTRE-MER 33 -->
 
 Source : DGOM
 
@@ -767,7 +739,6 @@ Les restes à payer de la mission outre-mer s’élèvent à 1630 M€ au 31 dé
 Concernant le logement, le montant des restes à payer est moindre fin 2013 (877 M€) que fin 2012 (920 M€). Ce volume représente environ quatre annuités d’engagement sur cette ligne budgétaire. Il convient toutefois de veiller à abonder suffisamment en CP le budget 2014. Une augmentation de plus de 8% de la dotation est prévue en crédits de paiement pour 2014 par rapport à la LFI 2013 (245 M€ en 2014 contre 227 M€ en 2013) à laquelle s’ajoute une partie du report des CP ouverts en LFR (17,5 M€). Les tensions sur les moyens de paiement de la LBU seront maitrisées par cette majoration de la ressource. Une vigilance particulière devra également apportée sur les conditions de réalisation des opérations les plus anciennes et le travail de retrait des AE affectées non engagées entrepris par les DEAL est à poursuivre en 2014.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Concernant la politique contractuelle, le montant des restes à payer fin 2013 (366 M€) est supérieur à celui fin 2012 (202 M€). Une hausse du ratio AE/CP (passant de 72% à 91%) ainsi qu’une hausse des CP de 10% entre les LFI 2012 et 2013 ne se sont pas révélées suffisantes pour à contenir l’augmentation des restes à payer.
 
@@ -778,7 +749,6 @@ Il est à noter que la soutenabilité des politiques pluriannuelles, en l’occu
 Les recommandations de la Cour sur l’exécution budgétaire 2012 étaient au nombre de cinq. Une est devenue sans objet alors que quatre d’entre elles ont été suivies partiellement. Ces recommandations sont reconduites au titre de l’exercice 2013.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION OUTRE-MER 35 -->
 
 <!-- tableau id=p035-t197 pages=35 -->
 - **Titre** : Tableau n° 13 :  Suivi des recommandations de la NEB 2012

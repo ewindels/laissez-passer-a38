@@ -193,7 +193,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Défense
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -232,7 +231,6 @@ Le programme 178 « Préparation et emploi des forces » (17,4 Md€ en CP) fina
 - d’accélérer la montée en puissance des services de renseignement pour faire face à l’évolution des menaces ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 - de maintenir un niveau d’ambition élevé en innovation dans les domaines opérationnel, capacitaire, technologique et industriel ;
 
@@ -269,7 +267,6 @@ Enfin, la trajectoire du programme 144 « Environnement et prospective de la pol
 (du point de vue du citoyen)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p012-t113 pages=12 -->
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 Cible | 2027 cible | 2028 cible | 2029 cible |
@@ -293,12 +290,10 @@ Le programme 146 conserve pour les années à venir les taux de réalisation des
 La maîtrise des risques du programme 146 passe par un contrôle systématique de ses principaux engagements au travers d’un contrôle interne financier associant le contrôle budgétaire à une comitologie proportionnée aux enjeux des opérations, telle que prévue par la gouvernance ministérielle des investissements actualisée en 2019. L’objectif de 85 % pour le taux de réalisation des livraisons valorisées est maintenu. L’assiette de calcul prend en compte des jalons spécifiques avec un poids financier plus ou moins important à chaque année. Cet indicateur est complémentaire avec le taux de réalisation des opérations d’armement principales, d’où la cohérence de maintenir un objectif élevé et proche de ce dernier.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
@@ -733,10 +728,8 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -818,15 +811,12 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONTRIBUTION AU FINANCEMENT DES PENSIONS DE RETRAITE DES FONCTIONNAIRES DE L’ÉTAT
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -866,7 +856,6 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 ## Budget européen
 
@@ -884,7 +873,6 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 # PROGRAMME 144 : Environnement et prospective de la politique de défense
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -915,7 +903,6 @@ Concernant le projet de nouveau siège, l’année 2027 marquera la réalisation
 ##### Dans un contexte marqué par l’intensification des menaces et le renforcement de l’économie de guerre, la DRSD adaptera son action afin d’accroître la protection de la sphère « défense ». Ses priorités porteront sur la prévention
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 et la détection des ingérences, le renforcement de la vigilance face à leurs répercussions sur le territoire national, ainsi que la sécurisation de la BITD. Le service intensifiera la lutte contre les pratiques corruptives, les compromissions et les vulnérabilités internes, dans un contexte de forte augmentation des effectifs et de développement de la réserve opérationnelle.
 
@@ -942,7 +929,6 @@ Les principaux engagements porteront sur la poursuite des efforts en matière d�
 Le « Fonds Innovation Défense » et le fonds DEFINVEST poursuivront leurs actions au bénéfice des entreprises et des PME d’intérêt stratégique, afin de consolider la BITD française. L’année 2027 sera également la première année de mise en œuvre des contrats d’objectifs et de performance 2027-2031 pour tous les opérateurs rattachés au programme. Le programme 144 financera des projets duaux intéressant directement le domaine de la défense. Ces projets sont menés par deux opérateurs : le CNES pour les projets labellisés d’intérêt sécurité et défense et le CEA pour le programme interministériels NRBC-E et pour la mise en œuvre de l’accord général de partenariat avec le ministère relatif à l’innovation de défense.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Orienter et conduire la diplomatie de défense
 
@@ -977,7 +963,6 @@ La DGRIS coordonnera le « programme des personnalités d’avenir de la défens
 ##### INDICATEUR 5.1 : Taux de réalisation des programmes de recherche civile répondant à des besoins de la défense
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1028,7 +1013,6 @@ Dénominateur : nombre total d’avis émis dans cette même période.
 Afin de répondre à l’augmentation constante des demandes de contrôles (primaires et élémentaires) et d’habilitations, la DRSD poursuit sa transformation. Deux systèmes d’information sont actuellement utilisés pour optimiser les opérations de traitement et d’analyse. Leur évolution va se poursuivre en 2027 en vue d’une optimisation des processus numériques liés aux enquêtes administratives. Un troisième système d’information sera aussi mis en œuvre.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1075,7 +1059,6 @@ Son choix correspond à l’articulation entre trois moyens d’action compléme
 - former des ingénieurs dans les écoles sous tutelle de la Direction générale de l’armement (DGA).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 #### INDICATEUR
 
@@ -1110,7 +1093,6 @@ Le processus de sélection et de suivi des jalons a été renforcé, avec notamm
 Le contrôle des transferts des biens et des technologies sensibles est un enjeu essentiel pour prévenir la prolifération des armes et des technologies pouvant menacer la sécurité de nos forces déployées et celles de nos alliés. Un contrôle national défaillant pourrait, de plus, priver les entreprises françaises de la possibilité de concourir aux marchés d’armement dans certains pays.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1159,7 +1141,6 @@ L’indicateur taux de réalisation des études mesure la performance annuelle d
 Le taux de réalisation calcule l’avancement des engagements juridiques des études prévues par l’opération budgétaire (OB) « espace ».
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 Source des données : DGA/AID.
 
@@ -1200,7 +1181,6 @@ L’indicateur taux de progression est le rapport entre SP réalisée et SP pré
 La prévision fixée pour 2027 (90 %) prend en compte le fait que les études amont ont pour vocation d’explorer des voies technologiques prometteuses et de se fixer un objectif ambitieux dans ce nouveau champ de conflictualité. Le taux de 90 %, correspond à un avancement nominal des études et à un avancement nominal des développements des démonstrateurs. Toutefois, plus l’exécution est avancée et plus les travaux sont complexes ce qui peut induire un risque de variabilité de cet indicateur. L’indicateur répond aux critères de la performance définie par une cible progressive et ambitieuse dont la réalisation n’est pas acquise.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 5 – Améliorer la qualité et l'orientation des programmes de recherche civile répondant à des besoins de la défense
 
@@ -1235,7 +1215,6 @@ Mode de calcul : le taux de réalisation est constitué du nombre de jalons fran
 La cible de l’indicateur pour 2027 (85 %) traduit la démarche volontariste du ministère des armées de poursuite des efforts en recherche d’intérêt défense au CEA et au CNES. Elle se fonde sur une démarche opérationnelle d’atteinte de jalons représentatifs des efforts en recherche d’intérêt défense, afin de rendre compte des avancées consécutives aux financements versés par le ministère des armées. L’objectif prend en compte une part de risque inhérente à la recherche scientifique.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1271,7 +1250,6 @@ La cible de l’indicateur pour 2027 (85 %) traduit la démarche volontariste du
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p040-t136 pages=40 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -1303,7 +1281,6 @@ La cible de l’indicateur pour 2027 (85 %) traduit la démarche volontariste du
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 <!-- tableau id=p041-t236 pages=41 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1329,7 +1306,6 @@ La cible de l’indicateur pour 2027 (85 %) traduit la démarche volontariste du
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t152 pages=42 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -1359,7 +1335,6 @@ La cible de l’indicateur pour 2027 (85 %) traduit la démarche volontariste du
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 ## Justification au premier euro
 
@@ -1384,7 +1359,6 @@ La cible de l’indicateur pour 2027 (85 %) traduit la démarche volontariste du
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p044-t393 pages=44 -->
 - **Titre** : Synthèse - répartition des crédits par OS et par titre (en M€)
@@ -1413,7 +1387,6 @@ La cible de l’indicateur pour 2027 (85 %) traduit la démarche volontariste du
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t154 pages=45 -->
 - **Titre** : Échéancier des paiements associés aux engagements par opération stratégique (en M€)
@@ -1468,7 +1441,6 @@ La cible de l’indicateur pour 2027 (85 %) traduit la démarche volontariste du
 Tableau des autorisations d’engagement sur TF (en M€)
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t113 pages=46 -->
 | Opérations stratégiques | AEANE fin 2026 | AE affectées 2027 | Engagements 2027 sur TF |
@@ -1500,7 +1472,6 @@ Tableau des autorisations d’engagement sur TF (en M€)
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 ### Dépenses pluriannuelles
 
@@ -1528,7 +1499,6 @@ Tableau des autorisations d’engagement sur TF (en M€)
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1558,7 +1528,6 @@ Tableau des autorisations d’engagement sur TF (en M€)
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 ### Justification par action
 
@@ -1595,7 +1564,6 @@ En 2027, les axes d’effort de la DGSE s’inscrivent à la fois dans un object
 Ainsi, les investissements du Service se poursuivront afin de faire face aux évolutions technologiques à venir, en particulier dans les domaines du cyber et de l’intelligence artificielle, tout en maintenant le renforcement des capacités d’action dans l’espace numérique. La DGSE maintient par ailleurs ses efforts sur ses dispositifs techniques au bénéfice de l’ensemble de la communauté du renseignement, dans un souci de mutualisation et de rationalisation.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 Concernant le projet de nouveau siège du Service au fort neuf de Vincennes, les opérations de démolition s’achèveront au premier semestre 2027 et les travaux de terrassement, fondations et gros œuvre débuteront. Ce projet ambitieux permettra à l’horizon 2030 à la DGSE de la doter d’un immobilier en adéquation avec ses missions, contribuant ainsi à son maintien parmi les meilleurs services de renseignement.
 
@@ -1634,7 +1602,6 @@ Les besoins couverts par l’OS AOP sont soumis à de fortes variations car dire
 ##### OS FAS
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 Dans une logique de maîtrise des dépenses de fonctionnement, les crédits de l’OS FAS sont relativement stables par rapport à la LFI 2026. L’augmentation de 5 % en AE et en CP s’explique par la prise en compte de l’inflation, et par le rééquilibrage à la hausse de certains budgets, notamment celui de l’OB « Soutien des ressources humaines » suite au report de deux concours externes 2026 sur 2027.
 
@@ -1671,7 +1638,6 @@ La ressource en AE intègre :
 En CP, la ressource s’élève à 664,5 M€, soit une augmentation de 38 % (+184,7 M€) par rapport à la LFI 2026. Cette évolution s’explique principalement par les crédits alloués à la réalisation des travaux du nouveau siège du Service (+152,1 M€) d’une part et à l’innovation opérationnelle d’autre part.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p052-t140 pages=52 -->
 - **Titre** : Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
@@ -1711,7 +1677,6 @@ La DRSD poursuit la transformation de sa structure et de son fonctionnement, qui
 La dotation 2027 de la DRSD s’élève à 32,8 M€ en AE et 32,8 M€ en CP. Par rapport à la LFI 2026, elle est en augmentation de 10 % en AE et en CP.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 Ces moyens permettent au Service de poursuivre la réalisation des opérations engagées, de répondre au renouvellement de ses capacités techniques et d’engager les investissements nécessaires à l’évolution de ses missions tant dans le domaine de l’intelligence artificielle (IA) que celui du renseignement de source ouverte (OSINT).
 
@@ -1760,7 +1725,6 @@ L’OS « renseignement » finance les investissements et les dépenses opérati
 La devise de la DRSD « renseigner pour protéger » traduit le caractère dual de sa mission : rechercher et analyser le renseignement pour garantir la protection de la sphère de défense.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 2. Aspects financiers :
 
@@ -1803,7 +1767,6 @@ L’évolution des crédits dédiés à cette OB par rapport à la LFI 2026 (+1,
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 ##### SYNTHÈSE ACTION 3 (M€)
 
@@ -1845,7 +1808,6 @@ L’évolution des crédits dédiés à cette OB par rapport à la LFI 2026 (+1,
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (70,8 %)
 
@@ -1886,7 +1848,6 @@ L’objet de la sous-action « Recherche stratégique » est d’éclairer le mi
 La sous-action 07-01 « Recherche stratégique » est composée de l’opération stratégique (OS) « Prospective et préparation de l’avenir » déclinée en quatre opérations budgétaires (OB). OB – Études externalisées
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 La DGRIS finance des études stratégiques externalisées au profit des administrations, directions et services du ministère des armées et des anciens combattants. Elles sont réalisées selon trois vecteurs contractuels que sont les consultances, les études prospectives et stratégiques (EPS) et les observatoires. Cette diversité de supports juridiques permet de répondre aux besoins, en mettant à disposition une variété de prestations, des délais à échéances variées et d’ouvrir les marchés à tous types de prestataires. OB – Pacte enseignement supérieur
 
@@ -1923,7 +1884,6 @@ Le financement des études stratégiques externalisées porte la ressource liée
 L’évolution des crédits (-0,7 M€ en AE et +0,6 M€ en CP par rapport à la LFI 2026) s’explique par les engagements pluriannuels réalisés en 2026 comme la nouvelle convention pluriannuelle avec le Centre interdisciplinaire sur les enjeux stratégiques (CIENS), qui donneront lieu à paiement en 2027.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OB – Subventions à la recherche stratégique
 
@@ -1942,7 +1902,6 @@ De façon à conjuguer les dimensions opérationnelles et techniques, les activi
 Les études opérationnelles et technico-opérationnelles sont réparties sur deux opérations stratégiques (OS) : « Dissuasion » et « Prospective et préparation de l’avenir ». Elles se déclinent en six systèmes de force : dissuasion (DISS), commandement et maîtrise de l’information (CMI), engagement-combat (EC), études transverses (ET), projection-mobilité-soutien (PMS) et protection-sauvegarde (PS). Les EOTO éclairent, dans les domaines opérationnels et techniques, les réflexions capacitaires en matière d’équipement et d’emploi. Ces études visent à :
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 - contribuer aux stades de préparation des programmes (décision de lancement d’initialisation d’un programme, document d’orientation, document de choix) ;
 
@@ -1992,7 +1951,6 @@ La part de la sous-action n° 0144-07-02 supportée par l’opération stratégi
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 Total 21 235 233 21 182 821
 
@@ -2027,7 +1985,6 @@ Les crédits de cette opération stratégique couvrent les études amont, hors d
 Les études dans le domaine aéronautique concernent les aéronefs à usage militaire ou gouvernemental : avions et drones de combat, hélicoptères, avions de transport et de mission. Ces études doivent permettre de rendre matures les technologies pour préparer la conception des futurs aéronefs militaires (véhicule aérien, système de combat et de mission, cellule, moteurs, capteurs et équipements, autoprotection, intégration des armements et des moyens de communication), ainsi que les évolutions des aéronefs en service. Les principaux enjeux sont la préparation du système de combat aérien futur, incluant les évolutions de l’avion Rafale, et l’amélioration de la « survivabilité » des hélicoptères et aéronefs de transport. Les études dans le domaine des missiles visent à maintenir l’excellence technologique de la filière européenne, tout en préparant le renouvellement des capacités actuelles, dont l’accroissement du niveau de performance doit être cohérent avec l’évolution des menaces. Il s’agit en particulier de la capacité de frappe à distance de sécurité et dans la profondeur, au moyen de missiles de croisière, et des capacités de combat aérien, d’attaque au sol ou antinavire. Des travaux sur les matériaux et composants de missiles ainsi que sur les matériaux énergétiques de défense (charges militaires, propulsion) relèvent aussi de ce domaine.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 ##### Information et renseignement (hors espace)
 
@@ -2052,7 +2009,6 @@ Les études du domaine visent à préparer les futurs systèmes de surface de pr
 Ces études portent en particulier sur les architectures de plateformes navales, les systèmes de combat, les senseurs (radars et sonars en particulier), les moyens de guerre électronique, les contre-mesures et leur intégration. Terrestre, NRBC et Santé
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 Les études dans le domaine terrestre concernent essentiellement la future capacité de décision de l’armée de terre, le futur système de combat terrestre, les senseurs des futurs systèmes, leur fonctionnement en réseau, la protection du combattant et des véhicules, la robotique, le combattant augmenté ainsi que les munitions.
 
@@ -2100,7 +2056,6 @@ Ce domaine regroupe l’ensemble des actions relatives, d’une part à la matur
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 L’année 2027 verra la poursuite de l’effort en termes de captation en cycle court de l’innovation issue du marché civil, d’investissement dans l’innovation de rupture et de réalisation de démonstrateurs, prévu au titre de la loi de programmation militaire 2024-2030, avec un niveau de ressource porté à 1 251 M€ en AE et 1 007 M€ en CP hors dissuasion.
 
@@ -2125,7 +2080,6 @@ Dans le domaine spatial, les projets porteront sur le développement d’une cap
 Le domaine naval sera marqué par le lancement de travaux complémentaires sur les drones de tout type ainsi que le lancement d’études sur les torpilles et sur la détection de mines. OB - « Terrestre, NRBC et santé »
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 Dans le domaine du combat terrestre, les engagements porteront principalement sur la maturation des technologies nécessaires à la capacité « char intermédiaire ». Des travaux sur les explosifs seront lancés. Les études sur le combat collaboratif, le combat débarqué et la survivabilité se poursuivront. Les travaux pour la réalisation d’un démonstrateur de robot tactique terrestre polyvalent armé seront prolongés.
 
@@ -2166,7 +2120,6 @@ Les crédits de l’opération stratégique « Dissuasion » couvrent les étude
 - concourir au maintien des compétences des secteurs industriels critiques participant à la conception et à la réalisation des systèmes stratégiques.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 ##### 2. Aspects financiers :
 
@@ -2221,7 +2174,6 @@ Cette sous-action concerne les subventions versées aux opérateurs de l’État
 L’Office national d’études et de recherches aérospatiales (ONERA) a pour missions de développer, d’orienter, de coordonner et de promouvoir les recherches dans le domaine aérospatial. La subvention pour charges de service public financera la partie la plus amont (à risque) du programme annuel d’études de l’ONERA, pour entretenir et faire évoluer les compétences nécessaires sur le moyen terme pour répondre à ses donneurs d’ordre (DGA, autres institutions publiques, industries, etc.). La partie la plus aval du programme annuel est financée par des ressources propres issues de contrats avec divers donneurs d’ordre.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 Identique à 2026, sa subvention pour charges de service public s’élève en 2027 à 118 M€ en AE et CP.
 
@@ -2252,7 +2204,6 @@ Pour mener ces missions, la subvention pour charges de service public prévue au
 Institut franco-allemand de recherches de Saint-Louis (ISL) L’Institut franco-allemand de recherches de Saint-Louis a été créé par une convention franco-allemande en 1958 (ayant acquis valeur de traité en 1959) dans le but de mettre en œuvre une coopération étroite entre les deux États en ce qui concerne les recherches et études, tant scientifiques que techniques, dans le domaine de l’armement, et de renforcer ainsi une défense commune.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 Au titre de ses missions, l’ISL réalise des recherches fondamentales et appliquées, des études techniques et des démonstrateurs de faisabilité technologique, ainsi que des travaux d’expertise. Une grande partie des activités de l’ISL concerne le domaine des armements terrestres, armes, munitions et protections contre leurs effets. L’activité de l’Institut se diversifie et peut aborder tout sujet d’intérêt pour la défense en lien avec ses domaines de compétences (optronique, génie électrique, balistique, guidage/navigation/contrôle, détonique, acoustique, protection du combattant, laser, etc.). La convention de 1958 prévoit notamment que les gouvernements français et allemand doivent contribuer à égalité aux dépenses de l’Institut, notamment au travers des subventions.
 
@@ -2290,7 +2241,6 @@ L’opération stratégique « Recherche duale » comprend des subventions pour 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 3. Commentaires
 
@@ -2331,7 +2281,6 @@ Les principaux domaines couverts sont :
 - les technologies pour le calcul et les capteurs quantiques, les composants d’intérêt pour la défense ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 - la production et le stockage d’énergie.
 
@@ -2375,7 +2324,6 @@ Les subventions versées au CEA au titre de ces projets s’élèvent à 10,3 M�
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (3,5 %)
 
@@ -2413,7 +2361,6 @@ Cette OS couvre le périmètre des dépenses de guichet dues au titre des engage
 L’OS couvre également les dépenses du réseau diplomatique exécutées en administration centrale (SIC MINARM et MEAE, valise diplomatique, inspections, frais de représentation) et les gratifications de stages pour les stagiaires des Missions De Défense (MDD).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 ##### 2. Aspects financiers :
 
@@ -2457,7 +2404,6 @@ S’agissant de l’Agence européenne de défense, après une année 2026 qui p
 ##### SYNTHÈSE PAR OS ET PAR TITRE
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p072-t113 pages=72 -->
 | OS | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Titre 7 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
@@ -2483,7 +2429,6 @@ S’agissant de l’Agence européenne de défense, après une année 2026 qui p
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2514,7 +2459,6 @@ S’agissant de l’Agence européenne de défense, après une année 2026 qui p
 Les subventions pour charges de service public (SCSP) de l’ONERA et de l’IPP sont maintenues au même niveau qu’en 2026. Les SCSP de l’ISAE, de l’ENSTA et de l’école polytechnique sont en baisse par rapport à 2026, en raison d’un effort de réduction sur les dépenses de fonctionnement demandé aux écoles. Les subventions pour charges d’investissement (SCI) évoluent conformément aux besoins des opérateurs. Le ministère des Armées n’est pas chef de file pour le CNES et le CEA. Le tableau récapitulatif des subventions de ces opérateurs sera complété par le ministère de l’enseignement supérieur et de la recherche dans le projet annuel de performance de leur programme chef de file (programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » pour le CEA, programme 193 « Recherche spatiale » pour le CNES).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2553,7 +2497,6 @@ Les subventions pour charges de service public (SCSP) de l’ONERA et de l’IPP
 Le schéma d’emplois de l’ENSTA est de -4 ETP. Après un abondement exceptionnel, depuis le plafond d’autorisation d’emplois ministériel, du plafond d’emplois de l’opérateur en 2026 du fait de nécessités de gestion, celui-ci retrouve son niveau de 2025. Le schéma d’emplois des autres opérateurs du programme est nul.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 ## Opérateurs
 
@@ -2576,7 +2519,6 @@ L’ENSTA a pour mission de dispenser un enseignement supérieur ayant pour obje
 Dans le cadre de la fusion des deux ENSTA, la volonté de positionner davantage l’École sur les domaines de souveraineté, a conduit à une refonte complète des parcours de formation, avec la création de nouveaux diplômes d’ingénieur en adéquation notamment avec les besoins du ministère des Armées et des acteurs de la base industrielle et technologique de défense (BITD). Pour la rentrée 2026, l’ENSTA a mis en place six diplômes d’ingénieurs, dont un dédié au secteur « défense et sécurité » co-porté par l’ISAE-SUPAERO.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 L’École propose ainsi des spécialisations dans plusieurs domaines liés à la défense et la sécurité, au transport et aux mobilités, aux énergies et enfin à la santé. Les formations dispensées permettent d’irriguer de monde de l’industrie en général et celui de la BITD en particulier avec des ingénieurs de très haut niveau.
 
@@ -2599,7 +2541,6 @@ Par ailleurs, l’ENSTA participe aux comités et instances de coordination mis 
 Dans la continuité de la fusion, l’ENSTA poursuivra en 2027 les travaux relatifs à la convergence des systèmes d’information notamment des outils de connexion à distance et de gestion de la scolarité ainsi qu’à l’harmonisation des règles de gestion RH. Elle réalisera également des investissements visant à renforcer la résilience et la souveraineté des applications ainsi que la sécurité des infrastructures pour permettre le développement d’activités sensibles. L’ENSTA prévoit également d’accéder aux responsabilités et compétences élargies à partir du 1er janvier 2027.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 <!-- tableau id=p077-t151 pages=77 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2639,7 +2580,6 @@ La subvention pour charges de service public (SCSP) de l’ENSTA est en baisse p
 (1) LFI et LFR le cas échéant Après un abondement exceptionnel de 4 ETPT du plafond d’autorisation d’emplois ministériel vers le plafond d’emplois de l’ENSTA en 2026 du fait de nécessités de gestion, celui-ci retrouve son niveau de 2025 à hauteur de 364 ETPT. Le schéma d’emplois en 2027 est de -4 ETP.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR IPP - Institut Polytechnique de Paris
 
@@ -2668,7 +2608,6 @@ IP Paris rassemble aujourd’hui plus de 11 400 étudiants, dont 1 460 doctorant
 Conformément à la lettre de mission adressée par la Première ministre le 7 novembre 2023, l’IP Paris s’est doté de nouveaux statuts par un décret du 15 juillet 2024. Selon la nouvelle organisation, le conseil d’administration d’IP Paris est désormais présidé par un président non exécutif tandis que les fonctions exécutives sont assurées par le Président du directoire, instance rassemblant les directeurs des écoles membres.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 Le Groupe des écoles nationales d’économie et statistique et l’Institut Mines-Télécom conservent leur personnalité morale, leur participation à l’IP Paris étant limitée à leurs périmètres respectifs. Ces écoles sont dénommées écoles-membres. Le décret du 15 juillet 2024 a également entériné l’intégration de l’École nationale des ponts et chaussées comme sixième école-membre de l’IP Paris.
 
@@ -2711,7 +2650,6 @@ Pour réaliser ses missions, l’IP Paris bénéficie d’une SCSP de ses deux m
 La SCSP versée par le ministère des armées et des anciens combattants est stable entre la LFI 2026 et le PLF 2027.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2749,7 +2687,6 @@ La recherche menée au sein de l’ISAE a une double ambition :
 - participer à l’objectif d’excellence pour l’ensemble des formations prodiguées par l’Institut.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 Les champs thématiques couvrent plusieurs disciplines de l’ingénierie, toutes applicables à l’aéronautique et au spatial. On peut citer l’aérodynamique, la propulsion, la mécanique, les systèmes embarqués, les télécommunications, la navigation, la conception avion, l’instrumentation, etc. Des collaborations en recherche existent avec plusieurs laboratoires du monde entier, des relations plus étroites et structurées se développent spécifiquement avec l’École nationale de l’aviation civile (ENAC) et l’antenne toulousaine de l’office national d’études et de recherches aérospatiales (ONERA).
 
@@ -2762,7 +2699,6 @@ L’ISAE est un établissement public à caractère scientifique, culturel et pr
 L’année 2027 est une période charnière assurant la transition entre la conclusion en 2026 du COP 2022-2026 et le démarrage en 2027 du COP 2027-2031. Les principaux investissements en 2027 se concentrent sur la poursuite du programme immobilier avec la construction d’un bâtiment dédié à la recherche et sur l’achat de matériels indispensables à la recherche appliquée, notamment pour l’intelligence artificielle. L’ISAE poursuivra également ses investissements dédiés à la sécurisation du site et des accès afin d’assurer la sûreté des recherches sensibles.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t151 pages=82 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2807,7 +2743,6 @@ La subvention pour charges de service public (SCSP) de l’ISAE est en baisse pa
 (1) LFI et LFR le cas échéant Le plafond d’emplois de l’Institut n’évolue pas au PLF 2027 par rapport à la LFI 2026. Le schéma d’emplois pour 2027 est nul. La hausse des emplois hors plafond s’explique par le dynamisme des contrats et prestations de recherche, en nette augmentation.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 #### OPÉRATEUR ONERA - Office national d'études et de recherches aérospatiales
 
@@ -2850,7 +2785,6 @@ L’ONERA participe pleinement au plan de relance de l’aéronautique civile qu
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 La subvention pour charges de service public (SCSP) de l’ONERA est maintenue au même niveau qu’en 2026.
 
@@ -2882,7 +2816,6 @@ L’École polytechnique (l’X) est un établissement d’enseignement supérie
 L’X a pour mission de donner à ses élèves une culture scientifique et générale les rendant aptes à occuper, après une formation spécialisée, des emplois de haute qualification ou de responsabilité scientifique, technique ou économique, dans les corps civils et militaires de l’État et dans les services publics et, de façon plus générale, dans l’ensemble des activités de la nation.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 Dans le cadre de sa mission définie par la loi, l’École polytechnique assure traditionnellement la formation des ingénieurs du cycle polytechnicien et plus récemment celle d’étudiants de Bachelor of science (premier cycle) et de masters of science and technology - MSc&T (deuxième cycle). Elle met également en œuvre des activités de formation continue.
 
@@ -2903,7 +2836,6 @@ Sur le plan de la formation, deux nouveaux parcours de Master of science and tec
 Les priorités de l’année 2027 en matière de recherche portent sur la mise en œuvre des projets structurants, dont la poursuite des différentes actions du projet « HI ! Paris cluster 2030 » sur l’intelligence artificielle et le développement des initiatives soutenues par le ministère des armées : mise en place des programmes de recherche conjoints avec l’agence ministérielle de l’intelligence artificielle de défense (AMIAD), montée en puissance du pôle cyber et lancement du laboratoire quantique défense. Les domaines de la transition énergétique, de l’ingénierie de la santé et des matériaux sont également des axes de développement forts pour la recherche de l’École et de l’IP Paris. Enfin, l’École mettra en œuvre l’Institut de mathématiques et de sciences fondamentales grâce au financement par un don exceptionnel obtenu en 2026. La convention avec le CNRS sera renouvelée en 2027.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 Concernant le programme pluriannuel d’investissement immobilier, la restructuration du bâtiment 18 est achevée et les phases de travaux des trois autres opérations ont démarré : la restructuration de l’ensemble central, la construction du nouveau bâtiment de recherche et la rénovation de la première aile des bâtiments de recherche. L’École procèdera au tirage de la première tranche d’emprunt nécessaire au financement du SPSI 2022-2026. L’École prévoit la réalisation de l’Institut de défense, qui a vocation à constituer un pôle de recherche associant les agences ministérielles du ministère des Armées (AMIAD, AID, Quantique), le centre interdisciplinaire pour mener des actions en recherche, innovation et formation (CIEDS), les industriels de la défense et les forces de recherche de l’X.
 
@@ -2935,7 +2867,6 @@ Enfin, plusieurs projets sont lancés dans le cadre de la modernisation des syst
 La subvention pour charges de service public (SCSP) de l’École polytechnique est en baisse par rapport à 2026, en raison d’un effort de réduction sur les dépenses de fonctionnement demandé aux écoles. La subvention pour charges d’investissement (SCI) est stable, conformément aux besoins de l’opérateur.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2964,7 +2895,6 @@ Le schéma d’emplois est nul. Le nombre de places ouvertes aux candidats fran�
 # PROGRAMME 178 : Préparation et emploi des forces
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2985,7 +2915,6 @@ Le P178 utilisera les crédits du PLF 2027 pour atteindre les objectifs stratég
 Les crédits supplémentaires alloués au programme 178 renforceront la capacité des armées à s’engager à court et moyen termes, en particulier dans une hypothèse d’engagement majeur à horizon 2030. Cette exigence doit entraîner un accroissement de la disponibilité, visant à améliorer le niveau d’activité des forces, notamment en matière de préparation opérationnelle, en 2027 mais aussi dans le futur, tout en renforçant la profondeur logistique et ses soutiens, et en accélérant la consolidation des stocks de munitions. Ainsi, les crédits dédiés à l’entretien programmé du matériel (EPM), hors dissuasion, progresseront fortement de 919 M€ en 2027 pour s’établir à 7,3 Md€, soit une hausse de 14 % par rapport à la LFI 2026. Ces crédits visent à poursuivre la remontée en puissance de la préparation opérationnelle, tant d’un point de vue quantitatif que qualitatif. Ils permettront d’accélérer ainsi dès 2027 la rejointe des objectifs d’activité de la LPM. Au-delà, ces crédits dédiés à l’EPM doivent permettre d’absorber les hausses sectorielles de coût du maintien en condition opérationnelle, et d’assurer la transition entre équipements d’ancienne et de nouvelle génération.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 En parallèle, la consolidation des stocks de munitions vers les objectifs fixés dans la perspective d’un engagement majeur sera poursuivie. Les crédits d’équipements d’accompagnement dédiés aux munitions s’établiront en 2027 à 446 M€, soit une hausse de 20 % par rapport à la LFI 2026. Cette augmentation permettra d’accélérer les commandes et d’augmenter les volumes, afin de rejoindre plus rapidement les stocks objectifs. De même, les crédits dédiés à l’équipement et à la protection du combattant progressent de 16 % pour s’établir à 504 M€, permettant d’accélérer les acquisitions de tenues de combat, de panoplies NRBC, et d’effets balistiques.
 
@@ -3002,7 +2931,6 @@ Cela se matérialise par une hausse de l’effort financier de la France consacr
 ##### Dans ce contexte marqué par le retour de la guerre et les menaces pesant sur le territoire national, la France a fait le choix de faire évoluer son modèle d’armée, mêlant désormais militaires d’active, de réserve et appelés du service
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 national, pour renforcer les armées, renforcer la cohésion nationale et préparer les citoyens à l’imprévisible. L’actualisation de la loi de programmation confirme ainsi un objectif de recruter 80 000 réservistes et 10 000 appelés du service national en 2030. Pour cette deuxième année de mise en œuvre du service national, l’objectif est de recruter 4 000 appelés à la rentrée 2027, qui s’ajouteront aux 5 500 réservistes supplémentaires. La hausse des ressources au PLF 2027 permettra de poursuivre l’effort au profit des réservistes et d’accompagner la montée en puissance du service national sur le plan des équipements, de l’activité et du soutien commun.
 
@@ -3045,7 +2973,6 @@ national, pour renforcer les armées, renforcer la cohésion nationale et prépa
 ##### INDICATEUR 4.2 : Verdissement du parc des véhicules du ministère
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3092,7 +3019,6 @@ Cet indicateur est relatif au nombre d’états-majors tactiques (EMTac) qualifi
 - intégrer les effets.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 Le commandement des opérations multinationales ou nationales relève du niveau stratégique militaire pour la direction, la planification et la conduite, et des niveaux opératif et tactique pour la planification et l’exécution.
 
@@ -3125,7 +3051,6 @@ Composante aérienne (4 EM) Par EM tactique apte, l’Armée de l’air et de l�
 - le Centre de Commandement et de Conduite des Opérations Spatiales relevant du Commandement de l’Espace ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 - le Centre des opérations territoriales de l’armée de l’air et de l’espace rattaché au Commandement Territorial de l’AAE.
 
@@ -3165,7 +3090,6 @@ Les diverses contraintes organiques conjoncturelles, auxquelles s’ajoute l’i
 La préparation opérationnelle interarmées vise à garantir la capacité d’engagement des forces face à l’ensemble des menaces, de la haute intensité aux actions hybrides et aux zones grises. Elle couvre tout le spectre de la conflictualité, dans un environnement en multi-milieux et multi-champs (M2MC), avec une priorité donnée à la zone Euratlantique et au niveau opératif. Son effort principal porte sur le C2 interarmées, dont l’entraînement développe la plasticité des états-majors, la subsidiarité, l’accélération de la boucle décisionnelle, l’intégration des soutiens et l’articulation entre les niveaux stratégique et opératif.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 Les cibles retenues tiennent compte des aléas de planification afin de garantir les qualifications opérationnelles requises. La participation à l’exercice majeur de l’OTAN « STEADFAST DEFENDER » en 2027 a pour ambition de renforcer l’interopérabilité avec l’OTAN aux opérations multidomaines, de l’appropriation des plans régionaux, de la mobilité militaire et de la compatibilité des systèmes d’information et de communication. L’entraînement prépare enfin la mise en œuvre des accords de défense des forces pré-positionnées.
 
@@ -3200,7 +3124,6 @@ Source des données :
 La définition d’un objectif de personnel militaire déployé est par essence incertaine car liée à la volatilité du contexte international et des engagements de la France vis-à-vis des crises pouvant émerger dans les trois années à venir. Les cibles se fondent sur des hypothèses d’engagement structurants, qui, au vu du contexte actuel, ont une tendance à la hausse. L’écart par rapport à 2025 s’explique par le changement de périmètre de calcul annoncé en 2025 et entré en vigueur en 2026, qui depuis prend en compte les MISSOPS. La cible 2027 est conforme au réalisé en 2025 en incluant les MISSOPS (cf. RAP 2025) et légèrement plus faible que la cible de 2026. Pour ce qui est de 2028 et 2029, la hausse par rapport aux années précédentes correspond aux déploiements actuels, complétés des missions de soutien aux probables cessez-le-feu en Ukraine et au Moyen-Orient (matérialisées par des déploiements de forces de stabilisation de ces zones) ainsi qu’aux rééquilibrages nécessaires de certaines missions actuelles (Gerfaut).
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 #### INDICATEUR
 
@@ -3241,7 +3164,6 @@ Le conflit au Moyen-Orient a eu un impact significatif sur notre partenariat mil
 Pour atteindre ces cibles, plusieurs leviers d’action sont identifiés, dont l’entretien de relations partenariales dynamiques fondées sur la confiance, le respect et la compréhension mutuels. Des réunions d’état-major (REM), des commissions militaires mixtes (COMMIXTE), et des hauts comités de défense (HCD) sont organisés à échéance régulière avec nos principaux partenaires, en coordination avec les missions de défense, la direction générale des relations internationales et de la stratégie, (DGRIS) et l’EMA, permettant de fixer des objectifs en fonction des demandes et besoins du partenaire, selon un calendrier pluriannuel établi conjointement. Ces dialogues réguliers permettent de renforcer la valeur ajoutée de nos actions de formation en les intégrant dans une vision stratégique de plus long terme, visant in fine au renforcement des capacités opérationnelles des forces armées partenaires.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 Enfin, la recherche d’une meilleure communication sur les activités de formation reste un levier d’action identifié pour améliorer leur efficacité. Ainsi, le renforcement des moyens de communication propres aux forces pré-positionnées et impliquant les services presse/communication des ambassades, pourrait constituer un axe d’effort pour les années à venir. Cette démarche devra être évaluée au cas par cas, selon le contexte local et en privilégiant une concertation préalable avec le partenaire.
 
@@ -3285,7 +3207,6 @@ Nombre d’opérations de signalements stratégiques La cible annuelle d’exerc
 La cible annuelle reste stable même si le nombre d’exercices concernés a été réévalué pour tenir compte des aléas de la situation géopolitique (PMO) et de la prochaine occurrence de l’exercice ORION (2030). Par construction, ces exercices restent naturellement prioritaires en cas de besoin d’arbitrage avec d’autres activités de préparation opérationnelle.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 Situation actuelle :
 
@@ -3330,7 +3251,6 @@ Mode de calcul :
 Taux calculé sur le nombre d’exercices du domaine spatial réalisés par rapport à la cible d’entraînement fixée (planification des exercices, mise à jour annuellement par les échelons centraux concernés).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 Source des données :
 
@@ -3371,7 +3291,6 @@ Les exercices du domaine cyber ne sont certes pas soumis aux mêmes impondérabl
 Si la participation aux principaux exercices de cyberdéfense est assurée conformément à la planification, il convient de souligner une augmentation significative des sollicitations pour des contributions cyber aux exercices nationaux et internationaux. Cette tendance fait désormais poindre la limite des ressources humaines et matérielles disponibles pour assurer la préparation opérationnelle de cyberdéfense interarmées.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 Afin de poursuivre le développement de l’interopérabilité avec nos partenaires au sein d’équipes multinationales, l’année 2027 sera marquée par l’intégration inédite d’un volet international dans l’exercice majeur interarmées de cyberdéfense DEFNET et par l’accueil de l’équipe complète d’un partenaire étranger en France lors de l’exercice LOCKED SHIELDS.
 
@@ -3418,7 +3337,6 @@ Les données sont issues de trois sources :
 - nombre de jours de disponibilité technique.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 MCO aéronautique :
 
@@ -3461,7 +3379,6 @@ Le coût de la fonction « Restauration-Hébergement » porte sur le coût de ce
 Le coût complet de la fonction est calculé sur la base des résultats produits par le système de comptabilité analytique du service du commissariat des armées.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 Mode de calcul :
 
@@ -3506,7 +3423,6 @@ L’indicateur mesure le taux de satisfaction des demandes de soutien des activi
 Bien que le soutien des activités à risque reste une priorité des établissements de la médecine des forces, la cible pour l’année 2027 à 2029 a été fixée à 95 %, compte-tenu des aléas inhérents à toutes les activités qui conduisent à annuler et reprogrammer l’activité.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3562,7 +3478,6 @@ Mode de calcul :
 Sous-indicateur « taux de disponibilité du réseau opérationnel » : moyenne sur l’ensemble des réseaux offrant des services opérationnels du taux de disponibilité calculé comme le ratio entre le nombre d’heures d’interruption d’un service aux usagers dans le mois et le nombre total d’heures dans le mois.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 Sous-indicateur « taux de réalisation des stocks opérationnels » : ratio entre le nombre de matériels en stock dans chaque catégorie de matériel et le nombre cible de matériels à détenir dans chaque catégorie. Le périmètre du matériel considéré est celui nécessaire à armer un état-major qui serait déployé en OPEX sous faible préavis.
 
@@ -3585,7 +3500,6 @@ Les ressources humaines (RH) constituent la force principale des armées en appo
 La constitution de ce socle comporte plusieurs défis majeurs. Le premier est lié à l’identification des compétences pérennes à détenir au sein des différents organismes militaires. Le second est celui de la cohésion nationale, par la capacité des armées à s’appuyer, non pas sur un vivier dispersé de candidats potentiels à l’engagement, mais sur une communauté nationale disponible et sensibilisée par les questions militaires. Le développement de l’attractivité et du sens des dispositifs jeunesse et le renforcement de la réserve sont les deux dynamiques principales qui apportent à la fois la résilience et l’épaisseur dont nos armées ont besoin pour être à même de tenir leur place dans un conflit de haute intensité. A cet effet, la LPM 24-30 a apporté d’importantes évolutions, notamment l’objectif de doublement des réserves en 2030 et certaines adaptations du code de la défense. Cette politique a été consolidée en 2026 par la création du service national (SN). Il s’agit maintenant d’améliorer le dispositif de nos armées qui s’appuient désormais sur le triptyque armée d’active, réserve et SN. De plus, la consolidation d’un modèle d’armées pérenne se matérialise par la capacité des armées à limiter leur impact sur l’environnement. Cette logique est soutenue par le suivi d’un indicateur mesurant le taux de verdissement du parc des véhicules du ministère.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3618,7 +3532,6 @@ Dans le cadre du plan Réserve 2030, l’emploi des réservistes au sein des arm
 Cela se traduit sur la période 27-29 par l’augmentation du taux d’activité de la réserve afin de favoriser l’entraînement collectif des unités constituées. En parallèle, il conviendra de poursuivre la description en organisation des postes créés pour mieux intégrer la réserve au sein de l’active.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 #### INDICATEUR
 
@@ -3651,7 +3564,6 @@ Source des données :
 La politique du ministère des armées est de répondre à la circulaire du 9 juin 2026 relative à un plan d’achat pour une électrification massive du parc tout en conservant ses capacités opérationnelles. En fonction des véhicules, de leur utilisation, du déploiement du parc de bornes électriques et des avancées technologiques des véhicules électriques, le parc sera progressivement électrifié. La cible est de verdir le parc en augmentant progressivement la part d’achat de VFE chaque année. La cible de verdissement du parc automobile fixée à 20 % pour 2030 sera donc dépassée avec ces nouvelles mesures pour atteindre 28 %.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3763,10 +3675,8 @@ La politique du ministère des armées est de répondre à la circulaire du 9 ju
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p110-t136 pages=110-111 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -3874,10 +3784,8 @@ La politique du ministère des armées est de répondre à la circulaire du 9 ju
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p112-t236 pages=112 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -3903,7 +3811,6 @@ La politique du ministère des armées est de répondre à la circulaire du 9 ju
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
 <!-- tableau id=p113-t152 pages=113 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -3935,7 +3842,6 @@ La politique du ministère des armées est de répondre à la circulaire du 9 ju
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3965,7 +3871,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 ## Justification au premier euro
 
@@ -4028,10 +3933,8 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p118-t441 pages=118 -->
 | Opérations stratégiques | Répartition des crédits par OS - AE 2027 › AE Titre 3 | Répartition des crédits par OS - AE 2027 › AE Titre 5 | Répartition des crédits par OS - AE 2027 › AE Titre 6 | Répartition des crédits par OS - AE 2027 › AE Titre 7 | Répartition des crédits par OS - AE 2027 › Total |
@@ -4051,7 +3954,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 <!-- tableau id=p119-t113 pages=119 -->
 - **Titre** : Répartition des crédits par OS - CP 2027
@@ -4113,7 +4015,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p120-t292 pages=120 -->
 | Opérations stratégiques | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › >2029 | Paiements › Total |
@@ -4155,7 +4056,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 <!-- tableau id=p121-t154 pages=121 -->
 - **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TF (EN M€)
@@ -4201,7 +4101,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p122-t136 pages=122 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -4214,7 +4113,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 123 -->
 
 ### Dépenses pluriannuelles
 
@@ -4240,7 +4138,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4270,7 +4167,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 125 -->
 
 ### Justification par action
 
@@ -4319,7 +4215,6 @@ La sous-action 01-10 « Emploi des forces » rassemble les crédits de l’état
 - piloter et coordonner l’ensemble des activités de cyberdéfense et de stratégie militaire d’influence du ministère des Armées et des Anciens combattants ;
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLF – PAP – Budget général / Budget annexe -->
 
 - participer aux commandements intégrés de l’OTAN et de l’UE ainsi qu’au financement de leurs exercices interarmées et de leurs investissements capacitaires ;
 
@@ -4390,7 +4285,6 @@ Activités nationales :
 - protection des intérêts français outre-mer (territoire, population, économie, etc.) par les forces de souveraineté ;
 
 <!-- p. 127 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 127 -->
 
 - organisation d’exercices interarmées et mise en œuvre du commandement interarmées de théâtre pour les opérations nationales ;
 
@@ -4441,7 +4335,6 @@ L’OB « activités et entraînement des forces » (39,2 M€ en AE et 38,5 M�
 - activités opérationnelles cyber ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLF – PAP – Budget général / Budget annexe -->
 
 - actions de coopération régionale du commandement pour l’Afrique et des forces de présence et de souveraineté.
 
@@ -4481,7 +4374,6 @@ Les crédits d’équipements d’accompagnement et de cohérence de la sous-act
 ##### 2. Aspects financiers
 
 <!-- p. 129 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 129 -->
 
 <!-- tableau id=p129-t127 pages=129 -->
 | Niveau | OB | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
@@ -4533,7 +4425,6 @@ Les unités de la sous-action sont les suivantes :
 - CFIAR : centre de formation interarmées au renseignement ;
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLF – PAP – Budget général / Budget annexe -->
 
 - CEDRE : centre de la donnée de renseignement ;
 
@@ -4570,7 +4461,6 @@ Les dépenses de fonctionnement du programme sont réparties entre deux opérati
 ##### OS AOP
 
 <!-- p. 131 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 131 -->
 
 La ressource dédiée à l’OS AOP affiche une baisse de 11 % en AE et 12 %en CP par rapport à la LFI 2026 faisant suite à une volonté de maîtrise des dépenses associées notamment aux déplacements.
 
@@ -4610,7 +4500,6 @@ Les crédits de l’opération stratégique « Renseignement d’intérêt milit
 La ressource dédiée à l’OS RENS affiche une hausse de 36 % en AE et une baisse de 18 % en CP par rapport à la LFI 2026.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLF – PAP – Budget général / Budget annexe -->
 
 Cette ressource financera la modernisation de l’outil de travail de la DRM par l’acquisition de nouveaux matériels (moyens d’interception, capteurs) et logiciels opérationnels, le développement d’outils d’analyse intelligents, ainsi que la prise en charge du maintien en condition opérationnelle pour aligner nos capacités avec les standards de référence.
 
@@ -4661,7 +4550,6 @@ Les unités de la DRM concernées par la sous-action sont les suivantes :
 - DAT : détachements avancés des transmissions.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 133 -->
 
 c. Activités principales des forces prévues en 2027
 
@@ -4694,7 +4582,6 @@ Les crédits EAC couvrent des dépenses récurrentes (forfaits mobiles, abonneme
 L’opération stratégique (OS) « équipements d’accompagnement et de cohérence » s’élève à 66,5 M€ en AE et 65,9 M€ en CP.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLF – PAP – Budget général / Budget annexe -->
 
 L’OB « moyens IA CEMA/SIC » (65,9 M€ en AE et 65,4 M€ en CP) regroupe les dépenses de matériels, logiciels, licences et abonnements :
 
@@ -4728,7 +4615,6 @@ Les crédits de l’opération stratégique « Renseignement » (OS RENS) sont d
 La ressource dédiée à l’OS RENS pour la partie numérique de défense est destinée à assurer l’acquisition des moyens informatiques et numériques de la direction, le maintien en condition opérationnelle de matériels de recueil du renseignement, ainsi que l’acquisition et le maintien en conditions opérationnelle et de sécurité des systèmes d’information et d’outils renseignement.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 135 -->
 
 ##### SYNTHESE ACTION 01
 
@@ -4773,7 +4659,6 @@ La ressource dédiée à l’OS RENS pour la partie numérique de défense est d
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (20,2 %)
 
@@ -4827,7 +4712,6 @@ Les sous-actions associées à l’action 2 sont les suivantes :
 Les dépenses de fonctionnement du programme sont réparties entre deux opérations stratégiques : activités opérationnelles (AOP) et fonctionnement et activités spécifiques (FAS), dont le contenu est développé ci-dessous.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 137 -->
 
 <!-- tableau id=p137-t181 pages=137 -->
 - **Titre** : 2. Aspects financiers : Tableau des autorisations d’engagement et des crédits de paiement (en €)
@@ -4865,7 +4749,6 @@ L’OS AOP se décline en deux sous-ensembles :
 - une diminution de l’OB « déplacements et transports » qui s’inscrit dans la démarche de réduction des dépenses de fonctionnement du Ministère.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p138-t140 pages=138 -->
 - **Titre** : Carburants opérationnels :
@@ -4911,7 +4794,6 @@ Il est néanmoins à noter que les efforts initiés dès 2026 en matière de ma�
 Les dépenses d’EPM sont différenciées en fonction des milieux d’emploi des équipements considérés (terrestre, aéroterrestre et naval). Sont intégrés à chacun de ces domaines le soutien du matériel et des équipements d’environnement permettant d’atteindre les objectifs d’activité et de disponibilité pour les forces terrestres.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 139 -->
 
 ##### 2- Aspects financiers
 
@@ -4964,7 +4846,6 @@ OB « EPM flottes aéroterrestres » L’augmentation en AE (+48,7 %) et en CP (
 - la notification des contrats de soutien VEGA pour la flotte Gazelle et NOS pour la flotte NH90 ;
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLF – PAP – Budget général / Budget annexe -->
 
 - une augmentation de 2 heures de vol par équipage.
 
@@ -5003,7 +4884,6 @@ Les équipements d’accompagnement et de cohérence regroupent :
 - les dépenses ayant trait à la dynamique de subsidiarité capacitaire, tant dans son volet innovation que dans l’acquisition de petits équipements en local par les unités.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 141 -->
 
 ##### 2- ASPECTS FINANCIERS
 
@@ -5041,7 +4921,6 @@ L’effort sur les munitions nécessaires à l’entraînement se maintient en 2
 Cette opération stratégique a vocation à réaliser les infrastructures spécifiques concourant à la préparation opérationnelle de l’armée de Terre. Elle recouvre les dépenses liées à la construction, la modernisation et le maintien en condition de ces infrastructures.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 2- ASPECTS FINANCIERS
 
@@ -5090,7 +4969,6 @@ Les AE augmentent de +64,5 % afin :
 - le programme d’infrastructure portant Valorisation de l’Infrastructure et de la Performance des Entrepôts Réglementés Opérationnels du MCO-Terre – VIPEROPS au profit de l’armée de Terre. Il vise à pérenniser l’outil logistique majeur qu’est le site de MOULINS-YZEURE. Cela passe par sa sécurisation, sa mise en conformité et sa modernisation pour accroître sa performance et sa résilience.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 143 -->
 
 ##### SYNTHESE ACTION 2
 
@@ -5131,7 +5009,6 @@ Les AE augmentent de +64,5 % afin :
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p144-t149 pages=144 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES (EN M€)
@@ -5177,7 +5054,6 @@ Les AE augmentent de +64,5 % afin :
 CONTENU DE L’ACTION 3
 
 <!-- p. 145 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 145 -->
 
 La finalité de l’action est de maintenir l’aptitude de la Marine nationale à assurer les missions qui lui sont confiées, en propre comme dans un cadre interarmées, interministériel, national ou international.
 
@@ -5208,7 +5084,6 @@ Les forces navales sont constituées autour :
 - de détachements de fusiliers marins et commandos, participant à la sécurité générale ou aux opérations spéciales, notamment contre le terrorisme, la piraterie et les trafics ou activités illicites ;
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLF – PAP – Budget général / Budget annexe -->
 
 - des forces de l’aéronautique navale basées à terre qui assurent la surveillance et la protection des approches.
 
@@ -5243,7 +5118,6 @@ L’OS FAS regroupe les ressources nécessaires à la gestion et à la formation
 \2. Aspects financiers :
 
 <!-- p. 147 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 147 -->
 
 <!-- tableau id=p147-t140 pages=147 -->
 - **Titre** : Tableau des autorisations d’engagement et des crédits de paiement (en €)
@@ -5288,7 +5162,6 @@ Carburants opérationnels : Les dotations en carburants opérationnels pour les 
 - l’OB « Combustibles de navigation ».
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p148-t113 pages=148 -->
 | Carburants opérationnels | Volume (m³) | Hypothèse de tarif de cession retenue (€/m³) | Dotation (€) |
@@ -5332,7 +5205,6 @@ Cette dernière finance :
 Les opérations d’entretien des infrastructures concourant à la dissuasion sont réalisées dans un contexte très exigeant, à la fois sur le plan opérationnel (les installations devant continuer d’assurer leurs fonctions pendant les travaux) et sur le plan réglementaire (pour garantir en permanence le respect des exigences, notamment de sécurité nucléaire).
 
 <!-- p. 149 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 149 -->
 
 2- Aspects financiers
 
@@ -5381,7 +5253,6 @@ L’opération stratégique « EPM » regroupe les ressources destinées aux op�
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLF – PAP – Budget général / Budget annexe -->
 
 3- Commentaires
 
@@ -5418,7 +5289,6 @@ L’opération stratégique « EAC » regroupe l’ensemble des ressources desti
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 151 -->
 
 3- Commentaires
 
@@ -5465,7 +5335,6 @@ Les crédits de l’OS INFRA financent la construction, l’adaptation et la mai
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLF – PAP – Budget général / Budget annexe -->
 
 3- Commentaires
 
@@ -5520,7 +5389,6 @@ SYNTHÈSE ACTION 3
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 153 -->
 
 <!-- tableau id=p153-t251 pages=153 -->
 - **Titre** : AUTORISATIONS D’ENGAGEMENT AFFECTÉES SUR TRANCHES FONCTIONNELLES (EN M€)
@@ -5554,7 +5422,6 @@ SYNTHÈSE ACTION 3
 La finalité de cette action est de maintenir l’aptitude de l’armée de l’Air et de l’Espace à accomplir ses missions, qu’elles soient menées en propre, dans un cadre interarmées, interministériel, national ou international, et de se préparer à un engagement majeur.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLF – PAP – Budget général / Budget annexe -->
 
 Dans cette optique, l’année 2027 sera marquée par :
 
@@ -5597,7 +5464,6 @@ Dans cette optique, l’année 2027 sera marquée par :
 Les dépenses de fonctionnement du programme sont réparties entre deux opérations stratégiques : activités opérationnelles (AOP) et fonctionnement et activités spécifiques (FAS), dont le contenu est développé ci-dessous.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 155 -->
 
 ##### 2- ASPECTS FINANCIERS
 
@@ -5648,7 +5514,6 @@ L’OB « Activités et entraînement des forces » enregistre une hausse signif
 - un besoin de formation revu à la hausse pour les pilotes et opérateurs du drone Reaper ;
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLF – PAP – Budget général / Budget annexe -->
 
 - une augmentation des redevances concernant les systèmes métiers utilisés par la Gendarmerie de l’Air et de l’Espace ;
 
@@ -5703,7 +5568,6 @@ L’année 2027 est marquée par le doublement des crédits de paiement de l’O
 - la mise à niveau de l’ouvrage de Taverny.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 157 -->
 
 ##### OPÉRATION STRATÉGIQUE : EPM (ENTRETIEN PROGRAMMÉ DES MATÉRIELS)
 
@@ -5752,7 +5616,6 @@ L’OB « EPM Munitions aériennes » est consacrée à l’entretien des emport
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OPÉRATION STRATÉGIQUE : EAC (ÉQUIPEMENTS D’ACCOMPAGNEMENT)
 
@@ -5793,7 +5656,6 @@ L’année 2027 marque une augmentation significative de 29 % des crédits de pa
 L’opération stratégique « INFRA » regroupe les ressources destinées à la construction, à l’adaptation et à la maintenance lourde des infrastructures dites « technico-opérationnelles » de l’armée de l’Air et de l’Espace en métropole, hors dissuasion nucléaires (intégrés dans l’OS « DIS »).
 
 <!-- p. 159 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 159 -->
 
 ##### 2- ASPECTS FINANCIERS
 
@@ -5845,7 +5707,6 @@ Par ailleurs, des transferts de crédits sont opérés depuis les OB « Prépara
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p160-t219 pages=160 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
@@ -5885,7 +5746,6 @@ Par ailleurs, des transferts de crédits sont opérés depuis les OB « Prépara
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 161 -->
 
 <!-- tableau id=p161-t149 pages=161 -->
 - **Titre** : TABLEAU DES FDC-ADP (EN €)
@@ -5918,7 +5778,6 @@ Par ailleurs, des transferts de crédits sont opérés depuis les OB « Prépara
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -5965,7 +5824,6 @@ L’année 2027 s’annonce comme une période charnière pour la modernisation 
 ##### 1. Description :
 
 <!-- p. 163 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 163 -->
 
 L’opération stratégique « Infrastructures de défense » comprend les crédits destinés à la construction, à la rénovation et à la maintenance des infrastructures du ministère des Armées qui ne concernent pas la dissuasion nucléaire.
 
@@ -6013,7 +5871,6 @@ La sous-action comporte les objets suivants :
 - Dépenses liées à l’extension des dispositifs wifi dans les zones sans couverture internet.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLF – PAP – Budget général / Budget annexe -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -6057,7 +5914,6 @@ Les crédits de l’activité DSI MCO Naval sont dédiés à la maintenance du S
 Les crédits de l’activité DSI MCO Aéronautique présentent une baisse notable suite à l’abandon du projet BRASIDAS. Ils visent à assurer le maintien des SI actuels vieillissants ainsi que le lancement des études de faisabilité d’un nouveau SI fédérateur du MCO-A.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 165 -->
 
 Les crédits des systèmes d’information du SCA et Wifi du Plan « famille » présentent une augmentation de +13,7 M € d’AE et de +1,6 M € de CP. Ces augmentations permettront de poursuivre la trajectoire de modernisation du SCA et de soutenir l’extension du wifi déployé dans le cadre du plan Famille.
 
@@ -6090,7 +5946,6 @@ La fonction « numérique de santé » assurera la conception ou le déploiement
 \1. Description : Cette opération stratégique, composée d’une seule opération budgétaire, supporte les dépenses garantissant la conception des SI de santé utilisés par les chaînes « métiers » du SSA, leur sécurisation et leur maintien en condition.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p166-t167 pages=166 -->
 - **Titre** : 2. Aspects financiers : Tableau des autorisations d’engagement et des crédits de paiement (en €) :
@@ -6129,7 +5984,6 @@ a. Besoins opérationnels
 Le Service de santé des armées (SSA) a pour mission le soutien santé opérationnel des forces armées et de la gendarmerie nationale stationnée sur le territoire national, hors métropole ou projetée sur les théâtres d’opérations. Il prend en compte la réponse médicale au risque nucléaire, radiologique, biologique et chimique (NRBC) au profit des forces armées. Sa mission fondamentale, le soutien santé en opérations, s’étend de la préparation opérationnelle médicale du combattant à la reprise du service du personnel blessé ou malade. Elle s’appuie sur un ensemble coordonné d’actes médicaux, pharmaceutiques, vétérinaires, dentaires, paramédicaux et médico-administratifs. À cette fin, le SSA déploie une chaîne santé opérationnelle complète et cohérente, mise en œuvre en tout temps, en tous lieux et toutes circonstances, capable d’assurer une prise en charge de bout en bout. Elle est articulée autour de capacités de soins, de ravitaillement en produits de santé, d’évacuations médicales avancées tactiques et stratégiques, d’évaluation et d’expertise des risques sanitaires et, enfin, de commandement médical opérationnel. Elle est mise en œuvre via quatre chaînes métiers qui constituent un ensemble cohérent : médecine des forces et médecine hospitalière, qui constituent l’offre de soins, ravitaillement médical, recherche et formation. La technicité, le maintien à haut niveau de son expertise et le respect d’obligations normatives opposables, imposent une proximité avec la santé publique, la recherche et l’enseignement supérieur. Le SSA est ainsi nécessairement en interaction permanente avec des institutions et des structures extérieures au ministère des Armées et des Anciens combattants. Le SSA est également une composante du système de défense nationale qui participe à la posture de sécurité dans le cadre des plans nationaux de réponse aux crises sanitaires ou de catastrophes et contribue aux missions du service public de santé. À ce titre, il est donc l’un des acteurs gouvernementaux de la résilience de la Nation.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 167 -->
 
 Les ressources financières permettant de financer les dépenses de fonctionnement et d’investissement nécessaires à l’accomplissement des missions du SSA proviennent de crédits budgétaires attribués par la loi de finances ainsi que de fonds de concours (FdC) et d’attributions de produits (AdP) principalement issus des activités de soins.
 
@@ -6160,7 +6014,6 @@ En 2027, plusieurs actions et mesures majeures seront mises en œuvre par les di
 L’Académie de santé s’inscrit pleinement dans la continuité de ses missions décrites à sa création, en 2025, qu’il s’agisse de formation à l’exercice singulier de soignant des armées, de la médecine de combat et de prise en charge du blessé de guerre dans le cadre d’un engagement majeur, d’expertise scientifique ou de recherche en santé de défense. À cet effet, la composante Académie de santé des armées (ACASAN) poursuivra les efforts engagés et notamment :
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLF – PAP – Budget général / Budget annexe -->
 
 - l’adaptation des formations aux enjeux académiques (suppression du numerus apertus, réforme du parcours d’accès spécifique santé/licence accès santé, etc.), opérationnels (nouvelles ambitions pédagogiques associées à l’exercice annuel EXOSAN) et à l’accroissement des promotions de l’École de santé des armées (ESA) et de l’École des personnels paramédicaux des armées (EPPA) portées, respectivement, à 125 et 130 élèves ;
 
@@ -6187,7 +6040,6 @@ L’Académie de santé s’inscrit pleinement dans la continuité de ses missio
 Enfin, dans une optique de préparation à des conflits et afin de renforcer la souveraineté des approvisionnements grâce à des partenariats européens et otaniens, le RAVMED procédera au lancement de travaux de modernisation de son infrastructure logistique via, notamment, le projet « Chanteau NG », pour permettre un accroissement, une modernisation des capacités de stockage et une augmentation des chaînes de fabrication de la pharmacie centrale des armées, ainsi que leur résilience.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 169 -->
 
 ##### DÉPENSES DE L’AGRÉGAT FONCTIONNEMENT
 
@@ -6232,7 +6084,6 @@ L’OS FAS regroupe les activités « support » du fonctionnement des établiss
 Les ressources consacrées à cette OS sont relativement stables par rapport à 2026 (+0,6 M€ en AE/CP) et s’élèvent à 230,5 M€ en AE et 228,8 M€ en CP. Les OB « soutien santé et ravitaillement » (+3,7 M€ en AE et +5,0 M€ en CP),
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLF – PAP – Budget général / Budget annexe -->
 
 « alimentation » (+2,0 M€ en AE et +1,9 M€ en CP) et « déplacement et transport » (+1,4 M€ en AE et +1,3 M€ en CP) sont en hausse.
 
@@ -6265,7 +6116,6 @@ Les ressources consacrées à cette OS s’élèvent à 44,7 M€ en AE (-30,9 M
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 171 -->
 
 ##### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -6302,7 +6152,6 @@ Les bases de défense sont des organismes interarmées qui répondent aux besoin
 La DGA dispose de ses propres crédits au sein du BOP SF pour réaliser des opérations de soutien commun et de maintien en condition des infrastructures. Ils représentent 3 % des crédits de la sous-action 05-82.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLF – PAP – Budget général / Budget annexe -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -6342,7 +6191,6 @@ Les crédits relevant de l’OS FAS sont destinés à financer les dépenses d�
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 173 -->
 
 ##### 3. Commentaires :
 
@@ -6395,7 +6243,6 @@ Il s’agit principalement d’attributions de produits relatives au rembourseme
 - des prestations diverses effectuées par les BdD au profit des armées ou organismes extérieurs. Les recettes non fiscales attendues en 2027 restent stables comparativement à 2026.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLF – PAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -6440,7 +6287,6 @@ La sous-action 05-83 couvre les dépenses relatives :
 - à l’assistance à la maîtrise d’ouvrage (AMOA) relative au projet de cartographie des plots logistiques des armées, directions et services ;
 
 <!-- p. 175 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 175 -->
 
 - aux opérations de codification OTAN des matériels militaires, réalisées par le centre d’identification des matériels de la défense (CIMD) et en particulier, le projet SACRAL NG qui vise à renouveler le logiciel de gestion de la codification des articles de ravitaillement OTAN ;
 
@@ -6492,7 +6338,6 @@ Les dépenses de l’OS AOP permettent de financer les besoins générés dans l
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 3. Commentaires :
 
@@ -6526,7 +6371,6 @@ Les crédits de cette opération stratégique permettent de financer l’entreti
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 177 -->
 
 ##### 3. Commentaires
 
@@ -6557,7 +6401,6 @@ Le développement du système d’information logistique dédié à la gestion d
 Les dépenses de fonctionnement du programme sont réparties entre deux opérations stratégiques : activités opérationnelles (AOP) et fonctionnement et activités spécifiques (FAS), dont le contenu est développé ci-dessous.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 1. DESCRIPTION :
 
@@ -6602,7 +6445,6 @@ Les dépenses concernées par cette OB sont celles du périmètre dit « cœur d
 L’augmentation de cette OB par rapport à la LFI 2026 permet de rétablir la programmation du SIMu à hauteur de ses besoins, après de nombreuses années de stagnation de la ressource. À noter toutefois qu’à l’échelle du BOP Soutien des forces, les dépenses relevant de l’OB « Déplacements et transports » sont maîtrisées et en baisse (-3,5 % en AE et -1,6 % en CP par rapport à la LFI 2026), conformément à la démarche du ministère de rationalisation de ses dépenses de fonctionnement.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 179 -->
 
 <!-- tableau id=p179-t201 pages=179 -->
 - **Titre** : À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante (en €) :
@@ -6644,7 +6486,6 @@ OPÉRATION STRATÉGIQUE : EAC (ÉQUIPEMENTS D’ACCOMPAGNEMENT)
 Cette opération stratégique regroupe l’intégralité des dépenses de la sous-action 05-84 se rapportant aux opérations d’entretien et de renouvellement du matériel roulant présent dans les dépôts.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 2. ASPECTS FINANCIERS
 
@@ -6679,7 +6520,6 @@ Le niveau de ressources pour 2027 permet d’accélérer les différents plans d
 Le service du commissariat des armées (SCA) est un organisme militaire en charge du soutien et de l’administration générale pour le ministère et les Armées et des Anciens combattants en particulier en métropole, outre-mer, à l’étranger et en opérations extérieures (OPEX). Son action s’inscrit dans une démarche de « bout en bout », de la définition d’une politique de soutien avec l’expertise nécessaire jusqu’à la production et la délivrance, dans chacune des onze fonctions de soutien qu’il opère. Il met en œuvre l’ensemble des politiques ministérielles qui relèvent de ses domaines de compétence.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 181 -->
 
 Responsable des achats pour la vie courante, du transport des forces ainsi que de l’exécution des dépenses relevant du soutien commun au profit des armées et services, le SCA est également compétent dans les différents domaines du soutien de l’homme tels que les équipements individuels (habillement) et collectifs (matériels de vie en campagne), les vivres opérationnels (rations de combat), le transport de personnel et la gestion des véhicules de la gamme commerciale du ministère. Il est aussi en charge de la fonction restauration ainsi que de la gestion « base vie » comprenant entre autres l’hébergement et l’hôtellerie.
 
@@ -6716,7 +6556,6 @@ Le SCA continue de progresser dans sa capacité à assurer le soutien opération
 - dans le cadre du Plan Famille 2, l’expansion du dispositif Mut’ Action consistant à accompagner et faciliter les opérations de mutations des militaires ;
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLF – PAP – Budget général / Budget annexe -->
 
 - un effort continu sur le déploiement du wifi gratuit au profit des bâtiments de la Marine nationale stationnés à quai dans leur port base ;
 
@@ -6759,7 +6598,6 @@ En 2027, les dépenses de fonctionnement augmentent de 4,9 % en AE et 4,6 % en C
 L’augmentation de la ressource en AE et CP de 7,1 % concerne principalement l’OB Alimentation. Ces crédits supplémentaires permettront d’assurer l’alimentation des appelés du Service National et de faire face aux tensions pesant sur le prix des denrées qui s’observent dans les restaurants concédés et en régie.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 183 -->
 
 ##### OS FAS
 
@@ -6803,7 +6641,6 @@ L’OS EPP recouvre les dépenses relatives à l’habillement du personnel mili
 Les ressources relatives à l’EPP connaissent une hausse en AE de 54,4 % par rapport à la LFI 2026, portée par le soutien collectif et le soutien individuel du combattant. Ces crédits seront notamment consacrés à l’acquisition d’équipements liés aux menaces nucléaires, radiologiques, biologiques et chimiques (NRBC). Les CP augmentent de +15,9 %, ce qui contribuera à la poursuite de la trajectoire vers l’atteinte des cibles capacitaires sur les effets de combats commun, effets grand froid, balistique et NRBC.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p184-t166 pages=184 -->
 - **Titre** : À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
@@ -6843,7 +6680,6 @@ Les dépenses de l’OB « achat et entretien des véhicules spécialisés » au
 À titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
 <!-- p. 185 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 185 -->
 
 <!-- tableau id=p185-t113 pages=185 -->
 | OS | OP | Prévisions crédits (AE=CP) |
@@ -6883,7 +6719,6 @@ L’année 2027 se caractérisera par la mise en œuvre de plusieurs opérations
 En ce qui concerne la sous-action 05-89, les dotations affectées à l’OS INFRA servent à financer des opérations d’infrastructures technico-opérationnelles de services de soutien interarmées (SIMu, CND, SEO, etc.) et non technico-opérationnelles (casernements, bâtiments de restauration, immeubles de bureaux ou dédiés à l’enseignement et à la formation). Une partie des opérations de maintenance lourde des infrastructures est également financée sur cette opération stratégique.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLF – PAP – Budget général / Budget annexe -->
 
 Les investissements capacitaires, qu’ils concernent les opérations érigées en programmes d’infrastructure ou celles qui ne le sont pas, sont rattachés à des opérations budgétaires dites « de milieu ». Pour la sous-action 05-89, il s’agit des opérations budgétaires « Préparation opérationnelle du milieu aéroportuaire » et « Préparation opérationnelle des fonctions de commandement et de renseignement ». L’opération budgétaire « Réalisation des infrastructures des bases de défense » finance également de tels investissements. 2. Aspects financiers :
 
@@ -6923,7 +6758,6 @@ En 2027, plusieurs opérations sont programmées, parmi lesquelles figurent : En
 - la construction d’un hangar pour le DETALAT sur la BA181 à Sainte-Marie – La Réunion (FAZSOI) (7,1 M€).
 
 <!-- p. 187 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 187 -->
 
 ##### SYNTHESE ACTION 05
 
@@ -6968,7 +6802,6 @@ En 2027, plusieurs opérations sont programmées, parmi lesquelles figurent : En
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p188-t287 pages=188 -->
 - **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN M€)
@@ -6993,7 +6826,6 @@ En 2027, plusieurs opérations sont programmées, parmi lesquelles figurent : En
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 189 -->
 
 #### ACTION (4,8 %)
 
@@ -7037,7 +6869,6 @@ OB « Externalisation » Ces dépenses recouvrent les différentes prestations d
 OB « Soutien aux forces OPEX » Les crédits de cette opération budgétaire couvrent les dépenses d’alimentation, de condition du personnel en opération, de fonctionnement et de travaux (protection des forces, etc.).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLF – PAP – Budget général / Budget annexe -->
 
 ###### OB « Actions civilo-militaires »
 
@@ -7079,7 +6910,6 @@ OB « Soutien aux forces MISSINT » Cette opération budgétaire concerne les d�
 OB « Télécommunications » Les crédits alloués aux télécommunications permettent de financer le système de communication sécurisé interopérable avec les forces de sécurité intérieure (AUXYLIUM) pour les MISSINT.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 191 -->
 
 ##### 2. ASPECTS FINANCIERS
 
@@ -7128,7 +6958,6 @@ SYNTHÈSE ACTION 06
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p192-t164 pages=192 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
@@ -7163,7 +6992,6 @@ SYNTHÈSE ACTION 06
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 193 -->
 
 #### SOUS-ACTION
 
@@ -7214,7 +7042,6 @@ Le CND assure auprès des organismes en métropole, en outre-mer, à l’étrang
 - des fonctions communes relevant de la gestion des fréquences au profit de toutes les entités du ministère et de la Sécurité des systèmes d’information (SSI).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLF – PAP – Budget général / Budget annexe -->
 
 - la conception, la réalisation et l’exploitation d’outils numériques tout au long de leur cycle de vie notamment des composants du socle numérique mais également des systèmes métiers complexes ou à forts enjeux.
 
@@ -7267,7 +7094,6 @@ Les actions du CND pour l’année 2027 poursuivront celles entreprises en 2026 
 - d’assurer les déploiements de l’intranet Secret Unique, du Cloud de niveau Secret et du système d’information des armées (SIA) ;
 
 <!-- p. 195 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 195 -->
 
 - d’assurer le lancement de l’initiative ministérielle visant à traiter les dépendances aux éditeurs de logiciels extra-européens ;
 
@@ -7311,7 +7137,6 @@ L’OS AOP enregistre une diminution de près de 34 % en AE/CP par rapport à la
 L’OS FAS enregistre une augmentation de +226 % en AE (+8,1 M€) et de +227 % en CP (+8 M€) par rapport à la LFI 2026. Outre le transfert d’OB suscité, cette hausse est essentiellement due au transfert des crédits de fonctionnement depuis le programme 146 « Équipement des forces » vers le BOP CND, au profit du personnel de l’AMIAD (Agence ministérielle pour l’intelligence artificielle de défense) sur l’OB « Communication et relations publiques » (+0,7 M€) et sur l’OB « Fonctionnement courant » (+2,8 M€).
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLF – PAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -7345,7 +7170,6 @@ L’OB « Opérateur SIC » fait l’objet également d’une baisse de -27 % en
 De plus, l’ambition du CND est de garantir au ministère des Armées et des Anciens combattants un haut niveau de sécurité numérique des systèmes d’information et des réseaux dont le CND a la responsabilité, renforçant ainsi son aptitude à garantir la disponibilité permanente des systèmes opérationnels. Cette ambition nécessite des moyens afin de pouvoir homologuer les systèmes d’information (SI) et d’assurer une lutte informatique défensive à la hauteur des enjeux actuels.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 197 -->
 
 ##### OPÉRATION STRATÉGIQUE : EPM (ENTRETIEN PROGRAMMÉ DES MATÉRIELS)
 
@@ -7387,7 +7211,6 @@ Face à un contexte de tension géopolitique et militaire internationale, l’an
 Le programme d’infrastructure DESCARTES continuera d’accompagner la résilience du réseau de transport, les évolutions techniques et technologiques ainsi que l’évolution du contexte sécuritaire.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLF – PAP – Budget général / Budget annexe -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -7438,7 +7261,6 @@ Le niveau de CP traduit les paiements à venir sur les programmes sécurité pro
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 199 -->
 
 <!-- tableau id=p199-t149 pages=199 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
@@ -7474,7 +7296,6 @@ Le niveau de CP traduit les paiements à venir sur les programmes sécurité pro
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7513,7 +7334,6 @@ La subvention pour charges de services publics (SCSP) de l’École de l’air e
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 201 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 201 -->
 
 <!-- tableau id=p201-t151 pages=201 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -7534,7 +7354,6 @@ La subvention pour charges de services publics (SCSP) de l’École de l’air e
 Les plafonds d’emplois de l’École navale et de l’École de l’air et de l’espace pour 2027 sont identiques à ceux de 2026.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -7565,7 +7384,6 @@ L’EAE a atteint un niveau de maturité et de compétence qui lui permet de con
 - consolidera la préparation opérationnelle des élèves militaires, à travers les aménagements de la forward operationnal base (FOB) notamment.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 203 -->
 
 <!-- tableau id=p203-t178 pages=203 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -7608,7 +7426,6 @@ La SCSP 2027 de l’EAE reste stable par rapport à la LFI 2026. La SCI 2027 fin
 (1) LFI et LFR le cas échéant
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLF – PAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR Ecole navale
 
@@ -7627,7 +7444,6 @@ En 2027, l’École navale poursuivra son développement en visant toujours l’
 Compte-tenu de l’embasement de l’École navale, sa contribution au plan de relance (en matière d’écologie, de compétitivité et de cohésion) est indirecte et s’inscrit plus globalement dans la politique et les actions du ministère des Armées. Toutefois, l’École navale conduira en 2027 la définition puis la mise en œuvre d’une convention de partenariat avec la communauté de communes de Crozon.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 205 -->
 
 <!-- tableau id=p205-t151 pages=205 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -7674,7 +7490,6 @@ La hausse de la SCSP correspond à l’intégration des transferts de 2 ETPT en 
 # PROGRAMME 212 : Soutien de la politique de la défense
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -7699,7 +7514,6 @@ Les efforts engagés dans les domaines de la formation et de l’aide à la reco
 ##### Le système d’information de l’État, outil majeur au service de la transformation numérique du ministère
 
 <!-- p. 209 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 209 -->
 
 Le Secrétariat général pour l’administration soutient la politique des systèmes d’information d’administration et de gestion (SIAG) du ministère et concourt à la modernisation au sein des armées, directions et services en veillant à accompagner, rationaliser, renforcer et optimiser le parc des applications informatiques indispensables au bon fonctionnement du ministère et en mesurant le retour sur investissement.
 
@@ -7726,7 +7540,6 @@ Face à la résurgence de conflits armés et l’urgence liée à la raréfactio
 Le ministère s’est aussi doté en 2025 d’une stratégie ministérielle de transition énergétique des infrastructures et des mobilités du quotidien (SMTE) 2025-2030. Elle accompagne et accélère la transition énergétique. Il s’agit de faire le meilleur usage possible de la ressource énergétique en améliorant la performance énergétique, en menant des actions de réduction de la consommation sur les usages, en diversifiant les sources d’approvisionnement, en développant notamment les énergies bas carbone. Ces actions contribuent aussi à la résilience des infrastructures dans un contexte de soutien aux besoins opérationnels et de changement climatique.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLF – PAP – Budget général / Budget annexe -->
 
 Par les financements directement fléchés sur la transition écologique (91 M€ AE et 94 M€ CP en 2027), comme la performance énergétique, les mises aux normes des installations classées, le ministère répond à ses responsabilités environnementales.
 
@@ -7763,7 +7576,6 @@ La gestion des archives du ministère implique en 2027 de fixer les grandes orie
 ##### INDICATEUR 3.1 : Index égalité professionnelle au sein du ministère des armées
 
 <!-- p. 211 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 211 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7803,7 +7615,6 @@ Depuis le PAP 2019, l’indicateur sur le taux de reclassement du personnel mili
 Source des données : les données sont issues des systèmes d’information de Défense Mobilité : Peg@se et DataLab Reconversion (DLR).
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLF – PAP – Budget général / Budget annexe -->
 
 Mode de calcul :
 
@@ -7832,7 +7643,6 @@ L’atteinte de ces cibles repose sur des leviers d’action directement maîtri
 Les cibles retenues pour la période 2027-2029 traduisent ainsi une ambition réaliste et soutenable. Elles prennent en compte les résultats observés ces dernières années, les effets attendus des leviers d’amélioration déployés par Défense mobilité, ainsi que les contraintes extérieures susceptibles d’affecter la performance.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 213 -->
 
 #### INDICATEUR
 
@@ -7872,7 +7682,6 @@ Mode de calcul : Le ratio est calculé comme suit selon les armées : nombre de 
 AdT : Le renouvellement des officiers primo-contractuels (30 % des officiers), constitue un levier essentiel pour conserver les compétences acquises. La DRHAT poursuit une politique de fidélisation, fondée sur un renouvellement sélectif des contrats, au regard des besoins en emploi, des compétences, du potentiel des intéressés et des tensions propres à chaque filière. L’amélioration de la lisibilité des parcours, l’adaptation de la gestion, les mesures de fidélisation et la revalorisation indiciaire doivent contribuer à l’atteinte des cibles, qui demeurent dépendante du marché de l’emploi, et de la capacité de l’institution à proposer des perspectives attractives. L’objectif est rehaussé à 95 %. Concernant les sous-officiers, qui comptent 57 % de contractuels, le maintien d’une cible ambitieuse à 95 % s’inscrit dans la trajectoire ambitieuse des effectifs prévue en LPM. Afin de consolider l’engagement des MDR (100 % contractuels), l’AdT pérennise les mesures de fidélisation et l’évolution des parcours. Cette stratégie permet de maintenir les cibles de renouvellement des primo-contrats à un niveau constant. MN : Pour les officiers, la cible est maintenue à 94 %, en lien avec les mesures de fidélisation. Il s’agit notamment de l’individualisation des parcours afin d’identifier leurs aspirations et de les faire coïncider avec les besoins en gestion, et des leviers d’incitation financiers dans les domaines les plus critiques. Pour les sous-officiers, la cible est maintenue (88 %), les leviers de fidélisation étant pleinement intégrés. La baisse des cibles pour les non officiers s’explique par le réalisé provisoire de l’année 2026 qui fait apparaître un léger recul par rapport aux années précédentes lié à une hausse des refus de renouvellement. Les MDR présentent une population plus volatile dans leurs souhaits professionnels, le plateau visé est légèrement inférieur (87 %). Afin de parvenir à cette progression dans ces deux catégories lorsque le refus d’un renouvellement est motivé par une durée jugée trop longue, des contrats plus courts peuvent être étudiés.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLF – PAP – Budget général / Budget annexe -->
 
 AAE : La DRHAAE assure un pilotage mensuel des échéances contractuelles afin de sécuriser les délais de traitement et de donner aux militaires une visibilité suffisante tout en recherchant les causes récurrentes du départ. La cible des officiers traduit une progression par rapport à 2026 en lien avec les mesures de fidélisation et la nouvelle grille indiciaire. La cible des sous-officiers s’inscrit dans la continuité des résultats observés en 2025 (85 %). L’AAE concentre ses efforts sur les compétences critiques, au regard du besoin opérationnel et de la concurrence du secteur civil. Elle table donc sur une cible à 89 % pour cette population représentant 51 % des RH et constituant son « cœur technique », qui doit bénéficier des efforts de fidélisation dans un budget contraint. L’AAE n’entrevoit pas d’évolution concernant la population des MDR, dont le taux de renouvellement est déjà ambitieux.
 
@@ -7916,7 +7725,6 @@ Le service d’infrastructure de la défense (SID) reste pleinement engagé dans
 La modernisation des fonctions immobilières et infrastructures ministérielles concourent à la réduction des coûts et des délais. Ainsi, la massification de la production permet de mettre en place des lignes de produits appuyées sur des accords-cadres nationaux, facilitant l’accélération des délais et la baisse des coûts par économies d’échelle. La conduite d’opérations en mode projet accroît également l’agilité du service constructeur et permet de trouver des solutions nationales au bénéfice du terrain. La déconcentration de certaines prises de décision (suivi, financement, contrôle…) pour les autres opérations d’infrastructure simplifie les processus et crée plus de subsidiarité pour les acteurs de terrain. Par le mode d’action proactif (MAP), le SID se fait co-constructeur du besoin avec les bénéficiaires, ce qui favorise la maîtrise des coûts et délais, par exemple en regroupant les opérations concourant à un objectif. Enfin, l’analyse systématique de la valeur par le SID permet d’optimiser le rapport entre la satisfaction du bénéficiaire et les ressources consommées.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 215 -->
 
 #### INDICATEUR transversal *
 
@@ -7958,7 +7766,6 @@ Les écarts en hausse s’expliquent d’une part par l’évolution naturelle d
 - SERES : la complexité de la solution a entrainé un retard dans le déploiement de sa 1re version, décalant de facto les autres déploiements à venir et générant un décalage calendaire (28 %) aussi bien que budgétaire (19 %).
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR transversal *
 
@@ -8011,7 +7818,6 @@ Cependant, la méthode privilégiée désormais par la DAE n’a pas permis au M
 Dans ce contexte, et toujours en application des directives de la DAE, la MAD minore l’objectif de performance économique pour les cibles 2027 et au-delà à 50 M€. Ce nouvel objectif se base sur une seule année de référence (portant sur les contrats notifiés l’année A et produisant de la performance économique l’année A+1), et sur le seul mode de calcul en base 12 mois de la vie du marché retenu désormais comme standard par la DAE.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 217 -->
 
 Il convient de rappeler que si la recherche d’économies constitue un objectif permanent, les gains achats tels que définis à l’échelle interministérielle ne se traduisent pas en gains budgétaires et ne couvrent que la phase amont de l’achat (notification).
 
@@ -8059,7 +7865,6 @@ Ce nouvel indicateur est à considérer comme connexe avec l’indicateur n° 2 
 En effet, depuis 2022, le plan national des achats durables (PNAD) 2022-2025 a permis de faire évoluer les stratégies et les pratiques au service de la durabilité dans les achats et de faire de la commande publique un levier majeur de transition vers une économie plus verte, sobre et souveraine, ainsi qu’un vecteur de promotion des politiques sociales. A ce titre, le PNAD fixe deux objectifs : intégrer au moins une considération environnementale dans 100 % des contrats de la commande publique et au moins une considération sociale dans 30 % d’entre eux.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLF – PAP – Budget général / Budget annexe -->
 
 L’enjeu est d’anticiper et d’accompagner dès 2026 les acteurs dans l’atteinte des obligations prévues avec l’entrée en vigueur de l’article 35 de la loi « Climat et résilience ». Cet article prévoit que 100 % des marchés de l’État respectent ces obligations, avec une pondération significative des critères d’attribution environnementaux ou sociaux. La mise en œuvre effective et qualitative de ces critères constitue un objectif central de la politique d’achats responsables de l’État.
 
@@ -8092,7 +7897,6 @@ Mode de calcul : la part relative au coût de « maintenance » sur le site de B
 L’évolution des cibles traduit principalement l’échéancier de paiement des provisions de gros entretien et renouvellement (GER) instituées lors de la passation du contrat sur sa durée. Elle tient compte de manière tendancielle des hausses et baisses prévisionnelles du niveau d’activité du prestataire OPALE Défense dans le cadre du GER (+18 M€ entre 2028 et 2029). La hausse des coûts triennale s’explique en partie par l’inflation. L’indicateur fera l’objet d’une refonte dans le cadre du PLF28.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 219 -->
 
 #### OBJECTIF 3 – Accompagner la politique d'égalité entre les femmes et les hommes
 
@@ -8143,7 +7947,6 @@ La mise en œuvre opérationnelle du plan « Égalité professionnelle entre les
 - Action 1.2 qui vise à s’assurer de la neutralité des congés maternité des agents sur leur évolution salariale. La mesure 2 vise à renforcer l’accès des femmes aux postes à responsabilité, qui contribue à limiter les écarts structurels au travers d’une action 2.1 (qui vise à calculer et publier les résultats du Dispositif de Nominations Équilibrées (DNE), accompagnés des mesures correctrices prévues en cas d’objectif non atteint).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLF – PAP – Budget général / Budget annexe -->
 
 La mise en œuvre d’une gouvernance rigoureuse et d’une culture d’égalité structurée a également permis de décliner les actions suivantes :
 
@@ -8160,7 +7963,6 @@ La mise en œuvre d’une gouvernance rigoureuse et d’une culture d’égalit�
 Des facteurs conjoncturels tels que le déclin démographique peuvent néanmoins influencer les résultats.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 221 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -8326,7 +8128,6 @@ Des facteurs conjoncturels tels que le déclin démographique peuvent néanmoins
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p224-t296 pages=224-227 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -8486,10 +8287,8 @@ Des facteurs conjoncturels tels que le déclin démographique peuvent néanmoins
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 227 -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p228-t236 pages=228 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -8519,7 +8318,6 @@ Des facteurs conjoncturels tels que le déclin démographique peuvent néanmoins
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 229 -->
 
 <!-- tableau id=p229-t152 pages=229 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -8563,7 +8361,6 @@ Des facteurs conjoncturels tels que le déclin démographique peuvent néanmoins
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -8594,7 +8391,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 231 -->
 
 ## Justification au premier euro
 
@@ -8688,10 +8484,8 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 233 -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p234-t270 pages=234 -->
 - **Titre** : SYNTHÉSE - REPARTITION DES CRÉDITS PAR OS ET PAR TITRE (en M€)
@@ -8726,7 +8520,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 235 -->
 
 <!-- tableau id=p235-t127 pages=235 -->
 - **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TF (EN M€)
@@ -8767,7 +8560,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p236-t136 pages=236 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -8812,7 +8604,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 237 -->
 
 Le plafond demandé pour 2027 s’élève à 277 877 ETPT, en hausse de +5 598 ETPT par rapport à 2026. Il intègre une nouvelle catégorie d’emplois afin d’assurer le suivi des appelés du service national (objectif de 3 000 recrutements en 2026 et 4 000 en 2027). Ses facteurs d’évolution sont les suivants :
 
@@ -8852,7 +8643,6 @@ Le plafond demandé pour 2027 s’élève à 277 877 ETPT, en hausse de +5 598 E
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p238-t128 pages=238 -->
 - **Titre** : RÉPARTITION DE L’EFFECTIF SOUS PLAFOND PAR BOP
@@ -8914,7 +8704,6 @@ Le schéma d’emplois des catégories dans le périmètre de la programmation m
 - L’intégration des élèves des écoles et en formation (+150 emplois supplémentaires), permettant la génération des compétences militaires nécessaires à moyen-terme.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 239 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -8950,7 +8739,6 @@ La catégorie « Services à l’étranger » recouvre le personnel permanent à
 Pour mémoire, les effectifs permanents des opérateurs ne sont compris ni dans le plafond d’emplois du ministère, ni dans son schéma d’emplois. La catégorie « Opérateurs » recouvre donc uniquement les effectifs que le ministère met à disposition d’opérateurs de l’État. Les évolutions entre 2026 et 2027 sont traitées en corrections techniques (hors cas particulier des transferts).
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p240-t298 pages=240-242 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -9040,7 +8828,6 @@ Pour mémoire, les effectifs permanents des opérateurs ne sont compris ni dans 
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLF – PAP – Budget général / Budget annexe -->
 
 Le projet annuel de performance 2026 est enrichi d’une nouvelle sous-action 67-09 « Direction de l’expertise nucléaire de défense et de sécurité ».
 
@@ -9077,7 +8864,6 @@ L’objectif d’accueil d’apprentis civils est fixé pour l’année scolaire
 La ligne « Prestations sociales et allocations diverses » intègre une prévision de dépenses de 134 M€ au titre du versement de l’allocation d’aides au retour à l’emploi pour environ 12 000 bénéficiaires.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 243 -->
 
 <!-- tableau id=p243-t155 pages=243 -->
 - **Titre** : RÉFÉRENTIEL D’OPÉRATIONS BUDGÉTAIRES
@@ -9109,7 +8895,6 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 La baisse des dépenses de réservistes est la conséquence de la prise en compte de l’hybridation du modèle RH des armées intégrant la réserve opérationnelle et le service national. La baisse des dépenses d’allocations chômage est la conséquence des modifications de l’assiette de l’allocation de retour à l’emploi portée par la loi relative à l’actualisation de la loi de programmation militaire et de la fidélisation des militaires.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p244-t156 pages=244 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -9155,7 +8940,6 @@ Les lignes « Débasages de dépenses au profil atypique - Autres » et « Rebas
 Ces lignes contiennent également les dépenses liées à l’outre-mer et l’étranger (518 M€), l’indemnité de mobilité géographique des militaires (79 M€), la non-activité (137 M€), la cotisation de cession anticipée d’activité due à l’amiante (32 M€) ainsi que d’autres rémunérations, hors compte épargne temps (46 M€). Elles portent aussi la provision OPEX-MISSINT, qui intègre les dépenses liées aux missions opérationnelles (MISSOPS), à hauteur de 300 M€.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 245 -->
 
 <!-- tableau id=p245-t136 pages=245 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -9180,7 +8964,6 @@ Les coûts moyens d’entrée et de sortie présentés ci-dessus retracent les c
 Ces coûts estimés sont réalisés à partir des derniers coûts constatés auxquels sont appliqués les taux du GVT positif.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p246-t151 pages=246 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -9224,7 +9007,6 @@ Le plan catégoriel correspond :
 Les mesures catégorielles nouvelles en 2027 concernent :
 
 <!-- p. 247 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 247 -->
 
 - la création d’une indemnité de sujétions spéciales de défense (ISSD), comptant pour le calcul de la pension des militaires, d’un montant de 5,0 M€ (60,0 M€ en année pleine) ;
 
@@ -9265,7 +9047,6 @@ Les crédits prévus au PLF 2027 pour l’action sociale s’élèvent à 146,04
 - Une diminution pour « Mutuelles, associations » (-0,54 M€) due essentiellement à la non reconduction en 2027 des crédits sur la prestation « Aide à la Cotisation Santé des Enfants (ACSE) » (-0,60 M€ en 2026).
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -9308,7 +9089,6 @@ Dans le cadre du suivi des opérations d’infrastructure du SID, le projet COSM
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 249 -->
 
 Le projet a été officiellement lancé en janvier 2024 et est entré en suivi au titre du panorama en avril 2026. La fin du déploiement du besoin fonctionnel est estimée à janvier 2028.
 
@@ -9356,7 +9136,6 @@ Le projet DEFENSE+ renforce la dynamique d’attractivité orientée vers la jeu
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p250-t177 pages=250 -->
 - **Titre** : COÛT ET DUREE DU PROJET
@@ -9410,7 +9189,6 @@ Les gains annuels totaux et le délai de retour sont issus de l’analyse de la 
 Dans le cadre d’une stratégie de transformation numérique et centrée sur la donnée, tout en répondant aux transformations profondes liées à la digitalisation et à la numérisation du secteur du bâtiment, le SID (Service d’Infrastructure de la Défense) a pour ambition d’intégrer le Building Information Modeling (BIM) au sein de son écosystème. Selon la norme ISO 19650 relative à la gestion de l’information par la modélisation des informations du bâtiment, le BIM est défini comme « l’utilisation d’une représentation numérique partagée d’un actif bâti pour faciliter les processus de conception, de construction et d’exploitation et former une base fiable permettant les prises de décision ». Ainsi, le BIM permet une meilleure connaissance, gestion et modélisation des infrastructures tout au long de leur cycle de vie.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 251 -->
 
 <!-- tableau id=p251-t203 pages=251 -->
 | Année de lancement du projet | 2024 |
@@ -9463,7 +9241,6 @@ Les gains annuels totaux et le délai de retour sont issus de l’analyse de la 
 - la réduction du gaspillage sur les matériaux ;
 
 <!-- p. 252 -->
-<!-- entete-page: 252 PLF – PAP – Budget général / Budget annexe -->
 
 - la réduction des litiges sur les opérations d’infrastructure.
 
@@ -9513,7 +9290,6 @@ Le délai de retour sur investissement a été rectifié à la hausse lors des �
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 253 -->
 
 ##### OPERHA
 
@@ -9564,7 +9340,6 @@ Le projet OPERHA a fait l’objet de deux ensembles ayant obtenu les avis confor
 Le projet OPERHA a été lancé en 2021, la fin du déploiement est estimée à décembre 2032. Le marché de réalisation relatif au sous-projet OPERHA-HUB a été notifié le 23 juillet 2026 et la notification du marché de reprise de données relatif au sous-projet OPERHA-PGI est prévue au 2e trimestre 2027.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 PLF – PAP – Budget général / Budget annexe -->
 
 ##### GAINS DU PROJET
 
@@ -9614,7 +9389,6 @@ Le développement de ROC_PR35 doit permettre également d’appuyer les efforts 
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 255 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -9662,7 +9436,6 @@ Les gains annuels totaux et le délai de retour sont issus de l’analyse de la 
 - de gains de productivité, le même nombre de gestionnaires va pouvoir traiter un nombre plus important de réservistes, là où l’outil précédent aurait nécessité des ETP supplémentaires.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 PLF – PAP – Budget général / Budget annexe -->
 
 ##### SERES
 
@@ -9717,7 +9490,6 @@ La complexité de la solution a entrainé un retard dans le déploiement de sa 1
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 257 -->
 
 Les gains annuels totaux et le délai de retour sont issus de l’analyse de la rentabilité du projet SERES validée par la DINUM. L’estimation du gain total sur la durée de vie du projet et du SI correspond essentiellement à des gains en T2 issu :
 
@@ -9768,7 +9540,6 @@ Les gains annuels totaux et le délai de retour sont issus de l’analyse de la 
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLF – PAP – Budget général / Budget annexe -->
 
 ##### GRANDS PROJETS TRANSVERSAUX
 
@@ -9810,7 +9581,6 @@ Ce projet vise à améliorer la gouvernance du ministère en rassemblant sur un 
 La durée de ce PPP est fixée à 30 ans incluant la période de conception/construction (3 ans) et la période d’exploitation (27 ans).
 
 <!-- p. 259 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 259 -->
 
 ##### Montant et financement du PPP
 
@@ -9843,7 +9613,6 @@ Les principaux ouvrages ont été mis à la disposition du ministère le 28 fév
 Sur le plan financier, afin d’assurer le contrôle du capital de l’opérateur du PPP dans la durée, la Caisse des dépôts et consignations dispose d’une minorité de blocage (34 %) dans le capital de la société de projet.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -9873,7 +9642,6 @@ Sur le plan financier, afin d’assurer le contrôle du capital de l’opérateu
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 261 -->
 
 ### Justification par action
 
@@ -9913,7 +9681,6 @@ Concernant les crédits de l’OS « Fonctionnement et activités spécifiques �
 Concernant les crédits de l’OS « Infrastructure de défense », 2027 sera marquée par des opérations immobilières liées à l’instauration du service national, à hauteur de 267 M€ d’engagements et 108 M€ de CP pour 2027. Par le biais de son plan Hébergement, le ministère poursuit la modernisation des conditions d’hébergement des militaires (159 M€ en AE et 149 M€ de CP).
 
 <!-- p. 262 -->
-<!-- entete-page: 262 PLF – PAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE L’AGRÉGAT FONCTIONNEMENT
 
@@ -9949,7 +9716,6 @@ L’OB « Fonctionnement courant » augmente de 3,0 M€ en AE et de 2,9 M€ en
 L’OB « Formation et instruction » augmente de 2,0 M€ en AE et de 1,4 M€ en CP par rapport à la LFI 2026. Cette OB regroupe l’ensemble des dépenses de formation spécifique du personnel militaire et civil de la D2ID. L’augmentation des crédits est due au renforcement des compétences d’ingénierie et d’encadrement dans tous les métiers de la maîtrise d’ouvrage et des fonctions support, ainsi que des dimensions du corps des ingénieurs militaires d’infrastructure. L’OB « Déplacement et transport » augmente de 1,0 M€ en AE et CP. Elle regroupe l’ensemble des dépenses induites par les frais de déplacement du personnel militaire et civil de la D2ID. Cette augmentation résulte d’une reprise des plans de charge des missions, du changement de tarif de remboursement générant un coût supplémentaire et de la transformation de la direction.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 263 -->
 
 L’OB « Mobilité des personnels » reste relativement stable en AE et en CP par rapport à 2026. Cette OB couvre les dépenses en lien avec la mobilité du personnel de la D2ID que ce soit en métropole, outre-mer ou à l’étranger. Elle permet de financer le transport de personnes et de mobilier.
 
@@ -9984,7 +9750,6 @@ L’opération stratégique « Infrastructures de défense » comprend les créd
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 PLF – PAP – Budget général / Budget annexe -->
 
 L’OB « Logement familial » finance les dépenses liées à la mobilité des militaires et au logement des agents civils et militaires du ministère à faibles revenus, ainsi qu’à celles relatives au logement des ressortissants défense affectés en outre-mer ou à l’étranger. Cette OB reste stable par rapport à la LFI 2026 en AE comme en CP.
 
@@ -10017,7 +9782,6 @@ L’OB « Soutenir les familles » retrace les dépenses liées aux infrastructu
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 265 -->
 
 <!-- tableau id=p265-t136 pages=265 -->
 - **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
@@ -10070,7 +9834,6 @@ Les principales mesures prévues en 2027 sont :
 - le lancement reporté en 2027 de la réalisation du nouveau SI consacré à la gestion des licences d’exportations d’armement, SIGALE NG/SITELE ;
 
 <!-- p. 266 -->
-<!-- entete-page: 266 PLF – PAP – Budget général / Budget annexe -->
 
 - la transformation numérique du SID (Service d’infrastructure de la défense) en finançant la refonte du SI COSI (projet COSMOS) et la réalisation du projet BIM (building information modeling) ;
 
@@ -10126,7 +9889,6 @@ L’opération stratégique « Équipements d’accompagnement et de cohérence 
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 267 -->
 
 Les crédits de l’OS EAC augmentent très fortement en AE en 2027 en raison de l’affectation complémentaire de 88 M€ sur tranche fonctionnelle pour couvrir le coût de réalisation du projet de SIRH unique ministériel OPERHA. Contrôles des exportations : 11,9 M€ en AE et 5,9 M€ en CP
 
@@ -10151,7 +9913,6 @@ Le budget est en grande partie dévolu à la maintenance d’applications permet
 Les crédits sont utilisés pour la transformation numérique du service d’infrastructure de la défense (SID) portée par la maquette numérique du bâtiment (Building Information Modeling), dont les travaux doivent se poursuivre en 2027.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 PLF – PAP – Budget général / Budget annexe -->
 
 Défense + : 5,0 M€ en AE et 3,5 M€ en CP Cette activité a vocation à financer la refondation des outils de la Journée de mobilisation visant à améliorer le recrutement et la capitalisation des compétences liées aux nouvelles obligations du service national.
 
@@ -10201,7 +9962,6 @@ Ces activités regroupent pour l’essentiel des opérations qui sont en phase d
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 269 -->
 
 #### ACTION (0,8 %)
 
@@ -10243,7 +10003,6 @@ Les crédits de la sous-action 06-03 sont dédiés au financement de la politiqu
 La dotation totale prévue pour 2027 s’élève à 35,9 M€ en AE et en CP.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 PLF – PAP – Budget général / Budget annexe -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -10292,7 +10051,6 @@ Le PLF 2027 prévoit une ressource globale de 35,9 M€ en AE et en CP, en hauss
 Les crédits en CP sont en augmentation (+9 %) par rapport à 2026 (31,4 M€). Ils financent principalement les actions de reconversion proposées par Défense mobilité au personnel militaire quittant les armées (hors mesures de restructuration) dont les prestations d’orientation et d’accompagnement vers l’emploi, les stages de formation professionnelle et le remboursement des cycles d’enseignement. Ces crédits comprennent également les frais de déplacement des stagiaires.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 271 -->
 
 La ressource est également consacrée à l’accompagnement vers l’emploi des conjoints dans le cadre de la politique ministérielle de soutien aux familles. Cette volonté d’accompagnement est matérialisée par le Plan Fidélisation 360°. Les prestations réalisées en régie par le réseau de Défense mobilité ou par des prestataires experts externes doivent contribuer à améliorer les conditions d’insertion ou de ré-insertion. Celles-ci ont plusieurs objectifs : l’élaboration d’un projet professionnel, le financement de formation professionnelle, en complémentarité des droits ouverts en qualité d’actif occupés ou demandeurs d’emploi et le soutien à la recherche d’emploi via des sessions collectives. La dotation de cette OB se décompose comme suit :
 
@@ -10329,7 +10087,6 @@ Autres OB : « Fonctionnement courant » et « Soutien des matériels communs »
 - 0,5 M€ pour le soutien des matériels communs, qui porte surtout sur le soutien au Centre militaire de formation professionnelle (CMFP) pour permettre l’adaptation de l’offre de service et des ateliers de formation au marché du travail (sont inclues les remises en état de fonctionnement du matériel).
 
 <!-- p. 272 -->
-<!-- entete-page: 272 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -10380,7 +10137,6 @@ Les crédits de formation / Frais de gestion recouvrent le financement des mesur
 Autorisations d’engagement et crédits de paiement (en €)
 
 <!-- p. 273 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 273 -->
 
 <!-- tableau id=p273-t127 pages=273 -->
 | Niveau | Description | Prévisions de crédits 2027 › AE | Prévisions de crédits 2027 › CP |
@@ -10431,7 +10187,6 @@ La ressource prévisionnelle pour 2027 est en baisse de 0,5 % en AE (-0,6 M€) 
 Ces deux OB réunies concernent l’aménagement des postes de travail, y compris les transports adaptés pour les agents en situation de handicap, les actions de sensibilisation, ainsi que les aides techniques et humaines en faveur des personnes handicapées dans leurs activités professionnelles. La dotation au PLF 2027 s’élève à 1,4 M€ en AE et en CP (contre 2,2 M€ en LFI 2026).
 
 <!-- p. 274 -->
-<!-- entete-page: 274 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -10476,7 +10231,6 @@ Ces crédits recouvrent essentiellement le financement des actions liées aux :
 La prévision diminue de -13 % en AE (soit -7,1 M€) et augmente de +14 % en CP (soit +5,3 M€) par rapport à la LFI 2026.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 275 -->
 
 ##### OB « Formation et instruction » (46 M€ en AE et 41,9 M€ en CP, soit 96 % de l’enveloppe)
 
@@ -10511,7 +10265,6 @@ Une enveloppe budgétaire dédiée à ce plan est allouée au service à compét
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,2 %)
 
@@ -10542,7 +10295,6 @@ Cette action retrace les financements accordés à la politique culturelle du mi
 Le budget qu’elle mobilise est principalement consacré au soutien et à l’investissement au profit des musées nationaux d’histoire militaire (musée de l’Armée, musée de l’Air et de l’Espace, musée national de la Marine) et du service historique de la défense (SHD). Il finance également des actions récurrentes de promotion du patrimoine culturel militaire à travers différents vecteurs, notamment l’édition d’ouvrages et de revues, la production et la diffusion de documentaires audiovisuels, la valorisation des archives historiques à travers la numérisation patrimoniale, l’organisation d’expositions et de colloques ou, encore, le soutien à la recherche historique.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 277 -->
 
 #### SOUS-ACTION
 
@@ -10591,7 +10343,6 @@ L’OB « subventions et transferts » d’un montant de 58,8 M€ en AE et de 5
 - les subventions pour charges de service public (SCSP) attribuées aux trois musées dotés du statut d’établissement public à caractère administratif (34,2 M€ en AE et en CP contre 33,2 M€ en AE et en CP en LFI 2026), qui couvrent les dépenses de rémunérations et de fonctionnement de ces établissements. La SCSP du musée national de la Marine augmente (+d’1 M€ en AE et en CP) par rapport à 2026 pour couvrir le coût de fonctionnement du musée rénové ;
 
 <!-- p. 278 -->
-<!-- entete-page: 278 PLF – PAP – Budget général / Budget annexe -->
 
 - les subventions pour charges d’investissement (23,2 M€ en AE et 21,8 M€ en CP contre 20,4 M€ en AE et 14,2 M€ en CP en LFI 2026), qui ont principalement pour vocation le financement d’opérations de conservation des collections, de mise en valeur et de protection des biens et des personnes ;
 
@@ -10628,7 +10379,6 @@ Les principales mesures de l’année découlent prioritairement de la mise en �
 Les dépenses de l’OS FAS comprennent :
 
 <!-- p. 279 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 279 -->
 
 - un budget « cœur de métier » destiné à la conservation des archives et des collections de symbolique, ainsi qu’à leur valorisation, notamment par la numérisation des fonds, la publication d’ouvrages et la réalisation d’expositions ;
 
@@ -10674,7 +10424,6 @@ La dotation 2027 du SHD de 5,4 M€ est stable par rapport à la LFI 2026 (5,3 M
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p280-t191 pages=280 -->
 - **Titre** : ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS (M€)
@@ -10714,7 +10463,6 @@ Cette action concerne la mise en œuvre des restructurations décidées dans le 
 Cet accompagnement social en faveur du personnel civil et militaire se traduit par des aides à la mobilité dans le cadre des restructurations, des crédits dédiés aux formations destinées à la reconversion du personnel civil de la défense en situation de réorientation professionnelle et à la reconversion du personnel militaire.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 281 -->
 
 ##### Accompagnement économique des restructurations
 
@@ -10753,7 +10501,6 @@ L’OB « Accompagnement de la réorientation professionnelle » finance les pre
 L’OB « Action sociale - Prestations ministérielles » recouvre deux types d’aides financières pouvant être accordées aux personnels affectés par une restructuration :
 
 <!-- p. 282 -->
-<!-- entete-page: 282 PLF – PAP – Budget général / Budget annexe -->
 
 - une allocation spécifique pour l’acquisition d’un nouveau logement ;
 
@@ -10779,7 +10526,6 @@ L’OB « Accompagnement des restructurations » comprend les crédits relatifs 
 (**) Le CRSD de la Polynésie française, prolongé jusqu’en 2026, sera effectivement clos le 31 décembre 2026.
 
 <!-- p. 283 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 283 -->
 
 ##### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -10817,7 +10563,6 @@ coûts synthétiques
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p284-t136 pages=284 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
@@ -10863,7 +10608,6 @@ Les principales mesures pour l’année 2027 concernent :
 - le transfert des dépenses de fonctionnement des directions et services territorialisés du SGA préalablement imputées sur le programme 178 vers le programme 212 ;
 
 <!-- p. 285 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 285 -->
 
 - la mise en œuvre des programmes d’investissement des opérateurs financés par les subventions pour charges d’investissement ;
 
@@ -10903,7 +10647,6 @@ Les dépenses de fonctionnement regroupent les crédits liés aux engagements co
 L’OB « Déplacements et transport » finance les dépenses liées aux déplacements professionnels des personnels de l’action sociale des armées (ASA) et des organismes extérieurs de la DRH-MD (SRHC), dont les centres ministériels de gestion (CMG), le centre de formation de la défense (CFD) et le centre expert des ressources humaines du personnel civil (CERH-PC). Les crédits (3,6 M€ en AE et en CP) augmentent de 0,7 M€ par rapport à la LFI 2026. Cette hausse correspond à la part des frais de déplacements transférés depuis le P178 dans le cadre du transfert des dépenses de fonctionnement des directions et services du SGA. L’OB « Soutien cœur de métier des organismes extérieurs de la DRH-MD » regroupe les crédits de soutien des centres ministériels de gestion (CMG), du centre de formation de la défense (CFD), du centre national de la supervision de la paie (CNSP) et des organismes extérieurs de la DRH-MD. Les crédits de cette OB (0,8 M€ en AE et en CP) sont en baisse de 0,9 M€ en AE par rapport à la LFI 2026 en raison de la prise en compte des coûts de locations de salles constatés en 2026 et de l’ajustement des dépenses de communication, de représentation et de documentation.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 PLF – PAP – Budget général / Budget annexe -->
 
 L’OB « Communication et relations publiques » englobe les crédits relatifs aux frais de communication, de documentation et de relations publiques. Les crédits (1,5 M€ en AE et 1,2 M€ en CP) de cette OB diminuent de 0,2 M€ en AE et de 0,4 M€ en CP par rapport à la LFI 2026 conformément aux efforts effectués par le ministère s’agissant de la maîtrise des dépenses de fonctionnement.
 
@@ -10928,7 +10671,6 @@ L’OB « Documentation » s’élève à 2 M€ en AE et en CP, soit une augmen
 L’OB « Compensatrice ferroviaire » porte la dépense relative à l’indemnité compensatrice ferroviaire payée aux sociétés de transport en contrepartie des réductions négociées pour les militaires. Avec une dotation de 51,6 M€ en AE et en CP, les crédits dédiés à cette OB augmentent de 2,1 M€ par rapport à la LFI 2026. Cette hausse s’explique par l’actualisation de la répartition de la dépense entre le P178 et le P212 HT2. L’OB « Subventions et transferts » est dotée de 110,6 M€ en AE et 99,8 M€ en CP, soit une augmentation de 5,2 M€ en AE et une diminution de 0,9 M€ en CP par rapport à la LFI 2026. Ces évolutions sont dues aux variations des montants des subventions d’investissement du SHOM et de l’ECPAD, conformément à leurs SCI respectives. En 2027, ces subventions permettront la construction d’un nouveau restaurant et d’un laboratoire de métrologie pour le SHOM, et des investissements de refonte du système d’information STRADA et des travaux d’infrastructure pour l’ECPAD. L’OB « Dépenses de contentieux dont frais de justice » est dotée de 36,3 M€ en AE et 35,3 M€ en CP, soit une augmentation de 12,7 M€ en AE et 11,4 M€ en CP par rapport à la LFI 2026. Cette augmentation s’explique par une mise en cohérence des crédits programmés avec les dépenses effectivement constatées sur l’année 2026.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 287 -->
 
 ##### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -10976,7 +10718,6 @@ coûts synthétiques
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (2,8 %)
 
@@ -11009,7 +10750,6 @@ coûts synthétiques
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 289 -->
 
 #### ACTION (0,4 %)
 
@@ -11042,7 +10782,6 @@ coûts synthétiques
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (3,9 %)
 
@@ -11075,7 +10814,6 @@ coûts synthétiques
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 291 -->
 
 #### ACTION (11,1 %)
 
@@ -11108,7 +10846,6 @@ coûts synthétiques
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (11,0 %)
 
@@ -11140,7 +10877,6 @@ coûts synthétiques
 Total 300 000 000 300 000 000 0 0
 
 <!-- p. 293 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 293 -->
 
 #### ACTION (2,3 %)
 
@@ -11172,7 +10908,6 @@ Total 300 000 000 300 000 000 0 0
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,2 %)
 
@@ -11219,7 +10954,6 @@ Total 300 000 000 300 000 000 0 0
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 295 -->
 
 #### ACTION (0,5 %)
 
@@ -11252,7 +10986,6 @@ Total 300 000 000 300 000 000 0 0
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (2,3 %)
 
@@ -11270,7 +11003,6 @@ Total 300 000 000 300 000 000 0 0
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 297 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -11308,7 +11040,6 @@ La SCI du musée national de la Marine varie de +4 M€ en AE et +0,8 M€ en CP
 Le musée de l’Air et de l’Espace bénéficie d’une SCI de 5,9 M€ en AE/CP. Aucune SCI n’était programmée en LFI 2026.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 PLF – PAP – Budget général / Budget annexe -->
 
 La SCSP du SHOM est stable en 2027. La SCI évolue (+4,7 M€ en AE et +0,3 M€ en CP) pour tenir compte de la poursuite de la mise en œuvre du schéma pluriannuel de stratégie immobilière (SPSI) de l’établissement.
 
@@ -11348,7 +11079,6 @@ La SCSP du SHOM est stable en 2027. La SCI évolue (+4,7 M€ en AE et +0,3 M€
 L’évolution des plafonds et schémas d’emplois est nulle.
 
 <!-- p. 299 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 299 -->
 
 ## Opérateurs
 
@@ -11389,7 +11119,6 @@ L’année 2027 sera marquée par :
 - la première année de mise en œuvre du nouveau COP ;
 
 <!-- p. 300 -->
-<!-- entete-page: 300 PLF – PAP – Budget général / Budget annexe -->
 
 - la mise en œuvre du SPSI 2026-2030 :
 
@@ -11424,7 +11153,6 @@ La subvention pour charges de service public (SCSP) reste stable par rapport à 
 - des investissements pour le projet STRADA de refonte du système d’information. La diminution entre la LFI 2026 et le PLF 2027 est due, en AE (-0,2 M€), à un engagement inférieur sur le projet STRADA et, en CP (-2 M€), à un échéancier des paiements révisé pour le SPSI (-1,4 M€) et le projet STRADA (-0 ,6 M€).
 
 <!-- p. 301 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 301 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -11458,7 +11186,6 @@ L’année 2027 sera consacrée à la poursuite de son programme de performance 
 ##### Participation de l’opérateur au plan de relance
 
 <!-- p. 302 -->
-<!-- entete-page: 302 PLF – PAP – Budget général / Budget annexe -->
 
 Le musée ne bénéficie pas de financement au titre du plan de relance pour l’année 2027.
 
@@ -11502,7 +11229,6 @@ La subvention pour charges d’investissement (SCI) du musée de l’air et de l
 (1) LFI et LFR le cas échéant En conséquence de l’évolution nulle du schéma d’emploi, le musée de l’air et de l’espace conserve 104 ETPT sous plafond et 7 ETPT hors plafond (apprentis). Il bénéficie également de 2 emplois rémunérés de conservateurs du patrimoine.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 303 -->
 
 #### OPÉRATEUR Musée de l'armée
 
@@ -11539,7 +11265,6 @@ Le musée ne bénéficie pas de financement au titre du plan de relance pour l�
 Le montant de la subvention pour charges de service public (SCSP) est constant par rapport à la LFI 2026, en cohérence avec la stabilité du schéma d’emploi. La subvention pour charges d’investissement (SCI) du musée de l’armée varie de -7 M€ en AE et +0,9 M€ en CP en raison de la fin de financement de deux opérations (serveur de production et contrôle d’accès : -0,5 M€ en AE/CP), de l’engagement de l’opération d’extension des réserves de Satory (7,9 M €) dont la seconde moitié des CP est versée en 2027. La dotation comprendra également des crédits pour la sécurité incendie et la portance des planchers (+0,5 M€ en AE/CP), ainsi que la sûreté-sécurité (+1 M€ en AE/CP).
 
 <!-- p. 304 -->
-<!-- entete-page: 304 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -11572,7 +11297,6 @@ Le musée national de la marine est un établissement public administratif plac�
 La stratégie pluriannuelle du musée est définie par le contrat d’objectifs et de performance (COP) 2022-2026 et par son projet scientifique et culturel (PSC) respectivement approuvés par son conseil d’administration en 2022 et en 2023. Ces documents prévoient la poursuite de la transformation du musée à travers la restauration des sites portuaires, après la rénovation du Palais de Chaillot inaugurée en 2023. À la suite de la conduite de travaux à Brest et Port-Louis, les opérations doivent désormais être conduites à Rochefort. Le musée doit également poursuivre plusieurs actions en faveur du rayonnement et de la préservation de ses collections. Enfin, le musée s’est engagé à mettre en place un modèle économique rénové, adapté au Palais de Chaillot, plus efficient et fondé sur la synergie entre tous ses sites.
 
 <!-- p. 305 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 305 -->
 
 ##### Perspectives 2027
 
@@ -11601,7 +11325,6 @@ Le musée ne bénéficie pas de financement au titre du plan de relance pour l�
 Le montant de la subvention pour charges de service public (SCSP) du musée national de la marine augmente de 1 M€ en AE/CP en raison du nécessaire rattrapage d’une sous-évaluation initiale du coût de fonctionnement du musée. La subvention pour charges d’investissement (SCI) du musée national de la marine varie de +4 M€ en AE et +0,8 M€ en CP en raison notamment d’une augmentation du financement de son investissement courant (+0,4 M€ en AE/CP), de la poursuite de la chronique des travaux architecturaux à Rochefort pour l’hôtel de Cheusses (+0,9 M€ en AE et -0,9 M€ en CP) et de l’ancienne école de médecine navale (+2 M€ en AE et +1 M€ en CP) ainsi que de la création d’une nouvelle opération relative à la sûreté-sécurité (+0,3 M€ en AE/CP).
 
 <!-- p. 306 -->
-<!-- entete-page: 306 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -11637,7 +11360,6 @@ Créé par décret n° 2007-800 du 11 mai 2007, l’établissement public admini
 Le chef d’état-major de la Marine préside le Conseil d’administration du SHOM. L’activité et la stratégie de l’établissement s’inscrivent dans un Contrat d’objectif et de performance pour la période 2025-2029 approuvé par le conseil d’administration du SHOM fin 2024 et signé le 17 juillet 2025 par le ministre des armées, le chef d’état-major de la Marine et le directeur général du SHOM.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 307 -->
 
 L’organisation générale du SHOM et son fonctionnement sont soutenus par un système de management de la qualité. L’établissement est certifié ISO9001 pour l’ensemble de ses activités. Cette certification a été renouvelée en juin 2025.
 
@@ -11679,7 +11401,6 @@ L’établissement ne bénéficie pas de financement au titre du plan de relance
 La subvention pour charges de service public (SCSP) du SHOM au PLF 2027 est constante par rapport à la LFI 2026. La subvention pour charges d’investissement (SCI) évolue (+4,7 M€ en AE et +0,3 M€ en CP) pour tenir compte de la poursuite de la mise en œuvre du SPSI de l’établissement avec en particulier la construction d’un nouveau restaurant et d’un laboratoire de métrologie.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -11703,7 +11424,6 @@ La subvention pour charges de service public (SCSP) du SHOM au PLF 2027 est cons
 # PROGRAMME 146 : Équipement des forces
 
 <!-- p. 310 -->
-<!-- entete-page: 310 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -11726,7 +11446,6 @@ Le premier système de forces, la « Dissuasion », représente la garantie fond
 Quatrième annuité de la LPM 2024-2030, l’année 2027 verra se poursuivre l’accélération du réarmement et le renforcement des priorités capacitaires les plus critiques dans un contexte géostratégique toujours plus versatile. La promulgation de l’actualisation de la loi de programmation militaire, en août 2026, matérialise cette volonté en accélérant l’effort de défense, afin d’être prêt à un engagement majeur au plus tôt, tout en développant les capacités futures nécessaires au maintien de la supériorité opérationnelle des forces.
 
 <!-- p. 311 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 311 -->
 
 Cet effort financier inédit se traduit par une augmentation de nos stocks de munitions, tout en donnant la priorité aux moyens de souveraineté (espace, défense sol-air et modernisation de la dissuasion) et aux capacités des armées à combattre dès demain (défense surface-air, lutte anti-drones, guerre dans le champ électromagnétique, drones). La dynamique initiée par l’actualisation dès 2026, se poursuivra en 2027 avec de nouvelles commandes et livraisons.
 
@@ -11741,7 +11460,6 @@ Pour le système de forces « Engagement Combat », les principales commandes on
 Les principales livraisons portent sur 1 sous-marin nucléaire d’attaque (SNA) Barracuda, 1 frégate de défense et d’intervention (FDI), le renforcement de 2 frégates de premier rang, 2 Rafale, 3 hélicoptères Tigre rétrofités HAD (appui destruction), 16 canons CAESAR NG, 215 véhicules SCORPION (SERVAL, MEPAC, JAGUAR et GRIFFON), 21 chars Leclerc rénovés, 7 500 fusils d’assaut, des munitions moyenne portée et des obus d’artillerie. Pour le système de forces « Protection Sauvegarde », les principales commandes concernent des radars pour la défense surface air, des systèmes de décontamination NRBC, 2 patrouilleurs hauturiers et 1 patrouilleur côtier de gendarmerie, les infrastructures d’accueil outre-mer pour les avions de surveillance et d’intervention maritime Albatros et des munitions moyen calibre. Les principales livraisons concernent 1 section SAMPT/NG, 2 avions de surveillance et d’intervention maritime Albatros, 1 patrouilleur hauturier, 2 patrouilleurs outre-mer, des systèmes de décontamination NRBC ainsi que des missiles ASTER et des lots de munitions moyen calibre.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -11760,7 +11478,6 @@ Les principales livraisons portent sur 1 sous-marin nucléaire d’attaque (SNA)
 ##### INDICATEUR 2.2 : Evolution annuelle moyenne des devis des opérations d'armement principales
 
 <!-- p. 313 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 313 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -11802,7 +11519,6 @@ Source des données : L’indicateur est constitué à partir des informations f
 Mode de calcul : Les indicateurs de progression dans la réalisation des opérations d’armement s’appuient sur les données concernant l’état des commandes et des livraisons prévues et réalisées en cours d’année pour chacune des opérations d’armement entrant dans le périmètre, ou le franchissement d’autres jalons significatifs marquant l’avancée des opérations d’armement de l’ensemble des systèmes de forces.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 PLF – PAP – Budget général / Budget annexe -->
 
 Le sous-indicateur de progression dans la réalisation est la moyenne non pondérée des progressions de jalons de chaque système de forces.
 
@@ -11839,7 +11555,6 @@ Source des données : l’indicateur est constitué à partir des informations f
 Mode de calcul : sur la gestion considérée, l’indicateur donne les évolutions cumulées depuis le 1er janvier des délais enregistrés pour les opérations d’armement entrant dans le périmètre (exprimées en mois), rapportées au nombre d’opérations d’armement sélectionnées.
 
 <!-- p. 315 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 315 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -11876,7 +11591,6 @@ L’objectif d’efficience maximale de la dépense d’équipement des forces m
 - la fiabilité de ses prévisions financières (voir indicateur 2.2).
 
 <!-- p. 316 -->
-<!-- entete-page: 316 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -11925,7 +11639,6 @@ Mode de calcul : L’indicateur permet d’identifier les variations des devis d
 Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maximum d’évolution moyenne annuelle des devis. La maîtrise de l’évolution des devis repose sur une démarche qualité certifiée et reconnue. Les devis des principales opérations d’armement sont suivis individuellement chaque année, définis pour chacune des phases d’avancement et représentatifs des données physiques et calendaires. Les évolutions de devis traduisent des variations de coûts induites par des problèmes techniques ou industriels, ou des variations de périmètre du besoin opérationnel à satisfaire (nature, performances, quantités, délais).
 
 <!-- p. 318 -->
-<!-- entete-page: 318 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -12113,7 +11826,6 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxim
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 321 -->
 
 <!-- tableau id=p321-t310 pages=321-324 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -12297,10 +12009,8 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxim
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 325 -->
 
 <!-- tableau id=p325-t236 pages=325 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -12349,10 +12059,8 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxim
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 327 -->
 
 ## Justification au premier euro
 
@@ -12457,14 +12165,12 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxim
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 PLF – PAP – Budget général / Budget annexe -->
 
 SYNTHÈSE - RÉPARTITION DES CRÉDITS PAR OS ET PAR TITRE (en M€)
 
 Répartition des crédits par OS - AE 2027 Répartition des crédits par OS - CP 2027
 
 <!-- p. 331 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 331 -->
 
 <!-- tableau id=p331-t114 pages=331 -->
 | Opérations stratégiques | AE Titre 3 | AE Titre 5 | AE Titre 6 | AE Titre 7 | Total AE | CP Titre 3 | CP Titre 5 | CP Titre 6 | CP Titre 7 | Total CP |
@@ -12513,7 +12219,6 @@ Répartition des crédits par OS - AE 2027 Répartition des crédits par OS - CP
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p332-t140 pages=332 -->
 - **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TF (EN M€)
@@ -12545,7 +12250,6 @@ Répartition des crédits par OS - AE 2027 Répartition des crédits par OS - CP
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 333 -->
 
 ### Dépenses pluriannuelles
 
@@ -12575,7 +12279,6 @@ Répartition des crédits par OS - AE 2027 Répartition des crédits par OS - CP
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -12621,7 +12324,6 @@ la modification
 Lots de missiles 3 3
 
 <!-- p. 335 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 335 -->
 
 III - Aspects industriels et commerciaux
 
@@ -12677,7 +12379,6 @@ V – ASPECTS FINANCIERS
 5.3 – Tableau des engagements et des paiements (en M€)
 
 <!-- p. 336 -->
-<!-- entete-page: 336 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p336-t113 pages=336 -->
 | TBF3 Opérations stratégiques | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
@@ -12724,7 +12425,6 @@ Le programme « Adaptation M51 des SNLE » a consisté à adapter les sous-marin
 La maîtrise d’œuvre est assurée par Naval Group avec comme principal sous-traitant la société CNIM.
 
 <!-- p. 337 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 337 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -12785,7 +12485,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -12843,7 +12542,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 339 -->
 
 <!-- tableau id=p339-t181 pages=339 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -12885,7 +12583,6 @@ Les travaux comprennent notamment la réalisation du laser mégajoule (LMJ), des
 Les travaux sont confiés à la direction des applications militaires du CEA (CEA/DAM).
 
 <!-- p. 340 -->
-<!-- entete-page: 340 PLF – PAP – Budget général / Budget annexe -->
 
 III – ASPECTS FINANCIERS
 
@@ -12955,7 +12652,6 @@ Elle comprend notamment : Pour la composante océanique :
 - le démantèlement du système d’armes M45 et des installations associées ;
 
 <!-- p. 341 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 341 -->
 
 - les opérations de mise à hauteur et de maintien à niveau des infrastructures et équipements de Cherbourg nécessaires aux sous-marins nucléaires en construction ou en démantèlement et déconstruction ;
 
@@ -12995,7 +12691,6 @@ Pour les infrastructures dédiées à la composante aéroportée, les travaux so
 Les échéanciers sont classifiés
 
 <!-- p. 342 -->
-<!-- entete-page: 342 PLF – PAP – Budget général / Budget annexe -->
 
 V – ASPECTS FINANCIERS
 
@@ -13049,7 +12744,6 @@ Les principaux engagements prévus en 2027 couvrent notamment :
 - suite au lancement en réalisation de l’ASN4G en mars 2026, la poursuite des travaux de développement et de production du système de missile ASN4G.
 
 <!-- p. 343 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 343 -->
 
 #### SOUS-ACTION
 
@@ -13099,7 +12793,6 @@ Pour les transports spéciaux, les travaux sont réalisés sous maîtrise d’œ
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p344-t140 pages=344 -->
 - **Titre** : 3.3 – Tableau des engagements et des paiements (en M€)
@@ -13153,7 +12846,6 @@ II - Aspects industriels et commerciaux
 Pour les systèmes de transmissions nucléaires, le maître d’œuvre est Thales SIX GTS France.
 
 <!-- p. 345 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 345 -->
 
 Les travaux relevant des techniques nucléaires sont confiés à la direction des applications militaires du CEA (CEA/DAM).
 
@@ -13198,7 +12890,6 @@ Les affectations prévues en 2027 couvrent la poursuite de la phase de préparat
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p346-t140 pages=346 -->
 - **Titre** : 4.3 – Tableau des engagements et des paiements (en M€)
@@ -13246,7 +12937,6 @@ Le programme SNLE 3G, classe L’Invincible, vise à remplacer les quatre SNLE t
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 347 -->
 
 III - Aspects industriels et commerciaux
 
@@ -13297,7 +12987,6 @@ V – ASPECTS FINANCIERS
 Les engagements prévus en 2027 couvrent la poursuite des travaux de réalisation des SNLE 3G.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (7,4 %)
 
@@ -13339,7 +13028,6 @@ Pour accélérer la fourniture d’une première capacité aux armées et obteni
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 349 -->
 
 (*) Afin de tenir compte des évolutions des besoins des forces mais également de l’importante hausse du prix des composants informatiques nécessaires à ces extensions IA/Big data, cette cible a été traduite en un volume de commandes dont le contenu et la répartition sont actés en comité de pilotage de l’opération. Cette approche agile permet de prendre en compte les importantes fluctuations en termes de prix que ce type d’équipements connaissent actuellement.
 
@@ -13380,7 +13068,6 @@ Suite à la priorisation des besoins, un 1er incrément ayant la forme d’une e
 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 350 -->
-<!-- entete-page: 350 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p350-t113 pages=350 -->
 | TBF2 Niveau | Opérations | AEANE fin 2026 | AE affectées 2027 | Total AE | Engagements 2027 |
@@ -13418,7 +13105,6 @@ Le système de commandement et de conduite des opérations aérospatiales (SCCOA
 Les évolutions du SCCOA sont gérées par étapes, chacune constituant un programme d’armement. L’étape 3 est close depuis 2015, le reste à faire étant traité dans le cadre d’une opération simplifiée. L’étape 4 est en cours de réalisation et l’étape 5 a été lancée en décembre 2022. Les performances principales de la phase 1 de SCCOA 4 concernent la disponibilité d’une couverture radar et radio sol-air H24-7J/7, la tenue de la situation aérienne et le contrôle des aéronefs militaires sur le territoire national, la capacité de commandement et de contrôle des opérations aériennes, ainsi que la coordination des feux sol-air. En outre, les systèmes doivent être adaptés aux évolutions liées à l’environnement aéronautique (sécurité des vols, évolutions réglementaires ou technologiques, etc.).
 
 <!-- p. 351 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 351 -->
 
 La phase 2 de SCCOA 4 vise à pérenniser et à faire évoluer les capacités du système de systèmes SCCOA et permettra de maintenir les capacités opérationnelles : homogénéisation des planchers de détection sur l’ensemble de la France, nouveaux radars basse altitude posture permanente de sûreté disposant d’une détection 3D, renforcement de la sécurité informatique et mise en place de passerelles multi-niveaux sécurisées.
 
@@ -13455,7 +13141,6 @@ Infrastructures SCCOA Le programme d’infrastructure d’accueil des installati
 II – Cible
 
 <!-- p. 352 -->
-<!-- entete-page: 352 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p352-t146 pages=352 -->
 - **Titre** : Étape 3
@@ -13530,7 +13215,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 353 -->
 
 <!-- tableau id=p353-t305 pages=353 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
@@ -13583,7 +13267,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: 354 PLF – PAP – Budget général / Budget annexe -->
 
 Les principaux engagements pour 2027 couvrent :
 
@@ -13624,7 +13307,6 @@ Cette sous-action comprend également :
 - le système d’information de l’artillerie sol – sol ATLAS et ses évolutions tant dans le cadre de l’interopérabilité (fédération Niveau de Capacité initiale + NCi + puis Niveau Capacitaire 1 NC1) que dans celui des adaptations aux pièces d’artillerie et aux nouvelles munitions ;
 
 <!-- p. 355 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 355 -->
 
 - la réalisation des évolutions relatives au premier niveau de capacité NC1 pour les aspects temps réfléchi et temps réflexe ;
 
@@ -13663,7 +13345,6 @@ Dans cette sous action interviennent la plupart des industriels français du dom
 Le lancement de l’incrément 3 a pu être anticipé fin 2024.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p356-t140 pages=356 -->
 - **Titre** : 4.2 – Échéancier commandes-livraisons
@@ -13725,7 +13406,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 357 -->
 
 Les principaux engagements prévus en 2027 couvrent :
 
@@ -13772,7 +13452,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p358-t181 pages=358 -->
 - **Titre** : Le lancement de l’étape 2 est décalé en 2027, la feuille de route et la consolidation des besoins n’étant pas finalisées. 4.2 - Échéancier commandes-livraisons
@@ -13826,7 +13505,6 @@ Les principaux engagements prévus en 2027 couvrent notamment :
 - les travaux préparatoires au lancement de la nouvelle étape du programme.
 
 <!-- p. 359 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 359 -->
 
 #### SOUS-ACTION
 
@@ -13862,7 +13540,6 @@ Décidée par la LPM 2024-2030, cette opération a pour objet l’acquisition de
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: 360 PLF – PAP – Budget général / Budget annexe -->
 
 La cible de l’incrément 1 du PEM Drones de Contact, a été définie avec son lancement en réalisation en juillet 2024 (Munitions télé opérées courte portée (MTO CP) Damoclès).
 
@@ -13889,7 +13566,6 @@ Simulation massive : l’organisation industrielle sera connue lors du lancement
 - Pour les futurs incréments, l’organisation industrielle sera connue lors de chaque lancement en réalisation.
 
 <!-- p. 361 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 361 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -13932,7 +13608,6 @@ Les échéanciers des commandes et livraisons de l’étape 2 .2 de l’incréme
 V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
 
 <!-- p. 362 -->
-<!-- entete-page: 362 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p362-t113 pages=362 -->
 | TBF1tf niveau | Libellé | Affectation sur TF | AE HTF | Total d’AE | CP |
@@ -13989,7 +13664,6 @@ Les principaux engagements prévus en 2027 couvrent notamment :
 - pour les autres opérations terrestres : diverses opérations de soutien, notamment mise à jour des simulateurs de tir au combat.
 
 <!-- p. 363 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 363 -->
 
 #### SOUS-ACTION
 
@@ -14028,7 +13702,6 @@ La deuxième étape du programme SIA a été lancée en 2024, sous forme incrém
 Environnement SIA L’activité « environnement SIA » (pour le périmètre commandement, renseignement et modules projetables) a pour objet de maintenir en condition opérationnelle et de sécurité le système SIA v1 jusqu’en 2030.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p364-t140 pages=364 -->
 - **Titre** : II – Cible
@@ -14084,7 +13757,6 @@ V – ASPECTS FINANCIERS
 Les autorisations d’engagement (hors TF) permettent de couvrir le maintien en conditions opérationnelles des logiciels issus de SIA étape 1.
 
 <!-- p. 365 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 365 -->
 
 <!-- tableau id=p365-t140 pages=365 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -14136,7 +13808,6 @@ L’opération incrémentale CYBER regroupe :
 - l’acquisition des moyens techniques nécessaires à la cyberdéfense des systèmes du ministère, dont les moyens techniques de lutte informatique défensive (MTLID).
 
 <!-- p. 366 -->
-<!-- entete-page: 366 PLF – PAP – Budget général / Budget annexe -->
 
 Elle s’appuie sur certains objets à devis :
 
@@ -14183,7 +13854,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Les chiffreurs IP correspondent aux objets à devis ORCHIS et CROCUS. L’avancement des commandes de chiffreur IP s’explique par une démarche d’optimisation des productions de Thalès.
 
 <!-- p. 367 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 367 -->
 
 V – ASPECTS FINANCIERS
 
@@ -14234,7 +13904,6 @@ L’affectation correspond au lancement des objets à devis 2027, soit de nouvel
 Les principaux engagements prévus en 2027 couvrent la poursuite des travaux liés aux moyens de lutte informatique défensive, et le développement d’une capacité de traitement de données cyber.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -14273,7 +13942,6 @@ III - Aspects industriels et commerciaux
 GESA (Ex SELTIC NG) : Dans le cadre de l’incrément 1 de GESA, la réalisation des injecteurs français est confiée à Thales SIX GTS France SAS. L’intégration des injecteurs dans l’environnement SELTIC fait l’objet d’une cotraitance Thales SIX GTS France SAS et SAFRAN ELECTRONICS & DEFENSE, qui sont les maîtres d’œuvre de SELTIC. Dans le cadre de l’incrément 2, la réalisation de GESA est confiée à THALES SIX GTS France SAS.
 
 <!-- p. 369 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 369 -->
 
 ###### LDT
 
@@ -14322,7 +13990,6 @@ L’échéancier commandes-livraisons du PEM LDT sera défini à son lancement e
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p370-t140 pages=370 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -14366,7 +14033,6 @@ Pour GESA, les principaux engagements prévus en 2027 couvrent la commande de la
 ##### NOM DES PEM : CONTACT (COMMUNICATIONS NUMÉRISÉES TACTIQUES ET DE THÉÂTRE), PROGRAMME INTÉGRATION CONTACT
 
 <!-- p. 371 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 371 -->
 
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
@@ -14401,7 +14067,6 @@ L’opération « Programme intégration CONTACT » (PIC) a pour enjeu l’inté
 La cible de l’incrément 3 du programme intégration CONTACT sera définie lors du lancement en réalisation.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 PLF – PAP – Budget général / Budget annexe -->
 
 III - Aspects industriels et commerciaux
 
@@ -14454,7 +14119,6 @@ Le calendrier de l’incrément 3 du programme intégration CONTACT sera défini
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 373 -->
 
 Programme intégration CONTACT Inc 2 - Rétrofit
 
@@ -14506,7 +14170,6 @@ Les principaux engagements 2027 couvrent notamment :
 - CONTACT :
 
 <!-- p. 374 -->
-<!-- entete-page: 374 PLF – PAP – Budget général / Budget annexe -->
 
 - des hausses économiques et la première année de maintien en condition opérationnelle des équipements aéronautiques.
 
@@ -14539,7 +14202,6 @@ L’émergence du marché de l’écoute commerciale et des services associés d
 Le programme CELESTE a été lancé en phase de préparation en 2019. L’incrément 0 a été lancé en réalisation en 2025 et l’incrément 1 a été lancé en phase de réalisation en 2026.
 
 <!-- p. 375 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 375 -->
 
 <!-- tableau id=p375-t140 pages=375 -->
 - **Titre** : II – Cible
@@ -14580,7 +14242,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 L’incrément 0 du programme CELESTE prévoit la réalisation d’un premier système complémentaire par anticipation à l’incrément 1. L’incrément 1 prévoit le lancement en réalisation du système principal de CELESTE, successeur de CERES.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 PLF – PAP – Budget général / Budget annexe -->
 
 4.2 - Échéancier commandes-livraisons
 
@@ -14637,7 +14298,6 @@ L’affectation sur CELESTE en 2027 couvre les besoins en capteurs complémentai
 Les principaux engagements prévus en 2027 sur le programme CERES couvrent la poursuite du MCO ainsi que les opérations de maintien à poste des satellites par le CNES.
 
 <!-- p. 377 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 377 -->
 
 Les engagements au profit du programme CELESTE pour 2027 couvrent des activités de définition et réalisation des systèmes de ROEM spatial prévues dans le cadre des incréments 0 et 1.
 
@@ -14664,7 +14324,6 @@ En complément, l’incrément 3 du programme SYRACUSE IV, dont une anticipation
 Enfin, le maintien en condition opérationnelle des moyens SATCOM comprend le maintien à poste des satellites en orbite sur lesquels la France a acquis des ressources et le maintien en condition opérationnelle de l’ensemble des systèmes et équipements acquis dans le cadre des opérations décrites ci-dessus.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p378-t127 pages=378 -->
 - **Titre** : II – CIBLE
@@ -14707,7 +14366,6 @@ Tous les jalons précédents étant franchis, le calendrier de l’opération SY
 L’échéancier de la commande NEXUS, exprimé en semestre, correspond à un abonnement de 4 ans entre mi-2026 et mi-2030, au titre de l’anticipation de l’incrément 3.
 
 <!-- p. 379 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 379 -->
 
 V – ASPECTS FINANCIERS
 
@@ -14768,7 +14426,6 @@ Les principaux engagements prévus en 2027 couvrent notamment :
 - la commande de stations navales SYRACUSE IV ;
 
 <!-- p. 380 -->
-<!-- entete-page: 380 PLF – PAP – Budget général / Budget annexe -->
 
 - le lancement en réalisation des compléments à l’incrément 2 SYRACUSE IV et de ses premières réalisations ;
 
@@ -14814,7 +14471,6 @@ Les autres opérations couvrent notamment l’ensemble des activités connexes a
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 381 -->
 
 La cible du programme IRIS sera définie au lancement de la réalisation.
 
@@ -14865,7 +14521,6 @@ La mise en orbite du troisième satellite CSO a eu lieu le 6 mars 2025, la livra
 L’échéancier commandes-livraisons du programme IRIS sera défini au lancement en réalisation.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 PLF – PAP – Budget général / Budget annexe -->
 
 V – ASPECTS FINANCIERS
 
@@ -14916,7 +14571,6 @@ V – ASPECTS FINANCIERS
 Les principaux engagements prévus en 2027 couvrent pour IRIS des hausses économiques.
 
 <!-- p. 383 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 383 -->
 
 #### SOUS-ACTION
 
@@ -14939,7 +14593,6 @@ L’ambition capacitaire spatiale résulte du constat de l’apparition de nouve
 L’incrément 2 est découpé en deux sous-incréments. L’incrément 2.1, lancé en octobre 2025 en réalisation, comprend le développement du radar AURORE qui succèdera au radar GRAVES. L’incrément 2.2 sera lancé en réalisation en 2026, et comprendra la capacité d’action dans l’espace EGIDE au standard 1 et le C2 des opérations spatiales ASTREOS. L’incrément 3 est prévu pour un lancement en réalisation en 2027. Il devrait être constitué principalement : d’une part, du développement de satellites EGIDE au standard 2, et d’autre part, d’un complément capacitaire aux radars GRAVES et AURORE.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p384-t140 pages=384 -->
 - **Titre** : II – Cible
@@ -14983,7 +14636,6 @@ La mise en service de la station TM/TC à Nouméa est désormais cohérente avec
 Le lancement en réalisation de l’incrément 2.1 a été effectué en octobre 2025. Le lancement en réalisation de l’incrément 2.2 est prévu en 2026. Le calendrier des incréments ultérieurs du programme sera défini à leur lancement en réalisation.
 
 <!-- p. 385 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 385 -->
 
 <!-- tableau id=p385-t140 pages=385 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -15044,7 +14696,6 @@ Les échéanciers des incréments ultérieurs du programme seront définis à le
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 PLF – PAP – Budget général / Budget annexe -->
 
 Les engagements 2027 couvrent principalement les commandes liées à l’incrément 2.2 et l’incrément 3.
 
@@ -15079,7 +14730,6 @@ III - Aspects industriels et commerciaux
 L’organisation industrielle de l’opération OMEGA repose sur une maîtrise d’œuvre associant Thales Six GTS, Thales AVS et Safran E&D.
 
 <!-- p. 387 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 387 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -15131,7 +14781,6 @@ L’affectation prévue en 2027 couvre les besoins associés à l’incrément 3
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p388-t140 pages=388 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -15164,7 +14813,6 @@ Le programme Radio HF Future vise à poursuivre les travaux dans le domaine des 
 Divers PEM Contient notamment les activités MELCHIOR (stations déployables en gamme de fréquence HF permettant des communications voix et de données transhorizon).
 
 <!-- p. 389 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 389 -->
 
 II – Cible
 
@@ -15221,7 +14869,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p390-t140 pages=390 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -15267,7 +14914,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE ALSR (avion léger de survei
 L’acquisition de ces aéronefs a pour objectif de disposer d’une capacité complémentaire à celle des drones MALE, permettant d’effectuer des missions de renseignement avec une faible empreinte logistique et une capacité de déploiement réactive. La charge utile doit permettre de recueillir du renseignement d’origine électromagnétique (ROEM) ainsi que du renseignement d’origine image (ROIM). Chaque système ALSR est composé d’un vecteur aérien et d’un segment sol.
 
 <!-- p. 391 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 391 -->
 
 <!-- tableau id=p391-t140 pages=391 -->
 - **Titre** : II – Cible
@@ -15327,7 +14973,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p392-t140 pages=392 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -15368,7 +15013,6 @@ Cette opération vise à remplacer les capacités en renseignement d’origine �
 Le marché de réalisation a été confié à un groupement industriel constitué de Thales DMS France (mandataire), Thales SIX GTS France (cotraitant) et Dassault Aviation (cotraitant).
 
 <!-- p. 393 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 393 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -15423,7 +15067,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Les engagements prévus en 2027 couvrent principalement l’acquisition d’équipements, de compléments de développement et des prestations d’expertise et d’essais.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -15459,7 +15102,6 @@ L’objectif principal de l’opération est de disposer à l’horizon 2030 d�
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 395 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -15510,7 +15152,6 @@ La décision d’arrêt du contrat avec Safran d’acquisition des Patroller fut
 Le programme SDT étudie la possibilité d’acquérir d’autres systèmes pour apporter une première capacité de drone tactique.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 PLF – PAP – Budget général / Budget annexe -->
 
 Le besoin militaire de la capacité MALE de théâtre a été réorienté pour saisir l’opportunité liée à l’émergence d’une filière de drones de théâtre de moindre coût.
 
@@ -15564,7 +15205,6 @@ Le besoin militaire de la capacité MALE de théâtre a été réorienté pour s
 <!-- /tableau -->
 
 <!-- p. 397 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 397 -->
 
 <!-- tableau id=p397-t119 pages=397 -->
 |  |  |  |  |  |  |  |
@@ -15598,7 +15238,6 @@ L’opération vise à remplacer la flotte actuelle des E-2C HAWKEYE par l’E-2
 Afin d’accueillir les aéronefs E-2D Advanced HAWKEYE à l’horizon fin 2027, cette opération a pour périmètre la construction d’un hangar sur la base aéronavale de Lann-Bihoué, ainsi que la construction d’un centre de formation qui accueillera les simulateurs de vol et tactique acquis auprès des États-Unis.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p398-t140 pages=398 -->
 - **Titre** : II – Cible
@@ -15635,7 +15274,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 399 -->
 
 <!-- tableau id=p399-t140 pages=399 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -15701,7 +15339,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 PLF – PAP – Budget général / Budget annexe -->
 
 Les principaux engagements prévus en 2027 couvrent notamment :
 
@@ -15744,7 +15381,6 @@ L’opération ROEM tactique vise à doter le commandement d’une capacité d�
 Les incréments 1 à 4 sont terminés, de même que les déploiements au titre de l’incrément 5. Ce dernier se poursuit par l’amélioration des logiciels livrés.
 
 <!-- p. 401 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 401 -->
 
 Les acquisitions de l’incrément 6, lancé en réalisation en juillet 2023 portent sur des stations mobiles, des compléments matériels de stations fixes et des évolutions logicielles.
 
@@ -15808,7 +15444,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: 402 PLF – PAP – Budget général / Budget annexe -->
 
 V – ASPECTS FINANCIERS
 
@@ -15864,7 +15499,6 @@ Les engagements prévus en 2027 couvrent principalement :
 - pour ROEM tactique : des prédispositions sur bâtiments de surface, un véhicule discret pour l’AAE et des cellules ROEM pour l’AdT.
 
 <!-- p. 403 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 403 -->
 
 #### SOUS-ACTION
 
@@ -15897,7 +15531,6 @@ Cette opération ne comprend plus que la phase 1 qui est terminée. Lancée en p
 Les E-3F devront être retirés du service au plus tard en 2035. L’activité vise au remplacement de ces appareils, pour moderniser la capacité souveraine de surveillance, de commandement et de contrôle tactique aéroportés permettant notamment l’accompagnement des raids pour l’entrée en premier, les frappes dans la profondeur et la permanence du C2 Air en opérations. La solution qui a été retenue est le système GlobalEye de Saab. Deux systèmes ont été commandés en décembre 2025 suite au lancement en réalisation de l’incrément 1 de l’opération d’armement « SDCA Remplacement ».
 
 <!-- p. 404 -->
-<!-- entete-page: 404 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p404-t140 pages=404 -->
 - **Titre** : II – CIBLE
@@ -15940,7 +15573,6 @@ L’opération SDCA rénovation avionique n’a pas d’échéancier du fait de 
 L’échéancier de l’opération SDCA remplacement correspond à celui qui a été défini à son lancement en réalisation en décembre 2025.
 
 <!-- p. 405 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 405 -->
 
 <!-- tableau id=p405-t113 pages=405 -->
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
@@ -15998,7 +15630,6 @@ Les principaux engagements prévus en 2027 couvrent :
 - pour l’opération « SDCA Remplacement » : des études techniques, des commandes de moyens techniques d’essais, et des hausses économiques
 
 <!-- p. 406 -->
-<!-- entete-page: 406 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -16027,7 +15658,6 @@ III - Aspects industriels et commerciaux
 Réno SAIM : Les travaux de réalisation des évolutions SAIM, ainsi que les travaux de définition et de réalisation des nouvelles stations d’exploitation sont confiés à THALES SIX GTS.
 
 <!-- p. 407 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 407 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -16095,7 +15725,6 @@ L’affectation prévue en 2027 concerne la réalisation de l’incrément préc
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 PLF – PAP – Budget général / Budget annexe -->
 
 Concernant Réno SAIM, les principaux engagements prévus en 2027 couvrent, outre le maintien en condition opérationnelle, l’étude du portage d’un ensemble de fonctions SAIM pour contribution à la phase de préparation du PEM EDIM.
 
@@ -16118,7 +15747,6 @@ ASTRIDE (accès par satellite et par transmission hertzienne au réseau de zone 
 L’incrément 3 d’ASTRIDE, lancé en réalisation en 2022, vise le parachèvement de la bascule du réseau ASTRIDE en IP (Internet Protocol), et la capacité de déploiement d’un réseau de zone.
 
 <!-- p. 409 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 409 -->
 
 ###### RIFAN (Réseau IP de force aéronavale)
 
@@ -16150,7 +15778,6 @@ RIFAN  : L’étape 2 de RIFAN a été attribuée à un groupement constitué d�
 L’étape 3 de RIFAN a été attribuée à un groupement constitué d’Airbus Defense and Space SAS et Naval group.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 PLF – PAP – Budget général / Budget annexe -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -16207,7 +15834,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 411 -->
 
 <!-- tableau id=p411-t140 pages=411 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -16264,7 +15890,6 @@ Les principaux engagements prévus en 2027 couvrent, outre le maintien en condit
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -16297,7 +15922,6 @@ Le programme est découpé en étapes. L’étape 1, en phase de réalisation, c
 - la sous–opération 8 : stockage des pièces de rechange pour la maintenance NSO ;
 
 <!-- p. 413 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 413 -->
 
 - la sous–opération 9 : stockage des équipements de configuration et d’entretien des servitudes aéronautiques ;
 
@@ -16337,7 +15961,6 @@ Le Global Deal A400M signé fin 2024, a permis de préserver la chaîne de produ
 (*) Cette date tient compte de l’évolution du plan de livraison négocié pour prendre en compte les orientations de la LPM 2024-2030.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 PLF – PAP – Budget général / Budget annexe -->
 
 (**) Nouvelle date contractuelle pour la livraison des derniers avions français suite au Contract Amendment 288 signé en octobre 2024 dans le cadre du Global Deal A400M.
 
@@ -16389,7 +16012,6 @@ Pour le programme d’infrastructure A400M : Une affectation est prévue en 2027
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 415 -->
 
 <!-- tableau id=p415-t140 pages=415 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -16429,7 +16051,6 @@ Avions gouvernementaux Des travaux d’adaptation de la flotte des avions à usa
 Aucune activité n’est prévue sur le périmètre des hélicoptères à usage gouvernemental.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 PLF – PAP – Budget général / Budget annexe -->
 
 ###### C130 Complément capacitaire
 
@@ -16467,7 +16088,6 @@ Le service industriel de l’aéronautique (SIAé) est responsable de la réalis
 C130 Complément capacitaire L’acquisition des aéronefs est réalisée dans le cadre d’un contrat d’État à État de type FMS (foreign military sales). Le maître d’œuvre industriel du C-130J est la société américaine Lockheed Martin.
 
 <!-- p. 417 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 417 -->
 
 Les moyens du centre de formation et d’entraînement de l’unité binationale franco-allemande C130J sont acquis auprès de Lockheed Martin via un contrat DCS (direct commercial sale).
 
@@ -16516,7 +16136,6 @@ L’opération MEDEVAC s’appuie essentiellement sur les vecteurs contractuels 
 L’échéancier commandes-livraisons de l’opération MEDEVAC sera complété à mesure du lancement en réalisation des incréments successifs. L’échéancier commandes-livraisons de l’opération C130 Modernisation prend en compte la fin des C130H sur le projet modernisation (uniquement 4 avions rénovés OACI et pas de rénovation COS au-delà du 1er appareil commandé).
 
 <!-- p. 418 -->
-<!-- entete-page: 418 PLF – PAP – Budget général / Budget annexe -->
 
 V – ASPECTS FINANCIERS
 
@@ -16580,7 +16199,6 @@ L’affectation sur l’opération MEDEVAC correspond à l’acquisition de kits
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 419 -->
 
 Les principaux engagements 2027 sont les suivants :
 
@@ -16621,7 +16239,6 @@ Deux gammes de véhicules sont prévues :
 L’étape 1 de l’opération VLTP couvre le VLTP NP version commandement/liaison, l’étape 2 le VLTP NP SAN et l’étape 3 le VLTP P segment haut (SERVAL appui SCORPION) dont la cible a été définie au lancement en réalisation fin 2024.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 PLF – PAP – Budget général / Budget annexe -->
 
 La cible des autres véhicules, notamment pour VLTP P segment bas sera définie au lancement de la réalisation des étapes correspondantes.
 
@@ -16669,7 +16286,6 @@ L’échéancier du VLTP P segment bas sera défini au lancement en réalisation
 <!-- /tableau -->
 
 <!-- p. 421 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 421 -->
 
 <!-- tableau id=p421-t140 pages=421 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -16713,7 +16329,6 @@ Le programme HIL est actuellement en phase de réalisation. L’activité budgé
 Le programme d’infrastructure Accueil HIL vise à mettre à disposition les infrastructures nécessaires à l’exploitation des hélicoptères interarmées légers Guépard, déployés au profit des trois armées. Le programme est actuellement en phase de réalisation en ce qui concerne l’acquisition des infrastructures liées à l’accueil des sept simulateurs HIL et en phase de préparation en ce qui concerne les autres infrastructures.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p422-t167 pages=422 -->
 - **Titre** : II - CIBLE
@@ -16764,7 +16379,6 @@ Le calendrier des incréments ultérieurs de l’opération INFRA HIL sera défi
 L’échéancier commandes-livraisons des incréments ultérieurs de l’opération INFRA HIL sera défini lors de leurs lancements en réalisation respectifs.
 
 <!-- p. 423 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 423 -->
 
 V – ASPECTS FINANCIERS
 
@@ -16818,7 +16432,6 @@ Pour le programme d’armement, les engagements 2027 couvrent principalement :
 - les études préalables et diagnostics nécessaires à la poursuite de la phase de préparation des infrastructures d’accueil des HIL.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -16875,7 +16488,6 @@ II – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 425 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 425 -->
 
 #### SOUS-ACTION
 
@@ -16911,7 +16523,6 @@ III - Aspects industriels et commerciaux
 Le programme NH 90 est réalisé sous l’égide de l’organisation OTAN NAHEMO (NATO helicopter management organization) qui comprend notamment une agence, la NAHEMA, agissant pour le compte de la maîtrise d’ouvrage nationale. La maîtrise d’œuvre est assurée par la société NH Industries détenue par les sociétés Airbus, Leonardo Helicopters et Fokker Aerostructures.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 PLF – PAP – Budget général / Budget annexe -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -16968,7 +16579,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 427 -->
 
 <!-- tableau id=p427-t140 pages=427 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -17020,7 +16630,6 @@ Les autres opérations permettent :
 - de traiter les obsolescences et les faits techniques rencontrés en service sur les divers véhicules blindés et logistiques (char Leclerc, VAB, VBL, PVP, GBC 180, etc.), le matériel des troupes aéroportées et le matériel du génie, afin de garantir leur disponibilité opérationnelle ;
 
 <!-- p. 428 -->
-<!-- entete-page: 428 PLF – PAP – Budget général / Budget annexe -->
 
 - d’acquérir des systèmes permettant l’aéromobilité des Armées ;
 
@@ -17067,7 +16676,6 @@ La maîtrise d’œuvre du marché d’acquisition de l’incrément 1 est confi
 L’échéancier des commandes-livraisons de EGC sera défini lors de son lancement en réalisation.
 
 <!-- p. 429 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 429 -->
 
 V – ASPECTS FINANCIERS
 
@@ -17127,7 +16735,6 @@ Les principaux engagements 2027 couvrent notamment :
 - Pour les autres opérations d’armement terrestres : la commande de parachutes de formation et d’entraînement, la commande de kits de très grande hauteur, l’acquisition des systèmes de déminage et dépollution de zone, les activités de suivi en service des véhicules blindés de l’armée de terre.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -17169,7 +16776,6 @@ La ministre des Armées a annoncé le 9 juin 2020 l’acquisition de 8 CARACAL p
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 431 -->
 
 V – ASPECTS FINANCIERS
 
@@ -17224,7 +16830,6 @@ Le programme FTLT (flotte tactique et logistique terrestre) vise à remplacer le
 - intégrer les innovations technologiques parvenues à maturité, disponibles et pertinentes (dont les technologies relatives à l’énergie, à l’automatisation et à la gestion de flotte) ;
 
 <!-- p. 432 -->
-<!-- entete-page: 432 PLF – PAP – Budget général / Budget annexe -->
 
 - garantir la compatibilité des véhicules avec la politique du carburant des armées.
 
@@ -17260,7 +16865,6 @@ Le marché de réalisation de l’incrément 1 est attribué à la société Arq
 L’organisation industrielle des incréments futurs sera déterminée lors des lancements en réalisation.
 
 <!-- p. 433 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 433 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -17321,7 +16925,6 @@ Pour les incréments ultérieurs, l’échéancier des commandes-livraisons sera
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p434-t154 pages=434 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -17371,7 +16974,6 @@ L’opération relève d’un double objectif :
 Elle fournit une flotte de nouveaux aéronefs, des moyens de simulation et des moyens pédagogiques implantés sur la base aérienne de Cognac. L’ensemble des moyens prévus au titre de l’opération FoMEDEC a été livré et le dernier transfert de propriété de l’ensemble des moyens a été effectué en 2022.
 
 <!-- p. 435 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 435 -->
 
 ###### MENTOR
 
@@ -17419,7 +17021,6 @@ L’opération ATEF vise à répondre au besoin de l’armée de l’Air et de l
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 PLF – PAP – Budget général / Budget annexe -->
 
 III - Aspects industriels et commerciaux
 
@@ -17477,7 +17078,6 @@ Le nombre et l’échéancier des commandes et des livraisons de l’opération 
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 437 -->
 
 Le nombre et l’échéancier des commandes et des livraisons de l’opération ATEF sera défini lors du lancement en réalisation.
 
@@ -17526,7 +17126,6 @@ L’affectation correspond au lancement en réalisation d’ATEF.
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 PLF – PAP – Budget général / Budget annexe -->
 
 Les principaux engagements prévus en 2027 couvrent :
 
@@ -17567,7 +17166,6 @@ Le programme d’infrastructure est actuellement découpé en 3 ensembles :
 Un ensemble n° 3 est en préparation pour couvrir les besoins liés à l’accueil des 3 derniers MRTT.
 
 <!-- p. 439 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 439 -->
 
 <!-- tableau id=p439-t140 pages=439 -->
 - **Titre** : II –Cible
@@ -17622,7 +17220,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 L’échéancier des commandes-livraisons de l’ensemble 3 concernant le centre de maintenance n° 3 sera défini lors de son lancement en réalisation.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p440-t181 pages=440 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
@@ -17670,7 +17267,6 @@ Les principaux engagements prévus en 2027 couvrent notamment :
 - Pour l’opération « réaliser l’infrastructure d’accueil MRTT » : la commande d’études et de travaux préalables au lancement en réalisation de l’ensemble 3 et la poursuite du financement des infrastructures de l’ensemble 2.
 
 <!-- p. 441 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 441 -->
 
 #### SOUS-ACTION
 
@@ -17701,7 +17297,6 @@ III - Aspects industriels et commerciaux
 Le contrat Flotte logistique a été notifié par l’Organisation conjointe de coopération en matière d’armement (OCCAr) en janvier 2019 aux Chantiers de l’Atlantique et à Naval Group.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 PLF – PAP – Budget général / Budget annexe -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -17751,7 +17346,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 443 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 443 -->
 
 <!-- tableau id=p443-t154 pages=443 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -17791,7 +17385,6 @@ Les principaux engagements prévus en 2027 couvrent des hausses économiques ain
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -17833,7 +17426,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Le calendrier associé à la commande des nouvelles munitions sera défini lors de son lancement.
 
 <!-- p. 445 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 445 -->
 
 4.2 - Échéancier commandes-livraisons
 
@@ -17876,7 +17468,6 @@ L’ensemble des commandes et livraisons de la cible initiale ont été réalis�
 Les principaux engagements prévus en 2027 sur MdCN concernent de la maîtrise technique.
 
 <!-- p. 446 -->
-<!-- entete-page: 446 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -17909,7 +17500,6 @@ Outre le PEM Rafale, la sous-action comprend :
 La sous-action comprend également un volet infrastructure : L’objectif de ce programme est de réaliser les infrastructures d’accueil de la totalité des avions Rafale utilisés par l’armée de l’air et de l’espace et la marine nationale. Les infrastructures techniques (mise en œuvre, exploitation et maintenance des avions) et de commandement prévues, concerneront ainsi, pour l’armée de l’air et de l’espace, huit escadrons de chasse et un escadron de transformation basés à Saint-Dizier, Mont-de-Marsan, Orange et Luxeuil, et, pour la marine nationale, trois flottilles implantées sur la base aéronavale de Landivisiau.
 
 <!-- p. 447 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 447 -->
 
 <!-- tableau id=p447-t140 pages=447 -->
 - **Titre** : II – CIBLE
@@ -17960,7 +17550,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 (*) Le RAP 2024 mentionne 5 commandes car il incluait les commandes et livraisons correspondant à la BA de Mont de Marsan (escadron RAF4) et à l’atelier M88 de la BA de Mont de Marsan. Celles-ci ayant été livrées en 2020, il est choisi de ne plus les faire apparaître. Le RAP 2025 et le PAP 2026 mentionnent une cible totale de 6 objets qui sont désormais les suivants : les travaux d’infrastructures de la BAN de Landivisiau dissociés en 2 phases, les 2 escadrons Rafale RAF 5 et RAF 6 de la BA d’Orange ainsi que les 2 escadrons RAF 7 et RAF 8 de la BA de Luxeuil.
 
 <!-- p. 448 -->
-<!-- entete-page: 448 PLF – PAP – Budget général / Budget annexe -->
 
 La LPM 2024-2030 prévoit un parc Rafale (Air + Marine) de 178 avions à fin 2030 et de 225 avions à l’horizon 2035.
 
@@ -18006,7 +17595,6 @@ Les affectations prévues en 2027 sont les suivantes :
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 449 -->
 
 <!-- tableau id=p449-t140 pages=449 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -18057,7 +17645,6 @@ Les principaux engagements 2027 concernent :
 - Pour les AOA : la poursuite des travaux d’évolution des moyens de préparation de mission, le maintien en condition opérationnelle des avions en service (maîtrise technique…) et des hausses économiques.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -18090,7 +17677,6 @@ CAESAR étape 2 Le CAESAR (camion équipé d’un système d’artillerie) est u
 L’opération Successeur LRU répond au besoin de frappe dans la profondeur tactique dans la continuité de la capacité actuelle assurée par le Lance-Roquette Unitaire (LRU) dont le retrait de service est prévu à l’horizon 2030 et avec un allongement de portée de 80 à 150 km.
 
 <!-- p. 451 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 451 -->
 
 Munitions Gros Calibre (MGC) L’opération MGC, introduite par la LPM 2024-2030, couvre l’acquisition de munition d’artillerie de 155 mm au travers d’incréments successifs, ainsi que la mise en place d’un accord cadre de fourniture de munitions ayant pour vocation de couvrir les besoins France et les besoins de client étrangers.
 
@@ -18140,7 +17726,6 @@ Le maître d’œuvre industriel de l’opération PDL NG est la société Thale
 Le maître d’œuvre industriel de l’opération RMV SCALP EG est la société MBDA. FMC
 
 <!-- p. 452 -->
-<!-- entete-page: 452 PLF – PAP – Budget général / Budget annexe -->
 
 Le maître d’œuvre industriel de l’opération FMC incrément 0 est assurée par la société MBDA.
 
@@ -18188,7 +17773,6 @@ Le lancement en réalisation du Successeur LRU a été décalé en 2026 compte t
 L’incrément 2 du programme MGC, a été lancé en réalisation en juin 2026. Le lancement en réalisation de l’incrément 3 du programme MGC, est planifié fin 2026.
 
 <!-- p. 453 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 453 -->
 
 Le décalage de la fin de livraison des PDL NG est lié à la commande additionnelle fin 2024 de 14 nouveaux systèmes.
 
@@ -18233,7 +17817,6 @@ L’échéancier de commandes/livraison du PEM CAESAR a été modifié pour incl
 L’échéancier de commandes/livraisons du PEM MGC est confidentiel. L’échéancier commandes/livraisons du programme AASF sera défini lors du lancement en réalisation. L’échéancier commandes/livraisons de l’opération MBT sera défini lors du lancement en réalisation.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 PLF – PAP – Budget général / Budget annexe -->
 
 Le dernier lot de SCALP EG rénovés a été livré début 2024.
 
@@ -18285,7 +17868,6 @@ Une affectation est prévue pour le lancement du deuxième incrément de l’op�
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 455 -->
 
 <!-- tableau id=p455-t154 pages=455 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -18339,7 +17921,6 @@ Les engagements prévus en 2027 couvrent principalement :
 - pour Successeur LRU : la commande de composants à intégrer dans les lanceurs et les roquettes, la commande de travaux d’intégration du Successeur LRU à la chaîne basse feu (ATLAS) et la commande d’investissements techniques ;
 
 <!-- p. 456 -->
-<!-- entete-page: 456 PLF – PAP – Budget général / Budget annexe -->
 
 - pour CAESAR : des hausses économiques pour le solde des postes soldés (développement et CAESAR de série) ;
 
@@ -18386,7 +17967,6 @@ Le Système de combat aérien futur (SCAF) devra permettre à l’armée de l’
 A la suite des premières activités préparatoires réalisées en coopération de 2019 à 2022, les premiers travaux de démonstration (dits « phase 1B » du NGWS) ont porté sur la maturation de nouvelles technologies visant à apporter des ruptures capacitaires dans le domaine de l’aviation de combat. Ce projet a été piloté par la France et les coûts de pilotage conjoints ont été partagés entre les nations participantes, Allemagne, France et Espagne, conformément aux accords en vigueur. Ces travaux se sont terminés à l’été 2026.
 
 <!-- p. 457 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 457 -->
 
 En effet, en juin 2026, l’Allemagne a annoncé son retrait de la coopération sur l’avion NGF. Seuls certains travaux réalisés aujourd’hui en coopération, principalement sur le Cloud de Combat, pourraient se poursuivre en coopération entre les deux pays, selon des modalités à définir. Le cœur du programme SCAF (incluant l’avion NGF), anciennement réalisé en coopération avec l’Allemagne et l’Espagne, sera donc réalisé dans un nouveau format, en national ou selon un nouveau cadre de coopération.
 
@@ -18431,7 +18011,6 @@ L’affectation du PEM SCAF en 2027 correspond au lancement de la seconde phase 
 <!-- /tableau -->
 
 <!-- p. 458 -->
-<!-- entete-page: 458 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p458-t154 pages=458 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -18470,7 +18049,6 @@ Autres PEM L’opération « autre PEM » présente notamment le maintien des ca
 ###### Autres opérations
 
 <!-- p. 459 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 459 -->
 
 Les autres opérations comprennent notamment les travaux du réexamen de sûreté des chaufferies nucléaires K15 du porte-avions Charles de Gaulle ainsi que des installations du navire nécessaires au fonctionnement des chaufferies nucléaires.
 
@@ -18524,7 +18102,6 @@ L’échéancier de l’opération PANG a été défini lors de son lancement en
 Pour l’opération Infra PANG, l’échéancier de commandes-livraisons sera défini lors du lancement en réalisation.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p460-t181 pages=460 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
@@ -18578,7 +18155,6 @@ L’affectation sur l’activité Infrastructure PANG prévue en 2027 vise à co
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 461 -->
 
 Pour l’opération de maintien des capacités du PA CdG (ATM3), les principaux engagements prévus en 2027 concernent la poursuite de la phase de réalisation du maintien des capacités du PA CdG en vue de son ATM3, dont les travaux industriels à bord débuteront mi-2027.
 
@@ -18624,7 +18200,6 @@ L’opération d’armement « Véhicule Blindé de Combat d’Infanterie » a �
 <!-- /tableau -->
 
 <!-- p. 462 -->
-<!-- entete-page: 462 PLF – PAP – Budget général / Budget annexe -->
 
 La cible des livraisons a été atteinte en 2015. III - Aspects industriels et commerciaux
 
@@ -18671,7 +18246,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 463 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 463 -->
 
 #### SOUS-ACTION
 
@@ -18706,7 +18280,6 @@ III - Aspects industriels et commerciaux
 Le programme est réalisé en coopération avec l’Allemagne et à partir de 2004 avec l’Espagne (HAD) dans le cadre de l’Organisation conjointe de coopération en matière d’armement (OCCAr). Concernant la rénovation à mi-vie du Tigre, la France et l’Espagne ont décidé fin 2021 de lancer les activités communes et spécifiques (sauf allemandes) du contrat, et ont laissé la possibilité à l’Allemagne à les rejoindre d’ici le 1er juin 2022, ce qu’elle n’a pas fait.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 PLF – PAP – Budget général / Budget annexe -->
 
 Le maître d’œuvre industriel est Airbus Helicopters Tiger GmbH.
 
@@ -18764,7 +18337,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 465 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 465 -->
 
 <!-- tableau id=p465-t140 pages=465 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -18812,7 +18384,6 @@ III - Aspects industriels et commerciaux
 La maîtrise d’œuvre d’ensemble du système d’armes dont notamment l’intégration sur les différents sous-marins est assurée par Naval Group. La définition de la torpille F21 est réalisée en coopération entre Naval Group, Thales et Atlas ÉlektroniK.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 PLF – PAP – Budget général / Budget annexe -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -18870,7 +18441,6 @@ Les livraisons prévues après 2027 seront des livraisons au standard MK2 de la 
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 467 -->
 
 Les principaux engagements prévus en 2027 concernent des prestations techniques étatiques et industrielles concourant à la qualification du standard MK2.
 
@@ -18901,7 +18471,6 @@ FMAN (Futur missile anti-navires) L’opération FMAN permet d’assurer la pré
 La phase de montée en maturité menée conjointement avec le Royaume-Uni, doit permettre de choisir l’option permettant de répondre au besoin opérationnel préalablement au lancement en réalisation.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p468-t140 pages=468 -->
 - **Titre** : II – Cible
@@ -18948,7 +18517,6 @@ Le périmètre du PEM EXOCET Évolutions a été transféré vers le PEM EXOCET.
 Les calendriers de l’opération FMAN seront définis lors du lancement en réalisation.
 
 <!-- p. 469 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 469 -->
 
 <!-- tableau id=p469-t140 pages=469 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -19007,7 +18575,6 @@ EXOCET
 Les engagements prévus en 2027 couvrent principalement le lancement en réalisation du PEM Exocet - évolutions
 
 <!-- p. 470 -->
-<!-- entete-page: 470 PLF – PAP – Budget général / Budget annexe -->
 
 FMAN :
 
@@ -19046,7 +18613,6 @@ L’objectif de ce programme est de réaliser les infrastructures nécessaires a
 La dernière FREMM a été livrée en novembre 2022.
 
 <!-- p. 471 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 471 -->
 
 III - Aspects industriels et commerciaux FREMM
 
@@ -19095,7 +18661,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 472 -->
-<!-- entete-page: 472 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p472-t140 pages=472 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -19141,7 +18706,6 @@ Le Barracuda est un sous-marin nucléaire d’attaque destiné à la maîtrise d
 ###### INFRASTRUCTURE ACCUEIL ET SOUTIEN BARRACUDA INCLUANT LA REFONTE ET L’ADAPTATION DE L’INBS – MISSIESSY
 
 <!-- p. 473 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 473 -->
 
 Le programme d’infrastructure Accueil et Soutien des SNA Barracuda (ASB) consiste à adapter les infrastructures portuaires, industrielles et nucléaires de l’Île Longue, Brest et Toulon afin d’accueillir et entretenir les sous-marins de la série des SNA type Suffren. Le programme est scindé en trois phases :
 
@@ -19176,7 +18740,6 @@ La phase 3 est scindée en deux ensembles : la mise au niveau du bassin Missiess
 - une maîtrise d’œuvre d’ensemble de réalisation assurée par le SID avec le CEA assurant la maîtrise d’œuvre déléguée pour l’INBS, le SID pour le bassin 3 et les installations de soutien à terre avec Naval Group en assistance à maîtrise d’œuvre.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 PLF – PAP – Budget général / Budget annexe -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -19227,7 +18790,6 @@ V – ASPECTS FINANCIERS
 L’affectation 2027 porte sur la constitution d’une capacité pérenne pyrotechnique au titre de l’opération Accueil et Soutien Barracuda.
 
 <!-- p. 475 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 475 -->
 
 <!-- tableau id=p475-t140 pages=475 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -19280,7 +18842,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 ###### Arme individuelle future (AIF)
 
 <!-- p. 476 -->
-<!-- entete-page: 476 PLF – PAP – Budget général / Budget annexe -->
 
 Le fusil d’assaut de nouvelle génération remplace progressivement depuis 2017 le fusil FAMAS, en service dans l’armée française depuis son adoption en 1979.
 
@@ -19328,7 +18889,6 @@ III - Aspects industriels et commerciaux
 La maîtrise d’œuvre des marchés d’acquisition de l’AIF est assurée par le groupement Heckler & Koch France SAS et Heckler & Koch GmbH (Allemagne). L’AIF retenue est composée du fusil d’assaut HK 416 F et du lance grenades HK 269 F.
 
 <!-- p. 477 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 477 -->
 
 ###### ANL
 
@@ -19370,7 +18930,6 @@ Concernant la robotisation du combat terrestre, l’échéancier de commandes-li
 V – ASPECTS FINANCIERS
 
 <!-- p. 478 -->
-<!-- entete-page: 478 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p478-t154 pages=478 -->
 - **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
@@ -19405,7 +18964,6 @@ L’affectation en 2027 sur l’activité Robots Terrestre couvre l’affectatio
 <!-- /tableau -->
 
 <!-- p. 479 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 479 -->
 
 <!-- tableau id=p479-t140 pages=479 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -19443,7 +19001,6 @@ Les principaux engagements prévus pour 2027 couvrent :
 - pour les autres opérations terrestres : commande de fusils mitrailleurs et de mitrailleuses légères, commande de jumelles, commande de roquettes.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -19480,7 +19037,6 @@ Le programme de rénovation à mi-vie (RMV) du char Leclerc vise à intégrer ce
 L’objectif de ce programme est de réaliser les infrastructures nécessaires à l’accueil des véhicules Griffon Jaguar, Serval puis à terme EGC et VBAE. Les travaux consistent en la rénovation ou la création de hangars de remisage et dédiés à la simulation au combat, de travées d’entretien courant et de maintenance, de postes de lavage, de postes de ravitaillement en carburant, d’ateliers et de magasins multi techniques. Ils consistent également à adapter les infrastructures de formation dans les écoles de formation du soutien de Bourges et de formation à l’emploi d’Angers, Draguignan et Saumur. La réalisation des infrastructures de la force d’expertise du combat SCORPION (FECS) est également prévue.
 
 <!-- p. 481 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 481 -->
 
 La première étape de ce programme concerne 40 formations de l’armée de Terre réparties sur 37 sites. Les 5 ensembles de cette première étape ont été lancés en réalisation respectivement en 2015, 2018, 2020, 2022 et 2023. L’ensemble des marchés de travaux ont été engagés, le dernier en mai 2025.
 
@@ -19517,7 +19073,6 @@ La maîtrise d’œuvre du marché d’acquisition du premier standard de roboti
 La maîtrise d’œuvre des opérations d’infrastructure est majoritairement externalisée. La part d’opération réalisée en maîtrise d’œuvre interne (SID) est de 20 % et concerne les travaux préalables (démolitions, dépollution,) ainsi que des opérations présentant des exigences calendaires fortes. Pour la réalisation des travaux, plusieurs centaines d’entreprises du secteur du BTP, essentiellement des PME/TPE, réparties sur l’ensemble du territoire, sont mobilisées.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 PLF – PAP – Budget général / Budget annexe -->
 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -19571,7 +19126,6 @@ Les commandes de véhicules Griffon, Jaguar et Serval ont été avancées de 202
 La version initiale de SICS a été livrée en 2020. Les prochains développements suivent une démarche incrémentale. Les échéanciers commandes-livraisons des ensembles 2 et 3 de l’étape 2NG du programme d’infrastructures SCORPION seront définis lors de leur lancement.
 
 <!-- p. 483 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 483 -->
 
 <!-- tableau id=p483-t181 pages=483 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
@@ -19623,7 +19177,6 @@ Concernant le programme d’infrastructures SCORPION, l’affectation prévue en
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: 484 PLF – PAP – Budget général / Budget annexe -->
 
 Les engagements prévus en 2027 couvrent principalement :
 
@@ -19660,7 +19213,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Le maître d’œuvre industriel retenu pour la rénovation des M2000D est la société Dassault Aviation en cotraitance avec MBDA France et Thales en sous-traitant. Le SIAé intervient également, notamment sur les chantiers de rénovation des avions.
 
 <!-- p. 485 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 485 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -19723,7 +19275,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 486 -->
-<!-- entete-page: 486 PLF – PAP – Budget général / Budget annexe -->
 
 Les engagements prévus en 2027 couvrent principalement des travaux liés au maintien de l’interopérabilité, à la maîtrise technique et au traitement d’obsolescences.
 
@@ -19762,7 +19313,6 @@ Un premier incrément de l’opération de rénovation à mi-vie du VBCI doit ê
 FLF Rénovation : Le programme de rénovation à mi-vie des frégates de type La Fayette (RMV FLF) porte sur la remise à niveau de 3 frégates de type La Fayette afin de prolonger leurs capacités opérationnelles. Cette prolongation vise à sécuriser la transition avec les frégates de défense et d’intervention (FDI) et à garantir le format à 15 frégates de premier rang à l’horizon 2025.
 
 <!-- p. 487 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 487 -->
 
 ###### Démantèlement SNA :
 
@@ -19792,7 +19342,6 @@ Divers PEM EC725 CARACAL, hélicoptère de manœuvre dernière génération, clo
 <!-- /tableau -->
 
 <!-- p. 488 -->
-<!-- entete-page: 488 PLF – PAP – Budget général / Budget annexe -->
 
 *Le PEM « Évolutions frégates » a fait l’objet d’un ajout suite à son lancement en 2024. Un premier incrément a été lancé en réalisation, l’incrément 0, qui a été complété en octobre 2025.
 
@@ -19819,7 +19368,6 @@ La maîtrise d’œuvre industrielle de l’incrément 0 est assurée par la soc
 Le montage industriel pour le premier incrément de la rénovation à mi-vie VBCI sera défini lors de son lancement en réalisation.
 
 <!-- p. 489 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 489 -->
 
 IV - CALENDRIER - DATES CLéS - éCHéANCIER COMMANDES-LIVRAISONS
 
@@ -19853,7 +19401,6 @@ Le décalage du jalon de livraison du 1er VLFS en 2025 résulte de difficultés 
 L’extension de l’incrément 1 du PEM « SNA démantèlement » a été lancée en réalisation en 2025.
 
 <!-- p. 490 -->
-<!-- entete-page: 490 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p490-t140 pages=490 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -19910,7 +19457,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 491 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 491 -->
 
 L’affectation prévue en 2027 pour l’opération SNA Évolutions couvre les besoins liés à la poursuite des évolutions prévues pour la flotte de SNA.
 
@@ -19966,7 +19512,6 @@ L’affectation prévue en 2027 pour l’opération de rénovation à mi-vie VBC
 <!-- /tableau -->
 
 <!-- p. 492 -->
-<!-- entete-page: 492 PLF – PAP – Budget général / Budget annexe -->
 
 Les principaux engagements prévus en 2027 couvrent principalement :
 
@@ -20003,7 +19548,6 @@ Suite à la signature, le 3 avril 2020, de l’arrangement cadre de coopération
 Le 26 avril 2024, un MoU a été signé entre les deux nations pour permettre de démarrer les travaux de R&T, basés sur une approche structurée autour de huit piliers, incluant des premières démonstrations. Ces travaux d’une durée de l’ordre de quatre ans seront conduits par une Joint-Venture (MGCS project Company) créée en avril 2025, de droit allemand, constituée à parts égales entre KNDS France, Thalès France, KNDS Allemagne et Rheinmetall. Lors de la rencontre des ministres de la défense en juillet 2025, l’objectif a été retenu d’engager les travaux à partir de 2026.
 
 <!-- p. 493 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 493 -->
 
 A la suite de l’impulsion donnée par la signature du MOU, une MGCS Project Company a été créée en avril 2025 et une offre pour la réalisation de la 1re phase de R&T a été fournie aux nations en janvier 2026. Cependant, elle dépasse largement le cadrage budgétaire initialement fixé par les deux nations. De plus, la décision de modernisation du parc Leopard prise par l’Allemagne, et par conséquent celle de lancer des études pour une capacité intermédiaire côté France, impose une adaptation du périmètre MGCS pour être en cohérence avec cette nouvelle approche. Les travaux de réorientation technique sont actuellement en cours, avant une nouvelle consultation des industriels visée d’ici fin 2026.
 
@@ -20038,7 +19582,6 @@ Sans objet
 Il n’y a pas d’engagement prévu au P146 pour MGCS en 2027, l’intégralité des engagements 2027 se fera sur le programme 144.
 
 <!-- p. 494 -->
-<!-- entete-page: 494 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -20085,7 +19628,6 @@ MAST-F
 Livraisons 2 lots 2 lots
 
 <!-- p. 495 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 495 -->
 
 V – ASPECTS FINANCIERS
 
@@ -20136,7 +19678,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 L’opération SLAMF (Système de Lutte Anti-Mines du Futur) prépare le renouvellement de la capacité de guerre des mines de la Marine nationale. Ce système, mettant en œuvre des bâtiments et des systèmes de drones, est destiné à remplacer par étapes les moyens actuels (chasseurs de mines, bâtiments remorqueurs de sonars, bâtiments base de plongeurs démineurs). Le périmètre de l’étape 1 comprend principalement l’acquisition de quatre modules de lutte contre les mines, constitués de drones (MLCM), dont la mise à hauteur d’un prototype issu de la phase de préparation dans le cadre d’une coopération franco-britannique conduite au sein de l’OCCAR, ainsi que l’acquisition d’un système d’exploitation des données de guerre des mines (SEDGM).
 
 <!-- p. 496 -->
-<!-- entete-page: 496 PLF – PAP – Budget général / Budget annexe -->
 
 La réalisation de l’étape 2 suit une démarche incrémentale, avec un premier incrément lancé en réalisation à l’été 2026 comprenant l’affrètement de deux navires-supports en tant que solution intérimaire, l’acquisition de deux centres d’opérations pour équiper ces navires affrétés, l’acquisition de drones supplémentaires et un centre d’opérations portable ainsi qu’une provision pour capter l’innovation. Les incréments suivants portent sur l’acquisition de bâtiments de guerre des mines (BGDM), de bâtiments base support plongeurs de nouvelle génération (BBPD), de systèmes de drones MLCM supplémentaires et d’un centre de commandement opérationnel à Toulon.
 
@@ -20170,7 +19711,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Les technologies mises en jeu sont principalement portées par Thales DMS pour les aspects liés à la détection sous-marine. L’organisation industrielle pour l’étape 2 sera définie au lancement en réalisation.
 
 <!-- p. 497 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 497 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -20219,7 +19759,6 @@ Dans le cadre de l’étape 1 (*), trois MLCM neufs et la mise à hauteur du pro
 Les échéanciers des incréments ultérieurs de l’étape 2 du programme SLAMF seront établis lors de son lancement en réalisation, ainsi que pour l’étape 2 de l’opération d’infrastructures.
 
 <!-- p. 498 -->
-<!-- entete-page: 498 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p498-t181 pages=498 -->
 - **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2027 (en €)
@@ -20263,7 +19802,6 @@ Pour le programme SLAMF, les engagements en 2027 correspondent pour l’essentie
 Pour le programme INFRA, les engagements en 2027 correspondent au lancement en réalisation de l’étape 2 à Toulon.
 
 <!-- p. 499 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 499 -->
 
 #### SOUS-ACTION
 
@@ -20298,7 +19836,6 @@ Les principaux industriels concernés par la rénovation des ATL2 sont Dassault 
 Les aspects industriels et commerciaux seront déterminés au lancement en réalisation de l’opération.
 
 <!-- p. 500 -->
-<!-- entete-page: 500 PLF – PAP – Budget général / Budget annexe -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -20370,7 +19907,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 501 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 501 -->
 
 Les principaux engagements prévus en 2027 couvrent principalement :
 
@@ -20406,7 +19942,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Le maître d’œuvre industriel du MMP est MBDA. Le maître d’œuvre industriel de l’ACCP est SAAB Dynamics AB.
 
 <!-- p. 502 -->
-<!-- entete-page: 502 PLF – PAP – Budget général / Budget annexe -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -20459,7 +19994,6 @@ Les munitions ACCP sont livrées en lots. Le premier lot est prévu d’être li
 <!-- /tableau -->
 
 <!-- p. 503 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 503 -->
 
 <!-- tableau id=p503-t140 pages=503 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -20501,7 +20035,6 @@ Le programme FTI (frégates de taille intermédiaire) vise à acquérir 5 fréga
 <!-- /tableau -->
 
 <!-- p. 504 -->
-<!-- entete-page: 504 PLF – PAP – Budget général / Budget annexe -->
 
 III - ASPECT INDISTRIELS ET COMMERCIAUX
 
@@ -20563,7 +20096,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 505 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 505 -->
 
 Les principaux engagements prévus en 2027 couvrent :
 
@@ -20611,7 +20143,6 @@ Le site d’élimination de chargements d’objets identifiés anciens (SECOIA) 
 - l’acquisition d’un moyen déplaçable de destruction de munitions chimiques mis en œuvre par la sécurité civile pour les munitions non transportables.
 
 <!-- p. 506 -->
-<!-- entete-page: 506 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p506-t140 pages=506 -->
 - **Titre** : II – Cible
@@ -20665,7 +20196,6 @@ Le renouvellement des véhicules de transports de munitions étant commandé en 
 <!-- /tableau -->
 
 <!-- p. 507 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 507 -->
 
 <!-- tableau id=p507-t140 pages=507 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -20707,7 +20237,6 @@ L’activité « patrouilleur futur » prévoit le remplacement de la composante
 - des patrouilleurs Antilles Guyane, PAG (ex-PLG) ont été acquis en 2014 pour être déployés dans la zone économique exclusive (ZEE) guyanaise afin d’assurer les missions de l’action de l’État en mer (police des pêches, lutte contre les trafics illicites et sauvegarde des personnes), de souveraineté et de protection des intérêts nationaux dans la ZEE (ainsi que la contribution à la protection du centre spatial guyanais et à la sécurité des tirs). Ces bâtiments ont une longueur de l’ordre de 60 mètres et une vitesse maximale d’environ 21 nœuds. Par ailleurs, hors du périmètre du programme Patrouilleur Futur, un 3e PAG a été commandé fin 2017 sur les autres opérations d’armement. Ce PAG est destiné à équiper Fort-de-France en remplacement d’un P400 et a été livré en octobre 2019 ;
 
 <!-- p. 508 -->
-<!-- entete-page: 508 PLF – PAP – Budget général / Budget annexe -->
 
 - des patrouilleurs Outre-Mer (POM) destinés à l’action de l’État en mer sur les zones de Nouvelle-Calédonie, la Réunion et la Polynésie ont été acquis en 2019. Équipés de drones, ils permettront de naviguer dans les grands espaces océaniques. Ces bâtiments ont une longueur de 79,9 mètres, un tonnage d’environ 1 300 tonnes et une vitesse maximale de 24 nœuds ;
 
@@ -20735,7 +20264,6 @@ L’organisation industrielle retenue pour l’opération patrouilleurs outre-me
 L’organisation industrielle retenue pour les patrouilleurs hauturiers (PH, ex-patrouilleurs océaniques) est définie au travers d’un accord-cadre et s’articule de la manière suivante : Naval Group est en charge de la conception en tant qu’architecte d’ensemble ; la production est quant à elle contractualisée à un groupement momentané d’entreprises solidaires composé de trois chantiers (Piriou, CMN et Socarenam) ; les équipements Thales (sonar, radar et interrogateur IFF) font l’objet d’un marché d’acquisition séparé de l’accord-cadre ; Naval Group est également en charge de la fourniture du système de direction de combat SETIS-C ainsi que des systèmes de management de la plateforme et de navigation militaire.
 
 <!-- p. 509 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 509 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -20791,7 +20319,6 @@ V – ASPECTS FINANCIERS
 L’affectation en 2027 vise à couvrir la commande anticipée des PH n° 8 et n° 9 ainsi que du patrouilleur côtier de gendarmerie au titre de l’étape 2 du programme Patrouilleurs futurs.
 
 <!-- p. 510 -->
-<!-- entete-page: 510 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p510-t140 pages=510 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -20837,7 +20364,6 @@ MIDE (missile d’interception à domaine élargi) et rénovation à mi-vie (RMV
 La rénovation à mi-vie du missile permettra de traiter la nécessaire régénération de potentiel des missiles et maintenir ses performances au niveau des menaces à traiter.
 
 <!-- p. 511 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 511 -->
 
 ###### Successeur MICA (successeur du missile d’interception, de combat et d’autodéfense),
 
@@ -20864,7 +20390,6 @@ La maîtrise d’œuvre industrielle est confiée à la société MBDA France. L
 MIDE : Le programme est mené en coopération avec l’Allemagne, l’Italie, la Suède, l’Espagne et le Royaume-Uni (pilote). La maîtrise d’œuvre industrielle est assurée par MBDA UK en liaison avec MBDA France, MBDA Italie, Inmize (Espagne) et SAAB (Suède).
 
 <!-- p. 512 -->
-<!-- entete-page: 512 PLF – PAP – Budget général / Budget annexe -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -20899,7 +20424,6 @@ Le jalon de lancement de la phase de réalisation de MIDE RMV en 2026 était con
 <!-- /tableau -->
 
 <!-- p. 513 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 513 -->
 
 V – ASPECTS FINANCIERS
 
@@ -20960,7 +20484,6 @@ Les principaux engagements prévus en 2027 couvrent :
 - pour l’opération MIDE, des prestations de traitement d’obsolescences et des hausses économiques ;
 
 <!-- p. 514 -->
-<!-- entete-page: 514 PLF – PAP – Budget général / Budget annexe -->
 
 - pour l’opération RMV, des hausses économiques ;
 
@@ -20998,7 +20521,6 @@ III - Aspects industriels et commerciaux AVSIMAR
 Pour AVSIMAR incrément 1, Dassault Aviation est en charge du marché de réalisation. Pour l’opération SURMAR, le marché de traitement de l’obsolescence du capteur EOIR sur Falcon 50 a été confiée à la cotraitance composée de Dassault Aviation (mandataire) et Sabena Technics.
 
 <!-- p. 515 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 515 -->
 
 ###### Infrastructure AVSIMAR
 
@@ -21045,7 +20567,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 516 -->
-<!-- entete-page: 516 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p516-t140 pages=516 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -21089,7 +20610,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Le programme CHOF prévoit le renouvellement des capacités hydrographiques et océanographiques en service. Il contribue à la fois aux fonctions stratégiques de la défense, à l’hydro-océanographie générale et à l’action de l’État en mer.
 
 <!-- p. 517 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 517 -->
 
 ###### Maîtrise des fonds marins (MFM)
 
@@ -21132,7 +20652,6 @@ L’opération fait l’objet de différents marchés de réalisation qui devrai
 CH Le titulaire du marché de réalisation sera connu lors du passage en phase de réalisation du programme prévu post 2027.
 
 <!-- p. 518 -->
-<!-- entete-page: 518 PLF – PAP – Budget général / Budget annexe -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -21194,7 +20713,6 @@ V – ASPECTSFINANCIERS
 <!-- /tableau -->
 
 <!-- p. 519 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 519 -->
 
 <!-- tableau id=p519-t154 pages=519 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -21241,7 +20759,6 @@ Le programme FSAF comprend le développement et la production de systèmes inté
 - le système SAMP/T, équipé de missiles ASTER 30 B1, destiné à traiter des cibles conventionnelles et des cibles balistiques rustiques ;
 
 <!-- p. 520 -->
-<!-- entete-page: 520 PLF – PAP – Budget général / Budget annexe -->
 
 - le système SAAM, équipé de missiles ASTER 15, destiné à contrer les attaques saturantes de missiles manœuvrants, les avions de chasse et les avions lents de type patrouille maritime ou de guet aérien.
 
@@ -21274,7 +20791,6 @@ Le programme FSAF est un programme en coopération franco-italienne, intégré �
 Les versions navales des missiles mis en œuvre avec le système PAAMS, équipant les frégates de défense aérienne HORIZON et développé en coopération avec les Italiens et les Britanniques, sont communes aux trois nations. Le programme ASTER 30 Block 1 NT, lancé à l’initiative de la France et intégré à l’OCCAr en 2015, est confié au GIE Eurosam formé par Thales et MBDA (France et Italie). Un accord bilatéral de coopération pour le développement du système ASTER 30 Block 1 NT a été signé avec l’Italie en juin 2016. Un accord trilatéral de coopération pour le développement de la rénovation pyrotechnique des missiles ASTER en service a été signé avec l’Italie et le Royaume-Uni en juillet 2016. Cette coopération a été élargie en 2020 et 2021 pour couvrir la phase de production des missiles rénovés pour les trois nations. Le programme SAMP/T NG a été lancé en réalisation en coopération avec l’Italie en novembre 2020. La maîtrise d’œuvre industrielle du système SAMP/T NG est confiée au GIE Eurosam tandis que le développement français de la composante radar du SAMP/T NG, préalablement lancé fin 2019, a été confié à Thales.
 
 <!-- p. 521 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 521 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -21329,7 +20845,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 522 -->
-<!-- entete-page: 522 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p522-t127 pages=522 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -21376,7 +20891,6 @@ L’opération CINABRE (Capacité INtégrée des Armées pour la défense Biolog
 Son premier incrément visait à renforcer la réactivité des armées face à une attaque NRBC d’ampleur limitée, employable sur le territoire national pour les grands évènements de 2023 (Coupe du monde de Rugby) puis 2024 (Jeux Olympiques et Paralympiques de Paris). Le deuxième incrément vise à acquérir des moyens complémentaires permettant d’opérer sous menace ou en ambiance NRBC dans un scénario d’intensité moyenne.
 
 <!-- p. 523 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 523 -->
 
 ###### RMV FDA
 
@@ -21415,7 +20929,6 @@ L’opération « Munitions moyen calibre » (MMC) porte sur la mise en place de
 L’opération dénommée « Munitions petit calibre » (MPC) a pour but la production et l’acquisition sur le territoire national de munitions pour les calibres 5,56 mm et 7,62 mm, avec la mise en place d’une double source d’approvisionnement pour la poudre et les amorces, dont une en Europe.
 
 <!-- p. 524 -->
-<!-- entete-page: 524 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p524-t140 pages=524 -->
 - **Titre** : II – CIBLE
@@ -21456,7 +20969,6 @@ La cible de munitions VL MICA est confidentielle. La cible du PEM MMC est confid
 Les cibles des incréments ultérieurs du PEM CINABRE seront définies lors du lancement en réalisation. Les cibles des PEM DSABC seront par ailleurs révisées dans le cadre du réarmement.
 
 <!-- p. 525 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 525 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -21481,7 +20993,6 @@ La maîtrise d’œuvre est attribuée à la société KNDS Ammo France qui prod
 Le maîtrise d’œuvre est attribuée au groupement constitué du mandataire FN Herstal (Belgique), des cotraitants Cheditte (France) et NobelSport (France). Il est à noter que Cheditte et Nobelsport sont des filiales du groupe Sofisport qui a été repris par le groupe FN Browing (qui détient FN Herstal) en octobre 2025.
 
 <!-- p. 526 -->
-<!-- entete-page: 526 PLF – PAP – Budget général / Budget annexe -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -21552,7 +21063,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 527 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 527 -->
 
 L’échéancier des commandes – livraisons de MMC a été défini lors de son lancement en réalisation. Il est confidentiel.
 
@@ -21578,7 +21088,6 @@ V – ASPECTS FINANCIERS
 Une affectation est prévue sur CINABRE en 2027 pour le lancement d’un nouvel incrément couvrant, sous réserve de la décision de lancement en réalisation, la poursuite de la capacité de reconnaissance nouvelle génération (acquisition de robots-mules et de capteurs), la commande des stocks opérationnels pour deux contremesures médicales et la poursuite de la mise à hauteur des moyens d’expertise à distance. Il est également prévu le lancement des études relatives à la protection collective des infrastructures.
 
 <!-- p. 528 -->
-<!-- entete-page: 528 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p528-t140 pages=528 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -21631,7 +21140,6 @@ Les principaux engagements prévus en 2027 couvrent principalement :
 - pour l’opération MMC, la commande des dotations de plusieurs bâtiments de la Marine nationale en munition de 40 mm à technologie télescopée.
 
 <!-- p. 529 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 529 -->
 
 - pour les autres opérations terrestres, l’acquisition de robots lourds d’ouverture d’itinéraire pour les unités du génie, amélioration des systèmes d’ouverture d’itinéraire miné (pneus furtifs).
 
@@ -21666,7 +21174,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Le calendrier et l’échéancier du programme seront définis lors de leur lancement en réalisation.
 
 <!-- p. 530 -->
-<!-- entete-page: 530 PLF – PAP – Budget général / Budget annexe -->
 
 V – ASPECTS FINANCIERS
 
@@ -21717,7 +21224,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 LAD (lutte anti-drones) : Face à une menace qui se fait prégnante tant sur le territoire national qu’en opérations, l’opération Lutte anti-drones (LAD) vise à acquérir des moyens de lutte contre les micro et mini-drones (masse < 25 kg). Cette capacité incrémentale, destinée à protéger des sites sensibles en métropole et outre-mer ainsi que des forces en opérations, contribuera également à la protection des événements internationaux à venir sur le territoire national.
 
 <!-- p. 531 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 531 -->
 
 L’incrément 0, en complément des moyens existants ou en cours d’acquisition, vise prioritairement à fournir des moyens de lutte anti-drones au profit des dispositifs de sûreté aérienne mis en œuvre en métropole, ainsi qu’au profit des forces en opérations.
 
@@ -21754,7 +21260,6 @@ Pour l’incrément 0, les principaux maîtres d’œuvre sont CS Group pour MIL
 L’incrément 1 s’appuie principalement sur le marché PARADE dont la maîtrise d’œuvre est assurée par le groupement Thales LAS - CS Group. Les fusils brouilleurs sont fournis par MC2 Technologies. Le développement du prototype opérationnel de système LAD laser est confié à CILAS.
 
 <!-- p. 532 -->
-<!-- entete-page: 532 PLF – PAP – Budget général / Budget annexe -->
 
 L’incrément 2.1 s’appuie sur les maîtres d’œuvre CILAS pour les effecteurs laser et Safran Électronics & Defense pour les systèmes de leurrage GNSS.
 
@@ -21808,7 +21313,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 533 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 533 -->
 
 <!-- tableau id=p533-t140 pages=533 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -21851,7 +21355,6 @@ Les principaux engagements 2027 correspondent à des évolutions sur les systèm
 <!-- /tableau -->
 
 <!-- p. 534 -->
-<!-- entete-page: 534 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -21890,7 +21393,6 @@ L’OS « dépenses hors dotation budgétaire » (DHDB) recouvre les dépenses r
 Par rapport à la LFI 2026, les autorisations d’engagements sont en baisse de 1,7 % , conformément à l’effort ministériel de maîtrise de ses dépenses de fonctionnement. Les crédits de paiement sont en hausse de 9,5 %, et tiennent compte de l’inflation tant pour le fonctionnement courant des centres que pour l’ensemble des moyens du soutien aux forces et à l’innovation. L’augmentation des activités d’expérimentation vise notamment à répondre aux besoins croissants des forces nécessitant des achats de fonctionnement en hausse en soutien aux essais.
 
 <!-- p. 535 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 535 -->
 
 A la différence de l’année dernière, le coût de fonctionnement du budget administratif de l’Organisme Conjoint de Coopération en matière d’Armement (OCCAr) et le coût de fonctionnement de l’Agence Ministérielle de l’Intelligence Artificielle de Défense (AMIAD) ne sont plus imputés sur l’OS FAS.
 
@@ -21947,7 +21449,6 @@ A la différence de l’année dernière, le coût de fonctionnement du budget a
 <!-- /tableau -->
 
 <!-- p. 536 -->
-<!-- entete-page: 536 PLF – PAP – Budget général / Budget annexe -->
 
 Les attributions de produits résultent principalement du paiement de diverses prestations d’essais réalisées par le ministère des Armées et des Anciens combattants dans le cadre de sa mission au profit de divers industriels de la défense, mais aussi du versement à la direction internationale de la coopération à l’export (DICE) de la DGA de redevances diverses, concessions de licences consenties par le ministère des Armées et de diverses ventes « au nom et pour le compte de ».
 
@@ -21986,7 +21487,6 @@ Par ailleurs, les évolutions de la réglementation en matière d’environnemen
 - EMPIRE/SECPRO : mise à hauteur de la protection défense passive et active des emprises de la DGA (hors Balard), dont la création d’une activité supplémentaire permettant dès début 2027 de regrouper, pour en faciliter la gestion, l’ensemble des nouveaux besoins retenus ainsi que les besoins déjà programmés en LPM.
 
 <!-- p. 537 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 537 -->
 
 Les principales structures bénéficiaires de cette sous action sont les centres d’expertise et d’essais de la DGA.
 
@@ -22024,7 +21524,6 @@ III – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 538 -->
-<!-- entete-page: 538 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p538-t140 pages=538 -->
 - **Titre** : 3.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -22078,7 +21577,6 @@ III – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 539 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 539 -->
 
 <!-- tableau id=p539-t113 pages=539 -->
 | TBF3 | Niveau | Opérations | Engagements › RàP à fin 2025 | Engagements › Eng 2026 | Engagements › Eng 2027 | Paiements › 2026 | Paiements › 2027 | Paiements › 2028 | Paiements › 2029 | Paiements › Total |
@@ -22122,7 +21620,6 @@ Les principaux engagements prévus en 2027 couvrent :
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: 540 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -22159,7 +21656,6 @@ L’ANSSI (Agence Nationale de Sécurité des Systèmes d’Information) intervi
 De par sa nature, cette sous action n’est pas dotée en LFI.
 
 <!-- p. 541 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 541 -->
 
 <!-- tableau id=p541-t167 pages=541 -->
 - **Titre** : ACTION 13 – Soutien à l’effort de défense de pays tiers
@@ -22200,7 +21696,6 @@ En 2026, seuls deux contrats (volet AIG 2024) sont encore en cours d’exécutio
 Le fonds de soutien n’a pas été renouvelé en 2025. Fonds de concours et attributions de produits
 
 <!-- p. 542 -->
-<!-- entete-page: 542 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Utilisation des intérêts de avoirs russes gelés (IARG)
 
@@ -22230,7 +21725,6 @@ Un fonds de concours spécifique a été créé afin d’isoler ces dépenses.
 L’action « Acquisitions d’équipements militaires par les armées par subsidiarité » a été créée pour permettre la mise en œuvre du principe de subsidiarité au sein des armées, conformément à la loi actualisant la programmation militaire 2024-2030 du 16 août 2026. Les crédits affectés au programme 146, soit 105 M€ en AE et en CP, sont destinés à l’équipement des forces des trois armées. L’apport direct visé est une plus grande réactivité des forces pour satisfaire des besoins urgents, non complexes et peu coûteux permettant de répondre à leurs besoins opérationnels immédiats.
 
 <!-- p. 543 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 543 -->
 
 #### SOUS-ACTION
 
@@ -22272,7 +21766,6 @@ Sans objet.
 <!-- /tableau -->
 
 <!-- p. 544 -->
-<!-- entete-page: 544 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -22320,7 +21813,6 @@ Sans objet
 ##### I – BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
 <!-- p. 545 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 545 -->
 
 La création de la sous-action 14.03 et d’une activité budgétaire dédiée sur l’OS AOA permet d’assurer la traçabilité des dépenses de subsidiarité au sein de l’armée de l’Air et de l’Espace. En particulier, les objets associés aux engagements et paiements réalisés seront décrits dans le rapport annuel de performance (RAP).
 
@@ -22354,7 +21846,6 @@ Sans objet
 <!-- /tableau -->
 
 <!-- p. 546 -->
-<!-- entete-page: 546 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -22399,7 +21890,6 @@ Sans objet
 Depuis 2022, le programme P146 porte une partie des emplois sous plafond du Commissariat à l’énergie atomique et aux énergies alternatives (CEA) en complément des emplois portés par le programme 172 « Recherches scientifiques et technologiques pluridisciplinaires ». Depuis 2025, il porte également les emplois sous plafond du Commissariat à l’énergie atomique et aux énergies alternatives (CEA) qui concernent les activités de la direction de l’expertise nucléaire de défense (DEND), dont le personnel a été transféré au CEA par la loi n° 2024-450 du 21 mai
 
 <!-- p. 547 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 547 -->
 
 2024 relative à l’organisation de la gouvernance de la sûreté nucléaire et de la radioprotection pour répondre au défi de la relance de la filière nucléaire.
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -116,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Enseignement scolaire
 
@@ -130,7 +128,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Enseignement scolaire Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -151,7 +148,6 @@ L’Éducation nationale, en lien avec les collectivités territoriales, assure 
 Conforter la priorité au premier degré conduit à intensifier la réduction des écarts de dépense par élève entre le premier et le second degré. Ainsi, en 2018, la dépense par élève des établissements publics et privés sous contrat, incluant l’enseignement spécialisé, hors apprentissage et formation continue, est estimée à 3 320 euros en maternelle (vs 3 270 € en 2017), 4 070 en élémentaire (vs 3 960 € en 2017) et 6 200 euros en collège (vs 6 160 € en 2017). Le coût estimé par élève est de 7 630 euros au LEGT (vs 7 500 € en 2017) et de 9 670 euros au lycée professionnel (vs 9 450 € en 2017). Enfin, le coût estimé par étudiant de STS est de 9  840 euros (vs 9 730 € en 2017) et de 12 280 euros par étudiant de CPGE (vs 11 940 € en 2017). Les valeurs 2018 sont provisoires, les valeurs 2017 définitives. En comparant les valeurs 2017 et 2018 pour les premier et second degrés, on constate que c'est bien   dans le premier degré  que le gain relatif par rapport au coût 2017 est le plus élevé, soit +2,70 % pour le premier degré, +0,65 % au collège +1,70 % au LEGT et +2,28 % au LP.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 9 -->
 
 ### Priorité au premier degré
 
@@ -176,7 +172,6 @@ Dans le même temps, transformer et valoriser le lycée professionnel pour forme
 L'arrêté du 28 mai 2019 modifiant l'arrêté du 27 août 2013 fixant le cadre national des formations dispensées au sein des masters « métiers de l'enseignement, de l'éducation et de la formation » (MEEF) donne lieu à un nouveau référentiel de formation intitulé « Former l'enseignant du XXIe siècle » des futurs professeurs des premier et second degrés et conseillers principaux d'éducation (CPE). Il est mis en œuvre à la rentrée scolaire 2019 et définit le contenu de la formation délivrée au sein des INSPE (instituts nationaux supérieurs du professorat et de l'éducation) qui succèdent aux ESPE. La formation en master MEEF s’insère dans un continuum de formation prévoyant, en amont du master, une pré professionnalisation au sein du cycle licence, et, après la titularisation, des dispositifs de formation durant les trois premières années d’exercice. Afin d’attirer un plus grand nombre d’étudiants en ouvrant plus tôt l’expérience du métier d’enseignant, la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance instaure, dès la rentrée 2019, un parcours de pré-professionnalisation de trois ans à partir de la licence (L2) aux étudiants, notamment boursiers, ayant le projet de travailler dans le monde de l’éducation. Il permettra une entrée progressive dans le métier de professeur par un accompagnement et une prise de responsabilité adaptés.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Enseignement scolaire Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 Mise en œuvre dès la rentrée scolaire 2018, la revalorisation progressive de 3  000 € nets de la rémunération des personnels exerçant dans les écoles et établissements de réseaux d’éducation prioritaire renforcés (REP+) a été poursuivie en 2019 et s'achèvera en 2020.
 
@@ -201,7 +196,6 @@ Le troisième objectif de la mission, « Favoriser la poursuite d'études des j
 Les transformations du baccalauréat et du lycée concourent directement à cet objectif. Les élèves sont mieux informés et orientés grâce au suivi dont ils bénéficient et à la mise en place des actions d’orientation du «  Parcours Avenir ». Ils peuvent construire une véritable compétence à s'orienter et développer un esprit d’initiative au contact d’acteurs leur présentant différentes perspectives universitaires et professionnelles. L’intervention depuis la fin 2017 d’un second professeur principal dans toutes les classes de Terminale est pérennisée.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 11 -->
 
 Afin de préciser les compétences respectives de l'État et des régions dans l'exercice de leurs missions en matière d'orientation et d'information et les principes communs de leur action, et ainsi permettre une meilleure cohérence de leurs interventions, le cadre national de référence relatif à la mise en œuvre des compétences de l'État et des régions en matière d'information et d'orientation pour les publics scolaire, étudiant et apprenti, a été défini au plus haut niveau et ratifié le 28 mai 2019, par les ministres de l'Éducation nationale et de la Jeunesse, de l’Enseignement supérieur, de la Recherche et de l’Innovation et le président de Régions de France.
 
@@ -226,7 +220,6 @@ L’éducation du regard est une composante majeure de l’éducation artistique
 Le numérique permet de varier les méthodes d’apprentissage pour répondre aux besoins de chaque élève tout en favorisant son autonomie. L'État est à ce titre engagé dans le soutien au raccordement des écoles et des établissements scolaires à l’Internet haut débit, notamment en milieu rural, afin de permettre le développement des usages numériques.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Enseignement scolaire Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 Le développement et l’usage du numérique dans tous les établissements scolaires, qui doivent reposer sur un principe de discernement, contribuent à la modernisation du système éducatif et permettent aux élèves de se familiariser avec des outils qui tiennent une place fondamentale dans notre tissu économique. C'est pourquoi une évaluation régulière des compétences numériques des élèves figure dans les livrets scolaires de la scolarité obligatoire à l’école et au collège et dans les bulletins au lycée.
 
@@ -258,7 +251,6 @@ L’appropriation par les élèves de ces principes et valeurs, énoncés dans l
 Il s'agit d'un objectif majeur du système éducatif, qui souligne la priorité nationale de la maîtrise des savoirs fondamentaux par tous les élèves et l'enjeu de l'enseignement du premier degré pour assurer cette maîtrise tout au long de la scolarité obligatoire. Les mesures mises en œuvre dans l'enseignement primaire visent à donner aux élèves, dès le plus jeune âge, les bases d'une scolarité réussie. Les deux indicateurs retenus («  Proportion d'élèves maîtrisant, à chaque fin de cycle d'enseignement, les principales composantes du domaine 1 « les langages pour penser et communiquer » du nouveau socle commun », concernent respectivement l’enseignement privé et l’enseignement public. Ces deux indicateurs sont issus des volets performance des programmes 139 «  enseignement privé du premier et du second degrés », 140 « enseignement scolaire public du premier degré » et 141 "enseignement scolaire publique du second degré". La déclinaison sur le périmètre de l’éducation prioritaire, qui ne concerne que l’enseignement public, reste inscrite au niveau des programmes 140 et 141.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 13 -->
 
 ### La présentation des résultats globaux des évaluations de fin de cycle (CE2 pour le cycle 2, 6 ème pour le cycle 3 et 3ème
 
@@ -298,7 +290,6 @@ Les quatre sous-indicateurs qui indiquent le pourcentage d’élèves maîtrisan
 Les quatre sous-indicateurs qui indiquent le pourcentage d’élèves maîtrisant la composante «  Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques (domaine 1) » sont calculés de la manière suivante : nombre d’élèves qui maîtrisent la composante « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques » x 100 / nombre total d’élèves de 6 ème ayant participé à l’évaluation.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Enseignement scolaire Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 Comme précédemment, chaque évaluation au niveau national se décline sur quatre secteurs* : total public, REP+ / REP, et hors EP (la refondation de l’éducation prioritaire est pleinement déployée depuis la rentrée 2015 ; la liste des réseaux est arrêtée par le ministre chargé de l’éducation nationale). Leurs résultats sont présentés dans les programme 140-141.
 
@@ -319,7 +310,6 @@ Dans le cadre du cycle triennal 2014-2016 des évaluations standardisées, les d
 Sur toute la durée de leur cycle 4, les élèves évalués en fin de 3 ème en 2019 auront travaillé sur les nouveaux programmes de cycles mis en place à la rentrée 2016 et clarifiés à la rentrée 2018 pour qu’ils puissent, approfondir leur compréhension de la langue par des cours de grammaire, d’orthographe et de conjugaison, et maîtriser les enjeux de la démonstration mathématique. En 2019, les enseignants auront pu s’appuyer sur ces programmes clarifiés, sur le livret scolaire unique, sur les repères de progression annuels pour chaque cycle et sur les attendus de fin d'année, pour suivre les progrès de leurs élèves et choisir les outils les plus adaptés à leur accompagnement individuel. Les collèges, dans le cadre de la répartition des heures d’enseignements complémentaires obligatoires, peuvent, depuis la rentrée 2017, mettre l’accent sur l’accompagnement personnalisé lorsque les besoins de leurs élèves le justifient. L’utilisation de cette marge de manœuvre ainsi que la mise en place de la mesure «  devoirs faits » dès l’automne 2017 pour que les élèves volontaires puissent faire leurs devoirs au collège après la classe, devraient contribuer à la résorption progressive des difficultés scolaires sur tout le territoire, quel que soit le secteur, grâce à la mobilisation d'enseignants, d’assistants d’éducation et de bénévoles. Les prévisions 2019 au PAP 2019 anticipaient une nette progression des acquis en fin de 3ème, les prévisions 2019 actualisées restent donc identiques.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 15 -->
 
 ### Indicateur : Proportion d'élèves maîtrisant, à chaque fin de cycle d'enseignement, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (champ enseignement privé)
 
@@ -365,7 +355,6 @@ Les prévisions 2020 ont été revues à la baisse pour l’ensemble des sous-in
 La prochaine évaluation de CE2 aura lieu en 2020, ce qui rend sans objet la prévision actualisée 2019.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Enseignement scolaire Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 S’agissant de l’indicateur « Comprendre, s'exprimer en utilisant les langages mathématiques, scientifiques et informatiques, en fin de 6ème (domaine 1) », dans le cadre du cycle triennal des évaluations 2017-2019, la première réalisation de l’évaluation de fin de sixième s’est déroulée en 2018. Concernant la composante «  comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit », les résultats 2018 de ces évaluations sont en-deçà des prévisions actualisées 2018 (89,8 % des élèves maîtrisant les compétences attendues à la fin de cycle 3 pour une prévision à 94 %), tout comme ceux de la composante « comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques » (86,9 % des élèves maîtrisant les compétences attendues pour une prévision à 88 %).
 
@@ -408,7 +397,6 @@ Il s’agit d’un indicateur conjoncturel, qui mesure le taux d’accès d’un
 La population par âge est issue des estimations publiées chaque année par l’INSEE. Les deux dernières années sont soumises à révision ainsi, en 2019, les taux des sessions 2017 et 2018 sont encore provisoires.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 17 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -427,7 +415,6 @@ quatre autres domaines qui composent le socle commun de connaissances, de compé
 Ainsi, les élèves qui passeront leur DNB à la session 2020, entrés au CP en 2012, auront donc poursuivi une scolarité marquée par la mise en œuvre progressive des dispositifs de la loi du 8 juillet 2013. En CM2 à la rentrée 2016, ils ont connu la mise en place du cycle 3 (CM1, CM2 et 6ème ), celle du nouveau socle commun de connaissances, des compétences et de culture avec les nouveaux programmes associés, ainsi que les nouvelles modalités d'évaluation du livret scolaire unique (LSU). Les élèves scolarisés en éducation prioritaire auront, quant-à eux, bénéficié du déploiement du dispositif PDMQC en CE1, à partir de la rentrée 2013 (circulaire n° 2012-201 du 18-12-2012 relative aux missions, et à l'organisation du service et accompagnement des maîtres). De plus, l'adéquation plus forte entre la formation reçue et les modalités de passation du nouveau DNB, opérationnelles depuis la session de juin 2017, devait permettre aux candidats de voir augmenter leur taux de réussite et à terme d'améliorer le taux d’accès au DNB. C'est pourquoi, la cible 2020 avait été fixée à 89 % pour refléter la tendance observée ces dernières années et tenir compte de la progression toujours attendue des taux de réussite au DNB, sous réserve que l'accompagnement de la difficulté scolaire remplisse son rôle en évitant redoublement et décrochage. Cela explique que la la prévision 2018 actualisée soit restée identique à la prévision 2018. La prévision 2019 a été établie en considérant que la baisse était temporaire et qu'elle ne serait pas confirmée. Même ralentie, la tendance baissière étant confirmée, la prévision actualisée 2019 est donc dégradée et portée à 85 % tout comme la prévision 2020 qui est portée à 86 %. La cible 2022 même légèrement inférieure à la cible 2020 initiale est portée à 88 % ce qui anticipe le retour à une trajectoire positive.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Enseignement scolaire Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ### Indicateur : Taux d'accès au baccalauréat (champs public et privé)
 
@@ -481,7 +468,6 @@ Ce taux couvre l’ensemble des modes d’accès au baccalauréat (enseignement 
 Par ailleurs, à partir du PAP 2015, cet indicateur a intégré un sous-indicateur portant sur le taux d’accès au baccalauréat des enfants appartenant aux familles des professions et catégories sociales (PCS) défavorisées, également décliné, pour information, pour les 3 voies du baccalauréat. Ce sous-indicateur permet de mesurer, dans une optique de démocratisation de l’enseignement secondaire, la progression du niveau de formation des jeunes des milieux les moins favorisés. Ce nombre est obtenu en calculant, pour chaque âge et pour la catégorie socioprofessionnelle considérée, le rapport du nombre de lauréats à la population totale de cet âge et de cette catégorie socioprofessionnelle, puis en faisant la somme de ces taux par âge. On distingue les bacheliers par âge mais, afin de tenir compte des différences de parcours scolaires, les classes ou regroupements d’âge sont différents selon le type de baccalauréat (général, technologique ou professionnel). On somme ensuite, pour chaque PCS, le taux d’accès au baccalauréat. À partir du PAP 2020 les donnés renseignées sont consolidées, l'estimation des PCS est plus robuste.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 19 -->
 
 Les origines sociales sont définies à partir de la nomenclature des PCS de l’INSEE ; la catégorie « défavorisée » comprend principalement les ouvriers, les retraités ouvriers, les employés, les chômeurs n’ayant jamais travaillé, les personnes sans activité professionnelle et les personnes de PCS inconnue.
 
@@ -506,7 +492,6 @@ Les élèves qui passeront le baccalauréat en juin 2020 sont entrés en 6 ème 
 Toutefois, à partir de la session 2021, les nouvelles modalités de passation du baccalauréat entreront en vigueur, faisant suite à la réforme du lycée et à la transformation de la voie professionnelle qui contribuent à une meilleure orientation des élèves au travers des choix qu'ils doivent effectuer pour choisir leur parcours (familles de métiers en LP combinaisons de spécialités au lycée général, séries en lycée technologique). Au lycée général par exemple, les séries ES, ES et L disparaissent au profit de parcours plus personnalisés.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Enseignement scolaire Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 La baisse globale du taux de réussite entre 2017 et 2019 conjointement à l'entrée en vigueur des nouvelles modalités de passation du baccalauréat 2021 plaide pour une relative prudence dans la fixation de la cible 2022 du taux d'accès au baccalauréat, qui sera forcément impacté à terme. La cible 2022 est donc fixée à 84 %, légèrement en deçà de la tendance actuelle.
 
@@ -552,7 +537,6 @@ Lutter contre l'exclusion a conduit à fixer un objectif national et européen q
 - abaisser le taux de « décrochage » scolaire à moins de 10 %;
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 21 -->
 
 - porter à 40 %, au moins, la proportion de personnes de 30 à 34 ans disposant d’un diplôme de l'enseignement supérieur (ou d’une qualification équivalente).
 
@@ -569,7 +553,6 @@ La prévision actualisée 2019, portée à 8,5 %, est revue à la hausse au rega
 Ce troisième objectif permet une vision globale et transversale plus complète sur la performance du système éducatif. Intégré à la mission, il souligne l'importance du continuum Bac - 3/ Bac +3 et est illustré par les indicateurs 3.1 du programme 139 et 2.1 du programme 141. En effet, cet indicateur transversal rend compte non seulement du résultat de l'ensemble du parcours de formation de l'élève proposé par le système éducatif, mais aussi de sa capacité à permettre une poursuite d'études supérieures équitable, au travers de la mesure des taux de poursuite d'études des nouveaux bacheliers de familles de PCS défavorisées.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Enseignement scolaire Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ### Indicateur : Poursuite d'études des nouveaux bacheliers issus de l'enseignement public et privé
 
@@ -635,7 +618,6 @@ Il s’agit des bacheliers inscrits dans un établissement d’enseignement sup�
 - Numérateur : 100 x bacheliers de la session N inscrits en formation initiale dans un établissement d’enseignement supérieur public et privé, dans une des quatre filières que sont l’université, l’IUT, une STS ou une CPGE, l'année scolaire N / N+1 (En STS, il est tenu compte des poursuites d’études des bacheliers (toutes séries) par voie d’apprentissage)
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 23 -->
 
 - Dénominateur : bacheliers session N appartenant à une PCS défavorisée, hors bacheliers agricoles.
 
@@ -690,7 +672,6 @@ Le taux global de poursuite d'études est relativement stable entre 2016 et 2017
 Cette politique d’orientation des lycéens vers l'enseignement supérieur est mise en œuvre dans le cadre d’un continuum de formation qui articule les trois années qui précèdent et les trois années qui suivent le baccalauréat (Bac-3/ Bac+3). Elle est déployée sur le territoire académique et régional dans une perspective de renforcement du niveau de la qualification des jeunes. Les « parcours Avenir » dès le collège, le stage professionnel de cinq jours en 3ème, mais surtout l'accompagnement de l'orientation au lycée, notamment dans le cadre du dispositif Parcoursup et le « droit au retour en formation » sont des leviers, qui permettent de donner à chaque jeune la possibilité de construire son avenir professionnel, conformément à son potentiel et ses goûts, y compris pour les jeunes qui ont interrompu leur parcours de formation en cours de cursus. Ce sont des défis majeurs auquel répond également le plan de lutte contre le « décrochage » scolaire.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Enseignement scolaire Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 Les nouvelles prévisions, qui  tiennent compte de la rupture de série, sont ambitieuses et reflètent les effets attendus de la politique mise en œuvre dans tous les territoires.
 
@@ -705,7 +686,6 @@ Le taux de poursuite des bacheliers professionnels vers un BTS connaît une amé
 La stabilité des taux de poursuite des bacheliers technologiques en DUT jusqu'en 2017 est suivie d'une augmentation de 0,8 point entre 2017 et 2018. Les prévisions 2019 et 2020 restent ambitieuses.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Enseignement scolaire Mission 25 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -777,7 +757,6 @@ La stabilité des taux de poursuite des bacheliers technologiques en DUT jusqu'e
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- tableau id=p026-t699 pages=26-28 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -845,10 +824,8 @@ La stabilité des taux de poursuite des bacheliers technologiques en DUT jusqu'e
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Enseignement scolaire Mission 29 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -897,7 +874,6 @@ La stabilité des taux de poursuite des bacheliers technologiques en DUT jusqu'e
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- tableau id=p030-t280 pages=30-31 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -944,10 +920,8 @@ La stabilité des taux de poursuite des bacheliers technologiques en DUT jusqu'e
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Enseignement scolaire Mission 31 -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -964,7 +938,6 @@ La stabilité des taux de poursuite des bacheliers technologiques en DUT jusqu'e
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 140 -->
 
 # Enseignement scolaire public du premier degré
 
@@ -982,7 +955,6 @@ La stabilité des taux de poursuite des bacheliers technologiques en DUT jusqu'e
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1005,7 +977,6 @@ Faisant suite aux assises nationales de l’école maternelle qui se sont tenues
 Ce volontarisme pédagogique s’appuie sur le déploiement d’un enseignement explicite, structuré et progressif. C’est ainsi que des ajustements aux programmes de français, de mathématiques et d’éducation morale et civique, proposés par le Conseil supérieur des programmes pour chacun des 3 cycles de la scolarité obligatoire, ont été mis en œuvre à partir de la rentrée scolaire 2018. Ces ajustements s’accompagnent de l’entrée en vigueur à la rentrée 2019 des repères annuels de progression en français, mathématiques et enseignement moral et civique ainsi que des attendus de fin d’année en français et en mathématiques qui, tout en préservant la cohérence des cycles, précisent ce qui doit être acquis à la fin de chaque année scolaire du CP à la classe de 3ème.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré PRÉSENTATION STRATÉGIQUE Programme n° 140 35 -->
 
 Dans ce contexte, l’accompagnement et la formation continue des enseignants constituent un enjeu majeur pour faire évoluer les pratiques pédagogiques : ainsi, des recommandations pédagogiques pour l’école maternelle  portant sur l’enseignement du langage, sur la découverte des nombres et leur utilisation, ainsi que sur l’enseignement des langues vivantes ont été publiées au Bulletin officiel n° 22 du 29 mai 2019. Par ailleurs, des guides intitulés « Les mots de la maternelle » et « Pour développer la conscience phonologique » sont mis à la disposition des professeurs afin de les aider à renforcer l’enseignement du vocabulaire. À l’école élémentaire, deux guides de référence sont en préparation pour 2019-2020 : l’un concerne l’enseignement de la lecture et de l’écriture au CE1 (dans le prolongement de celui existant pour le CP), l’autre celui des mathématiques au CP.
 
@@ -1026,7 +997,6 @@ Le dédoublement des classes de CP et de CE1 dans les réseaux de l’éducation
 L’expérience et la stabilité des équipes pédagogiques exerçant en éducation prioritaire sont des facteurs décisifs pour installer les pratiques pédagogiques les mieux adaptées aux élèves qui y sont scolarisés. Ainsi, une prime supplémentaire de 3 000 euros nets annuels est déployée progressivement pour les agents des réseaux d’éducation prioritaire renforcés (REP+) : après une première prime de 1 000 euros perçue en 2018-2019, les personnels exerçant en REP+ se verront octroyer 1 000 euros nets supplémentaires pour l’année 2019-2020 et l’effort de revalorisation sera poursuivi l’année suivante après évaluation du dispositif (cette revalorisation s’ajoutant aux indemnités prévues par le décret n° 2015-1087 du 28 août 2015 en faveur des personnels exerçant dans l’éducation prioritaire).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 La réduction des inégalités territoriales constitue également un puissant levier pour la construction d’une école plus juste. La loi n° 2016-1888 du 28 décembre 2016 de modernisation, de développement et de protection des territoires de montagne a prévu de renforcer le soutien apporté aux territoires ruraux et de montagne. En effet, la baisse durable et marquée des effectifs d’élèves dans ces territoires, l'isolement ainsi que, pour certains de ces territoires, des conditions d'accès difficiles et des temps de transports scolaires importants peuvent menacer la qualité de l’offre scolaire et rendre délicats le recrutement et la stabilisation des équipes enseignantes. Afin de lutter contre cette fragilité de l’école rurale, les « conventions ruralité » reposent sur des engagements réciproques entre l’État et les collectivités locales en matière d'organisation des réseaux d’écoles et de moyens associés. Cette démarche innovante est amplifiée en 2019 et doit déboucher sur la signature de conventions dans les départements non couverts et sur le renouvellement de celles qui arrivent à échéance : au 31 août 2019, 49 conventions ruralité ont été signées (soit 5 de plus que l’année précédente). L’effort soutenu du ministère en faveur des territoires ruraux, qui traduit la volonté d’assurer à ces derniers une offre scolaire de proximité et de qualité, se manifeste par l’amélioration des taux d’encadrement des élèves dans tous les départements, notamment dans les 50 les plus ruraux, en dépit de la prévision d’une baisse démographique importante dans le premier degré aux rentrées 2019 et 2020 (respectivement -36  000 élèves, soit -0,6 % et -50 300 élèves, soit -0,8 %) et qui concerne tout particulièrement les zones rurales. Par ailleurs, à compter de la rentrée 2019, aucune école ne sera fermée sans l’accord préalable du maire de la commune, conformément aux engagements du Président de la République.
 
@@ -1037,7 +1007,6 @@ La scolarisation des élèves en situation de handicap et à besoins éducatifs 
 Cette politique connaît une accélération à la rentrée 2019 avec la création, dans tous les départements, d’un service public de l’école inclusive. L’article 25 de la loi pour une école de la confiance dispose que «  [d]es pôles inclusifs d'accompagnement localisés sont créés dans chaque département. Ils ont pour objet la coordination des moyens d'accompagnement humain au sein des écoles et établissements scolaires [...] Ces dispositifs visent à mieux prendre en compte les besoins éducatifs particuliers de l'élève en situation de handicap en vue du développement de son autonomie. » Cette nouvelle forme d’organisation vise à améliorer l’accompagnement des élèves en situation de handicap grâce à une plus grande souplesse et en permettant aux accompagnants d’être sur place et disponibles immédiatement pour les élèves qui nécessitent un accompagnement. Dans le premier degré, pour l’année scolaire 2019-2020, des PIAL sont déployés au sein de 300 circonscriptions et répartis de façon équilibrée sur tout le territoire. Au total, avec ceux du second degré, ce sont plus de 3 000 PIAL qui ont été mis en place. Leur généralisation se fera progressivement jusqu’à la rentrée 2022. Par ailleurs, une cellule d’écoute mise en place au niveau départemental permet d’apporter toute réponse utile aux questions des parents et responsables légaux d’enfants en situation de handicap.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré PRÉSENTATION STRATÉGIQUE Programme n° 140 37 -->
 
 Sur le plan pédagogique, la qualité de l'accompagnement repose sur la spécialisation des enseignants intervenant dans la scolarisation des élèves en situation de handicap. Dans ce contexte, la création par le décret n° 2017-169 du 10 février 2017 du certificat d'aptitude professionnelle aux pratiques de l'éducation inclusive (CAPPEI), certification désormais commune aux enseignants du premier et du second degrés, atteste la qualification professionnelle des enseignants pour l'accompagnement des élèves à besoins éducatifs particuliers liés à une situation de handicap, de grande difficulté scolaire ou à une maladie ; la certification unique permet de choisir des compléments de formation, ce qui est favorable à une gestion mieux adaptée du vivier des enseignants spécialisés et permet une meilleure prise en compte de la diversité des parcours des élèves en situation de handicap.
 
@@ -1052,7 +1021,6 @@ Cette culture de l’évaluation porte également sur les politiques publiques d
 Enfin, l’École de la confiance repose sur la mise en œuvre d’une méthode qui articule de manière souple l’action de l’État dans un cadre national, gage d’égalité et d’ambition collective, avec l’autonomie et la responsabilité des acteurs, gage de liberté. Pour les communes ou les collectivités territoriales, c’est la liberté de choisir, avec l’ensemble des acteurs de la communauté scolaire, l’organisation du temps scolaire la plus adaptée à leur situation et de s’engager, depuis la rentrée 2018, dans la dynamique du Plan mercredi destinée à soutenir le développement d’accueils de loisirs de qualité pour une meilleure cohérence entre temps scolaire et temps périscolaire : dans ce cadre, près de 500 000 places sont proposées en 2019-2020. Pour les professeurs, c’est le soutien total de l’institution dans l’exercice de leurs missions et l’encouragement à innover et expérimenter encore davantage dans leurs pratiques pour apporter les réponses les plus pertinentes aux besoins de leurs élèves, et ainsi les faire progresser et réussir.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### Textes législatifs et réglementaires
 
@@ -1107,7 +1075,6 @@ Enfin, l’École de la confiance repose sur la mise en œuvre d’une méthode 
 - Décret n° 2013-77 du 24 janvier 2013 relatif à la nouvelle organisation du temps scolaire dans les écoles maternelles et élémentaires ;
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré PRÉSENTATION STRATÉGIQUE Programme n° 140 39 -->
 
 - Décret n° 2007-860 du 14 mai 2007 relatif au livret personnel de compétences (article D. 311-6 à 9) ;
 
@@ -1166,7 +1133,6 @@ Enfin, l’École de la confiance repose sur la mise en œuvre d’une méthode 
 - Circulaire n° 2017-140 du 10 août 2017 relative aux modules de formation d'initiative nationale dans le domaine de l'adaptation scolaire et de la scolarisation des élèves handicapés - année scolaire 2017-2018 ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 - Circulaire n° 2017-084 du 3 mai 2017 relative aux missions et activités des personnels chargés de l'accompagnement des élèves en situation de handicap ;
 
@@ -1225,7 +1191,6 @@ Enfin, l’École de la confiance repose sur la mise en œuvre d’une méthode 
 - Circulaire n° 2006-058 du 30 mars 2006 relative aux principes et aux modalités de la politique de l’éducation prioritaire.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré PRÉSENTATION STRATÉGIQUE Programme n° 140 41 -->
 
 ### Éléments de contexte
 
@@ -1277,7 +1242,6 @@ Les communes, propriétaires des locaux, assurent la construction, les réparati
 Les conseils départementaux sont partenaires de l’école pour tout ce qui a trait à l’aide sociale à l’enfance, à la protection maternelle et infantile et à la politique en faveur des élèves en situation de handicap. Ils peuvent aussi contribuer à la politique scolaire de la lecture, en particulier en milieu rural, ainsi qu’au développement de l’éducation artistique et culturelle, de l’éducation physique et sportive et des technologies de l’information et de la communication pour l’éducation.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### Acteurs et pilotage du programme
 
@@ -1303,7 +1267,6 @@ Le modèle d’allocation des moyens d’enseignement du premier degré public m
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 43 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1332,7 +1295,6 @@ L’indicateur 1.1 mesure la « proportion d’élèves maîtrisant, en fin de 
 Il permet de mesurer l’atteinte du premier palier du socle commun de connaissances, de compétences et de culture et de mettre en place des stratégies d’accompagnement pour favoriser cette maîtrise indispensable à la fin du cycle.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### Lutter contre les inégalités scolaires
 
@@ -1357,7 +1319,6 @@ Ces dispositions ont conduit à une baisse des taux de redoublement, celle-ci en
 La loi du 11 février 2005 pour l’égalité des chances, la participation et la citoyenneté des personnes handicapées a consacré le droit à l’éducation pour tous les enfants, quel que soit leur handicap. Elle a permis des avancées majeures dans la politique de scolarisation des élèves en situation de handicap et dans la prise en charge de leurs besoins spécifiques.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 45 -->
 
 L’indicateur 1.3 (« scolarisation des élèves du premier degré en situation de handicap ») est un indicateur au service de la construction d’une école inclusive qui mesure l’écart entre les besoins exprimés et les inclusions scolaires dans les dispositifs collectifs ULIS écoles.
 
@@ -1403,7 +1364,6 @@ Compétence 1 (maîtrise de la langue française). Total : 80,8 ; ÉCLAIR* : 
 Compétence 3 (principaux éléments de mathématiques et culture scientifique et technologique). Total  : 81,9 ; ÉCLAIR : 68,6 ; RRS : 73,3 ; hors EP : 84,2.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 *REP+ et REP : réseaux de l’éducation prioritaire renforcés et réseaux de l’éducation prioritaire.
 
@@ -1455,7 +1415,6 @@ Cet indicateur se décline sur quatre secteurs : ensemble des élèves (total),
 L’application du décret n° 2014-1377 du 18 novembre 2014 relatif au suivi et à l’accompagnement pédagogique des élèves a entraîné une accélération de la diminution du taux de redoublement du CP au CM2, conduisant de manière mécanique à une réduction de « la proportion d’élèves entrant en sixième avec au moins un an de retard », déclinée en sous-indicateurs total, en REP+, en REP, et hors REP+ / REP. Cette baisse tendancielle est confortée par la mise en œuvre du décret n° 2018-119 du 20 février 2018 relatif au redoublement qui prévoit le renforcement des dispositifs d’accompagnement pédagogique au sein de la classe pour les élèves rencontrant des difficultés importantes d’apprentissage.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 47 -->
 
 Par ailleurs, le développement des stages de réussite (en particulier pour les élèves de CM2), la redéfinition des cycles, notamment le cycle 3 « CM1-CM2-sixième », et le renforcement du conseil école-collège constituent de puissants leviers pour favoriser la continuité des apprentissages et renforcer la cohérence éducative entre l’école et le collège, leviers qui produisent progressivement leurs effets.
 
@@ -1495,7 +1454,6 @@ La proportion d’élèves en situation de handicap parmi les élèves des écol
 Cet indicateur est renseigné à partir de l’enquête « postes » de la DGESCO auprès des services départementaux de l’éducation nationale (IEN-ASH). Il mesure, à la date de l’enquête, le nombre de postes spécialisés dans les ULIS écoles qui sont occupés par des enseignants spécialisés ou en cours de spécialisation (certificat d’aptitude professionnelle pour les aides spécialisées, les enseignements adaptés et la scolarisation des élèves en situation de handicap – CAPA-SH – dans le premier degré, et depuis 2017 certificat d'aptitude professionnelle aux pratiques de l'éducation inclusive (CAPPEI), certification commune aux premier et second degrés).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1520,7 +1478,6 @@ Concernant le « pourcentage de postes spécialisés en ULIS écoles occupés p
 Le décret n° 2017-169 du 10 février 2017 relatif au certificat d'aptitude professionnelle aux pratiques de l'éducation inclusive et à la formation professionnelle spécialisée (CAPPEI), certification commune aux enseignants titulaires et contractuels du premier degré et du second degré, est entré en application à la rentrée 2017. Outre le renforcement de l'homogénéisation des pratiques et la revalorisation des carrières, ces nouvelles modalités de formation et de certification permettent de choisir des compléments de formation, ce qui est favorable à une gestion mieux adaptée du vivier des enseignants spécialisés pour améliorer la couverture de besoins parfois difficiles à prévoir. Elles n’ont pas encore produit tous leurs effets, mais devraient, dans la durée, renforcer l’attractivité de cette certification et permettre de mieux pourvoir les postes proposés.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 49 -->
 
 ### OBJECTIF
 
@@ -1563,7 +1520,6 @@ Le P/E constaté de chaque académie est confronté à un P/E théorique, calcul
 - un critère social, le revenu fiscal médian par unité de consommation, pour prendre en compte la difficulté des publics scolaires propres à chaque académie.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 L’écart en pourcentage des moyens d’enseignement simulés par le modèle pour chaque académie par rapport aux moyens constatés permet d’apprécier leur situation relative.
 
@@ -1608,7 +1564,6 @@ Mode de calcul :
 Sous-indicateur : « Écarts de taux d’encadrement à l’école primaire entre éducation prioritaire (EP) et hors EP »
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 51 -->
 
 Cet indicateur, qui mesure des écarts du nombre d’élèves par classe (E/C), vise à rendre compte de l’effort de compensation, en termes d’allègement des effectifs des classes, fait en direction des élèves scolarisés en éducation prioritaire afin que ceux-ci bénéficient de conditions d’enseignement améliorées.
 
@@ -1641,12 +1596,10 @@ Depuis septembre 2017, l’effort en faveur de l’éducation prioritaire a ét�
 Concernant la « proportion d’enseignants avec 5 ans et plus d’ancienneté dans une école en EP », des actions ont été engagées depuis la rentrée 2015 aux niveaux national et académique pour stabiliser ces équipes au travers de mesures de revalorisation notable du régime indemnitaire spécifique des personnels exerçant dans les écoles et collèges de l’éducation prioritaire (REP+ et REP). Ces mesures, et celles auxquelles elles s’ajoutent, tardent néanmoins à produire leurs effets, comme en témoigne la réalisation 2018, en retrait par rapport à la réalisation 2017 (33,2 % contre 33,8 %). L’érosion observée du vivier d’enseignants expérimentés exerçant en éducation prioritaire conduit de ce fait à réviser à la baisse la prévision 2019 et à ajuster celle pour 2020.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 La stabilisation des équipes pédagogiques, gage de réussite à long terme des élèves de l’éducation prioritaire, est un enjeu majeur. Elle doit donc, à ce titre, être encouragée : ainsi, depuis 2017, un nouveau grade a été créé – la classe exceptionnelle – qui est « prioritairement accessible » aux enseignants ayant exercé pendant au moins huit ans en éducation prioritaire ; par ailleurs, la revalorisation indemnitaire progressive de 3 000 euros par an attribuée aux enseignants des réseaux d’éducation prioritaire renforcés (REP+) s’inscrit également dans l’objectif d’accroître l’attractivité de ces postes et de valoriser l’investissement personnel et collectif des enseignants au service des élèves : ainsi, après une première prime de 1 000 euros perçue en 2018-2019, les personnels exerçant en REP+ se verront octroyer 1 000 euros nets supplémentaires pour l’année 2019-2020 et l’effort de revalorisation sera poursuivi l’année suivante.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du premier degré Programme n° 140 53 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1683,7 +1636,6 @@ La stabilisation des équipes pédagogiques, gage de réussite à long terme des
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1718,7 +1670,6 @@ La stabilisation des équipes pédagogiques, gage de réussite à long terme des
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du premier degré Programme n° 140 55 -->
 
 <!-- tableau id=p055-t226 pages=55 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1737,7 +1688,6 @@ La stabilisation des équipes pédagogiques, gage de réussite à long terme des
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1782,7 +1732,6 @@ Un montant de 2 M€ est prévu pour la poursuite du plan « bibliothèques d�
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 57 -->
 
 ### Frais de déplacement : 13 874 931 €
 
@@ -1833,7 +1782,6 @@ Ces dépenses de fonctionnement correspondent au remboursement des frais de dép
 Les données figurant dans la colonne "Effets des corrections techniques pour 2020" correspondent à des ajustements techniques des plafonds d'emplois des programmes demandés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH), ainsi qu'à la correction, à la marge, de la répartition entre catégorie d'emploi du plafond autorisé pour 2019.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p058-t150 pages=58 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1887,7 +1835,6 @@ Ces agents appartiennent, pour 99% à un corps de catégorie A et, pour 1%, à u
 La masse salariale intègre les rémunérations principales et accessoires qui leur sont versées ainsi que les cotisations et les prestations sociales afférentes. Elle comprend également une partie des crédits consacrés à la formation de ces personnels.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 59 -->
 
 En 2020, l’évolution globale du plafond d’emplois résulte à la fois de l’extension en année pleine du schéma d’emplois de la rentrée 2019 et des créations demandées pour la rentrée 2020.
 
@@ -1934,7 +1881,6 @@ Par convention, les enseignants du premier degré affectés dans des écoles et 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -1990,7 +1936,6 @@ Rémunérations principales (traitement indiciaire, indemnité de résidence, bo
 - congés de longue durée : 64,9 M€.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 61 -->
 
 Indemnités : 852,2 M€ (hors cotisations employeurs) se répartissant principalement ainsi :
 
@@ -2029,7 +1974,6 @@ Heures supplémentaires d’enseignement et crédits de vacations et de suppléa
 - le montant des autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) s’élève à 55,9 M€.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -2070,7 +2014,6 @@ L’hypothèse retenue dans le cadre de l’élaboration du PLF 2020 est celle d
 Le GVT positif  est estimé à +248,6 M€ (hors CAS Pensions) et représente 1,7 % de la masse salariale du programme (hors CAS Pensions). Il est compensé pour partie par le différentiel de rémunération entre les sortants et les entrants :
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 63 -->
 
 le GVT négatif ; qui est estimé à -114,8 M€ (hors CAS Pensions), soit 0,8 % de la masse salariale du programme (hors CAS Pensions).
 
@@ -2119,14 +2062,12 @@ Les coûts globaux sont calculés à partir des plafond d’emplois de chaque ca
 Une enveloppe de 163,1 M€ est prévue pour l'ensemble des mesures de revalorisation du programme 140.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Elle permettra de financer l’extension en année pleine du relèvement progressif du taux de promotion à la hors classe des professeurs des écoles aux rentrées 2019 et 2020, la poursuite de la mise en œuvre des mesures de revalorisation issues du protocole Parcours professionnels, carrières et rémunérations ainsi que les mesures RH accompagnant les pistes de réflexion ouvertes dans le cadre de l'agenda social 2019-2020.
 
 Par ailleurs, sur trois années scolaires (2018-2019, 2019-2020 et 2020-2021), l’indemnité de sujétions en REP+ est progressivement revalorisée de 3 000 € nets annuels. Après deux revalorisations en 2018-2019 puis 2019-2020, les personnels concernés bénéficieront d'une nouvelle revalorisation sur l’année scolaire 2020-2021.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 65 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2164,7 +2105,6 @@ Par ailleurs, sur trois années scolaires (2018-2019, 2019-2020 et 2020-2021), l
 L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion, ce qui se traduit chaque année par un différentiel de la consommation en AE et CP dont le volume n’est pas prévisible mais qui reste très marginal.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2186,7 +2126,6 @@ Les missions de l’école maternelle ont été redéfinies par la loi du 8 juil
 La scolarisation préélémentaire pose en effet les bases des apprentissages ultérieurs et permet à l’enfant de devenir progressivement un élève. Les études scientifiques démontrent que la stimulation précoce (entre 0 et 5 ans) des capacités linguistiques, motrices, sensorielles, relationnelles et intellectuelles des enfants constitue un facteur important d’égalité des chances et de réduction des inégalités. Les acquisitions langagières tout particulièrement recouvrent des enjeux essentiels, notamment sociaux, avec un déterminisme souvent prédictif de la réussite scolaire et de l’insertion professionnelle futures. La maternelle, « école du langage », constitue une première étape fondamentale pour garantir la réussite de tous les élèves et s’avère, par conséquent, décisive notamment en ce qui concerne l’apprentissage de la lecture. Des recommandations publiées le 28 mai 2019 permettent de nourrir la réflexion pédagogique menée par les équipes éducatives en explicitant les priorités d’enseignement pour l’ensemble du cycle 1 : elles concernent la stimulation et la structuration du langage oral, l’entrée progressive dans la culture de l’écrit, la découverte des nombres et leurs utilisations ainsi que l’apprentissage précoce d’une langue vivante étrangère. Des publications concernant l’apprentissage du vocabulaire (« Les mots de la maternelle ») et de la phonologie (« Pour développer la conscience phonologique ») viendront enrichir à la prochaine rentrée scolaire les ressources d’accompagnement.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 67 -->
 
 L’école maternelle vise également l’épanouissement de l’enfant auquel elle s’adapte en tenant compte de son développement. La recherche montre l’importance fondamentale de cette dimension affective qui se manifeste notamment par le besoin de sécurité et d’attachement du jeune enfant : derrière la réussite de chaque élève, il y a le discours positif et bienveillant d’un adulte, valorisant les progrès, attitude indispensable pour transmettre la confiance en soi et favoriser la réussite scolaire. L’école maternelle construit par ailleurs des passerelles entre l’école et les familles, par la qualité de l’accueil et la coopération qu’elle entretient avec les parents ou les responsables des élèves, la qualité des relations avec ces derniers étant une condition essentielle à une intégration réussie à l’école.
 
@@ -2216,7 +2155,6 @@ Dans ces classes et ces écoles, les enfants de moins de trois ans sont comptabi
 Le rapport entre les effectifs d’élèves et le nombre d’écoles maternelles doit être apprécié avec prudence car près de 30 % des élèves de préélémentaire sont scolarisés dans des écoles primaires dont les effectifs sont comptabilisés avec les écoles élémentaires.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p068-t152 pages=68 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2264,7 +2202,6 @@ La priorité donnée au premier degré est amplifiée depuis la rentrée 2017 et
 Initié à la rentrée 2017 dans les classes de CP en REP+, poursuivi à la rentrée 2018 dans les classes de CP en REP et de CE1 en REP+, le dédoublement des classes de CP et de CE1 en éducation prioritaire s’achève à la rentrée scolaire 2019 avec les classes de CE1 en REP grâce à la création de 2 300 postes d’enseignants supplémentaires devant élèves sur la période. Au total, la mesure s’est traduite par la création de 10  800 classes de CP et de CE1 en REP+ et REP. En septembre 2019, elle bénéficiera à près de 300 000 élèves de l’éducation prioritaire (soit 20 % d’une classe d’âge). Dans le prolongement de cette mesure, le président de la République a annoncé le 25 avril 2019 que les effectifs des classes de CP et de CE1 hors éducation prioritaire seraient limités à 24 élèves d’ici la fin du quinquennat.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 69 -->
 
 Une première évaluation scientifique de la mesure de dédoublement a été réalisée dans les classes de CP en REP+ par la direction de l’évaluation, de la prospective et de la performance (DEPP). Cette étude a montré des résultats encourageants et significatifs en termes de réduction des difficultés scolaires par rapport aux écoles hors éducation prioritaire. Toutefois, la diminution des effectifs ne donnera sa pleine efficacité que lorsqu’elle sera accompagnée d’une attention accrue à la pertinence des méthodes, des postures pédagogiques et des modes d’évaluation. Ces transformations constituent un enjeu pour les années à venir. Un groupe de pilotage national, initié par la direction générale de l’enseignement scolaire, est chargé d’insuffler et de mutualiser les bonnes pratiques afin de transformer et/ou de renforcer les compétences pédagogiques et didactiques des enseignants.
 
@@ -2279,7 +2216,6 @@ Depuis la rentrée 2016, des cycles pédagogiques de trois ans organisent la sco
 Des recommandations pédagogiques sur la lecture, la grammaire et les mathématiques à l’école primaire, publiées au B.O. spécial du 26 avril 2018, viennent également en appui des programmes scolaires pour orienter l’action des enseignants au bénéfice de l’apprentissage, par tous les élèves, des savoirs fondamentaux. Deux recommandations portent sur la maîtrise de la langue et s’inscrivent dans le prolongement du guide « Pour enseigner la lecture et l’écriture au CP », transmis en avril 2018 aux professeurs des écoles et destiné à les outiller dans leur pratique quotidienne : elles visent à les aider à construire, pour chaque élève, le parcours d’un lecteur autonome, et, d’autre part, à rappeler l’importance d’un enseignement explicite de la grammaire et du vocabulaire. Les deux autres recommandations, relatives aux mathématiques, qui s’inscrivent dans les préconisations du rapport de Cédric Villani et Charles Torossian (« 21 mesures pour l’enseignement des mathématiques »), concernent l’acquisition des automatismes en calcul, dont le préalable est la compréhension par les élèves du sens des quatre opérations, et la résolution de problèmes qui suppose un travail structuré et régulier afin de comprendre le problème et de développer des stratégies adaptées pour le résoudre. Par ailleurs, un guide de référence pour l’enseignement de la lecture et de l’écriture au CE1 et un guide de référence pour l’enseignement des mathématiques au CP seront publiés à la rentrée scolaire 2019.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Une campagne ambitieuse de mobilisation pluriannuelle en faveur du livre et de la lecture, « Ensemble pour un pays de lecteurs », a été lancée le 12 octobre 2017 en lien avec le ministère de la culture avec l’objectif de susciter chez les enfants et les jeunes l’envie de lire. La maîtrise de la lecture est en effet essentielle à la réussite de la scolarité car elle est nécessaire à l’acquisition de tous les autres savoirs. La lecture permet aussi d'acquérir des valeurs essentielles à l'accomplissement humain, telles que le respect de la liberté, de la justice, de soi et d'autrui. C’est donc la mission première de l'École que d’amener tous les enfants à lire d'une manière fluide et autonome. Ainsi, pour renforcer le goût et la pratique de la lecture, l’opération « Un livre pour les vacances », généralisée à toutes les académies en 2018, est poursuivie en 2019 : 800 000 élèves de CM2 ont quitté l’école avec un recueil des Fables de La Fontaine illustrées par Voutch, un livre qui leur donnera l’occasion de découvrir une œuvre du patrimoine littéraire et de partager le plaisir de sa lecture avec leur famille, leurs camarades et leurs professeurs.
 
@@ -2300,7 +2236,6 @@ La seconde catégorie de dispositifs est davantage centrée sur la prise en char
 - l’accompagnement éducatif dans les écoles de l’éducation prioritaire et dans l’ensemble des écoles des DROM permet de proposer aux élèves qui le souhaitent une aide aux devoirs et aux leçons, un renforcement de la pratique des langues vivantes à l’oral, des activités culturelles, artistiques ou une pratique sportive.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 71 -->
 
 <!-- tableau id=p071-t152 pages=71 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2349,7 +2284,6 @@ L’utilisation des œuvres de l’esprit à des fins d’illustration des activ
 Un protocole d’accord pour la période 2016-2019 a été signé le 22 juillet 2016 avec le CFC, la SEAM et la Société des arts visuels associés (AVA) pour l’utilisation et la reproduction des livres, des œuvres musicales éditées, des publications périodiques et des œuvres des arts visuels à des fins d’illustration des activités d’enseignement et de recherche. Des négociations seront conduites courant 2020 pour l’élaboration d’un nouveau protocole qui devrait couvrir la période 2020-2023.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Par ailleurs, les deux accords couvrant la période 2009-2011, signés le 4 décembre 2009 avec, d’une part, la Société des auteurs, compositeurs et éditeurs de musique (SACEM) pour l’interprétation vivante d’œuvres musicales, l’utilisation d’enregistrements sonores d’œuvres musicales et l’utilisation de vidéo-musiques, et, d’autre part, avec la Société des producteurs de cinéma et de télévision (PROCIREP) pour l’utilisation des œuvres cinématographiques et audiovisuelles sont reconduits par tacite reconduction par période triennale. Les droits versés à ces deux sociétés sont indexés sur l’indice de l’évolution des salaires dans le secteur des arts, spectacles et activités récréatives.
 
@@ -2387,7 +2321,6 @@ Le programme personnalisé de réussite éducative (PPRE) permet de coordonner l
 Le plan d’accompagnement personnalisé (PAP) est un dispositif d’accompagnement pédagogique qui s’adresse aux élèves qui connaissent des difficultés scolaires durables ayant pour origine un ou plusieurs troubles des apprentissages et pour lesquels des aménagements et adaptations de nature pédagogique sont nécessaires, afin qu’ils puissent poursuivre leur parcours scolaire dans les meilleures conditions. Le constat des troubles est fait par le médecin de l'éducation nationale au vu de l'examen qu'il réalise et, le cas échéant, des bilans psychologiques et paramédicaux réalisés auprès de l'élève. Le médecin rend un avis sur la pertinence de la mise en place d'un plan d'accompagnement personnalisé. Le plan d'accompagnement personnalisé est ensuite élaboré par l'équipe pédagogique qui associe les parents et les professionnels concernés. La mise en œuvre de ce plan est assurée par les enseignants au sein de la classe.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 73 -->
 
 Les moyens mis en œuvre au travers des réseaux d'aides spécialisées aux élèves en difficulté (RASED) représentent 10 442 emplois en 2018-2019, soit 4 808 emplois de maîtres spécialisés à dominante pédagogique, 1 750 emplois pour les aides à dominante relationnelle et 3 884 emplois de psychologues scolaires.
 
@@ -2425,7 +2358,6 @@ La scolarisation de ces enfants est coordonnée par les centres académiques pou
 Les dispositifs pour les élèves nouvellement arrivés en France (ENAF) sont destinés à accueillir des élèves qui viennent d’un autre pays, d’une autre culture, pratiquent une autre langue et qui arrivent au début ou en cours d’année scolaire. Certains ont un passé scolaire important, d’autres sont allés à l’école de manière plus sporadique, d’autres n’y sont jamais allés. Selon les cas, ils arrivent directement dans une classe et partagent leur temps avec des élèves francophones du même âge ou bien débutent dans un dispositif spécifique où sont regroupés des élèves nouvellement arrivés en France pour apprendre un français dit « langue seconde » (FLS).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Les élèves malades ou en situation de handicap
 
@@ -2450,7 +2382,6 @@ Les problématiques et pédagogies spécifiques adaptées aux élèves à besoin
 L’arrêté du 27 août 2013 fixant le cadre national des formations dispensées au sein des masters «  métiers de l’enseignement, de l’éducation et de la formation » (MEEF), modifié par l’arrêté du 27 août 2019, prévoit la prise en compte de la diversité des publics et en particulier des élèves en situation de handicap, par des méthodes de différenciation pédagogique et de soutien aux élèves en difficulté.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 75 -->
 
 La plateforme « Cap école inclusive » met en ligne, depuis la rentrée 2019, des ressources pédagogiques directement utilisables en classe par les enseignants, et leur permet de contacter des personnes ressources, selon le type de handicap, dans le département.
 
@@ -2495,7 +2426,6 @@ Les crédits de fonctionnement de cette action couvrent les dépenses pédagogiq
 Cf. coûts synthétiques transversaux.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Frais de déplacement : 3 601 578 € (personnels participant aux RASED, enseignants-référents)
 
@@ -2531,7 +2461,6 @@ Ce dispositif n’est pas reconduit à la rentrée 2019. Les contrats en cours s
 A compter de la rentrée 2019, un parcours de préprofessionnalisation de trois ans est proposé aux étudiants à partir de la licence (L2), sous statut spécifique d’assistant d’éducation (AED). Les AED inscrits dans une formation dispensée par un établissement d’enseignement supérieur délivrant un diplôme préparant au concours d’accès aux corps des personnels enseignants ou d’éducation peuvent ainsi se voir progressivement confier des fonctions de soutien, d’accompagnement, d’éducation et d’enseignement. Ils sont rémunérés sur le programme 230 (Vie de l’élève).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 77 -->
 
 Pour faciliter l’acquisition progressive des compétences dans le cadre du référentiel des compétences professionnelles des métiers du professorat et de l’éducation, un outil d’accompagnement à l’entrée dans le métier a été élaboré, permettant aux tuteurs, formateurs et étudiants de partager des attendus communs. Par ailleurs, cette entrée des stagiaires dans le métier est facilitée par l'organisation d'une semaine d'accueil précédant la rentrée scolaire.
 
@@ -2552,7 +2481,6 @@ Pour épauler les professeurs des écoles dans leur enseignement en mathématiqu
 La circulaire de rentrée parue au B.O. du 28 mai 2019 a précisé les axes de formation pour l’année scolaire 2019-2020 : les dix-huit heures d'animations pédagogiques sont dédiées à l'enrichissement des compétences professionnelles des professeurs en français et en mathématiques ; elles s'appuieront sur l'analyse des évaluations nationales. La formation continue des professeurs de maternelle est actualisée et renforcée  : elle porte sur le langage, le nombre et le développement affectif et social du jeune enfant ; elle souligne également l’importance d’un apprentissage précoce des langues vivantes étrangères. Des ouvrages de référence tels que le guide « Pour enseigner la lecture et l’écriture au CP » paru en avril 2018 sont en préparation et cibleront l’enseignement de la phonologie et l’enseignement du vocabulaire à l’école maternelle.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Dans le cadre du plan Villani-Torossian pour l'enseignement des mathématiques, le recrutement et la formation des référents de circonscription sont primordiaux. Au niveau départemental, les formateurs et les formations sont mis en commun dans un objectif de diversification et d'efficience renforcée.
 
@@ -2593,7 +2521,6 @@ Les crédits de cette action recouvrent les dépenses afférentes :
 Ces crédits financent également des programmes de recherches-actions comme le projet « Lecture » et des dispositifs numériques. Le projet « Lecture » est conduit par l’association « Agir pour l’école » dont l’objectif est de favoriser la réussite de tous les élèves dans l’apprentissage de la lecture. Cette action vient compléter les différentes expérimentations conduites sur le territoire dans les classes de cours préparatoire dédoublées de l’éducation prioritaire et sera étendue, à partir de janvier 2020, dans les classes de grande section de maternelle. Une subvention est également versée à l’université Paris-Descartes afin de mettre en œuvre un programme de recherches-actions et d’élaboration de dispositifs en ligne proposé par le Centre international de formation à distance des maîtres (CI-FODEM) dans le cadre du développement et de l’expérimentation de plusieurs dispositifs numériques.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 79 -->
 
 Sont prévus à ce titre 12 939 509 € (hors rémunération des intervenants imputée sur le titre 2).
 
@@ -2629,7 +2556,6 @@ Afin de répondre à l'exigence légitime des parents dans ce domaine et de dév
 Le décret n° 2017-856 du 9 mai 2017 a permis la création d’un vivier unique de remplaçants par département dans le premier degré. Il décloisonne ainsi la gestion du remplacement et en améliore l'efficacité en permettant aux remplaçants d’exercer dans un périmètre départemental, tout en conservant la possibilité de définir des zones d’intervention réduites selon la spécificité géographique de chaque département.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Dans le premier degré, dès la 1ère demi-journée d’absence d’un enseignant, les personnels titulaires remplaçants sont mobilisés.
 
@@ -2672,7 +2598,6 @@ Champ : Enseignement public. France métropolitaine + DROM
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 81 -->
 
 ### ACTION n° 06 5,8%
 
@@ -2721,7 +2646,6 @@ Ainsi, un allègement ou une décharge renforcée sur le service des activités 
 Ces dispositions visent à simplifier le travail administratif et à renforcer l’aide à la direction.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les IEN 1er degré sont des cadres supérieurs placés sous l’autorité du directeur académique des services de l’éducation nationale (DASEN) et ont la responsabilité d'une circonscription. Les inspecteurs chargés d’une circonscription du premier degré ont un rôle majeur dans la mise en œuvre des réformes, au plus près des élèves et des personnels sous l’angle du pilotage pédagogique et éducatif.
 
@@ -2756,7 +2680,6 @@ Les dépenses regroupent les frais de déplacement des personnels d’inspection
 Cf. coûts synthétiques transversaux.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 83 -->
 
 ### ACTION n° 07 0,4%
 
@@ -2794,7 +2717,6 @@ En 2018-2019, le nombre d’emplois réservés pour les postes adaptés était d
 Dans les deux cas, l’affectation sur poste adapté est conditionnée à l’élaboration, par le fonctionnaire, d’un projet professionnel, avec l’appui des services académiques.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p084-t152 pages=84 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2809,7 +2731,6 @@ Dans les deux cas, l’affectation sur poste adapté est conditionnée à l’é
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PROGRAMME 141 -->
 
 # Enseignement scolaire public du second degré
 
@@ -2827,7 +2748,6 @@ Dans les deux cas, l’affectation sur poste adapté est conditionnée à l’é
 <!-- /sommaire -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2854,7 +2774,6 @@ Scolariser et faire réussir tous les élèves, quels que soient leur lieu et le
 Près de 152 232 élèves en situation de handicap étaient scolarisés dans le second degré public à la rentrée 2018. Leurs parcours scolaires se diversifient et s’allongent. Priorité de l'action gouvernementale, le renforcement de l’école inclusive fait l’objet d’un ensemble de mesures importantes dans la loi du 26 juillet 2019. Depuis la rentrée 2019, tous les départements sont dotés d’un service public de l’école inclusive qui, au-delà des missions pédagogique et d’accueil des familles, assureront la mise en œuvre de l’accompagnement des élèves en situation de handicap et la gestion des accompagnants exerçant dans les écoles et les établissements. Cette nouvelle organisation s’appuie sur des pôles inclusifs d’accompagnement personnalisé (PIAL) et vise à mieux répondre aux besoins de chaque élève afin de développer son autonomie et l’acquisition des connaissances et compétences du socle commun. Ce nouveau service public de l’école inclusive et ces pôles sont déployés (3 000 sur l’année 2019-2020) de façon équilibrée sur tout le territoire ; ils permettront une plus grande réactivité dans l’organisation de l’accompagnement humain. Par ailleurs, les créations d’unités localisées pour l'inclusion scolaire (ULIS) en collèges et lycées se poursuivent.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré PRÉSENTATION STRATÉGIQUE Programme n° 141 87 -->
 
 Les enseignants ont un rôle central dans l’adaptation de l’école aux besoins éducatifs particuliers des élèves en situation de handicap. L'enseignant référent coordonne les équipes de suivi de la scolarisation et assure les échanges avec les familles pour la mise en place du projet personnalisé de scolarisation.
 
@@ -2871,7 +2790,6 @@ La maîtrise des compétences du socle commun en français et en mathématiques 
 Depuis la rentrée 2017, les professeurs se réfèrent aux résultats des évaluations à l’entrée en 6ème, objectifs et fiables, pour affiner leur connaissance des compétences de leurs élèves en français et en mathématiques, anticiper sur les attendus de fin de cycle 3 et mettre en place les dispositifs et les méthodes pédagogiques les plus efficaces pour soutenir au mieux, c’est-à-dire selon leurs besoins, tous les élèves. Parce que la maîtrise des langues vivantes constitue un atout pour faciliter l’insertion professionnelle des jeunes mais aussi l’échange et la mobilité, l’apprentissage des langues vivantes et l’ouverture européenne et internationale des élèves constituent une priorité nationale. Des classes bilangues en 6e permettent aux élèves d’étudier deux langues vivantes dès la classe de 6e. A partir de la classe de 5e, les élèves volontaires peuvent bénéficier d’un enseignement facultatif de langues et cultures européennes.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Les apprentissages des élèves continueront d’être étayés par le numérique qui constitue également une discipline d’enseignement à part entière (nouveau CAPES numérique et sciences informatiques). La plateforme Pix permet à tous les élèves de 3ème et de terminale de certifier leurs compétences numériques. Depuis la rentrée 2019, le nouvel enseignement commun « sciences numériques et technologie » est suivi par tous les élèves de 2nde générale et technologique et la spécialité « numérique et sciences informatiques » est proposée en classe de 1re générale. L’éducation au et par le numérique, ainsi renforcée, est davantage encadrée avec notamment la création d’un comité d’éthique pour les données d’éducation.
 
@@ -2892,7 +2810,6 @@ Le lycée professionnel doit déboucher sur une insertion professionnelle rapide
 Dans la voie professionnelle, la qualité de l’offre de formation conditionne la bonne insertion des jeunes sortant du système éducatif. Après la création ou la rénovation de diplômes à la rentrée 2018 sur la transition énergétique et l'évolution des techniques et des technologies numériques, et la mise en place d'une nouvelle génération de campus des métiers et des qualifications, la transformation du lycée professionnel entre en vigueur à la rentrée 2019, en classe de seconde pour le baccalauréat professionnel, et en 1ère année de CAP. Au-delà de répondre aux nouveaux besoins de compétences, cette transformation vise à renforcer l’attractivité de l’enseignement professionnel, en proposant des parcours plus progressifs et individualisés, à favoriser l’innovation pédagogique et la qualité des apprentissages grâce à une nouvelle organisation des enseignements et à développer une nouvelle génération de «campus des métiers et des qualifications ».
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré PRÉSENTATION STRATÉGIQUE Programme n° 141 89 -->
 
 Ainsi, parmi les nombreuses évolutions, le CAP peut être obtenu en un, deux ou trois ans, selon le parcours scolaire et le projet professionnel de chacun. Les parcours mixtes de formation permettant de terminer en apprentissage un parcours engagé sous statut scolaire faciliteront l'insertion professionnelle des jeunes apprentis. Dans ce cadre, tous les lycées professionnels et polyvalents ont désormais la possibilité d’accueillir des apprentis. Ils peuvent ainsi proposer aux élèves un parcours sécurisé en apprentissage, sans changer de structure. Enfin, les «  campus d’excellence », construits en lien étroit avec les régions et les professionnels, créent de nouveaux lieux de vie et d’innovation, au service d’une filière économique.
 
@@ -2913,7 +2830,6 @@ Si la lutte contre les inégalités nécessite des mesures d'accompagnement péd
 Tous les établissements, quelles que soient les caractéristiques des territoires dans lesquels ils se trouvent, doivent pouvoir offrir à leurs élèves les moyens nécessaires à leurs apprentissages, en zones urbaines comme en zones rurales. La réduction des inégalités nécessite un effort spécifique en termes de taux d'encadrement et de stabilité des équipes enseignantes en faveur de l’éducation prioritaire et, plus généralement, des territoires connaissant des difficultés.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 L'optimisation et l'équité dans l'utilisation des moyens nécessitent que tous les élèves bénéficient de l'intégralité des heures d'enseignement auxquelles ils ont droit. Pour limiter les heures d'enseignement non assurées, l'efficience de la gestion du remplacement fait l’objet d’une attention particulière, et la formation des enseignants est organisée dans un souci constant d'assurer les enseignements.
 
@@ -2965,7 +2881,6 @@ Base recensement de 1999 pour les années antérieures à 2000, enquêtes annuel
 - Loi n° 2017-86 du 27 janvier 2017 relative à l'égalité et à la citoyenneté, notamment son article 38 ;
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré PRÉSENTATION STRATÉGIQUE Programme n° 141 91 -->
 
 - Loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels – articles 60 et 78 ;
 
@@ -3022,7 +2937,6 @@ Base recensement de 1999 pour les années antérieures à 2000, enquêtes annuel
 - Décret n° 2017-966 du 10 mai 2017 portant attribution d'une indemnité de fonction particulière à certains personnels enseignants du second degré ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 - Décret n° 2017-955 du 10 mai 2017 modifiant le décret n° 2001-1174 du 11 décembre 2001 portant statut particulier du corps des personnels de direction d'établissement d'enseignement ou de formation relevant du ministre de l'éducation nationale ;
 
@@ -3079,7 +2993,6 @@ Base recensement de 1999 pour les années antérieures à 2000, enquêtes annuel
 - Décret n° 2013-683 du 24 juillet 2013 définissant la composition et les modalités de fonctionnement du conseil école-collège.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré PRÉSENTATION STRATÉGIQUE Programme n° 141 93 -->
 
 - Décret n° 2005-1035 du 26 août 2005 relatif au remplacement de courte durée des personnels enseignants dans les établissements d'enseignement du second degré ;
 
@@ -3132,7 +3045,6 @@ Base recensement de 1999 pour les années antérieures à 2000, enquêtes annuel
 - Arrêté du 17 juillet 2018 modifiant l'arrêté du 9 novembre 2015 fixant les programmes d'enseignement du cycle des apprentissages fondamentaux (cycle 2), du cycle de consolidation (cycle 3) et du cycle des approfondissements (cycle 4) ;
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 - Arrêté du 17 juillet 2018 modifiant l'arrêté du 12 juin 2015 fixant le programme d'enseignement moral et civique de l'école élémentaire et du collège ;
 
@@ -3191,7 +3103,6 @@ Base recensement de 1999 pour les années antérieures à 2000, enquêtes annuel
 - Arrêté du 25 mars 2015 relatif aux dispenses d’épreuves des candidats du baccalauréat général ou technologique déjà titulaires d’un baccalauréat général, technologique, de technicien ou de l’enseignement du second degré, dans une autre série ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré PRÉSENTATION STRATÉGIQUE Programme n° 141 95 -->
 
 - Arrêté du 6 février 2015 relatif au document de recueil d’informations mentionné à l’article L. 351-10 du code de l’éducation, intitulé « guide d’évaluation des besoins de compensation en matière de scolarisation » (GEVA-SCO) ;
 
@@ -3256,7 +3167,6 @@ Base recensement de 1999 pour les années antérieures à 2000, enquêtes annuel
 - Circulaire n°2015-058 du 29 avril 2015 relative aux modalités d'attribution de l'indemnité pour mission particulière (IMP) ;
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 - Circulaire n° 2015-041 du 20 mars 2015 relative au droit au retour en formation initiale pour les sortants du système éducatif sans diplôme ou qualification professionnelle ;
 
@@ -3320,7 +3230,6 @@ Champ : Public. France métropolitaine + DROM y compris Mayotte depuis 2011.
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré PRÉSENTATION STRATÉGIQUE Programme n° 141 97 -->
 
 ### Source : MENJ-DEPP
 
@@ -3364,7 +3273,6 @@ Champ : Public. France métropolitaine + DROM y compris Mayotte depuis 2011.
 ### INDICATEUR Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 <!-- tableau id=p098-t118 pages=98 -->
 |  |  |
@@ -3382,7 +3290,6 @@ Champ : Public. France métropolitaine + DROM y compris Mayotte depuis 2011.
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 99 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3413,7 +3320,6 @@ Alors qu’environ 80 000 jeunes sortaient encore du système scolaire sans qual
 Destinés à faciliter la prise en compte des besoins et capacités de chaque élève pour lui permettre de mieux progresser dans ses apprentissages, les dispositifs d'accompagnement pédagogique, d'accompagnement personnalisé et d'accompagnement éducatif doivent ainsi contribuer à réduire la « proportion d’élèves entrant en 3ème avec au moins un an de retard » (indicateur 1.6).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### Lutter contre les inégalités scolaires.
 
@@ -3453,7 +3359,6 @@ Afin de mettre en cohérence les évaluations triennales avec la mise en œuvre 
 L’évaluation standardisée des niveaux scolaires CE1, CM2, 3e, dans cet ordre, réalisée tous les trois ans (dans le cadre de PISA), a été remplacée par une évaluation, également triennale, à la fin de chaque cycle (CE2, 6 e, 3e). Ainsi, cette évaluation rend compte non seulement de la mise en œuvre du socle commun de connaissances, de compétences et de culture mais aussi de la redéfinition des cycles, notamment du cycle 3 (CM1, CM2, 6 e) qui concrétise la continuité école-collège.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 101 -->
 
 Cette évaluation, dorénavant limitée au domaine 1, porte sur deux composantes de ce domaine : «  Comprendre, s'exprimer en utilisant la langue française à l’oral et à l’écrit » et « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques  ». En conséquence, cette modification a entraîné une rupture de série consécutive au changement du niveau de l’évaluation (CE2 au lieu de CE1, et 6 e au lieu de CM2) et du contenu de l’évaluation.
 
@@ -3492,7 +3397,6 @@ Pour la composante « Comprendre, s'exprimer en utilisant les langages mathéma
 Ces écarts importants confirment le besoin, particulièrement en REP+, de poursuivre le renforcement de l'apprentissage des fondamentaux : dès le début de l'école primaire grâce au dédoublement des CP et CE1 en éducation prioritaire ainsi qu’aux évaluations repères de début de CP, de mi-CP et de début de CE1, tout au long des cycles 2 et 3 par une pratique quotidienne de la lecture et des mathématiques, par des heures d’accompagnement pour résorber les difficultés de lecture et de compréhension de l’écrit (activités pédagogiques complémentaires dans le 1er degré et heures d’accompagnement personnalisé pour les élèves de 6 ème), et par des stages de réussite au cours des vacances de printemps et d’été pour les élèves en difficulté en fin de CM2 avant leur entrée en 6 ème. Ils justifient également le renforcement des mesures de valorisation favorables à la stabilité des équipes. Mises en place depuis la rentrée 2017, toutes ces mesures doivent concourir à l’amélioration des résultats des évaluations de fin de cycle 3 ainsi qu’à la réduction des écarts entre EP et hors EP.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 La deuxième réalisation de l'évaluation de fin de 6ème aura lieu en 2021. La prévision actualisée 2019 et la prévision 2020 sont donc sans objet.
 
@@ -3530,7 +3434,6 @@ Bien qu’il n’y ait pas de correspondance stricte entre les sous indicateurs 
 Les quatre sous-indicateurs qui indiquent le pourcentage d’élèves maîtrisant la composante «  Comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit (domaine 1) » sont calculés de la manière suivante : nombre d’élèves qui maîtrisent la composante «  Comprendre, s'exprimer en utilisant la langue française à l’oral et à l’écrit » x 100 / nombre total d’élèves de 3e ayant participé à l’évaluation.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 103 -->
 
 Les quatre sous-indicateurs qui indiquent le pourcentage d’élèves maîtrisant la composante «  Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques (domaine 1) » sont calculés de la manière suivante : nombre d’élèves qui maîtrisent la composante « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques » x 100 / nombre total d’élèves de 3e ayant participé à l’évaluation.
 
@@ -3565,7 +3468,6 @@ Dans les secteurs de l’éducation prioritaire, les mesures pédagogiques (réf
 Les résultats des évaluations de fin de 3ème seront renseignés au RAP 2019.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP
 
@@ -3613,7 +3515,6 @@ Les écarts observés entre les taux de réussite des élèves de l’éducation
 Les « écarts de taux de réussite entre éducation prioritaire (EP) et hors EP » s’accentuent en 2018, aussi bien entre REP+ et hors EP (-11,7, soit une augmentation de l’écart de 2,9 points par rapport à 2017 après une réduction de 2,1 points entre 2016 et 2017) qu'entre REP et hors EP (-7,3, soit une augmentation de l’écart de 1,4 point par rapport à 2017 après une réduction de 1,5 point entre 2016 et 2017). Ces résultats pourraient en partie résulter de l’évolution des modalités de passation du DNB : alors que l’examen passé en 2017 par les collégiens donnait plus de place au contrôle continu qu’aux épreuves finales passées au mois de juin (respectivement 400 et 300 points), le DNB de la session 2018 rétablit l’équilibre entre les deux modes d’évaluation (400 points chacun). Ce changement a pu accentuer des difficultés préexistantes et persistantes en EP, où les élèves les plus fragiles peuvent rencontrer des difficultés plus importantes dans le cadre d’épreuves ponctuelles.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 105 -->
 
 Ces résultats justifient de réviser les prévisions pour 2019 et d’ajuster les prévisions 2020 (respectivement fixées à - 10,5 et -9 pour l’écart entre REP+ et hors EP et à -6 et -5 pour l’écart entre REP et hors EP).
 
@@ -3655,7 +3556,6 @@ La confiance et la réussite de tous les élèves sont subordonnées à l’inst
 C’est pourquoi le système éducatif se doit d’offrir aux filles et aux garçons non seulement une information complète sur les métiers, mais aussi de contribuer à la construction d’une image professionnelle dénuée d’a priori. C’est le sens des conclusions d'un rapport d’évaluation des actions publiques en faveur de la mixité des métiers, établi par l’IGAS et l’IGAENR en avril 2017, qui pointe les enjeux de la mixité en termes d’égalité professionnelle, de liberté effective de choix de vie, et en termes économiques dans la mesure où la mixité renforcerait la fluidité du marché de l’emploi. La plate-forme d’actions pour la mixité des métiers, ainsi que les différents plans sectoriels qui lui sont liés et sont en cours de mise en œuvre, y concourent.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 La mise en œuvre du « parcours Avenir », l’éducation au respect mutuel, les programmes d'enseignement, notamment l'enseignement moral et civique, le renforcement du pilotage de la politique d’égalité au niveau académique, la consolidation du travail en réseau des personnes chargées de mission à l’égalité et l’effort engagé en matière de formation de l’ensemble des personnels contribuent à la lutte contre les stéréotypes de genre, afin d’aboutir à l’égalité professionnelle, entre les femmes et les hommes, y compris en termes d’accès aux métiers. La convention interministérielle 2019-2024 pour l'égalité entre les filles et les garçons, les femmes et les hommes dans le système éducatif porte par ailleurs des objectifs de formation des personnels et de sensibilisation des élèves aux enjeux de l'égalité et de la mixité dans l'orientation.
 
@@ -3687,7 +3587,6 @@ Les sous-indicateurs « Proportion de filles en terminale S » et « Proporti
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 107 -->
 
 Précisions méthodologiques
 
@@ -3722,7 +3621,6 @@ Pour 2019 et 2020, les actions mises en œuvre pour assurer la transition entre 
 La réforme du baccalauréat général et technologique produira pleinement ses effets à compter de la session 2021. D'ici là, les élèves de seconde bénéficient, depuis la rentrée 2018, d'un accompagnement personnalisé en français et en mathématiques, et de la mise en place d'un horaire dédié à l'accompagnement au choix de l'orientation, ce qui devrait favoriser l'augmentation des taux de passage de seconde en première dès 2019, et de première en terminale dès 2020.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Le « taux d'accès au baccalauréat professionnel des élèves de seconde professionnelle par la voie scolaire » reste stable entre 2017 (67,7 %) et 2018 (67,6 %) après avoir baissé de 0,6 point entre 2016 et 2017. La progression de 1,1 point du taux de réussite au baccalauréat en 2018 (82,6 %), appliquée à un nombre de candidats qui reste stable, ne permet néanmoins pas l’amélioration du taux d’accès au baccalauréat professionnel. Les données 2018 pour le «  taux d'accès au baccalauréat professionnel des élèves de seconde professionnelle par l’apprentissage » ne sont pas disponibles, leur mode de calcul faisant l’objet d’une réflexion de la part de la direction de l’évaluation, de la prospective et de la performance (DEPP).
 
@@ -3743,7 +3641,6 @@ Le « taux d’accès au diplôme de CAP des élèves de première année de CA
 Après une hausse en 2017 (+0,9 point), le « taux d'accès au BTS des élèves de première année de BTS par la voie scolaire » diminue d’1 point en 2018 à 71,6 %. Cette évolution irrégulière conduit à revoir à la baisse la prévision pour 2019 (de 74,5 % à 73 %), tout en restant ambitieux au niveau de la prévision 2020, compte tenu des mesures d'accompagnement des élèves de BTS mises en place par les établissements. Formations complémentaires d'initiative locale, des classes passerelles sont déployées depuis la rentrée 2018 en lycées professionnels pour les bacheliers professionnels de l'année qui, malgré un avis favorable du conseil de classe, n'ont pas reçu de proposition d'admission en BTS. Ces classes doivent permettre à ces bacheliers professionnels de consolider leurs acquis pendant un an avant de poursuivre leurs études en BTS, d'arriver mieux préparés en 1 ère année de BTS, de persévérer à l'issue de la 1ère année de BTS pour passer en 2nde année de BTS.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 109 -->
 
 ### INDICATEUR Proportion d'élèves entrant en 3ème avec au moins un an de retard
 
@@ -3787,7 +3684,6 @@ Par ailleurs, l'accent mis, d’une part sur l'approfondissement des fondamentau
 Compte tenu de ces différents éléments, les cibles 2020 devraient être atteintes en REP+ ainsi qu’hors REP+/REP, voire dépassées au niveau global et en REP, ce dont témoignent les prévisions fixées pour 2020.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Scolarisation des élèves du second degré en situation de handicap
 
@@ -3835,7 +3731,6 @@ Les unités localisées pour l’inclusion scolaire (ULIS) constituent un dispos
 Ces créations d'ULIS répondent au besoin croissant de continuité des parcours des élèves en situation de handicap afin de leur permettre d'accéder si possible à un diplôme ou une attestation de compétences. Pour autant, l’augmentation continue des notifications d’ULIS par les commissions des droits et de l’autonomie des personnes handicapées (CDAPH) tout au long de l’année (45 434 en novembre 2018 contre 41 276 en novembre 2017 et 37 351 en novembre 2016) complexifie l’anticipation des besoins réels de places au moment de la préparation de la carte scolaire et pèse sur le « taux de couverture des notifications d’affectation en ULIS » qui, même s’il reste élevé, diminue de 1,9 point (à 84,6 %) en 2018.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 111 -->
 
 À la rentrée 2019, la politique d’inclusion scolaire poursuivie par le ministère connaît une accélération avec la création, dans tous les départements, d’un service public de l’école inclusive. Dans ce cadre, une cellule d’écoute permet d’apporter toute réponse utile aux questions des parents et responsables légaux d’enfants en situation de handicap. Près du tiers des établissements sont organisés en Pôles inclusifs d’accompagnement localisés (PIAL), ce qui permet aux accompagnants d’être sur place et disponibles immédiatement pour les élèves qui nécessitent un accompagnement et ainsi de contribuer au développement de leur autonomie. La généralisation des PIAL sera progressive jusqu’à la rentrée 2022. Parallèlement, la création d'ULIS va continuer à se poursuivre pour répondre à l'objectif de scolariser tous les élèves en situation de handicap d'ici 2022, ce qui devrait également contribuer à améliorer le taux de couverture des notifications d'affectation en ULIS.
 
@@ -3860,7 +3755,6 @@ Dans ce cadre, le système éducatif français poursuit l’objectif de conduire
 - encourage le continuum de formation entre le lycée et l’enseignement supérieur (Bac-3 / Bac+3), la spécialisation progressive et les passerelles dans l’enseignement supérieur ;
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 - renforce et valorise les filières professionnelles et technologiques, en donnant une priorité d’accès aux bacheliers professionnels en sections de technicien supérieur (STS) et aux bacheliers technologiques en institut universitaire de technologie (IUT) ;
 
@@ -3901,7 +3795,6 @@ Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur
 Source des données  : MESRI-DGESIP-DGRI SIES et MENJ-DEPP
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 113 -->
 
 Champ  : bacheliers des établissements publics (y compris de ceux qui relèvent du ministère de l'agriculture) et privés France métropolitaine + DROM.
 
@@ -3978,7 +3871,6 @@ Champ  : public + privé, France Métropolitaine + DOM.
 Mode de calcul : ce taux est calculé comme suit :
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Numérateur : bacheliers professionnels, par voie scolaire ou par voie d'apprentissage, de l'académie de la session N s'inscrivant l'année N / N+1 dans les établissements STS publics (y compris STS du ministère chargé de l'agriculture) et privés - quelle que soit l'académie d'inscription en STS.
 
@@ -4009,7 +3901,6 @@ Par ailleurs, le « dispositif pour les meilleurs bacheliers » mis en œuvre 
 Le taux de poursuite des bacheliers professionnels vers un BTS connaît une amélioration significative  : +3 points en 2017 et +1,7 point en 2018. L'ouverture de places supplémentaires en BTS la prise en compte des étudiants en apprentissage et l'accompagnement renforcé des élèves de la voie professionnelle ont pu avoir un impact positif sur cet indicateur, tout comme le renforcement de la politique en faveur de l'apprentissage, ce que traduisent les prévisions pour 2019 et 2020.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 115 -->
 
 La stabilité des taux de poursuite des bacheliers technologiques en DUT jusqu'en 2017 est suivie d'une augmentation de 0,8 point entre 2017 et 2018. Les prévisions 2019 et 2020 restent ambitieuses.
 
@@ -4060,7 +3951,6 @@ Indicateur : est considéré comme en emploi dans l’enquête IVA toute person
 Modalités d’interprétation : plus l’indicateur est proche de 0, plus les chances d’être en emploi 7 mois après la sortie du lycée sont proches de celles des 25-49 ans (0 : égalité des taux d’emploi entre entrants sur le marché du travail et population des 25-49 ans).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4087,7 +3977,6 @@ Guidé par un objectif général d’équité, l’État se doit de « promouvo
 L’atteinte de ce troisième objectif suppose avant tout que la répartition du budget du programme entre les budgets opérationnels académiques, effectuée au niveau national, notamment les moyens en personnels, assure l’équité des dotations entre les académies, en tenant compte à la fois, de la démographie des élèves et des disparités des situations géographiques et sociales ; cet effort de rééquilibrage, qui relève pleinement du responsable du programme 141, est retracé par le « nombre d’académies bénéficiant d’une dotation équilibrée parmi les 30 académies » (indicateur 3.1).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 117 -->
 
 Il appartient ensuite aux autorités académiques et à leurs équipes de direction de répartir les moyens, au sein de leur territoire, selon les caractéristiques et les contraintes propres à leur réseau d’établissements.
 
@@ -4130,7 +4019,6 @@ La dotation théorique d’une académie n’est donc pas une donnée uniforme p
 Au moment où il est effectué (soit avec une anticipation de presque une année), l’exercice de répartition repose en grande partie sur des prévisions, notamment pour ce qui est des évolutions démographiques (nationale et académiques), des flux d’élèves liés à la réussite aux examens, aux choix d’orientation, etc.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Les situations constatées en début d’année scolaire résultent des flux réels d’élèves. L’histoire même des académies, les écarts entre les prévisions et les réalités constatées (écarts qui se compensent ou se cumulent d’année en année) conduisent à des disparités de fait (de la sous-dotation à la sur-dotation) que, depuis plusieurs années, l’administration centrale s’efforce de réduire.
 
@@ -4188,7 +4076,6 @@ Le calcul de l’ancienneté correspond à la différence entre la date de rentr
 La base de calcul des enseignants inclut tant les enseignants titulaires de leur poste que les stagiaires, les enseignants en affectation provisoire ou à l’année ainsi que les remplaçants sur support vacant.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 119 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4240,7 +4127,6 @@ Les causes des heures d’enseignement non assurées sont également liées aux�
 Ces deux dernières catégories de raisons sont regroupées dans le deuxième sous-indicateur « pour non remplacement d’enseignants absents ».
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 La structure des répondants respecte la structure de l’échantillon.
 
@@ -4287,7 +4173,6 @@ Cet indicateur est construit à partir de deux systèmes de bases relais : syst
 Il rapporte le pourcentage d’heures d’enseignement effectuées face à des structures (divisions ou groupes) de 10 élèves et moins au total des heures d'enseignement.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 121 -->
 
 La valeur moyenne gommant des disparités significatives, des sous-indicateurs sont proposés pour rendre compte des situations différentes des collèges, SEGPA (section d’enseignement général et professionnel adapté), LP (lycée professionnel), LEGT (lycée d’enseignement général et technologique) pré-bac, CPGE (classe préparatoire aux grandes écoles) et STS (section de technicien supérieur).
 
@@ -4312,7 +4197,6 @@ La nécessité de maîtriser l'évolution de cet indicateur doit enfin tenir com
 La prévision actualisée 2019, ramenée à 7 %, et la prévision 2020 identique à la cible 2020 (6%), tiennent compte des leviers mobilisables dans l'organisation des enseignements en LEGT.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4361,7 +4245,6 @@ La prévision actualisée 2019, ramenée à 7 %, et la prévision 2020 identiqu
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 123 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4408,7 +4291,6 @@ La prévision actualisée 2019, ramenée à 7 %, et la prévision 2020 identiqu
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p124-t226 pages=124 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4428,7 +4310,6 @@ La prévision actualisée 2019, ramenée à 7 %, et la prévision 2020 identiqu
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 125 -->
 
 ### DÉPENSES FISCALES
 
@@ -4456,7 +4337,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4496,7 +4376,6 @@ Les transferts directs aux EPLE permettent de couvrir les dépenses pédagogique
 L’État a la charge des dépenses de fonctionnement à caractère directement pédagogique dans les collèges, les lycées et les établissements d'éducation spéciale, dont celles afférentes aux ressources numériques, incluant les contenus et les services, spécifiquement conçus pour un usage pédagogique, ainsi que de la fourniture des manuels scolaires dans les collèges et les établissements d’éducation spéciale et des documents à caractère pédagogique à usage collectif dans les lycées professionnels.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 127 -->
 
 Le montant prévu sur le titre 6 pour les crédits pédagogiques alloués aux EPLE pour couvrir les dépenses pédagogiques est de 35,6 M€.  Ce financement sera complété par la mobilisation d’une partie des crédits versés à ce titre par le ministère au cours des années antérieures et demeurés non consommés en fin d’année 2019. Ces reliquats de crédits d’Etat permettront ainsi aux EPLE de sécuriser le maintien en 2020 des moyens consacrés aux dépenses pédagogiques.
 
@@ -4535,7 +4414,6 @@ Un protocole d’accord pour la période 2016-2019 a été signé le 22 juillet 
 Par ailleurs, les deux accords couvrant la période 2009-2011 signés le 4 décembre 2009 avec d’une part, la Société des auteurs, compositeurs et éditeurs de musique (SACEM) pour l’interprétation vivante d’œuvres musicales, l’utilisation d’enregistrements sonores d’œuvres musicales et l’utilisation de vidéo-musiques, et d’autre part, la Société des producteurs de cinéma et de télévision (PROCIREP) pour l’utilisation des œuvres cinématographiques et audiovisuelles, sont reconduits par tacite reconduction par période triennale. Les droits versés à ces deux sociétés sont indexés sur l’indice de l’évolution des salaires dans le secteur des arts, spectacles et activités récréatives.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p128-t159 pages=128 -->
 - **Titre** : Le montant de ces contributions au titre du programme 141 pour 2020 est de 631 452 € et se répartit de la façon suivante par action :
@@ -4586,7 +4464,6 @@ La dépense prévue à ce titre pour 2020 s’élève à 23 014 368 € en aug
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 129 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -4623,7 +4500,6 @@ La dépense prévue à ce titre pour 2020 s’élève à 23 014 368 € en aug
 Un transfert sortant de -2 217 € est effectué du programme 141 « Enseignement scolaire public du second degré » vers le programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’Etat ». Ce transfert est destiné à couvrir les frais divers liés au transfert d’un emploi vers le Comité interministériel de prévention de la délinquance et de la radicalisation (CIPDR).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -4666,7 +4542,6 @@ Les sorties dans ce programme sont majoritairement constituées par les départs
 Les sorties d’enseignants stagiaires (10 255 ETP) correspondent à la titularisation des enseignants recrutés à la rentrée 2019.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 131 -->
 
 ### HYPOTHÈSES D’ENTRÉES
 
@@ -4703,7 +4578,6 @@ En 2020, l’évolution globale du plafond d’emplois résulte à la fois de l�
 Le schéma d’emplois à la rentrée 2020 prévoit une réduction de 440 emplois d’enseignants du second degré public. Cette diminution d’emplois qui, pour l’essentiel, n’étaient pas pourvus par des titulaires est compensée par un recours accru aux heures supplémentaires.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4754,7 +4628,6 @@ Nombre d'apprentis pour l'année scolaire 2019-2020 :  1 175
 Le nombre d’apprentis prévus pour l’année scolaire 2019-2020 est de 1 175 contrats conclus dont  910 au titre de la mise en œuvre du dispositif de préprofessionnalisation prévue à la rentrée scolaire 2019. Ce dispositif de préprofessionnalisation concerne des contrats d’assistants d’éducation recrutés par les EPLE.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 133 -->
 
 <!-- tableau id=p133-t136 pages=133 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4804,7 +4677,6 @@ Rémunérations principales (traitement indiciaire, indemnité de résidence, bo
 - congés de longue durée : 95,3 M€.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Indemnités : 1 495,3 M€ (hors cotisations employeurs) se répartissant principalement ainsi :
 
@@ -4857,7 +4729,6 @@ Heures supplémentaires d’enseignement et crédits de vacations et de suppléa
 - le montant des autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) s’élève à 199,0 M€.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 135 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -4896,7 +4767,6 @@ L’hypothèse retenue dans le cadre de l’élaboration du PLF 2020 est celle d
 Le GVT positif  est estimé à 329,3 M€ (hors CAS Pensions) et représente 1,5 % de la masse salariale du programme (hors CAS Pensions). Il est compensé pour partie par le différentiel de rémunération entre les sortants et les entrants : le GVT négatif ; qui est estimé à -191,8 M€ (hors CAS Pensions), soit 0,9 % de la masse salariale du programme (hors CAS Pensions).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p136-t136 pages=136 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4937,7 +4807,6 @@ Par ailleurs, sur trois années scolaires (2018-2019, 2019-2020 et 2020-2021), l
 ### COÛTS SYNTHÉTIQUES
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 137 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4975,7 +4844,6 @@ Par ailleurs, sur trois années scolaires (2018-2019, 2019-2020 et 2020-2021), l
 L'essentiel des consommations sur ce programme s'effectue en AE=CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion. Cela se traduit chaque année par un différentiel de la consommation en AE et en CP dont le volume n'est pas prévisible, mais qui reste très marginal.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5009,7 +4877,6 @@ Le livret scolaire unique, mis en œuvre par l’arrêté du 31 décembre 2015, 
 Le conseil école-collège a pour objectif de renforcer la continuité pédagogique entre le premier degré et le second degrés. Des concertations organisées entre les enseignants de l'école et du collège permettent ainsi de préciser la progression des exigences méthodologiques et d'harmoniser les pratiques d'évaluation, au profit notamment des élèves les plus fragiles.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 139 -->
 
 ### Les enseignements au collège proposent une ouverture sur l’Europe et sur le monde
 
@@ -5046,7 +4913,6 @@ Depuis la rentrée 2017, l’autonomie des établissements a été renforcée da
 Les 26 heures d’enseignements obligatoires se répartissent entre des enseignements communs et des enseignements complémentaires (accompagnement personnalisé et enseignements pratiques interdisciplinaires) pour contribuer à la diversification et à la différenciation des pratiques pédagogiques. Le conseil d’administration de l'établissement, après avis du conseil pédagogique, répartit librement les horaires des enseignements complémentaires entre les temps d'accompagnement personnalisé (AP) et les enseignements pratiques interdisciplinaires (EPI), en veillant à ce que :
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - les élèves dont les évaluations de début d’année scolaire ont révélé des faiblesses en compréhension de l’écrit bénéficient d’au moins deux heures par semaine d’accompagnement personnalisé pour les résorber et continuer leur scolarité dans de bonnes conditions ;
 
@@ -5090,7 +4956,6 @@ Les sections d’enseignement général et professionnel adapté (SEGPA) dispens
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 141 -->
 
 <!-- tableau id=p141-t152 pages=141 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5146,7 +5011,6 @@ Cf. coûts synthétiques transversaux
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le lycée d’enseignement général et technologique a pour mission d’assurer la réussite de chaque élève et de favoriser la poursuite des études dans l’enseignement supérieur. La réforme du baccalauréat, qui entre en application en 2019 en classe de seconde et en classe de première, fait évoluer l’offre de formation du lycée général et technologique : pour les élèves qui entrent en première, les séries de la voie générale disparaissent et, à côté des enseignements communs, les élèves suivent trois enseignements de spécialité parmi une liste qui comprend des enseignements à profils littéraires, économiques, scientifiques et numériques. Ces enseignements sont conçus pour préparer les élèves au choix de leur parcours de formation. Dans la voie technologique, les séries sont maintenues et les élèves de première suivent trois enseignements de spécialité dans le cadre de leur série. En classe de terminale, dès la rentrée 2020, l’élève affinera son parcours en suivant deux enseignements de spécialité qui seront évalués en épreuve terminale au baccalauréat de la session 2021.
 
@@ -5173,7 +5037,6 @@ Le contrôle continu, qui compte au total pour 40 % de la note finale, sera com
 L'épreuve anticipée écrite et orale de français se déroulera comme aujourd'hui en fin de première. La première épreuve du baccalauréat rénové aura lieu en 2020.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 143 -->
 
 En classe de terminale, deux épreuves écrites portant sur les disciplines de spécialité auront lieu au printemps et deux épreuves se dérouleront en juin : l'écrit de philosophie et l'oral terminal (« grand oral ») préparé au long des années de première et terminale. L’oral terminal doit constituer une préparation à certaines des compétences demandées dans l’enseignement supérieur.
 
@@ -5224,7 +5087,6 @@ Une enveloppe horaire globale est laissée à la libre disposition des établiss
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p144-t166 pages=144 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5270,7 +5132,6 @@ Cf. coûts synthétiques transversaux
 Le montant des crédits pédagogiques prévus pour 2020 intègre la dotation consacrée aux «  parcours d’excellence » et aux « cordées de la réussite » (Cf. coûts synthétiques transversaux).
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 145 -->
 
 ### Droits d’auteur : 170 867 €
 
@@ -5316,7 +5177,6 @@ Dès la rentrée 2019, les cursus de baccalauréat professionnel offrent des par
 En fin de troisième, pour environ deux tiers des spécialités de baccalauréats professionnels, les élèves peuvent choisir une famille de métiers qui regroupe les compétences professionnelles communes aux spécialités de baccalauréat concernées.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 En seconde professionnelle, l’élève acquiert les compétences professionnelles communes aux spécialités de la famille de métiers qu’il a choisie et effectue 4 à 6 semaines de stage en entreprise. A l’issue de son année de seconde, il choisit sa spécialité en vue de son passage en première.
 
@@ -5349,7 +5209,6 @@ Chaque lycéen bénéficie d’un temps dédié à la consolidation, à l’acco
 L’accompagnement personnalisé en bac professionnel permet, à hauteur de 210 heures sur le cycle de trois ans, de faire bénéficier tous les élèves d’actions leur permettant d'approfondir leurs connaissances, d’acquérir de l’autonomie et des méthodes de travail, d’élargir leur horizon culturel, de développer leur créativité et de les accompagner dans leur projet professionnel.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 147 -->
 
 Depuis la rentrée 2016, pour faciliter la transition entre le collège et le lycée professionnel, une période spécifique d'accueil et d'intégration est organisée en début de première année dans la voie professionnelle pour sensibiliser les élèves aux attentes des enseignants et du monde professionnel (visites d'entreprises, échanges, activités sportives et culturelles, travaux pratiques). Une préparation à la première période de formation en milieu professionnel est également organisée.
 
@@ -5389,7 +5248,6 @@ L’unité facultative de mobilité du baccalauréat professionnel est pérennis
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p148-t152 pages=148 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5448,7 +5306,6 @@ Cf. coûts synthétiques transversaux
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 149 -->
 
 L’apprentissage vise à faire acquérir à des jeunes de 15 à 25 ans une qualification professionnelle initiale par une formation se déroulant sous contrat de travail, pour partie dans une entreprise sous la responsabilité d’un maître d’apprentissage et pour partie dans un établissement de formation.
 
@@ -5487,7 +5344,6 @@ Les établissements peuvent également développer la mixité des publics en reg
 Enfin, la réorganisation de l’offre de formation dans les académies autour des lycées des métiers et des campus des métiers et des qualifications, en favorisant la mixité des parcours et les changements de statut tout au long de la formation, de l’enseignement secondaire à l’enseignement supérieur, est également un facteur qui contribuera au développement de l’apprentissage en EPLE.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Nombre de jeunes suivant une formation dans un centre de formation d’apprentis (CFA, multi-formations), dans une section d’apprentissage (SA, limitée à une seule formation) ou dans une unité de formation par apprentissage (UFA), au 31 décembre 2017 :
 
@@ -5527,7 +5383,6 @@ Nombre de jeunes suivant une formation dans un centre de formation d’apprentis
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 151 -->
 
 DEPENSES D’INTERVENTION
 
@@ -5561,7 +5416,6 @@ Les formations dispensées en STS sont adaptées au profil des élèves de la vo
 Les classes préparatoires aux grandes écoles (CPGE) ont pour fonction de préparer les étudiants aux concours d’admission de nombreux établissements de l’enseignement supérieur, dans les filières littéraires, économiques, commerciales et scientifiques.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Les élèves les plus méritants peuvent accéder à des filières publiques sélectives, quels que soient leurs baccalauréats et leurs lycées d’origine
 
@@ -5612,7 +5466,6 @@ Cf. coûts synthétiques transversaux
 250 597 élèves sont attendus dans les classes de niveau « Post-baccalauréat » à la rentrée 2019.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 153 -->
 
 Les crédits pédagogiques prévus au titre de 2020 s’élèvent à 860 986 €.
 
@@ -5650,7 +5503,6 @@ Le plan d'accompagnement personnalisé (PAP) est un dispositif d'accompagnement 
 Les élèves à haut potentiel (EHP), anciennement élèves intellectuellement précoces (EIP), font partie des élèves à besoins éducatifs particuliers. Il s'agit de leur proposer des aménagements appropriés afin de leur permettre de développer pleinement leurs potentialités et d’éviter l’installation de difficultés passagères ou durables pouvant aller jusqu'à l'échec scolaire. La scolarité peut être accélérée en fonction du rythme d'apprentissage de l'élève. En cas de difficultés ponctuelles ou durables, ces élèves peuvent bénéficier d'un PPRE ou d'un PAP.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Dans chaque académie, un référent EHP, interlocuteur privilégié pour les familles et la communauté éducative, est chargé du suivi de cette question.
 
@@ -5689,7 +5541,6 @@ Les élèves allophones nouvellement arrivés (EANA) sont inscrits dans les clas
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 155 -->
 
 Source : MENJ-DEPP
 
@@ -5720,7 +5571,6 @@ Le décret n° 2015-85 du 28 janvier 2015 relatif à la composition et au fonct
 L’arrêté du 6 février 2015 relatif au document formalisant le projet personnalisé de scolarisation (PPS) mentionné à l'article D. 351-5 du code de l'éducation définit un modèle national de PPS afin d’harmoniser les pratiques des différentes équipes pluridisciplinaires d’évaluation. L’arrêté du 6 février 2015 relatif au document de recueil d'informations mentionné à l'article D. 351-10 du code de l'éducation, intitulé « guide d'évaluation des besoins de compensation en matière de scolarisation » (GEVA-Sco) définit un support national de recueil des informations relatives à la situation de l’élève, qui sera ensuite transmis à l’équipe pluridisciplinaire d’évaluation. Le GEVA-Sco est renseigné par l’équipe de suivi de la scolarisation définie à l’article D. 351-10 du code de l’éducation pour les élèves disposant déjà d’un projet personnalisé de scolarisation et par l’équipe éducative. Ainsi, la scolarisation des élèves en situation de handicap peut prendre la forme d’une scolarisation dans une classe ordinaire, dans une unité localisée pour l’inclusion scolaire (ULIS – école, collège, LEGT ou LP) ou encore dans une unité d’enseignement d’un établissement ou service médico-social qui peut être implantée dans un établissement scolaire avec toutes les mesures et accompagnements préconisés dans le PPS.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Comme en scolarisation individuelle en classe ordinaire, les ULIS-collège proposent à leurs élèves de 3 ème des stages de 3 à 5 jours pour leur permettre de découvrir le monde économique et professionnel, de se confronter aux réalités concrètes du travail et préciser leur projet d’orientation. Les ULIS-lycée professionnel sont incitées à fonctionner en réseau, notamment pour répondre aux besoins de formation professionnelle des élèves. A la rentrée 2018, 152  000 élèves en situation de handicap sont scolarisés dans le 2 nd degré, dont 83,6 % dans les établissements publics (soit 127 000 élèves).
 
@@ -5754,7 +5604,6 @@ L’arrêté du 27 août 2013 fixant le cadre national des formations dispensée
 Afin d’harmoniser la formation professionnelle des enseignants spécialisés, la certification professionnelle conduit, depuis la rentrée scolaire 2017, au certificat d’aptitude professionnelle aux pratiques de l’éducation inclusive (CAPPEI)
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 157 -->
 
 régi par le décret du 10 février 2017 relatif à la certification d’aptitude professionnelle aux pratiques de l’éducation inclusive et à la formation professionnelle spécialisée.
 
@@ -5794,7 +5643,6 @@ DEPENSES D’INTERVENTION
 Ce montant, qui recouvre les crédits alloués aux dispositifs relais, ne reflète pas la totalité des financements liés aux besoins éducatifs particuliers.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 En effet, les crédits concernant l’achat de matériels pédagogiques destinés aux élèves handicapés sont regroupés sur l’action 03 « Inclusion scolaire des élèves en situation de handicap » du programme 230 « Vie de l’élève » et ceux consacrés aux SEGPA et EREA, à l’intégration des primo-arrivants, à la scolarisation des élèves malades ou handicapés et à l’enseignement à l’extérieur de l’EPLE sont répartis entre les actions 01, 02, 03 et 05.
 
@@ -5830,7 +5678,6 @@ Enfin, le maintien en formation avec la possibilité de redoubler dans son étab
 La mission de lutte contre le décrochage scolaire (MLDS) participe à la prévention des ruptures de formation en repérant les signes précurseurs du « décrochage » en lien avec les « référents décrochage scolaire » des établissements et les « groupes de prévention du décrochage scolaire », en développant une activité de conseil et d’expertise en ingénierie de formation auprès des équipes éducatives, dans les réseaux « Formation Qualification Emploi » (FOQUALE) et dans les « plateformes de suivi et d’appui aux décrocheurs » (PSAD). Les personnels de la MLDS assurent la mise en œuvre d’actions d’information, de remobilisation et de préparation à l’examen déployées dans des établissements scolaires.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 159 -->
 
 Les missions et les compétences des personnels impliqués dans la lutte contre le « décrochage » scolaire ont été redéfinies notamment dans le cadre d’un nouveau référentiel national d’activités et de compétences.
 
@@ -5859,7 +5706,6 @@ Les micro-lycées représentent la majorité des structures de retour à l’éc
 Dans le cadre de la stratégie « Europe 2020 » qui vise une « croissance intelligente, durable et inclusive » et face aux enjeux d’évolution des métiers et d’élévation du niveau de formation et de qualification des jeunes, le développement des relations école – entreprise permet d’améliorer l’accès des jeunes au marché du travail.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p160-t152 pages=160 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5906,7 +5752,6 @@ L’orientation est une des grandes priorités du ministère de l’éducation n
 L’accompagnement à l’orientation est renforcé dans le cadre des transformations de l’enseignement secondaire, avec la mise en place d’heures dédiées dans l’emploi du temps des élèves et le rôle en matière d’information confié aux régions. En outre, de nouvelles mesures sont mises en place en 2019 pour assurer une orientation plus progressive et accompagnée tout au long de la scolarité (réforme du baccalauréat et du lycée général et technologique, transformation de la voie professionnelle, loi pour la liberté de choisir son avenir professionnel).
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 161 -->
 
 Dans le cadre de la loi n° 2018-166 du 8 mars 2018 relative à l’orientation et à la réussite des étudiants, traduction législative du « plan Étudiants », la liaison lycée-enseignement supérieur a également été renforcée, notamment grâce à la plateforme Parcoursup.
 
@@ -5941,7 +5786,6 @@ La loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir 
 Dans le cadre du continuum Bac-3 / bac+3, les « cordées de la réussite » visent à accroître l’ambition scolaire des jeunes collégiens et lycéens issus des milieux sociaux modestes et à lever les obstacles psychologiques, sociaux et culturels qui peuvent freiner leur accès aux formations de l’enseignement supérieur, notamment aux filières d’excellence. Avec plus de 400 cordées, ce dispositif bénéficie à plus de 80 000 élèves en flux annuel dans plus de
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 2 000 établissements du second degré et permet d’accentuer significativement le taux d’accès dans l’enseignement supérieur, notamment en ce qui concerne les sections de STS et d’IUT.
 
@@ -5985,7 +5829,6 @@ Cf. coûts synthétiques transversaux
 La loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel modifie substantiellement le paysage de la formation professionnelle continue. Ce texte a en effet pour objectif de donner de nouveaux droits aux personnes afin de leur permettre de choisir leur vie professionnelle tout au long de leur carrière. Il a pour but de développer et de faciliter l’accès à la formation, autour des initiatives et des besoins des personnes, dans un souci d’équité, de liberté professionnelle, dans un cadre organisé collectivement et soutenable financièrement. Il vise aussi à renforcer l’investissement des entreprises dans les compétences de leurs salariés, par une simplification institutionnelle et réglementaire forte et le développement du dialogue social et économique. Le cadre législatif doit également simplifier et adapter les outils d’insertion professionnelle pour les publics les plus fragilisés, tout particulièrement les travailleurs handicapés.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 163 -->
 
 Dans ce nouveau cadre, le ministère de l’éducation nationale et de la jeunesse continuera de piloter et d’animer le réseau de la formation continue des adultes pour contribuer au développement de la formation professionnelle continue sur l’ensemble du territoire. Les dispositifs académiques de bilan et de mobilité (DABM), nouvelle appellation fédératrice remplaçant celles des centres de bilan et des espaces bilan, mobilisent leurs compétences pour accompagner les adultes dans l’élaboration de leurs projets de professionnalisation et/ou de mobilité et réalisent, selon les besoins, des bilans à mi-parcours ou des bilans de compétences.
 
@@ -6023,7 +5866,6 @@ DEPENSES D’INTERVENTION
 Les dispositifs académiques de validation des acquis (DAVA), généralement en liaison avec les GIP FCIP (formation continue et insertion professionnelle), mettent en place des actions d’information, de conseil et d’appui aux candidats à la VAE.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Formation continue des adultes : 950 000 €
 
@@ -6059,7 +5901,6 @@ Depuis l'année scolaire 2017-2018, chaque ESPE peut proposer aux étudiants en 
 Dans le cadre du plan relatif au développement de l’apprentissage dans la fonction publique a été mis en place à la rentrée scolaire 2015, dans les académies d'Amiens, Créteil, Guyane, Reims ou Versailles, un dispositif d’«  étudiant apprenti professeur » (EAP) destiné à des étudiants qui envisagent de devenir professeur des écoles ou professeur de mathématiques, de lettres, d'anglais ou d'allemand dans le second degré. Ce contrat d'apprentissage offre la possibilité de suivre en L2 ou L3 une formation de préprofessionnalisation rémunérée alternant formation universitaire et immersion en classe : l'apprenti professeur assure deux demi-journées par semaine dans une classe en présence d’un enseignant tuteur (temps d’observation, co-animation, prise en charge de séquences en pratique accompagnée, etc.). Plus de 1 100 apprentis-professeurs ont été recrutés en 2017-2018. Le dispositif, en voie d’extinction, est remplacé par la possibilité, offerte par la loi pour une École de la confiance à son article 49, pour les établissements d’enseignement de recruter des assistants d’éducation pour exercer au sein des établissements ou écoles des fonctions d’enseignement intégrées à leurs parcours de préprofessionnalisation. Ce dispositif doit permettre à des étudiants de découvrir et faire l’expérience du métier de professeur en amont des concours de recrutement, notamment dans les disciplines sous tension.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 165 -->
 
 Il s’agit de susciter des vocations parmi les étudiants les moins favorisés en leur offrant une continuité professionnelle et financière. Ce parcours sera ouvert aux étudiants à partir de la L2. Ces derniers pourront se voir progressivement confier des missions d’éducation, pédagogiques et d’enseignement, avec, notamment la première année, une participation à l’aide aux devoirs et aux leçons, particulièrement dans le cadre du dispositif « devoirs faits ».
 
@@ -6090,7 +5931,6 @@ Le PNF mis en œuvre par l’intermédiaire des « Plans Académiques de Format
 Pour l’année 2018-20019, 132 séminaires nationaux ont été organisés dans le cadre du PNF pour 17 968 stagiaires, représentant 308 jours de formation, auxquels s’ajoutent les 93 séminaires MIN ASH et les 52 formations statutaires  ou d’adaptation à l’emploi réalisés à l’IH2EF.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 \2. Les PAF, construits à partir des priorités du PNF, s’adressent aux personnels d’encadrement chargés, sous l’autorité des recteurs, de concevoir et mettre en œuvre les actions de formations au plan académique et départemental.
 
@@ -6139,7 +5979,6 @@ L’offre de formation proposée aux personnels enseignants, d’éducation et d
 Le montant de 23 M€, en adéquation avec les dépenses exécutées au titre des actions de formation mises en place sur les derniers exercices budgétaires,  prend en compte la rationalisation des dépenses relatives à la formation des personnels enseignants du fait notamment de la diversification des modalités de formations (formations de proximité, formations hybrides ou à distance, webdiffusions…).
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 167 -->
 
 Par ailleurs, ces crédits financent les actions de formation récurrentes (dont l’éducation prioritaire pour 3,5 M€) mais également celles liées aux priorités ministérielles (trois jours de formation continue pour chaque enseignant adaptée aux besoins rencontrés dans sa classe) et aux réformes en cours : réforme du lycée et du baccalauréat (avec notamment la formation au numérique et aux sciences informatiques (NSI), nouvel enseignement de spécialité au lycée), réforme de la voie professionnelle, réforme de la formation professionnelle et notamment dispositions en matière d’orientation.
 
@@ -6175,7 +6014,6 @@ Les moyens correspondants sont inclus dans les dotations académiques. L’indem
 Aux termes de la circulaire n° 2017-050 du 15 mars 2017 sur l'amélioration du dispositif de remplacement, le référent académique remplacement désigné par le recteur est l'interlocuteur privilégié des chefs d'établissement. Les situations d'urgence lui sont signalées. Il s’agit de prévenir et mieux anticiper les absences des enseignants, mieux organiser leur remplacement et mieux informer les élèves et leur famille.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p168-t152 pages=168 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6239,7 +6077,6 @@ TOTAL 43 611
 [^30]: 30 104
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 169 -->
 
 (*) Uniquement personnels du programme second degré
 
@@ -6289,7 +6126,6 @@ Les inspecteurs académiques, inspecteurs pédagogiques régionaux (IA-IPR) trav
 Parmi les IEN ET-GT, figurent quelques IEN 1er degré rémunérés sur le programme 141 (8 en 2018) ; 12 IA-IPR relèvent du programme 214 en 2018-2019.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p170-t152 pages=170 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6341,7 +6177,6 @@ Poste adapté de courte durée : affectation prononcée pour une durée d’1 a
 Poste adapté de longue durée : affectation prononcée pour une durée de 4 ans renouvelable après examen médical de manière illimitée, pour exercer des fonctions exclusivement dans des services et établissements relevant de l’éducation nationale, de l'enseignement supérieur ou d’autres organismes.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 171 -->
 
 Dans les deux cas, l’affectation sur poste adapté est conditionnée à l’élaboration, par le fonctionnaire, d’un projet professionnel, avec l’appui des services académiques.
 
@@ -6368,7 +6203,6 @@ Ces partenariats reposent sur des personnels sollicités pour exercer des foncti
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PROGRAMME 141 -->
 
 # Enseignement scolaire public du second degré
 
@@ -6386,7 +6220,6 @@ Ces partenariats reposent sur des personnels sollicités pour exercer des foncti
 <!-- /sommaire -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Vie de l'élève Programme n° 230 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6411,7 +6244,6 @@ La mise en œuvre de l'éducation à la citoyenneté et la promotion de la sant�
 Le premier objectif du programme concerne la vie de l’élève à l’école, dans et en dehors de la classe. Dans le premier degré, elle est prise en charge par l’équipe des professeurs des écoles animée par le directeur. Dans les collèges et les lycées, elle mobilise les personnels d’éducation et concerne l’ensemble des personnels, sous la responsabilité du chef d’établissement. Afin d’attirer un plus grand nombre d’étudiants en ouvrant plus tôt l’expérience du métier d’enseignant, la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance instaure, dès la rentrée 2019, un parcours de pré-professionnalisation de trois ans à partir de la licence (L2) aux étudiants, notamment boursiers, ayant le projet de travailler dans le monde de l’éducation. Il permettra une entrée progressive dans le métier de professeur par un accompagnement et une prise de responsabilité adaptés.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Programme n° 230 Vie de l'élève 175 -->
 
 L’amélioration du climat scolaire dans les écoles et les établissements reste une priorité pour favoriser le bien-être des élèves et des adultes, améliorer les résultats scolaires, diminuer les problèmes de violence, de harcèlement, de discipline et de « décrochage » scolaire. Cette action peut s’appuyer sur le troisième domaine du socle commun de connaissances, de compétences et de culture, qui comporte des apprentissages comme la capacité à faire preuve de bienveillance et d’empathie et la responsabilité vis-à-vis d’autrui. Dès l’école maternelle, le respect de soi et des autres, le dialogue et la capacité à débattre, qui s’acquièrent chaque jour, en classe, dans le cadre des enseignements, permettent de comprendre et de vivre, à l’échelle de l’école, les principes et les valeurs de la République.
 
@@ -6432,7 +6264,6 @@ En énonçant que l’État protège la liberté de conscience des élèves, la 
 La participation active à la vie sociale et démocratique de la classe et de l’établissement, au sein du conseil de vie collégienne (CVC), du conseil de vie lycéenne (CVL) ou de l’association sportive, prépare les élèves aux enjeux d’une société démocratique. Le CVL doit être réuni avant chaque séance ordinaire du conseil d’administration et consulté lors de l’élaboration du règlement intérieur et sur la définition des principes généraux d’organisation des études et du temps scolaire. La représentation paritaire des élus aux conseils académiques et au conseil national de la vie lycéenne, depuis les élections de l'automne 2018, soutient la dynamique de l’égalité entre les filles et les garçons. Elle est encouragée pour les représentants des collégiens (élus ou désignés) au CVC, qui formulent des propositions, notamment sur la mise en œuvre des parcours éducatifs et sur les actions visant à améliorer le bien-être des élèves et à promouvoir les pratiques participatives. L’éducation au développement durable mobilise particulièrement les élèves délégués ou élus, notamment dans le cadre de la démarche de labellisation de leur école ou de leur établissement.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Vie de l'élève Programme n° 230 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Le second objectif du programme 230, « promouvoir la santé des élèves et contribuer à améliorer leur qualité de vie », concerne particulièrement la politique éducative, sociale et de santé conduite dans les écoles et les établissements en faveur des élèves.  Elle est menée en cohérence avec les autres volets de l’action gouvernementale, tels que la politique de santé publique, les politiques sociales et familiales, la politique de la ville, la prévention de la radicalisation. Les conventions de partenariat entre les rectorats et les agences régionales de santé (ARS) précisent les priorités et les modalités d'actions adaptées aux spécificités des territoires. Cet objectif rend compte également des aides aux élèves en situation de handicap visant à favoriser leur inclusion scolaire et à améliorer leur qualité de vie.
 
@@ -6447,7 +6278,6 @@ Le service public d'éducation doit veiller à l'inclusion scolaire de tous les 
 Afin que l'école devienne pleinement inclusive, un ensemble de mesures sont prises pour permettre le saut qualitatif de grande ampleur nécessaire, notamment en termes d’amélioration de l'accompagnement des élèves en situation de handicap, conformément à la loi du 26 juillet 2019 pour une école de la confiance. La proximité et la réactivité prévaudront dans l’organisation de cet accompagnement qui doit viser le développement de l’autonomie de chaque élève. La généralisation progressive de pôles inclusifs d’accompagnement localisé (PIAL) s’accompagne, depuis la rentrée 2019, de la création d’un service de gestion dédié aux accompagnants dans les directions départementales des services de l’éducation nationale (DSDEN) et les rectorats. Par ailleurs, dans chaque département, une cellule est mise en place de juin à octobre, avec l’objectif d’apporter aux familles une réponse dans un délai de 24 heures. Plusieurs entretiens d’accueil sont organisés entre la famille, l’enseignant, l’accompagnant de l’élève en situation de handicap (AESH) et le directeur d’école ou le chef d’établissement, au plus près de la rentrée scolaire.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Programme n° 230 Vie de l'élève 177 -->
 
 La professionnalisation du métier d’accompagnant d’élèves en situation de handicap (AESH) se traduit par la généralisation du recrutement de ces personnels sur la base d’un contrat de droit public de trois ans, renouvelable une fois, avant la signature d’un contrat à durée indéterminée (CDI) pour ceux qui le souhaitent. Au-delà d’une formation d'adaptation à l'emploi d'au moins 60 heures, désormais garantie, la reconnaissance de l’appartenance des AESH à la communauté éducative se traduira notamment par une augmentation de leur temps de travail moyen, un accès au plan de formation continue académique et à la plateforme numérique nationale Cap école inclusive.
 
@@ -6494,7 +6324,6 @@ Le « Plan mercredi » vise à mieux articuler les temps scolaires, périscola
 - Décret n° 2018-666 du 27 juillet 2018 modifiant le décret n° 2014-724 du 27 juin 2014 relatif aux conditions de recrutement et d’emploi des accompagnants des élèves en situation de handicap ;
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Vie de l'élève Programme n° 230 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 - Décret n° 2017-642 du 26 avril 2017 relatif à la parité femmes-hommes parmi les représentants des lycéens aux conseils national et académiques de la vie lycéenne ;
 
@@ -6553,7 +6382,6 @@ Le « Plan mercredi » vise à mieux articuler les temps scolaires, périscola
 - Circulaire interministérielle n° 2015-153 du 16 septembre 2015 : partenariat renforcé entre l’autorité judiciaire et les services du ministère chargé de l’éducation nationale ;
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Programme n° 230 Vie de l'élève 179 -->
 
 - Circulaire n° 2015-127 du 3 août 2015 : examens et concours de l’enseignement scolaire – organisation pour les candidats présentant un handicap ;
 
@@ -6612,7 +6440,6 @@ Au sein de chaque académie, les établissements publics locaux d’enseignement
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Vie de l'élève Programme n° 230 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Source : MENJ-DEPP-DGESCO, base statistiques des agents (BSA).
 
@@ -6657,7 +6484,6 @@ L’ensemble des effectifs ont été réactualisés à partir de la base statist
 ### INDICATEUR Taux de couverture des prescriptions des commissions des droits et de l'autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 181 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6688,7 +6514,6 @@ L’indicateur relatif à la participation des lycéens aux élections des conse
 Les instances de représentation et d’expression, tels les délégués de classe, les conseils de vie collégienne, ainsi que les instances lycéennes, favorisent l’acquisition de valeurs civiques pour permettre aux élèves de devenir des acteurs responsables de notre démocratie. Elles contribuent à l’amélioration du climat scolaire.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Vie de l'élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Taux d'absentéisme des élèves
 
@@ -6733,7 +6558,6 @@ Lorsque le défaut d’assiduité de l’élève est persistant, différentes ac
 Les référents « décrochage scolaire », nommés dans les établissements du second degré à fort taux d’absentéisme et de « décrochage », poursuivent leur action, en étroite liaison avec les réseaux académiques FOQUALE (Formation qualification emploi), qui s’intègrent dans le travail partenarial constitué autour des plates-formes de suivi et d’appui aux décrocheurs (PSAD), sur les trois champs de la prévention, de l’intervention et de la remédiation.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 183 -->
 
 ### INDICATEUR Proportion d'actes de violence grave signalés
 
@@ -6776,7 +6600,6 @@ L’éducation au respect d’autrui, à la citoyenneté et à la culture civiqu
 Les équipes d’établissement qui s’engagent dans une démarche globale d’amélioration du climat scolaire peuvent fonder leur action sur un diagnostic établi à l’issue d’une enquête locale de climat scolaire. Les équipes académiques dédiées au climat scolaire les accompagnent dans la mise en place de cette enquête. La relation pédagogique et éducative instaurée entre professionnels et élèves contribue à la qualité du climat scolaire, ainsi que les démarches pédagogiques qui permettent d’assurer l’engagement, l’implication et la responsabilisation de l’élève, de donner sens aux apprentissages et de favoriser des interactions positives entre les élèves. La lutte contre le cyber-harcèlement et contre les violences à caractère sexuel et sexiste reste une priorité et fait l’objet d'actions de prévention ciblées.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Vie de l'élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Les équipes mobiles de sécurité (EMS) interviennent dans la prévention et la gestion des situations de crise, en appui aux établissements concernés, principalement ceux qui concentrent une part importante des actes de violence grave et dans lesquels sont affectés 500 assistants de prévention et de sécurité (APS). Les chefs d’établissement sont formés à la prévention et à la gestion des crises.
 
@@ -6825,7 +6648,6 @@ La charte des droits des lycéens, élaborée par le CNVL, doit être remise à 
 Les chefs d’établissement, qui doivent réunir le conseil de vie lycéenne avant chaque séance du conseil d’administration, renforcent la légitimité de cette instance par des réunions fréquentes (au minimum trois fois par année scolaire).
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 185 -->
 
 La participation des élus lycéens dans les instances où ils siègent doit être encouragée (rattrapage des cours manqués facilité par les enseignants) et valorisée, en les associant à la préparation des temps forts de l’établissement, en particulier lors des semaines de l’engagement qui précèdent les élections au CVL, et par diverses interventions  : auprès des élèves de 3e : lors des journées de prérentrée, pour présenter aux enseignants le fonctionnement des instances de la vie lycéenne et leurs projets.
 
@@ -6846,7 +6668,6 @@ La mise en place du parcours « santé-accueil-éducation », prévue par le p
 Le premier indicateur mesure la « proportion d’élèves des écoles en éducation prioritaire ayant bénéficié d’une visite médicale dans leur 6e année », l’identification rapide par un médecin des troubles de la santé susceptibles d’entraver la scolarité de l’élève dans les classes élémentaires apparaissant particulièrement nécessaire en éducation prioritaire. Les familles sont aussitôt informées des constatations médicales dont il est nécessaire qu’elles aient connaissance pour la préservation de la santé de leurs enfants. Les deux sous-indicateurs mesurent les taux de réalisation des visites médicales de la 6e année, d'une part pour les élèves des réseaux d’éducation prioritaire renforcés (REP+), d'autre part pour ceux des réseaux d’éducation prioritaire (REP). En application de la loi n° 2019-791 du 26 juillet 2019, au cours de la sixième année, une visite permettant en particulier un dépistage des troubles spécifiques du langage et des apprentissages est organisée.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Vie de l'élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Le deuxième indicateur mesure la qualité de vie perçue des élèves de classes de 3 e, à partir de plusieurs sous-indicateurs. Le premier reflète un niveau global de satisfaction de vie. L’OCDE a choisi cet indicateur parmi les onze critères retenus pour calculer son indice « vivre mieux », qui mesure et compare les conditions de vie dans ses trente-quatre États membres. Les autres sont plus directement liés à l’école : goût pour l’école, perception des exigences scolaires et perception de brimades. Une mesure comparative entre élèves valides et élèves se déclarant handicapés est présentée sur la satisfaction globale de vie et les brimades déclarées.
 
@@ -6888,7 +6709,6 @@ La visite médicale dans la 6e année de l’enfant, qui permet notamment de rep
 La gouvernance de la politique éducative sociale et de santé, à tous les échelons du système éducatif, les missions et les moyens des personnels de santé alloués aux académies, le travail partagé à construire avec les personnels de la protection maternelle et infantile et les professionnels de santé libéraux, dans le cadre de la mise en place du parcours « santé-accueil-éducation », contribuent à améliorer le repérage et la prise en charge précoces des troubles et maladies de l’enfant.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 187 -->
 
 ### INDICATEUR Qualité de vie perçue des élèves de troisième
 
@@ -6934,7 +6754,6 @@ Les valeurs de réalisation de 2018 correspondent aux données de l'enquête qua
 Les prévisions pour 2019 correspondent aux données de réalisation de 2018, les prévisions pour 2020 sont établies en référence à la prochaine enquête spécifique « France » de 2020.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Vie de l'élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -6964,7 +6783,6 @@ La priorité ministérielle de la lutte contre le harcèlement et le renforcemen
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 189 -->
 
 Précisions méthodologiques
 
@@ -6997,14 +6815,12 @@ La généralisation progressive des PIAL, ainsi que la création, depuis la rent
 L'augmentation continue des prescriptions d'aide humaine par les CDAPH (+13,4 % entre le 30 juin 2018 et le 1 er juin 2019) nécessite de poursuivre l'effort engagé ces dernières années. Ainsi, jusqu’à 4 000 ETP pourront être créés d’ici fin 2020. Par ailleurs, dès la rentrée 2019, les 29 000 contrats aidés correspondant à des personnels restant en activité au titre de la mission d'auxiliaire de vie scolaire (AVS) sont transformés en 16 571 ETP d'AESH, les personnels étant recrutés sur un contrat de trois ans.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Vie de l'élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 La rénovation progressive du dispositif d'accompagnement, par une approche plus globale et mieux ajustée aux besoins spécifiques de chaque élève, et la poursuite de l’augmentation des moyens humains, contribueront à améliorer la couverture des prescriptions d’aide humaine. Les prévisions du taux de couverture de ces prescriptions sont fixées conformément à la trajectoire indicative de 94 % pour 2019 et de 95 % pour 2020.
 
 La mise à disposition de matériels pédagogiques adaptés, après avis de la CDAPH, contribue également à l’amélioration de la qualité de vie à l’école d’élèves en situation de handicap. Le ministère de l’éducation nationale et de la jeunesse soutient le développement de nombreuses ressources numériques adaptées, accessibles aux élèves à besoins spécifiques et couvrant les divers champs du handicap, notamment dans le cadre du programme investissements d’avenir (PIA). La rénovation du dispositif d'accompagnement doit également permettre d’améliorer progressivement la couverture des notifications de matériels pédagogiques adaptés (80 % en 2018). A court terme, les prévisions du taux de couverture sont cependant ajustées à 83 % pour 2019 et à 86 % pour 2020.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 230 Vie de l'élève 191 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7039,7 +6855,6 @@ La mise à disposition de matériels pédagogiques adaptés, après avis de la C
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Vie de l'élève Programme n° 230 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -7072,7 +6887,6 @@ La mise à disposition de matériels pédagogiques adaptés, après avis de la C
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 230 Vie de l'élève 193 -->
 
 <!-- tableau id=p193-t226 pages=193 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -7093,7 +6907,6 @@ La mise à disposition de matériels pédagogiques adaptés, après avis de la C
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Vie de l'élève Programme n° 230 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -7130,7 +6943,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 195 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7169,7 +6981,6 @@ SUBVENTIONS AUX OPÉRATEURS
 Les crédits transférés à l’Agence de services et de paiement (ASP), soit 94,1 M€, recouvrent les subventions au titre des contrats aidés (26,2 M€), du fonds de soutien au développement des activités périscolaires dans 1 er degré (57,1 M€), des volontaires au service civique (10,8 M€).
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -7210,7 +7021,6 @@ Les sorties d’enseignants stagiaires (345 ETP) correspondent à la titularisat
 Le nombre de recrutements de CPE stagiaires prévu à la rentrée scolaire 2020 est de 345 ETP.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 197 -->
 
 Les entrées dans la catégorie « personnels d’accompagnement » (746 ETP) correspondent aux recrutements de personnels médico-sociaux et aux prises de fonctions des anciens CPE stagiaires qui auront achevé leur année de formation dans les Instituts Nationaux Supérieurs du Professorat et de l’Education (INSPE) au 31 août 2020.
 
@@ -7260,7 +7070,6 @@ Les effectifs sont stables à la rentrée scolaire 2020 (schéma d’emplois de 
 Par convention, les personnels de ce programme affectés dans les établissements scolaires – qui ne font pas partie des opérateurs de l’Etat – sont comptabilisés parmi les effectifs affectés en services déconcentrés.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p198-t174 pages=198 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -7306,7 +7115,6 @@ Cette variation s’explique principalement par :
 - un réajustement du socle au titre de la prévision d’exécution 2019 de 23,45 M€.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 199 -->
 
 REMUNERATIONS HORS CONTRIBUTIONS ET COTISATIONS EMPLOYEURS et HORS PRESTATIONS ET ACTION SOCIALES
 
@@ -7361,7 +7169,6 @@ Indemnités : 103,8 M€ (hors cotisations employeurs) se répartissant principa
 - le montant des autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) s’élève à 80,2 M€.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -7396,7 +7203,6 @@ La ligne « Autres variations des dépenses de personnel » correspond au plan
 L’hypothèse retenue dans le cadre de l’élaboration du PLF 2020 est celle d’un GVT solde s’élevant à 8,6 M€ hors CAS correspondant à 0,4 % de la masse salariale du programme. Le GVT positif (17,2 M€, soit 0,8  % de la masse salariale du programme) est compensé pour partie par le différentiel de rémunération entre les sortants et les entrants (GVT négatif pour un montant de -8,6 M€, soit 0,4 % de la masse salariale du programme).
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 201 -->
 
 <!-- tableau id=p201-t136 pages=201 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -7436,7 +7242,6 @@ Elle permettra de financer la poursuite de la mise en œuvre des mesures de reva
 Par ailleurs, sur trois années scolaires (2018-2019, 2019-2020 et 2020-2021), l’indemnité de sujétions en REP+ est progressivement revalorisée de 3 000 € nets annuels. Après deux revalorisations en 2018-2019 puis 2019-2020, les personnels concernés bénéficieront d'une nouvelle revalorisation sur l’année scolaire 2020-2021.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -7474,7 +7279,6 @@ Par ailleurs, sur trois années scolaires (2018-2019, 2019-2020 et 2020-2021), l
 L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion, ce qui se traduit chaque année par un différentiel de la consommation en AE et CP dont le volume n’est pas prévisible mais qui reste très marginal.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 203 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7500,7 +7304,6 @@ Les conditions d’un climat scolaire serein et confiant doivent être instauré
 Les démarches mises en place dans la classe et dans toutes les activités proposées sur les temps hors classe, telle la réalisation d’un projet dans une approche coopérative, peuvent aider les élèves à donner du sens à ce qu’ils étudient, dans le cadre des enseignements disciplinaires et de l’enseignement moral et civique (EMC) ; les programmes de l’EMC, dont les objectifs ont été recentrés autour du respect d’autrui et de la culture civique, soulignent l’importance des démarches de coopération et de mutualisation entre élèves.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La relation pédagogique et éducative instaurée par les professionnels contribue également à la qualité du climat scolaire. Les équipes des écoles et des établissements qui souhaitent mettre en place une enquête locale de climat scolaire, afin d’établir un diagnostic et de définir une stratégie et un plan d’action partagés sont accompagnées par les groupes académiques « climat scolaire ». La mission ministérielle chargée de la prévention et de la lutte contre les violences en milieu scolaire, au sein de la direction générale de l’enseignement scolaire (DGESCO), apporte son expertise dans la mise en œuvre des objectifs de ces groupes définis par le recteur.
 
@@ -7515,7 +7318,6 @@ Au titre de la protection de l’enfance et de la sécurité, l’éducation nat
 Un partenariat renforcé entre l’autorité judiciaire et les services de l’éducation nationale a été mis en place depuis la rentrée 2015, pour mieux assurer la protection des élèves mineurs à l’encontre de faits portant atteinte à leur intégrité physique ou morale. La transmission d’informations, entre les référents « justice » auprès des recteurs et les magistrats référents « éducation nationale » auprès de chaque parquet, intervient dans le cadre fixé par la loi n° 2016-457 du 14 avril 2016 relative à l’information de l’administration par l’autorité judiciaire et à la protection des mineurs.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 205 -->
 
 <!-- tableau id=p205-t152 pages=205 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7555,7 +7357,6 @@ Frais de déplacement : 200 000 € (conseillers principaux d'éducation, assi
 Cf. coûts synthétiques transversaux.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DEPENSES D’INTERVENTION
 
@@ -7586,7 +7387,6 @@ L’organisme d’accueil doit servir aux volontaires une prestation nécessaire
 L’État prend en charge la rémunération des maîtres d’internat et des surveillants d’externat mis à disposition par la collectivité de Polynésie française, conformément à la convention entre l’État et la Polynésie française du 22 octobre 2016 relative à l’éducation. Pour 2020, cet engagement est programmé pour un montant de 4 600 000 €.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 207 -->
 
 ### Subventions versées aux EPLE au titre de la vie collégienne et lycéenne : 3 520 000 €
 
@@ -7623,7 +7423,6 @@ FONDS DE CONCOURS ET ATTRIBUTION DE PRODUITS
 S’agissant du hors titre 2, la prévision correspond aux crédits attendus de l’Agence du service civique au titre de la formation civique et citoyenne des volontaires en service civique.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 02 8,6%
 
@@ -7651,7 +7450,6 @@ L’éducation à l’alimentation est inscrite dans le code de l’éducation (
 L’éducation à la sexualité relève de l’article L. 312-16 du code de l’éducation. La circulaire n° 2018-111 du 12 septembre 2018 et des ressources en ligne sur Eduscol orientent sa mise en œuvre dans les écoles et EPLE (https://eduscol.education.fr/pid23366/education-a-la-sexualite.html ). Un comité national de pilotage « éducation à la sexualité » a été créé en 2013 ; il a pour mission de concevoir les  parcours de formation en éducation à la sexualité ainsi que de suivre la mise en œuvre du dispositif en académie par les équipes de pilotage désignées par les recteurs. A la rentrée 2019, un vademecum « éducation à la sexualité dans le premier degré » sera diffusé aux écoles et un vademecum « éducation à la sexualité dans le second degré » sera diffusé aux établissements.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 209 -->
 
 La promotion de la santé s’inscrit enfin dans le cadre de programmes validés scientifiquement, réalisés par une communauté enseignante et de santé formée à la question du développement des compétences psychosociales, et comprenant des ressources pédagogiques. Ces programmes sont adaptés au besoin du public cible et mis en œuvre dans le cadre des comités d’éducation à la santé et à la citoyenneté (CESC). L’éducation nationale impulse ainsi des politiques éducatives globales de prévention des conduites à risques et participe à des expérimentations pilotes de programmes de prévention des conduites addictives sur différents territoires, en partenariat notamment avec la mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA). Des ressources, outils et informations concernant ces programmes (Unplugged, Good Behaviour Game, Assist, Tabado, « Jouer à débattre », MAAD et MAAD Digital) sont disponibles en ligne sur le portail Eduscol (https://eduscol.education.fr/cid46870/prevention-des-conduites-addictives.html).
 
@@ -7674,7 +7472,6 @@ Afin de donner des repères indispensables aux élèves comme aux adultes, le mi
 - documents relatifs à la prévention des conduites addictives.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p210-t152 pages=210 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7722,7 +7519,6 @@ Ainsi, en 2020, il est prévu de verser aux collectivités qui continuent de pre
 La réussite des élèves en situation de handicap passe notamment par l’amélioration de leur qualité de vie à l’école. Chaque projet d’école ou d’établissement doit consacrer un volet à l’inclusion scolaire de ces élèves.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 211 -->
 
 Pour faciliter cette inclusion et développer leur autonomie, ces élèves bénéficient d’aides adaptées à leurs besoins, qu’ils soient scolarisés en classe ordinaire ou, pour tout ou partie du temps scolaire, dans une unité localisée d’inclusion scolaire (ULIS école, ULIS collège ou lycée) de l’enseignement public ou privé sous contrat. Les établissements du second degré, afin d’améliorer la qualité de leur démarche inclusive, peuvent s’appuyer sur  l’outil d’auto-évaluation Qualinclus, qui prend en compte la relation aux parents de ces élèves et la coopération avec les partenaires.
 
@@ -7747,7 +7543,6 @@ Le projet personnalisé de scolarisation (PPS), ainsi que les références et no
 En 2018-2019, 338 000 élèves en situation de handicap bénéficiant d’un projet personnalisé de scolarisation (PPS) étaient scolarisés dans l’enseignement public et privé sous contrat, contre 225 563 élèves en 2012-2013, 186 000 élèves étant scolarisés dans le premier degré et 152 000 élèves dans le second degré.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Par ailleurs, sur 83 000 jeunes malades ou en situation de handicap accueillis et scolarisés en 2018-2019 dans des structures médico-sociales ou hospitalières, 80 100 l’ont été de manière durable (23 % à temps plein, 65 % à temps partiel et 12 % bénéficiant aussi d’une scolarité partielle dans une structure de l’éducation nationale).
 
@@ -7764,7 +7559,6 @@ La généralisation progressive des PIAL, ainsi que la création, depuis la rent
 Pour ce qui concerne l’attribution d’équipement, du matériel pédagogique adapté est mis à la disposition des élèves, après avis de la commission des droits et de l’autonomie (CDAPH) au sein des maisons départementales des personnes handicapées (MDPH). Le ministère de l’éducation nationale et de la jeunesse soutient par ailleurs le développement de nombreuses ressources numériques adaptées, accessibles aux élèves à besoins spécifiques et couvrant les divers champs du handicap, notamment dans le cadre du programme d’investissements d’avenir (PIA).
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 213 -->
 
 <!-- tableau id=p213-t152 pages=213 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7807,7 +7601,6 @@ La dotation en crédits de formation est prévue à hauteur de 8 219 408 € en
 Les dépenses de formation sont également constituées de dépenses de rémunération (prestations des formateurs), prises en charge sur le titre 2, et de dépenses de fonctionnement (fournitures, documentation, location de salles et de matériels, déplacements).
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Frais de déplacement : 1 323 099 €
 
@@ -7845,7 +7638,6 @@ L’école a vocation de permettre la réussite de tous les élèves quelles que
 Le service social en faveur des élèves (SSFE), service social spécialisé de l’éducation nationale, composé de 2  845 personnes physiques en novembre 2018, est assuré par des assistants de service social et des conseillers techniques auprès des autorités académiques (recteur et IA-DASEN). Ce service contribue à la mise en œuvre de la politique éducative sociale et de santé du ministère. Son action s’exerce en articulation et en cohérence avec l’ensemble des politiques sociales, familiales et de santé, notamment dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté, mais également en cohérence avec les stratégies nationales de soutien à la parentalité et de protection de l’enfance, dont l’éducation nationale est un acteur essentiel. Elle s’inscrit dans le cadre d’un partenariat étroit avec les services de l’Etat, les collectivités territoriales et les autres acteurs de l’environnement social des élèves et de leur famille.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 215 -->
 
 Le champ d'intervention du service social en faveur des élèves concerne en premier lieu l'ensemble des élèves scolarisés dans les établissements publics d'enseignement. En fonction des priorités nationales et académiques et des moyens alloués, les recteurs d'académie déploient progressivement les personnels sociaux de l'éducation nationale exerçant leurs missions dans les écoles situées dans les réseaux d'éducation prioritaire qui rencontrent les plus importantes difficultés sociales (Rep+), prioritairement en cycle 3, sous forme de conseil social ou d'intervention sociale.
 
@@ -7880,7 +7672,6 @@ Afin de favoriser la scolarité en internat, le montant de la prime d’internat
 L’éducation nationale contribue activement à l’engagement « Garantir au quotidien les droits fondamentaux des enfants » de la stratégie interministérielle de prévention et de lutte contre la pauvreté 2018-2022 en luttant contre les inégalités sociales par la distribution de petits-déjeuners auprès des élèves du premier degré dans les territoires les plus fragilisés. Expérimenté dans 26 départements au premier semestre 2019, le dispositif « Petits déjeuners » a été étendu à tous les départements à compter de la rentrée 2019.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p216-t152 pages=216 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7923,7 +7714,6 @@ A compter de la rentrée 2020, afin d'apporter un appui accru aux boursiers les 
 La bourse au mérite, complément de la bourse de lycée, est attribuée de droit pour les mentions « bien » et « très bien » au DNB. Son montant varie en fonction de l’échelon de la bourse, de 402 € à l’échelon 1 à 1 002 € à l’échelon 6.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 217 -->
 
 Les crédits prévus pour 2020 pour l’ensemble de ces dispositifs de bourses s’élèvent à 701 977 786 € et prennent en compte :
 
@@ -7967,7 +7757,6 @@ L’internat est un puissant vecteur de réduction des inégalités sociales et 
 A la rentrée 2018, les 1 531 internats publics (pour 60 % rattachés à un lycée d’enseignement général et technologique, 25 % à un lycée professionnel et 15 % à un collège) proposaient 221 290 places.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le taux d’occupation national est de 82 % et variable selon les territoires et les niveaux scolaires. Les cofinancements apportés ces dernières années aux départements et régions par le programme d’investissements d’avenir ont permis de réhabiliter ou de créer près de 13 000 places supplémentaires.
 
@@ -8008,7 +7797,6 @@ Les établissements du premier et du second degré qui restent à la charge de l
 La hausse de la dotation pour 2020 des frais de fonctionnement des établissements à la charge de l’Etat s’explique essentiellement par l’accroissement des effectifs de Mayotte.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 219 -->
 
 ### Internats : 4 925 000 €
 
@@ -8040,7 +7828,6 @@ Des subventions sont également allouées aux associations qui complètent l’a
 Le sport scolaire joue un rôle essentiel dans l’accès des jeunes à la pratique volontaire des activités physiques, sportives et artistiques, et à la vie associative. Plus d’une centaine d’activités sportives sont proposées par les associations sportives scolaires – facultatives dans les écoles, obligatoires dans les collèges et les lycées – en complément des heures d’éducation physique et sportive. Elles sont présentées lors de la journée du sport scolaire organisée chaque année en septembre, dans le cadre de la « Semaine européenne du sport ». Les associations sportives sont fédérées et organisées par l’Union sportive de l’enseignement du premier degré (USEP) et l’Union nationale du sport scolaire (UNSS) du second degré, qui est aujourd’hui la troisième fédération sportive nationale. Les deux unions nationales, qui reçoivent des subventions annuelles du ministère chargé de l’éducation nationale et du ministère chargé des sports, ont signé, en novembre 2017, une convention afin de favoriser leur reconnaissance institutionnelle et développer leurs offres de pratiques, notamment pour favoriser la continuité école-collège.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Par ailleurs, le partenariat entre le ministère chargé de l’éducation nationale, le ministère chargé des sports, les fédérations sportives scolaires et l’ensemble du mouvement sportif s’est étoffé en 2018, dans la perspective de l’organisation des Jeux olympiques et paralympiques à Paris avec la création d’un label « Génération 2024 »  : les écoles et établissements volontaires sollicitant ce label s’engagent, notamment, à développer des passerelles école / club et à passer des conventions avec les clubs sportifs locaux afin d’utiliser les installations sportives de l’école ou de l’établissement.
 
@@ -8070,7 +7857,6 @@ De nombreuses associations nationales ou locales, qui contribuent d’ores et d�
 A compter de la rentrée scolaire 2019, le dispositif « devoirs faits » sera étendu à tous les élèves de l’école primaire dans les départements ultra-marins. Les élèves volontaires pourront ainsi bénéficier d’une aide au travail personnel, après la classe Les élèves pourront approfondir les notions étudiées en classe, relevant des savoirs fondamentaux, dans l’objectif de 100 % de réussite à l’école primaire.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 221 -->
 
 ### « École ouverte » : 7 900 000 €
 
@@ -8101,7 +7887,6 @@ Seules peuvent en bénéficier les communes qui organisent la semaine scolaire d
 En 2020, une dotation de 57 067 140 € est prévue au titre du fonds. Le montant de la dotation pour 2020 prend en compte la possibilité offerte par le décret n° 2017-1108 du 27 juin 2017 d’adopter une organisation de la semaine scolaire sur quatre jours. Cette organisation devrait concerner environ 85 % des élèves à la rentrée 2019.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’aide forfaitaire pour les communes est calculée en fonction du nombre d’élèves éligibles dans les écoles publiques ou privées sous contrat avec la grille suivante :
 
@@ -8128,7 +7913,6 @@ En 2020, les CPO de onze associations, qui seront arrivées à échéance en 201
 Cette dotation permet entre autres d’assurer un appui financier plus ponctuel à diverses associations ou établissements dont les actions s’inscrivent dans les objectifs des politiques publiques conduites par le ministère.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 223 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -8149,7 +7933,6 @@ Cette dotation permet entre autres d’assurer un appui financier plus ponctuel 
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PROGRAMME 230 -->
 
 # Vie de l'élève
 
@@ -8167,7 +7950,6 @@ Cette dotation permet entre autres d’assurer un appui financier plus ponctuel 
 <!-- /sommaire -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -8190,7 +7972,6 @@ Comme annoncé par le Président de la République lors des assises nationales d
 L’école primaire s’organise en trois cycles : le cycle 1, cycle des apprentissages premiers (maternelle), le cycle 2, cycle des apprentissages fondamentaux (CP, CE1, CE2), et le cycle 3, cycle de consolidation (CM1, CM2, 6ème), qui constitue un levier déterminant pour renforcer la cohérence éducative entre l’école et le collège et favoriser la continuité des apprentissages.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés PRÉSENTATION STRATÉGIQUE Programme n° 139 227 -->
 
 S’agissant de l’objectif n°1 du programme, « Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun au terme de la scolarité primaire », l’une des finalités est que tous les élèves maîtrisent les principales composantes du domaine 1 « les langages pour penser et communiquer » du socle commun en fin de CE2 et en fin de 6ème.
 
@@ -8213,7 +7994,6 @@ La réussite scolaire de tous les élèves nécessite également que le collège
 Les dispositifs qui permettent aux élèves de choisir leur orientation plutôt que de la subir et d’accompagner la transition entre l’école et le collège ont été maintenus et développés depuis la rentrée 2017. Le « parcours Avenir », individualisé, offre des actions différenciées selon les profils et aspirations des élèves. La spécialisation progressive en lycée et les passerelles entre les voies et spécialités sont favorisées. A partir de la rentrée 2019, pour aider les lycéens à faire des choix éclairés en fonction de leurs ambitions, de leurs goûts et de leurs talents, et à s’informer sur les métiers et les formations, 54 heures annuelles sont dédiées à l’orientation de la seconde à la terminale.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Au sein de l’objectif n° 3 du programme, « Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire », les indicateurs correspondent très largement à ceux de l’objectif n° 2 du programme 141« Enseignement scolaire public du second degré ». Cet objectif passe par une transformation et une valorisation de la voie professionnelle à la rentrée 2019 pour former aux métiers de demain et en faire une voie d’excellence attractive, ce qui constitue une priorité du Gouvernement. Trois objectifs sont poursuivis pour favoriser l’épanouissement des élèves : un meilleur accompagnement, une meilleure orientation et plus d’opportunités. Trois leviers sont retenus pour renforcer la voie professionnelle : créer des campus d’excellence, proposer des formations de pointe aux métiers de demain, favoriser l’innovation pédagogique et les parcours en apprentissage.
 
@@ -8236,7 +8016,6 @@ Entre le PAP 2019 et le PAP 2020, le nombre d’indicateurs et de sous-indicateu
 À la rentrée 2018, environ 17 % des élèves sont scolarisés dans l’enseignement privé sous contrat, soit un peu plus de 2 millions d’élèves (13 % des élèves du premier degré et 21 % des élèves du second degré), au sein de 4 714 écoles et 2 896 établissements du second degré sous contrat y compris post-bac.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés PRÉSENTATION STRATÉGIQUE Programme n° 139 229 -->
 
 L’enseignement privé sous contrat regroupe essentiellement des établissements gérés par des associations régies par la loi de 1901 ; environ 94 % de ces établissements sont catholiques. Les autres sont soit confessionnels (juifs, protestants ou musulmans), soit laïques, et comprennent également des établissements d’enseignement des langues régionales ou des établissements d’enseignement adapté.
 
@@ -8288,7 +8067,6 @@ Les principaux partenaires et co-financeurs sont :
 - les familles (versement éventuel d’une contribution, pour couvrir les frais afférents à l’enseignement religieux et à l’exercice du culte ainsi que pour le règlement des annuités correspondant à l’amortissement des bâtiments scolaires et administratifs affectés aux classes sous contrat, pour l’acquisition du matériel d’équipement scientifique, scolaire ou sportif, ainsi que pour la constitution d’une provision pour grosses réparations de ces bâtiments) ;
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 - les associations qui, en tant que propriétaires des locaux, assurent la construction, les réparations et l’équipement.
 
@@ -8335,7 +8113,6 @@ Consécutivement aux créations de l’académie de région Normandie et de l’
 - Code de l’éducation, livre IV, titre IV ;
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés PRÉSENTATION STRATÉGIQUE Programme n° 139 231 -->
 
 - Code de l’éducation, livre IX, titre 1er, chapitres III bis et IV ;
 
@@ -8392,7 +8169,6 @@ Consécutivement aux créations de l’académie de région Normandie et de l’
 - Arrêté du 21 novembre 2018 relatif aux enseignements dispensés dans les formations sous statut scolaire préparant au baccalauréat professionnel ;
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 - Arrêté du 22 novembre 2018 modifiant l'arrêté du 1er août 2018 fixant la liste des campus des métiers et des qualifications établie au titre de l'appel à projets du 10 février 2017 ;
 
@@ -8449,7 +8225,6 @@ Consécutivement aux créations de l’académie de région Normandie et de l’
 - Arrêté du 3 avril 2015 fixant le règlement intérieur type des commissions consultatives mixtes des maîtres de l’enseignement privé sous contrat ;
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés PRÉSENTATION STRATÉGIQUE Programme n° 139 233 -->
 
 - Arrêté du 18 février 2015 fixant les programmes d’enseignement de l’école maternelle ;
 
@@ -8496,7 +8271,6 @@ Consécutivement aux créations de l’académie de région Normandie et de l’
 - Circulaire n° 2013-017 du 6 février 2013 relative à l’organisation du temps scolaire dans le premier degré et des activités pédagogiques complémentaires.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8533,7 +8307,6 @@ INDICATEUR Ecarts de pourcentages entre les jeunes en situation d'emploi 7 mois 
 ### INDICATEUR Nombre d'académies bénéficiant d'une dotation en personnels équilibrée
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 235 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8573,7 +8346,6 @@ Précisions méthodologiques
 Source des données  : MENJ – MESRI – DEPP
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Champ  : enseignement privé sous contrat, France Métropolitaine + DROM hors Mayotte
 
@@ -8619,7 +8391,6 @@ Afin de mettre en cohérence les évaluations triennales avec la mise en œuvre 
 L’évaluation standardisée actuelle de chaque niveau scolaire (CE1, CM2, troisième, dans cet ordre), réalisée tous les trois ans (comme pour PISA), est remplacée par une évaluation standardisée à la fin de chaque cycle soit CE2, sixième, troisième, et sera également triennale. Ainsi, cette évaluation rend compte non seulement de la mise en œuvre du « socle commun de connaissances, de compétences et de culture » mais aussi de la mise en place des nouveaux cycles, notamment du cycle 3 (CM1, CM2, sixième) qui reflète la continuité école-collège. Cette évaluation sera également limitée au domaine 1 et portera sur deux composantes du domaine « comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit » et « comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques  ». En conséquence, cette modification a entraîné une rupture de série consécutive au changement du niveau de l’évaluation (sixième au lieu de CM2) et du contenu de l’évaluation, rupture dont l’analyse tiendra compte. L’indicateur relatif à l’évaluation de fin de sixième est renseigné au RAP 2018 puis le sera au RAP 2021.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 237 -->
 
 La taille de l’échantillon permet de rendre les intervalles de confiance négligeables.
 
@@ -8662,7 +8433,6 @@ La réalisation 2018 se rapproche de la prévision 2018 actualisée (pour rappel
 Pour 2019, compte tenu des tendances observées les années précédentes, la prévision actualisée est identique à celle prévue au PAP 2019. De même, la prévision 2020, fixée en baisse par souci de cohérence avec la démarche volontariste retenue, suit la projection linéaire des tendances passées. Par un effet mécanique de la diminution du taux de redoublement du CP au CM2, « la proportion d’élèves venant du privé et entrant en sixième avec au moins un an de retard » suit cette même tendance globale, aboutissant à une cible 2020 de 4,5 %.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### OBJECTIF
 
@@ -8698,7 +8468,6 @@ Précisions méthodologiques
 Source des données  : MENJ – MESRI – DEPP
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 239 -->
 
 Champ  : enseignement privé sous contrat, France métropolitaine + DROM hors Mayotte
 
@@ -8740,7 +8509,6 @@ Précisions méthodologiques
 Source des données  : MENJ – MESRI – DEPP
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Champ  : enseignement privé sous contrat, France métropolitaine + DROM
 
@@ -8784,7 +8552,6 @@ La « proportion de garçons en terminale professionnelle des spécialités plu
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 241 -->
 
 Précisions méthodologiques
 
@@ -8821,7 +8588,6 @@ Pour 2019 et 2020, les actions mises en œuvre pour assurer la transition entre 
 Le « taux d'accès au baccalauréat professionnel des élèves de seconde professionnelle par la voie scolaire » reste stable entre 2017 (67,7 %) et 2018 (67,6 %) après avoir baissé de 0,6 point entre 2016 et 2017. La progression de 1,1 point du taux de réussite au baccalauréat en 2018 (82,6 %), appliquée à un nombre de candidats qui reste stable, ne permet néanmoins pas l’amélioration du taux d’accès au baccalauréat professionnel. Les données 2018 pour le «  taux d'accès au baccalauréat professionnel des élèves de seconde professionnelle par l’apprentissage » ne sont pas disponibles, leur mode de calcul faisant l’objet d’une réflexion de la part de la direction de l’évaluation, de la prospective et de la performance (DEPP).
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 La politique de valorisation de l’enseignement professionnel constitue une priorité ministérielle pour qu’il devienne une voie d’excellence. Elle s’articule autour de mesures déployées à travers l’accompagnement de l’entrée au lycée professionnel, la coordination des actions avec les collectivités territoriales (amélioration de la qualité de l’offre de formation, et mise en adéquation avec les besoins des élèves et des territoires), la création ou la rénovation de diplômes illustrant le savoir-faire à la française ou encore la mise en place de parcours progressifs (choix d’une famille de métiers en fin de 3ème, d’une spécialité en fin de seconde, et choix entre la poursuite d’étude ou l’insertion professionnelle en terminale) .
 
@@ -8856,7 +8622,6 @@ La proportion d’élèves entrant en troisième avec au moins un an de retard p
 La prévision actualisée pour 2019 et la prévision pour 2020 ont été calculées dans l’hypothèse d’une baisse continue compte tenu du fait que la réalisation 2018 a déjà dépassé la cible fixée pour 2020.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 243 -->
 
 ### OBJECTIF
 
@@ -8905,7 +8670,6 @@ Source des données  : MESRI-DGESIP-DGRI SIES et MENJ – MESRI – DEPP
 Champ  : bacheliers des établissements publics (y compris de ceux qui relèvent du ministère de l'agriculture) et privés sous contrat France métropolitaine + DROM.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Mode de calcul :
 
@@ -8968,7 +8732,6 @@ Source des données  :MENJ – MESRI – DEPP, MESRI – DGESIP – DGRI SIES.
 Champ  :public + privé sous contrat, France Métropolitaine + DROM.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 245 -->
 
 Mode de calcul  : ce taux est calculé comme suit : (bacheliers technologiques de la session N inscrits en IUT l'année N / N+1) x 100 / (bacheliers technologiques session N). L’exploitation des différentes sources comporte des risques de double-comptes.
 
@@ -9029,7 +8792,6 @@ Mode de collecte des données de base : les établissements scolaires interroge
 Mode de calcul : nombre de sortants de lycée en emploi (aidé ou non) rapporté à l'ensemble des sortants de lycée (hors poursuite d’étude et apprentissage), selon le plus haut diplôme obtenu (quelle que soit la dernière classe fréquentée), 7 mois après leur sortie du lycée. Ce taux d’emploi est redressé pour tenir compte des non-réponses.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 2) Taux d’emploi des 25-49 ans :
 
@@ -9070,7 +8832,6 @@ Toujours pour atteindre l’objectif général d’équité, l’institution vei
 - pourvoir au remplacement des enseignants momentanément absents afin de ne pas pénaliser les élèves, et pour ce faire, renforcer l’efficience de gestion du remplacement (cf. indicateur 4.2) ;
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 247 -->
 
 - assurer aux élèves des conditions d’enseignement comparables sur l’ensemble du territoire en garantissant une répartition équilibrée des moyens alloués aux académies et destinés au financement des maîtres de l’enseignement privé sous contrat (indicateur 4.3).
 
@@ -9112,7 +8873,6 @@ Sous-indicateurs 3, 6, 7 et 8 : les proportions d’élèves en situation de ha
 Le taux déjà important de prise en charge des élèves en ULIS école et en ULIS permet d’améliorer la qualité de la scolarisation des élèves concernés et de répondre aux attentes des familles. On observe une nette amélioration du taux de couverture des notifications pour l’année 2018 (86,7% en 2018 contre 84,9% en 2017). Le taux de couverture dans le 2nd degré, même s’il reste élevé, diminue de 1,3 point (à 84%) en 2018.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Les prévisions actualisées pour 2019 et les prévisions pour 2020 tiennent compte de ces facteurs tout en poursuivant l’objectif d’une amélioration par rapport à la dernière réalisation connue. Ainsi, la cible 2020 demeure volontariste afin que les progrès constatés soient amplifiés et consolidés en ancrant durablement le principe d’une école inclusive.
 
@@ -9155,7 +8915,6 @@ La capacité des établissements de l’enseignement privé à remplacer les ma�
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 249 -->
 
 Précisions méthodologiques
 
@@ -9190,7 +8949,6 @@ Au moment où elle est effectuée, cette répartition s’appuie très largement
 Au regard des réalisations 2017 et 2018 restées stables, la prévision 2019 est actualisée légèrement à la baisse par rapport à la prévision 2019 du PAP 2019 comme la prévision 2020 au regard de la cible 2020.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9237,7 +8995,6 @@ Au regard des réalisations 2017 et 2018 restées stables, la prévision 2019 es
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement privé du premier et du second degrés Programme n° 139 251 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -9282,7 +9039,6 @@ Au regard des réalisations 2017 et 2018 restées stables, la prévision 2019 es
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p252-t226 pages=252 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -9303,7 +9059,6 @@ Au regard des réalisations 2017 et 2018 restées stables, la prévision 2019 es
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 253 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9344,7 +9099,6 @@ Au regard des réalisations 2017 et 2018 restées stables, la prévision 2019 es
 Les données figurant dans la colonne "Effets des corrections techniques pour 2020" correspondent à des ajustements techniques des plafonds d'emplois des programmes demandés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH), ainsi qu'à la correction, à la marge, de la répartition entre catégorie d'emploi du plafond autorisé pour 2019.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p254-t176 pages=254 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -9383,7 +9137,6 @@ En 2020, l'évolution globale du plafond d'emplois résulte du schéma d'emplois
 La répartition du schéma d'emplois 2020 entre les 1er et 2nd  degré est indicative, le programme 139 étant commun aux deux degrés d'enseignement. Cette répartition sera ajustée en fonction des besoins.
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 255 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -9427,7 +9180,6 @@ La rubrique "Services régionaux" regroupe les effectifs pris en charge financi�
 Nombre d'apprentis pour l'année scolaire 2019-2020 :  0
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p256-t136 pages=256 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -9489,7 +9241,6 @@ Indemnités : 270,9 M€ (hors cotisations employeurs) se répartissant principa
 - indemnité compensatrice de la hausse de la CSG 40,8 M€ ;
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 257 -->
 
 - indemnités de tutorat : 7,2 M€ ;
 
@@ -9522,7 +9273,6 @@ Prestations familiales et sociales : 41,8 M€, se répartissant principalement
 - le montant des autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) s’élève à 16,1 M€.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -9559,7 +9309,6 @@ L’hypothèse retenue dans le cadre de l’élaboration du PLF 2020 est celle d
 Le GVT positif  est estimé à +110,7 M€ (hors CAS Pensions) et représente 1,6 % de la masse salariale du programme (hors CAS Pensions). Il est compensé pour partie par le différentiel de rémunération entre les sortants et les entrants  : le GVT négatif ; qui est estimé à –94,9 M€ (hors CAS Pensions), soit 1,4 % de la masse salariale du programme hors CAS Pensions).
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 259 -->
 
 <!-- tableau id=p259-t136 pages=259 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -9600,7 +9349,6 @@ Une enveloppe de 39,4 M€ est prévue pour l'ensemble des mesures de revalorisa
 Elle permettra de financer l’extension en année pleine du relèvement progressif du taux de promotion à la hors classe des professeurs des écoles à compter de la rentrée 2019, la poursuite de la mise en œuvre des mesures de revalorisation issues du protocole "Parcours professionnels, carrières et rémunérations" ainsi que les mesures RH accompagnant les pistes de réflexion ouvertes dans le cadre de l'agenda social 2019-2020.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -9636,7 +9384,6 @@ Elle permettra de financer l’extension en année pleine du relèvement progres
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 261 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -9668,7 +9415,6 @@ Depuis septembre 2015, le programme d’enseignement de l’école maternelle fi
 Les classes maternelles sont confiées, dans les classes sous contrat simple, à des maîtres agréés et dans les classes sous contrat d’association, à des maîtres contractuels : 10 403 personnes enseignent majoritairement à des élèves de classe pré-élémentaire.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p262-t152 pages=262 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9708,7 +9454,6 @@ L’évaluation du niveau de maîtrise des connaissances et compétences du socl
 Depuis la rentrée 2018, les acquis de tous les élèves entrant en CP et en CE1 sont évalués dans le cadre d’une évaluation repère nationale au mois de septembre. Les élèves de CP font également l’objet d’une évaluation repère supplémentaire à mi-parcours. Ces diagnostics permettent aux enseignants d’adapter leurs pratiques pédagogiques à leurs classes. Sont ainsi choisis les outils d’enseignement les plus adaptés pour amener chacun de leurs élèves à progresser et leur garantir ainsi l’acquisition des savoirs fondamentaux (lire, écrire, compter, respecter autrui).
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 263 -->
 
 L’ensemble des dispositifs d’accompagnement qui viennent en complément des enseignements obligatoires sont destinés à personnaliser les aides et les parcours des élèves et doivent être mobilisés pour consolider leurs apprentissages :
 
@@ -9748,7 +9493,6 @@ Les classes sont confiées à des maîtres agréés ou des contractuels selon la
 L’organisation des enseignements dans les classes de collège, définie par arrêté du 19 mai 2015 modifié, consiste à permettre à tous les élèves d’acquérir les savoirs fondamentaux et de développer les compétences indispensables à leur parcours de collégiens. Depuis la rentrée 2017, le cadre réglementaire de ces enseignements a été assoupli et l’offre scolaire enrichie selon les choix de chaque établissement pour mieux s’adapter aux profils de tous les élèves.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Tous les élèves du collège bénéficient de 26 heures d’enseignements obligatoires auxquelles peuvent s’ajouter des enseignements facultatifs à l’initiative de l’établissement.
 
@@ -9779,7 +9523,6 @@ L'offre en langues vivantes est ainsi enrichie :
 - à partir de la classe de 5ème, les établissements peuvent proposer un enseignement de latin et/ou de grec : jusqu’à 1 heure hebdomadaire en classe de 5ème, et jusqu’à 3 heures hebdomadaires en classes de 4ème et 3ème..
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 265 -->
 
 Enfin, les partenariats entre les établissements français et étrangers sont encouragés, et les projets menés par les élèves dans ce cadre sont reconnus et valorisés dans leur parcours (reconnaissance des acquis, prise en compte dans l'épreuve orale du diplôme national du brevet).
 
@@ -9804,7 +9547,6 @@ Pour permettre à tous les élèves d’acquérir les connaissances et compéten
 - le dispositif « devoirs faits » dans les établissements privés sous contrat, permet de proposer gratuitement aux collégiens volontaires de faire leurs devoirs avant de rentrer chez eux sur un temps d’étude accompagnée par des enseignants volontaires. Ce dispositif a vocation à être renforcé pour les élèves qui en ont le plus besoin.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Dans le cadre de leur « parcours Avenir », sont proposés à tous les élèves de la classe de 6ème à la classe de terminale des dispositifs de découverte du monde économique et professionnel et un soutien dans l’élaboration d’un projet d’orientation scolaire et professionnel. Ce parcours individualisé est adapté aux profils et aux aspirations des élèves et leur permet de découvrir la diversité des métiers, notamment les métiers de demain, en valorisant toutes les filières y compris les formations professionnelles par la voie scolaire ou l'apprentissage. Depuis la rentrée 2018, les services de l’État et les entreprises sont sollicités pour proposer des stages de qualité aux élèves de 3ème.
 
@@ -9844,7 +9586,6 @@ Pour l’enseignement en collège,  45 272 enseignants sont mobilisés.
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 267 -->
 
 <!-- tableau id=p267-t152 pages=267 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9882,7 +9623,6 @@ Ainsi, dans la voie générale, les séries ont disparu au profit d’enseigneme
 La classe de seconde ne connaît pas de changement organisationnel majeur mais des évolutions pour renforcer l’accompagnement des élèves vers la réussite. Ainsi, la transition entre la classe de 3 ème et la classe de seconde générale et technologique est accompagnée en organisant, notamment, des temps d'accueil pour les nouveaux lycéens. Depuis la rentrée 2018, après avoir passé des tests nationaux de positionnement en français et mathématiques, les élèves de seconde générale et technologique bénéficient d’un accompagnement personnalisé adapté à leurs besoins dans  ces disciplines. A la rentrée 2019, ces tests seront poursuivis et un « accompagnement à l’orientation » est mis en place en classe de seconde ainsi qu’en classe de première pour aider chaque élève à déterminer ses choix de formation et de poursuites d’études. Ce dispositif sera poursuivi en classe de terminale l’année suivante.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 A l’issue de la scolarité en lycée, chaque élève doit parvenir à maîtriser deux langues vivantes du niveau B2 du « cadre européen commun de référence pour les langues » pour la langue vivante 1, et du niveau B1 pour la langue vivante 2 afin de les préparer à la mobilité européenne et internationale et à l’intensification des échanges internationaux .
 
@@ -9914,7 +9654,6 @@ Pour cette action, 31 601 enseignants sont mobilisés.
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 269 -->
 
 <!-- tableau id=p269-t154 pages=269 -->
 - **Titre** : Le second cycle général et technologique en  2018-2019
@@ -9968,7 +9707,6 @@ Champ : Effectifs des divisions sous contrat des établissements privés (Fran
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’enseignement professionnel vise à faire acquérir aux lycéens un premier niveau de qualification reconnu par l’obtention d’un diplôme de niveau V (certificat d’aptitude professionnelle – CAP, brevet d’études professionnelles – BEP, mentions complémentaires) ou de niveau IV (baccalauréat professionnel, brevet des métiers d’art, mentions complémentaires).
 
@@ -9997,7 +9735,6 @@ Des «pôles de stages» se développent depuis la rentrée 2015, pour identifie
 Les élèves de l’enseignement professionnel bénéficient d’un accompagnement qui favorise leur maintien en formation et leur réussite. Chaque lycéen bénéficie ainsi d’un temps dédié à la consolidation, à l’accompagnement et à la préparation de son projet d’avenir. L’accompagnement personnalisé en bac professionnel permet de faire bénéficier tous les élèves d’actions leur permettant d'approfondir leurs connaissances, d’acquérir de l’autonomie et des méthodes de travail, d’élargir leur horizon culturel, de développer leur créativité et de les accompagner dans leur projet professionnel. Depuis la rentrée 2019, les élèves de lycée professionnel bénéficient d’un renforcement en français et en mathématiques en seconde, et d’un temps de consolidation des acquis et de réflexion sur le projet d’avenir en première.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 271 -->
 
 Une ouverture internationale adaptée à la voie professionnelle est également proposée aux élèves qui présentent le baccalauréat professionnel. Lorsque les élèves ont effectué une partie de leur période de formation dans le cadre d'une mobilité dans un État membre de l'Union européenne, de l'Espace économique européen ou de l'Association européenne de libre-échange, et qu'ils ont satisfait à l'évaluation de l'unité facultative mobilité, l'attestation EUROMOBIPRO, expérimentée depuis 2015, est jointe au diplôme du baccalauréat professionnel.
 
@@ -10044,7 +9781,6 @@ Pour cette action,  13 715 enseignants sont mobilisés.
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Source : MEN- MESRI – DEPP
 
@@ -10084,7 +9820,6 @@ Implantées dans les lycées, les sections de techniciens supérieurs (STS) sont
 Depuis la rentrée 2018, des classes passerelles vers les STS sont mises en place dans les lycées pour permettre aux bacheliers professionnels, qui, malgré un avis favorable, n’ont pas reçu de proposition d’admission, de préparer leur entrée future en STS .
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 273 -->
 
 ### CPGE
 
@@ -10139,7 +9874,6 @@ Champ : France métropolitaine+DOM, y compris Mayotte depuis la rentrée 2011.
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Cette action présente les aides apportées à des élèves identifiés par leurs besoins particuliers liés, selon les cas, à une situation de handicap ou de maladie, à des difficultés scolaires graves, à des décrochages scolaires, à l’absence de maîtrise de la langue de scolarisation, ou encore à une situation familiale ou sociale difficile.
 
@@ -10170,7 +9904,6 @@ Les élèves allophones nouvellement arrivés (EANA) sont inscrits dans les clas
 Les enfants issus de familles itinérantes et de voyageurs (EFIV), sont, comme tous les autres enfants de six à seize ans présents sur le territoire national, quelle que soit leur nationalité, soumis au respect de l’obligation d’instruction et d’assiduité scolaire. Ils ont droit dans ce cadre à une scolarisation et à une scolarité dans les mêmes conditions que celles dont bénéficient les autres élèves. L’inclusion dans la classe ordinaire constitue la modalité principale de scolarisation.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 275 -->
 
 La scolarisation des enfants allophones nouvellement arrivés (EANA) et des enfants issus de familles itinérantes et de voyageurs (EFIV) est coordonnée par les centres académiques pour la scolarisation des enfants allophones nouvellement arrivés et des enfants issus de familles itinérantes et de voyageurs (CASNAV).
 
@@ -10199,7 +9932,6 @@ C’est dans le cadre de ce PPS, formalisant pour chaque élève en situation de
 La mission des enseignants référents de scolarisation est de s’assurer de l’effectivité de la mise en œuvre du PPS et d’en évaluer les effets (cf. action 03 du programme 140 et action 06 du programme 141).
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’accompagnement des élèves en situation de handicap, qui peuvent bénéficier d’une aide humaine, est assuré par des personnels AESH (accompagnants des élèves en situation de handicap) pouvant intervenir au titre de l’aide humaine individuelle, mutualisée ou de l’accompagnement collectif dans les ULIS. Leur statut est prévu par les dispositions de l’article L.917-1 du code de l’éducation et leurs missions et activités précisées par la circulaire n°  2017-084 du 3 mai 2017. Le financement de ces personnels relève du programme « Vie de l’élève » ( cf.action 03 du programme 230).
 
@@ -10220,7 +9952,6 @@ Avec la fin du recours aux contrats aidés à compter de la rentrée 2019 et la 
 La stratégie nationale 2018-2022 pour l’autisme (4éme plan) vise à garantir la scolarisation effective des élèves présentant des troubles du spectre autistique (TSA) de la maternelle au lycée.  Il s’agit de proposer à chaque enfant autiste un parcours scolaire fluide et adapté à ses besoins par une scolarisation individuelle et personnalisée en classe ordinaire avec l’aide d’accompagnants des élèves en situation de handicap (AESH), ou en ULIS.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 277 -->
 
 <!-- tableau id=p277-t142 pages=277 -->
 - **Titre** : Élèves handicapés scolarisés dans les établissements privés sous contrat
@@ -10269,7 +10000,6 @@ Cette action regroupe les crédits consacrés aux bourses et aux fonds sociaux (
 Les bourses nationales d’étude de collège et de lycée sont une aide à la scolarité destinée aux familles les plus défavorisées pour leur permettre d’assurer les frais de scolarité de leurs enfants. Elles sont attribuées en fonction des ressources et des charges des familles.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La réforme des bourses nationales de lycée, mise en oeuvre depuis la rentrée 2016,  vise une simplification du dispositif tout en conservant un nombre de boursiers équivalent. Cette réforme a établi une continuité bénéfique à la poursuite d’études d’un plus grand nombre d’élèves. Elle s’est accompagnée d’une revalorisation de 10 % du montant des bourses de lycée afin de renforcer le droit à la formation de tous les jeunes. Les bourses de collège ont, en outre, été revalorisées de 25 % depuis la rentrée 2017 pour tous les échelons.
 
@@ -10310,7 +10040,6 @@ Les crédits de bourses par dispositif se répartissent comme suit sur l’anné
 ### - Bourses de lycée : 43 099 204 € ;
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 279 -->
 
 - Aides complémentaires à la bourse de lycée : 13 018 547 € (primes d’équipement, de reprise d’études, prime à l’internat, aide au mérite)
 
@@ -10349,7 +10078,6 @@ Elle regroupe les crédits destinés au fonctionnement des établissements priv�
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 DEPENSES D’INTERVENTION
 
@@ -10390,7 +10118,6 @@ L’État participe aux dépenses de fonctionnement de l’externat (part « mat
 ### Participation aux dépenses de fonctionnement à caractère directement pédagogique des établissements d’enseignement privés du second degré : 5 555 185 €
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 281 -->
 
 Cette participation de l’Etat couvre :
 
@@ -10427,7 +10154,6 @@ L’État verse des subventions aux associations soutenant et développant la po
 Le montant des crédits consacrés à ces subventions pour 2020 stable par rapport à 2019, s’élève à 606 850 €.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Droits d’auteur : 175 100 €
 
@@ -10465,7 +10191,6 @@ C’est dans le cadre de masters à vocation professionnelle « Métiers de l�
 L'arrêté du 28 mai 2019 modifiant l'arrêté du 27 août 2013 fixant le cadre national des formations dispensées au sein des masters « métiers de l'enseignement, de l'éducation et de la formation » donne lieu à un nouveau référentiel de formation intitulé « Former l'enseignant du XXIe siècle » des futurs enseignants mis en œuvre à la rentrée scolaire 2019. Il définit le contenu de la formation délivrée au sein des INSPE.
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 283 -->
 
 Parallèlement à ce cadre, les lauréats de concours externes de recrutement des enseignants des établissements privés sous contrat suivent une formation initiale en alternance intégrative qui articule des enseignements théoriques et pratiques, et des stages en établissements, afin de permettre aux étudiants une entrée progressive dans le métier. Ces enseignements sont dispensés par un établissement d’enseignement supérieur. Leur financement relève du programme 150 « Formations supérieures et universitaires » de la mission interministérielle « Recherche et enseignement supérieur ».
 
@@ -10486,7 +10211,6 @@ La formation continue des enseignants exerçant dans les établissements d’ens
 Les moyens de la formation continue sont également utilisés pour la spécialisation de certains enseignants dans le domaine de l’adaptation scolaire et de la scolarisation des élèves en situation de handicap.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p284-t152 pages=284 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10523,7 +10247,6 @@ L’offre de formation proposée aux maîtres comprend principalement des action
 - aux réformes en cours : réforme du lycée et du baccalauréat, avec notamment la formation au numérique et aux sciences informatiques nouvel enseignement de spécialité au lycée (NSI), réforme de la voie professionnelle, réforme de la formation professionnelle et notamment dispositions en matière d’orientation.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 285 -->
 
 ### ACTION n° 11 2,5%
 
@@ -10582,7 +10305,6 @@ Cette action regroupe les crédits relatifs aux prestations diverses versées à
 - pouvant prétendre à l’indemnisation de leurs frais de changement de résidence, des congés bonifiés et des frais de déplacement temporaire (à l’exception des frais de déplacement des lauréats de concours pendant leur année de stage, pris en charge au titre de la formation continue).
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les crédits d’action sociale en faveur des personnels enseignants sont également sur cette action, ainsi que la prise en charge par l’État des visites médicales obligatoires de contrôle, d’expertise et effectuées lors de l’embauche des enseignants des établissements privés sous contrat (hors accidents de service et maladies professionnelles) par un médecin sans lien juridique avec l’État.
 
@@ -10623,7 +10345,6 @@ Par ailleurs, l’État cotise à l’assurance chômage pour les maîtres agré
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 287 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -10648,7 +10369,6 @@ Les visites médicales obligatoires de contrôle, d’expertise et d’embauche 
 La prévision de dépense pour 2020 au titre de ces contrôles est de 300 000 €.
 
 <!-- p. 289 -->
-<!-- entete-page: PROGRAMME 214 -->
 
 # Soutien de la politique de l'éducation nationale
 
@@ -10667,7 +10387,6 @@ La prévision de dépense pour 2020 au titre de ces contrôles est de 300 000 �
 <!-- /sommaire -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien de la politique de l'éducation nationale Programme n° 214 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -10706,7 +10425,6 @@ En outre, dans le cadre de la réforme territoriale de l’État dont la finalit
 Ainsi, les objectifs de valeurs portés au PAP 2020 s’inscrivent dans la trajectoire fixée sur la période 2018-2020 au regard des effets attendus des mesures inscrites dans la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance et de la mise en œuvre de la nouvelle organisation des services académiques.
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale PRÉSENTATION STRATÉGIQUE Programme n° 214 291 -->
 
 ### Objectif n°1 :« Réussir la programmation et la gestion des grands rendez-vous de l’année scolaire »
 
@@ -10745,7 +10463,6 @@ L’ensemble des dispositifs mis en place est évalué notamment au travers des 
 - l’optimisation du remplacement des personnels enseignant des premier et second degrés (indicateur 2.4).
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien de la politique de l'éducation nationale Programme n° 214 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### Objectif n°3 :« Optimiser les moyens des fonctions support »
 
@@ -10770,7 +10487,6 @@ Plusieurs indicateurs interministériels illustrent les efforts réalisés pour 
 Cette performance illustre la mobilisation de tous les acteurs du programme en vue d’améliorer l’efficience du système éducatif et de lui permettre de jouer pleinement son rôle au service de la réussite éducative de tous les élèves.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale PRÉSENTATION STRATÉGIQUE Programme n° 214 293 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -10803,7 +10519,6 @@ Cette performance illustre la mobilisation de tous les acteurs du programme en v
 ### INDICATEUR Efficience de la fonction achat
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -10846,7 +10561,6 @@ Pour le premier degré : le nombre de postes non pourvus le jour de la rentrée
 Le nombre de postes vacants est obtenu par la différence entre le nombre de supports implantés en ETP et le nombre de supports occupés en ETP à partir du SIRH. Le champ observé concerne les enseignants « devant élèves » en classes élémentaires, pré-élémentaires, primaires et en classes d’application élémentaires et pré-élémentaires.
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 295 -->
 
 Pour le second degré : le nombre de postes non pourvus le jour de la rentrée scolaire est fourni début septembre, par exploitation nationale des bases de gestion académiques du SIRH EPP. La durée moyenne de vacance de postes, exprimée en jour, est le temps moyen nécessaire pour affecter un enseignant sur un poste non pourvu à la rentrée.
 
@@ -10890,7 +10604,6 @@ Les données relatives aux examens (diplôme national du brevet – DNB, certifi
 Les dépenses constitutives du coût des concours comprennent la rémunération des membres de jury, l’indemnisation des frais de déplacement et les frais d’organisation.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Les ratios des examens des élèves sont estimés à partir de l’enquête SICEC (système d’information relatif aux coûts des examens et concours) auprès des académies. Cette enquête s’appuie sur les restitutions des applications :
 
@@ -10935,7 +10648,6 @@ CAP/BEP : les prévisions actualisée 2019 et initiale 2020 sont maintenues à 
 BAC : la prévision actualisée 2019 (< 80 €) est identique à la prévision initiale. Cette prévision prend en compte les effets des réformes engagées depuis 2015 :
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 297 -->
 
 - l’harmonisation de l’organisation des baccalauréats général et technologique avec celle du baccalauréat professionnel (décret n°2015-1351 du 26 octobre 2015) permettant aux candidats qui ont échoué à l’examen de demander le bénéfice des notes égales ou supérieures à 10 pendant les cinq sessions suivantes, et de passer en septembre les seules épreuves auxquelles ils étaient absents, pour cause de force majeure dûment constatée à l’issue de l’année scolaire écoulée ;
 
@@ -10966,7 +10678,6 @@ Les grands axes d’actions retenus pour cet objectif portent sur le recrutement
 Le recrutement : l’objectif est de garantir un recrutement adapté quantitativement et qualitativement. La mise en place dès la rentrée 2019 d’un dispositif de pré-professionnalisation permettra une entrée progressive dans le métier de professeur et attirer un plus grand nombre d’étudiants, notamment en leur offrant la possibilité d’un contrat de trois ans cumulables avec la bourse. 1500 étudiants seront recrutés pour la rentrée 2019 et, à terme, 3000 étudiants entreront dans le dispositif chaque année.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Par ailleurs, le MENJ a pour objectif de favoriser l’insertion professionnelle des personnes handicapées (indicateur 2.1). La mise en œuvre des plans d’actions depuis 2008 a permis de faire progresser les différents aspects de la politique ministérielle en la matière, notamment à travers une offre de recrutement maintenue (soit 540 postes en moyenne par an au titre du plan 2017-2019). Le nouveau plan d’action 2020-2022 s’inscrit dans l’objectif d’une meilleure intégration des personnes handicapées.
 
@@ -10995,7 +10706,6 @@ Le remplacement : l’objectif est de remplacer les enseignants momentanément 
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 299 -->
 
 Précisions méthodologiques
 
@@ -11040,7 +10750,6 @@ Précisions méthodologiques
 Source des données  : MENJ - SG-SAAM / SG-DGRH / SG-DAF
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Champ  : France métropolitaine + DOM + COM
 
@@ -11091,7 +10800,6 @@ La baisse significative des surnombres disciplinaires depuis plusieurs années e
 Cependant, du fait de la complexité de la répartition disciplinaire des enseignements du second degré, la persistance d’un volume frictionnel de surnombres ne peut être écartée. En effet, les concours sont organisés au niveau national au regard des besoins estimés, du fait notamment des projections de départs à la retraite et de l’impact potentiel des réformes pédagogiques. De plus, l’ajustement disciplinaire et géographique aux besoins académiques, eux-mêmes évolutifs en fonction des choix effectués en matière de carte des formations, reste un exercice complexe. C’est pourquoi, la prévision 2020 est portée à moins de 600 surnombres (contre une cible de moins de 800 surnombres) considérant qu’il s’agit d’un seuil résiduel en deçà duquel il n’est pas certain de pouvoir descendre chaque année.
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 301 -->
 
 ### INDICATEUR Efficacité et efficience du remplacement des personnels enseignants des premier et second degrés public
 
@@ -11145,7 +10853,6 @@ Taux d’optimisation du potentiel de professeurs remplaçants :
 - dénominateur : nombre total de jours dus par le potentiel « net » pour le remplacement et la suppléance (TZR, MAGE et contractuels en CDI).
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -11170,7 +10877,6 @@ S’agissant du taux d’optimisation du potentiel de professeurs remplaçants, 
 Il est à noter que la multiplicité des disciplines enseignées (130 disciplines « principales ») et la répartition géographique des établissements (près de 8 000 lycées et collèges) et des enseignants rendent complexe la gestion du remplacement. Toutefois, les services académiques actionnent plusieurs leviers à leur disposition, notamment celui relatif au découpage des zones de remplacement (zonage différent en fonction des disciplines, qui peut être départemental ou académique) ainsi que la mobilisation des titulaires de zones de remplacement dans les disciplines connexes (par exemple, enseignants des sciences-physiques en mathématiques).
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 303 -->
 
 ### OBJECTIF
 
@@ -11214,7 +10920,6 @@ Indicateurs : «      fonctionnement courant »
 Le coût moyen national 2019 est actualisé à moins de 1 200 € (contre une prévision initiale de moins de 1 100 €) ainsi que pour la prévision 2020. Ces prévisions sont en deçà de la réalisation 2018. L’indicateur de coût moyen étant composé de deux blocs de dépenses « fonctionnement courant », « équipement informatique et téléphonie », les objectifs financiers sont différenciés.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Ainsi, les prévisions de dépenses du bloc « fonctionnement courant » intègrent les effets de mesures de rationalisation telles que la mutualisation, la dématérialisation réduisant les dépenses de papier, la diminution du volume achat par de nouveaux comportements de consommation, la substitution par des articles moins onéreux à qualité équivalente ou encore la professionnalisation des acteurs de la chaîne de la dépense. À titre d’exemple, en administration centrale, l’actualisation des conventions de service entre les services prescripteurs du MENJ et du MESRI et la mission centre de services partagés dépenses et la mission des achats, contribue à l’amélioration de la chaîne de la dépense et à la sécurisation des processus. Ces prévisions prennent également en compte les nouvelles dépenses résultant de la prise en charge des frais de fonctionnement d’une partie des CIO consécutivement au désengagement financier des conseils départementaux.
 
@@ -11256,7 +10961,6 @@ Ainsi, l’indicateur comprend :
 - les postes de travail (achats d’équipement fixe, portable ou ultra-portable) y compris en location, les droits de licence, la formation et l’assistance aux utilisateurs, la maintenance des matériels et logiciels bureautiques, y compris les serveurs dédiés à la bureautique (solutions de stockage partagé et de sauvegarde) ;
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 305 -->
 
 - les solutions d’impression (services d’impression individuels ou partagés). Sont exclues les solutions d’impression de masse et de reprographie spécifiques (exemple : impression des sujets d’examens et concours) ;
 
@@ -11309,7 +11013,6 @@ Sont hors champ : les logements, les parkings, les sites DRONISEP et CANOPE, le
 Les surfaces
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 SUN (surfaces utiles nettes) et SUB (surfaces utiles brutes) sont extraites de l’application RT via l’application OAD pour les services déconcentrés et du SPSI de l’administration centrale (données actualisées au 31/12/2017).
 
@@ -11358,7 +11061,6 @@ Pour 2020, la surface globale du parc immobilier des services déconcentrés du 
 S’agissant de l’opération de regroupement sur le site de l’école des Mines à Nancy, elle devrait être achevée en 2021.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 307 -->
 
 ### Administration centrale
 
@@ -11406,7 +11108,6 @@ Projets informatiques :
 Le projet SIRH (ex SIRHEN) n’intègre plus le périmètre des grands projets informatiques. En raison de ce changement, les indicateurs ont été recalculés à compter de la réalisation 2017 y compris la cible 2020 (actualisée au PAP 2019).
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Le projet OCEAN (système d’information des examens et concours) porte sur l’ensemble des examens, concours et certifications du MENJ. La nouvelle application CYCLADES gérera les candidats tout au long de leur cursus, à compter de leur inscription (soit plus de 2,5 millions de candidats par an).
 
@@ -11442,7 +11143,6 @@ Dans les services déconcentrés, l’opération à conduire sur le site de l’
 L’opération de construction dans la ZAC de l’Échat à Créteil d’un bâtiment domanial permettra le regroupement des services du rectorat de Créteil, de la direction des services départementaux de l’éducation nationale (DSDEN) du Val de Marne, du groupement d’intérêt public pour la formation continue et l’insertion professionnelle (GIP FCIP) et du centre régional des œuvres universitaires et scolaires (CROUS) de Créteil.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 309 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -11467,7 +11167,6 @@ Le coût (29,85 M€ depuis le PAP 2018) du projet de Nancy-Metz qui vise à re
 L’opération de regroupement des services du rectorat de la Martinique sur le site de Terreville a été supprimée. Le projet est en cours de redéfinition et les études nécessaires à la préparation du dossier qui sera présenté en CNIP en 2020 vont être lancées.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 S’agissant du projet du rectorat de Créteil, l’opération labellisée en CNIP le 16 février 2017 est estimée à 80,5  M€ pour une durée de 6 ans. Le programme doit être établi en 2019 et la livraison est prévue en 2023-2024. Ce projet regroupera les services du rectorat de Créteil, de la direction des services départementaux de l’éducation nationale (DSDEN) du Val-de-Marne, du groupement d’intérêt public pour la formation continue et l’insertion professionnelle (GIP FCIP) et du centre régional des œuvres universitaires et scolaires (CROUS) de Créteil.
 
@@ -11530,7 +11229,6 @@ Il est à noter qu’en 2016 des changements ont été opérés, ils concernent�
 - pour le cas particulier des marchés non récurrents (exemples : opération de travaux, investissements informatiques, mission de conseil forfaitaire…), la totalité de l’économie réalisée sur la durée globale du marché forfaitaire est prise en compte en une seule fois mais en respectant le principe du prorata temporis sur 2 années civiles.
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 311 -->
 
 À partir de 2015, deux nouveaux outils permettent aux acheteurs de rendre plus efficiente leur politique d’achat :
 
@@ -11581,7 +11279,6 @@ Les gains 2018 se décomposent pour :
 - Le marché de consolidation des infrastructures de sécurité : 0,4 M€
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 - Le marché de fourniture de gaz : 0,37 M€
 
@@ -11598,7 +11295,6 @@ Les gains 2018 se décomposent pour :
 Pour la programmation quadriennale 2018-2021, la DAE prévoit un gain total d’achats potentiel de 78,3 M€. Au-delà d’un objectif de 16 M€ fixé pour 2019, la DAE n’a pas encore fixé d’objectif pour 2020.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de l'éducation nationale Programme n° 214 313 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -11641,7 +11337,6 @@ Pour la programmation quadriennale 2018-2021, la DAE prévoit un gain total d’
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Soutien de la politique de l'éducation nationale Programme n° 214 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -11682,7 +11377,6 @@ Pour la programmation quadriennale 2018-2021, la DAE prévoit un gain total d’
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de l'éducation nationale Programme n° 214 315 -->
 
 <!-- tableau id=p315-t226 pages=315 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -11706,7 +11400,6 @@ Pour la programmation quadriennale 2018-2021, la DAE prévoit un gain total d’
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -11743,7 +11436,6 @@ Pour la programmation quadriennale 2018-2021, la DAE prévoit un gain total d’
 - Un transfert sortant de -50 000 € est effectué du programme 214 « Soutien de la politique de l’éducation nationale » vers le programme 150 Formations supérieures et recherches » de la mission « Recherche et enseignement supérieur ». Ce transfert correspond aux coûts d’études et de fonctionnement suite à la création d’une chaire au CNAM ;
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 317 -->
 
 - Un transfert sortant de -110 850 € est effectué du programme 214 « Soutien de la politique de l’éducation nationale » vers le programme 156 « Gestion fiscale et financière de l’Etat et du secteur public local » de la mission « Gestion des finances publiques et des ressources humaines ». Ce transfert complète, en dépense de fonctionnement, le transfert de 50 emplois vers le Service des retraites de l’Etat (cf. ci-dessus).
 
@@ -11787,7 +11479,6 @@ Concernant le titre 2 , plusieurs mesures de transfert sont intervenues, pour un
 - 30 emplois (+30 ETPT) de personnels administratifs, d’encadrement et d’inspection sont transférés du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » de la mission « Solidarité, insertion et égalité des chances » vers le programme 214 « Soutien de la politique de l’éducation nationale » dans le cadre de la fusion de diverses inspections générales au sein du MENJ. D’un montant total de 4,54 M€ (dont 1,22 M€ de participation au CAS pensions), ce transfert est celui de l’inspection générale de la jeunesse et des sports (IGS) vers l’inspection générale unifiée du MENJ ;
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - 8 emplois (+8 ETPT) de personnels administratifs, d’encadrement et d’inspection sont transférés du programme 150 « Formations supérieures et recherches » de la mission « Recherche et enseignement supérieur » vers le programme 214 « Soutien de la politique de l’éducation nationale » dans le cadre de la fusion de diverses inspections générales au sein du MENJ. D’un montant total de 1,13 M€, ce transfert est celui de l’inspection générale des bibliothèques (IGB) vers l’inspection générale unifiée du MENJ ;
 
@@ -11817,7 +11508,6 @@ Concernant le titre 2 , plusieurs mesures de transfert sont intervenues, pour un
 Les données figurant dans la colonne "Effets des corrections techniques pour 2020" correspondent à des ajustements techniques des plafonds d'emplois des programmes demandés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH), ainsi qu'à la correction, à la marge, de la répartition entre catégorie d'emploi du plafond autorisé pour 2019.
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 319 -->
 
 <!-- tableau id=p319-t150 pages=319 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -11859,7 +11549,6 @@ Les agents appartiennent pour 25% à un corps de catégorie A, pour 26% à un co
 La masse salariale intègre les rémunérations principales et accessoires qui leur sont versées ainsi que les cotisations et les prestations sociales afférentes. Elle comprend également une partie des crédits consacrés à la formation et à l’action sociale de ces personnels.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -11905,7 +11594,6 @@ Dans la rubrique « Autres » figurent les emplois de l'Institut des hautes �
 Nombre d'apprentis pour l'année scolaire 2019-2020 :  1 372
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 321 -->
 
 <!-- tableau id=p321-t136 pages=321 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -11961,7 +11649,6 @@ Examens et concours : 71,1 M€ non chargés des cotisations employeurs.
 Vacations et suppléances : 16,7 M€ non chargés des cotisations employeurs.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS
 
@@ -12006,7 +11693,6 @@ Le PLF 2020 a été  construit sur l’hypothèse d’une valeur de point fonct
 Le niveau de la dépense au titre de l’indemnité dite de garantie individuelle de pouvoir d’achat reste stabilisé (décret 2008-539 du 6 juin 2008).
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 323 -->
 
 La ligne « Débasage de dépenses au profil atypique » correspond aux retenues pour grèves (0,2 M€) et aux rétablissements de crédits (4,9 M€ hors CAS Pensions) prévus en 2019.
 
@@ -12049,14 +11735,12 @@ Les coûts globaux sont calculés au prorata des plafonds d'emplois de chaque ca
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Une enveloppe de 5,4 M€ est prévue pour l'ensemble des mesures de revalorisation du programme 214
 
 Elle permettra de financer le réexamen périodique de  l’indemnité de fonctions, de sujétions et d’expertise (IFSE) prévu par le décret n° 2014-513 du 20 mai 2014 portant création d'un régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel dans la fonction publique de l’État, ainsi que la poursuite de la mise en œuvre des mesures de revalorisation issues du protocole « Parcours professionnels, carrières et rémunérations ».
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 325 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -12098,7 +11782,6 @@ Le palier 7 – Session 2019 a intégré dans CYCLADES :
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -12154,7 +11837,6 @@ Les bénéfices attendus du projet Cyclades sont :
 En 2021, le périmètre de Cyclades portera sur plus de 3 millions de candidats aux examens et concours, conduisant à une mobilisation annuelle de 4 700 centres d’examens et 200 000 correcteurs pour gérer 21 millions de copies et 30 millions de notes par session.
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 327 -->
 
 ### OP@LE
 
@@ -12206,7 +11888,6 @@ Ce montant a été revu cette année à hauteur de 4 M€ pour tenir compte de l
 En 2008, le ministère a mis à disposition des EPLE une solution progicielle appelée « GOSPEL » destinée à assurer la paie des contrats aidés, des assistants d’éducation, des contractuels et des intervenants rémunérés à la vacation. À ce jour, environ 120 000 contrats en moyenne mensuelle sont payés dans 431 établissements ordonnateurs couvrant 4 275 établissements employeurs. GOSPEL est concurrencé par des logiciels du marché, qui réalisent 80 à 90 000 payes mensuelles en moyenne, pour le compte d’environ 3 500 établissements employeurs.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Fin 2012, la conjonction de trois facteurs a conduit à envisager le remplacement de l’outil de gestion de la paie en EPLE (GOSPEL) :
 
@@ -12269,7 +11950,6 @@ Ces évolutions du périmètre fonctionnel ont plusieurs origines :
 - des décisions au niveau de la gouvernance du projet sur l’organisation de la paye ;
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 329 -->
 
 - des demandes issues des ateliers de conception pour couvrir des fonctionnalités nouvelles ou des ajustements des règles de gestion ;
 
@@ -12288,7 +11968,6 @@ Compte tenu du report de 6 mois pour la vague pilote et des nombreuses demandes 
 Le projet OPER@ offrira des gains métiers résultant de l’adaptation aux évolutions réglementaires (DSN, paie…), d’une meilleure qualité de service pour les partenaires et d’un potentiel de transformation des processus.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -12326,7 +12005,6 @@ L’augmentation des engagements non couverts de 149,12 M€ au 31/12 entre 2018
 Leur trajectoire d’apurement de ces engagements demeurera contrainte par la réduction du niveau des crédits de paiement inscrit en PLF 2020.
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 331 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -12372,7 +12050,6 @@ L’article 32 de la loi n° 2013-595 du 8 juillet 2013 d’orientation et de pr
 Un rapport annuel est remis par le CSP aux ministres chargés de l’éducation nationale et de l’agriculture. Il est transmis au Parlement et au Conseil économique, social et environnemental.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p332-t152 pages=332 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -12410,7 +12087,6 @@ Il a pour mission d’évaluer l’organisation et les résultats de l’enseign
 La DEPP contribue, quant à elle, à l’évaluation du système éducatif dans toutes ses dimensions  : évaluation des élèves, des établissements, des territoires, de dispositifs ainsi que du système éducatif dans son ensemble. Elle mobilise à cette fin le système d’information statistique sur l’éducation, dont elle a la charge, et conduit une vingtaine d’opérations d’évaluation d’élèves chaque année. Aux traditionnelles évaluations sur échantillons, internationales ou nationales, sont venues s’ajouter, depuis les dernières rentrées, des évaluations exhaustives conduites auprès de plusieurs générations d’élèves (plus de 800 000 élèves concernés pour chacune de ces opérations). L’objectif est de fournir aux professeurs des repères des acquis de leurs élèves, de doter les «  pilotes de proximité » d’indicateurs leur permettant de mieux connaître les résultats des élèves et des unités de formation pour adapter leur action éducative  ; enfin de disposer du profil des élèves à l’entrée de l’école, du collège ou du lycée pour construire, au niveau national, de nouveaux indicateurs (valeur ajoutée par exemple).
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 333 -->
 
 <!-- tableau id=p333-t240 pages=333 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -12451,7 +12127,6 @@ Les principales évaluations conduites par les services de la DEPP du ministère
 - EPODE (Enquête PériODique sur l’Enseignement), conduite par la DEPP en 2018 pour la première fois, qui vise à décrire les pratiques d’enseignement dans le premier et second degrés.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Ces évaluations, comme les autres enquêtes de la DEPP, ont vocation à enrichir le système d’information statistique, qui repose également sur un ensemble d’actions :
 
@@ -12497,7 +12172,6 @@ Cette action rassemble :
 - les crédits de rémunération des personnels de l’administration centrale et des services déconcentrés chargés du pilotage et de la mise en œuvre des politiques d’information et de communication écrite, télématique et audiovisuelle du ministère. Elle vise à permettre le développement des relations avec l’ensemble des partenaires du système éducatif, notamment les médias, en assurant la coordination des réseaux des chargés de communication des académies, des directions et des opérateurs ;
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 335 -->
 
 - les crédits de fonctionnement de la délégation à la communication qui pilote ces activités et coordonne les réseaux des chargés de communication.
 
@@ -12559,7 +12233,6 @@ Elle recouvre :
 - la constitution de documentation (centre de documentation spécialisé chargé de diffuser l’information juridique à tous les services du ministère, base de données jurisprudentielle de l’éducation nationale) ;
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - les publications juridiques (notamment code de l’éducation, lettre d’information juridique, CIDJ-info) ;
 
@@ -12613,7 +12286,6 @@ Cette action regroupe :
 - les crédits de formation professionnelle et d’actions de promotion au titre, d’une part, des échanges d’élèves dans le cadre de conventions internationales et, d’autre part, des affaires européennes, internationales et de coopération (francophonie…) ;
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 337 -->
 
 - les crédits de fonctionnement de la délégation aux relations européennes et internationales et à la coopération (DREIC), qui coordonne le développement des échanges et de la coopération avec les systèmes scolaires étrangers ;
 
@@ -12667,7 +12339,6 @@ DÉPENSES DE FONCTIONNEMENT
 - coordination des activités de l’équipe nationale d’experts ECVET (European credit system for vocational education and training) par l’agence Erasmus+France/Education formation, placée entre autres, sous la tutelle du MENJ ;
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - actions de coopération dans les domaines des ressources pédagogiques numériques et de la formation des enseignants dans le cadre de la stratégie d’ouverture vers l’Afrique et de la participation active du MENJ à l’année « Africa 2020 », avec l’appui du réseau CANOPÉ ; au Liban, ce sont plus particulièrement un parcours de formation à distance (BTS) et le déploiement d’un dispositif numérique d’aide aux devoirs qui sont mis en place par le CNED.
 
@@ -12711,7 +12382,6 @@ Cette action regroupe :
 - les remboursements de frais de changement de résidence, de congés bonifiés et de congés administratifs ;
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 339 -->
 
 - les crédits d’organisation des concours de recrutement de l’ensemble des personnels ;
 
@@ -12754,7 +12424,6 @@ Les frais de changement de résidence résultent de la mobilité des agents s’
 Les congés bonifiés sont accordés, dans la limite de 65 jours tous les trois ans, aux agents dont la résidence habituelle est en métropole et qui exercent dans un DOM ou à Saint-Pierre-et-Miquelon, ou aux agents dont la résidence habituelle est dans un DOM et qui exercent en métropole ou dans un autre DOM. Ces agents bénéficient de la prise en charge de leurs frais de transport aller-retour ainsi que de ceux de leur famille entre le lieu d’affectation et la résidence habituelle.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les congés administratifs sont ouverts :
 
@@ -12801,7 +12470,6 @@ La dotation hors titre 2, qui tient compte de l’exécution 2018, permet de cou
 - la numérisation et la correction en ligne des concours nationaux de recrutement des enseignants du 2 nd degré et des personnels administratifs, dispositif visant à sécuriser le traitement des copies des candidats, tout en réduisant les coûts de transport et de frais de déplacement des jurys.
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 341 -->
 
 ### Synthèse du coût des concours et coût par candidat inscrit
 
@@ -12855,7 +12523,6 @@ Pour 2020, la dotation prévisionnelle de l’IHEEF s’élève à 2 565 000 �
 - 135 000 € pour couvrir le nouveau 1er cycle d'auditeurs lancé en septembre 2019.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p342-t126 pages=342 -->
 - **Titre** : Indicateurs d’activité pour l’IHEEF :
@@ -12901,7 +12568,6 @@ Les subventions versées aux associations ou mutuelles couvrent les actions suiv
 - les aides pour les vacances, la culture et les loisirs : l’administration verse à quelques associations (dont « Les Fauvettes ») une subvention annuelle correspondant à la participation de l’administration à leurs frais de fonctionnement et permettant de pratiquer une réduction financière sur les tarifs des différentes activités offertes par ces associations (séjours à l’étranger, activités sportives, activités culturelles et de loisirs) ;
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 343 -->
 
 - le financement de prestations de techniciens d’intervention sociale et familiale pour venir en aide aux personnes en difficultés (convention spécifique avec la MGEN) ;
 
@@ -12944,7 +12610,6 @@ Par ailleurs, et afin de faire face à l’accroissement important des demandes 
 Hormis le parc de réservation de logements sociaux de l’administration centrale ainsi qu’un parc restreint d’une trentaine de logements dans l’académie de Créteil, le MEN ne dispose pas d’un parc de logements réservés auprès des bailleurs sociaux, qui permettrait de compléter l’offre de logements relevant du parc interministériel, notamment à destination des enseignants néo-titulaires.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 C’est pourquoi, dès 2017, les académies de Créteil et de Versailles ont bénéficié d’une dotation spécifique d’un montant global de 1,12 M€ destinée à favoriser l’accès aux logements sociaux des personnels, et plus particulièrement des enseignants néo-titulaires. Ces logements supplémentaires résultent principalement de la conclusion de conventions avec des bailleurs sociaux et permettent d’élargir la gamme de prestations offertes aux personnels néo-titulaires en matière de logement. Cette mesure a été étendue en 2018 à Amiens et Lille pour un montant global de 2,5 M€ et a permis la réalisation de réservations supplémentaires de 145 logements qui vont de la studette à l’appartement de type T4 avec une prédominance de logements de type T2 et T3.
 
@@ -12974,7 +12639,6 @@ Le ministère souhaite maintenir le même niveau d'accompagnement des personnels
 Cette action regroupe l’ensemble des subventions pour charges de service public versées aux établissements publics nationaux administratifs participant à la mise en œuvre de la politique éducative : d’une part les établissements dont le programme 214 est chef de file, le Réseau de création et d’accompagnement pédagogiques (Réseau Canopé), le Centre national d’enseignement à distance (CNED), l’Office national d’information sur les enseignements et les professions (ONISEP), le Centre d’études et de recherches sur les qualifications (CEREQ) et, d’autre part, l’Etablissement du palais de la porte Dorée (EPPPD), établissement rattaché au programme 175 « Patrimoines ».
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 345 -->
 
 La finalité de cette action est d’offrir aux établissements les conditions leur permettant d’exercer leurs différentes missions, en cohérence avec les priorités stratégiques définies dans les contrats d’objectifs et de performance conclus entre l’établissement et le ministère.
 
@@ -13017,7 +12681,6 @@ Une dotation de 153 578 457 € en AE et en CP est destinée à couvrir une part
 Ce montant comprend la participation des opérateurs à l’effort d’économie, au titre du schéma d’emploi des établissements de -43 ETPT, ainsi qu’une contribution à la réduction de la dépense publique.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 08 31,1%
 
@@ -13068,7 +12731,6 @@ Le pilotage de cette action est assuré par la direction du numérique pour l’
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 347 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -13108,7 +12770,6 @@ Par ailleurs, une dotation d’AE complémentaire à hauteur de 867 499 € a é
 Au-delà des dépenses de fonctionnement de l’administration centrale et des services déconcentrés, cette action prend en compte le coût supplémentaire de prise en charge des frais de fonctionnement d’une partie des CIO, faisant suite aux désengagements des conseils départementaux. Il s’agit, d’une part, de coûts récurrents liés au fonctionnement des structures et, d’autre part, de coûts ponctuels liés à l’accompagnement des éventuels relogements des services (déménagements, mobilier et matériels bureautiques).
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les principaux postes de dépenses de fonctionnement courant sont les suivants :
 
@@ -13171,7 +12832,6 @@ Concernant les services déconcentrés, les prévisions 2020 intègrent des éco
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 349 -->
 
 Le fonctionnement immobilier couvre pour l’administration centrale et les services déconcentrés (y compris les COM, l’IHEEF et le SIEC), les postes de dépenses suivants :
 
@@ -13227,7 +12887,6 @@ Les grands projets informatiques s’inscrivent dans une démarche de renforceme
 - OPER@ (ex-Refonte SI Paie des EPLE) : remplacement de l’application « GOSPEL » et des autres applications de paie en EPLE pour assurer la paie des contrats aidés, des assistants d’éducation, des contractuels et des intervenants rémunérés à la vacation.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Pour assurer le respect des coûts et des délais, ces projets font l’objet d’un suivi particulier de la direction interministérielle du numérique et du système d’information et de communication de l’Etat (DINSIC) et figurent au panorama des grands projets SI de l’Etat. L’indicateur 3.4 « Respect des coûts et délais des grands projets » ainsi que les « éléments transversaux du programme » rendent compte de l’avancement de chacun de ces grands projets.
 
@@ -13268,7 +12927,6 @@ Ce nouveau dispositif est financé en 2020 à hauteur de 29,4 M€ en AE et 30 M
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 351 -->
 
 ### Services applicatifs métier
 
@@ -13307,7 +12965,6 @@ SI décisionnel et pilotage
 Les travaux et les enrichissements liés notamment à la mise en œuvre du répertoire national des identifiants élèves, étudiants et apprentis (RNIE) se poursuivent, ainsi que le développement de l’application statistique SYSCA pour le pilotage des établissements.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 SI Domaine référentiels transverses
 
@@ -13345,7 +13002,6 @@ Aussi, la stratégie de mutualisation des hébergements numériques sur les proc
 - rénover les plateformes de production des académies de façon standardisée, avec un accompagnement des équipes pour appréhender les virages technologiques et ainsi préparer les conditions de la relocalisation de la production académique sur une offre de service nationale adossée aux datacentres interministériels. Ce plan de rénovation s’étale sur 2019/2022 et concerne les 31 académies;
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 353 -->
 
 - construire une offre à destination des services déconcentrés et des opérateurs, pour maintenir et préserver la qualité d’hébergement des systèmes d’information du ministère et anticiper les évolutions. L’année 2020 doit notamment permettre la mise en œuvre d’une première offre de service pour les rectorats engagés dans des opérations immobilières de relogement. À l’occasion de ces déménagements, le ministère ne reconstruira pas de salles serveurs dans les locaux des rectorats au profit d’une offre nationale de services d’infrastructures.
 
@@ -13372,7 +13028,6 @@ Le ministère de l’Éducation nationale et de la jeunesse a mis en œuvre le p
 Les services de télécommunications individuelles regroupant la téléphonie fixe et mobile, et les services associés ont déjà fait l’objet d’efforts de rationalisation, le ministère utilisant les marchés interministériels portés par la direction des achats de l’Etat (DAE) et l’union des groupements d’achats publics (UGAP).
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 De même, la rationalisation des solutions d’impression se poursuit dans le cadre du nouveau marché SOLIMP 3 (location de photocopieurs), piloté par la DAE. Ce renouvellement de marché qui s’étend sur 4 années (2019-2022) est financé à hauteur de 8 M€ en AE en 2020.
 
@@ -13417,7 +13072,6 @@ L’année 2020 consacrera la mise en œuvre d’un schéma stratégique articul
 - de nouveaux contenus de programmes pour les élèves ;
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 355 -->
 
 - un accompagnement des professeurs ;
 
@@ -13464,7 +13118,6 @@ En outre, le numérique contribue à répondre aux enjeux de fractures territori
 L’enseignement du numérique et de l’informatique est considérablement renouvelé et renforcé à la rentrée scolaire 2019 :
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - en seconde, tous les élèves suivront l’enseignement commun obligatoire « Sciences numériques et technologie » (SNT), pendant une heure et demi par semaine ;
 
@@ -13505,7 +13158,6 @@ Les opérations d’investissement (construction, rénovation et entretien) rele
 La dotation prévue à ce titre s’élève à 181 737 282 € en AE et 67 110 280 € en CP. Elle est répartie entre les opérations d’investissement sur les bâtiments des services académiques et de l’administration centrale, les constructions scolaires en Outre-mer et les opérations immobilières des établissements scolaires restés à la charge de l’État.,
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 357 -->
 
 ### 1/ Les opérations de construction, rénovation et modernisation des bâtiments administratifs des services déconcentrés et de l’administration centrale (dont grands projets) : 81 702 680 € en AE et 20 742 685 € en CP
 
@@ -13552,7 +13204,6 @@ Dans le cadre de la départementalisation, par dérogation au régime de droit c
 Pour la période 2019-2022, l’enveloppe prévue dans le contrat de convergence pour les constructions scolaires du second degré à Mayotte s’élève à 334 M€, soit un montant moyen de l’ordre de 83,5 M€ par an. Le montant annuel permet, outre les nouvelles constructions, de financer dans différents établissements des opérations relatives à la sécurisation, à la maintenance, au premier équipement, à la rénovation des infirmeries, aux blocs sanitaires, aux plateaux sportifs, à la restauration et aux stations d’épuration. Ces opérations d’investissement sont soumises à des aléas qui peuvent entraîner un retard dans le calendrier prévisionnel de réalisation : disponibilité du foncier sur l’île, conditions climatiques.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 3/ Opérations immobilières dans les établissements restant à la charge de l’État : 5 500 000 € en AE et 3 540 000 € en CP
 
@@ -13588,7 +13239,6 @@ Cette action regroupe les crédits d’organisation des examens de l’enseignem
 Les principaux acteurs sont la direction générale de l’enseignement scolaire, la direction générale de l’enseignement supérieur et de l’insertion professionnelle, l’inspection générale de l’éducation nationale, le service de l’action administrative et des moyens, ainsi que les autorités déconcentrées chargées d’organiser les examens, notamment le service interacadémique des examens et concours (SIEC) pour les trois académies d’Île-de-France.
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 359 -->
 
 <!-- tableau id=p359-t152 pages=359 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -13634,7 +13284,6 @@ La hausse de la dotation intègre les effets financiers d’une mesure nouvelle 
 Nota bene : la session coïncide avec l'année scolaire, les dépenses afférentes s'exécutent sur deux exercices budgétaires (ex : la session 2016 s'exécute sur les exercices budgétaires 2016 et 2017)
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 10 0,1%
 
@@ -13686,7 +13335,6 @@ Toutefois, l’État continue de cofinancer les transports scolaires avec les co
 S’agissant de Wallis-et-Futuna, le vice-rectorat prend en charge le transport aérien des élèves deux fois par an, entre les deux îles, vers la Nouvelle-Calédonie, la Polynésie française ou la métropole.
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 361 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -13732,7 +13380,6 @@ Outre les subventions pour charges de service public versées aux cinq opérateu
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
@@ -13762,7 +13409,6 @@ La variation des effectifs au titre du schéma d’emplois des établissements (
 - CIEP : +4 ETP pour faire face à l’accroissement de son activité.
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 363 -->
 
 ## OPÉRATEURS
 
@@ -13793,7 +13439,6 @@ Mise en œuvre de la politique immobilière en 2020 : Le CEREQ poursuivra la mis
 Actions prévues pour contribuer à la maîtrise des dépenses publiques en 2020 : Le CEREQ s’inscrira désormais dans des réseaux mutualisés de formation afin d’optimiser les coûts sur ce poste. L’établissement poursuivra ses travaux de veille sur  les consultations lancées par les plateformes nationales d'achat (DAE, cellule nationale logicielle de l'enseignement supérieur et de la recherche, UGAP, autres groupements de commandes). Enfin, le CEREQ continuera d’être extrêmement vigilant sur le niveau des dépenses des fonctions supports tout en veillant à développer les ressources dédiées aux unités scientifiques afin de poursuivre les objectifs contenus dans le contrat d’objectifs et de performance.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2020 -->
 
 <!-- tableau id=p364-t228 pages=364 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -13823,7 +13468,6 @@ Actions prévues pour contribuer à la maîtrise des dépenses publiques en 2020
 En raison de sa double tutelle, le CEREQ reçoit une subvention pour charges de service public du ministère chargé de l’éducation nationale (P214) ainsi que du ministère chargé de l’emploi (P155). La contribution de l’établissement à la maîtrise de la dépense publique conduit à fixer le montant de sa subvention pour charges de service public à 6,93 M€, soit une diminution de 0,1 M€ par rapport à 2019. La différence entre le montant de subvention pour charges de service public présenté dans le tableau de financement ci-dessus et le compte de résultat pour 2019 s'explique par l'impact combiné de la mise en réserve et des versements ponctuels liés à l'avancement de projets spécifiques non prévus en LFI.
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 365 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -13854,7 +13498,6 @@ Le Centre international d’études pédagogiques (CIEP), établissement public 
 Enjeux pour 2020 : Les enjeux 2020 de l’opérateur sont inscrits dans un environnement politique qui place la langue française au rang de grande cause nationale, et qui doit rendre à la France son statut de modèle de référence en matière d’éducation et de formation dans le monde. Conformément à son contrat d’objectifs 2019-2022, l’établissement devient l’opérateur pivot de la coopération éducative et linguistique en Europe et dans le monde. Dans ce contexte, l’opérateur accompagnera et relaiera les ambitions du gouvernement en matière notamment de francophonie et de plurilinguisme, en renforçant l’ensemble de ses actions au service de l’éducation, de la formation et du français, du préélémentaire au supérieur. La politique de partenariat sera amplifiée et valorisée, afin d’élargir les sources de financement et de poursuivre le développement de ses différents domaines d’activités : certifications, coopération en éducation, formation (FSPI – fonds de solidarité pour les projets innovants, les sociétés civiles, la francophonie et le développement humain – notamment). Pour accompagner au mieux ces enjeux stratégiques, et en concertation avec ses tutelles, l’opérateur poursuivra sa politique de numérisation, pour répondre aux évolutions technologiques, et pour maintenir sa compétitivité dans un domaine fortement concurrentiel. Le changement de nom de l’opérateur en «  France Education international », annoncé par le ministre à l’occasion du G7 Education en juillet 2019, permettra à ses actions de gagner en visibilité. Il traduit la volonté d’amplifier les missions de l’opérateur, avec des partenariats consolidés permettant d’asseoir son nouveau positionnement comme « ensemblier » de l’offre éducative française à l’international, et ainsi d’accompagner la nouvelle ambition européenne et internationale du ministère de l’éducation nationale et de la jeunesse.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2020 -->
 
 Déploiement des outils de pilotage stratégique en 2020 : Le contrat d’objectifs et de performance (COP), qui a été voté fin 2018 pour la période 2019-2022, permettra la poursuite des actions engagées en 2018 au travers notamment de la gestion des centres d’excellence de formation technique à l’étranger (CEFTE), de la politique de formation (suivi de nombreux projets financés par le FSPI), de la mise en œuvre des tests de positionnement en anglais pour les collégiens (avec des tests qui pourraient être expérimentés dès le printemps 2020). L’opérateur est chargé par son ministère de tutelle d’un certain nombre d’actions stratégiques et de prestige contribuant au développement de la francophonie dans le monde.
 
@@ -13890,7 +13533,6 @@ Actions prévues pour contribuer à la maîtrise des dépenses publiques en 2020
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 367 -->
 
 En 2020, la trésorerie de l’établissement, qui s’est élevée à 13,8 M€ fin 2018, permettra de couvrir la poursuite et le développement des activités de l’opérateur, de sorte qu’aucun versement de subvention pour charges de service public n’est prévu, à titre exceptionnel, pour cet exercice. Le niveau de subventionnement de l’opérateur par l’État sera réexaminé pour 2021 en tenant compte de l’évolution de ses ressources propres et de ses charges, dans le contexte de croissance de ses activités et de mise en œuvre de son contrat d’objectifs et de performance 2019-22. La poursuite du soutien de l’État au développement de l’opérateur se traduit notamment par une majoration de son plafond d’emplois, de 4 ETPT en 2020. La différence entre le montant de subvention pour charges de service public présenté dans le tableau de financement ci-dessus et le compte de résultat pour 2019 s'explique par l'impact combiné de la mise en réserve et des versements ponctuels liés à l'avancement de projets spécifiques non prévus en LFI.
 
@@ -13920,7 +13562,6 @@ Le statut et les missions du Centre national d’enseignement à distance (CNED)
 Enjeux pour 2020 : En 2020, le CNED poursuivra la production d’enseignements de spécialité dans le cadre de la réforme du lycée en complément de l’offre des établissements, poursuivra le développement et la diffusion de l’avatar « Jules » pour l’aide aux devoirs à destination des élèves de collège, ainsi que le développement d’un service de remplacement des enseignants absents sur courte durée. Parallèlement, il devra conforter son positionnement dans le domaine de la formation professionnelle continue, dans le cadre de la réforme induite par la loi 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2020 -->
 
 Déploiement des outils de pilotage stratégique en 2020 : Le premier contrat d’objectifs et de performance (COP) du CNED a été signé par le ministre de l’éducation nationale et de la jeunesse, et la ministre de l’enseignement supérieur, de la recherche et de l’innovation, le 4 avril 2019. Les quatre axes stratégiques contenus dans le COP sont les suivants :
 
@@ -13966,7 +13607,6 @@ Actions prévues pour contribuer à la maîtrise des dépenses publiques en 2020
 Le niveau de la subvention pour charges de service public allouée au CNED en LFI 2019 est reconduit en 2020. La différence entre le montant de subvention pour charges de service public présenté dans le tableau de financement ci-dessus et le compte de résultat pour 2019 s'explique par l'impact combiné de la mise en réserve et des versements ponctuels liés à l'avancement de projets spécifiques non prévus en LFI.
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 369 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -13996,7 +13636,6 @@ Enjeux pour 2020 : L’article 18 de la loi du 5 septembre 2018 pour la liberté
 Déploiement des outils de pilotage stratégique en 2020 : Le contrat d’objectifs et de performance (COP) en cours porte sur la période 2017-2019 et il fera l’objet d’un bilan auprès des tutelles. Un nouveau COP sera élaboré pour couvrir les années 2020-2022 et asseoir la stratégie de l’établissement dans le contexte de la réforme de la politique de l’orientation.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2020 -->
 
 Mise en œuvre de la politique immobilière en 2020 : Le SPSI 2016-2020 poursuit l’objectif de de privilégier une occupation dans les bâtiments relevant du domaine de l’Etat, notamment ceux des rectorats afin d’assurer une plus grande proximité avec les services académiques d’information et d’orientation. A cette date, seules les DRONISEP de Clermont Ferrand et de la Réunion relèvent de baux dans le secteur privé. Le site de Strasbourg, actuellement implanté sur un site du rectorat, fait l’objet d’un projet de mutualisation avec d’autres services de l’Etat. En 2020, la stratégie immobilière devra prendre en compte les mesures de réorganisation qui résulteront de la mise en œuvre de l’article 18 de la loi pour la liberté de choisir son avenir professionnel, concernant notamment les délégations régionales.
 
@@ -14026,7 +13665,6 @@ Actions prévues pour contribuer à la maîtrise des dépenses publiques en 2020
 La subvention pour charges de service public allouée à l’opérateur par le programme 214 est ramenée à 28,55 M€, soit une diminution de 1,03 M€ par rapport à l’exercice précédent, correspondant à la prise en compte progressive, à compter de 2020, de l'impact budgétaire pour l'opérateur du transfert d'une partie des missions assurées par les DRONISEP vers les régions. La différence entre le montant de subvention pour charges de service public présenté dans le tableau de financement ci-dessus et le compte de résultat pour 2019 s'explique par l'impact combiné de la mise en réserve et des versements ponctuels liés à l'avancement de projets spécifiques non prévus en LFI.
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 371 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -14057,7 +13695,6 @@ Déploiement des outils de pilotage stratégique en 2020 : La direction de l’o
 Mise en œuvre de la politique immobilière en 2020 : Les orientations stratégiques du Schéma pluriannuel de Stratégie Immobilière (SPSI) de l’établissement sont appréhendées en lien avec la réflexion sur les missions et le modèle économique de l’opérateur, notamment son enjeu de soutenabilité. C’est également dans le cadre d’une réflexion commune avec les autres parties prenantes (INSPE, rectorats) que pourra être envisagée la mise en place d’une politique volontariste de réduction de l’emprise immobilière et de réduction des coûts afférents.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2020 -->
 
 Actions prévues pour contribuer à la maîtrise des dépenses publiques en 2020 : Outre la poursuite des actions de densification des surfaces occupées, l’établissement accentuera la maîtrise de ses dépenses d’exploitation par :
 
@@ -14097,7 +13734,6 @@ Actions prévues pour contribuer à la maîtrise des dépenses publiques en 2020
 La subvention pour charges de service public allouée à l’opérateur par le programme 214 est ramenée à 87,08 M€, soit une diminution de -3,14 M€. Cette participation à la maîtrise de la dépense publique comprend notamment l’impact d’un schéma d’emplois négatif en 2020. La différence entre le montant de subvention pour charges de service public présenté dans le tableau de financement ci-dessus et le compte de résultat pour 2019 s'explique par l'impact combiné de la mise en réserve et des versements ponctuels liés à l'avancement de projets spécifiques non prévus en LFI.
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 373 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -14122,7 +13758,6 @@ La subvention pour charges de service public allouée à l’opérateur par le p
 Le schéma d’emplois 2020 de -47 ETP réduit le plafond d’emplois de -47 ETPT, ramenant celui-ci à 1  378 ETPT. Du fait d’un changement de méthode, les emplois précédemment inscrits au titre des autres emplois rémunérés par l’Etat par d’autres programmes ne figurent pas dans le volet opérateurs du PAP. Ces emplois, délégués par les rectorats, sont inclus dans les emplois des services régionaux, dans la répartition du plafond d’emplois par  services de la JPE des programmes concernés. Il convient de mentionner à ce titre les 91 ETP rémunérés par des rectorats dont dispose l'opérateur mais qui n'ont pu être renseigné dans le tableau.
 
 <!-- p. 375 -->
-<!-- entete-page: PROGRAMME 143 -->
 
 # Enseignement technique agricole
 
@@ -14140,7 +13775,6 @@ Le schéma d’emplois 2020 de -47 ETP réduit le plafond d’emplois de -47 ETP
 <!-- /sommaire -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Enseignement technique agricole Programme n° 143 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -14161,7 +13795,6 @@ Le secteur agricole est engagé dans une évolution des pratiques liée aux atte
 L’enseignement technique agricole bénéficie également du support de près de 280 exploitations agricoles et ateliers technologiques. Ces unités de production et de commercialisation ont une forte vocation pédagogique et sont également utilisées comme moyens d’expérimentation, de démonstration et de développement, permettant ainsi de remplir les missions spécifiques et originales de l’enseignement agricole. La place de l’enseignement public y est prépondérante avec 192 exploitations agricoles et 34 ateliers technologiques et centres équestres. Les établissements publics exploitent 18 900 hectares de surface agricole utile (SAU) dont près de 65 % ont obtenu une certification à dominante environnementale pour leur système de production et près de 22 % sont conduits en agriculture biologique, montrant ainsi pleinement leur rôle pionnier et d’innovation.
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Enseignement technique agricole Programme n° 143 377 -->
 
 L’enseignement agricole s’est doté d’un projet stratégique national, dans le cadre de la concertation préalable à l’élaboration de la loi n°2014-1170 du 13 octobre 2014 d’avenir pour l’agriculture, l’alimentation et la forêt. Il fixe le cap pour les prochaines années, l’accent étant mis sur le renforcement de la réussite des élèves, de l’insertion professionnelle et de la promotion sociale (à travers notamment un accès plus large vers l’enseignement supérieur), ainsi que sur sa contribution à la réussite du projet agro-écologique pour la France.
 
@@ -14182,7 +13815,6 @@ Dans l’enseignement agricole, le « bien vivre ensemble » a toujours été 
 Enfin, la volonté que l’appareil de formation agricole s’adapte, innove et expérimente, conformément aux nouvelles exigences de la société et aux besoins des futurs professionnels, s’accompagne de la préoccupation constante de maîtriser les coûts et de consolider la santé financière des établissements d’enseignement et de formation.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Enseignement technique agricole Programme n° 143 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Ces buts sont poursuivis à travers l’objectif 2 et se concrétisent, d’une part, via des dialogues de gestion portant sur l’adéquation entre la structure pédagogique et les moyens mis en œuvre (tant au niveau central, entre la DGER et les DRAAF, qu’au niveau local, entre les DRAAF et les établissements) et, d’autre part, par une action de vérification et, le cas échéant, de redressement, par la maîtrise des coûts, de la santé financière des établissements publics.
 
@@ -14201,7 +13833,6 @@ Par ailleurs, le ministère de l’agriculture et de l’alimentation, à côté
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement technique agricole Programme n° 143 379 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -14248,7 +13879,6 @@ Sources des données :base nationale de données des examens (DéciEA en juin e
 Mode de calcul : le taux de réussite aux examens est le rapport entre le nombre de candidats admis et le nombre de candidats présents aux examens. Les données concernent l’ensemble des candidats scolarisés en établissement (élèves, adultes et apprentis) présents aux examens par épreuves terminales, avec ou sans contrôle en cours de formation (CCF). Le brevet d’études professionnelles agricoles (BEPA), devenant un diplôme délivré en CCF pendant les deux 1ères années du baccalauréat professionnel en 3 ans, n’est plus pris en compte depuis 2013. Les données ne prennent pas en compte les examens par unités capitalisables, relatifs seulement à l’apprentissage et à la formation continue, qui ne sont pas encore intégrés au logiciel de suivi des examens.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Enseignement technique agricole Programme n° 143 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Les taux de réussite sont calculés par type de diplôme. Un taux de réussite global est ensuite calculé en faisant la moyenne des taux de réussite à chaque examen, pondérée par la part des présents à chaque examen dans l’ensemble des présents.
 
@@ -14292,7 +13922,6 @@ Mode de calcul  : L’indicateur a été modifié, à compter des résultats 20
 Source des données : l’enquête est effectuée auprès des diplômés de l’enseignement technique agricole par voie scolaire et par apprentissage (CAPA, Bac pro, Brevet professionnel et BTSA). Les personnes sont interrogées sur leur situation au 31 mars de l’année n. En cohérence avec l’enquête CEREQ à 3 ans, les jeunes sont interrogés 33 mois après la sortie.
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement technique agricole Programme n° 143 381 -->
 
 (*) : chaque diplôme fait l’objet d’une enquête tous les trois ans pour réduire le nombre de personnes à interroger annuellement. Dans le tableau de présentation des indicateurs, pour une année donnée, le taux d’insertion n’est renseigné que pour le(s) diplôme(s) enquêté(s) cette année-là. Les résultats de l'enquête d'insertion à 7 mois des BTSA réalisée en 2019 ne sont pas disponibles au moment de la rédaction de ce document.
 
@@ -14338,7 +13967,6 @@ Le niveau d’atteinte de cet objectif est mesuré par un indicateur de coût. �
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Enseignement technique agricole Programme n° 143 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -14359,7 +13987,6 @@ Le coût unitaire de formation par éléve est revu en augmentation pour 2019 et
 La cible 2020 est maintenue, les données de la rentrée 2019 étant provisoires.
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement technique agricole Programme n° 143 383 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -14392,7 +14019,6 @@ La cible 2020 est maintenue, les données de la rentrée 2019 étant provisoires
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Enseignement technique agricole Programme n° 143 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -14423,7 +14049,6 @@ La cible 2020 est maintenue, les données de la rentrée 2019 étant provisoires
 <!-- /tableau -->
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement technique agricole Programme n° 143 385 -->
 
 <!-- tableau id=p385-t226 pages=385 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -14447,7 +14072,6 @@ La cible 2020 est maintenue, les données de la rentrée 2019 étant provisoires
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Enseignement technique agricole Programme n° 143 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -14474,7 +14098,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 387 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -14512,7 +14135,6 @@ Les transferts impactant le programme 143 :
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p388-t136 pages=388 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -14561,7 +14183,6 @@ HYPOTHESES DE SORTIES
 803 sorties sont prévues, dont 280 au titre des prévisions de départs en retraites. Les autres mouvements correspondent à des mobilités, fins de contrats ou des  départs en détachement, en disponibilité, en congés parental, en congés de longue durée, etc.
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 389 -->
 
 HYPOTHESES D'ENTREES
 
@@ -14608,7 +14229,6 @@ Nombre d'apprentis pour l'année scolaire 2019-2020 :  17
 Les effectifs du programme sont gérés par des agents rattachés au programme 215 "Conduite et pilotage des politiques de l'agriculture". Les indicateurs de gestion des ressources humaines sont donc retracés au niveau ministériel sur ce programme.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p390-t171 pages=390 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -14646,7 +14266,6 @@ Socle Exécution 2019 retraitée 727,44 Prévision Exécution 2019 hors CAS Pens
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 391 -->
 
 Les dépenses de personnel du programme 143 sont fixées pour le PLF 2020 à 741,8 M€ (hors contribution au CAS Pensions) contre 739,0 M€ inscrits en LFI 2019, soit une évolution de 0,4%.
 
@@ -14695,14 +14314,12 @@ La ligne "Autres" de la rubrique "Autres variations des dépenses de personnel"�
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les mesures catégorielles 2020 s'inscrivent – pour une large part – dans le cadre de la mise en œuvre du protocole dit « parcours professionnels, carrières et rémunérations » (PPCR), qui induit une réforme de la politique de rémunération de la fonction publique par une restructuration des grilles indiciaires de tous les corps entre 2017 et 2021. L'impact pour le programme 143 est estimé en 2020 à 5,46 M€ (hors contribution au « CAS Pensions »).
 
 Concernant les autres mesures catégorielles, elles correspondent d'une part à des orientations interministérielles (clause de réexamen de l'IFSE dans le cadre du RIFSEEP) et d'autre part à des orientations ministérielles communes pour l'ensemble des programmes portant des dépenses de personnel (programmes 142, 143, 206 et 215) avec notamment l'accompagnement des parcours professionnels via deux plans de requalification (catégorie C vers catégorie B et catégorie B vers catégorie A). En 2020, elles représentent, pour le programme 143, une dépense de 0,34 M€.
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 393 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -14740,7 +14357,6 @@ Totaux 501 054 244 159 929 83 532 255 902
 Au 31 décembre 2019, le montant des engagements non couverts par des paiements devrait principalement correspondre au reste à payer (0,40 M€) au titre du contrat d'impact social (CIS). L'estimation des crédits de paiement sur les engagements d’années antérieures, à partir de 2021, correspondent à l’échéancier prévisionnel du contrat. L'objet de ce CIS est d'accompagner des jeunes issus de milieux modestes dans les domaines de l’aide à l’orientation, du soutien méthodologique, de la connaissance des filières et des métiers et des réseaux, pour leur permettre de définir leur projet professionnel, et plus largement, leur projet de vie avec confiance et ambition.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -14780,7 +14396,6 @@ Cette enveloppe finance les visites médicales obligatoires des élèves mineurs
 Il s'agit du financement des déplacements d'enseignants travaillant sur deux sites.
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 395 -->
 
 <!-- tableau id=p395-t152 pages=395 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14819,7 +14434,6 @@ Ces actions sont mises en œuvre, dans le cadre du système national d’appui �
 - appui pédagogique, notamment par la production de ressources dans une dynamique de développement du numérique éducatif (formations ouvertes et à distance, création et mise à disposition des enseignants de ressources numériques nouvelles) ;
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - appui au pilotage et à la gestion de l’enseignement agricole, en particulier dans le domaine des systèmes d’information et de communication et de l’alimentation des indicateurs de performance.
 
@@ -14866,7 +14480,6 @@ Le code du travail impose une visite médicale pour les élèves mineurs de 15 a
 ### Frais de déplacement des personnels enseignants :
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 397 -->
 
 ### AE : 315 000 € CP : 315 000 €
 
@@ -14907,7 +14520,6 @@ L’augmentation par rapport à la LFI 2019 (+0,30 M€) s’explique par la bud
 Le MAA rembourse aux caisses de la mutualité sociale agricole (MSA) les dépenses engagées par ces dernières et les prestations médicales générées par les accidents du travail des élèves et étudiants de l’enseignement et de la formation professionnelle. La dotation proposée correspond à la moyenne des dépenses constatées ces dernières années.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 DÉPENSES D’OPÉRATIONS FINANCIÈRES    AE : 170 000 €  CP : 170 000 €
 
@@ -14951,7 +14563,6 @@ Le code rural et de la pêche maritime (articles L. 813-9 et R. 813-46) dispose 
 Il s'agit des subventions de fonctionnement des fédérations des établissements privés et du financement de la formation des enseignants et des chefs d'établissements.
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 399 -->
 
 <!-- tableau id=p399-t152 pages=399 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14990,7 +14601,6 @@ L'aide financière aux établissements privés du rythme approprié (Maisons fam
 Un protocole d’accord signé le 30 mars 2018 entre le ministre chargé de l’agriculture et l’Union Nationale des Maisons Familiales Rurales (UNMFREO), fédération d'établissements du rythme approprié, encadre le montant de l’aide financière versée aux établissements du rythme approprié qui lui sont affiliés en arrêtant une enveloppe forfaitaire de crédits de 208,50 M€ par an sur la durée du protocole (2018-2020). Un dispositif, prévu dans le protocole, permet en outre de ne pas dépasser cette enveloppe de crédits.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Un protocole d’accord signé le 25 mai 2018 entre le ministre chargé de l’agriculture et l’UNREP, encadre le montant de l’aide financière versée aux établissements qui lui sont affiliés et qui œuvrent dans le cadre du rythme approprié, en arrêtant une enveloppe de crédits plafonnés à 10,35 M€ par an sur la durée du protocole (2018-2021).
 
@@ -15024,7 +14634,6 @@ Selon le code de l’éducation (articles L. 531-4 et L. 531-5), des bourses n
 L’action n°3 permet également la prise en charge des dépenses liées à la scolarisation en milieu ordinaire des élèves en situation de handicap. Ceux-ci bénéficient d’aides humaines, techniques, ou organisationnelles, notamment pour l’aménagement des examens, y compris en contrôle continu.
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 401 -->
 
 <!-- tableau id=p401-t166 pages=401 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -15074,7 +14683,6 @@ Pour l’enseignement supérieur court
 L’instruction et le paiement des bourses de l’enseignement supérieur et des aides au mérite ont été transférés au CNOUS à la rentrée scolaire 2015. A la rentrée 2019, la délégation de crédits sera faite directement aux CROUS, par conventionnement.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le MAA participe ainsi à la simplification administrative des démarches et améliore le service rendu aux étudiants et à leurs familles, en assurant un retour accéléré sur l’éligibilité du droit à bourse et le paiement mensuel des bourses sur critères sociaux, dès le premier mois de leur formation. L’aide au mérite, désormais limitée à 3 ans, est un montant fixe versé aux étudiants boursiers, titulaires d’une mention « très bien » à la dernière session du baccalauréat français et inscrits dans un établissement ou une formation habilitée à recevoir des boursiers.
 
@@ -15115,7 +14723,6 @@ Cette dotation progresse de +26 % en 2020, soit +2,98 M€ par rapport à la LFI
 - Le nombre de semaines minimum de travail des AESH sera augmenté à la rentrée scolaire 2019 de 39 à 41 semaines (application de la disposition du MENJ dans l'enseignement agricole – circulaire N° 2019-090 du 5 juin 2019) ;
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 403 -->
 
 - La circulaire DGEFP/SDPAE/MIP/MPP/2018/11 du 11 janvier 2018 transforme les contrats aidés en parcours emploi compétence. Le taux de prise en charge moyen par le ministère en charge de l'agriculture passe de 50 % à 70 %.
 
@@ -15161,7 +14768,6 @@ Cette action regroupe les moyens humains et financiers affectés à la mise en �
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -15210,7 +14816,6 @@ Ces crédits seront donc également consacrés aux actions de ce plan mises en p
 Les actions de coopération internationale s'appuient sur des réseaux d'établissements publics locaux d'enseignement et de formation professionnelle qui réalisent différentes actions en Europe et à l'international : échanges, stages à l’étranger, coopération institutionnelle et actions d’éducation à la citoyenneté et à la solidarité internationale.
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 405 -->
 
 Ces crédits correspondent à l'appui du MAA au fonctionnement de ces réseaux qui structurent, soutiennent et promeuvent l'action européenne et internationale des établissements de l’enseignement technique agricole. Par ailleurs, un crédit est prévu pour les actions internationales portées par le niveau national : journées nationales de la coopération internationale et rassemblement national des animateurs des réseaux.
 
@@ -15259,7 +14864,6 @@ Ces crédits financent :
 - les réseaux thématiques qui viennent en appui des exploitations agricoles et des ateliers pédagogiques des établissements d’enseignement agricole dans le domaine de la diffusion de pratiques innovantes en faveur de la transition agro-écologique.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 05 0,4%
 
@@ -15315,7 +14919,6 @@ FONCTIONNEMENT COURANT   AE : 6 302 598 €   CP : 6 302 598 €
 ### AE : 1 048 014 € CP : 1 048 014 €
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 407 -->
 
 Les inspecteurs à compétence générale, administrative ou pédagogique contrôlent les agents, établissements et dispositifs de formation, évaluent et conseillent. Les inspecteurs pédagogiques ont également en charge la rénovation des diplômes. La dépense correspond principalement aux frais de déplacement des inspecteurs. Un montant moyen de 154 € par jour d’inspection et un nombre de 6 400 jours d’inspection ont été retenus, soit un total de 0,99 M€, gérés au niveau national. La dépense budgétée comprend en outre l'équipement informatique, bureautique et de documentation des inspecteurs.
 
@@ -15342,7 +14945,6 @@ Par ailleurs, 0,17 M€ sont gérés directement par les services centraux et pe
 Les crédits sont affectés à la réalisation des enquêtes d’insertion. Les enquêtes d’insertion alimentent des indicateurs de performance au sens de la LOLF pour l’enseignement agricole technique. Elles permettent de suivre l’insertion professionnelle stabilisée des jeunes issus de l’enseignement agricole et les parcours de poursuite d’étude, et de mettre en adéquation formation et emploi.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 

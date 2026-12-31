@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -151,7 +150,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## SPORT, JEUNESSE ET VIE ASSOCIATIVE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sport jeunesse et vie associative Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -178,7 +176,6 @@ Cette refondation institutionnelle des politiques sportives permettra de mener �
 - le développement des pratiques sportives pour tous, partout, tout au long de la vie autour d’un objectif de trois millions de pratiquants supplémentaires, en intervenant en particulier sur les territoires carencés (politique de la ville et zones de revitalisation rurale) ou au profit de publics ciblés (femmes, personnes handicapées, salariés …) ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Sport jeunesse et vie associative Mission 9 -->
 
 - la mise en œuvre d’une stratégie nationale sport-santé organisée en 4 axes : le renforcement et la diffusion des connaissances relatives aux liens entre activités physiques et sportives ainsi qu’à leurs impacts, la meilleure protection de la santé des sportifs et le renforcement de la sécurité des pratiques, la promotion de la santé et du bien-être par l’activité physique et sportive et enfin le développement de l’offre et du recours à l’activité physique adaptée à des fins d’appui thérapeutique ;
 
@@ -203,7 +200,6 @@ Le bénévolat est la principale ressource des associations, notamment les plus 
 Enfin, aux côtés de l’engagement bénévole et volontaire, il existe des formes d’engagement citoyen ponctuel. C’est le cas de la réserve civique créée par la loi n° 2017-86 du 27 janvier 2017 relative à l'égalité et à la citoyenneté. Le dispositif, porté par la plateforme dénommée « Jeveuxaider.gouv.fr  par la réserve civique » connaît un réel succès. Ainsi, depuis l’ouverture de la plateforme, 6 668 organisations se sont enregistrées, initiant 11 046 missions (offrant aujourd’hui, près de 92 000 places) et, début septembre 2021, 331 031 réservistes y sont inscrits.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sport jeunesse et vie associative Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 La ressource salariée est également importante pour la structuration du projet associatif. C’est l’objet du fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) qui permet, au bénéfice des associations Jeunesse et éducation populaire (JEP) pour l’essentiel, de financer des emplois dans une perspective de développement de l’action de l’association.
 
@@ -232,7 +228,6 @@ Le service civique s’inscrit dans un objectif de développement des politiques
 Le service national universel est un projet de société qui a pour finalité de renforcer la cohésion sociale et nationale autour des valeurs de la République, susciter une culture de l’engagement et permettre à une génération de prendre toute sa part face aux grands enjeux sociaux et sociétaux de notre pays.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Sport jeunesse et vie associative Mission 11 -->
 
 Au total depuis 2019, plus de 70 000 jeunes auront effectué leur séjour de cohésion.
 
@@ -269,7 +264,6 @@ Concernant le secteur « Sport », la principale réforme est la mise en plac
 - renforcer la réserve civique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sport jeunesse et vie associative Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -307,7 +301,6 @@ Concernant le secteur « Sport », la principale réforme est la mise en plac
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Sport jeunesse et vie associative Mission 13 -->
 
 ### OBJECTIF 3 : Favoriser l'engagement et la mobilité de tous les jeunes (P163)
 
@@ -324,7 +317,6 @@ Concernant le secteur « Sport », la principale réforme est la mise en plac
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sport jeunesse et vie associative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -363,7 +355,6 @@ Concernant le secteur « Sport », la principale réforme est la mise en plac
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Sport jeunesse et vie associative Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -389,7 +380,6 @@ Concernant le secteur « Sport », la principale réforme est la mise en plac
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sport jeunesse et vie associative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p016-t114 pages=16 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -413,7 +403,6 @@ Concernant le secteur « Sport », la principale réforme est la mise en plac
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Sport jeunesse et vie associative Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -445,7 +434,6 @@ Concernant le secteur « Sport », la principale réforme est la mise en plac
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sport jeunesse et vie associative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p018-t114 pages=18 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -485,7 +473,6 @@ Concernant le secteur « Sport », la principale réforme est la mise en plac
 ### MINISTRE CONCERNÉ : JEAN-MICHEL BLANQUER, MINISTRE DE L’ÉDUCATION NATIONALE, DE LA JEUNESSE ET DES SPORTS
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sport Programme n° 219 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -520,7 +507,6 @@ Dans ce contexte de transformation de l’action publique, il a parallèlement �
 - de la nécessité d’éviter tout doublon avec l’ANS, dans le cadre de la stratégie définie par l’État dans une convention d’objectifs signée entre l’Agence et l’État ;
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Programme n° 219 Sport 21 -->
 
 - de la capacité à mettre en œuvre le plan de transformation ministériel arrêté en 2019, autour de six axes prioritaires d’intervention, dont certains dépendent directement de l’action de la direction des sports ;
 
@@ -553,7 +539,6 @@ Enfin, les conférences régionales du sport réunissent désormais l’ensemble
 Depuis la désignation par le Comité international Olympique (CIO) de Paris comme ville organisatrice des Jeux olympiques et paralympiques (JOP) de 2024, l’ensemble des acteurs du sport français se mobilise pour que ce rendez-vous historique soit une réussite, tant pour son organisation que par les résultats sportifs de l’équipe de France olympique et paralympique. L’ambition affichée d’une augmentation substantielle du nombre de médailles nécessite que soit optimisée la préparation des équipes de France et structurés les chemins de performance.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sport Programme n° 219 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Avec la création de l’ANS, dont l’une des missions est de favoriser le sport de haut niveau et la haute performance sportive, en particulier dans les disciplines olympiques et paralympiques, la France s’est dotée d’une structure autonome dédiée à l’accompagnement individualisé des athlètes et au suivi et à l’évaluation des moyens affectés à la performance au sein des fédérations sportives, s’inspirant en cela de modèles développés dans différents pays tels que le Royaume-Uni, la Norvège ou le Canada.
 
@@ -586,7 +571,6 @@ En ce sens, les Jeux olympiques et paralympiques constituent un puissant levier 
 Les Jeux olympiques et paralympiques vont permettre la mobilisation de 150 000 emplois. Il est impératif pour l’État et toutes les parties prenantes, de mettre en place les dispositifs adaptés pour pourvoir ces emplois dans un cadre qualitatif.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Programme n° 219 Sport 23 -->
 
 Le COJO Paris 2024 et la SOLIDEO se sont dotés de chartes sociales et d’insertion ambitieuses qui doivent permettre de recruter des publics en difficulté, notamment dans les quartiers prioritaires des politiques de la ville. L’objectif est d’engager ces publics dans un processus de qualification durable leur permettant de poursuivre une activité après l'événement.
 
@@ -627,7 +611,6 @@ Le sport est facteur d’éducation. La pratique d’une heure d’activité phy
 - favoriser l’intervention des associations sportives sur le temps scolaire et contribuer au développement du sport scolaire en veillant au déploiement territorial des conventions signées par 37 fédérations sportives délégataires avec les fédérations sportives scolaires (USEP – UNSS – UGSEL) ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sport Programme n° 219 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 - encourager et valoriser les écoles et les établissements scolaires à candidater à l’obtention du label Génération 2024 (cible de 20 % de labellisés à l’horizon 2024) et à déployer le dispositif des « 30 min d’activités physiques quotidiennes » en complément de l’EPS;
 
@@ -650,7 +633,6 @@ Pour permettre le développement pour tous des activités physiques et sportives
 La stratégie nationale sport santé (SNSS) 2019 – 2024 co-pilotée par le ministère des solidarités et de la santé et associant de nombreux départements ministériels et parties prenantes est inscrite dans le Plan national de santé publique et a pour objectif de changer de paradigme pour faire reconnaître pleinement l’activité physique et sportive comme un élément déterminant en matière de santé et de bien-être, pour toutes et tous, tout au long de la vie. Elle fera l’objet d’une évaluation au 1er semestre 2022
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Programme n° 219 Sport 25 -->
 
 La pratique des activités physiques et sportives est une réponse efficace aux enjeux de prévention de la perte d’autonomie (Cf. création de la 5ème branche de la sécurité sociale) de prévention des maladies ainsi qu’en matière de soin. Le déploiement des actions de la stratégie nationale sport-santé (SNSS) constitue donc une priorité.
 
@@ -675,7 +657,6 @@ Par ailleurs, le ministère poursuivra les efforts engagés en matière de :
 - lutte contre les incivilités, violences, discriminations, par le développement de la boite à outils de prévention et de sensibilisation que le ministère met à disposition des acteurs du sport sur les problématiques de racisme, de haine anti-LGBT+, d’atteinte à la laïcité, de violences entre supporters… Un nouvel appel à manifestation d’intérêt a également été lancé auprès d’associations impliquées sur ces problématiques afin d’appuyer les acteurs du monde sportif en matière de prévention ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sport Programme n° 219 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 - lutte contre les violences sexuelles, qui font l’objet d’une attention particulière. La cellule de traitement des signalements mise en place au sein du ministère sera renforcée, et aura la charge d’outiller et d’appuyer l’ensemble les réseaux du ministère (fédérations, établissements et services déconcentrés) afin d’assurer la remontée et le traitement efficace des signalements, notamment par une bonne maîtrise des procédures administratives et judiciaires qui peuvent être mobilisées et par l’accompagnement des agents chargés des enquêtes administratives (élaboration d’un guide de l’audition, appui juridique..). Le contrôle de l’honorabilité sera également renforcé par la mise en place d’un nouveau système d’information permettant de contrôler l’honorabilité des bénévoles licenciés.
 
@@ -694,7 +675,6 @@ Ce projet interministériel vise à structurer et à développer l'Économie du 
 La création de la Filière économique du Sport, matérialisée par la signature, en mars 2016, du Contrat de Filière Sport, associant les ministères de l’Économie et de l'Industrie, des Sports et des Affaires Étrangères, a permis de mettre en lumière l'enjeu économique et social national du sport, activité, qui représente au sens large 45 000 entreprises, environ 300 000 emplois, un poids économique de plus de 35 milliards d'euros, ainsi qu'un savoir-faire et une expertise reconnus, de la conception de matériel sportif à la gestion des infrastructures, en passant par l'Économie numérique. À cet égard, le marché mondial des grands événements sportifs, qui représente près de 50 milliards d'euros par an, constitue une opportunité majeure de développement. La croissance de la demande sportive mondiale ouvre en outre des opportunités très significatives à l'export pour les entreprises françaises, appuyées par Business France, tant en matière de construction et d'exploitation d'équipements que d'offre de services. L'Économie du sport constitue ainsi un véritable enjeu économique national pour renforcer l'attractivité de la marque France à l'export.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Programme n° 219 Sport 27 -->
 
 La démarche d'identification, de mise en œuvre et de développement des leviers de croissance collective de l'Économie du sport doit être poursuivie et amplifiée. Le gouvernement mise sur ce secteur économique pour relever la contribution du sport au PIB à 2% d'ici 2024. Cet effort s'appuie sur les deux axes majeurs que sont l'organisation des Jeux olympiques et paralympiques à Paris en 2024 et l'objectif volontariste de trois millions de pratiquants supplémentaires. Pour y parvenir, quatre priorités stratégiques sont poursuivies :
 
@@ -719,7 +699,6 @@ Cette nouvelle feuille de route, recentrée sur 30 actions structurantes, doit p
 - contribuer à accélérer la transition écologique du secteur sportif, en profitant du redémarrage de l'activité économique pour transformer les processus et les comportements de l'ensemble des acteurs de la chaîne de valeur.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sport Programme n° 219 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 <!-- tableau id=p028-t182 pages=28 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
@@ -743,7 +722,6 @@ Cette nouvelle feuille de route, recentrée sur 30 actions structurantes, doit p
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -780,7 +758,6 @@ Le ministère soutient la pratique sportive licenciée, car le club est porteur 
 Les personnes socialement défavorisées pratiquent nettement moins d’activités sportives que d’autres publics. Un des objectifs du ministère est de rapprocher la proportion des jeunes filles et des femmes parmi les détenteurs d’une licence sportive (38 % environ) de la proportion de femmes dans la population (51,5 %). De même, l’objectif visant à favoriser l’insertion des personnes handicapées passe par un soutien aux projets des fédérations spécifiques (handisport et sport adapté) mais aussi par une incitation des autres fédérations et des clubs qui leur sont affiliés à intégrer dans leurs activités les personnes handicapées.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Le ministère examine avec l’ensemble des partenaires les leviers à actionner permettant d’infléchir ces tendances et déploie des stratégies sectorielles associant l’ensemble des parties prenantes tel que dans le cadre de la stratégie nationale sport-santé 2019/2024 et de la stratégie nationale sport-handicaps 2020/2024. Cette politique se traduit également par la valorisation et la diffusion de « bonnes pratiques », la mise en place de processus d’évaluation, d’observation, de diagnostics, l’animation de réseaux assurés avec l’appui des pôles ressources nationaux.
 
@@ -820,7 +797,6 @@ Le décompte du nombre de clubs sportifs garantissant l’accueil de personnes e
 Le décompte du nombre d’associations sportives garantissant l’accueil de personnes en affection de longue durée (ALD) est effectué à partir d’un questionnaire croisé à l’attention des DRAJES (anciennement DRJSCS) et des fédérations sportives dont les critères ont été élaborés en 2019. Ces structures sont identifiées sur des sites Internet développés par les DRAJES en lien avec les ARS qui permettent, d’une part, à ces personnes et à leurs médecins traitants de trouver un club d’accueil et, d’autre part, aux structures sportives de faire connaître leurs activités. Le référencement d’une structure sportive par les DRAJES fait l’objet, préalablement à sa publication, d’une validation par le COPIL régional Sport Santé Bien- Être. L’identification et la généralisation des critères définis par le MENJS en lien notamment avec le ministère de la santé permettent une harmonisation progressive du recensement et du référencement des structures concernées et favorisent l’identification quantitative des clubs déclarant être en capacité d’accueillir des personnes en ALD, et d’autre part ceux accueillant réellement des personnes en ALD. C’est ce dernier chiffre qui permet de mesurer la réalité de la pratique sportive des personnes en ALD qui a été ici retenu.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 31 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -847,7 +823,6 @@ Le nombre de clubs garantissant l’accueil de personnes en affection de longue 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -899,7 +874,6 @@ Le champ de l’indicateur est limité aux fédérations bénéficiant d’un so
 - pour les fédérations multisports : 24 en réalisation de 2016 à 2018, 22 en 2019 et 21 en 2020 et 2021.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 33 -->
 
 Les données financières des fédérations agréées bénéficiant d’un soutien financier de l’Agence Nationale du sport sont communiquées au ministère dans les 6 mois suivant la clôture de leur exercice comptable. Les données de synthèse ne sont pas disponibles avant la fin du mois d’octobre n+1. Les données présentées en réalisation d’une année n sont élaborées à partir des comptes financiers de l’année n-1. La situation financière des fédérations s’améliorant habituellement selon un processus continu, elles passent d’une situation dégradée à une situation fragile avant de se trouver dans une situation financière satisfaisante.
 
@@ -941,7 +915,6 @@ Les prévisions prennent ainsi en compte les tendances observées, les première
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -966,7 +939,6 @@ Au niveau mondial, le sport de compétition est l’objet d’une concurrence to
 La qualité de « sportif de haut niveau » fait l’objet d’une reconnaissance juridique. Sont sportifs de haut niveau – stricto sensu – les sportifs classés par le ministère délégué aux sports dans les catégories « Elite », « Senior », « Relève » et « Reconversion ». Cette définition s’accompagne de l’octroi de certains droits : faire acte de candidature aux concours administratifs sans remplir les conditions de diplôme exigées, accéder aux grades et emplois publics de l’État et des collectivités territoriales sans se voir opposer de limite d’âge, bénéficier d’aides personnalisées de l’État… L’efficacité du dispositif repose sur un contingentement du nombre de sportifs inscrits sur les listes établies par le ministère chargé des sports.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 35 -->
 
 ### INDICATEUR mission 3.1 – Rang sportif de la France
 
@@ -1015,7 +987,6 @@ En 2021, l’indice POP classe dorénavant la France en 8 e position (JO hiver 2
 La France obtient 33 médailles, soit un résultat similaire à celui de Londres 2012 avec 35 médailles et 10 titres contre 11. Une analyse par fédération sera réalisée par l’ANS dès septembre 2021 pour identifier les leviers afin d’obtenir un meilleur résultat à Paris en 2024.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Ce recul de 3 places est lié à des JO réussis par d’autres nations comme l’Australie qui passe de 29 à 46 médailles entre 2016 et 2021, l’Italie qui bat son record du nombre de médailles avec 40 médailles (28 médailles en 2012 et 2016) et les Pays-Bas qui doublent presque leur nombre de médailles entre 2016 (19) et 2021 (36).
 
@@ -1062,7 +1033,6 @@ Les Jeux paralympiques de Tokyo 2021 se sont déroulés du 24 août au 05 septem
 La tenue des JP d’hiver à Pékin en 2022 permettra de réactualiser cet indicateur lors du PAP 2023.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 37 -->
 
 #### Sous-indicateur 3.1.3 Rang sportif apprécié à partir des résultats des médaillés dans les championnats du monde des sports olympiques
 
@@ -1115,7 +1085,6 @@ Pour 2019, le rang médaille de la France est 9e alors que ce classement corrig
 Le classement des nations en 2020 est peu éclairant compte tenu du report des JOP de Tokyo en 2021 et de l’annulation ou report de nombreux championnats du Monde suite à la crise sanitaire mondiale liée à la Covid-19. Pour exemple, la France a vu son nombre d’épreuves référencées passer de 266 en 2019 à 39 en 2020.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Sur la base de ces 39 épreuves, la France est 3e au rang des nations et 4eà l’indice PO grâce à 3 fédérations (cyclisme, triathlon et voile).
 
@@ -1152,7 +1121,6 @@ L’objectif est de réduire sensiblement la proportion d’anciens sportif(ve)s
 Cette année, le ministère a filtré le fichier transmis aux fédérations pour ne garder que les catégories Elite, Senior et reconversion, ainsi sur les 3 499 SHN sortants de listes seuls 409 concernent l’enquête. Les fédérations ont ainsi pu se concentrer sur les SHN prioritaires à suivre ce qui explique en partie, la diminution importante du nombre de situations inconnues pour atteindre 2,4 %. Ce chiffre, nettement en baisse, s’explique, en partie, par la volonté de nombreux sportifs de haut niveau, après de longues années dédiées à la pratique sportive intensive, de tourner la page et de s’engager dans leur « seconde vie ». Cette absence de réponse ne signifie nullement que les SHN sont en situation de recherche d’emploi. Cet indicateur a été calculé en ne prenant pas en compte les deux fédérations qui n’ont pas répondu à l’enquête, au-delà de ce taux de réponse partiel, les fédérations démontrent une forte implication dans la gestion des situations individuelles des sportifs pendant toute la durée de la conduite de leur double projet.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 39 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1187,7 +1155,6 @@ Ainsi, l’État met en place une réglementation et des actions d’information
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -1223,7 +1190,6 @@ L’indicateur ne porte que sur les prélèvements recueillis dans le cadre du p
 Les données pour les exercices 2017 et 2018 ont été reconstituées de manière estimative à partir des catégories de sportifs de haut niveau et professionnels, la définition des sportifs de niveau national et international n’ayant été établie qu’en 2019, en application de l’article L. 230-3 dans sa rédaction issue de l’ordonnance n° 2018-1178 du 19 décembre 2018.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 41 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1266,7 +1232,6 @@ En complément des indicateurs correspondant aux diplômes de la spécialité «
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1279,7 +1244,6 @@ Aussi, la prévision actualisée pour 2021 de 72 % tient compte de ce réalisé 
 S'agissant de la proportion de diplômés du champ animation, un peu plus de 2 500 diplômes de niveau IV du ministère champ animation (BPJEPS « animation ») ont été délivrés pendant la période de référence. Entre décembre 2020 et février 2021, près de 1 600 de leurs titulaires ont renseigné l’enquête soit un taux de réponse (pour les régions concernées par l’enquête) de 62,7 %, en hausse de près de quatre points par rapport au dernier RAP. En 2019, une fois pris en compte le redressement pour l’absence de la Normandie, 80,8 % des titulaires d’un BPJEPS « animation » sont en emploi et 80,8 % d’entre eux ont leur poste principal en relation directe avec le diplôme obtenu. Ces indicateurs sont stables par rapport à l’année dernière. Souvent employés par les collectivités territoriales, les titulaires d’un BPJEPS « Animateur » semblent peu touchés par la crise.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1310,7 +1274,6 @@ S'agissant de la proportion de diplômés du champ animation, un peu plus de 2 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1339,7 +1302,6 @@ S'agissant de la proportion de diplômés du champ animation, un peu plus de 2 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 45 -->
 
 <!-- tableau id=p045-t226 pages=45 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1366,7 +1328,6 @@ S'agissant de la proportion de diplômés du champ animation, un peu plus de 2 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1398,10 +1359,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 47 -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1444,7 +1403,6 @@ Les évolutions par rapport à la LFI 2021, qui représentent un montant total d
 - compte tenu, d'une part, de l'effet du GVT positif ce qui représente un coût de +0,6 M€ et, d'autre part, du transfert en provenance du titre 2 du P219 de 20 postes chargés de la mise en place dans les CREPS de la réforme de haut niveau (+1,56 M€);
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 49 -->
 
 - ajustement des opérations d'investissement immobilier, sous forme de dotations en fonds propres aux établissements concernés - INSEP et Ecoles nationales (+3,90 M€ en AE et +0,70 M€ en CP) pour la mise en place d’un plan pour faire face aux dépenses de gros entretien et renouvellement (GER), notamment à l’approche des Jeux olympiques et paralympiques de 2024 pour l’INSEP (partie Sud non couverte par le contrat de partenariat public privé) ;
 
@@ -1484,7 +1442,6 @@ Pour 2022, le montant du titre 2 du programme 219 s'élève à 119,71 M€ en A
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p050-t136 pages=50 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1528,7 +1485,6 @@ Dans le cadre de la réforme du sport de haut niveau, ces 20 CTS ont été bascu
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 51 -->
 
 Le schéma d’emplois est stabilisé en 2022 : le nombre d’entrées est égal au nombre de sorties (en ETP). Il est prévu l’organisation d’un concours de professeur de sport en 2022 avec 15 postes pour l’option CTS (conseiller technique sportif).
 
@@ -1578,7 +1534,6 @@ S’agissant des CTS identifiés en administration centrale, il s’agit des dir
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p052-t164 pages=52 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1636,7 +1591,6 @@ S’agissant des CTS identifiés en administration centrale, il s’agit des dir
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 53 -->
 
 La mesure de périmètre concerne le transfert de 20 ETP dès le 1 er janvier 2022 (soit 20 ETPT) au titre du transfert de la compétence relative à la haute performance dans les CREPS, dans le cadre de la réforme de l’organisation territoriale de l’État (OTE). Ces emplois sont valorisés à hauteur de 1,08 M€ Hors CAS Pensions.
 
@@ -1667,7 +1621,6 @@ En effet, l’évolution des missions des CTS nécessite que le DTN soit accompa
 Les dépenses d'action sociale sont comptabilisées sur le programme 214 - Soutien de la politique de l'éducation nationale.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1692,7 +1645,6 @@ Le tableau ci-dessus présente un bilan de l’opération en termes de durée de
 Enfin, dans le tableau ci-dessous, qui présente la dépense complète par nature, il est à noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 55 -->
 
 <!-- tableau id=p055-t141 pages=55 lignes=AE|CP -->
 - **Unité** : (en millions d'euros)
@@ -1733,7 +1685,6 @@ En 2021 ont été signé deux nouveaux avenant :
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p056-t130 pages=56 -->
 - **Titre** : Génération CPER 2021-2027
@@ -1775,7 +1726,6 @@ A ce stade, aucun montant n'est donc contractualisé. Le montant indiqué est do
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 57 -->
 
 ### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -1808,7 +1758,6 @@ Au total 7 M€ en 2022 sont ainsi réservés aux territoires ultramarins.
 En dehors de l’enveloppe dédiée à ces territoires, les DROM-COM ont la possibilité de bénéficier des dispositifs de droit commun de l'ANS (plan aisance aquatique, équipements destinés à la Haute Performance notamment pour les travaux relatifs aux CREPS, Plan de relance en matière de rénovation énergétique centres de préparation des Jeux olympiques et paralympiques Paris 2024).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1847,7 +1796,6 @@ Le solde prévisionnel des engagements non couverts par des paiements au 31 déc
 Les clés d’ouverture des crédits de paiement sur AE 2021 indiquées dans l’échéancier ci-dessus ne sont pas significatives car elles sont très globales, s’appliquant à l’ensemble du programme 219, où prédominent très largement les crédits d’intervention (plus des ¾ des crédits du programme hors titre 2) pour lesquels AE = CP.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 59 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1883,7 +1831,6 @@ Hors subvention attribuée à l'ANS, l’action 1 du programme 219 « Sport »
 - la compensation auprès de l’agence centrale des organismes de sécurité sociale (ACOSS) des exonérations de charges sociales accordées au titre de la rémunération des arbitres et juges sportifs.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Enfin, l'ANS est chargée du soutien financier au développement des pratiques sportives, notamment en directions des publics, territoires ou thématiques prioritaires, au plan national et territorial, selon les orientations de son conseil d'administration et conformément à la convention d'objectifs 2020-2024 qu'elle a conclu avec l'État en application de la loi n° 2019-812 du 1er août 2019.
 
@@ -1927,7 +1874,6 @@ Cette dotation est destinée en premier lieu à couvrir les charges du Musée na
 - la subvention de fonctionnement est d’un montant identique à celui de la LFI 2021 (soit 1,69 M€).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 61 -->
 
 En deuxième lieu, des subventions pour charges de service public sont versées aux Écoles et à l’INSEP pour la mise en œuvre d’actions entrant dans le champ des protocoles et accords intergouvernementaux : la dotation des LFI précédentes (0,13 M€ en AE = CP) est reconduite à cet effet. Ces accords ont pour objet de favoriser la formation de formateurs, de développer des échanges d’experts (entraîneurs, etc.) et d’étendre la connaissance réciproque de l’organisation du sport.
 
@@ -1956,7 +1902,6 @@ Les autres dispositifs relevant de l’action 01 du programme 219 voient leurs d
 - 0,22 M€ en AE et CP pour des projets sportifs prenant en compte les sports de nature, le développement durable et la préservation de l’environnement – que ce soit au plan national ou à l’échelon déconcentré. Le ministère chargé des sports continue à accorder la priorité au développement durable. Ce dispositif constitue un transfert aux autres collectivités.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Il est également prévu une enveloppe de 0,50 M€ en AE et CP pour financer la participation de la France aux Jeux de la Francophonie à Kinshasa en République démocratique du Congo, initialement prévus en 2021 et reportés en 2022.
 
@@ -1996,7 +1941,6 @@ En outre, dans le cadre d'un nouveau volet "optimisation de la performance", l'A
 Le champ du sport de haut niveau repose sur des critères bien établis qui sont  : la reconnaissance du caractère de haut niveau des disciplines sportives ; les compétitions de référence ; la liste des sportifs de haut niveau ; les Projets de performance fédéraux (PPF) (qui ont succédé aux parcours de l’excellence sportive (PES)). Il s’appuie sur le réseau existant des 1 442 conseillers techniques sportifs (CTS) auprès des fédérations sportives (effectif correspondant au plafond d'emplois de la LFI 2022), dont les crédits de rémunération et de cotisations sociales (titre 2) sont imputés sur le programme 219 depuis 2020.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 63 -->
 
 Depuis la réforme de l’INSEP (décret du 25 novembre 2009), cet établissement est chargé de l’animation du réseau du sport de haut niveau constitué par les établissements publics du ministère et les structures retenues dans le cadre des parcours de l’excellence sportive des fédérations sportives. Depuis 2013, cette mission s’est considérablement renforcée avec la conduite de plusieurs actions dans le cadre du réseau « Grand INSEP » dont le pilotage est assuré par l’INSEP. Le principal objectif poursuivi par ce dispositif est de renforcer le travail collaboratif entre les établissements (mutualisation, partage d’outils et d’expériences, travaux techniques thématiques conduits par 8 équipes projet, etc.) et donc d’améliorer la qualité de l’accompagnement des sportifs de haut niveau sur l’ensemble du territoire.
 
@@ -2025,7 +1969,6 @@ Ainsi, les moyens d'intervention de l'ANS sont axés principalement sur le recru
 S’agissant de la retraite des sportifs de haut niveau, instaurée par la loi de financement de la sécurité sociale pour 2012, le ministère assure sur le programme « Sport » la compensation du coût de la validation de trimestres par le versement d’une contribution à la branche vieillesse du régime général de sécurité sociale.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Depuis 2016, la couverture des accidents du travail et des maladies professionnelles, instaurée par la loi n° 2015-1541 du 27 novembre 2015 visant à protéger les sportifs de haut niveau et professionnels et à sécuriser leur situation juridique et sociale, est financée par des crédits spécifiques.
 
@@ -2066,7 +2009,6 @@ En application du contrat de PPP signé en 2006 pour la rénovation de l’INSEP
 - Des travaux de sécurisation et d’accessibilité du site (déplacement et modernisation du PC sécurité, gestion des flux, accessibilité…) ;
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 65 -->
 
 - La modernisation du pôle médical notamment par l’installation de la climatisation, l’acquisition d’un nouvel équipement d’imagerie médicale (E-OS), ainsi que des réaménagements destinés à améliorer les capacités d’accueil des sportifs et patients;
 
@@ -2095,7 +2037,6 @@ La subvention prévue pour l’Institut national du sport, de l’expertise et d
 Par ailleurs, une dotation de 0,27 M€ en AE et CP pour les Écoles nationales (ENSM et ENVSN) et l’IFCE, identique à la dotation des années précédentes, est destinée à l’accompagnement des sportifs de haut niveau et des sportifs classés en liste ministérielle « Espoir » dans la réalisation de leur double projet, sportif et scolaire, au sein de ces établissements, en particulier à travers le déploiement des projets de performance fédéraux construits pour l’olympiade 2017-2020 (PPF).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Enfin, une subvention de 3,11 M€ en AE = CP (soit la reconduction par rapport à la LFI 2021) est prévue pour le fonctionnement de l’Agence nationale du sport (financement de la masse salariale principalement) relevant du haut niveau, complétant ainsi la subvention de fonctionnement de même montant inscrite sur l'action 01 au titre du développement des pratiques sportives (sport pour le plus grand nombre).
 
@@ -2136,7 +2077,6 @@ Ces crédits couvrent :
 Cette subvention globalisée à l'ANS constitue un transfert aux autres collectivités.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 67 -->
 
 2) la subvention correspondant à la rémunération du personnel des Centres de ressources, d’expertise et de performance sportives (CREPS), pour un montant de 55,88 M€ en AE = CP.
 
@@ -2185,7 +2125,6 @@ Ce dispositif constitue un transfert aux autres collectivités ;
 9) les subventions pour l'organisation des grands événements sportifs internationaux (GESI), pour un montant de 9,9 M€ en AE et 5,7 M€ en CP (compte tenu de l'échéancier théorique de couverture des AE et en CP pour les différentes opérations programmées, à caractère pluriannuel). Ce montant est la reconduction de celui de la LFI 2021 compte tenu de l’impact de la crise sanitaire en 2020 et en 2021 sur la tenue ou du décalage des GESI et des incertitudes pesant sur les conditions d'organisation de ces évènements.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Ce dispositif constitue un transfert aux autres collectivités ;
 
@@ -2233,7 +2172,6 @@ Cette ambition répond à deux fléaux :
 - le second, celui des inégalités dans l’accès aux activités physiques et sportives en favorisant l’accès à toutes et tous sur l’ensemble du territoire, ce qui doit permettre aussi de réduire les inégalités sociales de santé.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 69 -->
 
 Cette stratégie est structurée autour de 4 axes visant à renforcer et diffuser les connaissances sur le sujet, protéger la santé des sportifs et assurer la sécurité des pratiquants, préserver la santé et développer des parcours de soin intégrant des activités physiques et sportives pour le traitement des affections de longue durée.
 
@@ -2256,7 +2194,6 @@ De même, le lancement du « savoir rouler à vélo », mesure du Comité interm
 Aussi, le ministère délégué aux sports s’engage particulièrement en faveur de la prévention pour les plus jeunes par l’apprentissage de la natation et du vélo dans le cadre des campagnes « J’apprends à nager  », « aisance aquatique » et « Savoir rouler à vélo ».
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Prévention du dopage
 
@@ -2285,7 +2222,6 @@ La politique du ministère de l’éducation nationale, de la jeunesse et des sp
 Des crédits supplémentaires seront mobilisés en 2022 afin de lutter plus efficacement contre les incivilités et les violences.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 71 -->
 
 <!-- tableau id=p071-t160 pages=71 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2324,7 +2260,6 @@ Les crédits d'intervention de cette action s'élèvent à 22,58 M€ en AE = CP
 2) actions nationales relevant des stratégies et priorités de politiques publiques (dispositif intitulé «  actions nationales de protection des sportifs » jusqu’en 2021) : 0,38 M€ en AE = CP, soit la reconduction de la dotation des années précédentes ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 3) actions déconcentrées de promotion des activités physiques et sportives (APS) et de suivi médical des sportifs (1,46 M€ en AE = CP sur les BOP régionaux, dotation identique à celle de ces dernières années).
 
@@ -2357,7 +2292,6 @@ Il s’agit principalement d’actions nationales de prévention, qui sont dédi
 8) la reconduction des 0,45 M€ (en AE = CP) au profit du BOP local de La Réunion au titre du plan interministériel « Vigie requins renforcée ». Une l’évaluation est en cours sur ce dispositif pour lequel la contribution de l’État était prévue initialement jusqu’en 2021.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 73 -->
 
 Enfin, il est rappelé que, depuis 2020, les subventions aux fédérations sportives sont attribuées par l'Agence nationale du sport, toujours dans le cadre de conventions d'objectifs relatives à la structuration et au développement des activités médicales (suivi médical réglementaire des sportifs de haut niveau et des sportifs classés «  espoirs », encadrement sanitaire des équipes de France, promotion de la santé par la pratique sportive, prévention du dopage). Ces crédits sont issus de la subvention globalisée versée par le ministère à l'Agence sur le programme 219.
 
@@ -2409,7 +2343,6 @@ Les contrats d’objectifs et de performance (COP) des établissements tiennent 
 Enfin, les DRAJES habilitent l’ensemble des formations conduites sur le territoire permettant ainsi de garantir une certaine qualité de ces dernières.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Dispositif SESAME (Sésame vers l’emploi dans le sport et l’animation pour les métiers de l’encadrement)
 
@@ -2450,7 +2383,6 @@ Ils se décomposent en :
 2) moyens permettant d'animer les dispositifs régionaux d’observation de l’emploi et de la formation (DROEF), à hauteur de 0,50 M€ en AE et en CP (comme les années précédentes). Ces crédits des BOP régionaux sont mis en place pour le recueil des données régionales sur l’emploi, les métiers et l’insertion professionnelle dans le champ de l’animation sportive et visent à permettre d’analyser la relation emploi – formation ainsi que les besoins en matière de formation, en cohérence avec les données des conseils régionaux et des partenaires sociaux. Par ailleurs,  ils contribuent à l'émergence de schémas régionaux du sport ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 75 -->
 
 3) dépenses de fonctionnement courant au niveau central, reconduites au niveau atteint ces dernières années (0,20 M€ en AE et en CP). Ces dépenses sont nécessaires à la mise en œuvre des actions de formation et de promotion des métiers du sport : soutien au fonctionnement du Pôle national des métiers de l’encadrement du ski et de l’alpinisme, via une délégation de crédits sur le BOP régional de la région AURA jusqu’en 2021, et qui sera être transformé en Service à compétence nationale en 2022, frais d’organisation de regroupements et groupes de travail (notamment investis dans la rénovation des formations), achat de documentation, études diverses etc.
 
@@ -2501,7 +2433,6 @@ Le travail d’ingénierie qui est réalisé consiste en la définition des mét
 Ce dispositif constitue un transfert aux autres collectivités ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 3) Le dispositif SESAME : 2,80 M€ en AE et CP sont reconduits (même dotation que les dernières précédentes). Ces crédits doivent permettre d’accompagner 1 000 nouveaux jeunes dans le champ du sport et de l'animation (hors Plan de relance).
 
@@ -2510,7 +2441,6 @@ Ce dispositif constitue un transfert aux autres collectivités.
 Par ailleurs, il est rappelé que les subventions aux fédérations sportives sont attribuées depuis 2020 par l'Agence nationale du sport, toujours dans le cadre de conventions d'objectifs relatives à l'effort de formation. Ces crédits seront issus de la subvention globalisée versée par le ministère à l'Agence sur le programme 219.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 77 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -2551,7 +2481,6 @@ Les transferts correspondent :
 - pour l'essentiel aux subventions prévues pour l'ANS au titre de ses dépenses d'intervention (129 M€, dont 40,3 M€ = CP pour le développement des pratiques et 88,7 M€ pour la haute performance et le haut niveau, toujours en AE = CP) ; ce montant est stable par rapport à la LFI 2021.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - comme les années passées, à la rémunération via l'ASP (opérateur d'un autre programme, le programme 149 "Économie et développement durable de l’agriculture et de la forêt") des stagiaires de l'INSEP en formation professionnelle continue (reconduction de la subvention de 0,175 M€ en AE = CP).
 
@@ -2603,7 +2532,6 @@ Les emplois sous plafond s'établissent à 555 ETPT pour 2022 (contre 559 ETPT e
 Cette variation de -4 ETPT  par rapport à la LFI 2021 est justifiée par un schéma d'emploi négatif d'1 ETP (correspondant à 1 ETPT) qui sera appliqué aux Écoles nationales des sports, ainsi qu'une diminution de 3 ETPT correspondant à un abattement de vacances structurelles.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 219 Sport 79 -->
 
 ## OPÉRATEURS
 
@@ -2642,7 +2570,6 @@ Perspectives 2022
 Les moyens financiers (crédits budgétaires issus du  programme 219 et taxes affectées) seront stabilisés afin de permettre à l'ANS de poursuivre le développement de ses actions.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sport Programme n° 219 OPÉRATEURS PLF 2022 -->
 
 Participation de l’opérateur au plan de relance
 
@@ -2686,7 +2613,6 @@ Cette stabilisation des ressources de l'ANS comprend toutefois un changement de 
 Le montant des taxes affectées perçues par l'ANS, soit 180,5 M€ avant frais d’assiette et de recouvrement (FAR), est également stabilisé par rapport à 2021.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 219 Sport 81 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2728,7 +2654,6 @@ Pour ce faire, elle développe des recherches appliquées dans les domaines de l
 L’ENVSN développe une offre de formations aux métiers de la voile et des sports nautiques sans disposer de monopole en ces domaines. Elle est dès lors confrontée à une forte concurrence sur ce champ d’intervention et dans son bassin géographique d’implantation. Par ailleurs, cette école apporte son expertise et sa valeur ajoutée en tant que centre de ressources dans le champ du sport de haut niveau sans être systématiquement l’opérateur privilégié des fédérations nautiques, notamment celle de voile.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Sport Programme n° 219 OPÉRATEURS PLF 2022 -->
 
 Un contrat d’objectifs et de performance (COP) a été mis en place pour la période 2019-2022. Ce COP s’inscrit d’une part, dans la politique et les orientations de développement du sport définies par le ministère délégué aux sports dans la perspective des Jeux Olympiques et Paralympiques de Tokyo organisés en 2021 et Paris 2024 et d’autre part, dans la politique gouvernementale relative à la stratégie nationale pour la mer et le littoral, notamment celle liée au développement territorial des activités nautiques. Une réflexion est actuellement en cours sur l’évolution du projet et du statut de l’ENVSN pour une meilleure articulation avec l’administration de la mer.
 
@@ -2764,7 +2689,6 @@ La subvention pour charges de service public du ministère chargé des sports es
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 219 Sport 83 -->
 
 Les crédits inscrits en dotation en fonds propres sont destinés à faire face aux dépenses de GER de ces établissements. L’essentiel des crédits est destiné à l'ENVSN : cela permettra la rénovation de l’ensemble des menuiseries extérieures des bâtiments, de l’école et la régulation des installations de chauffage. L’ensemble de cette démarche s’inscrit dans l’amélioration de la qualité des installations à disposition des équipes de France en vue de la préparation des JOP 2024.
 
@@ -2804,7 +2728,6 @@ Ses missions exercées dans le domaine du sport de haut niveau sont les suivante
 - Assurer, en liaison avec les fédérations sportives, l’accompagnement et le suivi des sportifs de haut niveau. Il s’agit de mettre en place un accompagnement spécifique autour du projet de vie de l’athlète caractérisé par la conjonction entre la réussite du projet sportif, du projet de formation ou professionnel et l’épanouissement personnel du sportif de haut niveau, la formation et la préparation des sportives et des sportifs dans les disciplines olympiques et paralympiques. Il s’attache à proposer les conditions de la réussite de leur double projet, sportif et scolaire ou professionnel. L’INSEP accueille 19 sports résidents, 24 disciplines olympiques et paralympiques, 800 Sportifs de Haut Niveau (SHN) dont 530 accueillis à l’année, 130 mineurs scolarisés de la 3ème à la terminale, 150 entraîneurs nationaux sur un campus de 28 hectares. L’INSEP accueille par ailleurs de nombreux stages d’entraînement des équipes de France et internationales ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Sport Programme n° 219 OPÉRATEURS PLF 2022 -->
 
 - Fédérer et favoriser la diffusion de connaissances et de bonnes pratiques en matière de performance sportive au profit des équipes de France olympiques et paralympiques. Le Grand INSEP est une organisation en réseau de centres d’entraînement et de formations maillant le territoire français et favorisant la mutualisation des expertises au service des athlètes et de leur encadrement. Le label Grand INSEP accordée aux centres (26 centres labellisés à ce jour) constitue une marque de qualité accordée à ces centres qui répondent aux exigences du sport de haut niveau. L’objectif de l’établissement est de promouvoir l’excellence en garantissant l’environnement de la performance du SHN, « où qu’il vive, où qu’il s’entraîne et où qu’il se prépare pour gagner » ;
 
@@ -2834,7 +2757,6 @@ Le contrat d’objectifs et de performance de l’INSEP a été signé le 3 déc
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 219 Sport 85 -->
 
 En LFI 2022, il est prévu une subvention pour charges de service public (SCSP) de 23,3 M€ en AE=CP, dont 19,61 M€ pour la masse salariale de cet opérateur.
 
@@ -2874,7 +2796,6 @@ Les opérations prévues concernent :
 Le plafond d'emploi de l'INSEP passera de 282 en 2021 à 277 ETPT en 2022, soit une diminution de - 5 ETPT. L’augmentation générale du nombre d’emplois rémunérés par l’INSEP (+5 ETPT) concerne les emplois hors plafond rémunérés sur ressources propres notamment par les conventions dédiées aux travaux de recherche.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Sport Programme n° 219 OPÉRATEURS PLF 2022 -->
 
 ### MNS - MUSÉE NATIONAL DU SPORT
 
@@ -2924,7 +2845,6 @@ Outre les activités traditionnelles du musée qui trouvent traduction en partie
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Programme n° 219 Sport 87 -->
 
 La LFI 2021 prévoyait, avant mise en réserve, une subvention pour charge de service public de 3,03 M€, dont 1,34 M€ pour la masse salariale de l'établissement.
 
@@ -2960,7 +2880,6 @@ Le plafond d'emploi du Musée national du sport est stabilisé à 23 ETPT en 202
 ### MINISTRE CONCERNÉ : JEAN-MICHEL BLANQUER, MINISTRE DE L’ÉDUCATION NATIONALE, DE LA JEUNESSE ET DES SPORTS
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Jeunesse et vie associative Programme n° 163 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2987,7 +2906,6 @@ Aux côtés de l’engagement bénévole et volontaire, il existe des formes d�
 Dans le même domaine, mais dans une logique d’intervention différente, la mise en place du compte d’engagement citoyen (CEC) constitue une opportunité majeure de renforcer la formation des bénévoles, dont la montée en puissance est financée par une dotation en augmentation. Ce sont ainsi 14,4 M€ qui seront consacrés en 2022 à la couverture des droits à formation acquis par les bénéficiaires, reconnaissant et valorisant ainsi leur engagement. Le dispositif est désormais pleinement opérationnel.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Jeunesse et vie associative Programme n° 163 91 -->
 
 La ressource salariée est également importante pour la structuration du projet associatif. C’est l’objet du Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) qui permet, au bénéfice des associations «  jeunesse et éducation populaire » pour l’essentiel, de financer des emplois dans une perspective de développement de l’action de ces organismes. À cet égard, le soutien aux associations, qui elles-mêmes soutiennent les associations telles que les centres de ressources et d’information des bénévoles (CRIB) est également essentiel. Les moyens consacrés à ces dispositifs seront stabilisés en 2022 à hauteur de 40,2 M€. Le Plan de relance prévoit par ailleurs le financement, hors programme Jeunesse et vie associative, de 1 000 postes FONJEP supplémentaires en 2022.
 
@@ -3012,7 +2930,6 @@ Nombre d’associations d’éducation populaire bénéficient en outre d’unit
 Les politiques de jeunesse développées par le programme répondent à deux objectifs : accompagner le parcours des jeunes vers l’autonomie, lutter contre le non recours aux droits sociaux en améliorant l’information sur les droits et en simplifiant les modalités d’accès.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Jeunesse et vie associative Programme n° 163 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 S’agissant du programme 163, plusieurs mesures, concourant à cet objectif sont mises en avant :
 
@@ -3053,7 +2970,6 @@ Pour 2022, les crédits inscrits sur le programme 163 s’élèvent à 110 M€.
 Annoncé par le président de la République le 1er mars 2020 dans la continuité du plan <<1 jeune, 1 solution>>, le dispositif « 1 jeune, 1 mentor » vise à accroître le nombre de jeunes qui bénéficient de l'accompagnement d'un mentor (étudiant, professionnel en exercice ou retraité), pendant leur parcours scolaire, dans leurs choix d'orientation ou en phase d'insertion professionnelle.  Ce plan national de soutien au mentorat, doté de 27 M€ sur le programme 163 « Jeunesse et vie associative », va permettre aux associations d’accompagner 100 000 jeunes fin 2021 et 200 000 fin 2022.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Jeunesse et vie associative Programme n° 163 93 -->
 
 ### Agir en faveur de loisirs éducatifs de qualité
 
@@ -3078,7 +2994,6 @@ Le traité d’Aix-la-Chapelle du 22 janvier 2019 entre la France et l’Allemag
 L’accès des jeunes à l’information, dans tous les domaines, est une condition indispensable de leur accès à cette autonomie en matière d’emploi, mais aussi de logement, de santé, de culture, de loisirs. Trop souvent encore, les jeunes se heurtent à des difficultés liées à la grande complexité et au foisonnement des offres dans chacun de ces domaines. Pour résorber ces difficultés, le ministère a entrepris de repositionner le réseau Information Jeunesse. Fort de 1 300 points d’accueil répartis sur l’ensemble du territoire et capable de délivrer une information à la fois généraliste et précise, ce réseau constitue un outil très important à conforter. Le programme assurera le financement de ce réseau à hauteur de 6,8 M€ en 2022.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Jeunesse et vie associative Programme n° 163 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Parallèlement, le ministère a entrepris de développer un outil numérique, la « boussole des Jeunes », qui permettra aux jeunes, de manière simple, intuitive et précise de trouver le service le plus proche ou l’information indispensable à la poursuite de leur parcours. Cet outil est conçu comme une plate-forme numérique au mode de fonctionnement simple et intuitif. Elle est aujourd’hui opérationnelle sur 25 territoires recouvrant au total plus de 1 000 communes accueillant près d’un million de jeunes. Par ailleurs, 20 nouveaux territoires se sont engagés à déployer la Boussole à leur tour d’ici les prochains mois.
 
@@ -3100,7 +3015,6 @@ Enfin, dans tous les domaines d’intervention évoqués précédemment, la ques
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeunesse et vie associative Programme n° 163 95 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3137,7 +3051,6 @@ Les structures d’accueil pouvant proposer des missions sont, pour partie, iden
 L'indicateur 1.3 vise à déterminer la part de jeunes ayant réalisé dans un délai relativement court (6 mois au plus) leur mission d'intérêt général afin de répondre à l'objectif d'engagement assigné au SNU.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR mission 1.1 – Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique
 
@@ -3188,7 +3101,6 @@ L’indemnité complémentaire de Service Civique de 108 euros est habituellemen
 En conséquence, la prévision pour  2021 est revue à la hausse à hauteur de 12,5%. Cette disposition étant limitée à la période du 1er février au 31 décembre 2021, la prévision pour 2022 est fixée au niveau initialement prévu pour 2021.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeunesse et vie associative Programme n° 163 97 -->
 
 La part de la population des jeunes issus des Quartiers Politique de la Ville (QPV) représente environ 10 % des jeunes de 15 à 24 ans (source : ONPV, Rapport annuel 2019).
 
@@ -3229,7 +3141,6 @@ Dans ce contexte, les cibles prévisionnelles pour 2021 ont été ramenées au n
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -3268,7 +3179,6 @@ Par ailleurs, il est indispensable d’assurer la formation des bénévoles afin
 Un nouveau volet du FDVA a été mis en place, en 2018, pour permettre le financement global du fonctionnement d’une association ou la mise en œuvre de projets ou d’activités qu’elle a créés dans le cadre du développement de nouveaux services à la population (25 M€). Du fait de l'objectif de soutien au tissu associatif local, le même indicateur de ciblage des subventions vers des associations faiblement dotées en personnel salarié est donc privilégié (sous indicateur 2.1.3).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeunesse et vie associative Programme n° 163 99 -->
 
 ### INDICATEUR 2.1 – Proportion d'associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d'une subvention versée par l'intermédiaire du FONJEP ou au titre du FDVA
 
@@ -3325,7 +3235,6 @@ Pour 2021, la prévision actualisée est de 80 % (maintien de la prévision init
 Compte tenu du niveau très élevé de ces résultats, il est proposé de fixer à  hauteur de 82,5 % la cible 2022.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -3368,7 +3277,6 @@ En PAP 2021, il était prévu de renforcer les contrôles effectués sur les acc
 Pour 2022, la cible de 12 % est reprise tout en conservant la cible 2023 (13 %).  La mobilisation de l’ensemble des fonctionnaires des services déconcentrés chargés de la jeunesse devra permettre d'accomplir cette action essentielle. Par ailleurs, ces contrôles sont priorisés de manière à ce qu’ils portent sur les organisations les plus à risques.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 101 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3399,7 +3307,6 @@ Pour 2022, la cible de 12 % est reprise tout en conservant la cible 2023 (13 %).
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3428,7 +3335,6 @@ Pour 2022, la cible de 12 % est reprise tout en conservant la cible 2023 (13 %).
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 103 -->
 
 <!-- tableau id=p103-t226 pages=103 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3448,7 +3354,6 @@ Pour 2022, la cible de 12 % est reprise tout en conservant la cible 2023 (13 %).
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3485,10 +3390,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 105 -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3519,7 +3422,6 @@ Les crédits destinés au Compte d’engagement citoyen (CEC) sont augmentés de
 Le traité d’Aix-la-Chapelle du 22 janvier 2019 entre la France et l’Allemagne crée « un Fonds citoyen commun destiné à encourager et à soutenir les initiatives de citoyens et les jumelages entre villes dans le but de rapprocher encore leurs deux peuples ». Ce Fonds soutient les initiatives citoyennes bénévoles, les associations ou encore les jumelages. Il permet à des citoyennes et citoyens engagés de développer des projets franco-allemands communs et intergénérationnels. Sa gestion est assurée par l’Office Franco-Allemand pour la Jeunesse (OFAJ) qui sera doté à cette fin de 1,2 M€ supplémentaire pour un budget total de 16 M€.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 107 -->
 
 Enfin, 0,5 M€ de crédits supplémentaires permettront de financer le relogement du Centre d’Information et de Documentation Jeunesse (CIDJ).
 
@@ -3554,7 +3456,6 @@ La structure du programme demeure inchangée entre 2021 et 2022.
 En 2022, les crédits de Titre 2 du programme font l’objet d’une mesure de transfert sortant vers le programme 214 (soutien de la politique de l'éducation nationale) pour un montant total de 1 535 372 € (898 638 € HCAS et 636 734 € CAS) et 13 ETPT correspondant à la rémunération et aux emplois des personnels d’administration centrale chargés de la mise en œuvre du SNU. Ces personnes sont, comme les autres agents de la direction de la jeunesse, de l’éducation populaire et de la vie associative (DJEPVA) rémunérés par le programme support du MENJS depuis le 1 er janvier 2021.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -3598,7 +3499,6 @@ Il est prévu de recruter 6 027 encadrants du SNU en 2022.
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 109 -->
 
 <!-- tableau id=p109-t128 pages=109 -->
 - **Unité** : (en ETP)
@@ -3640,7 +3540,6 @@ La totalité des emplois autorisés sur le P163 est destinée à la mise en œuv
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p110-t141 pages=110 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -3694,7 +3593,6 @@ L'augmentation de la masse salariale provient de la progression du volume d'enca
 L'augmentation du coût moyen d'un encadrant provient de leur assujettissement aux charges patronales.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 111 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3736,7 +3634,6 @@ Les restes à payer estimés pour la fin de l’exercice 2021 s’expliquent, po
 En outre, la convention pluriannuelle engagée avec la Caisse des dépôts et Consignations au titre du Compte d’Engagement Citoyen (CEC), ainsi que différents marchés (système d’information ou communication) ou conventions d’études engagées par l’INJEP pourraient ne pas être totalement liquidés à la fin de l’exercice 2021.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3772,7 +3669,6 @@ L’État soutient les dirigeants bénévoles dans leurs tâches et démarches a
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 113 -->
 
 Les crédits (58 986 582 €) inscrits à l’action 01 financent six dispositifs visant à promouvoir et développer la vie associative. Les crédits de fonctionnement sont en augmentation de 0,5 M€ (numérique). Les crédits d’intervention alloués à la vie associative sont en augmentation de 3,4 M€ par rapport à la LFI 2021 notamment du fait du développement du CEC (cf. infra) ainsi que du redéploiement de crédits pour le développement de la vie associative locale (postes FONJEP « CRIB »).
 
@@ -3811,7 +3707,6 @@ Le FDVA sera ainsi doté en 2022 d’un total de 50 575 852 € :
 Créé par l’article 39 de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, le compte d’engagement citoyen (CEC) s’inscrit dans le compte personnel d’activité (CPA) et vise à reconnaître et valoriser l’engagement à travers l’octroi d’heures de formation citoyenne ou professionnelle adossées au compte personnel de formation (CPF). Dans la limite d’un plafond de 60 heures cumulables au titre du compte d’engagement citoyen, 20 heures de formation peuvent être allouées aux individus accomplissant une des formes d’engagement précisée par le décret n°2017-1058 du 10 mai 2017 modifiant le compte d’engagement citoyen. Le périmètre des activités éligibles a été complété, au-delà du périmètre initial de la loi du 8 août 2016, par la loi n° 2016-1867 du 27 décembre 2016 relative aux sapeurs-pompiers professionnels et volontaires, puis par la loi du 27 janvier 2017 relative à l’égalité et à la citoyenneté et, enfin, par la loi n°2018-771 pour la liberté de choisir son avenir professionnel du 5 septembre 2018. Cette dernière loi a par ailleurs monétisé les heures attribuées sur le CEC réformant ainsi le dispositif en profondeur.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Ces crédits permettent la couverture des droits à formation mobilisés par les bénéficiaires du CEC. Ils ont également vocation à couvrir les frais induits par la gestion du dispositif par la Caisse des dépôts et consignations ainsi que ceux nécessaires au développement des outils informatiques.
 
@@ -3848,7 +3743,6 @@ Le temps d'accompagnement individualisé des associations paraît devoir être r
 Un groupe de travail national composé de référents issus de services déconcentrés sur la vie associative rejoints par les acteurs clés de l’accompagnement des associations et plusieurs institutions publiques, a finalisé des préconisations pour une nouvelle organisation qui améliore la réponse aux besoins des porteurs de projets et des associations tout au long de leurs parcours de vie. La nouvelle politique d’accompagnement des associations résultant de ces recommandations, est actuellement préfigurée dans trois régions qui ont, pour ce faire, bénéficié en 2021 d’une dotation complémentaire de 1,5 M€ sous forme de postes FONJEP. Dans l’attente des résultats d’une évaluation prévue en 2022, cette dotation est reconduite en 2022.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 115 -->
 
 ### Le soutien aux fédérations nationales et régionales : 659 070 € (AE=CP)
 
@@ -3871,7 +3765,6 @@ L'offre de service "le compte asso/Osiris" vise, par la dématérialisation des 
 Un nouvel outil numérique Data-Subvention doit être mis en place fin 2021. Il permettra de prendre connaissance de l’ensemble des subventions versées par l’État aux associations.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 13,5 %
 
@@ -3901,7 +3794,6 @@ L’action de l’État en faveur de la jeunesse et de l’éducation populaire 
 Le ministère attribue également, via ses services territoriaux, des subventions à des associations locales JEP.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 117 -->
 
 <!-- tableau id=p117-t150 pages=117 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3937,7 +3829,6 @@ Les moyens supplémentaires alloués depuis 2019 (+4,2 M€) ont été notamment
 Les postes FONJEP « Cohésion sociale » (subventions attribuées aux centres sociaux et socioculturels et aux foyers de jeunes travailleurs pour 666 postes) sont financés à hauteur de 4,6 M€.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Subventions accordées aux associations dans le cadre de politiques partenariales locales : 9 943 828 €
 
@@ -3964,7 +3855,6 @@ Cette stratégie européenne est soutenue par le programme européen Erasmus +qu
 Le programme Erasmus+Jeunesse & Sport a été complété à l’automne 2018 par un nouveau programme, le corps européen de solidarité (CES), qui vise à donner aux jeunes la possibilité de se porter volontaires ou de travailler dans le cadre de projets organisés dans leur pays ou à l’étranger et destinés à aider des communautés et des personnes dans toute l’Europe.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 119 -->
 
 Le ministère de l’éducation nationale, de la jeunesse et des sports doit, en qualité d’autorité nationale des programmes Erasmus+Jeunesse & Sport et Corps européen de solidarité, faire auditer (et donc financer ces audits)  annuellement ces deux programmes par un organisme indépendant qui travaille selon les procédures définies par la Commission européenne.
 
@@ -3993,7 +3883,6 @@ En 2022, la contribution de la France aux actions de l'OFQJ sera de 2 114 860 �
 Il est essentiel d’informer gratuitement les jeunes sur tous les sujets les concernant (formation, emploi, vie quotidienne, loisirs, santé, etc.), de les accompagner dans leurs recherches d’information, ainsi que dans l’élaboration de leurs projets, et de contribuer ainsi au développement de leur autonomie. Plus de 5 millions de jeunes par an (de 15 à 28 ans) demandent de l’information auprès des structures labellisées « information jeunesse » et 10 millions se connectent sur leurs sites dédiés.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le  MENJS s’appuie sur deux acteurs nationaux pour mener sa politique : Infos Jeunes France (IJF) (appelé jusqu’en 2020 Union Nationale de l’Information Jeunesse (UNIJ)) et le Centre d’Information et de Documentation Jeunesse (CIDJ).
 
@@ -4020,7 +3909,6 @@ Alors que les séjours connaissaient une baisse de fréquentation depuis une diz
 La prise en compte des besoins des enfants se traduit aussi par une aide aux fédérations nationales d’éducation populaire qui accompagnent les collectivités dans la mise en œuvre du Plan mercredi qui vise à permettre à tous les enfants d’accéder à des activités éducatives de qualité, inclusives, et organisées en lien avec le temps scolaire. Cet appui se traduit par la conception d’outils pédagogiques innovants et ouverts à tous et par un accompagnement de structures, notamment du milieu rural.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 121 -->
 
 ### Les métiers de l’animation : 1 273 319 € (AE=CP)
 
@@ -4062,7 +3950,6 @@ Ces crédits (fonctionnement) seront consacrés à diverses dépenses liées au
 Les crédits inscrits sur cette action sont stables par rapport à la LFI 2021.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le service civique s’inscrit dans un objectif de développement des politiques de jeunesse favorisant l’insertion des jeunes à travers leur engagement, tout en leur permettant de développer des compétences dans un continuum éducatif. Il a vocation à faire émerger une génération de personnes engagées souhaitant consacrer du temps au service de la collectivité à travers une expérience reconnue et valorisée dans leur parcours. S’il favorise le développement de savoir-faire et savoir-être chez les volontaires, le service civique n’est pas un dispositif d’insertion professionnelle.
 
@@ -4093,7 +3980,6 @@ Une subvention pour charge de service public de 498,7 M€ est destinée à l’
 Des éléments complémentaires figurent dans la partie « Opérateurs » du présent projet annuel de performances.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 123 -->
 
 ### ACTION 14,3 %
 
@@ -4138,7 +4024,6 @@ Le développement de ces outils est aujourd'hui assuré par la Startup d'État "
 Le budget demandé au titre du SNU s’établit à 110 M€. Il progresse de 47,8 M€ (dont +33,2 M€ de crédits HT2 et +14,6 M€ de crédits de Titre 2) sous l’effet de l’augmentation de la cible du nombre de jeunes en SNU.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’article 112 de la loi n° 2020-1525 du 7 décembre 2020 d'accélération et de simplification de l'action publique autorise le Gouvernement à prendre les mesures nécessaires par voie d’ordonnance « pour adapter le droit en vigueur en vue de définir les conditions de recrutement des personnes chargées d’encadrer les volontaires du service national universel ainsi que de déterminer leurs conditions d’emploi ».  Ainsi, l’ordonnance n° 2021-1159 du 8 septembre 2021 relative aux conditions de recrutement et d'emploi des personnes chargées d'encadrer les volontaires du service national universel crée un congé spécifique permettant aux agents publics, sur autorisation expresse de leur employeur, d’exercer des fonctions d’encadrement du service national universel ainsi que la mise à disposition des administrations de l’État de personnels de droit privé.
 
@@ -4167,7 +4052,6 @@ Les dépenses « support » 5 M€
 Il s’agit notamment des dépenses de système d’information (site internet, inscription, gestion des Missions d’Intérêt général), réalisées par la Startup d’État « engagement civique », de communication et d’évaluation.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 125 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -4204,7 +4088,6 @@ La subvention pour charge de service public couvre l’indemnisation des jeunes 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p126-t140 pages=126 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -4237,7 +4120,6 @@ Au total, l’ASC dispose donc en 2022 de 115 ETPT se décomposant en 69 ETPT so
 Ces 46 ETPT hors plafond ainsi que 8 ETPT sous plafond (contribution de l’État français) sont à rattacher à l’activité liée à la mise en œuvre des programmes européens Erasmus+jeunesse & sports et Corps européen de solidarité au sein de l’Agence. Les emplois hors plafond sont intégralement financés par la subvention de l’Union européenne.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Jeunesse et vie associative Programme n° 163 127 -->
 
 ## OPÉRATEURS
 
@@ -4262,7 +4144,6 @@ L’Agence est placée sous la tutelle du ministère de l’éducation nationale
 Enfin, l’Agence du Service Civique s’appuie sur un réseau de délégués territoriaux pour territorialiser son action. Les équipes en charge de cette coordination sont constituées de référents de l’Agence en Délégations Régionales Académiques à la Jeunesse, à l'Engagement et aux Sports (DRAJES) et dans les Services départementaux à la Jeunesse, à l’engagement et aux Sports (SDJES) rattachés aux Directions des Services Départementaux de l'Education Nationale (DSDEN). Ces référents sont les acteurs clé de la mise en œuvre et du développement du Service Civique, à la fois proche des volontaires et des structures d’accueil dont ils sont les interlocuteurs de proximité pour répondre à leurs questions et faciliter leurs démarches.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLF 2022 -->
 
 Fin juillet 2021, plus de 531 000 volontaires ont réalisé une mission d’engagement de service civique et plus de 10 300 organismes ont été agréés depuis la création du programme.  au cours l'année 2020, ce sont 135 000 jeunes qui, en dépit de la crise sanitaire, se sont engagés dans le service civique et près de 18 000 dans les programmes européens portés par l’agence (erasmus +jeunesse et sport et corps européen de solidarité).
 
@@ -4292,7 +4173,6 @@ En outre, ces ressources sont complétées d’une subvention du ministère des 
 Pour 2021, l'écart entre la LFI et la SCSP renseignée dans le compte de résultat et les autorisations budgétaires s'explique par les crédits plan de relance (363 M€) et par la réserve de précaution.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Jeunesse et vie associative Programme n° 163 129 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -4330,7 +4210,6 @@ Le nombre d'emplois hors plafond augmente de +8 ETPT sous le double effet :
 ### MINISTRE CONCERNÉ : JEAN-MICHEL BLANQUER, MINISTRE DE L’ÉDUCATION NATIONALE, DE LA JEUNESSE ET DES SPORTS
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Jeux olympiques et paralympiques 2024 Programme n° 350 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4361,7 +4240,6 @@ Le deuxième levier est la labellisation des centres de préparation aux jeux (C
 Le troisième levier constitue le lancement à l’été 2020 du « club Paris 2024 » proposant au grand public et en particulier aux jeunes des challenges sportifs favorisant des moments de partage entre les athlètes et leur public.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Jeux olympiques et paralympiques 2024 Programme n° 350 133 -->
 
 ### De plus, en matière de célébration, le schéma directeur et opérationnel de l’olympiade culturelle, fondé sur trois piliers a été approuvé. Ces trois piliers sont :
 
@@ -4396,7 +4274,6 @@ Cette évolution était prévue par le protocole financier du 14 juin 2018 qui a
 Enfin, il convient de noter l’attribution des premières dotations du fonds d’innovation, qui soutient notamment des initiatives à impact environnemental favorable (charpente en bois du centre aquatique olympique, limitation des déchets sur le chantier du village des athlètes et traitement de l’air dans les bâtiments, usage d’un béton ultra bas-carbone et sièges en plastique pour la construction de l’Arena Porte de La Chapelle).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Jeux olympiques et paralympiques 2024 Programme n° 350 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Depuis le début de l’année 2021 se sont tenus deux conseils d’administration de la SOLIDEO. Les principales délibérations adoptées ont porté sur les points suivants :
 
@@ -4425,7 +4302,6 @@ Malgré les effets de la crise sanitaire, qui ont conduit à un mois complet d�
 La dotation apportée par l’État à la SOLIDEO sera en 2022 de 69,89 M€ en AE et de 262,89 M€ en CP.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Jeux olympiques et paralympiques 2024 Programme n° 350 135 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -4436,7 +4312,6 @@ La dotation apportée par l’État à la SOLIDEO sera en 2022 de 69,89 M€ en 
 ### INDICATEUR 1.2 Nombre d’ouvrages financés par le programme 350 dont l’équilibre budgétaire est préservé
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Jeux olympiques et paralympiques 2024 Programme n° 350 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4478,7 +4353,6 @@ Pour 2020 et 2021, années qui marquent le lancement des chantiers de travaux, d
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Jeux olympiques et paralympiques 2024 Programme n° 350 137 -->
 
 Précisions méthodologiques
 
@@ -4509,7 +4383,6 @@ La construction du village des athlètes deviendra dès la fin de cette année l
 Concernant le cluster des médias, le juge des référés avait ordonné en avril dernier la suspension des travaux sur le secteur de l’Aire des vents suite à un double recours contre l’estimation des Domaines au sujet de la vente des terrains et l’arrêté d’autorisation environnementale. Le rejet de ces recours par la Cour administrative d’appel de Paris, le 8 juillet dernier, a permis une reprise rapide des travaux.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Jeux olympiques et paralympiques 2024 Programme n° 350 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 1.2 – Nombre d’ouvrages financés par le programme 350 dont l’équilibre budgétaire est préservé
 
@@ -4533,7 +4406,6 @@ Mode de calcul : pourcentage calculé à partir du nombre des ouvrages financés
 L’objectif de la SOLIDEO, sous le contrôle de ses tutelles, est d’assurer une maîtrise totale de son budget pluriannuel tel qu’il a été voté lors de son conseil d’administration du 13 juillet 2021. En conséquence, l’objectif pour l’exercice 2022 est qu’aucun ouvrage olympique ne connaisse de dérive financière par rapport à cette maquette budgétaire et, a fortiori, qu’aucun ouvrage ne dépasse le budget initial fixé pour sa réalisation de plus de 10 %.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeux olympiques et paralympiques 2024 Programme n° 350 139 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4564,7 +4436,6 @@ L’objectif de la SOLIDEO, sous le contrôle de ses tutelles, est d’assurer u
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Jeux olympiques et paralympiques 2024 Programme n° 350 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4591,7 +4462,6 @@ L’objectif de la SOLIDEO, sous le contrôle de ses tutelles, est d’assurer u
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeux olympiques et paralympiques 2024 Programme n° 350 141 -->
 
 <!-- tableau id=p141-t226 pages=141 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4608,7 +4478,6 @@ L’objectif de la SOLIDEO, sous le contrôle de ses tutelles, est d’assurer u
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Jeux olympiques et paralympiques 2024 Programme n° 350 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4639,7 +4508,6 @@ La première tranche de contribution budgétaire de l’État aux dépenses du C
 Pour rappel, la dernière maquette budgétaire prévisionnelle a été établie à 3 903 Md€ en décembre 2020.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Jeux olympiques et paralympiques 2024 Programme n° 350 143 -->
 
 Les dépenses liées à l'héritage des Jeux, inscrites pour la première fois en LFI 2020, à l'action 4, s’élèvent en 2022 à 7,66 M€ en crédits de paiement.
 
@@ -4652,7 +4520,6 @@ Le gouvernement a décidé de conduire et de financer, pour un montant total est
 Quatre ministères seront cofinanceurs de ces études, dont le ministère délégué aux Sports, qui en prendra quatre à sa charge, pour un montant total estimé à 220 000 €.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Jeux olympiques et paralympiques 2024 Programme n° 350 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4690,7 +4557,6 @@ Totaux 295 653 000 299 197 000 40 000 000 21 092 758
 Le solde prévisionnel des engagements non couverts par des paiements au 31/12/2021 (494,85 M€), constitué très majoritairement des crédits destinés à la SOLIDEO, devrait être payé sur les deux années suivantes (2022 et 2023). Compte tenu de l'inscription des AE de façon anticipée par rapport aux CP, il n'y a pas de clé d'ouverture des CP sur AE nouvelles 2022, la totalité des CP ouverts en 2022 (ainsi qu'une partie des CP à ouvrir en 2023) devant être consacrée à apurer les restes à payer constatés à fin 2021.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Jeux olympiques et paralympiques 2024 Programme n° 350 145 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4736,7 +4602,6 @@ Les droits de vote au conseil d’administration de la SOLIDEO sont proportionne
 Une subvention de 10 M€ en AE = CP est prévue au titre de l’année 2022. Cette subvention est principalement consacrée à financer la masse salariale de l’établissement.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Jeux olympiques et paralympiques 2024 Programme n° 350 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -4784,7 +4649,6 @@ Le financement public résiduel, de 100 millions d’€ (80 M€ à la charge d
 Une première tranche de la contribution de l’État est inscrite au projet de loi de finances pour 2022 à hauteur de 25 M€.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Jeux olympiques et paralympiques 2024 Programme n° 350 147 -->
 
 <!-- tableau id=p147-t160 pages=147 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4834,7 +4698,6 @@ Une dépense liée à l'héritage des Jeux olympiques et paralympiques de 2024 e
 L’objectif poursuivi par ce déménagement est l’amélioration des capacités d’analyses, afin de répondre aux enjeux liés aux JOP de 2024. Il permettra de construire un héritage durable en repositionnant le laboratoire antidopage français au premier plan sur la scène internationale, dans le cadre de la lutte contre le dopage. L’accroissement de la capacité de traitement des échantillons doit permettre d’atteindre la taille critique, fixée à 15 000 au regard des standards de l’Agence mondiale antidopage, pour garantir la pérennité du laboratoire. Cela nécessite une augmentation des surfaces techniques et administratives ainsi qu’un agencement plus rationnel que ne permettent pas les locaux actuels.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Jeux olympiques et paralympiques 2024 Programme n° 350 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le coût total de cette opération est évalué à 12,8 M€ TTC pour l'État. Une dotation de 1,7 M€, en AE uniquement, avait été ouverte en LFI 2020 afin d'engager le financement des phases "études" et "curage-désamiantage." Le solde des AE, soit 11,1 M€, destiné essentiellement à l'engagement de la phase "travaux", a été ouvert en LFI 2021, pour une couverture d’une première tranche de CP de 5,14 M€.
 
@@ -4878,7 +4741,6 @@ Le coût total de ces études est estimé à 700 000 €, dont 200 000 € à l
 Le montant de 100 000 € inscrit au PLF 2022 représente une première tranche de dépenses relatives à ces études.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Jeux olympiques et paralympiques 2024 Programme n° 350 149 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -4910,7 +4772,6 @@ Le montant de 100 000 € inscrit au PLF 2022 représente une première tranche
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Jeux olympiques et paralympiques 2024 Programme n° 350 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p150-t140 pages=150 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -4930,7 +4791,6 @@ Le montant de 100 000 € inscrit au PLF 2022 représente une première tranche
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 Jeux olympiques et paralympiques 2024 OPÉRATEURS Programme n° 350 151 -->
 
 ## OPÉRATEURS
 
@@ -4969,7 +4829,6 @@ Le conseil d’administration de la SOLIDEO est composé de 38 membres, dont 19 
 Les droits de vote des 13 cofinanceurs au conseil d’administration sont proportionnels aux contributions de chaque acteur public. L’État détient ainsi environ 68,3 % des droits de vote, tandis que la Ville de Paris et la Région Île-de-France comptent chacune 9,88 % des droits de vote, le solde se répartissant entre les dix autres collectivités locales ou établissements publics territoriaux contributeurs.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Jeux olympiques et paralympiques 2024 Programme n° 350 OPÉRATEURS PLF 2022 -->
 
 ### Perspectives 2022
 
@@ -4999,7 +4858,6 @@ Malgré la crise sanitaire qui a conduit à un mois de suspension des travaux au
 La SOLIDEO n’est pas soumise à la comptabilité budgétaire,en conséquence son budget est construit sur la base des crédits de paiement notifiés par l’État. La somme des autorisations d’engagement inscrites annuellement par l’État au profit de la SOLIDEO correspond au montant sur lequel l’État s’est engagé dans le Pacte financier relatif aux Jeux olympiques et paralympiques de juin 2018.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2022 Jeux olympiques et paralympiques 2024 OPÉRATEURS Programme n° 350 153 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -115,7 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Développement agricole et rural
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission Présentation du compte PLR 2022 -->
 
 ## Présentation du compte
 
@@ -132,7 +130,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Développement agricole et rural Mission 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -153,7 +150,6 @@ Les moyens du compte d’affectation spéciale « développement agricole et ru
 - le programme 776 pour le volet « recherche appliquée et innovation en agriculture » : il a pour objectif d’orienter les structures chargées de la recherche appliquée en agriculture vers la conception et la mise à disposition d’innovations finalisées nécessaires à la transition agroécologique et à mener des projets visant à répondre aux problématiques liées aux enjeux prioritaires définis dans le PNDAR, en particulier contribuant à la reconception des systèmes agricoles classiques et/ou permettant la substitution d’intrants fossiles et de synthèse par des solutions fondées sur les principes de l’agroécologie . Il mobilise principalement le réseau des instituts techniques agricoles (ITA), en incitant les dynamiques inter-instituts, ainsi que l’ensemble des acteurs du continuum « recherche, enseignement et développement » dans le cadre de projets partenariaux.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 La mission est mise en œuvre selon deux modalités principales :
 
@@ -180,7 +176,6 @@ Enfin, une attention particulière a été portée à la mise en œuvre d’acti
 En particulier, une première action d’animation transversale, sur l’un des 9 thèmes et enjeux prioritaires, a été lancée. Il a été décidé de la faire porter sur le thème particulièrement prégnant de l’accompagnement et l’adaptation des systèmes de production face aux aléas et au changement climatique, avec Chambres d’agriculture France comme chef de file. L’objectif est d’élargir progressivement ce type d’animation transversale aux autres thèmes et enjeux prioritaires du PNDAR.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Développement agricole et rural Mission 11 -->
 
 ##### BILAN DES RÉFORMES
 
@@ -209,7 +204,6 @@ La mission a pour principaux objectifs :
 - Renforcer le continuum entre recherche et innovation agricole pour accélérer l’émergence et l’appropriation d’innovations répondant aux enjeux d’une quadruple performance sociale, économique, sanitaire et environnementale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission Équilibre du compte et recettes PLR 2022 -->
 
 ## Équilibre du compte et recettes
 
@@ -234,7 +228,6 @@ La mission a pour principaux objectifs :
 Le solde comptable au 31/12/2022 s’élève à 121 087 813 €, en hausse contenue par rapport à 2021 (+3 240 535 € alors que la hausse était de +24 645 639 entre 2020 et 2021), témoignant des efforts réalisés pour limiter son augmentation et rattraper le retard dans les décaissements, induit en particulier par les avenants de prolongation accordés dans le cadre de la crise Covid.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Équilibre du compte et recettes Développement agricole et rural Mission 13 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -253,7 +246,6 @@ Les excédents à hauteur de 18 327 977 € ont été ouverts, par arrêté d
 Cependant, ces crédits supplémentaires n’ont pas pu être engagés avant la fin de gestion 2022 compte tenu de leur date de mise tardive à disposition. Ils seront engagés en 2023 pour financer des projets qui répondent aux thématiques prioritaires du PNDAR.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement agricole et rural Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -287,7 +279,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Développement agricole et rural Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -309,7 +300,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement agricole et rural Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -343,7 +333,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 775 : Développement et transfert en agriculture
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -376,7 +365,6 @@ L’objectif stratégique du programme 775 pour la programmation 2022-2027 est 
 - « Nombre d’agriculteurs impliqués dans des groupes en transition agro-écologique (GIEE-30 000).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Développement et transfert en agriculture Bilan stratégique Programme n° 775 19 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -387,7 +375,6 @@ L’objectif stratégique du programme 775 pour la programmation 2022-2027 est 
 ##### INDICATEUR 1.2 : Nombre d'agriculteurs impliqués dans des groupes en transition agro-écologique (GIEE- 30 000)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -432,7 +419,6 @@ Mode de calcul : nombre d’agriculteurs adhérents à un nouveau groupe en tran
 Sources des données  : Les DRAAF labellisent chaque année les nouveaux GIEE et groupes émergents et connaissent le nombre d’adhérents à chaque groupe. Le MAA demandera à la fin de chaque année civile à chaque DRAAF de lui fournir la donnée «  Nombre d’agriculteurs impliqués dans de nouveaux groupes en transition agro-écologique (GIEE-30 000) au cours de l’année au 31 décembre ».
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Développement et transfert en agriculture Programme n° 775 21 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -449,7 +435,6 @@ Cette augmentation du nombre d’agriculteurs en transition agro-écologique est
 Après deux années de suivi de cet indicateur, nous pouvons mieux estimer sa croissance annuelle moyenne (+3 000) et réviser la cible à atteindre fin 2023 à plus de 28 000 agriculteurs.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -488,7 +473,6 @@ Après deux années de suivi de cet indicateur, nous pouvons mieux estimer sa cr
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Développement et transfert en agriculture Programme n° 775 23 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -536,7 +520,6 @@ Après deux années de suivi de cet indicateur, nous pouvons mieux estimer sa cr
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -567,7 +550,6 @@ Après deux années de suivi de cet indicateur, nous pouvons mieux estimer sa cr
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Développement et transfert en agriculture Justification au premier euro Programme n° 775 25 -->
 
 ## Justification au premier euro
 
@@ -610,7 +592,6 @@ Les crédits de la LFI 2022 (60 480 000 € en AE et en CP) ont été impact�
 Ainsi, les ressources disponibles en 2022 pour le programme 775 ont été de 67 477 618 € en AE et de 89 816 182 € en CP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement et transfert en agriculture Programme n° 775 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p026-t164 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -644,7 +625,6 @@ Ainsi, les ressources disponibles en 2022 pour le programme 775 ont été de 67�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Développement et transfert en agriculture Justification au premier euro Programme n° 775 27 -->
 
 Le montant des restes à payer du programme 775 au 31/12/2022 est de 21 830 448 €.
 
@@ -653,7 +633,6 @@ La part relevant d’appels à projets est de 8 118 009,45 € soit 37,2 %.
 Le reste relève des programmes annuels qui sont payés en année n+1 au vu d’un compte rendu de réalisation du programme de l’année n, d’actions d’accompagnement et de la fonction support du programme 775.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement et transfert en agriculture Programme n° 775 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -701,7 +680,6 @@ Les appels à projets ont été engagés à hauteur de :
 - 5,5 M€ pour l’animation des GIEE déléguée aux DRAAF/DAAF.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Développement et transfert en agriculture Justification au premier euro Programme n° 775 29 -->
 
 Des actions d’accompagnement ont été engagées :
 
@@ -743,7 +721,6 @@ Les crédits de l’action 1 : « développement et transfert » ont financé
 - 0,29 M€ pour une action commissionnée en faveur de la génétique animale.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement et transfert en agriculture Programme n° 775 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p030-t161 pages=30 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Fonction support
@@ -771,7 +748,6 @@ Les crédits de cette sous-action financent habituellement les actions supports 
 Il est à noter que la part de la fonctions support sur les crédits du programme est très faible : 0,1 % des crédits.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Développement et transfert en agriculture Justification au premier euro Programme n° 775 31 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -815,7 +791,6 @@ Les crédits du programme 775 ont été engagés auprès des opérateurs dans le
 # PROGRAMME 776 : Recherche appliquée et innovation en agriculture
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -838,7 +813,6 @@ En 2022, des travaux exploratoires d’évaluation de l’impact des programmes 
 Le financement apporté à des projets par le programme 776 vise à constituer un effet levier et à assurer une émulation et une mobilisation de l’ensemble des acteurs du continuum entre recherche, enseignement et développement pour élargir le spectre des innovations, favoriser les collaborations entre ces organismes et les acteurs économiques et ainsi accélérer l’adoption de ces nouvelles connaissances sur le terrain.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Recherche appliquée et innovation en agriculture Bilan stratégique Programme n° 776 35 -->
 
 Dans ce cadre, le programme 776 a financé en 2022 des actions de recherche appliquée qui peuvent être répartis selon 4 modalités : les programmes pluriannuels mis en œuvre par les ITA (64 % des financements programmés pour 2022), des appels à projets (28 %), des projets commissionnés sur des problématiques d’actualité ou des situations d’urgence (7 %) et des actions transversales qui permettent de mutualiser des travaux sur des thématiques prioritaires d’intérêt commun au sein du réseau des ITA (moins de 1 %).
 
@@ -861,7 +835,6 @@ Une première animation transversale a été conçue et engagée en 2022 sur la 
 L’effet levier constitué par le financement du programme 776 vise également à décrocher des financements européens. En 2022, les ITA ont développé leur participation au programme cadre « Horizon Europe », en particulier dans le cadre de projets multi-acteurs. Les résultats du réseau des ITA sur les appels à projets Horizon Europe du Cluster 6 sont une nouvelle fois très satisfaisants, avec un taux de succès de 34 % supérieur à l’ambition visée de 30 %, témoignant de l’intérêt et de la qualité des projets déposés.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 Bilan stratégique PLR 2022 -->
 
 La crise sanitaire avait conduit le MASA à adapter le traitement des dossiers « CASDAR » avec un mode de gestion dématérialisé. Au regard de l’efficacité du dispositif, ce traitement est désormais intégré à la procédure régulière de gestion.
 
@@ -876,7 +849,6 @@ La crise sanitaire avait conduit le MASA à adapter le traitement des dossiers �
 ##### INDICATEUR 1.3 : Audience des actions de diffusion et formation organisées par le réseau des instituts techniques agricoles
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Recherche appliquée et innovation en agriculture Programme n° 776 37 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -926,7 +898,6 @@ L’indicateur somme le nombre d’articles publiés chaque année dans la press
 La méthode de calcul de cet indicateur a été revue avec la nouvelle programmation 2022-2027  : un important travail d’harmonisation a été conduit entre les instituts techniques pour redéfinir les indicateurs et affiner leur définition. Les indicateurs relatifs à la presse papier et numérique ont été modifiés pour ne mesurer que les articles suffisamment détaillés pour permettre une réelle diffusion des résultats et références acquises dans le réseau
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -966,7 +937,6 @@ Les ITA participent à 13 projets financés : 2 sur la destination « Farm to 
 Les financements décrochés par 10 ITA sur cette vague d’appels à projets s’élèvent à 5,86  M€ pour un taux de succès de 34 %. Le taux de succès et les montants mobilisés sont toujours très satisfaisants et nettement supérieurs à la cible et aux financements mobilisés sur la programmation précédente Horizon 2020, malgré une diminution par rapport à 2021. Ceci montre la qualité des projets soumis et les compétences acquises par les équipes, bien qu’on puisse constater un nombre de projets plus restreint.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Recherche appliquée et innovation en agriculture Programme n° 776 39 -->
 
 ##### Indicateur 1.2 « Capacité des ITA à diffuser leurs résultats auprès de différents publics (professionnel, grand public, français et international) via les médias traditionnels et numériques » :
 
@@ -999,7 +969,6 @@ Dès l’année 2021, l’accent a été mis sur le renforcement du continuum en
 Cette orientation a été confirmée dans le cadre des orientations PNDAR 2022-2027.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -1038,7 +1007,6 @@ Cette orientation a été confirmée dans le cadre des orientations PNDAR 2022-2
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Recherche appliquée et innovation en agriculture Programme n° 776 41 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1088,7 +1056,6 @@ Cette orientation a été confirmée dans le cadre des orientations PNDAR 2022-2
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1119,7 +1086,6 @@ Cette orientation a été confirmée dans le cadre des orientations PNDAR 2022-2
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 43 -->
 
 ## Justification au premier euro
 
@@ -1164,7 +1130,6 @@ Les crédits de la LFI 2022 d’un montant de 65 520 000 € en AE et en CP o
 Au total les crédits ouverts sur le programme 776 s’élèvent à 21 969 402 € en AE et à 87 388 774 € en CP.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p044-t164 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1198,7 +1163,6 @@ Au total les crédits ouverts sur le programme 776 s’élèvent à 21 969 402
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 45 -->
 
 Les restes à payer au 31/12/2022 s’élèvent à 58 442 935 € contre 66 530 204 € en 2021. La baisse témoigne des efforts réalisés pour rattraper le retard dans les décaissements induit en particulier par les avenants de prolongation accordés dans le cadre de la crise Covid.
 
@@ -1207,7 +1171,6 @@ Ce reliquat correspond à hauteur de 45 106 934 € soit 77,18 % au restant 
 La part des soldes des programmes annuels dont les programmes Inter instituts des ITA représente 16,31  % soit 9 533 195 €, celle des actions d’accompagnement est de 6,35 % soit 3 709 154 M€. Le reliquat des dépenses de fonctionnement est de moins de 1 % et s’élève à 93 652 €.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1243,7 +1206,6 @@ Les programmes des instituts techniques agricoles ainsi que les appels à projet
 Le niveau de reliquat de CP correspond principalement au restant dû sur les projets pluriannuels engagés les années antérieures. En effet, des seconds versements sont prévus en cours de projet et le paiement du solde est réalisé à la remise des justificatifs techniques et financiers.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 47 -->
 
 <!-- tableau id=p047-t152 pages=47 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1294,7 +1256,6 @@ Le financement s’est porté à 18 148 380 € en AE et à 15 426 123 €
 L’appel à projet relatif au plan national de lutte contre le dépérissement du vignoble opéré par FranceAgriMer a été renouvelé à hauteur de 900 000 € en AE et de 765 000 € en CP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLR 2022 -->
 
 - Les soutiens à l’animation des 10 projets de réseaux mixtes technologiques agréés dans le cadre de l’appel à propositions 2018 avec un agrément au 1er janvier 2020 ont été prolongés sur les années 2023 et 2024 pour un financement complémentaire de 1 439 990 € en AE et de 431 997 € en CP.
 
@@ -1331,7 +1292,6 @@ Au titre des dispositifs engagés les années antérieures à 2022, il a été p
 - 5 868 016 € au titre des seconds versements et des soldes d’appels à projets.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 49 -->
 
 <!-- tableau id=p049-t178 pages=49 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Fonction support
@@ -1377,7 +1337,6 @@ L’exécution de 103 387 € en AE et de 214 965 € en CP couvre :
 - les frais d’organisation de séminaires techniques dans le champ du développement agricole et rural 45 441 € en AE et 31 809 € en CP ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLR 2022 -->
 
 - les frais de logistique inhérents à la gestion et à la mise en œuvre des programmes de développement agricole et rural des instituts et des appels à projets pour 2 990 € en AE/CP : organisation de réunions techniques, frais de déplacements des personnels DGER et du Conseil général de l’alimentation, de l’agriculture et des espaces ruraux (CGAAER).
 
@@ -1390,7 +1349,6 @@ L’exécution de 103 387 € en AE et de 214 965 € en CP couvre :
 Au titre des prestations engagées les années antérieures, il a été payé un total de 145 211 € en CP correspondant aux paiements réalisés au titre de la prestation d’assistance à maîtrise d’ouvrage pour la refonte et la migration du SI en appui au suivi des programmes (logiciel DARWIN).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 51 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1433,7 +1391,6 @@ Enfin, un montant de 900 000 € en AE et de 765 000 € en CP est venu comp
 Un versement de 1 641 088 € en CP a été réalisé suite à l’instruction des soldes de l’AAP « Expérimentations » 2017 et 2018.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLR 2022 -->
 
 Le montant réalisé en AE de 20 663 629 € indiqué dans le tableau ci-dessus est minoré d’un montant 679 556 € correspondant aux retraits sur engagements antérieurs réalisés lors de l’instruction de soldes.
 

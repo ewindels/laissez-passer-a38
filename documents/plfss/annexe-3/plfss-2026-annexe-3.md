@@ -128,7 +128,6 @@ Enfin, une dernière partie (partie 5) apporte des précisions méthodologiques 
 [^1]: 1 https://www.securite-sociale.fr/la-secu-en-detail/comptes-de-la-securite-sociale/rapports-de-la-commission
 
 <!-- p. 7 -->
-<!-- entete-page: Les prévisions rectifiées pour l’exercice 2025 -->
 
 ## PARTIE 1 - Les prévisions rectifiées pour l’exercice 2025
 
@@ -151,7 +150,6 @@ Les transferts nets progresseraient légèrement (+0,8 %). Cette évolution gl
 Les produits ralentiraient (+2,4% en 2025 après +4,6% en 2024) sous l’effet du contrecoup de l’apport de recettes de CSG au profit de la CNSA en 2024, d’un effet plafond défavorable, ainsi que des perspectives économiques moins dynamiques, tant pour les salaires (+2,2% de progression attendue du SMPT après 2,9% en
 
 <!-- p. 8 -->
-<!-- entete-page: Les prévisions rectifiées pour l’exercice 2025 -->
 
 2024) que pour l’inflation (+1,0% au sens de l’IPC, après +1,8% en 2024) et l’activité (+0,7% de croissance du PIB en volume après +1,1% en 2024).
 
@@ -170,7 +168,6 @@ Côté recettes, la principale source de dégradation provient du poste « rec
 Pour ce qui est des dépenses, l’ONDAM 2025 anticipé est conforme à l’objectif fixé dans la LFSS pour 2025. La présentation comptable retenue intègre un provisionnement au titre des ONDAM des années précédentes, ce qui explique la révision améliorant le solde de +0,1 Md€. Les prestations hors ONDAM sont inférieures de 1,0 Md€ à la prévision de la LFSS, notamment du fait de l’effet sur les prestations de la branche famille de l’actualisation à la baisse des prévisions de natalité. La prévision des prestations de la branche vieillesse reste conforme à celle de la LFSS. Pour les autres prestations, l’amélioration résulte principalement, de la suppression des dépenses prévues au titre du FPUP ainsi que de la baisse des dépenses du FNPEIS. Les écarts sur les postes « transferts nets » sont mesurés (+0,2 Md€) et recouvrent les principaux mouvements suivants : +0,5 Md€ au titre de la sous-compensation des AG de l’Agirc-Arrco et de l’UNEDIC en lien avec le repli attendu des allègements généraux et -0,2 Md€ au titre des versements PNRR en raison d’un nouvel échéancier des montants reversés par l’Etat à la sécurité sociale. Par ailleurs, le solde financier, qui avait déjà contribué à améliorer le solde 2024 de 0,3 Md€, verrait sa contribution progresser de 0,2 Md€ en 2025, en conséquence d’un déficit 2024 inférieur de 2,9 Md€ à la prévision sous-jacente à la LFSS votée et de la baisse des taux d’emprunt nominaux à court terme sous l’effet du ralentissement de l’inflation et de la poursuite de la baisse des taux directeurs de la banque centrale européenne, réduisant ainsi la charge financière des régimes de base.
 
 <!-- p. 9 -->
-<!-- entete-page: Les prévisions rectifiées pour l’exercice 2025 -->
 
 <!-- tableau id=p009-t204 pages=9 -->
 - **Titre** : Tableau 2 ● Principaux écarts à la LFSS pour 2025 (Md€)
@@ -207,7 +204,6 @@ Pour ce qui est des dépenses, l’ONDAM 2025 anticipé est conforme à l’obje
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: Les prévisions pour l’exercice 2026 -->
 
 ## PARTIE 2 - Les prévisions pour l’exercice 2026
 
@@ -245,7 +241,6 @@ Les mesures du PLFSS pour 2026 contribueraient à améliorer le solde des régim
 Le PLFSS pour 2026 prévoit des mesures venant réduire les dépenses des régimes de base de 9,1 Md€ (cf. tableau n°4), dont 6,0 Md€ dans le champ de l’ONDAM (en écart à l’ONDAM tendanciel), soit 6,3 Md€ d’économies et 0,3 Md€ de mesures nouvelles en dépenses. Ces mesures d’économies sont présentées dans l’annexe 5 du PLFSS ; cette dernière fait état, dans le champ de l’ONDAM, d’un montant de 7,1 Md€ d’économies et 2,5Md€ de mesures nouvelles (nettes du débasage programmé des investissements liés notamment au Ségur), qui inclut, outre les mesures présentées dans le tableau n°4 de la présente annexe, les effets des mesures déjà décidées avant la présentation du PLFSS, notamment celles entrées en vigueur précédemment mais qui montent en charge sur plusieurs années..
 
 <!-- p. 11 -->
-<!-- entete-page: Les prévisions pour l’exercice 2026 -->
 
 Hors du champ de l’ONDAM, le PLFSS pour 2026 prévoit de ne pas revaloriser les montants de l’ensemble des prestations sociales indexées selon les modalités prévues par l’article L. 161-25 du code de la sécurité sociale par rapport à 2025. Cela inclut notamment les pensions de retraite de droit propre et dérivé, les pensions d’invalidité et de capital décès, les rentes et indemnités en capital versées aux victimes d’un AT-MP, les prestations familiales (PAJE, AF, CF, ASF, ARS, AFDE, AJPP, PARS), les prestations d’autonomie (AEEH, AJPA) ainsi que les prestations de solidarité (ASPA/ASI, RSA, PA, AAH, ASS, RSO, AVFS, et autres aides sociales de l’État telles que l’allocation simple d’aide sociale aux personnes âgées), etc.
 
@@ -264,7 +259,6 @@ Le nouveau dispositif de réduction générale dégressive unique (RGDU), instau
 Le tableau d’équilibre financier pour 2026 tient compte par ailleurs d’une mesure d’économie complémentaire relative aux paramètres de la RGDU, d’une valeur de 1,9 Md€ (montant brut, soit l’effet sur les cotisations sans tenir compte de la réduction corrélative des recettes d’impôt sur les sociétés) dont 1,4 Md€ sur le champ des régimes de base, répartis entre les branches maladie, vieillesse et famille. Son effet sur le solde des régimes de base de la Sécurité sociale est cependant nul au final, les économies réalisées sur les allègements généraux étant reversées à l’État par une réduction de la TVA affectée à la sécurité sociale. La fraction de TVA qui est actuellement affectée à la CNAM sera en conséquence réduite à ce titre. Afin de partager l’effet de cette réaffectation de manière neutre entre les branches, la CNAM bénéficiera de la réaffectation de produits en provenance de la CNAV (0,5 Md€ de taxe sur les salaires) et de la CNAF (0,2 Md€ de contribution sur les jeux et paris et 0,1 Md€ sur les stock-options)
 
 <!-- p. 12 -->
-<!-- entete-page: Les prévisions pour l’exercice 2026 -->
 
 Le PLFSS pour 2026 prévoit également la rétrocession à l’État des économies générées par la mesure de la LFSS 2025 de réduction des seuils en-deçà desquels s’appliquaient les réductions de taux de cotisation d’assurance maladie et d’allocations familiales (1,6 Md€). Le gain de cette mesure ayant été initialement affecté à la CNAV et à la CNAM pour l’année 2025 et, de manière conventionnelle, pris en compte dans la trajectoire pluriannuelle à compter de 2026, le solde de ces deux branches sera dégradé à hauteur de 0,8 Md€ chacune à compter de 2026 par rapport à la trajectoire prévue dans l’annexe à la LFSS 2025. Un transfert de 0,8 Md€ sera opéré de la CNAV vers la CNAM, tandis que la fraction de la TVA qui est affectée à cette dernière sera réduite à ce titre pour un montant égal au total des économies réalisées.
 
@@ -275,7 +269,6 @@ Par ailleurs, une rationalisation de certains dispositifs d’exonérations spé
 Enfin, le PLFSS comprend diverses mesures spécifiques à chacune des branches. Compte tenu de sa trajectoire fortement et durablement dégradée sous l’effet notamment de la hausse du coût des indemnités journalières et de son obligation de revenir à l’équilibre, la branche AT-MP fera l’objet d’une mesure d’ajustement d’un rendement de 0,4 Md€ en recettes ou en dépenses. La branche vieillesse bénéficiera de l’effet l’augmentation, prévue par le PLF, du rendement de la taxe sur les véhicules de sociétés (+0,1 Md€), puisque cette taxe lui sera affectée au détriment de la CNAF dans le cadre des transferts rappelés ci-dessus, et d’une fraction de la taxe ponctuelle de 0,20% sur les cotisations perçues par les organismes complémentaires (+0,1 Md€) en compensation du coût en 2026 de la suspension de la réforme des retraites. La branche maladie bénéficiera quant à elle du solde cette taxe ponctuelle additionnelle sur les organismes complémentaires à hauteur de 2,05 % (+1,0 Md€), de la rétrocession, via l’affectation d’une fraction supplémentaires de TVA, du rendement de l’assujettissement à l’impôt sur le revenu des indemnités journalières des personnes en affection longue durée (+0,7 Md€), du rendement de la réduction des niches sociales sur les compléments de salaires puisque les hausses des recettes de forfait social et de la contribution spécifique affectée à la CNAV lui seront reversées via une quote-part de la taxe sur les salaires (1,2 Md€) ainsi que de la mise en œuvre d’un nouveau mécanisme d’acomptes pour le paiement des remises conventionnelles sur le secteur du médicament et du dispositif médical (+0,1 Md€). Cette dernière mesure permet d’améliorer le profil de trésorerie de l’Acoss et de réduire les charges financières qu’elle supporte.
 
 <!-- p. 13 -->
-<!-- entete-page: Les prévisions pour l’exercice 2026 -->
 
 <!-- tableau id=p013-t068 pages=13 -->
 | Tableau 4 ● Tableau d’équilibre financier pour 2026 (en Md€) | - Tableau 4<br>- Tableau d’équilibre financier pour 2026 (en Md€) | - Tableau 4<br>- Tableau d’équilibre financier pour 2026 (en Md€) |
@@ -298,7 +291,6 @@ Enfin, le PLFSS comprend diverses mesures spécifiques à chacune des branches. 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: Les prévisions pour l’exercice 2026 -->
 
 #### 2.2. Prévisions de recettes et de dépenses de l’ensemble des régimes de base pour 2026
 
@@ -323,7 +315,6 @@ Le déficit de la branche ATMP doublerait en 2025 pour atteindre -1,0 Md€, mal
 Le solde de la branche autonomie continuerait d’être négatif (-1,7 Md€), les charges nettes progressant de +3,5% et les produits nets de 0,1%. Les mesures auraient un impact quasiment nul sur la trajectoire de la branche, les recettes supplémentaires étant contrebalancées par l’augmentation de l’OGD portée par les mesures d’amélioration de l’offre.
 
 <!-- p. 15 -->
-<!-- entete-page: Les prévisions pour l’exercice 2026 -->
 
 <!-- tableau id=p015-t084 pages=15 -->
 - **Titre** : Tableau 5 ● Charges et produits nets des régimes de base, par branche, en 2026 (en milliards d’euros) et évolution par rapport à 2025
@@ -368,7 +359,6 @@ Le solde de la branche autonomie continuerait d’être négatif (-1,7 Md€), l
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: Les prévisions pour l’exercice 2026 -->
 
 #### 2.3. Schéma de la répartition des impositions affectées à la sécurité sociale en 2025
 
@@ -609,7 +599,6 @@ Contribution tarifaire d'acheminement 1 855
 [^2]: 2 133 M€
 
 <!-- p. 18 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 ## PARTIE 3 - Les relations financières entre la sécurité sociale et les autres administrations publiques
 
@@ -642,7 +631,6 @@ L’année 2023 a marqué un retour à une évolution à la hausse du montant de
 -à l’augmentation des dépenses de l’aide médicale de l’État liée à la hausse du coût des soins hospitaliers (+ 13,3 %).
 
 <!-- p. 19 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 <!-- tableau id=p019-t106 pages=19 -->
 - **Titre** : Tableau 16 ● Évolution des montants des prestations versées par les organismes de sécurité sociale pour le compte de l’État (en Md€)
@@ -680,7 +668,6 @@ Du fait du faible ratio entre le nombre de cotisants et le nombre de retraités 
 La transposition dans les régimes spéciaux des réformes des retraites successives, à compter de 2008, a permis un allègement progressif de ces subventions grâce à la convergence des paramètres de ces régimes vers ceux des régimes de droit commun (relèvement de durée de cotisation requise pour une retraite à taux plein, instauration d’une décote, indexation du montant des pensions sur l’évolution des prix…).
 
 <!-- p. 20 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 Seule la subvention versée à la SNCF est mentionnée dans l’état annuel des dettes et créances entre l’État et la sécurité sociale. En effet, seule cette subvention est définie en droit comme une subvention d’équilibre1, à la différence des autres, qui ont cependant de facto pour rôle d’assurer leur équilibre dans des conditions analogues.
 
@@ -725,7 +712,6 @@ Société nationale des chemins de fer français.
 [^1]: 1 Décret n° 2007-1056 du 28 juin 2007 relatif aux ressources de la caisse de prévoyance et de retraite du personnel de la
 
 <!-- p. 21 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 -Des conventions financières entre l’ACOSS et l’État qui garantissent les échéances des versements au cours de l’année des crédits de compensation ouverts en loi de finances.
 
@@ -763,7 +749,6 @@ Parallèlement, en 2024, le taux de couverture initial des exonérations ciblée
 [^1]: 1 Fiches 2.3.1 à 2.3.3 des REPSS financement.
 
 <!-- p. 23 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 <!-- tableau id=p023-t091 pages=23 -->
 - **Titre** : Tableau 19 ● Taux de couverture des mesures ciblées d’exonérations (en Md€)
@@ -798,14 +783,12 @@ Source : DSS
 Pour l’exercice 2024, la « situation nette », qui correspond à la somme de l’ensemble des dettes et créances de l’État consolidées et exigibles au 31 décembre, fait apparaître une dette cumulée de l’État vis-à-vis des organismes de sécurité sociale de 744 M€, provenant de l’augmentation de la dette détenue sur les dispositifs d’exonération et de la constitution d’une dette sur les prestations, au titre notamment de l’aide médicale de l’État (AME) et de l’allocation adulte handicapé (AAH).
 
 <!-- p. 24 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 Plus précisément, le niveau de dette cumulée résulte de la situation nette par catégorie de dispositifs suivante (les montants positifs désignent une dette de l’État à l’égard de la sécurité sociale, les montant négatifs, une créance) :
 
 ₋ Prestations : 249,5 M€ ; ₋ Exonérations compensées par des crédits budgétaires : 657,2 M€ ; ₋ Autres dispositifs : -2,5 M€ ; ₋ Subventions : 6,3 M€ ; ₋ Dispositifs « résiduels », c'est-à-dire des dispositifs non reconduits mais donnant encore lieu à des flux financiers : - 166,6 M€.
 
 <!-- p. 25 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 <!-- tableau id=p025-t094 pages=25 -->
 - **Titre** : Tableau 20 ● Situation arrêtée au 31 décembre 2024 au titre des exercices 2024 et antérieurs, par caisse ou régime (en €)
@@ -859,7 +842,6 @@ Plus précisément, le niveau de dette cumulée résulte de la situation nette p
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 <!-- tableau id=p026-t054 pages=26-28 -->
 | DISPOSITIFS | P r o g r a m m e | Situation nette au 31/12/2023 (a) | Versements pour 2023 et antérieurs (b) | Coût total de la mesure en 2024 › [c] | Versements de l'Etat pour 2024 comptabilisés entre le 1er janvier et le 31 décembre 2024 (d) | Situation nette au 31 décembre 2024 › [e]=(a-b)+(c-d) |
@@ -996,10 +978,8 @@ Plus précisément, le niveau de dette cumulée résulte de la situation nette p
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 <!-- p. 29 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 ### 2. Les relations financières entre la sécurité sociale et les autres collectivités publiques
 
@@ -1032,7 +1012,6 @@ Une régularisation annuelle des opérations est réalisée au mois de décembre
 Cette régularisation fait l’objet d’une facture, adressée par la Caf au Département au mois de décembre de chaque année.
 
 <!-- p. 30 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 Lors de la création du RSA, en juin 2009, une avance de trésorerie par les conseils départementaux aux CAF a été mise en place. L’avance est une déclinaison du principe de neutralité financière du dispositif RSA lié au décalage d’un mois entre le règlement par la CAF aux allocataires et le remboursement par le conseil départemental le mois suivant.
 
@@ -1065,7 +1044,6 @@ La Seine-Saint-Denis et les Pyrénées-Orientales sont entrées dans le disposit
 En miroir de la recentralisation opérée en Outre-Mer, les dépenses de prestations et frais de gestion attenants à l’expérimentions de recentralisation du RSA sont financés par les crédits de l’action 11 du programme 304 « Inclusion sociale et protection des personnes ». Au 31 décembre 2024, la dette de l’État s’élève à 19,9 M€ au titre de cette prestation.
 
 <!-- p. 31 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 L’article 32 de la loi du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et la simplification de l’action publique locale a ouvert une seconde vague de candidature à l’expérimentation, prolongeant jusqu’au 30 juin 2022 la période de candidature dans les mêmes conditions que celles fixées par la loi de finances pour 2022, pour une entrée dans l’expérimentation au 1er janvier 2023. Le département de l’Ariège a été retenue à ce titre pour intégrer l’expérimentation.
 
@@ -1090,7 +1068,6 @@ Les organismes de recouvrement du régime général et de la MSA assurent la col
 -l’UNEDIC et les cotisations au régime de garantie des salaires (AGS), pour lesquelles les organismes de sécurité sociale encaissent et reversent les contributions patronales, pour environ 24,85 Md€ en 2024 contre 23,38 Md€ en 2023  (en raison, principalement, de l’augmentation de la masse salariale et, dans une moindre mesure, de l’augmentation du taux de la contribution AGS) ainsi qu’une fraction de la CSG sur les revenus d’activité (17,3 Md€ en 2024 contre 16,7 Md€ en 2023) attribuée à l’UNEDIC à la suite de la suppression des cotisations salariales d’assurance chômage.
 
 <!-- p. 32 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 ###### 3/ Enfin, la branche recouvrement recouvre également des cotisations et contributions sociales pour le compte de diverses entités publiques ou assimilées, en dehors des organismes de protection sociale. A titre principal :
 
@@ -1115,7 +1092,6 @@ o en janvier 2022, pour ce qui concerne la contribution à la formation professi
 [^1]: 1 Cotisation principalement assise sur les primes
 
 <!-- p. 33 -->
-<!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
 
 -les cotisations, prélèvements et majorations dus au Centre national de la fonction publique territoriale (CNFPT) au titre de la formation sont recouvrés par les URSSAF, depuis le 1er janvier 2019. Les montants recouvrés représentent 0,49 Md€ en 2024 (contre 0,47 Md€ en 2023); cette hausse de 4,9% s ‘explique par l’augmentation de l’assiette des cotisations ;
 
@@ -1130,7 +1106,6 @@ Ce dispositif était déjà mis en œuvre en application de la convention conclu
 Un dispositif analogue est prévu à l’article 13 de la LFSS 2024 au bénéfice des attributaires de la MSA. Il pourra être mis en œuvre en 2027 en même temps que l’actualisation des taux applicables pour les URSSAF et en cohérence avec l’application d’une nouvelle convention d’objectifs et de gestion pour le régime agricole.
 
 <!-- p. 34 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ## PARTIE 4 - Le recours à l’emprunt
 
@@ -1159,7 +1134,6 @@ Une fiche dédiée du rapport de la Commission des comptes de la sécurité soci
 Le chapitre du code de la sécurité sociale relatif à la gestion des risques financiers (articles L. 139-3 à L. 139-5) précise que les ressources non permanentes auxquelles peuvent recourir les ROBSS habilités par la loi de financement de la sécurité sociale « ne peuvent consister qu’en des avances de trésorerie ou des emprunts contractés pour une durée inférieure ou égale à douze mois auprès de la Caisse des dépôts et consignations ou d’un ou plusieurs établissements de crédit agréés dans un État membre de l’Union européenne ou dans un autre État partie à l’accord sur l’Espace économique européen ou, dans les conditions fixées à l’article L. 2251-4, de l’Agence centrale des organismes de sécurité sociale ». Ainsi, l’ACOSS est autorisée, compte tenu des montants associés à la gestion de la trésorerie des organismes du régime général, à émettre des titres de créances négociables, selon une stratégie qui fait l’objet d’échanges et d’une approbation par les ministres de tutelle chaque année.
 
 <!-- p. 35 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 Le recours à ces ressources externes vient en complément des avances ou prêts pouvant être consentis par voie conventionnelle entre divers régimes ou organismes du champ de la protection sociale dans le cadre d’une politique de mutualisation des trésoreries publiques qui permet une gestion plus efficiente de la trésorerie, notamment sociale, et limite les coûts et risques associés à l’endettement sur les marchés pour les administrations publiques dans leur ensemble. Le recours à des ressources non permanentes est autorisé en tant que moyen subsidiaire.
 
@@ -1180,7 +1154,6 @@ En cas de besoin, il peut être nécessaire de couvrir un besoin de trésorerie 
 Le recours des caisses de sécurité sociale concernées aux instruments bancaires permet de constituer un socle de financement plus long que le dispositif actuel de mutualisation entre caisses qui est limité aux avances infra-mensuelles (à l’exception de la CCMSA et de la CANSSM qui ne sont pas concernées par cette limite temporelle de financement auprès de l’ACOSS, en application des dispositions de l’article L. 225-1-4). Toutefois, au regard des conditions potentiellement coûteuses de ces financements, le principe est de n’y avoir recours qu’en complément des capacités de l’ACOSS, les avances de cette dernière devant constituer le socle de financement.
 
 <!-- p. 36 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Encadré 6 ● La gestion de trésorerie de l’ACOSS
 
@@ -1199,7 +1172,6 @@ En pratique, la stratégie mise en œuvre consiste à sécuriser suffisamment en
 Afin de limiter ses charges financières nettes, l’ACOSS est également autorisée à déposer des fonds sur un compte ouvert à la Banque de France. Elle réalise cependant la majorité de ses placements sur le compte courant qu’elle détient à la Caisse des Dépôts et consignations ou via des pensions livrées réalisées sur les marchés financiers.
 
 <!-- p. 37 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Encadré 7 ● La gestion du risque de liquidité par l’ACOSS
 
@@ -1240,7 +1212,6 @@ Pour faire face à l’augmentation des déficits du régime général, et en l�
 Le point bas annuel évalué en « brut », qui prend en compte les financements mobilisés dans le cadre de la politique de gestion des risques financiers ainsi que l’encours des avances aux régimes de base (en lien avec la politique de mutualisation des trésoreries sociales), sera atteint le 27 décembre 2025 pour un montant de 58 Md€, respectant le plafond de - 65 Md€. Le point haut de trésorerie, c’est-à-dire la journée au cours de laquelle l’ACOSS a mobilisé le moins de financements extérieurs, a été atteint le 7 mars pour un solde de -36,5 Md€.
 
 <!-- p. 38 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 <!-- tableau id=p038-t136 pages=38 -->
 - **Titre** : Tableau 22● Plafonds des autorisations de recours aux ressources non permanentes accordées à l’ACOSS depuis 2019
@@ -1256,7 +1227,6 @@ Le point bas annuel évalué en « brut », qui prend en compte les financements
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ##### 1.3.1. Les instruments financiers mobilisés par l’ACOSS confirment la tendance du recours quasi exclusif au financement sur les marchés financiers
 
@@ -1285,7 +1255,6 @@ En 2024, les Neu CP souscrits sur les marchés et les ECP constituent la premiè
 Depuis le début l’année 2025, l’encours maximal des financements a été atteint le 29 septembre pour 59,8 Md€, dont 41,8 Md€ en ECP et 17,9 Md€ en Neu CP.
 
 <!-- p. 40 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### 1.3.1.3. Autres concours publics
 
@@ -1304,7 +1273,6 @@ En 2026, l’ACOSS devrait débuter l’année avec un solde net prévisionnel d
 Après avoir été considérablement augmenté lors de l’épidémie de Covid-19 et avoir atteint 95 Md€ en 2020 et 2021 avant de redescendre à 65 Md€ en 2022, puis 45 Md€ en 2023 et 2024, la LFSS pour 2025 a rehaussé le plafond d’emprunt à 65 Md€. En tenant compte du besoin de financement du régime général , des avances aux autres régimes, notamment la CNRACL, et du pré-emprunt de sécurisation de la trésorerie du mois à venir, le projet de loi de financement de la sécurité sociale fixe donc un plafond d’emprunt à 83 Md€. Ce niveau laisse une marge d’environ 3 Md€ par rapport au point bas brut prévisionnel prévu en décembre 2025.
 
 <!-- p. 41 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Graphique 6 ● Évolution du profil de trésorerie brut du régime général en 2025-2026 (prévision)
 
@@ -1325,7 +1293,6 @@ En plus du régime général, l’article x du projet de loi de financement de l
 − la Caisse nationale de retraites des agents des collectivités locales (CNRACL) qui gère le régime spécial de retraite des agents des collectivités locales et des agents de la fonction publique hospitalière.
 
 <!-- p. 42 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 Le montant cumulé des autorisations d’emprunt octroyées à ces trois régimes est de 14,21 Md€ contre 13,95 Md€ pour 2025,
 
@@ -1354,7 +1321,6 @@ En conséquence, il est proposé pour 2026 d’habiliter la CANSSM, comme en 202
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Graphique 8 ● Évolution du profil de trésorerie CANSSM 2025-2026
 
@@ -1383,7 +1349,6 @@ En 2026, le solde moyen de trésorerie s’élèverait à –118,33 M€, tandis
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Graphique 9 ● Évolution du profil de trésorerie de la SNCF 2025-2026 (en M€)
 
@@ -1408,7 +1373,6 @@ En 2026, le solde prévisionnel moyen de trésorerie s’élèverait à -11 070,
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Graphique 10 ● Évolution du profil de trésorerie de la CNRACL 2025-2026 (en M€)
 
@@ -1431,7 +1395,6 @@ Afin de faire face à ces nouvelles reprises, l’horizon d’amortissement de l
 Depuis 1996, 396,4 Md€ de dettes ont été transférés à la CADES. Fin 2025, le montant de la dette restant à amortir s’élève à 105,3 Md€.
 
 <!-- p. 46 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 ###### Graphique 11 ● Trajectoire d’amortissement de la dette portée par la CADES jusqu’en 2033
 
@@ -1462,7 +1425,6 @@ Le rendement annuel du FRR permet, d’une part, de participer à l’amortissem
 Ce rendement permet, d’autre part, d’investir dans d’autres actifs financiers dont la valorisation à terme sur les marchés, minorée des versements annuels à la CADES et des frais de gestion, constitue le surplus.
 
 <!-- p. 47 -->
-<!-- entete-page: Le recours à l’emprunt -->
 
 <!-- tableau id=p047-t071 pages=47 -->
 - **Titre** : Tableau 26 ● Actifs du FRR
@@ -1479,7 +1441,6 @@ Ce rendement permet, d’autre part, d’investir dans d’autres actifs financi
 La valeur de marché des actifs du FRR au 31 décembre 2024 était de 20,4 Md€, après déduction du versement de 2,1 Md€ à la CADES. Davantage que la valeur du portefeuille d’actifs, le marge de couverture du passif, qui se définit comme la différence entre l’actif et le passif, représente de manière optimale la situation patrimoniale du FRR. Elle s’établit à 8,8Md€ à la fin de l’année 2024 (contre 7,7 Md€ fin 2023).
 
 <!-- p. 48 -->
-<!-- entete-page: Appendices -->
 
 ## PARTIE 5 - Appendices
 
@@ -1488,7 +1449,6 @@ La valeur de marché des actifs du FRR au 31 décembre 2024 était de 20,4 Md€
 ###### Tableau 31 ● Répartition des impositions affectées à la sécurité sociale entre 2018 et 2025
 
 <!-- p. 49 -->
-<!-- entete-page: Appendices -->
 
 <!-- tableau id=p049-t068 pages=49-50 -->
 | NATURE IMPOSITION | Organisme en charge du recouvrement | Montants prévisions 2026 | Montants prévisions 2025 | 2026 | 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 |
@@ -1518,10 +1478,8 @@ La valeur de marché des actifs du FRR au 31 décembre 2024 était de 20,4 Md€
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: Appendices -->
 
 <!-- p. 51 -->
-<!-- entete-page: Appendices -->
 
 <!-- tableau id=p051-t068 pages=51 -->
 | NATURE IMPOSITION | Organisme en charge du recouvremen t | Montants prévisions 2026 | Montants prévisions 2025 | 2026 | 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 2013 | 2014 2013 | 2012 2011 | 2012 2011 | 2010 |
@@ -1546,7 +1504,6 @@ La valeur de marché des actifs du FRR au 31 décembre 2024 était de 20,4 Md€
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: Appendices -->
 
 <!-- tableau id=p052-t068 pages=52 -->
 | NATURE IMPOSITION | Organisme en charge du recouvrement | Montants prévisions 2026 | Montants prévisions 2025 | 2026 | 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 |
@@ -1565,7 +1522,6 @@ La valeur de marché des actifs du FRR au 31 décembre 2024 était de 20,4 Md€
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: Appendices -->
 
 <!-- tableau id=p053-t068 pages=53 -->
 |  | NATURE IMPOSITION › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | Organisme en charge du recouvrement › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | Montants prévisions 2026 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | Montants prévisions 2025 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2026 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2025 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2024 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2023 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2022 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2021 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2020 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2019 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2018 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL |
@@ -1577,7 +1533,6 @@ La valeur de marché des actifs du FRR au 31 décembre 2024 était de 20,4 Md€
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: Appendices -->
 
 <!-- tableau id=p054-t068 pages=54 -->
 |  | NATURE IMPOSITION › CSG ET CRDS | Organisme en charge du recouvrement › CSG ET CRDS | Montants prévisions 2026 › CSG ET CRDS | Montants prévisions 2025 › CSG ET CRDS | CSG ET CRDS | 2026 › CSG ET CRDS | CSG ET CRDS | 2025 › CSG ET CRDS | CSG ET CRDS | 2024 › CSG ET CRDS | CSG ET CRDS | 2023 › CSG ET CRDS | CSG ET CRDS | 2022 › CSG ET CRDS | CSG ET CRDS | 2021 › CSG ET CRDS | CSG ET CRDS | 2020 › CSG ET CRDS | CSG ET CRDS | 2019 › CSG ET CRDS | CSG ET CRDS | 2018 › CSG ET CRDS |

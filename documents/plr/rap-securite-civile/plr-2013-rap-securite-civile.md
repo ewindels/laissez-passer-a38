@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -95,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Sécurité civile
 
@@ -111,7 +109,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurité civile Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2013 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -130,12 +127,10 @@ La mission « Sécurité civile » a pour objet la protection des populations et
 -le développement des partenariats avec les acteurs de la sécurité nationale telle la médicalisation des interventions héliportées ou encore l’aérotransport en hélicoptère ou en avion des forces de sécurité. - la montée en puissance de l’unité mobile de démantèlement des munitions identifiées : au cours de l’année 2013, il a été procédé pour la première fois en France à la destruction de munitions chimiques sur le site du Centre de coordination sur les chargements chimiques (C4 de Suippes). Ainsi, 117 munitions chimiques pour un poids total de 4 tonnes ont été détruites. Il reste près de 18 000 munitions stockées (267 tonnes) à détruire. - dans le cadre de la réforme des forces de sécurité Outre-mer (FSOM), la création de la base héliportée de la sécurité civile en Martinique a permis, en l’absence de tout autre moyen de secours héliporté, de secourir 639 personnes. Le positionnement stratégique et opérationnel de la base d’hélicoptère 972 sera confirmé en 2014, afin de faire fonctionner pleinement la synergie et la complémentarité de la base avec celle de Guadeloupe. Dans une logique de maîtrise des dépenses publiques et de recherche de la performance, la sous-direction des moyens nationaux a engagé en 2013 une démarche de budgétisation affinée. A ce titre, l’action de la structure du dialogue de gestion interne, la Mission d’Appui et d’Analyse de la Performance, a permis de consolider les travaux de budgétisation et de procéder à l’étude visant à identifier le coût de possession des moyens nationaux. Des économies ont ainsi pu être dégagées dans le fonctionnement courant des sites délocalisés  et redéployées  au profit d’actions opérationnelles.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Sécurité civile 9 -->
 
 Dans le domaine de la performance, une étape supplémentaire a été franchie en 2013, avec un dialogue de gestion impliquant l’ensemble des 65 sites délocalisés autour de documents partagés. De plus, les travaux préparatoires à la fusion des programmes 161 et 128 en 2014, ont permis de reformater l’ensemble de l’architecture budgétaire. La nouvelle architecture retenue permet d’identifier clairement la chaine responsable de programme (RPROG), responsables de budgets opérationnels de programmes (RBOP), et responsables d’unités opérationnelles (RUO). Ce changement de structure permettra, dès 2014, de mettre en place une organisation plus efficiente, permettant ainsi d’asseoir un dialogue de gestion plus efficace. Dans la ligne des orientations fixées par le Comité Interministériel de Modernisation de l’Action Publique, la direction générale de la sécurité civile et de la gestion de crise a poursuivi son processus de réorganisation interne autour de l’objectif de « modernisation de la carte des implantations des moyens nationaux de la sécurité civile » inscrit dans le programme ministériel de modernisation et de simplification (PMMS). En parallèle, le transfert de la Base aérienne de la sécurité civile vers le site de Nîmes Garons a pris forme avec la mise en place d’une équipe pour la conduite du projet. De même, le projet de service du déminage se poursuit pour répondre aux besoins énoncés dans le Livre Blanc de la défense nationale. La conduite de l’ensemble des travaux s’est toujours accompagnée d’une volonté de préserver la sécurité du personnel en intervention et de s’assurer son adhésion à la réorganisation par une concertation permanente et performante. Enfin, des efforts de pré positionnement d'une réserve nationale en outre-mer se sont poursuivis en 2013 notamment dans les Antilles. Le programme « Coordination des moyens de secours » concourt à la politique interministérielle de sécurité civile conformément à la loi du 13 août 2004 relative à la modernisation de la sécurité civile qui dispose que « l’Etat est garant de la cohérence de la sécurité civile au plan national ; il en définit la doctrine  et les moyens ». Ce programme est structuré en deux actions visant à la coordination des acteurs nationaux et locaux de sécurité civile susceptibles de contribuer à la mise en œuvre des moyens nécessaires à la préparation et à la gestion des crises. En ce qui concerne les investissements, la poursuite du programme ANTARES a permis de développer et d’améliorer la qualité de la couverture du réseau opérationnel des transmissions des services concourant aux secours à la population, qui couvre désormais 95 % du territoire métropolitain,  et de dépasser le taux d’adhésion des services d’incendie et de secours initialement prévu puisqu’il atteint 79 % fin 2013. Concernant les sapeurs-pompiers, l’année 2013 a été marquée par deux actions phares que sont, d’une part, la publication du décret n° 2013-1186 du 18 décembre 2013 encadrant le temps de travail des sapeurs -pompiers professionnels afin de répondre à une mise en demeure de la Commission européenne. D’autre part, la signature d’un engagement pour le volontariat le 11 octobre 2013 à Chambéry par le Ministre de l’intérieur et les présidents de l’assemblée des départements de France, de l’association des maires de France, de la conférence nationale des services d’incendie et de secours, du conseil national des sapeurs-pompiers volontaires et de la fédération nationale des sapeurs-pompiers de France marque la volonté de valoriser et d’encourager cette ressource humaine dont l’engagement permet une maîtrise des coûts des services territoriaux d’incendie et de secours. S’agissant de l’École Nationale Supérieure des Officiers de Sapeurs-Pompiers(ENSOSP), cette dernière a su maîtriser ses coûts et augmenter le volume des formations consacrées aux sapeurs-pompiers volontaires. En 2013, les moyens du programme « coordination des moyens de secours » ont permis la mobilisation opérationnelle lors des crises (cyclone Dumile à la Réunion en janvier, inondations de juin 2013 dans le Sud-Ouest, inondations et coulées de boues de fin juillet/début août).Dans une année par ailleurs tout particulièrement favorable, s’agissant du bilan de la saison « feux de forêt » puisque la superficie incendiée dans les départements méditerranéens (1 920 ha) est la plus faible depuis que l’outil statistique de mesure – Prométhée - a été mis en place, en 1973.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurité civile Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2013 -->
 
 Avec le concours technique et financier de la DGSCGC, la politique nationale d’exercice a été poursuivie avec trois exercices majeurs organisés au niveau national (SEISME 13, pandémie et SECNUC dans le domaine de la sureté nucléaire) et 577 exercices programmés au niveau territorial, dans le cadre des dispositions de la circulaire du 19 mars 2013. Le projet d’investissement majeur que constitue le  Système d’Alerte et d’Information des Populations a connu un tournant déterminant, avec l’installation de sites pilotes des départements du Rhône et des Bouches-du-Rhône, en juillet dernier, puis l’engagement du déploiement des sites de sirènes prévus. En fin d’année, 50 sites ont été équipés, concernant 16 départements. Cette dynamique se poursuivra désormais jusqu’au terme du déploiement. Le centre national civil et militaire de formation et d’entraînement NRBC-E a poursuivi sa montée en puissance, en organisant en 2013, 470 journées stagiaires de formation et 1 620 journées stagiaires d’entraînement. Le projet de décret portant création de ce centre a été validé et doit être publié prochainement. Les outils de gestion de crises utilisés par le centre opérationnel de gestion interministériel des crises (veille des réseaux sociaux, système d’information géographique et portail ORSEC) ont été renforcés au profit de la capacité d’analyse des événements et de la préparation des projections de capacités d’intervention.
 
@@ -162,7 +157,6 @@ Avec le concours technique et financier de la DGSCGC, la politique nationale d�
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Sécurité civile 11 -->
 
 ### OBJECTIF : Obtenir une capacité opérationnelle maximale des moyens nationaux
 
@@ -201,7 +195,6 @@ Avec le concours technique et financier de la DGSCGC, la politique nationale d�
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurité civile Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2013 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -235,7 +228,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Sécurité civile 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -265,7 +257,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurité civile Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -312,7 +303,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 161 -->
 
 # Intervention des services opérationnels
 
@@ -331,7 +321,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Intervention des services opérationnels Programme n° 161 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -348,7 +337,6 @@ L’activité opérationnelle de la direction générale de la sécurité civile
 -Volet pilotage des crédits : Une démarche de budgétisation a été initiée afin de mieux appréhender les liens entre la préparation et l’engagement opérationnel des moyens nationaux, et leur traduction du point de vue de l’exécution budgétaire. Les trois leviers d’action majeurs identifiés pour l’année 2013 se sont concrétisés par la mise en œuvre de différentes actions ou mesures, destinées à conforter et confirmer le rôle et la mission des moyens nationaux en tant qu’acteurs de rang national et international de la sécurité civile. Premier pilier de l’action des moyens nationaux en 2013, le développement des synergies entre les différents moyens nationaux a de nouveau été activement recherché : formations conjointes ForMiSC-déminage en vue d’instaurer une véritable complémentarité des moyens nationaux sur le terrain, recours maximisé aux moyens aériens, tant pour les projections des démineurs dans le cadre de la lutte anti-terroriste, qu’au profit des formations militaires sur des catastrophes naturelles ou technologiques. Deuxième axe d’effort sur l’année 2013, l’évolution de la carte des implantations des moyens nationaux. L’année a été marquée par la poursuite des travaux pour le déminage, dont l’objectif est de proposer une nouvelle cartographie répondant aux besoins énoncés dans le Livre blanc de la défense nationale : assurer la destruction des engins des derniers conflits, la protection des voyages officiels et la protection des populations face à la menace nucléaire, radiologique, biologique, chimique et explosive (NRBC-E). En parallèle, le transfert de la BASC vers le site de Nîmes Garons a pris forme avec la mise en place d’une équipe pour la conduite du projet. Les partenariats, troisième levier d’action, doivent permettre d’accroître les relations avec l’ensemble des acteurs de la sécurité nationale dans un esprit de mutualisation et de prestation de service. Cet axe d’effort stratégique s’est notamment traduit par la signature de l’accord de coopération DGSCGC-Armée de terre du 7 octobre 2013, qui concrétise le rapprochement entre ces deux organismes afin de mettre en place les conditions d’une indispensable complémentarité dans le cas d’un engagement potentiel sur le territoire national en cas de crise majeure, tout en identifiant les pistes de rapprochement mutuel dans les domaines partagés. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 161 Intervention des services opérationnels 17 -->
 
 <!-- tableau id=p017-t399 pages=17 -->
 |  |  |
@@ -371,7 +359,6 @@ L’activité opérationnelle de la direction générale de la sécurité civile
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Intervention des services opérationnels Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -415,7 +402,6 @@ L’objectif est atteint lorsque la valeur de l’indicateur se situe dans les i
 La prévision actualisée dans le PAP 2014 au titre de l'exercice 2013 ne répond plus aux récentes contraintes opérationnelles et structurantes du programme. Ainsi, la réalisation de cet indicateur au titre de ce même exercice est à comparer avec la prévision du PAP 2013, cette dernière étant basée pour sa construction sur des paradigmes plus proches de la situation actuelle.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Intervention des services opérationnels 19 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -464,7 +450,6 @@ L’effectif en astreinte représente la somme des hommes-jours en astreinte.
 Le recensement s’effectue par les trois unités opérationnelles : UIISC n°1 de Nogent le Rotrou, UIISC n°5 de Corte et UIISC n°7 de Brignoles.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Intervention des services opérationnels Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Mode de calcul : Le taux d’engagement opérationnel se calcule en divisant l’effectif en opérations par l’effectif en astreinte.
 
@@ -495,7 +480,6 @@ Source des données : Les données sont issues de l’exploitation informatisée
 Mode de calcul : La valeur de l’indicateur est égale à la division de la durée cumulée des visites réalisées au cours de l’année par le nombre de visites dont l’APRS a été signée la même année.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Intervention des services opérationnels 21 -->
 
 ### INDICATEUR 3.2 : Rapport entre le nombre de missions médicalisées et le nombre total de missions de secours
 
@@ -522,7 +506,6 @@ Mode de calcul : Le numérateur est le nombre de missions médicalisées réalis
 La durée moyenne des 18 visites programmées réalisées par le centre de maintenance du groupement d’hélicoptères est de 109 jours. La durée moyenne des 4 visites réalisées et achevées en 2013 par la société INAER (2 visites à 4800 HdV, 1 visite à 4200 HdV et 1 visite à 3600 HdV) atteint 106 jours. La durée moyenne des 22 visites s’établit ainsi à 108 jours. L’allongement de la durée moyenne des visites par rapport à 2012 relève pour partie du passage au pas de 800 h, qui nécessite un programme d’entretien plus long mais moins fréquent, de l’effet du vieillissement de la flotte et de difficultés croissantes de réglage de la voilure en fin de visite. Sur la thématique du ratio missions médicalisées / missions de secours : le recentrage sur les missions de secours et la rationalisation de l’entraînement ont permis de confirmer la progression du nombre de personnes secourues par heure de vol : 2009 : 11 794 personnes secourues, soit 0,66 personne pour 1 heure de vol 2010 : 12 452 personnes secourues, soit 0,73 personne pour 1 heure de vol 2011  : 13 518 personnes secourues, soit 0,78 personne pour 1 heure de vol 2012 : 13 581 personnes secourues, soit 0,83 personne pour 1 heure de vol 2013 : 14 564 personnes secourues, soit 0,93 personne pour 1 heure de vol
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Intervention des services opérationnels Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### OBJECTIF n° 4 : Réduire les stocks de munitions explosives et chimiques
 
@@ -557,7 +540,6 @@ Stock initial détenu - stock initial détenu (recensement de la masse de muniti
 L'analyse des données relatives aux stocks sur la période du 1er janvier au 31 décembre 2013 fait apparaître une évolution globale du stock de munitions de +27 % (+14 tonnes). Le bilan de fin d’année fait état des résultats suivants : +10 tonnes sur la zone « Nord / Est / Sud-Est », diminution de 3 tonnes sur la zone « Ouest », et hausse de 6 tonnes dans la zone « Sud / Sud-Ouest ». Au 31/12, les 5 centres détenant les stocks les plus importants (Arras, Brest, Laon, Chalons et Colmar) concentrent à eux seuls 64,8 % du stock national global. Bien que la diminution du stock de munitions soit une priorité du bureau du déminage, l’activité de destruction a été largement mise à mal, d’une part par des conditions météorologiques défavorables aux opérations de destruction, et d’autre part du fait de la non disponibilité des champs de tir des camps de Canjuers et de la Valbonne pendant la quasi-totalité de l’année 2013. La fermeture du site de Canjuers a été particulièrement préjudiciable aux activités de destruction des centres de déminage de Toulon, Nice, Montpellier et Marseille, et par ricochet aux sites de la zone « Nord / Est / Sud-Est » vers lesquels ont été opérés des transferts de munitions en vue de leur destruction.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Intervention des services opérationnels 23 -->
 
 ### OBJECTIF n° 5 : Faire évoluer la cartographie des centres en fonction de la capacité opérationnelle du service du déminage pour faire face à la menace terroriste
 
@@ -605,7 +587,6 @@ Le service du déminage a effectué 2 362 interventions sur objets suspects au c
 -les difficultés d’accès à la zone réservée à Orly liées à des contraintes de sécurité ; - le rythme des demandes d’intervention de l’équipe prépositionnée. Le taux d’intervention des équipes non prépositionnées est très satisfaisant avec seulement 0,5 % des interventions hors délais.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Intervention des services opérationnels Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### OBJECTIF n° 6 : Obtenir une capacité opérationnelle maximale des moyens nationaux
 
@@ -669,7 +650,6 @@ Spécifiques : note de 1 à 5 permettant de mesurer un critère spécifique à c
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Intervention des services opérationnels 25 -->
 
 Commentaires techniques
 
@@ -696,7 +676,6 @@ La capacité opérationnelle (CAPOPS) des moyens nationaux atteint l’objectif 
 -La capacité opérationnelle des moyens aériens dépasse les prévisions. La CAPOPS des Avions a été très satisfaisante avec une note de 17 / 20 (supérieure de 3 points à la prévision actualisée) s’expliquant essentiellement par la très faible activité opérationnelle pendant la période estivale. En effet, depuis l’entrée en vigueur de l’opération statistique Prométhée en 1973, la surface touchée par le feu durant la période estivale n’avait jamais été aussi limitée (988 ha, ce qui représente moins de 10 % de la moyenne décennale (10 960 ha). La CAPOPS des hélicoptères de la sécurité civile est également très bonne avec une note de16 / 20 (supérieure de 1 point à la prévision actualisée) affichant ainsi une optimisation dans l’organisation et la gestion d’un parc homogène depuis la vente des 4 écureuils. - La capacité opérationnelle des moyens terrestres est inférieure aux prévisions. La CAPOPS des unités militaires de la sécurité civile (12,5 / 20, soit 1,5 point en dessous de la prévision) et la CAPOPS du bureau du déminage (12,1 / 20, soit 0,9 point en dessous de la prévision) n’atteignent par les prévisions pour l’année 2013. - La capacité opérationnelle des ESOL est égale aux prévisions. Avec une moyenne annuelle à 13 / 20, la CAPOPS du bureau des établissements de soutien opérationnel et logistique est particulièrement satisfaisante et témoigne des efforts de gestion réalisés au sein des ESOL. Afin de pallier les difficultés budgétaires en matière de formation, des efforts de mutualisation ont été réalisées avec l’ECLPN (centre de formation de Limoges), et d’autres formations (notamment pour le Groupement d’Intervention Logistique) ont été dispensées en interne. Enfin, on note une réduction drastique du nombre de jours d’arrêts de travail (742 en 2013 contre 1481 en 2012), soit une baisse de 50 %. Concernant le taux de renouvellement de la réserve nationale, le ratio de renouvellement retenu pour 2013 hors plan NRBC et hors acquisition d’opportunité de matériels d’hébergement en fin d’exercice est de 8,63 % de la valeur en stock, valeur légèrement en deçà de la cible, mais néanmoins satisfaisant. Ce résultat s’explique par deux opérations spéciales qui n’entrent pas dans le cadre du renouvellement ordinaire des matériels en stock, mais répondant aux priorités en matière d’équipement, à savoir le renouvellement des effets de protection individuelle NRBC arrivés à péremption, et l’acquisition de matériels d’hébergement d’urgence.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Intervention des services opérationnels Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 <!-- tableau id=p026-t164 pages=26 -->
 - **Titre** : La valeur du stock de la Réserve Nationale au 31/12/2012 s’élevait à 12 535 426 €. Le tableau ci-dessous décrit la ventilation du budget 2013 par famille.
@@ -720,7 +699,6 @@ La capacité opérationnelle (CAPOPS) des moyens nationaux atteint l’objectif 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Intervention des services opérationnels 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -771,7 +749,6 @@ La capacité opérationnelle (CAPOPS) des moyens nationaux atteint l’objectif 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Intervention des services opérationnels Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -814,7 +791,6 @@ La capacité opérationnelle (CAPOPS) des moyens nationaux atteint l’objectif 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Intervention des services opérationnels 29 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -834,7 +810,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Intervention des services opérationnels Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p030-t236 pages=30 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -872,7 +847,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Intervention des services opérationnels 31 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -919,7 +893,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Intervention des services opérationnels Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p032-t150 pages=32 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -966,7 +939,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Intervention des services opérationnels 33 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -990,7 +962,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1027,7 +998,6 @@ Le PLF hors titre 2, d’un montant de 110 450 038 € en AE et 116 996 500 € 
 En gestion 2013, les crédits hors titre 2 et titre 2 ont été modifiés par arrêtés de report, décrets de transfert et loi de finance rectificative. Concernant le hors titre 2, les arrêtés de report du 29 et 30 mars 2013 ont ouvert sur le programme 17 925 132 € en AE et 3 095 878 € en CP.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 35 -->
 
 Les décrets de transfert, en faveur du ministère de la défense, sont venus minorer les crédits ouverts : - pour le paiement de factures relatives à des commandes effectuées par la structure intégrée de maintien en condition opérationnelle des matériels (SIMMAD) du ministère de la défense pour des opérations de maintenance sur des hélicoptères de la sécurité civile (1 457 812 € en CP) par décret 2013-632 du 16 juillet 2013, - au titre du remboursement à la Direction générale de l’armement (DGA) d’équipements sur les hélicoptères EC145 (1 090 000 € en CP) par décret n° 2013-1021 du 13 novembre 2013, - au titre de la participation du ministère de l’intérieur à la mise en œuvre d’hélicoptères de type « Dauphin » en Polynésie française (1 260 000 € en CP) par décret n° 2013-1021 du 13 novembre 2013, - au titre de la participation des armées au dispositif de prévention et de lutte contre les feux de forêts en zone Méditerranée (2 042 965 € en AE et en CP). Enfin, la loi de finances rectificative n°2013-1279 du 29 décembre 2013 a annulé 7 965 002 € en AE et 8 357 790 € en CP sur les crédits mis en réserve. Concernant les crédits de titre 2, l’arrêté de report du 29 mars 2013 a ouvert sur le programme 14 476 € en AE=CP. Par ailleurs, un décret d’avance n° 2013-1072 du 28 novembre 2013 a autorisé l’ouverture de 2 714 543 € de crédits de titre 2 au profit du programme 161 « Intervention des services opérationnels » qui ont été intégralement consommés. Enfin, le décret n° 2013-1131 du 09 décembre 2013 a porté virement d’un montant de 700 000 € de crédits de titre 2 du programme 216 « Conduite et pilotage des politiques de l’intérieur » vers le programme 161 « Intervention des services opérationnels » qui a été exécuté à hauteur de 55 237 €.
 
@@ -1042,7 +1012,6 @@ Le programme 161 a perçu 1 722 289€ en AE et en CP de fonds de concours (FDC)
 Sur le hors titre 2, la réserve de précaution s’élevait en début de gestion à 6 635 002 € en AE et 7 027 790 € en CP, gel insertion personnes handicapées dans la fonction publique (GIPHFP) inclus. La réserve au titre du fonds d’Etat exemplaire s’élevait à 850 000 € en AE=CP et celle relative au fonds d’insertion des personnes handicapées reportée de l’exercice précédent à 7 813 €. Une réserve complémentaire a été constituée en février 2013 pour un montant de 500 000 €. La loi de finances rectificative n° 2013-1279 du 29 décembre 2013 a annulé 7 965 002 € en AE et 8 357 790 € en CP sur les réserves. Sur le titre 2, la réserve de précaution s’élevait à 0,5 % des crédits alloués en LFI (161 322 434 € dont 115 835 690 € de crédits hors CAS pensions et 45 486 744 € de crédits CAS pensions) soit 806 612 € dont 579 178 € de crédits hors CAS pensions et 227 434 € de crédits CAS pensions. Cette réserve a été intégralement consommée en 2013.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p036-t143 pages=36 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -1091,7 +1060,6 @@ Par ailleurs, des indemnités de jury de secourisme et de concours non retracée
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 37 -->
 
 <!-- tableau id=p037-t149 pages=37 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1115,7 +1083,6 @@ La répartition des départs à la retraite par rapport aux prévisions est la s
 -pour les personnels civils, 17 départs ont été réalisés pour une prévision de 11 ; - pour les personnels de police, 8 départs ont été réalisés pour une prévision de 5 ; - pour les ouvriers d’Etat, 6 départs ont été réalisés pour une prévision de 1 ; - pour les personnels militaires, 7 départs réalisés pour une prévision de 12. S’agissant des militaires, une importante rotation des personnels a été constatée parmi les volontaires de l’armée de terre qui sont recrutés sur la base d’un contrat d’un an renouvelable, générant un écart notable entre la prévision et l’exécution, tant en entrées qu’en sorties (408 entrées et 412 sorties de personnels des formations militaires de la sécurité civile sont intervenues en 2013 contre 290 entrées et 301 sorties initialement prévues).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1151,7 +1118,6 @@ Sont comptabilisés sur la ligne « Autres » les personnels des services déloc
 L’action 1 « participation de l’Etat à la lutte contre les feux de forêts » comprend 7 personnels administratifs, 100 personnels techniques et 12 ouvriers d’Etat. L’action 2 « interventions spécialisées sur les autres catastrophes naturelles et technologiques» compte 1416 militaires de la sécurité civile, 2 personnels techniques et 1 ouvrier d’Etat. Aucun personnel administratif n’y est affecté. L’action 3 « secours à personne par hélicoptère » comporte 8 personnels administratifs, 230 personnels techniques, 14 ouvriers d’Etat, 24 personnels de la catégorie « hauts fonctionnaires, corps de conception et de direction et de corps d’encadrement » de la police nationale et 30 agents du corps d’encadrement et d’application de la police nationale. Les effectifs de l’action 4 « neutralisation des engins explosifs » sont constitués d’un personnel administratif, de 12 personnels techniques, de 2 ouvriers d’Etat, de 67 personnels de la catégorie « hauts fonctionnaires, corps de conception et de direction et de corps d’encadrement » de la police nationale et 229 agents du corps d’encadrement et d’application de la police nationale. L’action 5 « pilotage et mise en œuvre de la politique de sécurité civile comprend 107 personnels administratifs, 73 personnels techniques, 84 ouvriers d’Etat, 2 hauts fonctionnaires des corps de conception et de direction et des corps d’encadrement de la police nationale et 1 agent du corps d’encadrement et d’application de la police nationale.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 39 -->
 
 <!-- tableau id=p039-t137 pages=39 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1182,7 +1148,6 @@ L’action 1 « participation de l’Etat à la lutte contre les feux de forêts
 La ligne « Rebasage de dépenses au profil atypique – hors GIPA » est constituée de l’indemnisation des CET en 2013 pour un montant de 614 753 €. La ligne « Autres variations des dépenses de personnel » est constituée : - du paiement de la participation du Ministère de l’Intérieur aux surcoûts de fonctionnement des deux hélicoptères Dauphin N3 basés à Tahiti pour la période de novembre 2011 à juillet 2012 pour un montant de 156 334 € ; - du paiement d’un rappel de cotisations à la caisse de retraite des personnels navigants de l’aviation civile (CRPNAC) à hauteur de 51 323 € ; - du paiement des frais médicaux de deux démineurs gravement accidentés en 2012 pour 279 030 € ; - de l’augmentation des astreintes de 2012 à 2013 pour 90 340 € ; - de l’augmentation des indemnités de service en campagne de 2012 à 2013 pour 219 874 €. - de l’indemnité de départ des personnels militaires non officiers (IDPNO), retranchée de l’exécution 2012 pour 155 279 € et réinjectée pour 233 870 € au titre de l’exécution 2013 ; - du report de charges au titre du remboursement au ministère de la Défense des indemnités de service en campagne (ISC) générées dans le cadre du protocole Héphaïstos n’ayant pas été exécuté en 2013 pour le montant prévu en 2012, soit -146 190 €. L’indemnité de garantie individuelle de pouvoir d’achat débasée de l’exécution 2012 pour 168 191 € a été exécutée en 2013 à hauteur de 154 887 €.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p040-t135 pages=40 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1222,7 +1187,6 @@ La ligne « Rebasage de dépenses au profil atypique – hors GIPA » est consti
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 41 -->
 
 ### MESURES GÉNÉRALES
 
@@ -1249,7 +1213,6 @@ L’indemnité dite de garantie individuelle de pouvoir d’achat (GIPA) prévue
 Une enveloppe de 443 798 € hors CAS a été exécutée pour les personnels affectés sur le programme au titre des mesures statutaires et indemnitaires. Les mesures concernant les personnels administratifs et techniques gérés par la direction des ressources humaines (DRH) du ministère sont présentées dans le rapport annuel de performance du programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’Etat », en raison de leur caractère transversal et du rattachement à ce programme 216 de la direction des ressources humaines, qui les a conçues et en pilote la mise en œuvre. Pour 2013, ces mesures s’élèvent pour les personnels affectés sur le programme « Intervention des services opérationnels » à 64 370 € au titre des mesures statutaires et 379 428 € au titre des mesures indemnitaires. Plusieurs mesures statutaires relatives aux personnels administratifs et techniques ont été modifiées en cours d’année :
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 - la mise en œuvre de l’échelon spécial des adjoints administratifs a été reportée au 6 juillet 2013 pour un montant de
 
@@ -1289,7 +1252,6 @@ La contribution versée au titre de la subvention d’équilibre au fonds spéci
 Le montant de la cotisation employeur à la caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires du programme a été de 3,57 M€.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 43 -->
 
 ### FNAL
 
@@ -1320,7 +1282,6 @@ L’action sociale du ministère de l’intérieur est présentée dans le RAP d
 Le programme « Intervention des services opérationnels » finance les dépenses de fonctionnement et d’investissement des services opérationnels de la sécurité civile. Ces dépenses relèvent de trois catégories différentes : - l’activité des services opérationnels, qui comprend le fonctionnement courant des services (y compris les frais de déplacement, la maintenance des véhicules et les travaux d’aménagement et d’entretien), l'achat de carburant aérien et de produit retardant, la location d’aéronefs bombardiers d'eau et le financement des moyens militaires mis à la disposition de la sécurité civile par le ministère de la défense pour la lutte contre les feux de forêts ; - la maintenance des aéronefs (avions et hélicoptères) ; - les acquisitions et travaux immobiliers nécessaires aux services opérationnels. Les dépenses relatives aux travaux immobiliers et aux taxes aéronautiques concernent plusieurs actions. Elles sont présentées ci-après.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### TRAVAUX IMMOBILIERS (2,13 M€ en AE et 4,46 M€ en CP)
 
@@ -1351,7 +1312,6 @@ En 2013, les 2,13 M€ d’AE et 4,46 M€ de CP ont permis de financer les prin
 Le bureau des moyens aériens (BMA) acquitte des redevances de route auprès de l’organisme Eurocontrol pour chaque plan de vol déposé pour la réalisation de certaines missions par l’hélicoptère EC 145. Par ailleurs, il acquitte des taxes d'atterrissage et de parking chaque fois qu’un de ses aéronefs se pose sur un aéroport civil, ainsi que des taxes d'usage pour les aéroports où il dispose d'une implantation immobilière. Le montant de ces taxes aéronautiques est de 0,23 M€ en AE et 0,20 M€ en CP, dont 0,16 M€ en AE et 0,15 M€ en CP sur l’action 1 et 0,07 M€ en AE et 0,05 M€ en CP sur l’action 3.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 45 -->
 
 <!-- tableau id=p045-t170 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1387,14 +1347,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Comme les années précédentes, plus de la moitié des AE non consommées du programme 161 au 31 décembre 2013 correspond aux crédits nécessaires au maintien en condition opérationnelle des avions de la sécurité civile. L’accord-cadre relatif à la maintenance des avions, lancé en 2008, est en effet exécuté via des marchés subséquents annuels qui sont notifiés au mois d’octobre. Les AE engagées en année n sont donc consommées lors de la saison de feux n+1. Les restes à payer de fin 2013 (59,61 M€) diminuent légèrement par rapport à ceux de fin 2012 (63,68 M€) notamment grâce à la réduction des dépenses obligatoires reportées en CP. La variation de 4,1 M€ de restes à payer entre 2012 et 2013 est principalement composée de : - 2,1 M€ au titre de la maintenance avion ; - 1,4 M€ au titre de la maintenance hélicoptères ; - 1,8 M€ au titre du carburant avion ; - 0,9 M€ au titre du carburant hélicoptère.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1430,7 +1388,6 @@ Outre le fonctionnement courant des services (fluides, fournitures courantes, in
 Dans le cadre des études engagées pour le renouvellement de la flotte de bombardiers d’eau (Trackers), deux avions bombardiers d’eau ont été loués afin de les évaluer in situ et de bénéficier en outre d’un renforcement ponctuel des moyens de lutte contre les feux de forêts durant la saison feux. Le montant total de ce poste de dépense s’est élevé à 1,3 M€ en AE=CP. L’intensité de la saison feux 2013 n’a pas nécessité le recours à la location d’un hélicoptère lourd bombardier d’eau pour renforcer les moyens aériens.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### Maintenance des avions de la sécurité civile (40,4 M€ en AE et 39,8 M€ en CP)
 
@@ -1465,7 +1422,6 @@ Les programmes aéronautiques lancés en 2012 à hauteur de 0,37 M€ en AE se s
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 49 -->
 
 <!-- tableau id=p049-t147 pages=49 -->
 - **Titre** : ACTION n° 02 : Interventions spécialisées des moyens nationaux terrestres
@@ -1507,7 +1463,6 @@ Ces dépenses sont d’un montant identique à celles de 2012.
 Cette rubrique recouvre les différents achats d’outillage, de quincaillerie, d’informatique, de produits pharmaceutiques et médicaux, ainsi que l’entretien du matériel technique, de transport et de chauffage.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### Habillement (1,3 M€ en AE et en CP)
 
@@ -1543,7 +1498,6 @@ Les crédits relatifs aux véhicules spécialisés dans le cadre des catastrophe
 Les 306 ETPT de l’action 3 correspondent aux personnels du groupement d’hélicoptères de Nîmes et des 22 bases d’hélicoptères, soit 8 personnels administratifs, 230 personnels techniques, 14 ouvriers d’Etat, 24 personnels relevant de la catégorie d’emplois « Hauts fonctionnaires, corps de conception et de direction et corps de commandement » de la police nationale et 30 ETPT du corps d’encadrement et d’application de la police nationale.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 51 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1570,7 +1524,6 @@ Le groupement d’hélicoptères possède la capacité technique d’assurer l�
 En 2013, les appareils du groupement d’hélicoptères ont effectués 15 584 heures de vol (-5 % par rapport à 2012) pour la réalisation des missions de secours (14 564 personnes secourues, +7 % par rapport à 2012), de reconnaissance, de police au titre de la subsidiarité avec les appareils de la gendarmerie nationale et les besoins de formation et d’entraînement des partenaires secouristes et des équipages. L’écart de 0,8 M€ entre AE engagées et CP consommés constitue un report de dépenses enregistrées en 2012 mais payées sur la gestion 2013 (en CP).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### Mise en œuvre du protocole interministériel d’emploi des hélicoptères de service public pour la Polynésie française (0,08 M€ en AE=CP)
 
@@ -1591,7 +1544,6 @@ Les dépenses d’investissement pour l’action 3 comprennent l’immobilier, p
 Ces dépenses réalisées au travers de marchés mis en place par la DGA au profit de la sécurité civile, permettent de financer l’équipement et la mise aux standards aéronautiques récents des hélicoptères EC145. En gestion 2013, le montant des crédits mis à disposition du ministère de la défense directement sur le programme 161, a permis d’équiper les hélicoptères EC145 d’un système radio compatible avec le réseau ANTARES, et d’acquérir des kits CVFDR (Cockpit Voice Flight Data Recorder) pour les hélicoptères EC145. En outre, le solde du paiement de la commande de jumelles de vision nocturne (JVN) a été effectué. Une partie de ces opérations a été réalisée sur le titre 3. La consommation d’AE négative (-1,8 M€) correspond à une reprise d’AE engagées à tort antérieurement. Acquisition de deux hélicoptères de service public pour la Polynésie française (1,3 M€ en AE=CP transférés) Le retrait de deux Super Puma mis en œuvre en Polynésie française a conduit le ministère de la défense à acquérir et à mettre en œuvre deux nouveaux hélicoptères de type Dauphin. Ces derniers opèrent pour l’ensemble des services de l’Etat sur ce territoire. En 2013, 1,3 M€ en CP ont été transférés à ce titre au ministère de la défense : ces montants correspondent à l’application de la clef de répartition décidée au niveau interministériel, la DGSCGC supportant l’intégralité de la part revenant au ministère de l’intérieur.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 53 -->
 
 <!-- tableau id=p053-t147 pages=53 -->
 - **Titre** : ACTION n° 04 : Neutralisation des engins explosifs
@@ -1617,7 +1569,6 @@ Sont compris dans cette action les personnels des 24 centres, 4 sites et 1 anten
 La consommation constatée des crédits de fonctionnement en 2013, soit 5,7 M€ en AE et 5,8 M€ en CP comprend 2,25 M€ en AE et 2,24 M€ en CP pour le fonctionnement au sens strict du terme des services délocalisés du bureau du déminage. L'année 2013 a été marquée par l'acquisition du dépôt ministériel de Crépy (02), le fonctionnement en année complète du centre de déminage de Bastia (2B), l'aménagement du terrain de Bellengreville (14). Les crédits de fonctionnement de l’action 4 relative à la neutralisation des engins explosifs couvrent l’activité opérationnelle du bureau du déminage, la formation des démineurs au sein de son école, les prestations de terrassement au titre de la destruction des munitions, l’entretien des sites de stockage, la mise aux normes du foncier, le fonctionnement ainsi que les déplacements courant des 24 centres, 4 sites et une antenne de déminage et l’acquisition de matériels techniques légers. La consommation des crédits supérieure à la loi de finances initiale s’explique par la poursuite en 2013, en titre 3, d’un programme de renouvellement de petits équipements de protection individuelle et de consommables pour la destruction des obus et par la mise aux normes actuelles du foncier des infrastructures délocalisées du bureau du déminage.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### Fonctionnement courant des centres et antennes (5,62 M€ en AE et 5,5 M€ en CP)
 
@@ -1642,7 +1593,6 @@ Les crédits d’investissement de l’action 4 couvrent l’acquisition de mat�
 Les principaux postes de dépenses ont été : - le renouvellement d’une partie des effets de l’ensemble des démineurs (combinaisons, parkas, pull-overs, chaussures d’intervention coqués, etc.) ; - le renouvellement d’équipements pour les démineurs-plongeurs, l’achat de matériels destinés à la formation des démineurs, la fabrication de prototypes et petites séries de matériels spécifiques ainsi que l’acquisition de matériels d’équipements et outillages divers pour les centres de déminage ; - l'acquisition d'équipements individuels de protection (casques, gilets pare-balle classe 4, lunettes de protections, tabliers de protections, et bouchons auriculaires) ; - l’acquisition de détonateurs électriques divers et de caisses-palettes bois pour le traitement et le stockage des munitions.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 55 -->
 
 <!-- tableau id=p055-t147 pages=55 -->
 - **Titre** : ACTION n° 05 : Pilotage de la politique de sécurité civile
@@ -1660,7 +1610,6 @@ Cette action comprend 267 ETPT, dont 107 personnels administratifs, 73 personnel
 -1 agent est mis à disposition de l’Ecole nationale supérieure des officiers de sapeurs-pompiers (ENSOSP), établissement public dont la tutelle relève du programme 128 « Coordination des moyens de secours » ; - 1 agent est positionné au CIRCOSC VALABRE ; - 1 agent relève de l’EMZ des Antilles à la Réunion ; - 25 agents relèvent de la sous-direction de la planification et de la gestion des crises ; - 34 relèvent de la direction des sapeurs-pompiers ; - 138 relèvent de la sous-direction des moyens nationaux, avec notamment 97 agents en postes dans les établissements de soutien opérationnel et logistique (ESOL) ; - 61 agents relèvent du cabinet, qui regroupe le bureau du cabinet, le bureau des ressources humaines et des moyens généraux, le bureau des affaires financières et juridiques, la communication et le pôle santé ; - 5 agents sont affectés aux relations internationales ; - 1 agent est à l’inspection.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Intervention des services opérationnels Programme n° 161 ANALYSE DES COÛTS PLR 2013 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1705,7 +1654,6 @@ TERRITORIALE DE L’ÉTAT
 P216 Conduite et pilotage des politiques de l’intérieur
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2013 Intervention des services opérationnels ANALYSE DES COÛTS Programme n° 161 57 -->
 
 <!-- tableau id=p057-t157 pages=57 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -1758,7 +1706,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Intervention des services opérationnels Programme n° 161 ANALYSE DES COÛTS PLR 2013 -->
 
 <!-- tableau id=p058-t143 pages=58 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -1791,7 +1738,6 @@ Sans objet pour le programme 161.
 Sur le total du programme, les écarts observés entre les dépenses directes exécutées et la prévision, et les écarts observés après ventilation interne, reflètent l’évolution des ressources budgétaires disponibles (mises en réserve effectuées, en titre 2 et en hors titre 2, mouvements de crédits ayant affecté les dotations des programmes en cours d’année), tandis que les évolutions par action traduisent notamment l’écart et le poids de l’action « Pilotage de la politique de sécurité civile » dans l’exécution 2013.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2013 Intervention des services opérationnels ANALYSE DES COÛTS Programme n° 161 59 -->
 
 ### PRÉSENTATION DES COÛTS COMPLETS
 
@@ -1851,7 +1797,6 @@ Sont présentés ci-après, les éléments du programme qui illustrent la dimens
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Intervention des services opérationnels Programme n° 161 ANALYSE DES COÛTS PLR 2013 -->
 
 Commentaire : l’augmentation des dotations aux amortissements sur l’exercice 2013 peut trouver une explication dans le renouvellement du parc des immobilisations corporelles et incorporelles. ANALYSE DES COÛTS COMPLETS DES ACTIONS DE POLITIQUE PUBLIQUE
 
@@ -1860,7 +1805,6 @@ Les coûts complets sont construits à partir des données de la comptabilité g
 -Les dotations aux provisions de l’exercice ont été prises en compte avec déduction des reprises. Les charges à payer ont été intégrées au niveau de chaque action. Les charges constatées d’avance ont été déduites puisqu’elles seront rattachées à l’exercice 2014 ; - Les investissements comptabilisés en classe 2 ont été intégrés uniquement pour la valeur des amortissements s’y rapportant, ce qui contribue à minorer les charges par rapport aux dépenses budgétaires. Cette minoration peut être très sensible pour les programmes pratiquant un haut niveau d’investissement. D’un point de vue méthodologique, les ventilations internes et externes ont été opérées selon les mêmes règles que celles adoptées au niveau de la comptabilité d’analyse des coûts sur les dépenses budgétaires. Le coût complet du programme « Intervention des services opérationnels » après prise en compte de l’ensemble des déversements et des transferts en gestion s’élève à 328,4 M€ au terme de l’exécution 2013, soit une augmentation de 9,3 % par rapport à 2012.
 
 <!-- p. 61 -->
-<!-- entete-page: PROGRAMME 128 -->
 
 # Coordination des moyens de secours
 
@@ -1879,7 +1823,6 @@ Les coûts complets sont construits à partir des données de la comptabilité g
 <!-- /sommaire -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination des moyens de secours Programme n° 128 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1896,7 +1839,6 @@ La sécurité civile associe l’Etat, les collectivités territoriales et les a
 S’agissant de la prévention opérationnelle, le centre national d’alerte aux tsunamis a fonctionné de façon nominale en 2013, assurant la diffusion d’un bulletin d’information (niveau jaune) pour trois événements (30 avril, 25 juin et 5 septembre), adressé dans chaque fois en moins de 15 mn au Centre opérationnel de gestion interministériel des crises (COGIC). Dans le domaine des risques « nucléaire, radiologique, biologique, chimique, explosive » (NRBC-E), l’année 2013 a également permis de compléter l’équipement du territoire national en véhicule de détection, d’identification et de prélèvement (VDIP) : 5 VDIP sont désormais disponibles (Paris, Metz, Nogent le Rotrou, Lyon et Marseille). Dans le domaine de l’alerte et de l’information des populations, l’année 2013 a, comme prévu, permis d’amorcer le déploiement opérationnel du système d’alerte et d’information des populations (SAIP). Des tests ont été réalisés sur deux sites en juillet 2013, dans  les départements du Rhône et des Bouches du Rhône. Au 31 décembre 2013, 50 sites ont été équipés et réceptionnés, dans 16 départements. Parallèlement, les démarches en vue de mettre en place une fonctionnalité d’alerte et d’information par téléphonie mobile se sont poursuivies. Le guide « Orsec alerte et information », qui rassemble les éléments de doctrine d’utilisation des outils de l’alerte, a été diffusé en fin d’année.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 128 Coordination des moyens de secours 63 -->
 
 S’agissant de la veille, de la coordination et de la gestion des crises, la DGSCGC maintient en condition le COGIC, ainsi que le centre interministériel de crise de Beauvau, qui accueille la cellule interministérielle de crise (CIC), à la demande du Premier ministre, en cas de crise majeure. La CIC a été activée à différentes reprises durant l’année 2013 (notamment pour l’épisode neigeux qui a concerné les zones Ouest et Ile de France, en mars). Le COGIC dispose, pour assurer la coordination, d’un ensemble d’outils en amélioration constante (portail ORSEC permettant le signalement des événements, système d’information géographique, possibilité de mobiliser de l’imagerie satellitaire). En 2013, le déploiement de l’application SYNAPSES, permettant l’accès des préfectures de zone et des préfectures de département aux ressources du système d’information géographique centralisée a été engagé. Par ailleurs, dans le domaine de la communication de crise, la DGSCGC a développé, en 2013, le recours aux réseaux sociaux pour relayer l’information auprès des citoyens. Dans le domaine de la formation, le centre national civil et militaire de formation et d’entraînement NRBC-E (CNCMFE) a poursuivi sa montée en puissance dans le cadre de sa préfiguration, en assurant notamment 5 entraînements zonaux impliquant 1 620 personnes. La politique d’exercices a été résolument poursuivie en 2013, avec la participation à plusieurs exercices majeurs (séisme 13, pandémie, SECNUC dans le domaine des risques nucléaires) et, au niveau territorial, par la mise en œuvre de la circulaire triennale de programmation des exercices. Soutien aux acteurs et à la politique de sécurité civile
 
@@ -1922,7 +1864,6 @@ Ainsi, les politiques destinées à pérenniser le volontariat des sapeurs-pompi
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination des moyens de secours Programme n° 128 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1979,7 +1920,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 128 Coordination des moyens de secours 65 -->
 
 Commentaires techniques
 
@@ -2032,7 +1972,6 @@ Cependant la valeur du sous-indicateur 1 (Nombre d’hectares brûlés en foncti
 En effet, le premier semestre 2013 en France a été frais et pluvieux. Cette situation explique que, malgré les températures souvent élevées et le déficit pluviométrique, en juillet et août, en région méditerranéenne comme dans le Sud-Ouest, la végétation soit restée assez peu sensible au feu. Le niveau global des risques a donc été très limité cette année.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination des moyens de secours Programme n° 128 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### OBJECTIF n° 2 : Harmoniser les moyens des services départementaux d’incendie et de secours
 
@@ -2084,14 +2023,12 @@ Commentaires techniques
 Le plan d’équipement des services départementaux d’incendie et de secours, tel que voté par leur conseil d’administration, s’est poursuivi en 2013 conformément aux prévisions. L’achèvement de la migration de l’ensemble des services d’incendie et de secours est prévu à l’horizon 2016. Source des données : Recensement des données par la direction des sapeurs-pompiers auprès des SDIS Mode de calcul : Numérateur : nombre de sapeurs-pompiers exploitant l’infrastructure Acropol/Antares sur la base d’un poste pour 3 sapeurs-pompiers. Dénominateur : nombre total de sapeurs-pompiers (SDIS, BSPP, BMPM, moyens nationaux) soit 250 000 (dont 200 000 volontaires).
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 128 Coordination des moyens de secours 67 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le volume des formations initiales et d’adaptation à l’emploi est constant en 2013, mais la part de financement est mieux répartie tout en préservant un enseignement de qualité, ce qui explique la baisse du ratio. La formation des sapeurs-pompiers volontaires reste un axe stratégique de développement de l’ENSOSP, ce qui explique la progression du pourcentage en présentiel. Le déploiement d’ANTARES est conforme aux objectifs. En  effet, au 31 décembre 2013, 72 SDIS étaient raccordés à l’Infrastructure Nationale Partageable des Transmissions (INPT) et en avaient l’usage opérationnel. Le taux d’adhésion des SDIS, estimé à 75 % pour 2013 est donc dépassé, puisqu’il atteint 79 %.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination des moyens de secours Programme n° 128 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2134,7 +2071,6 @@ Le volume des formations initiales et d’adaptation à l’emploi est constant 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 128 Coordination des moyens de secours 69 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2173,7 +2109,6 @@ Consommations sur le titre 4 : 4 665
 Consommations sur le titre 4 : 4 665
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination des moyens de secours Programme n° 128 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2191,7 +2126,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 128 Coordination des moyens de secours 71 -->
 
 <!-- tableau id=p071-t236 pages=71 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2231,7 +2165,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination des moyens de secours Programme n° 128 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2277,7 +2210,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 128 Coordination des moyens de secours 73 -->
 
 <!-- tableau id=p073-t137 pages=73 -->
 - **Titre** : OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
@@ -2311,7 +2243,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination des moyens de secours Programme n° 128 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -2336,7 +2267,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 75 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2373,7 +2303,6 @@ En gestion 2013, les crédits de hors titre 2 du programme ont été modifiés p
 Le programme 128 a perçu 11 340 368 € en AE et CP de fonds de concours (FDC) et d’attribution de produits (ADP) : - les FDC sont de 10 901 977 € au titre du fonctionnement de l’INPT et de 329 459 € au titre du cyclone EVAN à Wallis et Futuna ; - les ADP sont de 20 198 € au titre d’un programme financé par l’OTAN et de 88 734 € au titre de ventes réalisées par France Domaine.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -2386,7 +2315,6 @@ Sur le hors titre 2, le programme 128 a fait l’objet d’une mise en réserve 
 Le projet ANTARES organise l’interopérabilité des réseaux des services publics concourant aux missions de sécurité civile. L’objectif est d’accroître la confidentialité, l’efficacité et la coordination des communications opérationnelles tout en rationalisant les dépenses publiques grâce à une infrastructure de communication partagée s’appuyant sur le réseau ACROPOL déployé initialement pour la police nationale. En 2007, 118,6 M€ ont ainsi été affectés à ce projet regroupant deux marchés : - un marché de prestations de services ayant pour objet le pilotage des opérations de déploiement des compléments de l’infrastructure ACROPOL, la conception de projets opérationnels de déploiement, ainsi que la fourniture d’équipement de systèmes (marché dit de conception) ; - un marché de fournitures dont l’objet est limité à la fourniture, l’installation et la mise en service des compléments d’équipements nécessaires à l’ouverture des services ANTARES (marché dit de fournitures), et dont le financement est lissé sur neuf ans. En 2013, 17,185 M€ en AE et 16,724 M€ en CP ont été consacrés, par l’ensemble des services utilisateurs concourant à la sécurité civile, au fonctionnement de l’infrastructure nationale partageable des transmissions (INPT). Sur les 320 relais dont l’installation s’avère nécessaire dans le cadre de l’opération, 268 ont été déployés et la mise en place de l’infrastructure nécessaire sur Paris et ses départements limitrophes est à présent achevée. Projet de modernisation de l’alerte aux populations (6,9 M€ en AE et 4,4 M€ en CP) Le Livre blanc sur la défense et la sécurité nationale a fait de la modernisation de l’alerte aux populations un objectif majeur. Concrètement, il s’agit de disposer d’un outil d’alerte et d’information performant et résistant, en remplacement du réseau national d’alerte (RNA) dont l’état de vétusté, l’insuffisance et l’inadéquation aux risques actuels sont clairement établis. Ce système a vocation à permettre aux autorités chargées de la direction des opérations de secours d’alerter la population, mais aussi de diffuser des informations sur l’ensemble des événements de défense et de sécurité civile, précisant les comportements à suivre pour y faire face et contribuant, à terme, à la consolidation d’une culture du risque. Le système d’alerte et d’information des populations (SAIP) répond à cet enjeu, en assurant les deux fonctions. A terme, le SAIP couvrira 1 743 bassins de risques identifiés, avec un réseau de 5 338 sirènes (3 252 sirènes de l’Etat, 965 sirènes communales et 1 121 sirènes d’industriels soumis à plan particulier d’intervention)
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 77 -->
 
 Cet objectif sera réalisé de manière progressive, avec dans un premier temps le déploiement de sirènes dans les bassins où les enjeux sont prépondérants dans les départements du Rhône et des Bouches du Rhône. Durant l’année 2013, les premiers déploiements de sirènes ont été engagés à l’issue des tests réalisés dans les départements du Rhône et des Bouches du Rhône. Au 31 décembre 2013, 50 sites ont été équipés et réceptionnés dans 16 départements. Parallèlement, les démarches destinées à mettre en place une fonctionnalité d’alerte et d’information par téléphonie mobile se sont poursuivies. Le guide « Orsec alerte et information », qui rassemble les éléments de doctrine d’utilisation des outils de l’alerte, a été diffusé en fin d’année. S’agissant du dispositif d’alerte spécifique aux tsunamis, 1,9 M€ ont été consacrés en AE et CP, en 2013, au fonctionnement du centre national d’alerte aux tsunamis pour la Méditerranée occidentale et l’Atlantique du Nord-Est, dans le cadre de la convention pluriannuelle, signée en septembre 2009, qui a confié l’exploitation de ce centre au commissariat à l’énergie atomique, en partenariat avec le centre national de recherche scientifique et le service hydrographique et océanographique de la marine. COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -2397,7 +2325,6 @@ Le programme « Coordination des moyens de secours » regroupe les dépenses de 
 Aucune de ces dépenses ne présente un caractère transversal. Elles seront donc traitées dans chacune des actions du programme.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2518,14 +2445,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^31]: 31 910 583
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 79 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les engagements antérieurs à 2012 non couverts au 31 décembre 2013 diminuent de 15,5 M€ par rapport à l’exercice précédent, cette diminution est notamment due au paiement de l'annuité du crédit-bail Antares de 9,5 M€.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2559,7 +2484,6 @@ L’objet est d’assurer le fonctionnement du réseau national d’alerte, ce q
 La réserve nationale a procédé à un certain nombre de renouvellements de petits matériels fortement détériorés du fait de leur utilisation intensive ces dernières années.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 81 -->
 
 Le nouveau système d’alerte et d’information des populations (0,358 M€ en AE et 0,14 M€ en CP) Le Livre blanc sur la défense et la sécurité nationale consacre plusieurs paragraphes à la modernisation de l’alerte des populations et en fait un des objectifs prioritaires de l’action gouvernementale. Pour répondre à  cette priorité, un projet de modernisation de l’alerte, dénommé Système d’Alerte et d’Information des Populations (SAIP) a été mis au point. Le SAIP est un dispositif de proximité à base de sirènes mises en réseau (Etat, collectivités, entreprises soumises à Plan Particulier d’Intervention) renforcé par l’envoi de messages sur des téléphones portables. Equipement en matériels NRBC-E : La mise en état de fonctionnement des véhicules de détection, d’identification et de prélèvement, dans le cadre de la politique de prévention des événements NRBCE, s’est poursuivie (0,515 M€ en AE et 0,447 M€ en CP).
 
@@ -2593,7 +2517,6 @@ Les dépenses d’investissement comprennent :
 Les dépenses d’intervention de l’action 1 relative à la préparation et la gestion des crises couvrent pour l’essentiel : - les secours d’extrême urgence ; - le soutien aux entreprises ; - les colonnes de renforts ; - les subventions versées à des organismes et associations concourant à des missions de sécurité civile ; - les actions de prévention contre les feux de forêts.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Secours d’extrême urgence aux victimes de calamités publiques (0,132 M€ en AE et en CP). Soutien aux entreprises dans leur démarche de sécurité civile (0,048 M€ en AE et en CP).
 
@@ -2610,7 +2533,6 @@ Des subventions ont été versées à différents organismes : CEDRE (centre de 
 L’Etat a participé pour un montant de 0,578 M€ en AE=CP à des actions de prévention des feux de forêts : - un concours aux départements dotés d’unités de forestiers-sapeurs. Ces unités (24 agents chacune) sont constituées par des départements méditerranéens pour participer à l’aménagement des massifs forestiers (réalisation de voies d’accès, de zones pare-feu, de réserves d’eau, etc…) et au dispositif de surveillance et de première intervention en période estivale en application des conventions conclues entre les préfets et les présidents des conseils généraux ; - une subvention au titre du soutien apporté par le SDIS des Bouches du Rhône et l’Entente interdépartementale pour la protection de la forêt contre l’incendie au fonctionnement de l’état-major de la zone Sud. Cette subvention permet de rembourser notamment les vacations des sapeurs-pompiers volontaires que le SDIS met à disposition de l’état-major de zone pour effectuer les permanences opérationnelles ; - un soutien à la formation : l’école d’application de sécurité civile de Valabre (ECASC) est le seul centre habilité par la direction générale de la sécurité civile et de la gestion des crises (DGSCGC) pour organiser la formation « feux de forêt » des responsables d’intervention (chef de site, chef de colonne, chef de groupe). Elle lui alloue une subvention au titre de la modernisation des programmes et des aides pédagogiques (réalisation des dispositifs de simulation) afin de limiter l’impact de ces actions sur les coûts de formation facturés lors des stages ; - le développement des systèmes d’information (SIG). Un SIG « défense de la forêt contre l’incendie » a été réalisé en zone Sud grâce à une démarche fédératrice associant les utilisateurs potentiels. Une structure a été constituée sous l’égide de l’Entente interdépartementale en vue de la protection de la forêt méditerranéenne contre l’incendie pour garantir, notamment, la gestion des bases de données communes, l’amélioration des outils, la veille technologique, l’assistance aux utilisateurs, la formation et l’impression des atlas départementaux DFCI. Elle s’avère indispensable pour assurer la pérennité de ce système d’information ; - le soutien à l’Entente interdépartementale. Etablissement public réunissant 14 départements méditerranéens, elle perçoit une subvention au titre d’actions conduites par ses soins (sensibilisation, incitation au débroussaillement, réflexion sur l’aménagement du terrain et l’occupation du sol, travail sur la recherche des causes de feux). Cet établissement a statutairement évolué en application de l’article 63 de la loi de modernisation de la sécurité civile, fin 2008, et pourra accueillir également parmi ses membres les régions ou les établissements publics de coopération intercommunale concernés par la protection des forêts contre l’incendie. Autres interventions (0,104 M€ en AE et en CP). Ce budget a été consacré par les services à des exercices opérationnels de sécurité civile.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 83 -->
 
 <!-- tableau id=p083-t147 pages=83 -->
 - **Titre** : ACTION n° 02 : Coordination des acteurs de la sécurité civile
@@ -2643,7 +2565,6 @@ Les 9,459 M€ sont acquittés au titre de la redevance du crédit-bail (marché
 Cette ligne est destinée au financement de la logistique des concours de sapeurs-pompiers professionnels (frais de convocation et de réservation de salles notamment). Autres dépenses de support (0,079 M€ en AE et 0,168 M€ en CP).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p084-t150 pages=84 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2677,7 +2598,6 @@ La brigade de sapeurs-pompiers de Paris (BSPP) est une unité militaire de l’a
 Le fonds d’aide à l’investissement des SDIS est destiné à soutenir ces établissements publics dans leurs efforts d’investissement en équipements et matériels en cours. Il a vocation à s’éteindre à la fin de l’apurement des engagements pris sur la ligne.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 85 -->
 
 ### Subventions à des associations et organismes concourant à la mission sécurité civile (0,326 M€ en AE=CP)
 
@@ -2718,7 +2638,6 @@ Le montant des crédits inscrits en dotation en fonds propres, soit 0,709 M€ e
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Les crédits de fonctionnement de l'action 3 relative au soutien aux acteurs de la sécurité civile ont permis notamment de financer les dépenses relatives : - au fonctionnement courant des services centraux et des établissements de soutien opérationnel et logistique ; - au soutien logistique ; - au remboursement des sapeurs-pompiers professionnels mis à disposition de la DGSCGC par les SDIS ; - au remboursement des sapeurs-pompiers professionnels mis à disposition de la DGSCGC par la BSPP ; - à l’informatique ; - et aux loyers budgétaires.
 
@@ -2743,7 +2662,6 @@ Les dépenses de soutien logistique hors SIC, d’un montant de 2,609 M€ et 2,
 Ce poste correspond aux dépenses de fonctionnement liées à la maintenance et aux supports des réseaux locaux de la DGSCGC (câblage et éléments actifs). Loyers budgétaires (0,079 M€ en AE=CP) 79 596 € en AE et en CP ont été consacrés aux loyers versés au titre des immeubles domaniaux hébergeant majoritairement des bureaux. Sont ainsi concernés les locaux de l’ESOL Sud à Marseille et ceux de l’ESOL Nord à Méry-sur-Oise.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 87 -->
 
 <!-- tableau id=p087-t150 pages=87 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2768,7 +2686,6 @@ La section intervention comprend :
 -trois subventions (Amicale des démineurs : 19 000 € ; Amicale des pompiers du ciel pour le cinquantième anniversaire de l’utilisation des canadairs : 30 000 € ; Association sportive de la DGSCGC : 2 000 €) ; - une partie de la réserve parlementaire : 11 000 € ; - deux erreurs d’imputation (Fonds d’Aide à l’Investissement pour 150 989 € en AE et 147 325 € en CP ; acquisition de véhicule pour la Guyane : 47 787 € en AE et 52 344 € en CP).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Coordination des moyens de secours Programme n° 128 ANALYSE DES COÛTS PLR 2013 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2823,7 +2740,6 @@ P216 Conduite et pilotage des politiques de l’intérieur
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 128 Coordination des moyens de secours 89 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -2875,7 +2791,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 D’un point de vue méthodologique, les règles et conventions adoptées lors de la préparation du RAP 2013 du programme « Coordination des moyens de secours » se caractérisent par leur stabilité par rapport à celles qui ont été retenues au titre de la LFI 2013.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Coordination des moyens de secours Programme n° 128 ANALYSE DES COÛTS PLR 2013 -->
 
 Les résultats obtenus après déversements externes sont, pour l’ensemble du programme, conformes en proportion aux prévisions et reflètent globalement, comme indiqué dans les résultats après ventilation interne, l’évolution des ressources disponibles par rapport aux prévisions. Le montant du programme 128 «Coordination des moyens de secours » en dépenses complètes s’établit à 157,1 M€ après prise en compte de l’ensemble des déversements et des transferts en cours de gestion 2013, soit une baisse de 2,6 % par rapport au montant des dépenses complètes en 2012.
 
@@ -2921,7 +2836,6 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 128 Coordination des moyens de secours 91 -->
 
 ### CHARGES ET PRODUITS CALCULÉS OU RATTACHÉS
 

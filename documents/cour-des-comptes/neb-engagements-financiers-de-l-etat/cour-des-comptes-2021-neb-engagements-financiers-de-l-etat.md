@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Engagements financiers de l’État
 
@@ -62,7 +61,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 3 -->
 
 # Synthèse
 
@@ -75,7 +73,6 @@ En 2021, la loi de finances initiale avait ouvert des crédits à hauteur de 38,
 Le programme 114 – Appels en garanties de l’État, doté de 2,5 Md€ en LFI pour 2021, a fait l’objet d’annulations de crédits à hauteur de 0,995 Md€ en LFR1 et de 0,742 Md€ en LFR2. En effet, les évaluations de dépenses budgétaires qui auraient pu découler des garanties mises en place en 2020 dans le contexte de crise sanitaire, notamment les prêts garantis par l’État, avaient été surestimées en LFI pour 2021. Malgré ces ajustements, l’exécution 2021 a été très inférieure aux crédits ouverts en gestion (298 M€ contre 768 M€ ouverts), il subsiste un reliquat de crédits disponibles sur le programme au 31 décembre 2021 de près de 470 M€, soit 61 % des crédits ouverts.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Le programme 117 – Charge de la dette et trésorerie de l’État, dont les crédits sont destinés à abonder le compte de commerce 903 (« Gestion de la dette et de la trésorerie de l’État ») a été exécuté en 2021 à hauteur de 37,8 Md€, soit 1,734 Md€ au-dessus de la prévision de la loi de finances initiale. L’augmentation de l’inflation en France et en zone euro au cours de l’exercice 2021 a entraîné un net renchérissement de la charge d’indexation du capital des titres de dette de moyen à long terme indexés sur celle-ci. En effet, l’impact d’une variation de l’inflation, à la hausse ou à la baisse, se répercute directement sur l’ensemble de l’encours total de ces titres, qui représente près d’un dixième du total de la dette de l’État. Par conséquent, la dépense correspondante à cette charge d’indexation, prévue à 1,0 Md€ en LFI 2021 (et qui n’était que de 0,45 Md€ en exécution 2020), s’est révélée supérieure de 2,0 Md€ aux estimations initiales.
 
@@ -88,14 +85,12 @@ Le programme 338 – Augmentation en capital de la Banque Européenne d’invest
 Le programme 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque n’a pas donné lieu à l’engagement budgétaire de nouvelles aides au cours de l’année 2021, l’instruction des demandes d’aides étant terminée depuis 2016. Dans le prolongement des recommandations antérieures de la Cour afin que le solde des AE engagées corresponde aux futures dépenses résultant des conventions signées avec les collectivités, une annulation de 120 M€ d’AE est intervenue après leur désengagement. Le budget de l’État a versé 191,3 M€ à l’Agence de services et de paiement (ASP), en charge de la gestion matérielle des aides. Le solde du programme (9,7 M€ en crédits de paiement) a été annulé en loi de finances rectificative de décembre 2021.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 5 -->
 
 ## Recommandation
 
 \1. Mettre en place un indicateur de performance relatif à la mise en œuvre de la garantie de l’État sur les prêts garantis par l’État (recommandation reformulée). (DGT, DB).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -131,7 +126,6 @@ Le programme 344 – Fonds de soutien relatif aux prêts et contrats financiers 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 7 -->
 
 <!-- sommaire -->
 - III - Programme n° 145 « Épargne » : une exécution proche de la dotation initiale — p. 47
@@ -159,7 +153,6 @@ Le programme 344 – Fonds de soutien relatif aux prêts et contrats financiers 
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 9 -->
 
 # Introduction
 
@@ -180,7 +173,6 @@ La mission rassemble six programmes en 2020 :
 La présente note examine (1) l’analyse de l’exécution budgétaire, (2) les points d’attention par programme et (3) l’évaluation budgétaire d’ensemble.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # Chapitre I
 
@@ -201,7 +193,6 @@ Le programme 336 – Dotation du mécanisme européen de stabilité, a été, à
 Le programme 338 – Augmentation en capital de la Banque Européenne d’investissement n’a fait l’objet d’aucun abondement en loi de finances pour 2021, comme les années précédentes.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 11 -->
 
 Le programme 344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque a été doté de 189,5 M€ en loi de finances initiale pour 2021, en hausse de 14,7 M€ par rapport à l’année précédente (174,8 M€).
 
@@ -234,7 +225,6 @@ La sous-exécution sur les appels en garantie de l’État et la sur-exécution 
 [^1]: 1 À l’exception du programme 338 - Augmentation de capital de la Banque européenne d'investissement, qui n’a connu aucun mouvement de crédits en 2021.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 - le programme 114 – Appels en garantie de l’État a fait l’objet tout d’abord d’une annulation de crédits en LFR1 pour 2021 de 995 M€ en AE et CP puis d’une annulation en LFR2 pour 2021 de 742,2 M€ en AE et CP. En effet, les prévisions de sinistralité (et donc de décaissements) sur les dispositifs de garantie exceptionnels (PGE notamment) ont été réévaluées à la baisse, du fait notamment de la prolongation des échéances de remboursement ;
 
@@ -251,7 +241,6 @@ Hors charge de la dette, le solde des ouvertures et annulations représente – 
 L’exécution de la mission a finalement été inférieure aux crédits disponibles en fin d’année de près de 198 M€.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 13 -->
 
 ###### Graphique n° 1 : Passage de la LFI à l’exécution (CP, en M €)
 
@@ -264,7 +253,6 @@ Source : Cour des comptes, données Chorus
 Sur la période 2017 à 2021, les dépenses de la mission ont diminué de 9,3 %, passant de 42,35 Md€ à 38,42 Md€ (en CP). Si entre 2017 à 2020, une baisse de 14,5 % avait été constatée grâce à la baisse des taux d’intérêt, une hausse de 5,7 % (+2,2 Md€) s’est produite entre 2020 et 2021 essentiellement du fait d’une charge d’intérêt de titres indexés supérieures aux anticipations.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : Exécution 2017-2021 (Md€)
 
@@ -286,7 +274,6 @@ Cette évolution résulte principalement de la réduction de la charge de la det
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 15 -->
 
 #### B - Le respect des enveloppes de la LFI
 
@@ -297,7 +284,6 @@ Sur la période 2017-2021, les enveloppes de crédits prévues en loi de finance
 Source : Cour des comptes, données Chorus
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : LFI et exécution 2017-2021 (CP, Mds €)
 
@@ -310,7 +296,6 @@ La ventilation des dépenses de la mission par titre s’écarte nettement de ce
 [^2]: 2 Le montant des dépenses de fonctionnement en forte hausse depuis 4 ans (+74 M€ par rapport à 2017), s’explique par les versements effectués par le programme 114 – Appels en garantie de l’État pour abonder le compte de commerce – Soutien financier au commerce extérieur. Aucun versement n’avait eu lieu en 2017. En effet, s’agissant de versement du budget général vers un compte spécial, les dépenses sont enregistrées en exécution en titre 3 « dépenses de fonctionnement ». Toutefois, les dépenses finales, effectuées sur le compte de commerce, sont à destination des entreprises assurées, ce qui explique que les crédits prévus en loi de finances le soient en titre 6 « dépenses d’intervention ».
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 17 -->
 
 ###### Graphique n° 5 : Les dépenses 2017-2021 de la mission par titre (CP, en M€)
 
@@ -323,7 +308,6 @@ Source : Cour des comptes, données Chorus
 Il y a eu un très faible montant de reports de crédits 2020 sur 2021 pour la mission (1,8 M€ en AE et 1,7 M€ en CP essentiellement sur le programme 145 – Épargne).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### B - Restes à payer : un stock important lié au Fonds de soutien aux emprunts à risques
 
@@ -349,7 +333,6 @@ Les restes à payer entre 2020 et 2021 ont diminué du montant des paiements aya
 De manière inédite, un programme a été créé en loi de finances pour 2022 dans l’objectif de retracer l’amortissement du surcroît de dette de l’État en 2020 et 2021 issu de la crise sanitaire Ce programme 369 - Amortissement de la dette de l'État liée à la covid-19, doté de 165 Md€ en AE et de 1,885 Md€ en CP répond au double objectif d’isolement comptable de la dette issue de la crise sanitaire en 2020 et 2021 et d’affichage, à des fins pédagogiques selon les termes du Gouvernement, d’une trajectoire de traitement de cette dette sur 20 ans, entre 2022 et 20423.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 19 -->
 
 Concernant le programme 117 – Charge de la dette et trésorerie de l’État, les facteurs d’évolution de la charge de la dette ont fait l’objet d’une réévaluation entre le dépôt du PLF pour 2022 et l’adoption effective de la LFI. Cette révision a conduit à l’adoption, par l’Assemblée nationale, d’un amendement en première lecture augmentant de 1,1 Md€ le niveau des crédits ouverts pour le programme 117, portant ceux-ci à 38,656 Md€, en hausse de 2,2 % par rapport à l’exécution 2021 et de 7,2 % par rapport au crédits ouverts en LFI 2021. Ce surcroît de charges d’intérêt est imputable, pour l’essentiel4, à un « effet inflation » : la provision pour charge d’indexation du capital des titres indexés atteint ainsi 4,9 Md€ en LFI 2022, alors qu’elle était de 3,0 Md€ en exécution 2021, et de 1,0 Md€ seulement en LFI 2021. Si les indications de début d’exercice allant dans le sens d’une inflation supérieure aux hypothèses de LFI se confirmaient, la provision pour charges d’indexation serait alors insuffisante5. Au stade la LFI, l’« effet taux » sur les autres titres joue dans le sens d’une moindre charge d’intérêt (-1,3 Md€ anticipé entre 2021 et 2022), mais dans des proportions toutefois inférieures à celles constatées en 2021 et, en tout état de cause, insuffisantes pour compenser l’impact de l’inflation sur les titres indexés.
 
@@ -360,7 +343,6 @@ Pour la deuxième année et conformément aux recommandations de la Cour des com
 [^3]: 3 cf. les précisions apportées sur ce mécanisme dans la note d’exécution budgétaire relative au compte de commerce « Gestion de la dette et de la trésorerie de l’État ». 4 Les facteurs sous-jacents à cet abondement de 1,1 Md€ par voie d’amendement se décomposent en un effet de + 0,8 Md€ dû à une révision à la hausse des prévisions d’inflation en zone euro et un effet de + 0,3 Md€ lié à l’intégration des émissions de dette et des taux effectivement constatés entre début septembre et mi-octobre 2021. 5 Dans sa note de conjoncture de décembre 2021, l’Insee attend, à la fin du premier semestre 2022, une inflation sous-jacente en France de 2,2 % en glissement annuel alors qu’elle est prévue à 1,5 % en LFI pour l’année 2022 dans son ensemble.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### 1.1 L’incidence des dépenses budgétaires sur l’environnement
 
@@ -369,7 +351,6 @@ Dans le Rapport sur l’impact environnemental du budget de l’État annexé au
 Si des efforts pour « verdir » les dispositifs de garanties et d’assurance export ont été engagés, avec notamment la suppression de l’octroi de garanties à des projets ayant recours à du charbon amont ou encore la fracturation hydraulique en LFI 2020, les actions relatives aux dispositifs de garantie et de soutien à l’export ou encore de soutien au développement de l’industrie ont été neutralisées en raison de la diversité des secteurs d’activité bénéficiaires.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 21 -->
 
 # Chapitre II
 
@@ -384,7 +365,6 @@ L’encours sur lequel portent les garanties de l’État s’est accru de près
 [^6]: 6 Données provisoires en attente de l’arrêté définitif des comptes certifiés par la Cour. 7 Source : CGE 2021 (périmètre dette garantie + garanties liées à des missions d’intérêt général + garanties de passif). Au-delà des engagements hors bilan retracés ci-dessus, une partie des encours fait désormais l’objet de provisions inscrites au bilan (6,2 Md€ en 2021 dont 4 Md€ au titre des PGE, 8,9 Md€ en 2020, 1,9 Md€ en 2019, 3,5 Md€ en 2018, 3,2 Md€ en 2017). De même, les promesses de garantie sont retracées dans un autre agrégat (9,2 Md€ en 2021, 10,8 Md€ en 2020, 7,7 Md€ en 2019, 7 Md€ en 2018, 5,2 Md€ en 2017).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t184 pages=22 -->
 - **Titre** : Tableau n° 5 :  Encours des garanties hors bilan de l’État
@@ -402,7 +382,6 @@ L’encours sur lequel portent les garanties de l’État s’est accru de près
 Le tableau ci-dessous présente les nouvelles garanties mises en place par l’État pour faire face à la crise.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 23 -->
 
 <!-- tableau id=p023-t221 pages=23 -->
 - **Titre** : Tableau n° 6 :  Garanties émises par l’État dans le cadre du plan d’urgence et de soutien de 2020
@@ -427,7 +406,6 @@ Le tableau ci-dessous présente les nouvelles garanties mises en place par l’�
 [^8]: 8 La France ne garantit que sa quote-part. 9 Libellé en DTS à 2 Md DTS. Le taux officiel de change au 14/01/2021 est de 1 DTS = 1,2145 €. 10 Nouveaux accords d’emprunt
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### A - Les dépenses budgétaires
 
@@ -450,7 +428,6 @@ Les dépenses étaient évaluées à 2 504,8 M€ en AE et CP en LFI pour 2021. 
 Depuis 2014, l’exécution du programme s’est établie dans les conditions suivantes (voir tableau infra).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 25 -->
 
 <!-- tableau id=p025-t182 pages=25 -->
 - **Titre** : Tableau n° 7 : Exécution du programme 114 par action
@@ -478,7 +455,6 @@ La dépense de l’action 03 – Financement des entreprises et industrie est en
 [^11]: 11 Dont 0,6 Md€ au titre des dossiers anciens du FGAS (générations 2006 et avant) et 56,62 Md€ au titre des dossiers du nouveau dispositif FGAS (générations depuis 2007). 12 Conformément à l’article 98 de la loi de finances rectificative n° 2010-1658 du 29 décembre 2010, l’État a accordé une garantie à la SNPE dans le cadre de la cession
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 (0,76 M€). Le niveau de dépense à 191,9 M€ est toutefois très inférieure aux crédits prévus en LFI à hauteur de 1 602,2 M€, les hypothèses retenues pour le PLF pour 2021, présentées comme restant soumises à de forts aléas, ne s’étant pas réalisées, notamment concernant les PGE du fait des reports d’amortissement et d’une révision substantielle de l’appréciation du risque par les assureurs-crédits concernant les dispositifs de réassurance CAP, CAP +, et CAP Relais.
 
@@ -491,7 +467,6 @@ Les dépenses budgétaires concernant l’assurance-prospection sur le programme
 de SME à Safran. Cette garantie couvre dans la limite d’un plafond de 216 M€ les risques environnementaux attachés aux sites transférés par SNPE, en parallèle d’une garantie similaire accordée par SNPE à Safran. 13 La procédure d’assurance-crédit est quant à elle généralement bénéficiaire et donne lieu à un reversement au budget général au travers d’une recette non fiscale. Cette recette est étudiée dans la note d’exécution budgétaire relative au compte de commerce 915 - Soutien financier au commerce extérieur. 14 Cf. la NEB relative au compte de commerce 915 – Soutien financier au commerce extérieur : En 2021, le budget général n’a pas fait de prélèvements sur les excédents globaux du compte de commerce 915 contrairement aux années précédentes (316 M€ en 2020 et 685,5 M€ en 2019). En effet, à partir de l’année 2021, les prélèvements et versements liés à chacune des procédures excédentaires et déficitaires seront rendus simultanés et seront réalisés en début de l’année N+1. Ainsi, au début de l’année 2022, les 348 M€ d’excédents au titre de l’année 2021 seront reversés au budget général (et non à la fin de 2021 contrairement aux années précédentes).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 27 -->
 
 202015, 26,5 M€ en 2019 et 18,2 M€ en 2018. Une réforme de l’assurance-prospection, effective depuis mai 2018 sur l’ensemble du territoire, a en effet permis de relancer ce produit en recul constant depuis 2014, tant en nombre de dossiers que de budget accordé.
 
@@ -514,7 +489,6 @@ L’État s’est engagé, dans le respect du cadre temporaire européen, à gar
 [^15]: 15 À titre exceptionnel, une partie du déficit 2019 (87 M€) de l’assurance prospection a été financé par l’excédent de l’assurance-crédit sur le compte de commerce 915 en gestion 2019 à hauteur de 45,3 M€, et l’autre partie, comme chaque année, par le P114 à hauteur de 41,5 M€ en gestion 2020. 16 Un chapitre du rapport public annuel 2022 de la Cour est consacré à ce sujet : Le déploiement des prêts garantis par l’État. 17 La garantie de l’État couvre un pourcentage du montant du capital, intérêts et accessoires restant dus de la créance jusqu’à la date d'échéance de son terme, sauf à ce qu’elle soit appelée avant lors d’un événement de crédit. Ce pourcentage est fixé à :
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Dans un contexte de prolongation de la crise sanitaire, le dispositif des PGE a été adapté. La date limite de souscription des prêts a été reportée du 31 décembre 2020 au 31 décembre 2021 puis au 30 juin 2022 et leur plafond relevé pour certains secteurs, donnant naissance à deux nouvelles catégories de prêts garantis : le « PGE saison », pour le secteur des services les plus en difficulté et dont le plafond correspond aux trois meilleurs mois de chiffre d’affaires de l’année 2019, et le « PGE aéro », ciblé sur les fournisseurs et les plateformes de la filière aéronautique, pour lesquels le plafond d’emprunt tient compte également du montant des stocks.
 
@@ -527,7 +501,6 @@ Par ailleurs, le Gouvernement a mis en place un dispositif d’affacturage19 à 
 - 70 % pour les autres entreprises. En contrepartie, toutes les entreprises, en particulier les plus grandes, devaient respecter leurs obligations en termes de délais de paiement et s’engager à ne pas verser de dividendes en 2020 à leurs actionnaires en France ou à l’étranger et à ne pas procéder à des rachats d’actions au cours de l’année 2020. 18 Compte tenu de la nouveauté du produit, du degré d’incertitude sur l’intensité de la crise et sur les perspectives de rebond économique à un an, ainsi que sur le niveau de l’encours de PGE à fin 2020, ces estimations étaient très incertaines. 19 L'affacturage (factoring en anglais) est une technique de financement et de recouvrement de créances mise en œuvre par les entreprises et consistant à obtenir un financement anticipé et à sous-traiter cette gestion à un établissement de crédit spécialisé : l'affactureur.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 29 -->
 
 soutenir la trésorerie des entreprises, sans pour autant accroître leur endettement de moyen-terme. Ce dispositif permet aux sociétés d’affacturage de bénéficier de la garantie de l’État en contrepartie de la mise à disposition des lignes de financement garanties, dès la prise de commande par les entreprises clientes (45 jours d’avance de trésorerie en moyenne sur la cession ordinaire des factures). La garantie de l’État s’impute dans le plafond d’encours de la garantie sur les PGE de 300 Md€. Ce dispositif n’a pas trouvé son public. Ce dispositif étant par nature peu risqué, sa sinistralité sera probablement faible. L’échéance finale ne peut dépasser le 30 juin 2022.
 
@@ -544,7 +517,6 @@ Au 31 décembre 2021, le montant de PGE accordés par les banques s’élevait �
 [^20]: 20 Données Banque de France –DGSER – DE Service central des risques : « Tableau de bord Prêt Garanti par l’État – situation au 31 décembre 2021 » 21 Les appels en garantie de décembre N sont couverts par un versement du programme 114 à Bpifrance en N+1 : ainsi les dossiers de décembre 2020 ont fait l’objet d’un versement en gestion 2021 et les dossiers de décembre 2021 en gestion 2022.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t200 pages=30 -->
 - **Titre** : Tableau n° 8 :  PGE ayant fait l’objet d’appel en garantie de l’État entre décembre 2020 et novembre 2021 (en euros)
@@ -568,7 +540,6 @@ En 2021, le niveau de l’encours de la garantie de l’État a diminué pour at
 22 La déchéance du terme est une mesure qui peut être prise par une banque ou par un organisme de crédit si un emprunteur ne paie pas ses mensualités à bonne date. 23 La liquidation judiciaire concerne une entreprise en état de cessation des paiements et dont le rétablissement est manifestement impossible. La procédure met fin à l'activité de l'entreprise. Ses biens sont alors vendus pour permettre le paiement des différents créanciers. 24 La procédure de redressement judiciaire est une procédure collective organisant le règlement des dettes et la liquidation éventuelle des biens d'une entreprise en difficulté (exemple : redressement ou liquidation judiciaire). Elle est applicable aux entreprises qui sont en état de cessation des paiements, mais qui peuvent continuer à maintenir les activités et l'emploi. La procédure permet aussi le paiement du passif de l'entreprise (aide pour faire face à ses dettes). Elle peut donner lieu à l'adoption d'un plan de redressement à la fin d'une période d'observation, pendant laquelle un bilan économique et social de l'entreprise est réalisé. 25 La sauvegarde (ordinaire ou accélérée) est une procédure préventive qui doit permettre de traiter les difficultés insurmontables d'une entreprise avant qu'elle soit en état de cessation de paiement. Elle a pour but, par la mise en place d'un plan de sauvegarde, de permettre à l'entreprise de continuer son activité (au besoin en procédant à sa réorganisation), de maintenir l'emploi et de payer ses dettes.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 31 -->
 
 En 2020 et 2021, l’État a bénéficié des primes perçues au titre des PGE, alors que les appels en garantie sont à ce stade restés limités. Le coût pour l’État dépendra in fine du taux de défaut des bénéficiaires des PGE. Les estimations disponibles à ce jour ne laissent pas présager un coût massif26.
 
@@ -585,7 +556,6 @@ Quatre produits de réassurance publique des risques d’assurance-crédit ont �
 [^26]: 26 Le déploiement des prêts garantis par l’État, chapitre du rapport public annuel 2022 de la Cour des comptes.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 - CAP, qui offre une garantie complémentaire d’assurance-crédit pour le marché national, venant s’ajouter à la garantie classique de l’assureur ;
 
@@ -606,7 +576,6 @@ Au regard de la prolongation des restrictions sanitaires en fin d’année derni
 CAP Relais a pris fin comme prévu le 30 juin 2021, à l’instar des autres schémas de réassurance globale des portefeuilles d’assurance-crédit mis en place par nos principaux partenaires européens. Si les prévisions de sinistralité des assureurs-crédit participant à ce dispositif étaient élevées lors de son déploiement, compte tenu du caractère inédit de la crise, ces derniers anticipent aujourd’hui une sinistralité contenue. S’il est encore tôt pour arrêter un coût définitif du dispositif, compte tenu de délais de déclaration des sinistres, d’indemnisation et de recouvrement particulièrement longs en assurance-crédit, ce constat est confirmé par les derniers éléments comptables dont dispose la Caisse centrale de réassurance (CCR).
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 33 -->
 
 Le marché national est couvert par les deux produits CAP et CAP+, réassurés par la CCR. Celle-ci agit avec la garantie de l’État pour réassurer des risques individuels d’assurance-crédit sur le marché national avec les deux dispositifs publics CAP et CAP+, pour un encours total maximal de 8 Md€, ainsi que des portefeuilles de risques à la fois domestiques et à l’export avec le programme CAP Relais27.
 
@@ -627,7 +596,6 @@ La sinistralité attendue est faible pour les dispositifs de réassurance indivi
 [^27]: 27 Ce programme portait dans un premier temps sur les risques PME et ETI avant d’être élargi, par l’article 34 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 aux grandes entreprises ainsi qu’à l’ensemble des opérations à l’export.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 - du recours à la garantie, dépendant lui-même de l’évolution du marché privé de l’assurance-crédit alors-même qu’une amélioration de la situation semble se confirmer, sachant que pour les assureurs-crédit, le recours à la garantie de l’État signifie une perte de chiffre d’affaires puisqu’une prime de réassurance est cédée à l’État. A fin 2021, environ 1,2 Md€ de garanties publiques avait été délivré pour environ 11 000 agréments, vers près de 130 destinations dans le monde.
 
@@ -644,7 +612,6 @@ Ce fonds permet au Groupe BEI d’accroître son appui aux entreprises européen
 Les 27 États membres de l’UE ont été invités à constituer une enveloppe de 25 Md€ du Fonds de garantie paneuropéen avec une contribution proportionnelle à leur quote-part du capital de la BEI. Sur les 28 Les versements depuis le programme 114 vers le compte de commerce 915 s’effectue en N+1.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 35 -->
 
 27, cinq n’y participent pas (Estonie, Hongrie, Lettonie, République tchèque et Roumanie), même si leur participation reste possible. Si leur non-participation était toutefois définitive, la contribution des États membres se limiterait in fine à 24,4 Md€, n’affectant que très marginalement l’objectif de déployer de 200 Md€ de financements. Ces contributions prennent la forme de garanties mais peuvent également inclure un versement initial.
 
@@ -659,7 +626,6 @@ Au 31 décembre 2021, le montant total de la garantie approuvée par le Comité 
 Le volume de signature s’élève à 18,1 Md€ au 31 décembre 2021. Le Comité des contributeurs a approuvé au total pour 27,5 Md€ de garantie pour des opérations à fin décembre 2021, comprenant à la fois des opérations individuelles et des autorisations globales. L’écart entre le montant total approuvé par le Comité des contributeurs (27,5 Md€) et le montant de la garantie approuvée (23,2 Md€) s’explique d’une part par un taux d’annulation élevé d’environ un quart (correspondant aux opérations 29 constitué des représentants des pays contributeurs du PEGF.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 approuvées qui ne sont in fine pas signées et sont donc annulées) et d’autre part par une sous-consommation des autorisations globales.
 
@@ -678,7 +644,6 @@ Le premier appel en garantie est intervenu le 15 décembre 2021, pour un total d
 Cet instrument fournit aux États membres qui le souhaitent une assistance financière d’un montant maximal de 100 Md€, sous la forme de 30 SURE — Support to mitigate Unemployment Risks in an Emergency prêts de l’UE, afin de leur permettre de faire face à l’augmentation soudaine des dépenses publiques destinées à préserver l’emploi, conformément aux dispositions du règlement (UE) 2020/672 du Conseil du 19 mai 2020.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 37 -->
 
 Les prêts accordés aux États membres au titre de l’instrument SURE sont adossés à un système de garanties volontaires fournies par les États membres. La contribution de chaque État membre au montant total de la garantie correspond à sa part relative dans le revenu national brut (RNB) total de l’Union européenne, sur la base du budget de l’UE pour 2020. Dans l’article 32 de la loi de finances rectificative pour 2020 du 30 juillet 2020, la France a accordé une garantie de 4,407 Md€ à l’Union européenne au titre de SURE.
 
@@ -693,7 +658,6 @@ La France a soutenu activement la mise en place de ce nouveau dispositif, mais n
 À la demande du FMI au printemps 2020, la France a doublé sa contribution au compte de prêt du « Poverty Reduction and Growth Trust » du FMI (PRGT), le guichet de prêt concessionnel du Fonds, pour la porter à 4 Md DTS (droits de tirage spéciaux, environ 5 Md€). La France avait déjà contribué, en 2018, au PRGT via une contribution de 2 Md DTS (2,5 Md€). Ce prêt est porté par la Banque de France, qui gère les avoirs de la France en DTS.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 L’article 31 de la loi de finances rectificative n°2020-935 du 30 juillet 2020 prévoit que la garantie de l'État est accordée à la Banque de France au titre du nouveau prêt que celle-ci consent. Comme pour le prêt octroyé en 2018, cette garantie porte sur le principal et les intérêts, dans la limite d'un montant cumulé en principal de 2 Md DTS. Elle couvre le non-respect de l'échéancier de remboursement de chaque tirage par le gestionnaire du compte.
 
@@ -712,7 +676,6 @@ Selon la direction générale du Trésor, ce relèvement n’a pas d’influence
 L’article 35 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 (LFR3) a autorisé le ministre de l’économie, des finances et de la relance à accorder la garantie de l’État à l’Agence française de développement (AFD) et à sa filiale de promotion et de participation pour la coopération économique (Proparco) pour couvrir partiellement des prêts et garanties accordés aux entreprises et aux institutions financières du secteur privé africain jusqu'au 31 décembre 2021, dans la limite de 160 M€. Ce montant maximum de garantie de l’État devrait permettre au groupe AFD de déployer 235 M€ de prêts et garanties aux entreprises et institutions financières du secteur privé africain. Les premières conventions de prêts et garanties couverts par ce mécanisme ont été signées avec des banques situées sur le continent africain en décembre 2020.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 39 -->
 
 Au 31 décembre 2021, le montant nominal de contre garantie de l’État est de 99,3 M€ pour un montant de prêts couverts de 143,36 M€.
 
@@ -729,7 +692,6 @@ Concernant les bénéficiaires, les principales conditions associées à la gara
 [^31]: 31 Les conditions de sa mise en œuvre sont encadrées par le décret n° 2021-318 du 25 mars 2021 relatif à la garantie de l'État prévue à l'article 209 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021. 32 L’article 162 de la loi de finances initiale pour 2022 prévoit qu’ils puissent être distribués jusqu’à fin 2023, sous réserve de l’accord de la Commission européenne.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 2019, faisaient l'objet d'une procédure de liquidation judiciaire ou étaient en période d'observation d'une procédure de sauvegarde ou de redressement judiciaire sauf à ce qu'un plan de sauvegarde ou de redressement ait été arrêté par un tribunal avant la date de l'octroi du prêt participatif ou de l'émission de l'obligation.
 
@@ -752,14 +714,12 @@ Ces dispositifs mis en place en gestion 2021 n’ont pas entrainé de dépenses 
 [^33]: 33 Les commissions de garantie sont payées par le fonds bénéficiaire et sont dues par ce fonds sur les intérêts perçus au titre de chaque créance éligible. Le non-paiement, par le fonds bénéficiaire de la garantie, de tout ou partie des commissions dues au titre de la garantie, après délai raisonnable suivant mise en demeure infructueuse, entraine la suspension de ses droits au paiement de toute somme due au titre de la garantie, jusqu'à régularisation du versement des commissions de garantie.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 41 -->
 
 #### J - Les dispositifs de garantie antérieurs à la crise de la Covid-19
 
 Les dépenses du programme 114 concernent principalement, hors PGE, d’une part, le financement des appels en garantie concernant les secteurs de l’action sociale, du logement et de la santé, de l’Unédic et de l’AFD, et, d’autre part, les encours des procédures de garantie publique à l’exportation gérées jusqu’au 31 décembre 2016 par la Coface et depuis le 1er janvier 2017 par Bpifrance Assurance Export.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t196 pages=42 -->
 - **Titre** : Tableau n° 9 : Encours des procédures publiques de soutien au commerce extérieur
@@ -783,7 +743,6 @@ Les dépenses du programme 114 concernent principalement, hors PGE, d’une part
 La gestion des garanties publiques pour le commerce extérieur a été transférée de la Coface à Bpifrance Assurance Export en 2017. Les différences de chiffrages entre 2017 et 2018 et entre 2018 et 2019 pour les encours concernant l’assurance-crédit, la garantie des investissement, l’assurance-prospection et le risque-exportateur résultent des ajustements effectués conjointement par le producteur des comptes et Bpifrance AE respectivement dans le cadre des travaux d’évaluation réalisés en 2019 (préparation du CGE 2018) et en 2020 (préparation CGE 2019). Ces travaux ont permis d’améliorer la fiabilité du montant des engagements hors bilan de l’État au 31 décembre 2018, même si des incertitudes sur leur montant exact subsistent.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 43 -->
 
 Les autres garanties accordées par l’État en 2021 pour un total de 13,365 Md€ sont les suivantes :
 
@@ -802,7 +761,6 @@ En matière d’assurance-crédit, l’indicateur 1.1 présentant l’indice moy
 [^34]: 34 Arrêtés des 13 janvier et 30 juin 2021 accordent la garantie de l’État aux émissions obligataires de l’UNEDIC pour 2021 pour l’encours maximum fixé à 13 Md€ en application de la n° 2020-1721 du 29 décembre 2020 de finances pour 2021. 35 Arrêté n°ECOT2130277A du 25/10/2021. 36 Arrêté n°ECOT2132143A du 16/11/2021. 37 Arrêté n°ECOT2132131A du 25/11/2021.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 2,67 en 2020). Le portefeuille reste globalement équilibré. Les résultats restent ainsi compris dans l’objectif de moyen terme compris entre 2 et 5.
 
@@ -819,7 +777,6 @@ S’agissant des dispositifs de réassurance publique des risques d’assurance-
 [^38]: 38 Les indicateurs notamment en termes d’encours souscrits, de sinistralité et de ventilation des risques sont suivis à un rythme hebdomadaire pour les deux dispositifs « CAP » et « CAP+ ». Les encours réassurés par le dispositif CAP Relais sont également
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 45 -->
 
 S’agissant du Fonds paneuropéen de garantie (EGF), le Groupe BEI, qui en assure la mise en œuvre, doit produire et transmettre au Comité des contributeurs (constitué des représentants des États contributeurs) des rapports trimestriels sur le niveau de risque, ainsi que des mises à jours mensuelles, moins détaillées, sur l’activité du Fonds, comprenant notamment les montants approuvés et mobilisés au total et par pays, ainsi que le taux de sinistralité pour chacun produit déployé. Un rapport opérationnel semestriel doit également être produit. Des procédures internes ont été établies pour les services de la BEI, à travers une sélection prudente des intermédiaires financiers et des produits déployés, afin de respecter le taux de sinistralité net approuvé par l’ensemble des États contributeurs.
 
@@ -834,7 +791,6 @@ En 2021, la charge de la dette et de la trésorerie de l’État a atteint 37,8 
 suivis à un rythme hebdomadaire. Les prévisions en termes de sinistralité sont suivies à rythme trimestriel en s’appuyant sur les hypothèses de provisionnement retenues par les assureurs-crédit participant au dispositif et dont la CCR a connaissance dans le cadre des arrêtés trimestriels comptables entre la caisse et les assureurs-crédit.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 d’indexation du capital des OATi et OAT€i, titres indexés respectivement sur l’inflation en France et en zone euro. En effet, l’impact d’une variation de l’inflation, à la hausse ou à la baisse, se répercute directement sur l’ensemble de l’encours total de ces titres, qui représente près d’un dixième du total de la dette de l’État39. La dépense correspondante, prévue à 1,0 Md€ en LFI 2021, s’est finalement élevée à 3,0 Md€.
 
@@ -860,7 +816,6 @@ Les opérations de gestion de la dette et de la trésorerie sont examinées dans
 [^39]: 39 Avec un encours d’OATi et OAT€i de 236 Md€ en 2021, une hausse des prix à la consommation de 1 % en France et dans la zone euro une année N entraîne la même année une augmentation de la charge d’intérêts d’un peu plus de 2 Md€.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 47 -->
 
 ## III - Programme n° 145 « Épargne » : une exécution proche de la dotation initiale
 
@@ -873,7 +828,6 @@ Les crédits budgétaires exécutés à hauteur de 64,5 M€ en AE et 64,9 M€ 
 Le programme comporte des dépenses d’intervention (titre 6) et, dans une moindre mesure, des dépenses de fonctionnement (titre 3). Les crédits sont répartis en deux actions, 99,6 % étant portés par l’action 01 – Épargne-logement et correspondant au financement des primes d’épargne logement versées par l’État lors de la mobilisation des comptes épargne-logement (CEL) ou de la clôture des plans d’épargne-logement (PEL). L’action 02 – Instruments de financement du logement porte divers instruments de financement du logement orientés vers des publics spécifiques.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 La dépense budgétaire est en baisse depuis 201040. L’exécution s’établit comme suit :
 
@@ -898,7 +852,6 @@ Pour l’essentiel, les crédits consommés sont des dépenses d’intervention 
 [^40]: 40 En 2010, la dépense budgétaire s’élevait à 1,3 Md€ sur le programme.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 49 -->
 
 ###### La réforme intervenue en loi de finances initiale pour 2018
 
@@ -921,7 +874,6 @@ Les dépenses sont composées de manière marginale de dépenses de fonctionneme
 [^41]: 41 La gestion des primes de l’épargne-logement, jusqu’en 2020 assurée par le CFF, est assurée depuis le 1er janvier 2021 par la SGFGAS. Après mise en concurrence par appel d’offres, la SGFGAS a été rendue attributaire le 28 mai 2020 par la DG Trésor du marché public. L’objet du marché est un mandat de gestion pour le compte de l’État
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Gestion des Financements et de la Garantie de l’Accession Sociale à la propriété (SGFGAS) pour le suivi des opérations d’épargne-logement (1,27 M€ en AE et 1,66 M€ en CP).
 
@@ -942,7 +894,6 @@ Le montant de l’exonération d’impôt sur le revenu et de prélèvements soc
 des primes d’épargne logement versées aux titulaires de CEL et de PEL. Il consiste notamment à verser les primes d’épargne-logement aux établissements de crédit habilités par l’État qui en font la demande. Le démarrage effectif, le 1er janvier 2021, de la gestion des primes d’épargne-logement par la SGFGAS a nécessité la fermeture des bases informatiques à compter du 18 décembre 2020 afin de permettre le transfert des données entre le CFF et la SGFGAS. Les demandes de primes épargne logement formulées par les établissements de crédit à partir du 18 décembre 2020 n’ont pu être temporairement honorées. Le montant des primes réglées en 2020 était donc minoré. Les établissements de crédit devaient réémettre leurs demandes à partir du 4 janvier 2021.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 51 -->
 
 montant a diminué de manière accélérée à partir de 2018 en raison de la mise en place du taux de prélèvement forfaitaire qui a réduit le taux de prélèvement global. L’indicateur a été révisé en 2019 et sa méthodologie de calcul a été précisée, afin notamment de restreindre l’assiette des dépenses fiscales aux livrets A détenus par des personnes physiques, les personnes morales ne bénéficiant pas de l’exonération de PFU. Par ailleurs, des travaux ont été conduits pour remplacer le taux de PFU par l’agrégation des prélèvements sociaux et du taux marginal d’impôt sur le revenu pondéré, afin de prendre en compte les ménages qui, en raison de leur taux d’imposition, n’optent pas pour le PFU. Pour cette raison, le montant réalisé en 2018 suivant cette nouvelle méthodologie (842 M€) diverge du montant communiqué précédemment (881 M€). L’entrée en vigueur de la nouvelle formule de calcul du taux du livret A au 1er février 2020 conduit à faire baisser le montant de la dépense fiscale pour 2021 (année de l’impôt au titre des revenus 2020). Celle-ci est de 548 M€. Ces prévisions sont à analyser avec précaution, étant très sensibles à l’évolution des variables macroéconomiques et au comportement des épargnants. Par ailleurs, l’augmentation de la collecte d’épargne réglementée, liée à la crise sanitaire de la Covid-19 exerce également une pression à la hausse sur cet indicateur.
 
@@ -953,7 +904,6 @@ Les deux sous-indicateurs évoqués précédents (indicateur 1.1) sont supprimé
 Le rapport entre le prélèvement effectué par l’État sur le fonds d’épargne et l’encours de livrets réglementés garantis par l’État (indicateur 1.2) permet de suivre la rémunération prélevée par l’État sur le fond d’épargne42, en contrepartie de la garantie de l’État sur les livrets centralisés pour partie au Fonds d’épargne (livret A, LDSS et LEP). Cette 42 Article R. 221-11 du code monétaire et financier.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 rémunération est assise sur les excédents de fonds propres prudentiels sur Fonds d’épargne. L’indicateur est mis à 0 à partir de 2020. En effet, les prélèvements 2020 et 2021 au titre de 2019 et de 2020 (versés en N+1) ont été annulés, afin de consolider les fonds propres du Fonds d’épargne pour faire face aux conséquences économiques de la crise sanitaire.
 
@@ -970,7 +920,6 @@ Le MES a effectué trois dépôts de fonds auprès de la Banque de France en avr
 [^43]: 43 Pour les résultats 2021, ne sont disponibles que les données à T3. 44 La baisse des taux d’intérêts a en effet eu des répercussions significatives sur les ratios prudentiels, que les assureurs ont redressé en vendant des actions à hauteur de plusieurs milliards d’euros, ce qui se traduit par la baisse de l’indicateur. 45 6,5 Md€ en 2012, 6,5 Md€ en 2013 et 3,3 Md€ en 2014.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 53 -->
 
 Par courrier du 10 mai 2017, le ministre des finances s’était cependant engagé auprès du directeur général du MES à assurer la neutralité du placement des fonds à la Banque de France sur le capital de l’institution en indiquant que la France était disposée à restituer au MES l’équivalent des intérêts qui seront perçus par la Banque de France sur ce dépôt, sous réserve que d’autres États membres prennent un engagement similaire. Cet engagement concernait les années suivantes, dans les mêmes conditions et tant que le taux de la facilité de dépôt serait maintenu négatif.
 
@@ -987,7 +936,6 @@ Par ailleurs, courant 2019, les dépôts du MES à la Banque de France ont été
 [^46]: 46 La BCE a adopté pour la première fois en juin 2014 un taux de dépôt négatif. Elle l’a encore abaissé en mars 2016, le taux passant de - 0,3 % à - 0,4 %. Il est passé de -0,4 % à -0,5 % sur décision de la BCE du 12 septembre 2019, entrée en vigueur à partir du 18 septembre 2019.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 France à 10,5 Md€ en 2020. Le montant des intérêts à rétrocéder au MES par la France est ainsi en diminution.
 
@@ -1006,7 +954,6 @@ Une partie des réserves de la BEI (3,5 Md€) a été incorporée au capital ap
 [^47]: 47 La sortie du Royaume-Uni de l’Union européenne implique que celui-ci n’est plus actionnaire de la BEI, qui perd ainsi le capital appelé britannique (3,5 Md€) et le capital appelable britannique (35,7 Md€), soit un total de capital souscrit de 39,2 Md€.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 55 -->
 
 <!-- tableau id=p055-t194 pages=55 -->
 - **Titre** : Tableau n° 12 :  Évolution de la part française du capital de la BEI avant et après le Brexit
@@ -1029,7 +976,6 @@ Ce niveau de capital total de la BEI de 243,3 Md€ et le poids de ses actionnai
 [^48]: 48 Conformément au d) du 7° du II de l’article 34 de la LOLF
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ## VI - Programme n° 344 « Fonds de soutien relatif aux prêts et contrats financiers structurés à risque » : une exécution cohérente avec la prévision
 
@@ -1044,7 +990,6 @@ Les dépenses du programme sont principalement des dépenses d’intervention et
 [^49]: 49 Initialement doté de 50 M€ d’AE en LFI 2014 puis de 1,4 Md€ d’AE supplémentaires en LFI 2015, le fonds a été porté à 3 Md€ d’AE par la loi de finances rectificative pour 2015. 50 Cour des comptes, « La sortie des emprunts à risque des collectivités locales : un exercice mené à bien mais un coût élevé pour les finances publiques », rapport public annuel, février 2018 p.93 et suivantes.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 57 -->
 
 <!-- tableau id=p057-t194 pages=57 -->
 - **Titre** : Tableau n° 13 : Crédits disponibles et exécution budgétaire du fonds de 2017 à 2021 (en M€)
@@ -1096,7 +1041,6 @@ Les dépenses du programme sont principalement des dépenses d’intervention et
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ##### 1 - La consommation des autorisations d’engagement
 
@@ -1123,7 +1067,6 @@ Le fonds étant définitivement fermé à l’examen de nouveaux dossiers51, les
 [^51]: 51 Cour des comptes, « La sortie des emprunts à risque des collectivités locales : un exercice mené à bien mais un coût élevé pour les finances publiques », rapport public annuel, février 2018 p.110 : « Lors de l’examen des lois de finances rectificative pour 2016 et initiale pour 2017, le législateur n’a pas opté pour la réouverture du fonds. » 52 Le fonds de soutien est définitivement engagé à hauteur de 2,529 Md€ au 31/12/2020.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 59 -->
 
 À plusieurs reprises, des autorisations d’engagement ont ainsi été annulées53 sur le programme 344 de telle manière que, fin 2018, le montant des AE engagées n’ayant pas encore donné lieu à consommation de crédits de paiement était proche du niveau des dépenses à venir en application des conventions signées.
 
@@ -1152,7 +1095,6 @@ Au 31 décembre 2021, le montant des dépenses restant à payer s’élève à 1
 [^53]: 53 43,52 M€ en 2016 ; 50 M€ en 2017 et 250 M€ en 2018
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ##### 2 - La consommation de crédits de paiement
 
@@ -1169,7 +1111,6 @@ L’Agence de services et de paiement disposait d’un reliquat de trésorerie d
 Au final, l’ASP a versé 179,2 M€ d’aides en 2021 et dispose de 15,8 M€ de solde de trésorerie en fin d’année 2021.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 61 -->
 
 <!-- tableau id=p061-t194 pages=61 -->
 - **Titre** : Tableau n° 15 :  la gestion du Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
@@ -1194,7 +1135,6 @@ Au 31 décembre 2020, 870 prêts54 détenus par 544 collectivités relevaient du
 L’arrêté du 2 juin 201755 a permis d’engager le versement anticipé des soldes d’aides de 279 prêts (soit 33,2 % du total des prêts) bénéficiant des montants d’aide les moins élevés, pour un montant de 16 millions d’euros. La mise en œuvre de cette mesure nécessite la signature par les représentants de la collectivité et de l’État dans le département d’un avenant à la convention initiale afin de modifier le calendrier de versement de l’aide. Compte tenu de la baisse mécanique du nombre de virements à traiter chaque année, cette mesure a entraîné une diminution des frais de gestion versés à l’ASP par le fonds de soutien. En gestion 2021, une 54 Dont 74 prêts relevant initialement du dispositif dérogatoire ayant fait l’objet d’un remboursement anticipé entre 2016 et 2020 55 Arrêté du 2 juin 2017 modifiant l'arrêté du 22 juillet 2015 pris en application du décret n° 2014-444 du 29 avril 2014 relatif au fonds de soutien aux collectivités territoriales et à certains établissements publics ayant souscrit des contrats de prêt ou des contrats financiers structurés à risque nouvelle campagne de versement anticipé a été initiée. Suite à l’instruction des dossiers, le fonds de soutien devrait procéder en 2022 au paiement des soldes d’aides d’environ 100 prêts pour un montant total avoisinant les 10 M€ (correspondant au troisième versement à l’ASP en novembre 2021).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 La dépense annuelle dépend notamment du nombre de collectivités qui, ayant opté dans un premier temps pour le dispositif dérogatoire de prise en charge des intérêts dégradés, choisissent dans un second temps, de désensibiliser leur prêt56. Dans ce cadre, les collectivités bénéficient d'un rattrapage (versement de plusieurs annuités la première année) puis reçoivent ensuite une annuité par année jusqu'en 2028. Budgétairement, une sortie du régime dérogatoire concentrée dans le temps peut donner lieu à un emploi supplémentaire de quelques millions d’euros par an de crédits de paiement, sans toutefois modifier le plafond d’aides notifiées.
 
@@ -1213,7 +1153,6 @@ Afin de prévenir et dissuader les comportements de risques excessifs des banque
 [^56]: 56 Il ne reste que 115 prêts détenus par 73 collectivités relevant du dispositif dérogatoire pour un montant d’aide plafond de 125,08 M€ au 31/12/2020. 57 L'article 6 du décret n° 2014-444 du 29 avril 2014 modifié, prévoit que le dispositif dérogatoire permet à tout moment aux collectivités de refinancer leurs prêts et de bénéficier ainsi de l'aide définitive évoquée ci-dessus dès réception d'un avenant signé à la convention.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 63 -->
 
 <!-- tableau id=p063-t234 pages=63 -->
 - **Titre** : Tableau n° 16 : Rendement de la taxe de risque systémique et de la taxe additionnelle sur la période 2011-2020 (en M€)
@@ -1240,7 +1179,6 @@ Lors de la mise en place du fonds de soutien aux collectivités territoriales ay
 Ces taxes visent à responsabiliser et sensibiliser le secteur bancaire suite à cette crise, en complément de l’obligation du respect des règles instituées par la loi du 26 juillet 2013 qui encadre strictement les conditions de souscription d’emprunts « à structures » pour les collectivités. Leur rendement effectif devrait être une préoccupation et celui-ci devrait être valorisé dans les éléments de contexte présentés en PAP.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Le responsable de programme en charge de la gestion du fonds n’est ni informé, ni responsabilisé sur l’évaluation prévisionnelle et le suivi de la réalisation de ces recettes. Par ailleurs, les montants étant présentés dans les PLF successifs, dans le tome I du Voies et moyens ne permettent pas de présenter une vision d’ensemble de ce sujet.
 
@@ -1249,7 +1187,6 @@ Le responsable de programme en charge de la gestion du fonds n’est ni informé
 L’objectif du programme « Assurer un versement efficient des aides aux collectivités territoriales, groupements, établissement publics locaux et services départementaux d’incendie et de secours dans le cadre de la sortie des emprunts à risque » se concrétise par un indicateur de gestion appliqué à l’ASP visant à s’assurer qu’aucun rejet de virement ne se produit lors de la mise en paiement. Il est systématiquement atteint. Toutefois, cet indicateur ne permet pas d’évaluer l’efficience de l’instruction des dossiers par la DGFIP, plus complexe et plus déterminante pour la réalisation de l’objectif du programme, que la simple mise en paiement assurée par l’ASP.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 65 -->
 
 # Chapitre III
 
@@ -1264,7 +1201,6 @@ En complément des dépenses budgétaires, elle totalise 5 757 M€58 de dépens
 [^58]: 58 Chiffrages 2021 Cour des comptes sur la base des prévisions 2021 inscrites dans le PLF 2022 et complétées pour les dépenses fiscales non chiffrées (« nc ») par les derniers chiffrages connus.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : Présentation élargie de l’exécution 2021 des dépenses budgétaires de la mission et des dépenses fiscales associées (en M€)
 
@@ -1273,7 +1209,6 @@ Source : Cour des comptes, données Chorus
 Cette partie analysera successivement les dépenses fiscales de la mission (3.1), et l’évolution de la dépense totale sur moyenne période (3.2).
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 67 -->
 
 ## I - Des dépenses fiscales consacrées pour moitié à l’épargne salariale
 
@@ -1286,7 +1221,6 @@ Source : Cour des comptes, données Chorus
 Vingt-huit dépenses fiscales sont rattachées à titre principal au programme 145 – Épargne, parmi lesquelles les exonérations d’impôts applicables à l’assurance-vie, à l’épargne salariale, à l’épargne-logement, au livret A et assimilés, au plan d’épargne populaire, au livret de développement durable ou au livret d’épargne populaire. Elles sont évaluées en 2021 à 5,757 Md€59, un niveau stable par rapport à l’exécution 2020.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 La répartition par grandes finalités de ces dépenses fiscales montre la priorité donnée à l’épargne salariale et la réduction progressive des avantages associées à l’épargne logement et sur livrets.
 
@@ -1313,7 +1247,6 @@ Les dépenses fiscales concernant l’épargne logement (PEL et CEL) sont relati
 [^59]: 59 Chiffrages 2021 Cour des comptes sur la base des prévisions 2021 inscrites dans le PLF 2022 et complétées pour les dépenses fiscales non chiffrées (« nc ») par les derniers chiffrages connus.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 69 -->
 
 Les dépenses fiscales sur les livrets (livrets A, LDD, etc.) sont aussi en forte diminution (- 74 % par rapport à 2018), avec une prévision de 269 M€ en 2021. Ces dépenses fiscales, qui ont fortement augmenté entre 2009 et 2014, passant de 890 M€ à 1,4 Md€, diminuent depuis 2014, en lien avec la baisse du rendement sur ces livrets réglementés. Leur part dans les dépenses fiscales rattachées au programme – Épargne passe de 25 % en 2014 à 4,7 % en 2021.
 
@@ -1328,7 +1261,6 @@ Seule la dépense fiscale concernant l’exonération des sommes versées au tit
 [^60]: 60 La dépense fiscale n° 300210 a été chiffrée en PLF pour 2016 sur la base de la dernière liste de sociétés agréées en 2010, transmise par l'AMF en 2012. L’actualisation de cette liste en PLF pour 2017 a permis de fiabiliser le chiffrage. La réévaluation de 321 M€ de son coût se décompose ainsi en 65 M€ dus à l'actualisation de la liste des sociétés agréées et 256 M€ auparavant comptabilisés sur la dépense n° 300206 relative aux société d'investissement immobilier cotée (SIIC) alors qu’elles sont agréées SPPICAV. L’effet global sur les dépenses fiscales de l’État est donc nul dès lors qu’il s’agit d’un transfert entre deux dépenses fiscales (source : Cour des comptes NEB dépenses fiscales 2016). 61 La modification effectuée en 2015 a consisté à ajouter à l’intitulé de la dépense fiscale les mots « volontaire ou par défaut » afin de tenir compte de l’adoption de l’article 150 de la loi du 6 août 2015 pour la croissance, l’activité et l’égalité des chances. Cet article a prévu l’affectation par défaut de l’intéressement sur le plan d’épargne entreprise
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ## II - L’évolution sur moyenne période des dépenses budgétaires de la mission et des dépenses fiscales qui y sont rattachées
 
@@ -1371,7 +1303,6 @@ Des dotations en capital, ponctuelles et étroitement liées au contexte économ
 (PEE) lorsque le salarié n’en demande pas le versement. Les sommes ainsi versées sur un PEE bénéficient également de l’exonération d’impôt sur le revenu prévue pour les versements volontaires. 62 La chronique de dépenses fiscales est établie sur la base du périmètre 2021.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 71 -->
 
 2014 fortement augmenté les dépenses de la mission. Elles ont trait à des engagements européens (mécanisme européen de stabilité, recapitalisation de la banque européenne d'’investissement dans le cadre du pacte européen pour la croissance et l’emploi de 2012) ou bilatéraux (recapitalisation de Dexia conjointement avec la Belgique).
 
@@ -1380,7 +1311,6 @@ Les autres dépenses budgétaires de la mission (épargne, garantie, majorations
 Les dépenses fiscales, dont le périmètre a très peu évolué, ont fortement progressé jusqu’en 2014 puis se sont stabilisées à près de 6 Md€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t229 pages=72 -->
 - **Titre** : Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
@@ -1408,7 +1338,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 73
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t214 pages=74 -->
 - **Titre** : Annexe n° 3 : Indicateurs de performance du programme 114 « Appels en garantie de l’État »
@@ -1435,7 +1364,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 73
 (*) : Pour le R/I, changement de méthodologie à partir du 01/01/2017 (somme totale des reversements brutes sur somme totale des indemnités brutes des dossiers AP terminés pendant l’année). (**) L’encours sur les bons risques en caution est passé de 107 M€ fin 2018 à 19 M€ fin 2019.
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 75 -->
 
 <!-- tableau id=p075-t211 pages=75 -->
 - **Titre** : Annexe n° 4 : Indicateurs de performance du programme 145 -Épargne
@@ -1454,7 +1382,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 73
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 77 -->
 
 ### Annexe n° 5 : Principales données liées au programme 344 « Fonds de soutien relatif aux prêts et contrats financiers structurés à risque »
 
@@ -1495,7 +1422,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 73
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p078-t184 pages=78 -->
 - **Titre** : Type d’aides obtenues et versement au 31/12/2021
@@ -1524,14 +1450,12 @@ Cependant, il convient d’ajouter sur ce dernier tableau :
 [^63]: 63 Somme des flux actualisés au taux zéro.
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 79 -->
 
 - 97 340,96 € versés au titre des aides à la gestion sur la période 2015-2021.
 
 Dans la colonne « montant des aides déjà versées sous forme d’annuités constantes » sont également pris en compte les soldes d’aides versés au titre du dispositif de versement anticipé en une fois des aides de petit montant.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ### Annexe n° 6 : L’octroi des garanties et leur recensement par la DG Trésor dans le tableau d’inventaire des garanties recensées par l’État (Tigre)
 
@@ -1548,7 +1472,6 @@ Pour les ministères économiques et financiers, les garanties sont principaleme
 1/ La direction du budget (bureau 3BEPII) est chargée du suivi budgétaire du coût des éventuels appels en garantie et des recettes correspondant aux rémunérations des garanties et aux récupérations. Les conférences budgétaires pour le programme 114 « Appels en garantie de l’État » permettent le suivi des encours des différentes garanties et l’évaluation des risques d’appels en garantie, à partir de laquelle est déterminé le montant des crédits budgétaires à inscrire dans le projet de loi de finances de l’année à venir. Une première conférence (réunion technique), entre mi-février et mi-mars, permet une première évaluation des dispositifs en cours et un recensement des risques identifiés. Ces estimations sont affinées en avril/mai lors de la conférence de budgétisation.
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 81 -->
 
 2/ Au plan comptable, les ministères identifient les besoins de provisions visant à couvrir les risques d’appel en garantie au titre des exercices ultérieurs, dès lors que l’évaluation de ce risque peut être réalisée de manière fiable, lors d’une campagne annuelle de recensement des garanties accordées par l’État. Sur le dispositif AFD par exemple, le risque « pays » fait l’objet d’un éventuel provisionnement selon une méthodologie partagée avec la Cour des comptes.
 

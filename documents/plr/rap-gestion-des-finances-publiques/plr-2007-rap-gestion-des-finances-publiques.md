@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -98,7 +97,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # ÉTATS RÉCAPITULATIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Gestion et contrôle des finances publiques 7 -->
 
 ### RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -130,7 +128,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion et contrôle des finances publiques Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -172,7 +169,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Gestion et contrôle des finances publiques 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -228,7 +224,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 156
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 11 -->
 
 ### PROGRAMME 156
 
@@ -248,7 +243,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -273,7 +267,6 @@ La stratégie du programme, présentée dans le PAP 2007, repose sur 3 axes :
 - Enfin, le domaine de la fraude fiscale, par nature plus complexe, enregistre une amélioration des bons résultats obtenus en 2006. Parallèlement, le secteur du recouvrement des amendes poursuit sa modernisation, contribuant à renforcer, par sa dimension dissuasive, le civisme et le respect des lois et règlements. Le deuxième axe, fait écho aux exigences démocratiques de transparence sur la gestion publique et renvoie, à travers deux objectifs (n° 4 et 5), aux notions de qualité comptable, d’une part, et d'efficience, d’autre part.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local RAPPORT ANNUEL DE PERFORMANCES Programme n° 156 13 -->
 
 - La certification avec réserves des comptes de l’Etat 2006, premiers comptes produits conformément aux dispositions de la LOLF, a donné lieu à d’ambitieux travaux menés pendant toute l’année 2007, en vue de limiter progressivement le champ des réserves, et plus généralement de garantir la qualité comptable. Dans ce contexte, le renforcement du contrôle interne comptable au sein du réseau de la DGCP, et la mise en œuvre des audits comptables et financiers avec les Ministères demeurent des leviers fondamentaux. La mise en œuvre de plans d’actions ciblés, à l’issue de diagnostics partagés, sur les enjeux de qualité comptable propres au secteur public local se poursuit parallèlement.
 
@@ -294,7 +287,6 @@ La stratégie du programme, présentée dans le PAP 2007, repose sur 3 axes :
 - d’offrir un nouvel espace professionnel et des carrières plus diversifiées aux agents des deux anciennes directions. Tout en prolongeant les orientations stratégiques des deux administrations, la fusion de la DGI et de la DGCP permettra de répondre aux quatre exigences ainsi fixées, en s’appuyant sur un pilotage unifié. La nouvelle administration centrale a été mise en place au printemps 2008. La fusion des deux réseaux sera mise en œuvre progressivement, l’organisation et les règles de fonctionnement des directions locales étant en cours de définition.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -353,7 +345,6 @@ La stratégie du programme, présentée dans le PAP 2007, repose sur 3 axes :
 - INDICATEUR 8.3 : Pourcentage des courriers traités dans le délai de trois semaines, pour les correspondances classiques, et de 48 heures, pour les messages électroniques.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local CRÉDITS DU PROGRAMME Programme n° 156 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -394,7 +385,6 @@ La stratégie du programme, présentée dans le PAP 2007, repose sur 3 axes :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p016-t254 pages=16 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -431,7 +421,6 @@ La stratégie du programme, présentée dans le PAP 2007, repose sur 3 axes :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local CRÉDITS DU PROGRAMME Programme n° 156 17 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -467,7 +456,6 @@ La stratégie du programme, présentée dans le PAP 2007, repose sur 3 axes :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2006|Consommation 2006" -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -501,7 +489,6 @@ La stratégie du programme, présentée dans le PAP 2007, repose sur 3 axes :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local CRÉDITS DU PROGRAMME Programme n° 156 19 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -525,7 +512,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -566,7 +552,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local CRÉDITS DU PROGRAMME Programme n° 156 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -617,7 +602,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p022-t162 pages=22-23 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -694,7 +678,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local CRÉDITS DU PROGRAMME Programme n° 156 23 -->
 
 <!-- tableau id=p023-t410 pages=23 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -713,7 +696,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -747,7 +729,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 25 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -789,7 +770,6 @@ Action n°08 (0,85%)
 Action n°09 (31,94%)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -826,7 +806,6 @@ ACTION n° 08 : Gestion des fonds déposés
 ACTION n° 09 : Soutien
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -871,7 +850,6 @@ Commentaires techniques : La précision et la fiabilité des données relatives 
 Favoriser le civisme fiscal (déclaratif et de paiement) par l’accomplissement volontaire de leurs démarches et obligations fiscales par les usagers en les encourageant à conserver un comportement responsable constitue un des axes stratégiques partagés par les deux administrations fiscales.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 En 2007, la déclaration préremplie - tout comme la lettre qui expose aux jeunes majeurs rattachés au foyer fiscal de leurs parents les conditions dans lesquelles ils pourront, si nécessaire, déclarer pour la première fois en leur nom propre – confirment leur influence en matière d’information et de sensibilisation des usagers au respect de leurs obligations déclaratives à l’impôt sur le revenu. La mobilisation et la réactivité des services en matière de relance des usagers défaillants jouent également un rôle incitatif prépondérant, de même que l’amélioration de la connaissance des populations fiscales. Au final, le civisme déclaratif des particuliers s’est de nouveau trouvé conforté en 2007, 98,13 % des usagers particuliers respectant leurs obligations déclaratives à l’impôt sur le revenu (pour un objectif de 97,90 %). En matière de civisme de paiement, la part des impôts acquittés spontanément à la DGI s’établit à 98,03 % et atteint l’objectif fixé  (entre 98 % et 98,5 %). Les résultats de haut niveau obtenus par le réseau de la DGCP en matière de taux brut de recouvrement des impôts sur rôles sont eux aussi l’expression très claire des progrès continus en matière de civisme de paiement. Cet indicateur s’est élevé en 2007 à 98,35%, plus haut niveau jamais atteint (rappelons à cet égard qu’en raison de la volatilité d’une partie non négligeable des recettes à recouvrer, le simple maintien du taux au niveau de l’année précédente n’est jamais acquis). Sa progression par rapport à 2006 représente un gain de recettes de 250 millions d’euros pour l’Etat. Sur les 5 dernières années (96,58 % à fin 2002), le gain cumulé atteint les 2 milliards d’euros. S’agissant d’un indicateur offrant une vision globale de la performance des acteurs du métier “ recouvrement ”, son amélioration trouve son origine dans un faisceau de facteurs. Le développement des paiements automatisés (cf. objectif 2 - indicateur 2.2.3), par la sécurisation qu’ils apportent à l’Etat comme au contribuable, combiné à la mise en œuvre, lorsque c’est nécessaire, d’une politique d’action en recouvrement  précoce et adaptée aux enjeux, constituent les deux leviers les plus notables. OBJECTIF n° 2 : Faciliter l’impôt
 
@@ -902,14 +880,12 @@ Commentaires techniques : La précision et la fiabilité des données relatives 
 Commentaires techniques : La précision et la fiabilité des données relatives aux réalisations 2005, 2006 et 2007 sont totales.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 29 -->
 
 *La réalisation 2007 (6 696 772) a été définitivement arrêtée à la date de fermeture de TéléIR le 1er août 2007. ANALYSE DES RÉSULTATS
 
 En 2007, les résultats obtenus en matière de mise en oeuvre effective des engagements du programme “ Pour vous faciliter l’impôt ”, commun à la DGI et à la DGCP, ont permis d’atteindre l’objectif fixé (le taux de réalisation de l’ensemble des engagements du programme PVFI a atteint 92,1%, représentant une note de 5, laquelle est attribuée à un résultat égalant ou dépassant les 90%). Cette consolidation des résultats a été obtenue dans un contexte marqué par d'importantes réformes, notamment pour les services en charge de l'accueil. Le déploiement de la démarche “ QualiFinances ” s’est concrétisé par la certification d’une première vague de 28 sites le 23 octobre 2007. La mise en place d'hôtels des finances avec constitution d'accueils communs s’est poursuivie (fin 2007, plus de six millions d’usagers bénéficient de ce nouveau service avec 116 hôtels des finances d’ores et déjà ouverts). Un dispositif d’“ accueil finances ” a été expérimenté afin de garantir un service fiscal de proximité lorsque le regroupement des services en un même lieu n’est matériellement pas possible. Ces réformes se sont accompagnées de profondes réorganisations internes des structures et des processus et, souvent, de travaux immobiliers significatifs. Enfin, la DGCP a poursuivi le déploiement d’une nouvelle organisation des postes à enjeux spécialisés sur l’impôt et a expérimenté une procédure d’accueil inter-trésoreries dans plusieurs départements. Parallèlement, la politique de simplification au bénéfice des usagers a été poursuivie, notamment avec la suppression de la déclaration de taxe d’apprentissage et de celle relative à la formation professionnelle continue (au total, plus de 2,4 millions de déclarations concernées). Le développement des procédures dématérialisées s’est amplifié dans les deux administrations. L'année 2007 a été marquée par un nouvel abaissement du seuil de l'obligation d'utiliser TéléTVA (760 000 € au lieu de 1,5 M€). Plus de 100 000 redevables ont été concernés par cet abaissement. La DGI a diffusé en août 2007 un certificat gratuit dédié aux services fiscaux en ligne. Le nombre de certificats retirés à la fin de l’année (plus de 20 000) atteste du succès rencontré par cette procédure. L’intérêt grandissant des usagers professionnels pour le paiement en ligne s’est ainsi traduit en 2007 par le dépassement de l’objectif fixé à la part des recettes de TVA, d’impôt sur les sociétés et de taxe sur les salaires acquittée à l’aide d’une procédure de télérèglement (68,16 % pour un objectif de 67%). Le succès de la télédéclaration des revenus ne s’est pas démenti ; même si l’objectif initial du PAP 2007 n’a pas été atteint, 1,5 million de télédéclarants supplémentaires ont néanmoins été enregistrés. Ces derniers ont donc pu bénéficier des avantages que la télédéclaration procure. Le nombre de déclarants en ligne a ainsi pratiquement doublé en deux ans, et atteint désormais 20 % du nombre total de foyers fiscaux. S’agissant enfin du taux de paiement dématérialisé des impôts des particuliers, sa progression soutenue et régulière depuis plusieurs années (dernière en date : + 2,3 points pour 2007) témoigne de l’efficacité des campagnes de promotion et de la bonne adéquation des formules proposées aux attentes des différents contribuables. Le dépassement de la barre des 50% est clairement à portée pour la fin de la décennie. Sur les 10 dernières années, les progressions se situent, quel que soit l’impôt, dans une fourchette allant de + 15 à + 20 points. Les taux par impôt restent cependant assez nettement différenciés, pour des raisons à la fois historiques et sociologiques : plus de 73 % pour l’IR, qui capitalise nécessairement le plus gros potentiel d’adhérents, 42,5 % pour la taxe d’habitation, 36,7 % pour les taxes foncières. Le pilotage par objectifs s’appuie en conséquence sur des campagnes de plus en plus axées – mais pas exclusivement - sur les impôts locaux, en privilégiant dans le même temps l’axe “ prélèvement à l’échéance ”, dès lors qu’il est prouvé qu’il est plus adapté à certains besoins que le prélèvement mensuel. Au final, les résultats obtenus en 2007 au regard de l’objectif général visant à faciliter l’impôt du point de vue de l’usager permettent de dresser un bilan largement positif.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### OBJECTIF n° 3 : Renforcer la lutte contre la fraude fiscale et le recouvrement offensif des impôts et des amendes
 
@@ -956,7 +932,6 @@ Commentaires techniques : La précision et la fiabilité des données relatives 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 31 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -981,7 +956,6 @@ Le contexte général, qui se caractérise notamment par la complexité de la l�
 Commentaires techniques : La précision et la fiabilité des données relatives aux réalisations 2005, 2006 et 2007 sont totales. S’agissant des coûts de gestion des produits locaux, exprimés en millions d’euros, la cible 2008 indiquée au PAP 2007 n’est plus d’actualité, au sens où cette prévision a été effectuée à l’époque, par convention, à valeur du point fonction publique et à taux de contribution au CAS pensions constants par rapport à 2007 (cf. précisions méthodologiques du PAP 2007). C’est pourquoi l’objectif 2008 a été actualisé en prévision dans le cadre du PAP 2008 (à 660 M€), et reste susceptible de l’être à mi-2008, dans le cadre du PAP 2009. Une précision de même nature vaut pour la cible 2008 des coûts de gestion des impôts, effectuée à l’époque du PAP 2007 à valeur du point constante et réactualisée à la marge dans le PAP 2008 (à 4 456 M€).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Cette remarque concerne aussi le taux d’intervention sur l’impôt (DGI-DGCP) et le taux global d’intervention sur les recettes fiscales dont le coût de gestion des impôts constitue le numérateur, l’évolution de ces taux d’intervention étant également liée à l’actualisation des prévisions de recettes. Une prévision 2008 actualisée devrait figurer dans le PAP 2009.
 
@@ -1017,7 +991,6 @@ Commentaires techniques : La précision et la fiabilité des données relatives 
 Les indicateurs d’efficience de la gestion ont à nouveau connu une évolution favorable en 2007, conformément aux attentes traduites dans les contrats de performance des réseaux participant au programme. Les résultats obtenus en matière de taux d’intervention sur les recettes fiscales (indicateurs 4.1.1 à 4.1.3) et sur les produits locaux (indicateur 4.1.4) ont été en phase avec les prévisions actualisées à mi-2007, sur des bases globalement plus exigeantes que les cibles initiales du PAP 2007. Les réalisations constatées au titre des coûts de gestion – numérateurs des taux d’intervention – sont très proches de la prévision (à 0,15% près), grâce notamment à la mise en œuvre des gains de productivité associés à la modernisation des process et à l’industrialisation des tâches (achèvement du programme des centres d’encaissement par exemple). Les taux d’intervention sur les dépenses de l’Etat et du secteur public local (indicateurs 4.2.1 et 4.2.2) ont pour leur part connu une diminution de l’ordre de 3% par rapport à ceux de 2006, conduisant à des résultats sensiblement améliorés par rapport à la prévision, sous l ‘effet conjugué des actions de modernisation (exemple de la dématérialisation dans le secteur local) et de rationalisation des process. Enfin, le taux de productivité globale des deux principaux réseaux du programme (indicateur 4.3) a évolué conformément à la prévision (+3,04% soit un taux très proche des 3,1% attendus). Ce taux, provisoire, constitue un minimum. Le taux définitif sera disponible postérieurement à la publication du présent RAP. Le résultat s’explique à la fois par les réductions d’effectifs prévues dans les contrats de performance, et par les augmentations du volume des charges caractérisant les différents métiers exercés par les agents. OBJECTIF n° 5 : Améliorer la qualité comptable
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 33 -->
 
 ### INDICATEUR 5.1 : Indice des jours-anomalies constatés dans la comptabilité de l’Etat.
 
@@ -1056,7 +1029,6 @@ Commentaires techniques : La fiabilité des données relatives à la réalisatio
 Commentaires techniques : La fiabilité et la précision des données relatives aux réalisations 2005 et 2006 sont totales. Pour 2007, le résultat indiqué est provisoire. Le résultat définitif sera disponible à la mi-juillet 2008, et publié dans le cadre du PAP 2009. En effet, le calcul de cet indicateur implique de centraliser et de traiter plus de 65 000 balances comptables de collectivités ou établissements publics locaux, dont les comptes peuvent être réglementairement produits jusqu’au 1er juin N+1. De plus, au sein de ce vaste panel de comptes locaux (représentant près de la moitié des budgets et 80 % des masses financières du secteur local), les budgets à enjeux financiers importants, par construction prépondérants, figurent parmi ceux qui arrêtent leurs comptes le moins précocement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1077,7 +1049,6 @@ Comme c’était déjà le cas en 2006, année de préparation de la première c
 Commentaires techniques : La précision et la fiabilité des données relatives aux réalisations 2005, 2006 et 2007 sont totales. La pertinence statistique du délai moyen de paiement des dépenses du secteur public local par les comptables du Trésor, qui sera pour sa part calculé à partir de fin 2008, dépendra du plan de déploiement de l’application Helios, et notamment de la date d’intégration des postes gérant des grandes collectivités.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 35 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1108,7 +1079,6 @@ Commentaires techniques : La précision et la fiabilité des données relatives 
 Commentaires techniques : La précision et la fiabilité des données relatives aux réalisations 2005, 2006 et 2007 sont totales.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1137,7 +1107,6 @@ Commentaires techniques : L'indicateur prend en compte les dossiers en instance 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 37 -->
 
 ### INDICATEUR 8.3 : Pourcentage des courriers traités dans le délai de trois semaines, pour les correspondances classiques, et de 48 heures, pour les messages électroniques.
 
@@ -1158,7 +1127,6 @@ Commentaires techniques : L'indicateur inclut :
 Les trois indicateurs rattachés à l'objectif n°8 enregistrent un dépassement des objectifs de réalisation. On observe, pour l'indicateur 8-1, un résultat excédentaire, dû notamment, à un suivi régulier de la production. Les résultats de l'indicateur 8-2, supérieurs de 10 points à la cible, sont d'autant plus satisfaisants qu'ils portent sur une population en situation de deuil et de difficulté matérielle, où la rapidité de traitement des dossiers s'avère essentielle. On peut penser que le recours plus systématique à la procédure "dossiers simples", utilisée à hauteur de 16,50% en 2007 (contre 11,20% en 2006), a dégagé des gains de temps pour les liquidateurs, qui ont permis à ces derniers d'accélérer le traitement des réversions. Le résultat associé à l'indicateur 8-3 tient pour l'essentiel à l'amélioration des délais de traitement des correspondances classiques (qui passent de 60% en 2006 à 74% en 2007). Le fait de disposer d'un effectif complet a permis de remonter de manière significative le taux de réponse dans les délais. Cette amélioration est également due au tri sélectif du courrier pour répondre sans tarder aux correspondances les plus simples ainsi qu'au classement par thèmes pour répondre par série. La régularité des résultats en matière de courriels (99%) a aussi contribué à l'obtention de ces résultats.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1211,7 +1179,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 39 -->
 
 <!-- tableau id=p039-t124 pages=39 -->
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
@@ -1258,7 +1225,6 @@ Pour 2007, la consommation du plafond d’emplois du programme s’élève à 12
 - application des grilles de répartition de l’activité des services au coût de ces services.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les agents des douanes affectés dans ce programme (action n°04) se consacrent uniquement à des tâches comptables. Il s’agit en effet d’agents affectés aux services de caisse des bureaux de douane. Les agents en fonction au service des pensions sont affectés en totalité sur l’action n°06 de ce programme. Pour l’année 2007, les flux d’effectifs sont retracés dans les tableaux ci-après.
 
@@ -1297,7 +1263,6 @@ Toutes catégories confondues, 4 891 entrées sont intervenues en 2007, dont 2 6
 - Par ailleurs, la direction générale de la comptabilité publique a procédé à des recrutements supplémentaires correspondant à un certain nombre de contraintes externes telles que les nominations au titre du parcours d’accès aux carrières de la fonction publique territoriale, hospitalière et d’état (PACTE). Toutefois, malgré cette augmentation des recrutements, la consommation d’emplois de la direction pour 2007 est restée inférieure au plafond prévu pour cette même année dans le contrat pluriannuel de performance 2006-2008 de la direction générale de la comptabilité publique. -Enfin, pour le Service des pensions il convient de noter une augmentation liée aux recrutements de contractuels pour assurer la campagne Droit Information Retraite, non prévue dans le PAP 2007.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 41 -->
 
 Les dates moyennes d’entrée sont estimées au 4 août pour les agents de catégorie A+, au 19 août pour les agents de catégorie A, au 28 juillet pour les agents de catégorie B, et au 18 juin pour les agents de catégorie C. Le solde entrées/sorties s’établit donc à – 2 988 ETP en 2007.
 
@@ -1335,7 +1300,6 @@ Une enveloppe de 41,82 M€ hors CAS pensions avait été allouée au titre des 
 - un plan de requalification des emplois destiné à adapter la structure des emplois aux besoins du programme,
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - le financement de l’allocation complémentaire de fonction et de l’indemnité mensuelle de technicité, - la prise en considération de la performance par un intéressement lié aux résultats, - les mesures catégorielles du protocole d’accord du 25 janvier 2006 sur l’amélioration des carrières dans la Fonction publique. Le montant total des dépenses s’élève à 55,74 € hors CAS pensions.
 
@@ -1376,7 +1340,6 @@ L’action sociale des ministères économique et financier est mise en œuvre d
 - les aides pécuniaires (secours non remboursables) attribuées aux agents confrontés à un ou des événements ayant pour conséquence de déstabiliser gravement leur budget. A ce titre et au sein des ministères économiques et financiers en 2007, 2,75 M€ ont bénéficié à 2 233 agents pour un montant moyen de 1 229 euros.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 43 -->
 
 - les subventions interministérielles pour séjours d’enfants : 0,4 M€ de dépenses en 2007 (colonies de vacances, centres de loisirs, séjours linguistiques notamment, hors séjours en centres de vacances, centres aérés et résidences de vacances proposés par les services d’action sociale des ministères économique et financier). Il s’agit d’une prestation interministérielle à réglementation commune sous plafond de ressources mais comportant des critères d’attribution propres à chaque ministère. En 2007, 7 557 agents ont bénéficié de cette mesure pour un total de 78 107 journées subventionnées. GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -1409,14 +1372,12 @@ Initié au début de 2001, le programme COPERNIC vise à faire évoluer les syst
 Pour les usagers, les services les plus connus sont délivrés sur Internet via le Portail Fiscal « impots.gouv.fr ». Mis en œuvre en 2002, il donne la possibilité aux usagers de consulter leurs données fiscales, de déclarer et de gérer leurs paiements en ligne. Avec le programme, de nouveaux canaux sont également devenus accessibles : la généralisation des « formuels » (courriers électroniques pré-formatés) ou des courriers auxquels il est répondu dans les 48 heures, et le recours croissant aux centres d’appel téléphonique de la DGI (Centre Impôts Service) et de la DGCP (Centres Prélèvements Services). L’ensemble de ces services a connu des évolutions. En 2005, une nouvelle version du portail fiscal a été ouverte offrant la possibilité de disposer d’une documentation personnalisée et donnant accès à de nouveaux services notamment la consultation du Compte Fiscal des Particuliers mais aussi du Compte Fiscal des Professionnels. Ces services de consultation présentent une nouvelle ergonomie et donnent accès à une information plus large puisqu’ils intègrent désormais les données de paiement en complément des données déclaratives. Les services sur Internet ont été enrichis en 2006 avec des téléprocédures nouvelles ou rénovées : la déclaration pré-remplie d’impôts sur le revenu, dont l’ergonomie a été modifiée et l’accès ouvert à un périmètre plus large de contribuables ; Téléactes, qui permet aux notaires d’effectuer la transmission des demandes de renseignements et, progressivement, des actes, par voie dématérialisée. Concernant les entreprises, les téléprocédures, notamment TéléTVA, seront refondues et intégrées au nouveau système d’information en 2008. Les entreprises bénéficieront alors d’un bouquet de services plus complet et plus souple. Par ailleurs, dans le cadre du développement des démarches à distance, plusieurs outils sont expérimentés depuis 2006, qui doivent permettre à terme d’enrichir l’offre de services aux usagers sur Internet et via les autres canaux. Ainsi a été mis en œuvre, en 2006, un numéro unique dans l’Ain qui permet aux usagers d’accéder à l’ensemble des services de l’administration fiscale à partir d’un même numéro d’appel. Expérimenté dans trois départements (Essonne, Meurthe-et-Moselle, Loiret) depuis la fin de 2006, une nouvelle application permet aux agents de suivre et de gérer les demandes des usagers. L’expérimentation concerne les demandes initiées par les particuliers via Internet. Ces demandes sont dirigées automatiquement vers le service gestionnaire compétent, en fonction de la nature de la demande, et l’usager est tenu informé du traitement de son dossier. Par ailleurs, les agents disposent depuis 2005 d’un espace de travail personnalisé unique, le Portail Agent, qui leur offre un accès personnalisé aux applications et à la documentation fiscale. Pour les agents de la DGI et de la DGCP, un nombre important d’applications a été livré en 2005 en même temps que le Portail Agent. Les agents ont eu accès à de nouvelles bases nationales : ADONIS, contenant les données du compte fiscal des particuliers enrichi des bulletins de recoupement des tiers déclarants ; ADELIE, contenant les données du compte fiscal des professionnels ; la Base Nationale des Données Patrimoniales, BNDP. Ces bases ont contribué pour la première fois à donner une vision globale et consolidée de la situation fiscale de l’usager. A ce titre, elles ont permis de faciliter le dialogue entre l’usager et l’administration et également la mise en œuvre des accueils communs DGI/DGCP. Au-delà de ces applications transversales, de nouveaux outils métiers ont également été produits. Il s’agit en particulier d’outils décisionnels : un outil d’aide à la programmation du contrôle fiscal des particuliers a été déployé à la DGI ; un outil d’aide à la sélection des dossiers à partir des données du recouvrement contentieux est expérimenté à la DGCP.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### Année 2007
 
 Plusieurs évolutions très structurantes ont été programmées autour des applications de gestion et ont débuté en 2007. La prochaine étape majeure du programme COPERNIC correspond à la mise en œuvre des référentiels. Ces derniers regroupent d’une part le référentiel des personnes et le référentiel des occurrences fiscales. Ces référentiels constituent le cœur du nouveau système d’information. Ils centralisent et consolident de manière nationale les données associées aux personnes (état civil, éléments d’identification des entreprises) et à leurs « occurrences fiscales » (nature d’imposition IR, TH etc, ainsi que leurs éléments d’adresses). A partir de ces informations, ils attribuent un identifiant à chaque personne pour l’ensemble du système d’information et fournissent les éléments structurants du compte fiscal des usagers. La mise en place des référentiels et leur connexion aux applications de gestion doit conduire à mettre un terme aux ruptures identifiées à l’origine du programme, avec en particulier une meilleure identification des personnes et une mutualisation des données associées notamment les adresses. Les référentiels ont été mis en production à la fin de 2006. La connexion des applications à ces référentiels se fera de manière progressive. Elle a débuté dans le domaine professionnel. Une nouvelle application de gestion des données de population des professionnels est expérimentée depuis la fin de 2007. Connectée aux référentiels, elle contribue à une gestion plus souple et adaptée des entreprises et de leurs établissements. Elle se poursuivra par la connexion des applications des domaines de la fiscalité des particuliers et foncière dont la généralisation est planifiée en 2009, après une expérimentation réalisée en 2008 à partir de données réelles et sur plusieurs directions locales. Au-delà de la mise en œuvre des référentiels, plusieurs étapes majeures de transformation du système d’information sont également programmées. L’une elles concerne le domaine du recouvrement et correspond à la mise en place de l’application unique du recouvrement, RSP. Cette application couvre les fonctionnalités des cinq applications actuelles du recouvrement de la DGCP et de la DGI : REC, MEN, RAR, MEDOC et MIRIAM. Sa mise en œuvre suppose au préalable la stabilisation d’un certain nombre de briques du nouveau système d’information (les référentiels, les connexions des applications d’assiette aux référentiels). Par ailleurs, touchant à des processus extrêmement sensibles, elle requiert un niveau d’exigence élevé en matière de qualification des nouveaux processus métiers. La première livraison de RSP, dont la mise en œuvre a pris du retard, est planifiée en 2010. Elle couvre, comme prévu à l’origine, la gestion des impôts sur rôle. Il est prévu de la déployer pour la gestion des particuliers et pour la gestion de la TP des entreprises.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 45 -->
 
 ### Analyse budgétaire
 
@@ -1447,7 +1408,6 @@ L’année 2007 a été marquée par la poursuite des travaux relatifs aux réf�
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p046-t170 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1492,12 +1452,10 @@ Ces paiements, d’un montant total de 7 806,83 M€ ont concerné :
 - les dépenses de fonctionnement courantes ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 47 -->
 
 - les dépenses d’investissement immobilier et informatique, y compris l’informatique autre que Copernic et Hélios. Pour ces dépenses, la budgétisation en autorisations d’engagement porte sur des tranches fonctionnelles tandis que les consommations de crédits de paiement s’effectuent au rythme de la réception des travaux ou livrables.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1545,7 +1503,6 @@ Les dépenses de fonctionnement de l’action 01 se sont élevées à 12,32 M€
 - diverses autres dépenses de fonctionnement : achats de matériels, de services, informatique (1,52 M€).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 49 -->
 
 <!-- tableau id=p049-t150 pages=49 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1595,7 +1552,6 @@ L’écart global entre la prévision et le réalisé est de -595 ETPT. Cette é
 - pour les services des impôts des entreprises (SIE), les inspections de contrôle et d’expertise (ICE) les brigades départementales de vérification (BDV) et les conservations de hypothèques, à une consommation de 26 463 ETPT pour une prévision de 26 856, soit -393 ETPT.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 L’action 02 a mobilisé 24,15% (pour 23,30% prévus) des crédits de personnels exécutés en 2007 sur le programme 156. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1633,7 +1589,6 @@ Le montant des recettes sur fonds de concours et attributions de produits était
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 51 -->
 
 Aucun crédit d’investissement n’avait été budgété en 2007 sur l’action 02, la direction générale des impôts n’étant alors pas en mesure de déterminer la part immobilisable (qui s’est élevée en gestion à 2,00 M€ en AE et 0,78 M€ en CP) des dépenses de fonctionnement de la DNEF et des DIRCOFI, et des dépenses informatiques de centrale relevant de cette action. Par ailleurs, un engagement de la direction générale de la comptabilité publique (0,01 M€ en AE) a été imputé par erreur sur cette action au lieu de l’action soutien 09-02.
 
@@ -1686,7 +1641,6 @@ Outre les coûts (titre 2 et hors titre 2) des DIRCOFI, de la DNEF et les remise
 L’écart global entre la prévision et le réalisé est de -1 410 ETPT. En 2007, s’agissant du réseau de la DGCP, la ventilation par fonctions de cette évolution a été la suivante :
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p052-t117 pages=52 -->
 |  | Prévision ETPT | Réalisé ETPT |
@@ -1727,7 +1681,6 @@ Les dépenses de fonctionnement de l’action 03 se sont élevées à 106,11 M�
 - dépenses de la direction nationale des vérifications de situations fiscales (DNVSF), du SCN Centre impôts service (CIS) et du service de la documentation nationale du cadastre (SDNC) : l’écart constaté de -1,80 M€ en AE et -2,00 M€ en CP résulte d’erreurs d’imputation, les services ayant exécuté une partie de ces dépenses sur l’action soutien 09-02 ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 53 -->
 
 - des dépenses de +39,85 M€ en AE et +33,76 M€ en CP, non budgétées sur l’action 03, ont été exécutées par les bureaux d’administration centrale chargés de l’informatique, pour des projets liés à la télé-déclaration (et donc à la fiscalité des particuliers et à la fiscalité directe locale). Il s’agit, en crédits de paiement, d’assistance à la maîtrise d’œuvre et d’autres sous-traitances (27,13 M€), d’entretien des matériels informatiques (1,86 M€), d’achat et maintenance des logiciels (2,95M€), et de divers achats de services ou d’études (1,93 M€) et autres dépenses et remboursements (-0,10M€) ;
 
@@ -1771,7 +1724,6 @@ Outre les coûts (titre 2 et hors titre 2) de la direction nationale des vérifi
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p054-t145 pages=54 -->
 - **Titre** : EFFECTIFS
@@ -1824,7 +1776,6 @@ L’écart global entre la prévision et le réalisé est de +424 ETPT. Cet éca
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 55 -->
 
 L’action 05 a mobilisé 7,42% (pour 7,11% prévus) des crédits de personnels exécutés en 2007 sur le programme 156. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1860,7 +1811,6 @@ Le montant des recettes sur fonds de concours et attributions de produits était
 Aucun crédit d’investissement n’avait été inscrit sur l’action 05 en PLF 2007. L’exécution laisse apparaître +0,78 M€ en AE et  +0,01 M€ en CP. Il s’agit d’erreurs d’imputation pour des dépenses relevant de l’action soutien 09-02.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p056-t147 pages=56 -->
 - **Titre** : ACTION n° 06 : Gestion des pensions
@@ -1917,7 +1867,6 @@ Les dépenses de fonctionnement sur l’action 06 ont été de 4,72 M€ en AE e
 - des économies ont été réalisées sur les crédits de fonctionnement du service des pensions, soit -0,56 M€ en AE et -0,33 M€ en CP, sur lesquelles 0,12 M€ en AE et 0,10 M€ en CP ont été redéployés en gestion vers l’investissement informatique de ce service.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 57 -->
 
 <!-- tableau id=p057-t150 pages=57 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1972,7 +1921,6 @@ L’écart global entre la prévision et le réalisé est de -26 ETPT. Pour les 
 - nombre de dépenses payées du secteur public local :
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - dépenses de paye : 41 060 000, soit une hausse de 2% ;
 
@@ -2014,7 +1962,6 @@ Le montant des recettes sur fonds de concours et attributions de produits était
 - une augmentation (+0,46M€) des recettes provenant de la rémunération pour services rendus par les services déconcentrés du Trésor public au titre de la mise en place d'une procédure spécifique de débit d'office pour le recouvrement des prêts accordés aux collectivités locales et établissements publics locaux par des organismes bancaires, d'une part, et de la diffusion d'information par voie télématique et serveur vocal auprès d'usagers extérieurs à l'administration d'autre part.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 59 -->
 
 <!-- tableau id=p059-t175 pages=59 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2062,7 +2009,6 @@ Flux d’activité significatifs en 2007 (les données citées en PLF 2007étaie
 - nombre de comptes des clientèles titulaires d’un compte DFT : 35 620, contre 26 840 en 2005 et 35 070 en 2006, l’augmentation de 2006 étant en grande partie intervenue sous l’effet d’une mise à jour des comptes ouverts au nom des établissements publics locaux d’enseignement (passage de comptes de groupements à des comptes individualisés par EPLE). L’action 08 a mobilisé 1,01% (pour 1,09% prévus) des crédits de personnels exécutés en 2007 sur le programme 156.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2100,7 +2046,6 @@ Sous-action 02 Soutien autre que Copernic L’écart global entre la prévision 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 61 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2134,7 +2079,6 @@ Les dépenses totales de cette sous-action ont été en 2007 de 941,35 M€ en A
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Soit :
 
@@ -2170,7 +2114,6 @@ Soit :
 - un effet de rationalisation de la dépense : la réalisation d’économies de gestion Les directions générales se sont efforcées de rationaliser leurs coûts de fonctionnement. La DGI a même formalisé cette démarche en s’est engageant sur un programme « dépenser mieux » qui vise, tout en maintenant un haut niveau d’accomplissement des missions, à réaliser des économies de fonctionnement et à les redéployer sur des dépenses jugées prioritaires. La diminution des dépenses de fonctionnement, concomitante à la hausse des dépenses d’investissement, signifie clairement que les services de la DGI ont pleinement mis en œuvre le principe de fongibilité afin de redéployer les crédits sur l’investissement et permettre ainsi de réaliser des opérations immobilières.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 63 -->
 
 Par ailleurs, la différence du niveau de consommation entre les AE et les CP s’explique par la nécessité, pour les opérations pluriannuelles et notamment les baux, de procéder à l’engagement de l’ensemble des crédits et non plus seulement de ceux qui correspondent à la tranche annuelle.
 
@@ -2203,7 +2146,6 @@ Les dépenses d’investissement totales de cette sous-action ont été en 2007 
 - matériel classés « investissement » : la part de ces dépenses en CP a été inférieure de -21,38 M€ à la prévision. 2- Pour la DGI, il a été consommé 114,84 M€ en AE et 117,03 M€ en CP, soit un écart avec la prévision de +35,29 M€ en AE et +55,04 M€ en CP.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Ces écarts résultent des choix opérés par les directions. En effet, le choix final de l’utilisation des crédits délégués aux directions (dans le cadre des dotations globales de fonctionnement) incombe à celles-ci, qui ont la possibilité d’optimiser ces crédits et de les consacrer aux actions qu’elles jugent prioritaires : les services de la DGI ont ainsi mis en œuvre le principe de fongibilité afin de redéployer des crédits sur l’investissement et réaliser des opérations immobilières. Les dépenses hors Copernic concernent des investissements immobiliers (77,38 M€), des investissements informatiques (27,18M€), des achats de mobiliers et de matériel de bureau (2,86 M€) et diverses immobilisations corporelles et autres matériels techniques (9,61 M€). 3- +2,40 M€ en AE et +11,29 M€ en CP correspondent aux dépenses d’investissement d’un budget opérationnel abondé par des crédits de la DGI et de la DGCP, et consacré à des opérations immobilières communes menées par la direction du personnel et de l’adaptation de l’environnement professionnel (DPAEP) pour le compte des deux directions générales. 4- Les engagements de la DGCP et de la DGI, budgétés en fonctionnement mais réimputés en investissement au niveau comptable en raison de leurs caractéristiques, ont représenté +48,09 M€ en AE.
 
@@ -2222,7 +2164,6 @@ Le montant des recettes sur fonds de concours et attributions de produits était
 Aucune dépense d’intervention n’a été exécutée en 2007, bien que la DGI eût budgété en PLF 2007 une subvention à la collectivité territoriale de Mayotte à hauteur 0,08 M€ en AE et en CP. Cette subvention, en application de la loi du 11 juillet 2001 (article 1er, alinéa 65) relative à Mayotte qui dispose qu’à compter du 1er janvier 2002, l’Etat prend progressivement en charges les dépenses de personnel, de matériel, de loyers de fonctionnement et d’équipement des services qui relèvent de sa compétence, visait à rembourser à cette collectivité le coût des missions régaliennes exercées par les services locaux des impôts. En 2007,a été effectuée une délégation de crédits au Préfet de Mayotte en remplacement de cette subvention.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local ANALYSE DES COÛTS Programme n° 156 65 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2325,7 +2266,6 @@ REFORME DE L’ETAT
 REFORME DE L’ETAT
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p066-t168 pages=66 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -2368,7 +2308,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local ANALYSE DES COÛTS Programme n° 156 67 -->
 
 Elle concerne en premier lieu, les dépenses correspondant à des fonctions transversales qui participent indirectement à la mise en œuvre de l’ensemble des actions. Il s’agit concrètement des fonctions d’état-major et de pilotage transversal des services, des fonctions d’audits et de contrôles internes, de gestion des ressources humaines, de gestion des moyens et de la logistique, et de toutes autres fonctions transversales de nature voisine, dont l’exercice ne relève pas directement des actions de politique publique conduites par les réseaux de la DGI et de la DGCP. En second lieu, cette action regroupe l’ensemble des dépenses indivises mises en œuvre dans les réseaux de la DGI et de la DGCP sur les titres 3 et 5, qu’il s’agisse de dépenses liées aux locaux, au fonctionnement des services, aux frais de justice ou aux dépenses informatiques. Les possibilités d’affectation directe des dépenses en cause sur une seule action de politique étant par construction limitées dans de tels réseaux, les dépenses indivises représentent de ce fait une part importante des moyens des titres 3 et 5 du programme. Dès lors, et afin d’assurer toute la lisibilité et la transparence requises, ces dépenses font l’objet d’une identification spécifique par le biais d’une sous-action, leur ventilation analytique étant assurée en comptabilité d’analyse des coûts. L’action inclut enfin les crédits du programme COPERNIC, commun à la DGI et la DGCP, transversal aux trois premières actions du programme relatives à la fiscalité et qui a pour objectif de faire évoluer les systèmes d’information fiscaux de ces deux directions vers un nouveau système unique, décloisonné et partagé, centré sur l’usager via la mise en place du compte fiscal, pour les particuliers comme pour les entreprises. Les dépenses des personnels exerçant des fonctions transversales de soutien au sein du programme « Gestion fiscale et financière de l’Etat et du secteur public local» sont ventilées au prorata des effectifs constatés en 2007 sur les différentes actions, tant en ce qui concerne le réseau de la DGCP, que celui de la DGI. Les dépenses indivises du réseau de la DGCP font l'objet de différents modes de ventilation selon leur nature :
 
@@ -2394,7 +2333,6 @@ A l’analyse, il apparaît que la prévision effectuée en PLF 2007 après vent
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p068-t113 pages=68 -->
 |  |  |
@@ -2410,7 +2348,6 @@ Pour sa mise en œuvre le  programme reçoit le soutien du programme « Conduite
 L’analyse des écarts et des résultats des opérations de déversement correspondant au programme « Conduite et pilotage des politiques économiques, financières et industrielles » est détaillée sur ledit programme. Il peut par ailleurs être observé que les ventilations croisées des dépenses soutien ou polyvalents entre les programmes politique ou soutien au prorata des ressources affectées à la réalisation de chaque action parait pertinente et que les écarts constatés dans le compte-rendu de la CAC s’expliquent en gestion mais ne sont pas imputables à des évolutions des modalités de déversements.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2007 Gestion fiscale et financière de l’État et du secteur public local ANALYSE DES COÛTS Programme n° 156 69 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2449,7 +2386,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 - en coûts directement rattachés : l’ensemble charges décaissées, relatives aux achats, aux prestations, aux charges de personnel et aux transferts, compte tenu de la réimputation des personnels polyvalents comptabilisés, en gestion, sur les actions 98 et 99, ainsi que les charges non décaissées en fin d’exercice (charges à payer, dotations aux amortissements, charges d’utilisation de l’immobilier et dotations aux provisions) déduction faite des produits d’intervention ainsi que des reprises sur provisions et dépréciations ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 ANALYSE DES COÛTS PLR 2007 -->
 
 - en coûts complets : le coût des fonctions soutien déversées sur le programme selon les modalités précisées dans la présentation de l’analyse des coûts du programme « Conduite et pilotage des politiques économique, financière et industrielle » ainsi que le coût de soutien des personnels de la DGDDI participant au programme, versés depuis le programme « Régulation et sécurisation des échanges des biens et services » ;
 
@@ -2470,7 +2406,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 # PROGRAMME 218
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 73 -->
 
 ### PROGRAMME 218
 
@@ -2490,7 +2425,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 <!-- /sommaire -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2529,7 +2463,6 @@ Le programme « conduite et pilotage des politiques économique et financière �
 - poursuite des travaux de l’agence centrale des achats au bénéfice des directions et services des ministères économique et financier et premières réalisations au plan interministériel ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle RAPPORT ANNUEL DE PERFORMANCES Programme n° 218 75 -->
 
 - forte implication de l’Inspection générale des finances dans la réalisation des travaux liés à la Révision Générale des Politiques Publiques ;
 
@@ -2568,7 +2501,6 @@ Le programme « conduite et pilotage des politiques économique et financière �
 - INDICATEUR 5.3 : Effectifs affectés à la gestion des ressources humaines rapportés aux effectifs gérés et à la gestion des fonctions logistiques rapportés à l’effectif total.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2619,7 +2551,6 @@ Le programme « conduite et pilotage des politiques économique et financière �
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle CRÉDITS DU PROGRAMME Programme n° 218 77 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2662,7 +2593,6 @@ Le programme « conduite et pilotage des politiques économique et financière �
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2682,7 +2612,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle CRÉDITS DU PROGRAMME Programme n° 218 79 -->
 
 <!-- tableau id=p079-t237 pages=79 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2715,7 +2644,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p080-t237 pages=80 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2728,7 +2656,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle CRÉDITS DU PROGRAMME Programme n° 218 81 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2771,7 +2698,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p082-t137 pages=82 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -2827,7 +2753,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle CRÉDITS DU PROGRAMME Programme n° 218 83 -->
 
 <!-- tableau id=p083-t137 pages=83 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -2846,7 +2771,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2876,7 +2800,6 @@ Action n°04 (2,48%)
 Action n°05 (47,78%)
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 218 85 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2915,7 +2838,6 @@ Placé sous la responsabilité du directeur des personnels et de l’adaptation 
 - Actions innovantes.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -2930,7 +2852,6 @@ ACTION n° 04 : Contribution au respect du droit et à la sécurité juridique
 ACTION n° 05 : Prestations d’appui et support
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 87 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2974,7 +2895,6 @@ Les résultats sont issus de l’observatoire interne, par sondage réalisé tou
 Les résultats des indicateurs rattachés à cet objectif sont supérieurs aux prévisions pour le premier indicateur et en dessous pour le second. En ce qui concerne l’indicateur 1.1, les résultats sont très satisfaisants. Compte tenu de la limitation de la communication gouvernementale et ministérielle en période électorale, la cible 2007 avait été fixée initialement au même niveau que la cible 2006 (51,25%). Après publication du résultat 2006 (53,34%), marquée par la forte notoriété des actions menées sur certains sujets ponctuels (ouverture du capital d’EDF et de GDF en particulier) elle a été réajustée à 52%, tout en restant en retrait de ce résultat. Si le résultat du sondage de mars
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 2007 est conforme à cette prévision avec un taux de 51,31%, les actions menées au cours du second semestre 2007 sur les nouvelles mesures « phare » annoncées lors de la campagne électorale (mesures issues de la loi « travail, emploi et pouvoir d’achat », fusion ANPE et UNEDIC, mesures liées à l’impôt, visibilité des actions de modernisation de l’Etat) ont bénéficié d’une très forte notoriété auprès du grand public. En conséquence, le résultat des sondages de novembre 2007 s’établit en moyenne à 56,24%, soit 56,95% concernant les mesures portées par le ministère de l’économie, de l’industrie et de l’emploi (MEIE) et 55,53% pour les mesures portées par le ministère du budget, des comptes publics et la fonction publique (MBCPFP). En ce qui concerne l’indicateur 1.2, les résultats sont inférieurs aux prévisions. Après les fortes poussées observées lors des sondages de l’automne 2005 et du printemps 2006 lors de la mise en œuvre de la démarche de modernisation du MINEFI, la cible 2007 avait été corrigée à 63%, en légère progression par rapport au résultat 2006 (62,5% suivant la nouvelle méthode), marquant ainsi un palier que seul un accompagnement fort en communication devait permettre d’atteindre. Le résultat 2007 s’établit à 57%, très en deçà de la cible fixée. Les réorganisations de services lancées en 2007 au sein des deux ministères, notamment la fusion entre la direction générale des impôts (DGI) et la direction générale de la comptabilité publique (DGCP) au sein de la direction générale des finances publiques (DGFiP), ont affecté les résultats de l’enquête car les actions de communication destinées à en assurer l’accompagnement n’avaient pas encore produit tous leurs effets, sans toutefois remettre en cause l’adhésion des agents des deux ministères à la démarche. OBJECTIF n° 2 : Améliorer la qualité des prestations de conseil et d’audit
 
@@ -3003,7 +2923,6 @@ Commentaires techniques : La mesure de la satisfaction s’appuie sur un disposi
 Commentaires techniques : Compte tenu des résultats 2006, le mode de calcul a été revu. En 2007, ne sont prises en compte que les notes « 3 » et non plus « 2 » et « 3 ».
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 89 -->
 
 ### INDICATEUR 2.3 : Taux de satisfaction des structures clientes sur les consultations juridiques, tant sur le fond et la forme que sur les délais de traitement.
 
@@ -3020,7 +2939,6 @@ Commentaires techniques : Un carton-réponse est annexé à chaque consultation 
 La qualité des prestations des services dispensées par le programme constitue un élément important de la performance spécifique du programme mais également de l’ensemble des programmes bénéficiaires de ces prestations et présente de fait un enjeu important pour la performance globale des ministères économique et financier. Indicateur 2.1 de l’IGF: Compte tenu de l’activité de l’inspection générale des finances, on peut considérer que l’objectif de l’indicateur est atteint et qu’il convient pour l’avenir de maintenir ce haut niveau de satisfaction des commanditaires. Indicateur 2.2 du CGEFI : L’activité de contrôle a donné lieu à 26 fiches concernant 18 missions de contrôle (75% des missions de contrôle). Aucune fiche n’a été retournée concernant les fonctions d’inspection des CCI et CMA et de conseil. La fonction d’audit a suscité 2 fiches. Le taux obtenu de 76,9% (77%) excède la prévision de 75% et laisse apparaître une marge de progrès. Compte tenu de la diversité des organismes contrôlés par le service, la cotation en 1, 2, 3 s’avère difficile à utiliser et à analyser. Le service fera évoluer le dispositif de cotation pour le PAP 2009, et appliquera cette modification dès le RAP 2008. Indicateur 2.3 de la DAJ : La cible 2007, fixée à 87%, n’est pas atteinte à un point près. Toutefois, la satisfaction des partenaires de la DAJ au 4ème trimestre atteint 91% et dépasse largement cette cible. Une réflexion interne sur l’évolution du périmètre de l’indicateur est en cours. En effet, il ne prend en compte qu’une partie de la mission de conseil juridique de la DAJ. Les réponses faites par courriel à des demandes de consultation ne sont pas prises en compte dans le calcul de l’indicateur, alors que cette modalité de consultation représente désormais la majorité de l’activité de consultation de la DAJ.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### OBJECTIF n° 3 : Mettre en oeuvre une gestion personnalisée des ressources humaines
 
@@ -3059,7 +2977,6 @@ Commentaires techniques : Cet indicateur doit permettre  de mesurer les efforts 
 La gestion personnalisée des ressources humaines vise à donner à chaque agent les moyens d’adapter ses compétences à l’évolution de ses fonctions par la formation, d’exprimer ses aspirations professionnelles et d’avoir une meilleure lisibilité sur ses perspectives d’évolution professionnelle au moyen de l’entretien notation-évaluation. L’entretien annuel est un élément important de la gestion plus individualisée de la gestion des ressources humaines. Une  première approche des agents suivant le moins de formation ayant montré que la catégorie C était la plus touchée, le ministère s’est engagé depuis 2004 dans des actions afin d’améliorer le taux de formation des agents de catégorie C. L’objectif est de mieux ancrer la formation continue, notamment des agents C, dans la gestion RH et la culture des services, dans un contexte d’accélération de l’évolution des métiers et de leurs conditions d’exercice, nécessitant l’adaptation en continue des compétences. En ce qui concerne l’indicateur 3.1, la prévision 2007 avait été modifiée (75% au lieu de 82%) afin de tenir compte de décalage des entretiens d’évaluation-notation au-delà du 1er trimestre 2007, en raison, notamment, de la mise en œuvre de nouveaux systèmes d’information des ressources humaines (SIRH) dans plusieurs directions. Le ratio réalisé en 2007 à partir des entretiens d’évaluation conduits au titre de l’année 2006 s’établit à 69,4%. Ce retrait par rapport à la prévision (75%) s’explique notamment par le fait que, si les entretiens des agents ont en règle générale pu se tenir avant le 31 mars, ceux des cadres, qui composent une part importante de l’effectif, ont du être majoritairement décalés au 2ème trimestre 2007. En ce qui concerne l’indicateur 3.2, les forts taux de réalisation en 2005 et 2006 étaient liés à la mise en œuvre de dispositifs de formation de masse en réponse à des besoins induits par les réformes telles que la LOLF ou l’évaluation-notation. Malgré l’absence de tels dispositifs en 2007, le taux ne baisse que de 1,4 point ce qui témoigne des efforts soutenus des directions (par exemple la DGI avec la mise en œuvre d’actions de formation à la déontologie) pour proposer des actions de formation au plus grand nombre d’agents et réduire ainsi le nombre de ceux qui n’ont pas bénéficié de formation au cours des trois dernières années. OBJECTIF n° 4 : Développer l’accès des agents du Minéfi à une solution de restauration collective
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 91 -->
 
 ### INDICATEUR 4.1 : Part des agents du Minéfi ayant accès à une solution de restauration collective.
 
@@ -3080,7 +2997,6 @@ Commentaires techniques : Cet indicateur est calculé par la mise en rapport :
 En matière d’action sociale menée au profit des agents des ministères économique et financier, le développement de l’accès à la restauration collective, à des tarifs harmonisés, constitue une priorité à laquelle sont consacrés des moyens importants. Elle constitue ainsi le premier poste budgétaire de l’action sociale (environ 30%). Chaque année, environ 10 millions de repas sont servis aux agents dans quelque 1 000 structures de restauration collective relevant de la responsabilité des ministères pour un tiers d’entre elles, et subventionnées pour les autres. L’objectif fixé a été dépassé puisqu’au 31 décembre 2007, près de 75% des agents des ministères économique et financier ont accès à la restauration collective. Au cours de l’année 2007, tout a été mis en œuvre pour favoriser l’accès des agents, et particulièrement ceux qui sont concernés par la réorganisation des services, à une structure de restauration collective de qualité. Comme l’an passé, une étude de satisfaction concernant les structures de restauration collective a été conduite. Cette étude, qui porte sur une base plus étroite que l’an passé (environ 1 million de repas soit 10% des repas consommés), fait apparaître un taux de satisfaction de 86%.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### OBJECTIF n° 5 : Maîtriser le coût des fonctions support
 
@@ -3128,7 +3044,6 @@ Commentaires techniques :
 - au dénominateur : le nombre d’agents gérés (unité de compte : en effectifs physiques).
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 93 -->
 
 Sur cette base, une enquête a été lancée en août 2006 au sein du ministère, qui a permis de faire ressortir un résultat de 2,7%. En second lieu, la méthodologie de l’indicateur commun a été aménagée en 2007 (cf. annexe 12 bis de la circulaire 1BLF-07-1806 du budget du 3 juillet 2007), en prenant en compte les effectifs gérants en équivalent temps plein (ETP) et non plus en effectifs physiques. Le nouvel indicateur comprend :
 
@@ -3143,7 +3058,6 @@ Sur cette base, une enquête a été lancée en août 2006 au sein du ministère
 Cet objectif répond à la volonté d’optimiser les résultats, au niveau économique, social et environnemental, des activités de gestion des moyens. Les leviers d’action identifiés pour contribuer à la réalisation de cet objectif reposent notamment sur la globalisation des achats et la professionnalisation des fonctions support. Les résultats de l’indicateur 5.1 « gains réalisés par la globalisation des achats » dépassent largement l’objectif fixé à l’issue du 1er audit. L’essentiel des gains, soit 71,2%, proviennent du domaine informatique et télécom. Si le contexte économique s’est révélé favorable dans ce domaine sur la période concernée (tendance baissière des prix), il convient de souligner qu’une grande partie de ces gains n’aurait pas été obtenue sans la globalisation des achats et les plans d’optimisation et de rationalisation mis en œuvre par l’agence. Les secteurs de l’affranchissement et des impressions, d’une part, et des fournitures générales, d’autre part, viennent ensuite avec plus de 12% des gains obtenus pour chacun. L’indicateur 5.2 du PAP 2007 libellé « dépenses de fonctionnement du plateau technique de base par agent » abandonné dans le PAP 2008, n’a pas été calculé pour 2007. En effet son élaboration aurait nécessité la mise en œuvre d’une enquête lourde auprès des directions, adaptée aux évolutions de périmètres ministériels. Par ailleurs, la prise en compte des loyers budgétaires aurait entraîné une évolution trop sensible du résultat interdisant toute comparaison avec la série antérieure. En revanche, des indicateurs immobiliers plus précis et recentrés sur le périmètre du programme figurent dans la partie JPE du PAP 2008 en remplacement de cet indicateur. En ce qui concerne le sous-indicateur 5.3 « effectifs affectés à la gestion des fonctions RH rapportés aux effectifs gérés », le taux d’efficience de la fonction RH a connu en 2007 une amélioration très significative, en baisse de 0,4 point par rapport à l’année précédente. Plusieurs chantiers importants actuellement conduits pour professionnaliser et moderniser la fonction RH au sein des ministères peuvent expliquer ce résultat : déploiement progressif des nouveaux systèmes d’information des ressources humaines (SIRH), élaboration de nouveaux outils pour valoriser les compétences et les parcours professionnels des agents, montée en puissance de la GPEEC, généralisation de dispositifs d’accompagnement de la mobilité interne et externe. Le sous-indicateur afférent à la gestion des fonctions logistiques s’élève pour 2007 à 2,58% pour l’ensemble des ministères par rapport à une cible 2007 fixée à 2,40%, qui avait insuffisamment pris en compte la situation de l’administration centrale (7,7%), qui assure le soutien d’un nombre important d’implantations accueillant les directions et services des ministères économique et financier. Ce sous-indicateur témoigne, pour 2007, d’une légère amélioration par rapport aux résultats obtenus en 2006, avec un ratio en progrès de 0,03 point.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Enfin, au titre de l’objectif « maîtriser le coût des fonctions support », un indicateur de ratio d’efficience bureautique de niveau ministériel a également  été inscrit dans le PAP 2008 afin de pouvoir, à terme, réaliser des comparaisons interministérielles conformément aux préconisations des circulaires de la direction du budget. Une première évaluation du ratio a été effectuée pour les dépenses de l’année 2006 au cours du 3ème trimestre 2007, et les résultats consolidés ont conduit à un ratio global de 649 €/poste. L’exercice renouvelé sur  les dépenses 2007 donne un résultat de 602 €/poste. Les principaux éléments observés dans le calcul de ce ratio sont :
 
@@ -3156,7 +3070,6 @@ Enfin, au titre de l’objectif « maîtriser le coût des fonctions support »,
 - un réseau d’assistance aux utilisateurs bien structuré et organisé, et dont le dimensionnement, notamment dans les grandes directions, se situe dans les références externes fournies dans le cadre de l’audit de modernisation. L’analyse de cette baisse entre 2006 et 2007 (649 € en 2006 et 602 € en 2007) nécessite une analyse approfondie. Il s’agit de vérifier si ces diminutions portent le signe d’éléments structurels reproductibles, ou s’ils ne sont que strictement conjoncturels et liés au rythme de renouvellement des équipements et des solutions d’impression. Cette analyse sera précisée dans le PAP 2009.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 218 95 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3195,7 +3108,6 @@ Une opération de fongibilité asymétrique (non prise en compte dans les soldes
 - la prise en compte dans la subvention versée à l'association touristique, sportive et culturelle des administrations financières (ATSCAF) de la masse salariale des agents qui ont été placés en détachement auprès de cette association depuis le 1er février 2007 et qui sont, depuis cette date, rémunérés directement par l’ATSCAF, pour 1 789 045 euros.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p096-t143 pages=96 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -3242,7 +3154,6 @@ Le plafond d’emplois du programme s’élevait en 2007 à 5 193 équivalents t
 La structure des effectifs du programme « Conduite et pilotage des politiques économique, financière et industrielle » se caractérise par une forte proportion d’agents des catégories B et C (62,9% des effectifs) et par une grande hétérogénéité des actions qui la composent : -hétérogénéité par la taille : les actions 1 et 5 représentent  82% des effectifs, respectivement 43% pour l’action 1 et 39% pour l’action 5 ; -hétérogénéité dans leur structure : action n° 01 et 05 : les catégories B et C sont majoritaires, respectivement 35,85% de B et 31 ,90% de C pour l’action 01 et 30% de B et 48,05% de C pour l’action 05.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 218 97 -->
 
 action n°02 : cette action se caractérise par une forte proportion de catégorie A+ : 69,94% action n°03 : dans cette action, le poids des différentes catégories est à peu près équivalent : 35,11% pour les  A, 22,77% pour les B et 24,30% pour les C. action n° 04 : dans cette action la catégorie A est largement représentée : 36,82%. Pour l’année 2007, les flux d’effectifs sont retracés dans les tableaux ci-après.
 
@@ -3283,7 +3194,6 @@ Les dates moyennes d’entrée sont estimées au mois de juin pour les agents de
 Le solde entrées/sorties s’établit donc à – 105 ETP en 2007.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -3319,7 +3229,6 @@ Une enveloppe de 4,7 M€ avait été allouée au titre des mesures catégoriell
 - la prise en considération de la performance par un intéressement lié aux résultats, - les mesures catégorielles du protocole d’accord du 25 janvier 2006 sur l’amélioration des carrières dans la Fonction publique. Le montant total des dépenses s’élève à 5 696 765 €. Le surcoût des mesures catégorielles s’explique en partie par le décalage sur l’année 2007 (1er semestre) de la mise en œuvre des mesures relatives au reclassement des bénéficiaires du protocole « Jacob ».
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 218 99 -->
 
 ### GLISSEMENT – VIEILLESSE – TECHNICITE
 
@@ -3362,14 +3271,12 @@ Les crédits du titre 2 permettent la mise en œuvre de prestations interminist�
 L’action sociale des ministères économique et financier est mise en œuvre dans le cadre d’une politique ministérielle, s’adressant à l’ensemble des agents, quel que soit leur programme de rattachement. Elle est animée et conduite par la direction des personnels et de l’adaptation à l’environnement professionnel. Les crédits qui lui sont consacrés sont inscrits au sein du programme « Conduite et pilotage des politiques économique et financière ». Pour la partie concernant le titre 2, ces crédits sont destinés au paiement de prestations sociales telles que :
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - les aides pécuniaires (secours non remboursables) attribuées aux agents confrontés à un ou des événements ayant pour conséquence de déstabiliser gravement leur budget. A ce titre, en 2007, 2,75 M€ ont bénéficié à 2 233 agents pour un montant moyen de 1 229 euros.
 
 - les subventions interministérielles pour séjours d’enfants : 0,4 M€ de dépenses en 2007 (colonies de vacances, centres de loisirs, séjours linguistiques notamment, hors séjours en centres de vacances, centres aérés et résidences de vacances proposés par les services d’action sociale des ministères économique et financier). Il s’agit d’une prestation interministérielle à réglementation commune sous plafond de ressources mais comportant des critères d’attribution propres à chaque ministère. En 2007, 7 557 agents ont bénéficié de cette mesure pour un total de 78 107 journées subventionnées.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 218 101 -->
 
 <!-- tableau id=p101-t174 pages=101 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3402,7 +3309,6 @@ La somme de 85 449 227 € indiquée dans le tableau ci-dessus correspond aux au
 - d’autre part, les AE engagées sur années antérieures (b), pour 44 142 743 € : parmi ces AE, celles qui n’ont pas donné lieu à paiement et consommations de CP en 2007 ont, sauf désengagement ayant fait l’objet d’annulation pure et simple (2 897 365 €), été de nouveau reportées sur 2008. Pour une meilleure compréhension du tableau seule la somme de 44 142 743 € devrait apparaître et conduire à un montant total d’engagements réalisés au 31/12/2007 de 809 712 496 €. En effet, le montant des AE affectées non engagées sur années antérieures, correspondant au (a) ci-dessus, fait partie intégrante des reports et est de ce fait déjà intégré dans le montant des AE ouvertes en 2007.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### Autorisations d’engagement demandées au titre du PLF 2007
 
@@ -3417,7 +3323,6 @@ Dans la mesure où :
 A ce montant de 71 979 536 €, il conviendrait d’ajouter la somme de 80 408 817 € correspondant aux AE affectées et non engagées qui basculent de 2007 sur 2008 pour obtenir le véritable montant des AE non couvertes par des paiements au 31/12/2007, soit 152 388 353 €.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 218 103 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3452,7 +3357,6 @@ Les opérations conduites en 2007 dans le cadre des actions innovantes se sont �
 - des paiements relatifs au nouveau système informatique de TRACFIN dont la refonte avait été lancée en 2006 à hauteur de 0,42 M€, - des dépenses concernant le système informatique de l’agence France Trésor, pour 0,26 M€, et d’autres projets informatiques divers initiés antérieurement (0,24 M€). Ces trois éléments font ressortir une consommation totale de 0,92 M€ qui, compte tenu de la nature des dépenses, a été imputée en dépense d’investissement (titre 5). Les autres crédits de paiement consommés sur le titre 3 en 2007 s’élèvent à 0,89 M€ et correspondent à des dépenses de moindre importance financière (coût unitaire inférieur à 0,1 M€). Analyse des écarts La dotation LFI 2007 était de 6,2 M€ en AE et CP. L’écart constaté en exécution s’explique par la durée d’instruction et la durée de réalisation de certains projets. De ce fait, les crédits disponibles ont été partiellement redéployés dans le cadre de la fongibilité au sein du programme 218 (2,1 M€ en AE et 0,65 M€ en CP).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### CRÉDITS RELATIFS À L’ACTION SOCIALE ET HYGIÈNE ET SÉCURITÉ (- 7,15 M€ EN AE ET - 10,34 M€ EN CP)
 
@@ -3477,7 +3381,6 @@ Les dépenses d’action sociale, qui se sont élevées en 2007 à 104,93 M€ e
 - comités d’hygiène et sécurité : les dépenses 2007 s’élèvent à 16,77 M€ en AE et 16,27 M€ en CP. Les différences avec la prévision (19,04 M€ en AE=CP), soit 1,82 M€ en AE et 2,12 M€ en CP, résultent de l’exécution de certaines dépense en titre 5 et de transferts (0,13 M€ en AE=CP) réalisés au sein du programme ou vers d’autres programmes pour le cofinancement d’opérations en matière d’hygiène et sécurité, la prévision révisée sur le titre 3 s’établissant à 17,22 M€ en AE et 16,92 M€ en CP ;
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 218 105 -->
 
 - prévention médicale : l’exécution 2007 s’élève à 1,04 M€ en AE et 0,77 M€ en CP pour une prévision de 0,97 M€ (AE=CP), l’écart s’expliquant par la passation d’un nouveau marché d’achat de matériel médical qui a conduit à un engagement d’AE sur la durée totale du marché (soit deux ans).
 
@@ -3510,7 +3413,6 @@ La prévision avait été établie à 4,26 M€ en AE et 5,10 M€ en CP. Les d�
 - les centres de vacances de Bréhat (1 M€ en CP) et de Soulac (1,4 M€ en AE et 0,6 M€ en CP). L’écart par rapport à la prévision s’explique en AE et en CP par le report ou le retard d’opérations. b) Crédits relatifs à l’action en faveur de l’hygiène et la sécurité / prévention médicale (1,82 M€ en AE et 2,12 M€ en CP) Les dépenses se sont élevées à 1,82 M€ en AE et 2,12 M€ en CP, alors qu’aucune dotation n’avait été inscrite initialement à ce titre. L’écart s’explique par des dépenses imputées au niveau local en titre 5, en raison notamment des règles d’imputation comptable, alors qu’elles avaient été prévues en titre 3.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p106-t149 pages=106 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -3553,7 +3455,6 @@ Le total des engagements de 2007 en titre 7, soit 386 300 €, relève des « Pr
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 218 107 -->
 
 Les crédits gérés par le service de la communication sur l’action 03 correspondent, d’une part, au financement des actions de communication, pour plus de 97 % des AE et des CP consommés et, d’autre part, aux dépenses de fonctionnement courant des équipes CRICOM en région (hébergement, fournitures et services, déplacements temporaires). Les dépenses de fonctionnement courant du SIRCOM, en administration centrale, sont gérées par la DPAEP et imputées sur l’action 05 « prestations d’appui et de support ». Les crédits ouverts par la loi de finances initiale 2007 tenaient compte de l’obligation de limitation de la communication gouvernementale et ministérielle induite par la tenue d’élections nationales au cours du premier semestre ; ils permettaient ainsi l’engagement de nouvelles campagnes de communication au cours du second semestre, tout en prévoyant un décalage de paiement sur l’année 2008. Concernant les AE, l’exécution 2007 s’élève à 12,86 M€, en retrait par rapport à la prévision initiale de 13,43 M€ (fonds de concours compris), la réserve électorale du premier semestre ayant limité les actions de communication ministérielle plus fortement que prévu. En revanche, la consommation de CP s’établit à 12,15 M€, montant supérieur de 1,66 M€ à la prévision de 10,49 M€ (fonds de concours compris). Cette différence s’explique :
 
@@ -3568,7 +3469,6 @@ Les crédits gérés par le service de la communication sur l’action 03 corres
 - services de presse (0,66 M€ en AE, 0,65 M€ en CP), - études et sondages (1,76 M€ en AE, 1,38 M€ en CP), - actions éditoriales (2,26 M€ en AE, 2,07 M€ en CP), - actions événementielles (1,19 M€ en AE, 0,98 M€ en CP), - actions de communication en régions (0,66 M€ en AE, 0,63 M€ en CP), - dépenses transversales (0,10 M€ en AE, 0,06 M€ en CP) ; 4 – Fonctionnement courant des équipes CRICOM : 0,33 M€ en AE et en CP ;
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 5 – Remboursement des personnels mis à disposition du SIRCOM par des organismes extérieurs (La Poste, France Telecom et le CNASEA) : 0,19 M€ en AE et en CP, financé par redéploiement au sein du programme 218. Fonds de concours : Alors que la prévision initiale portait sur un montant global de 0,15 M€, dont 0,10 M€ au titre des attributions de produits et 0,50 M€ concernant le solde des participations d’OSEO et de la « CDC entreprises » au financement des forums du financement de l’innovation et de la compétitivité, les recettes réellement encaissées se sont élevées à 1,23 M€. Si les attributions de produits se sont limitées à 0,06 M€, les contributions de tiers au financement des campagnes de communication ont atteint 1,17 M€. Aux 0,50 M€ prévus initialement se sont en effet ajoutés :
 
@@ -3604,7 +3504,6 @@ La loi de finances initiale 2007 ne prévoyait pas de crédits d’investissemen
 La consommation de 2007 (5,45 M€ en AE et 5,40 M€ en CP) est inférieure de 0,84 M€  en AE et 0,88 M€ en CP à la prévision initiale de l’action 04.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 218 109 -->
 
 Les besoins sont en effet particulièrement difficiles à estimer. La prise en compte des condamnations de l’État se faisant au fur et à mesure des jugements intervenus, ces dépenses étant par nature des dépenses inéluctables difficilement quantifiables. Les frais de justice et réparations civiles ont constitué en pratique la totalité des 5,45 M€ consommés en 2007, les prestations d’études ponctuelles ayant représenté 0,028 M€ en AE et en CP. Au sein de l’ensemble des dépenses, les paiements effectués pour le compte des autres directions des ministères économique et financier représentent environ 1,6 M€. ACTION n° 05 : Prestations d’appui et support
 
@@ -3633,7 +3532,6 @@ Les dépenses de fonctionnement courant de l’exercice 2007 (titre 3) inscrites
 Au titre de ce poste de dépense, il était prévu en LFI une dotation de 37,539 M€ en AE et 35,332 M€ en CP, répartie entre le domaine informatique (25,337 M€ en AE et 23,158 en CP) et le domaine audiovisuel et réseau téléphonique, y compris téléphonie mobile (12,202 M€ en AE et 12,174 M€ en CP). Les dépenses téléphoniques et audiovisuelles ont été prises en charge par la sous-direction de l’informatique de la DPAEP à partir de 2007, afin de regrouper l’ensemble des structures chargées de transmettre des données sur réseau. L’exécution 2007 fait apparaître une consommation de 38,494 M€ en AE et 31,060 M€ en CP, soit un écart de + 0,955 M€ en AE et de - 4,272 M€ en CP avec la prévision initiale. En effet, au-delà des dépenses enregistrées en fonctionnement (titre 3), une partie des dépenses liées aux projets informatiques et à l’équipement en outils bureautiques, pour 5,740 M€ en AE et 5,121 M€ en CP, a fait l’objet en gestion, d’une requalification en dépenses d’investissement (titre 5) du fait de leur imputation sur un compte PCE de classe 2 (immobilisations corporelles et incorporelles). a) projets informatiques, mise à disposition d’outils « métiers » et maintien en fonctionnement du système d’information Au titre de ces dépenses 19,711 M€ étaient prévus en AE et 16,796 M€ en CP, dont 8,179 M€ en AE et 8,774 M€ en CP au titre des projets informatiques. La politique de la DPAEP menée en 2007 en termes de développement d’applications ou d’infrastructures a visé principalement aux objectifs suivants :
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - améliorer le pilotage de l'informatique et la maîtrise des coûts (tout en développant la déconcentration de la gestion) : inventaire automatisé des logiciels et télédistribution, outil de gestion de parc et de services ;
 
@@ -3652,7 +3550,6 @@ Au titre de ce poste de dépense, il était prévu en LFI une dotation de 37,539
 - permettre une ouverture vers l’extérieur : l’ensemble du dispositif permet de développer la mobilité et le nomadisme en adaptant la technique à la variété d’exercice des fonctions. Au titre des projets poursuivis en 2007, la demande initiale prévoyait 3,977 M€ en AE et 6,638 M€ en CP. En exécution, le montant des crédits consommés s’est élevé à 4,677 M€ en AE et 6,688 M€ en CP. L’année 2007 a vu l’achèvement de projets d’envergure comme la solution Vénus qui permet de fournir aux agents du ministère une solution pour accéder à distance et en toute sécurité aux applications ministérielles (messagerie, intranet). L’écart constaté sur les AE (+ 0,699 M€) s’explique par des besoins supplémentaires non prévisibles, notamment la notification d’un marché de maintien en condition opérationnelle de l’application MARH’s (0,794 M€ en AE) qui a permis de faire la jonction avec un accord-cadre de tierce maintenance applicative piloté par l’agence centrale des achats et notifié en fin d’année 2007. Parmi les projets majeurs poursuivis en 2007, peuvent être cités, outre le projet MARH’s, le projet « Compte Individuel de Retraite » (piloté par le Service des Pensions), le projet de « Gestion de Contenu de Portail » (GCP), et enfin l’Infrastructure de Gestion de Clé ministérielle (IGC). Les projets nouveaux à lancer en 2007, dont les besoins avaient été estimés initialement à 4,202 M€ en AE et 2,136 M€ en CP, ont donné lieu à une consommation réelle plus faible : 3,354 M€ en AE et 0,437 M€ en CP. Un certain nombre de projets prévus n’ont pu être lancés en 2007 et ont été repoussés à 2008, tels que la mise en œuvre de la politique de sécurité informatique PSSI, l’archivage de la messagerie et la sauvegarde en continu des postes de travail. Il s’agit de retards inhérents aux projets informatiques de grande ampleur qui, par leur nature complexe, nécessitent des travaux préparatoires de long terme. Parallèlement, les retards sur certains projets ont permis de pallier la montée en puissance d’autres projets ; c’est le cas par exemple du projet « Concours Commun de catégorie C », qui a nécessité de forts engagements en 2007 pour respecter des délais impératifs de mise en œuvre liés au calendrier du concours. La nature pluriannuelle des projets informatiques (marchés notifiés en fin d’année) et les délais de vérification du service fait expliquent par ailleurs le décalage important entre l’engagement et la mise en paiement des factures, ce qui a entraîné une consommation de CP limitée à 0,437 M€ au titre des projets lancés en 2007. Les dépenses liées au maintien en fonctionnement du système d’information et à la mise à disposition d’outils métiers ont pour vocation de financer la maintenance logicielle et matérielle des applications, les abonnements aux bases de données, les réseaux data, l’acquisition et la maintenance des commutateurs, l’acquisition et la maintenance des serveurs. Ces dépenses se sont élevées en 2007 à 6,590 M€ en AE et 6,166 M€ en CP. En 2007, le transfert vers la sous-direction de la logistique des crédits relatifs aux abonnements pour les bases de données économiques et financières (Reuter principalement) a permis de rationaliser leur gestion en unifiant l’administration des bases documentaires sous une seule et même autorité.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 218 111 -->
 
 Enfin, les serveurs utilisés par la DPAEP sont progressivement consolidés afin d'en diminuer le nombre, d'où une gestion plus facile et des coûts réduits, notamment de maintenance.
 
@@ -3685,7 +3582,6 @@ Cette compétence a été transférée de la sous-direction de l’immobilier à
 - fourniture de matériels audiovisuels : 0,364 M€ en AE et 0,152 M€ en CP (soit 1% des dépenses).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 L’écart important observé sur les AE entre prévision et exécution s’explique par la nécessité de couvrir en AE des marchés sur une durée supérieure à une annuité, base de calcul de la dotation initiale. Il en est ainsi notamment pour le marché de maintenance des « autocommutateurs » pour lequel l’engagement et la reconduction 2007 se sont élevés au total à 6,6 M€ alors qu’en roulement annuel ce marché ne nécessite qu’un engagement de 3,6 M€. Les délais de vérifications de service fait et le contrôle de la facturation, notamment pour les abonnements et consommations téléphoniques, expliquent parfois le décalage important entre l’engagement et la mise en paiement des factures et une consommation de CP limitée à 11,2 M€ en 2007.
 
@@ -3708,7 +3604,6 @@ La gestion immobilière des services centraux a représenté en 2007 une dépens
 - les dépenses diverses et autres dépenses d’aménagement se sont exécutées avec une diminution de 1,32 M€ en AE et 1,26 M€ en CP, au regard de l’augmentation des autres postes de dépenses ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 218 113 -->
 
 - les loyers budgétaires des immeubles occupés par les services d'administration centrale de ce programme ont donné lieu à une exécution conforme au budget inscrit en LFI ;
 
@@ -3741,7 +3636,6 @@ Le fonctionnement courant des services centraux des ministères financiers a rep
 Sur une dotation prévisionnelle (y compris loyer de l’immeuble de Vincennes) de 7,43 M€ en AE et 7,41 M€ en CP, à laquelle s’ajoute 0,81 M€ de fonds de concours en AE et en CP, l’exécution 2007 des dépenses de l’institut de la gestion publique et du développement économique (IGPDE) s’établit à 7,06 M€ en AE et à 6,67 M€ en CP après rétablissements de crédits (0,11 M€). L’écart entre la prévision et la consommation s’explique principalement par une perception tardive des recettes sur l’exercice (rétablissements de crédits et fonds de concours correspondant à des prestations de formation assurées au profit d’autres administrations de l’État, ainsi que de particuliers et de personnes publiques autres que l’État) qui n’a pas permis de financer la mise en œuvre de nouvelles actions de formation sur les deux derniers mois de l’exercice.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les dépenses exécutées en 2007 par l’IGPDE comprennent notamment l’acquisition, pour 0,01 M€, d’une nouvelle version de la plate-forme de formation en ligne budgétée en titre 3 mais requalifiée en dépense d’investissement du fait de son imputation sur un compte PCE de classe 2 (immobilisations corporelles et incorporelles).
 
@@ -3773,7 +3667,6 @@ Les investissements (travaux de réhabilitation et gros entretien) pour le parc 
 Apogée Bercy En matière d’AE, la consommation des crédits liés à l’investissement dans le parc immobilier récent (« Apogée ») s’est révélée supérieure de 6,47 M€ à la dotation ouverte à ce titre par la LFI, par suite de l’engagement en 2007 des marchés de travaux de deux opérations importantes de rénovation de Bercy : la rénovation des systèmes de production de froid (4,47 M€) et les travaux de fiabilisation de la distribution électrique (6,27 M€). Au cours de la même année, les travaux relatifs aux opérations de rénovation de la gestion technique centralisée des bâtiments (GTC) et de mise en place du schéma directeur de sûreté de Bercy ont été achevés.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 218 115 -->
 
 En revanche, la consommation de CP 2007 sur les mêmes opérations a été inférieure à la prévision, avec un écart par rapport à la LFI de - 3,72 M€ par suite :
 
@@ -3802,7 +3695,6 @@ Les dépenses comptabilisées en titre 5 au titre des autres dépenses comprenne
 - 0,87 M€ en CP de dépenses imputées à tort en action 05 alors qu’elles auraient dû l’être en action 01 (actions innovantes).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p116-t150 pages=116 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3817,7 +3709,6 @@ Les dépenses comptabilisées en titre 5 au titre des autres dépenses comprenne
 Les dépenses d’intervention (titre 6), budgétées sur l’action 05 pour 4,02 M€ en AE et en CP, ont été exécutées pour 4,12 M€ en AE et en CP et ne présentent pas d’écart sensible par rapport à la prévision.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle ANALYSE DES COÛTS Programme n° 218 117 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3972,7 +3863,6 @@ DEVELOPPEMENT
 DEVELOPPEMENT
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p118-t184 pages=118 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -4007,7 +3897,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle ANALYSE DES COÛTS Programme n° 218 119 -->
 
 -La fonction « gestion des ressources humaines » des personnels d’administration centrale est répartie au prorata des ETPT 2007 (moyenne annuelle) payés par la DPAEP.
 
@@ -4027,7 +3916,6 @@ La diminution constatée de 5,06 % (- 39 175 168 €) après ventilation interne
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p120-t113 pages=120 -->
 |  |  |
@@ -4051,14 +3939,12 @@ La diminution constatée de 5,06 % (- 39 175 168 €) après ventilation interne
 Le programme « Conduite et pilotage des politiques économique, financière et industrielle » a porté en 2007 les fonctions de soutien mutualisées du Minefi. Pour ce faire, il est structuré en cinq actions : 1. « état-major, médiation et politiques transversales » : cabinets ministériels, secrétariat général, agence centrale des achats, médiateur et haut fonctionnaire de défense. Pour ce qui concerne la DPAEP, figure au sein de cette action la mise en œuvre de la politique d’action sociale, d’hygiène et sécurité et de prévention médicale au bénéfice des agents en activité ou retraités du ministère. 2. « expertise, audit, évaluation et contrôle » : activités des corps de contrôle et d’inspection. 3. « promotion de l’action du ministère » : activités menées par le service de la communication (SIRCOM) ; communication interne et externe pour favoriser l’adhésion des publics aux politiques ministérielles. 4. « contribution au respect du droit et à la sécurité juridique » : activités prises en charge par la direction des affaires juridiques. 5. « prestations d’appui et de support » : prestations en matière de systèmes d’information et d’administration électronique, de logistique, d’immobilier, de ressources humaines et de formation. Les dépenses du programme ont été ventilées en gestion 2007 au plus près des recommandations du comité interministériel d’audit des programmes (CIAP). C’est ainsi que si les actions 1, 3 et 5 sont ventilées dans les différents programmes de politique, ne sont pas réparties les dépenses et coûts des fonctions d’état major et de pilotage (cabinets ministériels, secrétariat général, agence centrale des achats, médiateur et haut fonctionnaire de défense). Ne sont pas ventilés également les dépenses et les coûts, des personnels mis à disposition d’autres administrations et les subventions versées dans le cadre de conventions à des organismes extérieurs qui ne participent pas au soutien des programmes de politique du MINEFI. De même, les dépenses et les coûts des actions 2 et 4 ne sont pas ventilés car leurs activités vers une multitude de bénéficiaires couvrent des montants unitaires peu significatifs. Une fois la ventilation des dépenses et des coûts internes au programme réalisée selon les modalités précisées supra, les dépenses et coûts de soutien des actions 1, 3 et 5 font l’objet d’un déversement vers les programmes de politique du MINEFI selon un dispositif décomposé en deux étapes : 1 - Répartition entre les directions et services participant aux actions des programmes de politique selon les principes retenus pour la répartition interne. 2 - Répartition dans les actions selon les clés fournies par les directions ou services en fonction de leur périmètre respectif. Les clés retenues pour cette seconde étape sont, selon les modalités de répartition les plus significatives au regard de la nature de la dépense : - au prorata des équivalents temps plein travaillé (ETPT) par action (majoritairement) ; - au prorata des effectifs par action ; - au prorata des équivalents temps plein rémunéré (ETPR) dans quelques cas ; - au prorata des moyens alloués et utilisés (dans un cas).
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle ANALYSE DES COÛTS Programme n° 218 121 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le montant des dépenses complètes du programme 218 après ventilation externe diminuent de 1,46 % par rapport à la prévision 2007 (- 4 442 775 €) mais augmentent de 10,68% (28 862 177 €) par rapport à l’exécution 2006 compte tenu de l’élargissement du périmètre de l’action 02 et de l’intégration des loyers budgétaires dans les prestations d’appui et de support (action 05). Par ailleurs, il convient de constater que le montant des dépenses complètes (435 842 648 €) du programme 218 déversées  en  2007 vers les programmes de politique progresse globalement de 4,50% par rapport à l’exécution 2006 (417 087 868 €) en raison de l’intégration des loyers budgétaires dans les prestations d’appui et de support (action 05).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 ANALYSE DES COÛTS PLR 2007 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -4097,7 +3983,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage des politiques économique, financière et industrielle ANALYSE DES COÛTS Programme n° 218 123 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 

@@ -117,7 +117,6 @@ Des données détaillées, consultables sur le site du service des données et �
 ######  Emmanuelle WALRAET Cheffe du service des données et études statistiques (SDES)
 
 <!-- p. 6 -->
-<!-- entete-page: SYNTHÈSE ET DONNÉES CLÉS -->
 
 ### Synthèse
 
@@ -146,7 +145,6 @@ Les statistiques présentées suivent les critères fixés par les directives eu
 - En 2025, la France hexagonale a été touchée par trois épisodes de pollution d’ampleur nationale à l’O3 en juin et début juillet ainsi que par trois épisodes de pollution d’ampleur nationale aux PM10 en janvier, mars et novembre. Des épisodes locaux avec des apports de particules de brumes de sable du Sahara ont à nouveau touché les Antilles et la Guyane en 2025.
 
 <!-- p. 7 -->
-<!-- entete-page: SYNTHÈSE ET DONNÉES CLÉS -->
 
 ######  SYNTHÈSE
 
@@ -167,14 +165,12 @@ La France demeure confrontée à des épisodes de pollution durant lesquels les 
 [^4]: 4 Bilan de la qualité de l’air extérieur en Île-de-France 2025, Airparif, 2026 et Bilan de la qualité de l’air extérieur en Île-de-France 2019, Airparif, 2020.
 
 <!-- p. 8 -->
-<!-- entete-page: SYNTHÈSE ET DONNÉES CLÉS -->
 
 Au niveau européen, 21 États membres de l’Union européenne, dont la France, respectaient en 2024 l’ensemble de leurs plafonds d’émission en vigueur5 pour les cinq polluants concernés par la législation européenne (SO2, NOx, composés organiques volatils non méthaniques - COVNM, PM2,5 et ammoniac - NH3). Les normes réglementaires de qualité de l’air pour la protection de la santé à respecter obligatoirement ne sont toujours pas respectées pour quatre États membres, dont la France, à la fois pour le NO2 et pour les PM10. Pour l’O3, polluant dont la norme réglementaire de qualité de l’air pour la protection de la santé est à respecter dans la mesure du possible, 17 États membres, dont la France, sont concernés par des dépassements de cette norme en moyenne sur la période 2022-2024.
 
 [^5]: 5 Établis au titre de la directive (UE) 2016/2284 du 14 décembre 2016 concernant la réduction des émissions nationales de certains polluants atmosphériques dite « NEC ».
 
 <!-- p. 9 -->
-<!-- entete-page: SYNTHÈSE ET DONNÉES CLÉS -->
 
 ######  PANORAMA / DONNÉES 2025
 
@@ -191,7 +187,6 @@ Au niveau européen, 21 États membres de l’Union européenne, dont la France,
 - L’Organisation mondiale de la santé préconise des valeurs guides qui constituent la base scientifique pour protéger la santé des populations par rapport aux effets de la pollution atmosphérique.
 
 <!-- p. 12 -->
-<!-- entete-page: 1 / LES IMPACTS DE LA POLLUTION DE L’AIR -->
 
 ###### PARTIE 1
 
@@ -216,7 +211,6 @@ Au niveau européen, 21 États membres de l’Union européenne, dont la France,
 ###### Les dépenses de protection de l'air extérieur s'élèvent à 8,3 Md€ en France en 2023
 
 <!-- p. 13 -->
-<!-- entete-page: 1 / LES IMPACTS DE LA POLLUTION DE L’AIR -->
 
 ###### Les impacts sanitaires sont importants et de mieux en mieux documentés
 
@@ -237,7 +231,6 @@ Selon la dernière estimation de Santé publique France (SPF)9 publiée en 2021,
 [^10]: 10 Estimation de la morbidité attribuable à l’exposition à long terme à la pollution de l’air ambiant et de ses impacts économiques en France hexagonale, 2016-2019. Volume 1 : Évaluation quantitative d’impact sur la santé (EQIS-PA), Santé publique France, 2025.
 
 <!-- p. 14 -->
-<!-- entete-page: 1 / LES IMPACTS DE LA POLLUTION DE L’AIR -->
 
 ###### Estimation par SPF de la morbidité due à la pollution atmosphérique et de ses coûts économiques
 
@@ -256,7 +249,6 @@ Les connaissances sur les effets sanitaires et environnementaux de la pollution 
 Les valeurs guides de qualité de l’air ambiant de l’OMS, qui n’ont pas un caractère réglementaire, constituent la base scientifique pour protéger la santé des populations par rapport aux effets de la pollution atmosphérique et contribuer à éliminer ou réduire au maximum les émissions et concentrations de polluants atmosphériques reconnus ou soupçonnés d’être dangereux pour la santé ou le bien-être de l’Homme. Elles résultent des connaissances sur les effets sur la santé, documentées par les données médicales, épidémiologiques et toxicologiques. Des objectifs intermédiaires sont également proposés par l’OMS pour accompagner la déclinaison nationale, compte tenu de l’abaissement très important des valeurs guides recommandées par l’OMS pour certains polluants (PM10, PM2,5, NO2, O3, SO2, monoxyde de carbone – CO) en 2021 par rapport à celles publiées en 2005. Les normes réglementaires de la nouvelle directive européenne sur la qualité de l’air, à respecter d’ici 2030 (directive (UE) 2024/2881 concernant la qualité de l’air ambiant et un air pur pour l’Europe) correspondent pour les principaux polluants, au dernier objectif intermédiaire de l’OMS, les valeurs guides étant l’objectif à atteindre au plus tard en 2050.
 
 <!-- p. 15 -->
-<!-- entete-page: 1 / LES IMPACTS DE LA POLLUTION DE L’AIR -->
 
 ###### Les normes réglementaires de qualité de l’air
 
@@ -283,7 +275,6 @@ La pollution de l’air a également des impacts sur l’environnement. Elle con
 [^11]: 11 Coût économique pour l’agriculture des impacts de la pollution de l’air par l’ozone - APollO : Analyse économique des impacts de la pollution atmosphérique de l’ozone sur la productivité agricole et sylvicole en France. Schucht S., Tognet F., Colette A., Létinois L., Lenoble C., Agasse S., Mathieu Q. Rapport, mai 2019, 160 p.
 
 <!-- p. 16 -->
-<!-- entete-page: 1 / LES IMPACTS DE LA POLLUTION DE L’AIR -->
 
 #### FOCUS
 
@@ -304,7 +295,6 @@ En France, la mise en œuvre de ces obligations réglementaires s’appuie sur d
 [^12]: 12 Le ppb (partie par milliard) est une unité de mesure utilisée pour des concentrations très faibles. Par exemple pour le NO2, 1 ppb vaut 1,912 µg/m3.
 
 <!-- p. 17 -->
-<!-- entete-page: 1 / LES IMPACTS DE LA POLLUTION DE L’AIR -->
 
 ###### >>>
 
@@ -321,7 +311,6 @@ Une étude européenne13 a révélé une hétérogénéité dans les stratégies
 [^13]: 13 Member State ecosystem impact data (sites and parameters): Full analysis. Ecosystem data reported by Member States under Directive 2016/2284 European Commission, DG Environment. Report Ecosystem data reported by Member States under Directive 2016/2284. Summary Report. For DG Environment, 3 June 2024.
 
 <!-- p. 18 -->
-<!-- entete-page: 1 / LES IMPACTS DE LA POLLUTION DE L’AIR -->
 
 ###### Ses impacts économiques sont toutefois difficiles à évaluer pleinement
 
@@ -350,7 +339,6 @@ En 2023, les moyens financiers mobilisés par la France pour la protection de la
 [^20]: 20 L’ensemble de la série jusqu’en 2022 a été revu à la baisse en comparaison avec les chiffres du Bilan environnemental 2024. Cette différence s’explique notamment par une estimation réduite de la différence de prix entre les véhicules faiblement émetteurs et les véhicules à moteurs thermiques traditionnels. De plus, les dépenses liées à l’achat de chaudières à condensation sont retirées de ce compte pour basculer dans le compte de la maîtrise de l’énergie.
 
 <!-- p. 19 -->
-<!-- entete-page: 1 / LES IMPACTS DE LA POLLUTION DE L’AIR -->
 
 GRAPHIQUE 1 : évolution du financement de la dépense de protection de l’air extérieur En millions d’euros courants
 
@@ -395,7 +383,6 @@ Le financement21 alloué aux organismes qui assurent la surveillance de la quali
 - Des fluctuations interannuelles peuvent être observées pour certains polluants en lien notamment avec les conditions météorologiques. Ces dernières peuvent être favorables à la dispersion atmosphérique ou, à l’inverse, engendrer l’accumulation de polluants dans l’air, notamment lors d’épisodes de pollution.
 
 <!-- p. 22 -->
-<!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
 
 ###### PARTIE 2
 
@@ -414,7 +401,6 @@ Le financement21 alloué aux organismes qui assurent la surveillance de la quali
 2000-2025
 
 <!-- p. 23 -->
-<!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
 
 ###### Les émissions anthropiques de la majorité des polluants ont sensiblement baissé sur la période 2000-2025
 
@@ -447,7 +433,6 @@ Notes : les données de 2025 sont une estimation préliminaire ; sur ce graphiqu
 [^22]: 22 Les particules secondaires sont formées par réactions chimiques entre plusieurs polluants gazeux ou particules déjà présents dans l’atmosphère, appelés précurseurs.
 
 <!-- p. 24 -->
-<!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
 
 Les émissions de NH3 ont nettement moins diminué que celles des autres polluants depuis 2000. Elles proviennent essentiellement de l’agriculture (épandage de fertilisants minéraux et organiques, gestion des déjections animales en bâtiment et stockage, pâture des animaux) – (schéma 1). Elles ont diminué de 22 % depuis 2000, avec une accélération de cette baisse entre 2018 et 2025 (graphique 2). Ces progrès plus marqués en fin de période s’expliquent principalement par la réduction du cheptel bovin (- 16 % d’émissions entre 2018 et 2025 pour ce sous-secteur) et des quantités d’engrais azotés minéraux épandus en lien notamment avec la hausse des prix des engrais (- 16 % d’émissions entre 2018 et 2025).
 
@@ -464,7 +449,6 @@ Les COVNM, qui sont notamment impliqués dans la formation de l’O3, sont major
 [^24]: 24 Il ne s’agit ici que de la responsabilité de ces secteurs aux émissions primaires de PM10 et de PM2,5. Du fait de l’émission d’autres polluants contribuant à la formation de particules (NOx, COVNM, SO2 ou NH3), leur contribution aux concentrations de PM10 et de PM2,5 est plus importante.
 
 <!-- p. 25 -->
-<!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
 
 Les émissions des quatre métaux et métalloïdes25 dont les concentrations dans l’air sont réglementées (arsenic – As, cadmium – Cd, nickel - Ni et plomb – Pb) ont également baissé, respectivement de 63 %, 79 %, 90 % et 67 % entre 2000 et 2025. Le secteur de l’industrie est responsable de 66 % des émissions de Cd dans l’air en 2025 (schéma 1). Pour le Ni et le Pb, l’industrie et les transports sont les deux secteurs les plus émetteurs. Ils contribuent également à une grande partie des émissions d’As de même que les activités du résidentiel-tertiaire.
 
@@ -475,7 +459,6 @@ Notes : les données de 2025 sont une estimation préliminaire ; l’industrie r
 [^25]: 25 Les métalloïdes, tels que l’arsenic, sont des éléments chimiques dont les propriétés sont intermédiaires entre celles d’un métal et d’un non-métal.
 
 <!-- p. 26 -->
-<!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
 
 #### FOCUS
 
@@ -514,7 +497,6 @@ Total national Transport maritime international (hors total national)
 Notes : les données de 2025 sont une estimation préliminaire ; les émissions du transport maritime international ne sont pas incluses dans les émissions totales nationales. Elles correspondent aux émissions des trajets maritimes entre un port français et un port étranger quelle que soit la nationalité du navire. Champ : France métropolitaine. Source : Citepa, avril 2026, format Secteurs économiques et énergie
 
 <!-- p. 27 -->
-<!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
 
 Une fois émis dans l’air, les polluants évoluent dans l’atmosphère sous l’effet des conditions météorologiques et subissent notamment l’influence du vent, de la pluie et des gradients de température. Ils peuvent également subir des transformations par réactions chimiques, en fonction des composés présents dans l’air et des conditions (chaleur, température, rayonnement solaire, humidité, etc.), qui produisent des polluants dits « secondaires ».
 
@@ -537,7 +519,6 @@ Des tendances à la baisse sont constatées à proximité du trafic routier pour
 [^26]: 26 Méthodologie de l’indice de pollution de l’air en fond urbain, CGDD, note méthodologique, mars 2021, 40 p.
 
 <!-- p. 28 -->
-<!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
 
 GRAPHIQUE 4 : évolution des concentrations moyennes annuelles pour le SO2, le NO2, les PM10 et les PM2,5, et des concentrations en pic saisonnier pour l'O3, en fond urbain En indice base 100 des concentrations en 2000 (2009 pour les PM2,5)
 
@@ -574,7 +555,6 @@ Malgré l’amélioration globale de la qualité de l’air, des dépassements d
 [^27]: 27 Voir Pollution à l’ozone : une situation encore préoccupante malgré des progrès, CGDD, Datalab Essentiel, juillet 2022, 4 p. et Conseil national de l’air, L’ozone et ses impacts, 2026.
 
 <!-- p. 29 -->
-<!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
 
 ###### Un nouvel indicateur pour les concentrations en O3
 
@@ -589,7 +569,6 @@ Depuis l’édition 2025 du bilan national de la qualité de l’air extérieur,
 - Des moyennes des maximums journaliers des moyennes glissantes sur huit heures sont ensuite calculées sur six mois glissants. Le maximum est retenu.
 
 <!-- p. 30 -->
-<!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
 
 #### FOCUS
 
@@ -610,7 +589,6 @@ La loi LAURE fixe des normes en matière de qualité de l’air découlant de ce
 [^28]: 28 Directive 96/62/CE du conseil du 27 septembre 1996 concernant l'évaluation et la gestion de la qualité de l'air ambiant ; Directive 2008/50/CE du Parlement européen et du Conseil du 21 mai 2008 concernant la qualité de l’air ambiant et un air pur pour l’Europe ; Directive (UE) 2024/2881 du Parlement européen et du Conseil du 23 octobre 2024 concernant la qualité de l’air ambiant et un air pur pour l’Europe (refonte).
 
 <!-- p. 31 -->
-<!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
 
 #### FOCUS
 
@@ -635,7 +613,6 @@ Selon les projections du sixième rapport du Groupe d'experts intergouvernementa
 [^32]: 32 Szopa, S., V. Naik, B. Adhikary, P. Artaxo, T. Berntsen, W.D. Collins, S. Fuzzi, L. Gallardo, A. Kiendler-Scharr, Z. Klimont, H. Liao, N. Unger, and P. Zanis, 2021: Short-Lived Climate Forcers. In Climate Change 2021: The Physical Science Basis. Contribution of Working Group I to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change [Masson-Delmotte, V., P. Zhai, A. Pirani, S.L. Connors, C. Péan, S. Berger, N. Caud, Y. Chen, L. Goldfarb, M.I. Gomis, M. Huang, K. Leitzell, E. Lonnoy, J.B.R. Matthews, T.K. Maycock, T. Waterfield, O. Yelekçi, R. Yu, and B. Zhou (eds.)]. Cambridge University Press, Cambridge, United Kingdom and New York, NY, USA, pp. 817–922.
 
 <!-- p. 32 -->
-<!-- entete-page: 2 / L’ÉVOLUTION DES ÉMISSIONS ET DES CONCENTRATIONS -->
 
 ###### >>>
 
@@ -668,7 +645,6 @@ La directive européenne révisée (2024/2881) concernant la qualité de l’air
 - Le nombre d’agglomérations concernées a néanmoins baissé pour le NO2 et les PM10. Et la population exposée a fortement diminué en Île-de-France et sur la métropole de Lyon pour le NO2.
 
 <!-- p. 34 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 ###### PARTIE 3
 
@@ -701,7 +677,6 @@ Depuis 2019, l’ampleur des dépassements des normes réglementaires de qualit�
 ###### Des disparités territoriales persistent néanmoins
 
 <!-- p. 35 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 ###### En 2025, le nombre d’agglomérations avec des dépassements des normes réglementaires de qualité de l’air est limité pour le NO2, les PM10 et le Ni mais encore élevé pour l’O3
 
@@ -743,7 +718,6 @@ Lecture : les polluants situés au-dessus de la ligne en pointillés rouges disp
 [^34]: 34 La définition d’une agglomération retenue dans le cadre du présent bilan est celle de l’unité urbaine définie par l’Insee. La base des unités urbaines 2020 au 1er janvier 2026 comporte 2 473 unités urbaines. En 2025, le suivi des concentrations des polluants réglementés par de la mesure a été réalisé dans 284 unités urbaines. La plus petite comptait 2 204 habitants et la plus grande 11 013 774 habitants.
 
 <!-- p. 36 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 Pour le NO2, le nombre d’agglomérations présentant des dépassements des valeurs limites en 2025 est en légère hausse par rapport à 2024. Quatre agglomérations sont concernées (Paris, Marseille, Montpellier et Perpignan), soit 2,5 % des agglomérations disposant de mesures de NO2 en 2025. À Paris, les dépassements des normes réglementaires ont été constatés sur les mêmes stations de mesure qu’en 2024 et les concentrations moyennes annuelles sont en légère hausse entre 2024 et 2025. L’agglomération de Marseille a de nouveau été concernée par un dépassement de la norme réglementaire annuelle en 2025, ce qui n’était plus le cas depuis 2021. Cela s’explique par l’ouverture d’une nouvelle station de mesure à proximité du trafic routier. À Montpellier, la situation est assez similaire entre 2024 et 2025 alors qu’à Perpignan, la norme réglementaire annuelle a de nouveau été dépassée alors que des concentrations annuelles inférieures à cette norme avaient été mesurées les deux années précédentes.
 
@@ -754,7 +728,6 @@ Pour le Ni, la norme réglementaire n’est dépassée que dans l’agglomérati
 Pour l’O3, la norme réglementaire est dépassée en moyenne sur 2023-2025 dans 13 agglomérations, contre 17 sur la période 2022-2024. Bien qu’encore conséquent, ce nombre est le plus faible jamais observé depuis 2000. Les agglomérations concernées (7,7 % des agglomérations disposant de mesures d’O3) sont de tailles très variables : deux d’entre elles comptent plus d’1 000 000 d’habitants (Lyon et Marseille-Aix-en-Provence), 46 % d’entre elles moins de 100 000 habitants et même, pour 31 % d’entre elles, moins de 25 000 habitants. Ces agglomérations se situent dans les régions Provence-Alpes-Côte d’Azur, Auvergne-Rhône-Alpes et Grand Est. Quelques dépassements sont également mesurés hors agglomération dans ces mêmes régions, comme pour la période 2022-2024.
 
 <!-- p. 37 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 CARTE 2 : agglomérations présentant des dépassements des normes réglementaires de qualité de l’air à ne pas dépasser une fois atteinte, pour le NO2 et les PM10 en 2025
 
@@ -763,7 +736,6 @@ CARTE 3 : agglomérations présentant des dépassements des normes réglementair
 Note : les normes réglementaires de qualité de l’air prises en compte sont les valeurs limites pour le NO2, le SO2, les PM10, les PM2,5, le CO, le Pb et le benzène (C6H6) et les valeurs cibles pour l’O3, l’As, le Cd, le Ni et le benzo[a]pyrène (B[a]P) – (détail des normes en annexe). Source : Geod’air, juillet 2026. Traitements : Ineris/LCSQA ; SDES, 2026
 
 <!-- p. 38 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 #### FOCUS
 
@@ -786,7 +758,6 @@ Cette directive impose aussi de vérifier l’obligation de réduction de l’ex
 ###### >>>
 
 <!-- p. 39 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 ###### >>>
 
@@ -815,7 +786,6 @@ Certaines de ces évolutions ont déjà été anticipées en France, avec par ex
 [^35]: 35 Arrêté du 15 avril 2026 relatif au découpage des régions en zones administratives de surveillance de la qualité de l'air ambiant.
 
 <!-- p. 40 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 ###### Le pourcentage d’agglomérations avec des dépassements des normes réglementaires de qualité de l’air a diminué significativement pour le NO2 et les PM10
 
@@ -832,7 +802,6 @@ Si les concentrations maximales d’O3 sont le plus souvent observées en milieu
 [^36]: 36 La norme réglementaire de qualité de l’air prise en compte ici est la valeur cible fixée pour la protection de la santé humaine.
 
 <!-- p. 41 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 GRAPHIQUE 5 : pourcentage d’agglomérations qui ne respectent pas les normes réglementaires de qualité de l’air, pour les polluants NO2, O3, PM10 et PM2,5 En % d’agglomérations
 
@@ -879,7 +848,6 @@ L’ampleur des dépassements de la norme réglementaire annuelle de qualité de
 [^37]: 37 La concentration moyenne annuelle maximale d’une agglomération correspond à la concentration moyenne annuelle la plus élevée mesurée sur l’ensemble des stations de mesure de l’agglomération considérée.
 
 <!-- p. 42 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 En outre, les évaluations réalisées par les Aasqa en Île-de-France et sur la métropole de Lyon permettent de constater la baisse drastique du nombre de personnes exposées à des dépassements de la norme réglementaire annuelle de qualité de l’air en NO2. En Île-de-France38, le nombre estimé de personnes exposées a ainsi baissé de plus de 99 % : alors qu’il était d’environ 500 000 en 2019, il n’est plus que de 1 500 personnes en 2025 (800 en 2024, 5 000 en 2023, 40 000 en 2022, 60 000 en 2021). Selon Airparif39, la baisse de 40 % des concentrations annuelles en NO2 à Paris entre 2012 et 2022 s’explique pour moitié par la modernisation du parc roulant, pour un quart par la réduction du trafic routier et pour le quart restant par des mesures prises pour d’autres sources de pollution à Paris et au-delà. Dans la métropole de Lyon, la population potentiellement exposée à ces dépassements est passée de 15 200 personnes en 2019 à aucune depuis 2024.
 
@@ -948,7 +916,6 @@ Pour les PM10, l’ampleur des dépassements de la norme réglementaire journali
 [^40]: 40 Diamètre aérodynamique médian.
 
 <!-- p. 43 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 GRAPHIQUE 7 : nombre d’agglomérations en dépassement de la norme réglementaire journalière en PM10 selon l’ampleur des dépassements En nombre d’agglomérations
 
@@ -1069,7 +1036,6 @@ Dépassement de 30 à 49 % Dépassement de plus de 50 %
 Lecture : en 2019, la norme réglementaire a été dépassée de plus de 50 % dans 18 agglomérations. Note : la norme réglementaire prise en compte est la valeur cible en O3 fixée pour la protection de la santé humaine : 120 µg/m3 en maximum journalier de la moyenne glissante sur 8 h en O3, à ne pas dépasser plus de 25 jours en moyenne sur trois ans. Pour les agglomérations disposant de plusieurs stations de mesure, le dépassement le plus important a été retenu. Champ : France métropolitaine et DROM. Source : Geod’air, juin 2026. Traitements : Ineris/LCSQA ; SDES,2026
 
 <!-- p. 44 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 ###### L’objectif de réduction de l’exposition en fond urbain aux PM2,5 est respecté depuis 2014 en France
 
@@ -1116,7 +1082,6 @@ Champ : France métropolitaine et DROM. Source : Geod’air, juin 2026. Traiteme
 [^41]: 41 La définition détaillée de l’IEM est disponible dans la directive 2008/50/CE concernant la qualité de l’air ambiant et un air pur pour l’Europe.
 
 <!-- p. 45 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 #### FOCUS
 
@@ -1135,7 +1100,6 @@ La composition chimique des particules est de plus en plus étudiée afin notamm
 [^43]: 43 Le suivi de la composition chimique des particules atmosphériques : complémentarités des observatoires nationaux, CGDD, Théma Essentiel, octobre 2020, 4 p.
 
 <!-- p. 46 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 ###### Des disparités territoriales persistent néanmoins
 
@@ -1232,7 +1196,6 @@ Lecture : en 2025, la concentration moyenne annuelle maximale mesurée sur l’a
 [^50]: 50 <
 
 <!-- p. 47 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 SCHÉMA 4 : situation des agglomérations de 150 000 à 250 000 habitants par rapport à la norme réglementaire annuelle de qualité de l’air en NO2 En µg/m3
 
@@ -1247,7 +1210,6 @@ Des dépassements des normes réglementaires peuvent également être observés 
 [^45]: 45 Caractérisation chimique et étude de sources des particules en Martinique en 2018, LCSQA, 2019.
 
 <!-- p. 48 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 SCHÉMA 5 : situation des agglomérations de 250 000 habitants et plus par rapport à la norme réglementaire journalière en PM10 En nombre de jours
 
@@ -1258,7 +1220,6 @@ SCHÉMA 6 : situation des agglomérations de 150 000 à 250 000 habitants par ra
 Lecture : en 2025, l’agglomération de Mulhouse ne compte aucune journée avec une concentration journalière en PM10 supérieure à 50 µg/m3. La norme réglementaire journalière est respectée puisque 35 jours de dépassements sont autorisés au maximum. Notes : les agglomérations sont classées par ordre décroissant de nombre d’habitants (code officiel géographique au 1er janvier 2026) ; la norme réglementaire prise en compte est la valeur limite journalière en PM10 pour la protection de santé fixée à 50 µg/m3 en moyenne journalière et à ne pas dépasser plus de 35 jours par an ; cette norme est dépassée pour les couples année-agglomération indiqués en rouge et rouge foncé ; pour les agglomérations disposant de plusieurs stations de mesure, la valeur la plus importante a été retenue. Champ : France métropolitaine et DROM. Source : Geod'air, juin 2026. Traitements : Ineris/LCSQA ; SDES, 2026
 
 <!-- p. 49 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 SCHÉMA 7 : situation de certaines agglomérations de 150 000 habitants et moins par rapport à la norme réglementaire journalière en PM10 En nombre de jours
 
@@ -1267,21 +1228,18 @@ Lecture : en 2025, l’agglomération du Robert compte entre 1 et 10 jours avec 
 Sur la période 2013-2025, des concentrations en O3 supérieures à la norme réglementaire de qualité de l’air ont été mesurées chaque année pour trois agglomérations de plus de 150 000 habitants sur les 47 avec des observations (schémas 8 et 9) : Avignon, Marseille – Aix-en-Provence et Nice. Des agglomérations de plus petites tailles sont dans la même situation (schéma 10) : Brignoles, Colmar et Plan-d'Aups-Sainte-Baume. Les dépassements de la norme réglementaire sont fortement dépendants des conditions météorologiques et concernent essentiellement des agglomérations du sud-est de la France hexagonale (voir la carte 3 dans la partie 3).
 
 <!-- p. 50 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 SCHÉMA 8 : situation des agglomérations de 250 000 habitants et plus par rapport à la norme réglementaire relative à l’O3 fixée pour la protection de la santé En nombre de jours
 
 Lecture : en moyenne sur la période 2023-2025, l’agglomération de Paris compte entre 11 et 20 jours avec un maximum journalier de la moyenne glissante sur 8 h en O3 supérieur à 120 µg/m3. La valeur cible est respectée puisque 25 jours de dépassement sont autorisés au maximum. Notes : la norme réglementaire prise en compte est la valeur cible fixée pour la protection de la santé humaine : 120 µg/m3 en maximum journalier de la moyenne glissante sur 8 h en O3, à ne pas dépasser plus de 25 jours en moyenne sur trois ans ; cette norme est dépassée pour les couples année-agglomération indiqués en rouge et rouge foncé ; pour les agglomérations disposant de plusieurs stations de mesure, la valeur la plus importante a été retenue ; les agglomérations sont classées par ordre décroissant de nombre d’habitants (code officiel géographique au 1er janvier 2026). Champ : France métropolitaine et DROM. Source : Geod'air, juin 2026. Traitements : Ineris/LCSQA ; SDES, 2026
 
 <!-- p. 51 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 SCHÉMA 9 : situation des agglomérations de 150 000 à 250 000 habitants par rapport à la norme réglementaire relative à l’O3 fixée pour la protection de la santé En nombre de jours
 
 Lecture : en moyenne sur la période 2023-2025, l’agglomération de Mulhouse compte entre 21 et 25 jours avec un maximum journalier de la moyenne glissante sur 8 h en O3 supérieur à 120 µg/m3. La valeur cible est respectée puisque 25 jours de dépassement sont autorisés au maximum. Notes : la norme réglementaire prise en compte est la valeur cible fixée pour la protection de la santé humaine : 120 µg/m3 en maximum journalier de la moyenne glissante sur 8 h en O3, à ne pas dépasser plus de 25 jours en moyenne sur trois ans ; cette norme est dépassée pour les couples année-agglomération indiqués en rouge et rouge foncé ; pour les agglomérations disposant de plusieurs stations de mesure, la valeur la plus importante a été retenue ; les agglomérations sont classées par ordre décroissant de nombre d’habitants (code officiel géographique au 1er janvier 2026). Champ : France métropolitaine et DROM. Source : Geod'air, juin 2026. Traitements : Ineris/LCSQA ; SDES, 2026
 
 <!-- p. 52 -->
-<!-- entete-page: 3 / LES DÉPASSEMENTS DES NORMES RÉGLEMENTAIRES DANS LES AGGLOMÉRATIONS -->
 
 SCHÉMA 10 : situation de certaines agglomérations de 150 000 habitants et moins par rapport à la norme réglementaire relative à l’O3 fixée pour la protection de la santé En nombre de jours
 
@@ -1298,7 +1256,6 @@ Lecture : en moyenne sur la période 2023-2025, l’agglomération de Besançon 
 - Plusieurs épisodes de pollution aux PM10 (d’ampleur nationale et locaux) ont touché la France hexagonale ainsi que les Antilles et la Guyane.
 
 <!-- p. 54 -->
-<!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
 
 ###### PARTIE 4
 
@@ -1319,7 +1276,6 @@ Lecture : en moyenne sur la période 2023-2025, l’agglomération de Besançon 
 ###### Des dépassements des seuils d’information et de recommandation et des seuils d’alerte, pour les PM10 ou l’O3, ont été enregistrés tous les mois de 2025
 
 <!-- p. 55 -->
-<!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
 
 Un épisode de pollution est caractérisé par le dépassement du seuil d’information et de recommandation ou du seuil d’alerte (protection de la santé à court terme) pour un ou plusieurs polluants. Il est considéré d’ampleur nationale lorsque la superficie des territoires concernés s’étend sur trois régions administratives ou plus et qu’il concerne une période de deux jours consécutifs ou plus.
 
@@ -1336,7 +1292,6 @@ Durant l’été 2025, plusieurs périodes avec des concentrations importantes d
 Certaines de ces situations ont conduit à des épisodes de pollution d’ampleur nationale. Le premier a été constaté entre le 10 et le 13 juin, avec des dépassements du seuil d'information et de recommandation sur la moitié sud de l’Hexagone, principalement en Provence-Alpes-Côte d’Azur et en Occitanie (carte 4). Cet épisode est intervenu sous l’effet d’une première vague de chaleur initiée par des remontées de masses d’air par le Sud, entraînant des conditions très chaudes dans les régions méditerranéennes favorables, à la formation d’O3. Les cumuls de dépassements du seuil d’information et de recommandation, fixé à 180 µg/m3, ont été assez faibles en Occitanie et en Provence-Alpes-Côte d’Azur et très localisés en Auvergne - Rhône-Alpes et en Grand Est (carte 5).
 
 <!-- p. 56 -->
-<!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
 
 GRAPHIQUE 10 : nombre de stations ayant mesuré un dépassement du seuil d’information et de recommandation en O3 par jour, du 30 avril au 19 août 2025 En nombre de stations de mesure
 
@@ -1365,7 +1320,6 @@ Dans la continuité, les fortes conditions anticycloniques ont créé un dôme d
 Durant une dernière période allant du 11 au 15 août, les concentrations d’O3 ont augmenté dans l’Hexagone, plus particulièrement en Auvergne - Rhône-Alpes sous l’influence d’une nouvelle vague de chaleur, sans pour autant conduire à un épisode de pollution d’ampleur nationale.
 
 <!-- p. 57 -->
-<!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
 
 CARTE 4 : concentrations maximales en O3, le 11 juin 2025
 
@@ -1384,7 +1338,6 @@ Source : Ineris/Prév’air
 Note : le seuil d’information et de recommandation correspond à une valeur de 180 µg/m3 en concentration moyenne horaire et le seuil d’alerte à 240 µg/m3 en concentration moyenne horaire. Source : Ineris/Prév’air
 
 <!-- p. 58 -->
-<!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
 
 CARTE 8 : concentrations maximales en O3, le 2 juillet 2025 CARTE 9 : cumul des dépassements du seuil d’information et de recommandation pour l’O3, entre le 30 juin et le 2 juillet 2025
 
@@ -1417,7 +1370,6 @@ Source : Geod’air, septembre 2026. Traitements : Ineris
 [^46]: 46 Le seuil d’information et de recommandation pour les PM10 a également été dépassé 140 jours à Mayotte.
 
 <!-- p. 59 -->
-<!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
 
 Un premier épisode d’ampleur nationale est intervenu entre le 14 et le 21 janvier en lien avec les conditions anticycloniques hivernales observées sur l’Hexagone et des températures de 2 à 5 °C sous les normales de saison. Cette météorologie a favorisé d’une part des émissions de particules importantes, notamment provenant du chauffage résidentiel, et d’autre part une faible dispersion de ces émissions et donc une accumulation des polluants dans les basses couches de l’atmosphère. Les régions Auvergne-Rhône-Alpes, Occitanie et Provence-Alpes-Côte d’Azur ont été particulièrement touchées lors de la journée du 20 janvier, avec plusieurs dépassements du seuil d’information et recommandation (carte 10). Durant cet épisode de huit jours, de nombreuses autres régions ont aussi connu des dépassements de ce seuil, mais souvent avec une extension géographique plus localisée (carte 11). Les mesures de l’observatoire français de caractérisation chimique des particules (CARA) ont mis en évidence le rôle important de la combustion du bois dans l’évolution des concentrations de particules sur cette période, en particulier pour les stations de Toulouse, Rennes et Lyon centre (graphiques 12, 13 et 14).
 
@@ -1428,7 +1380,6 @@ CARTE 11 : nombre de jours de dépassement du seuil d’information et de recomm
 Source : Ineris/Prév’air Note : le seuil d’information et de recommandation correspond à une valeur de 50 μg/m3 en concentration moyenne journalière et le seuil d’alerte à 80 μg/m3 en concentration moyenne journalière. Source : Ineris/Prév’air
 
 <!-- p. 60 -->
-<!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
 
 GRAPHIQUE 12 : composition chimique des PM10 mesurée en fond urbain à Toulouse, du 13 au 21 janvier 2025 En µg/m3
 
@@ -1493,7 +1444,6 @@ Notes : la composition chimique des PM10 a été estimée en combinant les mesur
 [^47]: 47 Diamètre aérodynamique médian.
 
 <!-- p. 61 -->
-<!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
 
 GRAPHIQUE 14 : composition chimique des PM10 mesurée en fond urbain à Lyon, du 10 au 22 janvier 2025 En µg/m3
 
@@ -1536,7 +1486,6 @@ Il reposait initialement sur l’analyse chimique de filtres collectés en plusi
 En réponse au besoin grandissant d’information en temps quasi réel, des analyseurs automatiques (en particulier l’Aethalomètre multi-longueur d’onde AE33 et l’Aerosol Chemical Speciation Monitor (ACSM) dimensionnés pour la surveillance opérationnelle de la composition chimique des particules) permettent aujourd’hui de compléter ce dispositif. Depuis 2020, 12 sites de surveillance de fond urbain ou périurbain et de recherche académique sont équipés et permettent de suivre les composantes chimiques majeures des PM1.
 
 <!-- p. 62 -->
-<!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
 
 Du 4 au 5 mars, un second épisode d’ampleur nationale aux PM10 est survenu sous l’effet de conditions météorologiques anticycloniques, de températures douces pour la saison (température maximale journalière de 5 °C au-dessus des normales), mais des nuits fraîches. Ces conditions sont caractéristiques des épisodes de pollution de type printanier avec la contribution d’un large éventail de sources d’émissions : chauffage résidentiel, trafic routier, industrie et activités agricoles (intensification de l’épandage d’engrais dans les cultures lors de ces journées, source de NH3). Les régions du nord de l’Hexagone sont les plus affectées par l’augmentation des concentrations de particules (carte 12), avec en premier lieu les Hauts-de-France qui ont concentré une part importante des dépassements du seuil d’information et de recommandation constatés sur cette période. L’Île-de-France et la Normandie sont aussi touchées par des dépassements, mais plus localisés au niveau géographique que dans les Hauts-de-France (carte 13). L’analyse de la composition chimique des PM10 à partir des mesures de l’observatoire CARA sur Rennes, Paris et Lyon, a mis en évidence une contribution importante du nitrate d’ammonium, favorisée par la combinaison d’émissions du trafic routier et de NH3, et de la combustion de biomasse principalement liée au chauffage résidentiel au bois (graphiques 15, 16 et 17).
 
@@ -1549,7 +1498,6 @@ Source : Ineris/Prév’air
 Note : le seuil d’information et de recommandation correspond à une valeur de 50 μg/m3 en concentration moyenne journalière et le seuil d’alerte à 80 μg/m3 en concentration moyenne journalière. Source : Ineris/Prév’air
 
 <!-- p. 63 -->
-<!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
 
 GRAPHIQUE 15 : composition chimique des PM10 mesurée en fond urbain à Paris, du 27 février au 7 mars 2025 En µg/m3
 
@@ -1610,7 +1558,6 @@ Seuil d'information et de recommandation Seuil d'alerte
 Notes : la composition chimique des PM10 a été estimée en combinant les mesures à la station de l’ACSM et celles de l’analyseur de carbone suie AE33, en considérant un ratio PM2,5/PM1 de 1,2. Les mesures présentées sur ce graphique sont celles de la station Rennes Thabor. Source : observatoire CARA, juillet 2026
 
 <!-- p. 64 -->
-<!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
 
 GRAPHIQUE 17 : composition chimique des PM10 mesurée en fond urbain à Lyon, du 27 février au 6 mars 2025 En µg/m3
 
@@ -1649,7 +1596,6 @@ Un dernier épisode de pollution d’ampleur nationale aux PM10, intense mais de
 Ces apports de brumes de sable détériorent la qualité de l’air sur une période généralement assez courte de deux à trois jours. Ils sont souvent synonymes de hausse très rapide et importante des concentrations de particules jusqu’à contribuer à des dépassements du seuil d’alerte, comme ce fut le cas en Occitanie le 14 novembre. Ces apports provoquent également un nombre important de dépassements du seuil d’information et de recommandation.
 
 <!-- p. 65 -->
-<!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
 
 CARTE 14 : moyenne des concentrations journalières de fond en PM10, le 14 novembre 2025
 
@@ -1670,7 +1616,6 @@ Les brumes de sable sont des phénomènes naturels qui augmentent la concentrati
 Les données actuelles montrent des effets des brumes de sable sur la santé humaine similaires à ceux observés lors des épisodes de pollution en particules classiques : hausse de la mortalité non-accidentelle et augmentation des passages aux urgences, des hospitalisations et de la mortalité pour cause respiratoire ou cardiovasculaire. L’OMS a formulé des recommandations de bonnes pratiques spécifiques au phénomène de brumes de sable qui portent à la fois sur des politiques publiques générales et des actions à mener selon le contexte local.
 
 <!-- p. 66 -->
-<!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
 
 CARTE 16 : concentrations journalières de fond en PM10 dans les Caraïbes, le 1er juin 2025
 
@@ -1683,7 +1628,6 @@ Les dépassements des seuils d’information et de recommandation et des seuils 
 Le bilan des déclarations de ces dépassements permet de compléter le panorama des épisodes de pollution d’ampleur nationale présenté précédemment. En 2025, des déclarations ont ainsi été effectuées pour trois polluants : PM10, O3 et SO2 (graphique 18). Pour les PM10, elles ont eu lieu essentiellement de janvier à mars, en juin et en novembre. La région la plus touchée a été Auvergne – Rhône-Alpes avec un total de 113 déclarations, suivie ensuite par l’Occitanie, les Hauts-de-France et Provence-Alpes-Côte d’Azur avec entre 30 et 40 déclarations (graphique 19). Pour l’O3, les déclarations de dépassements ont eu lieu entre juin et août avec trois régions particulièrement touchées (Auvergne – Rhône-Alpes, Île-de-France et Provence-Alpes-Côte d’Azur). Enfin, une déclaration a eu lieu pour le SO2 en Normandie au mois de mars en lien avec une pollution d’origine industrielle.
 
 <!-- p. 67 -->
-<!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
 
 GRAPHIQUE 18 : déclarations mensuelles d’épisodes de pollution en 2025 En nombre de déclarations jour-département-polluant
 
@@ -1766,7 +1710,6 @@ Source : Vigilance atmosphérique, juin 2026. Traitements : Ineris/LCSQA
 - La présente partie dresse un bilan du respect de ces plafonds d’émission et de ces normes dans l’Union européenne en 2024 (dernière année disponible avec des données validées par les États membres).
 
 <!-- p. 70 -->
-<!-- entete-page: 5 / LE RESPECT DE LA RÉGLEMENTATION EN EUROPE -->
 
 ###### PARTIE 5
 
@@ -1783,7 +1726,6 @@ Source : Vigilance atmosphérique, juin 2026. Traitements : Ineris/LCSQA
 ###### En 2024, quatre États membres de l’UE, dont la France, présentent encore des dépassements des normes réglementaires de qualité de l’air pour les PM10 et le NO2
 
 <!-- p. 71 -->
-<!-- entete-page: 5 / LE RESPECT DE LA RÉGLEMENTATION EN EUROPE -->
 
 ###### 21 États membres, dont la France, respectent complètement leurs plafonds d’émission européens en 2024
 
@@ -1832,7 +1774,6 @@ Objectif atteint Réduction nécessaire : < 10 % Réduction nécessaire : 10 % �
 Lecture : pour le NH3, 23 États membres ont respecté en 2024 leurs plafonds d’émission fixés pour la période 2020-2029. En revanche, quatre États membres ont dépassé leurs plafonds d’émission de moins de 10 % en 2024. Notes : les données présentées sont celles de 2024, celles de 2025 n’étant pas encore disponibles au niveau européen ; elles n’ont pas encore été vérifiées par la Commission européenne ; elles tiennent compte uniquement des ajustements par secteurs d’émissions demandés par l’Irlande pour les COVNM car il s'agit d'une nouvelle soumission d'une demande précédemment approuvée. Champ : UE à 27. Source : AEE, National Emission reductions Commitments (NEC) Directive emission inventory data, 1980-2024, août 2026
 
 <!-- p. 72 -->
-<!-- entete-page: 5 / LE RESPECT DE LA RÉGLEMENTATION EN EUROPE -->
 
 L’atteinte des plafonds fixés pour 2030 et au-delà sera principalement conditionnée par la baisse des émissions de NOx, de NH3 et de PM2,5. En 2024, seuls la Belgique, l’Estonie, la Finlande, la Grèce, les Pays-Bas et la Slovaquie respectaient tous leurs plafonds pour 2030. Pour le NH3, 14 États membres doivent encore réduire leurs émissions : de moins de 10 % par rapport à 2024 pour dix d’entre eux et entre 10 et moins de 30 % pour les quatre restants (graphique 21). La Commission européenne48 juge la situation préoccupante pour le NH3 et estime que de nouvelles actions importantes doivent être mises en œuvre par les États membres pour réduire leurs émissions de ce polluant. Elle souligne également la nécessité de promouvoir de bonnes pratiques agricoles. Pour les NOx, 17 États membres n’ont pas encore atteint leur plafond pour 2030, dont un pour lequel la réduction nécessaire est supérieure ou égale à 50 % par rapport aux niveaux de 2024. Pour les PM2,5, 14 États membres devront encore réduire leurs émissions d’ici à 2030, dont cinq sont concernés par des baisses supérieures ou égales à 30 % par rapport aux émissions de 2024. Les efforts devront essentiellement porter sur les secteurs du chauffage résidentiel, de l’industrie manufacturière et extractive, ainsi que du transport routier.
 
@@ -1897,7 +1838,6 @@ Lecture : pour le NH3, 13 États membres ont respecté en 2024 leurs plafonds d�
 [^48]: 48 Rapport de la Commission au Parlement européen, au Conseil, au Comité économique et social européen et au Comité des régions. Quatrième édition du rapport « Perspectives en matière d'air pur », Commission européenne, mars 2025.
 
 <!-- p. 73 -->
-<!-- entete-page: 5 / LE RESPECT DE LA RÉGLEMENTATION EN EUROPE -->
 
 ###### En 2024, quatre États membres de l’UE, dont la France, présentent encore des dépassements des normes réglementaires de qualité de l’air pour les PM10 et le NO2
 
@@ -1912,14 +1852,12 @@ CARTE 17 : États membres de l’UE présentant, en 2024, des dépassements des 
 Notes : les données de concentrations présentées sont celles de 2024, celles de 2025 validées n’étant pas encore disponibles au niveau européen ; les données de modélisation n’ont pas été prises en compte ; les dépassements pour les PM10 liés à des événements naturels, ainsi qu’au salage et sablage des routes, sont pris en compte ici ; les normes réglementaires de qualité de l’air prises en compte sont les valeurs limites pour la protection de la santé pour le NO2, les PM10, les PM2,5 (détail des normes en annexe). Champ : UE à 27. Source : AEE, dataflow E1a données validées, août 2026
 
 <!-- p. 74 -->
-<!-- entete-page: 5 / LE RESPECT DE LA RÉGLEMENTATION EN EUROPE -->
 
 CARTE 18 : États membres de l’UE présentant, en moyenne sur la période 2023-2025, des dépassements de la norme réglementaire de qualité de l’air en vigueur à atteindre dans la mesure du possible (valeur cible) pour l’O3
 
 Notes : les données de concentrations présentées sont celles de 2024, celles de 2025 validées n’étant pas encore disponibles au niveau européen ; les données de modélisation n’ont pas été prises en compte ; les dépassements pour les PM10 liés à des événements naturels, ainsi qu’au salage et sablage des routes, sont pris en compte ici ; les normes réglementaires de qualité de l’air prises en compte sont les valeurs limites pour la protection de la santé pour le NO2, les PM10, les PM2,5 (détail des normes en annexe). Champ : UE à 27. Source : AEE, dataflow E1a données validées, août 2026
 
 <!-- p. 75 -->
-<!-- entete-page: 5 / LE RESPECT DE LA RÉGLEMENTATION EN EUROPE -->
 
 #### FOCUS
 
@@ -1936,7 +1874,6 @@ S’agissant des PM10, il est reproché à la France de ne pas se conformer aux 
 ###### >>>
 
 <!-- p. 76 -->
-<!-- entete-page: 5 / LE RESPECT DE LA RÉGLEMENTATION EN EUROPE -->
 
 ###### >>>
 
@@ -1955,7 +1892,6 @@ Au sein de l’Union européenne, quinze États membres, dont la France, font ac
 ##### SIGLES ET ABRÉVIATIONS
 
 <!-- p. 78 -->
-<!-- entete-page: ANNEXES -->
 
 ######  POUR ALLER PLUS LOIN
 
@@ -1982,7 +1918,6 @@ La surveillance de la qualité de l’air est confiée par l’État, dans chaqu
 En 2025, un réseau de 542 stations de mesures, complété par des outils de modélisation, permet de surveiller la qualité de l’air sur l’ensemble du territoire. Douze de ces stations font également partie du dispositif MERA. Ce dernier constitue la contribution française au dispositif européen de suivi des pollutions atmosphériques longues distances et transfrontières (European Monitoring and Evaluation Programme - EMEP).
 
 <!-- p. 79 -->
-<!-- entete-page: ANNEXES -->
 
 Plusieurs articles détaillent ce dispositif de surveillance :
 
@@ -2029,7 +1964,6 @@ La sensibilisation du public est également un moyen pour lutter contre la pollu
 - « La qualité de l’air racontée par la modélisation » : www. youtube.com/watch?v=mqe5MtR-TDE
 
 <!-- p. 80 -->
-<!-- entete-page: ANNEXES -->
 
 - « La qualité de l’air sous haute surveillance » : www.youtube.com/watch?v=5wJ7curxJX4
 
@@ -2042,7 +1976,6 @@ La sensibilisation du public se fait également au quotidien via la diffusion pa
 Dans un rapport de juillet 2020, la Cour des comptes dresse un bilan de la politique de lutte contre la pollution de l’air.
 
 <!-- p. 81 -->
-<!-- entete-page: ANNEXES -->
 
 ###### Des normes réglementaires de qualité de l’air sont fixées aux niveaux européens et français
 
@@ -2065,7 +1998,6 @@ Les définitions des objectifs des normes réglementaires de qualité de l’air
 - seuil d’alerte : « un niveau au-delà duquel une exposition de courte durée présente un risque pour la santé humaine de l’ensemble de la population et à partir duquel les États membres doivent immédiatement prendre des mesures ».
 
 <!-- p. 82 -->
-<!-- entete-page: ANNEXES -->
 
 <!-- tableau id=p082-t090 pages=82-83 -->
 - **Titre** : TABLEAU 1 : normes réglementaires de qualité de l’air en vigueur en 2025*
@@ -2127,10 +2059,8 @@ Les définitions des objectifs des normes réglementaires de qualité de l’air
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: ANNEXES -->
 
 <!-- p. 84 -->
-<!-- entete-page: ANNEXES -->
 
 <!-- tableau id=p084-t102 pages=84 -->
 - **Titre** : TABLEAU 2 : normes réglementaires de qualité de l’air fixées pour la protection de la santé par la directive (UE) 2024/2881 à atteindre au plus tard le 1er janvier 2030
@@ -2171,7 +2101,6 @@ Les définitions des objectifs des normes réglementaires de qualité de l’air
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: ANNEXES -->
 
 TABLEAU 3 : normes réglementaires de qualité de l’air fixées pour la protection de la santé pour l’O3 par la directive (UE) 2024/2881 à atteindre dans la mesure du possible au plus tard le 1er janvier 2030 ou le 1er janvier 2050
 
@@ -2226,7 +2155,6 @@ TABLEAU 4 : normes réglementaires de qualité de l’air fixées pour la protec
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: ANNEXES -->
 
 ###### Des valeurs guides fixées par l’OMS
 
@@ -2252,7 +2180,6 @@ L’OMS préconise des valeurs guides de qualité de l’air ambiant pour diffé
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: ANNEXES -->
 
 <!-- tableau id=p087-t121 pages=87 -->
 - **Titre** :  SIGLES ET ABRÉVIATIONS
@@ -2294,7 +2221,6 @@ L’OMS préconise des valeurs guides de qualité de l’air ambiant pour diffé
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: ANNEXES -->
 
 <!-- tableau id=p088-t074 pages=88 -->
 | NH 3 | Ammoniac |

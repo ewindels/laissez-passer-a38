@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -152,7 +151,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## ACTION EXTÉRIEURE DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action extérieure de l'État Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -195,7 +193,6 @@ Le programme 105 regroupe les moyens de l’action diplomatique de la France et 
 Les services émargeant sur le programme 105 couvrent ces objectifs : Direction générale des affaires politiques et de sécurité (qui comprend notamment la Direction de la coopération de sécurité et de défense), Direction de l’Union européenne, Direction générale de l'administration et de la modernisation, Direction du numérique, Protocole, Direction de la communication et de la presse, Archives, etc. Les moyens du Centre de crise et de soutien (CDCS) relèvent également, pour partie, du programme 105. C’est grâce aux efforts du CDCS, des postes diplomatiques et consulaires ainsi qu’aux moyens du programme 105 que des opérations parfois de grande envergure d’assistance et de rapatriement des Français bloqués à l’étranger ont été possibles (crise Covid-19 notamment).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Action extérieure de l'État Mission 9 -->
 
 En masse de crédits, les contributions européennes et internationales occupent une place centrale. Ces contributions continueront à représenter, hors dépenses de personnel, les deux tiers des crédits du programme 105, hors titre 2. Elles recouvrent les contributions versées par la France :
 
@@ -230,7 +227,6 @@ En 2021, le réseau consulaire est constitué de 207 postes consulaires. Il est 
 Les postes consulaires sont également en première ligne en matière de sécurité des Français de l’étranger dans un contexte marqué par l’accroissement de situations de crise dans de nombreux pays et par l’impact des catastrophes naturelles majeures. Sous l’égide du centre de crise et de soutien, les postes consulaires, en charge de l’élaboration des plans de sécurité, sont l’échelon opérationnel de la préparation et à la mise en œuvre de la gestion des crises.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action extérieure de l'État Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 En 2021, le réseau consulaire reste fortement impacté par la pandémie de Covid-19. Malgré des conditions sanitaires locales parfois complexes, les consulats, service public de proximité, ont continué de fonctionner pour répondre à leurs missions prioritaires. Ils ont, entre autres, continué à soutenir les Français impactés financièrement par la crise sanitaire en allouant des aides sociales (dont le secours occasionnel de solidarité mis en œuvre spécialement pour faire face aux conséquences de la crise sanitaire) et des subventions aux associations leur portant secours, ainsi qu’organisé la vaccination des communautés françaises, dans les pays dépourvus de solution locale satisfaisante.
 
@@ -263,7 +259,6 @@ Cette politique se déclinera selon les principaux axes stratégiques suivants :
 Les actions financées par ce programme seront mises en œuvre par l’administration centrale, qui s'appuiera largement sur les opérateurs de l'action extérieure de l’État (Agence pour l'enseignement français à l'étranger - AEFE, Institut Français, Campus France, Atout France), mais également - pour une large part - par le réseau culturel et de coopération du ministère (notamment les services de coopération et d’action culturelle, le réseau des Instituts français locaux et des Unités mixtes des Instituts français de recherche à l’étranger- UMIFRE).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Action extérieure de l'État Mission 11 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -296,7 +291,6 @@ Les actions financées par ce programme seront mises en œuvre par l’administr
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action extérieure de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -337,7 +331,6 @@ Les actions financées par ce programme seront mises en œuvre par l’administr
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Action extérieure de l'État Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -367,7 +360,6 @@ Les actions financées par ce programme seront mises en œuvre par l’administr
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Action extérieure de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p014-t114 pages=14 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -395,7 +387,6 @@ Les actions financées par ce programme seront mises en œuvre par l’administr
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Action extérieure de l'État Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -427,7 +418,6 @@ Les actions financées par ce programme seront mises en œuvre par l’administr
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Action extérieure de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p016-t114 pages=16 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -467,7 +457,6 @@ Les actions financées par ce programme seront mises en œuvre par l’administr
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE L'EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -502,7 +491,6 @@ Au titre de l’objectif n°1, dans le domaine de la sécurité, l'accent est mi
 L'objectif n° 2 se traduit par le financement de quatre-vingt-trois organisations internationales et européennes ainsi que d'autres instruments internationaux auxquels la France est partie (700,8 M€). Ce financement marque notre volonté d’agir comme acteur de premier plan en faveur du multilatéralisme et de participer de manière active au traitement des questions globales (sécurité, environnement, commerce, énergie). Les opérations de maintien de la paix représentent 38,5% des crédits comptabilisés pour la réalisation de cet objectif.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde PRÉSENTATION STRATÉGIQUE Programme n° 105 19 -->
 
 L'objectif n° 3 veille à assurer le fonctionnement du réseau diplomatique (260,5 M€) indispensable pour relayer et mettre en œuvre les décisions prises par les plus hautes autorités de l'État. Ce réseau évolue constamment pour s'adapter à un monde en pleine transformation et répondre à des défis toujours plus nombreux. Dans le cadre de la réforme des réseaux de l'État à l'étranger, l'essentiel des crédits de fonctionnement et de déplacement gérés par les autres administrations à l'étranger ont été transférés au ministère, essentiellement sur le programme 105. Cette réforme très avancée apporte des résultats notables en termes d’optimisation des moyens de fonctionnement du réseau et cet effort de rationalisation se poursuit.
 
@@ -537,7 +525,6 @@ Les dépenses de fonctionnement des directions dédiées à la conduite d'ensemb
 ### INDICATEUR 3.5 Efficience de la fonction achat
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -574,7 +561,6 @@ Au Sahel  :
 - Vigilance sur le déroulement de la transition au Mali, dans le contexte deuxième coup d’État de mai 2021 et de la préparation des élections présidentielles et législatives de février/mars 2022 ; poursuite de l’accompagnement du processus de paix au Nord-Mali.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 21 -->
 
 - Suivi de la transition au Tchad ouverte par le décès du président Déby (avril 2021), devant déboucher sur l’organisation d’élections générales fin 2022 ; vigilance sur les nombreuses menaces transfrontalières auxquelles le pays reste confronté (notamment Boko Haram dans le Bassin du Lac Tchad, et groupes armés dans le Sud libyen).
 
@@ -615,7 +601,6 @@ Avec l’ensemble du continent africain :
 - Sortie de crise en Libye : fédérer les pays participant au processus de Berlin en vue d’obtenir l’application des résolutions onusiennes relatives au processus politique, notamment les élections, le retrait des forces étrangères et l’unification des institutions.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 - Accompagnement du dialogue national pour résoudre la crise institutionnelle en Tunisie.
 
@@ -656,7 +641,6 @@ Avec l’ensemble du continent africain :
 - Dans le contexte de la PFUE et de la priorité accordée à la région des Balkans occidentaux plus généralement (cf. stratégie française pour les Balkans occidentaux), une conférence « PFUE/Balkans occidentaux »
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 23 -->
 
 consacrée aux enjeux et défis de la lutte contre le terrorisme sera organisée conjointement par les ministères de l’Europe et des Affaires étrangères et de l’Intérieur. En outre, la France accueillera éventuellement un sommet sur le dialogue Belgrade/Pristina.
 
@@ -701,7 +685,6 @@ Portées par la Direction des Affaires Stratégiques, de Sécurité et du Désar
 - Poursuite de l’adéquation de nos moyens opérationnels à la menace posée par Daech et Al-Qaïda au Levant, au sein de l’effort international auprès des forces de sécurité irakiennes et au Sahel, avec les acteurs locaux, dans le cadre de la Coalition du Sommet de Pau de 2020 et en cohérence avec la restructuration annoncée de notre posture stratégique régionale. Nous continuerons à lutter contre le financement des groupes terroristes, l’utilisation d’internet à des fins terroristes et les manipulations de l’information pouvant avoir un impact immédiat sur nos intérêts de sécurité. S’y ajoutera une mobilisation internationale accrue contre la radicalisation et en soutien des capacités des États les plus vulnérables à la menace terroriste, enfin sur le suivi des combattants terroristes étrangers.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 - Renforcement et cohérence de la posture stratégique de la France, en lien avec ses partenaires et alliés de l’UE et de l’Alliance atlantique, en réponse à l’accroissement de la compétition de puissance, en particulier dans la zone Indopacifique. Elle s’attachera en particulier à expliquer et valoriser auprès de ses partenaires les actions, déploiements et coopérations opérationnelles de nos forces armées, en promouvant une approche de sécurité coopérative et inclusive.
 
@@ -736,7 +719,6 @@ Portées par la Direction des Affaires Stratégiques, de Sécurité et du Désar
 - S’agissant de l’endiguement de la menace aux frontières Nord des pays côtiers, la DCSD, sous financement de l’UE y poursuivra son action via les projets DEFEND de renforcement capacitaire au Bénin, au Togo, au Burkina Faso et au Ghana.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 25 -->
 
 #### Liban :
 
@@ -779,7 +761,6 @@ Sous-indicateur 2 - « Coût unitaire des formations par élève » = Budget d
 Sous-indicateur 3 - « Part des femmes participant aux formations » = Nombre de femmes participant aux formations rapporté au nombre total de personnes formées, que les formations ou stages aient lieu en France (Centres de formation du MINARM ou du MININT) ou à l‘étranger (ENVR).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -806,7 +787,6 @@ L’objectif à atteindre est une hausse progressive de ce taux à partir d’un
 La prévision pour 2022 est de 2,16 % et la cible 2023 de 2,50 %, la DCSD cherchant à encourager les États partenaires à présenter la candidature de femmes au titre des formations qu'elle finance.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 27 -->
 
 ### INDICATEUR 1.2 – Veiller à la sécurité des Français à l'étranger
 
@@ -851,7 +831,6 @@ A l’issue du premier semestre 2021, aucune des crises suivies par le CDCS n’
 Pour les personnes inquiètes pour leurs proches, le temps d’attente au téléphone est pénible et doit être réduit au mieux.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Cet indicateur, introduit lors du PAP 2020, a été évalué pour 2019. Sur les deux cellules de crises ouvertes (crash aérien d’Ethiopian Airlines et attentats au Sri Lanka), le Centre de crise et de soutien a traité au total quelque 2  600 appels avec de grandes fluctuations du nombre d’appels concomitants entraînant un temps d’attente variable. Il a pu contenir le temps d’attente à 23 secondes par appel en moyenne, grâce à la mobilisation des agents d’astreinte, à l’appel aux volontaires de la Croix-Rouge, à une gestion fine des effectifs de réponse téléphonique prévoyant notamment des renforts lors des pics prévisibles consécutifs à la diffusion d’un communiqué de presse et aux journaux télévisés de 13h et 20h.
 
@@ -888,7 +867,6 @@ Les principales négociations suivies par le MEAE dans les enceintes internation
 - Le congrès de l’Union Internationale des Télécommunications, et l’élection de son nouveau Secrétaire général.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 29 -->
 
 #### AXE 2 : LES PRINCIPALES REFORMES APPORTÉES AU FONCTIONNEMENT ET A L’ARCHITECTURE DES ORGANISATIONS INTERNATIONALES
 
@@ -925,7 +903,6 @@ La solidarité européenne, dans les domaines suivants :
 - Frontières et migrations : projet de révision du code frontières Schengen prévu mi-novembre, renforcement des frontières extérieures, pacte sur la migration et l’asile qui repose sur un juste équilibre entre la solidarité et la responsabilité entre les États membres.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 - Négociations commerciales qui fixent de nouvelles exigences en matière de réciprocité (filtrage investissements étrangers) et défendent la ré-industrialisation pour réduire nos dépendances industrielles stratégiques.
 
@@ -967,7 +944,6 @@ Sous-indicateur 2 « Effectifs totaux des administrateurs français au sein de 
 La prévision pour 2021 et 2022 a été actualisée au regard de l’évolution des effectifs observée au 31 mai 2021 par rapport au début de l’année et à l’évolution de la situation internationale qui voit un renforcement des besoins opérationnels, et donc humains et financiers, de certaines OMP (MINUSMA et MINUSCA), les autres se maintenant. Une baisse des effectifs observée à l’été 2020, qui s’est avérée conjoncturelle (liée aux relèves effectuées) a été projetée en 2021, ce qui explique l’écart entre la prévision initiale 2021 et la prévision actualisée.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 31 -->
 
 ### Sous-indicateur 2 - « Effectifs totaux des fonctionnaires internationaux français et comparaison avec autres effectifs »
 
@@ -1014,7 +990,6 @@ Sur le volet bilatéral, l’activité est restée très soutenue y compris dura
 Dans le cadre des différentes enceintes de travail (7 commissions intergouvernementales  : France-Italie (CIG du Tunnel du Mont-Blanc et CIG du Tunnel routier du Fréjus), France-Espagne (CIG du Tunnel routier du Somport et CIG des Pyrénées), France-Allemagne-Luxembourg (CIG de la commission de la Moselle internationale), France-Allemagne-Suisse (CIG du Rhin Supérieur), Franco-Suisse (dialogue frontalier franco-suisse), CIG pour l’amélioration des liaisons franco-italiennes dans les Alpes du Sud, Comité de Coopération Transfrontalière du Traité d’Aix-La-Chapelle et conférences et groupes de travail extérieurs, à l’invitation de la Mission Opérationnelle Transfrontalières ou d’universités), le nombre de dossiers traités par l’ambassadeur pour les commissions intergouvernementales, la coopération et les questions transfrontalières est estimé à 20 pour l’année 2021. Ce chiffre devrait rester stable pour 2022.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Son activité concrète inclut des analyses juridiques (par exemple, droit du travail applicable dans le secteur suisse de l’aéroport de Bâle-Mulhouse, ratification d’accords sur les bureaux nationaux à contrôles juxtaposés), la rédaction de textes prescriptifs (rédaction d’un chapitre frontalier pour le futur traité de coopération franco-italien et d’une stratégie frontalière franco-espagnole, en collaboration interministérielle), le portage interministériel de certains enjeux (notamment l’inscription de liaisons ferroviaires transfrontalières sur la carte des réseaux trans-européens, le désamorçage de tensions franco-genevoises sur deux projets d’investissements à la frontière) et une coopération étroite avec les parlementaires sur tous sujets transfrontaliers (notamment, pour l’assouplissement des contrôles aux frontières et des projets d’infrastructures).
 
@@ -1053,7 +1028,6 @@ La cible 2023 repose sur l’hypothèse d’une stabilité du taux de change et 
 La recherche de performance au MEAE s’inscrit dans un double contexte de complexification des enjeux internationaux et de rationalisation des coûts. L’efficacité de l’outil diplomatique et des fonctions de soutien conditionne la qualité du pilotage de l’action de l’État à l’étranger. Dans cette optique, la direction générale de l’administration et de la modernisation (DGAM) en assure l’optimisation, qu’il s’agisse des ressources humaines, des systèmes d’information et de télécommunications, de la politique immobilière ou de la politique des achats.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 33 -->
 
 Le troisième objectif présente cinq indicateurs interministériels qui témoignent de l’engagement du MEAE à poursuivre l’optimisation du réseau diplomatique et consulaire, dans le respect des priorités d'Action publique 2022, ceci afin de mieux accomplir les missions qui lui sont confiées.
 
@@ -1090,7 +1064,6 @@ Ainsi, la prévision actualisée 2021 qui s’établit à 5,16 % correspond au t
 La légère évolution prévisionnelle du taux de BOE entre 2021 et 2022 s’explique principalement par une augmentation du plafond d’emplois. En conséquence, en s’appuyant sur les prévisions d’évolution de la structure des effectifs d’ici la fin de l’année 2022, le taux de BOE prévisionnel s’élèverait à 5,26% et ce grâce à une politique volontariste du MEAE en matière de recrutement de BOETH dont le nombre devrait s’établir, en prenant en compte les départs en retraite, les recrutements et les renouvellement, à 383. L’inconnue principale reste le nombre escompté de renouvellements de reconnaissance de la qualité de travailleurs handicapé (RQTH) en 2022. C’est pourquoi la direction des ressources humaines a veillé à systématiquement avertir et relancer les agents dont le justificatif arrive à échéance afin qu’il n’y ait pas d’interruption dans la prise en compte de leur statut. Par ailleurs, la nouvelle campagne de sensibilisation devrait porter ses fruits qui seront à constater dans le RAP 2022.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR transversal *
 
@@ -1140,7 +1113,6 @@ Les effectifs physiques du ministère de l'Europe et des affaires étrangères a
 En raison de la crise de la covid-19, un investissement important a été engagé par le MEAE afin de doter, dans le cadre de la mise en place du travail à distance, les agents en administration et dans les postes à l’étranger d’outils de mobilité adaptés (PC portables, tablettes, smartphones…).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 35 -->
 
 Cette mesure, qui a eu un impact significatif sur les dépenses bureautiques en 2020, a été poursuivie en 2021 et accentuée en cours de gestion. En effet, le déploiement de nouveaux matériels a entraîné l’achat de licences bureautiques supplémentaires ainsi qu’une augmentation de la prestation d’externalisation de la gestion du parc bureautique de l’administration centrale. Après cet effort financier qui a permis de doter 80 % des agents du MEAE en outils de mobilité, la programmation initiale 2022 de la brique « services bureautiques » verra une diminution sensible de ses crédits.
 
@@ -1189,7 +1161,6 @@ Le ratio est en baisse par rapport à 2020 car le nombre de poste de travail a �
 Ce ratio prend en compte les budgets alloués pour les travaux d’entretien courants et de maintenance en France et dans l’ensemble des postes à l’étranger.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Concernant ces derniers, alors que le budget était prévu à la baisse en prévision 2020, il a pu être maintenu à son niveau de 2019 grâce à un redéploiement de crédits provenant d’activités qui ont été réduites en raison de la crise sanitaire de la covid-19. Pour 2021 et 2022, les crédits mis en place à destination de nos postes ont été revus à la baisse pour s’établir à leur niveau des années pré-covid-19.
 
@@ -1233,7 +1204,6 @@ En ce qui concerne les projets informatiques, les coûts et durées pris en comp
 En ce qui concerne les projets immobiliers, la date d’initialisation d’un projet (c’est-à-dire l’acte déclencheur du calcul des indicateurs sur l’opération, et la date à laquelle sont évaluées le délai et le coût initial d’une opération) est la date de finalisation des études de programmation. Ce choix de date d’initialisation n’est pas neutre en termes de délais pour une opération immobilière dans la mesure où il peut exister, entre la finalisation de la programmation et le lancement des études de conception, des délais de validation (essentiellement budgétaires et politiques). Seuls les projets dont le montant initial est supérieur ou égal à 5 M€ sont considérés.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 37 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1269,7 +1239,6 @@ Ces retards ont eu une incidence budgétaire limitée. En effet, la sous-consomm
 A compter du RAP 2019, seules les opérations financées sur les crédits du programme 105 sont prises en compte pour le calcul de cet indicateur.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Par rapport au PAP 2021, une opération immobilière d’un montant supérieur à 5 M€ a été ajoutée. Il s’agit de la reprise et de l’achèvement des travaux du campus diplomatique à Tripoli avec une livraison du site prévue au 1 er semestre 2022.
 
@@ -1316,7 +1285,6 @@ La prévision actualisée 2021 est maintenue à l’identique et ce, pour trois 
 Les éléments mentionnés ci-dessus sont également valables pour la prévision 2022.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1351,7 +1319,6 @@ Les éléments mentionnés ci-dessus sont également valables pour la prévision
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1384,7 +1351,6 @@ Les éléments mentionnés ci-dessus sont également valables pour la prévision
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 41 -->
 
 <!-- tableau id=p041-t226 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1406,7 +1372,6 @@ Les éléments mentionnés ci-dessus sont également valables pour la prévision
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1453,7 +1418,6 @@ Les éléments mentionnés ci-dessus sont également valables pour la prévision
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 43 -->
 
 Le programme 105 « Action de la France en Europe et dans le monde » bénéficie d'un transfert entrant de 2 ETPT et 278 000 € de crédits de titre 2 dont 36 133 € de crédits CAS "Pensions" correspondant à l'effet report de la fermeture de la trésorerie auprès de l'ambassade de France (TAF) de Djibouti en provenance du programme 156 «  Gestion fiscale et financière de l'État et du secteur public local ».
 
@@ -1492,7 +1456,6 @@ L’évolution du plafond d’emplois du ministère de l’Europe et des affaire
 - une mesure de périmètre de +2 ETPT en provenance de la caisse nationale d'assurance vieillesse (CNAV) à destination du programme 151, dans le cadre d’une convention de partenariat entre le MEAE et la CNAV afin de lutter contre la fraude au certificat d’existence.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Au périmètre ministériel, en 2022, le plafond d’autorisation d’emplois connaîtra donc une hausse de  43 ETPT et s’établira à 13 606 ETPT.
 
@@ -1525,7 +1488,6 @@ HYPOTHÈSES D’ENTRÉES
 Au niveau ministériel, le remplacement des partants est assuré dans la limite des évolutions du plafond d’emplois présentées ci-dessus. Les entrées d’agents titulaires se font presque exclusivement sur des postes d’administration centrale (première affectation des lauréats de concours avant un départ à l’étranger).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 45 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1577,7 +1539,6 @@ Action 1 : COORDINATION DE L’ACTION DIPLOMATIQUE
 - État-major du ministère (cabinets du ministre, du ministre délégué et des secrétaires d’État ; secrétariat général) ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Inspection générale, conseillers diplomatiques du Gouvernement, centre d’analyse, de prévision et de stratégie, centre de crise ;
 
@@ -1620,7 +1581,6 @@ Le recrutement des 80 apprentis visés au périmètre ministériel pour l’ann�
 L’indicateur de gestion des ressources humaines de la mission est affiché en tant qu’indicateur de performance 3.2 au niveau du programme 105.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 47 -->
 
 <!-- tableau id=p047-t171 pages=47 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1682,7 +1642,6 @@ Le montant prévu au titre du versement de l'allocation d'aide au retour à l'em
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le socle de prévision d’exécution 2021 hors compte d'affectation spéciale (CAS) «  Pensions » du programme 105 s’élève à 572,75 M€ et tient compte du débasage de dépenses au profil atypique d'un montant de -1,61 M€, dont la garantie individuelle du pouvoir d’achat (-0,08 M€) et l'indemnisation des jours compte épargne-temps (-1,53 M€).
 
@@ -1715,7 +1674,6 @@ Ces coûts estimés sont calculés à partir des derniers coûts constatés.
 L'évolution des coûts moyens des G2 résulte principalement de la variation du coût de l’indemnité de résidence à l’étranger en fonction, notamment, de la situation administrative et du pays d’affectation des agents du réseau.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 49 -->
 
 Les coûts globaux des agents de droit local (ADL - catégorie G5) sont calculés au prorata des plafonds d'emplois exécutés, sur l'ensemble des crédits 2020, hors prestations sociales et hors indemnités de fin de fonctions.
 
@@ -1761,7 +1719,6 @@ Pour 2022, outre la revalorisation annuelle des cadres salariaux des agents de d
 - des mesures de revalorisation de la rémunération des nouveaux agents contractuels des filières spécialisées.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p050-t161 pages=50 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -1790,14 +1747,12 @@ Concernant la contribution versée à la Mutuelle des Affaires étrangères et e
 Par ailleurs, des associations bénéficient de subventions (notamment AFCA – Association Française des Conjoints d’Agents, AACS – Association Artistique Culturelle et Sportive à Paris, ASCAEN – Association Sportive et Culturelle des Affaires Étrangères à Nantes, AAEMAE – Association Amicale d’Entraide des Affaires étrangères, ARAMAEN – Association des Retraités et Anciens du MEAE à Nantes, AREMAE - Association des Retraités du MAE à Paris). Ces associations proposent des activités artistiques, culturelles et sportives ou mènent des actions sociales au bénéfice du personnel, des retraités et de leur famille.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 51 -->
 
 La dotation prévention / secours concerne les frais médicaux (analyses, consultations) liés aux visites de départ en poste et le fonctionnement du service de la médecine de prévention. Elle inclut aussi la prise en charge d’éventuels frais médicaux exceptionnels d’agents de droit local (ADL), ainsi que les frais médicaux de ces agents dans 15 pays où le système de couverture santé est défaillant.  Les dépenses à destination des ADL ont connu ces dernières années une forte augmentation qui pourrait se poursuivre en 2022 en lien avec la situation sanitaire mondiale.
 
 Les autres types de dépenses concernent notamment les fêtes de Noël de Paris et de Nantes pour les enfants d’agents jusqu'à 12 ans révolus, le paiement des consultants spécialisés (psychologue, notaire, avocat), mis à disposition des agents par le service social à Paris et à Nantes ainsi que   l’adhésion du ministère au CINDEX, organisme permettant aux conjoints d’agents de bénéficier de certains avantages lorsqu’ils suivent leur conjoint en poste à l’étranger.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1843,7 +1798,6 @@ L’objectif de déploiement d’une version complète au 1er janvier 2021 n’a
 Ce report des développements sur l'année 2021 a un impact budgétaire limité : la sous-consommation constatée sur l’exercice 2020 (-500 k€), liée à l'arrêt des développements durant le confinement, a mécaniquement engendré une surconsommation sur 2021 d'environ 500k€. Le montant pluriannuel du projet demeure donc constant.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 53 -->
 
 ### GAINS DU PROJET
 
@@ -1887,7 +1841,6 @@ Le projet « Saphir » (système d’archivage pour l’histoire, l’informatio
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p054-t130 pages=54 -->
 - **Titre** : Évolution du coût et de la durée
@@ -1909,7 +1862,6 @@ Le projet s'inscrit dans le « cadre stratégique commun de modernisation des ar
 Il est destiné à répondre à l'obligation légale d'archivage. Les gains sont difficilement chiffrables étant donné qu'il est question d'une valeur non destructive ; le projet ne permet pas d'engendrer des gains, mais de se prémunir d'une perte.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 55 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1950,7 +1902,6 @@ Les engagements non couverts au 31 décembre 2021 sont estimés à 110 M€ et c
 - des restes à payer sur divers engagements non soldés en fin de gestion à l'administration centrale ou à l'étranger.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2002,7 +1953,6 @@ Les dépenses hors titre 2 de l'action n°1 "Coordination de l'action diplomatiq
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 57 -->
 
 La dotation de l'enveloppe  visites en France de chefs d’État et de gouvernement est destinée à couvrir les dépenses liées aux visites d'État, officielles, ou de travail des chefs d'État et de gouvernement étrangers en France. Les visites d’État, au format le plus important, se caractérisent notamment par un pavoisement spécifique de certains édifices publics et d’artères de la ville de Paris et peuvent s’accompagner de déplacements en région. Le coût global d’une visite d’État est en moyenne de 0,14 M€. Les visites de travail représentent environ 70% de l’ensemble des visites (environ soixante-dix par an), les visites officielles environ 15% (une quinzaine de visites) et les autres visites 15% (une quinzaine de visites, dont une à deux visites d'État).
 
@@ -2036,7 +1986,6 @@ La dotation pour les conférences intermédiaires permet de couvrir les frais li
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les frais de déplacements ministériels couvrent les frais de transport et d’hébergement des délégations ministérielles. Le nombre de missions et de missionnaires est lié à l’activité politique du ministère et au contexte international.
 
@@ -2070,7 +2019,6 @@ Les actions de communication événementielle visent notamment à renforcer aupr
 Destinées à informer et faire comprendre au grand public, français et étranger, les enjeux de l'action extérieure et des actions et positions internationales de la France, les actions de communication digitale et audiovisuelle permettent au ministère de l’Europe et des affaires étrangères d'assurer une présence toujours plus dynamique sur internet et les réseaux sociaux, avec pédagogie et fiabilité.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 59 -->
 
 Elles se traduisent concrètement par :
 
@@ -2128,7 +2076,6 @@ Pour les subventions, 0,19 M€ seront alloués aux associations de victimes et 
 Les dépenses hors titre 2 de l'action n° 2 "Action européenne" s'élèvent à 49,32 M€. L'action regroupe les dépenses réalisées au titre des contributions européennes (48,54 M€) et les activités hors contributions (0,77 M€).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p060-t173 pages=60 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2188,7 +2135,6 @@ Par ailleurs, des crédits supplémentaires ont été alloués à hauteur de 0,7
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 61 -->
 
 ### ACTION 34,9 %
 
@@ -2216,7 +2162,6 @@ Le barème des quotes-parts pour le financement du budget ordinaire de l'ONU s�
 Les contributions additionnelles octroyées en PLF 2021 dans les domaines de la prévention des conflits, des affaires stratégiques et de désarmement, de l'influence par le droit ont été reconduites en 2022 et des mesures nouvelles complémentaires ont été proposées, notamment en faveur de l’attractivité du territoire français en vue d’accueillir de nouvelles organisations internationales. En outre, les crédits alloués aux programmes jeunes (Jeunes experts associés et volontaires des Nations Unies) ont été augmentés.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 66% en valeur des contributions (y compris les OMP) sont appelés en devises et sont donc tributaires de l’évolution de différents taux de change. 89% des contributions en devises sont libellés en dollars des États-Unis (USD). A cet égard, compte tenu du taux de change retenu en budgétisation, à périmètre constant, les crédits en euros alloués en PLF 2022 baissent par rapport à la LFI 2021.
 
@@ -2268,7 +2213,6 @@ Toutes les contributions payables en devises ont été valorisées en euros aux 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 63 -->
 
 La baisse des OMP en 2022 est principalement imputable à un effet de barème.
 
@@ -2315,7 +2259,6 @@ Les efforts entrepris en LFI 2021 seront poursuivis dans les domaines suivants 
 - le financement du programme Jeunes experts associés (JEA) qui constitue un outil d'influence majeur et permet de maintenir la présence française à plus long terme dans les organisations internationales. Une augmentation de 1,1 M€ est prévue.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - les contributions volontaires en matière de sécurité sont renforcées (+1 M€) afin de poursuivre le soutien apporté à l’AIEA, l’OIAC et l’OSCE, conformément aux engagements politiques du Président de la République et du ministre.
 
@@ -2360,7 +2303,6 @@ Outre la mise en œuvre de mesures nouvelles, il convient de souligner les évol
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 65 -->
 
 Le budget des contributions internationales en devises est en augmentation de 1,17 M€ par rapport à la LFI 2021.
 
@@ -2390,7 +2332,6 @@ Dans ses modes d'action, la DCSD décline ses savoir-faire en les adaptant aux b
 Depuis 2018 et le prolongement du plan d'action gouvernemental contre la radicalisation et le terrorisme (PART) via le plan d’action contre le terrorisme, la DCSD a réorienté une large partie de sa coopération structurelle vers la réforme des systèmes de sécurité (RSS), la lutte contre le terrorisme ainsi que les migrations irrégulières.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p066-t150 pages=66 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2431,7 +2372,6 @@ Les objectifs poursuivis par les différents projets de la DCSD relèvent notamm
 - du développement de leur capacité à participer/conduire des opérations de maintien de la paix dans une approche de coopération régionale. Les actions menées permettent de développer la coopération régionale militaire et de défense, ainsi que les capacités de différents pays, d'organismes et d’organisations à vocation régionale à développer leurs contributions aux opérations de maintien de la paix (OMP) dans les zones où ils sont appelés à intervenir.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 67 -->
 
 Les actions consacrées à la formation de l'encadrement (défense et sécurité) des partenaires sont évaluées à 21,47 M€.
 
@@ -2466,7 +2406,6 @@ Les actions consacrées à l’ingénierie de sécurité et de défense sont év
 L'expertise conceptuelle, technique et logistique met les savoir-faire français à la disposition du pays ou de l'organisation bénéficiaire dans tous les domaines ayant trait à la (re)structuration des forces armées et de sécurité par l'intermédiaire d'audits, d'évaluations et d'appui à la mise en œuvre dans une grande variété de disciplines : organisation des armées, directions ou services (finances, ressources humaines, administration), expertise technique spécifique sur une capacité ou un équipement, santé, commandement, etc.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Ces actions se décomposent de la manière suivante :
 
@@ -2489,7 +2428,6 @@ Ces actions se décomposent de la manière suivante :
 - l’acheminement de matériels et équipements (0,7 M€) concerne le transport par voie terrestre, maritime ou aérienne vers les pays bénéficiaires des matériels et équipements achetés par la DCSD.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 69 -->
 
 ### ACTION 13,8 %
 
@@ -2541,7 +2479,6 @@ L'action n°6 "Soutien" finance le fonctionnement de l'administration générale
 Les crédits dédiés aux frais de mission des services sont directement liés à l’activité politique et administrative du MEAE, et sont par conséquent tributaires du contexte et du calendrier international. Les missions constituent un outil de rayonnement et d’action nécessaire au ministère. L’achat de billets à contraintes (tarifaires ou trajets avec escales et aéroports alternatifs) est privilégié car moins onéreux dès lors que les conditions de réalisation des missions s’y prêtent. Par ailleurs, le raccordement à un outil de réservation en ligne, dans le cadre du marché voyagiste avec l’UGAP, favorise une meilleure maîtrise du coût d’achat des titres de transport.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le ministère compensera les émissions de CO2 générées par les déplacements aériens de ses agents, conformément aux engagements de l'État pour des services publics éco-responsables (circulaire du Premier ministre du 25 février 2020). Le périmètre de cette compensation tient compte des impératifs de mobilité des agents.
 
@@ -2574,7 +2511,6 @@ Le budget prévu pour le parc automobile est consacré à l'achat, via un march�
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 71 -->
 
 L’augmentation de 2,6 M€ sur la ligne des Formations sera consacrée à la création d’une école diplomatique et consulaire ainsi que le financement de nouvelles mesures de formation, notamment la formation en ligne ainsi que des actions au niveau de l’apprentissage, des stages et du compte personnel de formation (CPF).
 
@@ -2599,7 +2535,6 @@ Les crédits consacrés à l’action sociale sont détaillés dans la partie re
 La ligne divers recouvre les prises en charge d’aménagements de poste de travail des agentes et agents en situation de handicap. Ces dépenses concernent à la fois des aménagements mobiliers, informatiques mais aussi des prestations. Des actions de communication et de sensibilisation autour du handicap en milieu professionnel sont également prises en charge afin de permettre au ministère de poursuivre sa politique volontariste dans ce domaine.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Sont par ailleurs imputées sur cette ligne les dépenses relatives aux frais de justice et aux contentieux, aux remboursements des mises à disposition, aux impressions de l’annuaire diplomatique et du magazine «Correspondances» ainsi que le versement de la contribution au Fond pour l’insertion des personnes handicapées dans la fonction publique et, le cas échéant, au titre du dispositif des nominations équilibrées.
 
@@ -2640,7 +2575,6 @@ Le budget 2021 de la DNUM aura permis la dotation à 80% des agents du MEAE en o
 Les solutions d’impression recouvrent la location des copieurs multifonctions et l’achat des consommables en administration centrale (0,75 M€).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 73 -->
 
 Les crédits de la rubrique télécommunications individuelles (4 M€) sont dévolus aux solutions de téléphonie fixe et mobile ainsi qu’à l’audiovisuel (solutions de projection et studios de visioconférence) mis à disposition des utilisateurs individuels et des services en administration centrale et dans les postes diplomatiques, soit sous la forme matérielle (téléphones fixes et portables, vidéoprojecteurs, câblages), soit d’abonnements ou de facturations individuelles ou collectives. Elle comprend l’intégralité des coûts des solutions de mobilité hybrides (voix-données). En outre, la modernisation de l’infrastructure de visioconférence interne au MEAE se poursuit afin de permettre une meilleure interconnexion avec le monde extérieur (0,2 M€ en 2021).
 
@@ -2665,7 +2599,6 @@ Enfin, une dépense nouvelle de 0,5 M€ sera consacrée à la mise en place d�
 L’enveloppe de 19,2 M€ allouée aux projets informatiques est répartie en six domaines fonctionnels en référence au plan d’occupation des sols (POS) du système d’information des services publics français.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le domaine ressources humaines représente la part la plus importante des dépenses (8,5 M€ en AE et 3,5 M€ en CP). Il comprend habituellement les dépenses de maintenance du logiciel Sirhius et de l’ensemble de ses applications satellites dont l’application gestion prévisionnelle des emplois et compétences.
 
@@ -2688,7 +2621,6 @@ Enfin, concernant le domaine de la gestion du système d’information (2,4 M€
 Le budget de 0,2 M€ alloué à cette opération est utilisé pour les dépenses de pilotage de la direction. Il est destiné notamment au domaine « Gouvernance, Urbanisation et Architecture ».
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 75 -->
 
 <!-- tableau id=p075-t133 pages=75 -->
 - **Titre** : 4) Politique immobilière
@@ -2725,7 +2657,6 @@ L'activité entretien lourd France , préalablement non dotée, a fait l’objet
 Ce SPSI d’administration centrale a été présenté le 11 février 2021 devant le Conseil de l’immobilier de l’État (cf. avis CIE n° 2021-04). Il est structuré par le projet « Quai d’Orsay 21 » qui est composé d’une vingtaine d’opérations de différentes ampleurs concourant à moderniser les emprises sur le plan technique, ainsi qu’à les rendre moins énergivores et plus respectueuses des nouvelles normes environnementales. En outre, certaines opérations auront pour objectif de rendre plus modulables et adaptables les espaces de travail, notamment en prévision de l’émergence de nouveaux modes de travail, ainsi que pour répondre à la volonté affichée   –et portée par le Ministre – de voir le MEAE en capacité de monter très rapidement des cellules de crises et autres task-force.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les opérations en cours du projet Quai d’Orsay 21 sont réparties entre le CAS 723 et le P105. Le CAS finance l’opération de rénovation de l’aile des Archives (projet ERA), et ses opérations connexes (écran acoustique, dévoiement des réseaux, curage et démolition du bunker). Les autres opérations sont principalement financées par le P105, autant sur Nantes que sur le Quai d’Orsay.
 
@@ -2762,7 +2693,6 @@ Le respect de la réglementation sur les normes incendie induit notamment la pr�
 Les dépenses hors titre 2 de l'action n° 7 "Réseau diplomatique" regroupent les moyens des postes diplomatiques et consulaires et se décomposent en crédits de fonctionnement (194,82 M€ en AE et 194,62 M€ en CP) et en dépenses d'investissement (65,89 M€ en AE et en CP). Il s'agit des dépenses de fonctionnement et d'investissement réalisées par les ambassades (fonctionnement courant, frais de représentation, véhicules, etc.) ainsi que les dépenses liées à l'immobilier à l'étranger telles que l'entretien et la maintenance, les locations ou encore l'entretien lourd ou la sécurisation des emprises. Cette action comprend également les indemnités de changement de résidence qui sont liées aux voyages réalisés par les agents en application de leur statut (mutations, congés, indemnisation).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 77 -->
 
 <!-- tableau id=p077-t173 pages=77 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2803,7 +2733,6 @@ Les crédits de fonctionnement courant représentent 46% des moyens de fonctionn
 Une enveloppe de 0,05 M€ est destinée à couvrir les frais de représentation de la représentation permanente auprès de l’UNESCO.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les frais de représentation sont stabilisés à l'échelle du réseau diplomatique avec des hausses ponctuelles en fonction des priorités politiques. Ceux-ci permettent d'entretenir un réseau de contacts avec les autorités locales, les responsables politiques et la société civile. Dans le contexte de la crise sanitaire liée au Covid-19, les postes ont suspendu la sollicitation des mécènes qui contribuaient aux réceptions du 14 juillet et ont adapté la célébration de notre fête nationale au contexte local (réception symbolique, manifestation auprès des personnels soignants, présence sur les réseaux sociaux).
 
@@ -2833,7 +2762,6 @@ Une provision est constituée pour les contentieux et transactions sur contrats 
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 79 -->
 
 L’entretien et la maintenance des emprises diplomatiques et consulaires détenues en pleine propriété (ambassade, résidence, logements de l’État) relèvent du budget de fonctionnement de chaque poste. L’entretien courant correspond à des rénovations (sols, peintures, sanitaires, bureaux, toiture), des travaux exceptionnels à réaliser dans le cadre du respect des normes et du document unique d'évaluation des risques professionnels (DUERP) de chaque poste, des aménagements pour les agents en situation de handicap, des travaux d’efficacité énergétique ainsi qu’à des réparations urgentes indispensables au fonctionnement des services (électricité, plomberie). Certaines situations exceptionnelles (par exemple les aléas climatiques) nécessitent des interventions immédiates.
 
@@ -2860,7 +2788,6 @@ AE = CP
 Indemnités de changement de résidence 18 677 755
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le montant des indemnités est fixé en fonction des mouvements de personnels, du lieu d’affectation, de la composition familiale et des fonctions exercées en poste.
 
@@ -2892,7 +2819,6 @@ Les dépenses de fonctionnement concernant les missions de renfort et les frais 
 Les dépenses d’investissement au titre de la sécurité passive sont liées à l’obligation de remettre à niveau la sécurité dans les postes en installant des moyens techniques de surveillance, de contrôle d’accès et en effectuant des travaux lourds sur les structures des immeubles de l’ensemble du réseau diplomatique, consulaire et culturel.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 81 -->
 
 L’étendue du réseau des emprises françaises à l’étranger nécessite que soit poursuivie cette mise à niveau des installations de sécurité (postes centraux de sécurité, postes de garde extérieurs, sas véhicules, etc.) et une homogénéisation des installations de sécurité passive sur la base de critères fixés pour les trois grands niveaux de risques sécuritaires. Cette classification comprend un premier niveau regroupant les pays de l’«  arc de crise » (Irak, Libye, République centrafricaine et pays du G5 Sahel), un deuxième niveau pour les pays dits «  sensibles et le troisième niveau regroupant les pays de l’OCDE et à risques modérés. L’objectif est de mettre à niveau les installations de sécurité passive de toutes les emprises, quelle que soit leur localisation, selon une allocation des moyens proportionnelle à la gravité des menaces. Là où cela est possible, les investissements permettent en outre une réduction des effectifs consacrés à la sécurité (gendarmes et policiers expatriés, mais aussi recrutés locaux).
 
@@ -2915,7 +2841,6 @@ Enfin, il convient de rappeler que la direction de la sécurité diplomatique or
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE L'EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2938,7 +2863,6 @@ Notre action en faveur de la langue française s'articule avec celle engagée da
 Dans le cadre de cette stratégie globale, le développement du réseau des établissements d’enseignement français à l’étranger et de l’enseignement bilingue francophone dans les systèmes éducatifs étrangers est l'une des priorités de notre action. Le Président de la République a assigné un objectif de doublement des effectifs d’élèves scolarisés dans les établissements d’enseignement français à l’étranger d’ici 2030. Le ministère de l’Europe et des affaires étrangères, pour 2022, continue à travailler en collaboration avec le ministère de l’Éducation nationale, de la jeunesse et des sports (MENJS) à la mise en œuvre du plan de développement de l’enseignement français à l’étranger (rendu public le 3 octobre 2019). Les ministres des Affaires étrangères, de l’Éducation et le secrétaire d’État chargé des Français de l’étranger et de la francophonie ont notamment tenu en 2021 un premier Conseil d’orientation de l’enseignement français à l’étranger qui a permis de renforcer le pilotage stratégique de l’enseignement français à l’étranger, dans la perspective notamment d’attirer de nouveaux publics, de mobiliser de nouveaux partenaires et de garantir la présence d’enseignants qualifiés dans les établissements.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Diplomatie culturelle et d'influence Programme n° 185 85 -->
 
 Le plan pour la langue française et le plurilinguisme a également fixé comme objectif le renforcement de l’usage de la langue française dans les enceintes internationales et régionales (européennes, africaines, multilatérales). Un fonds d’intervention linguistique, qui finance un dispositif de formation ciblé sur les diplomates et hauts fonctionnaires européens, a été renforcé en 2021 dans la perspective de la présidence française de l’Union européenne en 2022.
 
@@ -2957,7 +2881,6 @@ La compétition mondiale pour l’influence implique aussi de se donner les moye
 Dans une perspective d’accompagnement de l’internationalisation de nos établissements et laboratoires de recherche, le MEAE est impliqué dans la création d’universités franco-étrangères, avec une forte orientation en direction des pays d’Afrique qui, en plus d’être des proches partenaires, ont une démographie étudiante dynamique. Il s’agit à la fois d’assurer la « projection » de nos établissements, dans une volonté d’influence, mais aussi d’accompagner l’enseignement supérieur africain dans son développement. Dans un contexte de forte compétition au niveau mondial, le MEAE est impliqué dans le soutien à une série d’universités françaises ou franco-étrangères de poids, et plus largement à des centaines de filières francophones et à des milliers de partenariats donnant lieu à la délivrance d’un double diplôme, y compris dans des zones d’influence française moins traditionnelles (Caucase, Asie Centrale). L’engagement des échanges, en vue de la mise en place d’une université franco-étrangère (campus franco-X) dans la zone indo-pacifique notamment, constituera une des priorités de 2022 pour renforcer notre coopération universitaire. Enfin, l’action des ambassades continuera à porter aussi sur l’animation des réseaux d’alumni.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 La coopération scientifique du MEAE vise, quant à elle, l’insertion des laboratoires français de pointe dans les meilleurs réseaux mondiaux. Les axes de recherche privilégiés sont définis par les chercheurs eux-mêmes et incluent notamment la recherche en lien avec le climat, l’environnement, la ville durable, l’intelligence artificielle, ainsi que les recherches en sciences politiques et plus généralement en sciences sociales, notamment lorsque les contextes politiques sont difficiles. Notre diplomatie scientifique porte aussi sur le rayonnement des sciences sociales françaises et francophones et le soutien aux jeunes chercheurs, à travers un réseau, unique au monde, de 27 unités mixtes - instituts français de recherche à l’étranger (UMIFRE) dans 33 pays, commun au MEAE et au Centre national de la recherche scientifique (CNRS). L’action du MEAE exerce un fort effet de levier puisque ses programmes, ainsi que ceux des UMIFRE, permettent à des projets d'accéder au programme-cadre européen de recherche, et contribue ainsi au plan d’action interministériel en faveur du redressement de la participation française à ce programme. Le MEAE finance en partie les missions archéologiques à l’étranger au titre de la Commission des fouilles. Son action pour l’archéologie française à l’étranger et à travers les IFRE en fait un point central pour la mobilisation de l’expertise française à l’étranger sur tout projet relatif au patrimoine ancien, dans certains cas en mobilisation avec les sociétés civiles locales. La contribution, en 2022, à l’Alliance internationale pour la protection du patrimoine dans les zones de conflit (ALIPH) constituera un axe fort de la mise en œuvre cette politique patrimoniale.
 
@@ -2972,7 +2895,6 @@ La demande croissante d’expertise culturelle adressée à la France – en par
 Dans un contexte marqué par une concurrence internationale accrue sur ce marché de l’expertise culturelle, le ministère de l'Europe et des affaires étrangères ainsi que le ministère de la culture, avec les opérateurs concernés (Expertise France, AFD, Institut Français, Business France, Atout France), ont mis en place un comité conjoint de l’expertise culturelle, qui s’est réuni en décembre 2019 et en juillet 2020 afin de structurer le positionnement d’une offre française coordonnée, pour les prochaines années.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Diplomatie culturelle et d'influence Programme n° 185 87 -->
 
 Les crédits du programme permettent également à notre réseau de coopération et d’action culturelle de fonctionner, au quotidien, pour répondre aux priorités stratégiques voulues par nos autorités. Les personnels expatriés dans les services de coopération et d'action culturelle (SCAC) et les Instituts français locaux, dont le financement repose en partie sur les crédits du programme 185, sont pleinement mobilisés pour mettre en œuvre ces priorités.
 
@@ -3001,7 +2923,6 @@ Le Sommet Choose France s’est réuni pour la quatrième fois le 28 juin 2021. 
 L’année 2021 a vu une mobilisation renforcée du MEAE, en lien avec la Mission French Tech, en faveur des start-up françaises, notamment en faveur du French Tech 120 et du Next 40 (FT120/N40). Une stratégie et des outils spécifiques en faveur de l’attractivité des talents étrangers, a été lancée en juillet 2021.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### Soutenir la relance du tourisme et l’attractivité de la destination France :
 
@@ -3030,7 +2951,6 @@ Les principaux axes de cet agenda sont les suivants : la réforme de l’Organis
 Afin de mettre en œuvre cette vision de la mondialisation régulée, le Gouvernement cherche à défendre la capacité d’influence de la France dans les instances multilatérales, tout en contribuant à l’émergence de positions européennes fortes. Enfin, il s’emploie à dialoguer étroitement avec la société civile et à l’associer pour l’élaboration des décisions et des normes.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Diplomatie culturelle et d'influence Programme n° 185 89 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3059,7 +2979,6 @@ Afin de mettre en œuvre cette vision de la mondialisation régulée, le Gouvern
 ### INDICATEUR 4.1 Autofinancement et partenariats
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3100,7 +3019,6 @@ L'ambition du plan de développement de l'enseignement français à l'étranger,
 Afin de créer les conditions de l’adaptation et de la relance du réseau, le Département accompagne la modernisation du réseau de coopération et d’action culturelle en accélérant sa transformation numérique.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 91 -->
 
 ### INDICATEUR 1.1 – Présence de la culture et des idées françaises à l'étranger
 
@@ -3145,7 +3063,6 @@ La crise sanitaire mondiale a accéléré la mise en œuvre par les postes d’a
 Réalisé 2020 : 54 %  - En 2020 les postes se sont massivement tournés vers la diffusion numérique, accompagnés tout de suite après la crise par l’Institut Français qui a développé des outils numériques au service du réseau des IF et des AF.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Prévision 2021 : 40 %  - Alors que l’estimation initiale de la DGM était prudente (12 %) en anticipant une reprise en présentiel de l’activité, l’accompagnement apporté par les IF et les AF a permis une grande adaptation et réactivité des établissements culturels du réseau et le développement de projets culturels en ligne. La mise en place d’AIF (Ateliers de l’Institut français) tout au long de l’année, notamment, avec des modules spécifiques de formation visant la réalisation d’évènements virtuel ou hybride, a été très suivie et explique ce chiffre important.
 
@@ -3164,7 +3081,6 @@ Compte tenu de l’intérêt démontré par les postes, du développement import
 La croissance du nombre d’abonnés aux réseaux sociaux gérés par nos postes devrait se poursuivre dans le cadre des stratégies de communication digitale mises en œuvre. La crise sanitaire a poussé les postes à communiquer plus largement sur leurs réseaux sociaux en proposant des contenus variés qui leur ont permis de toucher un plus large public. Après une forte augmentation en 2020 (20 %), une moindre augmentation est anticipée pour 2021 (7 %) et 2022 (5 %), le public-cible étant, pour une grande partie, déjà abonné.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 93 -->
 
 ### INDICATEUR 1.2 – Diffusion de la langue française
 
@@ -3213,7 +3129,6 @@ Périmètre : diplôme initial de langue française (DILF), diplôme d’études
 Compte tenu de l'impact de la pandémie de covid-19 sur l'activité des cours de langue dans les IF pluridisciplinaires et les alliances françaises conventionnées du réseau, la prévision 2020 avait été actualisée pour le PAP 2021 en appliquant un abattement de 30 % par rapport au prévisionnel antérieur, et le prévisionnel 2021 avait été obtenu par une majoration de 10 % du prévisionnel 2020 actualisé. Cette baisse de 30 % (s'agissant aussi bien du nombre d'élèves que du nombre d'heures/élèves) se fonde sur les remontées d'informations des établissements du réseau, dispensant des cours de français.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 La capacité des IF et des AF du réseau à développer et à proposer une offre à distance a joué un rôle clé pour la résilience du réseau depuis le début de la crise sanitaire, grâce à l’effort d’appropriation des outils numériques, soutenu par le ministère. Ce dernier accorde un soutien financier à l’accompagnement de la transformation numérique du réseau pour l’exercice 2021, en vue de favoriser l’émergence d’une offre hybride susceptible d’attirer une nouvelle clientèle et d’enrichir l’offre.
 
@@ -3242,7 +3157,6 @@ Le prévisionnel 2022 se chiffre à 3 350 000 heures/élèves (soit prévision 
 - Actualisation de la prévision 2021 : la pandémie de la covid-19 a fortement impacté les certifications ; une perte d’environ 50 % des candidats aux diplômes DILF, DELF-DALF en 2020 par rapport à 2019 (il y a une grande proportion d’adolescents poursuivant des études dans des établissements d’enseignement secondaire parmi les candidats, ce qui explique la forte baisse en 2020) ; une perte d’environ 20 % des candidats aux tests TCF en 2020 par rapport à 2019 ; l’impact continue à être visible en 2021, notamment en ce qui concerne les diplômes (l’activité reste inférieure à 2019 pour le 1er semestre 2021).
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 95 -->
 
 - Prévision 2022 : France Éducation international estime que le nombre de sessions pour les examens DELF-DALF souffrira encore de la crise sanitaire ; les sessions du TCF auront, elles, repris un rythme d’avant la crise (en hausse quasi constante) ; la prévision 2022 est donc supérieure à celle (actualisée) de 2021.
 
@@ -3263,7 +3177,6 @@ Les enjeux liés aux certifications et diplômes de langue française sont impor
 France Éducation international, qui conçoit et gère administrativement les certifications et diplômes de langue française, travaille activement à des solutions permettant de proposer la passation à distance ou en ligne des certifications afin d’une part d’enrichir l’offre existante ou de toucher de nouveaux publics et d’autre part de répondre aux situations de crise, sanitaire ou sécuritaire.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 1.3 – Enseignement français et coopération éducative
 
@@ -3324,7 +3237,6 @@ Périmètre  : Établissements d'enseignement locaux.
 En raison de la crise sanitaire, les effectifs globaux scolarisés dans le réseau d’enseignement français à l’étranger ont enregistré un léger recul à la rentrée 2020 (-0,2 %). L’évolution des effectifs est cependant très variable suivant que l’on considère les trois grandes catégories d’élèves retenues par l’Agence pour l’enseignement français à l’étranger
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 97 -->
 
 (AEFE) : les élèves français, les élèves étrangers issus du pays (les nationaux) et les élèves étrangers de nationalité tierce. L'ensemble des élèves étrangers (nationaux et tiers) représente 67,6% des élèves du réseau et cette proportion n’a cessé de s’accroître au cours des dernières années.
 
@@ -3347,7 +3259,6 @@ L'AEFE a maintenu les efforts sur la formation, et ce en dépit des conditions s
 Les résultats revus pour 2021 mettent en évidence le fait que ces modalités n'ont pas découragé les acteurs et bénéficiaires de la formation, puisque les projections 2021 sont en hausse par rapport aux estimations initiales.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Il semble que le format distanciel de la formation a entraîné une évolution du public enseignant bénéficiaire des actions en permettant à des personnels habituellement moins concernés de participer davantage au plan de formation. Ce nouveau public constitue sans doute l'une des pistes d'explication de cette hausse, même s'il est compensé par la démobilisation d'une partie du public enseignant habituel.
 
@@ -3370,7 +3281,6 @@ Depuis 2019, le MEAE apporte un soutien aux établissements labellisés et leur 
 La formation des enseignants de et en français des systèmes éducatifs locaux reste un objectif prioritaire de notre coopération éducative. Menée par les postes diplomatiques dans le cadre de cette coopération bilatérale, elle s'inscrit dans une logique de partenariats avec les autorités éducatives locales et de réponses à leurs besoins. Priorité du plan pour la langue française et le plurilinguisme du président de la République, la formation des enseignants et plus globalement le renforcement des capacités des systèmes éducatifs locaux notamment là où le français est langue d’enseignement restent le levier d’action principal pour renforcer l’enseignement du français, la qualité de cet enseignement et par là, son attractivité, Dans ce cadre, l’ensemble des postes du réseau de coopération et d’action culturelle est encouragé à inscrire ces actions dans ses priorités. En 2020 comme en 2021, malgré les conditions particulières liées à la crise sanitaire, le réseau de coopération et d’action culturelle à l’étranger est resté mobilisé et a su réorienter ses crédits et réattribuer ses moyens pour répondre à de nouvelles demandes de coopération des pays partenaires de notre coopération éducative liées à la situation de crise sanitaire.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 99 -->
 
 La France a ainsi continué à accompagner les systèmes éducatifs locaux dans les actions de formation des enseignants et de l’encadrement pédagogique pour répondre aux besoins de formation à distance induits par les conditions sanitaires. Les plans stratégiques Éducation 2020-2024 élaborés par les postes intègrent cette dimension. Les actions de formation à l’usage du numérique dans l’enseignement se sont multipliées. Le développement de sessions spécifiques sur la thématique du numérique éducatif a été significatif. A titre d’exemple, le ministère français de l’Éducation nationale, de la Jeunesse et des Sports a proposé à 10 pays d’Afrique subsaharienne de mettre à disposition la plateforme imaginécole, dispositif d’e-Éducation (usages et création de ressources numériques, formation aux modalités d’enseignement hybride, scénarisation pédagogique, suivi des apprentissages). Autre exemple, l’Institut français, opérateur du ministère de l’Europe et des affaires étrangères, développe une plateforme de formation linguistique à distance des enseignants d’Afrique subsaharienne. L’ensemble des opérateurs français en Éducation a mis son expertise à disposition des partenaires éducatifs locaux pour répondre à leurs demandes spécifiques.
 
@@ -3393,7 +3303,6 @@ Pour le volet recherche, le nombre de projets de coopération scientifique soute
 Sur le volet touristique, la crise sanitaire liée à la covid-19 a profondément affecté le secteur. Après un exercice 2020 marqué par un très fort reflux de la clientèle internationale et la chute de recettes touristiques qui y sont liées, l'année 2021 devrait amorcer la reprise de la fréquentation touristique et enregistrer une hausse significative des retombées économiques. Il est à noter que les restrictions à la circulation des personnes et la fermeture des frontières ont conduit à une réorientation des actions de promotion de la destination France vers un public de proximité, français et européen (en l'occurrence belge, néerlandais et allemand).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Sur le plan des investissements étrangers, la France poursuit sa dynamique positive, malgré la crise sanitaire et économique. Après une année record en 2019, le recul en 2020 a été contenu. Selon le recensement national de Business France, la France a accueilli 1 215 projets d'investissements étrangers en baisse de -17,2 % (-19 % en Europe et -33 % dans le monde), pour 34 567 créations d'emplois (2ème meilleure année). A l'échelle européenne, selon le cabinet EY, la France conserve sa 1ère place pour la 2ème année consécutive, devant le Royaume-Uni et l'Allemagne. La France est également 1ère pour les projets industriels depuis plus de 15 ans, 1ère pour les projets de R&D depuis 2018 et 1ère pour les créations d'emplois en 2020.
 
@@ -3430,7 +3339,6 @@ Limites : Les élèves scolarisés hors de France n’ont pas d’INE. Cette inf
 Périmètre :  Les établissements homologués du réseau de l'enseignement français à l'étranger.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 101 -->
 
 Sous-indicateur 2 : « Nombre d'étudiants étrangers en mobilité inscrits dans un établissement d’enseignement supérieur en France »
 
@@ -3487,7 +3395,6 @@ Périmètre : L’ensemble des bourses du gouvernement français programmé par 
 Dans la continuité du constat fait l'an passé, la proportion de bacheliers étrangers issus du réseau d'enseignement français à l'étranger ayant accepté un vœu sur Parcoursup devrait rester importante en 2021, voire possiblement connaître une légère augmentation par rapport à 2020. Il semble donc que la destination France, dans un contexte sanitaire mondial incertain, demeure une « valeur refuge » pour les bacheliers étrangers du réseau. Ces données restent à l'heure actuelle provisoires et dépendront toutefois certainement de l'évolution de la situation sanitaire et notamment des capacités de délivrance de visas pour les élèves étrangers issus des pays classés en zone rouge.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Dans ces conditions, et pour tenir compte de l'aléa sanitaire persistant, la prévision 2022 s'inscrit dans la continuité du résultat 2021. La stratégie d'attractivité pour les étudiants internationaux du Plan « Bienvenue en France » doit continuer de soutenir l'accueil de bacheliers étrangers du réseau. En effet, la simplification des démarches de visas, la mise en place d'un label qualité d'accueil et la campagne de communication mondiale devraient contribuer à la promotion de la France.
 
@@ -3518,7 +3425,6 @@ Pour rappel, afin de pallier l’effet d’éviction pouvant résulter de l’au
 - le maintien d’un engagement fort en matière d’exonérations et de bourses.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 103 -->
 
 La cible quantitative fixée par le Premier ministre lors du lancement de la stratégie Bienvenue en France en 2018 était de 500 000 étudiants étrangers en France en 2027, toutes mobilités confondues et tous établissements confondus. En rapportant ce chiffre aux mobilités diplômantes, l’objectif serait de 350 000 et, ramené aux universités uniquement - qui représentent environ 70 % de la mobilité des étudiants étrangers – de 245 000 en 2027. Cette cible est en réalité fortement dépendante des places disponibles dans les établissements d’enseignement supérieur.
 
@@ -3545,7 +3451,6 @@ Enfin, le pilotage des bourses, renforcé depuis 2020 en accompagnant notamment 
 Les programmes Hubert Curien financent les mobilités des chercheurs et des projets de recherche conjoints entre équipes de recherche françaises et étrangères retenus lors de chaque appel à projet. Il s'agit de projets bilatéraux d’amorçage, dotés de budgets modestes, mais qui permettent aux équipes de recherche d’apprendre à travailler ensemble, et de préparer ensuite des projets de recherche plus ambitieux, notamment des projets européens, dans l’objectif de construire un Espace Européen de la Recherche. Pour les pays hors Europe, un projet avec la France peut en outre être un moyen de s’insérer dans un consortium européen.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Le nombre de mobilités entrantes et sortantes a été fortement impacté par la crise sanitaire et les fermetures des frontières liées à la covid-19. En 2020, certains projets devant s’achever cette année ont été prolongés en 2021 et un certain nombre de PHC, en accord avec les partenaires bilatéraux, ont suspendu temporairement leur appel annuel à projet.
 
@@ -3577,7 +3482,6 @@ Cette année encore, une quasi parité est maintenue dans les bourses du gouvern
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 105 -->
 
 Précisions méthodologiques
 
@@ -3612,7 +3516,6 @@ Face à l’ampleur de la crise, le gouvernement s’est mobilisé fortement aup
 Les incertitudes de la crise sanitaire ne permettent pas à ce stade de se projeter sur les résultats envisagés pour les exercices 2022 et 2023.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### Sous-indicateur 2.2.2. : « Recettes issues du tourisme international »
 
@@ -3649,7 +3552,6 @@ Cet indicateur, qui permet de donner une tendance, demeure cependant fragile mé
 Pour répondre à l’exercice, une cible de 25 est fixée pour les années 2021 et 2022. En effet, les précédentes cibles étaient fixées à 30 en 2021 et 25 en 2023, après une réalisation de 31,9 en 2019, 20,5 en 2020. Nous pouvons anticiper qu’avec l’assouplissement des règles sanitaires, les visites reprendront un rythme plus élevé, ce qui élèvera le ratio. Toutefois, nous souhaitons tout autant que les rencontres d’investisseurs se multiplient dans tous les pays, à un niveau de cadres dirigeants d’entreprises (qui se déplacent moins souvent que leurs équipes), pour débloquer et valider des projets stratégiques. Or cela fera baisser le ratio en question. En fixant un niveau de 25 rencontres, nous restons à une performance intermédiaire en anticipant une hausse des visites à plus haut niveau managérial et décisionnel que celle des rencontres d’investisseurs (qui ont pu se maintenir en virtuel pendant l’année 2020).
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 107 -->
 
 ### OBJECTIF
 
@@ -3699,7 +3601,6 @@ Les conclusions de l'enquête des indicateurs de diplomatie économique sur les 
 - la baisse exceptionnelle du nombre d'entreprises rencontrées par les postes (de 9 030 en 2019 à 6 435 en 2020) directement liée à la crise de la covid-19. A noter pour la bonne compréhension de cet indicateur qu'il ne s'agit pas ici du nombre d'entreprises différentes rencontrées par l'ensemble du réseau diplomatique, mais de la somme du nombre d'entreprises rencontrées par chaque ambassade. Ainsi, une même entreprise, rencontrée par plusieurs ambassades, est comptabilisée plusieurs fois.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Statistiquement plus pertinent, le nombre moyen d'entreprises rencontré par une ambassade passe lui de 86 en 2019 à 54 en 2020, révélant là aussi la baisse d'activité due à la covid-19.
 
@@ -3726,7 +3627,6 @@ L’activité du réseau et notamment de ses EAF pluridisciplinaires, autofinanc
 Il est donc indispensable d’accompagner la modernisation de ce réseau, qui a prouvé son agilité au cours des derniers mois, en accélérant notamment la transition entamée pour développer l’offre numérique de cours et de produits culturels en ligne, en complément des ressources offertes sur place au public par nos instituts.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 109 -->
 
 ### INDICATEUR 4.1 – Autofinancement et partenariats
 
@@ -3792,7 +3692,6 @@ L’opérateur est incité à rechercher des partenariats et développer les rec
 Périmètre : les recettes de partenariat comprennent les prestations facturées, les adhésions et les sommes versées pour l’exécution de conventions spécifiques (hors ministérielles).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3833,7 +3732,6 @@ Outre le soutien apporté par le MEAE aux établissements les plus fragilisés, 
 Le prévisionnel 2021 (70 %) est égal au réalisé 2020, en tablant sur une montée en puissance des campagnes de vaccination en Europe et en Asie. La prudence est cependant de mise compte tenu des incertitudes qui pèsent encore sur l'année 2021 (capacité des IF à remobiliser ses publics/usagers et ses partenaires institutionnels & économiques ; éventuelle persistance ou résurgence de la pandémie ; etc.). Ainsi, à ce jour, sur la base des budgets initiaux des EAF, le taux n’est que de 63 %. Sauf circonstances imprévues, le taux qui sera réalisé devrait être d’un niveau supérieur, les établissements pouvant rencontrer des difficultés à exécuter leurs dépenses, particulièrement en matière immobilière.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 111 -->
 
 Pour 2022, qui pourrait être l’année de sortie de crise, la prévision est en légère augmentation avec un retour progressif au niveau d’autofinancement de 2019, facilité par la transformation numérique du réseau engagée par le MEAE.
 
@@ -3870,7 +3768,6 @@ Il est ainsi prévu – sous réserve de révisions ultérieures – que le GIE 
 Pour ce faire, Atout France compte ainsi renforcer ses partenariats à travers des opérations promotionnelles et Business to business (B2B) menées notamment avec Air France et les Outre-mer, lorsque les conditions le permettront. Les restrictions liées à la pandémie rendent difficile la possibilité de préciser des actions en particulier. En effet, les opérateurs privés en question attendent d’avoir d’avantage de visibilité s’agissant de la situation sanitaire, avant de ne pouvoir engager des budgets.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 En 2020 et 2021, Atout France a renouvelé le dispositif « CIT », débuté en 2018.
 
@@ -3881,7 +3778,6 @@ La prévision actualisée d’atterrissage 2021 pour les partenariats est de 25,
 La prévision pour 2022 et la cible 2023 sont fondées sur l'indicateur dédié à la part de cofinancements au sein du COP 2020-2023. Ces montants peuvent être amenés à évoluer en fonction de la reprise de l'activité touristique.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Diplomatie culturelle et d'influence Programme n° 185 113 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3918,7 +3814,6 @@ La prévision pour 2022 et la cible 2023 sont fondées sur l'indicateur dédié 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Diplomatie culturelle et d'influence Programme n° 185 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3953,7 +3848,6 @@ La prévision pour 2022 et la cible 2023 sont fondées sur l'indicateur dédié 
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Diplomatie culturelle et d'influence Programme n° 185 115 -->
 
 <!-- tableau id=p115-t226 pages=115 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3974,7 +3868,6 @@ La prévision pour 2022 et la cible 2023 sont fondées sur l'indicateur dédié 
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4004,7 +3897,6 @@ Le programme 185 porte l’ensemble des crédits destinés à l’animation du r
 A l’été 2021, ce réseau se compose de 131 services de coopération et d’action culturelle (SCAC) et 6 services pour la science et la technologie scientifiques (SST) au sein des ambassades, de 95 instituts français, dont 92 établissements à autonomie financière (EAF) pluridisciplinaires ainsi que 127 antennes et des bureaux spécialisés. Ces différentes structures (SCAC, instituts français locaux, bureaux spécialisés, antennes) ont été fusionnées en 2013 en un dispositif unique qui maintient pleinement les instituts français locaux dans le périmètre des ambassades dont ils constituent un service à part entière, sous l’autorité de l’ambassadeur et du conseiller de coopération et d’action culturelle. Ces instituts génèrent des recettes propres (120 M€ en 2020, en diminution de 24 % par rapport à 2019) et des cofinancements extérieurs importants (110 M€ en 2020 sur l’ensemble des programmes 185 et 209). Le réseau de coopération et d’action culturelle est également composé de 22 instituts français de recherche à l’étranger (IFRE), 6 centres culturels franco-étrangers (Niger, Namibie, Mozambique, Oman, Guinée et Guinée-Bissau), 8 services scientifiques et 310 espaces et antennes Campus France (rattachés aux SCAC) dans 134 pays, ainsi que 832 alliances françaises (structure de droit local) dont 440 conventionnées ou ayant bénéficié d’un soutien du MEAE en 2020.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 117 -->
 
 Au sein du réseau des SCAC/EAF, 1 907 agents exercent leurs missions sous plafond d’emplois du MEAE, auxquels s’ajoutent 3 411 agents de droit local (hors vacations) sous plafond législatif dédié au sein des EAF.
 
@@ -4025,7 +3917,6 @@ Au-delà du réseau des SCAC, EAF et Alliances locales, d’autres acteurs tels 
 Le réseau culturel français est complété et soutenu par les dispositifs gérés et les actions mises en œuvre par les opérateurs, dont la DGM assure la tutelle. Ainsi la subvention pour charges de service public octroyée à l'AEFE permet d'assurer le suivi et l’animation du réseau des établissements d’enseignement français à l’étranger, et celle versée à Campus France donne la garantie d'une mise en œuvre, selon des standards homogènes, de la gestion des bourses et des mobilités (cf. partie «Bourses» ci-dessous), et permet un soutien aux espaces Campus France pour la promotion de l’enseignement supérieur français. L’Institut français de Paris offre, quant à lui, son expertise culturelle et en langue française aux postes, pour les accompagner dans la mise en œuvre de leurs projets, en cohérence avec une feuille de route globale définie par le ministère. Dans le secteur du tourisme enfin, Atout France œuvre au développement de l’attractivité touristique du territoire, dans le respect des orientations et priorités, notamment géographiques, définies en administration centrale.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les subventions versées aux quatre opérateurs relevant du programme 185 (AEFE, Institut Français, Campus France et Atout France) font l’objet d’une présentation dédiée dans le volet opérateur du PAP (cf. infra).
 
@@ -4042,7 +3933,6 @@ Le retour en 2022 du budget dédié aux bourses au niveau de celui de 2020, soit
 Ces crédits serviront par ailleurs à honorer des engagements politiques pris à haut niveau. C’est notamment le cas du programme MOPGA sur le climat, des engagements pour le doublement des boursiers en provenance du Liban, et de la revalorisation substantielle des bourses doctorales, prévue par la loi de programmation pour la recherche en vue d’enrayer la baisse d’attractivité de la France et donc du nombre de doctorants étrangers dans nos laboratoires. Enfin, nos priorités d’influence à développer en Asie, avec l’amorçage d’un programme spécifique dans l’Indopacifique, la réponse aux enjeux du Brexit et à ceux d’une formation en islamologie, bénéficieront également de moyens renforcés.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 119 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -4083,7 +3973,6 @@ Le plafond d'emplois du programme 185 dans le cadre du PLF 2022 est programmé �
 Les commentaires sur l’évolution des emplois et les hypothèses d’entrées et de sorties ainsi que l’évolution de la rémunération pour l’ensemble des programmes du périmètre ministériel sont détaillés dans la justification au premier euro du programme 105.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4132,7 +4021,6 @@ A titre indicatif, sur le périmètre ministériel, la consommation de la catég
 Ces 791 ETPT sont regroupés au sein de l’action 6 et correspondent au périmètre du programme 185 en 2022.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 121 -->
 
 Ils rassemblent les personnels affectés dans les services suivants :
 
@@ -4159,7 +4047,6 @@ e) de l’expertise technique résiduelle mise à la disposition des institution
 L’indicateur de gestion des ressources humaines de la mission est affiché en tant qu’indicateur de performance 3.2 au niveau du programme 105.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p122-t136 pages=122 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4221,7 +4108,6 @@ Sur le programme 185, le montant prévu au titre du versement de l'allocation d'
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 123 -->
 
 Le socle de prévision d’exécution 2021 hors compte d'affectation spéciale (CAS) «  Pensions » du programme 185 s’élève à 59,69 M€ et tient compte du débasage de dépenses au profil atypique d'un montant de 0,09 M€, dont la garantie individuelle du pouvoir d’achat (1 000 €) et l'indemnisation des jours compte épargne-temps (0,08 M€) .
 
@@ -4257,7 +4143,6 @@ Les coûts globaux des agents de droit local (ADL - catégorie G5) sont calculé
 Le coût d’entrée prévisionnel des G5 est supérieur au coût de sortie prévisionnel afin de tenir compte des mesures prises en matière de fidélisation des agents de droit local en fonction de leur ancienneté et de leur forte spécialisation.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p124-t161 pages=124 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4286,7 +4171,6 @@ Les données relatives aux mesures catégorielles figurent dans la justification
 Les éléments de l'action sociale ministérielle sont présentés dans le projet annuel de performance du programme n°105 de la mission "Action extérieure de l'État".
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 125 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4322,7 +4206,6 @@ Totaux 662 174 154 14 023 0 0
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4370,7 +4253,6 @@ Communication (88 212 €)
 Ces crédits sont utilisés pour des publications et des manifestations nouvelles ou exceptionnelles, dans le champ de la diplomatie culturelle et d'influence et sont mis en œuvre par la DGM.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 127 -->
 
 Évaluation (163 087 €)
 
@@ -4405,7 +4287,6 @@ Les dotations de fonctionnement des EAF versés par les SCAC aux Instituts fran�
 Ces dotations concernent donc l’ensemble des EAF pluridisciplinaires (celles concernant les IFRE sont intégrées à l’action 4). Elles complètent la part d’autofinancement de ces établissements, principalement générée par les recettes propres.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le réseau de coopération et d’action culturelle subit encore les impacts liés à la crise de la covid-19. Si la situation est très contrastée selon les zones géographiques, avec un fonds de roulement des établissements qui pris globalement demeure très élevé, la crise a néanmoins provoqué pour de nombreux établissements une baisse parfois prononcée des activités génératrices de revenus (cours de langues, organisation des examens et certifications, inscriptions étudiantes sur la plateforme études en France) comme du mécénat.
 
@@ -4442,7 +4323,6 @@ Ces crédits permettent d'appuyer des actions menées dans les domaines de la co
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 129 -->
 
 ### Sous-action 1 : « Langue française et diversité linguistique » (23 041 310 €)
 
@@ -4465,7 +4345,6 @@ Il s’agit, tout en maintenant l’exigence de qualité de l’enseignement, de
 Cela passe tout d’abord par le développement du réseau des établissements d’enseignement français à l’étranger. La cible du doublement des effectifs scolarisés d'ici 2030 implique d’homologuer de nouveaux établissements et d’attirer de nouveaux publics. Cette croissance est soutenue par un plan de développement qui met l’accent sur la création de nouveaux établissements et le renforcement de l’attractivité des établissements existants, notamment par un effort supplémentaire en matière de formation. Le plan de développement de l’enseignement français à l’étranger conforte également la place de l’Agence pour l’enseignement français à l’étranger (AEFE) dans l’accompagnement et l’appui au développement du réseau ainsi que dans le pilotage des dispositifs de formation. Le MEAE a apporté son soutien à cette croissance, à travers l’augmentation dès 2020 de la subvention pour charges de service public de l’Agence pour l’enseignement français à l’étranger (AEFE).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La demande d’Éducation en français se traduit également par le développement de l’enseignement bilingue francophone et en particulier des filières labellisées LabelFrancÉducation. L’objectif de 500 filières ou établissements labellisés en 2022, fixé par le Président de la République dans le cadre du plan pour la langue française et le plurilinguisme de 2018, a même déjà été dépassé en 2021. Suite à la commission d’attribution du label LabelFrancÉducation du 2 juillet 2021, le réseau labellisé compte désormais 523 filières ou établissements dans 62 pays pour 456 filières ou établissements, dans 60 pays en 2020. Cette impulsion est ainsi le moyen de répondre à une demande croissante d’un enseignement en français d’excellence. De manière complémentaire, des dispositifs plus souples de valorisation d’un enseignement francophone de qualité peuvent être mis en place localement sous la forme de labels par exemple, tel que le label CELF (certification des établissements en langue française) dont les critères et la forme varient en fonction du contexte éducatif du pays partenaire. Il s’agit, dans ce cadre, de toucher des établissements qui ne répondent ni aux critères de l’homologation ni aux critères du LabelFrancÉducation, mais qui constituent de nouveaux vecteurs d’influence.
 
@@ -4490,7 +4369,6 @@ Il s’agit principalement des formations en français langue étrangère (FLE) 
 Les échanges d’expertise comprennent à la fois des invitations de partenaires éducatifs étrangers à venir en France et des missions d’experts nationaux intervenant dans les pays partenaires. Dans le domaine de la langue française, cet instrument est majoritairement mobilisé pour la mise en œuvre d’actions de coopération éducative, dans le cadre d’organisation de colloques, de séminaires ou de formations de haut niveau nécessitant la présence d’une expertise scientifique. Il permet aussi de mettre en place des voyages d’études en France pour des responsables éducatifs étrangers, contribuant ainsi à faire connaître le système éducatif français, et l’expertise de la France en Éducation. Cet instrument a également vocation à consolider les relations partenariales avec les institutions et autorités éducatives locales. Le recours aux échanges d’expertise, dans le domaine de la coopération éducative ou de la promotion du français, est donc essentiel, particulièrement dans la dynamique qu’il convient d’impulser et d’amplifier en vue de la poursuite de la mise en œuvre du plan en faveur de langue française et du plurilinguisme.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 131 -->
 
 ### Transferts aux autres collectivités
 
@@ -4523,7 +4401,6 @@ A cette subvention s’ajoutent également les crédits dédiés aux actions d'a
 Cette rubrique regroupe les subventions et les partenariats financiers mis en œuvre par les postes et par l’administration centrale. Ces crédits financent des actions qui s’inscrivent dans le cadre de la modernisation de l’offre éducative de et en français et de programmes de coopération linguistique, comme par exemple la diversification des cursus universitaires (français sur objectifs spécifiques), la co-conception et la mise en œuvre de plans de formation des enseignants, des programmes de formation aux technologies de l’information et de la communication pour l’Éducation (TICE) ou l’achat de ressources numériques. Le soutien du MEAE à des institutions et acteurs français basés en France mais ayant vocation à intervenir dans l’ensemble du réseau, tel la FIPF, Canopé ou France Éducation Internationale (ex-CIEP), est également un levier d’action pour la coopération éducative.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le ministère, dans le cadre d’une relance de notre politique d’influence, poursuivra son soutien lié au développement de l’offre numérique d’enseignement en français, et définira une politique ambitieuse de formation d’enseignants d’arabe dans le réseau d’enseignement français à l’étranger et de production de ressources pédagogiques au service d’un enseignement de l’arabe renouvelé et plus attractif. A cet effet, 0,5 M€ supplémentaires y seront consacrés.
 
@@ -4544,7 +4421,6 @@ A la croisée des diplomaties économique et d’influence, la promotion des ind
 En avril 2019, une « mission prioritaire ICC » avait été confiée par le Ministre de l’Europe et des affaires étrangères à 37 ambassades de territoires stratégiques pour l’export des ICC françaises. Mobilisant l’ensemble des services des ambassades, cette mission prévoyait, pour la période 2020-2022, la mise en œuvre de plans d’action pour accompagner les professionnels français des ICC en leur offrant un accès facilité aux marchés étrangers. La crise sanitaire et les restrictions aux mobilités internationales ont conduit les postes à privilégier le travail d’analyse et de constitution de ressources sur les marchés internationaux pour les entreprises françaises. L’objectif pour 2022 est d’appuyer la relance du secteur culturel par des actions de promotion à l’export, notamment en accompagnement d’évènements prescripteurs et à travers un soutien budgétaire accru.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 133 -->
 
 Le renforcement de l’influence et des liens bilatéraux passe aussi par la structuration des secteurs culturels locaux, en particulier dans les pays émergents. Outre l’émergence de scènes artistiques locales, cet accompagnement en termes de ressources, de formations et d’expertise permet d’identifier des filières prometteuses pour les industries culturelles et créatives (ICC) françaises. C’est le cas du dispositif Accès Culture porté par l’Institut français et l’Agence française de développement par exemple.
 
@@ -4565,7 +4441,6 @@ La pandémie de covid-19 a impacté en 2020 et 2021 un grand nombre d’activit�
 Un bilan intermédiaire du contrat d’objectifs et de performance de l’IF 2020-2022 doit être réalisé à l’automne 2021 et permettra de prendre en compte les mutations dues à la crise sanitaire. Les secteurs du numérique et de l’innovation prendront une importance toute particulière, notamment l’appropriation des outils et plateformes numériques par le réseau. L’opérateur aura pour priorités l’accompagnement des ICC, la promotion de la langue française, le renforcement de la démarche partenariale au service du développement international, la poursuite de la modernisation de la gestion. L’accompagnement du réseau est une priorité transversale fondamentale de l’IF qui continuera d’irriguer les actions de l’opérateur. L’IF développera des dispositifs et programmes culturels adaptés et à destination des publics-cibles identifiés, et notamment la jeunesse et les sociétés civiles. Enfin, l’IF s’attachera à promouvoir la création artistique, en veillant à soutenir les nouvelles formes de la création contemporaine.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 DÉPENSES D'INTERVENTION
 
@@ -4596,7 +4471,6 @@ Elle se traduit notamment par le versement de subventions à des organismes dont
 Les moyens budgétaires en faveur des ICC seront en hausse de 1,5 M€ en 2022, dans le cadre de la relance post-crise avec une attention particulière pour les actions menées par les 37 ambassades auxquelles le Ministre a confié une « mission prioritaire ICC » pour la période 2020-2022. Cet accompagnement se matérialise par le déploiement d’appels à projets à l’attention du réseau pour identifier et financer des actions au service des professionnels français des secteurs culturels et créatifs et de la relance à l’export des ICC françaises. Un premier appel à projets avait été initié par le Département en 2020 pour soutenir la mise en œuvre de la « mission prioritaire ICC » par les postes. De nombreuses opérations ont pu être cofinancées dans ce cadre comme la Biennale du Design de Porto, en juin-juillet 2021, dont la France était le pays invité ou encore le programme d’accompagnement « Unternehmen dans la culture ! » s’adressant aux professionnels français de la culture souhaitant se développer sur le territoire allemand.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 135 -->
 
 D’autres subventions ou commandes correspondent à des opérations ponctuelles mises en œuvre par les services centraux ou par les SCAC. Elles visent à renforcer la présence et la visibilité des artistes français à l’étranger et se traduisent par l’organisation de salons, d’expositions, de festivals, etc. Enfin, le développement de partenariats, notamment financiers, avec les acteurs locaux et étrangers constitue un autre levier d’action.
 
@@ -4635,7 +4509,6 @@ Dans ce contexte, les objectifs de cette action sont les suivants :
 Plus inclusifs et plus efficaces que les objectifs du millénaire, les ODD ont été adoptés lors du sommet de New York en septembre 2015. Ils s’adressent à tous les pays, du Nord comme du Sud, et intègrent des thèmes fondamentaux et jusqu’alors marqués par des approches divergentes, comme le genre, la couverture santé universelle, la lutte contre les inégalités, l'environnement ou le changement climatique. Sur ces sujets, parfois nouveaux, il s'agit de pouvoir mobiliser l'attention et les interventions des gouvernements et des acteurs non-Étatiques.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 2. Promouvoir la vision française et européenne d’une mondialisation mieux régulée
 
@@ -4673,7 +4546,6 @@ Ces dotations permettent la mise en place d’actions locales et régionales dan
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 137 -->
 
 <!-- tableau id=p137-t150 pages=137 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4706,7 +4578,6 @@ L’objectif consiste à étendre les zones d’influence à de nouveaux pays de
 Afin de limiter l’impact de la covid-19, la préparation de la venue des étudiants internationaux en France pour les rentrées 2020 et 2021 a été une préoccupation centrale du ministère de l’Europe et des affaires étrangères. L’accompagnement des candidats par les espaces Campus France et le traitement de leurs dossiers par les 299 établissements d’enseignement supérieur ont été entièrement dématérialisés grâce à la plateforme « Études en France ». Les titres de séjour pour études ont été prolongés et les étudiants internationaux ont également été désignés comme public prioritaire dans l’instruction des visas, puis ont été inclus comme public dérogatoire à l’interdiction d’accès au territoire. Par ailleurs, le dispositif de bourses du gouvernement français (BGF) a été adapté en conséquence avec des prolongements exceptionnels.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le gouvernement estime que, grâce à ces efforts, près de 280 000 étudiants étrangers ont pu effectuer une mobilité diplômante en France au cours de l’année universitaire 2020-2021, dont environ 190 000 à l’université.
 
@@ -4723,7 +4594,6 @@ L’articulation des outils relevant du programme 185 avec les actions menées d
 La diplomatie scientifique française a pour ambition de développer des coopérations de haut niveau dans des secteurs prioritaires. En insérant nos chercheurs dans la compétition internationale, il s’agit de peser dans les débats et de renforcer la reconnaissance de la France comme un acteur incontournable dans des domaines d'expertise ciblés. Les coopérations scientifiques sont également le moyen de renforcer nombre de relations bilatérales de la France ainsi que notre action diplomatique sur une série d’enjeux globaux liés notamment au développement durable et au changement climatique.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 139 -->
 
 a/ Les actions de veille scientifique et de valorisation de la science et de la technologie françaises, confiées aux services scientifiques des ambassades, favorisent cette reconnaissance. Principal fonds d’amorçage de ces échanges scientifiques, les partenariats Hubert Curien (PHC) sont généralement financés à parité par la France et son partenaire (ou ses partenaires, dans le cas de programmes régionaux). Ils permettent de développer conjointement des programmes de recherche dont la qualité scientifique est attestée, et de renforcer les liens noués entre communautés de recherche, tant au plan bilatéral que régional. Ils sont ainsi un outil majeur de diplomatie d’influence, de même qu’ils contribuent à insérer la recherche française dans le programme-cadre européen de la recherche Horizon Europe. La recherche médicale dans le contexte de la crise sanitaire et selon le principe « une seule santé » entre actuellement davantage au cœur des thématiques principales des PHC, décidées de concert avec nos partenaires. De façon complémentaire, plusieurs projets du FSPI financent des coopérations en recherche (un projet régional « OneHealth en pratiques en Asie du Sud-Est » a ainsi été lancé en 2021). De même, le MEAE soutient activement, y compris financièrement, le réseau international des Instituts Pasteur, coopération qui s’est renforcée dans le contexte pandémique et a également été redynamisée avec l’Agence nationale de recherches sur le sida (ANRS), tout particulièrement en Afrique et en Asie du sud-est.
 
@@ -4738,7 +4608,6 @@ c/ La coopération avec les pays d’Afrique, plus largement d’Asie du sud-est
 d/ Afin de soutenir la mobilité des meilleurs chercheurs vers la France, dans un contexte de baisse d’attractivité de nos laboratoires et alors que les ressources humaines dans ce secteur reposent pour moitié sur les chercheurs étrangers, le MEAE a aligné ses bourses doctorales sur les montants prévus par le MESRI (2 M€ de coût global en année pleine), permettant ainsi la délivrance de passeports talents. Le poids de cette revalorisation a entraîné une baisse du nombre de doctorants boursiers, l’augmentation de l’enveloppe bourses en 2022 permettant d’envisager un nouvel accroissement, dans le cadre d’une action de soutien essentielle aux laboratoires de recherche français et à notre coopération scientifique.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -4769,7 +4638,6 @@ Ces crédits financent les bourses du gouvernement français (BGF) et la partici
 Le retour, en 2022, au niveau du budget de 2020 permettra de répondre à des engagements et des stratégies politiques. D’une part, la stratégie « Bienvenue en France » prévoit un doublement du nombre de bourses d’études du MEAE en dix ans par rapport à 2017 (soit un passage de 7 000 à 15 000 bourses) et demande à être renforcé dans un contexte de rebond post-crise sanitaire (en lien avec l’adoption de la loi de programmation pluriannuelle de la recherche prévoyant de renforcer notre attractivité au niveau doctorat). D’autre part, nos engagements politiques pris à haut niveau continuent à nécessiter des besoins de financement. C’est notamment le cas du programme MOPGA et des engagements pris pour le doublement des boursiers en provenance du Liban.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 141 -->
 
 Environ les deux tiers des BGF sont mises en œuvre par les postes diplomatiques sur la base du ciblage des meilleurs étudiants, notamment aux niveaux du master et du doctorat. Les budgets les plus importants sont consacrés aux pays du Maghreb, à la Russie, à l’Inde, et aux pays francophones d’Afrique subsaharienne, dans une optique également d’aide au développement.
 
@@ -4790,7 +4658,6 @@ Le MEAE soutient également des programmes visant des priorités stratégiques p
 Il s’agit principalement des missions d’experts français (dans une discipline particulière) qui se rendent dans un pays étranger afin d’appuyer la modernisation ou la création d’une filière universitaire, ou à l’inverse, d’un enseignant étranger invité dans une université française. Ces crédits permettent également de mettre en place des échanges entre chercheurs étrangers et français. Des chercheurs étrangers peuvent ainsi être invités au Centre national de recherche scientifique (CNRS) ou à des colloques en France.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Cette politique d’échanges d’expertise revêt une grande importance pour certaines thématiques stratégiques telles que l’intelligence artificielle, la santé, l’agriculture et la durabilité des systèmes alimentaires, l’environnement et la lutte contre le changement climatique, où la recherche est une clé d’entrée pour la France. Pour ce dernier sujet, cela se traduit, par exemple, par des participations à des forums et programmes ayant trait aux questions polaires ou océaniques.
 
@@ -4817,7 +4684,6 @@ Autres crédits d'intervention dans les postes et en administration centrale (en
 Ces crédits sont destinés à renforcer l’attractivité universitaire de la France par l’intermédiaire de contributions à plusieurs universités franco-étrangères (Université française en Arménie, Université des sciences et des technologies de Hanoï au Vietnam, Université française d’Égypte, etc.) et par le soutien aux formations supérieures délocalisées, en Russie et au Brésil par exemple.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 143 -->
 
 Cette dotation permet également de mobiliser des financements dans le cadre de partenariats locaux et d’échanges scientifiques. Ces crédits sont utilisés par les services de l’administration centrale, les SCAC et les services scientifiques et technologiques (SST) sous forme de subventions versées à des acteurs dans le domaine de la coopération scientifique, tel que le Centre franco-indien pour la promotion de la recherche avancée (CEFIPRA) en Inde (1,6 M€ en 2020).
 
@@ -4860,7 +4726,6 @@ Une présentation complète de l’opérateur est réalisée dans le volet Opér
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p144-t150 pages=144 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4914,7 +4779,6 @@ En sus de la SCSP d’Atout France, le programme bénéficie d’autres crédits
 - la contribution au financement du sommet Choose France pour environ 0,2 M€.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 145 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -4960,7 +4824,6 @@ Outre les SCSP, le P 185 prévoit un transfert de 3,7 M€ à l'AEFE au titre de
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p146-t168 pages=146 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -4985,7 +4848,6 @@ S'agissant du hors plafond, celui-ci est renseigné à titre indicatif, son nive
 L'augmentation des emplois hors plafond de l'AEFE de 5 094 ETPT à 5 161 ETPT intègre le relèvement de +71 ETPT en raison de la transformation en EGD de l'établissement conventionné de Varsovie depuis le 1er janvier 2021 et -4 ETPT correspondant à un ajustement du schéma d’emplois.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 147 -->
 
 ## OPÉRATEURS
 
@@ -5018,7 +4880,6 @@ L’AEFE est l’opérateur du réseau d’enseignement français à l’étrang
 Les 324 autres établissements du réseau ont signé des accords de partenariat avec l’AEFE. Ils sont homologués par le ministère de l’Éducation nationale, de la jeunesse et des sports (MENJS) pour dispenser l’enseignement des programmes français. Les établissements « partenaires » sont gérés par des associations, fondations ou structures sui generis. Ils disposent de la pleine autonomie de gestion et recrutent directement leurs personnels d’encadrement et d’enseignement.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2022 -->
 
 Au total, les 545 établissements homologués par le ministère de l’Éducation nationale, de la jeunesse et des sports scolarisent environ 370 000 élèves. A la suite des aides financières apportées en réponse à la crise sanitaire dont le détail est présenté ci-après, le réseau a bien résisté permettant, malgré un ralentissement du nombre d’élèves, d’éviter une perte importante à la rentrée 2020.
 
@@ -5041,7 +4902,6 @@ Une lettre de mission ainsi qu’une lettre d’objectifs sont, par ailleurs, re
 A la suite des recommandations de la Cour des comptes, une personnalité extérieure a été nommée président du conseil d’administration de l’AEFE en février 2021.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2022 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 149 -->
 
 ### Gestion immobilière et financière
 
@@ -5070,7 +4930,6 @@ Le plan de développement de l’enseignement français à l’étranger, prése
 - attirer de nouveaux élèves dans les établissements du réseau en valorisant les atouts du modèle éducatif français ;
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2022 -->
 
 - encourager la création de nouvelles écoles grâce à la simplification des procédures d’homologation et à un meilleur accompagnement des porteurs de projet ;
 
@@ -5109,7 +4968,6 @@ Il a été mis en œuvre pour partie en 2020. L’enveloppe de 50 M€ sur le P1
 La poursuite de la seconde phase a été approuvée par vote électronique du conseil d'administration le 21 avril 2021. Elle comprend une aide complémentaire aux 20 établissements relevant du rythme sud, dont certains, en Amérique du Sud, sont très durement touchés par les conséquences de la crise sanitaire (-7,2 % d’effectifs en moyenne).
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 151 -->
 
 Une troisième phase du plan d’urgence a été approuvée par vote électronique le 20 mai 2021 afin de venir en aide aux familles étrangères en difficulté dans les établissements pour un montant estimatif d'environ 7 M€.
 
@@ -5155,7 +5013,6 @@ La différence entre le montant total des subventions de l’État votées en LF
 - la prise en compte dans le BI de l'opérateur de la subvention destinée au lycée franco-australien de Canberra (-0,6 M€).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2022 -->
 
 Les crédits relatifs aux bourses d'aide à la scolarité et aux bourses Excellence Major ont été comptabilisés au titre des « Autres subventions » dans le BI 2021 voté par le conseil d'administration de l'AEFE (104,6 M€). Elles sont retraitées en transfert dans le BI présenté dans le cadre du présent document.
 
@@ -5193,7 +5050,6 @@ Atout France, opérateur national pour le développement touristique de la Franc
 S'appuyant sur un réseau de 32 bureaux répartis dans 29 pays et développant une collaboration étroite avec les ambassades sur près de 70 destinations, l’agence dispose d’une connaissance pointue des marchés, des acteurs et des clientèles touristiques internationales et déploie une active stratégie de promotion visant à accroître l'attractivité touristique de la France.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2022 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 153 -->
 
 Si, en 2019, la France confirmait son rang de première destination touristique mondiale avec 90 millions de visiteurs accueillis, soit une croissance de 4 % par rapport à 2018, la crise du coronavirus en 2020 a marqué un arrêt brutal de l'activité touristique en France. La baisse globale d'activité liée à cette pandémie est d'environ 33 %, dont 5 points pour les secteurs liés au tourisme, selon l'Observatoire de l'Économie du tourisme en 2020. L'hébergement et la restauration ont été un des secteurs les plus impactés (-90 %). En 2020, les délivrances de visas ont chuté de 79,8  % par rapport à 2019. La France aura ainsi généré 28,7 Md€ de recettes touristiques internationales en 2020 (en baisse de près de la moitié – soit -49,6 % – par rapport à 2019) et aura accueilli 40 millions de touristes étrangers (soit un différentiel de 50 millions avec la fréquentation de 2019). Sur l'année, les pertes de consommation touristique sont ainsi estimées à plus de 61 Md€.
 
@@ -5212,7 +5068,6 @@ En 2021, Atout France continue de poursuivre ces actions, notamment par la relan
 Conformément aux recommandations de la commission « Numérique et innovation » du Comité de Filière Tourisme (CFT), Atout France a également lancé le Challenge Tourisme Innov’ 2021 (2ème édition de l’appel à candidatures de solutions touristiques innovantes post-Covid), en partenariat avec le Welcome City Lab, et axé sur la recherche de solutions pouvant répondre aux besoins des partenaires de l’opération. 10 lauréats (et un « projet Espoir ») ont ainsi été sélectionnés en juillet.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2022 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -5240,7 +5095,6 @@ Le montant de la subvention pour charges de service public en PLF 2022 s’étab
 Conformément au décret n° 2018-693 du 2 août 2018 modifiant le décret n° 2015-1819 du 30 décembre 2015 portant attribution de produits au budget du ministère des affaires étrangères et du développement international, la part des recettes générées par les droits de visa (ADP) affectée au ministère de l'Europe et des affaires étrangères est fixée à 3% des recettes des droits de visa de l’année n-1, dont 75 % sont reversés à Atout France. Dès lors, il n’est pas encore possible de déterminer le montant des crédits qui seront reversés à l’agence dans la mesure où les recettes de droits de visa 2021 ne seront connues qu’en début d’année 2022.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2022 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 155 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5277,7 +5131,6 @@ Il exerce ses missions selon les orientations définies conjointement par ses mi
 Conformément à l’article 6 de la loi n° 2010-873 du 27 juillet 2010 relative à l'action extérieure de l’État, Campus France collabore étroitement avec le réseau diplomatique à l’étranger pour la réalisation de ses missions, notamment au travers des  259  Espaces Campus France appartenant au réseau culturel du MEAE dans 127 pays.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2022 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -5310,7 +5163,6 @@ Outre les subventions pour charges de service public du MEAE et du MESRI, Campus
 Le rôle de l’opérateur en 2022 sera central pour accompagner la relance des mobilités dans le cadre des orientations renouvelées de la stratégie « Bienvenue en France », avec notamment une concentration des moyens de communication de Campus France sur les pays émergents. L’opérateur accompagnera également, par une campagne de communication adaptée, la généralisation de la procédure dématérialisée « Etudes en France », d’ici 2023, axe important de notre stratégie d’attractivité. Ces orientations sont inscrites dans le prochain contrat d’objectifs de Campus France qui couvrira la période 2021-2023. Des objectifs ambitieux sont fixés à l’opérateur. Outre ses activités de promotion, l’opérateur devra améliorer la qualité du suivi des boursiers et veiller à la qualité des prestations. Il devra également mettre en place les outils de suivi budgétaire et comptable permettant de renforcer le pilotage administratif et budgétaire de l’opérateur. Enfin, l’opérateur devra supporter un investissement financier important en matière de systèmes d’information dans la mise à jour d’outils numériques attractifs
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 157 -->
 
 <!-- tableau id=p157-t178 pages=157 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5344,7 +5196,6 @@ Les crédits prévus en transferts du P 185 pour 66,55 M€ correspondent à des
 Les crédits prévus en transferts du P 209 pour 8,7 M€ correspondent à des crédits pour bourses de stage à titre principal (6,3 M€) et des frais de mission pour des échanges d'expertise (2,4 M€)
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5388,7 +5239,6 @@ Dans un paysage culturel national et international fragilisé par la crise écon
 L’Institut français assure la promotion et l’accompagnement à l’étranger de la culture française, le développement des échanges avec les cultures européennes, francophones et étrangères, le soutien à la structuration des secteurs culturels locaux, de même que la diffusion du patrimoine cinématographique et audiovisuel français et le soutien à la circulation des écrits, des œuvres et des auteurs francophones. Son périmètre d’action comprend également la promotion et l’accompagnement à l’étranger des idées et des savoirs, l’enseignement à l’étranger de la langue française, l’information du réseau culturel français à l’étranger, des institutions et des professionnels étrangers sur l’offre culturelle française, la formation professionnelle des personnels du réseau culturel français à l’étranger et le développement de plateformes numériques dans ces différents domaines à destination du réseau et des publics.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2022 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 159 -->
 
 L’Institut s’appuie sur le réseau culturel français à l’étranger, dans sa double composante du réseau des Instituts français et de réseau associatif des alliances françaises. Les établissements culturels à autonomie financière et leurs antennes portent presque tous le même nom – « Institut français +nom du pays » - de façon à offrir une marque unique et à renforcer la visibilité du dispositif engagé.
 
@@ -5409,7 +5259,6 @@ Afin de coordonner au niveau interministériel la politique culturelle extérieu
 En matière immobilière, l’Institut français a emménagé dans les locaux du Carré Suffren à Paris fin 2011 pour une durée de 9 ans (associée à une période ferme de 7 ans). Le bail actuel, arrivé à échéance début 2020, a été reconduit jusqu’au printemps 2022, afin de permettre le déploiement d'une nouvelle stratégie immobilière de rapprochement avec la Fondation des Alliances Françaises. L’Institut français poursuit sa prospection immobilière pour une prise à bail au printemps 2022. L'opérateur affine actuellement les propositions pour les négociations conduites en lien avec la DIE (Direction immobilière de l’État). Le MEAE sera associé en vue de la tenue de la CNIP (Commission nationale de l’immobilier public) prévue en septembre 2021.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLF 2022 -->
 
 Enfin, l’Institut français est inscrit dans la démarche du contrôle interne comptable et de contrôle interne budgétaire depuis l'entrée en vigueur du décret relatif à la gestion budgétaire et comptable publique, dite GBCP, depuis le 1 er janvier 2016.
 
@@ -5441,7 +5290,6 @@ Les priorités et perspectives pour 2021 et 2022 demeurent celles prévues dans 
 La différence entre le montant prévu en LFI 2021 (28,3 M€) et le montant de SCSP prévu au BI 2021 (28 M€) de l'opérateur s'explique par l'application de la réserve de précaution (-0,8 M€) et par la diminution en LFI 2021 par rapport au PLF de 0,5 M€ (ces crédits étaient prévus au BI de l'opérateur).
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2022 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 161 -->
 
 Par ailleurs, en budget initial 2021, l’Institut français doit percevoir 1 697K€ de transferts depuis le ministère de la Culture. Pour le PLF 2022, 1,72 M€ sont prévus en transfert du programme 224 " Transmission des savoirs et démocratisation de la culture ".
 
@@ -5479,7 +5327,6 @@ Par ailleurs, 14 ETPT sont prévus en hors plafond afin de couvrir principalemen
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE L'EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Français à l'étranger et affaires consulaires Programme n° 151 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5500,7 +5347,6 @@ L’année 2022 sera une année électorale majeure avec l’organisation des é
 S’inscrivant dans l’amélioration continue des services rendus par l’administration consulaire, la DFAE poursuivra ses travaux de transformation de ses outils informatiques et de simplification de ses services aux usagers , conformément aux objectifs fixés dans le cadre du programme Action publique 2022. Parmi les projets de modernisation, trois s’inscrivent dans le cadre de la réforme prioritaire « Améliorer et moderniser le service public des Français à l’étranger » : le vote par internet, le registre de l’État civil électronique (RECE) et le Service France Consulaire. En 2022, le RECE, qui vise à dématérialiser l’établissement, la conservation, la gestion et la délivrance des actes de l’État-civil, finalisera son déploiement.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2022 Français à l'étranger et affaires consulaires PRÉSENTATION STRATÉGIQUE Programme n° 151 165 -->
 
 Le nouveau centre d’appels mondial, Service France Consulaire, ouvrira au public à l’automne 2021. Il permettra aux Français de l’étranger d’obtenir sans délais une information et une assistance pour initier leurs démarches administratives. Son déploiement débutera par une phase expérimentale, avec une ouverture progressive du service en visant, fin 2022, l’ensemble de l’Union européenne.
 
@@ -5519,7 +5365,6 @@ Le réseau consulaire français se caractérise par un éventail de services pro
 ### INDICATEUR 2.1 Dématérialisation des services consulaires
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5559,7 +5404,6 @@ Direction des Français de l’étranger et de l'administration consulaire (DFAE
 (1) et (4) : les données qui permettent le calcul de cet indicateur sont le nombre de documents (passeports / CNIS / laissez-passer / pertes et vols et traitements au Registre - visas) et le nombre d’ETPT dédiés à ces activités, tels qu'issus de l'infocentre OSCAR. A noter, la cible "visas" 2021 est calculée sur la base d'un nombre ajusté d’ETPT dédié. En effet, en raison de la crise sanitaire et de la baisse de l’activité visa, un certain nombre d’ETPT ont été provisoirement redéployés vers d’autres secteurs d’activité consulaire (en grande partie celui des affaires sociales, très fortement sollicité depuis le début de la crise).
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Français à l'étranger et affaires consulaires Programme n° 151 167 -->
 
 (2) et (3) : idem que pour les sous-indicateurs (1) et (4), mais la mesure du nombre de documents délivrés (établissements ou exploitations d’actes d’État civil) est effectuée au SCEC, ainsi que le décompte des ETPT dédiés à ces activités.
 
@@ -5592,7 +5436,6 @@ Si de nombreux gains de productivité ont été réalisé au cours de ces derni�
 En 2020, l'activité visa a connu une baisse sans précédent, conséquence de la pandémie de covid-19 et de la fermeture des frontières extérieures de l'Union Européenne. Il est à prévoir que le pronostic optimiste inscrit au PAP 2021 ne se réalisera pas. En effet, la reprise des déplacements internationaux reste limitée et on constate que la demande de visas courts séjours, qui représentait par le passé jusqu'à 95 % de la demande dans certains pays (Chine, Russie, historiquement les plus gros demandeurs) n'a pas repris. La cible 2021 a donc été revue à la baisse, avec une reprise progressive de la délivrance prévue pour 2022.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR mission 1.2 – Délais de traitement des documents administratifs et des demandes de titres
 
@@ -5646,7 +5489,6 @@ La stabilisation du trafic aérien ainsi que la reprise des activités devraient
 Depuis la réorganisation des équipes du service central d'État civil en 2019, les délais d'exploitation des actes se maintenaient à un niveau de traitement convenable. Néanmoins, suite à la mise en place du RECE en mars 2021, qui s'est accompagnée d'ajustements techniques, et en raison d'un retour à la hausse de la demande d'actes (10 000 demandes par jour, soit le niveau d'avant crise), les délais de délivrance ont dépassé le seuil des 10 jours à l'été 2021.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Français à l'étranger et affaires consulaires Programme n° 151 169 -->
 
 En 2022, le déploiement du RECE se poursuivra. Les ajustements nécessaires aux deux prochaines phases de mise en service du nouvel outil informatique produiront des effets significatifs sur les délais de délivrance à l’horizon du second semestre 2022. Trois facteurs seront déterminants : l’évolution du niveau de demandes dématérialisées, l’adaptation en parallèle des effectifs humains dévolus à leur traitement et l’adéquation de l’outil informatique au processus de traitement.
 
@@ -5692,12 +5534,10 @@ Le taux de dématérialisation des demandes d’actes d’État civil est très 
 L’année 2021 a vu la mise en œuvre de la première phase du projet RECE, visant à dématérialiser totalement la délivrance d’actes : les usagers peuvent désormais disposer, dans un espace sécurisé individuel du portail Service Public, des copies et extraits d’actes d’État civils numériques, signés électroniquement par un officier d’État civil, en retour de leur démarche effectuée en ligne. Depuis mars 2021, lancement effectif du portail, le taux de dématérialisation de demande des actes est de 97 %. Il devrait s’accroître encore en 2022.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Dès le début de la crise sanitaire, les Français de l'étranger ont été invités à privilégier les démarches en ligne telle que l'inscription au registre des Français établis hors de France sur le site «www.service-public.fr». En raison des confinements imposés localement, cette démarche a remporté un certain succès. En 2021, on observe qu'elle baisse légèrement puisqu'on estime que 40 % des demandes d'inscription au registre seront réalisées en ligne. La cible devrait néanmoins repartir à la hausse en 2022, année de scrutin présidentiel, qui génère habituellement une hausse des inscriptions au registre des Français établis hors de France.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Français à l'étranger et affaires consulaires Programme n° 151 171 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5726,7 +5566,6 @@ Dès le début de la crise sanitaire, les Français de l'étranger ont été inv
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Français à l'étranger et affaires consulaires Programme n° 151 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5753,7 +5592,6 @@ Dès le début de la crise sanitaire, les Français de l'étranger ont été inv
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Français à l'étranger et affaires consulaires Programme n° 151 173 -->
 
 <!-- tableau id=p173-t226 pages=173 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5773,7 +5611,6 @@ Dès le début de la crise sanitaire, les Français de l'étranger ont été inv
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5817,7 +5654,6 @@ Deux autres transferts sont prévus hors T2 :
 - +1 597 855 € en provenance du programme 105 « Action de la France en Europe et dans le monde » au titre des contentieux de refus de visa, précédemment suivis sur le programme 105 du MEAE et qui feront désormais partie du périmètre du programme 151.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 175 -->
 
 ### MESURES DE PÉRIMÈTRE
 
@@ -5856,7 +5692,6 @@ Le plafond d'autorisation des emplois du programme 151 dans le cadre du PLF 2022
 Les commentaires sur l’évolution des emplois et les hypothèses d’entrées et de sorties ainsi que l’évolution de la rémunération pour l’ensemble des programmes du périmètre ministériel sont détaillés dans la justification au premier euro du programme 105.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5903,7 +5738,6 @@ Les 3 248 ETPT des actions « Offre d’un service public de qualité aux Franç
 Les principales fonctions d'État-major de la DFAE sont les suivantes : orientations de l'activité consulaire et animation des postes ; participation à la définition de la carte consulaire ; définition et mise en œuvre de la politique en matière d’attribution des visas ; négociation et gestion des accords internationaux touchant à la situation des personnes ; mise en œuvre de la convention de La Haye de 1993 sur la protection des enfants et la coopération en matière d’adoption internationale.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 177 -->
 
 1.- La protection consulaire et les services aux Français se traduisent par un large périmètre de services administratifs offerts par les consulats et les services de la DFAE aux Français établis ou de passage à l’étranger.
 
@@ -5944,7 +5778,6 @@ L’indicateur de gestion des ressources humaines de la mission est affiché en 
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le montant de la contribution employeur au compte d'affectation spéciale (CAS) "Pensions" est de 27,5 M€ au titre des personnels civils (taux de cotisation de 74,6 %).
 
@@ -5990,7 +5823,6 @@ Le socle de prévision d’exécution 2021 hors compte d'affectation spéciale (
 Il est prévu de verser au titre de l’indemnité dite de garantie individuelle de pouvoir d’achat (décret n° 2008-539 du 6 juin 2008) un montant de 0,01 M€ au bénéfice de 8 agents.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 179 -->
 
 Le glissement vieillesse-technicité (GVT) solde est évalué à 0,67 M€. Il se décompose entre le GVT positif évalué à 1,45 M€ (soit 0,71 % de la masse salariale du programme hors CAS pensions) et le GVT négatif (effet de noria) valorisé à hauteur de -0,77 M€ (-0,38 % de la masse salariale HCAS).
 
@@ -6035,7 +5867,6 @@ Le coût d’entrée prévisionnel des G5 est supérieur au coût de sortie pré
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les données relatives aux mesures catégorielles figurent dans la justification au premier euro du programme 105, pour l'ensemble des programmes du périmètre ministériel.
 
@@ -6044,7 +5875,6 @@ Les données relatives aux mesures catégorielles figurent dans la justification
 Les éléments de l'action sociale ministérielle sont présentés dans le projet annuel de performance du programme n°105 de la mission "Action extérieure de l'État".
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 181 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6080,7 +5910,6 @@ Totaux 142 237 403 855 600 100 000 0
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6117,7 +5946,6 @@ Les crédits inscrits au PLF 2022 sont en hausse par rapport à la LFI 2021 en s
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 183 -->
 
 <!-- tableau id=p183-t142 pages=183 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -6159,7 +5987,6 @@ Les crédits inscrits au PLF 2022 sont en hausse par rapport à la LFI 2021 en s
 2) Fonctionnement (180 000 €) : comme en 2021, le budget de fonctionnement de l’AFE intègre l’organisation de deux sessions annuelles à Paris pour les conseillers à l’AFE (élus parmi les 442 conseillers des Français de l’étranger). Ce budget couvre aussi l’hébergement du site internet de l’AFE et ses actualisations. Les nouvelles dispositions de la loi dite Lecornu (art. 111 notamment) – adoptée le 27 décembre 2019 et qui est entrée en vigueur à compter du renouvellement général des conseils consulaires les 29 et 30 mai 2021 – ont impliqué la création d’une messagerie dédiée ainsi que la mise en place de formations pour les conseillers des Français de l’étranger, prises en charge sur ces crédits. Enfin, une partie du budget est mise à la disposition des conseillers à l’AFE afin de leur permettre de financer une étude sur un sujet de leur choix.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 3) Indemnités des conseillers des Français de l’étranger (1 900 000 €) : les conseillers des Français de l’étranger reçoivent deux indemnités semestrielles fixées par le décret n° 2014-144 du 18 février 2014 relatif aux conseils consulaires. Les textes prévoient également un remboursement en cas de dépassement des frais de déplacement dans l’exercice du mandat de conseiller consulaire, ainsi qu’une allocation d’assurance annuelle.
 
@@ -6188,7 +6015,6 @@ Cette diminution est liée au déploiement progressif du registre de l’État c
 La poursuite de la dématérialisation de la délivrance des actes et l’augmentation, déjà perceptible, du taux d’adhésion des usagers continueront d’impacter cette chaîne de dépenses et permettront ainsi de réduire le budget de fonctionnement du SCEC à 351 k€ (-79 k€ par rapport à 2021).
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 185 -->
 
 - Expertise juridique locale pour mieux lutter contre la fraude à l’État civil : 35 000 €
 
@@ -6221,7 +6047,6 @@ Le réseau est constitué de 502 agences consulaires réparties dans 103 pays. L
 Le budget dédié en 2021 (1,2 M€) ayant permis une bonne gestion de ce réseau, soumis à de fortes tensions, il est reconduit à l’identique pour 2022.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Entretien des cimetières civils français : 120 000 €
 
@@ -6252,7 +6077,6 @@ S’inscrivant dans l’amélioration continue des services rendus par l’admin
 Plusieurs projets de modernisation font l’objet d’une attention particulière de par leur enjeu. Le Conseil des ministres du 4 novembre 2020 a ainsi retenu pour le MEAE, trois projets formant la réforme prioritaire « Améliorer et moderniser le service public des Français à l’étranger », tous portés par la DFAE : le registre de l’État civil électronique, le centre d’appels mondial (Service France Consulaire, voir supra) et le vote par internet. Les dépenses envisagées pour l’année 2022, se répartiront donc de la façon suivante :
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 187 -->
 
 - Modernisation, développement et maintenance des outils de l’administration : 1 876 000 €
 
@@ -6285,7 +6109,6 @@ L’année 2021 a vu la mise en œuvre de la première phase du projet, visant �
 Les deux phases suivantes du projet, sont attendues en fin d’année 2021 et à la fin du deuxième semestre 2022  : elles visent la modernisation des outils de gestion de l’officier d’État civil ainsi que l’établissement d’actes signés électroniquement.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Vote par internet : 910 155 € en AE et 1 390 155 € en CP
 
@@ -6320,7 +6143,6 @@ En 2022, 1 797 000 € seront à la charge du MEAE, répartis comme suit :
 La campagne de communication rappellera aux Français de l’étranger les échéances électorales ainsi que les différentes modalités de vote (dont le vote par correspondance et par internet aux élections législatives). Cette campagne ambitieuse d’information et d’incitation au vote sera diffusée dans les médias nationaux à diffusion mondiale et sur les réseaux sociaux. Par ailleurs, les postes diplomatiques et consulaires disposeront d’un kit de communication élaboré par la direction de la communication (infographies, bannières, etc.)
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 189 -->
 
 La DFAE et les postes communiqueront également sur la réforme des procurations qui entrera en vigueur à compter du 1er janvier 2022. Cette réforme porte à la fois sur la déterritorialisation des procurations (suppression de l’obligation pour le mandant et le mandataire d’être inscrits sur la même liste électorale) et leur dématérialisation (la possibilité d’avoir recours à la télé-procédure Maprocuration, accessible sur le territoire national, pour les électeurs inscrits sur les listes électorales communales et sur les listes électorales complémentaires depuis avril 2021, sera étendue à l’étranger, aux électeurs inscrits une liste électorale consulaire à compter de 2022). La communication portera essentiellement sur le numéro national d’électeur (une donnée indispensable à l’établissement d’une procuration et encore inconnue des Français votant à l’étranger) et sur la télé-procédure.
 
@@ -6356,7 +6178,6 @@ Le PLF 2022 prévoit un transfert en base en provenance du ministère de l’Int
 Ces crédits ont vocation à soutenir et à professionnaliser les opérateurs privés de l’adoption internationale dont la Mission de l'adoption internationale (MAI) assure la tutelle et le pilotage, ainsi que le Service Social international, ONG sise à Genève, la Fédération française des organismes autorisés pour l’adoption (OAA) et l’association Enfance et Famille d’adoption, partenaires privilégiés de la MAI.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La baisse de la dotation s’explique d’une part du fait d’un contexte de baisse et de complexification de l’adoption internationale (majorité d’enfants à besoins spécifiques, besoin de préparation des personnels et des adoptants, d’accompagnement des familles et d’un suivi post-adoption toujours croissants) et d’autre part par la stricte application des critères d’éligibilité (règle des 10 adoptions minium par an pour déposer une demande de subvention), et le non financement d’actions de formation pour la quinzaine d’opérateurs membres de la Fédération d’OAA (FFOAA) qui bénéficient déjà, à ce titre, d’activités de formation subventionnée par la MAI.
 
@@ -6387,7 +6208,6 @@ Les crédits de coopération dont dispose la MAI sont d’une part destinés à 
 - soit mis en œuvre dans les pays d’origine au travers d’ONG solidement implantées localement, qui opèrent dans le champ de l’enfance privée de famille, de la prévention de l’abandon, de la désinstitutionalisation et de la réintégration familiale. Ces projets sont proposés à la demande de la MAI, par les postes diplomatiques et consulaires dans les pays ciblés.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 191 -->
 
 - Aides sociales : 15 168 000 €
 
@@ -6420,7 +6240,6 @@ Le financement de ce dispositif (qui concernait 2 097 adhérents fin 2020, chiff
 La CFE a réformé sa tarification en 2019 (basée sur l'âge et non plus sur les revenus) tout en maintenant la catégorie aidée : la cotisation forfaitaire trimestrielle s’élève désormais à 201 €.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Organismes d’aide en France : 10 000 €
 
@@ -6457,7 +6276,6 @@ La prise en charge porte uniquement sur la partie résiduelle de la dette hospit
 Enfin, à compter du 1er janvier 2022, le MEAE sera en charge de la gestion des frais de santé des Français du Vanuatu rapatriés en Nouvelle Calédonie. Un transfert en base de 500 000 €, émanant du programme 183 - Protection maladie (mission Santé) du ministère des solidarités et de la santé, abondera ainsi l’enveloppe dédiée aux rapatriements et aux hospitalisations d'urgence.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 193 -->
 
 - Subventions aux centres médico-sociaux : 200 000 €
 
@@ -6495,7 +6313,6 @@ L’action 2 « Accès des élèves français au réseau de l’AEFE » est cons
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -6535,7 +6352,6 @@ Il s'agit du fonds pour la sécurité intérieure (FSI) qui intervient :
 - en titre 2, pour la rémunération de personnels de droit local employés dans des services de visas assurant une forte représentation de partenaires Schengen. Pour mémoire, montant 2021 : 123 000 €.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 195 -->
 
 - hors titre 2, dans le cadre de la rénovation des locaux des services des visas (comportant une condition d'éligibilité liée à la représentation d'un État Schengen), pour la formation d’agents de droit local employés dans les services des visas, ainsi que pour les missions d'audit effectuées par les agents de la sous-direction de la politique des visas du MEAE dans les services des visas et les centres externalisés de collecte des demandes. Pour mémoire, montants 2021 : 289 000 € (projets rénovation 139 000 € ; stages de formation des agents 80 000 € ; audit 70 000€).
 
@@ -6566,7 +6382,6 @@ Le PLF 2022 prévoit ainsi un transfert en base de 1 597 855 € HT2, émanant d
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -6600,7 +6415,6 @@ Les montants prévus en transferts pour l'AEFE correspondent aux crédits de l�
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 197 -->
 
 <!-- tableau id=p197-t140 pages=197 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT

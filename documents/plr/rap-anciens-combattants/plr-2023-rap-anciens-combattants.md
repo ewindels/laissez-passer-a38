@@ -123,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Anciens combattants, mémoire et liens avec la Nation
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -155,7 +154,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -189,7 +187,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -219,7 +216,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -267,7 +263,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 169 : Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -302,7 +297,6 @@ L’exercice 2023 a été marqué par quatre mesures nouvelles :
 2023 a également vu la poursuite de l’effort en faveur des harkis et de leurs familles, en particulier avec la montée en puissance du droit à réparation instauré par la loi du 23 février 2022 portant reconnaissance de la Nation envers les harkis et les autres personnes rapatriées d’Algérie anciennement de statut civil de droit local et réparation des préjudices subis par ceux-ci et leurs familles du fait de l’indignité de leurs conditions d’accueil et de vie dans certaines structures sur le territoire français. La commission créée par ladite loi pour statuer sur les demandes d’indemnisation a émis 7114 avis favorables pour une indemnisation moyenne de 8 033 €.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 L’année 2023 a également vu l’augmentation au 1er octobre des montants individuels de l’allocation de reconnaissance (portée à 8 976 € et 6 526 € selon le choix effectué lors du dépôt du dossier individuel) et de l’allocation viagère (portée à 8 976 € par an). Parallèlement, l’année 2023 a vu la poursuite de l’élargissement du droit à l’allocation viagère prévu par la loi du 23 février 2022 avec l’admission de 139 personnes pour un coût de 3,4 M€. Sur le plan de la politique en faveur de la jeunesse, l’année 2023 a été la première année depuis 2019 au cours de laquelle la Journée Défense Citoyenneté (JDC) s’est intégralement déroulée selon son format nominal d’une journée. 806 962 jeunes ont été accueillis en JDC en 2023 contre 762 785 en 2022. Cette hausse de la participation est due à la forte diminution du taux d’absentéisme et à l’effet de rattrapage des jeunes recensés au cours de leur 17e et 18e année à la suite de la crise sanitaire. Acteur désormais reconnu de l’insertion professionnelle, le service militaire volontaire a mené en 2023 vers une employabilité directe 83 % de ses volontaires, dépassant l’objectif du taux d’insertion fixé à 70 %. En 2023, 1311 volontaires ont été recrutés dans les cinq centres répartis sur le territoire de la République.
 
@@ -343,7 +337,6 @@ L’organisation déconcentrée en 2023 de cinq cérémonies nationales à Notre
 ##### INDICATEUR 6.1 : Coût de la journée d'un pensionnaire de l'INI
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -397,7 +390,6 @@ Les deux sous-indicateurs relatifs à la satisfaction du jeune au regard de la J
 Les résultats se maintiennent à un niveau élevé (compris dans une fourchette de 80 % à 90 %) et traduisent le degré de satisfaction des jeunes ainsi que l’impact général du dispositif sur l’image des armées.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 17 -->
 
 Cependant, la baisse relative d’intérêt des jeunes pour la JDC observée depuis 2 ans, en partie liée aux effets de la crise sanitaire et au retour de la JDC en journée complète en septembre 2022, s’explique par un format et un contenu pédagogique qui ne sont plus suffisamment adaptés et qu’il apparaît aujourd’hui nécessaire de faire évoluer.
 
@@ -448,7 +440,6 @@ Source des données : le numérateur est extrait des restitutions Chorus avec un
 Limites et biais connus : le numérateur peut être affecté par des dépenses exceptionnelles et/ou nouvelles dues à l’évolution de la JDC. Compte tenu de l’importance des charges fixes, le résultat brut peut être également affecté par une variation importante du nombre de participants, comme cela s’est produit lors de la crise sanitaire.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -493,7 +484,6 @@ Afin d’identifier le nombre de filles et le nombre de garçons ayant manifest�
 - au dénominateur : le nombre total de filles reçues en JDC.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 Source des données : les données utilisées pour ces indicateurs sont issues des réponses des jeunes Français(es) aux questionnaires qu’ils acceptent de compléter lorsqu’ils veulent exprimer leur intérêt pour les métiers de la défense au terme de la JDC (journée défense et citoyenneté). Ces données sont enregistrées dans le système informatique « modernisation du passage des tests » (MOPATE) de la direction du service national et de la jeunesse (DSNJ). Elles sont ensuite intégrées en flux et exploitées dans l’application de restitution QLIK SENSE.
 
@@ -534,7 +524,6 @@ L’indicateur est calculé pour tous types d’instances (ou demandes) confondu
 Le délai de traitement d’un dossier correspond à la période se situant entre le premier enregistrement de la demande de pension auprès de l’administration (SPRP, hôpital d’instruction des armées (HIA), base de défense ou ONACVG) et l’envoi de la décision. La date de dépôt est connue puisqu’elle conditionne la date de paiement de la pension. Elle constitue en outre la date d’ouverture de l’instance.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -577,7 +566,6 @@ Source des données : Système automatisé de gestion et d’information du SMV 
 Mode de calcul : [Nombre de volontaires stagiaires VS insérés entre la signature du primo contrat et jusqu’à 6 mois après leur fin de contrat] / [(nombre de VS RDC (hors dénonciation ou résiliation de contrat sans insertion) + VS insérés avant le terme prévu de leur contrat).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -620,7 +608,6 @@ Le dénominateur représente le nombre d’agents de catégorie B (encadrants de
 En 2023, 24 331 dossiers de soins médicaux gratuits ont été traités en moyenne, par agent. Ce résultat, nettement supérieur à la dernière cible fixée, s’explique principalement par les modalités de calcul de l’indicateur. En effet, si le nombre de dossiers de soins reçus et traités en 2023 est en légère progression (+1,03 %) par rapport à 2022, malgré une diminution continue des titulaires de pensions militaires d’invalidité, consommateurs de soins au titre de cette législation, le nombre de dossiers complexes a lui fortement augmenté, notamment ceux relatifs à l’appareillage, l’hospitalisation, et, dans une moindre mesure, ceux concernant les activités de cure. Le nombre de pensionnés différents, consommateurs de soins, a cependant progressé en 2023 par rapport à 2022.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 Aussi, l’évolution de la productivité est à analyser à l’aune de la nature des dossiers de soins reçus et traités dont ceux considérés comme complexes et intégrant un coefficient multiplicateur élevé, alors que les effectifs dédiés à cette activité sont restés stables en 2023.
 
@@ -658,7 +645,6 @@ Sources des données : services départementaux, d’outre-mer et d’Afrique du
 88 % des demandes de carte du combattant (CC) et de titre de reconnaissance de la Nation (TRN) sont traitées au titre des opérations extérieures et majoritairement au titre des opérations les plus récentes. La volumétrie des dossiers traités est liée à celle des militaires projetés sur les théâtres d’opérations ouvrant droit à la CC et au TRN. Ainsi, la situation internationale et la diminution importante des effectifs militaires déployés en Afrique Sub-Saharienne a pesé sur les résultats observés. En conséquence, la cible fixée pour l’année 2023 n’a pas pu être atteinte. 24 699 dossiers ont été traités en 2023 pour une cible fixée à 27 300. Par rapport à 2022, la diminution observée pour la CC est de 14,5 % et de 7,3 % pour le TRN. Si la non réalisation de l’objectif fixé en nombre moyen de dossiers de cartes et titres traités par agent est donc la conséquence mécanique du nombre de dossiers déposés et traités, le délai de traitement assuré par le Département reconnaissance et réparation de l’ONaCVG apparait quant à lui performant.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 #### INDICATEUR
 
@@ -715,7 +701,6 @@ Cet indicateur ne concerne que l’activité hôtelière et thérapeutique au pr
 - le coût global des pensionnaires (coût de fonctionnement, de rémunérations et charges sociales des personnels du centre des pensionnaires de l’INI) est atténué du montant des redevances des pensionnaires. Cette déduction est conforme à la procédure relative à la comptabilité analytique de l’INI « recettes en atténuation de dépenses » ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 - le nombre total de journées réalisées au centre des pensionnaires au cours de l’exercice découlant du taux d’occupation attendu (fixé à 93 %).
 
@@ -736,7 +721,6 @@ A la suite des revalorisations salariales liées aux mesures gouvernementales du
 L’activité du centre des pensionnaires continue d’enregistrer une baisse du nombre de journées réalisées (-1 614 journées par rapport à 2022) eu égard à la capacité d’hébergement impactée par les travaux d’infrastructure (77 lits en 2023) et à la baisse du nombre de résidents accueillis (62 résidents accueillis en fin d’année). En 2023, les améliorations du système d’information ont permis de travailler à une refonte de la comptabilité analytique de l’INI. Ces travaux se poursuivront en 2024 afin d’objectiver au mieux les dépenses médicales et, concernant le centre des pensionnaires, d’analyser la part relevant des prestations sanitaires et celle relevant des prestations hôtelières.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -791,7 +775,6 @@ L’activité du centre des pensionnaires continue d’enregistrer une baisse du
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p026-t164 pages=26 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CRÉDITS DE PAIEMENT
@@ -842,7 +825,6 @@ L’activité du centre des pensionnaires continue d’enregistrer une baisse du
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -892,7 +874,6 @@ L’activité du centre des pensionnaires continue d’enregistrer une baisse du
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p028-t164 pages=28 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -940,7 +921,6 @@ L’activité du centre des pensionnaires continue d’enregistrer une baisse du
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 <!-- tableau id=p029-t223 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -979,7 +959,6 @@ L’activité du centre des pensionnaires continue d’enregistrer une baisse du
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1025,7 +1004,6 @@ L’activité du centre des pensionnaires continue d’enregistrer une baisse du
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 <!-- tableau id=p031-t136 pages=31 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1045,7 +1023,6 @@ L’activité du centre des pensionnaires continue d’enregistrer une baisse du
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1076,7 +1053,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 ## Justification au premier euro
 
@@ -1133,7 +1109,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t303 pages=34 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1172,7 +1147,6 @@ En fonds de concours, le programme 169 a fait l’objet d’ouverture de crédit
 - au financement alloué par la région Grand-Est et par la région Nouvelle Aquitaine ainsi que divers rattachements de fractions de taxe professionnelle (1,3 M€).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 Les fonds de concours reposent sur des conventions pluriannuelles. Une nouvelle convention dite FSE+ couvre les années 2022-2024. L’entrée en vigueur de cette convention a été retardée. Ainsi, les rattachements ouverts en 2023 sont sensiblement inférieurs à ceux affichés en LFI (27,5 M€). L’ensemble des conventions relatives à la période 2022-2024 ont été validées à la fin de la gestion 2023 pour un montant global estimatif à 37 M€. Aucune avance n’a encore été perçue au titre de cette nouvelle convention. En attributions de produits, le programme 169 a bénéficié d’une attribution de produits au titre du « remboursement par les divers régimes d’assurance et d’assistance et par les handicapés de toutes dépenses afférentes à l’appareillage des mutilés » pour 6 319 €. L’écart avec la prévision s’explique par l’attrition naturelle progressive de ce dispositif.
 
@@ -1190,7 +1164,6 @@ Les fonds de concours reposent sur des conventions pluriannuelles. Une nouvelle 
 La réserve de précaution initiale du programme 169 était de 89,2 M€ en AE et 89,5 M€ en CP. Après la prise en compte du surgel intervenu en cours de gestion, la réserve initiale a été augmentée de 17,8 M€ en AE et 17,9 M€ en CP. Elle a été intégralement levée dans le cadre du schéma de fin de gestion.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p036-t171 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1224,7 +1197,6 @@ La réserve de précaution initiale du programme 169 était de 89,2 M€ en AE e
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 ### Justification par action
 
@@ -1260,7 +1232,6 @@ L’hypothèse d’évolution de la valeur du point de PMI au 1er janvier 2023 r
 Par une mesure nouvelle inscrite à l’article 41 du projet de loi de finances le droit aux pensions militaires d’invalidité (PMI) a été ouvert à l’ensemble des victimes d’actes de terrorisme perpétrés avant le 1er janvier 1982, corrigeant ainsi les limites du cadre précédemment en vigueur qui n’ouvrait ce droit qu’aux victimes des attentats survenus à compter du 1er janvier 1982.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -1306,7 +1277,6 @@ Le coût moyen unitaire par personne, sur la base de l’effectif moyen de 2023 
 [^1]: [1] Arrêté du 24 mars 2023 modifiant l’arrêté du 23 décembre 2022 pris en application du décret n° 2022-128 du 4 février 2022 [modifié par le décret n° 2022-1649 du 23 décembre 2022] modifiant les modalités de fixation de la valeur du point de pension militaire d’invalidité.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 #### SOUS-ACTION
 
@@ -1333,7 +1303,6 @@ La sous-action 11 recouvre les dépenses relatives au paiement de l’allocation
 Le montant du versement 2023 effectué par le programme 169 au programme 743 au titre de l’allocation de reconnaissance du combattant, s’élève à 523,6 M€. En 2023, 526,5 M€ ont été versés aux bénéficiaires par le CAS « Pensions », en baisse de -75,6 M€ par rapport à la dépense de 2022 (602,1 M€). L’écart entre les dépenses exécutées par le P169 et les pensions versées aux bénéficiaires par le P743, s’explique principalement par un moindre besoin de crédits budgétaires du CAS Pensions en fin de gestion 2023, le solde cumulé du CAS ayant pu être mobilisé à hauteur de 2,9 M€. Cette diminution par rapport à 2022 reflète la baisse tendancielle des effectifs bénéficiaires mais est accentuée exceptionnellement par la mise en œuvre d’une mesure technique relative aux modalités de versement de l’allocation de reconnaissance du combattant par le service des retraites de l’État. Cette mesure technique générant un décalage calendaire des versements a en effet conduit à une moindre dépense exceptionnelle de -47,3 M€ en 2023, sans conséquences sur les droits des allocataires et non reconductible en 2024.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p040-t153 pages=40 -->
 - **Titre** : Évolution des effectifs et des crédits consacrés à l’allocation de reconnaissance du combattant (ex-retraite du combattant)
@@ -1383,7 +1352,6 @@ Le montant du versement 2023 effectué par le programme 169 au programme 743 au 
 [^1]: [1] Décret n° 2023-534 du 29 juin 2023 modifiant diverses dispositions intéressant la défense nationale.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 <!-- tableau id=p041-t167 pages=41 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Gestion des droits liés aux pensions militaires d'invalidité
@@ -1425,7 +1393,6 @@ Le montant du versement 2023 effectué par le programme 169 au programme 743 au 
 Les articles L. 212-1 et R. 211-2 du Code des pensions militaires d’invalidité et des victimes de la guerre (CPMIVG) disposent que l’État doit gratuitement aux titulaires d’une pension d’invalidité les prestations médicales, paramédicales, chirurgicales, pharmaceutiques et de cures thermales nécessitées par les infirmités qui donnent lieu à pension ou appareillage. Le suivi sanitaire des anciens militaires est également pris en charge par l’État. Les articles L. 213-1 et R. 211-2 du CPMIVG disposent que les invalides pensionnés au titre du Code ont droit aux appareils nécessités par les infirmités qui ont motivé la pension. Les appareils et accessoires sont fournis, réparés et remplacés aux frais de l’État tant que l’infirmité en cause nécessite l’appareillage.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 Ces dépenses d’intervention relevant du CPMIVG, relatives aux soins médicaux, à l’appareillage, sont partagées entre la caisse nationale militaire de sécurité sociale (CNMSS), l’ONaCVG (pour les ressortissants résidant en Afrique du Nord) et les ambassades (à l’étranger hors ambassades)[1].
 
@@ -1452,7 +1419,6 @@ Les bénéficiaires potentiels de soins médicaux gratuits sont des invalides de
 Néanmoins les demandeurs, dénommés « bénéficiaires actifs » ne représentent qu’un tiers environ des 118 381 invalides de droit direct pensionnés, soit 39 460 au 1er janvier 2024. Le coût moyen annuel par bénéficiaire[2] est estimé à 498 € (461 € en 2022) pour un effectif moyen de 40 313 bénéficiaires sur l’ensemble de l’année 2023 (moyenne des deux dernières estimations – 2022 et 2023 - des « bénéficiaires actifs »).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 <!-- tableau id=p043-t153 pages=43 -->
 - **Titre** : Évolution des effectifs et des crédits consacrés aux soins médicaux gratuits et au suivi sanitaire des anciens militaires (hors frais de gestion de la CNMSS)
@@ -1504,7 +1470,6 @@ La dépense 2023 (20,07 M€) met fin à une tendance baissière. Malgré l dimi
 L’écart constaté par rapport à la prévision initiale est de – 0,3 M€. La dépense 2023, en hausse de 3,9 %, fait suite à une année de baisse prononcée (15,2 % en 2022).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 La dépense 2023 consolidée (4,5 M€) est supérieure de +0,17 M€ par rapport à 2022 (4,33 M€). Malgré une tendance structurelle de diminution des titulaires d’une pension militaire d’invalidité (PMI) susceptibles de bénéficier de soins médicaux en lien avec leur PMI, un nombre plus important de pensionnés ont obtenu une prise en charge (soins médicaux ou appareillage). Ponctuellement, la CNMSS a relevé une forte demande de fauteuils roulants, dont les tarifs sont en augmentation. La même tendance est observée s’agissant des aides auditives.
 
@@ -1539,7 +1504,6 @@ Les réductions accordées par la SNCF représentent 50 % ou 75 % des tarifs de 
 [^3]: [3] Arrêté du 30 juin 2023 modifiant l’arrêté du 28 décembre 2018 fixant en métropole, dans les départements et régions d’outre-mer les conditions de rémunération des médecins experts et surexperts agréés auprès du service désigné par le ministre chargé des anciens combattants et victimes de guerre en application du code des pensions militaires d’invalidité et des victimes de Guerre.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t140 pages=45 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -1587,7 +1551,6 @@ Il convient de noter que cette dépense 2023 (trafic 2022) fait suite à une dé
 La sous-action 23 a vocation à financer la section « Invalides de guerre » du régime général de l’assurance maladie ouverte en faveur des pensionnés qui ne détiennent pas déjà la qualité d’assuré social, pour couvrir les affections dont ils sont atteints et qui ne relèvent pas d’une prise en charge par les soins médicaux gratuits ou au titre de l’appareillage.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t154 pages=46 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -1637,7 +1600,6 @@ La baisse tendancielle du montant de la facture observée depuis 2013 est à nou
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t136 pages=47 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PERIMETRE HORS TITRE 2
@@ -1676,7 +1638,6 @@ Le programme 169 dispose d’une attribution de produits au titre du « rembours
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p048-t170 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1717,7 +1678,6 @@ La revalorisation annuelle des majorations légales fixée par arrêté du minis
 Cette sous-action finance les majorations légales et spécifiques des rentes mutualistes auxquelles les anciens combattants peuvent souscrire. Les titulaires de la carte du combattant ou du titre de reconnaissance de la Nation ont en effet la possibilité d’adhérer à un dispositif particulier de rente viagère mutualiste. Ce dispositif leur ouvre droit à une majoration légale et, dans la limite d’un plafond fixé par la loi de finances, au bénéfice d’une majoration spécifique variable selon l’âge et le délai de souscription, après la date de délivrance de la carte ou du titre.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 Le plafond donnant lieu à majoration de la retraite mutualiste du combattant est fixé à 125 points d’indice des pensions militaires d’invalidité (PMI), soit 1 953,75 € au 1er janvier 2023 (arrêté du 24 mars 2023[2] portant le point de PMI à 15,63 € au 1er janvier 2023). Les organismes mutualistes versent les majorations aux souscripteurs et sont remboursés l’année suivante par l’État.
 
@@ -1757,7 +1717,6 @@ La dépense s’est élevée à 203,02 M€ en 2023, soit un montant inférieur 
 [^2]: [2] Arrêté du 24 mars 2023 modifiant l’arrêté du 23 décembre 2022 pris en application du décret n° 2022-128 du 4 février 2022 [modifié par le décret n° 2022-1649 du 23 décembre 2022] modifiant les modalités de fixation de la valeur du point de pension militaire d’invalidité.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -1835,7 +1794,6 @@ Cette sous-action finance la prise en charge par l’État des frais de pèlerin
 La subvention a été versée à l’ONaC-VG conformément à la programmation prévue en loi de finances initiale. En 2023, l’ONaC-VG a traité quarante-deux dossiers pour 22 301 € et deux factures SNCF (2020) pour 26 720 €.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 #### SOUS-ACTION
 
@@ -1920,7 +1878,6 @@ Outre la subvention d’action sociale (24,5 M €), l’ONaC-VG a disposé de r
 - financer la prise en charge les victimes du terrorisme et des nouveaux pupilles de la Nation.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -1958,7 +1915,6 @@ En 2023, la subvention pour charge d’investissement (T5) de l’établissement
 - 1,84 M€ au titre de l’opération dite du bâtiment Robert de Cotte.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 Le montant global de 9,31 M€ se compose d’un écoulement de crédit prévu initialement de 6,74 M€ puis d’un versement par anticipation en gestion 2023 de 2,57 M€ pour le SDI, décidé au titre du schéma de fin de gestion.
 
@@ -1995,7 +1951,6 @@ La subvention pour charge d’investissement a été augmentée de 2,57 M€ en 
 La subvention pour charge de service public a été versé à l’Ordre de la Libération-Conseil national des communes « Compagnon de la libération » conformément au montant de la LFI.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p054-t167 pages=54 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Actions en faveur des rapatriés
@@ -2021,7 +1976,6 @@ Pour l’allocation reconnaissance et l’allocation viagère, la dépense total
 Par ailleurs la loi n° 2022-229 adoptée le 23 février 2022 instaure le droit à réparation des préjudices subis par les Harkis, les autres personnes rapatriées d’Algérie anciennement de statut civil de droit local et les membres de leurs familles. Une commission nationale indépendante est chargée de statuer sur les demandes de réparation des préjudices résultant de l’indignité de leurs conditions d’accueil et de vie dans des structures de toute nature dont la liste est arrêtée par décret.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t140 pages=55 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -2053,7 +2007,6 @@ Enfin, concernant le droit à réparation, la commission chargée de statuer sur
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p056-t136 pages=56 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – PÉRIMÈTRE HORS TITRE 2
@@ -2092,7 +2045,6 @@ Pour la première fois depuis 2019, la journée défense et citoyenneté (JDC) s
 Les crédits prévus en LFI 2023 pour l’action « Liens armée-jeunesse » s’établissent à 24,56 M€ en AE et 24,52 M€ en CP. Ils marquent, par rapport à 2022, une hausse en AE (+0,95 M€) et en CP (+0,94 M€). La JDC est dotée de 21,22 M€ en AE et 21,19 M€ en CP, soit une augmentation de 0,85 M€ en AE et de 0,83 M€ en CP. Cette augmentation s’explique pour l’essentiel par une hausse du nombre de jeunes attendus (+14 000 par rapport à la cohorte retenue en LFI 2022, l’INSEE ayant réalisé de nouvelles projections nationales sur la base de scenarios révisés) mais également par la prise en compte d’une hausse prévisionnelle des dépenses de la direction du service national et de la jeunesse (DSNJ) en particulier sur les activités transport et alimentation qui représentent environ 78 % du budget de l’UO JDC.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 La dotation de l’UO du service militaire volontaire (SMV) est portée à 3,34 M€ en AE et CP, soit une augmentation de 0,11 M€ en AE et CP, en lien avec l’ouverture à Marseille d’une antenne du centre du SMV d’Ambérieu en Bugey, souhaitée par le Président de la République.
 
@@ -2118,7 +2070,6 @@ Sous enveloppe, l’UO JDC finance aussi les dépenses afférentes à la journé
 Dans le cadre de la LFI 2023, la DSNJ a fait évoluer l’architecture budgétaire afin de tenir compte de l’élargissement de ses missions, confirmé par le plan ambition armées-jeunesse (AAJ) 2022. Cette nouvelle architecture qui comporte désormais 4 opérations budgétaires (OB) permet une meilleure lisibilité de l’ensemble des missions assurées par la DSNJ.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 La LFI 2023 avait été construite sur une prévision de 802 567 jeunes. Un taux d’absentéisme estimé à 10 % de la cohorte avait été pris en compte au regard du constat des années précédentes, impactées par la crise sanitaire (2020 à 2022), qui s’étaient caractérisées par :
 
@@ -2155,7 +2106,6 @@ Cette OB regroupe principalement les dépenses de transport et d’alimentation 
 L’écart entre la consommation et la prévision s’élève à -0,38 M€ en AE et -0,48 M€ en CP. Un certain nombre de dépenses liées au soutien des actions en faveur de la jeunesse ont également dû être restreintes en vue de prioriser la mission JDC.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 ##### OPÉRATION STRATEGIQUE : SERVICE MILITAIRE VOLONTAIRE (SMV)
 
@@ -2189,7 +2139,6 @@ Les rattachements reçus en 2023 s’élèvent à 9,4 M€ et se répartissent c
 - de la région Grand Est (GE) : 0,25 M€ au titre du bilan final pour la convention 2022-2023 et 0,77 M€ au titre de l’avance sur la convention 2023-2024 (50 %).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 - de la région Nouvelle Aquitaine (NA) : 0,24 M€ au titre de l’avance revue (30 % au lieu de 50 %) sur la convention 2023-2024. Aucun versement n’a été perçu au titre de la convention 2022-2023.
 
@@ -2224,7 +2173,6 @@ Cette OB mobilise à la fois des crédits budgétaires et des crédits FdC du FS
 Cette OB a vocation à transcrire l’utilisation du FdC FSE. Les écarts entre les prévisions et la consommation s’élèvent respectivement à -15,27 M€ en AE et -15,46 M€ en CP. Ils ont pour origine le décalage du FSE mentionné supra.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 ##### SYNTHÈSE ACTION 08
 
@@ -2277,7 +2225,6 @@ Cette OB a vocation à transcrire l’utilisation du FdC FSE. Les écarts entre 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p062-t180 pages=62 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 09 – Politique de mémoire
@@ -2305,7 +2252,6 @@ De plus, 93 subventions aux opérations mémorielles locales ont été financée
 Les grands programmes portés par l’ONaCVG comme la transmission, sur tous les territoires, des mémoires des soldats des opérations extérieures, de la guerre d’Algérie, des combattants africains et ultramarins qui ont défendus et libérés la France sont totalement ou partiellement financés sur cette dotation. L’écart entre la consommation et la prévision sur l’OB « subventions et transferts » résulte des choix effectués dans le cadre de la fin de gestion du programme. En LFI l’OB « subvention et transferts » était de 2,4 M€ sur laquelle d’applique une réserve de 360 k€ soit une ressource de 2,05 M€. Avec la levée partielle de la réserve, la consommation est de 2 189 797 € en AE et 2 173 043 € en CP.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 ##### OPÉRATION STRATÉGIQUE : SEPULTURES DE GUERRE ET LIEUX DE MEMOIRE
 
@@ -2346,7 +2292,6 @@ Une optimisation de la consommation de crédits a compensé ces décalages, perm
 - Actualisation de la scénographie du centre de la Mémoire d’Oradour-sur-Glane (87) ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 - Rénovation et restructuration du musée de la Résistance et de la Déportation de Picardie (02) ;
 
@@ -2395,7 +2340,6 @@ Une optimisation de la consommation de crédits a compensé ces décalages, perm
 Le montant de l’indemnité annuelle due par le Gouvernement belge aux autorités françaises pour l’entretien des tombes militaires belges en France perçu en 2023 au titre de 2022 est de 63 809 €. Ce montant résulte d’un report de crédits de 2022 à 2023. Le montant de l’indemnité annuelle due par le Gouvernement belge aux autorités françaises pour l’entretien des tombes militaires belges en France au titre de 2023 est établi à 69 664 €.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 <!-- tableau id=p065-t157 pages=65 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2415,7 +2359,6 @@ Le montant de l’indemnité annuelle due par le Gouvernement belge aux autorit�
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2463,7 +2406,6 @@ Le montant de l’indemnité annuelle due par le Gouvernement belge aux autorit�
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2509,7 +2451,6 @@ Le schéma de déflation des effectifs de l’ONACVG prévu en PLF 2023 (-3 ETP)
 L’INI a réalisé un schéma d’emplois positif de +6,4 ETP (pour une prévision en PLF 2023 de -1 ETP).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -2532,7 +2473,6 @@ En matière de dépenses, l’exécution budgétaire 2023 prend en compte les é
 - concernant l’enveloppe de fonctionnement, 99,6 % des crédits de paiement votés ont été consommés.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 69 -->
 
 En investissement, l’enveloppe des autorisations d’engagement a été totalement dépensée, principalement en raison de lourds aléas sur les travaux d’infrastructure du SDI P169. La totalité de l’enveloppe de 58,2 M€ du SDI, validée par le conseil d’administration en juin 2022, a été engagée : l’avenant à la maîtrise d’œuvre et les nombreux avenants aux marchés de travaux, nécessaires pour consolider la structure du bâtiment Sud notamment, ont entraîné la consommation de toute l’enveloppe aléas prévue au budget initial du projet. La réception du bâtiment Sud et de la tranche ferme est prévue à décembre 2024, décalant pour partie les crédits de paiements prévus en 2023 en investissement. Par ailleurs, l’opération de rénovation du foyer, terminée en fin d’année 2023 avec une livraison en janvier 2024, a été financée à près de 60 % sur le fonds de roulement de l’INI. L’opération de rénovation du plateau technique de kinésithérapie également terminée en 2023 avec une livraison en janvier 2024, s’élève à un montant total de 1,2 M€ TTC, principalement financée par un don et le fonds de roulement de l’INI.
 
@@ -2568,7 +2508,6 @@ Au bilan, la gestion 2023 affiche une consommation à hauteur de 99,62 % des cr�
 Conformément à la circulaire budgétaire 2023, la subvention pour charges d’investissement est allouée pour le SDI P169 - ainsi que pour la réhabilitation du centre des pensionnaires - Robert de Cotte et les menuiseries extérieures des bâtiments Sud et central. Ainsi, 9,31 M€ ont été reçus au titre de cette subvention pour charges d’investissement, composée du montant prévu en LFI 2023 soit 6,74 M€ (dont la réserve de 0,34 M€) et d’une avance sur la subvention pour charges d’investissement prévue en 204 pour un montant de 2,57 M€.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -2623,7 +2562,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 L’Institution a commencé l’année 2023 avec une trésorerie s’établissant à 40,62 M€.
 
@@ -2682,7 +2620,6 @@ Le niveau final de trésorerie au compte financier 2023 s’établit à 40,37 M�
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p072-t164 pages=72 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -2742,7 +2679,6 @@ Le niveau final de trésorerie au compte financier 2023 s’établit à 40,37 M�
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 Le montant total des dépenses au titre de l’année 2023 s’élève à 67,67 M€ d’autorisations d’engagement (AE) et à 46,85 M€ de crédits de paiement (CP). La répartition des crédits de paiement selon les trois grandes enveloppes de dépenses est la suivante :
 
@@ -2772,7 +2708,6 @@ Le montant total des dépenses au titre de l’année 2023 s’élève à 67,67 
 L’INI a réalisé un schéma d’emplois positif de +6,4 ETP (pour une prévision en PLF 2023 de -1 ETP).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR ONAC-VG - Office national des anciens combattants et victimes de guerre
 
@@ -2815,7 +2750,6 @@ Sur les dépenses dites globalisées (ou non fléchées), la subvention pour cha
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. La réserve n’a pas été levée sur les subventions versées à l’ONaCVG par le P169, dont la SCSP, à l’exception de l’allocation de reconnaissance et de l’allocation viagère au profit des harkis (+6,02 M€).
 
@@ -2846,7 +2780,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p076-t141 pages=76 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2899,7 +2832,6 @@ Le montant de la trésorerie globalisée inclut des opérations pour compte de t
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 <!-- tableau id=p077-t130 pages=77 -->
 - **Unité** : (en milliers d'euros)
@@ -2969,7 +2901,6 @@ Le montant de la trésorerie globalisée inclut des opérations pour compte de t
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p078-t251 pages=78 -->
 - **Unité** : (en milliers d'euros)
@@ -3012,7 +2943,6 @@ Les principaux postes de dépenses sont :
 - l’action sociale (dont masse salariale et dépenses de fonctionnement et d’investissement associées) dont les dépenses sont évaluées à 35,77 M€ soit 17 % des dépenses prévues ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 Le tableau de l’équilibre financier fait apparaître un prélèvement de trésorerie non fléchée de -2,7 M€ dont un abondement +1,2 M€ sont dues aux opérations pour compte de tiers et un prélèvement de la trésorerie fléchée de -16,7 M€.
 
@@ -3048,7 +2978,6 @@ L’Office reste en deçà de son plafond d’emploi en raison de difficultés d
 L’Ordre de la Libération a pour mission d’assurer les traditions des Compagnons de la Libération, d’en conserver la mémoire, de gérer le musée, d’organiser les cérémonies commémoratives de l’appel du 18 juin et de la mort du Général de Gaulle, de participer à l’aide morale et matérielle apportée aux veuves et enfants de Compagnons de la Libération ainsi qu’aux médaillés de la Résistance et à leurs familles. L’Ordre de la Libération développe l’esprit de défense à travers l’exemple de l’engagement des Compagnons de la Libération.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 L’exécution budgétaire 2023 est maîtrisée avec une consommation des crédits à hauteur de 94 % en CP (2 402 945 M€) par rapport au budget rectificatif n° 1 (BR1 - 2 557 532 M€).
 
@@ -3074,7 +3003,6 @@ L’exécution des recettes est de 2 064 464 € (soit 78,98 % par rapport au BR
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -3129,7 +3057,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 Le niveau final de la trésorerie de l’Ordre de la Libération-Conseil national des Communes « Compagnon de la Libération » au 31 décembre 2022 s’élève à 2,1 M€. Elle est en baisse de 0,33 M€ par rapport à l’exercice 2022 qui avait été marqué par la perception de dons et legs importants.
 
@@ -3188,7 +3115,6 @@ Le niveau final de la trésorerie de l’Ordre de la Libération-Conseil nationa
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 <!-- tableau id=p083-t151 pages=83 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3243,7 +3169,6 @@ Le niveau final de la trésorerie de l’Ordre de la Libération-Conseil nationa
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. Le total des emplois au 31 décembre 2023 est de 16 ETP.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Budget général / Budget annexe -->
 
 Cependant, du 1er janvier 2023 au 28 février 2023, un dépassement autorisé de 0,16 ETPT a été réalisé pour le recrutement d’un agent gestionnaire dans l’attente d’un licenciement afin d’assurer la continuité de l’activité L’année 2023 n’a pas fait l’objet de recrutement en hors plafond conformément à ce qui était prévu au budget initial. Il a été constaté 6 mois de vacation (2 mois au service Médaille de la Résistance Française et 4 mois au service des archives).
 
@@ -3254,7 +3179,6 @@ Cependant, du 1er janvier 2023 au 28 février 2023, un dépassement autorisé de
 # et des actes de barbarie pendant la seconde guerre mondiale
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3281,7 +3205,6 @@ Aux termes des décrets mis en œuvre au sein du programme, les décisions accor
 ##### INDICATEUR 1.1 : Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non-résidents) après émission de la recommandation
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3323,7 +3246,6 @@ Le délai moyen de paiement des dossiers d’indemnisation des victimes de spoli
 Il est rappelé que le délai moyen constaté en 2007, avant que le programme n’ait été doté d’indicateurs de performance, était de 5,4 mois pour les résidents français et de 6 mois pour les non-résidents. Depuis, les résultats de performance se sont améliorés grâce à la rationalisation des procédures de traitement des dossiers mise en œuvre par chacun des acteurs du dispositif d’indemnisation des victimes de spoliations, conduisant à une diminution du délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations et à une amélioration des indicateurs de performance sur l’exercice 2022 et leur stabilité sur 2023. Sur les exercices de 2021 à 2023, 130 recommandations en moyenne ont été traitées, correspondant à une moyenne de 287 bénéficiaires indemnisés annuellement sur la période.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p088-t127 pages=88 -->
 | Année | Recommandations | Bénéficiaires |
@@ -3336,7 +3258,6 @@ Il est rappelé que le délai moyen constaté en 2007, avant que le programme n�
 La baisse du volume de dossiers traités en 2023 a permis un redéploiement des ETP en charge du P158 sur d’autre missions. Il convient toutefois de souligner que la CIVS instruit les dossiers en fonctions des demandes, au fil de l’eau, rendant difficile les prévisions du nombre de dossiers examinés sur un exercice. Dans un souci de maîtrise des coûts budgétaires, la CIVS transmet au dernier trimestre de l’année N-1 des projections sur l’année à venir s’agissant du nombre de dossiers instruits et de recommandations susceptibles d’être émises. Pour autant, un décalage entre les prévisions et l’instruction effective des dossiers est, en règle générale, observé compte tenu de leur complexité et des reports parfois sollicités par les avocats représentants les requérants à indemniser. Par ailleurs, les missions élargies de la CIVS, telles que définies par le décret n° 2018-829 du 1er octobre 2018, relatives à l’instruction des demandes de restitution des biens culturels spoliés, ainsi que sa compétence nouvelle d’auto-saisine en la matière, ont conduit à un accroissement des demandes. Le temps de l’instruction étant très variable au regard de la complexité des sujets traités, un dossier déposé en année N peut ainsi être proposé à la décision du Premier Ministre en N+2 (voir plus). Les effets du décret de 2018 pourraient donc continuer de conduire à une augmentation du nombre de recommandations et de bénéficiaires.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 89 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3375,7 +3296,6 @@ La baisse du volume de dossiers traités en 2023 a permis un redéploiement des 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3427,7 +3347,6 @@ La baisse du volume de dossiers traités en 2023 a permis un redéploiement des 
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 91 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3458,7 +3377,6 @@ La baisse du volume de dossiers traités en 2023 a permis un redéploiement des 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3485,7 +3403,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
 ## Justification au premier euro
 
@@ -3524,7 +3441,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 La loi de finances initiale pour 2023 n’a introduit aucune modification de la maquette du programme 158 par rapport à l’exercice 2022.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -3563,7 +3479,6 @@ Fongibilité asymétrique Aucune mesure de fongibilité asymétrique n’a été
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 95 -->
 
 <!-- tableau id=p095-t127 pages=95 -->
 - **Unité** : (en ETPT)
@@ -3618,7 +3533,6 @@ Aucun emploi n’a été créé à la CIVS en 2023, conformément au schéma d�
 Les emplois affectés à l’étranger correspondent aux agents de l’antenne de Berlin.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p096-t164 pages=96 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -3661,7 +3575,6 @@ L’indicateur de gestion des ressources humaines correspond au ratio d’effici
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
 Pour un montant voté en LFI 2023 de 1,44 M€ dont 0,27 M€ de contribution au « CAS Pensions », la consommation des crédits de titre 2 est de 1,39 M€ dont 0,23 M€ de CAS « Pensions ». Cette dépense est répartie entre les personnels de la CIVS situés à Paris (1,24 M€) et ceux de l’antenne de Berlin (0,14 M€).
 
@@ -3719,7 +3632,6 @@ Les principaux facteurs d’évolution de ce socle ont été les suivants :
 - le montant des autres variations des dépenses de personnels (32 965 €) correspondant à la variation des prestations sociales (4 487 €) et d’autres facteurs liés principalement aux dépenses HPSOP (16 386 €).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p098-t136 pages=98 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -3749,7 +3661,6 @@ Les coûts d’entrée et de sortie ne sont pas renseignés, la notion de moyenn
 Les dépenses d’action sociale des agents du programme 158 sont prises en charge par le programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du Gouvernement ». Elles sont documentées à ce titre dans le rapport annuel de performance de ce programme.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 99 -->
 
 <!-- tableau id=p099-t171 pages=99 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3783,7 +3694,6 @@ Les dépenses d’action sociale des agents du programme 158 sont prises en char
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLR – RAP – Budget général / Budget annexe -->
 
 En 2023, la consommation de crédits hors titre 2 du programme 158 s’est élevée à 80,84 M€ en AE et 80,75 M€ en CP et se décompose comme suit :
 
@@ -3794,7 +3704,6 @@ En 2023, la consommation de crédits hors titre 2 du programme 158 s’est élev
 - 5,35 M€ en AE et 5,40 M€ en CP pour le dispositif d’indemnisation des victimes de spoliations. L’ensemble des restes à payer au 31 décembre 2023 devrait être couvert en 2024.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 101 -->
 
 ### Justification par action
 
@@ -3830,7 +3739,6 @@ Toutefois :
 La convention cadre signée en 2023 avec l’Office national des anciens combattants et victimes de guerre (ONAC-VG) prévoit que sont versés pour une année donnée les montants correspondants aux charges supportées sur l’exercice en cours. Ainsi, les arrérages versés à l’ONAC-VG en 2023 couvrent les douze mois de l’année 2023.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Budget général / Budget annexe -->
 
 Depuis le début de la campagne d’indemnisation en 2000 et jusqu’au 31 décembre 2023, le département « Reconnaissance et réparation » de l’ONAC-VG, service instructeur, a enregistré 17 907 demandes. À la fin de l’année 2023, 13 663 bénéficiaires ont pu être indemnisés. 703 demandes ont été rejetées.
 
@@ -3868,7 +3776,6 @@ L’exécution des crédits de fonctionnement sur l’action 01 s’élève à 0
 Ces dépenses sont dédiées au fonctionnement courant de la CIVS à Paris et à Berlin (218 109 € en AE et 271 886 € en CP). Hors frais immobiliers (0,1 M€) et dépenses informatiques et de fonctionnement courant (0,1 M€), elles correspondent principalement aux dépenses « métier » de la Commission (0,1 M€) : prestations de recherches en archives, traductions, documentation et frais de déplacement.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 103 -->
 
 Un engagement d’un montant de 141 k€ (correspondant au nombre crédirentiers (9 157) multiplié par un coût forfaire de 15,40 €) relatif aux frais de gestion dus à l’ONAC-VG a été imputé par erreur sur du titre 6. Son paiement n’a par ailleurs pas pu être opéré en 2023.
 
@@ -3900,7 +3807,6 @@ Ces dépenses concernent exclusivement des transferts aux ménages. 800 euros on
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p104-t157 pages=104 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3931,7 +3837,6 @@ Depuis le début de la campagne d’indemnisation en 2004 et jusqu’au 31 déce
 Sur les 22 809 décisions d’indemnisation retenues, 13 945 bénéficiaires ont demandé à recevoir l’aide financière prévue sous la forme d’un capital (61 %) et 8 864 sous la forme d’une rente mensuelle (39 %). Sachant que le nombre de crédirentiers recensés au terme de la campagne de certification de vie, entreprise par l’ONAC-VG fin décembre 2023, est de 5 702. Il était de 6 283 au 31 décembre 2021, de 6 023 au 31 décembre 2022. Le montant de la rente viagère est revalorisé chaque année de 2,5 %, à compter du 1er janvier 2010, conformément au décret n° 2009-1003 du 24 août 2009 modifiant le décret n° 2004-751. Le montant de la rente mensuelle pour l’année 2023 s’élève désormais à 662,38 €.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 105 -->
 
 Le montant des crédits de titre 6 de l’action 02, voté en loi de finances initiale pour 2023, s’élevait à 48,8 M€ en autorisations d’engagement et crédits de paiement. Les dépenses d’intervention de l’action 02 exécutées en 2023 s’élèvent à 47,01 M€ en AE et à 46,92 M€ en CP et sont donc inférieures de 1,79 M€ en AE et 1,88 M€ en CP à la dotation votée en loi de finances initiale. Cela s’explique parce que :
 
@@ -3940,7 +3845,6 @@ Le montant des crédits de titre 6 de l’action 02, voté en loi de finances in
 - la prévision s’effectue à partir de tables de mortalité statistiques, dont la fiabilité est par définition relative.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

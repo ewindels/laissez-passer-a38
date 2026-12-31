@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -95,7 +94,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2009 Relations avec les collectivités territoriales Mission 7 -->
 
 ### MISSION
 
@@ -106,7 +104,6 @@ Bilan de la première année de la programmation pluriannuelle 8
 Récapitulation des crédits 10
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE PLR 2009 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -115,7 +112,6 @@ Récapitulation des crédits 10
 La mise en œuvre intégrale de la loi organique relative aux lois de finances (LOLF) au 1er janvier 2006 a procédé à une réforme complète du budget de l’État. Ainsi, les dotations budgétaires aux collectivités territoriales gérées par le ministère de l’Intérieur, de l’Outre - Mer et des Collectivités Territoriales ont été regroupées au sein de la mission « relations avec les collectivités territoriales ». Cette mission se compose de quatre programmes qui portent respectivement les crédits de concours financiers aux communes et groupements de communes (programme 119), aux départements (programme 120), aux régions (programme 121) et certains concours spécifiques (programme 122). Une approche organique selon le type de collectivité a été retenue pour élaborer l’architecture de cette mission car elle présente plusieurs avantages. En premier lieu, elle est immédiatement compréhensible et s’inscrit ainsi dans la démarche de transparence et de lisibilité qui irrigue toute la LOLF. Elle est ainsi tout à fait à même de permettre au Parlement de procéder à un examen approfondi de cette mission de l’État. En second lieu, elle donne une indication intéressante sur le volume d’aide de l’État à chaque type de collectivités locales. Enfin, cette approche permet d’analyser par niveau de collectivité un certain nombre de politiques transversales (péréquation par exemple). Parallèlement à l’effort effectué en vue de garantir leur autonomie financière et d’assurer le financement des nouveaux transferts de compétences autant que possible par l’affectation de ressources fiscales, l’effort financier de l’État en faveur des collectivités territoriales constitue un vecteur puissant de soutien de leurs initiatives, dans le respect de leur libre administration. Une grande partie des crédits affectés aux collectivités territoriales obéissent à des règles de calcul et d’évolution qui constituent pour elles autant de garanties. L’État poursuit à travers son effort financier en faveur des collectivités locales trois objectifs principaux : celui de compenser les charges transférées dans le cadre de la décentralisation ou les pertes de produit fiscal induit par des réformes des impôts locaux, celui d’accompagner l’investissement, notamment, en milieu rural, dans une logique de projet et d’effet de levier, et celui enfin de renforcer la péréquation, dans le cadre d’une intercommunalité plus intégrée et de dotations de péréquation plus efficaces. 1 - Pour les dotations établies pour la compensation des compétences transférées comme, par exemple, les différentes composantes de la dotation générale de décentralisation, l’État ne saurait se fixer d’autre objectif que de respecter les engagements que lui imposent les textes constitutionnels et législatifs. Pour les mêmes motifs, il n’est pas amené à apprécier la performance de la politique menée par le biais de la dotation générale de décentralisation (DGD), qui obéit uniquement à une logique de compensation. 2 - D’autres crédits répondent en revanche à une logique de projet et d’effet de levier. Les indicateurs retenus permettent de mettre en évidence la capacité de l’État à soutenir durablement les projets des collectivités territoriales, en évitant la dispersion de son action. Les résultats obtenus pour les dotations d’aide à l’investissement local - Dotation globale d’équipement (DGE) des communes et dotation de développement rural (DDR) - font apparaître que l’effort de recentrage de la DGE des communes et de la DDR vers des projets plus structurants, gage de l’efficacité de l’action de l’État, se consolide d’année en année. Ainsi, le pourcentage de projets bénéficiant d’un taux de subvention compris entre 25 % et 35 %, mesurant l’effet de levier procuré par ces dotations, est passé de 46,79 % en 2006 à 54,80 % en 2009.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2009 BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE Mission Relations avec les collectivités territoriales 9 -->
 
 3 – S’agissant de la péréquation, l’État, associé aux élus réunis au sein du CFL use largement des marges de manœuvres définies par la loi pour affecter prioritairement les hausses successives du volume des dotations à la diminution des inégalités entre collectivités. Les volumes financiers relatifs consacrés à la péréquation communale sont de ce fait passés de 19,10 % en 2005 à 22,24 % en 2009, reflétant la nette augmentation sur 5 exercices de la part des crédits (calculée par rapport à la DGF et au FSRIF) consacrée à la péréquation. Sur la même période, par rapport à la DGF,  les volumes ont progressé de 9,18 % à 11,05 % au niveau départemental et de 1,94 % à 3,15 % pour les régions. 4 - Enfin, l’État assume une mission d’aide aux collectivités confrontées à des circonstances exceptionnelles. Ces aides, liées le plus souvent à la mise en œuvre de la solidarité nationale, sont susceptibles de bénéficier à tous les niveaux de collectivités : elles sont donc rattachées à un programme transversal. A cet égard, l’objectif de soutenir un rétablissement rapide des collectivités territoriales déstabilisées par des circonstances exceptionnelles, qui n’a pas été retenu en 2009, a obtenu les années antérieures des résultats  encourageants.
 
@@ -124,7 +120,6 @@ La mise en œuvre intégrale de la loi organique relative aux lois de finances (
 Dans le cadre de la mise en œuvre de la Révision générale des politiques publiques au sein du ministère de l’Intérieur, de l’Outre - Mer et des Collectivités Territoriales, il a été décidé de recentrer le secrétariat d’État à l’Outre-mer sur une administration de mission. En conséquence, une partie des crédits gérés par cette administration et correspondant à des crédits de droit commun ont été transférés vers d’autres programmes afin de la dégager de tâches de gestion. Plusieurs dotations du programme 123 « conditions de vie outre-mer » de la mission « outre-mer » ont ainsi été transférées vers une nouvelle action 4 du programme 122 « concours spécifiques et administration » de la mission « relations avec les collectivités territoriales ». Par ailleurs, deux dotations nouvelles sont venues abonder les crédits de la mission « relations des collectivités territoriales » en 2009 : d’une part, la dotation forfaitaire, accordée aux communes concernées par la délivrance des titres sécurisés (CNI, passeports), qui est inscrite à l’action 1 du programme 119 et, d’autre part, l’aide exceptionnelle versée aux collectivités concernées par la restructuration territoriale des implantations du ministère de la Défense, qui est inscrite à l’action 1 du programme 122. S’agissant de la dotation forfaitaire « Titres sécurisés », la première année de mise en œuvre s’est déroulée sans difficulté particulière. Quant à l’aide aux communes pour la restructuration du ministère de la Défense, sa mise en place a été très progressive (5 contrats signés en 2009) mais le mouvement de fermeture des sites de défense va s’accélérer dans les années à venir, et, avec les départs des unités, les finances des collectivités locales vont être impactées progressivement par ces restructurations. L’année 2009 a vu la mise en place de la dotation de développement urbain (DDU), qui bénéficie à cent villes particulièrement défavorisées et vise à compléter par un soutien renforcé aux quartiers la logique de péréquation poursuivie dans le cadre de la dotation de solidarité urbaine (DSU). Les crédits qui y sont rattachés, d’un montant de 50 M€, font l’objet d’une contractualisation entre les communes éligibles ou l’EPCI à fiscalité propre dont elles sont membres (lorsqu’il est doté de la compétence politique de la ville) et le représentant de l’État dans le département. Enfin, dans le cadre de la mise en place de la gestion pluriannuelle des crédits, la première année d'exécution s’est révélée conforme aux prévisions du budget triennal 2009-2011.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLR 2009 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -160,7 +155,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS Mission Relations avec les collectivités territoriales 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -196,7 +190,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -241,7 +234,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 119
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2009 Concours financiers aux communes et groupements de communes Programme n° 119 15 -->
 
 ### PROGRAMME 119
 
@@ -258,7 +250,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Concours financiers aux communes et groupements de communes Programme n° 119 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -271,7 +262,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 Parallèlement à l’effort effectué en vue de garantir leur autonomie financière et d’assurer le financement des nouveaux transferts de compétences autant que possible par l’affectation de ressources fiscales, l’effort financier de l’État en faveur des collectivités territoriales constitue un vecteur puissant de soutien de leurs initiatives, dans le respect de leur libre administration. Une grande partie des crédits affectés aux collectivités territoriales obéissent à des règles de calcul et d’évolution qui constituent pour elles autant de garanties. L’Etat poursuit à travers son effort financier en faveur des collectivités locales trois objectifs principaux : celui de compenser les charges transférées dans le cadre de la décentralisation ou les pertes de produit fiscal induites par des réformes des impôts locaux, celui d’accompagner l’investissement, notamment, en milieu rural, dans une logique de projet et d’effet de levier, et celui enfin de renforcer la péréquation, dans le cadre d’une intercommunalité plus intégrée et de dotations de péréquation plus efficaces. 1 - Pour les dotations établies pour la compensation des compétences transférées comme, par exemple, les différentes composantes de la dotation générale de décentralisation, l’État ne saurait se fixer d’autre objectif que de respecter les engagements que lui imposent les textes constitutionnels et législatifs. Pour les mêmes motifs, il n’est pas amené à apprécier la performance de la politique menée par le biais de la dotation générale de décentralisation (DGD), qui obéit uniquement à une logique de compensation. 2 - D’autres crédits répondent en revanche à une logique de projet et d’effet de levier : c’est alors la capacité de l’État à soutenir durablement les projets des collectivités territoriales, en évitant le saupoudrage, que cherchent à mettre en évidence les indicateurs retenus. Les résultats obtenus en 2009 font apparaître des tendances opposées s’agissant du taux de subvention accordé au titre de la DGE des communes et de la DDR : ainsi, il progresse de 1,84 point pour la DGE des communes (soit +7,5 %) alors qu’il diminue de 0,38 point (soit - 5,5 %) pour la DDR, toutes parts confondues. La tendance à la baisse observée sur la DDR est atténuée par un resserrement des taux de subvention moyen accordés autour de la fourchette 25-35 %, répondant ainsi à l’objectif de privilégier les projets les plus structurants dans le choix des opérations subventionnées. Cette tendance, déjà constatée depuis deux ans sur la DGE des communes, mais qui peinait à s’installer jusqu’à présent pour la DDR, est un signe encourageant d’une action efficace de l’Etat en faveur de l’investissement local. Enfin, bien que les délais séparant la décision de subvention de la fin de réalisation du projet soient toujours inférieurs à la cible de trois ans pour les deux dotations, ceux concernant la DDR tendent à se rallonger, ce qui appelle, pour l’avenir, à une vigilance accrue pour obtenir une réalisation plus rapide des investissements subventionnés. Dans l’ensemble, l’effort de recentrage de la DGE et de la DDR vers des projets structurants ne se relâchera pas cette année, afin de maintenir et d’accroître l’effet incitatif de ces deux subventions sur l’investissement des communes et des établissements publics de coopération intercommunale. 3 - Le renforcement de la péréquation emprunte pour l’essentiel le canal de la dotation globale de fonctionnement (DGF) financée par un prélèvement sur recettes, et non par des crédits budgétaires. Le présent programme ne comprend donc pas d’indicateurs afférents à cet objectif stratégique. L’annexe jointe au présent Rapport annuel de performance permet néanmoins d’illustrer l’efficacité de l’effort de péréquation poursuivi par l’État dans le cadre de la gestion de la DGF.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2009 Concours financiers aux communes et groupements de communes RAPPORT ANNUEL DE PERFORMANCES Programme n° 119 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -282,7 +272,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 ### INDICATEUR 1.2 Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux communes et groupements de communes Programme n° 119 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -321,7 +310,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2009 Concours financiers aux communes et groupements de communes CRÉDITS DU PROGRAMME Programme n° 119 19 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -352,7 +340,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux communes et groupements de communes Programme n° 119 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p020-t236 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -374,7 +361,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 Concours financiers aux communes et groupements de communes CRÉDITS DU PROGRAMME Programme n° 119 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -397,7 +383,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux communes et groupements de communes Programme n° 119 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -418,7 +403,6 @@ Action n°01 (83,34%)
 Action n°02 (16,66%)
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 Concours financiers aux communes et groupements de communes RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 119 23 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -429,7 +413,6 @@ ACTION n° 01 : Soutien aux projets des communes et groupements de communes
 ACTION n° 02 : Dotation générale de décentralisation
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux communes et groupements de communes Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -466,7 +449,6 @@ ACTION n° 02 : Dotation générale de décentralisation
 L’indicateur n°1 mesure la proportion de projets qui ont bénéficié d’un taux de subvention compris entre 25 % et 35 %. Cette fourchette correspond au souhait de l’Etat de s’assurer de l’effet de levier de la DGE des communes et de la DDR tout en évitant la concentration exagérée ou le saupoudrage de ces crédits. En 2009, les taux moyens de subvention sont de 26,45 % pour la DGE des communes (24,61 % en 2008), 20,86 % pour la première part de la DDR (22,48% en 2008) et 23,65 % pour la seconde part (24,03 % en 2008). Par ailleurs, le léger tassement du nombre de projets subventionnés observé en 2008 s’accentue cette année, la tendance étant légèrement moins prononcée s’agissant des subventions accordées au titre de la DDR (- 8,19 % pour la DDR contre – 9,1 % pour la DGE).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 Concours financiers aux communes et groupements de communes OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 25 -->
 
 Toutefois, l’effort de concentration des projets dans un subventionnement compris dans la fourchette de 25 % et 35 %, qui s’était dégradé en 2008 s’agissant de la DDR, repart à la hausse aussi bien pour cette dotation que pour la DGE des communes. L’amélioration de cet indicateur traduit l’effort récent de recentrage de la DDR vers les projets les plus structurants. Elle s’inscrit dans la tendance positive observée depuis la mise en place de l’indicateur pour la DGE des communes (passant de 46,79 % en 2006 à 55,02 % cette année). Ces résultats, prometteurs, permettent de consolider l’effet incitatif de ces deux dotations sur les investissements des communes et des établissements publics de coopération intercommunale.
 
@@ -475,7 +457,6 @@ Toutefois, l’effort de concentration des projets dans un subventionnement comp
 L’objectif de réalisation des opérations dans un délai moyen inférieur à trois ans est toujours atteint en 2009 (constant à 19 mois pour la DGE des communes et 24 mois pour la DDR, dont respectivement 26 et 19 mois pour la première et la seconde part de la DDR) mais la dégradation continue du résultat de l’indicateur s’agissant de la DDR appelle à un suivi plus rigoureux de la part des services des préfectures sur les opérations subventionnées.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -500,7 +481,6 @@ L’objectif de réalisation des opérations dans un délai moyen inférieur à 
 La principale caractéristique de la mission « Relations avec les collectivités territoriales » est que l’administration ne dispose d’aucune marge de manœuvre pour environ 80 % des crédits dont la répartition découle mécaniquement de l’application de la loi. Dans ce cadre, l’Etat a consacré en 2009 une enveloppe globale de 805,2 M€ d’autorisations d’engagement (AE) et 743,1 M€ de crédits de paiements (CP) aux communes et groupements de communes. 802 M€ d’AE et 739,3 M€ de CP ont été votés en loi de finances initiale pour 2009. Ces crédits ont été complétés, par arrêté du 30 mars 2009, par 3,3 M€ d’AE et 3,8 M€ de CP non consommés en 2008 et reportés en 2009. Au final, la quasi-totalité des AE et CP ouverts en 2009 a été consommée, soit 804,3 M€ en AE (99,9 %) et 741 M€ en CP (99,7 %). Au-delà de la différence de 27,3 M€ exposée ci-dessous, il convient à ce sujet de noter que la ventilation des AE effectivement consommées, action par action, sur le programme 119 diffère, pour une part, des restitutions issues de l’infocentre INDIA qui sont retracées dans ce rapport annuel de performance. Des erreurs d’imputation comptable (mais n’affectant pas le respect de la nomenclature LOLF), ont été opérées au niveau local par les ordonnateurs secondaires. Ainsi, la restitution comptable fait apparaître pour 0,06 M€ de « transferts aux entreprises » alors que l’ensemble des crédits du programme est consacré à des dépenses d’intervention au profit des collectivités territoriales. Sur la base de la circulaire du ministre de l’intérieur, de l’outre-mer et des collectivités territoriales du 15 juin 2007 précisant les modalités d’imputation comptable des concours versés par l’Etat aux collectivités territoriales et invitant les services à respecter scrupuleusement les nomenclatures d’exécution, ces incohérences, qui avaient déjà été relevées l’année dernière, ont été progressivement corrigées par le biais des chartes de gestion de la mission « Relations avec les collectivités territoriales » et de courriers adressés par le responsable de BOP aux responsables d’UO pour accompagner les délégations de crédits. Enfin, un écart en AE (de l’ordre de 27,3 M€) apparaît entre la consommation totale au niveau du programme indiquée dans le tableau de synthèse restitué par l’infocentre INDIA et le montant correspondant à l'addition des sommes mentionnées dans la justification par action. Les montants indiqués dans la justification par action proviennent des outils de restitution internes à la DGCL et sont le résultat d'un travail de suivi fin mené au niveau de chaque préfecture. L'écart s'explique notamment par les différences de traitement des retraits d’engagement entre les outils de suivi de la DGCL et INDIA. Ainsi, les minorations en année n d’AE engagées sur les exercices antérieurs impactent non pas la « dette » à couvrir au 1er janvier de l’année n mais le montant d’AE engagées en n. Dès lors, les restitutions INDIA font apparaître un « stock » d’AE non engagées au titre de l’année n, alors qu’il s’agit de retraits d’engagement. Le volume d’AE réellement non engagées en 2009 s’établit ainsi à 0,9 M€ contre 28,2 M€ mentionnés dans le tableau de suivi des CP associés à la consommation d’AE. La justification par action effectuée ci-après retrace précisément la réalité de la ventilation, action par action, des crédits consommés sur le programme 119.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p028-t184 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -542,7 +522,6 @@ La principale caractéristique de la mission « Relations avec les collectivité
 Les dispositifs concernés par des restes à payer au 31/12/2009 sont la dotation globale d’Équipement (DGE), la dotation de développement rural (DDR) et la dotation de développement urbain (DDU). La DGE et la DDR correspondent à des subventions attribuées aux communes et à leurs groupements sur la base des projets qu’ils présentent. Ces dispositifs sont exécutés en AE différent de CP, les CP étant mandatés au fur et à mesure de l’avancée des projets sur le terrain. La DDU, dotation nouvelle créée en LFI 2009, est également en partie exécutée en AE différent de CP, selon la nature des projets subventionnés.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2009 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -583,7 +562,6 @@ Compte tenu des mouvements de crédits intervenus en gestion au titre des report
 - 50 M€ d’AE et 40,8 M€ de CP pour la DDU. Conformément à la charte de gestion du programme 119 « Concours financiers aux communes et groupements de communes », les préfets sont autorisés à procéder à des réallocations de crédits, en AE et CP, entre la DGE des communes et la DDR, dans la limite des crédits délégués. Cette fongibilité n’entrave en rien le pouvoir des commissions d’élus respectives de ces deux dotations : tout projet supplémentaire présenté au titre de la DGE des communes doit être conforme à la liste des catégories d’opérations prioritaires définies par la commission d’élus de la DGE et toute opération supplémentaire présentée au titre de la DDR doit avoir recueilli un avis de la commission d’élus de la DDR. Par ailleurs, cette fongibilité reste conforme aux dispositions du code général des collectivités territoriales, puisqu’elle n’intervient qu’après la définition et la délégation des enveloppes départementales calculées pour chacune de ces dotations. Des mouvements de fongibilité ont donc été réalisés au niveau local entre la DGE des communes et la DDR. La fongibilité des crédits au sein du programme a également été utilisée cette année, à hauteur de 30,2 M€ de CP. Notamment, compte tenu des délais contraints de mise en œuvre de la DDU en 2009, 29,9 M€ de CP ouverts au titre de cette dotation ont été mobilisés à titre exceptionnel pour les opérations de DGE et DDR, sans préjudice de la couverture en 2010 des engagements de DDU réalisés cette année.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### 2) Crédits consommés
 
@@ -598,7 +576,6 @@ Dotation déconcentrée, la DGE est destinée à soutenir l’investissement des
 La DDR est destinée aux EPCI ruraux pour favoriser le financement de projets de développement économique, social et touristique ou d’actions en faveur des espaces naturels. Totalement déconcentrée, la DDR est répartie par les préfets sous forme de subventions aux collectivités bénéficiaires, après avis d’une commission d’élus. La loi de finances initiale pour 2006 a créé, au sein de la DDR, une enveloppe spécifique (21,1 M€ en 2008) destinée à financer des projets de développement des services publics en milieu rural. Les règles d’éligibilité de la DDR (projets devant être portés par des EPCI) ont été élargies aux communes éligibles à la deuxième fraction de la dotation de solidarité rurale. 74,02 % de ces crédits ont permis de subventionner des opérations au titre de la première part de la DDR (78,89 % en 2008) et 25,98 % de ces crédits ont financé des projets relevant de la seconde part de cette dotation (21,11 % en 2008). S’agissant des opérations subventionnées au titre de la première part, les projets liés au développement économique des EPCI représentent à eux seuls 55,47 % de l’enveloppe globale de la DDR (59,80 % en 2008). 6,42 % de cette dotation ont permis de subventionner des opérations à caractère social (5,84 % en 2008). Le reste se répartit entre les opérations relatives au développement touristique (4,52 % contre 6,13 % en 2008), les projets relatifs à la protection de l’environnement (3,92 % contre 3,07 % en 2008) et les autres catégories (3,69 %). En ce qui concerne la seconde part, la création de services à la personne représente 6,49 % (5,14 % en 2008) de l’enveloppe nationale de la DDR, l’installation, le maintien de professionnels de santé en milieu rural représentent 5,90% (4,78 % en 2008), le maintien des services de l’Etat représente 5,37 % (5,08 % en 2008), et la mutualisation des services représente 3,95 % (2,16 % en 2008). Le reste de ces crédits se répartit entre les nouvelles technologies (0,49 % contre 0,91 % en 2008) et les autres catégories (3,78 %).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2009 Concours financiers aux communes et groupements de communes JUSTIFICATION AU PREMIER EURO Programme n° 119 31 -->
 
 Au total, 121,2 M€ de CP ont été consommés au titre de la DDR, compte tenu de la fongibilité opérée par le responsable de programme à partir des CP disponibles de la DDU vers la DDR (29,9 M€), les CP de la DGE des communes et de la DDR étant par ailleurs fongibles entre eux.
 
@@ -622,7 +599,6 @@ L’action 1 du programme 119 comprend, également pour la première année en 2
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -651,7 +627,6 @@ L’action 2 regroupe les crédits de la DGD affectés :
 # PROGRAMME 120
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2009 Concours financiers aux départements Programme n° 120 35 -->
 
 ### PROGRAMME 120
 
@@ -667,7 +642,6 @@ L’action 2 regroupe les crédits de la DGD affectés :
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours financiers aux départements Programme n° 120 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -686,7 +660,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 3 Renforcer la péréquation : Le renforcement de la péréquation emprunte pour l’essentiel le canal de la dotation globale de fonctionnement (DGF) financée par un prélèvement sur recettes, et non par des crédits budgétaires. Le présent programme ne comprend donc pas d’indicateur afférent à cet objectif stratégique. L’annexe jointe au présent Rapport annuel de performance permet néanmoins d’illustrer l’efficacité de l’effort de péréquation poursuivi par l’État dans le cadre de la gestion de la DGF.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 120 Concours financiers aux départements 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -725,7 +698,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours financiers aux départements Programme n° 120 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -756,7 +728,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 120 Concours financiers aux départements 39 -->
 
 <!-- tableau id=p039-t236 pages=39 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -775,7 +746,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 (*) y.c. FDC et ADP
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours financiers aux départements Programme n° 120 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -814,7 +784,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 120 Concours financiers aux départements 41 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -835,7 +804,6 @@ Action n°01 (44,21%)
 Action n°02 (55,79%)
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours financiers aux départements Programme n° 120 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -856,7 +824,6 @@ ACTION n° 01 : Aides à l’équipement des départements
 ACTION n° 02 : Dotation générale de décentralisation
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 120 Concours financiers aux départements 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -893,14 +860,12 @@ Les crédits ouverts en 2009 : Les crédits ouverts en 2009 sur le programme 120
 - 273,3 M€ d’AE et de CP pour l’action 2 : « Dotation générale de décentralisation ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### La consommation des crédits en 2009
 
 Au final, 19,4 M€ en AE et 12,6 M€ en CP, dont 1,3 M€ issus de la loi de finances rectificative pour 2009, sont restés sans emploi au 31 décembre 2009 selon les restitutions INDIA. Il est à noter qu’un très faible écart en AE apparaît entre la consommation totale au niveau du programme indiquée dans les tableaux de synthèse restitués par l’infocentre INDIA et le montant correspondant à l'addition des sommes mentionnées dans la justification par action. Les montants indiqués dans la justification par action proviennent des outils de restitution internes à la DGCL et sont le résultat d'un travail de suivi fin mené au niveau de chaque préfecture. L'écart est néanmoins relativement marginal.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 120 Concours financiers aux départements 45 -->
 
 <!-- tableau id=p045-t184 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -946,7 +911,6 @@ A titre exceptionnel, une différence entre les AE engagées et les CP consommé
 Par conséquent, les engagements sur les années antérieures non couverts par des paiements au 31/12/2008 (835 400€), issus de l’infocentre INDIA, apparaissent rattachables à la Dotation départementale d’équipement scolaire (DDEC), transformée en prélèvement sur recettes (PSR) en 2008 et pour laquelle des restes à payer étaient constatés en fin d’année en raison des modalités de calcul de cette dotation (les AE de l’année n étaient consommées en CP sur trois ans, conformément à la loi). Les engagements liés à la DDEC ayant été intégralement repris en prélèvement sur recettes (PSR) au 1er janvier 2008, le montant total des AE engagées au 31/12/2009 ne correspond qu’à des AE de la DGD et de la DGE engagées en 2009, à savoir 487 994 151 € (et non 487 963 629 € comme l’indique la restitution de l’infocentre INDIA ayant servi de base à la constitution du tableau ci-dessus). Les restes à payer au 31 décembre 2009 sur le programme doivent être considérés comme nuls.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -978,7 +942,6 @@ L’action 1 regroupe les crédits affectés à la dotation globale d’équipem
 - et pour 15 % de son montant afin de majorer la dotation des départements dont le potentiel fiscal est faible par rapport au potentiel fiscal des autres départements (24 départements de métropole, ainsi que les 4 départements d’outre-mer, et les collectivités de Mayotte, Saint-Pierre-et-Miquelon, Saint Barthélemy et Saint-Martin ont été concernés par cette majoration en 2009). En 2009, 234 M€ d’AE et 228,1 M€ de CP ont été ouverts au titre de la DGE des départements. Ces crédits correspondent à : 224,5 M€ AE et 221,0 M€ de CP ouverts en loi de finances pour 2009 ; 9,6 M€ en AE et 7 M€ environ en CP ouverts en crédits de reports 2008 sur 2009.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 120 Concours financiers aux départements 47 -->
 
 ### Utilisation des crédits consommés en 2009
 
@@ -1018,7 +981,6 @@ Le montant des crédits disponibles au 31 décembre 2009, soit 17,7 M€ en AE e
 L’action 2 regroupe les crédits affectés en 2009 à la dotation générale de décentralisation (DGD) de droit commun, à la dotation générale de décentralisation fluviale en faveur de la Guyane et à la dotation globale de compensation de la collectivité de Saint-Martin.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Le montant total des crédits ouverts sur l’action 2 en loi de finances 2009 s’élève à 264,8 M€ en AE et en CP. Ces crédits ont été majorés en cours de gestion à hauteur de :
 
@@ -1061,7 +1023,6 @@ Au total, 0,3 M€ en AE et CP ont été ouverts et consommés en 2009.
 # PROGRAMME 121
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2009 Concours financiers aux régions Programme n° 121 51 -->
 
 ### PROGRAMME 121
 
@@ -1077,7 +1038,6 @@ Au total, 0,3 M€ en AE et CP ont été ouverts et consommés en 2009.
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Concours financiers aux régions Programme n° 121 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1090,7 +1050,6 @@ Au total, 0,3 M€ en AE et CP ont été ouverts et consommés en 2009.
 Parallèlement à l’effort effectué en vue de garantir leur autonomie financière et d’assurer le financement des nouveaux transferts de compétences autant que possible par l’affectation de ressources fiscales, l’effort financier de l’État en faveur des collectivités territoriales constitue un vecteur puissant de soutien de leurs initiatives, dans le respect de leur libre administration. Les crédits budgétaires que l’Etat a consacré en 2009 à son effort financier en faveur des régions (812 M€) ont obéi à des règles de calcul et d’évolution strictement définies par les textes constitutionnels et législatifs. En effet, la dotation générale de décentralisation (DGD) est destinée à compenser les charges globales de fonctionnement des régions résultant d’un transfert, d’une création ou d’une extension de compétence. A ce titre, l’Etat n’a pu se fixer d’autre objectif que celui de respecter les engagements que lui imposent les textes constitutionnels et législatifs.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 121 Concours financiers aux régions 53 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1125,7 +1084,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Concours financiers aux régions Programme n° 121 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1152,7 +1110,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 121 Concours financiers aux régions 55 -->
 
 <!-- tableau id=p055-t236 pages=55 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1169,7 +1126,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 (*) y.c. FDC et ADP
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Concours financiers aux régions Programme n° 121 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1208,7 +1164,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 121 Concours financiers aux régions 57 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1222,7 +1177,6 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Concours financiers aux régions Programme n° 121 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1233,7 +1187,6 @@ Le ministère de l’intérieur, de l’outre-mer et des collectivités territor
 ACTION n° 02 : Dotation générale de décentralisation
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 121 Concours financiers aux régions 59 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1254,7 +1207,6 @@ ACTION n° 02 : Dotation générale de décentralisation
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Concours financiers aux régions Programme n° 121 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p060-t184 pages=60 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1296,7 +1248,6 @@ ACTION n° 02 : Dotation générale de décentralisation
 Les crédits de la DGD font l’objet d’une consommation annuelle en AE=CP et n’induisent donc pas de besoins de crédits de paiement au-delà de 2009. Par conséquent, les engagements sur les années antérieures non couverts par des paiements au 31/12/2008, issus de l’infocentre INDIA, sont rattachables à la Dotation régionale d’équipement scolaire (DRES), transformée en prélèvement sur recettes (PSR) en 2008 et pour laquelle des restes à payer étaient constatés en fin d’année en raison des modalités de calcul de cette dotation (les AE de l’année n étaient consommées en CP sur trois ans, conformément à la loi). Les engagements liés à la DRES ayant été intégralement repris en PSR au 1er janvier 2008, les restes à payer au 31 décembre 2008 sur le programme doivent être considérés comme nuls.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 121 Concours financiers aux régions 61 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1344,7 +1295,6 @@ Le montant de la DGD des régions ouvert en loi de finances pour 2009 s’élèv
 - - 4,9 M€ en AE en en CP ouverts en loi de finances rectificative pour 2009 pour compenser aux régions d’outre-mer les compétences transférées en application de la loi du 13 août 2004 relative aux libertés et responsabilités locales.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Concours financiers aux régions Programme n° 121 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Au total, le montant des crédits ouverts en 2009 s’est élevé à 417,8 M€ en AE et en CP. Au 31 décembre 2009, 408,9 M€ ont été consommés en AE et en CP. Les montants des crédits non consommés, soit environ 8,9 M€ en AE et en CP, ont fait l’objet de reports de crédits sur 2010.
 
@@ -1361,7 +1311,6 @@ Le montant de la DGD « STIF » (Syndicat des transports de l’Ile de France) o
 # PROGRAMME 122
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2009 Concours spécifiques et administration Programme n° 122 65 -->
 
 ### PROGRAMME 122
 
@@ -1381,7 +1330,6 @@ Le montant de la DGD « STIF » (Syndicat des transports de l’Ile de France) o
 <!-- /sommaire -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Concours spécifiques et administration Programme n° 122 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1394,7 +1342,6 @@ Le montant de la DGD « STIF » (Syndicat des transports de l’Ile de France) o
 1 - Au-delà des dotations versées de manière régulière, l’Etat assume une mission d’aide aux collectivités confrontées à des circonstances exceptionnelles, notamment à des catastrophes naturelles de grande ampleur. Ces aides, liées le plus souvent à la mise en œuvre de la solidarité nationale, sont susceptibles de bénéficier à tous les niveaux de collectivités : elles sont donc rattachées à un programme transversal. A cet égard, l’objectif de soutenir un rétablissement rapide des collectivités territoriales déstabilisées par des circonstances exceptionnelles, qui n’a pas été retenu en 2009, a obtenu les années antérieures des résultats  encourageants. Ce programme regroupe également, depuis 2007, les crédits de la dotation générale de décentralisation destinés à plusieurs catégories de collectivités. A ce titre, l’Etat n’a pu se fixer d’autre objectif que celui de respecter les engagements que lui imposent les textes constitutionnels et législatifs. 2 - Le travail de répartition des dotations est l’une des missions fondamentales de la Direction générale des collectivités locales (DGCL) : il s’agit à la fois de maximiser la qualité des résultats de calcul notifiés aux collectivités et les délais dans lesquels ces résultats sont rendus disponibles sur le site internet de la DGCL. Malgré une dégradation de l’indicateur relatif au nombre de rectifications effectuées en 2009, les résultats demeurent bien en-deçà des cibles s’agissant du montant moyen des rectifications et du volume que celles-ci représentent par rapport au montant total de la DGF. Cet effort sera maintenu pour les années à venir. 3 - Par ailleurs, le ministère de l’intérieur de l’outre-mer et des collectivités territoriales se veut toujours plus réactif et transparent dans ses relations avec les collectivités territoriales. Dans cette perspective, ce programme doit permettre de mesurer la capacité de la direction générale des collectivités locales à satisfaire les attentes des collectivités territoriales, notamment qu’il s’agisse de sa mission d’élaboration de la norme, de sa responsabilité en tant que gestionnaire de dotations, ou plus généralement de la diffusion de l’information. La qualité du droit passe également par son accessibilité et sa visibilité. Cette préoccupation anime la DGCL qui s’attache à rendre accessibles à la fois les instruments juridiques et financiers utiles aux gestionnaires des collectivités locales mais aussi toute information sur la décentralisation, l’intercommunalité et la démocratie locale. Cette information se manifeste par de nombreux échanges écrits entre la DGCL et ses correspondants institutionnels (Parlement, Cour des Comptes, préfectures,…) et par la diffusion de publications régulières et l’alimentation constante de ses sites intranet et internet. Les indicateurs qui doivent permettre de mesurer l’efficacité de cette politique de qualité et d’information performante témoignent que la DGCL a su mobiliser les moyens nécessaires pour remplir cette mission. En effet, le délai moyen d’élaboration des 86 textes pilotés par la DGCL parus en 2009 est de 6 mois, comme en 2008, ce qui traduit un maintien de la performance face à un nombre encore croissant de textes à traiter. Par ailleurs, la part des réponses apportées aux questions aux pouvoirs publics en moins d’1 mois et moins de 3 mois s’élève respectivement à 77 % et 72 % contre 68 % et 84 % en 2008, soit une évolution différente entre les deux types de réponses, les réponses sous un mois respectent l’objectif de 75 % alors que les réponses sous 3 mois baissent sensiblement, 72 % contre 80 %. Le nombre de connexions internet a augmenté de 14 % par rapport à 2008. Les connexions intranet ont quant à elles diminué de 4 %.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 122 Concours spécifiques et administration 67 -->
 
 <!-- tableau id=p067-t176 pages=67 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -1413,7 +1360,6 @@ Le montant de la DGD « STIF » (Syndicat des transports de l’Ile de France) o
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Concours spécifiques et administration Programme n° 122 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1460,7 +1406,6 @@ Le montant de la DGD « STIF » (Syndicat des transports de l’Ile de France) o
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 122 Concours spécifiques et administration 69 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1497,7 +1442,6 @@ Le montant de la DGD « STIF » (Syndicat des transports de l’Ile de France) o
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Concours spécifiques et administration Programme n° 122 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1516,7 +1460,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 122 Concours spécifiques et administration 71 -->
 
 <!-- tableau id=p071-t236 pages=71 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1552,7 +1495,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Concours spécifiques et administration Programme n° 122 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1600,7 +1542,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 122 Concours spécifiques et administration 73 -->
 
 <!-- tableau id=p073-t137 pages=73 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -1621,7 +1562,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Concours spécifiques et administration Programme n° 122 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1646,7 +1586,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 122 Concours spécifiques et administration 75 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1673,7 +1612,6 @@ Action n°03 (41,50%)
 Action n°04 (19,95%)
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Concours spécifiques et administration Programme n° 122 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1688,7 +1626,6 @@ ACTION n° 03 : Dotation générale de décentralisation
 ACTION n° 04 : Dotations Outre-Mer
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 122 Concours spécifiques et administration 77 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1710,7 +1647,6 @@ ACTION n° 04 : Dotations Outre-Mer
 Indicateur 1.1 : Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL Le délai moyen d’élaboration des textes réglementaires pilotés par la DGCL en 2009 est de 6 mois, soit la même valeur qu’en 2008 (6 mois). 86 textes réglementaires pilotés par la DGCL ont été publiés en 2009, dont 45 décrets et 41 arrêtés. Le délai moyen d’élaboration des décrets relevant de la responsabilité de la DGCL est de 7 mois, en raison de leur technicité croissante et de leur sensibilité. Le délai moyen d’élaboration des arrêtés relevant de la responsabilité de la DGCL est de 4,8 mois. Cette durée s’explique principalement par le fait que leur technicité et leur sensibilité particulière nécessitent des discussions approfondies entre le gouvernement, les collectivités concernées et leurs associations représentatives (AMF, ADF, ARF). En outre, leur publication est subordonnée à leur examen par la commission consultative sur l’évaluation des charges.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Concours spécifiques et administration Programme n° 122 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### OBJECTIF n° 2 : Garantir une gestion des dotations adaptée aux contraintes des collectivités locales
 
@@ -1756,7 +1692,6 @@ Indicateur 1.1 : Délais réels de parution des textes réglementaires relevant 
 S’agissant en premier lieu du nombre de rectifications opérées au titre de l’exercice 2009, la cible n’a pas été atteinte. En effet, 1015 rectifications ont été effectuées sur les 200 initialement prévues. L’année 2009 a en effet été caractérisée par une augmentation du nombre de rectifications, principalement liée à un nombre important de rectifications des chiffres de population transmis par l’INSEE. S’agissant en second lieu du montant moyen des rectifications, l’objectif est pleinement atteint. La prévision pour 2009 s’établissait en effet à moins de 30 000 €. Le montant moyen des rectifications s’établit en réalité à 8 263 € (contre 64 013 € en 2008). Enfin, s’agissant du volume en pourcentage des rectifications opérées par rapport aux masses mises en répartition au titre de la DGF et du FSRIF, la cible fixée à 0,01 % est dépassée de 0,0104 points.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 122 Concours spécifiques et administration 79 -->
 
 Le dépassement de cible de ces deux indicateurs s’explique de la même façon que pour le premier sous-indicateur, à savoir par la modification par l’INSEE des chiffres de population d’un nombre important de collectivités. Indicateur 2.2 : Nombre de rectifications liées à la prise en compte d’une donnée erronée dans les calculs (pour les principaux critères de répartition utilisés) Le nombre des rectifications liées à la prise en compte d’une donnée erronée dans les calculs s’élève en 2009 à 472 pour représenter 47 % de l’ensemble des rectifications opérées. Il est intéressant de constater que, comme pour l’indicateur 3.1, le montant moyen des rectifications liées à des données erronées diminue. Il s’élève à 15 559 € (74 439 € en 2008) et représente, en volume, 0,0179 % des masses réparties au titre de la DGF et du FSRIF.
 
@@ -1790,7 +1725,6 @@ L’objectif relatif aux dates de publication sur le site internet de la DGCL de
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Concours spécifiques et administration Programme n° 122 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1799,7 +1733,6 @@ L’objectif relatif aux dates de publication sur le site internet de la DGCL de
 Les taux de réponses apportées par la DGCL aux pouvoirs publics en moins de 1 mois continuent à dépasser les objectifs fixés (75 %) puisque 77 % des réponses ont été faites en moins d’1 mois. Par contre la part des réponses faites sous 3 mois est en recul, avec un taux à 72 % pour un objectif à 80 %. Ce résultat, en légère baisse par rapport à l’exercice 2008, s’explique par la complexité croissante de la réglementation qui induit un traitement plus long des dossiers complexes. La qualité du délai de réponse se vérifie plus particulièrement avec les réponses aux préfectures et aux sous-préfectures. En effet, le pôle interrégional d’appui au contrôle de légalité (PIACL) de Lyon, rattaché à la DGCL, qui a compétence nationale pour appuyer les services déconcentrés du ministère de l’intérieur dans l’exercice du contrôle de la légalité des actes des collectivités locales, répond aujourd’hui sous un mois à toutes les questions qui lui sont adressées. Le nombre des réponses aux pouvoirs publics a baissé cette année, passant de 3 025 en 2008 à 2 706 en 2009 (soit - 10 %). Cette tendance est liée d’une part au nombre inférieur de questions posées (3 522 contre 3 663 l’année passée), ainsi qu’à la nette baisse du nombre de réponses formulées en propre par la DGCL, 1 132 en 2009 contre 1 629 en 2008. Le pôle interrégional d’appui au contrôle de légalité de Lyon continue quant à lui à produire un nombre croissant de réponses sous un mois, 1 574 en 2009 contre 1 396 en 2008. Indicateur 3.2 : Nombre de visites des sites intranet et internet de la DGCL avec mention du pourcentage de consultations supérieures à une minute et du nombre moyen de mises en lignes par semaine La fréquentation des sites de la DGCL est à nouveau en hausse en 2009 (1 523 874 connexions contre 1 485 970 en 2008). Cependant, l’analyse est différente selon le support. Comme l’année dernière, ce sont les connexions internet qui ont le plus augmenté (+14 %) alors que les connexions intranet sont en baisse (-4 %). C’est au mois de mars que les visites sont les plus nombreuses. Ce pic de fréquentation correspond à la mise en ligne des dotations.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 81 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1836,7 +1769,6 @@ Pour mémoire, un léger écart en AE apparaît entre la consommation totale ind
 - - 82 257 € en AE et CP rattachés par fonds de concours au programme au titre des ventes et publications de la DGCL ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - - 7,4 M€ en AE et 12,8 M€ en CP ouverts en loi de finances rectificative pour 2009. Ces crédits correspondent :
 
@@ -1876,14 +1808,12 @@ Pour mémoire, un léger écart en AE apparaît entre la consommation totale ind
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 83 -->
 
 L’article 141 de la loi du 30 décembre 2005 portant loi de finances pour 2006 a réformé les concours particuliers de la dotation générale de décentralisation (DGD) relatifs aux bibliothèques municipales et aux bibliothèques départementales de prêt. Cet article prévoit ainsi la création d’un concours particulier unique, doté en 2009 de 80,42 millions d’euros destinés au financement de l’investissement en faveur des bibliothèques municipales et départementales. Le décret n° 2006-1247 du 11 octobre 2006 a tiré les conséquences réglementaires de la modification de l’architecture du concours particulier relatif aux bibliothèques municipales et départementales de prêt. Le nouveau concours particulier ciblé sur l’aide à l’investissement comprend désormais deux fractions :
 
 -une première fraction dédiée aux projets de petite et moyenne importance (la gestion de cette première part sera déconcentrée au niveau régional) ; - une seconde fraction, plafonnée à 15 % du montant du concours particulier, qui sera mobilisable pour les projets structurant d’intérêt national ou régional d’ores et déjà lancés succédant ainsi aux bibliothèques municipales à vocations régionale ("BMVR"). Le ministre en charge des collectivités locales et le ministre en charge de la culture ont conjointement retenu le principe d’un subventionnement à hauteur de 35 % sur cinq exercices budgétaires pour la construction et de 30 % sur quatre exercices pour l’équipement a été retenu. C’est dans le cadre de cette seconde fraction que s’insère le financement de certaines opérations inscrites dans les contrats de plan Etat-Région 2007-2013 (CPER), à savoir des projets de construction de bibliothèques. Les crédits versés en 2009 au titre de cette seconde fraction du concours dans le cadre du financement des engagements de l’Etat figurant dans les contrats de plan Etat-région 2007-2013 s’élèvent à 2 M€ en AE et CP au profit de la bibliothèque de la communauté d’agglomération de Pau (construction et équipement informatique). Le montant des subventions allouées en 2009 aux collectivités territoriales ou aux EPCI pour leurs projets de constructions de bibliothèques est donc conforme à la prévision figurant dans le PAP 2009, soit 12,06 M€ (dont 2 M€ en AE et CP au titre des CPER 2007-2013).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p084-t184 pages=84 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1927,7 +1857,6 @@ Le rattachement par année d’engagement des CP consommés en 2009 est renseign
 -les consommations de crédits de paiement sur les titres 3 et 5 ainsi que sur une partie du titre 6 couvrent des engagements 2009 ; - les consommations du titre 6 se rapportant à des engagements antérieurs à 2009 sont celles des crédits de paiement ouverts au titre des subventions d’équipement aux collectivités locales pour la réparation des dégâts causés par les calamités publiques et des subventions pour travaux d’intérêt local.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 85 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1968,7 +1897,6 @@ Le montant indiqué ci-dessus pour les crédits ouverts en LFI 2009 au titre de 
 Les communes minières des bassins houillers bénéficient d'une aide au fonctionnement versée par l'Etat en raison de l'accroissement de leurs charges d'entretien résultant de l'intégration, dans leur patrimoine, d'équipements appartenant aux houillères de bassin. L'aide, d'abord instaurée en faveur des communes minières du bassin houiller du Nord-Pas-de-Calais par décision du comité interministériel du 9 février 1981, a ensuite été étendue aux bassins houillers de la Lorraine et du Centre Midi par décisions respectives des 19 novembre 1981 et 6 mai 1982.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 La loi de finances pour 2009 a ouvert 0,6 M€ en AE et CP sur cette ligne. Afin de financer la totalité des opérations en fin d’exercice, 1,4 M€ en AE et CP ont en outre été déplacés par voie de fongibilité de la ligne « Calamités publiques » vers cette ligne. 53 communes et établissement publics de coopération communale à fiscalité propre ont bénéficié de cette aide au titre de la gestion 2009, pour un montant total de 2 M€ en AE et CP. L’intégralité de ces crédits a été consommée.
 
@@ -1985,7 +1913,6 @@ Le principe du financement par l’Etat du coût de reconstruction des ponts dé
 Les communes fusionnées bénéficient d'une majoration de la subvention d’équipement dans les conditions prévues aux articles L. 2335-6 à L 2335-8 du code général des collectivités territoriales (CGCT). Cette ligne budgétaire n’a pas été dotée en LFI 2009. Cependant, elle a bénéficié d’un report de crédits de 3 750 € en AE et de 1 354 € en CP ainsi que de deux mouvements de fongibilité effectués depuis la ligne « Calamités publiques » à hauteur de 95 249 € en CP et pour 403 € en AE et en CP depuis la ligne « Aides aux communes en difficultés financières » afin de couvrir les frais liés à la fusion de communes dans la Manche, le Tarn et les Deux-Sèvres. En fin d’exercice, la totalité des crédits a été consommée.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 87 -->
 
 ### Autres subventions aux collectivités territoriales et organismes publics locaux
 
@@ -2006,7 +1933,6 @@ Le financement des réparations de dégâts causés par les calamités publiques
 -pour 4 M€  en AE et 11,5 M€ en CP à des crédits ouverts par DDAI n° 2008-1543 du 30 décembre 2008 portant ouverture et annulation de crédits, obtenus en reports sur 2009 ;
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 -pour 0,7 M€ en AE et en CP ouverts en LFR 2008 et obtenus en report en 2009 ; - pour 0,5 M€ en AE et  0,23 M€ en CP correspondant  à des crédits non consommés en 2008 obtenus en reports sur 2009 ; - et, enfin, à une ouverture de crédits à hauteur de 45,4 M€ en AE et 22,2 M€ en CP par DDAI n° 2009-862 du 13 juillet 2009 afin d’assurer la réparation des dégâts causés par les événements climatiques de novembre et décembre 2008 et la tempête Klaus de janvier 2009. Cette ligne a en outre fait l’objet de mouvements de crédits internes au programme : au total, 1,4 M€ en AE et 7,5 M€ en CP sont allés abonder d’autres lignes du programme (aides aux communes minières, ponts détruits, regroupement communal, subventions aux collectivités territoriales et organismes publics locaux, travaux d’intérêts local). En « contrepartie », 1 M€ en CP sont venus abonder cette ligne (en provenance des lignes subventions aux collectivités territoriales et organismes publics locaux et travaux divers d’intérêt local). Au total, ce sont donc 49,2 M€ en AE et 28,1 M€ en CP qui ont été mis à disposition de la ligne des « Calamités publiques » en 2009. Sur ces crédits disponibles, un montant de 47,6 M€ d’AE a été consommé. Le reliquat correspond à des crédits qui n’ont pas été utilisés localement (minorations d’opérations au regard des conclusions des rapports interministériels d’expertise) et qui n’ont pu être redéployés vers d’autres services dans les délais de gestion budgétaire. S’agissant des CP, sur 28,1 M€ disponibles, un montant de 9 M€ a été consommé localement. Le montant élevé des crédits non consommé s’explique par les modalités de gestion des CP qui sont délégués aux préfectures selon les besoins qu’elles expriment au fur et à mesure des justificatifs qui leur sont présentés. S’agissant des événements de fin 2008 et début 2009, la transmission tardive du rapport d’expertise interministériel a retardé l’instruction des dossiers de demande de versement par les services qui n’ont, dès lors, fait part que de peu de besoins en CP. Enfin, la sensibilisation auprès des gestionnaires locaux entreprise depuis 2008 les invitant à clôturer systématiquement les opérations achevées et à suivre précisément les minorations des opérations ouvertes avant 2009 et non clôturées a permis d’évaluer précisément à 9 M€ le volume des engagements réels restant à couvrir au 1er janvier 2010.
 
@@ -2019,7 +1945,6 @@ Le fonds de soutien aux communes touchées par le redéploiement territorial des
 L’action 1 porte aussi les crédits d’intervention consacrés aux subventions pour travaux divers d’intérêt local. Ces crédits correspondent, aux crédits ouverts par amendements des commissions de finances du Sénat et de l'Assemblée Nationale et mis à la disposition des parlementaires, et aux crédits ouverts au PLF. Ces crédits font l'objet d'arrêtés signés du Ministre de l’Intérieur, de l’Outre-mer et des Collectivités Territoriales et sont  gérés directement par son cabinet. En LFI 2009, 143 M€ en AE et 134 M€ en CP ont été ouverts sur cette ligne.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 89 -->
 
 Après prise en compte de divers mouvements intervenus en cours de gestion, les crédits ouverts au 31 décembre 2009 s’élèvent respectivement à 189,9 M€ en AE et 141,9 M€ en CP. La consommation effective de crédits constatée au 31 décembre 2009 est de 141,8 M€ en AE et 141,4 M€ en CP. ACTION n° 02 : Administration des relations avec les collectivités territoriales
 
@@ -2052,7 +1977,6 @@ Après prise en compte de divers mouvements intervenus en cours de gestion, les 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Ces dépenses sont ventilées sur cinq blocs qui portent respectivement sur :
 
@@ -2088,7 +2012,6 @@ Les dépenses d’informatique concernent plusieurs projets lesquels se réparti
 Les crédits d’investissement de l’action sont destinés à couvrir les dépenses informatiques.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 91 -->
 
 <!-- tableau id=p091-t150 pages=91 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2122,7 +2045,6 @@ Les crédits d’investissement de l’action sont destinés à couvrir les dép
 Le montant indiqué ci-dessus pour les crédits ouverts en LFI 2009 au titre de l’action n°3 diffère de celui figurant au PAP 2009 pour un montant de + 10,2 M€ en AE et en CP. Cette ouverture de crédits supplémentaires correspond à un amendement adopté lors du débat parlementaire qui ajuste le montant dû aux collectivités territoriales au titre du transfert des ports maritimes, en application des articles 30 et 121 de la loi du 13 août 2004 relative aux libertés et responsabilités locales. Pour mémoire, un écart en AE apparaît entre la consommation totale au niveau de l’action indiquée dans le tableau de synthèse restitué par l’infocentre INDIA et le montant correspondant à l'addition des sommes mentionnées dans la justification par action. Les montants indiqués dans la justification par action proviennent des outils de restitution internes à la DGCL et sont le résultat d'un travail de suivi fin mené au niveau de chaque préfecture. L'écart est néanmoins relativement marginal. DGD - Le concours particulier en faveur des autorités compétentes pour l’organisation des transports urbains Sur les 87,9 M€ ouverts en AE et CP en loi de finances pour 2009 au titre du concours particulier relatif à l’organisation et au financement des transports urbains, la totalité a été consommée en fin d’année. DGD - Le concours particulier en faveur des ports maritimes 47,9 M€ ont été ouverts en 2009 en AE et en CP, dont 2,7 M€ au titre des reports de 2008 et 6 M€ en LFR 2009, au titre du concours particulier relatif aux ports maritimes. Sur ce montant, 41,9 €M en AE et en CP ont été consommés au 31 décembre 2009. La consommation des crédits ayant été intégrale, le montant des crédits disponibles soit 6 M€ en AE et CP correspondent aux crédits inscrits en LFR pour 2009 demandés en reports.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### Le concours particulier en faveur des aérodromes
 
@@ -2152,7 +2074,6 @@ Sur les 81,6 M€ ouverts en AE en 2009 (dont 1,8 M€ reportés de 2008) et sur
 La LFI 2009 a ouvert 102,3 M€ en AE et CP, crédits consommés en totalité puisque les montants des crédits non utilisés au 31 décembre 2009 correspondent exclusivement aux montants des crédits ouverts en LFR 2009, soit 66 581 € en AE et en CP, dont le report est demandé.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2009 Concours spécifiques et administration ANALYSE DES COÛTS Programme n° 122 93 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2225,7 +2146,6 @@ POLITIQUES DE L’INTÉRIEUR
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Concours spécifiques et administration Programme n° 122 ANALYSE DES COÛTS PLR 2009 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -2286,7 +2206,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 - des crédits immobiliers et fonctionnement de la DEPAFI répartis au prorata du nombre d’ETPT par action ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2009 Concours spécifiques et administration ANALYSE DES COÛTS Programme n° 122 95 -->
 
 b) un déversement « externe » du programme 176 «  Police nationale », relevant de la mission « Sécurité ». Il s’agit notamment des crédits d’action sociale (logement), répartis au prorata du nombre d’ETPT par action.
 
@@ -2317,7 +2236,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Concours spécifiques et administration Programme n° 122 ANALYSE DES COÛTS PLR 2009 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 
@@ -2328,21 +2246,18 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 # ANNEXE 1
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2009 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 99 -->
 
 ### ANNEXE 1
 
 ### OBJECTIFS ET INDICATEURS DE RÉSULTATS DES PRÉLÈVEMENTS SUR RECETTES
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2009 -->
 
 ## BILAN STRATÉGIQUE
 
 Parallèlement à l’effort effectué par l’État en vue de garantir l’autonomie financière et le financement des nouveaux transferts de compétences aux collectivités locales (par l’affectation notamment de ressources fiscales), l’effort consacré par l’État aux collectivités territoriales sous forme de prélèvements sur recettes constitue un vecteur puissant de soutien de leurs initiatives, dans le respect de leur libre administration. Les transferts financiers de l'État aux collectivités locales, y compris plan de relance, s'élèvent en 2009 à près de 80,8 milliards d'euros, dont les trois quarts sont gérés par le ministère de l'intérieur, de l’outre-mer et des collectivités territoriales. La majeure partie de ces dotations (près de 56,2 Mds €, soit 70 %) est constituée de prélèvements sur recettes au profit des collectivités locales. La loi organique relative aux lois de finances ne fait pas l’obligation de leur fixer des objectifs et indicateurs dans des conditions identiques à celles qui s’appliquent aux crédits budgétaires. Pour autant, au vu des montants en jeu, sont joints aux projets annuels de performances de la mission “ relations avec les collectivités territoriales ” les objectifs et indicateurs associés aux prélèvements sur recettes.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2009 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 101 -->
 
 ## CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES
 
@@ -2371,7 +2286,6 @@ Il s’agit, parallèlement à l’achèvement de la couverture du territoire pa
 Le coefficient d’intégration fiscale (CIF) permet de mesurer l’intégration d’un établissement public de coopération intercommunale (EPCI) à travers le rapport entre la fiscalité qu’il lève et la totalité de la fiscalité levée sur son territoire par les communes et leurs groupements. Compris entre 0 et 1, il constitue un indicateur de la part des compétences exercées au niveau du groupement et permet de mesurer l’intégration réelle des EPCI ; plus il tend vers 1, plus l’EPCI est intégré. C’est à ce titre un paramètre essentiel du calcul de la dotation d’intercommunalité des EPCI puisqu’il intervient à la fois dans leur dotation de base et dans leur dotation de péréquation. Après une forte baisse des CIF moyens des communautés de communes à TPU et des CA en 2006 due à l’impact de la loi de finances pour 2005 qui a prévu de prendre en compte 100% des dépenses de transferts dans le calcul du CIF en 2006 (contre seulement 70 % prévu pour 2006 avant la réforme), l’intégration des différentes catégories d’EPCI progresse ces dernières années de manière continue. Après la légère stagnation observée entre 2007 et 2008, due principalement à un niveau d’intégration déjà élevé des groupements les plus anciens, le CIF de chaque catégorie d’EPCI repart à la hausse entre 2008 et 2009 et atteint la cible fixée. Ces résultats traduisent la rationalisation continue des périmètres depuis 2003 : le dynamisme du maillage territorial actuel illustre davantage l’adhésion à des EPCI existants de communes restées jusqu’à présent isolées que la variation du nombre d’EPCI (36 créations d’EPCI dont 6 issus de fusions et 530 adhésions de communes isolées à des EPCI).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2009 -->
 
 ### INDICATEUR 1.2 : Rapport entre la population regroupée dans des EPCI à taxe professionnelle unique (TPU) et la population totale regroupée en EPCI
 
@@ -2407,7 +2321,6 @@ En 2009, la cible fixée par le Parlement a été pratiquement atteinte. S’agi
 L’objectif de péréquation des ressources financières des collectivités locales implique la mise en œuvre de nombreuses dispositions relatives aux dotations de l’État et à la fiscalité locale, dont les mécanismes visent à aider les collectivités considérées comme défavorisées compte tenu de leur niveau de ressources et de charges. La révision constitutionnelle du 28 mars 2003 consacre la péréquation comme une exigence constitutionnelle, en disposant que “la loi prévoit des dispositifs de péréquation destinés à favoriser l’égalité entre les collectivités territoriales ”.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2009 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 103 -->
 
 La péréquation communale est plus particulièrement organisée autour de deux composantes visant à comparer les communes au sein de groupes homogènes, la dotation de solidarité urbaine (DSU) et la dotation de solidarité rurale (DSR) et d’une dotation nationale de péréquation (DNP) permettant de comparer toutes les communes entre elles quel que soit leur caractère, urbain ou rural. L’intercommunalité supposant la mutualisation des charges et des moyens, la dotation d’intercommunalité concourt, elle aussi, à la péréquation entre communes. Enfin, le Fonds de solidarité des communes de la région Ile-de-France (FSRIF), dispositif de péréquation horizontale, vise à réduire les inégalités en région Ile de France. Les concours financiers dans leur ensemble (hors compensations fiscales) ont pour vocation de diminuer les inégalités entre les collectivités locales. Pour illustrer l’objectif de péréquation, deux indicateurs ont été retenus :
 
@@ -2446,14 +2359,12 @@ La méthodologie appliquée est celle retenue par les Professeurs Gilbert et Gue
 -d’une estimation des ressources fiscales mobilisables sur le territoire de la collectivité (i.e. le potentiel financier, élargi aux impôts indirects) ; - et d’une appréciation des charges (à travers un indice synthétique estimé statistiquement à partir des dépenses). Les écarts comparés de « pouvoir d’achat » des services publics locaux, avant et après distribution des dotations de l’État, permettent d’en estimer les effets péréquateurs ou contre-péréquateurs.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2009 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les premiers résultats de l’étude quinquennale ont été communiqués à la DGCL au cours de l’été 2007. Ils permettent de renseigner l’indicateur sur la période 2001 à 2006. Cette étude n’a pas pu être actualisée pour des raisons techniques pour l’année 2009. Toutefois, dans l’attente de la réforme des mécanismes péréquateurs qui devra être engagée au cours de l’année 2010 du fait de la réforme de la taxe professionnelle, les outils de la mesure des inégalités de richesse devront être adaptés à une fiscalité locale profondément renouvelée.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2009 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 105 -->
 
 ## CONCOURS FINANCIERS AUX DÉPARTEMENTS
 
@@ -2492,7 +2403,6 @@ Précisions méthodologiques :
 La méthodologie appliquée est celle retenue par les Professeurs Gilbert et Guengant dans le cadre de leur étude pour le Commissariat Général du Plan sur la péréquation. Il s'agit de mesurer le taux de correction, grâce aux dotations de l'État, des inégalités de ressources des collectivités corrigées en fonction de leurs charges.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2009 -->
 
 Le modèle d’évaluation retenu s’appuie sur l’évolution du « pouvoir d’achat » des collectivités établi à partir :
 
@@ -2503,7 +2413,6 @@ Le modèle d’évaluation retenu s’appuie sur l’évolution du « pouvoir d�
 Les premiers résultats de l’étude quinquennale ont été communiqués à la DGCL au cours de l’été 2007. Ils permettent de renseigner l’indicateur sur la période 2001 à 2006. Cette étude n’a pas pu être actualisée pour des raisons techniques pour l’année 2009. Toutefois, dans l’attente de la réforme des mécanismes péréquateurs qui devra être engagée au cours de l’année 2010 du fait de la réforme de la taxe professionnelle, les outils de la mesure des inégalités de richesse devront être adaptés à une fiscalité locale profondément renouvelée.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2009 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 107 -->
 
 ## CONCOURS FINANCIERS AUX RÉGIONS
 
@@ -2546,7 +2455,6 @@ La méthodologie appliquée est celle retenue par les Professeurs Gilbert et Gue
 -d’une estimation des ressources fiscales mobilisables sur le territoire de la collectivité (i.e. le potentiel financier, élargi aux impôts indirects);
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLR 2009 -->
 
 -et d’une appréciation des charges (à travers un indice synthétique estimé statistiquement à partir des dépenses). Les écarts comparés de « pouvoir d’achat » des services publics locaux, avant et après distribution des dotations de l’Etat, permettent d’en estimer les effets péréquateurs ou contre-péréquateurs.
 
@@ -2555,7 +2463,6 @@ La méthodologie appliquée est celle retenue par les Professeurs Gilbert et Gue
 Les premiers résultats de l’étude quinquennale ont été communiqués à la DGCL au cours de l’été 2007. Ils permettent de renseigner l’indicateur sur la période 2001 à 2006. Cette étude n’a pas pu être actualisée pour des raisons techniques pour l’année 2009. Toutefois, dans l’attente de la réforme des mécanismes péréquateurs qui devra être engagée au cours de l’année 2010 du fait de la réforme de la taxe professionnelle, les outils de la mesure des inégalités de richesse devront être adaptés à une fiscalité locale profondément renouvelée.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2009 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 109 -->
 
 ## CONCOURS SPÉCIFIQUES
 
@@ -2582,14 +2489,12 @@ Le Fonds de solidarité en faveur des collectivités territoriales et de leurs g
 # ANNEXE 2
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2009 Collectivités locales et collectivité territoriale de Corse Annexe 2 111 -->
 
 ### ANNEXE 2
 
 ### COLLECTIVITÉS LOCALES ET COLLECTIVITÉ TERRITORIALE DE CORSE
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLR 2009 -->
 
 ### DÉPENSES INCOMBANT ANTÉRIEUREMENT AUX COLLECTIVITÉS LOCALES ET PRISES EN CHARGE PAR L’ÉTAT SOUS FORME D’AJUSTEMENT DE LA DOTATION GÉNÉRALE DE DÉCENTRALISATION (DGD)
 
@@ -2627,12 +2532,10 @@ Ce tableau retrace des mouvements impactant les relations financières entre l'�
 - soit l'État bénéficie de cette mise à disposition car le département renonce à ces responsabilités. Le règlement du partage des biens des IUFM intervient par mouvements successifs depuis 1992. Ce transfert de biens d'un département vers l'État, dénommé usuellement recentralisation des IUFM, se traduit par l'application d'une réfaction sur la DGD du département, calculée à partir des dépenses de fonctionnement et d'investissement dédiées à l'IUFM, et un abondement à due concurrence du budget du ministère de l'Éducation nationale. Les montants diffèrent donc d'une année sur l'autre en fonction des décisions de Conseil généraux de renoncer à exercer les responsabilités qu'ils assumaient à l'égard de ces instituts de formations.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2009 Collectivités locales et collectivité territoriale de Corse Annexe 2 113 -->
 
 Ce tableau vise également à préciser les dépenses incombant précédemment aux collectivités territoriales ou à l'État et prises en charge désormais par l'État ou par les collectivités territoriales dans le cadre de l'application de la loi n°85-1098 du 11 octobre 1985 relative aux transferts de personnels. Ces dépenses varient chaque année en fonction des décisions individuelles des agents sachant que de moins en moins d'agents sont concernés par ces dispositifs. Pour 2009, les montants inscrits correspondent à des transferts d'agents de l'État vers les collectivités territoriales.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLR 2009 -->
 
 ### EFFORT FINANCIER DE L’ÉTAT EN FAVEUR DES COLLECTIVITÉS LOCALES, HORS FISCALITÉ TRANSFERÉE
 
@@ -2688,7 +2591,6 @@ Prélèvements sur recettes et crédits budgétaires en
 Source : restitutions Infocentre India
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2009 Collectivités locales et collectivité territoriale de Corse Annexe 2 115 -->
 
 ### FISCALITÉ TRANSFÉRÉE
 
@@ -2709,7 +2611,6 @@ Source : restitutions Infocentre India
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLR 2009 -->
 
 ### RESSOURCES SPÉCIFIQUES ATTRIBUÉES À LA COLLECTIVITÉ TERRITORIALE DE CORSE
 
@@ -2737,7 +2638,6 @@ Source : restitutions Infocentre India
 * Les données de l'exécution ne sont pas définitives et sont donc susceptibles de modifications ultérieures. Sources : DGFIP, DGDDI (2009)
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2009 Collectivités locales et collectivité territoriale de Corse Annexe 2 117 -->
 
 ### PRODUIT DES IMPÔTS TRANSFÉRÉS AUX COLLECTIVITÉS
 
@@ -2746,7 +2646,6 @@ En application de la loi du 7 janvier 1983 précitée, les collectivités locale
 [^4]: 4 Pour mémoire, la taxe différentielle sur les véhicules à moteur, communément dénommée « vignette », a été transférée aux départements à compter du 1er janvier 1984 (loi de finances pour 1984). Cette recette a néanmoins été supprimée par l’article 14-II de la loi de finances pour 2006. La perte de ressource fiscale consécutive à cette suppression a été compensée par une inscription de DGD au profit de la collectivité territoriale de Corse et par un transfert de taxe sur les conventions d’assurance (TSCA) au profit des départements.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLR 2009 -->
 
 ### TAXES SUR LES CERTIFICATS D'IMMATRICULATION DES VÉHICULES [OU CARTES GRISES]
 
@@ -2787,7 +2686,6 @@ En application de la loi du 7 janvier 1983 précitée, les collectivités locale
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2009 Collectivités locales et collectivité territoriale de Corse Annexe 2 119 -->
 
 ### DROIT DÉPARTEMENTAL D'ENREGISTREMENT ET TAXE DE PUBLICITÉ FONCIÈRE, AU TITRE DE L’ANNÉE 2009
 
@@ -2902,10 +2800,8 @@ En application de la loi du 7 janvier 1983 précitée, les collectivités locale
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2009 Collectivités locales et collectivité territoriale de Corse Annexe 2 121 -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLR 2009 -->
 
 ### MONTANT PRÉVISIONNEL POUR 2009 DU PRODUIT DES IMPÔTS TRANSFÉRÉS AUX COLLECTIVITÉS LOCALES
 

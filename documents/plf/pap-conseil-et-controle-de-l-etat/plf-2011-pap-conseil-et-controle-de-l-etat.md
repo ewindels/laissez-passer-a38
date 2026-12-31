@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -87,7 +86,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2011 Conseil et contrôle de l’État Mission 7 -->
 
 ### MISSION
 
@@ -98,7 +96,6 @@ Présentation de la programmation pluriannuelle 8
 Récapitulation des crédits 13
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Conseil et contrôle de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2011 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -119,7 +116,6 @@ Il appartient aux juridictions financières de créer les conditions d’un déb
 Le programme 165 « Conseil d’État et autres juridictions administratives » regroupe les moyens affectés au Conseil d’État, aux cours administratives d’appel, aux tribunaux administratifs et à la Cour nationale du droit d’asile (CNDA). Le programme a pour finalité de garantir le respect du droit par l’administration. Cette mission générale inclut : le jugement des différends opposant l’administration et les administrés, le conseil aux autorités publiques dans l’élaboration des projets de loi et d’ordonnance ainsi que des principaux décrets, la réalisation d’études et d’expertises juridiques réalisées au profit des administrations. Par sa double fonction, juridictionnelle et consultative, le programme assure la soumission de l’administration française au droit : il est ainsi un des rouages essentiels de l’État de droit dans notre pays.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Conseil et contrôle de l’État 9 -->
 
 <!-- tableau id=p009-t137 pages=9 -->
 - **Titre** : ÉVOLUTION DES CRÉDITS POUR 2011-2013
@@ -147,7 +143,6 @@ La loi organique réformant l’organisation du Conseil ne devrait pas modifier 
 L’évolution des moyens affectés au programme 164 « Cour des comptes et autres juridictions financières » dans le cadre de la programmation pluriannuelle pour la période 2011-2013 reflète la poursuite de l’approfondissement des missions exercées, dans leur configuration actuelle, et de l’amélioration de leurs conditions de réalisation, mais aussi la préfiguration des missions nouvelles ou renouvelées telles qu’elles résultent de l’article 47-2 de la Constitution précité. Ils n’incluent pas les effets possibles du projet de loi portant réforme des juridictions financières en cours d’examen par l’Assemblée nationale. En premier lieu, les moyens humains affectés au programme permettent, à périmètre constant, de poursuivre, sur la période, le développement des missions récentes assumées par la Cour au premier rang desquelles la certification des comptes de l’État et des organismes de sécurité sociale. Ces moyens confèrent, en outre, une lisibilité à moyen terme sur le processus de qualification des personnels, hors magistrats, qui concourent à l’exercice des compétences juridictionnelles de la Cour et des chambres régionales et territoriales des comptes. Il doit être noté que la part des moyens affectés à l’exercice des fonctions supports prend en compte l’impact de la mise en œuvre des mesures d’accompagnement du déploiement de l’application CHORUS. En second lieu, les ressources affectées au programme seront consacrées essentiellement, à organisation constante, à la maintenance des outils de travail afin d’assurer la productivité de la Cour et des juridictions financières, qu’il s’agisse du recours à des prestations techniques extérieures ou du développement des moyens informatiques. Leur programmation à moyen terme s’effectue dans le souci de la performance de la politique d’achat de l’État. Ces moyens seront ainsi mobilisés dans le cadre du processus de mutualisation des achats de l’État. Enfin, les ressources consacrées à l’investissement seront affectées à la poursuite du processus de remise aux normes fonctionnelles du cadre bâti de la Cour et des juridictions financières - dans une perspective également de développement durable - , dont une part non négligeable est constituée de sites classés.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Conseil et contrôle de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2011 -->
 
 ### PROGRAMME 165 « CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES »
 
@@ -160,7 +155,6 @@ Aucune modification de périmètre n’intervient sur la période. Le schéma d�
 La juridiction administrative s’est engagée depuis 2009 dans une politique ambitieuse de modernisation de son organisation et de ses méthodes de travail. La programmation du budget pluriannuel 2009-2011 a permis d’inscrire la démarche de rénovation dans la durée. La programmation 2011-2013, doit permettre de parachever cette rénovation indispensable à l’efficacité de son action. Le renforcement des moyens alloués à l’occasion du budget pluriannuel 2009-2011, couplé à l’engagement des magistrats et agents de greffes, a permis d’atteindre globalement l’objectif majeur assigné à la juridiction administrative qui était de ramener à 1 an le délai prévisible moyen de jugement. Au début des années 2000, ce délai était d’environ 2 ans en première instance et de plus de 3 ans en appel. Cette réduction est d’autant plus spectaculaire que de 2000 à 2009, le contentieux a progressé de 47 % en première instance et de 75 % en appel. Elle a été obtenue au prix d’efforts importants des agents et des magistrats, qui se sont traduits par une progression du nombre d’affaires jugées, depuis 2000, de 67 % en première instance et de 147 % en appel. Cette réduction des délais de jugement rencontrera bientôt ses limites : le juge administratif doit parvenir à concilier l’impératif de célérité avec l’impératif tout aussi essentiel de qualité de la justice rendue. L’évolution des moyens obtenus a permis la création de juridictions nouvelles, comme le tribunal administratif de Montreuil en 2009, ou celui de Toulon en 2008. Elle a aussi permis d’augmenter la capacité de jugement de certaines juridictions, notamment en Île-de-France. Cependant, ce redressement demeure fragile au regard de l’augmentation continue du contentieux, et des moyens humains supplémentaires s’avèrent nécessaires, en particulier dans les juridictions les plus sollicitées. En Île-de-France, notamment, la Cour nationale du droit d’asile a été rattachée au programme 165 à l’occasion du vote de la loi de finances pour 2009. Il est probable que le contentieux poursuive sa progression dans les années à venir en raison de la montée en puissance de contentieux récents (litiges relatifs au droit au logement opposable (DALO) ou au revenu de solidarité active (RSA)), ou de l’impact sur l’activité de la juridiction administrative de réformes législatives (projet de loi relatif à l’immigration, à l’intégration et à la nationalité qui devrait entrer en vigueur en 2011). Le dispositif relatif à la question prioritaire de constitutionalité a également des incidences directes sur l’activité des juridictions administratives. Le renforcement des moyens attribués à la CNDA est impératif. La CNDA est en effet confrontée, d’une part, à une progression extrêmement importante du contentieux de l’asile (+15% par an) et, d’autre part, au fort développement des demandes d’aide juridictionnelle qui entrainent des retards dans la mise en état des dossiers, ainsi qu’une augmentation des renvois. Conséquence directe de cette situation, le délai moyen de jugement de la CNDA a atteint 15 mois et 9 jours en 2009, alors qu’il avait été prévu de le ramener à 6 mois en 2011. Des mesures immédiates ont toutefois été prises, notamment en matière d’emplois, pour remédier à cette situation. Elles auront pour effet de porter en 2011 le nombre de décisions rendues par la CNDA à plus de 34 000. Afin de poursuivre ce plan de redressement, des moyens nouveaux ont été affectés à la CNDA, ce qui devrait permettre de ramener le délai prévisible moyen de jugement à 6 mois en 2013.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Conseil et contrôle de l’État 11 -->
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -180,7 +174,6 @@ Dans le cadre de la mission Conseil et contrôle de l'État, l’indicateur de p
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Conseil et contrôle de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2011 -->
 
 ### OBJECTIF : Associer les principales organisations de la société civile à l’élaboration de la politique économique et sociale de la Nation
 
@@ -206,7 +199,6 @@ Dans le cadre de la mission Conseil et contrôle de l'État, l’indicateur de p
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2011 RÉCAPITULATION DES CRÉDITS Mission Conseil et contrôle de l’État 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -235,7 +227,6 @@ Dans le cadre de la mission Conseil et contrôle de l'État, l’indicateur de p
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Conseil et contrôle de l’État Mission RÉCAPITULATION DES CRÉDITS PLF 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -274,7 +265,6 @@ Dans le cadre de la mission Conseil et contrôle de l'État, l’indicateur de p
 # PROGRAMME 165
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2011 Conseil d’État et autres juridictions administratives Programme n° 165 17 -->
 
 ### PROGRAMME 165
 
@@ -292,7 +282,6 @@ Dans le cadre de la mission Conseil et contrôle de l'État, l’indicateur de p
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Conseil d’État et autres juridictions administratives Programme n° 165 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -305,7 +294,6 @@ Dans le cadre de la mission Conseil et contrôle de l'État, l’indicateur de p
 La maîtrise des délais de jugement, alliée au maintien de la qualité des décisions rendues, demeure la préoccupation majeure de la juridiction administrative. Même si l’objectif de ramener à 1 an les délais de jugement dans les trois niveaux de juridiction, fixé par la loi d’orientation et de programmation pour la justice du 9 septembre 2002 peut être considéré aujourd’hui comme pratiquement atteint, la situation demeure fragile. Devant la Cour nationale du droit d’asile (CNDA), pour laquelle l’objectif est de ramener le délai prévisible moyen de jugement à 6 mois, les efforts à accomplir sont encore importants. En effet, le délai prévisible moyen de jugement pour 2009 est de 11 mois et 25 jours devant les tribunaux administratifs (contre 1 an, 7 mois et 21 jours en 2002), de 1 an et 8 jours devant les cours administratives d’appel (contre 2 ans, 10 mois et 18 jours en 2002), de 9 mois et 15 jours devant le Conseil d’État, et de 15 mois et 9 jours devant la CNDA. Tout laisse à penser que l’augmentation du contentieux enregistrée (+6% en moyenne annuelle depuis près de 40 ans) devrait se maintenir, voire s’accentuer en raison du dynamisme des contentieux traditionnels mais aussi de la montée en puissance de contentieux récents, tel que le contentieux du droit au logement ou celui découlant de la mise en œuvre du revenu de solidarité active. La modification annoncée du cadre législatif concernant les procédures contentieuses applicables aux mesures d’éloignement prises à l’encontre des étrangers en situation irrégulière aura pour sa part un effet majeur sur le nombre d’affaires soumises au juge administratif. Par ailleurs, la mise en œuvre du dispositif nouveau relatif aux questions prioritaires de constitutionnalité (Q.P.C.) qui permet, depuis le 1er mars 2010, à tout justiciable de soutenir « qu’une disposition législative porte atteinte aux droits et libertés que la Constitution garantit » a un impact important sur l’activité contentieuse, en termes de complexité des dossiers examinés. En ce qui concerne la part des affaires en stock enregistrées depuis plus de deux ans, même si elle baisse sensiblement dans les trois niveaux de juridiction, des efforts restent encore à accomplir, notamment dans les tribunaux administratifs où elle représente encore plus de 20% du stock. Afin de poursuivre et renforcer la réduction des délais de jugement, le Conseil d’État prévoit de maintenir les efforts engagés pour moderniser la gestion de ses ressources humaines et pour améliorer l’efficacité de ses procédures. Les juridictions ont ainsi veillé à tirer le meilleur profit d’une aide à la décision renforcée. Elles ont également mis en œuvre l’ensemble des procédures permettant d’ajuster le mode de traitement des affaires à leur complexité réelle. La poursuite de la progression du nombre d’affaires traitées par magistrat, qui atteint peu à peu ses limites, en atteste. Au titre de la prévention du contentieux, le Conseil d’État a formulé plusieurs recommandations, visant à développer, à réformer, ou à introduire, lorsque cela s’avère pertinent, des procédures de règlement alternatif des litiges (par exemple grâce aux « recours administratifs préalables obligatoires »). Il poursuivra son action de sensibilisation sur ce thème. En termes de moyens alloués, les juridictions les plus sollicitées bénéficieront prioritairement des créations d’emplois accordées à la juridiction administrative. L’effort engagé à l’occasion de la programmation 2011-2013 est en réalité la continuation directe de la dernière loi de programmation triennale. En effet, la majeure partie des créations d’emplois sera affectée en 2011, comme cela a été le cas ces dernières années, en région parisienne afin de faire face à la progression exceptionnelle du contentieux en région d’Île-de-France et d’y rétablir des délais de jugements plus proches de la moyenne nationale. Ce renforcement se traduira, d’une part, par la création de chambres supplémentaires au TA de Montreuil, qui a ouvert ses portes en novembre 2009, mais aussi, et plus largement par le renforcement des moyens des tribunaux administratifs de Paris et de Melun. Par ailleurs, un effort particulier sera porté sur la CNDA, qui en plus des réformes d’organisation interne, bénéficiera de créations d’emplois de magistrats et de rapporteurs pour la période 2011-2013. Par ailleurs, la généralisation à la totalité des juridictions de la gestion par objectifs, sur une période pluriannuelle, telle qu’elle a déjà été expérimentée avec succès dans le cadre de conférences de gestion annuelles et la réalisation de projets de juridiction, concourt à une meilleure utilisation des moyens alloués. Enfin, le Conseil d’État veillera au maintien de la qualité de son activité consultative. Face à un volume de normes qui a doublé en 15 ans, alors que le nombre de membres du Conseil d’État est demeuré inchangé, le Conseil d’État a su réformer ses procédures et ses méthodes de travail. Ces mesures devraient permettre de maintenir les résultats très satisfaisants des sections administratives à court et moyen terme. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2011 PROJET ANNUEL DE PERFORMANCES Programme n° 165 Conseil d’État et autres juridictions administratives 19 -->
 
 ### OBJECTIF 1 Réduire les délais de jugement
 
@@ -332,7 +320,6 @@ INDICATEUR 1.3 Proportion d’affaires en stock enregistrées depuis plus de 2 a
 ### INDICATEUR 4.1 Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d’Etat
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Conseil d’État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -369,7 +356,6 @@ INDICATEUR 1.3 Proportion d’affaires en stock enregistrées depuis plus de 2 a
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 165 Conseil d’État et autres juridictions administratives 21 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -404,7 +390,6 @@ INDICATEUR 1.3 Proportion d’affaires en stock enregistrées depuis plus de 2 a
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil d’État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -429,7 +414,6 @@ INDICATEUR 1.3 Proportion d’affaires en stock enregistrées depuis plus de 2 a
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 165 Conseil d’État et autres juridictions administratives 23 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -465,7 +449,6 @@ Action n°06 (20,94%)
 Action n°07 (5,39%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil d’État et autres juridictions administratives Programme n° 165 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -494,7 +477,6 @@ En 2011, le programme comprendra 51 juridictions non spécialisées : le Conseil
 Le programme ne comprend qu’un budget opérationnel de programme (BOP), subdivisé (à partir de 2011 avec le passage à CHORUS) en 102 unités opérationnelles, à raison d’une unité opérationnelle (UO) par juridiction (tribunal administratif, cour administrative d’appel ou Cour nationale du droit d’asile), par service gestionnaire du Conseil d’État et par préfet responsable de la paye des agents de greffe. Le budget opérationnel de programme de la justice administrative est administré par le secrétaire général du Conseil d’État, qui délègue à chaque président de juridiction, ordonnateur secondaire, un budget de fonctionnement, accompagné de moyens en personnels, informatique et immobilier, en contrepartie d’objectifs à atteindre qui sont préalablement définis lors d’un dialogue de gestion. Le secrétaire général dispose dans cette tâche de l’ensemble des services de gestion du Conseil d’État.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 165 Conseil d’État et autres juridictions administratives 25 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -513,7 +495,6 @@ ACTION n° 06 : Soutien
 ACTION n° 07 : Cour nationale du droit d’asile
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil d’État et autres juridictions administratives Programme n° 165 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -528,7 +509,6 @@ Cette action recouvre l’ensemble de l’activité contentieuse du Conseil d’
 Cette action recouvre l’ensemble de l’activité contentieuse des cours administratives d’appel. Les cours administratives d’appel ont été créées par la loi du 31 décembre 1987 portant réforme du contentieux administratif. Elles sont devenues les juges d’appel de droit commun des tribunaux administratifs, à l’exception, notamment, du contentieux des élections municipales et cantonales et des recours en appréciation de légalité, qui relèvent du Conseil d’État en appel.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 165 Conseil d’État et autres juridictions administratives 27 -->
 
 Il existe actuellement huit cours administratives d’appel (Bordeaux, Douai, Lyon, Marseille, Nancy, Nantes, Paris et Versailles). Les cours administratives d’appel sont organisées et se prononcent conformément aux dispositions du code de justice administrative. Au total, en 2009, elles ont été saisies de 29 268 recours et en ont traités 29 307. Elles sont présidées par un conseiller d’État et sont composées de présidents de chambre, d’assesseurs, de premiers conseillers et de conseillers qui exercent les fonctions de rapporteur ou de rapporteur public. Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues. ACTION n° 03 Fonction juridictionnelle : Tribunaux administratifs
 
@@ -541,7 +521,6 @@ Cette action recouvre l’ensemble de l’activité contentieuse des tribunaux a
 Cette action recouvre l’ensemble de l’activité consultative du Conseil d’État, des cours administratives d’appel et des tribunaux administratifs. Le Conseil d’État est conseiller du Gouvernement. Il examine les projets de loi et d’ordonnance, avant que ceux-ci ne soient soumis au Conseil des ministres, ainsi que les projets de décrets en Conseil d’État. Il émet un avis sur la régularité juridique des textes, sur leur forme et sur leur opportunité administrative. Sauf exceptions, le Gouvernement n’est pas tenu de suivre l’avis du Conseil d’État, mais il ne peut retenir que le texte adopté par le Conseil d’État ou le projet qui lui a été soumis. Le Conseil d’État peut, par ailleurs, être consulté par le Gouvernement sur toute question ou difficulté d’ordre juridique ou administratif. L’activité consultative du Conseil d’Etat a été notablement renforcée par les dispositions issues de la révision constitutionnelle du 23 juillet 2008, qui permettent au président d'une assemblée parlementaire de soumettre pour avis au Conseil d'État, avant son examen en commission, une proposition de loi déposée par l'un des membres de cette assemblée. L’action consultative du Conseil d’État relève de cinq sections administratives : la section de l’intérieur, la section des finances, la section des travaux publics, la section sociale et la section de l’administration, qui a été créée par décret n°2008-225 du 6 mars 2008. Les affaires sont réparties entre ces cinq sections, conformément aux dispositions d’un arrêté du Premier ministre et du garde des sceaux, ministre de la justice, pris sur proposition du vice-président du Conseil d’État. Les textes les plus importants, notamment la plupart des projets de loi et des projets d’ordonnance (ainsi que les propositions de lois), sont soumis à l’Assemblée générale, après avoir été examinés par la section compétente. Enfin, les affaires urgentes sont soumises à la commission permanente. Les cours administratives d’appel et les tribunaux administratifs sont également investis d’une fonction consultative. Ils peuvent, en effet, être saisis de demandes d’avis par les préfets. ACTION n° 05 Fonction études, expertise et services rendus aux administrations de l’État et des collectivités
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil d’État et autres juridictions administratives Programme n° 165 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 4,2 %
 
@@ -560,7 +539,6 @@ Cette action regroupe un ensemble de missions confiées aux membres des juridict
 Cette action retrace l’activité des services administratifs placés auprès du Conseil d’État, des cours administratives d’appel, des tribunaux administratifs, et de la Cour nationale du droit d’asile qui sont chargés de la gestion des personnels, des moyens de fonctionnement, d’informatique et d’investissement. Les services de documentation et de bibliothèque, aussi bien ceux du Conseil d’État que ceux des cours administratives d’appel et des tribunaux administratifs, sont également rattachés à cette action. Les crédits de fonctionnement sont, pour la plupart, directement gérés par les juridictions administratives. La gestion des autres moyens est, en règle générale, effectuée de manière centralisée au niveau du Conseil d’État. Il s’agit notamment de la gestion des personnels, des opérations d’investissement, des projets informatiques ; il en est de même de certains marchés de matériels. Cette organisation permet d’avoir une meilleure réactivité en matière de gestion du personnel et de réaliser des économies d’échelle en termes de crédits de fonctionnement, en regroupant, à l’intérieur de marchés uniques, l’achat de fournitures et de services. Elle permet également de garantir la cohérence globale de certains projets complexes, notamment informatiques. Enfin, elle se justifie, dans le domaine de l’investissement immobilier, par l’absence de compétences de cette nature au niveau des cours administratives d’appel et des tribunaux administratifs.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 165 Conseil d’État et autres juridictions administratives 29 -->
 
 ### ACTION n° 07 Cour nationale du droit d’asile
 
@@ -583,7 +561,6 @@ Elle est aussi compétente pour examiner les requêtes qui lui sont adressées p
 Au total, elle a été saisie de 25 039 recours et a rendu 20 240 décisions en 2009.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil d’État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -619,7 +596,6 @@ Explications :
 Devant le Conseil d’État, une sensible augmentation du nombre des pourvois en cassation est constatée sur les six premiers mois 2010. Celle-ci pourrait être en partie compensée par une diminution du nombre des affaires de premier ressort à la suite de l’entrée en vigueur du décret du 22 février 2010 transférant notamment, à compter du 1er avril 2010, les affaires de refus de visa d’entrée en France au tribunal administratif de Nantes. Ainsi le délai prévisible moyen de jugement des affaires pourrait être maintenu à 10 mois même si la difficulté des pourvois en cassation est très supérieure à celle d’un dossier de refus de visa. En outre, avec l’entrée en vigueur au 1er mars 2010 du décret du 16 février 2010 relatif à la question prioritaire de constitutionnalité, ce nouveau droit ouvert aux justiciables induit l’enregistrement de mémoires transmis par les tribunaux administratifs et les cours administratives d’appel dont il est encore difficile de prévoir précisément le nombre pour les mois à venir. Des questions sont également posées directement devant le Conseil d’État. Il en résulte une importante charge de travail supplémentaire pour l’ensemble de la section du contentieux. Pour les cours administratives d'appel, les entrées et les sorties sont quasiment stables pour les 6 premiers mois de l’année. Les prévisions 2010 devraient donc être atteintes, et une amélioration envisagée à partir de 2011, qu’il conviendrait d’accentuer pour 2013. Pour les tribunaux administratifs, le délai prévisible moyen devrait pouvoir être ramené à 11 mois et 15 jours. Les prévisions 2011 et la cible 2013 sont plus ambitieuses encore. La situation demeure toutefois fragile : la progression vigoureuse du contentieux relatif au DALO (droit au logement), le transfert du Conseil d'État au tribunal administratif de Nantes du contentieux des refus de visas d’entrée en France, la montée en puissance du dispositif relatif aux questions prioritaires de constitutionalité entrainent un surcroît de travail. S’y ajouteront, surtout, les conséquences particulièrement lourdes du projet de loi relatif à l’immigration, à l’intégration et à la nationalité, actuellement en cours de discussion devant le Parlement et qui devrait entrer en vigueur en 2011. L’accroissement du délai prévisible moyen de jugement constaté en 2009 à la Cour nationale du droit d’asile a plusieurs causes, parmi lesquelles l’augmentation très significative des recours enregistrés en 2009 (de l’ordre de 16%), la montée en charge de l’aide juridictionnelle (multipliée par 3 par rapport à 2008), désormais ouverte à tous les demandeurs d’asile, entrés en France régulièrement ou non, et le taux élevé des renvois induit par l’effet combiné de l’augmentation des requêtes et de l’extension de l’aide juridictionnelle. Plusieurs actions sont menées afin de réduire le délai prévisible de jugement à 6 mois en 2013. Il s’agit en premier lieu du recrutement de nouveaux rapporteurs, commencé dès 2010, et qui se poursuivra selon un calendrier qui sera échelonné de 2011 à 2013. En second lieu, la Cour se réorganise en interne, tout particulièrement pour diminuer fortement les renvois, dont le taux pèse lourdement sur la capacité de jugement.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 31 -->
 
 ### INDICATEUR 1.2 : Délai moyen constaté pour les affaires ordinaires
 
@@ -645,7 +621,6 @@ Le délai moyen constaté pour les affaires ordinaires correspond à la somme de
 Les bons résultats enregistrés en matière de délai prévisible moyen de jugement (nombre de dossiers en stock divisé par capacité annuelle de jugement), indicateur qui mêle des affaires dont le jugement est enserré dans des délais particuliers (référés, contentieux des reconduites à la frontière, contentieux des refus de titre de séjour accompagnés d'une obligation de quitter le territoire français...) et des affaires dont le jugement n'est pas limité dans le temps, masquent une situation plus préoccupante. Un délai moyen de jugement bas peut masquer des délais en réalité très élevés dans certaines matières (contentieux fiscal, marchés...). Ainsi, certaines juridictions d'Île-de-France qui doivent répondre à un afflux de requêtes d'étrangers, sont contraintes, de ce fait, de repousser le jugement des affaires "ordinaires" : elles connaissent, dès lors, à la fois des délais moyens de jugement satisfaisants et des délais moyens constatés pour les affaires ordinaires excessifs. Aussi, afin d’améliorer l’information des citoyens et des parlementaires, le Conseil d’État a créé en LFI 2009 ce nouvel indicateur, permettant de mesurer les délais de jugement des affaires « ordinaires », dont la réduction est recherchée. Devant le Conseil d’État le délai de jugement ne devrait pas dépasser les 17 mois en 2010 malgré l’augmentation du nombre de pourvois en cassation et la charge supplémentaire importante résultant de la question prioritaire de constitutionnalité. Ces contraintes conduisent à maintenir le délai de 1 an et 5 mois comme objectif pour 2011. Une réduction à 1 an et 4 mois est un objectif ambitieux pour 2013. Pour les cours administratives d'appel, le délai moyen constaté pour les affaires ordinaires pourrait diminuer en 2011 à 1 an et 3 mois, la cible étant de se situer à 1 an et 2 mois en 2013. Les cours administratives d'appel ont en effet peu d’affaires anciennes et un taux de couverture qui leur permet de ne pas laisser « vieillir » le stock. Pour les tribunaux administratifs, la prévision initiale pour 2010 est rehaussée d’un mois, pour s’établir à 2 ans et 2 mois, du fait du traitement de dossiers anciens, qui mécaniquement a pour conséquences de dégrader légèrement cet indicateur. Toutefois en 2011, cet indicateur devrait diminuer d’un mois pour s’établir à 2 ans et 1 mois, puis à 2 ans en 2013. S’agissant de la CNDA, ce sous-indicateur est créé à l’occasion du PLF pour 2011. En raison de l’augmentation des recours enregistrés qui ont dépassé le nombre de décisions rendues, la CNDA subit en 2010 une immobilisation moyenne des dossiers qui augmente légèrement par rapport au constaté en 2009. L’objectif pour 2011 est d’atteindre 1 an et 1 mois et la cible 2013 se situe à hauteur de 11 mois.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil d’État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ### INDICATEUR 1.3 : Proportion d’affaires en stock enregistrées depuis plus de 2 ans au Conseil d’Etat, dans les cours administratives d’appel et dans les tribunaux administratifs et depuis plus d’un an à la Cour nationale du droit d’asile
 
@@ -683,7 +658,6 @@ Les données sont issues de l’infocentre des juridictions administratives. Mod
 Temps moyen écoulé, pour les dossiers de cassation (hors pourvois contre des décisions rendues en matière de référé) réglés au cours de l’année, entre l’enregistrement de la requête et la notification du jugement.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 33 -->
 
 Explications :
 
@@ -715,7 +689,6 @@ Le taux d’annulation par les cours administratives d’appel des jugements des
 Ces chiffres traduisent une qualité constante de la justice administrative de première instance et d’appel, ainsi que de celle de la Cour nationale du droit d’asile. La tendance prévisible est plutôt une amélioration sensible en ce domaine, pour atteindre le seuil des 15 % pour les juridictions ordinaires et de 3% pour les décisions de la CNDA en 2013. Pour la seule CNDA, il peut être parfois délicat d’atteindre les objectifs fixés au regard du faible nombre de dossiers portés en cassation, et pour lesquels, quelques annulations supplémentaires conduisent mécaniquement à un taux de réalisation fortement différent de l’objectif fixé.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil d’État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ### OBJECTIF n° 3 : Améliorer l’efficience des juridictions
 
@@ -764,7 +737,6 @@ Sources des données :
 Les données sont issues de l’infocentre des juridictions administratives et des logiciels de gestion des ressources humaines.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 35 -->
 
 Mode de calcul :
 
@@ -796,7 +768,6 @@ Nombre de textes examinés par les sections administratives du Conseil d’État
 Les cibles fixées pour 2013 (soit 90% pour les lois et ordonnances et 70 % pour les décrets) tiennent compte des bons résultats obtenus ces dernières années ainsi que des efforts réalisés par les sections administratives dans le traitement des textes qui leur sont soumis. Toutefois, au regard de la complexité des textes examinés, il est difficile de fixer une cible toujours atteignable, pour cet indicateur dont le niveau peut varier fortement d’une année sur l’autre.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -851,7 +822,6 @@ AE = CP
 [^1]: 1 296 498
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2011 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 37 -->
 
 <!-- tableau id=p037-t147 pages=37 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -897,7 +867,6 @@ La programmation budgétaire 2011-2013 prévoit la création de 40 emplois en 20
 Les tribunaux administratifs, les cours administratives d’appel et la cour nationale du droit d’asile n’ayant pas de ressort départemental ou régional, leurs effectifs ont été inscrits dans la rubrique « Autres ».
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p038-t135 pages=38 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -938,7 +907,6 @@ Le programme comprend 3 578 ETPT après :
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2011 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 39 -->
 
 <!-- tableau id=p039-t150 pages=39 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -989,7 +957,6 @@ Les facteurs d’évolution de la masse salariale qui figurent dans le tableau c
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p040-t135 pages=40 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1042,7 +1009,6 @@ Le GVT positif (ou effet de carrière) constaté en 2009 est de 2,8% pour l’en
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2011 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 41 -->
 
 En 2011, le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du programme (taux de 5,4%) est évalué à 6,05 M€. Le montant de la cotisation employeur au Fonds national d'aide au logement est de 0,555 M€. Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 71,5 M€ au titre des personnels civils (taux de 65,397% dont 0,33% pour les allocations temporaires d'invalidité, soit 0,36 M€).
 
@@ -1078,7 +1044,6 @@ En 2011, le montant de la cotisation employeur à la Caisse nationale d’alloca
 Les crédits de l’action sociale en faveur des membres et des agents du Conseil d’État, des agents de la Cour nationale du droit d’asile et des membres du corps des tribunaux administratifs et des cours administratives d’appel, sont estimés, pour 2011, à 639 800 € en titre 3 et à 167 565 € en titre 2, destinés à la rémunération du médecin du travail et au versement de diverses allocations. En revanche, le programme « Conseil d’État et autres juridictions administratives » ne comprend pas les crédits de l’action sociale en faveur des agents de greffe des tribunaux administratifs et des cours administratives d’appel, qui relèvent statutairement du ministère de l’intérieur. Les dotations relatives à cette action sont, pour l’instant encore, inscrites au budget du ministère de l’intérieur.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -1115,7 +1080,6 @@ Les crédits de l’action sociale en faveur des membres et des agents du Consei
 Le ratio 2009 intègre les dépenses d’entretien et de maintenance des équipements de la CNDA qui a été rattachée au programme à compter de 2009, ainsi que le financement d’investissements informatiques destinés au nouveau tribunal administratif de Montreuil et aux deux directions du secrétariat général du Conseil d’État (la direction des systèmes d’informations et le centre de formation de la juridiction administrative) qui ont été relogées dans les mêmes locaux que le nouveau tribunal. Le retard pris dans la mise en œuvre du projet ARAMIS de refonte des applications contentieuses de l’ensemble des juridictions administratives, qui a conduit à reporter l’achat de certains équipements informatiques, explique l’évolution du ratio en 2010 et 2011.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2011 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 43 -->
 
 <!-- tableau id=p043-t173 pages=43 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1155,7 +1119,6 @@ Le ratio 2009 intègre les dépenses d’entretien et de maintenance des équipe
 Royal et aux bâtiments occupés par les tribunaux administratifs et au projet informatique ARAMIS de refonte des applications du contentieux administratif de l’ensemble des juridictions administratives, soit 7 050 000 €. (Précisions présentées en partie JPE au sein des actions 02, 03 et 06).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1192,7 +1155,6 @@ La fonction juridictionnelle des cours administratives d’appel retrace l’ens
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2011 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 45 -->
 
 ### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -1244,7 +1206,6 @@ Les dépenses d’investissement affectées à la fonction juridictionnelle des 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p046-t151 pages=46 -->
 - **Titre** : ACTION n° 03 : Fonction juridictionnelle : Tribunaux administratifs
@@ -1285,7 +1246,6 @@ La fonction juridictionnelle des tribunaux administratifs retrace l’ensemble d
 431 007 € en AE et CP sont par ailleurs prévus pour la gratification des stagiaires en 2011.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2011 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 47 -->
 
 ### DÉPENSES LIÉES A L’IMMOBILIER
 
@@ -1335,7 +1295,6 @@ Les dépenses d’investissement affectées à la fonction juridictionnelle des 
 Cette fonction comprend l’activité consultative du Conseil d’État, des cours administratives d’appel et des tribunaux administratifs. En 2011, 82 ETPT sont affectés à cette action, soit 52 membres et 28 agents du Conseil d’État (dont 4 au titre de l’ajustement technique), ainsi que 1 magistrat et 1 agent de greffe. Les sections administratives du Conseil d’État (section de l’intérieur, section des finances, section des travaux publics, section sociale et section de l’administration) sont consultées par le gouvernement sur des projets de lois, d’ordonnances, de décrets, d’actes communautaires ou sur toute question d’ordre juridique ou administratif. En 2009, le Conseil d’État a rendu 1 213 avis. En 2011, 80 ETPT seront affectés à cette activité, dont 52 de membres.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Les tribunaux administratifs et les cours administratives d’appel peuvent être saisis de demandes d’avis émanant des préfets. En 2009, les magistrats ont répondu à 46 demandes d’avis. Cette activité requiert, en 2011, 2 ETPT, dont 1 de magistrat. ACTION n° 05 : Fonction études, expertise et services rendus aux administrations de l’État et des collectivités
 
@@ -1361,7 +1320,6 @@ Parmi ces 30 ETPT de magistrats, 10 sont plus particulièrement affectés aux ch
 - les magistrats et agents de greffe des tribunaux administratifs qui assurent la désignation des commissaires- enquêteurs et la taxation de leurs frais. En 2011, 12 ETPT de magistrats et 37 ETPT d’agents de greffe sont affectés à cette activité. Seuls les crédits de rémunération de ces personnels sont affectés à cette action.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2011 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 49 -->
 
 <!-- tableau id=p049-t151 pages=49 -->
 - **Titre** : ACTION n° 06 : Soutien
@@ -1385,7 +1343,6 @@ En 2011, 582 ETPT seront affectés à cette action, soit 252 agents (dont 3 au t
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 En PLF 2011, 55 840 € sont transférés en provenance du programme 105 « Action de la France en Europe et dans le monde » sur les crédits de fonctionnement de l’action soutien du programme 165 « Conseil d’État et autres juridictions administratives » pour la prise en charge des frais de fonctionnement courant de l’Institut international des sciences administratives.
 
@@ -1425,7 +1382,6 @@ Ils sont étroitement liés à l’activité contentieuse des juridictions admin
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2011 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 51 -->
 
 ### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -1480,7 +1436,6 @@ Les dépenses d’informatique (8 089 329 € en AE et 5 528 614 € en CP) sont
 Les dépenses d’investissement affectées à l’action soutien regroupent les dépenses engagées dans le cadre d’opérations immobilières concernant le Palais Royal, les dépenses communes aux trois niveaux de juridiction relatives aux acquisitions de biens d’équipement (véhicules) ainsi que les dépenses d’investissement informatique.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p052-t124 pages=52 -->
 | Nature de l’investissement | AE 2011 | CP 2011 |
@@ -1526,7 +1481,6 @@ En 2011, 270 ETPT sont affectés directement à cette action, dont 1 membre au t
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2011 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 53 -->
 
 ### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -1551,7 +1505,6 @@ L’ensemble des dépenses de fonctionnement de la Cour nationale du droit d’a
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Conseil d’État et autres juridictions administratives Programme n° 165 ANALYSE DES COÛTS PLF 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1618,7 +1571,6 @@ Cour nationale du droit d’asile
 Cour nationale du droit d’asile
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2011 Conseil d’État et autres juridictions administratives ANALYSE DES COÛTS Programme n° 165 55 -->
 
 <!-- tableau id=p055-t168 pages=55 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1659,7 +1611,6 @@ L’action soutien du programme « Conseil d’État et autres juridictions admi
 Cour nationale du droit d’asile, ainsi que leurs crédits de frais de justice et de mise en jeu de la responsabilité de l’État (ces derniers représentent près de 20% de la dotation de l’action soutien), regroupés afin d’en faciliter la gestion et le suivi, en prévision et en exécution.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Conseil d’État et autres juridictions administratives Programme n° 165 ANALYSE DES COÛTS PLF 2011 -->
 
 ### MODALITÉS DE RAPPROCHEMENT ET DE VENTILATION DES CRÉDITS DE SOUTIEN
 
@@ -1676,7 +1627,6 @@ Entre la LFI 2010 et le PLF 2011, la progression des crédits affectés à l’a
 # PROGRAMME 126
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2011 Conseil économique, social et environnemental Programme n° 126 59 -->
 
 ### PROGRAMME 126
 
@@ -1693,7 +1643,6 @@ Entre la LFI 2010 et le PLF 2011, la progression des crédits affectés à l’a
 <!-- /sommaire -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conseil économique, social et environnemental Programme n° 126 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1728,7 +1677,6 @@ Entre la LFI 2010 et le PLF 2011, la progression des crédits affectés à l’a
 ### INDICATEUR 2.4 Echanges d’expériences avec les institutions étrangères
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 126 Conseil économique, social et environnemental 61 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1757,7 +1705,6 @@ Entre la LFI 2010 et le PLF 2011, la progression des crédits affectés à l’a
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conseil économique, social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1784,7 +1731,6 @@ Entre la LFI 2010 et le PLF 2011, la progression des crédits affectés à l’a
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 126 Conseil économique, social et environnemental 63 -->
 
 <!-- tableau id=p063-t237 pages=63 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1805,7 +1751,6 @@ Entre la LFI 2010 et le PLF 2011, la progression des crédits affectés à l’a
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conseil économique, social et environnemental Programme n° 126 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1829,7 +1774,6 @@ Action n°02 (26,05%)
 Action n°03 (5,46%)
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 126 Conseil économique, social et environnemental 65 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1862,7 +1806,6 @@ ACTION n° 02 : Fonctionnement de l’institution
 ACTION n° 03 : Communication et international
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conseil économique, social et environnemental Programme n° 126 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1889,14 +1832,12 @@ Elle recouvre à la fois des crédits dédiés aux actions de communication, vis
 - participer au développement de l’Association internationale des Conseils économiques et sociaux et institutions similaires (AICESIS) dont le Secrétariat général est basé à Paris ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 126 Conseil économique, social et environnemental 67 -->
 
 - donner priorité, dans l’action internationale du Conseil économique, social et environnemental :
 
 - à l’Europe, par les relations avec le Comité économique et social européen, - aux relations avec les nouveaux Conseils économiques et sociaux des pays d’Europe, - aux relations euro-méditerranéennes, - à l’Afrique et aux pays francophones, - à la Chine. Les relations avec les conseils économiques et sociaux régionaux Créés par la loi sur les mêmes principes que le CESE, les Conseils économiques et sociaux régionaux (CESR), accueillent les représentants de la société civile régionale et sont investis d’une mission consultative auprès des conseils régionaux de Métropole et d’Outre-mer. Par leurs avis, ils contribuent au développement des régions. Le partenariat entre le CESE et les 30 CESR est très important. Il permet à ces institutions d’échanger leurs expériences et, de plus en plus souvent, de travailler en commun.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conseil économique, social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1954,7 +1895,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 126 Conseil économique, social et environnemental 69 -->
 
 Précisions méthodologiques
 
@@ -1994,7 +1934,6 @@ Le premier sous-indicateur correspond à l’évolution en pourcentages des avis
 Il s’agit tout à la fois de répondre dans les délais aux demandes d’avis du Gouvernement, du Parlement et aux pétitions, de veiller à la participation des conseillers aux travaux du Conseil et d’échanger l’expérience acquise avec les institutions étrangères similaires. Les délais d’émission sont calculés de la date de la première réunion de travail de la section jusqu’à la date d’adoption de l’avis en plénière. Le délai d’émission des avis sur auto-saisine est par nature plus long que celui sur saisine gouvernementale, dans la mesure où les saisines gouvernementales sont traitées en priorité, où la réflexion sur auto-saisine implique une analyse à moyen terme et où le document édité comprend, en général, un rapport faisant le point sur le sujet traité. Pour ce qui concerne la participation des membres aux travaux de l’assemblée, tant en section qu’en plénière, il convient de rappeler que les membres sont désignés par les groupes composant le Conseil économique, social et environnemental et qu’ils ont pour la plupart une autre activité (chefs d’entreprises, syndicalistes, responsables d’associations, etc.).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Conseil économique, social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ### INDICATEUR 2.1 : Délai d’émission des avis sur auto-saisine
 
@@ -2055,7 +1994,6 @@ Précisions méthodologiques
 L’activité internationale fait maintenant partie des missions du CESE après l’adoption de la loi organique. Sources des données : CESE
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 71 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2104,7 +2042,6 @@ Par ailleurs, on ne connaît pas à ce jour la rémunération des 72 personnalit
 Moyennant cette dernière hypothèse, les crédits nécessaires pour assurer le paiement des indemnités des membres sont estimés à 12 282 607 €.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Le financement budgétaire de la Caisse de retraites
 
@@ -2159,7 +2096,6 @@ Le plafond d’emploi est fixé à 162, dont 145 titulaires : il est globalement
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 73 -->
 
 <!-- tableau id=p073-t135 pages=73 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -2214,7 +2150,6 @@ Le plafond d’emploi est fixé à 162, dont 145 titulaires : il est globalement
 Les crédits tiennent compte de l’effet extension année pleine de 2010 sur 2011 de l’augmentation de la valeur du point fonction publique de 0,5 % au 1er juillet 2010 (0,05 M€).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p074-t135 pages=74 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -2269,7 +2204,6 @@ Les crédits tiennent compte de l’effet extension année pleine de 2010 sur 20
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 75 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -2311,7 +2245,6 @@ ND : Données non disponibles à ce jour.
 Entre 2009 et 2010, l’augmentation du nombre de postes correspond au renouvellement quinquennal des postes de travail. Sur l’ensemble du nombre de postes informatiques, une vingtaine, non-affectés, sont mis à disposition des conseillers. Pour mémoire, les effectifs budgétaires 2009, 2010, et 2011 sont constants et égaux à 162.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p076-t173 pages=76 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2347,7 +2280,6 @@ Entre 2009 et 2010, l’augmentation du nombre de postes correspond au renouvell
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 77 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2383,7 +2315,6 @@ Les Conseillers disposent pour l’ensemble de leurs déplacements par chemin de
 Chaque action comprend désormais la part de dépenses de fonctionnement qui lui est propre, notamment, la reprographie et la logistique immobilière (nettoyage, gardiennage, fluides). Ces dépenses sont évaluées à 200 000 €.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p078-t151 pages=78 -->
 - **Titre** : ACTION n° 02 : Fonctionnement de l’institution
@@ -2423,7 +2354,6 @@ Les crédits demandés sont de 1 050 000 € destinés :
 - à la réfection de l’étanchéité de la terrasse de l’aile Albert de Mun, - à des travaux de purge des bétons sur l’aile Iéna côté cour et à une réfection partielle des bétons.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 126 Conseil économique, social et environnemental 79 -->
 
 <!-- tableau id=p079-t151 pages=79 -->
 - **Titre** : ACTION n° 03 : Communication et international
@@ -2453,7 +2383,6 @@ Les crédits de fonctionnement sont estimés à 450 000 €. Ils sont destinés 
 # PROGRAMME 164
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2011 Cour des comptes et autres juridictions financières Programme n° 164 81 -->
 
 ### PROGRAMME 164
 
@@ -2471,7 +2400,6 @@ Les crédits de fonctionnement sont estimés à 450 000 €. Ils sont destinés 
 <!-- /sommaire -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cour des comptes et autres juridictions financières Programme n° 164 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2514,7 +2442,6 @@ Le programme « Cour des comptes et autres juridictions financières » s’insc
 ### INDICATEUR 4.1 Poids de la masse salariale de la fonction soutien par rapport à la masse salariale globale des juridictions financières
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 164 Cour des comptes et autres juridictions financières 83 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2545,7 +2472,6 @@ Le programme « Cour des comptes et autres juridictions financières » s’insc
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2574,7 +2500,6 @@ Le programme « Cour des comptes et autres juridictions financières » s’insc
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 164 Cour des comptes et autres juridictions financières 85 -->
 
 <!-- tableau id=p085-t237 pages=85 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2599,7 +2524,6 @@ Le programme « Cour des comptes et autres juridictions financières » s’insc
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2626,7 +2550,6 @@ Action n°03 (5,14%)
 Action n°04 (30,60%)
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 164 Cour des comptes et autres juridictions financières 87 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2649,7 +2572,6 @@ ACTION n° 03 : Conseil et expertise
 ACTION n° 04 : Soutien aux activités des juridictions financières
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -2674,7 +2596,6 @@ La Cour exprime son avis sur la qualité de la gestion en particulier des admini
 Les chambres régionales et territoriales des comptes examinent la gestion des collectivités territoriales et de leurs établissements publics ainsi que de tout organisme de droit privé bénéficiant de concours publics. A cette occasion, elles contrôlent la régularité de la gestion, examinent l’action publique sous l’angle de l’économie des moyens et évaluent son efficacité au regard des objectifs visés. Elles participent également, dans le cadre d’enquêtes communes, aux évaluations de politiques publiques menées par la Cour.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 164 Cour des comptes et autres juridictions financières 89 -->
 
 ### ACTION n° 03 Conseil et expertise
 
@@ -2691,7 +2612,6 @@ Le secrétariat général a pour mission d’assister le Premier président dans
 Pour les chambres régionales et territoriales des comptes, cette activité de soutien regroupe, pour l’essentiel, le secrétariat général et les services de la gestion intérieure.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2717,7 +2637,6 @@ Précisions méthodologiques
 Contribuer à la performance de la gestion publique se traduit par le contrôle de la qualité de la gestion publique et par l’examen des gestions. Le champ et la nature des contrôles concernés par cet objectif sont distincts de celui des contrôles concernés par l’objectif 1 : l’objectif 2 recouvre des contrôles de régularité de la gestion et inclut une appréciation de la performance en termes d’efficience et d’efficacité.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 164 Cour des comptes et autres juridictions financières 91 -->
 
 Le champ de compétence (hors compétence facultative des juridictions financières) inclut un nombre considérable d’entités publiques ou privées qui oblige les juridictions financières à fixer un premier objectif général consistant à couvrir de manière adéquate et crédible leur domaine de compétence. L’objectif de couverture du champ de compétence appelle des critères et des indicateurs souples. Dans l’examen ou le contrôle de la gestion, une dimension cyclique doit être prise en compte, pour un certain nombre de contrôles qui ont un caractère incontournable, comme les grands comptes dans les CRTC. La Cour est, quant à elle, soumise dans quelques domaines à l’obligation de publier de manière périodique les résultats d’un certain nombre de ses travaux (rapports publics). En outre, la Cour et les CRTC peuvent moduler leur intervention, entre contrôles simplifiés et contrôles approfondis. Par ailleurs, la mesure de l’appréciation de la qualité de la gestion publique passe aussi par des travaux communs des juridictions financières pour appréhender les résultats de grandes politiques publiques qui sont de plus en plus interministérielles et partenariales (État-Collectivités territoriales). Pour améliorer le suivi de la performance atteinte sur cet objectif et conformément à la demande des rapporteurs parlementaires, l’indicateur 2.2 – Suivi par les juridictions financières des effets des travaux insérés dans leurs rapports publics – fait l’objet en 2011 d’une refonte de sa méthodologie d’élaboration ; celle-ci permettant désormais de mesurer le pourcentage des recommandations des juridictions financières effectivement mises en œuvre en totalité ou partiellement par les organismes concernés ou les pouvoirs publics. En outre, un nouvel indicateur 2.3 – Contribution des juridictions financières au débat public – est introduit afin de mesurer l’audience des principaux rapports publics de la Cour, cette dernière étant quantifiée par leurs retombées médiatiques.
 
@@ -2755,7 +2674,6 @@ Précisions méthodologiques
 Cour et CRTC : Le taux est constitué par le rapport entre la somme des recommandations ayant fait l’objet d’une réforme (totale, partielle ou en cours) et la somme des recommandations publiées (rapports publics + référés) de N-3 à N-1 ayant pu faire l’objet d’un suivi.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Source des données : Cour des comptes
 
@@ -2795,7 +2713,6 @@ Précisions méthodologiques
 Le taux est constitué par le ratio : nombre de jours de contrôle en équivalent temps plein consacrés à des missions de conseil et d’expertise / nombre de jours total en équivalent temps plein des magistrats et rapporteurs extérieurs. Pour les CRTC : nombre de jours de contrôle en équivalent temps plein consacrés aux avis rendus sur saisine (contrôle budgétaire, contrôle de certaines conventions …), participation à des commissions institutionnelles (Comité régional d’organisation sanitaire et sociale, commissaires aux comptes…), aux missions d’expertise (missions internationales ) et aux organismes associés (Cour de discipline budgétaire et financière…).Il est précisé que les CRTC ne sont pas maîtresses des saisines budgétaires ainsi que des demandes d’avis sur les marchés et les délégations de service public.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 164 Cour des comptes et autres juridictions financières 93 -->
 
 Pour la Cour : nombre de jours de contrôle en équivalent temps plein consacrés aux travaux d’assistance au Parlement dans le cadre de l’article 58-1, participation à des commissions administratives, aux missions internationales,  aux commissariats aux comptes et aux organismes associés (CDBF, Conseil des prélèvements obligatoires, comité d’enquête). A noter, pour information, que les travaux menés à la demande du Parlement dans le cadre de l’article 58-2 de la LOLF ne sont pas comptabilisés dans cet indicateur, alors qu’ils ont représenté annuellement de 3 à 6% du total des travaux de la Cour depuis 2005. Source des données : Cour des comptes
 
@@ -2831,7 +2748,6 @@ Précisions méthodologiques
 L’indicateur est constitué du rapport : masse salariale de la fonction soutien / masse salariale globale des juridictions financières Source des données : Cour des comptes.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2891,7 +2807,6 @@ AE = CP
 [^773]: 773 564
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2011 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 95 -->
 
 L’élaboration du budget pluriannuel 2011-2013 n’intégrant pas l’impact de la réforme des juridictions financières, dont le projet de loi est en cours d’examen par l’Assemblée nationale, le plafond d’emplois du programme 164 demeure stable à 1 840 ETPT. Toutefois, en raison du comblement des vacances de certains emplois de magistrats, le solde des entrées et des sorties est égal à 29 ETP. En 2011, le programme 164 « Cour des comptes et autres juridictions financières » comprend - pour un coût total toutes charges incluses de 181,41M€  - 1 840 ETPT dont :
 
@@ -2928,7 +2843,6 @@ Cour et de 50 ans dans les CRTC ;
 - enfin, pour les agents titulaires et non titulaires de catégorie C, la moyenne d’âge est respectivement de 47,3 ans à la Cour et de 48 ans dans les CRTC.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Le coût moyen annuel indiciaire et indemnitaire prévisionnel (y compris les cotisations sociales employeur, mais hors contributions au compte d’affectation spéciale « pensions » et hors catégorie 23) s’établit pour chaque catégorie d’emplois en 2011 de la manière suivante :
 
@@ -2976,7 +2890,6 @@ en particulier :
 - 2 pour les autres catégories de personnel (2 catégorie C). La très grande majorité des autres personnels étant en détachement ou sur contrat au sein des juridictions financières, les départs correspondent généralement à une réintégration dans l’administration d’origine (ou une fin de contrat) et ils sont alors définitifs. Au total, il est prévu pour 2011 : 69 sorties de A+ (titulaires et contractuels) et 73 sorties d’agents de catégories A, B et C, sans prendre en compte les changements de corps et les promotions internes.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2011 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 97 -->
 
 ### Hypothèses de recrutements
 
@@ -3020,7 +2933,6 @@ Pour les magistrats et rapporteurs, les modes de recrutements privilégiés deme
 Au regard de la spécificité des juridictions financières, le tableau ci-dessus appelle les commentaires suivants : Au lieu de lire « Administration centrale », lire « Cour des comptes », Au lieu de lire « Services régionaux », lire « Chambres régionales et territoriales des comptes ».
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p098-t135 pages=98 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -3067,7 +2979,6 @@ Action 4 : Soutien aux activités des juridictions financières
 49%
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2011 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 99 -->
 
 Répartition des coûts salariaux par action en 2011
 
@@ -3103,7 +3014,6 @@ Action 4 : Soutien aux activités des juridictions financières
 La rubrique « administrant et gérant » intègre les agents chargés de la paie. Il convient de relever que l’indicateur ne prend pas en compte un tiers des magistrats de la Cour, qui exercent des fonctions hors juridictions et ne sont pas comptabilisés dans le plafond d’emplois, mais qui nécessitent cependant des actes de gestion.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p100-t137 pages=100 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -3148,7 +3058,6 @@ La rubrique « administrant et gérant » intègre les agents chargés de la pai
 Le PLF 2011 est construit avec l’hypothèse d’une valeur du point de la fonction publique de 55,5635 € au 1er janvier 2011. L’impact en année pleine sur 2011 des hausses du point fonction publique intervenues en 2010 est de 0,3 M€. De même, le PLF 2011 intègre un montant de 0,1 M€ au titre de l’incidence financière de la mise en œuvre des mesures liées à la garantie individuelle du pouvoir d’achat.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2011 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 101 -->
 
 <!-- tableau id=p101-t135 pages=101 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -3189,7 +3098,6 @@ L’incidence financière nette du GVT positif sur les coûts salariaux est éva
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 43,97 M€ dont 43,75 M€ au titre des personnels civils (taux de 65,39 %) et 0,22 M€ au titre de l’allocation temporaire d’invalidité (taux de 0,33 %). Le montant alloué pour l’année 2011 pour les pensions civiles prend en compte l’intégration dans les corps des juridictions financières d’agents qui y sont actuellement détachés et relèvent d’autres titres de la fonction publique. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires (taux 5,4 %) est de l’ordre de 3,86 M€.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de l’ordre de 0,35 M€.
 
@@ -3241,7 +3149,6 @@ L’action sociale mise en œuvre dans les juridictions financières couvre plus
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2011 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 103 -->
 
 <!-- tableau id=p103-t113 pages=103 -->
 |  | Nature | Repère | Libellé | Unité | Administration centrale | Services déconcentrés | Total |
@@ -3281,14 +3188,12 @@ Les ratios ont été établis en prenant en compte les dépenses suivantes :
 - l’acquisition de logiciels bureautiques, - l’acquisition de matériels informatiques (pc, imprimantes, serveurs), - les supports bureautiques (infogérance), - la maintenance des logiciels antivirus sur PC et serveurs bureautiques, - les formations informatiques. L’évolution constatée entre 2010 et 2011 se caractérise par la diminution du coût d’acquisition de licences bureautiques (l’année 2010 étant une année de migration vers une version actualisée du logiciel d’exploitation) et du coût de l’infogérance consécutivement à la renégociation du marché. Le nombre de postes bureautiques pour 2011 (soit 1 980 postes) reste stable du fait de la transformation de postes fixes en ordinateurs portables réalisée en 2010. Cette évolution se traduit par une diminution du stock d’ordinateurs en prêt. Elle s’inscrit en cohérence avec le développement de l’offre d’outils pour le télétravail mis en œuvre par la Cour à l’occasion de la préparation des plans de continuité de l’activité en cas de pandémie grippale.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ### AUTRES COÛTS SYNTHÉTIQUES
 
 L’élaboration du triennal 2011-2013 du programme 164 n’intègre pas l’impact de la réforme des juridictions financières actuellement en cours d’examen par le Parlement. Pour l’ensemble des juridictions financières, le montant des crédits de fonctionnement (titre 3) a été arrêté à 46,030 M€ en autorisations d’engagement (AE) et à 28,450 M€ en crédits de paiement (CP), dont 2,830 M€ de « loyers budgétaires » (AE = CP) et 18 M€ d’autorisations d’engagement destinées à faire face, le cas échéant, à la budgétisation de contrats de locations qui n’incluraient pas de clause de résiliation unilatérale. Le montant des crédits d’investissement (titre 5) a été arrêté à 1,98 M€  en AE et 3,96 M€ en CP pour l’ensemble des juridictions financières. A ces dotations s’ajoute une demande de crédits de 0,025 M€ (AE = CP) sur le titre 6 correspondant aux cotisations versées à des organisations internationales regroupant les institutions supérieures de contrôle. A ces crédits, il convient d’ajouter ceux figurant sur le programme 309 «Entretien des bâtiments de l’État » relevant de la mission « Gestion des finances publiques et des ressources humaines » pour un montant de 568 763 € (AE = CP).
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2011 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 105 -->
 
 <!-- tableau id=p105-t173 pages=105 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3324,7 +3229,6 @@ L’élaboration du triennal 2011-2013 du programme 164 n’intègre pas l’imp
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. L’échéancier des crédits de paiement associés à la consommation des autorisations d’engagement est largement impacté par l’inscription en 2011 d’un montant d’autorisations d’engagement de 18 M€  destiné à faire face, le cas échéant, à la budgétisation de contrats de location qui n’incluraient pas de clause unilatérale de résiliation.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3364,7 +3268,6 @@ Le montant des crédits de fonctionnement inscrits pour 2011, qui correspondent 
 Les crédits d’investissement du programme sont intégralement affectés à l’action n°04.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2011 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 107 -->
 
 <!-- tableau id=p107-t147 pages=107 -->
 - **Titre** : ACTION n° 02 : Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique
@@ -3409,7 +3312,6 @@ L’action conseil et expertise concerne 96 ETPT dont :
 - 11 agents de catégorie C.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Les crédits demandés correspondent aux dépenses de personnel toutes charges incluses (y compris pensions civiles et prestations sociales). Le coût moyen annuel, par ETPT, s’élève à 82 820 € hors charges et à 122 827 € charges  incluses. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3447,7 +3349,6 @@ L’action « soutien aux activités des juridictions financières » concerne 3
 Toutes les dépenses de fonctionnement indivises de la Cour des comptes et des autres juridictions financières sont affectées à cette action, à l’exception des dépenses liées aux marchés conclus dans le cadre de la certification des comptes de l’État et de la sécurité sociale qui sont inscrites sur l’action n°1.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2011 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 109 -->
 
 Il s’agit uniquement des moyens de fonctionnement de l’administration (moyens généraux, communication, documentation, informatique). Le budget alloué au fonctionnement des services de la Cour et des chambres régionales et territoriales des comptes s’élève à 44,630 M€ en autorisations d’engagement (AE) et à 27,050 M€ en crédits de paiement (CP), dont :
 
@@ -3487,7 +3388,6 @@ Il s’agit uniquement des moyens de fonctionnement de l’administration (moyen
 Parmi ces dépenses, le poste « dépenses immobilières » représente la moitié des crédits demandés sur le titre 3. Sur ce montant, la dépense prévisionnelle des loyers s’élève à 8,6 M€, y compris les loyers budgétaires, et, à 5,77 M€, hors loyers budgétaires. Le solde intègre les prévisions de dépenses au titre des fluides soit 1,19 M€, du nettoyage soit 1,35 M€, de l’entretien courant soit 2 M€ et du gardiennage soit 0,63 M€. Les dépenses informatiques (3,2 M€) s’articulent autour des programmes de maintenance des applications de suivi d’activité des juridictions financières et d’accompagnement du processus de dématérialisation des comptes publics. A ces prévisions de consommations viennent s’ajouter les dépenses de télécommunication pour 1,23 M€.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Les dépenses de fonctionnement courant (5,39 M€) concernent pour environ 35 %, les transports et déplacements (essentiellement les déplacements effectués par les magistrats dans le cadre de leurs contrôles). Le solde est consacré aux dépenses courantes (fournitures, documentation etc.). Des recettes, à hauteur de 0,06 M€, sont attendues au titre de la vente de biens mobiliers.
 
@@ -3523,7 +3423,6 @@ Les juridictions financières poursuivent le développement de leur système d�
 Un crédit de 25 000 € (AE=CP) est inscrit en titre 6 afin d’assurer la prise en charge financière des cotisations aux organisations internationales d’institutions supérieures de contrôle.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2011 Cour des comptes et autres juridictions financières ANALYSE DES COÛTS Programme n° 164 111 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3588,7 +3487,6 @@ Soutien aux activités des juridictions financières
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Cour des comptes et autres juridictions financières Programme n° 164 ANALYSE DES COÛTS PLF 2011 -->
 
 <!-- tableau id=p112-t126 pages=112 -->
 |  |  |

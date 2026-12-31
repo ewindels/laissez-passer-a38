@@ -30,7 +30,6 @@ errata: []
 # 2019
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Crédits non répartis
 
@@ -65,7 +64,6 @@ AE CP
 Source : Cour des comptes
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 3 -->
 
 # Synthèse
 
@@ -90,7 +88,6 @@ Le programme 552 a disposé en LFI pour 2019 de crédits d’un montant identiqu
 [^1]: 1 Par décret pour les crédits de la dotation pour dépenses accidentelles ou imprévisibles, par arrêté du ministre chargé des finances pour la dotation pour mesures générales en matière de rémunérations.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 En exécution, 109,67 M€ ont été utilisés, soit le deuxième plus haut montant depuis 2006.
 
@@ -111,21 +108,18 @@ La dotation pour dépenses accidentelles et imprévisibles a servi cette année 
 [^2]: 2 Maintenir la « Dotation pour dépenses accidentelles et imprévisibles » à un niveau proche de celui de 2006 (soit 463 M€ an AE, et 111 M€ en CP), Le budget de l’État en 2017, Résultats et gestion, Cour des comptes.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 5 -->
 
 Une incertitude demeure en 2020 pour le financement des rétrocessions au mécanisme européen de stabilité (MES) au titre des intérêts liés à la facilité de dépôt d’une partie de ses fonds à la Banque de France.
 
 Contrairement à l’année 2018, la dotation n’a pas été sollicitée en 2019. La direction générale du Trésor indique que 98 M€ devront être versés en 2020 au titre de l’exercice 2019. Or le programme 336 « Dotation du mécanisme européen de stabilité » n’a pas été abondé pour couvrir une dépense pourtant prévisible. La participation de l’Allemagne à ce mécanisme au titre de 2019, dont la France avait fait une condition, s’est en effet traduit par une inscription de crédits dans le budget fédéral pour 2020 qu’il était possible d’identifier avant sa publication en fin d’année. Cette absence renouvelée d’inscription de crédits en loi de finances initiale pour couvrir une dépense identifiée est de nature à détourner de son objectif l’utilisation de la dotation pour dépenses accidentelles et imprévisibles. Elle conduit la Cour à renouveler, dans la note d’exécution budgétaire relative aux engagements financiers de l’État, une recommandation d’inscription d’une dotation en LFI au titre de la rétrocession au MES, sur le programme 336.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # Recommandation
 
 Pas de recommandation au titre de 2019.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 7 -->
 
 ### Sommaire
 
@@ -143,7 +137,6 @@ Pas de recommandation au titre de 2019.
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 9 -->
 
 # Introduction
 
@@ -160,7 +153,6 @@ Tel que précisé dans l’article 11 de la LOLF, les crédits ouverts sur ces d
 Simple et rapide, sans plafond autre que les crédits ouverts au sein des programmes de la mission, cette procédure sans consultation ni avis est également une exception aux règles générales de contrôle et de limitation posées par la LOLF, prévue dans ses articles 12 (virements et transferts) et 13 (décrets d’avance).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # Chapitre I
 
@@ -192,7 +184,6 @@ Avec 476,75 M€ en AE et 176,75 M€ en CP en loi de finances initiale (LFI), l
 Après 2008, 2009 et 2016, des crédits ont été ouverts par la LFI pour 2019 sur la dotation pour mesures générales en matière de rémunération, à hauteur de 52,75 M€ en AE et en CP.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 11 -->
 
 ###### Graphique n° 2 : programmation initiale de la dotation pour mesures générales en matière de rémunération, 2006 – 2020 (M€)
 
@@ -231,7 +222,6 @@ Comme le précise la note d’analyse de l’exécution budgétaire pour l’exe
 [^3]: 3 Missions Crédits non répartis, note d’analyse de l’exécution budgétaire 2018, Cour des comptes, 2019. 4 Arrêté du 28 novembre 2018 modifiant l’arrêté du 28 août 2009 pris pour application du décret n° 2002-634 du 29 avril 2002 modifié portant création du compte épargne-temps dans la fonction publique de l’État et dans la magistrature. 5 Loi du 24 décembre 2019 d’orientation des mobilités. Le « forfait mobilités durables » est créé par son article 82, qui modifie l’article L.3261-3-1 du code des transports.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Au cours du débat parlementaire, cette enveloppe initiale a été minorée par amendement gouvernemental de 46,25 M€, correspondant aux crédits de revalorisations de l’indemnité kilométrique et des frais de nuitée, dépenses hors titre 2 ventilées vers les programmes destinataires avant le vote de la LFI. Elle a, à l’inverse, été également majorée de 20 M€, au titre d’une estimation à la hausse du coût de la revalorisation du barème de monétisation des jours épargnés sur un compte-épargne temps (CET)6.
 
@@ -250,7 +240,6 @@ Source : Cour des comptes
 [^6]: 6 Amendement n° II-24 du PLF pour 2019.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 13 -->
 
 Depuis 2012, la différence de 300 M€ entre les AE et les CP constitue pour la direction du budget une provision destinée à faire face à des engagements imprévisibles. Dans les faits, cette provision n’est utilisée que pour procéder à des prises à bail réputées imprévisibles. Son montant est à rapprocher des 256 M€ en AE ouverts en urgence en juin 2011 pour une prise à bail imprévue au profit du ministère de l’Intérieur.
 
@@ -289,7 +278,6 @@ En 2016 puis en 2017, la Cour avait recommandé de réduire le niveau des AE pou
 L’exécution des crédits (en AE = CP) de la mission est présentée, pour les AE puis les CP, dans les deux graphiques ci-dessous.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : exécution des crédits de la mission (AE, M€)
 
@@ -300,7 +288,6 @@ Source : Cour des comptes
 Source : Cour des comptes
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 15 -->
 
 #### A - Pour le programme 551
 
@@ -325,7 +312,6 @@ Pour la troisième année consécutive, les AE de la DDAI consacrés aux prises 
 [^7]: 7 Sur la base des versements effectifs constatés de janvier à septembre 2019, et des prévisions d’exécution des mois d’octobre à décembre 2019. 8 Abaissement de 20 à 15 jours. 9 Pourtant revalorisée de 20 M€ entre PLF et LFI, cf. 1.1.1.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### 2 - Le mécanisme européen de stabilité
 
@@ -342,7 +328,6 @@ Les fonds spéciaux, au sein de l’action n° 02 du programme 129 « Coordinati
 [^10]: 10 Missions Crédits non répartis, note d’analyse de l’exécution budgétaire 2018, Cour des comptes, 2019. 11 En 2018, 100 M€ avaient été annulés sur la DDAI et ouverts au profit du programme 336 « Dotation du mécanisme européen de stabilité ». 12 Gesetz über die Feststellung des Bundeshaushaltsplans für das Haushaltsjahr 2020 (Haushaltsgesetz 2020) vom 21. Dezember 2019 (BGBI. I S. 2890.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 17 -->
 
 Cette contribution est en moyenne de 12,25 M€ depuis 2011, sans jamais être inférieure à 8 M€, ce qui ne relève pas de l’imprévisibilité attachée à l’emploi de la DDAI. Cela justifie les réserves récurrentes du CBCM des services du Premier ministre concernant la budgétisation de ces fonds, d’autant que le taux de mise en réserve générique de 3 % et la réserve pour aléas de gestion, de 3 % également, leur sont appliqués13.
 
@@ -377,7 +362,6 @@ En 2019, 13,64 M€ en AE=CP ont été annulés au sein du programme 552 pour un
 [^13]: 13 Avis sur la programmation initiale établie pour la gestion budgétaire 2019 du programme 129 et du budget opérationnel de programme (BOP) « soutien » sur les crédits de hors titre 2 (HT2), 2019-013-MK/CV, 28 février 2019. 14 Décret n° 2019-844 du 19 août 2019 portant transfert de crédits.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La sollicitation de la DDAI représente 74 % des 18,4 M€ nécessaires à l’exécution des crédits des fonds spéciaux, supérieure de 27,5 % à la programmation initiale. En 2017 et 2018, cette sous-budgétisation représentait déjà respectivement 18,1 et 21,1 M€, pour des niveaux d’exécution proches de celui de 2019, comme le montre le tableau ci-dessous qui retrace le budget des fonds spéciaux au sein du programme 129.
 
@@ -399,7 +383,6 @@ La Cour recommande depuis 2015 de diminuer le recours à la DDAI par les fonds s
 Au vu des trois derniers exercices, une enveloppe de 76,36 M€ (AE = CP) a été prévue en LFI pour 2020 pour les fonds spéciaux. Cette hausse des crédits de 9,5 M€, soit la moitié de la sous-exécution moyenne des trois dernières années, ne suffit pas à résorber l’écart récurrent avec la dépense effective mais elle est de nature à réduire de manière significative le recours aux autres programmes et à la DDAI. Cette évolution va dans le sens de la recommandation de la Cour dès lors que la DDAI continue d’être sollicitée, le cas échéant, en dernier recours.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 19 -->
 
 ##### 4 - L’annulation de crédits du programme 552 au profit du programme 174 « Énergie, climat et après-mines »
 
@@ -414,7 +397,6 @@ En LFI pour 2019, le financement de la prime a été transféré au sein du prog
 [^15]: 15 La prime de conversion des véhicules polluants est une mesure du Grand Plan d’Investissement (GPI). 16 Entre 2015 et 2017, 19 000 véhicules ont bénéficié de la prime à la conversion. 17 Avis sur les documents prévisionnels de gestion du programme 174 du 13 mars 2019, n° 19-0027/CBCM/DCB, et RAP 2018 du CAS « Aides à l’acquisition de véhicules propres ». 18 Le seuil des émissions de CO2 ayant été abaissé de 130 à 117 g/km. 19 Doublement de 2 000 à 4 000 € du montant de la prime pour les ménages non imposables, extension du bénéfice de la prime à l’ensemble des automobilistes effectuant un trajet quotidien « travail-domicile » supérieur à 60 kilomètres aller-retour.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Dès son avis du 13 mars 2019 sur les documents prévisionnels de gestion du programme 174, le CBCM près le ministre de la transition écologique et solidaire a estimé que la dynamique de la dépense de la prime à la conversion était « probablement très sous-évaluée ». Il précisait que la DGEC estimait dès la fin du premier trimestre le besoin potentiel de financement supplémentaire de la PAC à 100 M€, pour une dépense totale prévisionnelle de 700 M€.
 
@@ -437,7 +419,6 @@ Pour 2020, la prime à la conversion est inscrite à l’action n° 03 du progra
 [^20]: 20 Détaillés dans le PLF pour 2020 du programme 174, au sein de l’action n° 3 qui porte maintenant ces crédits. 21 Utilisation de la réserve de précaution du programme de 19,5 M€, de 8,9 M€ de reports de crédits budgétaires de 2018 sur 2019, de redéploiements internes au programme de 32 M€, et d’un virement de crédits en provenance du programme 345 « Service public de l’énergie » de 19,9 M€. 22 Loi n° 2019-1270 du 2 décembre 2019 de finances rectificative pour 2019. Ouverture au total de 83,7 M€ en AE et de 132 M€ en CP pour le programme 174.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 21 -->
 
 ## III - Analyse de l’évolution de la dépense et de ses composantes
 
@@ -466,7 +447,6 @@ Source : Cour des comptes
 En LFI pour l’année 2020, la mission Crédits non répartis dispose de 440 M€ en AE et de 140 M€ en CP, ce qui la maintient pour la troisième année consécutive à ses niveaux les plus hauts depuis la mise en place de la LOLF.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### 1 - Les crédits ouverts au sein du programme 551
 
@@ -491,12 +471,10 @@ La loi de programmation des finances publiques pour les années 2018 à 2022 pr�
 [^23]: 23 Revalorisation du barème de remboursement des frais de repas des agents publics en formation ou en mission de 15,25 € à 17,5 €. 24 Alignement du régime indemnitaire des assistants sociaux et conseillers techniques de service social sur celui des autres fonctionnaires de catégorie A. 25 Le montant initial prévu était de 9 M€ pour un plafond individuel de 200 € par an, soit 45 000 fonctionnaires concernés. Les crédits votés en LFI anticipent une montée en puissance progressive du dispositif au cours de l’année 2020.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 23 -->
 
 Cette réserve n’a pas eu à être constituée, les crédits associés ayant été répartis entre les différentes missions du budget général lors de la présentation du PLF puis du vote de la LFI pour 2020.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 # Chapitre II
 
@@ -517,7 +495,6 @@ En 2018 et en 2019 la direction du budget l’a également utilisée, entre le v
 Jusqu’en 2017, la construction de la dotation pour dépenses accidentelles et imprévisibles, avec des autorisations d’engagement élevées justifiées par d’hypothétiques prises à bail et des crédits de paiement de plus en plus faibles, presque exclusivement utilisés au profit des fonds spéciaux, ont réduit sa pertinence.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 25 -->
 
 ###### Graphique n° 9 : programmation et consommation des crédits de la dotation pour dépenses accidentelles et imprévisibles (CP, M€)
 

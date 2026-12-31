@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -107,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## DÉVELOPPEMENT AGRICOLE ET RURAL
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLF 2021 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -124,7 +122,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Développement agricole et rural Mission 9 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -159,7 +156,6 @@ Le programme 776 finance la production de connaissances et l’émergence d’in
 Le budget 2021, qui s’élève à 126 M€, permettra de poursuivre les actions entreprises par les organismes impliqués dans la recherche appliquée et le développement pour favoriser l’adoption d’innovations et de changement de pratiques auprès des agriculteurs.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -170,7 +166,6 @@ La mission poursuit deux principaux objectifs :
 - Renforcer le continuum entre recherche et innovation agricole, pour accélérer l’émergence et l’appropriation d’innovations répondant aux enjeux d’une quadruple performance sociale, économique, sanitaire et environnementale.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Développement agricole et rural Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -188,7 +183,6 @@ La mission poursuit deux principaux objectifs :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2021 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -205,7 +199,6 @@ Depuis la LFI 2015, l'intégralité de la collecte de la taxe due par les exploi
 L’impact de la crise de la COVID 19 sur le chiffre d’affaires de certaines filières agricoles en 2020 et les mauvaises récoltes de céréales anticipées cette année à la suite des aléas climatiques conduisent à anticiper une baisse du produit de la taxe sur le chiffre d’affaires des exploitants agricoles de 136 M€ en LFI 2020 à 126 M€ en PLF 2021.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Développement agricole et rural Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -225,7 +218,6 @@ L’impact de la crise de la COVID 19 sur le chiffre d’affaires de certaines f
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement agricole et rural Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -242,7 +234,6 @@ L’impact de la crise de la COVID 19 sur le chiffre d’affaires de certaines f
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Développement agricole et rural Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -271,7 +262,6 @@ L’impact de la crise de la COVID 19 sur le chiffre d’affaires de certaines f
 ### MINISTRE CONCERNÉ : JULIEN DENORMANDIE, MINISTRE DE L’AGRICULTURE ET DE L'ALIMENTATION
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -304,7 +294,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil aux agriculteurs vers le
 INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement et transfert en agriculture Programme n° 775 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -335,7 +324,6 @@ Mode de calcul : Le numérateur tient compte du nombre d’ETP consacrés par le
 Sources des données  : Direction générale de la performance économique et environnementale des entreprises (DGPE) – Ministère de l’agriculture et de l'alimentation. Les données sont issues du logiciel DARWIN dans lequel les organismes exécutant des programmes pluriannuels cofinancés par le programme 775 inscrivent annuellement les informations concernant leurs programmes prévisionnels et réalisés. Les chambres d’agriculture, l’APCA, Coop de France et les ONVAR renseignent le logiciel DARWIN depuis 2009 sous le contrôle de la DGPE. Les données enregistrées sur la base de données DARWIN permettent aux services de calculer le ratio correspondant à l’indicateur.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -350,7 +338,6 @@ L’objectif d’affecter plus de 70% des effectifs financés par le programme 7
 Depuis les EGA, la volonté du ministre chargé de l’agriculture de mobiliser les moyens au service de la transition écologique de l'agriculture française a été réaffirmée à plusieurs reprises. Cette priorité a été également affirmée au cours du 56e salon de l'agriculture (février 2019) et reste une priorité portée par le nouveau ministre chargé de l'agriculture.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -377,7 +364,6 @@ Depuis les EGA, la volonté du ministre chargé de l’agriculture de mobiliser 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -402,7 +388,6 @@ Depuis les EGA, la volonté du ministre chargé de l’agriculture de mobiliser 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 23 -->
 
 <!-- tableau id=p023-t226 pages=23 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -417,7 +402,6 @@ Depuis les EGA, la volonté du ministre chargé de l’agriculture de mobiliser 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -442,7 +426,6 @@ Le ministre chargé de l’agriculture arrête chaque année la répartition des
 - le conseil scientifique de l'APCA et d'autres comités scientifiques en tant que de besoin.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 25 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -480,7 +463,6 @@ Totaux 60 065 400 2 010 672 0 0
 La majorité des dossiers financés par le programme 775 est payée en deux ans, à hauteur de 85 % l'année d'engagement et de 15 % l'année suivante.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -526,7 +508,6 @@ Les crédits de l’action 1 : « développement et transfert » assurent le 
 - 715 400 € en appui à un appel à projets en faveur de la cohérence des actions de développement du réseau (REFLEX) ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 27 -->
 
 - 7 700 000 € en AE=CP, des programmes pluriannuels des ONVAR ;
 
@@ -562,7 +543,6 @@ Les crédits de cette sous-action financent les actions support du programme 775
 Les crédits de l’action 2 permettent de couvrir les frais de logistique afférents à la gestion et à la mise en œuvre des programmes et projets (organisation de réunions techniques, logiciels, frais de déplacements d'experts et membres de commissions et de jury, etc.).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -597,7 +577,6 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique affé
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 29 -->
 
 <!-- tableau id=p029-t140 pages=29 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -626,7 +605,6 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique affé
 ### MINISTRE CONCERNÉ : JULIEN DENORMANDIE, MINISTRE DE L’AGRICULTURE ET DE L'ALIMENTATION
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -651,7 +629,6 @@ Le programme finance les actions de recherche appliquée à travers quatre volet
 - Les actions thématiques transversales constituent une modalité, introduite dans l'actuel PNDAR. Elles représentent 8% des dépenses, et visent à mieux coordonner et mutualiser les travaux sur certaines thématiques prioritaires d’intérêt commun au réseau des ITA, qui étaient initialement traitées dans le cadre des programmes pluriannuels et annuels des ITA ou dans les appels à projets ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Recherche appliquée et innovation en agriculture PRÉSENTATION STRATÉGIQUE Programme n° 776 33 -->
 
 - Les appels à projets sont publiés annuellement et portent sur des thématiques de recherche définies par le ministre chargé de l’agriculture, en tenant compte des besoins des filières professionnelles et des attentes de la société. Ils représentent 29 % des dépenses. Ils s’inscrivent dans le cadre de l’action 3.2 - Soutien aux projets d’innovations collaboratives et territoriales du volet agricole du grand plan d’investissement visant à accompagner le développement des filières de produits agricoles, agroalimentaires, de l’aquaculture et de la pêche et accélérer la transformation de ces secteurs. Ces appels à projets sont largement ouverts. Peuvent notamment y répondre les organismes de recherche, les instituts techniques, les établissements d’enseignement agricole, les chambres d’agriculture, les bureaux d’études, etc. Les opérations financées sont choisies après évaluation par un jury spécifique ou un conseil scientifique.
 
@@ -668,7 +645,6 @@ OBJECTIF 1 Renforcer le continuum entre recherche et innovation agricole pour ac
 ### INDICATEUR 1.3 Audience des actions de diffusion et formation organisées par le réseau des instituts techniques agricoles
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -702,7 +678,6 @@ Ces indicateurs sont en cohérence avec les actions 3.4 et 4.5 et du Plan de tra
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche appliquée et innovation en agriculture Programme n° 776 35 -->
 
 Précisions méthodologiques
 
@@ -756,14 +731,12 @@ Le sous-indicateur 1 correspond à la somme du nombre annuel de journée-partici
 Le sous-indicateur 2 correspond à la somme du nombre annuel de visites sur les sites internet animés par les ITA et le nombre de visites sur les webinaires et chaînes vidéos
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 Ces nouveaux indicateurs du programme 776 reflètent la capacité des instituts techniques agricoles (ITA) à communiquer directement sur les résultats obtenus auprès de conseillers et d'agriculteurs. Les valeurs 2020 de 20 000 journées participants et de 5 millions de visites sur les sites internet correspondent aux résultats obtenus par l'ACTA et les ITA ces dernières années. Une progression régulière est attendue d'ici 2023.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -790,7 +763,6 @@ Ces nouveaux indicateurs du programme 776 reflètent la capacité des instituts 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -815,7 +787,6 @@ Ces nouveaux indicateurs du programme 776 reflètent la capacité des instituts 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 39 -->
 
 <!-- tableau id=p039-t226 pages=39 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -831,7 +802,6 @@ Ces nouveaux indicateurs du programme 776 reflètent la capacité des instituts 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -848,7 +818,6 @@ Ces nouveaux indicateurs du programme 776 reflètent la capacité des instituts 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 41 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -886,7 +855,6 @@ Totaux 65 934 600 17 690 066 9 189 139 25 775 231
 Les engagements non couverts par des paiements sont estimés à 52,7 M€ au 31/12/2020. Ils correspondent aux restes à payer de programmes et projets engagés en 2020 ou antérieurement. En effet, pour les programmes annuels et assimilés, 80 % des paiements sont réalisés l'année de l'engagement des crédits et 20% l'année suivante au moment du solde, tandis que s’agissant des projets de recherche appliquée d'une durée de 3,5 ans, 30  % des paiements sont réalisés l'année de l'engagement, 30 % en cours de projet sur demande du porteur et 40 % au moment du solde, quand l'ensemble des pièces a été transmis par le porteur.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -928,7 +896,6 @@ La programmation 2021 mettra l'accent sur plusieurs thèmes prioritaires permett
 Des actions en accompagnement aux programmes pluriannuels et annuels des instituts techniques agricole peuvent également être mises en œuvre, en appui au projet agro-écologique pour la France, au lancement du chantier national mobilisant l'ensemble des partenaires de la recherche et du développement agricole portant sur l'optimisation du recueil et de l'exploitation de données et sur la diffusion des résultats, ou sous la forme d’actions thématiques transversales au sein des réseaux afin de mutualiser les travaux de recherche appliquée sur une thématique d’intérêt commun prioritaire.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 43 -->
 
 Pour l’ensemble de ces actions, les réalisations annuelles sont suivies par la direction générale de l’enseignement et de la recherche dans le cadre d’un dialogue régulier avec chaque institut, le conseil d’orientation scientifique et technique de l’ACTA et enfin par l’analyse systématique du rapport annuel de réalisation présenté pour paiement du solde.
 
@@ -949,7 +916,6 @@ Les dossiers présentés aux appels à projets peuvent également s’inscrire d
 Chaque projet est suivi par un comité de pilotage et fait l’objet de rapports en cours de réalisation (annuels ou à mi-parcours) et d’un rapport final, systématiquement analysés par la direction générale de l’enseignement et de la recherche, la direction générale de l’alimentation ou FranceAgriMer dans leur domaine de compétences respectives, avant versement du solde.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p044-t150 pages=44 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1003,12 +969,10 @@ Les crédits de l’action 2 du programme 776 permettent de couvrir notamment :
 - les frais engagés pour les travaux de contrôle de l’utilisation des crédits publics et d'évaluation des programmes réalisés par le CGAAER ou par des cabinets d’expertise privés. A ce titre, le programme 776 assure la prise en charge de l’ensemble de ces contrôles et évaluations, y compris ceux afférents au programme 775, dans un souci de cohérence d’ensemble du CAS DAR ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 45 -->
 
 - les frais de développement et de maintenance du logiciel de gestion (DARWIN) des programmes pluriannuels de développement agricole et rural des organismes (chambres régionales d’agriculture et APCA, instituts techniques, ONVAR), logiciel commun aux deux programmes.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1049,7 +1013,6 @@ Les crédits de l’action 2 du programme 776 permettent de couvrir notamment :
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 47 -->
 
 <!-- tableau id=p047-t140 pages=47 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME

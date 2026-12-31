@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -85,7 +84,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2011 Avances au fonds d’aide à l’acquisition de véhicules propres Mission 7 -->
 
 ### COMPTE DE CONCOURS FINANCIERS
 
@@ -98,7 +96,6 @@ Textes constitutifs : Loi de finances rectificative pour 2007, art. 63. Objet : 
 - en recettes : les remboursements d’avances correspondant au produit de la taxe instituée à l’article 1011 bis du code général des impôts, déduction faite des frais d’assiette et de recouvrement et du montant des intérêts sur les avances.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances au fonds d’aide à l’acquisition de véhicules propres Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2011 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -118,7 +115,6 @@ Textes constitutifs : Loi de finances rectificative pour 2007, art. 63. Objet : 
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2011 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Avances au fonds d’aide à l’acquisition de véhicules propres 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -148,7 +144,6 @@ Le niveau de dépense estimé en LFI 2010 s’est avéré inférieur aux réalis
 Ces différents paramètres ont été pris en considération dans les estimations pour l’année 2011, de même que les évolutions du barème et la mise en œuvre de mesures nouvelles à partir de 2011 (superbonus et véhicules électriques). Les dépenses liées au bonus versé au titre de véhicules facturés en 2011 devraient être inférieures à celles observées pour les véhicules facturés en 2010. En effet, les textes régissant le bonus-malus ont prévu dès l'origine un abaissement de 5 gCO2/km des seuils d'application du bonus et du malus : le malus s'appliquera en 2011 aux véhicules dont les émissions dépassent 150 gCO2/km, au lieu de 155 gCO2/km jusque fin 2010, tandis que le bonus sera attribué aux véhicules dont les émissions n'excèdent pas 120 gCO2/km, au lieu de 125 gCO2/km en 2010.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances au fonds d’aide à l’acquisition de véhicules propres Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2011 -->
 
 La mise en place d’un dispositif de « prime à la casse » dans le cadre du plan de relance de l’économie et financé à partir du programme 316 « Soutien exceptionnel à l’activité économique et à l’emploi » avait eu pour effet de suspendre la majoration de bonus versée pour le remplacement d’un véhicule de plus de 15 ans dans le cadre de ce compte de concours financier (programme 872). La fin du plan de relance nécessite d’inscrire de nouveau des crédits sur le programme dédié au superbonus.
 
@@ -157,7 +152,6 @@ L’engagement pris par l’État de développer la filière véhicule électriq
 Le bonus et le superbonus sont évalués en conséquence à 372 M€. Compte tenu des recettes de malus (222 M€), le déficit prévisionnel du compte est de 150 M€.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2011 Avances au fonds d’aide à l’acquisition de véhicules propres RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -173,7 +167,6 @@ Le bonus et le superbonus sont évalués en conséquence à 372 M€. Compte ten
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances au fonds d’aide à l’acquisition de véhicules propres Mission RÉCAPITULATION DES CRÉDITS PLF 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -191,7 +184,6 @@ Le bonus et le superbonus sont évalués en conséquence à 372 M€. Compte ten
 # PROGRAMME 871
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2011 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 15 -->
 
 ### PROGRAMME 871
 
@@ -208,7 +200,6 @@ MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCO
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -239,7 +230,6 @@ L'année 2010 a vu l'abaissement de 5g de CO2/km des seuils d’éligibilité au
 En 2011, les seuils d’éligibilité au bonus et de déclenchement du malus seront à nouveau abaissés de 5g de CO2/km, en anticipant d’un an l’évolution initialement prévue pour 2012, conformément à l’article 93 de la loi n° 2009-1673 de finances pour 2010 et au décret n° 2010-447 du 3 mai 2010. Par ailleurs, la fin de la prime à la casse entraîne la réactivation du « superbonus » à partir de 2011.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2011 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres PROJET ANNUEL DE PERFORMANCES Programme n° 871 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -250,7 +240,6 @@ En 2011, les seuils d’éligibilité au bonus et de déclenchement du malus ser
 ### INDICATEUR 1.2 Part des véhicules bénéficiaires du bonus dans les ventes totales
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -275,7 +264,6 @@ En 2011, les seuils d’éligibilité au bonus et de déclenchement du malus ser
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2011 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 871 19 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -298,7 +286,6 @@ En 2011, les seuils d’éligibilité au bonus et de déclenchement du malus ser
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -311,7 +298,6 @@ En 2011, les seuils d’éligibilité au bonus et de déclenchement du malus ser
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2011 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 871 21 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -325,7 +311,6 @@ En 2011, les seuils d’éligibilité au bonus et de déclenchement du malus ser
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -334,7 +319,6 @@ Le programme 871 retrace les opérations liées aux avances accordées au Fonds 
 ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de véhicules propres
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2011 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 871 23 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -343,7 +327,6 @@ ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de v
 Les finalités de cette action recoupent intégralement l’objet du programme 871 décrit à la page précédente.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -384,7 +367,6 @@ Précisions méthodologiques
 Mode de calcul : Pour les années 2008 et 2009, le ratio indiqué correspond à la part des voitures particulières neuves émettant moins de 131 g de CO2/km dans les immatriculations totales, s’élevant respectivement à 917 035 unités en 2008 et 1 269 454 en 2009 (données du CGDD / Observatoire statistique des transports à partir du Fichier central des automobiles). Pour l'année 2010, la part des véhicules bénéficiaires du bonus  tient compte de l'abaissement de 5 gCO2/km du seuil d'application du bonus passant à 125 gCO2/km en 2010 contre 130 gCO2/km en 2008 et 2009. Pour l’année 2011, la part des véhicules bénéficiaires du bonus tient compte de l’abaissement de 5g de CO2/km du seuil d’application du bonus, passant à 120 gCO2/km en 2011 et anticipant d’un an la baisse de seuil initialement prévue pour l’année 2012. Source des données : MEEDDM /CGDD / Observatoire statistique des transports à partir du Fichier central des automobiles pour les réalisations et MEEDDM/CGDD/SEEID pour les prévisions.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2011 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 871 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -398,7 +380,6 @@ Mode de calcul : Pour les années 2008 et 2009, le ratio indiqué correspond à 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p026-t173 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -432,7 +413,6 @@ Mode de calcul : Pour les années 2008 et 2009, le ratio indiqué correspond à 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2011 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 871 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -464,7 +444,6 @@ Dans la projection réalisée, le volume des ventes reste en 2010 constant à en
 # PROGRAMME 872
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2011 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 29 -->
 
 ### PROGRAMME 872
 
@@ -479,7 +458,6 @@ AVANCES AU TITRE DU PAIEMENT DE LA MAJORATION DE L’AIDE À L’ACQUISITION DE 
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -510,7 +488,6 @@ L'année 2010 a vu l'abaissement de 5 g de CO2/km des seuils d’éligibilité a
 En 2011, les seuils d’éligibilité au bonus et de déclenchement du malus seront à nouveau abaissés de 5 g de CO2/km, en anticipant d’un an l’évolution initialement prévue pour 2012, conformément à l’article 93 de la loi n° 2009-1673 de finances pour 2010 et au décret n° 2010-447 du 3 mai 2010. Par ailleurs, la fin de la prime à la casse entraîne la réactivation du « superbonus » à partir de 2011.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2011 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction PROJET ANNUEL DE PERFORMANCES simultanée d’un véhicule de plus de quinze ans Programme n° 872 31 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -519,7 +496,6 @@ En 2011, les seuils d’éligibilité au bonus et de déclenchement du malus ser
 ### INDICATEUR 1.1 Nombre de véhicules bénéficiaires du super-bonus
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -544,7 +520,6 @@ En 2011, les seuils d’éligibilité au bonus et de déclenchement du malus ser
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2011 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES simultanée d’un véhicule de plus de quinze ans Programme n° 872 33 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -567,7 +542,6 @@ En 2011, les seuils d’éligibilité au bonus et de déclenchement du malus ser
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p034-t237 pages=34 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -580,7 +554,6 @@ En 2011, les seuils d’éligibilité au bonus et de déclenchement du malus ser
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2011 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction PRÉSENTATION DU PROGRAMME ET DES ACTIONS simultanée d’un véhicule de plus de quinze ans Programme n° 872 35 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -594,7 +567,6 @@ En 2011, les seuils d’éligibilité au bonus et de déclenchement du malus ser
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -603,7 +575,6 @@ Le programme 872 retrace les opérations liées aux avances accordées au Fonds 
 ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2011 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction PRÉSENTATION DU PROGRAMME ET DES ACTIONS simultanée d’un véhicule de plus de quinze ans Programme n° 872 37 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -612,7 +583,6 @@ ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l�
 Les finalités de cette action recoupent intégralement l’objet du programme 872 décrit à la page précédente.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -635,7 +605,6 @@ Pour les années 2009 et 2010, le nombre de véhicules concernés est nul, le di
 Source des données : Agence de services et de paiement (ASP) et CGDD.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2011 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction JUSTIFICATION AU PREMIER EURO simultanée d’un véhicule de plus de quinze ans Programme n° 872 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -649,7 +618,6 @@ Source des données : Agence de services et de paiement (ASP) et CGDD.
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p040-t170 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -689,7 +657,6 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2011 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction JUSTIFICATION AU PREMIER EURO simultanée d’un véhicule de plus de quinze ans Programme n° 872 41 -->
 
 ### JUSTIFICATION PAR ACTION
 

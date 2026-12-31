@@ -127,7 +127,6 @@ Récapitulation des crédits et emplois alloués aux opérateurs de l'État 84
 # MISSION : Anciens combattants, mémoire et liens avec la Nation
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Anciens combattants, mémoire et liens avec la Nation Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -152,7 +151,6 @@ L’effort de solidarité en faveur des rapatriés, dont à titre principal, les
 Le PLF met également en œuvre le renforcement de l’accompagnement des blessés (5 M€ de mesures nouvelles) avec l’entrée en vigueur de plusieurs dispositions particulièrement importantes, parmi lesquelles la réparation intégrale et l’assouplissement des conditions d’obtention de la majoration pour tierce-personne votés lors de la loi de programmation militaire ou encore la meilleure prise en charge des prothèses sportives ou des dépassements d’honoraires dans le cadre d’un parcours de soins.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Anciens combattants, mémoire et liens avec la Nation Présentation stratégique de la mission Mission 9 -->
 
 La mise en œuvre des dispositifs financés par la mission s’appuie notamment sur deux établissements publics, l’Office national des combattants et des victimes de guerre (ONaCVG) et l’Institution nationale des Invalides (INI) :
 
@@ -196,7 +194,6 @@ L’INI bénéficiera d’une subvention pour charges d’investissement (SCI) �
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Anciens combattants, mémoire et liens avec la Nation Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -255,7 +252,6 @@ L’INI bénéficiera d’une subvention pour charges d’investissement (SCI) �
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Anciens combattants, mémoire et liens avec la Nation Mission 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -301,7 +297,6 @@ L’INI bénéficiera d’une subvention pour charges d’investissement (SCI) �
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Anciens combattants, mémoire et liens avec la Nation Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -340,7 +335,6 @@ L’INI bénéficiera d’une subvention pour charges d’investissement (SCI) �
 ##### MINISTRE CONCERNÉ : SÉBASTIEN LECORNU, MINISTRE DES ARMÉES
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -371,7 +365,6 @@ Le Plan Blessés prévoit par ailleurs l’amélioration de la réparation des c
 Par ailleurs, l’effort de solidarité en faveur des rapatriés, dont à titre principal, les supplétifs, leurs conjoints survivants et leurs enfants, poursuit son intensification en particulier à travers le financement du droit à réparation introduit par la loi du 23 février 2022 portant reconnaissance de la Nation envers les harkis et les autres personnes rapatriées d’Algérie anciennement de statut civil de droit local et réparation des préjudices subis par ceux-ci et leurs familles. Ainsi, le PLF 2024 prend en compte l’ajout de 45 nouveaux sites ouvrant droit à indemnisation décidé en Conseil des ministres du 16 mai 2023.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Présentation stratégique liens avec la Nation Programme n° 169 15 -->
 
 La mise en œuvre des dispositifs décrits ci-dessus s’appuie notamment sur l’ONaCVG. La subvention pour charges de service public (SCSP) est augmentée en 2024 afin de financer le dispositif ATHOS évoqué ci-dessus et de procéder aux recrutements nécessaires pour soutenir le dispositif du droit à réparation.
 
@@ -410,7 +403,6 @@ dans les sites où de lourds travaux sont indispensables, et d’organiser les c
 ##### INDICATEUR 4.1 : Coût moyen de gestion d'un dossier de soins
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Présentation stratégique PLF 2024 -->
 
 ##### OBJECTIF 5 : Fournir les prestations de l'ONAC-VG avec la meilleure efficacité possible
 
@@ -423,7 +415,6 @@ dans les sites où de lourds travaux sont indispensables, et d’organiser les c
 ##### INDICATEUR 6.1 : Coût de la journée d'un pensionnaire de l'INI
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Objectifs et indicateurs de performance liens avec la Nation Programme n° 169 17 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -467,7 +458,6 @@ Source des données :  les données sont issues des réponses des jeunes França
 Explications sur la construction de l’indicateur :  en fin de JDC, il est demandé aux jeunes de qualifier la JDC en prenant en considération les prestations fournies au cours de la journée ainsi que son déroulement général. L’usager de la JDC répond à la question suivante : « Dans l’ensemble, votre JDC a été : Très intéressante ; assez intéressante ; peu intéressante ; pas du tout intéressante ». Le taux est calculé en retenant au numérateur, les réponses « très intéressante » et « assez intéressante » et au dénominateur, la totalité des réponses enregistrées sur MOPATE pour cette question.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Objectifs et indicateurs de performance PLF 2024 -->
 
 Sous-indicateur 1.1.2 « Impact de la JDC sur l’image des armées »
 
@@ -522,7 +512,6 @@ Source des données :  le numérateur est extrait des restitutions Chorus avec u
 Limites et biais connus :  le numérateur peut être affecté par des dépenses exceptionnelles et/ou nouvelles, dues à l’évolution de la JDC. Compte tenu de l’importance des charges fixes, le résultat brut peut être également affecté par une variation importante du nombre de participants, comme l’a démontré la crise sanitaire.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Objectifs et indicateurs de performance liens avec la Nation Programme n° 169 19 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -571,7 +560,6 @@ Les modalités de calcul de l’intérêt des jeunes garçons et des jeunes fill
 Source des données : Les services déconcentrés de la DSNJ (établissements et centres du service national et de la jeunesse) collectent les données à la fin de chaque JDC via l’application MOPATE avant de les intégrer à S@GAv3.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -616,7 +604,6 @@ Le délai de traitement d’un dossier correspond à la période se situant entr
 L’amélioration du temps de traitement des dossiers de pension militaire d’invalidité pour les années 2024 et 2025 résulte d’une double mécanique : d’une part, le délai de traitement d’instances récentes qui s’est amélioré, et d’autre part, le traitement d’instance demandant une analyse plus longue qui reste stable en volume et en temps.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Objectifs et indicateurs de performance liens avec la Nation Programme n° 169 21 -->
 
 Pour atteindre ces objectifs, le service des pensions et des risques professionnels, parallèlement au plan de résorption du stock, a engagé un plan d’actions visant l’amélioration des processus de l’ensemble de la chaîne et la simplification des démarches, avec notamment :
 
@@ -667,7 +654,6 @@ Alors que le taux d’insertion était mesuré par promotion de volontaires stag
 Source des données : Système automatisé de gestion et d’information – SAGI (LAGON).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Objectifs et indicateurs de performance PLF 2024 -->
 
 Mode de calcul : [Nombre de volontaires stagiaires VS insérés entre la signature du primo contrat et jusqu’à 6 mois après leur fin de contrat] / [(nombre de VS RDC (hors dénonciation ou résiliation de contrat sans insertion) + VS insérés avant le terme prévu de leur contrat)
 
@@ -706,7 +692,6 @@ La comptabilisation des actes de gestion est unitaire. Chaque acte de gestion en
 Source de données :  données issues des applications informatiques de la CNMSS.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Objectifs et indicateurs de performance liens avec la Nation Programme n° 169 23 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -750,7 +735,6 @@ Mode de calcul :
 Sources des données : services départementaux, d’outre-mer et d’Afrique du Nord de l’ONaCVG.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -791,7 +775,6 @@ L’objectif de performance fixé à l’Institution nationale des invalides (IN
 La population étant relativement stable, l’évolution de cet indicateur a pour origine, d’une part, la variation du nombre de journées de traitement des pensionnaires au titre de leur affectation, d’autre part, l’évolution de la prise en charge rendue nécessaire en fonction du degré de handicap des nouveaux entrants (effectif dédié au patient) qui a pesé sur la masse salariale
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Objectifs et indicateurs de performance liens avec la Nation Programme n° 169 25 -->
 
 #### INDICATEUR
 
@@ -832,7 +815,6 @@ L’évolution des cibles 2024 à 2026 provient des résultats, à la hausse, ob
 Afin de maîtriser ces augmentations, l’institution a mis en œuvre une comptabilité analytique très fine permettant de fiabiliser les données médico-économiques. Cette disposition permet de de suivre l’évolution des prestations (comme le coût de la restauration des pensionnaires) résultant de la conjoncture économique inflationniste.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -884,7 +866,6 @@ Afin de maîtriser ces augmentations, l’institution a mis en œuvre une compta
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Présentation des crédits et des dépenses fiscales liens avec la Nation Programme n° 169 27 -->
 
 <!-- tableau id=p027-t179 pages=27 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -932,7 +913,6 @@ Afin de maîtriser ces augmentations, l’institution a mis en œuvre une compta
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p028-t227 pages=28 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -985,7 +965,6 @@ Afin de maîtriser ces augmentations, l’institution a mis en œuvre une compta
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Présentation des crédits et des dépenses fiscales liens avec la Nation Programme n° 169 29 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1016,10 +995,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 31 -->
 
 ## Justification au premier euro
 
@@ -1052,7 +1029,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2024 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -1069,7 +1045,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 Le transfert sortant de 3773 € correspond au financement de l’adhésion de l’Institution nationale des invalides (INI) à l’action sociale interministérielle.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 33 -->
 
 ### Dépenses pluriannuelles
 
@@ -1101,7 +1076,6 @@ Le transfert sortant de 3773 € correspond au financement de l’adhésion de 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -1144,7 +1118,6 @@ Les principaux intervenants dans la gestion des droits liés aux pensions milita
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 35 -->
 
 #### SOUS-ACTION
 
@@ -1193,7 +1166,6 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2024 -->
 
 ###### 1) Soins médicaux gratuits
 
@@ -1246,7 +1218,6 @@ La dotation 2024 permet aussi la prise en charge de prothèses à but exclusivem
 Il s’agit des frais relatifs aux expertises médicales prescrites aux demandeurs dans le cadre de l’instruction des demandes de pensions militaires d’invalidité. Les dépenses comprennent, outre l’expertise médicale elle-même, les frais de déplacement ou de transport du demandeur pour se rendre à la consultation et les examens complémentaires prescrits lors de l’expertise.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 37 -->
 
 Pour 2024, la dotation correspondant aux expertises en métropole, en Afrique du Nord et à l’étranger est portée à 1,4 M€ contre 1 M€ inscrit en LFI 2023.
 
@@ -1283,7 +1254,6 @@ L’article 21 de la loi de programmation militaire 2024-2030 fait évoluer le c
 Ainsi, en sus de la pension et sans avoir à démontrer une faute de l’État, les militaires concernés auront droit au versement d’une indemnité pour compenser l’éventuelle insuffisance de la pension à couvrir les préjudices de perte de revenus et d’incidence professionnelle, de déficit fonctionnel et de frais d’assistance par une tierce personne. La mesure permet ainsi d’améliorer les garanties offertes aux militaires dans le cadre de leurs missions opérationnelles (en prévoyant, pour ces activités spécifiquement militaires, un régime en apparence plus favorable que celui applicable aux agents civils mais qui vient en réalité compenser les inconvénients que peut induire le calcul forfaitaire du déficit fonctionnel permanent et du recours à la tierce personne, propre aux militaires). Cette mesure a également pour effet de ne plus contraindre le militaire blessé à devoir rechercher une faute de sa hiérarchie dans la préparation ou le déroulement d’une opération de combat pour pouvoir espérer obtenir une réparation intégrale de ses préjudices subis.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2024 -->
 
 Le PLF 2024 consacre 2 M € de crédits à ce dispositif.
 
@@ -1326,7 +1296,6 @@ Pas de mesure nouvelle au titre des anciens combattants.
 La dotation augmente de 1 M€ par rapport à la LFI 2023 (0,7 M€), pour s’établir à 1,7 M€. En effet, après une consommation en forte diminution en 2020 et maintenue à un faible niveau en 2021, la facture 2023 (voyages effectués en 2022) est en hausse par rapport aux prévisions initiales. Cette augmentation est liée au contexte sanitaire revenu à la normale.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 39 -->
 
 #### SOUS-ACTION
 
@@ -1378,7 +1347,6 @@ Dans un contexte de décroissance constante des effectifs (3 784 au 31 décembr
 La sous-action 24 recouvre les dépenses relatives au paiement des pensions militaires d’invalidité des victimes de guerre (PMIVG). Ces crédits sont versés au CAS « Pensions » dont le programme 743 assure le règlement des PMI (centres régionaux des pensions et centre de la trésorerie générale pour l’étranger). Le PLF 2024 est construit en se basant sur l’hypothèse d’un point PMI à 15,65 € au 1er janvier 2024.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2024 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -1425,7 +1393,6 @@ Cette sous-action finance les subventions et dotations allouées à l’Institut
 Pour 2024, la subvention pour charges de service public (SCSP) en T3 de l’INI est portée de 13,71 M€ en LFI 2023 à 14,36 M€ au PAP 2024. Cette augmentation de 0,65 M€ s’explique essentiellement par les surcoûts constatés sur l’électricité et la restauration. La SCSP tient compte d’un transfert de 3 773 € à la DGAFP pour financer l’action sociale interministérielle au bénéfice de l’établissement.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 41 -->
 
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -1474,7 +1441,6 @@ En 2024, la subvention pour charge d’investissement (SCI) en T5 de l’établi
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p042-t175 pages=42 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1519,7 +1485,6 @@ Pas de mesure nouvelle.
 La dotation 2024, fixée à 194,96 M€, est en diminution de 16,46 M€ par rapport à la LFI 2023 (211,41 M€). Elle tient compte de la diminution prévisionnelle du nombre de bénéficiaires.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 43 -->
 
 <!-- tableau id=p043-t124 pages=43 -->
 - **Titre** : Évolution des effectifs et des crédits consacrés aux majorations des rentes mutualistes des anciens combattants et victimes de guerre
@@ -1558,7 +1523,6 @@ Cette sous-action regroupe les subventions de fonctionnement versées à des ass
 La hausse des crédits 2024 (+50 k€) permet le financement de la contribution du ministère à la fondation pour la mémoire de l’esclavage.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -1585,7 +1549,6 @@ Cette sous-action retrace le montant de la subvention d’action sociale versée
 La dotation est maintenue au niveau de 2023.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 45 -->
 
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -1618,7 +1581,6 @@ La création de 4 emplois supplémentaires est financée à hauteur de 0,55 M�
 Le montant de la SCSP (62,56 M€) est en hausse de 2,4 M€ par rapport à 2023 (60,2 M€).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -1664,7 +1626,6 @@ Le ratio est impacté par la mesure technique décrite plus haut.
 (1) Les crédits consommés correspondent à la dépense enregistrée sur le programme 743 du CAS Pensions. (2) Source : ministère de l’économie, des finances et de l’industrie/service des retraites de l’État. (3) Ce ratio est obtenu en divisant les crédits par les effectifs moyens de l’année [(effectif au 31/12/N-1 + effectif au 31/12/N) / 2]. (4) Consommation et effectifs prévisionnels
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 47 -->
 
 <!-- tableau id=p047-t127 pages=47 -->
 - **Titre** : Synthèse ACTION 03
@@ -1721,7 +1682,6 @@ Le ratio est impacté par la mesure technique décrite plus haut.
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p048-t157 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1766,7 +1726,6 @@ La décision du Gouvernement d’étendre la liste des structures pouvant donner
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 49 -->
 
 ###### L’allocation de reconnaissance et l’allocation viagère :
 
@@ -1804,7 +1763,6 @@ Le service militaire volontaire (SMV), service à compétence nationale, vise à
 Enfin, le directeur du service national et de la jeunesse est le président de la commission « Armées jeunesse » (CAJ), dont le secrétariat général et le soutien relèvent de la DSNJ.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p050-t142 pages=50 -->
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
@@ -1841,7 +1799,6 @@ Les crédits de l’OB « Organisation, conduite et prestations JDC » s’él
 Les crédits de l’OB « Autres actions en faveur de la jeunesse » s’élèvent à 0,84 M€ en AE et CP. Ces crédits ont vocation à financer le soutien à la politique en faveur de la jeunesse, et des dispositifs afférents, et les actions mises en œuvre par le secrétariat général de la commission armées-jeunesse (CAJ). Enfin, ces crédits permettent le recrutement de volontaires du service civique et de stagiaires, conformément à la politique du MinArm en faveur des jeunes.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 51 -->
 
 <!-- tableau id=p051-t183 pages=51 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -1885,7 +1842,6 @@ Depuis 2021, le fonds de concours dédié aux subventions de la formation profes
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p052-t164 pages=52 -->
 - **Titre** : SYNTHÈSE ACTION 08
@@ -1914,7 +1870,6 @@ Depuis 2021, le fonds de concours dédié aux subventions de la formation profes
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 53 -->
 
 #### ACTION (2,3 %)
 
@@ -1959,7 +1914,6 @@ La politique de mémoire est conçue et conduite par la direction de la mémoire
 À partir de 2024, la subvention pour charges de service public du Conseil national des communes « Compagnon de la libération (CNCCL) est déplacée de l’action 3 vers l’action 9 « Politique de mémoire ».
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2024 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -1999,7 +1953,6 @@ Le budget de la politique de mémoire permettra également de poursuivre le prog
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 55 -->
 
 ##### Actions de mémoire
 
@@ -2046,7 +1999,6 @@ Le budget des subventions et transferts s’élève à 3,52 M€ (2,40 M€ en
 - 0,15 M€ permettront d’apporter un soutien financier exceptionnel aux projets de l’EPCC du Mémorial de Verdun qui rencontre des difficultés de ressources suite aux pertes occasionnées lors de la crise sanitaire ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2024 -->
 
 - 0,10 M€ permettront de piloter une nouvelle commission de subventions dans le cadre du développement de l’enseignement de défense où seront présentés des projets pédagogiques exceptionnels durables et pérennes. Les projets de fin d’étude, dits « chef d’œuvre », réalisés par les classes des lycées professionnels sont particulièrement visés.
 
@@ -2094,7 +2046,6 @@ L’enveloppe dédiée au développement des partenariats avec les territoires d
 A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par opération budgétaire est la suivante : 75 000 € en fonds de concours de la Belgique pour l’entretien des sépultures de guerre.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 57 -->
 
 <!-- tableau id=p057-t148 pages=57 -->
 - **Titre** : Prévisions de crédits PLF (€)
@@ -2149,7 +2100,6 @@ Cette sous-action retrace les crédits versés à l’Ordre de la Libération, C
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2189,7 +2139,6 @@ Cette sous-action retrace les crédits versés à l’Ordre de la Libération, C
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 59 -->
 
 <!-- tableau id=p059-t140 pages=59 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2209,7 +2158,6 @@ Cette sous-action retrace les crédits versés à l’Ordre de la Libération, C
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Opérateurs PLF 2024 -->
 
 ## Opérateurs
 
@@ -2250,7 +2198,6 @@ En qualité de représentants des armées d’appartenance des unités combattan
 - le chef d’état-major de l’armée de l’air et de l’espace ou son représentant.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Opérateurs liens avec la Nation Programme n° 169 61 -->
 
 En qualité de représentants d’associations œuvrant dans le domaine de la mémoire et de l’histoire de la Résistance et de la Libération :
 
@@ -2300,7 +2247,6 @@ La maquette du programme 169 évolue afin de mieux refléter la diversité de se
 Le plafond d’emploi reste inchangé.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Opérateurs PLF 2024 -->
 
 #### OPÉRATEUR INI - Institution nationale des Invalides
 
@@ -2341,7 +2287,6 @@ De manière générale, l’année 2024 constitue une étape importante de la d�
 Le COP prévoit en 2024 la montée en puissance progressive du pôle inter-établissement, qui associe les hôpitaux d’instruction des armées Bégin, Percy et l’INI, au sein duquel est organisé, pour la blessure psychique et psychique, le parcours de soins et de réhabilitation post-traumatique du blessé de guerre. L’année 2024 sera principalement marquée par la poursuite du déploiement de la nouvelle activité de réhabilitation psychique, en hospitalisation de jour, des blessés victimes de stress post-traumatique.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Opérateurs liens avec la Nation Programme n° 169 63 -->
 
 Enjeu majeur du COP, l’année 2024 verra se poursuivre l’opération du schéma directeur d’infrastructure (SDI) avec comme jalon, dans le dernier trimestre, la livraison de la dernière phase de la tranche ferme des travaux. Cette échéance mettra à disposition le bâtiment Sud dédié à l’activité de réhabilitation psychique en hospitalisation conventionnelle, en hospitalisation de jour et en soins externes autour de plateaux techniques dédiés. À l’issue l’opération se poursuivra par la réalisation des travaux de la tranche optionnelle (bâtiment central), qui a été affermie en 2022.
 
@@ -2370,7 +2315,6 @@ Quant à la subvention pour charges d’investissement (SCI), le montant inscrit
 Par ailleurs, des travaux permettant de rénover les menuiseries extérieures afin de pallier les nuisances sonores provoquées par le spectacle AURA organisé sur le site des Invalides seront financés par le programme 212 « Soutien de la politique de la défense » dans le cadre de la programmation des travaux d’infrastructures (4 M€ d’AE).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Opérateurs PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2416,7 +2360,6 @@ Axe 5 : Poursuivre la modernisation de l’Office
 Afin de s’assurer de la bonne mise en œuvre du contrat d’objectifs et de performance 2020-2025, 20 indicateurs et 26 engagements répartis dans 5 axes différents ont été retenus.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Opérateurs liens avec la Nation Programme n° 169 65 -->
 
 Concernant plus particulièrement les 20 indicateurs, 18 d’entre eux avaient une cible en 2021. Il en résulte pour cette année que :
 
@@ -2472,7 +2415,6 @@ En 2024, en plus de ses missions traditionnelles, l’ONaCVG devra répondre à 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Opérateurs PLF 2024 -->
 
 En 2023, une réserve est appliquée sur :
 
@@ -2512,7 +2454,6 @@ Le plafond d’emplois de l’ONaCVG augmente de +4 ETPT afin de lui permettre 
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2539,7 +2480,6 @@ Aux termes des décrets mis en œuvre au sein du programme, les décisions accor
 ##### INDICATEUR 1.1 : Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Indemnisation des victimes des persécutions antisémites et des actes de Objectifs et indicateurs de performance barbarie pendant la seconde guerre mondiale Programme n° 158 69 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2575,7 +2515,6 @@ Sources des données : les données sont issues de la direction des services ad
 Ne sont pas pris en compte les dossiers rendus complexes par des procédures notariales ou juridictionnelles pour lesquels les délais sont importants et non maîtrisables. Ces dossiers représentent 5 % de l’ensemble des dossiers donnant lieu à paiement.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Objectifs et indicateurs de performance PLF 2024 -->
 
 Modalités de calcul : le délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations après émission de la recommandation est la somme des trois délais suivants :
 
@@ -2608,7 +2547,6 @@ Ainsi, les délais moyens constatés ont diminué grâce aux efforts conjoints d
 Toutes ces raisons expliquent les résultats observés, ainsi que leur report en prévision 2024 puis en cible 2025 pour s’inscrire dans la stabilité.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Indemnisation des victimes des persécutions antisémites et des actes de Présentation des crédits et des dépenses fiscales barbarie pendant la seconde guerre mondiale Programme n° 158 71 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2649,7 +2587,6 @@ Toutes ces raisons expliquent les résultats observés, ainsi que leur report en
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p072-t227 pages=72 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -2700,7 +2637,6 @@ Toutes ces raisons expliquent les résultats observés, ainsi que leur report en
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Indemnisation des victimes des persécutions antisémites et des actes de Présentation des crédits et des dépenses fiscales barbarie pendant la seconde guerre mondiale Programme n° 158 73 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2727,7 +2663,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -2754,7 +2689,6 @@ Afin d’améliorer la lisibilité de l’utilisation des crédits du programme,
 L’action 02 correspond au dispositif du décret n° 2004-751 du 27 juillet 2004 instituant une aide financière en reconnaissance des souffrances endurées par les orphelins dont les parents ont été victimes d’actes de barbarie durant la Seconde Guerre mondiale.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 75 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -2791,7 +2725,6 @@ Le plafond d’emplois du programme est de 17 ETPT pour 2024, en baisse de 2 E
 Un schéma d’emplois de +1 ETP est prévu en 2024, suite à la promulgation le 22 juillet 2023 de la loi relative à la restitution des biens culturels ayant fait l’objet de spoliations dans le contexte des persécutions antisémites perpétrées entre 1933 et 1945.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLF 2024 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2851,7 +2784,6 @@ Les 3 postes à l’étranger correspondent à l’antenne de la CIVS à Berlin.
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 77 -->
 
 <!-- tableau id=p077-t295 pages=77 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2895,7 +2827,6 @@ La ligne « Autres » de la rubrique « Rebasage de dépenses au profil atypi
 Il est prévu au titre des mesures générales 3 882 € pour le financement de l’impact de la revalorisation du point d’indice de la fonction publique.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLF 2024 -->
 
 L’impact du GVT positif correspond à 0,3 % de la masse salariale hCAS.
 
@@ -2920,7 +2851,6 @@ Les mesures catégorielles prévues en 2024 pour la CIVS, pour un montant de 5 
 L’action sociale du programme 158 (hors titre 2) est prise en charge par l’action 10 « Soutien » du programme 129 « Coordination du travail gouvernemental ».
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 79 -->
 
 ### Dépenses pluriannuelles
 
@@ -2960,7 +2890,6 @@ La Commission pour l’indemnisation des victimes de spoliations (CIVS) a engag�
 Le reste des crédits de paiement (86,7 M€) couvre en quasi-totalité les dépenses de guichet et ne donne donc pas à lieu à engagement préalable.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -2998,7 +2927,6 @@ Cette action recouvre les dispositifs mis en place par les décrets de 1999 et 2
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 81 -->
 
 #### SOUS-ACTION
 
@@ -3029,7 +2957,6 @@ Culture par le décret n° 2018-829 du 1er octobre 2018. Le but est de facilite
 Le montant des crédits prévus au titre des spoliations s’élève à 9 M€ en 2024.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -3063,7 +2990,6 @@ Les montants demandés sont en légère diminution par rapport aux crédits fix�
 Cette action concerne la mise en œuvre du décret n° 2004-751 du 27 juillet 2004 modifié qui prévoit une aide financière en reconnaissance des souffrances endurées par les orphelins dont les parents ont été victimes d’actes de barbarie durant la Seconde Guerre mondiale. Ce dispositif prévoit l’indemnisation de toute personne dont le père ou la mère, de nationalité française ou étrangère, a été déporté, à partir du territoire national, durant l’Occupation dans les conditions prévues aux articles L. 272 et L. 286 du code des pensions militaires d’invalidité et des victimes de la guerre.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 83 -->
 
 Le bénéfice de cette indemnisation est également ouvert aux personnes mineures de moins de vingt-et-un ans au moment des faits dont le père ou la mère, de nationalité française, a été exécuté durant l’Occupation dans les circonstances définies aux articles L. 274 et L. 290 du code des pensions militaires d’invalidité et des victimes de la guerre.
 
@@ -3096,7 +3022,6 @@ Les prévisions pour 2024, à dispositif réglementaire constant, sur la base de
 Les montants demandés sont en légère diminution par rapport aux crédits fixés en loi de finances initiale pour 2023, le nombre de crédirentiers et de décisions nouvelles diminuant. Néanmoins, de nouvelles demandes continuent d’être déposées. En parallèle, le montant des rentes est revalorisé de 2,5 % chaque année depuis le 1er janvier 2009 conformément au décret n° 2009-1003 du 24 août 2009. Le montant de la rente mensuelle pour l’année 2024 s’élève ainsi à 678,94 € par crédirentier.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

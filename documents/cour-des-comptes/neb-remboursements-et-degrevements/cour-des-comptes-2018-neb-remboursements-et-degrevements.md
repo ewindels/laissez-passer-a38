@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ### Remboursements et dégrèvements
 
@@ -67,7 +66,6 @@ errata: []
 Source : extractions Chorus
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 3 -->
 
 # SYNTHESE
 
@@ -84,7 +82,6 @@ L’exécution 2018 est significativement supérieure à la budgétisation en LF
 Les dégrèvements et restitutions d’IS (contentieux) sont plus élevés que prévu, s’établissant à 3,2 Md€ contre une prévision de 0,8 Md€, soit un écart de 2,4 Md€. Cette situation résulte d’importants contentieux unitaires à l’IS, non anticipés par l’administration. Ces derniers s’établissent depuis 2017 à un niveau élevé par rapport à leur niveau historique, sans que les raisons de cette évolution ne soient à ce stade identifiées par l’administration. Cette évolution doit faire l’objet d’analyses complémentaires. Elle a une incidence significative sur le déficit budgétaire. La Cour formule une recommandation en ce sens. Les contentieux à l’IR sont également plutôt élevés par rapport à leur niveau historique.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Les R&D liés à la mécanique de l’impôt sont plus dynamiques que prévu en 2018, en particulier les remboursements d’excédents d’IS (+ 1,4 Md€ par rapport à la prévision) et de crédits de TVA (+ 1,1 Md€ par rapport à la prévision). Ces sur-exécutions sont à relier à l’environnement macroéconomique moins favorable que prévu (bénéfice fiscal de 4,3 % au lieu de 4,8 % prévu) et aux comportements des entreprises, dont les déterminants ne sont que partiellement expliqués.
 
@@ -101,7 +98,6 @@ Les R&D d’impôts d’État connaissent une hausse de 10 Md€ qui s’expliqu
 Les R&D d’impôts locaux augmentent de 3 Md€ par rapport à 2017, soit une hausse de 24 %. Cette hausse s’explique par le dégrèvement de taxe d’habitation pour les ménages, dont la première tranche à hauteur de 30 % était prévue en LFI pour 2018. Par ailleurs, les R&D de taxes foncières s’établissent comme en 2017 à un niveau élevé, poursuivant la hausse entamée en 2015, sous l’effet de la hausse des dépenses de contentieux et gracieux alors même que l’administration anticipait un retour à la normale en 2018. Cette situation résulte des difficultés de mise à jour du fichier immobilier rencontrées par les services de publicité foncière, qui ne parviennent pas à faire face au dynamisme des transactions immobilières.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 5 -->
 
 ###### Un dépassement des crédits évaluatifs prévus
 
@@ -126,7 +122,6 @@ La Cour a de longue date critiqué la présentation de la mission Remboursements
 -les remboursements et dégrèvements relevant de la mécanique de l’impôt et des crédits d’impôts qui sont dépourvus de sens économique (s’agissant seulement des parties restituées et non imputées) devraient être comptabilisés directement en déduction des recettes fiscales brutes et non au sein de la mission ;
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 -la nomenclature du programme 201 qui retrace les remboursements et dégrèvements d’impôts locaux par impôt devrait être améliorée pour présenter une analyse plus fine des remboursements et dégrèvements d’impôts locaux que celle qui prévaut actuellement ; - les remboursements et dégrèvements d’impôts locaux qui constituent de vraies dépenses pour l’État, devaient figurer en dépenses et non en atténuation de recettes brutes ; - les ANV devraient être davantage analysées dans les PAP ou les RAP
 
@@ -139,7 +134,6 @@ La Cour reconduit également sa recommandation en faveur d’une meilleure infor
 La Cour formule quatre recommandations au titre de la gestion 2018 dont une est nouvelle et trois sont reconduites.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 7 -->
 
 # Recommandations
 
@@ -152,7 +146,6 @@ Recommandation n° 3 :  Retracer dans le PAP et dans le RAP les admissions en no
 Recommandation n° 4 : Modifier la présentation du tableau d’équilibre des ressources et des dépenses dans les lois de finances en déduisant des recettes fiscales brutes de l’État les seuls remboursements et dégrèvements relatifs à des impôts d’État pour la détermination des recettes fiscales nettes (recommandation reconduite)
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ### Sommaire
 
@@ -175,7 +168,6 @@ Introduction ...................................................................
 4.1 Le suivi des recommandations formulées au titre de la gestion 2017 ...................................................................................... 42 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2018 ......................................................................... 45
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 9 -->
 
 ### Introduction
 
@@ -192,7 +184,6 @@ Les raisons pour lesquelles l’État peut être amené à restituer des sommes 
 -des raisons liées à la mécanique de l’impôt : les sommes payées au titre d’acomptes provisoires dépassent l’impôt dû (impôt sur les sociétés) ; le mécanisme de gestion de la TVA (les entreprises reversent à l’État la différence entre la TVA collectée et la TVA déductible) place certaines entreprises en situation créditrice vis-à-vis de l’État ; - des raisons liées aux politiques publiques : le contribuable bénéficie d’un crédit d’impôt qui dépasse l’impôt qu’il doit payer ; il bénéficie du remboursement d’un impôt ou d’une taxe (remboursement de TICPE aux chauffeurs de taxis…) ; - des raisons liées à la gestion de l’impôt : corrections apportées au calcul initial de l’impôt à l’avantage du contribuable (suite d’une erreur matérielle ou d’une contestation par exemple) ; remboursements de sommes à la suite d’une décision judiciaire, éventuellement accompagnés du paiement d’intérêts moratoires ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 reversements d’impôts perçus, dans le cadre de conventions fiscales avec des pays étrangers.
 
@@ -211,14 +202,12 @@ Le montant des remboursements et dégrèvements (R&D) est affecté par un grand 
 Les prévisions sont donc difficiles à réaliser. En général, les services du ministère des finances prévoient directement les recettes fiscales nettes des remboursements et dégrèvements (TVA nette, IS net en particulier) puis, pour les documents budgétaires, décomposent leurs estimations en une prévision des recettes fiscales brutes et une évaluation des R&D. Par ailleurs, les remboursements et dégrèvements sont des dépenses qui, pour l’essentiel, s’imposent à l’État et ne sont donc pas pilotables en cours de gestion. C’est le cas notamment des remboursements de crédits de TVA, des régularisations de trop-versés d’impôt, des restitutions de crédits d’impôt, des décisions de justice.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 11 -->
 
 En conséquence de la difficulté de prévoir les dépenses et de les piloter en cours de gestion, les crédits de la mission Remboursements et dégrèvements sont des crédits évaluatifs (article 10 de la LOLF du 1er août 2001). En cours d’année, les plafonds de crédits des deux programmes peuvent être ajustés, parfois significativement, à l’occasion des lois de finances rectificatives, en fonction des dépenses constatées.
 
 Les remboursements et dégrèvements ont augmenté sur longue période, de 69,4 Md€ en 2005 à 125,7 Md€ en 2018. Sur cette période, ils ont connu une forte croissance depuis 2005 avec un pic en 2009, une phase de décrue jusqu’en 2013, et évoluent de nouveau à la hausse depuis. Ils s’établissent en 2018 à 5,3 % du PIB.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -247,7 +236,6 @@ Le PLF pour 2018 s’appuyait sur une prévision de dépense supérieure de plus
 Les R&D d’impôts d’État devaient augmenter de 3,2 Md€ sous l’effet conjugué d’une évolution spontanée négative et de mesures antérieures coûteuses, en particulier la montée en charge du CICE et l’augmentation de son taux de 6 à 7 % pour l’année 2017 (+ 4,5 Md€)
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 13 -->
 
 d’une part et l’extension du crédit d’impôt pour l’emploi de salariés à domicile (+ 1,0 Md€)1 d’autre part.
 
@@ -268,7 +256,6 @@ En définitive, les crédits prévus en LFI pour 2018 sont supérieurs de 11,1 M
 [^1]: 1 La loi de finances pour 2017 élargit à tous les contribuables le bénéfice du crédit d’impôt pour l’emploi d’un salarié à domicile. Jusqu’alors, seuls les actifs bénéficiaient d’un crédit d’impôt, les retraités et personnes handicapées sans activité ne bénéficiant par exemple que d’une réduction d’impôt. 2 Décision QPC 2017-660 du 6 octobre 2017
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 -la prise en charge par l’État d’une première tranche de taxe d’habitation (3,0 Md€).
 
@@ -302,7 +289,6 @@ S’agissant des R&D d’impôts locaux, la LFR a légèrement ajusté à la hau
 Les R&D d’impôts d’État sont supérieurs de 5,3 Md€ à la LFI et de 1,4 Md€ à la LFR, résultat de REIS et de RCTVA plus dynamiques que prévu à relier au contexte macroéconomique et aux comportements des entreprises, de contentieux unitaires à l’IS supérieurs aux prévisions, cette hausse des dépenses n’étant que partiellement compensée par des remboursements de taxe sur les dividendes plus faibles que prévu.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 15 -->
 
 <!-- tableau id=p015-t245 pages=15 -->
 - **Titre** : Tableau n° 3 : Programmation et exécution du programme 200 (en Md€ et en %, CP)
@@ -340,7 +326,6 @@ Les R&D d’impôts d’État sont supérieurs de 5,3 Md€ à la LFI et de 1,4 
 Les remboursements d’excédents d’impôt sur les sociétés (REIS) sont supérieurs à la prévision de 1,4 Md€. Depuis 2010, l’écart entre prévision et exécution est en moyenne de 1,6 Md€, cet écart dépassant 2 Md€ certaines années. L’année 2018 n’est donc pas spécifique.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : Prévision et exécution des REIS (sous-action 200- 11-01) depuis 2010 (CP, Md€)
 
@@ -376,7 +361,6 @@ Le partage entre le montant des REIS donnant lieu à restitution et ceux s’imp
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 17 -->
 
 Les REIS résultent à la fois de l’évolution du bénéfice fiscal et d’effets de comportements des entreprises, tous deux difficiles à prévoir. Le bénéfice fiscal n’est que partiellement corrélé au PIB. Alors que l’année 2017 représente un pic de croissance (2,2 %), le bénéfice fiscal connaît une inflexion à la baisse.
 
@@ -417,7 +401,6 @@ Les comportements des entreprises sont par nature difficiles à anticiper. Celui
 Les restitutions de crédits de TVA sont légèrement supérieures à la prévision de 1,1 Md€ (soit 2 %). Cet écart n’est pas inhabituel au vu des données historiques.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : Prévision et exécution des RCTVA depuis 2010 (CP, Md€)
 
@@ -464,7 +447,6 @@ Historiquement, le taux de croissance des RCTVA est erratique.
 L’action « gestion des impôts » qui retrace notamment les dépenses de contentieux est exécutée à un niveau supérieur à la prévision : elle s’établit à 3,2 Md€ au lieu de 0,8 Md€ prévu en LFI. Cet écart est spécifique à cet exercice et au précédent. En effet, les contentieux à l’IS se sont établis à un niveau élevé en 2017 et 2018 sans être liés à des actions de série.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 19 -->
 
 ###### Graphique n° 5 : IS - dégrèvements et restitution de sommes indûment perçues (CP, Md€)
 
@@ -507,7 +489,6 @@ Recommandation n° 1 : Analyser les causes des contentieux unitaires à l’IS d
 L’administration a indiqué à la Cour qu’elle entendait procéder à une telle analyse.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 - Une exécution plus faible que prévu des dépenses de contentieux concernant les autres impôts directs (-1,8 Md€)
 
@@ -536,7 +517,6 @@ Des comparaisons internationales pourraient être utiles sur le taux choisi pour
 [^3]: 3 0,4 Md€ de droits contestés restent à traiter.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 21 -->
 
 ###### 1.1.2.2 Des R&D d’impôts locaux légèrement supérieurs à la prévision en raison de contentieux d’attribution persistants
 
@@ -559,7 +539,6 @@ La programmation initiale prévoyait un retour des contentieux et recours gracie
 En définitive, la mission est exécutée à hauteur de 125,7 Md€ au lieu de 124,6 Md€ de crédits évaluatifs prévus en LFR. L’exécution a dépassé la prévision au cours du mois de décembre, en particulier en raison des opérations enregistrées (parfois sans décaissements) sur la ligne 13 – 02 (contentieux à l’IS non anticipés).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t206 pages=22 -->
 - **Titre** : Graphique n° 6 : Programmation et exécution – synthèse pour la mission (CP, Md€)
@@ -599,14 +578,12 @@ En définitive, la mission est exécutée à hauteur de 125,7 Md€ au lieu de 1
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 23 -->
 
 Les remboursements et dégrèvements correspondant à des droits des contribuables sont des dépenses obligatoires, auxquelles l’État ne peut se soustraire. La nature évaluative des crédits est donc nécessaire. Le montant de crédits évaluatifs peut être dépassé en exécution pour les R&D4. L’article 10 de la LOLF prévoit dans ce cas une information des commissions des finances de l’Assemblée nationale et du Sénat. Lors de l’instruction, il est apparu que cette information n’avait pas été faite. L’administration a depuis indiqué à la Cour avoir prévu d’y procéder afin de se conformer à cette disposition.
 
 [^4]: 4 L’article 10 de la LOLF dispose : « Les crédits relatifs aux charges de la dette de l'État, aux remboursements, restitutions et dégrèvements et à la mise en jeu des garanties accordées par l'État ont un caractère évaluatif. Ils sont ouverts sur des programmes distincts des programmes dotés de crédits limitatifs. Les dépenses auxquelles s'appliquent les crédits évaluatifs s'imputent, si nécessaire, au-delà des crédits ouverts. Dans cette hypothèse, le ministre chargé des finances informe les commissions de l'Assemblée nationale et du Sénat chargées des finances des motifs du dépassement et des perspectives d'exécution jusqu'à la fin de l'année. Les dépassements de crédits évaluatifs font l'objet de propositions d'ouverture de crédits dans le plus prochain projet de loi de finances afférent à l'année concernée. »
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### 1.2 Une dépense en hausse de près de 13,2 Md€ par rapport à l’exécution 2017
 
@@ -646,7 +623,6 @@ Les remboursements et dégrèvements correspondant à des droits des contribuabl
 En 2017, les R&D d’État avaient déjà connu une augmentation de plus de 9 Md€ par rapport à 2016 due aux dépenses de contentieux et au dynamisme des crédits d’impôt. En 2018, les R&D liés à la mécanique de l’impôt sont dynamiques dans un contexte macroéconomique moins favorable (+4,6 Md€ au lieu de -1,3 Md€ en 2017), ceux liés aux politiques publiques augmentent plus rapidement que l’an dernier sous l’effet des crédits d’impôts (+5,7 Md€ au lieu de +3,1 Md€ en 2017) alors que les dépenses de contentieux restent stables, à un niveau élevé.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 25 -->
 
 ###### Graphique n° 7 : Ventilation par sous-action des crédits exécutés, programme 200 (CP, Md€)
 
@@ -681,7 +657,6 @@ Les RCTVA ont été un peu plus élevés qu’en 2017 (+1,6 Md€), ces mouvemen
 Les REIS augmentent de 2,9 Md€. L’essentiel de la croissance d’une année à l’autre serait dû à la moindre croissance du bénéfice fiscal en 2017 (4,3 %) qu’en 2016 (7,7 %).  A partir d’estimations, la DGFIP donne la décomposition suivante des REIS :
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t206 pages=26 -->
 - **Titre** : Tableau n° 9 : Décomposition des remboursements d’excédents d’IS (estimation en Md€)
@@ -719,7 +694,6 @@ L’augmentation forte des R&D d’IR au titre des politiques publiques est lié
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 27 -->
 
 Les R&D d’IS au titre des politiques publiques augmentent fortement de 3,9 Md€ par rapport à 2017. Cette augmentation serait due pour 3,0 Md€ au CICE, en particulier parce que les créances 2013 et 2014 sont devenues restituables pour toutes les entreprises en 2017 et 2018.
 
@@ -752,7 +726,6 @@ Les admissions en non-valeur d’impôts d’État sont stables par rapport à 2
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Les remises de débet s’établissent, quant à elles, comme suit.
 
@@ -792,7 +765,6 @@ L’évolution principale de 2018 est l’augmentation 3,0 Md€ par rapport à 
 La TH est un impôt de rendement budgétaire. Chaque collectivité en détermine le produit chaque année et en vote les taux. Au contraire des taxes foncières, cet impôt ne frappe pas la détention d'un bien, mais il est dû à raison de son occupation. Il constitue donc une charge supplémentaire liée au logement pour les ménages. N'en sont exonérés que les contribuables les plus modestes, et en fonction de critères tels que l'âge. Des dispositifs de plafonnement existent également.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 29 -->
 
 La TH présente d’importantes disparités géographiques, en raison de l’ancienneté de ses bases et de la variété des taux pratiqués localement.
 
@@ -811,7 +783,6 @@ Comme annoncé, à compter de 2018, les restitutions de CVAE ne sont plus compta
 Les R&D de taxes foncières restent à un niveau élevé (cf. 1.3.2). L’administration a indiqué à la Cour avoir adapté son système d’information de manière à rendre plus rapide la mise à jour des fichiers fonciers à la suite des mutations et réduire ainsi le nombre de contentieux d’attribution.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t245 pages=30 -->
 - **Titre** : Tableau n° 14 : Évolution des dépenses relatives à l'action n°2 du programme 201 "Taxes foncières" (M€)
@@ -844,7 +815,6 @@ Les admissions en non-valeur d’impôts locaux sont en hausse après deux anné
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 31 -->
 
 ## 2 AUTRES ELEMENTS EN VUE DE L’EVALUATION BUDGETAIRE D’ENSEMBLE
 
@@ -885,7 +855,6 @@ Les dépenses au titre de l’action « Mécanique de l’impôt » varient selo
 L’action « Politiques publiques » évolue en fonction des mesures de dépenses fiscales mais elle évoluera fortement en 2019 sous l’effet du prélèvement à la source. Les grandes étapes de son évolution de 2008 à 2018 sont la suppression de la prime pour l’emploi qui n’engendre plus de dépenses à partir de 2016 et la création du CICE avec des dépenses à compter de 2014.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : Exécution de l’action « Politiques publiques »
 
@@ -918,7 +887,6 @@ Source : documentation budgétaire
 Les dépenses de l’action « Gestion des impôts d’État » ont connu une forte augmentation à partir de 2012 puis une deuxième augmentation à partir de 2017.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 33 -->
 
 ###### Graphique n° 10 : Exécution de l’action « Gestion des impôts d’État » (2008-2018) en Md€
 
@@ -969,7 +937,6 @@ L’augmentation des dépenses à compter de 2017 résulte de l’augmentation f
 En définitive, sur longue période, les R&D d’État connaissent des évolutions erratiques s’agissant de la mécanique de l’impôt. Ils traduisent les effets mécaniques des politiques d’allègement d’impôt sur les entreprises au travers du CIR et du CICE et dans une moindre mesure sur les ménages. Ils traduisent enfin l’augmentation des contentieux fiscaux sur la période récente.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ##### 2.1.2 Des R&D d’impôts locaux qui repartent à la hausse
 
@@ -1002,7 +969,6 @@ L’analyse de la soutenabilité de la mission Remboursements et dégrèvements 
 Les crédits de la mission vont augmenter en 2019. La LFI pour 2019 prévoit une dépense à hauteur de 135,9 Md€ après 125,7 Md€ en 5 Voir la note d’analyse de l’exécution budgétaire des recettes fiscales
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 35 -->
 
 2018, les R&D relatifs aux impôts d’État devant s’élever à 116,0 Md€ soit une hausse de 5,5 % et ceux relatifs aux impôts locaux à près de 20 Md€ soit une hausse de 26,4 %.
 
@@ -1031,7 +997,6 @@ L’action « Politique publique » porte l’essentiel du coût du PAS, de 11,2
 -La nouvelle sous-action « acomptes de crédits et de réductions d’impôts » est dotée de 5,5 Md€ en PLF 2019 : elle comptabilise la dépense correspondant au versement de l’acompte des crédits ou réductions d’impôt concernant l’emploi d’un salarié à domicile, la garde d’enfant de moins de 6 ans, la dépendance, l’investissement locatif, les dons aux œuvres, personnes en difficulté et cotisations syndicales. L’acompte correspond à 60 % des crédits et réductions d’impôts acquis au titre des dépenses engagées en 2017. - La sous-action IR existante augmenterait de 5,6 Md€ :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 o elle augmenterait de 6,9 Md€ sous l’effet du crédit d’impôt exceptionnel de modernisation du recouvrement (CIMR) qui vient annuler l’IR brut du au titre des revenus non exceptionnels de 2018. Ce dispositif permet de maintenir les crédits et réductions d’impôts 2018 et ce faisant l’effet d’incitation des dépenses fiscales6 ; o elle diminuerait de 1,3 Md€ sous l’effet de moindres restitutions de crédits d’impôts. En effet, lors de la liquidation de l'impôt, le montant de crédit d'impôt perçu le 15 janvier 2019 vient augmenter le montant d'IR dû et ainsi augmenter la capacité d'imputation des réductions et des crédits d'impôts, ce qui diminue de fait le niveau des restitutions.
 
@@ -1048,7 +1013,6 @@ En 2019, les montants prévus au titre des contentieux fiscaux de série s’él
 [^6]: 6 Ainsi, un ménage employant un salarié à domicile en 2018 seulement et non en 2017 et 2019 bénéficiera bien d’un avantage fiscal à ce titre, ce qui n’aurait pas été le cas, en cas d’annulation pure et simple de l’IR au titre des revenus 2018.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 37 -->
 
 Les dépenses liées au contentieux précompte mobilier devraient en revanche augmenter en 2019. Le nouveau contentieux de série lié à la CSPE, que la Cour avait identifié en 2018 comme un risque potentiel, devrait conduire à des dépenses de 0,1 Md€ en 2019.
 
@@ -1076,7 +1040,6 @@ Après avoir été augmenté à 7 % en 2017, le taux du CICE est ramené en 2018
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### 2.3 Trois indicateurs de performance atteints sur quatre
 
@@ -1091,7 +1054,6 @@ L’indicateur 1.3 « Taux de réclamations contentieuses en matière d’IR et 
 Enfin, le seul indicateur du programme 201, le « Taux net de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux », couvre environ 40 % du contentieux traité. Il est en baisse, à 97,1 % en 2018 contre 98,19 % en 2017, mais demeure supérieur à la cible pour 2018, fixée à 95,5 %.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 39 -->
 
 <!-- tableau id=p039-t206 pages=39 -->
 - **Titre** : Tableau n° 18 : Suivi des indicateurs de performance de la mission « Remboursements et dégrèvements »
@@ -1108,7 +1070,6 @@ Enfin, le seul indicateur du programme 201, le « Taux net de réclamations cont
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ## 3 UNE PRESENTATION BUDGETAIRE QUI DOIT ETRE AMELIOREE
 
@@ -1133,7 +1094,6 @@ Dès 2010, la Cour a recommandé que l’administration aligne la nomenclature d
 Certaines « dépenses » de la mission Remboursements et dégrèvements ne correspondent pas à des décaissements. Dans certaines situations (admission en non-valeur, remise de débet, dation en paiement),
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 41 -->
 
 « l’apurement comptable » de la créance nécessite l’enregistrement d’une recette comme si la créance était recouvrée. Pour ne pas déséquilibrer le budget de l’État, cette recette « artificielle » est compensée par l’enregistrement d’une dépense, tout aussi artificielle, dans la mission Remboursements et dégrèvements.
 
@@ -1150,7 +1110,6 @@ Les remboursements et dégrèvements d’impôts locaux constituent de vraies d�
 En effet, seuls des encaissements au titre des impôts d’État sont enregistrés dans les recettes fiscales brutes de l’État. Il n’y a donc pas de logique à en déduire des remboursements et dégrèvements qui portent sur d’autres impôts, en l’occurrence les impôts locaux. Les dégrèvements d’impôts locaux s’apparentent au contraire à des dépenses de transferts de l’État au profit des collectivités locales.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ## 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -1167,7 +1126,6 @@ L’administration n’a pas mis en œuvre cette recommandation en indiquant que
 En revanche, l’administration a mis en œuvre une recommandation antérieure de la Cour qui contestait l’enregistrement, en dépenses de la mission Remboursements et dégrèvements, des restitutions de cotisation sur la valeur ajoutée des entreprises (CVAE) opérées lorsque les acomptes versés par une entreprise sont supérieurs au montant de cotisation finalement dû. Ces restitutions devaient, selon la Cour, s’imputer sur le compte d’avance aux collectivités territoriales, bénéficiaire des acomptes. Ainsi, la DGFIP a procédé au transfert des restitutions de CVAE du programme 201 « Remboursements et dégrèvements d’impôts locaux » vers le programme 833 (en moindre recettes du CAV), en opération d’inventaire, pour un montant de -0,7 Md€. Cette mesure, qui diminue les R&D, n’est pas classée en mesure de périmètre car la mission R&D n’est pas dans le périmètre de la norme de dépense pilotable de l’État.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 43 -->
 
 Recommandation n° 2 : modifier la présentation du tableau d’équilibre des ressources et des dépenses dans les lois de finances en déduisant des recettes fiscales brutes de l’État les seuls remboursements et dégrèvements relatifs à des impôts d’État pour la détermination des recettes fiscales nettes (recommandation reconduite).
 
@@ -1184,7 +1142,6 @@ Enfin, l’administration souligne que les R&D locaux traduisent aussi la simple
 En outre, l’administration avance que les normes comptables (SEC 2010) imposent d’imputer les R&D comme des moindres recettes et non comme des dépenses. La comptabilité nationale prévoit que « le montant des impôts (…) est diminué des remboursements d’impôts effectués par les administrations publiques dans le cadre de leur politique économique et des restitutions d’impôts en cas de perception indue ». La comptabilité nationale présente une vision consolidée des finances publiques englobant l’ensemble des administrations publiques, dont l’État et les collectivités locales. Les transferts entre l’État et les collectivités locales sont neutralisés. L’argument n’est donc pas recevable en l’espèce.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Le rattachement des R&D d’impôts locaux aux recettes pose une difficulté de fond pour la bonne gestion des finances publiques. Il participe, comme d’autres éléments, à masquer la lisibilité de la dépense de l’État, en qualifiant de moindre recette ce qui est en fait une vraie dépense de l’État.
 
@@ -1205,7 +1162,6 @@ Recommandation n° 4 : retracer dans le PAP et dans le RAP les admissions en non
 L’administration a transmis en réponse à la Cour un tableau, joint en annexe. Des informations plus détaillées sur les ANV devraient être transmises au Parlement compte tenu de l’importance des pertes de recettes qui y sont associées. Le PAP et le RAP constituent des documents de synthèse, actuellement succincts concernant les R&D7, pourraient être utilement enrichis de cette analyse. La recommandation est reconduite.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 45 -->
 
 Cette recommandation avait fait l’objet d’une mention dans le référé du Premier président de la Cour des comptes du 19 juillet 2017, adressé au ministre de l’action et des comptes publics, relatif aux 50 recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances.
 
@@ -1224,7 +1180,6 @@ Recommandation n° 4 : Modifier la présentation du tableau d’équilibre des r
 [^7]: 7 42 pages pour le PAP 2019 et 51 pages pour le RAP 2017
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1261,7 +1216,6 @@ MISSION REMBOURSEMENTS ET DEGREVEMENTS
 * Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 49 -->
 
 <!-- tableau id=p049-t216 pages=49 -->
 - **Titre** : Annexe n° 3 : Montant des ANV en 2018 par catégorie d'impôts et par année de prise en charge (€)8
@@ -1286,7 +1240,6 @@ MISSION REMBOURSEMENTS ET DEGREVEMENTS
 8 Source DGFiP : application RAR (restes à recouvrer)
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t176 pages=50-51 -->
 |  |  |  |  |  |  |  |  |  |  |
@@ -1318,7 +1271,6 @@ MISSION REMBOURSEMENTS ET DEGREVEMENTS
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 51 -->
 
 <!-- tableau id=p051-t476 pages=51 -->
 - **Titre** : * Au 31 décembre 2018, il n'y a aucune admission en non-valeur pour l'impôt sur la fortune immobilière (IFI) pris en charge en 2018.

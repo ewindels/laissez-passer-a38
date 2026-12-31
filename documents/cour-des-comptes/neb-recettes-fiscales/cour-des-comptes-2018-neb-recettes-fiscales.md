@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ### Recettes fiscales de l’État
 
@@ -78,7 +77,6 @@ Taxe sur la valeur ajoutée
 Source : données direction du budget, synthèse Cour des comptes
 
 <!-- p. 3 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 3 -->
 
 # Synthèse
 
@@ -101,7 +99,6 @@ Corrigée, l’évolution spontanée des recettes fiscales nettes fléchit donc 
 [^1]: 1 Les recettes fiscales nettes se calculent par différence entre les recettes fiscales brutes et les remboursements et dégrèvements. En 2018, le montant des recettes fiscales brutes a été de 421,1 Md€ et celui des remboursements et dégrèvements de 125,7 Md€. 2 Référé de la Cour des comptes, La comptabilisation des droits de mutation au titre de l’exercice 2017, 18 octobre 2018 3 En prenant en compte les droits de mutation 2017 artificiellement rattachés à la gestion 2018, l’évolution spontanée s’établit à 16,3 Md€ (5,5 %) en 2018 au lieu de 14,3 Md€ (5,0 %) en 2017.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 L’élasticité des recettes fiscales nettes de l’État4, corrigée de l’effet de rattrapage des droits de mutation, reste élevée : elle s’établit à 1,8 en 2018 (au lieu de 2,0 en 2017)5.
 
@@ -124,7 +121,6 @@ La TICPE (part perçue par l’État) a au contraire été accrue, à hauteur de
 [^4]: 4 L’élasticité des recettes fiscales au PIB résulte du rapport entre le taux de croissance spontanée des recettes fiscales et le taux de croissance du PIB en valeur 5 Données provisoires de PIB INSEE de mars 2019 6 Mesures antérieures, nouvelles et de périmètre et de transfert
 
 <!-- p. 5 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 5 -->
 
 La première tranche de réduction de taxe d’habitation à hauteur de 30 % au profit de 80 % des ménages accroît de 3,0 Md€ les dépenses de dégrèvement à la charge de l’État, en diminuant ses recettes fiscales nettes. Selon la Cour, cette opération est une dépense de l’État et ne devrait pas être enregistrée en déduction des recettes fiscales mais en dépenses.
 
@@ -143,7 +139,6 @@ Les recettes fiscales nettes sont supérieures de +8,8 Md€ à la prévision in
 [^7]: 7 La croissance en 2018 devrait s’établir à un niveau un peu supérieur à la croissance potentielle, évaluée par l’administration à 1,25 % 8 Données de PIB INSEE de mars 2019
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 - d’une exécution des mesures antérieures, nouvelles et de périmètre et transferts révisée à la baisse (- 0,3 Md€).
 
@@ -164,7 +159,6 @@ La deuxième recommandation portait sur les prévisions de recettes et avait ét
 Si la documentation budgétaire s’est enrichie au fil du temps, la recommandation n’est mise en œuvre que de manière incomplète. Les prévisions de recettes restent seulement partiellement auditables. Les modèles de prévision n’ont pas été publiés.
 
 <!-- p. 7 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 7 -->
 
 Plus fondamentalement, les prévisions de TVA et d’IS demeurent des exercices difficiles. L’administration indique questionner régulièrement ses propres méthodes de prévision et les améliorer de manière incrémentale. L’association plus systématique de tierces parties aux processus de prévision, comme cela est fait dans d’autres pays européens, pourrait être envisagée.
 
@@ -187,7 +181,6 @@ Par ailleurs, la Cour rappelle une autre recommandation relative aux recettes fi
 Modifier la présentation du tableau d’équilibre des ressources et des dépenses dans les lois de finances en déduisant des recettes fiscales brutes de l’État les seuls remboursements et dégrèvements relatifs à des impôts d’État pour la détermination des recettes fiscales nettes.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # Recommandation
 
@@ -196,7 +189,6 @@ Recommandation n° 1 :  Dans le projet de loi de règlement, présenter de mani�
 Concernant l’année n-2, enrichir l’annexe Voies et moyens d’un tableau de synthèse par impôt présentant la décomposition de l’évolution spontanée et de l’incidence de chacune des mesures de manière exhaustive.
 
 <!-- p. 9 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 9 -->
 
 ### Sommaire
 
@@ -216,7 +208,6 @@ Concernant l’année n-2, enrichir l’annexe Voies et moyens d’un tableau de
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ### Introduction
 
@@ -235,7 +226,6 @@ En janvier 2018, la DGFiP a découvert une anomalie dans la comptabilité budgé
 [^9]: 9 Cette note analyse les recettes fiscales comptabilisées en recettes du budget général de l’État. Les recettes fiscales nettes se calculent par différence entre les recettes fiscales brutes (421,1 Md€ en 2018) et les remboursements et dégrèvements (125,7 Md€). Cette note analyse uniquement la prévision et l’exécution des recettes fiscales nettes : d’une part, elles ont plus de sens du point de vue économique que les recettes brutes et, d’autre part, les remboursements et dégrèvements font l’objet d’une note d’analyse spécifique. En revanche, elle n’examine pas la fraction des recettes fiscales qui est affectée à d’autres administrations publiques (sécurité sociale, collectivités locales). Les éventuelles modifications apportées à la répartition des recettes fiscales entre les administrations publiques sont mentionnées, lorsqu’elles concernent l’État, dans les mesures de transfert. Ces dernières concernent principalement la TVA et la TICPE.
 
 <!-- p. 11 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 11 -->
 
 Cette situation résulte d’un défaut dans le traitement administratif et informatique des dossiers de succession ou de donation, conséquence d’une réorganisation des entités locales chargées de leur enregistrement, concomitante à un changement d’outil informatique. La Cour a adressé un référé au ministre de l’action et des comptes publics le 18 octobre 2018, concluant que la conduite du changement avait été défaillante et les dispositifs d’alerte insuffisants. La Cour recommandait l’apurement rapide du stock de dossiers non traités et l’imputation définitive des droits de mutation ; l’adaptation rapide du système d’information pour permettre un enregistrement comptable automatique et en continu des droits de mutation ; la mise en place d’un dispositif commun à la DGFiP et à la direction du budget pour fiabiliser le processus de comptabilisation des recettes.
 
@@ -252,12 +242,10 @@ Le rendement des recettes fiscales nettes en exécution a été supérieur de 8,
 L’administration refuse la mise en œuvre d’une recommandation de la Cour et a partiellement mis en œuvre une recommandation formulée au titre de la gestion 2017. La Cour formule une recommandation au titre de la gestion 2018 (III).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 L’analyse par impôt en annexe détaille l’effet de l’évolution spontanée et des mesures pour chacun d’eux (Annexe).
 
 <!-- p. 13 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 13 -->
 
 ## 1 Des recettes fiscales de l’État en légère baisse par rapport à 2017
 
@@ -306,14 +294,12 @@ L’évolution des recettes fiscales nettes au cours d’une année s’analyse 
 L’évaluation du montant des mesures est à ce stade provisoire.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : Décomposition de l’écart entre les recettes fiscales nettes 2017 et 2018 (Md€)
 
 Source : direction du budget, synthèse Cour des comptes
 
 <!-- p. 15 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 15 -->
 
 #### 1.1 Une évolution spontanée restant forte à 4,5 % (+13,5 Md€)
 
@@ -350,7 +336,6 @@ Croissance spontanée des RFN (%) Croissance du PIB (%)
 Source : PLF année n+2 de 2001 à 2017 ; ministère de l’économie et des finances pour 2018. Les droits de mutation budgétairement comptabilisés en 2018 ont été rattachés à la gestion 2017.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 L’évolution spontanée fléchit en 2018 par rapport à 2017 pour l’IS, la TVA et la TICPE et augmente pour l’IR. Elle est stable pour les autres recettes fiscales.
 
@@ -399,7 +384,6 @@ TVA
 Source : documentation budgétaire jusqu’en 2017, ministère de l’économie et des finances pour 2018
 
 <!-- p. 17 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 17 -->
 
 La croissance spontanée de la TVA est un peu moins forte qu’en 2017 à 3,6 % (au lieu de 4,9 % en 2017). Elle est toutefois relativement élevée par comparaison avec les années précédentes, soutenue par la croissance des emplois taxables (3,1 % en 2018 au lieu de 3,3 % en 2017), elle-même portée par la demande privée (consommation et investissement) dynamique. Une part de la croissance de la TVA demeure, comme en 2017, inexpliquée selon les modèles actuels utilisés par l’administration.
 
@@ -424,7 +408,6 @@ L’évolution spontanée de l’IS connaît un fléchissement net de 6,4 % au l
 [^10]: 10 Corrigées de l’erreur de comptabilisation des droits de mutation 2017
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 (+1 Md€), assis sur le bénéfice fiscal 2018, ne suffit pas à infléchir cette tendance.
 
@@ -459,7 +442,6 @@ Selon les estimations de croissance actuellement disponibles11, l’élasticité
 [^11]: 11 Comptes nationaux trimestriels détaillés du 26 mars 2019 12 Non corrigée du rattachement des droits de mutation 2017 à l’exercice 2018, elle s’établirait à 2,2 en 2018 au lieu de 1,8 en 2017. 13 Données de PIB INSEE de mars 2019
 
 <!-- p. 19 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 19 -->
 
 ###### Graphique n° 6 : Élasticité des recettes fiscales nettes (2001- 2018)
 
@@ -484,7 +466,6 @@ Source : Rapport économique social et financier du PLF n+2 pour l’évolution 
 Les différentes mesures ont eu en 2018 un impact négatif sur les recettes fiscales de 16,5 Md€, montant sans équivalent depuis 2009.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : Évolution spontanée et mesures (Md€)
 
@@ -537,7 +518,6 @@ L’impact des mesures résulte pour – 7,4 Md€ de mesures antérieures à la
 Les mesures antérieures ont diminué l’IS à hauteur de -5,6 Md€ principalement en raison du CICE (-3,5 Md€) dont -1,5 Md€ liés à la hausse de son taux de 6 à 7 % pour l’année 2017, de la baisse du taux normal de l’IS (-1,2 Md€), de la réforme du régime d’acomptes mise en place en 2017 (- 0,5 Md€). Elles ont réduit les recettes d’IR à hauteur de - 1,4 Md€, principalement fait de la généralisation du crédit d’impôt pour l’emploi d’un salarié à domicile (-1,0 Md€).
 
 <!-- p. 21 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 21 -->
 
 <!-- tableau id=p021-t194 pages=21 -->
 - **Titre** : Tableau n° 4 : Principales mesures antérieures (Md€)
@@ -568,7 +548,6 @@ L’État a substitué à l’ISF un nouvel impôt sur la fortune immobilière (
 La TICPE a au contraire été accrue, à hauteur de 3,1 Md€, sous l’effet de la montée en charge de la composante carbone (+2,2 Md€) et de la poursuite de la convergence de la fiscalité du gazole et de l’essence (+1,0 Md€). Les recettes de TVA sont augmentées de 1,3 Md€ principalement sous l’effet de la hausse du taux applicable à certaines opérations dans le secteur du logement (+0,8 Md€) et de l’incidence de la trajectoire de la composante carbone pour 2018-2022, les produits énergétiques étant soumis aux accises (taxes intérieures) et à la TVA.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Enfin, la première tranche de réduction de taxe d’habitation à hauteur de 30 % au profit de 80 % des ménages accroît de 3,0 Md€ les dépenses de dégrèvement à la charge de l’État, en diminuant ses recettes fiscales nettes. Selon la Cour, cette opération est une dépense de l’État et ne devrait pas être enregistrée en déduction des recettes fiscales mais en dépenses.
 
@@ -600,7 +579,6 @@ Les estimations du montant de recettes fiscales en exécution des mesures nouvel
 Les mesures de périmètre et de transfert ont un effet de +0,5 Md€, résultat de mouvements contraires. Les mesures les plus notables sont le transfert de TVA aux régions en remplacement de la DGF (-4,2 Md€), la réaffectation à l’État de prélèvements sur le capital antérieurement affectés à la Sécurité sociale (+2,8 Md€) et l’ajustement au profit de l’État du transfert de TVA aux administrations de sécurité sociale14 (+1,7 Md€).
 
 <!-- p. 23 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 23 -->
 
 <!-- tableau id=p023-t245 pages=23 -->
 - **Titre** : Tableau n° 6 : Mesures de périmètre et de transfert affectant le niveau des recettes fiscales en 2018 (Md€)
@@ -631,7 +609,6 @@ En définitive, l’ensemble des mesures ont une incidence totale de - 16,5 Md�
 [^14]: 14 Le total des transferts de TVA à la Sécurité sociale s’élève à 10,3 Md€ en 2018
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t212 pages=24 -->
 - **Titre** : Tableau n° 7 : principales mesures nouvelles et antérieures (estimation)
@@ -665,7 +642,6 @@ En définitive, l’ensemble des mesures ont une incidence totale de - 16,5 Md�
 Par impôt, l’exécution 2018 est sensiblement différente de 2017 (détail en annexe). La diminution des recettes d’IS, relevées en 2017 par des mesures exceptionnelles, est compensée par des recettes plus élevées de TVA, de TICPE et des « autres recettes fiscales », l’IR demeurant stable.
 
 <!-- p. 25 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 25 -->
 
 <!-- tableau id=p025-t233 pages=25 -->
 - **Titre** : Tableau n° 8 : Décomposition de l’évolution des recettes fiscales nettes de l’État (Md€)
@@ -693,7 +669,6 @@ Les recettes de TVA nette sont en hausse de 4,3 Md€. La mesure de transfert au
 [^15]: 15 Voir la note d’exécution budgétaire sur la mission Remboursements et dégrèvements.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les autres recettes fiscales s’établissent à 24,6 Md€, en hausse de 1,2 Md€. Les principales recettes composant cet agrégat sont les droits de mutations à titre gratuit par décès (successions, 13,5 Md€ en exécution 2018) et entre vifs (donations, 2,7 Md€), les autres taxes intérieures (TICFE, TICC, TICGN … pour 10,0 Md€), les retenues à la source et prélèvements sur les revenus de capitaux mobiliers (4,2 Md€), les produits des jeux (4,1 Md€) et l’impôt sur la fortune immobilière (1,9 Md€). Une part des remboursements et dégrèvements vient s’imputer sur cet agrégat à hauteur de 28,0 Md€.
 
@@ -720,7 +695,6 @@ Les encaissements du STDR s’élèvent, pour la part État, à 0,8 Md€.
 Le mécanisme de plafonnement et d’écrêtement des taxes affectées apporterait une recette à l’État de 0,9 Md€ en 2018 (prévision PLF 2019) et de 0,7 Md€ en 2017.
 
 <!-- p. 27 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 27 -->
 
 <!-- tableau id=p027-t221 pages=27 -->
 - **Titre** : Tableau n° 10 : Reversements au budget général (M€)
@@ -745,7 +719,6 @@ La répartition par impôt est sensiblement modifiée par rapport à 2017.
 L’État supporte seul les allègements de fiscalité votés en LFI pour 2018 qui concernent également les ressources des collectivités locales, au travers du dégrèvement de taxe d’habitation.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ## 2 Des recettes fiscales supérieures de 8,8 Md€ à la prévision de LFI 2018
 
@@ -778,7 +751,6 @@ Au cours de l’année, la prévision de recettes fiscales a fait l’objet de r
 -la prévision du PLF a été abaissée de plus de 2 Md€ en LFI principalement en raison du contentieux « taxe sur les dividendes » dont les conséquences sont apparues entre le dépôt du PLF et le vote de la LFI - la prévision du programme de stabilité a relevé le montant attendu de recettes fiscales sous l’effet de deux facteurs : la reprise en base de 2017, plus haute que prévu en raison de la croissance de fin d’année, et un relèvement de la prévision de croissance pour 2018 (2,0 % au lieu de 1,7 % en LFI) ; - en LFR, la prévision de croissance a été abaissée à 1,7 % et l’évolution spontanée légèrement revue à la baisse. L’IS a alors été sous-évalué.
 
 <!-- p. 29 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 29 -->
 
 L’IS, du fait du 5ème acompte assis sur le bénéfice fiscal 2018, et les autres recettes fiscales nettes, sont plus dynamiques que prévu en LFR.
 
@@ -813,7 +785,6 @@ L’écart entre prévision de la LFI et exécution des recettes fiscales peut �
 -l’évolution de la base de l’année précédente c’est-à-dire le montant des recettes finalement perçu qui n’est connue définitivement que dans le courant de l’année suivante ; - l’écart entre la prévision d’évolution spontanée à législation constante et son exécution constatée ; - l’impact des mesures antérieures, nouvelles et de périmètre et transferts par rapport aux prévisions.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t206 pages=30 -->
 - **Titre** : Tableau n° 11 : Décomposition de l’évolution des recettes fiscales en 2018, en prévision et en exécution (Md€)
@@ -847,7 +818,6 @@ En exécution, les recettes fiscales en 2017 se sont élevées à 295,6 Md€, e
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 31 -->
 
 #### 2.2 Une évolution spontanée un peu plus élevée que prévu, en dépit d’une croissance plus faible (+4,7 Md€)
 
@@ -876,7 +846,6 @@ Le rattachement artificiel des droits de mutation 2017 à la gestion 2018 augmen
 Cet écart résulte de l’évolution spontanée plus favorable que prévu de la TVA, de l’IR et des autres recettes fiscales nettes alors que l’évolution spontanée de l’IS et de la TICPE est un peu plus faible qu’attendu initialement.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t206 pages=32 -->
 - **Titre** : Tableau n° 14 : Évolution spontanée par impôt des recettes fiscales nettes (%)
@@ -900,7 +869,6 @@ L’évolution spontanée des « autres recettes fiscales nettes » est un peu p
 L’évolution spontanée de l’IR est également supérieure aux prévisions initiales (+0,3 Md€), portée par le dynamisme des dividendes distribués en 2018 et imposés au prélèvement forfaitaire unique ainsi que par les recettes plus élevées que prévu du STDR.
 
 <!-- p. 33 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 33 -->
 
 L’évolution spontanée de l’IS est un peu plus faible que la prévision initiale (-0,7 Md€) du fait d’un bénéfice fiscal 2017 plus faible que prévu et de contentieux importants.
 
@@ -927,7 +895,6 @@ L’évolution spontanée des recettes fiscales nettes est supérieure à celle 
 Source : direction du budget
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 « 5ème acompte » de l’IS
 
@@ -952,7 +919,6 @@ En définitive, l’élasticité des recettes à la croissance est supérieure a
 -l’évolution spontanée est un peu plus élevée que prévu (4,5 % corrigée au lieu de 4,0 %) en raison de l’évolution spontanée de la TVA, de l’IR et des autres recettes fiscales nettes. Cette évolution demeure en partie inexpliquée pour la TVA ;
 
 <!-- p. 35 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 35 -->
 
 -la croissance du PIB est légèrement plus faible (1,6 % au lieu de 1,7 %)16.
 
@@ -982,7 +948,6 @@ Les mesures nouvelles sont plus coûteuses que prévu (-0,8 Md€), principaleme
 [^16]: 16 Données de PIB INSEE de mars 2019
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 L’IFI s’établit à 1,9 Md€ au lieu de de 1,8 Md€ prévu initialement en LFI. En LFR, l’IFI a été légèrement sous-estimé.
 
@@ -1013,7 +978,6 @@ L’écart entre l’exécution et la prévision de LFR résulte :
 [^17]: 17 Les dividendes s’établissaient au premier semestre à un niveau supérieur à celui attendu, proche de celui qui prévalait avant 2013, date à laquelle le prélèvement forfaitaire libératoire a été restreint à certaines catégories de contribuables, entraînant une perte de recettes pour l’État supérieure au niveau initialement anticipé de 0,3 Md€
 
 <!-- p. 37 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 37 -->
 
 <!-- tableau id=p037-t206 pages=37 -->
 - **Titre** : Tableau n° 17 : Prévision et exécution des recettes fiscales en 2018 (Md€)
@@ -1048,7 +1012,6 @@ En définitive, le rendement des recettes fiscales nettes en 2018 a été supér
 Par rapport à la LFR, le rendement des recettes fiscales a été supérieur de 2,1 Md€ à la prévision, en raison d’une dynamique de fin d’année de l’IS favorable non anticipé et d’autres recettes plus élevées que prévu (droits de mutation et IFI plus élevés, R&D plus faibles).
 
 <!-- p. 39 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 39 -->
 
 ## 3 Les recommandations de la Cour
 
@@ -1075,7 +1038,6 @@ La recommandation principale de la Cour n’étant pas mise en œuvre, cette rec
 - concernant les exercices n-2 et n-1, expliquer les écarts entre prévision et exécution n-2 et entre prévision et révisé n-1 de manière exhaustive et chiffrée en décomposant en fonction des facteurs pertinents (déterminants macroéconomiques, élasticité, changements de comportement, etc.)
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 L’administration estime que la recommandation est satisfaite. Elle partage toutefois le souhait de la Cour de renforcer l'analyse de l'exécution, sous un format qui reste à définir.
 
@@ -1098,7 +1060,6 @@ La Cour invite donc l’administration à poursuivre la modernisation de ses mé
 Surtout, compte tenu des écarts constatés entre prévision et exécution, il est nécessaire de mieux les documenter a posteriori et, plus généralement, d’expliciter plus précisément l’évolution des recettes d’une année sur l’autre dans le cadre du projet de loi de règlement.
 
 <!-- p. 41 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 41 -->
 
 En particulier, la décomposition entre évolution spontanée et mesures pourrait être présentée de manière plus détaillée, impôt par impôt, en détaillant l’impact de chacune des mesures. L’incidence des effets de comportement résultant de celles-ci devrait être détaillée, chaque fois que nécessaire.
 
@@ -1115,12 +1076,10 @@ La Cour rappelle une autre recommandation relative aux recettes fiscales, formul
 Modifier la présentation du tableau d’équilibre des ressources et des dépenses dans les lois de finances en déduisant des recettes fiscales brutes de l’État les seuls remboursements et dégrèvements relatifs à des impôts d’État pour la détermination des recettes fiscales nettes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 # ANNEXE : ANALYSE PAR IMPÔT
 
 <!-- p. 43 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 43 -->
 
 ##### Annexe n° 1 : Impôt sur le revenu
 
@@ -1157,7 +1116,6 @@ Les mesures antérieures sont conformes à la prévision, la principale étant l
 En revanche, l’évolution spontanée est plus favorable que prévu, à hauteur de 4,3 % au lieu de 4,0 %. Elle s’explique selon l’administration par une progression des émissions sur les revenus catégoriels, avec en particulier le dynamisme des traitements et salaires, des plus-values mobilières et des bénéfices agricoles. L’augmentation des dividendes distribués en 2018 contribue également à l'évolution spontanée constatée sur les recettes du prélèvement forfaitaire obligatoire.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Les recettes du STDR sont également plus dynamiques que prévu en 2018 et s’établissent à 0,3 Md€ à l’IR en 2018.
 
@@ -1189,7 +1147,6 @@ L’exécution est supérieure de 0,5 Md€ à la prévision initiale et conform
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 45 -->
 
 ###### Le prélèvement forfaitaire unique (PFU)
 
@@ -1234,7 +1191,6 @@ Les mesures nouvelles et antérieures accentuent les allègements sur l’IR eng
 Sur longue période, on constate que l’IR a fortement évolué sous l’effet des mesures nouvelles et antérieures, à la hausse de 2010 à 2014 et depuis à la baisse.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : Mesures nouvelles et antérieures (IR) – (Md€)
 
@@ -1281,7 +1237,6 @@ Sur longue période, les recettes d’IR ont sensiblement augmenté à partir de
 Source : documentation budgétaire ; direction du budget pour 2018 ; prévision PLF pour 2019. Synthèse Cour des comptes
 
 <!-- p. 47 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 47 -->
 
 ##### Annexe n° 2 : Impôt sur les sociétés
 
@@ -1316,7 +1271,6 @@ En revanche, la LFR a sous-estimé l’évolution spontanée de l’IS en fin d�
 Les mesures antérieures sont légèrement moins coûteuses que prévu en particulier le CICE dont le coût supplémentaire pour l’année 2018 serait de 3,5 Md€ au lieu de 3,6 Md€. La diminution du taux normal de l’IS, conformément aux prévisions, réduit les recettes d’IS de -1,2 Md€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 En revanche, les mesures nouvelles sont plus coûteuses qu’envisagé : en effet, la contribution exceptionnelle à l’IS créée en fin d’année 2017 a fait l’objet de trop versés en 2017 qui sont restitués lors du paiement du solde en 2018 (0,6 Md€ de contributions perçues en 2018 et - 0,5 Md€ de remboursements de trop versé) en raison du bénéfice fiscal 2017 moins élevé que prévu.
 
@@ -1357,7 +1311,6 @@ Les mesures antérieures diminuent les recettes d’IS de -5,6 Md€ dont -3,5 M
 Les mesures nouvelles diminuent les recettes d’IS de -5,0 Md€ dont l’essentiel résulte de la suppression de la contribution exceptionnelle à l’IS instaurée fin 2017 pour faire face au coût du contentieux « taxe sur les dividendes à 3% » et non reconduite en 2018.
 
 <!-- p. 49 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 49 -->
 
 ###### Graphique n° 15 : Impact des mesures nouvelles et antérieures – IS (Md€)
 
@@ -1408,7 +1361,6 @@ Source : documentation budgétaire, ministère de l’économie et des finances 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Sur longue période, les recettes d’IS tendent à diminuer sous l’effet en particulier du CICE qui continuera à produire des effets au-delà de 2019, année de sa transformation en baisse de charges.
 
@@ -1457,7 +1409,6 @@ Le coût budgétaire annuel du CICE a atteint un pic en 2018, selon les prévisi
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 51 -->
 
 ###### L’impôt sur les sociétés
 
@@ -1474,7 +1425,6 @@ En 2017, à la suite de l’annulation de la contribution additionnelle à l’I
 S’agissant des modalités de versement, l’impôt est payé selon un système d’acomptes et de solde. L’impôt dû au titre de l’année n est liquidé le 15 mai de l’année n+1. Le montant des quatre acomptes est déterminé d’après le bénéfice fiscal de l’année n. En revanche, pour les grandes entreprises, le 5ème et dernier acompte de l’année doit s’appuyer sur l’estimation du bénéfice fiscal de l’année en cours (en vertu du principe d’autolimitation, cet acompte peut être modulé à la baisse si le bénéfice de l’entreprise est en diminution).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : TICPE
 
@@ -1507,7 +1457,6 @@ Par rapport à 2017, les recettes de TICPE perçues par l’État sont en hausse
 La TICPE brute globale augmente de 9,4 %, de 30,5 Md€ à 33,3 Md€. L’évolution de la TICPE brute globale entre 2017 et 2018 s’explique principalement par la hausse des tarifs, issue de la LFI 2018. Cette hausse contenait essentiellement deux volets : le premier était induit par l’augmentation de la valeur de la tonne de carbone (44,6 €/tonne contre 30,5 €/tonne en 2017), le second par une augmentation spécifique du tarif applicable au gazole (afin, comme le prévoyait la LFI 2018, de réaliser un rattrapage les tarifs de l’essence à horizon 2021). Globalement, la hausse des tarifs explique un rendement supplémentaire de TICPE brute globale en 2018 de 3,4 Md€.
 
 <!-- p. 53 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 53 -->
 
 La croissance spontanée de la TICPE brute totale a quant à elle été négative et explique une baisse de rendement à hauteur de 0,5 Md€. La remontée des prix des produits pétroliers en 2018 explique ce spontané négatif, car elle pèse sur les consommations de carburants, qui diminue de 2 %. La croissance de l’activité sur 2018, qui contribue positivement n’a compensé qu’une partie de l’effet de la hausse des prix.
 
@@ -1550,7 +1499,6 @@ Part Etat de la TICPE TICPE affectée
 Sources : documentation budgétaire ; direction du budget pour 2018 ; prévision PLF pour 2019. Synthèse Cour des comptes
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : TVA
 
@@ -1585,7 +1533,6 @@ La LFR a procédé à une réévaluation significative des recettes de TVA de 2,
 En définitive, le rendement de la TVA est supérieur à la prévision initiale de 2,2 Md€ et inférieur à la prévision de LFR de -0,3 Md€.
 
 <!-- p. 55 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 55 -->
 
 Par rapport à 2017, les recettes de TVA sont en hausse de 4,3 Md€, soit 2,8 %.
 
@@ -1620,7 +1567,6 @@ Source : documentation budgétaire ; synthèse Cour des comptes
 L’impact élevé des mesures de transfert pour 2018 (- 2,4 Md€ de recettes) est la conséquence du transfert d’une fraction TVA aux régions, en remplacement de la dotation globale de fonctionnement, qui grève les recettes de TVA de l’État à hauteur de 4,2 Md€ ; ce transfert est toutefois en partie compensé par l’ajustement du transfert de TVA au profit des organismes de sécurité sociale (+ 1,7 Md€).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Les mesures nouvelles ont un impact favorable (+ 1,3 Md€). Il s’agit essentiellement du relèvement du taux de TVA applicable à certaines opérations dans le secteur du logement et de la construction et de l’impact sur la TVA de la hausse de la composante carbone en TICPE, prévue par la loi de transition énergétique et en loi de finances pour 2018).
 
@@ -1645,7 +1591,6 @@ Les mesures nouvelles ont un impact favorable (+ 1,3 Md€). Il s’agit essenti
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 57 -->
 
 Sur longue période, les recettes de TVA perçues par l’État sont en croissance constante depuis 2010. Ce mouvement devrait s’interrompre en 2019 en raison d’une forte hausse de la fraction de TVA transférée à la Sécurité sociale (de 5,9 % en 2018 à 23,8 % à en 2019). Cette affectation vient compenser plusieurs pertes de recettes prévues en 2019 pour la Sécurité sociale (transformation du CICE en baisse de cotisations sociales patronales pérennes, renforcement des allègements généraux de cotisations sociales et suppression de certains dispositifs d’exonérations ciblées) et pour l’Unédic (baisse des cotisations chômage en 2018 et 2019), ainsi que l’affectation à l’État du produit des prélèvements sociaux sur le capital.
 
@@ -1662,7 +1607,6 @@ Sur longue période, les recettes de TVA perçues par l’État sont en croissan
 Sources : documentation budgétaire ; direction du budget pour 2018 ; prévision PLF pour 2019. Synthèse Cour des comptes
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : Les autres recettes fiscales
 
@@ -1697,7 +1641,6 @@ Cet écart de prévision s’explique largement par l’évolution spontanée. E
 L’exécution est supérieure à la prévision concernant l’ensemble des grandes masses qui constituent les autres recettes fiscales nettes à l’exception des R&D d’impôts locaux (qui s’imputent sur les recettes fiscales brutes), un peu supérieurs à la prévision (+0,2 Md€).
 
 <!-- p. 59 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 59 -->
 
 <!-- tableau id=p059-t245 pages=59 -->
 - **Titre** : Tableau n° 32 : Prévision et exécution des autres recettes fiscales nettes 2018 – grandes masses (Md€)
@@ -1720,7 +1663,6 @@ L’exécution est supérieure à la prévision concernant l’ensemble des gran
 -Les donations et successions sont exécutées à un niveau supérieur de 3,3 Md€ à la prévision (« enregistrements, timbres, autres contributions et taxes indirectes ») expliqué en partie par le rattrapage des droits de mutation. Les successions et donations demeurent à un niveau élevé par rapport aux années précédentes, ce qui s’explique par le vieillissement des classes nombreuses nées après-guerre et le dynamisme du prix des actifs immobiliers et des actions depuis 2016.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### Graphique n° 21 : Chronique des montants de donations et successions (Md€)
 
@@ -1755,7 +1697,6 @@ Source : documentation budgétaire, direction du budget ; synthèse Cour des com
 [^18]: 18 Note d’exécution budgétaire portant sur la mission Remboursements et dégrèvements 19 Le prélèvement de solidarité est prélevé sur les revenus du patrimoine à hauteur de 2,5% (désormais 7,5% en LFSS 2019). Il abondait jusqu’alors la CNAV et le FSV.
 
 <!-- p. 61 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 61 -->
 
 La LFR a procédé à une réévaluation significative des autres recettes fiscales tenant notamment compte des droits de mutation non enregistrés en 2017. L’estimation initiale était ainsi relevée de 3,6 Md€. Cette prévision a été dépassée de 0,9 Md€ en raison de l’effet conjugué du dynamisme de certaines lignes (droits de mutation, IFI) et de moindres R&D d’impôts locaux et d’autres impôts d’État.
 
@@ -1764,7 +1705,6 @@ Par rapport à 2017, l’exécution s’établit en hausse de 1,2 Md€. En effe
 -À la hausse du fait de l’évolution spontanée forte (+5,3 Md€) qui s’explique pour 2,8 Md€ par le rattrapage des droits de mutation non comptabilisés au titre de la gestion 2017, - à la hausse (+3,6 Md€) sous l’effet de mesures de périmètre et de transfert à hauteur de résultant de l’affectation à l’État du produit des prélèvements de solidarité jusque-là affectées aux administrations de sécurité sociale (+2,8 Md€), de la rebudgétisation de la TGAP (+0,4 Md€) et des modifications de plafonds de taxes affectées (+0,3 Md€), - en forte baisse (-7,2 Md€) en raison des mesures nouvelles d’allègement d’impôts : la transformation de l’ISF en IFI (- 3,2 Md€), le dégrèvement de taxe d’habitation qui vient s’imputer sur les recettes de l’État (-3,0 Md€) et de la suppression de la taxe sur les dividendes (-1,8 Md€) qui était toujours en vigueur en 2017. - à la baisse de -0,4 Md€ sous l’effet des mesures antérieures.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t206 pages=62 -->
 - **Titre** : Tableau n° 33 : Mesures nouvelles et antérieures – autres recettes fiscales (Md€)
@@ -1807,7 +1747,6 @@ Par rapport à 2017, l’exécution s’établit en hausse de 1,2 Md€. En effe
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: RECETTES FISCALES DE L’ÉTAT 63 -->
 
 Source : direction du budget (*) Les droits de mutation qui n’ont pu être rattachés à la gestion 2017 au cours duquel ils ont été encaissés ne figurent pas dans ce tableau.
 

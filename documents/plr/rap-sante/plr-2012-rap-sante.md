@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -95,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Santé
 
@@ -109,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Santé Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -118,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Le Gouvernement mène une politique globale de santé dont les objectifs sont de développer la politique de prévention, d’organiser une offre de soins de qualité et d’assurer la sécurité sanitaire de façon égale et adaptée entre nos concitoyens et entre les territoires. Conjointement à ces objectifs structurants, la mission « Santé » vise à la performance et à l’efficience du système de soins, concourant ainsi à l’équilibre de l’assurance maladie. Ainsi, la politique du Gouvernement mobilise en premier lieu le budget de l’État et se prolonge au sein de la sécurité sociale et de ses opérateurs. La mission « Santé » est composée de deux programmes placés sous l’autorité du ministre des affaires sociales et de la santé. Il s’agit du programme 204 « Prévention, sécurité sanitaire et offre de soins », relevant de la responsabilité du directeur général de la santé et du programme 183 « Protection maladie », relevant du directeur de la sécurité sociale. Le programme 204 « Prévention, sécurité sanitaire et offre de soins » participe à la réduction des inégalités sociales et territoriales de santé. La sécurité sanitaire est un champ important du programme ; les crédits permettent de garantir la protection de la population face à des évènements sanitaires graves, menaçant la santé collective. Les actions du programme 204 qui sont mises en œuvre s’inscrivent dans les plans et programmes de santé pilotés par la direction générale de la santé (DGS). Les objectifs poursuivis sont de prévenir le développement de pathologies le plus tôt possible et d’assurer à toute la population un accès aux soins identique. L’information et l’éducation sont au cœur des politiques de santé du programme. Leur efficacité se mesure à moyen voire à long terme. Ainsi, l’indicateur 2.3 «  Consommation annuelle d’alcool par habitant de plus de 15 ans » permet de mesurer l’efficacité de la politique de lutte contre l’abus de consommation d’alcool. Cet indicateur vise à diminuer la consommation d’alcool par habitant et à prévenir les dommages causés par son excès. Les données 2011 montrent une relative stabilisation par rapport à 2010 ; en 2013, l’augmentation de la taxation sur les bières devrait contribuer à améliorer les résultats de l’indicateur. Un réseau d’opérateurs apporte son concours à la réalisation des objectifs de santé publique ; c’est à ce titre que l’État leur verse une subvention pour charges de service public. Parmi les opérateurs, l’institut national du cancer (INCA) et l’institut national de prévention et d’éducation à la santé (INPES) agissent notamment en faveur de la lutte contre les cancers, au cœur des préoccupations de nos concitoyens. A cet égard, l’indicateur 2.2 « Taux de participation au dépistage organisé du cancer du sein pour les femmes de 50 à 74 ans » permet d’identifier les éventuelles disparités territoriales d’accès aux soins  et  d’envisager les leviers pour y remédier. Depuis 2008, le taux de participation est stable, voire en légère diminution malgré un nombre de femmes dépistées en augmentation ; le vieillissement de la population en est une des explications. Le pilotage global des dépenses de santé et médico-sociales est assuré à l’échelon régional par les agences régionales de santé (ARS). Celles-ci ont été créées par la loi n° 2009-879 du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires. Il leur revient d’assurer l’équilibre entre les objectifs nationaux et les spécificités régionales en matière de santé publique, de veille et sécurité sanitaire, de prévention, de promotion et d’éducation à la santé. A cette fin, elles reçoivent par l’intermédiaire du fonds d’intervention régional (FIR) des crédits du programme 204. Les missions des ARS sont formalisées dans deux cadres de référence que sont le contrat pluriannuel d’objectifs et de moyens (CPOM) et le projet régional de santé (PRS). D’autre part, les ARS sont responsables de la régulation de l’offre de soins. Ce versant de leur activité est réalisé en relation avec la direction générale de l’offre de soins ; cette dernière est garante de l’équilibre entre les compétences et la répartition des professionnels concourant à l’offre de soins, au regard des exigences sanitaires, sociales et territoriales. Les crédits versés aux ARS sont des crédits d’intervention pour la formation des internes et des étudiants en médecine, ainsi que pour le financement de l’année recherche.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Santé 9 -->
 
 Les politiques de santé publique, comme la prévention et l’accès aux soins, sont destinées à l’ensemble de la population, mais ciblent également des publics davantage exposés à certains risques. La lutte contre le sida illustre l’approche globale nécessaire face à un risque sanitaire grave : elle s’appuie sur de nombreux relais associatifs et médicaux. Son efficacité est mesurée par l’indicateur 2.1 « Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA », qui permet de connaître et de suivre la proportion de personnes au stade sida parmi les personnes nouvellement diagnostiquées. Cet indicateur a pour finalité de diagnostiquer le plus tôt possible les cas positifs et de prévenir l’extension du virus. Il est encore trop tôt pour interpréter la tendance à la baisse de l’indicateur, de même que l’impact des politiques de dépistage ; en effet, la baisse de la proportion de stade SIDA parmi les découvertes de séropositivité peut traduire à la fois l’augmentation du nombre de découvertes de séropositivité à un stade asymptomatique (découverte précoce) ou la baisse du nombre de découvertes à un stade tardif en tant que tel. Le programme 183 « Protection maladie » vise à financer l’accès aux soins des publics les plus défavorisés : la couverture maladie universelle complémentaire (CMU-c), l’aide à l’acquisition d’une complémentaire santé (ACS) et l’aide médicale de l’État (AME) sont autant de leviers permettant de pallier les inégalités en la matière. D’autre part, le programme permet également l’indemnisation des victimes de l’amiante grâce au Fonds d’indemnisation des victimes de l’amiante. Les crédits consommés en 2012 au titre des politiques publiques menées au sein de la mission « Santé » s’élèvent à 1 318 M€ en AE et à 1317 M€ en CP. Les subventions pour charges de service public des dix opérateurs nationaux du programme 204, hors Anses imputée sur le programme 206, s’élèvent à 311,5 M€, soit 45,6 % des crédits ouverts ; les ARS ont été destinataires de 291 M€ en 2012, dont 173,4 M€ au titre des projets régionaux de santé et 117,6 M€ au titres des formations médicales initiales. Les dépenses relevant de l’aide médicale de l’État, principal dispositif du programme 183, s’élèvent à 587,5 M€, soit 93 % des crédits ouverts sur ce programme.
 
@@ -127,7 +123,6 @@ Les politiques de santé publique, comme la prévention et l’accès aux soins,
 Pour le programme 204, l’exercice 2012 a été marqué par la profonde refonte du système de sécurité sanitaire du médicament et des autres produits de santé. La loi du 29 décembre 2011 relative au renforcement de la sécurité sanitaire et des produits de santé supprime le lien financier entre l’industrie pharmaceutique et la nouvelle agence nationale de la sécurité du médicament (ANSM) ; celle -ci a remplacé l’agence française de sécurité sanitaire et des produits de santé (AFSSAPS) au 1er mai 2012. Le financement de l’agence repose sur une subvention de l’État versée depuis le programme 204 à hauteur de 129,5 M€ en 2012 ; en conséquence, le financement est indépendant des taxes versées par l’industrie pharmaceutique. D’autre part, conformément à l’article L.1435-8 du code de la santé publique, un Fonds d’intervention régional (FIR) a été créé. Sa mise en œuvre a été effective le 1er mars 2012. C’est par son intermédiaire que les ARS reçoivent les crédits du programme 204 relevant de la prévention, de la promotion de la santé et de la veille et sécurité sanitaire. Ce fonds a pour objectif de donner aux ARS une plus grande souplesse dans la gestion de certains de leurs crédits. En effet, cette structure met en commun des dotations de la permanence de soins ambulatoires et en établissements de santé (PDSA et PDSES), du Fonds d’intervention pour la qualité et la coordination des soins (Fiqcs) et du Fonds de modernisation des établissements de santé publics et privés (Fmespp). Il est ainsi désormais possible de mettre en œuvre une fongibilité asymétrique en faveur des crédits de prévention et des crédits médico-sociaux. Le FIR vise donc à procéder à un décloisonnement entre les secteurs de la prévention, ambulatoire, hospitalier et médico-social. Il est à noter que les ARS reçoivent, par son intermédiaire, la contribution de l’assurance maladie au titre de la prévention.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Santé Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
 
 Concernant le programme 183, l’année 2012 a été marquée par la mise en œuvre progressive de la réforme de facturation des soins hospitaliers des bénéficiaires de l’aide médicale de l’État (AME). Conformément aux préconisations formulées par le rapport de l’inspection générale des affaires sociales (IGAS) et de l’inspection générale des finances (IGF) de novembre 2010, les modalités applicables en la matière vont converger vers celles en vigueur pour les assurés sociaux. Afin de renforcer l’accès aux soins des personnes éligibles à ce dispositif, le Gouvernement est revenu en 2012 sur l’instauration d’une procédure d’agrément préalable pour les soins hospitaliers coûteux programmés, ainsi que l’instauration d’un droit annuel forfaitaire de 30 €. L’acquittement de ce forfait conditionnait le bénéfice de l’AME pour les majeurs.
 
@@ -162,7 +157,6 @@ Concernant le programme 183, l’année 2012 a été marquée par la mise en œu
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS Mission Santé 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -186,7 +180,6 @@ Concernant le programme 183, l’année 2012 a été marquée par la mise en œu
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Santé Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -224,7 +217,6 @@ Concernant le programme 183, l’année 2012 a été marquée par la mise en œu
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS Mission Santé 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -254,7 +246,6 @@ Concernant le programme 183, l’année 2012 a été marquée par la mise en œu
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 204 -->
 
 # Prévention, sécurité sanitaire et offre de soins
 
@@ -274,7 +265,6 @@ Concernant le programme 183, l’année 2012 a été marquée par la mise en œu
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prévention, sécurité sanitaire et offre de soins Programme n° 204 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -305,7 +295,6 @@ En matière de déontologie et d’expertise, la publication des décrets d’ap
 Enfin, suite à l’affaire du Médiator® et des graves défaillances constatées dans le fonctionnement du système de santé, l’Agence nationale de sécurité du médicament et des produits de santé (ANSM) s’est substituée à l’AFSSAPS (l’Agence française de sécurité sanitaire des produits de santé). L’opérateur a pour objectif principal de garantir la sécurité du médicament et des produits de santé. Il est chargé d’évaluer les bénéfices et les risques liés à l’utilisation des produits de santé tout au long de leur vie et d’exercer la surveillance des marchés sur l’ensemble des produits destinés à l’homme. Il a pour nouvelle mission d’encourager la recherche et de piloter ou de coordonner les études de suivi de patients ou les recueils de données d’efficacité et de tolérance. Son pouvoir de sanction est renforcé et assorti d’amendes financières. La Direction Générale de la Santé (DGS) a accompagné l’opérateur dans la mise en place de sa nouvelle organisation.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 17 -->
 
 ### 2. Déploiement des politiques et des plans de santé publique fondés sur la recherche et les connaissances scientifiques disponibles
 
@@ -342,7 +331,6 @@ Une nouvelle campagne d’incitation à l’arrêt du tabac a été initiée par
 transmissibles (IST), qui a mis l’accent sur la prévention primaire avec le renouvellement de la campagne de promotion du préservatif et sur la prévention secondaire avec la poursuite de l’extension du dépistage par tests rapides VIH promue et portée par le réseau associatif. Dans l’année qui a suivi la publication du plan, une augmentation de l’activité de dépistage a été constatée : + 4 % en 2011 par rapport à 2010.  Cette inflexion du dépistage n’avait plus été observée depuis déjà quelques années. Cette progression tend à se confirmer en 2012.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention, sécurité sanitaire et offre de soins Programme n° 204 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 - l’engagement ou la finalisation de plus de 90 % des actions du plan national de lutte contre les hépatites virales B et
 
@@ -373,7 +361,6 @@ Par ailleurs, afin de promouvoir la médecine générale de premier recours qui 
 Enfin, des actions de sensibilisation à la recherche médicale ont également été mises en place grâce au dispositif de « l’année-recherche médicale » ou biomédicale offert à l’ensemble des internes dans le cadre d’un Master.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 19 -->
 
 <!-- tableau id=p019-t164 pages=19 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -405,7 +392,6 @@ Enfin, des actions de sensibilisation à la recherche médicale ont également �
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -433,7 +419,6 @@ A l’échelle nationale, on remarque que le taux de participation 2012 est en l
 Sans atteindre l’objectif 2012 initialement défini, cette amélioration est néanmoins encourageante. Dans 22 instances sur 27, le taux de participation est égal ou supérieur à 50 %.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention, sécurité sanitaire et offre de soins 21 -->
 
 La réalisation partielle de cet objectif peut s’expliquer par :
 
@@ -483,7 +468,6 @@ Ces estimations sont conformes aux prévisions 2013 figurant en PAP 2013.
 Source des données : Institut national de veille sanitaire (InVS).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### INDICATEUR 2.2 : Taux de participation au dépistage organisé du cancer du sein pour les femmes de 50 à 74 ans
 
@@ -525,7 +509,6 @@ Les résultats sont exprimés en alcool pur par habitant.
 Source des données : Observatoire français des drogues et des toxicomanies (OFDT) - Direction de la recherche, des études de l’évaluation et statistiques (DREES).
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention, sécurité sanitaire et offre de soins 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -554,7 +537,6 @@ En outre, il convient de rappeler que le dépistage individuel existe en parall�
 Suite à la saisine de la DGS, la Haute Autorité de Santé a examiné les éléments permettant d’augmenter la participation des femmes de 50 à 74 ans au dépistage organisé et a étudié l’opportunité de conserver ou de supprimer la coexistence du dépistage organisé et du dépistage individuel pour les femmes de plus de 50 ans en France. Cette dernière recommande de s’assurer que les conditions soient réunies pour permettre un choix libre et éclairé des femmes concernant leur participation ou non au dépistage du cancer du sein, quelle qu’en soit la modalité individuelle ou organisée. Les femmes, susceptibles de tirer avantage du dépistage et qui souhaitent en bénéficier, doivent être orientées vers le programme organisé par les professionnels de santé. De ce point de vue, la HAS recommande aux pouvoirs publics :
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 - de maintenir le cap du dépistage organisé, tout en le renforçant ;
 
@@ -587,7 +569,6 @@ Le calcul de l’indicateur tient compte de la reconnaissance d’au moins un sp
 Source des données : Institut National de Prévention et d’Education pour la Santé (INPES).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention, sécurité sanitaire et offre de soins 25 -->
 
 ### INDICATEUR 3.2 : Prévalence de l’obésité et du surpoids parmi les enfants en grande section de maternelle
 
@@ -629,7 +610,6 @@ Le nombre et les thématiques des campagnes de prévention en nutrition varient 
 Un seul spot a été présenté aux individus sondés sur un total de 90 épisodes diffusés. Ces programmes courts sont très proches dans la forme d’une émission TV présentant « des trucs et astuces » en matière d’alimentation et d’activité sportive. De fait, «Bons pas, petits plats » s’éloigne, pour beaucoup, de la traditionnelle campagne de prévention diffusée à plusieurs reprises sur une période assez dense.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 A contrario, la campagne de 2011 «Bouger c’est facile» se composait d’un spot télévisé unique diffusé à plusieurs reprises, accompagné d’une campagne d’affichage et d’une signalétique mise en place dans une dizaine de villes. La différence d’optique entre les deux campagnes et l’aspect créatif de 2012 expliquent pour beaucoup le décrochage du taux de reconnaissance.
 
@@ -660,7 +640,6 @@ Sur les 26 ARS interrogées, 17 ont répondu. Les données consolidées pourront
 Sources des données : base nationale de données SISE-Eaux d’alimentation et ARS.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention, sécurité sanitaire et offre de soins 27 -->
 
 ### INDICATEUR 4.2 : Nombre de logements ayant fait l’objet d’une évaluation sanitaire ayant conduit à une procédure d’insalubrité
 
@@ -691,7 +670,6 @@ L’impact sur la santé humaine des dégradations de l'environnement fait parti
 L’eau issue des installations de production et acheminée jusqu’au lieu de consommation fait l’objet d’une vigilance constante tout au long de sa distribution. La loi relative à la politique de santé publique et le plan national Santé-Environnement II fixent des objectifs contribuant à la garantie d’une eau distribuée de qualité. L’indicateur présenté ci-dessus obéit à une disposition réglementaire et constitue une information obligatoirement transmise à la commission européenne ; les cas de non-conformité peuvent donner lieu à contentieux. Cet indicateur ne permet pas de refléter l'ensemble des situations locales (certains départements ont peu ou pas d’UDI alimentant plus de 5 000 habitants). Il traduit toutefois une volonté d’amélioration de la qualité de l’eau distribuée. Le pourcentage d’unités de distribution d’eau alimentant en eau potable plus de 5 000 habitants présentant de manière récurrente des dépassements des limites de qualité a fortement diminué entre 2010 et 2012 du fait notamment de la mise en conformité des installations et de l’adaptation des filières de traitements des eaux. Là encore, les chiffres 2012 doivent être considérés avec précaution dans la mesure où seules 11 ARS ont répondu à l’enquête. On note toutefois une tendance à la baisse de ce taux.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### II- Logements ayant conduit à une procédure d’insalubrité
 
@@ -724,7 +702,6 @@ Cet indicateur est calculé en rapportant le nombre de plans ou procédures cré
 - plan variole,
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention, sécurité sanitaire et offre de soins 29 -->
 
 - guide d'organisation d'une campagne de vaccination de grande ampleur,
 
@@ -763,7 +740,6 @@ Il convient de noter que les guides de distribution des produits de santé, les 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Commentaires techniques
 
@@ -805,7 +781,6 @@ L’indicateur a été remplacé en PAP 2013 par le nombre annuel de donneurs d�
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention, sécurité sanitaire et offre de soins 31 -->
 
 Commentaires techniques
 
@@ -848,7 +823,6 @@ Il mesure l’écart en % entre :
 (2) : la réalisation est le ratio entre les dépenses d’assurance maladie liées à l’activité effectivement constatées sur l'exercice et les dépenses d'assurance maladie constatées sur l'exercice précédent.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 L’Agence réalise ainsi les développements statistiques nécessaires au perfectionnement du suivi de l’ONDAM afin de livrer à la Direction générale de l’organisation des soins (DGOS), à la Direction de la sécurité sociale (DSS) et aux diverses instances de pilotage de l'ONDAM des informations plus complètes sur les dépenses constatées et les prévisions pour l’année en cours.
 
@@ -877,14 +851,12 @@ La cible fixée à 50 % constitue l’objectif recherché par le ministère char
 Sources de données : Direction de la recherche, des études, de l’évaluation et des statistiques (DREES), Direction générale de l’organisation des soins (DGOS).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention, sécurité sanitaire et offre de soins 33 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Au regard des actions menées pour renforcer la formation des internes, rendre cette spécialité plus attractive et sensibiliser les externes à la médecine générale, il est apparu nécessaire de quantifier par un indicateur l’attractivité de la médecine générale de premier recours à l’issue de l’ECN. En 2012, 46,8 % d’étudiants en médecine se sont orientés vers la médecine générale à l’issue des ECN, contre 48 % en 2011. La dégradation de l’indicateur doit cependant être nuancée car 95 % des postes ouverts en médecine générale ont été pourvus, soit 3420 postes sur 3600. Ce taux est en nette augmentation par rapport aux années précédentes : 84,1 % en 2011 et 81,6 % en 2010. La réalisation partielle de l’objectif s’explique par les « invalidations » constatées à l’issue des ECN. Il convient de mettre en évidence les mesures règlementaires prises à compter des ECN 2012 pour limiter l’inadéquation entre postes ouverts et postes pourvus. Cette inadéquation est due au fait que des étudiants, ayant passé les ECN et non satisfaits de leur classement au regard de la spécialité et/ou la subdivision visée, ne validaient par leur 4e année de 2e cycle durant l’été suivant le classement. Les dispositions règlementaires prises en 2012 posent le principe d’une validation du 2e cycle avant la délibération du jury des ECN. Cette mesure a permis de limiter le taux des « invalidations non-pédagogiques » accordées par une commission de dérogation avant la procédure de choix à 8% en 2012. Cette modification réglementaire devrait principalement bénéficier à la médecine générale.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -921,7 +893,6 @@ Au regard des actions menées pour renforcer la formation des internes, rendre c
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 35 -->
 
 <!-- tableau id=p035-t254 pages=35 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
@@ -954,7 +925,6 @@ Au regard des actions menées pour renforcer la formation des internes, rendre c
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -986,7 +956,6 @@ Au regard des actions menées pour renforcer la formation des internes, rendre c
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 37 -->
 
 <!-- tableau id=p037-t254 pages=37 lignes="Prévision LFI 2011|Consommation 2011" -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
@@ -1016,7 +985,6 @@ Au regard des actions menées pour renforcer la formation des internes, rendre c
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1040,7 +1008,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 39 -->
 
 <!-- tableau id=p039-t236 pages=39 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1064,7 +1031,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1104,7 +1070,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 41 -->
 
 <!-- tableau id=p041-t137 pages=41 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1115,7 +1080,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1166,15 +1130,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 43 -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention, sécurité sanitaire et offre de soins 43 -->
 
 <!-- tableau id=p043-t444 pages=43 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -1192,7 +1153,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2012 ou 2011) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1241,7 +1201,6 @@ Premier ministre le 7 novembre 2011 dans le cadre du plan de retour à l’équi
 - majoration de crédits à titre non reconductible à hauteur de 1 014 700 euros en AE = CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 45 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1272,7 +1231,6 @@ Le montant de la réserve initiale s’élevait à 36,9 M€ (hors FEE). 6,8 M�
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1393,7 +1351,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^3]: 3 928 999
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 47 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1404,7 +1361,6 @@ L’écart entre le montant prévisionnel des paiements 2012 rattachés à des e
 Le montant prévisionnel des CP nécessaires en 2013 pour couvrir les engagements de l’exercice 2012 s’élève à 2,8 M€, comprenant notamment les charges à payer de l’exercice 2012 à hauteur de 2,1 M€ et les restes à payer sur marchés et conventions à hauteur de 0,7 M€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1443,7 +1399,6 @@ S’agissant dépenses de contentieux, les prévisions sont délicates à évalu
 - de contentieux liés aux autorisations d’ouvertures de pharmacies et de laboratoires et à la sectorisation psychiatrique.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 49 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1469,7 +1424,6 @@ TRANSFERTS AUX MENAGES 0,19 M€ en AE et en CP ont permis de financer des indem
 [^3]: 3 Versement imputé en catégorie 31 par erreur (ce montant a été inscrit sur la ligne « transferts » dans le tableau récapitulatif des crédits versés aux opérateurs par le programme dans le volet « opérateurs » du présent RAP)
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Une subvention de 0,42 M€ en AE et en CP a été versée à l’EHESP pour financer la formation à l’inspection, au contrôle et à l’évaluation en agence régionale de santé (ARS) et développer une méthodologie d’évaluation d’impacts sur la santé concernant les documents d’urbanismes et des projets d’aménagement. Une subvention de  1,15 M€ en AE et en CP a été versée à l’InVS pour financer les opérations suivantes :
 
@@ -1510,7 +1464,6 @@ En matière de frais de justice, conformément aux prévisions du PAP 2012, une 
 0,04 M€ en CP ont été consommés pour le financement du marché « carnet de santé de l’enfant ». Ce montant correspond à l’état d’avancement du marché et à l’exécution du service fait. En revanche, les 0,05 M€ en AE non consommés s’expliquent par le report de l’action relative à l’évaluation du dispositif  « Maison des adolescents ». Une mission sur ce dispositif a été confiée à l’Inspection générale des affaires sociales en 2013.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 51 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1547,7 +1500,6 @@ Le PAP 2012 prévoyait des crédits à hauteur de 0,61 M€ en AE et en CP. Ces 
 Le PAP 2012 prévoyait des crédits à hauteur de 0,17 M€ en AE et en CP. Ces crédits consommés à 100 % ont été utilisés principalement pour soutenir des associations jouant un rôle de centre de ressources au bénéfice des publics confrontés à des violences et discriminations ayant un impact sur la santé physique et psychologique, ainsi que pour soutenir des professionnels amenés à repérer et prendre en charge ces situations.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p052-t147 pages=52 -->
 - **Titre** : ACTION n° 13 : Prévention des risques infectieux et des risques liés aux soins
@@ -1589,7 +1541,6 @@ L’écart entre la prévision (0,62 M€ en AE et 0,65 M€ en CP) et la réali
 - s’agissant du thème des évènements indésirables graves, l’année 2012 a été consacrée à l’écriture d’un projet de décret et d’arrêté en lien avec de nombreux groupes de travail, mais aucune étude n’a été engagée.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 53 -->
 
 <!-- tableau id=p053-t150 pages=53 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1616,7 +1567,6 @@ Outre une étude sur les tuberculoses multi-résistantes, la mise en œuvre du p
 L’exécution est conforme aux prévisions. 35 000€ ont été versés en subvention complémentaire à l’InVS dans le cadre d’une convention portant sur les risques infectieux.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p054-t173 pages=54 -->
 - **Titre** : ACTION n° 14 : Prévention des maladies chroniques et qualité de vie des malades
@@ -1655,7 +1605,6 @@ La différence de taux d’exécution en CP par rapport au PAP 2012 (+41,2 %) s�
 La subvention pour charges de service public versée à l’Institut national du cancer (INCa) est de 53,02 M€ en AE et en CP.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 55 -->
 
 <!-- tableau id=p055-t150 pages=55 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1696,7 +1645,6 @@ Le taux d’exécution de 65 % par rapport au PAP 2012 (3,16 M€ en AE et 3,11 
 - une baisse de subvention pour certaines associations pour défaut de réalisation des objectifs.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p056-t147 pages=56 -->
 - **Titre** : ACTION n° 15 : Prévention des risques liés à l’environnement, au travail et à l’alimentation
@@ -1743,7 +1691,6 @@ Ces crédits ont été utilisés en administration centrale pour les actions sui
 - un marché sur le traitement des moisissures.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 57 -->
 
 Dans le domaine des systèmes d’information (0,34 M€ en AE et 0,12 M€ en CP) Les crédits ont été utilisés pour le développement ou l’actualisation de systèmes nationaux d’information indispensables pour le pilotage de la politique en santé-environnement ou pour répondre aux obligations européennes notamment dans le domaine de l’eau :
 
@@ -1779,7 +1726,6 @@ Deux établissements publics administratifs à caractère industriel et commerci
 L’écart entre la prévision en PAP (5,24 M€ en AE et en CP) et la consommation au titre de cette catégorie de dépenses s’explique principalement par le fait que plusieurs dépenses dans le domaine de la communication n’ont finalement pas été réalisées ou que certaines opérations confiées à des opérateurs ont dû être différées en raison de leur charge de travail. Par ailleurs, des opérations ont été reportées sur 2013 à la suite de la priorisation des actions à engager en 2012 (subvention pour « activités physique et cancer du sein », convention LEPI sur le vieillissement des matériaux amiantés, subvention pour des travaux liés au changement climatique, etc.). Le montant des actions prévues en PAP en titre 3 et réalisées finalement en dépenses d’intervention (en titre 6) a conduit à rapprocher les crédits consommés de la prévision malgré les reports précités.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### Nutrition et santé (0,64 M€ en AE et 0,65 M€ en CP)
 
@@ -1816,7 +1762,6 @@ L’Anses a réalisé la deuxième étude française de l’alimentation totale 
 - l’enquête nationale de biosurveillance humaine a fait l’objet d’une subvention à l’InVS.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 59 -->
 
 Dans le domaine des risques liés à l’eau (1,02 M€ en AE et 1,01 M€ en CP) :
 
@@ -1851,7 +1796,6 @@ Un soutien financier a été accordé à l’Association Médecine et Innovation
 Ces crédits ont servi au financement d’activités internationales et concernent le soutien à l’OMS pour ses travaux sur le thème « santé-transport », le soutien aux activités du comité européen environnement et santé de l’OMS, ainsi que la réponse aux engagements internationaux de la France dans le cadre de l’accès équitable à l’eau.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p060-t159 pages=60 -->
 - **Titre** : ACTION n° 16 : Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires
@@ -1898,7 +1842,6 @@ Les crédits consommés ont principalement permis de financer en administration 
 Le montant de la subvention versée à l’établissement de préparation et de réponse aux urgences sanitaires (EPRUS) s’élève à 21,77 M€ en AE et en CP. Il s’explique notamment par les efforts d’optimisation des dépenses de fonctionnement et le lissage des acquisitions de produits de santé déployés par l’établissement depuis 2011. Outre le financement du fonctionnement de l’établissement et des actions liées à la gestion et à l’intervention de la réserve sanitaire, la subvention aura permis la mise à niveau de certains stocks stratégiques de l’État, notamment par le renouvellement des comprimés d’iode, des antibiotiques et antidotes arrivés à péremption ainsi que le financement des dépenses liées à la construction de la future plateforme centrale de stockage.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 61 -->
 
 <!-- tableau id=p061-t150 pages=61 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1939,7 +1882,6 @@ DEPENSES DE FONCTIONNEMENT COURANT Actions relatives à la politique des pratiqu
 - une étude a été confiée à l’INSERM, pour réaliser une classification des rayonnements ultrasons utilisés pour des actes à visée esthétique en fonction de leurs caractéristiques physiques à l’image de ce qui est déjà réalisé pour les lasers médicaux (13 670 € en AE et CP) ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 - une étude sur la consommation de « benzodiazépines » chez les personnes âgées conduite par l’université de
 
@@ -1981,7 +1923,6 @@ Une subvention pour charges de service public de 129,5 M€ en AE et en CP a ét
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 63 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2006,7 +1947,6 @@ Une subvention pour charges de service public de 129,5 M€ en AE et en CP a ét
 Le Fonds d’intervention régional (FIR) a été créé par l’article 65 de la loi de financement de la sécurité sociale pour 2012. Il regroupe au sein d’une même enveloppe globale des crédits antérieurement fléchés qui répondaient à des objectifs complémentaires de politique de santé comme la permanence des soins, l’amélioration de la coordination des soins et des prises en charge ou les actions de prévention-santé publique. Ce fonds doit permettre aux agences régionales de santé (ARS) d’optimiser la dépense, l’objectif étant de passer d’une logique de moyens sur des lignes fléchées à une logique d’objectifs et de résultats vérifiés dans le cadre d’un reporting organisé. La contribution de la Direction générale de la Santé au FIR au titre du programme 204 s’établit à 173,39 M€ en 2012, auxquels s’ajoutent les crédits versés par l’assurance maladie à hauteur de 40 M€, soit un total de 213,39 M€ destinés au financement des actions tendant à la promotion de la santé, à l’éducation à la santé, à la prévention des maladies et à la sécurité sanitaire. Il a par ailleurs été demandé à chacune des ARS d’effectuer une reprise partielle sur leurs fonds de roulement santé publique pour un montant total de 6,39 M€, portant le total des crédits à disposition des ARS pour les actions tendant à la promotion de la santé, à l’éducation à la santé, à la prévention des maladies et à la sécurité sanitaire à un total de 219,78 M€. S’agissant des crédits du programme 204, l’écart de 9,07 M€ par rapport au montant prévu dans la JP€ du PAP 2012 (182,46 M€) s’explique par la constitution de la réserve de précaution. Par ailleurs, la création du FIR a conduit à élaborer un nouveau circuit de la dépense expliquant l’imputation parmi les dépenses d’intervention de dépenses prévues initialement en fonctionnement dans le projet annuel de performance de 2012. En application du principe de fongibilité asymétrique résultant de l’article L 1435-9, les ARS peuvent mobiliser des crédits supplémentaires à ceux qui leur ont été alloués au titre de la prévention, de la promotion de la santé et de la veille et de la sécurité sanitaires pour financer des actions dans ce domaine, dans le respect de l’enveloppe globale allouée à l’ARS au titre du FIR. Le suivi du respect du principe de fongibilité asymétrique est assuré à partir d’une analyse comparée des produits et des charges afférentes dans la comptabilité du FIR. Par ailleurs, les nomenclatures comptable et par destination 2012 permettent de suivre la consommation des crédits sur les champs des dépenses de prévention, de promotion de la santé et de veille et sécurité sanitaires.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Ainsi, après retraitement des dépenses pour extraire la part relative au programme 204, au prorata des dotations, la ventilation des dépenses de prévention, de promotion de la santé et de veille et sécurité sanitaires des ARS selon la nomenclature des actions LOLF est la suivante :
 
@@ -2046,7 +1986,6 @@ Enfin, les ARS ont consommé 2 M€ pour leur équipement en matériel de santé
 En 2012, les crédits consacrés aux dépenses de fonctionnement autres que celles de personnel pour l’action 19 s’élèvent à 1 662 061 € en AE et 886 105 € en CP. Ils ont été utilisés au financement de la réalisation d’études et de projets et l’achat de prestations afin d’apporter un soutien aux différents services de la direction générale de l’offre de soins (DGOS) dans la conduite des politiques publiques. Des intervenants extérieurs et experts ont ainsi pu être sollicités pour l’apport d’une aide à la conduite de différents projets ou pour l’assistance à la définition et à la mise en œuvre des diverses interventions publiques (ex : Assistance à maîtrise d’ouvrage pour la mise en place de la télémédecine, Assistance à maîtrise d’ouvrage concernant le projet hôpital numérique,  assistance à maitrise d’ouvrage pour le pilotage et la mise en œuvre de la réforme T2A SSR….). Enfin, une partie de ces crédits a également été consacrée à la passation de conventions ou l’achat de prestations diverses (annonces DILA, dépôt de marques, locations de salles….).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 65 -->
 
 ### 2 ) Les subventions pour charges de service public
 
@@ -2075,7 +2014,6 @@ Les crédits consacrés à ce dispositif correspondent  aux politiques publiques
 - stages de sensibilisation à la médecine générale de premier recours pour les externes du 2ème cycle des études médicales. Le Centre hospitalier universitaire (CHU) dont relève l’interne qui effectue soit un stage extrahospitalier, soit un stage pratique, continue, pendant ce stage, à assurer le versement des émoluments forfaitaires et des charges sociales de l’interne. Les internes de médecine générale effectuent un stage de six mois auprès de médecins généralistes agréés. Ces derniers, agréés par les unités de formation et de recherche (UFR) en qualité de maître de stage, perçoivent des honoraires pédagogiques versés par les UFR. A l’instar de la rémunération des internes reversée aux CHU pour leur rembourser l’avance consentie, les honoraires pédagogiques font également l’objet d’un remboursement auprès des UFR.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### La formation médicale des internes, des étudiants de 2e cycle et l’indemnisation des maîtres de stage (111,09 M€ en AE et CP)
 
@@ -2105,7 +2043,6 @@ L’année-recherche, instituée par un arrêté du 27 septembre 1985, ouverte a
 La subvention versée à la haute autorité de santé (HAS) pour l’année 2012 s’élève à 7 520 000 € en AE et en CP, soit la totalité des crédits ouverts pour cette autorité administrative indépendante. Cette subvention État, conjuguée aux crédits assurance maladie, a permis à la HAS d’assurer la couverture de l’ensemble de ses dépenses 2012.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 67 -->
 
 ### Le GIP ASIP santé (0,62 M€ en AE et en CP)
 
@@ -2116,7 +2053,6 @@ Pour la mise en place du développement professionnel continu (DPC) prévu par l
 Au titre de la réserve parlementaire, 348 000€ en AE et 248 000€ en CP ont été versés à diverses structures avec un reste à payer de 100 000 € qui a été pris en charge début 2013. Des subventions pour un montant de 50 000 € en AE et 44 000 € en CP ont également été versées à diverses associations (concours droits des usagers, ISNIH et ISNAR).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 ## OPÉRATEURS
 
@@ -2144,7 +2080,6 @@ L’écart constaté entre le montant des crédits de paiement inscrits dans la 
 [^4]: 4 La subvention de 450.000 € imputée en titre 3, catégorie 31, a été inscrite dans le tableau en « transferts » (T6).
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 69 -->
 
 Gouvernance et pilotage stratégique Le pilotage des opérateurs de ce programme se fait à travers les instances suivantes :
 
@@ -2177,7 +2112,6 @@ Gouvernance et pilotage stratégique Le pilotage des opérateurs de ce programme
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2012 fait référence aux plafonds votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificative 2012.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 <!-- tableau id=p070-t150 pages=70 -->
 - **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
@@ -2205,7 +2139,6 @@ Gouvernance et pilotage stratégique Le pilotage des opérateurs de ce programme
 (*) Source : plafond voté en LFI 2011 ou le cas échéant en LFR pour la prévision et RAP 2011 pour la réalisation
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 71 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2228,7 +2161,6 @@ BILAN DETAILLE DE L’APPLICATION DE LA CIRCULAIRE DU PREMIER MINISTRE DU 26 MAR
 - Favoriser le recours au don croisé d’organes nécessitant le développement de l’application Cristal. Afin de mettre en œuvre les orientations du contrat d’objectifs et en particulier les nouvelles missions issues de la loi de bioéthique du 7 juillet 2011 et des préconisations de l’inspection générale des affaires sociales, l’ Agence a engagé dès 2012 des dépenses de réalisation d’applications informatiques à hauteur de 240 K€ qui correspondent à la mise en place de plateformes d’enseignement à distance et à la réalisation d’outils informatiques nécessaires au renforcement de la biovigilance, à la gestion des déclarations d’intérêt et à la gestion RH des personnels de l’agence, complétées par un renforcement des dépenses de personnel à hauteur de 134 K€. Lettre de mission au dirigeant Les objectifs annuels de la directrice générale lui sont notifiés après un entretien avec le directeur général de la santé. L’atteinte de ces objectifs est évaluée selon les mêmes modalités, après concertation avec la présidente du conseil d’administration et le contrôleur financier de l’établissement. Rendez-vous stratégiques Outre le cadrage des objectifs de la directrice générale par le directeur général de la santé, des réunions bilatérales sont organisées 4 fois par an entre la directrice générale, accompagnée des principaux responsables de l’Agence, et la sous-direction de tutelle.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 #### Politique immobilière
 
@@ -2271,7 +2203,6 @@ Concernant la rationalisation de la dépense publique, l’Agence de la bioméde
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 73 -->
 
 <!-- tableau id=p073-t131 pages=73 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2309,7 +2240,6 @@ Concernant la rationalisation de la dépense publique, l’Agence de la bioméde
 -0,7 M€ sur les autres dépenses de fonctionnement qui correspondent essentiellement à la sous consommation enregistrée sur des opérations liées aux systèmes d’information et des actions de formation.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2340,7 +2270,6 @@ Concernant la rationalisation de la dépense publique, l’Agence de la bioméde
 Gouvernance et pilotage stratégique Le GIP ne dispose pas de contrat de performance, son activité entrant dans le périmètre de celle de l’INPES. Le directeur dispose d’une lettre de mission fixant les objectifs annuels, adressée par le président du conseil d’administration. Ces objectifs concernent à la fois l’activité et la gestion du GIP et sont en cohérence avec les objectifs du COP de l’INPES. Des cibles et des indicateurs d’activité sont également intégrés aux documents budgétaires présentés au conseil d’administration. Un rapport annuel est par ailleurs publié.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 75 -->
 
 Politique immobilière Le projet de SPSI du GIP a été approuvé le 11 janvier 2012. Le ratio moyen d’occupation de la surface utile nette par poste de travail a été revu à la baisse en 2012 passant de 13,06 m² à 12,8 m². Rationalisation des fonctions supports Le GIP participe à l’effort de rationalisation des fonctions supports. Ainsi, la réorganisation de 2010 avait permis une réduction importante des dépenses de fonctionnement. Cette rationalisation des coûts de fonctionnement s’est poursuivie en 2012 avec une réduction des dépenses de 58 K€ entre 2011 et 2012. Par ailleurs, le GIP ne dispose pas de parc automobile.
 
@@ -2379,7 +2308,6 @@ Politique immobilière Le projet de SPSI du GIP a été approuvé le 11 janvier 
 (1) voté Analyse des principaux écarts entre la prévision et l’exécution 2012 Le budget prévisionnel pour 2012 prévoyait un déficit de 24 K€ correspondant à la dotation aux amortissements prévue pour la création d’un site internet d’aide pour les joueurs excessifs et leur entourage, investissement qui devait être ainsi financé sur le fonds de roulement. Finalement, le site a été conçu en partenariat avec l’INPES qui en fut le principal financeur. La prévision d’exécution se solde ainsi par un excédent. Les ressources propres correspondent aux produits financiers et remboursements divers.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2403,7 +2331,6 @@ Politique immobilière Le projet de SPSI du GIP a été approuvé le 11 janvier 
 L’ANSES est placée sous la tutelle des ministres chargés de l’agriculture, de la consommation, de l’environnement, de la santé et du travail. La présentation détaillée de l’exécution de l’ANSES figure dans le RAP du programme « chef de file » de cet opérateur, le programme 206 « sécurité et qualité de l’alimentation » de la mission « Agriculture, pêche, alimentation, forêt et affaires rurales ». Le programme 204 a versé en 2012 une subvention pour charges de service public (SCSP) de 13,3 M€ à l’ANSES. L’ANSES a également perçu des subventions en titre 6 à hauteur de 1,9 M€ en AE et CP au titre d’opérations spécifiques. Le montant des subventions versées par les autres ministères s’est élevé à près de 83,3 M€. Les taxes et redevances au titre des médicaments vétérinaires, des matières fertilisantes et des produits phytosanitaires ainsi que des biocides ont été perçues à hauteur de 20,3 M€. Les autres produits perçus notamment au titre des conventions d’étude et de recherche, de prestations d’analyses et de produits fiscaux exceptionnels s’élèvent à 17,1 M€. Le montant provenant de la reprise de subventions d’équipement et de neutralisation des amortissements est de 0,8 M€.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 77 -->
 
 <!-- tableau id=p077-t159 pages=77 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2445,7 +2372,6 @@ L’ANSES est placée sous la tutelle des ministres chargés de l’agriculture,
 - du renforcement des équipes de la DPR à hauteur d’une dizaine d’ETP en lien avec l’importance du volume de dossiers sur les produits phytosanitaires.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 ### ANSM - AGENCE NATIONALE DE SÉCURITÉ DU MÉDICAMENT ET DES PRODUITS DE SANTÉ
 
@@ -2458,7 +2384,6 @@ L’ANSM a succédé à l’Agence Française de Sécurité Sanitaire et des Pro
 L’Agence a bénéficié en 2012 de moyens humains et financiers supplémentaires destinés au financement des grandes priorités stratégiques : surveillance, pharmaco-épidémiologie, expertise, information des professionnels de santé et du grand public et remise à niveau de ses systèmes d’information. Ce plan de renforcement initialement prévu sur 2012-2013, est de 25 emplois et de 40 M€. BILAN DETAILLE DE L’APPLICATION DE LA CIRCULAIRE DU PREMIER MINISTRE DU 26 MARS 2010 : Gouvernance et pilotage stratégique Le décret du 27 avril 2012 relatif à l’ANSM précise le mode de gouvernance de la nouvelle Agence, qui accorde une place primordiale aux professionnels de santé et aux patients. Les membres du conseil d’administration ont été nommés par arrêté du 10 octobre 2012, et le conseil a pu se réunir à deux reprises en 2012 à partir du 26 octobre 2012. Le Conseil scientifique est constitué de 12 membres nommés par arrêté du ministre chargé de la santé en date du 29 juin 2012. Le directeur général a été nommé à compter du 1er mai 2012. L’Agence a engagé une profonde modification de son recours à l’expertise. Elle s’appuie dorénavant sur un dispositif approuvé par son Conseil d’administration en octobre 2012 : 4 commissions indépendantes, 36 groupes de travail thématiques pérennes, 4 comités techniques et 4 comités d’interface avec les parties prenantes. Les débats de commissions sont filmés et publiés sur le site internet de l’Agence. Contrat d’objectif et de performance L’ANSM va engager en 2013, en lien étroit avec ses tutelles, la préparation d’un contrat de performance. Lettre de mission au dirigeant Le directeur général a reçu une lettre de mission de la ministre des affaires sociales et de la santé en date du 17 septembre 2012.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 79 -->
 
 Rendez-vous stratégique Différentes réunions stratégiques ont lieu entre la DGS et l’Agence. Outre les réunions entre le directeur général de la santé et le directeur général de l’Agence, les réunions bilatérales entre les responsables de l’Agence et la sous-direction de tutelle se tiennent 4 à 5 fois par an. Politique immobilière L’ANSM est pleinement engagée dans la démarche de performance immobilière. Dans ce domaine, le schéma pluriannuel de stratégie immobilière 2010-2015 de l’Agence qui s’appuie sur le regroupement des implantations sur le site principal et la réduction des surfaces, a été approuvé par France Domaine. Sa mise en œuvre a débuté avec la réorganisation des locaux dont la première tranche a été réalisée en octobre 2012. La seconde tranche de l’opération se poursuivra sur 2013/2014. A l’issue de cette réorganisation physique, l’Agence bénéficiera d’un site principal plus concentré avec des bâtiments proches les uns des autres, facilitant les synergies et les échanges internes. Ce projet permet également, en rationalisant les surfaces, de réaliser des économies significatives. Rationalisation des fonctions supports L’Agence poursuit sa politique d’achats, basée sur une démarche pluriannuelle de marchés, notamment en vue de rationaliser et d’anticiper les besoins mais aussi dans un but de maîtrise et de baisse des coûts. L’Agence intensifie depuis mi-2011 son plan de développement du contrôle interne comptable et financier, qui fait déjà l’objet d’une cartographie des processus dont plusieurs sont dotés de grilles de cotation des risques et de procédures rénovées garantissant la qualité comptable et financière.
 
@@ -2493,7 +2418,6 @@ Rendez-vous stratégique Différentes réunions stratégiques ont lieu entre la 
 (1) voté
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 <!-- tableau id=p080-t157 pages=80 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2529,7 +2453,6 @@ Les dépenses de personnel s’élèvent à 75,6 M€ pour une prévision de 80,
 - et la non réalisation du projet réseau ville (-1 M€) Les dépenses d’intervention s’élèvent à 18,8 M€ pour une prévision de 15,0 M€, soit un écart de 3,8 M€ : Les crédits d’intervention prévus au budget initial 2012 ont été très sensiblement augmentés pour mettre en place un appel à projets recherche et associations.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 81 -->
 
 En cours d’exercice, une nouvelle règle comptable émanant de la circulaire du 9 août 2012 relative au « cadre budgétaire et comptable des opérateurs de l’État et des établissements publics nationaux » impose de provisionner les engagements donnant lieu à des reports de charge relatifs aux subventions. Il a été décidé de provisionner les restes à payer d’intervention en limitant le périmètre de ces provisions aux appels à projets Recherche et Associations 2012. L’année 2012 s’est accompagnée également d’une très forte augmentation des subventions versées aux centres régionaux de pharmacovigilance (CRPV) et aux centres d’évaluation et d’information sur la pharmacodépendance (CEIP) de 3 M€ par rapport à 2011. L’exécution de ce budget a été proche de la prévision avec une dépense de 7,5 M€. Les dépenses d’investissement s’élèvent à 13,0 M€ pour une prévision de 16,8 M€ soit une réduction de -3,8 M€ : Comme évoqué supra, la mobilisation des équipes de la DSI et des services généraux (en charge de l’investissement immobilier) a conduit à reporter un certain nombre de projets. Au regard du niveau prévisionnel d’exécution, l’Agence a saisi cette opportunité pour mettre fin de manière anticipée à l’emprunt qui avait été réalisé dans le cadre de l’achat d’un bâtiment du site de Saint-Denis. Cette opération a engendré 6,8 M€ de remboursement de capital sur 2012 contribuant à consommer l’enveloppe d’investissement. Cette opération mettant fin au paiement d’intérêts contribue à diminuer la pression sur l’enveloppe de fonctionnement pour les années à venir (360 K€ en 2013 et un peu moins chaque année suivante).
 
@@ -2563,7 +2486,6 @@ L’année 2102 a été marquée par une réflexion des acteurs du système de s
 Par ailleurs, un autre point essentiel à noter est que l’ATIH a démarré en 2012 la réalisation d’études de coûts dans le secteur du médico-social, résultant de l’élargissement de ses missions prévu dans le cadre du contrat d’objectifs et de performance. Ainsi, des travaux préparatoires au lancement des études de coûts sur les établissements d’hébergement pour personnes âgées dépendantes (Ehpad) ont été conduits à la demande de la direction générale de la cohésion sociale (DGCS)  et en partenariat avec la caisse nationale de solidarité et d’autonomie (CNSA).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 ### BILAN DETAILLE DE L’APPLICATION DE LA CIRCULAIRE DU PREMIER MINISTRE DU 26 MARS 2010
 
@@ -2606,7 +2528,6 @@ Dans le cadre de sa politique d’achat, l’ATIH a poursuivi en 2012 ses effort
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 83 -->
 
 ### COMPTE FINANCIER 2012 DE L’OPÉRATEUR
 
@@ -2661,7 +2582,6 @@ Parallèlement, l’accroissement des dépenses de personnel résulte des recrut
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 <!-- tableau id=p084-t137 pages=84 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2683,7 +2603,6 @@ Parallèlement, l’accroissement des dépenses de personnel résulte des recrut
 L’année 2012 est une année particulière car elle clôt un bilan de 5 ans d’existence du CNG. C’est une année marquée par un rythme d’activité soutenu sur l’ensemble des missions portées par le CNG mais aussi par une nouvelle extension de son champ de compétences (arrêté du 12 mars 2012 du Ministère de l’enseignement supérieur et de la recherche et arrêté du 26 juin 2012 du ministère de la santé), à compter du 1er septembre 2012, avec le transfert du ministère chargé de la santé, de la gestion des 7 000 personnels enseignants et hospitaliers titulaires et stagiaires (HU), pour la partie hospitalière de leur activité. Ce nouveau champ de compétences du CNG représente un enjeu national important : pour la première fois, un établissement public disposera d’une vision statistique unifiée des personnels médicaux titulaires, stagiaires et en période probatoire, ce qui pourra améliorer à moyen terme la connaissance nationale sur la répartition des ressources médicales par région, discipline et spécialité et typologie d’établissements. Le CNG a continué d’assurer la gestion statuaire et le développement des ressources humaines de plus de 46 000 praticiens hospitaliers à temps plein et à temps partiel et de plus de 5 900 directeurs de la fonction publique hospitalière (directeurs d’hôpital, directeurs d’établissement sanitaire, social et médico-social et directeurs des soins) ainsi que la gestion et la rémunération d’autres professionnels qui lui sont rattachés (conseillers généraux des établissements de santé, professionnels en recherche d’affectation et en surnombre , directeurs en congé spécial). Dans le cadre de la mission d’organisation et de pilotage des concours nationaux administratifs et médicaux, le département Concours, autorisations d’exercice, mobilité-développement professionnel (DCAEMDP) a poursuivi son travail de pilotage des 19 concours nationaux (auxquels s’ajoute le concours spécifique aux personnels enseignants et hospitaliers assuré par le DGPH) et piloté plusieurs réformes majeures dans l’organisation de ces concours. La mise en œuvre des dispositifs d’accompagnement personnalisé et de développement professionnel a été poursuivie et ce sont 288 professionnels qui ont été accompagnés par le CNG (en recherche d’affectation et hors recherche d’affectation). La gestion des dispositifs d’autorisations d’exercice des praticiens à diplômes européens ou hors Union Européenne s’est poursuivie avec intensité car ce sont 1092 demandes d’autorisation qui ont été examinées par les commissions nationales d’autorisation d’exercice des médecins, pharmaciens, odontologistes et sages-femmes. Enfin, 2012 aura été une nouvelle année de production de données statistiques et démographiques annuelles relatives aux corps professionnels gérés, très dense et très utile à la fois aux négociations statutaires qui ont ponctué les années 2011-2012 mais aussi à des fins générales d’observation sociale et de pilotage du système public sanitaire, social et médico-social.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 85 -->
 
 ### BILAN DETAILLE DE L’APPLICATION DE LA CIRCULAIRE DU PREMIER MINISTRE DU 26 MARS 2010
 
@@ -2722,7 +2641,6 @@ Le CNG travaille à l’optimisation de ses surfaces de bureaux prévue par le S
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 ### COMPTE FINANCIER 2012 DE L’OPÉRATEUR
 
@@ -2777,7 +2695,6 @@ Le taux d’exécution constaté est de 69,8 % en dépenses et de 66,22 % en rec
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 87 -->
 
 <!-- tableau id=p087-t137 pages=87 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2799,7 +2716,6 @@ BILAN DETAILLE DE L’APPLICATION DE LA CIRCULAIRE DU PREMIER MINISTRE DU 26 MAR
 - la troisième concerne le renforcement de la direction de la recherche afin d’accompagner au mieux les enjeux de la recherche à l’École. Ces trois réorganisations constituent des objectifs du COP 2012-2013.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 <!-- tableau id=p088-t171 pages=88 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2844,7 +2760,6 @@ Le montant de la SCSP correspond au montant de la LFI, déduction faite des cré
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 89 -->
 
 <!-- tableau id=p089-t131 pages=89 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2889,14 +2804,12 @@ Le montant de la SCSP correspond au montant de la LFI, déduction faite des cré
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) La prévision 2012 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificatives 2012.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 Le plafond d’emplois de 358 ETP autorisé par la LFI 2012 a été respecté. Le niveau des emplois hors plafond (contractuels sur ressources propres) a été réévalué au cours de l’année 2012 (délibération du 11 octobre 2012 du CA de l’EHESP). Le niveau de réalisation est de 44 ETP. EPRUS - ETABLISSEMENT DE PRÉPARATION ET DE RÉPONSE AUX URGENCES SANITAIRES
 
 L’activité de l’établissement pharmaceutique a été guidée par la mise en œuvre du plan pluriannuel d’achat des produits de santé permettant la mise à niveau rationalisée et lissée des stocks, mais également par le déploiement parallèle du nouveau dispositif rationalisé et optimisé de stockage et de distribution des produits. Ce déploiement s’est appuyé sur un important partenariat développé avec les acteurs locaux (Agences régionales de santé de zone et ARS, établissements de santé) ; il sera complété à terme par la mise en place du site de stockage central. La montée en charge de la réserve sanitaire s’est confirmée en 2012, avec plus de 8 000 actes de candidatures enregistrés en fin d’année. L’année 2012 a également été l’occasion de mener une réflexion globale sur la doctrine d’emplois de la réserve dont les enseignements seront tirés en 2013 tant sur les modalités de mobilisation, que de gestion administrative/financière et de formation des réservistes. Sur le plan opérationnel, les réservistes ont été mobilisés dans le cadre de l’aide internationale déployée au Congo à la suite des explosions de Brazzaville, du dispositif prudentiel accompagnant les Jeux Olympiques de Londres et, enfin, en appui aux équipes de maraudes sociales en période de grand froid. BILAN DETAILLE DE L’APPLICATION DE LA CIRCULAIRE DU PREMIER MINISTRE DU 26 MARS 2010 : Gouvernance et pilotage stratégique Le contrat d’objectifs et de performance entre l’EPRUS et le ministère de la santé pour la période 2011-2013 a été signé par le DGS et le DG de l’EPRUS le 1er juin 2011. Le directeur général a reçu une lettre de mission. Le comité de pilotage stratégique s’est réuni le 31 janvier 2012 pour évaluer l’activité de l’année 2011 et confirmer les objectifs pour 2012. La politique immobilière Le siège de l’EPRUS est basé au 21, avenue du Stade de France à Saint Denis La Plaine, en Seine Saint Denis, à proximité d’autres agences sanitaires (HAS, ANSM, etc.). Le SPSI de l’établissement a été présenté lors du conseil d’administration du 28 juin 2012. Par ailleurs, face à la forte charge financière que représentent les prestations de stockage, l’établissement a envisagé la construction d’une plateforme EPRUS sur le site de l’établissement de ravitaillement sanitaire du service de santé des armées à Marolles-Vitry le François (51), dans le cadre de la coopération entre le Service de Santé des Armées et l’EPRUS et afin de réduire les coûts de stockage des produits de santé et dispositifs médicaux. Le coût d’objectif de la construction est fixé à 30 M€ TTC, approuvé le 16 décembre 2009 par le conseil d’administration de l’établissement. Ce coût intègre l’ensemble des coûts inhérents au projet. La réception de l’ouvrage définitif est actuellement prévue pour fin 2014.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 91 -->
 
 Rationalisation des fonctions supports L’établissement a mis en place une nomenclature interne des achats qui a pour vocation de faciliter l’évaluation du montant global des besoins lors de la passation d’un marché public par l’utilisation d’une «grille» commune à l’ensemble des services de l’EPRUS. L’établissement est certifié ISO 9001 2008 depuis le 30 novembre 2010. Cette norme prévoit que tout organisme doit assurer que les produits qu’il achète sont conformes à ses exigences d’achat spécifiées. Il doit établir et mettre en œuvre le contrôle ou d’autres activités nécessaires pour assurer que le produit acheté ou la prestation de service exécutée satisfont aux exigences d’achat spécifiées dans les dossiers de consultation des marchés publics. Sur cette base, l’EPRUS a mis en place une évaluation de ses fournisseurs. L'évaluation permet donc de porter un jugement objectif sur l'exécution du marché et d’identifier les actions à mener sur le plan juridique ou opérationnel afin d’améliorer la qualité des prestations. Afin de définir un socle commun à l’établissement, une grille-type d’évaluation des fournisseurs a été élaborée. L’évaluation devra impérativement être réalisée via cette grille dont les critères peuvent être adaptés en fonction de l’objet du marché. Elle sera effectuée au minimum une fois par semestre à compter du début d’exécution du marché public par le pilote du processus concerné par l’achat ou le référent technique mentionné aux pièces du marché public.
 
@@ -2934,7 +2847,6 @@ Rationalisation des fonctions supports L’établissement a mis en place une nom
 (1) voté
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 <!-- tableau id=p092-t131 pages=92 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2978,7 +2890,6 @@ Rationalisation des fonctions supports L’établissement a mis en place une nom
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 93 -->
 
 <!-- tableau id=p093-t137 pages=93 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2994,7 +2905,6 @@ Rationalisation des fonctions supports L’établissement a mis en place une nom
 BILAN DETAILLE DE L’APPLICATION DE LA CIRCULAIRE DU PREMIER MINISTRE DU 26 MARS 2010 : Gouvernance et pilotage stratégique En matière de gouvernance et de pilotage stratégique, un contrat d’objectifs et de performance pour la période 2011-2014 a été signé entre l’INCa et les ministères chargés de la santé et de la recherche. Celui-ci comporte des engagements et des indicateurs chiffrés et fait l’objet d’un rapport annuel de suivi en Conseil d’administration simultanément au compte financier. En outre, le directeur général de la santé a adressé à la présidente et à la directrice générale de l’INCa un tableau d’objectifs annuels. L’INCa participe également au Comité de Pilotage du Plan Cancer qui se tient une fois par trimestre en présence du DGS. Politique immobilière En matière de politique immobilière, le conseil d’administration de l’INCa a approuvé en avril 2011 un schéma pluriannuel de stratégie immobilière. Celui-ci prévoyait l’abandon du site de Lyon, la renégociation du loyer du siège de l’INCa à 400€/m²/an et la restitution de deux étages afin de respecter le ratio cible de 12m²/agent rappelé par la circulaire du premier ministre du 26 mars 2010. Après avoir restitué ses bureaux de Lyon et renégocié son bail fin 2011, l’Institut a poursuivi l’application de ce schéma en libérant au 31 mars 2012 les 2 étages supérieurs et le 4e sous-sol de l’immeuble qu’il occupe à Boulogne-Billancourt. Rationalisation des fonctions supports L’INCa a cherché à optimiser ses fonctions support. Il a poursuivi sa politique de développement durable et maintenu une politique d’achats rigoureuse et soucieuse de rationaliser ses dépenses.  Par ailleurs un nouvel outil de gestion dématérialisée des appels à projets et conventions est en préparation (marché lancé fin 2012) qui optimisera significativement cette gestion.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 <!-- tableau id=p094-t159 pages=94 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3046,7 +2956,6 @@ L’EPRD 2012 prévoyait un niveau de recettes de 102 M€. La réalisation est 
 S’agissant des recettes, la subvention pour charges de service public financée par le présent programme s’est élevée à 53 M€, soit le niveau de la LFI, après application de la réserve de précaution. Outre la dotation au titre du présent programme, l’INCA a notamment perçu une dotation de 40 M€ au titre du programme 172 par l’intermédiaire de l’ANR, des contributions des autres membres du GIP à hauteur de 6,2 M€, des financements de l’industrie pharmaceutique à hauteur de 1,3 M€. L’INCA a également perçu le reversement de subventions non intégralement utilisées à hauteur de 2 M€.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 95 -->
 
 En dépenses, l’EPRD 2012 prévoyait un montant de 109,3 M€ et l’exécution s’est établie à 97,7 M€. Les principaux éléments expliquant cette sous-consommation sont :
 
@@ -3092,7 +3001,6 @@ Par ailleurs, le montant des engagements au titre des conventions pluriannuelles
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) La prévision 2012 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificatives 2012.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 ### INPES - INSTITUT NATIONAL DE PRÉVENTION ET D’ÉDUCATION POUR LA SANTÉ
 
@@ -3115,7 +3023,6 @@ Le comité stratégique institué en 2010, notamment pour suivre la mise en œuv
 Lors du conseil d’administration du 15 juin 2011, les administrateurs ont approuvé le schéma pluriannuel de stratégie immobilière. Un état des lieux a été réalisé indiquant les évolutions depuis 2002 en termes de surface, nombre d’agents, besoins de l’établissement. Les opérations de stratégie immobilière sur un horizon de 5 ans ont été décrites. La renégociation du bail conduite en 2011 avec l’appui de France Domaine a permis d’aboutir à des conclusions plutôt avantageuses par rapport à la situation précédente (gain annuel de 400 k€ HT). Suite à la note du 3 janvier 2012 du directeur général des Finances publiques demandant aux opérateurs de l’État de présenter les économies immobilières réalisées en 2011 et prévues pour les cinq ans à venir, une information a été présentée au conseil d’administration du 21 mars 2012. La rationalisation des dépenses immobilières reste cependant à poursuivre.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 97 -->
 
 #### Rationalisation des fonctions supports
 
@@ -3166,7 +3073,6 @@ Dès 2012 l’INPES s’est engagé dans une recherche d’optimisation par une 
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 <!-- tableau id=p098-t131 pages=98 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3196,7 +3102,6 @@ Dès 2012 l’INPES s’est engagé dans une recherche d’optimisation par une 
 La progression des recettes entre le budget et l’exécution s’explique tout d’abord par les recettes fiscales liées à la taxe nutrition. Cette augmentation a été prise en compte en cours d’année afin d’intégrer les rappels concernant le non recouvrement de cette taxe sur les années antérieures. Cette progression s’explique également par le non versement des tranches de subventions lorsque les bénéficiaires ne peuvent justifier en totalité l’utilisation des dépenses initialement prévues. La subvention de l’État est en diminution d’un million d’euros entre le budget prévisionnel et le compte financier.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 99 -->
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3243,7 +3148,6 @@ BILAN DETAILLE DE L’APPLICATION DE LA CIRCULAIRE DU PREMIER MINISTRE DU 26 MAR
 - le renforcement des programmes de surveillance prioritaire et leur articulation avec les objectifs et les plans nationaux de santé publique est conforme aux engagements pris ;
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 - les objectifs de performance dédiés à la connaissance et à la surveillance épidémiologique des risques professionnels ont été conduits en partenariat étroit avec la DGT ;
 
@@ -3262,7 +3166,6 @@ BILAN DETAILLE DE L’APPLICATION DE LA CIRCULAIRE DU PREMIER MINISTRE DU 26 MAR
 - au remplacement d'un véhicule de transport en commun 15 places par un véhicule 22 places.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 101 -->
 
 En 2012, le parc automobile passe ainsi de 9 à 6 véhicules. S’agissant du fonctionnement de l’InVS, l’année 2012 s’est inscrite dans la poursuite de la politique d’un recours accru et à chaque fois que possible, à des conventions avec l’UGAP pour les prestations ou acquisitions permettant le fonctionnement quotidien de l’Institut. Ceci a ainsi permis de continuer à concentrer les moyens de l’unité marchés de l’Institut sur les marchés « métiers » ou sur les besoins très spécifiques, comme par exemple, l’analyse des risques liés aux systèmes d’information ou l’organisation des Journées de l’InVS.
 
@@ -3305,7 +3208,6 @@ En 2012, le parc automobile passe ainsi de 9 à 6 véhicules. S’agissant du fo
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLR 2012 -->
 
 <!-- tableau id=p102-t131 pages=102 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3362,7 +3264,6 @@ Les recettes autres que celles de l’État s’élèvent à 4,3 M€, dont 2,8 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 103 -->
 
 <!-- tableau id=p103-t137 pages=103 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3379,7 +3280,6 @@ Les recettes autres que celles de l’État s’élèvent à 4,3 M€, dont 2,8 
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) La prévision 2012 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificatives 2012. Le nombre d’équivalents temps plein consommés au 31 décembre 2012 est de 405 pour 415 autorisés. Il convient toutefois de noter la saturation du plafond d’emplois en ETPT comme l’année passée.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Prévention, sécurité sanitaire et offre de soins Programme n° 204 ANALYSE DES COÛTS PLR 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3426,7 +3326,6 @@ sanitaires, sociales, du sport, de la jeunesse et de la vie associative
 19- Modernisation de l'offre de soins
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins ANALYSE DES COÛTS Programme n° 204 105 -->
 
 <!-- tableau id=p105-t180 pages=105 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3470,7 +3369,6 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Prévention, sécurité sanitaire et offre de soins Programme n° 204 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p106-t156 pages=106 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -3509,7 +3407,6 @@ Le programme 204 « Prévention, sécurité sanitaire et offre de soins » bén�
 - des crédits de personnel et de fonctionnement courant indivis des services centraux et déconcentrés, en provenance de l’action 06 « Soutien à l’administration sanitaire, sociale, du sport, de la jeunesse et de la vie associative » ; ces crédits sont destinés aux actions de modernisation de l’administration sanitaire et sociale, aux frais de gestion et d’organisation des concours liés à l’activité du programme, aux frais de contentieux, aux loyers, à l’exploitation et à l’entretien du patrimoine immobilier, à la formation et à l’action sociale. Enfin, une subvention versée depuis l’action 01 « Fonctions de pilotage et de contrôle » au groupement d'intérêt public dénommé « Ensemble pour une solidarité thérapeutique hospitalière en réseau » (GIP ESTHER), est redéployée sur l’action 13 « Prévention des risques infectieux liés et des risques aux soins » du programme 204. Il s’agit d’une prise en compte directe de la subvention sur l’action concernée, en conséquence, le montant ne fait pas l’objet d’une ventilation au prorata des effectifs de l’action.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2012 Prévention, sécurité sanitaire et offre de soins ANALYSE DES COÛTS Programme n° 204 107 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3543,7 +3440,6 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Prévention, sécurité sanitaire et offre de soins Programme n° 204 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p108-t113 pages=108 -->
 |  |  |
@@ -3558,7 +3454,6 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 L’identification des coûts complets a été réalisée sur la base des restitutions issues de la comptabilité générale. Ils comprennent des charges décaissées (personnel, fonctionnement, subventions, intervention) et des charges non décaissées calculées en fin d’exercice (charges à payer, charges constatées d’avance, provisions pour charges et stock). Les charges à payer (hors immobilisation) et les dotations aux provisions pour risques et charges rattachées à l’exercice 2012, ainsi que les charges constatées d’avance (à rattacher à l’exercice 2012), ont été recensées par programme et action. Les coûts directs constatés pour le présent programme sont supérieurs de 55 M€ aux dépenses budgétaires, écart principalement imputable au montant des provisions pour charges et risques comptabilisées sur l’action 01 « pilotage de la politique de santé publique » de ce programme. Les déversements des coûts directs ont été établis en suivant les mêmes règles que pour les dépenses budgétaires, au prorata des ETPT réalisés en 2012. Le coût complet 2012 s’élève à 801 M€ contre 648,7 M€ en 2011. L’augmentation entre les deux exercices est liée notamment au versement d’une subvention pour charges de service public à l’ANSM, ainsi qu’à une provision pour litige enregistrée au 31/12/12 pour un montant de 54,7 M€. Au total, les coûts complets constatés pour le programme 204 sont supérieurs de 44,8 M€ par rapport aux dépenses complètes de l’exercice.
 
 <!-- p. 109 -->
-<!-- entete-page: PROGRAMME 183 -->
 
 # Protection maladie
 
@@ -3578,7 +3473,6 @@ L’identification des coûts complets a été réalisée sur la base des restit
 <!-- /sommaire -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Protection maladie Programme n° 183 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3603,7 +3497,6 @@ Il convient de noter néanmoins que le budget de l’État ne constitue qu’une
 Ainsi, le poids des trois dispositifs du programme 183 est très différent s’il est rapporté au montant de l’effort public annuel total. Les dispositifs CMU complémentaire et ACS représentent 67 % du coût total (2 160 M€), l’AME 22 % (702 M€) et le FIVA 11 % (362 M€). Le choix des objectifs et indicateurs de performance du programme “Protection maladie” traduit la double volonté, d'une part, de garantir l'accès aux droits et de mesurer la satisfaction des usagers et, d'autre part, de mettre en œuvre une gestion rigoureuse des politiques menées, grâce à une politique active de contrôle et de lutte contre la fraude. Globalement, les résultats de l’année 2012 tendent à montrer que les efforts doivent être poursuivis. Pour la première action, le bilan de la performance du programme “Protection maladie” montre que les efforts engagés en matière d’accès aux soins doivent être soutenus. Dans les centres d’examen de santé, qui n’accueillent qu’une partie de la population concernée, les écarts entre bénéficiaires et non bénéficiaires de la CMU complémentaire dans le non recours aux soins se dégradent. Les objectifs ne sont  pas non plus atteints en matière de réduction d’écart de dépense entre bénéficiaires de la CMU complémentaire et bénéficiaires du régime général, mais cet écart s’est stabilisé. Il convient de souligner d’une part, que les bénéficiaires de la CMU complémentaire sont de façon générale atteints de pathologies plus lourdes que le reste de la population et, d’autre part, que l’amélioration constatée de l’accès aux soins des bénéficiaires de la CMU complémentaire peut aussi être le signe d’un état de santé dégradé. En ce sens, un objectif de réduction de l’écart ne doit se concevoir que sur le long terme. Enfin, il convient de souligner la forte implication du réseau de la CNAMTS sur le contrôle de l’accès au dispositif, qui a permis une réduction importante du taux de divergence entre les ressources déclarées par les bénéficiaires potentiels et les ressources contrôlées alors même que le nombre de dossiers contrôlés a augmenté.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 183 Protection maladie 111 -->
 
 En ce qui concerne l’accès aux soins des étrangers en situation irrégulière, l’effort en faveur de l’efficience et l’efficacité socio-économique de cette politique doit être poursuivi, notamment via la réduction des délais d’instruction des dossiers et la lutte contre la fraude, via le renforcement des contrôles, qui constituent un objectif majeur de la direction de la sécurité sociale (DSS) et de la CNAMTS. En 2012, la diminution du taux de divergence sur les ressources déclarées témoigne de l’effet pédagogique des contrôles, concourant à une déclaration plus systématique des éléments de ressources. En revanche, il est encore constaté en 2012 un allongement du délai courant entre la demande d’AME et l’ouverture du droit, résultant des modifications de procédures liées à la mise en place du nouveau titre d’admission, sur papier sécurisé et sous pochette plastique scellée, comportant la photographie du bénéficiaire pour tous les titulaires de plus de 16 ans, ainsi que par l’obligation d’acquittement d’un droit de timbre par tout bénéficiaire majeur lors de la délivrance du titre d’admission entre mars 2011 et juillet 20125. En ce qui concerne le FIVA, la direction du fonds s’est efforcée de mettre en œuvre, dès 2009, les recommandations du rapport IGAS-IGF de 2008, qui a mis en évidence un retard de traitement des dossiers et la nécessité de procéder à des réorganisations. Dès 2010, les réorganisations mises en place ont permis une nette amélioration des délais de paiement qui n’a pas pu être maintenue en 2011 en raison notamment d’un nombre important de personnels absents à l’agence comptable. Les mesures prises en 2012 (dématérialisation des dossiers, simplification des procédures et affectation d’un nombre plus important d’agents aux mandatements) ont permis une amélioration des offres payées dans un délai réglementaire de deux mois (70 % contre 57 % en 2011 pour les pathologies graves et 70 % contre 60 % en 2011 pour les pathologies bénignes), sans toutefois permettre au fonds d’atteindre l’objectif fixé dans le PAP 2012, en raison de difficultés particulièrement importantes cette année pour disposer de coordonnées bancaires à jour des demandeurs. Quant au délai de présentation des offres aux victimes de pathologies graves, il s’est dégradé par rapport à 2011 (43 % des offres présentées dans le délai légal de six mois contre 56 %). Toutefois, cette dégradation est liée à l’action positive du FIVA sur le nombre de dossiers en stock. En effet, le fonds a réduit de façon importante le nombre de dossiers de victimes pour lesquels aucune offre n’avait été faite (4 887 dossiers au 31 décembre 2012 contre 6 485 au 31 décembre 2011), Ainsi, il a présenté un nombre conséquent d’offres pour lesquelles les demandes avaient été déposées plus de six mois auparavant. Par ailleurs, la complexité croissante des dossiers due au nombre important d’ayants droit, constatée en 2011, se confirme et explique également l’allongement des délais de présentation des offres à ces derniers en 2012. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3624,7 +3517,6 @@ En ce qui concerne l’accès aux soins des étrangers en situation irrégulièr
 [^5]: 5 Droit de timbre mis en place par la loi de finances pour 2011 et abrogé par la loi n°2012-958 du 16 août 2012 de finances rectificative pour 2012
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3673,7 +3565,6 @@ Mode de calcul :
 Depuis 2008, cet indicateur mesure le taux de dossiers présentant des divergences entre les ressources déclarées et les ressources effectivement constatées lors du contrôle, sachant que la quasi-totalité des dossiers est désormais contrôlée (globalement, le taux de contrôle atteint 78,96 % des dossiers en 2008, 98,74 % en 2009, 98,43 % en 2010, 98,07 % en 2011 et 96,51 % en 2012). Les contrôles sont effectués de manière systématique auprès des caisses d’allocations familiales (CAF) pour tous les demandeurs de la CMU complémentaire allocataires d’une CAF et de manière ponctuelle, en cas de doute, auprès de la direction générale des finances publiques (DGFiP).
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 183 Protection maladie 113 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3694,7 +3585,6 @@ L’impact de la situation économique générale dégradée se manifeste égale
 [^6]: 6 Étude IRDES sur le renoncement aux soins menées à partir des enquêtes santé protection sociale, dont la dernière a été réalisée en 2010 sur la base des données 2008, portant sur un échantillon de 22 000 personnes ; enquête du CETAF sur le renoncement des bénéficiaires de la CMUc consultant en Centre d’examens de santé ; étude de la CNAMTS sur le reste à charge des bénéficiaires de la CMUc 7 Utilisé comme indicateur de l’état de santé globale dans les études nationales et internationales sur la base d’une auto-évaluation des personnes par questionnaire, la note de santé perçue est effectivement corrélée, dans les centres d’examen de santé, avec des indicateurs objectifs relatifs à l’état de santé (sur la base d’examens biologiques, notamment)
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Pour mesurer l’impact des efforts engagés en faveur de l’amélioration de l’accès aux soins, le projet annuel de performance pour 2013 a acté l’évolution de ces deux sous-indicateurs (pour le recueil des données 2014) en les étendant aux bénéficiaires de l’aide au paiement d’une complémentaire de santé (ACS), permettant de mesurer l’accès aux soins de l’ensemble des personnes disposant de faibles ressources, qu’elles soient bénéficiaires de la CMU-c ou de l’ACS. Indicateur.1.1 Sous-indicateur 3
 
@@ -3723,7 +3613,6 @@ Mode de calcul :
 Le délai d’instruction correspond au délai qui s’écoule entre la date de réception du dossier complet par l’organisme instructeur et la date de délivrance d’une attestation de droits. Cette information est recueillie mensuellement par le système d’information de la CNAMTS auprès de la totalité des CPAM et CGSS, organismes gestionnaires de l’aide médicale de l’État. 8 Presse médicale, juin 2011, « Surmortalité et hospitalisations plus fréquentes des bénéficiaires de la couverture médicale universelle complémentaire en 2009 » – CNAMTS / Etude et résultats n°793, mars 2012
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 183 Protection maladie 115 -->
 
 La CNAMTS a mis en place, dans le cadre de ses travaux d’harmonisation de la gestion de l’AME, un dispositif de reporting qui est effectif depuis le second semestre 2007. A ce titre, des informations chiffrées relatives à l’activité de ce processus sont collectées trimestriellement auprès des CPAM et CGSS (Caisses générales de la sécurité sociale). La CNAMTS agrège les résultats en pondérant le délai moyen par le volume d’attestations de droits délivrées par chaque organisme gestionnaire de l’aide médicale de l’État
 
@@ -3768,7 +3657,6 @@ Le délai moyen d’instruction des dossiers d’AME est de 31 jours en 2012 au 
 - l’acquittement du droit forfaitaire annuel de 30 euros par tout bénéficiaire majeur depuis le 1er mars 2011 et jusqu’en juillet 2012 lors de la remise du titre d’admission.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Outre la charge de travail supplémentaire induite par la remise du titre en mains propres, le retrait du titre d’admission a pu être différé du fait de la mise en place du timbre (difficulté à réunir la somme correspondant au paiement du timbre fiscal, etc.). L’abrogation du droit de timbre à compter du 4 juillet 2012 pourrait expliquer la moindre progression du délai moyen d’instruction que l’année précédente.
 
@@ -3797,7 +3685,6 @@ Les offres « présentées » correspondent aux demandes transmises au FIVA, tra
 L’indicateur prend en compte les délais liés d’une part, à la communication des pièces par les organismes de sécurité sociale, d’autre part, au passage en commission d'examen des circonstances de l'exposition à l'amiante (CECEA), et, enfin aux demandes d’expertises médicales, qui s’imputent sur le délai de 6 mois courant à compter de la recevabilité du dossier au FIVA.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 183 Protection maladie 117 -->
 
 ### INDICATEUR 3.2 : Pourcentage des offres payées dans le délai réglementaire de deux mois
 
@@ -3835,7 +3722,6 @@ L’objectif de 90 % des offres présentées aux victimes dans le délai de deux
 [^9]: 9 Le niveau incompressible du nombre de dossiers n’ayant donné lieu à aucune offre en fin d’exercice dépend des délais de transmission d’un dossier complet par les demandeurs et des délais d’instruction incompressibles par le FIVA : ici ce nombre est déterminé en retenant la moitié du flux de nouveaux dossiers de l’année au titre des délais d’instruction - 6 mois - auxquels s’ajoute un sixième du flux des nouveaux dossiers au titre des dossiers incomplets.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3876,7 +3762,6 @@ L’objectif de 90 % des offres présentées aux victimes dans le délai de deux
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 183 Protection maladie 119 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3915,7 +3800,6 @@ L’objectif de 90 % des offres présentées aux victimes dans le délai de deux
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3934,7 +3818,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 183 Protection maladie 121 -->
 
 <!-- tableau id=p121-t236 pages=121 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3957,7 +3840,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3986,7 +3868,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 183 Protection maladie 123 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES10
 
@@ -4025,7 +3906,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^10]: 10 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 11 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2012 ou 2011) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4061,7 +3941,6 @@ Le passage du PLF à la LFI s’explique par une majoration de crédits à titre
 Le montant de la réserve initiale s’élève à 38,3 M€ en AE = CP. 0,3 M€ ont fait l’objet d’une annulation en loi n°2012-354 du 14 mars  2012 de finances rectificative pour 2012. 1,3 M€ ont fait l’objet d’un surgel en cours de gestion. Au 12/11/12, le montant de la réserve s’élevait à 39,3 M€. 36,3 M€ ont été dégelés afin de financer les besoins de crédits sur l’Aide Médicale d’État de droit commun. Le solde (3 M€) a été annulé par décret d’avance en fin de gestion 2012.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 183 Protection maladie 125 -->
 
 <!-- tableau id=p125-t170 pages=125 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4097,14 +3976,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’écart entre les AE et les CP s’explique par un retrait d’engagement de -72 € intervenu en 2012, d’où l’absence de besoin en CP au-delà du 31/12/12.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 183 Protection maladie 127 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4147,7 +4024,6 @@ Le montant de dépense de 191 euros enregistré sur l’action 1 en dépense de 
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 En 2012, les crédits de l’action « Aide médicale de l’État » (AME) recouvrent exclusivement des dépenses de « transferts indirects aux ménages » (titre 6). Les montants de 527 469 € en AE et de 527 541 € en CP ayant été consommés en titre 3 correspondent en réalité à des dépenses d’intervention d’AME du titre 6, qui ont fait l’objet d’une imputation budgétaire et comptable erronée. L’écart entre les AE et les CP s’explique par un retrait d’engagement de -72 € intervenu en 2012, venant minorer le montant d’AE consommé.
 
@@ -4178,7 +4054,6 @@ Les dépenses d’intervention ne concernent en réalité que des transferts aux
 [^12]: 12 L’écart s’explique par les corrections techniques suivantes : - neutralisation d’une dépense négative de -34 € ; - ré-imputation des crédits comptabilisés par erreur sur les actions 01 et 03 du programme respectivement à hauteur de 191 € et de 2 618 €.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 183 Protection maladie 129 -->
 
 - Les dépenses enregistrées par l’assurance maladie s’élèvent à 581,6 M€, en diminution de 4,5 % (27 M€) par rapport à 2011 : Le montant des dépenses AME enregistrées par la CNAMTS en 2012 s’est élevé à 581,6 M€, soit une diminution de 4,5 % par rapport à 2011. La réforme de la tarification des séjours hospitaliers dans le champ « médecine chirurgie obstétrique » –MCO-a bien permis à l'État de réaliser une économie de près de 54 M€, soit une diminution de 25 % du coût sur le champ MCO des établissements publics (écart avec l'ancienne tarification reconstituée pour 2012). Mais l’économie générée par la réforme de la tarification a été contrebalancée par la hausse tendancielle du coût des séjours en établissement public de santé à hauteur de +12 %, soit +27 M€ avant réforme sur le champ MCO 2012 (comparaison entre un coût reconstitué avant réforme pour 2012 et la facturation 2011 sur le même champ MCO). Ce coût s’explique par la hausse du nombre des séjours (+5 %) et du nombre de patients à (+3 %). Cette hausse résulte en outre de l'allongement de la durée et de l'augmentation de la sévérité des séjours. Au total cette évolution de la dépense AME est donc marquée par :
 
@@ -4191,7 +4066,6 @@ Les dépenses d’intervention ne concernent en réalité que des transferts aux
 [^13]: 13 sur les 3 premiers trimestres de 2012
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### 2°) Deuxième poste de dépenses de l’action AME : le financement des soins urgents
 
@@ -4217,7 +4091,6 @@ Depuis 2004, une dotation forfaitaire est versée par l’État à la CNAMTS au 
 Le montant de dépense de fonctionnement de 2 618 euros enregistré sur l’action correspond à une erreur d’imputation. Ce montant est à transférer sur l’action 2 du programme.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 183 Protection maladie 131 -->
 
 <!-- tableau id=p131-t150 pages=131 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4253,7 +4126,6 @@ Les résultats de l’exécution de 2012 dépassent les hypothèses retenues dan
 2012 : 63 500 € contre 58 000 € en 2011. L’évolution du coût moyen par dossier peut notamment s’expliquer par l’augmentation importante du nombre d’offres faites aux ayant droits pour chaque dossier victime. En 2012, le montant total des dépenses du FIVA atteint ainsi 480,7 M€ dont 473,5 M€ au titre des indemnisations (provisions incluses), alors que ces dépenses avaient été estimées à 450 M€ dans le PAP 2012, le coût moyen par dossier et nombre d’offres étant supérieurs aux prévisions (respectivement 63 500 € de coût moyen constaté contre 58 000 € dans le PAP et 7 565 offres faites aux victimes contre 7 500 dans le PAP). Un prélèvement sur le fonds de roulement, qui s’établissait fin 2011 à 400,2 M€, a permis de financer ces dépenses supplémentaires en 2012. Le résultat au titre de l’exercice 2012 s’élève à -47 M€. Le résultat cumulé à fin 2012 s’élève ainsi à 298 M€.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Protection maladie Programme n° 183 OPÉRATEURS PLR 2012 -->
 
 ## OPÉRATEURS
 
@@ -4284,7 +4156,6 @@ Les résultats de l’exécution de 2012 dépassent les hypothèses retenues dan
 (*) Source : plafond voté en LFI 2011 ou le cas échéant en LFR pour la prévision et RAP 2011 pour la réalisation
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2012 OPÉRATEURS Programme n° 183 Protection maladie 133 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4303,7 +4174,6 @@ La convention entre l’État et le Fonds CMU déterminant les modalités de ver
 Les objectifs de performance annuels, servant à fixer la part variable de rémunération du directeur, sont notifiés au directeur du Fonds. Leur réalisation est évaluée par le directeur de la sécurité sociale. Politique immobilière Le projet de schéma pluriannuel de stratégie immobilière –SPSI– du Fonds CMU a été présenté au conseil d’administration du 3 octobre 2012. Le ratio moyen d’occupation du Fonds CMU (14,8 m2 par agent, pour 9,1 agents) est proche du ratio moyen défini par le gouvernement (12m2). Le montant du loyer du bail commercial du Fonds est sensiblement inférieur au prix du marché.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Protection maladie Programme n° 183 OPÉRATEURS PLR 2012 -->
 
 ### COMPTE FINANCIER 2012 DE L’OPÉRATEUR
 
@@ -4344,7 +4214,6 @@ Les recettes du Fonds étaient constituées de 2009 à 2012, du seul produit de 
 - le Fonds CMU assure le financement de la CMU complémentaire, soit le remboursement par le Fonds CMU, sur la base d’un forfait annuel par bénéficiaire, des dépenses des régimes obligatoires et des organismes de protection complémentaire (OC) au titre de la CMU complémentaire. Le montant de ces dépenses s’élèvent à 1 660 M€ en 2012, pour un nombre moyen de bénéficiaires de +2,2 % (vs +0,6 % dans le budget prévisionnel).
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2012 OPÉRATEURS Programme n° 183 Protection maladie 135 -->
 
 - Le Fonds CMU assure également le financement du dispositif d’aide au paiement d’une complémentaire santé (ACS), mis à la charge du Fonds depuis le 1er janvier 2009. Le montant de l’aide s’élève depuis le 1er janvier 2010 à 100 € par personne de moins de 16 ans, 200 € par personne âgée de 16 à 49 ans, 350 € par personne âgée de 50 à 59 ans et 500 € par personne âgée de 60 ans ou plus.
 
@@ -4366,7 +4235,6 @@ Dans ces conditions, le montant de la dépense s’élève à  201 M€ (+20 %) 
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) La prévision 2012 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificatives 2012.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection maladie Programme n° 183 ANALYSE DES COÛTS PLR 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4409,7 +4277,6 @@ sanitaires, sociales, du sport, de la jeunesse et de la vie associative
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 183 Protection maladie 137 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -4454,7 +4321,6 @@ Modalités de déversement
 Le programme 183 « Protection maladie » bénéficie de la ventilation des crédits du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » au prorata des effectifs (ETPT réalisés) mobilisés sur chacune de ses actions, suivant les mêmes modalités que celles retenues pour l’analyse des coûts de la LFI 2012. Les clés de déversement retenues pour la comptabilité d’analyse des coûts du RAP 2012 s’appuient sur les données communiquées dans le cadre du PAP 2012, à partir de l’enquête-activité qui identifie les effectifs contribuant aux politiques publiques des ministères sociaux. Cette enquête a ainsi permis d’actualiser pour 2012 les clés de déversement mises en œuvre entre le programme support et chaque programme de politique publique ; elle tient compte de l’organisation territoriale de l’État.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection maladie Programme n° 183 ANALYSE DES COÛTS PLR 2012 -->
 
 Les crédits du programme 124 ventilés sur le programme correspondent à :
 
@@ -4485,7 +4351,6 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 183 Protection maladie 139 -->
 
 <!-- tableau id=p139-t113 pages=139 -->
 |  |  |

@@ -34,7 +34,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## PENSIONS
 
@@ -45,7 +44,6 @@ errata: []
 ##### Programme 743 – Pensions militaires d’invalidité et des victimes de guerre et autres pensions
 
 <!-- p. 5 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 5 -->
 
 ## Synthèse
 
@@ -73,7 +71,6 @@ La section 2 – « Ouvriers des établissements industriels de l’État » ret
 La section 3 – « Pensions militaires d’invalidité et des victimes de guerre et autres pensions » retrace, en dépenses (1 991 M€ en LFI 2016 sur le programme 743) et en recettes (1 991 M€ en LFI 2016), les opérations relatives aux pensions militaires d’invalidité et des victimes de
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 <!-- tableau id=p006-t145 pages=6 -->
 |  |
@@ -95,7 +92,6 @@ Au total, les recettes ont connu une nette croissance de 3,2 % en 2017, contre 0
 [^1]: 1 Parcours professionnels, carrières et rémunérations.
 
 <!-- p. 7 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 7 -->
 
 ##### Un solde cumulé de 5,1 Md€ à fin 2017
 
@@ -112,7 +108,6 @@ Le CAS Pensions ne présente pas de problème de soutenabilité à court terme. 
 [^2]: 2 Cour des comptes, Les pensions de retraite des fonctionnaires, rapport public thématique, octobre 2016.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 #### Les recommandations de la Cour
 
@@ -133,7 +128,6 @@ En réponse au référé du Premier président de la Cour des comptes du 6 juin 
 [^3]: 3 Service des retraites de l’État.
 
 <!-- p. 9 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 9 -->
 
 \2. Confirmer l’objectif du transfert au SRE de la totalité des missions d’instruction des dossiers de demande de liquidation des retraites et d’information pour toutes les administrations et accélérer significativement son calendrier de mise en œuvre (nouvelle recommandation).
 
@@ -152,7 +146,6 @@ La Cour formule deux recommandations au titre de l’exercice 2017. Une recomman
 \3. Faire figurer dans les documents budgétaires les projections d’évolution du solde annuel et cumulé du CAS Pensions à un horizon d’au moins trois ans et détailler les hypothèses sous-jacentes (recommandation nouvelle).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -171,7 +164,6 @@ Introduction ...................................................................
 ###### 3.1 Le suivi des recommandations formulées au titre de 2016... 41 3.2 Les recommandations formulées au titre de 2017 ................ 42
 
 <!-- p. 11 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 11 -->
 
 ## Introduction
 
@@ -188,12 +180,10 @@ La section 2 – « Ouvriers des établissements industriels de l’État » ret
 [^4]: 4 Ces pensions concernent les seuls fonctionnaires titulaires. Les agents non titulaires relèvent pour leur retraite de base du régime général de la sécurité sociale et de l’IRCANTEC pour leur retraite complémentaire.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La section 3 – « Pensions militaires d’invalidité et des victimes de guerre et autres pensions » retrace les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre, ainsi que diverses prestations au titre d’engagements historiques et de la reconnaissance de la Nation en application du code des pensions militaires d’invalidité et des victimes de guerre (CPMIVG). Les recettes proviennent pour leur quasi-totalité de subventions du budget général, notamment le programme 169 de la mission Anciens combattants, mémoire et liens avec la Nation Les dépenses sont rattachées au programme 743 placé sous la responsabilité du directeur du SRE. Les crédits ouverts en LFI pour 2017, 1 940 M€ (AE=CP), constituent 3,4 % de l’ensemble de ceux du CAS.
 
 <!-- p. 13 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 13 -->
 
 # 1. LES RESULTATS DE L’EXERCICE
 
@@ -225,7 +215,6 @@ Le rythme de progression des recettes marque en 2017 une nette accélération (+
 [^5]: 5 Cour des comptes, rapport public annuel, février 2017.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Ainsi, la masse salariale de l’État devait progresser sur la seule année 2017 autant que sur les six exercices 2011 à 2016.
 
@@ -238,7 +227,6 @@ Source : Cour des comptes
 La quasi-totalité des dépenses du CAS correspondant à des dépenses de « guichet », celles-ci ne peuvent pas faire l’objet d’un pilotage en cours d’année, en dehors de l’ajustement en fin d’année du taux de contribution employeurs, possibilité à laquelle il n’a pas été fait recours depuis décembre 2013. Le respect des prévisions initiales, en recettes comme en dépenses, dépend pour une très large part de la qualité des hypothèses de programmation.
 
 <!-- p. 15 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 15 -->
 
 ### 1.2 Les recettes : évaluation initiale, modifications en cours d’exercice et exécution
 
@@ -255,7 +243,6 @@ Les taux de contribution employeur (civils, militaires, allocations temporaire d
 [^6]: 6 L’assiette contributive correspond à la partie de la masse salariale des agents publics dite « indiciée ». Elle comprend la masse des traitements et soldes, les bonifications indiciaires ainsi que certaines indemnités prises en compte pour le calcul de la pension de retraite, telles que les indemnités de sujétion spéciale de police ou de gendarmerie, l’indemnité mensuelle de technicité versée aux agents relevant des administrations et juridictions financières, etc… 7 Dont les corps de fonctionnaires ont été mis, par ailleurs, en extinction.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le taux de la retenue pour pensions (cotisation salariale) a augmenté de + 0,35 point en 2017 par rapport à l’exercice précédent, conformément à ce qui a été décidé à l’occasion de la réforme des retraites de 2010, afin d’aligner progressivement ce taux sur l’effort contributif des salariés du secteur privé. Assis sur les traitements et éléments de rémunérations « indiciés », il s’est élevé en 2017 à 10,29 %8.
 
@@ -272,7 +259,6 @@ En prévision initiale, les recettes de cotisations salariales et de contributio
 [^8]: 8 Article 11 du décret n° 2014-1531 du 17 décembre 2014 relatif au taux des cotisations d’allocations familiales et d’assurance vieillesse de divers régimes de sécurité sociale.
 
 <!-- p. 17 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 17 -->
 
 L’estimation des assiettes est plus difficile pour les établissements publics et les collectivités territoriales employant des fonctionnaires affiliés au régime des pensions civiles et militaires de l’État. En effet, leurs systèmes d’information ne permettent pas de disposer a priori d’une vision précise de l’assiette contributive.
 
@@ -315,7 +301,6 @@ Les recettes de la section 1 ont été inférieures de 187 M€ aux prévisions 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 L’écart en recettes provient essentiellement des contributions employeurs (- 281 M€), s’agissant principalement des fonctionnaires civils de l’État (- 284 M€). Selon la direction du budget, cet écart est principalement lié aux modalités d’exécution du schéma d’emplois. Les ministères de l’éducation nationale et de l’enseignement supérieur ont eu des difficultés à recruter des titulaires et ont donc recruté davantage de contractuels et de vacataires, ce qui explique près de la moitié de l’écart (140 M€).  Les ministères de l’intérieur et des armées ont connu des difficultés similaires pour leurs agents civils avec pour conséquences des recettes inférieures respectivement de 35 M€ et 24 M€ à la prévision. Le reste de l’écart est réparti sur les autres ministères.
 
@@ -339,7 +324,6 @@ Contrairement aux années précédentes, les contributions employeurs issues d�
 [^9]: 9 Le taux est fixé de façon à limiter les distorsions de concurrence. Conformément à aux dispositions du b (La Poste) et c (orange SA.) de l’article 30 de la loi n° 90-568 du 2 juillet 1990 modifiée par la loi n° 2016-483 du 20 avril 2016, le taux dit d’équité concurrentielle » « est calculé de manière à égaliser les niveaux de charges sociales et fiscales obligatoires assises sur les salaires entre France Telecom et les autres entreprises du secteur des télécommunications relevant du droit commun des prestations sociales, pour ceux des risques qui sont communs aux salariés de droit commun et aux fonctionnaires de l’État ».
 
 <!-- p. 19 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 19 -->
 
 À la différence d’Orange S.A., les recettes en provenance de La Poste ont été légèrement sous-exécutées en raison d’une assiette de cotisation moins dynamique que prévu et de l’application d’un taux plus bas qu’en 2016 : 34,80 % contre 35,05 % l’année précédente.
 
@@ -371,7 +355,6 @@ S’agissant des cotisations sociales, la prévision supposait une diminution pa
 [^10]: 10 Voir les notes d’analyse de l’exécution budgétaire du CAS Pensions pour les exercices 2011 et 2012.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le taux de la retenue pour pension des personnels ouvriers de l’État, identique à celui des fonctionnaires civils, est passé de 9,94 % en 2016 à 10,29 % en 2017. Le taux de la contribution employeur a été fixé à 34,51 % depuis le 1er janvier 201611.
 
@@ -386,7 +369,6 @@ Au-delà des cotisations et des contributions d’équilibre de l’État, les a
 [^11]: 11 Le taux employeur suit depuis le 1er janvier 2012 (décret n° 2011-2079 du 30 décembre 2011) une évolution identique à celle du taux de cotisations employeur d’un salarié non cadre du secteur privé (cotisation employeur vieillesse au régime général, part patronale de la cotisation ARRCO et taux employeur AGFF), qui est passé de 16,15 % en 2015 à 16,25 % en 2016. 12 Annexe Jaune Pensions du PLF 2017
 
 <!-- p. 21 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 21 -->
 
 ###### 1.2.2.2 L’exécution des recettes de la section 2
 
@@ -408,7 +390,6 @@ Au-delà des cotisations et des contributions d’équilibre de l’État, les a
 En exécution, les recettes ont été inférieures de 15,3 M€ à la prévision initiale. L’écart le plus important concerne les versements pour compensation démographique : l’exécution est inférieure de 12,9 M€ à la prévision (- 18 %). Cette moindre recette tient au fait que d’autres régimes de retraite ont vu leur équilibre démographique se dégrader plus fortement que celui des ouvriers de l’État.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### 1.2.3 Les recettes de la section 3 « Pensions militaires d'invalidité et des victimes de guerre et autres pensions »
 
@@ -436,7 +417,6 @@ En exécution, les recettes ont été inférieures de 15,3 M€ à la prévision
 La prévision de recettes de la section 3 résulte directement de la prévision de dépenses : en fonction des prévisions relatives à chacune des prestations financées par le programme 743 (infra), des recettes d’un même montant sont inscrites afin d’assurer l’équilibre de la section en prévision. Ces recettes sont financées par des versements de différents programmes du budget général.
 
 <!-- p. 23 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 23 -->
 
 ###### 1.2.3.2 L’exécution des recettes de la section 3
 
@@ -474,7 +454,6 @@ Les recettes visant à financer les dépenses de la section 3 sont versées suit
 Deux paramètres interviennent essentiellement dans la budgétisation des crédits : les revalorisations de pensions et les hypothèses d’entrées en paiement et de sorties.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### 1.3.1.1.1 La revalorisation des pensions
 
@@ -497,7 +476,6 @@ Avec 53 880 M€ de dépenses, le programme 741 a connu une sur-exécution de l�
 [^13]: 13 Le CPCMR prévoit également des pensions d’orphelins.
 
 <!-- p. 25 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 25 -->
 
 <!-- tableau id=p025-t201 pages=25 -->
 - **Titre** : Tableau n° 9 : Les dépenses du programme 741
@@ -534,7 +512,6 @@ L’écart sur les pensions civiles (- 50 M€) s’explique par les facteurs su
 [^14]: 14 Plus de 600 000 décès constatés en 2017, contre 550 000 en tendance de longue période.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 -Les revalorisations de pensions, indexées sur l’inflation ont été de 0,8 % contre 0,6 % en LFI, entraînant un impact positif sur la dépense de l’ordre de 21 M€.
 
@@ -579,7 +556,6 @@ Source : Cour des comptes d’après données du SRE
 [^10]: 10 000
 
 <!-- p. 27 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 27 -->
 
 ##### 1.3.2 Les dépenses du programme 742
 
@@ -612,7 +588,6 @@ Les autres dépenses du programme sont principalement :
 [^15]: 15 0 % au lieu de 0,3 % au 1er avril pour les pensions d’invalidité, 0,1 % au lieu de 0,9 % au 1er octobre pour les autres pensions. 16 La baisse des dépenses du fonds RATOCEM en prévision est cohérente avec l’évolution tendancielle à la baisse du nombre des bénéficiaires. La prévision de dépenses est toutefois soumise à d’importants aléas, dans la mesure où les prestations peuvent être versées sous forme de rente (taux d’invalidité d’au moins 10 %) ou sous forme de capital (taux d’invalidité inférieur à 10 % ou en cas d’indemnisation des préjudices liés à l’amiante).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 - à l’action 4, dépenses de gestion administrative du FSPOEIE facturées par la CDC ; les dépenses prévues s’élevaient à 7,7 M€ selon une prévision réalisée par la CDC.
 
@@ -648,7 +623,6 @@ Les dépenses du fonds RATOCEM, d’un montant de 57,1 M€ en exécution, s’�
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 29 -->
 
 ###### 1.3.3.1 La programmation des crédits du programme 743
 
@@ -671,7 +645,6 @@ Les dépenses de l’action 02 « Réparation » ont été inférieures à la pr
 [^17]: 17 14,04 € au 1er janvier 2016, soit une pension brute annuelle de 673,92 € non imposable.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ### 1.4 La soutenabilité à court et moyen terme
 
@@ -699,7 +672,6 @@ Par rapport aux crédits disponibles, les crédits non consommés s’élèvent 
 S’agissant de l’obligation prévue par l’article 21 de la LOLF selon laquelle « En cours d’année, le total des dépenses engagées ou ordonnancées au titre d’un compte d’affectation spéciale ne peut excéder le total des recettes constatées, sauf pendant les trois mois suivant sa création », le CAS Pensions ne présente pas de risque à court terme. La succession d’exercices excédentaires depuis 2013 a conduit le solde cumulé à atteindre 5,1 Md€ fin 2017. D’après le PAP 2018 du CAS Pensions, le solde du CAS devrait s’établir à + 7,5 Md€ fin 2018.
 
 <!-- p. 31 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 31 -->
 
 ###### Graphique n° 5 : Solde cumulé en fin d’année du CAS Pension (Md€)
 
@@ -730,7 +702,6 @@ L’ampleur de ce solde pourrait justifier la diminution du taux de contribution
 Cette politique de taux repose sur des prévisions de recettes et de dépenses à l’horizon de la loi de programmation des finances publiques qui ne sont pas détaillées dans les documents budgétaires. La direction du budget indique s’appuyer notamment sur les prévisions du conseil d’orientation des retraites (COR). Si les travaux du COR permettent de fournir des informations sur les variations attendues du solde à long terme, sur une période de 60 ans (cf. graphique n° 6), ils sont moins adaptés aux prévisions de court-terme et ne peuvent donc suffire à fonder la politique de fixation des taux de contribution de l’État. Il est donc souhaitable que figurent dans les documents budgétaires les projections d’évolution du solde annuel et cumulé du CAS à un horizon de cinq ans et que les hypothèses sous-jacentes soient détaillées.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : Évolution des ressources du régime
 
@@ -743,7 +714,6 @@ Source : rapport annuel 2017 du COR
 A législation constante, la soutenabilité à moyen terme et long terme du CAS Pensions dépend des évolutions démographiques (principalement celles du régime des fonctionnaires de l’État) et de différents paramètres économiques (notamment l’évolution des traitements dans la fonction publique et le rythme de l’inflation). Selon les projections à l’horizon 2060 du Conseil d’orientation des retraites publiées en juillet 2017, le solde du régime devrait se dégrader continûment jusqu’en 2035, le ratio démographique passant de 0,93 à 0,80 sur la période. Le taux de contribution équilibrant le régime devrait donc augmenter dans un premier temps, avant d’amorcer une décroissance régulière en raison de l’amélioration de la situation démographique du régime, tout en se maintenant à un niveau élevé puisqu’il ne baisserait que de 5 à 15 points d’ici 2060 par rapport à sa valeur actuelle (85 %, cotisations salariales et employeurs).
 
 <!-- p. 33 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 33 -->
 
 ###### Graphique n° 8 : Évolution du taux de contribution18 équilibrant
 
@@ -774,7 +744,6 @@ Source : Conseil d’orientation des retraites, juin 2016
 [^18]: 18 Taux de cotisation salarié + employeur. 19 Trois scénarii alternatifs sont étudiés par la COR, en fonction du taux de croissance du PIB.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 # 2 LA QUALITE DE LA GESTION
 
@@ -799,7 +768,6 @@ Le format de cet indicateur a changé en 2017 à l’occasion de la préparation
 [^20]: 20 Le « taux Lépine » est un taux fictif de contribution au CAS Pensions figé à 41,1 %. 21 Cour des comptes, Note d’exécution budgétaire 2015 – CAS Pensions, 2016.
 
 <!-- p. 35 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 35 -->
 
 Dans la continuité des exercices précédents, le coût de gestion des pensions civiles et militaires de retraite par ressortissant a très légèrement diminué en 2017 pour le SRE, s’établissant à 15,75 €, contre 15,78 € en 2016. À l’inverse, le coût de gestion global diminue et s’établit à 26,37 € contre 26,70 € en 2016.
 
@@ -821,7 +789,6 @@ Dans la continuité des exercices précédents, le coût de gestion des pensions
 [^22]: 22 Le Conseil de modernisation des politiques publiques du 12 décembre 2007 avait décidé que la suppression progressive des services ministériels devait intervenir en 2010-2011.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### 2.2.1.2 Le coût de gestion des pensions civiles et militaires de retraite pour 100 € de pensions versés
 
@@ -847,7 +814,6 @@ Le troisième indicateur rapporte à la dépense prévue l’écart en valeur ab
 [^23]: 23 Cour des Comptes, Rapport public thématique : Les pensions de retraite des fonctionnaires : des évolutions à poursuivre. La Documentation française, octobre 2016, 197 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 37 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 37 -->
 
 En 2017, les prévisions de dépenses en LFI ont été correctement évaluées puisque l’écart entre la prévision et l’exécution s’est établi à 0,09 %, contre 0,12 % en 2016. L’écart résulte principalement des versements aux autres régimes au titre des compensations démographiques.
 
@@ -868,7 +834,6 @@ En 2017, les prévisions de dépenses en LFI ont été correctement évaluées p
 Les indicateurs du programme 742 présentent un fort parallélisme avec ceux du programme 741 (« dépense de gestion pour 100 € de pension » et « dépenses de pensions des ouvriers des établissements industriels de l’État : écart entre la prévision et l’exécution »). Deux autres indicateurs sont plus spécifiques à ce programme (« coût du processus de contrôle d’une liquidation » et « taux de récupération des indus trop-versés »). Les indicateurs du programme 742 sont ainsi plus détaillés que ceux du programme 741 alors que les enjeux financiers sont nettement moindres. L’harmonisation de ces indicateurs permettrait de faciliter la comparaison des coûts de gestion entre les deux régimes.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### 2.2.2.1 Dépenses de gestion du FSPOEIE : augmentation du coût unitaire de contrôle de liquidation
 
@@ -894,7 +859,6 @@ Sur le programme 742, le nombre de contrôles de liquidations de pensions effect
 La direction du budget avait annoncé l’an dernier la programmation en 2017 d’une revue de dépenses sur « La gestion des dépenses de guichet et d'intervention par des tiers ». Cette revue a été menée mais n’a pas abordé la question du coût de gestion du régime FSPOEIE en raison de la faiblesse des montants facturés par la Caisse des dépôts et consignations (7,2 M€ en 2017). Dans son rapport public thématique sur les pensions de retraite des fonctionnaires, la Cour avait déjà soulevé la complexité du modèle de coût de la Caisse des dépôts qui limite les comparaisons des coûts de gestion entré régimes24.
 
 <!-- p. 39 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 39 -->
 
 ###### 2.2.2.2 Taux de récupération des indus et trop-versés : une performance en amélioration
 
@@ -917,7 +881,6 @@ Le troisième objectif du programme 742 consiste à optimiser la prévision de d
 [^24]: 24 Cour des comptes, Les pensions de retraite des fonctionnaires, rapport public thématique, octobre 2016.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Tableau n° 18 : Écart entre la prévision et l’exécution des dépenses,
 
@@ -934,7 +897,6 @@ Le troisième objectif du programme 742 consiste à optimiser la prévision de d
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 41 -->
 
 # 3 LES RECOMMANDATIONS DE LA COUR
 
@@ -955,7 +917,6 @@ En réponse au référé du Premier président de la Cour des comptes du 6 juin 
 La recommandation n’est que partiellement en cours de mise en œuvre. L’objectif d’achèvement en 2020 du transfert au SRE de toutes les pensions a été confirmé. L’avancement de la réforme a progressé en 2017 puisque cet exercice a été marqué par le début de la bascule de l’éducation nationale, certains rectorats ayant commencé à transférer les demandes de liquidation au SRE. Le directeur du SRE confirme ainsi la capacité de son service à prendre en charge la grande majorité des liquidations à l’horizon de 2020. Un doute existe toutefois quant à la capacité du ministère de l’enseignement supérieur à tenir le délai 2020, qui pourrait être décalé à 2021.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 En revanche, s l’objectif de la réforme a été confirmé, le calendrier n’a pas été accéléré. En effet, selon le SRE, le déploiement du dispositif de maîtrise des risques, notamment informatiques, a pour conséquence de rigidifier le calendrier. En réponse au référé précité, le ministre de l’action et des comptes publics a indiqué que le calendrier de transfert ne lui paraissait pas pouvoir être accéléré.
 

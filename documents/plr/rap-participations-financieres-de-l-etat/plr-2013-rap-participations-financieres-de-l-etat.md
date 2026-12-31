@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -94,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participations financières de l’État
 
@@ -103,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PARTICIPATIONS FINANCIÈRES DE L’ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l’État Mission PRÉSENTATION DU COMPTE PLR 2013 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -118,7 +115,6 @@ a) tout produit des cessions par l’État de titres, parts ou droits de sociét
 a) les dotations à la Caisse de la dette publique et celles contribuant au désendettement d’établissements publics de l’État ; b) les dotations au Fonds de réserve pour les retraites ; c) les augmentations de capital, les avances d’actionnaires et prêts assimilés, ainsi que les autres investissements financiers de nature patrimoniale de l’État ; d) les achats et souscriptions de titres, parts ou droits de sociétés ; e) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a) du 1° (recettes) ainsi qu’aux c) et au d) du 2° (dépenses). Les cessions d’actifs sont principalement réalisées dans le cadre des lois du 6 août 1986 et du 19 juillet 1993, votées en application de l’article 34 de la Constitution. Lorsque la participation est inférieure à 20 % ou lorsque l’entreprise n’est pas inscrite sur la liste annexée à la loi de 1993, les cessions sont opérées sur décision du ministre de l’économie et des finances. En application des lois du 6 janvier 1948 et du 25 juillet 1949, le ministre a en effet compétence pour exercer les pouvoirs de l’État actionnaire et réaliser les opérations patrimoniales intéressant le capital des entreprises. Ces cessions constituent une catégorie de ressources budgétaires de l’État distincte des revenus courants de ses participations financières (dividendes) et constituent de droit l’essentiel des recettes du compte. Lorsque la cession d’un actif est opérée par une entreprise contrôlée par l’État, le reversement de la recette sur le compte est possible mais doit être expressément autorisé par les organes sociaux ou faire l’objet d’une disposition législative. Cette recette doit avoir une relation directe avec cette cession et ne pas constituer une opération de gestion courante à l’image du versement d’un dividende. Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 ÉQUILIBRE DU COMPTE ET RECETTES Mission Participations financières de l’État 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -137,7 +133,6 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l’État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2013 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -172,12 +167,10 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 - EADS (Airbus Group), par successivement un apport au programme de rachat d’actions puis la cession d’un bloc pour un montant cumulé de 1 194 M€ ; ces opérations ont donné lieu à un versement de 874 M€ sur le compte d'affectation spéciale, notamment à travers une réduction de capital de la société de gestion de participations aéronautiques (SOGEPA) qui détient les titres Airbus Group de l’État, le solde (319 M€) étant affecté au paiement de l’impôt ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 ÉQUILIBRE DU COMPTE ET RECETTES Mission Participations financières de l’État 11 -->
 
 - Aéroports de Paris (ADP), en transférant au secteur privé 3,9 % du capital par appel d’offres, pour une valeur de 303 M€, conjointement avec le fonds stratégique d’investissement (FSI) qui en cédait 5,6 %. L’ensemble de ces cessions s’est traduit pour l’État par une recette de 2 848 M€, dont 2 529 M€ versés sur le compte d’affectation spéciale. Ces cessions s’inscrivent dans une stratégie de gestion active des participations de l’État, qui doit lui permettre de préserver ses intérêts patrimoniaux et stratégiques tout en dégageant des ressources en fonds propres pour les investir dans de nouveaux secteurs porteurs de développement économique. Deux opérations majeures ont par ailleurs nécessité un versement ad hoc depuis le budget général : le versement des troisième et quatrième tranches du Mécanisme européen de stabilité (MES), pour 6 523 M€, et l’augmentation de capital de la Banque européenne d’investissement (BEI), pour 1 617 M€. Le redéploiement de crédits au sein des actions du Programme d’investissements d’avenir (PIA), avec un reversement du budget général de 200 M€, la réduction de capital de la société de gestion de garanties et de participations (SGGP) pour un montant de 143 M€, ainsi que des retours sur investissement au profit de l’État émanant de fonds de capital-risque constituent la majorité des autres recettes du compte. Justification de l'écart entre le montant de recettes constaté et le montant de recettes prévu : Ligne 01 : Les produits (1 679 M€) proviennent de la cession des titres Safran (1 351 M€), ADP (303 M€) et EADS (Airbus Group) (21 M€). L’écart de 3 299 M€ entre la réalisation et la prévision de LFI s’explique par une situation économique volatile qui n’a pas permis de céder plus d’actifs. Ligne 02 : L’Agence française de développement (AFD) a cédé pour le compte de l’État sa participation dans la société Gardel pour 2,5 M€ et Saphir pour un montant de 0,09 M€. Ces cessions n’étaient pas connues au moment de l’élaboration du PLF 2013. Ligne 03 : Le reversement de dotation en capital et de produits de réduction de capital ou de liquidation, majoré artificiellement de 499 100 €, s’établit réellement à 1 054 004 699 €. Il correspond d’une part aux réductions de capital effectuées par la SOGEPA suite à la cession de titres EADS (853 M€), la SGGP (143 M€) et la société de prise de participation de l’État (SPPE) (40 M€), d’autre part au boni de liquidation de l’établissement public de réalisation de défaisance (EPRD) (18 M€). Ces opérations n’étaient pas connues au moment de l’élaboration du PLF 2013. Ligne 04 : Les 2 M€ correspondent à la seconde échéance du remboursement de l’avance d’actionnaire accordée à la société immobilière de Guyane (SIGUY), via l’AFD. Cette recette était bien identifiée dans le PLF 2013. Ligne 05 : L’écart de 6,7 M€ entre la prévision et la réalisation s’explique par des retours sur investissement au profit de l’État émanant de fonds de capital-risque tels que le Fonds public pour le capital-risque (FPCR), le Fonds de promotion pour le capital-risque 2000 (FPCR 2000), le Fonds de fonds technologique 3 (FFT3), pour des montants inférieurs aux prévisions initiales. Les recettes afférentes dépendent des décisions prises par les gestionnaires des fonds en fonction des opportunités de réalisation de cessions de participations. Ligne 06 : Les versements du budget général prévus au moment de l’élaboration du PLF 2013 ont bien eu lieu. Les 200 M€ supplémentaires ont été ouvert en LFR 2013 suite à des redéploiements de crédits au sein des actions du Programme d’investissements d’avenir.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l’État Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -201,7 +194,6 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS Mission Participations financières de l’État 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -221,7 +213,6 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participations financières de l’État Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -236,7 +227,6 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 731 -->
 
 # Opérations en capital intéressant les participations financières de l’État
 
@@ -254,7 +244,6 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérations en capital intéressant les participations financières de l’État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -281,7 +270,6 @@ Une adéquation entre le niveau de participation au capital et les objectifs pou
 - assurer le succès des opérations de cession de certaines de ses participations financières. Outre ces objectifs, l’APE veille à la généralisation des bonnes pratiques en matière de gouvernance d’entreprise et assure un suivi renforcé des résultats et des perspectives des entreprises, de leur stratégie, et notamment de leurs opérations de croissance externe sous des aspects économiques, industriels et sociaux. Les activités correspondantes sont décrites dans le rapport annuel sur l’État actionnaire, rédigé chaque année par l’APE, en application de l’article 142 de la loi sur les nouvelles régulations économiques (NRE). Les emplois des produits de cession de participations financières relèvent directement de la compétence de l’État actionnaire. Ils consistent notamment en l’augmentation ou au rétablissement de manière durable des capitaux propres des entités qui entrent dans son champ d’intervention mais aussi en des prises de participations.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 Opérations en capital intéressant les participations financières de l’État RAPPORT ANNUEL DE PERFORMANCES Programme n° 731 17 -->
 
 En 2013, le compte d’affectation spéciale a enregistré 11 091 M€ de recettes. Les dépenses se sont élevées à 9 871 M€ en AE et en CP sur le programme 731, consommés principalement dans le cadre des troisième et quatrième versements au profit du Mécanisme européen de stabilité (MES), de l’augmentation de capital de la Banque européenne d’investissement (BEI), de la dotation de l’EPIC BPI-Groupe pour la création de la SA Bpifrance, de l’achat de titres Areva auprès du Commissariat à l’énergie atomique et aux énergies renouvelables (CEA), du redéploiement de crédits au sein des actions du Programme d’investissements d’avenir (PIA), de la suite de l’augmentation de capital de La Poste, et des banques multilatérales de développement. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -304,7 +292,6 @@ En 2013, le compte d’affectation spéciale a enregistré 11 091 M€ de recett
 ### INDICATEUR 2.2 Taux des commissions versées par l’État à ses conseils
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -363,7 +350,6 @@ Commentaires techniques
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 19 -->
 
 Commentaires techniques
 
@@ -392,7 +378,6 @@ Le résultat net estimé de l’exercice 6,3 Md€ (contre 5,9 Md€ en 2012) ti
 - du profit exceptionnel sur l’EPFR de 4,5 Md€ lié à la reprise par l’État de sa dette, - d’une dégradation de la quote-part de GDF à hauteur de 4 Md€ (par rapport à l’exercice précédent) compte tenu de la dépréciation d’actif de 14,8 Md€ enregistrée sur l’exercice, - d’une dégradation du résultat de SNCF de 0,5 Md€ par rapport à l’exercice précédent compte tenu principalement des dépréciations d’actifs TGV, - de l’absence de perte du FSI (1 Md€ sur l’exercice 2012) intégré au sein de Bpifrance en 2013 (0,2 Md€ de profit sur 2013). Retraité de ces éléments, le résultat de la période devrait être proche de celui de l’exercice précédent. Résultat net sur capitaux propres : Le double effet de l’EPFR à la fois sur le résultat et sur les capitaux propres de la période (4,5 Md€ de résultat et de capitaux propres) devrait conduire à une amélioration du ratio. Résultat opérationnel sur le chiffre d’affaires : L’augmentation du chiffre d’affaires devrait être plus rapide sur l’exercice que l’augmentation du résultat opérationnel, et devrait amener à une dégradation de ce ratio. Politique de dividendes : La contribution annuelle reçue des entreprises dans lesquelles l’État investit représente un montant significatif, 4,4 Md€ en 2013, y compris le versement d’une fraction du dividende d’EDF sous forme de titres (156 M€). Les cinq principaux contributeurs, EDF, GDF-Suez, SNCF, Orange et La Poste, représentent plus de 87 % du montant total versé en 2013. Si l’on se concentre sur les seules entreprises cotées, le rendement actuel s’établit à 6,97 %, correspondant au rapport entre les dividendes reçus en 2013, soit 3,8 Md€, et près de 54,8 Md€ de valorisation boursière des titres détenus par l’État au 1er janvier 2013. Ce taux se situe au-dessus du taux de rendement du CAC 40 (3,5 %) en raison notamment de la composition du portefeuille de l’APE, marquée par une forte présence des secteurs de l’énergie et des télécommunications, qui ont des politiques de distributions de dividendes plus élevées que les autres entreprises. Comme investisseur avisé, l’État actionnaire veille non seulement à ce que son patrimoine ne se déprécie pas au fil du temps mais qu’il assure également un rendement suffisant. Lors des débats de conseils d’administration sur la fixation du dividende annuel, comme lors du vote en assemblée générale, l’État prend en compte l’équilibre entre les besoins de liquidité de l’entreprise et la nécessaire rémunération de son investissement, source de recettes indispensables pour financer son action. OBJECTIF n° 2 : Assurer le succès des opérations de cessions des participations financières
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### INDICATEUR 2.1 : Écarts entre les recettes de cessions et les valeurs intrinsèque et boursière des participations cédées
 
@@ -430,7 +415,6 @@ Les opérations qui entrent dans la construction des sous-indicateurs sont :
 - pour 2013 : trois opérations de cession ont pu être menées ; d’une part la cession de 3,12 % du capital de la société SAFRAN en mars puis de 4,7 % du capital en novembre, et d’autre part le transfert au secteur privé de 3,9 % de la société ADP.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 21 -->
 
 ### INDICATEUR 2.2 : Taux des commissions versées par l’État à ses conseils
 
@@ -472,7 +456,6 @@ En 2011 et 2012, aucune cession n’a été effectuée en raison des conditions 
 - Aéroports de Paris (ADP), en transférant en juin au secteur privé 3,9 % du capital par appel d’offres, pour une valeur de 303 M€, conjointement avec le FSI qui en cédait 5,6 %. Ces cessions ont pu être opérées à des conditions patrimoniales sensiblement supérieures, à hauteur de 7 %, au prix minimum fixé par la Commission des participations et des transferts (CPT). Bien qu’il s’agisse d’opérations de taille significative, les décotes par rapport au prix du marché, tant avant qu’après la cession des blocs, restent extrêmement limitées (-1 %). Dans le cas d’ADP, la procédure a même permis de dégager une prime de 5 % sur le cours de bourse à la date de remise des offres et de plus de 13 % sur le cours à la date de l’annonce de l’opération, ce qui constitue un résultat inédit pour une transaction minoritaire.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -518,7 +501,6 @@ En 2011 et 2012, aucune cession n’a été effectuée en raison des conditions 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 Opérations en capital intéressant les participations financières de l’État 23 -->
 
 <!-- tableau id=p023-t113 pages=23 -->
 | Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
@@ -531,7 +513,6 @@ En 2011 et 2012, aucune cession n’a été effectuée en raison des conditions 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -570,7 +551,6 @@ En 2011 et 2012, aucune cession n’a été effectuée en raison des conditions 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 Opérations en capital intéressant les participations financières de l’État 25 -->
 
 <!-- tableau id=p025-t236 pages=25 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -591,7 +571,6 @@ En 2011 et 2012, aucune cession n’a été effectuée en raison des conditions 
 (*) y.c. FDC et ADP
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -622,7 +601,6 @@ En 2011 et 2012, aucune cession n’a été effectuée en raison des conditions 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2013 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -651,7 +629,6 @@ En 2011 et 2012, aucune cession n’a été effectuée en raison des conditions 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -768,7 +745,6 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^9]: 9 871 822 759 9 871 822 759 0
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -808,7 +784,6 @@ L’ensemble des dépenses relatives à l’action 01 s’est effectivement éle
 - Agence France Presse (AFP) : l’État a décidé d’accorder en juin 2011 un prêt à l’AFP dans le cadre de la modernisation de son outil informatique. Le montant total du prêt, soit 20 M€, était libérable par tranches. La dernière tranche, d’un montant de 4 M€, a été versée le 10 juillet 2013.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p030-t147 pages=30 -->
 - **Titre** : ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
@@ -852,7 +827,6 @@ Différents achats de parts ont eu lieu au cours de l’année 2013 :
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 31 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -899,7 +873,6 @@ Les dépenses effectuées en 2013 ont concerné les frais, commissions et taxes 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -914,7 +887,6 @@ Les dépenses effectuées en 2013 ont concerné les frais, commissions et taxes 
 Cette action créée en octobre 2012 au sein du programme 731 a pour but de retracer les versements au profit du Mécanisme européen de stabilité (MES). Conformément au traité signé le 2 février 2012, ratifié en France par la loi n° 2012-324 du 7 mars 2012 autorisant la ratification du traité instituant le Mécanisme européen de stabilité, publiée au Journal Officiel du 8 mars 2012, et entré en vigueur le 27 septembre 2012, la France s’est engagée à souscrire aux parts libérées du capital social à hauteur de 16 308 720 000 €. Cette souscription s’effectue en cinq versements identiques de 3 261 744 000 € chacun, les deux premiers ayant eu lieu en 2012, les deux suivants en 2013 pour un montant total de 6 523 488 000 €.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 732 -->
 
 # Désendettement de l’État et d’établissements publics de l’État
 
@@ -932,7 +904,6 @@ Cette action créée en octobre 2012 au sein du programme 731 a pour but de retr
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -951,7 +922,6 @@ Ce programme retrace les contributions apportées, grâce à la meilleure valori
 ### INDICATEUR 1.2 Réduction de la dette et des charges d’intérêts de l’État
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 Désendettement de l’État et d’établissements publics de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -998,7 +968,6 @@ Sources des données : Bloomberg, Consensus Forecast et Agence France Trésor (A
 En l’absence d’opérations de désendettement, les réalisations 2013 des deux indicateurs sont nulles.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1031,7 +1000,6 @@ En l’absence d’opérations de désendettement, les réalisations 2013 des de
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 732 Désendettement de l’État et d’établissements publics de l’État 37 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1060,7 +1028,6 @@ En l’absence d’opérations de désendettement, les réalisations 2013 des de
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p038-t236 pages=38 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1078,7 +1045,6 @@ En l’absence d’opérations de désendettement, les réalisations 2013 des de
 (*) y.c. FDC et ADP
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 732 Désendettement de l’État et d’établissements publics de l’État 39 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1099,7 +1065,6 @@ En l’absence d’opérations de désendettement, les réalisations 2013 des de
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1119,7 +1084,6 @@ En l’absence d’opérations de désendettement, les réalisations 2013 des de
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2013 Désendettement de l’État et d’établissements publics de l’État JUSTIFICATION AU PREMIER EURO Programme n° 732 41 -->
 
 <!-- tableau id=p041-t170 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1155,7 +1119,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 

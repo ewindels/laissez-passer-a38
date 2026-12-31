@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -174,7 +173,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## AVANCES À L'AUDIOVISUEL PUBLIC
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à l'audiovisuel public Mission PRÉSENTATION DU COMPTE PLR 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -201,7 +199,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 - le programme 847 : « TV5 Monde » retrace les crédits alloués à la société TV5 Monde.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Avances à l'audiovisuel public Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -241,7 +238,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à l'audiovisuel public Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -279,7 +275,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Avances à l'audiovisuel public Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -327,7 +322,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à l'audiovisuel public Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -361,7 +355,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Avances à l'audiovisuel public Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -407,7 +400,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## FRANCE TÉLÉVISIONS
 
 <!-- p. 16 -->
-<!-- entete-page: 16 France Télévisions Programme n° 841 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -428,7 +420,6 @@ Afin de faire face à la concurrence de plateformes mondialisées, la création 
 Dans le contexte de la crise sanitaire, le rôle et la responsabilité de France Télévisions à l’égard des industries culturelles, durement frappées par la crise, a emprunté la voie d’une action résolue en faveur de l’exposition du spectacle vivant (concrétisé notamment en 2021 avec le lancement de la chaîne éphémère Culturebox le 1 er février 2021), du livre et plus généralement du rayonnement de la culture, dans la continuité des initiatives conduites pendant le confinement.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE France Télévisions Programme n° 841 17 -->
 
 En matière de jeunesse et d’éducation, France Télévisions a pour objectif de renforcer son ancrage auprès des jeunes publics avec des programmes à la  fois ambitieux et accessibles, adaptés à chaque tranche d’âge. Sa mission éducative s’est exprimée avec force durant la crise sanitaire du printemps 2020 et a vocation à trouver une place renforcée tant dans les contenus télévisuels qu’à travers Lumni, l’offre éducative commune des sociétés de l’audiovisuel public lancée fin 2019. Prévu en 2020, l’arrêt de la diffusion TNT de France 4 a été reporté à août 2021 afin de permettre à la chaîne de continuer à assumer sa mission d’accompagnement scolaire dans le contexte de crise sanitaire. Parallèlement, France Télévisions déploie un ensemble de contenus divertissants, diversifiés et de qualité destinés aux enfants sur tous les écrans, à travers Okoo, offre et application lancée en décembre 2019. A destination des adolescents et jeunes adultes, Slash dont l’audience a augmenté de 110% entre fin 2019 et fin 2020 cumulant plus de 215 millions de vues, poursuit son développement autour de nouveaux contenus innovants, notamment en fiction originale française.
 
@@ -445,7 +436,6 @@ La transformation profonde des organisations et structures de l’entreprise per
 Ces axes prioritaires s’inscrivent dans une trajectoire budgétaire pluriannuelle contrainte, dans le contexte de baisse significative des concours publics à l’horizon 2022. Outre les économies attendues de la reconfiguration du bouquet linéaire autour de trois chaînes et de franceinfo, c’est avant tout une transformation profonde des organisations et structures de l’entreprise qui permettra de recentrer l’allocation des moyens sur les contenus et en particulier de redéployer 150 M€ (par rapport à 2017) au profit du rayonnement numérique de l’offre. Un profond renouvellement des effectifs est en particulier anticipé à l’horizon 2022, à travers la mise en œuvre de l’accord-cadre sur le déploiement du projet d’entreprise, signé le 9 mai 2019 par trois des quatre organisations syndicales représentatives au sein de l’entreprise. L’ensemble de ces mesures doit permettre que chaque citoyen trouve demain dans l’offre de France Télévisions un service public plus moderne, plus utile et pleinement légitime.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 France Télévisions Programme n° 841 BILAN STRATÉGIQUE PLR 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -468,7 +458,6 @@ Ces axes prioritaires s’inscrivent dans une trajectoire budgétaire pluriannue
 ### INDICATEUR 3.3 Résultat net
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -520,7 +509,6 @@ Le chiffre annuel correspond à la moyenne des moyennes des différentes offres 
 Source des données  : Harris et IFOP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 <!-- tableau id=p020-t141 pages=20 -->
 - **Titre** : Indicateur de suivi 1-2-1 : Volume d’heures de fiction diffusées sur les antennes de France Télévisions
@@ -576,7 +564,6 @@ Source des données : IFOP.
 La ressource affectée à France Télévisions doit être prioritairement dédiée aux dépenses de programmes, qui constituent le cœur de sa mission de service public. Depuis 2015, France Télévisions s’est engagée à augmenter ses dépenses de programmes et à diminuer les autres dépenses du diffuseur (coûts de diffusion, coûts opérationnels du diffuseur, frais généraux). L’indicateur retenu pour mesurer la réalisation de cet objectif est défini par la part des dépenses de programmes dans les dépenses totales.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 21 -->
 
 L’année 2020 s’inscrit dans un double contexte de diminution des concours publics de 60  M€ HT par rapport à 2019 (-42 M€ HT à niveau de charges constant) et de crise sanitaire. Économiquement, cette dernière se traduit par une baisse de chiffre d’affaires publicitaire de 31,7 M€ par rapport aux prévisions initiales (et de 18,8 M€ par rapport à 2019), un impact significatif sur la grille de programmes (décalage des Jeux olympiques de Tokyo notamment) et des surcoûts liés aux frais directs induits par la crise sanitaire.
 
@@ -603,7 +590,6 @@ La fiction T’en fais pas, j’suis là (8,8/10, France 2) sur l’autisme a ob
 Les fictions conçues pour une diffusion en ligne (comme Skam, Stalk ou Parlement), proposées sur la plateforme Slash), ne sont pas suivies à travers cet indicateur.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 #### Indicateur de qualité de l’information
 
@@ -634,7 +620,6 @@ France Télévisions a maintenu en 2020 son ambition de rester une offre de réf
 - en moyenne, les magazines de la rédaction nationale sont regardés 16,5 millions de téléspectateurs chaque semaine (+1,4 million et +9% par rapport à 2019).
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 23 -->
 
 ### OBJECTIF
 
@@ -699,7 +684,6 @@ Mode de calcul : Part d’audience consolidée 24h/24 des antennes nationales de
 Source des données : Médiamétrie et France Télévisions. Base population équipée TV.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -738,7 +722,6 @@ L’audience des offres numériques tous supports et toutes plateformes confondu
 Il convient de noter que, depuis 2018, France Télévisions a entamé une évolution importante de sa stratégie de distribution, notamment par un processus d’assèchement graduel des contenus disponibles en intégralité sur les plateformes externes, notamment YouTube, afin de privilégier la consommation vidéo sur ses propres plateformes.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 25 -->
 
 Son objectif est de favoriser l’identification et l’attribution de ses contenus et la maîtrise de leurs modalités de distribution en amenant les publics vers les plateformes éditées en propre par France Télévisions. Les derniers accords conclus avec les organisations professionnelles de la production audiovisuelle en 2018, et cinématographique en 2020, participent au renforcement des plateformes propriétaires de France Télévisions.
 
@@ -785,7 +768,6 @@ Source des données : France Télévisions.
 [^2]: [2] Source : Médiamétrie – Audiences vidéo 3 écrans (septembre-novembre 2020)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 3.2 – Ressources propres
 
@@ -838,7 +820,6 @@ Source des données  : France Télévisions.
 La consolidation de l’équilibre financier de France Télévisions repose sur une condition centrale de maîtrise de sa masse salariale, qui suppose d’engager des réformes structurelles permettant d’assainir l’exploitation de l’entreprise et d’investir les nouveaux modes de fonctionnement et de production induits par la transformation numérique et technologique, tout en préservant les priorités stratégiques du groupe.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 27 -->
 
 En 2019, la maîtrise durable et structurelle de la masse salariale s’est confirmée à travers un pilotage renforcé des effectifs et des remplacements, notamment grâce à une meilleure planification et régulation de l’activité, puis par l’ouverture à partir de l’été 2019 du dispositif de rupture conventionnelle collective prévu par l’accord conclu le 9 mai avec trois organisations syndicales représentatives du personnel du groupe (la CFDT, FO et la CGT). Cet accord prévoit notamment un volet d’accompagnement des départs pour ceux des collaborateurs qui le souhaiteraient et un volet recrutements, qui doivent converger vers une cible de 8 570 ETP au 1 er janvier 2023. Au terme de ce plan, les effectifs de France Télévisions auront diminué de près de 20% entre 2012 et janvier 2023.
 
@@ -861,7 +842,6 @@ Les circonstances exceptionnelles nées de la crise sanitaire de 2020 et ses con
 Ainsi, en 2020, en dépit de la perte de chiffre d’affaires publicitaire, du ralentissement des activités et des surcoûts directs induits par la crise sanitaire, et grâce à un pilotage fin des activités et des coûts, France Télévisions affiche, pour la cinquième année consécutive, un résultat d’exploitation à l’équilibre sur son cœur d’activité, en ligne avec le budget et équivalent à 2019.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -894,7 +874,6 @@ Ainsi, en 2020, en dépit de la perte de chiffre d’affaires publicitaire, du r
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Télévisions Programme n° 841 29 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -934,7 +913,6 @@ Ainsi, en 2020, en dépit de la perte de chiffre d’affaires publicitaire, du r
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -962,7 +940,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -995,7 +972,6 @@ Le budget 2020 marque également une étape significative de la transformation d
 Le budget 2020 maintient de fait un équilibre d’exploitation sur son cœur d’activité. Il intègre en outre deux nouvelles composantes en lien avec la transformation de l’entreprise et sa stratégie de développement que sont les coût liés à la transformation (montée en puissance du numérique pour faire face à l’évolution des usages de consommation des contenus) et une prise de participation de France Télévisions dans Salto (offre de SVOD) : cette offre est développée avec les groupes TF1 et M6 ; pour la première année d’exploitation de Salto, FTV supporte une quote-part des pertes de la plateforme à hauteur de 21,3 M€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Dans ce contexte, le budget 2020 présente un résultat d’exploitation à l’équilibre sur son cœur d’activité et en perte de 24,3 M€ après prise en compte des éléments 2020 liés à la transformation et à Salto. Le résultat net affiche une perte de 24 M€.
 
@@ -1018,7 +994,6 @@ Le coût de grille (2 035,5 M€) est inférieur de 67,1 M€ au réalisé 2019 
 Le coût des supports (339,1 M€) est supérieur de 4,5 M€ à 2019 et de 11,6 M€ au budget ; par rapport au budget, une économie est constatée sur le support antennes et programmes (-11,7 M€ liés notamment à l’absence des partenariats médias). Le débord de 23,2 M€ affiché sur le support technique et informatique partagé est un effet collatéral de l’économie constatée sur le coût de grille. Les coûts techniques de diffusion sont en ligne avec le budget.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 33 -->
 
 Le total des autres charges (160,5 M€) est supérieur de 13,9 M€ à 2019 et de 18,4 M€ au budget ; par rapport au budget, un dépassement est constaté sur les frais généraux, à hauteur de 5,1 M€ liés aux dépenses engagées dans le cadre de la crise sanitaire (11,6 M€) non budgétées (protection du personnel, frais de missions, matériels, …) partiellement compensées par une diminution du volume d’ETP et par la mise à l’arrêt des formations dispensées par l’Université FTV. Les dépassements concernent les subventions cinéma (+2 M€ compensant partiellement la fermeture des cinémas) et les variations de provisions et autres charges (+11,3 M€ liés à une forte évolution des provisions pour contentieux liés à des litiges à la fois prud’homaux et survenus dans le cadre de l’exploitation–litiges avec des producteurs, des ayant-droits, des prestataires, etc.).
 
@@ -1033,7 +1008,6 @@ L’effectif moyen atteint 9 021 ETP à fin décembre pour un budget annuel pré
 La situation de la trésorerie est positive : + 167,1 M€ à fin décembre. La variation de trésorerie consolidée sur l’année est de +88,6 M€, soit un écart favorable de 111,8 M€ par rapport à la prévision budgétaire (-23,2 M€)  : cette évolution par rapport au budget est le résultat de la conjonction d’éléments favorables (décaissements fournisseurs inférieurs du fait des décalages d’échéanciers de droits sportifs dont principalement les JO de Tokyo, masse salariale inférieure à la prévision et acquisitions d’immobilisations programmes et hors programmes en retrait). La moindre augmentation de capital par rapport au budget (-5 M€, initialement prévue pour 20 M€ contre un réel de 15 M€) est liée à un nombre de départs moins important qu’estimé initialement dans le cadre du plan de départs (227 soit moitié moins que l'objectif cible annuel dans le cadre d'une trajectoire de 1 800 départs de 2019 à 2022).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p034-t693 pages=34 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1046,7 +1020,6 @@ La situation de la trésorerie est positive : + 167,1 M€ à fin décembre. L
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 35 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1083,7 +1056,6 @@ La situation de la trésorerie est positive : + 167,1 M€ à fin décembre. L
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1117,7 +1089,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 ## ARTE FRANCE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 ARTE France Programme n° 842 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1150,7 +1121,6 @@ Le projet de COM 2020-2022 s’inscrit donc dans la continuité du COM 2017-2021
 - Être une entreprise responsable et innovante.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Programme n° 842 ARTE France 39 -->
 
 En 2020, les résultats atteints par la société confirment la réussite de sa stratégie visant à proposer, au public européen de plus en plus nombreux, une offre singulière de qualité. Les audiences antenne et numérique d’ARTE connaissent une croissance significative notamment grâce aux moyens investis dans l’éditorial. La chaîne enregistre une part d’audience linéaire record en France à 2,9 % (+12 % par rapport à 2019) ainsi qu’une moyenne de 136,3 millions de vidéos vues par mois sur son offre numérique (+50 % par rapport à l’année 2019), environnements propres et tiers confondus. Outre ses investissements en matière de création et de programmes inédits ainsi que la poursuite de sa stratégie d’innovation numérique, ARTE continue de développer son rayonnement européen à travers son offre ARTE Europe et ses coproductions européennes.
 
@@ -1173,7 +1143,6 @@ La dotation publique allouée à ARTE France en 2020 s’élève à 275,3 M€ H
 ### INDICATEUR 3.1 Maîtrise des charges
 
 <!-- p. 40 -->
-<!-- entete-page: 40 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1226,7 +1195,6 @@ Les programmes inédits sont ceux diffusés pour la 1ère fois à la télévisi
 N.B. : le COM 2017-2021 prévoit une progression de +15 % en 2021 par rapport à 2016 qui affiche 903 heures de programmes inédits.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 41 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1263,7 +1231,6 @@ Les réalisations 2020 s’inscrivent dans le cadre prévu par le projet de COM�
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Commentaires techniques
 
@@ -1325,7 +1292,6 @@ Sources des données : ARTE France, arrêté prévisionnel des comptes 2020.
 Sources des données : ARTE France - rapports de gestion, arrêté prévisionnel des comptes 2020
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 43 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1334,7 +1300,6 @@ Les charges de personnel d’ARTE France s’établissent à 22,3 M€ en 2020, 
 L’entreprise continue, en outre, la mise en œuvre d’une démarche de modération de ses charges (appels d’offres, le cas échéant avec le groupe ARTE ou d’autres entreprises de l’audiovisuel français et européen, audits et contrôle de gestion). Les frais généraux 2020 (5,3 M€) sont en diminution de 0,8 M€ par rapport à 2019, dynamique permise notamment par la maîtrise des charges (-0,15 M€), l’annulation de festivals (-0,5 M€), le décalage et/ou report subis de certains investissements techniques du fait notamment de l’indisponibilité temporaire des sites, des prestataires ou des matériels dans le contexte de la crise sanitaire (-0,25 M€).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1367,7 +1332,6 @@ L’entreprise continue, en outre, la mise en œuvre d’une démarche de modér
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 45 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1407,7 +1371,6 @@ L’entreprise continue, en outre, la mise en œuvre d’une démarche de modér
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1444,7 +1407,6 @@ Ces résultats résultent également d’une politique de communication efficace
 L’ancrage européen de la chaîne culturelle ARTE se matérialise également par la forte progression de l’audience captée hors de la France et de l’Allemagne, qui atteint en 2020 en moyenne 27 millions de vidéos vues soit +50 % comparativement à la moyenne de l’année 2019.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 47 -->
 
 ### II - Les comptes 2020
 
@@ -1463,7 +1425,6 @@ La société clôturera l’exercice 2020 avec un résultat budgétaire équilib
 Le tableau budgétaire et les comptes sociaux 2020 seront définitivement approuvés par l’Assemblée générale des actionnaires en juin 2021. Ils sont fournis ci-dessous dans leur version provisoire.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 51 -->
 
 <!-- tableau id=p051-t448 pages=51 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1476,7 +1437,6 @@ Le tableau budgétaire et les comptes sociaux 2020 seront définitivement approu
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1513,7 +1473,6 @@ Le tableau budgétaire et les comptes sociaux 2020 seront définitivement approu
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 53 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1547,7 +1506,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 ## RADIO FRANCE
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Radio France Programme n° 843 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1586,7 +1544,6 @@ La pandémie et les mesures sanitaires mises en place pour la combattre n’ont 
 La crise sanitaire a également affecté les comptes de l’entreprise. Elle a impacté à la baisse ses ressources propres et occasionné des dépenses supplémentaires liées aux mesures de protection sanitaire et d’accompagnement du travail à distance, compensées en partie par des économies induites par les périodes de confinement sur les frais de mission et certaines charges externes. A cela s’ajoute un effet défavorable sur les charges de personnel lié à titre principal au décalage du plan de réorganisation.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Programme n° 843 Radio France 57 -->
 
 Radio France affiche un résultat net pour 2020 estimé à -18,2 M€. Les effets de la crise sanitaire sur les comptes et la provision exceptionnelle de -7 M€ passée au titre du plan de transformation complémentaire de celle déjà constituée dans les comptes 2019 expliquent un résultat d’exploitation à -11,2 M€.
 
@@ -1617,7 +1574,6 @@ Note : les éléments présentés ci-après sont issus du budget rectificatif 2
 ### INDICATEUR 3.3 Evolution du résultat net
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1662,7 +1618,6 @@ Ces données concernent deux saisons successives (saison n de janvier à juin et
 Sources des données : Radio France, Données issues du logiciel de billetterie Ticket’Act.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 59 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1703,7 +1658,6 @@ A travers ces différentes actions, Radio France confirme son statut de lieu de 
 Les indicateurs fixés pour 2020 afin d’évaluer la richesse et la qualité de l’offre de programmes et d’événements culturels de Radio France, ainsi que sa mise à la disposition de tous les publics, ont tous été respectés, nonobstant les annulations d’événements liées à la crise sanitaire.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Ces résultats illustrent le statut de média public de référence et d’acteur majeur de la musique et de la culture acquis par Radio France, et témoignent de la diversité de son offre radiophonique et culturelle.
 
@@ -1751,7 +1705,6 @@ Mode de calcul :
 Visites : cet indicateur permet de rendre compte du nombre de visites mensuelles tous supports propriétaires y compris Franceinfo (sites et applications mobiles portail Radio France, France Inter, France Culture, France Bleu, Mouv, et FIP). L’indicateur retenu (nombre de visites tous supports) est un indicateur de référence du marché, mesuré par un organisme certificateur (OJD).
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 61 -->
 
 Écoute à la demande : cet indicateur permet de rendre compte du nombre d’écoutes mensuelles de contenus Radio France vidéo et audio téléchargés ou diffusés en flux tous supports. Cet indicateur ne comprend plus les résultats de franceinfo depuis 2018.
 
@@ -1794,7 +1747,6 @@ Mouv’ se stabilise à 0,8 % d’AC, atteignant son objectif pour 2020. Mouv’
 France Musique progresse par rapport à 2019 (+0,2 Point) à 1,9 % AC (pour un objectif fixé à 1,7 %). La station touche chaque jour plus de 1 million d’auditeurs.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Enfin, FIP atteint 1,3 % d'audience cumulée en 2020, soit 687 000 auditeurs au total et 30 000 auditeurs de plus en un an (+0,1 point), dépassant ainsi l’objectif (fixé à 1,2 %).
 
@@ -1819,7 +1771,6 @@ En dépit du contexte de crise et des mesures sanitaires, le taux de places occu
 Avec 15 millions d’auditeurs quotidiens et près de 257 millions de visites par mois, les sept antennes de Radio France ont enregistré des résultats satisfaisants en 2020 sur leurs déclinaisons tant hertziennes que numériques. Ce succès repose sur la qualité et la complémentarité des contenus du service public de la radio, avec une affirmation de la singularité de chacune des antennes, une diversité des productions radiophoniques et des programmes de création, une information plurielle, et un renouvellement des formats dans un souci constant du public, au regard notamment de l’évolution de ses usages.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 63 -->
 
 ### OBJECTIF
 
@@ -1880,7 +1831,6 @@ Source des données  : Radio France, comptes 2018 et 2019, budget 2020 et budge
 L’évolution des indicateurs 2020 traduit les impacts de la crise sanitaire sur les comptes de l’entreprise. Ils se matérialisent notamment à travers la diminution au stade du budget rectificatif par rapport au budget initial  des ressources propres hors partenariats réciproques (-13,7 M€) et des dépenses supplémentaires liées aux mesures de protection sanitaire et d’accompagnement du travail à distance (+4,1 M€), compensées en partie par des économies réalisées à hauteur de 5,6 M€ pendant les périodes de confinement et déconfinement progressif (frais de mission, déplacements, locations, heures supplémentaires…). A cela s’ajoute un effet défavorable sur les charges de personnel lié en grande partie au décalage du plan de réorganisation (cf. infra).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### Analyse du résultat de l'indicateur 3.1
 
@@ -1911,7 +1861,6 @@ La crise sanitaire a eu des effets économiques sur le développement des ressou
 Ce résultat d’exploitation déficitaire s’entend néanmoins avant prise en compte d’une dotation exceptionnelle complémentaire de 7 M€ liée à un nombre de départs prévu dans le cadre de la RCC supérieur à celui prévu dans le cadre du projet de plan de départs volontaires présenté fin 2019.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 65 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1944,7 +1893,6 @@ Ce résultat d’exploitation déficitaire s’entend néanmoins avant prise en 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1984,7 +1932,6 @@ Ce résultat d’exploitation déficitaire s’entend néanmoins avant prise en 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 67 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2024,7 +1971,6 @@ Les achats et charges externes s’établissent à 169,7 M€ dans le BR, en dim
 - la baisse des charges liées aux partenariats (de 19 M€ en 2019 à 14 M€ dans le BR soit -5 M€). Pour mémoire, ces charges sont financées par des produits d'un montant équivalent.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les charges de personnel s’élèvent à 401 M€ dans le BR en augmentation par rapport aux comptes 2019 (+4,1 M€) et par rapport au budget initial 2020 (+6,3M€). Dans le détail :
 
@@ -2057,12 +2003,10 @@ Les subventions d’investissement virées au compte de résultat s’établisse
 Le résultat financier s’élève à -0,1 M€ dans le BR.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 69 -->
 
 Les principales données financières issues du budget rectificatif 2020 sont présentées ci-après :
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les investissements, correspondant aux acquisitions d’immobilisations prévues dans l’année 2020, hors programmes prêts à diffuser s’élèvent à 69,7 M€ dans le BR :
 
@@ -2085,7 +2029,6 @@ Les investissements, correspondant aux acquisitions d’immobilisations prévues
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 71 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2122,7 +2065,6 @@ Les investissements, correspondant aux acquisitions d’immobilisations prévues
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2156,7 +2098,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 ## FRANCE MÉDIAS MONDE
 
 <!-- p. 74 -->
-<!-- entete-page: 74 France Médias Monde Programme n° 844 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2189,7 +2130,6 @@ En outre, la société a poursuivi ses développements à travers le renforcemen
 L’exercice 2020 est marqué par la diminution de la dotation publique (255,2 M€, niveau en baisse de 1 M€ entre 2019 et 2020 sur un effort global de 3,5 M€ sur la période 2018-2022) dans le contexte de contribution du secteur audiovisuel public au redressement des comptes publics, la poursuite des efforts d’économies entrepris par la société ainsi que les effets de la crise sanitaire. La société réalise un résultat net excédentaire de 5,3 M€, plus élevé que son niveau prévisionnel (+1 M€) en raison d’importantes économies générées par la baisse d’activité induite par la crise sanitaire.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE France Médias Monde Programme n° 844 75 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2214,7 +2154,6 @@ L’exercice 2020 est marqué par la diminution de la dotation publique (255,2 M
 ### INDICATEUR 3.3 Résultat net
 
 <!-- p. 76 -->
-<!-- entete-page: 76 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2266,7 +2205,6 @@ L’indicateur correspond à la moyenne des pourcentages d’opinions favorables
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 77 -->
 
 RFI
 
@@ -2311,7 +2249,6 @@ En 2020, les résultats d’opinions favorables de France 24, RFI et MCD évalua
 - le résultat obtenu par Monte Carlo Doualiya est stable par rapport à 2019 (69 %).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -2368,7 +2305,6 @@ a. Validation et soutien à la stratégie éditoriale et/ou aux développements 
 Les résultats d’audience pour l’Afrique francophone sont issus pour l’essentiel de l’étude Africascope souscrite avec RFI, TV5 Monde, France 24, Canal +et les entités du groupe Vivendi (Havas, Théma, etc.). Elles sont réalisées par l’institut Kantar.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 79 -->
 
 La mesure des performances de FMM sur les environnements numériques s’appuie sur différents types de mesures complémentaires :
 
@@ -2474,7 +2410,6 @@ Nombre de pays sondés
 (*) Les baisses constatées pour France 24 et RFI en Afrique non francophone entre 2017 et 2018 sont dues au retrait du Darfour dans le périmètre des pays mesurés (compte tenu de la trop grande ancienneté de l’étude disponible)
 
 <!-- p. 80 -->
-<!-- entete-page: 80 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 <!-- tableau id=p080-t152 pages=80 -->
 - **Titre** : Indicateur de suivi 2-2-2 : Evolution des audiences numériques sur les environnements propres de la société
@@ -2520,7 +2455,6 @@ Nombre de programmes vidéo et audio consultés, y compris via les partenaires, 
 Sources des données : AT Internet - Analytics d’agrégateurs de contenus.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 81 -->
 
 <!-- tableau id=p081-t134 pages=81 -->
 - **Titre** : Indicateur de suivi 2-2-4 : Evolution de la notoriété de France 24 et RFI
@@ -2563,7 +2497,6 @@ Remarque : les résultats d’audiences 2020 présentés ci-dessous sont encore 
 En 2020, les médias de FMM touchent 239,1 millions de contacts hebdomadaires, niveau en hausse de 31,8 millions de contacts (+15 %) par rapport à 2019 grâce à la diffusion de leurs contenus à la radio, à la télévision et sur les environnements numériques, en français et en 17 autres langues.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Ces 239,1 millions de contacts intègrent 153,9 millions de téléspectateurs et auditeurs hebdomadaires en linéaire (+7 %) et 85,2 millions d’utilisateurs (+34 %) sur les environnements numériques. Sur les réseaux sociaux, RFI, France 24 et Monte Carlo Doualiya comptabilisent fin 2020 un total de 84,9 millions d’abonnés sur Facebook, Twitter, YouTube et Instagram.
 
@@ -2592,7 +2525,6 @@ En Asie, l’audience hebdomadaire de la chaîne progresse de 1,9 million de té
 Enfin, en Amérique Latine, à la suite de l’augmentation du volume de programmation hispanophone de France 24 fin décembre 2019 (passage de 6 à 12 heures de programmes quotidiens), l’audience hebdomadaire progresse à 4,2 millions de téléspectateurs (en hausse de 1,1 million par rapport à 2019, soit +35 %). Cette augmentation est majoritairement attribuable au renforcement de la version hispanophone de France 24.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 83 -->
 
 AUDIENCES DE RFI
 
@@ -2627,7 +2559,6 @@ Sur ses environnements propres, FMM enregistre la meilleure performance de son h
 - MCD cumule plus de 2,6 millions de visites par mois (contre 2,1 millions en 2019).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 France Médias Monde enregistre en tout près de 2,5 milliards de vidéos et sons consultés sur l’ensemble de l’année 2020 (+60 %).
 
@@ -2678,7 +2609,6 @@ Base annuelle du décompte jour harmonisée à 190 jours pour les permanents com
 Tout comme pour les charges de personnel, le périmètre des effectifs ci-dessus ne prend pas compte l’impact en effectifs des développements nouveaux non financés par la CAP. C’est le cas notamment en 2019 et en 2020 avec le portail InfoMigrants.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 85 -->
 
 La méthodologie de décompte des effectifs reste sur l’ancienne méthode de calcul des longues maladies qui intègre ces dernières en ETP sur la base des absences sans tenir compte de l’effet de la prise en charge partielle des salaires par la sécurité salariale (Indemnités Journalières de Sécurité Sociale, IJSS) qui réduit d’autant la masse salariale et donc les effectifs dans l’hypothèse où ces derniers restent directement corrélés à la masse salariale. En effet, il n’est pas possible de reconstituer l’historique des ETP pour les années 2013 à 2017 avec la nouvelle méthode appliquée depuis 2018 (qui consiste à ajuster le décompte des longues maladies dans les ETP en fonction de ce qui est réellement à la charge de l’entreprise).
 
@@ -2729,7 +2659,6 @@ La maîtrise des charges d’exploitation de FMM est appréhendée ici par le bi
 Ainsi, les charges de personnel (base comptes 64 après neutralisation des litiges et transactions) s’élèvent en 2020 à 141,7 M€ (dont 0,7 M€ au titre du portail InfoMigrants) versus 143,3 M€ en 2019 (dont 0,7 M€ au titre du portail InfoMigrants). Hors le développement du portail InfoMigrants, non financé par la CAP, les charges de personnel s’élèvent donc en 2020 à 141,0 M€ contre 142,6 M€ en 2019.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Cette diminution de 1,6 M€ entre 2019 et 2020 résulte de la baisse d’activité de la société en raison de la crise sanitaire. Le glissement naturel de la masse salariale, dont le coût a pu être limité à 1 M€ du fait d’une politique de modération salariale, est absorbé par ce mouvement.
 
@@ -2754,7 +2683,6 @@ Ce niveau s’inscrit en hausse de 8,1 M€ par rapport à 2019. La société av
 Le résultat net anticipé en 2020 pourrait s’établir in fine à un niveau encore supérieur si le nombre de candidatures au plan de départs volontaires de la société s’avérait très inférieur aux prévisions initiales. La société pourrait être amenée le cas échéant à reprendre fin 2020 une partie de la provision passée au 31 décembre 2019, améliorant d’autant son résultat net.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Médias Monde Programme n° 844 87 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -2787,7 +2715,6 @@ Le résultat net anticipé en 2020 pourrait s’établir in fine à un niveau en
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 France Médias Monde Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2827,7 +2754,6 @@ Le résultat net anticipé en 2020 pourrait s’établir in fine à un niveau en
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 89 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2866,7 +2792,6 @@ L’année 2020 s’est inscrite dans le cadre d’un contexte budgétaire contr
 - les renégociations de certains contrats (bail immobilier, renouvellement de la prestation de production TV) et la poursuite d’efforts d’économies structurelles (baisse des frais de fonctionnement, politique de modération salariale, etc.) afin de financer notamment les glissements inéluctables et autres évolutions inhérentes à la vie de l’entreprise (-1,9 M€).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En 2020, FMM a préservé ses missions et objectifs stratégiques avec :
 
@@ -2893,7 +2818,6 @@ L’exercice 2020 est marqué par la poursuite de la diminution de la dotation p
 La société réalise un résultat net excédentaire de 5,3 M€, plus élevé que son niveau prévisionnel (+1 M€) en raison d’importantes économies générées par la baisse d’activité induite par la crise sanitaire.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 91 -->
 
 ### Dans le détail, le compte de résultat analytique 2020 de France Médias Monde se présente comme suit :
 
@@ -2910,7 +2834,6 @@ Les effets négatifs de la crise sur le plan budgétaire comprennent :
 - des coûts supplémentaires (achat de masques et gel hydro-alcoolique, renforcement du nettoyage et de la sécurité du bâtiment, prestations techniques supplémentaires dans le cadre de la généralisation du télétravail, prise en charge des surcoûts induits par le télétravail à domicile et versement d’une prime exceptionnelle aux collaborateurs ayant assumé un travail sur site au cours du premier confinement, etc.) pour un coût total de 3 M€.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Ces pertes de recettes et surcoûts ont été plus que compensés par la réalisation d’économies importantes liées à :
 
@@ -2945,7 +2868,6 @@ Par rapport à l’année 2019 marqué par un résultat opérationnel positif de
 La crise sanitaire génère une économie globale nette de 1,3 M€ par rapport à 2019 en raison des facteurs présentés supra. Cet impact positif est moindre que celui considéré au regard du budget 2020, certaines lignes de dépenses ayant été particulièrement mobilisées par des efforts d’économies en 2019 et revalorisées à l’occasion de la conception du budget (rehaussement de l’activité des rédactions et du niveau des frais de transmissions et autres coûts de fonctionnements, comblement de postes vacants…).
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 93 -->
 
 - Les évolutions liées à l’activité de FMM (hors crise sanitaire)
 
@@ -2974,7 +2896,6 @@ Ces évolutions ont pu être compensées par des recettes et économies supplém
 Le résultat net de FMM s’établit à 5,3 M€ en 2020, les éléments financiers, exceptionnels et fiscaux se neutralisant, soit une amélioration de 8,1 M€ par rapport au résultat net dégagé par la société en 2019 (FMM avait supporté 5,4 M€ de charges exceptionnelles de restructuration, essentiellement liées à la constitution d’une provision au titre de son plan de départs volontaires, ramenant son résultat net à -2,8 M€).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3011,7 +2932,6 @@ Le résultat net de FMM s’établit à 5,3 M€ en 2020, les éléments financi
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 95 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3045,7 +2965,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 ## INSTITUT NATIONAL DE L'AUDIOVISUEL
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Institut national de l'audiovisuel Programme n° 845 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3082,7 +3001,6 @@ Néanmoins, l’INA a subi, comme toutes les entreprises du secteur audiovisuel 
 Note : Sont présentées ci-après les données prévisionnelles d’arrêté des comptes 2020. La clôture des comptes de l’INA n’étant pas définitive à la date de rédaction du présent document, les chiffres présentés ci-dessous n’ont pas encore été certifiés par les commissaires aux comptes, ni approuvés par les instances de gouvernance de l’établissement.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Institut national de l'audiovisuel Programme n° 845 99 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3103,7 +3021,6 @@ Note : Sont présentées ci-après les données prévisionnelles d’arrêté d
 ### INDICATEUR 3.2 Ressources propres
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3154,7 +3071,6 @@ Source des données :  Les différentes sources de données sont :
 - pour les vidéos des plateformes externes : les reporting fournis par chacune de ces plateformes
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 101 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3197,7 +3113,6 @@ Malgré ce contexte sanitaire inédit, plus de 56 000 heures de programmes ont 
 Au 31 décembre 2020, le taux de numérisation des archives s’élève à 96,47 % (1 940 292 d’heures cumulées de fonds sauvegardés), soit un taux en deçà de la prévision actualisée (99,5 %) en raison de la crise sanitaire (personnels en rotation ou en télétravail) dont les impacts sont venus s’ajouter aux délais liés au traitement de fonds particulièrement dégradés (cf. supra) et au lancement du programme de migration des fonds qui a particulièrement mobilisé le personnel de l'Institut.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### Analyse du résultat de l’indicateur 1.2
 
@@ -3236,7 +3151,6 @@ Mode de calcul :  Nombre de diplômés ayant trouvé un emploi qualifié dans l�
 Source des données :  INA.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 103 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3281,7 +3195,6 @@ Source des données : INA, arrêté prévisionnel des comptes 2020.
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 3.2 – Ressources propres
 
@@ -3327,7 +3240,6 @@ L’objectif est de limiter le poids des frais généraux. L’effort de maîtri
 Cet indicateur doit permettre de vérifier que l’intensification et la diversification des activités de l’INA visent bien à accroître de manière maîtrisée ses ressources propres. Cet indicateur est complété par le suivi du chiffre d’affaires des activités de formation et de cession des droits, qui sont les deux activités les plus génératrices de ressources propres pour l’Institut.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 105 -->
 
 ### Analyse globale des résultats et de la performance de l’objectif n° 3
 
@@ -3346,7 +3258,6 @@ A l’impact de la crise sanitaire sur les ressources propres de l’INA, s’aj
 Parallèlement, l’INA poursuit sa politique de maîtrise de ses charges d’exploitation qui s’établissent à 36,9 M€ et 3,5 M€ pour les charges d’intermittence. Le total des charges (40,4 M€) est inférieur au niveau déterminé dans le budget initial (à 42,6 M€). Malgré les dépenses supplémentaires non budgétées liées à la mise en œuvre des mesures de prévention du risque sanitaire, l’INA a pu maintenir ses charges à un niveau proche de celui de 2019. La forte augmentation des dépenses informatiques est principalement liée aux besoins en matériels, logiciels et réseaux pour permettre à tous les collaborateurs de poursuivre leur mission à distance.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -3379,7 +3290,6 @@ Parallèlement, l’INA poursuit sa politique de maîtrise de ses charges d’ex
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Institut national de l'audiovisuel Programme n° 845 107 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3419,7 +3329,6 @@ Parallèlement, l’INA poursuit sa politique de maîtrise de ses charges d’ex
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3452,7 +3361,6 @@ Copilote avec France Télévisions de l’offre éducative de l’audiovisuel pu
 L’INA s’est également mobilisé pour décrypter et contextualiser ce moment inédit dans l’histoire de l’information, en analysant et décryptant dans La Revue des médias – sa revue numérique d’observation des mutations des médias - le temps d’antenne consacré par les chaînes d’information et les journaux télévisés à la crise sanitaire.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 109 -->
 
 Les coopérations avec les médias de l’audiovisuel public se sont encore développées et intensifiées en 2020. Au-delà de son implication active dans Culture Prime, le média social culturel de l’audiovisuel public, l’INA, partenaire fondateur de la chaîne franceinfo: depuis 2016, a fait évoluer sa contribution à la chaîne pour accompagner l’évolution éditoriale de franceinfo: et propose désormais chaque semaine un magazine de 26 minutes, l’INAttendu, un voyage dans le temps à travers les archives de la télévision, pour décrypter l’actualité.
 
@@ -3475,7 +3383,6 @@ Après une actualisation des objectifs en 2019, le schéma directeur immobilier 
 Afin de renforcer la sécurisation et l’innovation en termes de gestion et de communication des données documentaires associées aux archives audiovisuelles conservées par l’INA, le projet d’un nouveau système d’information, le SI-Collections, permettant de suivre un contenu de la collecte à la mise à disposition des collections pour les publics académiques (Neva, Notilus et Poste) a été poursuivi en 2020. La migration des données dans le lac, qui fait l’objet d’un indicateur dans le projet de COM5 (6.2.), a été assurée à 100% pour la partie couvrant les collections jusqu‘à 2017.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Fin 2020, l’INA collecte, au titre du dépôt légal, 102 chaînes de télévision (arrêt de captation des chaînes Disney XD et France Ô mais intégration de KTO, et captation de la chaîne temporaire #ALaMaison, créée le temps du confinement du printemps 2020) ainsi que 82 chaînes de radio (intégrant Nova, TSF Jazz, Notre-Dame, France Maghreb, Radio J et Vivre FM), auxquelles s’ajoutent 16 069 sites web, 15 637 comptes de réseaux sociaux et 1 571 mots-dièse, 15 774 comptes de 18 plateformes de publication et 5 320 collections de podcasts. Au total, ce sont plus de 1,8 millions d’heures de programmes linéaires (TV, radio et web) qui sont venues compléter les collections du dépôt légal. Le programme de déploiement des postes de consultation multimédia (PCM) prévu pour 2020, mis à mal par la crise sanitaire, se poursuivra en 2021. Pour mémoire, le programme de déploiement des PCM avait été retardé en 2019, notamment en raison de travaux menés dans certains lieux d'accueil. Ces installations devaient être effectuées au cours de l'année 2020 mais certains travaux n'ont pas pu être finalisés en raison de la crise sanitaire.
 
@@ -3500,7 +3407,6 @@ Le ralentissement de la demande déjà constaté en 2019 du fait de l’entrée 
 Le travail de réorientation de l’offre engagé en 2019 en vue de son adaptation aux nouvelles modalités de financement du secteur de la formation professionnelle s’est par ailleurs poursuivi, cette refonte ayant vocation à s’accompagner d’une organisation de la DDEFC.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 111 -->
 
 #### Formation initiale (INA sup)
 
@@ -3533,7 +3439,6 @@ Pour l’exercice 2020, le produit des activités de l’INA s’établit à 34,
 Face à la baisse de ses ressources, l’Institut a poursuivi une politique de maîtrise de ses charges, en particulier de personnel et stabilisé sa masse salariale. La mise en œuvre d’un chantier de fiabilisation des processus financiers et opérationnels a par ailleurs permis la juste reconnaissance de la valeur patrimoniale des travaux de restauration des archives qui impacte la production immobilisée (comptabilisation des actifs créés par la DDCOL à la suite des préconisations du cabinet Deloitte en vue de fiabiliser la comptabilisation de la production immobilisée de cette direction).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le total des charges comprenant les charges d’exploitation et les charges d’intermittence, à 40,4 M€ est inférieur au budget initial, à 42,6 M€. En dépit des dépenses supplémentaires liées à la mise en œuvre de mesures de prévention du risque sanitaire, l’INA a maintenu ses charges à un niveau proche de celui de 2019. La forte augmentation des dépenses informatiques est principalement liée aux besoins en matériels, logiciels et équipements réseaux pour permettre à tous les collaborateurs de poursuivre leur mission à distance et de proposer une offre digitalisée adaptée aux nouveaux besoins du grand public et des professionnels du secteur audiovisuel.
 
@@ -3579,7 +3484,6 @@ Les fortes contraintes qui pèsent sur la trésorerie de l’INA, le report de c
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 113 -->
 
 <!-- tableau id=p113-t474 pages=113 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -3592,7 +3496,6 @@ Les fortes contraintes qui pèsent sur la trésorerie de l’INA, le report de c
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3629,7 +3532,6 @@ Les fortes contraintes qui pèsent sur la trésorerie de l’INA, le report de c
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 115 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3663,7 +3565,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 ## TV5 MONDE
 
 <!-- p. 118 -->
-<!-- entete-page: 118 TV5 Monde Programme n° 847 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3702,7 +3603,6 @@ En 2019, dans le cadre de la contribution à l’effort de redressement des fina
 ### INDICATEUR 3.2 Maîtrise des charges
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 119 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3743,7 +3643,6 @@ Le renouvellement du dispositif technique de production, post-production et diff
 En 2020, en dépit de la diminution de ses recettes propres (publicitaires et de distribution) de 0,6 M€ (-5,5 % par rapport à 2019), liée à la crise sanitaire, ainsi que du nécessaire financement des glissements, indexations contractuelles et écarts de change, la chaîne est parvenue, grâce à des redéploiements, à poursuivre la finalisation de ses principaux axes stratégiques – Afrique et transformation numérique – et à lancer TV5MONDEplus, plateforme francophone mondiale gratuite dotée d’un catalogue de près de 5000 heures de programmes, et ce, sans attendre la finalisation du plan stratégique 2021-2024.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -3798,7 +3697,6 @@ Asie – Gallup ; BARC
 Le pourcentage de notoriété totale est obtenu en divisant le nombre de répondants qui connaissent la marque TV5 Monde par le nombre total de personnes interrogées.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 121 -->
 
 ### INDICATEUR 2.2 – Audience des offres numériques
 
@@ -3838,7 +3736,6 @@ En Afrique du Nord – Moyen-Orient, l’audience hebdomadaire de TV5 Monde s’
 En Asie, l’audience hebdomadaire de TV5 Monde s’établit à 2,7 millions de téléspectateurs. L’Inde est en retrait de 0,7 million par rapport à 2019, des reports d’audience ayant pu, dans ce pays également, être constatés sur les marchés concernés au profit des diffuseurs locaux.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 L'indicateur de notoriété qui complète les mesures d'audience de TV5MONDE en Afrique et au Maghreb  affiche des niveaux en retrait dans certaines zones par rapport à 2019 (-4 pts et -5 pts à Dakar et Bamako respectivement sur la cible des 15 ans et plus, -10 pts et -9 pts au Maroc et en Tunisie respectivement sur les cibles des cadres et dirigeants). Parmi les facteurs pouvant expliquer ces retraits, la société signale l’annulation d’évènements culturels en raison du contexte sanitaire ainsi qu’un redéploiement des budgets dédiés au marketing au bénéfice de TV5MONDEplus.
 
@@ -3891,7 +3788,6 @@ L’indicateur de suivi de la part des « ressources propres élargies » perm
 Le numérateur de ce ratio correspond à la somme des ressources provenant des financements belges, suisses, canadiens et québécois et des ressources propres (recettes publicitaires, de parrainage, et de distribution). Le dénominateur correspond aux ressources totales de TV5 Monde.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 123 -->
 
 ### INDICATEUR 3.2 – Maîtrise des charges
 
@@ -3943,7 +3839,6 @@ Les recettes publicitaires diminuent de 10,7 %, soit -0,3 M€ en raison de la c
 Les recettes de distribution, régressent de plus de 0,3 M€ en 2020 (-3,5 % par rapport à 2019), dynamique principalement liée à la crise sanitaire (réduction des abonnements des ménages à des offres de télévision payante dans un contexte économique difficile). Les économies réalisées sur la diffusion et la distribution depuis 2018, notamment en Europe et au Brésil, impactent également marginalement à la baisse le niveau des recettes de distribution. Cette dernière pourrait être accentuée par la dévaluation des devises dans lesquelles sont facturées les recettes d’abonnement, notamment en Amérique latine.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 L’indicateur de suivi « part des ressources propres élargies », qui intègre les ressources versées par les partenaires francophones au budget des « frais communs » de TV5 Monde (chacun d’entre eux finançant son apport en programmes sur son budget propre ; i.e. hors budget de la chaîne), s’élève à 32,8 % (contre 31,7 % en 2019).
 
@@ -3970,7 +3865,6 @@ En 2020, les frais généraux de TV5 Monde s’établissent à 11,3 M€, en bai
 D’une manière générale, les efforts de maîtrise des coûts et des effectifs déployés par TV5 Monde ont permis à la société de compenser la baisse de ses ressources propres en 2020, de consacrer des moyens croissants à la réalisation des objectifs prioritaires de son plan stratégique, approuvé par ses instances multilatérales (Afrique et numérique) et d’assurer le lancement de la plateforme TV5MONDEplus à la date prévue (le 9 septembre 2020).
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 847 TV5 Monde 125 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -4003,7 +3897,6 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 TV5 Monde Programme n° 847 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4043,7 +3936,6 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 127 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4076,7 +3968,6 @@ S’agissant des développements axés sur le continent africain, la chaîne a p
 En 2020, la société a par ailleurs lancé un programme d’information « Collection Reportages » décliné sous différents formats adaptés à chaque support de diffusion (annonces courtes sur les réseaux sociaux, sujets intégrés aux journaux d’information, version longue de 26 à 90 minutes pour une diffusion à l’antenne, intégration au catalogue de TV5MONDEplus). La crise sanitaire et le continent africain ont été au cœur des thématiques traitées par ce programme.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les synergies avec l’audiovisuel public français ont été poursuivies, notamment dans le domaine de la cyber-sécurité : TV5MONDE a coordonné l’appel d’offres Security Operations Center (SOC) groupé avec France Télévisions, Radio France, France Médias Monde, ARTE France.
 
@@ -4103,7 +3994,6 @@ Les frais de distribution, de marketing et de promotion de la chaîne restent st
 En 2020, les frais généraux diminuent de 0,5 M€ (-4,1 %) par rapport à 2019 en raison de la diminution des charges locatives en 2020, à la faveur d’une régularisation de leur montant en 2019. Par ailleurs, la poursuite du déploiement du nouvel outil RH, en lien avec le nouvel outil de planification initié en 2018 n’a pas suscité de surcoût notable. Enfin, le lancement de la modernisation des outils de gestion notamment financière a été reporté à 2021 notamment en raison de la crise sanitaire.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 129 -->
 
 Le budget affecté à TV5MONDEplus (hors dépenses destinées à approvisionner la plateforme en programmes provenant des cinq États bailleurs de fonds – dits frais spécifiques) s’élève à 5,7 M€ en 2020 contre 3,7 M€ au budget initial. Les frais spécifiques consacrés à l’approvisionnement de la plateforme en programmes s’élèvent à 1,5 M€ contre 780 k€ au budget initial.
 
@@ -4124,7 +4014,6 @@ Les comptes sociaux de la SA TV5MONDE dégagent un résultat net comptable posit
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4161,7 +4050,6 @@ Les comptes sociaux de la SA TV5MONDE dégagent un résultat net comptable posit
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 131 -->
 
 ### JUSTIFICATION PAR ACTION
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -102,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Économie
 
@@ -118,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2013 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -131,7 +128,6 @@ La mission « Économie » a pour objectif de favoriser la mise en place d’un 
 En 2013, l’Insee a continué d’adapter ses dispositifs de mesure afin de produire des données utiles pour éclairer le débat public en rendant mieux compte de la diversité des situations et en affinant la connaissance des territoires (réalisation d’un ouvrage présentant une vue complète du système productif français avec un dossier sur l’internationalisation des firmes, enquête Famille-logements permettant d’avoir une image précise des situations conjugales et familiales actuelles en pleine transformation). Par ailleurs, pour améliorer la qualité de ses travaux et accroître leurs impacts dans le débat public, l’Insee s’est attaché à rénover ou compléter son appareil statistique (rénovation de l’enquête Emploi continu, possibilité d’effectuer les travaux de recensement par internet, …). Enfin, pour répondre à des enjeux de méthode et de qualité à l’heure où les demandes deviennent de plus en plus complexes, une direction de la méthodologie a été créée. De son côté, la DG Trésor a été très fortement mobilisée par l’actualité économique et sociale en 2013. La direction a piloté ou participé à la mise en place d’un certain nombre de réformes : loi de séparation et régulation des activités bancaires, réforme de l’assurance-vie, création de Bpifrance, …
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Économie 9 -->
 
 Elle a, par ailleurs, continué de fournir, avec une forte réactivité, des analyses, des prévisions et des préconisations aux ministres dans le cadre des différents sommets internationaux, afin de contribuer à la mise en place de réponses internationales coordonnées aux déséquilibres économiques et budgétaires pour que la France soit une véritable force de proposition à l’international.
 
@@ -144,7 +140,6 @@ En 2013, cet accompagnement a été amplifié, notamment à travers le développ
 Concernant la politique de concurrence, l’Autorité de la concurrence s’est fortement investie dans les secteurs de la santé, des transports, des télécommunications, de l’énergie et de la distribution. Elle a rendu 201 décisions de contrôle des concentrations, 32 décisions contentieuses et 28 avis. La direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF), quant à elle, a porté une attention accrue dans le domaine de la surveillance des marchés et du contrôle des pratiques commerciales, en vue de garantir le respect des règles de concurrence. Elle a ainsi réalisé 86 rapports d’enquêtes dont 63 relatifs à l’existence de pratiques anticoncurrentielles. Dans le domaine de la consommation et de la sécurité des consommateurs, la DGCCRF a adapté son action aux nouveaux enjeux apparus notamment avec le développement du commerce électronique (applications mobiles, paris sportifs, collectes et dons en ligne, faux avis de consommateurs) mais aussi pour la protection de publics dépendants ou vulnérables (services aux personnes âgées, aide à domicile). Dans le domaine de l’énergie, l’année 2013 a été particulièrement marquée par les travaux de la Commission de régulation de l’énergie (CRE) concernant notamment la mise en place de nouveaux tarifs d’utilisation de réseaux publics d’électricité (TURPE 4).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2013 -->
 
 ### BILAN DES RÉFORMES
 
@@ -165,7 +160,6 @@ Dans ce cadre, les ministères économiques et financiers pilotent 14 de ces pro
 Dans le même esprit, les dispositifs consultatifs ont été modernisés. Les modes alternatifs de consultations sont développés, conformément à la faculté ouverte par la loi, grâce aux « consultations ouvertes ». Des consultations publiques ont ainsi été engagées dont, par exemple, celles concernant les perspectives à cinq ans de la Silver economy (DGCIS) ou celles relatives à « l’action de groupe » dans le cadre de la préparation de la loi sur la protection des consommateurs (DGCCRF). Les sites internet des ministères ont été aménagés, en juin 2013, pour donner plus de visibilité au référencement des consultations en cours sur leurs projets de textes (espace dédié « consultations publiques » de la page d’accueil du site) et donner à leurs utilisateurs un accès facilité à l’échéancier d’entrée en vigueur des textes concernant les entreprises. La volonté ministérielle de simplifier la vie des entreprises et l’engagement de l’ensemble des directions se retrouve à travers plusieurs exemples : - Insee, mise en place d’un répertoire pour éviter les réinterrogations d’entreprises. - DG Trésor, mise en place d’un télé-service permettant aux usagers d’accomplir en ligne leurs demandes d’autorisations de transactions liées aux régimes de sanctions financières internationales (Iran, Syrie, Libye…). - DGCCRF, mise en place d’une télé-procédure permettant aux opérateurs d’effectuer, en ligne, leurs démarches déclaratives de mise sur le marché de leurs compléments alimentaires. - DGCIS, développement du portail « guichet-entreprises.fr », accompagnement par l’Etat des projets d’investissement est également simplifié par la désignation dans chaque région d’un référent unique pour l’investissement (RUI).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Économie 11 -->
 
 ### Les réformes ayant une incidence sur l’organisation administrative des services
 
@@ -178,7 +172,6 @@ Pour ancrer la modernisation et faire de la modernisation un thème du dialogue 
 - de travailler sur les axes stratégiques, les actions concrètes et l’organisation qui permettront la mise en œuvre des priorités redéfinies de la direction. Les conclusions de ce chantier ont été présentées aux personnels le 14 février 2014. Leur mise en œuvre s’étalera sur la période 2014/2017.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2013 -->
 
 S’agissant du dispositif français de soutien à l’export pour les entreprises françaises, il a été décidé de le rendre plus cohérent et plus lisible, notamment grâce à : - une bannière commune, France International, « marque ombrelle » des acteurs du financement et de la promotion à l’export. Ce projet pourrait se matérialiser par la constitution d’un GIP, courant 2014, ouvert aux autres acteurs de l’export ; - un portail internet, « France International », destiné aux entreprises exportatrices, qui constitue un point d’accès unique à l’ensemble des informations publiques (services économiques à l’étranger, douanes, Ubifrance, chambres de commerce et d’industrie) et détaille la palette des prestations et des financements à l’export. La première version du site, portée par le SIRCOM, est en ligne depuis le 16 décembre, la version définitive, qui sera portée par le GIP France International, devant être achevée à la fin du premier semestre 2014 ; - une plateforme de mise en relation entre PME et sociétés de négoce international. Un appel à projet pour la création de ce module du portail internet unique est en cours et devrait aboutir au premier trimestre 2014 ; - un point de contact unique, associant la DGDDI, la DGCCRF, la DGFiP, la DG Trésor, la DGCIS et qui permet, depuis le 16 décembre 2013, d’orienter sans délais et de manière pertinente les entreprises qui rencontrent des problèmes réglementaires en France vers le meilleur interlocuteur susceptible de les aider ; - un projet de fusion entre Ubifrance et l’AFII (Agence française pour les investissements internationaux). Par ailleurs, des réformes destinées à optimiser le fonctionnement des services, comme la mutualisation des fonctions support des directions dans le ministère de l’économie et des finances, et améliorer le pilotage des opérateurs ont démarré ou se poursuivent.
 
@@ -205,7 +198,6 @@ S’agissant du dispositif français de soutien à l’export pour les entrepris
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Économie 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -245,7 +237,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -309,10 +300,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Économie 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -377,10 +366,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Économie 17 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 134 -->
 
 # Développement des entreprises et du tourisme
 
@@ -402,7 +389,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement des entreprises et du tourisme Programme n° 134 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -415,17 +401,14 @@ La colonne « ETPT » est renseignée de la façon suivante :
 Dans un contexte économique marqué par une faible croissance et la réduction des déficits publics, les actions conduites grâce au programme « Développement des entreprises et du tourisme » ont permis l’accompagnement des entreprises des secteurs de l’industrie, du commerce, de l’artisanat et des services, dans la voie de la compétitivité et de la mobilisation contre le chômage. L’administration a parallèlement poursuivi son effort de régulation concurrentielle des marchés et de protection des consommateurs. L’accompagnement des entreprises en faveur de la compétitivité et de la croissance. Afin d’améliorer la compétitivité des acteurs du monde économique, la Direction générale de la compétitivité, de l’industrie et des services (DGCIS) a participé, en 2013, à l’instauration d’une nouvelle gouvernance des politiques de simplification, ainsi qu’à plusieurs chantiers interministériels liés notamment à l’amélioration de la qualité du droit ou encore à la modernisation des services rendus aux entreprises par l’administration. Une politique de soutien à l’artisanat et au commerce et de développement du tourisme La DGCIS a piloté la préparation du projet de loi relatif à l’artisanat, au commerce et aux très petites entreprises visant à dynamiser les commerces de proximité, renforcer la diversité commerciale dans les territoires, valoriser les savoir-faire des artisans et enfin simplifier les régimes de l’entreprise individuelle. Ce projet, qui a été adopté en première lecture par l’Assemblée nationale début 2014, intègre notamment certaines préconisations du rapport de M. Grandguillaume sur la simplification des régimes juridiques, sociaux et fiscaux de l’entrepreneuriat individuel, en particulier celle qui consiste à créer un régime unique de la micro-entreprise fusionnant les régimes micro-social et micro-fiscal. Le Fonds d’intervention pour les services, l’artisanat et le commerce (FISAC) a permis d’accompagner l’adaptation et la valorisation du commerce de proximité : 1 096 opérations territoriales, dont 138 en milieu urbain et 958 en milieu rural, ont été financées en 2013. Par ailleurs, le projet de loi relatif à l’artisanat, au commerce et aux très petites entreprises comporte un article visant à simplifier les modalités de mise en œuvre du FISAC et surtout à en permettre le pilotage en fonction des priorités gouvernementales et selon la disponibilité des crédits et non comme un guichet. En 2013, la ministre de l’artisanat, du commerce et du tourisme a mis en place un comité de filière, associant l’ensemble des professionnels de la restauration et a défini dans ce cadre 10 priorités pour le secteur, parmi lesquelles figurent notamment la promotion du « fait maison » et la modernisation du titre de maître-restaurateur. Enfin, la politique du tourisme s’est articulée notamment autour de l’amélioration de l’offre et la structuration du secteur (classement des hébergements touristiques, valorisation des métiers du tourisme, lutte contre la sous-occupation de l'immobilier de loisir, soutien à l’émergence de nouvelles pratiques touristiques et de nouvelles destinations touristiques dans le cadre de « contrats de destination », Plan qualité tourisme), de la promotion de la France à l’étranger et de l’accès aux vacances pour tous. Le soutien au financement des entreprises renforcé par la création de la Banque publique d’investissement
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 134 Développement des entreprises et du tourisme 21 -->
 
 La création de la Banque publique d’investissement (BPI) prévue par la loi n°2012-1559 du 31 décembre 2012 a permis de constituer un groupe public intégré, détenu à parité par la Caisse des dépôts et consignations et l’État, au service du financement et du développement des TPE, PME et ETI. Tout en préservant l’autonomie des pôles financement et investissement, Bpifrance a maintenu ses efforts en matière de financement en déployant de nouvelles offres de prêts. L’activité d’investissement est restée dynamique notamment sous l’effet de souscriptions en hausse de 14 % dans les fonds partenaires. Bpifrance s’est impliqué en 2013 dans la mise en œuvre des mesures du Pacte national pour la croissance, la compétitivité et l’emploi, du plan pour l’innovation, des politiques publiques de soutien aux secteurs d’avenir, la transition énergétique et environnementale ou le développement à l’export des entreprises. Un soutien particulier au développement industriel et aux entreprises à l’exportation Les DIRECCTE et les DIECCTE ont mis en œuvre en région 350 actions de développement économique et ont permis l’accompagnement de 13 000 entreprises. Ces actions régionales, basées sur les orientations stratégiques gouvernementales et adoptées en programmes pluriannuels, ont porté sur l’accompagnement des structures de gouvernance des pôles et de leur écosystème, l’accompagnement et la structuration des grandes filières porteuses d’emplois et des secteurs d’avenir et le soutien des entreprises en vue de développer une offre compétitive française de produits, de procédés ou de services dans ces secteurs à très fort potentiel de croissance. Par ailleurs, elles ont confirmé leur présence en entreprises avec plus de 7 200 visites (comme en 2012). Cette mobilisation comprend notamment l’accompagnement renforcé et personnalisé mis en œuvre auprès des ETI et des entreprises à potentiel (Pépites). Les équipes sont également restées mobilisées en appui des commissaires au redressement productif (CRP), mis en place en 2012, et des référents uniques pour l’investissement (RUI), mis en place en mai 2013 et destinés à œuvrer à la réindustrialisation du territoire par l’implantation ou la relocalisation d’activités productives. S’agissant du soutien aux entreprises à l’exportation, Ubifrance a accompagné en 2013 plus de 16 200 entreprises sur les marchés extérieurs. L’agence a également poursuivi le développement de son réseau à l’étranger portant sa présence à 80 bureaux et 62 pays. En France, elle a déployé 26 chargés d’affaires internationaux au sein des antennes régionales de Bpifrance Une politique de développement des télécommunications, des postes et de la société de l’information Dans le secteur postal, l’année 2013 a été notamment marquée par la signature, le 1er juillet 2013, du contrat d’entreprise 2013-2017 entre l’État et La Poste, ainsi que par la négociation et la finalisation du contrat de présence postale territoriale 2014-2016, signé le 16 janvier 2014 par l’État, l’association des maires de France et La Poste. Le contrat d’entreprise définit le cadre d’exercice des quatre missions de service public confiées au groupe La Poste. Le contrat de présence postale territoriale traduit l’engagement de l’État en particulier par le maintien de la ressource du fonds de péréquation territoriale. Ces contrats sont marqués par des engagements de l’État, et de La Poste pour répondre aux nouvelles attentes des clients liées à la révolution numérique, au développement du e-commerce et au maintien d’une présence postale territoriale dense et adaptée. Un séminaire présidé par le Premier ministre le 28 février 2013 a permis au Gouvernement d’adopter sa feuille de route pour le développement de la société de l’information. Celle-ci fixe les grands axes de la politique nationale en ce domaine, autour de trois grandes priorités : faire du numérique une chance pour la jeunesse, renforcer la compétitivité de nos entreprises grâce au numérique ; promouvoir nos valeurs dans la société et l’économie numérique. S’agissant plus précisément des télécommunications, le Gouvernement a lancé, en février 2013, le plan « France très haut débit » dont l’objectif est de donner à tous accès aux réseaux à très haut débit d’ici 10 ans. Afin d’accompagner financièrement les projets de déploiement de réseaux des collectivités, qui ont vocation à s’inscrire en complémentarité de ceux déployés par les opérateurs privés, un guichet spécifique de soutien a été ouvert, financé par le Programme des investissements d’avenir (PIA).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement des entreprises et du tourisme Programme n° 134 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 L’année 2013 a également vu le démarrage commercial des offres 4G permettant l’accès au très haut débit mobile. Enfin, la société Orange a été désignée en octobre 2013, pour une durée de 3 ans, comme opérateur du service universel de la téléphonie fixe. L’Autorité de régulation des communications électroniques et des postes (ARCEP) a poursuivi en 2013 son action dans le déploiement du très haut débit fixe. Les travaux menés par l’ARCEP ont notamment abouti à la publication, début 2014, d'une recommandation sur le raccordement des petits immeubles des zones très denses et la publication d’une décision réduisant le périmètre des zones très denses, parachevant ainsi le cadre réglementaire symétrique de la fibre. Près de 900 000 logements supplémentaires ont été rendus éligibles au Fiber to the Home (FttH) en 2013. Toutes technologies confondues, ce sont désormais 11 millions de logements, soit plus du tiers du parc, qui sont éligibles à des offres à très haut débit fixe. Dans le secteur mobile, l’ARCEP, en autorisant en avril 2013 l’opérateur Bouygues Télécom à réutiliser la bande 1 800 MHz en 4G, a contribué à l’accélération du déploiement de cette technologie auprès du public. Dans le secteur postal, où la tendance à la baisse de l’activité Courrier s’est confirmée en 2013, l’ARCEP a vu ses actions de contrôle des prestations de La Poste aboutir avec, notamment, une meilleure définition et une amélioration significative du service de lettres recommandées. Approfondissement de la régulation concurrentielle des marchés et de la protection des consommateurs. En matière de régulation du fonctionnement de la concurrence sur les marchés, l'Autorité de la concurrence a rendu en 2013 28 avis, 32 décisions contentieuses et 201 décisions de contrôle des concentrations. Le montant des sanctions pécuniaires correspondantes s’élève à 160,6 M€. L’Autorité a fortement investi le secteur de la santé (dossiers contentieux sur les médicaments génériques, enquête sectorielle sur les médicaments), le secteur des transports (réforme ferroviaire, taxis), le secteur des télécommunications (avis sur la mutualisation et l’itinérance mobile), le secteur de l’énergie (énergie solaire, tarifs règlementés du gaz, tarifs sociaux de l’énergie), ainsi que celui de la distribution (commodités chimiques, délais de paiement). Le stock de dossiers (hors concentrations) a atteint son niveau le plus bas depuis 2000 (139 dossiers). La direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) contribue à la conception et à la mise en œuvre de la politique économique, en veillant au bon fonctionnement des marchés sous tous leurs aspects, au bénéfice des consommateurs et des entreprises. Ses agents exercent leurs missions tant au niveau régional, chargé des relations avec les entreprises, qu’au niveau départemental, échelon de proximité pour traiter les relations entre les entreprises et les consommateurs. Gardienne de l’ordre public économique, la DGCCRF porte une attention accrue au respect des règles de concurrence par les acteurs économiques. En 2013, elle a réalisé 86 rapports d’enquêtes de concurrence, dont 63 avaient pour objet la mise en évidence de pratiques anticoncurrentielles. Elle veille au respect des règles de transparence et d’équilibre des relations commerciales (par exemple dans le secteur des fruits et légumes et dans le secteur des communications électroniques), ainsi qu’aux délais de paiement : les pratiques de 2 185 établissements ont été vérifiées en 2013, soit 17 % de plus qu’en 2012, et notamment celles de plusieurs grandes entreprises ayant de nombreuses PME parmi leurs fournisseurs. Dans le domaine de la consommation et de la sécurité des consommateurs, la DGCCRF adapte son action aux nouveaux enjeux apparus avec le développement des formes modernes de commerce, dans des secteurs tels que l’environnement et le crédit. En 2013, des enquêtes spécifiques ont été diligentées pour assurer une plus grande transparence d’offres souvent complexes et lutter contre les fraudes inédites ou naissantes, dans des secteurs variés : soutien scolaire, équipements photovoltaïques, services financiers et crédit, tourisme et loisirs, qualité des fruits et légumes frais, tromperie sur l’étiquetage des vins, des miels ou des œufs. En matière de commerce électronique, le ciblage a concerné notamment les jeux pour enfants sur Smartphones et tablettes, les applications mobiles, les paris sportifs, les collectes et dons en ligne, les faux avis de consommateurs. L’action de protection des consommateurs vise également les publics dépendants ou vulnérables : les prestations ou services offerts aux personnes âgées ou dépendantes hébergées en maisons de retraite, l’aide et l’accompagnement à domicile ont fait l’objet d’un suivi renforcé.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 134 Développement des entreprises et du tourisme 23 -->
 
 Par ailleurs, à la suite de la découverte de viande de cheval dans des plats cuisinés présentés comme composés de viande de bœuf, la DGCCRF a immédiatement déployé, pour s’assurer du respect des règles de loyauté, un dispositif d’enquête renforcé, aux stades de la distribution et de la production, dans les filières « viandes et poissons », conformément aux orientations du plan décidé par le Gouvernement. Autorité de surveillance du marché sur le territoire national, la DGCCRF met en œuvre les obligations communautaires de surveillance dans les domaines alimentaire (résidus de pesticides dans les fruits et légumes, contaminants chimiques et environnementaux dans les céréales...) et non-alimentaire (risque de suffocation avec les jouets, chocs électriques avec les matériels électriques…). En 2013, l'unité d'alerte a géré et coordonné 1 062 alertes dont 75 % au niveau national et 64 % pour les produits non alimentaires. S’agissant du domaine de l’énergie, l’année 2013 a été particulièrement marquée par les travaux de la Commission de régulation de l’énergie (CRE) concernant la mise en place de nouveaux tarifs d’utilisation de réseaux publics d’électricité (TURPE 4) ainsi que ceux concernant l’effacement qui ont longuement mobilisé une grande partie des ressources. Les appels d’offre sur l’énergie solaire ont encore représenté une part importante de son activité (plus de 800 dossiers ont ainsi été analysés). Par ailleurs, suite à l’annulation par le Conseil d’État du tarif TURPE 3, et dans un contexte croissant de judiciarisation des affaires, l’année 2013 a été marquée par une très forte activité juridique mobilisant très fortement la direction juridique et nécessitant un recours important aux auxiliaires de justice. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -454,7 +437,6 @@ Par ailleurs, à la suite de la découverte de viande de cheval dans des plats c
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -531,7 +513,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et du tourisme 25 -->
 
 Commentaires techniques
 
@@ -569,7 +550,6 @@ Mode de calcul : Le Gouvernement ayant décidé d’abroger le contrat d’aveni
 Indicateur 1.1 concernant l’écart entre le taux de croissance des entreprises aidées et celui des entreprises comparables. En 2013, l’objectif est respecté : l’indicateur 1.1 affiche un écart de performance de 8 points en faveur des entreprises bénéficiaires d’un prêt garanti. Ainsi entre 2010 et 2012, la VA des entreprises bénéficiaires augmente de 18,5 %, celle des entreprises similaires de 10,5 %. Bien que significative, la dynamique de croissance des entreprises s’est un peu ralentie au cours de la période en particulier chez les entreprises similaires après le fort rebond enregistré entre 2009 et 2011. Pour mémoire, entre 2009 et 2011, la valeur ajoutée des entreprises bénéficiaires augmente de 20,3 % dans le même temps, celle des entreprises similaires augmente de 14,1 %.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Les performances des entreprises industrielles qui représentent 30 % des enjeux suivent la même tendance mais de façon plus marquée : la VA des entreprises bénéficiaires augmente de 15,6 % contre 17 % un an plus tôt, celle des entreprises similaires de 7,9 % contre 13,8 % un an plus tôt. En ce qui concerne l’indicateur 1.2a, qui mesure le taux de pérennité à 3 ans des entreprises aidées, le résultat 2013 indique que le taux de survie à trois ans des entreprises créées et soutenues par Bpifrance financement en 2008 est de 10,3 points supérieur à celui des entreprises similaires. Ainsi 82 % des entreprises aidées par Bpifrance financement sont encore actives à leur troisième anniversaire, alors que ce n’est le cas que de 71,6 % des entreprises françaises similaires. Le taux de survie des entreprises similaires est estimé sur la base de l’étude de SINE 2006-2009. Depuis le début de la crise, le taux de survie des entreprises créées et aidées s’est stabilisé autour de 82 % - il était de 84 % avant la crise – celui de la population similaire est stable autour de 71 % ; l’Insee n’a pas à ce jour actualisé ses travaux sur la survie à 3 ans des entreprises en création. Pour la consolidation de l’indicateur 1.2b concernant le FISAC, la DGCIS demande chaque année aux DIRECCTE de réaliser une enquête auprès des entreprises ayant bénéficié d'une aide du FISAC dans le cadre des opérations rurales individuelles (19,2 M€ d’aides du FISAC allouées au milieu rural en 2012 sur un total de 41,8 M€) afin, notamment, de mesurer leur taux de survie à trois ans. L'enquête réalisée en 2013 présente un taux de survie de 92,6 %, soit un taux supérieur à l'objectif initial de 91 %. Il est fait observer que dans un souci de rationalisation et de réduction du nombre d’indicateurs présentés dans les documents budgétaires, la présentation de cet indicateur a été abandonnée dans le PAP 2014. S’agissant de l’indicateur 1.3 qui concerne le secteur HCR, le bilan du contrat d'avenir réalisé fin 2012 a montré que des efforts réels avaient été réalisés par les professionnels dans les domaines de l’emploi et du dialogue social mais que des progrès devaient encore être accomplis en matière d'investissement et de formation. Cependant, le Gouvernement a décidé d’abroger le contrat d’avenir à la fin de l’année 2012 et de présenter une nouvelle feuille de route aux professionnels concernés. Cet indicateur et les sous-indicateurs associés ne sont donc plus suivis depuis cet abandon. Ils ont fait l’objet d’une suppression dans le PAP 2014. OBJECTIF n° 2 : Améliorer la qualité et l’efficacité du soutien aux entreprises à l’exportation
 
@@ -584,7 +564,6 @@ Les performances des entreprises industrielles qui représentent 30 % des enjeux
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et du tourisme 27 -->
 
 Commentaires techniques
 
@@ -628,7 +607,6 @@ Mode de calcul : Le chiffre retenu est celui du classement global de la France r
 Une note méthodologique de l'étude est disponible sur le site de l'étude (http://francais.doingbusiness.org/methodology/methodology-note)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -667,7 +645,6 @@ Source des données : Système d’information de la DGCCRF.
 Mode de calcul : Pour les dossiers d’enquête, de type « enquête sur plainte », le délai est déterminé par la date du premier courrier rattaché au dossier et par la date d’apurement du dossier. Le dossier est apuré lors de l’envoi de la réponse définitive au plaignant, l’informant des résultats de l’intervention et des suites éventuelles qu’il pourra mettre en œuvre.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et du tourisme 29 -->
 
 ### INDICATEUR 4.3 : Temps consacré aux enquêtes rapporté au temps total travaillé (DGCCRF)
 
@@ -703,7 +680,6 @@ S’agissant de l’indicateur 4.1, le nombre d’indices transmis par les servi
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Commentaires techniques
 
@@ -736,7 +712,6 @@ Précisions méthodologiques : Le traitement de certains différends et plaintes
 Autorité de régulation des communications électroniques et des postes (ARCEP). Le délai constaté en 2013 sur les avis tarifaires s’améliore nettement par rapport à 2012. Il est inférieur à la cible et reste très en deçà du délai légal des avis tarifaires relevant du domaine postal qui est d’un mois et de celui relevant du domaine des télécommunications qui est de 3 semaines.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et du tourisme 31 -->
 
 Les avis relatifs aux projets de textes législatifs et réglementaires ne sont pas encadrés par un délai légal. L’augmentation de ce délai moyen en 2013 est due à la réception fin 2012 de trois demandes d’avis importants dont le traitement a été retardé par la coupure de fin d’année couplée aux nombreux travaux de début d’année du Collège. Commission de régulation de l’énergie (CRE). La moyenne de délai de réponse aux demandes d’avis en 2013 est de 29 jours. La CRE a été saisie de 27 demandes d’avis en 2013. Autorité de la concurrence. La réalisation est conforme à la cible et à la prévision. En 2013 l'Autorité de la concurrence a rendu 28 avis. Comme chaque année, ces avis sont très divers. Ils ont concerné notamment les secteurs de la téléphonie (mutualisation des réseaux), des transports (réforme ferroviaire), de l’énergie (tarifs règlementés et tarifs sociaux), de l’assurance (complémentaire santé) et du médicament (distribution).
 
@@ -762,7 +737,6 @@ Commentaires techniques
 Source des données : DGCIS (base de données et fichiers fournis par les professionnels du tourisme) et INSEE.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement des entreprises et du tourisme Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Mode de calcul : Cet indicateur rend compte de l’évolution du pourcentage d’établissements détenteurs de la marque « Qualité tourisme » et de l’évolution de leur taux d’occupation. Il s’agit d’identifier : - les professionnels du tourisme engagés dans ces démarches à partir de l’attribution de la marque « Qualité tourisme » ; - l’évolution du taux d’occupation de ces établissements.
 
@@ -805,12 +779,10 @@ Précisions méthodologiques : La part du partenariat est définie à partir de 
 La poursuite de cet objectif de promotion de l’offre touristique est évaluée à l’aune de 3 indicateurs, dont les résultats pour l’année 2013 appellent les commentaires suivants : Pour ce qui concerne l’indicateur 6.1, il peut être observé que l’amélioration qualitative de l’offre touristique est un objectif prioritaire de la stratégie d’amélioration de l’attractivité et de la compétitivité de la destination France. La marque« Qualité tourisme » encourage le développement de démarches qualité par les professionnels du tourisme afin de satisfaire les attentes des consommateurs. Analyse du taux de couverture de la marque. Comme envisagé en 2013 (dans l’analyse des résultats), un recul du taux de couverture de la marque est observé dans l’hôtellerie (environ 10 %). Ce recul est lié à l’entrée en vigueur du nouveau classement hôtelier en juillet 2012, à la suite duquel de nombreux opérateurs de l’hôtellerie ont préféré concentrer les coûts d’audit sur le nouveau classement, ce qui a entraîné une suspension du droit d’usage de la marque. Parallèlement, le nouveau classement payant étant un pré-requis d’obtention de la marque, le potentiel de couverture de la marque a également diminué de 20 %. Seul le taux de couverture de la marque sur l’hôtellerie de plein air a été atteint et dépassé grâce à un partenaire particulièrement dynamique.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et du tourisme 33 -->
 
 Compte tenu de l’absence de promotion autour de la marque, la progression globale du nombre de marqués (environ 4 %) est satisfaisante. Elle a progressé sur des filières qui ne font pas partie des indicateurs retenus (lieux de visite notamment). De plus, la mise en place d’une base de données a permis de contrôler plus finement le respect des conditions d’attribution et a donné lieu à la suspension du droit d’usage de la marque de 10 % des hôtels, ce qu’il était impossible de faire les années précédentes. Analyse du taux d'occupation. Les taux d'occupation ne sont pas totalement fiables puisqu'ils ne couvrent que 75 % des établissements « Qualité tourisme » de l'hôtellerie et 65 % des campings. Les résultats sont en contradiction avec une étude réalisée par un cabinet de consultant montrant que la perception par les clientèles françaises et étrangères de la qualité d'accueil et du rapport qualité prix d'un établissement « Qualité tourisme », est de 50 % supérieure à celle perçue pour les établissements de même catégorie. La pertinence et l’efficacité du dispositif sont démontrées au travers de cette étude. Dans un souci de rationalisation et de réduction du nombre d’indicateurs présentés dans les documents budgétaires, la présentation de cet indicateur a été abandonnée dans le PAP 2014. S’agissant de l’indicateur, 6.2, la progression régulière du nombre de bénéficiaires de l’action sociale de l’Agence nationale pour les chèques vacances (ANCV) est un signe positif de la pénétration des mesures sociales d’accompagnement en faveur des publics les plus vulnérables. Le nombre total de bénéficiaires atteint en 2013, en-deçà des prévisions initiales, est satisfaisant et correspond aux efforts de l’ANCV en 2013. En ce domaine, il peut être observé que la politique de promotion et de développement du tourisme mise en œuvre dans le cadre de ce programme comporte notamment un volet social, dont l’ambition est de favoriser l’accès aux vacances pour tous, y compris les publics les plus vulnérables (personnes handicapées, personnes âgées, jeunes ou familles en situation de difficulté sociale ou d’exclusion). L’ANCV contribue à cet objectif en développant une action spécifique en faveur de ces publics généralement peu informés sur l’existence d’aides leur permettant de bénéficier d’un accès effectif aux loisirs et aux vacances. La progression régulière du nombre de bénéficiaires traduit les efforts menés par le programme pour conquérir ou reconquérir des publics-cibles. En ce qui concerne l’indicateur 6.3, le ministère chargé du tourisme met en œuvre sa politique avec l’opérateur Atout France, lequel utilise notamment la subvention pour charge de service public (SCSP) accordée par l’État pour mobiliser d’autres partenaires, démultipliant ainsi la masse financière consacrée à cette politique. Cet effet de levier doit être recherché afin d’accroître l’efficience de l’action de l’État dans le secteur du tourisme. Dans un contexte de diminution des ressources publiques, Atout France a pu équilibrer en 2013 ses recettes partenariales et les moyens alloués par l’État. Ces recettes de partenariat comprennent non seulement les prestations facturées, mais également les adhésions et les sommes versées pour l’exécution de conventions spécifiques portant sur des projets clairement identifiés. L’efficience de l’action de l’État qui était recherchée a été atteinte l’an passé. La mobilisation des acteurs du secteur en faveur du tourisme a eu lieu. Des réflexions sont en cours dans le cadre des Assises nationales du tourisme, lancées fin 2013 et qui devraient déboucher au printemps 2014 sur des orientations stratégiques fortes.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -856,7 +828,6 @@ Compte tenu de l’absence de promotion autour de la marque, la progression glob
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 134 Développement des entreprises et du tourisme 35 -->
 
 <!-- tableau id=p035-t254 pages=35 lignes="Prévision LFI 2013|Consommation 2013" -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -898,7 +869,6 @@ Compte tenu de l’absence de promotion autour de la marque, la progression glob
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -938,7 +908,6 @@ Compte tenu de l’absence de promotion autour de la marque, la progression glob
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 134 Développement des entreprises et du tourisme 37 -->
 
 <!-- tableau id=p037-t254 pages=37 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
@@ -976,7 +945,6 @@ Compte tenu de l’absence de promotion autour de la marque, la progression glob
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1005,7 +973,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 134 Développement des entreprises et du tourisme 39 -->
 
 <!-- tableau id=p039-t236 pages=39 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1047,7 +1014,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1088,7 +1054,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 134 Développement des entreprises et du tourisme 41 -->
 
 <!-- tableau id=p041-t137 pages=41 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1137,7 +1102,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p042-t137 pages=42 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1148,7 +1112,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 134 Développement des entreprises et du tourisme 43 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1514,15 +1477,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 134 Développement des entreprises et du tourisme 43 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p052-t350 pages=52-53 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (5)
@@ -1558,15 +1518,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 134 Développement des entreprises et du tourisme 53 -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et du tourisme Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1614,7 +1571,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 Total des autorisations de fongibilité asymétrique délivrées au programme : 3 930 699
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 55 -->
 
 ### PASSAGE DU PLF À LA LFI
 
@@ -1665,7 +1621,6 @@ Les crédits hors titre 2 votés en loi de finances initiale, soit 424 197 891 �
 -annulation de crédits de titre 2 par la LFR n° 2013-1279 du 29 décembre 2013 de 3 356 430 € en AE et en CP correspondant à la baisse de 30 points le taux de CAS pour le mois de décembre 2013.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -1708,7 +1663,6 @@ S’agissant des crédits de titre 2, la totalité des crédits mis en réserve 
 Enfin, un mouvement de fongibilité à caractère technique d’un montant de 3 930 699 € porte sur le remboursement par l’opérateur Atout France des rémunérations des personnels mis à disposition de ses services par l’État.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 57 -->
 
 <!-- tableau id=p057-t143 pages=57 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -1762,7 +1716,6 @@ Les dépenses de personnel par catégorie du tableau ci-dessus n’intègrent ni
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p058-t149 pages=58 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1805,7 +1758,6 @@ Toutes catégories confondues, 703 départs sont intervenus en 2013 (hors transf
 Les différences entre la prévision et la réalisation s’expliquent par le remplacement des départs qui ont été plus importants que prévu notamment les départs à la retraite. Les dates moyennes d’entrées sont estimées au mois de mai pour les agents de catégorie A+, au mois de juin pour les agents de catégorie A, au mois de juillet pour les agents de catégorie B et C.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 59 -->
 
 Le solde entrées/sorties s’établit donc à -74 ETP en 2013, hors impact en gestion des conditions de réalisation effectives des transferts. L’impact des schémas d’emplois sur 2013 s’établit à -150 ETPT. Il traduit l’extension en année pleine des suppressions d’emplois intervenues en 2012 (-109 ETPT) ainsi que la mise en œuvre du schéma d’emplois de 2013 (-41 ETPT). Le schéma d’emplois réalisé (-74 ETP) est supérieur à la prévision en PAP (-40 ETP). Cette sur-exécution s’explique par le volume important de départs enregistrés sur la première partie de l’année 2013, constitués à 26 % de départs en retraite, qui n’ont pas été compensés en termes de recrutements (sorties de concours, recrutements de contractuels ou mobilités inter-directionnelles ou interministérielles), en particulier dans le réseau des DIRECCTE. Ce dernier est confronté à des difficultés à pourvoir les postes vacants à forte compétence technique, en raison des contraintes géographiques. Par ailleurs, les recrutements se sont concentrés sur le 2ème semestre 2013, des décalages importants induits par les circulaires mobilités des corps techniques et les nouvelles règles en termes de délais de recrutement de contractuels, s’ajoutant aux arrivées tardives des agents sortant des écoles (IRA et concours corps techniques – ingénieurs des mines, ingénieurs industries et des mines).
 
@@ -1846,7 +1798,6 @@ La ligne « Autres » recouvre les effectifs des trois autorités administrative
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Le programme comprend 5 118 ETPT.
 
@@ -1869,7 +1820,6 @@ Les actions n°16, 17 et 18 (« Régulation concurrentielle des marchés », « 
 Pour mémoire, les effectifs de la direction générale de l’emploi et de la formation professionnelle, présentés jusqu’en RAP 2012 au sein de l’action n°19 « Moyens de la politique de l’emploi et de la formation professionnelle », sont désormais retracés dans le RAP du programme 155 « Conception, gestion et évaluation des politiques de l'emploi et du travail » de la mission « Travail et emploi ».
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 61 -->
 
 <!-- tableau id=p061-t161 pages=61 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -1917,7 +1867,6 @@ Pour mémoire, les effectifs de la direction générale de l’emploi et de la f
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 L’exécution des crédits de titre 2 hors CAS en 2013 est inférieure de 9,2 M€ à la LFI en raison notamment du schéma d’emplois réalisé à hauteur de -150 ETPT au lieu de -92 ETPT, ce qui s’est traduit par de plus grandes économies. En effet, l’exécution du schéma d’emplois a généré une économie supplémentaire de 4,3 M€ se répartissant en 3,5 M€ au titre de l’effet de l’extension en année pleine su schéma d’emplois 2012 (-5,2 M€ pour -1,7 M€ prévus), 0,2 M€ au titre du schéma d’emplois 2013 (-1,4 M€ pour 1,2 M€ prévus) et 0,6 M€ au titre du GVT négatif (-4,7 M€ pour -4 M€ prévus). L’enveloppe de 0,7 M€ budgétée en 2013 sur le ligne « Rebasage de dépenses au profil atypique – hors GIPA » au titre du rachat de jours de compte-épargne temps (CET) s’est réalisée à hauteur de 0,8 M€.
 
@@ -1960,7 +1909,6 @@ L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par l
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 63 -->
 
 Au regard de l’enveloppe prévue en LFI 2013, les principales mesures catégorielles mises en œuvre en gestion 2013 représentent un montant total de 981 736 € (hors CAS et y compris l’extension en année pleine des mesures lancées en 2012). Les écarts entre la LFI et la réalisation 2013 s’expliquent en particulier par le fait que les agents ayant bénéficié en 2013 du plan de qualification ministériel sont moins nombreux que prévus.
 
@@ -1984,7 +1932,6 @@ Le glissement vieillesse technicité (GVT) négatif de -4,7 M€ représente l�
 L’écart de 7 % entre la prévision de la LFI et la consommation s’explique par la baisse du taux de CAS du mois de décembre à 44,28 % et la réalisation du schéma d’emplois à hauteur de -150 ETPT au lieu de -92 ETPT. La baisse du taux de CAS Pensions des personnels civils employés dans les ministères au titre du mois de décembre 2013 (passage de 74,28 % à 44,28 %) a entraîné une moindre dépense de l’ordre de 3,5 M€ sur ces crédits.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p064-t150 pages=64 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -2029,14 +1976,12 @@ L’action sociale (aide aux familles, logement, restauration, secours…..) est
 Action 3 : Actions en faveur des entreprises industrielles : Une partie des actions collectives pilotes par les services déconcentrés (DIRECCTE et DIECCTE), s’inscrit dans les contrats de projets États-région (CPER) 2007-2013 et concerne les deux volets : le soutien aux pôles de compétitivité pour les missions dévolues aux organes de gouvernance de ces pôles ; l’anticipation et l’accompagnement des mutations économiques. Les montants indiqués tiennent compte du transfert décidé par le comité interministériel de l'outre-mer, de 557 109 € en AE=CP de 2011 à 2013, soit 185 703 € par an vers le programme 123 « Condition de vie outre-mer » de la mission « Outre-mer », au titre des opérations CPER restant à engager à la Martinique.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 65 -->
 
 ### Action 21 : Développement du tourisme
 
 L’action 21 du programme 134 relative au volet Tourisme définit des politiques nationales qui donnent lieu, dans 17 régions, à des contrats de projets État-Région (CPER) dans le cadre de la génération 2007-2013. Le montant programmé de ces contractualisations sur l’ensemble de la période s’élève à 42,3 M€. En 2013, la consommation des crédits CPER s’élève à 995 852 € en CP légèrement supérieurs à la prévision initiale. Ces crédits consommés qui concernent exclusivement le solde d’engagements antérieurs, ont concerné le soutien de l’économie et du développement de l’activité tourisme et l’accès aux vacances notamment des personnes handicapées. Il s’agit notamment des thématiques suivantes : - l’observation économique régionale du tourisme, - le développement de la marque « Qualité tourisme », - le développement de l’accessibilité des hébergements et le soutien au déploiement du label « Tourisme et handicap », - le déploiement d’une politique sociale du tourisme, destinée à favoriser le départ en vacances de tous, - l’amélioration de l’attractivité et la revitalisation des territoires, - la diffusion de l’innovation à travers la réalisation d’actions collectives avec les acteurs locaux du tourisme.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2157,7 +2102,6 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^46]: 46 671 139
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 67 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2174,7 +2118,6 @@ Au 31 décembre 2013, les engagements non couverts par des paiements corresponde
 -à des marchés pluriannuels pour la conduite des enquêtes du tourisme (4,5 M€).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2223,7 +2166,6 @@ L’écart entre la LFI 2013 et l’exécution résulte :
 -de redéploiements internes au programme 134 à hauteur de 0,2 M€.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 69 -->
 
 DEPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL Elles concernent les marchés d’études et s’élèvent à 5 980 € en AE et 59 780 € en CP.
 
@@ -2266,7 +2208,6 @@ L’écart entre la LFI 2013 et l’exécution (71,3 M€) résulte :
 La consommation des crédits de titre 6 s’élève au total à 71,2 M€ en AE et 71,3 M€ en CP, correspondant aux dépenses suivantes :
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### 1 - Le fonds d’intervention pour les services, l’artisanat et le commerce - FISAC (38,9 M€)
 
@@ -2303,7 +2244,6 @@ La LFI 2013 avait prévu une dotation de 3,5 M€ en AE/CP. L’écart avec l’
 En 2013, 3,3 M€ d’aides ont été attribués, dont 2 M€ pour les mises aux normes environnementales, 0,6 M€ pour le développement de l’activité et 0,7 M€ au titre des aides sociales. Seules 232 nouvelles demandes ont été déposées.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 71 -->
 
 ### 5 – Le développement du commerce, de l’artisanat et des services (9,2 M€)
 
@@ -2342,7 +2282,6 @@ Cette dotation correspond au soutien à l’exportation de ces entreprises assur
 -0,3 M€ en AE et 0,2 M€ en CP ont été consommés dans le cadre d’une convention signée avec le centre de remboursement des chèques-emplois-service universels (CR-CESU), dépense qui aurait dû être exécutée en titre 3.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p072-t147 pages=72 -->
 - **Titre** : ACTION n° 03 : Actions en faveur des entreprises industrielles
@@ -2385,7 +2324,6 @@ Elles recouvrent les dotations suivantes :
 Ces dotations sont gérées en administration centrale et par les services déconcentrés des DIRECCTE. Les dépenses relatives aux études pilotées en administration centrale se sont élevées à 3 123 647 € en AE et 4 045 864 € en CP et ont été consacrées aux études menées sur les thèmes suivants : l’évaluation des politiques publiques en faveur de la compétitivité des entreprises, le développement des filières industrielles stratégiques, les technologies de l’information et de la communication, l’analyse de la compétitivité internationale des entreprises françaises, le développement économique des territoires. Pour accompagner la connaissance des entreprises par les DIRECCTE, 31 prestations ont été commandées. L’écart constaté entre les montants prévus en LFI (3,3 M€ en AE/CP) et l’exécution s’explique par l’application de la mise en réserve légale (0,2 M€ en AE/CP) et de la mise en réserve complémentaire (0,1 M€ en AE/CP) et par des mouvements de fongibilité interne (0,3 M€ en AE et 1 M€ en CP). - les dépenses relatives aux études pilotées par les services déconcentrés des DIRECCTE se sont élevées à 81 265 € en AE et 125 101 € en CP. Le financement est intervenu à partir de mouvements de fongibilité interne au programme.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 73 -->
 
 ### 1-2 Surveillance des marchés : 877 698 € en AE et 784 332 € en CP
 
@@ -2400,7 +2338,6 @@ Il s’agit de dépenses de manifestations (colloques, rencontres nationales) po
 Dans le cadre des redéploiements au sein du programme d’investissements d’avenir (PIA), une dotation de 200 000 000 € en AE/CP, a été affectée à l’action « Capital Risque – capital développement technologique ». Cette dépense, imputée par erreur en titre 3, est intervenue à partir des crédits ouverts en LFR 2013.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUBVENTION POUR CHARGES DE SERVICE PUBLIC
 
@@ -2426,7 +2363,6 @@ En 2013, ces crédits ont été versés aux organismes suivants (catégorie 64) 
 Les crédits disponibles étant insuffisants après l’application de la mise en réserve légale, un dégel de la réserve de précaution est intervenu, à hauteur de 120 970 € en AE/CP, pour couvrir ces contributions obligatoires.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 75 -->
 
 ### 2- Le Comité français d’accréditation : 196 765 € en AE et en CP
 
@@ -2441,7 +2377,6 @@ La subvention versée à l’AFNOR correspond à sa mission de pilotage et de co
 La consommation des crédits a été conforme à la programmation initiale, en faveur de 15 réseaux associatifs, notamment : la Fédération nationale France initiative, l’Union des couveuses d'entreprises, le Réseau entreprendre, le Réseau des boutiques de gestion, l’Association pour le droit à l’initiative économique (ADIE), l’Association jeunes étudiants entrepreneurs (AJ2E), le Réseau national des pépinières d'entreprises (ELAN), l’Institut du mentorat (AFIME).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### 6- Agence pour la création des entreprises (APCE) : 3 950 000 € en AE et en CP
 
@@ -2456,7 +2391,6 @@ Les actions de politiques industrielles soutiennent principalement sous forme d�
 L’écart constaté entre la LFI (11,94 M€ en AE et 14,7 M€ en CP) et l’exécution résulte de l’application de la mise en réserve (0,71 M€ en AE et 0,88 M€ en CP), d’une mise en réserve complémentaire (4,2 M€ en AE/CP), de redéploiements internes au programme (0,46 M€ en AE/CP) et de mouvements de fongibilité (-1,14 M€ en AE et - 0,52 M€ en CP). Des retraits sur engagements juridiques des années antérieures ont été effectués à hauteur de 1 583 566 €. Réserve parlementaire : 43 000 € ont été engagés et payés au titre de la réserve parlementaire. 7-1-2 - Actions pilotées par le réseau déconcentré des DIRECCTE : 17 640 787 € en AE et 31 254 137 € en CP Le tableau ci-dessous retrace, à partir des crédits ouverts en LFI, les mouvements intervenus en cours de gestion et le montant des crédits réellement disponibles pour le réseau déconcentré :
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 77 -->
 
 L’exécution en 2013 des crédits de titre 6 s’établit comme suit :
 
@@ -2467,7 +2401,6 @@ En 2013, les crédits d’intervention ont été plus particulièrement orienté
 7-2 – Actions financées par redéploiements de crédits en provenance du programme d’investissements d’avenir (PIA) : 205 250 000 € en AE et 72 250 000 € en CP Par décisions du Premier ministre, des subventions en provenance du programme d’investissement d’avenir (PIA) ont été affectées aux actions suivantes : - prêts à l’industrialisation des projets de R&D issus des pôles de compétitivité – PIPC (9,25 M€ en AE/CP) ; - programme de soutien à l’innovation majeure – PSIM (133 M€ en AE).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Ces dépenses ont été financées sur des crédits ouverts en 2012 pour la capitalisation de la Banque de l’industrie et reportés sur 2013. L’action « Soutien aux usages, services et contenus numériques innovants » (50 M€ en AE/CP) a été financée sur des crédits ouverts en LFR 2013. La dépense relative à la convention « Financement des entreprises innovantes – États généraux de l’industrie » (13 M€ en AE/CP) a été financée à partir d’un rétablissement de crédits (Cf. titre 7). Ces crédits ont été versés à Bpifrance financement, opérateur de ces dispositifs.
 
@@ -2493,7 +2426,6 @@ Les dépenses d’intervention (catégorie 62) constatées sur cette action reco
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 79 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2528,7 +2460,6 @@ Il s’agit de la dotation de fonctionnement (33 478 335 € en AE/CP) versée p
 Ces dépenses correspondent : - au remboursement à La Poste des courriers des particuliers adressés en franchise postale (1 545 580 € en AE/CP), dont 1 441 608 € pour les cécogrammes et 103 972 € pour les courriers adressés à la Présidence de la République. - à l’action « Prêts numériques » (7,75 M€ en AE/CP), au titre d’un redéploiement au sein du programme d’investissements d’avenir (PIA). Cette dépense a été financée sur des crédits ouverts en 2012 pour la capitalisation de la Banque publique de l’industrie et reportés sur 2013.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### DEPENSES DE TRANSFERT AUX AUTRES COLLECTIVITES (CATEGORIE 64)
 
@@ -2580,7 +2511,6 @@ La différence entre les montants de la LFI (8 600 000 € en AE/CP) et l’exé
 Après mise en réserve légale partiellement levée en fin de gestion, le montant des subventions pour charges de service public (catégorie 32) s’élève à 79,81 M€ pour l’Agence française pour le développement international des entreprises (Ubifrance).
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 81 -->
 
 <!-- tableau id=p081-t150 pages=81 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2625,7 +2555,6 @@ Après mise en réserve, les dépenses d’intervention de transferts aux entrep
 Le montant de 52 790 € correspond au paiement de la contribution au Fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p082-t147 pages=82 -->
 - **Titre** : ACTION n° 13 : Régulation des communications électroniques et des postes (ARCEP)
@@ -2667,7 +2596,6 @@ Le montant total des dépenses s’est élevé à 6,11 M€ en AE et 5,80 M€ e
 Par grandes rubriques de dépenses, l’écart entre la prévision inscrite dans le PAP 2013 (6,92 M€) et la consommation effective en AE (6,11 M€) s’élève à -0,81 M€ et se décompose comme suit :
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 83 -->
 
 Les dépenses liées à l’activité s’élèvent à 1,95 M€ en AE avec notamment 1,04 M€ consacrés aux études et expertises qui s’inscrivent dans le cadre des missions de régulation de l’ARCEP (1,42 M€ prévus dans le PAP). Elles comprennent également la communication institutionnelle en baisse notable par rapport à 2012 (0,33 M€) : édition du rapport annuel d’activité, cahiers de l’Autorité, brochures thématiques, organisation de colloques annuels internationaux et groupe des régulateurs européens (BEREC télécoms et GRE postal) et accueil de délégations étrangères. Il est rappelé que depuis 2011, la traditionnelle réception donnée à l’occasion de la présentation, en juin, du rapport annuel d’activité a été supprimée pour des raisons d’économies. Les frais de déplacements des agents (0,14 M€ consommés pour 0,23 M€ prévus dans le PAP) ont fait l’objet d’une vigilance particulière : maîtrise des frais de transport et d’hébergement, composition restreinte des délégations et suppression pour des raisons d’économies, en 2013, de toutes les missions d’études et de prospective. L’effort en matière de formation est maintenu (0,19 M€ soit environ 2 % de la masse salariale) car l’Autorité se doit de continuer à investir dans le maintien de la compétence de ses agents. Les dépenses sociales : médecine de prévention, restauration collective, association du personnel ont atteint un niveau incompressible (0,25 M€). L’immobilier comprend le coût du loyer, les charges locatives, l’entretien des locaux et le coût des fluides. Après une stabilisation en 2011, ce poste est reparti à la hausse en 2012 avec l’augmentation de 5 % sur un an de l’ICC et en 2013, avec l’augmentation de 3,17 % de l’ILAT (changement indice de référence à cette période) : ces augmentations successives surcompensent la franchise obtenue sur les 5 premières années du bail renégocié en 2010 par l’ARCEP avec l’assistance de France Domaine. L’écart entre le PAP et le RAP correspond à la régularisation des charges locatives facturées par le bailleur au titre de l’année 2011. Les dépenses informatiques (0,66 M€ réalisées contre 0,80 M€ prévues) intègrent le coût du réseau interne et externe, des applications de plus en plus pointues (systèmes d’informations géographiques), les sites www.arcep.fr et www.telecom-infoconso.fr. En 2013 des dépenses ont été engagées sur la mise à jour des infrastructures (poursuite de la rationalisation de l’infrastructure interne en virtualisant les serveurs SQL, extension de la capacité de la baie de stockage), dans le cadre du schéma directeur informatique adopté en 2011-2013. Les dépenses de logistique au sens large : ont fait également l’objet d’un effort de maîtrise des coûts avec 0,45 M€ consommées, elles concernent les dépenses relatives aux achats de mobilier et fournitures, télécommunications, frais postaux, parc automobile (4 véhicules résiduels en 2013, dont 2 domaniaux, par rapport à la flotte de 22 véhicules en 2009).
 
@@ -2683,7 +2611,6 @@ Les dépenses liées à l’activité s’élèvent à 1,95 M€ en AE avec nota
 Les dépenses d’investissement sont imputées sur les lignes informatique et logistique au sens large, elles correspondent à l’achat d’un matériel de sauvegarde informatique et à la reprise de 2 véhicules des 4 véhicules résiduels, à l’issue du marché de location longue durée.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p084-t147 pages=84 -->
 - **Titre** : ACTION n° 14 : Régulation et contrôle des marchés de l’énergie (CRE)
@@ -2721,7 +2648,6 @@ Le montant réellement consommé en 2013 est de 8,02 M€ en autorisations d’e
 En 2013, la CRE a consommé 100 % de sa dotation en AE et 99 % en CP au titre des crédits disponibles en fin de gestion sur le hors titre 2 hors rétablissement de crédits. La dotation 2013 a été impactée d’une mise en réserve initiale de 416 969 € ; puis d’une annulation complémentaire de 400 000 € ; enfin un dégel de 350 000 € a été effectué à la toute fin d’année 2013. La CRE a par ailleurs effectué un mouvement de 300 k€ du T2 vers le HT2 en lien avec le programme 134.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 85 -->
 
 Le montant des charges à payer recensées fin 2013 s’élève à 387 019 € soit une baisse de 25 % par rapport à 2012 (564 972 €). Les grands postes de dépenses se détaillent comme suit :
 
@@ -2738,7 +2664,6 @@ Les dépenses courantes ont été volontairement maintenues à un niveau très b
 Seules les dépenses d’informatique sont légèrement en hausse par rapport à 2012 (+30 k€) pour permettre le renouvellement de matériel et l’installation du WIFI dans les salles de réunion. Dépenses d’activités (y compris interventions) Des dépenses globalement en baisse dont 2 postes particulièrement impactés : - 39 % au titre de la communication. Cette baisse est due à la diminution de la dotation au titre des dépenses de communication ; - 45 % au titre des études en raison d’une année sans études et audits sur les tarifs. Par comparaison avec l’année 2012, les engagements de l’année 2013 (hors remboursement MNE) sont en baisse de 4 % alors que les crédits de paiements sont quant à eux en hausse de 5,4 %
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p086-t150 pages=86 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2790,7 +2715,6 @@ Pour l’immeuble domanial du 6, avenue de l’Opéra, aucun loyer budgétaire n
 Les dépenses immobilières représentent 44 % des dépenses de fonctionnement.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 87 -->
 
 ### Dépenses d’expertise, de communication, de documentation et de formation : 940 000 € en AE et 857 385 € en CP
 
@@ -2834,7 +2758,6 @@ Ce poste regroupe les dépenses de fonctionnement courant (mobilier, matériels 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### EFFECTIFS
 
@@ -2862,7 +2785,6 @@ Total 946 955 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 Les crédits inscrits au programme 134 sur les actions 16, 17 et 18 conduites par la DGCCRF concernent le fonctionnement de l’administration centrale, des services à compétence nationale qui lui sont rattachés (service informatique, école nationale et service national d’enquêtes) et des DIRECCTE. Ces crédits correspondent essentiellement à la formation, à la communication, à l’informatique et au pilotage, ainsi qu'au fonctionnement courant et aux frais de déplacement des agents affectés en DIRECCTE, pour un montant de crédits disponibles de 7,54 M€ en AE et 8,38 M€ en CP après mise en réserve et divers mouvements intervenus en gestion. Ils participent à la mise en œuvre des trois actions « Régulation concurrentielle des marchés », « Protection économique du consommateur » et « Sécurité du consommateur » et ont donc été répartis sur la base des effectifs affectés à chacune des actions. Les dépenses de fonctionnement, versées en 2013, se sont élevées à 6 998 006 € en AE et 7 158 448 € en CP. Sur les trois actions conduites par la DGCCRF, pour les principaux postes de dépenses de fonctionnement, l’exécution s’est effectuée de la façon suivante : - Les loyers correspondant essentiellement au bail de l’école nationale et aux loyers budgétaires relatifs à l’occupation de locaux domaniaux par les DIECCTE et le service national d’enquête. Ils ont représenté 1,5 M€ en AE et CP. - Les dépenses de formation ont représenté 1,1 M€ en AE et CP et celles d’informatique 1,5 M€ en AE et 1,8 M€ en CP. - Les autres dépenses de fonctionnement courant correspondent essentiellement aux crédits métiers alloués au Service national des enquêtes pour 0,4 M€ en AE et 0,3 M€ en CP, et, aux DIRECCTE, DIECCTE et aux DD(CS)PP pour 1,1 M€. Elles sont, par ailleurs, constituées des frais de déplacement et de changement de résidence pour 0,4 M€ en AE/CP. - Enfin, le budget de fonctionnement de la DGCCRF a supporté la contribution de la direction au Fonds pour l’insertion des personnes handicapées dans la fonction publiques (FIPHFP) pour 0,2 M€ en AE/CP, la participation aux frais d’élaboration et de maintenance des applications RH pour 0,4 M€ en AE/CP. L’écart entre prévision et exécution provient du fait que les crédits sont répartis en PAP, de manière prévisionnelle, sur la base des effectifs portés respectivement par chaque action. L'exécution des dépenses qui est retracée en RAP n'étant pas totalement proportionnelle aux effectifs, il peut en résulter des écarts.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 89 -->
 
 <!-- tableau id=p089-t163 pages=89 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2906,7 +2828,6 @@ Les crédits inscrits au programme 134 sur les actions 16, 17 et 18 conduites pa
 Les crédits de fonctionnement de la DGCCRF sont répartis entre les trois actions « Régulation concurrentielle des marchés », « Protection économique du consommateur » et « Sécurité du consommateur ». Cette répartition a été effectuée sur la base des effectifs affectés à chacune des missions (cf. présentation du dispositif dans l'action 16). L’écart entre prévision et exécution provient du fait que les crédits sont répartis en PAP, de manière prévisionnelle, sur la base des effectifs portés respectivement par chaque action. L'exécution des dépenses qui est retracée en RAP n'étant pas totalement proportionnelle aux effectifs, il peut en résulter des écarts. Pour l’action 17, le niveau de l'exécution des dépenses de fonctionnement est inférieur à la prévision notamment en raison de dépenses exécutées en titre 5 alors que leur imputation n'était pas initialement prévue sur des crédits d’investissement.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p090-t150 pages=90 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2935,7 +2856,6 @@ L’action 17 comporte des dépenses d’intervention en faveur de l'institut na
 Les missions de l’Institut national de la consommation définies par le décret n°2010-801 du 13 juillet 2010 relatif à la représentation des associations de défense des consommateurs et aux institutions de la consommation incluent la réalisation de campagnes d'information des consommateurs et de prévention des risques liés à la consommation. Ses travaux participent à l’accroissement de la qualité des produits et des services et à l’évolution de la législation. Il réalise des essais comparatifs, conduit des études économiques et juridiques et diffuse les résultats. Il effectue également des actions de formation sur les questions de consommation. Pour assurer l’ensemble de ces missions, outre l’appui technique qu’il apporte aux associations de consommateurs, l’INC développe des partenariats avec les pouvoirs publics, des organismes publics ou parapublics et l’Union européenne. Les décrets des 13 juillet et 18 octobre 2010 pris en application de la loi du 13 juillet 2010 ont modifié sa gouvernance et facilité le développement d'une synergie entre l'Institut national de la consommation, la Commission de sécurité des consommateurs, la Commission des clauses abusives et la Commission de médiation de la consommation. C’est ainsi qu’en 2013, l’INC a perçu une subvention de 5,77 M€ en AE et CP intégrant les crédits des centres techniques régionaux de la consommation et les dotations des trois commissions qui sont désormais placées auprès de lui. 2) Les subventions au mouvement consommateur ont été de 4,33 M€ en AE et CP. Elles ont été versées dans le cadre de conventions annuelles qui s’inspirent de la convention type prévue par la circulaire du 18 janvier 2010 du Premier ministre sur les relations entre les collectivités publiques et les associations. Ces conventions de financement distinguent, au sein du projet associatif, les activités des associations qui ne relèvent pas du champ économique et les actions qui sont considérées comme relevant de la sphère économique.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 91 -->
 
 Ont été définies comme relevant du service d'intérêt économique général assuré par les associations de consommateurs les actions suivantes :
 
@@ -2975,7 +2895,6 @@ Ont été définies comme relevant du service d'intérêt économique général 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Les crédits de fonctionnement de la DGCCRF sont répartis entre les trois actions « Régulation concurrentielle des marchés », « Protection économique du consommateur » et « Sécurité du consommateur ». Cette répartition a été effectuée sur la base des effectifs affectés à chacune des missions corrigée (cf. présentation du dispositif dans l'action 16). L’écart entre prévision et exécution provient du fait que les crédits sont répartis en PAP, de manière prévisionnelle, sur la base des effectifs portés respectivement par chaque action. L'exécution des dépenses qui est retracée en RAP n'étant pas totalement proportionnelle aux effectifs, il peut en résulter des écarts.
 
@@ -3015,7 +2934,6 @@ Les crédits inscrits à l'action 18 correspondent au montant de la réserve par
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 93 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3059,7 +2977,6 @@ Une dotation de 4,363 M€ (AE/CP) a été versée à l’Agence française de d
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### DEPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL
 
@@ -3086,7 +3003,6 @@ Les dépenses d’intervention s’élèvent à 4 083 582 € en AE et 4 805 560
 Les dépenses de l’administration centrale en matière de promotion des savoir-faire français ont représenté un montant de 0,07 M€ en AE et 0,1 M€ en CP. 59 K€ en AE et 84 K€ en CP pour la subvention versée à Atout France pour le projet EDEN (European destinations of excellence). En effet, chaque année la France participe au concours EDEN qui permet de désigner la destination touristique d'excellence dont la thématique 2013 était « Tourisme et accessibilité ». Pour le ou les lauréats, ce concours est une manière de valoriser et de promouvoir leurs territoires et leurs savoir-faire à une échelle nationale et européenne. 4 K€ en AE/CP ont été versés à l’EPCAT, l’organisation chargée de la lutte contre le tourisme sexuel, à l’occasion de la coupe du monde de football au Brésil en 2014. 10 K€ AE/CP ont été versés au titre de la participation de la France aux travaux du Comité tourisme de l’OCDE.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et du tourisme 95 -->
 
 ### Contributions internationales
 
@@ -3107,7 +3023,6 @@ Déployé depuis 2005, le « Plan qualité tourisme » (PQT) est le principal ou
 La subvention au Conseil national des villes et villages fleuris (CNVVF) s’est élevée à 0,129 M€ AE/CP. Le label « Villes et villages fleuris » décerné par le Conseil national des villes et villages fleuris (CNVVF) participe à la politique de qualité de l’offre touristique des territoires.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### Politiques favorisant l’accès aux vacances
 
@@ -3118,7 +3033,6 @@ Les actions de l’administration centrale dans le domaine du tourisme social on
 Les contractualisations des contrats de projets 2007-2013 et les contractualisations hors contrats de projets, en matière d’observation régionale, de qualité et développement durable : les dépenses au titre des contractualisations CPER s’élèvent à -194 K€ en AE (conséquence directe des retraits d’engagements juridiques antérieurs) et 736 K€ en CP ; au titre des contractualisations hors CPER, les dépenses s’élèvent à 1,1 M€ en AE/CP (dont 11 K€ de retraits d’engagements juridiques antérieurs). Les contractualisations des contrats de projets 2007-2013 et les contractualisations hors contrats de projets, en matière d’accessibilité : les dépenses au titre des contractualisations CPER s’élèvent à -30 K€ en AE (conséquence directe des retraits d’engagements juridiques antérieurs) et 268 K€ en CP ; au titre des contractualisations hors CPER, les dépenses s’élèvent à -147 K€ en AE et 313 K€ en CP.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2013 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 97 -->
 
 ## OPÉRATEURS
 
@@ -3154,7 +3068,6 @@ L’écart observé sur le montant des crédits versés par le programme et les 
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p098-t113 pages=98 -->
 | Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT rémunérés par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Réalisation 2013 › ETPT rémunérés par ce programme | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
@@ -3190,7 +3103,6 @@ L’écart observé sur le montant des crédits versés par le programme et les 
 (*) Source : plafond voté en LFI 2012 ou le cas échéant en LFR pour la prévision et RAP 2012 pour la réalisation
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2013 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 99 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3205,7 +3117,6 @@ Evolution des ressources En 2013, la subvention pour charge de service public ve
 En 2011, l’AFII et l’INPI ont décidé de s’associer pour lancer une campagne centrée sur l’innovation avec un parti pris créatif : « Say OUI to France. Say OUI to Innovation ». D’un montant de 7 M€ sur trois exercices comptables (3 M€ INPI, 2 M€ de subvention affectée de la DG Trésor et 2 M€ financés par redéploiement des budgets de communication de l’Agence), elle a été officiellement lancée à Boston à l’occasion d’EmTech MIT 2012, le 25 octobre 2012 et s’est poursuivie tout au long de l’année 2013. Une vaste opération de relations presse et relations publiques accompagne et relaie la campagne de communication. Elle vise les médias, les entreprises et les experts dans les pays cibles. Elle s’appuie sur une plate-forme de messages étayés par des preuves, des porte-paroles et des actions qui incarnent l’innovation. Elle privilégie les success-stories d’entreprises étrangères implantées dans l’Hexagone.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2013 -->
 
 En 2013, la Chine, l’Inde, le Brésil et l’Amérique du Nord ont été plus particulièrement ciblés par la présence de l’AFII à des manifestations. Chine : Boao Forum, 5th China Outbound Investment Summit, The 17th China International Fair For Investment & Trade et le World Economic Forum de Dalian ; Inde : India Conclave Today, Medical Fair et Forbes India Leadership awards ; Brésil : séminaire organisé aux côtés de la Fédération des industries de l’état de Paranà ; Amérique du nord : Bloomberg Link’s Enterprise Technology Summit - New York, Bio - Chicago, GO EXPO - Canada, Innovation Enterprise Chief Strategy Officer Summit - San Francisco, Doing Business in France Seminar - Calgary, séminaire French reforms for economic competitiveness organisé à l’occasion de la venue de Pierre Moscovici, ministre de l’économie et des finances. Ces participations ont été préparées et soutenues par des campagnes de communication digitale. Sur la période de réalisation du plan, les charges se ventilent comme suit : 0,95 M€ en 2011 ; 4,3 M€ en 2012 ; 1,75 M€ en 2013.
 
@@ -3227,7 +3138,6 @@ L’objectif central du COP 2012-2014, à savoir faire aboutir 300 projets d’i
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2013 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 101 -->
 
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
@@ -3286,7 +3196,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p102-t137 pages=102 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3304,7 +3213,6 @@ Avertissement
 L’écart sur les recettes de 72 k€ se décompose de la façon suivante Subvention DGCIS : -528 k€ Le montant net de subvention, notifié à l’ANFR en mars 2013, après une mise en réserve supplémentaire de 407 564 € et un prélèvement de 120 000 € au titre de la création de la mission Très haut débit, a été de 33 478 335 €, soit -527 564 € par rapport au montant de 34 005 899 € inscrit en budget initial 2013. Autres subventions : 621 k€ L’autorisation de prélèvement sur le fonds d’accompagnement du numérique (FAN), géré par l’agence, pour le financement de la reprise des activités de protection de la réception de la télévision du GIP France Télévision Numérique (FTN), de 1 M€ en budget initial, a été augmentée de 0,4 M€ en budget rectificatif pour faire face à l’accroissement du nombre d’appels traités par le centre de contacts Téléperformance ainsi qu’à l’intensification des études de diagnostic des brouillages de la réception télévisuelle. Les subventions de ressources affectées ont augmenté de 212 k€, avec un même mouvement en dépenses. Une subvention pour participation à un projet européen (10 k€) a été reçue en cours d’année. Ressources propres : -22 k€ Les refacturations d’une partie des dépenses de traitement des réclamations des téléspectateurs et d’études techniques, aux opérateurs mobiles, d’une part, pour les expérimentations 4G, et aux éditeurs TNT, d’autre part, lors de la mise en service des multiplex R7/R8, en application du décret 2012-821, ont été supérieures aux prévisions (313 k€). Deux postes traditionnellement importants de ressources se sont effondrés, les produits financiers (-159 k€) et les produits des conventions de gestion ou de mesures avec les affectataires (-257 k€), notamment le CSA. Des prestations ont été rendues payantes en cours d’année pour de grands évènements (Tour de France, 24h du Mans, Roland Garros) pour 77 k€. Les écarts sur les autres produits, les cessions et les opérations d’ordre comptable expliquent le solde. L’écart sur les dépenses de 251 k€ se décompose de la façon suivante Personnel : -37 k€ La prévision initiale a été réalisée à près de 100 %. Un effort de réduction de 30 k€ des éléments variables de la rémunération a été réalisé.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2013 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 103 -->
 
 Fonctionnement : 76 k€ Les écarts les plus significatifs entre la réalisation et la prévision initiale viennent de : - de la protection de la réception TV (PRTV) (473 k€) : le déploiement accéléré des réseaux LTE/4G en fin d’année et des perturbations nombreuses sur le réseau TNT ont fait exploser le nombre d’appels (+50 % par rapport à 2012). Les dépenses de traitement des appels et de diagnostic des brouillages TV ont dépassé la prévision initiale, de 324 k€ et 149 k€ respectivement ; - des télécommunications (-148 k€) avec le plein effet du marché SAE/UGAP (mobiles et filaires) conclu fin 2012 ; - des dépenses liées au contrôle du spectre et à la surveillance du marché (-422 k€) après revue de la maintenance de la chaîne de stations fixes, revue de l’échéancier de contribution au projet CLOVIS de la Défense, et limitation des prélèvements pour les tests de norme ; - des dépenses en ressources affectées (212 k€) ; - du paiement des aides à la réception (251 k€) entre mai et septembre par prélèvement autorisé sur le fonds de roulement dans l’attente de la prolongation du décret n° 2007-957 modifié relatif au fonds d’accompagnement du numérique. Investissement : 213 k€ Les prévisions ont été réalisées à 93 %, avec le financement prioritaire de l’achèvement de la réalisation du schéma pluriannuel de stratégie immobilière (SPSI). Aucun nouveau véhicule n’a été acquis. Les écarts les plus significatifs par rapport à la prévision se décomposent ainsi : - 198 k€ pour l’informatique avec la réalisation des référentiels (outils et données) ; - 89 k€ sur l’acquisition  d’équipements de mesures pour le contrôle du spectre, en rattrapage limité d’une prévision en retrait sur le besoin de renouvellement des équipements ; - 26 k€ sur les travaux liés à la mise en œuvre du SPSI sur les sites de Maisons-Alfort et de Villejuif pour regrouper les personnels après la fermeture du site de Noiseau au 1er septembre ; - 100 k€ sur l’acquisition de véhicules.
 
@@ -3326,7 +3234,6 @@ La poursuite des objectifs stratégiques et opérationnels inscrits au contrat d
 La DGCIS a notifié le 8 mars 2013, un montant net de subvention de 33 478 335 €, après application d’une mise en réserve initiale de 407 564 € et d’un prélèvement de 120 000 €, contribuant au financement de la mission Très haut débit.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2013 -->
 
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
@@ -3363,7 +3270,6 @@ La DGCIS a notifié le 8 mars 2013, un montant net de subvention de 33 478 335 �
 (1) soumis à l’approbation du conseil d’administration Compte de résultat - la catégorie « Autres subventions » comprend le prélèvement de 1,4 M€ effectué sur le budget du service à comptabilité distincte Fonds d’accompagnement du numérique (FAN) pour le financement de la reprise par l’agence des activités de protection de la réception télévisuelle (PRTV) du GIP France télé numérique ; y sont comptabilisées également les ressources affectées (versements des opérateurs de réseaux à satellite pour le traitement des assignations par l’UIT) pour 712 K€. Un montant égal est porté en fonctionnement (charges diverses de gestion courante). Par ailleurs une autre subvention de 10 K€ a été reçue pour la participation à un projet européen. - les « Ressources propres et autres » comprennent les produits financiers, les prestations de services, les produits exceptionnels encaissables (dont les refacturations d’une partie des dépenses du centre d’appels et d’études techniques aux éditeurs TNT et aux opérateurs mobiles) et non encaissables (quote-part de subvention). Tableau de financement - les « Autres ressources » comprennent les produits de cession (désinvestissement).
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2013 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 105 -->
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3410,7 +3316,6 @@ La subvention pour charges de service public de l’Agence nationale des service
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2013 -->
 
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
@@ -3447,7 +3352,6 @@ La subvention pour charges de service public de l’Agence nationale des service
 (1) soumis à l’approbation du conseil d’administration L’écart entre le budget prévisionnel et l’exécution se justifie essentiellement par la fermeture programmée de l’ANSP fin 2013. - Sur les dépenses de personnel : les agents de l’ANSP ont quitté la structure tout au long de l’année 2013 pour rejoindre soit le secteur privé, soit les ministères économiques et financiers. Cet échelonnement des départs a entrainé une baisse régulière des dépenses de personnel. - La baisse des dépenses de fonctionnement est liée à cette diminution progressive du nombre d’agents (moins de déplacements, moins d’entretien et fournitures, formation continue du personnel en baisse, resserrement des agents restant sur deux étages et non trois d’où une baisse de loyer). - La baisse des dépenses d’intervention est liée à la moindre activité de l’ANSP sur certaines actions, notamment les actions en faveur de la professionnalisation : les conventions de partenariat ont été fortement revues à la baisse compte tenu du retard pris dans la réalisation des programmes de travail. S'agissant des autres ressources (265 K€), elles correspondent à des produits divers dont notamment les recouvrements sur trop perçus dans le cadre des anciennes conventions de l'ANSP, des recettes exceptionnelles (annulation de charges à payer prescrites…), et la cession d'une immobilisation. Les 73 763 € d’investissement correspondent à la dotation initiale augmentée de la valeur résiduelle d’amortissement total à fin 2013 (clôture des amortissements de la totalité des biens de l’ANSP avant leur reprise par l’État).
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2013 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 107 -->
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3475,7 +3379,6 @@ Avertissement
 La dotation initiale prévue en LFI 2013 a été complétée en début d’année 2013, et portée à 2,75 M€ par redéploiement au sein du programme 134 afin de ne pas compromettre la continuité d’exploitation de l’APCE en 2013. Par ailleurs, dans le contexte de la mission confiée à M. Dominique Restino de réfléchir aux transformations stratégiques, économiques et organisationnelles à engager par l’APCE pour s’adapter aux évolutions profondes que connaît aujourd’hui le paysage de la création d’entreprise, il a été décidé d’accorder à l’agence fin 2013 une dotation exceptionnelle de 1,2 M€ pour l’accompagner dans cette transition (plan de réduction d’effectifs notamment). En 2013 l’APCE a respecté strictement les plafonds de dépense qui avaient été fixés dans son budget prévisionnel. Les effectifs ont été ramenés à 43 ETP fin 2013. En 2013 comme en 2012, l’APCE a considérablement réduit ses dépenses et ses effectifs : réduction des dépenses globales ; -11 % en 2013 après -9 % en 2012, soit 6,318 M€ contre 7,6 M€ en 2011 ; réduction des effectifs : -10 % en 2013, après -8 % en 2012, soit 43 ETP contre plus de 50 en 2011.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p108-t159 pages=108 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3526,7 +3429,6 @@ La subvention versée en 2013 à l’APCE (3,95 M€), correspond à l’applica
 (1) soumis à certification du commissaire aux comptes Données reconstituées à partir de la situation budgétaire au 31 décembre 2013 et des indicateurs d’activité. Les chiffres exacts sont en cours de validation par le commissaire aux comptes.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2013 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 109 -->
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3561,7 +3463,6 @@ L’EPARECA met en œuvre les actions suivantes : - il participe au maintien et 
 32 actions, assorties de délais, livrables, indicateurs et cibles, mettent en œuvre ces orientations dont une d’entre elles porte sur l’engagement sur la période de 75 M€ d’investissements nouveaux, correspondant environ à une quinzaine d’opérations, dont 3 ont été lancées en 2013. Fin 2013, 15 opérations sont achevées et revendues, 25 centres sont en exploitation, 30 en production, 31 dossiers font l’objet d’études et 8 demandes d’intervention des collectivités locales sont en cours d’examen.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p110-t159 pages=110 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3611,7 +3512,6 @@ L’écart avec l’exécution s’explique par la mise en réserve (0,4 M€) e
 (1) soumis à l’approbation du conseil d’administration Commentaires sur le compte de résultat Une économie de 6 % sur le fonctionnement courant a été réalisée, qui est encore plus importante si on ne prend en compte que les dépenses décaissables (12 %). Les dépenses de personnel ont été exécutées à hauteur de 99 % et les prévisions d’emploi sous plafond intégralement réalisées.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2013 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 111 -->
 
 Les « Autres subventions » sont en hausse de 15 % par rapport à la prévision en raison d’une non inscription au budget prévisionnel des subventions diverses (emploi aidé, garantie locative). Les dépenses d’intervention ont été sous-exécutées à hauteur de 73 976 K€ pour les raisons suivantes : - report sur 2014 de 59 588 K€ d’opérations d’investissement (le BP inscrit tous les décisions prises par le CA, mais ces dernières sont réalisées sur plusieurs exercices) ; - moindres dépenses d’études pour 208 K€ ; - moindre amortissement en 2013 résultant du retard pris dans la livraison de certains centres pour 1 509 K€ ; - moindre valeur nette comptable résultant du décalage de certains ventes de centres commerciaux pour 13 648 K€ ; - augmentation des provisions pour charges et risques pour 848 K€ ; - diverses charges en hausse de 131 K€. Les ressources propres ont été sous-exécutées à hauteur de 73 884 K€ pour les raisons suivantes : - baisse des produits de cessions résultant du décalage de certaines ventes de centres commerciaux pour 7 019 K€ ; - baisse des quotes-parts de subventions d’investissement intégrées au compte de résultat en raison du décalage dans certaines ventes et du décalage dans la livraison de certains centres pour 6 596 K€ ; - baisse de la production stockée ou immobilisée résultant du report sur 2014 d’opérations d’investissement pour 59 884 K€ ; - moindres recettes locatives résultant du retard pris dans la livraison de certains centres et par l’augmentation de la vacance dans certains centres pour 1 526 K€ ; - divers produits en hausse de 1 141 K€. Commentaires sur le tableau de financement abrégé (hors mesures de retraitement) Le retard pris dans la livraison et la revente de certains centres commerciaux se traduit par : - la hausse de 2 572 K€ de l’insuffisance d’autofinancement ; - la baisse des investissements de 7 168 K€ ; - la baisse de 4 177 € des subventions d’investissements immobilisées. La baisse des autres ressources est due au non recours à l’emprunt (1 350 K€), au décalage de la vente de certains centres commerciaux (5 132 K€), et à d’autres ressources en partie au titre des immobilisations financières (1 573 K€).
 
@@ -3630,7 +3530,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p112-t137 pages=112 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3667,7 +3566,6 @@ Le Fonds national de promotion et de communication de l’artisanat (FNPCA) est 
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2013 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 113 -->
 
 <!-- tableau id=p113-t144 pages=113 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3712,7 +3610,6 @@ Avertissement
 L’Institut national de la propriété industrielle (INPI) est un établissement public administratif sous la tutelle du ministère en charge de l’industrie. Son compte financier est soumis à l’approbation du conseil d’administration, auquel participe le contrôleur général des finances. Le compte financier de l’exercice 2013 a été voté par le conseil d’administration du 27 février 2014.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2013 -->
 
 ### ANALYSE DU COMPTE FINANCIER
 
@@ -3753,7 +3650,6 @@ Les comptes financiers de 2013 font apparaître les principaux éléments suivan
 (1) voté
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2013 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 115 -->
 
 Les ressources de l’INPI sont des redevances perçues sur les brevets et les marques déposés, qui s’apparentent matériellement à des redevances pour service rendu.
 
@@ -3797,7 +3693,6 @@ Pour rappel les effectifs de l’INPI en 2011 étaient de 742 ETP. LNE - LABORAT
 Dépenses La masse salariale comprend les impôts et taxes assis sur les salaires, ainsi que le CICE. Les dépenses de fonctionnement incluent les dotations d’amortissements diminuées de la quote-part de subvention virée au compte de résultat. Les montants des subventions destinées aux autres laboratoires nationaux de métrologie sont identifiés en dépenses d’intervention.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2013 -->
 
 Recettes Les subventions de l’État comprennent la subvention de fonctionnement du LNE et les subventions destinées aux autres laboratoires nationaux de métrologie. La subvention d’investissement du LNE (3,676 M€) apparaît dans le tableau de financement abrégé Principaux écarts L’économie sur la masse salariale provient principalement de la prise en compte du CICE (566 K€) et d’une forte diminution des rémunérations variables au regard des prévisions budgétaires (intéressement et primes variables notamment). La baisse de la subvention dans le compte de résultat est supérieure à la baisse globale du financement de l’État au regard des hypothèses budgétaires (-955 K€), compte tenu d’une répartition investissement/fonctionnement un peu différente de celle envisagée au budget. L’écart sur les ressources propres provient pour l’essentiel du chiffre d’affaires réalisé qui est inférieur à l’hypothèse budgétaire, bien qu’en progression de 3 % par rapport à 2012.
 
@@ -3821,7 +3716,6 @@ Emplois Le poste investissement comprend les acquisitions d’éléments d’act
 La subvention de l’État (24,803 M€) correspond à la somme de la subvention de fonctionnement versée au LNE, des subventions destinées aux autres laboratoires nationaux de métrologie (compte de résultat : 21,127 M€) et des subventions d’investissement du LNE (tableau de financement abrégé : 3,676 M€).
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2013 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 117 -->
 
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
@@ -3874,7 +3768,6 @@ Avertissement
 Les dépenses de fonctionnement ne tiennent pas compte des dotations aux amortissements (6,5 M€) mais incluent la quote-part de subvention virée au compte de résultat qui n’apparaît pas dans le fonctionnement du compte de résultat (4,7 M€). Les dépenses d’intervention recouvrent les montants des subventions destinées aux autres laboratoires nationaux de métrologie.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p118-t137 pages=118 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3895,7 +3788,6 @@ Les dépenses de fonctionnement ne tiennent pas compte des dotations aux amortis
 L’année 2013 se solde pour l’Agence par un résultat après IS et intéressement positif de 2,16 M€. Ce résultat positif a été obtenu grâce au développement de l’activité de l’Agence et à la maîtrise des coûts. Il prend en compte l’ensemble des exigences des commissaires aux comptes pour aboutir à la certification des comptes. Plus généralement, la certification des comptes de l’Agence marque l’aboutissement de plus de 2 ans et demi de travail qui a mobilisé les équipes en France et à l’étranger, gestionnaires et opérationnels. Après avoir construit depuis 2010 un socle de gestion partagé pour les équipes en France et dans les Bureaux à l’étranger concrétisé par des modes opératoires, des règles de gestion, un guide de gestion pour le réseau, la mise en place de contrôles dans les interfaces informatiques. La certification des comptes constitue une étape essentielle dans la maturité de la gestion. Elle répond, enfin, à la demande de la tutelle de certification des opérateurs publics de l’État. D’un point de vue strictement comptable, la conduite de ce chantier de certification des comptes s’est notamment traduite dans le résultat de l’exercice 2013 par une amélioration très sensible des délais de mise en paiement des prestations rendues aux entreprises, une amélioration induite des délais de recouvrement, un meilleur rattachement des charges et produits au bon exercice et plus globalement une professionnalisation accrue des équipes de gestion en France et à l’étranger. Les résultats de l’année 2013 sont présentés hors flux des volontariats internationaux en entreprise (VIE) liés à l’activité de gestion par Ubifrance des contrats de VIE. Le compte financier s’établit à 172,77 M€ en dépenses (356,73 M€ avec VIE) et 174,92 M€ en recettes (358,89 M€ avec VIE). Évolution des recettes Ubifrance a reçu une subvention globale de 98,06 M€, en baisse de 2,58 M€ par rapport à 2012 (100,44 M€). Parallèlement, les recettes commerciales de l’agence ont augmenté de 3,34 M€ (+5,2 %) par rapport à l’année précédente. Évolution des dépenses Interventions Ubifrance, dans un contexte budgétaire contraint, a su maintenir un fort développement de ses activités. Tous les objectifs d’activité du contrat d’objectifs et de performance (COP), à l’exception du nombre de nouvelles PME et ETI utilisatrices du VIE, sont dépassés en 2013. Ainsi, plus de 16 200 accompagnements de PME et ETI ont été réalisés en propre pour un objectif de 14 000, dont près de 10 900 réalisés en collectif et près de 5 400 à travers des prestations individuelles.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2013 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 119 -->
 
 S’agissant des courants d’affaires, les enquêtes IPSOS de l’année 2013 auprès des entreprises accompagnées sur la période de juillet 2012 à juin 2013 révèlent que 3 930 courants d’affaires ont été générés par 2 760 entreprises soit un résultat au-delà des objectifs. De même, avec 8 028 volontaires en poste à fin décembre, l’activité V.I.E. atteint un niveau record. Le taux de réalisation de l’objectif du COP (9 800 en cumul annuel sur deux ans) est lui aussi dépassé (107 %) avec 10 531 départs de VIE sur la période 2012-2013. Les dépenses d’interventions hors flux VIE s’élèvent à 41,69 M€ en baisse de 4,79 M€ par rapport à 2012. Ce résultat est la conséquence d’une part de la politique active menée en matière d’achats au sein de l’Agence pour réduire les coûts (achats de m² pour les salons à l’étranger…) mais également du fort repli des opérations labellisées directement lié au gel complémentaire de 3 M€ intervenu en début d’année dont 0,6 M€ pour la labellisation. Sur la période 2009-2013, l’Agence a maîtrisé l’utilisation de sa subvention d’intervention et a ainsi versé sur la période un total de 110,8 M€ de subventions aux entreprises alors qu’elle a reçu 109 M€, soit un différentiel de 1,84 M€ financé sur ses fonds propres.
 
@@ -3908,7 +3800,6 @@ Par rapport à 2012, les dépenses de personnel France et étranger 2013 augment
 Plusieurs mesures concourent à l’évolution à la hausse des dépenses de fonctionnement entre 2013 et 2012 : - le déploiement de 26 chargés d’affaires internationaux répartis sur 22 sites régionaux de Bpifrance ; - les créances irrécouvrables auprès des clients de l’Agence qui progressent fortement d’une année sur l’autre (1,02 M€ contre 0,55 M€ en 2012 soit +87 %). Cette progression est étroitement corrélée avec l’augmentation de procédures judiciaires observées ces dernières années liées à un contexte économique difficile ; - un changement de méthode concernant les provisions pour clients douteux qui sont globalement reprises d’une année sur l’autre alors que jusqu’à maintenant le suivi se faisait client par client (+1,3 M€) ; - la prise en compte d’un risque de redressement (à hauteur de 1,34 M€ pour 2013) suite à la mission de contrôle de l’URSSAF. L’Agence a poursuivi ses efforts de rationalisation avec le développement d’appels d’offres d’une part, la poursuite du redimensionnement du parc immobilier (déménagements et renégociations des baux de Bucarest, Ekaterinbourg, Athènes, pôle informatique de Barcelone) d’autre part, qui reste le principal poste de dépenses de fonctionnement courant à l’étranger. (*) en 2012 les charges exceptionnelles résultaient de l’apurement des comptes d’Ubifrance depuis sa création, ce qui fausse la comparaison d’une année sur l’autre.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p120-t159 pages=120 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3961,7 +3852,6 @@ Plusieurs mesures concourent à l’évolution à la hausse des dépenses de fon
 (1) soumis à certification du commissaire aux comptes Sur le tableau du compte de résultat, la ligne « Personnel » inclut les comptes 64, 631, 632, 633, et 6584 (VIA) et la ligne « Autres subventions » inclut les 0,2 M€ (versés au titre de transfert de l’État) destinés à financer la campagne de presse et radio concernant les VIE.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2013 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 121 -->
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -4000,7 +3890,6 @@ Atout France, constitué sous forme de groupement d’intérêt économique, ass
 - Célébration du centenaire de la Grande guerre. Ce dernier contrat, le plus complexe à mettre en place compte tenu de sa couverture territoriale, regroupe un grand nombre d’acteurs des filières touristique et transport, et mêle le tourisme de mémoire à la promotion de lieux d’ordinaire moins fréquentés par les vacanciers. 3/ Alors qu’Atout France a poursuivi son appui technique au ministère chargé du tourisme tout au long de l’année 2013, le Premier ministre a décidé, en novembre 2013 d’organiser des assises nationales du tourisme. Les contributions demandées à l’agence ont été essentielles dans l’organisation même des débats, ainsi que dans la production des éléments d’information et de propositions pour faire de ces assises un succès. Ces assises nationales ont débuté en novembre 2013 et se prolongent en 2014.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Développement des entreprises et du tourisme Programme n° 134 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p122-t159 pages=122 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -4050,7 +3939,6 @@ Atout France, constitué sous forme de groupement d’intérêt économique, ass
 (1) soumis à l’approbation du conseil d’administration La perte observée (-1,4 M€) résulte principalement de la diminution des partenariats avec les organismes touristiques régionaux et départementaux, les opérations étant plus nombreuses, mais d’ampleur réduite. Cette diminution des ressources propres n’a pu être intégralement compensée par la baisse des dépenses de fonctionnement et d’intervention. Si la perte est absorbée par une réduction des capitaux propres, la diminution du fonds de roulement d’Atout France affecte sa gestion courante et contraint l’opérateur à poursuivre ses efforts de rigueur en 2014.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2013 Développement des entreprises et du tourisme OPÉRATEURS Programme n° 134 123 -->
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -4082,7 +3970,6 @@ Avertissement
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Développement des entreprises et du tourisme Programme n° 134 ANALYSE DES COÛTS PLR 2013 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4155,7 +4042,6 @@ AMÉNAGEMENT DURABLES
 P205 Sécurité et affaires maritimes, pêche et aquaculture
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2013 Développement des entreprises et du tourisme ANALYSE DES COÛTS Programme n° 134 125 -->
 
 <!-- tableau id=p125-t196 pages=125 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -4194,7 +4080,6 @@ Note explicative
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Développement des entreprises et du tourisme Programme n° 134 ANALYSE DES COÛTS PLR 2013 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -4247,7 +4132,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2013 Développement des entreprises et du tourisme ANALYSE DES COÛTS Programme n° 134 127 -->
 
 <!-- tableau id=p127-t153 pages=127 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -4279,7 +4163,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 La méthodologie employée pour la LFI 2013 et le RAP 2012 a été reconduite : - Comme en 2012, la répartition interne au programme et vers le programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » des dépenses liées aux agents polyvalents de la direction générale de la compétitivité, de l'industrie et des services (DGCIS) a été effectuée à partir des résultats de l’enquête temps menée par la DGCIS. - Les règles de déversements des dépenses en provenance des programmes 218 « Conduite et pilotage des politiques économique et financière », 309 « Entretiens des bâtiments de l’Etat », 333 « Moyens mutualisés des administrations déconcentrées » et 305 « Stratégie économique et fiscale » ont été reconduites. Les dépenses déversées vers le programme 154 « Economie et développement durable de l’agriculture, de la pêche et des territoires » au RAP 2012 sont désormais ventilées vers le programme 205 « Sécurité et affaires maritimes, pêche et aquaculture ».
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Développement des entreprises et du tourisme Programme n° 134 ANALYSE DES COÛTS PLR 2013 -->
 
 ### DÉPENSES SUR LES TRANSFERTS DE CRÉDITS
 
@@ -4319,7 +4202,6 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2013 Développement des entreprises et du tourisme ANALYSE DES COÛTS Programme n° 134 129 -->
 
 <!-- tableau id=p129-t123 pages=129 -->
 - **Unité** : (en milliers d’euros)
@@ -4366,12 +4248,10 @@ En 2013, la ligne des dotations aux amortissements comprend la charge d’utilis
 En 2013, pour la première fois, le calcul des coûts complets a été effectué dans Chorus. Les données de comptabilité générale et budgétaire désormais recopiées dans le module CO de l’outil, y sont retraitées selon des règles analytiques préalablement modélisées et paramétrées de façon standardisée pour l’ensemble des programmes du ministère. La qualité de la comptabilité d’analyse des coûts (CAC) repose en partie sur celle des écritures enregistrées en gestion. Pour être considérées en CAC, ces dernières doivent être imputées de façon systématique à une action de politique publique, de soutien et/ou de service polyvalent. Les opérations purement comptables, de rattachement des charges à l’exercice, obéissent à cette contrainte qui conditionne l’exhaustivité du périmètre des données de base à retraiter.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Développement des entreprises et du tourisme Programme n° 134 ANALYSE DES COÛTS PLR 2013 -->
 
 L’examen des données du programme, automatiquement intégrées dans le module CO, a mis en exergue deux axes de fiabilisation pour les exercices suivants : - la revue du paramétrage des comptes comptables (PCE) utilisés pour la CAC. En 2013, les données relatives à des reprises de dépréciations ou de provisions ont ainsi été exclues du calcul automatique des charges et produits rattachées ; - l’imputation systématique niveau action (MPA), lors des saisies manuelles d’opérations mais également pour certaines données issues d’applications interfacées (applications ministérielles). S’agissant du traitement CAC, le modèle analytique retenu pour l’élaboration des dépenses complètes a été appliqué au calcul des coûts complets du programme. Par rapport au RAP 2012, la part des ventilations externes reste marginale : celles-ci représentent moins de 4 % des dépenses complètes du programme (1 % en 2012). Les coûts complets du programme après ventilation sont en hausse par rapport à l’exécution 2012 (+17 %), principalement liée à l’augmentation des crédits du programme (Programme investissements d’avenir).
 
 <!-- p. 131 -->
-<!-- entete-page: PROGRAMME 220 -->
 
 # Statistiques et études économiques
 
@@ -4390,7 +4270,6 @@ L’examen des données du programme, automatiquement intégrées dans le module
 <!-- /sommaire -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4411,7 +4290,6 @@ La construction de l’Union européenne est un cadre stratégique des activité
 [^3]: 3 L'unité légale est une entité juridique de droit public ou privé. Cette entité juridique peut être une personne morale ou une personne physique, qui est obligatoirement déclarée aux administrations compétentes (Greffes des tribunaux, Sécurité sociale, DGI,...) pour exister.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 220 Statistiques et études économiques 133 -->
 
 Les objectifs de performance pour la diffusion à eurostat des résultats des comptes nationaux trimestriels et des indices économiques conjoncturels ont été atteints en 2013, à l’exception de l’envoi des indices de prix à la production dans l’industrie avec deux jours de retard en novembre. Les délais de transmission à eurostat de certains tableaux des comptes nationaux trimestriels devront encore être réduits en 2014, suite à la mise en place du nouveau règlement européen concernant les comptes nationaux et l’Insee s’y prépare. À la demande d’eurostat, l’Insee publiera également tous les trimestres, à compter de fin mars 2014, le montant du déficit public.
 
@@ -4420,7 +4298,6 @@ Les objectifs de performance pour la diffusion à eurostat des résultats des co
 L’Insee s’attache à adapter ses dispositifs de mesure afin de produire des données utiles pour éclairer le débat public, en particulier en rendant mieux compte de la diversité des situations et en affinant la connaissance des territoires, ceci dans le respect des règles d’harmonisation internationales. Quatre opérations conduites en 2013 peuvent illustrer ce souci de produire de nouvelles études en lien avec la demande sociale. La première concerne les entreprises. L’Insee leur a consacré cette année un ouvrage qui offre une vue complète du système productif français. Un dossier y traite de l’internationalisation des firmes, domaine dans lequel le dispositif d’observation est en plein développement, en vue d’améliorer la connaissance sur les délocalisations et la sous-traitance à l’étranger par exemple. Il est désormais possible de visualiser chaque année les rapports entre les firmes multinationales et leurs filiales étrangères, ainsi que leur apport au territoire français en termes d’emploi et de croissance. Enfin, la description du tissu productif évolue : son unité de mesure, construite jusqu’ici uniquement sur la base des unités légales, vise désormais à reposer aussi sur la notion d’entreprise au sens économique du terme, notion beaucoup plus pertinente. En 2013, les résultats de l'enquête Famille-logements associée au recensement de 2011 ont permis d’obtenir une image précise des situations conjugales et familiales actuelles, en pleine transformation. Les premiers résultats de l’enquête auprès des sans abri montrent que le nombre des sans domicile a fortement augmenté depuis la précédente enquête, qui datait de 2001. L’Insee a aussi publié les résultats de l’enquête « Programme pour l'évaluation internationale des adultes » (PIAAC), enquête internationale qui mesure les capacités des adultes à maîtriser des informations écrites ou chiffrées. Pour la connaissance des inégalités, des territoires, ou pour un meilleur pilotage des politiques publiques, l’Insee met à disposition de tous des données locales sur la population et les revenus permettant à chacun de réaliser des analyses sur des zonages à façon. L'Insee a également développé une méthode permettant de cartographier les caractéristiques de la population selon une technique de carroyage. La zone d'étude est découpée selon un quadrillage composé de carreaux de 200 mètres de côté. Cette technique présente de nombreux avantages. En particulier, elle s'affranchit de tout découpage administratif et offre une finesse géographique particulièrement adaptée à l'analyse de la ville. L’Insee dispose également d’informations finement localisées en matière d’équipements. Celles-ci ont permis de mieux repérer les zones où l’accès aux équipements et aux soins est difficile. Elles participent également au repérage des quartiers les plus défavorisés, dans le cadre de la nouvelle politique de la ville. Par ailleurs, les directions régionales de l’Insee se sont fortement investies, aux côtés des directions régionales de la jeunesse, des sports et de la cohésion sociale dans le lancement des plans pluriannuels de lutte contre la pauvreté et pour l'inclusion sociale. Enfin, l’Insee poursuit ses efforts pour faciliter l’usage de ses travaux et accroître leur impact dans le débat public. C’est le but de la démarche « Statistique publique et démocratie : à quoi servent les chiffres ? » qu’a souhaité lancer le Président du Conseil national de l’information statistique (Cnis) avec l’appui de l’Insee. C’est également l’objectif d’actions pédagogiques à destination de la jeunesse développées en partenariat avec des relais associatifs. Par ailleurs, un ambitieux projet de refonte du site insee.fr est en cours. En attendant son aboutissement, des améliorations ont été apportées en juin dernier au site actuel, en particulier pour faciliter l’accès aux données locales. L’Insee contribue également de façon majeure à la mission Etalab, responsable de la mise à disposition gratuite des données publiques sur le site data.gouv.fr, en mettant l'accent sur les données à fort impact sociétal (santé, éducation, etc.) et/ou à fort potentiel d’innovation sociale et économique.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ### RÉNOVATION DE L’APPAREIL STATISTIQUE
 
@@ -4433,7 +4310,6 @@ Une nouvelle direction, la direction de la méthodologie, a été créée, pour 
 [^4]: 4 Les frontières entre emploi, chômage et inactivité ne sont pas toujours faciles à établir. Le Bureau international du travail (BIT) définit strictement le chômage, mais en ignorant certaines interactions qu'il peut y avoir avec l'emploi (travail occasionnel, sous-emploi), ou avec l'inactivité : en effet, certaines personnes souhaitent travailler mais sont « classées » comme inactives, soit parce qu'elles ne sont pas disponibles rapidement pour travailler (deux semaines), soit parce qu'elles ne recherchent pas activement un emploi. Ces personnes forment ce qu'on appelle un « halo » autour du chômage.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 220 Statistiques et études économiques 135 -->
 
 <!-- tableau id=p135-t151 pages=135 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -4453,7 +4329,6 @@ Une nouvelle direction, la direction de la méthodologie, a été créée, pour 
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4487,7 +4362,6 @@ Source des données :
 L’indicateur rend compte des objectifs de qualité et de rapidité dans la production tant des informations de comptabilité nationale que des indices économiques conjoncturels au regard des engagements européens. En 2013, les engagements pris pour la diffusion, dans les délais prévus, des résultats des comptes nationaux trimestriels (« estimation précoce », « premiers résultats » et « résultats détaillés ») sont tenus : les 12 transmissions ont toutes été réalisées dans les délais exigés par nos engagements européens. L’Insee s’organise maintenant pour prendre en compte la réduction demandée par Eurostat de certains de ces délais à l’horizon 2014, consécutive à la mise en place du nouveau règlement européen concernant les comptes nationaux. La cible du nombre maximum de jours de retard cumulé de diffusion des indices économiques conjoncturels au regard des engagements européens, a baissé régulièrement depuis 2006, pour atteindre zéro jour de retard en 2013. Au 4e trimestre 2013, la mise en production d'une nouvelle application informatique a engendré quelques difficultés. En particulier, le premier envoi fin octobre des indices des prix à la production dans l’industrie contenait des erreurs et omissions et a dû être corrigé par un dernier envoi le 7 novembre, avec deux jours de retard donc par rapport aux engagements européens. Au niveau national, l'Information Rapide concernée est néanmoins bien parue en temps et en heure. Le retard cumulé reste soumis aux aléas que peuvent engendrer des problèmes de transmission informatique, l'évolution des sources externes ou encore, comme cela a été le cas en 2013, aux incidents pouvant survenir suite à des changements technologiques.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 220 Statistiques et études économiques 137 -->
 
 ### OBJECTIF n° 2 : Traiter l’enquête de recensement dans les délais qui assurent la qualité
 
@@ -4528,7 +4402,6 @@ L’indicateur est la médiane des temps de réponse des entreprises aux questio
 Source des données : Insee – fichiers de gestion.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4565,7 +4438,6 @@ Compte tenu des difficultés croissantes rencontrées dans la réalisation des e
 La mise en place du nouveau cadre d'emploi des enquêteurs a entraîné en 2013 une hausse des dépenses de rémunération (y compris cotisations), et par conséquent du coût de collecte. On observe également en 2013 une baisse du taux de réponse à l’enquête emploi en continu. Ces deux éléments conduisent à une dégradation de l’indicateur, mais celui-ci reste sous la cible fixée. Le module ad hoc sur le thème « accidents de travail, problèmes de santé et conditions d’emploi » contribue à ce résultat car, plus long et concernant en 2013 beaucoup plus d’enquêtés qu'en 2012, il a conduit à une augmentation substantielle des informations collectées, sans entraîner de coût proportionnel puisqu'il ne nécessite pas de repérage supplémentaire.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 220 Statistiques et études économiques 139 -->
 
 ### OBJECTIF n° 5 : Améliorer la mesure des performances économiques et du progrès social
 
@@ -4610,7 +4482,6 @@ Source des données : Insee – site internet.
 Cet indicateur, introduit dans le PAP 2012, permet de donner un éclairage sur les investissements et les productions statistiques qui ont été réalisés par l’Insee pour atteindre les recommandations du rapport Stiglitz-Sen-Fitoussi. Les publications retenues dans l’indicateur traduisent l’aboutissement de lourds travaux statistiques et méthodologiques. Après les deux productions statistiques nationales réalisées en 2012 - un dossier sur les revenus et le patrimoine des ménages paru dans la collection Insee Références, et un Insee Première sur le travail domestique -, il s’agissait en 2013 de mener à bien au moins deux actions supplémentaires. Deux études ont été publiées dans la collection Insee Première, l’une en janvier 2013 sur les déterminants du bien-être, l’autre en juillet 2013 sur les sans domicile. À noter qu’une action commencée en 2012 a été prolongée en 2013 avec la publication mi-juin d’un dossier dans la collection Insee Références, qui a permis d’aller plus loin dans l’analyse et la quantification de la production domestique. Enfin, des travaux ont été menés en 2013 avec le ministère des affaires sociales et de la santé pour définir un indicateur prenant en compte l’accessibilité aux soins des habitants de chaque commune, en tenant compte de l’offre de soins dans les communes avoisinantes.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4661,7 +4532,6 @@ Cet indicateur, introduit dans le PAP 2012, permet de donner un éclairage sur l
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 220 Statistiques et études économiques 141 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4704,7 +4574,6 @@ Cet indicateur, introduit dans le PAP 2012, permet de donner un éclairage sur l
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -4724,7 +4593,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 220 Statistiques et études économiques 143 -->
 
 <!-- tableau id=p143-t236 pages=143 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4753,7 +4621,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p144-t237 pages=144 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4766,7 +4633,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 220 Statistiques et études économiques 145 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4811,7 +4677,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p146-t137 pages=146 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -4866,7 +4731,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 147 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4903,7 +4767,6 @@ Le PLF 2013 prévoyait 456,3 M€ en AE et 455,1 M€ en CP (hors fonds de conco
 Les mouvements réglementaires affectant les crédits du programme 220 durant l’année 2013 ont été les suivants : DECRET DE TRANSFERT : Décret n° 2013-1000 du 8 novembre 2013 portant ouverture de 8 658 € en AE et en CP en crédits hors titre 2, depuis le programme 129 « Coordination du travail gouvernemental », correspondant au remboursement par la Commission européenne des frais de déplacement des délégués français aux réunions du Conseil. ANNULATIONS : Dans le cadre du décret n° 2013-1072 du 28 novembre 2013 portant ouverture et annulation de crédits à titre d'avance, 1 000 000 € en AE et en CP en crédits de titre 2 ont été annulés. Par ailleurs, le décret n° 2013-1252 du 23 décembre 2013 a annulé 1 400 000 € en AE et en CP en crédits de titre 2 devenus sans objet en application des dispositions du décret n° 2013-1064 du 25 novembre 2013 portant fixation du taux de la contribution employeur due pour la couverture des charges de pension.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 LOI DE FINANCES RECTIFICATIVE : Loi n°2013-1279 du 29 décembre 2013 de finances rectificative pour 2013 : annulation de 9 847 389 € en AE dont 3 190 544 € de crédits de titre 2 et annulation de 8 174 025 € en CP dont 3 190 544 € de crédits de titre 2.
 
@@ -4935,7 +4798,6 @@ Les dotations du programme 220 pour l’année 2013 ont fait l’objet de mises 
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 149 -->
 
 <!-- tableau id=p149-t113 pages=149 -->
 | Catégorie d’emplois | Mesures de transfert 7 | Mesures de périmètre 8 | Corrections techniques 9 | Total 6 = 7 + 8 + 9 |
@@ -4986,7 +4848,6 @@ Par ailleurs, le transfert de 2 cadres de catégorie A correspond au renforcemen
 Le tableau supra reflète l’évolution des emplois du programme, hors enquêteurs. Le schéma d’emplois réalisé (-87 ETP) est sur-exécuté par rapport à la prévision en PAP (-81 ETP). Le nombre de sorties a été plus important que prévu et ce flux n’a pu être compensé en fin d’année compte tenu de l’engorgement des structures administratives chargées de réaliser les recrutements fortement sollicitées par la mise en place du nouveau cadre des enquêteurs.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### LA RÉPARTITION DES EFFECTIFS
 
@@ -5020,7 +4881,6 @@ Toutes catégories confondues, 372 départs sont intervenus en 2013 dont 240 au 
 Par recrutement, il est entendu les recrutements par concours ou par examen de personnels n’étant pas auparavant rémunérés par ce programme. Les différences entre la prévision et la réalisation s’expliquent par les raisons suivantes : - un niveau moindre des recrutements, lié à une gestion très prudente notamment en début d’année ; - des mouvements en retour de SSM plus importants que prévus, en partie pour compenser les mouvements de sortie rappelés ci-dessus. Les dates moyennes d’entrées sont estimées au mois de juillet pour les agents des catégories A+ et A, à la fin août pour les agents de catégorie B, et au mois de mai pour les agents de catégorie C.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 151 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5071,7 +4931,6 @@ La mise en place du nouveau cadre d’emploi des enquêteurs aboutit à une évo
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Les effectifs gérés de l'Insee intègrent désormais les enquêteurs qui disposent maintenant d'un cadre d'emploi spécifique : le total des effectifs gérés passe ainsi de 5 576 au 31 décembre 2012 à 6 376 au 31 décembre 2013. L'initialisation de ce nouveau statut, puis la gestion courante des enquêteurs, ont accru la force de travail RH nécessaire à la gestion des agents (au total 240,1 ETP 'gérants' en 2013 après 220,2 en 2012), essentiellement en direction régionale où les procédures de gestion RH ont, pour partie, remplacé le pilotage des enquêteurs pigistes par la seule organisation des travaux. Au total, le ratio gérants/gérés baisse néanmoins pour s'établir à 3,77 % après 3,95 % en 2012.
 
@@ -5114,7 +4973,6 @@ Les effectifs gérés de l'Insee intègrent désormais les enquêteurs qui dispo
 L’exécution hors CAS Pensions de l’exercice est inférieur de -4,3 M€ à la prévision LFI en raison principalement d’une sous-estimation de l’impact du schéma d’emplois de l’année 2012. La ligne « Rebasage de dépenses au profil atypique – hors GIPA » comprend notamment les rachats de jours liés au compte-épargne temps. Une enveloppe de 343 299 € avait été budgétée en 2013 à ce titre. La consommation a été de 662 040 € pour 780 agents représentant une augmentation de 36 % du nombre d’agents qui ont fait valoir leurs droits par rapport à 2012. Par ailleurs, les dépenses liées aux indemnités de jury et d’enseignement représentent 0,4 M€. Elle comprend également la masse salariale, non liée au PEA, payée aux enquêteurs pigistes au titre de 2012. La ligne « Autres variations des dépenses de personnel » comprend notamment les rappels sur exercices antérieurs, à hauteur de 1,4 M€, les rémunérations à l’acte, à la tâche ou à l’heure qui s’élèvent à 2 M€ et les indemnités de jury et concours pour 0,4 M€.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 153 -->
 
 <!-- tableau id=p153-t135 pages=153 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5152,7 +5010,6 @@ L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par l
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Au regard de l’enveloppe prévue en LFI 2013, les principales mesures catégorielles mises en œuvre en gestion 2013 représentent un montant total de 2 815 720 € (hors CAS et y compris l’extension en année pleine des mesures lancées en 2012) en ligne avec l’estimation faite lors de la LFI.
 
@@ -5176,7 +5033,6 @@ Le glissement vieillesse technicité (GVT) négatif de -4 180 793 € représent
 L’évolution de la consommation entre 2012 et 2013, de 3,3 %, s’explique par l’augmentation du taux de cotisation (soit une hausse mécanique de 3,2 M€). Par ailleurs, l’écart avec le montant provisionné en LFI 2013 au titre du CAS, soit -4 746 444 €, s’explique pour la majeure partie par la diminution du taux de CAS appliquée pour le mois de décembre 2013. La baisse du taux de CAS Pensions des personnels civils employés dans les ministères au titre du mois de décembre 2013 (passage de 74,28 % à 44,28 %) a entraîné une moindre dépense de l’ordre de 3,5 M€ sur ces crédits. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère a été de 7,9 M€. Le montant de la cotisation employeurs au Fonds national d’aide au logement (FNAL) a été de 0,77 M€.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 155 -->
 
 <!-- tableau id=p155-t150 pages=155 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -5199,7 +5055,6 @@ En 2013, les crédits consommés au titre des prestations sociales ont représen
 L’action sociale (aide aux familles, logement, restauration, secours…) est portée par le secrétariat général des ministères économiques et financiers; les principaux dispositifs, montants et bénéficiaires sont présentés dans le RAP du programme 218 « Conduite et pilotage des politiques économique et financière ».
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -5320,14 +5175,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^20]: 20 561 494
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 157 -->
 
 ### ANALYSE DES RÉSULTATS
 
 En fin d’exercice 2013, le montant des engagements non couverts par des crédits de paiement s’élève à près de 28 M€ dont 3,8 M€ de charges à payer et 24 M€ de restes à payer. Ces derniers correspondent essentiellement à des engagements générés lors du passage du système ACCORD à CHORUS qui ne génèreront pas de consommation de crédits de paiement et qu’il n’a pas été encore possible de supprimer dans CHORUS. Les restes à payer actifs concernent des baux privés pour 5,2 M€ et des engagements liés à l’achat d’équipements informatiques effectué en fin d’année pour permettre l’utilisation des logiciels dès le 1er janvier de l’année suivante (2,4 M€). Par ailleurs, le montant des charges à payer s’élève à 3,8 M€, quasiment stable par rapport à 2012.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5355,7 +5208,6 @@ L’action n°01 « Infrastructure Statistique » regroupe les activités à car
 La consommation s’élève à 12,7 M€ en AE et 12,4 M€ en CP. CRÉDITS RELATIFS AU RECENSEMENT DE LA POPULATION (6,9 M€ en AE et 7,4 M€ en CP) Les dépenses relatives au recensement de la population, qui intègrent dans Chorus les rétablissements de crédits comprennent : - 2,6 M€ en AE et 3,4 M€ en CP pour la saisie, par lecture optique, des bulletins du recensement. Cependant, les opérations de régularisation étant massivement concentrées sur ce poste de dépenses (2,1 M€), la consommation réelle est de 4,7 M€ en AE et 5,5 M€ en CP ; - 1,0 M€ en AE et 1,1 M€ en CP pour les prestations d’impression ; - 0,6 M€ en AE et en CP pour l’affranchissement ; - 2,2 M€ en AE et 1,8 M€ en CP pour les frais de déplacement répartis en 1,0 M€ de dépenses de carburant et de location de véhicules et 0,8 M€ d’indemnités de déplacement des superviseurs ; - 0,5 M€ en AE et en CP pour des dépenses diverses (mobilier, fournitures, formation, téléphonie, communication).
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 159 -->
 
 DÉPENSES DE FONCTIONNEMENT ET D’INFORMATIQUE HORS RECENSEMENT (5,8 M€ en AE et 5,0 M€ en CP) Les dépenses concernant les autres activités de l’action, telles que l’indice des prix à la consommation, la gestion du fichier électoral, de l’état-civil et du répertoire des entreprises SIRENE ou la diffusion de l’information statistique, se ventilent comme suit : - 1,1 M€ en AE et en CP pour l’affranchissement ; - 0,2 M€ en AE et 0,3 M€ en CP pour des prestations d’impression ; - 0,5 M€ en AE et en CP pour des frais de déplacement dont une partie est afférente aux déplacements des enquêteurs ; - 3,2 M€ en AE et 2,4 M€ en CP de dépenses informatiques et d’études comprenant notamment les dépenses de droit d’usage des logiciels statistiques essentiels aux travaux de l’institut pour un montant de 0,91 M€. Cela concerne le logiciel d’analyse statistique SAS et le logiciel Blaise qui permet la collecte assistée par ordinateur de données à usage statistique ; - 0,4 M€ en AE et 0,3 M€ en CP de saisie et d’achat de fichiers ; - 0,4 M€ en AE et en CP de dépenses de fonctionnement.
 
@@ -5389,7 +5241,6 @@ Ce poste comprend la dotation forfaitaire versée aux communes pour le recenseme
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 L’action n°02 « Information sur les entreprises et synthèse économique » concerne essentiellement les enquêtes auprès des entreprises. Elle comprend les statistiques structurelles - enquêtes de branche et données issues d’ESANE (Élaboration des Statistiques Annuelles d’Entreprises) - et les statistiques conjoncturelles d’entreprises comme l’indice de la production industrielle, l’indice des prix de vente dans l’industrie, l’observation et le diagnostic concernant l’industrie française et le tourisme, les enquêtes de conjoncture. Au titre de cette action 689 ETPT ont été consommés répartis en 78 ETPT d’agent de catégorie A+, 167 ETPT d’agent de catégorie A, 280 ETPT d’agent de catégorie B et 164 ETPT d’agent de catégorie C. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5415,7 +5266,6 @@ Les statistiques structurelles représentent la part la plus importante des dép
 Ces dépenses correspondent à un projet informatique.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 161 -->
 
 <!-- tableau id=p161-t147 pages=161 -->
 - **Titre** : ACTION n° 03 : Information démographique et sociale
@@ -5440,7 +5290,6 @@ Cette action couvre les crédits nécessaires à la réalisation des enquêtes p
 L’acquisition des données issues de sources administratives constitue le poste principal de dépenses de cette action. Ainsi, l’achat de fichiers de données, notamment des DADS (Déclarations annuelles de données sociales), auprès des organismes sociaux (CNAV, ACOSS) afin de réaliser des travaux statistiques sur l’emploi et les salaires, s’est élevé à 2,3 M€ en AE et en CP. Les autres dépenses de cette action correspondent, pour partie, à des frais généraux liés aux enquêtes auprès des ménages : - affranchissement et téléphonie : 0,9 M€ en AE et en CP ; - frais de déplacement y compris les déplacements des enquêteurs : 2,4 M€ en AE et en CP ; - autres frais de fonctionnement courant comme l’impression de documents et les abonnements, l’achat de mobilier et de fournitures, les frais de réception et de formation : 0,2 M€ en AE et en CP. Les dépenses informatiques (achat des micro-portables pour les enquêteurs et mise à jour des applications dans le domaine des sources administratives des données sociales) se sont élevées à 0,4 M€ en AE et en CP. Comme pour l’action 02 « Informations sur les entreprises et synthèses économiques », certaines dépenses d’affranchissement, de frais de déplacement, pourtant relevant de cette action, ont été rattachées à l’action « Soutien » parce qu’elles sont « globalisées » sur les factures et ne peuvent alors être ventilées entre les différentes actions. La consommation réellement imputable à l’action 03 est donc supérieure à celle observée dans Chorus.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p162-t150 pages=162 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5476,7 +5325,6 @@ Les dépenses de fonctionnement au titre de cette action s’élèvent à 37,3 M
 1- les dépenses liées à l’occupation des locaux pour un montant de 24,3 M€ en AE et 23,3 M€ en CP ventilées en : - 10,2 M€ en AE et CP de loyers budgétaires ; - 7,4 M€ en AE et 6,8 M€ en CP de loyers privés et charges connexes. Le renouvellement d’un bail concernant un des locaux hébergeant la direction régionale de Haute-Normandie a été réalisé pour une durée de trois années justifiant l’écart entre les AE et les CP ; - 1,6 M€ en AE et 1,4 M€ en CP pour l’entretien courant des bâtiments ; - 1,8 M€ en AE et 1,7 M€ en CP de nettoyage et de gardiennage des locaux ; - 1,9 M€ en AE et 1,8 M€ en CP pour l’achat, la location, de l’entretien mobilier, d’équipement et de fournitures ; - 1,4 M€ en AE et en CP de dépenses de fluides.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 163 -->
 
 2- les dépenses informatiques, à hauteur de 5,4 M€ en AE et 7,1 M€ en CP ventilées en : - 1,8 M€ en AE et 2,5 M€ en CP de licences de logiciels ; - 2,9 M€ en AE et 3,1 M€ en CP d’achat, de location et de maintenance de matériel informatique ; - 0,7 M€ en AE et 1,5 M€ en CP d’études, d’assistance et de redevance. 3- les frais de déplacement et les dépenses de formation pour un montant de 3,0 M€ en AE et CP : - 1,8 M€ pour les frais de déplacement dont 0,4 M€ pour les frais de changement de résidence et congés bonifiés. Le montant des frais de déplacement est important pour cette action car si, en gestion, les indemnités de déplacement sont ventilées sur toutes les actions, le coût du transport est par convention affecté uniquement à l’action transversale de soutien du fait des modalités de facturation du marché « voyagiste » ; - 1,2 M€ en AE et en CP pour la formation. 4- les dépenses diverses de fonctionnement courant à concurrence de 2,2 M€ en AE et 2,1 M€ en CP qui couvrent des dépenses d’impression, de documentation, de saisie de données, de frais de réception et les subventions aux restaurants administratifs. 5- La dernière catégorie concerne les dépenses d’affranchissement et de téléphonie qui n’ont pu être ventilées sur les actions 02 et 03 pour un montant de 2,4 M€ en AE et 2,1 M€ en CP.
 
@@ -5502,7 +5350,6 @@ Les dépenses d’investissement se montent à 1,5 M€ en AE et 2 M€ en CP et
 La dépense concerne une subvention versée par le centre de formation de Libourne à l’association des stagiaires.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p164-t147 pages=164 -->
 - **Titre** : ACTION n° 06 : Action régionale
@@ -5527,7 +5374,6 @@ Cette action comprend deux types d’activités à destination des utilisateurs 
 Les dépenses de fonctionnement de cette action s’élèvent à 0,5 M€ en AE et en CP. Elles couvrent les frais d’études réalisées en partenariat avec les acteurs publics régionaux, la production de publications régionales ainsi que la réalisation d’extensions d’enquêtes nationales correspondant à des extensions d’échantillon pour satisfaire des besoins d’informations régionales. Les dépenses sont pour l’essentiel, des dépenses d’impression, d’affranchissement, de documentation et d’études pour 0,3 M€ et de frais de déplacement pour 0,2 M€ en AE et CP, le solde couvrant des dépenses diverses de mobilier et de fournitures.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 220 Statistiques et études économiques 165 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5578,7 +5424,6 @@ P309 Entretiens des bâtiments de l’Etat
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Statistiques et études économiques Programme n° 220 ANALYSE DES COÛTS PLR 2013 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -5627,7 +5472,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 220 Statistiques et études économiques 167 -->
 
 ### ANALYSE DES DÉPENSES COMPLÈTES DES ACTIONS DE POLITIQUE PUBLIQUE
 
@@ -5672,7 +5516,6 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Statistiques et études économiques Programme n° 220 ANALYSE DES COÛTS PLR 2013 -->
 
 ### CHARGES ET PRODUITS CALCULÉS OU RATTACHÉS
 
@@ -5699,7 +5542,6 @@ En 2013, pour la première fois, le calcul des coûts complets a été effectué
 -la revue du paramétrage des comptes comptables (PCE) utilisés pour la CAC. En 2013, les données relatives à des reprises de dépréciations ou de provisions ont ainsi été exclues du calcul automatique des charges et produits rattachées ; - l’imputation systématique niveau action (MPA), lors des saisies manuelles d’opérations mais également pour certaines données issues d’applications interfacées (applications ministérielles). S’agissant du traitement CAC au RAP 2013, le modèle analytique retenu pour l’élaboration des dépenses complètes a été appliqué au calcul des coûts complets du programme. Les coûts en provenance des programmes de soutien 218 et 309 représentent 6 % des coûts complets du programme après ventilation : leur part est stable par rapport à l’exécution 2012 (7 % au RAP 2012).
 
 <!-- p. 169 -->
-<!-- entete-page: PROGRAMME 305 -->
 
 # Stratégie économique et fiscale
 
@@ -5718,7 +5560,6 @@ En 2013, pour la première fois, le calcul des coûts complets a été effectué
 <!-- /sommaire -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Stratégie économique et fiscale Programme n° 305 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5731,12 +5572,10 @@ En 2013, pour la première fois, le calcul des coûts complets a été effectué
 La finalité du programme « Stratégie économique et fiscale » est d’éclairer le mieux possible les choix du Gouvernement en lui apportant une aide à la conception et à la mise en œuvre des politiques économiques, financières et fiscales, afin d’assurer une croissance durable et équilibrée de l’économie française. Le programme permet la mise en synergie des interventions des différents acteurs concourant à l’action du Gouvernement en matière de pilotage de l’économie française dans le cadre national, européen et international, de compétitivité des entreprises et de politique fiscale. La définition et la mise en œuvre de ces politiques nécessitent, entre autres, de pouvoir s’appuyer sur des prévisions et des analyses économiques de qualité pour lesquelles la dimension internationale prend une importance croissante, de disposer d’un corpus juridique clair et accessible encadrant l’activité économique, et d’opérer une transposition rapide des directives européennes. De même, le programme permet de s’assurer des capacités de la Banque de France à réaliser un traitement efficace du surendettement et de l’Agence France Trésor à gérer la trésorerie et la dette de l’Etat de façon optimale. L’année 2013 a été marquée par : - la poursuite de l’effort de retour à l’équilibre des finances publiques, avec l’entrée en vigueur du traité européen sur la stabilité, la coordination et la gouvernance ; - la mise en place du Haut Conseil des finances publiques ; - la mise en œuvre d’importantes mesures visant à améliorer la compétitivité des entreprises afin de permettre un retour à l’emploi, tel le crédit d'impôt pour la compétitivité et l'emploi (CICE) applicable à compter du 1er janvier 2013 ; - la création de Bpifrance, pour laquelle a été défini un cadre réglementaire et des règles de gouvernance. La direction générale du Trésor (DG Trésor) a piloté ou participé à la conduite d’importantes réformes survenues en 2013. La loi de séparation et de régulation des activités bancaires du 26 juillet 2013 qui a posé les bases d’une réforme structurelle des banques françaises, a aussi mis en place les outils permettant de faire face aux difficultés rencontrées par un établissement de crédit, renforcé la supervision et encadré les pratiques commerciales des banques. Par ailleurs, la réforme de l’assurance-vie permet de davantage mobiliser l’épargne des ménages au service du financement de l’économie et de la croissance avec la création de nouveaux produits. Durant l’année, la DG Trésor a poursuivi une importante activité de diagnostic économique et de conseil pour la France et l’international, en fournissant un grand nombre d’analyses aux ministres, notamment sur l’impact de la consolidation budgétaire sur la croissance, l’évolution des coûts salariaux, l’inflation en zone euro et l’impact des politiques publiques. Elle a également contribué à assurer la promotion de la stratégie économique du Gouvernement et des réformes structurelles engagées auprès des partenaires de la France. Elle a transmis des prévisions, analyses et préconisations aux ministres et a été fortement mobilisée par les différents sommets internationaux (G8, G20, sommets européens) afin de contribuer à la mise en place de réponses internationales coordonnées aux déséquilibres économiques et budgétaires. Plus largement, la DG Trésor a contribué à ce que la France soit une véritable force de proposition à l’international.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 305 Stratégie économique et fiscale 171 -->
 
 L’accent mis par le Gouvernement sur la diplomatie économique a conduit les services économiques de la DG Trésor à l’étranger à accroître leur mobilisation au service de l’appui à l’internationalisation de l’économie et de l’attractivité de la France. Le rôle de pilote des acteurs économiques locaux, confié au chef de service dans son pays de résidence, a ainsi été renforcé. En parallèle, la cartographie des implantations s’adapte progressivement à l’évolution des enjeux économiques mondiaux par redéploiement des effectifs, géographiquement, vers les pays émergents et, fonctionnellement, sur les missions d’appui aux entreprises articulées notamment autour des quatre familles de produits et de services identifiées par la stratégie pour le commerce extérieur (« mieux se nourrir », « mieux vivre en ville », « mieux communiquer » et « mieux se soigner »). L’actualité fiscale en 2013 a très fortement mobilisé la direction de la législation fiscale (DLF). Le redressement des comptes publics s’est traduit par l’engagement d’une réduction importante des dépenses publiques et par la mise en œuvre d’une fiscalité en faveur du soutien du pouvoir d’achat des ménages, axée sur l’accompagnement du financement de la branche famille et de la réforme des retraites. Notamment, un nouvel abaissement de l’avantage maximal procuré par le quotient familial et la suppression de l’exonération d’impôt sur le revenu des majorations de retraite ou de pension pour charges de famille procèdent de cette démarche, tout en préservant les ménages les plus modestes grâce à la revalorisation exceptionnelle de la décote à 5 % et la réindexation des trois premières tranches du barème de l’impôt sur le revenu. La fiscalité a également été mobilisée au service de l’objectif d’améliorer l’accès au logement avec l’abaissement à 5,5 % du taux de TVA dans le secteur de la construction et la rénovation de logements sociaux et l’introduction du taux réduit de TVA à 10 % sur le logement intermédiaire. La réforme du régime d’imposition des plus-values immobilières permet également de fluidifier le marché grâce à la mise en place d’un abattement linéaire pour les biens immobiliers autres que les terrains à bâtir. Parallèlement, la transition écologique a été amorcée avec, d’une part, l’introduction d’une composante carbone dans la taxe intérieure de consommation sur les produits énergétiques (TIPCE) et l’extension de la taxe générale sur les activités polluantes (TGAP) Air à de nouvelles substances et, d’autre part, le recentrage du crédit d’impôt à l’impôt sur le revenu en faveur du développement durable sur les rénovations lourdes, afin de favoriser la rénovation thermique des habitations principales. La réforme de l’assurance-vie permet de mieux orienter l’épargne des ménages vers des placements au service du financement de la prise de risques entrepreneuriaux. Elle se décline par la création de deux nouveaux contrats, les contrats euro-croissance et les contrats vie-génération, ces derniers étant ciblés sur certains secteurs d’activité aujourd’hui déficitaires en termes d’investissements (PME, logement intermédiaire, économie sociale et solidaire). La création d’un PEA-PME permet, quant à elle, de faciliter le financement des PME et des ETI. La finalisation de la réforme du régime d’imposition des plus-values mobilières et de droits sociaux avec la mise en place d’un régime général et d’un régime incitatif, chacun s’appuyant sur un abattement progressif pour durée de détention, a permis d’unifier et de simplifier les dispositifs existants conformément aux orientations arrêtées par le Gouvernement à la suite des Assises de l’Entrepreneuriat. Par ailleurs, les aménagements apportés à certains dispositifs avantageux comme la prorogation du statut de jeune entreprise innovante (JEI), la simplification du crédit d’impôt recherche, et la création d’un statut de société coopérative de production (SCOP) d’amorçage pour faciliter la reprise d’entreprises saines sources d’emplois, constituent également des leviers pour agir en faveur de la compétitivité des entreprises. Des mesures de simplification permettront également de faciliter au quotidien la vie des entreprises. Enfin, la mise en place de conférences fiscales avec les responsables de programmes a permis à la DLF d’améliorer la gouvernance fiscale et notamment celle des dépenses fiscales.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Stratégie économique et fiscale Programme n° 305 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 <!-- tableau id=p172-t151 pages=172 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -5759,7 +5598,6 @@ L’accent mis par le Gouvernement sur la diplomatie économique a conduit les s
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 305 Stratégie économique et fiscale 173 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5795,7 +5633,6 @@ L’indicateur repose sur les prévisions de croissance et d’inflation du Gouv
 Les instituts de conjonctures dont le consensus des prévisions est retenu, en tant que membres de la Commission économique de la Nation, pour la comparaison avec les chiffres du Gouvernement, étaient les suivants en 2013 : Bank of America Merrill-Lynch, La Banque Postale, Barclays, BIPE, BNP-Paribas, Caisse des Dépôts, Citi, COE-Rexecode, Deutsche Bank, Euler Hermes, Exane, GAMA, Goldman Sachs, HSBC, Morgan Stanley, Natixis, OFCE, Société Générale et UBS.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### INDICATEUR 1.2 : Fiabilité des prévisions de recettes fiscales
 
@@ -5821,7 +5658,6 @@ Il s’agit des recettes fiscales nettes (des remboursements et dégrèvements) 
 En ce qui concerne l’indicateur 1.1. : S’agissant de l’année 2011, le Gouvernement a présenté à l’automne 2010 une prévision de croissance de +2,0 %, tablant sur la poursuite de la reprise engagée depuis la mi-2009 et le rattrapage de l’écart de production accumulé durant les années de crise. Elle s’est avérée un peu supérieure à la croissance annuelle de +1,7 %. L’écart tient à l’apparition brutale de tensions sur les marchés financiers en lien avec la crise de la dette souveraine de certains pays de la zone euro et à la détérioration des anticipations des agents économiques, qui a fortement affecté la demande mondiale durant la seconde partie de l’année. Cette situation a aussi surpris les membres du Groupe technique. Lors de l’examen du PLF, leurs prévisions étaient inférieures, en moyenne, à celles du Gouvernement (avec +1,5 %). Pour autant, la plupart des membres du groupe avaient ensuite revu à la hausse leurs prévisions après les bons résultats du 1er trimestre 2011. Ainsi, dès juin, la plupart des membres du groupe technique avaient revu à la hausse leur prévision entre +1,9 % et de +2,0 % de croissance, à un niveau très proche de celui du scénario gouvernemental. La dégradation des conditions financières et économiques à partir d’août 2011 a surtout impacté la croissance en 2012, en cassant brutalement la dynamique de reprise à l’œuvre depuis la mi-2009. Lors de la préparation du projet de loi de finances pour 2012, ces soubresauts semblaient pouvoir être jugulés suffisamment rapidement pour qu’ils ne pèsent que modérément sur la croissance mondiale. La prévision de croissance avait néanmoins été révisée à la baisse de +2,25 % à +1,75 %. Un peu plus pessimiste, le groupe technique tablait sur une croissance plus modeste de +1,2 %. Très rapidement, le Gouvernement a tenu compte du caractère plus durable que prévu de cette dégradation des comportements qui frappait des économies encore convalescentes après la crise de 2008-2009, révisant sa prévision à +1,0 % durant la discussion budgétaire, puis ultérieurement à +0,5 % (au mois de février 2012). Enfin, en juillet 2012, prenant acte de l’atonie de la demande mondiale, le Gouvernement a revu la prévision de croissance pour 2012 à +0,3 %, chiffre proche de la moyenne des instituts de conjoncture à l’automne 2012 et proche du résultat annoncé par l’Insee en février 2013. A l’instar de la situation en 2009, l’amplitude de la dégradation a surpris l’ensemble des économistes de banque et d’instituts, dont les estimations de croissance pour 2012 ont été régulièrement revues en baisse, passant d’un niveau de l’ordre de +2,0 % en mai 2012 à un niveau quasi nul en fin d’année. L’Insee a finalement annoncé en mai 2013 que le PIB était resté stable en 2012 (+0,0 %). En 2013, la récession observée dans la zone euro à l’hiver 2013-2014 et le ralentissement concomitant de l’activité en France n’ont pas permis d’atteindre la croissance envisagée dans la prévision en date de septembre 2012, bien que l’activité ait de nouveau bien mieux résisté en France que dans la zone euro. S’y est ajouté l’effet de l’appréciation de l’euro à partir de la mi-2012. Constatant la faiblesse de l’activité à l’hiver, le Gouvernement a donc ajusté sa prévision dès le Programme de stabilité en avril 2013, prévoyant alors une croissance de 0,1 % en 2013.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 305 Stratégie économique et fiscale 175 -->
 
 La reprise attendue de l’activité s’est matérialisée au second trimestre 2013, en France comme dans la zone euro. Le retour de la croissance dans la zone euro a stimulé la demande extérieure adressée à la France, et la demande intérieure française s’est assez bien comportée. La croissance a finalement été de 0,3 %, supérieure aux prévisions réalisées en avril et en septembre 2013 par le Gouvernement et par les instituts de conjoncture. La prévision d’inflation du projet de loi de finances pour 2013 (+1,8 %), qui était très proche de la moyenne des prévisions du Groupe technique (+1,7 %), s’est finalement révélée supérieure à l’inflation constatée en moyenne sur l’année (+0,9 %). L’écart s’explique notamment par l’appréciation de l’euro par rapport aux autres monnaies depuis la date de réalisation des prévisions initiales en septembre 2012. Dès le programme de stabilité d’avril 2013, la prévision d’inflation a tenu compte de la modification de ce paramètre extérieur. La prévision réalisée en septembre 2013 par le Gouvernement s’est révélée exacte (+0,9 %). En ce qui concerne l’indicateur 1.2. : La prévision initiale pour l’année 2013 s’élevait à 298,5 Md€ (PAP 2013). Cette prévision a été revue à la baisse dans le projet de loi de finances pour 2014 (287,9 Md€) puis dans le projet de loi de finances rectificative pour 2013 (287,8 Md€). La réalisation s’est établie à 284,0 Md€, soit un écart de -1,3 % à la prévision figurant dans le projet de loi de finances pour 2014. OBJECTIF n° 2 : Contribuer à l’accessibilité et à la clarté de la norme fiscale et accélérer la production des textes d’application de la législation fiscale
 
@@ -5844,7 +5680,6 @@ Mode de calcul :
 Le premier sous-indicateur retient la date de publication au Journal officiel des décrets et arrêtés de codification. Ces derniers mettent à jour chaque année le code général des impôts en y intégrant l’ensemble des dispositions législatives et réglementaires en vigueur au premier janvier de l’année, actualisent les divers montants, tarifs et barèmes figurant dans ce code et adaptent si nécessaire les références faites aux articles d’autres codes. Cet effort de mise à jour annuelle dans un texte unique de l’ensemble des dispositions fiscales applicables est particulièrement important dans cette matière fiscale caractérisée par son évolution rapide. Il contribue de façon essentielle à la qualité et à la lisibilité de la norme et, ce faisant, est un élément clé de l’accessibilité du droit. Pour le second sous-indicateur, le délai est calculé à partir de la date d’entrée en vigueur des dispositions dont il est fait application par les textes concernés. En conséquence, si une loi prévoit des dates d’entrée en vigueur différentes selon les dispositions concernées, les délais seront déterminés à compter de l’entrée en vigueur de chaque disposition et non pas de façon uniforme à partir de la publication du texte au Journal Officiel. Ce sous-indicateur inclut les instructions fiscales publiées au Bulletin officiel des finances publiques (BOFIP). Le résultat de l’année n est calculé courant mars n+1 afin de pouvoir être renseigné dans le RAP. Compte tenu du fait que le délai fixé dans l’objectif est de 6 mois, le résultat de l’année n ne prend pas en compte les lois adoptées après le mois d’août de cette même année. Pour éviter toute rupture et couvrir une année complète, l’appréciation du résultat de l’année n se fait donc sur la base des lois adoptées entre le 1er septembre de l’année n-1 et le 31 août de l’année n.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5878,7 +5713,6 @@ L’indicateur de « performance administrative », idéalement égal à 1, n’
 Le travail administratif est considéré comme effectué lorsque le service en charge a transmis au Cabinet un texte achevé après avis des organismes professionnels et consultation des départements ministériels concernés, mais avant les éventuels arbitrages interministériels, saisine du Conseil d’État et débats parlementaires. Lorsque des mesures réglementaires doivent compléter une loi non encore promulguée, seule est prise en compte la transmission de l’avant-projet de projet de loi au Cabinet. Lorsque la loi a été promulguée, le compteur repart à zéro aussi longtemps que l’ensemble des projets de décret ou d’arrêtés nécessaires à l’exercice de transposition n’a pas été soumis au Cabinet.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 305 Stratégie économique et fiscale 177 -->
 
 L’indicateur de « performance communautaire » mesure la performance objective au regard de nos engagements communautaires. Il exprime le rapport entre deux données :
 
@@ -5918,7 +5752,6 @@ Le taux de satisfaction de 100 % sur 78 % d’études évaluées en 2013 traduit
 Le sous-indicateur relatif au taux de retour des questionnaires a été supprimé dans le PAP 2014.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### OBJECTIF n° 5 : Assurer un traitement efficace du surendettement
 
@@ -5966,7 +5799,6 @@ Sous-indicateur 1 : il mesure le nombre de dossiers ayant fait l’objet d’une
 Sous-indicateur 2 : il indique le nombre de plans conventionnels, de mesures imposées ou de mesures recommandées prévoyant le remboursement complet de l’endettement ou son remboursement partiel complété par l’effacement du solde, ainsi que les mesures de rétablissement personnel avec ou sans liquidation judiciaire, au cours des 12 derniers mois.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 305 Stratégie économique et fiscale 179 -->
 
 Sous-indicateur 3 : il indique le nombre total des plans, mesures imposées, mesures recommandées et mesures de rétablissement personnel, avec ou sans liquidation judiciaire, prononcés au cours des 12 derniers mois.
 
@@ -5995,7 +5827,6 @@ Le sous-indicateur mesure le coût complet d’un dossier traité par la Banque 
 Pour l’indicateur 5.1. : Le délai moyen de traitement des stocks sur l’ensemble de la procédure s’établit à 4,09 mois à fin décembre 2013, se situant quasiment au niveau de la prévision cible fixée à 4,10 mois. Ce délai est légèrement supérieur à celui constaté en 2012 (4,02 mois) car les effectifs affectés au traitement du surendettement ont légèrement diminué. Cet indicateur confirme cependant la tendance observée d’une nette amélioration des performances de la Banque de France en matière de délai de traitement depuis 2011. Le sous-indicateur relatif au pourcentage de dossiers faisant l’objet d’une décision d’orientation, d’irrecevabilité ou de clôture dans un délai maximum de 3 mois à compter de la date de dépôt du dossier a été supprimé dans le PAP 2014. Pour l’indicateur 5.2. : Au cours de l’année 2013, les commissions de surendettement des particuliers ont été saisies de 223 012 dossiers, soit une légère augmentation de +0,98 % par rapport à l’année 2012. En retrait par rapport à 2012 (-2,5 %), l’activité des secrétariats reste soutenue avec 241 368 dossiers traités en 2013. Par rapport à 2012, la répartition des dossiers traités par les commissions reste stable et équilibrée, en privilégiant le recours à des solutions définitives permettant d’apurer définitivement la situation de surendettement (64 % de solutions globales), conformément aux orientations prises par les pouvoirs publics en la matière. Pour l’indicateur 5.3. : Le coût de traitement d’un dossier s’établit en baisse sensible par rapport à 2012 (-2,5 %) confirmant ainsi la tendance observée depuis 2011 (-5,5 % entre 2011 et 2013). Cette baisse est due aux efforts de la Banque de France pour maîtriser le coût de cette activité, notamment en diminuant progressivement les effectifs affectés au traitement du surendettement, qui sont passés de 1 763 agents en 2012 à 1 716 agents en 2013.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6042,7 +5873,6 @@ Consommations sur le titre 4 : 9
 Consommations sur le titre 4 : 9
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 305 Stratégie économique et fiscale 181 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6077,7 +5907,6 @@ Consommations sur le titre 4 : 9
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -6095,7 +5924,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 305 Stratégie économique et fiscale 183 -->
 
 <!-- tableau id=p183-t236 pages=183 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6136,7 +5964,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6192,7 +6019,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 305 Stratégie économique et fiscale 185 -->
 
 <!-- tableau id=p185-t302 pages=185 -->
 - **Titre** : OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
@@ -6224,7 +6050,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -6261,7 +6086,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 187 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6300,7 +6124,6 @@ Les crédits ouverts par la loi de finances initiale, soit 508,66 M€ en AE et 
 -transfert entrant de 79 657 € en AE et en CP depuis le programme 129 « Coordination du travail gouvernemental » porté par les services du Premier ministre, correspondant au remboursement par la Commission européenne des frais de déplacement des délégués français aux réunions du Conseil et de ses instances au titre du second semestre 2010 et des années 2011 et 2012 (décret n° 2013-1000 du 8 novembre 2013) ;
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 -annulation de 1 000 000 € de crédits de titre 2 en AE et en CP pour financer diverses dépenses urgentes (décret d’avance n° 2013-1072 du 28 novembre 2013) ;
 
@@ -6331,7 +6154,6 @@ Les crédits ouverts par la loi de finances initiale sur le programme 305 pour 2
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 189 -->
 
 <!-- tableau id=p189-t113 pages=189 -->
 | Catégorie d’emplois | Mesures de transfert 7 | Mesures de périmètre 8 | Corrections techniques 9 | Total 6 = 7 + 8 + 9 |
@@ -6382,7 +6204,6 @@ A périmètre constant, l’évolution de la consommation d’emplois entre 2012
 La structure des emplois du programme se caractérise en gestion par une prédominance des agents d’encadrement supérieur qui représentent plus de la moitié de l’effectif (catégorie A+ : 23,4 % et catégorie A : 29,4 %). Au regard de la répartition initiale des emplois et de la consommation 2013, la structure des emplois par catégorie apparait stable.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Pour l’année 2013, l’évolution des effectifs est retracée dans les tableaux ci-après :
 
@@ -6436,7 +6257,6 @@ Le mois moyen d’entrée est juillet.
 Les 43 ETPT inscrits dans la ligne « Autres » correspondent à la consommation du plafond d’emplois de deux services à compétence nationale rattachés à la DG Trésor : l’Agence France Trésor (AFT, 35 ETPT) et la Mission d'appui aux partenariats public-privé (MAPPP, 8 ETPT). L’augmentation des effectifs d’administration centrale par rapport aux données du PAP 2013 (846 ETPT en RAP 2013 pour une prévision de 751 ETPT) correspond à la réintégration au sein du secrétariat général de la DG Trésor des missions de gestion des services économiques à l’étranger précédemment assurées par l’agence de gestion du réseau international des finances (RESINTER). Ce service à compétence nationale rattaché au directeur général du Trésor, a principalement permis à la direction générale, entre les années 2009 et 2012, de mutualiser les moyens consacrés à la gestion de son réseau pour assurer dans les meilleures conditions la dévolution à l’agence française pour le développement international des entreprises (UBIFRANCE) des missions d’accompagnement des petites et moyennes entreprises (PME) et des entreprises de taille intermédiaire (ETI) à l’international (missions dites de « prestations commerciales »). En 2013, la dévolution achevée et les opérateurs étant désormais globalement autonomes en termes de capacités administratives de gestion d’un réseau à l’étranger, RESINTER a été supprimé. La consommation du plafond d’emplois de l’Agence des participations de l’État (APE, 49 ETPT) est désormais rattachée à l’administration centrale.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 191 -->
 
 <!-- tableau id=p191-t135 pages=191 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -6468,7 +6288,6 @@ La consommation des emplois du programme pour 2013, soit 1 682 ETPT, se ventile 
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Les effectifs intégralement gérés par le département des ressources humaines (réseau) de la DG Trésor comprennent les agents des corps des conseillers économiques et des attachés économiques, les agents de ces corps détachés sur le statut d’emploi de ministre-conseiller pour les affaires économiques et sur les statuts d’emploi de direction des DIRECCTE, les agents contractuels, les VIA et les ADL affectés dans les réseaux international et régional de la DG Trésor. Dans le plafond d’emplois figurent également des effectifs partiellement gérés. Au 31 décembre 2013, cela concerne près de 111 agents d’autres directions du ministère de l’économie et des finances ou d’autres ministères accueillis en détachement dans les corps ou les statuts d’emploi précités. On compte également 2 mises à disposition sortantes. Les effectifs hors plafond d’emplois recouvrent au 31 décembre 2013, près de 41 agents en mise à disposition entrante, des agents en congés sans traitement (12), des agents en disponibilité (11) et 63 agents en détachement sortant. Par ailleurs, dans le cadre de la convention passée entre l’EPIC UBIFRANCE et le service à compétence nationale RESINTER, la DG Trésor apporte un soutien à la gestion des ressources humaines des volontaires internationaux en administration et des agents de droit local d’UBIFRANCE. Pour mémoire, le ratio gérants-gérés du programme 305 ne recouvre que les effectifs de la partie « Réseau » de la DG Trésor. Les agents d’administration centrale sont inclus dans le ratio du programme 218 « Conduite et pilotage des politiques économique et financière ».
 
@@ -6511,7 +6330,6 @@ Les effectifs intégralement gérés par le département des ressources humaines
 A l’issue de la gestion 2013, la consommation de masse salariale hors CAS de la DG Trésor s’établit à 120,86 M€.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 193 -->
 
 L’écart par rapport à la prévision présentée dans le PAP 2013 s’explique principalement par : - un socle d’exécution 2012 inférieur au socle 2012 anticipé à l’époque de la construction du PLF 2013 ; - un coût réel du transfert en paye des agents de la Mission d’appui aux partenariats public-privé (MAPPP) qui s’est révélé inférieur au coût estimé dans le cadre du PLF 2012, soit une extension en année pleine 2013 inférieure par rapport aux prévisions ; - une économie liée au schéma d’emplois supérieure à la prévision : la DG Trésor a mis en œuvre un schéma d’emplois 2013 plus ambitieux que celui qui avait été anticipé et qui ne prévoyait que des suppressions d’emplois d’agents de droit local ; - des rétablissements de crédits tardifs. La ligne « Autres variations des dépenses de personnel » correspond principalement à des pécules versés aux contractuels recrutés sur la base du décret n°69-697 du 18 juin 1969 et des indemnités de jury. Enfin et comme évoqué dans le point « répartition des emplois par action », le décalage dans le temps d’un certain nombre de recrutements prévus en début d’année a contribué à une économie en termes de variation des effectifs par rapport aux prévisions de la LFI 2013.
 
@@ -6533,7 +6351,6 @@ L’écart par rapport à la prévision présentée dans le PAP 2013 s’expliqu
 L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n° 2008-539 du 6 juin 2008, a été versée à 33 agents du programme pour un coût de 28 059 €.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p194-t135 pages=194 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -6582,7 +6399,6 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) a été de 224 447 €.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 195 -->
 
 <!-- tableau id=p195-t150 pages=195 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -6605,7 +6421,6 @@ En 2013, les crédits consommés au titre des prestations sociales ont représen
 L’action sociale (aide aux familles, logement, restauration, secours…) est portée par le secrétariat général des ministères économiques et financiers ; les principaux dispositifs, montants et bénéficiaires sont présentés dans le RAP du programme 218 « Conduite et pilotage des politiques économique et financière ».
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -6726,14 +6541,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^1]: 1 163 231
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 197 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le solde des engagements à couvrir au 31 décembre 2013 correspond principalement à des marchés d’audits et études passés par l’Agence des participations de l’Etat (2,26 M€), les Comités départementaux d’examen des problèmes de financement des entreprises (0,48 M€) et la DG Trésor (0,15 M€), ainsi qu’à diverses dépenses de l’Agence France Trésor (0,24 M€).
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6772,7 +6585,6 @@ Au titre de cette action, 673 ETPT ont été consommés répartis en 247 ETPT d�
 Rémunération des prestations réalisées par la Banque de France et les instituts d’émission d’outre-mer pour le compte de l’Etat (315,77 M€ en AE et CP) 1° Remboursement des prestations réalisées par la Banque de France pour le compte de l’Etat (304,62 M€ en AE et CP). Aux termes de l’article L.141-7 du code monétaire et financier, l’Etat doit rembourser à la Banque de France les coûts qu’elle engage dans l’exercice des missions d’intérêt général qui lui sont confiées. Les sept conventions techniques signées dans ce cadre concernent le secrétariat des commissions pour le traitement du surendettement, la tenue du compte du Trésor, la mise en circulation des monnaies métalliques, l’appui à la gouvernance de la zone franc, la gestion des accords de consolidation des dettes des Etats étrangers, les adjudications de valeurs du Trésor et enfin, la gestion du fichier central des chèques, étant précisé que cette dernière mission est financée par une contribution des établissements de crédits.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 199 -->
 
 Le contrat de performance signé le 21 décembre 2011 entre l’Etat et la Banque de France prévoit la fixation d’un objectif de rémunération convenu entre les parties. Pour 2013, le montant inscrit à ce titre en loi de finances s’est élevé à 316,73 M€. La rémunération versée à la Banque s’est établie à 304,62 M€. Cette baisse sensible par rapport aux prévisions initiales s’explique par deux facteurs principaux : une nouvelle comptabilisation des amortissements des investissements conformément aux règles de l’eurosystème, ce qui permet de mieux lisser les coûts informatiques, et une diminution des effectifs affectés à la gestion du surendettement. 2° Prestations réalisées par les Instituts d’émission d’outre-mer pour le compte de l’Etat : 10,76 M€ à l’IEDOM et 0,39 M€ à l’IEOM, conformément à la prévision de la LFI (en AE et en CP). L’État rémunère l’Institut d’émission des départements d’outre-mer (IEDOM) au titre des missions d’intérêt général qu’il réalise pour son compte, en vertu de l’article L711-3 du Code monétaire et financier, dans le cadre d’un contrat de performance signé le 12 décembre 2012. Ce contrat de performance prévoit le remboursement de l’IEDOM sur la base des coûts complets engagés par l’institut pour l’exercice de ces missions, la mise en place d’une politique de maîtrise des coûts et un objectif annuel de rémunération pour trois ans. Les prestations fournies sont détaillées dans des conventions techniques annexées au contrat qui contiennent également des objectifs et des indicateurs de performance. Il s’agit des activités suivantes : - la mise en circulation des monnaies métalliques dans les DOM ainsi qu’à Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon ; - le secrétariat des commissions de surendettement des particuliers ; - la participation à la gestion du fichier des comptes d’outre-mer (FICOM) à Saint-Barthélemy, Saint-Martin et à Saint-Pierre-et-Miquelon ; - la tenue du compte de l’État ainsi que les prestations bancaires qui s’y attachent. L’État rémunère également l’Institut d’émission d’outre-mer (IEOM) au titre des missions d’intérêt général qu’il réalise pour son compte en vertu des articles L712-4-1 et L712-5 du Code monétaire et financier, dans le cadre d’un contrat de performance signé le 12 décembre 2012 et répondant aux mêmes caractéristiques que le contrat signé avec l’IEDOM. Les prestations fournies par l’IEOM sont les suivantes : - le secrétariat de la commission de surendettement des particuliers en Nouvelle-Calédonie et à Wallis-et-Futuna ; - la responsabilité du traitement automatisé des comptes ouverts en Nouvelle-Calédonie, en Polynésie Française et à Wallis-et-Futuna, dans le cadre de la gestion du fichier des comptes bancaires d’outre-mer (FICOM), ainsi que le contrôle de la multi-détention des livrets A, une fois les applications informatiques nécessaires mises en service.
 
@@ -6789,7 +6601,6 @@ Ces crédits correspondent principalement à des frais de promotion des valeurs 
 Ce montant correspond aux honoraires des commissaires aux comptes chargés de contrôler et certifier les opérations effectuées avec la garantie de l’Etat par la Coface en application de l’article L.432-4 du code des assurances, et des opérations réalisées pour le compte de l’Etat par Natixis en application de l’article 41 de la loi n° 97-1239 du 29 décembre 1997 de finances rectificative pour 1997.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### Autres dépenses de la DG Trésor (1,56 M€ en AE et 2,09 M€ en CP)
 
@@ -6810,7 +6621,6 @@ Les dépenses de l’Autorité des normes comptables (ANC) se sont élevées à 
 Les dépenses d’intervention du programme recouvrent : 1° Les participations de l’État à des organismes d’études et de recherche en matière économique (1,2 M€ en AE et CP). L’association Bruegel, créée en 2005 et implantée en Belgique, est un centre d’études et de recherche indépendant sur les politiques économiques qui regroupe les États membres de l’UE, des entreprises et des institutions. La dépense constatée en 2013 s’est élevée à 0,2 M€ et correspond à la cotisation annuelle que l’État a versée à l’association dans le cadre de l’accord pluriannuel 2011-2013 conclu avec les membres de l’association. L’Institut Louis Bachelier (ILB), créé en 2008, est un centre de recherche en réseau de dimension internationale qui a pour objet de soutenir, promouvoir et diffuser la recherche et l'enseignement français en finance. L’État français s’est engagé à participer à son financement par convention courant jusqu’en 2013. La dépense constatée au titre de 2013 s’est élevée à 0,7 M€ en AE et CP. L’Institut Européen de régulation financière (EIFR) est un centre de recherche dont les objectifs sont de nourrir la réflexion sur la régulation financière européenne et de former à la mise en œuvre de cette régulation. L’État français s’est engagé à participer à son financement par convention courant jusqu’en 2013. La dépense constatée au titre de 2013 s’est élevée à 0,3 M€ en AE et CP.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 201 -->
 
 2° La contribution de la France au projet BEPS (Base Erosion and Profit Shifting) : 0,4 M€ en AE et CP. Ce projet, lancé par le G20 en 2012 et mis en œuvre par l'OCDE, vise à adapter les règles de la fiscalité internationale au nouveau contexte économique marqué notamment par la dématérialisation. Sa finalité est de protéger les finances publiques et de garantir l'équité des systèmes fiscaux, en remédiant aux lacunes et aux incohérences qui favorisent les pratiques d'optimisation agressive des entreprises et l'absence d'imposition des bénéfices dans les Etats où les activités sont effectivement réalisées. ACTION n° 02 : Développement international de l’économie française
 
@@ -6849,7 +6659,6 @@ La consommation d’ETPT tient compte de la correction technique présentée dan
 Les dépenses de fonctionnement de l’action se sont élevées en 2013 à 13,94 M€ en AE et 13,95 M€ en CP. Elles correspondent aux dépenses effectuées par le réseau des services économiques à l’étranger (mise à disposition de crédits dans 113 pays) et aux dépenses effectuées depuis Paris pour le compte du réseau international de la DG Trésor. Les principaux postes de dépenses concernent notamment les loyers, charges immobilières et travaux d’entretien courant (2,76 M€ en AE et 2,78 M€ en CP), les dépenses informatiques (1,98 M€ en AE et 2,02 M€ en CP), les frais de déplacement (1,90 M€ en AE et CP), les frais de changements de résidence des agents (1,81 M€ en AE et CP), les loyers budgétaires (1,56 M€ en AE et CP) et les dépenses de prestations de service d’agents de la Banque de France présents à l’étranger dans le cadre d’une convention entre la Banque de France et la DG Trésor (0,99 M€ en AE et CP). Le solde correspond à diverses dépenses courantes (affranchissement, téléphonie, documentation, fournitures de bureaux, frais de réceptions, gratifications de stagiaires, assurances, etc.). Il a par ailleurs été procédé à un transfert de crédits en gestion, en direction du programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » du ministère du travail, de l’emploi, de la formation professionnelle et du dialogue social (0,56 M€) au titre des dépenses de fonctionnement courant des ex-directions régionales du commerce extérieur, intégrées au sein des DIRECCTE et des DIECCTE.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p202-t275 pages=202 -->
 - **Titre** : CHARGES DE LA DETTE DE L’ÉTAT
@@ -6883,7 +6692,6 @@ Les dépenses d’investissement du réseau de la DG Trésor à l’étranger (e
 Cette dépense de 2 260 € en AE et CP correspond à des dépôts de caution dans le cadre de travaux sur deux logements à New York.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 203 -->
 
 <!-- tableau id=p203-t147 pages=203 -->
 - **Titre** : ACTION n° 03 : Elaboration de la législation fiscale
@@ -6909,7 +6717,6 @@ Cette dépense de 2 260 € en AE et CP correspond à des dépôts de caution da
 Au titre de cette action, 185 ETPT ont été consommés répartis en 15 ETPT d’agent de catégorie A+, 132 ETPT d’agent de catégorie A, 16 ETPT d’agent de catégorie B et 22 ETPT d’agent de catégorie C. S’agissant de la direction de la législation fiscale, seules les dépenses de personnel, présentées dans la partie « Dépenses de personnel » sont portées par le programme 305. Les dépenses autres que celles de personnel sont prises en charge par le programme 218 « Conduite et pilotage des politiques économique et financière » de la mission « Gestion des finances publiques et des ressources humaines ».
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Stratégie économique et fiscale Programme n° 305 ANALYSE DES COÛTS PLR 2013 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6974,7 +6781,6 @@ P114 Appels en garantie de l’Etat
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 305 Stratégie économique et fiscale 205 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -7026,7 +6832,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Stratégie économique et fiscale Programme n° 305 ANALYSE DES COÛTS PLR 2013 -->
 
 ### ANALYSE DES DÉPENSES COMPLÈTES DES ACTIONS DE POLITIQUE PUBLIQUE
 
@@ -7059,7 +6864,6 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 305 Stratégie économique et fiscale 207 -->
 
 <!-- tableau id=p207-t123 pages=207 -->
 - **Unité** : (en milliers d’euros)
@@ -7107,7 +6911,6 @@ En 2013, pour la première fois, le calcul des coûts complets a été effectué
 La qualité de la comptabilité d’analyse des coûts (CAC) repose en partie sur celle des écritures enregistrées en gestion. Pour être considérées en CAC, ces dernières doivent être imputées de façon systématique à une action de politique publique, de soutien et/ou de service polyvalent. Les opérations purement comptables, de rattachement des charges à l’exercice, obéissent à cette contrainte qui conditionne l’exhaustivité du périmètre des données de base à retraiter.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Stratégie économique et fiscale Programme n° 305 ANALYSE DES COÛTS PLR 2013 -->
 
 L’examen des données du programme, automatiquement intégrées dans le module CO, a mis en exergue deux axes de fiabilisation pour les exercices suivants :
 

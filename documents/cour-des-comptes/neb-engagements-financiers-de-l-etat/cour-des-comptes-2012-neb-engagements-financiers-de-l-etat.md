@@ -50,7 +50,6 @@ errata: []
 ## Programme 339 – recapitalisation de DEXIA
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 3 -->
 
 ### Sommaire
 
@@ -86,7 +85,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -109,7 +107,6 @@ En revanche, le solde des opérations de trésorerie a continué de se dégrader
 Le niveau de performance atteint en 2012 a été conforme aux objectifs. Les taux moyens de couverture des adjudications à court terme (BTF) ainsi qu’à moyen long terme (OAT et BTAN), qui figurent parmi les indicateurs les plus représentatifs de la mission, ont sensiblement progressé par rapport à 2011, reflétant une demande soutenue pour les titres de l’Etat français dans un contexte de crise persistante sur les dettes souveraines. La politique de placement des excédents de trésorerie a toutefois été perturbée par les dysfonctionnements du marché interbancaire qui ont conduit à maintenir, pendant la majeure partie de l’année, le solde du compte du Trésor à la Banque de France à un niveau élevé, très supérieur aux cibles visées dans des conditions normales de marché.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 5 -->
 
 ### 2 - Le programme 114 – Appels en garantie de l’Etat
 
@@ -130,7 +127,6 @@ Sur le plan fiscal, le coût total des dépenses fiscales rattachées au program
 [^1]: 1 Elle avait été caractérisée par l’appel, non anticipé en loi de finances initiale, de la garantie accordée à la République de Chine dans le cadre du contrat du 28 août 1991 relative de fourniture de frégates, suite à la condamnation de DCNS et de Thalès par un tribunal arbitral. 2 A l’instar par exemple, en ce qui concerne le Fonds européen de stabilité financière, des indicateurs de performance affectés au programme 336.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ### 4 - Le programme 168 – Majorations de rentes
 
@@ -153,7 +149,6 @@ Au surplus, ni le dispositif de suivi de la performance, ni la soutenabilité bu
 Créé par la loi de finances rectificative du 29 décembre 2012, le programme 339 a pour objet d’inscrire au budget général les 2,585 Md€ crédits nécessaires à la participation de la France à recapitalisation du groupe Dexia, pour un montant total de 5,5 Md€. Au 31 décembre 2012, les crédits qu’il abritait avaient été intégralement transférés au compte d’affectation spéciale Participations financières de l’Etat (CAS PFE).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 7 -->
 
 Ni la régularité, ni le dispositif de suivi de la performance, ni la soutenabilité budgétaire du programme n’appellent d’observation.
 
@@ -178,7 +173,6 @@ La Cour formule cinq recommandations au titre de l’exercice 2012 :
 -Recommandation n°5 : éviter toute mesure de gestion de crédits susceptible de se traduire en fin d’exercice par un déficit du compte de l’Etat auprès du Crédit foncier de France ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # Présentation de la mission
 
@@ -199,7 +193,6 @@ Pour l’exercice 2012, l’Etat a honoré quatre catégories d’engagements fi
 La charge de la dette ainsi que les appels en garantie de l’Etat constituent deux des trois catégories de dépenses auxquelles l’article 10 de la LOLF confère un caractère évaluatif. Les programmes Epargne,
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 9 -->
 
 Majorations de rentes, Dotation en capital du MES et Recapitalisation de Dexia abritent quant à eux des crédits limitatifs.
 
@@ -240,7 +233,6 @@ Source : direction générale du Trésor
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # Programme 117 – Charge de la dette et trésorerie de l’Etat
 
@@ -255,7 +247,6 @@ L’action n° 3 « Trésorerie de l’Etat » finance la gestion de la trésore
 [^3]: 3 Les charges de la dette non négociable devenant extrêmement faibles (1 M€ en 2011 et 2012), l’action n° 2 est, à compter de l’exercice 2013, fusionnée avec l’action n° 1 qui s’intitule désormais « Dette ».
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 11 -->
 
 ## I - L’exécution budgétaire 2012
 
@@ -287,7 +278,6 @@ Les dépenses et les recettes du programme sont analysées dans la NEB du compte
 Le dispositif d’analyse de la performance du programme 117 est en tout point identique à celui retenu pour l’exercice 2011. Il comprend un ensemble de 12 indicateurs associés à 7 objectifs : trois objectifs concernent la gestion de la dette négociable (action n° 1) et trois la gestion de la trésorerie (action n° 3)4. Le septième, relatif au contrôle des risques et en réalité commun aux opérations de gestion de la dette et de la trésorerie, est rattaché formellement à l’action n° 3.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 [^4]: 4 L’objectif relatif à la gestion de la dette non négociable (action n° 2) a été supprimé à l’occasion du PAP 2009.
 
@@ -329,7 +319,6 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 13
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 15 -->
 
 ### 1 - La gestion de la dette négociable
 
@@ -342,7 +331,6 @@ En l’absence de reprise du programme de swaps9, la durée de vie moyenne de la
 [^5]: 5 L’AFT a organisé 51 séances d’adjudication de BTF et 31 d’OAT et BTAN en 2012. Elle n’a réalisé aucune émission par syndication. 6 Les taux de couverture minimum ont été de 198 % pour les BTF (séance du 16 janvier) et 166 % pour les obligations de moyen et long terme (séance du 19 avril). 7 Le taux moyen d’émission à 10 ans à taux fixe est passé de 3,11 % et 2,83 % aux 1er et 2e trimestres de l’année à 2,40 % au 3e, puis 2,25 % au 4e trimestre. 8 Fin juin, 61 % du programme d’émission à moyen long terme avait été réalisé. 9 Ces opérations ne relèvent pas de crédits ouverts dans le programme 117. Elles sont retracées dans la section 2 du compte de commerce 903 Gestion de la dette et de la trésorerie de l’Etat.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### 2 - La gestion de la trésorerie de l’Etat
 
@@ -353,7 +341,6 @@ Les recettes de placement de trésorerie ont diminué de 75 % en 2012 (75 M€ c
 [^10]: 10 En 2012, le montant quotidien des prêts en blanc a diminué de moitié (8,8 Md€ contre 16,4 Md€ en 2011) et celui des pensions livrées a été divisé par quatre (3,8 Md€ contre 15,1 Md€ en 2011), aucune opération de pension livrée n’ayant pu être conclue au cours du premier semestre. 11 European Overnight Index Average. Ce taux correspond à la moyenne quotidienne pondérée des prêts au jour le jour non garantis réalisés par un échantillon de 57 établissements bancaires les plus actifs de la zone euro.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 17 -->
 
 Le taux d’annonces par les collectivités territoriales et leurs établissements de leurs opérations financières supérieures à 1 M€ (indicateur 6.1) s’est sensiblement amélioré en 2012 pour atteindre 98 %. Le mécanisme de « supervalidation »12 mis en place au troisième trimestre 2011, qui concourt à une gestion plus sécurisée du compte du Trésor et des placements des excédents de trésorerie, a pu contribuer à cette amélioration, l’éventualité du rejet d’une opération constituant une incitation forte au respect de l’obligation d’annonce. Le taux d’annonces par les établissements publics nationaux de leurs opérations financières (indicateur 6.2) s’est, quant à lui, établi à 97 %, confirmant ainsi les bons résultats obtenus depuis la création de cet indicateur (97 % en 2010 et 98 % en 2011). Ce résultat justifie, comme l’a recommandé la  Cour en 2011 et 2012, de relever à 97 % l’objectif de taux d’annonces des établissements publics nationaux. Le Gouvernement prévoit simplement de porter la cible à 96 % à l’horizon 2015. S’agissant d’opérateurs de l’Etat, la Cour considère qu’un objectif plus ambitieux pourrait être retenu dès à présent et maintient, par conséquent, sa recommandation.
 
@@ -362,7 +349,6 @@ L’indicateur (7.1) relatif au système de contrôle mis en place par l’AFT p
 [^12]: 12 Selon le niveau de trésorerie disponible sur le compte unique du Trésor, l’AFT peut refuser l’exécution d’une opération débitrice d’un montant supérieur à 1 M€ si celle-ci n’a pas été annoncée la veille par le comptable public qui en est à l’origine. 13 Cette notation concerne le système de contrôle des opérations et des procédures internes, l’organisation comptable et le traitement de l’information, le système de mesure des risques et des résultats, le système de surveillance et de maîtrise des risques ainsi le système de documentation et d’information.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 # Programme 114 – Appels en garantie de l’Etat
 
@@ -381,7 +367,6 @@ L’action n°05 autres garanties regroupe, quant à elle, les dispositifs qui n
 [^14]: 14 Selon la documentation budgétaire, le champ couvert par les différents dispositifs mobilisant la garantie couvre notamment l’équipement, les transports, l’aménagement du territoire, le tourisme et la mer, la culture, l’agriculture et la pêche. 15 Certaines garanties ont été directement octroyées par le Parlement, d’autres sont le corollaire d’engagements internationaux pris par la France, y compris mais non uniquement, dans le cadre de l’Union européenne.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 19 -->
 
 ### 1 - L’exécution des crédits en 2012
 
@@ -407,7 +392,6 @@ Alors que l’action n°01 (agriculture et environnement) et l’action n°03 (f
 [^16]: 16 Elle avait été caractérisée par l’appel, non anticipé en loi de finances initiale, de la garantie accordée dans le cadre du contrat du 28 août 1991 relative de fourniture de frégates, suite à la condamnation de DCNS et de Thalès par un tribunal arbitral.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### 2 - La programmation des crédits
 
@@ -435,7 +419,6 @@ A contrario, l’exercice 2011 a été marqué par une importante sous-estimatio
 L’exercice 2012 marque le retour à un écart positif entre programmation initiale et exécution, le volant de crédits non exécutés s’élevant à 67,6 M€ soit 35,7 % des crédits votés en LFI.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 21 -->
 
 b) Comparaison de l’exécution à la programmation triennale
 
@@ -461,7 +444,6 @@ Alors que l’exercice 2011 a été marqué, comme souligné supra, par une surc
 Le programme 114 – Appels en garantie de l’Etat n’a pas fait l’objet d’ouverture de crédits ou d’annulation au cours de l’exercice 2012.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ## II - Les grandes composantes de la dépense
 
@@ -486,7 +468,6 @@ Dotée de 1,1 M€ de crédits en loi de finances initiale, l’action n°01 n�
 [^17]: 17 Art. 120 de la loi n°2005-1720 du 30 décembre de finances rectificative pour 2005. 18 Art. 121 de la loi n°2005-1720 du 30 décembre de finances rectificative pour 2005. 19 Elle était précédemment suivie dans le cadre de l’action n°05 autres garanties.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 23 -->
 
 ### 2 - Action n°02 : Soutien au domaine social, logement, santé
 
@@ -511,7 +492,6 @@ Source : direction générale du Trésor
 [^20]: 20 Outre la garantie octroyée aux prêts garantis par Fonds de garantie pour l’accession sociale à la propriété (cf. infra), l’action n°02 comprend la garantie accordée aux prêts complémentaires aux fonctionnaires (encours au 1er janvier : 0,7 M€), les prêts aux rapatriés (encours : 0,04 M€), les avances remboursables accordées aux personnes sans emploi ou rencontrant des difficultés pour s’insérer durablement dans l’emploi lorsqu’elles créent une entreprise (encours : 136 M€), la garantie de protection des épargnants (encours : 339 417 M€) ainsi que le financement des régimes d’assurance-chômage, (encours : 9,7 Md€ à fin 2012), qui est par ailleurs suivi au titre de l’action n°05 autres garanties (cf. infra). 21 La loi de finances initiale prévoyait d’allouer 100 000 € de crédits en vue de financer d’éventuels appels en garantie adressés à l’Etat en vertu de la garantie qu’il accorde aux prêts complémentaires aux fonctionnaires mais, comme en 2011, aucun appel n’a été enregistré au titre de ce dispositif, géré en extinction d’ici sa disparition en 2016. 22 Ainsi en 2012, la Société de gestion du Fonds de garantie pour l’accession sociale à la propriété a versé 5,7 M€ aux établissements de crédit tandis que l’Etat lui versait 5,1 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 L’exercice 2012 est marqué par un net repli de la dépense budgétaire afférente à la dette garantie de la Société de gestion du Fonds de garantie pour l’accession sociale à la propriété (SGFGAS), essentiellement imputable à l’absence d’engagement de créance conditionnelle. Pour sa part, le montant des indemnisations de sinistres continue de progresser, dans un contexte marqué par la persistance des effets de la crise financière sur le revenu disponible des ménages.
 
@@ -532,7 +512,6 @@ Depuis le 1er janvier 2010, les encours garantis par le Fonds étaient gérés e
 [^23]: 23 Telles les garanties de prêts aux entreprises signataires d’un contrat de partenariat, la garantie des prêts consentis par la Banque européenne d’investissement (BEI) pour des projets réalisés en France ou la garantie des prêts CFDI/CEPME. 24 Cf. décret n° 2009-527 du 12 mai 2009 portant modalités d'application de l'article 21 de la loi n° 2009-431 du 20 avril 2009 de finances rectificative pour 2009 instituant le Fonds de sécurisation du crédit interentreprises.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 25 -->
 
 b) Société de financement de l’économie française
 
@@ -561,7 +540,6 @@ Entre 2008 et 2012, les encours des garanties distribuées par la Coface et Nati
 [^25]: 25 Sur la période 2008 – 2011, la rémunération de la garantie de l’Etat à la SFEF s’est en revanche traduite par la perception de 1 228 M€ de recettes non fiscales.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t173 pages=26 -->
 | M€, au 31 décembre | 2008 | 2009 | 2010 | 2011 | 2012 |
@@ -588,7 +566,6 @@ Le résultat technique des procédures se calcule en déduisant des primes perç
 [^26]: 26 A l’exception du déficit de la garantie des investissements qui, venant minorer le résultat de l’assurance-crédit, ne donne pas lieu directement à compensation de l’Etat.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 27 -->
 
 <!-- tableau id=p027-t173 pages=27 -->
 | M€ | 2008 | 2009 | 2010 | 2011 | 2012 |
@@ -613,7 +590,6 @@ c) Abondements budgétaires de l’Etat
 Conformément aux dispositions du code des assurances, les abondements budgétaires de l’Etat viennent couvrir, lors de l’exercice N+1, les pertes enregistrées dans la gestion des procédures déficitaires. Entre 2008 et 2012, ils s’établissaient dès lors comme suit :
 
 <!-- p. 28 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 28 -->
 
 <!-- tableau id=p028-t191 pages=28 -->
 | M€ | 2008 | 2009 | 2010 | 2011 | 2012 |
@@ -638,7 +614,6 @@ Entre 2008 et 2012, la procédure de garantie du taux d’intérêt ayant été 
 [^27]: 27 Cumul du déficit de l’assurance-prospection, de la garantie du risque économique et de la garantie du risque exportateur (cf. supra). 28 La rémunération de la Coface et de Natixis au titre des procédures excédentaires est quant à elle financée par une moindre recette non fiscale tirée du prélèvement de l’Etat sur le compte des procédures publiques ou le compte des opérations menées par Natixis au profit de l’Etat.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 29 -->
 
 <!-- tableau id=p029-t191 pages=29 -->
 | M€ | 2008 | 2009 | 2010 | 2011 | 2012 |
@@ -663,7 +638,6 @@ L’action n°05 autres garanties a vocation à rassembler les garanties ne rele
 [^29]: 29 Garanties Sea, garanties Soyouz et garanties ACP-PTOM 30 Garantie de l’émission obligataire de la Facilité de paiement de financement international pour la vaccination, garantie pour le financement de la facilité pour la réduction de la pauvreté et la croissance du FMI et autres garanties relevant de l’AFD (cf. Art 29 de la LFR n°81-734 du 3 août 1981 et décret n°81-787 du 18 août 1981). 31 A noter que la garantie distribuée aux emprunts de l’Unédic apparaît également dans la liste des dispositifs suivis au titre de l’action n°02 soutien au domaine social, logement, santé ce qui illustre les difficultés de classification soulevées par la classification sectorielle des actions retenue dans le cadre du programme.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t221 pages=30 -->
 - **Titre** : Entre 2008 et 2012, les encours des principaux dispositifs relevant de l’action n°05 du programme 114 ont évolué comme suit :
@@ -690,7 +664,6 @@ Sans remettre en cause l’opportunité de constituer une provision budgétaire 
 [^32]: 32 Dans le cadre des prêts de la Banque européenne d’investissement (BEI) aux pays Afrique, Caraïbes-Pacifique (ACP) et aux Pays Territoires d'Outre-Mer (PTOM). 33 Les crédits en LFI de l’action n°05 autres garanties s’établissaient à 192,8 M€ en 2008, 184,5 M€ en 2009, 134,4 M€ en 2010, 74,9 M€ en 2011 et 40,9 M€ en 2012
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 31 -->
 
 ## III - Régularité, performance, soutenabilité
 
@@ -713,7 +686,6 @@ Le montant des prélèvements opérés par l’Etat laisse le solde de la tréso
 [^34]: 34 La direction générale du Trésor s’appuie notamment sur les modélisations prudentielles réalisées par la Coface. La méthodologie appliquée, basée sur un modèle
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Similairement, l’Etat a opéré en 2012 un prélèvement de 100 M€ sur son compte auprès de Natixis au titre des excédents de la procédure de garantie du taux d’intérêt, un montant en repli par rapport à 2011 (220 M€ prélevés).
 
@@ -741,7 +713,6 @@ L’exercice 2012 est marqué par une dégradation des indicateurs relatifs à l
 de value at risk, s’appuie sur des estimations de risque extrême à un horizon d’un an et une extrapolation de ce résultat est effectuée sur la durée de vie moyenne restante du portefeuille de risques.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 33 -->
 
 Les indicateurs relatifs à l’assurance-crédit s’améliorent très légèrement, l’indice moyen pondéré des dossiers en flux s’établissant à 2,41 contre 2,87 en 2011. Même si cet indicateur peut présenter des biais, son évolution indique que les risques pris en garantie par la Coface se réduisent, sans toutefois venir contredire le principe de subsidiarité qui s’attache à son action.
 
@@ -760,7 +731,6 @@ Suivie au quotidien par la direction générale du Trésor, la dette garantie de
 Au surplus, la Cour note qu’à l’occasion de la publication de la documentation budgétaire accompagnant le PLF 2012, le PLF 2013 ainsi que la LR 2012, la direction générale du Trésor a intégré une information détaillée sur ces dispositifs dans la présentation stratégique du projet annuel de performance du programme 114 – Appels en garantie de l’Etat.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 A la lumière de ces éléments, la Cour maintient sa recommandation tendant à ce qu’une information plus complète soit présentée dans la documentation budgétaire sur les enjeux du programme 114, notamment par la définition d’indicateurs concernant la Société de financement de l’économie française (SFEF), le rétablissement du groupe Dexia ou le Fonds européen de stabilité financière (FESF).
 
@@ -785,7 +755,6 @@ La loi du 29 décembre 2012 de finances rectificative pour 2012 a prévu la mise
 − l’article 85 accorde la garantie de l’Etat aux emprunts contractés par la banque PSA Finances en 2013, dans la limite de 7 Md€. L’article 84 de la loi accorde par ailleurs à la Coface le bénéfice de la garantie de l’Etat pour la distribution de nouveaux dispositifs de soutien à l’internationalisation des entreprises notamment une garantie de refinancement privé des crédits à l’exportation, avec intervention de l’Etat en cas de défaillance de la banque privée prêteuse ainsi que de nouveaux dispositifs en faveur des exportations aéronautiques civiles.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 35 -->
 
 La loi du 29 décembre 2012 de finances pour 2013 accorde en outre, par son article 108, deux garanties de l’Etat au Crédit immobilier de France pour des montants maximaux respectifs de 12 Md€ et 16 Md€.
 
@@ -808,7 +777,6 @@ Créé en mai 2010, le Fonds européen de stabilité financière (FESF) est un f
 Disposant d’une capacité maximale d’intervention de 440 Md€, le Fonds se finance par des emprunts sur les marchés, à l’aide d’une garantie de chaque Etat membre de la zone euro, calculée sur la base de sa quote-part au capital de la Banque centrale européenne (BCE) à laquelle il convient d’ajouter une surgarantie visant à pallier les risques de défaillance d’un ou plusieurs Etats garants.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 A ce jour, le plafond en principal de la garantie accordée par la France au FESF représente 159 Md€. Elle couvre à la fois le principal des prêts mais également les intérêts dus.
 
@@ -823,7 +791,6 @@ L’intervention massive de l’Etat en garantie du Fonds européen de stabilit�
 [^35]: 35 Irlande, Portugal et Grèce. L’aide à l’Espagne, initialement envisagée dans le cadre d’un financement FESF, a finalement été financée par le MES (cf. infra).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 37 -->
 
 ## IV - Les recommandations de la Cour
 
@@ -848,7 +815,6 @@ La Cour estime que la coexistence d’une nomenclature budgétaire des garanties
 Le fait que le champ de la norme n°13 relative aux engagements à mentionner dans l’annexe couvre un périmètre plus large que celui du programme 114 ne fait pas obstacle à ce que la structure de ce dernier soit mise en cohérence avec les stipulations de cette norme.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 En conséquence, et en l’absence d’évolutions significatives en la matière, la Cour maintient sa recommandation tendant à ce que la structure du programme 114 soit revue afin de la placer en cohérence avec la présentation de l’annexe du compte général de l’Etat.
 
@@ -871,7 +837,6 @@ d) Mettre en place, au sein de la direction générale du Trésor, un dispositif
 par le ministère de l’économie
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 39 -->
 
 A la suite de la publication des conclusions de l’acte de certification sur les comptes de l’Etat36 et de celle de la note d’analyse d’exécution budgétaire de la mission Engagements financiers de l’Etat pour l’exercice 2011, la direction générale du Trésor s’est engagée à mettre en place, en liaison avec les autres administrations concernées, un outil unique de recensement des garanties accordées par l’État.
 
@@ -888,7 +853,6 @@ A cet égard, la Cour considère que la direction générale du Trésor ne saura
 [^36]: 36 La Cour y notait notamment que « la création d’une base de données interministérielle permettrait de recenser l’ensemble des garanties données dans le cadre d’accords bien définis et d’assurer le suivi des textes formalisant les conditions d’exercice, la durée et le plafond de la garantie de l’Etat » (§246). 37 Un mécanisme de contrat de service a été mis en œuvre entre le bureau Budget et les bureaux métiers (un contrat signé à ce jour). Un séminaire de sensibilisation des cadres aux enjeux comptables a eu lieu en 2012. Des « chargés de mission » seront placés auprès des chefs de service de la direction générale du Trésor avec pour tâche plus particulièrement les sujets budgétaires et comptables.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 En conséquence, la Cour maintient sa recommandation tendant à ce que le dispositif de recensement des garanties soit consolidé notamment par la rédaction d’un guide de procédure adapté, conformément aux engagements antérieurement pris par le responsable de programme39.
 
@@ -918,7 +882,6 @@ Pour l’exercice 2012, la Cour formule trois recommandations :
 [^38]: 38 Cf. article 11 du décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable. 39 Cf. courrier du directeur général du Trésor en date du 24 avril 2012.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 41 -->
 
 # Programme 145 – Epargne
 
@@ -951,7 +914,6 @@ Le programme 145 – Epargne comprend deux actions, l’une à portée général
 [^40]: 40 Plan épargne logement, compte épargne logement. 41 Prêts spéciaux du CFF, prêts aux fonctionnaires, amélioration de l’habitat rural, etc. 42 Livret A, livret de développement durable, livret d’épargne populaire.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Après s’être maintenus jusqu’en 2010, les crédits du programme 145 – Epargne ont connu une décroissance rapide en 2011 et 2012, leur montant global passant de 1 337 M€ en 2010 à 653 M€ en 2012 (- 52 %).
 
@@ -988,7 +950,6 @@ b) Comparaison de l’exécution à la programmation triennale
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 43 -->
 
 L’exécution pour 2011 a ainsi été nettement inférieure à la prévision avec un taux de réalisation de 62 % des crédits votés, son déroulement étant marqué par plusieurs annulations successives pour un montant global de 382,8 M€ sans que le compte de l’Etat au Crédit foncier de France ne présente de déficit en fin d’exercice.
 
@@ -1015,7 +976,6 @@ Entre 2008 et 2012, les encours des comptes d’épargne logement (CEL) et des p
 [^43]: 43 La programmation triennale pour 2012 prévoyait un volet de crédits de 1 125 M€, excédant largement les dépenses effectivement constatées au titre de l’action n°01 (700,7 M€)
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t173 pages=44 -->
 | M€ | 2008 | 2009 | 2010 | 2011 | 2012 |
@@ -1051,7 +1011,6 @@ Ces facteurs structurels continueront vraisemblablement d’avoir un effet sur l
 [^44]: 44 Passage du plafond du livret A à 19 125 € et doublement du plafond du livret de développement durable à 12 000 € au 1er octobre 2012.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 45 -->
 
 c) Evolution du solde du compte de l’Etat au CFF
 
@@ -1089,7 +1048,6 @@ a) Les prêts au secteur aidé
 A partir des années 1950, l’État a mis en place des prêts aidés à destination des particuliers et des entreprises afin de soutenir leur accès au marché immobilier, en accession à la propriété ou dans le secteur locatif.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Ces prêts bénéficiaient d’avantages financiers sous forme de bonifications ou de subventions ainsi que de la garantie de l’État45. Ils étaient financés et distribués par le Crédit foncier de France (CFF).
 
@@ -1116,7 +1074,6 @@ Entre 2008 et 2012, leur évolution s’est établie comme suit :
 [^45]: 45 Ces prêts regroupent les PAP (prêts aidés pour la construction, l’acquisition et l’amélioration de logements en accession à la propriété), les PLA (prêts aidés pour la construction, l’acquisition et l’amélioration de logements locatifs aidés), les PSI (prêts spéciaux immédiats finançant l’accession à la propriété en métropole et dans les départements d’outre-mer), les ILM (prêts pour le financement d’immeubles à loyer moyen en métropole et dans les départements d’outre-mer) et les PCF (prêts complémentaires fonctionnaires).
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 47 -->
 
 <!-- tableau id=p047-t173 pages=47 -->
 | € | 2008 | 2009 | 2010 | 2011 | 2012 |
@@ -1142,7 +1099,6 @@ Aux termes de la convention de 1999 sur la gestion du secteur aidé, l’État a
 [^46]: 46 Convention du 17 mai 1999, art 3-3-6 : « s’il est créditeur, le solde du fonds de garantie constitue une créance de l’État qui sera reversée au Trésor en fin d’opérations. Dans l’intervalle, l’État peut décider des prélèvements au bénéfice du compte spécial de bonifications… » et art 5-1-2-8 : « le solde du CSB … pourra faire l’objet, à la demande de l’État, de prélèvements au profit … du budget de l’État, pour autant que les prévisions ne font pas apparaitre de déséquilibre du fait des prélèvements… ».
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Selon la direction générale du Trésor, le montant du prélèvement a permis de conserver un solde positif du secteur aidé avec une assurance raisonnable au regard des projections de sinistralité, sans mise en risque de la gestion résiduelle du secteur aidé. Il intervient sans préjudice de prélèvements complémentaires à venir sur les disponibilités du secteur aidé en fonction de l’évolution de ses risques.
 
@@ -1175,7 +1131,6 @@ Alors que le livret d’épargne populaire et le livret « jeune » voyaient leu
 [^47]: 47 Livret A et assimilés, LDD et LEP : source Banque de France pour les années 2008 à 2011 et Caisse des dépôts pour 2012 Livret « jeune », Plan épargne populaire (bancaire), Plan épargne en actions : source Banque de France. Plan épargne salariale : données Association Française de la Gestion Financière. Contrats assurance-vie et plan épargne populaire (assurance) : données FFSA.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 49 -->
 
 L’abondement dynamique de l’épargne réglementée et de l’épargne salariale ne s’est pas traduit par un fléchissement de la collecte d’assurance-vie, qui se maintient, tout comme l’épargne populaire collectée par les assureurs. En revanche, l’épargne populaire bancaire continue de voir ses encours diminuer.
 
@@ -1205,7 +1160,6 @@ Les dépenses fiscales liées aux livrets d’épargne réglementés (n°140102,
 La dépense fiscale n°120108 « Exonération des sommes versées au titre de la participation, de l’intéressement et de l’abondement aux plans d’épargne salariale » a connu une majoration de 320 M€ de son coût estimé du fait de la révision de son mode de calcul (cf. infra) et de la hausse des encours de l’épargne salariale entre 2011 et 2012 (+3,9 Md€).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le montant de la dépense fiscale relative à l’assurance-vie (n°140119) reste stable à 1 Md€ en 2012 mais la documentation budgétaire prévoit qu’il pourrait augmenter de 200 M€ en 2013 en raison de la modification de la norme de référence utilisée pour le chiffrage 201348. Pour mémoire, ce montant ne prend pas en compte, par convention, la dépense fiscale consentie au titre des droits de succession.
 
@@ -1220,7 +1174,6 @@ De même, toujours sur recommandation de l’Inspection générale des finances,
 [^48]: 48 Jusqu’en 2012, la norme fiscale de référence utilisée pour chiffrer ces dépenses était constituée par la taxation du barème ou la taxation, sur option, au prélèvement forfaitaire libératoire pour les redevables qui y avaient intérêt. Le projet de loi de finances pour 2013 prévoyant la suppression du prélèvement forfaitaire libératoire dès les revenus 2012, seule la taxation au barème est restée la norme de référence à compter de l’année 2013. La taxation au barème étant moins favorable pour certains redevables, ces dépenses ont mécaniquement augmenté à revenus exonérés constants. La décision du Conseil Constitutionnel ayant invalidé la suppression du caractère libératoire du prélèvement forfaitaire dès les revenus 2012, ces dépenses ont vocation à être revues à la baisse en 2013 à l’occasion du prochain projet de loi de finances.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 51 -->
 
 A l’occasion de l’exercice 2012, les dépenses fiscales relatives aux livrets d’épargne réglementés ont été globalement fiabilisées en intégrant les données de l’Observatoire de l’épargne réglementée concernant la détention des produits par âge ou tranche d’âges50.
 
@@ -1235,7 +1188,6 @@ Contestable dans son principe, – puisqu’il est assimilable à une débudgét
 Certes, son montant s’est considérément réduit dans la période récente, jusqu’à même disparaître temporairement en 2011. En outre, depuis la renégociation de 2006, il fait l’objet de conditions financières nettement favorables à l’Etat51. L’administration n’en devrait pas moins œuvrer à sa disparition complète, en priorité en évitant qu’il apparaisse ou se creuse du fait de mesures de gestion de crédits inappropriées. 49 Jusqu'au PLF pour 2010, la dépense était estimée par différence entre un impôt théorique consistant à prélever, au fil de l'eau, et à un taux de prélèvements forfaitaire libératoire (PFL) ou au barème, les produits générés chaque année par l'ensemble des contrats, faisant ou non l'objet d'un dénouement et l'impôt réellement perçu au titre de chaque exercice sur les seuls contrats faisant l'objet d'un dénouement et donc réellement soumis à imposition. 50 La direction de la législation fiscale et le bureau des études fiscales de la direction générale du Trésor envisagent d’améliorer encore le chiffrage. 51 Depuis 2006, le coût du découvert est égal au taux EONIA majoré de 6,5 points de base. Il n’est perçu aucune commission ou rémunération autre que l’intérêt. La direction générale du Trésor a estimé en janvier 2013 le taux effectif global du découvert à 0,134 %, sur la base d’une utilisation supposée du découvert en totalité sur une durée de 12 mois. Le taux de rémunération du découvert de l’Etat auprès du Crédit foncier de France est renouvelé par avenant chaque début d’année, la dernière signature étant intervenue le 13 février 2013.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 A la lumière des éléments disponibles, la régularité de l’exécution budgétaire du programme 145 – Epargne n’apparaît pas devoir appeler d’autre observation. Il conviendra toutefois pour l’exercice 2013 de s’assurer que la procédure simplifiée d’engagements de dépenses pour l’action n°01 du programme, qui devrait entrer en vigueur en février 2013, offre toutes les garanties nécessaires en termes de régularité de l’exécution budgétaire52.
 
@@ -1261,15 +1213,12 @@ Le programme 145 – Epargne est accompagné d’un large éventail d’indicate
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 53 -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 [^52]: 52 Cette procédure devrait permettre de réduire de moitié le délai de versement au Crédit foncier de France de la provision mensuelle au titre de l’épargne logement.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 53 -->
 
 Contrairement aux prévisions faites par l’administration en cours d’exercice, aucun des huit indicateurs de performance affectés au suivi du programme 145 - Epargne n’atteindra sa cible à fin 2012.
 
@@ -1290,7 +1239,6 @@ Le cas échéant, des évolutions pourraient être envisagées en ce sens dans l
 [^53]: 53 L’indicateur 1.1 et de l’indicateur 2.1 retracent ainsi pour partie l’activité de la direction des Fonds d’épargne de la Caisse des dépôts et consignations.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### 3 - La soutenabilité budgétaire
 
@@ -1307,7 +1255,6 @@ Finançant des dispositifs en extinction, les crédits de l’action n°02 Instr
 La Cour avait formulé trois recommandations à l’occasion de la publication de sa note d’analyse de l’exécution budgétaire du programme 145 – Epargne pour l’exercice 2011.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 55 -->
 
 a) Présenter les dépenses budgétaires et les dépenses fiscales relatives
 
@@ -1334,7 +1281,6 @@ Entre 2009 et 2011, la baisse du montant des primes versées a été mise à pro
 [^54]: 54 Convention du 17 mai 1999, art 3-3-6 : « s’il est créditeur, le solde du fonds de garantie constitue une créance de l’État qui sera reversée au Trésor en fin d’opérations. Dans l’intervalle, l’État peut décider des prélèvements au bénéfice du compte spécial de bonifications… » et art 5-1-2-8 : « le solde du CSB … pourra faire l’objet, à la demande de l’État, de prélèvements au profit … du budget de l’État, pour autant que les prévisions ne font pas apparaitre de déséquilibre du fait des prélèvements… ».
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 En ce qui concerne l’exercice 2012, la situation débitrice du compte de l’Etat auprès du Crédit foncier de France (-46,4 M€) s’explique, non pas par une programmation budgétaire défaillante, mais par une pratique inadéquate de la régulation budgétaire s’agissant de dépenses ayant toutes les caractéristiques de dépenses de guichet.
 
@@ -1360,14 +1306,12 @@ Pour ce qui concerne le programme 145 – Epargne, le suivi des recommandations 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 57 -->
 
 Pour l’exercice 2012, la Cour formule la recommandation suivante :
 
 − Eviter toute mesure de gestion de crédits susceptible de se traduire en fin d’exercice par un déficit du compte de l’Etat auprès du Crédit foncier de France.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 # Programme 168 – Majorations de rentes
 
@@ -1399,7 +1343,6 @@ a) Comparaison de l’exécution à la programmation en LFI
 Entre 2010 et 2012, la comparaison de l’exécution du programme 168 – Majorations de rente avec sa programmation en loi de finances initiale (LFI) fait ressortir des écarts de faible amplitude.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 59 -->
 
 <!-- tableau id=p059-t173 pages=59 -->
 | € | LFI 2010 | Exécution 2010 | LFI 2011 | Exécution 2011 | LFI 2012 | Exécution 2012 |
@@ -1433,7 +1376,6 @@ Alors que la programmation triennale a tendu en 2011 puis 2012 à très légère
 Contrairement à l’exercice 2011, l’exercice 2012 n’a donné lieu à aucune annulation, ni aucune ouverture de crédit en ce qui concerne le programme 168.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ## II - Les grandes composantes de la dépense
 
@@ -1462,7 +1404,6 @@ Le montant annuel moyen des versements a quant à lui légèrement progressé pa
 Les mutuelles représentent environ le quart des organismes débirentiers et gèrent une proportion équivalente des crédirentiers (73 893 sur 377 024).
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 61 -->
 
 <!-- tableau id=p061-t173 pages=61 -->
 | € | 2008 | 2009 | 2010 | 2011 | 2012 |
@@ -1491,7 +1432,6 @@ En conséquence, la Cour avait recommandé de cesser la pratique de la mise en r
 [^55]: 55 Décret du 30 janvier 1970 fixant les modalités d’application des majorations de rentes viagères de la Caisse nationale de prévoyance (CNP), des caisses autonomes mutualistes et des compagnies d’assurance.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ### 2 - La démarche de performance
 
@@ -1518,7 +1458,6 @@ Sans qu’il y ait lieu de noter d’avancées sur le premier point, la Cour con
 Il y aura lieu de s’assurer au cours de l’exercice 2013 que cette évolution s’est effectivement traduite par une amélioration du respect des obligations réglementaires s’imposant à l’Etat.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 63 -->
 
 b) Ne pas annuler de crédits tant qu’un excédent n’est pas constaté
 
@@ -1548,7 +1487,6 @@ Pour ce qui concerne le programme 168 – Majoration de rentes, le suivi des rec
 Pour l’exercice 2012, la Cour ne formule pas de recommandation concernant le programme 168 – Majoration de rentes.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 # Programme 336 – Dotation en capital du MES
 
@@ -1578,7 +1516,6 @@ La loi de finances rectificative du 14 mars 2012 a doté le programme 336 de 16,
 [^56]: 56 Cf. la loi n° 2012-324 du 7 mars 2012 autorisant la ratification du traité instituant le mécanisme européen de stabilité ainsi que la notification en date du 2 avril 2012 de cette ratification au Conseil Européen.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 65 -->
 
 Bien que 16 310 M€ d’autorisations d’engagement aient été affectés au programme 336 dans le cadre de la LFR du 14 mars 2012, seuls 6 523,5 M€ d’autorisations d’engagement ont été effectivement consommées en 2012. L’exécution du programme 336 donne donc lieu au report d’AE de 9 786,5 M€57.
 
@@ -1597,7 +1534,6 @@ Tout d’abord versés du budget général au compte d’affectation spéciale P
 [^57]: 57 Cf. l’arrêté du 28 mars 2013 portant report de crédit (NOR : BUDB1305079A). Selon la documentation budgétaire publiée à l’occasion du dépôt de la loi de règlement pour l’exercice 2012, les autorisations d’engagements non affectées au 31 décembre 2012 seront engagées dans leur totalité en 2013.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ## II - Régularité, performance, soutenabilité
 
@@ -1622,7 +1558,6 @@ Les indicateurs de suivi de la performance du programme 336 – Dotation en capi
 [^58]: 58 Pour les autres comptes d’affectation spéciale, le montant des ressources tirées du budget général est plafonné à 10 % des crédits initiaux.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 67 -->
 
 − le taux de revue positive traduit l’appréciation des évaluateurs quant au respect des conditionnalités des programmes d’assistance. Sa valeur cible est fixée à 100 % ;
 
@@ -1639,7 +1574,6 @@ A fin 2012, les versements opérés par l’ensemble des pays membres du mécani
 Fort de ce capital versé, le mécanisme européen de stabilité a été en mesure de débourser, en décembre 2012, 39,5 Md€ au titre du programme de recapitalisation du secteur bancaire espagnol.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Compte tenu des versements opérés à son capital à fin 2012, le mécanisme européen de stabilité serait en mesure, si son Conseil des Gouverneurs l’estimait nécessaire, de débourser jusqu’à 160,5 Md€ d’assistance financière supplémentaire sans appel de capital complémentaire59. Une fois les cinq tranches de capital versées, la capacité d’intervention total du MES serait encore supérieure, de l’ordre de 500 Md€, soit 460,5 Md€ une fois déduit les crédits mobilisés au profit du secteur bancaire espagnol.
 
@@ -1654,7 +1588,6 @@ Pour l’exercice 2012, la Cour ne formule pas de recommandation en ce qui conce
 [^59]: 59 Le capital appelé ne finance pas directement les prêts aux Etats membres. Investi en titres liquides de haute qualité, sa vocation est de couvrir d’éventuelles pertes, avant le cas échéant un appel au capital appelable par le Conseil des gouverneurs de la zone euro. Ainsi, chaque tranche de capital appelé, d’un montant de 16 Md€, permet au MES de lever jusque 100 Md€ de fonds sur les marchés, compte tenu du ratio minimum de 15 % fixé entre le capital appelé de l’institution et le total de ses émissions obligataires. 60 Pour mémoire, le capital appelable de l’institution est de 620 Md€.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 69 -->
 
 # Programme 339 – Recapitalisation de Dexia
 
@@ -1677,7 +1610,6 @@ Venant financer une opération ponctuelle, le programme 339 n’a pas vocation �
 [^61]: 61 - 2,7 Md€ à fin septembre 2012. 62 Cf. exposé des motifs de la LFR du 29 décembre 2012.
 
 <!-- p. 70 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 70 -->
 
 <!-- tableau id=p070-t191 pages=70 -->
 | €, AE = CP | LFR 29 décembre 2012 | Exécution 2012 | LFI 2013 |
@@ -1707,7 +1639,6 @@ Comme relevé supra, le compte d’affectation spéciale Participations financi�
 Les crédits abrités par le programme 339 – Recapitalisation de Dexia ont donc pu y être transférés en intégralité sans contrevenir au principe de régularité de l’exécution budgétaire, dès lors que la LFR du 29 décembre 2012 avait augmenté à due concurrence le plafond des recettes et des dépenses de ce compte.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 71 -->
 
 Si, d’un point de vue économique, la recapitalisation de Dexia a pu faire débat quant à sa nature patrimoniale ou subventionnelle63, elle apparaît s’analyser, d’un point de vue budgétaire, en tout état de cause comme l’acquisition par l’Etat d’une participation minoritaire au capital d’un groupe privé.
 

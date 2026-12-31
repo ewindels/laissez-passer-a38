@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -160,7 +159,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Administration générale et territoriale de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -185,7 +183,6 @@ L’année 2020 a été marquée, pour le programme 232 « Vie politique, cultu
 Le ministère a également contribué au financement public de la vie politique avec le versement en 2020 aux partis et groupements politiques de l’aide publique prévue par la loi du 11 mars 1988 relative à la transparence financière de la vie politique.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Administration générale et territoriale de l'État Mission 9 -->
 
 ### Le programme 216 « Conduite et pilotage des politiques de l’intérieur »
 
@@ -208,7 +205,6 @@ Enfin, en matière de stratégie immobilière, le ministère poursuit ses effort
 Au ministère de l'Intérieur, des initiatives en matière de calcul de coûts se sont poursuivies dans un objectif de mise en place à terme d'un système de comptabilité analytique. À noter à ce titre en 2020, l'utilisation de l'outil ANAPREF auprès des préfectures.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Administration générale et territoriale de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -263,7 +259,6 @@ Au ministère de l'Intérieur, des initiatives en matière de calcul de coûts s
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Administration générale et territoriale de l'État Mission 11 -->
 
 <!-- tableau id=p011-t161 pages=11 -->
 - **Titre** : Indicateur 4.2 : Ratio d'efficience bureautique (P354)
@@ -309,7 +304,6 @@ Au ministère de l'Intérieur, des initiatives en matière de calcul de coûts s
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Administration générale et territoriale de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -349,7 +343,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Administration générale et territoriale de l'État Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -401,7 +394,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Administration générale et territoriale de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -463,7 +455,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Administration générale et territoriale de l'État Mission 15 -->
 
 <!-- p. 17 -->
 
@@ -474,7 +465,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## ADMINISTRATION TERRITORIALE DE L'ÉTAT
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Administration territoriale de l'État Programme n° 354 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -509,7 +499,6 @@ En matière de délivrance de titres :
 - début 2020, les centres d’expertise de ressources et des titres (CERT) traitant les titres d’identité ont été confrontés à une situation difficile avec des flux record et un délai d’instruction hors cible malgré un niveau d’efficience très élevé. En raison de la crise sanitaire qui a tari le flux entrant et de la mobilisation spontanée des CERT, la situation a pu être assainie pendant la première période de confinement. La reprise timide des flux en été et à l’automne 2020 a permis aux CERT de conserver des délais d’instruction très satisfaisants : les délais d’instruction sont ainsi en deçà des prévisions initiales pour les passeports (5,7 jours) comme pour les cartes nationales d’identité (7,5 jours). En matière de permis de conduire, le délai d’instruction est inférieur à la cible si on considère l’activité de délivrance des titres et d’inscription dans son ensemble (6,5 jours) ;
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 Administration territoriale de l'État BILAN STRATÉGIQUE Programme n° 354 19 -->
 
 - le taux de dossiers de fraude documentaire détectés par les préfectures en 2020 (1,2 ‰) est en légère hausse par rapport au réalisé 2019 (1,1 ‰) et permet dépasser la prévision 2020. Cette augmentation, dans le contexte si particulier de l’État d’urgence sanitaire qui affecte les processus de délivrance des titres, traduit de manière satisfaisante le renforcement des effectifs consacrés au traitement de la fraude.
 
@@ -542,7 +531,6 @@ La baisse des dépenses d’entretien courant du locataire est due au report de 
 L’évaluation des actions d’efficience en gestion est complétée par deux indicateurs synthétiques relatifs aux actions de mutualisation des parcs immobilier et automobile en métropole.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Administration territoriale de l'État Programme n° 354 BILAN STRATÉGIQUE PLR 2020 -->
 
 Pour l’année 2020, le taux synthétique de multi-occupation immobilière s’élève à 38 %. Cet indicateur progresse pour la troisième année consécutive, mais moins qu’attendu, la crise sanitaire a en effet ralenti les opérations de mutualisation immobilière projetées.
 
@@ -583,7 +571,6 @@ INDICATEUR 2.2 Taux de dossiers de fraude documentaire détectés par les centre
 ### INDICATEUR 4.6 Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre du programme 333
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -640,7 +627,6 @@ Cet indicateur est renseigné annuellement.
 Le résultat de l’indicateur correspond à la moyenne pondérée des valeurs départementales.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -683,7 +669,6 @@ Mode de calcul  : cet indicateur permet de mesurer la performance imputable aux
 - le troisième sous-indicateur mesure le délai moyen d’instruction des permis de conduire.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 23 -->
 
 Les deux premiers sous-indicateurs permettent de mesurer le délai de traitement d’une demande de titre d’identité imputable aux CERT (délai courant de la réception de la demande par les CERT jusqu’à la validation ou le rejet de la demande). Ils excluent les délais non imputables aux CERT (délai de rendez-vous auprès de la mairie, délai de fabrication, délai d’acheminement). De la même façon, le sous-indicateur relatif aux demandes de permis de conduire ne comprend pas la fabrication et l’acheminement du titre.
 
@@ -726,7 +711,6 @@ Le délai moyen d’instruction d’une demande de passeport biométrique est de
 En raison de la crise sanitaire et de la reprise timide des flux en été et à l’automne 2020, on note une chute de la demande de passeports de 43,3 % en 2020 par rapport à l’année 2019. Il reste également un volume de 24,6 % de CNI non demandées en 2020 qui sont susceptibles de réalimenter les flux (de manière subite ou lissée) au second semestre 2021 ou en 2022 par « effet de rattrapage », en fonction de l’évolution du contexte sanitaire. La forte baisse des flux comme la mobilisation des CERT a permis de maintenir des délais d’instruction très bas à compter du printemps 2020.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Toutefois, la possible augmentation de la demande, conjuguée à un potentiel effet d’attractivité de la nouvelle CNI devant être déployée d’ici août 2021, constitue un élément de vigilance.
 
@@ -776,7 +760,6 @@ Les résultats nationaux de ces deux sous-indicateurs correspondent à la moyenn
 Ces deux sous-indicateurs sont renseignés semestriellement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 25 -->
 
 ### INDICATEUR 3.2 – Taux d'actes transmis via le système d'information @CTES
 
@@ -819,7 +802,6 @@ Après une amélioration substantielle du taux de contrôle des actes budgétair
 Le taux de contrôle constaté pour l’exercice 2020, établi à 56,6 %, exprime une baisse plus marquée, qui intervient dans le contexte de crise sanitaire qui a caractérisé l’année 2020. Malgré tout, au regard des taux de contrôle par préfecture, on observe qu’une partie d’entre elles sont parvenues à conserver des résultats relativement stables.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 La combinaison de facteurs conjoncturels explique cet infléchissement du niveau constaté en 2020. Ainsi, alors que certains bureaux en charge du contrôle budgétaire pouvaient connaître une phase de réorganisation, exerçant une pression de fait sur les conditions d’exercice du contrôle budgétaire, s’est ajouté le contexte de la crise sanitaire qui a obligé à adapter le mode de fonctionnement des services en fonction des contraintes matérielles et des impératifs réglementaires à leur charge. Dans ce contexte, des priorités ont été établies, comme par exemple le contrôle des délibérations fiscales, qui ont pu influer sur l’exercice du contrôle budgétaire par ces services au regard des performances des années antérieures.
 
@@ -858,7 +840,6 @@ Périmètre pris en compte : la métropole et l’outre-mer. La préfecture de 
 Cet indicateur est calculé au niveau de l’administration centrale (par la DMAT).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 27 -->
 
 ### INDICATEUR mission 4.2 – Ratio d'efficience bureautique
 
@@ -915,7 +896,6 @@ Modalités de calcul :
 - dénominateur : nombre d’ETPT (équivalent temps plein travaillé) de l'ensemble des services relevant du périmètre du programme 354 au 31 décembre 2020 (préfectures et sous-préfectures, hauts commissariats en Outre-Mer, DDI, directions et délégations régionales et SGAR).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR mission 4.4 – Optimisation de l'occupation de l'immobilier de bureau
 
@@ -983,7 +963,6 @@ Mode de calcul : les résultats sont obtenus à partir du quotient suivant :
 - dénominateur : nombre total de points de l'ensemble des sites pondérés suivant la grille de pondération définie.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 29 -->
 
 ### INDICATEUR mission 4.6 – Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre du programme 333
 
@@ -1026,7 +1005,6 @@ L’exécution 2020 révèle un ratio d’efficience bureautique supérieur à l
 Pour l’année 2020, les dépenses de fonctionnement courant par agent s’élèvent à 2 979€, soit 368€ de moins que pour l’année précédente (-12,35 %). Aussi, le montant 2020 est inférieur de -4,8 % par rapport à la cible initiale. Cette baisse du coût de fonctionnement courant par agent s’explique par l’impact de la crise sanitaire qui a, d’une part, induit une importante sous-consommation de certains postes de dépenses (transport de bien et de personnes, action sociale, formations et concours, automobile, affranchissement) et, d’autre part, une surconsommation d’autres postes de dépenses (informatique, PNI) du fait du développement du télétravail.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### Indicateur 4.4 : optimisation de l’immobilier de bureau
 
@@ -1061,7 +1039,6 @@ L'objectif de cet indicateur est de piloter la mutualisation des flottes automob
 Le ratio de mutualisation des véhicules est étroitement lié au nombre de sites multi-occupés, la proximité géographique des services étant un préalable à la mise en commun des parcs automobiles. L'évolution du taux de mutualisation est également conditionnée par la mise à disposition progressive d'outils de gestion communs par la direction des achats de l'État (DAE), en matière de gestion de flotte ou de solutions d'autopartage.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration territoriale de l'État Programme n° 354 31 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1116,7 +1093,6 @@ Le ratio de mutualisation des véhicules est étroitement lié au nombre de site
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Administration territoriale de l'État Programme n° 354 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1163,7 +1139,6 @@ Le ratio de mutualisation des véhicules est étroitement lié au nombre de site
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration territoriale de l'État Programme n° 354 33 -->
 
 <!-- tableau id=p033-t152 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1206,7 +1181,6 @@ Le ratio de mutualisation des véhicules est étroitement lié au nombre de site
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Administration territoriale de l'État Programme n° 354 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1255,7 +1229,6 @@ Le ratio de mutualisation des véhicules est étroitement lié au nombre de site
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration territoriale de l'État Programme n° 354 35 -->
 
 <!-- tableau id=p035-t136 pages=35 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -1304,7 +1277,6 @@ Le ratio de mutualisation des véhicules est étroitement lié au nombre de site
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Administration territoriale de l'État Programme n° 354 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p036-t136 pages=36 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1315,7 +1287,6 @@ Le ratio de mutualisation des véhicules est étroitement lié au nombre de site
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1356,7 +1327,6 @@ Par ailleurs, les fonctions de management, de pilotage y compris les fonctions d
 L'objectif est de donner une visibilité plus précise et plus claire sur les effectifs réalisant les activités opérationnelles notamment en matière de réglementation générale, garantie de l’identité et de la nationalité et délivrance des titres.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p038-t136 pages=38 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1403,7 +1373,6 @@ Les ressources complémentaires ouvertes en cours de gestion ont été les suiva
 - +3 049 750 € dont 2 186 061 € HCAS et 863 689 € CAS par décret de transfert du 26 novembre 2020, au titre des délégués préfet pour le second semestre.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 39 -->
 
 Les ressources du programme ont été minorées des montants suivants :
 
@@ -1448,7 +1417,6 @@ Les crédits de titre 2 du programme ont été abondés de crédits du fonds de 
 Le ministère de l'Intérieur n'exerce plus le rôle d'autorité nationale pour la gestion des programmes FEDER 2014-2020, à l'exception des territoires de Mayotte et de Saint-Martin Saint-Barthélemy.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Toutefois, jusqu'en 2022-2023, le ministère de l’Intérieur continue de procéder aux délégations et remboursements de crédits européens d'assistance technique dans quelques situations spécifiques. Dans ce cadre, 4,94 M€ sont ainsi demeurés sans emplois en 2020 et seront reportés en 2021.
 
@@ -1525,7 +1493,6 @@ La consommation de ces ressources issues des différents fonds est répartie de 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 41 -->
 
 Les crédits non consommés, pour l’essentiel des fonds de concours, ont fait l’objet d’une demande de reports.
 
@@ -1561,7 +1528,6 @@ Dans le cadre du schéma de fin de gestion, un dégel partiel de la réserve de 
 Le solde de la réserve de précaution a été annulé par la LFR du 30 novembre 2020.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1615,7 +1581,6 @@ Le plafond d'emplois a connu en gestion différents mouvements représentant un 
 - transferts sortants au bénéfice des différents ministères de l'administration territoriale de l’État de -1 803 ETPT au titre du rétrotransfert des emplois des SGC dans le cadre du report de la réforme au 1er janvier 2021.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 43 -->
 
 Des corrections techniques, à hauteur de 19 ETPT, ont enfin été appliquées pour tenir compte de l'impact en ETPT des flux d'effectifs non comptabilisés dans l'évolution des emplois à périmètre constant.
 
@@ -1656,7 +1621,6 @@ Il en résulte un schéma d'emplois de -436 ETP, réalisé par le programme au 
 - pour la catégorie des emplois techniques, la réalisation est de -126 ETP pour une cible de -151 ETP prévus initialement, conséquence de la crise sanitaire et des besoins nouveaux qu’elle aura fait naître, notamment sur les fonctions supports logistiques et informatiques, ainsi que la préparation de la mise en œuvre des SGC départementaux.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1705,7 +1669,6 @@ Les services départementaux qui regroupent les effectifs des préfectures, sous
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 45 -->
 
 Pour cette première année d'exécution du programme 354 « Administration territoriale de l'État » né de la fusion du programme 307 et du programme 333, les emplois se sont répartis entre cinq actions du programme au lieu de quatre antérieurement. Le suivi des emplois par actions découle de l'outil de comptabilité analytique des préfectures (ANAPREF).
 
@@ -1732,7 +1695,6 @@ Les apprentis exercent des missions administratives (76 %) ou techniques (24 %
 Les indicateurs de gestion des ressources humaines sont portés par le programme 216 « Conduite et pilotage des politiques de l'intérieur » (volet performance).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p046-t136 pages=46 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1800,7 +1762,6 @@ La consommation des crédits sur la catégorie 23 - dépenses de personnels des 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 47 -->
 
 Dans la catégorie « Débasage de dépenses au profil atypique », la ligne « Autres » (-3,7 M€) correspond principalement aux retraitements réalisés au titre :
 
@@ -1841,7 +1802,6 @@ Enfin, la ligne « Autres variations »  comprend notamment :
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les coûts moyens d'entrée et de sortie ont été retraités des flux de contractuels infra-annuels pour les personnels administratifs et techniques.
 
@@ -1872,7 +1832,6 @@ Cette disparité s'explique par la diversité de corps et de grades de cette cat
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 49 -->
 
 L'exécution des mesures catégorielles s'élève à 5,9 M€ hors CAS pour une prévision initiale de 5 M€ au PAP pour 2020 :
 
@@ -1915,7 +1874,6 @@ Les crédits d'action sociale concernent :
 La crise sanitaire a fortement pesé sur le déploiement de l'harmonisation des subventions versées au titre de la restauration collective et de l'expérimentation de dispositifs de médecine de prévention, ce qui explique une sous-exécution importante par rapport aux prévisions.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1962,7 +1920,6 @@ L’application COMEDEC, plate-forme informatique d’échanges de données d’
 Jusqu’en 2016, les dépenses COMEDEC étaient globalisées avec les autres télé-services tels que les timbres fiscaux dématérialisés pour un total de 14,8 M€ en AE et 13,9 M€ en CP. À partir de 2017, la comptabilisation des opérations par centres de responsabilité budgétaire permet d’isoler les dépenses liées à ce projet.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 51 -->
 
 Les exercices de 2018 à 2021 intègrent :
 
@@ -1999,7 +1956,6 @@ La volumétrie des demandes réalisées par les notaires a suivi une courbe de p
 Ces recettes permettent notamment le versement de l’aide aux communes, soit 3,2 M€ en 2020, prévu par le décret du 6 mai 2017 relatif à l’État civil.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p052-t157 pages=52 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2040,7 +1996,6 @@ Le montant des CP nécessaires aux engagements restant à couvrir au 31 décembr
 Le montant des CP nécessaires après 2021 (inclus) pour couvrir les engagements non couverts au 31 décembre 2020 s’élève à 380,1 M€.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 53 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2088,7 +2043,6 @@ Les éléments de la dépense par nature sur l’action 01 du titre 2 se décomp
 - enfin, les dépenses sur les prestations sociales et allocations diverses s’élèvent à 1,18 M€, avec un écart de 6 % également par rapport à la prévision LFI (1,26 M€).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 L'écart constaté entre la prévision LFI et l'exécution s’explique par le recrutement de personnels contractuels pour combler les retards constatés dans le recrutement de personnels titulaires. La crise sanitaire a conduit à des modifications dans les procédures de recrutement (report de certains concours, campagne de mobilité remplacée par le recrutement au fil de l’eau).
 
@@ -2140,7 +2094,6 @@ Par ailleurs, l’action 02 bénéficie de fonds de concours et d’attributions
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 55 -->
 
 #### Titre 2
 
@@ -2173,7 +2126,6 @@ L'écart entre les prévisions en LFI et la consommation du titre 3 correspond �
 L'action 02 ne supporte pas de dépenses d’investissement (titre 5). Les montants correspondent à des erreurs d'imputation.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -2217,7 +2169,6 @@ Les éléments de la dépense par nature sur l’action 03 du titre 2 se décomp
 - enfin, la consommation des prestations sociales et allocations diverses s’élève à 0,96 M€, soit un montant supérieur de 12 % (0,10 M€) par rapport aux prévisions en LFI (0,86 M€).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 57 -->
 
 ### ACTION
 
@@ -2263,7 +2214,6 @@ Les éléments de la dépense par nature sur l’action 04 du titre 2 se décomp
 L’écart constaté entre la prévision LFI et la réalisation s’explique en partie par le regroupement de l’ensemble des emplois des hauts fonctionnaires dont les missions sont dédiées au management stratégique. Par ailleurs, l'écart trouve également sa source dans les besoins importants en matière de coordination des politiques publiques en 2020 en raison de la crise sanitaire et des enjeux de relance de l'activité. Enfin, les effectifs des emplois DATE, issus de l’ancien programme 333, viennent également augmenter le nombre des emplois sur l’action 04 du nouveau programme 354.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -2309,7 +2259,6 @@ Les crédits hors-titre 2 de l'action 05 votés en LFI (incluant le niveau prév
 - 2 325 600 € vers le programme 112 « Impulsion et coordination de la politique d'aménagement du territoire », destinés au financement de la contribution du ministère de l’intérieur au fonctionnement des Espaces France Services ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 59 -->
 
 - 180 318 € vers le programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables », destinés au financement d’outils collaboratifs (92 996 €) et de l’application Jitsi permettant l’organisation de réunions à distance (87 322 €) ;
 
@@ -2359,7 +2308,6 @@ Au regard des crédits ouverts et disponibles, la consommation des crédits de l
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Titre 2
 
@@ -2441,7 +2389,6 @@ Animation de réseaux 84 % erreurs d'imputation -
 TOTAL 2 %
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 61 -->
 
 L’exécution 2020 est fortement marquée par la crise sanitaire de la Covid-19. Ainsi, certaines dépenses affichent une importante sous-consommation (transport de bien et de personnes, action sociale, formations et concours, automobile, affranchissement) alors que d’autres sont en fortes hausses (fonctionnement courant autres, informatique, etc.). Les confinements successifs expliquent cette consommation assez singulière.
 
@@ -2482,7 +2429,6 @@ Par rapport à la LFI pour 2020, les crédits consommés au titre de l’action 
 L'action 06 « Dépenses immobilières de l’administration territoriale » ne porte aucun emploi ni dépense de masse salariale.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 #### Hors-titre 2
 
@@ -2525,7 +2471,6 @@ Les ressources ainsi dégagées en gestion ont contribué à financer les surco�
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 63 -->
 
 Les crédits de l’action 06 couvrent deux grands types de postes :
 
@@ -2574,7 +2519,6 @@ Le programme 354 a également été mobilisé en complément, et selon les marge
 Une mesure pluriannuelle de 7,6 M€ a été proposée à ce titre, dont 2,5 M€ votés en 2020.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En mai 2020, les besoins de sécurisation du réseau préfectoral ont été actualisés à 10,5 M€, dont 6,6 M€ considérés comme prioritaires. Pour cette première année du triennal, et selon les marges induites par la crise sanitaire sur le programme national d’équipement des préfectures, le responsable du programme 354 a souhaité étendre en gestion les 2,5 M€ programmés, et financer 3,5 M€, soit 53 % des projets prioritaires listés par les préfets.
 
@@ -2611,7 +2555,6 @@ Les crédits de l’occupant de l’action 06 ont été consommés pour 227,63 
 Le tableau ci-dessous détaille l’évolution des dépenses de fonctionnement immobilières par activité :
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 65 -->
 
 Les dépenses sont dans l'ensemble inférieures à la programmation initiale de 18,7 % en AE et de 3,2 % en CP.
 
@@ -2638,7 +2581,6 @@ Le programme a également pour objet de porter certaines dépenses immobilières
 Les crédits du propriétaire de l’action 6 ont été consommés pour 47,60 M€ d’AE et 43,34 M€ de CP, soit 18 % des crédits affectés à cette action. Il s’agit principalement de dépenses de titre 5.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le tableau ci-dessous détaille l’évolution des crédits du propriétaire par nature de dépense :
 
@@ -2675,7 +2617,6 @@ Dans ce cadre, et par grande thématique d’investissement, les principales op�
 - la remise aux normes de bâtiments, incluant les mises aux normes électriques, notamment à Marseille, Strasbourg, Orléans, Amiens, Lille, Toulouse, Rouen.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 67 -->
 
 - Travaux structurants :
 
@@ -2710,7 +2651,6 @@ La ressource hors PNE est supérieure au seul EMIR. En 2020, la programmation in
 Déconcentrée sous gestion au niveau des SGAR, cette enveloppe d'investissement est valorisée en début de gestion à 9,3 M€. Elle se retrouve en exécution notamment dans les activités « Travaux courant du propriétaire » (services administratifs et résidences) ainsi que « Mises aux normes et accessibilité des services » (services administratifs et résidences).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -2754,7 +2694,6 @@ L’année 2020 présente, au regard des prévisions budgétaires, une sous-exé
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 69 -->
 
 <!-- tableau id=p069-t136 pages=69 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2784,7 +2723,6 @@ Au 31 décembre 2020, l’effectif de l’ANTS en ETPT s’est établi à 134 ET
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Administration territoriale de l'État Programme n° 354 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -2817,7 +2755,6 @@ Ce faisant, le CCC a pu limiter la dégradation de la qualité de service (baiss
 Les efforts déployés pour maintenir la qualité de service ont été salués, pour la deuxième année consécutive, par l’élection du CCC en tant que service client de l’année, dans la catégorie services publics.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 Administration territoriale de l'État OPÉRATEURS Programme n° 354 71 -->
 
 ### II – ACTIVITÉS DE L’ANTS EN 2020
 
@@ -2855,7 +2792,6 @@ Autres activités de l’Agence : l’ANTS a poursuivi ses partenariats pour dé
 COMEDEC : la crise sanitaire s’est traduite par une baisse de la volumétrie des échanges au printemps (-20  % pour les consultations par les notaires, -71 % pour les vérifications d’État-civil liées aux demandes de titres d’identité. L’activité s’est ensuite très sensiblement redressée par la suite, aboutissant à une hausse globale sensible pour l’ensemble de l’année 2020 par rapport à 2019 : 7,49 millions de consultations par les notaires (+16 %) et 2,28 millions de vérifications liées aux demandes de titres d’identité. Le raccordement des communes a repris en fin d’année  : 1272 communes ont été raccordées en 2020.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Administration territoriale de l'État Programme n° 354 OPÉRATEURS PLR 2020 -->
 
 DOC’VERIF : le développement de l’utilisation de cet outil de lutte contre la fraude documentaire et l’usurpation d’identité par le contrôle de la validité des titres se poursuit. Après le Cercle 1 (forces de l’ordre) ouvert en 2016, les résultats du pilote (2019 – 2020), ont démontré l’intérêt de partenaires publics et privés du Cercle 2 (administrations et entreprises). Pôle Emploi et le Conseil National des Greffes des Tribunaux de Commerce sont les premiers organismes à avoir validé la phase d’expérimentation. Les Caisses Nationales d’Assurance Maladie, d’Assurance Vieillesse et des Allocations Familiales ont rejoint l’expérimentation fin 2020 et passeront progressivement en généralisation en 2021.
 
@@ -2896,7 +2832,6 @@ Le COP 2021-2023 a été élaboré et a été approuvé par le conseil d’admin
 - de la qualité comptable : l’ANTS a déployé un dispositif de contrôle interne et s’emploie à le renforcer graduellement.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 Administration territoriale de l'État OPÉRATEURS Programme n° 354 73 -->
 
 <!-- tableau id=p073-t150 pages=73 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2926,7 +2861,6 @@ Par ailleurs, le projet interministériel de l‘Identité numérique régalienn
 Les crédits sont mis en place au fur et à mesure, soit au ministère de l’intérieur, soit à l’ANTS s’agissant des marchés de réalisation du système de gestion de l’identité numérique. A ce titre, l’agence a reçu fin 2020 une dotation de 9,6 M€ en AE et 1,25 M€ en CP.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Administration territoriale de l'État Programme n° 354 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -2978,7 +2912,6 @@ Le résultat patrimonial (excédent de 6,9 M€) permet de conforter les fonds 
 Les produits ont suivi une évolution contrastée : maintien du niveau des taxes affectées malgré la baisse sensible de la demande de titres due à la crise sanitaire, sous l’effet du plafonnement des ressources affectées  ; baisse significative de la redevance d’acheminement, non plafonnée, pour les raisons précitées ; hausse sensible des recettes propres liées à la plate-forme COMEDEC, correspondant à l’accroissement significatif de la consultation de celle-ci par les communes et les notaires.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2020 Administration territoriale de l'État OPÉRATEURS Programme n° 354 75 -->
 
 Le report de l’exécution d’une partie des dépenses de l’agence, notamment lié à la crise sanitaire, a généré un excédent budgétaire, alors qu’un déficit était prévu. Il en résulte une augmentation de la trésorerie fin 2020 de 12,2  M€ par rapport à celle de fin 2019. Parallèlement, les restes à payer connaissent une hausse substantielle, à 98,5  M€ fin 2020. Cela est dû à la fois au décalage de l’exécution budgétaire et à l’engagement par avance des dépenses concernant les cartes nationales d’identité électroniques (pour la période 2020-2022).
 
@@ -3023,7 +2956,6 @@ Par ailleurs, malgré le contexte peu favorable de la crise sanitaire et avec un
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Administration territoriale de l'État Programme n° 354 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p076-t163 pages=76 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3085,7 +3017,6 @@ Par ailleurs, malgré le contexte peu favorable de la crise sanitaire et avec un
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 Administration territoriale de l'État OPÉRATEURS Programme n° 354 77 -->
 
 <!-- tableau id=p077-t128 pages=77 -->
 - **Unité** : (en milliers d'euros)
@@ -3133,7 +3064,6 @@ Cela devrait conduire à ramener la trésorerie fin 2021 vers un solde plus proc
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Administration territoriale de l'État Programme n° 354 OPÉRATEURS PLR 2020 -->
 
 En loi de finances initiale pour 2019, l’ANTS avait obtenu pour mémoire un schéma d’emplois de +8 équivalents temps plein (ETP), portant son plafond d'emplois à 137 ETPT afin de permettre à l’agence de réaliser pleinement les missions qui lui ont été confiées en conséquence du PPNG. L’ANTS a ainsi pu revitaliser la direction du digital et des technologies et renforcer l’accompagnement managérial de l’agence, notamment pour soutenir la montée en puissance de la fonction d'accueil des usagers, en mettant en place le repyramidage des postes, avec la suppression de postes à moindre valeur ajoutée, et la réinternalisation de certaines fonctions à haute valeur stratégique.
 
@@ -3148,7 +3078,6 @@ Dans le cadre des efforts de rationalisation demandés aux opérateurs de l’É
 ## VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Vie politique cultuelle et associative Programme n° 232 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3179,7 +3108,6 @@ Dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle, le ministère
 ### INDICATEUR 1.1 Coût moyen de l'élection par électeur inscrit sur les listes électorales
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Vie politique cultuelle et associative Programme n° 232 81 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3228,7 +3156,6 @@ Le coût par électeur présenté dans ce document est prévisionnel pour les sc
 ·un changement de mode de scrutin peut provoquer une augmentation ou une diminution mécanique du coût.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Vie politique cultuelle et associative Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3237,7 +3164,6 @@ Les élections municipales ayant eu lieu le 15 mars et le 28 juin 2020 et les é
 Le coût définitif de ces scrutins ne sera donc connu qu'en 2021.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Vie politique cultuelle et associative Programme n° 232 83 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -3284,7 +3210,6 @@ Le coût définitif de ces scrutins ne sera donc connu qu'en 2021.
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Vie politique cultuelle et associative Programme n° 232 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3323,7 +3248,6 @@ Le coût définitif de ces scrutins ne sera donc connu qu'en 2021.
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Vie politique cultuelle et associative Programme n° 232 85 -->
 
 <!-- tableau id=p085-t226 pages=85 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3364,7 +3288,6 @@ Le coût définitif de ces scrutins ne sera donc connu qu'en 2021.
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Vie politique cultuelle et associative Programme n° 232 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p086-t136 pages=86 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -3412,7 +3335,6 @@ Le coût définitif de ces scrutins ne sera donc connu qu'en 2021.
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 87 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3455,7 +3377,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 Dans le cadre du vote de la loi de finances pour 2020, les crédits du programme 232 «  Vie politique, cultuelle et associative » ont été minorés par amendement de 1,03 M€ en hors titre 2.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -3497,7 +3418,6 @@ Le programme « Vie politique, cultuelle et associative » a fait l'objet d'un
 La réserve de précaution en hors titre 2 a fait l'objet d'un dégel de 8 607 581 € en AE et CP, soit l'intégralité de son montant en crédits de paiement.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 89 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -3543,7 +3463,6 @@ En 2020, le programme 232 « Vie politique, cultuelle et associative » comporta
 La consommation du plafond, en hausse par rapport à 2019, est liée à l'actualité électorale de l'année 2020. Cette évolution n'est pas prise en compte au titre du schéma d'emplois, ce qui explique son traitement en correction technique.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3581,7 +3500,6 @@ Le recrutement des renforts temporaires a été décalé au second semestre 2020
 Par ailleurs, le respect de la distanciation physique et des mesures sanitaires sur le lieu de travail ont conduit à limiter le nombre d’agents présents sur site et donc les recrutements.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 91 -->
 
 <!-- tableau id=p091-t136 pages=91 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -3639,7 +3557,6 @@ Par ailleurs, le respect de la distanciation physique et des mesures sanitaires 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le montant des crédits du programme 232 « Vie politique, cultuelle et associative » dépend principalement du calendrier électoral. En 2020, ce dernier a été marqué par les élections municipales et métropolitaines de Lyon, les élections sénatoriales, sept élections législatives partielles, et la deuxième consultation sur l'accession de la Nouvelle-Calédonie à la pleine souveraineté.
 
@@ -3663,7 +3580,6 @@ Ainsi, le niveau de consommation des crédits de titre 2 s'explique par :
 Les dépenses d’action sociale du programme 232 concernent l’action 03 « Commission nationale des comptes de campagne et des financements politiques ». 60 991 € ont ainsi été consommés au profit de l’ensemble des agents permanents et non permanents de la CNCCFP.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 93 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3700,7 +3616,6 @@ Les dépenses d’action sociale du programme 232 concernent l’action 03 « C
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le montant des restes à payer constaté au terme de l’exercice 2020 sur le programme 232 « Vie politique, cultuelle et associative » s’élève à 22,2 M€ contre 11,2 M€ en 2019 et 10,2 M€ en 2018.
 
@@ -3713,7 +3628,6 @@ L’exercice 2020 a été marqué par l’organisation des élections municipale
 Au regard de la typologie et du montant du reste à payer du programme, celui-ci est généralement payé en année N+1.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 95 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3747,7 +3661,6 @@ L'action 01 porte également l'indemnité en titre 2 et les dépenses de fonctio
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -3796,7 +3709,6 @@ Les crédits de personnel consommés en 2020 s'élèvent à 5,7 M€. La sous-c
 Les paiements réalisés sur la gestion 2020 ont concerné les élections municipales et métropolitaines de Lyon (104,8 M€ en AE et 103,7 M€ en CP), les élections sénatoriales (0,6 M€ en AE et en CP), les élections partielles (2,4 M€ en AE et 2,1 M€ en CP), mais également la deuxième consultation sur l'accession de la Nouvelle-Calédonie à la pleine souveraineté qui s’est déroulée le 4 octobre (1,9 M€ en AE et 1,5 M€ en CP).
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 97 -->
 
 À cela s’ajoute l’ensemble des dépenses communes afférentes à toutes les élections dont principalement l’achat de matériel électoral (6,4 M€ en AE et 2,9 M€ en CP), ainsi que le surcoût lié à la Covid-19, qui a justifié l’ouverture en LFR de 14,7 M€.
 
@@ -3848,7 +3760,6 @@ Le reste des dépenses a été consacré à la mission de contrôle de la commis
 - 0,5 M€ au règlement des dépenses liées à la confection et à l’acheminement des comptes de campagne.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -3898,7 +3809,6 @@ Les crédits d’investissement imputés sur cette action sont destinés à fina
 Le montant reste inchangé par rapport à 2019 et s'élève à 1,2 M€ en AE et CP.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 99 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -3928,7 +3838,6 @@ Le montant reste inchangé par rapport à 2019 et s'élève à 1,2 M€ en AE e
 ## CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques de l'intérieur Programme n° 216 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3963,7 +3872,6 @@ La DLPAJ a également finalisé le développement et le déploiement du module �
 Par ailleurs, l’activité des sept pôles d’appui juridique spécialisés (trois pôles en matière de contentieux des polices administratives, deux pôles en matière de refus de concours et de responsabilité de l’État et deux pôles en matière de contentieux statutaire) consistant à fournir des analyses et des conseils à la demande des préfectures et des SGAMI, continue de progresser considérablement en 2020.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur BILAN STRATÉGIQUE Programme n° 216 103 -->
 
 Enfin, le nouveau service d’assurance automobile du ministère de l’Intérieur (SAAMI), service à compétence nationale rattaché à la DLPAJ, a été créé par arrêté du 4 septembre 2020. Ce service, dédié au traitement des dossiers d’accidents de la circulation, exerce à présent des compétences auparavant dispersées entre la DLPAJ et les SGAMI. Cette nouvelle structure permet une gestion professionnalisée, uniformisée et économe de ces dossiers (notamment par la maîtrise de la dépense sur le programme 216 et l’augmentation des recettes sur les programmes 152 et 176).
 
@@ -3996,7 +3904,6 @@ La politique des achats du ministère s’inscrit dans le cadre interministérie
 Au plan méthodologique, pour définir annuellement ses objectifs, le SAILMI a retenu le principe de la feuille de route. Ainsi, pour 2020, le service s’était fixé comme objectif de satisfaire les besoins de la totalité des services du ministère, d’être réactif, d’acheter aux meilleures conditions économiques et d’harmoniser les activités achat et logistique au plan national. Ces objectifs 2020 ont été déclinés en actions qui consistent, pour la première année de plein exercice, à développer des stratégies partagées (pilotage de la performance) : innover ; profiter de l’agilité des textes ; accélérer et simplifier le processus d’approvisionnement ; mettre en place un dispositif de prévention des crises ; professionnaliser l’ensemble de la chaîne logistique ; s’assurer de la qualité du service rendu. Par ailleurs, une évolution du processus de demande d’avis au responsable ministériel des achats permettra d’intégrer les orientations en lien avec les stratégies par les acheteurs famille du SAILMI ; d’orienter les services pour mieux anticiper les procédures de passation de marchés et intégrer les objectifs de performance achat.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques de l'intérieur Programme n° 216 BILAN STRATÉGIQUE PLR 2020 -->
 
 Pour l’année 2020, le service poursuit ses efforts pour optimiser la fonction achat grâce notamment à la mise en place des dialogues de gestion avec ses directions et services clients. L’animation des différents réseaux achat en local ainsi que son articulation avec les acteurs nationaux interministériels ou ministériels en administration centrale a été également optimisée avec de nouveaux outils d’accès aux informations relatives aux achats (nouvel intranet achat et contrathèque).
 
@@ -4023,7 +3930,6 @@ Le programme 216 finance les différents champs de l’action sociale suivants 
 En ce qui concerne la formation 2020, l’activité de la sous-direction du recrutement et de la formation (SDRF) a été très fortement affectée par la crise sanitaire. La SDRF a dû redéfinir ses priorités de formations, et celles maintenues ont été les formations statutaires, les formations à la prise de poste et celles à destination des hauts fonctionnaires. Cela a concerné notamment les formations initiales des attachés, des ingénieurs des services techniques, le cursus initial et supérieur des ingénieurs SIC, les formations de hauts fonctionnaires. Par ailleurs, les autres priorités de formations réalisées ont été l’accompagnement de la mise en place du SAILMI avec la formation «  accompagnement managérial », les formations management, le cursus achat - immobilier.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur BILAN STRATÉGIQUE Programme n° 216 105 -->
 
 Concernant le recrutement, une trentaine de concours et examens professionnels ont été organisés avec l’ouverture de deux nouveaux recrutements (contrôleur des services techniques de classe normale et de classe supérieure).
 
@@ -4047,7 +3953,6 @@ Comme les années antérieures, le ministère poursuit ses efforts de rationalis
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4101,7 +4006,6 @@ Précisions méthodologiques
 Chaque agent du ministère de l’Intérieur peut bénéficier de la protection fonctionnelle prévue par la loi du 13 juillet 1983 portant droits et obligations des fonctionnaires. Il est donc nécessaire de calculer le coût de la protection rapporté à chaque agent du ministère de l’Intérieur. Ce coût intègre à la fois les frais d’avocats, le coût des agents chargés du traitement de ces dossiers, principalement supporté par le programme 176 (ce qui n’est plus le cas depuis le 1er janvier 2020 compte tenu du transfert d'ETP opéré du programme 176 au programme 216 s'agissant des agents administratifs affectés dans les SGAMI hors Préfecture de police) ainsi que les éventuelles autres indemnisations (demande directe du fonctionnaire, remboursement au FGTI lorsque le fonctionnaire est indemnisé par celui-ci.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 107 -->
 
 \2. Coût moyen d’un litige au contentieux des étrangers
 
@@ -4152,7 +4056,6 @@ Le taux de réussite est en hausse en 2020 (+1,48 points par rapport à 2019).
 Par ailleurs, l’activité des sept pôles d’appui juridique mis en place à partir de 2017 spécialisés en droit des polices administratives et de la sécurité routière (trois pôles), en matière de refus de concours de la force publique et responsabilité de l’État (trois pôles) et en contentieux statutaire (deux pôles) contribue, d’une part, à une meilleure prévention du contentieux par les conseils qui sont prodigués aux préfectures et aux SGAMI et, d’autre part, à une identification, en amont, des contentieux à fort enjeu financier ainsi qu’à une défense renforcée. De fait, le volume de contentieux est en légère diminution.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### 1.2 Coût moyen de la fonction juridique du ministère de l’Intérieur
 
@@ -4191,7 +4094,6 @@ Ceci s’explique notamment par une baisse des dépenses (-22 %) par rapport à
 Le coût moyen du refus de concours de la force publique diminue très légèrement passant de 2  763,75€ en 2019 à 2 719,51€ en 2020. Les dépenses en matière de refus de concours ont augmenté (+11  %) ainsi que le nombre de refus de concours (+8 %).
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 109 -->
 
 Cette baisse qui concerne le premier poste de la dépense contentieuse est le fruit d’actions concrètes visant d’une part à harmoniser et rationaliser l’octroi du concours de la force publique permettant de limiter les périodes correspondant à des refus de concours et d‘autre part à harmoniser le processus d’indemnisation en matière de refus de concours de la force publique en veillant à limiter strictement le montant de ces indemnisations.
 
@@ -4246,7 +4148,6 @@ Mode de calcul : total des bénéficiaires de l'obligation d'emploi de 6 %rému
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Commentaires techniques
 
@@ -4313,7 +4214,6 @@ Les programmes concernés sont : programmes 216, 307, 176, 152 et 161 auquel s�
 * Les restitutions disponibles ne permettent pas de réaliser une sélection fine des données à analyser en ce qui concerne les postes de travail, notamment ceux, majoritaires, relevant de l’opérationnel dont une forte proportion des agents ont une activité de voie publique
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 111 -->
 
 ##### 2.3.4 Ratio entretien lourd / SUB
 
@@ -4364,7 +4264,6 @@ Les formations principalement organisées en 2020 sont :
 - en ce qui concerne les personnels techniques, le cursus de formation des ingénieurs SIC, les formations prise de poste pour les assistants locaux et les responsables de la sécurité des systèmes d’information, les formations dédiées aux ingénieurs et contrôleurs des services techniques, aux assistants et conseillers de prévention, et aux assistants de service social ;
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 - en ce qui concerne les hauts fonctionnaires, les CSET, la prise de poste des préfets, des directeurs de cabinet, sous-préfets d’arrondissement, des administrateurs civils et des secrétaires généraux de préfecture.
 
@@ -4409,7 +4308,6 @@ Lors de la déclaration 2020 du ministère de l’intérieur transmise au FIPHFP
 La cible pour le PAP 2020, qui était fixée à 8 %, a été ramenée à 6,02 % car le FIPHFP n’a pas retenu la proposition de modification de l’assiette de calcul consistant à retirer les effectifs des policiers actifs dans le calcul du taux d’emploi légal de BOE à l’instar de ce qui est fait pour la gendarmerie. Pour rappel en retirant ces personnels, le taux d’emploi était de 8,16 %. Le taux d’emploi arrêté pour la déclaration modificative 2019 s’est établi à 6,02  % après intégration des dépenses en faveur des agents handicapés du ministère, et à 5,69 % avant leur intégration.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 113 -->
 
 Le  nouveau plan triennal signé entre le FIPHFP et le ministère de l’Intérieur, portant sur   la période 2020 – 2022, affiche  son intention de renforcer le recrutement des personnes en situation de handicap, notamment de catégorie A, et de valoriser leurs compétences tout comme leur parcours professionnel.
 
@@ -4448,7 +4346,6 @@ Le nombre de postes bureautiques exécuté en 2020 est de 141 983 postes, en dim
 Les effets de la crise sanitaire ont fortement altéré l’exercice 2020, dans toutes ses composantes, qu’il s’agisse de glissements des délais de réalisation, de surcoûts induits ou de capacités de mobilisation des équipes pour engager de nouvelles prestations. De ce fait, l’ensemble des indicateurs immobiliers a connu une évolution sensible à la baisse, hormis celui d’entretien courant.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ##### 2.3.1 Taux d’écart calendaire agrégé
 
@@ -4483,14 +4380,12 @@ Cet élément conjoncturel ne remet pas en cause la stratégie ministérielle qu
 Cet indicateur poursuit sa progression malgré la crise sanitaire. Ce résultat a été permis par la nature des prestations concernées, plus planifiées et donc moins sujettes à aléa conjoncturel. Il concrétise la stratégie ministérielle de stabilisation du niveau d’entretien courant à un niveau adéquat couplé à la volonté de rattrapage planifié des sous-investissements antérieurs. Les crédits afférents avaient connu une diminution drastique au début des années 2010.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 115 -->
 
 ### 2.4 Efficience de la fonction achat
 
 Les économies achats 2020 ne sont pas consolidées compte tenu d’une année de transition due à la mise en place d’un nouvel outil. En effet, le calendrier de validation de ces économies par la DAE a été modifié suite au déploiement du nouveau système d’information des achats de l’État : APPACH. Aussi, cette validation définitive est fixée au 30 avril 2021.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -4525,7 +4420,6 @@ Les économies achats 2020 ne sont pas consolidées compte tenu d’une année d
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'intérieur Programme n° 216 117 -->
 
 <!-- tableau id=p117-t262 pages=117 lignes="Prévision LFI 2020|Consommation 2020" -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -4556,7 +4450,6 @@ Les économies achats 2020 ne sont pas consolidées compte tenu d’une année d
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4611,7 +4504,6 @@ Les économies achats 2020 ne sont pas consolidées compte tenu d’une année d
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'intérieur Programme n° 216 119 -->
 
 <!-- tableau id=p119-t195 pages=119 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4652,7 +4544,6 @@ Les économies achats 2020 ne sont pas consolidées compte tenu d’une année d
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4702,7 +4593,6 @@ Les économies achats 2020 ne sont pas consolidées compte tenu d’une année d
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'intérieur Programme n° 216 121 -->
 
 <!-- tableau id=p121-t164 pages=121 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -4752,7 +4642,6 @@ Les économies achats 2020 ne sont pas consolidées compte tenu d’une année d
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p122-t136 pages=122 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4763,7 +4652,6 @@ Les économies achats 2020 ne sont pas consolidées compte tenu d’une année d
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 123 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4814,7 +4702,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 Aucun amendement n’est intervenu sur le titre 2. Les crédits hors titre 2 ont été minorés de -3  055 612 € en AE et CP à la suite de deux amendements gouvernementaux.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4853,7 +4740,6 @@ Décret n° 2020-1015 du 7 août 2020 portant transfert de crédits pour un mont
 +90 009 € en crédits de titre 2 et +1 ETPT en provenance du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative », destiné au financement de la mise à disposition d'un agent pour la délégation interministérielle à l'accueil et à l'intégration des réfugiés (DIAIR).
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 125 -->
 
 Décret n° 2020-1448 du 24 novembre 2020 portant transfert de crédits pour un montant total de 1 353 030  € en AE et CP, dont 53 775 € en crédits de titre 2, correspondant aux mouvements suivants :
 
@@ -4894,7 +4780,6 @@ Décret n° 2020-1449 du 24 novembre 2020 portant virement de crédits pour un m
 +891 750 € en AE et CP en crédits de hors-titre 2 en provenance du programme 354 « Administration territoriale de l'État », destinés au financement de 1 000 postes de travail sécurisés et chiffrés dits « NOEMI » dans le cadre du développement du télétravail ;
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 +310 000 € en AE et CP en crédits de hors-titre 2 en provenance du programme 176 « Police nationale », destinés au financement de la formation des apprentis et frais divers des secrétariats généraux pour l'administration du ministère de l'Intérieur (SGAMI) ;
 
@@ -4943,7 +4828,6 @@ Les fonds de concours et attributions de produits perçus sur le programme 216 c
 - la contribution des services départementaux d'incendie et de secours (SDIS) et d'autres partenaires aux frais de fonctionnement de l'infrastructure structure partagée des transmissions supportant le service ANTARES : 13 927 255 € en hors-titre 2.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 127 -->
 
 <!-- tableau id=p127-t136 pages=127 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4991,7 +4875,6 @@ S’agissant des crédits hors titre 2, une mesure de dégel de la réserve de p
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p128-t299 pages=128 -->
 - **Unité** : (en ETPT)
@@ -5027,7 +4910,6 @@ Les transferts de gestion exécutés au cours de la gestion 2020 (décret n°202
 Les corrections techniques (-85,55 ETPT) comprennent d'une part l'effet de la variation entre les transferts 2020 et leur impact en ETPT sur 2020 (-222 ETPT) et d'autre part l'effet de décalages de paie (+136 ETPT), lié notamment à la crise sanitaire.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 129 -->
 
 <!-- tableau id=p129-t150 pages=129 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -5074,7 +4956,6 @@ Le schéma d’emplois prévu en LFI de - 82 ETP a été respecté.
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les effectifs des services régionaux correspondent aux agents de la délégation à la sécurité routière (DSR) affectés au sein des directions de l’environnement, de l’aménagement et du logement pour les départements d’outre-mer (DEAL), aux agents de la direction régionale et interdépartementale de l’équipement et de l’aménagement d’Île-de-France (DRIEA), aux effectifs de la filière sociale affectés en préfecture et aux agents des secrétariats généraux pour l'administration du ministère de l'Intérieur (SGAMI).
 
@@ -5109,7 +4990,6 @@ Par ces recrutements, le programme contribue au développement du contrat d’ap
 Les indicateurs de gestion des ressources humaines sont présentés dans le volet « Performances » du programme.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 131 -->
 
 <!-- tableau id=p131-t161 pages=131 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -5165,7 +5045,6 @@ Depuis 2010, le programme 216 « Conduite et pilotage des politiques de l’int�
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 (en millions d'euros)
 
@@ -5218,7 +5097,6 @@ La ligne « Rebasage de dépenses au profil atypique – hors GIPA » comprend n
 La ligne « Autres variations des dépenses de personnel » comptabilise principalement l’écart entre les rétablissements de crédits 2019 et 2020 (+13,97 M€), la sous-consommation liée aux mesures sanitaires (-3,46 M€) ainsi que la sous-consommation liée aux décalages des arrivées des transferts intervenus en LFI (-8,69 M€).
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 133 -->
 
 <!-- tableau id=p133-t164 pages=133 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5248,7 +5126,6 @@ Les coûts sont calculés au regard des entrées et sorties réellement constat�
 La faible volumétrie des entrées et sorties explique pour certaines populations une variation plus importante des coûts constatés d’une année sur l’autre et des écarts plus prononcés au regard des prévisions (hauts-fonctionnaires, ouvriers d’État, agents du corps de conception et de direction et corps de commandement de la police nationale, fonctionnaires du corps d’encadrement et d’application de la police nationale, officiers et sous-officiers de la gendarmerie nationale, officiers et sous-officiers du corps technique et administratif de la gendarmerie nationale).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p134-t161 pages=134 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5279,7 +5156,6 @@ L’écart entre le montant inscrit en PAP pour 2020 (0,956 M€) et la réalis
 - la mise en œuvre tardive de certaines mesures (réexamen de l’IFSE des personnels des services techniques A, B et C et personnels des SIC B et C et décroisement CAIOM/GRAF et création d'emplois fonctionnels dont postes HEA (au titre de l’année 2020).
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 135 -->
 
 <!-- tableau id=p135-t136 pages=135 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -5309,7 +5185,6 @@ La rubrique « autres » reprend les crédits consacrés à l’accompagnement
 Enfin, les crédits de titre 5 sont essentiellement destinés à la mise aux normes d’hygiène et de sécurité de l’immobilier social (centres de vacances et restaurants administratifs) et la création et la rénovation d’espaces sociaux de restauration.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5358,7 +5233,6 @@ Ce projet apporte de nombreuses optimisations dans plusieurs domaines :
 - au niveau RH, de par les facilités apportées par la solution, des gains de temps sont réalisés par les développeurs et les MOE. Ces gains peuvent être estimés à 10 % ;
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 137 -->
 
 - par ailleurs, le déploiement du projet a renforcé la visibilité du ministère de l’Intérieur à l’interministériel et a renforcé ainsi son attractivité grâce aux technologies novatrices employées. Ces éléments ont été et sont de nature à attirer des talents, internes ou externes. La concrétisation de cette attractivité constitue cependant encore une étape délicate.
 
@@ -5413,7 +5287,6 @@ Les coûts figurant dans le premier tableau concernent les dépenses d’investi
 Un audit réalisé début 2018 a conduit à réévaluer la durée du projet et de ce fait, à augmenter son coût d’investissement global. Le périmètre initial de France-Visas s’accroît en permanence pour répondre aux enjeux sécuritaires et de modernisation aussi bien pour les usagers que pour les agents ou aux règlements européens à venir : refonte du système d’information Schengen (SIS recast), création d’un système d’entrée/sortie (EES), système européen d’information et d’autorisation concernant les voyages (ETIAS), interopérabilité, etc.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Ces dépenses sont atténuées par le remboursement à hauteur de 75 % des montants en investissement par les fonds européens pour la sécurité intérieure (2014-2020).
 
@@ -5466,7 +5339,6 @@ De nombreux chantiers sont encore à mettre en œuvre dans des versions futures 
 - l’ouverture de France-Visas aux préfectures et points de passages frontaliers / point de passage contrôlés.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 139 -->
 
 Les coûts de fonctionnement annuels une fois le système entièrement déployé, sont estimés à 4 M€.
 
@@ -5516,7 +5388,6 @@ Le déploiement de liaisons intersites par Faisceaux Hertziens (FH) d’une part
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p140-t130 pages=140 -->
 - **Titre** : Évolution du coût et de la durée
@@ -5566,7 +5437,6 @@ Sa mise en œuvre s’intègre dans les orientations de la démarche « action
 L’écart entre la prévision 2020 (21,21 M€ en AE et 19,76 M€ en CP) et l'exécution 2020 (9,54 M€ en AE et 8,43 M€ en CP) s’explique par une faible consommation sur les postes de dépense relatives aux expérimentations, ainsi qu’aux formations. En effet, la crise sanitaire et les limitations de déplacement n’ont pas permis de réaliser tous les objectifs en matière d’expérimentations « terrain ». L’exécution indiquée dans le présent échéancier doit être complétée par un montant de 4,6 M€ d’AE affectés sur une tranche fonctionnelle dédiée à RRF et 3 M€ en AE et en CP consommés via l’activité immobilière pour les nouveaux locaux de l’équipe projet.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 141 -->
 
 Le coût d’exploitation et de fonctionnement du RRF, en cible, sera quasiment équivalent au coût actuel des réseaux radio en incluant le financement des abonnements Néo (solutions de mobilité  pour la sécurité  intérieure), pour un service et un périmètre significativement supérieur. Le projet RRF permettra donc de dégager des gains.
 
@@ -5620,7 +5490,6 @@ Le SI AEF a plusieurs objectifs dont :
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -5668,7 +5537,6 @@ Le programme ANEF (SI AEF et SI ANF) permettra de réaliser à compter de 2023 d
 La direction générale de la sécurité intérieure est installée dans un immeuble situé sur la commune de Levallois-Perret, dans les Hauts-de-Seine. Cet immeuble a fait l’objet d’une procédure de location avec option d’achat (LOA) engagée en 2006. Cette option d’achat a été levée le 30 décembre 2016 par le recours à un crédit-bail immobilier dont l’échéancier est détaillé dans le tableau suivant :
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 143 -->
 
 <!-- tableau id=p143-t126 pages=143 lignes=AE|CP -->
 |  |  | 2018 et avant › Prévision | 2018 et avant › Exécution | 2019 › Prévision | 2019 › Exécution | 2020 › Prévision | 2020 › Exécution | 2021 › Prévision | 2022 › Prévision | 2023 et après › Prévision |
@@ -5712,7 +5580,6 @@ Le ministère de la Défense a signé, en 2008, une autorisation d’occupation 
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p144-t167 pages=144 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5747,7 +5614,6 @@ Le ministère de la Défense a signé, en 2008, une autorisation d’occupation 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 +reports 2019 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 145 -->
 
 Le solde des engagements non couverts par des paiements au 31 décembre 2020 est estimé à 779  M€. Il comprend notamment les opérations suivantes :
 
@@ -5790,7 +5656,6 @@ Les CP 2021 qui permettront de couvrir les engagements non couverts au 31 décem
 - dépenses du fonds interministériel de prévention de la délinquance : 24 M€.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5839,7 +5704,6 @@ Après correction des erreurs d’imputation, le montant des dépenses de « ho
 - 11,6 M€ en AE et 11,9 M€ en CP pour couvrir les dépenses de fonctionnement courant des SGAMI (hors immobilier).
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 147 -->
 
 Les dépenses d’investissement portées par l’action 01 à hauteur de 0,8 M€ en AE et 0,9 M€ en CP ont été consacrées à l’achat de véhicules, de matériels informatiques, et d’équipement pour le centre de recherches et d’expertise logistique (CREL). Les dépenses d’intervention (0,1 M€) correspondent quant à elles aux subventions versées aux associations.
 
@@ -5880,7 +5744,6 @@ Un écart de -4,4 M€ en AE et -6,1 M€ en CP est constaté sur l’action 0
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les crédits inscrits à l’action 03 du programme « Conduite et pilotage des politiques de l’intérieur » couvrent les dépenses récurrentes de maintenance et d’investissement réalisées au profit de l’ensemble des directions et services du ministère. Ils concernent les infrastructures de communication (réseau informatique, téléphonique, messagerie, etc.), les moyens d’hébergement et de sauvegarde des applications nationales utilisées par les services centraux et déconcentrés dans le cadre de leurs missions opérationnelles, et le développement de nouveaux systèmes d’information. Ils servent également à couvrir les dépenses de postes de travail et de licences pour le parc informatique, ainsi que celles relatives aux activités de soutien et de pilotage suivies par la direction du numérique du ministère de l’intérieur.
 
@@ -5903,7 +5766,6 @@ L’année 2020 a été marquée par des dépenses sur les postes suivants :
 - postes de travail et licences : 14,4 M€ en AE et 15,7 M€ consommés. Sur ce poste, 7,6 M€ en AE et 7,5 M€ en CP ont permis l'achat de matériels, d'infrastructure et d'homologation des PC NOEMI ;
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 149 -->
 
 - hébergement : 24,8 M€ en AE et 29,2 M€ en CP ont été consommés. Sur ce poste, 4,6 M€ en AE et CP ont permis l'achat de matériels et logiciels concernant le CLOUD PI ;
 
@@ -5945,7 +5807,6 @@ Les dépenses de l’action 04 « Action sociale et formation », soit 37,7 M
 - les dépenses relatives aux politiques sociales dont la sous-direction de l’action sociale de la direction des ressources humaines a la responsabilité.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p150-t154 pages=150 -->
 - **Titre** : Dépenses de formation, concours et promotion professionnelle (4,53 M€ en AE et 3,75 M€ en CP)
@@ -5988,7 +5849,6 @@ En ce qui concerne le recrutement, la réalisation 2020 est sensiblement conform
 Enfin en matière de promotion professionnelle, l’écart négatif entre la réalisation 2020 et la LFI s’explique par les mêmes motifs que pour la formation. La crise sanitaire a engendré l’annulation ferme (16 sessions) et le report (44 sessions) sur 2021 de nombreuses sessions de préparation aux concours et aux examens professionnels.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 151 -->
 
 Les mesures prises pour permettre la réalisation des sessions qui se sont tenues ont également été identiques avec un recours important aux classes virtuelles.
 
@@ -6027,7 +5887,6 @@ Le montant des dépenses d’action sociale hors titre 2 pour l’année 2020 es
 Les crédits alloués par le FIPHFP en 2020 n’ont pu être perçus par le programme 216 avant les dates de fin de gestion, obligeant un financement sous plafond des actions en faveur des personnes en situation de handicap. La consommation des crédits handicap « métier » connaît donc une forte augmentation liée à ce contexte.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Cependant, au global, la consommation de crédits handicap recule par rapport à 2019 (-0,3 M€ soit -18 %). Cette diminution est liée au contexte sanitaire et au développement du télétravail qui a entraîné une baisse des dépenses de transport adapté, traditionnellement le premier poste de dépenses en matière de handicap.
 
@@ -6058,7 +5917,6 @@ Les dépenses réalisées en dépenses de personnel (titre 2) ou en dépenses d�
 Les dépenses d’investissement réalisées en 2020 font suite à l’acquisition de cabines de télémédecine, du renouvellement de véhicules du parc automobile des réseaux de professionnels de soutien et de travaux réalisés au titre des actions portées par les crédits d’action sociale.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 153 -->
 
 ### ACTION
 
@@ -6091,7 +5949,6 @@ Elles permettent de couvrir les loyers de droit commun et les charges locatives 
 Pour 2020, le montant total de la dépense exécuté sur le périmètre immobilier s’élève à 83,8  M€ en AE et 126,0 M€ en CP détaillé comme suit :
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Une sur consommation de 45,3 M€ en AE et 7,6 M€ en CP peut être constatée entre la programmation détaillée en LFI et les montants de l’exécution budgétaire. Cet écart est la conséquence de 5 éléments cumulatifs :
 
@@ -6121,7 +5978,6 @@ De manière générale, la crise sanitaire, tout particulièrement avec la premi
 Malgré un rythme de consommation moins lissé que pour les exercices précédents, la dotation initiale de 79,5  M€ en LFI, dans la continuité de l’exercice 2019, a permis de fluidifier le traitement des dossiers et d’assurer une consommation des crédits tout au long de l’année. En effet, la DLPAJ a pu allouer des enveloppes couvrant la plus grande part de leurs besoins et permettant ainsi une plus grande responsabilisation des acteurs (préfectures, SGAMI, DLPAJ) quant à l’utilisation de leurs crédits.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 155 -->
 
 L’année 2020 a été marquée par la condamnation de l’État et l’exécution de deux dossiers à forts enjeux financiers  : le premier en matière de refus de concours de la force publique, le second en matière d’accident de la circulation.
 
@@ -6163,7 +6019,6 @@ a) Refus de concours de la force publique
 Premier poste de dépense contentieuse, son niveau a augmenté par rapport à 2019 (+11 %) alors qu’il avait connu une forte baisse par rapport à celui de 2018 (-18 %). Cette augmentation s’explique en partie par le traitement en 2020 de dossiers d’indemnisation de refus de concours de la force publique des années antérieures, pour un montant estimé à 3 M€.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En matière de refus de concours de la force publique, l’État a été condamné à hauteur de 1  310 160 € (contentieux Groupama relatif à un dossier d’expulsion pour occupation illicite d’un terrain). Un appel a toutefois été interjeté par la DLPAJ.
 
@@ -6194,7 +6049,6 @@ Le deuxième poste de la dépense contentieuse affiche toutefois une baisse (-17
 Sur un plan plus structurel, les actions destinées notamment à sécuriser les actes en amont et à renforcer la défense contentieuse ont continué : veille jurisprudentielle et bibliothèques de paragraphes en ligne, formations. La DLPAJ participe à ce titre aux actions de formation et de veille jurisprudentielle.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 157 -->
 
 ### 2. Dépenses de protection des fonctionnaires (15,67 M€ en CP)
 
@@ -6230,7 +6084,6 @@ L'action 08 « Immigration, asile et intégration » regroupe les effectifs et l
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -6281,7 +6134,6 @@ La gestion 2020 a été marquée :
 - par un ralentissement de la consommation sur certains postes de dépenses compte tenu de la crise sanitaire.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 159 -->
 
 Les dépenses de l’action 10 « Fonds interministériel de prévention de la délinquance », soit 70,75 M€ d’AE et 64,45 M€ de CP enregistrent une hausse de +10,6 M€ en AE et de +9,9 M€ en CP par rapport à 2019.
 
@@ -6328,7 +6180,6 @@ Au titre des actions de sécurisation des sites sensibles exposés au risque ter
 - 5,1 M€ en AE et 3,7 M€ en CP consommés sur cette ligne budgétaire pour 5,0 M€ AE et CP ouverts en LFI.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -6370,7 +6221,6 @@ Au titre des actions de sécurisation des sites sensibles exposés au risque ter
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 161 -->
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -6406,7 +6256,6 @@ Au titre des actions de sécurisation des sites sensibles exposés au risque ter
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -6435,7 +6284,6 @@ Tout recours contentieux à l’encontre d’une décision de refus doit faire l
 Le CNAPS assure la discipline de la profession et veille au respect du code de déontologie qui s'applique à l'ensemble des activités de sécurité privée. À ce titre, à l’issue d’une procédure contradictoire conduite par ses agents, il peut prononcer des sanctions disciplinaires susceptibles de recours.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 163 -->
 
 En 2020, il a réalisé 1 477 contrôles (1 733 en 2019). Cette baisse est dûe à la crise sanitaire qui a fortement limité les possibilités de contrôle au cours du premier confinement. 38 % de ces contrôles ont donné lieu à une saisine de la CLAC territorialement compétente contre 33 % en 2019. Le nombre de sanctions prononcées est en baisse, notamment du fait du nombre moindre de contrôles (1 076 contre 1 687 en 2019). Par ailleurs, le montant des pénalités financières s’élève à 1,97 M€ (contre 2,5 M€ en 2019). Enfin, en 2020, 57 recours contentieux ont été formés devant les tribunaux administratifs à l’encontre de ces sanctions. Sur les requêtes de fond, le taux d’annulation est en forte hausse (10 % contre 3,2 % en 2019).
 
@@ -6469,7 +6317,6 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) de l’établissement, 
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLR 2020 -->
 
 Le CNAPS bénéficie d’une subvention pour charges de service public (SCSP) de 17,5  M€ versée par le programme 216. En 2020, compte tenu des taux de mise en réserve appliqués aux crédits de personnel (0,5  %) et de fonctionnement (4 %), la réserve de précaution s’est élevée à 253 K€, soit une dotation nette de 17,247 M€.
 
@@ -6519,7 +6366,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 Le compte financier de l'établissement présente un solde budgétaire de 63 k€ contre un déficit initialement évalué à 453 k€. Cela s'explique notamment par une moindre consommation des crédits de personnels liée à l'augmentation des délais de recrutement en raison de la crise sanitaire et à une moindre consommation des crédits de fonctionnement également imputable à la crise sanitaire.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 165 -->
 
 <!-- tableau id=p165-t177 pages=165 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6580,7 +6426,6 @@ Le compte financier de l'établissement présente un solde budgétaire de 63 k�
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p166-t142 pages=166 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6641,6 +6486,5 @@ La trésorerie en fin d'exercice s'établit à 3,49 M€ contre 2,18 M€ insc
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2020.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2020 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 167 -->
 
 L’exécution du plafond d’emplois du CNAPS pour 2020 est de 211,1 ETPT soit -9,9 ETPT par rapport au plafond inscrit en LFI pour 2020 (221 ETPT). Cela s’explique principalement par des difficultés de recrutement liés à la situation sanitaire qui ont amplifié le phénomène de vacance frictionnelle. Au 31 décembre 2020, l’effectif du CNAPS était de 217,9 ETP.

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participation de la France au désendettement de la Grèce
 
@@ -93,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PARTICIPATION DE LA FRANCE AU DÉSENDETTEMENT DE LA GRÈCE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participation de la France au désendettement de la Grèce Mission PRÉSENTATION DU COMPTE PLF 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -116,7 +113,6 @@ a) le versement de la France à la Grèce au titre de la restitution à cet Éta
 b) des rétrocessions de trop-perçus à la Banque de France.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Participation de la France au désendettement de la Grèce Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -136,7 +132,6 @@ b) des rétrocessions de trop-perçus à la Banque de France.
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participation de la France au désendettement de la Grèce Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2019 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -150,7 +145,6 @@ b) des rétrocessions de trop-perçus à la Banque de France.
 La Banque de France s’est engagée, dans une première convention signée le 3 mai 2012 avec le ministre de l’économie et des finances, à verser à l’État la somme de 754,3 M€ pour la période 2012-2020. Cette somme a été intégralement versée en 2012 et 2013 : 198,7 M€ en 2012 et le solde de 555,6 M€ en 2013. Il s’agissait de la restitution des revenus qu’elle a perçus sur les titres grecs détenus en compte propre. Dans une deuxième convention, signée le 26 juin 2013 avec le ministre de l’économie et des finances, elle s’est également engagée à verser à l’État le montant décidé par l’Eurogroupe le 26 novembre 2012, soit 2 060 M€, par tranches annuelles. Les versements pour les années 2017 et 2018 ont été, respectivement, de 183 M€ et 148 M€ ; ce versement sera de 118 M€ en 2019. Ces sommes correspondent à la restitution des revenus perçus sur les titres grecs détenus au titre du programme pour les marchés de titres (programme dit SMP). Depuis 2014, seul le programme dit SMP donne donc lieu à la perception de recettes.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 Participation de la France au désendettement de la Grèce RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -167,7 +161,6 @@ La Banque de France s’est engagée, dans une première convention signée le 3
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participation de la France au désendettement de la Grèce Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -181,7 +174,6 @@ La Banque de France s’est engagée, dans une première convention signée le 3
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 795 -->
 
 # Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs
 
@@ -198,7 +190,6 @@ La Banque de France s’est engagée, dans une première convention signée le 3
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -225,7 +216,6 @@ Ces revenus seraient reversés à la Grèce deux fois par an, en juin et décemb
 Dans l’attente des lettres d’instruction que le MES enverra aux États membres afin de leur signifier la chronique actualisée de transferts des revenus SMP et ANFA sur le compte dédié au MES, il convient de réserver le montant prévu pour 2019 conformément à l’échéancier originel.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES revenus perçus sur les titres grecs Programme n° 795 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -252,7 +242,6 @@ Dans l’attente des lettres d’instruction que le MES enverra aux États membr
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -277,7 +266,6 @@ Dans l’attente des lettres d’instruction que le MES enverra aux États membr
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES revenus perçus sur les titres grecs Programme n° 795 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -290,7 +278,6 @@ Dans l’attente des lettres d’instruction que le MES enverra aux États membr
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -305,7 +292,6 @@ Dans l’attente des lettres d’instruction que le MES enverra aux États membr
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 19 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -339,7 +325,6 @@ Totaux 125 700 000 5 700 000
 Concernant la restitution des revenus sur les titres grecs détenus en compte propre (ANFA), la Banque de France a versé à l’État, conformément à la convention du 3 mai 2012, l’intégralité du montant décidé par l’Eurogroupe, soit 754,3 M€, dont une première tranche de 198,7 M€ en 2012 et le solde en 2013 (555,6 M€ dont 149 M€ reversés à la Grèce en 2013 et 406,6 M€ à verser entre 2014 et 2020). Par conséquent, l’intégralité des 555,6 M€ a été engagée en 2013. Concernant la restitution des revenus sur les titres grecs détenus au titre du programme pour les marchés de titres (SMP), les versements de la Banque de France sont effectués annuellement, de sorte que les AE seront ouvertes et consommées annuellement, au même rythme que les CP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -382,7 +367,6 @@ ACTION N° 02 100,0 %
 L’action 02 de ce programme concerne la mise en œuvre de l’accord de l’Eurogroupe du 26 novembre 2012 qui prévoit que les banques centrales nationales reversent aux États membres les revenus qu’elles perçoivent au titre des profits tirés des obligations grecques détenues au titre du « programme pour les marchés de titres » (SMP), au prorata de leur quote-part au capital de la BCE (environ 20 % pour la Banque de France), et que ces revenus soient ensuite restitués à la Grèce. Après une suspension de l’accord consécutive à l’arrêt du deuxième programme d’assistance financière, le dispositif a été réactivé par l’accord de l’Eurogroupe du 22 juin 2018.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 21 -->
 
 <!-- tableau id=p021-t182 pages=21 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -399,7 +383,6 @@ En vertu de la convention du 3 mai 2012, la Banque de France verse chaque année
 Le dispositif ayant été reconduit par l’accord de l’Eurogroupe du 22 juin 2018, et dans l’attente d’une actualisation de la chronique de rétrocession des profits à la Grèce, le montant prévu pour 2019 est de 118 M€, conformément à l’échéancier originel. A noter que les versements prévus pour 2015 (309 M€) et pour 2016 (233 M€) n’ont pas été réalisés en raison de la suspension du dispositif sur ces années.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 796 -->
 
 # Rétrocessions de trop-perçus à la Banque de France
 
@@ -416,7 +399,6 @@ Le dispositif ayant été reconduit par l’accord de l’Eurogroupe du 22 juin 
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -425,7 +407,6 @@ Odile RENAUD-BASSO Directrice générale du Trésor Responsable du programme n°
 Le plan de désendettement de la Grèce adopté le 21 juillet 2011 et mis en œuvre le 20 février 2012 prévoit en contrepartie de l’aide financière apportée à la Grèce un certain nombre de conditions d’exécution à la charge de cette dernière. Dans le cas où celles-ci ne seraient plus réunies, il y aurait lieu de revoir les conditions dans lesquelles la France rétrocède à la Grèce les revenus tirés des titres détenus par la Banque de France en compte propre et au titre du programme pour les marchés de titres. Les articles 2 des conventions du 3 mai 2012 et du 26 juin 2013 prévoient que « le dispositif sera revu dans l’hypothèse d’une rupture par la Grèce des conditions contractuelles fixées par le plan, ou d’une restructuration des titres détenus par la Banque de France ou de l’annonce par le Fonds monétaire international et/ou de l’Union européenne de l’interruption de leur soutien financier en raison d’une rupture par la Grèce des conditions qui y sont attachées ». Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas échéant, le reversement à la Banque de France de tout ou partie des sommes versées au compte d’affectation spéciale par la Banque de France dans l’hypothèse d’une révision dans ce sens des conventions du 3 mai 2012 et du 26 juin 2013. Le présent programme serait alors doté des crédits nécessaires au reversement à la Banque de France des montants agréés.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Rétrocessions de trop-perçus à la Banque de France Programme n° 796 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -450,7 +431,6 @@ Le plan de désendettement de la Grèce adopté le 21 juillet 2011 et mis en œu
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -473,7 +453,6 @@ Le plan de désendettement de la Grèce adopté le 21 juillet 2011 et mis en œu
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Rétrocessions de trop-perçus à la Banque de France Programme n° 796 27 -->
 
 <!-- tableau id=p027-t237 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -485,7 +464,6 @@ Le plan de désendettement de la Grèce adopté le 21 juillet 2011 et mis en œu
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -499,7 +477,6 @@ Le plan de désendettement de la Grèce adopté le 21 juillet 2011 et mis en œu
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 Rétrocessions de trop-perçus à la Banque de France JUSTIFICATION AU PREMIER EURO Programme n° 796 29 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -580,7 +557,6 @@ Totaux 0
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 

@@ -91,7 +91,6 @@ L’exécution budgétaire de la mission Action extérieure de l’État en 2023
 [^1]: 1 Les variations sur les montants sont calculées à partir des données en euros. 2 Signée le 5 juillet 2006 et renouvelée le 12 avril 2018
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Une exécution marquée par des mouvements budgétaires nombreux liés aux aléas internationaux, à l’environnement économique et une sous-budgétisation
 
@@ -165,7 +164,6 @@ Le budget de la mission connaît une hausse à périmètre courant de 5,21 % en 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### dépenses de la mission par programme - Exécution 2023 (CP, en M€)
 
@@ -248,7 +246,6 @@ Sur la période 2019-2023, à périmètre courant pour l’ensemble de la missio
 Plusieurs mesures nouvelles ont été votées HT2 en LFI 2023 sur les trois programmes. Le recensement ci-dessous de ces mesures nouvelles, qui a pour source les données fournies par le MEAE, fait l’objet d’une différence d’approches entre le MEAE et la direction du budget (DB) sur certains points. S’agissant des dépenses de fonctionnement, la DB considère par exemple que « les facteurs économiques exogènes comme l’inflation ne sont comptabilisés en tant que « tendanciel », au cours de la préparation du PLF, que lorsqu’un lien direct (tel qu’une indexation contractuelle) existe entre ce facteur de coût et la dépense sous-jacente ». La DB, selon laquelle le MEAE minore la part des évolutions de la dépense dues à des choix budgétaires, ne fournit pas pour autant de contre-expertise détaillée et exhaustive de la présentation par le MEAE des mesures nouvelles.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### A - Programme 105 – 23,4 M€ de mesures nouvelles
 
@@ -293,7 +290,6 @@ Aucune mesure nouvelle en LFI 2023.
 Les économies de constatation s’élèvent à un montant global de 3,25 M€ :
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 - sur les événements liés à la gastronomie et au Paris Food Forum (PFF)/Forum de Paris pour l’alimentation durable (FPGA) non programmés pour 2023 (- 1M€) ;
 
@@ -326,7 +322,6 @@ Sur le titre 2, sur l’enveloppe de mesures catégorielles arbitrées en LFI 20
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### II - Les hypothèses de budgétisation
 
@@ -355,7 +350,6 @@ Cette rigidité est cependant relative, certaines dépenses pouvant être revues
 [^3]: 3 Ministère de l’économie, des finances et de la souveraineté industrielle et numérique, Direction générale des entreprises (DGE)
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 ###### 2 - La couverture du risque de change
 
@@ -390,7 +384,6 @@ Une lettre plafond du Premier ministre du 26 juillet 2019 prévoit :
 [^4]: 4 Présentée au comité de pilotage semestriel du 4 avril 2023 : ce comité complète le dispositif de maîtrise des risques, aux côtés du comité ministériel de maîtrise des risques. 5 Opérations de maintien de la paix.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Dans le cadre du PLF 2023, ont été provisionnés :
 
@@ -413,7 +406,6 @@ Cette pratique sera pérennisée pour les prochains exercices, en tenant compte 
 [^6]: 6 En 2006, puis renouvelée le 12 avril 2018. 7 Dollars américains. 8 Francs suisses. 9 Correspondant à la marge de sécurité sur des CIOMP non encore officiellement votées dans leurs montants et leurs calendriers.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 c) Risque de change et autres crédits HT2
 
@@ -452,7 +444,6 @@ Sur le programme 151, la majeure partie des crédits sont programmés en AE=CP (
 [^10]: 10 Une moyenne pondérée du taux d’inflation mondiale est calculée chaque année à partir des données fournies par le Fonds monétaire international, à laquelle est retranché le taux d’inflation France
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Sur le programme 185, l’ensemble des crédits a été programmé en AE=CP.
 
@@ -484,7 +475,6 @@ Une pré-notification indicative des crédits et des emplois (crédits mentionn�
 Sur le titre 2 : Le taux de réserve légal est de 0,5 % des crédits LFI des trois programmes.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 <!-- tableau id=p021-t116 pages=21 -->
 - **Titre** : Tableau n°3 : taux de mise en réserve T2 par programme
@@ -514,7 +504,6 @@ Les ressources extra-budgétaires (quatorze fonds de concours et dix attribution
 Chorus ne distinguant pas la dépense exécutée sur crédits budgétaires de la dépense exécutée sur fonds de concours, c’est aux services prescripteurs qu’il revient d’imputer manuellement la dépense sur le fonds correspondant pour en permettre le suivi. Un risque de mauvaise imputation en résulte.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### 2 - Des aléas relatifs aux conséquences des crises internationales et de l’inflation, difficiles à anticiper
 
@@ -545,7 +534,6 @@ Dans le réseau culturel, la crise économique et la reprise de l’inflation, c
 Le fonds de roulement (FDR) global s’élève à 82,8 M€ hors provisions au 1er septembre 2023, soit à un niveau inférieur de 3 M€ par rapport à la même période en 2022 et de 19 M€ par rapport à 2021. Cette diminution résulte d’une plus grande maîtrise du niveau des FDR, mais aussi des difficultés rencontrées par un certain nombre d’établissements, dont certains pourraient différer des investissements, pour éviter de trop puiser dans leur trésorerie.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 Les aléas internationaux ont majoré certaines dépenses dans les pays en crise : frais de gardiennage et de sécurisation des emprises, remise en état de bâtiments et remplacement de mobilier et de matériels techniques (Burkina Faso), frais de délocalisation dans un tiers lieu de certaines activités voire coût de licenciement des agents de droit local quand il n’a pas été possible de poursuivre les actions culturelles et de coopération (Soudan).
 
@@ -576,7 +564,6 @@ Dans le CRG 113, elle relevait un solde prévisionnel de la masse salariale de +
 [^11]: 11 Soudan : 108 000 € pour les indemnités de fin de fonctions, Mali : 29 000 € pour la sécurisation de l’institut à Bamako, Burkina Faso : 30 000 € pour la sécurisation des emprises de Ouagadougou (Institut Français et La Ruche) et de Bobo-Dioulasso, 300 000 € pour la remise en état des mobiliers et des équipements, 35 000 € pour la délocalisation de certaines activités 12 Document prévisionnel de gestion des emplois et des crédits de personnel du 1er mars 2023 13 Compte rendu de gestion n°1 du titre 2 du MEAE du 11 mai 2023
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Le CRG 214 faisait état d’une prévision d’exécution de la masse salariale de 1 073,27 M€ HCAS, intégrant les différents risques identifiés lors du CRG115, et d’un solde d’environ 6 M€ HCAS en fin de gestion. Le ministère indiquait alors que le titre 2 ne présentait pas de risque de soutenabilité et que le solde net, toutes mesures prises en compte, pourrait être in fine de +4 M€. Toutefois, la contrôleuse budgétaire relevait un besoin de rééquilibrage entre les programmes du ministère, et la nécessité pour les programmes 151 et 185, à ce stade sous-budgétisés, de bénéficier d’un virement inter-programmes, en provenance des programmes 105 et 209.
 
@@ -599,7 +586,6 @@ Lors de la programmation initiale des crédits, la CBCM a donné un avis favorab
 [^14]: 14 Compte-rendu de gestion n°2 du titre 2 du MEAE du 22 septembre 2023. 15 Aléas russes et soudanais sur les ADL ; coût des revalorisations indiciaires, liées à l’exercice du droit d’option de la réforme de la haute fonction publique, estimé à 1,6 M€ ; incidence du relèvement du minimum du traitement dans la fonction publique ; augmentation du montant de l’indemnisation des jours de CET, effet de l’inflation... 16 Dans son avis du 24 février 2023 sur les documents de programmation initiale des crédits HT2 des programmes 105, 151, 185, 209 et 370.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 La programmation ne présentait pas alors, selon elle, de risque d’insoutenabilité budgétaire. Faisait exception l’aléa de la Facilité européenne pour la paix17, après l’annonce en janvier 2023 d’une dotation supplémentaire de 2 Md€, dont une part de 40 %, pour les matériels létaux, avec une incidence financière pour le MEAE à partir de 2024 (part de la France : 17,45 %, soit 140 M€).
 
@@ -620,7 +606,6 @@ Estimant artificielle la répartition des crédits T2 entre les différents prog
 [^17]: 17 La Facilité européenne pour la paix est un instrument financier de l’Union européenne, créé en mars 2021, d’un montant de 5,7 Md€ pour la période 2021-2027. Elle finance des actions militaires ou de défense, extérieures de l’UE et est notamment utilisée pour renforcer les capacités militaires d’Etats tiers. Avec la FEP, l’UE peut contribuer au financement d’interventions conduites par ses partenaires dans le monde entier. Elle finance des missions et opérations militaires, tant en termes d’organisation que d’achats de matériels létaux et non létaux. Le ministère des armées y contribue également, à hauteur de 63,2 M€ en LFI 2023 18 Avis du 12 mai 2023 sur le compte rendu de gestion n°1 des dotations HT2 des programmes du MEAE. 19 Avis du 22 septembre 2023 sur le compte-rendu de gestion n°2 des dotations HT2 des programmes du MEAE 20 Avis du 1er mars 2023 sur le document prévisionnel de gestion des emplois et des crédits de personnel (DPGECP) du MEAE pour 2023
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Dans la perspective de ce regroupement, auquel souscrit le MEAE, les crédits concourant aux politiques portées par les programmes 151, 185 et 209 resteraient identifiés par un rattachement à des actions spécifiques nouvelles, introduites dans la future nomenclature par destination du programme 10521. Cette précaution est indispensable pour préserver la qualité de l’information donnée sur le coût global des politiques publiques portées par chacun des programmes.
 
@@ -645,7 +630,6 @@ Les crédits de la facilité européenne de paix, pour un reliquat de 28 M€ en
 [^21]: 21 Actions 3, 8, 9 et 10. 22 Ministère de la santé et de la prévention. 23 0,33 M€.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Le taux de consommation des crédits du programme 151 s’élève à 98 % des crédits HT2 ouverts en CP, soit une consommation de 138,43 M€ (138 433 593 € €) en CP.
 
@@ -674,7 +658,6 @@ Des redéploiements à hauteur de 2,1 M€ ont permis de réduire l’impasse à
 - sur la contribution à l’Alliance internationale pour la protection du patrimoine dans les zones de conflit (ALIPH), plus faible que prévue en raison d’un taux de change favorable ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 - sur des crédits centraux de la direction de la diplomatie économique ;
 
@@ -710,15 +693,12 @@ b) T2
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 [^24]: 24 Pour favoriser l’attractivité économique, scientifique et culturelle de la France : élaboration de feuilles de route « attractivité », rédaction d’argumentaires et d’analyses, suivi des classements internationaux économiques, pilotage de groupes de travail, coordination interservices, valorisation des atouts économiques de la France, et notamment des réformes en termes de fiscalité, droit du travail, simplification administrative, dispositif de recherche et développement, plan d’investissement France 2030, également appui aux industries culturelles et créatives pour la diffusion de la culture et de la création françaises à l’étranger et recherches de mécènes pour des programmes de résidences et villas accueillant des artistes français à l’étranger.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 Source : données MEAE
 
@@ -761,7 +741,6 @@ Les crédits non-consommés au titre de l’année 2023 sont constitués princip
 - des charges à payer et des restes à payer respectivement de 6 018 301 € et de 6 620 483 € dus notamment à des retards dans la réalisation de prestations (dépenses immobilières, de sécurité, d’informatique notamment) et à l’arrivée tardive de factures après la fin de gestion .
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Par ailleurs, les crédits alloués à la Facilité européenne de paix ont été sous-consommés à hauteur de 28 M€, compte tenu des moindres appels à contribution reçus.
 
@@ -776,7 +755,6 @@ Programme 185 : 1 550 342 € en AE et 3 356 689 € en CP
 Hors fonds de concours et attributions de produits, les crédits non-consommés en fin d’exercice sont principalement liés à la consommation tardive des crédits de la campagne Marque France (cf. supra). Le taux de consommation (en CP) sur le P185 HT2 est néanmoins de 99 %.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 ### IV - L’analyse de l’évolution de la dépense et de ses composantes
 
@@ -827,7 +805,6 @@ Les crédits de titre 2 votés en loi de finances initiale pour 2023 pour la mis
 [^25]: 25 Les pourcentages sont calculés à partir des données Chorus en € et non en M€
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t116 pages=32 -->
 - **Titre** : exécution des crédits de titre 2
@@ -868,7 +845,6 @@ Le socle d’exécution 2023 hors compte d’affectation spéciale (CAS) Pension
 Le ministère bénéficie en 2023 d’une enveloppe catégorielle de 15,76 M€, afin de financer l’effet report de certaines mesures lancées en 2022 dans le cadre de la réforme RH (celles entrées en vigueur dans le courant de l’année 2022 et celles qui entrent en vigueur le 1er janvier 2023), ainsi que les mesures ci-dessous.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 <!-- tableau id=p033-t116 pages=33 -->
 - **Titre** : mesures catégorielles exécutées en 2023
@@ -903,7 +879,6 @@ Le ministère bénéficie en 2023 d’une enveloppe catégorielle de 15,76 M€,
 Le plafond d’emplois de la mission Action extérieure de l’État était prévu en LFI à 12 173 ETPT, soit une évolution de +65 ETPT par rapport au plafond fixé en LFI 2022 (12 108 ETPT).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Au cours de l’année 2023, l’évolution du plafond d’emplois de l’ensemble du MEAE (+69 ETPT à l’échelle du ministère) est due à :
 
@@ -963,7 +938,6 @@ Source : Cour des comptes
 [^11]: 11 6 600
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 Le schéma d’emplois traduit la hausse du plafond ministériel du MEAE et s’élève à +107 ETP en exécution, contre 101 prévus en loi de finances. Il permet selon le ministère de soutenir les priorités politiques suivantes, prévues par le projet annuel de performance de la mission Action extérieure de l’État pour 2023, et énumérées dans le dossier de présentation du PLF 2023, à savoir :
 
@@ -1005,7 +979,6 @@ Le schéma d’emplois de 107 ETP s’est traduit par des recrutements qui se so
 [^26]: 26 Discours du 18 mars 2023 de clôture des états généraux de la diplomatie.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 - certains recrutements jugés prioritaires ont été effectués dès le début d’année, afin de répondre rapidement aux missions confiées au MEAE, ce qui s’est traduit, en l’absence d’agents titulaires disponibles, par le recrutement de contractuels ;
 
@@ -1034,7 +1007,6 @@ Toutefois, le motif principal de ce recours à des contractuels est le calendrie
 Les motifs du recours à des emplois de contractuels en 2023 sont donc liés à l’urgence et au caractère imprévu de cette hausse du schéma d’emplois. Il convient donc à l’avenir de mieux anticiper les besoins et les ressources disponibles. Le ministère a indiqué que l’élaboration du PLF 2024 avait intégré cet enjeu, grâce à une concertation renforcée avec les services chargés des ressources humaines, afin de mieux tenir compte des perspectives de redéploiements des effectifs entre les programmes. Le besoin important en agents titulaires (+93 ETP sur un schéma d’emplois de +165 ETP) en 2024, devrait conduire à limiter le recours à des agents contractuels.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 ###### 2 - Une exécution du titre 3 en hausse
 
@@ -1074,7 +1046,6 @@ Cette forte baisse s’explique principalement par l’absence de surcoût lié 
 En outre, l’administration consulaire est engagée depuis plusieurs années sur la voie d’une simplification et d’une dématérialisation de ses procédures afin de faciliter les démarches des usagers et de réaliser des gains de productivité, permettant des économies de fonctionnement. L’inscription en ligne au Registre, l’envoi postal sécurisé des passeports ou encore l’alignement du processus de production des cartes nationales d’identité sur celui des passeports ont constitué des avancées significatives en la matière.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 c) Programme 185
 
@@ -1109,7 +1080,6 @@ En ce qui concerne les CIOMP, les dépenses ont augmenté de 3 % en euros entre 
 Pour 2023, l’évolution s’explique par un moindre appel à la facilité européenne de paix (FEP), 39,8 M€ ayant été exécutés contre 67,8 M€ provisionnés en LFI, et par le retrait programmé de la mission des Nations Unies pour la stabilisation du Mali (MINUSMA). Ces moindres dépenses ont été compensées par des redéploiements et des crédits complémentaires dégagés sur l’ensemble du P105 dans le cadre du schéma de fin de gestion.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 L’augmentation des contributions aux organisations internationales dans le domaine de la sécurité et la prévention des conflits s’est également traduite en consommation par :
 
@@ -1142,7 +1112,6 @@ En 2023, la LFI allouait un montant de 105,75 M€ à l’aide à la scolarité 
 Après une baisse ponctuelle de l’enveloppe à 94,2 M€ en 2022 visant notamment à apurer l’excédent de trésorerie de l’AEFE généré à l’occasion de la crise sanitaire (la « soulte » comptable), les crédits alloués aux bourses scolaires ont retrouvé leur niveau de 2021 (104,44 M€) ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 - 1,3 M€ consacrés à l’accompagnement scolaire des élèves en situation de handicap maintenu au même niveau que 2022. Depuis la rentrée scolaire 2021/2022, ce dispositif a été élargi à tous les élèves en situation de handicap, sans condition de ressources.
 
@@ -1169,7 +1138,6 @@ c) Programme 185
 Les dépenses d’intervention (titre 6) s’élèvent à 146,9 M€ (en CP) en 2023, soit une baisse de 5,6 M€ à périmètre courant par rapport à 2022 et une hausse de 2,5 M€ à périmètre constant. En effet, en 2022, les crédits d’intervention comprenaient 6,8 M€ de crédits pour le volet touristique du PRTT et 1,3 M€ de crédits versés à Atout France correspondant à la quote-part des recettes visas attribuée à l’opérateur.
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 Les crédits d’intervention sont mis en œuvre sous la forme :
 
@@ -1211,7 +1179,6 @@ Sur le P105, les crédits accordés pour l’entretien lourd à l’étranger en
 - Ouagadougou (3,6M€) : création de 28 logements sur le campus.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 En administration centrale, le budget d’entretien lourd est resté quasiment stable (10,5 M€ en AE en LFI 2023 contre 8 M€ en AE en LFI 2022). En exécution, au 31 décembre 2023, la consommation réelle était de 1,6 M€ en AE et 1 M€ en CP. Cette forte sous-consommation s’explique par la comptabilisation d’une atténuation de dépense de 1,7 M€ en AE=CP d’une part, et par deux grands projets d’entretien - maintenance et entretien lourd des sites - qui ont subi d’importants décalages d’autre part. Le projet de rénovation de l’ensemble immobilier du Quai d’Orsay (projet « QO21 ») a également été décalé, du fait de retards successifs dans la conduite des opérations.
 
@@ -1240,7 +1207,6 @@ Ces nouveaux moyens dans le domaine du numérique ont été consacrés :
 - à la migration vers la solution DPhone : 4,22 M€ en AE et 3,52 M€ CP ont été affectés à la migration du parc de smartphone Smarteo vers la solution dPhone, afin de renforcer la protection des informations sensibles. Ce déploiement devait s’achever début 2024.
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
 
 - à la Softphonie : 371 000 € en AE = CP. 4 000 licences Softphonie ont été acquises en
 
@@ -1281,7 +1247,6 @@ Sur le programme 105, le montant total des crédits dégelés s’élève à 23,
 [^27]: 27 Loi de finances de fin de gestion n° 2023-1114 du 30 novembre 2023.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 b) Programme 151
 
@@ -1314,7 +1279,6 @@ Les déterminants à moyen et long termes des principales dépenses de la missio
 Les principales dépenses de la mission ont un caractère assez rigide en raison de la part importante que représentent les contributions obligatoires de la France aux organisations internationales, ce qui contraint la marge de manœuvre du ministère. La flexibilité du MEAE est faible face aux aléas budgétaires d’envergure.
 
 <!-- p. 45 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 45 -->
 
 Le volume d’engagements qui donnera lieu à des décaissements futurs est d’environ 168,5 M€, correspondant aux restes à payer constatés au 31 décembre 2023. Par ailleurs, des opérations d’investissement nouvelles ou en cours ayant trait à l’immobilier en France et à l’étranger ainsi que les opérations de sécurisation des sites donneront lieu à des engagements et des décaissements
 
@@ -1361,7 +1325,6 @@ Pour le programme 105, les restes à payer concernent :
 - des travaux de sécurisation de postes diplomatiques et consulaires.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Les restes à payer du programme 151 concernent principalement des projets informatiques pour la modernisation de l’administration consulaire, des dépenses relatives à l’achat de documents sécurisés.
 
@@ -1398,7 +1361,6 @@ Le rapport sur l’impact environnemental des dépenses de l’État d’octobre
 Les contributions internationales avec un impact favorable sur l’environnement, versées depuis le programme 105, résultent principalement de l’adhésion à des organisations et convention de protection de l’environnement de la biodiversité : programme des Nations unies pour l’environnement (PNUE), Convention Cadre sur les Changements Climatiques (CNUCC),
 
 <!-- p. 47 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 47 -->
 
 Organisation Météorologique Mondiale (OMM) ou encore à l’Autorité Internationale des Fonds Marins (AIFM). La part des contributions concourant à des objectifs environnementaux représente 3,51 % du total des contributions internationales (indicateur 2.3 du projet annuel de performance), contre 4,31 % en 2020, du fait de l’accroissement de l’assiette, avec en particulier le financement de la Facilité européenne pour la paix.
 
@@ -1407,7 +1369,6 @@ Quelques actions avec un impact favorable sur l’environnement peuvent égaleme
 La cotation de la mission en matière d’impact environnemental demeure toutefois perfectible, aucun impact négatif sur l’environnement de l’activité du réseau n’étant recensé. Une analyse plus fine pourrait être conduite à la fois sur les dépenses vertes et brunes, ce dont convient le ministère. À titre d’exemple, les dépenses de transport des déplacements temporaires des agents du ministère s’établissent à 11 M€ pour les trois programmes de la mission, dont 10,3 M€ de billets d’avion. Par ailleurs, une comptabilisation des opérations de rénovation thermique du réseau pourrait être menée. En effet, le ministère dispose d’une vision agrégée des crédits engagés en matière de rénovation des bâtiments du parc immobilier ministériel, qui s’élèvent à 8,4 M € en AE et 5,9 M€ en CP en 2023.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1438,7 +1399,6 @@ Le second nouveau sous-indicateur été inséré sous l’indicateur 2.3 « Prom
 À l’objectif 3 « Assurer un service diplomatique efficient et de qualité », deux indicateurs « transversaux » ont été supprimés avec leurs sous-indicateurs. L’indicateur 3.1, qui mesurait la « part des bénéficiaires de l’obligation d’emploi prévue par la loi 87-517 du 10 juillet 1987 », a été abandonné car l’obligation d’emploi des travailleurs handicapés fait déjà l’objet d’un rapport annuel rédigé par la Direction générale de l’administration et de la fonction publique (DGAFP).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 L’indicateur 3.2 au sujet de « l’efficience de la fonction support » a été retiré du fait de son absence de qualité « transversale ». En effet, les indicateurs « transversaux » permettent des comparaisons interministérielles en matière d’efficience dans divers domaines de l’action publique mais celui-là dispose d’une portée comparative trop limitée. Les autres indicateurs « transversaux » concernant la gestion immobilière, les grands projets d’investissements et la fonction achat ont été pour leur part maintenus.
 
@@ -1481,7 +1441,6 @@ Aucune revue de dépenses n’a été effectuée en 2023 sur le périmètre de l
 L’arrêt d’Action Publique 2022 ainsi que les annonces du Président de la République en mars 2023, d’une hausse des crédits de 20 % et d’une augmentation de 700 ETP d’ici 2027, ont permis de mettre fin à une réduction tendancielle des moyens. Toutefois, les nouveaux moyens consacrés à certaines politiques portées par le ministère ne doivent pas exonérer le MEAE de maintenir un effort de maîtrise et d’optimisation de la dépense.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ### III - Les crédits consacrés aux jeunes de 15 à 25 ans
 
@@ -1530,7 +1489,6 @@ Il n’y a pas de dépenses fiscales rattachées à la mission.
 La question de l’inscription de la dépense relative aux indemnités de résidence à l’étranger (IRE) sur la ligne de dépense fiscale n° 120124 « exonération totale ou partielle versées aux salariés détachés à l’étranger » peut être posée. Le ministère souligne que, conformément à l’article 5 du décret n°67-290 du 28 mars 1967, l’IRE vise à « compenser forfaitairement les charges liées aux fonctions exercées, aux conditions d'exercice de ces fonctions et aux conditions locales d'existence ». À ce titre, il a été considéré que l’IRE s’inscrivait dans une logique de déduction forfaitaire de charges et que son exonération de l’impôt sur le revenu constituait une modalité particulière de calcul de l’impôt et non un écart à l’application de la norme, en application de l’article 81 du code général des impôts.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Toutefois, cette qualification pourrait être revue, de même que la fiscalisation éventuelle de l’IRE, le rôle de l’indemnité étant parfois assez éloigné de celui conféré par le décret. En effet, l’IRE intervient également en remplacement des primes d’administration centrale (IFSE, CIA) qui constituent des éléments à part entière de rémunération. Une fiscalisation de cette part pourrait être étudiée a minima. En outre, le montant de l’IRE est parfois peu corrélé aux conditions de vie locales et au poids des charges auxquelles les agents doivent faire face comme l’absence de modulation selon la présence du conjoint et d’enfants, ou selon la mise à disposition d’un logement de fonction. Enfin, dans la pratique, un montant élevé d’IRE constitue souvent un élément d’attractivité pour certains postes, ainsi qu’un moyen de compenser de moindres rémunérations lors du passage en administration centrale, ces dernières ayant pourtant fait l’objet de revalorisations récentes à l’occasion de la réforme de la haute fonction publique. Compte tenu de ces éléments et de la forte progression de l’IRE, qui représentait 384 M€ en 2022, soit près de 40 % de la masse salariale du MEAE, une réflexion globale sur la rémunération des agents à l’étranger pourrait être menée.
 
@@ -1597,7 +1555,6 @@ Emplois hors plafond plafond - Prévision Emplois hors plafond plafond - Réalis
 Source : Cour des comptes
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### 1 - L’AEFE
 
@@ -1646,7 +1603,6 @@ La SCSP notifiée à Campus France en 2023 s’établit à 3,4 M€, en légère
 Les ressources propres représentent 10,8 M€ en 2023, soit 41,4 % des ressources l’opérateur, un niveau supérieur à l’objectif fixé dans le contrat d’objectifs et de performance mais en net recul par rapport à 2021 (47,7 %). Cette baisse s’explique par la disparition des recettes engendrées par le système de protection sociale des étudiants et chercheurs étrangers
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 (775 000 € en 2021) et par le déploiement d’un nouveau logiciel comptable et financier ayant entraîné un retard de facturation et l’encaissement de certaines recettes.
 
@@ -1703,7 +1659,6 @@ c) Dépenses de personnel et masse salariale
 En LFI 2023, les effectifs sous plafond de l’Institut français sont restés stables à 143 ETPT, après un relèvement de deux ETPT du plafond d’emplois en 2022. Ce plafond a été consommé à 97 %, avec 143 ETPT sous plafond et 23 hors plafond. Les effectifs hors plafond ont été portés à 22,54 ETPT en budget rectificatif, une augmentation de 1,34 ETPT ayant été attribuée dans le cadre du projet de fonds d’appui à l’entrepreneuriat culturel.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 La masse salariale s’établit à 13,9 M€ en 2023, en augmentation de 8,1 % par rapport à 2022. Cette hausse conséquente s’explique par les revalorisations salariales consenties pour s’aligner sur la revalorisation du point d’indice de juillet 2022 (+3,5 %), par le recrutement de quatre chargés de mission dans le cadre du fonds d’appui à l’entrepreneuriat culturel, et par des mesures prévues dans l’accord d’entreprise. Cette hausse substantielle appelle toutefois un suivi attentif dans les années à venir afin de contenir la progression de la masse salariale.
 
@@ -1766,7 +1721,6 @@ Au cours de la dernière décennie, la mission Action extérieure de l’État, 
 ## Annexes
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1793,7 +1747,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : exécution de la mission
 
@@ -1830,7 +1783,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- tableau id=p068-t134 pages=68 -->
 - **Titre** : 2- Exécution par titres
@@ -1922,7 +1874,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- p. 71 -->
 
@@ -1938,7 +1889,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t122 pages=72 -->
 - **Titre** : 4- Taux d’exécution des crédits disponibles
@@ -2008,7 +1958,6 @@ Le rattachement de crédits de fonds de concours et attributions de produits sur
 - Le produit des cessions de biens mobiliers reçus de tiers situés en métropole (0,1 M€) ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 - Le produit de la rémunération de certains services rendus par le ministère des affaires étrangères (0,05 M€) ;
 
@@ -2073,7 +2022,6 @@ Le suivi de l’exécution en recettes et en dépenses donne lieu à des échang
 En centrale, chaque fonds est suivi par un seul service, réduisant le risque d’erreur dans le suivi du fonds. Chorus ne traitant pas cette information de manière automatique, les services prescripteurs ont été sensibilisés à la nécessité de correctement imputer la dépense sur le fonds correspondant pour en permettre le suivi.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Les montants de reports ouverts au titre des crédits 2023 se sont élevés sur la mission à 75,03 M€ en AE et 29,31M€ en CP, dont 12,07 M€ en AE et 13,99 M€ en CP au titre des reports de fonds de concours et attribution de produits.
 
@@ -2136,7 +2084,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p078-t096 pages=78 -->
 | Programme récepteur | Programme émetteur | Ministère | Objet du mouvement › Financement par le ministère des armées des dépenses de fonctionnement et d’équipement des personnels affectés | AE (€) | CP (€) |
@@ -2182,7 +2129,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- tableau id=p080-t116 pages=80 -->
 - **Titre** : Transfert sortants (HT2) :

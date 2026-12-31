@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -100,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Direction de l’action du Gouvernement
 
@@ -116,7 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l’action du Gouvernement Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -166,7 +163,6 @@ Enfin, le programme 333 regroupe les crédits de fonctionnement courant des dire
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Direction de l’action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2012 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -206,7 +202,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Direction de l’action du Gouvernement 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -262,10 +257,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Direction de l’action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2012 -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Direction de l’action du Gouvernement 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -324,10 +317,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Direction de l’action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2012 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 129 -->
 
 # Coordination du travail gouvernemental
 
@@ -349,7 +340,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Coordination du travail gouvernemental Programme n° 129 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -374,7 +364,6 @@ En ce qui concerne les politiques publiques de lutte contre la drogue et la toxi
 S’agissant du taux d’emploi des personnes handicapées, le résultat est stable par rapport à 2011 et s’établit à 4,6 %. Du point de vue du contribuable, la direction des services administratifs et financiers (DSAF) a maintenu ses efforts de rationalisation de la dépense publique. Enfin, du point de vue de l’usager, le secrétariat général de la défense et de la sécurité nationale (SGDSN) est responsable de l’amélioration de la sécurité des systèmes d’information de l’État. L’indicateur associé mesurant le niveau de sécurité des systèmes d’information de l’État s’est légèrement dégradé. En effet, en raison des attaques de grande ampleur qui ont visé les systèmes d’information français, étatiques comme privés, il a été décidé de renforcer très sensiblement le nombre et le niveau des exigences en matière de sécurité qui sont utilisés dans la mesure de l’indicateur.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 129 Coordination du travail gouvernemental 17 -->
 
 Le centre d’analyse stratégique (CAS), dont l’objectif est d’éclairer la décision politique en offrant une expertise reconnue, a pu diffuser aux usagers ses travaux ainsi que ceux des organismes qui lui sont rattachés. De même, les résultats du centre en matière de visibilité médiatique et de satisfaction à l’égard de ses travaux ont dépassé les prévisions. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -417,7 +406,6 @@ Le centre d’analyse stratégique (CAS), dont l’objectif est d’éclairer la
 ### INDICATEUR 7.1 Taux de déficit de transposition des directives européennes
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -441,7 +429,6 @@ Commentaires techniques
 Sources des données : les données sont fournies par le secrétariat général du Gouvernement. Sous-indicateur 1 : « Taux d’exécution des lois de plus de six mois promulguées depuis le début de la législature ». Cet indicateur vise à mesurer le taux d’application des lois promulguées pendant la treizième législature, compte tenu d’un délai raisonnable de six mois entre la promulgation d’une loi et la mise en œuvre de ses mesures d’application. Une mesure d’application est considérée comme définitivement mise en œuvre une fois que l’ensemble des décrets nécessaires à son application a été publié. Pour 2010 et 2011, ce taux correspond à la part des mesures d’application mises en œuvre au 31 décembre de l’année N en application des lois promulguées entre le début de la treizième législature et le 30 juin de l’année N sur le nombre total des mesures d’application identifiées comme devant être mises en œuvre pour l’application des lois promulguées sur cette période. Pour 2012, il correspond à l’ensemble des mesures d’application mises en œuvre au terme de la mandature en application de toutes les lois promulguées pendant la treizième législature sur le nombre total des mesures d’application identifiées comme devant être mises en œuvre pour l’application de ces lois. La dernière loi promulguée au cours de la treizième législature est la loi n° 2012-410 du 27 mars 2012 relative à la protection de l’identité et les mesures d’application recensées sont celles mises en œuvre au 15 mai 2012. Mode de calcul Pour 2010 et 2011 : Numérateur : nombre de mesures d’application des lois promulguées entre le début de la treizième législature et le 30 juin de l’année N, qui ont été effectivement mises en œuvre entre le début de la treizième législature et le 31 décembre de l’année N. Dénominateur : nombre total de mesures d’application nécessaires à l’application des lois promulguées entre le début de la treizième législature et le 30 juin de l’année N. Pour 2012 : Numérateur : nombre de mesures d’application des lois promulguées pendant la treizième législature, qui ont été effectivement mises en œuvre entre le début de la treizième législature et le 15 mai 2012. Dénominateur : nombre total de mesures d’application nécessaires à l’application des lois promulguées pendant la treizième législature.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 19 -->
 
 Décomposition par ministère Réalisation 2012 (en pourcentage) Taux d’application des lois promulguées pendant la treizième législature, au 15 mai 2012  : 85 % Premier ministre 73 % Ministère des affaires étrangères 82 % Ministère de la défense 80 % Ministère de l’écologie 88 % Ministère de la justice 87 % Ministère de l’intérieur 89 % Ministère de l’économie 90 % Ministère du travail 79 % Ministère de l’éducation nationale 94 % Ministère du budget 85 % Ministère de l’agriculture et de la pêche 85 % Ministère de la culture 93 % Ministère des solidarités 84 % Ministère de la fonction publique 77 % Ministère de l’enseignement supérieur et de la recherche 96 % Ministère de la ville 83 % Ministère des sports 62 % Sous-indicateur 2 : « Taux d’exécution des lois promulguées au cours de la dernière session parlementaire » Cet indicateur vise à mesurer le taux d’application des lois promulguées au cours de la dernière session parlementaire, compte tenu d’un délai raisonnable de six mois entre la promulgation d’une loi et la mise en œuvre de ses mesures d’application. Pour 2010 et 2011, il représente la part des mesures d’application mises en œuvre au 31 décembre de l’année N en application des lois promulguées entre le 1
 
@@ -458,7 +445,6 @@ er juillet de l’année N-1 et le 30 juin de l’année N. Pour 2012 : Numérat
 er juillet 2011 et jusqu’à la loi n° 2012-410 du 27 mars 2012 relative à la protection de l’identité, qui ont été effectivement mises en œuvre entre le 1 er juillet 2011 et le 15 mai 2012. Dénominateur : nombre total de mesures nécessaires à l’application des lois, promulguées sur la même période.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Décomposition par ministère Réalisation 2012 (en pourcentage) Taux d’exécution des lois promulguées au cours de la dernière session parlementaire, au 15 mai 2012 40% Pour des raisons de lisibilité des tableaux retraçant les deux sous indicateurs par ministère, les ministères y sont désignés sous un libellé court. Le libellé intégral des ministères est le suivant :
 
@@ -507,7 +493,6 @@ La nette diminution du taux d’application des lois promulguées au cours de la
 Le bilan 2012 de l’application de l’ensemble des lois promulguées au cours de la treizième législature démontre la cohérence de l’ensemble du dispositif qui a permis d’atteindre un taux d’application sans précédent de 85 % sur l’ensemble des lois de la treizième législature.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 21 -->
 
 ### OBJECTIF n° 2 : Améliorer l’information du citoyen sur les actions du Gouvernement
 
@@ -543,7 +528,6 @@ Le contexte électoral semble expliquer principalement ces résultats. En effet,
 Le nombre global de campagnes réalisées par le Gouvernement et les pouvoirs publics était de 126 en 2011 contre 106 en 2012.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### OBJECTIF n° 3 : Optimiser le coût et la gestion des fonctions support
 
@@ -601,7 +585,6 @@ Sources des données Les données sont fournies par la division du patrimoine et
 - dénominateur : surface utile brute (SUB) en m².
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 23 -->
 
 Le ratio « entretien lourd / SUB » :
 
@@ -660,7 +643,6 @@ Commentaires techniques
 Sources des données : Les données sont fournies par la division du patrimoine et de la logistique (DPL) et la division des systèmes d’information (DSI) de la DSAF. Mode de calcul : Inventaire des projets immobiliers et informatiques.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Les chiffres tiennent compte des opérations réceptionnées pendant l'année considérée.
 
@@ -701,7 +683,6 @@ Les résultats des indicateurs immobiliers doivent être lus à la lumière des 
 Ratio SUB / SHON
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 25 -->
 
 En l’absence de travaux structurants modifiant l’architecture et la structure des bâtiments, les variations de cet indicateur sont peu significatives. Elles résultent, le cas échéant, de la conjonction entre l’évolution du périmètre des sites gérés et les modifications marginales de surfaces utiles brutes engendrées par certains travaux ponctuels d’aménagement.
 
@@ -728,7 +709,6 @@ Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-5
 La progression de 0,05 point entre 2011 et 2012 (4,62 % contre 4,57 %) confirme la politique volontariste et dynamique en matière de diversité qui s’est notamment traduite par la signature de la convention avec le FIPHFP (formation, sensibilisation, recrutement et maintien dans l’emploi des personnes en situation de handicap). Les actions menées dans le cadre de la politique en faveur des bénéficiaires de l’obligation d’emploi ont permis de dépasser les prévisions effectuées en milieu d’année 2012.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### OBJECTIF n° 4 : Améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies
 
@@ -763,7 +743,6 @@ Sources des données Les éléments d’ordre financier sont fournis par les rap
 Sous-indicateur « Niveau de connaissance des citoyens sur le danger des drogues » Un sondage a été réalisé en décembre 2012 puis à nouveau au début de 2013 par l’institut IPSOS auprès d’un échantillon de 977 personnes représentatif de la population française selon la méthode des quotas. Neuf affirmations sur les drogues illicites, l’alcool et le tabac, ont été soumises aux personnes interrogées qui devaient les confirmer ou les infirmer. Ces questions portaient à la fois sur les dangers pour la santé et les dangers par rapport à la société. Les résultats indiquent que 65,3 % des sondés ont donné une bonne réponse. L’analyse des résultats des bonnes réponses par rapport au type de question montre une relative bonne connaissance par nos concitoyens des dangers sanitaires des drogues et une moins bonne connaissance des dangers sociétaux.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 27 -->
 
 Ces résultats restent inférieurs aux prévisions initiales qui avaient été établies en l’absence d’historique (première année de sondage). De plus, l’année 2012 a été pour la MILDT une année de transition entre deux plans gouvernementaux. Ces résultats devraient toutefois permettre à la MILDT d’orienter son action pendant la durée du nouveau plan gouvernemental 2013-2015 vers des actions de formation et d’information qui prennent mieux en compte ces méconnaissances. Ces actions pourraient être orientées tant vers les professionnels des addictions que du grand public. Il s’agit pour la MILDT de développer une stratégie de prévention cohérente adaptée à la problématique rencontrée. La cible pour 2013 a été reconduite pour 2015 mais elle pourrait être revue à la baisse dans le projet annuel de performances pour 2014. Sous-indicateur « Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues » Les résultats sont conformes aux prévisions de 2012. Ils témoignent de la mobilisation des chefs de projets territoriaux pour impulser des actions cofinancées tant par les services déconcentrés que par les agences régionales de santé, les collectivités territoriales (conseils généraux, conseils régionaux, communes) et certains partenaires privés. Les crédits accordés aux chefs de projet semblent être de véritables crédits d’impulsion et de coordination qui permettent de démultiplier l’action de l’État dans les territoires. L’analyse plus approfondie des résultats par département montre qu’au-delà du résultat moyen, l’implication des chefs de projet départementaux est variable. Le dialogue de gestion entre la MILDT et ses chefs de projet permet ensuite d’analyser les difficultés rencontrées par certains pour obtenir des co-financements et de dégager avec eux des pistes d’action pour mieux mobiliser des partenaires. OBJECTIF n° 5 : Eclairer la décision politique en offrant une expertise reconnue
 
@@ -784,14 +763,12 @@ Commentaires techniques
 Sources des données Le suivi des sous-indicateurs pour le centre d’analyse stratégique (CAS) et les organismes qui lui sont rattachés est assuré par le secrétariat général du CAS. Mode de calcul Sous-indicateur 1 : « Diffusion des publications du CAS et des organismes rattachés » Ce sous-indicateur retrace le nombre de publications téléchargées annuellement depuis le site Internet du CAS, du centre d'études prospectives et d'informations internationales (CEPII) et de chacun des quatre organismes qui lui sont rattachés (conseil d’analyse économique, conseil d’orientation des retraites, conseil d’analyse de la société, conseil d’orientation pour l’emploi). Les données sont issues des statistiques mensuelles de consultation fournies par une société prestataire de services. Sous-indicateur 2 : « Visibilité médiatique des travaux du CAS et des organismes rattachés » Ce sous-indicateur rend compte, pour une année donnée, du nombre de références au CAS et aux organismes qui lui sont rattachés dans tous les supports médiatiques confondus (presse écrite, Internet, radio, télévision). Les données sont obtenues mensuellement à partir des restitutions fournies par un prestataire de services. Sous-indicateur 3 : « Taux de satisfaction à l’égard des travaux stratégiques et prospectifs » Ce sous-indicateur mesure le degré de satisfaction à l’égard de certains travaux du CAS et des organismes qui lui sont rattachés. L’échantillon retenu se limite aux acteurs de la décision politique à qui les travaux sont prioritairement destinés. Le taux de satisfaction est le résultat d’une enquête annuelle menée auprès des principaux acteurs auxquels les travaux sont prioritairement destinés. Numérateur : nombre de personnes se déclarant très satisfaites ou plutôt satisfaites. Dénominateur : nombre total de personnes ayant répondu à l’enquête de satisfaction. ANALYSE DES RÉSULTATS
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Le centre d’analyse stratégique (CAS) est chargé d’une mission d’expertise et d’aide à la décision pour la conduite des politiques publiques. À cette fin, il élabore des rapports, recommandations et avis, à la demande du Premier ministre, des ministères, du Parlement et de sa propre initiative, dans le cadre de son programme de travail annuel.
 
 La reconnaissance de l’expertise des publications du CAS (y compris celles du CEPII et des organismes qui lui sont rattachés) est appréhendée au regard de l’indicateur « diffusion des travaux stratégiques et prospectifs » dont le dispositif vise à couvrir l’ensemble des travaux et publications de l’année. En 2012, le centre d’analyse stratégique, le CEPII et les organismes rattachés ont produit 24 rapports et documents, dont 14 pour le CAS. Le centre a également publié 57 notes d’analyse (contre 52 en 2011). L’ensemble des travaux sont en ligne sur le site du CAS. En 2012, grâce notamment à la mise en œuvre depuis 2011 de nouveaux instruments de communication (nouvelle maquette des publications, nouveau site Internet, réseaux sociaux), le nombre des visiteurs sur le site du CAS a enregistré pour la deuxième année consécutive une forte hausse (+ 30 %). La diffusion des publications du CAS est un sous-indicateur mis en œuvre en 2011. Les résultats pour 2011 concernaient le CAS et le CEPII. En 2012, le périmètre est élargi à l’ensemble des organismes relevant de l’action 11 « Stratégie et prospective ». Le nombre de téléchargements comptabilisés en 2012 s’élève à 277 472, dont 158 386 pour le CAS (contre 133 766 en 2011). Ce résultat sensiblement supérieur à la prévision illustre l’intérêt du public pour les travaux du CAS, du CEPII et des organismes de conseil. À titre d’exemple, pour le CAS, la note d’analyse relative à « l’entrepreneuriat en France » a été téléchargée plus de 2 200 fois pendant les deux derniers mois de l’année et le rapport « aider les parents à être parents » plus de 1 700 fois pour le dernier trimestre 2012. Pour le CEPII, « le panorama de l’économie mondiale » a été téléchargé plus de 1 100 fois au cours de l’année ; pour le COR, on dénombre plus de 1 400 téléchargements du onzième rapport « retraites : perspectives 2020, 2040 et 2060 » au cours de la deuxième quinzaine de décembre. Concernant la visibilité médiatique des travaux du CAS et des organismes rattachés, le nombre de références au CAS continue d’augmenter, passant de 6 475 en 2011 à 7 818 en 2012. Cette évolution varie suivant les supports, en 2012, la plus forte évolution constatée pour le CAS a concerné les médias de l’audiovisuel (+ 63 %). Cette tendance s’explique également par une plus forte visibilité médiatique des travaux du centre, notamment sur Internet, média sur lequel les références du centre passent de 1 877 à 2 214. Les références relatives aux articles de presse, parus tous médias confondus, représentent pour le CAS un total de 3 133. Le nombre de références aux travaux du CEPII et des conseils est de 3 922. Le chiffre total des références au CAS, au CEPII et aux conseils est en 2012 de 14 873 (contre 10 827 en 2011). Enfin, le taux de satisfaction à l’égard des travaux stratégiques et prospectifs, mesuré une première fois en 2011 pour les seuls travaux produits par le centre d’analyse stratégique (notes d’analyse, rapports et documents), a été étendu en 2012 au CEPII et à l’ensemble des organismes de conseil. Il s’établit à 78 %. Même si ce résultat doit être apprécié dans la durée, il rend compte des profondes modifications opérées sur le format et le contenu des publications et de l’important travail mené pour rendre ces dernières plus opérationnelles. Ainsi, les propositions sont plus clairement identifiables. En 2012, 158 propositions et recommandations ont été formulées dans les notes d’analyse, les rapports et documents du CAS. Une grande majorité des décideurs publics ayant répondu à l’enquête de satisfaction reconnaît que le contenu des publications des organismes de conseil rattachés au Premier ministre est pertinent, en phase avec l’actualité et considère que les préconisations sont une aide utile à la décision.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 29 -->
 
 ### OBJECTIF n° 6 : Améliorer la sécurité des systèmes d’information de l’Etat
 
@@ -829,7 +806,6 @@ Le sous-indicateur relatif à la maturité globale en sécurité des systèmes d
 - par les mesures d’économies dans les investissements ou dans l’affectation de ressources humaines qui retardent l’évolution de la maturité. L’avancement des grands projets interministériels en matière de sécurité des systèmes d’information est satisfaisant.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Le résultat de l’indicateur est légèrement supérieur à la prévision pour 2012. La connexion des ministères au centre de détection des attaques se poursuit, atteignant 80 %. Le catalogue des produits de sécurité qualifiés s’enrichit, même si l’indicateur est en légère diminution car de nouveaux besoins ont été pris en compte (sondes de détection, pare-feu pour les systèmes industriels, smartphones et tablettes). De plus, même si le déploiement de smartphones sécurisés pour les autorités a pris du retard, en raison de l’évolution très rapide des technologies grand public, celui des réseaux de terminaux de haute sécurité et résilients se fait rapidement (près de 6 000 abonnés au réseau Rimbaud et plus de 200 sites équipés de terminaux ISIS, dont 50 en Ile-de-France. OBJECTIF n° 7 : Favoriser la transposition, dans les meilleurs délais, des directives européennes en droit interne
 
@@ -862,7 +838,6 @@ De fait, la transposition des directives intéressant le marché unique a beauco
 En France, si le secrétariat général des affaires européennes (SGAE) a bien une mission d’impulsion et de coordination en matière de transposition des directives, son action n’en demeure pas moins indirecte et de nombreux autres acteurs jouent un rôle décisif dans l’action de transposition : les ministères, pour la rédaction des dispositions législatives et réglementaires ; les cabinets ministériels et le cabinet du Premier ministre, avec l’appui du secrétariat général du Gouvernement, pour l’arbitrage sur le contenu et le calendrier de validation des textes ; le Parlement, pour le calendrier d’adoption des dispositions législatives ; le secrétariat général du Gouvernement, pour le suivi des contreseings et la publication des textes.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 31 -->
 
 Pour l’année 2012, le taux français de déficit de transposition des directives européennes a atteint un résultat de 0,3 %, ce qui a permis à la France de se classer 6ème sur 27 pour la première fois depuis la publication du tableau d’affichage du marché intérieur de la Commission européenne, ce qui représente quatre directives en retard de transposition seulement. Le taux moyen communautaire est de 0,9 %.
 
@@ -871,7 +846,6 @@ En 2012, de nombreuses dispositions de niveau législatif ainsi que leurs décre
 Pour 2013, la France peut espérer afficher un bon résultat au premier semestre mais le stock des directives à transposer au niveau législatif se reconstitue et même si le Gouvernement et le Parlement conjuguent leurs efforts en programmant au mieux les travaux d’adoption des véhicules par un dialogue efficace et constructif au sein du comité de liaison, il sera plus difficile au second semestre d’arriver à ne pas dépasser le plafond de 1 % assigné par le Conseil européen (soit une quinzaine de directives en retard).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -908,7 +882,6 @@ Pour 2013, la France peut espérer afficher un bon résultat au premier semestre
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 129 Coordination du travail gouvernemental 33 -->
 
 <!-- tableau id=p033-t254 pages=33 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
@@ -941,7 +914,6 @@ Pour 2013, la France peut espérer afficher un bon résultat au premier semestre
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -973,7 +945,6 @@ Pour 2013, la France peut espérer afficher un bon résultat au premier semestre
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 129 Coordination du travail gouvernemental 35 -->
 
 <!-- tableau id=p035-t254 pages=35 lignes="Prévision LFI 2011|Consommation 2011" -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
@@ -1003,7 +974,6 @@ Pour 2013, la France peut espérer afficher un bon résultat au premier semestre
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1027,7 +997,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 129 Coordination du travail gouvernemental 37 -->
 
 <!-- tableau id=p037-t236 pages=37 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1068,7 +1037,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1114,7 +1082,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 129 Coordination du travail gouvernemental 39 -->
 
 <!-- tableau id=p039-t137 pages=39 -->
 - **Titre** : DÉCRET D’ANNULATION DE FONDS DE CONCOURS ET D’ATTRIBUTION DE PRODUITS
@@ -1174,7 +1141,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p040-t230 pages=40 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -1196,7 +1162,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 129 Coordination du travail gouvernemental 41 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1220,7 +1185,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2012 ou 2011) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1267,7 +1231,6 @@ Les amendements adoptés par le Parlement à l’automne 2011 ont eu pour effet 
 - de diminuer les crédits de 6 828 791 € en AE et en CP au titre de mesures d’économies supplémentaires se répartissant entre une diminution de 298 294 € des crédits de titre 2 du programme résultant de la suspension du versement aux agents publics de leur rémunération durant le premier jour de leurs congés de maladie ; une minoration de 3 022 181 € correspondant à des économies sur les dépenses de communication et frais de représentation du programme ; une baisse complémentaire de crédits de 3 508 316 €, dont 2 628 754 € au titre du service d’information du Gouvernement ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 43 -->
 
 - d’augmenter les crédits du programme de 506 500 € en AE et en CP au titre de la réserve parlementaire de l’Assemblée nationale et de 898 000 € en AE et en CP au titre de la réserve parlementaire du Sénat ;
 
@@ -1304,7 +1267,6 @@ Les ressources du programme 129 pour 2012 définies par la loi de finances initi
 - de la loi de finances rectificative du 16 août 2012 qui a annulé 47 926 euros de titre 2 au titre de la baisse de 30 % de la rémunération dévolue au Premier ministre et 1 110 000 € en AE et en CP hors titre 2 au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 - de la loi de finances rectificative du 29 décembre 2012 qui a ouvert 368 394 209 € en AE (dont 370 000 000 € en AE au titre de l’opération Fontenay-Ségur et 1 640 000 € d’annulation de crédits sans emploi) et annulé 10,17 M€ de crédits en CP hors titre 2 devenus sans emploi.
 
@@ -1341,7 +1303,6 @@ La réserve de précaution portant sur les crédits ouverts dans la loi de finan
 - surgel au mois de juillet 2012 pour un montant de 5 500 000 € en AE et CP hors titre 2 ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 45 -->
 
 - un dégel de 9 022 018 € en AE en hors titre 2 pour couvrir une partie des besoins identifiés sur le programme pour la fin de gestion (principalement pour les engagements liés au déploiement du réseau interministériel de l’État) ;
 
@@ -1394,7 +1355,6 @@ Les crédits de titre 2 ont été consommés à hauteur de 239 609 840 €, pour
 - un montant de 1 003 635 € a abondé l’action 10 suite à la création de la sous-direction du pilotage des services déconcentrés au sein de la direction des services administratifs et financiers par le décret de transfert n° 2012-703 du 7 mai 2012 ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 - afin d’assurer le versement de primes aux ingénieurs des mines, le décret de transfert n° 2012-1316 du 27 novembre 2012 a abondé l’action 02 de
 
@@ -1434,7 +1394,6 @@ Les crédits de titre 2 ont été consommés à hauteur de 239 609 840 €, pour
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 47 -->
 
 <!-- tableau id=p047-t137 pages=47 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -1495,7 +1454,6 @@ Ce schéma d’emplois s’explique principalement par la création de la Sous-d
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p048-t135 pages=48 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -1525,7 +1483,6 @@ Ce schéma d’emplois s’explique principalement par la création de la Sous-d
 Les effectifs du programme comportent une majorité de titulaires (70,31 %). Les actions 01 « Coordination du travail gouvernemental », 02 « Coordination de la sécurité et de la défense » et 11 « Stratégie et prospective » s’écartent de cette valeur moyenne. La forte proportion de personnels contractuels tient au fait que l’ensemble de ces services recherche des compétences ciblées, liées aux missions particulières qui leur sont confiées. Par ailleurs, les contractuels exercent leurs fonctions en majorité dans des métiers pour lesquels il n’existe pas de filière organisée au sein de la fonction publique et notamment les métiers de la communication, de la publication et de l’informatique de haut niveau. Une grande partie des membres des cabinets sont également des contractuels dont le contrat prend fin avec la cessation des fonctions de cabinet. Le taux de personnels de catégorie A et A+ est élevé (40,58 %) en raison des activités de conception relevant des services du Premier ministre. Seule l’action 10 « Soutien » comporte un fort taux de personnels de catégorie C (44,76 %), compte tenu du regroupement sur cette action des agents en charge des fonctions support.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 49 -->
 
 <!-- tableau id=p049-t114 pages=49 -->
 - **Titre** : Ventilation des emplois - Réalisation 2012 Catégories d'emplois
@@ -1578,7 +1535,6 @@ Les effectifs du programme comportent une majorité de titulaires (70,31 %). Les
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 S’agissant des principaux facteurs d’évolution de la masse salariale, le détail de certains montants n’apparaissant pas au million d’euros dans le tableau est le suivant :
 
@@ -1636,7 +1592,6 @@ Par conséquent, le GVT solde en 2012 est de 2 033 964 €.
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 51 -->
 
 <!-- tableau id=p051-t162 pages=51 -->
 - **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
@@ -1684,7 +1639,6 @@ La ligne « Autres » est principalement composée des chèques cadeaux et de l�
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1805,7 +1759,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^34]: 34 079 765
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 53 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1849,7 +1802,6 @@ Les principaux postes de dépenses concernés par ces restes à payer sont les s
 Les restes à payer du secrétariat général à la défense et à la sécurité nationale (SGDSN) s’élèvent à 55,84 M€ au 31 décembre 2012, dont 29,70 M€ à payer en 2013.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les restes à payer concernent à titre principal la prise à bail de l’immeuble destiné aux besoins d’extension de l’agence nationale de sécurité des systèmes d’information (ANSSI) et des engagements contractuels pluriannuels de type location immobilière, convention de recherche, fonctionnement de services ou maintenance programmée et corrective d'équipements, principalement dans le domaine des installations techniques, réseaux et systèmes d'information et de communication sécurisés interministériels ou gouvernementaux.
 
@@ -1886,7 +1838,6 @@ Le montant des restes à payer de la mission interministérielle de lutte contre
 Ces dépenses de fonctionnement seront intégralement payées en 2013.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 55 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1922,7 +1873,6 @@ Communication de l’État (DISIC) qui ne consomme pas son plafond de 21 ETPT en
 A +               :   34 A                  :   56 B                  :   52 C                  : 170 Contractuels : 279
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1970,7 +1920,6 @@ Intendance Les crédits consommés par l’intendance du Premier ministre s’é
 - en CP : le SIG a restitué au programme 2 M€ et 0,26 M€ au titre de redéploiements entre BOP.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 57 -->
 
 La consommation des crédits du titre 3 s’est élevée en fin d’exercice 2012 à 10,8 M€ en AE et 11,57 M€ en CP. Cette sous-consommation s’explique par la période de réserve électorale et par un effort de réduction des dépenses de fonctionnement.
 
@@ -2011,7 +1960,6 @@ Le montant des crédits de titre 5 de l’actions 01 inscrits au PAP s’élevai
 - 99 487 € pour la plate-forme vidéo du gouvernement.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p058-t163 pages=58 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2049,7 +1997,6 @@ La subvention de 90 000 € versée au centre d’accueil de la presse étrangè
 La montée en puissance des effectifs de l’Agence nationale de la sécurité des systèmes d’information (ANSSI), avec la création prévue de 80 nouveaux emplois en 2012, a été partiellement réalisée (à l’exception de 16 recrutements pris en rémunération début 2013). La sous-consommation d’ETPT par rapport au plafond prévu, outre un effet de vacance frictionnelle induit par un fort turn-over des personnels de l’ANSSI, est principalement due au calendrier, plus étalé que prévu, des nouveaux recrutements spécialisés de l’ANSSI réalisés en 2012. Cette sous-consommation sera résorbée en 2013 par les effets d’extension en année pleine des recrutements 2012 et le comblement des vacances résiduelles.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 59 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2101,7 +2048,6 @@ Les écarts importants entre la prévision présentée dans le projet annuel de 
 La prise à bail susmentionnée pour une période de neuf ans, dont six fermes, nécessitant une ressource en AE de 23,4 M€ en gestion 2012, a été réalisée sans ouverture d’autorisations d’engagement supplémentaires grâce notamment à la réutilisation des AE affectées non engagées (6,5 M€) qui avaient été réservées pour les opérations d’infrastructure destinées à l’extension immobilière de l’ANSSI. L’ANSSI a donc dû revoir la programmation de ses projets et actions en cours de gestion.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL
 
@@ -2134,7 +2080,6 @@ Les dépenses liées aux locaux occupés par les directions et services soutenus
 L’écart avec la prévision est essentiellement dû au changement du schéma immobilier depuis le PAP. Alors que celui-ci prévoyait des dépenses d’investissement pour l’installation de l’extension de l’ANSSI au fort du Mont-Valérien, cette solution s’est avérée limitée et inadaptée en terme de délais par rapport aux objectifs de montée en puissance des moyens et effectifs de l’ANSSI. Une solution locative a été adoptée en septembre 2012 avec la prise à bail d’un immeuble non domanial situé à Paris 15e. La dépense comprend d’une part l’engagement du bail de neuf ans – dont six fermes – pour un montant en 2012 de 23,4 M€ en AE et 0,3 M€ en CP, le lancement des travaux complémentaires d’installation de l’ANSSI (mise en place des réseaux spécifiques informatiques, sécurisation renforcée de l’immeuble) pour un montant de 3,30 M€ en AE et 0,37 M€ en CP, et d’autre part l’installation provisoire de moyens techniques de dévolution (bâtiment modulaire de salle serveurs) au fort du Mont-Valérien pour un montant de 2 M€ en AE et 0,9 M€ en CP.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 61 -->
 
 Par ailleurs, les dépenses immobilières des locaux occupés par le SGDSN – à titre principal sur le site de l’hôtel national des Invalides – s’élève à 3,8 M€ en AE et 3 M€ en CP. L’écart avec la prévision est dû d’une part à la rénovation des locaux d’exploitation du CTG (prévue en investissement) et d’autre part à des défauts d’imputation de prestations immobilières identifiées dans le PAP en fonctionnement courant.
 
@@ -2178,7 +2123,6 @@ Dans le PLF 2012, les crédits du titre 5 de l’action 02 s’élevaient à 101
 Les crédits de la LFI s’élèvent donc à 100 760 000 € en AE et 88 580 000 € en CP.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### Commentaires sur les dépenses d’investissement
 
@@ -2225,7 +2169,6 @@ Programmes interministériels
 Le SGDSN a financé pour 56 469 000 € en AE et 55 596 000 € en CP la poursuite de projets relatifs aux capacités techniques interministérielles. Pour les projets dont un service du ministère de la défense assure la maitrise d’œuvre, 54,9 M€ en AE et 53,9 M€ en CP ont été transférés par décret au budget de ce ministère. L’exécution, outre l’imputation en dépense de fonctionnement mentionnée ci-dessus, a été globalement conforme à la prévision.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 63 -->
 
 <!-- tableau id=p063-t168 pages=63 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2266,7 +2209,6 @@ L’évolution de l’exécution est constituée principalement des :
 - mesures catégorielles ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 - entrées et sorties 2012 et extension en année pleine du schéma d’emploi n-1 ;
 
@@ -2306,7 +2248,6 @@ Des dépenses de titre 3, relevant en principe de l’action 15, ont été imput
 La dotation de l’action « Coordination de la politique européenne » est composée de crédits propres au secrétariat général des affaires européennes et d’un fonds de concours (n° 12-1-1-811) émanant du Conseil de l’Union européenne destiné au remboursement forfaitaire des frais de transports des experts français participant aux réunions ou groupes du Conseil. Le montant du fonds de concours perçu en 2012 est de 251 163 €, ce montant ne donnant lieu à aucune consommation. En effet, les crédits rattachés ont vocation, pour la majeure partie, à faire l’objet d’un transfert vers les ministères concernés par les déplacements au Conseil.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 65 -->
 
 Les dépenses obligatoires du secrétariat général des affaires européennes sont ventilées de la façon suivante :
 
@@ -2342,7 +2283,6 @@ Les principales dépenses de fonctionnement courant sont les suivantes :
 La consommation en titre 2 sur l’action 05 s’est élevée à 98 272 163 € pour une dotation en LFI de 105 375 136 €. Par ailleurs, 800 ETPT ont été consommés pour une dotation de 838 ETPT. Cette consommation en emplois et en crédits légèrement inférieure aux prévisions s’explique principalement par des vacances frictionnelles pour les recrutements des directeurs et directeurs adjoints des directions départementales interministérielles (DDI) et pour les chargés de mission auprès des secrétaires généraux pour les affaires régionales (SGAR). En fin de gestion 2012, 4 273 919 € de crédits hors CAS Pensions ont été annulés par le décret d’avance n° 2012-3011 du 1er décembre 2012, ainsi que 1 528 911 € de crédits de CAS Pensions par le décret de transfert n° 2012-1812 du 19 décembre 2012.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les ETPT consommés par catégories se ventilent de la manière suivante :
 
@@ -2389,7 +2329,6 @@ Aucun mouvement en gestion n’a modifié les ressources du titre 6 de l’actio
 Les crédits consommés s’élèvent à 50 000 € en AE et en CP en 2012. Il s’agit de crédits de l’action 15 imputés par erreur sur cette action.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 67 -->
 
 <!-- tableau id=p067-t147 pages=67 -->
 - **Titre** : ACTION n° 10 : Soutien
@@ -2424,7 +2363,6 @@ Les crédits de personnel de l’action 10 correspondent aux crédits destinés 
 Le montant total des crédits de fonctionnement de l’action 10 inscrits au PAP 2012 s’élevait à 40 897 098 € en AE et 43 512 285 € en CP. Ils ont été portés par amendements à 47 827 117 € en AE et à 44 942 304 € en CP en LFI, dont - 10 479 € en AE et CP au titre de l’amendement portant sur les mesures d’économies et +7 740 000 € en AE et en CP au titre de l’amendement DISIC.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### Évolution des crédits de l’action 10 en cours de gestion 2011 (titre 3, titre 5, titre 6)
 
@@ -2459,7 +2397,6 @@ Les dépenses immobilières et les frais liés aux locaux s’élèvent à 7,19 
 Le coût de l’occupation immobilière s’élève à 14,37 M€ en AE et 16,28 M€ en CP. Il concerne les loyers budgétaires des bâtiments domaniaux, les baux privés et les charges connexes.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 69 -->
 
 <!-- tableau id=p069-t155 pages=69 -->
 - **Titre** : Les dépenses relatives aux loyers budgétaires s’élèvent à 12,22 M€ en AE et en CP. Ces loyers concernent 9 immeubles domaniaux :
@@ -2505,7 +2442,6 @@ En outre, dans la poursuite de la mise à niveau des infrastructures et logiciel
 - l'assistance externalisée dans le cadre de l'outil de gestion des dossiers de la CADA (0,06 M€ en AE) ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 - les prestations d'assistance pour la migration de la messagerie Exchange 2000 vers 2010 (0,11 M€ en AE et en CP)
 
@@ -2534,7 +2470,6 @@ Enfin, 0,13 M€ en AE et CP ont concerné le paiement de la contribution au fon
 Cette dépense correspond aux règlements des indemnités, dommages intérêts ou astreintes auxquels l’État est condamné Elle concerne aussi les honoraires d’experts ou d’huissiers, le paiement des honoraires des défenseurs commis à la défense des agents publics, ainsi que le versement des frais de justice et des intérêts légaux pour l’ensemble des services du Premier ministre. Personnels mis à disposition par des personnes morales autres que l’État : 0,09 M€ en AE et 0,08 M€ en CP.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 71 -->
 
 <!-- tableau id=p071-t150 pages=71 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2576,7 +2511,6 @@ Investissements immobiliers : 1,6 M€ en AE et 1,3 M€ en CP Les investissemen
 - achat de matériels d’impression spécifique pour photographes : 0,03 M€ en AE.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p072-t150 pages=72 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2626,7 +2560,6 @@ Les crédits d’intervention sont destinés aux subventions accordées par la m
 En 2012, les dépenses de personnel de l’action 11 se sont élevées in fine à 12 476 547€ en AE et CP, en raison d’un changement d’imputation intervenu en cours d’année. La consommation des emplois correspondante est de 159,23 ETPT en moyenne annuelle, pour un plafond d’emplois autorisé fixé à 203 ETPT. Cet écart de 1,24 M€ par rapport à la LFI, et de 44 ETPT par rapport au plafond d’emplois autorisé, s’explique notamment par le remplacement tardif de certains départs, et par la nécessité de se conformer au schéma d’emplois en ETP. Les données extraites d’ODE ou de CHORUS font apparaître un écart avec l’exécution des dépenses de personnel relevées dans Farandole. En effet, un emploi d’administrateur INSEE a été décompté à tort au cours des premiers mois de l’année sur l’action 11 au lieu de l’action 03.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 73 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2680,7 +2613,6 @@ L’écart par rapport à la prévision (2,1 M€ en AE et 1,7 M€ en CP) est d
 Les dépenses consacrées à la formation et aux colloques représentent 0,56 M€ en AE et 1,18 M€ en CP, pour une prévision initiale de 1 M€ en AE et 1,5 M€ en CP. L’écart constaté avec la prévision est dû au report de certains événements et au non-engagement des dépenses afférentes (0,54 M€ en AE et 0,33 M€ en CP).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 - Informatique et télécommunications : 0,40 M€ en AE et 0,50 M€ en CP
 
@@ -2727,7 +2659,6 @@ parlementaire de l’Assemblée nationale, a permis d’accorder :
 - un complément de 75 000 € à l’IRES, de 80 000 € à l’IFRI et de 30 000 € à l’IRIS.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 75 -->
 
 <!-- tableau id=p075-t147 pages=75 -->
 - **Titre** : ACTION n° 13 : Ordre de la Légion d’honneur
@@ -2771,7 +2702,6 @@ Tous les crédits disponibles après la mise en réserve ont été versés sous 
 Par amendement, une dotation de 1 500 € en AE et en CP au titre de la réserve parlementaire a été votée alors que le PLF 2012 ne prévoyait pas de crédits sur le titre 6 de l’action 13. Ces crédits n’ont pas été consommés.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p076-t147 pages=76 -->
 - **Titre** : ACTION n° 14 : Ordre de la Libération
@@ -2823,7 +2753,6 @@ Les crédits en LFI de 110 000 € en AE et en CP ont été votés à la suite d
 Aucun mouvement n’a été effectué et aucune réserve n’a été appliquée sur ces crédits. La ressource disponible s’est donc élevée à 110 000 € en AE et en CP.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 77 -->
 
 ### Commentaires sur les dépenses d’intervention
 
@@ -2861,7 +2790,6 @@ La consommation en titre 2 s’est élevée à 1,8 M€ pour une dotation de 1,9
 Le montant total des crédits de titre 3 de l’action 15, inscrits au PAP pour 2012, s’élevait à 6 300 000 €, dont 4 000 000 € de subventions pour charges de service public. La prévision de rattachement de fonds de concours et d’attributions de produits s’élève à 10 000 000 € pour 2012.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les crédits votés en LFI ont évolué par amendement au titre des mesures d’économies de 306 192 € en AE et en CP. Évolution des crédits de l’action en cours de gestion 2012 (ensemble des autres titres) Les crédits disponibles pour l’action 15 après mise en réserve initiale s’élevaient à 20 166 420 €. Ils ont évolué du fait :
 
@@ -2892,7 +2820,6 @@ Les dépenses de fonctionnement autres que celles de personnel (catégorie 31) d
 Les montants inscrits dans le PLF 2012 pour le titre 5, soit 300 000 € en AE et en CP, n’ont pas été modifiés par amendement lors du vote de la LFI. À ces montants s’ajoutent 3 500 000 € de crédits de fonds de concours et d’attributions de produits.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 79 -->
 
 Ces dépenses correspondent essentiellement au matériel acheté dans le cadre de la lutte contre le trafic. Il s’agit d’équipements importants de la gendarmerie et de la douane tels que des véhicules nécessitant des équipements spécialisés, des embarcations semi-rigides ou du matériel de communication nécessitant l’ouverture d’opérations d’investissement pluriannuelles.
 
@@ -2926,7 +2853,6 @@ Les actions mises en œuvre dans le cadre de l’axe « recherches » de la MILD
 Enfin, dans le cadre de son implication internationale, la MILDT participe au financement d’organismes internationaux tels que l’organisation des nations unies contre la drogue et le crime ou le Conseil de l’Europe (groupe Pompidou) pour lesquels 1,2 M€ ont été versés en 2012.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2012 -->
 
 ## OPÉRATEURS
 
@@ -2970,7 +2896,6 @@ La somme des subventions pour charges de service public (SCSP) versées aux opé
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2012 fait référence aux plafonds votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificative 2012.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2012 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 81 -->
 
 <!-- tableau id=p081-t150 pages=81 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -2984,7 +2909,6 @@ La somme des subventions pour charges de service public (SCSP) versées aux opé
 (*) Source : plafond voté en LFI 2011 ou le cas échéant en LFR pour la prévision et RAP 2011 pour la réalisation Les vacances de postes dues à des retards de recrutement sont inclues dans les corrections techniques : grande chancellerie de la Légion d’Honneur : 31 postes vacants et Institut des hautes études de Défense nationale : 4 postes vacants.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2012 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3029,7 +2953,6 @@ L’écart entre le montant voté en LFI et la réalisation représente un monta
 (1) voté
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2012 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 83 -->
 
 <!-- tableau id=p083-t131 pages=83 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3088,7 +3011,6 @@ La différence, au niveau de la catégorie « Fonctionnement », entre le tablea
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) La prévision 2012 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificatives 2012.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2012 -->
 
 ### CIFAD - CENTRE INTERMINISTÉRIEL DE FORMATION ANTI DROGUE
 
@@ -3114,7 +3036,6 @@ En 2012, le CIFAD a conduit 73 actions au profit de 2 708 stagiaires.
 L'opérateur est financé par une subvention pour charges de service public attribuée par la MILDT à hauteur de 462 000 € (492 000 € en LFI). Les crédits effectivement versés sont inférieurs à ceux votés en LFI compte tenu de la constitution de la réserve de précaution.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2012 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 85 -->
 
 ### COMPTE FINANCIER 2012 DE L’OPÉRATEUR
 
@@ -3169,7 +3090,6 @@ L'opérateur fait ponctuellement appel à des intervenants extérieurs dans des 
 Le personnel du CIFAD est mis à disposition à titre gracieux par les ministères concernés par l'objet du GIP.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2012 -->
 
 <!-- tableau id=p086-t163 pages=86 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3208,7 +3128,6 @@ Afin de garantir la fiabilité et l’optimisation des fichiers, la grande chanc
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2012 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 87 -->
 
 Les crédits de la grande chancellerie de la Légion d’Honneur ont été diminués de 11 537 € par amendement entre le PLF et la LFI 2012 au titre des mesures d’économies. La différence entre la réalisation et les crédits votés en LFI tient à l’application de la réserve de précaution.
 
@@ -3273,7 +3192,6 @@ Le montant des ressources de 2012 se répartit de la façon suivante :
 - 1 100 000 € destinés à l’extension de la maison d’éducation de la Légion d’honneur (dernier versement de crédits de paiement).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2012 -->
 
 La subvention de 3 140 000 € couvre les dépenses d’investissement allouées par le compte d’affectation spéciale « Gestion du patrimoine immobilier de l’État » (programme 723). Les autres ressources viennent de la vente d'un bien légué (135 000 €) et de 500 000 € de mécénat pour la restauration des salons du palais de la Légion d’honneur.
 
@@ -3311,7 +3229,6 @@ Le bénéfice 2012 s’élève à 60 000 €, ce qui représente 0,5 % du montan
 En ce qui concerne ses activités, les droits d’inscription ont été augmentés à compter de l’exercice 2013 afin que l’IHEDN trouve de nouvelles ressources propres et poursuive les formations au même rythme en maintenant leur niveau de qualité. L’IHEDN répond ainsi à l’une des préconisations de la Cour des comptes qui avait demandé d’ajuster les droits d’inscription à la réalité du coût des auditeurs.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2012 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 89 -->
 
 <!-- tableau id=p089-t177 pages=89 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3361,7 +3278,6 @@ La subvention pour charges de service public inscrite en LFI s’élevait à 8 9
 (1) cf. commentaires ci-après Compte de résultat Les chiffres du compte financier sont encore provisoires car ils seront présentés au conseil d’administration en avril 2013.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2012 -->
 
 Les ressources fiscales représentent le produit des versements libératoires des entreprises à l’IHEDN ouvrant droit à l’exonération de la taxe d’apprentissage (86 000 €). Outre la subvention de l’État, les ressources de l’IHEDN comprennent des prestations financées par l’État (760 000 €) :
 
@@ -3396,7 +3312,6 @@ Les sessions internationales comprennent le FICA, la SIEM, la SIAMO, l’IPM-PEC
 Les autres séminaires et stages comprennent les cycles d’intelligence économique, les séminaires thématiques, les séminaires « sécurité économique et protection du patrimoine » (SEPP), le séminaire de sécurité informatique « Cybernetis », les masters 2 « défense et géopolitique », la gestion civilo-militaire des crises extérieures (GCMCE), le séminaire des grandes écoles, les séminaires IHEDN-Jeunes, le séminaire de cohésion nationale et citoyenneté en Ile de France, les séminaires  « école polytechnique », « collaborateurs parlementaires », « référents défense des universités » et « des ambassadeurs », les tables rondes et lundis de l’IHEDN.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2012 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 91 -->
 
 <!-- tableau id=p091-t150 pages=91 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3436,7 +3351,6 @@ La première DM adoptée en mars 2012 prend en compte une baisse de 185 600 € 
 La deuxième DM adoptée en octobre 2012 a permis de prendre en compte des charges supplémentaires correspondant à des ressources propres supplémentaires non prévues au BP.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2012 -->
 
 Par ailleurs, la deuxième DM fixe le montant 2012 de la contribution du budget du Premier ministre (1 453 000 €) au financement de l’opération de rénovation immobilière conduite par le ministère de la défense en vue de l’installation définitive de l’INHESJ sur le site de l’École militaire. Ce montant correspond au produit de sous-location des locaux situés à la Plaine Saint-Denis précédemment occupés par l’institut. La contribution au ministère de la défense est versée à partir de l’action 2 du programme 129 après minoration à due concurrence du versement de la SCSP de l’institut.
 
@@ -3476,7 +3390,6 @@ L’écart entre la consommation des crédits en 2012 et les ressources ouvertes
 (1) cf. commentaires ci-après
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2012 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 93 -->
 
 <!-- tableau id=p093-t131 pages=93 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3532,7 +3445,6 @@ Les comptes sont provisoires et seront soumis à l’approbation du conseil d’
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2012 -->
 
 <!-- tableau id=p094-t137 pages=94 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3583,7 +3495,6 @@ L'opérateur est financé par une subvention pour charges de service public attr
 (1) voté
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2012 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 95 -->
 
 <!-- tableau id=p095-t144 pages=95 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3629,7 +3540,6 @@ La capacité d’autofinancement est plus élevée dans le compte financier à c
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) La prévision 2012 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificatives 2012. Le changement de direction a eu pour effet le transfert d’un emploi mis à disposition vers un emploi rémunéré par l’opérateur. Le taux de réalisation s’élève à 96 % du fait des entrées et des sorties de personnels en cours d’année. Les emplois hors plafond correspondent aux projets Reitox (réseau européen d'information sur les drogues et les toxicomanies) et Auraia (admission aux urgences de Rennes des adolescents en intoxication alcoolique aiguë).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3726,7 +3636,6 @@ P144 Environnement et prospective de la politique
 de défense
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2012 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 97 -->
 
 <!-- tableau id=p097-t168 pages=97 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3774,7 +3683,6 @@ Modalités de déversement
 L’action 10 « Soutien » comprend les dépenses de personnels, de fonctionnement et d’investissement dédiées au soutien du programme. Le déversement s’effectue principalement au profit des cabinets relevant du Premier ministre, du secrétariat général du Gouvernement et du service d’information du Gouvernement (91 % des dépenses déversées depuis l’action 10). La direction des services administratifs et financiers des services du Premier ministre (DSAF), qui met en œuvre l’action « Soutien », assure des prestations au profit de plus d’une vingtaine de services du programme. Ces prestations correspondent à des services dans le domaine des ressources humaines (formation, action sociale, carrière et mobilité et administration), des frais de déplacements, des frais de représentation, de la logistique, de l’informatique et de la téléphonie fixe et mobile (installation, dépannage) ainsi que de la gestion financière. Les dépenses de l’action « Soutien » sont déversées conformément aux règles suivantes :
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2012 -->
 
 - la masse salariale (38 %) est répartie en deux clés. La part de la masse salariale de la DSAF relative au soutien des ressources humaines a été déversée en fonction du nombre d’ETPT soutenus pour les programmes et actions concernés. La part restante de la masse salariale est répartie au prorata des crédits de fonctionnement de l’action 10 déversés entre les différents programmes et actions ;
 
@@ -3789,7 +3697,6 @@ L’exercice 2012 laisse apparaître une sous consommation de 68,6 M€ entre la
 - essentiellement de la moindre consommation des crédits directs, inférieure aux prévisions. Elle s’explique principalement par des vacances frictionnelles pour les recrutements des directeurs et directeurs adjoints des directions départementales interministérielles (DDI) et pour les chargés de mission auprès des secrétaires généraux pour les affaires régionales (SGAR) ;
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2012 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 99 -->
 
 - d’un déversement inférieur aux prévisions 2012 de – 0,4 M€. Le déversement assuré au titre de l’exécution 2012 s’élève à 0,05 M€ en T2. Il représente le coût de la gestion RH des personnels en région (DDI, SGAR et chargés de mission) par la mission interministérielle de gestion des emplois déconcentrés (MIGEDE) sur l’année 2012, étant précisé que les attributions de la MIGEDE ont été reprises en début d’année par la sous-direction chargée du pilotage des services déconcentrés (programme 333). S’agissant de l’action 10 « Soutien », l’écart à la prévision s’établit à -1,3 M€. Cet écart provient essentiellement d’une ressource en gestion et d’une exécution supérieures à la ressource LFI 2012, ressource issue de transferts de crédits importants (notamment dans le cadre de la montée en puissance de réseau interministériel de l’État), corrélée à un déversement entre les différentes actions depuis l’action 10 supérieure aux prévisions (81,3 M€ ventilés au sein du programme contre 78,8 M€ prévus en LFI). S’agissant de l’action 11 « Stratégie et prospective », l’écart à la prévision s’établit à -1,8 M€. Cet écart provient :
 
@@ -3819,7 +3726,6 @@ L’exercice 2012 laisse apparaître une sous consommation de 68,6 M€ entre la
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p100-t126 pages=100 -->
 |  |  |  |
@@ -3855,7 +3761,6 @@ Le programme 129 a assuré des déversements externes vers les programmes suivan
 96,6 M€. L’écart par rapport au PLF s’explique par l’intégration de la rémunération des SGAR, de leurs adjoints ainsi que des chargés de mission. Le programme 129 a bénéficié d’un déversement depuis le programme 309 « Entretien des bâtiments de l’État » pour un montant de 2,6 M€. La répartition de ce déversement a été assurée au profit de l’action 01 (1,9 M€), de l’action 03 (0,3 M€) et de l’action 11 (0,4 M€). Un déversement croisé a été opéré entre l’action 02 du programme 129 et les programmes 144 «Environnement et prospective de la politique de défense » et 146 « Équipement des forces » de la mission « Défense ». Ce déversement n’a pas été prévu en CAC pour la LFI. Il agrège un déversement sortant et un déversement entrant en CAC matérialisés par les décrets de transfert intervenus en gestion 2012 :
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2012 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 101 -->
 
 - le décret de transfert sortant n° 2012-753 du 9 mai 2012 de 53,9 M€ en CP hors titre 2 du programme 129 vers le programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense » ;
 
@@ -3900,7 +3805,6 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2012 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 
@@ -3915,7 +3819,6 @@ Les coûts directs sont constitués des charges (hors immobilisation), des charg
 01 (2,69 M€), et l’action 10 (2,96 M€) et l’action 15 (0,3 M€).
 
 <!-- p. 103 -->
-<!-- entete-page: PROGRAMME 308 -->
 
 # Protection des droits et libertés
 
@@ -3934,7 +3837,6 @@ Les coûts directs sont constitués des charges (hors immobilisation), des charg
 <!-- /sommaire -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Protection des droits et libertés Programme n° 308 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4011,7 +3913,6 @@ Le délai moyen d’instruction des dossiers du CSA s’est significativement r�
 ### INDICATEUR 5.4 Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4042,7 +3943,6 @@ Défenseur des Droits Sources de données : Les données sont fournies par la di
 - dénominateur : nombre d'ETP d'agents traitants (11,6). L'objectif retenu pour le conseil supérieur de l'audiovisuel vise à mesurer le traitement des saisines des téléspectateurs, des auditeurs, des associations et des élus. La régulation du secteur de l’audiovisuel est en effet assurée, à titre principal, en vue de protéger le public et les consommateurs, plus particulièrement les plus jeunes. Les courriers reçus portent principalement sur les problèmes de réception de la TNT, la protection de l’enfance, la qualité des programmes et, en période électorale, l’équilibre des temps de parole politique. Le résultat de cet indicateur augmente significativement. Commission d’accès aux documents administratifs : Sources de données Les données sont fournies par le secrétariat général de la CADA et par la direction des services administratifs et financiers.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 107 -->
 
 Mode de calcul Les résultats sont obtenus à partir du quotient suivant :
 
@@ -4070,7 +3970,6 @@ Défenseur des Droits Sources de données Les données sont fournies par la dire
 Les données étaient issues jusqu’en octobre 2012 du système automatisé de gestion et d’information TEXTO dans lequel était saisi chaque événement de la procédure de traitement pour chaque demande (date d’arrivée de la demande, date de départ de la lettre de notification). Le changement de système d’information au quatrième trimestre 2012 a occasionné une interruption d’enregistrement d’environ un mois. Le résultat pour 2012 a donc été extrapolé à partir du délai moyen du premier semestre 2012 de 36,4 jours auquel 2,7 jours ont été ajoutés. Les 2,7 jours correspondent à la différence observée sur les années précédentes entre les délais de traitement moyens entre le premier et le second semestre.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Commission nationale de contrôle des interceptions de sécurité Sources de données Les données sont fournies par le délégué général de la commission pour la CNCIS. Mode de calcul Le délai est calculé par différence entre la date du premier acte d’instruction au fond et la date de clôture du dossier.
 
@@ -4094,7 +3993,6 @@ er janvier et le 31 décembre de chaque année. Sous-indicateur 2 : « délai mo
 Conseil supérieur de l’audiovisuel La prévision du nombre de saisines et du temps nécessaire à leur traitement est, en raison de l’extrême variété de leur nature, de leur lien direct avec l’actualité, et de leur complexité plus ou moins grande, un exercice particulièrement ardu. En effet, les dossiers peuvent ou non faire l’objet d’une instruction par le Collège, ce qui peut amener à rallonger les délais de cette instruction. Commencé en 2005, le déploiement des émetteurs de la télévision numérique terrestre (TNT) s’est achevé à la fin du mois de novembre 2011. En 2011, comme au cours des années précédentes, le nombre de saisines du conseil supérieur de l’audiovisuel (CSA) par des téléspectateurs a été étroitement lié aux différentes vagues de mise en service de nouveaux sites de diffusion et aux éventuelles difficultés de réception rencontrées. Toutefois, sur un nombre total de saisines resté stable en 2011 par rapport à 2010, la part des questions relatives à la TNT a décru, passant de 51,2 % en 2010 à 38,7 % en 2011. En revanche, les questions concernant les programmes de télévision ont largement augmenté. En 2012, le déploiement de la TNT est terminé. Au cours des premiers mois de l’année, le CSA a néanmoins continué de recevoir des réclamations concernant les questions de réception dans certaines zones du territoire. Ces saisines ont augmenté à l’occasion du passage au tout numérique de la télévision dans le sud-est du Royaume-Uni. Prévu entre les mois de mars et juillet 2012, ce passage a en effet eu une incidence non négligeable sur les conditions de réception des téléspectateurs du nord-ouest de la France, avec la modification des paramètres techniques de dix émetteurs principaux et de 91 réémetteurs desservant le Nord-Pas-de-Calais, la Picardie, la Normandie et la Bretagne. Outre les questions posées à l’occasion de ces changements par les téléspectateurs, ceux-ci ont interrogé également le CSA sur la création de six nouvelles chaînes en haute définition. Par ailleurs, la nature même des programmes de télévision ou de radio diffusés à un moment donné, tout comme par exemple la tenue ou non d’élections qui donnent lieu à des campagnes électorales audiovisuelles sont également à l’origine de variations importantes du nombre de plaintes dont le CSA est saisi. À cet égard, le déroulement de l’élection du Président de la République a donné lieu, depuis le début de 2012, à une augmentation des saisines relatives à l’équilibre des temps de parole politique et au pluralisme de l’information. Il en a été de même avec les élections législatives du mois de juin 2012. En 2013, alors que les six nouvelles chaînes en haute définition de la TNT auront commencé à émettre, les saisines du CSA par les téléspectateurs pourraient de nouveau connaître une hausse. Il pourrait en aller de même à compter du début de la généralisation de la norme de compression MPEG-4 pour la diffusion des signaux de la TNT. C’est pourquoi le CSA enregistre en 2012 un nombre de saisines traitées par an et par ETP d’agents traitants du CSA de 674 au lieu de 651 comme annoncé sur l’année 2012. Toutefois, nous pouvons constater que le délai moyen d’instruction des saisines a considérablement baissé passant de 34,5 en 2011 à 16,6 en 2012. Du point de vue de l’usager, le délai d’instruction des dossiers ou des réclamations constitue tout naturellement un élément caractéristique de la performance des autorités administratives indépendantes. C’est pourquoi, le CSA a un souci constant d’améliorer ce ratio. Commission d’accès aux documents administratifs Depuis plus de dix ans la commission d’accès aux documents administratifs (CADA) attendait un nouveau système informatique de gestion des demandes qui lui sont soumises. Ce projet assez lourd et ambitieux, dans la mesure où il vise à la dématérialisation de tous les dossiers et rationalise les procédures de traitement, a pris du retard. Il n’est entré en fonctionnement qu’au mois d’octobre 2012 alors que la CADA avait projeté sa mise en service au plus tard au printemps. De nombreux dysfonctionnements ont perturbé l’enregistrement des dossiers jusqu’à la fin de l’année 2012. Les résultats du délai moyen d’instruction des dossiers de la CADA traduisent ces difficultés. De plus, le retard pris dans le recrutement d’un rédacteur n’a pas permis à la Commission de réaliser son objectif. Toutefois, le nouveau système de gestion informatique, même s’il n’entrera à plein régime qu’à la fin du premier trimestre 2013, permet d’accélérer la transmission des informations. La commission a aussi appris à mieux faire face à la très grande mobilité de ses rapporteurs généraux et rapporteurs, laquelle avait ces dernières années occasionnée des retards de traitement. Il est à craindre de nouveaux dysfonctionnements du système d’information qui pourraient ralentir de nouveau le traitement des dossiers. Pour autant, la CADA conserve l’ambition d’instruire les dossiers dans un délai moyen de 35 jours. Commission nationale de contrôle des interceptions de sécurité Le délai moyen d’instruction demeure inférieur au délai de 60 minutes en 2012. Ce délai a augmenté en 2012 passant de 20 minutes en 2010 à 47 minutes en 2011 et 56 minutes en 2012. Il intègre le traitement de la demande visée par la procédure de l’urgence absolue, et conduit par l’autorité de décision ainsi que la mise en œuvre technique de la mesure de surveillance. Au cours des années 2011 et 2012, les modalités d’organisation interne à l’autorité de décision ont été légèrement modifiées. Les deux équipes qui se sont succédé au cours de l’année 2012 au sein du cabinet du Premier ministre, privilégient un traitement différé par créneau horaire. De leur côté, les opérateurs ont allégé les contraintes de la permanence technique, notamment pour les jours de la fin de semaine, les jours chômés et fériés. Les délais d’intervention sont désormais allongés, les demandes étant traitées de manière groupée et sans présence continue au sein des services des obligations légales des opérateurs.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Ces éléments externes à la CNCIS ont été pris en compte pour réduire au niveau de la commission le délai d’analyse et de transmission de l’avis à l’autorité de décision. Néanmoins, ces éléments traduisent les limites d’un indicateur prenant en compte l’intégralité de la chaîne de traitement, y compris les phases relevant d’organismes extérieurs pour lesquels la CNCIS ne peut agir. Les prévisions pourraient être revues pour tenir compte de ces délais extérieurs. La mesure de l’indicateur serait limitée au délai entre la réception de la demande au niveau des services du Premier ministre et de la commission et la prise de décision. Contrôleur général des lieux de privation de liberté Le contrôleur général des lieux de privation de liberté a réalisé 159 visites en 2012, soit 665 depuis sa création en 2008. Dix contre-visites ont été effectuées en 2012 (contre six en 2011). Il convient de noter que 45,6 % des visites concernent des locaux de garde à vue, 15,7 % des établissements pénitentiaires, 13,8 % des établissements de santé. L’objectif des 150 visites annuelles a été légèrement dépassé. Les créations d’emplois obtenues en 2011 n’ont pas entraîné une augmentation du nombre de visites mais une amélioration très nette de la qualité. En effet, les durées moyennes de visite n’ont cessé de croître notamment dans les établissements pénitentiaires, passant de quatre à cinq jours. Le nombre de visites ne pourrait augmenter à l’avenir qu’en réduisant le temps de visite ce qui n’est pas envisageable. S’agissant du délai de réponse aux saisines, le contrôleur apporte une réponse personnalisée à chaque courrier dans un délai aussi bref que possible. Ce délai s’est cependant accru entre 2011 et 2012 (+17 jours). Cette augmentation est liée à l’accroissement des saisines (+7,5 %) et au développement des enquêtes approfondies requises pour 17 % des courriers (735 dossiers d’enquête ont été ouverts en 2012). Cette correspondance avec les personnes privées de liberté et les administrations est précédée d’analyses et de recherches approfondies en raison de la complexité, juridique ou de fait, de certaines situations mentionnées. Elles sont effectuées par les chargés d’enquête. Par ailleurs, le pôle saisine participe également aux missions avec les contrôleurs et a effectué en 2012 six enquêtes sur place. OBJECTIF n° 2 : Eclairer la décision politique en offrant une expertise reconnue
 
@@ -4113,7 +4011,6 @@ Commentaires techniques
 Sources de données Les données sont fournies par le secrétariat général de la commission consultative du secret de la défense nationale (CCSDN). Mode de calcul Le délai de transmission est apprécié du moment où la CCSDN reçoit le dossier complet jusqu’à la date où la CCSDN rend son avis et le communique à l’autorité administrative concernée.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 111 -->
 
 ### INDICATEUR 2.2 : Contribution aux rapports gouvernementaux, aux projets de loi et au débat public
 
@@ -4143,14 +4040,12 @@ Sous-indicateur 1 : « contribution de la CNCDH sur le plan national » Sources 
 - une audition par les organes conventionnels ou de contrôle des Nations Unies ou du Conseil de l’Europe. Mode de calcul Numérateur : du 1 er janvier au 31 décembre de l’année N, nombre d’avis rendus par la CNCDH sur les rapports gouvernementaux soumis aux organisations intergouvernementales ; dénominateur : du 1 er janvier au 31 décembre de l’année N, nombre total de rapports soumis par la France aux organisations intergouvernementales. Une réflexion est engagée pour faire évoluer cet indicateur. Sous-indicateur 3 : « contribution du CCNE au débat sur la bioéthique » Sources de données Les données sont fournies par le secrétariat général du comité consultatif national d'éthique (CCNE). Mode de calcul L’indicateur du CCNE rend compte de l’élargissement de la réflexion éthique en mettant en lumière les retombées médiatiques des activités du comité (conférences de presse accompagnant la diffusion d’un avis, entretiens conduits par les membres du CCNE, journées annuelles d’éthique, organisation ou participation à des colloques nationaux ou internationaux, rencontres avec les étudiants). Il est assorti d’un indicateur rendant compte du nombre de visites du site Internet du CCNE. Sous-indicateur 4 : « fréquentation du site du CCNE » Sources de données Les données sont fournies par le secrétariat général du CCNE. Mode de calcul Le nombre de visiteurs uniques par mois est déterminé par l’outil de mesure du trafic Internet « Google Analytics ».
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Commission consultative du secret de la défense nationale L’activité principale de la commission consiste à rendre des avis aux autorités administratives sur la possibilité de déclassifier des documents protégés au titre du secret de la défense nationale dont la communication est sollicitée par une juridiction. Une autre activité consiste à participer aux perquisitions se déroulant dans les lieux abritant usuellement de tels documents afin de déterminer si les documents classifiés présents dans ces lieux entrent ou non dans l’objet de la perquisition et de conserver ceux de ces documents qui y entrent en vue de l’examen ultérieur de leur éventuelle communication au magistrat. La loi donne à la commission un délai de deux mois pour statuer sur les demandes d’avis qu’elle reçoit, y compris les demandes d’avis qui font suite à une perquisition. Dans la pratique, la commission statue dans un délai moyen de l’ordre de trente jours. Le délai ainsi observé correspond au rythme, en général mensuel, auquel la commission se réunit. Il correspond à la durée d’instruction de la demande d’avis. La Commission s’assure d’une part, de la pertinence et de l’exhaustivité de la liste et du contenu des documents soumis à la commission au regard de la demande émanant de juridiction, et, d’autre part, réunit les éléments d’information et d’appréciation nécessaires à la commission pour formuler un avis éclairé. Il n’est pas possible de réduire sensiblement ce délai, au demeurant très inférieur à ce qui est prévu par la loi, sans mettre en cause la qualité globale des travaux de la commission et, partant, la pertinence des avis qu’elle transmet aux ministres dont il y a lieu de rappeler qu’ils sont presque tous suivis intégralement par ces derniers. Commission nationale consultative des droits de l’homme : Le faible nombre d’avis adoptés par la CNCDH en 2012 est lié au renouvellement tardif de ses membres dont le mandat venait à échéance en mars 2012. L’arrêté de nomination pour la période 2012-2015 a été pris en juillet 2012 et les réunions n’ont repris qu’en septembre 2012. La cible 2013 a été revue en conséquence. Comité consultatif national d’éthique Le président du comité a été nommé début novembre 2012, alors que le mandat du précédent président expirait à la fin du mois d’août 2012. Durant cette vacance, le CCNE n’a pu adopter ni rendre public aucun avis ou rapport. Les résultats en termes de retombées médiatiques traduisent cette difficulté. Toutefois depuis la nomination du professeur Jean Claude Ameisen, les retombées médiatiques sont importantes, notamment en raison de la saisine du comité par le Président de la République sur la fin de vie, ainsi que sur les évolutions de l’assistance médicalisée à la procréation. En 2013, la visibilité médiatique du CCNE devrait être renforcée avec l’organisation d’états-généraux de bioéthique durant l’été 2013. En novembre 2012, le CCNE a mis fin à un marché de communication dans la perspective d’internaliser ses actions de communication. Ainsi, les résultats affichés ne correspondent pas à une année entière. Pour ce qui concerne les visiteurs uniques du site Internet du comité, les résultats sont conformes aux prévisions. En 2013, l’ergonomie du site du comité sera repensée. De nombreux événements comme la journée des lycéens, les états-généraux de la bioéthique, le 30ème anniversaire du CCNE ou la publication des avis, permettent d’envisager une hausse de la fréquentation du site en 2013.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 113 -->
 
 ### OBJECTIF n° 3 : Renforcer l’efficacité de la régulation du secteur audiovisuel au profit des auditeurs et des téléspectateurs
 
@@ -4179,7 +4074,6 @@ L’écart constaté entre la réalisation 2012 et la prévision tient notamment
 Radio : la réalisation est plus forte que la prévision donnée l’an dernier (1 566) car l’activité de coordination aux frontières a été plus importante que prévue.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### OBJECTIF n° 4 : Eclairer le citoyen sur la défense des droits et libertés
 
@@ -4203,7 +4097,6 @@ er au 5 octobre 2012. Mode de calcul L’indicateur donne le pourcentage d’usa
 \1. « Pourcentage de citoyens qui s’estiment suffisamment informés de leurs droits en matière de protection des informations personnelles les concernant » Les résultats constatés en 2012, avec 37 % des citoyens s’estimant suffisamment informés de leurs droits en matière de protection des informations personnelles les concernant, sont de deux points supérieurs aux prévisions définies initialement dans le PAP 2012 et d’un point inférieur à la prévision actualisée. Ces résultats sont équivalents à ceux de l’année 2011 et sont les meilleurs obtenus depuis la mise en place de l’enquête IFOP. En ce qui concerne le taux de notoriété de la CNIL (qui ne constitue pas un indicateur), celui-ci a atteint son plus haut niveau en 2012, avec 55 % des personnes interrogées qui déclarent connaître la CNIL. Ce taux représente trois points de plus qu’en 2011 et une progression de 13 % par rapport à 2004, première année de l’enquête. La méthodologie employée pour mesurer la notoriété est la même que pour le premier sous-indicateur. Ces deux résultats s’expliquent certainement par le fait que la CNIL bénéficie d’une exposition médiatique régulière, son champ d’intervention étant large. Pour autant, le chiffre de 37 % de citoyens s’estimant suffisamment informés de leurs droits semble représenter un palier difficile à franchir, notamment en l’absence de marges de manœuvre budgétaires permettant la réalisation, dans les grands médias, d’actions d’explication à destination des citoyens sur leurs droits « informatique et libertés » et la possibilité, pour eux, d’un recours auprès de la CNIL. Afin d’obtenir une progression de ses résultats, la CNIL a décidé de renforcer son travail en réseau et de s’appuyer sur des relais. Ceci constitue un axe prioritaire du plan stratégique et opérationnel de la CNIL pour 2012-2015 (élaboré en juillet 2012). Développer les relais pour promouvoir une pédagogie des solutions auprès du grand public et une éducation au numérique. En termes de communication, l’accent est mis sur la recherche de partenariats et de relais publics ou privés, permettant à la CNIL de multiplier ses messages et d’assurer une diffusion plus large de ses outils ou supports de communication. C’est le cas, par exemple, du partenariat avec France Info initié en 2007 et toujours renouvelé depuis. Cette chronique hebdomadaire permet d’aborder de façon très concrète les sujets qui touchent aux données personnelles dans la vie quotidienne. La CNIL a décidé de faire de l’éducation au numérique l’une de ses priorités. La création d’un poste dédié à ces questions illustre sa volonté d’agir en ce domaine. La CNIL souhaite notamment s’appuyer sur des acteurs publics ou privés, disposant pour certains de réseaux de diffusion, d’abonnés ou de relais associatifs locaux. Ceux-ci pourront ainsi diffuser tous les supports pédagogiques élaborés par la CNIL et mis en ligne en particulier sur son site jeunes.cnil.fr. A l’occasion de la publication en décembre 2012 de l’étude menée par TNS-Sofres pour la CNIL sur les photos et vidéos publiées sur Internet, la CNIL a proposé des conseils pratiques à destination des internautes pour les inciter à mieux protéger leur vie privée. En 2012, la CNIL a mis en ligne trois supports didactiques, accompagnant pas à pas les internautes. Ces tutoriels, disponibles sur l’espace multimédia du site cnil.fr ont pour thème « sécuriser son smartphone », « comment surfer en sécurité » et « limiter ses traces sur Internet ». Une nouvelle page d’accueil du site cnil.fr, installée en février 2013, permet d’améliorer la clarté de l’information disponible sur le site. La présence de la CNIL sur les réseaux sociaux lui permet également d’élargir son audience :
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 115 -->
 
 - Facebook : 5 000 fans ;
 
@@ -4214,7 +4107,6 @@ er au 5 octobre 2012. Mode de calcul L’indicateur donne le pourcentage d’usa
 - chaîne Youtube ouverte en mars 2012 : 747 701 vues ; la vidéo interactive « Share the Party », sensibilisant à la publication de photos sur le web a été vue 98 000 fois. La CNIL est aussi présente sur les réseaux professionnels Viadeo et LinkedIn depuis 2011. Assurer la promotion et la diffusion d’outils favorisant la mise en conformité La CNIL souhaite accompagner les professionnels dans leur démarche de mise en conformité. Pour ce faire, elle a, par exemple, signé un vade-mecum avec l’association des maires de France (AMF) sur les bonnes pratiques en matière de vidéo-protection. Elle a aussi publié six fiches pratiques à ce sujet qui ont été téléchargées 33 000 fois depuis leur mise en ligne le 20 juin 2012. En janvier 2013, à l’occasion de la journée européenne de protection des données, ce sont cinq fiches pratiques à destination des employeurs et des salariés qui ont été publiées sur le thème des données personnelles au travail.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 La publication mensuelle d’une fiche synthétique dans le Courrier des maires et prochainement dans la Gazette des communes permet aussi à la CNIL de dispenser des conseils pratiques aux collectivités locales. 2. « Pourcentage de déclarants qui se considèrent satisfaits de l’accomplissement de la formalité administrative de déclaration de traitement automatisé de données personnelles auprès de la CNIL ». Les résultats de l’enquête IFOP 2012 font apparaître que 95 % des personnes interrogées témoignent de leur satisfaction quant à l’accomplissement des formalités préalables : 57 % se déclarent très satisfaites et 38 % assez satisfaites. Le résultat obtenu en 2012 progresse de deux points par rapport à celui de 2011. Le niveau de satisfaction manifesté reste cohérent avec les scores des années précédentes : 96 en 2010, 93 en 2011 et 95 en 2012. Plusieurs facteurs expliquent un tel niveau de satisfaction : une meilleure répartition des tâches qui a permis de réduire de manière significative le délai de traitement des dossiers de formalités préalables, un accompagnement des déclarants toujours plus poussé via la permanence juridique téléphonique, le site internet avec la diffusion de fiches pratiques et l’amélioration en continu de la rubrique « déclarer pour délivrer une information de qualité sur les procédures applicables ». Ainsi, le service d’orientation et de renseignement du public de la CNIL a piloté l’élaboration de deux séries de fiches pratiques destinées tant aux responsables de traitement qu’aux personnes concernées : six sur les dispositifs de vidéosurveillance et cinq sur le traitement des données à caractère personnel dans le secteur du travail. Des permanences téléphoniques spécifiques visant à mieux conseiller des publics rencontrant des problématiques complexes ont été organisées sur le secteur santé du service des affaires juridiques et le service international. De plus, une réflexion a été engagée sur l’amélioration de la réponse « multi-canal » aux usagers (téléphone, mail, courrier postal). Il est actuellement difficile de se projeter à moyen terme, notamment du fait du projet de révision des textes européens. En effet, la Commission Européenne a, le 25 janvier 2012, proposé une réforme de la directive européenne de 1995 sur la protection des données à caractère personnel (95/46/CE). Ce texte sera abrogé et remplacé par un nouveau règlement d’application directe, qui devra être mis en œuvre dans les deux ans suivant sa publication. Le projet de règlement prévoit, dans sa version actuelle, un allègement notable des formalités préalables. OBJECTIF n° 5 : Optimiser la gestion des fonctions support
 
@@ -4237,7 +4129,6 @@ Commentaires techniques
 Défenseur des droits Sources des données Les données sont fournies par la direction de l’administration générale du Défenseur des droits.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 117 -->
 
 Mode de calcul Les résultats sont obtenus à partir du quotient suivant :
 
@@ -4274,7 +4165,6 @@ Défenseur des droits Sources des données Les données sont fournies par la dir
 - dénominateur : surface utile brute (SUB) en m² (site Saint-Florentin de 3648 m² et site Saint-Georges de 2543 m² soit 6191 m²). Les travaux d’aménagement et de réfection des locaux prévus en 2012 n’ont pas tous pu être menés à bien en 2012, en raison notamment des délais de la passation d’un marché de maîtrise d’œuvre et d’un marché de petits travaux. Ils seront conduits en 2013, notamment en vue d’engager les premiers travaux qui contribueront à permettre au Défenseur des droits de laisser des lieux en bon état au moment de les quitter, en novembre 2014. Conseil supérieur de l’audiovisuel Sources des données Les données sont fournies par la direction administrative et financière du conseil supérieur de l’audiovisuel (CSA). Mode de calcul - Numérateur : dépenses de fonctionnement liées aux contrats de maintenance, à l'entretien des espaces verts, à l’entretien courant des bâtiments ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 - dénominateur : surface utile brute (SUB) en m². Commission nationale de l’informatique et des libertés Sources des données Les données sont fournies par la direction des ressources humaines, des finances, de l’informatique et de la logistique de la commission nationale de l’informatique et des libertés (CNIL) Mode de calcul - Numérateur : dépenses de fonctionnement liées aux contrats de maintenance, à l'entretien des espaces verts, à l’entretien courant des bâtiments ;
 
@@ -4303,7 +4193,6 @@ Défenseur des droits Sources des données Les données sont fournies par la dir
 - dénominateur : surface utile brute (SUB) en m². Commission nationale de l’informatique et des libertés
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 119 -->
 
 Sources des données Les données sont fournies par la direction des ressources humaines, des finances, de l’informatique et de la logistique de la commission nationale de l’informatique et des libertés (CNIL) Mode de calcul - Numérateur : dépenses de fonctionnement liées aux contrats de maintenance, à l'entretien des espaces verts, à l’entretien courant des bâtiments ;
 
@@ -4344,7 +4233,6 @@ L’amélioration en cours de l’outil métier permettra de restituer des stati
 En 2013, les économies de fonctionnement vont se poursuivre par une politique d’achat plus efficiente et des recherches systématiques d’économie dans les prestations. Des outils de suivi budgétaire internes ont été mis en place afin de suivre au plus près les dépenses de fonctionnement.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Conseil supérieur de l’audiovisuel
 
@@ -4379,7 +4267,6 @@ D’une part, les achats dans ce domaine sont optimisés à travers des disposit
 D’autre part, l’augmentation du parc de postes de travail informatiques est limitée au strict nécessaire. Les 45 nouveaux postes acquis ont visé, en premier lieu, à équiper de nouveaux espaces de travail, installés dans les locaux supplémentaires pris à bail en mai 2012 et, en second lieu, à fournir des équipements aux agents en télétravail. L’accroissement significatif imprévu de ces nouvelles modalités de travail (+50 %) au cours du second semestre 2012 a conduit à acquérir de nouveaux serveurs et licences associées, nécessaires à l’ouverture des accès à distance.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 121 -->
 
 En conséquence, la cible ambitieuse de 780 € par poste affichée à mi-2012 n’a pu être tenue malgré les efforts de rationalisation des achats informatiques. Toutefois, les estimations réalisables à ce stade permettent à la CNIL d’envisager cette cible de 780 € par poste pour 2013.
 
@@ -4414,7 +4301,6 @@ Ainsi, la réalisation de 2012 est presque un point en deçà de la cible attend
 Face à ces constats, la CNIL a signé une convention à la fin de 2012 en vue de confier à un prestataire spécialisé, retenu également par les services du Premier ministre, des actions de pré-recrutement permettant l’identification de cinq candidats correspondants aux pré-requis de la CNIL.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4445,7 +4331,6 @@ Face à ces constats, la CNIL a signé une convention à la fin de 2012 en vue d
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 308 Protection des droits et libertés 123 -->
 
 <!-- tableau id=p123-t254 pages=123 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
@@ -4472,7 +4357,6 @@ Face à ces constats, la CNIL a signé une convention à la fin de 2012 en vue d
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4502,7 +4386,6 @@ Face à ces constats, la CNIL a signé une convention à la fin de 2012 en vue d
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 308 Protection des droits et libertés 125 -->
 
 <!-- tableau id=p125-t254 pages=125 lignes="Prévision LFI 2011|Consommation 2011" -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
@@ -4530,7 +4413,6 @@ Face à ces constats, la CNIL a signé une convention à la fin de 2012 en vue d
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -4554,7 +4436,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 308 Protection des droits et libertés 127 -->
 
 <!-- tableau id=p127-t236 pages=127 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4596,7 +4477,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4648,7 +4528,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 308 Protection des droits et libertés 129 -->
 
 <!-- tableau id=p129-t266 pages=129 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -4669,7 +4548,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4714,7 +4592,6 @@ Les crédits dans la loi de finances initiale de 2012 du programme 308 sont inf�
 Le montant total des crédits inscrits dans la loi de finances initiale (LFI) de 2012 atteint 54 937 039 € sur le titre 2, 26 881 062 € en AE et 38 604 154 € en CP hors titre 2.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 131 -->
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -4751,7 +4628,6 @@ Pour la gestion 2012, ces rattachements se sont élevés à un montant total en 
 - 3 555 € sont rattachés au code d’attribution de produit n° 12-2-2-721 « Produit des cessions de biens mobiliers bénéficiant aux autorités administratives indépendantes » à destination de l’action 03.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -4795,7 +4671,6 @@ Précisions méthodologiques
 Les crédits de titre 2 ont été consommés à hauteur de 52 664 926 €, pour un montant en loi de finances initiale de 54 937 039 €. Le montant des dépenses figurant dans la colonne réalisation 2012 du tableau « Dépenses de personnel » ne prend pas en compte les dépenses de CAS Pensions (3 380 605 €), les dépenses liées aux collaborations (1 499 569 €) ainsi que les dépenses hors PSOP (1 159 580 €).
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 133 -->
 
 Les crédits ouverts en LFI ont évolué ainsi :
 
@@ -4842,7 +4717,6 @@ Les crédits ouverts en LFI ont évolué ainsi :
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p134-t149 pages=134 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4901,7 +4775,6 @@ La consommation d’emplois du programme 308 en 2012 s’élève à 710 ETPT, r�
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 135 -->
 
 <!-- tableau id=p135-t224 pages=135 -->
 - **Titre** : Répartition en % au sein du programme 308
@@ -4914,7 +4787,6 @@ La consommation d’emplois du programme 308 en 2012 s’élève à 710 ETPT, r�
 L’effectif comporte une majorité de titulaires (53,29%). Dans les services concernés, les contractuels exercent leurs fonctions en majorité dans des métiers pour lesquels il n’existe pas de filière organisée au sein de la fonction publique et notamment les métiers de la communication, de la publication et de l’informatique de haut niveau. La répartition des catégories de titulaires fait ressortir un taux de catégorie A+ et A assez élevé (33,79%) sur un effectif total de titulaires de 53,29%. Cette proportion particulièrement forte est observée pour le Contrôleur général des lieux de privation de liberté et le Conseil supérieur de l’audiovisuel. Ceci est dû à leur activité de régulation et de médiation, activité porteuse pour les catégories supérieures de la fonction publique. A l’inverse, les actions 06 « Autres autorités indépendantes » et 07 « Sécurité et protection des libertés » présentent un fort taux de catégorie B et C, puisque la majorité des effectifs est composée de personnel de soutien, les autres membres étant rémunérés sur des collaborations. La forte proportion de contractuels de la CNIL et du Défenseur des droits est liée aux compétences extrêmement ciblées en rapport avec l’objet des études qui leurs sont confiées.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p136-t114 pages=136 -->
 - **Titre** : Ventilation des emplois - Réalisation 2012 Catégories d'emplois
@@ -4969,7 +4841,6 @@ S’agissant des principaux facteurs d’évolution de la masse salariale, le d�
 - la catégorie « débasage/rebasage dépenses non reconductibles » s’élevant à 410 016 € correspond au débasage de la garantie individuelle de pouvoir d’achat et de l’indemnisation des compte épargne temps de 2011, et représente 410 016 € ;
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 137 -->
 
 - la GIPA s’élève à 4 532 € ;
 
@@ -5000,7 +4871,6 @@ Le point d’indice de la fonction publique n’a pas connu d’augmentation en 
 - le GVT négatif est estimé à 10 950 €. Par conséquent, le GVT solde en 2012 est de 683 465 €.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p138-t135 pages=138 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -5050,7 +4920,6 @@ Le montant de la contribution de l’employeur au compte d’affectation spécia
 La ligne « Autres » présente une réalisation de -118 583 € provenant principalement de remboursement au CSA d’indemnités journalières de sécurité sociale.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 139 -->
 
 <!-- tableau id=p139-t150 pages=139 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -5069,7 +4938,6 @@ La ligne « Autres » présente une réalisation de -118 583 € provenant princ
 La ligne « Autres » correspond aux chèques cadeaux, aux titres restaurant ainsi qu’aux chèques emploi service universel.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -5190,7 +5058,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^38]: 38 457 510
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 141 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5228,7 +5095,6 @@ Le montant total des engagements non couverts par des paiements au 31 décembre 
 - CSA : 35,5 M€ Le rythme prévisionnel d’apurement est essentiellement corrélé au montant d’engagement pluriannuel pour les baux du CSA. Le bail des locaux du siège du CSA, situés 39-43 Quai André Citroën, Tour Mirabeau (Paris – 15e), court jusqu’à mi-2019, pour un loyer annuel 2012 de 4,8 M€ (hors charges, hors taxes). En effet, 38,1 M€ ont été engagés en 2011 lors de la signature du bail. En prenant appui sur une hypothèse d’indexation à 2,78 %, le rythme d’apurement proposé jusqu’en 2015, est de 5,2 M€ en 2013 (charges comprises), de 5,4 M€ en 2014 et de 5,5 M€ en 2015.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 - Défenseur des droits : 9,8 M€ Les restes à payer du Défenseur des droits concernent essentiellement les loyers restant à acquitter au titre des baux des locaux de la rue Saint Florentin et de la rue Saint Georges. Les autorisations d’engagement correspondantes ont été consommées en 2011 pour la valeur de la durée restant à exécuter, soit jusqu’au mois de novembre 2014. D’autres dépenses de fonctionnement ont été engagées en 2011 et constituent des charges à payer, pour un montant de 0,97 M€, liquidées en 2012. Celles-ci concernent essentiellement des achats de licences informatiques.
 
@@ -5239,7 +5105,6 @@ Le montant total des engagements non couverts par des paiements au 31 décembre 
 - Autres autorités administratives indépendantes : 0,2 M€ Ce montant de restes à payer devrait être soldé pour l’essentiel en 2013. Il concerne principalement le paiement de la refonte du site Internet de la CNCDH, ainsi que des dépenses de travaux de la CNCIS. L’engagement relatif au marché de prestation a été effectué en 2012 par la CNCDH, le règlement de la prestation étant essentiellement programmé en 2013. Les restes à payer de la CNCIS correspondent à un report de charges sur 2013 du paiement des travaux de sécurité « incendie » et de remise en état des locaux de la Commission. La CADA doit par ailleurs couvrir un reste à payer relatif à la refonte de son site Internet.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 143 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5267,7 +5132,6 @@ En 2012, la CNIL a bénéficié de 12 créations de postes qui ont été répart
 - enfin, la loi relative au Défenseur des droits du 30 mars 2011 a créé un poste de Président de la CNIL qui a été pris en compte dans le plafond d’emploi, ce qui n’était pas le cas auparavant. En 2012, les 12 créations de postes ont été pourvues grâce à un plan de recrutement volontariste. La CNIL s’efforce de remplacer ses postes vacants (rotation naturelle des postes) le plus rapidement possible afin de maximiser ses ressources tout au long de l’année. Dans la continuité des années précédentes, la mobilité inter-fonctions publiques a été favorisée (autant pour la mobilité vers l’extérieur que l’accueil de fonctionnaires). De ce fait, en 2012, 4 agents ont bénéficié d’un congé de mobilité et 4 postes ont été pourvus par voie de détachement. L'institution a également souhaité poursuivre sa politique en matière d’individualisation des rémunérations et de reconnaissance de la performance, amorcée en 2009, considérant qu'elle constitue un levier de management et de reconnaissance fort. Ainsi, l'enveloppe dédiée à la prime de performance a été maintenue en 2012. La maîtrise de la masse salariale demeure, bien entendu, un enjeu crucial pour la CNIL, plus spécifiquement celle du Glissement Vieillesse Technicité (GVT) positif, stable depuis plusieurs années, qui est d’autant plus importante qu’en raison de la structure jeune de ses effectifs (la moyenne d’âge des agents de la CNIL est de 39,5 ans au 31 décembre 2012), la CNIL n’a pas ou peu de GVT négatif. Ainsi, grâce aux différentes mesures prises en matière de gestion des ressources humaines, les crédits de titre 2 ont été consommés à hauteur de 97% et le plafond d’emploi à 99%. La CNIL confirme ainsi une consommation proche de ses plafonds, tant en crédits qu’en emplois.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5294,7 +5158,6 @@ Le montant des crédits de titre 3 de l’action 02, inscrits au PAP pour 2012, 
 - les dépenses de communication confirment la tendance à la baisse amorcée en 2011, avec un seul projet d’importance relatif à l’opération de communication virale ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 145 -->
 
 - les dépenses de documentation, au titre du fonctionnement, restent stables par rapport à 2011 avec le maintien des activités cibles à périmètre constant telles que la gestion des abonnements, la maintenance du site Intranet, la réalisation de chantiers prospectifs et de sondages métier dans la même amplitude qu’en 2011. Les dépenses d’immobilier connaissent une augmentation de 9% en 2012 liée en majeure partie à l’extension des locaux mais, également, à l’augmentation des indices de revalorisation des loyers. Le poste de travaux d’entretien a été en conséquence impacté à la hausse puisque des aménagements intérieurs des nouveaux locaux ont été nécessaires préalablement à l’installation des agents. La surface des locaux ayant été augmentée, les prestations de nettoyage ont incidemment été accrues. Les dépenses de gardiennage restent quant à elles stables. Les dépenses informatiques, regroupant à titre principal la maintenance et le développement de l’application métier de la CNIL, ainsi que de ses sites Internet, Extranet et Intranet, sont en légère augmentation par rapport à 2011. L’accroissement de la surface de travail de la CNIL a nécessité l’acquisition de nouveaux matériels informatiques tels que des postes de travail, licences d’exploitation, imprimantes et postes téléphoniques, ce qui engendre une augmentation automatique du poste de dépense lié aux acquisitions de matériel et licences.
 
@@ -5320,7 +5183,6 @@ Les dépenses d’investissement concernent, pour la partie relative aux immobil
 Les dépenses d’intervention couvrent la subvention versée à l’Association Francophone des Autorités de Protection des Données Personnelles (AFAPDP), dont la vocation est de faire la promotion de la protection des données personnelles dans l’ensemble de l’espace francophone. La subvention de fonctionnement de 45 000 €, régie par une convention, est équivalente à celle versée en 2011. La dotation en LFI s’élevait à 51 000 € pour couvrir les dépenses d’intervention. Toutefois, une partie de ce montant, soit 6 000 €, a été versée au titre de la cotisation annuelle pour l’association. Cette cotisation relève de la catégorie budgétaire 31 et est donc comptabilisée dans les dépenses de fonctionnement.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p146-t147 pages=146 -->
 - **Titre** : ACTION n° 03 : Conseil supérieur de l’audiovisuel
@@ -5346,7 +5208,6 @@ Le montant des crédits de titre 2 de l’action 03, voté en LFI pour 2012 éta
 Le montant des crédits de titre 3 de l’action 03, inscrits au PAP pour 2012, s’élevait à 11 800 000 € en AE et 17 000 000 € en CP. Les crédits votés en LFI ont évolué sous l’effet de l’amendement de deuxième délibération voté par l’Assemblée nationale (réduction en titre 3 de 120 686 € en AE et CP) suite au plan d’économies annoncé le 7 novembre 2011 par le Premier ministre (- 318 537 € en HT2 pour le programme 308). Le montant de ces crédits a évolué suite à l’application de la réserve de précaution (soit une réduction en AE de 700 759 € et en CP de 1 012 759 €), de la contribution au fonds « Etat exemplaire » (soit une réduction en AE=CP de 51 951 €), et de la contribution au fonds « insertion des personnes handicapées » (soit une réduction en AE=CP de 19 904 €). A cela s’ajoute le surgel demandé et les crédits restitués en LFR (soit une réduction en AE de 306 069 € et en CP de 436 069 €). En outre, une part de la dotation des dépenses de fonctionnement a in fine été consacrée à des dépenses d’investissements pour un montant total de 548 020 € en AE et de 373 744 € en CP. Ainsi, en termes d’exécution budgétaire, les dépenses de fonctionnement se sont élevées en 2012 à 10 067 891 € en AE et 15 039 636 € en CP. Le CSA a consacré en 2012, 33,4 % de ces crédits à l’exercice de ses missions essentielles confiées par le législateur (régulation, innovation technologique), en augmentation par rapport à 2010 (30,2 %) et 2011 (30,7 %), dont 18 % au déploiement de la TNT contre 24 % en 2010. Les dépenses immobilières représentent 33,8 % des crédits, soit une baisse très sensible par rapport à 2011 et 2010 (37,6 % en 2011 et 41,9 % des crédits de 2010). Les dépenses liées aux systèmes d’information ont représenté 14,5 % contre 8,4 % en 2010, la forte augmentation de ces dépenses est liée à la priorité donnée aux développements informatiques, notamment en termes de renforcement de la sécurité des matériels et des applications. Les autres dépenses de fonctionnement courant sont en baisse significative par rapport à 2010 (18,4 %) et représentent 13,9 % des crédits ouverts contre 15,2 % en 2011. Les dépenses relatives à la formation des personnels et à l’action sociale représentent 4,1% des crédits, en augmentation sensible par rapport à 2010 (2,2 % des crédits).
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 147 -->
 
 <!-- tableau id=p147-t188 pages=147 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5371,7 +5232,6 @@ Les dépenses d’investissement s’élèvent, pour la partie relative aux immo
 Le plafond d’emplois autorisé en LFI 2012 était de 27 ETPT. Trois créations d’emplois supplémentaires ont été obtenues afin de renforcer le pôle saisine. Plusieurs mouvements (deux départs et trois arrivées) sont intervenus au cours de l’année. L’effectif s’établit au 31 décembre à 27 personnes physiques auquel il convient d’ajouter deux mises à disposition. Les emplois se répartissent de la façon suivante : outre le contrôleur général et le secrétaire général, les contrôleurs étaient au nombre de 19, les services administratifs comptent deux cadres (directrice déléguée des services, directeur financier), cinq chargées d’enquête et une assistante de direction. Le remboursement d’une mise à disposition de l’Assemblée nationale a été effectué à hauteur de 28 800 € sur le titre 2. Les crédits pour l’indemnisation des collaborateurs extérieurs ont été utilisés à hauteur de 41 %, (contre 30 % en 2011) résultat d’une mobilisation plus importante. L’écart constaté en masse salariale entre la réalisation et la prévision vient donc essentiellement de la consommation plus faible que la dotation prévue pour la rémunération de ces collaborateurs ainsi que de la vacance d’un poste de contrôleur dont le recrutement n’est intervenu que le 1er décembre 2012. Il convient de souligner qu’une annulation de 544 373 € a été opérée, ramenant ainsi à 3 081 810 € les crédits disponibles.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5404,7 +5264,6 @@ Le montant des crédits de titre 3 de l’action 03, inscrits au PAP pour 2012, 
 Les dépenses d’investissement concernent l’acquisition d’un véhicule de service (monospace SCENIC), nécessaire pour assurer les missions de contrôle dans les lieux de privation de liberté dans un rayon d’environ 2 h de Paris.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 149 -->
 
 Jusqu’en septembre 2012, date à laquelle le contrat a pris fin, le véhicule dont disposait le contrôleur était un véhicule en location de longue durée. La livraison du nouveau véhicule est prévue début 2013, ce qui explique une consommation d’AE sans consommation de CP. ACTION n° 06 : Autres autorités indépendantes
 
@@ -5432,7 +5291,6 @@ Le montant des crédits de titre 2 accordés en LFI 2012 pour l’action 06 « A
 - Commission nationale consultative des droits de l’homme (CNCDH) Les crédits de titre 2 de la CNCDH ont été consommés à hauteur de 432 264 €. Le plafond d’emplois, fixé en LFI 2012 à 7 ETPT a été intégralement consommé. Sur ces montants, 308 € ont été imputés à tort sur l’action 09 au lieu de l’action 06.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5455,7 +5313,6 @@ La consommation de la CADA s’est élevée à 71 026 € en AE et 118 109 € e
 La consommation du CCNE s’est élevée à 530 321 € en AE et 585 198 € en CP. Les crédits consommés en 2012 par le CCNE concernent aussi bien les dépenses de fonctionnement courant (fluides, nettoyage, gardiennage, mobilier, informatique, télécommunications) que les dépenses liées au cœur de métier du CCNE (organisation des Journées annuelles d’éthique, déplacements des membres du collège, actions de communication). Une partie des dépenses de fonctionnement courant est réalisée par la DSAF. Ces dépenses ont fait l’objet en 2012 d’un remboursement au programme 129 « Coordination du travail gouvernemental ») pour un montant de 30 000 €.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 151 -->
 
 ### Commission nationale consultative des droits de l’Homme (CNCDH)
 
@@ -5481,7 +5338,6 @@ Le montant des crédits de titre 2 accordés en LFI 2012 pour l’action 07 « S
 - Commission consultative du secret de la défense nationale (CCSDN) Les personnels de la CCSDN sont rémunérés par leur administration d’origine. Les crédits de titre 2, consommés à hauteur de 131 784 €, permettent le versement des indemnités mensuelles du président et du secrétaire général adjoint.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5504,7 +5360,6 @@ La consommation des crédits de fonctionnement de la CNCIS s’est élevée à 8
 La consommation des crédits de fonctionnement de la CCSDN s’est élevée à 40 760 € en AE et 41 530 € en CP et concerne des frais de fonctionnement courant : frais d’affranchissement, frais de déplacements, fournitures de bureau, fluides, etc.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 153 -->
 
 <!-- tableau id=p153-t147 pages=153 -->
 - **Titre** : ACTION n° 09 : Défenseur des droits
@@ -5532,7 +5387,6 @@ Le gel 2012 de 80 767 euros a ramené les autorisations d’engagement du Titre 
 Le montant des crédits de titre 3 de l’action 09, inscrits au PAP pour 2012, s’élevait à 9 702 479 € en AE et 13 763 133 € en CP. Les crédits votés en LFI ont évolué sous l’effet de l’amendement de deuxième délibération voté par l’Assemblée nationale (réduction en titre 3 de 50 000 € en AE et CP) suite au plan d’économies annoncé le 7 novembre 2011 par le Premier ministre (- 318 537 € en HT2 pour le programme 308). La LFI portait ainsi les crédits de fonctionnement du Défenseur des droits à 9 652 479 € en AE et à 13 713 133 € en CP. En terme d’exécution budgétaire, les dépenses de fonctionnement du Défenseur des droits se sont élevées en 2012 (après application des différentes mesures de régulation budgétaire et contributions : réserve de précaution, surgel, annulations de crédits, contributions au fonds « Etat exemplaire » et au fonds « insertion des personnes handicapées »), à 8 580 705 € en AE et 13 281 469 € en CP. La différence entre le montant d’AE et de CP provient du fait que les baux des sites de Saint-Florentin et Saint-Georges ont été engagés jusqu’à leur terme sur le budget 2011, mais continuent à être liquidés annuellement. L’année 2012 est la première année de gestion pleine du Défenseur des droits. L’utilisation des autorisations d’engagement a atteint 99,9%, et 99,8% des crédits de paiement.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les principales dépenses (CP) de cet exercice se décomposent en :
 
@@ -5569,7 +5423,6 @@ Les dépenses d’investissement concernent l’acquisition, par le Défenseur d
 - achat d’une Peugeot 508 au prix de 27 623 € (AE et CP). Le projet de remplacement du 3ème véhicule a été abandonné au profit d’une location plus adaptée et moins coûteuse. En 2011, a été engagé l’achat de serveurs informatiques nécessaires à la mutualisation des services (marché UGAP) au prix de 43 559 € (AE 2011). Le paiement a été effectué sur les CP 2012 pour le montant équivalent de 43 559 €, justifiant une consommation de CP en dépenses d’investissement supérieure à celle initialement programmée.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 155 -->
 
 <!-- tableau id=p155-t150 pages=155 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5582,7 +5435,6 @@ Les dépenses d’investissement concernent l’acquisition, par le Défenseur d
 Les dépenses d’intervention couvrent la subvention versée à divers organismes nationaux et internationaux (Associations des Ombudsmans, Institut Français des relations Internationales notamment) dont, dans l’intérêt de sa mission, le Défenseur des droits est membre. La consommation supplémentaire de 4 000 € en CP sur les dépenses d’intervention s’explique par le paiement du solde d’une subvention encadrée par la convention du 18 février 2009 relative aux « soins et discriminations en France : la diversité dans les institutions de santé ». Conformément à cette convention, un versement de 90% du montant total de la subvention a été effectué à la prise d’effet de la convention, le solde de 4 000 € devant être versé au terme de l’étude.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Protection des droits et libertés Programme n° 308 ANALYSE DES COÛTS PLR 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5629,7 +5481,6 @@ P129 Coordination du travail gouvernemental
 09- Défenseur des droits
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 308 Protection des droits et libertés 157 -->
 
 <!-- tableau id=p157-t206 pages=157 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -5670,7 +5521,6 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Protection des droits et libertés Programme n° 308 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p158-t143 pages=158 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -5719,7 +5569,6 @@ S’agissant de l’action 05 « Contrôleur général des lieux de privation de
 - de la moindre consommation des crédits directs de −0,7 M€. Ce point est développé dans la partie relative à la justification au premier euro (JPE). L’écart concerne essentiellement une sous consommation des dépenses de personnel ;
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 308 Protection des droits et libertés 159 -->
 
 - d’un déversement légèrement inférieur aux prévisions en LFI (−0,03 M€). Le déversement assuré au titre de l’exécution 2012 s’élève à 0,15 M€ pour soutien RH. Le déversement prévu en LFI était de 0,18 M€. S’agissant de l’action 06 « Autres autorités indépendante », l’écart à la prévision s’établit à −0,2 M€. Cet écart provient :
 
@@ -5732,7 +5581,6 @@ S’agissant de l’action 05 « Contrôleur général des lieux de privation de
 - le déversement réalisé en exécution 2012 est supérieur à la prévision en LFI de +0,2 M€. Le déversement 2012 recouvre le coût des personnels de la DSAF pour la gestion RH, les prestations ainsi que le coût des occupations immobilières et des services relatifs aux réseaux informatiques. S’agissant de l’action 09 « Défenseur des droits », l’écart aux prévisions s’établit à −1 M€. Cet écart provient uniquement de la consommation des crédits directs. Ce point est développé dans la partie relative à la justification au premier euro (JPE). Le budget 2012 a été le premier budget d’harmonisation des rémunérations hétérogènes des personnels issus de la HALDE, du Médiateur de la République, du Défenseur des Enfants et de la Commission nationale de Déontologie de la Sécurité auxquels s’est substitué le Défenseur des droits. La tension budgétaire sur l’enveloppe de T2 a conduit à une sous-consommation du plafond d’emplois. Par ailleurs, le travail d’unification du cadre de gestion des différentes autorités administratives indépendantes et la démarche volontariste de rationalisation du Défenseur des droits ont également permis à cette dernière de réaliser des économies de fonctionnement.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Protection des droits et libertés Programme n° 308 ANALYSE DES COÛTS PLR 2012 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -5782,7 +5630,6 @@ Les coûts directs sont constitués des charges (hors immobilisation), des charg
 03 (0,28 M€), l’action 5 (0,07 M€), l’action 6 (0,12 M€) et 09 (0,58 M€).
 
 <!-- p. 161 -->
-<!-- entete-page: PROGRAMME 333 -->
 
 # Moyens mutualisés des administrations déconcentrées
 
@@ -5801,7 +5648,6 @@ Les coûts directs sont constitués des charges (hors immobilisation), des charg
 <!-- /sommaire -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Moyens mutualisés des administrations déconcentrées Programme n° 333 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5852,7 +5698,6 @@ Cet accompagnement s’inscrit dans une démarche de soutien à la mise en place
 ### INDICATEUR 2.1 Optimisation de l’occupation de l’immobilier de bureau
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Moyens mutualisés des administrations déconcentrées Programme n° 333 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5917,7 +5762,6 @@ Le ratio d’efficience bureautique est établi au niveau du programme. Les rés
 - numérateur : ensemble des dépenses de fonctionnement courant des directions départementales interministérielles (DDI), dont les dépenses de nettoyage et de gardiennage ;
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 333 Moyens mutualisés des administrations déconcentrées 165 -->
 
 - dénominateur : plafond d’ETPT (équivalent temps plein travaillé) des DDI. ANALYSE DES RÉSULTATS
 
@@ -5944,7 +5788,6 @@ La première est la forte augmentation des dépenses de nettoyage et de gardienn
 La deuxième est l’augmentation des dépenses affectées à l’acquisition de véhicules. Le parc automobile des DDI est particulièrement âgé. Afin de procéder, conformément aux instructions du Premier ministre relatives à l’État exemplaire, à son rajeunissement et à sa rationalisation, les directions départementales interministérielles se sont engagées en 2012 dans un vaste plan de remplacement et de suppression des véhicules, correspondant à une hausse de ces dépenses de 67 % par rapport à 2011, année de création du programme pour lequel les dépenses dans ce domaine avaient été limitées. Il convient également de noter que l’abandon des locations de longue durée a eu un impact en 2012 sur les dépenses relatives à l’acquisition des véhicules. Au total, cet investissement en matière automobile peut être estimé, en 2012, à +157 € en moyenne par agent affecté dans les DDI. Il doit être souligné que le responsable de programme a engagé les directions départementales interministérielles à mettre en œuvre un programme de renouvellement régulier des différents parcs (automobile et informatique).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Moyens mutualisés des administrations déconcentrées Programme n° 333 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 La troisième source provient d’un plan d’investissement en matière de parc bureautique (cf. supra, commentaire sur le ratio bureautique : +48 € par agent par rapport à 2011).
 
@@ -5981,7 +5824,6 @@ Dénominateur : nombre d’agents physiques hébergés. ANALYSE DES RÉSULTATS
 Les données relatives à l’occupation de l’immobilier de bureau peuvent enfin être présentées en prenant en compte les effectifs physiques hébergés et non les plafonds d’emplois des services. Cette nouvelle méthode de présentation permet au Parlement de disposer d’une vision correspondant davantage à la réalité de cet indicateur. Afin de ne pas provoquer de rupture dans la lisibilité de l’évolution de l’indicateur, les données 2011 et 2012 sont présentées en tenant compte de ce nouveau dénominateur.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 333 Moyens mutualisés des administrations déconcentrées 167 -->
 
 Par ailleurs, une enquête conduite en février 2013 a permis de corriger, à la baisse, les données de surface occupée pour 2011, puisque ces surfaces s’établissent à 1 827 900 m² contre 1 874 800 m² avant consolidation.
 
@@ -5994,7 +5836,6 @@ On constate à nouveau en 2012 qu’il est très difficile d’accompagner de ma
 Il s’ensuit qu’une baisse des effectifs plus rapide que la baisse des surfaces occupées aboutit à un ratio de surface occupée par agent plus élevé, alors que le total des surfaces occupées et le coût des loyers baissent. La politique menée va cependant dans le bon sens puisque l’économie nette est réelle pour le budget de l’État même si l’évolution du ratio peut, elle, être orientée à la hausse.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Moyens mutualisés des administrations déconcentrées Programme n° 333 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6037,7 +5878,6 @@ Consommations sur le titre 1 : 60
 Consommations sur le titre 1 : 60
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 333 Moyens mutualisés des administrations déconcentrées 169 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6068,7 +5908,6 @@ Consommations sur le titre 1 : 60
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Moyens mutualisés des administrations déconcentrées Programme n° 333 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -6085,7 +5924,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 333 Moyens mutualisés des administrations déconcentrées 171 -->
 
 <!-- tableau id=p171-t236 pages=171 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6125,7 +5963,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Moyens mutualisés des administrations déconcentrées Programme n° 333 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6172,7 +6009,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 333 Moyens mutualisés des administrations déconcentrées 173 -->
 
 <!-- tableau id=p173-t162 pages=173 -->
 - **Titre** : OUVERTURE PAR VOIE DE FONDS DE CONCOURS
@@ -6222,7 +6058,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6263,7 +6098,6 @@ Le périmètre du budget du programme 333, défini en LFI 2012, a subi des modif
 - le décret d’avance du 4 septembre 2012 en vue de l’acquisition par l’État de l’immeuble « Ponant » situé en Ile de
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2012 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 175 -->
 
 France hébergeant notamment les services de la préfecture de région pour un montant de 109 M€. Ce décret a permis d’ouvrir les AE nécessaires à l’engagement d’un crédit-bail. Des lois de finances rectificatives :
 
@@ -6294,7 +6128,6 @@ Conformément à l’arbitrage du cabinet du Premier ministre en date du 3 janvi
 Le solde de la réserve de précaution se monte à 22 651 622 € en AE et de 17 582 979 € en CP. Un montant de 20 791 622 € en AE et 15 729 821 € en CP a été annulé par les lois de finances du 14 mars 2012 et du 29 décembre 2012. Le reliquat de 1 860 000 € en AE et en CP a fait l’objet d’une demande de report sur 2013.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -6415,7 +6248,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^331]: 331 894 782
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2012 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 177 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6434,7 +6266,6 @@ Le montant des CP hors titre 2 consommés en 2012 est de 440,6 M€, dont 40,8 M
 - 11,1 M€ de dépenses de fonctionnement courant des DDI dont 6,7 M€ à couvrir en 2013.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6472,7 +6303,6 @@ Tous titres confondus, les crédits ouverts en LFI abondés en cours de gestion 
 Sont hors périmètre de l’action 01 les dépenses d’action sanitaire et sociale, de formation « métiers » et les dépenses spécifiques des directions départementales interministérielles liées à l’exercice de missions techniques. Dans le cadre des dépenses d’ingénierie de formations, seules les formations « transverses » sont imputables au programme 333. La dépense moyenne par agent, par type de DDI, et par région est variable.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2012 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 179 -->
 
 Coût moyen de fonctionnement par agent et par type de DDI
 
@@ -6517,7 +6347,6 @@ Déclinaison du ratio par agent
 Les écarts concernant les coûts de fonctionnement par région sont liés à la structure de celles-ci, à leurs caractéristiques géographiques (taille, urbanisation, etc.), ainsi qu’à la différence des missions assumées notamment en fonction des déplacements occasionnés. L’augmentation du coût moyen 2012 (337 €/ETPT) par rapport à celui de 2011 est à relativiser (voir le volet performance).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 La consommation par poste de dépenses s’articule de la façon suivante :
 
@@ -6558,7 +6387,6 @@ Les frais liés aux véhicules d’un montant de 14,4 M€ en CP sont constitué
 Les pratiques en matière de recours aux assurances pour le parc automobile sont hétérogènes d’une DDI à l’autre. L’Etat disposant de la faculté d’être son propre assureur, certaines directions ont opté pour cette solution tandis que d’autres assurent leurs véhicule dans le privé. En 2012, moins de 40 % du parc automobile était assuré. Pour pallier cette situation, un marché interministériel en matière d’assurance de la flotte a été passé en fin d’année 2012 en vue de rendre obligatoire début 2013 le recours à une assurance privée.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2012 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 181 -->
 
 - les fournitures, mobilier et papeterie : 13,5 M€ en CP soit 13,3 % des dépenses de l’action 01.
 
@@ -6597,7 +6425,6 @@ Le ratio en CP par agent s’élève à 70 € en 2012, contre 17 € en 2011. L
 Les dépenses d’investissement correspondent principalement au renouvellement de la flotte automobile (11,7 M€) ainsi qu’à l’acquisition et au renouvellement des équipements techniques et informatiques (0,9 M€). En 2012, la mise en œuvre du plan de rationalisation a été poursuivie dans le cadre de la circulaire du Premier ministre du 2 juillet 2010, qui fixe 3 objectifs
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 - la réduction du nombre de véhicules, - la diminution du coût d’entretien en limitant la durée de vie d’un véhicule à 7 ans et son kilométrage à 100 000 km, - le recours à l’externalisation pour la gestion de la flotte automobile. Le parc automobile des DDI est estimé à 7 230 véhicules au 31 décembre 2012, alors que la cible fixée dans le plan de rationalisation est de 7 342 véhicules pour 2012. Il est exclusivement constitué de véhicules de catégorie M1 compactes (ex : Renault Clio) conformément au cadre de référence posé par la circulaire relative au plan de rationalisation du parc automobile du 2 juillet 2010. Les données relatives aux caractéristiques du parc sont les suivantes :
 
@@ -6634,7 +6461,6 @@ Les dépenses de ce titre relèvent :
 - d’erreurs d’imputation comptables essentiellement sur des contributions au fonctionnement de sites multi-occupants.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2012 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 183 -->
 
 <!-- tableau id=p183-t199 pages=183 -->
 - **Titre** : ACTION n° 02 : Loyers et charges immobilières des administrations déconcentrées
@@ -6676,7 +6502,6 @@ Le périmètre des services est constitué par :
 - les 33 services locaux de l’éducation nationale installés en cités administratives.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Cette action ne comprend pas les dépenses de nettoyage et de gardiennage des directions régionales et des préfectures, celles-ci étant restées à la charge du programme support ministériel concerné.
 
@@ -6702,7 +6527,6 @@ Les 479 services, dont les dépenses immobilières du locataire relèvent de l�
 Entre 2011 et 2012, le nombre de sites occupés par les services a diminué de 5 % (4,8 % pour les seuls sites soumis à loyers) tandis que les surfaces SUN étaient réduites de 1,7 % (2,2 % pour les seuls sites soumis à loyers). Sur les 91 sites libérés, certains restent provisoirement à la charge du programme (loyers, entretien, gardiennage) dans le cadre d’obligations contractuelles ou dans l’attente de leur cession.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2012 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 185 -->
 
 <!-- tableau id=p185-t133 pages=185 -->
 - **Titre** : Nombre de sites par région
@@ -6761,7 +6585,6 @@ En 2012, les regroupements de services ont concerné environ 3 700 agents répar
 - cinq sites de la préfecture et la DDCSPP du Jura comprenant 228 agents se sont regroupées sur un seul site ;
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 - six sites de la DDCSPP de Savoie de 96 agents se sont rassemblés sur un seul site ;
 
@@ -6807,7 +6630,6 @@ En tenant uniquement compte des loyers budgétaires et externes, la SUN par agen
 Il est à noter que la surface utile nette par agent des sites mis à disposition à titre gratuit n’est pas significative puisqu’elle inclut les résidences préfectorales.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2012 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 187 -->
 
 <!-- tableau id=p187-t114 pages=187 -->
 | Région Loyers budgétaires Loyers externes Moyenne Loyers budgétaires Loyers externes Moyenne 3 617 137 3 159 163 Coût moyen d'occupation des locaux par m² (en €) Coût moyen d'occupation des locaux par agent (en €) |  |  |  |  |  |
@@ -6847,7 +6669,6 @@ Le coût moyen d’occupation des locaux par agent est quasiment stable entre 20
 La répartition de la consommation sur l’action 02 « loyers et charges immobilières des administrations déconcentrées » se décline comme suit :
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p188-t114 pages=188 -->
 | Répartition de la consommation par poste de dépenses (tous titres confondus) Consommation par type de dépenses (en M€) Répartition de la dépense (en %) | AE | CP | AE | CP |
@@ -6886,7 +6707,6 @@ Les principales prises à bail sont les suivantes :
 - le relogement de la DDCSPP de Corse du Sud : engagement sur 8 ans de 2,3 M€.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2012 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 189 -->
 
 La consommation des loyers externes a diminué de 2,5 % en CP par rapport à l’exécution 2011. Cette situation s’explique essentiellement par des projets immobiliers qui auraient dû avoir lieu en 2012 et qui ont finalement été reportés à une date postérieure.
 
@@ -6931,7 +6751,6 @@ Les crédits consommés en CP représentent 33 % de l’action 02.
 Les charges immobilières, d’un montant de 24,8 M€ en AE et de 26,1 M€ en CP, ont diminué de 8 % en CP par rapport à l’exécution 2011. Cette situation s’explique par des regroupements de sites immobiliers ainsi que par l’imputation des charges de gardiennage des immeubles de grande hauteur sur l’action 01 en 2012 alors qu’elle avait été réalisée à tort sur le poste « charges immobilières » en 2011. C’est notamment le cas de l’immeuble de grande hauteur de Tulle pour un montant de 331 000 €. Par ailleurs, les restes à payer de ce poste de dépenses s’élèvent en 2012 à 1,7 M€.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les dépenses de fluides et énergies, s’élève à 42 M€ en CP. Le coût au m² de ce poste de dépenses a augmenté de 4 % par rapport à 2011.
 
@@ -6983,14 +6802,12 @@ Les explications relatives à ces dépenses sont traitées dans la partie dépen
 Les dépenses de ce titre relèvent :
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2012 Moyens mutualisés des administrations déconcentrées JUSTIFICATION AU PREMIER EURO Programme n° 333 191 -->
 
 - d’erreurs d’imputation comptables concernant la contribution au fonctionnement de sites multi-occupants ;
 
 - d’erreurs d’imputation relative à la contribution aux charges d’une maison départementale des personnes handicapées.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Moyens mutualisés des administrations déconcentrées Programme n° 333 ANALYSE DES COÛTS PLR 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7039,7 +6856,6 @@ P137 Egalité entre les femmes et les hommes
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2012 Moyens mutualisés des administrations déconcentrées ANALYSE DES COÛTS Programme n° 333 193 -->
 
 <!-- tableau id=p193-t206 pages=193 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -7080,7 +6896,6 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Moyens mutualisés des administrations déconcentrées Programme n° 333 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p194-t113 pages=194 -->
 |  |  |  |
@@ -7131,7 +6946,6 @@ Les écarts entre les déversements opérés en LFI 2012 et en exécution 2012 s
 - le programme 206 « Sécurité et qualité sanitaire de l’alimentation » avec un écart de 12,55 M€ ;
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2012 Moyens mutualisés des administrations déconcentrées ANALYSE DES COÛTS Programme n° 333 195 -->
 
 - le programme 217 « conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » avec un écart de -11,75 M€ ;
 
@@ -7176,7 +6990,6 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Moyens mutualisés des administrations déconcentrées Programme n° 333 ANALYSE DES COÛTS PLR 2012 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 

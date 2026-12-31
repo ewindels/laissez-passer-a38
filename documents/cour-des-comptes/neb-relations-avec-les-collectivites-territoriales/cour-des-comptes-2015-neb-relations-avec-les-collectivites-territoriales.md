@@ -30,7 +30,6 @@ errata: []
 # 2015
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Relations avec les collectivités
 
@@ -89,7 +88,6 @@ Passage de la LFI à l'exécution budgétaire (en Md€ de CP) :
 -
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 3 -->
 
 Les dépenses de la mission par nature (en % des CP) :
 
@@ -114,7 +112,6 @@ Dépenses fiscales et budgétaires (en Md€) :
 0,01 0,00
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ### Synthèse
 
@@ -131,7 +128,6 @@ La consommation des autorisations d’engagement (AE) a progressé de plus de 8 
 [^1]: 1 En 2014, les transferts financiers de l’Etat (fiscalité comprise) s’élevaient à 103,3 Md€ en loi de finances initiale, dont 31,3 Md€ de fiscalité transférée et 56,8 Md€ au titre des concours financiers.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 5 -->
 
 ##### Appréciation d’ensemble
 
@@ -152,7 +148,6 @@ Recommandation 3 : Regrouper les crédits de fonctionnement et d’investissemen
 Les trois recommandations n’ont pas été suivies. Aucune étude n’a été effectuée sur la pertinence de la dépense fiscale. S’agissant de la dernière recommandation, un premier transfert a été effectué dans le cadre de la loi de finances initiale pour 2016.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Les recommandations formulées au titre de la gestion 2015
 
@@ -165,7 +160,6 @@ Recommandation 2 : Supprimer la dépense fiscale n°730220 « Taux de 10 % pour 
 Recommandation 3 : Regrouper les crédits de fonctionnement et d’investissement propres de la direction générale des collectivités locales au programme 216 - Conduite et pilotage des politiques de l’intérieur.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 7 -->
 
 ### Sommaire
 
@@ -190,7 +184,6 @@ Recommandation 3 : Regrouper les crédits de fonctionnement et d’investissemen
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ### Introduction
 
@@ -207,7 +200,6 @@ A droit constant et à pratique inchangée, des économies ne semblent pas possi
 [^2]: 2 DGD et dotations outre-mer, données sur la base de l’exécution 2014, en CP.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 9 -->
 
 ## 1 Les dépenses de 2015 et la gestion des crédits
 
@@ -233,7 +225,6 @@ Les trois principales dotations globales de décentralisation au profit des comm
 [^3]: 3 En intégrant les minorations d’engagements d’exercices antérieurs.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 #### 1.2 La programmation des crédits
 
@@ -252,7 +243,6 @@ En dépit du montant important d’une augmentation des AE de la DDU/DPV entre 2
 [^4]: 4 CBCM du ministère de l’intérieur, avis sur les programmes119 et 122, 19 mars 2015.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 11 -->
 
 La DGCL tient à préciser que « les annulations en AE n’ont porté ni sur la DETR ni sur la DPV, dépenses d’investissements soumises à programmation, mais sur la DGE des départements dont le montant est établi sur le fondement des dépenses engagées par les conseils départementaux. Ces annulations conduisent donc à un report de charge au titre de la DGE sans pour autant diminuer le montant de crédits nécessaires au titre de cette dotation ».
 
@@ -280,7 +270,6 @@ La DGCL tient à préciser que « les annulations en AE n’ont porté ni sur la
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### 1.2.1.2 Une sous-budgétisation d’autres dépenses
 
@@ -293,7 +282,6 @@ La loi de finances initiale pour 2016 prévoit 27 M€ d’AE et 16 M€ de CP p
 [^5]: 5 Ecart entre les crédits du programme 122 de la LFI 2015 et de la prévision de dépenses du programme 122 lors du premier suivi de gestion. 6 Conseil général de l’agriculture, de l’alimentation et des espaces ruraux, conseil général de l’environnement et du développement durable, inspection générale de l’administration et inspection générale des finances.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 13 -->
 
 ###### 1.2.2 L’articulation AE=CP
 
@@ -304,7 +292,6 @@ Les autres subventions d’équipement, telles que la DETR et la DPV au sein du 
 [^7]: 7 Les deux dispositifs étaient prévus respectivement par les articles L. 1613-6 (fonds de solidarité en faveur des collectivités territoriales et de leurs groupements touchés par des catastrophes naturelles) et L. 1613-7 du CGCT (fonds pour la réparation des dommages causés aux biens des collectivités territoriales et de leurs groupements par les calamités publiques). Le recours à l’un ou l’autre de ces fonds dépendait du montant des dégâts éligibles.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 S’agissant des dépenses d’investissement propres à la direction générale des collectivités locales, elles sont, à compter de la loi de finances initiale pour 2015, pour un montant d’AE différent de celui des CP, conformément aux recommandations de la Cour.
 
@@ -321,14 +308,12 @@ Le montant de la réserve de précaution du programme 119 s’élève à 221,4 M
 Les dépenses discrétionnaires portent sur l’investissement des collectivités territoriales. Or, si le responsable de programme gèle une partie des crédits de la DGE (17,8 M€ en AE et en CP), il ne le fait pas sur la DETR et la DPV alors même qu’une partie des crédits a été annulés par décret d’avance et que tous les crédits disponibles n’ont pas été consommés. Le gel devrait notamment être positionné sur les crédits de ces deux dotations qui répondent à une « logique d’enveloppe » dont l’utilisation est discrétionnaire. La direction générale des collectivités locales met en avant le calendrier de notification des enveloppes départementales par les préfets pour ne pas imputer la réserve de précaution sur les crédits de la DETR. Depuis 20118, l’article L. 2334-36 du code général des collectivités territoriales (CGCT)9 dispose que les enveloppes départementales doivent être notifiées par le préfet au cours du premier trimestre de l’année N. Une modification législative pourrait permettrait de mettre en œuvre la réserve de précaution et de concilier cette disposition avec l’article 51 de la loi organique relative aux lois de finances qui ne prévoit pas d’exemption pour les dotations aux collectivités territoriales, a fortiori pour les subventions d’investissement. Par conséquent, il pourrait être envisagé que les enveloppes déléguées, en début d’année, aux préfets tiennent compte du montant de la réserve de précaution. S’agissant de la DPV, la DGCL reconnaît qu’ « il est en théorie possible de faire porter une partie de la mise en réserve sur cette dotation ». Si la direction du budget souscrit à ces critiques, elle rappelle que « le calendrier de notification de la DETR, qui impose que les enveloppes départementales soient notifiées par les préfets au cours du premier trimestre de l’année N, est un obstacle opérationnel ». De son côté, la DGCL indique que cette dotation ayant été abondée de 200 M€ en AE pour 2015, « il n’avait pas semblé opportun de faire porter la réserve sur cet outil privilégié de soutien à l’investissement des communes rurales, compte tenu de la baisse des dotations de l’Etat ».
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 15 -->
 
 La situation est identique pour le programme 122 où les crédits mis en réserve concernent des dispositifs qui s’imposent pourtant à l’Etat, comme la DGF pour la Nouvelle-Calédonie (12,2 M€ en AE et 14,1 M€ en CP). La réserve de précaution pourrait porter sur les travaux divers d’intérêt local, la principale ligne budgétaire de ce programme, dont l’utilisation est discrétionnaire. La réserve de précaution du programme 122 (12,4 M€ en AE et 14,3 M€ en CP) est restée pour partie gelée, la DGF pour la Nouvelle-Calédonie ayant fait l’objet d’un dégel.
 
 [^8]: 8 Article 179 de la loi n°2010-1657 du 29 décembre 2010 de finances pour 2011. 9 « Ces subventions doivent être notifiées en totalité au cours du premier trimestre de l'année civile. »
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### 1.3.2 Des mouvements de fongibilité importants
 
@@ -337,7 +322,6 @@ Au cours de l’année 2015, la gestion a été confrontée à un nombre élevé
 L’importance et l’urgence des besoins de crédits au titre des calamités publiques en raison de la multiplication d’événements climatiques au cours des deux dernières années, a nécessité un décret de transfert au sein de la mission. Le décret n°2015-1467 portant transfert de crédits du 10 novembre 2015 a transféré 5 M€ en AE et 16,8 M€ en CP du programme 119 vers le programme 122, au niveau de la sous-action « aides aux communes pour restructuration défense » pour un montant de 1,8 M€ et de la sous-action « réparation des dégâts causés par les calamités publiques » pour 5 M€ en AE et 15 M€ en CP. En effet, aucune AE n’avait été ouverte en loi de finances initiale pour 2015 au titre des calamités publiques mais 24 M€ avaient été ouverts en CP. Toutefois, ce transfert n’étant pas suffisant, dix mouvements de fongibilité interne au sein du programme 122 ont été réalisés à hauteur de 56,3 M€ en AE en provenance essentiellement des travaux divers d’intérêt local à hauteur de 52 M€ et 4,3 M€ en CP en provenance de la DGF de Nouvelle-Calédonie. Ces mouvements ont été rendus nécessaires malgré une ouverture de 24 M€ de CP en loi de finances initiale pour 2015 qui correspondait aux seuls besoins de CP déjà connu en décembre 2014. Cette sous-action a aussi bénéficié d’une ouverture de crédits en AE d’un montant de  48 M€ par décret d’avance du 23 octobre 2015.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 17 -->
 
 ###### 1.3.3 Des reports de crédits importants
 
@@ -354,7 +338,6 @@ En effet, en 2015, les crédits de la DGE ont fait l’objet d’une mise en ré
 [^10]: 10 Article 66 de la loi n°2015-1785 du 29 décembre 2015 de finances pour 2016.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 19 -->
 
 ## 2 Les grandes composantes de la dépense
 
@@ -369,7 +352,6 @@ Les dépenses de fonctionnement courant de la direction générale des collectiv
 Dans le cadre de la loi de finances pour 2016, un transfert a été effectué entre le programme 122 et le programme 216 « Conduite et pilotage des politiques de l’intérieur » pour un montant total de 127 250 €. Ce transfert correspond aux crédits de fonctionnement (47 500 €) du pôle interrégional d’appui au contrôle de légalité (PIACL), ainsi qu’au montant annuel des loyers du PIACL, figurant auparavant parmi les crédits de fonctionnement de la DGCL. Il convient donc de parachever les transferts des crédits de fonctionnement de la DGCL vers le programme 216. Si cette recommandation de la Cour recueille l’accord de la direction du budget, la DGCL y est opposée en faisant valoir que les dépenses de fonctionnement qui demeurent attachées au programme 122 correspondent, d’une part, au développement d’applications informatiques qui relèvent du cœur de métier de la DGCL et dont elle pilote le déploiement et, d’autre part, à des dépenses très spécifiques (financement du comité des finances locales et d’organismes nationaux relatifs aux collectivités locales) qui justifient leur présence sur le programme 122. La Cour relève que cette notion de spécificité aurait tout aussi bien pu s’appliquer aux dépenses de fonctionnement du PIACL, ce qui n’a pas empêché son transfert au programme 216.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### 2.2 Les dépenses d’intervention pour la plupart inéluctables
 
@@ -380,7 +362,6 @@ Pour d’autres dépenses, une marge de manœuvre existe, quoique limitée, les 
 En revanche, certaines dépenses sont davantage discrétionnaires même si elles relèvent de dispositifs légaux ou réglementaires. C’est le cas de l’indemnisation des collectivités territoriales au titre des calamités publiques. Aucune AE n’était programmée mais 24 M€ en CP avaient été prévus dès la loi de finances initiale pour 2015 afin de couvrir notamment des engagements liés aux événements antérieurs à 2015. In fine, l’exécution s’est établie à 38,6 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 21 -->
 
 Comme en 2014, aucun crédit n’a été ouvert en loi de finances initiale pour 2015, pour l’aide aux communes touchées par les restructurations de la Défense. Les aides attribuées au titre du fonds de soutien aux communes touchées par le redéploiement territorial des armées (FSCT) se sont établies, pour 2015, à 2,3 M€ en AE et en CP pour une prévision initiale de dépenses de 4 M€. Ce dispositif, qui fonctionne selon une logique d’enveloppe, devrait s’éteindre en 2018. La DGCL explique que « le décalage qui peut être constaté entre l’ouverture de la ligne budgétaire et la consommation des crédits tient à la mise en œuvre très progressive des restructurations des sites de défense et à l’échelonnement des dissolutions ou des transferts des unités concernées. Dès lors que le versement des attributions du FSCT ne peut intervenir que lorsque sont réunis les éléments permettant d’établir que les restructurations considérées ont ey un impact significatif pour les finances des communes concernées et d’évaluer cet impact, la consommation des crédits ne peut atteindre un rythme lissé que lorsque les restructurations en cause ont commencé à produire des effets significatifs et mesurables ».
 
@@ -389,7 +370,6 @@ Enfin, les subventions pour travaux divers d’intérêt local, au sein du progr
 [^11]: 11 Cour des comptes, référé n°71261 au ministre des finances et des comptes publics et au ministre de l’intérieur, sur les subventions pour travaux divers d’intérêt local, 27 novembre 2014.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t145 pages=22 -->
 |  |
@@ -423,7 +403,6 @@ Au final, la Cour recommande de regrouper les crédits de fonctionnement et d’
 Une seule dépense fiscale est rattachée à un des programmes de la mission, le programme 119 - Concours financiers aux communes et groupements de communes. Il s’agit de la dépense n°730220 « Taux de 10 % pour les prestations de déneigement des voies publiques rattachées à un service public de voirie communale ». D’un montant modeste, cette dépense fiscale est évaluée à 8 M€. Le chiffrage s’appuie d’une part, sur le coût des achats du sel nécessaire aux opérations de déneigement et, d’autre part, sur la part de ces achats dans le total des coûts des opérations de déneigement.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 23 -->
 
 Le comité d’évaluation des dépenses fiscales et des niches sociales avait, en 2011, noté l’inefficacité totale de cette mesure, en lui attribuant un score égal à zéro au titre d’une « absence d’atteinte de l’objectif principal poursuivi et d’effet direct recherché ». La DGCL a exprimé son accord pour supprimer cette dépense fiscale car « ayant été évaluée [en 2015] par le comité d’évaluation des dépenses fiscales, elle a été jugée […] inefficace »12. La direction du budget est également favorable à cette suppression.
 
@@ -432,7 +411,6 @@ Aucune étude ni analyse n’ayant été faite depuis lors, la Cour recommande s
 [^12]: 12 Réponse du directeur général des collectivités territoriales au rapport d’observations provisoires de la NEB 2014 de la mission Relations avec les collectivités territoriales, 1er avril 2015.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ## 3 Périmètre, soutenabilité et performance budgétaires
 
@@ -445,7 +423,6 @@ Toutefois, cette simplification conduit à regrouper 90 % des crédits de la mis
 Par ailleurs, certaines sous-actions pourraient être rattachées à d’autres missions, comme la dotation politique de la ville dont l’objet est proche du programme 147 - Politique de la ville de la mission Politique des territoires. Le fonds interministériel de prévention de la délinquance (FIPD), qui a été transféré au programme 122 dans le cadre de la loi de finances initiale pour 2016, aurait pu également rejoindre le programme 147, dont les porteurs de projets notamment associatifs sont souvent les mêmes, d’autant plus que la DGCL n’est pas responsable du BOP. La DGCL indique être opposée à un éventuel rattachement de la DPV au programme 147 dans la mesure où elle estime « qu’il s’agit d’une dotation sectorielle inscrite dans le champ de la politique des territoires et que donc son rattachement au programme 122 est pleinement justifié par l’expertise dont dispose la DGCL dans l’élaboration et la répartition des dotations aux collectivités ainsi que dans la production des indicateurs retenus par le législateur ». S’agissant du FIPD, elle indique que « son rattachement au programme 122 n’a pas eu de conséquence sur sa gestion budgétaire quotidienne qui reste assurée par les services compétents tant au niveau central que déconcentré ». La Cour note, sur ce dernier point, qu’il est curieux que la gestion budgétaire quotidienne d’un programme soit assurée par des services qui ne relèvent pas de l’autorité du responsable dudit programme.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 25 -->
 
 Enfin, la frontière entre les dotations financées par des crédits budgétaires à partir de la mission Relations avec les collectivités territoriales et les prélèvements sur recettes au profit des collectivités territoriales pose question, comme soulevé dans la note d’analyse de l’exécution des prélèvements sur recettes au profit des collectivités territoriales. La direction du budget partage cette analyse et souligne que la LFI 2016 a apporté une première clarification à la suite de la création, au sein du programme 122, d’une dotation budgétaire unique, issue de la fusion des deux fonds de soutien aux collectivités territoriales touchées par des intempéries de grande ampleur qui étaient financées par une PSR et par une dotation budgétaire du P122.
 
@@ -456,7 +433,6 @@ Le report de charges (cf. supra) de 2015 sur 2016 ainsi que l’écart croissant
 Les restes à payer au 31 décembre 2014 s’élevaient à 1,58 Md€ pour le programme 119 alors qu’ils étaient de 1,34 Md€ un an plus tôt, soit une augmentation de 18 % contre seulement 4 % l’année dernière. Selon la DGCL, cette hausse traduit, pour la DETR et la DPV, « le renforcement des dotations de soutien à l’investissement des collectivités dont l’exécution est, par nature, pluriannuelle ». Elle précise que « si la progression en 2015 a été plus faible qu’initialement prévue sur le fondement des échéanciers pluriannuels partagés avec la direction du budget, la programmation pour 2016 a tenu compte pour ces deux dotations de l’état d’avancement des projets subventionnés en 2014 et en 2015, respectivement dans leur 2e et 3e année, phase pour lesquelles les taux d’engagement de CP sont les plus importants ». A l’inverse, les restes à payer du programme 122 sont en baisse de 4,5 % par rapport à fin 2014, à 296 M€ au 31 décembre 2015.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Par ailleurs, la dynamique de certains postes de dépenses et la prise en compte de dépenses non prévues en lois de finances initiales pourraient remettre en cause, en partie, l’équilibre budgétaire de la mission Relations avec les collectivités territoriales. En effet, les dépenses de la DETR et de la DPV, devraient augmenter ces prochaines années, compte tenu de la hausse des AE en lois de finances. Ainsi, la DPV a bénéficié de deux augmentations de 25 M€ chacune, entre 2012 et 2013 puis entre 2013 et 2014 et la DETR de 200 M€ entre 2014 et 2015. Les montants des AE ont été stabilisés en loi de finances initiale pour 2016.
 
@@ -471,12 +447,10 @@ Parmi les trois indicateurs de la mission, un seul porte sur les crédits budgé
 [^13]: 13 Les deux autres indicateurs sont analysés dans la NEB relative aux prélèvements sur recettes au profit des collectivités territoriales.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 27 -->
 
 Il serait souhaitable que l’Etat se donne les moyens de mettre en place une évaluation ex ante et ex post de l’efficacité, au regard de l’effet de levier des subventions attribuées par l’Etat, et de l’utilité des investissements réalisés par les collectivités territoriales, dans le respect des priorités des ministres concernés. Des critères économiques pourraient être définis afin de choisir les projets que l’Etat, via les préfectures, peut cofinancer. Par ailleurs, à l’instar des subventions pour travaux divers d’intérêt local, les projets d’investissement ayant bénéficié du concours de la DETR et de la DPV pourraient être rendus publics, dans les documents budgétaires ou sur Internet.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ## 4 Les recommandations de la Cour
 
@@ -501,6 +475,5 @@ Recommandation 1 : Etablir une programmation des crédits  en fonction des besoi
 Recommandation 2 : Supprimer la dépense fiscale n°730220 « Taux de 10 % pour les prestations de déneigement des voies publiques rattachée à un service public de voirie communale ».
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 29 -->
 
 Recommandation 3 : Regrouper les crédits de fonctionnement et d’investissement propres de la direction générale des collectivités locales au programme 216 - Conduite et pilotage des politiques de l’intérieur.

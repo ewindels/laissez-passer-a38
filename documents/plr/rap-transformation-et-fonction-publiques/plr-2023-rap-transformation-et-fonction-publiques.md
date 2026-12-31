@@ -165,7 +165,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Transformation et fonction publiques
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -182,7 +181,6 @@ Le programme 352 « Innovation et transformation numériques », piloté par la 
 Le programme 368 « Conduite et pilotage de la transformation et de la fonction publiques » assure l’impulsion des politiques publiques portées par le ministère de la transformation et de la fonction publiques. Il regroupe les moyens humains nécessaires à la conception, à l’animation et à la mise en œuvre de politiques de dimension interministérielle. Il porte à ce titre les effectifs et les crédits de masse salariale correspondant aux missions mises en œuvre au sein de la DGAFP, du CISIRH et de la DITP.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 ##### BILAN DES RÉFORMES
 
@@ -199,7 +197,6 @@ En 2023, la Direction interministérielle de la transformation publique (DITP) a
 Pour la DITP, l’année 2023 a été marquée par la poursuite du processus d’internalisation des compétences de conseil conduisant notamment à la constitution d’une agence de conseil et le recrutement de directeurs d’investissement dédiés à la sélection et au suivi des différents projets financés par le FTAP. La réinternalisation des compétences a été portée sur le volet de la masse salariale par le programme 368 « Conduite et pilotage de la transformation et de la fonction publique ». Le programme concourt pleinement aux objectifs de transformation publique et de service à l’usager avec le recrutement de conseillers « renouveau démocratique » et d’agents exerçants dans les laboratoires d’innovation territoriale. Au cours de l’année 2023, la direction interministérielle du numérique (DINUM) a continué à soutenir les projets portés par des agents publics témoins d’irritants ou de méthodes de travail internes de faible efficacité, ou dégradant la qualité du travail des agents publics. Le programme 352 « Innovation et transformation numériques », a notamment financé l’animation de dispositifs d’innovation en fournissant un appui méthodologique et technique. Il a financé le recrutement et l’accompagnement des experts numériques, brigade d’intervention numérique par le biais du programme des entrepreneurs d’intérêt général (EIG). Le programme EIG a été réorganisé en 2023 afin de s’aligner sur la nouvelle feuille de route du numérique de l’État de mars 2023. Le programme a continué de soutenir le développement de services numériques publics comme la messagerie TCHAP. Le programme beta.gouv.fr de la DINUM a poursuivi le déploiement du fonds d’accélération des startups d’État et de territoires (FAST) avec pour objectif d’investir dans des projets apportant des solutions concrètes à des problèmes de politique publique, 18 services numériques ont été sélectionnés.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 3/ Les transitions écologique et énergétique au cœur de l’action immobilière de la mission
 
@@ -210,7 +207,6 @@ La DGAFP s’inscrit également dans cette dynamique en contribuant au financeme
 Le programme 348 a lancé en 2023 ses premiers appels à projet dans le cadre du plan Résilience II pour lesquels la totalité des marchés ont été notifiés et engagés. L’agence AGILE a été créée et a été dotée d’un fond de 18 millions d’euros. Par ailleurs, le programme a financé en 2023 les projets sélectionnés suite à l’appel à projet « Nouveaux Espaces de Travail ». Cet appel à projet a pour but d’adapter les locaux des services de l’État aux nouveaux modes de travail comme par exemple le télétravail, le travail en mode projet ou bien le travail hydride. La DITP (P349) participe de concert avec le programme au financement des nouveaux espaces de travail dans la même proportion que le programme 348, le reste étant à la charge des programmes recourant à ce dispositif.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -259,7 +255,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -311,7 +306,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -387,14 +381,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 15 -->
 
 # PROGRAMME 348 : Performance et résilience des bâtiments de l'État et de ses opérateurs
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -422,7 +414,6 @@ Créé par la loi de finances initiale pour 2018 et placé sous la responsabilit
 Tous les chantiers ont démarré à l’exception du projet de rénovation de la cité de Bourges dont le périmètre des travaux a évolué. Ce plan a vocation à s’achever avec la rénovation de 36 cités administratives.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 17 -->
 
 À compter de 2023, pour poursuivre et accentuer la réduction de la consommation énergétique bâtimentaire, ce programme accueille des nouvelles mesures :
 
@@ -445,7 +436,6 @@ Pour l’année 2023, les indicateurs évaluent uniquement la performance du pla
 ##### INDICATEUR 2.1 : Efficience énergétique - Coût du kwhep économisé
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -478,7 +468,6 @@ Les économies d’énergie prévues dans les projets sont de deux types : 1) de
 Sur la base des remontées des porteurs de projets, les économies d’énergie prévues dans les projets sont estimées à 127 800 000 kilowatt-heure (kWh) d’énergie primaire à ce stade. Cet indicateur est en légère baisse par rapport à l’estimation de l’année précédente du fait du retrait des projets de rénovation des cités administratives de Melun, de Brest et de Tours (2023), lesquelles ne peuvent donc plus contribuer à l’objectif d’économie d’énergie. Dans une moindre mesure, les variations de performance énergétique observables sur chacune des 36 opérations en cours, impactent les gains attendus, du fait des modifications qui peuvent leur être apportées.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 Dans tous les cas, la direction de l’immobilier de l’État arbitre les éventuelles évolutions du projet en préservant dans toute la mesure du possible l’objectif de réduction des consommations d’énergie.
 
@@ -509,7 +498,6 @@ L’optimisation des surfaces occupées peut être réalisée par la démolition
 Pour 2023, le résultat de l’estimation est de 241 400 m² SUB optimisés. La baisse observée par rapport à l’objectif cible établi en 2022 pour l’année 2023 correspond à l’arrêt du projet de rénovation de la cité administrative de Tours en 2023. Cependant, le suivi des projets mis en place par la DIE vise au minimum le maintien de l’objectif défini initialement de 239 000 m² libérés sur l’ensemble de la durée du programme. Les évolutions de l’indicateur mettent en évidence les modifications de périmètre global entre la situation initiale et la situation à la livraison des projets. Depuis la première crise COVID, les objectifs de densification ont été optimisés pour libérer des surfaces, qui sont issues essentiellement du parc locatif mais aussi de biens domaniaux appelés à être cédés ou réemployés pour d’autres usages.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – S'assurer de l'efficience des projets financés
 
@@ -538,7 +526,6 @@ Cet indicateur ne se prête pas non plus à une mesure annuelle, mais davantage 
 Sur la base des remontées des porteurs de projets, l’estimation actualisée du coût du Kilowatt-heure (kWh) économisé est de 7,8 €. La variation s’explique par le retrait des projets de Melun, de Brest et de Tours.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 ## Présentation des crédits
 
@@ -585,7 +572,6 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -624,7 +610,6 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 <!-- tableau id=p023-t223 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -659,7 +644,6 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p024-t136 pages=24 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -707,7 +691,6 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 ## Justification au premier euro
 
@@ -750,7 +733,6 @@ L’action 14 regroupe des opérations dont la mise en œuvre se veut rapide, au
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -772,7 +754,6 @@ L’ouverture de 29 millions d’AE en loi de finances de fin de gestion n° 202
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 <!-- tableau id=p027-t171 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -806,12 +787,10 @@ L’ouverture de 29 millions d’AE en loi de finances de fin de gestion n° 202
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 Les restes à payer issus des exercices antérieurs ont connu leur plus haut point au 1er janvier 2023 et sont en cours d’extinction. En effet les travaux dans les cités administratives sont en cours de livraison et le dispositif Résilience II démarré en 2023 a été conçu pour s’achever en 2024.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 ### Justification par action
 
@@ -841,7 +820,6 @@ Les montants payés en 2023 sur l’action études contribuent à la diminution 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p030-t167 pages=30 -->
 - **Titre** : ACTION 12 – Travaux et gros entretien à la charge du propriétaire
@@ -871,7 +849,6 @@ Le décalage de consommation de CP entre les montants réellement exécutés et 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 <!-- tableau id=p031-t167 pages=31 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 13 – Acquisitions, construction
@@ -908,7 +885,6 @@ Les dépenses identifiées en 2023 sur l’action Acquisition construction corre
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 L’action 14 retrace la mesure « Résilience II », dotée initialement de 150 M€. Elle fait suite à une première mesure exécutée sur le compte d’affectation spéciale « Gestion du patrimoine immobilier de l’État » en 2022 (« Résilience I ») :
 
@@ -940,7 +916,6 @@ Les montants payés en 2023 correspondent pour 72,8 M€ aux dépenses payées d
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1064,7 +1039,6 @@ Les montants payés en 2023 correspondent pour 72,8 M€ aux dépenses payées d
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet. Les versements aux opérateurs correspondent à des subventions au titre des appels à projets Résilience II et Nouveaux espaces de travail.
 
@@ -1073,7 +1047,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 # PROGRAMME 349 : Transformation publique
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1096,7 +1069,6 @@ Le FTAP est un puissant levier pour accélérer les projets à fort impact des a
 ##### L’année 2023 a été marquée par l’achèvement de plusieurs projets ayant bénéficié des premières attributions de crédits, permettant d’enclencher la phase de bilan. Les retards constatés jusqu’à présent dans l’exécution des
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 projets sont induits par des raisons liées aux contraintes réglementaires (ex : processus de passation des marchés) et par des chocs exogènes tels que la crise sanitaire ayant entraîné un glissement complet de calendriers incompressibles. Dans un effort de sincérisation budgétaire, la DITP a proposé des reprises de crédits en échange de réouvertures échelonnées sur les exercices ultérieurs au gré de la maturité effective des projets.
 
@@ -1119,7 +1091,6 @@ Le Centre Interministériel de la Participation Citoyenne a appuyé l’organisa
 Enfin, le programme 349 a porté des dépenses en faveur des conseillers numériques France Services, au travers d’une convention de financement avec l’ANCT pour 3,2 M€ et d’une convention de mandat avec la Caisse des dépôts et consignations pour 39 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1148,7 +1119,6 @@ Enfin, le programme 349 a porté des dépenses en faveur des conseillers numéri
 ##### INDICATEUR 5.1 : Note d’appréciation des interventions mises en œuvre par les consultants internes de la DITP auprès des autres administrations
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1196,7 +1166,6 @@ La sélection et le suivi des projets lauréats du FTAP sont assurés par un com
 - Un suivi renforcé à chaque jalon du projet afin de pouvoir décider rapidement la poursuite ou l’arrêt du projet en cas de difficulté rencontrée dans sa mise en œuvre.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 En ce qui concerne le délai constaté entre la candidature des dossiers et la validation des projets lauréats par le comité de pilotage du Fonds, le délai d’instruction minimal des projets est entre 1 mois et demi et 2 mois. Cette durée incompressible s’explique par les différentes étapes qui jalonnent la sélection des projets candidats au FTAP, qui garantissent la rigueur de la sélection : instruction au fond des projets par les différentes administrations concernées (DITP, DB, DINUM) ; instruction par les membres du comité d’investissement ; auditions des candidats pour lesquels des précisions ou éclaircissements sont jugés nécessaires. Le délai d’instruction moyen varie en fonction du degré de maturité des projets présentés et du besoin d’accompagnement qu’ils nécessitent avant d’être présentés ou non en comité de financement.
 
@@ -1213,7 +1182,6 @@ En 2022, plusieurs contrats ont nécessité des échanges afin de consolider les
 Ils ont donné lieu à la sélection de 16 nouveaux projets et 5 guichets thématiques de la DINUM, dont les contrats de transformation ont tous été signés en cours d’année, excepté pour les projets retenus au comité de novembre, dont la signature est en phase d’achèvement au 1er trimestre 2024. L’objectif a donc été atteint pour l’année 2023, malgré le renouvellement complet de l’équipe du FTAP. Précision utile : cet indicateur retraçait initialement les contrats signés dans l’année de la sélection des projets.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 #### OBJECTIF 2 – S'assurer de l'efficacité des projets financés
 
@@ -1260,7 +1228,6 @@ Plus globalement, parmi les 149 projets retenus jusqu’à la fin 2023, le taux 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -1299,7 +1266,6 @@ Au-delà des économies, certains projets ont permis d’augmenter le niveau de 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 Commentaires techniques
 
@@ -1332,7 +1298,6 @@ Des actions de communication spécifiques ont été mises en œuvre le dernier t
 Le non-respect de la cible est lié au fait que le déploiement de PILOTE en territoires est récent (il s’est terminé fin 2023) et que tous les acteurs territoriaux ne se sont pas encore complètement approprié l’exercice. Par ailleurs, il y a des chantiers pour lesquels la maille de pilotage territorial reste encore à clarifier.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 4 – Assurer la transparence auprès des citoyens et usagers des résultats des services publics
 
@@ -1377,7 +1342,6 @@ La plateforme Services Publics+ (https ://www.plus.transformation.gouv.fr/) gagn
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 Commentaires techniques
 
@@ -1388,7 +1352,6 @@ Moyenne de l’évaluation globale de la qualité d’intervention de la DITP su
 Les administrations accompagnées par la DITP dans leurs projets de transformation soulignent le professionnalisme, la posture et l’apport méthodologique des agents de la DITP, ainsi que leur capacité à accélérer les projets dans des délais contraints et des écosystèmes complexes. Les axes d’amélioration portent principalement sur l’issue des interventions (aide à la priorisation des actions identifiées à mettre en œuvre, approfondissement des transferts de compétences, réunion de suivi plusieurs mois après l’accompagnement).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -1435,7 +1398,6 @@ Les administrations accompagnées par la DITP dans leurs projets de transformati
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1474,7 +1436,6 @@ Les administrations accompagnées par la DITP dans leurs projets de transformati
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p050-t223 pages=50 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1516,7 +1477,6 @@ Les administrations accompagnées par la DITP dans leurs projets de transformati
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t136 pages=51 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -1555,7 +1515,6 @@ Les administrations accompagnées par la DITP dans leurs projets de transformati
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1602,7 +1561,6 @@ En 2023, deux nouvelles actions ont été créées :
 - Action 03 - Conseillers Numériques France Services. L’arbitrage budgétaire rendu à l’été 2022 prévoyait effet le portage des crédits relatifs aux conseillers numériques des maisons France Services par le programme 349 à compter de l’exercice 2023.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 - Action 04 - Renouveau démocratique. Les actions du Centre Interministériel de la Participation Citoyenne de la DITP ont été mises en œuvre selon les orientations du ministre délégué chargé du Renouveau démocratique.
 
@@ -1625,7 +1583,6 @@ Transfert et virement de crédit La ressource dévolue à l’action 01 « FTAP 
 Loi de finances de fin de gestion La Loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023 est venue annuler 15 322 835 euros en AE hors titre 2, compte tenu des besoins inférieurs au niveau escompté des porteurs de projets et, notamment, des retards persistants d’exécution des projets financés sur l’enveloppe 2018-2022 n’étant pas encore parvenus à leur terme.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -1647,7 +1604,6 @@ Une réserve de précaution de 14 925 500 € en AE et 12 365 500 € en CP a é
 Les montants arrêtés pour le programme suite au surgel en mai 2023 ont été de 2 980 500 € en AE et de 2 468 500 € en CP.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t171 pages=55 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1681,7 +1637,6 @@ Les montants arrêtés pour le programme suite au surgel en mai 2023 ont été d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 Les restes à payer sur le programme 349 s’élèvent à 99,5 M€ fin 2023, dont l’essentiel concerne le FTAP.
 
@@ -1692,7 +1647,6 @@ Concernant le FTAP, il en sera de même pour la plupart des engagements non sold
 Le montant des CP 2024 mobilisés pour solder les engagements antérieurs au 31/12/2023 est ainsi estimé à 68,6 M€. Une partie des restes à payer du FTAP à la fin 2023 n’aura toutefois pas vocation à être payée en 2024, eu égard au caractère pluriannuel des projets.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 ### Justification par action
 
@@ -1714,7 +1668,6 @@ La programmation pluriannuelle du FTAP, sur un portefeuille de 149 projets, a pu
 À la fin de l’exercice 2023, l’exécution cumulée des crédits sur le FTAP s’élève à 638,69 M€ en AE et 548,84 M€ en CP (dont 9,68 M€ de transfert HT2 et 4,96 M€ de transferts en T2). La programmation cumulée de 2018 à 2023 inscrite dans les contrats de transformation, nette des reprises de crédits notifiées avant la fin 2023, s’élève à 725,52 M€ en AE et 705,94 M€ en CP, portant le taux d’exécution à 88 % en AE et 84 % en CP.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 Il est important de rapporter l’exécution aux annuités des contrats de transformation sensées être passées, et non aux montants totaux des projets dont une partie est programmée sur des exercices ultérieurs. Ainsi, les taux d’exécution des annuités 2018 à 2023 des contrats de transformation des projets de l’enveloppe 1 (2018-2022) s’élèvent à 93 % en AE et 83 % en CP, notamment grâce à plus de 50 M€ de paiements en décembre 2023 et à des reprises de crédits notifiées en 2023 ou identifiées, bien qu’actées définitivement début 2024, sur des projets achevés en laissant un reliquat (non redéployable hors du périmètre du contrat de transformation) ou arrêtés.
 
@@ -1751,7 +1704,6 @@ Les sous-sections suivantes présentent l’exécution 2023 des crédits sur le 
 Les dépenses de fonctionnement du FTAP correspondent à 60 % des engagements et 42 % des paiements en 2023. Elles ont été pour l’essentiel exécutées sur les UO ministérielles par les services centraux dans le cadre de plus de 80 projets (62,23 M€ en AE et 59,54 M€ en CP) mais aussi en services déconcentrés (1,42 M€ en AE et 6,13 M€ en CP).
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 Les dépenses de titre 3 exécutées sur les UO ministérielles ont concerné les ministères et projets listés ci-après pour les montants suivants :
 
@@ -1784,7 +1736,6 @@ Les dépenses de titre 3 exécutées sur les UO ministérielles ont concerné le
 Les dépenses de titre 3 exécutées en déconcentré ont concerné pour une majeure partie l’apurement par décaissement de 3,86 M€ de restes à payer sur l’accompagnement de la réforme de l’OTE (et par retrait d’engagements antérieurs pour 138 k€), ainsi que les dépenses du FTAP déconcentré (0,8 M€ en AE et 0,3 M€ en CP) et le projet Cap 2030 des pays de Loire (268 k€ en AE et 359 k€ en CP) ainsi qu’une dizaine d’autres projets bénéficiant de crédits sur le FTAP national mais exécutés en déconcentré.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 Il est enfin à noter quelques erreurs d’imputation mal corrigées parmi les dépenses déconcentrées hors-FTAP, et donc saisies à tort sur l’action 1 mais qui relèvent de la communication sur les politiques prioritaires du gouvernement (PPG) et auraient dû être rattachées à l’action 2, pour 58 624 € en AE et 29 191 € en CP.
 
@@ -1829,7 +1780,6 @@ Les dépenses d’investissement sur les projets portés en administration centr
 D’autres dépenses d’investissement ont été exécutées en services déconcentrés dans le cadre de projets liés à l’accompagnement de la réforme de l’organisation territoriale de l’État (OTE) pour plus de 2,4 M€ en CP (et des retraits d’engagements antérieurs de près de 79 k€), dans le cadre du FAP déconcentré (117 k€ d’AE en Corse dans le cadre du projet de réimplantation de la DSIC 2A sur un seul site au lieu de 3 actuellement), ou encore dans le cadre de projets sélectionnés au titre du FTAP national mais exécutés en déconcentré pour 70 k€ en AE et 200 k€ en CP (FTAP Convergence en Bretagne, Ligne directe France services en Charente, le pôle de l’État bisontin en Bourgogne-Franche-Comté ou encore Cap 2030 en pays de Loire).
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 ##### Dépenses d’intervention (18,4 M€ en AE et 35,1 M€ en CP)
 
@@ -1884,7 +1834,6 @@ Les 14 projets ont été portés sous la tutelle des 6 ministères suivants :
 - SGAR de Martinique pour le projet de « Revue des missions pour la préfecture et le SGC de Martinique (Phase 1) » (18,3 k€ en AE et en CP) retenu pour un total de 54 k€ au titre de l’enveloppe du FTAP déconcentré ouverte en 2023.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 Enfin, suite à des erreurs d’imputations sur les exercices antérieurs, le versement de crédits au projet HIPE porté par l’OFII a nécessité une rectification d’imputation se traduisant par un retrait de crédits antérieurement engagés en T6 pour 0,93 M€ et finalement versés en T3.
 
@@ -1920,7 +1869,6 @@ Tout d’abord, des projets mis en œuvre par la DITP (11,3 M€ en AE et 11,4 M
 Une partie des reports généraux ont été fléchés à hauteur de 3 M€ en AE et CP pour soutenir financièrement l’ANCT dans le cadre du programme France Services (audits de qualité de 900 France Services, actions de formation des agents France Services, consolidation du système d’information).
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 Dans le cadre du Plan de protection des agents publics présenté le 18 septembre 2023 par le ministre de la Transformation et de la Fonction publiques, des dispositifs de sécurisation ont été financés par le responsable de programme sous la forme de délégations aux préfets de région (2,9 M€ en AE et 1,3 M€ en CP).
 
@@ -1953,7 +1901,6 @@ Les dépenses de fonctionnement représentent la plus grande partie des crédits
 Les dépenses d’intervention de la DITP (100 k€ en AE et 280 k€ en CP) concernent des subventions versées dans le cadre de partenariats avec plusieurs acteurs de la transformation et de l’innovation publique, parmi lesquels des associations (la 27e Région, l’Institut Paul Delouvrier) et un établissement de recherche (École Nationale Supérieure de Création Industrielle). D’autres dépenses d’intervention ont été réalisées en administrations déconcentrées sous forme de transfert dans le cadre du Plan de protection des agents publics (710 k€ en AE et 474 k€ en CP), afin de soutenir les collectivités territoriales hébergeant des espaces France Services notamment.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p064-t232 pages=64 -->
 - **Titre** : ACTION 03 – Conseillers numériques France Services
@@ -1983,7 +1930,6 @@ La ressource initiale était de 44 M€ en AE et CP ouverts en LFI 2023. Après 
 Conformément à la convention de mandat du 9 novembre 2023 relative au dispositif des Conseillers numériques France Services, une dotation de 39 M€ a été allouée à la Caisse des dépôts et consignations. Cette dotation s’est répartie entre des dépenses de fonctionnement d’une part, à hauteur de 4 M€ pour les formations et crédits opérationnels RH, et des subventions d’autres part, à hauteur de 35 M€, destinées aux structures accueillantes des conseillers numériques. Afin de soutenir les missions d’outillage et d’animation nationale nécessaires à la mise en œuvre de ce dispositif, une subvention exceptionnelle pour charges de service public pour un montant 2,3 M€ a été attribuée à l’ANCT au titre de l’année 2023.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 <!-- tableau id=p065-t167 pages=65 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Renouveau démocratique
@@ -2023,7 +1969,6 @@ Les dépenses de fonctionnement de 2023 (1,2 M€) pour cette action ont porté 
 Les dépenses d’intervention (0,2 M€) correspondent au versement de la cotisation annuelle de la France au Partenariat pour un Gouvernement Ouvert (PGO).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2097,7 +2042,6 @@ Les dépenses d’intervention (0,2 M€) correspondent au versement de la cotis
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
 
@@ -2106,7 +2050,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 # PROGRAMME 352 : Innovation et transformation numériques
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2139,7 +2082,6 @@ Le programme beta.gouv.fr de la DINUM a poursuivi le déploiement du fonds d’a
 Dans son rôle d’animation d’un réseau d’incubateurs ministériels, la DINUM mobilise des coachs qui accompagnent les agents publics (intrapreneurs) dans l’investigation et la construction des services numériques à la manière des entreprises du numérique. Ces dépenses de coaching servent également à accompagner les administrations dans la transformation de leurs pratiques et de leurs organisations dans le but de créer les conditions pour la construction, le passage à échelle et l’exploitation de services numériques rendant les services publics plus simples et plus efficaces grâce à des services numériques plus souverains.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 Enfin, la DINUM finance l’intervention d’experts du numérique et des prestations d’animation de communauté afin de favoriser le partage d’expérience et la mutualisation des outils en interministériel, à travers le programme beta.gouv.fr.
 
@@ -2184,7 +2126,6 @@ Les résultats de la performance pour l’exercice 2023 sont les suivants :
 ##### INDICATEUR 2.3 : Nombre de nouveaux agents publics impliqués dans la diffusion de l'approche Startup d'État
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2225,7 +2166,6 @@ Mission : Mettre en relation celles et ceux qui veulent agir pour l’intérêt 
 -500 bénévoles s’engagent chaque jour
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 -12 750 organisations inscrites
 
@@ -2276,7 +2216,6 @@ Mission : Favoriser l’insertion en détectant l’illettrisme simplement et en
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2319,7 +2258,6 @@ Liste des 18 lauréats FAST 12 et 13 :
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2357,7 +2295,6 @@ Source des données  : Tableau de suivi de l’équipe de pilotage du programme 
 Mode de calcul : Comptage manuel effectué chaque année suite à l’appel à candidatures (EIG).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2408,7 +2345,6 @@ Source des données  : https ://beta.gouv.fr/stat
 Mode de calcul  : Nombre cumulé d’agents publics ayant été formés à la méthode Startups d’État
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2417,7 +2353,6 @@ Beta.gouv.fr a pour objectif de faire monter en compétences l’administration,
 En 2023, 153 agents publics (environ 1/3 de contractuels et 2/3 de fonctionnaires) ont rejoint la communauté beta.gouv.fr, sur des fonctions d’intrapreneur, d’animation de la communauté, de pilotage d’incubateur ou de développement.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -2456,7 +2391,6 @@ En 2023, 153 agents publics (environ 1/3 de contractuels et 2/3 de fonctionnaire
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2509,7 +2443,6 @@ En 2023, 153 agents publics (environ 1/3 de contractuels et 2/3 de fonctionnaire
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p080-t170 pages=80 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2556,7 +2489,6 @@ En 2023, 153 agents publics (environ 1/3 de contractuels et 2/3 de fonctionnaire
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 <!-- tableau id=p081-t164 pages=81 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -2595,7 +2527,6 @@ En 2023, 153 agents publics (environ 1/3 de contractuels et 2/3 de fonctionnaire
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2640,7 +2571,6 @@ Aucun amendement n’a modifié le projet de loi de finances pour 2023. Ainsi, a
 La dernière modification de la maquette budgétaire date de l’exercice budgétaire 2020 avec la prise en compte de la pérennisation du programme d’entrepreneurs d’intérêt général au sein du programme 352.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2677,7 +2607,6 @@ La loi n° 2023-1114 du 30 novembre 2023 a annulé un montant de 456 000 € en 
 Les ouvertures de crédits opérées sur le fonds de concours 1-2-00548 « Participations diverses à la création de services publics innovants », rattaché au programme 352, s’élèvent à 3 473 000 € en AE et CP.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Budget général / Budget annexe -->
 
 Les crédits ont été versés par :
 
@@ -2711,7 +2640,6 @@ Les dotations du programme 352 pour l’année 2023 ont fait l’objet de mises 
 Un surgel de 76 000 € en AE et en CP s’est ajouté à la réserve initiale. La réserve de précaution a été annulé en loi de finances de fin de gestion n° 2023-1114 du 30 novembre 2023 sur le hors titre 2.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 85 -->
 
 <!-- tableau id=p085-t171 pages=85 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2745,7 +2673,6 @@ Un surgel de 76 000 € en AE et en CP s’est ajouté à la réserve initiale. 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
 Le montant des engagements relevés dans Chorus pour la gestion 2023 est de 9,5 M€ dont :
 
@@ -2772,7 +2699,6 @@ Au 31 décembre 2023, le montant des engagements non couverts par des paiements 
 - 1,7 M€ au titre des projets sur Fonds de concours.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 ### Justification par action
 
@@ -2825,7 +2751,6 @@ Les moyens de l’action 01 sont constitués de crédits de fonctionnement et de
 En AE, l’écart entre la prévision et la consommation s’explique principalement par le montant élevé des rattachements en gestion 2023 sur les crédits de fonds de concours (représentant un total de 3,5 M€).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Co-financement des services numériques : FAST Appel à candidatures : 2,7 M€ en AE et 3,1 M€
 
@@ -2861,7 +2786,6 @@ La mission BETA de la DINUM a poursuivi, en 2023, les partenariats avec d’autr
 Les crédits de l’action 02 regroupent des crédits dédiés au soutien des profils rares innovants. Les moyens de cette action sont constitués de crédits de titre 2 et de crédits de fonctionnement.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 89 -->
 
 <!-- tableau id=p089-t157 pages=89 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2900,7 +2824,6 @@ HORS TITRE 2
 Les dépenses d’accompagnement des profils rares dédiés à l’innovation numérique comprennent principalement des dépenses de communication et d’évènementiel au bénéfice des entrepreneurs d’intérêt général au titre de la prolongation de la campagne EIG 6 de 2022.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2930,7 +2853,6 @@ Les dépenses d’accompagnement des profils rares dédiés à l’innovation nu
 # PROGRAMME 148 : Fonction publique
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2957,7 +2879,6 @@ La DGAFP est à la fois garante de la cohérence statutaire et de l’animation 
 - fournir une expertise et proposer des orientations pour toute la fonction publique, en appui de la transformation des politiques de ressources humaines, en matière statutaire, indemnitaire et en matière de politique salariale. Elle assure l’évolution du statut des fonctionnaires et en garantit l’équité et la cohérence à l’échelle interministérielle. Elle coordonne les travaux liés à la codification de la partie réglementaire du Code de la fonction publique, dont la partie législative est entrée en vigueur début 2022. Elle pilote également l’action sociale interministérielle.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
 L’action de la DGAFP couvre donc l’ensemble de la politique conduite en matière des ressources humaines au sein de la fonction publique. Les crédits du programme 148 ne rendent compte que partiellement de cette mission.
 
@@ -2980,7 +2901,6 @@ L’action 03 du programme, appui et innovation des ressources humaines, regroup
 Au-delà des crédits alloués au programme 148, les principales actions menées par la DGAFP ont été consacrées à la réforme de la fonction publique portée par le Ministre de la transformation et de la fonction publiques, et à la poursuite de plusieurs chantiers d’ampleur : la réforme de la haute fonction publique, le Plan Talents du service public avec le 2e appel à manifestation d’intérêt 2022/2023 prévoyant l’ouverture de 500 places supplémentaires ou encore les travaux sur la protection sociale complémentaire. Enfin, la DGAFP a piloté les travaux préparatoires à la réforme de la fonction publique portée par le ministre de la Transformation et de la fonction publique.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3009,7 +2929,6 @@ Au-delà des crédits alloués au programme 148, les principales actions menées
 ##### INDICATEUR 5.3 : Taux de mobilité structurelle : changement d'employeur
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 95 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3040,7 +2959,6 @@ La part des corps régis par des dispositions statutaires et indiciaires harmoni
 Après la forte réduction du nombre de corps opérée entre 2005 et 2014, la stabilité du nombre de corps recensés au sein de la fonction publique de l’État ces dernières années démontre que le processus de simplification de l’architecture statutaire, initié dans le cadre de la mise en œuvre du protocole relatif aux parcours professionnels, aux carrières et aux rémunérations (PPCR), est aujourd’hui achevé. Dans la très grande majorité des cas en effet, les rationalisations en matière d’architecture statutaire amorcées au cours des dernières années ont été réalisées. La réforme de la haute fonction publique lancée au printemps 2021 entraîne des mises en extinction de corps ou des fusions. La création au 1er janvier 2022 du corps à vocation interministérielle des administrateurs de l’État intègre d’ores et déjà les corps des administrateurs civils et des conseillers économiques. Treize autres corps sont placés en voie d’extinction dans le cadre de cette réforme au 1er janvier 2023. Leurs membres, plus de 3 000 en tout, ont bénéficié durant l’année 2023 d’un droit d’option leur donnant la possibilité d’intégrer le corps des administrateurs de l’État ou de demeurer dans leur corps d’origine. À l’issue du droit d’option, environ 600 agents demeurent dans ces treize corps. Le pourcentage d’agents intégrés dans le corps des administrateurs de l’État atteint ainsi 80 % soit 2 378 agents et plus de 80 % pour 9 des 13 corps concernés (corps des sous-préfets, corps administrateurs des finances publiques, corps de l’inspection générale de l’agriculture, corps des préfets, corps des administrateurs du Conseil économique, social et environnemental, corps du contrôle général économique et financier, corps de l’inspection générale de l’administration et du développement durable , corps des conseillers des affaires étrangères et ministres plénipotentiaires, corps de l’inspection générale de l’éducation du sport et de la recherche).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 Le corps des administrateurs de l’État est ainsi passé de 2 650 agents au 1er janvier 2022 à environ 5 200 membres au 1er janvier 2024.
 
@@ -3082,7 +3000,6 @@ Le coût complet d’un élève est calculé selon le ratio suivant : montant de
 - au dénominateur, sont recensés les élèves de la formation initiale, issus des concours, et reçus en scolarité en septembre N-1 et mars N de l’année N du RAP déduction faite des démissions. Concrètement, sont pris en compte pour le RAP 2023, les élèves arrivés en scolarité en septembre 2022 (rémunérés du 1er septembre 2022 au 30 avril 2023) et les élèves arrivés au mois de mars 2023 (rémunérés de mars 2023 à octobre 2023).
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
 Le coût d’un élève de l’INSP se décompose en :
 
@@ -3123,7 +3040,6 @@ Le coût complet est l’agrégat de ces deux coûts. Le coût complet annuel mo
 Les indicateurs sur le coût de prise en charge des élèves en cycle international long permettent d’effectuer des comparaisons avec les élèves issus du concours INSP et révèlent des frais moyens relativement similaires si on exclut les coûts de rémunération. Le coût pédagogique d’un élève de l’INSP en cycle international long atteint 23 861 € en 2023.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Optimiser la réponse aux besoins des agents en matière d'action sociale
 
@@ -3154,7 +3070,6 @@ L’absence de données en 2020 et 2021 s’explique par la création de cet ind
 À travers le suivi des données issues de l’indicateur 3.1 (« taux de satisfaction des bénéficiaires de certaines prestations d’action sociale »), la DGAFP entend exercer une attention particulière à l’amélioration de la qualité du service rendu aux usagers en matière d’action sociale interministérielle et plus particulièrement en matière de politique de garde d’enfants. Les données encourageantes de 2023 résultent des mesures de simplification d’accès à la prestation et à une collaboration efficace entre la DGAFP et le prestataire chargé d’instruire ce dispositif.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 99 -->
 
 #### OBJECTIF 4 – Egalité professionnelle
 
@@ -3203,7 +3118,6 @@ Commentaires techniques
 Source des données : Place de l’emploi public
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLR – RAP – Budget général / Budget annexe -->
 
 Mode de calcul :
 
@@ -3244,7 +3158,6 @@ Mode de calcul  : nombre d’enregistrements de nouveaux contrats d’apprentiss
 Le nombre de nouveaux apprentis dans le FPE en 2023 s’élève à 11 623 contre 9 249 en 2022, soit une progression de 25 %. Cette tendance à la hausse s’inscrit dans les objectifs fixés par la circulaire du 6 juillet 2022 relative à la campagne de recrutement d’apprentis au sein de la fonction publique, qui préconise la forte mobilisation des employeurs publics pour le recrutement des apprentis.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 101 -->
 
 #### INDICATEUR
 
@@ -3279,7 +3192,6 @@ Pour favoriser les mobilités, plusieurs actions ont été entreprises tendant �
 [^1]: [1] Augmentation de +7 % en 1 an entre le 31/12/2020 et 31/12/2021 par rapport au 31/12/2019 et le 31/12/2020.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -3322,7 +3234,6 @@ Pour favoriser les mobilités, plusieurs actions ont été entreprises tendant �
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 103 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3357,7 +3268,6 @@ Pour favoriser les mobilités, plusieurs actions ont été entreprises tendant �
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p104-t222 pages=104 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3397,7 +3307,6 @@ Pour favoriser les mobilités, plusieurs actions ont été entreprises tendant �
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 105 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3439,7 +3348,6 @@ Pour favoriser les mobilités, plusieurs actions ont été entreprises tendant �
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p106-t136 pages=106 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -3487,7 +3395,6 @@ Pour favoriser les mobilités, plusieurs actions ont été entreprises tendant �
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 107 -->
 
 ## Justification au premier euro
 
@@ -3532,7 +3439,6 @@ Les mouvements de crédits ont été les suivants :
 - arrêté du 20 janvier 2023 portant report de crédits (AENE) : 2,6 M€ - arrêté du 24 janvier 2023 portant report de crédits (fonds de concours) : 4 M€ en AE et 4,4 M€ en CP au titre des fonds de concours de l’action sociale interministérielle (fonds 1-2-00503 « Aides financières au développement de l’accueil des jeunes enfants des agents de l’État en structure de garde collective » et fonds 1-2-00051 « Contribution des organismes conventionnés aux travaux de remise en conformité ou à la création de restaurants inter administratif » (investissement)
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLR – RAP – Budget général / Budget annexe -->
 
 - arrêté du 8 mars 2023 portant report de crédits (crédits généraux) : 13,8 M€ en CP pour la couverture des charges et des restes à payer (CISIRH, Apprentissage CNFPT, travaux des RIA)
 
@@ -3562,7 +3468,6 @@ La réserve initiale était de 11,9 M€ en AE et 12,1 M€ en CP. Un surgel de 
 En fin de gestion, la réserve de précaution a été dégelée à hauteur de 6 M€ en AE pour l’engagement des conventions pluriannuelles Classes prépa talents et le solde des crédits mis en réserve a été annulé à hauteur de 8,2 M€ en AE et 14,6 M€ en CP par la loi de fin de gestion du 30 novembre 2023.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 109 -->
 
 <!-- tableau id=p109-t171 pages=109 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3596,7 +3501,6 @@ En fin de gestion, la réserve de précaution a été dégelée à hauteur de 6 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLR – RAP – Budget général / Budget annexe -->
 
 Les engagements non couverts par des paiements au 31 décembre 2023 sont évalués à 86,9 M€ et correspondent principalement à :
 
@@ -3607,7 +3511,6 @@ Les engagements non couverts par des paiements au 31 décembre 2023 sont évalu�
 Enfin, un volume de restes à payer pour un montant de 24,3 M€ correspond à des engagements antérieurs qui n’ont pu être finalisés/clôturés par l’AIFE mais qui ne donneront pas lieu à une couverture par des paiements.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 111 -->
 
 ### Justification par action
 
@@ -3625,7 +3528,6 @@ La direction générale de l’administration et de la fonction publique (DGAFP)
 Au-delà de l’impact en termes de politique RH de l’amplification de la professionnalisation des filières professionnelles transverses, la mutualisation représente un gain global pour le budget de l’État Un bilan sur les dispositifs de mutualisation en sera établi au second semestre 2025, à échéance des premiers dispositifs mis en place. Aujourd’hui, 21 dispositifs mutualisés (8 sont déjà réalisés -6 marchés interministériels de formation, une convention de mutualisation pour la formation au management et une convention pilotée par la DGAFP -8 sont en cours d’élaboration et 5 sont programmés à partir de 2024) ont fait ou font l’objet de travaux interministériels. En effet, les 8 dispositifs élaborés (les marchés interministériels de formation à la bureautique, aux valeurs de la République et au recrutement par exemple, ou encore la convention pour la formation des agents en matière de ressources humaines) permettent aux ministères de s’appuyer sur des supports interministériels portant les orientations stratégiques de formation, définies au niveau national pour former leurs agents. Pour ces dispositifs interministériels, les principes définis par la DGAFP notamment la désignation d’un porteur ministériel ou interministériel pour coordonner l’élaboration et le suivi de l’exécution du dispositif concerné avec la DGAFP et la direction des achats de l’État (DAE) dans le cas des marchés publics de formation, constituent une réelle plus-value pour les ministères bénéficiaires. En effet, l’économie de la charge induite par l’élaboration d’un support ministériel comme un marché public de formation peut être mise à profit pour conduire d’autres projets. De plus, les dispositifs mutualisés assurent l’optimisation des coûts de formation puisqu’ils sont définis sur des critères partagés entre l’ensemble des ministères et pour un prestataire de formation. Les actions engagées dans le cadre du premier schéma directeur, financées à hauteur de 0,5 M€ en 2020, 0,7 M€ en 2021 et 0,8 M€ en 2022 ont permis d’amorcer une offre interministérielle de formation répondant aux objectifs de professionnalisation des filières professionnelles et compétences transverses. Sur la période du second schéma directeur 2021-2023, il s’agit d’une part de consolider/développer cette offre interministérielle de formation et d’engager les chantiers du schéma directeur nécessitant un cadrage interministériel (exemple : mise en place de référentiels de compétences et de formation, d’un module commun de formation, pour la formation obligatoire des agents publics à la laïcité, ou encore d’un module sur les fondamentaux de la politique du handicap) et d’autre part de la déployer dans les ministères afin de répondre aux priorités identifiées pour la période 2022-2023 notamment celle portant sur la professionnalisation de la filière RH.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLR – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, dans le cadre de sa mission de pilotage, la DGAFP :
 
@@ -3656,7 +3558,6 @@ La somme de 6 500 € a été prévue pour chaque place offerte au sein d’une 
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 113 -->
 
 ##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -3689,7 +3590,6 @@ Ainsi, ont été financés en 2023 :
 - la mise en place d’offres interministérielles de formation pour les filières métiers transverses à l’attention de l’administration centrale (FIC) et des services déconcentrés « ressources humaines », « achat public », « Immobilier », « transformation de l’action publique », « numérique » dans le cadre du schéma directeur de la formation professionnelle tout au long de la vie des agents de l’État : 1,3 M€ en AE et 0,5 M€ en CP sur le budget de la formation interministérielle centrale ;
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLR – RAP – Budget général / Budget annexe -->
 
 - à l’échelon déconcentré (FID), les actions de formation, mises en œuvre dans le cadre du réseau constitué des conseillers formation des plates-formes régionales d’appui à la GRH (PFRH), ont permis de poursuivre à la fois l’effort de mutualisation des actions de formation entre services de l’État en région et leur accompagnement dans la mise en œuvre de la réforme de l’administration territoriale de l’État pour 1,4 M€ en AE et CP.
 
@@ -3716,7 +3616,6 @@ Ces bourses constituent une part importante des actions menées en faveur de la 
 Cette subvention versée aux organisations syndicales (OS) représentatives de fonctionnaires de l’État au niveau national, est encadrée par le décret n° 200-1215 du 11 décembre 2000 et les montants sont fixés en application de l’arrêté du 16 février 2015.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 115 -->
 
 ##### AUTRES CRÉDITS DE FORMATION
 
@@ -3742,7 +3641,6 @@ L’action sociale interministérielle finance des prestations visant à amélio
 L’article 2 du décret 2006-21 du 6 janvier 2006 relatif à l’action sociale au bénéfice des personnels de l’État, dispose que l’action sociale peut bénéficier à l’ensemble des agents, actifs et retraités, rémunérés sur le budget de l’État. Cependant, son article 4-1, introduit par le décret n° 2012-714 du 7 mai 2012, apporte une dérogation à cette règle en permettant aux établissements publics nationaux et aux établissements publics locaux d’enseignement d’intégrer le champ de l’action sociale interministérielle, sous réserve du règlement d’une contribution financière à due concurrence des effectifs bénéficiaires. Ainsi, l’adhésion et le retrait d’établissements publics dans l’action sociale interministérielle a conduit au transfert en PLF 2023 de 0,2 M€.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p116-t157 pages=116 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3774,7 +3672,6 @@ Par ailleurs, un barème spécifique à destination des agents affectés dans le
 La revalorisation des barèmes du revenu fiscal de 5 % du dispositif chèques-vacances à compter du 1er avril 2021 a engendré une tendance à la hausse de l’exécution soit +2,1 % par rapport à 2022 (33,7 M€ en 2023 contre 32,9 M€ en 2022). Toutefois, on observe une légère baisse du nombre de bénéficiaires de chèques-vacances en 2023 (de 116 400 en 2022 à 114 000 en 2023). Cette diminution est compensée par une augmentation de l’épargne moyenne des agents et du montant de l’abondement de la participation de l’État.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 117 -->
 
 ##### CHÈQUES EMPLOI SERVICE UNIVERSEL POUR LA GARDE DES JEUNES ENFANTS DE MOINS DE 6 ANS (CESU)
 
@@ -3801,7 +3698,6 @@ Suite aux annonces du gouvernement lors de la tenue du Conseil supérieur de la 
 - pour tous les autres cas, à hauteur de 200 € passant de 500 € à 700 €. Par ailleurs, cette prestation est ouverte depuis 2022 aux agents contractuels disposant de contrats d’une durée au moins égale à un an.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLR – RAP – Budget général / Budget annexe -->
 
 La sur-exécution constatée en 2023 (+1,8 M€ en CP par rapport aux crédits LFI) s’explique par les effets des mesures structurelles mises en place, notamment la hausse des montants d’aide et l’élargissement aux contractuels de plus de 1 an. En 2023, 13 075 agents ont bénéficié du dispositif (contre environ 14 918 en 2022) dont 2 832 contractuels (contre 2 585 en 2022).
 
@@ -3838,7 +3734,6 @@ L’exécution dynamique en AE à hauteur de 38,1 M€ (+6 % par rapport à 2022
 - la hausse du prix moyen de réservation d’un berceau liée à la hausse des coûts de fonctionnement dans le contexte de tension. La sous-consommation en CP à hauteur de 33,8 M€ se justifie par un rythme de facturation qui varie d’une région à l’autre, en fonction du calendrier des passation et/ou des renouvellements des marchés.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 119 -->
 
 Par ailleurs, les crédits ouverts par voie de fonds de concours relatifs aux aides financières des CAF pour le développement de l’accueil des jeunes enfants des agents de l’État en structure de garde collective ont été exécutés à hauteur de 6,8 M€ en AE et 6 M€ en CP.
 
@@ -3867,7 +3762,6 @@ Dans le cadre de la politique de prévention et d’accompagnement du risque de 
 Depuis 2021, le projet de mise en place de deux tranches d’aides supplémentaires (tranche 7 et 8) pour l’aide au maintien à domicile permet d’une part, d’aligner les tranches de barème sur celles de la prestation servie aux retraités relevant du régime général et d’autre part de renforcer la politique de soutien et d’autonomie en faveur des populations retraitées de la fonction publique. En 2023, le montant total des dépenses liées à l’aide au maintien à domicile est conforme à l’enveloppe des crédits inscrits en LFI.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p120-t232 pages=120 -->
 - **Titre** : ACTION 03 – Appui et innovation des ressources humaines
@@ -3906,7 +3800,6 @@ Les dépenses au titre de l’appui et l’innovation des ressources humaines po
 L’amélioration des conditions de travail, de la santé et de la sécurité au travail représente un enjeu majeur des politiques de ressources humaines car elles conditionnent l’exercice même des missions des agents publics. En 2018, l’action 3 du programme 148 a été renforcée par la création d’un fonds interministériel pour l’amélioration des conditions de travail (FIACT). Ce fonds permet de cofinancer des projets soumis par les employeurs de la fonction publique d’État, visant à l’amélioration des conditions de travail et de l’organisation du travail. Le FIACT est lancé sur la base d’un appel à projets national et ses modalités de mise en œuvre sont précisées par une circulaire annuelle.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 121 -->
 
 Un appel à projets FIACT exceptionnel dédié aux activités physiques et sportives en milieu professionnel (APS) a également été mené au cours de l’année 2023. Au-delà de la perspective des JOP 2024, ce dernier s’inscrit dans le cadre de la stratégie nationale sport santé et vise à cofinancer des actions à des fins de maintien et d’amélioration de la santé globale des agents publics dans l’environnement de travail. Ce dernier, financée par le programme 219 « Sport » est porté par le programme 148 « Fonction publique », a fait l’objet d’un décret de transfert de 0,5 M€.
 
@@ -3929,7 +3822,6 @@ Actuellement, 220 initiatives sont présentes sur la BIRH avec 2 600 comptes cr�
 Le fonds des systèmes d’information RH finance, par l’intermédiaire de la Caisse des dépôts et consignation, la mise en œuvre du compte personnel de formation pour les 3 versants de la fonction publique. La convention relative à « Mon compte formation pour les agents publics » a été signée le 10 octobre 2023 entre la CDC et la DGAFP pour une durée de 3 ans. Elle prévoit le financement annuel du dispositif à hauteur de 0,8 M€ selon un échéancier de versement de 75 % au titre d’avance en 2023 et de 25 % au titre du solde en 2024. Ainsi, 0,8 M€ ont été engagés et 0,5 M€ ont été payés en 2023.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLR – RAP – Budget général / Budget annexe -->
 
 Un retrait d’engagement juridique antérieur à hauteur de 0,4 M€, effectué en gestion, impacte la consommation des AE.
 
@@ -3964,7 +3856,6 @@ Ces dépenses comprennent notamment :
 - les coûts des prestataires qui interviennent en tant que AMOA, AMOE, design UX, développeur accessibilité et prestation d’open data.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 123 -->
 
 ##### PROGRAMME MENTOR
 
@@ -4003,7 +3894,6 @@ Ces crédits ont notamment permis de financer :
 Les principales dépenses ont concerné l’évolution, la configuration, la maintenance et l’homologation sécurité du portail « Choisir le Service Public », ainsi que la maintenance et l’hébergement du portail « Fonction publique ».
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLR – RAP – Budget général / Budget annexe -->
 
 La participation du programme 148 aux transferts interministériels relatifs aux dépenses des systèmes d’information et de communication portées par la DINUM s’est élevée à 0,7 M€.
 
@@ -4022,7 +3912,6 @@ Ces dépenses représentent en 2023 la quasi-totalité des dépenses du CISIRH, 
 Ces dépenses, à hauteur de 1,6 M€ en AE et 1,9 M€ en CP ont porté essentiellement sur l’acquisition de divers matériels informatiques : plate-forme de gestion des bases de données (Exadata) de l’environnement de production du CISIRH (CP uniquement), Exadata de l’environnement de secours du CISIRH (cf. supra, AE uniquement), ainsi que deux importants équipements de stockage.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 125 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4078,7 +3967,6 @@ Ces dépenses, à hauteur de 1,6 M€ en AE et 1,9 M€ en CP ont porté essenti
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLR – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet. Les crédits alloués aux opérateurs par le programme 148 concernent à plus de 86 % en AE et 99 % en CP les subventions pour charges de service public (SCSP) des IRA (47,9 M€) et de l’INSP (38,5 M€).
 
@@ -4105,7 +3993,6 @@ Les autres crédits en provenance du P148 concernent essentiellement des crédit
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 127 -->
 
 <!-- tableau id=p127-t136 pages=127 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -4134,7 +4021,6 @@ Le schéma d’emplois des IRA est de +16 ETP et se décompose de la façon suiv
 - +8 ETP sur les élèves et stagiaires, pour anticiper des démissions ou désistements et de la montée en puissance du concours spécial « talents ».
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -4173,7 +4059,6 @@ Le taux d’exécution des dépenses au regard des hypothèses retenues au BR s�
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 129 -->
 
 Le montant de la subvention pour charges de service public (SCSP) s’élève en exécution à 38,5 M€. L’écart par rapport au montant inscrit en LFI 2023 correspond à la réserve de précaution (0,6 M€).
 
@@ -4227,7 +4112,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLR – RAP – Budget général / Budget annexe -->
 
 Le résultat comptable définitif apparaît positif à 2,3 M€, contre une prévision de perte de 3,7 M€ au budget initial, du fait de la baisse des charges de personnel et de fonctionnement combinée à une hausse des autres produits.
 
@@ -4281,7 +4165,6 @@ Le niveau de trésorerie atteint 13,9 M€ en atterrissage 2023, soit 2 M€ de 
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 131 -->
 
 <!-- tableau id=p131-t151 pages=131 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -4346,7 +4229,6 @@ Le niveau de trésorerie atteint 13,9 M€ en atterrissage 2023, soit 2 M€ de 
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLR – RAP – Budget général / Budget annexe -->
 
 L’exercice 2023 voit le déficit budgétaire être divisé par dix, pour atteindre -0,4 M€, contre -3,1 M€ au budget initial. Cette amélioration conduit à un prélèvement sur la trésorerie limité à 0,8 M€.
 
@@ -4378,7 +4260,6 @@ Sur le plan des épreuves écrites, le barème de l’épreuve de QCM (deuxième
 Au total, pour l’année 2023, 6 043 candidats ont concouru sur près de 15 049 inscrits, soit 40 % de présents pour un taux de féminisation de 62,3 % en moyenne à l’admissibilité pour les deux sessions. In fine, la sélectivité s’est opérée à 2,4 candidats pour 1 poste sur les deux sessions à l’admission.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 133 -->
 
 ##### Formation initiale
 
@@ -4417,7 +4298,6 @@ Le nombre d’élèves entré en formation au sein des IRA en 2023 soit le 1er m
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLR – RAP – Budget général / Budget annexe -->
 
 Le montant de la subvention pour charges de service public (SCSP) s’élève en exécution à 47,9 M€, en hausse de 5,9 M€ par rapport à la LFI 2023 et correspond à :
 
@@ -4471,7 +4351,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 135 -->
 
 Le résultat comptable positif de l’année 2023 s’explique principalement par le niveau des produits, soutenu par le versement exceptionnel de SCSP de fin d’année ainsi que par les versements au titre de la rémunération des élèves recrutés pour le compte de la Caisse des Dépôts et Consignations pour 2022 et 2023.
 
@@ -4525,7 +4404,6 @@ L’atterrissage 2023 conduit à un solde de trésorerie des IRA de 16,5 M€, e
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p136-t151 pages=136 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -4583,7 +4461,6 @@ L’atterrissage 2023 conduit à un solde de trésorerie des IRA de 16,5 M€, e
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 137 -->
 
 <!-- tableau id=p137-t151 pages=137 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4605,7 +4482,6 @@ L’atterrissage 2023 conduit à un solde de trésorerie des IRA de 16,5 M€, e
 # PROGRAMME 368 : Conduite et pilotage de la transformation et de la fonction publiques
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4636,7 +4512,6 @@ La DGAFP a piloté en 2023 la suite de la mise en œuvre de la réforme de la ha
 La transformation numérique de la fonction RH, portée par le CISIRH, constitue l’un des axes majeurs du chantier transverse de rénovation du cadre des ressources humaines. Le CISIRH contribue à la modernisation de la fonction « ressources humaines » de l’État dans les domaines fonctionnels et informatique propres à ce secteur. Son offre mutualisée de construction et d’exploitation d’applications informatiques RH s’adresse à l’ensemble des ministères, de leurs établissements publics et à ses directions de rattachement (DGAFP, direction du budget et direction générale des finances publiques).
 
 <!-- p. 141 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 141 -->
 
 La stratégie de transformation numérique de la fonction ressources humaines de l’État (élaborée par la DGAFP au titre de la feuille de route interministérielle SIRH 2025 et à laquelle le CISIRH contribue de façon essentielle) a été déclinée dans un contrat d’objectifs et de moyens, signé en août 2022 par les directions de rattachement du service (DGAFP, DB et DGFiP) ainsi que par la secrétaire générale des ministères économiques et financiers. Les projets engagés et mis en production, dont les deux grands projets informatiques RenoiRH et DSN (déclaration sociale nominative), sont confortés pour les prochaines années et leur extension de périmètre auprès de nouveaux partenaires est déjà inscrite dans les calendriers de conception et de déploiements du service. Depuis la fin de l’année 2022, après intégration des personnels non enseignants du ministère de l’Éducation nationale et de la jeunesse et ceux d’une dizaine d’établissements publics (EP), notamment les EP du ministère des Armées, le SIRH interministériel RenoiRH gère et préliquide la paye de plus de 400 000 agents de l’État. En 2023, les travaux se sont poursuivis pour préparer la seconde vague d’intégration des personnels non enseignants ainsi que celle de nouveaux établissements publics (CNED, CNOUS et CROUS, CANOPE etc…) qui seront basculés dans RenoiRH fin 2024. En outre, le CISIRH a mis en place un nouveau projet à destination des établissements publics en paye autonome, en commençant par l’école Polytechnique au 1er janvier 2025. Cette nouvelle application RenoiRH-paie-DSN sera totalement adaptée aux besoins de ces établissements en leur proposant un moteur de paye intégré au SIRH. D’autres travaux importants ont été conduits en 2023 :
 
@@ -4661,21 +4536,18 @@ Elle coordonne et accompagne à travers cinq missions principales l’action des
 - professionnaliser l’achat de prestations individuelles de conseil dans le cadre de la mise en œuvre de la circulaire du Premier ministre du 19 janvier 2022.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLR – RAP – Budget général / Budget annexe -->
 
 La DITP conduit également des projets interministériels innovants en s’appuyant sur une offre de service adaptée et sur les ressources du « lieu de la transformation publique », dont la vocation est d’incarner la dynamique de transformation publique en se mettant au service des projets interministériels.
 
 Dans ce contexte, les moyens humains dévolus à la DITP ont été renforcés en 2023 afin de constituer une capacité de conseil interne permettant aux administrations de tenir l’engagement de réduction de leurs dépenses de conseil et de renforcer la capacité de pilotage des politiques prioritaires du gouvernement.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 143 -->
 
 ## Objectifs et indicateurs de performance
 
 Les indicateurs de performance associés à ces moyens sont ceux des programmes 349 et 148, qui portent les crédits hors titre 2 des directions et services rattachés au programme 368.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -4718,7 +4590,6 @@ Les indicateurs de performance associés à ces moyens sont ceux des programmes 
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 145 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4753,7 +4624,6 @@ Les indicateurs de performance associés à ces moyens sont ceux des programmes 
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p146-t222 pages=146 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4791,7 +4661,6 @@ Les indicateurs de performance associés à ces moyens sont ceux des programmes 
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 147 -->
 
 ## Justification au premier euro
 
@@ -4836,7 +4705,6 @@ Décrets de virement
 - Entrant de 0,02 M€ en AE/CP en titre 2 (décret n° 2023-1060 du 20/11/2023 portant virement de crédits), en provenance du programme 352 « Innovation et transformation numériques » de la mission « Transformation et fonction publiques » destiné au co-financement de recrutements dans le cadre du programme « Entrepreneurs d’Intérêt Général » (EIG).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p148-t151 pages=148 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4881,7 +4749,6 @@ La mise en réserve initiale a fait l’objet d’un dégel total en fin de gest
 La LFI 2023 fixe le plafond d’emplois à 470 équivalents temps plein travaillés (ETPT). Au terme de la gestion, la consommation moyenne annuelle s’établit à 432,55 ETPT, dont 17,0 % de catégorie A+, 72,1 % de catégorie A, 9,3 % de catégorie B et 1,6 % de catégorie C. L’écart en ETPT entre la réalisation et la LFI (-37 ETPT) provient de la moindre consommation du plafond d’emplois observée en 2022 (effet socle) et de l’exécution du schéma d’emplois 2023, plus particulièrement des entrées plus tardives que prévues et de la vacance frictionnelle induite par le déroulé des procédures de recrutement, qui n’assure pas la simultanéité des départs et des arrivées sur un poste de travail. Les corrections techniques (+0,56 ETPT) recouvrent cette vacance frictionnelle et les promotions inter-catégorielles.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 149 -->
 
 <!-- tableau id=p149-t165 pages=149 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4926,7 +4793,6 @@ Les autres départs définitifs comportent les radiations, les décès, les dém
 Les primo-recrutements comprennent les concours externes ou internes (dès lors que les lauréats étaient extérieurs au programme), ainsi que les contrats.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLR – RAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4982,7 +4848,6 @@ Le programme comprend 432,6 ETPT :
 Le recensement correspond au nombre d’apprentis au titre du recrutement pour l’année scolaire 2022/2023.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 151 -->
 
 <!-- tableau id=p151-t140 pages=151 -->
 - **Titre** : Les apprentis sont accueillis au sein du programme 368 sur les filières suivantes :
@@ -5059,7 +4924,6 @@ La masse salariale exécutée en 2023 intègre la prise en compte de l’effet d
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLR – RAP – Budget général / Budget annexe -->
 
 L’exécution des crédits de titre 2 hors CAS Pensions du programme 368 s’est élevée en 2023 à 36,17 M€, soit une exécution inférieure de 1,07 M€ à la LFI. L’écart à la LFI s’explique notamment par :
 
@@ -5082,7 +4946,6 @@ L’exécution des crédits de titre 2 hors CAS Pensions du programme 368 s’es
 - des dépenses de prestations sociales en hausse de 0,09 M€ par rapport à la prévision, dont principalement +0,06 M€ sur les dépenses d’allocations pour retour à l’emploi, +0,01 M€ liés au financement de la protection sociale complémentaire (PSC), +0,02 M€ du fait du versement de la prime pouvoir d’achat non prévue en LFI et +0,05 M€ du fait de la hausse de la part employeur en matière de remboursement domicile/travail ;
 
 <!-- p. 153 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 153 -->
 
 - le poste « Autres » des « autres variations des dépenses de personnel » en baisse de -0,05 M€ au regard de la LFI, qui comprend principalement l’impact du schéma d’emplois sur la catégorie 23 (-0,01 M€) et la variation des rétablissements de crédits (-0,02 M€).
 
@@ -5130,7 +4993,6 @@ Ces coûts s’entendent charges patronales incluses (hors CAS « Pensions ») e
 - 0,4 k€ au titre du relèvement des « bas de grille ».
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLR – RAP – Budget général / Budget annexe -->
 
 - Mesures indemnitaires (0,47 M€)
 
@@ -5149,7 +5011,6 @@ Ces coûts s’entendent charges patronales incluses (hors CAS « Pensions ») e
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours, etc.) est portée par le secrétariat général du ministère de l’économie, des finances et de la souveraineté industrielle et numérique : les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 155 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 155 -->
 
 <!-- tableau id=p155-t171 pages=155 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5183,7 +5044,6 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -5228,7 +5088,6 @@ Cette action regroupe les moyens affectés :
 L’exécution de la masse salariale de l’action 02 (11,7 M€) est supérieure de 1,3 M€ à la prévision de LFI (10,4 M€), du fait notamment de recrutements plus coûteux qu’anticipé en LFI.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 157 -->
 
 L’exécution des ETPT de l’action 02 (112 ETPT) est inférieure de 16 ETPT à la prévision de LFI (128 ETPT) en lien avec les entrées qui ont été plus tardives que prévu et la vacance frictionnelle due au délai de recrutement.
 

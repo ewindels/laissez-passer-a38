@@ -166,7 +166,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Sécurités
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -191,7 +190,6 @@ Après plusieurs mois de préparation et de concertation, la mise en œuvre conc
 La loi d’orientation et de programmation du ministère de l’intérieur (LOPMI) augmente significativement les crédits de la police et de la gendarmerie nationales sur la période 2023-2027. Ces crédits ont notamment permis en 2023 de mettre en œuvre les mesures interministérielles de revalorisation de la rémunération des militaires et des fonctionnaires mises en œuvre à partir du 1er juillet 2023, en plus des mesures spécifiques attribuées aux forces de sécurité intérieure, et ont contribué au renforcement des moyens humains et matériels. En effet, grâce à la LOPMI, un effort d’investissement significatif a pu être réalisé en 2023 pour mettre à disposition des agents des équipements adaptés à leurs besoins. La rénovation du patrimoine immobilier s’est poursuivie, avec la livraison en 2023 de nouveaux équipements, la conduite de projets structurants et un effort continu d’amélioration du cadre de travail par des travaux d’entretien et d’aménagement. La démétropolisation des services s’est poursuivie, avec notamment l’installation du Service National des Enquêtes Administratives Sécurité à Angers. Les moyens disponibles ont également permis d’accélérer la transformation, selon trois axes principaux : le renforcement de la relation avec les citoyens grâce au développement de nouveaux services numériques (plainte en ligne, visioplainte, Masécurité.fr, etc.), la modernisation des actions des forces de sécurité intérieure grâce à l’innovation technologique (poursuite du déploiement de PC Storm et des terminaux NEO, caméras piétons, drones et lutte anti-drone, vidéoprotection, nouveaux véhicules blindés et de maintien de l’ordre pour la gendarmerie, etc.), et la mise à disposition des agents d’un environnement de travail modernisé et sécurisé (Modernisation des Centres d’Information et de Commandement, programme ENT, logiciel XPN22 etc.). Un effort particulier a également été réalisé en faveur de la formation initiale et continue des policiers et des gendarmes.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 ##### Un renforcement significatif des moyens humains et la poursuite de la mise en œuvre d’une politique RH modernisée
 
@@ -204,7 +202,6 @@ En 2023, la coupe du monde de rugby (CMR) a été l’occasion d’expérimenter
 En outre, les réflexions concernant la création d’une cellule de crise interministérielle permanente se sont poursuivies afin de lui donner une structuration plus forte qu’aujourd’hui et des capacités de gestion des crises plus modernes et mieux dimensionnées. Sur le plan opérationnel, l’année a été marquée comme chaque année par une mobilisation très importante pour faire face aux feux de forêts. Même si l’intensité de la saison 2023 a été moins forte qu’en 2022, elle a toutefois été comparable à la moyenne de ces dix dernières années. Le dispositif 2023 conçu autour de moyens aériens et humains significativement renforcés a répondu pleinement aux attentes avec moins d’hectares brûlés relativement au nombre de départs de feux de forêts. Les inondations dans le nord de la France, la crise de l’eau à Mayotte, la coopération dans le cadre de crises au niveau international (Canada, Chili, Turquie, Bolivie…) ont également été un marqueur fort de l’activité des forces de sécurité civile.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 Les investissements réalisés ou lancés en 2023 s’inscrivent pleinement dans la réponse qu’il convient d’apporter au réchauffement climatique et à la multiplication des crises de toute nature. Il s’agit notamment du lancement de la création de la 4e unité militaire de la sécurité civile, du renouvellement de la flotte d’hélicoptères dédiés au secours aux personnes, du financement des pactes capacitaires permettant aux services d’incendie et de secours de s’équiper en camions-citerne feux de forêts ou en moyens spécifiques, de l’acquisition pour les moyens nationaux de matériels de lutte contre les risques NRBC-e ou contre les risques pyrotechniques. Le lancement du renouvellement de la flotte d’avions bombardier d’eau a pour sa part été décalé en 2024. Poursuivre la lutte contre l’insécurité routière
 
@@ -243,7 +240,6 @@ Un Comité interministériel de la sécurité routière (CISR) s’est réuni le
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 ##### Indicateur 1.2 : Evolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés
 
@@ -293,7 +289,6 @@ Un Comité interministériel de la sécurité routière (CISR) s’est réuni le
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 4 : Assurer la disponibilité des moyens aériens et leur conformité aux besoins opérationnels (P161)
 
@@ -321,7 +316,6 @@ Un Comité interministériel de la sécurité routière (CISR) s’est réuni le
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -367,7 +361,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -421,7 +414,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -503,7 +495,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 17 -->
 
@@ -512,7 +503,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # : Police nationale
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -537,7 +527,6 @@ Dans ce contexte, l’engagement de l’institution est resté élevé en partic
 Grâce à la LOPMI, un effort d’investissement significatif a pu être réalisé en 2023 pour mettre à disposition des agents des équipements adaptés à leurs besoins et améliorer les conditions d’exercice de leurs fonctions (équipements de protection, déploiement de la nouvelle tenue, renouvellement du parc de moyens mobiles). La rénovation et la modernisation du patrimoine immobilier se sont poursuivies, avec la livraison en 2023 de nouveaux équipements (Royan, Torcy, Mérignac, CRS NG, …), la conduite de projets structurants (Nice, Valenciennes, ENP de Périgueux, Kremlin-Bicêtre, …) et un effort continue d’amélioration du cadre de travail par des travaux d’entretien et d’aménagement. La démétropolisation des services s’est poursuivie, avec l’installation du SNEAS à Angers et la préparation du déménagement de l’ANDV à Châlons-en-Champagne.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 Les moyens disponibles ont également permis d’accélérer la transformation, selon trois axes principaux : le renforcement de la relation avec les citoyens grâce au développement de nouveaux services numériques (plainte en ligne, visioplainte, Masécurité.fr etc.), la modernisation des actions de police grâce à l’innovation technologique (poursuite du déploiement de PC Storm et des terminaux NEO, caméras piétons, drones et lutte anti-drone, vidéoprotection, etc.), et la mise à disposition des agents d’un environnement de travail modernisé et sécurisé (MCIC, programme ENT, XPN22 etc.). Un effort particulier a également été réalisé en faveur de la formation initiale et continue des policiers, avec notamment l’augmentation de moyens de l’ENSP.
 
@@ -552,7 +541,6 @@ L’augmentation des moyens humains s’est accompagnée d’une meilleure valor
 Après plusieurs mois de préparation et de concertation, la mise en œuvre concrète de la réforme de la police nationale a débuté au 1er juillet 2023 avec la création des nouvelles directions nationales par filière métier et de l’Académie de police, suivie par la désignation au second semestre des préfigurateurs chargés des directions interdépartementale et départementales de la police nationale. Avec une unicité de commandement dans les territoires, le décloisement des services et la déconcentration des décisions et des moyens, cette réorganisation majeure permet une efficience accrue des services de police et une lutte plus efficace contre toutes les formes de délinquance et de criminalité.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -603,7 +591,6 @@ Après plusieurs mois de préparation et de concertation, la mise en œuvre conc
 ##### INDICATEUR 6.1 : Nombre de bénéficiaires de l’indemnité journalière d’absence temporaire (IJAT)
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -645,7 +632,6 @@ Nombre de victimes : Les données correspondent au nombre de victimes de faits c
 Depuis trois ans, le nombre de victimes de violences physiques crapuleuses diminue. Il a baissé de -12,4 % sur la période 2021-2023 (-2 812 victimes entre 2021 et 2022 et -4 998 entre 2022 et 2023).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 S’agissant du nombre de victimes de violences non crapuleuses et violences sexuelles enregistré en zone police, on constate, en 2023, une nouvelle hausse de +4,5 % par rapport à l’année précédente (pour mémoire : +13,9 % entre 2020 et 2021, +11,0 % entre 2021 et 2022). L’augmentation des violences sexuelles enregistrées ces dernières années s’explique notamment par une évolution du comportement de dépôt de plainte des victimes, dans le prolongement de l’affaire Weinstein (octobre 2017) et des différents mouvements sur les réseaux sociaux en faveur de la libération de la parole des victimes. Ainsi, les victimes portent à la connaissance de la police davantage de faits de violences sexuelles, même s’ils ont eu lieu longtemps auparavant. On remarque néanmoins que ces atteintes à l’intégrité physique sont en diminution de -3,5 % entre 2022 et 2023 dans les transports en commun.
 
@@ -682,7 +668,6 @@ Le nombre de crimes et délits en matière d’atteintes aux biens constatés en
 Le nombre de cambriolages des résidences principales et secondaires commis en zone police nationale (ZPN) et le taux de cambriolage pour 1 000 logements en ZPN sont restés stables entre 2022 et 2023, respectivement -0,4 % et -0.09 point. Malgré cette relative stabilité, on constate une disparité entre les territoires : la hausse des cambriolages est particulièrement marquée dans 17 départements, notamment en Martinique et dans les départements de la région Centre-Val-de-Loire et de la Normandie. Au total, la hausse du nombre de cambriolages entre 2022 et 2023 est significative dans 54 départements. A l’inverse, le nombre de cambriolages de logements baisse significativement dans 22 départements, dont ceux à l’est des régions Auvergne-Rhône-Alpes et Île-de-France. En cumulé, ces baisses limitent fortement la hausse constatée dans les autres départements.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 #### INDICATEUR
 
@@ -717,7 +702,6 @@ Les données (nature d’infraction et indexation 4001) sont renseignées direct
 Le nombre de crimes et délits commis à l’encontre des personnes dépositaires de l’autorité publique dans l’exercice de leurs fonctions a baissé de -8,2 % sur la période 2021-2023 mais reste à un niveau élevé puisque, dans les faits, cela représente, en 2023, 214 crimes et délits commis à l’encontre des policiers en moyenne par jour (contre 233 en 2021 et 222 en 2022).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Renforcer l'activité des services pour mieux combattre la délinquance
 
@@ -756,7 +740,6 @@ L’investigation constitue un levier précieux dans la lutte contre les cambrio
 Sur la période 2021-2023, le nombre de victimes d’homicides pour 100 000 habitants est plus élevé dans les régions ultramarines qu’en France métropolitaine. Cependant, les homicides intrafamiliaux dans les DROM s’établissent à des niveaux similaires à ceux de la France métropolitaine. En métropole, ce taux est en particulier élevé dans trois départements du sud : Corse-du-Sud, Bouches-du-Rhône et Haute-Corse. Ceci s’explique en partie par les règlements de comptes, plus fréquents en Provence-Alpes-Côte d’Azur et en Corse. Au contraire, en Auvergne-Rhône-Alpes et en Bourgogne-Franche-Comté, les services de police enregistrent moins de victimes d’homicide durant la période étudiée relativement à la taille de la population.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 #### INDICATEUR
 
@@ -801,7 +784,6 @@ Le nombre de mis en cause pour trafic ou revente de produits stupéfiants a augm
 L’activité de lutte contre les stupéfiants est toujours aussi dynamique et soutenue. Chaque jour, la police mène des opérations de lutte contre les stupéfiants et ce travail s’est encore accentué depuis septembre 2023 par la mise en œuvre d’opérations dites « Place nette », conformément aux instructions du Ministre de l’Intérieur et des Outre-mer de créer une unité d’investigation nationale destinée à lutter contre les réseaux de stupéfiants dans les quartiers les plus sensibles. Capables d’agir soit en prévention, soit en réaction, ces opérations « Place nette » ont pour objectif d’améliorer significativement la physionomie et la qualité de vie des habitants des quartiers concernés. A l’issue de ces opérations, une réappropriation systématique du/des quartier(s) est réalisée en moyen d’une saturation du terrain, durant plusieurs jours par des effectifs en civil et en tenue, appuyés, le cas échéant par des unités de forces mobiles, et des contrôles d’établissements commerciaux ciblés sont menés en lien avec les différents partenaires (douanes, URSSAF...). Entre le 27 septembre 2023 (date de la première opération) et la fin décembre 2023, 22 opérations ont été réalisées sur le territoire de l’agglomération parisienne ayant conduit à l’interpellation de 164 individus et, notamment, la saisie de 147 kg de cannabis, 162 g de cocaïne et de plus de 147 000 euros.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 En 2023, le nombre de procédures diligentées en matière d’aide à l’entrée sur le territoire, à la circulation et au séjour irrégulier d’un étranger a baissé de -42,6 % sur la période 2021-2023 sur l’ensemble du territoire en raison de la complexité croissante des filières. Auparavant les filières étaient principalement des filières françaises constituées d’un nombre peu important de passeurs. Aujourd’hui, ce sont en majorité des filières multinationales de plus grande taille et d’une complexité accrue. Par conséquent, les enquêteurs réalisent moins de procédures en 2023 comparé à 2021 et 2022 mais font face aujourd’hui à des procédures plus techniques et plus longues à mener jusqu’à terme car elles nécessitent une coopération internationale importante. 116 812 fiches de recherche sont ressorties à l’occasion des contrôles effectués en 2023, soit une augmentation de +22 % au regard de l’année antérieure (95 443 fiches de recherche en 2022). Cette progression est une conséquence de l’augmentation du flux de passagers lors de la tenue de la Coupe du Monde de Rugby. L’activité de lutte contre les filières d’immigration irrégulière en 2023 demeure stable avec 322 structures démantelées (325 en 2022). 24,5 % des filières présentaient un caractère complexe (dossiers de plus grande ampleur ou ayant entraîné la mise en œuvre de techniques spéciales d’enquête ou d’une coopération internationale plus importante). Presque la moitié des organisations avaient recours, à titre principal ou secondaire, à la fraude documentaire.
 
@@ -828,7 +810,6 @@ Commentaires techniques
 Cet indicateur renseigne sur l’effort (organisation, ressources humaines, moyens matériels) consacré par les services territoriaux à une alimentation exhaustive des grands fichiers criminalistiques à partir des mis en cause (MEC). Cette alimentation est un facteur primordial pour la performance d’identification des fichiers, donc pour l’élucidation des affaires. L’objectif est d’atteindre un taux de 100 % dans les années à venir et de s’y maintenir.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 Source des données : Service national de police scientifique (SNPS).
 
@@ -875,7 +856,6 @@ En 2021 et 2022 : Service statistique ministériel de la sécurité intérieure.
 La mise en place de nouveaux libellés plus fins et le déploiement en cours d’année 2022 de la Main Courante de la Police Nationale (MCPN) doivent conduire à des précautions d’usage dans les résultats enregistrés en 2022.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 Mode de calcul : (Nombre d’heures fonctionnaires consacrées à des missions périphériques / nombre d’heures fonctionnaires consacrées aux missions opérationnelles) * 100.
 
@@ -925,7 +905,6 @@ Le délai moyen d’intervention des policiers au niveau national s’est améli
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 Commentaires techniques
 
@@ -980,7 +959,6 @@ Nombre d’heures de formation continue / Nombre d’actifs (CCD, CC, CEA et PA)
 Nombre de séances de tir / Nombre d’actifs (CCD, CC, CEA, PA) au 31/12/N
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1022,7 +1000,6 @@ Indicateur 3.1.2 : Part d’engagement des forces mobiles en maintien de l’ord
 Comparée aux trois années précédentes (2020, 2021, et 2022), le climat social en 2023 a été particulièrement intensif. En effet, 41,76 u/j en moyenne ont été déployées sur le territoire contre 40,21 en 2020, 40,19 en 2021 et 40,73 en 2022 soit une évolution respective de +3,85 % (+1,55 u/j), +3,91 % (+1,57 u/j) et de +2,53 % (+1,03 u/j). L’emploi des forces mobiles a été aussi conséquent en sécurisation (1) qu’en MO/SO* (2).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 ##### 1/ Évolution de l’engagement des unités en sécurisation :
 
@@ -1065,7 +1042,6 @@ En 2023, la présence des policiers sur le terrain et les contrôles routiers ef
 Le nombre d’accidents mortels dus à l’alcool suit une tendance similaire, soit une baisse de -10,5 % (de 95 accidents mortels en 2022 à 85 en 2023).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 On constate donc moins d’infractions routières et moins d’accidents mortels en 2023, néanmoins, les efforts fournis par les policiers en matière de dépistages d’alcoolémie sont restés sensiblement les mêmes à ceux de l’année antérieure passant de 469 824 en 2022 à 462 019 en 2023, soit une légère baisse de -1,7 %.
 
@@ -1112,7 +1088,6 @@ Le nombre d’accidents mortels impliquant l’usage de stupéfiants a, quant à
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 Commentaires techniques
 
@@ -1157,7 +1132,6 @@ Dispositif s’étendant sur l’ensemble du territoire depuis janvier 2013, le 
 L’objectif, depuis 2004, étant d’optimiser la qualité d’accueil et d’orientation de l’usager, la police nationale continue de renforcer son offre de services numériques. Après la mise en place de la plateforme d’accueil «  moncommissariat.fr  » durant l’été 2020 devenue «  Ma Sécurité  » pour devenir le portail des forces de sécurité intérieure en décembre 2022 (intégrant la gendarmerie nationale), la plateforme THESEE de dépôt de plainte en ligne pour les escroqueries sur internet en mars 2022 et la plateforme numérique d’accompagnement des victimes (PNAV) en avril 2022, les services de police ont imaginé et développé un nouveau télé-service dénommé «  Police Rendez-vous  ». Grâce à une gestion optimisée des accueils en commissariats, les usagers qui n’ont pas besoin de se déplacer, sont orientés vers les démarches en ligne adaptées. Ceux qui doivent se déplacer sont mieux préparés et reçus (limitation du temps d’attente), ce qui facilitera, par là même, le quotidien des agents et policiers en charge des accueils et de la prise des plaintes. Les rendez-vous peuvent être ajustés en cas de pic de fréquentation ou contraintes opérationnelles. Cette fonctionnalité évite ainsi à l’usager une trop longue attente et permet de limiter sa présence dans les locaux et donc d’améliorer les conditions de travail des policiers dans les services d’accueil. Il fonctionne comme tous les outils numériques de prise de rendez-vous. Déployé dans le département de la Gironde en octobre 2023, « Police Rendez-vous » a été élargi à la zone Sud-Ouest deux mois plus tard. Suite à un premier retour d’expérience, les usagers ont accueilli favorablement ce nouvel outil et ce télé-service semble avoir un avenir prometteur.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1192,7 +1166,6 @@ Pour l’année 2022, la plateforme a enregistré 6 843 signalements dont 4 670 
 La proportion du nombre de dénonciations jugées recevables est également en hausse en 2023 de +10 points par rapport à 2022.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 #### OBJECTIF 6 – Évaluer la dépense fiscale
 
@@ -1219,7 +1192,6 @@ Mode de calcul : Somme des agents éligibles au 31/12/N à l’indemnité journa
 En 2023, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2022 (mouvement social contre la réforme des retraites, violences urbaines, Coupe du Monde de Rugby, crues dans le Pas-de-Calais, etc.) : 41,76 unités par jour en moyenne ont été déployées sur l’ensemble du territoire en 2023 contre 40,73 en 2022. En conséquence, le nombre de bénéficiaires de l’indemnité journalière d’absence temporaire (IJAT) a augmenté.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1283,7 +1255,6 @@ En 2023, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t455 pages=37-38 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CRÉDITS DE PAIEMENT
@@ -1343,10 +1314,8 @@ En 2023, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1405,7 +1374,6 @@ En 2023, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p040-t309 pages=40-41 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -1461,7 +1429,6 @@ En 2023, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 <!-- tableau id=p041-t583 pages=41-42 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1496,7 +1463,6 @@ En 2023, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t403 pages=42 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1531,7 +1497,6 @@ En 2023, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 <!-- tableau id=p043-t297 pages=43 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -1571,7 +1536,6 @@ En 2023, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p044-t136 pages=44 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -1618,7 +1582,6 @@ En 2023, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t136 pages=45 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1638,7 +1601,6 @@ En 2023, les effectifs de la DCCRS ont effectué plus de déplacements qu’en 2
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1666,7 +1628,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 ## Justification au premier euro
 
@@ -1731,7 +1692,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p048-t384 pages=48 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1758,7 +1718,6 @@ Le décret n° 2023-510 du 27 juin 2023 portant virement de crédits pour un mon
 - un transfert en provenance du programme 176 « Police nationale » de la mission « Sécurités » vers le programme 216 « Conduite et pilotage des politiques de l’intérieur » et destiné au recrutement pour l’agence des communications mobiles opérationnelles de sécurité et de secours (ACMOSS) pour -1,67 ETPT et un montant CAS compris de 140 447 € ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 - un transfert en provenance du programme 176 « Police nationale » de la mission « Sécurités » vers le programme 216 « Conduite et pilotage des politiques de l’intérieur » participant à la création de la mission talents numériques (-1 ETPT) pour un montant CAS compris de 85 261 € ;
 
@@ -1789,7 +1748,6 @@ Le décret n° 2023-511 du 27 juin 2023 portant transfert de crédits en provena
 Le décret n° 2023-1060 du 20 novembre 2023 portant virement de crédits pour un montant hors CAS pension de 261 959 € au titre du remboursement en provenance du programme 354 « Administration territoriale de l’État » et à destination du programme 176 « Police nationale » de la mission « Sécurités » lié au décalage de recrutement de 2 mois.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 Le décret n° 2023-1061 du 20 novembre 2023 portant transfert de crédits pour + 6,5 ETPT se décomposant en :
 
@@ -1816,7 +1774,6 @@ Les crédits hors titre 2 du programme 176 « Police nationale » ont été modi
 - en provenance du programme 152 « Gendarmerie nationale » destiné au financement de la part de la gendarmerie au système d’information du renseignement à hauteur de 317 200 € en AE et en CP ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 - le décret n° 2023-511 du 27 juin 2023 portant transfert de crédits :
 
@@ -1867,7 +1824,6 @@ Pour les mouvements sortants :
 - à destination du programme 216 « Conduite et pilotage des politiques de l’intérieur », pour le financement d’une campagne de promotion du site et de l’application « Ma sécurité » à hauteur de 500 000 € en AE et en CP ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 - à destination du programme 216 « Conduite et pilotage des politiques de l’ intérieur », pour le financement de la vidéo-verbalisation à hauteur de 300 000 € en CP ;
 
@@ -1912,7 +1868,6 @@ Pour les mouvements sortants :
 - à destination du programme 348 « Performance et résilience des bâtiments de l’État et de ses opérateurs » destiné au financement de travaux de sécurisation à hauteur de 800 000 € en AE et en CP ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 - le décret n° 2023-1062 du 20 novembre 2023 portant transfert de crédits :
 
@@ -1951,7 +1906,6 @@ En 2023, les principales recettes sont les suivantes : -20,09 M€ du ministère
 -0,80 M€ d’Icade au titre de la restitution de compte de mandat du commissariat du 20e arrondissement de Paris ; -0,49 M€ de la région Provence-Alpes-Côte-d’Azur dans le cadre du partenariat avec la police nationale pour le renforcement de la sécurité dans la région.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 - 1-1-00041 - Participation de l’Union européenne au fonctionnement de la police nationale (6,68 M€ en AE et CP)
 
@@ -1997,7 +1951,6 @@ Deux autres attributions de produits représentent des montants significatifs :
 Concernant le titre 2, la réserve de précaution s’est élevée à 54 168 258 € soit 0,5 % des crédits ouverts en LFI dont 36 925 912 € de crédits hors CAS Pensions et 17 242 346 € de crédits CAS Pensions. ans le cadre de la loi de programmation du ministère de l’Intérieur (LOPMI), un surgel a été appliqué à hauteur de 39 M€ HCAS en AE et CP.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 Dans le cadre du schéma de fin de gestion 2023, la réserve de précaution a fait l’objet d’un dégel partiel en CAS et HCAS pour un montant total de 34 809 896 €. Ce montant comportait :
 
@@ -2032,7 +1985,6 @@ L’ensemble de ces crédits ont été dégelés par la loi n° 2023-1114 du 30 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p056-t141 pages=56 -->
 - **Unité** : (en ETPT)
@@ -2071,7 +2023,6 @@ La consommation ETPT de l’année 2023 s’élève à 149 687 ETPT pour un plaf
 Les corrections techniques regroupent les transferts d’ETPT internes au ministère de l’intérieur (décrets de virement mentionnés plus haut) pour un volume global de -15,49 ETPT.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 <!-- tableau id=p057-t165 pages=57 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -2104,7 +2055,6 @@ Sont intervenues en 2023 sur le programme 176 :
 - 12980 entrées dont 10580 primo-recrutements. Au-delà des primo-recrutements, les entrées recensent notamment les réintégrations et les arrivées d’agents sur le programme « Police nationale » en provenance d’autres programmes du ministère de l’intérieur ou d’un autre ministère. L’objectif fixé dans le cadre de la politique de substitution des personnels actifs affectés à des fonctions administratives par des personnels administratifs et techniques (500 ETP) a été dépassé, avec la substitution de 677 ETP en 2023 en particulier au sein des services opérationnels de la Préfecture de police de Paris et de la filière sécurité publique.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2144,7 +2094,6 @@ La catégorie « Services régionaux » regroupe les services interrégionaux et
 La catégorie « Service à l’étranger » regroupe les effectifs affectés à l’étranger de la direction de la coopération internationale de sécurité (DCIS) et de la direction générale de la sécurité intérieure (DGSI).
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 La catégorie « Services départementaux » rassemble les directions départementales et interdépartementales, les secrétariats généraux pour l’administration de la police outre-mer, ainsi que la direction de la sécurité de proximité de l’agglomération parisienne (DSPAP) et la direction de l’ordre public et de la circulation de la préfecture de police de Paris.
 
@@ -2188,7 +2137,6 @@ Sont regroupés dans la catégorie « Autres », les compagnies républicaines d
 Le programme compte en moyenne 513 apprentis sur l’année scolaire 2022/2023. Les principales filières d’emplois accueillant des apprentis au sein du programme 176 sont sur la filière administrative, la filière technique et la filière systèmes d’information et de communication.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t151 pages=60 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2254,7 +2202,6 @@ La dépense relative aux allocations pour perte d’emploi s’est élevée à 1
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 - Les mesures de transfert correspondent aux transferts mis en œuvre en LFI 2023 et en gestion 2023.
 
@@ -2295,7 +2242,6 @@ Pour le programme « Police nationale », les bénéficiaires correspondent aux 
 Seuls les policiers adjoints en ont bénéficié.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 - Le Glissement Vieillesse Technicité (GVT) : Le glissement vieillesse technicité positif s’élève à 87,51 M€ HCAS contre 88,37 M€ HCAS en LFI 2023. Il représente 1,19 % de la masse salariale hors CAS Pensions. Le glissement vieillesse technicité négatif (ou effet de noria) s’élève à -75,1 M€ HCAS contre -65,78 M€ en LFI 2023. Il représente -1,02 % de la masse salariale hors CAS Pensions.
 
@@ -2330,7 +2276,6 @@ Le montant de cette ligne s’élève à 59,74 M€ HCAS, correspondant aux vari
 - La prime de fidélisation exécutée à hauteur de 70,15 M€ en 2022 progresse de +4,29 M€ HCAS (74,44 M€ en 2023) ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 - La variation de plusieurs dépenses tend conjoncturellement à la hausse en 2023. Par rapport à 2022, l’augmentation de plusieurs enveloppes s’élève au total à +10,3 M€ HCAS portée à la fois par une activité opérationnelle et un schéma d’emploi dynamique. Il s’agit notamment de la prime de résultats exceptionnels +3,44 M€ HCAS, de la rémunération des apprentis +1,79 M€ HCAS, des vacations médecins / psychologues +1,54 M€ HCAS, des indemnités relatives à l’activité de nuit, dimanches et jours fériés +1,22 M€ HCAS, de l’indemnité temporaire de mobilité +0,21 M€ HCAS, de la prime habillement +0,09 M€ HCAS, des astreintes +0,94 M€ HCAS, des indemnités des jurys et concours +0,42 M€ HCAS, de l’indemnité dégressive +0,56 HCAS et de l’allocation de télétravail +0,08 M€ HCAS.
 
@@ -2365,7 +2310,6 @@ Les dépenses et réductions de recettes suivantes sont exclues du calcul de co�
 - Les dépenses qui ne sont pas directement liées à une consommation du plafond d’emplois (réserve opérationnelle) pour un montant de 45,04 M€ ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 - Les dépenses de rémunération des cadets pour 2,13 M€ (incluses dans la catégorie d’emplois des adjoints de sécurité), correspondants à l’allocation d’études et aux charges afférentes.
 
@@ -2437,7 +2381,6 @@ Les dépenses et réductions de recettes suivantes sont exclues du calcul de co�
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 Les mesures catégorielles se sont élevées à 71,56 M€ hors CAS Pensions en 2023.
 
@@ -2460,7 +2403,6 @@ Les autres mesures indemnitaires du protocole sont entrées en vigueur à compte
 - L’alignement des modalités de calcul de la part performance de l’IRP du corps de commandement sur celles du corps de conception et de direction (0,78 M€),
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 Toutefois, une partie des mesures du protocole dont l’entrée en vigueur était prévue en 2023 a été reportée en 2024 :
 
@@ -2496,7 +2438,6 @@ Les moyens consacrés à l’action sociale sont répartis comme suit :
 La politique ministérielle du logement comporte deux grands axes principaux centrés sur une offre de logements sociaux réservés aux agents du ministère de l’intérieur et sur la distribution du prêt bonifié à taux zéro du ministère de l’intérieur (PTZMI) en faveur de l’accession à la propriété des personnels affectés en Île-de-France et dans 24 départements de province. Sur le volet logement, les dépenses consacrées à la réservation de logements sociaux ont atteint 23,7 M€ en AE et 21,03 M€ en CP permettant de financer 515 nouveaux logements dont 509 en Île-de-France et 6 en territoire (3 dans les Bouches-du-Rhône et 3 dans l’Eure) et la livraison de 402 logements dont 398 en Île-de-France. En 2023, le nombre de logements réservés est en baisse, soit 25 % de moins qu’en 2022, année exceptionnelle qui avait vu un nombre très important de réservations en désignation unique (DU). En revanche, le nombre de logements livrés progresse de 15 %. 1 389 agents du ministère de l’intérieur ont été logés dans le parc social ministériel.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Budget général / Budget annexe -->
 
 Pour ce qui est du prêt à taux zéro du ministère de l’intérieur (PTZMI), l’année 2023 marque une légère diminution du nombre de prêts délivrés dont la cause principale est un durcissement des conditions d’octroi de crédits immobiliers principaux par les banques. Ainsi, ce sont 206 nouveaux prêts et 202 dossiers d’assurance qui ont été octroyés contre respectivement 215 et 228 en 2022. A contrario, le montant des dépenses a connu une augmentation de 195 % par rapport à 2022 pour atteindre 1,33 M€ en CP compte tenu de l’augmentation constante des taux d’intérêt des prêts immobiliers. En 2023, les dépenses de logement qui s’élèvent à 25 M€ en AE et 22,4 M€ en CP sur le titre 3 répondent de nouveau à l’objectif d’accompagnement des personnels du ministère affectés en Île-de-France et dans les grands bassins d’emploi en région.
 
@@ -2533,7 +2474,6 @@ En 2023, le programme a procédé au versement de sa contribution au fonds pour 
 Les subventions allouées aux opérateurs sociaux (associations et fondation), œuvrant pour le compte du ministère, s’élèvent à 3,18 M€. Les associations de la police nationale bénéficiaires sont FLAG ! et la fédération sportive de la police nationale, dans le cadre de conventions d’objectifs et de moyens signées avec le ministère de l’intérieur. Une subvention est également allouée à la fondation Jean Moulin pour l’emploi d’un moniteur de sport.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 69 -->
 
 ### Dépenses pluriannuelles
 
@@ -2578,7 +2518,6 @@ En 2024, à la suite de la rétrocession des crédits du numérique du programme
 L’intégralité des kiosques commandés (541 unités et 250 tablettes), a été livrée dans les aéroports, gare et ports concernés. Cependant le calendrier de l’entrée en vigueur du règlement EES initialement fixé en octobre 2022 a été plusieurs fois repoussée. Actuellement la date de mise en œuvre du dispositif est prévue au second semestre 2024.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 ##### MCIC2 - MODERNISATION DU SYSTÈME D'INFORMATION DES CENTRES D'INFORMATION ET DE COMMANDEMENT DE LA POLICE NATIONALE
 
@@ -2630,7 +2569,6 @@ La modernisation des centres d’informations et de commandement (MCIC2) vise à
 En 2023, le calendrier prévisionnel de la solution MCIC2 prévoit le déploiement de 11 murs d’image « MCIC2 » sur le territoire.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 ##### MARCHÉS DE PARTENARIAT
 
@@ -2671,7 +2609,6 @@ L’opération de Meaux comprend la construction d’une annexe des services de 
 L’opération de Saint-Louis correspond à la construction d’un hôtel de police pour 65 agents. Cet immeuble de 1 700 m² de surface hors œuvre nette pour un montant de 11,87 M€ a été livré le 1er mars 2011. La convention-cadre a été signée en 2007 et la LOA est conclue jusqu’en 2041.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p072-t127 pages=72 lignes=AE|CP -->
 |  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
@@ -2710,7 +2647,6 @@ L’opération de Château-Thierry concerne la construction d’un commissariat 
 L’opération de Voiron, pour un montant total de 15,3 M€ TTC, comprend la construction d’un commissariat de police de 1 590 m² de SHON, pour 90 agents. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Meyzieu concerne la construction d’un commissariat de police de 2 324 m² de SHON, pour 90 agents, pour une dépense totale de 16,3 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 <!-- tableau id=p073-t127 pages=73 lignes=AE|CP -->
 |  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
@@ -2741,7 +2677,6 @@ L’opération de Mulhouse, dont le coût global est de 82,8 M€, correspond à
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p074-t171 pages=74 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2775,12 +2710,10 @@ L’opération de Mulhouse, dont le coût global est de 82,8 M€, correspond à
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 Les engagements non couverts par des paiements au 31 décembre 2023 concernent le domaine immobilier pour près de 65 %. Il est partagé entre investissement et fonctionnement (loyers et fluides). Les équipements et moyens mobiles représentent 15 % des engagements non couverts et le solde se répartit entre informatique, fonctionnement courant et autres domaines.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2808,7 +2741,6 @@ L’action 01 « Ordre public et protection de la souveraineté » rassemble les
 Les effectifs des compagnies républicaines de sécurité, sécurité publique et préfecture de police figurent à titre indicatif sur cette action sur la base des informations issues de la main courante de la police nationale. La fonction « renseignement » intègre par convention la totalité des effectifs de la direction générale de la sécurité intérieure (DGSI), des renseignements territoriaux (RT) et du service national des enquêtes administratives de sécurité (SNEAS). À Paris et dans les départements de la petite couronne, la fonction « renseignement » est en outre assurée par une partie des effectifs de la direction du renseignement de la préfecture de police. Dans le reste du territoire, les effectifs des services du renseignement territorial et des directions territoriales ultra-marines y concourent également.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 <!-- tableau id=p077-t157 pages=77 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2854,7 +2786,6 @@ L’action 02 « Sécurité et paix publiques » regroupe :
 - les fonctions d’accueil et de contact avec les usagers, en particulier les victimes. Les services participant à l’action regroupent les forces de sécurité publique et de la préfecture de police ainsi que les compagnies de service général des CRS.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 L’action 02 « Sécurité et paix publiques » regroupe 48 199 ETPT sur des fonctions de lutte contre la délinquance générale et d’accueil des citoyens. Elle intègre une partie des effectifs de la sécurité publique, de la préfecture de police de Paris (en particulier de la direction de la sécurité de proximité de l’agglomération parisienne), des compagnies républicaines de sécurité et des directions territoriales.
 
@@ -2893,7 +2824,6 @@ L’action 02 « Sécurité et paix publiques » regroupe 48 199 ETPT sur des fo
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 L’action 03 « Sécurité routière », dont l’objectif est d’améliorer la sûreté des déplacements routiers par la prévention des conduites à risque et le respect des règles applicables aux déplacements routiers, porte sur :
 
@@ -2938,7 +2868,6 @@ L’action 03 « Sécurité routière » regroupe 5 284 ETPT. Elle mobilise à t
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 L’action 04 « Police des étrangers et sûreté des transports internationaux » rassemble plusieurs aspects de la police des étrangers :
 
@@ -2970,7 +2899,6 @@ Par convention, la totalité des effectifs en charge de la police aux frontière
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 <!-- tableau id=p081-t167 pages=81 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Missions de police judiciaire et concours à la justice
@@ -3018,7 +2946,6 @@ L’action 05 « Missions de police judiciaire et concours à la justice » int�
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t349 pages=82 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Commandement, ressources humaines et logistique
@@ -3048,7 +2975,6 @@ L’action 6 « Commandement, ressources humaines et logistique » (13 295 ETPT)
 La sous-action « Soutien (autres dépenses) » regroupe le recrutement, la formation et la gestion déconcentrée des personnels ainsi que les affaires sociales. Les services concernés sont les écoles de l’académie de police, les élèves, les secrétariats généraux pour l’administration du ministère de l’intérieur (SGAMI), y compris celui de l’Île-de-France. La sous-action « Soutien (autres dépenses) - Administration centrale et cabinets » rassemble les fonctions d’état-major (commandement, organisation des services, prospective) et les activités de coopération internationale (hors domaine judiciaire qui relève de l’action 5). Elle prend en compte les effectifs de la direction de la coopération internationale de sécurité (DCIS), la direction des ressources humaines, des finances et des soutiens (DRHFS), l’établissement central logistique de la police nationale (ECLPN), le cabinet et l’état-major du directeur général ainsi que l’inspection générale de la police nationale (IGPN). Y sont également comptabilisés, les nouveaux services spécialisés comme le service de la transformation numérique (STN) et l’agence numérique des forces de sécurité intérieure (ANFSI).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 - DÉPENSES DE FONCTIONNEMENT – 1 423,2 M€ EN AE ET 1 257,4M€ EN CP
 
@@ -3079,7 +3005,6 @@ Il est à noter que la comparaison entre les données du PAP et celles de l’ex
 On note une tendance haussière qui s’inscrit dans le respect des préconisations de la LOPMI. Ces crédits ont permis de financer, en outre, les formations professionnelles de mise à niveau ou d’amélioration des compétences des agents tout au long de leur carrière (formations des personnels administratifs, techniques et scientifiques, formations aux techniques d’enquêtes, aux techniques d’intervention, formations au renseignement, aux activités physiques et sportives, à la police technique et scientifique, à la gestion des ressources humaines et au management, à la prévention des risques, à la réinsertion des adjoints de sécurité, compte personnel de formation, etc.).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, 23,1 M€ en AE et 23,3 M€ en CP pour le financement des frais de mission des stagiaires ainsi que les gratifications d’étudiant, les indemnités de stage et la formation des apprentis.
 
@@ -3118,7 +3043,6 @@ Les dépenses de fonctionnement liées aux moyens mobiles sont constituées :
 Les crédits alloués à l’équipement des fonctionnaires de police et aux services chargés de leur soutien en 2023 s’élèvent à un montant de 141,5 M€ en AE et 168,9 M€ en CP. Ces crédits comprennent :
 
 <!-- p. 85 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 85 -->
 
 ##### - Dépenses d’habillement pour 6 M€ en AE et 48,5 M€ en CP
 
@@ -3159,7 +3083,6 @@ La différence entre la prévision du PAP et l’exécution peut s’expliquer p
 - Pour les acquisitions de matériels d’analyse et de détection, 4,9 M€ en AE et 6,1 M€ en CP ont été consommés pour l’acquisition notamment :
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
 - de 400 000 kits (kits de dépistage drogue salivaire et urinaire, kits d’identification drogue, kits de prélèvement buccal, kits de prélèvement de traces biologiques) pour un montant de 1,66 M€ ;
 
@@ -3212,7 +3135,6 @@ Des grands projets liés à la maintenance du réseau de communication et la mai
 - le réseau interministériel de l’État (RIE) (1,27 M€ en AE et 0,80 M€ en CP) ;
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 - le maintien du réseau local (LAN) (3,13 M€ en AE et 2,67 M€) ;
 
@@ -3255,7 +3177,6 @@ En 2023, le programme police nationale a supporté dans le cadre des investissem
 - le projet MC-PN pour un montant de 1,77 M€ en AE et 1,33 M€ en CP.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 - le financement en investissement des équipements et grands projets informatiques et technologiques de la police pour 8,6 M€ en AE et 7,9 M€ en CP. Ces crédits ont permis notamment de financer :
 
@@ -3294,7 +3215,6 @@ Afin de permettre aux effectifs de police de réaliser leurs missions dans un ca
 - CRS NG 83 sur le site de la CRS 45 à Chassieu (25,2 M€). Les principales opérations immobilières qui ont bénéficié d’autorisations d’engagement et de crédits de paiement sur l’exercice budgétaire 2023 figurent dans le tableau ci-dessous :
 
 <!-- p. 89 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 89 -->
 
 Globalement, les conséquences du conflit Russie/Ukraine (raréfaction et renchérissement du coût des matières premières, hausse des coûts de l’énergie) ont pesé en 2023 sur l’activité immobilière de la police nationale. Toutefois, la police nationale a maintenu ses efforts non seulement pour finaliser des opérations engagées sur des triennaux précédents mais aussi pour lancer des projets nouveaux structurants pour les services (construction du nouvel hôtel de police de Valenciennes, construction du nouvel hôtel de police d’Arras, relogement du commissariat de Vichy, augmentation capacitaire de l’ENP de Périgueux, Extension de l’hôtel de police de Nancy, la relocalisation de l’académie de police à Montpellier, création de la CRS NG 84 à Montauban, de la CRS NG81 à Marseille, de la CRS NG 83 à Chassieu etc.). ACQUISITION DE MOYENS MOBILES : 96,9 M€ en AE et 84,2 M€ en CP
 
@@ -3303,7 +3223,6 @@ En 2023, le programme police nationale a mobilisé 96,9 M€ en AE et 84,2 M€ 
 - 71,9 M€ AE et 62,7 M€ en CP pour 1 608 véhicules légers 4 roues ;
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Budget général / Budget annexe -->
 
 - 6,7 M€ en AE et 6,1 M€ en CP pour 436 véhicules 2 roues ;
 
@@ -3350,7 +3269,6 @@ Les dépenses d’intervention, exécutées à hauteur de 39,1 M€ en AE et 35,
 Ce montant correspond à la subvention pour charge d’investissement versée à l’ENSP. Ce montant devait être imputé sur le titre 5.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 91 -->
 
 <!-- tableau id=p091-t157 pages=91-92 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3413,10 +3331,8 @@ Ce montant correspond à la subvention pour charge d’investissement versée à
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3454,7 +3370,6 @@ En 2023, l’ENSP a perçu une subvention totale pour charge d’investissement 
 - un abondement de la subvention d’investissement de 1 903 k€, après le CA du mois de septembre, pour réaliser d’importants travaux sur le site de Cannes-Écluse (rénovation du chauffage, sécurisation de l’accueil, création d’un local de dépôt des armes). NB : Les 766 000 € ne correspondent pas à une dotation en fonds propres mais à une subvention pour investissement. La divergence entre ces chiffres et ceux apparaissant dans le tableau ci-dessus tient à la création récente de la catégorie de dépense 53 (subvention pour charges d’investissement) qui a conduit à des corrections d’écritures incomplètes dans Chorus.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 Le programme 176 a également alloué des crédits aux opérateurs suivants :
 
@@ -3498,7 +3413,6 @@ Le programme 176 a également alloué des crédits aux opérateurs suivants :
 Une part de la sous-consommation du plafond d’emplois de l’ENSP résulte des contraintes liées au recrutement des personnels fonctionnaires. Pour le recrutement de ces agents publics, et plus particulièrement pour les personnels actifs de la police nationale, le calendrier des campagnes nationales de mobilité a pour effet induit d’augmenter la période de vacance de certains postes, et donc une sous-consommation du plafond d’emplois.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 95 -->
 
 ## Opérateurs
 
@@ -3531,7 +3445,6 @@ Elles comportent, outre les partenariats avec les secteurs public et privé (for
 - les dispositifs au profit de l’égalité des chances : « Classes Prépas Talents du service public » avec un taux d’insertion dans la fonction publique à hauteur de 83 % et « cordées du service public » au profit de six lycées de trois académies.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 Le nombre des JFS servis au titre de l’activité partenariale de l’ENSP a baissé de 2 % en 2023 (19 988 contre 20446,5), principalement en raison d’un nouveau mode de calcul consistant en l’agrégation des JFS de la FC des référents sûreté à la FC de l’établissement.
 
@@ -3571,7 +3484,6 @@ En 2023, un bilan d’étape du contrat d’objectifs et de performance (COP) a 
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
 La SCSP a été réhaussée pour permettre à l’ENSP de faire face aux coûts supplémentaires induits par l’augmentation de la taille des promotions d’élèves. L’ENSP a bénéficié, en 2023, une hausse de +2 314 k€ par rapport à l’année précédente afin de réaliser des investissements.
 
@@ -3621,7 +3533,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Budget général / Budget annexe -->
 
 Plusieurs postes budgétaires sont liés au nombre d’élèves formés (fluides, remboursement de frais de stage, restauration...) et augmentent à due proportion.
 
@@ -3677,7 +3588,6 @@ La trésorerie a progressé de 2 324 k€ par rapport au compte financier 2022. 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 99 -->
 
 <!-- tableau id=p099-t151 pages=99 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3741,7 +3651,6 @@ La trésorerie a progressé de 2 324 k€ par rapport au compte financier 2022. 
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLR – RAP – Budget général / Budget annexe -->
 
 Le solde budgétaire est excédentaire de 2 401 k€ induisant une variation positive de la trésorerie.
 
@@ -3767,7 +3676,6 @@ L’exécution budgétaire 2023 est néanmoins en forte hausse par rapport au co
 # PROGRAMME 152 : Gendarmerie nationale
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3786,7 +3694,6 @@ Cette année 2023 aura donc été l’occasion pour le P152 de répondre aux att
 Dans une démarche de proximité renforcée avec la population, appuyée sur une logique d’« aller vers », la gendarmerie développe sa présence dans les territoires et s’engage sur une trajectoire d’augmentation significative de sa présence sur la voie publique. Grâce à la LOPMI et avec un schéma d’emploi très favorable réalisé en 2023 (+950 ETP), la gendarmerie a pu initier de solides efforts pour renforcer sa présence dans tous les territoires pour qu’il n’y ait aucune « zone blanche » sécuritaire en métropole comme en outre-mer. Ainsi, au-delà des 3 100 emprises présentes au cœur des territoires, un renforcement inédit du maillage territorial a été initié par la LOPMI, qui prévoit la création de 239 brigades fixes et mobiles d’ici la fin 2027. Portée par les ambitions du gouvernement, cette densification participera au développement sans précédent de la présence des gendarmes sur la voie publique, au contact permanent de la population (+4 millions d’heures par rapport à 2022). Ce renforcement significatif est complété par la montée en puissance de la réserve opérationnelle, déjà engagée (+150 000 jours de réserve par rapport à 2022) et qui a pour objectif d’atteindre la cible de 50 000 réservistes à terme. En parallèle, la gendarmerie a développé une conception qualitative du service public de sécurité selon une logique de redevabilité. Elle rend ainsi compte de son action et s’attache à répondre aux attentes de la population. Cette attention se traduit par un taux de satisfaction des usagers de 93 %. Pour ce faire, elle développe des outils permettant de nourrir le lien existant avec les usagers. Se voulant pleinement transparente, la gendarmerie a conduit des travaux de refonte du parcours usager/victime pour un meilleur accompagnement. Il est dès lors possible de déposer plainte sur le site Internet Ma sécurité en 2023 et de suivre le traitement de celle-ci. Ces efforts viennent compléter une offre de sécurité qui continue de s’adapter à une délinquance en évolution. En effet, les évolutions à la hausse des trois agrégats de la délinquance sont le résultat de plusieurs effets de fond. La hausse des AAB (+4,1 %) est notamment corrélée à l’inflation et la hausse de certaines matières premières qui ont encouragé les appropriations illicites. S’agissant des AVIP (+11,3 %), la hausse s’explique en partie par les tensions sociales constatées et la libération de la parole des victimes, favorisée notamment par le réseau des maisons de protections des familles, permettant dans tous les départements de recueillir le contentieux des violences intrafamiliales de façon optimisée. En réponse à ces phénomènes, les indicateurs liés à l’activité des forces connaissent quant à eux des évolutions favorables. Le taux de présence de voie publique progresse (+5,13 %) ainsi que celui dans les transports en commun (+16 %). Cette présence sur la voie publique participe à la lutte contre les infractions liées à la législation sur les stupéfiants et a pour effet positif d’enregistrer une augmentation de +14,5 % de ce contentieux.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 103 -->
 
 Au-delà de ces contentieux « traditionnels », la gendarmerie accélère la prise en compte des nouvelles frontières de la délinquance, que constitue le développement important des menaces liées à l’utilisation du cyberespace (+43 % de procédures judiciaires ouvertes en 5 ans). Désignée par le MIOM comme chef de file de l’action des forces de sécurité intérieure dans le cyberespace, la gendarmerie nationale a adapté son dispositif cyber, devenu service à compétence nationale en 2023 sous le titre de Commandement pour le cyberespace du ministère de l’Intérieur. Ce dernier coordonne et pilote désormais l’action du ministère en étroite collaboration avec la police nationale mais aussi en interaction avec tous les acteurs du cyber, institutionnels ou non, publics et privés. La gendarmerie ajuste aussi la qualification de ses militaires par une augmentation des recrutements scientifiques, des formations dispensées (centre national de formation Cyber à Lille) y compris au bénéfice de tous les acteurs ministériels, des parcours de carrière spécifiques et des moyens donnés aux enquêteurs et aux acteurs de la prévention. L’environnement constitue un autre sujet d’intérêt prioritaire qui, en juillet 2023, s’est concrétisé par la création du Commandement pour l’environnement et la santé (CESAN). Outre une démarche intrinsèquement responsable, avec un plein engagement dans la transition écologique (RSE), la gendarmerie engage tous ses moyens pour renforcer le traitement du contentieux lié aux atteintes à l’environnement et à la santé publique en apportant une réponse aux attentes des élus et aux enjeux de société. Ce dispositif s’appuie sur la montée en puissance de l’OCLAESP (+40 ETP) et du réseau d’enquêteurs spécialisés (plus de 600 en 2023). 2) SE TRANSFORMER POUR RELEVER LES DÉFIS FUTURS
 
@@ -3797,7 +3704,6 @@ En adaptant ses moyens pour répondre aux forts enjeux numériques, la gendarmer
 Véritable force humaine, les personnels de la gendarmerie, civils et militaires, sont le cœur de son système d’arme. Ils méritent une attention soutenue qui se concrétise en premier lieu par la reconnaissance de l’engagement de tous les personnels et par la valorisation de leurs compétences au travers d’un ensemble de mesures développées par le protocole social prévoyant notamment une rénovation des parcours de carrières, une nouvelle grille indiciaire des sous-officiers de gendarmerie ou encore la revalorisation de la prime OPJ. Densifier la formation initiale et continue des gendarmes pour leur permettre de mieux répondre aux attentes des citoyens constitue un autre effort important. L’allongement de la formation initiale en école de 9 à 12 mois a été enclenché pour intégrer dans les unités des gendarmes plus résilients et prêts à s’engager immédiatement sur l’ensemble du spectre des missions qu’une force armée comme la gendarmerie peut remplir avec un ensemble de compétences socles. Une attention particulière a aussi été portée sur le recentrage des OPJ et APJ sur leur cœur de métier en poursuivant les substitutions de postes (400 substitutions en 2023) et en allégeant les tâches par la poursuite des travaux de réduction des missions non spécifiques (réalisation des procurations électorales en ligne, transfèrements judiciaires etc.). Enfin, pour garantir la qualité d’accueil des usagers et les bonnes conditions de travail des militaires, la gendarmerie a continué à développer ses infrastructures immobilières avec plus de 100 M€ AE engagés en 2023. Elle prend par ailleurs particulièrement en compte l’accompagnement social des militaires et de leurs familles (accompagnement des gendarmes blessés, quasi doublement du nombre de psychologues prévu par la LOPMI, renforcement de l’offre de garde d’enfant etc.).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLR – RAP – Budget général / Budget annexe -->
 
 « Pour la population, par le gendarme », cette devise résume à elle seule l’ambition de la gendarmerie nationale cherchant à décliner, au travers de sa stratégie GEND2024, au plus près des territoires, une offre de sécurité sur mesure répondant aux enjeux de sécurité du quotidien tout en anticipant les risques à venir. Le P152 aura ainsi poursuivi en 2023 son cycle de transformation conformément aux ambitions de la LOPMI.
 
@@ -3848,7 +3754,6 @@ Véritable force humaine, les personnels de la gendarmerie, civils et militaires
 ##### INDICATEUR 5.3 : Perception de l'action des forces de gendarmerie nationale
 
 <!-- p. 105 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 105 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3896,7 +3801,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3943,7 +3847,6 @@ Sous-indicateur 1.22 = nombre annuel de faits constatés par la gendarmerie pour
 Sous-indicateur 1.23 = (nombre annuel de faits constatés par la gendarmerie pour les cambriolages de résidences (index 27 et 28 de l’état 4001) / nombre de logements en zone gendarmerie (dernier recensement INSEE)) * 1000.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 107 -->
 
 Sources des données
 
@@ -3990,7 +3893,6 @@ L’augmentation conséquente du nombre de crimes et délits commis à l’encon
 Aussi, dans un contexte de forte contestation sociale, les élus sont plus souvent victimes d’outrages, d’insultes et de menaces (ces faits représentant 50 % des infractions à leur encontre en 2023). La gendarmerie a poursuivi en 2023 sa politique de rapprochement avec les élus, en accentuant les mesures de prévention et de formation (gestion des incivilités, déconfliction, guide à destination des élus, participation au Centre d’analyse et de lutte contre les atteintes aux élus (CALAE)), favorisant ainsi les dépôts de plaintes des édiles pour des faits qui pouvaient jusqu’alors leur sembler banals ou anodins.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Renforcer l'activité des services pour mieux combattre la délinquance
 
@@ -4038,7 +3940,6 @@ Sur le volet judiciaire, la reprise de l’activité s’accompagne d’une haus
 Concernant les cambriolages de résidences principales et secondaires, le taux d’élucidation diminue de 0,4 points pour atteindre 9,44 %.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 109 -->
 
 Pour les homicides, le taux d’élucidation s’élève à 86,10 %, soit une hausse de 0,88 points par rapport à 2022.
 
@@ -4087,7 +3988,6 @@ Plate-forme d’identification des avoirs criminels (PIAC).
 Le nombre de personnes mises en cause pour trafic ou revente de produits stupéfiants, est globalement stable (7 876 en 2022 contre 7 785 en 2023). Il est à noter que cet indicateur ne reflète qu’une partie de l’action de la gendarmerie dans la lutte contre les infractions liées aux stupéfiants. En effet, ce chiffre ne prend pas en compte l’index 57 (usage des stupéfiants), pour lequel les infractions comptabilisées sont en forte augmentation (+11,89 % en 2023) grâce notamment à la mise en œuvre de l’amende forfaitaire délictuelle (AFD). Le recours à cette procédure simplifiée est en hausse de 25 % en 2023.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLR – RAP – Budget général / Budget annexe -->
 
 Concernant les trafics démantelés, leur nombre est en légère hausse (+0,35 % en 2023), et s’accompagne d’une captation record des avoirs criminels par la gendarmerie nationale sur les procédures en lien avec les infractions à la législation des stupéfiants, passant de 37,9 millions d’€ en 2022 à 42,2 millions d’€ en 2023.
 
@@ -4108,7 +4008,6 @@ Sous-indicateur 2.23 : Valeur des avoirs criminels saisis La valeur estimée des
 À l’instar des années précédentes, les infractions économiques et financières (54 %) constituent la majeure partie des saisies devant celles de l’environnement (17 %), de la police route (10 %) et des stupéfiants (9,5 %). Il est à noter une très forte augmentation des saisies en matière d’atteintes à l’environnement et d’immigration irrégulière en 2023. Les immeubles représentent les saisies les plus élevées en valeur (30 %), devant les véhicules (19 %), les autres biens meubles (17 %) et les comptes de dépôt (10 %). La saisie de crypto-actifs se développe également depuis 2 ans.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 111 -->
 
 #### INDICATEUR
 
@@ -4149,7 +4048,6 @@ Les tendances observées les années précédentes, relatives à la couverture d
 Depuis plusieurs années, les unités de gendarmerie ont concentré leurs efforts sur la signalisation papillaire et génétique. Toutefois, le fait que les individus déjà signalisés ne font pas l’objet d’une autre signalisation s’ils commettent de nouveaux faits explique pour partie que les taux n’atteignent pas 100 %. Aussi, les nouveaux terminaux de signalisation en mobilité, appelés NéoDK, devraient être déployés sur l’ensemble du territoire avant l’ouverture des Jeux Olympiques à la suite d’une ultime expérimentation durant le premier trimestre 2024. Ils constitueront alors une simplification notable de la réalisation des relevés dans le respect des critères d’intégration au FAED, de nature à redynamiser ce travail de signalisation essentiel aux deux grands fichiers FAED et FNAEG.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -4209,7 +4107,6 @@ Sous-indicateur 2.51 = volume horaire d’activité externe pour l’ensemble de
 Sous-indicateur 2.52 = volume horaire d’activité externe pour l’ensemble des unités de gendarmerie départementale et mobile consacré aux missions dans les transports en commun rapporté au volume horaire d’activité totale de ces unités.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 113 -->
 
 Source des données
 
@@ -4256,7 +4153,6 @@ Direction générale de la gendarmerie nationale (DGGN).
 En 2023, le délai moyen d’intervention a diminué de 13 secondes pour atteindre 14’10’’ en moyenne. Toutefois, il convient de préciser que les outils actuels ne permettent pas de discriminer parmi les sollicitations celles qui relèvent d’un caractère urgent ou non, bien que cette notion entraîne un traitement différencié de l’intervention par la patrouille.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -4298,7 +4194,6 @@ Le nombre d’heures de formation continue moyen par agent est en baisse sur l�
 Sur la formation continue, la gendarmerie fait effort sur l’accroissement de l’offre disponible en matière de police judiciaire (stages enquêteur en unités de recherches, formation aux risques sur les incendies de forêt, stages spécialisés), de cyber et d’investigation numérique (enquêtes sous pseudonymes, cyberpatrouilleurs), de lutte contre les violences sexistes et sexuelles et contre les VIF, ou encore de formations spécialisées (opérateurs CORG, conception et conduite des opérations). Elle met en place également une organisation plus adaptée avec le développement de la décentralisation de certaines formations au niveau des formations administratives, et de l’enseignement à distance (GendForm 3.0 dispose d’un catalogue de 787 formations et de 2700 modules pédagogiques).
 
 <!-- p. 115 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 115 -->
 
 #### OBJECTIF 3 – Optimiser l'emploi des forces mobiles
 
@@ -4344,7 +4239,6 @@ La gendarmerie mobile a été fortement mobilisée, en 2023, dans les missions s
 - la lutte contre l’immigration clandestine, priorité gouvernementale nécessitant une augmentation du nombre d’escadrons engagés chaque jour (5,5 EGM engagés) ;
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLR – RAP – Budget général / Budget annexe -->
 
 - la contribution de la gendarmerie à la sécurisation en zone police nationale (6 EGM engagés) ;
 
@@ -4385,7 +4279,6 @@ L’amélioration du taux de recyclage traduit l’effort produit dans la planif
 Toutefois, il convient de relever que la capacité à assurer le recyclage des EGM conformément au rythme prévu reste soumise aux impératifs liés aux engagements opérationnels des EGM. Ainsi, sur les formations de l’année 2023, 30 EGM sur les 36 prévus ont été formés et recyclés au CNFEG. Cet écart entre le prévisionnel et le réalisé s’explique notamment par l’intensité des mobilisations exposées supra : un stage a ainsi dû être annulé du fait des journées nationales d’action en janvier 2023.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 117 -->
 
 #### OBJECTIF 4 – Renforcer l'efficacité dans la lutte contre l'insécurité routière
 
@@ -4432,7 +4325,6 @@ En 2023, l’alcool représente 17,1 % des causes principales d’accidents (13,
 La gendarmerie a réalisé 7 662 261 dépistages (+3,1 % par rapport à 2021) qui ont permis de relever 123 308 infractions (dont 87 603 délits).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -4488,7 +4380,6 @@ En 2023, la gendarmerie a réalisé 871 584 dépistages (673 226 dépistages en 
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 119 -->
 
 Commentaires techniques
 
@@ -4545,7 +4436,6 @@ Direction générale de la gendarmerie nationale (DGGN)
 Active 7 jours/7 et 24 heures/24, la brigade numérique, armée de 37 militaires, offre aux usagers un contact numérique instantané pour répondre à leurs préoccupations de sécurité du quotidien. Ce dispositif permet de traiter en moyenne 540 interactions quotidiennes dont près de 24 signalements journaliers concernant la plateforme numérique d’accompagnement des victimes.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLR – RAP – Budget général / Budget annexe -->
 
 Elle permet un accès simplifié aux services de la gendarmerie via différents canaux et demeure un relais efficace de communication des mesures de prévention auprès de la population.
 
@@ -4586,7 +4476,6 @@ Aussi, il convient de préciser que tous les signalements ne relèvent pas in fi
 L’analyse détaillée des signalements reçus, de leurs motifs et des suites qui y ont été données est toujours en cours et sera produite dans le cadre du rapport d’activité 2023 de l’IGGN, disponible à mi-année 2024.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 121 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4635,7 +4524,6 @@ L’analyse détaillée des signalements reçus, de leurs motifs et des suites q
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p122-t136 pages=122 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CRÉDITS DE PAIEMENT
@@ -4680,7 +4568,6 @@ L’analyse détaillée des signalements reçus, de leurs motifs et des suites q
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 123 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4726,7 +4613,6 @@ L’analyse détaillée des signalements reçus, de leurs motifs et des suites q
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p124-t260 pages=124-125 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -4770,7 +4656,6 @@ L’analyse détaillée des signalements reçus, de leurs motifs et des suites q
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 125 -->
 
 <!-- tableau id=p125-t444 pages=125 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4801,7 +4686,6 @@ L’analyse détaillée des signalements reçus, de leurs motifs et des suites q
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p126-t113 pages=126 -->
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2022 | Autorisations d'engagement › Ouvertes Consommées* en 2023 en 2023 | Crédits de paiement › Consommés* en 2022 | Crédits de paiement › Ouverts Consommés* en 2023 en 2023 +134 160 966 +152 692 272 |
@@ -4846,7 +4730,6 @@ L’analyse détaillée des signalements reçus, de leurs motifs et des suites q
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 127 -->
 
 <!-- tableau id=p127-t136 pages=127 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -4895,7 +4778,6 @@ L’analyse détaillée des signalements reçus, de leurs motifs et des suites q
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p128-t136 pages=128 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -4938,7 +4820,6 @@ L’analyse détaillée des signalements reçus, de leurs motifs et des suites q
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 129 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4968,7 +4849,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -5019,7 +4899,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 131 -->
 
 <!-- tableau id=p131-t136 pages=131 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -5064,7 +4943,6 @@ Par décret n° 2023-1061 du 20 novembre 2023 portant transfert de crédits :
 Par décret n° 2023-1160 du 9 décembre 2023 portant virement de crédits, 19 893 944 € ont été ouverts au profit du programme 152.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Pour les autres titres
 
@@ -5105,7 +4983,6 @@ Par décret n° 2023-1061 du 20 novembre 2023 portant transfert de crédits suiv
 - 1 530 000 € ont été transférés en AE et en CP du programme 152 à destination du programme 216 « Conduite et pilotage des politiques de l’intérieur » pour le financement de la campagne de communication ministérielle.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 133 -->
 
 Par décret n° 2023-1255 du 26 décembre 2023 portant transfert de crédits suivants :
 
@@ -5155,7 +5032,6 @@ Pour les autres titres Le P152 a perçu, sur l’exercice 2023, 64 971 918 € �
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Pour le titre 2
 
@@ -5192,7 +5068,6 @@ Un gel supplémentaire de 1 % des crédits ouverts en LFI a été appliqué pour
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 135 -->
 
 <!-- tableau id=p135-t127 pages=135 -->
 - **Unité** : (en ETPT)
@@ -5228,7 +5103,6 @@ La colonne « corrections techniques » (8) prend en compte :
 - 4 ETPT, associés aux crédits de titre 2 d’un montant de 152 784 € en AE et CP, ont été transférés du programme 152 « Gendarmerie nationale » au programme 216 « Conduite et pilotage des politiques de l’intérieur », destiné au déploiement de l’équipe du Réseau Radio du Futur (RRF) / Agence des Communications Mobiles Opérationnelles de Sécurité et de Secours (ACMOSS) ;
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLR – RAP – Budget général / Budget annexe -->
 
 - 2 ETPT, associés aux crédits de titre 2 d’un montant de 170 372 € en AE et CP, ont été transférés du programme 152 « Gendarmerie nationale » au programme 216 « Conduite et pilotage des politiques de l’intérieur », destiné au renforcement de la sécurité numérique du Service du Haut Fonctionnaire de Défense (SHFD).
 
@@ -5273,7 +5147,6 @@ Pour un schéma d’emplois réalisé 2023 de +955 ETP, son impact en ETPT sur 2
 Le tableau de l’évolution des emplois retrace l’ensemble des flux d’entrée et de sortie sur les différentes catégories d’emplois du programme, y compris les flux internes, à l’exception des transferts.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 137 -->
 
 L’évolution des emplois présents entre le 31 décembre 2022 et le 31 décembre 2023 pour le programme « Gendarmerie nationale » est de +955 ETP, hors mesures de transfert et de périmètre et hors corrections techniques :
 
@@ -5320,7 +5193,6 @@ Il est à préciser que le réalisé compte 148 ETP de flux internes liés au re
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p138-t127 pages=138 -->
 - **Unité** : (en ETP)
@@ -5382,7 +5254,6 @@ Dans la ligne « Autres » relative à la réalisation 2023 exprimée en ETPT fi
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 139 -->
 
 Cette répartition tient compte des règles suivantes :
 
@@ -5423,7 +5294,6 @@ Les principales filières d’emplois des apprentis sont :
 L’indicateur de gestion des ressources humaines (ratio gérants/gérés) figure au volet performance du programme 216 « conduite et pilotage des politiques de l’intérieur », programme support du ministère de l’intérieur.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p140-t151 pages=140 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -5491,7 +5361,6 @@ Parmi les prestations sociales et allocations diverses, le montant payé en 2023
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 141 -->
 
 Le montant affiché dans la ligne « Impact des mesures de transferts et de périmètre » (-1,43 M€) correspond aux transferts budgétaires 2023.
 
@@ -5524,7 +5393,6 @@ Le coût des mesures bas salaires s’élève à 12,26 M€ pour 2023. Elles ré
 - du décret du 26 avril 2023 portant relèvement du minimum de traitement dans la fonction publique au 1er mai, qui fixe le minimum de traitement à 361 (indice brut 397) contre 353 précédemment (indice brut 385).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Glissement vieillesse technicité
 
@@ -5579,7 +5447,6 @@ S’agissant des dépenses sous enveloppe :
 En 2023, le programme 152 a consommé 58,79 M€ au titre de mesures interministérielles issues des rencontres salariales (point d’indice, prime pouvoir d’achat et relèvement des bas de grille). Elles ont été partiellement financées par le décret n° 2023-1160 du 9 décembre 2023 portant virement de crédits à hauteur de 19,89 M€ HCAS et 38,90 M€ ont été absorbés sous plafond.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 143 -->
 
 <!-- tableau id=p143-t189 pages=143 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5656,7 +5523,6 @@ Par ailleurs, les personnels civils entrent et sortent du programme au fil de le
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 145 -->
 
 En 2023, 72,37 M€ ont été dépensés pour les mesures catégorielles statutaires, indiciaires et indemnitaires, contre 71,80 M€ prévus dans le PAP 2023.
 
@@ -5682,7 +5548,6 @@ L’écart de 0,57 M€ entre la prévision inscrite dans le PAP 2023 et l’ex�
 Ces crédits correspondent au montant annuel versé au titre de la convention pluriannuelle d’objectifs et de moyens conclue entre la Gendarmerie nationale et la Fondation Maison de la Gendarmerie. En 2023, la gendarmerie nationale a renouvelé son contrat avec la fondation de la Maison de la gendarmerie (2023-2026). Cette dernière a reçu des crédits sous forme de subventions, soit 4 234 335 € AE/AEP et 1 411 445 € CP. Cette convention s’inscrit dans le cadre de la politique sociale mise en œuvre par le ministère des Armées. Elle permet de contribuer à l’action sociale de la fondation. Les crédits sont notamment employés pour les stages de reconstruction des blessés par le sport et pour le financement de prestations sociales diverses telles que l’aide à l’hébergement et l’aide financière.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLR – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -5723,7 +5588,6 @@ M@GRH est un projet d’envergure qui vise à transformer les ressources humaine
 Ce projet est lauréat du fonds pour la transformation de l’action publique (FTAP) et fait l’objet d’un contrat de transformation prévoyant l’octroi d’une subvention de 9,62 M€ (HT2), consommée principalement par imputation directe sur le P349 et accessoirement par remboursement sur les P152 et P216. Tous les AE devaient être engagés avant le 31/12/2023, et les CP au plus tard le 30/06/2024. Aucun CP ne pourra être engagés après cette date.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 147 -->
 
 ##### MARCHÉS DE PARTENARIAT
 
@@ -5770,7 +5634,6 @@ Mise à disposition du bien immobilier : 8 janvier 2010. Partenaire : DEXIA.
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLR – RAP – Budget général / Budget annexe -->
 
 ##### AOT-LOA / AOT DE CAEN – CONSTRUCTION D’UNE CASERNE DE GENDARMERIE
 
@@ -5811,7 +5674,6 @@ Durée du contrat : 30 ans à compter de la mise à disposition du bien immobili
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 149 -->
 
 ##### AOT-LOA / AOT DE MULHOUSE - CONSTRUCTION D'UNE CASERNE DE GENDARMERIE
 
@@ -5841,7 +5703,6 @@ Durée du contrat : 30 ans à compter de la mise à disposition du bien immobili
 Partenaire : Sathonay Camp Services SAS. Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p150-t127 pages=150 lignes=AE|CP -->
 |  |  | 2021 et avant › Prévision | 2021 et avant › Exécution | 2022 › Prévision | 2022 › Exécution | 2023 › Prévision | 2023 › Exécution | 2024 › Prévision | 2025 › Prévision | 2026 et après › Prévision |
@@ -5855,7 +5716,6 @@ Partenaire : Sathonay Camp Services SAS. Modification du contrat : le contrat n�
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 151 -->
 
 <!-- tableau id=p151-t171 pages=151 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5889,7 +5749,6 @@ Partenaire : Sathonay Camp Services SAS. Modification du contrat : le contrat n�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLR – RAP – Budget général / Budget annexe -->
 
 Le montant du reste à payer de 3 282 M€ peut être détaillé comme suit :
 
@@ -5936,7 +5795,6 @@ Le ratio du reste à payer à fin 2023 devrait s’échelonner comme suit par BO
 Entre fin 2022 (3 012,7 M€) et fin 2023 (3 282 M€), le reste à payer du programme 152 évolue de +269,3 M€.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 153 -->
 
 ### Justification par action
 
@@ -5979,7 +5837,6 @@ Entre fin 2022 (3 012,7 M€) et fin 2023 (3 282 M€), le reste à payer du pro
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p154-t167 pages=154 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Sécurité routière
@@ -6016,7 +5873,6 @@ Entre fin 2022 (3 012,7 M€) et fin 2023 (3 282 M€), le reste à payer du pro
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 155 -->
 
 <!-- tableau id=p155-t167 pages=155 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Missions de police judiciaire et concours à la justice
@@ -6053,7 +5909,6 @@ Entre fin 2022 (3 012,7 M€) et fin 2023 (3 282 M€), le reste à payer du pro
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p156-t167 pages=156 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Commandement, ressources humaines et logistique
@@ -6105,7 +5960,6 @@ Entre fin 2022 (3 012,7 M€) et fin 2023 (3 282 M€), le reste à payer du pro
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 157 -->
 
 #### SOUS-ACTION
 
@@ -6130,7 +5984,6 @@ La dynamique de renforcement des formations initiales que continues initiées da
 En 2023, la gendarmerie a consacré 125,7 M€ en AE et 102,3 M€ en CP aux frais de mission de des personnels, soit 58,7 M€ d’Æ et 35,3 M€ de CP au-delà de la programmation inscrite dans le PAP. Cette augmentation répond essentiellement à l’engagement opérationnel des unités sur de nombreux événements majeurs et non planifiés en 2023 : mission de lutte contre l’immigration irrégulière à Mayotte, sécurisation de nombreux déplacements officiels en outre-mer, projection de militaires de l’IRCGN, du GIGN et d’offices centraux en Ukraine dans le cadre de la lutte contre les crimes contre l’humanité, troubles à l’ordre public. A l’aspect opérationnel s’ajoute un effet prix sur les coûts des prestations hôtelières et d’alimentation ainsi que sur les billets d’avion vers les outremers. Par ailleurs, la gendarmerie a engagé 21,5 M€ d’Æ en fin d’année 2023 au titre de l’hébergement d’une partie de ses effectifs en 2024 dans le cadre des jeux olympiques et paralympiques.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Changements de résidence : 45,9 M€ en Æ et 45,8 M€ en CP
 
@@ -6165,7 +6018,6 @@ La consommation de carburant est supérieure de 23,4 M€ en AE et 23,5 M€ en 
 Composés des munitions, de l’habillement, des moyens de protection et d’intervention ainsi que des moyens de contrôle, de surveillance et d’analyse, ces équipements sont employés quotidiennement par la gendarmerie dans le cadre de ses missions de sécurité publique, de sécurité routière et de police judiciaire.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 159 -->
 
 ##### Achat d’armes : 2,6 M€ en Æ et 7,1 M€ en CP
 
@@ -6202,7 +6054,6 @@ Par rapport à 2022, le PAP prévoyait une augmentation de la dotation informati
 Le COMCYBERGEND a développé de nouveaux outils pour la lutte contre les fraudes à la carte bancaire et contre la fraude cyber-informatique (Panoptic et Perceval), pour un montant de 1,6 M€. La consommation en CP est légèrement supérieure aux prévisions du PAP (+0,4 M€) tandis que la dotation en AE était surévaluée de 2,1 M€.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Informatique individuelle T3 : 21,1 M€ en Æ et 19,7 M€ en CP
 
@@ -6247,7 +6098,6 @@ L’augmentation de 2 M€ en CP par rapport au PAP est due au paiement d’une 
 Les dépenses liées à l’entretien des nouveaux moyens blindés interviendront en 2024.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 161 -->
 
 ##### DÉPENSES D’INVESTISSEMENT : 237,2 M€ en AE et 207,8 M€ en CP MOYENS MOBILES : 32,6 M€ Æ (hors TF VMO - report TF 51,9 M€) et 45,4 M€ CP
 
@@ -6282,7 +6132,6 @@ Un retard de livraison des Centaures en 2023 a généré le non décaissement de
 Par anticipation par rapport aux prévisions du programme, un engagement de 93,2 M€ a été effectué en fin de gestion au titre de l’acquisition d’hélicoptères H145D3, destinés à remplacer les EC145, dans le cadre d’un marché ministériel commun avec la sécurité civile et piloté par la direction générale de l’armement.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES D’INTERVENTION : 5,6 M€ en Æ et 7,1 M€ en CP
 
@@ -6320,7 +6169,6 @@ Concernant les crédits hors titre 2, 84,4 M€ ont été rattaches au P152. Ain
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 163 -->
 
 <!-- tableau id=p163-t157 pages=163 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6348,7 +6196,6 @@ Concernant les crédits hors titre 2, 84,4 M€ ont été rattaches au P152. Ain
 # PROGRAMME 207 : Sécurité et éducation routières
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6397,7 +6244,6 @@ Un nouveau Comité interministériel de la sécurité routière s’est réuni l
 - Agir pour une meilleure sécurité routière dans les outre-mer.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 167 -->
 
 Les résultats quasi-définitifs de l’accidentalité routière en 2023 établis par l’ONISR font état de 3 170 personnes décédées sur les routes de France métropolitaine, soit 74 personnes de moins qu’en 2019 (-2,3 %) et 97 personnes de moins qu’en 2022 (-3 %). Néanmoins, la tendance constatée depuis la crise sanitaire se confirme : la part des usagers vulnérables (piétons, cyclistes, usagers d’engins de déplacement personnel motorisés et de deux-roues motorisés) dans la mortalité devient prépondérante par rapport à celle des automobilistes, lesquels représentent désormais moins de la moitié des usagers tués (1 525 occupants de véhicules de tourisme, soit 48 %). 232 personnes sont décédées sur les routes d’outre-mer en 2023, 136 dans les départements d’outre-mer et 96 dans les collectivités d’outremer ou en Nouvelle-Calédonie. C’est une baisse de 18 % (soit 51 tués de moins) par rapport à 2022 et de 9 % (soit 22 tués de moins) par rapport à 2019 (année de référence).
 
@@ -6414,7 +6260,6 @@ Par ailleurs, la mesure 20 du CISR du 17 juillet 2023, « Renforcer le soutien a
 Le risque routier professionnel (RRP), première cause d’accident mortel au travail, constitue une priorité au niveau local comme national. L’année 2023 a été marquée par la signature, en juillet, par la délégation à la sécurité routière (DSR) aux côtés de la direction générale du travail (DGT), de la direction générale des infrastructures, des transports et des marchandises (DGTIM) et de la caisse nationale d’assurance maladie (CNAM) d’une convention nationale de partenariat sur la prévention du RRP, avec les organisations professionnelles de la branche du transport routier de marchandises. La mobilisation sur ces sujets s’est poursuivie courant 2023, conformément à la mesure 21 du CISR qui prévoit de renforcer l’implication des employeurs et des branches professionnelles dans la prévention du RRP. Parallèlement, l’incitation des entreprises à signer la charte des sept engagements de la sécurité routière se poursuit et prend en compte davantage les risques liés aux mobilités douces. Près de 3000 entreprises sont désormais signataires.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLR – RAP – Budget général / Budget annexe -->
 
 S’agissant de l’éducation routière, l’offre d’examens supplémentaires a connu une augmentation importante en 2023 (112 870 examens supplémentaires) grâce notamment :
 
@@ -6439,7 +6284,6 @@ Depuis fin 2019, la sécurité routière adopte une nouvelle signature de commun
 [^1]: [1] Le coût total de l’insécurité routière est établi depuis 2014 selon les recommandations de la mission Quinet. Selon cette méthode, le coût total de l’insécurité routière est de 50,2 Md€ en 2022. Cependant, le projet de recherche MVASEM de l’Université Gustave Eiffel, intégré au projet européen VALOR, a produit une estimation différente de la valeur unitaire d’un tué ou d’un blessé grave sur l’ensemble des coûts supportés. Les résultats donnent une valeur de la vie statistique 1,6 fois plus importante et une valeur du blessé grave 2 fois plus importante que les valeurs établies avec la méthode Quinet. En partant de ces chiffres, on peut estimer un coût de l’insécurité routière à 76,6 Md€ en 2022.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 169 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6475,7 +6319,6 @@ Le fichier national des accidents corporels de la circulation routière, dit fic
 Les données fournies pour 2023 sont des estimations, considérées comme des résultats quasi-définitifs et labellisées, mais ces estimations ne peuvent être réalisées que pour certains indicateurs : les informations relatives au permis de conduire ne sont pas encore suffisamment consolidées pour permettre d’estimer le nombre de tués parmi les jeunes conducteurs (moins de 2 ans de permis) ou le nombre de conducteurs sans permis impliqués dans les accidents. Les données 2023 ne seront connues et publiées par l’ONISR qu’à partir de fin mai 2024, et les valeurs définitives seront intégrées dans le projet annuel de performances pour 2025.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -6506,7 +6349,6 @@ D’après les résultats provisoires, 136 personnes sont décédées sur les ro
 Avec 44 tués, la mortalité en deux-roues motorisés (cyclomoteur et motocyclette) est inférieure à celle de 2022 (-25 tués) et celle de 2019 (-6 tués). Elle représente encore un tiers des tués en 2023.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 171 -->
 
 #### OBJECTIF 2 – Améliorer le service du permis de conduire dans le cadre du développement de l'éducation routière tout au long de la vie
 
@@ -6552,7 +6394,6 @@ Les confinements ainsi que les mesures mises en place pour faire face à la cris
 Le coût unitaire d’obtention du permis de conduire pour l’administration s’élève en 2023 à 96,1 €, ce chiffre est en augmentation par rapport à 2022 (+20 €).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLR – RAP – Budget général / Budget annexe -->
 
 En raison des mesures de confinement, le nombre d’examens non réalisés avait entraîné inéluctablement une diminution du nombre de permis délivrés en 2020 (-20 % soit 200 000 permis de moins que 2019) augmentant de facto le coût unitaire du permis de conduire à 86,60 €. En 2021, le nombre de permis délivrés était en hausse par rapport à 2020 (273 928 en plus que 2020), mais en parallèle, le montant des dépenses prises en compte pour 2021 augmentait par rapport à 2020 (+73,06 %), notamment en raison du remboursement des salaires de 48 examinateurs de la catégorie B mis à disposition par La Poste (cohortes 2015 (3), cohorte 2019 (21) et cohorte 2021(24) ainsi que des coûts de formation initiale de 55 IPCSR, 15 DPCSR et 59 examinateurs B (promotions mars 2021 et janvier 2022). Cette double tendance a eu pour effet en 2021, de stabiliser le coût unitaire du permis de conduire à 88,51 €. Les mesures initiées en 2021 pour augmenter l’offre des places d’examen ont été maintenues en 2023. Il s’agit notamment du recours aux délégués au permis de conduire et à des agents du groupe La Poste ainsi que d’une offre d’examens supplémentaires toujours plus importante (112 870 en 2023)
 
@@ -6563,7 +6404,6 @@ L’année 2024 devrait connaître un mécanisme similaire avec 38 ETP suppléme
 1,054 million de permis ont été délivrés en 2023, cela correspond à 230 586 examens de moins qu’en 2022, étant précisé que l’année 2022 correspond à une année de rattrapage post-covid. En 2024, une action visant à harmoniser les taux de réussite à l’examen entre les différents départements, devrait permettre l’augmentation au niveau national du nombre de permis obtenus.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 173 -->
 
 ## Présentation des crédits
 
@@ -6606,7 +6446,6 @@ L’année 2024 devrait connaître un mécanisme similaire avec 38 ETP suppléme
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6641,7 +6480,6 @@ L’année 2024 devrait connaître un mécanisme similaire avec 38 ETP suppléme
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 175 -->
 
 <!-- tableau id=p175-t222 pages=175 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6677,7 +6515,6 @@ L’année 2024 devrait connaître un mécanisme similaire avec 38 ETP suppléme
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6719,7 +6556,6 @@ L’année 2024 devrait connaître un mécanisme similaire avec 38 ETP suppléme
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 177 -->
 
 <!-- tableau id=p177-t136 pages=177 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -6748,7 +6584,6 @@ L’année 2024 devrait connaître un mécanisme similaire avec 38 ETP suppléme
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -6800,7 +6635,6 @@ Au cours de l’exercice 2023 les mouvements réglementaires suivants sont inter
 - la loi de finances rectificative de fin de gestion n° 2023-1114 du 30 novembre qui a annulé 10 M€ en AE=CP.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 179 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -6822,7 +6656,6 @@ Attribution de produits L’attribution de produit n° 2-2-00530 « produit des 
 Les crédits placés en réserve à hauteur de 5,32 M€ en AE et 5,26 M€ en CP ont été annulés dans le cadre de la loi de finances de fin de gestion n° 2023-1114 du 30 novembre 2023.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p180-t171 pages=180 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6856,7 +6689,6 @@ Les crédits placés en réserve à hauteur de 5,32 M€ en AE et 5,26 M€ en C
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 181 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 181 -->
 
 Les engagements non couverts par des paiements fin 2023 sont estimés à 18,1 M€. Ils étaient de 8,19 M€ fin 2022.
 
@@ -6877,7 +6709,6 @@ Ces restes à payer se ventilent ainsi :
 Ils seront réglés dans leur grande majorité en 2024.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -6893,7 +6724,6 @@ Ils seront réglés dans leur grande majorité en 2024.
 Les données ci-dessus ne tiennent pas compte des erreurs d’imputation comptable commises en gestion 2023, ni de l’impact des retraits d’AE opérés après clôture d’engagements juridiques antérieurs à 2023. Après correction de ces éléments, le montant des dépenses relevant en réalité de l’action 01 est de 8 382 070 € en AE et de 6 921 227 € en CP.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 183 -->
 
 <!-- tableau id=p183-t152 pages=183 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6925,7 +6755,6 @@ L’organisation de dialogues de gestion à mi-parcours et en fin de gestion per
 Les crédits attribués dans ce cadre permettent de renforcer le pilotage et les synergies entre les échelons déconcentrés ainsi que de financer les études réalisées localement en complémentarité avec les travaux pilotés au niveau national.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLR – RAP – Budget général / Budget annexe -->
 
 ##### - L’Observatoire national interministériel de sécurité routière (ONISR) : 5 099 € en AE et 5 638 € en CP
 
@@ -6964,7 +6793,6 @@ Ont été financés :
 Après correction, le montant des dépenses d’intervention relevant de l’action 01 est de 4 395 028 € en AE et de 3 498 492 € en CP. Comme indiqué précédemment, la distinction entre titre 3 ou titre 6 des dépenses relatives aux études n’est pas possible au stade de la budgétisation, la répartition évolue au cours de la gestion.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 185 -->
 
 ##### 1. - Les observatoires locaux de l’accidentologie routière : 136 522 € en AE et 124 197 € en CP
 
@@ -6987,7 +6815,6 @@ La principale dépense est relative à la convention conclue entre le Cerema et 
 Cette convention nationale s’accompagne de conventions régionales signées entre les observatoires locaux et le Cerema. Par le biais de ces conventions, le Cerema apporte son appui technique dans le cadre de réalisation d’études locales ou de formation au système d’information des accidents.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 4. Fonds spécial innovation : 156 000 € en AE et 278 927 € en CP
 
@@ -7013,7 +6840,6 @@ Les données ci-dessus ne tiennent pas compte des erreurs d’imputation comptab
 Après correction de ces éléments, le montant des dépenses relevant de l’action 01 est de 33 411 720 € en AE et de 26 359 983 € en CP.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 187 -->
 
 <!-- tableau id=p187-t157 pages=187 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7050,7 +6876,6 @@ Ces prises de parole ont été enrichies par la mise en place de plusieurs fils 
 Enfin, la délégation s’appuie sur une plateforme de gestion de données publicitaires « Data Management Plateforme », constituée afin de pouvoir mieux toucher les personnes en fonction de leurs centres d’intérêt.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLR – RAP – Budget général / Budget annexe -->
 
 La consommation 2023 en AE supérieures aux CP s’explique par l’engagement de deux marchés importants : le conseil stratégique pour la communication digitale et le conseil stratégique « Data Management ».
 
@@ -7077,7 +6902,6 @@ La consommation 2023 en AE supérieures aux CP s’explique par l’engagement d
 - Une campagne radio d’été à l’occasion des voyages en voiture sur la vitesse, l’alcool, la fatigue, à partir d’une réécriture de la chanson de Michel Fugain, « Sur l’autoroute des vacances. ».
 
 <!-- p. 189 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 189 -->
 
 - Partenariat avec Épicurieux (Jamy Gourmaud) : une campagne en fil rouge, l’objectif est de bénéficier d’une visibilité annuelle au sein de l’écosystème Épicurieux (chaîne Youtube, Tik Tok, Facebook, Instagram) incarné par le célèbre animateur TV pour faire de la prévention autour de la sécurité routière. Une prise de parole rythmée par une collection de contenus ludiques qui sensibilise le grand public sur les comportements à adopter au volant.
 
@@ -7110,7 +6934,6 @@ Les autres dépenses liées à la communication nationale correspondent aux opé
 - routage dans les départements ;
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLR – RAP – Budget général / Budget annexe -->
 
 - études ou sondages en appui des actions de communication.
 
@@ -7135,7 +6958,6 @@ La présence des stands de la Sécurité routière aux couleurs de l’opératio
 Cette activité porte également l’acquisition de kits de dépistage de stupéfiants pour les contrôles routiers des forces de l’ordre. Cet effort s’est poursuivi en 2023 avec l’achat de 390 000 kits salivaires de dépistages de stupéfiants et de 70 000 kits de prélèvement pour la confirmation de la présence de stupéfiants pour un montant de 2,2 M€ en AE=CP. Ces acquisitions sont destinées à permettre que le dépistage des stupéfiants devienne un dépistage de masse à l’instar du dépistage de l’alcoolémie.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 191 -->
 
 ##### - Signalisation : 10 127 € en AE et 23 001 € en CP
 
@@ -7168,7 +6990,6 @@ Les 19 associations soutenues ont proposé en 2023 des actions en direction de n
 La DSR continue ainsi à soutenir le tissu associatif qui est, localement, un relais fort de la politique de sécurité routière. Au-delà du soutien financier, les services de la DSR partagent avec les associations nationales leur connaissance du terrain et œuvrent pour le renforcement des partenariats locaux.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -7190,7 +7011,6 @@ Les données ci-dessus ne tiennent pas compte des erreurs d’imputation comptab
 Après correction de ces éléments et hors AENE, le montant des dépenses relevant de l’action 03 est de 23 687 128 € en AE et de 22 265 977 € en CP.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 193 -->
 
 <!-- tableau id=p193-t157 pages=193 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7234,7 +7054,6 @@ Ces dépenses couvrent :
 Ces dépenses liées aux dernières épreuves des mentions du BEPECASER se sont déroulées fin 2020. Ils couvrent les frais d’organisation des épreuves d’admission et d’admissibilité du brevet pour l’exercice de la profession d’enseignant de la conduite automobile et de la sécurité routière (BEPECASER), le principal poste étant les frais de déplacement des examinateurs. Les dépenses effectuées sur 2023 sont les restes à payer.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLR – RAP – Budget général / Budget annexe -->
 
 - Organisation des commissions médicales : 96 760 € en AE et 102 258 € en CP Ces crédits permettent de financer les coûts de fonctionnement liés à l’organisation des visites médicales d’aptitude à la conduite des personnes handicapées dans le cadre des commissions médicales situées dans les préfectures, ainsi que les honoraires des médecins de ville agréés pour contrôler l’aptitude à la conduite des personnes handicapées hors commission médicale.
 
@@ -7263,7 +7082,6 @@ Ce budget a été consacré au financement des dépenses récurrentes liées à 
 Les dépenses correspondent à des dépenses d’équipements informatiques (acquisition de PC portables dits « NOEMI » permettant le télétravail), des dépenses d’accompagnement à la mise en conformité RGPD et des dépenses de maintenance et de développement de systèmes d’information.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 195 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -7298,7 +7116,6 @@ Dans le cadre de la sécurisation des centres d’examen du permis de conduire, 
 A l’issue de l’exercice 2023, les dépenses d’intervention destinées au financement du dispositif du « Permis à un euro par jour » se sont élevées à 3 516 321 € en AE et en CP pour 46 017 prêts octroyés. Si le volume de prêt est en baisse, en revanche leur coût unitaire continue de progresser en 2023, le coût moyen par dossier s’élève à 76,41 € contre 29,62 € pour 2022. En effet, les taux OAT qui servent de référence pour la prise en charge des intérêts par l’État se sont élevés en moyenne à 2 % sur la période de juillet 2022 à fin juin 2023, contre -0,48 % sur la période précédente.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -7309,7 +7126,6 @@ Le montant des dépenses destinées à la rénovation et à la construction des 
 Les centres concernés par les dépenses présentées ci-dessus figurent dans le tableau ci-après :
 
 <!-- p. 197 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 197 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7351,7 +7167,6 @@ Toutes ces subventions sont imputées sur l’action 1 du programme « observati
 # PROGRAMME 161 : Sécurité civile
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7372,7 +7187,6 @@ L’activité opérationnelle 2023 a été marquée, comme chaque année, par un
 S’agissant des inondations dans le Nord de la France, un épisode pluvieux particulièrement intense survenu le 6 novembre a provoqué des crues majeures sur les départements du Pas-de-Calais et du Nord entraînant le débordement de nombreux cours d’eau. Cet événement a généré de nombreuses inondations dans plusieurs villes et villages. Cet épisode météorologique qui s’est répété au début de l’année 2024, a affecté économiquement des entreprises, des exploitations agricoles et nécessité l’évacuation d’environ 1 600 personnes. Cette crise a nécessité une très forte mobilisation durant plusieurs semaines des moyens de pompage de la DGSCGC, de ses unités militaires et de colonnes de renfort de sapeurs-pompiers professionnels et volontaires, mais également l’aide de pays européens tels que les Pays-Bas, la République Tchèque et la Slovaquie.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 201 -->
 
 ##### La préparation des JOP et la mise en situation de la coupe du monde de rugby En 2023 la sécurité civile a été au cœur de la préparation des grands événements sportifs.
 
@@ -7389,7 +7203,6 @@ En ce qui concerne la LOPMI, la mesure emblématique relative au renouvellement 
 D’autres mesures ont été réalisées ou ont connu un début d’exécution conformément à la programmation des crédits que ce soit au titre des moyens nationaux (acquisitions de moyens NRBCE, du déminage, des unités militaires) ou au profit du monde des sapeurs-pompiers à travers la revalorisation de la nouvelle prestation de fidélisation et de reconnaissance des sapeurs-pompiers volontaires, du financement d’un bâtiment dédié à la formation au sein de l’École Nationale Supérieure des Sapeurs-Pompiers ou du financement du projet Nexsis porté par l’agence du numérique de la sécurité civile.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLR – RAP – Budget général / Budget annexe -->
 
 En ce qui concerne les annonces du Président de la République, des résultats particulièrement significatifs ont été obtenus concernant les mesures suivantes :
 
@@ -7412,7 +7225,6 @@ Sur le plan immobilier, outre le choix du site, un marché d’études de progra
 Au niveau européen et international, la France est le premier contributeur en termes de modules et d’experts mis à disposition notamment dans le cadre de la protection civile de l’Union. Au niveau bilatéral, une coopération soutenue et de qualité est entretenue avec les principaux États-membres de l’Union européenne ainsi qu’avec les pays du bassin méditerranéen. De nouvelles perspectives avec les États-Unis, le Canada, l’Australie, l’Indonésie ou les pays des Balkans sont en cours de développement.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 203 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -7437,7 +7249,6 @@ Au niveau européen et international, la France est le premier contributeur en t
 ##### INDICATEUR 4.1 : Taux de déploiement du système NEXSIS 18-112 au sein des SIS
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7489,7 +7300,6 @@ L’estimation de la superficie brulée en métropole sur l’année 2023 est de
 Le premier incendie d’ampleur est survenu dans les Pyrénées-Orientales (Banyuls-sur-Mer – 16 avril – 870 ha) et il s’agit du sinistre ayant parcouru la plus grande superficie en 2023. Au cours de l’été, l’incendie de Saint-André (Pyrénées-Orientales – 14 août – 404 ha) aura été le plus marquant de la campagne estivale de lutte. Nécessitant la mobilisation de 650 sapeurs-pompiers, 11 avions et 3 hélicoptères, il a partiellement détruit un camping, a touché une quarantaine d’habitations et a nécessité l’évacuation préventive de 3.000 personnes.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 205 -->
 
 Ce bilan partiel au regard de la situation météorologique conforte la pertinence de la stratégie nationale de lutte et notamment ses piliers principaux : l’anticipation, la détection précoce et la priorité à l’attaque des feux naissant.
 
@@ -7532,7 +7342,6 @@ L’acquisition de deux H145 supplémentaires en fin d’année 2023 porte la fl
 Les difficultés majeures de mise en œuvre du nouveau marché de MCO hélicoptères, qui ont largement impacté la disponibilité technique et les délais de régénération du potentiel de vol des appareils, lors de sa mise en œuvre, se sont aggravées de manière notable en 2023 et n’ont pas permis de remonter les taux de disponibilité.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -7579,7 +7388,6 @@ La disponibilité des DASH8, dont la flotte est portée à 8 appareils depuis la
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 207 -->
 
 Commentaires techniques
 
@@ -7641,7 +7449,6 @@ Nombre d’interventions des équipes prépositionnées dans les délais / Nombr
 Second sous-indicateur : Interventions sur objets suspects dans les délais des équipes non prépositionnées
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -7678,7 +7485,6 @@ Numérateur : nombre de SIS ayant déployé NexSIS 18-112
 Dénominateur : nombre total de SIS (pour information, 99)
 
 <!-- p. 209 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 209 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -7693,7 +7499,6 @@ Pour autant, l’ANSC met à disposition des SIS l’outil NexSIS 18-112 afin de
 [^1]: [1] Ce programme vise à une amélioration fonctionnelle, technologique et économique pour les services d’incendie et de secours choisissant de migrer sur ce nouveau dispositif.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7740,7 +7545,6 @@ Pour autant, l’ANSC met à disposition des SIS l’outil NexSIS 18-112 afin de
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 211 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7779,7 +7583,6 @@ Pour autant, l’ANSC met à disposition des SIS l’outil NexSIS 18-112 afin de
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p212-t222 pages=212 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7823,7 +7626,6 @@ Pour autant, l’ANSC met à disposition des SIS l’outil NexSIS 18-112 afin de
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 213 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7863,7 +7665,6 @@ Pour autant, l’ANSC met à disposition des SIS l’outil NexSIS 18-112 afin de
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p214-t136 pages=214 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -7911,7 +7712,6 @@ Pour autant, l’ANSC met à disposition des SIS l’outil NexSIS 18-112 afin de
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 215 -->
 
 <!-- tableau id=p215-t136 pages=215 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -7941,7 +7741,6 @@ Pour autant, l’ANSC met à disposition des SIS l’outil NexSIS 18-112 afin de
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7979,7 +7778,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 217 -->
 
 ## Justification au premier euro
 
@@ -8026,7 +7824,6 @@ Trois amendements ont été inscrits sur le hors-titre 2 :
 - 240 M€ en AE et 24 M€ en CP afin d’engager le renouvellement de la flotte d’avions amphibies bombardiers d’eau.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLR – RAP – Budget général / Budget annexe -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -8071,7 +7868,6 @@ S’agissant des crédits hors titre 2, les mouvements suivants ont modifié la 
 - +118 000 € en AE et en CP de transfert en provenance du P129 pour participer à des projets interministériels de sécurité.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 219 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -8115,7 +7911,6 @@ La réserve de précaution s’élevait à 0,5 % des crédits alloués en LFI, s
 La réserve de précaution s’élevait à 59 779 732 € en AE et 21 885 321 € en CP soit 5 % des crédits ouverts en LFI. Un surgel de 5 300 000 € en AE et en CP est intervenu en début de gestion. Un surgel supplémentaire de 11 955 946 € en AE et 4 377 064 € en CP a été appliqué en cours d’exercice. Soit un gel total de 77 035 678 € en AE et 31 562 385 € en CP. Ces crédits ont été entièrement dégelés en fin de gestion afin de poursuivre le plan d’investissement du programme.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLR – RAP – Budget général / Budget annexe -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -8157,7 +7952,6 @@ L’ ETPT annuel moyen est de 2 461,97 ETPT pour un plafond notifié de 2 467,29
 Des retraitements ont dû être réalisés sur toutes les catégories d’emplois à la fois pour tenir compte des écarts dus à des arrondis issus des outils budgétaires, des écarts dans la prise en compte des dates moyennes d’entrées-sorties pour le calcul de l’impact du schéma d’emplois, ainsi que les réaffectations des personnels contractuels dans les catégories adéquates. Les apprentis (46,25 ETPT en 2023) n’ont pas été comptabilisés.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 221 -->
 
 <!-- tableau id=p221-t165 pages=221 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -8201,7 +7995,6 @@ Le nombre de départs à la retraite sur l’ensemble du programme est égal à 
 S’agissant des primo recrutements, 446 personnels sont concernés, dont 360 personnels militaires, principalement au titre des recrutements des volontaires de l’armée de terre. Pour les personnels administratifs et techniques, ces recrutements correspondent aux entrées suite à la réussite d’un concours ou des recrutements de contractuels.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLR – RAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -8248,7 +8041,6 @@ La répartition par catégorie d’emplois au sein de chaque action est la suiva
 - l’action 11 « Prévention et gestion des crises » comprend 118 ETPT dont 17 personnels administratifs de catégorie A, 3 personnels administratifs de catégorie B, 3 personnels administratifs de catégorie C, 2 personnels techniques, 91 personnels militaires, 1 personnel de la catégorie « Hauts fonctionnaires, corps de conception et de direction et corps de commandement » de la police nationale et 1 personnel du corps d’encadrement et d’application de la police nationale ;
 
 <!-- p. 223 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 223 -->
 
 - l’action 12 « Préparation et interventions spécialisées des moyens nationaux » comprend 2 222 ETPT dont 29 personnels administratifs de catégorie A, 19 personnels administratifs de catégorie B, 18 personnels administratifs de catégorie C, 440 personnels techniques, 1 331 personnels militaires, 46 ouvriers d’État, 50 personnels de la catégorie « Hauts fonctionnaires, corps de conception et de direction et corps de commandement » de la police nationale et 289 personnels du corps d’encadrement et d’application de la police nationale ;
 
@@ -8293,7 +8085,6 @@ L’indicateur de gestion des ressources humaines (ratio gérants/gérés) figur
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLR – RAP – Budget général / Budget annexe -->
 
 Pour mémoire, les taux de cotisations et de contributions sociales appliqués en 2023 ont été les suivants :
 
@@ -8349,7 +8140,6 @@ En 2023, les mesures générales ont été exécutées :
 Le GVT positif indiciaire est estimé à 1,94 % en 2023, ce qui représente une progression de la masse salariale, hors CAS pensions, de 1,09 M€. Le GVT positif indiciaire correspond au différentiel de la masse indiciaire des effectifs présents sur deux années consécutives (2022 et 2023). Le GVT négatif (ou effet de noria) est estimé à -0,22 M€ soit 0,15 % de la masse salariale. Le GVT solde est donc de 0,87 M€ soit 0,60 % de la masse salariale.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 225 -->
 
 La ligne « Autres » de la rubrique « débasage de dépenses au profil atypique » du socle d’exécution 2023 (-4,55 M€) comprend :
 
@@ -8407,7 +8197,6 @@ En 2023, le programme 161 sécurité civile a consommé 1,3 M€ au titre de mes
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLR – RAP – Budget général / Budget annexe -->
 
 Le coût d’entrée des personnels administratifs de catégorie C, des militaires ou des personnels d’encadrement et d’application de la police nationale est supérieur au coût de sortie parce que les personnels entrants sont davantage expérimentés.
 
@@ -8440,7 +8229,6 @@ L’enveloppe catégorielle exécutée en 2023, représente pour les personnels 
 Les mesures concernant les personnels actifs de la police nationale sont présentées par la direction générale de la police nationale qui les conçoit et en pilote leur mise en œuvre. Les mesures exécutées s’élèvent à 32 903 € dont 30 253 € de mesures statutaires.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 227 -->
 
 Les mesures concernant les formations militaires de la sécurité civile (ForMiSC) sont présentées par le ministère des armées, qui les conçoit et en pilote la mise en œuvre. Pour 2023, un montant exécuté à hauteur de 965 426 € au titre de la mise en œuvre de la nouvelle politique de rémunération des personnels militaires.
 
@@ -8479,7 +8267,6 @@ Les indicateurs immobiliers sont regroupés dans le RAP du programme 216 « Cond
 Le ratio d’efficience bureautique figure dans le RAP du programme 216 « Conduite et pilotage des politiques de l’Intérieur ».
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLR – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -8524,7 +8311,6 @@ Sur la période 2019 à 2027 le coût du projet est réévalué à 216 M€[1]. 
 Après une période (2019-2022) d’initialisation et d’installation du projet (période perturbée par la crise sanitaire) et de réalisation des premiers développements de la solution NexSIS 18-112, l’exercice 2023 s’est révélé être un accélérateur tant dans les développements de fonctionnalités supplémentaires de l’outil que dans la préparation au déploiement. Ainsi, de nombreuses « Mise à l’Épreuve du Réelle » (MER) ont été réalisées au sein des SIS (plusieurs MER par mois au sein des SIS 77, 2A, 83 et 37), tant dans un cadre de tests de la chaîne de traitement de bout en bout sur des appels simulés, que sur la mise en œuvre opérationnelle de NexSIS en traitement de véritables communications d’urgence.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 229 -->
 
 La période 2024-2027 devrait être celle correspondant à l’évolution progressive de la version de NexSIS 18-112 en vérification de service régulier depuis décembre 2023 et à son déploiement dans la majorité des SIS.
 
@@ -8553,7 +8339,6 @@ Depuis le lancement de NexSIS18-112, de nombreux SIS ont renoncé à leur projet
 [^1]: [1] A l’appui des comptes de gestion des exercices antérieurs, en moyenne les dépenses relatives aux développements, préparation au déploiement, assistance diverse représentent 85 % des dépenses totales de l’agence.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLR – RAP – Budget général / Budget annexe -->
 
 A ce coût annuel au titre de la gestion des alertes viennent s’ajouter d’autres dépenses associées au renouvellement des serveurs de communication et d’autocommutateur téléphonique (4 M€ d’investissement par an, soit 0,6 M€ de FCTVA), ainsi que le besoin de disposer de salles équipées de sauvegarde (backup : 5 M€ d’investissement par an, soit 0,8 M€ de FCTVA).
 
@@ -8576,14 +8361,12 @@ La solution NexSIS 18-112 est conçue comme une plateforme qui offre un ensemble
 Au bénéfice de l’État La direction générale de la sécurité civile et de la gestion de crise (DGSCGC) assure notamment la coordination des acteurs de la sécurité civile sur le territoire. Dans le cadre de cette activité, la DGSCGC doit recueillir des informations utiles à l’activité des SIS et leurs actions afin d’en assurer au mieux le pilotage et le cas échéant déterminer l’allocation des moyens adaptés aux circonstances. Actuellement, les outils DGSCGC ne permettent pas un reporting optimal en temps réel des actions menées sur le terrain.
 
 <!-- p. 231 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 231 -->
 
 Aussi, par son caractère unifié garantissant une interopérabilité verticale de l’échelon local vers le niveau national, la solution NexSIS18-112 offre la possibilité d’améliorer le pilotage de la communauté des SIS. Il en découlera une facilité et une efficience dans la gestion du réseau par l’administration centrale, tant dans le pilotage opérationnel quotidien et en situation de crise, que dans le pilotage administratif de l’activité des SIS.
 
 À ce jour, le montant des économies apparaît difficilement quantifiable quant aux effets de l’amélioration du pilotage du réseau des SIS. Néanmoins, les marges de progression sont réelles.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p232-t171 pages=232 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8617,12 +8400,10 @@ Aussi, par son caractère unifié garantissant une interopérabilité verticale 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 233 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 233 -->
 
 La forte hausse des restes à payer constatée à l’issue de l’exercice 2023 s’explique par l’engagement du marché d’acquisition des hélicoptères en toute fin d’année, soit un engagement de 412 M€ qui sera couvert par l’échéancier de paiements qui court jusqu’en 2029.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -8646,7 +8427,6 @@ L’action n° 11 « Prévention et gestion de crises » comprend :
 - l’activité opérationnelle qui recouvre les dépenses de produit retardant, carburant des aéronefs et l’application du protocole Héphaïstos.
 
 <!-- p. 235 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 235 -->
 
 <!-- tableau id=p235-t152 pages=235 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8689,7 +8469,6 @@ Les dépenses relatives aux colonnes de renfort incluses dans ce titre sont éga
 Les AE et CP correspondent à des délégations aux préfectures pour le démontage de sirènes de l’ancien réseau national.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Exercice de gestion de crise (188 443 € en AE et 170 126 €CP)
 
@@ -8714,7 +8493,6 @@ Ces dépenses sont effectuées en application du contrat capacitaire interminist
 L’utilisation d’additifs retardant dans le cadre de la lutte contre les feux de forêts et d’espaces naturels constitue un des piliers de la doctrine d’intervention des forces de la sécurité civile, notamment les moyens nationaux terrestres et aériens.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 237 -->
 
 En 2023, 9 avions bombardiers d’eau d’une capacité d’emport de 11 tonnes ainsi que 4 détachements d’intervention terrestres utilisant ces additifs ont été déployés et engagés au cours de la campagne nationale de lutte.
 
@@ -8753,7 +8531,6 @@ Ces dépenses sont effectuées en application du contrat capacitaire interminist
 Les crédits inscrits majoritairement sur le Titre 5 dans la prévision initiale ont été in fine exécutés en fonction de la nature de la dépense. L’essentiel des équipements a ainsi été acquis sur le titre 3 (présenté ci-avant) et une partie a par ailleurs été soutenue sous forme de financement versés aux SDIS (imputés sur le titre 6, ci-après)
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLR – RAP – Budget général / Budget annexe -->
 
 ##### SAIP investissement (-120 € en AE et 55 826 en CP)
 
@@ -8784,7 +8561,6 @@ Ces dépenses, réalisées dans le cadre du Contrat Capacitaire Interministérie
 Immédiatement après une catastrophe d’une ampleur considérable, afin de répondre rapidement aux besoins des sinistrés, l’État dispose, au titre de la solidarité nationale, de crédits de secours d’extrême urgence pour aider financièrement les victimes d’un accident ou d’une catastrophe à faire face à leurs besoins immédiats. Il s’agit d’une aide forfaitaire dont l’attribution est arrêtée par le préfet de département en vue de permettre aux sinistrés de réaliser des dépenses de première nécessité (hôtel, nourriture, habillement...).
 
 <!-- p. 239 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 239 -->
 
 Ces crédits ont été mobilisés en 2023 pour aider des sinistrés de tornades qui ont endommagé plusieurs dizaines d’habitations dans le secteur de Bihucourt dans le Pas-de-Calais fin octobre 2023.
 
@@ -8815,7 +8591,6 @@ En complément de son action opérationnelle, l’État participe financièremen
 - le développement des systèmes d’information géographique.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p240-t167 pages=240 -->
 - **Titre** : ACTION 12 – Préparation et interventions spécialisées des moyens nationaux
@@ -8835,7 +8610,6 @@ En 2023, les priorités s’inscrivent dans la continuité des années précéde
 - La sous-action 2 « Préparation et intervention des moyens nationaux terrestres » correspond à l’ensemble du spectre des missions des formations militaires de la sécurité civile (FORMISC). Elle regroupe les crédits nécessaires au maintien en condition opérationnelle des trois unités (Nogent-le-Rotrou, Corte et Brignoles) et de leur état-major, à l’entretien et à l’acquisition des véhicules et matériels (renouvellement annuel du parc) et au maintien d’une capacité de projection de 262 militaires en trois heures et jusqu’à 600 militaires en 72 heures, pour intervenir en métropole, outre-mer et à l’international. Les missions confiées peuvent résulter de catastrophes naturelles, technologiques, NRBC, de crises sanitaires, d’un besoin d’assistance aux populations et prendre diverses formes de participation à la gestion de crises en France ou à l’étranger. À titre d’illustration, l’année 2023 a été marquée entre autres par les missions de production d’eau potable à Mayotte, de sécurisation NRBC dans le cadre de la coupe du monde de rugby, de missions d’assistance aux populations en Italie suite aux inondations et en France suite à la tempête Ciaran, de missions de lutte contre les feux de forêts en France mais aussi à l’étranger (Chili, Canada), de mission de sauvetage-déblaiement suite au tremblement de terre en Turquie, de déploiement de l’hôpital de campagne ESCRIM en Turquie et en Libye. Ces moyens nationaux assurent également l’armement de 17 modules d’interventions sur les 20 modules français proposés dans le cadre du mécanisme de protection civile de l’Union et régulièrement certifiés par les instances européennes. L’augmentation du rythme du renouvellement et de l’adaptation des moyens matériels des FORMISC et de la réserve nationale, doit permettre de conserver leur niveau d’efficacité dans un contexte d’élargissement de leur champ de première intervention lié à la récurrence d’évènements de grande ampleur, notamment climatiques, au niveau national et international. Une première annuité de la LOPMI et un effort budgétaire en vue de la création d’une 4e UIISC sur la période 2023-2027 ont permis de procéder au recrutement de 73 ETP supplémentaires et de réaliser les premières commandes de matériel.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 241 -->
 
 - La sous-action 3 « Préparation et intervention des moyens nationaux aériens – Hélicoptères » regroupe les crédits nécessaires à l’activité de secours à la personne par hélicoptère en milieux difficiles (littoral, montagne…). Les dépenses réalisées permettent d’assurer le soutien, la préparation et la formation des équipages ainsi que la maintenance de premier et deuxième niveaux des appareils. En plus de la maintenance courante et périodique, toutes les 800 heures de vol, ces hélicoptères sont soumis à une visite technique lourde au centre de maintenance du groupement d’hélicoptères de la sécurité civile (GHSC) situé à Nîmes. Avec 33 EC145 suite à la perte d’un hélicoptère par accident en septembre 2021, et des carences dans l’exécution du marché de soutien des EC145 débuté en février 2021, la DGSCGC a connu des limites opérationnelles en actant des mises en veille technique de bases tout au long de l’année et l’appui des forces aériennes de gendarmerie pour effectuer par subsidiarité certaines missions sur deux bases au mois d’août. Le programme 363 « Plan de relance » a permis de programmer l’achat de quatre nouveaux hélicoptères H145 plus performants que l’actuel EC145-C2. Les deux premiers appareils ont été livrés en fin d’année 2021, pour une prise d’alerte opérationnelle en juillet 2022. Les deux derniers ont été livrés en décembre 2022. L’arrivée des H145 permet au GHSC d’affiner le cahier des charges du remplacement de la flotte hélicoptères. Un marché d’acquisition de 36 nouveaux H145 neufs a été notifié en décembre 2023 par la DGA. Parallèlement, la DGSCGC a procédé à la location d’hélicoptères lourds dans le cadre de la lutte contre les feux de forêt, appareils complémentaires à la flotte d’avions.
 
@@ -8844,7 +8618,6 @@ En 2023, les priorités s’inscrivent dans la continuité des années précéde
 - La sous-action 5 « Préparation et Intervention des moyens nationaux de soutien » regroupe les crédits nécessaires à l’activité des établissements de soutien opérationnel et logistique (ESOL) de Méry-sur-Oise et de Marseille : mise en œuvre des flux logistiques de matériels commandés par la DGSCGC à destination des services opérationnels, maintien en condition opérationnelle des véhicules des moyens nationaux et des matériels de la réserve nationale (RN), mise en œuvre des matériels de la RN en intervention. Outil essentiel concourant à une capacité de soutien et d’intervention nationale, les ESOL permettent ainsi, en complément des autres moyens nationaux, d’apporter une réponse adaptée lors du déroulement de crises. Cette sous-action comprend également les dépenses relatives à l’immobilier des moyens nationaux ainsi que les dépenses d’équipement de la réserve nationale et de l’ESCRIM.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p242-t157 pages=242 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8890,7 +8663,6 @@ Il s’agit presque intégralement du remboursement de l’ensemble des sommes d
 Ces crédits sont utilisés pour les travaux préventifs et curatifs, les mises aux normes réglementaires, avec comme objectifs de fond, la sécurité des personnels et l’entretien du patrimoine, l’adaptation des bâtiments aux nouvelles normes environnementales et aux solutions permettant de limiter la consommation d’énergie. Ces dépenses sont connexes aux investissements immobiliers pour les sites des moyens nationaux.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 243 -->
 
 ##### ESCRIM fonctionnement (462 381 € en AE et 240 249 € en CP)
 
@@ -8917,7 +8689,6 @@ Pour le GMNT, Les dépenses d’habillement ont permis la mise à niveau des sto
 Ces dépenses de titre 3 sont connexes aux investissements immobiliers pour les sites des moyens nationaux.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Interventions UIISC (285 271 € en AE et 180 100 € en CP)
 
@@ -8952,7 +8723,6 @@ Les crédits ont permis l’élimination de 472 tonnes de restes explosifs de gu
 Il s’agit des dépenses d’entretien, de réparation et de renouvellement des produits et matériels consommables mis à disposition des populations à risques. Une partie de la ressource est consacrée à la modernisation des conditions d’entreposage des matériels, en métropole dans les ESOLs et outre-mer. En 2023, les achats réalisés ont permis de renouveler les matériels utilisés en 2022 lors des feux de forêts de Gironde. En plus du renouvellement habituel en kits de couchage d’urgence et matériels de campement, la réserve nationale a remplacé les matériels NRBC périmés (combinaisons, cartouches).
 
 <!-- p. 245 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 245 -->
 
 ##### Taxes aéronautiques (1 072 900 € en AE et 1 074 704 € en CP)
 
@@ -8993,7 +8763,6 @@ Immobilier des sites délocalisés des moyens nationaux (2 201 033 € en AE et 
 - permettre la construction de nouveaux bâtiments ou la rénovation d’existants, sur les sites de la DGSCGC.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLR – RAP – Budget général / Budget annexe -->
 
 Ces crédits ont été plus particulièrement consacrés aux chantiers suivants durant l’année 2023 :
 
@@ -9026,7 +8795,6 @@ Les dépenses en investissement de la réserve nationale ont été destinées à
 Les crédits engagés et mis en paiement correspondent à l’accompagnement financier des porteurs de projet labellisés «  Journée nationale de la résilience  » 2023 proposant des actions de communication et de sensibilisation auprès de la population. Fonctionnement courant des sites délocalisés des moyens nationaux (300 € en AE et en CP) – erreur d’imputation
 
 <!-- p. 247 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 247 -->
 
 <!-- tableau id=p247-t167 pages=247 -->
 - **Titre** : ACTION 13 – Soutien aux acteurs de la sécurité civile
@@ -9064,7 +8832,6 @@ L’action n° 13 " Soutien aux acteurs de la sécurité civile " correspond aux
 La veille sur les causes d’accident de la vie courante continue de constituer une préoccupation importante pour la DGSCGC qui multiplie les actions en la matière : recherche des causes et circonstances d’incendie, études statistiques sur les causes d’accidents de la vie courante, etc. Le ministère de l’Intérieur et des outre-mer contribue également au financement de l’école nationale supérieure des officiers de sapeurs-pompiers (ENSOSP) aux côtés du centre national de la fonction publique territoriale (CNFPT) et des SIS. Il finance également le régime d’indemnisation des sapeurs-pompiers volontaires (RISP), géré par la caisse des dépôts et consignations, qui vise à indemniser l’invalidité permanente et le décès en service des sapeurs-pompiers volontaires et participe, avec les SIS, au financement de la nouvelle prestation de fidélisation et de reconnaissance (NPFR), qui est la prestation de fin de service des mêmes sapeurs-pompiers volontaires.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p248-t157 pages=248 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9108,7 +8875,6 @@ Cette ligne budgétaire est destinée au financement des dépenses liées au fon
 - un abonnement avec AFNOR sur un an au serveur COBAZ - interface en ligne permettant la compréhension des normes et textes réglementaires.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 249 -->
 
 De plus, des dépenses liées à des organisations logistiques de réunions ou séminaires, commandes d’ouvrages sont comptabilisées sur cette ligne budgétaire.
 
@@ -9143,7 +8909,6 @@ La brigade de sapeurs-pompiers de Paris est une unité militaire de l’armée d
 L’État participe, sur le fondement de l’article L.2512-19, aux dépenses de fonctionnement de la BSPP, y compris les dépenses d’investissement notamment des dépenses liées à l’entretien, la réparation, le loyer de casernement dans la double limite des dotations inscrites au budget de l’État et aux paiements effectués par la préfecture de police au cours de l’exercice considéré. Cette participation, imputée au budget de la DGSCGC, est égale à 25 % des dépenses inscrites au budget spécial de la préfecture de police à savoir un montant de 104 893 372 € pour l’année 2023.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLR – RAP – Budget général / Budget annexe -->
 
 En application des dispositions de l’article D. 3421-2 du CGCT, trois acomptes représentant 30 % de la contribution prévisionnelle de l’État ont été versés au cours de l’exercice auxquels s’ajoute le solde de l’année n-1. Le montant de chaque acompte a été fixé à 31 468 012 € (versé en février, mai et octobre 2023) et le solde 2022 à 9 382 138,58 € (versé en août 2023) pour un montant total de 103 786 175 €.
 
@@ -9166,7 +8931,6 @@ En 2023, ce financement était de 50 % des sommes dues à ce régime et s’est 
 Le coût de la participation au financement du fonctionnement du CNR114 est, en application de l’arrêté du 1er février 2010, fonction du nombre d’appels reçus par le CNR 114 à destination du 18/112. Les modalités de la contribution du P161 sont désormais fixées par convention en date du 23 novembre 2020 pour une durée de trois ans (2021,2022 et 2023). En 2023, 7 458 demandes ont été relayées (7 707 en 2022) à un service d’urgence sur un total de 20 707 sollicitations. Pour la sécurité civile, 933 demandes ont été transmises aux sapeurs-pompiers soit environ 13 % des appels du CNR114 (11 % en 2022). La contribution 2022, d’un montant de 425 109 €, a été versée en 2023.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 251 -->
 
 ##### Subvention de l’État au budget de fonctionnement de l’ENSOSP (3 362 233 € en AE et en CP)
 
@@ -9208,7 +8972,6 @@ L’action n° 14 « Soutien à la politique de sécurité civile » comprend le
 L’action n° 14 supporte également la veille des événements de sécurité civile et la mobilisation des chaînes opérationnelles appropriées en cas de crise, de par l’activité du centre opérationnel de gestion interministérielle des crises (COGIC), du centre de crise Beauvau et de la cellule interministérielle de crise (CIC) lorsque celle-ci est activée mais également de la cellule interministérielle d’information du public et d’aide aux victimes (cellule Infopublic).
 
 <!-- p. 252 -->
-<!-- entete-page: 252 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p252-t157 pages=252 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9254,7 +9017,6 @@ L’exécution constatée renvoie aux dépenses courantes des services de la DGS
 - les frais de péage.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 253 -->
 
 Le niveau d’exécution rejoint la prévision LFI (2,7 M€).
 
@@ -9279,7 +9041,6 @@ Il s’agit de l’acquisition de matériel informatique.
 Il s’agit de subventions accordées à divers organismes et instances, notamment dans le cadre de la coopération européenne. L’exercice 2023 a connu de faibles engagements.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -9318,7 +9079,6 @@ Le fait qu’une dotation en fonds propres (DFP) apparaisse dans ce tableau à d
 Le programme 161 participe par ailleurs aux dépenses d’organismes partenaires en lien avec les missions de sécurité civile et de gestion des crises.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 255 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -9356,7 +9116,6 @@ Le programme 161 participe par ailleurs aux dépenses d’organismes partenaires
 À fin 2023, l’agence n’a pas atteint son plafond d’emplois (10 ETPT contre 14 ETPT programmés). Cette sous-consommation se justifie par l’effet du départ d’agents partiellement compensé au cours de l’année engendrant de la vacance. Toutefois les effectifs sont presque stables par rapport à la situation de l’exercice précédent (10,45 ETPT) et le SE réalisé n’est que de +1 ETP.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -9377,7 +9136,6 @@ Dans la continuité des travaux débutés en fin d’exercice 2022, l’ANSC a a
 En lien avec les autorités ministérielles (DTNUM, SHFD) et interministérielle (ANSSI), l’agence mène l’ensemble de ses travaux selon les process de sécurisation en vigueur, notamment à l’occasion de l’homologations de sécurité de NexSIS 18-112 et de SECOURIR obtenues au cours de l’exercice 2023.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 257 -->
 
 D’un point de vue budgétaire, l’ANSC s’est concentrée sur ses actions de communication auprès des SIS en vue de maintenir la mobilisation de l’écosystème des services d’incendie et de secours et de fiabiliser ses ressources : démonstration du fonctionnement de la solution NexSIS 18-112 à la communauté de la sécurité civile (personnels informaticiens des SIS, Présidents de CASDIS et directeurs des SI, notamment lors du congrès de la Fédération nationale des sapeurs-pompiers de France en septembre 2023. Le montant de collecte des fonds issus des SIS (supérieur aux prévisions initiales) témoigne encore en cette année 2023 de la confiance de ces derniers en la solution NexSIS 18-112. Enfin, l’ANSC a également assuré le fonctionnement opérationnel et la poursuite du déploiement du service AML de géolocalisation des communications d’urgence depuis les smartphones auprès de nouveaux SAMU. L’agence a élargi son offre de services AML au bénéfice des éditeurs en charge du numéro de secours « 191 » (évènements aéronautiques). Les travaux en vue de faire bénéficier la technologie AML aux utilisateurs d’iPhone dans les départements d’Outre-Mer ont également repris.
 
@@ -9408,7 +9166,6 @@ Le fait qu’une dotation en fonds propres (DFP) apparaisse dans ce tableau à d
 [^1]: [1] Ce programme vise à une amélioration fonctionnelle, technologique et économique pour les services d’incendie et de secours choisissant de migrer sur ce nouveau dispositif.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -9455,7 +9212,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 Cette capacité d’autofinancement vient compléter les recettes d’investissement (13,6 M€) afin de disposer d’un montant total de ressources à 17,2 M€ (en forte augmentation de 6 M€ expliquée par la subvention d’un montant équivalent émanant du Fonds pour la Transformation de l’Action Publique – FTAP).
 
 <!-- p. 259 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 259 -->
 
 Ces ressources demeurent néanmoins insuffisantes pour financer l’ensemble des investissements de l’agence (20,5 M€), justifiant ainsi une diminution du fonds de roulement à hauteur de la différence entre les ressources et les emplois (3,3 M€).
 
@@ -9511,7 +9267,6 @@ Le montant final de la trésorerie s’établit à 3,1 M€, soit un montant sup
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p260-t151 pages=260 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -9573,7 +9328,6 @@ Le montant final de la trésorerie s’établit à 3,1 M€, soit un montant sup
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 261 -->
 
 L’évolution à la baisse de la trésorerie (-4 M€) est expliquée par l’insuffisance des recettes perçues (23,9 M€) par rapport aux dépenses payées (28,1 M€).. Le tableau des équilibres financiers ci-dessous traduit ce financement du déficit budgétaire par le prélèvement sur la trésorerie [2]. Ce prélèvement était anticipé dès le BI 2024. En effet, le modèle de recettes de l’ANSC repose en partie sur la participation des SDIS à propos de laquelle il avait été fait le choix de la prudence au moment de la prévision. Si la ressource a finalement été supérieure aux attendus, la dépenses a augmenté à due concurrence pour permettre l’accélération des développements informatique et le prélèvement sur trésorerie anticipé en BI s’est réalisé en gestion.
 

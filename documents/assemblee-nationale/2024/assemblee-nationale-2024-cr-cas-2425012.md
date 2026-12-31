@@ -40,7 +40,6 @@ SESSION ORDINAIRE DE 2024-2025
 # Présidence de M. Frédéric Valletoux, président
 
 <!-- p. 2 -->
-<!-- entete-page: — 2 — -->
 
 La réunion commence vingt et une heures trente-cinq.
 
@@ -63,7 +62,6 @@ M. Jérôme Guedj (SOC). Les amendements consacrés au tabac, à l’alcool, aux
 Cette commission peut faire œuvre utile en sortant de la logique à courte vue, légitime à certains égards, de la défense d’un secteur – de fait, nous avons tous reçu de nombreuses sollicitations en ce sens. L’année dernière, notre collègue Cyrille Isaac-Sibille avait, dans le cadre du Printemps social de l’évaluation, passé en revue l’ensemble des questions liées à la fiscalité comportementale. Notre commission avait alors jugé important d’avancer dans ce domaine et nombre des amendements ici présentés sont la conséquence du rapport présenté par notre collègue au titre de la Mission d’évaluation et de contrôle des lois de financement de la sécurité sociale (Mecss). Soyons audacieux aussi pour les recettes de la sécurité sociale, même si ce n’est pas la principale porte d’entrée.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 M. le président Frédéric Valletoux. Vous avez souligné à juste titre que la plupart des amendements déposés sont sous-tendus par des motivations de santé publique et que nous devons faire le lien entre la consommation de certains produits et le développement de certaines pathologies.
 
@@ -82,7 +80,6 @@ Il en découle une action sur le marché, qui ne peut pas être seulement une ac
 M. Pierre Marle (HOR). Je me contenterai d’un témoignage : dans ma circonscription est implantée une usine Coca-Cola qui produira prochainement du whisky-coca en boîte, qui atteindra tous types de consommateurs. Cela pose question.
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 M. Sébastien Peytavie (EcoS). Les méthodes employées pour camoufler l’alcool et pour attirer les consommateurs avec un packaging trompeur, comme c’est le cas par exemple avec les premix, pose problème. La taxation proposée permet de décourager les industriels, tout en préservant les brasseries artisanales. C’est une vraie question de santé publique.
 
@@ -105,7 +102,6 @@ M. le rapporteur général. Il était important de nous dire que nous voulons fa
 On ne peut pas mener toutes les batailles en même temps et je favoriserai plutôt les amendements portant sur le tabac et la consommation de sucre.
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 Parmi divers travaux évoquant cette question, le rapport Bozio-Wasmer présente les pentes qu’il faudrait suivre en termes de fiscalisation pour atteindre un niveau de prix dissuasif en termes de consommation d’alcool. 10 % des 18-75 ans consomment environ 58 % de l’alcool et des solutions alternatives pourraient être appliquées, avec un prix minimum de vente par unité d’alcool pur. Cette solution, préconisée par des rapports de l’Organisation mondiale de la santé (OMS), en 2010, ainsi que par la Cour des comptes, permettrait de fixer un prix minimum de 0,50 euro pour 10 grammes d’alcool pur. Elle a été appliquée par certains pays, comme l’Écosse, l’Australie, le pays de Galles et l’Irlande. Cependant, ce dispositif majorerait considérablement le coût de l’alcool. Au demeurant, cette mesure de droit commercial ne relève pas directement, comme telle, du champ du PLFSS.
 
@@ -130,7 +126,6 @@ La taxe proposée, qui est en quelque sorte le pendant de la taxe sur les boisso
 M. Jérôme Guedj (SOC). Les sucres ajoutés dans les produits alimentaires transformés sont un scandale majeur de santé publique. Nous devons prendre à bras-le-corps la dépendance organisée aux sucres ajoutés, qui tient tant à des raisons économiques qu’au marketing. Un travail parlementaire a été réalisé sur ce point, en particulier par la députée Michèle Crouzet en 2018 et par notre collègue Cyrille Isaac-Sibille, ainsi que par tous ceux qui, luttant contre le diabète ou les maladies nutritionnelles, estiment qu’il faut en finir avec ce fléau.
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 Il faudra peut-être tenir compte de problèmes spécifiques – j’ai ainsi été alerté par les boulangers et les pâtissiers, qui pourraient être concernés par l’application de la mesure proposée par cet amendement, alors que ce n’est pas son intention – mais nous pourrions néanmoins envoyer un signal fort au Gouvernement en votant ces amendements.
 
@@ -147,7 +142,6 @@ M. le rapporteur général. La plupart de vos amendements sont assez proches dan
 La proposition n° 13 est de fixer des normes nutritionnelles obligatoires par voie réglementaire, afin de pouvoir imposer des plafonds pour les teneurs en sucre, sel et matières grasses dans certaines catégories d’aliments. La proposition n° 15 est d’interdire la publicité pour les aliments de faible qualité nutritionnelle ciblant les enfants et adolescents. Quant à la proposition n° 16, elle est de promouvoir un nutri-score obligatoire à l’échelle européenne.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 Rappelons que la moitié des publicités alimentaires vues par les enfants concernent des produits classés D ou E selon le nutri-score.
 
@@ -168,7 +162,6 @@ Toutefois, la taxation ne réglera pas le problème, car elle sera entièrement 
 Mme Joëlle Mélin (RN). Le nutri-score n’est peut-être pas un indicateur intéressant. Un autre indicateur a été élaboré par l’Institut technique de l’agriculture biologique, émanation de l’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (Inrae) : le planet-score, qui prend en compte non seulement la composition globale d’un produit, mais aussi chacun des produits qui le composent, ce qui permettrait de mieux faire apparaître la présence de sucre. Ce score fait également apparaître les aspects environnementaux – en particulier, s’il y a de la matière animale, l’alimentation de l’animal, le risque de pesticides et l’impact environnemental. Je ne sais pas pourquoi ce score, qui suscitait beaucoup d’intérêt voilà trois ans de la part du ministère, n’a pas vu le jour, mais il me semblerait important d’en reparler pour ne pas imposer le nutri-score, qui ne suffit pas. On sait que le sucre est sucré et que le beurre est gras !
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 M. Elie Califer (SOC). Les produits à destination des outre-mer subissent un surajout de sucre à des fins de conservation, avec des conséquences en matière de santé publique. Le diabète signifie souvent l’amputation. La « loi Lurel » vise bien à contrôler les niveaux de sucre dans les produits vendus outre-mer, mais elle n’est pas appliquée, faute de contrôles. Il ne s’agit donc pas seulement de taxation et de santé publique.
 
@@ -193,7 +186,6 @@ La taxation est une solution qui fonctionne, on le voit avec l’exemple de la G
 Mme Josiane Corneloup (DR). Le planet-score est un outil intéressant, car il permet aux consommateurs de mieux choisir en fonction de l’impact des produits en termes d’émissions de carbone et d’utilisation de ressources naturelles. Je rappelle que l’alimentation représente 22 % de l’empreinte carbone de la consommation totale en France.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 M. le rapporteur général. N’oublions pas que notre démarche est budgétaire : nous devons voter des taxes, à la fois pour trouver des recettes et pour modifier les habitudes de consommation afin d’assurer une meilleure qualité de vie. Ce que nous votons trouvera place dans le code de la sécurité sociale et pas dans le code du commerce, ce qui exclut des mesures telles que celles que nous avons évoquées sur l’alcool.
 
@@ -222,7 +214,6 @@ M. Sébastien Peytavie (EcoS). Depuis la dernière législature, nous travaillon
 La logique du principe pollueur-payeur doit être appliquée aux industriels qui ajoutent du sucre aux boissons qu’ils produisent. L’amendement AS1233 propose donc une taxe, inspirée des recommandations de l’OMS et de l’exemple du Royaume-Uni et du Mexique.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 Mme Émeline K/Bidi (GDR). L’amendement AS1086 vise, par une demande de rapport chiffrant et analysant les évolutions de consommation de sodas et de leur modification en teneur en sucre, à attirer l’attention sur une pratique des industriels qui, pour le même produit vendu dans l’Hexagone, ajoutent davantage de sucre lorsque celui-ci est vendu en outre-mer. Cette pratique a des effets dévastateurs et le taux de diabète atteint des records en outre-mer, notamment à La Réunion.
 
@@ -249,7 +240,6 @@ Amendements identiques AS1587 de M. Yannick Neuder et AS134 de M. Mickaël Boulo
 M. le rapporteur général. Mon amendement vise à rehausser les taux, tarifs et minima de perception, y compris en Corse, des cigares et cigarillos, cigarettes, tabacs à rouler, tabacs à chauffer, autres tabacs à fumer ou à inhaler, tabacs à priser et tabacs à mâcher. Plusieurs rapports et études montrent l’efficacité de l’outil fiscal pour dissuader la population, et particulièrement les plus jeunes, de consommer du tabac.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 Il prévoit une trajectoire plus forte en 2025, 2026 et 2027 que celle actuellement prévue par le code des impositions sur les biens et les services pour arriver à un prix de 16 euros pour un paquet de cigarettes au lieu de 13.
 
@@ -274,7 +264,6 @@ M. Arthur Delaporte (SOC). Nous avons chaque année le même débat, avec les m�
 M. Thibault Bazin (DR). En Lorraine, lorsque les frontières ont été fermées pendant l’épidémie de covid, l’activité des buralistes a soudainement augmenté de 40 %, pour diminuer d’autant après le déconfinement. Par ailleurs, on observe, notamment de la part des jeunes, un transfert vers d’autres produits parfois plus dangereux. L’innovation des produits assimilés au tabac, bien qu’ils s’en distinguent par leur apparence, pose de véritables défis. Nous devons aussi innover et nous adapter, comme nous l’avons fait par le passé.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 Le développement de la contrebande et les achats transfrontaliers concourent à l’élasticité prix. Aussi longtemps qu’il n’existera pas de fiscalité sur ces produits à l’échelle européenne, les difficultés persisteront dans les zones transfrontalières. Par ailleurs, le caractère marginal des achats transfrontaliers doit être mis en regard avec le nombre de régions transfrontalières en France : elles sont plus nombreuses que celles qui ne le sont pas ! Je voterai contre ces amendements.
 
@@ -293,7 +282,6 @@ M. Sébastien Peytavie (EcoS). Alors que l’obésité est de plus en plus répa
 En matière de marketing, les annonceurs ont accru leur pression sur les produits alimentaires riches en sucre, sel ou matières grasses, ainsi que sur les sodas. Ce faisant, ils participent aux changements de comportement alimentaire des plus jeunes et au développement de l’épidémie de surpoids et d’obésité, qui affectera profondément l’avenir du système de protection sociale.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 En l’absence de cadre réellement contraignant, l’amendement AS441, issu de propositions de la Ligue nationale contre le cancer, vise à soumettre la publicité pour ces produits au versement d’une contribution qui sera affectée à la branche maladie de la sécurité sociale.
 
@@ -316,7 +304,6 @@ M. Arthur Delaporte (SOC). Mes chers collègues, je vous invite à voter comme F
 Le Sénat a malheureusement supprimé, en commission, une disposition de la proposition de loi dont je suis coauteur, visant à imposer aux influenceurs l’utilisation du nutri-score – disposition pourtant votée par l’Assemblée nationale. Non seulement le nutri-score a un rôle informatif, mais il a aussi des effets sur les comportements de consommation. Or la promotion des produits sucrés à destination des plus jeunes se fait beaucoup par le biais des influenceurs. Adopter l’amendement AS241 permettrait de confirmer la volonté exprimée à plusieurs reprises par l’Assemblée.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 M. Thibault Bazin (DR). L’objectif ici consiste à réduire le nombre de personnes obèses. La taxe est-il le moyen le plus efficace d’influer sur la publicité ? Je ne le crois pas. Une approche beaucoup plus globale, reposant notamment sur l’éducation à l’alimentation, est nécessaire.
 
@@ -333,7 +320,6 @@ Alors que la France a été pionnière en ce domaine, grâce à Serge Hercberg, 
 M. Sébastien Peytavie (EcoS). Taxer la publicité, c’est insuffisant : nous devons avoir une vision d’ensemble. Sur des paquets de biscuits diététiques, le nutri-score est déjà médiocre alors qu’ils ne contiennent pas de sucres ajoutés : imaginez la quantité de sucre des produits qui ne l’affichent pas ! Compte tenu de l’épidémie d’obésité, dont nous constatons les conséquences dans d’autres pays, il est à la fois simple et essentiel d’adopter les amendements renforçant l’impact du nutri-score.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 Mme Joëlle Mélin (RN). Le nutri-score présente des défauts. Tout d’abord, il influence le comportement des consommateurs : il peut amener à acheter ou à ne pas acheter certains produits, comme M. Davi l’a très bien expliqué ; il agit également sur la culpabilité.
 
@@ -360,7 +346,6 @@ M. le président Frédéric Valletoux. Sa rédaction ne prévoyait pas l’affec
 La commission adopte l’amendement.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 Amendement AS175 de M. Thibault Bazin
 
@@ -385,7 +370,6 @@ Amendements AS905 de M. Benjamin Lucas-Lundy, amendements AS174 et AS173 de M. T
 M. Sébastien Peytavie (EcoS). L’amendement AS905 vise à augmenter les taux marginaux de la contribution due par les entreprises de vente en gros de spécialités pharmaceutiques et par les entreprises assurant l’exploitation d’une ou plusieurs spécialités pharmaceutiques. Cette mesure permet de financer notre système de sécurité sociale en augmentant les taux de la CVEG s’appliquant tout particulièrement aux entreprises qui rétrocèdent des marges importantes aux pharmacies sur certaines spécialités pharmaceutiques.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 Le prix des médicaments est bien souvent un frein majeur à l’accès aux soins et un facteur de dépenses pour l’assurance maladie. L’amendement que nous vous proposons doit permettre soit d’augmenter les recettes par le biais de la taxe définie à l’article L. 318-2 du code de la sécurité sociale, soit de diminuer les dépenses en remboursement par des prix raisonnables.
 
@@ -406,7 +390,6 @@ L’amendement AS173 étant retiré.
 La commission rejette l’amendement AS905 puis adopte l’amendement AS174.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 Amendements identiques AS728 de Mme Justine Gruet et AS1574 M. Frédéric Valletoux
 
@@ -433,7 +416,6 @@ Mon amendement vise à harmoniser la fiscalité sur l’alcool à rebours de cet
 Cette mesure aura un impact sur le prix des alcools les moins chers vendus en vrac, qui sont les plus consommés par les jeunes et par les consommateurs excessifs. Cette nouvelle rédaction de cette cotisation spécifique aux boissons alcooliques est équitable. Elle permettra d’abonder la branche maladie de la sécurité sociale tout en favorisant des comportements d’amélioration de la santé, comme cela a été constaté dans les pays européens ayant adopté une telle taxation, tel le pays de Galles.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 Contre l’avis du rapporteur général, la commission adopte les amendements identiques.
 
@@ -456,7 +438,6 @@ L’exemple des autres pays européens montre que, pour obtenir une dissuasion r
 M. Nicolas Turquois (Dem). Je suis le premier à lutter contre la consommation d’alcool, mais je me demande si chacun ici a conscience de ce que nous faisons. La filière viticole est dans une situation impossible. Les conditions météorologiques empêchent toute récolte, ce qui est une source de stress pour les exploitants. Des gens sont dans un état de tension n’ayant rien à voir avec ce que j’appellerai du syndicalisme de bas étage, et qui provoque une véritable souffrance. De surcroît, la consommation de vin s’écroule, ce qui est un vrai sujet de préoccupation.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 Je déplore le message que nous envoyons, même si nous y reviendrons en séance publique. En la matière, il faut être très prudent. Par ailleurs, boire un verre de vin – un seul – à table fait partie d’une certaine culture qui présente des intérêts et pas uniquement des inconvénients. Le message que nous avons envoyé est dramatique.
 
@@ -477,7 +458,6 @@ M. Hendrik Davi (EcoS). J’ai vécu pendant des années dans le Vaucluse ; je c
 La question est de savoir comment faire une politique de santé publique et comment réduire la consommation de produits dangereux. Il est inévitable que les viticulteurs en subissent les conséquences. Il va de soi qu’il faut les accompagner. La consommation de vin diminue, c’est un fait. Il faut accompagner l’arrachage des vignes, qui est dans certains cas un crève-cœur, et passer à d’autres productions.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 La baisse de la consommation de vin est culturelle ; il faut l’accompagner. On ne peut pas justifier l’insuffisance des politiques publiques de prévention par la nécessité de préserver la situation des viticulteurs. Cela ne peut pas fonctionner.
 
@@ -498,7 +478,6 @@ Ce que je tiens à rappeler, c’est que l’année 2024 a été catastrophique 
 Dans ces conditions, adopter, à vingt-trois heures trente, un amendement alourdissant la fiscalité de l’alcool, hors de tout projet construit, a un effet délétère, pour ne pas dire catastrophique. Il va de soi qu’il faut mener des politiques de santé publique de lutte contre la consommation d’alcool. Adopter à vingt-trois heures un amendement sorti de nulle part, dans le contexte d’une année climatique catastrophique, n’y contribue en rien.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 M. le rapporteur général. Au terme d’une longue journée de débats sur la prévention en santé, j’aimerais qu’on ne travestisse pas mes propos.
 
@@ -519,7 +498,6 @@ Nous essayons de construire des voies de passage aussi consensuelles que possibl
 Mme Ségolène Amiot (LFI-NFP). L’alcool reste de l’alcool, qu’il soit consommé occasionnellement ou en raison d’une addiction. On peut finir aux urgences en ayant bu trop de côtes-du-rhône. Il ne faut pas laisser croire que certaines boissons alcoolisées sont moins dangereuses que d’autres !
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 M. le président Frédéric Valletoux. Vous avez raison, de même que le rapporteur général. Ne nous égarons pas dans des débats qui nous empêcheraient de progresser dans l’examen du texte.
 
@@ -528,7 +506,6 @@ La commission rejette successivement les amendements.
 La réunion s’achève à zéro heure trois.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 # Présences en réunion
 

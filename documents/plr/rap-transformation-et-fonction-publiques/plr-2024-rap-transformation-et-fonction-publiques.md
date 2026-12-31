@@ -168,7 +168,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Transformation et fonction publiques
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -193,7 +192,6 @@ Le programme 368 « Conduite et pilotage de la transformation et de la fonction 
 La direction générale de l’administration de la fonction publique (DGAFP) a poursuivi la préparation de la réforme de la scolarité des IRA mise en œuvre à partir de 2025. Celle-ci se traduit par une augmentation du nombre d’élèves permettant de répondre au besoin démographique du corps et par l’ouverture d’un nouveau site à Nanterre dès 2025. Une part des crédits a également été consacrée à la formation continue des agents afin de favoriser le développement des politiques de professionnalisation selon une logique de « métiers ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 En parallèle, la DGAFP a piloté les travaux liés au déploiement de la protection sociale complémentaire pour l’ensemble des ministères à partir du 1er janvier 2026. La DGAFP a poursuivi le développement du site choisirleservicepublic.gouv.fr, qui permet aux trois versants de la fonction publique de publier les postes à pourvoir. Cette plateforme participe à l’attractivité de la fonction publique et à la modernisation du processus de recrutement.
 
@@ -214,12 +212,10 @@ Au cours de l’année 2024, la direction interministérielle du numérique (DIN
 Le programme a continué de soutenir le développement de services numériques publics comme la messagerie TCHAP. Le programme beta.gouv.fr de la DINUM a poursuivi le déploiement du fonds d’accélération des startups d’État et de territoires (FAST) avec pour objectif d’investir dans des projets apportant des solutions concrètes à des problèmes de politique publique, 16 d’entre eux ont été sélectionnés.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 Le gouvernement a renforcé les moyens pour améliorer l’accessibilité des démarches administratives. La DINUM a mis en place un guichet de financement pour soutenir les projets visant à améliorer l’accessibilité numérique et l’expérience utilisateur. En 2024, 20 projets ont été financés pour améliorer l’accessibilité des services en ligne, représentant un montant de 2,9 M€. Un accompagnement personnalisé par des experts a également été proposé aux ministères. La Direction interministérielle de la transformation publique (DITP) a également développé le réseau des espaces France Services, au travers notamment de campagnes de communication et d’une convention de financement avec l’Agence nationale de la cohésion des territoires (ANCT) pour les formations des conseillers. En 2024, la DITP a par ailleurs poursuivi la mise en œuvre du programme de transformation publique défini par le Gouvernement. L’attribution de l’enveloppe du Fonds de transformation de l’action publique (FTAP) a ainsi permis de mener à bien un nombre important de projets retenus sur la période 2018-2024. L’accélération du déploiement de la plateforme Services Publics+, l’accompagnement des administrations par les équipes d’experts et de consultants internes de la DITP pour réussir leurs transformations, ou encore la conduite de travaux sur la simplification des démarches et d’amélioration de la qualité de service pour les usagers ont été au cœur de l’action de la direction. L’année 2024 a été marquée par la montée en puissance de l’agence de conseil interne de l’État à travers le recrutement de 19 nouveaux consultants internes. La poursuite de la réinternalisation des compétences a été portée sur le volet de la masse salariale par le programme 368 « Conduite et pilotage de la transformation et de la fonction publique ».
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -269,7 +265,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -319,7 +314,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -395,14 +389,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 15 -->
 
 # PROGRAMME 348 : Performance et résilience des bâtiments de l'État et de ses opérateurs
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -433,7 +425,6 @@ Le programme 348 a progressivement, au cours des exercices budgétaires suivants
 Lancée dans le cadre du plan de sobriété énergétique du Gouvernement, la mesure Résilience II était destinée à concourir à ce que l’objectif de réduction de 10 % (par rapport aux niveaux de consommation enregistrés en 2019) de la consommation d’énergie sur l’ensemble du territoire national soit atteint en 2024 mais aussi à contribuer à une accélération de la sortie des énergies fossiles. Dans cette perspective, la direction de l’immobilier de l’État a retenu des projets de travaux à gains énergétiques rapides (via la mise en œuvre d’opérations telles que, par exemple, le remplacement d’équipements de chauffage, de travaux d’isolation, du changement de systèmes d’éclairage ou l’installation de panneaux photovoltaïques…) et a financé une prestation réalisée par une société d’État, l’agence de gestion de l’immobilier de l’État (AGILE) au profit des services demandeurs aux fins d’économies d’énergie. Au 31 décembre 2024, le montant cumulé d’engagements réalisés depuis le lancement de ces opérations dans le courant de l’année 2023 représentait 97 % du montant total des opérations retenues « Résilience II ». Pour accompagner l’évolution des nouveaux modes de travail et l’adaptation de l’immobilier public de bureau aux enjeux de transition numérique et environnementale, la direction de l’immobilier de l’État et la direction interministérielle de la transformation publique (DITP) ont lancé conjointement en 2022 un appel à projets « Nouveaux espaces de travail au sein des bâtiments de l’État, aménagement et accompagnement de la transformation publique » devant encourager et accélérer l’adaptation des locaux de bureau en les transformant en des espaces plus flexibles, plus durables et mieux adaptés. Ce sont ainsi 43 projets qui ont été sélectionnés en mars 2023 pour un total de 27 M€ d’opérations proposant la réalisation de travaux d’aménagement intérieurs innovants. L’appel à projets, précurseur, à l’échelle du P348, de nouvelles modalités de financement des projets, repose sur un co-financement assuré par la DIE et la DITP à hauteur de 75 % du montant total de chacun des projets retenus, le solde, soit 25 %, demeurant à la charge des programmes budgétaires métiers des porteurs de projet. Fin 2024, le montant total cumulé, depuis la publication des projets lauréats, des engagements effectués pour l’aménagement des nouveaux espaces de travail représentait 78 % du montant total devant être engagé à partir du P348. Des projets tels que le réaménagement des espaces de travail à Paris La Défense de la direction générale des infrastructures, des transports et des mobilités (DGITM) ou la réorganisation des locaux de la direction générale de l’armement (DGA) à Cannes font ainsi partie des projets qui ont été parachevés au cours de l’exercice 2024. L’année 2024 a par ailleurs été marquée par l’ouverture, sur le P348, d’un nouveau volet dont l’ambition est également de permettre l’atteinte des différents jalons posés par le gouvernement en faveur d’une transition écologique réussie à l’échelle nationale. Cette mesure de rénovation énergétique des bâtiments de l’État et de ses établissements publics et opérateurs, sur la période 2024 à 2027, a un objectif de réduction de la consommation énergétique du parc immobilier, et des émissions de gaz à effet de serre (GES) associés, cette réduction de la consommation énergétique devant également passer par l’optimisation des surfaces occupées au sein du parc immobilier de l’État.
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 Pour la mise œuvre de l’édition 2024 de cette mesure, un nouvel appel à projets « Transition écologique 2024 » a été lancé en vue de la sélection d’un éventail d’opérations immobilières allant de « simples » opérations proposant la mise en œuvre de travaux à gains énergétiques rapides à des opérations devant se traduire par des travaux de rénovation lourde. L’appel à projet a été complété par la sélection d’une liste d’études confiées aux pôles et missions régionales de la politique immobilière de l’État ainsi que de prise en charge des honoraires de l’AGILE pour des prestations d’exploitation-maintenance.
 
@@ -442,7 +433,6 @@ Le financement de cette mesure s’inscrit également dans un dispositif de co-f
 En dernier lieu, il convient de souligner que les crédits destinés à la rénovation du centre administratif départemental de Nanterre (Hauts-de-Seine) transitent par le programme pour faciliter la gestion de l’opération. Au 31 décembre 2024, les montants exécutés, correspondant à des études, demeurent marginaux.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -457,7 +447,6 @@ En dernier lieu, il convient de souligner que les crédits destinés à la réno
 ##### INDICATEUR 2.1 : Efficience énergétique - Coût du kwhep économisé
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -492,7 +481,6 @@ Les économies d’énergie attendues à la livraison de l’ensemble des projet
 2) des gains issus de la suppression de factures énergétiques, au titre de la libération de biens locatifs et domaniaux. Sur la base des remontées des porteurs de projets, les économies d’énergie prévues à l’issue de l’achèvement des projets sont estimées à 127 700 000 kilowatt-heure (kWh) d’énergie primaire à ce stade. Cet indicateur est en légère baisse par rapport à l’estimation de l’année précédente du fait du retrait des projets de rénovation des cités administratives de Melun, de Brest et de Tours (2023), lesquels ne peuvent donc plus contribuer à l’objectif d’économie d’énergie. La cible 2025 reprend la donnée 2024, le périmètre ne devant plus évoluer.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 Dans une moindre mesure, les variations de performance énergétique observables sur chacune des 36 opérations en cours, affectent les gains attendus, du fait des modifications qui peuvent leur être apportées.
 
@@ -521,7 +509,6 @@ Mode de calcul : Cet indicateur permet de mesurer et de suivre l'objectif de ré
 L’indicateur ne porte, à ce stade, que sur le plan pluriannuel de rénovation des cités administratives. Cet indicateur essentiel au regard des objectifs de la politique immobilière de l’État traduit les efforts de mutualisation et de densification des services, dans une logique de rationalisation des implantations immobilières de bureaux de l’État, ainsi que d’économies budgétaires. Il ne se prête pas à une mesure annuelle (d’où la qualification de "donnée non retenue" dans l’atteinte de la cible), mais à une estimation en début de programme (objectif retenu), actualisée en fonction de l’évolution des projets. L’objectif est de maintenir les gains prévisionnels estimés lors de l’élaboration des projets, car ceux-ci ont directement contribué à leur sélection. Le suivi de l’indicateur et du maintien des objectifs définis dans les dossiers présentés par les préfets est assuré, au cours de la mise en œuvre des projets, dans le cadre du dispositif mis en place par la DIE avec les porteurs de projets (échange de documents de suivi type, conformément à la circulaire du 13 mai 2019 relative à la mise en œuvre opérationnelle du programme 348 et au suivi de la performance des projets immobiliers de rénovation des cités administratives). Les résultats réels ne pourront être mesurés qu’après la mise en service effective des cités rénovées ou reconstruites. Les estimations sont toutefois actualisées en fonction des données de suivi régulièrement produites par les porteurs de projets. L’optimisation des surfaces occupées peut être réalisée notamment par la libération de bâtiments domaniaux ou locatifs, par l’augmentation de la surface utile brute des bâtiments existants, grâce à des aménagements de locaux ou par la reconstruction de certaines cités sur des emprises foncières nouvelles sans artificialisation.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 Pour 2024 et la cible 2025, le résultat de l’estimation est de 240 137 m² SUB optimisés, cette estimation n’ayant ainsi pas évolué depuis les projections faites fin 2023. A terme, le suivi des projets mis en place par la DIE vise au minimum le maintien de l’objectif défini initialement de 239 000 m² libérés sur l’ensemble de la durée du programme.
 
@@ -558,7 +545,6 @@ Cet indicateur ne se prête pas non plus à une mesure annuelle (d’où la qual
 Sur la base des remontées des porteurs de projets, l’estimation actualisée du coût du Kilowatt-heure (kWh) économisé est de 7,9 €/ kWh économisé. La variation de ce coût à la hausse s’explique par le retrait des projets de Melun, de Brest et de Tours. La cible 2025 reprend la donnée 2024, le périmètre ne devant plus évoluer.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -605,7 +591,6 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -667,7 +652,6 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -690,7 +674,6 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 <!-- tableau id=p025-t136 pages=25 -->
 - **Titre** : DECRETS D'ANNULATION
@@ -739,7 +722,6 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -776,7 +758,6 @@ Action 14 : cette action porte :
 - L’exécution, à partir de 2024, d’une partie des opérations immobilières sélectionnées par la DIE dans le cadre de la mesure « Transition écologique » dont l’objectif est l’accélération de la réduction de la consommation énergétique des bâtiments de l’État ainsi que le renforcement de l’optimisation des surfaces occupées au sein du parc immobilier de l’État. Cette mesure représente un total de 945,50 M€ d’opérations immobilières cofinancées par le P348 à hauteur de 516,87 M€, le solde restant à financer demeurant ainsi à la charge des programmes métiers des porteurs de projets selon le dispositif de co-financement décidé pour la mise en œuvre de ces opérations. Cette mesure se distingue des précédentes mesures portées par le P348 dans la mesure où elle compte, parmi ses projets lauréats, un éventail d’opérations qui s’étend de la mise en œuvre de travaux à gains énergétique rapide à des opérations prévoyant des travaux de rénovation lourde évaluées à plusieurs millions d’euros. Outre une nouvelle activité dédiée au nouvel appel à projets « Nouveaux espaces de travail », la diversité des opérations rattachées à cet AAP « Transition écologique » a justifié, pour un suivi facilité de l’exécution de ces projets, la création de sept nouvelles activités, réparties entre les actions 11 (études préalables aux opérations structurantes), 12 (opérations structurantes), 13 (reconstruction) et cette action14.
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 <!-- tableau id=p027-t289 pages=27 -->
 - **Titre** : PASSAGE DU PLF A LA LFI
@@ -799,7 +780,6 @@ La maquette du P348 a été modifiée pour l’exercice 2024 afin que, au sein d
 Une loi de finances de fin de gestion (LFG) est venue réduire le montant des crédits ouverts en LFI 2024 à hauteur de 16 456 030 € en AE et de 13 579 912 € en CP. Cette LFG avait été précédée d’une annulation de crédits de 42 972 567 € en AE/CP par décret.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p028-t151 pages=28 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -813,7 +793,6 @@ Une loi de finances de fin de gestion (LFG) est venue réduire le montant des cr
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 ### Dépenses pluriannuelles
 
@@ -849,12 +828,10 @@ Une loi de finances de fin de gestion (LFG) est venue réduire le montant des cr
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 Le programme de rénovation des cités administratives et les mesures « Résilience II » et « Nouveaux Espaces de Travail I » sont désormais en voie d’achèvement. La mesure « Transition écologique » n’en est encore quant à elle, en 2024, qu’à ses prémices, notamment en raison des travaux de rénovation lourde qui représentent sur le P348 un montant total de 313,1 M€ sur les 516,87 M€ d’opérations qui doivent être financées par ce programme et pour lesquelles l’exécution en AE et CP s’effectuera selon un rythme pluriannuel. Ces éléments expliquent qu’environ 66 % des CP payés au cours de 2024, soit 264 201 665 €, sont rattachables à des engagements effectués antérieurement à 2024. Le poids des opérations de rénovation lourde au sein de la mesure « Transition écologique » explique également que le montant total, soit 272 920 341 €, des restes à payer constatés au 31/12/2024 est essentiellement constitué (à hauteur de 214 799 131 €) d’engagements réalisés en 2024 non couverts par des paiements 2024.
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 ### Justification par action
 
@@ -895,7 +872,6 @@ Cette action a été créée concomitamment à la mise en place de la mesure de 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p032-t161 pages=32 -->
 - **Titre** : ACTION 12 – Travaux et gros entretien à la charge du propriétaire
@@ -937,7 +913,6 @@ La sous exécution des crédits de la LFI s’explique par le fait que les résu
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 <!-- tableau id=p033-t356 pages=33 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 13 – Acquisitions, construction
@@ -961,7 +936,6 @@ Cette action 13, également étroitement liée au programme pluriannuel de réno
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t157 pages=34 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -995,7 +969,6 @@ Cette action 14 « Résilience » avait initialement été créée dans le cadre
 La sous exécution des crédits de la LFI s’explique par le fait que les résultats de l’appel à projets pour la transition écologique n’ont été connus qu’en cours d’année 2024 et par le choix de privilégier, dans les retours de l’appel à projet, les opérations structurantes (action 12) sur les opérations à gains énergétiques rapides (action 14) pour maximiser l’impact environnemental des crédits mobilisés.
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t157 pages=35 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1027,7 +1000,6 @@ La sous exécution des crédits de la LFI s’explique par le fait que les résu
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1193,7 +1165,6 @@ La sous exécution des crédits de la LFI s’explique par le fait que les résu
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024, leur réalisation 2023 est sans objet. Les versements aux opérateurs correspondent à des subventions au titre des appels à projets Résilience II (0 M€ en AE et 12 M€ en CP) et au nouvel appel à projets pour la transition écologique (153,5 M€ en AE et 67,5 M€ en CP). L’écart entre la programmation et la LFI s’explique par le fait que les résultats de l’appel à projets pour la transition écologique n’ont été connus qu’en cours d’année 2024.
 
@@ -1202,7 +1173,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 # PROGRAMME 349 : Transformation publique
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1237,7 +1207,6 @@ Un effort particulier a été mis sur le développement du programme d’excelle
 ##### Enfin, la DITP a lancé le campus de la transformation publique afin d’offrir aux agents publics un accès à des formations en ligne et en présentiel ainsi que des guides et outils pour équiper les administrations avec les
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 compétences nécessaires à la réussite des transformations. Le nouveau site internet de la DITP donne un accès plus facile à ces ressources et organise la mise à disposition des experts internes auprès des administrations. Ainsi, avant de recourir à des prestations externes en facilitation, les administrations peuvent identifier si des experts internes sont disponibles. Enfin, une expertise de co-développement est proposée pour aider les agents publics à se développer ensemble pour faire face aux défis de la transformation publique.
 
@@ -1256,7 +1225,6 @@ L’application PILOTE a été consolidée et permet de coordonner et de suivre 
 La plateforme Services Publics +, qui appuie le programme d’amélioration continue de l’efficacité et de la qualité des services publics, a également été développée selon les orientations données à la DITP de permettre aux Français de participer effectivement à l’évaluation de la qualité du service rendu par les administrations avec lesquelles elles sont en contact et de donner directement leur avis, participant ainsi activement à l’amélioration continue du service public. La plateforme Services Publics + a intégré avec succès l’intelligence artificielle pour une analyse rapide et neutre des retours des usagers et pour en faire des synthèses à la disposition du Gouvernement. A l’occasion du « Sommet pour l’action sur l’intelligence artificielle » du 6 au 11 février 2025, la DITP a d’ailleurs été lauréat de l’appel à manifestation d’intérêt international de la direction générale des entreprises « l’IA au service de l’efficience » et a été récompensée lors du IA Business Day, au titre des administrations.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 5. Le fonds pour la transformation de l’action publique (FTAP)
 
@@ -1277,7 +1245,6 @@ En 2024, les reports accordés au P349 ont permis de financer le fonds vert de l
 L’action du FVE a permis d’appuyer 10 ministères et 16 préfectures pour accélérer leur « plan de transformation écologique ». Le cofinancement apporté par le FVE s’est élevé à 21,6 M€ d’AE et 19,6 M€ de CP en 2024, supportés au programme 349.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1306,7 +1273,6 @@ L’action du FVE a permis d’appuyer 10 ministères et 16 préfectures pour ac
 ##### INDICATEUR 5.1 : Note d’appréciation des interventions mises en œuvre par les consultants internes de la DITP auprès des autres administrations
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1344,7 +1310,6 @@ Mode de calcul : Ratio du nombre de projets pour lesquels le contrat est signé 
 Aucun comité d’investissement du FTAP ne s’est tenu en 2024, les capacités d’investissement du FTAP ayant été réaffectés vers le Fonds vert de l’État (FVE). Deux comités FVE ont été organisés et ont donné lieu à la signature de contrats de transformation écologiques dans le mois suivant la stabilisation des crédits alloués. Ceci ne constitue cependant pas des projets du FTAP si bien que l’indicateur 1 est sans objet en 2024. Les cibles sont maintenues pour 2025.
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 #### OBJECTIF 2 – S'assurer de l'efficacité des projets financés
 
@@ -1389,7 +1354,6 @@ Sur l’année 2024, concernée par l’indicateur, aucun projet nouveau n’a �
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -1422,7 +1386,6 @@ Au fil des enquêtes menées auprès des porteurs de projets, une analyse des é
 Aux économies directes générées par les projets, s’ajoutent 93 M€ de recettes supplémentaires récurrentes annuelles. Les résultats de l’enquête renseignée par les porteurs de projets fin 2024 laissent apparaître des tendances positives mais, au global, ne peuvent être exploitées pour construire une réalisation fiable de l’indicateur pour l’année 2024.
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 Une nouvelle méthodologie d’enquête va être mise en œuvre pour fiabiliser les résultats de cet indicateur stratégique pour rendre compte de la performance des projets accompagnés par le FTAP.
 
@@ -1459,7 +1422,6 @@ Cette nouvelle version permet aux utilisateurs :
 - de consulter, parmi 60 chantiers, regroupés par axes ou thématiques (Écologie, Culture, …), les résultats pour un territoire donné, du niveau national à la maille départementale. La baisse de fréquentation constatée au cours de l’année 2024 est justifiée par la situation politique et institutionnelle qui n’a pas conduit à intensifier l’usage de cet outil.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1506,7 +1468,6 @@ Source des données : stats.plus.modernisation.gouv.fr à partir de l’outil Ma
 Mode de calcul : nombre de visiteurs uniques ayant fréquentés le site internet et mobile www.plus.transformation.gouv.fr durant l’année civile. Cet indicateur est composé à partir des statistiques disponibles dans le cadre de l’exploitation du site internet
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -1535,14 +1496,12 @@ Source des données : Enquête qualitative adressée aux bénéficiaires des mis
 Mode de calcul : Moyenne de l’évaluation globale de la qualité d’intervention de la DITP sur un ensemble de 7 missions conduites par la DITP au bénéfice des administrations en 2024 (sur 13 évaluations demandées), entièrement internalisées (6) ou avec l’appui de prestataires externes (1).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
 Les administrations accompagnées en 2024 par la DITP dans leurs projets de transformation soulignent le professionnalisme, la posture et l’apport méthodologique des agents de la DITP, ainsi que leur capacité à accélérer les projets dans des délais contraints et des écosystèmes complexes. Les axes d’amélioration portent principalement sur l’issue des interventions (aide à la priorisation des actions identifiées à mettre en œuvre, approfondissement des transferts de compétences, réunion de suivi plusieurs mois après l’accompagnement).
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 ## Présentation des crédits
 
@@ -1585,7 +1544,6 @@ Les administrations accompagnées en 2024 par la DITP dans leurs projets de tran
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1648,7 +1606,6 @@ Les administrations accompagnées en 2024 par la DITP dans leurs projets de tran
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -1671,7 +1628,6 @@ Les administrations accompagnées en 2024 par la DITP dans leurs projets de tran
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p056-t136 pages=56 -->
 - **Titre** : DECRETS D'ANNULATION
@@ -1709,7 +1665,6 @@ Les administrations accompagnées en 2024 par la DITP dans leurs projets de tran
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 ## Justification au premier euro
 
@@ -1750,7 +1705,6 @@ Les administrations accompagnées en 2024 par la DITP dans leurs projets de tran
 Un transfert en PLF 2024 prévoit l’ouverture des crédits dédiés au financement du dispositif des conseillers numériques France services (action 03) sur le programme 343 (plan France très haut débit) au lieu de l’action 03 du programme 349.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -1784,7 +1738,6 @@ Ce report a permis de reconstituer la chronique des ouvertures de crédits sur c
 Outre la mise en réserve initiale, l’exercice 2024 a été marqué par plusieurs gels complémentaires sur le programme 349, dans la perspective du décret d’annulation du 21 février 2024 puis en novembre 2024 en HT2 et en décembre 2024 pour le reliquat en T2. Le montant d’AE reporté de 2023 au-delà du montant de CP dans la perspective du financement du Fonds vert de l’État (FVE) a fait l’objet d’un gel complémentaire afin de garantir que ces crédits ne soient pas engagés sans que les CP correspondants ne soient budgétisés.
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 ### Dépenses pluriannuelles
 
@@ -1820,14 +1773,12 @@ Outre la mise en réserve initiale, l’exercice 2024 a été marqué par plusie
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 De façon générale, les dépenses du programme 349 hors FTAP ont vocation à être payées au plus tard l’année suivant celle de leur engagement, excepté les dépenses d’évolution et de tierce maintenance applicative des plateformes pour le quatrième trimestre pour environ 0,5 M€.
 
 Concernant le FTAP, la plupart des projets ont été soldés fin 2024, mais certains projets prévoient de réaliser leurs derniers paiements en 2026, dont une partie concernant des engagements antérieurs à 2025 (ex : solde du Datacenter). Enfin, les opérations d’apurement réalisées avec les porteurs de projets du FTAP tout au long de l’année 2024 ont permis de finaliser l’essentiel des EJ anciens, souvent sans nécessiter de mise en paiement.
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 ### Justification par action
 
@@ -1857,7 +1808,6 @@ L’exécution des projets bénéficiant de crédits sur le FTAP en 2024 se port
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p062-t152 pages=62 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1895,7 +1845,6 @@ Les dépenses d’intervention (T6) voire d’opérations financières (T7) trad
 Le Conseil national de l’ordre des vétérinaires (CNOV) a bénéficié du versement du solde de la subvention prévue au projet Calypso pour 465 000 € en CP en titre 6.
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 ##### Ministère des Armées (0,07 M€ en AE et 2,5 M€ en CP)
 
@@ -1945,7 +1894,6 @@ Les deux projets relatifs au Registre de l’État Civil Électronique (RECE et 
 Les deux projets portés par des ARS, soit Allocation Ressources ARS et GED-GEC en Nouvelle-Aquitaine, ainsi que la partie du projet Inserjeunes réalisée par les ministères sociaux ont bénéficié de 2 848 163 € en AE et 3 100 923 € en CP en titre 3.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Ministères économiques et financiers et en charge de la transformation publique (12,16 M€ en AE et 17,26 M€ en CP)
 
@@ -1985,7 +1933,6 @@ Les dépenses d’intervention ont bénéficié aux projets de Parcours Flexible
 Sur ce champ ministériel, il est également à noter que le FTAP a contribué, par l’intermédiaire du guichet d’efficacité opérationnelle de la DITP (rattachée à la section concernant les MEF), au financement de plusieurs missions d’accompagnement dans les universités, notamment dans la perspective de l’amélioration de la qualité de service à l’étudiant et le déploiement du label « Services Publics + ».
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 ##### Ministère de l’intérieur et des outre-mer (2,55 M€ en AE et 13,67 M€ en CP)
 
@@ -2021,7 +1968,6 @@ Les dix projets portés par le ministère en charge de la transition écologique
 Les dépenses de fonctionnement ont concerné les projets de production d’un référentiel d’occupation et usage des sols dans le cadre de l’observatoire de l’artificialisation des sols (OCSGE), résorption bidonvilles, Sitadel, Espace numérique maritime, Histologe et SI SIAO (DIHAL) Les dépenses de d’investissement ont concerné les projets de Surveillance navigation (Amélioration de la sécurité de la navigation maritime par l’IA), Sitadel et le SI SIAO de la DIHAL.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 Les dépenses d’intervention ont concerné uniquement la subvention de 3 M€ versée à l’ANTAI dans le cadre du projet « Contrôles automatisés visant à diminuer la circulation de véhicules polluants et à améliorer la qualité de l’air » dit « ZFE ».
 
@@ -2059,7 +2005,6 @@ La DINUM pilote six guichets numériques ouverts en 2022 et 2023 pour un total d
 Depuis 2023, on dénombre 55 projets lauréats des guichets, dont 29 pour l’année 2024, au travers de cofinancements qui s’échelonnent entre 50 000 € et 1,1 M€ et pour un investissement total de 15,8 M€ à fin 2024. Pour ces projets, la majorité des dépenses concernent donc l’exercice 2024. Presque toutes les administrations ont sollicité les guichets afin de soutenir des projets de nature variée se rapportant à de nombreux domaines de l’action publique. Cette variété se décline également dans les publics ciblés par les projets, que ce soit les citoyens dans leur quotidien (accès optimisé et simplifié aux démarches, meilleure information, réduction des délais de traitement des demandes, etc.) ou les agents publics dans leurs activités (amélioration des capacités d’analyse et de contrôle, outils collaboratifs, formation, etc.). Les projets sont aussi caractérisés par la diversité des solutions techniques retenues. À cet égard, l’incubateur « AllIAnce » promeut le développement du recours aux technologies d’intelligence artificielle (IA) dans la sphère publique par l’identification et l’expérimentation de cas d’usages concrets et à impact. Cette démarche a permis de soutenir, au travers du guichet dédié à « l’exploitation, la valorisation et la circulation des données », 9 projets couvrant un large spectre de cas d’usage : traduction, synthèse documentaire, agents conversationnels et assistance à la programmation. L’année 2024 marque une accélération sur cette thématique et s’inscrit dans une tendance amenée à se poursuivre.
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 ##### 3 – Présentation des dépenses déconcentrées financées par le FTAP
 
@@ -2080,7 +2025,6 @@ Lancé par le Ministre de la transformation et de la fonction publiques Stanisla
 La DITP assure le secrétariat du Fonds Vert de l’État (FVE), en lien avec le Commissariat Général au Développement Durable (CGDD) et les directions pilotes concernées (Direction des Achats de l’État, Direction Générale de l’Alimentation…). Tous les plans soumis pour financement FVE ont été préalablement instruits par le CGDD et les directions pilotes sur les aspects techniques et par la DITP pour les aspects budgétaires, avant d’être présentés au comité de financement du FVE, présidé par le DITP et le CGDD en présence de la direction du budget, des directions pilote et du SGPE.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 Le cadrage et l’instruction des plans ont notamment permis de prioriser les actions les plus performantes et urgentes sur le plan environnemental mais aussi vertueuses sur le plan budgétaire, dans une double logique de sobriété. Les attributions ont été établies au regard des facteurs suivants : qualité du plan rendu (calendrier ; plan de mise en œuvre) ; éligibilité de ses actions au vu des thématiques soutenues ; étendue des besoins remontés, en grande partie basés sur les données opérationnelles des administrations (ex. nombre d’agents ; nombre de bâtiments). En 2024, 10 ministères et 16 préfectures qui ont pu bénéficier d’un soutien du FVE pour accélérer leur « plan de transformation écologique », décliné avec l’appui du CGDD. Au total, les ministères ont exécuté 18,1 M€ en AE et 16,5 M€ en CP et les régions 3,5 M€ en AE et 3,1 M€ en CP dans le cadre des dépenses du FVE supportées au programme 349.
 
@@ -2111,7 +2055,6 @@ Les travaux de bilan de ces dépenses sont en cours de réalisation par le CGDD 
 Les tableaux suivants précisent la ventilation par axe de transformation puis par périmètre ministériel en administration centrale et par région en service déconcentrés des crédits exécutés en 2024. De légers écarts sont liés à des erreurs d’imputation des services n’ayant pas correctement rattaché certaines dépenses à l’action 0349-01. Les dépenses réalisées pour 21,56 M€ en AE et 19,59 M€ en CP sur le Fonds vert de l’État en 2024 ont concerné les axes de transformation suivants.
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 <!-- tableau id=p069-t113 pages=69 -->
 | Axes de transition écologique | Consommation AE 2024 finale | Consommation CP 2024 finale |
@@ -2169,7 +2112,6 @@ Les tableaux suivants précisent la ventilation par axe de transformation puis p
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 5 - Le titre 2
 
@@ -2213,7 +2155,6 @@ Les actions suivantes ont été financées en 2024 :
 - Création de l’agence de conseil interne de l’État.
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 <!-- tableau id=p071-t157 pages=71 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2263,7 +2204,6 @@ Les principaux postes de dépenses de fonctionnement concernent les thématiques
 - via la délégation de 1,5 M€ auprès du SIRCOM afin de mener des campagnes promotionnelles, dont une campagne télévisée en novembre 2024.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 2/ Les dépense d’appui à la communication territoriale provisionnées pour 2 M€ et qui ont été exécutées pour 1,61 M€ en AE et 2,11 M€ en CP. Ces dépenses ont permis de valoriser la mise en œuvre des politiques prioritaires du Gouvernement (PPG) et leurs résultats, notamment au travers du baromètre de l’action publique.
 
@@ -2290,7 +2230,6 @@ Les LIIT ont pour mission d’appuyer les acteurs de terrain dans la co-construc
 Créés à titre expérimental en 2016 auprès des Préfets de région, les laboratoires interministériels d’innovation territoriale, qui sont installés au sein des SGAR, ont démontré leur impact, comme le confirme la Cour des Comptes dans son contrôle de la DITP de 2023, tout en recommandant de développer et de structurer davantage ce réseau. C’est la décision prise par le Gouvernement au CITP du 9 mai 2023 qui, dans le cadre de mesures de réarmement des territoires et de la généralisation de dispositifs de co-conception du service public et de participation citoyenne, avec la volonté d’internaliser davantage les compétences nécessaires au projet gouvernemental, a décidé de confirmer le pilotage des LIIT par la DITP et l’inscription de moyens nouveaux pour augmenter leurs capacités d’action. Les LIIT disposent d’une feuille de route stratégique définie par la DITP, destinée à permettre le changement du « logiciel » de l’action publique territoriale, afin qu’il soit recentré sur le pilotage par l’impact et les résultats et non plus seulement par les moyens et le droit, et à accompagner la mise en œuvre de la feuille de route du gouvernement dans les territoires. Ils participent à des communautés d’échanges de pratiques et d’actions au niveau national, et animent leurs propres communautés au niveau local.
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 Le Lieu de la Transformation Publique, laboratoire interministériel d’innovation national piloté par la DITP, est à la tête du réseau des LIIT et est en capacité de mobiliser ceux-ci pour réaliser des projets et expérimentations sur le terrain. Il constitue l’espace où est mis en œuvre l’offre de service de la DITP tant en matière d’accompagnement des projets de transformation que de formations, à destination des administrations centrales et du réseau des laboratoires d’innovation publique (130 membres). Il est à ce titre le Hub des communautés d’innovateurs qui sont réunis chaque trimestre par la DITP pour des partages d’expérience et des échanges de bonnes pratiques et de solutions à des fin de réplication.
 
@@ -2303,7 +2242,6 @@ Les dépenses d’investissement correspondent aux dépenses immobilisables rela
 Les dépenses d’intervention sont réalisées par la DITP ou des services déconcentrés pour bénéficier du concours de collectivités ou d’établissements publics dans la poursuite d’objectifs liés à l’accompagnement du changement de l’action publique. Ces dépenses concernent un versement de 0,3 M€ à la région Bretagne au titre de l’internalisation des compétences au sein du Ti Lab, le solde des paiements relatifs au plan de protection des agents pour 0,22 M€ (dispositifs de sécurisation des espaces de travail ou à usage des agents, contrôle d’accès et sécurisation des sites, vidéo-protection, visiophonie, boutons d’alerte, tunnel de détection à rayon X), deux versements de 0,15 M€ aux universités de Nîmes et de Rennes 2 au titre d’un appel à manifestation d’intérêt pour des projets de recherche sur la qualité des services publics. On y retrouve également les versements annuels de la DITP à l’association « la 27e Région » pour l’animation des programmes interrégionaux et nationaux d’aide aux collectivités et acteurs publics à la transformation de leurs pratiques de gestion et à l’innovation dans leur conception et leur mise en œuvre des politiques publiques (70 k€) ainsi qu’à l’institut Paul Delouvrier pour la production et la valorisation des résultats du baromètre annuel sur l’opinion des Français et la satisfaction des usagers de services publics (40 k€) ou encore le versement bisannuel à l’OCDE dans le cadre de l’enquête « confiance » (33 k€).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p074-t259 pages=74 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Renouveau démocratique
@@ -2341,14 +2279,12 @@ Les crédits de l’action 04 ont été exécutés pour 492 071 € en AE et 855
 Les dépenses de fonctionnement concernent essentiellement la maintenance de l’application AGORA et du site Participation citoyenne, l’appui à l’analyse du résultat des consultations lancées sur AGORA, et la cotisation annuelle de 0,2 M€ versée à l’Open Government Partnership (OGP) sous forme d’une subvention.
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 Le principal déterminant de la dépense sur cette action est le lancement par le gouvernement de campagnes de participation citoyenne dont la complexité, la complétude, la typologie (numérique, téléphonique, réunion présentielles) et le niveau (national, régional, départemental) et la communication liée aux phases de débat, de synthèse et de résultats constituent les déterminants sous-jacents. Ainsi, il avait été provisionné au moment du PAP 2024 une enveloppe d’environ 0,7 M€ pour la réalisation d’une campagne de volumétrie moyenne, qui n’a pas été exécutée et explique la sous-exécution des crédits ouverts. Les dépenses d’investissement ont concerné une évolution de l’application AGORA, développée à la demande du Gouvernement qui permet aux citoyens de participer régulièrement à des consultations sur une grande variété de politiques publiques et de poser des questions citoyennes au Gouvernement. Cette évolution permet de décliner l’application pour lancer des consultations locales ou poser des questions citoyennes aux services déconcentrés de l’État.
 
 Enfin, il est à noter que 0,3 M€ en AE et en CP ont fait l’objet d’un transfert interne au programme 349 afin de rattacher les crédits relatifs aux CNR à l’action 0349-02 à compter de la gestion 2024, et décliné avec un transfert en base à compter du PLF 2025. Ils n’ont finalement pas été dépensés du fait du contexte institutionnel et politique qui n’a pas permis de réaliser le CNR relatif à la santé mentale.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2503,7 +2439,6 @@ Enfin, il est à noter que 0,3 M€ en AE et en CP ont fait l’objet d’un tra
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024, leur réalisation 2023 est sans objet. Les dépenses d’intervention (T6) voire d’opérations financières (T7) à l’action 0349-01 concernent des versements réalisés au profit d’opérateur portant ou concourant à porter des projets bénéficiant d’un cofinancement sur le FTAP. Leur montant est systématiquement en AE ≤ CP, ce qui traduit qu’il s’agit généralement des versements des soldes sur les projets concernés. Pour ces types de dépenses, les justificatifs sont sollicités pour un contrôle a posteriori, et peuvent donner lieu à une demande de rétrocession totale ou partielle au regard de l’emploi réel des crédits versés et de son éligibilité à la part du contrat de transformation cofinancée via le FTAP.
 
@@ -2512,7 +2447,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 # PROGRAMME 352 : Innovation et transformation numériques
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2543,7 +2477,6 @@ Le programme beta.gouv.fr de la DINUM a poursuivi le déploiement du fonds d’a
 Dans son rôle d’animation d’un réseau d’incubateurs ministériels, la DINUM mobilise des experts du numérique en tant que coachs ou mentors qui accompagnent les agents publics (intrapreneurs) dans l’investigation et la construction des services numériques à la manière des entreprises du numérique. Ces dépenses de mentorat servent également à accompagner les administrations dans la transformation de leurs pratiques et de leurs organisations dans le but de créer les conditions pour la construction, le passage à échelle et l’exploitation de services numériques rendant les services publics plus simples et plus efficaces grâce à des services numériques plus souverains.
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 Enfin, la DINUM finance l’intervention d’experts du numérique (ex : sécurité, RGPD, accessibilité, etc) et des prestations d’animation de communauté afin de favoriser le partage d’expérience et la mutualisation des outils en interministériel, à travers le programme beta.gouv.fr.
 
@@ -2580,7 +2513,6 @@ Les projets attendus devaient s’inscrire dans la « feuille de route du numér
 - Mais aussi maintenir et développer notre qualité de vie (bien-être, emploi, pouvoir d’achat, souveraineté…).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 Parmi les 88 dossiers déposés, 64 projets ont reçu un avis favorable du comité de sélection, présidé par le SGPE et la DINUM, et ont fait l’objet d’une convention de cofinancement pour un montant total de 19 875 817 €.
 
@@ -2623,7 +2555,6 @@ Concernant les démarches administratives et services en ligne proposés aux usa
 ##### INDICATEUR 2.3 : Nombre de nouveaux agents publics impliqués dans la diffusion de l'approche Startup d'État
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2668,7 +2599,6 @@ Mission : Donner de l’information simple et traduite aux personnes réfugiées
 - 60 % disent avoir été autonomes sur au moins une démarche.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2. MANO
 
@@ -2739,7 +2669,6 @@ Mission  : Aider les juridictions dans l’affectation de leurs ressources humai
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -2782,7 +2711,6 @@ Les deux appels à candidatures lancés en 2024 (FAST 14 et FAST 15) ont permis 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -2820,7 +2748,6 @@ Source des données  : Tableau de suivi de l’équipe de pilotage du programme 
 Mode de calcul : Comptage manuel effectué chaque année suite à l’appel à candidatures (EIG).
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -2863,7 +2790,6 @@ La promotion 6 recrutée en septembre 2022, avant le transfert du programme s’
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -2878,7 +2804,6 @@ Beta.gouv.fr a pour objectif de faire monter en compétences l’administration,
 En 2024, 217 agents publics (environ 1/3 de contractuels et 2/3 de fonctionnaires) ont rejoint la communauté beta.gouv.fr, sur des fonctions d’intrapreneur, d’animation de la communauté, de pilotage d’incubateur ou de développement.
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 ## Présentation des crédits
 
@@ -2917,7 +2842,6 @@ En 2024, 217 agents publics (environ 1/3 de contractuels et 2/3 de fonctionnaire
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -2972,7 +2896,6 @@ En 2024, 217 agents publics (environ 1/3 de contractuels et 2/3 de fonctionnaire
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 <!-- tableau id=p093-t299 pages=93 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3008,7 +2931,6 @@ En 2024, 217 agents publics (environ 1/3 de contractuels et 2/3 de fonctionnaire
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p094-t164 pages=94 -->
 - **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
@@ -3056,7 +2978,6 @@ En 2024, 217 agents publics (environ 1/3 de contractuels et 2/3 de fonctionnaire
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 ## Justification au premier euro
 
@@ -3103,7 +3024,6 @@ Les ressources du programme 352 fixées en LFI 2024 ont été modifiées en cour
 - Les ouvertures de crédits opérées en 2024 : 50M € pour le FINDPE, 12 M€ pour l’Accessibilité et 9,1 M€ pour les deux briques historiques ;
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 - Une annulation de crédits a eu lieu au début de l’exercice 2024 d’un montant de 29 M€ en AE et CP.
 
@@ -3145,7 +3065,6 @@ Les dotations du programme 352 pour l’année 2024 ont fait l’objet de mises 
 - 15 000 € en AE et CP sur le titre 2,
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 - 3 910 500 € en AE et CP sur le hors titre 2.
 
@@ -3154,7 +3073,6 @@ En HT2, une annulation de crédit est intervenue au début de l’exercice 2024 
 En fin d’année 2024, une rétrocession de crédit en HT2 a été accordée à hauteur de 1 M€ en AE et de 4,6 M€ en CP.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3190,7 +3108,6 @@ En fin d’année 2024, une rétrocession de crédit en HT2 a été accordée à
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
 Le montant des engagements relevés dans Chorus pour la gestion 2024 est de 35 M€ (35 047 975 euros) dont :
 
@@ -3207,7 +3124,6 @@ Au cours de l’exercice 2024, des paiements ont été réalisés à hauteur de 
 Au 31 décembre 2024, le montant des engagements non couverts par des paiements s’élève à 2,9 M€ (2 955 374 euros).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -3258,7 +3174,6 @@ Pour mener à bien sa mission d’innovation et de transformation numérique, le
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 - Crédits ouverts en LFI : 71,1 M€ en AE et 71,1 M€ en CP
 
@@ -3302,7 +3217,6 @@ La mission BETA de la DINUM a poursuivi, en 2024, les partenariats avec d’autr
 Les crédits de l’action 02 regroupent des crédits dédiés au soutien des profils rares innovants. Les moyens de cette action sont constitués de crédits de titre 2 et de crédits de fonctionnement.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p102-t157 pages=102 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -3343,7 +3257,6 @@ HORS TITRE 2
 - Consommation : 39 456 € en AE et 39 456 € CP. Les dépenses d’accompagnement des profils rares dédiés à l’innovation numérique comprennent principalement des dépenses d’accompagnement du programme EIG dans la campagne de recrutement des profils
 
 <!-- p. 103 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 103 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3390,7 +3303,6 @@ HORS TITRE 2
 # PROGRAMME 148 : Fonction publique
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3415,7 +3327,6 @@ La DGAFP est à la fois garante de la cohérence statutaire et de l’animation 
 - élaborer et déployer des politiques RH interministérielles : elle soutient l’innovation en matière de ressources humaines, conçue comme un véritable levier de transformation de l’administration et des services publics. Elle promeut la qualité de vie au travail et la protection de la santé et de la sécurité au travail. Elle s’assure de l’effectivité de l’égalité professionnelle entre les femmes et les hommes ;
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 - fournir une expertise et proposer des orientations pour toute la fonction publique, en appui de la transformation des politiques de ressources humaines, en matière statutaire, indemnitaire et en matière de politique salariale. Elle assure l’évolution du statut des fonctionnaires et en garantit l’équité et la cohérence à l’échelle interministérielle. Elle coordonne les travaux de codification de la partie réglementaire du code général de la fonction publique (CGFP), dont les deux premiers livres sont entrés en vigueur le 1er février 2025 et dont les livres III et IV seront finalisés en 2025. Elle pilote également l’action sociale interministérielle. L’action de la DGAFP couvre donc l’ensemble de la politique conduite en matière des ressources humaines au sein de la fonction publique. Les crédits du programme 148 ne rendent compte que partiellement de cette mission.
 
@@ -3438,7 +3349,6 @@ S’agissant des crédits couvrant les dépenses de l’action sociale intermini
 L’action 03 du programme, appui et innovation des ressources humaines, regroupe les crédits alloués au développement du site « Choisir le Service Public », commun aux trois versants de la fonction publique et dédié au recrutement et à la mobilité, qui a enregistré plus de 12,5 millions de visiteurs en 2024 (contre 11 millions en 2023). Cette action comprend également deux fonds interministériels : celui de l’amélioration des conditions de travail et celui de l’égalité professionnelle. Ces dispositifs permettent de valoriser les initiatives RH de proximité et de concourir à diffuser les principales innovations. Enfin, l’action 03 porte les crédits du Centre Interministériel de Services Informatique relatifs aux Ressources Humaines (CISIRH).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3467,7 +3377,6 @@ L’action 03 du programme, appui et innovation des ressources humaines, regroup
 ##### INDICATEUR 5.3 : Taux de mobilité structurelle : changement d'employeur
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 109 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3500,7 +3409,6 @@ Le processus de simplification de l’architecture statutaire, initié dans le c
 La cible 2024 de 270 corps a été atteinte et même dépassée avec un nombre de corps à fin 2024 de 266, contre 265 en 2023 du fait de la création du corps des cadres greffiers des services judiciaires, intervenue entre temps avec le décret n° 2024-1089 du 3 décembre 2024. La réforme de la haute fonction publique lancée au printemps 2021 a entraîné des mises en extinction de corps ou des fusions. La création au 1er janvier 2022 du corps à vocation interministérielle des administrateurs de l’État intègre d’ores et déjà les corps des administrateurs civils et des conseillers économiques. Treize autres corps sont placés en voie d’extinction dans le cadre de cette réforme au 1er janvier 2023. Leurs membres, plus de 3 000 en tout, ont bénéficié durant l’année 2023 d’un droit d’option leur donnant la possibilité d’intégrer le corps des administrateurs de l’État ou de demeurer dans leur corps d’origine. A l’issue du droit d’option, environ 600 agents demeurent dans ces treize corps. Le pourcentage d’agents intégrés dans le corps des administrateurs de l’État atteint ainsi 80 % soit 2 378 agents et plus de 80 % pour 9 des 13 corps concernés (corps des sous-préfets, corps administrateurs des finances publiques, corps de l’inspection générale de l’agriculture, corps des préfets, corps des administrateurs du Conseil économique, social et environnemental, corps du contrôle général économique et financier, corps de l’inspection générale de l’administration et du développement durable , corps des conseillers des affaires étrangères et ministres plénipotentiaires, corps de l’inspection générale de l’éducation du sport et de la recherche).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 Au-delà de cette réforme, les réorganisations de services, les restructurations d’établissements publics et d’éventuelles suppressions de corps ministériels aux effectifs réduits, fournissent aujourd’hui, de façon résiduelle, des occasions de procéder à des simplifications et rationalisations statutaires.
 
@@ -3535,7 +3443,6 @@ Le coût complet d’un élève est calculé selon le ratio suivant : montant de
 - au dénominateur, sont recensés les élèves de la formation initiale, issus des concours, et reçus en scolarité en septembre N-1 et mars N de l’année N du RAP déduction faite des démissions. Concrètement, sont pris en compte pour le RAP 2024, les élèves arrivés en scolarité en septembre 2023 (rémunérés du 1er septembre 2023 au 30 avril 2024) et les élèves arrivés au mois de mars 2024 (rémunérés de mars 2024 à octobre 2024).
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -3570,7 +3477,6 @@ A l’issue de l’enquête de satisfaction menée en 2024 auprès d’un échan
 Au-delà du suivi de cet indicateur, la une attention particulière est portée à l’amélioration de la qualité du service rendu à l’ensemble des usagers en matière d’action sociale interministérielle.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 4 – Egalité professionnelle
 
@@ -3611,7 +3517,6 @@ Source des données : Fichiers de gestion des contrats d’apprentissage-Ari@ne.
 Mode de calcul  : nombre d’enregistrements de nouveaux contrats d’apprentissage au cours de l’année.
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -3654,7 +3559,6 @@ FPH : 0,55 millions de visites pour 20 000 soit environ 28 visites par offre.
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -3671,7 +3575,6 @@ Le taux pour l’année 2023 ne sera connu qu’en 2025 et celui de 2024 en 2026
 Selon le dernier rapport de la fonction publique (publié le 15 novembre 2024), le taux de mobilité des agents de la fonction publique est de 7,4 % dans l’ensemble des trois versants entre 2021 et 2022. C’est le même niveau qu’entre 2020 et 2021. Le taux de mobilité était de 6,9 % entre 2019 et 2020 et de 7,6 % entre 2018 et 2019. Il est ainsi quasi stable depuis 2018 (hors période Covid) même s’il varie selon le versant. Il est plus important pour les agents de la FPE (11,4 % en 2022) que pour les autres versants (7,4 % pour la fonction publique hospitalière et 4,2 % pour la fonction publique territoriale en 2022) et pour les 25-29 ans (15,5 %). 2,8 % des agents de la fonction publique ont changé de département en 2022. 3,2 % des fonctionnaires ont connu un changement hiérarchique ascendant en 2022, qui concernent particulièrement les femmes. En effet, 4 % des femmes fonctionnaires en 2022 ont connu une mobilité hiérarchique ascendante en 2022 (contre 1,7 seulement pour les hommes). Pour favoriser les mobilités, plusieurs actions ont été entreprises tendant à mieux outiller la plateforme de recrutement « Choisir le Service Public », valoriser le rôle de facilitateur des PFRH au niveau des bassins d’emplois, en région, dans le déploiement de ces dispositifs RH. Par ailleurs, le déploiement progressif de la stratégie territoriale de l’État a permis de renforcer la capacité d’action de l’État dans les territoires.
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
 ## Présentation des crédits
 
@@ -3714,7 +3617,6 @@ Selon le dernier rapport de la fonction publique (publié le 15 novembre 2024), 
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -3776,7 +3678,6 @@ Selon le dernier rapport de la fonction publique (publié le 15 novembre 2024), 
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 117 -->
 
 <!-- tableau id=p117-t407 pages=117 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3806,7 +3707,6 @@ Selon le dernier rapport de la fonction publique (publié le 15 novembre 2024), 
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p118-t164 pages=118 -->
 - **Titre** : ARRETES DE RATTACHEMENT DE FDC
@@ -3854,7 +3754,6 @@ Selon le dernier rapport de la fonction publique (publié le 15 novembre 2024), 
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 119 -->
 
 <!-- tableau id=p119-t136 pages=119 -->
 - **Titre** : DECRETS D'ANNULATION
@@ -3893,7 +3792,6 @@ Selon le dernier rapport de la fonction publique (publié le 15 novembre 2024), 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -3938,7 +3836,6 @@ Le périmètre d’intervention du programme 148 a connu trois évolutions en 20
 - suite au transfert de la tutelle de l’Institut national du service public (INSP) à la Délégation interministérielle à l’encadrement supérieur de l’État (DIESE), les crédits relatifs à cet établissement public (40 M€) ont été transférés vers le programme 129 « Coordination du travail gouvernemental » relevant du périmètre des services du Premier ministre ;
 
 <!-- p. 121 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 121 -->
 
 - dans le cadre du renforcement de la politique dédiée au logement des agents publics, il a été décidé en LFI 2024 que le programme 148 porterait des crédits à cet effet (+1 M€).
 
@@ -3963,7 +3860,6 @@ Le programme 148 bénéficie de fonds de concours au titre de :
 - la participation du FIPHFP au financement du programme d’accompagnement des parcours professionnels à destination des agents en situation de handicap dans la fonction publique (code fonds : 1-2-00510), la convention prévoit le versement d’une avance de 50 % à hauteur de 0,25 M€ en AE et en CP en gestion 2024.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLRG – RAP – Budget général / Budget annexe -->
 
 Le programme 148 a également reçu une attribution de produit au titre de la contribution au financement de projets d’assistance technique menés par la DGAFP (code attribution de produit : 2-2-00121). Ces crédits portent sur le remboursement de France Expertise au titre de la mobilisation d’experts de la DGAFP dans le cadre de projets internationaux d’appui à la réforme de la gestion des ressources humaines dans le secteur public. Le montant des crédits rattachés en 2024 s’élève à 40 k€.
 
@@ -3987,7 +3883,6 @@ La réserve initiale était de 13,2 M€ en AE et 13,6 M€ en CP. En cours de g
 En fin de gestion, le solde de la réserve de précaution a été intégralement annulé à hauteur de 7,7 M€ en AE et 8 M€ en CP par la loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2024.
 
 <!-- p. 123 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 123 -->
 
 ### Dépenses pluriannuelles
 
@@ -4023,7 +3918,6 @@ En fin de gestion, le solde de la réserve de précaution a été intégralement
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLRG – RAP – Budget général / Budget annexe -->
 
 Les engagements non couverts par des paiements au 31 décembre 2024 sont évalués à 66,3 M€ et correspondent principalement à :
 
@@ -4036,7 +3930,6 @@ Les engagements non couverts par des paiements au 31 décembre 2024 sont évalu�
 - des charges à payer au titre du projet Choisir le service public « CSP » et la plateforme MENTOR à hauteur de 2 M€. Enfin, un volume de restes à payer pour un montant de 18 M€ correspond à des engagements antérieurs destinés à être clôturés car ils ne donneront pas lieu à une couverture par des paiements.
 
 <!-- p. 125 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 125 -->
 
 ### Justification par action
 
@@ -4064,7 +3957,6 @@ Les budgets alloués à ces actions en 2024 s’élèvent à 1,18 M€. Il est �
 Au-delà de l’impact en termes de politique RH de l’amplification de la professionnalisation des filières professionnelles transverses, la mutualisation représente un gain global pour le budget de l’État. Un bilan sur les dispositifs de mutualisation sera établi au second semestre 2025, à échéance des premiers dispositifs mis en place. Aujourd’hui, 20 dispositifs mutualisés ont fait ou font l’objet de travaux interministériels. Parmi eux, les marchés interministériels de formation à la bureautique, aux valeurs de la République et au recrutement par exemple, ou encore la convention pour la formation des agents en matière de ressources humaines permettent aux ministères de s’appuyer sur des supports interministériels portant les orientations stratégiques de formation, définies au niveau national pour former leurs agents. Pour ces dispositifs interministériels, les principes définis par la DGAFP (la désignation d’un porteur ministériel ou interministériel pour coordonner l’élaboration et le suivi de l’exécution du dispositif concerné avec la DGAFP et la direction des achats de l’État (DAE) dans le cas des marchés publics de formation) constituent une réelle plus-value pour les ministères bénéficiaires puisque l’économie de la charge induite par l’élaboration d’un support ministériel comme un marché public de formation peut être mise à profit pour conduire d’autres projets. De plus, les dispositifs mutualisés assurent l’optimisation des coûts de formation puisqu’ils sont définis sur des critères partagés entre l’ensemble des ministères et pour un prestataire de formation.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLRG – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, dans le cadre de sa mission de pilotage, la DGAFP :
 
@@ -4091,7 +3983,6 @@ Enfin, la DGAFP contribue également au financement des actions de préparation 
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 127 -->
 
 <!-- tableau id=p127-t157 pages=127 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -4132,7 +4023,6 @@ La sous-exécution budgétaire constatée sur certains dispositifs d’action so
 Outre l’organisation des concours d’entrée aux IRA (0,3 M€ en AE et en CP), ces crédits sont destinés à financer les actions prioritaires du schéma directeur de la formation professionnelle tout au long de la vie des agents de l’État pour la période 2024-2027.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLRG – RAP – Budget général / Budget annexe -->
 
 Ainsi, ont été financés en 2024 :
 
@@ -4159,7 +4049,6 @@ D’autre part, des conventions conclues avec certains organismes de formation (
 Par ailleurs, l’activité Classes Prépa Talents porte également des dépenses au titre du financement des actions de préparation aux concours destinées à des agents de l’État organisées par les CPAG (centres de préparation à l’administration générale) et les IPAG (instituts de préparation à l’administration générale). L’exécution 2024 s’est élevée à 0,5 M€.
 
 <!-- p. 129 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 129 -->
 
 ##### BOURSES TALENTS LFI 2024 : 8,3 M€ en AE et en CP Exécution 2024 : 7,4 M€ en AE et 6,8 M€ en CP
 
@@ -4188,7 +4077,6 @@ Cette exécution recouvre la subvention versée à l’Institut européen d’ad
 Dans le cadre de la convention d’objectifs et de moyens 2023-2025 en matière d’apprentissage dans la fonction publique territoriale, signée le 16 novembre 2023 entre l’État et le CNFPT, 11,7 M€ ont été versés au titre de l’avance 2024 puis 3,3 M€ au titre du solde 2024, soit un total de 15 M€ correspondant au plafond de la contribution de l’État. La convention d’objectifs et de moyens prévoit en effet une contribution forfaitaire de l’État de 1 666 € par accord préalable de financement des frais de formation des contrats d’apprentissage, dans la limite de 15 M€, soit 9 000 accords. Au total, le CNFPT a délivré 10 500 accords de financement des frais de formation des contrats d’apprentissage
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p130-t167 pages=130 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Action sociale interministérielle
@@ -4214,7 +4102,6 @@ Les agents de l’État participent à la définition et au suivi des prestation
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 131 -->
 
 <!-- tableau id=p131-t157 pages=131 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -4251,7 +4138,6 @@ La dépense 2024 au titre des chèques-vacances est inférieure à la prévision
 ##### LFI 2024 : 40,1 M€ en AE et en CP Exécution 2024 : 32,5 M€ en AE et 31,4 M€ en CP
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLRG – RAP – Budget général / Budget annexe -->
 
 Afin de faciliter la conciliation entre vie professionnelle et vie familiale, l’État employeur a mis en place au bénéfice de ses agents, une prestation unique « CESU – garde d’enfant 0/6 ans ». Versée sous la forme de chèques emploi-service universels préfinancés, cette prestation est destinée à prendre en charge une partie des frais engagés par les agents pour la garde de leurs enfants de moins de six ans.
 
@@ -4284,7 +4170,6 @@ Les SRIAS proposent, dans le respect des orientations arrêtées par le comité 
 ##### LFI 2024 : 29,7 M€ en AE et en CP Exécution 2024 : 37,8 M€ en AE et 38,3 M€ en CP
 
 <!-- p. 133 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 133 -->
 
 Mis en place avec l’appui de la Caisse nationale des allocations familiales (CNAF), le dispositif permet aux agents de bénéficier prioritairement de places en crèches implantées dans des aires géographiques adaptées à leurs besoins (et non exclusivement dans leur commune de résidence). La gestion des réservations, confiée aux préfets, fait l’objet d’un contrat avec les structures d’accueil dont le financement est assuré sur une base annuelle.
 
@@ -4305,7 +4190,6 @@ Les crédits d’investissement correspondent au financement des travaux de cré
 L’exécution 2024 s’élève à 9,5 M€ en AE et 15,7 M€ en CP au titre de la rénovation et de la mise aux normes des restaurants. Cette sous-exécution s’explique en partie par un décalage dans le calendrier de plusieurs opérations immobilières importantes.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### LES DÉPENSES D’INTERVENTION - AIDE AU MAINTIEN A DOMICILE LFI 2024 : 6,9 M€ en AE et en CP Exécution 2024 : 11 M€ en AE et en CP
 
@@ -4350,7 +4234,6 @@ En 2024, les dépenses liées à l’aide au maintien à domicile ont connu une 
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 135 -->
 
 ##### ÉTUDES ET COMMUNICATION
 
@@ -4383,7 +4266,6 @@ Les dépenses au titre de l’appui et l’innovation des ressources humaines po
 ##### FONDS INTERMINISTÉRIEL D’AMÉLIORATION DES CONDITIONS DE TRAVAIL (FIACT)
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### LFI 2024 : 1 M€ en AE et en CP
 
@@ -4408,7 +4290,6 @@ En 2024, 190 projets ont été reçus et déposés (contre 109 en 2023 et 164 pr
 En 2024, le renforcement de la communication et l’allongement de la période d’ouverture de l’appel à projet ont permis une augmentation du nombre de dossiers notamment pour ce qui concerne la FPT et la FPH. Le nombre de dossiers reçus est en hausse par rapport à 2023 : 74 pour la FPE (56 en 2023), 37 pour la FPH (11 en 2023) et 79 pour la FPT (40 en 2023). Les demandes émanant de la FPE étaient majoritaires les années précédentes
 
 <!-- p. 137 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 137 -->
 
 (52 % pour le FEP 2023). Pour l’édition 2024 du FEP, la FPT est désormais la plus représentée (42 %), vient ensuite la FPE (39 %) et la FPH (19 %).
 
@@ -4449,7 +4330,6 @@ DGAFP (prospective RH, accompagnement en santé et sécurité au travail, etc…
 ##### Exécution : 20 M€ en AE et 19,9 M€ en CP
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLRG – RAP – Budget général / Budget annexe -->
 
 L’exécution pour 2024 est marquée par une consommation de crédits très légèrement inférieure à la prévision exprimée dans la loi de finance initiale.
 
@@ -4462,7 +4342,6 @@ Ces dépenses représentent en 2024 la quasi-totalité des dépenses du CISIRH, 
 Ces dépenses, à hauteur de 1 M€ en AE et en CP ont porté essentiellement sur l’acquisition et le renouvellement de divers matériels informatiques : plate-forme de gestion des bases de données (Exadata) de l’environnement de secours du CISIRH (CP uniquement), équipements de stockage de données et commutateurs réseaux.
 
 <!-- p. 139 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 139 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4517,7 +4396,6 @@ Ces dépenses, à hauteur de 1 M€ en AE et en CP ont porté essentiellement su
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024, leur réalisation 2023 est sans objet. Les crédits alloués aux opérateurs par le programme 148 concernent à plus de 96 % en AE et 89 % en CP les subventions pour charges de service public (SCSP) des IRA (58 M€). Les autres crédits en provenance du P148 concernent essentiellement des crédits d’intervention pour le financement des classes prépa Talents via les appels à manifestation d’intérêt (AMI) et des actions de coordination réalisées par le CNRS au titre de la formation des agents publics à la transition écologique.
 
@@ -4555,7 +4433,6 @@ L’écart entre la LFI 2024 et le réalisé s’explique principalement par un 
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 141 -->
 
 Le schéma d’emplois des IRA est de -381 ETP et se décompose de la façon suivante :
 
@@ -4564,7 +4441,6 @@ Le schéma d’emplois des IRA est de -381 ETP et se décompose de la façon sui
 - -388,4 ETP sur les élèves, en raison de la réforme de la scolarité et du passage à une promotion unique qui a conduit, de manière exceptionnelle, à décaler le calendrier de rentrée à janvier 2025 (au lieu de septembre 2024).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -4587,7 +4463,6 @@ Le nombre d’élèves entré en formation au sein des IRA en 2024 soit le 1er m
 Le nombre de postes ouverts au concours en 2024 est de 900 pour une entrée en formation au 1er janvier 2025.
 
 <!-- p. 143 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 143 -->
 
 <!-- tableau id=p143-t150 pages=143 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4626,7 +4501,6 @@ Le montant de la subvention pour charges de service public (SCSP) s’élève en
 Les crédits d’intervention versés par le programme 148 correspondent notamment aux prépas talents pour 1,6 M€.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2024
 
@@ -4681,7 +4555,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 145 -->
 
 Le niveau de trésorerie atteint 25,8 M€ en atterrissage 2024, soit 19,2 M€ de plus que prévu au budget initial.
 
@@ -4744,7 +4617,6 @@ Le niveau de trésorerie atteint 25,8 M€ en atterrissage 2024, soit 19,2 M€ 
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p146-t151 pages=146 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4803,7 +4675,6 @@ Le niveau de trésorerie atteint 25,8 M€ en atterrissage 2024, soit 19,2 M€ 
 # PROGRAMME 368 : Conduite et pilotage de la transformation et de la fonction publiques
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4836,7 +4707,6 @@ L’action de la DGAFP couvre l’ensemble des politiques conduites en matière 
 La transformation numérique de la fonction RH, portée par le centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH), constitue l’un des axes majeurs du chantier transverse de rénovation du cadre des ressources humaines. Le CISIRH contribue à la modernisation de la fonction « ressources humaines » de l’État dans les domaines fonctionnels et informatique propres à ce secteur. Son offre mutualisée de construction et d’exploitation d’applications informatiques RH s’adresse à l’ensemble des ministères, de leurs établissements publics et à ses directions de rattachement (DGAFP, DB et DGFiP).
 
 <!-- p. 151 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 151 -->
 
 La stratégie de transformation numérique de la fonction ressources humaines de l’État (élaborée par la DGAFP au titre de la feuille de route interministérielle 2023-2027 des SIRH de l’État et à laquelle le CISIRH contribue de façon essentielle) est de nouveau déclinée dans le second contrat d’objectifs et de moyens, signé en décembre 2024 par les directions de rattachement du service (DGAFP, DB et DGFiP) ainsi que par la secrétaire générale des ministères économiques et financiers. Ce contrat met en avant les initiatives de simplification des processus, au bénéfice des agents et des gestionnaires, de déconcentration et de renforcement de l’attractivité de la fonction publique. Sur la période récente, le nombre de dossiers dans le système d’information interministériel de gestion des ressources humaines RenoiRH a progressé de près de 66 %. Celui-ci permet de gérer et pré-liquider la paie d’environ 400 000 agents de plus d’une cinquantaine d’employeurs de la fonction publique d’État. Ce grand projet informatique de l’État est au cœur de l’offre de services du CISIRH avec ses applications satellites que sont GAUdDI, le self mobile, le module indemnitaire ou encore RenoiRH décisionnel. De nouveaux partenaires ont rejoint RenoiRH en 2024 : onze établissements du ministère des Armées sont utilisateurs de la solution fin 2024 ainsi que 7 établissements du ministère de l’Agriculture. Les établissements publics dépendant de la sphère éducation nationale (Centre national d’enseignement à distance, réseau CANOPE, France éducation international et le réseau universitaire, CNOUS/CROUS) rejoignent également la solution. Le SIRH interministériel RenoiRH s’adapte en continu aux règles de la fonction publique qui évoluent. En 2024, cette adaptation en continu a concerné la gestion de la protection sociale complémentaire (PSC) volet santé et volet prévoyance. Le SIRH a été couplé à une solution de dématérialisation du dossier agent. Les applications de dématérialisation des processus RH proposées par le CISIRH recueillent une adhésion croissante des partenaires, à l’instar d’ESTEVE avec 480 000 utilisateurs. Le CISIRH inscrit son action dans le cadre de la politique menée par le ministre en charge l’action publique, de la fonction publique et de la simplification et déclinée par la DGAFP, la DINUM et la DITP. Pour conduire ces travaux, le CISIRH bénéficie d’une gouvernance rénovée permettant de faire valider tous les projets par le comité de programmation, instance de pilotage opérationnelle. Cette gouvernance sera renforcée par un comité d’orientation stratégique, qui se prononcera sur les orientations générales du service, soumises ensuite à la validation des directions de rattachement.
 
@@ -4859,19 +4729,16 @@ Un tiers des ressources de la DITP est dédié au déploiement de la feuille de 
 En 2024, les moyens humains dévolus à la DITP ont été renforcés, d’une part pour constituer une capacité de conseil interne permettant aux administrations de tenir l’engagement de réduction de leurs dépenses de conseil, renforcer la capacité de pilotage des politiques prioritaires du Gouvernement et poursuivre leur modernisation ; d’autre part pour renforcer ou créer une capacité d’innovation territoriale en soutenant des laboratoires d’innovation placés auprès des préfets de région. L’Agence de conseil interne de l’État a ainsi été créée au printemps 2024. Elle se positionne comme un interlocuteur privilégié des administrations pour les missions qu’elle supervise, intervient pour opérationnaliser les politiques prioritaires du Gouvernement et les décisions du comité interministériel de la transformation publique (CITP), rendre les politiques publiques plus efficaces et économes des deniers publics, et aider les administrations à conduire leurs projets de transformation pour les usagers et les agents. La DITP a recruté 19 consultants supplémentaires en 2024, portant les effectifs de l’Agence à 54 agents à la fin de l’année, pour un effectif cible de 55 agents.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLRG – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, la DITP pilote un réseau de laboratoires d’innovation territoriale placés auprès des préfets de région, dont elle soutient le fonctionnement et accompagne la montée en puissance. Ceux-ci travaillent de manière interministérielle, décloisonnée et collaborative à l’amélioration et à la transformation de l’action publique avec la société civile (usagers, citoyens, associations, élus, entreprises). La DITP a recruté 21 agents en 2024 pour exercer auprès des SGAR en région, afin de consolider les expertises des laboratoires d’innovation territoriale sur le terrain.
 
 <!-- p. 153 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 153 -->
 
 ## Objectifs et indicateurs de performance
 
 Les indicateurs de performance associés à ces moyens sont ceux des programmes 349 et 148 qui portent les crédits hors titre 2 des directions et services rattachés au programme 368.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -4914,7 +4781,6 @@ Les indicateurs de performance associés à ces moyens sont ceux des programmes 
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 155 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -4965,7 +4831,6 @@ Les indicateurs de performance associés à ces moyens sont ceux des programmes 
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -4997,7 +4862,6 @@ Les indicateurs de performance associés à ces moyens sont ceux des programmes 
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 157 -->
 
 ## Justification au premier euro
 
@@ -5040,7 +4904,6 @@ Aucun amendement n’est intervenu. Les crédits LFI sont donc identiques aux cr
 Entre 2023 et 2024, une nouvelle unité opérationnelle (UO) a été créée sur laquelle sont imputés les agents de la DITP positionnés en région dans les laboratoires d’innovation territoriale, placés auprès des préfets. La nouvelle unité opérationnelle permet de suivre les effectifs et la masse salariale de l’ensemble de ces laboratoires d’innovation.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -5081,7 +4944,6 @@ Les crédits de la LFI 2024 du programme 368 ont fait l’objet d’une mise en 
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 159 -->
 
 <!-- tableau id=p159-t127 pages=159 -->
 - **Unité** : (en ETPT)
@@ -5130,7 +4992,6 @@ Pour l’année 2024, l’évolution des effectifs est retracée dans les tablea
 Les autres départs définitifs comportent les radiations, les décès, les démissions, les licenciements ainsi que les fins de contrat.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p160-t154 pages=160 -->
 - **Titre** : ENTRÉES RÉALISÉES EN 2024
@@ -5183,7 +5044,6 @@ La ligne « Services régionaux » porte sur les effectifs de la DITP placés au
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 161 -->
 
 Le programme comprend 474,5 ETPT :
 
@@ -5240,7 +5100,6 @@ La masse salariale exécutée en 2024 intègre la prise en compte l’extension 
 Le montant des prestations sociales relatives aux allocations pour retour à l’emploi s’est élevé à 0,17 M€ et a concerné 20 bénéficiaires.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p162-t150 pages=162 -->
 - **Titre** : ÉLEMENTS SALARIAUX
@@ -5296,7 +5155,6 @@ L’exécution des crédits de titre 2 hors CAS Pensions du programme 368 s’es
 - des dépenses de prestations sociales en baisse de -0,03 M€ par rapport à la prévision, dont principalement -0,07 M€ sur les dépenses d’allocations pour retour à l’emploi et +0,02 M€ sur les remboursements domicile/travail ;
 
 <!-- p. 163 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 163 -->
 
 - le poste « Autres » des « autres variations des dépenses de personnel » en hausse de +0,72 M€ au regard de la LFI, qui comprend principalement la variation de la rémunération des apprentis (+0,12 M€) et une réévaluation des cotisations sociales au regard de la consommation effective extraite de Chorus (+0,60 M€).
 
@@ -5337,14 +5195,12 @@ Ces coûts s’entendent charges patronales incluses (hors CAS « Pensions ») e
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ACTION SOCIALE - HORS TITRE 2
 
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours, etc.) est portée par le secrétariat général du ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique : les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 165 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 165 -->
 
 ### Dépenses pluriannuelles
 
@@ -5380,7 +5236,6 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -5420,7 +5275,6 @@ L’exécution des ETPT de l’action 01 (326,17 ETPT) est inférieure de 21 ETP
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 167 -->
 
 <!-- tableau id=p167-t167 pages=167 -->
 - **Titre** : ACTION 02 – Pilotage des actions de modernisation (DITP)
@@ -5458,7 +5312,6 @@ L’exécution des ETPT de l’action 01 (148,28 ETPT) est inférieure de 19 ETP
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p168-t167 pages=168 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Renouveau démocratique

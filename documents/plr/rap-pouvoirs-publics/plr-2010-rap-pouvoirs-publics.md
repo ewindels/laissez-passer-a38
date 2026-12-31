@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -67,7 +66,6 @@ Le présent document regroupe ainsi les éléments relatifs aux dotations accord
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 Mission Pouvoirs publics 7 -->
 
 ### MISSION
 
@@ -76,7 +74,6 @@ Le présent document regroupe ainsi les éléments relatifs aux dotations accord
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission RÉCAPITULATION DES CRÉDITS PLR 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -105,14 +102,12 @@ Récapitulation des crédits 8
 La consommation de crédits de la dotation du Sénat n'est pas égale en 2009 à la prévision du fait du reversement au cours de cet exercice de 5 411 849 € au titre de l'exercice précédent.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 RAPPORT RELATIF AUX DOTATIONS Présidence de la République 11 -->
 
 ### RAPPORT RELATIF AUX DOTATIONS ACCORDÉES À LA
 
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République RAPPORT RELATIF AUX DOTATIONS PLR 2010 -->
 
 La présente annexe explicative est jointe au projet de loi de règlement, conformément aux termes du paragraphe II de l’article 115 de la loi de finances pour 2002. PRÉSENTATION DES COMPTES DE LA PRÉSIDENCE
 
@@ -141,7 +136,6 @@ Le budget de l’année 2010 est le troisième exécuté dans la cadre de la con
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2010 RAPPORT RELATIF AUX DOTATIONS Présidence de la République 13 -->
 
 ### DESCRIPTION DES CHARGES
 
@@ -156,14 +150,12 @@ Elles représentent 18 % du total des dépenses de l’année, contre 20 % en 20
 - Les achats Les achats de marchandises représentent 25 % des charges de fonctionnement courant. Ces dépenses augmentent de 2 % par rapport à l’exercice précédent. Les mesures prises par l’intendance dès 2009 pour développer la négociation avec les fournisseurs, et qui se sont traduites par des attributions de plusieurs lots après procédure d’appels d’offres dans le cadre des marchés publics en début de l’année 2010, se sont montrées efficaces. Les efforts de gestion qui ont parallèlement été déployés ont conforté le mouvement de baisse sur les produits alimentaires. A titre d’exemple les achats de boucherie-charcuterie ont baissé de 21 %, de volailles et de gibiers de 19 %, de poissonnerie de 16 % et de crèmerie de 20,5 %. Les achats d’épicerie ont aussi diminué de 5 %. Seuls les achats de vins ont progressé, liés à la reconstitution du fonds de cave qui n‘avait pas été effectué depuis 2007. Cette évolution n’est donc pas significative de la consommation de l’année. Les achats de fleurs ont également diminué de 16 %, des mesures de réduction dans la décoration des tables et des bureaux de conseillers ayant, par exemple, été décidées. La part des fluides et des carburants dans les achats reste stable par rapport à l’année précédente. L’augmentation des carburants (+18 %) et des combustibles (+12 %), due à l’augmentation du prix des produits pétroliers, est compensée par la réduction des charges d’électricité (-5,7 %), de l’eau (-15 %) et du gaz (-7 %). L’évolution globale est de l’ordre de 1 % entre 2010 et 2009.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République RAPPORT RELATIF AUX DOTATIONS PLR 2010 -->
 
 La progression des dépenses de carburants est également due à une hausse de 15 % des kms parcourus découlant des déplacements. Les autres achats de fournitures et de matériel représentent 40 % du poste Achats, soit une part identique à celle de l’année précédente. La rationalisation des achats liés au fonctionnement des services s’est pérennisée en 2010. Les fournitures administratives ont baissé de 2,5 % (-12 % en 2009), les autres fournitures d’exploitation de 8,7 %. Conformément au choix de privilégier le renouvellement des équipements, les autres achats de petits matériels bureautique et informatique, de périphériques et autres équipements actifs de réseaux ont progressé.
 
 - Les prestations extérieures Les prestations extérieures constituent 69 % des charges de fonctionnement courant, contre 78 % pour l’exercice 2009. Dans ce domaine également, la mise en place des procédures de marchés publics a entrainé une réduction notable des prix (Nettoyage, Traiteurs, Études et Enquêtes, par exemple). Un certain nombre de mesures d’économie ont également contribué aux baisses constatées. Les dépenses de nettoyage ont diminué de 20 %, à la suite d’un changement de titulaire réalisé après appel d’offres. Celles liées aux prestations des traiteurs ont baissé de 33 % (après une réduction de 30 % en 2009). Au cas particulier la suppression de la réception du 14 juillet à l’Élysée a accentué la diminution de ces frais. Le coût du spectacle du Noël des enfants a diminué de 10 %, grâce à la procédure d’appel d’offres. Le coût des locations de mobiliers (installations et agencements) est également en baisse, en raison notamment de l’annulation de la réception du 14 juillet. Les efforts portés sur la téléphonie en 2009 ont été poursuivis et les coûts de téléphone ont baissé de 41 %, ceux du réseau téléphonique commuté de 10%. La négociation intervenue avec France Télécom pour considérer l’emploi de ses personnels par la Présidence de la République comme des mises à disposition et non comme une prestation de prêt de personnel, à la suite de l’observation de la Cour des Comptes, a permis de diminuer de 560 000 € le coût global de la prestation de France Télécom. A la suite des mesures de suivi prises en la matière et de la conclusion de trois marchés début 2010, les dépenses d’enquêtes et de sondages ont diminué de 36 % par rapport à l’année précédente et de 70 % sur 3 ans si on compare au coût de l’année 2008. Du fait de l’effort réalisé sur les équipements, les contrats de maintenance et les dépenses d’entretien ont naturellement augmenté, mais dans des proportions bien moindres. Au final, les efforts réalisés dès 2009 pour rationaliser les dépenses de fonctionnement courant se sont accentués en 2010, et ont permis de dégager des marges pour privilégier la modernisation et la remise à niveau des équipements et des infrastructures.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 RAPPORT RELATIF AUX DOTATIONS Présidence de la République 15 -->
 
 ### 2°) Les déplacements
 
@@ -182,7 +174,6 @@ Les dépenses sur cette ligne correspondent à 17,6 % du total des dépenses con
 - transmission du programme du voyage et de la liste des participants dès que possible au Chef du Service financier et aux services concernés pour améliorer la programmation financière en amont d’un déplacement. L’application de ces mesures à compter du second semestre de l’année 2010 a rapidement produit des effets. Les mesures prises visant à limiter le nombre de personnes dans les déplacements officiels et dans les missions préparatoires a entraîné une baisse notable des coûts de transport et d’hébergement. La négociation plus serrée des tarifs de location des véhicules et la surveillance de l’utilisation de ces véhicules ont généré une baisse de 9,7 % des dépenses.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présidence de la République RAPPORT RELATIF AUX DOTATIONS PLR 2010 -->
 
 Le coût des locations immobilières a baissé, en particulier lors des déplacements en France, les locations de salles pour les réunions ayant été moins onéreuses et moins nombreuses. S’agissant des locations mobilières, une baisse importante a été constatée en raison d’une réduction des installations et agencements lors des réunions organisées à l’étranger.
 
@@ -205,7 +196,6 @@ Les impôts et taxes comprennent les impositions locales et la taxe sur les bure
 Les charges exceptionnelles représentent 0,16 % du budget de la Présidence. Elles progressent de 2,5 % par rapport à 2009.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 RAPPORT RELATIF AUX DOTATIONS Présidence de la République 17 -->
 
 Les aides financières accordées au nom du Chef de l’État aux personnes en difficulté, après rapport des services sociaux locaux constituent la quasi-totalité de ces dépenses. Elles ont été stables par rapport à l’année précédente.
 
@@ -240,7 +230,6 @@ Palais,
 - les aménagements de locaux techniques au 2, rue de l’Élysée, pour abriter des installations électriques et informatiques.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Présidence de la République RAPPORT RELATIF AUX DOTATIONS PLR 2010 -->
 
 ### DESCRIPTION DES PRODUITS
 
@@ -263,14 +252,12 @@ Hors dotation annuelle, les produits se sont élevés à 2 019 116 €, soit une
 Le résultat dégagé en 2010 est de 454 803 €. Pour mémoire, il était de 6 000 € en 2007, de 20 660 € en 2008, de  222 536 € en 2009.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 RAPPORT RELATIF AUX DOTATIONS Assemblées parlementaires 21 -->
 
 ### RAPPORT RELATIF AUX DOTATIONS ACCORDÉES AUX
 
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Assemblées parlementaires RAPPORT RELATIF AUX DOTATIONS PLR 2010 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -283,7 +270,6 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 RAPPORT RELATIF AUX DOTATIONS Assemblées parlementaires 23 -->
 
 ## SÉNAT
 
@@ -299,7 +285,6 @@ Conformément aux termes mêmes de l’article 115-II de la loi n° 2001-1275 du
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Assemblées parlementaires RAPPORT RELATIF AUX DOTATIONS PLR 2010 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -314,14 +299,12 @@ L'utilisation de la dotation de la chaîne parlementaire et les résultats des s
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 RAPPORT RELATIF AUX DOTATIONS Conseil constitutionnel 27 -->
 
 ### RAPPORT RELATIF AUX DOTATIONS ACCORDÉES AU
 
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil constitutionnel RAPPORT RELATIF AUX DOTATIONS PLR 2010 -->
 
 ### SITUATION D’ENSEMBLE
 
@@ -370,7 +353,6 @@ Le contentieux électoral n’a pas fait l’objet d’une dotation en 2010, ann
 Dans la même logique que l’action I, cette dotation a été dépassée (+10,75%), en raison de la création de la question prioritaire de constitutionnalité. Notamment, les séances de formation engagées en 2009 se sont poursuivies et, en partenariat avec l’École nationale de la magistrature (ENM) et le Centre national des barreaux (CNB), le Conseil constitutionnel a édité un DVD expliquant la procédure de la QPC et les outils mis à disposition dans ce cadre.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 RAPPORT RELATIF AUX DOTATIONS Conseil constitutionnel 29 -->
 
 <!-- tableau id=p029-t144 pages=29 -->
 - **Titre** : Action IV : Entretien et travaux
@@ -395,7 +377,6 @@ L’application de la révision constitutionnelle du 23 juillet 2008 a entraîn�
 La dotation budgétaire allouée en 2010 est excédentaire de 1 195 893,71 €. Précisons néanmoins que le Conseil constitutionnel a engagé de façon anticipée des dépenses sur l’exercice pour un total de 534 636,47 € et a affecté sans les avoir encore consommés au 31 décembre 3 288 975,07 €, dont 2 257 090,87 € inscrits au budget 2010. Ainsi, le résultat réel s’élève à -526 560,69 €, dû à la mise en œuvre de la révision constitutionnelle du 23 juillet 2008 et la création de la question prioritaire de constitutionnalité, qui n’avait pu être budgétée en juin 2009, lors de l’établissement du budget pour l’année 2010. Ce déficit a été pris en charge en partie sur les recettes propres du Conseil, pour un total de 123 210,73 € qui correspondent aux précomptes des tickets restaurants et des remboursements de prêts sociaux au personnel, aux versements subrogatoires au titre des arrêts maladie des collaborateurs du Conseil, à des remboursements de frais engagés au bénéfice de membres et au versement de la contribution de l’ENM et du CNB à l’édition du DVD sur la QPC. Le reste a été alimenté par le fonds de roulement dans l’attente du versement de la dotation annuelle du Conseil.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil constitutionnel RAPPORT RELATIF AUX DOTATIONS PLR 2010 -->
 
 ### DÉPENSES 2010 – RÉPARTITION EN ACTIONS
 
@@ -418,14 +399,12 @@ Recettes diverses 123 211
 Solde général global 1 195 894
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 RAPPORT RELATIF AUX DOTATIONS Cour de justice de la République 33 -->
 
 ### RAPPORT RELATIF AUX DOTATIONS ACCORDÉES À LA
 
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Cour de justice de la République RAPPORT RELATIF AUX DOTATIONS PLR 2010 -->
 
 ### DOTATION 2010 : COMPARATIF PRÉVISIONS / DÉPENSES RÉELLES COURANTES
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -101,7 +100,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 Cinéma, audiovisuel et expression radiophonique locale PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -142,7 +140,6 @@ La dernière section retrace principalement :
 - en dépenses : les subventions octroyées par le Fonds de soutien à l’expression radiophonique (FSER), au titre du programme « Soutien à l’expression radiophonique locale ».
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Cinéma, audiovisuel et expression radiophonique locale Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -185,7 +182,6 @@ La dernière section retrace principalement :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 Cinéma, audiovisuel et expression radiophonique locale PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -226,14 +222,12 @@ Au total, les recettes 2007 se sont élevées à 508,65 millions € (505,57 mil
 Les recettes de la section 3 sont constituées du produit de la taxe sur les recettes publicitaires de la radio et de la télévision prévue à l’article 302 bis KD du code général des impôts, en ligne 14, et des recettes diverses liées aux régularisations, paiements tardifs, ou demandes de remboursement, en ligne 15.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Cinéma, audiovisuel et expression radiophonique locale Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 En 2007, ces recettes s’élèvent à 25,4 M€, soit une augmentation de 1,3 M€ par rapport au montant prévisionnel inscrit en loi de finances initiale, fixé en fonction du montant de recettes effectives en exécution 2005.
 
 Les raisons de cet écart tiennent à la nature de ces recettes qui dépendent de l’évolution du marché publicitaire de la télévision et de la radio. Depuis la modification du barème de perception de la taxe mentionnée ci-dessus, intervenue au 1er janvier 2005, des écarts importants ont été constatés : + 1,7 M€ en 2005 et 2006. Toutefois, on note en 2007 la stabilisation des recettes : l’évolution du marché publicitaire a conduit en 2007 à un montant de recettes constatées identique à 2006.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 Cinéma, audiovisuel et expression radiophonique locale PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -262,7 +256,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Cinéma, audiovisuel et expression radiophonique locale Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -288,7 +281,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 Cinéma, audiovisuel et expression radiophonique locale PRÉSENTATION DU COMPTE Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -314,7 +306,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 711
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 Industries cinématographiques Programme n° 711 15 -->
 
 ### PROGRAMME 711
 
@@ -331,7 +322,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Industries cinématographiques Programme n° 711 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -372,7 +362,6 @@ L’année 2007 a par ailleurs permis les avancées suivantes :
 \1. Le renforcement des aides en amont de la production en poursuivant l’effort entrepris en faveur des aides sélectives aux industries cinématographiques, notamment l’aide à l’écriture et l’avance sur recettes, et en modernisant les soutiens automatiques aux industries cinématographiques.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 711 Industries cinématographiques 17 -->
 
 \2. Le renforcement des moyens pour inciter les producteurs et les auteurs à intégrer les nouveaux supports de diffusion dans leurs projets grâce à la mise en place d’une aide aux projets conçus pour une exploitation multi-supports, dans un souci de décloisonnement entre le cinéma, l’audiovisuel et le multimédia. Cet appel à projets à suscité un réel engouement puisque plus de 160 dossiers ont été proposés.
 
@@ -405,7 +394,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 - INDICATEUR 5.1 : Part de marché des films français édités sur support vidéo - INDICATEUR 5.2 : Recettes générées par les films vidéo rapportées aux recettes en salle générées par les mêmes films, et comparaison avec les films américains
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Industries cinématographiques Programme n° 711 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -452,7 +440,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 711 Industries cinématographiques 19 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -491,7 +478,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Industries cinématographiques Programme n° 711 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -510,7 +496,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 711 Industries cinématographiques 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -531,7 +516,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Industries cinématographiques Programme n° 711 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -570,7 +554,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 711 Industries cinématographiques 23 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -597,7 +580,6 @@ Action n°03 (27,54%)
 Action n°04 (4,46%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Industries cinématographiques Programme n° 711 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -628,7 +610,6 @@ Environnement : Le CNC intervient en coopération avec les autres bailleurs publ
 Son action s’inscrit par ailleurs dans le cadre d’une concertation très étroite avec l’ensemble des professionnels du cinéma. C’est ainsi, par exemple, que les décisions d’attribution des aides sélectives sont prises sur avis de commissions composées de représentants des secteurs concernés.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 711 Industries cinématographiques 25 -->
 
 Pilotage et acteurs : Le directeur général du CNC est le responsable du programme. Dans l’exercice de certaines des missions relevant de ce programme, le CNC s’appuie sur le réseau des conseillers cinéma et audiovisuel des DRAC (directions régionales à l’action culturelle), dont les rémunérations sont imputées sur le programme de la mission « Culture » intitulé « Transmission des savoirs et démocratisation de la culture ». Ces conseillers dans les DRAC sont les interlocuteurs privilégiés des collectivités territoriales, dont l’implication dans le champ de la production cinématographique va croissante. Les crédits du compte d’affectation spéciale ne font cependant l’objet d’aucune déconcentration.
 
@@ -643,7 +624,6 @@ ACTION n° 03 : Diffusion
 ACTION n° 04 : Fonction support
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -692,7 +672,6 @@ Explications : ces données portent sur les films français au sens de l’agré
 Précision méthodologique : les festivals retenus sont ceux de Cannes, Berlin, Venise, Locarno, Toronto et San Sebastien. Seules les sélections officielles des festivals sont prises en considération (pour Toronto, il s’agit de la sélection « Vision »). Source des données : CNC.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 711 Industries cinématographiques 27 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -734,7 +713,6 @@ Explications : cet indicateur mesure la part des premiers et deuxièmes films ay
 Explications : les festivals retenus sont ceux de Cannes, Berlin, Venise, Locarno, Toronto et San Sebastien. Seules les sélections officielles des festivals sont prises en considération (pour Toronto, il s’agit de la sélection « Vision »). Source des données : CNC.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### INDICATEUR 2.3 : Part des films d’animation, documentaires ou expérimentaux, parmi les films de court métrage soutenus
 
@@ -768,7 +746,6 @@ Une volonté politique forte a en effet permis il y a deux ans d’augmenter de 
 La sélection et les prix obtenus par de nombreux courts métrages français dans les festivals nationaux et internationaux témoigne de la vitalité du secteur, comme le prouve notamment  la sélection de deux courts métrages français aux Oscars 2008 et l’Oscar obtenu par le court-métrage Le Mozart des pickpockets de Philippe Pollet-Villard.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 711 Industries cinématographiques 29 -->
 
 ### OBJECTIF n° 3 : Contribuer à une répartition de l’offre cinématographique équilibrée sur l’ensemble du territoire
 
@@ -809,7 +786,6 @@ Par ailleurs, certains mécanismes influent indirectement sur les choix opérés
 En 2007, si le nombre de projets reste relativement constant, le coût de ces projets en revanche connaît une forte expansion car l’évolution des normes, et en particulier la mise en accessibilité pour les personnes à mobilité réduite, entraîne de lourdes restructurations ou même  la création de nouveaux lieux, la rénovation de l’existant s’avérant trop coûteuse ou impossible. Dans ce contexte de hausse des coûts, l’effet de levier de l’aide sélective est de plus en plus important.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### OBJECTIF n° 4 : Favoriser l’attractivité du territoire national et l’implication des collectivités territoriales
 
@@ -848,7 +824,6 @@ Le dispositif ainsi mis en place en 2004 a suscité un engouement très fort des
 L’implication croissante des collectivités territoriales dans le financement du cinéma participe d’un effort plus général de soutien à la localisation des tournages sur le territoire français. En effet, cette politique repose en priorité sur le dispositif de crédit d’impôt mis en place en 2004. Le crédit d’impôt qui s’inscrit, comme le compte de soutien automatique, dans la problématique plus globale du soutien économique au secteur de la production cinématographique, incite en outre fortement les entreprises de production à localiser en France le tournage et les travaux de post-production des œuvres cinématographiques, développe l’emploi des techniciens et ouvriers de la production et favorise le recours aux industries techniques établies en France.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 711 Industries cinématographiques 31 -->
 
 L’indicateur n° 1, qui rend compte du nombre de semaines de tournages réalisés en France depuis 2004, confirme l’effet positif du crédit d’impôt cinéma qui génère sur le territoire français aussi bien des retombées économiques vertueuses qu’un développement culturel renouvelé. Ainsi, en 2007, sur les 185 films d'initiative française agréés, 120 ont fait l'objet d'une demande d'agrément provisoire de crédit d'impôt (119 sur 164 films d'initiative française en 2006), dont 40 premiers films et 25 deuxièmes films. L’objectif visé est, après une forte augmentation du nombre de semaines de tournage en 2004, une consolidation de cet indicateur autour de 72 % (il atteint 73,2 % en 2007).
 
@@ -886,7 +861,6 @@ Le marché de la vidéo, après un développement rapide lié à l’explosion r
 - en incitant les éditeurs vidéo à accroître leur participation au financement du cinéma français ; les indicateurs nos 1 et 2 visent à mesurer l’efficacité des aides automatiques à ce secteur ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 - en adaptant ses aides financières au secteur de la vidéo ; concomitamment, l’assiette de la taxe sur les ventes et les locations de vidéogrammes a été élargie le 1er juillet 2003 ; et les services de vidéo à la demande sont assujettis à cette taxe depuis le 1er juillet 2004.
 
@@ -897,7 +871,6 @@ Afin de satisfaire ces objectifs, le CNC cherche à augmenter progressivement la
 Par ailleurs, le CNC cherche également à augmenter les recettes générées par les films en vidéo rapportés aux recettes générées par les mêmes films (indicateur 5.2.). A ce stade de l’année, les informations permettant de renseigner cet indicateur sont indisponibles.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 711 Industries cinématographiques 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -924,7 +897,6 @@ Par ailleurs, le CNC cherche également à augmenter les recettes générées pa
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Industries cinématographiques Programme n° 711 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p034-t170 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -954,7 +926,6 @@ Par ailleurs, le CNC cherche également à augmenter les recettes générées pa
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 711 Industries cinématographiques 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -990,7 +961,6 @@ Ces dépenses correspondent :
 4°/  au financement d’un fonds de garantie de crédits bancaires destinés au financement des productions cinématographiques de sociétés indépendantes, géré par l’Institut pour le financement du cinéma et des industries culturelles (IFCIC), pour un montant de 2,5 millions €.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Industries cinématographiques Programme n° 711 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p036-t176 pages=36 -->
 - **Titre** : ACTION n° 02 : Distribution et promotion
@@ -1034,7 +1004,6 @@ Le montant des crédits destinés à ces soutiens automatiques résulte de l’a
 - le CNC finance également une part importante du budget de l’association UNIFRANCE Film International, structure chargée de la promotion du cinéma français dans le monde. Les autres ressources de l’association proviennent des recettes de fonctionnement et d’une subvention du ministère des Affaires étrangères.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 711 Industries cinématographiques 37 -->
 
 <!-- tableau id=p037-t189 pages=37 -->
 - **Titre** : ACTION n° 03 : Diffusion
@@ -1068,7 +1037,6 @@ Le soutien du secteur de l’exploitation et de l’édition vidéographique op�
 5°/  d’autres aides sélectives à la diffusion : elles  soutiennent la diffusion auprès des publics de jeunes (aide au tirage de copies de films pour les dispositifs scolaire d’actions sur le cinéma) ; elles contribuent également aux financements de l’Agence pour le développement régional du cinéma (ADRC), qui favorise le maintien d’un cinéma de proximité et un réseau de salles diversifié.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Industries cinématographiques Programme n° 711 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p038-t192 pages=38 -->
 - **Titre** : ACTION n° 04 : Fonction support
@@ -1102,7 +1070,6 @@ Le transfert en 2007 au CNC du recouvrement de la taxe sur le prix des entrées 
 # PROGRAMME 712
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 Industries audiovisuelles Programme n° 712 41 -->
 
 ### PROGRAMME 712
 
@@ -1119,7 +1086,6 @@ Le transfert en 2007 au CNC du recouvrement de la taxe sur le prix des entrées 
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Industries audiovisuelles Programme n° 712 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1156,7 +1122,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 - INDICATEUR 2.1 : Pourcentage en volume et en montant des aides attribuées aux producteurs indépendants rapportées à la production aidée totale
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 712 Industries audiovisuelles 43 -->
 
 - INDICATEUR 2.2 : Volume d’heures de production audiovisuelle aidée par genre rapporté au volume total d’heures de production audiovisuelle aidée
 
@@ -1165,7 +1130,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 - INDICATEUR 3.1 : Part du temps de tournage réalisé en France
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Industries audiovisuelles Programme n° 712 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1212,7 +1176,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 712 Industries audiovisuelles 45 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1251,7 +1214,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Industries audiovisuelles Programme n° 712 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p046-t237 pages=46 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1270,7 +1232,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 (*) y.c. FDC et ADP
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 712 Industries audiovisuelles 47 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1291,7 +1252,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Industries audiovisuelles Programme n° 712 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -1336,15 +1296,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 712 Industries audiovisuelles 49 -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Industries audiovisuelles Programme n° 712 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Industries audiovisuelles Programme n° 712 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1371,7 +1328,6 @@ Action n°03 (0,69%)
 Action n°04 (4,62%)
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 712 Industries audiovisuelles 51 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1410,7 +1366,6 @@ ACTION n° 03 : Soutien aux industries techniques
 ACTION n° 04 : Fonction support
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Industries audiovisuelles Programme n° 712 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1445,7 +1400,6 @@ Sur un marché des industries de programmes audiovisuels atomisé et en constant
 En 2007, la part du soutien automatique notifié aux 10 premières sociétés est de 18,1 %, contre une prévision qui ciblait à 23-24 %. Ce ratio doit cependant être relativisé, compte tenu des recompositions en cours des entreprises de production audiovisuelle. Ainsi, il devrait être amené à progresser de nouveau au cours des prochaines années.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 712 Industries audiovisuelles 53 -->
 
 ### OBJECTIF n° 2 : Enrichir l’offre de programmes et soutenir l’innovation audiovisuelle
 
@@ -1482,7 +1436,6 @@ En 2007, d’une part, le pourcentage des aides attribuées aux producteurs ind�
 D’autre part, conformément à l’objectif de diversification des genres dans le financement de la production audiovisuelle aidée, le volume d’heures de production audiovisuelle aidée dans le domaine de la fiction rapporté au volume total d’heures de production audiovisuelle aidée a progressé entre 2006 et 2007 (21,9 %), mais reste en deçà des objectifs fixés, ce qui peut s’expliquer par le fait que l’année 2007 est une année de transition pour ce genre de programmes qui est en plein renouvellement. Par ailleurs, le volume d’heures de production audiovisuelle aidée dans le domaine de l’animation rapporté au volume total d’heures de production audiovisuelle aidée a légèrement diminué entre 2006 et 2007 (8,5 %), compte tenu des bons résultats obtenus en 2006, mais reste proche de l’objectif fixé pour l’année 2007.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Industries audiovisuelles Programme n° 712 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### OBJECTIF n° 3 : Favoriser l’attractivité du territoire national
 
@@ -1509,7 +1462,6 @@ L’implication croissante des collectivités territoriales dans le financement 
 L’indicateur n° 1, qui rend compte du nombre de jours de tournages réalisés en France depuis 2005, confirme l’effet positif du crédit d’impôt audiovisuel, lequel génère sur le territoire français aussi bien des retombées économiques vertueuses qu’un développement culturel renouvelé. Après une forte augmentation du nombre de jours de tournage en France en 2005 et 2006, l’objectif visé de consolidation de cet indicateur autour de 90 % est atteint en 2007 avec 90,7 % des jours de tournage des films français effectués en France.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 712 Industries audiovisuelles 55 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1536,7 +1488,6 @@ L’indicateur n° 1, qui rend compte du nombre de jours de tournages réalisés
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Industries audiovisuelles Programme n° 712 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p056-t170 pages=56 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1566,7 +1517,6 @@ L’indicateur n° 1, qui rend compte du nombre de jours de tournages réalisés
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 712 Industries audiovisuelles 57 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1606,7 +1556,6 @@ Enfin, des « subventions de réinvestissement complémentaire » peuvent être 
 4°/  financement d’un fonds de garantie de crédits bancaires destinés au financement des productions audiovisuelles géré par l’Institut pour le financement du cinéma et des industries culturelles (IFCIC), pour un montant de 2,45 millions €.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Industries audiovisuelles Programme n° 712 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p058-t173 pages=58 -->
 - **Titre** : ACTION n° 02 : Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers
@@ -1653,7 +1602,6 @@ Ces crédits sont destinés :
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 712 Industries audiovisuelles 59 -->
 
 La totalité des crédits concernés sont des crédits d’intervention destinés au soutien des industries techniques qui, par les équipements et les prestations techniques qu’elles fournissent, participent au développement de la création. Ces aides ont pour objet d’accompagner les mutations de l’ensemble du secteur liées à la généralisation de l’utilisation des technologies numériques.
 
@@ -1689,7 +1637,6 @@ Le transfert en 2007 au CNC du recouvrement de la taxe sur le prix des entrées 
 # PROGRAMME 713
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2007 Soutien à l’expression radiophonique locale Programme n° 713 61 -->
 
 ### PROGRAMME 713
 
@@ -1706,7 +1653,6 @@ Le transfert en 2007 au CNC du recouvrement de la taxe sur le prix des entrées 
 <!-- /sommaire -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Soutien à l’expression radiophonique locale Programme n° 713 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1735,14 +1681,12 @@ L’année 2007 a été marquée par l’entrée en vigueur, le 28 février, du 
 - INDICATEUR 1.1 : Part des radios bénéficiant d’une subvention sélective - INDICATEUR 1.2 : Part des subventions sélectives au sein du Fonds de soutien à l’expression radiophonique
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 713 Soutien à l’expression radiophonique locale 63 -->
 
 ### OBJECTIF 2 : Diversifier les ressources des radios locales associatives
 
 - INDICATEUR 2.1 : Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d’affaires
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Soutien à l’expression radiophonique locale Programme n° 713 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1781,7 +1725,6 @@ L’année 2007 a été marquée par l’entrée en vigueur, le 28 février, du 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2007 Soutien à l’expression radiophonique locale CRÉDITS DU PROGRAMME Programme n° 713 65 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1812,7 +1755,6 @@ L’année 2007 a été marquée par l’entrée en vigueur, le 28 février, du 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Soutien à l’expression radiophonique locale Programme n° 713 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p066-t237 pages=66 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1832,7 +1774,6 @@ L’année 2007 a été marquée par l’entrée en vigueur, le 28 février, du 
 (*) y.c. FDC et ADP
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2007 Soutien à l’expression radiophonique locale CRÉDITS DU PROGRAMME Programme n° 713 67 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1853,7 +1794,6 @@ L’année 2007 a été marquée par l’entrée en vigueur, le 28 février, du 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Soutien à l’expression radiophonique locale Programme n° 713 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1874,7 +1814,6 @@ Action n°01 (99,95%)
 Action n°02 (0,05%)
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 713 Soutien à l’expression radiophonique locale 69 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1903,7 +1842,6 @@ ACTION n° 01 : Soutien à l’expression radiophonique locale
 ACTION n° 02 : Fonction support
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Soutien à l’expression radiophonique locale Programme n° 713 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1938,7 +1876,6 @@ Le soutien aux radios associatives tel que prévu à l’article 80 de la loi du
 L’année 2007, première année d’application de la réforme, a été marquée par l’augmentation importante du nombre de bénéficiaires de la subvention sélective à l’action radiophonique (+ 86 radios) par rapport au système de majoration antérieure. Cette augmentation est notamment due à l’introduction de nouveaux critères d’attribution de la subvention sélective (notamment le critère de la part de programme produits par la radio)
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 713 Soutien à l’expression radiophonique locale 71 -->
 
 Cette augmentation du nombre de bénéficiaires conduit mécaniquement à l’augmentation de l’indicateur 1.1 et le porte au-delà de la cible 2010.
 
@@ -1961,7 +1898,6 @@ Précisions méthodologiques : l’indicateur est calculé en rapportant le mont
 La part moyenne des ressources propres des radios dans les produits d’exploitation permet de prendre la mesure de l’importance de l’aide versée pour les radios associatives. Il tend à circonscrire le niveau de subvention publique et à mesurer les efforts effectués par les radios pour diversifier leurs ressources.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Soutien à l’expression radiophonique locale Programme n° 713 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1984,7 +1920,6 @@ La part moyenne des ressources propres des radios dans les produits d’exploita
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 713 Soutien à l’expression radiophonique locale 73 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -2049,7 +1984,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Soutien à l’expression radiophonique locale Programme n° 713 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2088,7 +2022,6 @@ L’origine des recettes des radios est très variable :
 - les autres ressources dont bénéficient les radios de catégorie A proviennent des aides à l’emploi versées pour le compte de l’État par le CNASEA (principal bailleur public après le FSER), de l’Agence nationale pour la cohésion sociale et l’égalité des chances (ACSE), des subventions des collectivités locales, du produit de certaines activités radiophoniques ou non radiophoniques, des cotisations et des dons. La part des dons des communautés ou institutions religieuses est parfois considérable pour les radios confessionnelles.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 713 Soutien à l’expression radiophonique locale 75 -->
 
 Au titre de l’année 2007, le montant des engagements de subventions du FSER en faveur des radios locales associatives s’élève à 25,4 M€, contre 24,9 M€ en 2006 :
 

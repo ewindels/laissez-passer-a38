@@ -103,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Publications officielles et information administrative
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -122,7 +121,6 @@ Dans le domaine de diffusion légale, le programme relatif aux nouveaux outils d
 La mission de renseignement administratif a été développée conformément aux orientations du plan stratégique à travers notamment le site « service-public.fr », qui a dépassé les 600 millions de visites en 2023. Les travaux menés en 2023 ont porté sur la refonte de l’information et du parcours usagers concernant des moments de vie prioritaires (décès d’un proche, « je pars, je vis, je reviens de l’étranger »). Pour renforcer cette approche par événement de vie, la DILA a travaillé en lien avec la direction interministérielle de la transformation publique (DITP) à l’amélioration de la relation à l’usager sur des moments de vie prioritaires pour le Gouvernement. Dans le cadre de la politique d’ouverture des données publiques, une API de l’annuaire de l’administration française de service-public.fr a été développée par la DILA sur la base des jeux de données de service-public.fr déjà disponibles sur data.gouv.fr. Cette nouvelle interface est accessible sur api.gouv.fr depuis le 11 décembre 2023. Cette API, libre d’accès et gratuite, facilite l’accès et la réutilisation des données de l’annuaire de Service-public.fr.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 Concernant la mission d’ouverture au débat public, la complémentarité entre le site « vie-publique.fr » et les publications sous la marque la Documentation française a été renforcée. Les évolutions ont permis la mise en production en 2023 des nouvelles fiches proposant plusieurs niveaux de lecture, très appréciées des usagers, ou encore le développement de nouveaux formats comme les capsules audios.
 
@@ -159,7 +157,6 @@ Commentaires : C’est à la fois un indicateur de performance par la progressio
 Après avoir franchi le seuil des 500 millions en 2021, le site service-public.fr passe la barre des 600 millions de visites en 2023. La fréquentation du site continue d’observer une hausse en 2023 avec 605,4 millions de visites, soit une progression de 4,8 % par rapport à 2022. La cible initiale au PAP 2023 de 560 millions est dépassée. Ce bon résultat témoigne ainsi de la forte utilité et modularité des services proposés. Les usagers ont consulté majoritairement les informations suivantes, en nombre de visites : le renouvellement de la carte d’identité (6 millions), l’acte de naissance (5,4 millions), le livret d’épargne populaire (4,7 millions), les indemnités carburant (4,6 millions), les frais professionnels et barèmes kilométriques (3 millions), les nouvelles obligations de déclaration des logements (2,7 millions) et la vente ou le don de son véhicule (2 millions).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 Le site a poursuivi la diversification et la personnalisation de son offre avec notamment la refonte du « comment faire si… un proche est décédé », en coordination avec la DITP, pour développer l’approche par moments de vie sur le site service-public.fr, complété par un dispositif dédié de rappel téléphonique par le Centre d’appels interministériel et un guide papier édité et imprimé par la DILA en partenariat également avec la DITP et expérimenté dans la Moselle et le Finistère. Le déploiement progressif de nouveaux services opérationnels avec par exemple, la prise de rendez-vous avec les commissariats et le téléservice permettant de retrouver son véhicule en fourrière, a contribué à l’augmentation de la fréquentation, alors même que l’audience 2022 avait bénéficié de l’élection présidentielle et des élections législatives du fait des démarches afférentes. Par ailleurs, le site service-public.fr a remporté le prix de la meilleure campagne SEO 2023 dans le cadre des SEMY Awards 2023. Le SEO concerne l’optimisation des moteurs de recherche. Ce sont des techniques visant à améliorer le positionnement d’une page d’un site ou d’une application web dans la page de résultats d’un moteur de recherche.
 
@@ -174,7 +171,6 @@ Par ailleurs, Bercy infos Entreprises du ministère de l’économie et entrepre
 Entreprendre.service-public.fr est depuis mai 2023 sur Linkedin. Les objectifs de ce compte sont de toucher plus largement les usagers professionnels, de les accompagner sur les sujets métiers et questions relatives à leur activité, de valoriser l’expertise du site entreprendre.service-public.fr sur les questions administratives et d’entrepreneuriat.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 Service-public.fr est également sur Instagram depuis décembre 2023, un moyen de toucher les jeunes, public que la DILA cible plus particulièrement.
 
@@ -220,7 +216,6 @@ C’est ainsi qu’en 2023, des montées de versions majeures ont été effectu�
 - Poursuite des travaux d’amélioration de l’accessibilité.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 Le site Légifrance a déployé le 8 février 2024 une nouvelle version intégrant des évolutions importantes et de nombreux correctifs. Dans le cadre de l’objectif de faciliter l’accès au droit, l’accent est mis avec cette version sur le soutien aux non professionnels du droit par l’intégration dans les textes d’un onglet « informations pratiques ». Ces nouveaux espaces proposent des liens directs des textes de Légifrance vers les fiches du site internet service-public.fr, permettant aux utilisateurs d’accéder à des informations complémentaires relatives au sujet en cours de consultation.
 
@@ -254,7 +249,6 @@ Le nombre de visites sur le site vie-publique.fr en 2023 est de 29,4 millions co
 Par ailleurs, le site a également souffert, au cours de l’année, de problèmes techniques qui ont eu un impact sur la comptabilisation de la fréquentation des différentes rubriques du site (5 jours en octobre) et de l’indisponibilité du site (4 jours en juillet ; à plusieurs reprises en novembre). Les thèmes en lien avec l’actualité politique se sont imposés en 2023. Grâce à son bon référencement naturel, le site a connu des pics de consultation à l’occasion du déclenchement du 49.3 pour le vote de la réforme des retraites (438 524 visites sur une journée) et lors du vote de la loi immigration (557 632 visites sur une journée). Les pages les plus visitées et le top 5 des sujets les plus populaires en 2023 ont été : le panorama des lois consacré au projet de loi immigration (1,5 million de visites), le panorama des lois consacré à la réforme des retraites (766 228 visites), la fiche sur le 49.3 (585 860 visites), la fiche sur la motion de censure (484 828 visites).
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 Les autres sujets qui ont été les plus consultés, suivent également l’actualité 2023, avec notamment la brève « réforme des retraites : les annonces de la Première ministre » (114 999 visites) et l’éclairage sur « l’évolution des droits des femmes – chronologie » (111 957 visites). Afin de conserver la qualité et la fiabilité des produits, une politique de mise à jour systématique des fiches de vie-publique.fr a été mise en place, permettant ainsi, de renforcer la fiabilité et de garantir la fraicheur des informations.
 
@@ -267,7 +261,6 @@ Par ailleurs, une enquête en ligne de satisfaction a été réalisée pendant 6
 Une plus grande visibilité a été donnée aux publications qui sont désormais référencées sur l’ensemble des pages du site dans la perspective d’une complémentarité accrue entre le site vie-publique et les publications de la Documentation française. De plus, le parcours usager des abonnements aux revues redéfini et simplifié en 2022 a été mis en ligne début 2023, permettant ainsi une meilleure lisibilité et une mise en valeur des nouvelles offres.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation budgétaire
 
@@ -304,7 +297,6 @@ Une plus grande visibilité a été donnée aux publications qui sont désormais
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 <!-- tableau id=p015-t184 pages=15 -->
 - **Titre** : Constatation des recettes
@@ -346,7 +338,6 @@ L’exécution 2023 des recettes encaissées du BAPOIA s’établit à 184,7 M�
 Par ailleurs, l’entrée en vigueur depuis le 1er janvier 2023 des dispositions relatives à l’extension de la gratuité de la publication au JOLD de l’annonce préalable au changement de nom pour motif légitime a conduit la DILA à revoir, en cours de gestion, la répartition du montant prévisionnel des recettes encaissées. La prévision de 0,6 M€ au JOLD a ainsi été ramenée à 0 au document prévisionnel unique (DPU) et celle du BALO révisée à la hausse de 0,6 M€ mettant ainsi la prévision en cohérence avec l’exécution constatée ces dernières années (7 M€ en 2021 et en 2020).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Les recettes d’annonces légales
 
@@ -371,7 +362,6 @@ Les recettes d’annonces légales publiées au JOLD s’établissent à 0,03 M�
 Enfin les encaissements au titre de la publication d’annonces au BALO sont supérieurs de 0,7 M€ à la prévision ajustée (+11 %) et présentent un niveau d’exécution (7,3 M€) quasi-stable par rapport à celui constaté en 2022 comme indiqué supra. Pour rappel, le BALO contribue à la transparence économique en diffusant notamment les avis de convocation aux assemblées générales, les comptes annuels et des opérations financières telles que les augmentations de capital.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 17 -->
 
 ###### Les recettes hors annonces
 
@@ -414,7 +404,6 @@ Enfin, avec un montant au 31 décembre 2023 qui s’établit 1,2 M€, les encai
 - et des recettes exceptionnelles (0,4 M€).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -448,7 +437,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -472,7 +460,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -520,7 +507,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 623 : Édition et diffusion
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -559,7 +545,6 @@ Dans le cadre de sa mission de diffusion légale et d’accès au droit, la DILA
 Après la refonte des sites économiques en 2022 - qui, au-delà de leur sécurisation, se manifeste pour l’usager par une ergonomie profondément modernisée grâce au système de design de l’État - les premières évolutions ont été réalisées à la suite des retours des usagers. Une nouvelle plateforme d’intégration des annonces de marchés publics (PIAMP) a été développée permettant notamment la diffusion des nouveaux formulaires européens d’avis de marchés.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 Concernant l’information administrative, la nouvelle version du site « service-public.fr » ouverte en 2022 a atteint 605,4 millions de visites en 2023 (+4,8 % en dépit des pics de fréquentation liés au déroulement des élections présidentielles puis législatives en 2022). Des évolutions continues ont été réalisées en 2023 autour notamment des moments de vie prioritaires fixés par le comité interministériel de la transformation publique (CITP). Le premier a été la perte d’un proche et a abouti à la refonte de la démarche « Comment faire si un proche est décédé », en ligne depuis mars 2023. La DILA participe également aux travaux sur d’autres moments de vie prioritaires comme : « je pars, je vis, je reviens de l’étranger ». Par ailleurs, le site entreprendre.service-public.fr, site de référence pour l’information et les démarches administratives des entrepreneurs et créateurs d’entreprise, voit son succès confirmé avec une hausse de 39 % du nombre de visites en 2023 pour atteindre 42 millions. Une collaboration inédite a démarré avec la direction générale des entreprises du ministère de l’économie, des finances et de la souveraineté industrielle et numérique aboutissant, le 19 janvier 2024, à la diffusion de la première lettre d’information, conjointement réalisée par Bercy Infos Entreprises et la rédaction d’Entreprendre.Service-public.fr, à destination de 800 000 abonnés. Des évolutions ont été également été réalisées sur le site « vie-publique.fr » pour proposer de nouveaux formats et de nouveaux partenariats ont été initiés. La production éditoriale a également été riche en 2023 avec 203 titres dont 71 nouveautés, 28 retirages et 104 produits numériques (PDF et e-pub). La revue Questions internationales a fêté ses 20 ans d’existence avec de nombreux événements qui ont mis en avant la revue et ont contribué aux très bonnes ventes des numéros parus cette année comme Géopolitique des matières premières ou le numéro anniversaire La France dans le monde. En s’appuyant sur la mise en place d’une comptabilité analytique, les tarifs des publications ont été revus à la hausse sans compromettre l’augmentation du nombre de lecteurs. Conformément aux orientations du plan stratégique concernant l’imprimerie, la rotative a été complétement arrêtée fin 2022 et la plupart des travaux a pu être réorientée vers les machines feuilles. L’organisation de l’imprimerie a été revue pour tenir compte de l’évolution de l’activité : un accord avec les organisations syndicales de la SACIJO permettant de faire travailler des imprimeurs à l’expédition-finition sur certains services a été mis en œuvre. En outre, un plan de départ volontaire concernant les imprimeurs a été signé avec la SACIJO et entre en vigueur en 2024.
 
@@ -574,7 +559,6 @@ Concernant l’information administrative, la nouvelle version du site « servic
 ##### INDICATEUR 1.3 : Améliorer la productivité et réduire l'impact environnemental
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -610,7 +594,6 @@ L’activité de la commande publique, très soutenue en 2023, explique pour par
 À la suite de la mise en service de la nouvelle version du site internet en juillet 2022, une campagne de purge des comptes a été réalisée et s’est poursuivie en 2023. Elle a permis de ne maintenir que les comptes réellement actifs. Le nettoyage des comptes inactifs et la mise en place du renouvellement des comptes, où il a été demandé à chaque détenteur de compte de confirmer son souhait de conserver son abonnement et de réinitialiser le mot de passe de son compte, ont eu un impact important sur leur volumétrie. Il en résulte 13 381 comptes ouverts en 2023, un nombre bien inférieur à la cible de 170 000 comptes, qui n’anticipait pas l’impact de la purge, et à l’année 2022 (25 294 comptes).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 #### INDICATEUR
 
@@ -647,7 +630,6 @@ La nouvelle version de STILA Nouvelle Génération JO a été mise en production
 - nettoyer des processus permettant une optimisation des temps de traitement et des outils de pilotage pour la production du Journal officiel.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -678,7 +660,6 @@ Pour rappel, la gâche papier est générée principalement lors de la mise en p
 Les actions de maintenance préventive et curative sont réalisées régulièrement afin de fiabiliser et de conserver les machines de production dans un état optimal. Le processus de production est analysé en permanence avec les imprimeurs, dans des ateliers qualité hebdomadaires qui sont l’occasion d’analyser la gâche papier constatée et de décider d’actions à mettre en place pour la réduire. Grâce notamment à ces actions, la gâche papier de l’imprimerie a connu une baisse très significative passant de 311 tonnes en 2016 à 81 tonnes en 2021 et à 13,6 tonnes en 2023.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 ## Présentation des crédits
 
@@ -717,7 +698,6 @@ Les actions de maintenance préventive et curative sont réalisées régulièrem
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -766,7 +746,6 @@ Les actions de maintenance préventive et curative sont réalisées régulièrem
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -797,7 +776,6 @@ Les actions de maintenance préventive et curative sont réalisées régulièrem
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -844,7 +822,6 @@ Le coût du programme, affiché dans le panorama des grands projets numériques 
 - 12,0 M€ de coût de fonctionnement du SI sur deux ans (renseignés à la demande de la DINUM), soit un coût d’environ 5,9 M€ par an, très proche du coût actuel de fonctionnement de la chaîne applicative permettant la production quotidienne du Journal officiel (coût là encore qui aurait perduré qu’il y ait ou non le programme NOPN).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 Dans le tableau de coût détaillé supra, il n’a été ainsi rendu compte exhaustivement que des coûts directs d’investissement qui représentent le véritable surcoût qu’entraîne le programme. Les coûts indirects (coût des personnels) et de fonctionnement du SI seraient équivalents pour le maintien de l’actuelle chaîne régalienne avec ou sans le programme NOPN.
 
@@ -879,7 +856,6 @@ Lancé en janvier 2021 par le secrétariat général du Gouvernement (SGG) et la
 Après une année consacrée à initier les travaux (conduite d’une étude détaillée, échange avec les partenaires et futurs utilisateurs, constitution des équipes et des budgets), le programme a été présenté en tout début d’année 2022 à la direction interministérielle du numérique (DINUM) qui, après consultation de la direction des achats de l’État (DAE), de la direction du Budget (DB) et de l’agence nationale de sécurité des systèmes d’information (ANSSI), a émis un avis conforme sur sa faisabilité et sa soutenabilité. Depuis lors, le programme a intégré le panorama des grands projets numériques de l’État et a débuté sa phase de réalisation. Une assistance à maîtrise d’ouvrage a accompagné la direction de programme entre octobre 2021 et octobre 2023. Des maîtrises d’œuvre pour le développement de l’éditeur légistique EDILE, d’une part, et l’industrialisation d’une solution de consolidation par l’intelligence artificielle nommée « THEIA », d’autre part, ont fait l’objet d’appels d’offre notifiés respectivement en avril et en novembre 2022. Le programme s’appuie sur l’actuelle chaîne applicative, notamment SOLON (plateforme de partage des projets de textes utilisés par l’ensemble des ministères, le Conseil d’État, le Parlement) et Légifrance (portail de diffusion du droit sur internet) pour déployer progressivement, dès 2023, de nouvelles briques applicatives modernisant, remplaçant ou complétant celles existantes. Cela permettra d’expérimenter de nouveaux usages, de favoriser la conduite du changement et d’obtenir des résultats intermédiaires jusqu’à la mise en place d’un cercle vertueux de production et d’enrichissement de la donnée tout au long du parcours du texte.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 Outre l’évolution des applications existantes (conduite tout au long du programme), l’année 2023 a permis d’atteindre le premier palier du programme à savoir :
 
@@ -912,7 +888,6 @@ L’avancement des travaux a conduit à la réévaluation des coûts d’investi
 et ce, malgré les mesures d’économie prises telles que l’arrêt de l’assistance à maîtrise d’ouvrage (alors même que la consommation sur ce poste est bien inférieure au coût habituel sur ce type de projet) ou la limitation des développements sur l’application THEIA.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 Ce coût réévalué intègre :
 
@@ -941,14 +916,12 @@ La réduction partielle de la charge de travail des agents de l’administration
 Seules ont été retenues les réductions de charge de travail pour les agents de l’administration (excluant les économies et gains pour l’État non chiffrables et ceux pour les acteurs économiques). Ces gains ont été estimés une fois l’ensemble des outils déployés et utilisés, soit au plus tôt à horizon 2026. Ils sont intégrés de manière progressive afin de tenir compte de différents délais (mise en production, adhésion par les utilisateurs, réorganisation…).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 L’effet cumulé des espérances de gains directs et indirects, excluant les gains non chiffrables (gains dépendant de l’adhésion d’autres institutions, effets de l’amélioration de l’accessibilité du droit sur l’activité économique et donc les recettes fiscales) est évalué, selon l’annexe fournie lors de la MAREVA, à 17 ETP (répartis entre le SGG, la DILA, les ministères et toute autre administration) à l’issue de la mise en production du nouveau SI, soit en 2026, et atteindra 48 ETP à horizon 2029.
 
 Il est à noter enfin que, compte tenu de l’effet diffus de la réduction de la charge de travail au sein de l’administration, le gain réel en termes d’ETP sera difficile à contrôler.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t171 pages=35 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -982,7 +955,6 @@ Il est à noter enfin que, compte tenu de l’effet diffus de la réduction de l
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1021,7 +993,6 @@ Programmés en loi de finances initiale (LFI) pour 2023 à hauteur de 29 879 441
 La section des opérations courantes de l’action 1 du programme 623 couvre les crédits de fonctionnement nécessaires à la production et la diffusion de la norme juridique, au traitement de l’information légale et aux dépenses liées à l’infrastructure et la sécurité informatiques. La consommation 2023 de ces crédits s’élève à 20 225 983 € en AE et 20 823 124 € en CP pour une prévision initiale de 23 709 441 € en AE et 23 125 952 € en CP.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 Les crédits relevant de la sous-action 1 « Diffusion légale », évalués en LFI 2023 pour 9 378 784 € en AE et 9 252 370 € en CP ont été exécutés à hauteur de 7 432 067 € en AE et 7 097 839 € en CP et concernent les activités budgétaires suivantes :
 
@@ -1042,7 +1013,6 @@ En 2023, les coûts d’hébergement applicatif du domaine de l’information l�
 Exécutées pour un montant total s’élevant à 30 758 € en AE, les dépenses relatives aux études générales, audits de échanges ont été initialement chiffrées au PAP 2023 à 100 000 € en AE et en CP. Les crédits relevant de la sous-action 2 « Infrastructure et sécurité informatiques » ont été budgétés en LFI 2023 à hauteur de 14 330 657 € en AE et 13 873 582 € en CP. Ces crédits ont été exécutés à hauteur de 12 793 916 € en AE et 13 725 286 € en CP. Cette sous-consommation constatée, s’explique principalement par l’internalisation de certaines opérations relatives à la sécurité des sites internet et applications, dont les dépenses s’étaient fortement accrues en 2022.  Les crédits couverts par cette sous-action concernent ainsi les activités budgétaires suivantes :
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 ###### 1) Les services d’infrastructures informatiques
 
@@ -1075,7 +1045,6 @@ Les crédits relatifs aux services applicatifs déclinés par domaines (pilotage
 Les dépenses d’applications d’infrastructure rattachées à la sous-action 2 portent sur la maintenance des outils du studio graphique ainsi que les licences associées. Elles ont été exécutées à hauteur de 2 085 453 € en AE et 1 956 430 € en CP contre une dotation prévue au PAP de 2 482 621 € en AE et 2 429 289 € en CP.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 ##### Les opérations en capital (T5)
 
@@ -1100,7 +1069,6 @@ Les investissements portés par la sous-action 2 « Infrastructure et sécurité
 - L’augmentation des puissances de calcul de Nogent-sur-Marne et Rosny-sous-Bois, initialement prévue pour un montant de 300 000 € en AE et en CP au PAP 2023, a été exécutée à hauteur de 921 426 € en AE et 615 517 € en CP. Ce poste de dépenses retrace notamment les opérations de modernisation de l’infrastructure hébergée dans deux centres informatiques de la DGGN. Il comprend aussi les travaux de sécurisation de l’annuaire d’entreprise (Active Directory) et de sécurisation des sauvegardes. Le renforcement de l’infrastructure informatique, restant au cœur des priorités de la DILA, explique la sur-exécution constatée sur ce projet d’investissement par rapport à la prévision ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 - Le projet de plate-forme d’intégration continue (PIC) sécurisée, visant l’amélioration de la PIC cloud afin de la sécuriser et d’en automatiser les processus, a été exécuté à hauteur de 1 023 914 € en AE et 655 181 € en CP, contre une prévision de 1 000 000 € en AE et 750 000 € en CP ;
 
@@ -1119,7 +1087,6 @@ La révision à la baisse de la programmation des dépenses de fonctionnement du
 Le tableau ci-dessous retrace l’ensemble des projets programmés sur l’action 1 « Accès au droit et diffusion légale » ainsi que leur exécution :
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 <!-- tableau id=p041-t167 pages=41 -->
 - **Titre** : ACTION 02 – Information administrative et vie publique
@@ -1156,7 +1123,6 @@ Initialement programmés en loi de finances initiale (LFI) pour 2023 à hauteur 
 La section relative aux opérations courantes de l’action 2 du programme 623 retrace l’exécution des crédits de fonctionnement (titre 3) afférents aux activités de renseignement administratif multicanal destinés à couvrir les dépenses informatiques (hébergement, gestion des applications, des sites internet…), d’édition, d’imprimerie ainsi que celles liées aux activités de promotion des produits.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 En 2023, la consommation de ces crédits s’établit à 9 054 454 € en AE et 8 365 133 € en CP contre un montant estimatif inscrit en LFI s’élevant à 10 561 945 € en AE et 10 515 404 € en CP.
 
@@ -1185,7 +1151,6 @@ Exécutées en 2023 pour un montant total s’élevant à 961 728 € en AE et 8
 - le traitement de l’information administrative dont les dépenses initialement programmées à hauteur de 475 000 € en AE et en CP notamment dans le but de mettre à jour des informations de l’annuaire de l’administration et services nationaux, administrations et services de proximité ont été exécutées pour un total de 228 580 € en AE et 218 025 € en CP.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 ###### 5) Services mutualisés
 
@@ -1220,7 +1185,6 @@ Cette activité budgétaire regroupe l’ensemble des dépenses liées aux publi
 Les crédits consacrés au paiement des prestations de diffusion d’ouvrages, de la gestion externalisée des abonnements ainsi qu’aux actions promotionnelles et campagnes publicitaires menées par la DILA ont été engagés et payés respectivement à hauteur de 686 258 € et 594 102 € contre une prévision en LFI de 760 000 € en AE et en CP.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 ###### 4) Autres activités transverses
 
@@ -1253,7 +1217,6 @@ Les opérations d’investissement de l’action 2 du programme 623 comprennent 
 Les crédits en T5 ont fait l’objet de transferts budgétaires dans le cadre de partenariats avec la DINUM. Le premier concerne un transfert entrant de 582 331 € en AE et 794 331 € en CP correspondant à la restitution de crédits transférés par la DILA pour le développement du HUB d’échange interministériel. La deuxième a porté sur le transfert sortant de crédits à hauteur de 250 000 € en AE et CP destiné à la reprise, par la DINUM, de la gestion de l’annuaire ministériel MAIA (méta-annuaire inter-administrations).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 Le tableau ci-dessous retrace l’intégralité des investissements programmés sur l’action 2 du programme 623 :
 
@@ -1262,7 +1225,6 @@ Le tableau ci-dessous retrace l’intégralité des investissements programmés 
 # PROGRAMME 624 : Pilotage et ressources humaines
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1285,7 +1247,6 @@ La DILA poursuit ses actions en faveur de l’apprentissage et s’inscrit plein
 Les dépenses dédiées aux fonctions supports atteignent 9 M€ en 2023 pour une prévision de 9,6 M€ en LFI. Inscrits au plan stratégique, les objectifs de rationalisation des moyens visent à garantir une maîtrise des dépenses de fonctionnement courant. En 2023, la hausse des prix de l’énergie, qui explique en partie l’augmentation des dépenses de fonctionnement par rapport à 2022, a été anticipée et contenue. Les dépenses de fonctionnement s’établissent ainsi à 6,5 M€. Les crédits d’investissements (titre 5) dédiés aux travaux structurants réalisés sur le site de Desaix se chiffrent à 2,5 M€. Ces travaux s’inscrivent dans le cadre du schéma directeur immobilier et visent à la modernisation du site pour rationaliser l’occupation des espaces, assurer la mise aux normes des bâtiments, augmenter les performances énergétiques et améliorer la qualité de vie au travail des agents. D’importantes opérations de restructurations des locaux et d’amélioration de la performance énergétique du bâtiment ont été lancées en 2023. Elles portent sur les études liées au plan de comptage - qui va permettre de mesurer et d’adapter les consommations d’énergies en fonction des bâtiments et secteurs d’activités - et à la rénovation du 6e étage du bâtiment des ateliers. Cette dernière opération constitue un chantier majeur pour les années à venir qui permettra notamment de moderniser les locaux, mettre aux normes les espaces de restauration collective, améliorer l’isolation et augmenter les surfaces de bureaux. Elle conditionne aussi les économies futures en termes de coûts d’occupation en réduisant, à travers le rapatriement des services occupants, le loyer du site de Ségur.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 Volet important du plan stratégique, une attention particulière a été portée à la qualité de vie au travail en construisant un plan d’actions couvrant de manière large tous les domaines y concourant, depuis le sens donné au travail de chacun en l’inscrivant dans les orientations stratégiques de la direction jusqu’à l’amélioration de l’environnement de travail, en passant par l’amélioration des pratiques managériales et la promotion de la santé au travail. Un nouveau plan Qualité de vie et conditions de travail (QVCT), actualisant le précédent a ainsi été réalisé en 2023 en tenant compte des résultats du baromètre social 2022.
 
@@ -1298,7 +1259,6 @@ La DILA poursuit ses actions RH en faveur de l’égalité et la diversité. Le 
 ##### INDICATEUR 1.1 : Efficience de la gestion immobilière
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1331,7 +1291,6 @@ Le résultat de l’indicateur de SUN par poste de travail est de 11,99 m² (12,
 Dans le cadre du schéma directeur immobilier et de la poursuite de l’amélioration du cadre de vie et de travail, des travaux de rénovation et des déménagements afin d’installer les équipes de manière plus cohérente et fonctionnelle, ont été réalisés courant 2023.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 ## Présentation des crédits
 
@@ -1378,7 +1337,6 @@ Dans le cadre du schéma directeur immobilier et de la poursuite de l’amélior
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1417,7 +1375,6 @@ Dans le cadre du schéma directeur immobilier et de la poursuite de l’amélior
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 <!-- tableau id=p053-t223 pages=53 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1446,7 +1403,6 @@ Dans le cadre du schéma directeur immobilier et de la poursuite de l’amélior
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1486,7 +1442,6 @@ Dans le cadre du schéma directeur immobilier et de la poursuite de l’amélior
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 ## Justification au premier euro
 
@@ -1536,7 +1491,6 @@ Dans le cadre du schéma directeur immobilier et de la poursuite de l’amélior
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 Les flux enregistrés en ETP (121,9 sorties et 107,1 entrées) retracent l’ensemble des mouvements intervenus au cours de l’année, y compris ceux des personnels contractuels de courte durée et saisonniers, qui représentent la majeure partie des mouvements.
 
@@ -1588,7 +1542,6 @@ Le taux d’utilisation du plafond d’emplois ouvert en 2023 (503,3 ETPT) est d
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 <!-- tableau id=p057-t164 pages=57 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -1629,7 +1582,6 @@ Le montant des autres cotisations se chiffre à 22,3 M€ pour une prévision de
 Les prestations sociales et allocations diverses recouvrent notamment les versements effectués au titre des plans CAVA, les allocations chômage ou encore les dépenses d’action sociale en titre 2 pour un montant total de 5,4 M€. Le montant global de la dépense est minoré de 0,8 M€ au titre du rétablissement des indemnités journalières par les caisses de sécurité sociale.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t165 pages=58 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1680,7 +1632,6 @@ Le coût du plan de départ CAVA, défini par la convention du 29 août 2016 et 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 <!-- tableau id=p059-t151 pages=59 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -1716,7 +1667,6 @@ Prévues à hauteur de 3 000 €, certaines dépenses de santé (visites médica
 La DILA n’a pas contribué au fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) au titre de l’année 2023. Enfin, les frais de gestion dans le cadre la convention signée avec Pôle emploi relative à la délégation de gestion de l’indemnisation chômage des agents de la DILA représentent un montant de 3 624 € en AE et en CP contre une prévision LFI 2023 de 4 000 € en AE et en CP.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t185 pages=60 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1750,7 +1700,6 @@ La DILA n’a pas contribué au fonds pour l’insertion des personnes handicap�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 ### Justification par action
 
@@ -1784,7 +1733,6 @@ Les dépenses de pilotage, gestion de la logistique et de l’immobilier ont ét
 - 46 809 € en AE et 48 107 € en CP pour couvrir le paiement des factures de fourniture d’eau. L’engagement de la fourniture d’électricité sur deux années explique l’écart à la prévision en AE. En effet, le caractère pluriannuel de cet engagement n’avait pas pu être anticipé en LFI.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 - les frais de gestion du parc immobilier pour 575 762 € en AE et 594 997 € en CP, contre une prévision à 913 900 € en AE et en CP au PAP 2023. Ils portent principalement sur les dépenses de sécurité (gardiennage, vidéosurveillance) et les dépenses de nettoyage des locaux du site de Desaix ;
 
@@ -1815,7 +1763,6 @@ Elles sont constituées :
 - des dépenses d’action sociale et santé pour 193 620 € en AE et 227 487 € en CP pour une prévision en LFI de 194 000 € en AE et CP. Elles regroupent la subvention versée à la commission de gestion des œuvres sociales (CGOS) destinée aux salariés de droit privé de la DILA, les subventions versées aux associations, le versement au fonds pour l’insertion des personnes handicapées dans la fonction publique, l’organisation de l’arbre de Noël des enfants des agents de la DILA, les bons de rentrée scolaire, les dépenses de santé, les frais de gestion de Pôle emploi et autres prestations :
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 - la subvention versée à la Commission de gestion des œuvres sociales (CGOS) destinée aux agents de droit privé de la DILA a été exécutée pour un montant de 102 900 € en AE et 139 800 € en CP contre une prévision de 116 000 € au PAP 2023 ;
 
@@ -1850,7 +1797,6 @@ Les dépenses pour les actions de communication ont été exécutées pour 133 8
 Les dépenses des activités juridiques et des expertises présentent une exécution à hauteur de 48 607 € en AE et 41 744 € en CP. Elles étaient estimées à 44 000 € en AE et CP au PAP 2023. Ces dépenses ont vocation à couvrir, en tant que de besoin, le paiement d’indemnités, de dommages et intérêts, des honoraires d’experts et de conseillers juridiques ou encore les honoraires des huissiers de justice...
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 ###### 5. Les activités générales et audits
 
@@ -1882,7 +1828,6 @@ Enfin, ces travaux amélioreront la performance énergétique des bâtiments.
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 <!-- tableau id=p065-t167 pages=65 -->
 - **Titre** : ACTION 02 – Promotion et distribution des publications
@@ -1924,7 +1869,6 @@ Enfin, ces travaux amélioreront la performance énergétique des bâtiments.
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 L’action 4 « Convention État – Société anonyme de composition et d’impression des journaux officiels » du programme 624 retrace les crédits budgétaires relatifs aux dépenses de sous-traitance de la Société anonyme de composition et d’impression des Journaux officiels (SACIJO), prestataire historique de la DILA concernant le secteur de l’imprimerie. La DILA, unique client et financeur de la SACIJO, assure le paiement des factures qui permettent de couvrir :
 
@@ -1955,7 +1899,6 @@ Les dépenses de l’action 4 du programme 624, sont budgétées en AE = CP. En 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

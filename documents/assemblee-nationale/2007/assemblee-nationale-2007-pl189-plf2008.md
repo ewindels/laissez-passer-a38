@@ -136,19 +136,16 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2008 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 7 -->
 
 # Exposé général des motifs
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2008 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 9 -->
 
 ## Orientations générales et équilibre budgétaire du projet de loi de finances
 
 ## pour 2008
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2008 -->
 
 #### I. LES ORIENTATIONS GÉNÉRALES DU PROJET DE LOI DE FINANCES POUR 2008
 
@@ -173,7 +170,6 @@ Le déficit de l’État est ramené à 41,7 milliards € pour 2008. Il s’ét
 \2.  Le financement des priorités gouvernementales est assuré par un effort de maîtrise de l’ensemble des dépenses publiques Un effort sans précédent est engagé en faveur de l’enseignement supérieur et de la recherche : Conformément aux engagements du Président de la République, 1,8 milliard € de moyens supplémentaires sont consacrés à l’enseignement supérieur et à la recherche. Ils sont répartis entre crédits budgétaires (1,2 milliard € en autorisations d’engagement, 1 milliard € en crédits de paiement), augmentation des moyens des agences de recherche (190 millions € pour l’Agence nationale de la recherche et Oseo) et dépenses fiscales (0,4 milliard €). Ces moyens supplémentaires sont destinés à accompagner la réforme des universités adoptée par le Parlement dans le cadre de la loi du 11 août 2007 relative aux libertés et responsabilités des universités, et à en faire des centres d’excellence au niveau mondial, offrant à leurs étudiants des perspectives de réussite et d’intégration sur le marché du travail. Ils visent également à renforcer l’effort national de recherche, qu’il s’agisse des organismes de recherche, du développement du financement de la recherche publique sur projets ou de l’incitation au développement de la recherche privée. Les efforts consacrés aux fonctions régaliennes de l’État sont consolidés et la remise à niveau des moyens de la Justice est poursuivie : Le budget de la Justice progresse de 4,65 % et ses effectifs de 1 600. Cette progression est notamment destinée à la poursuite du programme d’augmentation des capacités d’accueil pénitentiaires, avec l’ouverture de nouveaux établissements afin de résorber la surpopulation carcérale. Les budgets des autres fonctions régaliennes de l’État (défense, sécurité), dont les moyens ont été sensiblement augmentés au cours de la précédente législature, sont stabilisés. Ces avancées sont rendues possibles par les réformes entreprises par l’ensemble des ministères : Une plus grande efficacité est recherchée dans les dépenses de transfert et d’intervention, à travers par exemple le recentrage des dispositifs de la politique de l’emploi et le rapprochement de structures concourant aux mêmes objectifs. Ces avancées sont également rendues possibles par la recherche de gains de productivité, avec 22 921 suppressions de postes (en comptant les budgets annexes), correspondant au non-remplacement d’un départ en retraite sur trois. Cet effort, dont 50 % du gain bénéficiera aux fonctionnaires, permet de stabiliser la masse salariale de l’État. Elles reposent enfin sur l’association des collectivités territoriales à l’effort de maîtrise de la dépense publique, l’indexation de « l’enveloppe normée » des concours de l’État aux collectivités territoriales étant désormais prévue sur la seule inflation, à l’instar de la norme d’évolution que s’impose l’État pour l’ensemble de ses dépenses. Ces efforts seront amplifiés et poursuivis dans le cadre de la révision générale des politiques publiques lancée par le Premier ministre en juillet.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2008 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 11 -->
 
 ##### 3. La politique fiscale en 2008 : des mesures ciblées sur le pouvoir d’achat, la justice sociale et la compétitivité des entreprises
 
@@ -186,7 +182,6 @@ La loi précitée tend à augmenter le pouvoir d’achat des ménages tout en pr
 Pour permettre aux jeunes de bénéficier de ces mesures et afin de relancer la consommation, le Gouvernement a privilégié les donations aux enfants, petits-enfants ou arrière-petits-enfants, qui sont exonérées de droits à hauteur de 30 000 €.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2008 -->
 
 La loi contribue également au maintien et au retour en France des personnes qui peuvent investir dans l’économie productive. Ainsi, le « bouclier fiscal » inclut à compter de 2008 la contribution sociale généralisée (CSG) et la contribution au remboursement de la dette sociale (CRDS) et voit son taux rapporté à 50 %.
 
@@ -209,7 +204,6 @@ Certaines mesures sont enfin nécessaires afin d’adapter la fiscalité à la r
 Dans le but d’harmoniser les pratiques fiscales entre les différents types d’entreprises, la taxation des plus-values à long terme sur cessions de titres de sociétés à prépondérance immobilière (SPI) est alignée sur le régime de droit commun des cessions d’immeubles. Par ailleurs, l’ensemble des amendes et pénalités ne seront plus déductibles des bénéfices fiscaux. Le régime des pactes d’actionnaires sera harmonisé. Enfin, les modalités du paiement de l’impôt sont simplifiées avec l’imposition des dividendes selon le procédé du prélèvement forfaitaire libératoire à partir de 2008.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2008 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 13 -->
 
 #### II. L’ÉQUILIBRE BUDGÉTAIRE DU PROJET DE LOI DE FINANCES POUR 2008
 
@@ -254,7 +248,6 @@ Les dépenses de l’État (budget général, prélèvements sur recettes et aff
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2008 -->
 
 La prise en compte des mesures de périmètre, détaillées au V du présent exposé des motifs, permet d’expliquer le passage entre structure constante et structure courante. Les principes relatifs à la détermination du périmètre constant des dépenses de l’État, de même que les modalités de prise en compte des taxes nouvellement affectées, sont précisés dans la charte de budgétisation, dont les principes essentiels sont présentés au IV du présent exposé des motifs.
 
@@ -288,7 +281,6 @@ La plus value prévisionnelle sur 2007 est principalement le fruit du dynamisme 
 Au contraire, le produit net de la TVA est revu à la baisse de 2 milliards €, à 131,1 milliards € au vu des recouvrements effectués depuis le début de l’année.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2008 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 15 -->
 
 L’impôt sur le revenu est lui aussi revu légèrement à la baisse de 0,3 à 0,4 milliard € en raison d’émissions constatées au cours de l’été légèrement inférieures à celles attendues en PLF 2007, du fait d’un dynamisme des crédits d’impôt en faveur du développement durable (dépenses d’équipement de l’habitation principale en vue de l’amélioration des performances énergétiques des logements) et de la garde d’enfants à domicile. L’impôt sur le revenu s’établirait ainsi à 56,8 milliards € en 2007.
 
@@ -315,7 +307,6 @@ Les mesures fiscales du PLF 2008 concernent les ménages et renforcent les avanc
 L’équilibre du projet de loi de finances tient compte, en outre, de l’effet en 2008 des mesures votées antérieurement. Certaines mesures fiscales décidées dans la loi de finances pour 2007 ou auparavant prennent leur plein effet en 2008. Par exemple, le plafonnement de la taxe professionnelle à 3,5 % de leur valeur ajoutée diminuera les recettes perçues à ce titre en 2008.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2008 -->
 
 <!-- tableau id=p016-t130 pages=16 -->
 | INCIDENCES FISCALES NOUVELLES EN 2008 : | En millions € |
@@ -359,7 +350,6 @@ Par ailleurs, 1,3 milliard € de recettes (657 millions € de TIPP et 649 mill
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2008 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 17 -->
 
 Le produit attendu des recettes non fiscales pour 2008 s’élève à 28,1 milliards € :
 
@@ -382,7 +372,6 @@ Le plafond des autorisations d’emplois ministériels s’établira en 2008 à 
 - au ministère du Travail, des relations sociales et de la solidarité, l’année 2008 sera marquée par la mise en place du deuxième volet du plan de modernisation et de développement de l’inspection du travail, avec le recrutement de 100 contrôleurs du travail, 60 inspecteurs et 10 médecins et ingénieurs. L’effort de réduction des effectifs de l’État traduit les réformes et les efforts de productivité entrepris par les ministères pour assurer un meilleur service au meilleur coût. Les fonctionnaires dans les ministères bénéficieront d’un intéressement à hauteur de 50 % de l’économie générée par cet effort de maîtrise. Cet effort devrait se poursuivre et atteindre, conformément aux annonces du Président de la République, le non-remplacement d’un fonctionnaire sur deux partants à la retraite, en s’appuyant notamment sur les résultats de la révision générale des politiques publiques.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2008 -->
 
 #### IV. CHARTE DE BUDGETISATION
 
@@ -407,7 +396,6 @@ La charte de budgétisation a pour objet de s’assurer que tout mouvement de d�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2008 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 19 -->
 
 #### V. ANALYSE DES CHANGEMENTS DE LA PRESENTATION BUDGETAIRE DU PROJET DE LOI DE FINANCES POUR 2008
 
@@ -446,7 +434,6 @@ Afin de comparer de façon pertinente la progression des dépenses d’une anné
 Dans le cadre de la norme de dépense élargie, il convient également, de procéder à l’éventuel retraitement des mesures de périmètre affectant les prélèvements sur recettes. Néanmoins, la seule modification que contient le budget pour 2008 sur ce point concerne un transfert de crédits du budget général vers le prélèvement sur recettes au profit des collectivités territoriales, qui n’impacte donc pas la norme de dépense.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2008 -->
 
 Différents types d’opérations budgétaires ont une incidence sur le périmètre des dépenses du budget général de l’État qu’il est nécessaire de neutraliser :
 
@@ -528,7 +515,6 @@ Deux mesures doivent être soulignées :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2008 -->
 
 Les modifications de périmètre en recettes : Un certain nombre de modifications de périmètre affectent le montant des recettes prévues dans le projet de loi de finances pour 2008 (voir le détail dans le tome I de l’annexe Évaluation des voies et moyens). Les transferts de compétences aux collectivités territoriales, en application de la loi du 13 août 2004 relative aux libertés et responsabilités locales, ont encore en 2008 une incidence importante sur le montant des recettes transférées (- 447 et - 649 millions € respectivement au profit des régions et des départements). Ces montants comprennent essentiellement :
 
@@ -537,7 +523,6 @@ Les modifications de périmètre en recettes : Un certain nombre de modification
 - le transfert des personnels de l'équipement suite, d'une part, au transfert des services et parties de services des directions départementales de l'équipement jusqu'alors mis à disposition des Conseils généraux pour la gestion et l'entretien du réseau routier départemental et, d'autre part, au transfert du réseau routier national non structurant aux départements, compensé par une fraction supplémentaire de TSCA (316 millions €). Au-delà des changements de périmètre liés à la décentralisation, le projet de loi de finances pour 2008 traduit également l’incidence des mesures de transfert de recettes pour 4,3 milliards € au profit des organismes de sécurité sociale, en compensation du coût des exonérations de cotisations sociales sur les heures supplémentaires (loi TEPA) et de l’ajustement du panier fiscal transféré en 2006 au titre des allègements de charges. Ainsi, la contribution sociale sur les bénéfices, auparavant affectée à l’agence nationale pour la recherche, est transférée en totalité aux organismes de sécurité sociale en compensation du coût des exonérations de cotisations salariales et patronales sur les heures supplémentaires. Par ailleurs, plusieurs taxes, dont la taxe intérieure sur la consommation de gaz naturel (TICGN, pour 193 millions €) et la taxe sur les véhicules particuliers les plus polluants (19 millions €), auparavant destinées à l’ADEME, vont être remplacées par une part supplémentaire de la taxe générale sur les activités polluantes (TGAP) de 217 millions €. Dans le même temps, la part des droits de mutation à titre onéreux initialement affectée au Centre des Monuments Nationaux (CMN) sera remplacée par une dotation budgétaire de 70 millions €. Enfin, de manière à poursuivre la mise en cohérence des modes de taxation à la TVA, certains organismes publics ne seront plus, à partir de 2008, assujettis à la TVA (pour environ 175 millions € au total). Les changements de structure affectant les recettes non fiscales sont limités en 2008 à un montant total de 412 millions €. Ceux-ci correspondent, pour l’essentiel et comme en 2007, à l’extension du dispositif des loyers budgétaires. Après une expérimentation engagée en 2006 au cours de laquelle le mécanisme des loyers a été appliqué aux bâtiments à usage de bureaux des administrations centrales de la région Île-de-France, cette expérimentation est étendue en 2008 à tous les services de l’État en Île-de-France, ainsi qu’aux dix plus grandes agglomérations de province et aux départements expérimentant la fusion des directions départementales de l’équipement et de l’agriculture. Les autres mesures de périmètre impactant positivement le montant de recettes non fiscales en 2008 sont de plus faible ampleur. Elles correspondent, d’une part, à la budgétisation des attributions de produits des agents logés à l’étranger (+31 millions €) et, d’autre part, à la reprise par l’État de la gestion en direct des titres-restaurants de ses agents (+20 millions €). Enfin, la mise en place d’un nouveau prélèvement sur recettes au profit des communes et départements (fraction des amendes des radars automatiques) conduit à un changement de périmètre des recettes non fiscales, à hauteur de 130 millions €. S’agissant des mesures d’affectation de recettes impactant négativement le montant des recettes non fiscales de 2008, il est prévu d’affecter 30 millions € supplémentaires au Centre national pour le développement du sport (CNDS) sur le produit des jeux de la Française des jeux. Enfin, la modification de la répartition de la taxe de l’aviation civile entre le budget général et le budget annexe « Contrôle et exploitation aérien » se traduit par une mesure de périmètre négative de 14 millions €.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2008 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 23 -->
 
 \4. La typologie des changements de périmètre depuis 2004 Le tableau ci-dessous recense par catégorie des différentes mesures intervenues depuis la loi de finances pour 2004, ayant eu une incidence sur le périmètre des dépenses de l’État :
 
@@ -555,22 +540,18 @@ Les modifications de périmètre en recettes : Un certain nombre de modification
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2008 -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2008 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 25 -->
 
 #### VI. MESURES ENVISAGÉES POUR ASSURER EN GESTION LE RESPECT DU PLAFOND GLOBAL DES DÉPENSES DU PROJET DE LOI DE FINANCES POUR 2008
 
 La capacité de l’État à stabiliser dans la durée ses dépenses constitue un élément essentiel de la stratégie du Gouvernement de redressement de la situation des finances publiques. En 2008, l’effort de maîtrise de la dépense est poursuivi puisque, comme les quatre dernières années, le Gouvernement présente au Parlement un projet de loi de finances dans lequel les dépenses de l’État ne progressent pas en volume. Afin de présenter une image exhaustive de l’effort de redressement des finances de l’État, le principe d’une stabilité en volume est étendu à un périmètre de dépenses plus large incluant les nouvelles affectations de recettes et les prélèvements sur recettes au profit des collectivités territoriales et de l’Union européenne. Pour respecter les engagements pris devant la représentation nationale, le Gouvernement compte, en 2008 comme les années précédentes, recourir au dispositif de réserve de précaution prévu au 4° bis de l’article 51 de la loi organique du 1er août 2001 relative aux lois de finances. Les résultats obtenus en 2006 et 2007 grâce à ce dispositif démontrent son efficacité mais aussi la nécessité de le renforcer. Le Gouvernement propose ainsi d’augmenter la réserve de précaution pour lui permettre de devenir un véritable outil de pilotage et de maîtrise de la dépense. Il sera ainsi procédé à la mise en réserve, sur chaque programme, de 0,5 % des crédits de paiement et autorisations d’engagement ouverts sur le titre des dépenses de personnel et de 6 % sur les autres titres. Le montant des crédits ainsi mis en réserve s’élève à plus de 7 milliards €. Cette régulation permettra de mieux faire face aux contraintes apparaissant en cours d’exercice et d’assurer le respect du plafond global des dépenses du budget général voté par le Parlement. Comme en 2007, le dispositif est aménagé pour tenir compte du caractère obligatoire de certaines dépenses. Pour les programmes d’intervention sur lesquels l’État ne dispose pas de pouvoir discrétionnaire d’attribution, les crédits mis en réserve seront libérés, sauf évolution favorable du nombre de bénéficiaires des dispositifs. En outre, comme en 2007, les mises en réserve appliquées aux subventions pour charges de service public seront réduites, proportionnellement à la part des dépenses de personnel supportées par l’opérateur que ces subventions contribuent à financer. En contrepartie, un contrôle renforcé sera réalisé sur les autres mises en réserve afin d’éviter leur positionnement sur des dépenses obligatoires. Une attention particulière sera portée à la régulation des crédits prévus pour compenser des dispositifs gérés par des organismes de sécurité sociale pour le compte de l’État. L’information relative à la mise en réserve de ces crédits, qui répond à l’obligation posée par la loi organique relative aux lois de finances, participe d’une exigence de transparence à la fois vis-à-vis du Parlement, qui vote les crédits et contrôle leur utilisation, et des responsables de programmes, qui ont en charge leur gestion. Les Commissions des finances de l’Assemblée nationale et du Sénat seront destinataires d’une information régulière sur l’utilisation des crédits mis en réserve.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2008 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 27 -->
 
 ## Évaluation des recettes du budget général
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2008 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 29 -->
 
 <!-- tableau id=p029-t126 pages=29 -->
 - **Titre** : Évaluation des recettes du budget général pour 2008
@@ -606,19 +587,16 @@ La capacité de l’État à stabiliser dans la durée ses dépenses constitue u
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 31 -->
 
 # Articles du projet de loi et exposé des motifs par article
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 # PROJET DE LOI
 
 Le Premier ministre, Sur rapport du ministre du budget, des comptes publics et de la fonction publique ; Vu l’article 39 de la Constitution ; Vu la loi organique relative aux lois de finances ; Décrète : Le présent projet de loi, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre du budget, des comptes publics et de la fonction publique, qui est chargé d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 33 -->
 
 ## PREMIÈRE PARTIE : CONDITIONS GÉNÉRALES DE L’ÉQUILIBRE FINANCIER
 
@@ -645,7 +623,6 @@ I. – La perception des impôts, produits et revenus affectés à l’État, au
 5
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 ### B. - Mesures fiscales
 
@@ -676,7 +653,6 @@ I. – Le I de l’article 197 du code général des impôts est ainsi modifié 
 10
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 35 -->
 
 #### Article 3 :
 
@@ -708,7 +684,6 @@ I. – Le I de l’article 197 du code général des impôts est ainsi modifié 
 Exposé des motifs : Afin d’améliorer le dispositif de la prime pour l’emploi, les seuils et limites de revenus régissant le dispositif seraient revalorisés comme l’évolution de l’indice des prix hors tabac de 2007 par rapport à 2006, soit 1,3 %.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 4 :
 
@@ -733,7 +708,6 @@ I. – Le code général des impôts est ainsi modifié : A. – Dans le dernier
 - pérennisant la dispense de production de justificatifs pour la réduction d'impôt au titre des dons versés par les particuliers et la réduction d'impôt au titre des cotisations versées aux organisations syndicales, afin de continuer à soutenir efficacement le développement de la télédéclaration.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 37 -->
 
 #### Article 5 :
 
@@ -776,7 +750,6 @@ A. – Après l’article 1691 du code général des impôts, il est inséré un
 17
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 « d. Pour les intérêts de retard et les pénalités mentionnées aux articles 1727, 1728, 1729, 1732 et 1758 A consécutifs à la rectification d’un bénéfice ou revenu propre au conjoint ou au partenaire de pacte civil de solidarité du demandeur, la décharge de l’obligation de paiement est prononcée en totalité. Elle est prononcée, dans les autres situations, dans les proportions définies respectivement au a pour l’impôt sur le revenu, au b pour la taxe d’habitation et au c pour l’impôt de solidarité sur la fortune. « 3° Le bénéfice de la décharge de l’obligation de paiement est subordonné au respect des obligations déclaratives du demandeur prévues par les articles 170 et 855 W à compter de la date de la fin de la période d’imposition commune. « 3. L’application des dispositions du 2 ne peut donner lieu à restitution. » B. – Les dispositions du 2 de l’article 1691 bis du code général des impôts prévu par le A sont applicables aux demandes en décharge de l’obligation de paiement déposées à compter du 1er janvier 2008. Les articles 1685 et 1685 bis du même code sont abrogés à compter de la même date. Exposé des motifs : Au cours de leur vie commune, les époux et les partenaires liés par un pacte civil de solidarité sont solidairement tenus au paiement des impositions d’impôt sur le revenu, de taxe d’habitation et d’impôt de solidarité sur la fortune. Il est proposé d’instituer un véritable droit à décharge de responsabilité solidaire entre époux ou partenaires liés par un pacte civil de solidarité. Ainsi, à compter de la date du jugement de divorce ou de la séparation, les personnes divorcées ou séparées pourront introduire une demande en décharge des dettes fiscales issues de la communauté de vie en cas de disproportion marquée entre la dette fiscale et la situation financière et patrimoniale du demandeur. Sans préjudice du bénéfice de la procédure gracieuse prévue à l’article L. 247 du livre des procédures fiscales, le présent article fixe le champ d’application et les modalités d’exercice de ce nouveau droit et notamment le montant pour lequel la décharge pourrait être prononcée. Ces nouvelles dispositions s’appliqueraient aux demandes en décharge déposées à compter du 1er janvier 2008.
 
@@ -791,7 +764,6 @@ A. – Après l’article 1691 du code général des impôts, il est inséré un
 22
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 39 -->
 
 #### Article 6 :
 
@@ -838,7 +810,6 @@ I. – Après l'article 117 ter du code général des impôts, il est inséré u
 19 l’article L. 136-7 du même code n’ayant pas fait l’objet des prélèvements prévus aux articles 117 quater et 125 A ». III. – Le 3 de l’article 158 du même code est ainsi modifié : A. Dans le 1°, les mots : « le prélèvement visé à l’article 125 A » sont remplacés par les mots : « les prélèvements visés aux articles 117 quater et 125 A » ; B. Dans le 2°, les mots : « retenus, pour le calcul de l’impôt sur le revenu, pour 60 % de leur montant » sont remplacés par les mots : « réduits, pour le calcul de l’impôt sur le revenu, d’un abattement égal à 40 % de leur montant brut perçu » ; IV. – Dans le troisième alinéa du 1 de l’article 170 du même code, les mots : « à compter du 1er janvier 1999 » sont supprimés et les mots : « à l’article 125 A » sont remplacés par les mots : « aux articles 117 quater et 125 A ». V. – Après le deuxième alinéa du 1 de l’article 187 du même code, il est inséré un alinéa ainsi rédigé : « 16 % pour les revenus de la nature de ceux éligibles à l’abattement prévu au 2° du 3 de l’article 158 lorsqu’ils bénéficient à des personnes physiques qui ont leur domicile fiscal hors de France dans un État membre de la Communauté européenne ou dans un autre État partie à l’accord sur l’Espace économique européen ayant conclu avec la France une convention fiscale qui contient une clause d’assistance administrative en vue de lutter contre la fraude ou l’évasion fiscale ; ». VI. – Après le premier alinéa du 1 de l’article 200 septies du même code, il est inséré un alinéa ainsi rédigé : « Ce crédit d’impôt n’est pas applicable aux revenus sur lesquels a été opéré le prélèvement prévu à l’article 117 quater. » VII. – Dans le c du 1° du IV de l’article 1417 du même code, les mots : « à l’article 125 A » sont remplacés par les mots : « aux articles 117 quater et 125 A ». VIII. – Le quatrième alinéa du I de l’article 1600-0 G du même code est complété par les mots : « ,ainsi que, pour les revenus de capitaux mobiliers, des dépenses effectuées en vue de l’acquisition et de la conservation du revenu. » IX. – Après l’article 1671 B du même code, il est inséré un article 1671 C ainsi rédigé : « Art. 1671 C. – Le prélèvement visé à l'article 117 quater est versé au Trésor dans les quinze premiers jours du mois qui suit celui du paiement des revenus et sous les mêmes sanctions que la retenue à la source prévue au 2 de l'article 119 bis. Toutefois, ces sanctions ne sont pas applicables au prélèvement dû dans les conditions du III du même article 117 quater. « Le prélèvement ne peut être pris en charge par le débiteur. » X. – Le 1 de l’article 1681 quinquies du même code est ainsi modifié : A. Dans la première phrase, les mots : « Le prélèvement prévu à l’article 125 A » sont remplacés par les mots : « Les prélèvements prévus aux articles 117 quater et 125 A », et les mots : « , à l’exception de ceux dus à raison des revenus, produits et gains mentionnés aux I et II de l’article 125 D » sont supprimés. B. La deuxième phrase est complétée par les mots : « , ainsi qu’aux prélèvements dus dans les conditions du III de l’article 117 quater et de l’article 125 D. » XI. – Le 2° de l’article L. 169 A du livre des procédures fiscales est ainsi rédigé : « 2° aux prélèvements prévus aux articles 117 quater  et 125 A ; ». XII. – Le dernier alinéa du I de l’article L. 136-6 du code de la sécurité sociale est complété par les mots : « , ainsi que, pour les revenus de capitaux mobiliers, des dépenses effectuées en vue de l’acquisition et de la conservation du revenu ». XIII. – L’article L. 136-7 du même code est ainsi modifié : A. Le deuxième alinéa du I est remplacé par trois alinéas ainsi rédigés : « Sont également assujettis à cette contribution : « 1° lorsqu’ils sont payés à des personnes physiques fiscalement domiciliées en France au sens de l’article 4 B du code général des impôts, les revenus sur lesquels est opéré le prélèvement prévu à l’article 117 quater du même code, ainsi que les revenus de même nature dont le paiement est assuré par une personne établie en France et retenus pour l’établissement de l’impôt sur le revenu. Cette disposition ne s’applique pas aux revenus perçus dans un plan d’épargne en actions défini au 5° du II ; « 2° les plus-values mentionnées aux articles 150 U à 150 UC du code général des impôts. »
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 20
 
@@ -889,7 +860,6 @@ I. – Après l'article 117 ter du code général des impôts, il est inséré u
 43
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 41 -->
 
 B. Dans le premier alinéa du 1 du IV, après les mots : « revenus de placement mentionnés au présent article » sont insérés les mots : « , à l’exception de celle due sur les revenus et plus-values mentionnés au 1° et 2° du I, ». C. Le V est complété par un alinéa ainsi rédigé : « La contribution visée au 1° du I est assise, contrôlée et recouvrée selon les mêmes règles et sous les mêmes sûretés, privilèges et sanctions que le prélèvement mentionné à l’article 117 quater du code général des impôts. » D. Dans le VI, les mots : « second alinéa du I » sont remplacés par les mots : « 2° du I ». XIV. – Un décret fixe les modalités d’application du présent article, notamment les obligations déclaratives relatives aux revenus sur lesquels est opéré le prélèvement prévu à l’article 117 quater du code général des impôts. XV. – Les dispositions du présent article sont applicables aux revenus perçus à compter du 1er janvier 2008. Exposé des motifs : Afin de rapprocher la fiscalité des dividendes de celle des produits de taux, il est proposé d’instituer un prélèvement forfaitaire à la source sur les dividendes de sociétés européennes. Ainsi, à l’instar du prélèvement forfaitaire libératoire sur les produits de placement à revenu fixe, ce nouveau prélèvement sur les dividendes serait libératoire de l’impôt sur le revenu et s’appliquerait sur option du contribuable, l’imposition au barème de l’impôt sur le revenu, après abattements, demeurant le régime de droit commun. L’option pour un tel prélèvement ne serait toutefois pas autorisée pour les contribuables détenant, avec les membres de leur famille, une participation substantielle dans le capital de la société distributrice. Le taux du prélèvement forfaitaire serait fixé à 16 %, comme celui des plus-values de cession de titres. En parallèle, le présent article prévoit d’étendre le paiement à la source des prélèvements sociaux sur la plupart des dividendes, que ces derniers soient imposables au prélèvement forfaitaire libératoire ou au barème progressif de l’impôt sur le revenu, et ce dans le prolongement de la mesure adoptée à l’article 20 de la loi de financement de la sécurité sociale pour 2007 (paiement à la source des prélèvements sociaux sur tous les produits de taux et d’assurance-vie).
 
@@ -906,7 +876,6 @@ B. Dans le premier alinéa du 1 du IV, après les mots : « revenus de placement
 49
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 7 :
 
@@ -921,7 +890,6 @@ Le V de l’article 200 quaterdecies du code général des impôts est complét�
 2
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 43 -->
 
 #### Article 8 :
 
@@ -954,12 +922,10 @@ I. – Le a quater du I de l’article 219 du code général des impôts est com
 11
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 Dans le prolongement de cette mesure, le présent article vise à étendre, sous certaines conditions, le bénéfice du taux réduit aux cessions de brevets, d’inventions brevetables ou de certains procédés de fabrication industriels. Afin d’éviter toute optimisation au sein des groupes, notamment internationaux, les plus-values réalisées lors de cessions entre entreprises liées ne pourront pas bénéficier du taux de 15 %. Cette mesure s’applique aux plus ou moins-values réalisées au titre des exercices ouverts à compter du 26 septembre 2007. Par ailleurs, le régime fiscal prévu au I ter de l’article 93 quater du code général des impôts permet le report d’imposition de la plus-value réalisée lors de l’apport, par un inventeur personne physique, d’un brevet, d’une invention brevetable ou d’un procédé de fabrication industriel à une société chargée de l’exploiter jusqu’à la cinquième année suivant celle de l’apport ou jusqu’à la date de cession ou de rachat des droits sociaux reçus en rémunération de l’apport si elle est antérieure. Ce délai de cinq ans ne tient pas compte des contraintes inhérentes au démarrage de l’activité de la société chargée d’exploiter le brevet et ne permet pas de garantir la rémunération de l’inventeur pour s’acquitter du paiement de la plus-value en report. Le présent article a également pour objet d’aménager ce dispositif afin de permettre le maintien du report d’imposition, au-delà du délai de cinq ans précité, jusqu’à la date de cession, de rachat, d’annulation ou de transmission à titre gratuit de ses titres par l’inventeur ou jusqu’à la date de cession du brevet par la société si cette date est antérieure. Elle prévoit en outre un abattement pour durée de détention d’un tiers de la plus-value d’apport au-delà de la cinquième année de détention, ce qui aboutit à une exonération totale de la plus-value en report au terme de la huitième année suivant celle de réalisation de l’apport. Enfin, divers aménagements sont proposés permettant de maintenir le report d’imposition en cas de transmission à titre gratuit des droits reçus lors de l’apport ou d’échange de ces droits à l’occasion d’une fusion ou d’une scission de la société ayant reçu le brevet. Cette mesure s’applique aux apports réalisés à compter du 26 septembre 2007.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 45 -->
 
 #### Article 9 :
 
@@ -1016,7 +982,6 @@ I. – L’article 787 B du code général des impôts est ainsi modifié : 1° 
 23
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 9° L’avant-dernier alinéa est supprimé. IV. – Les dispositions du présent article s’appliquent à compter du 26 septembre 2007. Exposé des motifs : Afin de prendre en compte les réalités et contraintes économiques des entreprises, il est proposé d’harmoniser et de simplifier les dispositifs d’exonération partielle prévus en matière d’impôt de solidarité sur la fortune (ISF) et de droits de mutation à titre gratuit. En premier lieu, il est envisagé de simplifier et d’harmoniser les régimes d’exonération partielle de droits de mutation à titre gratuit et d’ISF des titres faisant l’objet d’un engagement de conservation. Il est ainsi proposé :
 
@@ -1035,7 +1000,6 @@ I. – L’article 787 B du code général des impôts est ainsi modifié : 1° 
 - de réputer acquis l’engagement collectif de conservation lorsque le défunt ou le donateur respecte seul les seuils de 20 % et 34 % prévus au b de l’article 787 B du code général des impôts.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 47 -->
 
 #### Article 10 :
 
@@ -1052,7 +1016,6 @@ I. – Le 2 de l’article 39 du code général des impôts est remplacé par le
 4
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 11 :
 
@@ -1089,7 +1052,6 @@ I. – Le vingtième alinéa du 5° du 1 de l’article 39 du code général des
 13 moins-values à long terme lorsque les titres sont détenus depuis au moins deux ans. Elles sont donc soumises à l’impôt sur les sociétés au taux réduit de 15 %. Le maintien de cette catégorie de titres dans le champ du taux réduit n’est pas justifié, le profit ou la perte provenant de la cession d’immeubles détenus directement étant, lui, imposé au taux normal de l’impôt sur les sociétés depuis 1997. Cette différence de traitement a conduit de nombreuses sociétés à utiliser des structures dédiées pour bénéficier du taux réduit. Dans un souci de neutralité fiscale, il est donc proposé de soumettre les plus ou moins-values de cession de titres de sociétés à prépondérance immobilière au taux normal de l’impôt sur les sociétés pour les cessions réalisées à compter du 26 septembre 2007. Le régime de plafonnement des provisions pour dépréciation des titres de participation applicable aux titres de sociétés à prépondérance immobilière prévu au 5° du 1 de l’article 39 du code général des impôts est adapté en conséquence. Le présent article permet d’unifier le régime fiscal des actifs immobiliers détenus directement ou par l’intermédiaire de sociétés dédiées. Il ne remet pas en cause le champ d’application de l’exonération mise en place par l’article 39 de la loi de finances rectificative pour 2004.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 ### II. - RESSOURCES AFFECTÉES
 
@@ -1116,7 +1078,6 @@ I. ─ En 2008, la dotation globale de fonctionnement, la dotation spéciale pou
 7
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 51 -->
 
 3° Dans le II du B de l’article 26 de la loi de finances pour 2003 (n° 2002-1575 du 30 décembre 2002) et au II de l’article 13 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, il est ajouté un alinéa ainsi rédigé : « En 2008, la compensation est actualisée selon le taux d’évolution résultant de l’application des dispositions du II de l’article XX de la loi n° 2007-XXXX du XX décembre 2007 de finances pour 2008. »
 
@@ -1127,7 +1088,6 @@ I. ─ En 2008, la dotation globale de fonctionnement, la dotation spéciale pou
 Exposé des motifs : A la suite des travaux de la conférence nationale des finances publiques, le Gouvernement a annoncé de nouvelles règles de gouvernance des finances locales, afin de rendre compatible l’indexation des dotations aux collectivités territoriales avec les objectifs de maîtrise de dépense que s’impose l’État. Le I de cet article traduit cette nouvelle règle en 2008, en alignant la progression de l’ensemble de ces dotations sur l’inflation hors tabac. Afin que la charge d’ajustement ne pèse pas de manière excessive sur la seule dotation de compensation de la taxe professionnelle (DCTP), le II prévoit que de nouvelles variables d’ajustement sont intégrées au contrat. Le III traduit ces nouvelles règles d’évolution dans chaque texte instituant les compensations d’exonérations fiscales, dorénavant prises en compte dans le contrat comme variable d’ajustement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 13 :
 
@@ -1169,7 +1129,6 @@ Le tableau figurant au I de l’article 40 de la loi de finances pour 2006 (n° 
 Exposé des motifs : Le présent article actualise les fractions régionales du tarif de la taxe intérieure de consommation sur les produits pétroliers (TIPP) servant de support à la compensation financière des transferts de compétences aux régions prévus par la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales. Ces fractions tiennent compte de la nouvelle tranche 2008 des transferts évaluée à 434,2 millions € (poursuite du transfert des centres de l’Association pour la formation professionnelle des adultes, des agents techniques, ouvriers et de service [TOS] du ministère chargé de l’éducation nationale en poste dans les lycées et des agents TOS relevant des lycées agricoles) portant le montant prévisionnel total du droit à compensation aux régions à 2 755 millions €.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 53 -->
 
 #### Article 14 :
 
@@ -1220,7 +1179,6 @@ I. ─ Le I de l’article 59 de la loi de finances pour 2004 (n° 2003-1311 du 
 13
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 <!-- tableau id=p054-t114 pages=54-55 -->
 |  |  |
@@ -1318,12 +1276,10 @@ I. ─ Le I de l’article 59 de la loi de finances pour 2004 (n° 2003-1311 du 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 55 -->
 
 Exposé des motifs : Le présent article actualise les montants des compensations versées aux départements au titre des transferts de compétences prévus par la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales et par la loi n° 2003-1200 du 18 décembre 2003 portant décentralisation en matière de revenu minimum d’insertion (RMI) et créant un revenu minimum d’activité (RMA). Le I du présent article vise à modifier les fractions de tarif de TIPP prévues à l’article 59 de la loi de finances pour 2004 et attribuées aux départements pour compenser le transfert du RMI et du RMA. Cette modification est due à l’arrêt progressif de la commercialisation du supercarburant  sans plomb contenant un additif anti-récession de soupape (ARS). Les fractions respectives de super sans plomb et de gazole sont augmentées pour compenser en 2008 la perte de recette liée à l’arrêt de la commercialisation du supercarburant ARS. Le II de cet article procède à la modification du nombre et du taux des fractions de la taxe spéciale sur les conventions d’assurance (TSCA) affectées aux départements pour compenser les transferts de compétence inscrits dans la loi du 13 août 2004 précitée.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 15 :
 
@@ -1340,7 +1296,6 @@ I. ─ Le montant de la dotation spéciale pour le logement des instituteurs au 
 Exposé des motifs : L’article propose d’affecter l’intégralité du reliquat comptable global net de la dotation spéciale pour le logement des instituteurs (DSI) après prise en compte de la répartition de cette dotation au titre de l’exercice 2006, soit 47,3 millions €, au financement de la DSI pour 2008. Compte tenu de l’ouverture de 5,2 millions € en PLF 2008, le montant total de la DSI qui sera mis en répartition au titre de 2008 s’établira à 52,5 millions €.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 57 -->
 
 #### Article 16 :
 
@@ -1373,7 +1328,6 @@ I. ─ L’article 49 de la loi n° 2005-1719 du 30 décembre 2005 de finances p
 Exposé des motifs : Le présent article propose une nouvelle répartition du produit des amendes des radars automatiques : 1° La fraction de recettes affectée au compte d’affectation spéciale « Contrôle et sanction automatisés des infractions au code de la route » est portée de 140 millions € à 204 millions €. Cette augmentation permettra de financer, notamment, un programme complémentaire d’implantation de 500 nouveaux équipements, afin de maintenir les efforts développés en matière de contrôle des vitesses et de les étendre à d'autres types d'infraction, comme le respect des feux rouges ou des interdistances entre véhicules ; 2° La part revenant aux communes et à leurs groupements en application des dispositions de l’article L. 2334-24 du code général des collectivités territoriales est consolidée au niveau des recettes attendues en faveur des collectivités territoriales au titre des amendes issues du système de contrôle et sanction automatisés en 2007, soit 100 millions € ; 3° Un montant de 30 000 € par radar fixe implanté sur le réseau routier départemental sera attribué, à l’exclusion du versement de toute taxe ou redevance, aux départements ; 4° Le solde de ces recettes sera affecté à l’Agence de financement des infrastructures de transport de France (AFITF), afin de renforcer la sécurité des infrastructures de transport, soit par des actions sur des infrastructures déjà en service, soit par la création d’infrastructures nouvelles.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 17 :
 
@@ -1410,7 +1364,6 @@ I. ─ 1° A compter de 2008, la dotation départementale d’équipement des co
 13
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 59 -->
 
 « A compter de 2009, le montant de la dotation revenant à chaque région est obtenu par application au montant de l’année précédente du taux prévisionnel de croissance de la formation brute de capital fixe des administrations publiques associé au projet de loi de finances relatif à l’année de versement. « La dotation régionale d’équipement scolaire est versée aux régions en une seule fois au cours du troisième trimestre de l’année en cours. « La dotation est inscrite au budget de chaque région, qui l’affecte à la reconstruction, aux grosses réparations, à l’équipement et, si ces opérations figurent sur la liste établie en application de l’article L. 211-2 du code de l’éducation à l’extension et à la construction des lycées, des établissements d’éducation spéciale, des écoles de formation maritime et aquacole et des établissements d’enseignement agricole visés à l’article L. 811-8 du code rural. » IV. ─ L’article L. 4434-8 du code général des collectivités territoriales est remplacé par les dispositions suivantes : « Art. L. 4434-8. ─ La dotation régionale d’équipement scolaire allouée à chaque région d’outre-mer est calculée dans les conditions prévues par l’article L. 4332-3. » V. ─ L’article L. 216-9 du code de l’éducation est remplacé par les dispositions suivantes : « Art. L. 216-9. ─ La dotation régionale d’équipement scolaire et la dotation départementale d’équipement des collèges sont calculées et attribuées respectivement aux régions et aux départements dans les conditions prévues aux articles L. 3334-16, L. 3443-2 et L. 4332-3, et L. 4434-8 du code général des collectivités territoriales ». VI. ─ L’article L. 4434-7 du code général des collectivités territoriales et les articles 16 et 17 de la loi n° 83-663 du 22 juillet 1983 complétant la loi n° 83-8 du 7 janvier 1983 relative à la répartition de compétences entre les communes, les départements, les régions et l’État sont abrogés.
 
@@ -1433,7 +1386,6 @@ I. ─ 1° A compter de 2008, la dotation départementale d’équipement des co
 Exposé des motifs : Depuis 1986, l’État verse aux régions, au titre du transfert immobilier des lycées, la dotation régionale d’équipement scolaire (DRES) et aux départements, au titre du transfert immobilier des collèges, la dotation départementale des collèges (DDEC). Or les critères de répartition de ces dotations entre collectivités ne sont plus tous pertinents, en particulier s’agissant de la dotation versée aux régions. Par ailleurs, l’évolution de ces dotations pour chaque collectivité est devenue quasi-linéaire. Compte tenu de ces éléments, le présent article propose de substituer aux dotations actuelles un prélèvement sur recettes à hauteur de la part de chaque collectivité au sein du montant total de ces deux dotations. Pour les régions, la base de calcul retenue a été la dotation perçue en 2007, afin que les régions ayant connu une forte augmentation de leur dotation au titre des retards de scolarisation ne subissent pas de baisse brutale du fait de la réforme. Pour les départements, la moyenne actualisée des dotations versées au cours dix dernières années a été retenue afin de refléter l’effort d’investissement consenti par les départements et l’évolution des effectifs des collèges constatés ces dernières années. Cette réforme est neutre financièrement en 2008 puisque les montants des deux dotations mentionnés dans les articles L. 3334-16 et L. 4332-3 du code général des collectivités territoriales correspondent à ceux qui auraient dû être versés aux collectivités territoriales sans cette réforme. Par ailleurs, la règle d’indexation de l’enveloppe globale n’est pas modifiée et demeure le taux de croissance de la formation brute de capital fixe des administrations publiques de l’année de versement. Le montant revenant à chaque collectivité, à compter de 2009, sera ainsi égal à l’indexation sur ce taux de l’enveloppe de crédits qu’il aura reçue l’année précédente.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 18 :
 
@@ -1480,12 +1432,10 @@ Pour 2008, les prélèvements opérés sur les recettes de l’État au profit d
 Exposé des motifs : Les concours financiers de l’État aux collectivités territoriales sont financés, pour l’essentiel de leur montant, sous forme de prélèvements sur les recettes de l’État. Le montant de ces prélèvements est évalué en projet de loi de finances pour 2008 à 51,178 milliards €. Ils représentent la plus grande part de l’enveloppe des concours financiers de l’État aux collectivités territoriales, évaluée pour 2008 à près de 93 milliards €, dont plus de 20 milliards € de fiscalité transférée au titre du financement de la décentralisation.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 61 -->
 
 Ils intègrent désormais la dotation départementale d’équipement des collèges (DDEC) et la dotation régionale d’équipement scolaire (DRES), auparavant financées sur crédits budgétaires, dont l’article 17 du présent projet de loi de finances prévoit la réforme et la transformation en prélèvement sur recettes. Par ailleurs, le prélèvement sur les recettes de l’État du produit des amendes forfaitaires de la police de la circulation et des radars automatiques comprend, à hauteur de 550 millions €, le produit des amendes relatives à la circulation routière dont la répartition est prévue par les articles L. 2334-24 et L. 2334-25 du code général des collectivités territoriales, et, à hauteur de 130 millions €, le produit des amendes perçues par la voie de systèmes automatiques de contrôle et sanction, dont la répartition est prévue, par dérogation aux dispositions de l’article L. 2334-24 du code général des collectivités territoriales, par l’article 16 du présent projet de loi de finances. La dotation globale de fonctionnement (DGF) des collectivités territoriales constitue l’essentiel de l’enveloppe de ces concours financés par prélèvements sur les recettes de l’État. Son montant en projet de loi de finances pour 2008 s’élève à 40,056 milliards €, soit 805 millions € de plus qu’en loi de finances initiale pour 2007. En application des dispositions de l’article L. 1613-1 du code général des collectivités territoriales, ce montant est calculé par application d’un taux égal à la somme du taux prévisionnel d’évolution des prix à la consommation des ménages (hors tabac) pour 2008 et de la moitié du taux d’évolution du PIB en volume pour 2007, au montant de la DGF 2007 révisé en fonction du dernier taux d’évolution des prix à la consommation des ménages (hors tabac) connu pour 2007 et de celui du PIB en volume connu pour 2006. Le fonds de compensation de la taxe sur la valeur ajoutée (FCTVA), dont les ressources sont également prélevées sur les recettes de l’État, bénéficie d’une inscription en hausse de 10 % en projet de loi de finances pour 2008. Cette hausse traduit la dynamique de l’investissement public local que l’État continue d’accompagner.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 ### B. - Autres dispositions
 
@@ -1498,7 +1448,6 @@ Sous réserve des dispositions de la présente loi, les affectations résultant 
 Exposé des motifs : L’article 16 de la loi organique du 1er août 2001 relative aux lois de finances dispose que « certaines recettes peuvent être directement affectées à certaines dépenses. Ces affectations spéciales prennent la forme de budgets annexes ou de comptes spéciaux ou de procédures comptables particulières au sein du budget général ou d’un budget annexe ». L’article 34-I-3 de la même loi organique prévoit que « la loi de finances de l’année comporte toutes dispositions relatives aux affectations de recettes au sein du budget de l’État ». En conséquence, l’objet de cet article est de confirmer pour 2008 les affectations résultant des lois de finances antérieures, sous réserve des dispositions de la présente loi.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 63 -->
 
 #### Article 20 :
 
@@ -1519,7 +1468,6 @@ I. ─ La quotité du produit de la taxe de l’aviation civile affectée au bud
 Exposé des motifs : La taxe de l’aviation civile (TAC) a été créée par l’article 51 de la loi de finances pour 1999. Chaque année, la loi de finances détermine la répartition de son produit entre le budget annexe « Contrôle et exploitation aériens » (BACEA) et le budget général. La TAC constitue une des ressources permettant d’assurer l’équilibre du BACEA. La loi de finances pour 2007 a fixé, à compter du 1er janvier 2007, les quotités affectées au budget annexe « Contrôle et exploitation aériens » et au budget général de l’État à respectivement 49,56 % et 50,44 %. Le BACEA va supporter pendant les années 2008 à 2011 des investissements importants, notamment en matière de navigation aérienne. Ces investissements, directement utiles à la navigation aérienne, permettront, de générer des économies d’échelle par un meilleur partage de l’espace aérien. Dans l’intervalle, le coût de ces investissements ne peut être répercuté dans les redevances facturées aux compagnies aériennes en vertu des règles Eurocontrol. Dans ces conditions, il est proposé de réviser à la hausse, pour une période transitoire allant jusqu’à 2010, la quotité de la TAC affectée au budget annexe. Cette dernière serait fixée à 53,37 % en 2008 et 2009 et serait ramenée à 51,47 % en 2010 avant de retrouver son niveau de 2007 en 2011.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 21 :
 
@@ -1536,7 +1484,6 @@ Le VI de l’article 46 de la loi n° 2005-1719 du 30 décembre 2005 de finances
 Exposé des motifs : Le présent article a pour objet de reconduire le dispositif de garantie de ressources des organismes de l’audiovisuel public mis en place en 2005 et reconduit en 2006 et 2007 et d’actualiser, au regard des prévisions de recouvrement de redevance audiovisuelle pour 2008, les données afférentes au compte de concours financiers intitulé « Avances à l’audiovisuel public ».
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 65 -->
 
 #### Article 22 :
 
@@ -1567,7 +1514,6 @@ Exposé des motifs : En 2007, l’Agence de l’environnement et de la maîtrise
 - la taxe générale sur les activités polluantes. Dans un souci de simplification administrative et de gestion, il est proposé de regrouper sur une seule taxe, à compter de l'exercice 2008, la fiscalité affectée à l’ADEME. L’affectation d’une fraction majorée du produit de la taxe générale sur les activités polluantes est compensée par la réaffectation au budget général de l’État des trois autres taxes jusqu’à présent affectées à l’ADEME, pour le même montant.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 23 :
 
@@ -1578,7 +1524,6 @@ Dans l’article 46 de la loi n° 2006-1666 du 21 décembre 2006 de finances pou
 Exposé des motifs : L’Agence nationale des titres sécurisés (ANTS), créée par le décret n° 2007-240 du 22 février 2007 a pour objet de développer, d’acquérir, d’exploiter et de maintenir les moyens nécessaires à la mise en œuvre de procédures sécurisées permettant la délivrance des titres réglementaires. Elle est financée en partie au moyen de l’affectation d’une fraction des produits perçus en application de l’article 953 du code général des impôts lors de la délivrance des passeports. La loi de finances initiale pour 2007 a fixé cette fraction à 70 %, dans la limite d’un plafond fixé à 45 millions €. L’ANTS prenant désormais à sa charge la production des passeports délivrés par les services du ministère des affaires étrangères, il est proposé de relever ce plafond à 47,5 millions € à compter de 2008.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 67 -->
 
 #### Article 24 :
 
@@ -1595,7 +1540,6 @@ Le 1 du III de l’article 53 de la loi n° 2005-1719 du 30 décembre 2005 de fi
 Exposé des motifs : Le présent article vise à renforcer les moyens d’intervention du Centre national pour le développement du sport (CNDS), en particulier en direction des quartiers en difficulté et des jeunes scolarisés. A partir du 1er janvier 2008, les ressources générales du CNDS sont majorées de 10 millions € par rapport à 2007. Les moyens consacrés au « Programme national de développement du sport 2006-2008 » sont par ailleurs portés à 63 millions €, soit 20 millions € supplémentaires par rapport à 2007.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 25 :
 
@@ -1606,7 +1550,6 @@ Le I de l’article 48 de la loi n° 2006-1666 du 21 décembre 2006 de finances 
 Exposé des motifs : Le présent article vise à mettre fin à l’affectation directe de 25 % du produit des droits de mutation à titre onéreux d’immeubles et droits immobiliers, dans la limite de 70 millions € par an, à l’établissement public dénommé « Centre des monuments nationaux » (CMN). La loi de finances pour 2007 avait décidé de moderniser la politique de restauration des monuments historiques appartenant à l’État, en en confiant, pour les principaux, la maîtrise d’ouvrage à un opérateur unique, le CMN, et en garantissant à celui-ci des moyens pérennes, par l’affectation d’une fraction des droits de mutation sur les immeubles. Or, il apparaît que la mise en place de l’organisation adéquate de ce nouveau régime s’est avérée plus longue que prévu. Dans cette période intermédiaire, la mise en œuvre effective des opérations demeure ainsi principalement assurée par les services déconcentrés du ministère de la culture et de la communication dans le cadre d’un montage juridique et financier particulièrement complexe (conventions liant l’État et le CMN et reversement du produit de la ressource affectée au programme « Patrimoines » par voie de fonds de concours). Cette situation a pour conséquence, de manière paradoxale, de ralentir l’engagement des opérations de restauration des monuments historiques appartenant à l’État. Dans l’attente de la mise en place d’une organisation stabilisée de la maîtrise d’ouvrage sur ces monuments, sur laquelle une mission vient d’être lancée, il apparaît préférable, dans un souci de bonne gestion publique, de substituer à l’affectation de taxe l’inscription de crédits budgétaires. Il est donc proposé de supprimer la disposition prévoyant l’affectation directe de la taxe au CMN et de la compenser par l’inscription d’une dotation, à due concurrence, sur le budget du ministère de la culture et de la communication, au sein de l’action « Patrimoine monumental et archéologique »  du programme « Patrimoines ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 69 -->
 
 #### Article 26 :
 
@@ -1637,12 +1580,10 @@ I. – L’article 141 de la loi n° 2006-1771 du 30 décembre 2006 de finances 
 Exposé des motifs : Le présent article permet d’élargir le périmètre potentiel d’activité de la société de valorisation foncière et immobilière (SOVAFIM). En premier lieu, l’article élargit le périmètre des biens qui pourront être transférés à la SOVAFIM au-delà des biens inutiles aux personnes publiques : ainsi, les immeubles de bureaux qui peuvent être aliénés dans les conditions prévues l’article L. 3211-2 du code général de la propriété des personnes publiques pourront être transférés à la SOVAFIM. En second lieu, l’article permet d’organiser le transfert des biens vers des filiales spécialisées de la SOVAFIM, en cohérence avec l’élargissement des missions de la SOVAFIM opéré par l’article 141 de la loi n° 2006-1771 du 30 décembre 2006 de finances rectificative pour 2006. Dans tous les cas, le recours facultatif à la SOVAFIM ou ses filiales permettra à l’État et aux établissements concernés de sélectionner les biens de leurs domaines privés qui peuvent être transférés à la SOVAFIM. Les transferts pourront être réalisés soit par arrêté conjoint des ministres intéressés s’il s’agit de procéder par liste d’immeubles, soit ponctuellement par acte notarié.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 Le II de l’article a pour objet de ne pas affecter les transferts d’actifs à la SOVAFIM ou à ses filiales par l’exercice du droit de priorité prévu par l’article L. 240-1 du code de l’urbanisme, qui s’appliquera, en revanche, lors de leur cession. Enfin, le III de l’article abroge les dispositions spécifiques à Réseau ferré de France.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 71 -->
 
 #### Article 27 :
 
@@ -1655,7 +1596,6 @@ Dans le premier alinéa de l’article 224 du code des douanes, les mots : « en
 Exposé des motifs : A l’occasion de l’examen du projet de loi de finances pour 2007, le Parlement a souhaité limiter à la seule année 2007 l’affectation d’une partie des droits de francisation au Conservatoire du littoral, en demandant à être informé de l’utilisation de cette ressource par l’établissement public avant de se prononcer sur la reconduction de la mesure. Conformément au souhait exprimé par le Parlement, le projet de loi de finances pour 2008 propose de reconduire la mesure votée l’an dernier pour l’année 2008 uniquement, au vu des résultats enregistrés en 2006 dans le cadre de la mise en œuvre du contrat d’objectifs 2006-2008 signé par l’établissement avec l’État et des premières perspectives observées pour 2007.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 28 :
 
@@ -1692,12 +1632,10 @@ Exposé des motifs : Le présent article procède à la compensation aux organis
 - la taxe sur la valeur ajoutée brute collectée sur les producteurs de boissons alcoolisées, pour 2,1 milliards €.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 73 -->
 
 La neutralisation de la majoration des heures supplémentaires sur les allègements généraux, dont le coût est estimé à 1 milliard € est compensée aux organismes de sécurité sociale par l’article 29 du présent projet de loi qui modifie l’article L. 131-8 du code de la sécurité sociale, définissant le « panier de recettes » destiné à la compensation des allègements généraux.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 29 :
 
@@ -1742,7 +1680,6 @@ I. ─ L’article 61 de la loi n° 2004-1484 du 30 décembre 2004 de finances p
 18
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 75 -->
 
 Exposé des motifs : Le présent article majore de près de 1,5 milliard € les recettes fiscales affectées par l’État aux organismes de sécurité sociale en compensation des pertes de recettes dues aux allègements généraux de cotisations patronales de sécurité sociale. Cette affectation supplémentaire de recettes permet de couvrir :
 
@@ -1751,7 +1688,6 @@ Exposé des motifs : Le présent article majore de près de 1,5 milliard € les
 - d’autre part, pour 1 milliard €, l’impact sur les allègements généraux de la majoration des heures supplémentaires prévue par la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l'emploi et du pouvoir d'achat. Le I de l’article supprime la fraction de droits tabacs affectée en 2007 au régime général au titre des frais financiers (160 millions €) et affecte cette ressource ainsi que la quote-part du produit des droits tabacs encore perçue par l’État (500 millions €) aux organismes de sécurité sociale. Il substitue également une fraction des droits tabacs à un montant en valeur pour le financement par l’État du fonds unique de péréquation. Le II procède à la coordination de dispositions relatives au financement du fonds unique de péréquation. Le III majore les recettes affectées aux organismes de sécurité sociale au sein du « panier fiscal », en affectant la part du produit de la taxe sur les salaires (600 millions €) et la part du produit des droits tabacs (600 millions €) encore perçues par l’État. Il élargit en outre le champ du « panier » au droit de licence sur la rémunération des débitants de tabacs (300 millions €). Le III supprime enfin des dispositions, devenues caduques, relatives à la compensation des allègements généraux en 2006 et 2007. Le IV met en cohérence les dispositions du code de la sécurité sociale sur les recettes fiscales affectées à la Caisse nationale d’assurance maladie des travailleurs salariés.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 30 :
 
@@ -1770,7 +1706,6 @@ I. ─ Les droits et obligations afférents aux contrats d'emprunts figurant au 
 Exposé des motifs : La dissolution de Charbonnages de France (CdF) est prévue pour le 31 décembre 2007. Le présent article a pour objet de permettre, dans sa première partie, la reprise par l’État de la dette de l’établissement, à compter de sa dissolution et au plus tard le 31 janvier 2008. La reprise de la dette résiduelle de Charbonnages de France (2,4 milliards €) permettra de limiter le poids des engagements financiers transférés à la structure appelée à gérer sa liquidation à compter du 1er janvier 2008 et d’apporter une solution pérenne et définitive au devenir de cette dette. CdF étant d’ores et déjà intégré dans le champ des administrations publiques, cette opération est sans incidence sur la dette ou le déficit publics. Par ailleurs, dans le cadre de la dissolution, les éléments du patrimoine de l'entreprise qui n’auront pu être cédés à cette date ou qui s’avèreront nécessaires à la réalisation des missions d'après-mine technique seront transférés en bloc à l'État. Le présent article vise donc, dans sa seconde partie, à exonérer l'État des droits de mutation à acquitter auprès des conservations des hypothèques du fait de ce transfert.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 77 -->
 
 #### Article 31 :
 
@@ -1783,7 +1718,6 @@ Le montant du prélèvement effectué sur les recettes de l’État au titre de 
 Exposé des motifs : La contribution au budget des Communautés européennes due par la France en 2008 est évaluée à 18,4 milliards €. Cette contribution, qui prend la forme d’un prélèvement sur les recettes de l’État, est composée de différentes « ressources propres » dues par la France conformément à la décision du Conseil de l’Union européenne n° 2000/597/CE, Euratom du 29 septembre 2000 relative au système des ressources propres des Communautés européennes, dont l’approbation a été autorisée par le Parlement (loi du 21 décembre 2001). L'accord sur les perspectives financières 2007-2013 trouvé lors du Conseil européen de décembre 2005 conduira à l'entrée en vigueur d'une nouvelle décision relative au système des ressources propres, avec effet rétroactif au 1er janvier 2007. Dans l'attente de la ratification de la décision 2007/436/CE du Conseil du 7 juin 2007 par l'ensemble des parlements des États membres de l'Union européenne, l'actuelle décision « ressources propres » reste appliquée. L’estimation du montant du prélèvement est d’abord fondée sur les dernières données connues, tant en matière de dépenses que de recettes communautaires pour 2008, telles qu’elles résultent de l’avant-projet de budget pour 2008, déposé par la Commission en mai 2007. Cette estimation repose également sur une prévision relative au solde excédentaire de l’exercice 2007 qui sera reporté en 2008 et viendra donc diminuer le montant de la contribution due par chaque État membre.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 ### TITRE II : DISPOSITIONS RELATIVES À L’ÉQUILIBRE DES RESSOURCES ET DES CHARGES
 
@@ -1828,7 +1762,6 @@ I. ─ Pour 2008, les ressources affectées au budget évaluées dans l’état 
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 79 -->
 
 3
 
@@ -1891,7 +1824,6 @@ IV. ─ Pour 2008, les éventuels surplus mentionnés au 10° du I de l’articl
 16
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 Exposé des motifs : L’article d’équilibre prévoit, en application de l’article 34 de la loi organique relative aux lois de finances, un certain nombre de dispositions.
 
@@ -1910,7 +1842,6 @@ III.  Le III de l’article fixe le plafond autorisé des emplois pour 2008, exp
 IV.  Le IV de l’article précise enfin les modalités d’utilisation des éventuels surplus de recettes constatés par rapport aux évaluations de la présente loi de finances, en prévoyant l’affectation par principe de ces surplus à la réduction du déficit budgétaire.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 81 -->
 
 ## SECONDE PARTIE : MOYENS DES POLITIQUES PUBLIQUES ET DISPOSITIONS SPÉCIALES
 
@@ -1927,7 +1858,6 @@ Il est ouvert aux ministres, pour 2008, au titre du budget général, des autori
 Exposé des motifs : Les demandes de crédits sont établies dans le cadre du projet annuel de performances de chaque programme ; ces projets figurent dans les annexes par mission relatives au budget général. Les tableaux de comparaison, à structure 2008, par mission et programme, des crédits ouverts en 2007 et de ceux prévus pour 2008, figurent dans la partie « Informations annexes » du présent document. Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, la discussion des crédits du budget général donne lieu à un vote par mission ; les votes portent à la fois sur les autorisations d’engagement et sur les crédits de paiement.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 34 :
 
@@ -1938,7 +1868,6 @@ Il est ouvert aux ministres, pour 2008, au titre des budgets annexes, des autori
 Exposé des motifs : Les demandes de crédits sont établies dans le cadre du projet annuel de performances de chaque programme ; ces projets figurent dans les annexes par mission relatives aux budgets annexes. Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les crédits des budgets annexes sont votés par budget annexe.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 83 -->
 
 #### Article 35 :
 
@@ -1949,7 +1878,6 @@ Il est ouvert aux ministres, pour 2008, au titre des comptes d’affectation sp�
 Exposé des motifs : Les demandes de crédits sont établies dans le cadre du projet annuel de performances de chaque programme ; ces projets, relatifs aux comptes d’affectation spéciale et comptes de concours financiers, figurent dans l’annexe relative aux comptes spéciaux. Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les crédits des comptes spéciaux sont votés par compte spécial.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 ### II. - Autorisations de découvert
 
@@ -1968,7 +1896,6 @@ II. ─ Les autorisations de découvert accordées au ministre de l’économie,
 Exposé des motifs : Les autorisations de découvert au titre des comptes de commerce et des comptes d’opérations monétaires sont établies dans l’annexe relative aux comptes spéciaux. Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les découverts sont votés par compte spécial.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 85 -->
 
 ### TITRE II : AUTORISATIONS BUDGÉTAIRES POUR 2008. -
 
@@ -2013,7 +1940,6 @@ Le plafond des autorisations d’emplois pour 2008, exprimé en équivalents tem
 Exposé des motifs : Les plafonds des autorisations d’emplois sont établis dans le projet annuel de performances de chaque programme ; ces projets figurent dans les annexes par mission relatives au budget général et aux budgets annexes. Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les plafonds des autorisations d’emplois font l’objet d’un vote unique.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 ### TITRE III : REPORTS DE CRÉDITS DE 2007 SUR 2008
 
@@ -2041,7 +1967,6 @@ Les reports de 2007 sur 2008 susceptibles d’être effectués à partir des pro
 Exposé des motifs : L’article 15 de la loi organique prévoit que les crédits de paiement disponibles à la fin de l’année peuvent être reportés, dans la limite de 3 % des crédits initiaux inscrits sur le même programme, et que ce plafond peut être majoré par une disposition de loi de finances. Le présent article fixe la liste des programmes bénéficiant d’une telle exception : il est proposé de déroger à l’article 15 pour les dépenses faisant l’objet d’une programmation pluriannuelle au titre d’une loi de programme (programmes « Équipement des forces » et « Gendarmerie nationale »), pour des investissements informatiques pluriannuels (Copernic et Chorus), pour des investissements au profit des collectivités territoriales, ainsi que pour des dépenses de prévention et de sécurité sanitaires. Le montant des reports pour ces programmes est limité au montant de la dotation ouverte en loi de finances initiale pour 2007.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 87 -->
 
 ### TITRE IV : DISPOSITIONS PERMANENTES
 
@@ -2086,12 +2011,10 @@ I. – L’article 244 quater B du code général des impôts est ainsi modifié
 16
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 Exposé des motifs : Le crédit d’impôt recherche (CIR) est actuellement égal à la somme d’une « part en volume » égale à 10 % des dépenses de recherche exposées au cours de l’année et d’une « part en accroissement » égale à 40 % de la différence entre les dépenses exposées au cours de l’année et la moyenne des dépenses exposées au cours des deux années précédentes. Le crédit d’impôt ainsi calculé est plafonné à 16 M€ par an et par entreprise. Ce mode de calcul s’avère complexe, en particulier pour les petites et moyennes entreprises (PME) et présente des effets indésirés, les entreprises qui maintiennent leur effort de recherche ne bénéficiant pas de la part en accroissement. La réforme proposée consiste à supprimer la part en accroissement et à augmenter corrélativement le taux du crédit d’impôt afin de rendre ce dispositif plus simple, plus efficace et plus attractif. Par ailleurs, afin d’étendre l’assiette du crédit d’impôt à 100 % des dépenses de recherche engagées par les entreprises, le plafond de 16 M€ est supprimé. Ainsi, le taux du crédit d’impôt est porté à 30 % jusqu’à 100 millions d’euros de dépenses de recherche et 5 % au-delà. Une majoration du taux du crédit d’impôt (50 %) est également prévue pour les entreprises qui bénéficient pour la première fois du crédit d’impôt et pour celles qui n’en ont pas bénéficié depuis 5 ans. Enfin, afin de renforcer la sécurité juridique du dispositif, le délai de réponse de l’administration à un contribuable de bonne foi qui a demandé si son projet de dépenses de recherche est éligible au dispositif du CIR est ramené de six à trois mois. Cette réforme, qui s’inscrit dans le cadre de la stratégie de Lisbonne, devrait inciter les entreprises à accroître leurs dépenses de recherche. Il est également proposé d’étendre le dispositif de contrôle sur demande prévu à l’article L. 13 C du livre des procédures fiscales (LPF) au CIR, sans condition de seuil du chiffre d’affaires. Cette mesure vise à renforcer la sécurité juridique des entreprises éligibles au CIR qui, compte tenu de leur chiffre d’affaires, ne rentrent pas actuellement dans le champ d’application du contrôle sur demande.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 89 -->
 
 #### Article 40 :
 
@@ -2110,7 +2033,6 @@ I. – Le 3° de l’article 44 sexies-0 A du code général des impôts est ain
 5
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 ### II. - Autres mesures
 
@@ -2125,7 +2047,6 @@ Dans le deuxième alinéa de l’article L. 514-1 du code rural, les mots : « p
 Exposé des motifs : Le présent article a pour objet de fixer pour 2008 le plafond annuel d’augmentation du produit de la taxe pour frais de chambres d’agriculture, conformément au dispositif prévu à l’article 34 de la loi de finances rectificative pour 2000 (n° 2000-1353 du 30 décembre 2000), applicable à l’ensemble des chambres départementales d’agriculture. Le plafond d’augmentation est fixé à 1,7 % pour 2008.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 91 -->
 
 #### Développement et régulation économiques
 
@@ -2140,7 +2061,6 @@ Pour 2008, l’augmentation maximale du taux de la taxe pour frais de chambres d
 Exposé des motifs : Le premier alinéa du II de l’article 1600 du code général des impôts prévoit que le taux de la taxe pour frais de chambres de commerce et d’industrie (CCI) ne peut excéder celui de l’année précédente. Toutefois, la loi n° 2005-882 du 2 août 2005 (article 67) a introduit une dérogation à ce principe en permettant aux chambres qui ont délibéré favorablement pour mettre en œuvre un schéma directeur régional prévu par l’article L. 711-8 du code de commerce d’augmenter leur taux dans une proportion « qui ne peut être supérieure à celle fixée chaque année par la loi ». Le présent article fixe le plafond d’augmentation à 1 % pour 2008.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 43 :
 
@@ -2167,7 +2087,6 @@ Le VII du E de l'article 71 de la loi de finances rectificative pour 2003 (n° 2
 Exposé des motifs : Afin de financer les missions de service public des centres techniques industriels, l’article 71 de la loi de finances rectificative pour 2003 a instauré des taxes affectées au profit de certains centres techniques industriels de la mécanique : Centre technique des industries mécaniques (CETIM), Institut de soudure (IS), Centre technique du décolletage (CTDEC), Centre technique des industries aérauliques et thermiques et Centre technique des industries de la construction métallique (CTICM). En accord avec les organisations professionnelles concernées, il est proposé d’ajuster le taux des taxes affectées à l’IS, au CTDEC et au CTCIM, afin que ces centres puissent disposer des ressources nécessaires à la prise en compte des besoins de ces secteurs. En conséquence de cette mesure, il n’est plus inscrit de dotations budgétaires aux cinq centres de la mécanique à compter de l’exercice 2008. Cette mesure permet une réduction de 6,5 millions € de la subvention budgétaire.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 93 -->
 
 #### Écologie, développement et aménagement durables
 
@@ -2202,7 +2121,6 @@ I. – Le IV de l’article 1609 quatervicies du code général des impôts est 
 Exposé des motifs : La taxe d’aéroport a été créée pour permettre le financement des missions de sécurité et de sûreté incombant aux exploitants d’aéroports conformément à l’article L. 213-3 du code de l’aviation civile. Le produit de la taxe d’aéroport est complété par des subventions du budget général de l’État pour un certain nombre d’aérodromes dont le trafic est compris entre 5 000 et 4 000 000 passagers. Des subventions sont également versées aux aérodromes non éligibles à la taxe d’aéroport en raison de leur faible niveau de trafic. Dans un souci de clarification des financements, il est proposé de réformer la taxe d’aéroport de façon à assurer la couverture des dépenses de sécurité et de sûreté par son seul produit. Les financements complémentaires seront en conséquence supprimés.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 La taxe d’aéroport comporterait ainsi deux parts :
 
@@ -2211,7 +2129,6 @@ La taxe d’aéroport comporterait ainsi deux parts :
 - une majoration fixe du tarif précédent, dont le produit perçu sur l’ensemble des aérodromes serait reversé aux aérodromes nécessitant un complément de financement. Cette majoration sera fixée par arrêté des ministres compétents dans la limite d’un montant de 1 €. Il est proposé, également, de modifier les seuils d’unités de trafic des classes d’aérodromes 2 et 3, afin d’inclure dans la classe 2 (actuellement Lyon-Saint-Exupéry, Marseille-Provence, Nice-Côte-d’Azur et Toulouse-Blagnac) les aérodromes de Bordeaux-Mérignac et Nantes-Atlantique qui, en raison de leur trafic et de leur poids régional, présentent des caractéristiques plus proches de celles de la classe 2 que de la classe 3. Enfin, la modification de l’article 1609 quatervicies a pour objet de contribuer, à titre expérimental, au financement des systèmes automatisés de contrôle aux frontières par identification biométrique. De tels systèmes présentent un réel intérêt, tant pour les aérodromes, les transporteurs et leurs clients que pour les services de l’État chargés du contrôle aux frontières, dans la mesure où ils facilitent le transit des passagers. Cette mesure a un rendement de 66 millions €.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 95 -->
 
 #### Immigration, asile et intégration
 
@@ -2226,7 +2143,6 @@ Dans l’article L. 211-8 du code de l’entrée et du séjour des étrangers et
 Exposé des motifs : Le présent article vise à réévaluer de 15 € la taxe perçue au profit de l’Agence nationale de l’accueil des étrangers et des migrations (ANAEM) lors d’une demande de validation d’une attestation d’accueil. Cette taxe a été instituée par l'article 5-3 de la loi du 26 novembre 2003 relative à la maîtrise de l'immigration, au séjour des étrangers et à la nationalité qui prévoit : « chaque demande de validation d'une attestation d’accueil donne lieu à la perception au profit de l'Agence nationale d'accueil des étrangers et des migrations, d'une taxe d'un montant de 30 euros acquittée par l'hébergeant. Cette taxe est recouvrée comme en matière de droit de timbre ». Il est proposé de réévaluer la valeur de cette taxe à 45 € afin de financer le développement des nouvelles missions confiées à l'ANAEM, comme les contrats d’accueil et d’intégration pour la famille ou l’évaluation du niveau de connaissance de la langue française, dans le cadre de la loi relative à la maîtrise de l’immigration, à l’intégration et à l’asile. Cette mesure apporte des ressources supplémentaires à l’ANAEM estimées à 3,6 millions €.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Recherche et enseignement supérieur
 
@@ -2239,7 +2155,6 @@ Dans le 3 du I de l’article 24 de la loi n° 2004-1484 du 30 décembre 2004 de
 Exposé des motifs : Le présent article a pour objet de prolonger d’un an la période pendant laquelle les projets de pôle de compétitivité peuvent être présentés, conformément au souhait exprimé par le Président de la République dans son discours du Bourget (23 juin 2007). La politique des pôles de compétitivité, qui rencontre un très vif succès, a été décidée pour une première période de 3 ans et a trouvé en 2006 ses premiers fruits en termes de projets. L’évaluation de cette politique doit débuter en 2008 et produire des premiers résultats en 2009. Compte tenu de ces éléments, il est proposé de donner aux pôles et à leurs acteurs une visibilité et une stabilité au-delà de 2007, et de permettre la réalisation des évaluations approfondies de cette politique et de ses impacts avant d’apporter les réorientations nécessaires. Le coût budgétaire de cette mesure est estimé à 38 millions €.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 97 -->
 
 #### Article 47 :
 
@@ -2258,7 +2173,6 @@ Le V de l’article 131 de la loi de finances pour 2004 (n° 2003-1311 du 30 dé
 Exposé des motifs : L’article 44 sexies O A du code général des impôts précise dans quelles conditions une jeune entreprise innovante peut bénéficier des exonérations de cotisations sociales patronales. Actuellement, si une entreprise ne respecte pas l’une des conditions prévues pour bénéficier du dispositif au cours d’une année, elle perd définitivement le bénéfice de l’exonération. Or, un certain nombre d’entreprises rencontrent temporairement des difficultés tenant soit à la condition de détention du capital soit au respect du critère des 15 % de charges consacrées à des dépenses de recherche, et ceci pour des raisons indépendantes de leur volonté. Le présent article vise à corriger ce problème et à permettre aux entreprises qui ne respectent pas l’une des conditions prévues pour bénéficier du dispositif au cours d’une année de réintégrer le dispositif.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Relations avec les collectivités territoriales
 
@@ -2289,7 +2203,6 @@ Le chapitre III du titre premier du livre VI de la première partie du code gén
 Exposé des motifs : En cas de survenance d’événements climatiques ou géologiques de très grande ampleur, affectant un grand nombre de collectivités locales ou d’une intensité très élevée, suscitant des dégâts majeurs, l’État fait jouer la solidarité nationale par l’attribution de subventions du programme « Concours spécifiques et administration » de la mission « Relations avec les collectivités territoriales » pour contribuer à la réparation des dégâts causés sur les biens non assurables de ces collectivités locales. Toutefois, certains sinistres, bien qu’importants pour les collectivités territoriales concernées, ne relèvent pas d’une ampleur telle ou sont trop localisés pour qu’ils justifient la mise en œuvre de la solidarité nationale. C’est pour répondre à ces cas de figure qu’il est proposé de créer un fonds de solidarité propre aux collectivités territoriales et de leurs groupements, doté de 20 millions € par an prélevés sur la dotation de compensation de la taxe professionnelle. Les collectivités territoriales des départements et collectivités d’outre-mer, qui bénéficient par ailleurs d’un dispositif spécifique répondant aux particularités des événements climatiques et géologiques auxquels elles sont soumises, ne sont pas éligibles à ce nouveau dispositif. Sont également exclues les régions qui ne possèdent pas de biens non assurables concernés par le dispositif.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 99 -->
 
 #### Solidarité, insertion et égalité des chances
 
@@ -2306,7 +2219,6 @@ La dernière phrase du premier alinéa de l’article L. 861-2 du code de la sé
 Exposé des motifs : Les aides personnelles au logement sont prises en compte dans les ressources des demandeurs de la couverture maladie universelle complémentaire (CMU-C) à concurrence d’un forfait déterminé en pourcentage du revenu minimum d’insertion (RMI). Depuis l’intervention de l’article 155 de la loi de finances pour 2006, ce forfait mensuel est calculé selon des règles différentes selon qu’il s’agisse d’un primo-demandeur ou d’un renouvellement. Ces règles se sont révélées, à l’expérience, d’un maniement très complexe pour les caisses d’assurance maladie, instructrices des dossiers de demande de CMU-C. La mesure proposée vise donc à unifier les règles pour l’ensemble des demandeurs de la CMU-C. Elle doit être complétée par un décret en Conseil d’État prévoyant ses modalités d’application et notamment l’harmonisation des règles relatives au calcul du forfait logement sur les taux prévus pour le forfait logement du RMI. Cette mesure permet de réaliser une économie estimée à 14 millions €.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 50 :
 
@@ -2329,7 +2241,6 @@ L’article L. 251-2 du code de l’action sociale et des familles est complét�
 Exposé des motifs : La mesure prévoit la prise en charge à 100 % des médicaments uniquement dans les cas où les patients bénéficiaires de l'aide médicale de l'État (AME) acceptent de se voir délivrer des spécialités génériques, si elles existent, par le pharmacien. En cas de refus, l’intéressé ne bénéficie d’aucune prise en charge. Cette mesure n’emporte pas de conséquences sur le plan de la santé publique. Cette mesure permet de réaliser une économie estimée à 5 millions €.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 101 -->
 
 #### Article 51 :
 
@@ -2376,7 +2287,6 @@ I. ─ L’article L. 524-1 du code de la sécurité sociale est ainsi modifié 
 Exposé des motifs : Le présent article a pour objet de subordonner l’accès à l’allocation de parent isolé (API) et à l’allocation aux adultes handicapés (AAH) à une condition de présence en France de trois mois. Cette mesure, déjà en vigueur pour l’accès au revenu minimum d’insertion (RMI) et la couverture maladie universelle, fait application de l’article 24 de la directive communautaire 2004/38/CE du 29 avril 2004 qui permet à l’État membre d’accueil de ne pas accorder de prestation d’assistance sociale pendant les trois premiers mois de séjour sur le territoire. De plus, comme pour le RMI, la couverture maladie universelle et l’API, les personnes résidant en France depuis moins de trois mois ou qui ne s’y maintiennent qu’au titre de la recherche d’emploi n’auront pas droit à l’AAH. Cette mesure permet de réaliser une économie estimée à 1,2 million €.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 103 -->
 
 #### Travail et emploi
 
@@ -2397,7 +2307,6 @@ I. – Les articles L. 322-4-6 à L. 322-4-6-5 du code du travail sont abrogés.
 Exposé des motifs : Le présent article organise la fusion du dispositif de soutien à l’emploi des jeunes en entreprise et du contrat initiative emploi. En effet, le soutien à l’emploi des jeunes en entreprise (SEJE) est destiné à favoriser l’embauche des jeunes très peu qualifiés en entreprise. Pour cette catégorie de publics, la difficulté d’accès au premier emploi et la probabilité de récurrence dans le chômage sont en effet reconnues. Or, le contrat initiative emploi (CIE) permet de la même façon de subventionner l’embauche dans une entreprise de personnes rencontrant des difficultés particulières d’accès à l’emploi. Les jeunes non qualifiés, bénéficiaires d’un contrat d’insertion dans la vie sociale, ou résidant en zone urbaine sensible, sont donc incontestablement dans le champ des publics concernés par ce contrat. Le SEJE et le CIE font donc double emploi, et le CIE ayant un objet plus large que celui du SEJE, il est proposé d’intégrer les publics actuellement bénéficiaires du SEJE dans le CIE en supprimant du code du travail les articles spécifiques au SEJE. Par ailleurs, la possibilité de moduler, par arrêté préfectoral, l’aide attribuée à certains publics dans le cadre d’un CIE, qui n’est pas prévue dans le cadre du SEJE, permet d’améliorer l’impact du dispositif en ciblant les aides les plus élevées sur les publics prioritaires tout en diminuant le coût du dispositif pour d’autres bénéficiaires. Cette mesure permet de réaliser une économie estimée à 83 millions €.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 53 :
 
@@ -2416,7 +2325,6 @@ I. ─ L’article L. 981-6 du code du travail est abrogé à compter du 1er jan
 Exposé des motifs : Les contrats de professionnalisation, s’agissant de leur régime en matière de sécurité sociale, ont peu à peu perdu leur spécificité par rapport aux contrats de travail de droit commun. En effet, ces exonérations spécifiques sont d’un montant équivalent, pour les entreprises de moins de 20 salariés – c’est-à-dire la grande majorité de celles qui ont recours à ce type de contrat –, à celui des allégements généraux de charges qui concernent tous les salariés. Dans ces conditions, le maintien d’un dispositif spécifique d’exonérations ne semble plus justifié. Cette mesure permet de réaliser une économie estimée à 140 millions €.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 105 -->
 
 #### Article 54 :
 
@@ -2435,7 +2343,6 @@ I. – Les articles L. 122-25-2-1 et L. 322-9 du code du travail sont abrogés �
 Exposé des motifs : Le présent article supprime les dispositifs d’aide au remplacement de certains salariés partis en formation ou en congé maternité ou d’adoption. Ces aides ont pour l’essentiel créé des effets d’aubaine puisque c’est davantage des raisons d’organisation de travail que financières qui rendent difficile le remplacement de salariés temporairement absents de l’entreprise. Les départs en formation ou en congé de maternité ou d’adoption intervenus avant le 1er janvier 2008 continueront à ouvrir droit à l’aide. Cette mesure permet de réaliser une économie estimée à 4,2 millions €.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 55 :
 
@@ -2454,7 +2361,6 @@ I. – La première phrase du III bis de l’article L. 241-10 du code de la sé
 Exposé des motifs : Les services à la personne sont un secteur en fort développement qui bénéficie de nombreuses aides et exonérations fiscales et sociales, ainsi que du travail de coordination et de structuration du secteur animé par l’Agence nationale des services à la personne. Le présent article prévoit un retour progressif à des conditions de droit commun pour les prestataires agréés de services à la personne intervenant auprès de publics « non fragiles ». Les entreprises concernées continueront de bénéficier d’une réduction spécifique dégressive de cotisations de sécurité sociale jusqu’au 1er janvier 2010, date à compter de laquelle elles bénéficieront des allègements généraux de cotisations de sécurité sociale de droit commun. La réforme ne s’applique pas aux exonérations spécifiques relatives aux prestations effectuées auprès des publics dits « fragiles » que sont les personnes de plus de 70 ans, les personnes dépendantes, invalides, handicapées ou ayant un enfant handicapé, ainsi que les bénéficiaires de l’allocation personnalisée d’autonomie. Cette mesure permet de réaliser une économie estimée à 20 millions €.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 107 -->
 
 #### Article 56 :
 
@@ -2477,7 +2383,6 @@ L’article 10 de la loi n° 2004-804 du 9 août 2004 pour le soutien à la cons
 Exposé des motifs : Le présent article pérennise les aides à l’emploi en faveur du secteur des hôtels, cafés et restaurants, dans la limite des 30 premiers salariés de l’entreprise. Le nombre de 30 salariés est destiné à placer l’aide en-deçà du seuil de minimis fixé par la réglementation européenne en matière d’aides d’État. Le coût budgétaire de cette mesure est estimé à 555 millions €.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 57 :
 
@@ -2494,7 +2399,6 @@ I. – L’article L. 351-10-1 du code du travail est abrogé à compter du 1er 
 Exposé des motifs : Dans le cadre du plan pour l’emploi des seniors, il est proposé de mettre fin aux multiples dispositifs de cessation précoce d’activité mis en place au cours du temps. Le présent article supprime ainsi l’allocation équivalent retraite (AER), en abrogeant l’article L. 351-10-1 du code du travail. Toutefois, cette abrogation ne concerne que les nouveaux entrants potentiels ; l’allocation est préservée pour les personnes qui en sont déjà bénéficiaires. Cette mesure permet de réaliser une économie estimée à 60 millions €.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 109 -->
 
 #### Article 58 :
 
@@ -2515,7 +2419,6 @@ I. ─ Dans le I de l’article L. 322-13 du code du travail ainsi que dans le I
 Exposé des motifs : Le I du présent article plafonne à 2,4 fois le SMIC le niveau de salaire ouvrant droit aux exonérations ciblées en faveur des zones de revitalisation rurales et des zones de redynamisation urbaines et institue un mécanisme de dégressivité de ces exonérations à partir de 1,5 fois le SMIC pour éviter tout effet de seuil à partir duquel l’employeur serait incité à ne pas augmenter les salaires. Cette mesure permet de limiter l’aide de l’État pour les salariés ayant des revenus élevés, afin de concentrer l’intervention publique sur l’embauche de salariés initialement moins qualifiés ou moins productifs, pour lesquels une aide à l’embauche peut réellement faire la différence, et permettre de créer un emploi qui ne l’aurait pas été autrement. Le II précise que les modifications prévues par le présent article ne s’appliquent qu’aux contrats conclus après le 1er janvier 2008. Cette mesure permet de réaliser une économie estimée à 16 millions €.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 #### Article 59 :
 
@@ -2556,7 +2459,6 @@ Exposé des motifs : La mesure proposée a pour objet :
 - d’instituer un prélèvement de 200 millions € sur le fonds mentionné à l’article L. 961-13 du code du travail, qui recueille les excédents de ressources des organismes paritaires collecteurs agréés (OPCA) et organise la péréquation des sommes dédiées à la professionnalisation et au congé individuel de formation, vers le Fonds de solidarité, en vue du paiement de cette allocation.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2008 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 111 -->
 
 #### Ville et logement
 
@@ -2575,7 +2477,6 @@ Exposé des motifs : Le présent article a pour objet d’achever l’alignement
 - une contribution assise sur la totalité des salaires, due par l’ensemble des employeurs occupant au moins vingt salariés, à l’exception de ceux relevant du régime agricole ; le taux de cette cotisation s’élève à 0,4 % pour les employeurs privés et 0,2 % pour l’État, les collectivités locales et leurs établissements publics administratifs. L’article vise à porter à 0,4 % le taux de cette seconde contribution pour les employeurs publics, après un premier relèvement de 0 à 0,2 % effectué en 2007. La contribution supplémentaire ainsi demandée permet d’accroître les ressources du FNAL à hauteur de 131 millions € et répond à un souci d’équité, en supprimant une différence de traitement qui n’est plus justifiée.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2008 -->
 
 Fait à Paris, le 26 septembre 2007.
 
@@ -2588,12 +2489,10 @@ et de la fonction publique
 Éric WOERTH
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 113 -->
 
 # États législatifs annexés
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 115 -->
 
 ## ÉTAT A
 
@@ -2602,7 +2501,6 @@ et de la fonction publique
 ## Voies et moyens
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
 ## État A
 
@@ -2655,7 +2553,6 @@ et de la fonction publique
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 117 -->
 
 <!-- tableau id=p117-t116 pages=117-119 -->
 - **Unité** : (En milliers d’euros)
@@ -2803,10 +2700,8 @@ et de la fonction publique
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 119 -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
 <!-- tableau id=p120-t116 pages=120 -->
 - **Unité** : (En milliers d’euros)
@@ -2817,7 +2712,6 @@ et de la fonction publique
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 121 -->
 
 <!-- tableau id=p121-t152 pages=121 -->
 - **Titre** : Récapitulation des recettes du budget général
@@ -2852,7 +2746,6 @@ et de la fonction publique
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
 <!-- tableau id=p122-t162 pages=122 -->
 - **Titre** : II. BUDGETS ANNEXES
@@ -2887,7 +2780,6 @@ et de la fonction publique
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 123 -->
 
 <!-- tableau id=p123-t144 pages=123 -->
 - **Unité** : (En euros)
@@ -2911,7 +2803,6 @@ et de la fonction publique
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
 <!-- tableau id=p124-t142 pages=124 -->
 - **Titre** : III. COMPTES D’AFFECTATION SPÉCIALE
@@ -2955,7 +2846,6 @@ et de la fonction publique
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 125 -->
 
 (En euros)
 
@@ -3000,7 +2890,6 @@ Numéro de ligne Désignation des recettes Évaluation
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
 <!-- tableau id=p126-t116 pages=126-127 -->
 - **Unité** : (En euros)
@@ -3052,10 +2941,8 @@ Numéro de ligne Désignation des recettes Évaluation
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 127 -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
 <!-- tableau id=p128-t142 pages=128 -->
 - **Titre** : IV. COMPTES DE CONCOURS FINANCIERS
@@ -3096,7 +2983,6 @@ Numéro de ligne Désignation des recettes Évaluation
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 129 -->
 
 04 Avances aux agents de l’État à l’étranger pour la prise en location d’un logement 570 000
 
@@ -3107,7 +2993,6 @@ Section 2 : Prêts pour le développement économique et social 2 750 000
 Total 92 704 672 678
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 131 -->
 
 ## ÉTAT B
 
@@ -3116,7 +3001,6 @@ Total 92 704 672 678
 ## Répartition, par mission et programme, des crédits du budget général
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
 <!-- tableau id=p132-t142 pages=132-135 -->
 - **Titre** : BUDGET GÉNÉRAL
@@ -3359,10 +3243,8 @@ Total 92 704 672 678
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 135 -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 137 -->
 
 ## ÉTAT C
 
@@ -3371,7 +3253,6 @@ Total 92 704 672 678
 ## Répartition, par mission et programme, des crédits des budgets annexes
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
 <!-- tableau id=p138-t142 pages=138 -->
 - **Titre** : BUDGETS ANNEXES
@@ -3397,7 +3278,6 @@ Total 92 704 672 678
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 139 -->
 
 ## ÉTAT D
 
@@ -3408,7 +3288,6 @@ Total 92 704 672 678
 ## d’affectation spéciale et des comptes de concours financiers
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
 <!-- tableau id=p140-t142 pages=140 -->
 - **Titre** : COMPTES D’AFFECTATION SPÉCIALE
@@ -3443,7 +3322,6 @@ Total 92 704 672 678
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 141 -->
 
 <!-- tableau id=p141-t142 pages=141 -->
 - **Titre** : COMPTES DE CONCOURS FINANCIERS
@@ -3479,7 +3357,6 @@ Total 92 704 672 678
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 143 -->
 
 ## ÉTAT E
 
@@ -3488,7 +3365,6 @@ Total 92 704 672 678
 ## Répartition des autorisations de découvert
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
 <!-- tableau id=p144-t175 pages=144 -->
 - **Titre** : I. COMPTES DE COMMERCE
@@ -3524,19 +3400,16 @@ Total 92 704 672 678
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 145 -->
 
 # Informations annexes
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 147 -->
 
 ## Présentation des recettes et dépenses budgétaires pour 2008 en une
 
 ## section de fonctionnement et une section d’investissement
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Projet de loi de finances INFORMATIONS ANNEXES PLF 2008 -->
 
 ## Présentation des recettes et dépenses budgétaires pour 2008 en une section de fonctionnement et une section d’investissement
 
@@ -3568,7 +3441,6 @@ Total 92 704 672 678
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 149 -->
 
 <!-- tableau id=p149-t190 pages=149 -->
 - **Titre** : II. Section d’investissement
@@ -3585,14 +3457,12 @@ Total 92 704 672 678
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 151 -->
 
 ## Tableaux d’évolution des dépenses du budget général et observations
 
 ## générales
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 153 -->
 
 ### 1. Tableau de comparaison, à structure 2008, par mission et programme, des crédits proposés pour 2008 à ceux votés pour 2007 (hors fonds de concours)
 
@@ -3803,10 +3673,8 @@ Total 92 704 672 678
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Projet de loi de finances INFORMATIONS ANNEXES PLF 2008 -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 157 -->
 
 ### 2. Tableau de comparaison, à structure 2008, par titre, mission et programme, des crédits proposés pour 2008 à ceux votés pour 2007 (hors fonds de concours)
 
@@ -3831,7 +3699,6 @@ Total 92 704 672 678
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Projet de loi de finances INFORMATIONS ANNEXES PLF 2008 -->
 
 <!-- tableau id=p158-t114 pages=158-160 -->
 | Titre 1. Dotations des pouvoirs publics (en €) | Titre 1. Dotations des pouvoirs publics (en €) | Titre 1. Dotations des pouvoirs publics (en €) |
@@ -3842,7 +3709,6 @@ Total 92 704 672 678
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Projet de loi de finances INFORMATIONS ANNEXES PLF 2008 -->
 
 #### Titre 2. Dépenses de personnel (en €)
 
@@ -3867,7 +3733,6 @@ avec la nation 227 000 332 221 579 740 227 000 332 221 579 740
 Liens entre la nation et son armée 165 260 914 163 463 281 165 260 914 163 463 281 Mémoire, reconnaissance et réparation en faveur du 59 169 418 55 526 459 59 169 418 55 526 459
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 161 -->
 
 <!-- tableau id=p161-t114 pages=161-164 -->
 - **Titre** : Titre 2. Dépenses de personnel (en €)
@@ -4007,7 +3872,6 @@ Liens entre la nation et son armée 165 260 914 163 463 281 165 260 914 163 463 
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Projet de loi de finances INFORMATIONS ANNEXES PLF 2008 -->
 
 <!-- tableau id=p164-t255 pages=164-167 -->
 - **Titre** : Titre 3. Dépenses de fonctionnement (en €)
@@ -4188,7 +4052,6 @@ Liens entre la nation et son armée 165 260 914 163 463 281 165 260 914 163 463 
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 167 -->
 
 <!-- tableau id=p167-t549 pages=167-168 -->
 | Titre 4. Charges de la dette de l’État (en €) | Titre 4. Charges de la dette de l’État (en €) | Titre 4. Charges de la dette de l’État (en €) |
@@ -4198,10 +4061,8 @@ Liens entre la nation et son armée 165 260 914 163 463 281 165 260 914 163 463 
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Projet de loi de finances INFORMATIONS ANNEXES PLF 2008 -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 169 -->
 
 <!-- tableau id=p169-t114 pages=169 -->
 | Titre 4. Charges de la dette de l’État (en €) | Titre 4. Charges de la dette de l’État (en €) | Titre 4. Charges de la dette de l’État (en €) | Titre 4. Charges de la dette de l’État (en €) | Titre 4. Charges de la dette de l’État (en €) |
@@ -4214,7 +4075,6 @@ Liens entre la nation et son armée 165 260 914 163 463 281 165 260 914 163 463 
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Projet de loi de finances INFORMATIONS ANNEXES PLF 2008 -->
 
 <!-- tableau id=p170-t114 pages=170 -->
 | Titre 4. Charges de la dette de l’État (en €) | Titre 4. Charges de la dette de l’État (en €) | Titre 4. Charges de la dette de l’État (en €) |
@@ -4223,7 +4083,6 @@ Liens entre la nation et son armée 165 260 914 163 463 281 165 260 914 163 463 
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 171 -->
 
 #### Titre 4. Charges de la dette de l’État (en €)
 
@@ -4362,7 +4221,6 @@ Autorisations d’engagement Crédits de paiement Mission / Programme LFI 2007 (
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Projet de loi de finances INFORMATIONS ANNEXES PLF 2008 -->
 
 <!-- tableau id=p174-t460 pages=174-177 -->
 - **Titre** : Titre 6. Dépenses d’intervention (en €)
@@ -4550,10 +4408,8 @@ Autorisations d’engagement Crédits de paiement Mission / Programme LFI 2007 (
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 177 -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Projet de loi de finances INFORMATIONS ANNEXES PLF 2008 -->
 
 <!-- tableau id=p178-t114 pages=178 -->
 | Titre 7. Dépenses d’opérations financières (en €) | Titre 7. Dépenses d’opérations financières (en €) | Titre 7. Dépenses d’opérations financières (en €) | Titre 7. Dépenses d’opérations financières (en €) | Titre 7. Dépenses d’opérations financières (en €) |
@@ -4566,7 +4422,6 @@ Autorisations d’engagement Crédits de paiement Mission / Programme LFI 2007 (
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 179 -->
 
 <!-- tableau id=p179-t114 pages=179 -->
 | Titre 7. Dépenses d’opérations financières (en €) | Titre 7. Dépenses d’opérations financières (en €) | Titre 7. Dépenses d’opérations financières (en €) |
@@ -4575,7 +4430,6 @@ Autorisations d’engagement Crédits de paiement Mission / Programme LFI 2007 (
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Projet de loi de finances INFORMATIONS ANNEXES PLF 2008 -->
 
 <!-- tableau id=p180-t114 pages=180-181 -->
 | Titre 7. Dépenses d’opérations financières (en €) | Titre 7. Dépenses d’opérations financières (en €) | Titre 7. Dépenses d’opérations financières (en €) | Titre 7. Dépenses d’opérations financières (en €) | Titre 7. Dépenses d’opérations financières (en €) |
@@ -4591,10 +4445,8 @@ Autorisations d’engagement Crédits de paiement Mission / Programme LFI 2007 (
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 181 -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 183 -->
 
 ### 3. Tableau de comparaison, à structure 2008, par titre et catégorie, des crédits proposés pour 2008 à ceux votés pour 2007 (hors fonds de concours)
 
@@ -4634,7 +4486,6 @@ Autorisations d’engagement Crédits de paiement Mission / Programme LFI 2007 (
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 185 -->
 
 ### 4. Tableau d’évolution des plafonds d’emplois (à structure 2008)
 
@@ -4784,10 +4635,8 @@ Autorisations d’engagement Crédits de paiement Mission / Programme LFI 2007 (
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 187 -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 189 -->
 
 ### 5. Tableau de comparaison, à structure 2008, par mission et programme, des évaluations de crédits de fonds de concours pour 2008 à celles de 2007
 
@@ -4921,10 +4770,8 @@ Autorisations d’engagement Crédits de paiement Mission / Programme LFI 2007 (
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Projet de loi de finances INFORMATIONS ANNEXES PLF 2008 -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 193 -->
 
 ### 6. Présentation, regroupée par ministère, des crédits proposés pour 2008 par programme (hors dotations)
 
@@ -5086,15 +4933,12 @@ Autorisations d’engagement Crédits de paiement Mission / Programme LFI 2007 (
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 195 -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 197 -->
 
 ## Tableaux de synthèse des comptes spéciaux
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 199 -->
 
 <!-- tableau id=p199-t201 pages=199 -->
 - **Titre** : Solde des comptes spéciaux

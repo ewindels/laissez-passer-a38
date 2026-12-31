@@ -54,7 +54,6 @@ En 2023, les foyers fiscaux ont déclaré un revenu total net1 de 1 465 Md€. C
 1 Ce revenu correspond à l’ensemble des revenus déclarés par les foyers fiscaux après prise en compte des abattements forfaitaires des régimes micro. 2 Selon l’indice des prix à la consommation (IPC) hors tabac.
 
 <!-- p. 2 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur les revenus 2023 a été moins dynamique que les revenus N°32 – AVRIL 2025 -->
 
 La grande majorité des revenus total nets déclarés provient des traitements et salaires (62 % du revenu total) et des pensions et rentes (26 %). Ces deux catégories expliquent en grande partie la croissance globale du revenu, avec une hausse de + 5,9 % pour les traitements et salaires et de + 5,4 % pour les pensions et rentes. Ce sont les revenus de capitaux mobiliers (+ 9,7 %)—soutenus par l’augmentation des taux d’intérêts et la bonne tenue des marchés financiers3— et les revenus fonciers (+ 8,7 %)—soutenus par l’évolution favorable des loyers4 et la diminution des déficits fonciers—qui croissent le plus fortement. Le revenu net correspondant aux bénéfices agricoles déclarés à l'impôt sur le revenu (IR) a augmenté comme la moyenne (+ 5,6 %), la hausse des subventions publiques ayant potentiellement contribué à amortir la chute de prix de produits agricoles5. Inversement, les plus-values poursuivent leur tendance baissière (- 15,0 %, après - 6,7 % en 2022), avec une contraction des plus-values sur cessions de valeurs mobilières.
 
@@ -119,7 +118,6 @@ En moyenne, le RFR par part fiscale a progressé de 5,3 % en 2023, soit une augm
 5 Insee Première, 20 décembre 2023 6 La décote permet d’alléger l’imposition des foyers dans les premières tranches du barème dans des situations de faible revenu.
 
 <!-- p. 3 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur les revenus 2023 a été moins dynamique que les revenus N°32 – AVRIL 2025 -->
 
 # L’impôt collecté au titre de la dernière tranche du barème a chuté de 7 %
 
@@ -154,7 +152,6 @@ Les foyers concernés par le taux marginal d’imposition le plus élevé (à 45
 Les plus-values de cessions d'actifs numériques (non-professionnel) relèvent désormais du régime du PFU (sauf demande d'application du barème progressif de l’IR qui est désormais disponible). Un abattement supplémentaire de 21% sous conditions pour la location meublée non pro déclarée en micro BIC est décidé. Les RI pour dons sont étendues aux œuvres et organismes d'intérêt général concourant à l'égalité hommes femmes. La modulation du PAS est désormais possible en présence d'un écart supérieur à 5% (auparavant, l’écart devait être supérieur à 10%). Pour les autres changements législatifs voir la rubrique « Pour en savoir plus ».
 
 <!-- p. 4 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur les revenus 2023 a été moins dynamique que les revenus N°32 – AVRIL 2025 -->
 
 <!-- tableau id=p004-t01 pages=4 -->
 - **Titre** : Tableau 4 : Principaux crédits et réductions d’impôt pour l’impôt sur le revenu 2023
@@ -211,7 +208,6 @@ A contrario, les 10 % des foyers fiscaux les plus modestes reçoivent en moyenne
 <!-- /tableau -->
 
 <!-- p. 5 -->
-<!-- entete-page: DGFiP Statistiques L’impôt sur les revenus 2023 a été moins dynamique que les revenus N°32 – AVRIL 2025 -->
 
 # Encadré 3 : Les différentes notions de revenu des particuliers en fiscalité
 

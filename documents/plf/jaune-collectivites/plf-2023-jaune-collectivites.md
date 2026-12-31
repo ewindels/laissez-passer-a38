@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2023
 
@@ -170,7 +169,6 @@ errata: []
 \12. Les autres missions ............................................................................................................................199
 
 <!-- p. 6 -->
-<!-- entete-page: 6 -->
 
 PLF 2023
 
@@ -185,7 +183,6 @@ INTRODUCTION
 I. ― Le Gouvernement présente, en annexe générale au projet de loi de finances de l’année, un rapport récapitulant, pour les cinq derniers exercices connus, l’exercice budgétaire en cours d’exécution et l’exercice suivant, le montant constaté ou prévu : ― des prélèvements sur les recettes du budget général ; ― des autorisations d’engagement, des crédits de paiement et des dépenses inscrits au budget général et aux comptes spéciaux, par mission et par programme ; ― des produits des impôts et taxes perçus par l’État transférés en tout ou partie, constituant les transferts financiers de l’État aux collectivités territoriales. Ce rapport présente également une évaluation des mécanismes de péréquation destinés à favoriser l’égalité entre les collectivités territoriales. Cette annexe générale est déposée sur le bureau des assemblées parlementaires et distribuée au moins cinq jours francs avant l’examen, par l’Assemblée nationale en première lecture, de l’article du projet de loi de finances de l’année qui évalue les prélèvements opérés sur les recettes de l’État au profit des collectivités territoriales.
 
 <!-- p. 7 -->
-<!-- entete-page: 7 -->
 
 PLF 2023
 
@@ -198,7 +195,6 @@ PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
 # Situation des finances publiques locales en 2022
 
 <!-- p. 8 -->
-<!-- entete-page: 8 -->
 
 PLF 2023
 
@@ -225,7 +221,6 @@ Compte tenu de la répartition des compétences entre les différentes catégori
 [^1]: 1 Hors transferts courants entre administrations publiques, les dépenses des APUL s’élèvent à 276,3 Md€. 2 Les dépenses et recettes des collectivités locales peuvent être exprimées selon différentes comptabilités : - la comptabilité budgétaire retrace l’exécution des dépenses budgétaires, au moment où elles sont payées et l’exécution des recettes, au moment où elles sont encaissées ; - la comptabilité générale recense les opérations prises en compte au titre de l’exercice auquel elles se rattachent par leur fait générateur, indépendamment de leur date de paiement ou d’encaissement ; - la comptabilité nationale permet d’agréger et d’extraire les ratios utiles à la compréhension de l’économie nationale, à l’image du PIB. Elle permet également de calculer les capacités ou besoins de financement des APU en fonction du PIB, exigence instituée par le traité de Maastricht. Ainsi, par exemple, les recettes et dépenses portant sur l’emprunt sont neutralisées. 3 Le secteur des administrations publiques (APU) comprend trois sous-secteurs : les administrations publiques centrales (APUC), les administrations publiques locales (APUL) et les administrations de sécurité sociale (ASSO) :
 
 <!-- p. 9 -->
-<!-- entete-page: 9 -->
 
 PLF 2023
 
@@ -248,7 +243,6 @@ Source : INSEE, Comptes nationaux - base 2014
 Depuis l’acte I de la décentralisation, les dépenses des APUL ont augmenté à un rythme annuel moyen plus soutenu que celui du PIB (+4,31 %, contre +3,64 % par an en moyenne entre 1983 et 2021), mais aussi plus rapidement que les dépenses des autres administrations publiques (+3,44 % par an pour les APUC et +4,26 % pour les ASSO).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 -->
 
 PLF 2023
 
@@ -381,7 +375,6 @@ Figure 5 : Évolution des dépenses de fonctionnement et d’investissement en v
 Source : DGCL, Les collectivités locales en chiffres 2022 La forte progression des dépenses de personnel explique en grande partie la hausse des dépenses de fonctionnement. Sur la période 2003-2021, les charges de personnel sont ainsi passées de 49,2 Md€ à 86,5 Md€, soit une progression annuelle moyenne de + 3,3 %. Cette évolution explique plus de 62 % de l’augmentation des dépenses de fonctionnement des APUL au cours de cette période (37,4 Md€ sur 60 Md€).
 
 <!-- p. 11 -->
-<!-- entete-page: 11 -->
 
 PLF 2023
 
@@ -398,7 +391,6 @@ Figure 7 : Évolution des dépenses des collectivités territoriales entre 2013 
 Source : DGCL, Les collectivités locales en chiffres 2022 La progression des charges de personnel des APUL est par ailleurs nettement supérieure à celle des autres administrations publiques : entre 2003 et 2021, leur taux moyen d’augmentation annuelle s’est établi à + 3,2 %, contre + 1,4 % pour les APUC et + 2,6 % pour les ASSO. La hausse des dépenses de personnel des collectivités territoriales s’explique notamment par le dynamisme continu des effectifs de la fonction publique territoriale, et ce malgré l’achèvement des transferts d’effectifs liés à l’acte II de la décentralisation.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 -->
 
 PLF 2023
 
@@ -433,7 +425,6 @@ soutenue. Près de 68 % de l’investissement public est porté par les APUL6. D
 [^4]: 4 Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. Selon la direction générale des collectivités (DGCL), environ 135 000 personnes physiques ont été transférées de 2006 à 2011 de l’État à la fonction publique territoriale dans le cadre de la loi Libertés et responsabilités locales de 2004. Voir également Rapport annuel sur l’état de la fonction publique, Faits et chiffres, édition 2009-2010. 5 Rapport OFGL, 2022, annexe 11. 6 INSEE, comptes nationaux, base 2014.
 
 <!-- p. 13 -->
-<!-- entete-page: 13 -->
 
 PLF 2023
 
@@ -448,7 +439,6 @@ Source : DGCL, Les collectivités locales en chiffres 2022 Sur cette période, l
 [^7]: 7 Pour plus de précisions, se référer à la partie 2 « Synthèse et évolution des transferts financiers de l’État aux collectivités locales ».
 
 <!-- p. 14 -->
-<!-- entete-page: 14 -->
 
 PLF 2023
 
@@ -471,7 +461,6 @@ Figure 12 : Recettes totales par sous-secteur rapportées au PIB en 1983, 2019, 
 Source : INSEE, Comptes nationaux - base 2014 Entre 1983 et 2021, l’augmentation des recettes des APUL (+ 4,75 % par an en moyenne) a été plus rapide que l’augmentation du PIB (+3,64 % par an en moyenne), en comptabilité nationale, mais aussi que celle des recettes des autres administrations publiques. La variation moyenne des recettes des APUC s’établit à +3 % par an et celle des ASSO à + 4,15 % en euros courants.
 
 <!-- p. 15 -->
-<!-- entete-page: 15 -->
 
 PLF 2023
 
@@ -494,7 +483,6 @@ Md€)9 Source : OFGPL, Les finances des collectivités locales en 2022 En 2021,
 [^9]: 9 Les montants de fiscalité directe locale sont retraités des dégrèvements, pris en charge par l’État et ainsi inclus dans les transferts financiers.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 -->
 
 PLF 2023
 
@@ -517,7 +505,6 @@ Source : OFGPL, Les finances des collectivités locales en 2022
 [^10]: 10 INSEE, comptes nationaux, base 2014. 11 Pour plus de précisions, se référer à la partie 2 « Synthèse et évolution des transferts financiers de l’État aux collectivités locales » : « IV. L’État, premier contribuable local ». 12 INSEE, comptes nationaux, base 2014 : Les prélèvements obligatoires en 2021 par sous-secteur et par type d’impôts. 13 Données exprimées en comptabilité générale. Périmètre : budgets principaux, hors syndicats.
 
 <!-- p. 17 -->
-<!-- entete-page: 17 -->
 
 PLF 2023
 
@@ -557,7 +544,6 @@ Figure 18 : Évolution du produit des impôts directs locaux entre 2003 et 2021 
 Source : DGCL, Les collectivités locales en chiffres (2022) Le dynamisme observé sur la période 2003-2020 est notamment lié à la revalorisation forfaitaire annuelle des bases fiscales19 qui a entraîné à elle seule des recettes supplémentaires pour les collectivités à hauteur de 2,2 Md€ entre 2014 et 2017. Sur la période 2014-2020, cette hausse est de 5,1 Md€ environ. 14 Pour la taxe d’habitation, il s’agit de celles sur les résidences secondaires. 15 La baisse enregistrée par rapport à 2019 est essentiellement liée à une modification de périmètre des droits à compensation couverts par la taxe. Ce changement de périmètre entre 2019 et 2020 est dû à la suppression des trois fractions de TICPE « apprentissage aux régions » et à la recentralisation du RSA de La Réunion en 2020. La crise sanitaire est également en cause, en raison de la baisse du produit de TICPE, mais ses conséquences ont été amoindries grâce à la garantie de l’État applicable sur les droits à compensation des transferts de compétences. 16 OFGPL, Les finances des collectivités locales en 2022. 17 Pour plus de précisions, se référer à la partie 2 « Synthèse et évolution des transferts financiers de l’État aux collectivités locales » : «III. La fiscalité transférée, un vecteur privilégié de compensation des charges résultant des transferts de compétences.». 18 Données exprimées en comptabilité générale. Périmètre : budgets principaux et annexes, y compris syndicats. 19 Depuis 2018, cette revalorisation, codifiée à l’article 1518 bis du code général des impôts, n’est plus instaurée par la loi de finances mais est automatiquement indexée sur le taux d’inflation harmonisée constaté.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 -->
 
 PLF 2023
 
@@ -580,7 +566,6 @@ Source : Direction du Budget
 [^20]: 20 Cour des Comptes. (2020). Les finances publiques locales. Paris. 21 Progression fixée par la LFI pour 2020 pour permettre une revalorisation des bases malgré le fait que 2020 soit l’année de référence de la compensation de la suppression de la taxe d’habitation aux collectivités locales.
 
 <!-- p. 19 -->
-<!-- entete-page: 19 -->
 
 PLF 2023
 
@@ -605,7 +590,6 @@ Source : Direction du Budget
 Dans la cadre de la poursuite de la baisse des impôts de production amorcée en LFI pour 2021, le PLF pour 2023 prévoit la suppression intégrale de la cotisation sur la valeur ajoutée des entreprises (CVAE). Il est proposé que cette suppression soit réalisée en deux temps (par moitié en 2023 et en 2024) ; les collectivités territoriales cesseront toutefois d’être affectataires de la CVAE et feront l’objet d’une compensation intégrale dès 2023. Les modalités de compensation aux collectivités territoriales de la perte des recettes de CVAE prévues reposent sur l’affectation d’une nouvelle fraction de TVA. Le montant de cette fraction doit être déterminé en retenant la moyenne des produits de CVAE perçus par les collectivités locales sur la période 2020 à 2022. Pour chaque collectivité concernée, il est prévu que le montant de TVA soit garanti et ne puisse être inférieur chaque année au montant moyen de CVAE perçu de 2020 à 2022. Par ailleurs, afin d’inciter les collectivités à l’accueil et au développement des entreprises, le PLF pour 2023 prévoit que la dynamique de cette fraction de TVA soit affectée à un fonds national de l’attractivité économique des territoires réparti, chaque année, entre les collectivités concernées. Enfin, le PLF pour 2023 prévoit la compensation aux régions, par dotation budgétaire (91,3 M€), des frais de gestion
 
 <!-- p. 20 -->
-<!-- entete-page: 20 -->
 
 PLF 2023
 
@@ -670,7 +654,6 @@ Figure 22 : Bilan des délibérations de vote des taux de fiscalité locale par 
 [^22]: 22 Cette comparaison par type de collectivité présente des biais, des transferts de compétence pouvant intervenir entre les communes et leurs EPCI (à fiscalité propre ou non) qui justifiant des variations de taux. Seule une approche globale, après la taxation, permettrait d’identifier les véritables variations de taux pour les contribuables.
 
 <!-- p. 21 -->
-<!-- entete-page: 21 -->
 
 PLF 2023
 
@@ -691,7 +674,6 @@ Source : INSEE, Comptes nationaux – base 2014 Le solde des APUL, systématique
 [^23]: 23 Le solde est la différence entre les recettes et les dépenses des administrations publiques. Un solde déficitaire exprime un besoin de financement, assuré par l’emprunt, tandis qu’un solde excédentaire traduit une capacité de financement. 24 Pour plus de précisions, se référer à la partie 1 « La situation des finances publiques locales en 2022 » : « III. Les collectivités territoriales sont associées à la trajectoire des finances publiques à travers des instruments de suivi et de gouvernance de la dépense publique locale qui se renouvellent. ». 25 Pour plus de précisions, se référer à la partie 1 « La situation des finances publiques locales en 2022 » : « II. La situation financière des collectivités territoriales et de chacune des strates est favorable au terme de la crise sanitaire ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 -->
 
 PLF 2023
 
@@ -712,7 +694,6 @@ Figure 25 : Évolution du taux d’épargne brute des collectivités de 2017 à 
 Source : OFGL, Les finances des collectivités locales en 2022
 
 <!-- p. 23 -->
-<!-- entete-page: 23 -->
 
 PLF 2023
 
@@ -727,7 +708,6 @@ PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
 La loi de finances pour 2014 a créé un fonds exceptionnel de soutien en faveur des collectivités territoriales ayant souscrit des emprunts structurés et des produits financiers à risque. Il s’agit, à travers ce fonds, de faciliter le remboursement de ces emprunts par anticipation ou d’alléger la charge d’intérêt qu’ils représentent. Il est doté d’une capacité d’intervention de 3 Md€ en AE sur la durée du fonds, jusqu’en 2028. Ce fonds a permis de prendre en charge la grande majorité, voire la totalité pour les situations les plus difficiles, des surcoûts d’indemnités de remboursement anticipé des emprunts à risque adossés à la parité euro-franc suisse, provoqués par la décision de la Banque nationale suisse de 2015 de laisser s’apprécier la devise helvétique par rapport à l’euro. Au total, au 31 décembre 2020, 881 prêts ont pu être remboursés par anticipation grâce à l’aide de l’État, sur les 996 pour lesquels les collectivités ont accepté l’aide. Entre 2014 et 2020, 954,2 M€ ont ainsi été versés aux collectivités au titre de ce fonds. Le programme 344 « Fonds de soutien relatif aux prêts et contrats financiers structurés à risque » prévoit, dans le PLF pour 2023, 185,9 M€ en crédits de paiement (CP). Le versement en une fois du solde des aides dites « de petit montant », initialement décidé par le Comité national d’orientation et de suivi (CNOS) et initié pour la première fois en 2018, permettant de solder les aides de 277 prêts pour un montant total de 15,8 M€, a fait l’objet d’une deuxième campagne en septembre 2021 sous l’impulsion du Ministre de l’économie, des finances et de la souveraineté industrielle et numérique. Celle-ci permettra de solder en 2022 les aides d’environ 100 prêts détenus par 91 collectivités pour un montant total de 10 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 24 -->
 
 PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
 
@@ -760,7 +740,6 @@ Ce soutien, qui a atteint 10,4 Md€ en AE en 2020 et 2021 (4,8 Md€ de crédit
 [^26]: 26 Ce soutien se décompose en quatre blocs : une série de dispositifs de compensation des pertes de recettes des collectivités (2,8 Md€ en AE = CP exécutés) ; trois dotations exceptionnelles de soutien à l’investissement local (DSIL exceptionnelle, dotation de rénovation thermique et dotation régionale d’investissement) pour 2,5 Md€ engagés et notifiés aux collectivités en 2020 et 2021 (plus de 400 M€ de CP déjà versés à la fin de l’année 2021) ; des aides exceptionnelles de l’État pour que les collectivités puissent faire face à des dépenses exceptionnelles liées à la crise (543 M€ en AE = CP) ; une série de mesures sectorielles, dans le cadre du plan de relance, destinées exclusivement aux collectivités, pour un montant total de 4,5 Md€ en AE (dont 1 Md€ environ ont déjà été décaissés en CP).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 25 -->
 
 PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
 
@@ -785,7 +764,6 @@ Les départements constituent la state pour laquelle l’écart entre la hausse 
 Les recettes d’investissement hors emprunts, qui augmentent fortement (+ 7,5 % par rapport à 2020), progressent moins rapidement que les dépenses d’investissement hors remboursements (+ 9,4 %, notamment du fait de la forte progression – + 13,5 % – des dépenses d’équipement), qui ont été notamment encouragées par le plan de relance et par l’emprunt (+ 18,5 % par rapport à 2019).
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 26 -->
 
 PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
 
@@ -818,7 +796,6 @@ Cette augmentation dépasse celle des RRF (+1 %) des collectivités enregistrée
 Les dépenses réelles d’investissement demeurent dynamiques et progressent de 2,7 % entre le 30 juin 2021 et le 30 juin 2022, notamment du fait de la forte hausse des dépenses d’équipement (+ 7,1 %), malgré la diminution des recettes réelles d’investissement (- 5,9 %). Si les emprunts souscrits ont diminué (- 12,2 %), les versements au titre du fonds de compensation de la valeur ajoutée ont nettement progressé (+ 18,5 %) en raison des conséquences de l’automatisation de sa gestion qui accélèrent les versements aux collectivités (voir infra).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 27 -->
 
 PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
 
@@ -845,7 +822,6 @@ Cette dynamique des recettes des collectivités en 2022 ne devrait toutefois êt
 [^27]: 27 Pour plus de précisions, se référer à la partie 2 « Synthèse et évolution des transferts financiers de l’État aux collectivités locales ».
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 28 -->
 
 PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
 
@@ -883,7 +859,6 @@ Sur les 462 communes de métropoles identifiées en risque de trésorerie, 118 c
 En 2021, 27 communes et un EPCI ont eu recours à des avances anticipées de fiscalité locale. Au premier semestre 2022, 12 communes et un EPCI ont bénéficié d’avances anticipées de fiscalité locale.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 29 -->
 
 PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
 
@@ -917,7 +892,6 @@ Figure 27 : Suivi de l’exécution de l’ODEDEL (2018-2021)
 Source : Direction du Budget
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 30 -->
 
 PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022 L’objectif d’évolution du besoin de financement des collectivités fixé par l’article 13 de la LPFP n’a en revanche pas été atteint. Le besoin de financement des collectivités a certes diminué de 2,5 Md€ en 2021, soit un niveau proche de l’objectif de réduction fixé par la LPFP : les emprunts souscrits par les collectivités locales ont en effet diminué en 2021 (16,2 Md€) par rapport à 2020 (18,3 Md€) alors que les remboursements d’emprunts ont été stables (+ 0,2 %, à 14,2 Md€), leur capacité d’autofinancement étant en forte progression (+ 19,3 % en 2021 par rapport à 2020). La cible fixée par la LPFP n’a en revanche été atteinte ni en 2018, ni en 2019, ni en 2020.
 
@@ -944,7 +918,6 @@ Source : Direction du Budget
 De 1996 à 2017, la participation du secteur public local au redressement des finances publiques a principalement pris la forme de mécanismes visant à encadrer les concours financiers de l’État. De 1996 à 2010, cette participation a reposé sur un encadrement de la progression des concours financiers (principalement sur la base de l’inflation). L’objectif du « pacte de stabilité financière » introduit en 1996 était de garantir aux collectivités une meilleure visibilité sur l’évolution de leurs dotations grâce à une indexation triennale de celles-ci sur l’inflation. De 1999 à 2007, le « contrat de croissance et de solidarité » a ensuite indexé les dotations sur l’inflation, majorée d’une fraction de la hausse du PIB de l’année en cours. La LFI pour 2008 a mis en place le « contrat de stabilité » réduisant à l’inflation la progression de l’ensemble des concours de l’État. De 2011 à 2013, la loi de programmation des finances publiques (LPFP) pour les années 2011 à 2014 a posé le principe d’une stabilisation en valeur et à périmètre constant des concours de l’État, hors FCTVA et dotations de compensation de la réforme de la taxe professionnelle (stabilisation de l’enveloppe « normée »). De 2014 à 2017, le principe d’une contribution au redressement des finances publiques (CRFP) des collectivités reposant sur une baisse des concours financiers de l’État aux collectivités territoriales a été consacré par le pacte de confiance et de responsabilité conclu entre l’État et les collectivités le 16 juillet 2013. Ce pacte a toutefois prévu d’importantes mesures de compensation, en particulier pour les départements et les régions. En 2014, les dotations ont été réduites de 1,5 Md€ dans le cadre du pacte de confiance et de responsabilité. La LPFP pour les années 2014 à 2019 a programmé une réduction des concours financiers aux collectivités territoriales de 11 Md€ à horizon 2017, via une baisse de la dotation globale de fonctionnement (DGF). Ce montant correspondait à la part des APUL dans la dépense publique en 2013 (21 %) rapportée aux 50 Md€ d’économies attendues de l’ensemble des administrations publiques. Les réductions de DGF ont été mises en œuvre par les LFI pour les années 2014 à 2017. La CRFP a été répartie au prorata des recettes réelles de fonctionnement pour le bloc communal, de façon péréquée pour les départements et au prorata des recettes totales pour les régions (avec une quote-part pour les régions d’outre-mer). Elle a été atténuée par un moindre prélèvement sur les communes en 2017 (1 Md€) et par la hausse de la péréquation.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 31 -->
 
 PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
 
@@ -973,7 +946,6 @@ Par sa décision n° 2017-760 DC du 18 janvier 2018, le Conseil constitutionnel 
 [^28]: 28 Pour plus de précisions, se référer à la partie 3 « Synthèse et évolution des dispositifs de péréquation ». 29 Pour plus de précisions, se référer à la partie 2 « Synthèse et évolution des transferts financiers de l’État aux collectivités territoriales ».
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 32 -->
 
 PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
 
@@ -1014,7 +986,6 @@ Enfin, des reprises financières ont été appliquées pour les collectivités d
 [^30]: 30 Chiffre arrêté au 1er janvier 2019 et à la fusion de la ville et du conseil départemental de Paris. 31 Pour les collectivités concernées par le dispositif ayant refusé la signature des contrats, une instruction ministérielle du 23 juillet 2018 précisait que les préfets devaient leur notifier par arrêté le taux annuel d’évolution des DRF, pouvant tenir compte des possibilités de modulation prévues par la loi.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 33 -->
 
 <!-- tableau id=p033-t092 pages=33 -->
 - **Titre** : PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
@@ -1049,7 +1020,6 @@ propre Source : PLPFP 2023-2027
 [^32]: 32 Ce plafond était fixé à 12 années pour les communes et les groupements à fiscalité propre, 10 années pour les départements et la métropole de Lyon, 9 années pour les régions, la collectivité de Corse, les collectivités territoriales uniques de Guyane et Martinique.
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 34 -->
 
 PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
 
@@ -1080,14 +1050,12 @@ Figure 34 : Trajectoire des concours financiers de l’État aux collectivités 
 Source : PLPFP 2023-2027
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 35 -->
 
 ### Partie 2
 
 # Synthèse et évolution des transferts financiers de l’État aux collectivités locales
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 37 -->
 
 ### Partie 2
 
@@ -1096,7 +1064,6 @@ Source : PLPFP 2023-2027
 ## I. Présentation générale des transferts financiers
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 38 -->
 
 ### I. Les transferts financiers de l’État aux collectivités territoriales sont en progression depuis 2018 et le seront également en 2023 par rapport à 2022.
 
@@ -1113,14 +1080,12 @@ périmètre constant) Source : Direction du Budget
 [^33]: 33 S’agissant des crédits ouverts par les lois de finances, sont ici considérés les montants des crédits de paiement (CP) à périmètre constant et hors crédits de fonctionnement et d’investissement de la Direction générale des collectivités locales (DGCL). 34 A périmètre constant, hors crédits de fonctionnement et d’investissement de la direction générale des collectivités locales (DGCL). 35 Donnée des subventions ministérielles aux collectivités territoriales provisoire.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 39 -->
 
 Figure 36 : Composition des transferts financiers de l’État aux collectivités dans le PLF pour 2023
 
 (à périmètre constant en CP) Source : Direction du Budget
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 40 -->
 
 <!-- tableau id=p040-t109 pages=40 -->
 | en M€ | LFI 2022 › AE CP | LFI 2022 › AE CP | PLF 2023 à périmètre courant AE CP | PLF 2023 à périmètre courant AE CP | Mesures de périmètre AE CP | Mesures de périmètre AE CP | PLF 2023 à périmètre constant AE CP | PLF 2023 à périmètre constant AE CP | Ecart PLF 2023 constant / LFI 2022 › AE CP | Ecart PLF 2023 constant / LFI 2022 › AE CP |
@@ -1231,12 +1196,10 @@ Figure 36 : Composition des transferts financiers de l’État aux collectivité
 Figure 37 : Transferts financiers de l’État aux collectivités territoriales dans le PLF pour 2023 (Source : Direction du Budget)
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 41 -->
 
 Notes de lecture : (1) Reprise de DGF au titre de la recentralisation du RSA dans les départements expérimentateurs (Seine-Saint-Denis et Pyrénées-Orientales) (2) Basculement des dotations protection fonctionnelle et frais de garde dans le PSR dotation élu local (3) Débasage du FMDI du département des Pyrénées-Orientales au titre de l’expérimentation de la recentralisation du RSA (4) Baisse de 51,6 M€ en 2023 liée à l’extinction du dispositif ponctuel de compensation de la baisse du dispositif de compensation péréquée (DCP) (5) Baisse de 107 M€ en 2023 liée à l’extinction du dispositif ponctuel de compensation de la baisse des frais de gestion des régions (6) Taux de progression de TVA de 5,5 % en 2023. La progression plus importante constatée s’explique par une révision à la hausse de la prévision de croissance de la TVA en cours d’année 2022 (7) Données provisoires (8) Reprise de TICPE pour les départements expérimentateurs de la recentralisation du RSA (Seine-Saint-Denis et Pyrénées-Orientales)
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 42 -->
 
 \2. Après une stabilisation entre 2014 et 2017, les transferts progressent depuis 2018 à périmètre constant et courant. À périmètre courant, le montant de l’ensemble des transferts financiers de l’État aux collectivités inscrit en LFI a globalement augmenté entre 2003 et 2022 (+ 59%, soit + 2,7 % par an en moyenne), malgré une baisse entre les LFI pour 2020 et 2021, en raison de la crise sanitaire. Entre 2014 et 2017, les transferts financiers de l’État pris dans leur ensemble ont été stabilisés, malgré la diminution des concours financiers de l’État aux collectivités (- 10 Md€ en exécution) du fait de la contribution au redressement des finances publiques. En effet, les transferts de l’État hors concours financiers exécutés de 2014 à 2017 sont demeurés très dynamiques.
 
@@ -1259,7 +1222,6 @@ Au sein du PLF pour 2023, la progression des transferts financiers (+1,3 % par r
 [^36]: 36 Pour plus de précisions, se référer à la partie 2 « Synthèse et évolution des transferts financiers de l’État aux collectivités locales » : « III. La fiscalité transférée, un vecteur privilégié de compensation des charges résultant des transferts de compétences. ». 37 Pour plus de précisions, se référer à la partie 2 « Synthèse et évolution des transferts financiers de l’État aux collectivités locales » : « IV. L’État, premier contribuable local ».
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 43 -->
 
 ###### Encadré thématique En exécution, des transferts financiers supérieurs aux prévisions
 
@@ -1274,14 +1236,12 @@ Source : DGFiP, Calculs direction du Budget Entre 2015 et 2021, 18 Md€ ont ét
 [^38]: 38 En 2020, l’inversion de l’écart entre les crédits consommés et les crédits prévus en LFI s’explique par deux facteurs : - le premier concerne la baisse de l’exécution de certaines ressources fiscales compte tenu de la crise sanitaire et économique et compte tenu de prévisions réalisées selon des hypothèses tendancielles n’intégrant pas l’impact de la crise soudaine et inédite intervenue en mars 2020 ; - le second concerne une réduction du périmètre du financement des transferts de compétences aux collectivités territoriales du fait de la réforme de l’apprentissage, dont la compétence a été transférée aux branches professionnelles, qui a conduit à supprimer le produit des 3 fractions de tarifs de TICPE versées aux régions à compter du 1er janvier 2020 et de la recentralisation du RSA pour les départements de la Guyane et de Mayotte en 2019 et de La Réunion en 2020. La sous-exécution apparente masque donc les sur-exécutions importantes résultant de la réaction gouvernementale mise en place dans le cadre de la crise sanitaire.
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 44 -->
 
 Tableau 39 : Transferts financiers exécutés entre 2016 et 2021 (AE)
 
 Source : Direction du Budget
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 45 -->
 
 ###### Le programme 754 « Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et
 
@@ -1294,7 +1254,6 @@ Le CAS « Contrôle de la circulation et du stationnement routiers » a été in
 Les modalités d’affectation des recettes du CAS sont définies chaque année en loi de finances et le schéma de versement des différents programmes est révisé en loi de finances rectificative de fin d’année en fonction de la dernière prévision de recettes constatée. Le programme 754 « Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières » (P754) du CAS, dont le directeur général des collectivités locales (DGCL) est responsable, concerne le reversement aux collectivités territoriales d’une fraction des recettes encaissées par l’État au titre des amendes de police relatives à la circulation routière. Il est ainsi alimenté par 53 % du produit des amendes forfaitaires majorées (AFM) radars et des amendes forfaitaires (AF) et AFM hors radars, préalablement minoré du versement de 45 M€ à destination du budget général et de 26,2 M€ à destination du programme 753 « Développement du procès-verbal électronique ». En complément, 71 M€ sont versés en provenance des amendes forfaitaires radars. Les sommes mises en répartition au titre des amendes de police et versées annuellement aux collectivités territoriales correspondent donc au produit effectivement recouvré au cours de l’exercice précédent. À cet effet, un crédit d’un montant prévisionnel est inscrit en LFI de l’année n, calculé à partir d’une estimation du produit des amendes à recouvrer, et un ajustement est effectué en loi de règlement, afin de prendre en compte le produit encaissé au titre de l’année.
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 46 -->
 
 Ainsi, en LFI pour 2022, 600 M€ ont été ouverts sur le programme pour une prévision d’exécution de 557 M€. Le projet de loi de finances pour 2023 prévoit l’ouverture de 656 M€. Le P754 se caractérise par un mode de gestion particulier. En effet, la répartition du produit des amendes de la police de circulation est régie par les dispositions des articles L. 2334-24, L. 2334-25, R. 2334-10 à R. 2334-12, R. 4414-1 et R. 4414-2 du code général des collectivités territoriales, ainsi que par l’article 2 du décret du 26 avril 2013 relatif aux dotations de l’État aux collectivités territoriales et à la péréquation des ressources fiscales. Le Comité des finances locales (CFL) procède chaque année à la répartition du produit des amendes de la police de circulation conformément aux textes en vigueur. Le versement correspondant au programme 754 est réparti comme suit :
 
@@ -1303,7 +1262,6 @@ Ainsi, en LFI pour 2022, 600 M€ ont été ouverts sur le programme pour une pr
 - une seconde fraction, pour le solde des produits des amendes de la police de la circulation affecté aux collectivités territoriales, proportionnelle au nombre de contraventions à la police de la circulation constatées l’année précédente sur le territoire de chacune des collectivités bénéficiaires. Les attributions revenant aux communes et groupements de communes de plus de 10 000 habitants leur sont versées directement. Les sommes correspondant aux communes et groupements de communes de moins de 10 000 habitants sont réparties par les conseils départementaux qui établissent la liste des bénéficiaires et fixent le montant des attributions selon l’urgence et le coût des travaux à réaliser. En application de l’article L. 2334-25-1 du code général des collectivités territoriales, adopté dans le cadre de la réforme du stationnement payant, la part du produit issu du P754 revenant aux communes de la région Île-de-France fait l’objet de prélèvements au bénéfice d’Île-de-France mobilités (IDFM) et de la région Île-de-France fixés respectivement à 50 % et 25 % des sommes réparties en 2018 soit 139 M€ et 69 M€. Si le produit réparti au titre du P754 s’avère insuffisant, le solde de la contribution à ces deux entités est prélevé sur douzième de fiscalité.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 47 -->
 
 #### 3. L’État soutient, à travers ses transferts financiers, l’investissement local et ce de façon croissante depuis 2014.
 
@@ -1322,7 +1280,6 @@ Ainsi, en LFI pour 2022, 600 M€ ont été ouverts sur le programme pour une pr
 -la dotation de soutien à l’investissement des départements (DSID), créée en 2019, vise à soutenir les projets d’investissement des départements de métropole et d’outre-mer ainsi que de la métropole de Lyon, de la collectivité de Corse et de la Guyane, la Martinique, Saint-Pierre-et-Miquelon, Saint-Martin et Saint-Barthélemy. La DSID a été réformée en 2022 et sa part « péréquation » (23 % du total), qui souffrait d’un ciblage peu efficient, fusionnée à la part « appel à projets ». Ainsi, la totalité de l’enveloppe de DSID est désormais attribuée par le préfet de région, sous forme de subventions à des projets d’investissement dans les domaines jugés prioritaires au niveau local, par le biais d’appels à projets.
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 48 -->
 
 Figure 40 : Évolution de la consommation des dotations d’investissement en AE et en CP, base 100 en 2014
 
@@ -1339,7 +1296,6 @@ Figure 41 : Dotations d’investissement inscrites en LFI en AE et CP depuis 201
 Source : Direction du Budget À ces dotations classiques, s’est ajoutée en 2021 la consommation d’une partie des AE prévues au titre de la DSIL « exceptionnelle », à hauteur de 377 M€ d’AE ainsi que 1,5 Md€ de dotations exceptionnelles de soutien à l’investissement portées par le plan de relance (voir partie dédiée infra).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 49 -->
 
 Figure 42 : Répartition en AE des dotations de soutien à l’investissement local (en % du total des dotations classiques,
 
@@ -1350,7 +1306,6 @@ exécution 2021) Source : Direction du Budget
 de l’investissement local. Le fonds de compensation de la taxe sur la valeur ajoutée (FCTVA) représente, en montant, le principal instrument de l’État de soutien à l’investissement local. En 2021, les attributions de FCTVA versées par l’État se sont élevées à 6,7 Md€ pour un niveau total de 53,5 Md€ de dépenses d’équipement des collectivités territoriales. Le PLF pour 2023 prévoit que son montant atteindra également 6,7 Md€, en hausse de +200 M€ par rapport à la LFI pour 2022. Son évolution dans le temps est proportionnellement liée à celle de l’investissement local, elle-même corrélée au cycle électoral. Ainsi, l’investissement local augmente au cours des années pré-électorales tandis qu’il diminue l’année des élections ainsi que l’année suivante. Le FCTVA fonctionnant selon un mécanisme de versement décalé dans le temps (environ 85 % est versé selon les régimes N+1 et N+2, soit respectivement une ou deux années après celle de la réalisation de la dépense d’investissement), son évolution suit de façon décalée celle de l’investissement local. Au-delà de ces variations cycliques, le FCTVA a augmenté entre 2014 et 2021, passant de 5,9 Md€ en 2014 à 6,7 Md€ en 2021. La hausse tendancielle du FCTVA s’explique par les élargissements successifs de l’assiette notamment à certaines dépenses de fonctionnement, le rebond du niveau de l’investissement local moyen depuis 2017 malgré la crise sanitaire de 2020, ainsi que par la hausse des coûts des investissements pour les collectivités (hausse du coût des matières premières, coût des normes).
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 50 -->
 
 Figure 43 : Évolution de l’investissement local et du FCTVA en années électorales, pré-électorales et post-électorales
 
@@ -1373,7 +1328,6 @@ locales face à la crise sanitaire et économique. Quatre catégories de mesures
 [^39]: 39 LFR 3 du 30 juillet 2020, LFR 4 du 30 novembre 2020, LFI 2021 du 29 décembre 2020 et LFR 1 pour 2021 du 19 juillet 2021.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 51 -->
 
 ###### 0,54 Mesures sectorielles
 
@@ -1416,7 +1370,6 @@ soutien des collectivités face à l’inflation. Au terme d’un important trav
 - un dispositif de soutien exceptionnel pour la revalorisation des rémunérations versées aux stagiaires de la formation professionnelle, bénéficiant aux régions (18 M€).
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 52 -->
 
 ###### Encadré thématique Le dispositif de compensation des surcoûts liés à l’inflation instauré par
 
@@ -1431,7 +1384,6 @@ L’article 14 de la loi de finances rectificative pour 2022 a instauré un pré
 - 70 % de la hausse des dépenses d’énergie et des produits alimentaires. Le principal de ce dispositif sera versé en 2023, dans la mesure où sont calcul définitif repose sur les pertes définitives subies en 2022, qui ne seront connues qu’au premier trimestre de l’année 2023.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 53 -->
 
 ### Partie 2
 
@@ -1440,7 +1392,6 @@ L’article 14 de la loi de finances rectificative pour 2022 a instauré un pré
 ## II. Concours financiers de l’État aux collectivités
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 54 -->
 
 ### II. Les concours financiers de l’État aux collectivités locales connaissent une nouvelle progression dans le projet de loi de finances 2023 de plus de 1 Md€.
 
@@ -1477,7 +1428,6 @@ Les concours financiers de l’État (mission RCT, PSR et TVA des régions en su
 [^40]: 40 Articles 16 et 208 de la LFI pour 2020, TVA affectée aux départements, dite « fonds de sauvegarde ». Cette TVA affectée n’est pas comprise dans le périmètre des concours financiers. 41 La TVA affectée aux régions dans cette figure correspond à la TVA affectée au titre de l’ex-DGF (dotation globale de fonctionnement).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 55 -->
 
 Figure 46 : Concours financiers de l’État entre 2012 et 2021 (exécution en CP, M€)
 
@@ -1492,7 +1442,6 @@ Source : Direction du Budget
 [^42]: 42 Il s’agit ici de la progression des concours financiers plafonnées, retraités des dispositifs institués en réponse à la crise et des mesures exceptionnelles décidées en 2022 et gagées par une diminution des variables d’ajustement (- 45 M€).
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 56 -->
 
 ###### En synthèse, au sein du PLF pour 2023 :
 
@@ -1509,7 +1458,6 @@ o Le versement de la dotation exceptionnelle de soutien pour les communes et leu
 - la baisse de - 45 M€ au total des dotations pour transferts de compensations d’exonérations de fiscalité directe locale (DTCE) et de compensation de la réforme de la taxe professionnelle (DCRTP), au titre de la minoration des variables d’ajustement. − Le montant prévisionnel du FCTVA devrait augmenter de + 200 M€ en 2023 par rapport à la pour LFI pour 2022 en raison du cycle électoral sur les dépenses d’investissement en 2022 et de l’achèvement de l’automatisation du FCTVA. − La fraction de TVA (ex-DGF) affectée aux régions devrait progresser de + 412 M€ par rapport à la LFI pour 2022.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 57 -->
 
 #### 2. Les prélèvements sur les recettes de l’État (43,7 Md€) représentent près de 82 % des concours financiers versés aux collectivités, dont la DGF et le FCTVA sont les principales composantes.
 
@@ -1528,7 +1476,6 @@ L’article 6 de la LOLF44 a donné un fondement organique à la pratique des PS
 [^43]: 43 Décision n° 82-154 DC du 29 décembre 1982. 44 Modifié par l’article 7 de la loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques. 45 Décision n° 2001-448 DC du 25 juillet 2001 relative à la LOLF.
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 58 -->
 
 ###### 2. Un dispositif caractérisé par sa souplesse
 
@@ -1549,12 +1496,10 @@ Les montants des PSR peuvent être fixés en loi de finances (par ex., DGF, FMDI
 [^46]: 46 + 486 M€ à périmètre courant.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 59 -->
 
 Hors mesures de périmètre, la progression des PSR en PLF pour 2023 est principalement due au PSR au titre du soutien exceptionnel pour les communes et leurs groupements face à la croissance des prix de l’énergie et de la revalorisation du point d’indice de la fonction publique. À périmètre courant, ces PSR sont évalués en 2023 à un montant de 43,7 Md€.
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 60 -->
 
 <!-- tableau id=p060-t115 pages=60 -->
 | PLF 2023 Mesures de PLF 2023 AE=CP ; en € LFI 2022 (périmètre périmètres du PLF (périmètre courant) constant) 2023 | PLF 2023 Mesures de PLF 2023 AE=CP ; en € LFI 2022 (périmètre périmètres du PLF (périmètre courant) constant) 2023 | PLF 2023 Mesures de PLF 2023 AE=CP ; en € LFI 2022 (périmètre périmètres du PLF (périmètre courant) constant) 2023 | PLF 2023 Mesures de PLF 2023 AE=CP ; en € LFI 2022 (périmètre périmètres du PLF (périmètre courant) constant) 2023 | PLF 2023 Mesures de PLF 2023 AE=CP ; en € LFI 2022 (périmètre périmètres du PLF (périmètre courant) constant) 2023 |
@@ -1601,7 +1546,6 @@ Figure 49 : Montant des PSR au profit des collectivités territoriales en PLF po
 Source : PLF pour 2023
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 61 -->
 
 <!-- tableau id=p061-t109 pages=61 -->
 - **Titre** : AE=CP ; en M€ LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023
@@ -1627,7 +1571,6 @@ Figure 50 : Évolution des prélèvements sur recettes inscrits en LFI 2012-2022
 à périmètre courant Source : LFI pour 2012 à 2022 et PLF pour 2023
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 62 -->
 
 <!-- tableau id=p062-t109 pages=62 -->
 | AE=CP ; en M€ 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 › Dotation globale de fonctionnement (DGF) Dotation spéciale pour le logement des instituteurs (DSI) Compensation des pertes de CET, de redevances des mines, et de pertes de bases de TP aux communes et EPCI Fonds de compensation pour la TVA (FCTVA) Compensation d'exonérations relatives à la ficalité locale Dotation élu local (DEL) Amendes forfaitaires de la police de la circulation (1) Reversement de TIPP aux départements et à la CT de Corse Fonds de mobilisation départementale pour l'insertion (FMDI) Dotation départementale d’équipement des collèges (DDEC) Dotations régionale d’équipement scolaire (DRES) Dotation globale d'équipement scolaire (DGCES) Dotation de compensation de la réforme de la taxe professionnelle (DCRTP) Dotation pour transferts de compensations d'exonérations de fiscalité directe locale (« dot. carrée ») Dotation de compensation de la TP (DUCSTP) Compensation d’exonérations au titre de la réduction de la fraction de recettes prise en compte dans les bases de TP Dotation relais de compensation de la réforme de la taxe professionnelle Dotation de compensation de la réforme de la taxe sur les logements vacants Dotation de compensation liée au processus de départementalisation de Mayotte Fonds de compensation des nuisances aéroportuaires Dotation de garantie des reversements des fonds départementaux de péréquation de la taxe professionnelle (FDPTP) Fonds de solidarité en faveur des collectivités territoriales touchées par des catastrophes naturelles Dotation de compensation de la réforme de la taxe professionnelle (corrections années antérieures) Dotation de compensation des produits syndicaux fiscalisés PSR au titre de la compensation des pertes de recettes liées au relèvement du seuil d'assujettissement des entreprises au versement transport PSR Guyane (1) PSR apprentissage PSR Polynésie PSR de compensation de la réduction de 50% des valeurs locatives de TFPB et de CFE des locaux industriels PSR de compensation des communes contributrices au FNGIR subissant une perte de base de CFE PSR exceptionnel de compensation du FNPDMTO Prélèvement exceptionnel sur les recettes de l’État au profit des collectivités territoriales et des groupements de communes qui procèdent à l’abandon ou à la renonciation définitive de loyers PSR de soutien aux collectivités locales pendant la crise économique et sanitaire PSR exceptionnel soutien de l'Etat au profit des collectivités du bloc communal confrontées à des pertes de recettes fiscales et domaniales du fait de la crise sanitaire PSR soutien exceptionnel de l’État au profit des régions d’outre-mer confrontées à des pertes de recettes d’octroi de mer et de taxe spéciale de consommation du fait de la crise sanitaire PSR de soutien exceptionnel à la collectivité de Corse PSR soutien exceptionnel de l’État au profit de St-Pierre-et-Miquelon, Saint-Martin, Saint-Barthélemy et Wallis-et-Futuna confrontées à certaines pertes de recettes fiscales spécifiques du fait de la crise sanitaire | AE=CP ; en M€ 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 › 41 394 41 503 › 24 21 › 4 22 › 5 532 5 575 | AE=CP ; en M€ 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 › 41 394 41 503 › 24 21 › 4 22 › 5 532 5 575 | AE=CP ; en M€ 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 › 40 117 36 645 33 305 30 877 26 974 26 947 26 843 26 756 21 17 13 12 9 8 7 6 20 76 62 44 20 26 27 31 5 911 5 615 5 216 5 009 5 519 5 949 6 406 6 704 1 789 1 894 1 636 1 981 2 061 2 360 2 497 561 65 65 65 65 65 65 101 101 |  |  | AE=CP ; en M€ 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 › 40 117 36 645 33 305 30 877 26 974 26 947 26 843 26 756 21 17 13 12 9 8 7 6 20 76 62 44 20 26 27 31 5 911 5 615 5 216 5 009 5 519 5 949 6 406 6 704 1 789 1 894 1 636 1 981 2 061 2 360 2 497 561 65 65 65 65 65 65 101 101 |
@@ -1665,7 +1608,6 @@ Figure 52 : Répartition des PSR au bénéfice des collectivités locales en 202
 Source : PLF pour 2023, calculs Direction du Budget
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 63 -->
 
 ###### La dotation globale de fonctionnement (DGF)
 
@@ -1678,7 +1620,6 @@ Source : DGCL
 [^47]: 47 Pour plus de précisions, se référer à la partie 3 « Synthèse et évolution des dispositifs de péréquation ».
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 64 -->
 
 ###### Le schéma ci-dessous rappelle la structure de la DGF en 2022 :
 
@@ -1691,7 +1632,6 @@ Au regard du droit de l’Union européenne, les collectivités territoriales qu
 [^48]: 48 Aujourd’hui régi par les articles L. 1615-1 à L. 1615-13, R. 1615-1 à R. 1615-6 et D. 1615-7 du code général des collectivités territoriales (CGCT). 49 Institués en 1975, les versements du FECL prenaient la forme d’une subvention annuelle, calculée sur la base d’indicateurs de pression et de richesse fiscales.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 65 -->
 
 Le FCTVA concourt activement à l’investissement des collectivités : en 2021, il s’est élevé à 6,7 Md€ pour un niveau total de 53,5 Md€ de dépenses d’équipement, hors subventions des collectivités territoriales. Cela représente une augmentation d’environ 5,5 % par rapport aux attributions de FCTVA en 2020. Le montant prévisionnel du FCTVA en LFI 2022 s’élève à 6,5 Md€. Ce prélèvement sur recettes (PSR), fonctionne comme un « guichet ouvert », il représente pour l’État une dépense non plafonnée en forte hausse depuis le début des années 2000.
 
@@ -1726,7 +1666,6 @@ Ainsi, pour un investissement hors taxes de 100 € réalisé après le 1er janv
 o Différents régimes de versements s’appliquent au FCTVA. Les bénéficiaires du fonds sont limitativement énumérés par l’article L. 1615-2 du CGCT. Le versement du FCTVA s’effectue selon trois régimes d’attribution :
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 66 -->
 
 -versement en année N+2 (bloc A) pour les collectivités ne bénéficiant pas de dérogations (régime de droit commun) ; - versement en année N+1 (bloc B) pour les collectivités (autres que les communautés de communes et communautés d’agglomération) s’étant engagées en 2009 et 2010 à accroître leurs dépenses d’investissement dans le cadre du dispositif de versement accéléré du FCTVA et ayant respecté leurs engagements, ainsi que les communes membres d’EPCI appliquant le régime prévu à l’article L. 5211-28-2 du CGCT (mise en commun de la dotation globale de fonctionnement). - versement en année N (bloc C) pour les communautés de communes, les communautés d’agglomération, les communes nouvelles (issues de la fusion de plusieurs entités communales), les métropoles issues d’une communauté d’agglomération, les communautés urbaines se substituant à une communauté d’agglomération, les établissements publics territoriaux et les collectivités bénéficiant d’une dérogation au titre des intempéries exceptionnelles.
 
@@ -1735,7 +1674,6 @@ Figure 55 : Répartition du FCTVA en 2021 par bloc de bénéficiaires (régimes 
 Source : Direction du Budget
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 67 -->
 
 Le bloc communal, et plus particulièrement les communes, sont les premiers bénéficiaires du FCTVA en raison de leur poids dans l’investissement local (environ 75 % des dépenses d’investissement des collectivités) :
 
@@ -1752,7 +1690,6 @@ Figure 57 : Évolution des dépenses d’équipement (base 100 en 2014)
 Source : Direction du Budget, sur la base des données de la DGFiP
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 68 -->
 
 Figure 58 : Évolution des dépenses d’équipement par rapport au FCTVA versé
 
@@ -1769,7 +1706,6 @@ L’automatisation du FCTVA depuis le 1er janvier 2021 conduit à rénover et é
 L’article 251 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021 met en œuvre l’automatisation de la gestion du fonds de compensation de la taxe sur la valeur ajoutée (FCTVA) pour les dépenses exécutées à compter du 1er janvier 2021. Cette réforme est entrée en vigueur à compter de cette date pour le régime N, qui correspond au versement des attributions de FCTVA la même année que la réalisation des dépenses d’investissement éligibles constatées, puis respectivement en 2022 et 2023 pour les autres régimes N-1 et N-2. Elle consiste à remplacer une procédure par laquelle, pour pouvoir bénéficier du FCTVA, les collectivités devaient procéder à la déclaration aux préfectures de leurs dépenses d’investissement par un système dans lequel l’imputation dans les comptes d’une collectivité d’une dépense d’investissement éligible lui permet automatiquement de recevoir le versement auquel elle a droit au titre dudit fonds. Les attributions de FCTVA se feront plus rapidement et au fil de l’eau, ce qui produira un avantage de trésorerie par rapport au système antérieur. De plus, les cas de non-recours, qui concernaient principalement les plus petites collectivités, seront supprimés. Enfin, l’automatisation de la gestion du FCTVA pourrait conduire à un allègement des tâches réalisées par les services des collectivités. La réforme de l’automatisation a conduit à revoir la définition de l’assiette des dépenses d’investissement éligibles. Dans le système déclaratif, l’assiette était fixée par voie réglementaire. Avec cette réforme, l’éligibilité des dépenses se constate lorsqu’elles sont imputées sur un compte – l’arrêté du 30 décembre 2020 fixant la liste des comptes éligibles à la procédure de traitement automatisé relative à l’attribution du FCTVA. Or, le champ des dépenses qui peuvent être enregistrées sur un compte éligible est susceptible, dans certains cas, de différer du périmètre qui prévalait dans le régime déclaratif. Le Gouvernement s’est attaché à ce que le périmètre des dépenses éligibles ne soit modifié qu’à la marge. Pour autant, le plan comptable des collectivités ne correspondant pas exactement à l’ensemble des domaines composant l’assiette réglementaire, des ajustements ont dû être opérés dans un objectif de neutralité financière de la réforme. Ainsi, quelques dépenses qui ne s’apparentaient qu’indirectement à des dépenses d’investissement ont été exclues de l’assiette comme cela avait été discuté avec les représentants des élus locaux. Les dépenses relatives aux documents d’urbanisme qui relèvent du compte 202 « Frais liés à la réalisation des documents d’urbanisme et à la numérisation du cadastre », les logiciels et assimilés pour les dépenses de digitalisation (compte 205) et les agencements et aménagements de terrains (comptes 2128 et 2312) ont donc été initialement exclues de la nouvelle assiette automatisée du fonds. À l’inverse, cette dernière a été élargie à certaines dépenses comme, par exemple, celles inscrites sur le compte 2181 « Installations générales, agencements et aménagements divers », pouvant concerner des bâtiments dont la collectivité n’est ni propriétaire ni affectataire, ou qu’elle n’a pas reçu au titre de mises à disposition. Au total et malgré les exclusions évoquées précédemment, la réforme de l’automatisation se traduisait, dès sa version initiale, par un élargissement de l’assiette de dépenses éligibles et par un soutien de l’État renforcé à l’investissement des collectivités territoriales. À la suite de nouvelles concertations, deux élargissements exceptionnels de l’assiette automatisée du FCTVA sont intervenus. La loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 prévoit ainsi de rendre éligible les dépenses des services informatiques en nuage (cloud computing) avec un taux spécifique de 5,6 % à compter du 1er janvier 2021. De même, alors que les obligations en matière de documents d’urbanisme se renforcent pour les collectivités territoriales en particulier à la suite de l’adoption du projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets, la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021 prévoit de rendre à nouveau éligible au FCTVA les dépenses relatives à ces documents. Ainsi, ces dépenses continueront de bénéficier des attributions. En 2022, la poursuite de la mise en œuvre de la réforme a permis de verser environ 3 Md€ de manière automatisée (soit des attributions au titre des régimes N et N-1) soit environ 16 360 bénéficiaires. L’automatisation implique une forte accélération des attributions (+ 1,7 Md€ à fin août 2022 par rapport à fin août 2021) aux collectivités territoriales qui leur est favorable. La réforme de l’automatisation du FCTVA repose sur un principe de neutralité financière pour l’État. En cas de surcoût avéré, qui ne pourra être réellement constaté qu’à partir de la montée en charge intégrale de cette réforme soit en 2023, le Gouvernement pourra mettre en œuvre des mesures correctrices afin d’en garantir la neutralité financière.
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 70 -->
 
 \3. La mission « Relations avec les collectivités territoriales » (4,37 Md€) retrace les dotations de l’État à destination des collectivités locales visant à soutenir l’investissement local et les territoires supportant des charges spécifiques. Les crédits de la mission « Relations avec les collectivités territoriales » s’élèvent à 4 276 M€ en AE et 4 365 M€ en CP et à périmètre courant dans le PLF pour 2023, hors les crédits de fonctionnement et d’investissement de la direction générale des collectivités locales (DGCL).
 
@@ -1790,7 +1726,6 @@ Sur le programme 122, 11,5 M€ de CP supplémentaires sont inscrits au titre de
 Enfin, dans le cadre de la suppression de la cotisation sur la valeur ajoutée des entreprises proposée dans le PLF pour 2023, la perte de recettes découlant de la suppression des frais de gestion de CVAE bénéficiant aux régions sera compensée à ces collectivités par l’institution d’une dotation budgétaire dont le montant sera égal au montant des frais perçus par elles en 2022 (91,3 M€ en PLF pour 2023).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 71 -->
 
 <!-- tableau id=p071-t114 pages=71 -->
 | PLF 2023 Mesures de PLF 2023 En AE ; en € LFI 2022 (périmètre périmètre du (périmètre courant) constant) PLF 2023 | PLF 2023 Mesures de PLF 2023 En AE ; en € LFI 2022 (périmètre périmètre du (périmètre courant) constant) PLF 2023 | PLF 2023 Mesures de PLF 2023 En AE ; en € LFI 2022 (périmètre périmètre du (périmètre courant) constant) PLF 2023 | PLF 2023 Mesures de PLF 2023 En AE ; en € LFI 2022 (périmètre périmètre du (périmètre courant) constant) PLF 2023 | PLF 2023 Mesures de PLF 2023 En AE ; en € LFI 2022 (périmètre périmètre du (périmètre courant) constant) PLF 2023 |
@@ -1830,7 +1765,6 @@ Enfin, dans le cadre de la suppression de la cotisation sur la valeur ajoutée d
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 72 -->
 
 <!-- tableau id=p072-t114 pages=72 -->
 | PLF 2023 Mesures de PLF 2023 En CP ; en € LFI 2022 (périmètre périmètre du (périmètre constant) PLF 2023 courant) | PLF 2023 Mesures de PLF 2023 En CP ; en € LFI 2022 (périmètre périmètre du (périmètre constant) PLF 2023 courant) | PLF 2023 Mesures de PLF 2023 En CP ; en € LFI 2022 (périmètre périmètre du (périmètre constant) PLF 2023 courant) | PLF 2023 Mesures de PLF 2023 En CP ; en € LFI 2022 (périmètre périmètre du (périmètre constant) PLF 2023 courant) | PLF 2023 Mesures de PLF 2023 En CP ; en € LFI 2022 (périmètre périmètre du (périmètre constant) PLF 2023 courant) |
@@ -1876,7 +1810,6 @@ Figure 60 : Crédits de la mission RCT dans le PLF pour 2023 (en AE et en CP) à
 Source : LFI pour 2022 et PLF pour 2023
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 73 -->
 
 <!-- tableau id=p073-t119 pages=73 -->
 | En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › Dotation d'équipement des territoires ruraux (DETR) | En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › 616 616 616 816 816 996 1 046 1 046 1 046 1 046 1 046 1 046 | En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › 616 616 616 816 816 996 1 046 1 046 1 046 1 046 1 046 1 046 | En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › 616 616 616 816 816 996 1 046 1 046 1 046 1 046 1 046 1 046 | En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › 616 616 616 816 816 996 1 046 1 046 1 046 1 046 1 046 1 046 |  | En AE ; M€ ; périmètre courant LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023 › 616 616 616 816 816 996 1 046 1 046 1 046 1 046 1 046 1 046 |
@@ -1913,7 +1846,6 @@ Figure 61 : Crédits de la mission « Relations avec les collectivités territor
 Source : LFI de 2012 à 2022 et PLF pour 2023
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 74 -->
 
 <!-- tableau id=p074-t111 pages=74 -->
 | En AE ; M€ | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |  | 2018 |  | 2019 |  | 2020 | 2021 |
@@ -1966,7 +1898,6 @@ Source : Données d’exécution de la DGFiP
 Le « budget vert » est un outil d’analyse de l’impact environnemental sur le budget de l’État. Lancé en 2020 à l’occasion de la présentation du projet de loi de finances pour 2021, il permet, au moyen de six critères d’évaluation (atténuation du changement climatique, adaptation au changement climatique, eau, déchets, pollutions, biodiversité), de mesurer l’impact positif, neutre ou négatif des dépenses de l’État sur l’environnement. Le projet de loi de finances pour 2023 marque l’intégration des dotations de soutien à l’investissement local de droit commun dans le budget vert de l’État, avec un objectif de financement de projets concourant à la transition écologique à hauteur de 25 % des enveloppes des dotations. Pour cette première année, seule la DSIL sera concernée afin de permettre la mise ne place d’une méthodologie adaptée. Toutefois, le périmètre des dotations concernées et la part de ces projets sera amenée à progresser au cours du quinquennat. Cette démarche permettra de valoriser la part de DSIL qui, depuis plusieurs années, bénéficie à la transition écologique dans les territoires, notamment en soutenant des projets de rénovation thermique des bâtiments des collectivités ou de modernisation des éclairages publics. La DSIL exceptionnelle, créée par la troisième loi de finances rectificative de 2020 pour un montant de 1 Md€, est d’ores et déjà inscrite au sein du budget vert de l’État en ce qu’elle vise à financer des projets de résilience écologique et sanitaire des territoires.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 75 -->
 
 #### 4. Au sein des concours financiers, les régions et les départements bénéficient du dynamisme de la ressource de TVA transférée par l’État.
 
@@ -1999,7 +1930,6 @@ Figure 63 : Fraction de TVA affectée aux régions et aux départements en 2019-
 Source : Direction du Budget
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 76 -->
 
 #### 5. Les variables d’ajustement, d’un montant de 45 M€ dans le PLF pour 2023, sont un instrument de pilotage des concours financiers plafonnés.
 
@@ -2016,7 +1946,6 @@ L’article 32 de la loi de finances pour 1996 a institué une « enveloppe norm
 - L’assiette des variables d’ajustement repose principalement sur des anciennes dotations de compensation d’exonérations de fiscalité locale Jusqu’à 2016, les variables d’ajustement étaient constituées d’une partie des compensations d’exonérations de fiscalité locale, de la part de la dotation pour transferts de compensations d’exonérations de fiscalité directe locale (« dot² ») qui correspondait à d’anciennes compensations d’exonérations antérieures à la réforme de la taxe professionnelle déjà ajustables, et de la totalité de la dotation unique des compensations spécifiques à la taxe professionnelle (DUCSTP). En 2017 et 2019, l’assiette des variables a été élargie aux dotations figées issues de la réforme de la taxe professionnelle pour neutraliser la dynamique importante d’un certain nombre de dotations et prélèvements sur recettes, en progression au sein l’enveloppe des concours financiers (voir supra). Enfin, en 2020, l’assiette a été élargie au PSR destiné à compenser aux autorités organisatrices de la mobilité (AOM) la perte de recettes consécutive au relèvement en 2016 du seuil d’assujettissement (de 9 à 11 salariés) des entreprises au versement transport.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 77 -->
 
 ###### Encadré thématique Le périmètre des variables d’ajustement depuis 2020
 
@@ -2033,7 +1962,6 @@ L’article 32 de la loi de finances pour 1996 a institué une « enveloppe norm
 -Compensations de TFPNB des parts communales et intercommunales des terres agricoles ; - Compensations de TFPB, de TFPNB, de CFE et de CVAE liées aux activités exercées dans les zones franches globales d’activités dans les DOM ; - Compensations des dispositifs d’allègement de CVAE en Corse (abattement de la part communale & intercommunale et investissements des PME) ; - Compensation des pertes de recettes pour les collectivités locales consécutives à la suppression de l’impôt sur les spectacles afférents aux réunions sportives, à compter du 1er janvier 2015 ;
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 78 -->
 
 -Compensation de l’abattement à la base voté par les conseils départementaux dans les zones de revitalisation rurale, de la réduction des seuils des fractions de valeurs taxables des fonds de commerce et de l’exonération des cessions de fonds de commerce, de clientèles des professions libérales et d’offices en matière de droit d’enregistrement ; - Compensation de l’exonération de la base minimum de CFE au profit des entreprises réalisant un chiffre d’affaires inférieur ou égal à 5 000 € par an. À noter que l’ensemble des allocations compensatrices est retracé au sein d’un seul prélèvement sur les recettes de l’État au titre de la compensation d’exonérations relatives à la fiscalité locale, les deux dotations de compensation d’allocations compensatrices (DUCSTP et dot²)50 faisant chacune d’entre elles l’objet d’une ligne de PSR distincte. C’est également le cas de la dotation de compensation de la réforme de la taxe professionnelle (DCRTP) et de la dotation aux fonds départementaux de péréquation de la taxe professionnelle (FDPTP).
 
@@ -2052,7 +1980,6 @@ Source : Direction du Budget Ce redéploiement de crédits au sein de l’envelo
 [^50]: 50 La DUCSTP a été supprimée dans la LFI pour 2019. 51 Pour plus de précisions, se référer à la partie 2 « Synthèse et évolution des transferts financiers de l’État aux collectivités locales » : « II. Les concours financiers de l’État aux collectivités locales connaissent une nouvelle progression dans le projet de loi de finances 2023 de plus de 1 Md€..» (1°).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 79 -->
 
 ###### Encadré thématique Le périmètre des variables d’ajustement en PLF 2023
 
@@ -2067,7 +1994,6 @@ variables d’ajustement reste maintenu au niveau de 2017. Depuis le 1er janvier
 Par conséquent, les variables d’ajustement soumises à minoration (et concernées par l’application du taux annuel issu des LFI pour 2018 et suivantes) sont constituées de la dotation pour transferts de compensation d’exonérations de fiscalité directe locale (DTCE, dite « dot² »), de la dotation unique des compensations spécifiques à la taxe professionnelle (DUCSTP) et des dotations figées issues de la réforme de la taxe professionnelle (FDPTP et DCRTP). Au sein du PSR de compensation d’exonérations de fiscalité locale (items n° 1 à n° 27 dans le tableau infra), qui agrège l’ensemble des compensations d’exonérations, seules 8 compensations (suivies d’un « * » dans le tableau) sur 27 étaient précédemment minorées. Il est à noter que l’abattement de 30 % de taxe foncière sur les propriétés bâties dans les quartiers prioritaires de la politique de la ville (item n° 2 dans le tableau) a été figé par la LFI pour 2016 à son taux de compensation de 2014. Par conséquent, les allocations compensatrices anciennement minorées et désormais figées représentent 64 M€ en PLF pour 2023. Ce montant est à comparer au montant total du PSR de compensation d’exonérations de fiscalité locale : 600 M€. Jusqu’en 2020, on pouvait constater qu’en termes de montant, les allocations compensatrices les plus importantes, en particulier la compensation de l’exonération de taxe d’habitation pour les personnes de condition modeste (1,9 Md€), n’étaient pas minorées : ces exonérations étaient donc intégralement compensées (2,5 Md€). Depuis 2021, les PSR de compensations fiscales les plus importants s’élèvent à 3,8 Md€ au total (en 2023). En effet, la LFI pour 2021 a institué deux PSR destinés à compenser aux communes et aux établissements publics de coopération intercommunale dotés d’une fiscalité propre la perte de recettes résultant de l’allègement de la TFPB (2 Md€) et de la CFE (- 1,8 Md€) des établissements industriels (voir encadré).
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 80 -->
 
 ###### Encadré thématique La baisse de moitié de la CFE et de la TFPB des établissements industriels
 
@@ -2076,7 +2002,6 @@ Par conséquent, les variables d’ajustement soumises à minoration (et concern
 La base d’imposition à la CFE et à la TFPB de la majorité des établissements industriels est calculée selon la méthode dite « comptable », fondée sur une donnée simple : la valeur des immeubles inscrite au bilan. Cette méthode d’évaluation se justifie par l’absence de données pertinentes de loyer et le souhait des entreprises concernées de disposer d’une règle d’évaluation objective et incontestable pour des bâtiments fortement spécialisés. Elle consiste à appliquer au prix de revient des différents éléments des établissements industriels des taux dits « d’intérêt ». Or ceux-ci n’ont pas été actualisés depuis leur fixation en 1973. Afin de poser le cadre de la relance industrielle, la LFI pour 2021 instaure une révision de ces taux d’intérêt qui ne sont plus adaptés à la réalité économique. Cette mesure pérenne permettra une réduction de moitié des impôts fonciers pour environ 32 000 entreprises exploitant 86 000 établissements. Afin de neutraliser les effets de cette mesure sur les finances locales, la LFI pour 2021 a institué deux prélèvements sur les recettes de l’État destinés à compenser aux communes, aux établissements publics de coopération intercommunale dotés d’une fiscalité propre et à la métropole de Lyon la perte de recettes résultant de la révision des taux d’intérêt. Dynamique, la compensation sera égale chaque année au produit obtenu en multipliant la perte de bases résultant de l’exonération par le taux de TFPB et de CFE appliqué en 2020 dans la commune ou l’établissement public de coopération intercommunale.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 81 -->
 
 <!-- tableau id=p081-t114 pages=81 -->
 | En M€ | En M€ | En M€ | Exécution Prévision PLF 2017 2018 2019 2020 2021 2022 2023 | Exécution Prévision PLF 2017 2018 2019 2020 2021 2022 2023 | Exécution Prévision PLF 2017 2018 2019 2020 2021 2022 2023 | Exécution Prévision PLF 2017 2018 2019 2020 2021 2022 2023 | Exécution Prévision PLF 2017 2018 2019 2020 2021 2022 2023 | Exécution Prévision PLF 2017 2018 2019 2020 2021 2022 2023 |
@@ -2141,7 +2066,6 @@ Source : Direction du Budget
 [^6]: 6 054 5 977 6 146 6 197 7 742 7 857 7 993 Variables d'ajustement minorées 2 955 3 920 3 786 3 701 3 652 3 600 3 555 dont allocations compensatrices 54 0 0 0 0 0 0 dont dotations de compensation 2 901 3 920 3 786 3 701 3 652 3 600 3 555 Source : Données d’exécution (DGFiP) pour 2015-2018 ; données prévisionnelles pour 2019 et PLF 2020.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 83 -->
 
 ### Partie 2
 
@@ -2150,7 +2074,6 @@ Source : Direction du Budget
 ## III. Fiscalité transférée
 
 <!-- p. 84 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 84 -->
 
 ### III. La fiscalité transférée, un vecteur privilégié de compensation des charges résultant des transferts de compétences.
 
@@ -2169,7 +2092,6 @@ vers les collectivités est une obligation constitutionnelle. Les relations fina
 au sein d’une instance dédiée. En cas de transfert de compétences, l’État est tenu de consulter une instance de concertation émanant du Comité des finances locales (CFL) : la Commission consultative sur l’évaluation des charges (CCEC). Celle-ci est présidée par un représentant élu des collectivités territoriales et réunit paritairement des représentants de l’État et des collectivités territoriales (article L. 1211-4-1 du CGCT). Cette commission est consultée, d’une part, sur les modalités d’évaluation des charges et, d’autre part, sur le montant du droit à compensation attribué aux collectivités concernées pour chaque transfert de compétence. Si la consultation de la CCEC est obligatoire, son avis ne s’impose toutefois pas à l’État. Après consultation et avis de la CCEC, conformément à l’article L. 1614-3 du CGCT, un arrêté conjoint du ministre de l’Intérieur et du ministre délégué auprès du ministre de l’Économie, des Finances et de la Relance, chargé des Comptes publics détermine le montant du droit à compensation attribué à chacune des collectivités concernées par le transfert. Dans l’attente des chiffres définitifs, un montant provisionnel est versé, puis il fait l’objet d’une régularisation une fois le montant définitif du droit à compensation fixé.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 85 -->
 
 ###### Encadré thématique La fiscalité transférée, le ratio d’autonomie financière
 
@@ -2199,7 +2121,6 @@ Source : Direction du Budget Chaque année, le Gouvernement remet au Parlement u
 [^52]: 52 Rapport du Gouvernement pris en application de l’article 5 de la loi organique n° 2004-758 du 29 juillet 2004 et relatif à l’autonomie financière des collectivités territoriales, 2005.
 
 <!-- p. 86 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 86 -->
 
 .
 
@@ -2235,7 +2156,6 @@ fiscalité. Les transferts de compétences peuvent faire l’objet de trois vect
 [^53]: 53 Par exemple, des crédits du ministère de l’Éducation nationale compensent les collectivités du bloc communal au titre de l’obligation de scolarisation dès 3 ans. 54 Les prélèvements sur recettes dus au titre des transferts de compétences s’établissent à environ 1,5 Md€ en LFI pour 2022 : Fonds de mobilisation départemental pour l’insertion (FMDI – 415 M€), dotation départementale d’équipement des collèges (DDEC – 326 M€), dotation régionale d’équipement scolaire (DRES – 661 M€), dotation globale de construction et d’équipement scolaire (DGCES – 3 M€). Le PSR au profit des régions au titre de la neutralisation financière de la réforme de l’apprentissage peut également être comptabilisé (123 M€). 55 Les transferts de fiscalité au titre de l’acte I de la décentralisation s’élèvent à 16,8 Md€, 12,6 Md€ au titre de l’acte II, et 3,1 Md€ depuis 2010 (LFI pour 2022). Les dotations générales de décentralisation inscrites sur le programme 119 représentent 1,5 Md€ en LFI pour 2022. Les dotations de compensation aux territoires ultra-marins, inscrites sur le programme 122, s’élèvent à 0,1 Md€, soit un total de 1,6 Md€.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 87 -->
 
 <!-- tableau id=p087-t124 pages=87 -->
 |  | - La taxe sur les certificats d’immatriculation des automobiles, aussi appelée taxe sur les « cartes grises », au profit des régions. - Les droits d’enregistrement sur les mutations immobilières à titre onéreux (DMTO) et la taxe de publicité foncière au profit des départements. - La taxe différentielle sur les véhicules à moteur – communément dénommée « vignette » – qui a été transférée aux départements à compter du 1er janvier 1984. Cette ressource a été progressivement supprimée, entre 2000 et 2006, à travers trois mesures d’exonération partielle (article 6 de la LFI pour 2001, article 24 de la LFI pour 2002 et article 14 de la LFI pour 2006). Chaque mesure de suppression de cette recette a été intégralement compensée : les deux premières, par un abondement de la DGD des départements ; la mesure de suppression définitive sous la forme d’un transfert d’une part du produit de la taxe spéciale sur les conventions d’assurance (TSCA) sur les véhicules à moteur. |
@@ -2256,7 +2176,6 @@ Figure 69 : Les transferts de fiscalité depuis l’acte I de la décentralisati
 Source : Direction du Budget
 
 <!-- p. 88 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 88 -->
 
 <!-- tableau id=p088-t114 pages=88 -->
 |  | Les fractions de tarifs de TICPE et les fractions de TSCA aux collectivités territoriales |
@@ -2276,7 +2195,6 @@ Conformément à l’article 1641 du code général des impôts, l’État perç
 -Enfin, en compensation de la réforme de la taxe professionnelle, l’article 77 de la loi de finances pour 2010 a prévu un nouveau transfert aux départements de la taxe spéciale sur les conventions d’assurance. Par ailleurs, le bloc communal a bénéficié des parts régionales et départementales de la taxe foncière sur les propriétés non bâties et également de la part départementale de la taxe d’habitation, majorée des frais de gestion. Les départements ont récupéré la part régionale de la taxe foncière sur les propriétés bâties majorée des frais de gestion. Au total, ces transferts de fiscalité résultant de la réforme de la fiscalité locale de 2010 s’élèvent dans le PLF pour 2023 à 8,2 Md€.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 89 -->
 
 ###### Encadré thématique Le fonds de compensation de la fiscalité transférée (FCFT)
 
@@ -2287,7 +2205,6 @@ L’article 31 de la loi de finances n° 96-1181 pour 1997 a créé un compte sp
 [^56]: 56 Arrêté du 28 avril 2015 pris pour l’application en 2015 de l’article L. 1614-4 du code général des collectivités territoriales.
 
 <!-- p. 90 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 90 -->
 
 \4. La fiscalité transférée connait une diminution dans le PLF pour 2023, en raison de l’évolution prévisionnelle des DMTO à la suite d’une année 2021 exceptionnelle. Dans le PLF pour 2023, la fiscalité transférée aux collectivités territoriales s’élève à 40,1 Md€. Plusieurs ajustements ou transferts de compétences dont les montants ne sont pas encore connus, à date, seront intégrés au PLF pour 2023 par voie d’amendement du Gouvernement lors des débats parlementaires.
 
@@ -2311,7 +2228,6 @@ Source : Direction du Budget Les recettes générées par la fiscalité transfé
 L’augmentation des montants inscrits en LFI démontre le dynamisme de la fiscalité transférée sur longue période.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 91 -->
 
 <!-- tableau id=p091-t114 pages=91 -->
 | Evolution de la fiscalité transférée 2013 2014 2015 › Droit départemental d'enregistrement et taxe de publicité foncière Fiscalité transférée au titre (Départements - Hors DMTO-RTP) de l'acte I de la décentralisation Cartes grises - (régions - décentralisation acte I) › TICPE - RMI/RSA (départements) TICPE - Acte II hors RSA (loi LRL de 2004 et compensation de la suppression de la "vignette") Fiscalité transférée au titre de l'acte II de la dont TICPE - régions décentralisation dont TICPE - départements dont TSCA - départements (article 52) › TSCA - article 77 (départements - réforme de la fiscalité directe locale) Fiscalité transférée au titre TASCOM (communes - réforme de la fiscalité directe locale) de la réforme de la fiscalité Droit départemental d'enregistrement et taxe de publicité foncière (DMTO-directe locale RTP) Rebasage des taux de frais de gestion (TH, TFPB, TFPNB) › TSCA - article 53 (départements - SDIS) Fiscalité transférée au titre du pacte de confiance et de responsabilité pour les départements TSCA - article 11-II (Marseille - BMP) Fiscalité transférée à des titres divers TICPE - Mayotte (départementalisation) TICPE - Maptam et NOTRe TICPE attribuée à la Collectivité européenne d'Alsace (CEA) | Evolution de la fiscalité transférée 2013 2014 2015 › 7 880 8 085 7 779 1 988 2 051 2 062 › 5 859 5 861 5 861 6 442 6 449 6 536 3 212 3 214 3 213 652 658 655 2 577 2 577 2 668 › 3 132 3 330 3 408 657 692 803 495 508 489 2 278 2 372 › 991 1 029 1 057 827 874 10 10 10 5 20 17 | LFI 2016 2017 2018 2019 › 7 924 9 159 10 263 10 658 2 140 2 174 2 244 2 300 › 5 861 5 861 5 862 5 782 6 727 6 840 6 971 7 027 3 437 3 555 3 490 3 524 671 672 679 679 2 619 2 613 2 802 2 824 › 3 359 3 394 3 409 3 430 753 771 772 790 498 576 645 670 2 476 2 570 2 571 2 659 › 1 037 1 037 1 096 1 136 906 951 959 970 10 10 10 10 17 26 77 62 18 48 59 60 | Prév PLF 2023 constant 2020 2021 2022 › 12 244 12 362 15 194 13 675 2 459 2 225 2 313 2 441 › 5 273 5 141 5 075 5 075 7 060 7 105 7 242 7 469 3 418 3 324 3 504 3 527 674 658 667 671 2 968 3 123 3 071 3 271 › 3 596 3 718 3 792 4 147 821 780 792 854 770 777 955 859 2 756 2 811 2 229 2 380 › 1 189 1 217 1 242 1 324 1 017 1 067 994 995 10 10 10 10 62 62 26 27 62 62 64 65 16 18 18 |
@@ -2325,7 +2241,6 @@ Figure 72 : Fiscalité transférée depuis la LFI pour 2013 et dans le PLF pour 
 Source : Direction du Budget
 
 <!-- p. 92 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 92 -->
 
 <!-- tableau id=p092-t139 pages=92 -->
 - **Titre** : Les montants de fiscalité transférée exécutés confirment également cette tendance à la hausse :
@@ -2369,7 +2284,6 @@ Source : Direction du Budget
 sur un mécanisme de garantie protecteur pour ces dernières. Le principe du droit à compensation des transferts de compétences de l’État aux collectivités territoriales est garanti par l’article 72-2 de la Constitution57. La notion jurisprudentielle du « coût historique » qui en découle n’implique pas un droit à compensation (DAC) évolutif mais justifie au contraire le fait de fixer de façon définitive le montant du DAC au moment du transfert de la compétence qui n’évolue plus ensuite. Les montants de fiscalité transférée inscrits dans le PLF pour 2023 sont établis à partir des prévisions de recettes calculées sur la base des facteurs connus ou anticipés lors de la préparation de la loi de finances et notamment les prévisions de consommation par type de carburants. Les recettes réelles pour chaque ressource fiscale permettent une correction a posteriori des montants le cas échéant, l’exécution, par définition, ne pouvant correspondre totalement aux prévisions initiales. Les recettes fiscales transférées évoluent en effet selon des facteurs exogènes difficiles à anticiper : tarifs et volumes pour chaque type de carburants (gazole, supercarburants, essence, etc.) mis à la consommation s’agissant des fractions de tarifs de TICPE transférées aux collectivités, ventes immobilières s’agissant des droits de mutation à titre onéreux (DMTO), dynamisme des impositions locales sous-jacentes s’agissant des frais de gestion, volume et tarifs de certains contrats d’assurances pour la TSCA, etc. 57 Plus précisément son quatrième alinéa : « Tout transfert de compétences entre l’État et les collectivités territoriales s’accompagne de l’attribution de ressources équivalentes à celles qui étaient consacrées à leur exercice. Toute création ou extension de compétences ayant pour conséquence d’augmenter les dépenses des collectivités territoriales est accompagné de ressources déterminées par la loi ».
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 93 -->
 
 ###### Le financement des transferts de compétences par de la fiscalité transférée est assis sur un mécanisme de garantie favorable aux collectivités territoriales :
 
@@ -2382,7 +2296,6 @@ collectivités territoriales. Les collectivités territoriales et notamment les 
 -en 2021, les surcompensations de l’État aux régions s’élèvent à 104 M€ (en très légère hausse par rapport à 2020 soit 102 M€) en raison de la garantie apportée par l’État ; - le montant total de TICPE et de TSCA transférées aux départements, qui avait progressé de + 1,5 % entre 2018 et 2019, poursuit sa hausse malgré l’impact de la crise économique et sanitaire, avec une évolution croissante de + 1,8 % entre 2019 et 2020. Pour l’année 2021, les départements ont bénéficié, au total, d’environ 886 M€ de surcompensations de la part de l’État soit une hausse de 185 M€ par rapport à l’année 2020 (711 M€). Ainsi, les surcompensations totales versées par l’État aux collectivités territoriales dans le cadre du financement des transferts de compétences par de la fiscalité transférée s’élèvent à près de 1 Md€ (998 M€) pour l’année 2021 (contre 813 M€ pour l’année 2020). Ce montant élevé des surcompensations totales aux collectivités territoriales représente une hausse de 22,7 % par rapport à 2020 traduisant le dynamisme de la reprise des recettes fiscales transférées en 2021 et le caractère particulièrement efficient et favorable du mécanisme de la fiscalité transférée aux collectivités territoriales.
 
 <!-- p. 94 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 94 -->
 
 \6. Le suivi de l’évolution des charges résultant des transferts de compétences entre l’État et les collectivités territoriales se heurte à la logique du coût « historique » ainsi qu’à des difficultés d’ordre comptable. Si la compensation des transferts de compétences obéit à la logique du « coût historique », le suivi de l’évolution des charges résultant de ces transferts demeure complexe.
 
@@ -2409,7 +2322,6 @@ Le suivi et le calcul de l’évolution des charges résultant des compétences 
 - des évolutions des caractéristiques du territoire : hausse ou diminution de la population, attractivité pour les entreprises et les ménages ou au contraire déprise, évolution des besoins de la population, impacts locaux de la situation économique, etc. 58 Lois n° 83-8 du 7 janvier 1983 relative à la répartition de compétences entre les communes, les départements, les régions et l’État et n° 83-663 du 22 juillet 1983 complétant la loi n° 83-8 du 7 janvier 1983 relative à la répartition de compétences entre les communes, les départements, les régions et l‘État. 59 Décisions du Conseil Constitutionnel n° 2003-487 DC du 18 décembre 2003 et n° 2003-489 DC du 29 décembre 2003. Les règles applicables sont précisées par un guide « Droit et doctrine de la compensation ». 60 La fiscalité transférée tire son évolution du dynamisme qui est propre aux impositions transférées. Lorsque le produit de la fiscalité transférée est inférieur au montant du droit à compensation, l’État est tenu de majorer le montant de la fiscalité transférée à due concurrence
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 95 -->
 
 Considérant ces différents facteurs et les conséquences des décisions propres à chaque collectivité, le montant des droits à compensation du « coût historique » n’a pas vocation à être comparé à la dynamique de la dépense de la mesure transférée qui dépend de facteurs différents dans le temps.
 
@@ -2435,7 +2347,6 @@ Figure 74 : Montant global du coût historique à partir des montants transfér�
 Source : DGCL Ces chiffres sont issus de la nomenclature fonctionnelle utilisée dans les comptes administratifs des collectivités territoriales depuis la date du transfert de la compétence visée. En revanche, cette approche présente des limites car elle diffère du périmètre retenu pour déterminer les droits à compensation historiques. De plus, la nomenclature fonctionnelle ne constitue pas une comptabilité analytique, ne rendant ainsi pas compte des dépenses à coût complet d’une compétence visée. De plus, la fiabilité de la nomenclature fonctionnelle dépend des modalités de votes retenues par les collectivités (par fonction ou par nature de dépenses) et de la précision de la ventilation des dépenses. Toutefois, à partir de l’analyse des comptes des collectivités, il est constaté que les dépenses ont évolué à la hausse (voir infra tableau des montants des dépenses par niveau de collectivité), du fait de multiples facteurs. À ceux énoncés précédemment, peuvent être ajoutés des exigences supplémentaires relatifs à l’entretien des bâtiments (en matière de sécurité, d’environnement, de consommation énergétique) et à l’évolution et l’adaptation des pratiques pédagogiques auprès des élèves incluant des outils numériques.
 
 <!-- p. 96 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 96 -->
 
 <!-- tableau id=p096-t120 pages=96 -->
 |  |  | Enseignement secondaire (En M€) | Services communs (En M€) | TOTAL (En M€) |
@@ -2459,7 +2370,6 @@ Le revenu minimum d’insertion (RMI) a été transféré aux départements à c
 [^61]: 61 Hors métropole de Lyon et ville de Paris, avec les départements du Haut-Rhin et du Bas-Rhin devenus Collectivité européenne d’Alsace en 2021 62 Régions et CTU (CTU de Martinique et Guyane créées, Collectivité de Corse)
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 97 -->
 
 <!-- tableau id=p097-t099 pages=97 -->
 | Années | Montants des dépenses RSA en M€ |
@@ -2500,12 +2410,10 @@ Figure 77 : Taux de couvertures des dépenses RSA, 2009-2019
 Source : Données DGCL et DGFIP, comptes de gestion.
 
 <!-- p. 98 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 98 -->
 
 L’ensemble de ces différents dispositifs permettent à l’État de maintenir un niveau de couverture de la dépense RSA moyen de près de 83 % pour la période 2009-2019. Enfin, à compter de l’année 2019, l’État a recentralisé la compétence de gestion et de financement du RSA de plusieurs départements ultra-marins, caractérisés par une situation de fragilité sociale et économique particulière, et ce à leur demande. Ainsi, la Guyane et Mayotte ne gèrent ni ne financent plus le RSA depuis le 1er janvier 2019. Le département de La Réunion a également renoncé à l’exercice de cette compétence depuis le 1er janvier 2020. L’article 43 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 (LFI pour 2022) a instauré une expérimentation nationale portant sur la recentralisation du revenu de solidarité active (RSA) qui a pour objet de confier à l’État, dès le 1er janvier 2022, l’instruction, l’attribution et le financement du RSA en lieu et place des départements volontaires. En contrepartie, les départements expérimentateurs s’engagent à un renforcement significatif de leurs politiques d’insertion, selon des modalités arrêtées localement par la voie d’une convention entre le préfet de département et le président du conseil départemental. Deux départements sont engagés dans le dispositif depuis le 1er janvier 2022, la Seine-Saint-Denis, et les Pyrénées-Orientales. La loi du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale a ouvert la possibilité aux autres départements intéressés et qui rempliraient les critères d’éligibilité d’entrer dans l’expérimentation à partir du 1er janvier 2023.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 99 -->
 
 ### Partie 2
 
@@ -2514,7 +2422,6 @@ L’ensemble de ces différents dispositifs permettent à l’État de maintenir
 ## IV. L’État, premier contribuable local
 
 <!-- p. 100 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 100 -->
 
 IV. À la suite des réformes de la fiscalité locale, l’État est le premier contribuable local et la TVA la première ressource des collectivités. Dans le projet de loi de finances (PLF) pour 2023, il est prévu que l’État verse aux collectivités 8,26 Md€ au titre des dégrèvements et compensations d’exonérations, ce qui représente 5,46 % des recettes globales de fiscalité locale en 2021 (d’un montant total de 151,33 Md€63). Dans la LFI pour 2022, l’État assumait 5,34 % des recettes fiscales locales contre 6,4 % en 2021. La baisse enregistrée ces dernières années est due à la suppression complète de la taxe d’habitation (et des dégrèvements et compensations d’exonérations associés) pour les 80 % des foyers les plus modestes depuis le 1er janvier 2021 et progressive jusqu’en 2023 pour le reste de la population. Cette baisse est également due à la suppression de 50 % de la CVAE depuis 2021 dans le cadre de la baisse des impôts de production. La reprise qui serait enregistrée en 2023 par rapport à 2022 s’explique par le dynamisme de la fiscalité locale restante (voir infra). Ces réformes maintiennent une prise en charge par l’État mais à travers des transferts de TVA aux collectivités locales (voir point 3. infra) en lieu et place de dégrèvements et compensations d’exonérations. Les 8,26 Md€ pris en charge par l’État en 2023 se décomposent de la façon suivante :
 
@@ -2529,14 +2436,12 @@ Au total, dégrèvements, compensations d’exonérations et dotations de compen
 [^63]: 63 Recettes de fiscalité directe et indirecte de l’ensemble des collectivités et leurs groupements à fiscalité propre. Source : OFGL, Les finances des collectivités locales en 2022. 64 Dotation unifiée des compensations spécifiques à la taxe professionnelle (DUCS-TP), et dotation pour transferts de compensations d’exonérations de fiscalité directe locale des départements et des régions (dot ²).
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 101 -->
 
 ###### Informations liminaires Distinction entre compensations d’exonérations et dégrèvements
 
 Les dégrèvements et les admissions en non-valeur sont des prises en charge par l’État de tout ou partie de la contribution due par les contribuables aux collectivités locales. Cette opération se déroule entre l’État et les contribuables au moment de l’établissement des avis d’imposition ou du recouvrement. Elle n’implique aucunement les collectivités : l’État prend intégralement à sa charge via le programme 201 « Remboursements et dégrèvements d’impôts locaux » le coût des dégrèvements et le montant des impayés et verse le produit correspondant aux collectivités. Le dégrèvement peut avoir pour origine une décision législative (en faveur d’une catégorie de contribuables ou d’un type de biens immeubles) ou constituer une mesure de correction technique de l’impôt. Il intervient après le calcul de l’impôt, et conduit à réduire en tout ou partie le montant dû par le contribuable inscrit au rôle. Les sommes équivalentes aux dégrèvements et admissions en non-valeur (contribuables non solvables, contribuables disparus, etc.) sont donc incluses dans les produits de taxes votés par les collectivités lors de l’établissement de leur budget. L’État verse aux collectivités l’intégralité du produit émis en application des taux votés. Il finance donc de fait la différence, résultant des dégrèvements et admissions en non-valeur, entre le produit émis par les collectivités et le produit qu’il perçoit effectivement. Les compensations d’exonérations sont des allocations annuelles versées par l’État aux collectivités locales pour compenser les pertes de recettes fiscales résultant des exonérations et allègements de bases décidés par voie législative. Les exonérations peuvent être décidées soit par l’État, soit par les collectivités locales (communes, EPCI, départements et régions). À la différence des dégrèvements, elles exonèrent son bénéficiaire de l’impôt concerné en n’inscrivant pas au rôle le montant équivalent à l’allègement consenti. Lorsque les exonérations ou abattements sont soumis à délibération des collectivités, ils ne sont pas compensés par l’État mais sont à la charge des collectivités concernées. À l’inverse, lorsque les exonérations s’imposent aux collectivités, l’État les compense en fonction de règles de calcul propres à chaque compensation et définies par la loi. Ainsi, le mécanisme de compensation dépend de décisions nationales : chaque collectivité ne dispose plus d’un pouvoir direct sur l’évolution de cette recette dans son budget. Cette recette a donc perdu toute nature fiscale pour la collectivité (en particulier, les variations de taux décidées par les collectivités ne sont plus prises en charge par l’État), mais son montant reste lié au montant des ressources fiscales que percevait la collectivité avant l’exonération. À la différence des dégrèvements, les compensations d’exonérations sont retracées de façon comptable en prélèvements sur recettes. Enfin, le point XI de l’article 33 de la loi de finances pour 2017 prévoit la remise, chaque année, au Parlement et au comité des finances locales d’un rapport sur le coût pour les collectivités territoriales des mesures d’exonération d’impôts directs locaux. Ainsi, ce rapport annuel présente pour chaque niveau de collectivités locales, l’ensemble des allocations compensatrices versées à leur profit au titre de l’année précédente. Il recense, pour chaque taxe et pour chaque dispositif d’exonération, le montant exonéré au titre de l’année précédente et le montant de l’allocation compensatrice correspondante avant et après minoration.
 
 <!-- p. 102 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 102 -->
 
 \1. Après avoir atteint leur point haut en 2020 avec la mise en œuvre progressive de l’exonération de taxe d’habitation et avant la suppression de la part régionale de la CVAE, les dégrèvements ont fortement diminué depuis 2021 et devraient se stabiliser à compter de 2023. Les dégrèvements d’impôts directs locaux se sont élevés en 2020 à 22,9 Md€, accentuant ainsi la forte hausse amorcée en 2018 (+ 21,1 % en 2020 après une hausse de + 24 % en 2018 et de + 20,6% en 2019). Cette tendance à la hausse était due à une inflation continue et importante des dégrèvements au titre de la taxe d’habitation depuis 2018 : de 6,7 Md€ en 2018 à 14,5 Md€ en 2020. Cette situation résultait de l’instauration, à compter de 2018, de l’exonération progressive de taxe d’habitation pour les 80 % des ménages les plus modestes. Avec la suppression progressive de la taxe d’habitation à compter de 2021, le montant des dégrèvements d’impôts directs locaux a fortement reflué. En prévision d’exécution pour 2022, ce montant est évalué à 7,1 Md€. Pour 2023, le montant des dégrèvements devrait s’élever à 7,3 Md€ soit une progression de + 3 % par rapport à 2022, en raison du dynamisme de la fiscalité directe locale.
 
@@ -2558,7 +2463,6 @@ Figure 79 : Répartition des dégrèvements en exécution de 2012 à 2021, prév
 Source : DGFiP
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 103 -->
 
 \2. Les allocations compensatrices permettent aux collectivités de bénéficier d’une couverture par l’État de leurs pertes de recettes résultant de mesures d’exonération fiscale. À l’inverse des dégrèvements qui évoluent en fonction de l’augmentation des bases exonérées et des mesures nouvelles d’allégement de fiscalité locale, les compensations d’exonérations de fiscalité locale ne varient, en principe, que marginalement en fonction des taux de fiscalité locale car la plupart des compensations sont calculées sur la base de taux figés. En effet, les exonérations de fiscalité locale peuvent être décidées soit par l’État, soit par les collectivités elles-mêmes. Aucune exigence constitutionnelle n’impose, par principe, une compensation des exonérations de fiscalité locale. Pour autant, la pratique a permis de dégager une doctrine budgétaire en matière de compensation des exonérations de fiscalité locale : lorsque les exonérations ou abattements résultent d’une délibération des collectivités, ils ne sont pas compensés par l’État et sont à la charge des collectivités concernées. À l’inverse, lorsque les exonérations s’imposent aux collectivités, l’État peut faire le choix de les compenser. Lorsqu’il est décidé de compenser une exonération, le mécanisme de compensation est défini par la loi selon des modalités propres à chaque dispositif. Dans la majorité des cas, le calcul de la compensation prend en compte l’évolution des bases fiscales d’une collectivité, en excluant toutefois la dynamique de taux, dont l’évolution demeure à la main de la collectivité. Une exonération poursuit en général des buts liés à une politique nationale (logement, solidarité, etc.) ; si l’État s’engage sur une compensation vis-à-vis des collectivités pour leur préserver un montant de ressources proche de celui perçu avant l’exonération, il ne peut en revanche pas assumer la politique de taux des collectivités. La plupart des compensations d’exonérations sont ainsi calculées en prenant en compte l’évolution des bases de fiscalité multipliées par un taux historique constaté au moment de la mise en place de l’exonération. Dans le cadre de la réforme de la taxe professionnelle, certaines compensations historiques d’exonérations de taxe professionnelle ont été figées : la dotation unique des compensations spécifiques à la taxe professionnelle (DUCSTP) regroupait ainsi la fraction qui revenait aux communes et à leurs groupements à fiscalité propre des anciens prélèvements sur recettes (PSR) de compensation de la taxe professionnelle hors réduction pour création d’établissement (355,9 M€ en LFI pour 2011) et de compensation de la diminution de la fraction des recettes des titulaires de bénéfices non commerciaux (171,5 M€ en LFI pour 2011). Cette dotation a été supprimée par la loi de finances pour 2018.
 
@@ -2567,7 +2471,6 @@ Par ailleurs, la dotation pour transferts de compensations d’exonérations de 
 \3. Avec 53,2 Md€ prévu en PLF pour 2023, les recettes de TVA sont désormais la première ressource des collectivités. Au-delà des dépenses que représentent les dégrèvements et les compensations d’exonérations, la forte contribution de l’État à la fiscalité locale se manifeste également à travers des pertes de recettes : l’affectation de fractions de TVA aux collectivités locales dans le cadre des réformes fiscales.
 
 <!-- p. 104 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 104 -->
 
 a. L’ensemble des échelons de collectivités locales bénéficient de fractions de TVA. Dans le cadre de la réforme de la fiscalité locale, des fractions de TVA ont été affectées :
 
@@ -2584,7 +2487,6 @@ en 2021 et 41 Md€ en 2022. En 2021, les fractions de TVA revenant aux collecti
 progresser en 2023 en raison du dynamisme de la taxe et de la compensation de la suppression intégrale de la CVAE. Dans la cadre de la poursuite de la baisse des impôts de production amorcée en LFI pour 2021, le PLF pour 2023 prévoit la suppression intégrale de la CVAE. Il est proposé que cette suppression soit réalisée en deux temps (par moitié en 2023 et en 2024) ; les collectivités territoriales cesseront toutefois d’être affectataires de la CVAE et feront l’objet d’une compensation intégrale dès 2023. Les modalités de compensation aux collectivités territoriales de la perte des recettes de CVAE prévues reposent sur l’affectation d’une nouvelle fraction de TVA. Le montant de cette fraction doit être déterminé en retenant la moyenne des produits de CVAE perçus par les collectivités locales sur la période 2020 à 2022.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 105 -->
 
 Pour chaque collectivité concernée, il est prévu que le montant de TVA soit garanti et ne puisse être inférieur chaque année au montant moyen de CVAE perçu de 2020 à 2022. Par ailleurs, afin d’inciter les collectivités à l’accueil et au développement des entreprises, le PLF pour 2023 prévoit que la dynamique de cette fraction de TVA soit affectée à un fonds national de l’attractivité économique des territoires réparti, chaque année, entre les collectivités concernées. Compte tenu, d’une part, de cette nouvelle fraction de TVA et, d’autre part, de la dynamique prévisionnelle de la taxe (+5,1% en 2023 d’après les dernières estimations), les collectivités locales devraient bénéficier d’un montant de 53,2 Md€ au titre de cette taxe en 2023. Hors fraction se substituant à l’ancienne DGF des régions, la TVA devrait générer 47,9 Md€ de recettes aux collectivités locales en 2023.
 
@@ -2611,7 +2513,6 @@ Figure 80 : Montants des fractions de TVA revenant aux collectivités locales en
 et prévisions 2022 et 2023 Source : Direction du Budget
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 107 -->
 
 ### Partie 2
 
@@ -2620,7 +2521,6 @@ et prévisions 2022 et 2023 Source : Direction du Budget
 ## V. Subventions des ministères versées aux collectivités
 
 <!-- p. 108 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 108 -->
 
 V. Dix missions du budget général de l’État concentrent l’essentiel des subventions des ministères aux collectivités. L’évolution des subventions des ministères aux collectivités territoriales est difficilement prévisible, en raison des écarts constatés entre budgétisation et exécution des crédits budgétaires mais aussi de la nature particulière des crédits de la catégorie 63, qui relèvent de logiques souvent très différentes. En outre, du fait du nouveau recensement adopté depuis 2006, les responsables de programme ne connaissent pas nécessairement, lors de la budgétisation initiale, la répartition par nature des dépenses dont ils ont la charge et font parfois des prévisions relativement éloignées des montants consommés. Ainsi, la comparaison de ces crédits d’une année sur l’autre doit être effectuée avec beaucoup de prudence. C’est notamment pour cela que cette catégorie de crédits reste en dehors du champ des concours de l’État aux collectivités territoriales, bien qu’elle soit incluse dans les transferts financiers de l’État aux collectivités. Depuis 2013, les crédits ouverts et consommés (CP) sont en progression.
 
@@ -2629,7 +2529,6 @@ V. Dix missions du budget général de l’État concentrent l’essentiel des s
 Depuis l’entrée en vigueur de la loi organique relative aux lois de finances (LOLF) en 2006, les subventions des différents départements ministériels aux collectivités territoriales sont récapitulées par mission et programme et retracées, dans les projets annuels de performances (PAP) et les rapports annuels de performances (RAP), sous les crédits de la catégorie 63 (transferts aux collectivités territoriales). Le périmètre des subventions diverses des ministères aux collectivités territoriales, telles qu’elles sont détaillées ci-après, diffère légèrement de celui des crédits de catégorie 63. Les crédits ouverts au profit des établissements publics locaux d’enseignement (EPLE) de la mission « Enseignement scolaire » relèvent comptablement de la catégorie 63 mais ne sont pas présentés ici. En effet, ces crédits ne peuvent être considérés comme faisant partie des transferts financiers de l’État en faveur des collectivités locales, ces établissements n’étant pas assimilables à des collectivités territoriales mais à des établissements publics locaux. Cette distinction s’applique également aux EPLEFPA (formation professionnelle agricole) dont les crédits sont portés par le programme 143 « Enseignement technique agricole ». À l’inverse, la contribution de l’État à l’Office national des forêts (ONF) au titre de la mise en œuvre du régime forestier des collectivités territoriales est réintégrée au sein du programme 149 « Forêt », ainsi que la contribution de l’État en faveur du financement d’actions relatives au sport dont le montant est, par convention, intégré au sein du programme 219 « Sport » de la mission « Sport, jeunesse et vie associative ». Enfin, les crédits de la mission « Relations avec les collectivités territoriales », ainsi que les dégrèvements d’impôts locaux (programme 201 de la mission « Remboursements et dégrèvements »), ne sont pas retracés dans cette section. Bien qu’il s’agisse de crédits de la catégorie 63, ils font l’objet de fiches de présentation spécifiques dans ce rapport. Par ailleurs, le produit des amendes de police de la circulation et du stationnement n’est également pas recensé dans cette partie, mais apparaît dans la synthèse des transferts à destination des collectivités territoriales.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 109 -->
 
 Figure 81 : Évolution des subventions des ministères en faveur des collectivités territoriales sur la période 2013-2022
 
@@ -2646,7 +2545,6 @@ Source : Direction du Budget Les crédits inscrits dans la LFI pour 2022 au titr
 -5 Md€ en AE, soit une baisse de - 3,5 % par rapport au montant prévu par la LFI pour 2021 ; - 5,5 Md€ en CP, soit une augmentation de + 3,6 % par rapport au montant prévu par la LFI pour 2021.
 
 <!-- p. 110 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 110 -->
 
 Cette augmentation du montant en CP des subventions des ministères aux collectivités résulte de la mesure nouvelle consacrée au soutien financier au bénéfice de la collectivité territoriale de Guyane (+ 20 M€ de CP=AE), au sein du programme « Conditions de vie outre-mer » de la mission « Outre-mer », ainsi que du programme « Accompagnement des mutations économiques et développement de l’emploi » de la mission « Travail et emploi », en progression en raison de la mise en œuvre du PIC. La réduction du montant en AE des subventions des ministères s’explique, quant à elle, notamment par le recul du programme « Prévention des risques » de la mission « Écologie, développement et mobilité durables » (- 154 M€ d’AE par rapport à la LFI pour 2021). Toutefois, cette baisse est à lire au regard de la budgétisation en 2021 des crédits du Fonds de prévention des risques naturels majeurs (FPRNM) sur le programme 181 qui a nettement rehaussé la programmation des transferts du programme aux collectivités locales. En LFI pour 2021, 307,4 M€ en AE ont ainsi été prévus, contre 9,7 M€ en AE en exécution 2020. Comme le montre le graphique ci-après, l’évolution annuelle du montant total des crédits de la catégorie 63 s’explique essentiellement par la variabilité de certaines missions au cours des exercices budgétaires, à la fois du fait d’une variation des crédits et de changements de périmètres de mission. Ainsi, la variabilité des crédits de la mission « Travail et emploi », qui est la plus importante sur la période 2013-2021, s’explique par la contribution au financement des contrats aidés dans le secteur non marchand et par la mise en œuvre du plan d’investissement dans les compétences (PIC).
 
@@ -2655,7 +2553,6 @@ Figure 83 : Évolution de la répartition entre missions des subventions des min
 (en CP consommés) Source : Direction du Budget Le détail des subventions ministérielles est présenté en annexe au présent rapport.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 111 -->
 
 PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION
 
@@ -2664,7 +2561,6 @@ PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION
 # Synthèse et évolution des dispositifs de péréquation
 
 <!-- p. 112 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 112 -->
 
 PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION
 
@@ -2702,7 +2598,6 @@ Figure 85 : Progression de la péréquation verticale (PLF 2023)
 Source : OFGL, Les finances des collectivités locales en 2022 La progression de la péréquation verticale bénéficiera aux communes confrontées à un faible niveau de ressources ou à des charges importantes, au travers des mécanismes que sont la dotation de solidarité urbaine (DSU), la dotation de solidarité rurale (DSR), qui atteindront un niveau historiquement haut en 2023 (4,62 Md€). La DSU et la DSR ont déjà connu une augmentation sensible sur le précédent quinquennat, de 475 M€ pour la première et de 455 M€ pour la seconde. Le montant total de la péréquation verticale versée aux communes dans la DGF atteindrait alors 5,4 Md€, après 5,24 Md€ en 2022, 5,05 Md€ en 2021 et 4,87 Md€ en 2020. Sur la base des données disponibles, la péréquation représenterait en 2023 environ 44,3 % du total de la DGF des communes contre 43,5 % en 2022. La dotation d’intercommunalité a pour sa part déjà progressé de 183 M€ entre 2017 et 2022, et la dotation de péréquation des départements de 50 M€. En 2023, le « rattrapage » des dotations des communes des DOM entamé en 2020 s’achèvera et elles bénéficieront ainsi d’une accentuation du soutien qui leur revient au titre de la dotation d’aménagement des communes d’outre-mer (DACOM). Cette augmentation permettra d’accompagner, pour les collectivités concernées, les efforts qu’elles seront par ailleurs amenées à mettre en œuvre pour maîtriser sur le long terme leurs dépenses de fonctionnement.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 113 -->
 
 PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION Par ailleurs, afin de conforter la visibilité des collectivités sur leurs ressources, les principaux dispositifs de péréquation horizontale des communes et des EPCI sont stabilisés en 2023. Le fonds de péréquation des ressources intercommunales et communales (FPIC) et le fonds de solidarité de la région Île-de-France (FSRIF) seront ainsi maintenus à leur niveau actuel, à savoir respectivement 1 Md€ et 350 M€. Il convient aussi de préciser que le dispositif de mesure de la performance de la péréquation, qui figure en annexe aux projets et rapports annuels de performances de la mission « Relations avec les collectivités territoriales » a récemment été enrichi afin de mesurer l’impact de la péréquation sur la réduction des inégalités entre les communes ainsi qu’entre les départements. Pour ce faire, un nouvel indicateur de performance, introduit en LFI pour 2021 pour les communes, mesure la part de communes dont le potentiel par habitant a cessé d’être inférieur à 75 % de la moyenne de la strate après intervention de la péréquation verticale : en 2021, cet indicateur était de 9 %65 La LFI pour 2022 a élargi cet indicateur aux départements, pour la péréquation verticale et horizontale et mesure le nombre de départements dont le potentiel financier par habitant a cessé d’être inférieur à 90 % de la moyenne nationale après intervention de la péréquation verticale et horizontale.
 
@@ -2711,7 +2606,6 @@ PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION Par ailleurs
 [^65]: 65 Source : Rapport annuel de performances de la mission « Relations avec les collectivités territoriales » au titre de l’exercice 2021.
 
 <!-- p. 114 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 114 -->
 
 PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION
 
@@ -2738,7 +2632,6 @@ Néanmoins, en prévision des effets potentiellement plus importants de l’évo
 -la neutralisation intégrale en 2022 des modifications apportées aux indicateurs financiers ; - la disparition progressive des mesures correctrices entre 2023 et leur extinction en 2028 ; - le maintien de celles des évolutions des indicateurs financiers causées non pas directement par les réformes, mais par les évolutions de taux ou de bases d’imposition.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 115 -->
 
 PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION À l’issue des travaux menés en 2022, première année de mise en œuvre de ces différentes réformes et des dispositifs de neutralisation, le CFL a fait le constat que les corrections apportées aux indicateurs financiers avaient joué leur rôle de neutralisation des variations des indicateurs liés aux réformes en 2022. En particulier, au niveau communal, cela s’est traduit par une diminution du nombre de collectivités nouvellement éligibles ou perdant leur éligibilité à la fraction cible de la dotation de solidarité rurale (DSR) ou à la dotation nationale de péréquation (DNP).
 
@@ -2749,7 +2642,6 @@ Dans l’intervalle, le projet de loi de finances pour 2023 prévoit la reconduc
 Pour les autres indicateurs financiers concernés, débutera à compter de 2023, comme le prévoit la loi de finances pour 2021, la dégressivité des fractions de correction dont la valeur sera égale à 90 % de celles appliquées en 2022.
 
 <!-- p. 116 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 116 -->
 
 PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION
 
@@ -2802,7 +2694,6 @@ Source : OFGL, Les finances des collectivités locales en 2022
 La plupart des dispositifs relèvent de la péréquation verticale, c’est-à-dire de dotations de l’État. En 2022, la péréquation verticale représentait effectivement 65,7 % de l’ensemble des dispositifs de péréquation. Cet équilibre devrait être similaire en 2023. La péréquation représente 6 % des recettes réelles de fonctionnement des collectivités : ces dispositifs représentent 6,5 % des recettes réelles de fonctionnement du bloc communal, 4,5 % pour les départements et 0,15 % pour les régions en 2021. Alors que la péréquation verticale représente 4 % des recettes réelles de fonctionnement des collectivités, le poids de la péréquation horizontale au sein de ces recettes est de 2 %.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 117 -->
 
 PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION Les montants consacrés en 2021 et 2022 aux dispositifs de péréquation horizontale et verticale, pour chaque type de dispositif et dans l’ensemble, étaient les suivants :
 
@@ -2823,7 +2714,6 @@ Source : OFGPL, Les finances des collectivités locales en 2022 Depuis la réfor
 [^66]: 66 Depuis la LFI pour 2017, les FDPTP sont inclus dans le périmètre des variables d’ajustement des concours financiers de l’État aux collectivités, et ainsi soumis à minoration. Le PLF 2023 les stabilise au niveau de 2022.
 
 <!-- p. 118 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 118 -->
 
 PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION
 
@@ -2838,7 +2728,6 @@ III. Les dispositifs de péréquation horizontale concernent toutes les catégor
 [^67]: 67 Y compris le FNGIR (prélèvement au fonds national de garantie individuelle des ressources issu de la réforme de la taxe professionnelle).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 119 -->
 
 PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION
 
@@ -2863,7 +2752,6 @@ La somme des prélèvements pesant sur un ensemble intercommunal ou une commune 
 [^68]: 68 Les communes isolées sont celles qui n’appartiennent pas à un ensemble intercommunal.
 
 <!-- p. 120 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 120 -->
 
 PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION Une fois le prélèvement ou le reversement calculé au niveau d’un ensemble intercommunal, celui-ci est réparti entre l’EPCI et ses communes membres en deux temps : dans un premier temps entre l’EPCI d’une part et ses communes membres d’autre part, dans un second temps entre les communes membres. Une répartition « de droit commun » est prévue à la fois pour le prélèvement et le reversement, en fonction du coefficient d’intégration fiscale (CIF) de l’EPCI et du potentiel financier de ses communes membres. Toutefois, par dérogation, l’organe délibérant de l’EPCI peut procéder à une répartition différente, votée à l’unanimité ou à la majorité qualifiée. Les intercommunalités et les communes isolées qui étaient éligibles au FPIC en 2021 et qui cessent de l’être en 2022 perçoivent en 2022, à titre de garantie, une attribution égale à 50 % de celle perçue en 2021. Le Gouvernement souhaite maintenir l’architecture globale du dispositif et entend poursuivre l’effort de péréquation entre territoires engagé depuis plusieurs années, tout en préservant une gradation soutenable des prélèvements réalisés à ce titre. Dans un contexte de consolidation de la nouvelle carte intercommunale et par souci de donner aux collectivités de la visibilité sur le principal instrument de péréquation horizontale, le Gouvernement propose de maintenir les ressources du fonds à 1 Md€ en 2023. Par ailleurs, le Gouvernement a souhaité apporter une solution à la situation des communes pauvres qui, du fait de leur appartenance à des territoires riches, sont contributrices nettes au titre du FPIC. C’est pourquoi les 250 premières communes de plus de 10 000 habitants et les 30 premières communes de 5 000 à 9 999 habitants éligibles l’année précédente à la DSU, et les 2 500 premières communes éligibles à la part « cible » de la DSR sont exonérées de prélèvements au titre du FPIC. La répartition du fonds est marquée par une grande stabilité. Les changements de situation nette des territoires (contributeurs devenant bénéficiaires ou inversement) enregistrés entre la répartition du FPIC en 2021 et 2022 sont très faibles. Seuls 10 contributeurs nets sont devenus bénéficiaires nets, tandis que seuls 7 bénéficiaires nets sont devenus contributeurs nets. L’efficacité péréquatrice du FPIC peut être évaluée en mesurant la différence entre les coefficients de Gini avant et après intervention du dispositif. En 2022, le taux de réduction des inégalités tiré de cette analyse s’élève à 12 %. Le coefficient de Gini après mobilisation du FPIC est stable depuis plusieurs exercices, notamment en raison de la stabilisation des ressources du fonds depuis 2016.
 
@@ -2874,7 +2762,6 @@ contre les inégalités territoriales franciliennes. La loi de finances pour 201
 -pour 20 % de l’écart relatif du revenu par habitant de la commune par rapport à la moitié du revenu moyen par habitant des communes de la région ; - et pour 80 % de l’écart relatif du potentiel financier par habitant de la commune par rapport à la moyenne régionale. Depuis 2019, la somme des prélèvements subis par un ensemble intercommunal ou une commune isolée au titre du FPIC de l’année n et du fonds de solidarité des communes de la région Île-de-France (FSRIF) de l’année n-1 ne peut excéder 14 % des ressources prises en compte pour le calcul du PFIA.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 121 -->
 
 PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION Ce dispositif s’ajoute aux différents mécanismes de plafonnement et d’exonérations du prélèvement au FSRIF qui poursuivent une logique d’équité et de stabilité des contributions. Différents mécanismes de plafonnement, prévus à l’article L. 2531-13 du code général des collectivités territoriales permettent en effet de limiter les hausses trop brutales de contributions tout en préservant la qualité péréquatrice du FSRIF :
 
@@ -2927,7 +2814,6 @@ Figure 88 : La montée en puissance de la péréquation horizontale au sein du b
 [^1]: 1 000 1 000 1 000 1 000 1 000 1 000 1 000 230
 
 <!-- p. 122 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 122 -->
 
 PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION
 
@@ -2940,7 +2826,6 @@ PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION
 i. un produit par habitant de DMTO inférieur à 90% du produit moyen par habitant de l’ensemble des départements ; ii. un revenu par habitant inférieur au revenu moyen par habitant de l’ensemble des départements ; iii. un taux de pauvreté supérieur ou égal à 15 %. La loi de finances pour 2020 a fusionné les trois fonds de péréquation que sont le fonds national de péréquation des droits de mutation à titre onéreux, le fonds de solidarité en faveur des départements (FSD), et le fonds de soutien interdépartemental (FSID), afin de créer un fonds unique : le fonds national de péréquation des droits de mutation à titres onéreux (FNP DMTO). En 2020, le prélèvement au titre du fonds national de péréquation des DMTO s’élève à 1,679 Md€. Cette réforme, issue d’un dialogue entre l’État et l’ADF, avait pour objet de renforcer la péréquation entre les départements et de mieux cibler les montants prélevés ou reversés. Les sommes mises en répartition en 2020 ont été, dans le contexte de la crise sanitaire et sur décision du comité des finances locales, abondées de 120 M€ qui avaient été mis en réserve en 2018. En 2021, les sommes prélevées ont atteint 1,658 Md€, montant proche de celui de 2020 malgré la crise sanitaire. Le comité des finances locales a décidé, lors de sa séance du 12 juillet 2022, de mettre en réserve 191 M€, qui s’ajoutent aux 58 M€ mis en réserve en 2021 et non libérés. Les sommes reversées aux départements en 2022 s’élèvent donc à 1,7 Md€. Pour tenir compte de la création de ce fonds unique, la loi de finances pour 2021 a ajusté le plafonnement des prélèvements au titre du fonds de péréquation des ressources des départements franciliens (FSDRIF). Ce fonds, dont les ressources sont fixées à 60 M€, a été créé par la loi de finances pour 2014.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 123 -->
 
 PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION Le FSDRIF est alimenté par des prélèvements sur les ressources des départements classés en fonction de leur indice de ressources et de charges. En 2022, comme en 2020 et 2021, cinq départements franciliens ont bénéficié d’un reversement opéré sur les ressources fiscales des trois départements contributeurs ; Paris, les Hauts-de-Seine et les Yvelines. La contribution de ces départements fait l’objet de deux plafonnements. Le premier plafonne le prélèvement à la moitié du volume du fonds, soit 30 M€ tandis que le second est un plafonnement qui tient compte des autres fonds de péréquation et des recettes réelles de fonctionnement. En effet, jusqu’à 2020, un département ne pouvait se voir prélever plus de 10 % de ses recettes réelles de fonctionnement au titre du FSDRIF, du fonds de péréquation de la CVAE et du fonds de péréquation des DMTO. Ce dernier ayant été remplacé par le nouveau fonds unifié regroupant trois anciens mécanismes de péréquation assis sur les DMTO, il était nécessaire d’ajuster le plafond pour tenir compte du champ plus grand des prélèvements couverts par la garantie, tout en préservant le niveau de la péréquation francilienne et les équilibres du fonds. Ainsi, la loi de finances pour 2021 a institué un relèvement du seuil de prélèvement à 15,5%. Ce relèvement doit permettre d’alimenter le fonds tout en conservant les équilibres antérieurs en matière de contribution. Le fonds de péréquation de la CVAE des départements a quant à lui été temporairement modifié pour tenir compte des effets de la crise sanitaire sur son assiette. Ce fonds, mis en œuvre depuis 2013, est alimenté par deux prélèvements :
 
@@ -2953,7 +2838,6 @@ PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION Le FSDRIF es
 péréquation des ressources des régions. La loi de finances initiale pour 2013 a créé un fonds de péréquation des ressources des régions (FPRR) et de la collectivité de Corse. Les ressources prises en compte dans le calcul du fonds sont les ressources issues de la suppression de la TP, à savoir la CVAE, les IFER, la DCRTP perçues par les régions ainsi que les prélèvements et reversements au FNGIR. Ce fonds constituait ainsi un des volets de la recomposition des ressources régionales à la suite de la suppression de la TP, aux côtés des mécanismes de garantie des ressources et de l’attribution du produit d’impositions économiques territorialisées, dont les dynamiques varient entre régions. Ce fonds s’inscrivait en forte progression depuis sa création : il était ainsi alimenté à hauteur de 185 M€ en 2020, contre 56 M€ en 2015. La hausse continue des produits post-taxe professionnelle des régions depuis 2014 explique la forte croissance des ressources du fonds. Le fonds reposait moins sur un objectif d’égalisation des ressources régionales que sur une logique de régulation de leur évolution. Il visait à faire converger les taux de croissance des ressources des régions vers la moyenne. Ainsi, les régions dont le taux de croissance des produits post-réforme de la taxe professionnelle était supérieur à la moyenne étaient contributrices au fonds.
 
 <!-- p. 124 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 124 -->
 
 PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION
 
@@ -2966,14 +2850,12 @@ ressources régionales et la solidarité entre collectivités à compter de 2022
 La loi de finances initiale pour 2022 prévoit que le montant total prélevé au titre de ce nouveau fonds en 2022 est égal à 0,1 % de la fraction de TVA attribuée aux régions en 2021, soit 9,7 M€. Les années suivantes, le montant du fonds augmentera de 1,5 % de la dynamique de la fraction de TVA attribuée aux régions.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 125 -->
 
 PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION
 
 IV. Plusieurs concours de l’État aux collectivités intègrent également une dimension redistributrice. Au-delà des composantes péréquatrices de la DGF, d’autres concours de l’État aux collectivités territoriales prennent en compte des exigences de péréquation. Ainsi, les dotations déconcentrées de l’État, c’est-à-dire la dotation de soutien à l’investissement des départements (DSID)69, la dotation politique de la ville (DPV)70, la dotation d’équipement des territoires ruraux (DETR) et la dotation de soutien à l’investissement local (DSIL), sont réparties sous forme d’enveloppes départementales selon des critères prenant en compte des éléments de redistribution. La dotation d’équipement des territoires ruraux (DETR) porte en elle-même une dimension péréquatrice, l’éligibilité comme la répartition des enveloppes départementales tenant compte d’un critère de potentiel financier en plus du critère de densité de population. Cette dotation, créée en 2011 et issue de la fusion entre la dotation globale d’équipement des communes et la dotation de développement rural est dotée depuis 2018 de 1,05 Md€ par an en autorisation d’engagements. En outre, conformément à son objet, la DETR concentre son soutien sur les communes rurales. En 2021, sur 24 172 projets, 18 817 étaient des projets portés par des communes peu denses et très peu denses au sens de l’INSEE, soit 78 % des projets représentant 61 % du montant total de DETR attribuée. Par ailleurs, dans 92 départements, les projets portés par les communes rurales représentent une part significativement plus importante dans le nombre total des projets soutenus que leur poids dans la population du département. Cette affirmation est également vraie dans 73 départements lorsqu’on considère le montant des subventions accordées aux projets des communes rurales. Les projets portés par les EPCI à fiscalité propre ou par les communes considérées comme urbaines peuvent également bénéficier aux communes rurales. Il peut s’agir en particulier de projets trop coûteux pour être portés par des petites communes et bénéficiant à l’ensemble d’un territoire, ou correspondant à l’exercice de compétences spécifiques, ou encore traduisant des fonctions de centralité au bénéfice des habitants des communes rurales. Ainsi, les projets soutenus par les EPCI sont généralement des projets de plus grande ampleur que ceux portés par les communes. Ces projets peuvent avoir un intérêt pour l’ensemble du territoire intercommunal. En cela, ils peuvent bénéficier aux habitants des communes rurales sans être nécessairement portés par celles-ci. Par les soixante départements présentant les attributions de DETR par habitant les plus élevées, on constate en 2021 que les communes ont dans 54 d’entre eux un potentiel financier en moyenne inférieur à la moyenne nationale. La dotation de soutien à l’investissement local (DSIL) contribue également à l’action péréquatrice des dotations de l’État. En effet, la DSIL étant attribuée par le préfet de région, celui-ci peut concentrer les subventions sur les collectivités, communes, établissements publics de coopération intercommunale (EPCI) et pôles d’équilibre territoriaux et ruraux (PETR) en ayant le plus besoin. La DSIL est dotée d’une enveloppe annuelle de 570 M€ et la dotation remplace le fonds de soutien à l’investissement local (FSIL) depuis 2016. Les enveloppes régionales de DSIL sont calculées en tenant compte de la population totale et de la population résidant dans une unité urbaine de moins de 50 000 habitants. Par conséquent, de même que pour la DETR, les départements ruraux perçoivent, en moyenne, une part des subventions plus importante que leur poids dans la population totale. Sur la base des données 2021, ils représentent 47,8 % de la population, pour 56,8 % des montants de subventions attribués. Par conséquent, la DSIL attribuée rapportée à l’habitant est plus élevée dans les départements ruraux (9,4 € contre une moyenne nationale de 7,9 €). De même, parmi les soixante départements percevant les attributions de DSIL par habitant les plus élevés, on constate en 2021 que seuls 6 ont un potentiel financier inférieur à la moyenne nationale. La dotation politique de la ville (DPV) a notamment pour vocation de compléter l’effort péréquateur de la DSU en faveur des communes urbaines les plus en difficulté. Instituée en 2009, la DPV est aujourd’hui dotée de 150 M€ par an. Une carte unique de la géographie prioritaire de la politique de la ville se substitue par ailleurs aux différents zonages préexistants. Les contours définitifs des nouveaux quartiers prioritaires de la politique de la ville ont été arrêtés en fin d’année 2014 et la population résidant en QPV, authentifiée par l’INSEE au cours de l’année 2016 et actualisée en 2021, a été utilisée pour répartir la DPV à partir de l’année 2017. 69 Anciennement dotation globale d’équipement des départements (DGE). 70 Anciennement dotation de développement urbain (DDU).
 
 <!-- p. 126 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 126 -->
 
 PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION Elle est, comme la DETR, attribuée par les préfectures sous forme de subventions destinées à soutenir les projets des communes de métropole ou d’outre-mer les plus en difficulté. Pour être éligibles, les communes doivent :
 
@@ -2982,7 +2864,6 @@ PARTIE 3 : SYNTHÈSE ET ÉVOLUTION DES DISPOSITIFS DE PÉRÉQUATION Elle est, co
 -40 % d’une part « compensation » (176,2 M€) ; - 30 % d’une part « péréquation » (132,1 M€) s’adressant aux départements présentant le potentiel financier le plus faible et la proportion d’allocataires du revenu de solidarité active (RSA) dans la population la plus élevée ; - 30 % d’une part « insertion » (132,1 M€), qui a été réformée en 2017 en vue de renforcer le caractère incitatif à conclure des contrats aidés cofinancés par les départements. Conformément au relevé de conclusions du « Pacte de confiance et de responsabilité » du 16 juillet 2013, aux termes duquel le précédent Gouvernement s’est engagé à compenser intégralement les revalorisations exceptionnelles du RSA socle (augmentation de + 10 % sur cinq ans, hors inflation) dans le cadre du plan pluriannuel contre la pauvreté et pour l’inclusion, la LFI pour 2014 a mis en place un dispositif de compensation péréquée (DCP) visant à contribuer au financement par les conseils départementaux des allocations individuelles de solidarité (AIS). Le montant global alloué aux départements s’établit à 1,031 Md€ en 2021 et 1,005 Md€ en 2022. Alimenté par le transfert aux départements du montant correspondant aux frais de gestion de la taxe foncière sur les propriétés bâties (TFPB) perçu l’année précédente par l’État, le DCP comprend une part « compensation » (70 %), répartie en fonction des restes à charges des départements en matière d’AIS, et une part « péréquation » (30 %), répartie en fonction d’un indice synthétique calculé sur la base de la proportion des bénéficiaires des AIS et du revenu par habitant de chaque département. Le montant attribué à chaque département est ajusté proportionnellement au poids du revenu par habitant par rapport au revenu moyen. Par ailleurs, afin d’atténuer l’impact sur le DCP, versé aux départements en 2022, de la baisse de 50 % de la taxe foncière sur les propriétés bâties (TFPB) des établissements industriels prévue par la loi de finances pour 2021 dans le cadre de la baisse des impôts de production, la LFI pour 2022 a prévu le versement d’une dotation de l’État en 2022. Cette dotation de compensation de 51,6 M€ est répartie selon des modalités identiques à celle du DCP. À compter de 2023, le DCP devrait retrouver son dynamisme.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 127 -->
 
 PARTIE 4 : PRÉSENTATION DES PRINCIPALES MESURES INSCRITES DANS
 
@@ -2993,7 +2874,6 @@ LE PLF 2023 RELATIVES AUX COLLECTIVITÉS LOCALES
 # Présentation des principales mesures inscrites dans le projet de loi de finances 2023 relatives aux collectivités territoriales et à leurs groupements
 
 <!-- p. 128 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 128 -->
 
 PARTIE 4 : PRÉSENTATION DES PRINCIPALES MESURES INSCRITES DANS
 
@@ -3018,7 +2898,6 @@ Les impôts de production demeurent plus élevés en France que chez la plupart 
 - une part correspondant à la dynamique, si elle est positive, de la fraction de TVA calculée au niveau national. Cette fraction sera affectée à un fonds national d’attractivité économique des territoires, dont les modalités de répartition seront arrêtées à l’issue d’une concertation avec les collectivités. Ce mécanisme doit permettre de maintenir l’incitation pour ces collectivités et groupements de communes à attirer de nouvelles activités économiques sur leur territoire (prise en compte de la valeur locative foncière des établissements imposés à la cotisation foncière de l’entreprise, etc.). Enfin, cet article prévoit une compensation aux régions de la perte de recettes des frais de gestion de CVAE dont elles bénéficient par l’institution d’une dotation budgétaire.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 129 -->
 
 PARTIE 4 : PRÉSENTATION DES PRINCIPALES MESURES INSCRITES DANS
 
@@ -3039,7 +2918,6 @@ S’agissant des variables d’ajustement, le montant de « gage » (45 M€) es
 et des variables d’ajustement Cet article fixe le montant de la dotation globale de fonctionnement (DGF) ainsi que le niveau des dotations et compensations d’exonération entrant dans le périmètre des variables d’ajustement pour 2022. L’évolution du montant de la DGF par rapport à 2022 résulte de deux mesures de périmètre. La première consiste à tenir compte de la minoration du montant de la DGF des départements de Seine-Saint-Denis et des Pyrénées-Orientales de 186 094 892 € effectuée en 2022 afin de tirer les conséquences du schéma de financement adopté dans la loi de finances pour 2022 pour la recentralisation du financement du revenu de solidarité active (RSA) dans ces départements. La Seine-Saint-Denis a ainsi vu sa dotation de compensation (27 205 179 €) intégralement reprise et sa dotation forfaitaire 2022 minorée de 136 848 652 €. La dotation de compensation du département des Pyrénées-Orientales (12 470 128 €) est également reprise en intégralité et sa dotation forfaitaire 2022 a été minorée de 9 570 933 €. La deuxième mesure de périmètre correspond à la minoration de la DGF des départements qui pourraient rejoindre l’expérimentation de recentralisation du RSA en 2023. Son montant ne sera pas connu avant l’adoption de la loi de finances. En effet, en application de l’article 132 de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale (3DS), l’expérimentation qui avait débuté par une première vague au 1er janvier 2022 a été reconduite pour une seconde vague au 1er janvier 2023. L’entrée des départements dans l’expérimentation est conditionnée au respect des critères fixés par la loi de finances initiale pour 2022 qui seront précisés par décret. Quatre départements ont manifesté leur candidature à l’expérimentation par délibération de leur assemblée délibérante avant la date butoir du 30 juin 2022 : l’Ariège, la Meurthe-et-Moselle, la Haute-Vienne et la Guadeloupe. L’intégration des départements dans l’expérimentation à partir du 1er janvier 2023 sera conditionnée au respect des critères d’éligibilité précisés par le décret à paraître et par la passation d’une convention entre le préfet et le président du conseil départemental avant le 1er novembre 2022. Conformément à l’article 43 de la loi de finances pour 2022, les dépenses de RSA seront prises en charge par le budget de l’État dès 2023. La compensation financière de la recentralisation s’opérera par la suspension du versement des ressources historiques et d’accompagnement qui ont été attribuées aux départements avec le transfert de cette compétence : fraction de taxe intérieure de consommation sur les produits pétroliers, les recettes du fonds de mobilisation départementale pour l’insertion et de la dotation de compensation péréquée ainsi qu’une fraction de 20 % des recettes annuelles de DMTO, cette fraction étant susceptible d’évoluer à la hausse, ou à la baisse, en fonction du produit annuel de cette taxe. Si le montant de la reprise des ressources mentionnées précédemment ne suffit pas à couvrir le droit à compensation de l’État, il est procédé à une réfaction de la dotation globale de fonctionnement calculée par la différence entre les dépenses de RSA constatées au cours des trois années précédant le transfert, inflation et masse salariale comprises, et le montant pour l’année 2022 des ressources récupérées pour compenser ce transfert. A périmètre courant et hors minoration liée à l’entrée de nouveaux départements dans l’expérimentation de la recentralisation du RSA, le montant nominal de la DGF diminue donc de 186 094 892 € par rapport à 2022.
 
 <!-- p. 130 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 130 -->
 
 PARTIE 4 : PRÉSENTATION DES PRINCIPALES MESURES INSCRITES DANS
 
@@ -3052,7 +2930,6 @@ S’agissant des variables d’ajustement, mentionnées aux II de l’article, e
 particulière relative aux conditions d’exercice des mandats locaux La loi n° 2019-1461 du 27 décembre 2019 relative à l’engagement dans la vie locale et à la proximité de l’action publique a prévu deux dispositifs de compensation des charges liées à l’exercice d’un mandat local. Dans son article 91, elle prévoit la mise en place d’un dispositif de remboursement par les communes des frais de garde d’enfants ou d’assistance aux personnes âgées engagés par les membres du conseil municipal. Pour les communes de moins de 3 500 habitants, le remboursement de la commune fait l’objet d’une compensation par l’État, sur demande de la commune accompagnée des pièces justificatives afférentes. Ce système déclaratif n’a conduit qu’un nombre très faible de communes à formuler une demande et donc à bénéficier du remboursement effectif des frais engagés. La création d’une part supplémentaire de la dotation particulière relative aux conditions d’exercice des mandats locaux (DPEL), permettra de verser automatiquement et sans demande préalable une compensation forfaitaire aux communes de moins de 3 500 habitants, selon un barème qui sera fixé par décret en Conseil d’État. L’accès des petites communes à cette compensation de l’État sera ainsi généralisé. Dans son article 104, la loi susmentionnée prévoit un dispositif de compensation des frais engagés par les communes de moins de 3 500 habitants pour la souscription de contrats d’assurance visant à couvrir les coûts liés à l’obligation de protection fonctionnelle à l’égard du maire et des élus. Cette dotation est actuellement versée sous la forme de la dotation budgétaire prévue à l’article 260 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. Cette dotation, versée à l’ensemble des communes de moins de 3 500 habitants, suscite chaque année la création manuelle par les préfectures de près de 32 000 engagements juridiques, pour des montants individuels limités. Cet article transforme cette dotation budgétaire en majoration de la DPEL, ce qui permet de verser cette compensation liée à l’exercice des mandats locaux sous la forme d’un prélèvement sur recettes, qui ne nécessite pas la création d’engagements juridiques. Le barème de la compensation ne sera pas modifié et le montant de la majoration correspond aux crédits prévus en 2022 pour cette dotation budgétaire. Le versement de la dotation sera ainsi grandement facilité, à coût constant pour l’État et sans impact sur les montants versés aux communes.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 131 -->
 
 PARTIE 4 : PRÉSENTATION DES PRINCIPALES MESURES INSCRITES DANS
 
@@ -3099,7 +2976,6 @@ En 2023, le montant de la dotation globale de fonctionnement (DGF) sera stable �
 -la correction de l’effort fiscal est maintenue à 100 % en 2023 ; - l’indicateur de longueur de voirie communale est remplacé par un indicateur de superficie majorée par la densité et la population ;
 
 <!-- p. 132 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 132 -->
 
 PARTIE 4 : PRÉSENTATION DES PRINCIPALES MESURES INSCRITES DANS
 
@@ -3134,7 +3010,6 @@ Il apporte deux modifications aux modalités de répartition du fonds de péréq
 L’article prévoit un ajustement dans la répartition du fonds national de péréquation des droits de mutation à titre onéreux per çus par les départements (FNP DMTO), rendu nécessaire par l’évolution du panier de recettes des départements à l’issue de la réforme de la fiscalité locale. La répartition du FNP DMTO fait en effet intervenir le taux de taxe foncière sur les propriétés bâties (TFPB) départe mental de l’année précédente. Depuis 2022, ce critère ne peut plus être utilisé, les départements ne percevant plus de TFPB depuis 2021. Afin de
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 133 -->
 
 PARTIE 4 : PRÉSENTATION DES PRINCIPALES MESURES INSCRITES DANS
 
@@ -3167,7 +3042,6 @@ Enfin, avec le plan de relance et le plan d’investissement France 2030, le Gou
 La mobilisation du Gouvernement pour accélérer la transition écologique se traduit par ailleurs par la proposition d’adaptation de plusieurs dispositifs fiscaux aux exigences de la transition énergétique ainsi que par le renforcement des incitations fiscales relativ es à l’utilisation d’énergie renouvelable dans les transports, conformément à la programmation pluriannuelle de l’énergie.
 
 <!-- p. 134 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 134 -->
 
 PARTIE 4 : PRÉSENTATION DES PRINCIPALES MESURES INSCRITES DANS
 
@@ -3198,14 +3072,12 @@ Le présent article procède ainsi :
 En outre, la dynamique des interventions dans les quartiers prioritaires, en forte hausse sur le précédent quinquennat dans le contexte notamment de la crise sanitaire, est confortée. Le programme 147 « Politique de la ville » est abondé de 35 M€ supplémentaires qui permettront la pérennisation des opérations « quartiers d’été » et l’amplification des recrutements des « adultes-relais ».
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 135 -->
 
 ### Partie 5
 
 # Annexes
 
 <!-- p. 136 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 136 -->
 
 ### Annexe 1. Le compte d’avances aux collectivités territoriales
 
@@ -3244,7 +3116,6 @@ Les taxes transitant par le compte et dont le produit revient intégralement aux
 [^71]: 71 Revenu minimum d’insertion et revenu minimum d’activité, aujourd’hui revenu de solidarité active.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 137 -->
 
 -Les frais de gestion de la CVAE. A compter de 2023, ces frais ne transiteront plus par le compte ;
 
@@ -3279,7 +3150,6 @@ Source : Direction générale des finances publiques
 financiers transitant par le CAV. Les recettes et les dépenses du compte d’avances ont augmenté progressivement jusqu’en 2009 sous l’effet de la progression des émissions d’impôts locaux et de l’élargissement du compte d’avances (les reversements de TICPE – ex-TIPP – aux départements au titre du RMI/RSA ont transité par le compte d’avances à compter de l’année 2006 : 4,9 Md€ de dépenses en 2006). Après une année 2010 atypique marquée par la réforme de la fiscalité directe locale, les recettes et dépenses du compte d’avances suivent désormais un rythme de progression régulier comme l’illustre le graphique ci-après. Cependant, l’année 2020 a vu une décorrélation entre les recettes et dépenses du compte d’avances (voir infra partie 2. b.).
 
 <!-- p. 138 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 138 -->
 
 2006 : Compensation RMI (TICPE) via le CAV (+ 4,9 Md€)
 
@@ -3296,14 +3166,12 @@ Source : Direction du Budget L’année 2010 a été marquée par la mise en œu
 s’appliquent à la source par l’intermédiaire du CAV. La loi prévoit de nombreux dispositifs en application desquels les collectivités locales et les établissements publics de coopération intercommunale à fiscalité propre sont mis à contribution par le biais de prélèvements sur leurs avances de fiscalité directe locale.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 139 -->
 
 Ainsi, ces prélèvements viennent diminuer le montant qui leur est versé au titre de leurs avances de fiscalité directe locale. Ces dispositifs, très nombreux, peuvent être classés en trois catégories en fonction de leur objet :
 
 -les prélèvements effectués au titre de dégrèvements d’impôts mis à la charge des collectivités ; - les prélèvements effectués en application d’un mécanisme de péréquation visant à réduire des écarts de ressources entre les collectivités. Les prélèvements intervenant dans le cadre des « contrats de Cahors » en 2021 sont non pérennes et concernent les seules collectivités soumises aux contrats qui n’ont pas respecté leur objectif d’évolution de leurs dépenses de fonctionnement en 2019 ; - les prélèvements appliqués en vertu d’un principe général de participation des collectivités à l’équilibre des finances publiques. Ces prélèvements, représentant, en 2021, un montant global de 7,88 Md€, sont sans incidence sur le solde du compte d’avances. Le tableau ci-après recense l’ensemble de ces prélèvements (28 au total). Les collectivités du bloc communal sont celles qui sont concernées par le plus grand nombre de prélèvements – 17 au total – tandis que les départements et les régions sont concernés par, respectivement, 6 et 2 prélèvements.2 prélèvements concernent toutes les strates de collectivités (bloc communal, départements, régions). Il ressort de ce recensement que le nombre de prélèvements s’est fortement accru ces dernières années, notamment depuis la réforme de la fiscalité et des finances locales : pour le bloc communal, quatre prélèvements ont ainsi été créés depuis 2011, dont deux sont directement liés à la réforme de la taxe professionnelle (prélèvement FNGIR et prélèvement TASCOM), tandis que pour les départements et les régions, la totalité des prélèvements mis à leur charge sont apparus depuis cette date.
 
 <!-- p. 140 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 140 -->
 
 <!-- tableau id=p140-t095 pages=140 -->
 | Type de prélèvement | Description / Base légale | Collectivités concernées | Montant 2021 |
@@ -3355,7 +3223,6 @@ Figure A-3 : Les prélèvements sur les avances de fiscalité directe locale
 Source : Direction du Budget
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 141 -->
 
 Le tableau ci-dessous présente une ventilation des avances de fiscalité locale versées en 2021 (100,92 Md€) par type de bénéficiaire. Ainsi, comme l’indique la Cour dans son rapport relatif à l’exécution budgétaire 2021 du compte d’avances, une distinction peut être faite entre trois types de bénéficiaires indirects :
 
@@ -3386,7 +3253,6 @@ Source : Direction du Budget
 [^72]: 72 Etablissements publics fonciers. 73 Collectivités territoriales uniques. 74 Chambre Régionale des Métiers et de l’Artisanat. 75 Chambre de Commerce et d’Industrie Régionale.
 
 <!-- p. 142 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 142 -->
 
 #### 2. L’État assume le risque et le coût du recouvrement de l’impôt par le compte d’avances aux collectivités territoriales. a. L’État soutient la gestion de la trésorerie des collectivités territoriales en lissant le
 
@@ -3405,7 +3271,6 @@ Figure A-5 : Profil infra-annuel des recettes et dépenses post-réforme de la f
 2021) Source : Direction du Budget
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 143 -->
 
 ###### b. Le compte d’avances aux collectivités territoriales affiche un solde généralement
 
@@ -3418,7 +3283,6 @@ La quasi-totalité des titres émis au cours d’une année sont recouvrés sur 
 Depuis la réforme de la fiscalité directe locale et la suppression de la taxe professionnelle (TP) de 2010, le solde du compte d’avances était positif, sauf en 2013 en raison de la baisse nationale des recettes de CVAE. La CVAE, qui fait partie des ressources issues de la réforme de la taxe professionnelle, génère un solde structurellement positif : les recettes tendent à croître d’une année sur l’autre alors que les dépenses correspondent aux encaissements de l’année précédente. Cependant en 2020, le solde du compte d’avances aux collectivités territoriales est ressorti à -2,9 Md€, en très forte baisse par rapport à 2019. Cet écart s’explique par les effets de la crise sanitaire sur les recettes. La crise sanitaire a en effet provoqué une baisse des recettes transitant par le CAV de l’ordre de -3,0 Md€. Dans le détail, ces baisses concernent les recettes de la taxe intérieure de consommation sur les produits énergétiques (TICPE), en diminution de -0,8 Md€ par rapport à la prévision initiale. Ces moins-values s’expliquent principalement par la baisse des consommations de carburant en particulier lors du premier confinement. Par ailleurs, les recettes de la cotisation sur la valeur ajoutée des entreprises (CVAE) affichent une moins-value de -0,6 Md€, du fait de l’autolimitation des entreprises sur le paiement de leurs acomptes contemporains. Enfin, les recettes de cotisation foncière des entreprises (CFE) et de TFPB enregistrent une baisse de respectivement 1 Md€ et 0,5 Md€.
 
 <!-- p. 144 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 144 -->
 
 Le graphique ci-dessous présente l’évolution du solde du compte d’avances :
 
@@ -3429,7 +3293,6 @@ Source : Direction du Budget Note : Les résultats 2010 et 2020 sont atypiques e
 -du point de vue de la trésorerie, l’État ne rémunère pas les dépôts de trésorerie des collectivités territoriales sur le compte de l’État à la Banque de France, alors même que les collectivités territoriales ont une obligation de dépôt de leur trésorerie à la Banque de France. En contrepartie, l’État supporte le coût de trésorerie issu du décalage calendaire, « l’effet profil » entre les recouvrements et les versements infra-annuels de l’État aux collectivités territoriales. Par conséquent, les avances de trésorerie sont un effort porté par l’État au profit des collectivités territoriales ; - du point de vue du fonctionnement, les coûts pour l’État occasionnés par le recouvrement des impôts à destination des collectivités locales sont compensés sur la base d’un prélèvement complémentaire sur le contribuable au titre des frais d’assiette et de recouvrement et des frais de dégrèvements et de non-valeur. Ainsi, demeurent à la charge de l’État, les frais occasionnés par les dégrèvements courants et les admissions en non-valeur intrinsèques au recouvrement de tout impôt, de même que toute erreur dans le calcul de l’impôt imputable au redevable ou à l’administration, toute réduction gracieuse de l’impôt ou apurement de créance par voie d’admission en non-valeur lorsque cette dernière est jugée irrécouvrable.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 145 -->
 
 ### Annexe 2. Descriptifs des compensations d’exonérations et dotations de compensations d’exonérations.
 
@@ -3499,7 +3362,6 @@ Source : Direction du Budget
 [^594]: 594 du 27 mai 2009 Art 77 de la loi de finances pour 2010 Article 1395 H du CGI Bases exonérées en N X Taux 2009 Communes et
 
 <!-- p. 146 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 146 -->
 
 Modes d'évolution Références juridiques Modalités de calcul de la compensation Collectivités bénéficiaires
 
@@ -3526,7 +3388,6 @@ Figure A-9 : Description des compensations d’exonérations et des dotations de
 TP/CET) Source : Direction du Budget
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 147 -->
 
 Modes d'évolution Références juridiques Modalités de calcul de la compensation Collectivités bénéficiaires
 
@@ -3557,7 +3418,6 @@ Figure A-10 : Description des compensations d’exonérations et des dotations d
 Source : Direction du Budget
 
 <!-- p. 148 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 148 -->
 
 #### 2. Description des dégrèvements
 
@@ -3582,7 +3442,6 @@ Figure A-11 : Description des dégrèvements (TP/CET)
 Source : Direction du Budget
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 149 -->
 
 DEGREVEMENTS
 
@@ -3604,7 +3463,6 @@ Figure A-12 : Description des dégrèvements (TF)
 Source : Direction du Budget
 
 <!-- p. 150 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 150 -->
 
 ### Annexe 3. Délibérations facultatives de fiscalité locale adoptées par les collectivités locales et leurs groupements.
 
@@ -3613,7 +3471,6 @@ Le tableau suivant dresse la liste des délibérations relatives à la fiscalit�
 − de moduler l’assiette de leurs impôts directs locaux par l’instauration de dispositifs d’abattement, d’exonération, de suppression d’exonération, etc. − d’instituer de nouvelles taxes directes locales prévues par la loi, telles que la taxe d’habitation sur les logements vacants, la taxe d’enlèvement des ordures ménagères, etc. − et, spécifiquement pour les EPCI à fiscalité propre, d’instaurer un nouveau régime fiscal ou de percevoir certaines ressources en lieu et place de leurs communes membres. Les délibérations qui figurent dans ce tableau sont regroupées par type de taxe. Le catalogue des délibérations est disponible sur le site : https://www.collectivites-locales.gouv.fr/finances-locales/catalogue-des-deliberations
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 151 -->
 
 <!-- tableau id=p151-t100 pages=151-156 -->
 |  | Communes › DONNEES 2021 | Communes › DONNEES 2022 | EPCI › DONNEES 2021 | EPCI › DONNEES 2022 | Départements › DONNEES 2021 | Départements › DONNEES 2022 |
@@ -3847,15 +3704,12 @@ Le tableau suivant dresse la liste des délibérations relatives à la fiscalit�
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 156 -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 151 -->
 
 [^1]: 1 ZRR : zones de revitalisation rurale ; ZFU : zones franches urbaines.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 157 -->
 
 ### Annexe 4. Les dotations de l’État aux collectivités territoriales (périmètre : PLF pour 2023)
 
@@ -3902,7 +3756,6 @@ Le tableau suivant dresse la liste des délibérations relatives à la fiscalit�
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 158 -->
 
 <!-- tableau id=p158-t092 pages=158 -->
 | Compensation des pertes de bases de la taxe professionnnelle et de redevance des mines |
@@ -3965,7 +3818,6 @@ Le tableau suivant dresse la liste des délibérations relatives à la fiscalit�
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 159 -->
 
 <!-- tableau id=p159-t092 pages=159 -->
 | Dotation élu local |
@@ -4008,7 +3860,6 @@ Le tableau suivant dresse la liste des délibérations relatives à la fiscalit�
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 160 -->
 
 <!-- tableau id=p160-t092 pages=160 -->
 | Fonds de mobilisation départemental pour l’insertion (FMDI) |
@@ -4071,7 +3922,6 @@ Le tableau suivant dresse la liste des délibérations relatives à la fiscalit�
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 161 -->
 
 <!-- tableau id=p161-t092 pages=161 -->
 | Dotation globale de construction et d'équipement scolaire (DGCES) |
@@ -4134,7 +3984,6 @@ Le tableau suivant dresse la liste des délibérations relatives à la fiscalit�
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 162 -->
 
 <!-- tableau id=p162-t092 pages=162 -->
 | Dotation de compensation de la réforme de la taxe sur les logements vacants pour les communes et les établissements publics de coopération intercommunale |
@@ -4193,7 +4042,6 @@ Objet Compenser les pertes de recettes résultant de la suppression de la part d
 Principales évolutions proposées dans le PLF pour 2023 Aucune évolution proposée
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 163 -->
 
 <!-- tableau id=p163-t095 pages=163 -->
 | Fonds de compensation des nuisances aéroportuaires |
@@ -4236,7 +4084,6 @@ Principales évolutions proposées dans le PLF pour 2023 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 164 -->
 
 <!-- tableau id=p164-t092 pages=164 -->
 | PSR de l’État au titre de la compensation des pertes de recettes liées au relèvement du seuil d’assujettissement des entreprises au versement transport |
@@ -4295,7 +4142,6 @@ Principales évolutions proposées dans le PLF pour 2023 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 165 -->
 
 <!-- tableau id=p165-t092 pages=165 -->
 | PSR de compensation de la réduction de 50 % des valeurs locatives de TFPB et de CFE des locaux industriels | PSR de compensation de la réduction de 50 % des valeurs locatives de TFPB et de CFE des locaux industriels |
@@ -4338,7 +4184,6 @@ Principales évolutions proposées dans le PLF pour 2023 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 166 -->
 
 <!-- tableau id=p166-t092 pages=166 -->
 | Prélèvement sur les recettes de l’État au titre du soutien exceptionnel pour les communes et leurs groupements face à la croissance des prix de l’énergie et de la revalorisation du point d’indice de la fonction publique |
@@ -4384,7 +4229,6 @@ Principales évolutions proposées dans le PLF pour 2023 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 167 -->
 
 <!-- tableau id=p167-t092 pages=167 -->
 | Soutien exceptionnel de l'État au profit des régions d'outre-mer confrontées à des pertes de recettes d'octroi de mer et de taxe spéciale de consommation du fait de la crise sanitaire | Soutien exceptionnel de l'État au profit des régions d'outre-mer confrontées à des pertes de recettes d'octroi de mer et de taxe spéciale de consommation du fait de la crise sanitaire |
@@ -4447,7 +4291,6 @@ Principales évolutions proposées dans le PLF pour 2023 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 168 -->
 
 <!-- tableau id=p168-t092 pages=168 -->
 | Prélèvement exceptionnel sur les recettes de l'État au profit des collectivités territoriales et des groupements de communes qui procèdent à l'abandon ou à la renonciation définitive de loyers | Prélèvement exceptionnel sur les recettes de l'État au profit des collectivités territoriales et des groupements de communes qui procèdent à l'abandon ou à la renonciation définitive de loyers |
@@ -4470,7 +4313,6 @@ Principales évolutions proposées dans le PLF pour 2023 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 169 -->
 
 <!-- tableau id=p169-t145 pages=169 -->
 - **Titre** : 2. La mission « Relations avec les collectivités territoriales Programme 119 : Concours financiers aux collectivités territoriales et à leurs groupements
@@ -4498,7 +4340,6 @@ Principales évolutions proposées dans le PLF pour 2023 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 170 -->
 
 <!-- tableau id=p170-t092 pages=170 -->
 | Dotation titres sécurisés | Dotation titres sécurisés |
@@ -4542,7 +4383,6 @@ Principales évolutions proposées dans le PLF pour 2023 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 171 -->
 
 <!-- tableau id=p171-t092 pages=171 -->
 | Dotation biodiversité |
@@ -4565,7 +4405,6 @@ Principales évolutions proposées dans le PLF pour 2023 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 172 -->
 
 <!-- tableau id=p172-t092 pages=172 -->
 | Dotation politique de la ville (DPV) | Dotation politique de la ville (DPV) |
@@ -4631,7 +4470,6 @@ Principales évolutions proposées dans le PLF pour 2023 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 173 -->
 
 <!-- tableau id=p173-t092 pages=173 -->
 | Dotation de soutien à l'investissement des départements (DSID) | Dotation de soutien à l'investissement des départements (DSID) |
@@ -4697,7 +4535,6 @@ Principales évolutions proposées dans le PLF pour 2023 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 174 -->
 
 <!-- tableau id=p174-t092 pages=174 -->
 | Dotations de compensation de la réduction des taxes additionnelles de CFE et TFPB (EI) |
@@ -4762,7 +4599,6 @@ Principales évolutions proposées dans le PLF pour 2023 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 175 -->
 
 <!-- tableau id=p175-t117 pages=175 -->
 - **Titre** : Programme 122 : Concours spécifiques et administration
@@ -4821,7 +4657,6 @@ Principales évolutions proposées dans le PLF pour 2023 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 176 -->
 
 <!-- tableau id=p176-t095 pages=176 -->
 | Subventions pour travaux divers d'intérêt local (TDIL) |
@@ -4878,7 +4713,6 @@ Programme 122 "Concours spécifiques et administration " Date de création 2021 
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 177 -->
 
 ### Annexe 5. Les subventions des ministères versées aux collectivités locales (fiches par missions)
 
@@ -4908,7 +4742,6 @@ Le plan d’investissement dans les compétences (PIC) renforce l’effort de fo
 -1 727,8 M€ en AE et 1 684,0 M€ en CP pour le financement des pactes régionaux de 2022 et la réalisation des pactes des années précédentes ; - 35,8 M€ en AE et 35,9 M€ en CP pour le financement des CPER dont 14,2 M€ en AE et en CP pour la gestion prévisionnelle des effectifs (GPEC).
 
 <!-- p. 178 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 178 -->
 
 <!-- tableau id=p178-t143 pages=178 -->
 - **Titre** : 2. La mission « Outre-mer » Exécution 2021 : 678,7 M€ en AE et 476,9 M€ en CP destinés aux collectivités territoriales.
@@ -4930,7 +4763,6 @@ Les crédits de la mission « Outre-mer » versés aux collectivités sont quasi
 Les crédits du programme 123 sont mobilisés à travers sept actions contenant divers dispositifs d’intervention au profit des collectivités ultramarines. Sur l’action n° 01 « Logement », 14,95 M€ en AE et 16 M€ en CP ont été versés en 2021 aux collectivités territoriales. Il s’agit principalement de crédits destinés à financer des opérations de résorption de l’habitat insalubre (RHI), ainsi que des opérations d’aménagement foncier afin de viabiliser des terrains susceptibles d’accueillir des logements sociaux. Ces opérations sont réalisées sous maîtrise d’ouvrage des communes. Sur l’action n° 02 « Aménagement du territoire », 143,35 M€ en AE et 98,21 M€ en CP ont été versés en 2021 aux collectivités territoriales. L’essentiel de ces crédits a été mobilisé pour le financement des contrats de convergence et de transformation (CCT), et des contrats de développement en Nouvelle-Calédonie et Polynésie française, à raison de 125,17 M€ en AE et 84,11 M€ en CP. Le solde (18,18 M€ en AE et 14,09 M€ en CP) correspond à des interventions au profit des collectivités territoriales pour des dispositifs non contractualisés, notamment le fonds mahorais de développement économique, social et culturel ou le plan séisme Antilles. 3,3 M€ d’AE et 3,28 M€ de CP ont été versés en 2021 aux collectivités au titre des dispositifs de l’action n° 03 « Continuité territoriale » dont 2,88 M€ en AE et CP au bénéfice de la desserte aérienne des îles Wallis-et-Futuna. Sur l’action n° 04 « Sanitaire, social, culture, jeunesse et sports », 5,88 M€ en AE et 6,26 M€ en CP ont été versés en 2021, dont 4 M€ en AE=CP à la Polynésie française, au titre de l’engagement de l’État en faveur du soutien du Régime de Solidarité de la Polynésie française (RSPF). L’action n° 06 « Collectivités territoriales » regroupe plusieurs dotations versées aux collectivités locales d’outre-mer, qui ont perçu à ce titre, en 2021, 349,88 M€ d’AE et 277,14 M€ de CP. Sur l’exercice 2021, les dotations territorialisées connaissent une progression significative en AE et en CP par rapport à la LFI, essentiellement du fait des mesures de soutien apportées par l’État en faveur d’une part, de la collectivité territoriale de Guyane, et d’autre part, de la collectivité de Nouvelle-Calédonie. L’action n° 08 « fonds exceptionnel d’investissement » (FEI) contribue au financement de projets structurants d’investissement portés par les collectivités territoriales.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 179 -->
 
 Le FEI permet de moderniser les équipements structurants des collectivités d’outre-mer en matière d’environnement et d’autonomie énergétique. Il permet aussi de financer des équipements de proximité, dans les domaines scolaire, sanitaire et culturel notamment. De plus, ces crédits contribuent à l’effort significatif que la mission outre-mer réalisera en faveur des constructions scolaires du premier degré à Mayotte et des constructions scolaires à Saint-Martin. En 2021, les opérations en matière de développement économique et de FEI scolaire (Mayotte) ont été priorisées. En 2021, 90,1 M€ d’AE et 48,48 M€ de CP ont été versés aux collectivités territoriales au titre du FEI. Les crédits destinés à la bonification par l’État des prêts servis par l’Agence française de développement (AFD) à l’outre-mer au bénéfice des collectivités territoriales sont inscrits sur l’action n° 09 « Appui à l’accès aux financements bancaires » conformément à la décision du conseil interministériel de l’Outre-mer. En 2021, 69,3 M€ d’AE et 25,56 M€ de CP ont été versés aux collectivités territoriales. L’exécution 2021 comprend les bonifications au profit des collectivités territoriales à hauteur de 34,7 M€ en AE et 19,9 M€ en CP ; l’accompagnement par l’AFD des collectivités territoriales ayant signées, avec le ministère des outre-mer un contrat de redressement outre-mer (COROM) à hauteur de 4,5 M€ en AE et 1,1 M€ en CP et enfin la création d’un fonds outre-mer grâce aux crédits ouverts par le plan de relance à hauteur de 30,1 M€ en AE et de 4,5 M€ en CP.
 
@@ -4939,7 +4771,6 @@ Le FEI permet de moderniser les équipements structurants des collectivités d�
 L’action 2 « Aide à l’insertion et à la qualification professionnelle » du P138 est la seule concernée par des versements aux collectivités territoriales à hauteur de 1,92 M€ en AE et 1,91 M € en CP au titre de l’exercice 2021 sur les dispositifs d’insertion pilotés localement.
 
 <!-- p. 180 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 180 -->
 
 <!-- tableau id=p180-t149 pages=180 -->
 - **Titre** : 3. La mission « Economie » Exécution 2021 : 12 M€ en AE et 447,7 M€ en CP destinés aux collectivités territoriales.
@@ -4970,7 +4801,6 @@ L’exécution 2021 porte sur les crédits dédiés aux actions régionales hors
 Le recensement de la population donne lieu chaque année à des dépenses d’intervention à destination des communes. Il s’agit de la « dotation forfaitaire de recensement » (DFR) versée aux communes concernées par le recensement. Elle est régie par un décret en Conseil d’État et est établie en tenant compte du volume de la collecte de chaque commune. Les collectivités locales, qui sont les employeurs des agents recenseurs, fixent librement leur rémunération. Le calcul de la dotation forfaitaire est fondé sur des critères simples et objectifs, garantissant l’égalité de traitement des communes dans sa répartition, qui tiennent compte de la population, du nombre de logements, du mode de collecte (exhaustive ou par sondage) et du taux national de réponse par internet. Cette dépense s’est élevée à 109 096 € en AE et en CP en 2021. En raison de la crise sanitaire, les conditions n’étant pas réunies pour réaliser une collecte de qualité, l’enquête sur le terrain initialement prévue en 2021 a été décalée en 2022, avec toutefois une exception pour Mayotte qui intégrait pour la première fois le dispositif des enquêtes annuelles en application de la loi Egalité réelle outre-mer de 2017. 23 243 781 € en AE et en CP sont prévus en LFI 2022 pour le versement de la DFR dont 2,6 M€ pour le recensement de la Polynésie Française.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 181 -->
 
 ###### c. Programme 343 « Plan ‘France Très haut débit’»
 
@@ -4981,7 +4811,6 @@ Le processus d’attribution des financements de l’État s’effectue en deux 
 -un accord préalable de principe de la Première ministre, permet à la collectivité d’obtenir, avant de lancer la procédure de sélection de son partenaire privé, une indication du niveau de financement de l’État et les conditions de l’attribution de celui-ci, établies à partir d’un projet prévisionnel ; - une décision de financement qui se traduit par la signature d’une convention entre la CDC, en charge des paiements sur le programme, et la collectivité. À ce jour, la quasi-totalité des crédits du programme 343 ont été engagés et les décaissements ont débuté. L’exécution s’élève en 2021 à 435,5 M€ en CP. 600 M€ en CP sont prévus pour la mise en œuvre du RIP en LFI 2022.
 
 <!-- p. 182 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 182 -->
 
 <!-- tableau id=p182-t143 pages=182 -->
 - **Titre** : 4. La mission « Cohésion des territoires » Exécution 2021 : 448 M€ en AE et 429 M€ en CP destinés aux collectivités territoriales.
@@ -5010,7 +4839,6 @@ Le programme 112 est placé sous la responsabilité du directeur général des c
 -les actions initiées dans le cadre des contrats de plan État-régions et interrégionaux 2021-2027, des contrats de convergence et de transformation et des pactes territoriaux spécifiques ; - le financement des restes à payer concernant les contrats de ruralité dont le programme avait fait l’objet d’une dotation exceptionnelle en LFI 2017. Ces crédits sont également employés pour le soutien financier au fonctionnement des maisons France Services ainsi que pour le déploiement de l’Agenda rural à travers le soutien au programme « Petites villes de demain ».
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 183 -->
 
 ###### b. Programme 135 « Urbanisme, territoires et amélioration de l’habitat »
 
@@ -5027,7 +4855,6 @@ Le ministère de l’Intérieur a été chargé de la gestion de ce programme co
 -Eau - Agriculture en Bretagne ; - Programme exceptionnel d’investissements en faveur de la Corse et Plan de transformation et d’investissement pour la Corse ; - Volet territorialisé du plan national d’actions chlordécone ; - Plan Littoral 21 ; - Fonds interministériel pour la transformation de la Guyane ;
 
 <!-- p. 184 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 184 -->
 
 -Reconquête de la qualité des cours d’eau en Pays de la Loire ; - Service d’incendie et de secours de Wallis-et-Futuna. En 2021, 32,3 M€ en AE et 44,4 M€ en CP ont été versés aux collectivités territoriales dans le cadre de ces projets, principalement au titre du programme exceptionnel d’investissement (PEI) en faveur de la Corse et du fonds interministériel pour la transformation de la Guyane.
 
@@ -5036,7 +4863,6 @@ Le ministère de l’Intérieur a été chargé de la gestion de ce programme co
 vulnérables » En 2021, 94.5 M€ en AE et en CP ont été versés aux collectivités territoriales dans le cadre du programme 177. La politique d’hébergement et d’accès au logement des personnes sans abri ou mal logées, soutenue par le programme 177 a pour finalité de permettre l’accès au logement tout en garantissant une réponse aux situations d’urgence qui soit la plus adaptée aux besoins. Cette politique s’inscrit dans un contexte où la demande de mise à l’abri exprimée demeure très élevée en raison des crises sanitaire et économique et l’intensité des flux migratoires observés en France ces dernières années. Le Gouvernement affiche l’ambition de sortir de l’urgence et de la réponse purement quantitative en faisant du « logement d’abord » et de l’accompagnement des personnes vers un logement stable et décent les axes directeurs de sa politique à destination des personnes sans abri ou mal logées. Les crédits 2021 concernent entre autres le financement de centres d’hébergement et de réinsertion sociale, de nuitées hôtelières, de centres d’hébergement d’urgence, de l’allocation de logement temporaire (ALT1), de logement adaptés et d’accueils de jour.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 185 -->
 
 <!-- tableau id=p185-t143 pages=185 -->
 - **Titre** : 5. La mission « Écologie, développement et mobilité durables » Exécution 2021 : 572 M€ en AE et 350 M€ en CP destinés aux collectivités territoriales.
@@ -5060,7 +4886,6 @@ Les programmes ci-après concentrent les crédits de la mission « Écologie, d�
 Le programme 113 a pour objectif de soutenir les politiques appréhendant de façon transversale l’ensemble des questions liées à la préservation et à la valorisation des paysages, des espaces naturels terrestres et marins et la biodiversité avec comme finalité un aménagement concerté et la protection des espaces, des sites et des paysages dans le cadre d’un développement équilibré et durable des territoires. En 2021, 27,5 M€ ont été dédiés aux collectivités au sein de ce programme. Les crédits sont destinés, d’une part, à financer des opérations en matière de protection et de gestion des sites et des paysages (et, d’autre part, des actions de gestion des milieux et de la biodiversité. Ces dernières intègrent notamment les enveloppes destinées au fonctionnement et à l’investissement des parcs naturels régionaux, la gestion des réserves naturelles nationales et le fonctionnement des conservatoires d’espaces naturels. Ces crédits concernent également les crédits consacrés à l’exécution des directives européennes « habitats-faune-flore » et « oiseaux », au travers des aides allouées aux sites Natura 2000 existants. En LFI 2022, les montants ouverts sous forme de transferts aux collectivités territoriales représentent 31,33 M€ en AE et 32,18 M€ en CP.
 
 <!-- p. 186 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 186 -->
 
 ###### b. Programme 181 « Prévention des risques »
 
@@ -5069,7 +4894,6 @@ Jusqu’en 2020, les principaux transferts versés par le programme 181 aux coll
 c. Programme 205 « Affaires maritimes » 4,1 M€ en CP destinés à être transférés aux collectivités territoriales ont été versés pour 2021. Ce montant s’élève à 4,5M€ pour le PLF 2022.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 187 -->
 
 <!-- tableau id=p187-t158 pages=187 -->
 - **Titre** : 6. La mission « Financement des aides aux collectivités pour l’électrification rurale » Exécution 2021 : 344 M€ en AE et en CP destinés aux collectivités.
@@ -5093,12 +4917,10 @@ Le programme « Electrification rurale » concentre les crédits de la mission �
 production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées » L’objectif premier de ce programme est le cofinancement d’unités de production décentralisées d’électricité notamment dans les départements et régions d’outre-mer. Ce programme permet de favoriser la production d’électricité via les énergies renouvelables, en évitant des extensions trop coûteuses du réseau de distribution.
 
 <!-- p. 188 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 188 -->
 
 Il offre la possibilité d’encourager diverses autres actions dont l’opportunité fait l’objet d’un examen au cas par cas : installation de production d’électricité à partir d’énergies renouvelables au bénéfice de sites isolés hors outre-mer ; actions de maîtrise de l’énergie permettant de différer, voire d’éviter, une solution classique d’extension ou de renforcement des réseaux. L’ensemble des crédits du programme 794 est transféré aux collectivités locales. En 2021, le programme a versé 2,5 M€ en CP aux collectivités territoriales. Au titre du PLF 2023, le montant prévisionnel des crédits est de 4,5 M€ en AE et en CP, en baisse de -2 M€ par rapport à la LFI 2022, symétriquement à la hausse des crédits de +2 M€ observée sur le programme 793.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 189 -->
 
 #### 7. La mission « Solidarité, insertion et égalité des chances »
 
@@ -5125,7 +4947,6 @@ Le programme 304 « Inclusion sociale et protection des personnes » est le supp
 -La prime d’activité et d’autres dispositifs concourant à la lutte contre la pauvreté ; - Des actions de la stratégie interministérielle de lutte contre la pauvreté ; - Les expérimentations œuvrant pour des pratiques innovantes ; - Les crédits d’aide alimentaire ; - Les actions relatives à la qualification en travail social ; - La protection juridique des majeurs ; - La protection et l’accompagnement des enfants, des jeunes et des familles vulnérables ; - L’aide à la vie familiale et sociale des anciens migrants dans leur pays d’origine (AVFS). La loi de finances pour 2022 prévoit de verser 457,7 M€ en CP aux départements, au titre notamment de la contractualisation avec les départements dans le cadre de la stratégie de lutte contre la pauvreté, de la stratégie de protection de l’enfance et de la contribution au titre des mineurs non accompagnés.
 
 <!-- p. 190 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 190 -->
 
 #### 8. La mission « Culture » Exécution 2021 : 267,5 M€ en AE et 262,9 M€ en CP destinés aux collectivités territoriales.
 
@@ -5154,7 +4975,6 @@ Diverses subventions sont versées par l’État aux collectivités territoriale
 -contribuer au financement des travaux d’entretien, de rénovation et de restauration des monuments historiques, musées et centres d’archives départementales et communales ; - contribuer à l’enrichissement des collections publiques, participer à la restauration des œuvres et aux opérations de récolement, soutenir les expositions et les politiques des publics au sein des musées ;
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 191 -->
 
 -participer dans le domaine archéologique à la diffusion scientifique, au fonctionnement des centres d’étude et de conservation (CCE), aux chantiers des collections, aux opérations de diagnostics d’archéologie préventive et aux fouilles programmées. En 2021, 153,8 M€ d’AE et 143,2 M€ de CP ont été versés aux collectivités territoriales à partir de ce programme. En LFI pour 2022, 161,1 M€ d’AE et 158,8 M€ de CP ont été ouverts à ce titre.
 
@@ -5163,7 +4983,6 @@ Diverses subventions sont versées par l’État aux collectivités territoriale
 L’État verse des subventions aux écoles supérieures d’art et aux établissements d’enseignement spécialisés des collectivités territoriales placés sous le contrôle pédagogique du ministère de la Culture, ainsi que des subventions destinées au soutien des actions de formation et d’insertion professionnelle et de la politique culturelle territoriale. En 2021, 61,2 M€ en AE et 63,4 M€ de CP ont été versés aux collectivités territoriales à partir du programme 361. En LFI pour 2022, 78,8 M€ d’AE et 77,1 M€ en CP ont été ouverts à ce titre sur ce programme.
 
 <!-- p. 192 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 192 -->
 
 <!-- tableau id=p192-t144 pages=192 -->
 - **Titre** : 9. La mission « Enseignement scolaire » Exécution 2021 : 163 M€ en AE et en CP destinés aux collectivités territoriales.
@@ -5191,7 +5010,6 @@ a. Programme 139 « Enseignement privé du premier et du second degrés » Dans 
 Les crédits relevant du programme 140 versés aux collectivités sont principalement constitués des crédits relevant du droit d’accueil des élèves des écoles maternelles et élémentaires pendant le temps scolaire en application de l’article 9 de la loi n° 2008-790 du 20 août 2008 instituant un droit d’accueil pour les élèves des écoles maternelles et élémentaires pendant le temps scolaire. Il est à noter que ces crédits ne sont pas budgétés car exécutés suite à des fongibilités asymétriques.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 193 -->
 
 En 2021, 6,8 M€ en AE et CP ont été versés aux collectivités territoriales se répartissant entre :
 
@@ -5212,7 +5030,6 @@ Les crédits relevant du programme 230 versés aux collectivités demeurent prin
 -50 € par élève ; - 40 € de majoration par élève pour les communes des départements d’outre-mer et pour les communes éligibles à la dotation de solidarité urbaine et de cohésion sociale « cible » ou à la dotation de solidarité rurale « cible ». Il est à noter que le FSDAP sera mis progressivement en extinction à compter de la rentrée scolaire 2023. Les aides forfaitaires ci-dessus seront divisées par deux la première année. L’Agence de services et de paiement (ASP) est chargée d’assurer les versements aux communes pour le compte de l’État. En 2021, 43,5 M€ ont été versés au titre du FSDAP aux collectivités territoriales à partir de ce programme. En PLF 2023, il est prévu d’ouvrir 41,6 M€ d’AE et de CP à ce titre. À compter de la LFI 2021, dans le cadre de la mise en place de la scolarisation à 3 ans, des crédits sont ouverts sur le programme 230, afin que l’État puisse attribuer des ressources aux communes dont les dépenses obligatoires pour les écoles préélémentaires et élémentaires ont augmenté depuis la mise en place de l’instruction obligatoire.
 
 <!-- p. 194 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 194 -->
 
 En 2021, le programme a versé 14,7 M€ à ce titre.
 
@@ -5223,7 +5040,6 @@ Les crédits versés aux collectivités territoriales par le programme 143 « En
 -Les postes d’assistants d’éducation au sein des établissements, afin d’assurer l’encadrement et la sécurité des élèves (37,5 M€) ; - Le recrutement d’auxiliaires de vie scolaire, pour garantir l’inclusion scolaire des élèves en situation de handicap (29,3 M€) ; - Les missions spécifiques de l’enseignement agricole relatives notamment à l’insertion, l’adaptation pédagogique et le développement rural (1,3 M€) ; - D’autres dépenses telles les visites médicales des élèves en stage, les frais de déplacement des personnels enseignants, ainsi que les charges de pensions pour les agents titulaires sur budget des Centres de formation d’apprentis et des Centres de formation professionnelle et de promotion agricoles (2,3 M€). Ces crédits sont principalement délégués aux établissements publics locaux d’enseignement et de formation professionnelle agricole (EPLEFPA) par les directions (régionales) de l’alimentation, de l’agriculture et de la forêt (DRAAF/DAAF).
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 195 -->
 
 <!-- tableau id=p195-t153 pages=195 -->
 - **Titre** : 10. La mission « Sécurités » Exécution 2021 : 122,6 M€ en AE et 124,8 M€ en CP destinés aux collectivités territoriales.
@@ -5257,7 +5073,6 @@ En 2021, le programme a versé 93,9M€ en AE et 96,1M€ en CP aux collectivit�
 Le programme 161 « Sécurité civile » porte, au sein de la mission « Sécurités », l’ensemble des politiques du ministère de l’Intérieur consacrées à la protection des populations et à la gestion de crises. Il concourt à la politique interministérielle de sécurité civile dans les conditions fixées par la loi du 13 août 2004 relative à la modernisation de la sécurité civile qui prévoit que « l’État est garant de la cohérence de la sécurité civile au plan national ; il en définit la doctrine et coordonne ses moyens ». Il est mis en œuvre par la direction générale de la sécurité civile et de la gestion des crises (DGSCGC). À cette fin, la DGSCGC coordonne les actions interservices ou interministérielles et définit la doctrine nationale en matière de sécurité civile. Elle organise, prépare et met en œuvre les moyens nationaux d’intervention de la sécurité civile, notamment en situation de crise. Elle conduit la politique internationale française de sécurité civile. Elle est pleinement engagée dans la lutte contre le terrorisme. Transferts du programme 161 aux collectivités en 2021 :
 
 <!-- p. 196 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 196 -->
 
 -93 608 071 € en AE et en CP ont été consacrés à la participation de l’État au budget spécial de la Ville de Paris – Brigade de sapeurs-pompiers ; - 326 204 € € en AE et en CP pour la protection civile de la Ville de Paris. Les dépenses de fonctionnement du service interdépartemental de la protection civile de la préfecture de police sont remboursées par l’État sur la base de 40 % de la charge nette du service. - 2 136 296 € en CP versés à la Nouvelle-Calédonie dans le cadre de la poursuite du financement du plan triennal de développement de la Sécurité Civile en Nouvelle Calédonie. Les montants des subventions prévus dans le PLF 2023 s’élèvent à :
 
@@ -5270,7 +5085,6 @@ En 2021, 28 M€ d’AE et de CP ont été versés aux collectivités territoria
 d. Programme 207 « Sécurité et éducation routière » En 2021, les collectivités ont reçu 0,7 M€ d’AE et 0,72 M€ en CP au titre du programme 207. Le programme 207 « Sécurité et éducation routières » vise à lutter contre l’insécurité routière afin de réduire le nombre de personnes tuées et blessées sur les routes de France. Il retrace les actions et les moyens mis en œuvre par le ministère de l’Intérieur en matière de sécurité routière (observation et analyse des causes de l’insécurité routière, communication, actions locales et éducation routière). Le programme 207 est un outil privilégié à la disposition des pouvoirs publics pour mener à bien une politique de pédagogie à destination de tous les usagers de la route. En matière de sécurité routière, l’action locale est portée dans chaque département par le préfet, dans le cadre d’un plan départemental d’actions de sécurité routière (PDASR). Certaines de ces actions sont menées en partenariat avec des collectivités territoriales. Les crédits concernés relèvent alors du titre 6. En 2022, le PLF ne prévoit aucune variation du montant des crédits destinés à financer les PDASR. Dès lors, le montant des AE et CP prévus dans le PLF 2022 se stabilise au montant des AE et CP prévus dans la LFI 2021, c’est-à-dire 650 000 € en AE et CP.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 197 -->
 
 <!-- tableau id=p197-t158 pages=197 -->
 - **Titre** : 11. La mission « Agriculture, alimentation, forêt et affaires rurales » Exécution 2021 : 10,2 M€ en AE et 8,3 M€ en CP destinés aux collectivités territoriales.
@@ -5294,7 +5108,6 @@ forêt, de la pêche et de l’aquaculture » En 2021, sur les 10,2 M€ d’AE 
 Comme évoqué plus haut, le montant des subventions aux collectivités territoriales du programme 149 est majoré, par rapport aux données comptables disponibles, par la prise en compte de la contribution de l’État à l’ONF au titre de la mise en œuvre du régime forestier des collectivités territoriales. Conformément à l’article L. 121-3 du code forestier, elle correspond à la différence entre le coût pour l’établissement (frais de personnel notamment) de la mise en œuvre du régime forestier dans les forêts communales et les frais de garderie versés par les communes forestières, composés d’une contribution proportionnelle à l’ensemble des produits forestiers hors taxe de l’année précédente et d’une contribution forfaitaire de 2 € par hectare.
 
 <!-- p. 198 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 198 -->
 
 ###### b. Autres programmes
 
@@ -5303,14 +5116,12 @@ En PLF pour 2022, sur les 45 M€ en AE et 45,9 M€ en CP prévus sur la missio
 -0,4 M€ d’AE et de CP à partir du programme 215 « conduite et pilotage des politiques agricoles » - 0,5 M€ d’AE et de CP à partir du programme 206 « Sécurité et qualité sanitaire de l’alimentation ».
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 199 -->
 
 \12. Les autres missions Exécution 2021 : 227 M€ en CP destinés aux collectivités territoriales. D’autres missions accordent, de manière plus limitée, des crédits aux collectivités territoriales. Celles, parmi elles, qui versent les subventions les plus importantes sont décrites ci-après.
 
 a. Mission « Sport, jeunesse et vie associative » Exécution 2021 : 234,5 M€ en AE et 113,2 M€ en CP destinés aux collectivités territoriales. Le programme 163 « Jeunesse et vie associative » apporte un soutien aux politiques locales de jeunesse et à celles qui accompagnent l’éducation populaire en lien avec tous les échelons des collectivités territoriales. Une part des subventions versée par le programme (0,5 M€ en 2021) est transférée aux collectivités locales au titre des partenariats locaux. En PLF 2023, 0,8 M€ en CP sont prévus pour la part aux collectivités territoriales dans les politiques partenariales locales. Le programme 219 « Sport » accompagne les collectivités territoriales et soutient les politiques locales dans la mise en œuvre des ambitions publiques sportives orientées autour de quatre pôles : le haut niveau, la promotion des pratiques sportives pour tous, l’intégrité dans le secteur du sport et l’accroissement de la filière sportive française. Depuis 2021, la nouvelle Agence nationale du sport est responsable des subventions attribuées. À ce stade, il est prévu des soutiens aux équipements nationaux structurants, aux projets innovants ainsi que des subventions à destination des QPV et ZRR. Ce sont 68,2 M€ de CP qui sont prévus au PLF 2023, principalement consacrés à la rémunération des employés des CREPS. Le programme 350 « Jeux olympiques et paralympiques 2024 » soutient la Société pour la livraison des Jeux olympiques (SOLIDEO), établissement public en charge de la réalisation des opérations d’aménagement et de la livraison des ouvrages olympiques (village olympique, village des médias, centre aquatique olympique…). 2021 a été pour la SOLIDEO l’année de l’accentuation de la phase de travaux, dont les coûts représentent désormais la très grande majorité des dépenses, après une phase de conception marquée par des acquisitions foncières en croissance jusqu’en 2020. L’année 2021 a également été marquée par la montée en charge des subventions versées aux autres maîtres d’ouvrage dans le cadre des conventions d’objectifs signées par la SOLIDEO et PARIS 2024. Paris, Marseille, Bourget et Saint-Denis sont quelques collectivités territoriales subventionnées au titre de 2021. En PLF 2023, 64,3 M€ en CP sont consacrés aux transferts aux collectivités. En PLF 2023, 84,2 M€ en AE et 133,3 M€ en CP sont destinés aux collectivités territoriales.
 
 <!-- p. 200 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 200 -->
 
 ###### b. Mission « Administration générale et territoriale de l’État » Exécution 2021 : 57,1 M€ en AE et 57,4 M€ en CP destinés aux collectivités territoriales. Programme 216 – Conduite et pilotage des politiques de l’intérieur
 
@@ -5335,7 +5146,6 @@ c. Mission « Aide publique au développement » Exécution 2021 : 2,3 M€ en A
 d. Mission « Immigration, asile et intégration » Exécution 2021 : 12,5 M€ en AE et 13,3 M€ en CP destinés aux collectivités territoriales. La mission « Immigration, asile et intégration » est composée des programmes 303 « Immigration et asile » et 104 « Intégration et accès à la nationalité française » et se structure autour de trois grands axes d’action que sont : la maîtrise des flux migratoires, l’intégration des étrangers en situation régulière et la garantie du droit d’asile. Pour le programme 303, les transferts aux collectivités territoriales s’élèvent à 5 M€ en AE et 5,8 M€ en CP. Ils concernent des dépenses liées à l’hébergement des demandeurs d’asile (3,6 M€ en AE et 4,4 M€ en CP), liées à des dispositifs sanitaires dans les Hauts-de-France (0,4 M€ en AE et CP) et à l’assistance sanitaire des retenus en centres de rétention administratifs (CRA) (1 M€ en AE et CP). Pour l’hébergement des demandeurs d’asile, il s’agit par exemple de subventions à destination de CCAS dans les Pays-de-la Loire et le Grand-Est. Pour le programme 104, les transferts aux collectivités territoriales s’élèvent à 7,5 M€ en AE et CP. Ils concernent d’une part des actions d’intégration pour les étrangers en situation régulière (6,4 M€ en AE et 6,5 M€ en CP), dont :
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 201 -->
 
 -Des crédits dédiés aux réfugiés (2,3 M€ en AE et CP) ; - Des crédits76 versés aux EPLE, notamment pour OEPRE (action 12 du programme : 4,1 M€ en AE et CP). Une part des crédits transférés aux collectivités est consacrée au financement d’associations soutenues par ces collectivités. L’hébergement des réfugiés représente d’autre part 1,1 M€ en AE et CP. Il s’agit de subventions à destination d’établissements scolaires, de communes et de CCAS. LFI 2022 (données actualisées) : 20,4 M€ en AE et 21,2 M€ en CP destinés aux collectivités territoriales. PLF 2023 : 20,4 M€ en AE et 21,2 M€ en CP destinés aux collectivités territoriales. En prévision 2022, l’action 12 du P104 est revue à la hausse afin de traduire les orientations ministérielles demandant aux préfets d’accentuer la dynamique des territoires d’intégration (12 M€ en AE et CP). Ce chiffrage intègre les crédits prévisionnels consacrés au dispositif "OEPRE" mis en place par les établissements scolaires (EPLE) et tient compte de changement de périmètre de l’action 12 qui intègre les actions d’intégration des réfugiés et notamment les Contrats territoriaux d’accueil et d’intégration (CTAI), auparavant positionnés sur l’action 15. Les crédits sont prévus à titre indicatif pour des montants identiques en LFI 2022 (actualisé) et en PLF 2023. La part des transferts à destination des collectivités territoriales, relativement modeste sur les programmes 303 et 104, est difficile à appréhender en prévision. Il s’agit avant tout de crédits d’intervention dont une partie peut tout aussi bénéficier au secteur associatif (ou au secteur privé) selon les choix opérés par les gestionnaires en charge de la mise en œuvre de la politique publique.
 
@@ -5348,7 +5158,6 @@ g. Mission « Anciens combattants, mémoire et liens avec la nation » Exécutio
 [^76]: 76 Montant sous-évalué car parfois imputé à tort sur le compte PCE réservé aux associations.
 
 <!-- p. 202 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 202 -->
 
 Ainsi, les montants du programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » recouvrent les subventions versées au titre du tourisme de mémoire, composé de dossiers au titre desquels l’État s’est engagé auprès de collectivités territoriales pour la création et surtout la rénovation d’équipements mémoriels.
 
@@ -5379,7 +5188,6 @@ constructions universitaires dont elles assurent la maitrise d’ouvrage.
 -0.019 M€ en AE et 0,017 M€ en CP ont été versés à la communauté d’agglomération du centre de la Martinique par la direction régionale académique à la recherche et à l’innovation (DRARI) pour le projet CREANOVE, dispositif de soutien à l’entreprise innovante.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 203 -->
 
 ###### j. Mission « Justice » Exécution 2021 : 47 561 € en AE et 236 531 € en CP destinés aux collectivités territoriales.
 

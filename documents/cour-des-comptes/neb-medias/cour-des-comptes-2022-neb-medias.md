@@ -78,7 +78,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - B - Les dépenses fiscales en faveur du cinéma et de l’audiovisuel — p. 48
@@ -147,7 +146,6 @@ Aux 625,9 M€ de crédits budgétaires consommés en 2022, s’ajoutent 14 dép
 Par ailleurs, sur les 130 M€ de crédits de paiement 2022 du plan de relance, 81,6 M€ ont été consommés en 2022, auxquels s’ajoutent 76,9 M€ consommés en 2022 dans le cadre du plan d’investissement France 2030.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ##### Mission Médias, livre et industries culturelles
 
@@ -191,7 +189,6 @@ La mission est constituée de deux programmes :
 Les CP 2022 du programme Presse et médias, augmentent de 63,4 M€ par rapport à 2021 (+22%), et ceux du programme Livre et industries culturelles de 7,5 M€ (+2,4 %).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ### I - La programmation initiale
 
@@ -214,7 +211,6 @@ Les dépenses du programme 334 sont quant à elles largement conditionnées par 
 [^1]: 1 Rapport public annuel 2018, Tome II, Les aides à la presse écrite : des choix nécessaires ; Rapport transmis aux commissions compétentes de l’Assemblée nationale et du Sénat sur les comptes et la gestion de l’Agence France Presse, NEB 2017 et 2018.
 
 <!-- p. 13 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 13 -->
 
 ###### 1 - Les hypothèses du programme 180 – Presse et médias
 
@@ -235,7 +231,6 @@ Enfin, un rebasage à hauteur de 1,1 M€ a été arbitré en faveur du fonds de
 [^2]: 2 Dans le cadre de ce protocole, il a été convenu avec les coopérateurs de Presstalis que l’aide à la distribution de la PQN serait portée de 18 à 27 M€ jusqu’en 2021 (puis prolongée en 2022), par redéploiement de crédits issus du FSDP habituellement consommés par les éditeurs membres des coopératives actionnaires de Presstalis, en contrepartie de l’engagement de ces éditeurs à ne pas bénéficier du fonds pendant cette même période.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### 2 - Les hypothèses du programme 334 – Livre et industries culturelles
 
@@ -262,7 +257,6 @@ L’écart entre les engagements et les paiements résulte principalement des mo
 [^3]: 3 Taxe sur les spectacles de variété, plafonnée à 50 M€, pour un produit prévisionnel de 15 M€ en 2022 selon le tome 1 de l’Evaluation des voies et moyens 2022 annexé au PLF 2022 (32,8 M€ réalisé).
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 #### D - La soutenabilité de la programmation vue par le CBCM
 
@@ -295,7 +289,6 @@ Pour le programme 180 – Presse et médias, les reports sur 20224 (14,4 M€ en
 [^4]: 4 Arrêté du 22 février 2022 portant report de crédits – JO du 26 février 2022.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Par ailleurs, plusieurs enveloppes non consommées sur l’exercice 2021 ont été reportées sur 2022 :
 
@@ -314,7 +307,6 @@ La réserve de précaution du programme 334 - Livre et industries culturelles re
 [^5]: 5 Dispositif « Renforcement de l'aide à la modernisation des diffuseurs de presse », relevant de la « Filière presse » du programme 363 « Compétitivité » de la mission Relance. 6 Arrêté du 22 février 2022 portant report de crédits – JO du 26 février 2022 et arrêté du 23 février 2022 portant report de crédits – JO du 1er mars 2022 7 Fonds de concours n°1-2-00434 « contributions diverses aux travaux de restauration des immeubles et objets mobiliers classés ou inscrits au titre des monuments historiques ».
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 Après avoir été partiellement annulés dans un premier temps par le décret n°2022-512 du 7 avril 2022 portant ouverture et annulation de crédits à titre d’avance, puis rétablis par la loi n°2022-1157 du 16 août 2022 de finances rectificatives, les crédits de la réserve de précaution ont été entièrement dégelés en fin de gestion.
 
@@ -333,7 +325,6 @@ Par ailleurs, 1,8 M€ en AE et 1,9 M€ en CP ont été annulés sur le program
 [^8]: 8 Décret n°2022-512 du 7 avril 2022 portant ouverture et annulation de crédits à titre d’avance. 9 Loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022. 10 Décret n°2022-935 du 27 juin 2022 portant virement crédits ; décret n°2022-1260 du 27 septembre 2022 portant virement crédits ; loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022. 11 Décret n°2022-1260 du 27 septembre 2022 portant virement crédits.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Ces annulations de crédits ont permis de financer des besoins apparus en gestion sur le programme 334 (cf. point 1.2.4.2. infra), ainsi que sur d’autres programmes de la mission Culture. Ainsi, 5,15 M€ en AE et CP ont contribué au financement, sur les programmes 131 et 224, des mesures de compensation des effets des mesures sanitaires, dont le Fonds national pour l’emploi pérenne dans le spectacle (FONPEPS) et le Guichet unique du spectacle occasionnel (GUSO)12.
 
@@ -356,7 +347,6 @@ Pour le programme 334 – Livre et industries culturelles, les mouvements interv
 [^12]: 12 Idem. 13 Décret n°2022-935 du 27 juin 2022 portant virement crédits. 14 Idem. 15 Loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022. 16 Décret n°2022-1517 du 5 décembre 2022 portant virement crédits
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 <!-- tableau id=p019-t133 pages=19 -->
 - **Titre** : Tableau n° 2 : crédits disponibles et exécution 2022 (M€)
@@ -390,7 +380,6 @@ Pour le programme 334 – Livre et industries culturelles, les mouvements interv
 Le ministère n’a fait état d’aucune dépense au titre de l’exercice 2023 anticipée en 2022 pour les programmes de la mission.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### III - Analyse de l’évolution de la dépense et de ses composantes
 
@@ -399,7 +388,6 @@ Le ministère n’a fait état d’aucune dépense au titre de l’exercice 2023
 ###### Graphique n° 5 : LFI et exécution 2018-2022 (AE, M€)
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 ###### Graphique n° 6 : LFI et exécution 2018-2022 (CP, M€)
 
@@ -421,7 +409,6 @@ Après deux exercices 2020 et 2021 marqués par une croissance soutenue des dép
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : les dépenses 2018-2022 de la mission par titre (CP, en M€)
 
@@ -436,7 +423,6 @@ Le projet annuel de performance 2022 fixait un plafond de 3 121 ETPT rémunéré
 Ce plafond devrait être exécuté à hauteur de 96%, avec 3009 ETPT consommés, soit un niveau légèrement en hausse par rapport à 2021 à périmètre constant. Sur les six opérateurs du programme, trois devraient quasiment saturer leurs plafonds (CNM, CNC et CNL), et deux devraient s’en approcher (Cinémathèque et Bpi).
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 ###### Graphique n° 8 : plafond d’emplois des opérateurs et exécution (ETPT)*
 
@@ -453,7 +439,6 @@ En 2020, les crédits consommés en dépenses d’intervention (752,5 M€) repr
 L’exécution 2022, à hauteur de 289,9 M€ est inférieure de 59,1 M€ au montant inscrit en LFI. Cette sous-consommation, concentrée sur le programme 180, s’explique principalement par le transfert sur le programme 134 de 54 M€ au titre de l’aide au transport postal de la presse.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t133 pages=24 -->
 - **Titre** : Tableau n° 4 : dépenses d’intervention (CP – M€)
@@ -486,7 +471,6 @@ Créée par l’article 135 de la loi n° 2004-1485 du 30 décembre 2004 de fina
 [^17]: 17 Décret n°2022-1512 du 2 décembre 2022 portant transfert de crédits.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 Les aides au pluralisme ont été consommées à hauteur de 26,9 M€ (soit +22% par rapport à la dotation LFI 2022).
 
@@ -509,7 +493,6 @@ Les crédits consommés sur le titre 6 du programme 334 – Livre et industries 
 [^18]: 18 Décret n°2021-1666 du 15 décembre 2021 entré en vigueur le 19 juin 2022. 19 La dotation avait été augmentée de 1,24 M€ en gestion 2020, 1,11 M€ en gestion 2019 et 0,97 M€ en gestion 2018. En 2022, les 1,9 M€ de dépassement ont été financés par redéploiement de crédits initialement fléchés sur le FEISP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Depuis 2020, le soutien apporté par l’État en urgence face à la crise sanitaire puis en soutien à la relance a indéniablement permis la sauvegarde des secteurs relevant de la mission. Ce soutien s’est poursuivi, dans une moindre mesure, en 2022. Le 27 décembre 2021, le Premier ministre a annoncé de nouvelles restrictions sanitaires affectant les secteurs culturels, qui ont été appliquées entre le 3 janvier 2022 et le 15 février 2022. Il a été décidé lors de la réunion interministérielle du 20 janvier 2022 d'en compenser les conséquences au travers l’indemnisation des pertes de chiffre d’affaires dus à l’interdiction de la vente de boissons, confiserie et alimentation dans le secteur du cinéma et du spectacle vivant. À cette fin, une nouvelle dotation exceptionnelle de 3,83 M€ a été versée au CNC20 (2,8 M€) et au CNM (1,03 M€).
 
@@ -528,7 +511,6 @@ Une enveloppe de crédits de l’ordre de 0,5 M€ par an21 est également mobil
 [^20]: 20 Au total, selon les chiffres fournis par le CNC, sur la période 2020-2022, 262,8 M€ de dotations exceptionnelles lui auront été versées en réponse à la crise sanitaire. Ces crédits auront été intégralement consommés en 2023. 21 0,28 M€ en 2019, 0,61 M€ en 2020 et 0,39 M€ en 2021, 0,51 M€ en 2022. 22 126 994 € prévus en 2021 pour 2265 € exécutés ; pour 2022, 126 994 € prévus pour 678 € exécutés.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Les dépenses de fonctionnement relevant du programme 334 – Livre et industries culturelles, ont représenté 270 M€ en CP en 2022 (250,3 M€ en 2021), enveloppe constituée pour 96% de subventions pour charges de service public versés aux opérateurs, qui ont constitué le principal poste d’augmentation des dépenses (cf. point 1.3.6. infra).
 
@@ -564,7 +546,6 @@ L’échéancier actualisé de l’opération Richelieu, concernant les crédits
 [^23]: 23 Seule l’opération Richelieu est imputée en investissement, les deux autres sont classées en opérations financières. 24 À compter de l’exercice 2023, la SCI (cat. 53) prend la suite de la dotation en fonds propres (DFP - cat. 72) et devient le vecteur de financement de l’investissement des opérateurs par l’Etat. 25 Budget prévisionnel TTC inscrit dans la convention de mandat initiale de 2006, valeur décembre 2002.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Ainsi, alors qu’aucun crédit budgétaire n’avait été prévu en LFI sur cette opération, 9,265 M€ en CP ont été consommés en gestion, grâce à des reports de crédits de 2021 sur 2022. Les surcoûts liés à la prolongation des délais du chantier hors Covid (estimés à 4,3 M€ en AE=CP) ont fait l’objet d’une inscription partielle à l’avenant 15 de la convention de mandat approuvé par le conseil d’administration (CA) de l’OPPIC en juillet 2022, tenant compte des crédits disponibles à cette date sur le programme 334 (3,17 M€ en AE et 2,98 M€ en CP). Le reliquat (1,13 M€ en AE et 1,31 M€ en CP) est financé par dégel de la réserve de précaution en fin de gestion 2022 et devrait faire l’objet d’un report sur 2023. Il sera inscrit dans le cadre d’un avenant 16 présenté au CA de l’OPPIC de mars 2023.
 
@@ -596,7 +577,6 @@ Elle a également obtenu en LFI 2022 des crédits nécessaires à son relogement
 [^26]: 26 Avenant n° 3 approuvé au CA de l’OPPIC du 10 novembre 2020. 27 16,2 M€ (État), 0,7 M€ (CNAC-GP), 2,4 M€ (Bpi) 28 Fin 2022, la subvention dédiée au relogement provisoire de l’établissement, initialement imputée en investissement, a été réimputée en fonctionnement, afin de prendre en compte son objet, destiné à financer des dépenses de fonctionnement (bail de relogement, loyers, charges et taxes).
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 <!-- tableau id=p029-t134 pages=29 -->
 - **Titre** : Tableau n° 7 : échéancier de l’opération de relogement de la Bpi pour le P 334
@@ -640,7 +620,6 @@ Une enveloppe de 30 M€ d’AE a été ouverte en 2021 sur le programme 334. Un
 [^29]: 29 Le schéma directeur immobilier prévoit la libération de 8 sites actuellement occupés par la BnF, dont 3 situés dans le 1er arrondissement de Paris.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Après finalisation du programme technique détaillé en 2022 et choix par concours du maître d’œuvre en 2023, les travaux de construction sont prévus de 2025 à 2028. Le projet sera conduit sous maîtrise d’ouvrage publique, dans le cadre d’un mandat confié à l’OPPIC. Initialement pressentie pour assurer cette maîtrise d’ouvrage, la Région Hauts-de-France a finalement préféré se retirer, et a versé une enveloppe supplémentaire de 4,1 M€ à la BnF correspondant au coût estimé de la conduite de cette mission.
 
@@ -675,7 +654,6 @@ Pour 2023, en dépit de leur caractère pérenne, les dépenses supplémentaires
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 ###### Graphique n° 9 : financement des opérateurs - dotations budgétaires P334 (CP, M€)
 
@@ -696,7 +674,6 @@ Les restes à payer présentés dans le graphique suivant ne prennent pas en com
 [^30]: 30 Une première réduction du montant des restes à payer sur le programme 180 pouvait être observée entre les engagements sur années antérieures non couverts par des paiements au 31/12/2021 du RAP 2021 (50,394 M€) et l’évaluation des engagements non couverts par des paiements au 31/12/2022 du PAP 2023 (41,890 M€).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : restes à payer en fin d’exercice (en M€)*
 
@@ -713,7 +690,6 @@ Sur les 644 M€ de crédits de paiement disponibles pour la mission en 2022, 15
 Source : Cour des comptes à partir de données DGMIC
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 Pour le programme 180 – Presse et médias, les reports prévisionnels sur 2023 représentent 24,4 M€ en AE et 10,5 M€ en CP. Ils correspondent pour une large part aux reports habituels liés au fonctionnement des aides à la presse, ainsi qu’à :
 
@@ -791,7 +767,6 @@ L’accompagnement à la reprise des secteurs relevant de la mission a été fin
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Source : Cour des comptes à partir des réponses aux questionnaires DGMIC, CNC et CNM.
 
@@ -820,7 +795,6 @@ Si elle paraît difficile à éviter, cette pluralité de canaux de financement 
 Le niveau de consommation des crédits du plan de relance observé en 2021, très supérieur à celui de 2022, résulte du choix retenu par le ministère de reverser des dotations globales aux opérateurs (CNC, CNM, CNL et IFCIC), à charge pour eux de les répartir entre leurs destinataires finaux. Ainsi, sur les 406 M€ exécutés en 2021, 368,6 M€ ont été confiés en gestion aux opérateurs du programme (soit 91%).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Les données d’exécution transmises par les opérateurs permettent de préciser le taux de consommation réelle des crédits du plan de relance, dont le déploiement auprès des acteurs se concentre en réalité en 2022 et se prolonge, dans une moindre mesure, sur 2023. Le CNC indique ainsi avoir attribué sur trois ans, entre 202031 et 2022, la totalité de l’enveloppe de 116,5 M€ qui lui avait été déléguée, en plus des 48,5 M€ destinés à son « réarmement financier ».  De son côté, le CNM déclare avoir attribué 85,6 M€ d’aides au titre du plan de relance en 2021, et 106,5 M€ en 2022, soit 93,7 % de l’enveloppe de 205 M€ qui lui avait été déléguée. Un report sur 2023 de 12,9 M€ devrait lui permettre d’atteindre le taux d’exécution proche de 100%.
 
@@ -871,7 +845,6 @@ Ce schéma initial de financement de l’établissement a été fragilisé de fa
 [^32]: 32 Décret n°2021-1175 du 10 septembre 2021. 33 Les honoraires versés pour cette prestation globale de gestion (du dépôt de la demande d’aide sur une plateforme mise à disposition au paiement) se sont élevés à 326 K€, soit 5,3% du montant des aides attribuées. 34 Les crédits non consommés du plan PRIM, évalués entre 13,5 et 20 M€ à fin 2022, seraient notamment redirigés vers cette nouvelle aide. 35 Cf. partie 3.2.1.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Pour autant, le montant de TSV perçu par le CNM en 2022 (32,8 M€) se rapproche de celui collecté avant crise (36 M€ en 2019). Par ailleurs, les OGC se sont dits prêts à envisager une montée en charge progressive de leur contribution à compter de 2022, bien qu’inférieure aux 6 M€ initialement prévus (1,5 M€ attendus). Le modèle de financement de l’établissement n’apparaît donc pas durablement et profondément remis en cause.
 
@@ -940,7 +913,6 @@ Source : Cour des comptes à partir de données DGMIC et documents budgétaires
 ###### Graphique n° 14 : moyens de la mission par programme, hors relance (M€)
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### I - Les dépenses fiscales
 
@@ -985,7 +957,6 @@ Elles représentaient 165 M€ en 2019 (pour 6 dépenses fiscales) puis 491 M€
 L’augmentation constatée depuis 2020 résulte principalement du classement parmi les dépenses fiscales rattachées au programme 180 du taux de TVA à 10 % applicable aux abonnements souscrits pour recevoir des services de télévision. Cette mesure, estimée à 375 M€ en 2022 (69 % des dépenses fiscales du programme) pour 82 entreprises bénéficiaires, permet de disposer d’une information plus complète sur les aides apportées au secteur audiovisuel, ce taux réduit ayant pour objet de permettre aux opérateurs télévisuels qui participent au financement du cinéma français de dégager des marges de manœuvre financières.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Pour ce qui concerne les aides à la presse, le taux de TVA à 2,10 %39 applicable aux publications de presse (y compris presse en ligne) correspond à une dépense fiscale estimée à 155 M€ en 2022 et 160 M€ en 202340. Il s’agit de la principale aide à la presse avec celle relative au transport postal, bénéficiant à 1520 entreprises en 2021.
 
@@ -1024,7 +995,6 @@ La Cour persiste à souligner la grande complexité des dépenses fiscales actue
 [^44]: 44 Art 200 f bis) du CGI « Les donateurs peuvent affecter leurs dons au financement d'une entreprise de presse ou d'un service de presse en ligne en particulier, à condition qu'il n'existe aucun lien économique et financier, direct ou indirect, entre le donateur et le bénéficiaire. » 45 Dépense fiscale n° 110267, en application du décret n°2021-560 du 7 mai 2021. 46 Art. 21 de la loi n°2022-1726 du 30 décembre 2022 de finances pour 2023.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### B - Les dépenses fiscales en faveur du cinéma et de l’audiovisuel
 
@@ -1080,7 +1050,6 @@ S’y ajoute la réduction d’impôt sur le revenu relative aux sociétés de f
 [^49]: 49 Ou crédit d’impôt pour dépenses de production d’œuvres cinématographiques engagées par des entreprises de production exécutives. 50 Selon le CNC, en 2021, 21 pays ont des taux plus favorables que les taux français. 51 Créé par l’art. 49 de la loi de finances rectificative pour 2020 du 30 juillet 2020 et codifié à l’article 200 sexies A du code général des impôts. Pour cette dépense fiscale, l’agrément n’est pas délivré par le CNC.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le ministère de la culture indique que les crédits d’impôt ont soutenu la résilience des secteurs cinématographique et audiovisuel face à la crise sanitaire. De son côté, le CNC estime que ces crédits d’impôt, depuis la réforme des taux applicable au 1er janvier 2016, atteignent les deux objectifs qui leur avaient été assignés - relocaliser les tournages (sur l’ensemble du territoire) et consolider la production cinématographique et audiovisuelle – et souligne le dynamisme de la production audiovisuelle et internationale porté, notamment, par les nouvelles obligations d’investissement des plateformes dans la production française.
 
@@ -1151,7 +1120,6 @@ Le financement du CNC (qui subventionne la Cinémathèque française) est en pri
 [^53]: 53 Article 76 de la loi de finances rectificative pour 2003 (n° 2003-1312 du 30 décembre 2003). 54 Prévision inscrite au budget rectificatif n°3 du CNM adopté par son conseil d’administration le 16 décembre 2022.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 La taxe sur la diffusion en vidéo physique et en ligne de contenus audiovisuels (TSV), assise sur le chiffre d’affaires des secteurs de la distribution de vidéo physique (DVD, Blu-ray) et de la vidéo à la demande (VàD), est quant à elle recouvrée et contrôlée par la DGFiP.
 
@@ -1214,7 +1182,6 @@ Dans le cadre de l’enveloppe complémentaire de 600 M€, les volets du plan d
 [^56]: 56 Ces crédits sont inscrits sur la mission – Investir pour la France de 2030, programmes 424 – Financement des investissements stratégiques et 425 – Financement structurel des écosystèmes d’innovation. 57 Agence nationale de la recherche (ANR), Agence de l’environnement et de la maîtrise de l’énergie (ADEME), Caisse des dépôts et consignations (CDC) et Bpifrance.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 \2022. Parmi les 175 dossiers déposés correspondants à 3 milliards d’euros d’investissements projetés et 1 milliard d’euros de demande de subvention, les projets sélectionnés seront connus au premier trimestre 2023. Par ailleurs, sur l’enveloppe totale de 350 M€, 22,5 M€ ont été fléchés sur le volet culturel du plan « Marseille en grand » comprenant différents projets dans le secteur du cinéma. Le volet dédié aux œuvres et aux contenus culturels immersifs, doté de 25° M€, devrait quant à lui être lancé prochainement.
 
@@ -1271,7 +1238,6 @@ En 2022, les moyens de la mission se maintiennent à un niveau élevé, légère
 [^58]: 58 Reclassement en dépense fiscale du taux de TVA à 10 % appliqué aux abonnements souscrits pour recevoir des services de télévision (+335 M€).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 #### B - Une vision consolidée des crédits concourant à la mission
 
@@ -1337,7 +1303,6 @@ Toutefois, comme souligné dans les précédentes NEB, aucun indicateur du progr
 [^60]: 60 Il est à noter que le taux de TVA réduit à 5,5 % sur les livres n’est pas classé comme une dépense fiscale, et n’est donc pas chiffré par l’administration fiscale dans le tome 2 des Evaluations des Voies et Moyens, ni rattaché à un programme.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 - la production cinématographique, et ce alors que les seuls montants alloués à la politique en faveur du cinéma (taxes affectées et dépenses fiscales) représentent la plus grosse part des moyens de la mission :
 
@@ -1364,7 +1329,6 @@ La Cour formule la recommandation suivante :
 ## Annexes
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ##### Annexe n° 1. liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

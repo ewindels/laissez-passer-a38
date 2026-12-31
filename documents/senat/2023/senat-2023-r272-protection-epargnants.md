@@ -49,7 +49,6 @@ Voir les numéros :
 Sénat : 586 (2021-2022) et 273 (2022-2023)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -76,7 +75,6 @@ Sénat : 586 (2021-2022) et 273 (2022-2023)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - • ARTICLE 11 Renforcement de l’information et de la protection des épargnants investissant dans le logement locatif défiscalisé — p. 88
@@ -93,7 +91,6 @@ Sénat : 586 (2021-2022) et 273 (2022-2023)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # L’ESSENTIEL
 
@@ -112,7 +109,6 @@ Taux d’épargne en France en 2021 Encours de placements des ménages en valeur
 [^1]: 1 Rapport d’information de MM. Jean-François Husson et Albéric de Montgolfier sur la protection des épargnants, fait au nom de la commission des finances, n° 20 (2021-2022) – 6 octobre 2021.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 La publication du rapport et le dépôt de la proposition de loi ne sont sans doute pas étrangers à certaines avancées réalisées ces deux dernières années. Ainsi, peut-on se féliciter de l’interdiction au 1er janvier 2026 des commissions de mouvement ou l’engagement de Place pour une plus grande transparence sur le coût complet de l’assurance vie. Il n’en reste pas moins que des marges de progrès demeurent et appellent à de nouvelles évolutions.
 
@@ -131,7 +127,6 @@ Les rapporteurs avaient réalisé, avec toutes les réserves méthodologiques qu
 [^1]: 1 Ibid. Les simulations se basent sur les données de l’Autorité européenne des marchés financiers, avec des moyennes à 10 ans calculées sur la période 2009-2019 pour les frais et la performance. Rapport annuel 2019 sur le coût et la performance des produits d’investissement de détails dans l’Union européenne de l’ESMA.
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 <!-- tableau id=p007-t104 pages=7 -->
 | À 10 ans | À 40 ans |
@@ -150,7 +145,6 @@ L’article 2 introduit une définition de l’arbitrage et du mandat d’arbitr
 [^1]: 1 Pôle commun ACPR-AMF – Rapport d’activité 2015, 2 juin 2016.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 - L’amendement de réécriture globale COM.11 adopté par la commission s’assure de la conformité de l’article 2 au droit européen et décale son entrée en vigueur de 12 mois, pour laisser le temps aux acteurs de se conformer à ces nouvelles exigences. Il prévoit également d’interdire aux mandataires de percevoir des commissions de mouvement.
 
@@ -167,7 +161,6 @@ La transparence complète sur la performance nette des produits offre aux éparg
 L’article 3 impose aux distributeurs d’assurance vie et aux gestionnaires de plans d’épargne retraite de présenter, lors de la souscription d’un contrat ou d’un plan, les fonds indiciels cotés disponibles. Ces derniers, qui relèvent généralement de la gestion passive, offrent un niveau de frais moins élevé que les fonds en gestion active, et donc une performance nette en moyenne égale ou supérieure. Or, ils ne sont quasiment jamais présentés par les intermédiaires.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Performance nette moyenne, frais courants déduits, des fonds actions
 
@@ -186,7 +179,6 @@ C’est ce que prévoit l’article 4, qui assure aussi sur Internet une transpa
 - S’il était initialement circonscrit à l’assurance vie, le dispositif adopté par la commission avec l’amendement COM.13 prévoit de renforcer la portée de cet article en élargissant le champ de compétences du CCSF à d’autres produits (PEA, PEA-PME) et en imposant la communication à l’épargnant de l’évolution de la valeur des unités de comptes et des différents frais de son contrat sur une base pluriannuelle.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 ## III. COMMENT PERMETTRE AUX ÉPARGNANTS D’ACCÉDER À DES
 
@@ -215,7 +207,6 @@ L’article 7 vise à sécuriser le droit au transfert interne des contrats d’
 - L’amendement COM.17 adopté par la commission précise que l’assureur propose, dans le délai de deux mois pendant lequel il doit procéder aux opérations de rachat, des options de transfert interne.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 Les épargnants ne doivent pas être captifs d’un produit qui ne serait pas adapté à leurs besoins ou trop peu rentable, ils doivent pouvoir faire jouer la concurrence. Au regard toutefois du délai nécessaire aux acteurs pour s’adapter à ces nouvelles dispositions, elles ne s’appliqueraient qu’aux rachats intervenant à compter du 1er janvier 2025.
 
@@ -240,7 +231,6 @@ L’article 5 vise à remédier à une situation remontée par la médiatrice de
 - En complément, l’amendement COM.15 portant article additionnel, adopté par la commission, vise à assouplir le champ des titres éligibles au PEA, et ce afin d’inclure davantage de fonds communs de placement à risque (article 5 bis de la proposition de loi). Alors que les particuliers connaissent peu les fonds de capital-risque, qui permettent pourtant de soutenir les jeunes entreprises, la souscription pourrait être encouragée par le biais de produits plus « traditionnels » comme le PEA.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 L’article 6, qui renforçait le taux ordinaire et le taux bonifié transitoire de la réduction d’impôt sur le revenu au titre des souscriptions au capital des petites et moyennes entreprises (dispositif « IR-PME » ou « Madelin »), a en revanche été supprimé (amendement COM.16). Le débat sur la bonification de ce dispositif vient d’avoir lieu dans le cadre du projet de loi de finances pour 2023, et, à l’initiative du Sénat, le rapport d’évaluation qui sera remis sur cette dépense fiscale au mois de septembre 2023 devra inclure des propositions pour renforcer le capital-investissement et les fonds propres des entreprises.
 
@@ -259,7 +249,6 @@ L’article 9 confie à la Caisse des dépôts et consignations la gestion d’u
 Si la protection des épargnants passe par une meilleure performance des produits d’épargne, appuyée sur de moindres frais, une plus grande transparence et une plus forte concurrence, elle repose aussi sur l’encadrement des acteurs du marché de l’épargne.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 L’article 11 encadre de manière beaucoup plus stricte la publicité et les informations précontractuelles dans le cadre des investissements dans le logement locatif avec incitation fiscale (dispositifs « Pinel », « Girardin », « Malraux »). Il est en effet impératif d’accroître les contrôles a priori des offres dans ce domaine et de fournir aux épargnants une information beaucoup plus transparente et complète sur les risques encourus dans le cadre de ces investissements, que ce soit sur le plan de leur patrimoine ou sur le plan fiscal (risque de reprise de l’avantage fiscal par l’administration). L’avantage fiscal attaché à ces dispositifs a en effet tendance à faire oublier aux épargnants les risques inhérents à de tels produits, les intermédiaires les obérant souvent au profit du bénéfice fiscal.
 
@@ -272,7 +261,6 @@ L’article 12 vise à imposer aux acteurs du financement participatif les même
 En revanche, la commission a suivi la proposition des rapporteurs de supprimer l’article 10, qui visait à confier à l’organisme pour le registre unique des intermédiaires en assurance, banque et finance (Orias) le contrôle de l’honorabilité des dirigeants et des salariés des intermédiaires immatriculés auprès de ce registre (COM.22). Il ressort en effet des travaux complémentaires menés par les rapporteurs que l’Orias ne dispose pas des moyens nécessaires pour mener cette mission, confiée aux associations professionnelles agrées par l’ACPR. Toutefois, pour que ce modèle fonctionne et pour écarter toute suspicion de complaisance, il convient de
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 ## s’assurer que ces associations remplissent correctement leurs missions, en étant régulièrement contrôlées en ce sens par l’ACPR.
 
@@ -289,7 +277,6 @@ Enfin dans l’objectif de mieux encadrer les acteurs et les intermédiaires, en
 - renforcer le devoir de signalement des commissaires aux comptes (COM.29, devenu article 17), pour permettre à l’AMF de mieux anticiper les difficultés financières des fonds, qui peuvent se traduire par des conséquences dommageables pour les épargnants.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 # EXAMEN DES ARTICLES
 
@@ -318,7 +305,6 @@ Prévues aux articles 319-14 et 321-119 du règlement général de l’Autorité
 [^1]: 1 Règlement général de l’Autorité des marchés financiers.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Dans leur rapport sur la protection des épargnants1, les rapporteurs avaient ainsi qualifié les commissions de mouvement de « double charge » pour les épargnants, qui doivent à la fois s’acquitter des frais de courtage liés à la transaction et voir leurs actifs prélevés d’une commission supplémentaire pour la société de gestion ou le dépositaire du fonds.
 
@@ -333,7 +319,6 @@ Source : commission des finances du Sénat, d’après les données figurant dan
 [^1]: 1 Rapport d’information de MM. Jean-François HUSSON et Albéric de MONTGOLFIER sur la protection des épargnants, fait au nom de la commission des finances n° 20 (2021-2022) – 6 octobre 2021.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 Les commissions de mouvement sont aussi critiquées pour le risque de conflit d’intérêts inhérent à leur fonctionnement : un taux de rotation du portefeuille élevé conduit à la perception d’un montant plus élevé de commissions. Elles sont donc susceptibles d’encourager les gestionnaires à « faire tourner » les actifs plus fréquemment que ce qui aurait pu être strictement nécessaire pour soutenir la performance du portefeuille de l’épargnant.
 
@@ -350,7 +335,6 @@ Lors de leurs auditions, l’ancien président et l’actuelle présidente de l�
 [^1]: 1 Ibid. L’un des exemples de contentieux présenté dans le rapport d’information relatif à la protection des épargnants est celui de la société GSD Gestion. Cette dernière n’avait pas été sanctionnée pour la méthode de calcul de ses commissions de mouvement mais pour des manquements dans la gestion des conflits d’intérêt. Le Conseil d’État a rejeté par une décision du 13 avril 2022 le recours formé par le directeur général de la société.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 L’AMF avait ainsi mené des travaux de supervision sur les frais, dans le cadre des priorités énoncées par l’Autorité européenne des marchés financiers (ESMA). Les résultats de ces travaux l’avaient conduite à ouvrir la discussion avec les parties prenantes pour mieux encadrer, voire supprimer, les commissions de mouvement.
 
@@ -375,7 +359,6 @@ Le I du présent article modifie ainsi les articles L. 214-9 et L. 214-24-3 du c
 [^1]: 1 Arrêté du 16 mai 2022 portant homologation de modifications du règlement général de l’Autorité des marchés financiers.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 opérations portant sur le portefeuille géré. Cette interdiction doit également s’appliquer aux sociétés ayant reçu délégation pour la gestion de l’OPCVM (1° du I du présent article) ;
 
@@ -394,7 +377,6 @@ L’interdiction de la perception des commissions de mouvement s’inscrit dans 
 Plus que leur coût total, c’est le principe même de ces commissions qui fait l’objet de critiques, en créant une double charge pour les épargnants, ainsi qu’un risque inhérent de conflit d’intérêts. L’interdiction des commissions de mouvement bénéficiera autant aux détenteurs « directs » de parts d’OPCVM ou de FIA qu’aux épargnants détenant un contrat d’assurance vie avec des unités de compte.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 En outre, dans le cadre de ses « visites mystère »1, l’une des bonnes pratiques identifiées par l’AMF consiste, pour les sociétés de gestion de portefeuille, à mettre en œuvre une politique tarifaire qui permette au prestataire de tirer l’essentiel de ses revenus des frais de gestion, sans incitation particulière à faire tourner le portefeuille pour percevoir des commissions de mouvement. De fait, pour les sociétés appliquant cette règle, l’effet de l’interdiction des commissions de mouvement sera limité.
 
@@ -411,7 +393,6 @@ Enfin, si les rapporteurs se félicitent de la mise en œuvre de la recommandati
 [^1]: 1 L’Autorité des marchés financiers recourt à des prestataires externes pour ces visites, chaque client mystère dispose d’un profil précis et doit ensuite remplir une grille de restitution pour l’AMF. 2 Pour davantage de détails sur ces deux aspects, se référer au rapport d’information précité sur la protection des épargnants.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 ARTICLE 2
 
@@ -432,7 +413,6 @@ Dans le cadre de leur rapport d’information sur la protection des épargnants1
 [^1]: 1 Rapport d’information de MM. Jean-François HUSSON et Albéric de MONTGOLFIER sur la protection des épargnants, fait au nom de la commission des finances n° 20 (2021-2022) – 6 octobre 2021.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 La persistance de divergences normatives a ainsi été qualifiée de « point de fuite de la protection des épargnants »1, en ce qu’elle entretient une concurrence règlementaire entre les produits, sans lien avec la performance nette servie aux épargnants. Les rapporteurs avaient principalement retenu deux sujets de divergences règlementaires dans leurs travaux :
 
@@ -451,7 +431,6 @@ Par conséquent, l’exercice du mandat d’arbitrage dans le cadre de contrats 
 [^3]: 3 Aux termes de l’article D. 321-1 du code monétaire et financier, « constitue le service de gestion de portefeuille pour le compte de tiers le fait de gérer, de façon discrétionnaire et individualisée, des portefeuilles incluant un ou plusieurs instruments financiers ou une ou plusieurs unités mentionnées à l’article L. 229-7 du code de l’environnement dans le cadre d’un mandat donné par un tiers ».
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 Le mandat de gestion, contrat écrit sur un support durable, doit mentionner1 :
 
@@ -478,7 +457,6 @@ L’article L. 132-27-3 propose une définition spécifique de l’arbitrage en 
 [^1]: 1 Autorité des marchés financiers, « Le mandat de gestion », 27 janvier 2016.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Le III de l’article L. 132-27-3 désigne les personnes pouvant exercer l’activité de mandataire, à savoir les distributeurs d’assurance ou les prestataires de services d’investissement. Le IV du même article impose plus précisément à ces mandataires d’exécuter les opérations d’arbitrage conformément aux termes du mandat, y compris l’orientation de gestion.
 
@@ -495,7 +473,6 @@ III. LA POSITION DE LA COMMISSION DES FINANCES : DÉFINIR L’ARBITRAGE EN ASSUR
 À l’issue des nouvelles auditions et analyses auxquelles ils ont procédé, les rapporteurs estiment toujours qu’il est nécessaire de prévoir une définition spécifique de l’arbitrage en assurance vie dans le code des assurances. Une telle disposition doit permettre de réduire les divergences règlementaires entre les produits assurantiels et les produits financiers et de limiter l’hétérogénéité des pratiques entre les intermédiaires.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 Déjà, en 2015, le pôle commun de l’Autorité de contrôle prudentiel et de résolution (APCR) et de l’AMF avait alerté sur la nécessité d’harmoniser les conditions d’accès et d’exercice de l’arbitrage, pour « responsabiliser les professionnels » et pour éviter les pratiques hétérogènes, « susceptibles d’entraîner des risques pour les clients »1.
 
@@ -512,7 +489,6 @@ Enfin, la date d’entrée en vigueur de ces dispositions est décalée de 12 mo
 [^1]: 1 Pôle commun ACPR-AMF – Rapport d’activité 2015, 2 juin 2016. 2 Ibid. 3 Autorité européenne des assurances et des pensions professionnelles (EIOPA), Question/réponse n° 1596.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 ARTICLE 3
 
@@ -539,7 +515,6 @@ PRODUITS D’ASSURANCE VIE ET DE PLANS D’ÉPARGNE RETRAITE
 Si le marché français se caractérise par un taux d’épargne des ménages parmi les plus élevés d’Europe, il se distingue également par la prédominance du modèle historique de la bancassurance, c’est-à-dire de l’intégration de l’assurance dans l’organisation et dans le modèle d’affaires de la banque. Ce modèle, qui repose sur une relation privilégiée entre l’épargnant et le banquier, a favorisé l’émergence de l’assurance vie, principal véhicule de distribution des fonds français.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Les épargnants français sont, dans ce système, très attachés au conseil, d’autant plus que la règlementation nationale, puis européenne, s’est progressivement étoffée pour mieux encadrer les produits financiers, harmoniser les règles en vigueur et accroître la transparence sur les frais et la performance des produits d’épargne. Dans ce contexte règlementaire de plus en plus dense, il peut être difficile pour les épargnants de trouver la bonne information ou le bon produit.
 
@@ -556,7 +531,6 @@ Il y a donc une double obligation de conseil du produit le plus approprié aux b
 [^1]: 1 Directive (UE) 2016/97 du Parlement européen et du Conseil du 20 janvier 2016 sur la distribution d’assurances.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 B. LES FONDS INDICIELS COTÉS, DES PRODUITS PERFORMANTS À
 
@@ -575,7 +549,6 @@ Le graphique ci-après reprend les simulations réalisées par les rapporteurs d
 [^1]: 1 Rapport d’information n° 20 de MM. Jean-François HUSSON et Albéric de MONTGOLFIER sur la protection des épargnants, fait au nom de la commission des finances (2021-2022) – 6 octobre 2021. 2 Autorité des marchés financiers, Lettre de l’observatoire de l’épargne, mars 2021. 3 Pour une discussion plus détaillée sur la performance nette des fonds en gestion passive et en gestion active, se reporter au rapport précité de MM. Husson et de Montgolfier sur la protection des épargnants (pp. 57-61). 4 ESMA, « Annual statistical report on performance and costs of retail investment products in the EU 2021 ». 5 ESMA, « Annual statistical report on performance and costs of retail investment products in the EU 2022 ». 6 Rapport d’information n° 20 précité de MM. Husson et de Montgolfier.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Performance nette moyenne, frais courants déduits, des fonds actions
 
@@ -592,7 +565,6 @@ Pour autant, sans que les chiffres ne puissent être comparés au marché améri
 [^1]: 1 L’Autorité des marchés financiers recourt à des prestataires externes pour ces visites, chaque client mystère dispose d’un profil précis et doit ensuite remplir une grille de restitution pour l’AMF.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 En effet, à l’instar de l’ensemble des autres produits financiers, les fonds indiciels cotés ne sont dénués ni de risques, ni de critiques. Se posent encore des interrogations, dans la littérature, sur leur gouvernance, sur leurs effets sur la stabilité financière et sur leur liquidité en période de crise. Il revient alors aux distributeurs, aux intermédiaires et aux chargés de clientèle d’exercer leur mission de conseil en proposant les produits les plus adaptés au profil de l’épargnant, à son horizon d’investissement et à ses besoins. Les fonds indiciels cotés représentent un produit parmi d’autres et peuvent faire partie d’un portefeuille équilibré et adapté à chaque situation.
 
@@ -607,7 +579,6 @@ Le I du présent article modifie l’article L. 522-3 du code des assurances afi
 [^1]: 1 Autorité des marchés financiers, « Cartographie 2022 des marchés et des risques », 6 juillet 2022. 2 Sur cet aspect, le lecteur est invité à se reporter au commentaire de l’article 9 de la présente proposition de loi.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Le II du présent article modifie l’article L. 224-29 du code monétaire et financier pour imposer une obligation similaire de présentation des fonds indiciels cotés aux gestionnaires de plans d’épargne retraite (PER) ou aux prestataires habilités à les distribuer. La liste présentée au titulaire éventuel du PER doit inclure le fonds de fonds public prévu à l’article 9 de la présente proposition de loi, et qui constitue une option « publique » de PER, géré par la Caisse des dépôts et consignations.
 
@@ -624,7 +595,6 @@ Les rapporteurs rappellent ici leur attachement au devoir de conseil et au rôle
 Présenter une liste des fonds indiciels cotés disponibles à la souscription doit donc participer à une plus grande transparence des produits pour les épargnants et accroître la concurrence sur le marché, pour conduire, in fine, à une baisse généralisée des frais. C’est d’ailleurs la tendance observée sur le marché américain, avec une baisse des frais en gestion passive, mais également en gestion active1.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Le faible développement de la gestion passive en France conduit toutefois à ce que, pratiquement, il n’existe que peu de produits français ou européens parmi les fonds indiciels cotés. Les grands acteurs sont américains, avec toutefois des fonds qui peuvent répliquer l’évolution des indices boursiers nationaux (ex. français avec le CAC 40) ou européens. Parmi les acteurs européens, Amundi est en situation de quasi-monopole.
 
@@ -639,7 +609,6 @@ En revanche, les rapporteurs ont proposé de supprimer le renvoi à l’arrêté
 [^1]: 1 Pour davantage de détails, se reporter au rapport d’information précité de MM. Husson et de Montgolfier sur la protection des épargnants.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 ARTICLE 4
 
@@ -662,7 +631,6 @@ Les travaux des rapporteurs ont fait apparaître des possibilités d’approfond
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 I. LE DROIT EXISTANT : LA LOI « PACTE » A ENGAGÉ UN MOUVEMENT ENCORE INACHEVÉ DE RENFORCEMENT DE LA TRANSPARENCE DES FRAIS SUR LES CONTRATS D’ASSURANCE VIE ET LES PRODUITS D’ÉPARGNE RETRAITE
 
@@ -679,7 +647,6 @@ Le rapport, s’appuyant sur les travaux du comité consultatif du secteur finan
 [^1]: 1 Rapport d’information n° 20 de MM. Jean-François HUSSON et Albéric de MONTGOLFIER sur la protection des épargnants, fait au nom de la commission des finances (2021-2022) – 6 octobre 2021. 2 Rapport sur les nouveaux plans d’épargne retraite. Rapport du Président du Comité consultatif du secteur financier, 2021.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 Schéma de distribution en contrat d’assurance vie
 
@@ -696,7 +663,6 @@ Des évolutions ont toutefois été initiées, d’abord au niveau européen, pu
 [^1]: 1 Article L. 614-1 du code monétaire et financier. 2 Règlement (UE) n° 1286/2014 du Parlement européen et du Conseil du 26 novembre 2014 sur les documents d’informations clés relatifs aux produits d’investissement packagés de détail et fondés sur l’assurance.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 L’article 72 de la loi « Pacte »2 a par la suite introduit de nombreuses modifications visant à accroître les exigences de transparence sur les frais appliqués aux contrats d’assurance vie et leur performance.
 
@@ -715,7 +681,6 @@ Celles-ci visent, tout d’abord, en modifiant l’article L. 132-22 du code des
 [^1]: 1 Directive (UE) 2016/97 du Parlement européen et du Conseil du 20 janvier 2016 sur la distribution d’assurances (refonte). 2 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises. 3 Article R. 224-2 du code monétaire et financier. 4 Article L. 522-5 du code des assurances. 5 Arrêté du 26 décembre 2019 relatif aux engagements d’assurance donnant lieu à constitution d’une provision de diversification.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 - la publication, sur le site internet de l’entreprise d’assurance et disponible pendant une durée minimale de cinq ans, du rendement garanti moyen et du taux moyen de la participation aux bénéfices attribué pour chacun de ses contrats d’assurance vie ou de capitalisation3. Cette publication porte sur les fonds en euros.
 
@@ -728,7 +693,6 @@ D’une part, là où il était limité aux épargnants en relation avec un dist
 [^1]: 1 Article A.522-1 du code des assurances dans sa rédaction issue de l’arrêté du 26 décembre 2019 précité. 2 Article 2 de l’arrêté du 7 août 2019 portant application de la réforme de l’épargne retraite. 3 Article L. 132-22 du code des assurances. 4 Recommandation n° 7 du rapport cité.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 D’autre part, un arrêté du 24 février 20221 modifiant l’article A. 522-1 du code des assurances est venu préciser que devaient être mentionnés, sur le tableau communiqué par le distributeur d’assurance à l’éventuel souscripteur ou adhérent, les frais totaux occasionnés par le contrat.
 
@@ -737,7 +701,6 @@ Dans les deux cas, les frais sont exprimés en pourcentage de l’encours mais p
 [^1]: 1 Arrêté du 24 février 2022 portant renforcement de la transparence sur les frais du plan d’épargne retraite et de l’assurance vie.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Exemple d’un tableau accessible en ligne, issu de l’accord de Place
 
@@ -746,7 +709,6 @@ du 2 février 2022
 Source : site internet d’AXA
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 C. UNE TRANSPARENCE DES FRAIS QUI RESTE À CONSOLIDER
 
@@ -763,7 +725,6 @@ Source : commission des finances
 Il reste, de ce fait, plus délicat pour l’épargnant de comparer l’ensemble des offres disponibles sur le marché et de décider en pleine connaissance de cause dans quel produit il souhaite placer son argent.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 II. LE DISPOSITIF PROPOSÉ : LA MISE EN LIGNE D’UN TABLEAU RECENSANT LES FRAIS ATTACHÉS AUX PRODUITS D’ASSURANCE VIE ET D’ÉPARGNE RETRAITE À DES FINS DE SUIVI DE LEUR ÉVOLUTION PAR LE COMITÉ CONSULTATIF DU SECTEUR FINANCIER
 
@@ -780,7 +741,6 @@ A. UN « OBSERVATOIRE » AUX COMPÉTENCES ÉLARGIES
 Au cours des travaux des rapporteurs, un consensus est apparu quant à l’intérêt de soumettre au regard de ce nouvel « observatoire » non seulement les pratiques tarifaires relatives aux contrats d’assurance vie, mais également celles des compte-titres, des PER individuels, des PEA et des PEA-PME. La commission a donc décidé d’élargir le champ de compétence de cet observatoire à ces produits.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Les rapporteurs, qui dans le rapport d’information avaient envisagé de confier cette mission à l’ACPR1, avaient, au moment de la rédaction de la proposition de loi, tranché en faveur du CCSF. Le pôle commun AMF-ACPR pouvait également être retenu, en tant que structure mise en place pour surveiller les pratiques commerciales du secteur financier.
 
@@ -797,7 +757,6 @@ Les rapporteurs ont donc estimé préférable, dans l’information annuelle pr�
 [^1]: 1 Recommandation n° 7 du rapport cité sur la protection des épargnants. 2 Article L. 614-1 du code monétaire et financier.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 ## l’information fournie serait ainsi plus utile en ce qu’elle permettrait une meilleure comparabilité entre les performances et entre les frais des unités de compte.
 
@@ -814,7 +773,6 @@ Pour prendre en compte l’ensemble de ces aménagements destinés à renforcer 
 ## Décision de la commission : la commission des finances a adopté cet article ainsi modifié.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 ARTICLE 5
 
@@ -831,7 +789,6 @@ Depuis le dépôt de la proposition de loi, l’Autorité des marchés financier
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 ## I. LE DROIT EXISTANT : DES RÈGLES STRICTES SUR L’ÉLIGIBILITÉ DES TITRES AU PLAN D’ÉPARGNE EN ACTIONS
 
@@ -854,7 +811,6 @@ La contrepartie de cet avantage fiscal réside dans l’imposition de règles de
 [^1]: 1 Banque de France, Statistiques sur le plan d’épargne en actions et les PEA-PME, 27 juillet 2022. 2 À noter, si tout retrait de sommes ou de valeurs entraîne par défaut la clôture du PEA s’il intervient avant l’expiration de la cinquième année, des dérogations sont prévues, notamment lorsque les sommes ou les valeurs sont affectées au financement de la création ou de la reprise d’une entreprise ou à la souscription en numéraire au capital initial d’une société ou à l’achat d’une société existante. D’autres dérogations sont liées à la situation du titulaire (invalidité, licenciement, mise en retraite anticipée).
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 - les parts de placements collectifs (actions de sociétés d’investissement à capital variable, fonds communs de placement, organismes de placement collectif en valeurs mobilières) investis à au moins 75 % en actions et titres de sociétés ayant leur siège dans l’Union européenne ou dans un État de l’EEE (2° du I de l’article L. 221-31 du CMF).
 
@@ -875,7 +831,6 @@ Les rapporteurs se sont interrogés, dans le cadre de leur rapport d’informati
 [^1]: 1 Rapport d’information de MM. Jean-François HUSSON et Albéric de MONTGOLFIER sur la protection des épargnants, fait au nom de la commission des finances n° 20 (2021-2022) – 6 octobre 2021.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 Jusqu’au début des années 2000 en effet, le PEA et son avantage fiscal étaient quasi-intégralement réservés au financement de l’économie française Après des élargissements successifs, et sous l’impulsion des autorités européennes, cette limitation géographique a été supprimée, en dépit des réticences que pouvaient y opposer l’administration fiscale ou le Gouvernement.
 
@@ -892,7 +847,6 @@ Traduisant la recommandation n° 8 des rapporteurs dans leur rapport d’informa
 [^1]: 1 Pour plus de détails, se reporter au rapport d’information précité.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 Le I du présent article complète ainsi l’article 1765 du CGI, relatif à la clôture automatique du PEA en cas de manquement aux règles encadrant ce produit et inscrites dans le code monétaire et financier. Le PEA ne pourrait pas être clôturé si le gestionnaire du plan n’a pas mis en place de procédures pour bloquer l’acquisition de titres inéligibles. L’épargnant disposerait alors d’un délai de deux mois pour soit céder les titres, soit les retirer du plan, sans perdre l’avantage fiscal lié au PEA.
 
@@ -909,14 +863,12 @@ Selon les informations transmises aux rapporteurs dans le cadre des auditions, l
 [^1]: 1 Autorité des marchés financiers, « L’AMF crée un groupe de travail sur le PEA », 15 septembre 2022.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Ces pistes sont prometteuses et devraient pouvoir recueillir l’assentiment de l’ensemble des parties prenantes. Elles pourront venir utilement compléter les dispositions du présent article, afin de développer et de sécuriser un véritable droit à l’erreur, tout en prévenant tout risque d’optimisation fiscale. L’objectif de ce dispositif est bien uniquement de protéger les épargnants qui auraient commis une erreur. Comme en matière fiscale, la bonne foi des personnes concernées doit primer, pour ne pas voir leurs comportements être requalifiés en abus.
 
 ## Décision de la commission : la commission des finances a adopté cet article ainsi modifié.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 ARTICLE 5 bis (nouveau)
 
@@ -941,7 +893,6 @@ Comme les rapporteurs l’ont rappelé dans le cadre du commentaire de l’artic
 - les parts de placements collectifs (actions de sociétés d’investissement à capital variable, fonds communs de placement, organismes de placement collectif en valeurs mobilières) investis à au moins 75 % en actions et titres de sociétés ayant leur siège dans l’Union européenne ou dans un État de l’EEE (2° du I de l’article L. 221-31 du CMF).
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 Cet encadrement est la contrepartie de l’octroi d’un avantage fiscal, avec une exonération d’impôt sur le revenu au titre des produits et plus-values procurés par les placements effectués dans le cadre d’un PEA si aucun retrait ou rachat n’est intervenu sur le plan pendant cinq ans. À noter, pour les produits et plus-values procurés par des placements en titres non cotés, l’exonération est limitée à 10 % du montant des placements (5° bis de l’article 157 du code général des impôts).
 
@@ -958,7 +909,6 @@ Il modifie ainsi le 2° du I de l’article L. 221-31 du code monétaire et fina
 Alors que la commission a supprimé l’article 6 (cf. commentaire), relatif au dispositif « Madelin », qui vise à inciter à la souscription en numéraire au capital des sociétés, le présent article entend remplir une partie des objectifs poursuivis par cet article.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 Les représentants de France Invest ont en effet indiqué lors de leur audition que la dépense fiscale « Madelin » n’était plus nécessairement le canal à privilégier pour garantir un plus grand accès des particuliers au capital-investissement ou au capital-risque et ainsi soutenir l’amorce, le développement et l’expansion des jeunes entreprises.
 
@@ -967,7 +917,6 @@ En revanche, pour pallier une certaine méconnaissance du capital-risque, la sou
 ## Décision de la commission : la commission des finances a adopté cet article.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 ARTICLE 6
 
@@ -986,7 +935,6 @@ Les rapporteurs ont donc proposé à la commission d’attendre les résultats d
 La commission a supprimé cet article.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 I. LE DROIT EXISTANT : LA PROROGATION DU TAUX BONIFIÉ DE LA RÉDUCTION D’IMPÔT « IR-PME » JUSQU’À LA FIN DE L’ANNÉE 2023
 
@@ -1011,7 +959,6 @@ Pour être éligible au dispositif, le contribuable doit investir au sein d’un
 [^1]: 1 Article 26 de la loi n° 94-126 du 11 février 1994 relative à l’initiative et à l’entreprise individuelle. 2 Annexe I du règlement (UE) n° 651/2004 de la Commission du 17 juin 2014 déclarant certaines catégories d’aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 Le taux de la réduction d’impôt de droit commun est de 18 %. Il s’applique aux versements effectués au titre de la souscription en numéraire au capital initial ou aux augmentations de capital des entreprises entrant dans le champ d’application du dispositif.
 
@@ -1032,7 +979,6 @@ En effet, sa mise en place était subordonnée à la réponse de la Commission e
 [^4]: 4 Pour davantage de détails, le lecteur est invité à se reporter au commentaire de l’article 3 decies du projet de loi de finances pour 2023, dans le rapport général n° 115 (2022-2023) de M. Jean-François HUSSON, rapporteur général, fait au nom de la commission des finances, déposé le 17 novembre 2022.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 Dans le cadre de la loi de finances pour 20231, une quatrième prorogation a été votée, avec une application du taux bonifié transitoire aux versements effectués jusqu’au 31 décembre 2023. Son entrée en vigueur demeure toutefois conditionnée à la réponse de la Commission européenne.
 
@@ -1053,7 +999,6 @@ Or, pour ce faire, les investisseurs particuliers recourent le plus souvent à d
 [^1]: 1 Article 17 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023. 2 Rapport d’information de MM. Jean-François HUSSON et Albéric de MONTGOLFIER sur la protection des épargnants, fait au nom de la commission des finances n° 20 (2021-2022) – 6 octobre 2021.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 Les différents types de fonds de capital investissement
 
@@ -1078,7 +1023,6 @@ Des clauses « anti-abus » ont donc été introduites pour protéger les éparg
 [^1]: 1 Décret n° 2016-1532 du 15 novembre 2016 pris en application de l’article 18-III-B de la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 En pratique, l’AMF n’a jamais eu à refuser cet agrément, qui constitue surtout une barrière à l’entrée pour les nouveaux entrants. La règlementation actuelle ne semble donc pas suffisante pour accroître la taille des fonds fiscaux.
 
@@ -1097,7 +1041,6 @@ III. LA POSITION DE LA COMMISSION DES FINANCES : SUPPRIMER LE DISPOSITIF DANS L�
 À l’initiative de la commission des finances, le Sénat a constamment soutenu le dispositif « Madelin » en votant, dans le cadre de l’examen des projets de loi de finances, le rehaussement du taux bonifié transitoire de 25 % à 30 %. Il est en effet impératif qu’existent des produits d’épargne destinés à soutenir les entreprises, à renforcer les fonds propres des PME et à favoriser l’accessibilité du capital-investissement aux particuliers. Dans ce contexte, c’est le rôle des fonds fiscaux que de servir la meilleure performance possible aux ménages choisissant ces produits plus risqués.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 Le débat sur la bonification temporaire ou pérenne du taux de la réduction d’impôt « IR-PME » a donc déjà eu lieu à l’automne dernier, lors de l’examen du projet de loi de finances pour 2023. Dans le texte considéré comme adopté par l’Assemblée nationale en dernière lecture, le taux bonifié reste de 25 % et s’applique aux versements effectués jusqu’au 31 décembre 2023.
 
@@ -1112,7 +1055,6 @@ Compte tenu de l’ensemble de ces éléments, les rapporteurs ont proposé à l
 ## Décision de la commission : la commission des finances a supprimé cet article.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 ARTICLE 7
 
@@ -1129,7 +1071,6 @@ Concernant la transférabilité externe, la commission a adopté un amendement C
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 I. LE DROIT EXISTANT : UN DÉVELOPPEMENT DES POSSIBILITÉS DE TRANSFERT INTERNE QUI N’ASSURE PAS ENCORE UNE CONCURRENCE SUFFISANTE
 
@@ -1154,7 +1095,6 @@ Toutefois, afin de stabiliser l’épargne investie dans des contrats d’assura
 [^1]: 1 Chiffres communiqués par France Assureurs.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 Ce régime fiscal porte ses fruits, puisqu’actuellement, 70 % de l’encours de l’assurance vie a une durée supérieure à huit ans, la moyenne de durée de l’encours s’établissant à 12 ans2.
 
@@ -1173,7 +1113,6 @@ Plusieurs dispositifs ont donc visé à favoriser la transférabilité des contr
 [^1]: 1 Article 125-0 A du code général des impôts. 2 Données de France Assureurs. 3 Loi n°2005-845 du 26 juillet 2005 de sauvegarde des entreprises. 4 Bulletin officiel des impôts, 5 l-4-05 n° 182 du 4 novembre 2005.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 - l’article 9 de la loi de finances rectificative de 20131 permet la transformation sous certaines conditions, et sans perte d’antériorité fiscale, d’un contrat d’assurance vie en contrat eurocroissance ;
 
@@ -1190,7 +1129,6 @@ Les rapporteurs ont d’ailleurs souligné dans leur rapport d’octobre 2021 qu
 [^1]: 1 Loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013. 2 Article 72 de la loi n° 2019-486 du 22 mai 2019 relative à la croissance et à la transformation des entreprises. 3 Rapport d’information n° 20 de MM. Jean-François HUSSON et Albéric de MONTGOLFIER sur la protection des épargnants, fait au nom de la commission des finances (2021-2022) – 6 octobre 2021. 4 Données de France Assureurs. 5 P. 94 du rapport précité. 6 Article L. 132-22 du code des assurances.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Ils avaient alors avancé deux recommandations tendant, pour l’une, à préciser les modalités de transfert interne des contrats d’assurance vie pour harmoniser les politiques de traitement des demandes et garantir la possibilité à l’épargnant qui remplit les conditions de ce transfert de pouvoir le faire1 et, pour l’autre, à permettre une transférabilité totale des contrats d’assurance vie, sous réserve d’introduire des mesures permettant de juguler les risques inhérents à ces opérations2.
 
@@ -1213,7 +1151,6 @@ Le 1° du II simplifie l’article 125-0 A du CGI en renvoyant au nouvel article
 [^3]: 3 Amendement n° 384 rect. bis.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 D’autre part, le 2° du II vise ensuite à ouvrir un réel droit à la transférabilité externe. Ce faisant, il complète le I de l’article 125-0 A du CGI par un 3°, pour prévoir que le rachat total d’un bon ou d’un contrat, dès lors que ce dernier a une durée supérieure à huit ans et que l’intégralité des sommes reçues au titre de ce rachat est versée dans un bon ou contrat souscrit six mois avant la date dudit rachat n’entraîne pas les conséquences fiscales d’un dénouement. Il s’agit donc d’assurer la portabilité de l’antériorité fiscale d’un contrat d’assurance vie à un autre, y compris en cas de changement d’entreprise d’assurance.
 
@@ -1232,7 +1169,6 @@ En effet, l’initiative est laissée à l’épargnant, souvent mal informé de
 C’est pourquoi les rapporteurs estiment nécessaire de prévoir la portabilité de l’antériorité fiscale du contrat d’assurance vie en cas de transfert externe. Il s’agit non seulement de faire jouer la concurrence pour améliorer le service rendu à l’épargnant – tant en termes de conseil que de performance du produit – mais aussi d’ouvrir l’éventail des possibilités qui s’offrent à lui, pour plus de liberté de choix.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Si cette mesure s’accompagne d’un garde-fou, puisqu’elle ne concernerait que les contrats dont la durée est supérieure à huit ans, les rapporteurs ont été attentifs au rappel des risques – de crédibilité et d’importance variable – qui, malgré cela, pouvaient persister. Ceux-ci ne doivent toutefois pas être surestimés, puisque l’objectif de la facilitation du transfert externe est surtout l’amélioration, en amont de cet éventuel transfert, du service rendu à l’épargnant.
 
@@ -1251,7 +1187,6 @@ Par parallélisme avec le cas du transfert d’un plan d’épargne retraite à 
 [^1]: 1 Article L. 224-6 du code monétaire et financier.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 B. SOUTENIR LE DÉVELOPPEMENT DE LA TRANSFÉRABILITÉ EXTERNE
 
@@ -1272,7 +1207,6 @@ L’intérêt d’une telle disposition pour l’économie française paraît au
 [^1]: 1 Rapport précité, p. 98.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 ## 2. Des risques potentiels à ne pas occulter mais à ne pas surestimer non plus
 
@@ -1291,7 +1225,6 @@ Ensuite, en cas de mise en œuvre de la transférabilité externe – même ento
 En cas d’important retrait des fonds, dont trois quarts sont aujourd’hui investis en fonds euros, certains craindraient que, pour préserver la garantie sur les fonds euros, les assureurs finissent par augmenter les frais, voire suppriment la garantie. Toutefois, cet argument d’opposition à la transférabilité externe peut être repoussé en indiquant que dans une telle hypothèse, les fonds euros deviendraient si peu attractifs pour les épargnants en recherche de sécurité que ces derniers investiraient ailleurs. La perte anticipée pour les assureurs serait telle qu’ils n’auraient en fait d’autre choix que de préserver cette garantie.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 Pour ceux qui pourraient s’inquiéter d’un retrait massif et rapide des fonds investis dans les contrats d’assurance vie, ce qui serait déstabilisant pour le système financier, on peut ici rappeler que l’ACPR peut prendre des mesures telles que la suspension, la restriction ou encore l’interdiction temporaire de la libre disposition de tout ou partie des actifs de l’assureur1. De même, le Haut conseil de stabilité financière pourrait limiter temporairement les opérations sur les contrats d’assurance vie2.
 
@@ -1310,7 +1243,6 @@ Plus que jamais désireux de faire évoluer le marché de l’assurance vie vers
 [^1]: 1 Article L. 612-33 du code monétaire et financier 2 5° ter de l’article L. 631-2-1 du code monétaire et financier.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 La commission a ainsi adopté leur amendement COM-17, visant à prévoir que, dans le délai laissé à l’assureur pour opérer le rachat total du contrat, celui-ci puisse proposer à son client, en lieu et place du rachat, le transfert interne de son contrat.
 
@@ -1319,7 +1251,6 @@ Il reporte aussi l’application de ces dispositions aux rachats intervenant non
 ## Décision de la commission : la commission des finances a adopté cet article ainsi modifié.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 ARTICLE 7 bis (nouveau)
 
@@ -1340,7 +1271,6 @@ Aux termes du I de cet article, ces obligations comprennent la précision écrit
 [^1]: 1 Ordonnance n° 2018-361 du 16 mai 2018 relative à la distribution d’assurance. 2 Loi n° 2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique. 3 Directive (UE) 2016/97 du Parlement européen et du Conseil du 20 janvier 2016 sur la distribution d’assurances (refonte).
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 Le II définit le service de recommandation personnalisée, fourni avant la souscription ou l’adhésion au contrat, et prévoit qu’il consiste à expliquer au souscripteur ou adhérent éventuel en quoi, parmi différents contrats ou différentes options d’investissement au sein d’un contrat, certains d’entre eux sont plus adéquats à ses exigences et besoins, et en particulier plus adaptés à sa tolérance aux risques et à sa capacité à subir des pertes.
 
@@ -1359,7 +1289,6 @@ Il prévoit par ailleurs que le service de recommandation personnalisée, dans s
 [^1]: 1 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 ARTICLE 7 ter (nouveau)
 
@@ -1380,7 +1309,6 @@ La seule obligation explicitement prévue par la loi concerne donc l’exécutio
 Or l’activité de surveillance de l’ACPR a mis en évidence des abus de la part de certains assureurs dans le cadre du versement des prestations en assurance vie. Dans son rapport annuel pour 2021, elle signalait en effet qu’ils ne respectent pas toujours leurs engagements contractuels, en particulier concernant les tables de mortalité et taux techniques garantis, les modalités de calcul et d’attribution de la participation aux bénéfices, ou encore le respect des cantons réglementaires et contractuels. Ce constat concerne en particulier les contrats anciens, dont les clauses peuvent être très diverses et complexes1.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 II. LE DISPOSITIF PROPOSÉ : INSTITUER UNE OBLIGATION DE RESPECT DES ENGAGEMENTS CONTRACTUELS EN COURS D’EXÉCUTION DU CONTRAT
 
@@ -1401,7 +1329,6 @@ Il crée également un nouvel article L. 500-1 dans le code monétaire et financ
 [^1]: 1 Rapport annuel 2021 de l’Autorité de contrôle prudentiel et de résolution.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 ARTICLE 8
 
@@ -1428,7 +1355,6 @@ En outre, lors du versement de ces sommes dans le PER, l’épargnant pouvait b�
 [^1]: 1 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises. 2 Articles L. 224-1 et suivants du code monétaire et financier.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Selon les chiffres communiqués par les services ministériels, cette dépense fiscale a représenté en 2022 un coût de 13 millions d’euros.
 
@@ -1447,14 +1373,12 @@ Le devoir de conseil lors du transfert d’un contrat d’assurance vie vers un 
 [^1]: 1 « Le plan d’épargne retraite dépasse les attentes », Les Echos, 13 octobre 2022. 2 Rapport d’information n° 20 de MM. Jean-François HUSSON et Albéric de MONTGOLFIER sur la protection des épargnants, fait au nom de la commission des finances (2021-2022) – 6 octobre 2021. 3 Pages 106 et 107 du rapport précité ; Rapport du Comité consultatif du secteur financier (CCSF) de 2021 sur les nouveaux plans d’épargne retraite, p. 16.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 Certes, l’efficacité de ce dispositif s’avère encore modérée, avec seulement 13 millions d’euros concernés en 2022. Mais il a le mérite d’encourager, ne serait-ce que faiblement, la migration de l’épargne vers les PER et les épargnants à s’approprier ce nouvel instrument financier « grand public », tout en stabilisant sur longue période une épargne importante à même de financer l’économie réelle. En effet, à la différence des sommes investies dans un contrat d’assurance vie, qui peuvent être retirées à tout moment, celles qui sont placées sur un PER sont en revanche, sauf exception, immobilisées jusqu’à l’âge de la retraite, ce qui permet de financer des investissements de long terme.
 
 ## Décision de la commission : la commission des finances a adopté cet article sans modification.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 ARTICLE 9
 
@@ -1481,7 +1405,6 @@ Les PER compte-titres, qui pourraient constituer une alternative, ne rencontrent
 [^1]: 1 Rapport d’information n° 20 de MM. Jean-François HUSSON et Albéric de MONTGOLFIER sur la protection des épargnants, fait au nom de la commission des finances (2021-2022) – 6 octobre 2021. 2 Rapport précité, p. 108.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 Dans un contexte d’allongement de l’espérance de vie, d’incertitudes quant à la viabilité de notre système de retraite, et afin de maintenir le niveau de vie à l’âge de la retraite, il paraît pourtant particulièrement dommageable de ne pas disposer de produits d’épargne retraite peu chargés en frais. Cela est d’autant plus regrettable que, comme les rapporteurs le soulignaient dans leur rapport d’information, les supports d’investissement fonctionnant en gestion passive, qui répliquent les indices boursiers1, remplissent bien le double objectif d’un rendement appréciable sur le long terme – qui est l’horizon de l’épargne retraite – et d’un niveau de frais limité.
 
@@ -1498,7 +1421,6 @@ Si, du fait de son caractère obligatoire et indissociable d’une réforme ayan
 [^1]: 1 Des innovations existent en la matière : certains fonds indiciels cotés répliquent des indices sectoriels, voire des indices de marché obligataire. 2 Recommandation n° 13 du rapport précité. 3 Nest, the National Employment Savings Trust. Corporation annual report and accounts.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 II. LE DISPOSITIF PROPOSÉ : CONFIER À LA CAISSE DES DÉPÔTS LA GESTION D’UN FONDS DE FONDS INDICIELS COTÉS DISTRIBUÉ DANS LES PLANS D’ÉPARGNE RETRAITE.
 
@@ -1517,7 +1439,6 @@ Si certaines personnes entendues en audition par les rapporteurs ont pu faire ap
 [^1]: 1 Article L. 221-30 du code monétaire et financier. 2 Article L. 221-32-1 du code monétaire et financier.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 En revanche, il apparaît opportun de reporter l’entrée en vigueur de l’article, d’abord pour permettre à la Caisse des dépôts de mettre en place ce fonds, mais aussi, et surtout, pour laisser le temps aux acteurs de mettre en place une offre d’ETF dans laquelle elle pourrait venir puiser.
 
@@ -1526,7 +1447,6 @@ En cohérence avec la date d’entrée en vigueur prévue pour l’article 3, la
 ## Décision de la commission : la commission des finances a adopté cet article ainsi modifié.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 ARTICLE 10
 
@@ -1547,7 +1467,6 @@ Pour que ce modèle fonctionne, et pour écarter toute suspicion de complaisance
 La commission a supprimé cet article.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 I. LE DROIT EXISTANT : LA RÉFORME DU COURTAGE EN ASSURANCE ET DU COURTAGE EN OPÉRATIONS DE BANQUE ET EN SERVICES DE PAIEMENT EST ENTRÉE EN VIGUEUR LE 1ER AVRIL 2022
 
@@ -1566,7 +1485,6 @@ Les statuts des intermédiaires vers lesquels les épargnants peuvent se tourner
 [^1]: 1 Rapport d’information de MM. Jean-François HUSSON et Albéric de MONTGOLFIER sur la protection des épargnants, fait au nom de la commission des finances n° 20 (2021-2022) – 6 octobre 2021. 2 Loi n° 89-1014 du 31 décembre 1989 portant adaptation du code des assurances à l’ouverture du marché européen.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 Aujourd’hui, en application de l’article L. 512-1 du code des assurances, cette mission est assurée par l’Orias, structure bénéficiant du statut d’association loi 1901. Le champ de l’obligation d’immatriculation sur le registre, public, a été progressivement étendu. Il inclut désormais1 :
 
@@ -1593,7 +1511,6 @@ Aux termes des articles R. 514-1 du code des assurances et R. 546-5 du code mon�
 [^1]: 1 Orias, rapport annuel pour l’année 2021. 2 À noter que ce statut est amené à disparaître dans le cadre de l’adaptation du droit national au règlement (UE) 2020/1503 du Parlement européen et du Conseil du 7 octobre 2020 relatif aux prestataires européens de services de financement participatif pour les entrepreneurs. 3 Orias, rapport annuel pour l’année 2021. 4 Orias, rapport annuel pour l’année 2021.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 Ce contrôle de l’honorabilité par l’Orias ne concerne que les dirigeants des intermédiaires qui doivent s’immatriculer, et non pas les salariés. Pour ces derniers, le contrôle incombait jusqu’au mois d’avril 2022 à leur employeur, sur la base d’une attestation sur l’honneur ou d’une copie de l’extrait du casier judiciaire, une garantie moins fiable qu’une interrogation directe du casier judiciaire national.
 
@@ -1606,7 +1523,6 @@ Lors de son examen, Albéric de Montgolfier, rapporteur, avait salué la premiè
 [^1]: 1 Loi n° 2021-402 du 8 avril 2021 relative à la réforme du courtage de l’assurance et du courtage en opérations de banque et en services de paiement. 2 Autorité de contrôle prudentiel et de résolution, « Réforme du courtage : entrée en vigueur le 1er avril 2022 ». 3 Pour davantage de détails, le lecteur est invité à se reporter au rapport n° 331 (2020-2021) de M. Albéric de MONTGOLFIER, fait au nom de la commission des finances, déposé le 3 février 2021.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 II. LE DISPOSITIF PROPOSÉ : CONFIER À L’ORIAS LE CONTRÔLE DE L’HONORABILITÉ DES DIRIGEANTS ET DES SALARIÉS DES INTERMÉDIAIRES IMMATRICULÉS AUPRÈS DE CE REGISTRE
 
@@ -1625,7 +1541,6 @@ Il ressort des auditions menées dans le cadre de l’examen de la présente pro
 Tenant compte à la fois de l’entrée en vigueur de la loi relative à la réforme du courtage et du manque de moyens de l’Orias, les rapporteurs ont proposé à la commission de supprimer cet article (amendement COM-22). Ils soulignent toutefois que le système mis en place par la loi précitée reste
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 ## insuffisamment optimal et suppose une vigilance accrue de la part des autorités de supervision.
 
@@ -1638,7 +1553,6 @@ Ainsi, comme les rapporteurs ont pu le dire dès leur rapport sur la protection 
 ## Décision de la commission : la commission des finances a supprimé cet article.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 ARTICLE 11
 
@@ -1659,7 +1573,6 @@ Il est également prévu que le Gouvernement remette au Parlement une évaluatio
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 ## I. LE DROIT EXISTANT : LES DISPOSITIFS D’INCITATION FISCALE À L’INVESTISSEMENT LOCATIF DEMEURENT PEU ENCADRÉS
 
@@ -1678,7 +1591,6 @@ Il prend la forme d’une réduction d’impôt sur le revenu pour les particuli
 [^1]: 1 Rapport d’information de MM. Jean-François HUSSON et Albéric de MONTGOLFIER sur la protection des épargnants, fait au nom de la commission des finances n° 20 (2021-2022) – 6 octobre 2021. 2 Il s’agit notamment de louer le bien en respectant des plafonds de loyer, de le louer sur une durée de six à neuf ans, prolongeable à douze ans, et de le louer à des ménages dont les ressources sont inférieures à un plafond. 3 Ces taux sont ceux qui s’appliquent à compter du 1er janvier 2023. Ils étaient auparavant de 12 % pour un engagement de six ans, 18 % pour un engagement de neuf ans et 21 % pour un engagement de 12 ans. Ils seront de respectivement 9 %, 12 % et 14 % à compter du 1er janvier 2024.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Le coût prévisionnel de cette dépense fiscale est estimé à 1,5 milliard d’euros en 2023, pour près de 300 000 ménages bénéficiaires1. C’est le dispositif fiscal d’incitation à l’investissement dans le logement locatif le plus coûteux, mais il en existe d’autres, encore en vigueur ou en voie d’extinction.
 
@@ -1691,7 +1603,6 @@ Enfin, le taux de la réduction d’impôt sur le revenu dite « Censi-Bouvard �
 [^1]: 1 Évaluations des voies et moyens, tome II « Les dépenses fiscales », annexe au projet de loi de finances pour 2023. 2 Ibid. 3 Loi n° 2003-710 du 1er août 2003 d’orientation et de programmation pour la ville et la rénovation urbaine. 4 Évaluations des voies et moyens, tome II « Les dépenses fiscales », annexe au projet de loi de finances pour 2023. 5 Article 74 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022. 6 Évaluation des voies et moyens, tome II « Les dépenses fiscales », annexe au projet de loi de finances pour 2023.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 ## 2. Un risque de « cécité fiscale » insuffisamment pris en compte
 
@@ -1712,7 +1623,6 @@ Les principales règles visent à encadrer la publicité relative aux opération
 [^1]: 1 Inspection générale des finances, « Évaluation du dispositif d’aide fiscale à l’investissement locatif Pinel », novembre 2019.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 ## mention indiquant que le non-respect des engagements de location entraîne la perte du bénéfice des incitations fiscales.
 
@@ -1731,7 +1641,6 @@ Il existe tout d’abord une « zone d’ombre » en matière de contrôle des o
 [^1]: 1 Article 68 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018 modifiant l’article 199 novovicies du code général des impôts et décret n° 2019-1426 du 20 décembre 2019 pris pour l’application du X bis de l’article 199 novovicies du code général des impôts et relatif au plafonnement des frais et commissions des intermédiaires intervenant lors d’une acquisition de logement bénéficiant de la réduction d’impôt prévue à cet article.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 intervient désormais sur les « biens divers »1, qui correspondent à des investissements atypiques, par exemple le vin, les œuvres d’art ou le photovoltaïque. Les intermédiaires en biens divers sont définis à l’article L. 551-1 du code monétaire et financier (CMF), qui précise également les règles applicables à leurs communications à caractère promotionnel : identification du support en tant que tel, contenu exact, clair et non trompeur, compréhension des risques afférents au placement. Le même article donne le droit à l’AMF de se faire communiquer tous documents, quel qu’en soit le support, permettant de s’assurer de la conformité des propositions d’investissement en biens divers.
 
@@ -1750,7 +1659,6 @@ Les 1° et 2° du I du présent article complètent le titre V du livre V du cod
 [^1]: 1 Aux termes de l’article L. 551-1 du code monétaire et financier, un bien divers est un bien qui offre une promesse de rendement récurrent associé à un service de gestion.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 - toute personne qui, directement ou indirectement, par voie de communication à caractère promotionnel ou de démarchage, propose à un client ou à un client potentiel d’acquérir un logement dans les conditions prévues aux articles 199 novovicies (« Pinel »), 199 undecies A et 199 undecies C (« Girardin ») du code général des impôts ;
 
@@ -1769,7 +1677,6 @@ Par ailleurs, le II du présent article prévoit que le Gouvernement remette au 
 Enfin, le III du présent article précise que ces dispositions entrent en vigueur le 1er janvier 2024.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 III. LA POSITION DE LA COMMISSION DES FINANCES : AJUSTER LE DISPOSITIF TOUT EN CONSERVANT LE DOUBLE IMPÉRATIF D’UNE MEILLEURE INFORMATION ET D’UNE PLUS GRANDE PROTECTION DES ÉPARGNANTS S’ENGAGEANT DANS UN INVESTISSEMENT LOCATIF DÉFISCALISÉ
 
@@ -1784,7 +1691,6 @@ Par conséquent, l’amendement COM-23, en réécrivant le présent article, en 
 - parallèlement, les exigences en matière de publicité sont renforcées. En plus de permettre de raisonnablement comprendre les risques afférents à l’investissement, les supports de communication à caractère promotionnel devront informer sur le risque de perte de l’avantage fiscal en cas de non-obtention, de non-renouvellement, de retrait ou de transfert de l’autorisation administrative d’exploitation de l’établissement dans lequel se situe le logement concerné ou de tout acte administratif conditionnant une activité prévue dans cet établissement. Cette précision vise notamment à mieux informer les épargnants investissant dans un établissement d’hébergement pour personnes âgées et dépendantes (Ehpad) ;
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 - les vendeurs devront obligatoirement remettre à l’épargnant une notice d’information, dont le contenu sera fixé par décret mais qui devra à tout le moins rappeler les risques encourus pour tout investissement dans le logement locatif, y compris celui de perdre l’avantage fiscal. Cette notice d’information peut être assimilée au document préalable obligatoire prévu pour les investissements dans des biens divers. Le délai de rétractation du potentiel acquéreur ne courra qu’à compter de la réception de cette notice ;
 
@@ -1799,7 +1705,6 @@ Ils demeurent toutefois convaincus que le modèle de régulation des biens diver
 ## Décision de la commission : la commission des finances a adopté cet article ainsi modifié.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 ARTICLE 12
 
@@ -1824,7 +1729,6 @@ D’après les données transmises dans le cadre du rapport d’information sur 
 [^1]: 1 Rapport d’information de MM. Jean-François HUSSON et Albéric de MONTGOLFIER sur la protection des épargnants, fait au nom de la commission des finances n° 20 (2021-2022) – 6 octobre 2021. 2 D’après les données transmises aux rapporteurs dans le cadre de la préparation du rapport d’information sur la protection des épargnants.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 Les acteurs du financement participatif prennent donc une importance croissante, et avec eux les enjeux en matière de diligence, de protection du système financier et de protection des épargnants, pour éviter que les participants de bonne foi ne se trouvent victimes d’abus ou ne participent à leur insu à des circuits financiers douteux voire illégaux.
 
@@ -1839,7 +1743,6 @@ Des efforts ont toutefois été engagés, au niveau national comme européen, po
 [^1]: 1 Rapport du Conseil d’orientation de la lutte contre le blanchiment de capitaux et le financement du terrorisme (COLB) – « Analyse nationale des risques de blanchiment de capitaux et de financement du terrorisme en France », septembre 2019. 2 Les minibons sont des bons de caisse spécifiques au financement participatif. Il s’agit de titres nominatifs et non négociables émis par les sociétés et délivrés en contrepartie d’un prêt assorti d’un taux conventionnel fixe et plafonné. Par dérogation aux bons de caisse, les minibons peuvent être émis par l’intermédiaire d’un prestataire de services d’investissement ou d’un conseiller en financement participatif au moyen d’un site internet et pour le compte de sociétés par actions et de sociétés à responsabilité limitée dont le capital est intégralement libéré. Les minibons seront supprimés à compter du 10 novembre 2023, date d’entrée en vigueur du règlement européen du 7 octobre 2020 sur les prestataires de services de financement participatif.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 Ce cadre1 a été profondément rénové avec l’adoption du règlement européen du 7 octobre 2020 relatif aux prestataires européens de services de financement participatif pour les entrepreneurs2 et sa transposition par l’ordonnance du 22 décembre 2021 modernisant le cadre relatif au financement participatif3, modifiée par l’ordonnance du 14 septembre 20224.
 
@@ -1852,7 +1755,6 @@ Il convient désormais de distinguer :
 [^1]: 1 Pour plus de détails, le lecteur est invité à se reporter au commentaire de l’article 41 du projet de loi portant diverses dispositions d’adaptation au droit de l’Union européenne dans le domaine des transports, de l’environnement, de l’économie et des finances - Avis n° 569 (2020-2021) de M. Hervé MAUREY, fait au nom de la commission des finances, déposé le 12 mai 2021. 2 Règlement (UE) 2020/1503 du Parlement européen et du Conseil du 7 octobre 2020 relatif aux prestataires européens de services de financement participatif pour les entrepreneurs, et modifiant le règlement (UE) 2017/1129 et la directive (UE) 2019/1937. 3 Ordonnance n° 2021-1735 du 22 décembre 2021 modernisant le cadre relatif au financement participatif. 4 Ordonnance n° 2022-1229 du 14 septembre 2022 modifiant l’ordonnance n° 2021-1735 du 22 décembre 2021 modernisant le cadre relatif au financement participatif et l’ordonnance n° 2022-230 du 15 février 2022 relatif aux titres III à VIII de la partie législative du livre VII du code monétaire et financier. 5 Après avis conforme de l’Autorité de contrôle prudentiel et de résolution (ACPR) pour tous les prestataires ayant une activité de facilitation d’octroi de prêts.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 - pour les acteurs intervenant sur de l’obligataire et des activités non commerciales, ils pourraient devoir demander le statut de prestataires de services d’investissement (PSI), relevant de l’AMF. Des exigences particulières s’imposent aux PSI en matière de lutte contre le blanchiment de capitaux et le financement du terrorisme.
 
@@ -1869,7 +1771,6 @@ Le 2° du I du présent article complète par la même obligation l’article L.
 Le II du présent article prévoit que ces nouvelles dispositions s’appliquent aux projets pour lesquels les IFP et les PSFP ont mis en relation les porteurs de ces projets et les personnes les finançant à compter du 1er janvier 2023.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 III. LA POSITION DE LA COMMISSION DES FINANCES : L’HARMONISATION DES OBLIGATIONS DÉCLARATIVES DES ACTEURS DU FINANCEMENT PARTICIPATIF EST PRIMORDIALE POUR MIEUX LES ENCADRER
 
@@ -1886,7 +1787,6 @@ Compte tenu de ces éléments, et pour éviter les redondances, les rapporteurs 
 ## Décision de la commission : la commission des finances a adopté cet article ainsi modifié.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 ARTICLE 13 (nouveau)
 
@@ -1913,7 +1813,6 @@ Il peut s’agir de manquements :
 - « aux obligations résultant des règlements européens, des dispositions législatives ou réglementaires ou des règles professionnelles visant à protéger les investisseurs contre les opérations d’initiés, les manipulations de marché et la divulgation illicite d’informations privilégiées mentionnées aux c et d du II de l’article L. 621-15 [du CMF], ou à tout autre manquement de nature à porter atteinte à la protection des investisseurs, au bon fonctionnement des marchés ou à tout autre manquement aux obligations relatives à la lutte contre le blanchiment des capitaux et le financement du terrorisme prévues aux chapitres I et II du titre VI du livre V du [même] code »;
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 - « aux obligations résultant des règlements européens, des dispositions législatives ou réglementaires visant à protéger les investisseurs et le marché contre les opérations d’initié, les manipulations de marché et la divulgation illicite d’informations privilégiées mentionnées aux c et d du II de l’article L. 621-15 [du CMF], commis sur le territoire français et concernant des instruments financiers, des unités mentionnées à l’article L. 229-7 du code de l’environnement ou des actifs mentionnés au II de l’article L. 421-1 du [même] code admis aux négociations sur un marché réglementé d’un autre État membre de l’Union européenne ou partie à l’accord sur l’Espace économique européen ou pour lesquels une demande d’admission aux négociations sur un tel marché a été présentée ».
 
@@ -1932,7 +1831,6 @@ Ces manquements sont de trois types : manquements aux règles visant à protége
 Comme indiqué supra, l’AMF dispose, d’une part, d’un pouvoir d’injonction «directe » ou « administrative » lui permettant d’ordonner aux personnes concernées de mettre fin aux manquements constatés par le collège de l’AMF, et, d’autre part, d’un pouvoir d’injonction « indirecte » ou « judiciaire », par l’intermédiaire du président du tribunal judiciaire de Paris. Or, seule l’injonction « judiciaire » est actuellement assortie d’une astreinte.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 Le présent article introduit par la commission des finances corrige cette différence en prévoyant, à l’article L. 621-14 du code monétaire et financier, que le collège puisse assortir ses injonctions administratives d’une astreinte dont il fixerait le montant et qui serait versée au budget de l’État.
 
@@ -1943,7 +1841,6 @@ En assortissant l’injonction « administrative » d’une astreinte, il s’ag
 ## Décision de la commission : la commission des finances a adopté cet article.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 ARTICLE 14 (nouveau)
 
@@ -1972,7 +1869,6 @@ PUBLIC DE PARTS SOCIALES
 Aux termes de l’article L. 411-1 du code monétaire et financier (CMF), il est interdit à toute personne ou entité n’y ayant pas été autorisée par la loi de procéder à une offre au public de titres financiers ou de parts sociales, à peine de nullité des contrats conclus ou des titres ou parts sociales émis. Le qualificatif « d’offre au public » s’applique dès lors que des moyens de communication ont été mobilisés pour toucher un large public.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 Or, selon les dispositions de l’article L. 621-9 du CMF, relatives aux contrôles et aux enquêtes de l’Autorité des marchés financiers (AMF), cette dernière ne peut veiller à la régularité que des offres au public de parts sociales de sociétés coopératives, de sociétés constituées sous la forme de sociétés anonymes ainsi que des offres au public de certificats mutualistes.
 
@@ -1993,7 +1889,6 @@ C’est pour ces raisons que l’AMF contrôle ces offres au public pour s’ass
 [^1]: 1 Autorité des marchés financiers, « Prospectus établi pour l’offre au public de parts sociales des banques mutualistes ou coopératives », applicable depuis le 3 décembre 2019 ; « Informations à fournir dans le cadre d’une offre au public de parts sociales de société coopérative constituée sous forme de société anonyme », applicable depuis le 19 décembre 2019.
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 L’AMF a été confrontée en 2017 à une société qui a contourné la condition de constitution sous la forme d’une société anonyme pour proposer aux épargnants d’investir dans des parts sociales. Des rendements de 6 % à 7 % étaient promis, avec un « capital garanti ». L’AMF avait fait part de son mécontentement et avait appelé les associations professionnelles des conseillers en investissements financiers (CIF) à la plus grande vigilance sur ce point, estimant que le schéma mis en place constituait un contournement artificiel des règles. Toutefois, la commission des sanctions n’était pas compétente pour les sanctionner.
 
@@ -2008,7 +1903,6 @@ Sécuriser le champ de compétences de l’AMF sur les offres au public de parts
 ## Décision de la commission : la commission des finances a adopté cet article.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 ARTICLE 15 (nouveau)
 
@@ -2033,7 +1927,6 @@ En vertu de l’article L. 621-1 du code monétaire et financier (CMF), l’Auto
 Pour remplir ses missions, l’AMF peut mener des contrôles et des enquêtes et ses agents peuvent, pour la recherche d’infractions, demander la communication de tous documents, quel qu’en soit le support, convoquer toute personne susceptible de leur fournir des informations et accéder aux locaux à usage professionnel (article L. 621-10 du CMF). Les enquêteurs et les contrôleurs peuvent également mettre en œuvre des pouvoirs coercitifs, lors des opérations dites de « visites domiciliaires ».
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 Régies par l’article L. 621-12 du CMF, les visites domiciliaires sont utilisées dans le cadre de la recherche d’infractions et de faits susceptibles d’être qualifiés de délit contre les biens et d’être sanctionnés par la commission des sanctions de l’AMF.
 
@@ -2050,7 +1943,6 @@ Le présent article, issu de l’amendement COM-27 proposé par les rapporteurs,
 Le 1° du présent article prévoit ainsi que, dans son ordonnance, le juge des libertés et de la détention ne désigne plus nominativement un officier de police judiciaire pour assister les enquêteurs de l’AMF dans leurs opérations de visite domiciliaire, mais désigne simplement le chef de service territorialement compétent. Il reviendra ensuite à ce dernier de désigner le ou les officiers concernés, suivant leur disponibilité. La désignation nominative est aujourd’hui très contraignante, ne serait-ce que si, le jour de la visite, l’officier a été appelé pour une intervention urgente ou s’avère absent pour raison de santé, voire si la visite est décalée et qu’il n’est plus disponible. Dans ce cas, l’ordonnance n’est plus valide et une nouvelle requête doit être présentée au juge.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 Ce même 1° précise également que les officiers de police judiciaire présents lors de la visite domiciliaire pourront désormais apporter leur concours aux enquêteurs, en procédant le cas échéant aux réquisitions nécessaires. Il peut s’agir par exemple de recourir à un serrurier si l’occupant des lieux est absent.
 
@@ -2061,7 +1953,6 @@ L’encadrement des visites domiciliaires par l’autorité judiciaire n’est d
 ## Décision de la commission : la commission des finances a adopté cet article.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 ARTICLE 16 (nouveau)
 
@@ -2086,7 +1977,6 @@ Les poursuites et sanctions pour entrave visent à prévenir les comportements d
 Aux termes du f) de l’article L. 621-15 du code monétaire et financier, la commission des sanctions peut dès lors, à l’issue d’une procédure contradictoire, prononcer une sanction à l’encontre de toute personne qui, dans le cadre d’une enquête ou d’un contrôle, et sous réserve de la préservation d’un secret légalement protégé et opposable à l’AMF, refuse :
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 - de donner accès à un document, quel qu’en soit le support, et d’en fournir une copie ;
 
@@ -2113,7 +2003,6 @@ En revanche, il convient de relever que, prise indépendamment, chacune des disp
 [^1]: 1 Décision n° 2021-965 QPC du 28 janvier 2022.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 II. LE DISPOSITIF PROPOSÉ : MAINTENIR LE MANQUEMENT ADMINISTRATIF D’ENTRAVE POUR ASSURER LA PLEINE EFFECTIVITÉ DES CONTRÔLES ET DES ENQUÊTES DE L’AMF
 
@@ -2128,7 +2017,6 @@ L’ajout de la sanction administrative, dans le cadre de la loi du 26 juillet 2
 [^1]: 1 Loi n° 2013-672 du 26 juillet 2013 de séparation et de régulation des activités bancaires. 2 Commentaire de la décision n° 2021-965 QPC du 28 janvier 2022.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 ARTICLE 17 (nouveau)
 
@@ -2153,7 +2041,6 @@ Aux termes de l’article L. 621-22 du code monétaire et financier (CMF), l’A
 [^1]: 1 Autorité des marchés financiers et Compagnie nationale des commissaires aux comptes, « Guide des relations entre l’Autorité des marchés et les commissaires aux comptes », mise à jour avril 2022.
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 L’article L. 621-23 du CMF précise que les commissaires aux comptes des sociétés de gestion de portefeuille et des prestataires de services de communication de données sont déliés du secret professionnel à l’égard de l’Autorité des marchés financiers (AMF). Ils sont également tenus de lui signaler dans les meilleurs délais tout fait ou décision de nature :
 
@@ -2176,7 +2063,6 @@ Enfin, le commissaire aux comptes formule une impossibilité de certifier lorsqu
 Source : compagnie nationale des commissaires aux comptes, « NEP 700. Rapports du commissaire aux comptes sur les comptes annuels et consolidés », 11 octobre 2018
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 II. LE DISPOSITIF PROPOSÉ : RENFORCER LE DEVOIR DE SIGNALEMENT DES COMMISSAIRES AUX COMPTES POUR MIEUX ANTICIPER LES DIFFICULTÉS DE CERTAINS FONDS, AU BÉNÉFICE DES INVESTISSEURS
 
@@ -2191,7 +2077,6 @@ Le devoir de signalement des commissaires aux comptes est primordial pour l’AM
 ## Décision de la commission : la commission des finances a adopté cet article.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -2210,7 +2095,6 @@ Comment faire, dès lors, pour mieux protéger les épargnants ? La proposition 
 Je vous propose de parcourir ces dispositions, en vous présentant au fur et à mesure nos amendements. Vous avez dû voir que nous en proposons un certain nombre sur les articles initiaux, qui seraient tous modifiés sauf un, ainsi que des dispositifs complémentaires. Ces aménagements résultent des importants travaux que nous avons menés depuis le début de l’année, avec quatorze auditions et trois contributions écrites reçues.
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 Je commencerai par les frais. Sans revenir sur l’ensemble des calculs et simulations que nous avions réalisés dans le cadre du rapport d’information, rappelons simplement que la part de la performance captée par les frais est de plus en plus élevée à long terme, au détriment des épargnants. Je citerai un chiffre : à dix ans 17 % de la performance est captée par les frais et à quarante ans 57 %.
 
@@ -2227,7 +2111,6 @@ Nous vous proposons une réécriture globale de l’article pour nous assurer de
 Sur les frais, nous avons deux moyens d’agir. Le premier, nous venons d’en parler, c’est celui d’interdire ceux qui nous paraissent inopportuns ou redondants. Si c’est possible sur les commissions de mouvement, qui constituent une spécificité française, c’est plus difficile sur d’autres – il nous faut respecter le cadre européen et la liberté économique des acteurs. Le deuxième moyen d’action, indirect, mais aussi très efficace, c’est de garantir les conditions d’un choix éclairé pour les épargnants.
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 En assurant une transparence accrue sur la performance nette des produits, en tenant compte de tous les frais, les épargnants seront en mesure de choisir les produits les plus rentables et adaptés à leurs besoins. L’affichage de leur coût complet doit conduire à stimuler la concurrence entre les acteurs et exercer une pression à la baisse sur les frais. Il existe certes aujourd’hui un certain nombre de comparateurs, mais il reste néanmoins très difficile de parvenir à une réelle transparence en ce qui concerne l’ensemble des frais : à la souscription, à la sortie, en cours de vie du produit, etc.
 
@@ -2242,7 +2125,6 @@ L’article 4, pour lequel nous proposons également un certain nombre d’amél
 Dans un format qui rappelle celui de l’Observatoire des tarifs bancaires, le CCSF sera chargé de suivre les pratiques tarifaires de l’assurance vie et des plans d’épargne en actions (PEA). Par ailleurs, les informations transmises ne se baseront plus seulement sur la performance annuelle, mais sur la performance pluriannuelle des produits. Cet article constitue une véritable avancée, avec un classement des unités de compte par ordre décroissant de performance nette.
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 Au sein du chapitre III de la PPL, relatif au développement et à l’adaptation des produits d’épargne, des articles lèvent les contraintes pesant sur certains produits d’épargne tandis que d’autres tendent à encourager une véritable concurrence sur le marché de l’épargne.
 
@@ -2259,7 +2141,6 @@ Il s’agit d’abord de lever les obstacles au développement de la transférab
 S’agissant du second volet, l’article 7 autorise le transfert externe des contrats d’assurance vie avec portabilité de l’antériorité fiscale. Des situations aberrantes ont été évoquées lors de l’examen du projet de loi de finances ; je pense à la fermeture des comptes clients d’ING et à leur transfert chez Boursorama, sans que le souscripteur ait eu son mot à dire. Le transfert externe est possible en matière d’assurance dommages, d’assurance emprunteur, d’assurance véhicule, on peut même changer de banque, mais curieusement on ne peut pas changer de contrats d’assurance vie sans devoir procéder à un rachat, alors même que l’on a respecté huit ans d’engagement.
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 Sans nier les risques évoqués par plusieurs acteurs, il convient d’avoir une vision nuancée des effets attendus de cette mesure : elle ne porterait que sur les contrats de plus de huit ans et elle pourrait améliorer la qualité des conseils prodigués aux épargnants, qui auraient d’autant moins de raisons de quitter leur assureur. Les assureurs pourraient également trouver des moyens de fidéliser leurs clients via la mise en place de bonus, par exemple. Notre objectif, ici, est simple : éviter aux épargnants d’être captifs et susciter une plus grande concurrence, ce qui encouragerait, en amont, des pratiques de conseil plus actives et plus adaptées aux besoins des épargnants de la part des assureurs. Il vous sera d’ailleurs proposé de préciser qu’en cas de rachat du contrat, l’assureur peut proposer à l’assuré des options de transfert interne.
 
@@ -2276,7 +2157,6 @@ L’article 9 confie à la Caisse des dépôts et consignations (CDC) la gestion
 J’en termine par le chapitre IV, qui contient les dispositions visant à mieux encadrer les acteurs et les intermédiaires sur le marché de l’épargne.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 L’article 10 visait initialement à confier à ’l’organisme pour le registre unique des intermédiaires en assurance, banque et finance (Orias) le contrôle de l’honorabilité des dirigeants et des salariés des intermédiaires immatriculés auprès de ce registre. Certains d’entre vous s’en souviendront, c’est ce que le Sénat avait proposé dans le cadre de l’examen de la proposition de loi relative à la réforme du courtage de l’assurance et du courtage en opérations de banque et en services de paiement.
 
@@ -2291,7 +2171,6 @@ Or des ménages peu avertis ne savent pas toujours distinguer les offres fraudul
 Nous proposons donc un encadrement plus strict de ces offres et du travail des intermédiaires. Tout d’abord, les exigences en matière de publicité seront renforcées pour indiquer l’ensemble des risques de ces investissements. Ensuite, une notice d’information devra obligatoirement être remise à l’épargnant avant qu’il ne signe le contrat. Tout manquement sera sanctionné par les agents de la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF), qui pourront infliger des amendes administratives allant jusqu’à 375 000 euros pour une personne morale. Aujourd’hui, les contrôles actuels ne se font qu’a posteriori, à la suite de plaintes d’épargnants ayant acheté un logement étudiant là où il n’y a pas ou peu d’étudiants et donc sans avoir été informés de la faible demande locative.
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 Nous maintenons également une demande de rapport au Gouvernement, pour évaluer les moyens nécessaires à la mise en place d’un contrôle systématique des offres d’investissement défiscalisées dans le logement et des documents précontractuels. Ce contrôle constitue une étape supplémentaire, et cruciale, dans le développement d’un véritable contrôle a priori des offres d’investissements défiscalisés. C’est à terme le seul moyen de protéger les épargnants et de leur assurer l’information la plus transparente possible sur ces offres.
 
@@ -2306,7 +2185,6 @@ L’amendement COM-26 clarifie les compétences de l’AMF sur les offres au pub
 L’amendement COM-27 vise à faciliter les visites domiciliaires des enquêteurs de l’AMF, sous le contrôle du juge des libertés et de la détention. Concrètement, nous souhaitons mettre fin à quelques absurdités. Par exemple, en l’état du droit, l’officier de police judiciaire (OPJ) qui accompagne les enquêteurs doit être désigné nominativement. En conséquence, si la date est décalée et que l’officier n’est plus disponible, il est impossible de procéder à la visite. De même, le premier juge saisi ne peut pas confier à un autre juge plus proche du lieu visité le soin d’intervenir en cas de difficulté. C’est à lui de se déplacer, même à plusieurs centaines de kilomètres et dans le cas de visites concomitantes.
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 L’amendement COM-28 tire les conséquences d’une décision du Conseil constitutionnel, qui a déclaré non conforme à la Constitution le cumul du délit d’entrave et du manquement d’entrave, sanctionné par l’AMF. Or le délit n’est quasiment jamais utilisé, avec seulement deux condamnations depuis 2009. En revanche, le manquement était fréquemment utilisé par le collège de l’AMF, dans le cadre de la lutte contre les abus d’initiés, la diffusion de fausses informations ou encore le non-respect par les prestataires de leurs obligations professionnelles.
 
@@ -2323,7 +2201,6 @@ M. Albéric de Montgolfier, rapporteur. – Oui, nous avons tenu compte des audi
 Mme Christine Lavarde. – Je me félicite de l’examen de ce texte. Nous discutons depuis quelques années de la question de la transférabilité. Or tous ceux qui s’y opposent ont été jusqu’à présent incapables de prouver qu’il y aurait un vrai risque de déstabilisation du marché.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 Le marché de l’épargne est important. Les acteurs potentiellement intéressés par la transférabilité sont plutôt les détenteurs d’une assurance vie en unités de compte. Le marché de la bancassurance évolue considérablement, avec l’émergence récente des fintechs. Ces acteurs, qui cherchent à aller vers des solutions plus novatrices, permettront peut-être à la place financière de Paris de garder son leadership.
 
@@ -2338,7 +2215,6 @@ M. Michel Canévet. – À mon tour de féliciter nos deux rapporteurs, car ce s
 Mme Vanina Paoli-Gagin. – Le groupe Les Indépendants – République et Territoires approuve cette proposition de loi, qui, d’ailleurs, a été rédigée avant que l’inflation ne devienne si forte, ce qui en renforce encore l’intérêt.
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 J’ai déposé un amendement visant à empêcher l’application de frais sur les comptes des personnes défuntes. C’est une question de principe et de logique. Voilà un an, j’ai demandé à la Fédération bancaire française (FBF) ce qui justifiait l’application de frais sur des comptes qui sont, par définition, sans activité ; j’attends toujours une réponse… M. Maurey a déposé un amendement tendant à encadrer ces frais ; selon moi, il faut les interdire.
 
@@ -2357,7 +2233,6 @@ M. Rémi Féraud. – L’amélioration de la protection des épargnants est imp
 Néanmoins, il y a également, dans la proposition de loi, des aspects fiscaux. Je remercie les rapporteurs de proposer la suppression de l’article 6 ; même si c’est dans l’attente d’un rapport sur le sujet, cela change beaucoup l’appréciation que porte sur le texte le groupe Socialiste, Écologiste et Républicain, qui, au stade de la commission en tout cas, s’abstiendra. Cela dit, il reste des éléments relevant non de la protection des épargnants, mais de la fiscalité ; je pense aux articles 5, 7 et 8. En particulier, l’article 8 risque de susciter, même si la proposition de loi a été rédigée bien avant la réforme des retraites, certaines interprétations politiques défavorables. Êtes-vous prêts à revenir sur cet article ?
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 Mme Sylvie Vermeillet. – Pourrait-on préciser la forme que doit prendre l’information des investisseurs ? Les banquiers ont l’art de fournir beaucoup de documents écrits en caractères microscopiques, que le client doit signer pour indiquer qu’il a été bien informé. Pensant avoir compris, il signe le document sans le lire, mais son information est incomplète. Serait-il possible de normer dans la loi le format de l’information, afin que l’objectif d’une information claire soit atteint ?
 
@@ -2376,7 +2251,6 @@ Ma seconde question porte sur les commissions de mouvement. À l’évidence, de
 M. Daniel Breuiller. – La clarification de l’information et la limitation des frais me semblent indispensables ; j’adhère d’ailleurs aux propos sur les comptes des défunts.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 La langue bancaire est absconse et les documents de cinq ou six pages avec de petits caractères sont rebutants. Tout ce qui m’intéresse, comme épargnant, c’est combien la banque va prendre, combien je vais toucher, à quelle échéance et si j’ai la liberté de sortir. Il faudrait une note de synthèse.
 
@@ -2393,7 +2267,6 @@ Vincent Segouin a rappelé que la transférabilité existe pour les PER, elle ex
 Marc Laménie demandait qui régule ce marché. Il y a deux acteurs : l’ACPR, qui contrôle les banques et les assurances, et l’AMF pour les produits d’investissements et financiers. Quant aux intermédiaires immatriculés auprès de l’Orias et qui commercialisent les produits, ils étaient au nombre de 71 300 fin 2021.
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 C’est vrai, la présentation des profils d’investisseur est décourageante ; cela procède de plusieurs exigences européennes, qui obligent à préciser si le client est un investisseur averti ou non, etc. C’est pénible pour les épargnants, je le reconnais, et cela devient illisible. En revanche, Monsieur Nougein, il n’est pas obligatoire d’investir en unités de compte. Les fonds euros sont privilégiés par les épargnants et, pendant longtemps, la performance du marché monétaire étant très faible, les assurances devaient doper leur performance avec leurs réserves, ce qui leur coûtait cher. Ils avaient alors intérêt à proposer des unités de compte, mais l’investisseur a toujours le choix.
 
@@ -2410,7 +2283,6 @@ C’est vrai, monsieur Féraud, notre proposition de loi fait suite à des trava
 Par ailleurs, je ne tiens pas forcément à insérer des dispositions fiscales dans cette proposition de loi. Il serait en effet prématuré de rehausser le dispositif Madelin alors que nous attendons une évaluation pour le mois de septembre 2023.
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 Je le reconnais, l’article 8 n’est pas nécessairement au cœur du sujet, je ne fais pas de lien entre cette proposition de loi et les retraites, nous verrons avec mon co-rapporteur, le sujet pourrait aussi être traité en loi de finances. Je suis pour ma part ouvert sur cette question, d’autant que l’enjeu est minime, il s’élève à 13 millions d’euros.
 
@@ -2425,7 +2297,6 @@ Monsieur Breuiller, sur le financement participatif, nos dispositions sont la tr
 M. Claude Raynal, président. – En application du vade-mecum sur l’application des irrecevabilités au titre de l’article 45 de la Constitution, adopté par la Conférence des présidents, les rapporteurs proposent un périmètre indicatif de la proposition de loi n° 586 tendant à renforcer la protection des épargnants. Ce périmètre comprend le niveau, l’encadrement et la transparence des frais imposés aux épargnants pour toutes les opérations réalisées sur des produits financiers, assurantiels et bancaires ; les mesures de nature à encourager le développement des fonds indiciels, des produits financiers publics et du capital investissement ainsi que des investissements défiscalisés dans les fonds propres des sociétés ; la fiscalité, la composition et la transférabilité des produits financiers, assurantiels et d’épargne retraite ; les dispositions visant à renforcer l’encadrement des acteurs et des intermédiaires du marché de l’épargne ; et les mesures de supervision, de contrôle, d’enquête et de sanction mises en œuvre pour protéger les épargnants ainsi que les pouvoirs conférés à cet effet aux autorités administratives indépendantes et aux administrations compétentes (Autorité des marchés financiers, Autorité de contrôle prudentiel et de résolution, direction générale de la concurrence, de la consommation et de la répression des fraudes).
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 Il en est ainsi décidé.
 
@@ -2466,7 +2337,6 @@ L’article 4 est ainsi rédigé.
 M. Albéric de Montgolfier, rapporteur. – L’amendement COM-3 rectifié me semble satisfait.
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 M. Michel Canévet. – Il s’agit d’imposer aux organismes de fournir une information personnalisée et non générale, comme cela se fait pour les comptes courants.
 
@@ -2513,7 +2383,6 @@ M. Albéric de Montgolfier, rapporteur. – Une partie des dispositions de l’a
 M. Michel Canévet. – Je le retire et le redéposerai en séance.
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 L’amendement COM-4 rectifié est retiré.
 
@@ -2560,7 +2429,6 @@ Les amendements COM-25, COM-26, COM-27, COM-28 et COM-29 sont adoptés et devien
 La proposition de loi est adoptée dans la rédaction issue des travaux de la commission.
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 Le sort des amendements examinés par la commission est retracé dans le tableau suivant :
 
@@ -2590,7 +2458,6 @@ Proposition de loi tendant à renforcer la protection des épargnants
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 <!-- tableau id=p135-t099 pages=135 -->
 - **Titre** : Article(s) additionnel(s) après l’article 4
@@ -2620,7 +2487,6 @@ Proposition de loi tendant à renforcer la protection des épargnants
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 <!-- tableau id=p136-t099 pages=136 -->
 - **Titre** : Article 9
@@ -2649,7 +2515,6 @@ Proposition de loi tendant à renforcer la protection des épargnants
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 # RÈGLES RELATIVES À L’APPLICATION DE L’ARTICLE 45
 
@@ -2670,7 +2535,6 @@ En application des articles 17 bis et 44 bis du Règlement du Sénat, il revient
 [^2]: 2 Cf. par exemple les décisions n° 2015-719 DC du 13 août 2015 - Loi portant adaptation de la procédure pénale au droit de l’Union européenne et n° 2016-738 DC du 10 novembre 2016 - Loi visant à renforcer la liberté, l’indépendance et le pluralisme des médias. 3 Décision n° 2007-546 DC du 25 janvier 2007 - Loi ratifiant l’ordonnance n° 2005-1040 du 26 août 2005 relative à l’organisation de certaines professions de santé et à la répression de l’usurpation de titres et de l’exercice illégal de ces professions et modifiant le code de la santé publique. 4 Décision n° 2020-802 DC du 30 juillet 2020 - Loi organique portant report de l’élection de six sénateurs représentant les Français établis hors de France et des élections partielles pour les députés et les sénateurs représentant les Français établis hors de France.
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 En application du vademecum sur l’application des irrecevabilités au titre de l’article 45 de la Constitution, adopté par la Conférence des Présidents, la commission des finances a arrêté, lors de sa réunion du mercredi 25 janvier 2023, le périmètre indicatif de la proposition de loi n° 586 (2021-2022) tendant à renforcer la protection des épargnants.
 
@@ -2687,7 +2551,6 @@ En application du vademecum sur l’application des irrecevabilités au titre de
 - les mesures de supervision, de contrôle, d’enquête et de sanction mises en œuvre pour protéger les épargnants et les pouvoirs conférés à cet effet aux autorités administratives indépendantes et aux administrations compétentes (Autorité des marchés financiers, Autorité de contrôle prudentiel et de résolution, direction générale de la concurrence, de la consommation et de la répression des fraudes).
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -2734,7 +2597,6 @@ En application du vademecum sur l’application des irrecevabilités au titre de
 - Mme Laure DELAHOUSSE, directrice générale adjointe.
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 ## Association nationale des conseils financiers (ANACOFI)
 
@@ -2783,7 +2645,6 @@ En application du vademecum sur l’application des irrecevabilités au titre de
 - Association professionnelle des conseils en investissements financiers (CNCEF Patrimoine).
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 # LA LOI EN CONSTRUCTION
 

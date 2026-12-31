@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -184,7 +183,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Travail et emploi
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Travail et emploi Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -217,7 +215,6 @@ Le programme 103 poursuit quant à lui plusieurs objectifs. Il s’agit tout d�
 Le programme 111 concourt à l’amélioration des conditions d’emploi et de travail des salariés du secteur concurrentiel (16 millions de personnes), au moyen de plusieurs leviers : la qualité du droit, sa diffusion et le contrôle de sa mise en œuvre, le conseil et l’appui au dialogue social.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Travail et emploi Mission 9 -->
 
 Dans une logique d’amélioration de la qualité de l’emploi et de sécurisation des parcours professionnels, l’enjeu est de garantir aux salariés des conditions de rémunération et de travail conformes aux normes collectives, notamment en facilitant le dialogue social et en dynamisant les négociations salariales au sein des branches et des entreprises et en engageant le chantier du partage de la valeur.
 
@@ -250,7 +247,6 @@ Le programme bénéficiera de 12 M€ supplémentaires en 2023 afin de permettr
 Dans le cadre du programme 102, il maintiendra ses efforts ciblés pour le retour à l’activité des personnes les plus fragilisées sur le marché du travail ainsi qu’en direction des territoires les plus en difficulté travaillera à la transformation du service public de l’emploi.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Travail et emploi Mission Présentation stratégique de la mission PLF 2023 -->
 
 L’exercice 2023 sera aussi marqué par la poursuite et l’amélioration des mesures déployées dans le champ de l’emploi et de la formation des jeunes, dans la continuité du plan #1 jeune1 solution qui a permis de mobiliser près de 4 millions de solutions : un emploi, une formation ou un parcours d’insertion en particulier dans le cadre du contrat d’engagement jeune (CEJ) lancé le 1er mars 2022. Dans cet ensemble, une attention particulière sera portée aux jeunes en situation de rupture ou de décrochage.
 
@@ -273,7 +269,6 @@ L’année 2023 sera la deuxième année d’exécution effective du 4e plan sa
 Pour favoriser le développement du dialogue social, la DGT continuera d’accompagner la mise en place des nouvelles attributions du Comité social et économique (CSE) en matière environnementale, pour lutter contre le dérèglement climatique et renforcer la résilience face à ses effets.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Travail et emploi Mission 11 -->
 
 En matière de financement du dialogue social, la DGT, en lien avec la DGEFP et la direction de la sécurité sociale (DSS), poursuivra les travaux relatifs au recouvrement, à l’affectation et au contrôle des contributions des employeurs au titre du financement de la formation professionnelle et de l’apprentissage.
 
@@ -304,7 +299,6 @@ S’agissant de l’action de l’inspection du travail, le PNA 2020-2022 arrive
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Travail et emploi Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### OBJECTIF 2 : Dynamiser la négociation collective et améliorer les conditions du dialogue social (P111)
 
@@ -322,7 +316,6 @@ S’agissant de l’action de l’inspection du travail, le PNA 2020-2022 arrive
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Travail et emploi Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -411,10 +404,8 @@ S’agissant de l’action de l’inspection du travail, le PNA 2020-2022 arrive
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Travail et emploi Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Travail et emploi Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -488,10 +479,8 @@ S’agissant de l’action de l’inspection du travail, le PNA 2020-2022 arrive
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Travail et emploi Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Travail et emploi Mission 17 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -539,7 +528,6 @@ S’agissant de l’action de l’inspection du travail, le PNA 2020-2022 arrive
 ##### MINISTRE CONCERNÉ : OLIVIER DUSSOPT, MINISTRE DU TRAVAIL, DU PLEIN EMPLOI ET DE L'INSERTION
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Accès et retour à l'emploi Programme n° 102 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -574,7 +562,6 @@ Cette recherche de complémentarité sera amplifiée en 2023. En particulier, il
 La généralisation du rapprochement entre Pôle emploi et les Cap emploi, se traduisant par la mise en place d’une offre de service intégrée et commune et du lieu unique d’accompagnement au sein des agences Pôle emploi, a été progressivement mise en place en 2022. Cette généralisation sera pleinement opérationnelle en 2023. Par ailleurs, l’action conjointe de Pôle emploi, des missions locales et de l’Association pour l’Emploi des Cadres (APEC) dans le cadre du plan jeunes a permis de structurer et de développer plus avant les coopérations qui seront formalisées dans les prochains accords-cadres nationaux.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Accès et retour à l'emploi Programme n° 102 21 -->
 
 - poursuivre le déploiement du contrat d’engagement jeune (CEJ) par les missions locales et Pôle emploi avec une meilleure intégration des acteurs qui proposent des solutions structurantes comme l’Épide, les E2C, les acteurs associatifs et entreprises ;
 
@@ -599,7 +586,6 @@ Dans la continuité des exercices précédents, la mise en place du Fonds d’in
 Ce fonds permet de donner aux préfets de région des marges de manœuvre pour favoriser une meilleure articulation des outils de parcours individualisés d’accès à l’emploi et pour s’adapter au plus près aux problématiques territoriales. Depuis le début de l’année 2018, il est possible de mobiliser des moyens du Fonds d’inclusion dans l’emploi (FIE) au bénéfice d’initiatives territoriales à caractère innovant en matière de création ou d’accès à l’emploi. Cette possibilité est maintenue pour 2023 afin de consolider la territorialisation des politiques d’insertion permise par la globalisation des moyens au sein du FIE.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Accès et retour à l'emploi Programme n° 102 Présentation stratégique PLF 2023 -->
 
 ##### Contrats aidés et renforcement des compétences
 
@@ -622,7 +608,6 @@ Afin de soutenir la stratégie de croissance de l’IAE, les moyens déployés p
 Le Plan d’investissement dans les compétences (PIC) a constitué, avec un budget dédié, un levier supplémentaire pour enrichir le contenu en formation des parcours en IAE. La signature en mai 2018 d’un accord-cadre entre le secteur et les organismes paritaires collecteurs agréés (OPCA) – devenus depuis les opérateurs de compétences (OPCO) – a engagé une mobilisation à plus grande échelle de la dynamique de formation pour les salariés en IAE à hauteur de 260 M€ dont 79 M€ en 2022. Le soutien à la formation des salariés de l’IAE se poursuit en 2023 pour conforter cette dynamique.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Accès et retour à l'emploi Programme n° 102 23 -->
 
 ##### Accompagnement vers et dans l’emploi des personnes en situation de handicap
 
@@ -653,7 +638,6 @@ Ces avancées pour une politique plus inclusive de l’emploi des travailleurs h
 L’année 2023 s’inscrit dans le prolongement des actions déjà engagées par l’État en faveur des jeunes les plus éloignés du marché de l’emploi, en situation de rupture ou de décrochage.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Accès et retour à l'emploi Programme n° 102 Présentation stratégique PLF 2023 -->
 
 Le Gouvernement combinera ces différents leviers au service d’une priorité claire de ce nouveau quinquennat, augmenter le taux d’emploi des jeunes :
 
@@ -694,7 +678,6 @@ Le Gouvernement combinera ces différents leviers au service d’une priorité c
 ##### INDICATEUR 3.5 : Part des travailleurs handicapés éligibles aux aides dans les entreprises adaptées hors expérimentation sortis en emploi durable
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 25 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -758,7 +741,6 @@ Certaines reprises d’emploi ne sont pas repérées par l’indicateur :
 En outre, une partie seulement de ces reprises d’emploi non repérées par des DPAE sont repérées par le fichier historique (bascules en catégorie C ou E, sortie pour reprise d’emploi déclarée, etc.). Inversement, l’indicateur compte des retours à l’emploi qui n’ont en réalité pas lieu. En effet, toutes les DPAE ne se concrétisent pas par une embauche effective : le taux de transformation en embauche effective est estimé à 90 %.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Accès et retour à l'emploi Programme n° 102 Objectifs et indicateurs de performance PLF 2023 -->
 
 Point d’attention  :
 
@@ -807,7 +789,6 @@ Source des données  : Pôle emploi – FH, STMT
 Champ  : France entière
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 27 -->
 
 Mode de calcul :
 
@@ -858,7 +839,6 @@ Un comité de suivi doit être organisé prochainement et devrait permettre, a m
 L’objectif visé par ces indicateurs est de renforcer la personnalisation des services apportés aux demandeurs d’emploi et aux entreprises. Pour les demandeurs d’emploi, cette finalité repose en particulier sur un meilleur diagnostic de leur situation, un démarrage plus précoce et un déploiement continu de l’accompagnement. Pour les entreprises, les conseillers dédiés de Pôle emploi permettent une meilleure prise en compte des besoins des employeurs tout au long du processus de recrutement.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Accès et retour à l'emploi Programme n° 102 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -913,7 +893,6 @@ Et une partie seulement de ces reprises d’emploi non repérées par des DPAE s
 Inversement, l’indicateur compte des retours à l’emploi qui n’ont en réalité pas lieu. En effet, toutes les DPAE ne se concrétisent pas par une embauche effective : le taux de transformation en embauche effective est estimé à 90 %.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 29 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -985,7 +964,6 @@ Des évolutions méthodologiques ont été apportées à cet indicateur avec :
 - un questionnaire court et personnalisé selon l’événement.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Accès et retour à l'emploi Programme n° 102 Objectifs et indicateurs de performance PLF 2023 -->
 
 Mode de calcul :
 
@@ -1038,7 +1016,6 @@ Un comité de suivi doit être organisé à la rentrée et devrait permettre, a 
 Dans le but d’améliorer l’accès et le retour à l’emploi durable, une diversité d’outils a été mise en place pour répondre spécifiquement aux besoins des personnes sans emploi et éloignées du marché du travail. La politique de l’emploi est réorientée depuis plusieurs années vers les dispositifs et les modalités d’accompagnement les plus efficaces en matière d’insertion professionnelle durable.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 31 -->
 
 #### INDICATEUR
 
@@ -1089,7 +1066,6 @@ Pour les travailleurs handicapés, le Cerfa permet d’identifier les personnes 
 Point d’attention :  Suite à la conférence de performance tenue en mai 2020, il a été convenu qu’à partir de l’exercice 2021, les données de « réalisation » affichées chaque année correspondraient aux données de l’année N-1. Cette modification a pour but de tenir compte du calendrier des PAP/RAP et de mettre fin aux problèmes de disponibilité de la donnée.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Accès et retour à l'emploi Programme n° 102 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1133,7 +1109,6 @@ Note : Sorties prises en compte : salariés restés plus de 3 mois (ACI/EI) ou
 Les taux de sortie en emploi sont plus élevés dans les entreprises de travail temporaire (ETTI) et les associations intermédiaires (AI) que dans les entreprises d’insertion (EI) et les ateliers et chantiers d’insertion (ACI). Ces structures emploient d’une manière générale des publics moins éloignés de l’emploi et souvent plus autonomes qui se trouvent dans des situations de mise à disposition auprès d’entreprises ou de particuliers. Après une amélioration des taux d’insertion dans l’emploi particulièrement dans l’emploi durable entre 2017 et 2019 pour toutes les catégories de SIAE, puis une baisse en 2020 du fait de l’impact de la crise sanitaire, les taux d’insertion s’améliorent à nouveau en 2021 (+65,7 % pour les AI, et +14,7 % pour les ETTI).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 33 -->
 
 Au regard du rythme d’évolution constaté lors des années précédentes, et de l’impact de la crise économique liée à l’épidémie de Covid-19, les prévisions 2023 et 2024 sont réajustées par rapport aux cibles initialement retenues tout en maintenant une dynamique de hausse.
 
@@ -1178,7 +1153,6 @@ De manière générale, les demandeurs d’emploi handicapés présentent une pl
 L’indicateur 3.3 est un sous-indicateur stratégique de la convention tripartite 2019-2022 entre l’État, l’Unédic et Pôle emploi, convention qui se termine à la fin de l’année 2022. Dans le cadre du pilotage et de la gouvernance de Pôle emploi, le comité de suivi (COSUI) est l’instance stratégique en charge de la définition des indicateurs stratégiques et des cibles. La prochaine réunion du COSUI qui se tiendra à la rentrée permettra de définir à minima une cible pour 2023.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Accès et retour à l'emploi Programme n° 102 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1237,7 +1211,6 @@ S’agissant de la définition des prévisions et de cibles, dans un contexte de
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Accès et retour à l'emploi Programme n° 102 35 -->
 
 Précisions méthodologiques
 
@@ -1258,7 +1231,6 @@ En 2023 l’accompagnement des salariés en entreprises adaptées dans la défin
 En 2022, le nombre de sorties en « emploi durable » devrait rester stable par rapport à 2021.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Accès et retour à l'emploi Programme n° 102 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1313,7 +1285,6 @@ En 2022, le nombre de sorties en « emploi durable » devrait rester stable pa
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Accès et retour à l'emploi Programme n° 102 37 -->
 
 <!-- tableau id=p037-t226 pages=37 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1366,10 +1337,8 @@ En 2022, le nombre de sorties en « emploi durable » devrait rester stable pa
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Accès et retour à l'emploi Programme n° 102 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Accès et retour à l'emploi Programme n° 102 39 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1396,7 +1365,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -1431,7 +1399,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Accès et retour à l'emploi Programme n° 102 41 -->
 
 ### Dépenses pluriannuelles
 
@@ -1467,7 +1434,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -1504,7 +1470,6 @@ Cette action a également pour objet le financement des allocations de solidarit
 Les dépenses de cette action recouvrent à la fois les dépenses d’intervention que sont la participation financière de l’État aux allocations versées aux demandeurs d’emploi, et les dépenses de fonctionnement relatives à Pôle emploi (le versement à l’opérateur de la subvention pour charges de service public).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Accès et retour à l'emploi Programme n° 102 43 -->
 
 #### SOUS-ACTION
 
@@ -1556,7 +1521,6 @@ Les allocations dites de solidarité sont versées aux demandeurs d’emploi qui
 - Les effectifs (nombre d’allocataires mandatés) (1) sont recalculés sous la forme d’une moyenne annuelle afin d’assurer une meilleure cohérence de lecture entre dispositifs. Le chiffre ainsi calculé peut donc différer des flux réellement constatés.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
 ##### (A) Allocation de solidarité spécifique (ASS)
 
@@ -1595,7 +1559,6 @@ Le dispositif d’indemnisation des intermittents du spectacle comprend en 2023�
 - le versement de l’allocation de fin de droits (AFD) (0,23 M€). L’AFD est versée depuis le 1er janvier 2009 pour une durée de 2, 3 ou 6 mois et un montant journalier de 30 € par jour.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Accès et retour à l'emploi Programme n° 102 45 -->
 
 En 2023, la dépense sur le dispositif de l’APS devrait s’inscrire en forte baisse par rapport à 2022, tout en restant nettement plus importante que les années précédentes : un montant de 6 M€ est budgété contre 94 M€ en 2022 et moins de 1 M€ les années précédentes. Ce niveau de dépense prévisionnel s’explique par la fin de l’année blanche des intermittents du spectacle à fin décembre 2021. En effet, à l’issue de cette année blanche, de nombreux intermittents ne remplissaient pas les conditions d’activité durant l’année nécessaires pour bénéficier d’un droit à l’ARE, et ont de fait basculé en APS. 5 150 entrées en APS ont ainsi été constatées en 2022. Une diminution progressive du stock est constatée et devrait se poursuivre en 2023.
 
@@ -1638,7 +1601,6 @@ Le montant des crédits au titre de la subvention pour charges de service public
 Ce montant intègre la pérennisation des ETPT accordés à l’opérateur pour la mise en œuvre du Contrat d’engagement jeune (CEJ), ainsi que la poursuite du déploiement du parcours de remobilisation des demandeurs d’emploi, et le maintien de sa mobilisation vers les entreprises dans un contexte de fortes tensions de recrutement.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
 #### ACTION (59,4 %)
 
@@ -1674,7 +1636,6 @@ Plus précisément, le Fonds d’Inclusion dans l’Emploi (FIE) :
 En 2023, les dispositifs et mécanismes du FIE demeureront pleinement mobilisés :
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Accès et retour à l'emploi Programme n° 102 47 -->
 
 1/ En premier lieu, le recours aux emplois aidés, dans les secteurs marchand et non marchand, est maintenu.
 
@@ -1701,7 +1662,6 @@ En 2022, le Contrat d’engagement jeune (CEJ) a succédé à la Garantie jeunes
 Deux dispositifs dits de « deuxième chance » sont également destinés aux jeunes de moins de 26 ans éloignés de l’emploi et / ou sortis du système scolaire sans qualification ni diplôme  : les écoles de la deuxième chance (E2C) et l’établissement public d’insertion de la défense (EPIDe).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
 Les E2C proposent une formation à des personnes de 16 à 26 ans dépourvues de qualifications ou de diplôme. La rémunérationas des stagiaires est assurée par les Régions dans le cadre de contrats d’objectifs et de performance, avec le soutien financier de l’État. Le PLF 2023 socle et pérennise les dépenses prise en charge par le PIC jusqu’en 2022 pour le financement de 2000 parcours supplémentaires.
 
@@ -1730,7 +1690,6 @@ L’expérimentation est mise en place avec le concours financier de l’État e
 Le recrutement, dans le cadre de l’expérimentation, de personnes répondant aux conditions fixées au VI de l’article 9 de la loi du 14 décembre 2020 (les personnes volontaires privées durablement d’emploi depuis au moins un an malgré l’accomplissement d’actes positifs de recherche d’emploi et domiciliées depuis au moins six mois dans l’un des territoires participant à l’expérimentation) ouvre droit à une contribution au développement de l’emploi financée par l’État et les départements. Cette contribution peut être complétée par une contribution temporaire au démarrage et au développement.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Accès et retour à l'emploi Programme n° 102 49 -->
 
 <!-- tableau id=p049-t156 pages=49 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1781,7 +1740,6 @@ Un montant de 4 363,47 M€ en autorisations d’engagement et de 4 135,36 M
 - au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » d’un montant de 686,37 M€ en autorisations d’engagement et 447,74 M€ en crédits de paiement ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
 - au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » d’un montant de 3 677,1 M€ en autorisations d’engagement et 3 687,62 M€ en crédits de paiement :
 
@@ -1820,7 +1778,6 @@ Cette sous-action intègre également les subventions versées à l’agence de 
 - aux entrées 2023 en contrats aidés dans le secteur marchand (les contrats initiatives emplois - CIE) ainsi qu’au stock des contrats produisant encore des effets en 2023 pour 156,41 M€ en autorisations d’engagement et 92,30 M€ en crédits de paiement.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Accès et retour à l'emploi Programme n° 102 51 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1835,7 +1792,6 @@ Les crédits prévus en 2023 en vue de couvrir les frais de gestion des disposit
 Des éléments complémentaires figurent dans la partie « opérateurs » du projet annuel de performances du programme 149 « Compétitivité et durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la pêche et de l’aquaculture » de la mission « agriculture, alimentation, forêt et affaires rurales ».
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -1870,7 +1826,6 @@ Il repose sur les hypothèses suivantes :
 - 40 000 PEC, dont 15 500 PEC QPV/ZRR, démarrés en 2021 et 2022 en métropole et toujours en cours en 2023, hors contrats au bénéfice de l’Éducation Nationale, dont environ 15 % ont été financés avec les conseils départementaux en faveur des bénéficiaires du RSA ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Accès et retour à l'emploi Programme n° 102 53 -->
 
 - 14 400 PEC, dont 4 500 PEC QPV/ZRR, en Outre-mer démarrés en 2021 et 2022 et toujours en cours en 2023, hors contrats au bénéfice de l’Éducation Nationale, dont environ 15 % ont été financés avec les conseils départementaux en faveur des bénéficiaires du RSA.
 
@@ -1923,7 +1878,6 @@ Les crédits d’intervention de cette sous-action couvrent le financement par l
 - des mesures en faveur de l’emploi des personnes handicapées (467,02 M€ en autorisations d’engagement et en crédits de paiement) ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
 - de l’expérimentation territoriale visant à résorber le chômage de longue durée (44,94 M€ en autorisations d’engagement et en crédits de paiement) ;
 
@@ -1964,7 +1918,6 @@ En nomenclature, cette dépense constitue une subvention pour charges de service
 Un groupement d’intérêt public « Plateforme de l’inclusion » a été créé par la convention constitutive du 4 avril 2022 entre l’État et Pôle emploi afin de construire et déployer des services numériques pour l’inclusion dans l’emploi, « patrimoines communs » à l’échelle nationale, qui facilitent le pilotage et contribuent à l’efficacité des politiques d’insertion des différents acteurs.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Accès et retour à l'emploi Programme n° 102 55 -->
 
 Le GIP a pour objet de :
 
@@ -2005,7 +1958,6 @@ Le secteur de l’IAE permet le retour vers l’emploi de personnes rencontrant 
 La subvention de l’État permet, d’une part, de pallier la moindre productivité des salariés en insertion intervenant dans le cadre d’une activité marchande et, d’autre part, de prendre en charge une partie du coût de l’accompagnement renforcé. En complément, le fonds de développement de l’inclusion (FDI) peut être mobilisé pour soutenir la création ou le développement de projets de structures de l’IAE. Il peut également contribuer à la consolidation du modèle économique de ces structures en cas de difficultés conjoncturelles.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
 Le financement des six catégories de structures d’insertion par l’activité économique (SIAE), que sont les associations intermédiaires (AI), les ateliers et chantiers d’insertion (ACI), les entreprises d’insertion (EI), les entreprises de travail temporaire d’insertion (ETTI) et les entreprises d’insertion par le travail indépendant (EITI) repose sur une aide au poste, indexée sur l’évolution du SMIC dont une part est modulée en fonction des résultats de la structure.
 
@@ -2050,7 +2002,6 @@ Le montant des aides au poste ci-dessous tient compte d’une modulation moyenne
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Accès et retour à l'emploi Programme n° 102 57 -->
 
 - Les associations intermédiaires (AI) sont des associations loi 1901 conventionnées par l’État. Elles accueillent et mettent à disposition d’entreprises, de collectivités ou de particuliers, des salariés en insertion. Elles accompagnent ces salariés dans la résolution de difficultés sociales et professionnelles spécifiques.
 
@@ -2111,7 +2062,6 @@ Les entreprises de travail temporaire d’insertion sont soumises à la régleme
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
 91,88 M€ en autorisations d’engagement et en crédits de paiement sont prévus pour les ETTI.
 
@@ -2168,7 +2118,6 @@ Le FDI est destiné à soutenir et à développer les structures d’insertion p
 - aide exceptionnelle à la consolidation financière.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Accès et retour à l'emploi Programme n° 102 59 -->
 
 La dotation prévisionnelle du FDI pour 2023 est de 30 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -2201,7 +2150,6 @@ Pour ces ACI, les embauches réalisées en contrat à durée déterminée dits �
 Par ailleurs, l’ensemble des ACI reste exonéré de la taxe sur les salaires, de la taxe d’apprentissage et des participations dues par les employeurs au titre de l’effort de construction.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
 Une dotation de 15,33 M€ est prévue dans le PLF 2023 en autorisations d’engagement et en crédits de paiement pour l’exonération de cotisations sociales patronales des ACI portés par une structure publique.
 
@@ -2235,7 +2183,6 @@ D’une durée de deux ans, il prévoit la création de 185 ETP de facilitateur
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Accès et retour à l'emploi Programme n° 102 61 -->
 
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
@@ -2274,7 +2221,6 @@ Le financement des mesures en faveur de l’emploi des personnes handicapées s�
 Les crédits finançant l’aide au poste dans les EA ainsi que le FATEA s’élèvent dans le PLF 2023 à 462,41  M€ en autorisations d’engagement et en crédits de paiement. Ce montant est complété par une contribution de l’Agefiph à hauteur de 50 M€ en autorisations d’engagement et en crédits de paiement. Au total, les EA bénéficieront d’un financement total à hauteur de 512,41 M€.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
 La trajectoire budgétaire permet de financer des aides au poste pour un objectif global de 30 126 ETP en 2023, dont 26 926 au titre du modèle « classique » des entreprises adaptées (emplois en CDI et mises à disposition) et 3 200 au titre des expérimentations des nouvelles formes de mise à l’emploi (CDD dits « tremplin », EA pénitentiaires et EA de travail temporaire).
 
@@ -2321,7 +2267,6 @@ Le coût total des aides au poste finançant l’embauche en CDI des salariés d
 26,81 M€ en autorisations d’engagement et crédits de paiement sont prévus pour les accompagnements tremplins en 2023.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Accès et retour à l'emploi Programme n° 102 63 -->
 
 4/ L’aide au poste finançant l’accompagnement réalisé par les entreprises adaptées de travail temporaire (EATT) dans le cadre de placements de travailleurs handicapés en intérim. Cette aide au poste s’élève à 5  066 € en 2023.
 
@@ -2364,7 +2309,6 @@ Un montant de 4,61 M€ en autorisations d’engagement et en crédits de paiem
 ##### En nomenclature, cette dépense constitue un transfert aux entreprises et un transfert aux autres collectivités.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
 ##### 3 – Accompagnement renforcé des jeunes vers l’emploi
 
@@ -2393,7 +2337,6 @@ Dans le cadre de la réforme des modalités d’accompagnement des jeunes par P�
 L’allocation ponctuelle pouvant être versée aux jeunes accompagnés par les missions locales en PACEA ou par Pôle emploi est prévue à l’article L. 5131-5 du code du travail. Elle peut être versée aux jeunes s’engageant dans un PACEA ou en accompagnement Pôle emploi, en fonction de l’appréciation au cas par cas de leurs besoins et objectifs et selon le diagnostic réalisé en début de parcours par le conseiller mission locale ou Pôle emploi. Le montant maximum de l’aide est fixé à 520 € par mois, et plafonné à 3 120 € sur 12 mois.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Accès et retour à l'emploi Programme n° 102 65 -->
 
 Les crédits prévus au PLF 2023 au titre de cette allocation sont de 120 M€ en autorisations d’engagement et crédits de paiement, dont 100 M€ pour les jeunes accompagnés par les missions locales et 20 M€ pour les jeunes accompagnés par Pôle emploi. Cette enveloppe permet le maintien des crédits accordés en LFI 2022.
 
@@ -2424,7 +2367,6 @@ Le Contrat d’engagement jeune (CEJ) a été créé par la loi n° 2021-1900 d
 Le CEJ s’adresse aux jeunes de 16 à 25 ans révolus (ou 29 ans révolus lorsqu’ils disposent d’une reconnaissance de la qualité de travailleur handicapé) qui ne sont pas étudiants, ne suivent pas une formation et présentent des difficultés d’accès à l’emploi durable. En vigueur depuis le 1er mars 2022, le CEJ propose à ces jeunes un accompagnement individuel et intensif s’inscrivant dans un cadre exigeant, avec un objectif d’entrée rapide et durable dans l’emploi.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
 Le CEJ est mis en œuvre par les missions locales et Pôle emploi. De nouveaux acteurs ont également vocation à contribuer à l’extension du champ du CEJ. Tous les organismes mettant en œuvre ce contrat s’inscrivent dans un cadre commun et des modalités partagées :
 
@@ -2461,7 +2403,6 @@ Ces dépenses constituent un transfert aux ménages.
 En plus des crédits alloués aux missions locales et à Pôle emploi pour l’accompagnement des jeunes en CEJ, des crédits complémentaires sont prévus pour la mise en œuvre d’actions spécifiques en lien avec celui-ci, à hauteur de 115,8 M€ en PLF 2023.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Accès et retour à l'emploi Programme n° 102 67 -->
 
 Parmi ces crédits, 74,10 M€ sont prévus en autorisations d’engagement et en crédits de paiement en PLF 2023 pour le financement de prestations de formation, de remise en activité ou de renforcement des savoir-être mises en œuvre par Pôle emploi. Il est à noter que les missions locales peuvent également solliciter auprès de Pôle emploi la mobilisation de ces prestations pour les jeunes qu’elles accompagnement.
 
@@ -2500,7 +2441,6 @@ Après le lancement d’un premier appel à projets fin 2019 et son déploiement
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
 - Expérimentation
 
@@ -2529,7 +2469,6 @@ La participation de l’État pour 2023 s’établit à 44,94  M€ en autoris
 Ces dépenses constituent un transfert aux entreprises et un transfert aux autres collectivités.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Accès et retour à l'emploi Programme n° 102 69 -->
 
 <!-- tableau id=p069-t178 pages=69 -->
 - **Titre** : ACTION 03 – Plan d'investissement des compétences
@@ -2572,7 +2511,6 @@ Le financement du déploiement de centres de l’établissement pour l’inserti
 En 2023, le PLF prévoit 9,74 M€ de CP correspondant aux restes à payer sur ces engagements antérieurs.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
 ##### Au total, le PLF 2023 prévoit 0 M€ d’AE et 30,77 M€ de CP sur le PIC – Programmes nationaux d’accompagnement financés via le P102.
 
@@ -2590,7 +2528,6 @@ En nomenclature, ces dépenses constituent un transfert aux autres collectivité
 Aucun crédit n’est porté sur le programme 102 au PLF 2023, cette action étant financée par le programme 103.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Accès et retour à l'emploi Programme n° 102 71 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2635,7 +2572,6 @@ Aucun crédit n’est porté sur le programme 102 au PLF 2023, cette action ét
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accès et retour à l'emploi Programme n° 102 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p072-t140 pages=72 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2657,7 +2593,6 @@ Aucun crédit n’est porté sur le programme 102 au PLF 2023, cette action ét
 Il est à noter qu’une mesure de périmètre a été effectuée en PLF 2023 à hauteur de +35 ETPT et dans le cadre de la transformation du GIP « Plateforme de l’inclusion » en opérateur de l’État.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Opérateurs Accès et retour à l'emploi Programme n° 102 73 -->
 
 ## Opérateurs
 
@@ -2684,7 +2619,6 @@ Le conseil d’administration de l’EPIDE est composé de quinze membres, dont 
 Lors du premier trimestre 2022, un nouveau contrat d’objectifs et de performance (COP) a été signé. Celui-ci a vocation à lier l’établissement à ses ministères de tutelle pour la période 2022-2025. Il répond à la priorité donnée à l’EPIDE qui est d’optimiser le taux d’occupation de l’établissement.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accès et retour à l'emploi Programme n° 102 Opérateurs PLF 2023 -->
 
 ##### Perspectives 2023
 
@@ -2734,7 +2668,6 @@ Les tableaux du budget initial 2022 de l’opérateur figurant dans le « Jaune
 - le budget initial de l’établissement intègre une subvention d’investissement de 7,2 M€ au titre du PIC, un versement de 0,2 M€ au titre du plan France relance et 7,3 M€ du fonds social européen (FSE).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Opérateurs Accès et retour à l'emploi Programme n° 102 75 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2778,7 +2711,6 @@ Chaque membre du Groupement contribue sous la forme :
 - de contributions non financières telle que la mise à disposition sans contrepartie financière de personnels, de locaux ou d’équipements.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accès et retour à l'emploi Programme n° 102 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p076-t150 pages=76 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2828,7 +2760,6 @@ Pôle emploi est chargé des principales missions suivants (art. L. 5312-1 du co
 - tenue de la liste des demandeurs d’emploi ;
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Opérateurs Accès et retour à l'emploi Programme n° 102 77 -->
 
 - service des allocations du régime de l’assurance chômage et du régime de solidarité ;
 
@@ -2881,7 +2812,6 @@ Parallèlement, Pôle emploi sera amené à poursuivre le développement des par
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Accès et retour à l'emploi Programme n° 102 Opérateurs PLF 2023 -->
 
 Le financement de Pôle emploi par l’État est porté par les programmes 102 et 103. Le programme 102 porte la subvention pour charges de service public (SCSP) et des dépenses de transfert correspondant aux diverses allocations pour les demandeurs d’emplois que Pôle emploi gère en compte de tiers et qui sont inscrites dans sa section 2. Le programme 103 porte uniquement des dépenses de transfert correspondant au financement par l’État de dispositifs faisant l’objet de conventions entre l’État et Pôle emploi (contrats de sécurisation professionnel notamment), des dispositifs gérés pour le compte de l’État (emplois francs) et les dépenses de formation réalisée dans le cadre du plan d’investissement dans les compétences (PIC) qui apparaissent dans la section 3 d’intervention.
 
@@ -2911,7 +2841,6 @@ Des écarts existent entre le tableau de financement de l’État et le budget i
 (1) LFI et LFR le cas échéant
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Opérateurs Accès et retour à l'emploi Programme n° 102 79 -->
 
 Le plafond d’emplois de Pôle emploi s’établit à 48 847 ETPT. Le plafond d’emplois est donc en quasi-stabilité (-31 ETPT) par rapport à 2022. Cette évolution du plafond d’emplois tient compte d’un schéma d’emplois positif en 2023 de +969 ETP.
 
@@ -2926,7 +2855,6 @@ Ces effectifs permettent à Pôle emploi de renforcer l’accompagnement des dem
 ##### MINISTRE CONCERNÉ : OLIVIER DUSSOPT, MINISTRE DU TRAVAIL, DU PLEIN EMPLOI ET DE L'INSERTION
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2961,7 +2889,6 @@ Les fortes attentes sur ce dispositif justifient un pilotage renforcé aux nivea
 Les dispositifs d’appui aux mutations économiques inscrits dans le programme 103 permettent d’accompagner les démarches des branches professionnelles et des entreprises pour répondre à leurs besoins en matière d’emplois/compétences, à court et à moyen termes, compte tenu notamment des enjeux liés à la transition numérique et écologique.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Présentation stratégique Programme n° 103 l'emploi 83 -->
 
 Dans le cadre du Plan d’investissement dans les compétences (PIC), les engagements de développement de l’emploi et des compétences (EDEC) nationaux ou territoriaux ont ainsi été renforcés depuis 2018. L’engagement de développement de l’emploi et des compétences (EDEC) est un accord annuel ou pluriannuel conclu entre l’État (au niveau national ou au niveau territorial) et une ou plusieurs organisations ou branches professionnelles pour la mise en œuvre d’un plan d’actions négocié qui a pour objectifs d’anticiper les conséquences des mutations économiques, sociales et démographiques sur les emplois et les compétences et d’adapter les formations et les certifications à ces mutations. Ces démarches contribuent à l’amélioration du dialogue social et permettent par exemple d’accompagner et d’outiller les TPE PME en matière de ressources humaines afin de développer la professionnalisation de ces entreprises et lever certains freins au recrutement. Elles sont innovantes, partenariales et constituent un levier pour des projets qui ne se réaliseraient pas sans l’appui ou l’incitation de l’État.
 
@@ -2986,7 +2913,6 @@ Une modalité particulière d’utilisation du CPF – le projet de transition p
 Le dispositif des Transitions collectives permet par ailleurs d’accompagner les transitions professionnelles en anticipant les mutations économiques à l’échelle des territoires. Il offre aux salariés dont l’emploi est fragilisé de préparer leur reconversion en anticipant une éventuelle perte d’emploi. En pratique, l’employeur identifie les emplois fragilisés au sein de leur entreprise dans le cadre d’un accord GEPP (ou d’une décision unilatérale). Les salariés concernés peuvent bénéficier du financement des frais pédagogiques et de leur rémunération pendant un parcours de formation visant un métier porteur localement. Ces parcours, mis en œuvre à l’initiative de l’employeur avec l’accord du salarié, sont co-financés par l’État et par l’employeur.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation stratégique PLF 2023 -->
 
 Pour permettre aux entreprises de se saisir des dispositifs comme Transitions collectives, l’État a notamment nommé des délégués à l’accompagnement des reconversions professionnelles (DARP) au sein des DREETS et des DDETS chargés de faciliter l’accès des entreprises aux dispositifs de reconversion professionnelle et de coordonner tous les acteurs impliqués dans la mise en œuvre du dispositif. Ils ont notamment pour mission de mettre en relation les entreprises qui recrutent de celles qui décrutent.
 
@@ -3013,7 +2939,6 @@ Le déploiement du PIC a été renforcé par la mise en œuvre du « Plan de r�
 Les exonérations de cotisations sociales visent à réduire le niveau des prélèvements sociaux pour favoriser la baisse du coût du travail en faveur de l’emploi. Ces dispositifs font l’objet d’une compensation par l’État, notamment sur le programme 103. Les principaux dispositifs portés par ce programme sont liés à l’apprentissage, les aides à la création et à la reprise d’entreprises et les services à la personne.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Présentation stratégique Programme n° 103 l'emploi 85 -->
 
 Les dispositifs d’exonération ont été fortement mobilisés depuis la crise sanitaire liée au Covid -19 portant la dépense à 4,35 milliards d’euros en 2020, 4,56 milliards en 2021 et 4,63 milliards estimés en 2022. Cette mobilisation reflète le maintien du dynamisme économique, notamment en matière de créations d’entreprises (dispositif ACRE), d’entrées en apprentissage ou de recours aux services d’aide à domicile exercés par des personnes employées par une association ou une entreprise auprès d’un particulier « fragile ».
 
@@ -3038,7 +2963,6 @@ La stratégie de développement de l’apprentissage s’est également appuyée
 La mise en œuvre de la Prépa-apprentissage dans plus de 1 000 sites, sur l’ensemble du territoire, véritables sas d’accompagnement individualisés vers l’alternance, a par ailleurs permis à plus de 50 000 jeunes de mieux préparer leur projet professionnel et de formation.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation stratégique PLF 2023 -->
 
 L’année 2021 s’est caractérisée par une nouvelle augmentation record du nombre d’entrées en apprentissage (plus de 733 000 contrats ayant été conclus dont l’exécution a débuté dans l’année). Cette dynamique s’est accompagnée de la poursuite de l’augmentation du nombre d’organismes de formation déclarant délivrer des formations. Ainsi, fin 2021, ils étaient plus de 3 000.
 
@@ -3075,7 +2999,6 @@ La création de l’EPIC a impulsé une stratégie de transformation en profonde
 L’année 2023 sera marquée par plusieurs chantiers d’importance sur la stratégie globale de l’établissement public et la politique de certification professionnelle que l’agence conduit pour le ministère du travail. Il a été décidé de transférer à l’Afpa plusieurs missions sur la politique du titre professionnel du ministère du travail aujourd’hui assurées par les services déconcentrés : édition des diplômes du titre professionnel, habilitation des jurés, traitement des décisions de recevabilité VAE et des équivalences entre diplômes. Le ministère du travail sera également vigilant au déploiement à grande échelle de plusieurs incubateurs et projets de R&D ayant pour objectif de définir les besoins en compétences et en formation sur des métiers d’avenir ou en tension (par exemple sur l’hydrogène). Enfin, la tutelle veillera à ce que l’Afpa finalise les grands projets entrepris dans le cadre de son plan de transformation et son Contrat d’objectifs et de performance (COP) 2020-2023 : retour sur une trajectoire économique assainie, finalisation de la phase II de son schéma de stratégie immobilière pour rationaliser les implantations de l’Afpa sur le territoire, développement de la transformation de ses centres en Villages de l’insertion et de l’emploi, tiers-lieux de la formation fonctionnant comme lieu-ressource pour les partenaires de ces écosystèmes. 2023 sera également une année de préfiguration pour orienter les réflexions sur l’avenir de l’établissement en préparation de son prochain COP pluriannuel.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Présentation stratégique Programme n° 103 l'emploi 87 -->
 
 Le programme 103 permet le financement des missions de service public de l’agence définies aux articles L. 5315-1 et L.5315-2 du code du travail et incarnées dans un plan d’action révisé annuellement.
 
@@ -3116,7 +3039,6 @@ Le programme 103 permet le financement des missions de service public de l’age
 ##### INDICATEUR 5.1 : Nombre d'emplois francs signés au 31 décembre de l'année considérée
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3155,7 +3077,6 @@ Source des données  : SI « Mes démarches emploi et formation professionnell
 Les éléments constitutifs de cet indicateur sont saisis par les services régionaux de contrôle des DIRECCTE et par l’administration centrale dans l’application « Mon suivi du contrôle » du portail de services « Mes démarches emploi et formation professionnelle » mis en place fin 2016 par la DGEFP. Les données concernent la France entière et la période de référence est l’année civile.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Objectifs et indicateurs de performance Programme n° 103 l'emploi 89 -->
 
 Mode de calcul :
 
@@ -3196,7 +3117,6 @@ Les priorités depuis 2020 prennent en compte le recentrage des activités de co
 Un travail conjoint d’identification des dysfonctionnements et des fraudes a été mené avec la Caisse des dépôts et consignations conduisant cette dernière à signaler de nombreux organismes aux services déconcentrés. Ces signalements conduisent à des contrôles complexes et chronophages. Or, il convient de noter que les contrôles engagés à la suite de signalements ou plaintes demandent un important travail de reconstitution des moyens pédagogiques et techniques mis en œuvre pour la réalisation des actions de formation (croisement des données entre présence des stagiaires, présence des formateurs, traçabilité des travaux pédagogiques réalisés notamment en cas de formation à distance et disponibilité des locaux). Lorsqu’il est constaté que les actions n’ont pas été totalement réalisées, les sanctions prises génèrent des contentieux et la production des mémoires diminue d’autant la capacité des services à engager de nouveaux contrôles. Pour ces raisons, la cible de 2022 doit être revue ainsi que celles des années suivantes. Compte tenu de l’évolution du marché de la formation, de la création de nombreux organismes, et de la nature des contrôles, ces cibles ne pourront dépasser 1,5 %.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 2 – Sécuriser l'emploi par l'anticipation des mutations économiques
 
@@ -3217,7 +3137,6 @@ Ils constituent à présent des outils permettant de répondre, pour des territo
 Repensé pour faire face aux conséquences économiques liées à la crise sanitaire de la Covid -19, le dispositif FNE Formation vise à répondre aux besoins des entreprises en activité partielle, en activité partielle de longue durée, en difficulté et en mutation et/ou en reprise d’activité pour former leurs salariés et ainsi préparer la sortie de crise.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Objectifs et indicateurs de performance Programme n° 103 l'emploi 91 -->
 
 L’objectif est de renforcer leurs compétences, et donc la compétitivité de l’entreprise, pour s’adapter aux transformations consécutives aux mutations économiques ou technologiques.
 
@@ -3264,7 +3183,6 @@ Plusieurs facteurs expliquent la baisse anticipée du nombre d’EDEC et mention
 La baisse du nombre d’EDEC en cible 2022 et 2023 ne signifie donc pas la baisse de la couverture sectorielle de ces démarches, couverture qui reste élevée.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -3308,7 +3226,6 @@ S’agissant de l’activité partielle de droit commun, ces entreprises représ
 S’agissant de l’APLD, les entreprises de moins de 50 salariés représentent 64 % et 69 % des entreprises ayant une déposé une demande d’indemnisation au titre des heures chômées en application de ce dispositif respectivement en 2020 et 2021. Ce chiffre s’explique par le fait que l’APLD, mobilisable par la voie de la négociation collective, est plus facilement accessible pour les grandes entreprises. Toutefois, le travail de communication effectué par les services de l’État et les branches professionnelles auprès des TPE/PME ainsi que le maintien de taux de prise en charge plus avantageux qu’en activité partielle de droit commun devraient conduire à une plus forte mobilisation du dispositif en 2023, justifiant la cible fixée à 72 % en 2023.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Objectifs et indicateurs de performance Programme n° 103 l'emploi 93 -->
 
 #### INDICATEUR
 
@@ -3347,7 +3264,6 @@ La formation professionnelle par la voie de l’alternance facilite l’insertio
 Par ailleurs, le Gouvernement a renouvelé son engagement envers ce dispositif par la prolongation des aides exceptionnelles à l’alternance jusqu’à la fin de l’année 2022. L’aide à l’embauche de demandeurs d’emploi de longue durée et de personnes en préparation opérationnelle à l’emploi individuelle ou en action de formation préalable au recrutement en contrat de professionnalisation vient quant à elle renforcer l’employabilité des demandeurs d’emploi dans le cadre du « plan de réduction des tensions de recrutement »
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -3401,7 +3317,6 @@ Si elle a augmenté en volume, la proportion de jeunes préparant un diplôme de
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Objectifs et indicateurs de performance Programme n° 103 l'emploi 95 -->
 
 Précisions méthodologiques
 
@@ -3442,7 +3357,6 @@ Toutefois, les centres de formation d’apprentis (CFA) sont aujourd’hui en ca
 Enfin, des taux d’insertion dans l’emploi sont mesurés par le dispositif InserJeunes un an, un an et demi, deux ans suivant la fin des études. Ils montrent d’ores-et-déjà que l’apprentissage revêt une réelle plus-value pour l’entrée sur le marché du travail de manière durable.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -3487,7 +3401,6 @@ Ces éléments doivent toutefois être nuancés dans la mesure où le contrat de
 La formation initiale ou continue est le meilleur atout pour lutter contre le chômage. Les diplômés du supérieur ont près de deux fois plus de chances d’être en emploi que les actifs sans qualification. La formation est également un ferment décisif de la compétitivité, à l’heure où notre pays connaît aujourd’hui, comme l’ensemble des pays de l’OCDE, une ère de transformation sans précédent, marquée par la globalisation des marchés, le développement du numérique, de la robotique et la nécessité d’adapter les modes de production et de consommation à la préservation des ressources naturelles et au réchauffement climatique. Dans ce contexte où la rapidité de l’évolution des métiers menace d’obsolescence les savoir-faire de nombreux actifs et où l’investissement dans les compétences constitue un levier de compétitivité, le gouvernement a décidé de déployer un effort sans précédent dans le cadre d’un Plan d’investissement dans les compétences en cinq ans, de 2018 à 2022.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Objectifs et indicateurs de performance Programme n° 103 l'emploi 97 -->
 
 L’ambition du Plan d’investissement dans les compétences se traduit par deux défis majeurs :
 
@@ -3526,7 +3439,6 @@ L’effet levier du Plan est indéniable : il a en effet activement contribué 
 A ce titre, le prolongement des Pactes régionaux d’investissement dans les compétences jusqu’en 2023 est nécessaire pour assurer le déploiement optimal des formations à destination des demandeurs d’emploi jusqu’à son terme conventionnel et pour poursuivre l’effort de transformation du système de formation.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -3587,7 +3499,6 @@ Précisions méthodologiques
 Source des données  : Base BREST DARES- retraitement DARES
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Objectifs et indicateurs de performance Programme n° 103 l'emploi 99 -->
 
 Mode de calcul : ratio entre numérateur et dénominateur
 
@@ -3657,7 +3568,6 @@ Numérateur : Nombre de formations certifiantes au bénéfice de personnes en r
 Dénominateur : Nombre de formations au bénéfice des personnes en recherche d’emploi de 26 ans à 45 ans,
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Objectifs et indicateurs de performance PLF 2023 -->
 
 Pour le 3ème sous indicateur :
 
@@ -3702,7 +3612,6 @@ Cet indicateur repose sur le dispositif FORCE mis en place par la DARES et Pôle
 Les emplois francs consistent en un dispositif d’aide à l’embauche des demandeurs d’emploi et des jeunes inscrits en mission locale résidant dans les quartiers prioritaires de la politique de la ville (QPV), dans une logique de lutte contre les discriminations territoriales. Le dispositif permet à toute entreprise ou association, où qu’elle soit située sur le territoire national, de bénéficier d’une aide financière pour l’embauche en CDI ou CDD d’au moins six mois d’un demandeur d’emploi résidant dans un QPV. Pour les CDI, l’aide s’élève à 5  000 € par an pendant trois ans ; pour les CDD, elle est de 2 500 € par an sur deux ans.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Objectifs et indicateurs de performance Programme n° 103 l'emploi 101 -->
 
 L’expérimentation des emplois francs a été lancée le 1er avril 2018 avant d’être généralisés au 1er janvier 2020 à l’ensemble du territoire national par le décret n° 2019-1471 du 26 décembre 2019 portant généralisation des emplois francs et création d’une expérimentation.
 
@@ -3738,7 +3647,6 @@ En 2021, la dynamique d’entrées en emplois francs a été marquée au 1er sem
 Au 24 juillet 2022, 83 070 « Emplois francs » ont été signés depuis le lancement du dispositif, dont 13 697 en 2022 (données au 24 juillet 2022). La part de CDI constatés depuis le démarrage se stabilise autour de 80  % des demandes acceptées.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3803,10 +3711,8 @@ Au 24 juillet 2022, 83 070 « Emplois francs » ont été signés depuis le l
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Présentation des crédits et des dépenses fiscales Programme n° 103 l'emploi 103 -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p104-t226 pages=104 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -3852,7 +3758,6 @@ Au 24 juillet 2022, 83 070 « Emplois francs » ont été signés depuis le l
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Présentation des crédits et des dépenses fiscales Programme n° 103 l'emploi 105 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3890,10 +3795,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 107 -->
 
 ## Justification au premier euro
 
@@ -3920,7 +3823,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -3956,7 +3858,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 109 -->
 
 ##### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -3983,7 +3884,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2023 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4017,7 +3917,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 111 -->
 
 ### Justification par action
 
@@ -4065,7 +3964,6 @@ Les crédits d’intervention destinés à cette sous-action s’élèvent à 70
 - des emplois francs, pour un montant de 299,7 M€ en autorisations d’engagement et un montant de 161,1 M€ en crédits de paiement.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2023 -->
 
 ##### 1 - L’appui aux filières, aux branches et aux entreprises
 
@@ -4094,7 +3992,6 @@ Le dispositif de PCRH est ouvert aux entreprises TPE/PME qui ne sont pas dans le
 La prestation peut être demandée par les entreprises directement auprès des DREETS ou peut être demandée aux OPCO, les DREETS ayant contractualisé avec les opérateurs de compétences pour la mise en œuvre du dispositif. Cette prestation est réalisée par un prestataire extérieur qui doit répondre à plusieurs conditions de qualification, notamment celle d’être un cabinet de conseil spécialisé dans le domaine des ressources humaines. Elle permet notamment de faciliter les recrutements et sur des durées plus longues que celles prévues initialement.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 113 -->
 
 Les crédits d’interventions prévus au PLF 2023 pour le financement d’actions de PCRH s’élèvent à 15  M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -4133,7 +4030,6 @@ Le dispositif Transitions collectives, déployé depuis le 15 janvier 2021, a po
 - aux salariés qui en subiraient les conséquences de s’orienter vers des secteurs porteurs d’avenir avec les compétences adéquates ;
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2023 -->
 
 - aux entreprises qui ont des emplois fragilisés par ces mutations d’accompagner leurs salariés dans cette transition en évitant des départs contraints ;
 
@@ -4166,7 +4062,6 @@ Il est prévu en PLF 2023 une dotation de 299,69 M€ en autorisations d’enga
 En nomenclature, ces dépenses constituent un transfert aux entreprises.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 115 -->
 
 #### SOUS-ACTION
 
@@ -4215,7 +4110,6 @@ Les actions de reclassement des salariés regroupent :
 Profondément réformée en 2020 dans le cadre de la crise sanitaire, l’activité partielle de droit commun, encadrée par les articles L. 5122-1 et suivants et R. 5122-1 et suivants du code du travail, est un outil au service de la politique publique de prévention des licenciements économiques. Elle permet à l’employeur de réduire l’horaire de travail ou de fermer temporairement l’établissement, ou une partie de l’établissement, s’il rencontre des difficultés ponctuelles. L’État et l’UNEDIC aident alors l’employeur à financer l’indemnité qu’il verse au salarié en lui octroyant une allocation pour les heures non travaillées pendant lesquelles le contrat de travail est suspendu.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2023 -->
 
 Les autorisations d’activité partielle de droit commun sont délivrées pour une durée maximale de trois mois, renouvelable une fois, sur une période de référence de douze mois.
 
@@ -4248,7 +4142,6 @@ Une dotation de 0,8 M€ en autorisations d’engagement et en crédits de paie
 Cette dépense constitue, en nomenclature, un transfert aux ménages.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 117 -->
 
 ##### 2.3 Les cellules d’appui à la sécurisation professionnelle (CASP)
 
@@ -4279,7 +4172,6 @@ Pour les entreprises implantées à compter du 1er janvier 2014, elle est acco
 Depuis le 1er janvier 2022, il a été mis fin à la compensation par crédits budgétaires de la baisse de 6 points des cotisations employeurs au titre de la maladie pour les rémunérations inférieures à 2,5 SMIC introduite au 1 er janvier 2019 dans le cadre de la transformation du CICE, le « bandeau maladie », et la prise en charge par une fraction de TVA affectée aux caisses de sécurité sociale pour solde de tout compte s’y est substituée.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2023 -->
 
 Une dotation de 6,65 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF 2023 pour financer ce dispositif d’exonération.
 
@@ -4323,7 +4215,6 @@ Les crédits de cette action visent principalement à soutenir le développement
 Les crédits de l’action n° 2 intègrent enfin la compensation par l’État des missions de service public mises en œuvre par l’Agence nationale pour la formation professionnelle des adultes (AFPA) et Centre INFFO.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 119 -->
 
 <!-- tableau id=p119-t179 pages=119 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4355,7 +4246,6 @@ Une dotation de 1,0 M€ en autorisations d’engagement et en crédits de paie
 Cette dépense constitue, en nomenclature, un transfert aux autres collectivités.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2023 -->
 
 #### SOUS-ACTION
 
@@ -4396,7 +4286,6 @@ La subvention pour charges de service public de l’État à l’AFPA s’élèv
 Le Centre pour le développement de l’information sur la formation permanente (Centre INFFO) est une association loi 1901 à but non lucratif créée par le décret n° 76-203 du 1er mars 1976, qui constitue l’échelon national de l’information et de la documentation dans le domaine de la formation professionnelle.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 121 -->
 
 Il a pour mission d’élaborer, de capitaliser et de diffuser l’information et la documentation d’intérêt national à destination des pouvoirs publics, des partenaires sociaux et des professionnels de l’orientation et de la formation. Il est également chargé de développer et de diffuser des supports d’information, de formation et de documentation à destination du grand public via des portails Internet.
 
@@ -4433,7 +4322,6 @@ Les crédits d’intervention relatifs au développement de l’alternance s’�
 - l’exonération pour les contrats d’apprentissage, pour un montant de 1 386,43 M€ en autorisations d’engagement et en crédits de paiement ;
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2023 -->
 
 - les dispositifs en faveur de l’alternance, pour un montant de 2 336 M€ en autorisations d’engagement et 3 533,14 M€ en crédits de paiement ;
 
@@ -4466,7 +4354,6 @@ Porté par les évolutions de la loi n° 2018-771 du 5 septembre 2018 pour la l
 Le Gouvernement lancera une concertation avec les partenaires sociaux pour déterminer les modalités de soutien à la dynamique de l’alternance en 2023. Il s’agira de déterminer les paramètres des aides à l’alternance pour les 2023 et les années à venir pour continuer à soutenir la dynamique de l’alternance, en cohérence avec l’objectif d’un million d’apprentis par an d’ici 2027.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 123 -->
 
 Il est à noter que 155,17 M€ en crédits de paiement sont prévus en PLF 2023 sur le programme 364 « Cohésion » de la mission « Plan de relance » afin de financer les restes à payer pour ces dispositifs sur les contrats engagés avant le 1er juillet 2022.
 
@@ -4519,7 +4406,6 @@ Les établissements français pouvant faire acte de candidature sont les lycées
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2023 -->
 
 ##### 5. Écoles de production
 
@@ -4549,7 +4435,6 @@ En nomenclature, cette dépense constitue un transfert aux autres collectivités
 Les dispositifs mis en œuvre dans le cadre de cette action visent à favoriser la création d’emplois durables et de qualité. Les crédits de cette action financent les dispositifs d’exonérations de cotisations sociales accordées à certains secteurs (services à la personne) et à certains territoires, ainsi que des aides à la création et à la reprise d'entreprises, au développement des nouvelles formes d'emploi ou à des dispositifs propres à l'outre-mer.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 125 -->
 
 <!-- tableau id=p125-t156 pages=125 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4595,7 +4480,6 @@ Une dotation de 796,1 M€ en autorisations d’engagement et en crédits de pa
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2023 -->
 
 ##### 2– Les exonérations en zone de revitalisation rurale (ZRR)
 
@@ -4630,7 +4514,6 @@ L’exonération est actuellement accordée, quelles que soient la forme et la d
 - les personnes titulaires de la prestation de compensation du handicap (PCH) ;
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 127 -->
 
 - les personnes percevant une majoration pour tierce personne au titre d’une invalidité ;
 
@@ -4663,7 +4546,6 @@ Ce dispositif vise à favoriser le maintien à leur domicile des personnes fragi
 Les employeurs doivent être des personnes morales de droit public ou de droit privé déclarées en application de l’article L. 7232-1-1 du code du travail pour l’exercice d’une activité mentionnée à l’article D. 7231-1 du même code (associations, entreprises, centres communaux et intercommunaux d’action sociale, organismes habilités au titre de l’aide sociale ou conventionnés avec un organisme de sécurité sociale...).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2023 -->
 
 Les salariés concernés sont ceux d’une structure déclarée assurant une activité d’aide à domicile ou de services à la personne auprès d’une personne remplissant les conditions d’âge ou de dépendance fixées au I ou III de l’article L. 241-10 du code de la sécurité sociale, c’est-à-dire les situations décrites au paragraphe 4 ci-dessus ainsi que :
 
@@ -4696,7 +4578,6 @@ Cette dépense constitue en nomenclature un transfert aux entreprises.
 Le groupement d’intérêt public (GIP) à compétence nationale « Les entreprises s’engagent » a pour objet de contribuer à la réflexion et l’animation des politiques publiques d’inclusion et d’insertion professionnelle des publics éloignés du marché du travail dans le cadre de démarches s’appuyant sur la mobilisation des entreprises et de leurs engagements volontaires.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 129 -->
 
 Pour ce faire, il fédère et anime un réseau d’entreprises et coordonne et valorise les actions qu’elles déploient en la matière. Le groupement développe, sur la base de ces engagements volontaires portés par les entreprises, des partenariats entre l’État et les entreprises pour favoriser l’emploi de tous publics, et ce sur l’ensemble du territoire, notamment dans le cadre d’actions de communication.
 
@@ -4735,7 +4616,6 @@ L’aide aux créateurs ou repreneurs d’entreprise (ACRE) consiste en une exon
 Cette exonération concerne les cotisations d’assurance maladie et maternité, d’assurance invalidité et décès, d’allocations familiales et d’assurance vieillesse, à l’exception de la retraite complémentaire. Ces cotisations sont exonérées lorsque le revenu ou la rémunération est inférieur ou égal à 75 % du plafond annuel de la Sécurité sociale (PASS). Au-delà de ce seuil de revenu ou de rémunération, le montant de l’exonération décroît linéairement pour devenir nul lorsque le revenu ou la rémunération atteint 100 % du PASS.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2023 -->
 
 Une forte croissance du nombre de micro-entreprises a été constatée dans la période récente, d’une part du fait de la création de nombreuses activités secondaires ou accessoires sous ce statut, et d’autre part en raison d’effets d’aubaines incitant à recourir à ce statut pour des activités qui pourraient relever du salariat. Dans ce contexte, l’article 274 de la LFI pour 2020 et le décret n° 2019-1215 du 20 novembre 2019 recentrent, s’agissant des micro-entrepreneurs, le bénéfice de cette exonération sur le public initialement visé, c’est-à-dire les créateurs et repreneurs d’entreprise dont la micro-entreprise constitue réellement une activité économique nouvelle (en cas de création) ou susceptible de disparaître (en cas de reprise).
 
@@ -4770,7 +4650,6 @@ Leurs ressources se composent de financements privés (facturation des périodes
 Des travaux sont engagés pour intégrer en 2023 les GEIQ à la Plateforme de l’inclusion afin, d’une part, de développer les parcours d’insertion qualification qu’ils proposent et d’autre part de générer davantage d’interactions entre les GEIQ et leur réseau d’entreprises adhérentes et les acteurs de l’insertion par l’activité économique (IAE).
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 131 -->
 
 Les crédits inscrits en PLF 2023 pour financer les aides à l’accompagenemnt s’élèvent à 6  M€ en autorisations d’engagement et en crédits de paiements. D’autres ressources publiques (notamment issues du Fonds social européen ou des conseils régionaux) ou privées peuvent cofinancer les projets.
 
@@ -4813,7 +4692,6 @@ Une dotation de 4,5 M€ en autorisations d’engagement et en crédits de paie
 Ces dépenses constituent un transfert aux entreprises.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2023 -->
 
 ##### Les primes à la création d’emploi
 
@@ -4848,7 +4726,6 @@ Cette dépense constitue en nomenclature un transfert aux entreprises.
 Aucun crédit n’est porté sur cette action, les financements en faveur de l’alternance sont répertoriés au sein de l’action 2, sous-action 04.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 133 -->
 
 #### ACTION (13,4 %)
 
@@ -4884,7 +4761,6 @@ Le PIC est cofinancé par l’État et le fonds de concours de France compétenc
 Au regard des enjeux de plein emploi qui imposent à la fois de répondre aux besoins des entreprises qui connaissent des tensions de recrutement, et de s’attaquer au noyau dur du chômage (publics très éloignés de l’emploi) l’année 2023 verra la poursuite de nombreux programmes installés depuis 2018 dans le cadre du PIC. Un total de 1 600 M€ de crédits budgétaires en autorisations d’engagement est ainsi alloué aux actions PIC en 2023, dont 1 589,36 M€ à l’action 04 « Plan d’Investissement des compétences » du programme 103. Les 10,64 M€ restants étant affectés au programme 155 pour les actions d’évaluation, d’études et de conseil, de communication et de développement SI. Ces moyens comprennent des restes à payer de rémunérations versées dans le cadre de formations de Pôle emploi (RFPE, RFF). Ils seront complétés par 800 M€ en crédits d’engagement issus du fonds de concours France Compétences, pour un total de 2,4 Md€.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p134-t132 pages=134 -->
 - **Titre** : Ressources totales du PIC pour 2023
@@ -4920,7 +4796,6 @@ A cela, il faut ajouter le programme « hébergement, orientation, parcours ver
 « Valoriser son image professionnelle » (VSI) qui permet à un bénéficiaire de travailler la dimension du savoir-être professionnel dans sa démarche d’accès à l’emploi (notamment pour réussir ses entretiens professionnels), de lui permettre de mieux connaître, de développer et/ou valoriser ses propres savoir-être professionnels et in fine, d’être d’évoluer avec aisance en milieu professionnel.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 135 -->
 
 84 M€ en autorisations d’engagement seront également déployés au titre du plan de réduction des tensions de recrutement sur le volet demandeurs d’emploi de longue durée (DELD). Ces crédits financeront des actions de PŒI et d’AFEST (action de formation en situation de travail) ciblées vers le public DELD
 
@@ -4947,7 +4822,6 @@ Enfin, le PIC finance les parcours de préparation et de sécurisation de l’en
 - le lancement des actions de soutien de la professionnalisation et de l’accompagnement des organismes de formation et de CFA à l’hybridation et à la digitalisation de la formation.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2023 -->
 
 - Axe 5 : Développer et assurer l’interconnexion entre les systèmes d’information de la formation professionnelle par le biais d’outils de patrimoine commun comme :
 
@@ -4987,7 +4861,6 @@ En 2022, l’État est intervenu en compensation de cette hausse pour Pôle empl
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 137 -->
 
 <!-- tableau id=p137-t161 pages=137 -->
 - **Titre** : ACTION 05 – Aide exceptionnelle apprentissage
@@ -5001,7 +4874,6 @@ En 2022, l’État est intervenu en compensation de cette hausse pour Pôle empl
 Aucun crédit n’est porté sur cette action, les financements en faveur de l’alternance sont répertoriés au sein de l’action 2, sous-action 04.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5047,7 +4919,6 @@ Aucun crédit n’est porté sur cette action, les financements en faveur de l�
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 139 -->
 
 <!-- tableau id=p139-t165 pages=139 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -5068,7 +4939,6 @@ Aucun crédit n’est porté sur cette action, les financements en faveur de l�
 Il est à noter qu’une mesure de périmètre a été effectuée en PLF 2023 à hauteur de +11 ETPT et dans le cadre de la transformation du GIP « Les entreprises s’engagent » en opérateur de l’État.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Opérateurs PLF 2023 -->
 
 ## Opérateurs
 
@@ -5109,7 +4979,6 @@ Le contrat d’objectif et de performance pour la période 2020-2023, adopté en
 L’année 2023 sera marquée par le déploiement à grande échelle de plusieurs incubateurs et projets de R&D ayant pour objectif de définir les besoins en compétences et en formation sur des métiers d’avenir ou en tension (par exemple sur l’hydrogène). Par ailleurs, l’Afpa poursuivra les grands projets entrepris dans le cadre de son plan de transformation et son COP 2020-2023 : retour sur une trajectoire économique assainie, finalisation de la phase II de son schéma de stratégie immobilière pour rationaliser les implantations de l’Afpa sur le territoire, développement de la transformation de ses centres en Villages de l’insertion et de l’emploi, etc.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Opérateurs Programme n° 103 l'emploi 141 -->
 
 <!-- tableau id=p141-t178 pages=141 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5153,7 +5022,6 @@ Le plan de transformation de l’AFPA prévoit une diminution progressive du pla
 Le Centre pour le développement de l’information sur la formation permanente (Centre INFFO) est une association loi 1901 à but non lucratif créée par le décret n° 76-203 du 1er mars 1976, qui constitue l’échelon national de l’information et de la documentation dans le domaine de la formation professionnelle.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Opérateurs PLF 2023 -->
 
 Il a pour mission d’élaborer, de capitaliser et de diffuser l’information et la documentation d’intérêt national à destination des pouvoirs publics, des partenaires sociaux et des professionnels de l’orientation et de la formation. Il est également chargé de développer et de diffuser des supports d’information, de formation et de documentation à destination du grand public via des portails Internet.
 
@@ -5197,7 +5065,6 @@ La subvention pour charges de service public de l’État à Centre INFFO s’é
 Le plafond d’emploi inscrit en LFI 2022 est maintenu au PLF 2023 à 72 ETPT.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Opérateurs Programme n° 103 l'emploi 143 -->
 
 #### OPÉRATEUR France Compétences
 
@@ -5234,7 +5101,6 @@ Ses orientations stratégiques 2020-2022 ont été fixées dans le cadre d’une
 Si en 2020 et 2021 la masse salariale du secteur privé a été affectée à la baisse par les effets de la crise sanitaire, une augmentation est prévue en 2023, ce qui devrait se traduire par une hausse des recettes de l’opérateur. En effet, les principales recettes de France compétences, en premier lieu la contribution unique à la formation professionnelle et à l’alternance (CUFPA) mais également la contribution supplémentaire à l’apprentissage et la contribution dédiée au financement du CPF des titulaires d’un CDD, sont assises sur la masse salariale.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Opérateurs PLF 2023 -->
 
 Toutefois, en raison du dynamisme de l’apprentissage, cette hausse en recettes ne couvre pas les dépenses prévisionnelles de France compétences liées à la réalisation de l’ensemble de ses missions.
 
@@ -5280,7 +5146,6 @@ Le PLF 2023 augmente le plafond d’emplois de l’établissement de +5 ETPT pa
 Ces effectifs supplémentaires ont vocation à soutenir le développement des systèmes d’information de l’opérateur nécessaires à l’exercice de ses missions.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 Accompagnement des mutations économiques et développement de Opérateurs Programme n° 103 l'emploi 145 -->
 
 #### OPÉRATEUR GIP Les entreprises s’engagent
 
@@ -5337,7 +5202,6 @@ Il s’agit d’une mesure de périmètre qui traduit la qualification de ce GIP
 ##### MINISTRE CONCERNÉ : OLIVIER DUSSOPT, MINISTRE DU TRAVAIL, DU PLEIN EMPLOI ET DE L'INSERTION
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5372,7 +5236,6 @@ La réforme permettra également d’envisager en 2023 d’améliorer la connais
 L’année 2023 sera la deuxième année de mise en œuvre du 4e plan santé au travail (PST 4) 2021-2025 qui associe l’État, la Sécurité sociale, les organismes de prévention et opérateurs en santé au travail et les partenaires sociaux. Ce plan confirme l’accent mis sur la prévention primaire et l’identification de risques prioritaires, tout en intégrant de nouveaux enjeux, comme la prise en compte des crises (en particulier les conséquences de l’épidémie de
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 Amélioration de la qualité de l'emploi et des relations du travail Présentation stratégique Programme n° 111 149 -->
 
 Covid-19), la nécessité de renforcer les liens entre santé au travail, santé publique et santé environnementale et les sujets sociétaux comme les inégalités de genre.
 
@@ -5399,7 +5262,6 @@ S’agissant du dispositif de formation continue des conseillers prud’hommes, 
 ##### Dans le cadre de ses actions pour favoriser le développement du dialogue social, la DGT veille à l’adaptation des règles de fonctionnement des comités sociaux et économiques (CSE).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Présentation stratégique PLF 2023 -->
 
 Les données transmises dans le cadre de l’évaluation des ordonnances recensent 89 934 CSE mis en place à la date du 6 juillet 2021. Après un premier mandat de quatre années, ces instances seront renouvelées, dans leur grande majorité, entre 2022 et fin 2023.
 
@@ -5422,7 +5284,6 @@ Afin de renforcer la dynamique de négociation sur les salaires dans un contexte
 L’année 2023 sera également dédiée à la poursuite de la mise en œuvre de l’index de l’égalité professionnelle, prévu par l’article 104 de la loi n° 2018-771 du 05 septembre 2018 sur la liberté de choisir son avenir professionnel, relatif à l’égalité de rémunération entre les femmes et les hommes et à la lutte contre les violences sexuelles et les agissements sexistes au travail. Ce texte et ceux qui l’ont complété, prévoient des obligations de résultat en matière d’égalité salariale, qui visent plus de 35 000 entreprises en France, et engagent aussi les services de l’État dans un ensemble d’actions combinant sensibilisation, outillage, accompagnement et contrôle.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Amélioration de la qualité de l'emploi et des relations du travail Présentation stratégique Programme n° 111 151 -->
 
 En outre, la loi du 24 décembre 2021 et son décret d’application n° 2022-680 du 26 avril 2022 ont instauré une obligation de représentation équilibrée entre les femmes et les hommes dans les instances dirigeantes et parmi les cadres dirigeants des entreprises qui emploient au moins 1000 salariés pour le troisième exercice consécutif. Les entreprises devront atteindre un objectif de 30 % de femmes et d’hommes cadres dirigeants et de 30 % de femmes et d’hommes membres d’instances dirigeantes à partir du 1er mars 2026. Cet objectif sera de 40 % à partir du 1er mars 2029. La DGT sera donc particulièrement impliquée en 2023 pour accompagner les entreprises dans la mise en œuvre de ces nouvelles obligations et pour en faire le bilan.
 
@@ -5443,7 +5304,6 @@ En 2023, la DGT poursuivra son travail d’information des entreprises et des sa
 L’objectif est de permettre de lutter contre les abus du recours au travail détaché afin de protéger les travailleurs les plus vulnérables et de garantir l’égalité des droits entre les travailleurs détachés et travailleurs français, en veillant au respect des droits fondamentaux des travailleurs : rémunération, durée du travail, hébergement, sécurité au travail.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Présentation stratégique PLF 2023 -->
 
 Sur le thème de la fraude au détachement, la connaissance fine de la règlementation du travail par les agents de l’inspection du travail doit amener les inspecteurs du travail à rechercher, outre les infractions liées à la vérification des obligations formelles nécessaires au contrôle (déclaration préalable de détachement, désignation d’un représentant, etc.) :
 
@@ -5478,7 +5338,6 @@ Sur le thème de la fraude au détachement, la connaissance fine de la règlemen
 ##### INDICATEUR 4.2 : Part des interventions des services de l'inspection du travail en matière de lutte contre les fraudes au détachement
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2023 Amélioration de la qualité de l'emploi et des relations du travail Objectifs et indicateurs de performance Programme n° 111 153 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5514,7 +5373,6 @@ Mode de calcul   : Le premier sous-indicateur, calculé via les données fourni
 Le second sous-indicateur calculé via les données fournies par le système d’information WIKI’T, porte sur la part des interventions sur l’égalité professionnelle entre les femmes et les hommes dans les interventions relatives aux priorités nationales (Nombre d’interventions portant sur l’égalité professionnelle entre les femmes et les hommes / Nombre d’interventions sur les priorités de la politique du travail) x 100
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -5539,7 +5397,6 @@ Dès lors, l’indicateur PAP jusqu’ici mobilisé évolue : il continue de me
 L’indicateur relatif aux interventions liées à l’amiante a lui pour objet de mesurer le renforcement des interventions en la matière. En effet, chaque année, entre 3000 et 4000 maladies professionnelles liées à l’amiante sont reconnues, dont environ 1400 cancers. Ces maladies sont au premier rang des indemnisations versées au titre des maladies professionnelles. La création, dans le cadre de la réforme de l’inspection du travail, d’unités spécialisées sur le risque « amiante », les « réseaux risques particuliers amiante », s’inscrit dans le cadre de ce renforcement.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2023 Amélioration de la qualité de l'emploi et des relations du travail Objectifs et indicateurs de performance Programme n° 111 155 -->
 
 #### INDICATEUR
 
@@ -5596,7 +5453,6 @@ Source des données  : DGT
 Mode de calcul  : L’indicateur, calculé via les données fournies par le système d’information WIKI’T, porte sur le rapport entre les interventions sur le champ de l’amiante et les interventions des services de l’inspection du travail.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -5621,7 +5477,6 @@ L’ordonnance n° 2017-1386 du 22 septembre 2017 relative à la nouvelle organ
 Les ordonnances réaffirment également le rôle de régulation de la branche dans la construction de l’ordre social en prévoyant sa primauté dans treize domaines notamment dans les domaines présentant des enjeux de régulation de la concurrence, tout en veillant à la prise en compte des spécificités et des besoins des petites entreprises. La procédure d’extension connaît deux évolutions majeures introduites par les ordonnances n° 2018-1385 et 2018-1388 du 22 septembre 2017 relatives au renforcement de la négociation collective : la ministre ne peut étendre que les accords qui contiennent des clauses relatives aux TPE et un groupe d’experts est instauré, chargé d’apprécier les impacts socio-économiques de l’extension des accords.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 Amélioration de la qualité de l'emploi et des relations du travail Objectifs et indicateurs de performance Programme n° 111 157 -->
 
 Par ailleurs, l’article 8 de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat a fixé une durée maximale de deux mois pour la procédure d’extension des accords de branche concernant exclusivement les salaires lorsque le salaire minimum interprofessionnel de croissance a augmenté au moins deux fois en application des articles L. 3231-5, L. 3231-6 à L. 3231-9 ou L. 3231-10 au cours des douze mois précédant leur conclusion, afin de permettre une entrée en vigueur rapide des accords relatifs aux salaires dans l’ensemble des branches professionnelles.
 
@@ -5659,7 +5514,6 @@ L’ordonnance du 22 septembre 2017 relative au renforcement de la négociation 
 En 2022, les acteurs de la négociation collective, tant au niveau de la branche que de l’entreprise, continuent de s’approprier progressivement les outils à leur disposition pour renforcer le dialogue social. Si l’évolution du nombre d’accords conclus a marqué le pas en 2021, comme il l’avait fait en 2020, avec une baisse de la majorité des indicateurs par rapport à 2019 liée au contexte sanitaire qui a entravé les négociations de branche et d’entreprise, un retour à la normal devrait être constaté en 2022. Cependant, force est de constater que la négociation collective s’est également révélée un puissant levier pour faire face à la crise. Ainsi, entre mars 2020 et décembre 2021, plus de 12 900 accords d’entreprise portant spécifiquement sur des mesures permettant de faire face aux conséquences économiques et sociales de l’épidémie de COVID-19 ont été conclus, Après un retour à la normal constaté en 2022, on prévoit en 2023, une reprise de la dynamique de dialogue social dans les entreprises de toutes tailles.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -5698,7 +5552,6 @@ Alors qu’il était prévu un retour à la normale en 2020, la forte mobilisati
 Cependant, la DGT a mis en œuvre fin 2020 un plan d’action visant à la résorption du stock d’accords  : les actions menées en coordination avec l’ensemble des bureaux instructeurs des directions du ministère du travail et, plus largement, des services des ministères sociaux, qui contribuent à la procédure d’extension ont ainsi permis d’atteindre les objectifs fixés s’agissant de la part des accords de branche étendus en moins de six mois. Les effets positifs de ces mesures sur le délai d’extension des accords se confirmeront en 2023.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2023 Amélioration de la qualité de l'emploi et des relations du travail Objectifs et indicateurs de performance Programme n° 111 159 -->
 
 #### OBJECTIF 4 – Lutter efficacement contre le travail illégal et la fraude au détachement
 
@@ -5734,7 +5587,6 @@ Mode de calcul : sous-indicateur 1 : Nombre total d’interventions sur la LTI
 Sous-indicateur 2 : Nombre d’interventions sur la LTI ayant conduit à PV par rapport au nombre total d’interventions en LTI
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -5772,7 +5624,6 @@ Pour le 2e sous indicateur, le résultat 2021 de 4 % s’est avéré supérieur
 La lutte contre la fraude au détachement reste un enjeu majeur de l’action de l’inspection du travail, et la cible pour la période 2023-2025 est revue en conséquence à 4 %.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2023 Amélioration de la qualité de l'emploi et des relations du travail Présentation des crédits et des dépenses fiscales Programme n° 111 161 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5813,7 +5664,6 @@ La lutte contre la fraude au détachement reste un enjeu majeur de l’action d
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p162-t226 pages=162 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -5858,7 +5708,6 @@ La lutte contre la fraude au détachement reste un enjeu majeur de l’action d
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2023 Amélioration de la qualité de l'emploi et des relations du travail Présentation des crédits et des dépenses fiscales Programme n° 111 163 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5890,10 +5739,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2023 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 165 -->
 
 ## Justification au premier euro
 
@@ -5913,7 +5760,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -5959,7 +5805,6 @@ Après leur mise en place en 2017, le renouvellement des membres des commissions
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2023 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 167 -->
 
 <!-- tableau id=p167-t130 pages=167 -->
 - **Titre** : Évolution du coût et de la durée
@@ -5985,7 +5830,6 @@ Le montant total des projets relatifs aux SI représentativité s’élève à 3
 Ces projets génèrent des gains métiers importants. Ils permettent d’optimiser la connaissance de la représentativité des OS et des OP dans les entreprises, ainsi que la qualité des données et leur collecte, en garantissant la fiabilité des résultats des différentes représentativités. En revanche, ils ne génèrent pas de gains quantitatifs (en crédits ou  ETPT) pour le ministère.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLF 2023 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -6027,7 +5871,6 @@ Au 31 décembre 2022, les engagements non couverts par des paiements, à hauteur
 - 3,2 M€ correspondant aux soldes d’actions engagées par l’administration centrale et les services déconcentrés au titre de l’action 1 « sécurité et santé au travail » ainsi qu’au titre de l’action 3 « Dialogue social et démocratie sociale ».
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2023 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 169 -->
 
 ### Justification par action
 
@@ -6068,7 +5911,6 @@ Les crédits de fonctionnement (cat 32) de l’action n° 1 sont destinés au v
 - L’Agence nationale pour l’amélioration des conditions de travail (ANACT), à hauteur de 9,77 M€ en AE et CP. La mission principale de l’établissement est de concevoir, promouvoir et transférer, auprès des acteurs de l’entreprise, et notamment des PME et TPE, des outils et des méthodes permettant l’amélioration des conditions de travail. Les priorités et les objectifs actuels sont définis dans le cadre du contrat d’objectifs et de performance (COP) 2021-2025, établi en lien avec les priorités gouvernementales et après concertation des partenaires sociaux. Du fait de sa mission, et sur toute sa durée, l’ANACT est un acteur principal de la mise en œuvre du plan santé au travail 4 (PST 4).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLF 2023 -->
 
 ##### Dépenses d’intervention
 
@@ -6108,7 +5950,6 @@ Le droit du travail doit répondre à une double exigence : assurer le respect 
 C’est pourquoi il importe de définir des règles équilibrées conciliant efficacité économique et progrès social, de les rendre accessibles aux usagers et de veiller à leur pleine application, en prévenant et corrigeant les situations illégales.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2023 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 171 -->
 
 <!-- tableau id=p171-t156 pages=171 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6151,7 +5992,6 @@ La formation des conseillers prud’hommes est assurée par des établissements 
 - 1,17 M€ en AE et en CP sont destinés aux services déconcentrés pour la prise en charge des dépenses liées aux fonctions exercées par les conseillers du salarié telles que prévues par les articles L. 123210, L.1232-11, D.1232-7, D.1232-8, D.1232-8 et D.1232-11 du code du travail (remboursements aux employeurs des salaires maintenus pendant les absences du conseiller du salarié pour l’exercice de sa mission ainsi que des avantages et des charges sociales correspondants, remboursement des frais de déplacement supportés par les conseillers du salarié pour l’accomplissement de leur mission, versement de l’indemnité forfaitaire annuelle au conseiller du salarié ayant au moins réalisé quatre interventions dans l’année). Cette dépense constitue à la fois un transfert aux ménages (0,60 M€), via les remboursements des frais de déplacement et le versement de l’indemnité forfaitaire annuelle aux conseillers ayant exercé au moins quatre interventions dans l’année, et un transfert aux entreprises (0,57 M€), via le remboursement aux employeurs des salaires maintenus pendant les absences des conseillers des salariés pour l’exercice de leur mission, ainsi que des avantages et charges sociales correspondants ;
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLF 2023 -->
 
 - 0,08 M€ en AE et en CP serviront à payer les cotisations pour la couverture du risque « accident du travail » des conseillers du salarié pendant l’exercice de leur mission. Dans la nomenclature, cette dépense constitue un transfert aux autres collectivités ;
 
@@ -6185,7 +6025,6 @@ La politique du travail ne peut se construire et s’appliquer sans la participa
 La place croissante accordée à la négociation collective dans l’élaboration de la norme sociale conduit à renforcer la légitimité des acteurs et des accords collectifs. La loi du 28 août 2008 portant rénovation de la démocratie sociale s’inscrit dans cette dynamique (sur le nouveau cadre de la représentativité syndicale) laquelle est renforcée par la loi du 05 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale (sur la réforme de la représentativité patronale ou sur le financement des organisations professionnelles).
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2023 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 173 -->
 
 <!-- tableau id=p173-t156 pages=173 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6222,7 +6061,6 @@ Son périmètre d’intervention est le suivant :
 2 M€ en AE et en CP sont prévus pour le financement d’actions nationales ou locales visant à développer le dialogue social, notamment pour favoriser la négociation collective là où, du fait de la faiblesse des acteurs locaux, le dialogue social éprouve des difficultés à naître (petites entreprises, artisanat, secteur agricole). Le financement du dispositif « appui au relations sociales » (ARESO) permet également d’intervenir auprès des entreprises et organisations qui sont en situation de conflit récurrent ou souhaitant améliorer la qualité des relations collectives du travail.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p174-t161 pages=174 -->
 - **Titre** : ACTION 04 – Lutte contre le travail illégal
@@ -6264,7 +6102,6 @@ Le PLF pour 2022 a créé l’action n° 6 « Renforcement de la sécurité sa
 Ces crédits viennent alimenter la subvention pour charges de service public de l’ANACT pour permettre la réorganisation de l’opérateur et la sécurisation juridique de son réseau déconcentré des ARACT. En 2023, iIs financeront la seconde tranche des chantiers de la réforme relatifs à la première année de fonctionnement du nouvel établissement public intégrant ses services territoriaux, ainsi qu’à la mise en place de son modèle économique.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2023 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 175 -->
 
 ##### Dépenses d’intervention : 15,60 M€ en AE et 15,75 M€ en CP
 
@@ -6277,7 +6114,6 @@ Ces crédits financent trois postes de dépenses générés par la mise en œuvr
 - 2 M€ pour un financement exceptionnel du FACT pour des appels à projets supplémentaires liés à la réforme.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6312,7 +6148,6 @@ Ces crédits financent trois postes de dépenses générés par la mise en œuvr
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2023 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 177 -->
 
 <!-- tableau id=p177-t140 pages=177 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -6332,7 +6167,6 @@ Ces crédits financent trois postes de dépenses générés par la mise en œuvr
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Opérateurs PLF 2023 -->
 
 ## Opérateurs
 
@@ -6371,7 +6205,6 @@ Ainsi, l’agence a pour missions principales de :
 Le Conseil d’administration de l’agence est tripartite. Il comprend des représentants des employeurs, des salariés et de l’État ainsi que des personnes qualifiées en matière d’amélioration des conditions de travail.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2023 Amélioration de la qualité de l'emploi et des relations du travail Opérateurs Programme n° 111 179 -->
 
 Les priorités de l’Anact et ses objectifs sont définis dans le cadre de contrats pluriannuels d’objectifs et de performance (COP) en fonction de l’évolution des priorités gouvernementales et après négociation avec les partenaires sociaux membres du conseil d’administration.
 
@@ -6414,7 +6247,6 @@ L’axe consacré au pilotage du nouveau COP développe les priorités et object
 - à actualiser sa stratégie immobilière et son schéma directeur des systèmes d’information.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Opérateurs PLF 2023 -->
 
 Par ailleurs, en 2023 l’Anact continuera de jouer un rôle essentiel dans la mise en œuvre du Plan santé au travail 4 (2021 – 2025), document programmatique de la politique de santé au travail qui permet de susciter et de faire converger les initiatives en la matière en mobilisant tous les préventeurs institutionnels publics et privés.
 
@@ -6447,7 +6279,6 @@ Les crédits alloués à l’ANACT se répartissent en :
 - 4,2 M€ au titre des transferts, dont 2 M€ au titre de la subvention annuelle au Fonds d’amélioration des conditions de travail (FACT), 2 M€ au titre du renforcement du FACT en 2022, prévu par la Loi n° 2021-1078 du 2 août 2021 pour le renforcement de la santé au travail, et 0,2 M€ pour le financement du réseau ARESO.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2023 Amélioration de la qualité de l'emploi et des relations du travail Opérateurs Programme n° 111 181 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -6479,7 +6310,6 @@ Le plafond d’emplois de l’ANACT est porté à 265 ETPT en 2023.
 ##### MINISTRE CONCERNÉ : OLIVIER DUSSOPT, MINISTRE DU TRAVAIL, DU PLEIN EMPLOI ET DE L'INSERTION
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -6510,7 +6340,6 @@ En outre, dans un contexte de décélération des conséquences économiques et 
 Enfin, 76 ETPT sont inclus dans des transferts sortants vers le ministère de l’Intérieur, dans le contexte de la finalisation de la réforme OTE.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Présentation stratégique Programme n° 155 185 -->
 
 In fine, le plafond d’emplois baisse de 188 ETPT passant de 7 961 ETPT en LFI 2022 à 7 773 ETPT en PLF 2023, en partie du fait du transfert de responsabilités entre le ministère du travail et le ministère de l’intérieur.
 
@@ -6537,7 +6366,6 @@ Enfin, hors dépenses de personnel, 12 M€ de moyens supplémentaires ont ét�
 ##### INDICATEUR 3.1 : Notoriété des travaux d'études, statistiques, recherche et évaluation
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6575,7 +6403,6 @@ Il est piloté par la Direction des ressources humaines du Secrétariat généra
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Objectifs et indicateurs de performance Programme n° 155 187 -->
 
 Précisions méthodologiques
 
@@ -6630,7 +6457,6 @@ La cible actualisée pour 2023 assignée à ce ratio reste fixée au niveau lég
 Les ministères sociaux poursuivent leur politique volontariste en matière d’insertion et de maintien dans l’emploi des personnes en situation de handicap énoncée dans les différents plans pluriannuels depuis 2005. Cette stratégie s’inscrit pleinement dans le cadre du label Diversité obtenu en 2012 et du label Égalité obtenu en 2018, tous deux renouvelés en 2020.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Objectifs et indicateurs de performance PLF 2023 -->
 
 La DRH fonde cette politique sur l’action des référents handicap, nommés dans chaque direction d’administration centrale ou de chaque D(R)EETS. Ils sont notamment en charge du suivi personnalisé des personnes en situation de handicap déclarées. Ils ont également la mission de renseigner et guider tout agent identifié par le service de médecine de prévention qui acceptera cet accompagnement.
 
@@ -6663,7 +6489,6 @@ L’indicateur est en cours de redéfinition dans le contexte du nouveau Plan de
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Objectifs et indicateurs de performance Programme n° 155 189 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -6707,7 +6532,6 @@ Mode de calcul  :
 Selon la méthodologie interministérielle retenue, il n’est pas prévu que le programme porte en 2023 un grand projet.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 3 – Améliorer la qualité du service rendu dans les autres fonctions transversales
 
@@ -6754,7 +6578,6 @@ L’indicateur est calculé par un prestataire externe de référence et ce, à 
 L’indicateur, ajouté à la maquette de performance à partir de 2021, renseigne sur le nombre de consultations du site internet de la Dares et est exprimé en nombre de visites cumulées sur l’année. L’indicateur est calculé par un prestataire externe de référence.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Objectifs et indicateurs de performance Programme n° 155 191 -->
 
 3.Occasions de voir
 
@@ -6767,7 +6590,6 @@ La prévision concernant le nombre de citations dans un panel de publications es
 Le site internet de la Dares, désormais bien implanté dans l’écosystème des sites statistiques, a vu ses audiences croître depuis sa mise en ligne en janvier 2021, grâce à un travail important concernant la collecte des indicateurs, afin qu’il soit le plus proche de la réalité, mais aussi la création de nouveaux contenus. La création du compte Twitter de la Dares, en juin 2022, est un relais supplémentaire vers le site, ce qui laisse espérer une hausse des visites à moyen-terme.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -6840,10 +6662,8 @@ Le site internet de la Dares, désormais bien implanté dans l’écosystème de
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Présentation des crédits et des dépenses fiscales Programme n° 155 193 -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p194-t226 pages=194 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -6901,10 +6721,8 @@ Le site internet de la Dares, désormais bien implanté dans l’écosystème de
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Présentation des crédits et des dépenses fiscales Programme n° 155 195 -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -6941,7 +6759,6 @@ L’achèvement de la mise en œuvre de la réforme de l’organisation territor
 Aucune modification de maquette n’est prévue pour 2023 sur le programme 155.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 197 -->
 
 <!-- tableau id=p197-t136 pages=197 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -6985,7 +6802,6 @@ Il s’agit de trois transferts sortants à destination du programme 354 « Ad
 Il s’agit d’un transfert sortant de 25 632 € en AE et CP vers le programme 216 « Conduite et pilotage des politiques de l’intérieur », au titre des crédits d’action sociale des agents du secteur travail transférés en 2021, dans le cadre de la réforme OTE, au ministère de l’Intérieur (effectifs transférés liés à l’extension du périmètre du SGAMM d’lle-de-France, au support des SIC dans les secrétariats généraux communs départementaux (SGCD), et les services main-d’œuvre étrangère (MOE)).
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2023 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -7025,7 +6841,6 @@ En conséquence, pour aboutir au plafond d’emplois pour 2023, le plafond d’e
 - de transferts sortants pour un total de -76 ETPT dont le détail est indiqué précédemment dans les éléments transversaux.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 199 -->
 
 <!-- tableau id=p199-t176 pages=199 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -7080,7 +6895,6 @@ Parmi les entrées sont comptabilisés 11 ETP au titre de la préparation des J
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p200-t128 pages=200 -->
 - **Unité** : (en ETP)
@@ -7129,7 +6943,6 @@ La catégorie « Autres » correspond aux élèves inspecteurs du travail en f
 La présente répartition est indicative. Elle est établie, avant schéma d’emploi et mesures de transferts, sur la base du poids des effectifs affectés à la mise en œuvre de chaque politique publique et aux fonctions de soutien, tel qu’observé, pour les services territoriaux, dans l’enquête activité réalisée au 1er avril 2021 lors de la création des DREETS et DDETS.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 201 -->
 
 Les effectifs relevant de l’action 1 « soutien du plan d’investissement dans les compétences », dont la prolongation a été actée au-delà de 2023, sont en progression de +4 ETPT pour atteindre 22 ETPT.
 
@@ -7204,7 +7017,6 @@ Cette répartition ne vaut pas autorisation de recrutements ; elle ne préjuge 
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2023 -->
 
 ##### Socle Exécution 2022 retraitée
 
@@ -7225,7 +7037,6 @@ Le glissement vieillesse-technicité (GVT) positif, hors CAS Pensions, est estim
 La ligne « autres » des dépenses au profil atypique correspond notamment à la rémunération des apprentis (1,5 M€), au maintien de renforts dans les services déconcentrés destinés à accompagner les effets de la crise sanitaire (5,3 M€) et à l’ajustement de masse salariale nécessaire pour compenser temporairement les inadéquations, entre le transfert des postes budgétaires et celui des agents physiques, liées à la réforme de l’OTE (4,7 M€ pour 120 ETPT).
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 203 -->
 
 <!-- tableau id=p203-t136 pages=203 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -7273,7 +7084,6 @@ Les mesures catégorielles prévues en 2023 s’élèvent à 2,58 M€ hors CAS
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2023 -->
 
 Les crédits d’action sociale -hors titre 2- se répartissent sur cinq postes :
 
@@ -7290,7 +7100,6 @@ Les crédits d’action sociale -hors titre 2- se répartissent sur cinq postes�
 - Le poste Autres correspond majoritairement aux prestations d’action sociale destinées à l’insertion professionnelle des agents en situation de handicap.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 205 -->
 
 ### Dépenses pluriannuelles
 
@@ -7326,7 +7135,6 @@ Les crédits d’action sociale -hors titre 2- se répartissent sur cinq postes�
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -7366,7 +7174,6 @@ Le programme 155 accompagne le déploiement du PIC.
 Dans le cadre de la mise en œuvre du PIC, les crédits de modernisation financent le recours à des prestataires extérieurs principalement pour des missions de conseil ou d’études. Ces ressources ont notamment été mobilisées par le passé sur des prestations d’AMO, sur le plan de digitalisation et d’hybridation des formats de formation professionnelle. Ces crédits serviront à financer une prestation de contrôle de service fait sur la politique de formation des salariés en IAE.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 207 -->
 
 ##### Systèmes d’information : 7,5 M€ en AE et 5,60 M€ en CP
 
@@ -7404,7 +7211,6 @@ Pour 2023, au titre de l’évaluation du PIC, la Direction de l’Animation de 
 L’action n° 07 permet d’assurer la traçabilité des crédits européens reçus au titre de l’assistance technique du Fonds social européen (FSE).
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2023 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7438,7 +7244,6 @@ Ces crédits permettent également, pour 3,32 M€ en titre 2, de rémunérer u
 L’action n° 08 porte, d’une part, les crédits de fonctionnement courant du Service de l’inspection du travail et des affaires sociales (SITAS) de la collectivité de Wallis-et-Futuna et, d’autre part, les crédits destinés à couvrir les frais de justice du ministère du travail, du plein emploi et de l’insertion et une contribution en faveur de l’opérateur de coopération technique internationale Expertise France au titre de projets dans le domaine du travail ou de l’emploi. Le champ de cette action se réduit à ces seules dépenses à la suite des évolutions de périmètre intervenues depuis 2017.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 209 -->
 
 <!-- tableau id=p209-t156 pages=209 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7482,7 +7287,6 @@ Une contribution d’un montant maximum de 193 306 € en AE et 193 280 € 
 L’action n° 09 permet de financer les dépenses liées aux systèmes d’information du ministère du travail, du plein emploi et de l’insertion sur le champ des projets applicatifs liés aux politiques publiques et à l’informatique statistique.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p210-t177 pages=210 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7527,7 +7331,6 @@ Le Contrat d’engagement jeune (CEJ) a été créé par la loi n° 2021-1900 d
 Le CEJ s’adresse aux jeunes de 16 à 25 ans révolus (ou 29 ans révolus lorsqu’ils disposent d’une reconnaissance de la qualité de travailleur handicapé) qui ne sont pas étudiants, ne suivent pas une formation et présentent des difficultés d’accès à l’emploi durable. En vigueur depuis le 1er mars 2022, le CEJ propose à ces jeunes un accompagnement individuel et intensif s’inscrivant dans un cadre exigeant, avec un objectif d’entrée rapide et durable dans l’emploi.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 211 -->
 
 Le CEJ est mis en œuvre par les missions locales et Pôle emploi. De nouveaux acteurs ont également vocation à contribuer à l’extension du champ du CEJ. Tous les organismes mettant en œuvre ce contrat s’inscrivent dans un cadre commun et des modalités partagées :
 
@@ -7563,7 +7366,6 @@ Pour mémoire, les crédits numériques liés au PIC sont inscrits, en budgétis
 L’action n° 11 porte les dépenses de communication se rapportant aux champs de compétences du ministère du Travail, du Plein emploi, et de l’Insertion hors crédits de communication destinés au PIC inscrits sur l’action n° 01.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p212-t156 pages=212 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7598,7 +7400,6 @@ Les dépenses de communication peuvent être réparties en plusieurs catégories
 - les dépenses relatives à la communication sur le contrat d’engagement jeune : 3 M€ en AE et CP sont inscrits à ce titre sur l’action 11. Pour mémoire, ces crédits avaient été inscrits intégralement en LFI 2022 sur l’action n° 9 relative aux systèmes d’information puis redéployés en gestion vers les actions 9 et 11. En 2022, les dépenses de communication sur le CEJ ont eu pour objectif de faire connaître ce nouveau dispositif aux jeunes, à leurs parents, ainsi qu’aux entreprises. Des actions d’information spécifiques ont également été menées sur le contrat d’engagement pour les jeunes en rupture, qui vise plus particulièrement les jeunes en grande difficulté. Ces actions de communication sur le CEJ se poursuivront en 2023, afin d’étendre sa notoriété et d’inciter les publics concernés à y recourir, ce dispositif participant de l’objectif gouvernemental de plein emploi.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 213 -->
 
 #### ACTION (1,2 %)
 
@@ -7639,7 +7440,6 @@ Les crédits mobilisés en administration centrale permettent de couvrir plusieu
 - les dépenses de production et de diffusion de données statistiques conjoncturelles, utiles aux ministères comme aux acteurs économiques et sociaux (enquêtes sur l’activité et les conditions d’emploi de la main-d’œuvre, suivi des bénéficiaires des politiques de l’emploi et de la formation professionnelle, indicateurs sur les mouvements de main-d’œuvre qui se substituent aux déclarations de mouvements de main-d’œuvre, suivi de l’emploi intérimaire, enquête sur le retour à l’emploi des demandeurs d’emploi, etc.) ;
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2023 -->
 
 - les dépenses destinées aux études et à la recherche sur le champ des politiques publiques du travail, de l’emploi et de la formation professionnelle : afin d’éclairer le débat économique et social et d’apporter un appui à la conception et à la mise en œuvre des politiques publiques relevant des champs de compétence du ministère, la DARES conduit ou diligente des travaux d’évaluation, d’études et de recherche, dont certains s’appuient sur des enquêtes statistiques reconnues d’intérêt général. Ces crédits correspondent à des opérations dont la réalisation est, pour tout ou partie, confiée à des équipes de chercheurs ou à des prestataires. La DARES portera notamment en 2023 la poursuite de la nouvelle édition de l’enquête sur les relations professionnelles et les négociations d’entreprise (REPONSE 2023) et de la seconde édition de l’enquête TRACOV permettant de mesurer les impacts concrets de la crise sanitaire liée à la COVID -19. Elle lancera par ailleurs des premiers travaux d’évaluation du Contrat d’Engagement Jeune (CEJ) et poursuivra le financement et suivi de projets de recherche sur l’évaluation de la réforme de l’assurance chômage.
 
@@ -7684,7 +7484,6 @@ Cette action porte également la subvention pour charges de service public (SCSP
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 215 -->
 
 Les crédits inscrits sur l’action n° 13 augmentent par rapport à ceux inscrits en LFI 2022 en raison de l’obtention de mesures nouvelles, à hauteur de 0,82 M€ en AE et en CP pour le financement :
 
@@ -7723,7 +7522,6 @@ Ces crédits visent à accompagner, sur le plan des ressources humaines, les ré
 Ces crédits sont destinés notamment à l’accompagnement individuel des parcours professionnels par la formation des conseillers mobilité carrières, au financement de formations d’adaptation à l’emploi, aux formations managériales. Il s’agit également d’actions d’accompagnement du management et des collectifs en administration centrale, dans le cadre de réorganisations des services.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2023 -->
 
 #### ACTION (10,3 %)
 
@@ -7776,7 +7574,6 @@ Constitués d’une partie des effectifs de la délégation générale à l’em
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 217 -->
 
 #### ACTION (48,1 %)
 
@@ -7817,7 +7614,6 @@ Les effectifs de l’action n° 16 sont les plus nombreux. Ils participent à l
 Les effectifs de l’action n° 17 participent, en administration centrale (direction de l’animation de la recherche, des études et des statistiques – DARES) et dans les services en charge des études, des évaluations et des statistiques des services déconcentrés, aux activités de production et de mise à disposition d’informations statistiques sur l’emploi, le travail et la formation professionnelle, à la conduite et à la diffusion de travaux d’évaluation des politiques publiques de la mission et au développement de travaux de recherche et d’études. Leur nombre est estimé à 240  ETPT annuels, soit de façon indicative à 3,1 % du plafond d’emplois autorisé pour 2023.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p218-t156 pages=218 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7857,7 +7653,6 @@ Constitués des agents chargés des fonctions d’état-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 219 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7892,7 +7687,6 @@ Constitués des agents chargés des fonctions d’état-major et de soutien des 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p220-t140 pages=220 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -7912,7 +7706,6 @@ Constitués des agents chargés des fonctions d’état-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Opérateurs Programme n° 155 221 -->
 
 ## Opérateurs
 
@@ -7953,7 +7746,6 @@ Le COP est structuré en trois grands axes :
 - Axe 1 : le renforcement de la gouvernance et du pilotage des activités, avec notamment une refonte de la composition du conseil d’administration, la mise en place d’un conseil pédagogique et scientifique, un échange en continu avec la tutelle, la garantie des relations professionnelles et un dialogue social interne de qualité ;
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Opérateurs PLF 2023 -->
 
 - Axe 2 : le développement de la nouvelle stratégie des activités pédagogiques et partenariales, avec le déploiement d’une offre de formation initiale, de prise de poste et de formation continue rénovée à destination de tous les agents, notamment en tirant profit des technologies numériques, et le développement du rayonnement de l’institut en redonnant de la visibilité à ses actions de partenariat ;
 
@@ -7994,7 +7786,6 @@ L’INTEFP n’est pas concerné.
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2023 Conception, gestion et évaluation des politiques de l'emploi et du travail Opérateurs Programme n° 155 223 -->
 
 En PLF 2023, la subvention pour charges de service public (SCSP) prévue pour l’INTEFP est de 12,1  M€ en AE et de 12,2 M€ en CP.
 

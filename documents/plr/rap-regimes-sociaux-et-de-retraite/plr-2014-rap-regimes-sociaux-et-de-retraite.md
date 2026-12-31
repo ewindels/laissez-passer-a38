@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -91,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Régimes sociaux et de retraite
 
@@ -107,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Régimes sociaux et de retraite Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -142,7 +139,6 @@ Précision méthodologique : cet indicateur correspond à la moyenne, pondérée
 Analyse du résultat : l’augmentation du coût unitaire d’une primo liquidation s’explique par la baisse de 4 % du nombre de primo liquidation alors que le coût de gestion de ces primo liquidations n’a diminué que de 1 %.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS Régimes sociaux et de retraite Mission 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -170,7 +166,6 @@ Analyse du résultat : l’augmentation du coût unitaire d’une primo liquidat
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Régimes sociaux et de retraite Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -207,7 +202,6 @@ Analyse du résultat : l’augmentation du coût unitaire d’une primo liquidat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS Régimes sociaux et de retraite Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -237,7 +231,6 @@ Analyse du résultat : l’augmentation du coût unitaire d’une primo liquidat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 198 -->
 
 # Régimes sociaux et de retraite des transports terrestres
 
@@ -255,7 +248,6 @@ Analyse du résultat : l’augmentation du coût unitaire d’une primo liquidat
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -306,7 +298,6 @@ Les éléments les plus significatifs du programme en 2014 sont :
 ### INDICATEUR 3.3 Taux de récupération des "indus"
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2014 Régimes sociaux et de retraite des transports terrestres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -337,7 +328,6 @@ Après une diminution en 2012 consécutive à l’accord du 30 mai 2011 qui a fa
 Les accords du 11 mars 2014 portant aménagement du dispositif du congé de fin d’activité du transport de marchandises ont modifié les conditions en introduisant l’obligation du remplacement d’un salarié par un salarié cotisant au dispositif CFA dans le cadre des contreparties d’embauche. Les entreprises ont trois mois pour effectuer les contreparties d’embauche.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### OBJECTIF N° 2 Contribuer à l'équilibre du régime de retraite de la SNCF, avec un objectif d'efficacité de gestion
 
@@ -393,7 +383,6 @@ Source des données : CPRPSNCF
 Mode de calcul du taux de récupération des indus : nombre d’indus récupérés / nombre d’indus générés. Le résultat peut être supérieur à 100 %, le ratio comparant les indus générés l’année N aux indus générés en N-1 (voir au-delà) mais qui ne sont récupérés qu’en N.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 Régimes sociaux et de retraite des transports terrestres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 17 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -440,7 +429,6 @@ Mode de calcul : rapport entre les frais de personnel, d'exploitation, d'informa
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Commentaires techniques
 
@@ -480,7 +468,6 @@ Entre 2013 et 2014, les frais du personnel affecté aux activités de production
 Entre 2013 et 2014, le nombre d’indus générés est passé de 18 à 55 (+206 %) alors que le nombre d’indus récupérés ne passait que de 17 à 24 (+41 %). Le résultat est une chute de l’indicateur qui passe de 100 % à 44 %. Ce résultat traduit le décalage entre l’émission de l’indu et sa récupération. Pour mémoire, en janvier 2013, une récupération exceptionnelle de 123 975,68 euros avait été effectuée.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes sociaux et de retraite des transports terrestres Programme n° 198 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -523,7 +510,6 @@ Entre 2013 et 2014, le nombre d’indus générés est passé de 18 à 55 (+206 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -558,7 +544,6 @@ Entre 2013 et 2014, le nombre d’indus générés est passé de 18 à 55 (+206 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes sociaux et de retraite des transports terrestres Programme n° 198 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -576,7 +561,6 @@ Entre 2013 et 2014, le nombre d’indus générés est passé de 18 à 55 (+206 
 (*) y.c. FDC et ADP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -621,7 +605,6 @@ Entre 2013 et 2014, le nombre d’indus générés est passé de 18 à 55 (+206 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -666,7 +649,6 @@ Le décret de virement n° 2014-1373 du 17 novembre 2014 a ouvert 5 826 242 € 
 Le décret d’avance n° 2014-1429 du 2 décembre 2014 a ouvert 8 148 960 € en AE et CP afin de financer la hausse des dépenses relatives au congé de fin d’activité des conducteurs routiers (CFA).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p024-t150 pages=24 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -690,7 +672,6 @@ La réserve de précaution du programme d’un montant de 289 172 772 € (AE=CP
 L’intégralité des crédits non consommés au titre des subventions aux caisses de retraite de la SNCF, de la RATP et des autres caisses subventionnées par le programme a été transférée sur la subvention au congé de fin d’activité des conducteurs routiers (CFA).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 25 -->
 
 <!-- tableau id=p025-t161 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -725,7 +706,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -766,7 +746,6 @@ Les charges de pensions ont été inférieures de 48 M€ aux prévisions en rai
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 27 -->
 
 <!-- tableau id=p027-t114 pages=27 -->
 | Produits en M€ | 2014 (LFI) | 2014 réalisé | 2014 réalisé-LFI | 2014 réalisé-LFI |
@@ -810,7 +789,6 @@ L’écart entre la prévision et la consommation 2014 (15,14 M€) est principa
 Les charges de pensions ont été inférieures de 21 M€ aux prévisions en raison d’un nombre de départs à la retraite très inférieur aux prévisions mais également de l’absence de revalorisation des pensions en 2014. Le nombre de primo-liquidations de pension directe observé en 2014 s’est, en effet, établi à 1 045 alors que la fin des mesures d’accompagnement de l’entreprise RATP liées à la réforme des retraites de 2008 laissaient prévoir pour cette année un niveau qui avait été évalué à 2 000. Ce nombre de primo-liquidations est proche de celui constaté en 2013 (1 030) mais inférieur à celui de 2012 (1 858).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p028-t152 pages=28 -->
 - **Titre** : Les cotisations ont de leur côté été supérieures de 8 M€ aux prévisions.
@@ -861,7 +839,6 @@ En cas d’écart constaté entre les charges et les produits relatifs à une an
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 29 -->
 
 Les dépenses de l’action 5 en 2014 sont globalement supérieures aux prévisions à cause du congé de fin d’activité des conducteurs routiers dont les dépenses dépassent les prévisions de 43,6 %. Les dépenses des autres régimes de l’action 5 sont inférieures aux prévisions.
 
@@ -910,7 +887,6 @@ Afin de maîtriser l’évolution des coûts relatifs au CFA marchandises, le co
 Une diminution des besoins de financement public devrait s'amorcer à partir de 2016 et être nettement plus marquée en 2017.
 
 <!-- p. 31 -->
-<!-- entete-page: PROGRAMME 197 -->
 
 # Régimes de retraite et de sécurité sociale des marins
 
@@ -929,7 +905,6 @@ Une diminution des besoins de financement public devrait s'amorcer à partir de 
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Régimes de retraite et de sécurité sociale des marins Programme n° 197 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -952,7 +927,6 @@ L’ENIM a poursuivi en 2014 la maîtrise de la qualité des prestations service
 ### INDICATEUR 1.3 Taux de recouvrement « global »
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Régimes de retraite et de sécurité sociale des marins Programme n° 197 33 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1006,7 +980,6 @@ Commentaires techniques
 Source des données :ENIM
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Mode de calcul : Il s’agit du taux de recouvrement brut, directement lisible dans les comptes de l’ENIM. Il est apprécié par rapport aux émissions de l’année, hors départements et territoires d’outre-mer, compte tenu des difficultés particulières de recouvrement afférentes à ces départements ou territoires. Le taux de réalisation à 1 an pour 2014 est une prévision, l’analyse comptable des données sera effective au 31 décembre 2015. Le résultat peut être supérieur à 100 %, le ratio comparant les indus générés l’année N aux indus générés en N-1 (voir au-delà) mais qui ne sont récupérés qu’en N
 
@@ -1021,7 +994,6 @@ Indicateur 1.2 : Dépenses de gestion pour 1 € de pensions Malgré l’absence
 Indicateur 1.3 : Taux de recouvrement global Le taux de recouvrement 2014 à 3 mois et les prévisions à 12 mois sont en baisse par rapport à 2013. Plusieurs éléments expliquent cette tendance: un moratoire  pour un armateur, avec un délai de paiement pour la part patronale de 3,1 M€  qui pèse pour 2,5 points de taux de recouvrement, des restes à recouvrer liés aux difficultés du secteur de la mytiliculture dans les départements de la Charente-Maritime et de la Vendée (0,5 points), la crise de la pêche due aux intempéries en début d’année (0,11 points) et enfin des procédures collectives (0,34 points).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite et de sécurité sociale des marins Programme n° 197 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1056,7 +1028,6 @@ Indicateur 1.3 : Taux de recouvrement global Le taux de recouvrement 2014 à 3 m
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1087,7 +1058,6 @@ Indicateur 1.3 : Taux de recouvrement global Le taux de recouvrement 2014 à 3 m
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite et de sécurité sociale des marins Programme n° 197 37 -->
 
 <!-- tableau id=p037-t237 pages=37 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1108,7 +1078,6 @@ Indicateur 1.3 : Taux de recouvrement global Le taux de recouvrement 2014 à 3 m
 (*) y.c. FDC et ADP
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1129,7 +1098,6 @@ Indicateur 1.3 : Taux de recouvrement global Le taux de recouvrement 2014 à 3 m
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1177,7 +1145,6 @@ L'exécution 2014 du programme 197 a été marquée par une baisse plus rapide q
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La réserve de précaution était de 57 350 649€. La totalité de cette réserve a été levée le 12 septembre 2014.
 
@@ -1193,7 +1160,6 @@ La réserve de précaution était de 57 350 649€. La totalité de cette réser
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 41 -->
 
 <!-- tableau id=p041-t161 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1228,7 +1194,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1274,7 +1239,6 @@ Ces dépenses ont été financées par la subvention pour charges de service pub
 (1) - Les principales charges calculées sont les dotations aux amortissements et aux provisions sur actifs immobilisés, les dotations aux provisions pour dépréciation des actifs circulants, les provisions pour risques et charges. (2) - Part des dépenses de personnels dédiés à la branche d’activité vieillesse dont centre des pensions de Paimpol, 50 % pour le centre de cotisations des marins et des armateurs et coût du personnel support au prorata du poids des personnels dédiés à la branche sur l’effectif total. (3) - Au prorata des dépenses totales selon le poids des personnels sur l’effectif total dès lors qu’il n’est pas possible de rattacher une dépense à l’activité.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2014 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 43 -->
 
 <!-- tableau id=p043-t150 pages=43 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1298,7 +1262,6 @@ Les prévisions budgétaires de l’ENIM sont basées sur les hypothèses d’é
 La part de subvention en provenance de l’État qui couvre les dépenses d’intervention vieillesse, s’est établie en 2014 à 809,42 M€ (contre 814,71 M€ prévus initialement) pour des dépenses de pensions se chiffrant à 1 083 M€ (contre 1 091 M€ prévus). Le taux de couverture des dépenses de pensions de retraite est de 74,72 %. Il était de 75,27 % en 2013.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2014 -->
 
 ## OPÉRATEURS
 
@@ -1340,7 +1303,6 @@ La part de subvention en provenance de l’État qui couvre les dépenses d’in
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 45 -->
 
 <!-- tableau id=p045-t138 pages=45 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1354,7 +1316,6 @@ La part de subvention en provenance de l’État qui couvre les dépenses d’in
 (*) Source : plafond voté en LFI 2013 ou le cas échéant en LFR pour la prévision et RAP 2013 pour la réalisation
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2014 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1387,7 +1348,6 @@ En tenant compte du produit à recevoir inscrit sur la branche maladie, le résu
 L’activité a généré une insuffisance d’autofinancement de 48,58 M€ (montant provisoire). Le prélèvement sur fonds de roulement se monte à 50,78 M€ (montant provisoire).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2014 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 47 -->
 
 <!-- tableau id=p047-t114 pages=47 -->
 | CHARGES (En M€) | 2013 exécuté | 2014 voté | 2014 exécuté |
@@ -1438,7 +1398,6 @@ L’activité a généré une insuffisance d’autofinancement de 48,58 M€ (mo
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2014 -->
 
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -1493,7 +1452,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2014 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 49 -->
 
 <!-- tableau id=p049-t138 pages=49 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1507,7 +1465,6 @@ Avertissement
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
 
 <!-- p. 51 -->
-<!-- entete-page: PROGRAMME 195 -->
 
 # Régimes de retraite des mines, de la SEITA et divers
 
@@ -1525,7 +1482,6 @@ Avertissement
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1555,7 +1511,6 @@ L’analyse des résultats de ces indicateurs montrent que les objectifs ont ét
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Régimes de retraite des mines, de la SEITA et divers Programme n° 195 53 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1601,7 +1556,6 @@ Source des données : Caisse des dépôts
 Mode de calcul : cet indicateur rapporte le coût de fonctionnement de l’activité aux prestations légales.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### INDICATEUR 1.3 Rapport entre la rémunération versée par l'Etat et la masse des prestations servies (régime SEITA)
 
@@ -1649,7 +1603,6 @@ Mode de calcul : nombre d’indus récupérés / nombre d’indus générés. Le
 Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2014 s’élève à 89 329 € provisionnés à hauteur de 24 792 € (la méthodologie adoptée par l’APC conduit à ne pas provisionner les créances de l’année). La provision est constituée selon la méthode suivante : créances N provisionnées à 0 %, créances N-1 provisionnées à 50 %, créances N-X et antérieures provisionnées à 100 %. Le recouvrement des indus s’effectue généralement de manière échelonnée par prélèvement sur les échéances de la pension de réversion. Les indus constatés en fin d’année N dégradent mécaniquement le taux de recouvrement de l’exercice N.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Régimes de retraite des mines, de la SEITA et divers Programme n° 195 55 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1658,7 +1611,6 @@ Pour le régime de retraite des mines, les trop-versés correspondent le plus so
 Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de la petite taille de la population des bénéficiaires. En 2014, la campagne URSSAF (lancée fin 2013 et exploitée pleinement début 2014) a généré un niveau d’indus supérieur aux exercices précédents ce qui a légèrement dégradé le résultat de l’indicateur qui garde néanmoins un niveau de réalisation acceptable.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1687,7 +1639,6 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite des mines, de la SEITA et divers Programme n° 195 57 -->
 
 <!-- tableau id=p057-t256 pages=57 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -1712,7 +1663,6 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1755,7 +1705,6 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite des mines, de la SEITA et divers Programme n° 195 59 -->
 
 <!-- tableau id=p059-t237 pages=59 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1774,7 +1723,6 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 (*) y.c. FDC et ADP
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1816,7 +1764,6 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 Il n’y a eu aucune modification entre les montants du PLF et les montants de la LFI.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2014 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 61 -->
 
 <!-- tableau id=p061-t150 pages=61 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1832,7 +1779,6 @@ Il n’y a eu aucune modification entre les montants du PLF et les montants de l
 L’intégralité de la réserve de précaution du programme, soit 108 972 656 € a été levée le 10 septembre 2014. L’intégralité des crédits non consommés au titre des subventions aux caisses de retraite de la SEITA (353 541 €), du CRRFOM (500 000 €), de l’ORTF (110 000 €) ou de l’Imprimerie Nationale (26 000 €), soit 989 541 € a été transférée sur la subvention au régime des mines.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p062-t161 pages=62 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1867,14 +1813,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2014 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 63 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les crédits du programme 195 sont en AE=CP. Il s’agit en effet de prestations faisant l’objet d’un engagement et d’un paiement la même année.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1919,7 +1863,6 @@ La subvention versée en 2014 à la CANSSM au titre des pensions des mineurs a �
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2014 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 65 -->
 
 La subvention versée en 2014 à la caisse de retraite de la SEITA a été inférieure de 353 541 € au montant budgété en LFI 2014. Ce moindre versement s’explique par la non revalorisation des pensions en 2014 alors que la LFI 2014 prévoyait une revalorisation de 0,9 %. Ce moindre versement a été transféré sur la subvention à la caisse de retraite des mines.
 
@@ -1964,7 +1907,6 @@ La subvention de 26 000 € budgétée en LFI 2014 au titre de la subvention au 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La subvention versée en 2014 à la caisse de retraite de la CRRFOM a été inférieure de 500 000 € au montant budgété en LFI 2014. Ce moindre versement s’explique par la non revalorisation des pensions en 2014 alors que la LFI 2014 prévoyait une revalorisation de 0,9 % ainsi que par une diminution du nombre de pensionnés plus importante que prévu. Ce moindre versement a été transféré sur la subvention à la caisse de retraite des mines.
 

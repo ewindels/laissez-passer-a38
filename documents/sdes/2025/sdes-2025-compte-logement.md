@@ -138,14 +138,12 @@ L’activité immobilière, qui s’élève à 364 milliards d’euros en 2025, 
 Les aides au logement (principalement composées de prestations d’aide au logement et d’avantages fiscaux, mais également de subventions d’exploitation et d’investissement et d’avantages de taux), s’élèvent à près de 46 milliards d’euros en
 
 <!-- p. 8 -->
-<!-- entete-page: SYNTHÈSE -->
 
 2025 (+ 5,5 %), soit 1,5 % du PIB. Elles reprennent leur hausse entamée en 2019, après une année de recul liée à la mise en pause de « MaPrimeRénov’ ». Les subventions d’investissement, les prestations sociales ainsi que les avantages fiscaux et de taux progressent tous en 2025.
 
 En 2025, les prélèvements relatifs au logement sont estimés à 103 milliards d’euros, soit 7,9 % de l’ensemble des prélèvements obligatoires. Ils sont composés à près des trois quarts de la taxe sur la valeur ajoutée sur les investissements en logement ou sur les charges liées à leur occupation, de la taxe foncière sur les propriétés bâties et des droits de mutation à titre onéreux. Ils augmentent en 2025 de 4,9 %, après + 3,4 % en 2024, principalement sous l’effet de la fin du « bouclier tarifaire » qui se traduit par une hausse du montant de l’accise sur l’électricité dans un contexte de baisse des prix, et du rebond des droits de mutation à titre onéreux, en lien avec le rebond des transactions de logements anciens.
 
 <!-- p. 9 -->
-<!-- entete-page: DONNÉES CLÉS -->
 
 ###### DONNÉES CLÉS
 
@@ -154,7 +152,6 @@ En 2025, les prélèvements relatifs au logement sont estimés à 103 milliards 
 ### Le compte satellite du logement
 
 <!-- p. 12 -->
-<!-- entete-page: LE COMPTE SATELLITE DU LOGEMENT -->
 
 La comptabilité nationale fournit une représentation synthétique et quantifiée des flux économiques nationaux. Toutefois, son cadre central ne permet pas d’appréhender, dans leur ensemble, certains domaines essentiels de préoccupation collective, tels que le logement. Le compte satellite du logement répond à ce besoin en rassemblant les flux monétaires et les données non monétaires relatifs au logement, tout en assurant la cohérence de ces données avec les comptes nationaux.
 
@@ -183,7 +180,6 @@ Le chiffrage est arrêté au 1er juin de l’année N+1.
 - L’augmentation de la dépense totale en 2025 est portée par la progression en valeur des dépenses courantes, tandis que l’investissement en logement diminue à nouveau nettement.
 
 <!-- p. 16 -->
-<!-- entete-page: 1 / CONTEXTE MACROÉCONOMIQUE ET PRINCIPALES ÉVOLUTIONS DES DÉPENSES DE LOGEMENT -->
 
 En 2025, la dépense de l’ensemble des agents économiques dans le domaine du logement s’établit à 620,7 milliards d’euros (Md€). Elle progresse2 de 0,4 % sur un an et continue de ralentir (après + 0,7 % en 2024, + 2,4 % en 2023 et + 2,3 % en 2022), se situant nettement en dessous de sa moyenne annuelle de + 2,7 % enregistrée entre 2015 et 2024. Cette légère hausse est portée, en 2025, par les dépenses courantes, tandis que les dépenses en capital diminuent de nouveau.
 
@@ -260,7 +256,6 @@ Source : Insee, Comptes nationaux Source : Insee, Comptes nationaux
 [^2]: 2 Comme dans le reste du rapport et sauf mention contraire, les évolutions sont données en euros courants.
 
 <!-- p. 17 -->
-<!-- entete-page: 1 / CONTEXTE MACROÉCONOMIQUE ET PRINCIPALES ÉVOLUTIONS DES DÉPENSES DE LOGEMENT -->
 
 Le taux d’épargne des ménages diminue légèrement à 17,9 % du revenu disponible brut (après 18,5 % en 2024), un niveau très supérieur néanmoins à celui des années précédant la crise sanitaire (14,7 % en moyenne entre 2009 et 2019).
 
@@ -353,7 +348,6 @@ Les taux d’intérêt des crédits immobiliers aux particuliers se sont stabili
 La production de nouveaux crédits poursuit son redressement initié en cours d’année 2024, mais demeure à des niveaux inférieurs à la moyenne de la dernière décennie (figure 1.6). Hors rachats et renégociations, elle s’établit à 146,5 Md€ en 2025, en hausse par rapport aux deux dernières années (110,3 Md€ en 2024 et 128,6 Md€ en 2023). La part des rachats et des renégociations dans le total des nouveaux crédits recule très légèrement à 14,4 % en 2025, contre 17,0 % en 2024, mais reste faible par rapport aux années précédentes.
 
 <!-- p. 18 -->
-<!-- entete-page: 1 / CONTEXTE MACROÉCONOMIQUE ET PRINCIPALES ÉVOLUTIONS DES DÉPENSES DE LOGEMENT -->
 
 FIGURE 1.5 : taux effectif au sens étroit et durée des emprunts immobiliers En %
 
@@ -442,7 +436,6 @@ Malgré ce contexte, les prix des logements neufs augmentent (+ 1,3 %, après - 
 [^3]: 3 Ventes de nouvelles constructions aux particuliers et ventes aux institutionnels, dans le cadre d’opérations de cinq logements et plus.
 
 <!-- p. 19 -->
-<!-- entete-page: 1 / CONTEXTE MACROÉCONOMIQUE ET PRINCIPALES ÉVOLUTIONS DES DÉPENSES DE LOGEMENT -->
 
 FIGURE 1.7 : nombre trimestriel de mises en chantier et de ventes de logements neufs par les promoteurs immobiliers En milliers de logements
 
@@ -509,7 +502,6 @@ Coût de production dans la construction de bâtiments Prix des logements neufs 
 Sources : Insee ; SDES Voir aussi : Insee, Note de conjoncture ; Insee, Les Comptes de la Nation
 
 <!-- p. 20 -->
-<!-- entete-page: 1 / CONTEXTE MACROÉCONOMIQUE ET PRINCIPALES ÉVOLUTIONS DES DÉPENSES DE LOGEMENT -->
 
 ###### La dépense totale en logement progresse légèrement portée par la hausse modérée des dépenses courantes
 
@@ -543,7 +535,6 @@ La dépense en capital baisse à nouveau nettement, à - 4,1 %, après - 9,7 % e
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: 1 / CONTEXTE MACROÉCONOMIQUE ET PRINCIPALES ÉVOLUTIONS DES DÉPENSES DE LOGEMENT -->
 
 FIGURE 1.11 : contributions à la croissance de la dépense totale en logement En %
 
@@ -610,7 +601,6 @@ Dans un contexte de taux des crédits immobiliers élevés, les avantages de tau
 Les prestations sociales liées au logement, qui incluent les trois aides personnelles au logement (allocation de logement familial, aide personnalisée au logement et allocation de logement social) augmentent de 1,3 %. Au total, les aides aux consommateurs (prestations sociales et avantages fiscaux destinés aux consommateurs de service de logement) diminuent à nouveau en proportion du PIB (figure 1.14), tandis que les aides aux producteurs, rapportées au PIB, progressent. Au total, les aides au logement équivalent à 1,5 % du PIB en 2025, une part globalement stable par rapport à 2024, mais inférieur au point haut atteint en 2010, où elles s’établissaient à 2,2 %.
 
 <!-- p. 22 -->
-<!-- entete-page: 1 / CONTEXTE MACROÉCONOMIQUE ET PRINCIPALES ÉVOLUTIONS DES DÉPENSES DE LOGEMENT -->
 
 FIGURE 1.13 : montant des aides au logement selon le type d’aide En Md€
 
@@ -679,7 +669,6 @@ Toutefois, les aides augmentent moins vite que les dépenses courantes en logeme
 [^4]: 4 La hausse est de + 1,3 % pour l’ensemble des prestations sociales en lien avec le logement, qui incluent en plus les APL et ALS versés aux bénéficiaires vivant en locaux d’hébergements et l’ASH.
 
 <!-- p. 23 -->
-<!-- entete-page: 1 / CONTEXTE MACROÉCONOMIQUE ET PRINCIPALES ÉVOLUTIONS DES DÉPENSES DE LOGEMENT -->
 
 FIGURE 1.15 : montant des dépenses courantes pour les logements ordinaires et poids des aides*
 
@@ -770,7 +759,6 @@ Les aides à la production de service de logement ont fortement diminué à part
 La formation brute de capital fixe (FBCF) en logement est constituée par les acquisitions nettes d'actifs fixes réalisées par les producteurs résidents. Les actifs fixes sont les actifs corporels ou incorporels issus de processus de production et utilisés de façon répétée ou continue dans d'autres processus de production pendant au moins un an.
 
 <!-- p. 24 -->
-<!-- entete-page: 1 / CONTEXTE MACROÉCONOMIQUE ET PRINCIPALES ÉVOLUTIONS DES DÉPENSES DE LOGEMENT -->
 
 FIGURE 1.17 : production de service de logement et poids dans le PIB En %                                                                   En milliards d’euros
 
@@ -925,7 +913,6 @@ Les aides à la production comprennent ici les subventions d’exploitation, mai
 - Le parc de logements ordinaires se compose pour l’essentiel de résidences principales (82,6 % du parc), le reste étant constitué par les résidences secondaires (9,7 %) et les logements vacants (7,6 %).
 
 <!-- p. 26 -->
-<!-- entete-page: 2 / LE PARC DE LOGEMENTS -->
 
 ###### Le parc de logements en 2025
 
@@ -961,7 +948,6 @@ Le parc de logements est composé des logements ordinaires et des locaux d’hé
 [^5]: 5 Les estimations du parc de logements dans le Compte satellite du logement (CSL) 2025 diffèrent des Estimations annuelles du parc de logements (EAPL) qui seront publiées par l’Insee le 30 septembre 2026. Elles n’intègrent pas l’Enquête nationale logement 2024, qui permet d’actualiser la ventilation des résidences principales entre propriétaires accédants et non-accédants d’une part, et entre les types de bailleur pour les locataires d’autre part. Il est envisagé d’apporter des améliorations méthodologiques à cette ventilation des résidences principales dans les prochains millésimes du CSL, afin de fiabiliser les évolutions annuelles de chacune des filières détaillées.
 
 <!-- p. 27 -->
-<!-- entete-page: 2 / LE PARC DE LOGEMENTS -->
 
 Le nombre de résidences principales ralentit sensiblement pour la deuxième année consécutive (+ 0,7 %, après + 0,8 % en 2024 et + 0,9 % en 2023). Le taux de croissance mesuré en 2025 est ainsi le plus faible depuis 1985. Les résidences principales sont occupées à 42,6 % par des locataires (dont 4 sur 10 dans le secteur social) et à 57,4 % par leurs propriétaires (dont 4 sur 10 ont encore des charges de remboursement en tant qu’accédants) – (figure 2.3), une répartition relativement stable depuis 2009. Parmi les propriétaires, la proportion des accédants progresse depuis 2013 de 0,4 point de pourcentage en moyenne par an.
 
@@ -1024,7 +1010,6 @@ Le nombre de locaux d’hébergement collectif se stabilise entre 2024 et 2025, 
 En 2025, 58 % des places d’hébergement collectif sont situées dans des établissements pour personnes âgées (soit 640 000 lits), 18 % dans des structures pour personnes en difficulté sociale (200 000 lits), 12 % dans des établissements pour adultes handicapés (130 000 lits), 7 % dans des hébergements étudiants (80 000 lits) et 6 % dans des foyers de travailleurs (70 000 lits).
 
 <!-- p. 28 -->
-<!-- entete-page: 2 / LE PARC DE LOGEMENTS -->
 
 FIGURE 2.4 : évolution des capacités d’accueil par type d’hébergement collectif Base 100 en 2005
 
@@ -1081,7 +1066,6 @@ Champ : France entière, ensemble des logements ordinaires. Sources : CSL 2024 ;
 La répartition du parc des résidences principales entre propriétaires occupants et locataires fait également l’objet d’une révision depuis le début de la série, il y a plus de 40 ans. Cela résulte d’un changement de source de données mobilisée pour cette ventilation des résidences principales : le recensement de la population remplace les Enquêtes nationales logement (ENL), qui restent toutefois utilisées pour distinguer les propriétaires accédants des non-accédants ainsi que les locataires selon le type de bailleur. Ce changement de source était déjà pris en compte dans les EAPL au 1er janvier 2025, diffusées par l’Insee en septembre 2025, mais n’avait pas pu être intégré au CSL 2024 en raison de contraintes de calendrier. Il en résulte une stabilisation de la répartition entre propriétaires occupants et locataires à partir de 2016 (environ 57,5 % de propriétaires occupants et 42,5 % de locataires), contre une tendance à la baisse de la part de propriétaires au profit des locataires dans le CSL 2024 (figure 2.6). La part de propriétaires occupants est ainsi révisée de + 0,5 point en 2024 et + 0,4 point en 2023 et en 2022. Avant 2011, les tendances sont conservées, mais la part des propriétaires est légèrement révisée à la hausse et celle des locataires à la baisse (respectivement + 0,1 et - 0,1 point en moyenne).
 
 <!-- p. 29 -->
-<!-- entete-page: 2 / LE PARC DE LOGEMENTS -->
 
 FIGURE 2.6 : révision de la part de propriétaires occupants et de locataires dans l'ensemble des résidences principales dans le compte du logement En %
 
@@ -1122,7 +1106,6 @@ CSL 2025 Propriétaires occupants (axe de droite) CSL 2024 Propriétaires occupa
 Champ : France entière, ensemble des logements ordinaires. Sources : CSL 2024 ; CSL 2025
 
 <!-- p. 30 -->
-<!-- entete-page: 2 / LE PARC DE LOGEMENTS -->
 
 ##### FOCUS
 
@@ -1141,7 +1124,6 @@ Depuis 2006, le recensement de la population est produit chaque année. Le derni
 Le nombre de lits disponibles dans les établissements pour personnes âgées est estimé à partir de l’enquête auprès des établissements d’hébergement pour personnes âgées (EHPA). Cette enquête, menée par la direction de la recherche, des études, de l'évaluation et des statistique (Drees), a été lancée pour la première fois en 1985. À partir de 1996, elle a évolué pour passer d’un rythme bisannuel à quadriennal. La dernière enquête prise en compte date de 2023. Entre deux millésimes de l’enquête, permettant de distinguer les effectifs par type d’établissement et par secteur (public, privé à but non lucratif et privé à but lucratif), les capacités d’accueil sont interpolées linéairement. Au-delà de la dernière année disponible, les capacités d’accueil sont prolongées grâce au fichier national des établissements sanitaires et sociaux (Finess), sans distinction de secteur.
 
 <!-- p. 31 -->
-<!-- entete-page: 2 / LE PARC DE LOGEMENTS -->
 
 Les capacités d’accueil des établissements pour personnes en difficulté sociale sont calculées à partir des résultats de l’enquête auprès des établissements et services en faveur des adultes et des familles en difficulté sociale (ES – « difficulté sociale ») de la Drees. L’enquête est quadriennale depuis 2004 et l’enquête de 2020 est le dernier millésime pris en compte. Pour les années suivantes, les chiffres sont prolongés à partir de Finess. De même, c’est à partir du volet handicap de cette même enquête (ES – « handicap ») qu’est estimé le nombre de lits pour les structures accueillant des adultes handicapés. Également réalisé selon un rythme quadriennal, cette enquête est prise en compte jusqu’au millésime 2022, puis prolongées à partir de Finess pour les années suivantes.
 
@@ -1160,7 +1142,6 @@ De même, le nombre de lits en cité universitaire est communiqué par le centre
 - En 2025, les dépenses courantes des occupants s’élèvent à 464,2 milliards d’euros, dont 454,3 milliards d’euros pour les occupants des 38,5 millions de logements ordinaires et 9,9 milliards d’euros pour les 1,0 million de personnes en hébergements collectifs.
 
 <!-- p. 34 -->
-<!-- entete-page: 3 / LES DÉPENSES COURANTES -->
 
 En 2025, les dépenses courantes associées à la consommation de service de logement s’établissent à 454,3 milliards d’euros (Md€) pour les occupants des logements ordinaires, dont 419,2 Md€ pour ceux des résidences principales. Elles s’accroissent de 1,9 %, en net ralentissement par rapport au rythme soutenu des deux années précédentes (+ 4,6 % en 2024 et + 4,2 % en 2023), ainsi qu’au taux de croissance moyen des 25 dernières années (+ 3,3 %) – (figure 3.1).
 
@@ -1221,7 +1202,6 @@ En 2025, les dépenses courantes des propriétaires occupants représentent 65 %
 Les dépenses courantes des locataires du secteur libre représentent 21 % des dépenses courantes totales (89,3 Md€). En moyenne par logement, la dépense est moindre que celle des propriétaires occupants (11 500 €), et elle est moins dynamique (+ 0,8 %). Les loyers représentent 69 % de cette dépense (soit 7 900 €), et la part consacrée à l’énergie est plus élevée que pour les propriétaires (17 %, soit 1 900 €). Dans le secteur social, les dépenses courantes s’élèvent à 55,9 Md€ (13 % des dépenses totales). Elles sont encore moindres en moyenne (9 700 € par logement et par an), mais augmentent de 2,4 %, sous l’effet de dépenses de loyers plus dynamiques que dans les autres secteurs, malgré une part des loyers relativement faible (62 %, soit 6 000 €).
 
 <!-- p. 35 -->
-<!-- entete-page: 3 / LES DÉPENSES COURANTES -->
 
 FIGURE 3.3 : dépenses moyennes des occupants des logements ordinaires par statut d’occupation En euros par logement
 
@@ -1273,7 +1253,6 @@ En 2025, les dépenses de loyers s’élèvent à 319,7 Md€ (figure 3.4). Les 
 Les dépenses de loyers augmentent de 2,9 % en 2025. Elles conservent un rythme soutenu pour la troisième année consécutive, mais ralentissent légèrement par rapport aux deux années précédentes (+ 3,4 % en 2024, après + 3,3 % en 2023, contre + 2,0 % en moyenne entre 2013 et 2022) – (figure 3.5). Ce ralentissement est principalement attribuable à celui des prix des loyers, qui augmentent de 1,7 % (après + 2,1 % en 2024 et + 1,8 % en 2023 et + 0,6 % en moyenne entre 2013 et 2022) dans un contexte de net recul de l’inflation (+ 0,9 %, après + 2,0 % en 2024, + 4,9 % en 2023 et + 5,2 % en 2022) – (figure 3.6).  En volume, les dépenses de loyers ralentissent aussi légèrement (+ 1,1 %, après + 1,3 % en 2024 et + 1,4 % en 2023), en raison notamment du de la moindre croissance du parc de logements.
 
 <!-- p. 36 -->
-<!-- entete-page: 3 / LES DÉPENSES COURANTES -->
 
 FIGURE 3.4 : montants des loyers par filière agrégée En milliards d’euros
 
@@ -1336,7 +1315,6 @@ Les loyers réels correspondent aux loyers effectivement acquittés par les loca
 [^6]: 6 La réduction de loyer de solidarité est un dispositif mis en place à partir de février 2018, compensant la baisse des aides personnelles au logement de cinq euros par une baisse de loyer dans le secteur social sous certaines conditions de revenus. Elle a induit des baisses des prix des loyers dans le secteur social entre 2018 et 2020. À partir du 1er juin 2025, les montants de réduction de loyer sont atténués, l’objectif étant de réduire de 200 millions d’euros la baisse de ressources induite pour les bailleurs sociaux et ainsi d’appuyer leurs efforts d’investissement. En contrepartie, les aides au logement sont revalorisées pour les ménages concernés afin de compenser la hausse de loyer induite.
 
 <!-- p. 37 -->
-<!-- entete-page: 3 / LES DÉPENSES COURANTES -->
 
 FIGURE 3.6 : variation annuelle des prix des loyers et de la consommation des ménages En %
 
@@ -1391,7 +1369,6 @@ En 2025, les dépenses en charges reculent légèrement, après quatre années d
 Les charges au sens du Compte satellite du logement (CSL) comprennent les dépenses des ménages en énergie et en eau ainsi qu’un ensemble de charges annexes : entretien des parties communes, frais de personnel, travaux de petit entretien effectués dans le logement, prestations de services (taxe d’enlèvement des ordures ménagères, etc.), frais de déménagement, de bail et d’agence ainsi que les consommations de service d’assurance logement (Concepts et méthodes).
 
 <!-- p. 38 -->
-<!-- entete-page: 3 / LES DÉPENSES COURANTES -->
 
 FIGURE 3.8 : contribution des différents postes à l’évolution des charges en valeur Contribution en points
 
@@ -1472,7 +1449,6 @@ Champ : France entière, ensemble des logements ordinaires. Source : CSL 2025
 Champ : France entière, ensemble des logements ordinaires. Source : CSL 2025 Les dépenses de charges annexes atténuent également la baisse des charges hors loyers, à hauteur de 0,7 point en 2025. Elles augmentent modérément pour la deuxième année consécutive (+ 1,8 %, après + 1,4 % en 2024), à un rythme de progression inférieur à la période d’avant crise sanitaire (+ 2,6 % de croissance annuelle moyenne entre 2010 et 2019), après trois années plus dynamiques (+ 7,5 % en moyenne par an) – (figure 3.12). La hausse modérée est alimentée par celle des prix (+ 4,0 %, après + 3,8 % en 2024), en particulier des prix de service d’assurance et des prestations de services, tandis que les volumes consommés reculent en 2025 (- 2,1 %, après - 2,3 %).
 
 <!-- p. 39 -->
-<!-- entete-page: 3 / LES DÉPENSES COURANTES -->
 
 <!-- tableau id=p039-t090 pages=39 -->
 - **Titre** : FIGURE 3.12 : charges annexes des occupants de logements ordinaires
@@ -1530,7 +1506,6 @@ Champ : France entière, ensemble des locaux d'hébergement collectif. Source : 
 [^1]: 1 0 000
 
 <!-- p. 40 -->
-<!-- entete-page: 3 / LES DÉPENSES COURANTES -->
 
 La structure moyenne des charges afférentes à l’ensemble des locaux d’hébergement s’est nettement transformée depuis 20 ans (figure 3.15). En 2025, les dépenses de services extérieurs représentent environ un tiers des charges, contre un quart en 2005, tandis que les frais de personnels en représentent 38 %, mais sont en net recul (47 % en 2005). Les charges locatives, y compris les dépenses d’énergie, représentent 19 % des charges et sont ainsi relativement stables (18 % en 2005 et 19 % en 2015).
 
@@ -1589,7 +1564,6 @@ Par rapport à la précédente version du Compte satellite du logement (CSL), la
 Les dépenses totales de loyers ne sont quasiment pas révisées, en 2024 comme les années précédentes (+ 0,0 %, soit + 0,2 Md€, en 2024 et + 0,1 %, soit + 0,3 Md€, en 2023). Toutefois, les révisions par filières sont plus importantes, en raison du changement de source de données mobilisée pour répartir le parc de logements entre propriétaires et locataires. Ainsi, les dépenses de loyers des propriétaires non-accédants sont révisées à la hausse depuis le début de la série, et plus spécifiquement de + 2,3 %, soit + 2,6 Md€, en 2024 et + 2,1 %, soit + 2,3 Mds€, en 2023 (figure 3.19). À l’inverse, les dépenses de loyers des locataires du secteur libre sont révisées à la baisse sur toute la période (- 3,5 %, soit - 2,2 Md€, en 2024, et - 3,3 %, soit - 2,0 Md€, en 2023).
 
 <!-- p. 41 -->
-<!-- entete-page: 3 / LES DÉPENSES COURANTES -->
 
 FIGURE 3.16 : révision des dépenses courantes des occupants de logements ordinaires En milliards d’euros
 
@@ -1686,7 +1660,6 @@ CSL 25 Propriétaires accédants CSL 25 Propriétaires non-accédants CSL 25 Loc
 Champ : France entière, ensemble des logements ordinaires. Sources : CSL 2024 ; CSL 2025
 
 <!-- p. 42 -->
-<!-- entete-page: 3 / LES DÉPENSES COURANTES -->
 
 ##### FOCUS
 
@@ -1711,7 +1684,6 @@ Pour les propriétaires occupants, le CSL, comme le cadre central de la comptabi
 (www.statistiques.developpement-durable.gouv.fr/actualisation-des-loyers).
 
 <!-- p. 43 -->
-<!-- entete-page: 3 / LES DÉPENSES COURANTES -->
 
 ###### Prix des loyers et effet volume
 
@@ -1735,7 +1707,6 @@ En cohérence avec cette notion :
 - L’entretien des parties communes est défini comme l'ensemble des prestations réalisées sous le contrôle du syndic qui sont nécessaires au bon fonctionnement de l'immeuble (nettoyage des escaliers et des parties communes, entretien des chaufferies, des ascenseurs, des espaces verts, désinfection des vide-ordures, etc.). Seule la partie dite « récupérable » de ces charges de copropriété est retracée ici, car elle est due par les occupants. Les charges dites « non récupérables », dues par les bailleurs, sont enregistrées dans le compte du producteur de service de logement, en tant que charges de producteur. Il en va de même pour les petits travaux dans les logements réalisés par les bailleurs.
 
 <!-- p. 44 -->
-<!-- entete-page: 3 / LES DÉPENSES COURANTES -->
 
 ###### Les redevances dans les structures d’hébergement collectif
 
@@ -1756,7 +1727,6 @@ De façon générale, les occupants acquittent une « redevance », inscrite en 
 - À l’inverse, l’investissement en logement neuf diminue de 14,4 %.
 
 <!-- p. 46 -->
-<!-- entete-page: 4 / L’ACTIVITÉ IMMOBILIÈRE -->
 
 ###### L’activité immobilière
 
@@ -1796,7 +1766,6 @@ L’activité immobilière comprend trois types d’opérations :
 - les travaux d'amélioration et de gros entretien qui, par opposition aux petits travaux d’entretien courant, participent à la formation brute de capital fixe en logement.
 
 <!-- p. 47 -->
-<!-- entete-page: 4 / L’ACTIVITÉ IMMOBILIÈRE -->
 
 FIGURE 4.2 : évolution de l’activité immobilière et contribution de ses segments En %
 
@@ -1872,7 +1841,6 @@ Du fait notamment de restrictions des conditions d’accès au crédit habitat d
 De même, la structure de financement des ménages et des bailleurs sociaux se modifie (figure 4.7). Pour les ménages, la part des fonds propres dans le financement de l’investissement diminue par rapport à 2024 et atteint 55,4 %, contre 60,6 % en 2024, 52,4 % en 2023 et 48,0 % en 2022. La hausse de la part des fonds propres est de + 7,4 points depuis 2022. La part des emprunts non aidés progresse, quant à elle, à 41,7 % en 2025, contre 36,5 % en 2024. Dans la structure de financement des bailleurs sociaux, les proportions des fonds propres, des emprunts non aidés ainsi que les aides directes (les subventions pour le financement des prêts aux logements locatifs sociaux) reculent en 2025 tandis que celle des emprunts aidés progresse à nouveau de 2,6 points en 2025 et atteint 63,0 %. Elle s’établissait à 54,4 % en 2022.
 
 <!-- p. 48 -->
-<!-- entete-page: 4 / L’ACTIVITÉ IMMOBILIÈRE -->
 
 FIGURE 4.4 : contribution des segments à l’évolution de l’investissement Évolution (en %)
 
@@ -1985,7 +1953,6 @@ Source : CSL 2025 Source : CSL 2025
 [^0]: 0 %
 
 <!-- p. 49 -->
-<!-- entete-page: 4 / L’ACTIVITÉ IMMOBILIÈRE -->
 
 ###### L’investissement en logements neufs
 
@@ -2063,7 +2030,6 @@ Source : CSL 2025 Source : CSL 2025
 Au contraire de l’individuel pur, l’individuel groupé désigne les maisons individuelles bâties dans le cadre d’opérations comportant la construction de plusieurs maisons.
 
 <!-- p. 50 -->
-<!-- entete-page: 4 / L’ACTIVITÉ IMMOBILIÈRE -->
 
 Les prix de l’investissement en logement neuf augmentent de 1,3 % en 2025, après avoir diminué de 0,6 % en 2024. Malgré la hausse des prix, la forte contraction des volumes entraîne une forte baisse de l’investissement dans le neuf (- 14,4 %, après - 18,4 % en 2024) – (figure 4.10).
 
@@ -2103,7 +2069,6 @@ L’investissement dans l’ancien comprend essentiellement les frais liés aux 
 [^7]: 7 www.caissedesdepots.fr/eclairage/actualites/logement-social-et-intermediaire-24-mdeu-de-prets-pour-action-logement
 
 <!-- p. 51 -->
-<!-- entete-page: 4 / L’ACTIVITÉ IMMOBILIÈRE -->
 
 FIGURE 4.12 : nombre de transactions dans l’ancien Milliers de logements cumulés sur un an
 
@@ -2188,7 +2153,6 @@ Source : CSL 2025 Source : CSL 2025
 L’évolution de la structure de financement de ces travaux par les ménages est similaire à celle observée pour les autres formes d’investissement. La part des fonds propres diminue en 2025 (65,3 %, contre 70,7 % en 2024), en contrepartie d’une hausse de la part des crédits non aidés (26,4 %, contre 23,4 % l’année précédente, figure 4.16). Par ailleurs, la part des aides augmente (4,6 % après 3,0 %), ainsi que celle des emprunts aidés (3,6 %, après 2,9 %). Pour les bailleurs sociaux, la part des fonds propres recule de 1,4 point à concurrence de l’augmentation des aides et des crédits aidés de 1,8 point.
 
 <!-- p. 52 -->
-<!-- entete-page: 4 / L’ACTIVITÉ IMMOBILIÈRE -->
 
 <!-- tableau id=p052-t084 pages=52 -->
 - **Titre** : FIGURE 4.16 : investissement des ménages et des bailleurs sociaux en travaux
@@ -2252,7 +2216,6 @@ Prix Volume Valeur
 Source : CSL 2025
 
 <!-- p. 53 -->
-<!-- entete-page: 4 / L’ACTIVITÉ IMMOBILIÈRE -->
 
 ###### DÉFINITION
 
@@ -2297,7 +2260,6 @@ CSL 2025 Investissement CSL 2024 Investissement CSL 2025 Neuf CSL 2024 Neuf
 Sources : CSL 2025 ; CSL 2024
 
 <!-- p. 54 -->
-<!-- entete-page: 4 / L’ACTIVITÉ IMMOBILIÈRE -->
 
 FIGURE 4.19 : révision de l’investissement en logements, en évolution Évolution en %
 
@@ -2322,7 +2284,6 @@ CSL 2025 Investissement CSL 2024 Investissement CSL 2025 Neuf CSL 2024 Neuf
 Sources : CSL 2025 ; CSL 2024
 
 <!-- p. 55 -->
-<!-- entete-page: 4 / L’ACTIVITÉ IMMOBILIÈRE -->
 
 ##### FOCUS
 
@@ -2345,7 +2306,6 @@ Production en équivalent logement/surface : la production de logements est esti
 La méthode de calcul, repose sur les dates réelles de début et de fin des chantiers, et non sur leurs dates d’enregistrement dans le système d’information. Elle est simple à mettre en œuvre dès lors que ces deux dates sont connues. Or, toutes les informations n'étant pas disponibles au moment de l’estimation, des hypothèses doivent être formulées sur le déroulement des chantiers pour la période récente. Celles-ci se fondent sur les observations passées (taux d’annulation des projets, délais de mise en chantier et durées des travaux), ainsi que sur les informations conjoncturelles dans le secteur de la construction. Par ailleurs, avec le passage à Sitadel3 et l’arrivée d’informations retardataires, les données Sitadel ayant été révisées, les estimations présentées ici en tiennent compte et peuvent donc différer de celles publiées antérieurement.
 
 <!-- p. 56 -->
-<!-- entete-page: 4 / L’ACTIVITÉ IMMOBILIÈRE -->
 
 La production de logement neuf peut être comptabilisée en quantités (en équivalent logement ou en équivalent surface) ou en volume. La production de logement neuf en volume prend en compte les effets de qualité grâce aux informations sur le prix de revient des logements neufs (par logement ou par m²). Celles-ci permettent de différencier le prix de revient d’un mètre carré dans le collectif et celui d’un mètre carré dans l’individuel.
 
@@ -2372,7 +2332,6 @@ En comptabilité nationale, la FBCF est enregistrée au moment du transfert de p
 (4) Le montant en valeur de l’investissement est calculé en appliquant des évolutions successives à un niveau de base, évalué pour l’année 2021 à partir de données concernant les prix (ECLN, EPTB) complétées par celles portant sur les volumes.
 
 <!-- p. 57 -->
-<!-- entete-page: 4 / L’ACTIVITÉ IMMOBILIÈRE -->
 
 (5) La FBCF en logements neufs est déterminée, à partir de l’investissement correspondant, par déduction de la fraction d’investissement estimée des terrains d’assise des logements neufs.
 
@@ -2396,7 +2355,6 @@ S’ajoutent à ces prêts au logement locatif social :
 - le PHBB (prêt de haut de bilan bonifié), financé par la CDC et Action logement, dont l’objectif est d’accélérer les investissements et de créer un effet de levier sur l’ensemble des territoires, qu’ils soient tendus ou détendus. La première génération de prêt (2016-2018), dotée d’une enveloppe de 2 Md€, est ouverte pour 25 % à la production neuve et de 75 % à la rénovation thermique du patrimoine existant. La seconde génération (2018-2020), un montant identique, est, à l’inverse, destinée à la production neuve. D’une durée de 30 à 40 ans, ces prêts bénéficient d’un différé d’amortissement total sur les 20 premières années à taux zéro, puis sont remboursables annuellement par amortissements constants à un taux adossé au Livret A + 60 points de base pour les années restantes ;
 
 <!-- p. 58 -->
-<!-- entete-page: 4 / L’ACTIVITÉ IMMOBILIÈRE -->
 
 - une enveloppe pluriannuelle de 8 Md€ de prêts à taux fixes proposés par la CDC à partir de 2018 afin de réaménager la dette, de soutenir la réhabilitation thermique et de financer les investissements dans les territoires.
 
@@ -2433,7 +2391,6 @@ Les crédits non aidés comprennent les crédits libres, les prêts d’épargne
 - Essentiellement financées par les pouvoirs publics (État et collectivités territoriales), ces aides représentent, en 2025, 45,9 milliards d'euros.
 
 <!-- p. 60 -->
-<!-- entete-page: 5 / LES AIDES AU LOGEMENT -->
 
 ###### Les aides au logement en 2025
 
@@ -2472,7 +2429,6 @@ L’État est le principal contributeur direct des aides au logement, avec 35,9 
 [^8]: 8 Les aides au logement n’incluent pas les dépenses réalisées par les vendeurs d’énergie au titre des certificats d’économie d’énergie, qui posent une difficulté de chiffrage du fait de l’absence de dispositif d’observation (voir Concepts et méthodes).
 
 <!-- p. 61 -->
-<!-- entete-page: 5 / LES AIDES AU LOGEMENT -->
 
 FIGURE 5.3 : répartition des aides au logement par filière de production de service de logement En %
 
@@ -2523,7 +2479,6 @@ Un second pan des prestations sociales correspond aux versements relatifs à l�
 Les autres aides des prestations sociales comprennent principalement l’allocation de logement temporaire (ALT), les aides des fonds de solidarité logement (FSL), les aides d’Action logement aux ménages et le chèque énergie. Elles totalisent un montant de 1,0 Md€ en 2025 et poursuivent le net repli amorcé en 2024 (- 0,3 Md€ en 2025, après - 1 Md€ en 2024). En effet, l’adoption tardive de la loi de finances pour 2025 a retardé l’envoi des chèques énergie, ce qui a décalé leur utilisation par les ménages.
 
 <!-- p. 62 -->
-<!-- entete-page: 5 / LES AIDES AU LOGEMENT -->
 
 FIGURE 5.5 : montant total perçu selon le type d’aide En milliards d’euros
 
@@ -2614,7 +2569,6 @@ Propriétaires accédants
 * ALF, APL, ALS, hors logements d'hébergement collectif. Source : CSL 2025
 
 <!-- p. 63 -->
-<!-- entete-page: 5 / LES AIDES AU LOGEMENT -->
 
 ###### Les aides aux producteurs : les subventions d’investissement et d’exploitation
 
@@ -2689,7 +2643,6 @@ Les subventions pour travaux se redressent (+ 36,3 %, après - 24,2 %), en lien 
 [^1]: 1 582
 
 <!-- p. 64 -->
-<!-- entete-page: 5 / LES AIDES AU LOGEMENT -->
 
 En 2025, l’État et les collectivités territoriales sont les deux principaux contributeurs aux subventions d’investissement, avec chacun 30 % du total. La contribution de l’État augmente de 0,7 Md€ pour atteindre 1,7 Md€, portée par le rebond des aides versées par l’Anah. Celle des collectivités progresse de 0,5 Md€ et atteint le même montant, correspondant aux subventions liées aux prêts pour les LLS. La contribution des employeurs, via Action logement, recule (- 0,5 Md€), notamment en raison de la fin de leur participation au Fonds national des aides à la pierre. Les recettes issues des enchères de quotas carbone baissent de 0,1 Md€ et représentent 10 % des subventions d’investissement (22 % des aides de l’Anah). La contribution des bailleurs sociaux, via le CGLLS, croît de 0,2 Md€ (9 % du total). Les contributions restantes (contributeurs divers dans la figure 5.12) progressent, en particulier celles des fournisseurs d’énergie (+ 0,3 Md€) destinées aux aides de l’Anah.
 
@@ -2758,7 +2711,6 @@ Les avantages de taux dont bénéficient les ménages (57 % du total) sont éval
 [^9]: 9 Les montants d’avantage de taux correspondent ici aux montants des crédits d’impôt sur les sociétés dont bénéficient les établissements de crédits qui octroient des PTZ. Ces montants sont enregistrés dans le CSL à la date du premier déblocage des fonds des prêts (voir Concepts et méthodes).
 
 <!-- p. 65 -->
-<!-- entete-page: 5 / LES AIDES AU LOGEMENT -->
 
 FIGURE 5.13 : montant des avantages de taux En millions d’euros
 
@@ -2856,7 +2808,6 @@ Source : CSL 2025 Source : CSL 2025
 L’avantage de taux (ou avantage absolu, en euros) est le produit du montant des prêts aidés versés par l’avantage unitaire (en %). Ce dernier mesure l’économie réalisée pour un euro emprunté avec l’emprunt aidé plutôt qu’avec un emprunt concurrentiel sur toute la durée de l’emprunt. Cet avantage est théorique et repose sur une estimation. Pour l’avantage de taux du PTZ, (voir Concepts et méthodes).
 
 <!-- p. 66 -->
-<!-- entete-page: 5 / LES AIDES AU LOGEMENT -->
 
 ###### Les avantages fiscaux aux producteurs
 
@@ -2883,7 +2834,6 @@ FIGURE 5.18 : montants des avantages fiscaux aux producteurs par type d’avanta
 Source : CSL 2025 Source : CSL 2025
 
 <!-- p. 67 -->
-<!-- entete-page: 5 / LES AIDES AU LOGEMENT -->
 
 <!-- tableau id=p067-t102 pages=67 -->
 - **Titre** : FIGURE 5.19 : montant de l’avantage fiscal lié au taux réduit de TVA pour l’investissement locatif social
@@ -2968,7 +2918,6 @@ Aides CSL2024 Aides CSL2025
 Sources : CSL 2024 ; CSL 2025 Sources : CSL 2024 ; CSL 2025
 
 <!-- p. 68 -->
-<!-- entete-page: 5 / LES AIDES AU LOGEMENT -->
 
 ##### FOCUS
 
@@ -2987,7 +2936,6 @@ Les aides personnelles au logement sont versées sous conditions de ressources a
 La proportion de ménages allocataires, stable autour de 19 % de 1984 à 1990, a augmenté fortement au début des années 1990 en raison de l’extension de l’ALS à de nouvelles catégories de bénéficiaires (notamment les étudiants) ainsi qu’au parc HLM conventionné. Le nombre de bénéficiaires est ainsi passé de 4,2 millions à 5,5 millions en quatre ans. Les réformes de 2001 et 2002 ont aligné les barèmes des allocations logement sur celui de l’APL en secteur locatif. Elles ont augmenté l’aide moyenne, mais n’a pas augmenté le nombre de bénéficiaires. À compter de 2008, les paramètres représentatifs de la dépense de logement des barèmes des aides personnelles sont indexés sur l’indice de référence des loyers (IRL). Afin de maîtriser la dépense des aides personnelles au logement, la loi de finances pour 2016 a instauré, à compter du 1er juillet 2016, une dégressivité des APL en fonction du montant du loyer jusqu’à la suppression de l’aide au-delà d’un plafond de loyer fixé selon la zone géographique et la composition familiale. La loi de finances pour 2016 a également introduit, à partir du 1er octobre 2016, la prise en compte du patrimoine des allocataires dans le calcul des aides personnelles au logement lorsque sa valeur dépasse 30 000 euros, ainsi que la non éligibilité à ces aides des personnes rattachés au foyer fiscal de parents redevables de l'impôt de solidarité sur la fortune (remplacé par l'impôt sur la fortune immobilière à partir du 1er janvier 2018).
 
 <!-- p. 69 -->
-<!-- entete-page: 5 / LES AIDES AU LOGEMENT -->
 
 À compter du 1er octobre 2017, l'ensemble des aides au logement (APL, ALS et ALF) a été abaissé de cinq euros (décret n° 2017-1413 du 28.9.17). Parallèlement la loi de finances pour 2018 a instauré une réduction de loyer de solidarité (RLS) dans le parc social. Les locataires du parc social ayant de faibles ressources voient leur loyer minoré de la RLS et leur APL baissée de 98 % du montant de leur RLS (exemple : pour un couple ayant une personne à charge en zone 2, en 2019, la RLS est de 38,80 euros et la baisse de l'APL sera de 38,02 euros par mois). Ainsi, la dépense publique liée aux APL a été abaissée de 800 millions d’euros en 2018, 900 millions d’euros en 2019 et 1,3 milliards d’euros en 2020. Toutefois, en 2025, le montant annuel de la RLS a été réduit de 200 millions d’euros, entraînant mécaniquement une hausse des APL d’un montant équivalent.
 
@@ -3004,7 +2952,6 @@ Jusqu’au 1er janvier 2018, les tarifs sociaux de l'énergie étaient constitu�
 Le chèque énergie, directement financé par l'État (les tarifs sociaux étaient financés par les énergéticiens), aide les ménages à s'acquitter de leurs dépenses d’énergie. Il vise à remédier à deux limites des précédents tarifs sociaux : un taux de non-recours élevé et un déséquilibre entre les différentes sources d’énergie (le chèque énergie peut être employé pour toutes les sources d’énergie, avec un montant identique). Son montant dépend de la composition et des revenus du ménage. Il est compris entre 48 € et 277 €. Des chèques énergie exceptionnels ont été envoyés en décembre 2021 (100 €) et décembre 2022 (100 € ou 200 €) à respectivement 5,8 et 12 millions de ménages afin de faire face à la forte hausse des prix de l’énergie. Les montants des chèques énergie sont enregistrés dans le CSL à la date de remboursement aux fournisseurs d’énergie. Par exemple, des chèques énergie exceptionnels 2022 ont pu être remboursés aux fournisseurs jusqu’en 2025.
 
 <!-- p. 70 -->
-<!-- entete-page: 5 / LES AIDES AU LOGEMENT -->
 
 Le dispositif des certificats d'économies d'énergie (CEE), instauré dans le cadre de la loi de programme fixant les orientations de la politique énergétique de juillet 2005, vise à répondre aux objectifs européens de baisse de la consommation d’énergie finale. Dans son principe, il incite les vendeurs d'énergie à obtenir de leurs clients, particuliers et professionnels, la réalisation d'économies d’énergie, principalement au moyen d’aides financières, en échange d’un certificat attestant d'un volume d'énergie épargnée. La production de CEE concerne majoritairement le logement (65 % sur la période 2015-2017, selon le rapport d’évaluation 2020 de l’Ademe). Les CEE constituent ainsi une aide à la rénovation énergétique des logements, dont le montant n’est pas chiffré dans le CSL pour le moment compte tenu de difficultés d’observation des coûts de ces CEE, financés par les vendeurs d’énergie.
 
@@ -3023,7 +2970,6 @@ Les subventions d’investissement en faveur du logement social sont versées pa
 Les subventions versées par l’Anah sont destinées au parc de logements privés existant, notamment pour financer des travaux de rénovation énergétique pour lesquels elle gérait, jusqu’en 2017, le Fonds d’aide à la rénovation thermique des logements privés (FART). Depuis 2018, le budget de l'Anah bénéficie directement d’une contribution de l’État (0,11 Md€ en 2018). Celle-ci a depuis sensiblement progressé pour atteindre 2,3 Md€ en 2022 et 2,2 Md€ en 2023 en lien avec la montée en puissance du dispositif « MaPrimeRénov’ » qui a progressivement remplacé le CITE depuis 2020 (voir point 5 – Les avantages fiscaux). Lancée le 1er janvier 2020, et renforcée depuis le 1er octobre 2020, dans le cadre du plan de relance, « MaPrimeRénov’ » est ouverte à l’ensemble des propriétaires, quels que soient leurs revenus. Elle concerne les logements occupés à titre de résidence principale (par le propriétaire lui-même ou par un locataire), construits depuis au moins 15 ans en métropole (deux ans en outre-mer) ou depuis au moins deux ans en cas de remplacement d'une chaudière au fioul. Ce dispositif est également accessible aux copropriétés pour les travaux réalisés dans les parties communes. Il permet de financer des travaux d’isolation, de chauffage, de ventilation ou d’audit énergétique d’une maison individuelle ou d’un appartement en habitat collectif.
 
 <!-- p. 71 -->
-<!-- entete-page: 5 / LES AIDES AU LOGEMENT -->
 
 Le montant de la prime est forfaitaire et est calculé en fonction des revenus du foyer et de la nature des travaux d’économie d’énergie. À partir du 1er janvier 2024, « MaPrimeRénov’ » recentre ses aides sur les rénovations dites « d’ampleur » (rénovation globale améliorant d’au moins deux classes le DPE), au détriment des aides aux travaux « par geste » portant sur un seul type d’amélioration. Néanmoins, compte tenu d’une forte baisse des demandes d’aides, les conditions pour bénéficier des aides par geste sont assouplies à partir du 15 mai 2024. En 2025, ce dispositif a été suspendu du 15 mai au 30 septembre notamment afin de faire face à une très importante augmentation des demandes à instruire et de lutter contre la fraude. Les montants d’aide comptabilisés dans le CSL émanent de la comptabilité nationale et figurent au compte de résultat (colonne compte financier) du rapport annuel de performance (RAP) du programme 135.
 
@@ -3040,7 +2986,6 @@ Les avantages de taux résultent de crédits accordés à des taux inférieurs �
 Le principe de mesure de ces avantages consiste à comparer le coût d’un prêt aidé à celui d'un prêt présentant les mêmes caractéristiques (durée, capital emprunté), mais contracté auprès d'un organisme de crédit classique, appelé prêt de référence. Ce calcul ne tient pas compte, dans le cas des prêts à taux révisable, des changements de taux pouvant intervenir pendant la durée du remboursement. Pour évaluer ces avantages de taux et les transformer en équivalents-subventions, des taux de référence sont utilisés. Ils correspondent à l’Euribor 12 mois majoré de 1,5 point lissé sur 10 ans pour les emprunts des personnes morales (essentiellement les bailleurs sociaux) et aux taux effectifs au sens étroit pour les prêts aux ménages. Les avantages de taux sont enregistrés, dans le CSL, au moment de l’investissement, comme les aides à l’investissement.
 
 <!-- p. 72 -->
-<!-- entete-page: 5 / LES AIDES AU LOGEMENT -->
 
 Créé en 1995, le prêt à taux zéro (PTZ) est accordé, sous conditions de ressources, à des ménages pour financer une partie de l'acquisition de leur première résidence principale dans le neuf ou, à partir de 2005, dans l’ancien. D’une durée maximale de 25 ans, il comporte une période de différé allant jusqu’à 15 ans, durant laquelle les ménages ne paient aucune mensualité. Le montant du prêt est fonction du revenu fiscal de l'emprunteur et du lieu où se situe son achat immobilier.
 
@@ -3058,7 +3003,6 @@ La loi de finances pour 2019 a modifié les conditions d'application de l’éco
 La loi de finances pour 2022 ouvre la possibilité de cumuler l’éco-PTZ avec « MaPrimeRénov’ » afin de couvrir le reste à charge lors de la réalisation de travaux de rénovation énergétique financés par ce dispositif.
 
 <!-- p. 73 -->
-<!-- entete-page: 5 / LES AIDES AU LOGEMENT -->
 
 La loi de finances pour 2024 prolonge l’éco-PTZ jusqu’au 31 décembre 2027 et relève son plafond de 30 000 € à 50 000 € lorsqu’il est couplé à « MaPrimeRénov’ ». À compter du 1er juillet 2025, les travaux éligibles à l’éco-PTZ doivent être réalisés en respectant les mêmes exigences que ceux financés par « MaPrimeRénov’ ». Par ailleurs, pour bénéficier de l’éco-PTZ « rénovation globale », un audit doit obligatoirement démontrer que les travaux proposés permettent un gain d’au moins deux classes énergétiques au diagnostic de performance énergétique.
 
@@ -3075,7 +3019,6 @@ Le « crédit d'impôt pour dépenses d'équipements de l'habitation principale 
 Les mesures en faveur de l’investissement locatif dans le parc privé comprennent les déductions forfaitaires de 35 %, puis de 25 % sur le revenu des propriétés urbaines neuves affectées à l’usage d’habitation principale, couplées à une réduction d’impôt pour la construction ou l’acquisition de logements neufs destinés à la location (dépenses engagées jusqu’au 31 décembre 1997 – dispositifs Méhaignerie, puis Quilès-Méhaignerie), le régime de l'amortissement dit « Périssol » (acquisitions réalisées jusqu'au 31 août 1999), la déduction dégressive sur les revenus des logements neufs (amortissement accéléré – régimes dits « Besson », « Robien » et « Borloo »), les réductions d’impôt successives dites « Scellier », « Duflot » et « Pinel », la réduction d’impôt sur le revenu au titre des investissements locatifs réalisés dans le secteur de la location meublée non professionnelle, la réduction d’impôt au titre des investissements réalisés dans les DROM par des personnes physiques et au titre des investissements locatifs dans les résidences de tourisme en zone rurale, ainsi que les déductions spécifiques applicables sur les revenus des logements anciens (régimes dits « Besson ancien » et « Borloo ancien »).
 
 <!-- p. 74 -->
-<!-- entete-page: 5 / LES AIDES AU LOGEMENT -->
 
 La loi de finances pour 2015 a aménagé la réduction d’impôt sur le revenu en faveur de l’investissement locatif intermédiaire réalisé par des personnes physiques, dit « dispositif Pinel » : le taux de la réduction d’impôt varie en fonction de la durée d’investissement, entre 12 % pour un engagement de 6 ans et 21 % pour un engagement de 12 ans (en outre-mer, respectivement 23 % et 32 %). Les investisseurs ont la possibilité de louer leurs logements à leurs ascendants ou descendants. Le dispositif est réservé aux logements construits dans les zones A, A bis et B1.
 
@@ -3095,7 +3038,6 @@ Le dispositif de crédit d'impôt aux organismes de logement social qui acquièr
 Le régime de taux de TVA réduite pour les opérations d’investissement locatif social est entré en vigueur fin 1996 (en métropole) et s’est substitué aux anciens dispositifs d’aide à l’investissement pour le secteur locatif social (suppression de la subvention pour les PLA ordinaires). Le taux réduit est fixé à 5,5 %. La loi de finances pour 2018 a relevé le taux de TVA sur les livraisons de logements locatifs sociaux à 10 % à compter du 1er janvier 2018. Demeurent toutefois au taux de 5,5 %, les livraisons relevant des secteurs de l'accession sociale à la propriété (QPV - PSLA), de l'hébergement temporaire et d'urgence, ainsi que de l'accueil des personnes âgées et handicapées.
 
 <!-- p. 75 -->
-<!-- entete-page: 5 / LES AIDES AU LOGEMENT -->
 
 La loi de finances pour 2020 ramène le taux de TVA de 10 % à 5,5 % pour les logements locatifs sociaux financés par un PLAI ou par un PLUS relevant de la politique de renouvellement urbain, pour les opérations d’acquisition-amélioration financées par un PLAI ou un PLUS et pour les opérations réalisées en structures d’hébergement temporaire ou d’urgence. Cette baisse de taux s’applique aux constructions achevées à compter du 1er décembre 2019. La loi de finances pour 2022 a étendu le taux à 5,5 % aux travaux consistant, d’une part, à transformer en logements locatifs sociaux des locaux à usage autre que d'habitation financés par un PLS et, d’autre part, à ceux financés par un PLAI, un PLUS ou un PLS lorsque ces travaux ont rendu l’immeuble à l’état neuf.
 
@@ -3110,7 +3052,6 @@ La notion de contributeur vise à permettre une ventilation des aides, telles qu
 Ainsi, pour les aides versées par l’Anah et l’Anru, le CSL considère que ces agences ne sont pas des contributeurs. Les montants des aides que ces opérateurs versent sur une année (et qui constituent la mesure des aides dans le CSL) sont donc ventilées, par contributeur, en fonction des ressources annuelles de ces établissements. Pour les aides versées par l’Anah, les principales contributions viennent, ces dernières années, de l’État et des entreprises, via les recettes issues de la mise aux enchères des « quotas carbone ». Pour celles versées par l’Anru, les contributions proviennent principalement d’Action logement et des bailleurs sociaux via la Caisse de garantie du logement locatif social (CGLLS). Cette dernière, créée en décembre 2000 par la loi SRU, est un établissement public à caractère administratif et une société de financement chargée, d’une part, de garantir les prêts réglementés accordés par la CDC aux bailleurs sociaux, en l’absence d’une garantie des collectivités territoriales et, d’autre part, de prévenir les difficultés financières des bailleurs sociaux et d’aider au rétablissement de leur équilibre. Elle est financée par des cotisations des organismes d’habitations à loyer modéré (OHLM) et des sociétés d’économie mixte (SEM).
 
 <!-- p. 76 -->
-<!-- entete-page: 5 / LES AIDES AU LOGEMENT -->
 
 De même, les ménages sont les contributeurs des avantages de taux sur les prêts au logement locatif social. En effet, ces prêts, octroyés par la CDC, sont financés par les dépôts des ménages sur leur Livret A.
 
@@ -3131,7 +3072,6 @@ Les aides personnelles au logement (APL, ALS et ALF), ainsi que les primes de d�
 - Près des trois quarts sont constitués de la taxe foncière sur les propriétés bâties (31,6 Md€), de la taxe sur la valeur ajoutée sur les investissements en logement ou sur les charges liées à leur occupation (28,8 Md€), ainsi que des droits de mutations à titre onéreux (13,6 Md€).
 
 <!-- p. 78 -->
-<!-- entete-page: 6 / LES PRÉLÈVEMENTS -->
 
 ###### Les prélèvements relatifs au logement
 
@@ -3178,7 +3118,6 @@ Les prélèvements sur l’investissement continuent, à l’inverse, de reculer
 [^10]: 10 Des prélèvements sociaux sont également pris en compte dans le chiffrage (prélèvements sociaux sur les plus-values immobilières). À l’inverse, certains prélèvements sont actuellement absents compte tenu de difficultés d’estimation, dont notamment les droits de mutation à titre gratuit (voir Concepts et méthodes).
 
 <!-- p. 79 -->
-<!-- entete-page: 6 / LES PRÉLÈVEMENTS -->
 
 FIGURE 6.2 : montants des prélèvements relatifs au logement En milliards d’euros
 
@@ -3267,7 +3206,6 @@ Prélèvements obligatoires (PO) Prélèvements logement (hors IFI et THRS)
 Source : CSL 2025
 
 <!-- p. 80 -->
-<!-- entete-page: 6 / LES PRÉLÈVEMENTS -->
 
 ###### Révisions des années antérieures à 2025
 
@@ -3320,7 +3258,6 @@ Prélèvements CSL2024 Prélèvements CSL2025
 Sources : CSL 2024 ; CSL 2025 Sources : CSL 2024 ; CSL 2025
 
 <!-- p. 81 -->
-<!-- entete-page: 6 / LES PRÉLÈVEMENTS -->
 
 ##### FOCUS
 
@@ -3352,7 +3289,6 @@ Depuis le 1er janvier 2013, le salaire du conservateur des hypothèques a été 
 En revanche, les vendeurs acquittent l’impôt sur le revenu ainsi que les contributions sociales (17,2 % depuis le 1er janvier 2018) sur les plus-values immobilières qu’ils réalisent lors de la cession de leur bien (les plus-values réalisées lors de la cession des résidences principales sont exonérées).
 
 <!-- p. 82 -->
-<!-- entete-page: 6 / LES PRÉLÈVEMENTS -->
 
 ###### Enregistrement des prélèvements
 

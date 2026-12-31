@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -150,7 +149,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Plan d'urgence face à la crise sanitaire
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Plan d'urgence face à la crise sanitaire Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -169,7 +167,6 @@ Créé en 2020 pour être le vecteur budgétaire central de réponse à la crise
 - Matériels sanitaires pour faire face à la crise (P366) : l’exécution s’élève à 55 M€, en retrait par rapport aux crédits ouverts (85 M€, après prise en compte des reports et des annulations intervenues en LFR2). Cet écart s’explique notamment par un volume d’achat de masques grand public finalement plus faible que prévu en budgétisation, compte tenu de l’évolution de la situation sanitaire. Les crédits ont permis d’acheter 37 millions de masques en 2022. Ainsi, en 2022 la cible fixée pour le stock stratégique de 120 millions de masques a été respectée.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Plan d'urgence face à la crise sanitaire Mission 9 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -218,7 +215,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Plan d'urgence face à la crise sanitaire Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -254,7 +250,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Plan d'urgence face à la crise sanitaire Mission 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -302,7 +297,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -327,7 +321,6 @@ L’année 2022 a également été marquée par le retour à l’application du 
 Par ailleurs, au regard des conséquences durables de la crise sanitaire et des difficultés économiques nouvelles résultant de la guerre en Ukraine, le Gouvernement a souhaité mobiliser l’activité partielle et l’activité partielle de longue durée pour accompagner les entreprises, notamment lorsqu’elles ont été affectées par la hausse des coûts de l’énergie. D’une part, l’éligibilité au bénéfice de l’activité partielle de droit commun a été ouverte pour les entreprises démontrant une baisse significative d’activité liée à ces difficultés. D’autre part, dans le cadre du plan de résilience économique et sociale présenté par le Premier ministre en mars 2022, une ordonnance du 13 avril 2022 et un décret du 8 avril 2022 ont reporté de six mois la date butoir d’entrée dans le dispositif d’activité partielle de longue durée (APLD), financé par le programme 364, et prolongé de douze mois la durée maximale de recours à ce dispositif. La date butoir de transmission à l’autorité administrative des accords collectifs et documents unilatéraux relatifs à l’APLD, initialement définie au 30 juin 2022, a ainsi été fixée au 31 décembre 2022. Les entreprises ont été autorisées à recourir au dispositif pendant 36 mois, consécutifs ou non, sur une période de 48 mois.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Bilan stratégique Programme n° 356 15 -->
 
 Tout au long de l’année 2022, les services centraux et déconcentrés du ministère du travail, du plein emploi et de l’insertion ont sensibilisé les branches professionnelles et les entreprises sur la prolongation du dispositif d’activité partielle de longue durée. Au 31 décembre 2022, 60 branches professionnelles sont couvertes par un accord étendu relatif à l’activité partielle de longue durée.
 
@@ -346,7 +339,6 @@ Tout au long de l’année 2022, les services centraux et déconcentrés du mini
 ##### INDICATEUR 2.3 : Nombre d’heures chômées financées par l’activité partielle
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -377,7 +369,6 @@ Dans la perspective d’apporter une aide efficace et opérationnelle aux entrep
 Ainsi, le délai moyen de mise en paiement d’une DI est donc passé de 17 jours avant la crise sanitaire à 13 jours en 2021 et 10 jours en 2022. L’écart entre le délai moyen de 2020 et celui de 2021 s’explique par le temps de traitement de l’agence comptable qui est repassé à 48h en 2021 contre 24h en 2020. La réduction du délai moyen de mise en paiement d’une DI observée en 2022 peut s’expliquer, d’une part, par la prolongation du batch de validation tacite de 72h et, d’autre part, par la réduction du volume des demandes d’indemnisation permettant une instruction plus rapide de ces demandes par les services de l’État.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Objectifs et indicateurs de performance Programme n° 356 17 -->
 
 #### OBJECTIF 2 – Contribuer à la pérennité de l'emploi dans les secteurs affectés
 
@@ -436,7 +427,6 @@ Il s’agit du nombre d’heures d’activité partielle ayant fait l’objet de
 La donnée est produite par la DGEFP.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -469,7 +459,6 @@ Les entreprises de moins de 50 salariés et de plus de 250 salariés suivent une
 Point d’attention  : les entreprises ayant jusqu’à six mois après leur fin de période d’autorisation pour déposer leur demande d’indemnisation, les résultats présentés sont encore susceptibles d’évoluer et sont différents des résultats des RAP précédents.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Objectifs et indicateurs de performance Programme n° 356 19 -->
 
 ## Présentation des crédits
 
@@ -512,7 +501,6 @@ Point d’attention  : les entreprises ayant jusqu’à six mois après leur fi
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -562,7 +550,6 @@ Point d’attention  : les entreprises ayant jusqu’à six mois après leur fi
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Objectifs et indicateurs de performance Programme n° 356 21 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -602,7 +589,6 @@ Point d’attention  : les entreprises ayant jusqu’à six mois après leur fi
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -639,7 +625,6 @@ Point d’attention  : les entreprises ayant jusqu’à six mois après leur fi
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Justification au premier euro Programme n° 356 23 -->
 
 <!-- tableau id=p023-t164 pages=23 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -673,7 +658,6 @@ Point d’attention  : les entreprises ayant jusqu’à six mois après leur fi
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -708,7 +692,6 @@ Cette évolution s’est traduite par une harmonisation progressive de la prise 
 Le recours spécifique à l’activité partielle pour prendre en charge les salariés devant garder leurs enfants et dans l’impossibilité de télétravailler a pris fin le 31 juillet 2022. Toutefois, le dispositif d’activité partielle spécifique pour les salariés vulnérables au Covid-19 a été prolongé jusqu’au 31 janvier 2023 en raison de la fragilité de la santé et de la situation professionnelle de ces personnes.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Justification au premier euro Programme n° 356 25 -->
 
 Depuis le 1er mars 2022, tous les salariés placés en activité partielle, à l’exception des salariés dits vulnérables ou en « garde d’enfants », ont reçu une indemnité au moins égale à 60 % de leur rémunération antérieure brute tandis que le taux d’allocation d’activité partielle, financée par l’État et l’Unédic et versée à l’employeur, a été ramené à 36  % de la rémunération antérieure brute de ces salariés. Les salariés vulnérables ou en « garde d’enfants » placés en activité partielle ont continué à bénéficier d’une indemnité à hauteur de 70 % de leur rémunération brute antérieure tandis que leur employeur a perçu une allocation égale à 60 % de la rémunération brute antérieure de ses salariés.
 
@@ -740,7 +723,6 @@ L’exécution totale 2022 au titre de l’activité partielle de crise s’est 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Programme n° 356 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p026-t161 pages=26 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Prime exceptionnelle permittents
@@ -774,7 +756,6 @@ L’exécution 2022 a été de 1,8 M€ en autorisations d’engagement et 7,3�
 En nomenclature, cette dépense constitue un transfert aux ménages.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire Justification au premier euro Programme n° 356 27 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -798,7 +779,6 @@ En nomenclature, cette dépense constitue un transfert aux ménages.
 # PROGRAMME 357 : Fonds de solidarité pour les entreprises à la suite de la crise sanitaire
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -819,7 +799,6 @@ Les conditions d’éligibilité et d’attribution des aides, les montants du d
 Le fonds de solidarité a été clôturé au 30 juin 2022 par l’article 2 du décret n°  2022-348 du 12 mars 2022. La convention de délégation de gestion du 2 mai 2022 modifiée conclue entre le Secrétariat général des ministères économiques et financiers et la Direction générale des finances publiques a autorisé  la consommation des crédits liés au fonds de solidarité pour les entreprises sur le programme 134 « Développement des entreprises et régulations » afin d’assurer la continuité des versements des aides au titre de certains dispositifs et de régler les contentieux susceptibles de porter sur l’ensemble des dispositifs d’aide portés initialement par le programme 357.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Bilan stratégique Programme n° 357 31 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -840,7 +819,6 @@ Le fonds de solidarité a été clôturé au 30 juin 2022 par l’article 2 du d
 ##### INDICATEUR 2.3 : Durée du soutien apporté par le fonds de solidarité
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -892,7 +870,6 @@ Modalités de calcul  : Nombre de jours séparant les deux dates mentionnées s
 Cet indicateur est devenu sans objet, dans la mesure où aucun crédit n’a été ouvert sur le programme 357 en loi de finances en 2022 (financement via des reports de 2021 sur l’exercice 2022).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Objectifs et indicateurs de performance Programme n° 357 33 -->
 
 #### INDICATEUR
 
@@ -929,7 +906,6 @@ La mission « Plan d’urgence face à la crise sanitaire » a été créée p
 Le premier texte réglementaire publié pour la mise en œuvre du fonds de solidarité est le décret n° 2020-371 du 30 mars 2020 relatif au fonds de solidarité à destination des entreprises particulièrement touchées par les conséquences économiques, financières et sociales de la propagation de l’épidémie de Covid -19 et des mesures prises pour limiter cette propagation. La première mise en paiement est intervenue le 6 avril 2020. Le délai entre l’adoption des textes réglementaires et le premier versement effectué à une entreprise était de six jours en 2020.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 2 – Contribuer à la pérennité des entreprises les plus affectées par la crise sanitaire
 
@@ -994,7 +970,6 @@ Périmètre : l’indicateur mesure la durée moyenne de soutien apportée par l
 Modalités de calcul : nombre d’aides mensuelles rapporté au nombre d’entreprises bénéficiaires de l’aide.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Objectifs et indicateurs de performance Programme n° 357 35 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1015,7 +990,6 @@ En 2022, les contrôles sur le volet 1 se sont poursuivis dans les directions lo
 10,85 millions de demandes ont été payées pour 2,04 millions de bénéficiaires. La durée moyenne de soutien s’élève ainsi à 5,32 mois.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -1050,7 +1024,6 @@ En 2022, les contrôles sur le volet 1 se sont poursuivis dans les directions lo
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Présentation des crédits et des dépenses fiscales Programme n° 357 37 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1095,7 +1068,6 @@ En 2022, les contrôles sur le volet 1 se sont poursuivis dans les directions lo
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p038-t185 pages=38 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1133,7 +1105,6 @@ En 2022, les contrôles sur le volet 1 se sont poursuivis dans les directions lo
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Présentation des crédits et des dépenses fiscales Programme n° 357 39 -->
 
 <!-- tableau id=p039-t136 pages=39 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -1180,7 +1151,6 @@ En 2022, les contrôles sur le volet 1 se sont poursuivis dans les directions lo
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -1229,7 +1199,6 @@ A la suite du décret n° 2022-512 du 7 avril 2022, une annulation de crédits 
 Le programme a bénéficié enfin d’une ouverture de crédits au titre du fonds de concours 1-2-000639 de 952,5  M€ en AE et en CP en 2022.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Justification au premier euro Programme n° 357 41 -->
 
 <!-- tableau id=p041-t164 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1265,7 +1234,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Le versement des aides du fonds de solidarité intervient principalement en AE =CP au cours de la même année. Sauf exception, les dépenses ne sont pas pluriannuelles.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1314,7 +1282,6 @@ Les aides aux entreprises listées ci-dessous ont été financées en 2022 par l
 - Aide Montagne (cf. décret n° 2021-1295 du 5 octobre 2021) : -0,64 M€ (annulations).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Justification au premier euro Programme n° 357 43 -->
 
 La convention de délégation du 2 mai 2022 entre le Secrétariat général des ministères économiques et financiers et la Direction générale des finances publiques (DGFIP) autorise la consommation de crédits liés au fonds de solidarité pour les entreprises sur le programme 134 « Développement des entreprises et régulations » .
 
@@ -1333,7 +1300,6 @@ Le financement de tous les dispositifs a été basculé progressivement vers le 
 # PROGRAMME 358 : Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1362,7 +1328,6 @@ Ainsi :
 - une enveloppe exceptionnelle de financement de crédits de 20 Md€ a été ouverte sur le programme 731 du CAS « Participations Financières de l’État » (CAS PFE) par la loi n° 2020-473 du 25 avril 2020 de finances rectificative pour 2020 permettant ainsi via le CAS PFE de conduire l’ensemble des opérations de soutien en fonds propres, quasi-fonds propres et titre de créances auprès des entreprises concernées,
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Renforcement exceptionnel des participations financières de l'État dans le Bilan stratégique cadre de la crise sanitaire Programme n° 358 47 -->
 
 - parallèlement, le programme 358 intitulé « Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire » a été créé par la loi n° 2020-473 du 25 avril 2020 de finances rectificative pour 2020, doté également de 20 Md€, destiné exclusivement à abonder en recettes le programme 731 préalablement à toute opération de soutien financier des entreprises ainsi fragilisées par la crise.
 
@@ -1395,7 +1360,6 @@ En effet, tout au long de l’année 2021, un fléchissement progressif dans le 
 - 50 M€ ont été versés lors de la souscription par l’État au Fonds France Nucléaire intervenue le 12 octobre 2021 à hauteur de 50 M€. Un premier appel de fonds a donné lieu à un premier décaissement à partir du CAS PFE à hauteur de 10 M€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Bilan stratégique PLR 2022 -->
 
 En conséquence, le Programme 358 a fait l’objet, dès 2021, d’annulations progressives de crédits au cours de la gestion à hauteur de 7 200 M€ par décret n° 2021-620 du 19 mai 2021, permettant ainsi de dégager les ressources suffisantes pour le financement du fonds de solidarité pour les entreprises et de l’activité partielle, ramenant ainsi le montant des crédits disponibles au titre du programme 358 en 2021 à 4 496 M€.
 
@@ -1422,7 +1386,6 @@ Dans ces conditions et compte tenu des réajustements à la baisse des prévisio
 Dans un premier temps, l’arrêté portant report croisé entre le Programme 358 et le Programme 367 en date du 25 mars 2022 a permis l’annulation de crédits sur le Programme 358 à hauteur de 1 046 M€ pour report à due concurrence sur le Programme 367. Dans un contexte marqué par l’absence de recettes de cessions, les crédits supplémentaires du Programme 367 ont permis d’abonder le CAS PFE en recettes suffisantes, afin de sécuriser le financement de l’ensemble des opérations en capital à venir, dans un premier temps jusqu’en septembre 2022, et de maintenir ainsi jusqu’à cette date un solde comptable positif à hauteur de 1 350 M€ au titre des opérations hors Covid.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Renforcement exceptionnel des participations financières de l'État dans le Bilan stratégique cadre de la crise sanitaire Programme n° 358 49 -->
 
 Par la suite, 1 924 M€ ont été annulés sur le Programme 358 par Décret n° 2022-512 du 7 avril 2022 portant ouverture et annulation de crédits à titre d’avance, soit un solde de crédits disponibles sur le Programme 358 au titre de la gestion 2022 de 425 178 021 €.
 
@@ -1453,7 +1416,6 @@ Par ailleurs, l’APE continue de suivre spécifiquement les entreprises relevan
 ##### INDICATEUR 2.2 : Maitrise de l'endettement des entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'Etat mesurée par le poids de la dette (dette nette/capitaux propres)
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1499,7 +1461,6 @@ Précision concernant la construction du sous-indicateur n° 2      :
 Ratio de Plus-values de cession = (prix de revente ou cession des titres – investissement initial) / investissement initial.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Renforcement exceptionnel des participations financières de l'État dans le Objectifs et indicateurs de performance cadre de la crise sanitaire Programme n° 358 51 -->
 
 #### INDICATEUR
 
@@ -1540,7 +1501,6 @@ CONCERNANT AIR FRANCE-KLM
 Le 6 mai 2020, une avance en compte courant d’actionnaire de 3 000 M€ a été consentie par l’État à Air France à travers la holding Air France-KLM puis libérée en deux tranches les 30 novembre et 15 décembre 2020 à hauteur respectivement de 1 000 M€ et 2 000 M€ à partir des disponibilités du CAS PFE. Cette opération a donné lieu à l’abondement préalable du CAS PFE en recette à hauteur de 3 000 M€ correspondant au montant global de l’avance d’actionnaire consentie par l’État. Le montant des intérêts payés au titre de cette avance se sont élevés à 75  M€ entre le 6 mai 2020 et le 20 avril 2021, date de conversion de cette avance en titres super subordonnés à durée indéterminée.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### Exercice 2021 (rappel) :
 
@@ -1571,7 +1531,6 @@ Comme annoncé à l’occasion de la publication des résultats annuels de la so
 Ainsi, le 24 mai 2022, Air France-KLM annonçait le lancement d’une augmentation de capital avec maintien du droit préférentiel de souscription des actionnaires, dont le produit net a été affecté (i) au remboursement partiel des titres super subordonnés (TSS) émis en avril 2021 et détenus par l’État français pour un montant d’environ 1,6 Md€ et (ii) au renforcement des fonds propres de la société.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Renforcement exceptionnel des participations financières de l'État dans le Objectifs et indicateurs de performance cadre de la crise sanitaire Programme n° 358 53 -->
 
 Conformément à l’arrêté du ministre de l’économie, des finances et de la souveraineté industrielle et numérique du 1 er juin 2022 décidant la souscription par l’État à l’augmentation de capital de la société anonyme Air France-KLM, l’État a souscrit, le 7 juin 2022, à cette augmentation de capital, pour un montant de 645 143 531,76 €, correspondant à 551 404 728 actions nouvelles de 1 € de valeur nominale chacune, au prix unitaire de 1,17 € libérées le 16 juin 2022, dont :
 
@@ -1604,7 +1563,6 @@ A la suite de l’émission d’instruments de quasi-fonds propres sur le march�
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Objectifs et indicateurs de performance PLR 2022 -->
 
 Ainsi, à l’issue de l’ensemble de ces opérations, l’État détient, au 31 décembre 2022, 735  206 304 actions Air France-KLM, 5 950 titres subordonnés NR6 Air France-KLM (soit un solde TSS restant dû à l’État de 595 M€) et 3 987 165 OCEANEs Air France-KLM à échéance 2026.
 
@@ -1645,7 +1603,6 @@ A ce titre, et après instruction par le Comité Interministériel de Restructur
 a) Société St jean Industries : le 29 juillet 2022, l’État a souscrit à l’emprunt obligataire d’un montant de 18 M€ réalisé par la société Saint-Jean Industries SAS par émission de 180 obligations simples prenant la forme de titres subordonnés à durée indéterminée d’une valeur nominale de 0,100 M€ chacune. Le versement est intervenu le jour de la souscription.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Renforcement exceptionnel des participations financières de l'État dans le Objectifs et indicateurs de performance cadre de la crise sanitaire Programme n° 358 55 -->
 
 b) Société Résides Études Investissement : le 6 septembre 2022, l’État a souscrit à l’emprunt obligataire d’un montant de 60 M€ réalisé par la société Résides Études Investissement par émission de 600 obligations simples prenant la forme de titres subordonnés à durée indéterminée d’une valeur nominale de 0,100  M€ chacune. Le versement est intervenu le jour de la souscription.
 
@@ -1699,7 +1656,6 @@ Commentaires techniques
 Sources des données   : éléments financiers prévisionnels transmis par l’entreprise avant et après l’opération
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Objectifs et indicateurs de performance PLR 2022 -->
 
 Modalités de calcul de l’indicateur :
 
@@ -1746,7 +1702,6 @@ La crise liée à la COVID-19 a toutefois eu un impact direct sur les activités
 - Maintenance et arrêts de tranches de centrales nucléaires : EDF ayant adapté l’ensemble de ses activités pour protéger les intervenants de ses centrales nucléaires, le déroulement des opérations prévues lors des arrêts de tranches pour maintenance a été fortement affecté. Le programme de maintenance des centrales nucléaires a ainsi été revu, conduisant à un allongement et à un décalage des chantiers. A titre d’exemple, la production nucléaire en France s’est établie à 335TWh en 2020, en recul de 44 TWh sur un an (-12 %), largement du fait de la crise sanitaire.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Renforcement exceptionnel des participations financières de l'État dans le Objectifs et indicateurs de performance cadre de la crise sanitaire Programme n° 358 57 -->
 
 Ces difficultés opérationnelles ont négativement impacté la performance financière d’EDF, avec un effet cumulé de -1,5 Md€ sur l’EBITDA du Groupe sur la seule année 2020. Cet impact sur l’EBITDA apparaît principalement en lien avec le nucléaire en France (-0,7 Md€).
 
@@ -1777,7 +1732,6 @@ Les ressources nécessaires ont été consommées sur les disponibilités du CAS
 Le Groupe SNCF s’est engagé, à l’issue de l’augmentation de capital de doter le fonds de concours rattaché au programme 203 « Infrastructure et services de transports » à hauteur de 4 050 M€ afin de financer des dépenses du gestionnaire d’infrastructure SNCF Réseau pour les prochaines années à partir de 2021. L’augmentation de capital répond au rétablissement de l’investissement de régénération du réseau ferroviaire, à la sécurisation et au verdissement des activités du gestionnaire d’infrastructure ainsi qu’au financement de la rénovation de 14 lignes de desserte fine du territoire réintégrées dans le réseau structurant de SNCF Réseau.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### Exercice 2021 (rappel)
 
@@ -1822,7 +1776,6 @@ Le rapport financier 2022 comprend également une déclaration de performance ex
 1 761 M€ ont été reversés par l’État à SNCF Réseau via le Fonds de concours.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Renforcement exceptionnel des participations financières de l'État dans le Objectifs et indicateurs de performance cadre de la crise sanitaire Programme n° 358 59 -->
 
 SOCIÉTÉ AIR FRANCE-KLM
 
@@ -1865,7 +1818,6 @@ En 2022, Air-France-KLM a fait certifier ses engagements de baisse de GES par l�
 Suite à la souscription par l’État à l’augmentation de capital d’Air France-KLM, pour un montant de 645  143 531,76 €, 638,10 M€ ont été libérés par conversion en titre de capital de la société de 6 381 titres super subordonnés à durée indéterminée NR4 de 100 000,00 € de valeur nominale chacun émis par la société et souscrit par l’État le 20 avril 2021, 6 975,39 M€ ont été libérés par conversion en titre de capital de la société des intérêts courus jusqu’au 16 juin 2022 (exclu) sur les 6 381 titres super subordonnés à durée indéterminée NR4 convertis, et 68 141,61 € ont été
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### libérés par versement d’espèces via le Programme 731 du CAS PFE après abondement préalable en recettes à due concurrence à partir du Programme 358.
 
@@ -1900,7 +1852,6 @@ En 2022, le fonds Ace Aéro Partenaires a pu finaliser neuf investissements dans
 Il s’agit d’un fonds professionnel spécialisé d’une durée de 15 ans géré par Bpifrance Investissement, ayant pour objet principal d’apporter un soutien en fonds propres aux sous-traitants de la filière automobile ayant subi l’impact de la crise. Il a également vocation à intervenir dans des projets de croissance, d’innovation, de diversification, de consolidation et également dans des fonds de retournement. L’objectif est ainsi d’aider les sous-traitants français à faire face à la crise, et de soutenir l’émergence de futurs leaders à l’échelle européenne ou internationale sur les technologies clés de l’automobile du futur. Afin d’accroître les capacités d’intervention du Fonds, l’État a souhaité y souscrire aux côtés d’autres investisseurs comme Bpifrance et des constructeurs automobiles (PSA et Renault).
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Renforcement exceptionnel des participations financières de l'État dans le Objectifs et indicateurs de performance cadre de la crise sanitaire Programme n° 358 61 -->
 
 A l’issue d’un premier closing de 330 M€ dans lequel l’État et Bpifrance Participations se sont engagés à hauteur de 180 M€ (respectivement 105 M€ et 75 M€), une seconde tranche de 95 M€ (45 M€ pour l’État et 50 M€ pour Bpifrance Participations) pourra par la suite être activée.
 
@@ -1933,7 +1884,6 @@ Aucun versement n’est intervenu en 2022. Néanmoins, depuis sa création en 20
 - Siléane pour près de 3 M€ (10 % du capital).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### INDICATEUR 2.2
 
@@ -1968,7 +1918,6 @@ En 2022, l’État a versé à SNCF Réseau une subvention de régénération de
 Le ratio Dettes nettes / Capitaux propres de SNCF à fin 2022 est de 0,89 (pour un montant de dettes nettes de 24,4 Md€, et un montant de capitaux propres de 27.5 Md€). Si cette opération n’avait pas eu lieu, le Ratio aurait été de 0.95 (pour un montant de dettes nettes de 26.2 Md€, et un montant de capitaux propres de 27,5 Md€.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Renforcement exceptionnel des participations financières de l'État dans le Objectifs et indicateurs de performance cadre de la crise sanitaire Programme n° 358 63 -->
 
 L’année 2022 a été principalement marquée par la reprise de 10 Md€ de dette par l’État au 1er janvier conformément aux engagements pris lors de la réforme du nouveau pacte ferroviaire (reprise de dette par l’État de 35 Md€ au total).
 
@@ -1985,7 +1934,6 @@ Aucune modification n’est intervenue sur l’exercice 2021.
 En 2022, 882 340 OCEANEs VERTES ont été converties en actions nouvelles, donnant lieu à la création de 1 137 336 actions. Ces conversions ont conduit à une réduction de l’endettement net du Groupe d’environ 10 M€.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -2020,7 +1968,6 @@ En 2022, 882 340 OCEANEs VERTES ont été converties en actions nouvelles, donn
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Renforcement exceptionnel des participations financières de l'État dans le Présentation des crédits et des dépenses fiscales cadre de la crise sanitaire Programme n° 358 65 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2061,7 +2008,6 @@ En 2022, 882 340 OCEANEs VERTES ont été converties en actions nouvelles, donn
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2101,7 +2047,6 @@ En 2022, 882 340 OCEANEs VERTES ont été converties en actions nouvelles, donn
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Renforcement exceptionnel des participations financières de l'État dans le Justification au premier euro cadre de la crise sanitaire Programme n° 358 67 -->
 
 ## Justification au premier euro
 
@@ -2134,7 +2079,6 @@ En 2022, 882 340 OCEANEs VERTES ont été converties en actions nouvelles, donn
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p068-t164 pages=68 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2168,7 +2112,6 @@ En 2022, 882 340 OCEANEs VERTES ont été converties en actions nouvelles, donn
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Renforcement exceptionnel des participations financières de l'État dans le Justification au premier euro cadre de la crise sanitaire Programme n° 358 69 -->
 
 ### Justification par action
 
@@ -2222,7 +2165,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Justification au premier euro PLR 2022 -->
 
 En effet, comme indiqué en introduction du rapport annuel de performances, l’arrêté portant report croisé entre le Programme 358 et le Programme 367 en date du 25 mars 2022 a permis l’annulation de crédits sur le Programme 358 à hauteur de 1 046 M€ pour report à due concurrence sur le Programme 367 (à noter, dans ce même arrêté du 25 mars 2022, le report sur le P358 de 2 349 M€ en AE et en CP). Dans un contexte marqué par l’absence de recettes de cessions, les crédits supplémentaires du Programme 367 ont permis d’abonder le CAS PFE en recettes suffisantes, afin de sécuriser le financement de l’ensemble des opérations en capital à venir, dans un premier temps jusqu’en septembre 2022, et de maintenir ainsi jusqu’à cette date un solde comptable positif à hauteur de 1 350 M€ au titre des opérations hors Covid.
 
@@ -2247,7 +2189,6 @@ d) 516,82 M€ ont été versés le 22 avril 2021 à l’occasion de la souscri
 e) 68 141,61 € correspondant à la part de l’augmentation de capital de la société anonyme Air France-KLM souscrite en numéraire par l’État le 20 avril 2021 (l’État ayant souscrit à ladite augmentation de capital pour un montant global de 645,14 M€) ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Renforcement exceptionnel des participations financières de l'État dans le Justification au premier euro cadre de la crise sanitaire Programme n° 358 71 -->
 
 f) 150 M€ ont été versés lors de la souscription le 30 juillet 2020 par la société Bpifrance Investissement, au nom et pour le compte de l’État, au Fonds Ace Aéro Partenaires, correspondant à 67  500 parts S1 du Compartiment Support du Fonds et 82 500 parts S2 du Compartiment Plateforme du Fonds. Depuis, dix libérations sont intervenues depuis 2020 pour un montant global de 115,13 M€ (42,53 M€ au titre du Compartiment Support et 72,60 M€ au titre du Compartiment Plateforme). Le solde disponible sur le CAS PFE à la suite de ce versement s’élève à 71,17 M€ au 31 décembre 2022.
 
@@ -2286,7 +2227,6 @@ j) 78 M€ ont été versés, au titre du Fonds de transition :
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 Justification au premier euro PLR 2022 -->
 
 Le solde comptable typé COVID du CAS PFE fait apparaître un solde de recettes non consommées de 234,675  M€ au 31 décembre 2022 après leur transfert du programme 358 vers le CAS PFE, correspondant au montant de recettes réservées dès 2023 au financement des appels de fonds à venir au titre des fonds suivants :
 
@@ -2307,7 +2247,6 @@ Le solde comptable réservé au financement des opérations initiées en tant qu
 # des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2334,7 +2273,6 @@ Pour compenser le coût de ce dispositif, le programme 360 a été créé par la
 Des indicateurs de performance ont été instaurés afin de suivre l’accès des employeurs au dispositif et le soutien de l’activité dans les autres secteurs affectés.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Bilan stratégique Programme n° 360 75 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2353,7 +2291,6 @@ Des indicateurs de performance ont été instaurés afin de suivre l’accès de
 ##### INDICATEUR 2.4 : Niveau moyen de l'aide au paiement de cotisations et contributions sociales
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2388,7 +2325,6 @@ Le montant total d’aide au paiement déclaré en 2020, 2021 et 2022 par les em
 Sur l’ensemble des années 2020 à 2022 (données arrêtées à fin février 2023), le montant total de l’aide au paiement est de 4 467 M€. Ce montant représente 13,90 % des cotisations dues entre 2020 et 2022 par les entreprises concernées (32 132 M€). Sur l’année 2020 exclusivement, le montant total de l’aide au paiement est de 2 541 M€ et ce montant représente 20,12 % des cotisations dues en 2020 (12 630 M€). Il était ensuite de 4 347 M€ sur 2020 et 2021, ce qui représente 17,28 % des cotisations dues en 2020 et 2021 (25 154 M€). Cet écart peut s’expliquer par l’utilisation différenciée du dispositif selon les secteurs « S1 », « S1 bis » et « S2 » et l’évolution des restrictions sanitaires au cours de la crise.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Objectifs et indicateurs de performance Programme n° 360 77 -->
 
 Par ailleurs, les ratios sur 2020 et 2021 ont évolué depuis la publication du rapport annuel de performance 2021 annexé au projet de loi de règlement du budget et d’approbation des comptes de l’année 2021. En effet, les entreprises et travailleurs indépendants ont pu continuer à déposer des demandes d’exonérations et d’aide au paiement au titre d’une période sur 2021 au cours de l’année 2022, les employeurs disposant d’un délai de trois ans afin d’effectuer ou de rectifier la déclaration.
 
@@ -2435,7 +2371,6 @@ Mode de calcul  : Rapport entre le montant total de l’exonération Covid déc
 En l’absence de données sur l’ensemble des années 2020 à 2022, l’indicateur ne prend pas en compte les déclarations des employeurs affiliés à la MSA.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -2484,7 +2419,6 @@ En l’absence de données sur l’ensemble des années 2020 à 2022, l’indica
 Pour bénéficier du dispositif d’exonération, l’activité principale des employeurs et des travailleurs indépendants (TI) doit relever de l’un des secteurs d’activité éligibles. Le critère d’activité est apprécié au niveau de l’entreprise. Ainsi, si une entreprise relève de l’un des secteurs éligibles, l’ensemble des établissements bénéficie du dispositif, y compris ceux dont l’activité principale ne correspond pas à une activité éligible. Par dérogation, si l’activité principale de l’entreprise ne relève pas des secteurs éligibles aux dispositifs d’exonération, ces dispositifs peuvent néanmoins être appliqués au titre des salariés d’un établissement dont l’activité principale est éligible.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Objectifs et indicateurs de performance Programme n° 360 79 -->
 
 499 789 entreprises ont déclaré l’exonération et/ou l’aide au paiement entre 2020 et 2022. Le nombre d’entreprises ayant déclaré représentait 4,95 % du nombre total d’établissements tous secteurs confondus en 2022, contre 16 % en 2021, l’objectif étant de cibler les secteurs les plus touchés par la crise sanitaire et les TPE/PME qui sont les plus susceptibles de rencontrer des difficultés à faire face à leurs échéances sociales en période de crise. Ce ratio d’établissements bénéficiaires atteste d’une bonne appropriation des dispositifs par les employeurs concernés.
 
@@ -2507,7 +2441,6 @@ En outre, pour les employeurs affiliés à la MSA, le montant moyen d’exonéra
 Les employeurs étant éligibles à la fois au dispositif d’exonération et au dispositif d’aide au paiement, le nombre d’employeurs bénéficiaires est en principe le même, à l’exception des périodes d’emploi situées entre mai et juillet 2021 où seul le dispositif d’aide au paiement de 15 % s’applique pour les secteurs S1 et S1 bis et des périodes d’emploi situées entre décembre 2021 et février 2022 où les entreprises subissant une perte de chiffre d’affaires supérieure ou égale à 30 % mais inférieure à 65 % ne bénéficiaient que de l’aide au paiement de 20 % (15 % en février 2022). L’analyse pour l’indicateur 2.1 correspond ainsi également à l’indicateur 2.3.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### Indicateur 2.4 « Niveau moyen de l’aide au paiement de cotisations et contributions sociales »
 
@@ -2516,7 +2449,6 @@ Le niveau moyen de l’aide au paiement pour les employeurs sur l’ensemble des
 En outre, pour les employeurs affiliés à la MSA, le montant moyen d’aide au paiement en 2022 était de 1 726 € par établissement (9,35 M€ d’exonération pour 5 416 établissements).
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Compensation à la sécurité sociale des allègements de prélèvements pour Présentation des crédits et des dépenses fiscales les entreprises les plus touchées par la crise sanitaire Programme n° 360 81 -->
 
 ## Présentation des crédits
 
@@ -2551,7 +2483,6 @@ En outre, pour les employeurs affiliés à la MSA, le montant moyen d’aide au 
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2592,7 +2523,6 @@ En outre, pour les employeurs affiliés à la MSA, le montant moyen d’aide au 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Compensation à la sécurité sociale des allègements de prélèvements pour Présentation des crédits et des dépenses fiscales les entreprises les plus touchées par la crise sanitaire Programme n° 360 83 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2632,7 +2562,6 @@ En outre, pour les employeurs affiliés à la MSA, le montant moyen d’aide au 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -2669,7 +2598,6 @@ En outre, pour les employeurs affiliés à la MSA, le montant moyen d’aide au 
 Le programme 360, au titre duquel aucun crédit n’avait initialement ouvert en LFI, a fait l’objet d’ouvertures à hauteur de 1,25 Md€ en LFR2. Ces ouvertures visaient, d’une part, à couvrir le financement des mesures relatives aux travailleurs indépendants et artistes-auteurs (dont les déclarations devaient être transmises au deuxième trimestre2022), les 0,5 Md€ obtenus en report (et ouverts à cet effet en LFR2 2021) ayant été annulés par le décret d’avance du 7 avril. Elles tiraient, d’autre part, les conséquences de l’actualisation des prévisions ainsi que de l’application des nouvelles mesures liées à la quatrième vague de la crise sanitaire. Les compensations versées depuis l’ouverture du programme en LFR3 2020 atteindrait au total 9,15 Md€. Le montant total des déclarations constatées à la fin de l’année 2022 était quant à lui proche de 9,0 Md€, ce total étant encore susceptible d’évoluer en 2023 fait de l’évolution des déclarations après la clôture de la période de référence.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Justification au premier euro Programme n° 360 85 -->
 
 <!-- tableau id=p085-t164 pages=85 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2702,7 +2630,6 @@ Le programme 360, au titre duquel aucun crédit n’avait initialement ouvert en
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -2736,7 +2663,6 @@ Les modalités de compensation sont distinctes entre l’exonération et la réd
 La compensation s’effectue selon les mêmes modalités que celles applicables aux exonérations ciblées de cotisations et contributions sociales, à savoir, sur le fondement d’une convention. Son champ inclut l’ensemble des parties prenantes : ACOSS, Caisse centrale de la mutualité sociale agricole (CCMSA), Établissement national des invalides de la marine (ENIM), Unédic, Caisse d’amortissement de la dette sociale (CADES), Fonds national d’aide au logement (FNAL) et Caisse nationale de solidarité pour l’autonomie (CNSA). Les reversements à chacun des attributaires sont centralisés et opérés par l’ACOSS.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Justification au premier euro Programme n° 360 87 -->
 
 ##### 2. Versement des crédits dédiés à la compensation du dispositif exceptionnel d’aide au paiement
 
@@ -2773,7 +2699,6 @@ De même, s’agissant des travailleurs indépendants et des artistes-auteurs, l
 # PROGRAMME 366 : Matériels sanitaires pour faire face à la crise de la Covid-19
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Matériels sanitaires pour faire face à la crise de la covid-19 Programme n° 366 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2790,7 +2715,6 @@ L’achat des masques sanitaires grand public est réalisé par la direction des
 La cible fixée pour le stock stratégique (120 millions de masques) est respectée.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Matériels sanitaires pour faire face à la crise de la covid-19 Présentation des crédits et des dépenses fiscales Programme n° 366 91 -->
 
 ## Présentation des crédits
 
@@ -2829,7 +2753,6 @@ La cible fixée pour le stock stratégique (120 millions de masques) est respect
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Matériels sanitaires pour faire face à la crise de la covid-19 Programme n° 366 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2874,7 +2797,6 @@ La cible fixée pour le stock stratégique (120 millions de masques) est respect
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Matériels sanitaires pour faire face à la crise de la covid-19 Présentation des crédits et des dépenses fiscales Programme n° 366 93 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2914,7 +2836,6 @@ La cible fixée pour le stock stratégique (120 millions de masques) est respect
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Matériels sanitaires pour faire face à la crise de la covid-19 Programme n° 366 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -2959,7 +2880,6 @@ Le programme 366 a été affecté par les mouvements suivants :
 - une annulation de 315,5 M€ en AE et en CP en loi de finances rectificative du 1er décembre 2022 a annulé.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Matériels sanitaires pour faire face à la crise de la covid-19 Justification au premier euro Programme n° 366 95 -->
 
 <!-- tableau id=p095-t164 pages=95 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2994,7 +2914,6 @@ Le programme 366 a été affecté par les mouvements suivants :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Matériels sanitaires pour faire face à la crise de la covid-19 Programme n° 366 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -3030,7 +2949,6 @@ L’écart entre la prévision et la consommation est de 14 %. Après prise en 
 - l’impossibilité de passer les dernières tranches de commandes de masques auprès des entreprises du secteur l’économie sociale et solidaire du fait de la saturation de leurs capacités de production.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Matériels sanitaires pour faire face à la crise de la covid-19 Justification au premier euro Programme n° 366 97 -->
 
 <!-- tableau id=p097-t161 pages=97 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Autres matériels

@@ -68,7 +68,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - III - DES FRAIS DE GESTION POUVANT ENCORE ÊTRE RÉDUITS — p. 49
@@ -109,7 +108,6 @@ Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes,
 La Cour des comptes a été saisie par le président de la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, par lettre du 7 juin 2021, en application du 2° de l’article 58 de la loi organique n° 2001 - 692 du 1er août 2001 relative aux lois de finances, d’une demande d’enquête portant sur le chèque énergie. Cette demande a été acceptée par le Premier président le 28 juin 2021. Ce dernier, par une lettre datée du 20 juillet 2021, a précisé les modalités d’organisation des travaux demandés à la Cour. Par un second courrier, daté du 23 décembre 2021, le délai de transmission de la communication a été porté à février 2022 (cf. annexe n° 1).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Des questionnaires ont été envoyés à la direction générale de l’énergie et du climat (DGEC) et
 
@@ -136,7 +134,6 @@ Les personnes chauffées au gaz naturel pouvaient cumuler le tarif préférentie
 Par ailleurs, les tarifs sociaux reposaient sur l’éligibilité à certaines aides (couverture maladie universelle complémentaire et aide pour une complémentaire santé). Or, ces aides se caractérisaient par un taux de non-recours important, limitant par ricochet le recours aux tarifs sociaux. Pour pallier cet inconvénient a été ajouté un critère fiscal, qui a cependant eu pour effet de faire accéder aux tarifs sociaux des ménages disposant de revenus relativement élevés.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Le chèque énergie s’appuie quant à lui sur un critère unique, fondé sur le revenu des ménages, ce qui concentre ses bénéficiaires sur les deux premiers déciles de revenus. Son taux d’usage1 atteint environ 80 %.
 
@@ -181,7 +178,6 @@ La décision du Gouvernement, en septembre 2021, d’attribuer à tous ses bén�
 Enfin, le fait que le chèque puisse financer de façon indiscriminée tout type d’énergie va à l’encontre des objectifs climatiques de la France puisqu’il aboutit à subventionner pareillement l’usage d’énergies carbonées et décarbonées.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### La clarification des objectifs pourrait guider la refondation de ce dispositif
 
@@ -226,7 +222,6 @@ Les dispositifs de lutte contre la précarité énergétique sont nombreux et va
 [^2]: 2 Loi n° 2010-788 du 12 juillet 2010 portant engagement national pour l’environnement (article 11). 3 ONPE, Contexte et dispositifs de lutte contre la précarité énergétique en Europe, novembre 2021.
 
 <!-- p. 14 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Royaume-Uni :
 
@@ -279,7 +274,6 @@ En 2007, les principaux candidats à l’élection présidentielle ont signé le
 [^4]: 4 Par exemple : Pass Culture, chèque d’accompagnement psychologique, Pass’sport, proposition de chèque « bien manger », réflexions sur un « chèque alimentation durable », « Coup de pouce vélo », chèque eau, « chèque conversion » dans le domaine de l’énergie, etc. Par ailleurs, divers économistes ont proposé de recourir aux chèques, en tant que bons d’achat en faveur des ménages modestes, pour faire face à la crise sanitaire. 5 Ministère de l’écologie, de l’énergie , du développement durable et de la mer et ministère de l’économie, de l’industrie et de l’emploi, Rapport de la conférence des experts et de la table ronde sur la contribution Climat et Énergie, présidées par Michel Rocard, 28 juillet 2009.
 
 <!-- p. 16 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 À la suite de ces travaux, la loi de finances pour 2010 a prévu un dispositif de taxe carbone et de chèque vert7. Mais ce dernier a été annulé par le Conseil constitutionnel8. Le Gouvernement a ensuite renoncé à ce projet.
 
@@ -316,7 +310,6 @@ Le TPN était financé directement par les consommateurs d’électricité, par 
 [^13]: 13 Article 6 de la loi n° 2013-312 du 15 avril 2013 visant à préparer la transition vers un système énergétique sobre et portant diverses dispositions sur la tarification de l'eau et sur les éoliennes. 14 Elle faisait partie du titre I qui a été intégralement annulé (portant sur les bonus-malus sur les consommations domestiques d’énergie) par la décision n° 2013-666 du 11 avril 2013 du Conseil constitutionnel. 15 En tout, cinq déclinaisons ont été mises en place, pour prendre en compte la situation de foyers ne possédant pas d’un contrat d’énergie individuel mais dont la fourniture d’énergie était « collective » et facturée non pas au travers d’un contrat d’énergie mais d’une ventilation des charges : TPN et TSS individuels, TSS collectifs, TPN et TSS résidences sociales. 16 Remplacée en 2019 par la complémentaire santé solidaire.
 
 <!-- p. 18 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le premier audit, réalisé par l’Ademe en 201317, a proposé des mesures immédiates pour maximiser le nombre de bénéficiaires, améliorer la gestion opérationnelle et revaloriser les montants d’aides. Ce n’est qu’en complément de ces mesures qu’il recommandait la création d’un chèque énergie, sans proposer qu’il remplace les tarifs sociaux. Ces orientations étaient présentées comme « en phase avec la création d’un véritable bouclier énergétique, tel que préconisé par les recommandations du Conseil national du débat national sur la transition énergétique » (cf. annexe 6).
 
@@ -361,7 +354,6 @@ Il ressort de ces différentes prises de position que l’objectif principal du 
 [^19]: 19 Partie législative du code de l’énergie, Livre I, titre II, chapitre IV. 20 Commission spéciale chargée d’examiner le projet de loi relatif à la transition énergétique pour la croissance verte, audition de Mme Ségolène Royal, ministre de l’écologie, du développement durable et de l’énergie, 9 septembre 2014. 21 Sénat, séance publique du 10 février 2015. 22 Assemblée nationale, séance publique du 9 juillet 2015. 23 Discours du 1er octobre 2014 à l’Assemblée nationale, à l’ouverture du débat sur le projet de LTECV. 24 M. Denis Baupin, rapporteur du titre VIII du projet de LTCEV à l’Assemblée nationale, séance du 1er octobre 2014. 25 M. Philippe Bies (groupe Socialiste, écologiste et républicain), Assemblée nationale, séance du 19 mai 2015. 26 M. Bruno Léchevin, commission spéciale de l’Assemblée nationale, audition du 11 septembre 2014. 27 M. Jean Gaubert, table ronde, Assemblée nationale, 10 septembre 2014.
 
 <!-- p. 20 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### D - Une étude d’impact sommaire peu prise en compte
 
@@ -416,7 +408,6 @@ La LTECV en fixe les principales caractéristiques :
 [^29]: 29 EU Energy Poverty Observatory, Member State Reports on Energy Poverty 2019, May 2020. Institut d’aménagement et d’urbanisme (IAU) Île-de-France, La Précarité énergétique en Europe : des approches et des dispositifs variés, 2019. 30 Comme par exemple le titre restaurant, le chèque emploi service universel (CESU) le chèque vacances. Comme le rappelle l’exposé des motifs, il n'existe pas de régime général des titres spéciaux de paiement. Chacun d’eux est régi par des dispositions législatives ou réglementaires propres. 31 Le mode de financement prévu par la LTECV a été simplifié par la loi la loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015.
 
 <!-- p. 22 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Des détails sur le dispositif et le « parcours utilisateur » figurent en annexes 2 et 3.
 
@@ -474,7 +465,6 @@ Enfin, à partir de 2021, l’usage du chèque énergie a été étendu aux bén
 [^36]: 36 La structure « résidence sociale » est un sous-ensemble des logements foyers, spécifiquement destinée aux personnes ou familles éprouvant des difficultés particulières à se loger (articles L. 633-1 et L. 301-1 du code de la construction et de l’habitation). 37 Décret n° 2018-1216 du 24 décembre 2018 modifiant les modalités de mise en œuvre du chèque énergie, et arrêté du 26 décembre 2018 modifiant le plafond et la valeur faciale du chèque énergie. Un cahier des charges spécifiques a été introduit dans la convention DGEC/ASP de 2015 par l’avenant n° 6 du 21 mars 2018. 38 Sur la base d’un montant unitaire égal à 144 € par logement et par an pour 2018, et de 192 € par logement et par an à partir de 2019. 39 Amendements n° CS2319 et CS479, commission spéciale chargée d’examiner le projet de LTCEV. 40 Article 124-4 du code de l’énergie 41 Décret n° 2018-1216 du 24 décembre 2018 modifiant les modalités de mise en œuvre du chèque énergie, et arrêté du 26 décembre 2018 modifiant le plafond et la valeur faciale du chèque énergie. 42 Article 64 de la loi n°2020-1525 du 7 décembre 2020 d'accélération et de simplification de l'action publique.
 
 <!-- p. 24 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### B - Des droits connexes et des protections spécifiques
 
@@ -544,7 +534,6 @@ En 2019, le nombre de bénéficiaires a augmenté de plus deux millions, pour at
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Carte n° 1 : part des ménages ayant reçu un chèque énergie en 2019, parmi l’ensemble des ménages
 
@@ -599,7 +588,6 @@ Les raisons de l’augmentation du nombre de bénéficiaires en 202147 restent �
 [^47]: 47 Également constatée par la Cnaf sur des prestations familiales.
 
 <!-- p. 28 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Cette évolution ponctuelle – et dont les causes doivent encore être confirmées – ne doit pas occulter le fait que l’absence de revalorisation des tranches de revenus les plus faibles, si elle perdure, va se traduire par une diminution du nombre de ménages relevant des premières tranches du barème et recevant à ce titre des chèques d’un montant moyen plus élevé.
 
@@ -640,7 +628,6 @@ Enfin, le nouveau critère du chèque ciblait à l’origine plus efficacement l
 [^49]: 49 Estimations de la Dress citées dans le rapport CGEDD-IGF-Igas de 2014 sur les tarifs sociaux. 50 Revenu fiscal de référence par part inférieur à 2 175 € par an (loi n° 2013-312 du 15 avril 2013). 51 Avec un plafond d’éligibilité à 7 352 € / UC, utilisé pour ces simulations.
 
 <!-- p. 30 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### C - Un dispositif de versement plus simple pour l’administration
 
@@ -683,7 +670,6 @@ Il apparaît donc indispensable de mieux estimer de nombre de bénéficiaires po
 [^52]: 52 Notamment, parmi les 70 % de ménages aux revenus les plus faibles, qui ont reçu : + 57 € pour une personne seule dans un studio avec chauffage électrique, + 81 € pour un couple sans enfant dans un appartement chauffé à l’électricité, + 96 € pour un couple avec deux enfants dans une maison individuelle chauffée au fioul, GPL ou bois. 53 Dont 121 000 logements sous tarif de première nécessité (TPN) et 110 000 sous tarif spécial de solidarité (TSS) – sachant que les bénéficiaires du TSS bénéficiaient aussi du TPN. Source : délibération de la CRE du 12 juillet 2018 relative à l’évaluation des charges de service public.
 
 <!-- p. 32 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 #### B - Une activation des droits associés plus contraignante pour les bénéficiaires
 
@@ -726,7 +712,6 @@ L’accumulation de modalités d’utilisation et d’explications sur les droit
 [^55]: 55 La région Hauts-de-France présente des taux significativement plus élevés de cinq points environ. La Corse, les DOM et l’Île-de-France présentaient au contraire, au moment de la généralisation, des taux d’utilisation plus faibles (-5 et -8 points respectivement en 2018 par rapport à la moyenne nationale). L’écart s’est amoindri mais ces régions restent en deçà de la moyenne nationale. 56 La mise en place de la pré-affectation nécessite toujours une démarche de la part du bénéficiaire (« opt-in »). Un système alternatif de « pré-cochage » par défaut (« opt-out ») a été écarté, notamment à la demande du médiateur de l’énergie et des associations de consommateurs. Le nombre de pré-affectations était de 432 354 pour la campagne 2019 ; il est passé à 774 549 pour la campagne 2020 et à 1 200 545 pour la campagne 2021, soit 20 % des bénéficiaires. Jusqu’à cette année, la pré-affectation nécessitait une démarche sur internet ; depuis la campagne 2021, le bénéficiaire a désormais aussi la possibilité de cocher une case « pré-affectation » sur le chèque papier. 57 Cette particularité n’était d’ailleurs pas prévue dans le projet de LTCEV, elle a été ajoutée par amendements parlementaires (amendements n°CS2314 et CS473, Commission spéciale chargée d’examiner le projet de loi).
 
 <!-- p. 34 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Parmi les pistes envisageables pour améliorer la connaissance et la compréhension du chèque énergie par les publics concernés, peut être citée la suggestion transmise à la Cour par la direction générale de la cohésion sociale (DGCS), consistant à mettre à profit les dispositifs existant pour lutter contre le non-recours au minima sociaux distribués par la Caisse nationale d’allocations familiales (Cnaf) et la Caisse centrale de la mutualité sociale agricole (CCMSA). Les « Rendez-vous des droits » (Cnaf) et les « Rendez-vous Prestations » (CCMSA) permettent aux allocataires de bénéficier d’une information complète sur les aides sociales existantes, y compris des droits gérés par d’autres organismes, ainsi que d’un examen individuel de leur situation. Comme le propose la DGCS, il pourrait donc être utile que ces rendez-vous soient l’occasion de rappeler l’existence et le fonctionnement du chèque énergie, afin de réduire le taux de non-recours au dispositif.
 
@@ -753,7 +738,6 @@ Il conviendrait donc de supprimer cette option qui se révèle très peu utilis�
 [^58]: 58 Cour des comptes, Le programme « Habiter Mieux » de l’Agence nationale de l’habitat (ANAH), février 2018 . Le Déploiement par l’ANAH du dispositif « MaPrimRenov’ » : premiers enseignements, septembre 2021.
 
 <!-- p. 36 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -794,7 +778,6 @@ La politique du chèque énergie est portée au sein de la DGEC par une équipe 
 L’ASP assure la gestion opérationnelle du dispositif, directement ou par l’intermédiaire de ses prestataires. En application de l’article R. 124-6 du code de l’énergie, elle est responsable de missions très diverses : certaines à caractère logistique portant sur la fabrication et l’emploi des chèques, d’autres d’ordre financier pour assurer le remboursement aux structures ayant accepté le titre de paiement, les dernières de communication et d’assistance en direction des publics bénéficiaires de l’aide.
 
 <!-- p. 38 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ### I - Le rôle central de l’ASP dans la gestion opérationnelle du dispositif
 
@@ -839,7 +822,6 @@ Pour les opérations liées à la fabrication et à l’envoi des chèques, mais
 [^61]: 61 Le rapport de l’IGF précisait qu’elle gérait alors un dispositif de chèque formation au bénéfice de la région Limousin.
 
 <!-- p. 40 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Celui-ci a été choisi sur la base d’un marché public notifié en décembre 2015 pour une durée initiale de trois ans avec possibilité de prolongation jusqu’à cinq ans au maximum. Le prestataire retenu, Worldline, prend en charge directement les prestations informatiques et sous-traite les prestations de fabrication et d’envoi des chèques ainsi que l’assistance utilisateurs. Un nouveau marché a été notifié en décembre 2020, avec le même prestataire.
 
@@ -884,7 +866,6 @@ La convention du 10 février 2015 entre la DGEC et l’ASP a fait l’objet de h
 Si l’adaptation du cadre contractuel était rendue nécessaire par ces nombreuses évolutions, l’empilement des avenants a cependant rendu difficile le suivi de la gestion du chèque. La plupart d’entre eux s’accompagne en effet d’une actualisation des bordereaux de prix unitaires (BPU) et d’une révision des budgets prévisionnels, notamment en début de période. Ainsi, les conditions financières de l’année 2016 ont fait l’objet de deux adaptations (avenants 2 et 3). Celles de l’année 2017 ont fait l’objet de trois avenants (avenants 2, 4, et 5).
 
 <!-- p. 42 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Une nouvelle convention a finalement été signée le 2 juillet 2020 afin de remettre à plat le cadre contractuel entre la DGEC et l’ASP. Elle affirme dans son préambule le double objectif de réussite du dispositif et de maîtrise de la dépense publique.
 
@@ -927,7 +908,6 @@ Les crédits d’intervention correspondent au nombre de chèques émis et à le
 Le tableau ci-dessous montre un décalage important entre les montants inscrits en LFI et les crédits effectivement dépensés. Ce décalage résulte d’une surestimation du taux d’usage du chèque dans les projets de budget successifs. En effet, les indicateurs retenus dans les projets annuels de performance (PAP) reposent sur des taux d’usage de 90 % et plus entre 2018 et 2020. Or, le taux d’usage a peu progressé sur la période et est resté autour de 80 %. Le décalage entre prévision et exécution est encore plus visible, en relatif, pour les résidences sociales, là encore en raison d’une prévision exagérément optimiste.
 
 <!-- p. 44 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Pour 2021 et 2022, le taux d’usage prévisionnel du chèque énergie reste élevé, à 87,5 %. La DGEC estime pouvoir atteindre ce taux grâce à la montée en puissance de la pré-affectation. S’agissant de la campagne 2021, le taux d’utilisation était de 65,5 % au 4 octobre 2021; il n’est donc pas certain que le taux d’usage atteigne la cible des 87,5 % d’ici la fin de la campagne, en mars 2022. S’agissant des résidences sociales, on note une baisse significative des crédits initiaux qui résulte d’une estimation plus réaliste du nombre de bénéficiaires (70 000 bénéficiaires au lieu de 100 00 en LFI 2021).
 
@@ -979,7 +959,6 @@ Les deux protocoles ont été signés tardivement, le 22 janvier 2020, après de
 Les difficultés constatées en 2017 et 2018 se sont aplanies par la suite. Pour améliorer le suivi des dépenses, l’avenant n° 6 à la convention de gestion signé le 21 mars 2018 impose à l’ASP de transmettre deux fois par an un récapitulatif des frais de gestion avec leur année de rattachement comptable et d’identifier l’évolution de la consommation des fonds. Depuis 2020, l’état mensuel des frais de gestion est transmis chaque début de mois à la DGEC afin de partager régulièrement les données concernant l’évolution des volumes avant l’échéance de la facturation trimestrielle. Le même avenant permet de mieux anticiper et documenter les évolutions budgétaires en prévoyant la transmission à la DGEC, avant le 15 janvier, d’un budget prévisionnel détaillé des frais de gestion pour l’année à venir distinguant notamment les éléments récurrents et les éléments exceptionnels (développements informatiques nouveaux, contrôles exceptionnels, etc.).
 
 <!-- p. 46 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### C - Une forte variabilité des crédits d’intervention, un impact de la crise sanitaire prévu en 2022
 
@@ -1044,7 +1023,6 @@ De par son caractère inédit, la mise en place du dispositif en 2016/2017 a con
 À partir de 2018, les frais de gestion ont continué à augmenter de façon importante, en valeur absolue, sous l’effet de la généralisation et de l’élargissement du dispositif. En revanche, la part relative des frais de gestion par rapport aux crédits d’intervention s’est stabilisée autour de 3 %.
 
 <!-- p. 48 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### B - Une comparaison délicate par rapport aux tarifs sociaux
 
@@ -1096,7 +1074,6 @@ Source : budget prévisionnel 2021 (BPU annexé à l’avenant n° 1 de la conve
 L’assistance utilisateurs (bénéficiaires du chèque et fournisseurs d’énergie) constitue le premier poste de dépenses. Ces dépenses sont essentiellement constituées par les salaires des téléconseillers, l’utilisation du serveur vocal interactif, et les coûts des appels du numéro vert (0,5 M€). Elle a traité 125 000 courriels et plus de 1,6 millions d’appels en 2020, dont l’immense majorité provient des bénéficiaires du chèque. Elle s’est enrichie d’un service vocal interactif en 2018 qui permet de traiter 31 % des appels sans passer par un téléconseiller.
 
 <!-- p. 50 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 L’ASP estime que les dépenses consacrées à ce poste devraient diminuer dans les prochaines années grâce à une stabilisation du dispositif permettant une meilleure appropriation par les bénéficiaires mais aussi avec le développement de la pré-affectation qui favorise l’automatisation de l’utilisation du chèque.
 
@@ -1149,7 +1126,6 @@ b) Des pistes d’économies identifiées récemment
 Selon l’ASP, le nouveau marché des prestations externalisées notifié en décembre 2020 pourrait engendrer des économies d’environ 10 % sur la durée totale du marché, sur la base du volume de commande existant. Par ailleurs, il prévoit la rédaction d’un « plan de progrès » destiné à identifier les sources potentielles d’économies à hauteur de 5 % par an.
 
 <!-- p. 52 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Les économies potentielles du nouveau marché reposent sur différents facteurs : changement du mode de facturation du serveur vocal interactif (forfait au lieu de coût unitaire par appel), baisse des coûts unitaires des fournitures et des impressions. Le nouveau bordereau des prix unitaires (BPU) comprend néanmoins des risques d’augmentation : le coût horaire de communication pour l’assistance utilisateurs a été diminué pour des qualités de service usuelle (qualité de service entre 85 % et 90 % de 8h à 20h) mais le BPU prévoit des surfacturations importantes en cas de qualité de service très élevée.
 
@@ -1192,7 +1168,6 @@ Ces derniers ne font toujours l’objet d’aucune harmonisation au niveau europ
 [^62]: 62 B. Boardman, Fuel poverty: from cold homes to affordable warmth, Bellhaven, London 1991. 63 Grande-Bretagne, France, Irlande, Chypre. 64 European Energy Network (EnR), EnR Position Paper on Energy Poverty in the European Union, January 2919. European Energy Network (EnR) est un réseau de 24 agences nationales de l’énergie européennes. Son membre français est l’Ademe. 65 Guyet Rachel, Précarité énergétique et justice énergétique : un droit à l’énergie est-il pensable ?, L'Europe en Formation, 2015/4 (n° 378).
 
 <!-- p. 56 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Une part de ce phénomène est à relier à la hausse tendancielle des prix de l’électricité à usage domestique depuis une dizaine d’années dans l’UE (cf. graphique suivant).
 
@@ -1227,7 +1202,6 @@ En 2019, selon l’ONPE, 11,9 % des ménages français, soit 3,5 millions de mé
 Source : CGDD, Théma, janvier 2021. Note : le taux d’effort énergétique est exprimé en pourcentage des dépenses énergétiques de logement dans le revenu disponible des ménages.
 
 <!-- p. 58 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Les facteurs expliquant cette évolution sont l’augmentation des revenus des ménages et la poursuite de la baisse de la consommation moyenne d’énergie par logement, en lien avec l’amélioration sensible des performances des logements et des équipements de chauffage. La hausse du prix hors taxes de l’énergie freine toutefois le recul de la précarité énergétique (cf. annexe 7).
 
@@ -1260,7 +1234,6 @@ Le CGDD estime toutefois nécessaire de compléter ces chiffres en utilisant l�
 [^68]: 68 Scandinavie, Europe du nord, Bulgarie, République Tchèque, Croatie. 69 Europe de l’ouest et Europe du sud. 70 Pye Steve, Dobbins Audrey, Baffert Claire et al., Addressing Energy Poverty and Vulnerable Consumers in the Energy Sector Across the EU, L'Europe en Formation, 2015/4 (n° 378). 71 Note du CGDD n° SEVS-SDEE2-21-03-043 du 8 avril 2021 (chiffres actualisés dans la publication THEMA Essentiel du MTE d’octobre 2021). 72 Certains ménages restreignent leur consommation de chauffage pour des raisons budgétaires. Leurs factures sont modérées mais ils ne se chauffent pas assez pour satisfaire leurs besoins élémentaires de confort thermique. Ce phénomène de privation n’est pas identifié avec l’indicateur de l’effort énergétique mais entre dans le champ de la précarité énergétique au sens de l’Observatoire national de la précarité énergétique (ONPE). Il est identifié par l’indicateur de froid ressenti : un ménage est en précarité énergétique au sens de cet indicateur quand il appartient aux 30 % des ménages les plus modestes et qu’il déclare avoir eu froid dans son logement à cause d’une installation de chauffage insuffisante, d’une panne de chauffage, d’une limitation du chauffage en raison de son coût, d’une mauvaise isolation du logement ou encore d’une coupure du fournisseur d’énergie suite à un impayé. Le CGDD utilise les données de la dernière enquête Logement réalisée par l’Insee (2013).
 
 <!-- p. 60 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : ménages bénéficiaires et coût du chèque énergie
 
@@ -1296,7 +1269,6 @@ Source : CGDD
 Le critère d’éligibilité du chèque énergie a le mérite de la simplicité. Mais le fait qu’il ne soit que très indirectement relié à la précarité énergétique oblige à fixer ses paramètres de manière à couvrir une population particulièrement vaste, avec des montants distribués par ménage relativement modestes. Le choix du critère de ressources conduit à envoyer le chèque à des personnes qui ne sont pas en situation de précarité énergétique et, en sens inverse, les seuils retenus de permettent pas de couvrir toutes les personnes en situation de précarité énergétique (cf. supra). Le chèque apparaît donc avant tout comme un dispositif social généraliste, même s’il est ciblé sur les dépenses énergétiques. Maintenir un certain degré de simplicité a impliqué de renoncer à la précision du ciblage.
 
 <!-- p. 62 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 C’était d’ailleurs un risque identifié dès l’audit IGF-CGEDD-Igas de 2014. Ce dernier estimait, à propos du chèque énergie, que « gagnant en visibilité, cette intervention deviendra inévitablement pour l’avenir à la fois sujette à des sollicitations visant à l’augmenter ou à l’étendre, et plus difficile à réformer ». Le rapport insistait sur la nécessité absolue de focaliser l’aide sur la population la plus vulnérable : « il est de première importance de rappeler ici l’un des constats majeurs de cette mission : seule une population réduite, située au bas de l’échelle des revenus, correspondant à peu près à celle du premier décile, est caractérisée simultanément par un comportement de restriction de sa consommation énergétique et par un taux d’effort énergétique hors norme, par rapport au reste de la population, même proche en revenu. C’est cette population spécifique qui semble justifier le chèque énergie ; l’étendre au-delà serait transformer la nature du geste, et entrer dans des logiques de redistribution relevant du soutien au pouvoir d’achat et non d’une aide spécifique à l’énergie domestique, à dimension à la fois sociale et environnementale ».
 
@@ -1337,7 +1309,6 @@ De manière générale, la précarité énergétique est d’autant plus forte q
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Or le barème du chèque énergie prévoit un montant moins élevé pour les ménages de petite taille. Certes, cela n’empêche pas que, au sein d’une même catégorie de revenu, l’impact positif du chèque sur le taux de précarité énergétique des ménages composés d’une seule personne soit plus élevé que pour les ménages de plus grande taille (car le revenu décroît plus vite dans ces ménages par rapport aux ménages de plus grande taille que le montant du chèque). Mais cela soulève malgré tout une question de cohérence dans le barème du chèque énergie.
 
@@ -1366,7 +1337,6 @@ De nombreuses aides contre la précarité énergétique existent au niveau natio
 [^75]: 75 Conseil d’État, Les conditions de ressources dans les politiques sociales : plus de simplicité, plus de cohérence, novembre 2021. 76 Nomadéis, Panorama législatif et réglementaire et dispositifs de lutte contre la précarité énergétique - Rapport Phase 1, ONPE, 2021.
 
 <!-- p. 66 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : principaux dispositifs de lutte contre la précarité énergétique (2010-2020)
 
@@ -1403,7 +1373,6 @@ Le caractère fortement dégressif du chèque énergie par rapport aux revenus n
 [^77]: 77 Énergie, précarité énergétique, Enquête & Observation UNCCAS, 2017.
 
 <!-- p. 68 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Mais prenant en compte cette finalité sociale, un premier scénario pourrait consister à augmenter le niveau de bien-être78 des bénéficiaires en rendant l’allocation totalement libre d’emploi, comme le sont par exemple l’allocation de rentrée scolaire ou la prime de Noël.
 
@@ -1456,7 +1425,6 @@ Il soulignait que couvrir toutes les sources d’énergie pouvait en outre s’i
 Toutefois, les décisions combinées, à la suite du mouvement des « gilets jaunes », d’arrêter la trajectoire d’augmentation de la taxation carbone et de fortement élargir le nombre de bénéficiaires du chèque énergie, ont eu pour conséquences et de supprimer ce signal prix, et d’accentuer le caractère de subventionnement, sans contrepartie, de sources d’énergies domestiques carbonées, de façon non cohérente avec l’objectif de neutralité carbone en 2050.
 
 <!-- p. 70 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Une voie d’évolution serait ainsi de refaire du chèque énergie un instrument – parmi d’autres le cas échéant – de compensation d’une augmentation de la taxation carbone, comme le rapport du Conseil des prélèvements obligatoires de 2019 sur « la fiscalité environnementale au défi du changement climatique » l’avait évoqué, en soulignant tout à la fois l’importance d’une trajectoire carbone en termes d’efficacité contre le changement climatique, et ses conséquences fortes pour certaines catégories de personnes. Son montant pourrait ensuite évoluer au fur et à mesure de l’augmentation de la taxation du carbone, les recettes issues de cette dernière étant alors pour partie utilisées à cette fin.
 
@@ -1499,7 +1467,6 @@ Un recentrage du dispositif sur la base du TEE aurait pour effet de faire rentre
 [^80]: 80 Selon ce critère, un ménage est en précarité énergétique lorsque sa facture annuelle d’énergie du logement est supérieure à 8 % et que ce ménage appartient aux 30 % des ménages les plus modestes (trois premiers déciles de revenu total par UC).
 
 <!-- p. 72 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 En sens inverse, comme la cible actuelle du chèque énergie est plus large que celle des ménages en situation de précarité énergétique, ce sont près de 2 millions de ménages qui sortiraient du dispositif si on appliquait le critère du taux d’effort sur les trois premiers déciles par UC (cf. supra).
 
@@ -1550,7 +1517,6 @@ Ce scénario présenterait les avantages suivants :
 - la diminution du nombre de bénéficiaires se traduirait, à budget constant, par une augmentation du montant moyen de l’aide, permettant d’accentuer les effets de réduction du taux d’effort et de réduire effectivement la précarité énergétique.
 
 <!-- p. 74 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Il présenterait les inconvénients suivants :
 
@@ -1645,7 +1611,6 @@ EHPAD ............ Établissement d’hébergement pour personnes âgées dépen
 EPIC ................. Établissement public industriel et commercial
 
 <!-- p. 78 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 GPL .................. Gaz de propane liquéfié
 
@@ -1704,12 +1669,10 @@ ZNI ................... Zones non interconnectées
 <!-- /sommaire -->
 
 <!-- p. 80 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : saisine de l’Assemblée nationale et réponse de la Cour
 
 <!-- p. 84 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : le chèque énergie dans le code de l’énergie81
 
@@ -1732,7 +1695,6 @@ Le ménage désigne une ou plusieurs personnes physiques qui ont, au 1er janvier
 [^81]: 81 Cf. site de l’Agence nationale pour l’information sur le logement (ANIL).
 
 <!-- p. 85 -->
-<!-- entete-page: ANNEXES 87 -->
 
 Lors d'une demande initiale, le gestionnaire transmet ces éléments avant le 31 décembre de l'année suivant celle au titre de laquelle le bénéfice du chèque énergie est demandé. Les années suivant la première attribution du chèque énergie, si la composition du ménage n'a pas changé, il peut transmettre seulement les avis d'imposition de chaque contribuable occupant le logement. Au vu des justificatifs transmis, l’ASP émet, le cas échéant, un chèque énergie au bénéfice du ménage concerné, sauf si le sous-locataire figure sur le fichier des bénéficiaires du chèque énergie (code de l’énergie : R.124-7).
 
@@ -1743,7 +1705,6 @@ Lorsque la convention d'occupation prend fin, s'il satisfait à la condition de 
 L’ASP peut demander aux ménages et aux gestionnaires des organismes exerçant des activités d'intermédiation locative, après réception de l’ensemble des éléments demandé, tout document de nature à vérifier leur actualité et leur authenticité. Les nouvelles modalités de conservation des informations (code de l’énergie : R.124-7-1) entrent en vigueur le 1er juillet 2021.
 
 <!-- p. 86 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ###### Définition du "revenu fiscal de référence"
 
@@ -1776,7 +1737,6 @@ Les bénéficiaires du chèque énergie ont également des protections "spécifi
 [^82]: 82 Les pertes de recettes et les coûts occasionnés sont compensés dans le cadre des dispositions prévues aux articles L.121-8 (électricité) et L.121-36 (gaz) du code de l’énergie.
 
 <!-- p. 87 -->
-<!-- entete-page: ANNEXES 89 -->
 
 Le bénéfice de ces droits et de ces protections spécifiques est ouvert à compter du 1er avril de l'année au titre de laquelle la personne a bénéficié du chèque énergie et jusqu'au 30 avril de l'année suivante, lorsque celle-ci s'est fait connaître auprès du fournisseur concerné, par le règlement d'une facture avec son chèque énergie ou par la transmission à ce fournisseur d’une attestation (code de l’énergie : R.124-16).
 
@@ -1793,7 +1753,6 @@ La liste envoyée par l'Agence à un fournisseur d'électricité ou de gaz natur
 L'Agence de services et de paiement adresse un courrier ou un courriel aux bénéficiaires du chèque énergie les informant qu'ils disposent d'un délai dont elle fixe la durée et qui ne peut être inférieur à un mois pour s'opposer auprès d'elle à la transmission aux fournisseurs d'électricité et de gaz naturel des données. En l'absence d'opposition, ces données sont transmises aux fournisseurs de gaz naturel et d'électricité. Le bénéficiaire du chèque énergie peut à tout moment demander à son fournisseur l'effacement des données relatives au bénéfice du chèque ou de ses droits associés le concernant, sans avoir à présenter de justification (code de l’énergie : R.124-16, III). L'Agence, d'une part, et les fournisseurs recevant les données, d'autre part, prennent chacun en ce qui les concerne toutes les précautions utiles pour préserver la sécurité et la confidentialité des données, particulièrement à l’occasion de leur transmission. Les fournisseurs ne peuvent conserver les données transmises par l'Agence pendant une durée supérieure à 29 mois à compter de leur transmission ou de leur dernière modification. Dès lors qu'ils ont transmis l'évaluation de ces charges à la Commission de régulation de l'énergie, les fournisseurs archivent ces données en archives intermédiaires.
 
 <!-- p. 88 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ###### Utilisation du chèque énergie
 
@@ -1818,7 +1777,6 @@ En vue d'adhérer au dispositif du chèque énergie et de s'enregistrer comme po
 Lorsqu'il a déjà été bénéficiaire du chèque énergie l'année précédente, un ménage peut demander à l'ASP ou à son fournisseur d'énergie d'affecter directement la valeur du chèque auquel il aura droit les années suivantes au paiement des dépenses relevant de son contrat de fourniture d'électricité ou de gaz (code de l’énergie : R.124-10, I). Dans ce cas, sauf demande expresse de la part du bénéficiaire, l'Agence verse le montant du titre au fournisseur concerné.
 
 <!-- p. 89 -->
-<!-- entete-page: ANNEXES 91 -->
 
 La valeur du chèque est déduite par le fournisseur de la ou des factures du bénéficiaire qui suivent ce versement. Pour les consommateurs mensualisés, le paiement des mensualités s'effectue selon les mêmes modalités (code de l’énergie : R.124-10, II). Les modalités d'échange, entre l'Agence et le fournisseur d'électricité ou de gaz naturel, des informations nécessaires y compris des adresses courriels des bénéficiaires, sont prévues par les conditions d'adhésion au dispositif (code de l’énergie : R.124-8).
 
@@ -1831,7 +1789,6 @@ Lorsque le chèque est adressé à un fournisseur, sa valeur est déduite, par o
 Les personnes morales et organismes ne sont tenus d'accepter un chèque énergie que jusqu'au 31 mars de l'année civile suivant l'année d'émission. Les titres qui ne sont pas présentés au remboursement avant le 31 mai de l'année suivant l'année civile de leur émission sont définitivement périmés (code de l’énergie : L.124-3 et R.124-12). Toutefois, le bénéficiaire d'un chèque énergie qui souhaite affecter la valeur de son titre au financement de dépenses d'amélioration de la qualité environnementale ou de maîtrise de la consommation d'énergie de son logement peut remettre le chèque non utilisé à l’ASP avant le 31 mars de l’année suivante. Dans ce cas, l'Agence échange gratuitement ce titre contre un titre de même valeur valable uniquement pour le financement des dépenses d'amélioration de la qualité environnementale ou de maîtrise de la consommation d'énergie du logement comprises parmi celles ouvrant droit au crédit d’impôt pour la transition énergétique. La durée de validité de ce nouveau titre est augmentée de deux années par rapport à la durée de validité du titre initial remis par le bénéficiaire (code de l’énergie : R.124-13).
 
 <!-- p. 90 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ###### Sanctions (code de l’énergie : R.124-14)
 
@@ -1858,7 +1815,6 @@ o le numéro de téléphone portable des personnes composant le ménage
 bénéficiaire du chèque énergie, lorsqu'il est connu de l'administration fiscale ;
 
 <!-- p. 91 -->
-<!-- entete-page: ANNEXES 93 -->
 
 o le nombre de personnes rattachées au ménage, correspondant à la ou aux
 
@@ -1875,7 +1831,6 @@ Lorsque la situation d'un ménage, au regard de l'administration fiscale, est co
 Lorsqu'un ménage n'a pas reçu de chèque en raison de son absence du fichier des bénéficiaires, elle-même liée à la remise de sa déclaration de revenus à l'administration fiscale hors des délais légaux ou à l'absence de déclaration, l'ASP instruit son dossier sur la base des éléments qui lui sont fournis et, si les critères sont réunis, accorde le bénéfice du chèque énergie. Une information écrite est adressée au ménage lui rappelant la nécessité de remplir ses obligations fiscales dans les délais légaux et lui indiquant qu'une réclamation pour le même motif ne sera pas recevable les années suivantes. La réclamation déposée par le même ménage pour le même motif les années suivantes est rejetée par l'Agence. Pour être recevable, la réclamation doit être formulée avant le 31 décembre de l'année suivant l'année au titre de laquelle le chèque énergie a été émis ou aurait dû être émis. Au-delà de cette date, les réclamations en cours de traitement sont, en l'absence de réaction du ménage dans les trois mois suivant la date de la dernière communication adressée par l'ASP, clôturées définitivement.
 
 <!-- p. 92 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ###### Dérogation pour les personnes assujetties à taxe d’habitation
 
@@ -1898,7 +1853,6 @@ L'Agence est chargée, dans le cadre d'une convention avec l'État :
 -d’éditer, d'émettre et de distribuer le chèque énergie ; - d’assurer son remboursement aux personnes morales et organismes (code de l’énergie : R.124-4 II) ; - de constituer et de tenir à jour un répertoire des personnes morales et organismes pouvant accepter le chèque énergie en paiement, répondant aux critères requis (arrêté du 7 juin 2016 : art.2) ; - de mettre en place les dispositions propres à assurer la sécurité physique et financière des titres;
 
 <!-- p. 93 -->
-<!-- entete-page: ANNEXES 95 -->
 
 -de fournir, d'une part, aux bénéficiaires du chèque énergie, d'autre part, aux personnes ou organismes qui acceptent ce chèque, les renseignements pratiques dont ils peuvent avoir besoin, y compris en matière de réclamation ; - de collecter et de restituer au ministre chargé de l'énergie les informations relatives à la mise en œuvre du chèque énergie, concernant notamment le nombre de bénéficiaires, le taux d'utilisation du chèque, le type de dépenses acquittées, et les coûts de gestion associés.
 
@@ -1921,7 +1875,6 @@ L'Agence peut demander à la personne morale ou à l'organisme concerné des pi�
 Les occupants des résidences sociales conventionnées au titre de l’APL, lorsqu'ils n'ont pas la disposition privative, au sens de la taxe d'habitation, de la chambre ou du logement qu'ils occupent, peuvent bénéficier d'une aide spécifique (code de l’énergie : R.124-5). Cette aide est versée par l'ASP au gestionnaire de la résidence sociale, à sa demande, lequel la déduit, sous réserve des frais de gestion, du montant des redevances quittancées. À compter du 1er janvier 2021, la valeur faciale TTC de l’aide spécifique aux résidences sociales est fixée à 192 € (code de l’énergie : R.124-5 / arrêté du 25.2.21).
 
 <!-- p. 94 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ###### Formulation de la demande d’aide (code de l’énergie : R.124-5, D.124-5-1)
 
@@ -1936,7 +1889,6 @@ L'Agence de services et de paiement accuse réception du dossier complet de dema
 Le montant de l'aide spécifique versée par l'Agence aux gestionnaires de résidences sociales est établi en fonction du nombre de logements occupés de la résidence sociale et sur la base d'un montant unitaire défini par arrêté des ministres chargés de l'économie, du budget, de l'énergie et du logement (code de l’énergie : R.124-5 / décret du 30 décembre 2020). Le gestionnaire déduit l'aide spécifique distribuée pour chaque logement éligible et occupé du montant de la redevance due par chaque occupant, le cas échéant après avoir appliqué des frais de gestion qui ne peuvent excéder un taux fixé par arrêté des ministres chargés de l'économie, du budget, de l'énergie et du logement, dans la limite de 5 % du montant de l'aide (code de l’énergie : R.124-5 / décret du 30 décembre 2020 / arrêté du 24 février 2021).
 
 <!-- p. 95 -->
-<!-- entete-page: ANNEXES 97 -->
 
 L'aide sera versée en deux parts avant le 1er mars et le 1er septembre de chaque année. Lorsque l'aide porte sur une année incomplète, à la suite d'une nouvelle demande ou d'une demande relative à l'évolution du nombre de logements ou à l'ouverture d'une résidence sociale, elle est versée en deux parts si la demande complète est reçue avant le 1er juillet ou en un versement unique si la demande est reçue postérieurement à cette date. Les montants des versements sont calculés au prorata des mois non écoulés avant la fin du semestre (code de l’énergie : R.124-5 / décret du 30 décembre 2020). Le montant de l'aide spécifique déduit des redevances est mentionné sur l'avis d'échéance correspondant. Le cas échéant, le gestionnaire procède à une régularisation pour les mois échus au titre desquels l'aide lui a été accordée.
 
@@ -1951,7 +1903,6 @@ En l'absence de transmission du bilan de l'utilisation de l'aide ou de dossier c
 La demande d'aide est réputée renouvelée chaque année au 15 octobre, jusqu'à la date d'expiration de la convention APL. Le gestionnaire de la résidence sociale signale, dans le délai d'un mois, toute interruption ou modification de cette convention pour des raisons autres que celles qui sont liées à l'évolution du nombre de logements éligibles à l'aide spécifique, ou à une demande initiale concernant une résidence sociale nouvelle (code de l’énergie : D.124-5-1, al 2). Le cas échéant, l'Agence réclame les sommes indûment versées au gestionnaire de la résidence sociale.
 
 <!-- p. 96 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 L'Agence contrôle a posteriori et par échantillonnage l'exactitude des éléments déclaratifs renseignés par les gestionnaires des résidences sociales. À cet effet, le gestionnaire de la résidence sociale fournit à l'Agence, sur sa demande, tout document permettant de contrôler les éléments déclarés par le gestionnaire, notamment :
 
@@ -1964,14 +1915,12 @@ En cas de constatation par l'Agence du caractère inexact des déclarations des 
 Lorsqu'un consommateur d'électricité, de gaz, de chaleur ou d'eau n'a pas acquitté sa facture dans un délai de 14 jours après sa date d'émission ou à la date limite de paiement, lorsque cette date est postérieure, son fournisseur l'informe par un premier courrier qu'à défaut de règlement dans un délai supplémentaire de 15 jours, sa fourniture pourra être réduite ou interrompue pour l'électricité, ou interrompue pour le gaz, la chaleur ou l'eau. Ces dispositions ne peuvent toutefois pas s’appliquer du 1er novembre de chaque année au 31 mars de l'année suivante. En effet, les fournisseurs d'électricité, de chaleur, de gaz ne peuvent procéder, dans une résidence principale, à l'interruption, y compris par résiliation de contrat, pour non-paiement des factures, de la fourniture d'électricité, de chaleur ou de gaz aux (code de l’action sociale et des familles : L.115-3, al 3). À défaut d'accord entre le consommateur et le fournisseur sur les modalités de paiement dans ce délai supplémentaire, ce dernier peut procéder à la réduction ou à l'interruption de fourniture (sous réserve des dispositions de l’article L.115-3 al.3 du code de l’action sociale et des familles), et en avise le consommateur au moins 20 jours à l'avance par un second courrier dans lequel il informe ce consommateur que ce dernier peut saisir les services sociaux. Ces courriers doivent inviter le consommateur à faire valoir auprès de son fournisseur, le cas échéant, les droits associés au bénéfice du chèque énergie (décret n° 2016-555 du 6 mai 2016 : art. 4, 1°). Il pourrait le faire en réglant sa facture avec le chèque énergie ou en adressant à son fournisseur l’attestation prévue dans ce dispositif.
 
 <!-- p. 97 -->
-<!-- entete-page: ANNEXES 99 -->
 
 ###### Trêve hivernale énergétique
 
 Du 1er novembre de chaque année au 31 mars de l'année suivante, les fournisseurs d'électricité, de chaleur, de gaz ne peuvent procéder, dans une résidence principale, à l'interruption, y compris par résiliation de contrat, pour non-paiement des factures, de la fourniture d'électricité, de chaleur ou de gaz aux personnes ou familles. Les fournisseurs d'électricité peuvent néanmoins procéder à une réduction de puissance, sauf pour les consommateurs éligibles aux chèques énergie (code de l’action sociale et des familles : L.115-3 al.3).
 
 <!-- p. 98 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : parcours utilisateur du chèque énergie
 
@@ -1996,7 +1945,6 @@ Nota bene :
 -dans tous ces cas, le bénéficiaire peut utiliser son chèque avant-même de recevoir sa facture. Il est alors crédité sur son compte client ; - le chèque énergie est valable jusqu’au 31 mars de l’année suivant sa date d’émission. Sa date de validité est inscrite sur le chèque ; - le bénéficiaire peut demander que son chèque énergie soit automatiquement pris en compte pour les années à venir par son fournisseur d’électricité ou de gaz ;
 
 <!-- p. 99 -->
-<!-- entete-page: ANNEXES 101 -->
 
 o il doit alors demander cette « pré-affectation » sur le site internet du chèque énergie, par courrier (en cochant la case dédiée à la pré-affectation sur son chèque énergie avant de l’envoyer à son fournisseur) ou par téléphone au numéro vert du chèque énergie ; o cette demande ne vaut qu’à partir de l’année suivante. Le bénéficiaire doit penser à utiliser son chèque la première année ; o à partir de la deuxième année, le bénéficiaire ne reçoit plus de chèque par courrier, mais un courriel au printemps avec le montant de son chèque pour l’année ; o de son côté, le fournisseur déduit automatiquement le montant du chèque de la facture et active les protections supplémentaires associées au chèque énergie (cf. infra) ; o la pré-affectation joue sur le même contrat d’énergie que celui utilisé la première année ; o elle est annulée si la composition du ménage évolue ou si le bénéficiaire change
 
@@ -2011,7 +1959,6 @@ Le bénéficiaire du chèque énergie bénéficie automatiquement de droits asso
 -en cas de déménagement : exonération des frais de mise en service de son contrat ; - en cas d'incident de paiement :
 
 <!-- p. 100 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 o maintien de sa puissance électrique pendant la période de trêve hivernale (du 1er novembre au 31 mars) ; o réduction des frais liés à une intervention en cas d'impayés (réduction de puissance ou suspension d'alimentation) ; o exonération, le cas échéant, des frais liés à un rejet de paiement.
 
@@ -2026,7 +1973,6 @@ envoyer, avec son attestation, une copie d'un document de son fournisseur (factu
 -les protections associées au chèque énergie sont valables du 1er avril au 30 avril de l’année suivante ; - les protections activées sur un contrat le sont automatiquement aussi pour les autres contrats du bénéficiaire identifiés chez son fournisseur ; - ces protections sont ensuite maintenues pour les années suivantes – si le fournisseur propose ce service – tant que le bénéficiaire reste éligible au chèque énergie. Cette activation automatique nécessite la transmission de données entre l'ASP et le fournisseur (noms, prénoms, adresse, références clients et numéro de chèque énergie). Le bénéficiaire peut s’y opposer par téléphone au numéro vert du chèque énergie (dans ce cas, s’il souhaite bénéficier des protections les prochaines années, il doit les activer à nouveau).
 
 <!-- p. 101 -->
-<!-- entete-page: ANNEXES 103 -->
 
 ##### Annexe n° 4 : l’expérimentation du chèque énergie en 2016-2017
 
@@ -2047,7 +1993,6 @@ L’usage de la pré-affectation a été très faible en 2016 (844 demandes) et 
 [^83]: 83 Amendement n° 963 à l’Assemblée en deuxième lecture après CMP (troisième séance du 21 mai 2015) inspiré du rapporteur Denis Baupin. https://www.assemblee-nationale.fr/14/cri/2014-2015/20150237.asp 84 Intervention du député André Chassaigne (groupe Gauche démocrate et républicaine) à la séance du 26 mai 2015. 85 7ème alinéa de l’article L124-1 du code de l’énergie, introduit par la LTECV. 86 Ministère de la transition écologique et solidaire, Évaluation de l’expérimentation du chèque énergie , décembre 2017.
 
 <!-- p. 102 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 Sur les 818 professionnels « acceptants » enregistrés sur les quatre départements, seuls 5 % étaient des fournisseurs d’électricité ou de gaz naturel mais ils recouvraient 90 % des chèques acceptés. Les autres étaient des vendeurs de bois, biomasse et autres combustibles (35 %), des vendeurs de fioul domestique (22 %), des gestionnaires de logements-foyers conventionnés (20 %) et des professionnels de la rénovation énergétique (13 %). Une enquête effectuée auprès d’eux suggère qu’ils avaient accueilli plutôt favorablement le dispositif.
 
@@ -2074,7 +2019,6 @@ Une enquête87 de l’assistance utilisateurs du chèque énergie auprès des b�
 [^87]: 87 Enquête par téléphone fin 2017 : 1 938 appels tentés, 527 contacts réussis, 471 questionnaires déroulés.
 
 <!-- p. 103 -->
-<!-- entete-page: ANNEXES 105 -->
 
 ###### Graphique n° 11 : décomposition des cas de non-utilisation du chèque énergie
 
@@ -2091,7 +2035,6 @@ Le coût de gestion total du dispositif a été de 3,2 M€ en 2016. La prévisi
 [^88]: 88 2 000 par EDF (qui a, par ailleurs, reçu 75 000 chèques énergie) et 1 250 par Engie (34 000 chèques reçus).
 
 <!-- p. 104 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 -coûts variables, quasiment proportionnels au nombre de bénéficiaires (édition, affranchissement, assistance utilisateurs). S’agissant du coût de traitement par les fournisseurs d’énergie, le rapport l’estime à entre 0,3 % et 2,2 % de l’aide distribuée. Mais le faible nombre de retours d’expérience et la forte hétérogénéité des méthodologies et évaluations rendent cette estimation très fragile.
 
@@ -2102,7 +2045,6 @@ Les principales pistes d’amélioration proposées par le rapport étaient les 
 -renforcer l’information des bénéficiaires et mieux associer les relais sociaux ; - simplifier l’usage du chèque ; - améliorer l’accès aux droits associés ; - mieux informer les bénéficiaires du chèque énergie sur les dispositifs d’aide à la rénovation thermique des logements ; - revaloriser le montant du chèque énergie de 50 € en 2019, pour le porter à un montant moyen de 200 € par ménage et par an.
 
 <!-- p. 105 -->
-<!-- entete-page: ANNEXES 107 -->
 
 ##### Annexe n° 5 : le chèque dans les politiques publiques
 
@@ -2123,7 +2065,6 @@ L’utilisation des chèques dans le domaine social a débuté avec le chèque e
 [^89]: 89 Milton Friedman, The Role of Government in Education, In Solo, Robert A. (ed.), Economics and the Public Interest (PDF), Rutgers University Press, 1955, pp. 123–144. 90 Ministère de la culture et de la communication, Cartes et chèques culture : dispositifs et mise en œuvre, Culture Études, 2009-6. 91 Arnaud Lacheret, L’Aide sociale par le chèque, genèse et mise en œuvre des dispositifs sociaux et culturels « ciblés » des collectivités territoriales, thèse de doctorat de science politique, Université de Grenoble, 2014. 92 Article L. 1611-6 du code général des collectivités territoriales, créé par l’article 138 de la loi d'orientation n° 98-657 du 29 juillet 1998 relative à la lutte contre les exclusions.
 
 <!-- p. 106 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 Mais c’est surtout la création en 2005 du chèque emploi service universel (CESU)94 pour promouvoir les services à la personne qui a confirmé l’importance de l’outil du chèque dans les politiques sociales locales françaises. D’après l’auteur d’une thèse de doctorat sur ce sujet, « la diffusion et l’encouragement à la mise en place des chèques sociaux par les collectivités sont apparemment le résultat d’une législation avantageuse qui crée une aide sociale, puis un moyen de la régler […]. C’est cette possibilité offerte en 2005 de financer une grande partie de l’APA95 grâce à des chèques sociaux, CESU en majorité, qui a entraîné les conseils généraux à les utiliser pour financer tout ou partie de l’aide sociale aux personnes âgées dépendantes maintenues à domicile et aux personnes handicapées »96.
 
@@ -2136,7 +2077,6 @@ D’autre part, l’objectif était de rendre plus visible l’action publique. 
 [^93]: 93 Alimentation/hygiène, actions éducatives/culture, habillement, habitat/hébergement, transport, loisirs/sports. 94 Loi n° 2005-841 du 26 juillet 2005 relative au développement des services à la personne et portant diverses mesures en faveur de la cohésion sociale. 95 Allocation personnalisée d'autonomie. 96 Arnaud Lacheret, L’Aide sociale par le chèque, genèse et mise en œuvre des dispositifs sociaux et culturels ciblés des collectivités territoriales, thèse de doctorat de science politique, Université de Grenoble, 2014. 97 Le particulier doit demander une aide pour un équipement spécifique en EnR (chauffe-eau solaire individuel, générateur photovoltaïque, isolation thermique, etc.). Des chèques de valeurs variables sont prévus pour les différents équipements vendus par les installateurs conventionnés. Après instruction de la demande, un chèque est envoyé au particulier par l’émetteur, pour être utilisé auprès d’un professionnel qui déduit le montant inscrit sur le chèque de la facture d’installation de l’équipement. Le professionnel est remboursé par la collectivité une fois que les travaux ont commencé. 98 ArnaudcLacheret, L’Aide sociale par le chèque, genèse et mise en œuvre des dispositifs sociaux et culturels ciblés des collectivités territoriales, thèse de doctorat de science politique, Université de Grenoble, 2014.
 
 <!-- p. 107 -->
-<!-- entete-page: ANNEXES 109 -->
 
 ###### Un recours croissant à l’échelon national dans tous les domaines
 
@@ -2149,7 +2089,6 @@ Un chèque eau est en cours de développement. Une expérimentation de tarificat
 99 Le Pass Culture fournit un crédit de 300 € utilisable pendant 24 mois à partir de l’âge de 18 ans pour acheter des biens et services culturels. Le dispositif fonctionne sur une application numérique gérée par une filiale du ministère de la culture et la Caisse des dépôts et Consignations. 100 Le chèque d’Accompagnement Psychologique permet aux étudiants qui le souhaitent de bénéficier, sans avance de frais, de trois consultations chez un psychologue, sur prescription du médecin généraliste ou du service de santé universitaire. Ces séances, rémunérées 30 € chacune, sont prises en charge par l'établissement d'enseignement supérieur avec lequel les psychologues volontaires ont passé convention. 101 Le Pass’sport est une aide de 50 € pour cofinancer, à partir de, l’inscription en club de sport des jeunes de six à 18 ans éligibles à l’allocation de rentrée scolaire ou à l’allocation d’éducation de l’enfant handicapé (AEEH), soit environ 5,4 millions de personnes. Les foyers éligibles reçoivent un courrier à présenter au moment de l’inscription, pour que 50 € soient déduits automatiquement de leur facture. 102 Proposition de loi n°3750 relative à l’instauration d’un chèque « bien manger » au profit des Françaises et des Français, favorisant la transition agroécologique du monde agricole, déposée le 19 janvier 2021 par Mme Yolaine de Courson. Ce chèque permettrait de s’approvisionner directement auprès des commerçants de certains produits désignés comme « sains, durables et de bonne qualité ». Sa valeur faciale serait définie annuellement par le ministre chargé de l’économie, modulée en fonction de la composition du ménage et du revenu fiscal de référence annuel de la personne bénéficiaire. Son coût serait financé par une hausse de la taxe sur les boissons sucrées. 103 L’article 259 de la loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets prévoit que le gouvernement transmet deux rapports sur ce sujet au parlement : dans les deux mois puis dans les six mois à compter de la promulgation de cette loi. 104 Le dispositif était ouvert à tout particulier. Après inscription sur le site coupdepoucevelo.fr ou auprès d’un réparateur référencé, un code envoyé par SMS donnait droit à une remise sur la facture de réparation. Un financement de 60 M€ a été prévu dans le cadre du programme de certificat d’économie d’énergie (CEE) « Alvéole ». Selon le Gouvernement, presque deux millions de vélos ont profité de ce dispositif. Source : https://www.ecologie.gouv.fr/mai-velo-mois-adopter-velo-vie. 105 L’expérimentation a été instaurée par l’article 28 de la loi n° 2013-312 du 15 avril 2013 visant à préparer la transition vers un système énergétique sobre et portant diverses dispositions sur la tarification de l’eau et sur les éoliennes. Elle devait s’achever en 2018 mais, en raison de retard de mise en place, a été prolongée jusqu’au 15 avril 2021. 106 Comité national de l’eau (CNE), Rapport d’analyse de l’expérimentation pour une tarification sociale de l’eau, mai 2019 : la moitié des collectivités ont accompagné cette aide financière par des mesures d’accompagnement dans la réduction de la consommation d’eau et donc du montant de la facture d’eau.
 
 <!-- p. 108 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 souhaitant, y compris à celles hors de l’expérimentation, de mettre en œuvre des mesures sociales (tarif social, chèque eau, etc.) d’accès à l’eau potable et à l’assainissement107.
 
@@ -2164,7 +2103,6 @@ Enfin, plusieurs économistes ont proposé de recourir aux chèques, en tant que
 [^109]: 109 Philippe Martin, Jean Pisani-Ferry, Xavier Ragot, Une stratégie économique face à la crise, Les Notes du Conseil d’analyse économique, n°57, juillet 2020 : Cette dépense s’inscrirait dans le cadre d’un potentiel plan de relance de l’économie de 24 Md€ sur 18 mois. 110 Daniel Cohen, Philippe Martin, Thierry Pech, Madeleine Peron, Baptiste Perrissin-Fabert, Le Chèque vert : instrument de sortie de crises, Fondation Terra Nova, 9 décembre 2020. Le mode de financement dépendrait des catégories ciblées : pour les personnes aux revenus inférieurs à 1,3 SMIC (salariée ou non, bénéficiaire des minima sociaux ou non), le chèque serait financé par l’État dans le cadre du plan de relance ; pour les revenus compris entre 1,3 et 1,6 SMIC, le dispositif se fondrait dans la « Prime Macron pour le pouvoir d’achat » de 2019. 111 Philippe Martin, Éric Monnet et Xavier Ragot, Que peut encore faire la Banque centrale européenne ? Les notes du conseil d’analyse économique, n° 65, Juin 2021. « La forme du transfert monétaire devrait ressembler le plus possible à de la monnaie fiduciaire, c’est-à-dire au cas paradigmatique où la Banque centrale donnerait directement des billets de Banque à chaque individu. Il faudrait donc une forme de monnaie liquide et anonyme (c’est-à-dire transférable) et non un bon d’achat avec des dépenses ciblées ».
 
 <!-- p. 109 -->
-<!-- entete-page: ANNEXES 111 -->
 
 ##### Annexe n° 6 : les tarifs sociaux de l’énergie
 
@@ -2199,7 +2137,6 @@ Des solutions immédiates peuvent maximiser le nombre de bénéficiaires dès ce
 - simplifier et rendre plus attrayant le formulaire envoyé aux bénéficiaires non reconnus pour qu’ils soient plus nombreux à le retourner ;
 
 <!-- p. 110 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 - faire connaître les tarifs sociaux de façon neutre et concertée (ex : campagnes de communication commune).
 
@@ -2215,7 +2152,6 @@ Des évolutions en profondeur sont à initier dès à présent pour mettre en pl
 - mieux accompagner les bénéficiaires, en particulier pour l’amélioration thermique de leur logement et, plus globalement, pour lutter contre toutes les formes de précarité énergétique.
 
 <!-- p. 111 -->
-<!-- entete-page: ANNEXES 113 -->
 
 ##### Annexe n° 7 : la précarité énergétique
 
@@ -2234,7 +2170,6 @@ L’Observatoire européen de la précarité énergétique utilise quatre critè
 [^112]: 112 EU Energy Poverty Observatory (EPOV), Towards an inclusive energy transition in the European Union: Confronting energy poverty amidst a global crisis - Third pan-EU energy poverty report of the EU Energy Poverty Observatory, juin 2020.
 
 <!-- p. 112 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 - des dépenses d’énergie anormalement faibles (part de la population dont la dépense d’énergie par rapport au revenu est inférieur à la médiane nationale).
 
@@ -2245,7 +2180,6 @@ Selon cette méthode, la France occupe une position légèrement plus favorable 
 Source : Observatoire européen de la précarité énergétique (EPOV), 2020 Arrears on utility bills : part de la population déclarant avoir rencontré des difficultés à payer ses factures de services liés au logement sur les 12 derniers mois (en %) Unable to keep home warm : part de la population déclarant avoir des difficultés à assurer un chauffage suffisant de son logement (en %) High share of energy expenditure in income : part de la population dont la dépense d’énergie par rapport au revenu est supérieure à deux fois la médiane nationale (en %) Low share of energy expenditure in income : part de la population dont la dépense d’énergie par rapport au revenu est inférieure à la médiane nationale (en %)
 
 <!-- p. 113 -->
-<!-- entete-page: ANNEXES 115 -->
 
 ###### Graphique n° 14 : causes de la baisse de l’indicateur de précarité énergétique fondé sur le taux d’effort énergétique en 2019
 
@@ -2256,7 +2190,6 @@ Source : CGDD, Théma, janvier 2021. Note de lecture : l’effet résiduel tradu
 Source : CGDD, Théma, janvier 2021 Note de lecture : les barres verticales représentent les différents facteurs qui, chaque année, ont influencé, en positif ou en négatif, la variation annuelle du niveau de précarité énergétique (variation représentée par la courbe en pointillés).
 
 <!-- p. 114 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ###### Graphique n° 16 : évolution et causes du ressenti du froid en France métropolitaine (2018-2020)
 
@@ -2267,7 +2200,6 @@ Source : ONPE (2021), à partir du baromètre Énergie-Info du médiateur nation
 Source : DATALAB, chiffres clés de l’énergie, édition 2021 * NBP : National Balancing Point
 
 <!-- p. 115 -->
-<!-- entete-page: ANNEXES 117 -->
 
 ###### Graphique n° 18 : prix TTC des énergies à usage domestique pour 1 MWh PCI* (en € constants 2020)
 
@@ -2278,7 +2210,6 @@ Source : DATALAB, chiffres clés de l’énergie, édition 2021 * PCI : pouvoir 
 Source : DATALAB, chiffres clés de l’énergie, édition 2021 * PCS : pouvoir calorifique supérieur 1 Union européenne à 27 États hors Royaume-Uni
 
 <!-- p. 116 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 ###### Graphique n° 20 : dépenses d’énergie des ménages et part dans leur budget
 
@@ -2289,7 +2220,6 @@ Source : DATALAB, chiffres clés de l’énergie, 2021 Note de lecture : le budg
 Source : DATALAB, chiffres clés de l’énergie, 2021 Champ : France entière (y compris DROM)
 
 <!-- p. 117 -->
-<!-- entete-page: ANNEXES 119 -->
 
 ###### Graphique n° 22 : répartition des mesures de soutien financier contre la précarité énergétique dans l’UE, par catégories
 
@@ -2300,7 +2230,6 @@ Source : « L'Europe en Formation », 2015
 Source : « L'Europe en Formation », 2015 Note : NRA = National Regulatory Authorities
 
 <!-- p. 118 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 ###### Réglementation européenne en matière de lutte contre la précarité énergétique113
 
@@ -2319,7 +2248,6 @@ Quatre lois clés définissent les orientations nationales en matière de lutte 
 [^113]: 113 Nomadéis, ONPE, Panorama législatif et réglementaire et dispositifs de lutte contre la précarité énergétique - Rapport Phase 1, 2021. 114 Directive 2009/73/CE du 13 juillet 2009 concernant des règles communes pour le marché intérieur du gaz naturel et abrogeant la directive 2003/55/CE. Directive 2009/72/CE du 13 juillet 2009 concernant des règles communes pour le marché intérieur de l’électricité et abrogeant la directive 2003/54/CE. 115 Nomadéis, ONPE, Panorama législatif et réglementaire et dispositifs de lutte contre la précarité énergétique - Rapport Phase 1, 2021. 116 Loi n° 2010-788 du 12 juillet 2010 portant engagement national pour l'environnement. 117 Loi n° 2013-312 du 15 avril 2013 visant à préparer la transition vers un système énergétique sobre et portant diverses dispositions sur la tarification de l'eau et sur les éoliennes. 118 Loi n° 2014-366 du 24 mars 2014 pour l'accès au logement et un urbanisme rénové. 119 Loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte.
 
 <!-- p. 119 -->
-<!-- entete-page: ANNEXES 121 -->
 
 Elles instaurent des objectifs et des mesures concourant à la réduction des situations de précarité énergétique, et intègrent cette problématique parmi les priorités gouvernementales. De plus, la loi « Énergie Climat » de 2019120, bien que ne mentionnant pas le terme de précarité énergétique, introduit un certain nombre de mesures susceptibles d’avoir un impact sur le phénomène : rénovation des logements, éradication des passoires thermiques, etc.
 
@@ -2334,35 +2262,30 @@ Les Certificats d’Économie d’Énergie (CEE), créés par la loi Grenelle II
 [^120]: 120 Loi n°2019-1147 relative à l'énergie et au climat. 121 Décret n° 2013-1031 du 15 novembre 2013 portant extension à de nouveaux bénéficiaires des tarifs sociaux de l'électricité et du gaz naturel. 122 Décret n° 2014-274 du 27 février 2014 modifiant le décret n° 2008-780 du 13 août 2008 relatif à la procédure applicable en cas d'impayés des factures d'électricité, de gaz, de chaleur et d'eau. 123 Décret n° 2017-312 du 9 mars 2017 modifiant le décret n° 2002-120 du 30 janvier 2002 relatif aux caractéristiques du logement décent pris pour application de l'article 187 de la loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains.
 
 <!-- p. 120 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 ###### Graphique n° 24 : acteurs de la lutte contre la précarité énergétique en fonction des problématiques rencontrées
 
 Source : Réseau RAPPEL, 2020
 
 <!-- p. 121 -->
-<!-- entete-page: ANNEXES 123 -->
 
 ###### Tableau n° 16 : instruments de la politique de lutte contre la précarité énergétique en France
 
 Source : Réseau RAPPEL, 2020
 
 <!-- p. 122 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 ###### Tableau n° 17 : principaux dispositifs contre la précarité énergétique en France
 
 Source : Institut d’aménagement et d’urbanisme (IAU), Île-de-France, 2019
 
 <!-- p. 123 -->
-<!-- entete-page: ANNEXES 125 -->
 
 ###### Tableau n° 18 : aides financières contre la précarité énergétique
 
 Source : ONPE, 2021
 
 <!-- p. 124 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 ###### Tableau n° 19 : possibilités de cumuls des aides nationales contre la précarité énergétique
 
@@ -2404,7 +2327,6 @@ Toutes tranches 5 358 100 2 318 100 43,3 7,4 3,4 4,8 7,3 11,5 18,9
 Les revenus les plus faibles sont de mauvaise qualité et sous-estimés dans les données statistiques utilisées, ainsi les taux d’effort énergétiques extrêmes sont surestimés pour les ménages aux revenus les plus faibles.
 
 <!-- p. 125 -->
-<!-- entete-page: ANNEXES 127 -->
 
 <!-- tableau id=p125-t140 pages=125 -->
 - **Titre** : Après distribution du chèque énergie
@@ -2474,7 +2396,6 @@ Toutes tranches - 462 - 20 - 8,7 - 0,9 - 0,8 - 0,8 - 1,1 - 1,6 - 2,2
 Source : CGDD
 
 <!-- p. 126 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 ###### Carte n° 2 : performance des États membres dans la lutte contre la précarité énergétique du logement
 
@@ -2485,7 +2406,6 @@ Source : Fondation européenne pour le climat (FEC), 2019
 Source : Union nationale des centres communaux d’actions sociale (UNCCAS), 2017 Note de lecture : CCAS : centres communaux d’action sociale. CIAS : centres intercommunaux d’actions sociales
 
 <!-- p. 127 -->
-<!-- entete-page: ANNEXES 129 -->
 
 <!-- tableau id=p127-t159 pages=127 -->
 - **Titre** : Tableau n° 21 : volume financier des aides à l’énergie distribuées par les CCAS/CIAS en 2015 (en €)
@@ -2503,7 +2423,6 @@ Source : Union nationale des centres communaux d’actions sociale (UNCCAS), 201
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 <!-- tableau id=p128-t165 pages=128 -->
 - **Titre** : Tableau n° 22 : performance des États membres dans la lutte contre la précarité énergétique en général (EEPI), en matière de logement (EDEPI) et de transport (ETEPI)
@@ -2545,26 +2464,21 @@ Source : Union nationale des centres communaux d’actions sociale (UNCCAS), 201
 [^124]: 124 L’indice European Energy Poverty Index (EEPI) évalue la performance des États membres dans la lutte contre la précarité énergétique. Il est composé de deux sous-indicateurs concernant le logement et le transport : le European Domestic Energy Poverty (EDEPI) et le European Transport Energy Poverty (ETEPI). Il est calculé par la Fondation européenne pour le climat (FEC), fondation philanthropique privée, avec le soutien de la Commission européenne
 
 <!-- p. 129 -->
-<!-- entete-page: ANNEXES 131 -->
 
 ###### Tableau n° 23 : liste des 49 dispositifs contre la précarité énergétique actifs entre 2010 et 2020
 
 <!-- p. 132 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 Source : ONPE, 2021
 
 <!-- p. 133 -->
-<!-- entete-page: ANNEXES 135 -->
 
 ##### Annexe n° 8 : courrier d’envoi du chèque énergie
 
 <!-- p. 141 -->
-<!-- entete-page: ANNEXES 143 -->
 
 ##### Annexe n° 9 : courrier d’envoi du chèque travaux
 
 <!-- p. 143 -->
-<!-- entete-page: ANNEXES 145 -->
 
 Source : CCTP – marché ASP/Worldline

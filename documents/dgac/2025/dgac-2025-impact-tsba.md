@@ -22,7 +22,6 @@ errata: []
 Premiers retours sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français
 
 <!-- p. 2 -->
-<!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
 
 # Premiers retours sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français
 
@@ -60,7 +59,6 @@ En cumulant l’ensemble des taxes, les recettes annuelles pour l’Etat frança
 <!-- /tableau -->
 
 <!-- p. 4 -->
-<!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
 
 ## Hausse de TSBA équivalente à 2 points supplémentaires d’inflation sur les prix des billets
 
@@ -101,7 +99,6 @@ D’autres facteurs expliquent l’évolution des prix (prix des carburants, év
 [^1]: 1 l’antériorité de la date d’achat du billet courre jusqu’à 180 jours en long-courrier et 90 jours en court et moyen-courrier
 
 <!-- p. 6 -->
-<!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
 
 ## Évolution de l’indice des prix du transport aérien - IPTAP
 
@@ -161,7 +158,6 @@ Le coût de touchée par passager (moyenne pondérée) s’établit, en 2025, à
 Pour les aéroports français, le coût de touchée en 2025 s’établit à 40,7 € par passager (+ 7,2 € par rapport à 2023, en progression de + 21%). Le rythme annuel de la progression a été très inégal entre 2024 (+ 0, 9 €, + 3 % par rapport à 2023) et 2025 (+ 6,3 €, + 18 % par rapport à 2024).
 
 <!-- p. 8 -->
-<!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
 
 Cout de touchée - €/pax – A320 transporteur à bas coûts (TBC) – Années 2023 - 2024 – 2025
 
@@ -216,7 +212,6 @@ La concurrence entre hubs se jouent sur de nombreux facteurs : position géograp
 [^3]: 3 Il convient de noter que la mesure des coûts de touchée n’intègre pas dans son périmètre les effets financiers de la règlementation euro­ péenne du paquet Fit for 55 (incorporation SAF avec REFUEL et dispositif ETS) qui s’applique différemment pour les vols intra-communautaires et extra-communautaires. Ces dispositifs augmentent le différentiel concurrentiel entre hubs européens et non-européens.
 
 <!-- p. 10 -->
-<!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
 
 - La structure des coûts de touchée est marquée par le poids de la fiscalité en Europe.
 
@@ -255,7 +250,6 @@ Par ailleurs, l’offre de sièges, mesurée par la DGAC dans les plans de vols,
 Plusieurs éléments expliquent cet écart de croissance de l’offre entre les pays, dans un contexte international incertain : différentiel de croissance économique, écart de prix des billets d’avion notamment en raison de la hausse de fiscalité, plus ou moins forte attractivité touristique. Par ailleurs, les avions au départ de France vers l’international sont plus remplis ce trimestre que l’an dernier. Il en résulte que le trafic croît plus vite que l’offre en France sur les liaisons internationales. En ajoutant les vols domestiques aux vols internationaux, l’ensemble de l’offre commerciale en France n’augmente plus au T2 ni au T3-2025, tandis qu’elle poursuit sa progression en Europe (ensemble des pays gérés par Eurocontrol, y compris Russie et Turquie), soit +2,8% au T2 et chiffres à venir au T3-2025.
 
 <!-- p. 12 -->
-<!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
 
 ## Offre de transport aérien commercial domestique et international au départ des principaux pays européens, en millions de sièges, par trimestre et jusqu’au 28 septembre 2025
 
@@ -296,7 +290,6 @@ Source : OAG ; Traitement des données : DGAC/DTA/SDE3
 [^4]: 4 Exemple : un passager Paris-Berlin redevable de la TSBA au départ de France peut être remplacé par un passager New York-Paris-Berlin, non soumis à la TSBA puisque son point de départ est à l’étranger et que les passagers en correspondance sont exonérés. 5 Europe : soit une composante UE + [UE (27 pays), EEE (Islande et Norvège), Royaume-Uni, Suisse] et une composante non-UE+ [Albanie, Arménie, Azerbaïdjan, Biélorussie, Bosnie-Herzégovine, Géorgie, Kosovo, Macédoine du Nord, Moldavie, Monténégro, Russie, Serbie, Turquie et Ukraine]
 
 <!-- p. 14 -->
-<!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
 
 ## Réseaux européens au départ de chaque pays - Offre de sièges, par pays, évolution trimestrielle 2025/2024
 
@@ -337,7 +330,6 @@ Le constat pour le second transporteur européen, easyJet, semble proche de celu
 Au regard des données ci-dessous, l’impact de la TSBA sur le réseau d’easyJet semble avoir été effectif dès le printemps/été 2025.
 
 <!-- p. 16 -->
-<!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
 
 ## EasyJet - Offre de sièges, évolution trimestrielle 2025/2024
 
@@ -358,7 +350,6 @@ Source : OAG ; Traitement des données : DGAC/DTA/SDE3
 Parmi les 20 plus importants transporteurs en France : certains transporteurs affichent toujours des progres­ sions notables au T2 et T3 :  Transavia poursuit son important développement commercial notamment à Pa­ ris-Orly où Air France cessera toutes ses opérations d’ici à 2026, Air Corsica, Air Caraïbes (et sa filiale French Bee), Volotea (ouverture d’une base à Rodez), Royal Air Maroc ou encore Turkish Airlines. D’autres, au contraire affichent une contraction de leur offre plus ou moins importante : Air France, Corsair, Lufthansa (compagnie en difficulté sur le marché allemand), Iberia ou Delta Airlines...
 
 <!-- p. 18 -->
-<!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
 
 # 2c. Baisse de 21,8% du pavillon français dans l’aviation d’affaires commerciale au T3-2025
 

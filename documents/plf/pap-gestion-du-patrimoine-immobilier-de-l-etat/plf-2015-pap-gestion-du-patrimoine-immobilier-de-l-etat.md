@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -81,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion du patrimoine immobilier de l’État
 
@@ -116,7 +114,6 @@ b) Les versements du budget général ;
 c) Les fonds de concours ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l’État Mission PLF 2015 -->
 
 2° En dépenses :
 
@@ -129,7 +126,6 @@ c) Des versements opérés au profit du budget général ;
 d) Des versements opérés au profit du budget annexe « Contrôle et exploitation aériens ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2015 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Gestion du patrimoine immobilier de l’État 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -149,7 +145,6 @@ d) Des versements opérés au profit du budget annexe « Contrôle et exploitati
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l’État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2015 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -161,7 +156,6 @@ d) Des versements opérés au profit du budget annexe « Contrôle et exploitati
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2015 RÉCAPITULATION DES CRÉDITS Mission Gestion du patrimoine immobilier de l’État 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -177,7 +171,6 @@ d) Des versements opérés au profit du budget annexe « Contrôle et exploitati
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l’État Mission RÉCAPITULATION DES CRÉDITS PLF 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -191,7 +184,6 @@ d) Des versements opérés au profit du budget annexe « Contrôle et exploitati
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 721 -->
 
 # Contribution au désendettement de l’État
 
@@ -209,7 +201,6 @@ d) Des versements opérés au profit du budget annexe « Contrôle et exploitati
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Contribution au désendettement de l’État Programme n° 721 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -232,7 +223,6 @@ Ce programme a pour objet de retracer la contribution au désendettement de l’
 - les biens immeubles de l’État et les droits à caractère immobilier attachés aux immeubles de l’État occupés par la Direction générale de l’aviation civile (DGAC) ; ces produits de cession sont affectés au désendettement du budget annexe « Contrôle et exploitation aériens ». Pilotage et acteurs Le chef du service France Domaine est le responsable du présent programme. Après avoir constaté l’encaissement en recettes du compte d’affectation spéciale du produit des cessions d’immeubles, il procède, côté dépenses, au versement en recettes non fiscales du budget général de la part contributive au désendettement de l’État. La part contributive au désendettement de la DGAC est versée à l’Agent comptable principal du budget annexe. Estimation du montant de la contribution L’estimation de la contribution au désendettement 2015 se calcule en appliquant le taux de 30 % aux prévisions de recettes pour 2015, déduction faite de la part relative aux cessions des administrations précitées exonérées de contribution au désendettement, et en ajoutant la contribution minimale forfaitaire annuelle versée par le Ministère des Affaires étrangères au titre de 2015. Compte tenu des exonérations précitées, le taux de contribution 2015 est évalué à 16 % des recettes estimées, soit une assiette de 521 M€. La contribution correspondante est de 83 M€, auxquels s’ajoutent 25 M€ correspondant à la contribution minimale forfaitaire annuelle précitée du Ministère des Affaires étrangères. La contribution totale est donc de 108 M€.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2015 PROJET ANNUEL DE PERFORMANCES Programme n° 721 Contribution au désendettement de l’État 15 -->
 
 Objectifs Le programme 721 étant alimenté par une partie des produits de cessions, sa performance est corrélée au produit des ventes réalisées pendant l’année (soit au volume et au prix de vente). Le produit de cession et la contribution au désendettement reposent donc sur la capacité d’absorption du marché immobilier, ainsi que sur la qualité des prévisions de cession. Un indicateur a été mis en place afin de mieux apprécier la pertinence et la qualité de l’évaluation des recettes prévisionnelles de l’année, par la mesure de la durée moyenne de vente d’un bien immobilier. Il vise ainsi à identifier la rapidité des cessions réalisées par France Domaine. Depuis 2012, un logiciel, l’outil de suivi des cessions (OSC) recense l’ensemble des biens immobiliers inscrits dans une démarche de vente, afin de suivre leur procédure de vente depuis leur inscription au programme pluriannuel des cessions jusqu’à l’encaissement du produit de leur cession. Il s’appuie ainsi sur des données fiabilisées, car intégrées dans un support unique et automatisé. Cet outil permet de connaître au mieux les ventes réalisées. Il est donc le support de calcul de l’indicateur dédié au programme 721. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -241,7 +231,6 @@ Objectifs Le programme 721 étant alimenté par une partie des produits de cessi
 ### INDICATEUR 1.1 Durée moyenne de vente d’un bien immobilier
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contribution au désendettement de l’État Programme n° 721 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -260,7 +249,6 @@ L’inscription d’une date d’inutilité ne correspond pas nécessairement au
 Les cibles annuelles ont été ajustées pour tenir compte de la conjoncture immobilière, tout en restant ambitieuses afin de maintenir le niveau élevé d'engagement du service en matière de cessions immobilières. Ces objectifs restent d’autant plus ambitieux que le stock des biens facilement cessibles diminue au fil des années, ce qui risque parallèlement de freiner la progression de l’indicateur. Bien évidemment, cet indicateur est sensible à la conjoncture du marché immobilier, puisque les biens restent plus longtemps en vente dans l’attente d’acheteurs lorsque la conjoncture est peu porteuse. Par ailleurs, la loi n°2013-61 du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement conduit à identifier les actifs immobiliers de l’État destinés à être mobilisés au service de la construction de logements sociaux. Or, dans la mesure où la vente de ces terrains implique une approche partenariale avec les collectivités locales et la définition préalable d’un programme immobilier (en vue du calcul de la décote réglementaire), la procédure de cession est rallongée d’autant.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 721 Contribution au désendettement de l’État 17 -->
 
 ### INDICATEUR 1.1 : Durée moyenne de vente d’un bien immobilier
 
@@ -287,7 +275,6 @@ Cet indicateur identifie donc la durée moyenne des cessions réalisées par Fra
 La détermination de la cible 2015 s’appuie sur la réalisation constatée en 2013 sur le programme 723 et s’élevant à 16,6 mois. Ce résultat s’explique par la conjonction de différents facteurs liés à la structure du portefeuille des actifs immobiliers de l’Etat (la « liquidité » moyenne des actifs immobiliers diminue) et à la conjoncture du marché immobilier. Par ailleurs, l’outil de suivi des cessions est un outil relativement récent dont la fiabilisation s’est poursuivie en 2013. L’objectif de performance fixé pour 2015 vise ainsi à affirmer une nouvelle étape dans la progression de cet objectif, en s’appuyant notamment sur les actions de modernisation et de professionnalisation engagées (par exemple, dans le cadre des évaluations domaniales ou de la démarche de commercialisation des actifs). L’objectif cible est que la durée moyenne diminue progressivement.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -312,7 +299,6 @@ La détermination de la cible 2015 s’appuie sur la réalisation constatée en 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 Contribution au désendettement de l’État 19 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -335,7 +321,6 @@ La détermination de la cible 2015 s’appuie sur la réalisation constatée en 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -348,7 +333,6 @@ La détermination de la cible 2015 s’appuie sur la réalisation constatée en 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -370,7 +354,6 @@ La détermination de la cible 2015 s’appuie sur la réalisation constatée en 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p022-t170 pages=22 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -405,7 +388,6 @@ La détermination de la cible 2015 s’appuie sur la réalisation constatée en 
 Estimation des restes à payer au 31/12/2014. Le montant des engagements non couverts par des paiements au 31/12/2014 est égal à zéro. Les restes à payer s’apprécient par rapport au montant des engagements juridiques d’AE. Or, la contribution au désendettement de l’État est une dépense de fonctionnement de titre 3 pour laquelle il n’y a pas de décalage entre la consommation des AE et celle des CP. Échéancier des CP à ouvrir. Pour les motifs indiqués ci-dessus, il n’y a pas d’engagements non couverts par des paiements au 31/12/2014 pour les années 2015 à 2017 et au-delà de 2017. Il n’y a pas de CP demandés sur les années 2016 et suivantes au titre des AE nouvelles de 2015.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -429,7 +411,6 @@ Estimation des restes à payer au 31/12/2014. Le montant des engagements non cou
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 723 -->
 
 # Contribution aux dépenses immobilières
 
@@ -447,7 +428,6 @@ Estimation des restes à payer au 31/12/2014. Le montant des engagements non cou
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution aux dépenses immobilières Programme n° 723 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -468,7 +448,6 @@ Le chef du service France Domaine de la DGFiP est le responsable du présent pro
 Les objectifs du programme 723 visent à rendre compte de la performance du service France Domaine de la DGFiP dans la gestion du patrimoine immobilier de l’État. Ils sont centrés sur l’optimisation du parc immobilier et le resserrement des surfaces de bureau occupées par les services au travers de la mesure du rendement d’occupation des surfaces (indicateur 1.1) exprimée en nombre de m² de surface utile nette (SUN) par poste de travail (dans les immeubles de bureaux). Les données concernant l’évolution des surfaces de bureaux utilisés par les services de l’Etat
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2015 PROJET ANNUEL DE PERFORMANCES Programme n° 723 Contribution aux dépenses immobilières 27 -->
 
 ### sont maintenant réalisées dans le cadre du document de politique transversale (DPT) consacré à la politique immobilière de l’Etat. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -477,7 +456,6 @@ Les objectifs du programme 723 visent à rendre compte de la performance du serv
 ### INDICATEUR 1.1 Rendement d’occupation des surfaces : nombre de m2 de SUN par poste de travail
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution aux dépenses immobilières Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -498,7 +476,6 @@ France Domaine poursuit son objectif d’amélioration de la performance immobil
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 723 Contribution aux dépenses immobilières 29 -->
 
 Précisions méthodologiques
 
@@ -515,7 +492,6 @@ Chaque année, les fiches SPSI permettront d’obtenir la moyenne des nombres de
 La norme fixée par l’Etat propriétaire est de 12 m² par poste de travail. Le dernier résultat connu est relatif à l’année 2013, avec un ratio de 14,36 m² SUN / poste de travail. Ce résultat n’est pas directement comparable à la réalisation 2012 (qui est de 15,98 m2). En effet, la réalisation 2013, comme la prévision actualisée 2014 et les cibles 2015 et 2017, traduisent l’amélioration significative de la connaissance des données et des caractéristiques du parc immobilier de bureaux. Les données immobilières relatives au parc de bâtiments à majorité relative de bureaux, qui avaient initialement permis d’établir les ratios d’occupation, ont connu en 2013 une évolution quantitative et qualitative importante, dans leur contenu (enrichissement des informations en termes de périmètre et de données) et dans leur exploitation. Elles ont ainsi fait l’objet d’une campagne générale de fiabilisation dans le logiciel « Chorus Re-Fx ». Depuis 2014, les informations sont disponibles directement dans le référentiel immobilier Chorus Re-Fx. Cette campagne de fiabilisation a permis d’établir une situation de référence fiabilisée, en termes de m2 de bureaux et d’effectifs. Cet enrichissement, quantitatif et qualitatif, de la connaissance du parc immobilier et de son occupation s’est traduit, en 2013, par l’amplification de la dynamique d’amélioration de la qualité des comptes de l’État. Dans le cadre des travaux réalisés en 2014 et portant sur les comptes de l’Etat de l’exercice 2013, la Cour des comptes a estimé que France Domaine a poursuivi avec succès ses travaux de fiabilisation du recensement et de l’évaluation du patrimoine immobilier de l’État. Les progrès réalisés en 2013 ont ainsi conduit le certificateur à ne pas reconduire la réserve n°6 relative au patrimoine immobilier. Au vu de ces résultats, la prévision 2015 et la cible 2017 ont été fixées de manière à donner une nouvelle impulsion en vue d’atteindre le ratio de 12 m². Cette nouvelle impulsion s’inscrit dans un contexte d’ensemble des finances publiques caractérisé par la diminution des effectifs dans les ministères non prioritaires (suppression de 11 879 emplois prévus en PLF 2015 soit un taux d’effort moyen de 2 %), ce qui accroît l’effort nécessaire à réaliser pour améliorer le ratio de performance immobilière.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -540,7 +516,6 @@ La norme fixée par l’Etat propriétaire est de 12 m² par poste de travail. L
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 723 Contribution aux dépenses immobilières 31 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -563,7 +538,6 @@ La norme fixée par l’Etat propriétaire est de 12 m² par poste de travail. L
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 <!-- tableau id=p032-t237 pages=32 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -576,7 +550,6 @@ La norme fixée par l’Etat propriétaire est de 12 m² par poste de travail. L
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -590,7 +563,6 @@ La norme fixée par l’Etat propriétaire est de 12 m² par poste de travail. L
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p034-t170 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -633,7 +605,6 @@ Ces prévisions de dépenses s’établissent comme suit :
 En ce qui concerne plus particulièrement les CP, les 413 M€ de dépenses correspondent à la somme des restes à payer et des besoins de 2015. Sur la base des restitutions Chorus Infocentre de 2014, l’apurement des restes à payer se fait en moyenne sur trois années. Les engagements sur années antérieures non couverts par des paiements s’élèvent à 267 M€ au 31 décembre 2013. Une restitution intermédiaire au 17 juillet 2014 fait état d’un montant actualisé de 269 M€. Au regard des rythmes de consommation de crédits constatés lors du dernier trimestre des années 2011 à 2013, les restes à payer à fin 2014, évalués à 269 M€, se rapprocheraient très sensiblement du montant constaté fin 2013. La consommation en 2015 de CP se rapportant aux AE antérieures à 2015 s’élèverait à environ 180 M€ (soit, par construction, 1/3 correspondant aux engagements 2014 et 1/3 aux engagements 2013). Ce dernier montant représente 67 % environ des AE engagées antérieurement à 2014.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 35 -->
 
 ### GRANDS PROJETS
 
@@ -674,7 +645,6 @@ Les principales opérations recensées sont les suivantes (ces programmations so
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 

@@ -105,7 +105,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: INTRODUCTION -->
 
 ## INTRODUCTION
 
@@ -132,7 +131,6 @@ annexe. Ce coût prévisionnel s’élève à 74,7 Md€ en 2024 sur le champ RO
 [^1]: 1 Le coût des allègements généraux et des exonérations ciblées est détaillé dans le tableau 6 de la partie 1 de la présente
 
 <!-- p. 7 -->
-<!-- entete-page: INTRODUCTION -->
 
 début de distribution des salaires. En 2025, le ratio devrait atteindre 13,4 %, passant sous la cible de 14 % en raison d’une moindre dynamique des allègements généraux. Cette baisse relative s’explique d’une part par les mesures prises en LFSS 2025 et d’autre part par une augmentation plus rapide du salaire moyen comparativement au SMIC en 2025. Compte tenu du dépassement de la cible, des mesures ont été prises sur la base des constats et recommandations permis par le dispositif de suivi renforcé des niches sociales issu de la loi organique n°2022-354 du 14 mars 2022 relative aux lois de financement de la sécurité sociale. En effet, plusieurs mécanismes ont été instaurés ou prolongés afin de renforcer l’encadrement des niches sociales. Ainsi, la loi organique du 14 mars 2022 relative aux lois de financement de la sécurité sociale a réservé aux LFSS la création ou la modification des mesures de réduction, d’exonération ou d’abattement d’assiette des cotisations ou contributions sociales pour une durée supérieure à trois ans (art. LO. 111-4-4 du code de la sécurité sociale). Ces dispositions organiques épousent parfaitement celles de la loi n° 2023-1195 de programmation des finances publiques 2023-2027 qui prévoient sur l’ensemble de la période de borner l’ensemble des créations ou extension de niches sociales à trois ans.
 
@@ -161,7 +159,6 @@ L’objet de la présente annexe 4 au PLFSS est ainsi :
 # DISPOSITIFS D’EXONERATION ET D’EXEMPTION
 
 <!-- p. 9 -->
-<!-- entete-page: 1 - Principes généraux -->
 
 ## 1 - Principes généraux
 
@@ -186,7 +183,6 @@ Il en va de même des dispositions dérogatoires pour lesquelles, par renvoi à 
 Les règles généralement applicables en matière de prélèvement social, auxquelles dérogent les dispositifs recensés dans la présente annexe, visent à assurer un traitement équitable entre revenus du travail, revenus du capital et revenus de remplacement, afin de concourir au financement de la protection sociale. Ces règles peuvent s’appréhender, compte tenu du caractère universel de l’assiette sociale, au travers des différents niveaux de prélèvements qui pèsent sur les principales catégories de revenus, tels que décrits dans les tableaux ci-dessous.
 
 <!-- p. 10 -->
-<!-- entete-page: 1 - Principes généraux -->
 
 <!-- tableau id=p010-t093 pages=10 -->
 - **Titre** : Tableau 1 ● Règles générales en matière de prélèvements sociaux
@@ -216,7 +212,6 @@ S’agissant spécifiquement des revenus d’activité, les différentes règles
 Pour le régime général, les taux de cotisations et contributions applicables au 1er octobre 2025 pour les salariés et assimilés sont présentés dans le tableau suivant (les taux en couleur bleue sont ceux qui ont évolué en 2025). Ces taux tiennent compte des réductions des cotisations d’assurance maladie et d’allocations familiales en vigueur.
 
 <!-- p. 11 -->
-<!-- entete-page: 1 - Principes généraux -->
 
 <!-- tableau id=p011-t076 pages=11 -->
 - **Titre** : Tableau 2 ● Taux de cotisations applicables aux salariés du secteur privé
@@ -266,7 +261,6 @@ rémunérations sur lesquelles l’employeur bénéficie d’une exonération pa
 [^2]: 2 Ou 2,5 fois le SMIC applicable au 31 décembre 2023 (soit 2,42 fois le SMIC applicable au 1er janvier 2025) pour les
 
 <!-- p. 12 -->
-<!-- entete-page: 1 - Principes généraux -->
 
 <!-- tableau id=p012-t054 pages=12 -->
 |  |  |  |
@@ -301,7 +295,6 @@ Pour les travailleurs indépendants, les principales règles d’assujettissemen
 Par ailleurs, pour les travailleurs indépendants non agricoles, à l’exception des personnes exerçant une profession libérale règlementée, la possibilité d’opter pour le dispositif micro-social permet le calcul des cotisations par l’application d’un taux unique assis directement sur le chiffre d’affaires ou les recettes (et non l’application de taux de cotisations sur l’assiette sociale). Ce taux, est déterminé de façon à garantir un niveau équivalent aux cotisations dues sur l’assiette sociale de droit commun, en tenant compte d’un abattement forfaitaire représentatif des charges professionnelles. Compte tenu de ces règles, le dispositif micro-social peut être considéré comme une méthode simplifiée de calcul et de recouvrement des cotisations et contributions sociales due. Il ne constitue pas, en tant que tel, un dispositif dérogatoire à la règle générale.
 
 <!-- p. 13 -->
-<!-- entete-page: 1 - Principes généraux -->
 
 <!-- tableau id=p013-t074 pages=13 -->
 - **Titre** : Tableau 4 ● Taux de cotisation du dispositif micro-social applicables en 20254
@@ -330,7 +323,6 @@ Encadré 1 ● Article L. 131-7 du code de la sécurité sociale I. - Toute mesu
 \4. Depuis le 1er juillet 2024, en application du décret n° 2024-484 du 30 mai 2024, le taux global de cotisations sociales des micro-entrepreneurs déclarant un chiffre d’affaires dans la catégorie des bénéfices non commerciaux (BNC)  augmente pour garantir leurs droits à la retraite complémentaire. Leur taux global de cotisations de 21,1 % évolue ainsi progressivement sur une période de trois ans, selon le calendrier suivant : du 1er  juillet au 31 décembre 2024 : 23,1 % ; du 1er  janvier au 31 décembre 2025 : 24,6 % et à partir du 1er  janvier 2026 : 25,6 % (décret n° 2025-943 du 8 septembre 2025).
 
 <!-- p. 14 -->
-<!-- entete-page: 1 - Principes généraux -->
 
 La loi du 13 août 2004 relative à l’assurance maladie a étendu l’obligation de compensation : ainsi, celle-ci couvre désormais explicitement à la fois les cotisations et les contributions de sécurité sociale, que la mesure en cause prenne la forme d’une exonération totale ou partielle de ces cotisations et contributions ou d’une réduction totale ou partielle de leur assiette.
 
@@ -353,7 +345,6 @@ Il en résulte que le nombre des exonérations « non compensées » sur le plan
 À ce titre, le tableau ci-après recense les dispositifs ayant fait l’objet de dispositions de non-compensation et de dérogations au sens de l’article L.131-7 du code de la sécurité sociale au plan juridique, c’est-à-dire l’ensemble des cas d’absence de compensation par crédits budgétaires depuis la loi organique du 2 août 2005, sans que cela implique nécessairement une charge effective pour la sécurité sociale, la plupart de ces dispositifs ayant fait l’objet d’une compensation par l’affectation de recettes spécifiques.
 
 <!-- p. 15 -->
-<!-- entete-page: 1 - Principes généraux -->
 
 <!-- tableau id=p015-t054 pages=15 -->
 | Mesures ayant fait l’objet de dispositions de non-compensations et de dérogations au sens de l’article L. 131-7 du code de la sécurité sociale depuis la loi organique du 2 août 2005 | Mesures ayant fait l’objet de dispositions de non-compensations et de dérogations au sens de l’article L. 131-7 du code de la sécurité sociale depuis la loi organique du 2 août 2005 |
@@ -379,7 +370,6 @@ Il en résulte que le nombre des exonérations « non compensées » sur le plan
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 1 - Principes généraux -->
 
 <!-- tableau id=p016-t054 pages=16 -->
 | Exonération des primes transport versées par les employeurs |  |
@@ -412,7 +402,6 @@ Il en résulte que le nombre des exonérations « non compensées » sur le plan
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: 1 - Principes généraux -->
 
 <!-- tableau id=p017-t054 pages=17 -->
 | Non compensation en LFSS pour 2018 (articles 5, 8 et 28) | Non compensation en LFSS pour 2018 (articles 5, 8 et 28) |
@@ -454,7 +443,6 @@ L’article 48 de la loi de finances pour 2017 a supprimé certaines disposition
 ₋ Aide au chômeur créateur et repreneur d’entreprises (ACCRE) Baisse des cotisations maladie des exploitants agricoles.
 
 <!-- p. 18 -->
-<!-- entete-page: 1 - Principes généraux -->
 
 La suppression par la LFSS pour 2019 de certaines exonérations spécifiques au profit d’une bascule au sein des allègements généraux a eu pour conséquence la suppression de la part non compensée de l’exonération de cotisation d’assurance vieillesse au titre des contrats d’apprentissage ainsi que d’une partie des exonérations de cotisations patronales liées aux contrats aidés (contrats uniques d’insertion sous forme de contrats d’accompagnement dans l’emploi).
 
@@ -483,7 +471,6 @@ Cette revue de dépenses a été également l’occasion d’enrichir cette anne
 [^6]: 6 HCFIPS. Rapport d'étape sur la diversification et la clarification du financement des régimes de protection sociale, juin 2013. Rapport sur la lisibilité des prélèvements et l’architecture financière des régimes sociaux, juin 2015. En ligne : http://www.securite-sociale.fr
 
 <!-- p. 19 -->
-<!-- entete-page: 1 - Principes généraux -->
 
 L’article 21 de la loi de programmation des finances publiques 2018-2022 prévoyait, en plus des dispositions précitées déjà contenues dans les LPFP précédentes, de limiter les niches sociales dans le temps et a ajouté un mécanisme de pilotage du poids des niches sociales dans le total des recettes des régimes.
 
@@ -522,12 +509,10 @@ Les travaux de cette mission ont conduit à affiner le périmètre des mesures c
 [^7]: 7 L’ajout de ce dernier point permet d’assurer une neutralité dans le calcul du choix ou non de la compensation.
 
 <!-- p. 20 -->
-<!-- entete-page: 1 - Principes généraux -->
 
 Le bilan de ces évaluations figure dans le tome 3 de l’annexe 2 de chaque projet de loi d’approbation des comptes de la sécurité sociale.
 
 <!-- p. 21 -->
-<!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
 
 ## 2 - Définition et évolution des dispositifs d’exonération et exemption
 
@@ -580,7 +565,6 @@ Note : Les montants des mesures compensées comprennent les allégements génér
 compris les taux réduits d'allocations familiales et maladie, et les mesures d'exonérations ciblées.
 
 <!-- p. 22 -->
-<!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
 
 #### 1.2. Historique des exonérations sociales
 
@@ -607,7 +591,6 @@ L’article 18 de la LFSS pour 2025 poursuit la démarche d’encadrement du co�
 Les allègements de cotisations permettent ainsi d’exonérer au niveau du SMIC la totalité des cotisations et contributions obligatoires prélevées sur l’ensemble des salaires, qu’elles soient ou non affectées à la sécurité sociale, et qui sont payées par l’ensemble des employeurs relevant à titre principal du régime général à des taux et conditions identiques.
 
 <!-- p. 23 -->
-<!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
 
 #### Graphique 2 ● Évolution du taux effectif des cotisations patronales au niveau du SMIC
 
@@ -772,7 +755,6 @@ En parallèle des mesures de réduction des cotisations patronales, des réducti
 Les exonérations sociales sont composées de différents dispositifs : les allègements généraux de cotisations applicables à l’ensemble des salariés du privé, et les exonérations ciblées sur certains publics, secteurs ou implantations géographiques. Ces exonérations bénéficient aux entreprises quelle que soit leur taille, mais avec une surreprésentation des plus petites, du fait d’une plus forte proportion de salaires éligibles aux exonérations et de l’existence de dispositifs ciblés en leur faveur (cf. tableau 5).
 
 <!-- p. 24 -->
-<!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
 
 <!-- tableau id=p024-t074 pages=24 -->
 - **Titre** : Tableau 5 ● Masse salariale (secteur privé) et exonérations par taille d'entreprise en 2024
@@ -817,7 +799,6 @@ En 2025, les allègements généraux de cotisations sociales patronales sur les 
 -La réduction de 6 points des cotisations d’assurance maladie sur toutes les rémunérations inférieures ou égales à 2,5 SMIC versées par les employeurs éligibles à la réduction générale dégressive ainsi que par les employeurs relevant des régimes spéciaux de la RATP et de la SNCF et ceux dont les salariés relèvent du statut national du personnel des industries électriques et gazières (IEG), applicable depuis le 1er  janvier 2019. En 2024, ce seuil est figé à son niveau applicable au 31 décembre 2023. En 2025, cette réduction de cotisation n’est appliquée qu’aux rémunérations inférieures ou égales à 2,25 SMIC.
 
 <!-- p. 25 -->
-<!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
 
 En 2024, le coût des baisses de 1,8 points et de 6 points appliquées aux cotisations famille et maladie s’élève à 38,2 Md€ en incluant les régimes spéciaux et les travailleurs non-salariés. Il est estimé à 36,2 Md€ en 2025.
 
@@ -848,7 +829,6 @@ Il est à noter que les crédits budgétaires votés en loi de finances initiale
 [^8]: 8 Décret n° 2024-124 du 21 février 2024 portant annulation de crédits d’un montant de 10 Md€ pour 2024.
 
 <!-- p. 26 -->
-<!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
 
 #### 1.3.4. Les exonérations ciblées non compensées
 
@@ -881,7 +861,6 @@ Les exemptions d’assiette présentent les caractéristiques suivantes :
 -Ces dispositifs ont, à la différence des exonérations, un impact sur les droits sociaux contributifs des salariés (notamment en matière d’indemnités journalières, de prestations d’invalidité ou de rente d’accident de travail, de chômage et surtout de retraite). En effet, en diminuant l’assiette des cotisations, les exemptions ont des conséquences directes sur les droits des assurés, notamment en matière de retraite ou d’indemnités journalières. En effet, seules les assiettes soumises à cotisations de sécurité sociale ouvrent des droits à ces prestations, en permettant des reports au compte ou un salaire de référence plus élevés, qui seront pris en compte au moment d’ouvrir les droits.
 
 <!-- p. 27 -->
-<!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
 
 -Les exemptions de l’assiette n’ont, dans la plupart des cas, pas de conséquence sur la CSG et la CRDS. En effet, le principe de l’universalité de l’assiette des prélèvements sociaux est consubstantiel à la création de la CSG. Certains dispositifs n’en demeurent pas moins exclus à la fois de l’assiette des cotisations de sécurité sociale et de celle de la CSG, de la CRDS et du forfait social. Tel est notamment le cas des sommes perçues sous forme de titres restaurant, des chèques vacances dans les entreprises de plus de 50 salariés, du chèque emploi service universel (CESU) préfinancé et des avantages versés par les comités sociaux et économiques.
 
@@ -908,7 +887,6 @@ Parmi les revenus d’activité versées aux salariés, on peut distinguer :
 [^9]: 9 Indicateur 1.3 du REPSS « financement » 2025. 10 Arrêté du 4 septembre 2025 relatif aux frais professionnels déductibles pour le calcul des cotisations de sécurité sociale
 
 <!-- p. 28 -->
-<!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
 
 ces dernières années11, est dynamique : les sommes exemptées au titre de la participation et de l’intéressement sont ainsi passées de 8,7 Md€ en 2000 à 24,1 Md€ en 2024, soit une hausse annuelle moyenne de 4,3 %. Les enquêtes de la DARES sur la participation, l’intéressement et l’épargne salariale montrent que ces dispositifs bénéficient surtout aux salariés des grandes entreprises bien que des mesures récentes visent à favoriser le développement de ces dispositifs dans les plus petites entreprises ;
 
@@ -931,7 +909,6 @@ Les études, notamment de la DARES13, consacrées à l’évolution des pratique
 [^13]: 13 DARES : Les pratiques de rémunération des entreprises en 2007 : des formules hybrides tant pour les cadres que les non-cadres (Premières synthèses Informations n° 008-février 2010).
 
 <!-- p. 29 -->
-<!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
 
 #### 2.4. Dynamique globale et coût des exemptions d’assiette
 
@@ -959,7 +936,6 @@ Source : Estimations DSS à partir des données de l’enquête PIPA (DARES), de
 titres restaurant émis (Commission Nationale des Titres Restaurant)
 
 <!-- p. 30 -->
-<!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
 
 #### Graphique 3 ● Evolution de la masse salariale et de l’épargne salariale (base 100 en 2000)
 
@@ -1048,7 +1024,6 @@ Champ : Jusqu'en 2016, entreprises de 10 salariés ou plus du secteur marchand n
 Ainsi entre 2010 et 2018, le taux global de prélèvement de sécurité sociale, i.e. le taux effectif de cotisations et contributions de sécurité sociale après prise en compte des exonérations de cotisations employeur et de la part du revenu exemptée, se situait 43 % et 45 % pour un salarié rémunéré au salaire moyen. Depuis la baisse de 6 points du taux de cotisation maladie en contrepartie de la suppression du crédit d’impôt pour la compétitivité et l’emploi (CICE) en 2019, ce taux s’établit désormais aux alentours de 40 %.
 
 <!-- p. 31 -->
-<!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
 
 <!-- tableau id=p031-t054 pages=31 -->
 - **Titre** : Tableau 8 ● Cas d’un salarié rémunéré au salaire moyen soit 2,0 SMIC
@@ -1146,7 +1121,6 @@ Ces contributions portent :
 -Depuis 2008, sur les attributions de stock-options (contribution patronale au taux de 30 % et salariale au taux de 10 % actuellement) ou d’actions gratuites (contribution patronale au taux de 20 % -passée à 30% dans la LFSS 2025- sauf exception pour les PME et les ETI, et contribution salariale au taux de 10 % pour la fraction des gains d’acquisition supérieure à 300 000 euros, la CSG capital s’appliquant sur les gains inférieurs à ce montant, depuis la LFSS pour 2017). Dans un champ comparable, la loi de finances initiale pour 2025 introduit une contribution sociale salariale spécifique de 10 % applicable aux gains tirés des management packages, afin d’en aligner partiellement le traitement sur celui des revenus d’activité
 
 <!-- p. 32 -->
-<!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
 
 -Sur les indemnités versées en cas de rupture conventionnelle individuelle et de mise à la retraite d’office par l’employeur. L’article 4 de la LFRSS pour 2023 a en effet prévu l’application d’une contribution patronale spécifique au taux de 30 % pour ces deux types d’indemnités au 1er septembre 2023 ;
 
@@ -1171,7 +1145,6 @@ Les accessoires de salaires et ceux accordées aux salariés par les comités so
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
 
 #### Graphique 4 ● Différents taux de prélèvement
 
@@ -1192,7 +1165,6 @@ Ainsi depuis 2018 sont tenues de s’affilier les personnes qui tirent de la loc
 Le dispositif prévoit en outre la possibilité aux utilisateurs de plateformes de mandater celles-ci afin d’effectuer pour leurs comptes les démarches d’immatriculation, de déclaration de chiffre d’affaires et de paiement de cotisations sociales.
 
 <!-- p. 34 -->
-<!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
 
 L’administration a publié des fiches permettant de récapituler les règles sociales et fiscales s’appliquant à des activités entre particuliers14. En parallèle, la doctrine fiscale a clarifié la notion de co-consommation, confirmant que le remboursement des frais du covoiturage n’est pas soumis à prélèvements15.
 
@@ -1223,7 +1195,6 @@ imposition_des_sommes_e_11 16 Arrêté du 4 septembre 2025 relatif aux frais pro
 # PARTIE 2 : PRESENTATION DES MODIFICATIONS APPORTEES AUX DISPOSITIFS EXISTANTS ET DES NOUVEAUX DISPOSITIFS
 
 <!-- p. 37 -->
-<!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2025 -->
 
 ## 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2025
 
@@ -1250,7 +1221,6 @@ Les allègements généraux de cotisations patronales de sécurité sociale, qui
 L’éligibilité à ces dispositifs étant historiquement indexée sur le SMIC, le choc inflationniste intervenu à partir de 2021 et le dynamisme du niveau du SMIC qui en a résulté ont entrainé une hausse sans précédent de leur coût (+30% depuis 2021) qui dépasse 75 Md€ en 2024 (39,4 Md€ pour la réduction générale et 36 Md€ pour les réductions proportionnelles, en incluant les régimes spéciaux). En effet, la hausse du SMIC a notamment pour effet de renchérir ces réductions en favorisant un tassement de la distribution des salaires au voisinage du SMIC et en décalant le niveau de rémunération auquel elles s’éteignent.
 
 <!-- p. 38 -->
-<!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2025 -->
 
 Ce dynamisme fragilisant l’objectif prévu par l’article 21 de la loi de programmation des finances publiques 2023-2027, de stabilisation de la part que représentent les allègements de cotisations dans l’ensemble des recettes de la sécurité sociale, une première mesure a été adoptée en LFSS pour 202418 pour encadrer le coût des allègements généraux : les seuils d’éligibilité aux réductions proportionnelles ont été figés à leurs valeurs applicables au 31 décembre 2023, permettant une économie de l’ordre de 570 M€ pour 2024.
 
@@ -1285,7 +1255,6 @@ La mesure vise à répondre d’une part à la réduction des différences de tr
 [^18]: 18 Article 20 de la LFSS pour 2024. 19 Article 18 de la LFSS pour 2025.
 
 <!-- p. 39 -->
-<!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2025 -->
 
 #### 2.6. Réduction du périmètre de l’exonération spécifique des marins
 
@@ -1307,7 +1276,6 @@ Cette mesure vise à concentrer ce régime spécifique d’exonération au secte
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2025 -->
 
 marines renouvelables seul navire Lorsque l’effet financier des mesures est positif sur les comptes publics, il est précédé d’un +.
 
@@ -1342,7 +1310,6 @@ En complément, une contribution salariale libératoire de 10 % a été institu�
 L'article 6 de la loi n° 2025-199 de financement de la sécurité sociale pour 2025 prévoit une exonération de toutes les cotisations d’assurance vieillesse (régime de base, régime complémentaire et régime des prestations complémentaires de vieillesse) dues par les médecins libéraux exerçant en cumul emploi-retraite intégral dans les zones d'intervention prioritaire sur les revenus perçus en 2025, sous réserve que leur revenu professionnel soit inférieur à 70 000 € (montant fixé par décret n°2025-810 du 13 août 2025).
 
 <!-- p. 41 -->
-<!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2025 -->
 
 <!-- tableau id=p041-t093 pages=41 -->
 - **Titre** : Tableau 12 ● Synthèse
@@ -1353,7 +1320,6 @@ L'article 6 de la loi n° 2025-199 de financement de la sécurité sociale pour 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2025 -->
 
 L'article 4 du projet de loi portant transposition des accords nationaux interprofessionnels en faveur de l’emploi des salariés expérimentés et relatif à l’évolution du dialogue social prévoit une expérimentation de cinq ans portant sur la création d’un contrat de valorisation de l’expérience. Dans ce cadre, l’employeur serait exonéré de la contribution patronale spécifique de 30% sur les indemnités de mise à la retraite, et ce, pour les indemnités versées à compter du jour suivant la promulgation de la loi et jusqu’à trois ans après ce jour
 
@@ -1372,7 +1338,6 @@ Mesure non-compensée
 nels en faveur de l’emploi des salariés expérimentés et relatif à l’évolution du dialogue social
 
 <!-- p. 43 -->
-<!-- entete-page: 2 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette prévues pour l’exercice 2026 -->
 
 ## 2 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette prévues pour l’exercice 2026
 
@@ -1395,7 +1360,6 @@ A compter du 1er janvier 2026, les trois dispositifs composant les allègements 
 # TABLEAUX CHIFFRES
 
 <!-- p. 45 -->
-<!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
 
 ## 1 - Coûts des allègements généraux et des exonérations ciblées
 
@@ -1469,7 +1433,6 @@ Les tableaux suivants ne prennent pas en compte les dispositifs exceptionnels d�
 * : HORS DISPOSITIFS EXCEPTIONNELS D’EXONERATIONS ET D’AIDES AU PAIEMENT EN FAVEUR DES ENTREPRISES FRAGILISEES PAR LA CRISE
 
 <!-- p. 46 -->
-<!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
 
 <!-- tableau id=p046-t086 pages=46 -->
 - **Titre** : Tableau 14 ● Évolution spontanée 2024-2026 du coût des exonérations ciblées non-compensées – champs ROBSS
@@ -1504,7 +1467,6 @@ Champ allègements généraux (neutralisés par affectation de recettes fiscales
 EN MILLIONS D’EUROS, EN DROITS CONSTATES
 
 <!-- p. 47 -->
-<!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
 
 #### 1.2. Coût détaillé par branche
 
@@ -1576,7 +1538,6 @@ EN MILLIONS D’EUROS, EN DROITS CONSTATES
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
 
 <!-- tableau id=p048-t102 pages=48 -->
 - **Titre** : Tableau 17 ● Branche accidents du travail et maladies professionnelles – Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs ROBSS
@@ -1646,7 +1607,6 @@ EN MILLIONS D’EUROS, EN DROITS CONSTATES
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
 
 <!-- tableau id=p049-t089 pages=49 -->
 - **Titre** : Tableau 18 ● Branche famille- Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non-compensées – champs ROBSS
@@ -1718,7 +1678,6 @@ EN MILLIONS D’EUROS, EN DROITS CONSTATES
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
 
 <!-- tableau id=p050-t094 pages=50 -->
 - **Titre** : Tableau 19 ● Branche vieillesse – Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non-compensées – champs ROBSS
@@ -1788,7 +1747,6 @@ EN MILLIONS D’EUROS, EN DROITS CONSTATES
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
 
 <!-- tableau id=p051-t113 pages=51 -->
 - **Titre** : Tableau 20 ● Branche autonomie - Évolution 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non-compensées – champs ROBSS
@@ -1860,7 +1818,6 @@ EN MILLIONS D’EUROS, EN DROITS CONSTATES
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
 
 ### 2. Évolution spontanée pluriannuelle du coût des allègements généraux et des exonérations ciblées - Champs hors ROBSS
 
@@ -1894,7 +1851,6 @@ EN MILLIONS D’EUROS, EN DROITS CONSTATES
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
 
 ### 3. Coût spontané 202620 des allègements généraux et des exonérations ciblées compensées et non compensées – champ ROBSS et hors ROBSS
 
@@ -1969,7 +1925,6 @@ HORS DISPOSITIFS EXCEPTIONNELS D’EXONERATIONS ET D’AIDES AU PAIEMENT EN FAVE
 20Avec la prise en compte de la réforme de la réduction générale dégressive unique en vigueur à partir du 1er janvier 2026
 
 <!-- p. 54 -->
-<!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
 
 ### 4. Coût des exonérations relatives à la crise de la Covid-19
 
@@ -1992,7 +1947,6 @@ HORS DISPOSITIFS EXCEPTIONNELS D’EXONERATIONS ET D’AIDES AU PAIEMENT EN FAVE
 DISPOSITIFS EN MILLIONS D'EUROS
 
 <!-- p. 55 -->
-<!-- entete-page: 2 - Compensation 2024-2026 et solde de la compensation des exonérations ciblées -->
 
 ## 2 - Compensation 2024-2026 et solde de la compensation des exonérations ciblées
 
@@ -2050,7 +2004,6 @@ En millions d’euros
 Source : DSS/DB
 
 <!-- p. 56 -->
-<!-- entete-page: 2 - Compensation 2024-2026 et solde de la compensation des exonérations ciblées -->
 
 ### 2. Solde de la compensation des exonérations ciblées compensées
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -179,7 +178,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## TRAVAIL ET EMPLOI
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Travail et emploi Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -212,7 +210,6 @@ En outre, en réaction rapide et massive à la crise sanitaire et économique de
 L’année 2021 confortera le Fonds d’inclusion dans l’emploi (FIE) mis en place en 2018 regroupant au niveau régional les moyens d’interventions relatifs aux parcours emploi compétences, à l’insertion par l’activité économique et aux entreprises adaptées. Ce fonds permet aux préfets de région de disposer de marges de manœuvre conséquentes pour favoriser une meilleure articulation des outils de parcours individualisés d’accès à l’emploi et de s’adapter au plus près aux problématiques territoriales.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Travail et emploi Mission 9 -->
 
 Par ailleurs, dans le cadre du FIE, le Gouvernement a fait le choix, dès 2020, dans le cadre du plan #1jeune1solution, premier volet de France relance, de porter une attention toute particulière au public des jeunes afin de renforcer l’accès de ces dispositifs à des catégories de bénéficiaires fragilisés par les conséquences économiques de la crise sanitaire. Ainsi, et à la suite de la création de l’aide à l’embauche des jeunes de moins de 26 ans mise en œuvre depuis le 1er août 2020 dans le cadre du plan de relance, l’obligation de formation, le parcours d’accompagnement contractualisé vers l’emploi et l’autonomie (PACEA) ainsi que sa phase la plus intensive, la Garantie jeunes et le volontariat territorial en entreprises vont bénéficier de moyens supplémentaires en 2021 financés sur la mission « Plan de relance », en plus des crédits de la mission « Travail et emploi ».
 
@@ -235,7 +232,6 @@ Le programme 155 est le programme d’appui et de soutien aux politiques publiqu
 Hors masse salariale, le programme 155 porte pour l’essentiel les crédits dédiés à la communication, aux applicatifs informatiques ministériels, aux études et statistiques, au contentieux et à la gestion des ressources humaines du ministère chargé du Travail. Il porte également la subvention pour charges de service public de l’Institut national du travail, de l’emploi, et de la formation professionnelle (INTEFP), opérateur qui assure la formation initiale et continue des agents du ministère. En revanche, les crédits immobiliers, de fonctionnement courant et de bureautique et infrastructures informatiques ne sont plus portés par le programme 155, tant pour l’administration centrale que pour les services déconcentrés. Enfin, les crédits dédiés aux fonctions d’appui et de soutien du plan d’investissement dans les compétences (PIC), lancé en 2018 par le ministère, restent inscrits sur le programme 155 et sont identifiés au sein d’une action dédiée.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Travail et emploi Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### PRINCIPALES RÉFORMES
 
@@ -252,7 +248,6 @@ Face à la hausse prévisionnelle des entrées au chômage à venir, la formatio
 Par ailleurs, les questions de conditions de travail et de santé au travail seront au cœur des priorités du ministère du Travail, de l’emploi et de l’insertion en 2021. La crise sanitaire conforte la place essentielle de la protection de la santé et de la sécurité des travailleurs. La concertation menée au sein du Conseil d’orientation des conditions de travail
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Travail et emploi Mission 11 -->
 
 (COCT) s’est poursuivie et a pris de l’ampleur sous l’effet de la crise sanitaire. Les négociations interprofessionnelles ont également repris mi-juin 2020 et des réunions entre les partenaires sociaux sont prévues jusqu’en fin d’année.
 
@@ -275,7 +270,6 @@ En matière de lutte contre le travail illégal, l'objectif prioritaire de contr
 En matière de lutte contre la fraude au détachement, l’objectif prioritaire de contrôles de la prestation de services internationale demeure stable au niveau national.  Le renforcement de l’arsenal juridique se poursuit et les nouveaux outils introduits (amendes administratives, suspensions de la prestation de service international (PSI), fermetures administratives, responsabilité solidaire, etc.) seront mobilisés pour lutter contre les fraudes graves aux règles du détachement, au respect des règles du noyau dur ou aux droits des salariés.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Travail et emploi Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 Au-delà des fraudes complexes au détachement, les priorités résident également dans la lutte contre le recours aux faux statuts et les conditions indignes de travail et d’hébergement dont sont victimes particulièrement des travailleurs étrangers. Dans le prolongement des premiers enseignements de la crise sanitaire, un accent particulier sera porté sur le secteur agricole et les travailleurs saisonniers.
 
@@ -304,7 +298,6 @@ Enfin, en 2021, le ministère du Travail, de l’emploi et de l’insertion sera
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Travail et emploi Mission 13 -->
 
 ### OBJECTIF 2 : Dynamiser la négociation collective et améliorer les conditions du dialogue social (P111)
 
@@ -322,7 +315,6 @@ Enfin, en 2021, le ministère du Travail, de l’emploi et de l’insertion sera
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -364,7 +356,6 @@ Enfin, en 2021, le ministère du Travail, de l’emploi et de l’insertion sera
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Travail et emploi Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -405,7 +396,6 @@ Enfin, en 2021, le ministère du Travail, de l’emploi et de l’insertion sera
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 <!-- tableau id=p016-t254 pages=16 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -444,7 +434,6 @@ Enfin, en 2021, le ministère du Travail, de l’emploi et de l’insertion sera
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Travail et emploi Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -475,7 +464,6 @@ Enfin, en 2021, le ministère du Travail, de l’emploi et de l’insertion sera
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 <!-- tableau id=p018-t126 pages=18 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -514,7 +502,6 @@ Enfin, en 2021, le ministère du Travail, de l’emploi et de l’insertion sera
 ### MINISTRE CONCERNÉE : ÉLISABETH BORNE, MINISTRE DU TRAVAIL, DE L'EMPLOI ET DE L'INSERTION
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -541,7 +528,6 @@ Cette recherche de complémentarité sera amplifiée en 2021. En particulier, il
 - renforcer la coordination des différents acteurs du SPE dont l’action est aujourd’hui éclatée, grâce à une meilleure articulation entre Pôle emploi, les missions locales et les Cap emploi. L’objectif sera à la fois de simplifier le fonctionnement du SPE pour les usagers, de favoriser les mutualisations et d’accélérer la mise en œuvre des transformations structurelles nécessaires à la lutte contre le chômage. L’année 2021 sera marquée par la montée en charge, puis la généralisation du projet de rapprochement entre Pôle emploi et les Cap emploi à travers la mise en place d’un lieu d’accueil unique. Par ailleurs, l’action conjointe de Pôle emploi, des missions locales et de l’APEC dans le cadre du plan jeunes permettra de structurer et de développer plus avant les coopérations qui seront formalisées dans les prochains accords-cadres nationaux ;
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Accès et retour à l'emploi Programme n° 102 21 -->
 
 - améliorer et adapter l’offre de service de Pôle emploi en direction des demandeurs d’emploi (diagnostic approfondi et actualisé des besoins du demandeur d’emploi, offre personnalisée et différenciée en fonction des besoins, notamment pour les personnes les plus éloignées de l’emploi avec un effort accru vers l’accompagnement global et à destination des jeunes, mutation vers une approche de compétence) et des entreprises (mobilisation renforcée en faveur des secteurs qui connaissent des difficultés de recrutement) afin de faire face aux conséquences de la crise ;
 
@@ -560,7 +546,6 @@ Par ailleurs, les orientations et actions stratégiques de Pôle emploi telles q
 Dans la continuité de 2018, 2019 et 2020, l’année 2021 confortera la mise en place du Fonds d’inclusion dans l’emploi (FIE) regroupant au niveau régional les moyens d’interventions relatifs aux parcours emploi compétences, à l’insertion par l’activité économique et aux entreprises adaptées (aides au poste hors expérimentation et aide à l’accompagnement dans le cadre de la mise à disposition). Ce fonds permet de donner aux préfets de région de nouvelles marges de manœuvre pour favoriser une meilleure articulation des outils de parcours individualisés d’accès à l’emploi et s’adapter au plus près aux problématiques territoriales. Dans son plan de relance, le Gouvernement a de plus prévu de doter le fonds de Contrats initiative emploi (CIE) supplémentaires pour les jeunes à destination du secteur marchand, qui seront financés en 2021 sur la mission « Plan de relance ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### Parcours emploi compétences
 
@@ -581,7 +566,6 @@ Le Plan d'investissement dans les compétences (PIC) constitue, avec un budget d
 Plus généralement, l’année 2020 a vu la mise en œuvre d’une première vague de mesures du pacte d’ambition pour l’IAE, prolongement opérationnel de la concertation pilotée par le Conseil de l’inclusion dans l’emploi (CIE) et la DGEFP au premier semestre 2019 présentant cinq engagements et trente propositions, afin de répondre notamment à la trajectoire de croissance prévue dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté. Parmi les mesures mises en œuvre, on peut citer notamment le déploiement de la plateforme de l’inclusion qui offre une solution numérique d’orientation et de recrutement des personnes dans l’IAE. D’autres mesures, portées dans le cadre de la proposition de loi relative au renforcement de l’inclusion dans l’emploi par l’activité économique et à l’expérimentation « Territoires zéro chômeur », doivent permettre de libérer l’activité économique et de mobiliser la capacité de croissance des différentes catégories de structures de l’insertion par l’activité économique.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Accès et retour à l'emploi Programme n° 102 23 -->
 
 Si cette stratégie de croissance a été ralentie par la période de confinement liée à l’épidémie de Covid-19 et aux effets de la crise économique, le versement d’une aide d’urgence forfaitaire et d’une aide à la transformation, sur projet, via la mise en œuvre d’un fonds de développement de l’inclusion exceptionnel, doit permettre de conserver la trajectoire de création de 100 000 parcours en insertion d’ici 2022 tout en favorisant les investissements et la professionnalisation du secteur, au service du maintien et de la création d’emplois.
 
@@ -604,7 +588,6 @@ Ainsi, à côté des expérimentations en cours dans les entreprises adaptées (
 En parallèle de la réforme des entreprises adaptées, les transformations de la politique d’emploi des travailleurs handicapés sur ses autres segments (obligation de l’emploi des travailleurs handicapés, offre de services aux bénéficiaires et aux entreprises, etc.) se déploient progressivement avec l’objectif de développer toutes les opportunités de mises en emploi en faveur des personnes en situation de handicap.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Cette ambition est confortée par la réforme de l’obligation d’emploi des travailleurs handicapés (OETH) entrée en vigueur à compter du 1er janvier 2020. Elle permet de réaffirmer l’obligation d’emploi des travailleurs handicapés à 6% des effectifs et de réviser ses modalités en faveur de l’emploi direct des travailleurs handicapés. La sous-traitance auprès notamment des entreprises adaptées demeure valorisée et fortement encouragée par une simplification des modalités de calcul, plus justes et plus lisibles pour l’ensemble des acteurs de la chaîne.
 
@@ -621,7 +604,6 @@ Plusieurs programmes du Plan d'investissement dans les compétences (PIC) renfor
 Enfin, dans le contexte de crises sanitaire et économique, le 23 juillet 2020, le Premier ministre a présenté les mesures du plan « #1jeune1solution » qui renforce plusieurs dispositifs mis en œuvre dans le programme 102. Ainsi, à la suite de la création des aides exceptionnelles à l’alternance, lancées au 1er juillet 2020 et  à l’embauche des jeunes de moins de 26 ans, mise en œuvre depuis le 1er août 2020, de nombreux moyens supplémentaires vont être alloués à divers dispositifs, dont la création d’une nouvelle prestation d’accompagnement pour les jeunes décrocheurs de 16 à 18 ans (dans le cadre de l’obligation de formation) portée par l’Afpa « #Promo16-18, la route des possibles », le PACEA, la Garantie jeunes ou le volontariat territorial en entreprises (VTE). L’ensemble des mesures liées au plan #1jeune1solution est décrit et financé dans la mission budgétaire dédiée au plan France Relance. Ces crédits viennent ainsi accroître les financements dédiés à ces mesures au sein du programme 102.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Accès et retour à l'emploi Programme n° 102 25 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -650,7 +632,6 @@ Enfin, dans le contexte de crises sanitaire et économique, le 23 juillet 2020, 
 ### INDICATEUR 3.5 Part des travailleurs handicapés éligibles aux aides dans les entreprises adaptées hors expérimentation sortis en emploi durable
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -707,7 +688,6 @@ Précisions méthodologiques sur le modèle économétrique (données estimées)
 La performance de Pôle emploi au regard de cet indicateur est appréciée «  à conjoncture et structure de la DEFM constantes » à partir de l’écart entre le niveau observé de l’indicateur et son niveau simulé selon un modèle économétrique. L’appréciation de l’évolution de la performance s’appuie sur un modèle estimé sur le passé permettant de prédire le niveau des retours à l’emploi qui aurait été atteint sous les seuls effets de la conjoncture et de la structure de la DEFM. Les variables prises en compte dans la modélisation retenue reposent sur la saisonnalité, le niveau de chômage observé au sens du BIT, le taux d’évolution de l’emploi et la part des plus de 50 ans parmi les demandeurs d’emploi en catégories A ou B. L’écart entre l’évolution observée de la reprise d’emploi et cette évolution projetée donne alors une estimation de l’évolution de la performance réelle de Pôle emploi. [Ce modèle économétrique sera actualisé afin de mieux prendre en compte les effets de structure de la DEFM et de conjoncture.].
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 27 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -754,7 +734,6 @@ Commentaires :
 Les bénéficiaires du revenu de solidarité active (RSA) correspondent ici aux personnes ayant un droit ouvert au RSA, c’est-à-dire ayant un droit payable au RSA ou un droit suspendu pendant 4 mois maximum (notamment pour non respect des devoirs qui leur incombent, non renouvellement de déclaration trimestrielle de ressources, dépassement du seuil de ressources, ou parce que leur demande est en cours de traitement).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Les bénéficiaires de l’allocation de solidarité spécifique (ASS) correspondent ici aux personnes indemnisables au titre de l’ASS. Certaines sont effectivement indemnisées ; pour d’autres, le versement de l’allocation est suspendu, pour cause d’activité réduite notamment.
 
@@ -797,7 +776,6 @@ L’objectif visé par ces indicateurs est de renforcer la personnalisation des 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 29 -->
 
 Précisions méthodologiques
 
@@ -844,7 +822,6 @@ Les orientations et actions stratégiques de Pôle emploi telles que prévues da
 Toutefois, face à la hausse prévisionnelle des entrées au chômage à venir, la formation professionnelle des personnes en recherche d’emploi sera un levier pertinent de lutte contre le chômage en période basse du cycle économique. Il sera nécessaire d'adapter les formations aux caractéristiques des publics et aux secteurs et métiers d'avenir. Il est donc important de maintenir des objectifs ambitieux en période de crise pour entretenir l’employabilité des chômeurs au moment du retour de la croissance.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 2.2 – Taux de satisfaction des services rendus par Pôle Emploi aux usagers
 
@@ -924,7 +901,6 @@ Champ du 2ème sous-indicateur « entreprises » :
 Ensemble des entreprises ayant vécu au-cours de la semaine précédant la date d’envoi des questionnaires un des événements suivants : La rencontre entre l’entreprise et un conseiller Pôle emploi ; La promotion de profil ; La « proposition de contact, avec ou sans offre, par l’entreprise à un candidat » via la banque de profils ; La clôture de l’offre
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 31 -->
 
 Taux de réponse à l’enquête : 5 % en moyenne en 2014 (8 000 à 10 000 répondants par trimestre)
 
@@ -969,7 +945,6 @@ Dans le but d’améliorer l’accès et le retour à l’emploi durable, une di
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -1006,7 +981,6 @@ Les exigences qualitatives attachées aux PEC seront maintenues : systématisat
 Enfin, le volet qualitatif des CIE jeunes est actuellement en cours d'élaboration et se développera au cours de l'année 2021.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 33 -->
 
 ### INDICATEUR 3.2 – Taux d'insertion dans l'emploi à la sortie des structures d'insertion par l'activité économique
 
@@ -1042,7 +1016,6 @@ Les taux de sortie en emploi sont plus élevés dans les entreprises de travail 
 Compte tenu du rythme d’évolution constaté lors des années précédentes, malgré l’impact de la crise économique liée à l’épidémie de Covid-19, les prévisions 2020-2021 sont maintenues à la hausse par rapport aux cibles initialement retenues, en cohérence avec les objectifs fixés par la stratégie de prévention et de lutte contre la pauvreté du Gouvernement et le pacte d’ambition pour l’IAE présenté par le Conseil de l’inclusion dans l’emploi, qui visent à faire de l’IAE un levier important de l’inclusion des personnes éloignées de l’emploi. La trajectoire de croissance ambitieuse est maintenue pour le secteur, qui a bénéficié d’une aide d’urgence destinée à lui permettre de traverser cette crise en poursuivant sa transformation.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 3.3 – Taux de retour à l'emploi des travailleurs handicapés
 
@@ -1083,7 +1056,6 @@ Au vu de la crise sanitaire et de ses impacts économiques, les travailleurs han
 A ce stade, il n’est pas envisageable de fixer une cible 2021 concernant le taux de retour à l’emploi des travailleurs handicapés au motif qu’il s’agit d’un indicateur en cours de construction. En effet, les cibles des indicateurs de pilotage de l’offre de service intégrée Pôle emploi-Cap emploi en direction des demandeurs d’emploi handicapés vont faire l’objet d’un travail commun d’ici fin d’année 2020, pour validation par les signataires de la convention cadre conclue le 4 septembre entre l’État, Pôle emploi, l’Agefiph, le FIPHFP et Chéops. En second lieu, le contenu de l’offre de services intégrée Pôle emploi-Cap emploi est en cours d’expérimentation et de co-construction sur 19 sites pilotes depuis janvier 2020. Par conséquent, il semble prématuré à ce jour de fixer la cible de cet indicateur sans avoir au préalable clairement défini le contenu de l’offre sur laquelle il s’appuiera.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 35 -->
 
 ### INDICATEUR 3.4 – Taux de sortie vers l'emploi ou l'alternance des jeunes ayant bénéficié d'un parcours d'accompagnement
 
@@ -1129,7 +1101,6 @@ Les deux indicateurs présentés permettent d’apprécier les sorties positives
 L’objectif d’un accompagnement intensif permettant une sortie de parcours en emploi ou en alternance est maintenu dans un cadre où les moyens à destination des missions locales sont renforcés. Cependant, le contexte économique et sanitaire actuel et les incertitudes liées aux offres disponibles sur le marché du travail invitent à la stabilité des cibles fixées.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 3.5 – Part des travailleurs handicapés éligibles aux aides dans les entreprises adaptées hors expérimentation sortis en emploi durable
 
@@ -1162,7 +1133,6 @@ Toutefois, la réforme du cadre d’intervention a constitué un chantier consé
 Les prévisions sont donc réduites en 2020 de 1,5 à 1%, en 2021 de 2 à 1,5% et la cible 2023 de 2,5 à 2%.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1201,7 +1171,6 @@ Les prévisions sont donc réduites en 2020 de 1,5 à 1%, en 2021 de 2 à 1,5%
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1244,7 +1213,6 @@ Les prévisions sont donc réduites en 2020 de 1,5 à 1%, en 2021 de 2 à 1,5%
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 39 -->
 
 <!-- tableau id=p039-t226 pages=39 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1264,7 +1232,6 @@ Les prévisions sont donc réduites en 2020 de 1,5 à 1%, en 2021 de 2 à 1,5%
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1291,7 +1258,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1314,7 +1280,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1341,7 +1306,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1378,7 +1342,6 @@ Cette action a également pour objet le financement des allocations de solidarit
 Les dépenses de cette action recouvrent à la fois les dépenses d'intervention que sont la participation financière de l'État aux allocations versées aux demandeurs d'emploi, ainsi que les dépenses de fonctionnement relatives à Pôle emploi (essentiellement le versement de la subvention pour charges de service public).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -1428,7 +1391,6 @@ Les allocations dites de solidarité sont versées aux demandeurs d’emploi qui
 - Les effectifs (nombre d’allocataires mandatés) (1) sont recalculés sous la forme d’une moyenne annuelle afin d’assurer une meilleure cohérence de lecture entre dispositifs. Le chiffre ainsi calculé peut donc différer des flux réellement constatés.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 45 -->
 
 - (A) Allocation de solidarité spécifique (ASS)
 
@@ -1467,7 +1429,6 @@ Le dispositif d’indemnisation des intermittents du spectacle comprend en 2021 
 - le versement de l’allocation de fin de droits (AFD) (1,0 M€). L’AFD est versée depuis le 1er janvier 2009 pour une durée de 2, 3 ou 6 mois et un montant journalier de 30 € par jour.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### 2. Allocation équivalent retraite (AER) 2009 et 2010
 
@@ -1506,7 +1467,6 @@ Le montant des crédits prévus pour 2021 s’élève à 0,04 M€ en autorisat
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 47 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1533,7 +1493,6 @@ Cependant, afin de faire face aux conséquences de la crise sanitaire et permett
 Le tableau ci-dessous détaille les montants prévisionnels des dispositifs gérés par Pôle emploi pour le compte du ministère en charge de l’emploi.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 36,4 %
 
@@ -1571,7 +1530,6 @@ En 2021, les dispositifs et mécanismes du Fonds d’Inclusion dans l’Emploi s
 1/ En premier lieu, le recours aux emplois aidés, dans les secteurs marchand et non marchand, est accru dans le cadre du Programme 364 de la mission  "Plan de relance"  pour les publics jeunes.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 49 -->
 
 Il s’agit pour les personnes se retrouvant éloignés de l’emploi pour lesquelles les actions de formation qualifiante ne constituent pas une solution immédiate ou suffisante, de pouvoir bénéficier d’une mise en situation professionnelle ainsi que d’un accompagnement renforcé.
 
@@ -1594,7 +1552,6 @@ Cette enveloppe est complétée par un financement de 62 M€ sur le Programme 
 Pour réduire l’écart de taux de chômage des personnes en situation de handicap, qui est le double de celui de la population active, le Gouvernement a effectivement engagé une transformation profonde de la politique d’emploi des travailleurs handicapés sur l’ensemble de ses segments : simplification de l’obligation d’emploi ; refondation de la politique d’offre de service aux travailleurs handicapés et aux entreprises ; développement des compétences à travers notamment le plan d’investissement dans les compétences ; et enfin soutien au secteur adapté (3% de l’emploi des TH aujourd’hui) dans une approche rénovée.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La réforme des entreprises adaptées, qui s’accompagne d’un effort budgétaire important de l’État – avec un financement de 425,43 M€ (y compris les plans régionaux pour l’insertion des travailleurs handicapés), vise plus particulièrement à :
 
@@ -1631,7 +1588,6 @@ Dans la continuité des années précédentes qui ont marqué une première éta
 Dans le cadre du plan de relance, il est par ailleurs prévu d’augmenter le nombre de places disponibles en Garantie Jeunes de 50 000 afin de faire face aux effets négatifs de la crise sur l’emploi des jeunes peu qualifiés. Alors que les 100 000 entrées sont financées sur le programme 102, les 50 000 entrées supplémentaires sont financées sur la mission « Plan de relance ».
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 51 -->
 
 Deux dispositifs dits de « deuxième chance » sont également destinés aux jeunes de moins de 26 ans éloignés de l’emploi et / ou sortis du système scolaire sans qualification ni diplôme  : les écoles de la deuxième chance (E2C) et l’établissement public d’insertion de la défense (EPIDe).
 
@@ -1652,7 +1608,6 @@ La prise en charge d’une fraction des rémunérations versées par les entrepr
 Dans le contexte de la stratégie nationale de prévention et de lutte contre la pauvreté et de la proposition de loi relative au renforcement de l’inclusion dans l’emploi par l’activité économique et à l’expérimentation «  territoire zéro chômeur de longue durée », l’État poursuit l’accompagnement de cette expérimentation par le biais de sa contribution au fonds national d’expérimentation territoriale contre le chômage de longue durée et au fonctionnement de l’association gestionnaire.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p052-t150 pages=52 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1707,7 +1662,6 @@ Un montant de 2 298,66 M€ en autorisations d’engagement et de 2 240,70 M�
 - le soutien de l’État au secteur de l’aide sociale à hauteur de 8,43 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 53 -->
 
 ### Sous-action
 
@@ -1744,7 +1698,6 @@ Fortement mobilisée lors de la crise sanitaire afin d’assurer un déploiement
 En effet, l’opérateur versera une partie des nouvelles aides qui assureront des solutions vers l’emploi aux populations victimes des conséquences de la crise sanitaire : Activité partielle de droit commun et de longue durée, déploiement de l’aide à l’embauche des jeunes et de l’aide à l’embauche des travailleurs handicapés ou encore paiements des primes exceptionnelles à l’apprentissage et aux contrats de professionnalisation. De plus l’ASP continuera à assurer la gestion des contrats aidés et du Parcours contractualisé d’accompagnement vers l’emploi et l’autonomie, dispositifs qui seront renforcés en 2021.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les crédits prévus en 2021 en vue de couvrir les frais de gestion des dispositifs s’établissent à 54,90 M€ en autorisations d’engagement et en crédits de paiement soit une augmentation de 11,4 M€ par rapport à la loi de finances initiale pour 2020.
 
@@ -1753,7 +1706,6 @@ Les crédits prévus en 2021 en vue de couvrir les frais de gestion des disposit
 Des éléments complémentaires figurent dans la partie « opérateurs » du projet annuel de performances du programme 154 « économie et développement durable de l’agriculture, de la pêche et des territoires » de la mission « agriculture, pêche, alimentation, forêt et affaires rurales », ainsi que dans la partie « opérateurs » du présent programme.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 55 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -1794,7 +1746,6 @@ Les paramètres suivants ont été retenus pour chaque année :
 Les crédits prévus en PLF 2021 au titre des CUI-CIE s’élèvent à 2,38  M€ en crédits de paiement, permettant de financer le coût en 2021 des prescriptions de contrats en Outre-Mer de 2019 et 2020, qui peuvent être, à titre dérogatoire, organisées par fongibilité avec les parcours emploi-compétences.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le calcul de ce coût repose sur des entrées 2019-2020 dont le financement a été assuré par fongibilité de crédits PEC. Les paramètres de calcul sont les suivants :
 
@@ -1845,7 +1796,6 @@ Les crédits d’intervention de cette sous-action couvrent le financement par l
 - le soutien de l’État au secteur de l’aide sociale à hauteur de 8,43 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 57 -->
 
 En plus des dispositifs précités, le programme 102 porte également une mesure en faveur des jeunes sur l’action 2 présentée au niveau des dépenses de fonctionnement et d’investissement : le versement de la subvention pour charges de service public en faveur de l’établissement public de la défense (EPIDe) à hauteur de 62,44  M€ en autorisations d’engagement et en crédits de paiement (dotation de fonctionnement + dotation d’investissement).
 
@@ -1876,7 +1826,6 @@ DÉPENSES D’INTERVENTION
 Le secteur de l’IAE permet le retour vers l’emploi de personnes rencontrant des difficultés sociales et professionnelles particulières qui les éloignent souvent durablement de l’emploi. Il offre un accompagnement renforcé et global intégrant une logique d’insertion professionnelle forte par une mise en situation de travail avec une dimension sociale (levée des freins périphériques à l’emploi) indispensable compte tenu des caractéristiques des publics embauchés.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La subvention de l’État permet de pallier la moindre productivité des salariés dans le cadre d’une activité marchande et de prendre en charge une partie du coût de l’accompagnement renforcé. Le fonds départemental de l’insertion peut être mobilisé pour soutenir la création ou le développement de projets de structures d’insertion par l’activité économique. Il peut également contribuer à la consolidation du modèle économique de ces structures en cas de difficultés conjoncturelles.
 
@@ -1911,7 +1860,6 @@ De plus, le plan d’investissement dans les compétences (PIC) permettra d’au
 Les dotations pour 2021 constituent un effort exceptionnel de l’État en direction du secteur. Elles représentent ainsi une hausse de 144 M€ par rapport à 2020. Ce sont ainsi 104 500 ETP qui seront financés (soit environ + 20 000 aides au poste par rapport à la programmation 2020). Les crédits du programme 102 présentés ici, auxquels s’ajouteront 42 M€ prévus dans la mission « Plan de relance » du programme 364, contribueront notamment au financement de l’embauche de 35 000 jeunes en 2021 dans les structures de l’IAE.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 59 -->
 
 Les aides au poste indiquées ci-dessous tiennent compte du fait que les ETTI ont engagé un effort substantiel avec une baisse de 10 % de l’aide au poste. Parallèlement, les coûts unitaires incluent une modulation moyenne de 5% ainsi qu'une revalorisation du niveau du SMIC anticipé comme suit :
 
@@ -1974,7 +1922,6 @@ Les entreprises d’insertion bénéficient d’une aide au poste (article R. 51
 202,6 M€ sont prévus en autorisations d’engagement et en crédits de paiement sont prévus pour les EI
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Les entreprises de travail temporaire d’insertion (ETTI)
 
@@ -2023,7 +1970,6 @@ Les contrats de professionnalisation inclusion sont des dispositifs expérimenta
 Avec une aide au poste réduite en remplacement du dispositif actuel de renouvellement de CDDI avec une aide à taux plein, les personnes de plus de 55 ans en parcours en ACI et en EI bénéficient avec ce contrat d’une dérogation à la limitation de durée de l’agrément de 24 mois, afin de les amener jusqu’à leur départ en retraite. Plutôt que d’y parvenir par une succession de CDDI, il est proposé de supprimer cette dérogation et de la remplacer par un «  CDI inclusion pour les publics seniors », dont l’aide au poste serait équivalent à 70% de l’aide actuelle, ce qui aboutit à un effet prix de 30%. Cette mesure aura également pour effet de garantir que les postes d’insertion financés à 100% soient intégralement utilisés à un effet « tremplin ».
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 61 -->
 
 <!-- tableau id=p061-t133 pages=61 -->
 | Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
@@ -2074,7 +2020,6 @@ L’entrée en vigueur, en 2019, de la bascule du crédit d'impôt compétitivit
 Pour les AI, ainsi que pour les ACI dont les structures porteuses ne sont pas publiques, cette exonération spécifique a été supprimée à partir du 1er janvier 2019, car le droit commun des allègements généraux devenait globalement plus avantageux. Leur exonération est donc dorénavant compensée à la Sécurité sociale par la voie fiscale.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 En revanche, les ACI dont les structures porteuses sont publiques ne sont pas éligibles aux allègements généraux, si bien que leur exonération spécifique a été maintenue et continue de faire l’objet d’une compensation à la sécurité sociale par des crédits du budget de l’emploi.
 
@@ -2113,7 +2058,6 @@ Les montants d’aide au poste déterminés pour l’année 2021 sont les suivan
 - 16 303 € pour les plus de 55 ans.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 63 -->
 
 <!-- tableau id=p063-t144 pages=63 -->
 - **Titre** : MAD
@@ -2164,7 +2108,6 @@ Le coût total des aides au poste finançant l’embauche en CDI des salariés d
 5/ L’aide au poste finançant les ETP dans les « Entreprise adaptée pro-inclusion ». Ces entreprises ont été créées en 2020 sur le principe d’une mixité entre public en situation de handicap et travailleurs valides  : pour un ETP travailleur handicapé créé, un ETP travailleur valide devra également être recruté. L’aide au poste constitue une subvention salariale et s’élève à 12 207 € en 2021.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p064-t132 pages=64 -->
 - **Titre** : EA pro-inclusion
@@ -2209,7 +2152,6 @@ Un montant de 4,61 M€ en autorisations d’engagement et en crédits de paiem
 Le parrainage vise à faciliter l'accès ou le maintien dans l'emploi de demandeurs d'emploi rencontrant des difficultés d'insertion professionnelle, notamment les jeunes, en organisant leur accompagnement par des personnes bénévoles formées à cet effet.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 65 -->
 
 La dépense en PLF 2021 s'élève à 5 M€ en autorisations d'engagement et en crédits de paiement.
 
@@ -2236,7 +2178,6 @@ Ce montant intègre un financement de 20 M€ dédié à la mise en œuvre de l
 Cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - Les écoles de la deuxième chance
 
@@ -2269,7 +2210,6 @@ La prise en charge d’une fraction des rémunérations versées par les entrepr
 Le fonds est financé par l’État, ainsi que par les collectivités territoriales, les EPCI, les groupes de collectivités territoriales et les organismes publics et privés mentionnés au I de l’article 1er de la loi volontaires pour participer à l’expérimentation.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 67 -->
 
 Afin de poursuivre la montée en charge dans les territoires participant à l’expérimentation, il est prévu de financer 1 519 emplois en 2021 dans le cadre de l’expérimentation. Ceci inclut l’extension du dispositif dans plusieurs territoires, actuellement débattue par le Parlement dans le cadre de la proposition de loi relative au renforcement de l’inclusion dans l’emploi par l’activité économique et à l’expérimentation « territoire zéro chômeur de longue durée ». L’extension de l’expérimentation vise un objectif d’au moins 60 territoires pour 2022. La participation de l’État prévue en PLF 2021 permettra donc de financer les emplois liés aux extensions de territoires.
 
@@ -2309,7 +2249,6 @@ DOTATION EN FONDS PROPRES
 Sur le Programme 102, le Plan d'investissement dans les compétences (PIC) contribue à l'objectif d'accompagnement de formation d'un million de jeunes d'ici 2022. Le Parcours d’accompagnement contractualisé vers l’emploi et l’autonomie (PACEA) est le support de cette ambition du PIC.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p068-t150 pages=68 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2349,7 +2288,6 @@ L’organisation de ce parcours est portée par les missions locales avec l’ap
 En 2020, les missions locales se sont engagées pour l’accompagnement de 100 000 jeunes bénéficiaires (99 911 en 2019). En 2021, les crédits prévus en PLF permettront le maintien de cet objectif ambitieux de 100 000 nouveaux jeunes accompagnés, dans le cadre plus global porté par la stratégie nationale de prévention et de lutte contre la pauvreté. Dans le cadre du plan de relance, un objectif de 50 000 jeunes supplémentaires est fixé aux missions locales pour 2021, portant le total à 150 000 jeunes accompagnés en 2021. Les crédits supplémentaires dédiés à ces entrées sont prévus sur  le programme 364 de la mission « Plan de relance ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 69 -->
 
 Les jeunes en Garantie jeunes bénéficient d’une allocation d’un montant maximal équivalent au revenu de solidarité active (RSA), hors forfait logement. Cette allocation est versée pendant un an renouvelable. Elle est dégressive à partir du moment où le jeune déclare un revenu supérieur à 300 € net par mois. L’allocation est nulle lorsque que le revenu net du jeune atteint 80 % du SMIC brut.
 
@@ -2380,7 +2318,6 @@ Les crédits prévus au PLF 2021 pour la partie accompagnement de la Garantie je
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le coût de l’allocation est calculé pour un stock moyen mensuel de 111 735 bénéficiaires, incluant les renouvellements. Le montant total de l’allocation s’élève alors à 461,27 M€. Le stock moyen mensuel est plus élevé que l’objectif de 100 000 jeunes suivis en raison du décalage des entrées sur la fin d’année en 2020, suite à la crise sanitaire, qui impacte le stock de bénéficiaires en 2021.
 
@@ -2416,7 +2353,6 @@ Les crédits prévus au PLF 2021 au titre de cette allocation sont de 82 M€ e
 Aucun crédit n'est porté sur le programme 102 au PLF 2021, cette action étant financée par le programme 364 de la mission "plan de relance".
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 71 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2464,7 +2400,6 @@ Enfin, l'EPIDe bénéficie sur le programme 102 d'une SCSP de 61,8 M.
 Le schéma d'emplois des opérateurs du programme 102 est nul en 2021.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p072-t165 pages=72 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -2483,7 +2418,6 @@ Le schéma d'emplois des opérateurs du programme 102 est nul en 2021.
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 73 -->
 
 ## OPÉRATEURS
 
@@ -2521,7 +2455,6 @@ En gestion, une dotation d’investissement de 0,6 M€ pourrait s’y ajouter 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLF 2021 -->
 
 Pour rappel, le total des SCSP inscrites en LFI 2020 est supérieure au montant effectivement versé dans le compte de résultat du fait de la mise en réserve d'une partie des crédits. Au PLF 2021, le montant total des SCSP prévues pour les programmes 102 et 147 s’élève à 93,84 M€.
 
@@ -2566,7 +2499,6 @@ Pôle emploi est chargé des principales missions suivantes (art. L. 5312-1 du c
 En application de l’article L. 5312-3 du code du travail, une convention pluriannuelle tripartite est conclue entre l’État, l’Unédic et Pôle emploi, afin de définir les objectifs assignés à l’opérateur au regard de la situation de l’emploi et au vu des moyens prévisionnels qui lui sont alloués.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 75 -->
 
 Conformément à l’article L. 5312-7 du code du travail, l’activité de Pôle emploi est retracée dans le cadre des quatre sections budgétaires non fongibles suivantes :
 
@@ -2606,7 +2538,6 @@ Pôle emploi sera également amené à poursuivre le développement des partenar
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLF 2021 -->
 
 Au total, le financement de Pôle emploi par l'État est porté par les programmes 102 et 103. Le programme 102 porte la subvention pour charges de service public (SCSP) et des dépenses de transfert correspondant aux diverses allocations pour les demandeurs d'emplois que Pôle emploi gère en compte de tiers et qui sont inscrites dans sa section 2. Le programme 103 porte uniquement des dépenses de transfert correspondant au financement par l'État de dispositifs faisant l'objet de conventions entre l'État et Pôle emploi (contrats de sécurisation professionnel notamment), des dispositifs gérés pour le compte de l'État et les dépenses de formation réalisée dans le cadre du plan d'investissement dans les compétences (PIC) qui apparaissent dans la section 3 d'intervention.
 
@@ -2653,7 +2584,6 @@ Le plafond d’emploi s’établit à date à 49 428 emplois sous plafond pour 
 ### MINISTRE CONCERNÉE : ÉLISABETH BORNE, MINISTRE DU TRAVAIL, DE L'EMPLOI ET DE L'INSERTION
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2682,7 +2612,6 @@ Dès les annonces de déconfinement progressif, synonyme de reprise d’activit�
 Le programme 103 permet la poursuite des démarches d’accompagnement des branches professionnelles et des entreprises afin de répondre aux enjeux sur les besoins en compétences, à court et à moyen termes compte tenu de l’impact des transitions numérique et écologique, dans le cadre d’engagements de développement de l’emploi et des compétences (EDEC) nationaux ou territoriaux, lesquels ont été renforcés grâce au Plan d’investissement dans les compétences (PIC). Il permet également de conforter les TPE/PME dans leur processus de recrutement via notamment la prestation « conseil en ressources humaines des TPE/PME », cofinancée par l’État. Ces démarches sont souvent innovantes, partenariales et apportent un appui significatif à des projets qui ne se réaliseraient pas sans l’appui ou l’incitation de l’État. Dans le contexte de la crise actuelle, un travail de priorisation des actions contenues dans les EDEC est en cours pour prendre en compte les enjeux RH nés de la crise.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de PRÉSENTATION STRATÉGIQUE Programme n° 103 l'emploi 79 -->
 
 Par ailleurs, aux accords EDEC s’ajoute depuis juin 2020 également dans le cadre du PIC, un accompagnement des branches professionnelles en termes de diagnostic RH dans le contexte de la crise sanitaire. L’objectif de ces diagnostics est de permettre d’établir rapidement un État des lieux de la situation de leurs entreprises en termes d’emploi et de formation, afin que des actions répondant aux enjeux identifiés puissent être mises en œuvre à brève échéance.
 
@@ -2703,7 +2632,6 @@ Un rattrapage est en cours qui devrait permettre de résorber une grande partie 
 Face à la hausse prévisionnelle des entrées au chômage à venir, ces différentes actions sont essentielles car  la formation professionnelle des personnes en recherche d’emploi représente un levier pertinent de lutte contre le chômage en période basse du cycle économique. Les formations seront à la fois adaptées aux caractéristiques des publics accueillis et aux priorités sectorielles du Plan de relance. Le PIC bénéficiera, outre les financements prévus en PLF 2021 sur le programme 103, de financements supplémentaires financés sur la mission « Plan de relance » (programme 364).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### Stimuler l’emploi et la productivité
 
@@ -2730,7 +2658,6 @@ Au-delà de ses missions de répartition des fonds, France compétences dispose 
 Compte tenu de la crise sanitaire et économique, l’établissement est également confronté à une perte de ses ressources, assises sur une masse salariale des entreprises en réduction en 2020. Pour répondre à l’ensemble de ces difficultés, au titre du PLF 2021, il est envisagé une dotation exceptionnelle de l’État à l’établissement d’un montant de 750 millions d’euros, financée sur la mission « Plan de relance ».
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de PRÉSENTATION STRATÉGIQUE Programme n° 103 l'emploi 81 -->
 
 En parallèle, Le conseil d’administration quadripartite de France compétences sera en charge de mettre en œuvre différentes mesures de régulation afin de présenter un budget à l’équilibre financier dès 2022 et d’assurer ensuite un équilibre financier pérenne de l’opérateur en charge d’une enveloppe de 10 Md€.
 
@@ -2764,7 +2691,6 @@ Ainsi, entre le 1er octobre 2020 et le 31 janvier 2021, le montant alloué
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2803,7 +2729,6 @@ Dénominateur : Nombre d’organismes dont le chiffre d’affaires formation d�
 En 2017, la réforme du système de financement de la formation professionnelle introduite par la loi de 2014 a conduit à modifier le dénominateur de l’indicateur. En effet, depuis le 1er janvier 2015, le système de financement de la participation des employeurs est modifié et les contributions des employeurs au développement de la formation professionnelle sont simplifiées. Le contrôle des déclarations des employeurs a été progressivement supprimé. Ce type de contrôle pouvait intervenir jusqu’au 31 décembre 2017. Compte tenu de cette situation, le dénominateur de l’indicateur a été redéfini.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 83 -->
 
 Biais connu : le numérateur intègre les contrôles réalisés dans le cadre du FSE et de l’IEJ qui ne sont pas prescrits par le Ministère chargé de l’emploi mais par la Commission interministérielle de coordination des contrôles (CICC) dont la complexité peut être importante et les contrôles menés au titre de l’apprentissage.
 
@@ -2826,7 +2751,6 @@ Par ailleurs, aux accords EDEC s’ajoute depuis juin dernier, dans le contexte 
 Afin de maintenir les emplois et de prévenir les licenciements économiques, les entreprises contraintes à réduire totalement ou partiellement leur activité peuvent recourir au dispositif d’activité partielle. Le dispositif de l’activité partielle a été profondément réformé en 2020 dans le cadre de la crise sanitaire et a été complété d’un dispositif d’activité partielle de longue durée dans le cadre du plan de relance. Il constitue un outil permettant de répondre, pour des territoires et des secteurs d’activité divers, à des situations de crise (sinistre, intempérie ou toute autre circonstance à caractère exceptionnel) et aux difficultés conjoncturelles en jouant un rôle contra-cyclique.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 2.1 – Nombre d'accords d'engagements pour le développement de l'emploi et des compétences (EDEC) en cours
 
@@ -2875,7 +2799,6 @@ Numérateur: nombre d'entreprises de 1 à 50 salariés ayant eu recours à l'act
 Dénominateur: nombre total d'entreprises ayant eu recours à l'activité partielle.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 85 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2898,7 +2821,6 @@ Afin de garantir la pleine efficience de ces fonds de revitalisation, l’État 
 Le contrat de sécurisation professionnelle (CSP) est applicable dans les entreprises ou groupes de moins de 1 000 salaries ainsi que dans les entreprises en situation de redressement ou liquidation judiciaire, quelle que soit leur taille. Il apporte une garantie de niveau de ressources et un accompagnement renforcé vers l’emploi, notamment par un accès favorisé à la formation. Les partenaires sociaux ont renégocié la convention relative au CSP, le 26 janvier 2015, afin de le rendre plus efficace, notamment en facilitant le recours aux périodes de travail en cours d’accompagnement, en créant un droit opposable aux formations permettant un accès à l’emploi et en développant des incitations financières au reclassement.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 3.1 – Taux d'appropriation de la revitalisation par les entreprises
 
@@ -2959,7 +2881,6 @@ Concernant le taux de recours, la cible est à la baisse afin d’accentuer enco
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 87 -->
 
 Précisions méthodologiques
 
@@ -3007,7 +2928,6 @@ Le sous-indicateur relatif au nombre de contrats d’apprentissage conclus au 31
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -3056,7 +2976,6 @@ Numérateur : nombre de sortants occupant un emploi sept mois après leur sorti
 Dénominateur : nombre de sortants de CFA ou de section d’apprentissage en année terminale d’un cycle, ne poursuivant pas leurs études initiales (en voie scolaire ou en apprentissage).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 89 -->
 
 Le taux d’insertion dans l’emploi est mesuré 7 mois après la fin de l’année scolaire. Il prend en compte les apprentis sortis de CFA en année terminale ayant ou non obtenu le diplôme préparé.
 
@@ -3101,7 +3020,6 @@ Point d'attention: à partir de l'exercice 2021, les données de "réalisation" 
 En raison de la crise sanitaire et des conséquences économiques qu’elle engendre, il est préférable de rester prudent dans les projections cibles pour 2021. Ainsi les estimations en terme de taux d’insertion post apprentissage pour cette année restent conformes aux années précédentes. Les projections 2023 devraient être en légère hausse, compte-tenu des effets attendus du plan de relance.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -3157,7 +3075,6 @@ Numérateur : Nombre de formations au bénéfice de personnes en recherche d’
 Dénominateur : Nombre de formations au bénéfice des personnes en recherche d’emploi inscrites à Pôle Emploi
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 91 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3205,7 +3122,6 @@ Numérateur : Nombre de formations au bénéfice de personnes en recherche d’
 Dénominateur : Nombre de formations au bénéfice des personnes en recherche d’emploi de moins de 26 ans,
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Pour le 3ème sous indicateur :
 
@@ -3257,7 +3173,6 @@ Mode de calcul : ratio entre numérateur et dénominateur
 Est définie comme formation certifiante, une formation ayant comme objectif : « certification ».
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 93 -->
 
 Pour le 1 er   sous indicateur :
 
@@ -3298,7 +3213,6 @@ D’ailleurs, les travaux de recherche empiriques tendent à montrer que les eff
 Face à la hausse prévisionnelle des entrées au chômage à venir, la formation professionnelle des personnes en recherche d’emploi est donc un levier pertinent de lutte contre le chômage en période basse du cycle économique. Toutefois, il sera nécessaire d’adapter les formations aux caractéristiques des différents publics.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3325,7 +3239,6 @@ Face à la hausse prévisionnelle des entrées au chômage à venir, la formatio
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 95 -->
 
 <!-- tableau id=p095-t136 pages=95 -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -3348,7 +3261,6 @@ Face à la hausse prévisionnelle des entrées au chômage à venir, la formatio
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3372,7 +3284,6 @@ Face à la hausse prévisionnelle des entrées au chômage à venir, la formatio
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 97 -->
 
 <!-- tableau id=p097-t136 pages=97 -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -3394,7 +3305,6 @@ Face à la hausse prévisionnelle des entrées au chômage à venir, la formatio
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p098-t226 pages=98 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3412,7 +3322,6 @@ Face à la hausse prévisionnelle des entrées au chômage à venir, la formatio
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 99 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3451,10 +3360,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 101 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3481,7 +3388,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -3496,7 +3402,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 103 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3513,7 +3418,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -3542,7 +3446,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 105 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3590,7 +3493,6 @@ Les crédits d’intervention destinés à cette sous-action s’élèvent à 36
 - des emplois francs, pour un montant de 317,09M€ en autorisations d’engagement et un montant de 107,23 M€ en crédits de paiement.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### 1 - L’appui aux filières, aux branches et aux entreprises
 
@@ -3619,7 +3521,6 @@ De manière exceptionnelle, l’État peut également financer :
 Enfin, le dispositif du Fonds national pour l’emploi « FNE-Formation » est habituellement financé par les crédits dédiés à  l’appui aux filières, branches et entreprises. Néanmoins, ce dispositif a été fortement mobilisé et adapté durant la crise sanitaire afin d’assurer le financement de la formation des salariés placés en activité partielle. Il fait l’objet d’un abondement spécifique de 588 M€ de crédits en 2021, inscrits sur la mission « Plan de relance », en lien avec les crédits dédiés à l’activité partielle. Par conséquent, le dispositif est intégralement financé en PLF 2021 sur le programme «cohésion sociale et territoriale » (364) de la mission "Plan de relance" et aucun crédit n’est inscrit à ce titre dans cette sous-action.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 107 -->
 
 Il est prévu au PLF 2021 une dotation globalisée de 48,51M€ en autorisation d’engagement et de 55,46M€ en crédits de paiement, dont 14M€ en AE/CP au titre des contrats de plan État-régions en autorisations d’engagement et en crédits de paiement.
 
@@ -3658,7 +3559,6 @@ Les crédits à destination des mesures d’âge permettent le financement :
 En nomenclature, ces dépenses constituent un transfert aux ménages et aux entreprises.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### 1.1. Les allocations spéciales du fonds national de l’emploi (ASFNE)
 
@@ -3709,7 +3609,6 @@ Les actions de reclassement des salariés regroupent :
 - les dispositifs d’exonérations de cotisations sociales en bassins d’emploi à redynamiser (BER) et en zones de restructuration de la Défense (ZRD).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 109 -->
 
 ### 2.1. L’activité partielle
 
@@ -3747,7 +3646,6 @@ Une dotation de 3,30 M€ en autorisations d’engagement et en crédits de pai
 Cette dépense constitue, en nomenclature, un transfert aux ménages.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### 2.3. Les cellules d’appui à la sécurisation professionnelle (CASP)
 
@@ -3780,7 +3678,6 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 Les zones de restructuration de la défense (ZRD) ont été instaurées afin d’accompagner les conséquences économiques de la réorganisation de la carte militaire, par le biais d’exonérations fiscales et sociales accordées aux entreprises qui s’installent et créent de l’activité dans ces zones en reconversion.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 111 -->
 
 L’avantage consiste en une exonération de cotisations patronales d’assurance maladie et vieillesse et d’allocations familiales. L’exonération est totale dans la limite de 1,4 SMIC. Au-delà, l’exonération est dégressive et devient nulle pour une rémunération égale ou supérieure à 2,4 SMIC.
 
@@ -3826,7 +3723,6 @@ Dans ce contexte, le programme 103 porte le financement :
 Les crédits de l’action n°2 intègrent enfin la compensation par l’État des missions de service public mises en œuvre par l’Agence nationale pour la formation professionnelle des adultes (AFPA) et Centre INFFO.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p112-t162 pages=112 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3861,7 +3757,6 @@ Une dotation de 0,96 M€ en autorisations d’engagement et en crédits de pai
 Cette dépense constitue, en nomenclature, un transfert aux entreprises et aux autres collectivités.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 113 -->
 
 ### Sous-action
 
@@ -3902,7 +3797,6 @@ La subvention pour charges de service public de l’État à l’AFPA s’élèv
 Le Centre pour le développement de l’information permanente (Centre INFFO) est une association loi 1901 à but non lucratif créée par le décret n°76-203 du 1er mars 1976, qui constitue l’échelon national de l’information et de la documentation dans le domaine de la formation professionnelle.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Il a pour mission d’élaborer, de capitaliser et de diffuser l’information et la documentation d’intérêt national à destination des pouvoirs publics, des partenaires sociaux et des professionnels de l’orientation et de la formation. Il est également chargé de développer et de diffuser des supports d’information, de formation et de documentation à destination du grand public via des portails Internet.
 
@@ -3937,7 +3831,6 @@ Une dotation de 594,9 M€ est prévue en PLF 2021 en autorisations d’engagem
 Cette dépense constitue en nomenclature un transfert aux ménages, aux collectivités et autres collectivités.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 115 -->
 
 ### 2. L’aide unique aux employeurs d’apprentis
 
@@ -3974,7 +3867,6 @@ Une partie des crédits des contrats de plan État-régions (CPER) permet de sub
 - des agences régionales d’amélioration des conditions de travail (ARACT).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Une dotation de 20 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF 2021 pour financer le soutien à ces associations.
 
@@ -4016,7 +3908,6 @@ Les dispositifs mis en œuvre dans le cadre de cette action visent à favoriser 
 L'ensemble des dépenses portées par cette action sont des dépenses d'intervention.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 117 -->
 
 ### Sous-action
 
@@ -4059,7 +3950,6 @@ Le dispositif consiste en une exonération de cotisations patronales de sécurit
 L’exonération est sans limitation de durée sur les contrats concernés, mais le dispositif a été fermé pour les nouvelles embauches en LFSS pour 2008. L’article 141 de la LFI pour 2014 a de plus introduit un plafonnement et une dégressivité : totale pour les rémunérations inférieures ou égales à 1,5 fois le SMIC, l’exonération s’annule pour les rémunérations égales ou supérieures à 2,4 fois le SMIC. Ces nouvelles modalités sont alignées sur celles du dispositif ZRR, permettant ainsi une simplification de cette catégorie d’exonérations.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Une dotation de 82,38 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF 2021 pour assurer le financement de ce dispositif d’exonération.
 
@@ -4100,7 +3990,6 @@ Il est prévu une dotation de 409,87 M€ en PLF 2021 pour assurer le financeme
 Cette dépense constitue en nomenclature un transfert aux ménages.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 119 -->
 
 ### 6- Les exonérations en faveur de services d’aide à domicile employée par une association ou une entreprise auprès d’un particulier « fragile » (prestataire)
 
@@ -4141,7 +4030,6 @@ Le fonds de cohésion sociale (FCS) a été créé par la loi de programmation p
 Il a pour objet de « garantir à des fins sociales des prêts à des personnes physiques ou morales et des prêts à des chômeurs ou titulaires des minimas sociaux créant leur entreprise » dans le but de faciliter l’accès au crédit bancaire des publics en difficulté. La gestion des crédits affectés au FCS est confiée par mandat à la Banque Publique d’Investissement (Bpi).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le volet crédit professionnel solidaire du FCS facilite également l’accès au prêt des entreprises ou associations contribuant à l’embauche de personnes en difficulté. Le FCS intervient, soit en dotant des fonds de garantie existants, soit par engagement de signature sur des portefeuilles de prêts, par un apport en garantie allant jusqu’à 50 % des encours de crédit professionnel et de micro crédit social.
 
@@ -4174,7 +4062,6 @@ Cette dépense constitue en nomenclature un transfert aux entreprises.
 Les crédits prévus pour le développement des nouvelles formes d’emploi s’élèvent à 11,2 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 121 -->
 
 - Les conventions pour la promotion de l’emploi (CPE-GEIQ)
 
@@ -4225,7 +4112,6 @@ Les crédits prévus au titre de ces dispositifs s’élèvent à 16,20 M€ en
 Le dispositif du PIJ-création bénéficie aux jeunes âgés de dix-huit à trente ans qui créent ou reprennent une entreprise dont le siège ou l’établissement principal se trouve dans un département d’outre-mer, à Saint-Barthélemy, à Saint Martin, Saint Pierre-et-Miquelon ou Mayotte et dont ils assurent la direction effective. Il consiste en une aide financière en capital, exonérée de charges sociales ou fiscales. Le montant maximum de l’aide est de 7 320 €. Ce montant est déterminé en fonction des caractéristiques financières du projet et du nombre de personnes physiques bénéficiaires de l’aide (plusieurs associés peuvent, s’ils remplissent les conditions, bénéficier chacun de l’aide).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Une partie de l’aide (15% maximum) peut être consacrée au financement d’actions de conseil ou de formation à la gestion d’entreprise. Des organismes spécialisés (ex : ADIE, Initiative France, Boutiques de gestion, couveuses d’entreprises, organismes locaux comme le CIREST à la Réunion, consulaires) assurent le suivi et l’accompagnement du projet.
 
@@ -4262,7 +4148,6 @@ Une dotation de 11,20 M€ en autorisations d’engagement et de 9,68 M€ en 
 Cette dépense constitue en nomenclature un transfert aux entreprises.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 123 -->
 
 ### Sous-action
 
@@ -4298,7 +4183,6 @@ L’année 2021, dans la continuité de 2020, correspond à une année de plein 
 - Axe 2 : Repérer les publics : le PIC finance la mise en place d’actions de repérage des jeunes décrocheurs qui ne bénéficient actuellement pas de l’accompagnement du service public de l’emploi. Dans cette optique, l’appel à projet « Repérage » montera ainsi pleinement en charge. ». L’objectif de cette action est d’amplifier et structurer les démarches territoriales à visée de repérage et de mobilisation des jeunes (16-25ans) « NEET » (ni scolarisés, ni en emploi, ni en formation). Cet appel à projet est national mais décliné régionalement par les DI(R)ECCTE, en concertation avec les autres acteurs du territoire et en premier lieu les régions, pour prendre en compte les spécificités locales. Les porteurs de projets sont donc des acteurs de terrain tels que des associations, des missions locales, des collectivités… L’année 2021 sera celle du lancement de la deuxième vague d’appel à projets.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - Axe 3 : Financer les parcours de formation, notamment par le biais des Pactes pluriannuels d’investissement dans les compétences, qui monteront pleinement en charge. Ces contrats, qui prennent la suite des conventions dites « d’amorçage » de 2018 (ces dernières, conclues avec les Conseils régionaux, avaient pour objet la réalisation d’entrées en formation supplémentaires au bénéfice des personnes peu ou pas qualifiées et/ou visant la maîtrise des savoirs de base), s’appuient sur des diagnostics des besoins territoriaux en compétences et en formation. Ils ont vocation à financer des parcours personnalisés, jalonnés de plusieurs formations et d’actions d’accompagnement. Les dispositifs suivant, gérés par Pôle Emploi, atteindront également leur pic de charge :
 
@@ -4323,7 +4207,6 @@ L’année 2021, dans la continuité de 2020, correspond à une année de plein 
 - SI AAP / Conventionnement qui développera une solution permettant de communiquer sur un appel à projets, de pouvoir échanger avec des candidats potentiels, de candidater, de gérer les candidatures, de suivre et valoriser les projets lauréats, puis, dans un module de gestion, de suivre les conventionnements et la réalisation des objectifs définis dans ce conventionnement.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 125 -->
 
 A ceci s’ajoutera un nouvel axe relatif à la digitalisation et à la transformation de la formation professionnelle, qui sera constitué de trois programmes principaux, dans le cadre du plan de relance :
 
@@ -4340,7 +4223,6 @@ Par ailleurs, dans le cadre de la crise et en cohérence avec le plan de relance
 Des crédits supplémentaires, portés par la mission « Plan de relance » sont également prévus en faveur du PIC sur le afin de financer notamment 100 000 entrées de jeunes en parcours qualifiants, ainsi que la nouvelle prestation d’accompagnement pour les jeunes décrocheurs de 16 à 18 ans (dans le cadre de l’obligation de formation) portée par l’Afpa « #Promo16-18, la route des possibles ».
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p126-t150 pages=126 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4374,7 +4256,6 @@ Au total, ce sont donc 3,28 Mds€ en autorisations d’engagement et 3,05 Mds�
 Aucun crédit n'est porté sur le programme 103 au PLF 2021, cette action étant financée par le programme 364 de la mission "plan de relance".
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 127 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -4408,7 +4289,6 @@ L’ASP est quant à elle en charge du versement de l’aide unique pour les emp
 Centre Inffo et l’Afpa bénéficient, au titre du programme 103, de SCSP, pour un montant respectif de 4M€ et 110  M€ en PLF 2020. Enfin, l’Afpa met en œuvre plusieurs programmes du PIC (dont prépa compétences) d’où le montant de 66 M€ retracé en transferts.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -4445,7 +4325,6 @@ Le schéma d’emplois des opérateurs du programme 103 s’élève au total à 
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 129 -->
 
 ## OPÉRATEURS
 
@@ -4497,7 +4376,6 @@ Dans le respect des compétences des régions chargées du service public régio
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLF 2021 -->
 
 Le plan d’actions relatif à la mise en œuvre des missions nationales de service public (MNSP) au titre de l’année 2021 devrait s’inscrire dans la continuité des plans notifiés chaque année à l’AFPA depuis la création de l’EPIC en 2017 et s’articuler autour des quatre piliers suivants :
 
@@ -4530,7 +4408,6 @@ L'écart entre les transferts indiqués dans le tableau de financement de l'Éta
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 131 -->
 
 ### CENTRE INFO - CENTRE POUR LE DÉVELOPPEMENT DE L'INFORMATION SUR LA FORMATION PERMANENTE
 
@@ -4558,7 +4435,6 @@ Le 4e Comité interministériel de la transformation publique (CITP) du 15 novem
 La subvention pour charges de service public de l’État à Centre INFFO s’élève pour 2021 à 3,9 M€ en autorisations d’engagement et en crédits de paiement. L'écart entre le montant de la SCSP inscrite en LFI 2020 et celle figurant dans le compte de résultat est dû à la mise en réserve d'une partie des crédits LFI.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -4599,7 +4475,6 @@ Doté d’une gouvernance quadripartite (État, partenaires sociaux, régions et
 Ses orientations stratégiques 2020-2022 ont été fixées dans le cadre d’une convention d’objectifs et de performance (COP), conformément à l’article L. 62 signée en avril 2020 entre l’État et France compétences et approuvé par son conseil d’administration.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2021 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 133 -->
 
 <!-- tableau id=p133-t150 pages=133 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -4649,7 +4524,6 @@ Pour 2021, le plafond d’emplois de France compétences, relevé de 4 ETPT pour
 ### MINISTRE CONCERNÉE : ÉLISABETH BORNE, MINISTRE DU TRAVAIL, DE L'EMPLOI ET DE L'INSERTION
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4678,7 +4552,6 @@ L’année 2021 sera également consacrée aux travaux sur l’organisation de l
 En matière de démocratie sociale, 2021 constitue la première année du cycle 2021-2024 de la représentativité syndicale et patronale, et représente donc une étape charnière dans la détermination de ces représentativités. L’année sera consacrée à la mesure de l’audience syndicale, et en particulier à la troisième édition du scrutin destiné à mesurer l’audience des organisations syndicales auprès des salariés des très petites entreprises (TPE) et des employés à domicile. Environ 4,5 millions salariés de TPE seront appelés à voter du 25 janvier au 7 février 2021 pour un syndicat de leur choix, par voie électronique ou par correspondance.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2021 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION STRATÉGIQUE Programme n° 111 137 -->
 
 L’organisation et la tenue de ce scrutin vont largement mobiliser les services compétents de l’État en administration centrale et en services déconcentrés début 2021, afin de réaliser :
 
@@ -4703,7 +4576,6 @@ L’année 2021 sera aussi marquée par la poursuite de la diffusion des disposi
 Les questions de conditions de travail et de santé au travail seront également au cœur des priorités du ministère du travail en 2021. La crise sanitaire vécue en 2020 conforte la place essentielle de la protection de la santé et de la sécurité des travailleurs. Le chantier de la réforme de la santé au travail, engagé en 2018, s'avère d'autant plus important dans ce cadre.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Dans ce cadre, une phase de dialogue social avec les partenaires sociaux, réunis au sein du Conseil d’orientation des conditions de travail (COCT), avait été initiée en 2019 en vue d’identifier les contours d’une négociation préalable à une future réforme de la santé au travail. Les travaux du COCT ont porté sur les conclusions de plusieurs rapports, notamment :
 
@@ -4724,7 +4596,6 @@ L’Anact poursuivra quant à elle la mise en œuvre des missions prioritaires q
 Enfin, les mesures de prévention et de gestion mises en œuvre pour contenir les conséquences sanitaires de la pandémie Covid-19 bouleversent profondément les organisations du travail, les pratiques managériales des entreprises et leurs politiques de prévention des risques professionnels. Le développement de certaines pratiques peut également conduire à renforcer les inégalités et le sentiment d’iniquité entre les salariés (télétravail/travail in situ, femmes/hommes…). De même, la reprise de l’activité économique dans un contexte de sortie progressive de confinement conduit les entreprises à repenser à la fois leur organisation et leur approche de la santé au travail. Ainsi, l’Anact poursuivra en 2021 la réorientation de certaines de ses activités afin de tenir compte de ce contexte dans l’accompagnement apporté aux entreprises, en particulier les TPE-PME. Le réseau Anact-Aract assurera le déploiement du dispositif « Objectif Reprise » (favoriser la poursuite ou la reprise durable de l’activité en combinant santé au travail et performance de l’entreprise). Cette offre vise à aider les entreprises de moins de 250 salariés à s’inscrire, par le biais du dialogue social, dans une reprise d’activité innovante du point de vue de l’organisation du travail et intégrant les mesures de prévention.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2021 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION STRATÉGIQUE Programme n° 111 139 -->
 
 L'année 2021 sera également caractérisée par le maintien du fort engagement de l’administration du travail dans la lutte contre le travail illégal et la fraude au détachement. Le nouveau plan pluriannuel national de lutte contre le travail illégal a été présenté en juillet 2019, et le sujet figure explicitement parmi les axes d’actions prioritaires fixés au système d’inspection du travail pour la période 2020-2022. Pour ce qui est de la prestation de service internationale, la France est l’un des principaux pays de l’Union Européenne (UE) concernés par le détachement : elle est le 3ème pays d’origine des salariés détachés et le nombre de déclarations en France a poursuivi sa progression en 2019, même si l’impact de la crise sanitaire et notamment la fermeture de nos frontières pendant la période de confinement, aura nécessairement un impact, non encore mesuré, sur le niveau du détachement en 2020.
 
@@ -4745,7 +4616,6 @@ En 2021, la DGT poursuivra son travail d’information des entreprises et des sa
 Au-delà des fraudes complexes au détachement, les priorités demeurent le recours aux faux statuts (faux travailleurs indépendants, abus de stagiaires et faux bénévoles), ainsi que la lutte contre les conditions indignes de travail et d’hébergement dont sont victimes particulièrement des travailleurs étrangers employés dans des réseaux de trafic de main d’œuvre, mais aussi le contrôle des entreprises ayant déjà fait l’objet de sanctions administratives. Par ailleurs, dans le prolongement des premiers enseignements de la crise sanitaire, un accent particulier sera porté sur le secteur agricole et les travailleurs saisonniers, mais aussi sur le recours récurrent aux entreprises de travail temporaire étrangères, au regard notamment de la situation de l’emploi en France.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Le site internet « code du travail numérique », enjeu majeur de 2020 pour le ministère du travail, a été ouvert au grand public le 1er janvier 2020, avec l’ambition de favoriser l’accès au droit du travail pour tous, en particulier pour les employeurs et les salariés des TPE. Il leur permet de trouver les réponses adaptées à leur situation. La construction du site est basée sur une démarche orientée sur les besoins et les retours des utilisateurs. Au fur et à mesure des évolutions du droit, notamment pendant la crise sanitaire, le site adapte son contenu et ses services. Le projet va donc continuer d’évoluer en 2021 pour offrir aux usagers les services répondant à leurs attentes.
 
@@ -4774,7 +4644,6 @@ Le site internet « code du travail numérique », enjeu majeur de 2020 pour le 
 ### INDICATEUR 4.2 Part des interventions des services de l'inspection du travail en matière de lutte contre les fraudes au détachement
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2021 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 141 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4810,7 +4679,6 @@ Précisions méthodologiques
 Source des données  : DGT
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Mode de calcul : Le premier sous-indicateur, calculé via les données fournies par le système d’information WIKI’T, porte sur la synthèse des interventions effectués sur les priorités de la politique du travail par rapport à l’ensemble des interventions effectués par l’inspection du travail.
 
@@ -4835,7 +4703,6 @@ Le PST 3 se terminant en 2020, l’année 2021 sera la première année de mise 
 L’indicateur relatif à l’amiante a lui pour objet de mesurer le renforcement des interventions en la matière. En effet, chaque année, entre 3000 et 4000 maladies professionnelles liées à l’amiante sont reconnues, dont environ 1400 cancers. Ces maladies sont au premier rang des indemnisations versées au titre des maladies professionnelles. La création, dans le cadre de la réforme de l’inspection du travail, d’unités spécialisées sur le risque « amiante », les « réseaux risques particuliers amiante », s’inscrit dans le cadre de cet objectif de renforcement.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2021 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 143 -->
 
 ### INDICATEUR 2.1 – Part du temps opérationnel de l'ANACT consacré au plan santé au travail
 
@@ -4882,7 +4749,6 @@ Mode de calcul  : L’indicateur, calculé via les données fournies par le sys
 Pour 2020, et dans la poursuite de la mise en œuvre du plan d’action interministériel de trois ans relatif à l’amiante et du 3ème plan santé travail (2016-2020), les démarches stratégiques des DIRECCTE sur le sujet ont été renforcées. Elles se sont inscrites dans le cadre organisationnel du système d’inspection du travail. Pour ce faire, l’activité spécifique des réseaux des risques particuliers a été confortée et intensifiée, notamment en veillant au contrôle des organismes de formations des salariés pour s’assurer d’une bonne et réelle formation délivrée aux opérateurs les plus exposés, mais aussi au contrôle des entreprises de désamiantage à leur siège social afin d’appréhender les phases amont des chantiers.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 L’action vis-à-vis de tous les acteurs, et non des seules entreprises de BTP en charge de procéder à du désamiantage, doit se poursuivre afin de sensibiliser au mieux l’ensemble des secteurs concernés et de tendre à une prévention plus efficace. Le résultat 2019, à hauteur de 5 % et les premiers résultats 2020, stables, et l’impossibilité à ce stade de mesurer l’impact de la crise sanitaire et du confinement sur l’activité des agents du SIT conduisent à conserver une perspective de remontée mesurée de la cible, à hauteur de 6,5 % en 2020.
 
@@ -4905,7 +4771,6 @@ S’agissant des entreprises de moins de cinquante salariés, en l’absence de 
 Les innovations du dialogue social des entreprises portent également sur son organisation institutionnelle, avec la fusion des instances représentatives du personnel, prévue par l’ordonnance n° 2017-1386 du 22 septembre 2017 relative à la nouvelle organisation du dialogue social et économique dans l'entreprise et favorisant l'exercice et la valorisation des responsabilités syndicales. Depuis le 1er janvier 2020, l’ensemble des entreprises d’au moins 11 salariés doivent avoir mis en place le comité social et économique, instance unique de représentation du personnel dans l’entreprise se substituant aux comités d’entreprise, délégués du personnel et comités d’hygiène et de sécurité. Cette réforme vise à optimiser l’efficacité du dialogue social en entreprise en ouvrant, là encore, les moyens du possible pour définir le cadre et les modalités les plus adaptées à leurs activités et à leur organisation. Les partenaires sociaux disposent ainsi d’une marge de manœuvre plus importante pour adapter les instances représentatives du personnel aux réalités sociales et économiques de l’entreprise.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2021 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 145 -->
 
 Si la place de la négociation d’entreprise est renforcée, les ordonnances réaffirment également le rôle de régulation de la branche dans la construction de l’ordre social en prévoyant sa primauté dans treize domaines. Elles consacrent en particulier son rôle dans les domaines présentant des enjeux de régulation de la concurrence, tout en veillant à la prise en compte des spécificités et des besoins des petites entreprises. Dans ce cadre la procédure d’extension connaît deux évolutions majeures introduites par les ordonnances n°2018-1385 et 2018-1388 du 22 septembre 2017 relatives au renforcement de la négociation collective : d’une part la ministre ne peut étendre que les accords qui contiennent des clauses relatives aux TPE et, d’autre part, est instauré un groupe d’experts chargé d’apprécier les impacts socio-économiques de l’extension des accords.
 
@@ -4941,7 +4806,6 @@ L’ordonnance du 22 septembre 2017 relative au renforcement de la négociation 
 Les données recueillies en année N sont celles de l'année N-1, compte tenu des délais de consolidation des données.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 En 2020, les acteurs de la négociation collective, tant au niveau de la branche que de l’entreprise, s’approprient progressivement les nouveaux outils à leur disposition pour renforcer le dialogue social. Toutefois, dans le contexte d'incertitude lié à la crise sanitaire de 2020 et à ses conséquences sur la vie des entreprises, il est probable que l'évolution du nombre d'accords conclus en 2020 et 2021 marque le pas, malgré la hausse ponctuelle des accords liés à l'adaptation aux effets de l'épidémie.
 
@@ -4986,7 +4850,6 @@ La lutte contre le travail illégal et la fraude au détachement demeurent une p
 C’est le sens de l’évolution de ces deux indicateurs, mieux apprécier l’action des services de l’inspection du travail en matière de lutte contre le travail illégal et de lutte contre les fraudes au détachement, et permettre de mesurer les progrès réalisés en matière de ciblage des secteurs d’activité et des entreprises à risque.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2021 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 147 -->
 
 ### Travail illégal :
 
@@ -5032,7 +4895,6 @@ Mode de calcul : sous-indicateur 1 : Nombre total d’interventions sur la LTI
 Sous-indicateur 2 : Nombre d’interventions sur la LTI ayant conduit à PV par rapport au nombre total d’interventions en LTI
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5064,7 +4926,6 @@ Source des données  : DGT (base WIKI’T)
 Mode de calcul : sous-indicateur 1 : Nombre d’interventions en matière de prestations de service internationales/nombre total d’interventions sous-indicateur 2 : Nombre d’interventions en matière de PSI ayant donné lieu à sanctions administratives et/ou à procès-verbaux en matière de prestations de service internationales/nombre d’interventions sur les PSI
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2021 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 149 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5073,7 +4934,6 @@ La part des interventions des services de l’inspection du travail portant sur 
 La mise en œuvre d’opérations de ciblage permet d’orienter plus efficacement les actions de contrôle vers les entreprises gravement en infraction sur ce sujet et ainsi contribuer à une plus grande efficacité de l’action des services. En 2019, l’intensification des contrôles s’est poursuivie. En 2020, un ciblage plus fin sur les typologies de prestations contrôlées, et les catégories d’entreprises, ainsi qu’un pilotage resserré afin de tenir les objectifs fixés, conduit à la mise en place d’un plan de contrôle plus étoffé. Ce dernier devra également prendre en compte les impacts économiques de la crise sanitaire, notamment en termes d’emploi. Par ailleurs, en 2020, la transposition en droit français de la nouvelle directive européenne entrée en vigueur le 30 juillet 2020 ouvre d’autres axes de contrôle. Les cibles pour 2021 et le terme du triennal en 2023 sont ajustées en conséquence et intègrent les objectifs Ministre fixés pour la période 2020 - 2022.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5104,7 +4964,6 @@ La mise en œuvre d’opérations de ciblage permet d’orienter plus efficaceme
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2021 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 151 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5131,7 +4990,6 @@ La mise en œuvre d’opérations de ciblage permet d’orienter plus efficaceme
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p152-t226 pages=152 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5149,7 +5007,6 @@ La mise en œuvre d’opérations de ciblage permet d’orienter plus efficaceme
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2021 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 153 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5181,10 +5038,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2021 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 155 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5203,7 +5058,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5249,7 +5103,6 @@ Suite à la situation exceptionnelle engendrée par le COVID 2019, l’ordonnanc
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2021 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 157 -->
 
 <!-- tableau id=p157-t130 pages=157 -->
 - **Titre** : Évolution du coût et de la durée
@@ -5277,7 +5130,6 @@ Ces économies permettent de financer les surcoûts générés en 2021 par le d�
 Ces projets génèrent des gains métiers importants. Ils permettent d’optimiser la connaissance de la représentativité des OS et des OP dans les entreprises, ainsi que la qualité des données et leur collecte, en garantissant la fiabilité des résultats des différentes représentativités. En revanche, ils ne génèrent pas de gains quantitatifs (en crédits ou ETPT) pour le ministère.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -5310,7 +5162,6 @@ Au 31 décembre 2020, les engagements non couverts par des paiements, à hauteur
 - les conventions d’études et de recherche en santé, au titre de la tranche 2021 des conventions pluriannuelles conclues en 2020, pour 0,9 M€.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2021 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 159 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5351,7 +5202,6 @@ Les crédits de fonctionnement (cat 32) de l'action n°1 sont destinés au verse
 - L'Agence nationale pour l'amélioration des conditions de travail (ANACT), à hauteur de 9,84 M€ en AE et CP. La mission principale de l’établissement est de concevoir, promouvoir et transférer, auprès des acteurs de l’entreprise, et notamment des PME et TPE, des outils et des méthodes permettant l’amélioration des conditions de travail. Les priorités et les objectifs sont définis dans le cadre d’un contrat d’objectifs et de performance (COP) pluriannuel, en fonction de l’évolution des priorités gouvernementales et après concertation des partenaires sociaux. Du fait de sa mission, dès 2021, l’ANACT est un acteur principal de la mise en œuvre du plan santé au travail 4 (PST 4).
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Dépenses d'intervention
 
@@ -5405,7 +5255,6 @@ C'est pourquoi il importe de définir des règles équilibrées conciliant effic
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2021 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 161 -->
 
 ### Dépenses de fonctionnement
 
@@ -5442,7 +5291,6 @@ La formation des conseillers prud'hommes est assurée par des établissements pu
 La loi du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques a créé le statut du défenseur syndical. Il intervient au nom d'une organisation syndicale de salariés ou professionnelle d'employeurs pour assister ou représenter les parties devant les conseils de prud'hommes ou les cours d'appel en matière prud’homale. En janvier 2018, environ 4 881 défenseurs syndicaux ont été inscrits sur les listes arrêtées par les préfets de région (dont 101 défenseurs syndicaux employeurs).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Pour l'année 2020, le montant des dépenses relatives au défenseur syndical est estimé à 3,44 M€ en AE et en CP. Ces crédits permettront de financer :
 
@@ -5490,7 +5338,6 @@ S'agissant de la mesure de l'audience des organisations syndicales, deux disposi
 - le système dit « MARS », permettant de recueillir, traiter et collecter les suffrages recueillis par les organisations syndicales au cours des élections professionnelles organisées dans les entreprises de 11 salariés et plus : 2,54 M€ en AE et 3,38 M€ en CP permettent de financer les systèmes d'information nécessaires à la poursuite de cette opération.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2021 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 163 -->
 
 - le système dit « TPE », visant à recueillir les suffrages lors du scrutin initialement prévu fin 2020, mais décalé au premier trimestre 2021 en raison de la crise COVID, auprès des salariés des très petites entreprises et employés à domicile ; 0,4 M€ en AE et 6,64 M€ en CP permettent de financer les marchés d'assistance à maîtrise d'ouvrage et de maîtrise d'œuvre, ainsi que les actions de communication permettant l'organisation de l'élection. Ce processus est conduit en lien étroit avec les partenaires sociaux dans le cadre du Haut conseil au dialogue social.
 
@@ -5529,7 +5376,6 @@ Conformément aux dispositions de l’article R. 2212-2 du code du travail, l’
 La participation du programme 111 est encadrée par une convention entre la DGT et l’INTEFP qui prévoit le versement de 0,6 M€ en AE et CP en 2021.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Aide au développement de la négociation collective
 
@@ -5549,7 +5395,6 @@ La participation du programme 111 est encadrée par une convention entre la DGT 
 L'action 04 "Lutte contre le travail illégal" ne porte pas de crédit. C'est cette action qui sous-tend l'action de l'inspection du travail, dont les crédits de rémunération et les moyens de fonctionnement sont portés désormais par le programme 155 "Conception, gestion et évaluation des politiques de l'emploi et du travail" de la mission "travail et emploi".
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2021 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 165 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -5581,7 +5426,6 @@ L’ANACT et l’ANSES sont les 2 opérateurs bénéficiant d’une subvention p
 En gestion 2019, et avec retranscription au RAP 2019, l’application des règles budgétaires et comptables a conduit à imputer comme subventions pour charges de service public les subventions versées à des organismes dès lors que ceux-ci figurent dans la liste des opérateurs de l’État, quels que soient leur statut et leur tutelle, dans la mesure où l’opérateur ne redistribuait pas la subvention à un bénéficiaire final.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -5616,7 +5460,6 @@ Le schéma d'emplois de l'ANACT est de -2 ETP pour 2021, ce qui porte le plafond
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2021 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 167 -->
 
 ## OPÉRATEURS
 
@@ -5655,7 +5498,6 @@ Le Conseil d’administration de l’agence est tripartite. Il comprend des repr
 Les priorités de l'Anact et ses objectifs sont définis dans le cadre de contrats pluriannuels d’objectifs et de performance (COP) en fonction de l'évolution des priorités gouvernementales et après négociation avec les partenaires sociaux membres du conseil d’administration.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLF 2021 -->
 
 Le deuxième COP (2018-2021), signé le 18 juillet 2018, s’inscrit dans la continuité du précédent et en cohérence avec les axes du troisième Plan santé au travail (2016-2020). Il affirme la volonté de l’État de développer la dimension expérimentale de l’action de l’Anact, unique opérateur sur le champ de l’amélioration des conditions de travail, et son rôle de diffuseur d’outils à destination des acteurs de l’entreprise, prioritairement à l’égard des TPE-PME. Il prévoit que l’Anact accompagne les TPE-PME à la conduite d’un dialogue social de qualité, vecteur d’amélioration des conditions de travail, par la production d’outils permettant notamment l’appropriation des nouvelles modalités de dialogue social issues des ordonnances du 22 septembre 2017. Le COP 2018-2021 conforte également le rôle d’appui aux politiques publiques et de laboratoire d’innovation sociale de l’agence.
 
@@ -5697,7 +5539,6 @@ En 2019, à la suite d’un contrôle de la gestion de l’Anact et de son rése
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2021 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 169 -->
 
 Les crédits alloués à l'ANACT se répartissent en 9,84 M€ au titre de la subvention pour charges de service public, et 2 M€ au titre des transferts pour le Fonds pour l'amélioration des conditions de travail (FACT) dont l'ANACT assure le pilotage.
 
@@ -5732,7 +5573,6 @@ Le schéma d'emplois de l'ANACT est de -2 ETP pour 2021, ce qui porte le plafond
 ### MINISTRE CONCERNÉE : ÉLISABETH BORNE, MINISTRE DU TRAVAIL, DE L'EMPLOI ET DE L'INSERTION
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5759,7 +5599,6 @@ En premier lieu, il est prévu, dans le contexte de la création des Secrétaria
 En second lieu, à partir d’avril 2021, les missions de cohésion sociale des Directions (régionales) (et départementales) de la jeunesse, du sport et de la cohésion sociale (D(R)(D)JSCS), dont les moyens relèvent du ministère des solidarités et de la santé, seront regroupées avec les compétences des actuelles DI(R)ECCTE, en un nouveau réseau régional des Directions (régionales) en charge de l’économie, du travail, de l’emploi et des solidarités (D(R)ETS). La même transformation est déclinée au niveau départemental. L’objectif est de créer un nouveau réseau capitalisant les compétences d’insertion sociale et d’insertion professionnelle pour donner corps au service public de l’insertion (SPI). Cette ambition conduit à renforcer l’État social territorial, au plus près des citoyens et se réalisera grâce à la consolidation des acquis des deux réseaux (santé-social et travail-emploi).
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION STRATÉGIQUE Programme n° 155 173 -->
 
 Enfin, il est prévu une évolution du pilotage de la mission de contrôle de la main d’œuvre étrangère qui va être réorganisée et transférée au ministère de l’intérieur avec les transferts d’emplois associés.
 
@@ -5790,7 +5629,6 @@ En outre, dans ce contexte nouveau de réorganisation des services, le programme
 ### INDICATEUR 3.1 Notoriété des travaux d'études, statistiques, recherche et évaluation
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5827,7 +5665,6 @@ Sur l’ensemble du périmètre des ministères sociaux est mise en place une po
 De fait, le taux d’emploi direct constaté est de 6,1% en 2019 (6,9% en 2018). Le taux d’emploi légal, comptabilisant les effectifs auxquels s’ajoute une pondération de l’effort financier en leur faveur, est également de 6,1% (6,9% en 2018). Dans le prévisionnel, la cible légale fixée à 6% est maintenue.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 175 -->
 
 ### INDICATEUR transversal *
 
@@ -5869,7 +5706,6 @@ Par ailleurs, les ministères sociaux doivent prendre en compte, d’une part, l
 Les modifications de périmètre qui prendront effet en 2021, dans le cadre de la réforme de l’organisation territoriale de l’État, impacteront fortement les effectifs gérants et les effectifs gérés des ministères sociaux : transfert d’effectifs au ministère de l’intérieur au titre de la création des secrétariats généraux communs au niveau départemental et transfert d’effectifs vers le ministère de l’éducation nationale, de la jeunesse et des sports. Compte tenu de la difficulté d'anticiper les conséquences de ces réformes structurantes à venir, il est proposé de reconduire, pour 2021, le ratio d’efficience de la gestion des ressources humaines de 3,68 constaté en 2018. Ces données sont présentées à périmètre constant. Elles feront l’objet d’un ajustement au titre de la prévision ajustée 2021.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR transversal *
 
@@ -5906,7 +5742,6 @@ Les caractéristiques de la pyramide des âges des agents en situation de handic
 Si l’évolution ne permet pas de fixer précisément le taux qui pourra être atteint, les entrées programmées ainsi que les mesures permettant le maintien dans l’emploi des agents, devront a minima garantir le respect du seuil des 6%.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 177 -->
 
 ### OBJECTIF
 
@@ -5952,7 +5787,6 @@ Précisions méthodologiques
 Source des données :    Direction du numérique (DNUM) / Département appui et ressources
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Mode de calcul : le ratio d’efficience bureautique mesure le coût bureautique moyen par poste, pour les services d’administration centrale.
 
@@ -6003,7 +5837,6 @@ Le principe désormais retenu consiste à comptabiliser des économies achat ré
 L’exécution du plan triennal 2016-2018 a été marquée par une baisse structurelle de l’assiette budgétaire sur laquelle sont imputés les achats des ministères sociaux. Toutefois la mobilisation des différents acteurs a permis d’atteindre l’objectif triennal avec un taux de réalisation de 104 %.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 179 -->
 
 Les modalités de calcul des économies achats ont d’ailleurs été fortement modifiées  : les porteurs de procédures interministérielles et les centrales achat se voient imputer directement les économies achats qu’ils ont générées sans ventilation vers les ministères acheteurs comme cela se faisait auparavant. Ainsi, les économies achat obtenues par les services territoriaux sont désormais comptabilisées par la plateforme régionale des achats (PFRA) rattachée au préfet de région. Cette évolution explique pour une large part la baisse du volume d’économies réalisées.
 
@@ -6047,7 +5880,6 @@ Le choix de cet objectif correspond à la nécessité de développer une politiq
 La maquette de performance de cet objectif évolue en 2021, afin de mieux mesurer la notoriété et la visibilité de la DARES.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 L’indicateur « Part des publications programmées diffusées au plus tard le mois suivant la date indiquée » est supprimé. L’indicateur « Notoriété des travaux d’études, statistiques, recherche et évaluation » est enrichi et se décline désormais en 3 sous indicateurs :
 
@@ -6094,7 +5926,6 @@ Les cibles définies pour 2020 tiennent compte de l’impact de la crise sanitai
 D’ici 2023, il est prévu une augmentation de 20% du nombre des citations grâce à la refonte du site internet de la DARES, à une communication plus ciblée vis à vis des journalistes et au développement de nouveaux outils facilitant la compréhension des différentes productions de la DARES (infographies, partenariats presse, podcasts…). De la même manière, une meilleure communication et un élargissement des cibles devraient conduire à une augmentation de la fréquentation du site internet. Enfin, s’agissant des occasions de voir, après un pic en 2020 du fait des publications liées à la crise sanitaire, une baisse est à prévoir en 2021, dans un contexte de retour à une situation plus habituelle. Entre 2022 et 2023, l’évolution attendue de cet indicateur est ensuite à la hausse, en corrélation avec les objectifs d’augmentation du nombre des retombées presse et de réorientation de la communication vers des médias/journaux/revues de premier plan.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 181 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6141,7 +5972,6 @@ D’ici 2023, il est prévu une augmentation de 20% du nombre des citations grâ
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6184,7 +6014,6 @@ D’ici 2023, il est prévu une augmentation de 20% du nombre des citations grâ
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 183 -->
 
 <!-- tableau id=p183-t226 pages=183 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6204,7 +6033,6 @@ D’ici 2023, il est prévu une augmentation de 20% du nombre des citations grâ
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6241,7 +6069,6 @@ Cela donne lieu au transfert des emplois nécessaires à la constitution des s
 Le deuxième impact, en termes d'importance, concerne le transfert des emplois des services de la main d'œuvre étrangère. Ce dernier transfert interviendra au 1er avril 2021.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 185 -->
 
 <!-- tableau id=p185-t114 pages=185 -->
 | Objet | ETPT | Masse salariale |
@@ -6290,7 +6117,6 @@ Par ailleurs, l’action 10 « Affaires immobilières » est supprimée. En ef
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p186-t164 pages=186 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -6333,7 +6159,6 @@ En 2021, les crédits de titre 2 du programme 155 intègrent un transfert entran
 - un transfert sortant de 1 430 820€ (-1 049 481€ hors CAS Pensions et -381 339€ CAS Pensions) pour -9 ETPT du P155 vers le P214 « Soutien de la politique de l’éducation nationale » au titre des emplois de conseillers jeunesse auprès des directions académiques des services de l'éducation nationale (DASEN) dans le cadre d’une opération globale sur les emplois fonctionnels liés à la réforme OTE entre les 3 composantes que sont le ministère de l’intérieur, celui des solidarités et de la santé, ainsi que celui de l’éducation nationale, de la jeunesse et des sports.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 187 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -6382,7 +6207,6 @@ Ce plafond ne tient pas compte d'un réajustement qui pourrait intervenir en ges
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ÉVOLUTION DES EMPLOIS
 
@@ -6446,7 +6270,6 @@ La catégorie « Autres » correspond aux élèves inspecteurs du travail en f
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 189 -->
 
 La présente répartition est elle aussi indicative. Elle est établie, avant schéma d'emplois et mesure de transferts, sur la base du poids des effectifs affectés à la mise en œuvre de chaque politique publique et aux fonctions soutien, tel qu'observé au 31 décembre 2019.
 
@@ -6483,7 +6306,6 @@ Les taux des contributions employeurs au compte d’affectation spéciale « Pen
 Les prestations sociales et allocations diverses sont estimées à 4,5 M€ en 2021, dont 1 M€ au titre du versement de l’allocation de retour à l’emploi (ARE).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p190-t166 pages=190 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -6539,7 +6361,6 @@ Le glissement vieillesse-technicité (GVT) positif, hors CAS Pensions, est estim
 Le GVT négatif, économie réalisée au titre de l'écart de rémunération entre les entrants et les sortants, est estimé quant à lui à -2,8 M€, soit -0,7% des crédits hors CAS Pensions prévus en 2021, avant mesures de périmètre.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 191 -->
 
 ### Rebasage de dépenses au profil atypique – hors GIPA
 
@@ -6590,7 +6411,6 @@ Les mesures catégorielles prévues en 2021 s’élèvent à 0,37 M€ hors CAS
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les crédits d’action sociale -hors titre 2- se composent de cinq postes :
 
@@ -6605,7 +6425,6 @@ Les crédits d’action sociale -hors titre 2- se composent de cinq postes :
 \5. Le poste Autres correspond majoritairement aux prestations d’action sociale liées à l’insertion professionnelle des agents en situation de handicap.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 193 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6648,7 +6467,6 @@ L'évaluation des engagements non couverts par des paiements au 31 décembre 202
 51% de ces restes à payer se situent sur l’action « Systèmes d’information », 24% sur l’action « Plan d’investissement dans les compétences », et 8% sur l’action « Politique des ressources humaines ».
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6697,7 +6515,6 @@ Dans le cadre du Plan d’investissement dans les compétences, les dépenses re
 - Une étude d’opportunité afin de développer un outil de dématérialisation de l’émargement en formation.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 195 -->
 
 ### Communication :
 
@@ -6741,7 +6558,6 @@ Tout d’abord les crédits reçus du FSE inscrits sur cette action concourent, 
 - l’appui à la mise en œuvre du programme ;
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - l’assistance à maîtrise d’ouvrage informatique, l’amélioration des systèmes d’information (dématérialisation des dossiers de gestion, interface de saisie des indicateurs d’évaluation et de pilotage des programmes, Ma-démarche-FSE, Ma-ligne-FSE, etc.).
 
@@ -6787,7 +6603,6 @@ Modernisation : 0,85 M€ en AE et 1,07 M€ en CP
 Les crédits de modernisation financent le recours à des prestataires extérieurs, principalement pour des missions de conseil ou d'études.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 197 -->
 
 ### Les frais de justice et réparations civiles : 1,50 M€ en AE et CP
 
@@ -6833,7 +6648,6 @@ Il s’agira notamment en 2021 des projets suivants :
 - le renouvellement de la concession de service public du SI des missions locales (I-MILO) dont l’engagement forfaitaire en AE sur la durée de la concession est financé par la mesure de tendanciel de 4,5 M€ en AE ;
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - de nouveaux développements pour le code du travail numérique, plateforme d’accès au droit fortement mobilisée pour informer les employeurs et salariés des mesures spécifiques prises pendant la crise sanitaire et produit emblématique de la fabrique numérique des ministères sociaux inaugurée par la ministre du travail en janvier 2020;
 
@@ -6877,7 +6691,6 @@ A partir du 1er janvier 2021, les crédits de communication liés au Plan d’in
 Le montant des crédits inscrit pour 2021 sur l’action n°11 est stable par rapport aux crédits inscrits sur l’action 11 en loi de finances 2020, déduction faite des crédits PIC (4 M€ en AE et CP et non 3,64 M€ indiqués par erreur dans le descriptif littéral du PAP 2020) désormais inscrits sur l’action dédiée n°01.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 199 -->
 
 Les dépenses de communication peuvent être réparties en trois catégories :
 
@@ -6905,7 +6718,6 @@ Cette action porte également la subvention pour charges de service public (SCSP
 A partir du 1er janvier 2021, les crédits d’études et de statistiques liés au Plan d’investissement dans les compétences (PIC) sont inscrits, en budgétisation, sur l’action n°01 « Soutien au plan d’investissement dans les compétences ».
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p200-t150 pages=200 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6950,7 +6762,6 @@ Il est prévu d’accorder une subvention pour charges de service public d’un 
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 201 -->
 
 L’action n°13 regroupe l’ensemble des dépenses de personnel hors masse salariale dont :
 
@@ -6998,7 +6809,6 @@ Le déploiement d’un dispositif d’accompagnement des ressources humaines à 
 Cet accompagnement intégrera en 2021 des mesures d’accompagnement collectif et individuel des agents, la mise en place de bilans de compétences, l’établissement d’un plan de formation spécifique des agents (0,4 M€), le recours à des consultants et à des experts de la transformation. Ces crédits seront complétés par un cofinancement du Fonds d'accompagnement interministériel des ressources humaines (FAIRH).
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 10,5 %
 
@@ -7051,7 +6861,6 @@ Constitués d'une partie des effectifs de la délégation générale à l'emploi
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 203 -->
 
 ### ACTION 50,9 %
 
@@ -7104,7 +6913,6 @@ Les effectifs de l'action n°17 participent, en administration centrale (directi
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 10,8 %
 
@@ -7132,7 +6940,6 @@ Constitués des agents chargés des fonctions d’État-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 205 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -7173,7 +6980,6 @@ En PLF 2021, la subvention pour charges de service public prévue pour l'INTEFP 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p206-t140 pages=206 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -7195,7 +7001,6 @@ En PLF 2021, la subvention pour charges de service public prévue pour l'INTEFP 
 En LFI 2020, le plafond d'emplois sous plafond de l'INTEFP était de 88 ETPT. Il est de 86 ETPT en PLF 2021, soit une diminution de 2,3%.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2021 Conception gestion et évaluation des politiques de l'emploi et du travail OPÉRATEURS Programme n° 155 207 -->
 
 ## OPÉRATEURS
 
@@ -7233,7 +7038,6 @@ Parallèlement à cette mission structurante, l’INTEFP dispense, en applicatio
 En PLF 2021, la subvention pour charges de service public prévue pour l'INTEFP est de 13,91 M€, identique à celle fixée en LFI 2020.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 

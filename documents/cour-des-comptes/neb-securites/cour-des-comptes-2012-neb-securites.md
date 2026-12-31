@@ -62,7 +62,6 @@ errata: []
 #### 2013
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission
 
@@ -100,7 +99,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -122,7 +120,6 @@ Le programme 152-Gendarmerie nationale, quant à lui, est resté sous son plafon
 [^1]: 1 Ce plan, mis en œuvre en juillet 2011, a consisté notamment à procéder à des recrutements supplémentaires d’adjoints de sécurité (ADS) et de gendarmes adjoints volontaires (GAV), à renforcer le nombre de réservistes et à indemniser les heures supplémentaires effectuées par les policiers au titre du dispositif des « patrouilleurs ».
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SECURITE 3 -->
 
 Les tensions sont fortes sur les dépenses du titre 3. Le programme 152 est parvenu à les réduire mais elles ont augmenté sur le programme 176. Les deux programmes ont connu une compression préoccupante de leurs dépenses de titre 5. Ainsi, en 2012, des crédits de paiement (CP) de 1 854,8 M€ ont été consommés sur le titre 3 de la mission, soit un niveau un peu supérieur à 2008 (1 722 M€). En revanche, l’exécution des CP du titre 5 a atteint seulement 227,25 M€, en baisse de 67 % par rapport à 2008 (694,7 M€).
 
@@ -141,12 +138,10 @@ Par ailleurs, la Cour formule trois recommandations nouvelles :
 -Recommandation n°3 : exécuter les schémas d’emploi du programme 176 de façon à éviter tout dépassement du plafond d’emplois et des crédits ouverts en LFI sur le titre 2 ; - Recommandation n°4 : ne pas adopter un document prévisionnel de gestion (DPG) qui anticipe la levée totale ou partielle de la réserve de précaution ;
 
 <!-- p. 6 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 -Recommandation n°5 : intégrer dans la programmation du programme 176 les crédits relatifs à la plate-forme technique et aux frais de fourrière.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SECURITE 5 -->
 
 ## INTRODUCTION
 
@@ -173,7 +168,6 @@ En 2012, l’architecture de la mission est restée inchangée. Marquée par le 
 Le programme - Police nationale comprend treize budgets opérationnels de programme (BOP). Au niveau central, cinq BOP sont définis selon une logique fonctionnelle autour des missions principales des forces de police (Commandement et soutien ; Police judiciaire et coopération internationale ; Renseignement ; Sécurité, paix et ordre publics ; Police aux frontières) auxquels s’ajoute un BOP spécifique pour l’outre-mer. Sept BOP territoriaux correspondent aux zones de défense et de sécurité de métropole (Ile-de-France, Ouest, Sud-ouest, Nord, Est, Sud, Sud-est). Placés sous la responsabilité des préfets de zone, appuyés par les secrétariats généraux pour l’administration de la police (SGAP), ils comprennent une partie des crédits hors titre 2 nécessaires aux services territoriaux des différentes directions d’emploi de la police nationale.
 
 <!-- p. 8 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 En programmation budgétaire initiale pour 2012, 8 605 M€, soit 94 % des CP du programme, étaient inscrits sur le BOP 1.
 
@@ -192,7 +186,6 @@ En 2013, l’architecture de la mission évoluera puisque celle-ci intégrera le
 [^3]: 3 Au cours de l’année 2012, 11 communes situées dans la zone de compétence de la police nationale (ZPN) ont été transférées vers la zone de compétence de la gendarmerie nationale (ZGN) ; 11 communes appartenant aux zones de Lyon, Marseille, Lille et Bordeaux ont basculé en sens inverse.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SECURITE 7 -->
 
 ## I - LES DEPENSES DE L’EXERCICE ET LA GESTION DES CREDITS
 
@@ -227,7 +220,6 @@ La sous-consommation des AE a été renforcée par les importants reports interv
 Le programme 176 - Police nationale est celui des deux qui a connu le plus d’abondements postérieurs aux autorisations de la LFI, en application notamment du décret d’avance n° 2012-1333 du 30 novembre 2012 qui a permis d’abonder le titre 2. Au total, les CP votés en LFI ont été dépassés de 4,26 M€ (0,05 %), mais le programme a disposé de 31,18 M€ d’ouvertures supplémentaires après l’autorisation initiale. Ce dépassement est directement imputable au titre 2 (cf. infra), les CP hors titre 2 n’ayant pas été intégralement consommés.
 
 <!-- p. 10 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Sur le programme - Gendarmerie nationale, les CP consommés ont dépassé de 2,29 M€ (0,03 %) les CP ouverts par la LFI, mais des abondements complémentaires (8,03 M€) ont été fait en cours d’année, moins élevés que pour le programme - Police nationale.
 
@@ -263,7 +255,6 @@ Sur le programme - Gendarmerie nationale, les CP consommés ont dépassé de 2,2
 [^4]: 4 Les données pour 2011 du programme 176, tirées du RAP 2011, ne tiennent pas compte des changements de périmètre. En 2012, les dépenses liées à ACROPOL ont été reportées du titre 3 au titre 5, et la subvention spéciale au budget de la préfecture de police de Paris du titre 3 au titre 6. En intégrant ces corrections, le recul des dépenses de titre 5 est partiellement minoré (-42,8 % au programme 176 et -30,1% sur la mission), le titre 3 progressant légèrement (+0,9%) sur le programme 176 et reculant de -3,3% sur la mission.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SECURITE 9 -->
 
 Au niveau de la mission, la progression a été de 0,9 % en AE et de 1,5 % en CP. Elle a eu lieu pour l’essentiel sur le titre 2 où elle a atteint 406,5 M€ (+ 2,8 %), soit 192,68 M€ (+ 2,4 %) sur le programme 176 et 213,9 M€ (+ 3,3 %) sur le programme 152.
 
@@ -288,7 +279,6 @@ Tardives en 2011, les reprises se sont faites de façon plus satisfaisante en 20
 [^5]: 5 L’Administration pénitentiaire estime le besoin entre 1 700 et 2 100 ETP.
 
 <!-- p. 12 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Comté, Champagne-Ardenne et Midi-Pyrénées. En crédits du titre 2, les transferts ont été identiques à la programmation 2012. Cependant, en fin d’exercice, la reprise des missions sur le ressort de la cour d'appel de Versailles a été suspendue. Suite aux conclusions de la mission IGA-IGSJ-IGF en novembre 2012, de nouvelles décisions sont attendues dans le cadre de la modernisation de l’action publique.
 
@@ -309,7 +299,6 @@ Dans une lettre du 14 décembre 2011 à la ministre du budget, le ministre de l�
 [^6]: 6 « Le contrôleur budgétaire et comptable ministériel… appose son visa pour permettre la mise en place des crédits, bien que cette programmation ne soit pas soutenable hors mise en réserve sur le titre 2 ».
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SECURITE 11 -->
 
 La direction des ressources et des compétences de la police nationale (DRCPN) n’en prévoyait pas moins dans le document prévisionnel de gestion (DPG) une quasi-saturation du plafond d’emplois du programme 176 avec une prévision de consommation annuelle de 143 678 ETPT pour 143 689 autorisés. Un déficit de 19,9 M€ était prévu sur le titre 2, couvert par la levée de la réserve.
 
@@ -328,7 +317,6 @@ Sur le titre 2, des dépassements des crédits ouverts étaient prévus à haute
 Hors titre 2, la prévision de dépenses, supérieure de 81,1 M€ en AE et 63,4 M€ en CP à l’autorisation initiale, s’appuyait sur les prévisions de reports et une demande de levée totale de la réserve (65,7 M€ en AE, 63,4 M€ en CP), compte tenu notamment de dépassements prévisibles (7 M€) dus aux OPEX.
 
 <!-- p. 14 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le 17 février 2013, le DPG du programme 176 a reçu un avis favorable du CBCM assorti de fortes réserves, le contrôleur budgétaire faisant observer que « la réserve de précaution, limitée en volume, est par principe destinée à faire face aux aléas de gestion et aux erreurs de prévision, elle ne saurait être préemptée dès le DPG ». Le même jour, le DPG du programme 152 recevait l’avis favorable du CBCM, également avec des réserves.
 
@@ -363,7 +351,6 @@ Le 17 février 2013, le DPG du programme 176 a reçu un avis favorable du CBCM a
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SECURITE 13 -->
 
 (Source : CBCM 20 février2013)
 
@@ -391,7 +378,6 @@ En fin d’exercice, il ne restait quasiment plus aucun crédit de titre 2 en r�
 [^7]: 7 Dont 11,7 M€ au titre du fonds « Etat exemplaire » et 1 M€ au titre de l’insertion des personnes handicapées dans la fonction publique.
 
 <!-- p. 16 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t185 pages=16 -->
 - **Titre** : Emploi des crédits de la réserve de précaution en 2012
@@ -430,7 +416,6 @@ Hors titre 2, les reports d’AE non engagées ont été importants : 224,61 M�
 S’agissant des fonds de concours et attributions de produits, alors que 22,7 M€ étaient prévus en LFI sur le programme 176, 26,756 M€ ont été réalisés, l’essentiel provenant des remboursements de prestations de service d’ordre et de la participation de l’Union européenne au fonctionnement de la police nationale. Les reports de fonds de concours ont atteint 7,11 M€ pour 11,65 M€ ouverts au titre de 2012.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SECURITE 15 -->
 
 Sur le programme 152, les  fonds de concours et attributions de produits recouvrés (20,27 M€) ont été légèrement inférieurs à ceux prévus (22,36 M€). Les apports les plus conséquents ont concerné la participation aux opérations de dégagement des fréquences hertziennes et les prestations de services d’ordre.
 
@@ -459,7 +444,6 @@ Les deux programmes ont bénéficié sur le titre 2 de transferts similaires ven
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t174 pages=18 -->
 - **Titre** : Transferts du ou vers le programme 152 Gendarmerie nationale
@@ -489,7 +473,6 @@ La consommation des crédits du titre 2 a été quasi intégrale, réserve compr
 [^8]: 8 Direction de la sécurité aéronautique d’État
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SECURITE 17 -->
 
 #### 3 - Opérations de fin de gestion, restes à payer
 
@@ -508,7 +491,6 @@ Les services du CBCM ont analysé les charges à payer, arrêtées au 5 mars 201
 [^9]: 9 Charges automatiques : charges dont le service fait est enregistré avant le 31 décembre 2012, mais sans ordre de paiement à cette date ; elles sont basculées automatiquement dans CHORUS. Charges complémentaires : charges dont le service fait n’est enregistré qu’après le 1er janvier, au cours de la période complémentaire ; elles sont basculées automatiquement dans CHORUS. Les charges supplémentaires découlent d’états issus des restitutions effectuées localement par les services comptables (notamment sur des applications non interfacées avec CHORUS) sur les charges susceptibles d’être exigées au titre de 2012 ; elles sont validées manuellement par les services gestionnaires.
 
 <!-- p. 20 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t179 pages=20 -->
 - **Titre** : Décomposition des charges à payer au titre de 2012
@@ -539,7 +521,6 @@ Par ailleurs, le contentieux sur l’avantage spécifique d’ancienneté (ASA),
 [^10]: 10 CGL ou comptabilité générale locale était le système d’information permettant de gérer les dépenses déconcentrées ; celles-ci, comme les dépenses centrales, sont désormais gérées avec le système d’information CHORUS.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SECURITE 19 -->
 
 ## II - LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -569,7 +550,6 @@ Sur le programme 176-Police nationale, bien que les effectifs aient baissé en 2
 11 Le plafond d’emploi indiqué pour 2012 tient compte de la réduction par amendement parlementaire du plafond initialement prévu au PLF, en vue de rehausser de 45 emplois le plafond d'emplois de la commission nationale du droit d'asile (CNDA) et de l'office français de protection des réfugiés et apatrides (OFPRA), qui a abouti au prélèvement de 60 ETPT sur le plafond ministériel, en vue de réduire les délais d'instruction des demandes d'asile et d'examen des recours. Ce transfert en gestion, intervenu dès le DPG, n’a pas été accompagné de transfert de crédits de titre 2.
 
 <!-- p. 22 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t156 pages=22 -->
 |  |  |  |  |  |
@@ -604,7 +584,6 @@ Parmi les sorties, la prévision des départs en retraite a été surévaluée d
 En ce qui concerne les prévisions relatives aux départs à la retraite, la DGPN affirme que sa visibilité reste limitée à six mois. Elle se dit confrontée à un problème de fiabilisation des données déclaratives obtenues auprès des fonctionnaires de police qui ont une latitude de dix ans pour partir en retraite. Les remontées d’information des secrétariats généraux pour l’administration de la police (SGAP) ne seraient pas assez fiables.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SECURITE 21 -->
 
 Le fait que le plafond d’emplois ait été dépassé (+ 183 ETPT) tend à montrer que la programmation infra-annuelle des recrutements a été imprudente au regard des prévisions relatives aux flux de sorties. Le DPG prévoyait une saturation du plafond d’emplois difficilement soutenable, comme l’avait relevé le CBCM. Dès janvier, la DGPN a procédé au recrutement de 500 gardiens de la paix. Or, dès le mois de mai, les départs à la retraite, moins nombreux que prévus, ont privé la direction de toute marge de manœuvre ultérieure. Le dépassement du plafond, évalué en cours d’exercice à environ 400 ETPT, a été ramené à moins de 200 ETPT en fin d'année, essentiellement grâce à des départs d’ADS plus nombreux que prévus, auxquels se sont ajoutées, in fine, des annulations de recrutement. La programmation rectifiée ayant fait apparaître ces difficultés de gestion, le CBCM a refusé, à partir de l’été, de viser tout nouveau recrutement.
 
@@ -632,7 +611,6 @@ Exécution du schéma d’emploi par catégorie de personnels du
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 (Source : DEPAFI)
 
@@ -651,7 +629,6 @@ b) Le programme Gendarmerie nationale
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SECURITE 23 -->
 
 Le schéma d’emploi a été réalisé à 94 % : 95 168 ETPT ont été réalisés pour un plafond de 95 858 autorisés, soit une économie de 690 ETPT.
 
@@ -680,7 +657,6 @@ Exécution du schéma d’emploi par catégorie de personnels du
 Plusieurs facteurs ont contribué à réduire les tensions attendues. Alors que, dans le DPG, l'expression des besoins liés aux OPEX affichait un surcoût de 3,3 M€ par rapport aux 11 M€ prévus initialement, le surcoût s’est finalement limité à 2,9 M€. Au mois de juin, la fin du « plan de mobilisation » a conduit à freiner l’emploi de réservistes. En cours d’exécution, la direction a fait le constat d'une accélération des départs des sous-officiers par rapport au schéma d'emplois initial. Cela a permis d’augmenter les recrutements au milieu de l'année. Lorsque, dans l'été, un nouveau changement a été constaté, avec cette fois un ralentissement sensible des départs en retraite des sous-officiers, la programmation a été revue : la « reprévision » à la baisse des départs en retraite, entraînant une augmentation de la masse salariale, a conduit à diminuer les recrutements tout en tablant sur la possibilité d’employer les crédits mis en réserve, qui a été obtenue le 26 novembre 2012.
 
 <!-- p. 26 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 En définitive, la DGGN peut se montrer satisfaite de sa régulation des emplois grâce à un ajustement régulier des entrées en fonction de l’évolution des prévisions de sorties. La totalité des crédits du titre 2 ont été consommés, y compris la réserve hors contributions au CAS Pensions, excepté 2 M€ transférés en décembre (cf. supra). Les dépenses relatives aux OPEX ont pu être payées sans besoin d’ouvertures de crédits complémentaires par décret d'avance, à la différence de 2011.
 
@@ -693,7 +669,6 @@ Les dépenses de rémunération des personnels civils ont été supérieures à 
 A la différence des années précédentes, la règle du non-remplacement d’un départ à la retraite sur deux a été appliquée en 2012 à l’échelle de la mission avec un taux de non remplacement de 76 %.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SECURITE 25 -->
 
 <!-- tableau id=p027-t194 pages=27 -->
 - **Titre** : Impact sur les effectifs de la règle du « un sur deux »
@@ -720,7 +695,6 @@ En 2012, la situation a changé : le taux de non remplacement à l’échelle de
 [^12]: 12 ADS : 4 525 sorties et 4 110 entrées ; GAV : 7 528 sorties et 5 248 entrées.
 
 <!-- p. 28 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 En bref, la plupart des fonctionnaires partis en retraite ont été remplacés alors que les effectifs d’ADS et surtout de GAV ont été réduits.
 
@@ -748,7 +722,6 @@ Le graphique ci-après illustre ces dépassements tout en montrant la progressio
 [^13]: 13 Y compris cotisations au CAS Pensions. Les montants indiqués, repris dans le graphique suivant, ne distinguent pas la part prise par l’évolution des cotisations au CAS Pensions dans les crédits du titre 2. Le taux de cotisation est passé de 56,02 % en 2008 à 74,28 % en 2013 (+ 32,5%) pour les fonctionnaires de police, et de 103,5 % à 126,07 % pour les personnels militaires de la gendarmerie (+21,80%) au cours de la même période.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SECURITE 27 -->
 
 8 800 000 000
 
@@ -788,15 +761,12 @@ Les données publiées dans les PAP et les RAP sur les coûts moyens des emplois
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SECURITE 27 -->
 
 [^14]: 14 Les coûts moyens dans la gendarmerie ne recouvrent pas l’intégralité des dépenses de personnel. Sont notamment exclus le versement de certaines indemnités (IJAT) et le coût des OPEX.
 
 <!-- p. 30 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 (Source : Cour des comptes d’après PAP, RAP, données DGGN et DGPN)
 
@@ -834,7 +804,6 @@ Le recul continu des investissements est particulièrement net depuis plusieurs 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SECURITE 29 -->
 
 Après un pic en 2009, en partie dû, au programme 176, à des investissements liés au plan de relance, le montant des CP de titre 5 consommés a nettement décroché en 2010 et ne cesse depuis de reculer. Ce recul résulte pour partie d’une sous-consommation des CP autorisés en LFI, particulièrement marquée sur le programme 176 où seulement 107,24 M€ de CP ont été consommés en 2012 sur 174,50 M€ autorisés (soit un taux d’exécution de 61,45 %). Au programme 152, le taux  de consommation des crédits de titre 5 a été de 96,7 %.
 
@@ -871,7 +840,6 @@ Par rapport à 2011, la consommation de CP a progressé de 4,9 % sur le titre 3 
 Ces évolutions ont été contraintes par les annulations de crédits hors titre 2, en loi de finances rectificative et par décret d’avance. La maîtrise insuffisante des dépenses de rémunération est venue accroître les tensions sur les titres 3 et 5 à l’opposé du jeu de la fongibilité asymétrique.
 
 <!-- p. 32 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le titre 5 a donc supporté la plus grande part des économies attendues, notamment le budget d’investissement des systèmes d’information et de communication (SIC), qui a été ramené de 144,5 M€ en 2011 à 120 M€ en 2012 en AE (- 17 %) et de 178 M€ à 157 M€ en CP (- 11,8 %). Il y a eu néanmoins un dépassement de 12 M€ sur ce budget, qui a été compensé par une réduction accrue des investissements immobiliers. Moins d’un tiers seulement des dépenses initialement prévues  pour le renouvellement du parc automobile a été réalisé (11 M€ sur 37 M€). Par ailleurs, le CBCM a initialement refusé d’apposer son visa sur plusieurs projets (commissariat du Raincy notamment) pour lesquels les AE apparaissaient insuffisamment pourvues en CP.
 
@@ -897,7 +865,6 @@ Hors titre 2, les crédits alloués au programme en 2012 ont pourtant fait l’o
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SECURITE 31 -->
 
 En gestion, les mouvements ayant affecté les crédits du titre 3 sont des ouvertures de fonds de concours et d’attributions de produits (11,3 M€) pour le fonctionnement courant et une annulation de 13,5 M€ d’AE et CP par la LFR du 14 mars 2012.
 
@@ -916,7 +883,6 @@ Par ailleurs, des montants importants d’AE ont été reportés, essentiellemen
 Les 97 M€ d’AE relatives au renouvellement des véhicules blindés de la gendarmerie ont d’abord été affectées à cet objet en 2007 sur le programme 152 - Gendarmerie nationale ; ces AE ont ensuite été transférées en 2010 sur le programme 146 Equipement des forces de la mission défense ; elles ont ensuite pris le chemin inverse en 2011, par transfert du programme 146 au programme 152. En octobre 2011, le CBCM avait initialement refusé d’apposer son visa pour l’affectation de ces AE à l’acquisition des véhicules blindés en vertu du principe d’annualité budgétaire : il n’était alors prévu d’engager ces AE qu’à partir de 2014, la notification du marché n’étant pas envisagée avant 2013 ; le CBCM a finalement accordé son visa en novembre 2011. La direction du budget s’est appuyé sur cette affectation pour autoriser le report des AE en 2013, au titre de l’article 158 du décret du 7 novembre 2012 sur la gestion budgétaire et la comptabilité publique. Quoi qu’il en soit, ces AE restent affectées depuis 2007 pour une opération qui n’avait pas encore été engagée en 2012.
 
 <!-- p. 34 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les AE affectées à l’achat d’hélicoptères sont liées au renouvellement du parc de la gendarmerie et au remplacement, à terme, des hélicoptères Ecureuil monoturbines par des EC135 biturbines. La gendarmerie est liée par contrat au fabricant. Les achats se font à présent par tranches conditionnelles de une à trois machines. Un dédit de 6 M€ est prévu en cas de non-exécution du marché. Le report des AE a été demandé pour 2013.
 
@@ -947,7 +913,6 @@ Consommation des crédits prévus par la LOPPSI pour la modernisation
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SECURITE 33 -->
 
 <!-- tableau id=p035-t156 pages=35 -->
 |  |  |  |  |  |
@@ -977,7 +942,6 @@ des forces de sécurité au titre du programme 152
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t156 pages=36 -->
 |  |  |  |  |  |
@@ -1011,7 +975,6 @@ L’évolution relative des dépenses du titre 6 est très importante mais elle 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SECURITE 35 -->
 
 <!-- tableau id=p037-t156 pages=37 -->
 |  |  |  |  |  |  |
@@ -1062,7 +1025,6 @@ Avec une consommation de 13,52 M€ en CP, le programme 152 retrouve le niveau d
 Les crédits d'interventions du programme 152 sont dévolus aux opérations immobilières de la gendarmerie nationale. De 2007 à 2012, ils ont été intégralement consacrés aux subventions versées aux collectivités territoriales en complément des crédits d'investissement du titre 5 (consacrés aux opérations d'infrastructures domaniales) et des crédits de fonctionnement du titre 3 (loyers, dépenses de maintenance et d'énergie).
 
 <!-- p. 38 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Ils sont utilisés pour la construction de casernes locatives, conformément aux dispositions du décret n° 93-130 du 28 janvier 1993 : les collectivités locales assurent le financement de la construction moyennant le versement d’une subvention calculée sur la base du coût plafond de « l'équivalent unité logement » (EUL) en vigueur en fonction de taux variables selon que la population de la collectivité dépasse ou non 10 000 habitants ; un loyer annuel, figé pendant neuf ans, révisable ensuite tous les trois ans, est versé à la collectivité à l’issue de la construction..
 
@@ -1087,7 +1049,6 @@ Cette dernière contribution recouvre : le remboursement de la masse salariale d
 15 Données consolidées au 20/12/2012, encore susceptibles d’évolution d’ici la parution du RAP 2012.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SECURITE 37 -->
 
 systèmes d'information et de communication liées à l'exécution de missions relevant de la police nationale.
 
@@ -1114,7 +1075,6 @@ La DGGN s’appuie sur les dispositions du 1° de l’article 81 du code génér
 [^16]: 16 Sur le fondement de l’article 796-I du code général des impôts.
 
 <!-- p. 40 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 S’agissant des indemnités versées aux réservistes, la DGPN fait référence à une lettre du 11 juin 2004 du ministre de l’économie, des finances et de l’industrie, dans laquelle celui-ci accepte l’alignement du régime fiscal de ces indemnités sur celles versées aux réservistes de la gendarmerie. Dans une note du 2 mars 2012 au directeur des ressources et compétences de la police nationale (DRCPN), la directrice de la législation fiscale rappelle que le 1° de l’article 81 du code général des impôts ne saurait constituer une base pour cette exonération, mais elle en soutient néanmoins la validité, conformément à la décision ministérielle de 2004.
 
@@ -1133,7 +1093,6 @@ En termes de démarche de performance, l’INPS et l’ENSP appliquent la circul
 L’ENSP, chargée de la formation des commissaires de police, s'est dotée d'un document annuel de performance pour 2012 portant sur son rapprochement avec l'Ecole nationale des officiers de police (ENSOP) au sein d'un établissement administratif unique.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SECURITE 39 -->
 
 ## III - REGULARITE, PERFORMANCE ET SOUTENABILITE
 
@@ -1146,7 +1105,6 @@ Au regard du principe d’annualité,  le report,  mentionné plus haut, de 97 M
 Par ailleurs le décret n° 2012-1282 du 20 novembre 2012 qui a viré sur le programme 176 - Police nationale  868 927 € d’AE et 2 203 174 € de CP venant du programme 307 Administration territoriale ainsi que de 254 142 € du programme 216 - Conduite et pilotage des politiques de l’intérieur, était inapproprié : ce mouvement de crédits aurait en effet dû être fait par un décret de transfert. Selon l’article 12 de la LOLF, un virement peut intervenir pour « modifier la répartition des crédits entre programmes d’un même ministère », sans considération des actions poursuivies par ces programmes. Le transfert, à l’inverse, peut « modifier la répartition des crédits entre programmes de ministères distincts » - ce qui n’est pas le cas en l’espèce -, mais « dans la mesure où l’emploi des crédits ainsi transférés, pour un objet déterminé, correspond à des actions du programme d’origine ». Selon le rapport relatif à ce décret n° 2012-1282, il apparaît que la motivation du mouvement des crédits des programmes 307 et 216 vers le programme 176, portant sur des montants importants de crédits du titre 2, correspondait bien à la reprise par ce dernier programme, pour des raisons de rationalisation administrative, d’actions auparavant conduites en partie par les premiers (contribution au projet de système d’information DIALOGUE 2 conduit par la DGPN, reprise des payes des préfectures par les SGAP dans la perspective de la mise en place de l’office national de paye - ONP).
 
 <!-- p. 42 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Au sujet du décret du 18 décembre 2012, transférant un montant global de 9,23 M€ (2 M€ pour le programme 152 et 7,23 M€ pour le programme 176) vers le programme 195 - Régime de retraite des mines, de la SEITA et divers de la mission Régimes sociaux et de retraite, il convient de rappeler les critiques déjà émises par la Cour à l’occasion de la note d’exécution budgétaire pour 2011 sur un mouvement similaire : « Cette procédure est critiquable car l’article 12 de la LOLF précise que « des transferts peuvent modifier la répartition des crédits entre programmes de ministères distincts, dans la mesure où l'emploi des crédits ainsi transférés, pour un objet déterminé, correspond à des actions du programme d'origine » ce qui, à l’évidence, n’est pas le cas du programme Régimes de retraite des mines, de la SEITA et divers ». La Cour avait recommandé de « respecter les conditions relatives aux transferts de crédits définies par l’article 12 de la LOLF ». Cette recommandation ne peut être que répétée.
 
@@ -1161,7 +1119,6 @@ En 2012, il a été décidé de substituer des orientations tendancielles (hauss
 Au sein du programme 152, certains indicateurs (2.1 relatif à l'efficacité de l'emploi de gendarmerie mobile en sécurité générale, 5.1 relatif au taux de disponibilité des véhicules) affichaient en 2012 une cible inférieure à la réalisation de 2011. Selon la DGGN, le redéploiement des escadrons de gendarmerie mobile vers des missions de lutte contre les atteintes aux biens les conduit à opérer moins d'interpellations qu'auparavant, ce qui expliquerait la baisse de la valeur cible. S’agissant de la baisse du taux de disponibilité des véhicules, elle résulterait de la réduction des crédits de renouvellement du parc automobile, ce qui paraît plausible compte tenu du faible niveau désormais atteint par ces crédits.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION SECURITE 41 -->
 
 Par ailleurs, un véhicule est désormais comptabilisé comme indisponible au-delà d'un jour d’immobilisation au lieu d'une semaine auparavant.
 
@@ -1178,7 +1135,6 @@ Les résultats des principaux indicateurs de la mission, tels qu’ils ont été
 Les taux d’élucidation sont à la baisse par rapport à 2011 et inférieurs aux valeurs-cibles, à l’exception des escroqueries et infractions économiques et financières (EIEF). La DGPN explique cette baisse par l’abandon de la recherche à tout prix de la hausse des infractions relevées par l’activité des services (IRAS), qui provoquait une hausse mécanique des élucidations.
 
 <!-- p. 44 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Toutefois, l’évolution des statistiques de la délinquance enregistrée au moyen de l’état 4001, en termes de faits constatés comme de faits élucidés, reste délicate à analyser. Ainsi que l’a déjà souligné à plusieurs reprises l’Observatoire national de la délinquance et des réponses pénales (ONDRP), il est nécessaire de moderniser cet état statistique qui date des années 70. En particulier, il ne permet pas de regrouper certains types de délits, dont l’accroissement correspond à des tendances de fond comme, par exemple, en matière de violences intrafamiliales.
 
@@ -1207,7 +1163,6 @@ La loi n° 2010-1645 du 28 décembre 2010 de programmation des finances publique
 Les dépenses du programme 152 - Gendarmerie nationale, malgré une exécution sous tension ayant abouti à une consommation quasi-intégrale de la réserve, ont été, de fort peu, inférieures aux plafonds de la loi de programmation pluriannuelle, le dépassement enregistré en
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION SECURITE 43 -->
 
 2011 en AE étant corrigé en 2012. Cette exécution a été facilitée par la progression de ces plafonds d’une année à l’autre plus favorable que sur l’ensemble de la mission, puisque de 2,82 % en AE et 1,57 % CP.
 
@@ -1244,7 +1199,6 @@ Pour 2012, le budget triennal prévoyait un nouveau recul des crédits hors titr
 Le montant des plafonds du nouveau budget quadriennal 2013-2015 est inférieur de 20 M€ aux crédits ouverts par la LFI pour 2012. Des tensions sont d’ores et déjà prévisibles compte tenu des reports de charge (88 M€ fin 2012 selon le CBCM).
 
 <!-- p. 46 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Concernant le titre 2, la loi de programmation relative au budget triennal 2011-2013 avait été établie en prenant pour base les dépenses de titre 2 de l’année 2009.
 
@@ -1280,7 +1234,6 @@ En programmation :
 − Mieux anticiper les modifications apportées à la nature des missions et au volume des emplois qui ne sauraient être cadencés sur un rythme infra-annuel alors qu’une programmation triennale, bientôt quadriennale, existe.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION SECURITE 45 -->
 
 − Réintégrer les personnels mis à disposition dans le plafond des emplois, conformément au texte et à la pratique de la LOLF, et financer ces personnels par attribution de produits lorsqu’ils interviennent auprès d’organismes extérieurs à l’Etat.
 
@@ -1307,7 +1260,6 @@ La gendarmerie se déclare favorable à la 3ème recommandation en reconnaissant
 Ainsi qu’il a été dit supra, la DGPN et la DGGN invoquent indûment l’article 81-I du code général des impôts pour justifier l’exonération des indemnités des réservistes et des IJAT de l’impôt sur le revenu (4ème recommandation). En outre, la DGPN avance à tort une note de mars 2012 de la direction de la législation fiscale qui ne remet pas en cause l’arbitrage du ministre de l’économie en 2004 au sujet des indemnités des réservistes de la police.
 
 <!-- p. 48 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 La DGGN est favorable à ce que les crédits destinés à la couverture du surcoût des OPEX soient prélevés sur la réserve interministérielle (6ème recommandation). Elle rappelle que depuis 2007 le financement des OPEX est de 15 M€ en construction budgétaire (11 M€ sur le titre 2, 4 M€ hors titre 2). Les dépassements sont fréquents. Ils se sont élevés à 2,02 M€ en 2012 (sur un total de 13,02 M€) et ont été financés par la levée de la réserve. Hors titre 2, le dépassement de 5,06 M€ a été financé par des crédits du programme 152 qui n’avaient pas initialement cet objet.
 
@@ -1324,7 +1276,6 @@ Au titre de 2012, la Cour reconduit les recommandations suivantes :
 -exécuter les schémas d’emploi du programme 176 de façon à éviter tout dépassement du plafond d’emplois et des crédits ouverts en LFI sur le titre 2 ; - ne pas adopter un document prévisionnel de gestion (DPG) qui anticipe la levée totale ou partielle de la réserve de précaution ; - intégrer dans la programmation du programme 176 les crédits relatifs à la plate-forme technique et aux frais de fourrière.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION SECURITE 47 -->
 
 ## ANNEXE : Principaux indicateurs de la mission
 

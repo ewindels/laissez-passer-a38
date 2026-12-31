@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -105,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Agriculture, alimentation, forêt et affaires rurales
 
@@ -119,7 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Agriculture, alimentation, forêt et affaires rurales Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -148,7 +145,6 @@ Dans le cadre de la modernisation de l’action publique, les travaux de simplif
 Enfin, le MAAF est pleinement engagé dans le plan d’action sur la réforme de l’administration territoriale de l’État notamment au niveau régional, dans le cadre de la réforme des collectivités territoriales. Ce plan d’action doit notamment permettre, au-delà de la nécessaire adaptation de l’organisation aux nouvelles régions, de redéfinir le rôle de l’échelon régional du MAAF dans la mise en œuvre des politiques publiques qu’il porte, ceci dans la double perspective de l’amélioration du service aux usagers et de l’efficience de l’administration.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Agriculture, alimentation, forêt et affaires rurales Mission 9 -->
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -187,7 +183,6 @@ Enfin, le MAAF est pleinement engagé dans le plan d’action sur la réforme de
 La seule comptabilité analytique transverse sur la mission est la comptabilité d’analyse des coûts. Des dispositifs de pilotage sont mis en place de façon ad hoc selon les sujets sur les différents programmes, comme les indicateurs sur le coût d'une inspection sanitaire ou sur le coût de gestion des aides PAC présentés dans le RAP. Certains opérateurs de la mission ont également développé leur propre comptabilité analytique.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Agriculture, alimentation, forêt et affaires rurales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -233,7 +228,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Agriculture, alimentation, forêt et affaires rurales Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -289,10 +283,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Agriculture, alimentation, forêt et affaires rurales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Agriculture, alimentation, forêt et affaires rurales Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -356,10 +348,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Agriculture, alimentation, forêt et affaires rurales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2014 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 154 -->
 
 # Économie et développement durable de l'agriculture et des territoires
 
@@ -381,7 +371,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Économie et développement durable de l'agriculture et des territoires Programme n° 154 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -418,7 +407,6 @@ Le taux de renouvellement des chefs d’exploitation est en légère diminution 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -461,7 +449,6 @@ La progression des surfaces certifiées en agriculture biologique a des origines
 Le programme « Ambition Bio 2017 » lancé par le gouvernement en 2014 a mobilisé 5,07 millions d’euros de crédits pour le développement de l’agriculture : 4 millions d’euros ont été intégralement consacrés au Fonds « Avenir bio » pour le développement de l’agriculture biologique et 1,07 million a été destiné à l’Agence nationale pour le développement et la promotion de l’agriculture biologique, groupement d’intérêt public. Ce programme affiche un objectif de doublement de la part des surfaces en bio d'ici fin 2017 sur la base de 2012. L’objectif chiffré pour 2017 est d’atteindre 8 % de la SAU. Ces moyens alloués dans le cadre du programme et dans le cadre de la nouvelle PAC devraient permettre d’accroître les superficies et filières en bio si les tendances de marché se poursuivent. Malgré le contexte économique et les prix généralement plus élevés, les produits issus de l’agriculture biologique, continuent d’attirer les consommateurs français. Dans cette dynamique, le plan Ambition bio et son objectif de 8 % des surfaces utiles en bio devrait être atteint en 2017.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Économie et développement durable de l'agriculture et des territoires Programme n° 154 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### OBJECTIF N° 2 Renforcer l’organisation économique et assurer la compétitivité des filières agricoles et agroalimentaires sur les marchés national et international
 
@@ -498,7 +485,6 @@ Mode de calcul : l’indicateur rapporte le nombre de fusions cumulées de 2002 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 19 -->
 
 Commentaires techniques
 
@@ -515,7 +501,6 @@ S’agissant de l’assurance récolte, les résultats relatifs à la campagne d
 -quasiment conformes aux prévisions s’agissant de la diffusion de l’assurance récolte pour les productions arboricoles ; - supérieurs aux objectifs pour les productions viticoles et maraîchage. De nouveaux contrats ont été souscrits pour ces secteurs, probablement en raison de l’effet conjugué de deux facteurs : la volonté d’éviter les conséquences d’une exceptionnelle sinistralité comme celle de l’année 2013 (épisodes de grêle notamment) et une forte politique d’incitation locale à l’assurance récolte dans les régions viticoles ; - inférieurs aux objectifs pour les grandes cultures.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Économie et développement durable de l'agriculture et des territoires Programme n° 154 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### OBJECTIF N° 3 Concilier activités économiques et préservation des milieux
 
@@ -551,7 +536,6 @@ La réalisation de cet indicateur en 2014 n’est pas connue à ce stade, les pa
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 21 -->
 
 Commentaires techniques
 
@@ -601,7 +585,6 @@ Source des données : ASP.
 L’analyse des résultats de cet objectif montre un taux de renouvellement des générations aidées en baisse constante de l'ordre de 4 % environ depuis 2012, un coût pour l'état /ha installé en nette diminution et un nombre d'exploitations en zone défavorisée par rapport au nombre total des exploitations stable. Les nouvelles politiques gouvernementales mises en œuvre à compter de 2015 devraient renforcer le dispositif d'aide à l'installation.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Économie et développement durable de l'agriculture et des territoires Programme n° 154 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 L'indicateur taux de renouvellement des chefs d'exploitation en 2014 est de 58,20 % soit 4 points de moins qu'en 2013 (62 %). Il affiche cependant un résultat supérieur à la prévision 2014 (52 %). Une légère augmentation de départ en retraite en 2014 (2,2 %) et une légère diminution du nombre de DJA souscrites en 2014 (-2,5 %) explique cette évolution. À noter toutefois que la réalisation 2014 de cet indicateur est provisoire. Le résultat définitif sera disponible fin décembre 2015. En effet, l'indicateur est calculé chaque année sur des projections de la Caisse centrale de la mutualité sociale agricole (CCMSA) qui ne sont validées qu'en fin d'année suivante. Ainsi, au titre de l’année 2013, une correction apportée fin 2014 par la CCMSA sur le nombre de départs des plus de 55 ans a porté le taux de remplacement 2013 à 62 % et non 60,94 % comme indiqué dans le RAP 2013. Parallèlement l'indicateur « Coût moyen pour l’État par ha installé » est évalué à 266 € par ha pour l'année 2014 soit 103 € de moins qu'en 2013 (369 €) ce qui représente une baisse de 29 %. Ce résultat s'explique notamment par l’augmentation du taux de cofinancement FEADER (80 % à compter de 2014) et vraisemblablement aussi par la moindre sollicitation des prêts bonifiés en 2014, car le ratio SAU/exploitant demeure stable (55,3 ha/exploitant). La diminution du différentiel entre les taux du marché du crédit et les taux bonifiés, induit une baisse du coût par bénéficiaire des prêts bonifiés. Le coût moyen/bénéficiaire s'élève à 14 713 € en 2014.
 
@@ -629,7 +612,6 @@ Construction de l’indicateur : les données du numérateur sont issues de l’
 Sources des données : MAAF (secrétariat général et DGPAAT) et organismes payeurs (FranceAgriMer, office de développement de l'économie agricole d'outre-mer – ODEADOM et ASP).
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -638,7 +620,6 @@ Les coûts relatifs pour la mise en œuvre des aides évoluent sensiblement suiv
 Le coût de mise en œuvre des aides du premier pilier augmente ainsi légèrement en 2014, avec la diminution des aides communautaires du 1er pilier, mais reste inférieur à la cible 2015. Le coût de mise en œuvre des aides du second pilier diminue, les interventions du 2e pilier augmentant en 2014, et est également inférieur à la cible 2015.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Économie et développement durable de l'agriculture et des territoires Programme n° 154 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -689,7 +670,6 @@ Le coût de mise en œuvre des aides du premier pilier augmente ainsi légèreme
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 154 25 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -732,7 +712,6 @@ Le coût de mise en œuvre des aides du premier pilier augmente ainsi légèreme
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Économie et développement durable de l'agriculture et des territoires Programme n° 154 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p026-t237 pages=26 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -759,7 +738,6 @@ Le coût de mise en œuvre des aides du premier pilier augmente ainsi légèreme
 (*) y.c. FDC et ADP
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 154 27 -->
 
 <!-- tableau id=p027-t237 pages=27 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -772,7 +750,6 @@ Le coût de mise en œuvre des aides du premier pilier augmente ainsi légèreme
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Économie et développement durable de l'agriculture et des territoires Programme n° 154 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -815,7 +792,6 @@ Le coût de mise en œuvre des aides du premier pilier augmente ainsi légèreme
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 154 29 -->
 
 <!-- tableau id=p029-t138 pages=29 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -826,7 +802,6 @@ Le coût de mise en œuvre des aides du premier pilier augmente ainsi légèreme
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Économie et développement durable de l'agriculture et des territoires Programme n° 154 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -865,15 +840,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 154 33 -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Économie et développement durable de l'agriculture et des territoires Programme n° 154 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 154 33 -->
 
 <!-- tableau id=p033-t302 pages=33 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (5)
@@ -892,7 +864,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Économie et développement durable de l'agriculture et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -947,7 +918,6 @@ Les mouvements réglementaires et lois de finances rectificatives ayant affecté
 - ouverture de crédits (loi n°2014-891 du 8 août 2014 de finances rectificative pour 2014 – réserves parlementaires) : + 3 000 € en AE=CP par décret n°2014-891 du 8 août 2014 ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 35 -->
 
 - ouverture de crédits (loi n°2014-1655 du 29 décembre 2014 de finances rectificative pour 2014) : + 457 297 915 € en AE et 472 741 428 € en CP par décret n°2014-1660 du 29 décembre 2014.
 
@@ -1011,10 +981,8 @@ La mise en réserve initiale s’élève à 6,3 % des crédits ouverts en LFI co
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Économie et développement durable de l'agriculture et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 37 -->
 
 <!-- tableau id=p037-t161 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1050,7 +1018,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Économie et développement durable de l'agriculture et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1093,7 +1060,6 @@ Plusieurs dispositifs mis en œuvre par le MAAF sont pluriannuels et génèrent 
 Il convient de noter que le solde des engagements non couverts par des paiements au 31 décembre 2014 pour un montant total de 1 430,9 M€ est légèrement inférieur au niveau de 2013 (1 595 M€) mais reste surestimé. En effet, ce chiffre doit être relativisé au regard des taux de chute constaté sur certains dispositifs. La procédure de désengagement initiée en 2013 sera poursuivie en 2015.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 39 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1146,7 +1112,6 @@ Ces dépenses ont notamment concerné :
 - 151 967 € en AE = CP dans le cadre d’un protocole d’accord d’indemnisation (procédure transactionnelle).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Économie et développement durable de l'agriculture et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Des crédits ont été exécutés dans les catégories « transferts aux entreprises » et « transferts aux autre collectivités » et au titre des réserves parlementaires. Sur le dispositif, des retraits d’engagements ont été opérés pour un total de 69 165 €.
 
@@ -1190,7 +1155,6 @@ Les crédits réellement exécutés pour cette sous action s’élèvent à 19 0
 Les crédits inscrits en LFI 2014 (0 € en AE et 66 000 000 € en CP) ont été sur exécutés en AE à hauteur de 19 083 € et sous-exécutés à hauteur de 4 000 000 € en CP. La sur-exécution en AE a été rendue possible grâce à la fongibilité en provenance d’autres dispositifs. S’agissant des CP la sous-exécution correspond à la mise en réserve de 4 620 000 € majorée de 620 000 € via un redéploiement en provenance des autres dispositifs.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 41 -->
 
 ### Aides aux industries agroalimentaires : AE = 203 773 € CP = 5 408 962 €
 
@@ -1233,7 +1197,6 @@ L’exécution réelle est de 9 681 600 € en AE, un retrait d’engagement sur
 - 194 000 € en AE=CP au titre d’une convention avec l’Agence française pour le développement international des entreprises (Ubifrance) pour le financement des études sur les marchés à l’exportation ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Économie et développement durable de l'agriculture et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - 387 600 € en AE=CP au titre d’une convention avec le Centre national des expositions et concours agricoles (CENECA) pour financer le salon international de l’agriculture et plus particulièrement le Concours général agricole ;
 
@@ -1276,7 +1239,6 @@ Ces crédits financent l’ensemble des dispositifs d’aides déclinés par fil
  par ailleurs, des « crédits CIOM » ont également été exécutés par la Direction de l’agriculture et de la forêt de Mayotte (996 235 € en AE et 664 779 € en CP), la Direction de l’agriculture et de la forêt de Guyane (696 418 € en AE), l’administration supérieure des îles de Wallis et Futuna (100 000 € en AE et 150 301 € en CP), le Haut-Commissariat de la République en Polynésie française (273 673 € en CP) et le Haut-Commissariat de la République en Nouvelle-Calédonie (130 000 € en CP).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 43 -->
 
 La différence entre les crédits inscrits en LFI 2014 (128 321 608 € en AE et 123 321 608 € en CP) et l’exécution réelle (soit 112 781 371 € en AE et 124 022 727 € en CP) résulte principalement :
 
@@ -1328,7 +1290,6 @@ Ces crédits correspondent à une convention avec l’Association de développem
 Le ministère en charge de l’agriculture a mis en place un cadre stratégique qui définit les orientations et les priorités de l’État en termes de pays cibles, de filières et d’actions régaliennes à engager, à travers le « Plan sectoriel export agroalimentaire » (PSEA).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Économie et développement durable de l'agriculture et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Actions internationales – stratégie d’influence : AE = 26 000 € CP = 26 000 €
 
@@ -1389,7 +1350,6 @@ Les crédits réellement exécutés sont de 104 900 € en AE=CP. Les crédits p
 Ces crédits relèvent de la catégorie « transferts aux entreprises ».
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 45 -->
 
 <!-- tableau id=p045-t162 pages=45 -->
 - **Titre** : ACTION N° 12 Gestion des crises et des aléas de la production
@@ -1434,7 +1394,6 @@ Ces crédits ont été notifiés à FranceAgriMer pour financer divers dispositi
 - 200 000 € en AE=CP en faveur des exploitations viticoles du département de l'Aude qui, en 2013, ont subi des pertes quantitatives importantes sur certains cépages. Ces pertes d’origine climatique étaient dues au printemps 2013 froid et pluvieux qui n’a pas permis une floraison et une nouaison correcte. Ces pertes subies en 2013 faisaient suite à une année 2012 considérée elle-même comme une année médiocre ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Économie et développement durable de l'agriculture et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - 100 000 € en AE=CP en faveur des exploitations apicoles en difficulté en raison des mortalités exceptionnellement importantes des colonies d’abeilles domestiques pendant l'hiver 2013/2014 dans les départements de l’Ariège, des Hautes-Pyrénées, des Pyrénées-Orientales et du Tarn ;
 
@@ -1484,7 +1443,6 @@ Les crédits ouverts en LFI 2014 de 8 000 € en AE=CP ont été sous exécutés
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 47 -->
 
 <!-- tableau id=p047-t142 pages=47 -->
 |  |  |  |
@@ -1531,7 +1489,6 @@ Les montants exécutés correspondent au marché DGPAAT 2014-071 « analyse des 
 L’ensemble des crédits de cette sous-action ont été exécutés dans la catégorie « transferts aux entreprises ».
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Économie et développement durable de l'agriculture et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p048-t150 pages=48 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1587,7 +1544,6 @@ Au total l’exécution de ce dispositif est de 4 155 481 € en AE et 4 589 433
 Les crédits inscrits en LFI 2014 (5 000 000 € en AE=CP) ont été sous-exécutés à hauteur de 844 519 € en AE et de 410 567 € en CP. Cette sous-réalisation correspond pour les AE à la mise en réserve de précaution de 425 567 € et d’un redéploiement vers notamment le fonds d’allégement des charges fruits et légumes.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 49 -->
 
 ### Prêts de modernisation : AE = 2 231 602 € CP = 11 000 000 €
 
@@ -1626,7 +1582,6 @@ Les crédits exécutés sur ce dispositif sont présentés dans la catégorie «
 Les crédits inscrits en LFI (41 000 € en AE=CP) ont été sur exécutés à hauteur de 3 000 €.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Économie et développement durable de l'agriculture et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p050-t162 pages=50 -->
 - **Titre** : ACTION N° 14 Gestion équilibrée et durable des territoires
@@ -1679,7 +1634,6 @@ L’exécution réelle est de 63 539 € en AE, des désengagements sur années 
 L’exécution de ce dispositif est présenté dans la catégorie « transferts aux autres collectivités ».
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 51 -->
 
 ### Réglementation et sécurité au travail : AE = 4 747 € CP = 4 747 €
 
@@ -1738,7 +1692,6 @@ Les crédits réellement exécutés pour cette sous catégorie s’élèvent à 
 - 125 290 € en AE=CP pour financer la réfection du canal de Calvi et des digues du Golo.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Économie et développement durable de l'agriculture et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Suivant la nature des dépenses, les crédits relatifs à l’hydraulique agricole sont également imputés en dépenses d’intervention. L’exécution de l’ensemble des crédits est présentée dans la catégorie « transferts aux entreprises ».
 
@@ -1787,7 +1740,6 @@ Les crédits réellement exécutés pour cette sous-catégorie s’élèvent à 
 - 224 705 € en AE=CP, délégués à la Direction de l’agriculture, de la forêt et de l’environnement (DAFE) de Nouvelle-Calédonie pour financer la contribution du ministère en charge de l’agriculture au fonctionnement de l’Agence de développement rural et d’aménagement foncier (ADRAF), dont la mission consiste à participer dans les zones rurales et suburbaines à la mise en œuvre de la politique d’aménagement et de développement rural dans chaque province de la Nouvelle-Calédonie ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 53 -->
 
 - 47 500 € en AE=CP pour la Direction départementale de l’alimentation et de la forêt de Martinique et imputés par erreur dans la catégorie « subventions pour charges de service public » ;
 
@@ -1834,7 +1786,6 @@ Au total les crédits réellement exécutés pour ce dispositif s’élèvent à
 Une erreur d’imputation au titre de cette catégorie a été réalisée à hauteur de 50 000 € en CP, ces crédits relevant par ailleurs de la sous-action « expertise technique, eau et connaissance des sols ».
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Économie et développement durable de l'agriculture et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 En outre, des erreurs d’imputations ont été relevées au titre des :
 
@@ -1885,7 +1836,6 @@ Ces crédits ont été délégués à la Direction régionale de l’alimentatio
 L’exécution réelle est de 0 € en AE=CP, une opération de désengagement sur exercices antérieurs de 169 099 € ayant été effectuée. L’exécution de ce dispositif est présentée dans la catégorie « transferts aux entreprises ».
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 55 -->
 
 ### Formation et information des syndicats agricoles : AE = 5 957 999 € CP = 5 957 999 €
 
@@ -1934,7 +1884,6 @@ Les crédits inscrits en LFI 2014 (900 000 € en AE=CP) ont été sur exécuté
 L’exécution 2014 est conforme à la LFI.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Économie et développement durable de l'agriculture et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Réseau rural régional : AE = 670 056 € CP = 1 297 326 €
 
@@ -1982,7 +1931,6 @@ Ces crédits de la sous-action « expertise technique, eau et connaissance des s
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 57 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2036,7 +1984,6 @@ L’écart entre la LFI 2014 (1 070 276 €) et l’exécution correspond à la 
 L’écart entre la LFI 2014 (98 412 833 €) et l’exécution correspond à la mise en réserve de précaution (2 879 334 €) et à une mesure d’économie sur le fonctionnement de l’établissement à hauteur de 1 600 000 €.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Économie et développement durable de l'agriculture et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ODEADOM : AE = 4 263 567 € CP = 4 263 567 €
 
@@ -2065,7 +2012,6 @@ L’exécution est conforme à la LFI.
 ### Agence Bio : AE = -41 217 € CP = 0 €
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires OPÉRATEURS Programme n° 154 59 -->
 
 ## OPÉRATEURS
 
@@ -2117,7 +2063,6 @@ L’exécution est conforme à la LFI.
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Économie et développement durable de l'agriculture et des territoires Programme n° 154 OPÉRATEURS PLR 2014 -->
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
@@ -2147,7 +2092,6 @@ L’exécution est conforme à la LFI.
 Le schéma d’emplois des opérateurs du programme 154 réalisé en 2014 s’établit à -112 ETP contre -85 ETP prévus lors du PLF. Cet écart s’explique principalement par des trajectoires adaptées à la marge lors de la mise en place de réformes structurelles (IFCE) ou d’activités non pérennes (gestion à l’ASP du fonds de soutien à la rénovation énergétique de l’habitat).
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires OPÉRATEURS Programme n° 154 61 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2203,7 +2147,6 @@ L’ASP est un établissement public interministériel à caractère administrat
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Économie et développement durable de l'agriculture et des territoires Programme n° 154 OPÉRATEURS PLR 2014 -->
 
 Un suivi spécifique des autorisations d’engagement (AE) est opéré par l’ASP grâce à l’application informatique OSIRIS, qui permet de tracer l’ensemble de la chaîne de la dépense depuis la décision d’octroi de l’aide jusqu’au paiement au bénéficiaire final. Un audit des procédures comptables effectué en 2012 a abouti à une série de recommandations pour assurer à terme la résorption des écarts constatés entre les comptes de l’État et ceux de l’ASP.
 
@@ -2246,7 +2189,6 @@ Un écart peut être constaté entre les fonds délégués par les ministères e
 Les données du budget prévisionnel figurant dans le compte de résultat et le tableau de financement abrégé sont reprises du PAP 2015 et correspondent au budget initial 2014 voté en novembre 2013. La colonne « Compte financier » reprend les données du compte-rendu d’exécution budgétaire de l’exercice 2014.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires OPÉRATEURS Programme n° 154 63 -->
 
 Certains fonds européens étant gérés du 16 octobre N au 15 octobre N+1 (FEADER, FEOGA et FEAGA), cette spécificité a été intégrée pour la détermination des données du RAP. Les éléments figurant dans le présent document sont donc en décalage par rapport aux comptes financiers stricto sensu qui sont établis sur l’année civile. L’agence comptable de l’ASP a décidé de caler la période comptable sur l’exercice communautaire s’agissant des fonds européens. Seul le fonds européen de la pêche (FEP) est géré par l’ASP en année civile afin d’intégrer les contraintes d’annualité propres au programme opérationnel auquel il se rattache. Les données présentées correspondent bien à celles figurant dans les documents budgétaires approuvés par le conseil d’administration. Les aides du 1er pilier de la PAC font l’objet d’un préfinancement national avant remboursement par l’Union européenne. La France assure ce préfinancement par recours à des avances de l’AFT (Agence France Trésor) pour éviter, dans la mesure du possible, un financement bancaire ou de marché par l’ASP. En 2014, le préfinancement a été assuré en combinant les avances de l’AFT avec des emprunts bancaires. Il convient de préciser que les montants figurant dans les tableaux de financement n’intègrent pas le préfinancement de ces aides communautaires.
 
@@ -2275,7 +2217,6 @@ Les charges de fonctionnement de l’ASP se sont élevées en 2014 à 208,8 M€
 S’agissant des dépenses de personnel (137,3 M€), le taux d’exécution en 2014 est conforme aux prévisions. Elles se décomposent en : 130,55 M€ de personnel rémunéré par l’opérateur, 0,26 M€ de frais de personnel des agents en contrats aidés, 1,63 M€ de frais d’allocations chômage, 2,44 M€ de frais de personnel des agents mis à disposition, 0,36 M€ pour le FIPHFP, 1,04 M€ au titre des subventions versées aux œuvres sociales, 0,01 M€ pour la mise en œuvre du protocole « Raffi » (préretraites) et 1,01 M€ au titre des autres provisions liées à la masse salariale.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Économie et développement durable de l'agriculture et des territoires Programme n° 154 OPÉRATEURS PLR 2014 -->
 
 En ce qui concerne les autres dépenses de fonctionnement, le taux d’exécution est inférieur aux prévisions. Ce taux est à nuancer, certains des engagements constatés en 2014n’ayant pas donné lieu à mandatement et devant être reportés sur le budget 2015.
 
@@ -2398,7 +2339,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Économie et développement durable de l'agriculture et des territoires Programme n° 154 OPÉRATEURS PLR 2014 -->
 
 Les données de l’exécution 2014 sont issues du compte-rendu d’exécution budgétaire de l’exercice 2014. La répartition par destination est déterminée à partir du poids relatif de chaque programme, tel qu’il ressort de la comptabilité analytique 2014 de l’établissement.
 
@@ -2424,7 +2364,6 @@ La réalisation 2014 s’établit à 2 079 ETP (sous plafond et hors plafond y c
 - 265 ETP hors plafond (dont 18 au titre des contrats aidés). Ce dépassement de 32 ETP s’explique par le recrutement de contrôleurs agricoles supplémentaires en CDD en raison du démarrage tardif de la campagne des contrôles agricoles sur place, de l’allongement de sa durée et de la nécessité de contrôles supplémentaires dans le cadre du plan d’action FEAGA.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires OPÉRATEURS Programme n° 154 67 -->
 
 ### FranceAgriMer
 
@@ -2460,7 +2399,6 @@ Sur le programme 154, les crédits de l’action 11 financent des dispositifs or
 Les crédits de l’action 12 « Gestion de crises et des aléas de production » financent les fonds d’allègement des charges et ont été mis à disposition de FAM à hauteur de 9,5 M€ en AE et 1,4 M€ en CP, principalement en faveur des producteurs de fruits et légumes touchés par les conditions climatiques et l'embargo russe. Le montant de la SCSP tient compte de la mise en réserve ainsi que d'un ajustement en gestion 2014 pour tenir compte d'une reprise sur provisions.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Économie et développement durable de l'agriculture et des territoires Programme n° 154 OPÉRATEURS PLR 2014 -->
 
 Un écart est constaté entre les fonds délégués par les ministères et les titres de recettes émis dans la comptabilité de l’opérateur qui s’explique en particulier par le rattachement comptable des produits aux exercices concernés (variation de produits constatés d’avance entre les exercices 2013, 2014 et 2015).
 
@@ -2507,7 +2445,6 @@ Sur le fonctionnement de l'établissement et sur l'intervention, l'exécution 20
 En conséquence, le fonds de roulement est en diminution de 35,6 M€ pour s'établir à 51,7 M€. Le niveau de trésorerie est de 277 M€ comprenant 120 M€ au titre du programme d'investissements d'avenir (PIA). La trésorerie nationale (hors PIA) est de 145,2 M€ et sera en partie utilisée pour le paiement de dossiers d'intervention ayant fait l'objet d'un report en 2015.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires OPÉRATEURS Programme n° 154 69 -->
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2554,7 +2491,6 @@ L’action «Projets agricoles et agroalimentaires d’avenir» (P3A) est instit
 L’action «Projets agricoles et agroalimentaires d’avenir» (P3A) est dotée de 120 M€ sous forme de subventions. Les crédits correspondants ont été ouverts en loi de finances rectificative et versés le 31 décembre 2014. Ils seront budgétés par l'établissement à partir de 2015.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Économie et développement durable de l'agriculture et des territoires Programme n° 154 OPÉRATEURS PLR 2014 -->
 
 ### GIP - BIO - Agence française pour le développement et la promotion de l'agriculture biologique
 
@@ -2598,7 +2534,6 @@ Une partie des transferts est utilisée pour la gestion des aides attribuées da
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires OPÉRATEURS Programme n° 154 71 -->
 
 <!-- tableau id=p071-t130 pages=71 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2642,7 +2577,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Économie et développement durable de l'agriculture et des territoires Programme n° 154 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p072-t138 pages=72 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2698,7 +2632,6 @@ Le GIP Pulvés est principalement financé par le produit de la contribution ann
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires OPÉRATEURS Programme n° 154 73 -->
 
 Le bénéfice est largement supérieur aux prévisions en raison d'une baisse des charges et d'une forte poussée des contrôles de pulvérisateurs en 2013 qui s'est traduite par un montant de redevance encaissée en 2014 supérieur aux prévisions
 
@@ -2740,7 +2673,6 @@ Les objectifs opérationnels se déclinent, d'une part, par l'organisation de no
 Le COP prévoit que l’établissement s’engage dans une « rénovation » profonde permettant de répondre au service public que sont en droit d’attendre les usagers et partenaires de l’IFCE. Tant dans les domaines du sport et du Cadre noir que pour les missions d’appui à la filière équine, le COP met l’accent sur l’évolution du modèle économique et financier des actions afin de rendre l’établissement moins dépendant des subventions de l’État.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Économie et développement durable de l'agriculture et des territoires Programme n° 154 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p074-t167 pages=74 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2783,7 +2715,6 @@ La différence entre les crédits versés par le MAAF et les paiements de l’IF
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires OPÉRATEURS Programme n° 154 75 -->
 
 <!-- tableau id=p075-t130 pages=75 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2815,7 +2746,6 @@ Les recettes sont essentiellement constituées par les SCSP des ministères char
 La capacité d'autofinancement s'établit à – 3,9 M€. Le fonds de roulement atteint 5,962 M€, et la trésorerie 8,267 M€ en quasi stabilité par rapport à 2013. Celle-ci a été abondée de 4 M€, résultant d'une première réduction de capital du GIP France Haras, d'autres versements devant intervenir par la suite à la fin de ses activités.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Économie et développement durable de l'agriculture et des territoires Programme n° 154 OPÉRATEURS PLR 2014 -->
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2861,7 +2791,6 @@ L'Institut national de l'origine et de la qualité (INAO) a été crée le 1 er 
 Le montant de la subvention pour charges de service public (SCSP) inscrit en loi de finances initiale a été minoré des crédits mis en réserve de précaution pour atteindre un montant net de 16,072 M€.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires OPÉRATEURS Programme n° 154 77 -->
 
 Une subvention exceptionnelle d'un montant de 0,250 M€ a été versée à l'INAO en gestion 2014 pour accompagner la réforme des implantations territoriales de l'établissement, en application du projet stratégique acté par le Conseil permanent de l'établissement fin 2012. La SCSP totale de l'année 2014 s'élève à 16,322 M€.
 
@@ -2912,7 +2841,6 @@ L'INAO dégage en 2014 une capacité d'autofinancement de 0,908 M€ qui, mobili
 Sa trésorerie à fin 2014 s'élève à 2,8 M€ soit +1,1 M€ par rapport à fin 2013.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Économie et développement durable de l'agriculture et des territoires Programme n° 154 OPÉRATEURS PLR 2014 -->
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2965,7 +2893,6 @@ L'Office de développement de l'économie agricole d'outre-mer (ODEADOM), crée 
 La subvention pour charges de service public (SCSP) de 4,264 M€ est légèrement inférieure au montant de 4,372 M€ fixé en loi de finances initiale, ce montant résulte de la constitution de la réserve de précaution. Les crédits de transferts du programme 154 intègrent les interventions nationales classiques (6,10 M€ en AE et 5,60 M€ en CP) et les crédits relevant du Conseil interministériel pour l’Outre-Mer (CIOM) destinés à financer les dispositifs favorisant le développement endogène agricole (28,84 M€ en AE et  36,10 M€ en CP). Les crédits de transfert du programme 154 se sont donc élevés à 41,70 M€ en CP et figurent au compte de résultat pour 39,35 M€, la différence s'expliquant par la variation des reports de crédits de 2013 vers 2014 et de 2014 vers 2015. Les crédits de transferts du programme 206 financent le dispositif de lutte contre la maladie bactérienne mortelle des agrumes (citrus greening), dont la mise en paiement a été reportée à 2015 (crédits constatés d’avance).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires OPÉRATEURS Programme n° 154 79 -->
 
 Un écart est constaté entre les fonds délégués par les ministères et les titres de recettes émis dans la comptabilité de l’opérateur qui s’explique en particulier par le rattachement comptable des produits aux exercices concernés (variation de produits constatés d’avance entre les exercices 2013, 2014 et 2015).
 
@@ -3014,7 +2941,6 @@ Les dépenses communautaires s'établissent à 281 M€.
 Le compte financier national (hors interventions communautaires) présente un résultat déficitaire de 81 K€, mais il convient de préciser cependant que des charges exceptionnelles ont été enregistrées pour un montant de 0,404 M€. Ces charges correspondent à la régularisation des reversements de cotisations de pensions civiles mentionnée précédemment et qui avaient contribué au résultat bénéficiaire du RAP 2013.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Économie et développement durable de l'agriculture et des territoires Programme n° 154 OPÉRATEURS PLR 2014 -->
 
 L'insuffisance d'autofinancement est de 67 K€,conduisant à un prélèvement sur le fonds de roulement de 93 K€ du fait des investissements.
 
@@ -3052,7 +2978,6 @@ Les dépenses selon ces destinations ne sont pas disponibles pour le Compte fina
 L'ODEADOM a respecté le plafond d'autorisation d'emplois et le schéma d'emplois qui lui étaient assignés pour 2014.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires ANALYSE DES COÛTS Programme n° 154 81 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3111,7 +3036,6 @@ Entretien des bâtiments de l’Etat
 déconcentrées
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Économie et développement durable de l'agriculture et des territoires Programme n° 154 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p082-t186 pages=82 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -3161,7 +3085,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires ANALYSE DES COÛTS Programme n° 154 83 -->
 
 <!-- tableau id=p083-t168 pages=83 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -3205,12 +3128,10 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Économie et développement durable de l'agriculture et des territoires Programme n° 154 ANALYSE DES COÛTS PLR 2014 -->
 
 Les coûts directs sont inférieurs aux dépenses directes de 820 millions d’euros et passent de 3 638 millions d’euros en 2013 à 1 253 millions d’euros en 2014, soit une baisse de 66 %. Cette différence ainsi que cette évolution des coûts directs concernent essentiellement la provision pour risques. Cette évolution traduit la révision de la correction financière obtenue grâce à un travail d'estimation du préjudice réel des « manquements » pour le fonds européen qui a nécessité une forte mobilisation des services déconcentrés du MAAF et de la DGPAAT. L’impact du rattachement des charges à l’exercice se traduit par une baisse des coûts de 51 millions d’euros correspondant à une augmentation de 53 millions de charges à payer et à une hausse de 104 millions de charges constatées d’avance. Les charges à payer augmentent (310 millions d’euros contre 257 millions en 2013) ; elles sont principalement composées de charges à payer au profit de la CCMSA, pour 284 millions d’euros, au titre d’exonérations de charges pour l’incitation à l’emploi en agriculture et en milieu rural (TODE : 232 millions d’euros, « vendanges » :17,5 millions d’euros) et au titre de l’IVD (36 millions d’euros). Le reste concerne des reports de charges au profit de l’ASP. Les charges constatées d’avance sont constituées de l’avance de 120 millions faite à FranceAgrimer pour le Plan d’investissement d’avenir (PIA) et de l’avance en trésorerie faite à l’ASP au titre des différents dispositifs du programme.
 
 <!-- p. 85 -->
-<!-- entete-page: PROGRAMME 149 -->
 
 # Forêt
 
@@ -3232,7 +3153,6 @@ Les coûts directs sont inférieurs aux dépenses directes de 820 millions d’e
 <!-- /sommaire -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Forêt Programme n° 149 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3269,7 +3189,6 @@ La récolte attendue de bois commercialisée en 2014 (35,93 millions de mètres 
 ### INDICATEUR 4.1 Taux d’extinction des feux de forêt « naissants »
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 149 Forêt 87 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3306,7 +3225,6 @@ Le niveau de récolte pour 2014 ne sera définitivement arrêté qu’à l’aut
 Cette légère augmentation proviendrait de l’augmentation de la récolte en forêt privée, en lien avec le dynamisme des coopératives. Elle serait moindre que prévu au regard des conditions difficiles d’exploitation forestière dues à la pluviométrie exceptionnelle de l’hiver 2014. A l'inverse une nette baisse de la récolte en forêt publique (-4 % par rapport à 2013) est à enregistrer. Cette diminution s’explique notamment par le fait qu’en 2013 les volumes issus de la forêt publique et commercialisés par l’ONF intégraient une partie des volumes invendus en 2012.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Forêt Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 La prévision 2014 (qui était de 40 millions de mètres cubes) s’appuyait sur une estimation très optimiste pour 2013. Cet élément, dû à la difficulté de l’exercice de prévision, explique en partie la différence entre la prévision et l’estimation pour 2014, de même que la pluviométrie élevée en hiver 2014, qui a freiné les possibilités d’exploitation forestière.
 
@@ -3336,7 +3254,6 @@ Sources des données : ministère de l’agriculture, de l’agroalimentaire et 
 L’aménagement des surfaces constitue un socle de la gestion durable et multifonctionnelle des forêts publiques. Le taux d’aménagement est donc un indicateur essentiel de la gestion durable des forêts publiques. La réalisation 2014 (99,02 %) de l’indicateur relatif aux forêts domaniales métropolitaines est légèrement en dessous du résultat obtenu en 2013 et de la prévision (99,30 %). Elle est en cohérence avec les prévisions faites sur le renouvellement des aménagements arrivés à terme et sur les aménagements anticipés effectués en 2014 à la suite de la prise en compte de nouvelles réglementations environnementales. Les objectifs du contrat État-ONF (100 % fin 2016) semblent pratiquement atteints à ce stade malgré ce léger recul. Concernant les forêts des collectivités, les réalisations 2014 (91,96 %) sont légèrement inférieures à la prévision et au résultat 2013 (92,60 %). Plusieurs événements ont affecté la production des aménagements en 2014 :
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 149 Forêt 89 -->
 
 - la mise en place du nouveau schéma d’organisation de l’ONF (SDO) ;
 
@@ -3365,7 +3282,6 @@ Construction de l’indicateur : les statistiques d’approbation des PSG (sourc
 Les données 2014 de l’indicateur sont provisoires, toutes les régions n’ayant pas à ce stade publié leurs chiffres. Les résultats définitifs ne seront connus qu’après le Conseil d’administration du CNPF du 17 juin 2015. Toutefois on constate que la part des surfaces forestières privées relevant d’un PSG dans la surface théorique devant relever d’un tel plan augmente régulièrement du fait des renouvellements. Elle était de 81 % en 2012, de 83,60 % en 2013 et est réalisée à hauteur de 83,70 % en 2014. La prévision mentionnée dans le PAP 2014 (82,30 %) est donc atteinte. Cet indicateur a cependant montré ses limites, car il ne permet pas de justifier de l’effectivité de ces documents de gestion obligatoires pour les propriétaires forestiers ayant plus de 25 hectares. L’article 69 de la loi d’avenir pour l’agriculture, l’alimentation et la forêt (LAAF) n° 2014-1170 du 13 octobre 2014 associe explicitement garantie de gestion durable et mise en œuvre effective du programme de coupes et travaux du document de gestion durable (coupes effectuées plus de quatre ans avant ou plus de quatre ans après la date prévue par le PSG). Un projet d’instruction technique de la DGPAAT sur le suivi des PSG est en cours afin de pouvoir s’assurer de l’effectivité des PSG.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Forêt Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 D’autre part, il convient de signaler que le contrat d’objectifs et de performance (COP) du CNPF est en cours de révision suite à l’adoption de la LAAF. En effet, le CNPF doit contribuer à la mise en place des groupements d’intérêt économique et environnemental forestier (GIEEF) en forêt privée. Une réflexion conduisant à remplacer cet indicateur par un nouvel indicateur pour le PAP 2016, est donc menée. Ce nouvel indicateur pourrait concerner le nombre de GIEEF réalisés en lien avec le CNPF.
 
@@ -3392,7 +3308,6 @@ Les résultats 2014 de l’indicateur sont provisoires, la collecte des résulta
 Le taux définitif d’extinction des départs de feux (feux éteints avant qu’ils ne dépassent la surface d’un hectare) devrait être quasi identique à celui l’année de 2013 soit 80,5 % pour la France métropolitaine. La prévision pourrait être dépassée du fait du climat de l’été 2014 relativement pluvieux, favorable à une limitation naturelle des feux de forêt . Ce taux national résulte de l’agrégation pondérée des taux régionaux spécifiques qui présentent des disparités. Le s territoires disposant d’organisations locales dédiées à la protection opérationnelle des forêts contre les incendies (prévention et lutte) présentent les taux les plus élevés (environ 90 %) alors que les régions ne disposant pas de telles structures présentent des résultats inférieurs (de l’ordre de 70 %). Cet indicateur intègre à la fois la politique de prévention portée par le MAAF et celle portée par le ministère de l’intérieur.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 149 Forêt 91 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3435,7 +3350,6 @@ Le taux définitif d’extinction des départs de feux (feux éteints avant qu�
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Forêt Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3466,7 +3380,6 @@ Le taux définitif d’extinction des départs de feux (feux éteints avant qu�
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 149 Forêt 93 -->
 
 <!-- tableau id=p093-t237 pages=93 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3502,7 +3415,6 @@ Le taux définitif d’extinction des départs de feux (feux éteints avant qu�
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Forêt Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3551,7 +3463,6 @@ Le taux définitif d’extinction des départs de feux (feux éteints avant qu�
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 149 Forêt 95 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -3577,15 +3488,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Forêt Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 149 Forêt 95 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Forêt Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p096-t464 pages=96 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -3600,7 +3508,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 97 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3653,7 +3560,6 @@ Les mouvements réglementaires et lois de finances rectificatives ayant affecté
 - annulation de crédits (loi n°2014-1655 du 29 décembre 2014 de finances rectificative pour 2014) : - 6 939 542 € en AE et - 16 155 061 € en CP.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -3708,12 +3614,10 @@ La mise en réserve de précaution s’est faite selon un taux moyen de 4,2 % de
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 99 -->
 
 L’écart correspond à des erreurs d’imputation.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p100-t161 pages=100 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3749,7 +3653,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 101 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3776,7 +3679,6 @@ Le solde des restes à payer fin 2014 s’élève à 186 M€. Les dispositifs s
 - la convention concernant les missions d’intérêt général de l’ONF : 3 M€.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3823,7 +3725,6 @@ Ces crédits relèvent de la catégorie « transferts aux collectivités territo
 Ces crédits relèvent de la catégorie « immobilisations corporelles de l’Etat».
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 103 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC AE = 212 346 799 € CP = 210 810 564 €
 
@@ -3871,7 +3772,6 @@ Ces crédits relèvent de la catégorie « immobilisations corporelles de l’É
 Les crédits réellement exécutés s’élèvent à 9 092 121 € en AE et 9 099 372 € en CP. Des erreurs d’imputation ont été constatées dans les catégories de fonctionnement courant, subventions pour charges de service public et transferts aux entreprises, aux collectivités territoriales et aux autres collectivités. Par ailleurs, des désengagements sur années antérieures ont été constatés pour 552 948 €.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Ces crédits permettent le financement de travaux de restauration des terrains en montagne (RTM) par l’État sur les terrains domaniaux : création et entretien d’un parc de plus de 20 000 ouvrages de génie civil (pare-avalanches, filets pare-blocs, barrages pour prévention des coulées boueuses dans le lit des torrents, etc.) ou de génie biologique répartis sur 392 000 hectares de terrains domaniaux, dont la finalité est d’assurer la sécurité des personnes et des biens face aux risques naturels en montagne (glissements de terrains, crues torrentielles, avalanches, érosion des sols, chutes de blocs rocheux, etc.).
 
@@ -3919,7 +3819,6 @@ Ces crédits concernent les subventions majoritairement accordées aux collectiv
 Une partie de ces crédits est déléguée au préfet de zone de défense sud dans le cadre de sa mission d’harmonisation et de coordination des politiques de prévention et de lutte contre l’incendie au niveau zonal (CFM). Ces crédits permettent également de financer les forestiers sapeurs.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 105 -->
 
 Les crédits inscrits en LFI 2014 (13 636 532 € en AE et 16 640 190 € en CP) ont été sous-exécutés à hauteur de 1 408 087 € en AE et 7 066 023 € en CP. Cette sous-réalisation correspond à la mise en réserve de précaution de 1 005 404 € en AE et 1 213 665 € en CP et à des redéploiements vers d’autres dispositifs.
 
@@ -3966,7 +3865,6 @@ Les crédits, provenant de réserves parlementaires,ont été réellement exécu
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### DÉPENSES DE FONCTIONNEMENT COURANT AE = 111 340 € CP = 137 254 €
 
@@ -4017,7 +3915,6 @@ Erreur d’imputation : ces crédits relèvent de la catégorie « transferts au
 Les crédits inscrit en LFI 2014 (41 693 620 € en AE et 42 898 575 € en CP) ont été sous-exécutés à hauteur de 3 486 620 € en AE et 11 128 840 € en CP. Cette sous-exécution correspond en AE à la mise en réserve à hauteur de 3 074 017 € et à des redéploiements vers d’autres dispositifs à hauteur de 412 603 €. S’agissant des CP, cette sous-exécution correspond à la mise en réserve de 3 128 840 € et à une annulation de CP de 8 000 000 € en LFR du 30 décembre 2014.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 107 -->
 
 ### Prêts bonifiés : AE = 0 € CP = 920 824 €
 
@@ -4068,7 +3965,6 @@ Ces crédits relèvent de la sous-action 12-26 « organismes, études, recherche
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4116,7 +4012,6 @@ Ce dispositif finance principalement les dessertes forestières qui ont pour obj
 Les crédits inscrits en LFI 2014 (7 773 116 € en AE et 18 929 072 € en CP) ont été sur exécutés à hauteur de 991 752 € en AE et sous-exécutés de 9 163 183 € en CP. Cette sous-exécution correspond à une annulation de 15 M€ en LFR du 08 août 2014.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 109 -->
 
 <!-- tableau id=p109-t141 pages=109 -->
 - **Titre** : Erreur d’imputation :
@@ -4145,7 +4040,6 @@ Erreur d’imputation : une partie des crédits relève de la catégorie « tran
 Ces crédits relèvent de la catégorie « transferts aux collectivités territoriales ».
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Forêt Programme n° 149 OPÉRATEURS PLR 2014 -->
 
 ## OPÉRATEURS
 
@@ -4190,7 +4084,6 @@ Ces crédits relèvent de la catégorie « transferts aux collectivités territo
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 149 Forêt 111 -->
 
 <!-- tableau id=p111-t138 pages=111 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -4204,7 +4097,6 @@ Ces crédits relèvent de la catégorie « transferts aux collectivités territo
 (*) Source : plafond voté en LFI 2013 ou le cas échéant en LFR pour la prévision et RAP 2013 pour la réalisation
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Forêt Programme n° 149 OPÉRATEURS PLR 2014 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4248,7 +4140,6 @@ Le versement de la subvention pour charges de service public (SCSP) votée en lo
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 149 Forêt 113 -->
 
 <!-- tableau id=p113-t144 pages=113 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -4295,7 +4186,6 @@ Avertissement
 La nomenclature de la présentation des dépenses par destinations est en cours de refonte par l’établissement. Les données relatives à l’exécution 2014 ne sont pas disponibles.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Forêt Programme n° 149 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p114-t138 pages=114 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4346,7 +4236,6 @@ L’ONF, en sa qualité d’EPIC, poursuit sa recherche de gains de productivit�
 Plusieurs programmes participent au financement de l’ONF : le programme 149 « Forêt » à titre principal, et le programme 206 « Sécurité et qualité sanitaires de l’alimentation » de la mission « Agriculture, alimentation, forêt et affaires rurales » ; le programme 113 et le programme 181 de la mission « Écologie, développement et aménagement durables ».
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 149 Forêt 115 -->
 
 S’agissant du programme 149, les crédits inscrits en 2014 sur l’action 11 « Gestion des forêts publiques et protection de la forêt » financent le versement compensateur (140,4 M€), la contribution exceptionnelle (46,8 M€) et les missions d’intérêt général confiées par l’État à l’établissement (22,3 M€). La baisse de 6,7 M€ observée sur la subvention d’équilibre par rapport à la prévision en LFI provient des mises en réserve appliquées aux SCSP.
 
@@ -4397,7 +4286,6 @@ Les frais de garderie (28,6 M€) versés par les communes forestières comporte
 Le résultat de l’exercice s’est établi à 10,8 M€ en 2014, contre 2,5 M€ en 2013.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Forêt Programme n° 149 OPÉRATEURS PLR 2014 -->
 
 L’année 2014 s’est caractérisée par une nette amélioration des produits qui s’explique par la poursuite du redressement de la conjoncture du marché du bois depuis le deuxième semestre 2013 et l’augmentation de la subvention de l’État (+30 M€). L’ONF a ainsi dépassé ses prévisions de chiffres d’affaires bois qui s’élève à 272,6 M€ contre 241 M€ au budget prévisionnel 2014 pour atteindre un niveau historiquement élevé; ce chiffre d’affaires bois correspond à un volume vendu en forêt domaniale de 6,2 Mm 3, avec un très faible taux d’invendus. On observe également une nette progression sur le bois façonné (+16,6 M€ par rapport à 2013).
 
@@ -4436,7 +4324,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 149 Forêt 117 -->
 
 <!-- tableau id=p117-t150 pages=117 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4454,7 +4341,6 @@ Avertissement
 L’effectif total au 31 décembre 2014 est de 8 937 ETP, dont 200 emplois sous contrats aidés, comptabilisés hors plafond. Il correspond à un effectif moyen annuel de 9 125 ETPT. L’ONF respecte en 2014 son plafond d’emplois. La saisonnalité des travaux forestiers dont l’activité est plus élevée entre mai et novembre explique l’écart sensible entre l’effectif moyen et l’effectif au 31 décembre.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Forêt Programme n° 149 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4508,7 +4394,6 @@ Moyens mutualisés des administrations déconcentrées
 Entretien des bâtiments de l’Etat
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Programme n° 149 Forêt 119 -->
 
 <!-- tableau id=p119-t159 pages=119 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -4554,7 +4439,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Forêt Programme n° 149 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p120-t155 pages=120 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -4594,7 +4478,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 Les dépenses directes sont supérieures aux coûts directs de 25 millions d’euros. Cet écart s’explique essentiellement par les reprises sur provisions pour risques et charges (43 millions d’euros) enregistrées principalement au titre de la tempête Klaus. Au fur et à mesure de l’engagement des dossiers, ces provisions sont reprises. L’augmentation d’un million d’euros, par rapport à 2013, du montant des dotations aux provisions concerne les contentieux « indemnisations tempête Klaus ». Les charges constatées d’avance, sensiblement en baisse, sont constituées de l’avance en trésorerie faite à l’ASP au titre des dispositifs Forêt soit 16 millions d’euros pour la modernisation des scieries et 8 millions d’euros au titre de la tempête Klaus. Quant aux charges à payer, l’augmentation d’environ 1,1 million d’euros résulte de reports de charge de subventions à l’ASP au titre des dispositifs Forêt pour 1,7 million d’euros (contre 624 000 euros en 2013).
 
 <!-- p. 121 -->
-<!-- entete-page: PROGRAMME 206 -->
 
 # Sécurité et qualité sanitaires de l'alimentation
 
@@ -4616,7 +4499,6 @@ Les dépenses directes sont supérieures aux coûts directs de 25 millions d’e
 <!-- /sommaire -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4641,7 +4523,6 @@ Le rapport de la mission d’évaluation de la politique de sécurité sanitaire
 L’évaluation début 2014 pour le renouvellement de l’accréditation de l’organisme d’inspection DGAL selon le référentiel ISO/CEI 17020 a été un succès, confirmant ainsi la fiabilité des inspections conduites et la compétence et le jugement professionnel des agents du programme 206. La démarche vers le management par la qualité selon une approche processus (ISO 9001) a été poursuivie : ce déploiement, entamé avec le processus management, vise à décloisonner les services et à alléger la charge administrative pesant sur eux.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Sécurité et qualité sanitaires de l'alimentation Programme n° 206 123 -->
 
 Par ailleurs, la mise en œuvre de la nouvelle gouvernance sanitaire s‘est poursuivie avec la désignation dans chaque région d’un organisme à vocation sanitaire (OVS) animal et d’un OVS végétal auxquels des contrôles officiels sont appelés à être délégués.
 
@@ -4670,7 +4551,6 @@ Enfin, le quatrième objectif du programme vise à assurer à la population une 
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ### OBJECTIF 2 Prévenir et réduire les risques sanitaires liés aux denrées alimentaires
 
@@ -4685,7 +4565,6 @@ Enfin, le quatrième objectif du programme vise à assurer à la population une 
 ### INDICATEUR 4.1 Taux d’élèves bénéficiant de l’action "un fruit pour la récré"
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et qualité sanitaires de l'alimentation Programme n° 206 125 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4746,7 +4625,6 @@ Source des données :
 Le nombre de doses unités de pesticides (NODU) est calculé à partir des données de ventes des distributeurs de produits phytopharmaceutiques. Celles-ci sont soumises à déclaration dans le cadre de la redevance pour pollutions diffuses perçue par les agences nationales de l’eau. Les données collectées sont regroupées dans la banque nationale des ventes de produits phytopharmaceutiques par les distributeurs agréés (BNV-d). Par ailleurs, l’indicateur mobilise la base de données nationale de la protection des végétaux (BDNPV), gérée par le ministère en charge de l’agriculture et regroupant l’ensemble des données relatives à l’homologation des produits. Enfin, les données de la statistique agricole annuelle (SAA - agreste) du ministère en charge de l’agriculture sont utilisées.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Mode de calcul de l'indicateur :
 
@@ -4811,7 +4689,6 @@ Mode de calcul de l'indicateur :
 - dénominateur : poids total de la population animale concernée.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et qualité sanitaires de l'alimentation Programme n° 206 127 -->
 
 ### INDICATEUR 1.4 Taux de réalisation d'exercice de gestion d'épizootie majeure
 
@@ -4848,7 +4725,6 @@ Au niveau national, le recours aux produits phytosanitaires a augmenté de 5 % e
 Dans ce contexte, le ministre de l'agriculture, de l'agroalimentaire et de la forêt a réaffirmé sa détermination à mettre en œuvre les outils négociés dans le cadre de la nouvelle PAC et amplifiés par la loi d’avenir pour l’agriculture, l’alimentation et la forêt promulguée le 14 octobre 2014. Ceux-ci permettront d’accélérer la réduction du recours aux produits phytosanitaires par la diffusion et le transfert des pratiques économes et performantes constatées au sein du réseau des fermes DEPHY et des exploitations pionnières en agro-écologie.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Par ailleurs, les conclusions du rapport parlementaire remis au Premier ministre par le député Dominique Potier en vue de proposer une nouvelle version du plan Ecophyto seront analysées et serviront de socle au lancement d’un nouveau plan Ecophyto.
 
@@ -4869,7 +4745,6 @@ L'Anses-ANMV communique ses résultats sur le niveau d’exposition des animaux 
 Le résultat 2014 dépasse la cible prévisionnelle initiale avec un taux de réalisation d’exercice de gestion d’épizootie majeure de 18 %. Constatant que l’organisation d’un exercice de niveau 3 nécessite un temps de préparation relativement long et mobilise plusieurs services de l’État, une référente nationale « plans d’urgence » a été nommée en avril 2014 par la Direction générale de l’alimentation. Elle est notamment chargée d'animer un échange de pratiques sur les exercices afin d’aboutir à la création d’un outil opérationnel (lignes directrices, modèles de documents, scénarios types, etc.) en cours de finalisation.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et qualité sanitaires de l'alimentation Programme n° 206 129 -->
 
 ### OBJECTIF N° 2 Prévenir et réduire les risques sanitaires liés aux denrées alimentaires
 
@@ -4913,7 +4788,6 @@ L'objectif de l'Union européenne est une réduction de la prévalence des séro
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Commentaires techniques
 
@@ -4970,7 +4844,6 @@ Mode de calcul de l’indicateur :
 - dénominateur : nombre d’élèves ciblés.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et qualité sanitaires de l'alimentation Programme n° 206 131 -->
 
 L’opération s’étend à l’ensemble des élèves du premier et du second degré, y compris les apprentis, soit 12 747 800 élèves pour l’année scolaire 2013/2014.
 
@@ -4981,7 +4854,6 @@ Alors que le taux d’aide européenne a évolué en septembre 2014, passant de 
 Enfin, le nombre de distributions minimal de fruits est passé de six à neuf par trimestre scolaire, afin de renforcer l’impact de la régularité des distributions sur les comportements alimentaires des enfants.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5014,7 +4886,6 @@ Enfin, le nombre de distributions minimal de fruits est passé de six à neuf pa
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et qualité sanitaires de l'alimentation Programme n° 206 133 -->
 
 <!-- tableau id=p133-t256 pages=133 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -5043,7 +4914,6 @@ Enfin, le nombre de distributions minimal de fruits est passé de six à neuf pa
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5094,7 +4964,6 @@ Enfin, le nombre de distributions minimal de fruits est passé de six à neuf pa
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et qualité sanitaires de l'alimentation Programme n° 206 135 -->
 
 <!-- tableau id=p135-t237 pages=135 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5136,7 +5005,6 @@ Enfin, le nombre de distributions minimal de fruits est passé de six à neuf pa
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5181,7 +5049,6 @@ Enfin, le nombre de distributions minimal de fruits est passé de six à neuf pa
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et qualité sanitaires de l'alimentation Programme n° 206 137 -->
 
 <!-- tableau id=p137-t138 pages=137 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5233,7 +5100,6 @@ Enfin, le nombre de distributions minimal de fruits est passé de six à neuf pa
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p138-t138 pages=138 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -5244,7 +5110,6 @@ Enfin, le nombre de distributions minimal de fruits est passé de six à neuf pa
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et qualité sanitaires de l'alimentation Programme n° 206 139 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -5267,7 +5132,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5318,7 +5182,6 @@ Sur le hors titre 2, une mesure transversale de -1,5 M€ en AE et CP a été po
 - Action 1 : +1 000 € en AE et CP - Action 2 : +164 636 € en AE et CP
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 141 -->
 
 - Action 8 : +5 000 € en AE et CP
 
@@ -5353,7 +5216,6 @@ Action 2 : lutte contre les maladies animales et protection des animaux (21 249 
 - participation financière de l’Union européenne pour les dépenses supportées par la France en 2012 pour le financement d’études techniques et scientifiques sur le virus de Schmallenberg (décision d'exécution de la Commission européenne du 08/05/2014), 539 056 € en AE = CP ;
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Sous-action 21 : lutte contre les ESST (19 327 131 € en AE et CP) - complément à la participation financière de l’Union européenne pour les dépenses supportées par la France en 2009 pour le financement d’un programme de surveillance des encéphalopathies spongiformes transmissibles (EST) et d’éradication de l’encéphalopathie spongiforme bovine (ESB) et de la tremblante (décision d'exécution de la Commission européenne du 30/10/2013), 2 401 971 € en AE = CP).
 
@@ -5392,7 +5254,6 @@ La mise en réserve initiale opérée sur les crédits ouverts en LFI en titre 2
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 143 -->
 
 <!-- tableau id=p143-t126 pages=143 -->
 | Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
@@ -5443,7 +5304,6 @@ En exécution, le schéma d'emplois est légèrement positif (+6 ETP) alors qu'u
 Pour l’exercice 2014, les sorties réalisées s’établissent à 310 ETP, contre 236 prévues en LFI, dont 119 départs en retraite effectifs pour 116 prévus.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ENTRÉES RÉALISÉES EN 2014
 
@@ -5502,7 +5362,6 @@ En 2014, le nombre d’entrées réalisées s’est élevé à 316 ETP (68 % en 
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 145 -->
 
 Le montant des dépenses de personnel hors contributions au CAS Pensions est de 212,8 M€, soit une augmentation de 5,46 % par rapport à l'exécution 2013 retraitée. Il inclut, en effet, la dépense de 10,5 M€ consacrée au paiement des arriérés de cotisations pour pensions aux caisses de retraite pour les vétérinaires ayant exercé un mandat sanitaire avant le 1er janvier 1990. Les principaux facteurs d'évolution de la masse salariale sont l'impact du schéma d'emplois (0,1 M€), les mesures catégorielles (1,2 M€) et l'effet du glissement vieillesse-technicité (-0,7 M€). Le rebasage de dépenses au profil atypique comprend la monétisation des jours de CET (0,24 M€) et le versement d'indemnités de départ volontaire (0,3 M€). Enfin, la catégorie « Autres » regroupe essentiellement la dépense correspondant aux arriérés de cotisation retraite des vétérinaires sanitaires (10,5 M€), le report du paiement de la GIPA 2013 en janvier 2014 (0,12 M€), une diminution des prestations sociales (0,6 M€) et une variation sur des dépenses diverses notamment mesures de restructuration (-0,4 M€).
 
@@ -5549,7 +5408,6 @@ Le point d’indice n’a pas varié en 2014, la garantie individuelle de pouvoi
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les mesures catégorielles sont gérées de manière globale au niveau du ministère pour l’ensemble de ses programmes comportant des dépenses de personnel (programmes 142, 143, 206 et 215). Le plan de déprécarisation a été poursuivi en 2014. Il s'est traduit par 74 nouvelles titularisations. Au total, en prenant en compte l'extension en année pleine de la tranche 2013, le coût de ce plan s'élève à 0,53 M€ en 2014. Les mesures mises en place en 2014 concernent principalement :
 
@@ -5581,7 +5439,6 @@ L’impact estimé du glissement vieillesse technicité (GVT positif) sur les d�
 Le montant total des cotisations aux caisses d’allocations familiales s’élève à 6,4 M€. Le versement au fonds national d’aide au logement (FNAL) représente 0,6 M€.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 147 -->
 
 <!-- tableau id=p147-t150 pages=147 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -5626,7 +5483,6 @@ Le libellé restauration du programme 206 concerne la restauration sociale ; les
 Le reste de l’action sociale du programme 206 « Sécurité et qualité sanitaires de l'alimentation » est portée , comme pour l’ensemble du ministère de l’agriculture, de l’agroalimentaire et de la forêt, par le programme 215 « Conduite et pilotage des politiques de l'agriculture ».
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -5672,7 +5528,6 @@ Le reste de l’action sociale du programme 206 « Sécurité et qualité sanita
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 149 -->
 
 <!-- tableau id=p149-t161 pages=149 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5708,14 +5563,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’estimation des crédits de paiement nécessaires à la couverture des autorisations d’engagement non soldées fin 2014 est de 42 714 595 € dont 25 140 812 € en 2015. A ce stade des travaux, les restes à payer sont principalement répartis les postes « lutte contre les maladies animales et protection des animaux » (26 M€) et « acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires » (6 M€).
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 151 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5757,7 +5610,6 @@ Les dépenses en subventions pour charges de service public (SCSP) résultent d�
 L’essentiel des dépenses est réalisé par les services déconcentrés. Les mesures de prévention et de lutte consistent pour partie en des dépenses de fonctionnement visant à organiser une surveillance efficace du territoire (prospections et piégeages, analyses) permettant de détecter les organismes nuisibles réglementés ou émergents le plus précocement possible (plus les foyers d'organismes réglementés ou émergents seront détectés tôt, plus la lutte sera efficace) ou permettant de déterminer avec précision le nombre et l'étendue des foyers dans lesquels une lutte collective doit être organisée. Des dépenses de fonctionnement sont aussi nécessaires pour les inspections conduites en vue de la délivrance du passeport phytosanitaire européen permettant la mise sur le marché de l'Union européenne de certains végétaux (plants, semences, etc.), principalement dans les pépinières, ou de la délivrance des certificats phytosanitaires lorsqu'ils sont exigés pour l'exportation vers les pays tiers. Ces mesures contribuent non seulement à la surveillance du territoire mais aussi à la balance commerciale des produits agricoles et agroalimentaires.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p152-t152 pages=152 -->
 - **Titre** : Contrôle des conditions de production des végétaux
@@ -5797,7 +5649,6 @@ Les dépenses en SCSP correspondent à des erreurs d’imputation. La sous-conso
 Il s’agit d’erreurs d’imputation, réparties sur l’ensemble de l’action, qu’il convient de rattacher aux dépenses de fonctionnement. Aucune dépense d’investissement n’a été programmée sur cette action.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 153 -->
 
 <!-- tableau id=p153-t150 pages=153 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5853,7 +5704,6 @@ Ces dépenses sont très largement exécutées en administration centrale. Elles
 - la participation à l'évolution du système d'information de l'Anses permettant le suivi de l'évaluation des produits phytopharmaceutiques afin de préparer le transfert des autorisations de mise sur le marché à cet opérateur.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Au niveau local, il s’agit des missions réalisées par les services en charge de la protection des végétaux principalement pour vérifier le respect des décisions d’AMM, des conditions de commercialisation et d'utilisation des produits phytosanitaires.
 
@@ -5902,7 +5752,6 @@ Le Département de la santé des forêts a pour mission de surveiller les forêt
 L’écart entre la LFI et l’exécution s’explique par un engagement fin 2014 de la convention 2015 et le paiement du solde de la convention 2014, initialement prévus en 2015.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 155 -->
 
 <!-- tableau id=p155-t140 pages=155 -->
 - **Titre** : Détection et surveillance des risques phytosanitaires au niveau déconcentré (FREDON)
@@ -5958,7 +5807,6 @@ Les dépenses en catégorie 32 (subventions pour charges de service public) sont
 Cette activité concerne la gestion des maladies animales autres que les encéphalopathies subaiguës spongiformes transmissibles (ESST) dont l’impact sur la santé humaine, directement ou par la consommation de produits animaux, et sur l’économie de l’élevage est important.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 En services déconcentrés, la majeure partie des dépenses concerne le suivi des suspicions de foyer et la gestion des foyers (visites de vétérinaires sanitaires, prélèvements, analyses de laboratoires) pour les maladies animales réglementées (fièvre catarrhale ovine, tuberculose et brucellose bovines, brucellose ovine et caprine, maladie d’Aujeszky des porcins, etc.). Par ailleurs, une partie des crédits est destinée au suivi des avortements de ruminants. Enfin, l’État participe à l'aide à la prophylaxie, notamment pour la tuberculose (prises de sang, intradermotuberculination comparée), dans les départements où cette maladie réémerge.
 
@@ -6001,7 +5849,6 @@ En outre, le programme 206 a été abondé par l’UE d’un complément de 2,4 
 Les dépenses en catégorie 32 (subventions pour charges de service public) sont des erreurs d’imputations de certaines régions : il s'agit de délégations de crédits au bénéfice des établissements départementaux de l'élevage (EDE) qui doivent être imputées en dépenses d'intervention.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 157 -->
 
 L'important écart entre la LFI et l'exécution s'explique par une mauvaise imputation dans le PAP 2014 des dépenses prévues en administration centrale, concernant notamment des conventions passées avec certains organismes, qui relèvent de la catégorie « transferts ».
 
@@ -6048,7 +5895,6 @@ Conformément à l'article R.214-17 du code rural, si, du fait de mauvais traite
 Pour assurer la sécurité des aliments, la réglementation de l'UE prescrit que les États membres mettent en place des plans de contrôle (PC) pour la recherche et le dosage de résidus de substances interdites (activateurs de croissance, certains antibiotiques) ou de résidus de médicaments vétérinaires chez l’animal et dans les denrées d'origine animale (viandes, lait, œufs). Des plans de surveillance (PS) des substances indésirables (résidus de médicaments, résidus chimiques) sont également réalisés dans les aliments pour animaux.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L'essentiel des dépenses supportées par les services déconcentrés dans le cadre de ces PSPC correspondent aux frais de transport et d'analyse des échantillons prélevés.
 
@@ -6107,7 +5953,6 @@ La sous-consommation par rapport à la LFI est liée à une année 2014, à l’
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 159 -->
 
 Ces dépenses concernent le paiement des indemnisations aux éleveurs dans les foyers d'ESB en filière bovine et du traitement des cas de tremblante ovine et caprine.
 
@@ -6155,7 +6000,6 @@ Ces dépenses sont exécutées en centrale.
 Certaines dépenses correspondent à des erreurs d'imputation réalisées au niveau local, qui sont des dépenses de fonctionnement. En administration centrale, il s'agit de dépenses pluriannuelles engagées en 2014 pour mettre en œuvre les différentes actions du plan Ecoantibio qui vise à la réduction de l’usage des antibiotiques en médecine vétérinaire (1,3 M€ en AE et 0,9 M€ en CP).
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p160-t162 pages=160 -->
 - **Titre** : ACTION N° 03 Prévention et gestion des risques sanitaires liés aux denrées alimentaires
@@ -6205,7 +6049,6 @@ Les dépenses de fonctionnement correspondent essentiellement à la prise en cha
 Les dépenses de fonctionnement du SIVEP, service à compétence nationale, correspondent à des frais de transport et d'analyses des échantillons prélevés sur les lots importés pour s'assurer qu'ils répondent aux exigences de l'Union européenne.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 161 -->
 
 <!-- tableau id=p161-t140 pages=161 -->
 - **Titre** : Lutte contre les salmonelles en élevage
@@ -6258,7 +6101,6 @@ La brigade nationale d’enquêtes vétérinaires et phytosanitaires (BNEVP) est
 Afin d'effectuer les contrôles prescrits par la réglementation de l'Union européenne (règlement CE n° 854/2004), le ministère a conclu un marché national relatif à l'acquisition de matériels techniques ainsi qu’à leur vérification périodique.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p162-t150 pages=162 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -6311,7 +6153,6 @@ La commercialisation des mollusques bivalves vivants impose un suivi sanitaire d
 - la surveillance zoosanitaire (analyses des pathologies des mollusques) ;
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 163 -->
 
 - des études scientifiques diverses (études menées dans le cadre de la surveillance sanitaire des zones conchylicoles, études épidémiologique et éco-pathologique dans le cadre des surmortalités des naissains d'huîtres creuses, etc).
 
@@ -6362,7 +6203,6 @@ La surconsommation observée est due au versement en produit constaté d'avance 
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les dépenses de fonctionnement sur cette sous-action couvrent, notamment, le fonctionnement du Conseil national de l'alimentation (CNA, 270 000 € en AE et 135 000 € en CP) et l'appui à la politique de qualité de la DGAL.
 
@@ -6410,7 +6250,6 @@ Par ailleurs, le ministère en charge de l'Agriculture porte la participation fi
 La surconsommation observée s'explique notamment par l'imputation sous cette catégorie, dans le cadre de la rénovation de la plate-forme SPS Export « Exp@don », de 1,5 M€  en AE et en CP à FranceAgrimer, au lieu de la catégorie « opérations financières » prévue par le PAP 2014.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 165 -->
 
 <!-- tableau id=p165-t140 pages=165 -->
 - **Titre** : Qualité des produits alimentaires (CPER)
@@ -6455,7 +6294,6 @@ La sous-consommation observée est liée à une erreur de programmation en 2014 
 Le service public de l'équarrissage (SPE) correspond aux coûts de traitement des cadavres d'animaux – toutes catégories – dans les régions et départements d'outre-mer, et des cas relevant de l'intérêt général en métropole (animaux trouvés morts en dehors des exploitations agricoles). Ces crédits sont versés à FranceAgriMer qui en est l'ordonnateur. La surconsommation observée par rapport à la LFI correspond au versement effectué auprès de FranceAgriMer de 2 M€ en AE et en CP en fin d'année 2014 afin de lui permettre d'assurer le renouvellement d'une partie des marchés d’équarrissage début 2015.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p166-t162 pages=166 -->
 - **Titre** : ACTION N° 06 Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation
@@ -6504,7 +6342,6 @@ Les actions sanitaires et sociales menées en faveur des agents des services cha
 Ces dépenses relèvent d’erreurs d’imputations et sont à rattacher aux dépenses de fonctionnement.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 167 -->
 
 <!-- tableau id=p167-t162 pages=167 -->
 - **Titre** : ACTION N° 08 Qualité de l'alimentation et offre alimentaire
@@ -6550,7 +6387,6 @@ Dépenses exécutées en administration centrale : 0,9M€ en AE ; 0,8M€ en CP
 - préserver et promouvoir le patrimoine alimentaire et culinaire français.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Dépenses exécutées en services déconcentrés : 2M€ en AE ; 1,8M€ en CP. Les actions menées au niveau local constituent la déclinaison du PNA au niveau régional. A cet égard, elles s’articulent, notamment, autour de :
 
@@ -6559,7 +6395,6 @@ Dépenses exécutées en services déconcentrés : 2M€ en AE ; 1,8M€ en CP. 
 - l’aide aux populations les plus démunies, en soutenant des projets d’éducation alimentaire en faveur des personnes bénéficiant de l’aide alimentaire et en incitant les bénéficiaires de cette aide à diversifier leur alimentation et à consommer plus de produits bruts (fruits et légumes, viandes, poissons). Sont également promus et financés des ateliers d’insertion en milieu rural, des ateliers-cuisine fixes et mobiles et des marchés solidaires.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation OPÉRATEURS Programme n° 206 169 -->
 
 ## OPÉRATEURS
 
@@ -6603,7 +6438,6 @@ Les écarts en AE et CP observables sur les subventions pour charges de services
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p170-t138 pages=170 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -6617,7 +6451,6 @@ Les écarts en AE et CP observables sur les subventions pour charges de services
 (*) Source : plafond voté en LFI 2013 ou le cas échéant en LFR pour la prévision et RAP 2013 pour la réalisation
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation OPÉRATEURS Programme n° 206 171 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -6653,7 +6486,6 @@ L’année 2014 est une étape importante pour l’Anses : d’une part, l’abo
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OPÉRATEURS PLR 2014 -->
 
 Un écart peut être constaté entre les crédits mentionnés ci-dessus en SCSP pour le ministère de l'agriculture et le compte de résultat de l'Anses. Ceci est dû à un versement de 4,3 M€ en fin d'année 2014 comptabilisé par l'Anses en produits constatés d'avance. Ces crédits permettront à l'ANSES de mettre en œuvre dès le début de l'année 2015 ses nouvelles missions relatives à la phytopharmacovigilance prévues par la LAAAF et dont le financement, assuré par la perception d'une recette fiscale affectée, ne sera disponible qu'à l'automne 2015. Le reste des écarts correspond à des transferts de crédits au titre des opérations pour compte de tiers.
 
@@ -6710,7 +6542,6 @@ Le montant des ressources fiscales s’élève à 20,6 M€, représentant 15,9 
 - 6,7 M€ au titre des taxes relatives aux médicaments vétérinaires en application des dispositions des articles L.5141-8, D.5141-55 et suivants du code de la santé publique, montant stable par rapport à 2013. Celui-ci se décompose en 5 M€ au titre des taxes perçues lors des demandes d’autorisation de mise sur le marché et 1,7 M€ au titre des taxes annuelles ;
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation OPÉRATEURS Programme n° 206 173 -->
 
 - 10,2 M€ au titre des taxes relatives aux produits phytopharmaceutiques et à leurs adjuvants, et aux matières fertilisantes et supports de culture, soit une diminution de 1,7 M€ par rapport à 2013 ;
 
@@ -6749,7 +6580,6 @@ Au total, l’exercice 2014 se solde par un résultat bénéficiaire de 0,9 M€
 Les dépenses d’investissement (9,3 M€) sont supérieures de 1,4 M€ aux prévisions initiales. Ce décalage résulte pour partie du paiement en une fois des travaux modificatifs intervenus au cours du chantier de construction du nouveau siège (0,8 M€), de l'achat de mobilier d'équipement audiovisuel et de matériel de traitement des déchets sur le nouveau siège (0,8 M€) mais également du fait qu'une des composantes du loyer payé pour le nouveau siège de l'Anses (refacturation de la dette souscrite par la société de projet pour le financement de l'opération) impacte l'enveloppe d'investissement (0,2 M€). Par ailleurs, du retard a été pris sur le chantier d'infectiologie I3 de Maisons-Alfort et des sous-exécutions sur les dépenses informatiques, compensées partiellement par des opérations de redéploiement de crédits sur du matériel informatique et des petits travaux.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OPÉRATEURS PLR 2014 -->
 
 Au final les principales dépenses d'investissement se répartissent de la manière suivante :
 
@@ -6800,7 +6630,6 @@ Avertissement
 Les effectifs de l’établissement s’élèvent à 1255 ETP et 1249 ETPT sous plafond.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation ANALYSE DES COÛTS Programme n° 206 175 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6877,7 +6706,6 @@ P309
 Entretien des bâtiments de l’Etat
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p176-t172 pages=176 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -6917,7 +6745,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation ANALYSE DES COÛTS Programme n° 206 177 -->
 
 <!-- tableau id=p177-t123 pages=177 -->
 - **Unité** : (en milliers d’euros)
@@ -6961,7 +6788,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 Les dépenses directes s’élèvent à 512 M€ et sont stables par rapport à 2013. Les déversements augmentent ces dépenses de 71 M€ pour atteindre 583 M€ de dépenses complètes contre 572 M€ en 2013, soit une variation assez faible de +1,9 %. Le programme « Sécurité et qualité sanitaires de l’alimentation » reçoit au total 71 M€ (contre 68M€ en 2013 soit une en légère augmentation de 4,4 %) dont 50 M€ du programme 215 « Conduite et pilotage des politiques de l’agriculture » soit 8 % des déversements externes de ce programme de soutien, dans la même proportion qu’en 2013. Par ailleurs, le programme « Sécurité et qualité sanitaires de l’alimentation » reçoit 39 M€ (contre 36 M€ en 2013) au titre de sa quote-part du programme 333 « Moyens mutualisés des administrations déconcentrées » pour les dépenses de fonctionnement des services déconcentrés.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 ANALYSE DES COÛTS PLR 2014 -->
 
 Le présent programme se déverse vers les programmes « Paysages, eau et biodiversité » et « Prévention des risques » à hauteur de 18 M€, montant identique à celui déversé en 2013.
 
@@ -6987,7 +6813,6 @@ La différence entre dépenses directes et coûts directs s’élève à 19 M€
 Le rattachement des charges à l’exercice pèse pour 2,4 M€ sur les coûts du programme. Les charges à payer (6,5 M€) sont quasi-exclusivement constatées en services déconcentrés et résultent du décalage entre la réalisation et le paiement d’analyses vétérinaires. Les charges constatées d’avances (4,1 M€) sont principalement des avances de trésorerie pour FranceAgriMer (pour 3,5 M€).
 
 <!-- p. 179 -->
-<!-- entete-page: PROGRAMME 215 -->
 
 # Conduite et pilotage des politiques de l'agriculture
 
@@ -7009,7 +6834,6 @@ Le rattachement des charges à l’exercice pèse pour 2,4 M€ sur les coûts d
 <!-- /sommaire -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et pilotage des politiques de l'agriculture Programme n° 215 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7036,7 +6860,6 @@ En ce qui concerne l’efficience des autres fonctions support, comme la fonctio
 ### En matière immobilière, le coût du poste de travail en administration centrale a baissé en 2014, ainsi que le nombre de mètres carrés par poste de travail. L’accord interministériel intervenu en juin a permis de valider le nouveau schéma
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture RAPPORT ANNUEL DE PERFORMANCES Programme n° 215 181 -->
 
 immobilier de l’administration centrale consécutif à l’abandon du projet Picpus ; ce schéma permettra de poursuivre la rationalisation des locaux et la baisse des coûts comme en témoigne la diminution de 15 % sur le loyer du site de Vaugirard à l’occasion de la renégociation du bail en juillet.
 
@@ -7071,7 +6894,6 @@ La gestion des effectifs du programme 215 est fondé sur un modèle d’allocati
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7097,7 +6919,6 @@ Source des données : sous-direction des systèmes d'information du ministère M
 Les résultats 2014 sont bien supérieurs à ceux de 2013 et à la prévision 2014. Ils portent en effet sur un périmètre mature de dix téléprocédures à destination des différents usagers du MAAF (agriculteurs, vétérinaires, entreprises...), dont : Icare et Pénélope (gestion des concours de l'enseignement et hors enseignement), Téléruchers qui permet la télédéclaration des emplacements des ruches par les apiculteurs (38 250 dossiers en 2014), TéléVSB, outil de déclaration des indemnisations des vétérinaires pour les visites sanitaires bovines (140 000 dossiers), COLEOR destinée aux entreprises (6 727 dossiers d'expérimentation pour l'homologation de produits phytosanitaires avant la mise sur le marché) et enfin cinq téléprocédures, associées à TéléPAC, qui représentent 75 % des dossiers suivis par l'indicateur. Dans la continuité des améliorations fonctionnelles et ergonomiques entreprises depuis plusieurs années, l'outil de télédéclaration TelePAC a été enrichi de nouveaux services en 2014 : la dématérialisation des justificatifs à l'appui des demandes (transmis par les exploitants via la téléprocédure), la télédéclaration de toutes les mesures agro-environnementales. L'ouverture continue de l'application au cours de l’année permet également à tout demandeur de mettre à jour et de modifier ses données d’identification, y compris ses références bancaires. Enfin la mise à disposition du registre parcellaire graphique en format couleur avec une précision graphique améliorée, facilite par exemple la localisation des cultures par les exploitants. Par ailleurs, la suppression de l'envoi de dossiers imprimés de demandes d'aides dans 37 départements a constitué un levier majeur d'accroissement du taux de télédéclaration en 2014, tout en permettant de réaliser une économie. Les exploitants agricoles de ces départements ont pu bénéficier d'un accompagnement renforcé pour réaliser leur demande d'aides via la télédéclaration ; le taux de télédéclaration est supérieur à 99 % dans ces départements. Au terme de la campagne de dépôt des aides, le taux de télédéclaration a augmenté de dix points, passant ainsi de 76 % en 2013 à 87 % en 2014 - soit près de neuf agriculteurs sur dix.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'agriculture Programme n° 215 183 -->
 
 ### OBJECTIF N° 2 Optimiser l'efficience de la gestion des ressources humaines et accompagner les agents dans l'évolution de leurs missions
 
@@ -7138,7 +6959,6 @@ Le ratio global est stable à 2,04 % pour 2014. Il s'inscrit dans un contexte ma
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Commentaires techniques
 
@@ -7175,7 +6995,6 @@ Commentaires techniques
 Source des données : les données budgétaires sont issues des restitutions Chorus ; les données RH proviennent des enquêtes d’activité. Mode de calcul : le mode de calcul est conforme à la définition interministérielle (circulaires du 15 mars 2010 et 7 avril 2011). Au numérateur du ratio, la somme des dépenses (achats de matériels, de licences, formation des utilisateurs, serveurs bureautiques, coûts internes dont le titre 2 et externes, coût de maintenance et le cas échéant coût de location d’équipements). Le numérateur est établi en coût annuel. Le dénominateur du ratio correspond au nombre de postes fonctionnels équipés (par convention il est équivalent au nombre de poste de travail physiques). Le périmètre de cet indicateur est limité à l’administration centrale et aux DRAAF/DAAF. Cet indicateur n'a pas été retenu pour le triennal 2015-2017, la prévision actualisée PAP 2015 est sans objet.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'agriculture Programme n° 215 185 -->
 
 ### INDICATEUR 3.4 Respect des coûts et délais des grands projets
 
@@ -7217,7 +7036,6 @@ Commentaires techniques
 Source des données :bureau de l’action sanitaire et sociale – secrétariat Général Mode de calcul de l'indicateur :le mode de calcul retenu est celui utilisé dans le cadre de la déclaration faite au FIPHFP. Le taux retenu est le taux d’emploi légal qui prend en compte les travailleurs handicapés déclarés et les dépenses donnant lieu à unités déductibles. Taux d’emploi légal = ((Bénéficiaires de l’obligation d’emploi au 1er janvier de l’année écoulée + nombre d’unités déductibles) / Effectif total au 1er janvier de l’année écoulée) x 100
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### INDICATEUR 3.6 transversal Délais de publication des textes d'application des lois
 
@@ -7249,7 +7067,6 @@ Le plan d'actions achat du ministère s'est inscrit dans un contexte renouvelé 
 Le niveau 2014 de l'indicateur gain achats (3,154 M€) correspond à 11,60 % du périmètre opérationnel sur lequel les acheteurs du ministère peuvent agir. Les deux segments contributeurs à cette performance acheteurs sont les dépenses immobilières (renégociation du bail de Vaugirard) et les dépenses informatiques (réseaux de collecte IP et éthernet du RIE). Les effets de l'élargissement au domaine métier ne seront perceptibles qu'en 2015. Le MAAF s'inscrit également pleinement dans la modernisation de la politique des achats de l’État qui, outre l'efficience de la dépense publique, concilie des objectifs de développement durable (protection de l'environnement et progrès social), d'accès des PME à la commande publique et de soutien aux entreprises innovantes.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'agriculture Programme n° 215 187 -->
 
 ### Efficience bureautique
 
@@ -7272,7 +7089,6 @@ Programme SIRENA Ce programme a reçu un avis conforme de la DISIC en 2014. Troi
 L'indicateur « Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987 » continue à progresser malgré un contexte national contraint (baisse des recrutements, déprécarisation des personnels contractuels). Le ministère mène une politique volontariste, d'une part dans le domaine du maintien dans l'emploi et, d'autre part, en matière de recrutement. L’année 2014 a été l’occasion de renouveler le plan triennal HandiCap pour la période 2014-2016. La convention d’objectifs et de moyens signée avec le FIPHFP, associée à ce plan permettra au MAAF de continuer sa progression vers la cible des 6 % d’agents BOE pour 2015.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Le « Délai de publication des textes d'application des lois » est conforme à la trajectoire attendue. Au 31 décembre 2014, le ministère affichait un taux d'application de 93 % (25 mesures sur 27) des lois de la XIVe législature. Six directives sur sept ont été transposées dans les délais attendus. Seule la directive 2013/64 du 17 décembre 2013 relative à Mayotte a été transposée avec retard. Elle a en effet été publiée au JOUE le 28 décembre 2013 pour une transposition au 1er janvier 2014. Ce texte n'aura pas d'impact sur le score de la France dans le scoreboard du 30 avril 2015 de la Commission européenne.
 
@@ -7299,7 +7115,6 @@ Source des données : les données sont issues du suivi d'activité mis en place
 Le taux de fonction support en DRAAF se stabilise autour de 11 %. Le taux de fonction support en DDT(M) est passé de 11,6 % à 9,4 % entre 2010 et 2014. Après cette importante baisse, un ralentissement s'opère depuis un an. Le phénomène d'économie d'échelle, lié à la mise en place de la Ré - ATE, perd en intensité, ce qui a pour conséquence de ralentir la diminution des effectifs support. La cible 2015 est ac - tualisée à 8,5 %, un taux équivalent à celui retenu pour les DD(CS)PP.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'agriculture Programme n° 215 189 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7346,7 +7161,6 @@ Le taux de fonction support en DRAAF se stabilise autour de 11 %. Le taux de fon
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et pilotage des politiques de l'agriculture Programme n° 215 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7385,7 +7199,6 @@ Le taux de fonction support en DRAAF se stabilise autour de 11 %. Le taux de fon
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'agriculture Programme n° 215 191 -->
 
 <!-- tableau id=p191-t237 pages=191 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7426,7 +7239,6 @@ Le taux de fonction support en DRAAF se stabilise autour de 11 %. Le taux de fon
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et pilotage des politiques de l'agriculture Programme n° 215 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7474,7 +7286,6 @@ Le taux de fonction support en DRAAF se stabilise autour de 11 %. Le taux de fon
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'agriculture Programme n° 215 193 -->
 
 <!-- tableau id=p193-t164 pages=193 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -7529,7 +7340,6 @@ Le taux de fonction support en DRAAF se stabilise autour de 11 %. Le taux de fon
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et pilotage des politiques de l'agriculture Programme n° 215 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p194-t138 pages=194 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -7550,7 +7360,6 @@ Le taux de fonction support en DRAAF se stabilise autour de 11 %. Le taux de fon
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 195 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7599,7 +7408,6 @@ S'agissant des crédits hors titre 2, ils ont été, d’une part, abondés de 5
 - 8 748 851€ en AE et en CP ont été ouverts par voie de fonds de concours et attribution de produits ;
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - le décret n°2014-726 du 27 juin 2014 a ouvert 25 458 363€ en AE pour le renouvellement du bail de l’immeuble de Vaugirard ;
 
@@ -7646,7 +7454,6 @@ Les autres attributions de produits ont pour origine :
 - recettes provenant de la rémunération des services rendus au titre de diverses prestations fournies par les services du ministère : 56 036€ ;
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 197 -->
 
 - produit des cessions de biens mobiliers Outre-mer : 79 965€ ;
 
@@ -7689,7 +7496,6 @@ La mise en réserve initiale opérée sur les crédits ouverts en LFI en titre 2
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p198-t114 pages=198 -->
 | Catégorie d’emplois | Mesures de transfert en LFI 6 | Mesures de périmètre en LFI 7 | Corrections techniques 8 | Total schéma d’emplois (5-4)-(2-1)-(6+7+8) | dont EAP du schéma d’emplois 2013 sur 2014 (9) | dont impact du schéma d’emplois 2014 sur 2014 (10) |
@@ -7738,7 +7544,6 @@ Au niveau ministériel, le plafond d’emplois en ETPT du MAAF, réparti entre l
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 199 -->
 
 ### RÉPARTITION DES EFFECTIFS
 
@@ -7786,7 +7591,6 @@ La rubrique « Autres » comprend les élèves fonctionnaires en formation au se
 Le dépassement constaté de 316 ETPT pour les moyens communs correspond aux effectifs supplémentaires mis en place pour le plan FEAGA.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p200-t150 pages=200 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -7846,7 +7650,6 @@ La fonction RH a grandement évolué ces dernières années, en lien avec :
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 201 -->
 
 Le montant des dépenses de personnel hors contributions au CAS Pensions est de 460,6 M€, soit une augmentation de 2 % par rapport à l'exécution 2013 retraitée. Les principaux facteurs d'évolution de la masse salariale sont l'impact du schéma d'emplois (-7,4 M€), les mesures catégorielles (1,6 M€) et l'effet du glissement vieillesse-technicité (-0,5 M€). Le rebasage de dépenses au profil atypique comprend la monétisation des jours de CET (1 M€) et le versement d'indemnités de départ volontaire (0,2 M€). Enfin, la catégorie « Autres » regroupe essentiellement la dépenses liée à la mesure FEAGA (9,17 M€), le report du paiement de la GIPA 2013 en janvier 2014 (0,4 M€) et une dépense couverte par un fond de concours pour (0,2 M€).
 
@@ -7875,7 +7678,6 @@ De manière identique, l'évolution des coûts de sortie des A administratifs et
 Le point d’indice n’a pas varié en 2014, la garantie individuelle de pouvoir d’achat 2013 (GIPA) a été versée en janvier 2014 et celle de 2014 a été versée, pour les agents de catégorie A et B, en décembre 2014. L’effet de la mesure « bas salaires » est estimé à 0,2 M€.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p202-t135 pages=202 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -7923,7 +7725,6 @@ L’impact estimé du glissement vieillesse technicité (GVT positif) sur les d�
 Le montant total des cotisations aux caisses d’allocations familiales s’élève à 13,7 M€. Le versement au fonds national d’aide au logement (FNAL) représente 1,4 M€.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 203 -->
 
 <!-- tableau id=p203-t150 pages=203 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -7966,7 +7767,6 @@ L'action sociale du ministère vise à améliorer les conditions de travail des 
 Les chiffres présentés ci-dessus sont portés par le programme 215 et concernant l'ensemble des programmes. Le ministère ne dispose pas encore du recensement du nombre de bénéficiaires par action ; l'ensemble des informations sera disponible et intégré au bilan social qui est traditionnellement présenté aux partenaires sociaux au mois de septembre.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p204-t152 pages=204 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -7987,7 +7787,6 @@ Les chiffres présentés ci-dessus sont portés par le programme 215 et concerna
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 205 -->
 
 <!-- tableau id=p205-t161 pages=205 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -8023,7 +7822,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -8044,7 +7842,6 @@ Les principaux postes concernés sont :
 - les investissements pluriannuels immobiliers (3 M€).
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 207 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8080,7 +7877,6 @@ Ces dépenses sont inférieures aux crédits inscrits en LFI de 213 906 € en A
 La sous consommation en CP sur ce poste de dépense s’explique par le non versement du transfert de solidarité à l’une des deux mutuelles référencées par le ministère. En effet, le ministère chargé de l’agriculture a référencé Harmonie Fonction Publique (ex SMAR) et la MGET pour assurer la protection sociale complémentaire des agents. Les conventions avec ces deux organismes sont entrées en vigueur le 1 er janvier 2009 pour une durée de 7 ans et les crédits ont été engagés pour toute la période du référencement. Le montant effectif de la dépense est plafonné à celui des transferts de solidarité effectivement constatés au cours de l’année précédente. En 2014, au titre des transferts de solidarité 2013, il a été versé 16 076 € à la MGET. Harmonie Fonction Publique n’a pas dégagé pour 2013 de transferts de solidarité.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### POSTE « FORMATION CONTINUE »
 
@@ -8130,7 +7926,6 @@ La subvention de 91 700 € en AE et en CP versée à l’Agence de Service et d
 Les crédits consommés ont permis de couvrir des dépenses obligatoires de logistique commune sur des marchés formalisés ou des contrats, les frais liés à la remise en état des bâtiments, les frais de changement de résidence des agents de l’administration centrale et des conseillers agricoles, les congés bonifiés pour l’ensemble des agents du ministère. Ils couvrent également les frais de fonctionnement des cabinets, des directions, services et autres structures (telles les organisations syndicales) ainsi que les projets des comités hygiène et sécurité (CHS) ministériels.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 209 -->
 
 <!-- tableau id=p209-t138 pages=209 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -8177,7 +7972,6 @@ Par ailleurs, pour assurer la formation continue des agents et notamment des age
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L’action 2 « Évaluation de l’impact des politiques publiques et information économique» comporte les postes de dépenses suivants :
 
@@ -8208,7 +8002,6 @@ POSTE « RECENSEMENT AGRICOLE 2010 »
 Sur ce poste, un retrait d’engagement juridique a été effectué à hauteur de -47 239€ en AE sur le titre 3 et de 6 425€ sur le titre 5, correspondant à des erreurs d’imputation 2013. Les dépenses exécutées en CP s’élèvent à 3 588€ correspondant à la maintenance d’un composant informatique permettant la visualisation cartographique des résultats du recensement agricole.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 211 -->
 
 POSTE « ETUDES »
 
@@ -8245,7 +8038,6 @@ Aucune dépense d'investissement n'a été exécutée en 2014.
 Ces dépenses ont été exécutées à tort en titre 6 à partir du poste « Statistiques et RICA ». Il s’agit en effet de dépenses de fonctionnement relevant du titre 3.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p212-t174 pages=212 -->
 - **Titre** : ACTION N° 03 Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer)
@@ -8287,7 +8079,6 @@ Les dépenses engagées s’élèvent 2 745 636 € en AE et 2 687 286 € en CP
 La formation continue en services déconcentrés fait l’objet d’un document régional de formation que les responsables de budgets opérationnels de programme (RBOP) se sont pleinement appropriés.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 213 -->
 
 POSTE « GESTION IMMOBILIERE »
 
@@ -8336,7 +8127,6 @@ Ces dépenses ont été exécutées sur du titre 6 du fait d’erreurs d’imput
 .
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p214-t175 pages=214 -->
 - **Titre** : ACTION N° 04 Moyens communs
@@ -8378,7 +8168,6 @@ Des transferts en gestion, pour un montant de 139 448 €, ont été effectués 
 Une sensibilisation sur l’aide alimentaire et la lutte contre le gaspillage, s’est déroulée pendant le salon international de l’agriculture et lors de la journée nationale de mobilisation.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 215 -->
 
 POSTE « FRAIS JUDICIAIRES ET REPARATIONS CIVILES »
 
@@ -8409,7 +8198,6 @@ Au titre des reports, 99 998 € en CP ont été rattachés et, au titre des fon
 Les principales réalisations 2014 ont porté sur les déploiements du Réseau Interministériel de l’État (RIE) pour les Directions Départementales Interministérielles (DDI) et par le démarrage d’études pour la modernisation de l’infrastructure réseau et télécom de l’administration centrale. S’agissant du Système d’informations des ressources humaines (SIRH), l’enquête handicap et l’application de gestion de la mobilité des enseignants du privé ont démontré le potentiel de l’outil CAPIBARA (générateur automatique d’enquêtes statistiques) pour des missions variées. Les travaux entrepris sur AGRICOLL V2 ont permis de mettre à disposition des utilisateurs les forums, la messagerie instantanée ainsi que l’envoi de pièces volumineuses. Les travaux conduits sur le nomadisme du SI de l’Alimentation (RESYTAL) ont permis de matérialiser l’engagement du ministère autour des situations de mobilité. Enfin, le programme SIRENA (refonte du SI de l’enseignement agricole), après avis conforme de la DISIC, est entré en phase de cadrage.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Analyse de l'exécution par sous-action titres 3 et 5 confondus
 
@@ -8440,7 +8228,6 @@ Principales réalisations :
 Système d'information des ressources humaines : AE = 3,87 M€ et CP = 3,79 M€ 50 % des dépenses du SIRH concernent le maintien en conditions opérationnelles et l’assistance à la maîtrise d’ouvrage. Par ailleurs, 1,8 M€ en AE et 1,7 M€ en CP ont été destinés à la préparation du nouveau module Mobilité comprenant l'informatisation du processus complet et la dématérialisation du processus de demande de mobilité effectuée par les agents, la mise à jour des éditions, la fin du module Primes, la fin de la mise à jour du module Consultation et le démarrage de la refonte du module « Grève ».
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 217 -->
 
 Système d'information de suivi de la performance : AE = 0,26 M€ et CP = 0,31 M€ VALSE: finalisation des travaux engagés 2013 et le maintien en conditions opérationnelles 2014. NOMADE : finalisation des travaux engagés en 2013 et des migrations techniques nécessaires.
 
@@ -8471,7 +8258,6 @@ POSTE « AUTRES FINANCEMENTS DE PERSONNEL »
 Les dépenses engagées s’élèvent à 686 373 € en AE et 970 329 € en CP. Elles sont inférieures aux crédits inscrits en LFI de 838 306 € en AE et 554 350 € en CP. Des annulations de crédits ont impacté ce poste à hauteur de 511 952 € en AE et en CP.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Comme indiqué dans le chapitre relatif aux dépenses d’intervention, les dépenses ont porté sur la subvention programmée pour le Gouvernement de Polynésie (474 233 € en AE et en CP) au titre de la convention relative à la rémunération des fonctionnaires du cadre de l’État pour l’administration de la Polynésie française (CEAFP).
 
@@ -8513,7 +8299,6 @@ Dans les services centraux, la rénovation des locaux du site de Varenne s’est
 Les dépenses concernent pour 474 233 € en AE et en CP, la subvention au Gouvernement de Polynésie française et pour 35 500 € en AE et en CP les subventions versées sur le poste « Autres actions de communication ».
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture OPÉRATEURS Programme n° 215 219 -->
 
 ## OPÉRATEURS
 
@@ -8558,7 +8343,6 @@ L'écart entre la récapitulation des subventions pour charge de service public 
 (*) Source : plafond voté en LFI 2013 ou le cas échéant en LFR pour la prévision et RAP 2013 pour la réalisation
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OPÉRATEURS PLR 2014 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -8603,7 +8387,6 @@ La subvention pour charge de service public comptabilisée au titre de 2014 dans
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture OPÉRATEURS Programme n° 215 221 -->
 
 <!-- tableau id=p221-t130 pages=221 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -8652,7 +8435,6 @@ Avertissement
 La consolidation des fonctionnaires d’État parmi les personnels en fonction dans l’établissement peut différer par rapport aux RAP précédents. Ne sont retenus pour le RAP 2014 que les fonctionnaires parmi les personnels permanents, qui représentent 38 ETPT correspondant à 43 effectifs physiques au 31 décembre. Sont également rattachés à l’établissement mais non comptabilisés dans les emplois ci-dessus des stagiaires en formation (représentant 52 ETPT pour 110 personnes physiques).
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conduite et pilotage des politiques de l'agriculture Programme n° 215 ANALYSE DES COÛTS PLR 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -8731,7 +8513,6 @@ P333 Moyens mutualisés des administrations
 déconcentrées
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture ANALYSE DES COÛTS Programme n° 215 223 -->
 
 <!-- tableau id=p223-t173 pages=223 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
@@ -8787,7 +8568,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Conduite et pilotage des politiques de l'agriculture Programme n° 215 ANALYSE DES COÛTS PLR 2014 -->
 
 <!-- tableau id=p224-t317 pages=224 -->
 - **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
@@ -8809,7 +8589,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 Les dépenses directes sont stables par rapport à 2013 et s’élèvent à 733 M€. Le programme 215 étant un programme support, les déversements diminuent ces dépenses de 604 M€ pour aboutir à des dépenses complètes 2014 de 129 M€, contre 131 M€ en 2013. Le présent programme se déverse vers les programmes de politique publique à hauteur de 607 M€ dont la moitié vers le programme « Économie et développement durable de l’agriculture et des territoires » et 22% vers le programme «Enseignement technique agricole ». Parmi ses déversements, 69 M€ sont également alloués aux programmes « Paysages, eau et biodiversité » et «Prévention des risques » gérés par le ministère de l’écologie, du développement durable et de l’énergie.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture ANALYSE DES COÛTS Programme n° 215 225 -->
 
 ### PRÉSENTATION DES COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 

@@ -60,7 +60,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CULTURE 3 -->
 
 ## Synthèse
 
@@ -87,7 +86,6 @@ La mission a été confrontée à deux aléas de gestion en fin d’exercice :
 [^1]: 1 Comme l’indique la direction du budget, « l’effort a surtout porté sur la baisse des subventions pour fonctionnement versées : les opérateurs ont en effet commencé à mettre en œuvre un développement de leurs ressources propres (billetterie, etc.) qui permet de compenser ces réductions de subventions, sans qu’il y ait nécessairement de réduction de leurs dépenses. »
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 -un besoin de financement de 11 M€2 lié aux difficultés de trésorerie de l’INRAP et au faible rendement de la redevance d’archéologie préventive (RAP) ;
 
@@ -112,7 +110,6 @@ Cette augmentation s’explique par deux mouvements simultanés : la  hausse des
 [^2]: 2 Ces 11 M€ sont venus s’ajouter au besoin de financement survenu en cours d’exercice : 14 M€ versés à l’INRAP au cours du premier semestre et 7 M€ versés au fonds national d’archéologie préventive.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CULTURE 5 -->
 
 Enfin, alors que les 74 opérateurs que compte la mission représentent 75 % des emplois et 46 % de l’effort financier (1,59 Md€), l’exercice 2014 s’est caractérisé par un net recul de leur inclusion dans la stratégie de performance de la mission, avec une diminution de 13 points de la part des subventions pour charges de service public couverte par un contrat de performance.
 
@@ -125,7 +122,6 @@ Assez paradoxalement, alors que les dépenses d’intervention comportent moins 
 Enfin, la croissance soutenue des dépenses fiscales en 2014, largement imputable aux trois crédits d’impôt du secteur cinématographique et audiovisuel (+ 26 M€ soit  + 6,55 % en un an) qui devrait se poursuivre en 2015 (+ 33 M€, soit 7,8 %) constitue un risque d’autant plus sensible qu’il apparaît  moins directement perceptible qu’un dérapage de nature budgétaire.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 <!-- tableau id=p006-t145 pages=6 -->
 |  |
@@ -143,7 +139,6 @@ A moyen terme, le déséquilibre dans la répartition de l’effort budgétaire 
 Ce déséquilibre dans la répartition de l’effort budgétaire, s’il perdurait, conduirait inéluctablement à rompre avec la nécessaire maîtrise des dépenses observée depuis 2012. Alors qu’aucune réflexion sur le pilotage et le ralentissement programmé des dépenses d’intervention n’est à l’ordre du jour, un rehaussement des crédits d’investissement semble inévitable : au nouveau grand projet d’investissement qui se profile au Grand Palais (436,92 M€) devront être ajoutés les indispensables crédits d’investissement courant qui ne pourront être sacrifiés, sous peine d’une détérioration rapide des équipements du secteur culturel.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CULTURE 7 -->
 
 Enfin, les effectifs des opérateurs, insuffisamment maîtrisés, constituent un risque de dérapage pour la masse salariale du ministère de la culture.
 
@@ -164,7 +159,6 @@ Recommandation n° 2 : Cesser la pratique consistant à appliquer la réserve de
 ###### Au titre de la soutenabilité :
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Recommandation n° 4 : Maintenir le moratoire sur les grands projets culturels conduits par le ministère de la culture pour la durée du budget triennal (2015-2017). Ne pas valider les plans pluriannuels d’investissement des opérateurs dès lors qu’ils emporteraient une augmentation future des subventions de l’État qui ne serait pas gagée sur d’autres crédits de la mission.
 
@@ -179,7 +173,6 @@ Recommandation n° 5 : Doter le secrétaire général d’outils de pilotage des
 Recommandation n° 6 : Renforcer le pilotage des opérateurs en généralisant à l’ensemble des opérateurs entrant dans le champ de la mission Culture la réalisation d’un contrat de performance.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CULTURE 9 -->
 
 ## Sommaire
 
@@ -207,7 +200,6 @@ Recommandation n° 6 : Renforcer le pilotage des opérateurs en généralisant �
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -228,7 +220,6 @@ Outre les crédits budgétaires, la mission Culture bénéficie de :
 -dépenses fiscales s’élevant à 423 M€ en 2014 (contre 397 M€ en 2013 et 439 M€ en 2012), à travers 26 dispositifs ;
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CULTURE 11 -->
 
 -huit taxes affectées estimées à 812 M€ en 2014 (contre 781 M€ en 2013 et 873 M€ en 2012) dont bénéficient cinq opérateurs : le Centre national du cinéma et de l’image animée (CNC), l’Association pour le soutien du théâtre privé (ASTP), le Centre national de la chanson, des variétés et du jazz (CNV), le Centre des monuments nationaux (CMN) et l’Institut national de recherches en archéologie préventive (INRAP) (cf. Annexe n° 1 relative à l’évolution des taxes affectées entre 2008 et 2014).
 
@@ -239,7 +230,6 @@ Au-delà du seul ministère de la Culture, les dépenses budgétaires et fiscale
 [^3]: 3 Effort financier de l’État dans le domaine de la culture et de la communication, annexe au PAP 2014
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ### I - Les dépenses de l’exercice et la gestion des crédits
 
@@ -264,7 +254,6 @@ Les dépenses d’investissement qui avaient recommencé à augmenter en AE en 2
 Les dépenses d’intervention qui étaient également reparties à la hausse en 2013 diminuent cette année, tant en AE (- 3,39 %) qu’en CP (- 3,06 %).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CULTURE 13 -->
 
 L’essoufflement constaté en 2013 dans la diminution des dépenses de fonctionnement se confirme nettement en 2014 puisque la baisse constatée n’est plus que de - 0,81 % en AE (contre -4,95% en 2013 et -16,7 % en 2012)  et  de - 1,47 % en CP (contre - 4,92% en 2013 et -14,7 % en 2012).
 
@@ -281,7 +270,6 @@ Une seule modification d’imputation par titre de dépenses (du titre 5 vers le
 En 2015, deux opérateurs sont sortis du champ de la mission Culture. Le CNC et la Cinémathèque française, jusqu’alors rattachés au programme 224 – Transmission des savoirs et démocratisation de la culture sont intégrés au programme 334 – Livre et industries culturelles au sein de la mission Médias, livre et industries culturelles. Si le rattachement de ces deux établissements (la Cinémathèque est intégralement financée par le CNC depuis 2012) à cette mission peut faire sens en termes de politique publique et  de gouvernance (la tutelle de ces deux établissements est directement exercée par la direction générale des médias et des industries culturelles qui est responsable du programme 334) , il paraît contestable de continuer à rattacher les quatre dispositifs fiscaux du secteur cinématographique et audiovisuel (trois crédits d’impôt et le dispositif des SOFICA)4 à la mission Culture alors qu’ils sont directement gérés par le CNC et que le programme 224 – Transmission des savoirs et démocratisation de la culture ne comporte plus aucune action, ni opérateur dans ce secteur.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Recommandation n° 1 : afin de consolider sur une seule mission les moyens dévolus à la politique cinématographique et audiovisuelle, rattacher les quatre dépenses fiscales de ce secteur vers la mission Médias, livres et industries culturelles.
 
@@ -298,7 +286,6 @@ Si le programme 131 – Création voit ses crédits globalement diminuer (- 3,38
 [^4]: 4 Crédit d’impôt pour production d’œuvres audiovisuelles, crédit d’impôt pour dépenses de production d’œuvres cinématographiques, crédit d’impôt pour dépenses de production d’œuvres cinématographiques et audiovisuelles engagées par des entreprises de production exécutives, réduction d’impôt au titre des souscriptions en numéraire, réalisées entre le 1er janvier 2006 et le 31 décembre 2014, au capital de sociétés anonymes agréées ayant pour seule activité le financement d’œuvres cinématographiques et audiovisuelles.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CULTURE 15 -->
 
 Le programme 175 – Patrimoines enregistre une baisse en AE (- 1,14 %) et en CP (- 3,89 %), traduction logique de l’achèvement des grands travaux portés par ce programme (Archives nationales de Pierrefitte-sur-Seine ouvertes au public en janvier 2013 et MuCEM à Marseille ouvert en juin 2013). Parallèlement, les crédits consacrés à la restauration des monuments historiques6  augmentent (+ 14,72 M€ en AE, soit + 6,13 %) entre la LFI 2013 et la LFI 2014. L’action 9 « patrimoine archéologique » connaît également une augmentation substantielle en AE (+ 9,67 M€, soit + 133 %) en raison de projets lancés avec les collectivités territoriales, comme le Pôle de recherches interdisciplinaires archéologiques de Moselle (PRIAM) à Metz pour lequel l’État investit 7,5 M€ dont 7 M€ d’AE ouvertes en 2014.
 
@@ -311,7 +298,6 @@ Le « collège des responsables de programmes » remplace l’ancien comité fin
 [^5]: 5 Les crédits d’intervention (titre 6) destinés à l’investissement des structures aidées ont, quant à eux, diminué ( – 25 M€ en AE et – 24,65 M€ en CP). 6 Crédits de restauration hors grands projets (254,86 M€ en LFI 2014 ; 240,14 M€ en LFI 2013). Cette augmentation concerne principalement la réhabilitation de l’hôpital Jean Martial en Guyane (+ 5,4 M€) et la rebudgétisation de la taxe affectée sur les jeux en ligne au bénéfice du Centre des monuments nationaux (+ 5 M€).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 En 2014, le ministère de la culture a utilisé pour la seconde fois, sans difficulté, les documents de gestion prévus par le décret GBCP susmentionné :
 
@@ -332,7 +318,6 @@ Dans la note à l’appui de son visa, le CBCM  identifie néanmoins trois point
 Dans la note à l’appui de son avis de soutenabilité, le CBCM observe que « malgré les observations figurant dans la note de visa du DRICE en date du 3 janvier 2014 », le ministère a conservé le gel sur les dépenses relatives aux bourses et aux loyers budgétaires. Comme le rappelle la circulaire relative à la mise en œuvre des mesures visant à assurer le respect en gestion du plafond de dépenses global de la LFI pour 2014, « les crédits mis en réserve sont indisponibles et permettent de couvrir les aléas de gestion dans une logique d’auto-assurance ». La réserve de précaution ne peut pleinement jouer son office si le ministère de la culture continue de geler des crédits qui devront inévitablement faire l’objet d’une libération en fin de gestion, afin de couvrir des dépenses inéluctables au sens de l’article 95 du décret GBCP7.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION CULTURE 17 -->
 
 Le refus du ministère d’observer cette règle ne semble pas fondé. D’un montant de 51,01 M€ en 2014 (18,7 M€ de loyers budgétaires et 32,31 M€ de bourses sur critères sociaux), ces deux types de dépenses impliquent simplement de redéployer un gel de 4,08 M€ (en appliquant le taux de gel de 8% en vigueur en 2015) sur un programme qui compte plus de 430 M€ de crédits, hors dépenses de titre 2. Le ministère fait valoir que le programme 224 porte l’ensemble des fonctions supports du ministère et partant, estime que tous les crédits de l’action 7 « fonctions support du ministère », soit 85,6 M€, doivent également être exemptés de gel,  ce qui rend difficile la constitution de la réserve de précaution. Cette interprétation des dépenses inéluctables est sans aucun doute abusive. Il va sans dire que tous ces crédits ne sont pas strictement nécessaires à la continuité du service (dépenses de communication, de documentation, d’immobilisations incorporelles, etc.).
 
@@ -351,7 +336,6 @@ a) La mise en réserve initiale
 En vertu de l’article 51 de la LOLF, une réserve de précaution a été constituée par chacun des programmes de la mission Culture (cf. Annexe 7 « Les dépenses inéluctables sont les restes à payer à échoir au cours de l'exercice, les dépenses afférentes au personnel en fonction, les dépenses liées à la mise en œuvre des lois, règlements et accords internationaux, ainsi que les dépenses strictement nécessaires à la continuité de l'activité des services ».
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 5 relative à la réserve de précaution). Conformément aux dispositions figurant dans l’exposé général des motifs de la LFI pour 2014, reprises dans la circulaire 1BE-13-3311 du 22 novembre 2014, le taux de mise en réserve initiale s’est élevé à 0,5 % pour les dépenses de titre 2 et à 7 % pour les dépenses hors titre 2 (+ 1 point par rapport à celui appliqué en 2013).
 
@@ -370,7 +354,6 @@ Le dégel des crédits (73,40 M€ en AE et 74,40 M€ en CP) est intervenu en d
 2/ dans le contexte d’une fin de gestion très tendue (besoin de financement de 22,5 M€ pour la Philharmonie de Paris et de 18 M€ pour l’archéologie préventive), le tamponné du 24 novembre 2014 a procédé au dégel de l’ensemble de la réserve de précaution restant sur les trois programmes en fin de gestion,  à l’exception de 1 M€ de crédits sur le titre 2 au titre du CAS pensions, soit 46,21 M€ en AE et 47,21 M€ en CP.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION CULTURE 19 -->
 
 ##### 2 - Les blocages de crédits pour reports sur 2015
 
@@ -389,7 +372,6 @@ a) Les reports,  fonds de concours et attributions de produits
 Les reports de crédits de 2013 sur la gestion 2014, en diminution par rapport aux exercices précédents,  s’établissent à 113,50 M€ en AE et
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 39,66 M€ en CP (contre 157,87 M€ d’AE et 91,63 M€ de CP reportés de 2012 sur 2013 et 148,78 M€ d’AE et 42,66 M€ de CP reportés de 2011 sur 2012).
 
@@ -410,7 +392,6 @@ Le détail des opérations figure dans le tableau de l’Annexe 3.
 Le principal mouvement concerne l’annulation par la loi de finances rectificative du 9 août 2014 de 48,8 M€ de crédits (AE=CP) sur le programme 175- Patrimoines. Ces crédits correspondaient pour 32,5 M€  à des crédits mis en réserve, pour 2,35 M€ à des crédits bloqués au titre du dispositif Sauvadet destiné aux titularisations d’agents contractuels (cf. partie dépenses de personnel) et pour 13,95 M€ à des crédits hors gel qui ont été prélevés sur des crédits d’intervention (titre 6) destinés aux monuments historiques au niveau déconcentré.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION CULTURE 21 -->
 
 ##### 4 - Les opérations de fin de gestion
 
@@ -435,7 +416,6 @@ Sur le programme 175- Patrimoines, les difficultés de financement de l’arché
 -la mobilisation du solde de la réserve de précaution du programme 175, non annulé par la LFR du 8 août (10,3 M€ en AE ; 9,3 M€ en CP) ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 -une ouverture de crédits de 11 M€ en AE et 11,2 M€ en CP par le décret d’avance du 2 décembre 2014 ;
 
@@ -458,7 +438,6 @@ Sur le programme 131- Création, le montant des reports s’élève à 13,46 M �
 [^8]: 8 Le ministère indique qu’une note d’alerte du secrétaire général avait été adressée le 1er septembre à la direction du budget, cette note « ayant été partagée préalablement entre services de manière informelle ». En outre, l’INRAP communique régulièrement au ministère de la culture et à la direction du budget des états de trésorerie à jour qui, comme le note le ministère, « ont permis de faire connaître très tôt les difficultés de l’établissement et les écarts entre les besoins avérés et les recouvrements effectifs de la RAP. »
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION CULTURE 23 -->
 
 Les reports les plus importants correspondent à la part de l’État inscrite au CPER 2014-2020 pour la reconstruction de la Maison de la culture de Bourges (6 M€ d’AE) ; aux travaux de l’Opéra Comique (4,7 M€ transférés du titre 5 vers le titre 7) ; à une part du financement (1,3 M€ en AE et 1,54 M€ en CP) du nouveau surcoût de 7,8 M€ sur les travaux de la Philharmonie identifiés en décembre 2014.
 
@@ -477,7 +456,6 @@ Le montant supérieur en LFI par rapport à la trajectoire du budget triennal s�
 [^9]: 9 Sur un total de 5,09 M€ d’AENE.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 M€ pour les travaux au sein du théâtre de Chaillot). Les reports bloqués sur 2015 ont ensuite permis de respecter les cibles d’exécution (cf. supra).
 
@@ -509,7 +487,6 @@ Le plafond d’emplois ministériel autorisé par la LFI 2014 était de 10 932 E
 Bien que le plafond d’emplois ait été respecté, l’année 2014 rompt avec la tendance observée depuis 2012, caractérisée par une baisse du plafond d’emplois ministériel, tant en prévision qu’en exécution. Si l’augmentation est faible en prévision (+ 3 ETPT), elle est très nette en exécution (+ 75 ETPT hors titularisation dans le cadre du dispositif Sauvadet, + 127 ETPT avec le dispositif Sauvadet).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION CULTURE 25 -->
 
 b) Une articulation entre plafond d’emplois et schéma d’emplois
 
@@ -530,7 +507,6 @@ Le ministère de la Culture reconnaît que les données entre plafond d’emploi
 Alors que la NEB 2013 alertait déjà le ministère de la culture sur la nécessité de mieux documenter l’articulation entre schéma d’emplois exécuté et plafond d’emplois exécuté11, l’incohérence patente observée cette année (schéma d’emplois négatif – plafond 10 Rhapsodie pour la carrière et GIRAFE pour la paye. 11 A l’image de ce qui est réalisé au stade de la programmation (décomposition du plafond d’emplois en fonction de l’impact du schéma d’emplois de l’année N, de l’impact de l’extension en année pleine du schéma d’emplois de l’année N-1 et d’éventuelles corrections techniques).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 d’emplois en augmentation) ne peut que renforcer cette recommandation.
 
@@ -551,7 +527,6 @@ Ces deux mouvements en gestion n’ont finalement pas eu lieu, la direction du b
 [^12]: 12 Seuls font exceptions à cette règle la Bibliothèque nationale de France, le musée du Louvre, le musée Rodin et le Conservatoire national de musique de Lyon qui continueront de rémunérer leurs agents après titularisation
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION CULTURE 27 -->
 
 ##### 2 - La masse salariale et la gestion des crédits de titre 2
 
@@ -572,7 +547,6 @@ Les écarts entre prévision et exécution de la masse salariale (cf. Annexe 7) 
 Ces dépenses (catégorie 31) comprennent toutes les dépenses de fonctionnement autres que les dépenses de personnel (titre 2) et les subventions pour charges de service public (catégorie 32). D’un montant de 142,98 M€, elles représentent 5,6 % des crédits exécutés de la mission.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t203 pages=28 -->
 - **Titre** : Tableau n° 2 : Evolution des dépenses de fonctionnement (cat. 31) entre 2011 et  2014 en CP
@@ -602,7 +576,6 @@ Le ministère identifie cependant les gisements d’économie13 suivants :
 [^13]: 13 Le ministère précise que certains de ces gisements d’économie (la restructuration du réseau des DRAC et les économies de loyers, notamment) devraient se traduire, dans un premier temps, par des dépenses supplémentaires en raison des études à conduire et des frais d’accompagnement.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION CULTURE 29 -->
 
 #### C - Les dépenses d’intervention
 
@@ -623,12 +596,10 @@ Après avoir amorcé une quasi-stabilisation entre 2011 et 2012 (- 0,11 %), les 
 -la situation est différente pour le programme 224 - Transmission des savoirs et démocratisation de la culture qui est le seul à porter des dépenses de guichet (les bourses). Tout en faisant face à une hausse de ses dépenses inéluctables de 12,18 % sur un an, le programme a réduit ses dépenses d’intervention discrétionnaires de 12,7 M€. Une partie de cette réduction est pilotée et durable. En effet, entre 2012 et 2014, les subventions versées aux 40 conservatoires à rayonnement régional (CRR) et aux 102 conservatoires à rayonnement départemental (CRD) ont été progressivement réduites, de 29,2 M€ en 2012 à 21,9 M€ en 2013 puis à 15 M€ en 2014, soit une baisse de près de 94,67 % sur la période dont 46 % en un an. Ce recentrage a finalement abouti en 2015 à une extinction du dispositif, les derniers CRR et CRD subventionnés par le ministère le sont maintenant au titre de leur appartenance à un pôle d’enseignement supérieur  du spectacle vivant (5,9 M€ inscrit au PLF 2015).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 -le programme 131 – Création qui porte les crédits d’intervention destinés au spectacle vivant a vu, quant à lui, ses crédits d’intervention préservés à double titre : d’une part, ils ont été épargnés de toute diminution (+ 4 M€), d’autre part, ils ont bénéficié, comme cela a été systématiquement le cas sur le précédent triennal, d’un dégel précoce qui a conduit à libérer plus de 70 % de la réserve de précaution du programme avant l’été. Le ministère justifie cette situation par le fait que ces crédits « sont considérés par le milieu professionnel comme le principal marqueur budgétaire de la politique du ministère en matière de création artistique » et indique que les crédits d’intervention en faveur du spectacle vivant ont d’ores et déjà été dégelés pour l’exercice 2015. Le ministère précise cependant que, dans le cadre de la modernisation de l’action publique (MAP), une revue des missions est en cours afin de « lutter contre l’émiettement des subventions. »
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION CULTURE 31 -->
 
 <!-- tableau id=p031-t211 pages=31 -->
 - **Titre** : Tableau n° 3 : Evolution des dépenses d’intervention entre 2009 et 2014 (en M€ - en CP)
@@ -654,7 +625,6 @@ Comme en 2013, l’exercice se caractérise par un respect des crédits votés e
 Les principales opérations d’investissement sont listées en Annexe 10.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les Archives nationales de Pierrefitte-sur-Seine Par convention de mandat en date du 20 juillet 2005, le ministère de la Culture et de la communication a confié à l’OPPIC la réalisation de la construction du Centre des archives nationales à Pierrefitte-sur-Seine. Cette convention évaluait le coût global de l’opération à 117,88 M€, avec une date de réception prévisionnelle du bâtiment fixée à 2010. Les travaux qui ont démarré en mai 2009 ont finalement été réceptionnés le 15 juin 2012. L’avenant n°5 du 25 février 2014, élaboré après la levée définitive des réserves, a établi le coût global de l’opération à 193,48 M€ TTC, décomposé comme suit :
 
@@ -683,7 +653,6 @@ La majeure partie des crédits d’investissement continue à être portée par 
 Sur le programme 224 – Transmission des savoirs et démocratisation de la culture, les investissements (19,1 M€ en AE et 29,64M€ en CP) correspondent à deux grands types de dépenses :
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION CULTURE 33 -->
 
 1/ les travaux conduits dans les écoles d’enseignement supérieur culture (9,90 M€ en AE et 21,98 M€ en CP), notamment au sein des écoles d’architecture14 ;
 
@@ -704,7 +673,6 @@ Le coût global du projet est évalué aujourd’hui à 389,1 M€ (hors charges
 [^14]: 14 Les travaux de l’école d’architecture de Strasbourg se sont achevés en 2013. Les crédits concernent en 2014 exclusivement la poursuite des travaux de réhabilitation et d’extension de l’ancien hôpital Sabourin en vue du relogement de l’école d’architecture de Clermont-Ferrand (coût total des travaux estimé à 31 M€ dont 4,5 M€ financés par les collectivités territoriales). Après 2014, des crédits sont dans le budget triennal 2015-2017 pour lancer la réhabilitation de l’école de Toulouse (pour laquelle de premières études ont été réalisées antérieurement) et celle de Bordeaux (pour laquelle aucune dépense n’a été engagée à ce stade)
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 L’équipement devait être financé à parité par l’État et la Ville de Paris après participation de la région Île-de-France à hauteur de 20 M€. La Ville de Paris n’ayant pas souhaité contribuer au financement des 45 M€ de surcoûts identifiés en octobre 2013, puis des 7,8 M€ de surcoûts identifiés au cours de l’exercice 2014, le principe du financement paritaire de l’investissement a été abandonné. L’État a accepté d’assumer 210,8 M€ sur les 389,1 M€ totaux de l’opération (soit 54 % du coût total), afin de permettre l’achèvement de l’équipement. La prise en charge de la part de la Ville de Paris (22,5 M€) a créé des tensions non négligeables en fin de gestion 2014. (cf. Partie I, opérations de fin de gestion)
 
@@ -723,7 +691,6 @@ En 2014, les principaux versements ont été les suivants :
 [^15]: 15 Cette seconde phase, d'un montant de 171,4 M€ couvre la période 2012-2017 et porte sur les orientations suivantes : la fin de la modernisation des infrastructures techniques du corps central du Château accompagnée de la restauration des décors des grands appartements, la réhabilitation du Château d’eau et la réalisation d’un ensemble de production de froid, l’achèvement de l’opération du Grand Commun (partie orientale), l’achèvement de la galerie technique primaire sous l’aile du Nord et la poursuite d’un programme de restauration dite «ordinaire» des bâtiments et du parc.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION CULTURE 35 -->
 
 c) Les fonds de concours
 
@@ -740,7 +707,6 @@ Il est prévu que le financement  soit tripartite et pèse en partie sur le mini
 [^16]: 16 Le « projet Pyramides » vise à refondre totalement les espaces d’accueil du musée (coût du projet estimé à 59,7 M€ TTC) grâce à un plan de financement fondé sur un rebasage de la subvention pour charges de service public du Louvre à compter de 2016 (+ 11,4 M€) correspondant à la fin des prélèvements exceptionnels opérés par le ministère. 17 Outre l’intégration du coût de la muséographie (+ 43,93 M€), le montant des travaux a été actualisé (+ 76,40 M€) en valeur 2022.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Bien que certaines dépenses aient d’ores et déjà été budgétées en 2014 (4,04 M€ en AE et 4,15 en CP) et 2015 (30,92 M€ en AE et 8,44 M€ en CP), le plan de financement n’est pas encore validé, ni même sécurisé, en l’état actuel des hypothèses de  travail :
 
@@ -761,7 +727,6 @@ Recommandation n° 4 : Maintenir le moratoire sur les grands projets culturels c
 Au nombre de 74 en 2014 (contre 75 en 2013), les opérateurs de la mission Culture représentent 13,45 % du total des opérateurs de l’État
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION CULTURE 37 -->
 
 (550 en 2014)18. Bénéficiant de 14 785 ETP sous plafond et de 1,59 Md€ de crédits budgétaires et taxes affectées en 2014, ils comptent cependant pour moins de 4 % des effectifs et de l’effort financier global dévolu par l’État à ses opérateurs (391 875 ETP ; 50,30 Md€).
 
@@ -780,7 +745,6 @@ Conformément aux règles fixées par la circulaire 2 MAP-13-3104 du 3 août 201
 [^18]: 18 Source : jaune « opérateurs » 2014
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Au total, le montant de la réserve de précaution constituée sur les subventions aux opérateurs a atteint 25,85 M€ en 2014 (23,10 M€ en 2013). Les taux de restitution varient fortement, la contribution du programme 175-Patrimoines au financement des aléas de gestion étant nettement supérieure à celle des deux autres programmes :
 
@@ -799,7 +763,6 @@ Comme cela avait déjà été constaté en 2013, les dépenses des opérateurs o
 Les prévisions budgétaires ont été respectées avec une sous-exécution de près de 16 M€ qui s’explique principalement par la non-restitution des crédits mis en réserve dont 14,48 M€ sur le programme 175 - Patrimoines (cf. infra).
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION CULTURE 39 -->
 
 c) L’évolution des taxes affectées
 
@@ -830,7 +793,6 @@ d) L’évolution des effectifs
 La programmation et le suivi des effectifs au sein des opérateurs s’avère particulièrement complexe en raison de la grande diversité des situations entre opérateurs et au sein de chaque établissement entre les effectifs sous plafond ministériel (pilotés et financés par le ministère sous-titre 2), les effectifs sous plafond opérateur (pilotés et financés par les établissements sous-titre 3) et les emplois hors plafond (financés  par le biais de ressources propres).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 1/ Les emplois sous plafond opérateur : en LFI, le plafond d’emplois opérateurs augmente de 122 ETPT entre 2013 et 2014, passant de 15 184 à 15 306 ETPT. Cette augmentation conséquente ne se justifie par aucun élargissement de périmètre ou aucun transfert de charge vers les opérateurs, dans la mesure où la seule modification notable de l’exercice concerne, a contrario, la sortie du musée du Rodin du périmètre des opérateurs. Cette sortie n’a d’ailleurs pas eu d’impact en 2014, les effectifs du musée (100 ETPT) ayant été soustraits du plafond d’emplois opérateur dès la LFI 2013.
 
@@ -845,7 +807,6 @@ S’agissant du suivi des emplois sous-titre 3, le ministère souligne que chaqu
 [^19]: 19 Si les emplois fonctionnels sont en augmentation de 6,3 ETPT par rapport aux prévisions initiales, les emplois opérationnels sont en retrait de 144,9 ETPT. 20 Cette enquête comprend les informations suivantes : nature du contrat, statut, quotité de travail, ETPT consommés, métier, grade, groupe de rémunération (pour les agents non titulaires), indice.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION CULTURE 41 -->
 
 3/ les emplois hors plafond21 ont connu une croissance  dynamique. Le nombre d’emplois hors plafond a cru de 177 ETPT sur un an, soit 40 ETPT de plus que ce qui avait été envisagé dans la LFI 2014, celle-ci prévoyant 576 emplois sous plafond dont 342 contrats aidés. Le ministère explique, en grande partie, cette croissance rapide par l’importance des contrats aidés (emplois d’avenir, contrats de professionnalisation) ainsi que par les contrats d’apprentissage (avec l’objectif d’un recrutement de 10 000 apprentis à l’horizon de la rentrée 2016, fixé par le gouvernement).
 
@@ -856,7 +817,6 @@ Au total, les effectifs dans les opérateurs ont cru de 230 ETPT entre 2013 (19 
 [^21]: 21 Ils comprennent les emplois à durée limitée, issus d’un contrat ou d’une convention passée avec un financeur, financés intégralement par des ressources propres, et résultant d’un appel d’offre ou d’un appel à projet dans le cadre de ressources propres d’origine publique.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Au regard de l’accroissement des effectifs au sein des opérateurs, de l’écart croissant entre plafond d’emploi autorisé et exécuté, de l’absence de simplification des conditions de gestion des emplois en leur sein (comme le montre le pilotage du dispositif Sauvadet par le ministère qui va encore accroître la mixité T2/T3 dans les opérateurs), il est proposé de maintenir et d’élargir la recommandation suivante issue de la NEB 2013.
 
@@ -871,7 +831,6 @@ A l’exception notable des lettres de missions adressées aux dirigeants des é
 Si l’on peut admettre que le ministère s’efforce de hiérarchiser la contractualisation en se concentrant sur les « opérateurs les plus significatifs en termes de soutenabilité budgétaire et de poids dans les  politiques publiques menées », il est contestable
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION CULTURE 43 -->
 
 ##### que moins de la moitié des subventions d’exploitation versées aux opérateurs soient liées à l’atteinte d’objectifs clairement objectivés et mesurés.
 
@@ -894,7 +853,6 @@ La répartition des 26 dépenses fiscales de la mission est la suivante :
 [^22]: 22 Le ministère tient à préciser que lorsque le chiffrage d’une mesure réalisée par la DLF ne peut faire l’objet d’un contre-chiffrage, des variations importantes sont à constater entre la première estimation en PAP de l’année N, la seconde estimation en RAP de l’année N et l’estimation définitive en RAP de l’année N+1.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 14 dispositifs relèvent du programme 175 – Patrimoines, pour un montant estimé en 2014 à 135 M€, soit 32 % des dépenses fiscales de la mission. Ils poursuivent quatre objectifs distincts : aider les propriétaires à protéger le patrimoine culturel privé (six dispositifs pour une dépense de 88 M€), soutenir l’acquisition d’œuvres d’art par les institutions culturelles (six dispositifs pour 42 M€), aider le secteur artistique et renforcer l’attractivité du marché de l’art en France (deux dispositifs pour 5 M€). Huit dispositifs relèvent du programme 131 – Création, pour un montant estimé à 131 M€, soit 31 % des dépenses fiscales de la mission. Ils visent à aider le secteur artistique, essentiellement le spectacle vivant et, dans une moindre mesure, la création plastique et l’industrie musicale. Quatre dispositifs relèvent du programme 224 – Transmission des savoirs et démocratisation de la culture, pour un montant de 157 M€, soit 37 % des dépenses fiscales de la mission. Il s’agit exclusivement de dispositifs destinés à soutenir le secteur audiovisuel et cinématographique.
 
@@ -907,7 +865,6 @@ S’agissant plus particulièrement des dépenses fiscales relatives aux monumen
 Le ministère des finances et des comptes publics indique, quant à lui, que l’évaluation de l’efficacité et de l’efficience des dispositifs relatifs aux monuments historiques et à la rénovation immobilière est « en premier chef du ressort du ministère de la culture, responsable et porteur de la politique publique associée. […] La remontée des données issues des dossiers gérés par les directions locales de la DGFiP n’est pas envisagée à ce stade et serait disproportionnée compte tenu des enjeux. »
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION CULTURE 45 -->
 
 Eu égard à leur nombre (six dispositifs, soit 22 % du nombre total des dépenses fiscales de la mission), à leur coût important pour la mission Culture (88 M€ par an, soit 19 % du montant total des dépenses fiscales de la mission dont deux dispositifs qui ne font l’objet d’aucun chiffrage), il semble indispensable qu’une évaluation de ces dépenses fiscales soit conduite rapidement, de manière concertée, par le ministère de la culture et de la communication et le ministère des finances et des comptes publics.
 
@@ -924,7 +881,6 @@ En effet, depuis 2012, plusieurs leviers ont été utilisés afin d’accroître
 [^23]: 23 L’amortissement exceptionnel égal à 50 % du montant des sommes versées pour la souscription de titres de sociétés anonymes dont l’activité exclusive est le financement en capital de certaines œuvres cinématographiques ou audiovisuelles. 24 Les dépenses de transport, de restauration et d'hébergement occasionnées par la production de l’œuvre sur le territoire français ainsi que les rémunérations versées aux artistes de complément sont devenus éligibles au crédit d'impôt cinéma et audiovisuel ainsi que les dépenses d'acquisition de droits d'exploitation d'images d'archives pour le seul crédit d’impôt audiovisuel. 25 De 1M € à 4M€ par œuvre pour le crédit d’impôt cinéma ; de 1 150 € à 1 250 € par minute produite et livrée pour les fictions et de 1 200€ à 1 300€ pour les œuvres d’animation éligibles au crédit d’impôt audiovisuel.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Appliquées à partir des dépenses effectuées au titre des exercices clos à compter du 12 décembre 2013 (décret n° 2013-1139 du 9 décembre 2013), ces modifications ont eu un impact budgétaire très net dès 2014 avec un accroissement de 10 M€ sur un an du coût des deux crédits d’impôts, de 110 M€ à 120 M€.
 
@@ -939,7 +895,6 @@ Le coût de ces relèvements successifs a été rapide et très net. Ainsi, le m
 [^26]: 26 Les soutiens à la production cinématographique et audiovisuelle, Des changements nécessaires, rapport public thématique, avril 2014, p.141.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION CULTURE 47 -->
 
 Au total, entre 2013 et 2014, le coût de ces trois crédits d’impôt est passé de 112 M€ à 137 M€, soit une augmentation de 22,32 %. Si le montant prévisionnel envisagé en 2015 se confirmait, le coût des trois dispositifs serait de 167 M€, soit une augmentation de près de 50 % en seulement trois ans (+ 53 M€).
 
@@ -962,7 +917,6 @@ En 2014, 91 % des crédits de la mission Culture sont couverts par un indicateur
 27Ibidem, recommandation n° 18, p. 185.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Bien qu’il soit globalement élevé à l’échelle de la mission, le taux de couverture des crédits par les indicateurs de performance accuse encore un écart de 16 points entre le programme 131 (taux de couverture de 82 %) et le programme 224 (taux de couverture de 98 %), la logique de performance irriguant plus difficilement et de manière plus lente le champ de la création (arts plastiques et spectacles vivant).
 
@@ -979,7 +933,6 @@ Un nouvel indicateur « intensité de représentation des spectacles » (indicat
 Force est toutefois de constater que la valeur cible retenue est très faible (nombre de représentations supérieur à 4 par spectacle). S’il permet à la DGCA de suivre la durée d’exploitation des spectacles à l’échelle du programme 131- Création, ce nouvel indicateur s’avère, en revanche, peu 28 la fréquentation des institutions patrimoniales et architecturales ; le renouvellement des bénéficiaires des dispositifs de soutien à la création ; le taux d’insertion professionnelle des diplômés de l’enseignement supérieur Culture ; la part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION CULTURE 49 -->
 
 pertinent pour chacun des établissements concernés. A titre d’exemple, le nombre moyen de représentations par spectacle est déjà compris entre 20 et 25 dans les théâtres nationaux comme l’Odéon ou le théâtre de la Colline. Cet indicateur devra donc être rapidement traduit et ajusté dans chacun des contrats de performance à conclure  avec les opérateurs de la mission.
 
@@ -994,7 +947,6 @@ S’ils peuvent être utiles afin de fixer une norme de dépenses, les indicateu
 Les valeurs cibles des indicateurs n’ont d’intérêt que si elles sont ajustées au regard des résultats déjà atteints ou du nouveau contexte dans lequel prennent place les politiques publiques. A ce titre, on remarque que malgré l’ouverture ou la réouverture de nouveaux équipements (MuCEM, Archives nationales de Pierrefitte-sur-Seine, musée Picasso) entre 2013 et 2014, les cibles de fréquentation des institutions patrimoniales sont peu volontaristes. Alors que le nombre de visiteurs des institutions patrimoniales et architecturales s’élevait déjà à 43 millions en 2012, la cible pour 2015 comme pour 2017 reste fixée à 40 millions de visiteurs. Il en va de même pour la part des 18-25 ans résidents de l’Union européenne dans la fréquentation des collections permanentes des institutions patrimoniales et architecturales : le résultat atteint en 2012 (10,7 %) comme en 2013 (10,9 %) ne semble pas pris en considération dans les cibles fixées à échéance 2015 et 2017 (part supérieure à 10 %).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ##### 2 - L’utilité du dispositif de performance
 
@@ -1013,7 +965,6 @@ Fin 2014, les restes à payer qui correspondent au solde des engagements n’aya
 La majeure partie des restes à payer (80,25 %) se concentre sur le programme 175 – Patrimoines (576,80 M €) qui s’explique notamment par l’importance des opérations d’investissement menées en DRAC, notamment dans le champ des monuments historiques.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION CULTURE 51 -->
 
 Les restes à payer du programme 131 – Création (79,23 M€, soit 11,02 % du total de la mission) ont connu une baisse substantielle de près de 30 %  en un an en raison de la fin de l’opération de la Philharmonie. Les engagements restant non couverts par des CP correspondent majoritairement à des opérations immobilières en cours (restructuration du théâtre de Chaillot, remise aux normes de l’Opéra comique) ;
 
@@ -1032,7 +983,6 @@ c) L’examen des autorisations d’engagement affectées non engagées
 Parmi les reliquats d’AE non engagées fin 2014 (157,76 M€), 72,88 M€ (soit 46,20 %) correspondent à des crédits affectés à des projets qui n’ont pas fait l’objet d’un engagement dans l’année. 11,21 M€ (soit 7,11 %) correspondent à des AE non engagées provenant de fonds de concours et attributions de produits. Au total, ces deux types d’AE reportables de droit (84,09 M€) ont été légèrement plus faibles en 2014 qu’en 2013 (89,51 M€, soit -5,42 M€). A l’inverse, les demandes de reports arbitrés ont cru en raison des reports bloqués imposés afin d’assurer les cibles d’exécution (cf. partie I,  reports sur 2015). (cf. Annexe 15)
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### 2 - L’analyse des déterminants et des facteurs de rigidité de l’évolution tendancielle
 
@@ -1049,7 +999,6 @@ Bien que les dépenses d’investissement soient demeurées d’un faible niveau
 Eu égard au tarissement inévitable des leviers d’économies sur les dépenses de fonctionnement courant des opérateurs et les dépenses d’investissement, les crédits d’intervention, du fait de leur volume (un tiers des dépenses de la mission) et de leur forte concentration sur deux types de dépenses, le soutien aux structures et aux équipes artistiques du spectacle vivant d’une part (362,28 M€) et le soutien à l’entretien et à la restauration des monuments historiques n’appartenant pas à l’État d’autre part (106,9 M€), devront être mises à contribution afin de maintenir la trajectoire initiée en 2012.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION CULTURE 53 -->
 
 A plus court terme, il n’est pas certain que les deux aléas de gestion rencontrés en fin d’année 2014 ne puissent se reproduire en 2015. En effet, les difficultés de trésorerie de l’INRAP et le problème du faible rendement de la redevance pour l’archéologie préventive (RAP) semblent se transformer en problème quasi-structurel pour le programme 175-Patrimoines qui a dû faire face à un besoin de financement non anticipé de 38 M€ en 2013 puis de 32 M€ en 2014, dont 18 M€ en fin de gestion.
 
@@ -1062,7 +1011,6 @@ S’agissant de la Philharmonie de Paris, il n’est pas à exclure que le minis
 Etant donné qu’aucune des six recommandations formulées en 2013 par la Cour n’a été suivie d’effet, elles sont majoritairement conservées (cinq sur six) en ajustant trois d’entre elles afin de tenir compte des observations de la présente NEB. La recommandation relative à l’inclusion d’un tableau de synthèse des investissements dans les PAP et les RAP qui nécessiterait une modification de la maquette desdits documents, commune à l’ensemble des missions, est supprimée. Enfin, une nouvelle recommandation (recommandation n° 1) qui a trait à la présentation des documents budgétaires est introduite. (cf. Annexe relative au suivi des recommandations pour la gestion 2013).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### B - Les recommandations formulées au titre de la gestion 2014
 
@@ -1087,7 +1035,6 @@ Recommandation n° 5 : Doter le secrétaire général d’outils de pilotage des
 Recommandation n° 6 : Renforcer le pilotage des opérateurs en généralisant à l’ensemble des opérateurs entrant dans le champ de la mission Culture la réalisation d’un contrat de performance.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION CULTURE 55 -->
 
 #### Annexes
 
@@ -1113,7 +1060,6 @@ Recommandation n° 6 : Renforcer le pilotage des opérateurs en généralisant �
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t218 pages=56 -->
 - **Titre** : 2 -  Effort financier de l’État en faveur du secteur de la  culture et de la communication (en M€)
@@ -1244,7 +1190,6 @@ MISSION CULTURE 59
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION CULTURE 61 -->
 
 <!-- tableau id=p061-t220 pages=61 -->
 - **Titre** : Ecart des crédits ouverts en LFI et exécutés par rapport au budget triennal (2013-2015) (en M€)
@@ -1277,7 +1222,6 @@ MISSION CULTURE 59
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t216 pages=62 -->
 - **Titre** : 7 -  Evolution de la masse salariale (hors CAS pensions) en 2014
@@ -1312,7 +1256,6 @@ MISSION CULTURE 59
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION CULTURE 63 -->
 
 <!-- tableau id=p063-t210 pages=63 -->
 - **Titre** : 8 -  Les principaux dispositifs d’intervention (en nombre pour les dispositifs, en M€ pour les montants)
@@ -1395,7 +1338,6 @@ MISSION CULTURE 59
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION CULTURE 65 -->
 
 <!-- tableau id=p065-t194 pages=65 -->
 - **Titre** : 11 -  Evolution des crédits de fonctionnement courant des opérateurs (en M€)
@@ -1456,7 +1398,6 @@ MISSION CULTURE 59
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t209 pages=66 -->
 - **Titre** : 15 -  Reliquat des AE non engagées en fin d’exercice 2014 (en M€)

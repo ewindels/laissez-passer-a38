@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -160,7 +159,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## AVANCES À L'AUDIOVISUEL PUBLIC
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à l'audiovisuel public Mission PRÉSENTATION DU COMPTE PLF 2022 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -233,7 +231,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 - le programme 847 : « TV5 Monde » retrace les crédits alloués à la société TV5 Monde.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Avances à l'audiovisuel public Mission 9 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -256,7 +253,6 @@ L’année 2022 verra donc se poursuivre les plans de transformation des entrepr
 Dans le cadre du plan de relance, 5 M€ seront versés à Radio France en 2022 afin de prendre en compte les impacts durables jusqu’en 2022 de la crise sur ses formations musicales.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à l'audiovisuel public Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -293,7 +289,6 @@ Source des données : France Télévisions, AT Internet.
 Mode de calcul : nombre de vidéos vues, toutes plateformes et tous supports. Mesure réalisée mensuellement sur les plateformes éditées par France Télévisions et les plateformes externes. Web, mobiles, tablettes et IPTV. Suite à des réajustements de périmètres liés à l’évolution des offres, l’audience des offres numériques réalisée en 2016 a été recalculée. Le périmètre de l’indicateur (toutes plateformes) pourra évoluer dans un horizon proche pour tenir compte de l’inflexion stratégique évoquée supra.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Avances à l'audiovisuel public Mission 11 -->
 
 ### OBJECTIF 2 : S'adresser au public le plus large dans un environnement numérique (P843)
 
@@ -320,7 +315,6 @@ Précisions méthodologiques
 Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 000 pour FIP), Radio France, rapports d’exécution du COM 2019 et 2020.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à l'audiovisuel public Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2022 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -341,7 +335,6 @@ Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 
 (+: excédent ; - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Avances à l'audiovisuel public Mission 13 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -353,7 +346,6 @@ Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances à l'audiovisuel public Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -389,7 +381,6 @@ Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Avances à l'audiovisuel public Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -412,7 +403,6 @@ Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances à l'audiovisuel public Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -446,7 +436,6 @@ Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 France Télévisions Programme n° 841 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -479,7 +468,6 @@ Ces orientations ont été réaffirmées dans le contrat d’objectifs et de moy
 Le maintien de la chaîne France 4, annoncé le 18 mai dernier par le Président de la République, doit permettre à France Télévisions de proposer une programmation articulée autour de deux axes, jeunesse en journée et culture en soirée. En journée, la programmation de la chaîne, sous le label « Okoo », s’adressera aux enfants, aux jeunes et à leurs parents. Elle permettra à ces publics de continuer à regarder une chaîne de service public proposant des programmes dédiés aux enfants, sans publicité. Elle contribuera également au dynamisme de l’animation et de la création françaises, qui continueront d’être exposées quotidiennement sur France 4. En soirée, la programmation de France 4, sous le label Culturebox, proposera une offre culturelle composée de spectacles vivants dans toute leur diversité, de manifestations, magazines, documentaires et divertissements culturels ainsi que d’œuvres cinématographiques d'art et d'essai. Cette offre, diffusée depuis le 3 mai dernier sur la chaîne, permet de capitaliser sur le succès de la chaîne éphémère Culturebox lancée le 1 er février sur le canal 19 de la TNT, qui a su toucher son public en donnant à la scène française une exposition inédite.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE France Télévisions Programme n° 841 19 -->
 
 (iii) Afin de faire face à la concurrence de plateformes mondialisées, la création française, notamment en fiction, doit être toujours plus innovante, ce qui implique le maintien d’un haut niveau d’investissement et le développement de formats et d’écritures toujours plus adaptés au numérique et aux jeunes publics. 2019 et 2020 ont vu la conclusion d’accords structurants entre France Télévisions et les organisations professionnelles représentant la création audiovisuelle et cinématographique, qui portent un engagement d’investissement global de 480 M€ parallèlement à une modernisation des droits d’exploitation des œuvres. Dans le contexte issu de la crise sanitaire, cet investissement a été porté à 500 M€ en 2021 ; niveau que le groupe prévoit de maintenir en 2022 conformément à l’engagement pris dans son COM 2020-2022. Les alliances de création avec d’autres diffuseurs européens ou nationaux sont également renforcées. Le rôle et la responsabilité de France Télévisions à l’égard des industries culturelles, durement frappées par la crise, empruntera également la voie d’une action résolue en direction de l’exposition du spectacle vivant et du livre et plus généralement du rayonnement de la culture, dans la continuité des initiatives conduites pendant la crise sanitaire, notamment à travers la programmation Culturebox proposée en soirée sur France 4.
 
@@ -492,7 +480,6 @@ La mise en œuvre de ces orientations s’inscrit dans le cadre d’une trajecto
 Pour 2022, la société fonde ainsi ses prévisions sur une baisse de sa dotation de 14 M€ HT par rapport à 2021.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 France Télévisions Programme n° 841 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -517,7 +504,6 @@ Pour 2022, la société fonde ainsi ses prévisions sur une baisse de sa dotatio
 ### INDICATEUR 3.4 Index égalité femmes-hommes
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -564,7 +550,6 @@ Les dépenses de programmes correspondent au coût de grille. Les dépenses tota
 La prévision actualisée 2021 correspond à la reprévision présentée au Conseil d’administration du 8 juillet 2021.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -596,7 +581,6 @@ Les prévisions sur cet indicateur seront précisées lors de la construction du
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 23 -->
 
 Précisions méthodologiques
 
@@ -651,7 +635,6 @@ Données de contexte : le volume d’heures de fiction diffusées sur les anten
 Source des données : rapports d’exécution du cahier des charges de France Télévisions.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Mode de calcul : Nombre d’heures de fiction diffusées sur France 2 France 3 et France 5.
 
@@ -713,7 +696,6 @@ Précisions méthodologiques
 Source des données : France Télévisions et CSA (bilans annuels de la société nationale de programmes France Télévisions).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 25 -->
 
 Mode de calcul  : Dépenses réglementaires consacrées à la production d’œuvres audiovisuelles patrimoniales françaises et européennes (fiction, documentaire, animation, spectacles vivants), intégrant les investissements dans les documentaires régionaux et ultramarins.
 
@@ -755,7 +737,6 @@ Ce deuxième objectif décline les différents résultats d'audience obtenus par
 Le suivi des performances évoluant avec les usages, de nouveaux indicateurs ont été renseignés dans le cadre du présent projet, ajoutés aux indicateurs d’ores et déjà existants et maintenus à titre transitoire pour assurer une continuité de lecture et d’analyse.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### Audience des chaînes
 
@@ -802,7 +783,6 @@ Elle est mesurée à travers trois indicateurs de performance :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 27 -->
 
 Précisions méthodologiques
 
@@ -861,7 +841,6 @@ Le comptage d’une vidéo vue obéit à deux conditions :
 \2. si l’utilisateur fait une action sur le player avant les 10 premières secondes (« play », « pause », « stop », « marche avant », « marche arrière »), la session sera comptabilisée.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 La technologie eStat’Streaming est la mesure de référence pour les acteurs TV présents sur le digital : elle nourrit également la nouvelle mesure TV qui inclut les écrans digitaux. L’intérêt de l’indicateur de vidéos vues réside surtout au niveau éditorial, cela permet d’identifier les contenus forts au sein des différentes offres.
 
@@ -922,7 +901,6 @@ Mode de calcul : Taux de couverture mensuelle 4 écrans. Ce nouvel indicateur la
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 29 -->
 
 Précisions méthodologiques
 
@@ -959,7 +937,6 @@ La maîtrise de la masse salariale est un enjeu central de l’équilibre écono
 La masse salariale représente plus d’un tiers des dépenses de France Télévisions. S’agissant de l’un des principaux postes de charge de la société après les programmes, son pilotage appelle un suivi particulier.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### Ressources propres
 
@@ -1020,7 +997,6 @@ Personnel Intermittents, cachetiers et pigistes : nombre de jours de prestation 
 Le nombre d’ETP en moyenne annuelle est calculé à partir du nombre d’ETP en moyenne mensuelle.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 31 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1065,7 +1041,6 @@ La prévision actualisée 2021 correspond à la reprévision présentée au Cons
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -1108,7 +1083,6 @@ La période 2018-2022 s’inscrit dans un cadre économique marqué par la rédu
 Dans ce contexte, France Télévisions a renforcé ses efforts d’économies engagés depuis 2012 dans l’ensemble des secteurs de l’entreprise, tout en poursuivant sa transformation et en préservant ses objectifs prioritaires, à la fois sur ses antennes linéaires et non linéaires : la qualité et la diversité des offres de contenus, le maintien de son action en faveur de la création et de l’innovation, le développement de l’offre de proximité et le rayonnement numérique.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 33 -->
 
 L’année 2020 a par ailleurs été marquée par la crise sanitaire, impactant significativement la trajectoire économique de l’entreprise avec une baisse du chiffre d’affaires publicitaire (-19 M€ par rapport à 2019), l’adaptation de l’offre de programmes, des activités et de l’organisation du travail ainsi que des surcoûts liés aux frais directs induits par les mesures liées à la crise sanitaire.
 
@@ -1141,7 +1115,6 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 Preuve de son engagement en la matière, France Télévisions a signé le 7 juillet dernier un nouvel accord en faveur de l’égalité professionnelle entre les femmes et les hommes applicable depuis le 1 er juillet 2021 pour une période de trois ans. Le Groupe s’engage notamment à proposer sur ses antennes (programmes et information) ainsi que dans son environnement professionnel une juste représentation des femmes et à prévenir les stéréotypes liés au genre.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1166,7 +1139,6 @@ Preuve de son engagement en la matière, France Télévisions a signé le 7 juil
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Télévisions Programme n° 841 35 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1189,7 +1161,6 @@ Preuve de son engagement en la matière, France Télévisions a signé le 7 juil
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p036-t226 pages=36 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1202,7 +1173,6 @@ Preuve de son engagement en la matière, France Télévisions a signé le 7 juil
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Télévisions Programme n° 841 37 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1230,7 +1200,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1246,7 +1215,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 39 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1282,7 +1250,6 @@ Totaux 2 406 803 300 0 0 0
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1318,7 +1285,6 @@ Le budget 2022 sera présenté au Conseil d’administration en décembre 2021.
 Les prévisions 2022 sont susceptibles d’évoluer compte-tenu des impacts de la crise sanitaire et des décisions prises depuis la signature du COM en mai 2021.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 41 -->
 
 <!-- tableau id=p041-t727 pages=41 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1341,7 +1307,6 @@ Les prévisions 2022 sont susceptibles d’évoluer compte-tenu des impacts de l
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 44 -->
-<!-- entete-page: 44 ARTE France Programme n° 842 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1382,7 +1347,6 @@ En 2022, la société entend poursuivre la stratégie établie par son COM à tr
 ### INDICATEUR 3.2 Index égalité femmes-hommes
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 45 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1427,7 +1391,6 @@ Sources des données : ARTE France et ARTE GEIE.
 En 2021 et 2022, la part des dépenses d’investissement dans les programmes sur les dépenses totales de la société (hors coût de diffusion et contribution à ARTE GEIE) devrait s’établir à 80%, soit un niveau identique à celui constaté au cours des exercices précédents. Le niveau prévisionnel des investissements dans les programmes s’établit à 147,9 M€ en 2022, en retrait de 2,14 M€ par rapport à 2021 dans le contexte de la diminution de la dotation publique allouée à la société. Ces investissements se concentreront prioritairement vers les œuvres françaises et européennes de création, permettant à ARTE France de respecter l’objectif fixé en la matière dans son COM 2020-2022, soit un minimum de 85 M€ d’engagements annuels.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 L’ambition européenne d’ARTE se traduira notamment par la diffusion de plus de 85 % d’œuvres européennes en 2021 et 2022 (prévision). Les objectifs d’ARTE France en matière de financement de la production originale d’œuvres cinématographiques, à travers sa filiale ARTE France Cinéma, sont également conformes à l’engagement pris dans son COM 2020-2022 (a minima 3,5% des ressources de l’entreprise, soit 9,16 M€ en 2022).
 
@@ -1472,7 +1435,6 @@ La programmation singulière et inédite d’ARTE enregistre des succès remarqu
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 47 -->
 
 Précisions méthodologiques
 
@@ -1526,7 +1488,6 @@ Sources des données : ARTE France.
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -1561,7 +1522,6 @@ Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018  et 
 Conformément aux objectifs fixés par son COM 2020-2022, ARTE France entend obtenir un résultat à l’index égalité femmes-hommes supérieur ou égal à 94% en 2021 et 95% en 2022.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 49 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1586,7 +1546,6 @@ Conformément aux objectifs fixés par son COM 2020-2022, ARTE France entend obt
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1609,7 +1568,6 @@ Conformément aux objectifs fixés par son COM 2020-2022, ARTE France entend obt
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 51 -->
 
 <!-- tableau id=p051-t226 pages=51 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1622,7 +1580,6 @@ Conformément aux objectifs fixés par son COM 2020-2022, ARTE France entend obt
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1638,7 +1595,6 @@ Conformément aux objectifs fixés par son COM 2020-2022, ARTE France entend obt
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 53 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1674,7 +1630,6 @@ Totaux 278 645 663 0 0 0
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1718,7 +1673,6 @@ L’exercice 2022 devra également tenir compte des conséquences budgétaires d
 - le fonctionnement, le renouvellement et la sécurisation des équipements permettant le travail à distance des personnels de la société.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 55 -->
 
 <!-- tableau id=p055-t548 pages=55 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1741,7 +1695,6 @@ L’exercice 2022 devra également tenir compte des conséquences budgétaires d
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Radio France Programme n° 843 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1774,7 +1727,6 @@ La société a par ailleurs bénéficié en 2021 d’une dotation de fonctionnem
 Pour 2022, il est prévu d’allouer à Radio France une dotation publique de 576,7 M€ HT (dont 10 M€ de subvention d’investissement).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Programme n° 843 Radio France 59 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1803,7 +1755,6 @@ Pour 2022, il est prévu d’allouer à Radio France une dotation publique de 57
 ### INDICATEUR 3.4 Index égalité femmes-hommes
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1836,7 +1787,6 @@ En 2022, Radio France poursuivra sa politique de soutien à la création musical
 Radio France souhaite s’affirmer comme un lieu unique de création et d’accès à la culture et faire ainsi de la Maison de la Radio un lieu ouvert à tous. Dans cette perspective, des objectifs ambitieux sont fixés en matière d’offres proposées par la Maison de la Radio, notamment en direction des publics jeunes et scolaires. En 2021, dans le respect des restrictions d’accueil du public instaurées en raison de la crise sanitaire, Radio France a mis en place une politique ambitieuse pour attirer de nouveau les publics à ses événements.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 61 -->
 
 ### INDICATEUR 1.1 – Proposer une offre radiophonique et culturelle de service public
 
@@ -1889,7 +1839,6 @@ La prévision 2022 :
 Si l’impact de la crise sanitaire sur les conditions d’organisation des évènements en public ne se prolonge pas, Radio France aura en effet pour objectif de retrouver progressivement un niveau de fréquentation identique au niveau d’avant crise. A contrario, cette prévision sera réévaluée en cas de mesures impactant les conditions d’organisation des événements en public.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF mission
 
@@ -1930,7 +1879,6 @@ L’indicateur de fréquentation des concerts produits à la Maison de la Radio,
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 63 -->
 
 Précisions méthodologiques
 
@@ -1968,7 +1916,6 @@ Radio France a réalisé au cours des dernières années un travail important de
 Les prévisions 2022 fixent un objectif de progression illustrant la stratégie ambitieuse de Radio France sur le numérique. L’objectif de la société est de maintenir la hausse de la consultation de ses contenus sur le numérique tout en maîtrisant mieux sa distribution sur les plateformes tierces par le biais de la construction d’une relation équilibrée avec les autres plateformes, notamment les GAFA.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 2.3 – Fréquentation des évènements produits à la Maison de la radio
 
@@ -2007,7 +1954,6 @@ Les charges de personnel constituent le principal poste de charges pour Radio Fr
 Radio France s’est également fixée pour objectif, dans le cadre de sa trajectoire financière, d’accroître le niveau de ses ressources propres. Pour 2022, les prévisions du plan d’affaires annexé au COM 2020-2022 de Radio France tablent sur un niveau de ressources propres de 76,3 M€ qui reste impacté par les conséquences économiques de la crise sanitaire.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 65 -->
 
 ### 3.3. Évolution du résultat d’exploitation.
 
@@ -2066,7 +2012,6 @@ La prévision actualisée 2021 correspond au budget 2021. La reprévision 2021 n
 La cible 2022 est tirée du plan d’affaires annexé au COM de Radio France couvrant la période 2020-2022. Elle sera affinée dans le cadre de la construction du budget 2022 qui interviendra à l’automne.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 3.2 – Ressources propres
 
@@ -2121,7 +2066,6 @@ La cible 2022 est tirée du plan d’affaires annexé au COM de Radio France cou
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 67 -->
 
 Précisions méthodologiques
 
@@ -2138,7 +2082,6 @@ L’index de l’égalité professionnelle a été instauré par la loi pour la 
 Depuis 2019, l’index d’égalité professionnelle femmes / hommes de Radio France se situe à un niveau élevé (93/100). Elle prévoit de s’y maintenir en 2022.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2163,7 +2106,6 @@ Depuis 2019, l’index d’égalité professionnelle femmes / hommes de Radio Fr
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 69 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2186,7 +2128,6 @@ Depuis 2019, l’index d’égalité professionnelle femmes / hommes de Radio Fr
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p070-t226 pages=70 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2199,7 +2140,6 @@ Depuis 2019, l’index d’égalité professionnelle femmes / hommes de Radio Fr
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 71 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2215,7 +2155,6 @@ Depuis 2019, l’index d’égalité professionnelle femmes / hommes de Radio Fr
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2242,7 +2181,6 @@ Depuis 2019, l’index d’égalité professionnelle femmes / hommes de Radio Fr
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 73 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2274,12 +2212,10 @@ Conformément au projet stratégique Radio France 2022 approuvé par le Conseil 
 - continuer l’exécution du programme de réhabilitation et finaliser la refonte du système d’information ressources humaines (SIRH).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Méthodologie : le compte de résultat n’intègre pas les charges d’exploitation et les produits d’exploitation liés à des partenariats réciproques, qui se compensent et sont donc neutres dans le compte de résultat.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 75 -->
 
 <!-- tableau id=p075-t150 pages=75 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2302,7 +2238,6 @@ Méthodologie : le compte de résultat n’intègre pas les charges d’exploit
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 78 -->
-<!-- entete-page: 78 France Médias Monde Programme n° 844 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2341,7 +2276,6 @@ Il s’articule également autour de cinq autres axes spécifiques à France Mé
 La société a fondé ses prévisions budgétaires 2022 sur une dotation publique de 254,2 M€ HT, en baisse de 0,4 M€ par rapport à 2021 dans le cadre de la contribution de FMM aux efforts de redressement des finances publiques.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE France Médias Monde Programme n° 844 79 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2370,7 +2304,6 @@ La société a fondé ses prévisions budgétaires 2022 sur une dotation publiqu
 ### INDICATEUR 3.4 Index égalité femmes-hommes
 
 <!-- p. 80 -->
-<!-- entete-page: 80 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2416,7 +2349,6 @@ En 2022, la société estime la part de ses dépenses de programmes au sein de s
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 81 -->
 
 Précisions méthodologiques
 
@@ -2469,7 +2401,6 @@ Pour apprécier l’atteinte de cet objectif, trois indicateurs de performance o
 - Indicateur 2.2 : audience linéaire réelle totale hebdomadaire. Cet indicateur est complété par un indicateur de suivi permettant une analyse plus précise de l’évolution des audiences linéaires dans les zones géographiques stratégiques des antennes (2.2.1) ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 - Indicateur 2.3 : audience des offres numériques (consommation des contenus délinéarisés tous environnements confondus). Cet indicateur est complété d’un indicateur de suivi concentré sur l’évolution des audiences numériques sur les environnements propres de la société (2.3.1).
 
@@ -2510,7 +2441,6 @@ En complément de l’indicateur de performance numérique ci-dessus, un indicat
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 83 -->
 
 Précisions méthodologiques
 
@@ -2565,7 +2495,6 @@ Sources des données :
 - pour le Proche et le Moyen-Orient Ipsos - études ad-hoc et / ou Newsconnect
 
 <!-- p. 84 -->
-<!-- entete-page: 84 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2608,7 +2537,6 @@ Les résultats d’audience pour l’Afrique francophone sont issus pour l’ess
 Tout comme pour le volume de contacts hebdomadaires (cf indicateur 2,1), les audiences linéaires prennent en compte pour RFI en 2020 pour la 1 ère fois la mesure d’une partie des radios partenaires de RFI sur une zone pilote, l’Amérique Latine (impact de 12 millions d’auditeurs hebdomadaires supplémentaires)
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 85 -->
 
 <!-- tableau id=p085-t141 pages=85 -->
 - **Titre** : Indicateur de suivi 2-2-1 : suivi des audiences linéaires par zone stratégique et par média
@@ -2644,7 +2572,6 @@ En Afrique francophone, l’audience hebdomadaire de France 24 s'est établie à
 Dans la zone Afrique de Nord – Moyen-Orient, l’audience hebdomadaire de France 24 s’est établie à 26,6 millions de téléspectateurs en 2020, niveau en hausse de 2,7 millions par rapport à 2019. Au Maghreb, France 24 a confirmé son statut de leader sur l’ensemble des indicateurs d’audience, se positionnant ainsi comme la chaîne d’information internationale la plus regardée dans chacun des trois pays de la zone, chaînes panarabes comprises. La hausse la plus importante a été enregistrée en Algérie (progression de 6,2 points de l’audience hebdomadaire et de 2,9 points de l’audience quotidienne).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 En Afrique non francophone, l’audience hebdomadaire de France 24 a fortement progressé en 2020 pour s’établir à 11,3 millions de téléspectateurs hebdomadaires. Cette hausse traduisait en particulier les performances de la chaîne en anglais en Afrique anglophone (Ghana et Kenya notamment).
 
@@ -2675,7 +2602,6 @@ En Asie, l’audience hebdomadaire de RFI s’est établie à 1 million d’audi
 FMM anticipe donc une légère progression d’audience de RFI dans le monde en 2021, tirée par la zone Afrique francophone et une stabilité sur l’ensemble des zones en 2022.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 87 -->
 
 AUDIENCES DE MCD
 
@@ -2721,7 +2647,6 @@ Tout comme pour la mesure de la consommation des contenus délinéarisés tous e
 Sources Des Données  : Digital Analytix de comScore jusqu’en Septembre 2017, puis AT Internet depuis Octobre 2017.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2756,7 +2681,6 @@ FMM a un objectif d’équilibre de ses résultats sur longue période afin de p
 Ce nouvel indicateur s’inscrit dans le cadre de la Loi n°2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel qui instaure une obligation de résultat à la charge des entreprises concernant l’égalité salariale, assortie d’une période de régularisation et d’une sanction en cas de manquement persistant.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 89 -->
 
 ### INDICATEUR 3.1 – Maîtrise des charges
 
@@ -2815,7 +2739,6 @@ Conformément aux objectifs fixés par le COM 2020-2022, l’entreprise anticipe
 Ces évolutions sont en grande partie compensées par la mise en œuvre du plan de départs volontaires de FMM dont l’effet en année pleine est attendu en 2022.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 S’agissant des effectifs, l’entreprise anticipe un niveau prévisionnel de 1750 ETP en 2021 et de 1745 ETP en 2022, après une diminution conjoncturelle en 2020 (1723 ETP) liée à la baisse d’activité induite par la crise sanitaire. Cette évolution, conforme à la trajectoire prévue dans le COM 2020-2022, s’inscrit dans le cadre de l’évolution de la masse salariale explicitée ci-dessus.
 
@@ -2860,7 +2783,6 @@ Précisions méthodologiques
 Source des données  : Résultat d’exploitation +reprise de subventions d’investissement +part actuarielle de la PIDR
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 91 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2889,7 +2811,6 @@ Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018  et 
 En 2020, l’entreprise a enregistré une note maximale de 100 à l’index égalité femmes-hommes et anticipe une stabilité de ce résultat en 2021 et 2022.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 France Médias Monde Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2914,7 +2835,6 @@ En 2020, l’entreprise a enregistré une note maximale de 100 à l’index éga
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Médias Monde Programme n° 844 93 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2937,7 +2857,6 @@ En 2020, l’entreprise a enregistré une note maximale de 100 à l’index éga
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 France Médias Monde Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p094-t226 pages=94 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2950,7 +2869,6 @@ En 2020, l’entreprise a enregistré une note maximale de 100 à l’index éga
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 95 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2966,7 +2884,6 @@ En 2020, l’entreprise a enregistré une note maximale de 100 à l’index éga
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2998,7 +2915,6 @@ En 2020, l’entreprise a enregistré une note maximale de 100 à l’index éga
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 97 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3036,7 +2952,6 @@ Pour l’année 2022, les prévisions budgétaires s’inscrivent également dan
 A ce titre, outre la poursuite des efforts d’économies engagés depuis 2018 notamment sur le coût des réseaux de distribution et de diffusion ainsi que les renégociations de contrats, l’année 2022 sera marquée par l’effet en année pleine du plan de départs volontaires mis en œuvre mi-2021 (cf ci-dessus) devant permettre à l’entreprise d’atteindre un objectif d’économies en année pleine de 3 M€ en 2022.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 In fine, 21 collaborateurs quitteront l’entreprise dans le cadre du plan de départs volontaires, soit 9 de moins que prévus, induisant une économie ramenée à 2 M€ au lieu de 3 M€ initialement prévus.
 
@@ -3051,7 +2966,6 @@ Les légères pertes prévisionnelles prévues dans le nouveau COM pour les exer
 Le compte de résultat analytique prévisionnel 2018 – 2022 ci-dessous détaille les différentes évolutions des produits et charges :
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 99 -->
 
 <!-- tableau id=p099-t722 pages=99 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3074,7 +2988,6 @@ Le compte de résultat analytique prévisionnel 2018 – 2022 ci-dessous détail
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3119,7 +3032,6 @@ Depuis 2015, l’INA conduit une double stratégie de large renouveau éditorial
 Cette stratégie, qui s’inscrit dans le cadre du plan de transformation de l’audiovisuel public annoncé en 2018 par le Gouvernement, a été mise au cœur du projet de transformation de l’INA pour le faire se muer aujourd’hui en un véritable média - un média patrimonial, nourri de la grande variété de ses missions, qui mêle collecte, conservation et traitement puis valorisation et exploitation des archives, décryptage du présent et création audiovisuelle, transmission des savoirs et action culturelle, recherche technologique, analyse des écosystèmes médiatiques et gestion de masse de la data.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Institut national de l'audiovisuel Programme n° 845 103 -->
 
 En application des dispositions de l’article 53 de la loi du 30 septembre 1986, un nouveau contrat d'objectifs et de moyens couvrant la période 2020-2022 a été signé le 7 mai 2021 (COM 5). De manière inédite, il comporte un volet commun à l’ensemble des entreprises audiovisuelles publiques, autour de cinq objectifs stratégiques qu’elles ont en partage, en sus d’un volet dédié aux objectifs fixés spécifiquement à l’Institut.
 
@@ -3146,7 +3058,6 @@ Pour 2022, il est prévu d’allouer une dotation publique de 87,9 M€ HT à l�
 ### INDICATEUR 3.3 Index égalité femmes-hommes
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3175,7 +3086,6 @@ L’objectif est d’achever le PSN en 2022, sur ce nouveau périmètre, compte 
 L’un des objectifs du COM 3 était de restituer au public, dans le respect des ayants droit, les images et les sons qui constituent la mémoire collective de ces soixante dernières années. Cet objectif, suivi dans le cadre du COM  4 pour la période 2015-2019, est maintenu dans le cadre du COM5 pour la période 2020-2022.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 105 -->
 
 L’INA s’est adapté aux nouveaux modes d’accès aux contenus audiovisuels en développant la mise à disposition de ses contenus sur différentes plateformes. Aujourd’hui, l’offre de l’INA se décline sur tous les écrans, sur les plateformes vidéo, sur les réseaux sociaux, sur de nombreux sites Internet partenaires et à travers des services proposés par les principaux fournisseurs d’accès.
 
@@ -3210,7 +3120,6 @@ Le nouveau périmètre du PSN avait été défini dans le cadre des négociation
 De nouvelles difficultés ont été mises en évidence, notamment pour la numérisation de fonds anciens sur films « Nitrate » et le reliquat des fonds « Radio » fragiles (sur bandes 6,25, nécessitant certaines précautions et des traitements, non industrialisables, en chaînes unitaires) et pourraient affecter la réalisation de l’objectif. Toutefois, celles-ci ne nécessitent pas pour l’instant de différer l’atteinte des cibles 2021 et 2022.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 1.2 – Nombre de vidéos vues en ligne par le grand public
 
@@ -3251,7 +3160,6 @@ Dans le prolongement de son activité de formation professionnelle, l’INA a d�
 Ina SUP accueille plus de trois cents étudiants par an, dont près de la moitié en alternance. Avec quinze formations du BTS au master, l'école propose un large éventail de formations à l’ensemble des métiers de la production et de la diffusion, adapté aux besoins du secteur des industries culturelles et créatives et aux évolutions numériques. Immergés dans la vie d’entreprise, à temps plein ou en alternance, les étudiants bénéficient des meilleures conditions d’apprentissage. Cette offre de formation initiale est aujourd’hui largement reconnue tant par les professionnels que par le monde académique.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 107 -->
 
 À l'été 2019, l'INA a remporté l'appel à projet du Pacte régional d'investissement dans les compétences en Île-de-France, pour la création de la « classe Alpha » dont la mise en œuvre est essentiellement financée par la Région Île-de-France. La « classe Alpha » s'adresse à tous les jeunes, entre 17 et 25 ans, qu’ils soient étudiants titulaires du Bac, sans diplôme, en réorientation d’un parcours universitaire, demandeur d’emploi sans qualification, mais ayant en commun une forte motivation pour découvrir les métiers de l’audiovisuel et approfondir les connaissances et compétences fondamentales à leur vie d’étudiant et de professionnel. La sélection repose sur un équilibre enrichissant entre des étudiants post bac ou en réorientation universitaire, et des candidats sélectionnés avec l’aide d’acteurs de l’insertion sociale et professionnelle. La formation proposée est fondée sur un accompagnement sur mesure vers l'emploi ou la poursuite d’études, sur 36 semaines et à travers 4 parcours.
 
@@ -3290,7 +3198,6 @@ Source des données  : INA.
 Le mode de calcul décrit ci-dessus permet de prendre en compte les comportements des jeunes diplômés vis-à-vis de l’entrée sur le marché du travail, et notamment la propension de plus en plus forte des diplômés du premier cycle à poursuivre leurs études. Le taux d’insertion professionnelle en 2020 atteint 81 %, et confirme la tendance déjà observée : les étudiants en BTS s’orientent de plus en plus vers une poursuite d’études comme le démontre une étude de la FICAM (Fédération des industries du cinéma, de l’audiovisuel et du multimédia). Les retours des entreprises elles-mêmes confirment que les formations dispensées par l’INA répondent aux besoins du secteur à la recherche de jeunes professionnels autonomes et dotés de compétences niveau « Bachelor ». Cette analyse conforte la stratégie d’évolution des diplômes portée par le projet INA Sup 2020 visant à consolider l’ensemble des 14 diplômes qu’elle délivre.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 En dépit du contexte économique, l’INA prévoit que le taux d’insertion professionnelle des diplômés de ses formations se maintienne à un niveau supérieur à 65 % en 2021, et dépasse les 70% en 2022, compte tenu de la qualité et de la notoriété de ses filières d’enseignement initial, et de son travail de développement d’offres innovantes ( e-learning) et de renouvellement de ses propositions de formation.
 
@@ -3338,7 +3245,6 @@ Comme l’ensemble des entreprises de l’audiovisuel public, l’INA est pleine
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 109 -->
 
 Précisions méthodologiques
 
@@ -3390,7 +3296,6 @@ Cette stratégie a permis à l’Institut de réaliser des économies pérennes,
 Elle sera poursuivie en 2022 conformément aux engagements pris dans le COM5.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 3.2 – Ressources propres
 
@@ -3434,7 +3339,6 @@ S’agissant de l’exercice 2022, le plan d’affaires 2020-2022 annexé au COM
 [^1]: [1] Le chiffre d’affaires issu de la formation présenté dans le tableau ne correspond pas à l’intégralité du chiffre d’affaires de la Direction déléguée à l’enseignement et la formation continue (DDEFC), qui génère par ailleurs des recettes liées aux missions d’expertise et de conseil qu’elle conduit.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 111 -->
 
 ### INDICATEUR 3.3 – Index égalité femmes-hommes
 
@@ -3459,7 +3363,6 @@ L’index de l’égalité professionnelle a été instauré par la loi pour la 
 Depuis son instauration en 2018, l’index d’égalité professionnelle femmes / hommes de l’INA se maintient à un niveau élevé (98/100). Il prévoit de faire progresser ce niveau en 2021 puis en 2022.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3484,7 +3387,6 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Institut national de l'audiovisuel Programme n° 845 113 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3507,7 +3409,6 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p114-t226 pages=114 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3520,7 +3421,6 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 115 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3536,7 +3436,6 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3567,7 +3466,6 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 117 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3609,7 +3507,6 @@ En 2022, l’INA prévoit de :
 A date, le calendrier est respecté et le marché devrait être notifié au mois de septembre 2021.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les prévisions budgétaires retenues par l'Institut pour 2021 et 2022 sont susceptibles d’évoluer : en l’État actuel, il est délicat d’anticiper l’ensemble des impacts financiers de la crise covid-19 sur les comptes de l’INA, fortement liés à une reprise de l’économie du secteur audiovisuel dans les mois à venir en fonction de l’évolution de la situation sanitaire. Une première estimation de ces impacts sur l’exercice 2020 avait conduit l’INA à revoir ses prévisions budgétaires au cours de l’été 2020 à travers la réalisation d’un budget rectificatif construit à partir des éléments immédiatement disponibles. Pour 2021, l’INA a lancé une nouvelle évaluation des impacts de la crise sanitaire et de la reprise économique du secteur audiovisuel afin d’en estimer les conséquences sur son budget prévisionnel.
 
@@ -3634,7 +3531,6 @@ Les prévisions budgétaires retenues par l'Institut pour 2021 et 2022 sont susc
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 120 -->
-<!-- entete-page: 120 TV5 Monde Programme n° 847 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3671,7 +3567,6 @@ La société a fondé ses prévisions budgétaires 2022 sur une dotation publiqu
 ### INDICATEUR 3.3 Index égalité femmes-hommes
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 121 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3712,7 +3607,6 @@ En 2022, TV5 Monde anticipe une progression de la part de ses dépenses de progr
 En 2022, la chaine  prévoit d’effectuer des redéploiements budgétaires au bénéfice du budget des programmes, tant destinés aux antennes linéaires qu’à l’offre TV5MONDEplus.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -3754,7 +3648,6 @@ Cet indicateur mesure le nombre de vidéos de TV5 Monde vues sur les sites de TV
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 123 -->
 
 Précisions méthodologiques
 
@@ -3795,7 +3688,6 @@ En 2020, le nombre de téléspectateurs hebdomadaires de TV5 Monde s’est étab
 En Afrique francophone, les résultats d’audience agrégés de la déclinaison locale de TV5 Monde et de la chaîne thématique jeunesse TiVi5 se sont élevés à 46,7 millions de téléspectateurs hebdomadaires en 2020, en hausse de 0,5 million par rapport à 2019. La société anticipe une poursuite de cette hausse en 2021 et 2022.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 En Europe, l’audience hebdomadaire de TV5 Monde s’est établie à 5,9 millions de téléspectateurs hebdomadaires en 2020, en progression de 1 million par rapport à 2019. Cette croissance était liée aux résultats enregistrés sur le marché français dans le contexte du confinement de la population. La société anticipe une diminution de ces résultats en 2021 et leur stabilisation en 2022.
 
@@ -3833,7 +3725,6 @@ Source des données  : Digital Analytix de ComScore jusqu’au 30 juin 2018, AT
 En 2020, dans le contexte de la crise sanitaire, TV5 Monde a enregistré des résultats d’audience numérique historiques, tant sur le plan de la fréquentation de ses environnements propres (+58% par rapport à 2019) qu’en termes de consommation de ses contenus vidéos tous environnements numériques confondus (+60%). Au premier semestre 2021, cette tendance connaît un ralentissement (+13% des fréquentations des environnements propres par rapport à 2020), voire un recul (-17% des consommations de contenus vidéos tous environnements numériques confondus). Ces résultats s’établissent toutefois à un niveau supérieur à celui des audiences enregistrées avant 2020. Pour 2022, la société anticipe un retour à la hausse.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 125 -->
 
 ### OBJECTIF
 
@@ -3882,7 +3773,6 @@ Ces ressources propres n’intègrent pas le financement complémentaire provena
 Source des données  : TV5 Monde.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 <!-- tableau id=p126-t141 pages=126 -->
 - **Titre** : Indicateur de suivi 3-1-1 : Part des “ ressources propres élargies ”
@@ -3934,7 +3824,6 @@ Source des données : TV5 Monde
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 127 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3967,7 +3856,6 @@ Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018  et 
 TV5 Monde entend se maintenir à un niveau supérieur à 95 points sur 100 de manière durable.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 TV5 Monde Programme n° 847 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3992,7 +3880,6 @@ TV5 Monde entend se maintenir à un niveau supérieur à 95 points sur 100 de ma
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 847 TV5 Monde 129 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4015,7 +3902,6 @@ TV5 Monde entend se maintenir à un niveau supérieur à 95 points sur 100 de ma
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 TV5 Monde Programme n° 847 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p130-t226 pages=130 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4028,7 +3914,6 @@ TV5 Monde entend se maintenir à un niveau supérieur à 95 points sur 100 de ma
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 131 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4044,7 +3929,6 @@ TV5 Monde entend se maintenir à un niveau supérieur à 95 points sur 100 de ma
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4075,7 +3959,6 @@ TV5 Monde entend se maintenir à un niveau supérieur à 95 points sur 100 de ma
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 133 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4107,7 +3990,6 @@ Les prévisions budgétaires pour l’exercice 2022 seront présentées par la s
 Une synthèse des reprévisions à date pour 2021 et de l’avant-projet de budget pour 2022 est présentée ci-dessous.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p134-t396 pages=134 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

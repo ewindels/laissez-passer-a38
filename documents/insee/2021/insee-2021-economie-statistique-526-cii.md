@@ -52,7 +52,6 @@ Le CII étant un dispositif récent, il n’existe pas, à notre connaissance, d
 D’autres dispositifs français d’aide à la RDI ont été évalués. Tout d’abord, le dispositif « jeunes docteurs » inclus dans le CIR a fait l’objet de deux évaluations spécifiques (Margolis & Miotti, 2015 ; Giret et al., 2018). Ces deux études trouvent un effet positif du dispositif sur l’emploi des jeunes docteurs, mais sans impact et à la mise sur le marché de nouveaux produits, nous analysons les différences d’évolution du nombre de nouveaux produits entre entreprises bénéficiaires et entreprises comparables non bénéficiaires. À notre connaissance, l’étude empirique de l’effet d’un dispositif de soutien public à la R&D et l’innovation sur la mise sur le marché de produits nouveaux est une première au sein de la littérature. Au‑delà de l’innovation méthodologique reposant sur l’utilisation de données de produits, l’étude de cette question est particulièrement importante pour l’évaluation du CII, qui vise justement à inciter les bénéficiaires à la création de produits nouveaux. Enfin, le positionnement de ce dispositif dans le pano­ rama très dense des aides françaises à la RDI est une question essentielle pour l’orientation des politiques publiques. C’est pourquoi nous nous intéressons aux interactions avec le CIR, afin notamment de mesurer s’il y a eu un éventuel effet de substitution entre les deux dispositifs.
 
 <!-- p. 3 -->
-<!-- entete-page: Évaluation du crédit d’impôt innovation -->
 
 du début des travaux. En particulier, les innova­ tions de service, de procédé, d’organisation ou de mode de commercialisation sont exclues du dispositif. Ainsi, le CII a pour objectif d’aider à améliorer les performances d’un produit à des fins de mise sur le marché, alors que le CIR a pour objectif de lever un verrou technologique en faisant progresser l’état des connaissances scientifiques et techniques disponibles aux débuts des travaux. Le CII complète donc le CIR en favorisant la valorisation économique d’une technologie, là où le CIR favorisait son développement expérimental. Par conséquent, le CII apparaît plus en aval du processus d’inno­ vation, alors que le CIR joue plus en amont. Par construction, ces deux crédits d’impôts sont donc, a priori, complémentaires. Toutefois, si des externalités positives semblent induites par le CIR, via le conditionnement de l’éligi­ bilité des dépenses à l’objectif de progrès des connaissances scientifiques et techniques autour d’une technologie, l’existence de ces externalités semble plus difficile à envisager dans le cas du CII, qui vise la conception d’un prototype ou une installation pilote d’un produit nouveau au sein d’une entreprise. Au total, le CII constitue un dispositif original de soutien à la R&D et à l’innovation, en raison de son objectif principal de développement de produits, de la nature des dépenses éligibles qui interviennent relativement tard au cours du processus de R&D et du faible nombre d’externalités positives générées autour des bénéficiaires.
 
@@ -111,7 +110,6 @@ Nous disposons de la liste des entreprises ayant bénéficié du CIR ou du CII e
 <!-- /tableau -->
 
 <!-- p. 5 -->
-<!-- entete-page: Évaluation du crédit d’impôt innovation -->
 
 n’est pas négligeable : pour les PME ayant moins de cinq emplois, qui représentent 27 % des béné­ ficiaires en 2014, le montant de CII représente 8 % de leur chiffre d’affaires en moyenne.
 
@@ -191,7 +189,6 @@ Y T X i i i 0 ⊥ |
 ### Afin d’étudier l’effet du dispositif, nous avons besoin de suivre l’évolution d’un certain nombre de variables, tant parmi les bénéficiaires (traitées)
 
 <!-- p. 7 -->
-<!-- entete-page: Évaluation du crédit d’impôt innovation -->
 
 que les non bénéficiaires (non traitées). Dès lors, l’échantillon total se limite aux entreprises pour lesquelles les données sont disponibles chaque année sur la période 2009‑2016. Le choix de 2009 comme première année de notre panel résulte d’un arbitrage entre un nombre d’années avant la mise en place du CII (i) suffisant pour tester l’hypothèse de tendance commune entre le groupe traité et le groupe de contrôle et (ii) assez restreint pour conserver un nombre suffisamment important de bénéficiaires. Nous obtenons donc finalement un panel cylindré sur la période 2009‑2016, avec une année en moins pour les données d’emploi (2009‑2015). Cette restriction n’est pas sans conséquence sur l’échantillon des PME bénéficiaires effective­ ment étudié dans la suite de cet article. En effet, d’après les données fiscales, 6 574 PME sont bénéficiaires du CII au moins une fois en 2013 ou 2014. Parmi ces 6 574 PME, on en retrouve 5 594 dans les bases de données DADS et Fare pour l’année 2012. En appliquant la condition de disponibilité des données sur 2009‑2016, on se limite à 2 908 PME bénéficiaires. Ces deux derniers sous‑échantillons d’entreprises traitées
 
@@ -333,7 +330,6 @@ Les variables en niveau strictement positives (emploi, chiffre d’affaires) son
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: Évaluation du crédit d’impôt innovation -->
 
 sont considérées directement dans l’apparie­ ment. L’emploi technique est défini comme la somme des effectifs des catégories socio‑­ professionnelles ‘ingénieurs et cadres techniques d’entreprises’ (38) et ‘techniciens’ (47). Le taux d’endettement est défini comme le ratio entre l’endettement total et les capitaux propres de l’entreprise, tandis que le taux d’investissement est défini comme le rapport entre les investisse­ ments corporels bruts hors apports et la valeur ajoutée. On ne conserve dans l’échantillon de 2 908 PME bénéficiaires décrit précédemment que les entreprises ayant un taux d’investis­ sement et un taux d’endettement positifs ou nuls. On supprime également les observations pour lesquelles le taux d’endettement n’est pas défini (capitaux propres nuls). L’excédent brut d’exploitation pouvant prendre des valeurs positives ou négatives, on construit pour cette variable des déciles annuels. Enfin, les autres variables (année de création, appartenance à un groupe, secteur d’activité, nombre de brevets, part de l’emploi technique, bénéficiaire du CIR entre 2009 et 2012, exposition au CICE) sont utilisées sans retraitement.
 
@@ -380,7 +376,6 @@ Comme nous l’avons précédemment évoqué, les estimations ne portent que sur
 5.  Nous avons également vérifié la similarité des distributions des deux groupes après appariement à l’aide de tests de Kolmogorov‑Smirnov. Pour l’ensemble des variables présentées dans la figure II, la similarité de dis­ tributions entre les deux groupes ne peut jamais être rejetée, sauf pour le taux d’endettement. 6.  Notre critère pour ce point est que l’entreprise n’apparaisse plus dans le fichier Fare à partir d’une année donnée, postérieure à 2012.
 
 <!-- p. 11 -->
-<!-- entete-page: Évaluation du crédit d’impôt innovation -->
 
 #### Figure III – Estimation des effets
 
@@ -513,7 +508,6 @@ Nous utilisons ensuite une méthode alternative à l’appariement aux plus proc
 L’évaluation préalable à la mise en place du CII insiste sur l’importance de « renforcer la compé­ titivité des PME innovantes [...] par une mesure ciblée leur permettant de bénéficier du CIR au titre des dépenses de réalisation de prototype de conception de nouveaux produits ou installations pilotes de même nature »7. Dès lors, au‑delà du développement économique global des entre­ prises bénéficiaires, une finalité attendue du CII est le développement de nouveaux produits par les entreprises bénéficiaires.
 
 <!-- p. 13 -->
-<!-- entete-page: Évaluation du crédit d’impôt innovation -->
 
 au sein du secteur de l’industrie est de 45, contre 27 pour les bénéficiaires de l’ensemble des secteurs. Les entreprises bénéficiaires du CII fabriquent en moyenne deux produits en 2012, quel que soit le niveau de nomenclature considéré.
 
@@ -645,7 +639,6 @@ Cette première statistique descriptive ne peut garantir que les différences ob
 Contrairement au CIR, le CII s’adresse aux seules PME. Néanmoins, si les déclarations de CIR et de CII s’effectuent simultanément, les PME recourant au CIR n’ont pas forcément recours au CII, et inversement : en 2014, 43 % des bénéficiaires du CII ne bénéficient pas du CIR, comme nous l’avons vu plus haut. Le
 
 <!-- p. 15 -->
-<!-- entete-page: Évaluation du crédit d’impôt innovation -->
 
 #### Tableau 8 – Estimation de l’effet moyen sur les traitées – Dépenses de recherche
 
@@ -711,7 +704,6 @@ Finalement, les évolutions plus importantes observées pour les firmes bénéfi
 Angrist, J. D., Imbens, G. W. & Rubin, D. B. (1996). Identification of causal effects using instrumental variables. Journal of the American Statistical Association, 91(434), 444–455. http://dx.doi.org/10.1080/01621459.1996.10476902. Balcone, T. & Schweitzer, C. (2019). La recherche et développement des entreprises françaises au sein de l’Union européenne : spécificités sectorielles et financement public. In: Insee Références, La France dans l’Union européenne, pp. 67–78. https://www.insee.fr/fr/statistiques/3902349?sommaire=3902446. Bellégo, C. & Dortet‑Bernadet, V. (2014). L’impact de la participation aux pôles de compétitivité sur les PME et les ETI. Économie et Statistique, 471, 65–83. http://dx.doi.org/10.3406/estat.2014.10482. Bozio, A., Cottet, S. & Py, L. (2019). Évaluation d’impact de la réforme 2008 du crédit d’impôt recherche. Institut des politiques publiques. Rapport pour la Cnepi. https://www.ipp.eu/wp‑content/uploads/2019/03/evaluation‑impact‑reforme‑credit‑impot‑recherche‑ipp‑­ mars‑2019.pdf. Bunel, S., Lenoir, C. & Quantin, S. (2020). Évaluation du dispositif Jeune entreprise innovante (JEI). Rapport à la Commission européenne. https://www.entreprises.gouv.fr/files/files/en-pratique/etudes-et-statistiques/etudes/evaluation-dispositif-jei-rapport-final-octobre-2020.pdf Charpin, J.-M., Dortet-Bernadet, V. & Hadjibeyli, B. (2020). Rapport final du plan d'évaluation des aides à la recherche, au développement et à l'innovation. https://www.entreprises.gouv.fr/files/files/etudes-et-statistiques/2020-10-27-rapport-chapo-complet.pdf Clément, É. & Petricã, N. (2017). L’information‑communication et l’industrie sont les secteurs les plus inno­ vants entre 2012 et 2014. Insee Première N° 1635. https://www.insee.fr/fr/statistiques/2585347. Cnepi ‑ Commission nationale d’évaluation des politiques d’innovation (2019). L’impact du crédit d’impôt recherche. France Stratégie. https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/fs‑cnepi‑avis‑impact‑cir‑06032019‑­ final‑web.pdf. Dortet‑Bernadet, V. & Sicsic, M. (2015). Effet des aides publiques sur l’emploi en R&D dans les petites entre­ prises. Insee, Document de travail G 2015/11. http://www.epsilon.insee.fr/jspui/bitstream/1/32385/1/g2015‑11.pdf. Duc, C. & Ralle, P. (2019). Une certaine convergence de l’innovation dans les entreprises en Europe. In: Insee Références, Les entreprises en France, pp. 85–100. https://www.insee.fr/fr/statistiques/4255795.
 
 <!-- p. 17 -->
-<!-- entete-page: Évaluation du crédit d’impôt innovation -->
 
 Giret, J.‑F., Bernela, B., Bonnard, C., Calmand, J. & Bonnal, L. (2018). Une évaluation des effets du dispo­ sitif Jeunes docteurs sur l’accès aux emplois de R&D. Rapport pour la Cnepi. https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/rapport_giret_et_al_djd_cir_version_ octobre_2018.pdf. Givord, P. (2014). Méthodes économétriques pour l’évaluation de politiques publiques. Économie & prévision, 204-205, 1–28. http://dx.doi.org/10.3406/ecop.2014.8141. Hallépée, S. & Houlou‑Garcia, A. (2012). Évaluation du dispositif JEI. DGCIS. https://www.entreprises.gouv.fr/files/files/directions_services/politique‑et‑enjeux/innovation/evalua­ tion‑du‑dispositif‑JEI.pdf. Ben Hassine, H. & Mathieu, C. (2017). Évaluation de la politique des pôles de compétitivité : la fin d’une malédiction. Insee, Document de travail N° 2017‑3. https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/dt‑poles_de_competitivite‑ok.pdf. Insee (2016). Les entreprises en France. Insee Références. https://www.insee.fr/fr/statistiques/2497179. Lelarge, C. (2008). L’impact du dispositif JEI. Les 4 pages du Sessi. https://www.epsilon.insee.fr/jspui/bitstream/1/56373/1/4p245.pdf. Lelarge, C. (2009). Les déterminants du comportement d’innovation des entreprises: facteurs internes et externes. Dissertation de thèse, Université de Paris. https://bdr.u‑paris10.fr/theses/internet/2009PA100021.pdf. Lopez, J. & Mairesse, J. (2018). Impact du CIR sur les principaux indicateurs d’innovation des enquêtes CIS et la productivité des entreprises. Rapport pour la Cnepi. https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/lopez_et_mairesse_rapport_ final_14122018.pdf. Margolis, D. & Miotti, L. (2015). Évaluation de l’impact du dispositif ‘jeunes docteurs’ du crédit d’impôt recherche. Rapport au MENESR. https://cache.media.enseignementsup‑recherche.gouv.fr/file/CIR/73/5/jeune_docteur_et_CIR_520735.pdf. Mulkay, B. & Mairesse, J. (2018). Nouveaux résultats sur l’impact du crédit d’impôt recherche. Étude pour le MESRI. https://cache.media.enseignementsup‑recherche.gouv.fr/file/Rapports/82/8/RAPPORT_NOUVEAUX_ RESULTATS_IMPACTS_DU_CIR_1089828.pdf. Quantin, S. (2018). Estimation avec le score de propension sous R. Insee, Document de travail N° 2018/01. http://www.epsilon.insee.fr/jspui/bitstream/1/76714/1/m1801.pdf. Rosenbaum, P. R. & Rubin, D. B. (1983). The central role of the propensity score in observational studies for causal effects. Biometrika, 70(1), 41–55. http://dx.doi.org/10.1093/biomet/70.1.41. Rosenbaum, P. R. & Rubin, D. B. (1985). Constructing a control group using multivariate matched sampling methods that incorporate the propensity score. The American Statistician, 39(1), 33–38. http://dx.doi.org/10.2307/2683903. Rubin, D. B. (2001). Using propensity scores to help design observational studies: application to the tobacco litigation. Health Services and Outcomes Research Methodology, 2(3), 169–188. http://dx.doi.org/10.1017/CBO9780511810725.030.
 
@@ -836,7 +828,6 @@ Non bénéficiaire Bénéficiaire
 Source et champ : DGFiP‑Mesri, base GECIR ; Insee, DADS, FARE ; Mesri, Atlas des Brevets. PME bénéficiaires du CII et PME non bénéficiaires comparables.
 
 <!-- p. 19 -->
-<!-- entete-page: Évaluation du crédit d’impôt innovation -->
 
 #### Figure A‑III – Nature des dépenses déclarées au titre du CII
 
@@ -905,7 +896,6 @@ Après appariement Avant appariement
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: Évaluation du crédit d’impôt innovation -->
 
 <!-- tableau id=p021-t085 pages=21 -->
 - **Titre** : Tableau A‑3 – Deux plus proches voisins
@@ -974,7 +964,6 @@ Après appariement Avant appariement
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: Évaluation du crédit d’impôt innovation -->
 
 <!-- tableau id=p023-t085 pages=23 -->
 - **Titre** : Tableau A‑7 – Période 2011‑2015

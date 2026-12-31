@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2008
 
@@ -88,7 +87,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Développement et régulation économiques 7 -->
 
 ### RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -126,7 +124,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement et régulation économiques Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -195,10 +192,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Développement et régulation économiques 9 -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement et régulation économiques Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -266,14 +261,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Développement et régulation économiques 11 -->
 
 <!-- p. 12 -->
 
 # PROGRAMME 134
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services Programme n° 134 13 -->
 
 ### PROGRAMME 134
 
@@ -292,7 +285,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement des entreprises et des services Programme n° 134 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -315,7 +307,6 @@ L’année 2008 a confirmé la vocation du programme « développement des entre
 - la création des nouvelles directions régionales de l'économie, de la concurrence, de la consommation, du travail et de l'emploi (DIRECCTE) ayant notamment vocation à rassembler les services de l'Etat, issus de deux ministères, intervenant notamment dans les domaines du développement des entreprises, de l'emploi et des mutations industrielles, y compris les activités de développement économique et de contrôles métrologiques des DRIRE. Progressivement, le périmètre du programme 134 se concentre sur ses principales finalités qui sont de créer un environnement favorable au développement des entreprises et des services et à l'amélioration de leur compétitivité, de contribuer à une croissance équilibrée et de favoriser, in fine, la création d'emplois. Le dispositif de soutien à l’internationalisation des entreprises a été profondément modifié en 2008. La LME a acté le transfert progressif à UBIFRANCE, l’agence de développement international des entreprises, des moyens de l’Etat et de la responsabilité du soutien de l’appareil exportateur afin d’accompagner les entreprises dans leur démarche à l’international. Au 1er janvier 2009, l’agence dispose d’un réseau autonome dans 8 pays qui s’étendra jusqu’en 2010 pour atteindre une couverture de 44 pays avec 64 missions économiques. Une convention triennale d’objectifs et de moyens avec UBIFRANCE préparée à la fin de l’année 2008 reprendra les objectifs de la politique gouvernementale en faveur des entreprises, notamment des PME dont seulement 5% exportent. Les résultats des missions économiques et d’UBIFRANCE en 2008 marquent une progression, anticipant ainsi le changement institutionnel du dispositif. Les missions économiques et UBIFRANCE ont ainsi servi 16 680 entreprises, soit une hausse de 12,9 % par rapport à 2007. Le pourcentage de clients qui se sont déclarés satisfaits ou très satisfaits des prestations du réseau s’élève à 97,2%. Le dispositif des Volontaires Internationaux en Entreprise (VIE) est un atout important pour les 1 421 entreprises, souvent des PME, qui bénéficient de leur expertise dans un cadre contractuel adapté. En décembre 2008, 6 325 VIE étaient en poste contre 2 697 en 2004, soit une progression de 130% en quatre ans et 16,4% par rapport à 2007. Un contrat d’objectifs et de moyens signé le 15 octobre 2008 pour la période 2009-2011 permettra à l’AFII de développer son action de prospection, d’accompagnement et de valorisation de l’image économique de la France à l’étranger. Les écoles du programme ont continué en 2008 à développer leurs relations avec les entreprises et leur recherche partenariale. Les écoles des mines ont notamment pris en compte les conclusions du rapport OSEM 2 fixant les « Orientations Stratégiques des Ecoles des Mines » dans les domaines de la présence à l’international, de l’excellence de la recherche, des relations entre les écoles et les entreprises, d’ouverture sociale et de partenariat, et le Groupe des écoles des mines (GEM) a été créé officiellement sous la forme d’une association. En cohérence avec ces orientations, les actions menées par l'Institut Carnot « Méthodes innovantes pour l'entreprise et la société » (M.I.N.E.S), pour son premier exercice, ont visé à fédérer l’activité de la quasi-totalité des laboratoires de recherche des écoles et à améliorer la lisibilité de son offre et son positionnement stratégique. En 2008, son budget global de recherche a dépassé 70 millions d'euros dont environ 48 millions d'euros de contrats de recherche, 16 millions d'euros provenant de contrats directs avec les industriels. Ses activités de ressourcement se sont accrues et ses actions de recherche transverses et collectives se sont renforcées, à l’instar du travail inter départements, inter centres et inter écoles, mené depuis deux ans, dans le domaine des nanomatériaux et des nanostructures (NanoMines), qui débouche aujourd’hui sur un nouveau domaine : les nano composites. L’année 2008 a également été marquée par l’inauguration de la première tranche du Centre de Microélectronique de Provence Georges Charpak à Gardanne, rattaché à l’école des mines de Saint-Etienne. De son côté, l’Institut TELECOM (ex-GET) est également engagé dans une ambitieuse stratégie pour la période 2008-2012, qui doit lui permettre d’être reconnu au niveau international pour l’excellence de ses formations de niveau master et doctorat, comme un moteur de la recherche académique dans le domaine des communications, ainsi que comme une référence pour l’innovation et le soutien à la création d’entreprise. Dans le cadre de la mise en œuvre de cette stratégie de nombreuses actions ont été engagées en 2008 parmi lesquelles on peut citer la modification des marques de l’Institut et de ses écoles pour une meilleure visibilité, le lancement de la Fondation Telecom, qui démultiplie ce qu’était la Fondation Louis Leprince Ringuet, la mise en place des premiers ICF, instituts de communication du futur, qui ont vocation à apporter une meilleure coopération entre les chercheurs, une politique volontariste de l’institut envers les PME, et l’engagement dans le plan Campus. Forts de la qualité de leur recherche et du réseau de leurs partenaires industriels, les Ecoles des Mines et l’Institut Télécom ont également participé activement à l’animation et aux projets de recherche et développement des pôles de compétitivité. Dans le domaine des technologies de l’information et des communications, devenues aujourd’hui un des éléments essentiels de la compétitivité et de la croissance de l’économie française, les actions du programme concernant la politique publique de développement de la société de l’information se sont intensifiées. La diffusion des usages des TIC dans les PME, à travers le programme TIC & PME 2010 piloté par le ministère, incite les entreprises d’une même filière à mutualiser leurs efforts pour développer, dans le cadre de standards internationaux, les outils spécifiques dont elles ont besoin. L’opération a concerné des projets portés par 22 filières de l’économie française dans les biens de consommation, les biens d’équipement, la santé, le BTP, les bio-ressources et les services.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement des entreprises et des services Programme n° 134 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 De même un appel à projet vise à développer les usages innovants des RFID (radio frequency identification) dans les processus industriels, dont la logistique. Les étiquettes radiofréquence jouent en effet un rôle croissant dans la productivité et la compétitivité d’entreprises de nombreux secteurs, et le marché de la RFID présente un potentiel très important. A la suite d’un appel à candidature mené en 2008, l’offre portée par le pôle de compétitivité SCS et le pôle Traçabilité de Valence a été retenue. Le Centre national de référence de la RFID (CNRFID), qui accompagne le développement de cette technologie et de ses applications, dispose maintenant d’une structure opérationnelle. Il compte plus de 80 adhérents, dont de grands groupes et de nombreuses PME, son cœur de cible. La politique industrielle menée par le gouvernement en 2008 s’est notamment traduite par la mise en œuvre des actions qui avaient été annoncées par le PAP du programme, complétées par les décisions issues de la RGPP. Afin d’encourager le développement des méthodes d’excellence opérationnelle, encore trop peu connues et trop peu utilisées dans l’industrie française, le gouvernement a annoncé en décembre 2008 un plan de déploiement de l’excellence opérationnelle dans l’industrie française, baptisé « Qualité & Performance 2010 ». Il se traduira par la généralisation en 2009 d’actions collectives en région portant sur l’amélioration de la performance des entreprises, au bénéfice des PME. Pour faciliter l’accès des PME à la normalisation, qui revêt une importance primordiale dans le cadre de la mondialisation des échanges, le ministère a mis en place un dispositif spécifique de prise en charge de la moitié des frais des experts mandatés par des groupements de PME dans les instances de normalisation. Quinze conventions ont ainsi été signées en 2008 pour un montant global de 2,5 M€. Par ailleurs, outre son implication dans la mise en œuvre des pôles de compétitivité, l’action du réseau des DRIRE s’est poursuivie par le lancement ou l’accompagnement  d’actions concernant plusieurs entreprises (« actions collectives »), dont l’objectif est de fédérer les PME autour de thèmes à forts enjeux tels que l’innovation, l’accès aux TIC, le développement de la compétitivité avec le Lean management, l’intelligence économique, l’anticipation des mutations industrielles, le capital humain, la GRH… En 2008 plus de 500 actions collectives ont ainsi été menées localement. Concernant plus spécifiquement le soutien aux PME, qui représentent 90 % des entreprises de moins de 250 personnes et environ 2/3 des emplois français, la politique mise en œuvre a répondu aux quatre grandes orientations suivantes :
 
@@ -328,7 +319,6 @@ De même un appel à projet vise à développer les usages innovants des RFID (r
 - Prendre en compte les enjeux liés à la fin d’activité et au renouvellement du tissu entrepreneurial français via notamment la transmission des PME. Enfin une des dispositions de la LME vise à renforcer l’action du Fonds d’intervention pour les services, l’artisanat et le commerce (FISAC), en orientant de manière prioritaire ses interventions pour accompagner la mise en œuvre de la réforme de l’urbanisme commercial. Ainsi les opérations en milieu rural, et dans les quartiers prioritaires de la politique de la ville feront l’objet de mesures de soutien approfondi. Les actions mises en œuvre, mobilisant les aides de l’État en faveur des PME, notamment celles du FISAC, vers une politique de l’environnement de l’entreprise s’inscrivent ainsi pleinement dans une logique de développement durable et équilibré des activités économiques : aménagement du territoire, préservation de l’environnement, démarches qualité, développement de l’emploi…
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 134 Développement des entreprises et des services 17 -->
 
 Par ailleurs au-delà des éléments retracés dans ce bilan stratégique, un fait saillant mérite d’être mentionné. L’exécution budgétaire de l’année 2008 est marquée par un niveau élevé de consommation de crédits, à hauteur de 1 125 M€ en AE et de 1 102 M€ en CP. En dehors des mesures de régulation qui ont impacté les dotations du programme, deux raisons principales justifient ce niveau de consommation, le transfert de crédits en provenance du MEDDAT au titre des missions exercées par les DRIRE (186 M€), et le rattachement du fonds de concours au titre de l’institution d’une aide exceptionnelle en faveur des ménages non imposables à l’impôt sur le revenu qui utilisent le fioul comme mode de chauffage dans leur habitation principale (125 M€). RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -360,7 +350,6 @@ Par ailleurs au-delà des éléments retracés dans ce bilan stratégique, un fa
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement des entreprises et des services Programme n° 134 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -399,7 +388,6 @@ Par ailleurs au-delà des éléments retracés dans ce bilan stratégique, un fa
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services CRÉDITS DU PROGRAMME Programme n° 134 19 -->
 
 <!-- tableau id=p019-t254 pages=19 lignes="Prévision LFI 2008|Consommation 2008" -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -434,7 +422,6 @@ Par ailleurs au-delà des éléments retracés dans ce bilan stratégique, un fa
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement des entreprises et des services Programme n° 134 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -469,7 +456,6 @@ Par ailleurs au-delà des éléments retracés dans ce bilan stratégique, un fa
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services CRÉDITS DU PROGRAMME Programme n° 134 21 -->
 
 <!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -502,7 +488,6 @@ Par ailleurs au-delà des éléments retracés dans ce bilan stratégique, un fa
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement des entreprises et des services Programme n° 134 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -527,7 +512,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services CRÉDITS DU PROGRAMME Programme n° 134 23 -->
 
 <!-- tableau id=p023-t236 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -569,7 +553,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement des entreprises et des services Programme n° 134 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -614,7 +597,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services CRÉDITS DU PROGRAMME Programme n° 134 25 -->
 
 <!-- tableau id=p025-t137 pages=25 -->
 - **Titre** : ARRÊTÉ DE REPORT
@@ -668,7 +650,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement des entreprises et des services Programme n° 134 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1121,15 +1102,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services CRÉDITS DU PROGRAMME Programme n° 134 37 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement des entreprises et des services Programme n° 134 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services CRÉDITS DU PROGRAMME Programme n° 134 37 -->
 
 <!-- tableau id=p037-t427 pages=37 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
@@ -1195,15 +1173,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Développement des entreprises et des services Programme n° 134 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services CRÉDITS DU PROGRAMME Programme n° 134 37 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services CRÉDITS DU PROGRAMME Programme n° 134 39 -->
 
 <!-- tableau id=p039-t137 pages=39 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
@@ -1220,7 +1195,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Développement des entreprises et des services Programme n° 134 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1265,7 +1239,6 @@ Action n°10 (11,42%)
 Action n°11 (7,63%)
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 134 Développement des entreprises et des services 41 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1300,7 +1273,6 @@ Les principaux opérateurs du programme sont :
 - à titre principal : l'Agence française de normalisation (AFNOR), le Laboratoire national d'essais et de métrologie (LNE), l’Institut national de la propriété industrielle (INPI), l’Agence nationale des fréquences (ANFR), l'Ecole supérieure d'électricité (Supélec), l’Agence française pour le développement international des entreprises (UBIFRANCE) ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Développement des entreprises et des services Programme n° 134 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 - à titre principal en même temps qu’à un autre programme : l’Agence française pour les investissements internationaux (AFII), les Ecoles des mines de Paris, de Saint-Etienne, de Douai, d’Alès, d’Albi-Carmaux et de Nantes, le Groupe des écoles des télécommunications (GET), l’Ecole nationale supérieure de création industrielle (ENSCI) ;
 
@@ -1329,7 +1301,6 @@ ACTION n° 11 : Soutien au réseau des directions régionales de l’industrie, 
 (DRIRE)
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et des services 43 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1366,7 +1337,6 @@ Commentaires techniques
 Sous-indicateur 1.2. a) : le taux de survie à trois ans des entreprises garanties en 2003 et créées en 2003 est de 95,0 %. L’indicateur n’a pas varié de manière sensible par rapport aux résultats des années précédentes (mutatis mutandis, 94,9 % pour 2001 et 95,5 % pour 2002). Selon l’INSEE, le taux de survie à trois ans de l’ensemble des entreprises françaises créées en 2002 est de 68,2 % pour la génération 2002 (chiffre 2003 indisponible au moment de la finalisation du présent RAP, du fait de l’évolution de la méthodologie de calcul de l’INSEE). L’écart est donc de 26,8 %. Sous-indicateur 1.2. b) : le taux de survie à trois ans des entreprises aidées en 2003 est de 90,7 %. Selon l'INSEE, le taux de survie des entreprises qui existaient trois ans auparavant est de 64,9% (dernier chiffre connu puisque les chiffres 2003 n'ont pas été publiés). L'écart est donc de 25,8% Sous-indicateur 1.2. c) : cet indicateur est ciblé sur les entreprises soutenues par le dispositif de conversion industrielle, à savoir la délégation de service public (DSP) de revitalisation territoriale. Elle intègre les opérations suivantes : Moulinex Orne, Moulinex Calvados, Metaleurop, Vosges textile et Mulhouse. Les DSP concernant Moulinex s'achèvent, après 7 ans, en mars 2009 et celui concernant Metaleurop en juin 2009 après 6 ans.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Développement des entreprises et des services Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1394,7 +1364,6 @@ L'accompagnement du développement des entreprises par des aides ciblées est un
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et des services 45 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1435,7 +1404,6 @@ Commentaires techniques
 Mode de calcul : a) nombre d’élèves diplômés ayant trouvé un emploi à la date de l'enquête "emploi" de l'association des anciens élèves après l’obtention de leur diplôme / nombre de diplômés ayant un emploi ou en cherchant un ; b) taux mesuré sur la base des réponses reçues après enquêtes auprès des anciens stagiaires ayant obtenu leur diplôme, à six mois et à un an : nombre de répondants anciens stagiaires déclarant avoir un emploi / nombre total de répondants anciens stagiaires, déduction faite des répondants en situation particulière (poursuite des études, congé maternité, etc).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Développement des entreprises et des services Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 c) nombre d’anciens élèves et de stagiaires ayant trouvé un emploi dans les six mois suivant l’achèvement de leur cycle de formation initiale ou continue / nombre total d’anciens élèves et de stagiaires formés au cours de la même période. Source des données : Eléments fournis par les organismes concernés.
 
@@ -1468,7 +1436,6 @@ L'internationalisation des campus des écoles s'est poursuivie en 2008, conform�
 Former les personnels dont les entreprises et l'économie ont besoin est un enjeu essentiel auquel contribue le programme par l’intermédiaire des écoles qu’il soutient et dont la performance est mesurée en terme de taux de placement. Les indicateurs associés à cet objectif répondent aux exigences de bonne gestion (indicateurs 1 et 4), d'adaptation aux besoins des entreprises (indicateur 2) et d'attractivité de la France (indicateur 3). Le niveau de réalisation de cet objectif apparaît conforme avec les orientations stratégiques qui ont été données aux organismes de formation relevant du programme. Il est à noter que le taux de placement des élèves diplômés est un point de vigilance des écoles du programme. La performance des écoles d'ingénieurs est en 2008 sur ce critère particulièrement satisfaisante. Le profil des élèves diplômes de l'ENSCI (école nationale supérieure de création industrielle, placée sous la double tutelle du ministre chargé de la culture et de celui chargé de l'industrie) est plus spécifique et la qualité du cursus de formation, intégrant des stages partenariaux avec des entreprises, conduit à un taux de placement particulièrement élevé. Remarque A compter du PAP 2009, les écoles d'ingénieurs et l'ENSCI relèvent du programme 192 "recherche et enseignement supérieur en matière économique et industrielle" au sein de la mission "recherche et enseignement supérieur".
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et des services 47 -->
 
 ### OBJECTIF n° 4 : Répondre aux besoins des entrepreneurs en simplifiant l’environnement administratif des entreprises
 
@@ -1499,7 +1466,6 @@ Aucune enquête n’a été réalisée en 2008. Le caractère irrégulier de cet
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et des services Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1520,7 +1486,6 @@ Afin d'aider les entreprises à se développer, les services déconcentrés du m
 Comme les années précédentes, le programme a pris en charge l’ensemble des crédits de personnel et de fonctionnement concernant les missions relevant de la responsabilité du programme de politique publique "protection de l'environnement et préventions des risques" de la mission "écologie, développement et aménagement durables". Ces missions, concernant notamment l'inspection des installations classées, sont mises en œuvre par les agents des DRIRE. Les modifications de périmètre gouvernemental et la RGPP ont impacté les DRIRE et la structure d'administration centrale en charge du pilotage des DRIRE. Cette dernière ayant été supprimée à l'été 2008, la gestion des crédits de personnels et de fonctionnement a été transférée au MEEDDAT. A compter de cette date cette évolution des règles de gestion n'a plus permis d'avoir une vision d'ensemble sur le coût unitaire réel. C'est pourquoi l'indicateur n'est pas renseigné et a été supprimé du programme 134 en 2009, l'activité visée ne relevant plus du MEIE.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 134 Développement des entreprises et des services 49 -->
 
 ### OBJECTIF n° 7 : Assurer un niveau approprié d’exactitude et de fiabilité des instruments de mesure réglementés
 
@@ -1549,7 +1514,6 @@ Comme les années précédentes, le programme a pris en charge l’ensemble des 
 L’objectif essentiel de la métrologie légale est d’assurer la qualité des mesures effectuées au moyen d’instruments de mesure pour lesquels l’Etat a jugé nécessaire d’imposer un contrôle. Ceci nécessite que les instruments de mesure concernés soient effectivement soumis au contrôle. De plus, l’une des principales attentes des bénéficiaires de l’action est d’être assuré que les instruments de mesure réglementés, utilisés dans les transactions commerciales, les constats d’infraction, les opérations fiscales ainsi que dans les domaines de la santé, de la sécurité et de l’environnement, sont fiables et justes, pour ne pas être victimes d’erreurs ou de fraudes. L’objectif traduit cette attente. Les objectifs  des deux indicateurs sont atteints. On peut conclure à la bonne qualité du parc de pompes à essence. L’ensemble des mesures de surveillance mise en œuvre sous la supervision des DRIRE permettent de protéger le consommateur, en garantissant que les volumes de carburant indiqués sur les pompes à essence correspondent bien aux volumes réels délivrés. Il importe de rester vigilant et de maintenir de telles actions de surveillance afin d’éviter toute dégradation du parc des instruments de mesure et d’assurer de manière homogène le respect des exigences par tous les organismes ou intervenants.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Développement des entreprises et des services Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### OBJECTIF n° 8 : Optimiser la gestion des moyens, en limitant le coût de la fonction soutien des DRIRE
 
@@ -1568,7 +1532,6 @@ L’objectif essentiel de la métrologie légale est d’assurer la qualité des
 Comme indiqué précédemment, l’évolution des modalités de gestion ne permet pas de renseigner l’indicateur,  qui a été supprimé du programme 134 en 2009. Les structures DRIRE seront progressivement supprimées en fonction des créations des DREAL (direction régionale de l'environnement, de l'aménagement et du logement), services déconcentrés du MEEDDAT et des DIRECCTE (Direction régionale de l'économie, de la concurrence, de la consommation du travail et de l'emploi ) communs au ministère chargé de l’économie, de l’industrie et de l’emploi et au ministère chargé du travail et des relations sociales. Seules les activités de développement économique et de métrologie, précédemment réalisées par les agents des DRIRE seront reprise par les DIRECCTE.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et des services 51 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1608,7 +1571,6 @@ Comme indiqué précédemment, l’évolution des modalités de gestion ne perme
 Total des autorisations de fongibilité asymétrique délivrées au programme : 3 256 674
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et des services Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p052-t143 pages=52 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -1648,7 +1610,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 En LFI pour 2008, le plafond d’emplois du programme s’élevait à 2 618 équivalents temps plein travaillé (ETPT). La présente réalisation tient compte des effectifs des actions « Installations classées, énergie et contrôles techniques de sécurité » et « Soutien au réseau des directions régionales de l’industrie, de la recherche et de l’environnement (DRIRE) » transférés par décrets en cours de gestion 2008 par le MEEDDAT (2 495 ETPT tansférés). Au terme de la gestion 2008, la consommation moyenne annuelle s’établit  à 4 899 ETPT, dont 15 % d’agents de catégorie A+, 32 % de catégorie A, 28 % de catégorie B et 25 % de catégorie C. Le taux de consommation du plafond d’emplois de ce programme s’est donc élevé à 96 %. L’écart entre l’exécution et le plafond d’emplois 2008 (après transferts en gestion) atteint - 214 ETPT. Cet écart s’explique notamment par une sous-consommation du plafond d’emplois des DRIRE (- 174 ETPT). Le contexte de restructuration qui s'est achevé par la suppression de la DARQSI le 11 juillet 2008 a induit de nombreux départs et un ralentissement des recrutements sur ce périmètre. De plus, la multi-activité des agents du réseau des DRIRE relevant soit du MEEDDAT, soit du MEIE, conduit à des variations entre prévision et réalisation du plafond d’emplois. Enfin, en ce qui concerne les fonctions support, l’application des ratios de partage entre le MEEDDAT (80%) et le MEIE (20%) a mécaniquement impacté l’ensemble des catégories. Il convient de noter que pour retracer l’évolution des effectifs au regard de la précédente gestion, la consommation des emplois mentionnée dans les RAP 2007 a été retraitée au périmètre 2008, ce retraitement se traduisant par un transfert de - 955 ETPT (119 443 071 € de crédits de masse salariale) vers le MEEDDAT (Direction générale de l’énergie et des matières premières) et vers le programme 305 du MEIE (réseau de la direction générale du trésor et de la politique économique). Ces montants et effectifs ne prennent pas en compte le transfert de 155 emplois en provenance du programme 218 « Conduite et pilotage des politiques économique et financière », lesquels sont transférés sur le programme 134 au titre des missions d’expertise, de conseil et d’inspection du Conseil général des mines et du Conseil général des technologies de l’information.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et des services 53 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1692,7 +1653,6 @@ La consommation des emplois du programme, soit 4 899 ETPT, se ventile comme suit
 - l’action n° 08 « Expertise, conseil et inspection » est mise en œuvre par le Conseil général des mines et le Conseil général des technologies de l’information ; elle correspond aux 155 ETPT transférés du programme 218 « Conduite et pilotage des politiques économique et industrielle » (MBCPFP) en LFI 2008. La consommation d’emplois 2008 s’est élevée à 146 ETPT (- 9 ETPT par rapport à la prévision), soit 3% des effectifs du programme ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement des entreprises et des services Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 - l’action n° 09 « Développement industriel et métrologie », l’action n° 10 « Installations classées, énergie et contrôles techniques de sécurité » et l’action n°11 « Soutien au réseau des directions régionales de l’industrie, de la recherche et de l’environnement » portent en budgétisation les effectifs (499 ETPT) et les crédits de personnel associés du réseau des DRIRE ; après prise en compte du transfert en gestion en provenance du MEEDDAT, le plafond d’emplois de la DARQSI / réseau des DRIRE sur le programme 134 s’élève à 3 420 ETPT ; la consommation de 3 246 ETPT (soit 66% des effectifs du programme), soit – 174 ETPT par rapport aux prévisions de LFI et de décrets de transfert, s’explique notamment par des difficultés de recrutements en période de restructuration. LA REPARTITION DES EFFECTIFS
 
@@ -1712,7 +1672,6 @@ La structure des emplois du programme se caractérise par une homogénéité ent
 Toutes catégories confondues, 226 départs sont intervenus en 2008 (hors transferts), dont 63 au titre des départs en retraite. Les dates moyennes de sortie sont estimées au mois de juillet pour les agents de catégorie A+, au mois d’avril pour les agents de catégorie A, au mois de juin pour les agents de catégorie B et au mois d’avril pour les agents de catégorie C.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et des services 55 -->
 
 Le nombre de départs constatés en 2008 est supérieur aux prévisions de départs indiquées dans le PAP 2008 (126 ETP) pour diverses raisons, dont notamment :
 
@@ -1754,7 +1713,6 @@ En 2008, les coûts moyens indiciaires et indemnitaires d’entrées/sorties par
 Les coûts des entrants et sortants du programme sont proches des prévisions, sauf pour la catégorie A+ du fait de la requalification de certains cadres dans cet catégorie en cours d’exécution. La différence observée dans les coûts moyens entre les entrées et les sorties s’explique en partie par l'impact de la politique de recrutement, qui favorise l'arrivée de jeunes cadres pour remplacer les départs d'agents à rémunérations plus importantes.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement des entreprises et des services Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Globalement, les coûts réels d'exécution en entrées sont impactés par le recrutement de nombreux contractuels d'un niveau de rémunération nettement inférieur aux coûts moyens de prévision calculés sur l'ensemble des personnels titulaires et non titulaires. ELÉMENTS SALARIAUX
 
@@ -1790,7 +1748,6 @@ Une fois l’exécution 2007 du programme 134 retraitée des changements de pér
 Le PLF 2008 a été construit avec l’hypothèse d’une valeur du point fonction publique identique à celle de 2007 (valeur du point au 1er février 2007 : 54,4113 €). Les hausses de la valeur du point fonction publique intervenues le 1er mars 2008 (+ 0,5 %) et le 1er octobre 2008 (+ 0,3 %) ont représenté une dépense supplémentaire de 0,6 M€, financée par redéploiements au sein du programme. Par ailleurs, l’extension en année pleine de la revalorisation du point fonction publique intervenue le 1er février 2007 (+ 0,8 %) a représenté une hausse de 0,07M€. La garantie individuelle de pouvoir d’achat (GIPA) prévue par le décret n°2008-539 du 6 juin 2008 a représenté un coût de 0,2 M€ pour le programme et a bénéficié à 217 agents. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4%) s’est élevé à 7,63 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL avec taux 0,1% sous plafond sécurité sociale et 0,2% sans plafond) a été de 0,43 M€.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et des services 57 -->
 
 <!-- tableau id=p057-t135 pages=57 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -1828,7 +1785,6 @@ Les crédits du titre 2 permettent la mise en œuvre de prestations interminist�
 - les aides aux familles : 20 920 euros de dépenses en 2008, étant précisé que les crédits relatifs aux prestations pour la garde de jeunes enfants sont désormais, depuis 2007, inscrits sur le programme 148 « Fonction publique » en raison de la mise en place du CESU (chèque emploi service universel) ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Développement des entreprises et des services Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 - les allocations aux parents d’enfants handicapés (pour enfants handicapés de moins de 20 ans et pour enfants infirmes poursuivant des études). Le montant total versé en 2008 est de 1,61 million d’euros pour l’ensemble des ministères économique et financier. L’ACTION SOCIALE DES MINISTERES ECONOMIQUE ET FINANCIER
 
@@ -1866,7 +1822,6 @@ L’évolution de la consommation entre 2007 et 2008 résulte essentiellement de
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et des services 59 -->
 
 <!-- tableau id=p059-t128 pages=59 -->
 - **Titre** : Génération CPER 2007-2013
@@ -1889,7 +1844,6 @@ L’évolution de la consommation entre 2007 et 2008 résulte essentiellement de
 Les six écoles des mines ont été autorisées à contracter dans le cadre des contrats de projets Etat–Région 2007/2013, dans une limite de 14 M€, soit 2M€ par an en moyenne. Les objets, montants et calendriers d’engagement sont propres à chaque école et relèvent de la décision de leur conseil d’administration. La sous consommation des CPER de l’offre de formation aux entreprises s’explique par un délai de mise en place plus long qu’anticipé. Le réajustement devrait se produire en 2009. Les crédits correspondants sont inclus dans leur dotation pour charges de service public (Titre 3) sans engendrer d’apport spécifique de l’Etat.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Développement des entreprises et des services Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p060-t170 pages=60 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1920,7 +1874,6 @@ Les six écoles des mines ont été autorisées à contracter dans le cadre des 
 Précision technique : Le solde des restes à payer fin 2007 (case (1)) a été mis à jour sur la base des données figurant dans les applications informatiques.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et des services 61 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1958,7 +1911,6 @@ Précision technique : Le solde des restes à payer fin 2007 (case (1)) a été 
 La consommation des crédits relatifs à l’action 02 en dépenses de fonctionnement, d’un montant de 6,47 M€ en AE et 6,12 M€ en CP, au titre des actions menées en faveur des PME ont concerné essentiellement (4,73M€ en AE et 4,57M€ en CP) l’accompagnement du développement du passeport pour l’économie numérique d’une part et l’organisation de la manifestation des 10 000 apprentis d’autre part. De plus, pour des actions de communication dans le cadre du plan sur l’attractivité des métiers du secteur “ Hôtels-Cafés-Restaurants ”ont été effectuées pour un montant de 1,41 M€ en AE et 1.21M€ en CP. Par ailleurs, deux mouvements de fongibilité asymétrique du titre 2 vers le titre 3 ont été effectués en début de gestion correspondant respectivement, au remboursement de la mise à disposition de la DCASPL d’un agent et à la contribution au Fonds pour l’insertion des personnes handicapées dans la fonction publique pour un montant global de 0,10 M€). Des crédits destinés à couvrir des dépenses liées au fonctionnement des commissions de conciliation des baux commerciaux et des commissions régionales de qualification, qui se tiennent, pour les premières, au niveau départemental et pour les secondes, au niveau régional, ont été délégués aux préfets à hauteur de 0,06 M€. Enfin, les dépenses de fonctionnement ont également couvert la location par l’Etat (part DCASPL) du Marché d’Intérêt National de Rungis pour 0,17 M€.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Développement des entreprises et des services Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p062-t150 pages=62 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1997,7 +1949,6 @@ La dotation du FISAC (PAP 2008 : 80 M€ en AE et 60 M€ en CP) a évolué en f
 - réallocation d’AE pour 18,31 M€ (opération FAGOR décrite supra). 30,90 M€ ont été délégués au régime social des indépendants (RSI). La mobilisation de la trésorerie du RSI a permis de financer des opérations nationales et territoriales au FISAC à hauteur de 75,71 M€ en 2008.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et des services 63 -->
 
 Ces crédits ont permis de participer au financement de 684 opérations territoriales à hauteur de 47 M€, dont 146 opérations urbaines et 538 opérations en milieu rural, ainsi qu’au financement de 48 études préalables aux opérations. Les opérations nationales concernent la dotation à l’EPARECA (9,80 M€), le financement de conventions de développement économique passées avec les chambres de métiers et de l’artisanat (13 M€), les pôles d’innovation de l’artisanat  (5,70 M€) et le dispositif de soutien aux commerces de biens culturels (15 opérations pour 0,21 M€). b) Le Comité professionnel de la distribution des carburants (CPDC)
 
@@ -2010,7 +1961,6 @@ Les crédits ont été consommés à hauteur de 4,62 M€. Ainsi, la subvention 
 Les crédits qui visent à participer, en particulier, à l’aide à la création et transmission d’entreprises, au développement des très petites entreprises (TPE) et à l’incitation des PME à exporter, ont été consommés à hauteur de 1,34 M€. A cet égard, diverses actions ont été menées par le ministère sur la base de conventions conclues avec des organismes tels que l’Agence française pour le développement international des entreprises (ADIE), France initiative réseau (FIR), le Réseau des boutiques de gestion (RBG), l’association des dirigeants de pépinières d’entreprises (ELAN), le Réseau France Angels, le Réseau Entreprendre (…) pour un montant global de 0,62 M€. En outre, le soutien à la création d’entreprises à fort potentiel s’est matérialisé par la mise en place de réseaux d’investisseurs de proximité qui financent et accompagnent ces futures entreprises. En 2008, 12 nouveaux réseaux de “ Business Angels ” ont été sélectionnés par le ministère et bénéficient à ce titre d’un soutien financier sur la base de conventions triennales. Le Ministère a mobilisé à ce titre 0,62 M€ en 2008. f) L’aide aux groupements
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Développement des entreprises et des services Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 La dotation de 3,60 M€ a notamment été utilisée pour le soutien financier destiné à soutenir les initiatives des différents partenaires socio-professionnels du Ministère (UPA, CAPEB, CGPME…) a ainsi été apporté à diverses organisations professionnelles du secteur alimentaire, de l’artisanat et du commerce, cette aide étant conditionnée à la réalisation de programmes d’actions opérationnelles assortis d’indicateurs de résultats en faveur du développement de l’emploi. g) Le soutien aux métiers d’art
 
@@ -2027,7 +1977,6 @@ Ces crédits, consommés à hauteur de 0,03 M€ en AE et 1,49 M€ en CP, ont �
 Ces crédits ont été engagés et payés en deux tranches: la première couvrait les 9 premiers mois de l’exercice pour un montant de 20 M€, la deuxième un montant de 6,30 M€, soit au global 26,30 M€. S’agissant de l’aide au départ (aide sociale à des chefs d’entreprises dont le fonds de commerce n’est pas vendable au moment de leur départ en retraite), 2008 a été une année de stabilisation du nombre de dossiers examinés (2 967), après une année 2007 marquée par un important phénomène de rattrapage lié à la mise en place des nouvelles structures issues de la création du Régime Social des Indépendants (RSI). S’agissant de la prime de transmission qui a été instituée par la loi du 2 août 2005 en faveur des PME pour le cédant d’une entreprise qui accepte d’exercer auprès du repreneur une prestation de tutorat n’ayant pas connu le succès escompté (118 primes de transmission en 2007), celle-ci a été supprimée par l’article 69 de la loi de modernisation de l’économie du 4 août 2008 n° 2008-776, pour toutes conventions de tutorat passées au-delà du 31 décembre 2008. Le dispositif a donné lieu à 397 décisions d’attribution en 2008, pour une dépense totale de 0,40 M€.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et des services 65 -->
 
 ### Solde des prêts bonifiés aux PME
 
@@ -2074,7 +2023,6 @@ La loi de finances rectificative pour 2007 et le décret n°2008-49 du 15 janvie
 Les dépenses de fonctionnement relevant de cette action se sont élevées à 57 912 185 € en AE et 54 052 411 € en CP. Elles regroupent des dépenses de fonctionnement autres que celles de personnel (catégorie 31) et des subventions pour charge de service public (catégorie 32)
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Développement des entreprises et des services Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### Dépenses de fonctionnement autres que celles de personnel = 8 261 088 € en AE et 4 401 314 € en CP
 
@@ -2096,7 +2044,6 @@ Il s’agit des dotations de fonctionnement et d’investissement versées au La
 Les dépenses d’intervention sont justifiées ci-dessous pour des montants à hauteur de 51 799 432 € en AE et de 44 019 875 € en CP. Elles regroupent des dépenses de transfert aux entreprises (catégorie 62) et des dépenses sous forme de transfert aux autres collectivités (catégorie 64).
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et des services 67 -->
 
 Pour les dépenses de transfert aux entreprises, ces dotations correspondent  notamment : Au dispositif « CTI et organismes assimilés » :
 
@@ -2124,7 +2071,6 @@ Les engagements et versements sur ce dispositif correspondent : 1) à des action
 Pour faciliter l’accès des PME à la normalisation, le ministère a mis en place un dispositif spécifique de prise en charge de la moitié des frais des experts mandatés par des groupements de PME dans les instances de normalisation. 15 conventions ont ainsi été signées en 2008 pour un montant global de 2,5 M€.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Développement des entreprises et des services Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 - AAP « services à la personne » (4 projets soutenus, pour un montant de 1 ,2 M€)
 
@@ -2157,7 +2103,6 @@ Il s’agit d’une action soutenant la mise en place de 3 plates formes permett
 La direction a participé en 2008 à la création d’un centre de recherche et développement de taille mondiale dédié aux matériaux textile avancés, en finançant en partie la conception et l’achat de gros équipements de recherche.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et des services 69 -->
 
 - Action en faveur de la transmission d’entreprise et de l’entreprenariat (2 M€)
 
@@ -2191,7 +2136,6 @@ Une subvention de 330 000 euros en AE/CP a été versée au Comité français d�
 La dotation versée par l’Etat à l’ANFR (Agence Nationale des Fréquences) s’élève à  33 867 940 €.  Ce montant correspond à la LFI, déduction faite de l’annulation de la mise en réserve appliquée à cet opérateur (816 238 €), après abondement  de 955 000 € correspondant au décret de transfert 2008-1396 du 19 décembre 2008, pour financement des activités de protection de la réception de la télévision prises en charge par  l’agence.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Développement des entreprises et des services Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p070-t150 pages=70 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2224,7 +2168,6 @@ Les dépenses d’intervention sont justifiées ci-dessous, pour des montants de
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et des services 71 -->
 
 - des subventions annuelles à des organismes qui accompagnent le développement des télécommunications et de la société de l’information, aussi bien en tant que relais ou complément de l’action des pouvoirs publics qu’au titre de la défense des intérêts des « consommateurs » ou des utilisateurs. Les crédits mobilisés en 2008 s’élèvent à 1 212 962 € en AE et en CP, répartis de la façon suivante :
 
@@ -2272,7 +2215,6 @@ Le Forum des Droits sur Internet, principal bénéficiaire a déployé en 2008  
 Les dépenses de fonctionnement regroupent d’une part des dépenses de fonctionnement autres que celles de personnel (catégorie 31) et des subventions pour charge de service public (catégorie 32) attribuées aux écoles des mines, à l’Institut Télécom (ex Groupe des Écoles des Télécommunications – GET), à SUPELEC et à l’ENSCI.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Développement des entreprises et des services Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### Les crédits des écoles des mines :
 
@@ -2311,7 +2253,6 @@ Les dépenses d’intervention dans les écoles des mines correspondent principa
 Dans le cadre du financement de la seconde phase de construction du centre de microélectronique de Provence Georges CHARPAK (CMP) situé à Gardanne, en vue de réaliser l’extension de la salle blanche et une résidence supplémentaire pour les élèves, 3 M€ étaient prévus en LFI en autorisations d’engagement (AE) et 1 M€ en crédits de paiement (CP). ACTION n° 06 : Accompagnement des mutations industrielles
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et des services 73 -->
 
 <!-- tableau id=p073-t198 pages=73 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -2335,7 +2276,6 @@ Dans le cadre du financement de la seconde phase de construction du centre de mi
 Les dépenses d’intervention (catégorie 62) constatées sur cette action s’élèvent à 4 248 610  € en AE et 1 962 263  € en CP. En AE, ces dotations ont permis d’engager trois dossiers de soutien à des projets de navires innovants dans le cadre du dispositif national spécifique d’aide à l’innovation dans le secteur de la construction navale, mis en place en conformité avec l’encadrement des aides d’état à la construction navale précisant les conditions d’application et plafonnant les aides à l’innovation, notifié à la Commission européenne par la France en octobre 2004 et accepté par la Commission en mars 2005. 3 M€ d’AE sans emploi ont été transférées sur l’action 9, pour financement d’actions mises en œuvre par les services déconcentrés. En CP, 278 352 € ont été versés au titre d’avance à notification des projets « innovation navale » et  690 200 € au titre des engagements 2002, 2003 2006 et 2007 pour des  actions de conversion industrielle par l’intermédiaire de délégations de service public (DSP). Enfin, 1 000 000  € de CP ont été délégués au Préfet de la Lorraine pour la couverture d’engagements contractés avant 2006 au titre du fonds d’industrialisation de la Lorraine (FIL), les versements effectifs s’élevant à 972 000 €. Fonds de concours : les rattachements de fonds de concours se sont élevés à 854 608 €  en AE/CP. Il s’agit des remboursements par les collectivités locales  ou le FEDER des avances faites par l’Etat pour le financement des reconversions industrielles.  La différence avec les montants prévus en LFI s’explique par le rattachement en  2008 de titres de perception émis fin 2007 et recouvrés en 2008.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Développement des entreprises et des services Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p074-t147 pages=74 -->
 - **Titre** : ACTION n° 07 : Développement international et compétitivité des territoires
@@ -2383,7 +2323,6 @@ Les dépenses d’intervention s’élèvent à 10,9 M€. Ils ont permis :
 - et d’autre part, de financer les aides déconcentrées au développement international des entreprises inscrites au volet commerce extérieur des contrats de plan État-région arrivés à échéance le 31 décembre 2006 (0,4 M€). Les dépenses d’intervention d’Ubifrance sont décrites à la rubrique « Opérateurs » du rapport annuel de performance.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et des services 75 -->
 
 Les opérations financées au titre des contrats de plan État-région sont pluriannuelles et les dernières ont été engagées en 2006. Certaines entreprises bénéficiaires n’ont pas mené leur projet à bien et, au 31 décembre 2008, seuls 417 091 euros ont été mandatés. Des engagements restent cependant à financer sur 2009. ACTION n° 08 : Expertise, conseil et inspection
 
@@ -2409,7 +2348,6 @@ Les opérations financées au titre des contrats de plan État-région sont plur
 Ces crédits sont destinés au financement des emplois des agents du Conseil Général des Mines (CGM) et du Conseil Général des Technologies de l’Information (CGTI). En LFI 2008, la prévision de consommation d’emplois du programme s’élevait à 155 équivalents temps plein travaillé (ETPT). Au terme de la gestion, la consommation moyenne annuelle s’établit  à 146,23 ETPT, dont 76,48 % de catégorie A+, 5,58 % de catégorie A, 9,46 % de catégorie B et 8,48 % de catégorie C. Le Conseil général des mines (CGM), s’appuyant sur ses trois sections, juridique, technique et innovation et entreprises, commune avec le CGTI, ainsi que sur le comité de l’inspection des DRIRE, a organisé son action en 2008 dans le cadre de ses trois principales missions, l’activité régalienne, qui recouvre les avis que le CGM donne au titre du code minier et sur les modifications de cette législation, l’activité d’inspection des DRIRE, les missions particulières demandées par les ministres (16 missions ont donné lieu à rapports et 8 sont en cours à fin 2008). Dans ce cadre, le CGM a notamment contribué à un audit de la démarche de création des neuf premières directions régionales de l’environnement, de l’aménagement et du logement (DREAL) et à la mission d’appui à la préfiguration des directions régionales des entreprises de la concurrence de la consommation, du travail et de l’emploi (DIRECCTE), les DIRECCTE ayant vocation à intégrer en leur sein l’activité de développement économique des DRIRE. Le CGM est également chargé de l’exercice de la tutelle des écoles des mines. L’année 2008 a notamment été marquée par réalisation de projets qui s’inscrivent dans la démarche des orientations stratégiques des écoles des mines (OSEM2), telle la mise en place du Groupe des Ecoles des Mines  GEM) structuré en association loi 1901. Le programme d’activité annuel 2008 du CGTI s’est développé autour de six axes de portée stratégique à vocation pluriannuelle et a donné lieu à une cinquantaine de rapports. Les priorités du CGTI sont ainsi articulées autour des thèmes suivants : le développement des usages des technologies de l’information et de la communication (TIC) au service de la compétitivité, le développement de l’industrie des TIC et des services au profit de la croissance, les enjeux liés à la maîtrise des technologies et usages sensibles, l’impact des TIC sur la société l’économie et l’évolution du cadre réglementaire des services postaux, La contribution des TIC à la modernisation de l’Etat.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Développement des entreprises et des services Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Le CGTI est également chargé de la tutelle de l’Institut TELECOM, qui s’est engagé dans une ambitieuse stratégie pour la période 2008-2012, adoptée lors du conseil d’administration de novembre 2007. Compte tenu de l’importance des technologies de l’information en tant que facteur de croissance et de compétitivité pour notre pays, cette stratégie de développement a été mise en place en 2008 par l’Institut TELECOM et ses écoles, qui l’ont elles mêmes déclinée et traduite en plans d’actions durant le premier semestre. L’année 2008 a été marquée par les travaux préparatoires à la fusion, en application des décisions du Conseil de modernisation des politiques publiques du 4 avril 2008, des deux grands corps d’ingénieurs du ministère, le corps des ingénieurs des mines et le corps des ingénieurs des télécommunications en vue de créer un corps unifié de cadres à culture scientifique et technique de haut niveau. Ce nouveau corps constituera un vivier de cadres de très haut niveau, ayant vocation à servir au sein du ministère, mais aussi à développer des carrières diversifiées au service de l’économie. Dans le même temps le CGM et le CGTI ont fusionné pour donner naissance au Conseil général de l’industrie, de l’énergie et des technologies, qui reprend l’ensemble de leurs missions, institué par le décret n° 2009-64 du 16 janvier 2009. ACTION n° 09 : Développement industriel et métrologie
 
@@ -2445,7 +2383,6 @@ Le CGTI est également chargé de la tutelle de l’Institut TELECOM, qui s’es
 En matière de développement industriel, les crédits de fonctionnement correspondent à des études en matière d’anticipation des mutations économiques (diagnostics de territoires, suivi de filières, faisabilité de plans d’actions), ainsi qu’à l’organisation de manifestations permettant l’intermédiation technologique ou financière entre des entreprises et des acteurs du développement économique.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et des services 77 -->
 
 Par ailleurs, afin de permettre le paiement de dépenses d’études commandées par  les DRIRE, des mouvements de fongibilité  internes à l’action en provenance du titre 6 ont été effectués. Ces études menées sur les secteurs importants de l’économie régionale sont destinées à évaluer les forces et faiblesses des filières industrielles régionales et tout particulièrement en 2008 à contribuer à l’élaboration de diagnostics régionaux des capacités d’innovation. En 2008, une centaine d’études ont été réalisées par les DRIRE. A titre d’exemples, quelques études réalisées ou engagées au cours de l’année 2008 par les DRIRE :
 
@@ -2485,7 +2422,6 @@ Par ailleurs, afin de permettre le paiement de dépenses d’études commandées
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Développement des entreprises et des services Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 La consommation des crédits de titre 6 s’établit comme suit :
 
@@ -2498,7 +2434,6 @@ En région Bretagne, la DRIRE a lancé deux actions collectives pour soutenir l�
 En région Rhône-Alpes, la DRIRE en co-financement du Conseil régional, de l’ADEME et de huit centres techniques industriels (CTI) lancent le projet « Cap énergie » pour accompagner les entreprises de la région dans l’amélioration de leur performance énergétique. Un premier groupe de 35 entreprises a bénéficié de cette action. La diffusion des bonnes pratiques est organisée en associant industriels et experts..
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et des services 79 -->
 
 - Aides individuelles : La délégation de gestion de ces aides aux régions s’est poursuivie en 2008. Toutefois, seules 10 régions ont signées des conventions de délégation de compétence de l’Etat avec transfert de crédits pour les aides individuelles aux entreprises. Ainsi, au regard de la somme globale en autorisation d’engagement de 14,95 M€ (après application de la réserve) prévue pour délégation, seuls 6,74 M€ ont été transférés au titre de ces aides individuelles. 11,05 M€ ont été consommés en CP (10,75 M€ en LFI après mise en réserve). Récapitulatif :
 
@@ -2531,7 +2466,6 @@ Les engagements nouveaux sont de 67,685 M€. Le montant de 62,9 M€ restitué 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Développement des entreprises et des services Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p080-t156 pages=80 -->
 - **Titre** : EFFECTIFS
@@ -2581,7 +2515,6 @@ Les engagements nouveaux sont de 67,685 M€. Le montant de 62,9 M€ restitué 
 L’action regroupe les crédits de fonctionnement mis en œuvre dans le réseau des DRIRE pour permettre aux agents de réaliser les missions qui leurs sont confiées par le MEIE et le MEEDDAT et qui sont décrites dans les actions 9 et 10 du programme
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et des services 81 -->
 
 La mise en œuvre de ces crédits s’articule autour de trois unités de justification correspondant :
 
@@ -2610,7 +2543,6 @@ La mise en œuvre de ces crédits s’articule autour de trois unités de justif
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Développement des entreprises et des services Programme n° 134 OPÉRATEURS PLR 2008 -->
 
 ## OPÉRATEURS
 
@@ -2670,12 +2602,10 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services OPÉRATEURS Programme n° 134 83 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (2) Emplois rémunérés par les opérateurs ou catégories d’opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Développement des entreprises et des services Programme n° 134 OPÉRATEURS PLR 2008 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2730,7 +2660,6 @@ Précisions méthodologiques
 La ligne « personnel » intègre les comptes 64, 631 et 633. Les impôts et taxes sur rémunérations sont donc incluses.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services OPÉRATEURS Programme n° 134 85 -->
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2761,7 +2690,6 @@ La ligne « personnel » intègre les comptes 64, 631 et 633. Les impôts et tax
 L’AFII, créée par la loi sur les nouvelles régulations économiques promulguée le 15 mai 2001, est un EPIC placé sous la double tutelle du MINEIE(DGTPE) et du MEEDDAT (DIACT) avec lesquels un contrat d’objectifs et de moyens a été signé pour la période 2006-2008 en janvier 2006, complété par un avenant en avril 2007. Un nouveau contrat d’objectifs et de moyens a été signé le 15 octobre 2008 pour la période 2009-2011. La mission de l’AFII consiste à promouvoir le territoire national auprès des investisseurs et des relais d’opinion, à prospecter des investisseurs et des projets internationalement mobiles. Elle coordonne, à cette fin, l’action de l’État, des collectivités territoriales et agences locales de développement, des prestataires de services et des entreprises. L’AFII est rattachée à titre d’opérateur principal au programme 134 « Développement des entreprises et des services » et au programme 112 « Impulsion et coordination de la politique d’aménagement du territoire » où apparaissent l’indicateur de performance qui la concerne : « nombre d’emplois prévus associés aux projets aboutis traités par l’AFII rapporté au nombre total d’emplois associés aux décisions d’investissement étranger en France ». La réorganisation de l’AFII de décembre 2006 porte désormais ses pleins effets. L’AFII a recentré son action sur la prospection et l’accompagnement des investisseurs à l’étranger en renforçant ses liens avec le réseau international de la DGTPE, avec la DIACT, particulièrement pour les mutations économiques, et avec les territoires français. Parallèlement, l’agence a amélioré son organisation opérationnelle, en doublant en deux ans sa force de prospection (par redéploiement interne et grâce aux apports des Missions Économiques) et en intégrant la communication à ses métiers. Cette réorganisation s’est poursuivie en 2008 avec la mise en place d’un contrôle de gestion qui permet d’apprécier l’efficience de l’agence, et, en juin, l’obtention de la certification qualité ISO 9001 par le certificateur numéro un mondial, SGS, crédibilisant ainsi la stratégie concrète de l’agence au bénéfice de ses clients investisseurs et de ses partenaires territoriaux. L’activité de l’AFII en 2008 s'est avérée particulièrement performante : bonne adéquation du positionnement des agents commerciaux sur les pays les plus émetteurs d'investissements, bonne couverture des marchés étrangers par l'application d'une politique volontariste de rencontres directes des dirigeants étrangers (7337 entretiens d’affaires approfondis sur sites avec les  investisseurs, 1054 projets détectés soit une progression de 11% par rapport à 2007 et de 41% par rapport à 2006), suivi resserré des projets d'envergure. L'augmentation significative constatée entre la réalisation 2008 (47,44% des emplois associés aux décisions d’investissements étrangers en France sont associés à des projets traités par l’AFII) et celle de 2007 (41,80%) tient pour l'essentiel dans l'amélioration de la qualité du travail de couverture des investissements étrangers par l'AFII, et au fait que l'Agence a pu se positionner sur les projets les plus créateurs d'emplois (la moyenne des créations d’emplois par projet ressort à plus de 56 emplois pour les projets accompagnés par l'AFII, contre moins de 49 pour les projets non accompagnés). Quelques unes des plus importantes implantations, en termes de création d'emplois, ont par ailleurs été détectées et accompagnées par l'AFII en 2008, ce qui n'avait pas été le cas en 2007. Ainsi, pour les seuls projets de plus de 200 emplois, la part de l'AFII et de ses partenaires territoriaux dans le bilan de la France en 2008 s'établit à près de 60%, contre moins de 39% en 2007. En 2008, après mise en réserve, la subvention pour charge de service public versée à l’AFII au titre du programme 134 s’est élevée à 14,5 millions d’euros. L’AFII a perçu par ailleurs une subvention d’un montant de 7,8 millions d’euros au titre du programme 112. L’exercice 2008 se termine avec un résultat positif de 3,2 millions d’euros. Ce résultat provient, pour l’essentiel :
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Développement des entreprises et des services Programme n° 134 OPÉRATEURS PLR 2008 -->
 
 - d’un accroissement des ressources de 1,1 millions d’euros, ayant pour origine les produits exceptionnels et reprises sur amortissements et provisions ;
 
@@ -2779,7 +2707,6 @@ L’AFII, créée par la loi sur les nouvelles régulations économiques promulg
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services OPÉRATEURS Programme n° 134 87 -->
 
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
@@ -2832,7 +2759,6 @@ Précisions méthodologiques
 Les investissements comprennent le projet immobilier de 6,5 M€, la production immobilisée 4,2 M€, les investissements informatiques 2 M€,les agencements/mobiliers/divers 0,6 M€, ainsi que la souscription à l’augmentation de capital d’AFNOR Développement.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Développement des entreprises et des services Programme n° 134 OPÉRATEURS PLR 2008 -->
 
 <!-- tableau id=p088-t137 pages=88 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2866,7 +2792,6 @@ Précisions méthodologiques
 Le montant de 33,867 M€ comprend la subvention de l’Etat diminuée du montant de la mise en réserve  (0,816 M€) et augmentée des crédits pour le financement de l’activité de protection de la réception de la télévision (PRTV = 0,955 M€).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services OPÉRATEURS Programme n° 134 89 -->
 
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
@@ -2913,7 +2838,6 @@ Dans le compte financier, le résultat (bénéfice) inclut les dotations aux amo
 - en investissement, de solde de commandes 2007 et de travaux pour Plan de reprise informatique (en cas d’inondation).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Développement des entreprises et des services Programme n° 134 OPÉRATEURS PLR 2008 -->
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2958,7 +2882,6 @@ Prévision : Un transfert de 200 k€ a été effectué à partir des dépenses 
 - 0,10 % pour les prestations sociales, notamment le CESU. L’écart sur les prévisions de ressources propres vient de prestations de planification demandées par le CSA pour la TNT et des produits financiers liés à une gestion conservatoire du FAN. L’écart sur le fonctionnement s’explique par une nouvelle politique de missions satisfaisant aux objectifs de l’agence et d’efforts sur un ensemble de dépenses courantes de fonctionnement.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services OPÉRATEURS Programme n° 134 91 -->
 
 ### ECOLES DES MINES
 
@@ -3017,7 +2940,6 @@ Précisions méthodologiques
 La valeur « dépenses de fonctionnement » inclut les charges non décaissables (amortissements...) soit 17 590 k€. Les « autres subventions » retracent les apports d’autres collectivités publiques que l’Etat (collectivités locales, U.E....). A compter de 2008, les dotations allouées pour des investissements importants sont inscrites en titre 7 (« Dépenses d’opérations financières »). Elles sont ici comprises dans les « subventions » de l’Etat qui comprennent donc les titres 3 et 7.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Développement des entreprises et des services Programme n° 134 OPÉRATEURS PLR 2008 -->
 
 S’ajoutent à ces moyens alloués par l’Etat les crédits de titre 2 (agents de l’Etat affectés dans les écoles) et de titre 6 (bourses sociales) qui ne sont pas inscrits dans les budgets des Ecoles. A partir de 2009 l’ensemble des crédits destinés à ces établissements est inscrit dans le programme 192 (RESMEI) de la MIRES.
 
@@ -3049,7 +2971,6 @@ Le plafond d’emplois de l’opérateur inclut les CDI et les CDD rémunérés 
 Cette présentation des résultats du G.E.M. ne prend pas en compte le partenariat entre les écoles et l’association ARMINES notamment en ce qui concerne les recettes issues de la recherche contractuelle. Pour le budget globalisé des six opérateurs « Ecoles des mines », l’année 2008 a vu une baisse des subventions de l’Etat (titres 3 et 7) de 0,9 M€. En investissement, l’écart entre la prévision et la réalisation s’explique principalement par le report, après l’élaboration des BP 2008, de dépenses prévues en 2007 et par la conclusion d’accords de partenariat survenus en cours d’année 2008. En vue de la construction de la deuxième tranche du Centre de Micro Electronique de Provence à Gardanne une AE de 3 M€ a été mise en place en 2008, au total l’engagement de l’Etat sera de 5 M€. S’agissant des emplois de l’opérateur, le réalisé est très proche du plafond. Le niveau de celui-ci devra éventuellement être ajusté en 2010 pour ne pas empêcher le développement sur ressources propres des écoles.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services OPÉRATEURS Programme n° 134 93 -->
 
 ### ECOLE NATIONALE SUPÉRIEURE DE CRÉATION INDUSTRIELLE
 
@@ -3103,7 +3024,6 @@ Précisions méthodologiques
 Ressources Il est constaté augmentation de 2,19 % de la subvention nette du ministère de la Culture par rapport à 2007, mais une diminution de 0,82 % de celle du ministère chargé de l’Industrie. La ligne « Ressources de l’État » du tableau de financement abrégé correspond à de la taxe d’apprentissage. Dépenses Les dépenses ont été provisionnées selon l’estimation des besoins.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Développement des entreprises et des services Programme n° 134 OPÉRATEURS PLR 2008 -->
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3137,7 +3057,6 @@ L’excédent de la section fonctionnement 2008 correspond à l’exonération d
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services OPÉRATEURS Programme n° 134 95 -->
 
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
@@ -3174,7 +3093,6 @@ Précisions méthodologiques
 Compte de résultat : Budget prévisionnel : Recettes : « Ressources propres et autres » : la prévision de ressources propres au sens strict pour 2008 est de 32 360 K€, auxquelles il est ajouté 2 324 K€ de concours commun, 495 K€ de produits financiers et 2 158 K€ de neutralisation d’amortissements. Au compte financier : Recettes : dont 3 039 K€ de produits de fonctionnement non encaissables au compte financier, de neutralisation d’amortissement et de reprises de provisions. Tableau de financement abrégé : Au compte financier : Ressources : « autres subventions d’investissement et dotations » (443 k€) = versement libératoire de la taxe d’apprentissage. « autres ressources » (259 k€) = dont 246 k€ de restitution partielle de la caution versée les exercices précédents auprès de l’UNEDIC.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Développement des entreprises et des services Programme n° 134 OPÉRATEURS PLR 2008 -->
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3227,7 +3145,6 @@ La différence entre le budget prévisionnel (135 407 k€) et le compte financi
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services OPÉRATEURS Programme n° 134 97 -->
 
 <!-- tableau id=p097-t131 pages=97 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3269,7 +3186,6 @@ Compte de résultat Compte financier : Fonctionnement : dont 50 000 k€ de pré
 Les emplois ETP sont de 848, soit +20 emplois générés et autorisés pour l’opération 1000 pré-diagnostics assignée par le Gouvernement.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Développement des entreprises et des services Programme n° 134 OPÉRATEURS PLR 2008 -->
 
 ### LABORATOIRE NATIONAL DE MÉTROLOGIE ET D’ESSAIS
 
@@ -3319,7 +3235,6 @@ Précisions méthodologiques
 La subvention de l’État TTC correspond à la somme de la subvention de fonctionnement versée au LNE, des subventions destinées aux autres Laboratoires Nationaux de Métrologie (compte de résultat – 29,917M€) et de la subvention d’investissement du LNE (tableau de financement abrégé – 3,310M€) Compte de résultat : Recettes : Les subventions de l’Etat se décomposent en : subvention de fonctionnement du LNE TTC + subventions destinées aux autres Laboratoires Nationaux de Métrologie. La subvention de l’Etat (Compte Financier) intègre une mise en réserve de 980 k€ et un abondement exceptionnel de 3 M€ par redéploiement de crédits sans emploi afin de financer l’acquisition d’un nouvel accélérateur médical, sous couvert du comité national de métrologie. En budget prévisionnel, la subvention d’investissement versée au LNE était incluse dans le montant de subvention de l’État. Elle est désormais distinguée de ce montant et n’est plus inscrite que dans le tableau de financement abrégé.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services OPÉRATEURS Programme n° 134 99 -->
 
 Dépenses : Les montants des subventions destinées aux autres laboratoires nationaux de métrologie sont identifiés en dépenses d’intervention. Les dépenses de fonctionnement incluent les dotations d’amortissements diminuées de la quote-part de subvention virée au compte de résultat et la TVA acquittée sur les subventions de fonctionnement du LNE. Tableau de financement abrégé : Emplois : Le poste investissement comprend les acquisitions d’éléments d’actif immobilisé du LNE et le remboursement de dettes financières. Ressources : « Autres ressources » = immobilisations financières
 
@@ -3369,7 +3284,6 @@ Les dépenses d’intervention recouvrent les montants des subventions destinée
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Développement des entreprises et des services Programme n° 134 OPÉRATEURS PLR 2008 -->
 
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
@@ -3424,7 +3338,6 @@ Précisions méthodologiques
 Comptes prévisionnels 2008 : Les dépenses de fonctionnement correspondent aux achats, frais financiers, dotations provisions, charges exceptionnelles et Urssaf/Egide. Les dépenses d’investissement correspondent à de gros travaux. Par ailleurs, la dotation aux amortissements s’élève à 2,342 k€.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services OPÉRATEURS Programme n° 134 101 -->
 
 <!-- tableau id=p101-t137 pages=101 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3454,7 +3367,6 @@ Comptes prévisionnels 2008 : Les dépenses de fonctionnement correspondent aux 
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Développement des entreprises et des services Programme n° 134 OPÉRATEURS PLR 2008 -->
 
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
@@ -3503,7 +3415,6 @@ NB : Les chiffres sont retraités, comme les années précédentes, hors indemni
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services OPÉRATEURS Programme n° 134 103 -->
 
 <!-- tableau id=p103-t137 pages=103 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3522,7 +3433,6 @@ NB : Les chiffres sont retraités, comme les années précédentes, hors indemni
 Ces résultats provisoires sont présentés hors flux VIE. Si l’on intègre ces derniers flux, le compte financier s’établit à 231,4 millions € en dépenses et 231,9 M€ en recettes. Par rapport au budget prévisionnel,  le résultat hors VIE passe de -3.4 millions € à + 0.5 million €. Les principales variations concernent : En recettes : On note d’abord une augmentation sensible de la subvention de l’Etat du fait de l’apport en avril 2008 de 10,5 millions € de crédits d’intervention non prévus lors de l’élaboration du budget primitif. L’apport de ces crédits d’intervention, combiné à l’utilisation d’une partie de la soulte immobilière mise en réserve à cet effet, a permis en 2008 de poursuivre et de développer les procédures de labellisation d’opérations collectives réalisées par des organismes tiers, la procédure du SIDEX, d’augmenter les moyens d’intervention d’Ubifrance et des Missions Economiques tout en renforçant le taux de subvention octroyé aux entreprises. Ces crédits ont été intégralement décaissés  en 2008 pour des opérations réalisées en 2008 et pour des opérations programmées en 2009. Du fait des règles d’annualité budgétaire le montant budgété en 2008 et concernant des opérations 2008 s’élèvent à 8,4 millions € (dont 0,51 million € en compte de tiers), le reste étant comptabilisé sur l’exercice 2009. Par rapport au budget primitif, l’utilisation de ces crédits d’intervention et de la soulte devrait dépasser 13 millions d’euros contre une prévision de 7 millions € dans le budget primitif et un peu moins de 9 millions € en 2007. En outre le budget primitif de l’opérateur n’avait pas pris en compte au moment de son établissement la dotation (7,8 millions €) concernant l’exposition internationale de Saragosse et la célébration du 400ème anniversaire de la ville de Québec. Il avait été envisagé que ces 2 manifestations soient prises en charge par une autre structure. A la dotation étatique susmentionnée pour ces 2 manifestations se sont également ajoutées en cours d’année des recettes associées (2,3 M€) provenant de divers conseils régionaux et des entreprises de traitement des eaux (thème de l’exposition internationale de Saragosse). En dépenses : Les dépenses de personnel sont optiquement en progression par rapport aux prévisions mais intègrent d’une part le personnel en charge de l’exposition universelle de Saragosse et d’autre part les indemnités transactionnelles et conventionnelles versées à un certain nombre de salariés ayant quitté l’Agence du fait de la réorganisation ainsi que l’intéressement. Ces charges n’avaient  pas été prévues lors de l’élaboration du budget primitif 2008 Plusieurs facteurs (qui interviennent à la hausse ou à la baisse) non connus lors de l’élaboration du budget primitif expliquent la variation globale des dépenses hors personnel : Dépenses liées à la mise en place du nouveau projet d’entreprises (honoraires de consultants pour l’essentiel) Dépenses supplémentaires liées à l’utilisation des crédits d’intervention de 10,5 millions € octroyés en cours d’année Dépenses liées à diverses opérations de régularisation (opération immobilière liée au changement de siège de l’Agence, régularisations concernant le solde d’anciennes conventions Dépenses liés à l’activité VIE (hors indemnités et frais de transport) Dépenses liés à l’exposition de Saragosse et aux cérémonies célébrant le 400ème Anniversaire de la fondation de la Ville de Québec (10,1 millions €)
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Développement des entreprises et des services Programme n° 134 ANALYSE DES COÛTS PLR 2008 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3663,7 +3573,6 @@ PREVENTION DES RISQUES
 PREVENTION DES RISQUES
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services ANALYSE DES COÛTS Programme n° 134 105 -->
 
 <!-- tableau id=p105-t168 pages=105 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3706,7 +3615,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Développement des entreprises et des services Programme n° 134 ANALYSE DES COÛTS PLR 2008 -->
 
 Modalités de déversement
 
@@ -3737,7 +3645,6 @@ Les résultats sont conformes aux modalités de ventilation des crédits de sout
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services ANALYSE DES COÛTS Programme n° 134 107 -->
 
 <!-- tableau id=p107-t113 pages=107 -->
 |  |  |
@@ -3756,7 +3663,6 @@ LES MOYENS DE GESTION DE POLITIQUE ET MODALITÉS DE VENTILATION DES CRÉDITS Ven
 Le programme a été particulièrement impacté par les modifications des périmètres ministériels et de ceux des programmes engagées ces dernières années ce qui rend difficile la lecture de ses résultats en matière de CAC.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Développement des entreprises et des services Programme n° 134 ANALYSE DES COÛTS PLR 2008 -->
 
 Pour autant, il semblerait que les résultats sont conformes aux modalités de ventilation des crédits de soutien sur le programme et que les écarts constatés dans le compte-rendu de la CAC s’expliquent en gestion mais ne sont pas imputables à des évolutions des modalités de déversements par rapport à celles initialement prévus en PLF 2008. COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -3791,7 +3697,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2008 Développement des entreprises et des services ANALYSE DES COÛTS Programme n° 134 109 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 
@@ -3806,7 +3711,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 # PROGRAMME 223
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2008 Programme n° 223 Tourisme 111 -->
 
 ### PROGRAMME 223
 
@@ -3825,7 +3729,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 <!-- /sommaire -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Tourisme Programme n° 223 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3842,7 +3745,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 - la mise en œuvre de politiques favorisant l’accès aux vacances. Une réflexion stratégique sur le maintien de la France en tant que première destination touristique mondiale face aux pays touristiques concurrents ou émergents a de plus été menée par le ministère de l’économie, de l’industrie et de l’emploi (MEIE) en association avec les principaux acteurs économiques de l’offre touristique française et a été présentée aux Assises du tourisme de juin 2008. Les orientations majeures d’amélioration du développement touristique issues de cette étude sur le tourisme en France à l’horizon 2020 portent sur l’amélioration de l’accueil, la modernisation de l’offre, la promotion à l’international au travers notamment la création et le déploiement de la « marque France ». C’est dans ce cadre que se déclinent des programmes d'intervention de l'Etat tels que l’amélioration permanente de l’outil statistique, la formation, la rénovation hôtelière, le partenariat avec les collectivités ou la valorisation du patrimoine historique et culturel. L'action de promotion de l'attractivité touristique de la France s'est poursuivie en vue d'accroître la contribution de ce secteur à la balance des paiements. Il s’agit d’accroître la notoriété de la France en tant que destination touristique, et surtout d'augmenter la durée moyenne des séjours des étrangers, notamment en valorisant la qualité de l’offre française et de ses services d'accueil et d'hébergement. Ainsi, en 2008, le groupement d’intérêt économique « Maison de la France » a poursuivi sa stratégie marketing 2005-2010 visant à développer l’information, la promotion et l’accès à la commercialisation de la destination France, notamment dans certains pays émergents. Parallèlement, Maison de la France a mené à terme son action d’accompagnement sur les zones Europe, Amérique et Asie/Océanie du plan de relance du secteur des hôtels, cafés et restaurants en tant que vecteur d’un art de vivre à la française. Enfin, le GIE s’est engagé dans les premiers chantiers opérationnels déterminés lors des Assises nationales du tourisme, notamment concernant le développement de la nouvelle marque « Rendez vous en France ». L’amélioration et l’adaptation de l’offre à la demande des touristes a porté notamment sur la qualité de l’accueil des visiteurs et la professionnalisation de l’hospitalité française, domaines qui doivent permettre de renforcer l’attrait du secteur touristique. Ainsi, le Plan Qualité Tourisme (PQT), avec 4450 établissements labellisés au dernier trimestre 2008, assure la visibilité des meilleures entreprises sur des marchés de plus en plus concurrentiels, contribue à dynamiser l’activité économique et favorise ainsi la création d’emplois. Après avoir concerné les lieux d’hébergement et de restauration, ce plan vise désormais les lieux de visite, notamment les musées et les sites culturels, dans une optique de promotion du tourisme culturel.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 223 Tourisme 113 -->
 
 Le développement d’un tourisme durable vise en effet à conforter les impacts positifs sociaux et économiques de ce secteur tout en maitrisant, voire réduisant les nuisances environnementales qu’il peut occasionner et en développant une gestion économe des ressources. En 2008, la politique en faveur d’un tourisme durable a permis de poursuivre l’aménagement des voies vertes et d’encourager un ancrage territorial plus fort des activités touristiques. Ces initiatives ont été facilitées par une montée en puissance des contractualisations sur la période 2007-2013 dans les régions d’une part, et d’autre part au plan national en mobilisant les acteurs institutionnels du tourisme. Enfin, conformément à la loi du 11 février 2005 pour  "l’égalité des chances, la participation et la citoyenneté des personnes handicapées", le programme a contribué, dans le cadre des contrats de projets 2007-2013 avec les régions, à l'amélioration de l'accessibilité des sites et lieux de séjours aux personnes à mobilité réduite. Cette action s'est concrétisée par la réalisation d'aménagements spécifiques pour les structures touristiques et l'adaptation des prestations fournies. La loi tourisme préparée courant 2008 et qui a été déposée devant le Parlement début 2009 répond à une nécessité de modernisation des politiques publiques du tourisme mise en avant dans les orientations issues de l’étude  précitée sur le tourisme en France à l’horizon 2020. La fusion des deux opérateurs en une nouvelle agence de développement du tourisme, la réforme de la législation des opérateurs de voyages, l’adoption du nouveau référentiel hôtelier contribueront à renforcer la compétitivité et la dynamique de ce secteur. Quatre objectifs sont associés au programme « tourisme » :
 
@@ -3855,7 +3757,6 @@ Le développement d’un tourisme durable vise en effet à conforter les impacts
 - le dernier objectif évalue « l’impact des mesures fiscales en faveur de l’Agence nationale des chèques-vacances ».
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Tourisme Programme n° 223 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 <!-- tableau id=p114-t190 pages=114 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -3876,7 +3777,6 @@ Le développement d’un tourisme durable vise en effet à conforter les impacts
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 223 Tourisme 115 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3923,7 +3823,6 @@ Le développement d’un tourisme durable vise en effet à conforter les impacts
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Tourisme Programme n° 223 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3962,7 +3861,6 @@ Le développement d’un tourisme durable vise en effet à conforter les impacts
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 223 Tourisme 117 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3981,7 +3879,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Tourisme Programme n° 223 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p118-t236 pages=118 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4021,7 +3918,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 223 Tourisme 119 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4069,7 +3965,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Tourisme Programme n° 223 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p120-t137 pages=120 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4080,7 +3975,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 223 Tourisme 121 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -4136,15 +4030,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Tourisme Programme n° 223 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 223 Tourisme 121 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Tourisme Programme n° 223 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES À FORTS ENJEUX
 
@@ -4161,7 +4052,6 @@ Cette mesure bénéficie à l’ensemble du secteur d’activité de l’hôtell
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 223 Tourisme 123 -->
 
 ### croissance lente mais régulière de l’emploi salarié dans ce secteur (en hausse de 6% entre 2000 et 2006).
 
@@ -4178,7 +4068,6 @@ Cette mesure a un impact indirect sur l’attractivité globale du pays à l’i
 L’inconvénient de la dépense fiscale est qu’elle bénéficie à l’ensemble du secteur sans distinction. Elle favorise donc mécaniquement les entreprises hôtelières les mieux établies sur le marché. Substituer à cette dépense fiscale une dépense budgétaire pourrait conduire à limiter le champ d’application de la mesure et à la recentrer. Cependant, le coût de gestion induit par le passage en dépense budgétaire ne peut être négligé eu égard au nombre de bénéficiaires.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Tourisme Programme n° 223 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -4205,7 +4094,6 @@ Action n°03 (2,50%)
 Action n°04 (10,81%)
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 223 Tourisme 125 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -4228,7 +4116,6 @@ ACTION n° 03 : Politiques favorisant l’accès aux vacances
 ACTION n° 04 : Soutien du programme tourisme
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Tourisme Programme n° 223 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4260,7 +4147,6 @@ ACTION n° 04 : Soutien du programme tourisme
 La réalisation 2008 des indicateurs 1-1 et 1-2 traduit dans l’ensemble la bonne tenue de l’impact des opérateurs du tourisme dans le développement des partenariats. Pour Maison de la France (indicateur 1-1), cette évolution s'inscrit dans la mise en œuvre de la stratégie marketing de l'organisme, ce dernier ayant également participé activement aux manifestations d'envergure intervenues en 2008. Pour l'indicateur 1-2, malgré un contexte se révélant plus difficile en fin d'année, ODIT-France a poursuivi ses efforts pour l'engagement d'études, qui ne se traduisent pas entièrement dans les résultats 2008 mais sont attendues pour l'année prochaine. Ces résultats confortent la place du partenariat dans l'organisation de la nouvelle Agence de développement touristique, qui regroupera ces deux opérateurs en 2009.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 223 Tourisme 127 -->
 
 ### OBJECTIF n° 2 : Attirer et fidéliser un nombre croissant de touristes étrangers susceptibles de contribuer à l’augmentation des recettes touristiques
 
@@ -4285,7 +4171,6 @@ OBJECTIF n° 2 : Attirer et fidéliser un nombre croissant de touristes étrange
 Les résultats 2008 liés à l’activité du site de vente en ligne Franceguide.com restent en retrait par rapport aux objectifs prévus. Ainsi, la fréquentation du site, si elle progresse légèrement par rapport à l’année 2007 (+ 6 %), reste toutefois en retrait par rapport à l’objectif de 22 000 000 connexions prévu pour 2008, en raison notamment de la concurrence accrue liée à l’apparition de nombreux sites faisant la promotion de la France sur l’internet (cette situation est au demeurant également constatée dans divers pays européens). Cette concurrence est aussi à l’origine de la baisse importante de l’activité commerciale du site, dont le volume se contracte de 24 % par rapport à celui constaté en 2007. Malgré ce recul, le chiffre d’affaires de la filiale Franceguide.com a progressé de 24 % en 2008. Les objectifs du second indicateur avait été fixés sur la base d’une méthode de calcul différente : en effet la collecte des donnés dans les différents pays n’était pas homogène et une standardisation des méthodes s’est avérée nécessaire. Cet indicateur a été supprimé dans le PAP 2009.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Tourisme Programme n° 223 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### OBJECTIF n° 3 : Favoriser l’amélioration de l’offre touristique pour répondre aux attentes du marché et orienter la demande en accompagnant les démarches qualité
 
@@ -4317,7 +4202,6 @@ Le succès de l’accompagnement des démarches qualité, déjà relevé en 2007
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 223 Tourisme 129 -->
 
 ### INDICATEUR 4.2 : Effet multiplicateur des mesures fiscales en faveur des chèques-vacances sur les recettes fiscales induites
 
@@ -4334,7 +4218,6 @@ Le succès de l’accompagnement des démarches qualité, déjà relevé en 2007
 L'évolution conforme aux prévisions de l'effet multiplicateur illustre une augmentation de l'utilisation des chèques-vacances, ce qui est l'objectif premier de l'ANCV, et des recettes fiscales. Toutefois, il est à ce stade en attente d'une consolidation, dans la mesure où il a été calculé sur la base d'un pourcentage de bénéficiaires partant en vacances (85/15%) lui-même à affiner (l'indicateur 4-1 a d'ailleurs été supprimé en 2009). Le montant des remboursements des chèques-vacances est en augmentation à 1,14milliard d'euros en 2008. Un premier exercice de répartition de leur utilisation en 2008 chez les prestataires référencés par destination principale donne les résultats suivants : 3% arts-culture-découverte, 31,2% hébergement, 10,3 % Loisirs sportifs, 27,1 % restauration, 28,4 % voyages – restauration, soit une ventilation relativement stable par rapport aux données précédentes.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Tourisme Programme n° 223 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4378,7 +4261,6 @@ L'évolution conforme aux prévisions de l'effet multiplicateur illustre une aug
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 223 Tourisme 131 -->
 
 <!-- tableau id=p131-t137 pages=131 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -4426,7 +4308,6 @@ La consommation d’emplois est inférieure de 3 ETPT au plafond inscrit dans le
 La structure des emplois du programme se caractérise par une prédominance des agents de catégories A (48 %) et C (25 %). Au regard de la répartition prévisionnelle des emplois en 2008 et de la consommation en 2007, la structure des emplois du programme apparait en évolution. Les écarts notamment constatés sur la répartition entre catégorie A+ et catégorie A résultent du rattachement de la direction du tourisme au MEIE, qui a conduit la direction, en cours d'année 2008, à adopter la classification des agents en vigueur au MEIE et non plus au MEEDDAT. C'est ainsi que tous les attachés principaux ou équivalents (une grande partie des contractuels du règlement intérieur national RIN notamment) ont été reclassés en catégorie A, alors qu'ils figuraient précédemment parmi les A+ au MEEDDAT. Par ailleurs, dans la perspective de la fusion de la direction du tourisme avec deux autres directions du MEIE au 1er janvier 2009, plusieurs départs intervenus en catégorie C n'ont pas fait l'objet d'un remplacement, tandis que quelques agents contractuels à durée déterminée (de catégorie A) et vacataires (de catégorie C) étaient recrutés sur des dossiers ponctuels particulièrement lourds (présidence française de l'Union européenne et congrès du tourisme à Bordeaux). Les coûts moyens des agents du programme se sont élevés à 91 897 € pour un agent de catégorie A+, 61 583 € pour un agent de catégorie A, 38 752 € pour un agent de catégorie B et 31 519 € pour un agent de catégorie C. Ces coûts s’entendent rémunérations indiciaires, indemnitaires et cotisations sociales comprises, mais hors contribution employeur au compte d’affectation spéciale « Pensions » et hors prestations sociales. Les flux d’effectifs constatés en 2008 sont retracés dans les tableaux ci-après. LES SORTIES REALISEES EN 2008
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Tourisme Programme n° 223 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p132-t339 pages=132 -->
 - **Titre** : Catégorie A + Catégorie A Catégorie B Catégorie C Total
@@ -4457,7 +4338,6 @@ Les différences constatées entre la prévision et la réalisation s’explique
 - les écarts constatés tiennent au nécessaire remplacement d'une partie des agents à statut « MEEDDAT » par des agents à statut « finances ».
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 223 Tourisme 133 -->
 
 Les dates moyennes d’entrée sont estimées au mois d’avril pour les agents de catégorie A+, au mois de juin pour les agents de catégorie A et pour les agents de catégorie B et au mois de mars pour les agents de catégorie C. Le solde entrées/sorties (hors transferts) s’établit donc à - 4 ETP en 2008. COUTS MOYENS PAR CATEGORIE D’EMPLOIS
 
@@ -4506,7 +4386,6 @@ Coût moyen d’entrée Coût moyen de
 Le PLF 2008 a été construit avec l’hypothèse d’une valeur du point fonction publique identique à celle de 2007 (valeur du point au 1er février 2007 : 54,4113 €). Les hausses de la valeur du point fonction publique intervenues le 1er mars 2008 (+ 0,5 %) et le 1er octobre 2008 (+ 0,3 %) ont représenté une dépense de 74 658 €  financée par redéploiements au sein du programme. L’extension en année pleine de la revalorisation du point fonction publique intervenue le 1er février 2007 (+ 0,8%) a représenté une dépense supplémentaire de 8 567 €. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4%) s’est élevé à 411 696 €.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Tourisme Programme n° 223 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL avec taux 0,1% sous plafond sécurité sociale et 0,2% sans plafond) a été de 76 687 €.
 
@@ -4540,7 +4419,6 @@ Les crédits de titre 2 qui lui sont consacrés sont inscrits au sein du program
 - les aides pécuniaires (secours d’urgence non remboursables). Ces aides sont attribuées aux agents confrontés à un ou des évènements ayant pour conséquence de déstabiliser gravement leur budget. En 2008, un montant de 2,74 M€ a été consacré à cette prestation. Le nombre de bénéficiaires n’est pas encore disponible à cette date ; pour mémoire, en 2007, 2 233 agents ont bénéficié de cette aide pour un montant moyen de 1 229 € ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 223 Tourisme 135 -->
 
 - les subventions interministérielles pour séjours d’enfants (prestation interministérielle à réglementation commune sous plafond de ressources mais comportant des critères d’attribution propres à chaque ministère). La dépense s’élève à 0,38 M€ pour 2008 (le nombre de bénéficiaires et le nombre de jours subventionnés ne sont pas encore disponibles pour la période considérée). En 2007, 7 557 agents ont bénéficié de cette mesure pour un total de 78 107 journées (colonies de vacances, centres de loisirs, séjours linguistiques notamment, hors séjours en centres de vacances, centres aérés et résidences de vacances proposés par l’action sociale des administrations économique et financière).
 
@@ -4569,7 +4447,6 @@ Les restes à payer au 01 janvier 2008 s’élevaient à 19,5M€, pour un monta
 Le 20 septembre 2006, le Gouvernement a décidé d’élargir le champ de la contractualisation pour le dispositif des contrats de projet Etat-régions pour prendre en compte les besoins et les opportunités locales en y intégrant notamment le tourisme. Trois thèmes ont été retenus dans les contrats de projet : le développement d’un tourisme durable, la mise en accessibilité des équipements de tourisme, et l’observation régionale du tourisme. En 2008, la dotation initiale des contrats de projets 2007-2013 s’élevaient à 4 431 000 € en AE et 4 900 000 € en CP avec deux volets : d’une part le volet « Qualité, développement durable et accessibilité » pour 3,431 M€ en AE et 3,9 M€ en CP, d’autre part le volet « Observation régionale du tourisme » pour 1 M€ en AE = CP. En exécution, il est constaté une montée en puissance sur ces dispositifs, en raison de nouvelles marges de manœuvre qui sont offertes aux services déconcentrés suite à l’extinction progressives des dettes CPER de l’ancienne génération. C’est pourquoi les dépenses en AE (5,6M€) sont supérieures aux prévisions, et témoignent d’une fongibilité utilisée à de nouveaux engagements ; tandis que la consommation des crédits de paiement (3,7M€) est en progrès.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Tourisme Programme n° 223 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -4602,7 +4479,6 @@ Le 20 septembre 2006, le Gouvernement a décidé d’élargir le champ de la con
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 223 Tourisme 137 -->
 
 <!-- tableau id=p137-t174 pages=137 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4628,7 +4504,6 @@ Le 20 septembre 2006, le Gouvernement a décidé d’élargir le champ de la con
 Précision technique : Le solde des restes à payer fin 2007 (case (1)) a été mis à jour sur la base des données figurant dans les applications informatiques. La consommation des crédits de paiement (CP) destinée à couvrir les engagements nouveaux souscrits en 2008 représente 83% de la dépense totale de CP en 2008 (titre 2 et hors titre 2), contre 17% pour les CP consommés pour couvrir des engagements antérieurs à 2008. En ne tenant compte que des CP consommés pour couvrir des AE engagées hors titre 2, afin de neutraliser l’impact de la consommation des crédits de rémunération (21,96 M€) en AE=CP (titre 2), la répartition est respectivement de 79% et 21%. Ces 21% qui représentent 22,576 M€ correspondent pour une large part au CPER.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Tourisme Programme n° 223 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4669,7 +4544,6 @@ Précision technique : Le solde des restes à payer fin 2007 (case (1)) a été 
 Les crédits de fonctionnement courant de cette action ont été consacrés à la mission de la communication et des nouvelles technologies de l’information. Ils correspondent notamment et principalement aux campagnes de communication menées auprès des professionnels pour les sensibiliser à la politique de qualité de l’offre touristique ou au développement du label Tourisme et Handicap, et à l’organisation de salons réunissant des professionnels du tourisme et les institutions publiques de ce secteur. Ils permettent également d’enrichir régulièrement le contenu du site internet de la DGCIS et d’assurer l’édition des études réalisées par le ministère chargé du tourisme en matière d’observations économiques ou des supports de communication pour les politiques mises en œuvre. Ces dépenses recouvrent également l’établissement des revues de presse, diffusées transversalement aux services et partenaires de l’administration du Tourisme. Enfin, elle regroupe également les frais destinés à l’acheminement et au routage des activités et productions de communication de l’administration en charge du tourisme. En 2008, la différence de consommation s’explique essentiellement par le coût de la manifestation des Assises Nationales du tourisme et de la manifestation 5+5. Il intègre également une participation à l’étude Boston Consulting Group (BCG), qui a visé à déterminer une stratégie de développement de la politique du tourisme en France à l'horizon 2020. Cette étude, présentée lors des Assises,  a fortement contribué la réflexion précédant la rédaction d'une nouvelle loi tourisme. Ces dépenses ont été financées par des redéploiements internes.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 223 Tourisme 139 -->
 
 ### Subventions pour charges de service public
 
@@ -4707,7 +4581,6 @@ Ces crédits regroupent essentiellement ceux destinés aux expositions universel
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Tourisme Programme n° 223 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4739,7 +4612,6 @@ La subvention pour charges de service public au GIP ODIT-France s’est élevée
 Les crédits d’intervention (titre 6) de cette action sont consacrés aux opérations non contractualisées (dont le Plan Qualité Tourisme), ainsi qu’aux opérations contractualisées dans le cadre des contrats de plan Etat-régions 2000-2006 et des contrats de projet Etat-régions 2007-2013.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 223 Tourisme 141 -->
 
 Elles se décomposent de la manière suivante : 1- les opérations non contractualisées pour le renforcement de l’attractivité territoriale par des opérations et des conventions spécifiques dans le cadre notamment de la mise en œuvre du Plan Qualité Tourisme. Ces crédits s’élèvent à 1.2M€ en AE et en CP et ont permis notamment :
 
@@ -4769,7 +4641,6 @@ Elles se décomposent de la manière suivante : 1- les opérations non contractu
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Tourisme Programme n° 223 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4799,7 +4670,6 @@ Les dépenses d’intervention de l’action 3 regroupent les dispositifs suivan
 - du développement de l’offre touristique des seniors. Les opérations contractualisées des CPER sont plus largement développées dans la partie « Grands projets ». 3- la poursuite du règlement d’une partie du programme de consolidation des équipements de tourisme social (PCETS), suite au fonds de concours versé par l’Agence Nationale pour les Chèques-vacances (ANCV) pour le paiement des dettes en fin de gestion 2007. 2,4M€ en CP ont été délégués en vue d’intensifier le calendrier d’apurement de ces dettes. Le report du fonds de concours permettra de solder de manière définitive cette dette en 2009. Ce point explique essentiellement l’exécution supérieure à la prévision sur cette action. 4- cette action inclut également une partie de la dette des CPER 2000-2006 (1,1M€ en CP)
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 223 Tourisme 143 -->
 
 <!-- tableau id=p143-t147 pages=143 -->
 - **Titre** : ACTION n° 04 : Soutien du programme tourisme
@@ -4850,7 +4720,6 @@ Les crédits de fonctionnement courant (titre 3) de l’action « Soutien au pro
 - d’activité des services (affranchissement, fournitures, petit entretien, petit matériel, reprographie, entretien des véhicules, téléphonie, informatique) (0,8 M€). Il est à noter que la consommation est inférieure aux prévisions, en raison des efforts réalisés sur ce dispositif et des redéploiements subséquents, notamment pour assurer le paiement de dépenses initialement imprévues de l’action promotion de la France et de ses savoir faire. Une partie de ces redéploiements a également concerné le règlement de la dette des CPER 2000-2006.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Tourisme Programme n° 223 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 En 2009, il est souligné que les crédits de fonctionnement des services centraux en charge du tourisme ont été transférés sur le programme 218 « Conduite et pilotage des politiques économique et financière ».
 
@@ -4873,7 +4742,6 @@ Les crédits d’équipement de cette action sont destinés à des immobilisatio
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 223 Tourisme 145 -->
 
 ## OPÉRATEURS
 
@@ -4923,14 +4791,12 @@ Avertissement
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (2) Emplois rémunérés par les opérateurs ou catégories d’opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Tourisme Programme n° 223 OPÉRATEURS PLR 2008 -->
 
 ### ANALYSE DES RÉSULTATS
 
 S'agissant des écarts entre la dotation LFI 2008 et la réalisation 2008, elle est due essentiellement à l'inscription en loi de finances en subvention pour charges de service public des participations de la France aux expositions internationale (Saragosse) et universelle (Shangai), qui finalement ont été imputées en dépenses d'intervention (6,8 M€). Au-delà, les subventions prévues pour les opérateurs ont été effectuées conformément à la prévision. Pour l'opérateur Maison de la France, il doit être noté une ouverture de crédits en gestion, pour un montant de 1,92M€ en crédits de paiement, qui a permis le solde de la participation de l'Etat à la campagne de relance de la Martinique, suite au passage du cyclone Dean en 2007. Par ailleurs, il est prévu en 2009 la création d'une grande Agence de développement touristique qui réunira les deux opérateurs actuels du programme : Maison de la France et ODIT-France.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 223 Tourisme 147 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4977,7 +4843,6 @@ S'agissant des écarts entre la dotation LFI 2008 et la réalisation 2008, elle 
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Tourisme Programme n° 223 OPÉRATEURS PLR 2008 -->
 
 <!-- tableau id=p148-t137 pages=148 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5010,7 +4875,6 @@ En gestion 2008, le GIE a reçu une dotation en crédits de paiement de 1,9M€ 
 En 2009, il est prévu la fusion de cet opérateur avec ODIT-France pour la création de l’Agence de développement touristique.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 223 Tourisme 149 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5049,7 +4913,6 @@ CONDUITE ET PILOTAGE DES POLITIQUES
 ÉCONOMIQUE ET FINANCI È RE
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Tourisme Programme n° 223 ANALYSE DES COÛTS PLR 2008 -->
 
 <!-- tableau id=p150-t184 pages=150 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -5086,7 +4949,6 @@ L’action « Soutien au programme » du programme « Tourisme » regroupe l’e
 Les résultats sont conformes aux modalités de ventilation des crédits de soutien sur le programme et les écarts constatés dans le compte-rendu de la CAC s’expliquent en gestion mais ne sont pas imputables à des évolutions des modalités de déversements.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 223 Tourisme 151 -->
 
 <!-- tableau id=p151-t143 pages=151 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -5114,7 +4976,6 @@ Les crédits des actions « état-major, médiation et politiques transversales 
 Les résultats sont conformes aux modalités de déversement initialement retenues.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Tourisme Programme n° 223 ANALYSE DES COÛTS PLR 2008 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -5152,7 +5013,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 # PROGRAMME 199
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2008 Régulation économique Programme n° 199 155 -->
 
 ### PROGRAMME 199
 
@@ -5171,7 +5031,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 <!-- /sommaire -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Régulation économique Programme n° 199 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5188,7 +5047,6 @@ Les actions portées par ce programme s’articulent autour de deux grands objec
 - protéger les consommateurs, pour développer la confiance dans l’acte d’achat, et leur assurer le niveau de sécurité des produits échangés ou circulant sur le territoire qu’ils sont en droit d’exiger. L’analyse de l’action des services mobilisés pour assurer un environnement concurrentiel satisfaisant permet de tirer un bilan positif de l’année 2008. Les objectifs ont été atteints, ce que traduisent les résultats des indicateurs concernés, qui dépassent tous leur objectif et qui, pour certains, enregistrent une progression importante par rapport à 2007. Le bilan en matière de lutte contre les pratiques anticoncurrentielles reste bien orienté. La qualité des indices d’ententes détectés par les unités départementales et transmis aux services d’enquêtes spécialisés a continué à s’améliorer, puisqu’ils ont débouché sur une plus grande proportion de suites opérationnelles (indicateur 1.3). De même, la diversification des indices de pratiques anticoncurrentielles s’est poursuivie et la part des indices détectés dans les secteurs à enjeux représentant 50% du PIB (services aux entreprises, éducation, santé, action sociale, activités immobilières et commerce) tend à se rapprocher, globalement, de son poids économique (indicateur 1.4). Ces résultats sont obtenus avec un nombre d’indices détectés qui reste bien supérieur à 550. Les services de contrôle ont davantage eu recours aux mesures administratives, conséquence du renforcement des pouvoirs donnés aux enquêteurs de la DGCCRF par la loi n° 2007-1774 du 17 décembre 2007 portant diverses dispositions d’adaptation communautaire dans les domaines économique et financier (DDAC). La loi n° 2008-3 du 3 janvier 2008 pour le développement de la concurrence au service des consommateurs a étendu le champ d’application de ces pouvoirs aux pratiques déloyales (indicateur 1.2). Les autorités administratives indépendantes maintiennent les bonnes performances des années précédentes. En matière de protection du consommateur et de sécurité du citoyen, les résultats sont largement positifs. Le développement du contrôle des entreprises responsables de la première mise sur le marché des produits (alimentaires ou non alimentaires) pouvant mettre en cause la sécurité du consommateur s’est intensifié. Il s’agit d’une procédure de contrôle « à la source », fondée sur une inspection méthodique et approfondie de l’entreprise et de ses méthodes d’autocontrôle, pour un objectif aval de conformité des produits. Lancé en 2006, le contrôle des entreprises à risque (qui concerne près de 10.000 entreprises) s’est achevé en 2008 conformément au plan de contrôle établi (indicateur 3.1). Une nouvelle procédure de programmation a été mise en place à partir de 2009. Elle adapte la fréquence des contrôles au niveau de risque. Par ailleurs, la DGCCRF qui a amélioré ses procédures d’accueil courant 2007 a rendu au consommateur un service de meilleure qualité, comme l’indique le taux de satisfaction des publics faisant suite à une visite ou un courrier (indicateur 6.1). L’ensemble de ces résultats satisfaisants traduit une importante mobilisation des services sur le terrain, comme en témoigne la part du temps consacrée aux enquêtes qui dépasse sensiblement l’objectif fixé (indicateur 7).
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 199 Régulation économique 157 -->
 
 <!-- tableau id=p157-t151 pages=157 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -5211,7 +5069,6 @@ Les actions portées par ce programme s’articulent autour de deux grands objec
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Régulation économique Programme n° 199 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5244,7 +5101,6 @@ Les actions portées par ce programme s’articulent autour de deux grands objec
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 199 Régulation économique 159 -->
 
 <!-- tableau id=p159-t254 pages=159 lignes="Prévision LFI 2008|Consommation 2008" -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -5273,7 +5129,6 @@ Les actions portées par ce programme s’articulent autour de deux grands objec
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Régulation économique Programme n° 199 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5303,7 +5158,6 @@ Les actions portées par ce programme s’articulent autour de deux grands objec
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 199 Régulation économique 161 -->
 
 <!-- tableau id=p161-t254 pages=161 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -5331,7 +5185,6 @@ Les actions portées par ce programme s’articulent autour de deux grands objec
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Régulation économique Programme n° 199 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -5353,7 +5206,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 199 Régulation économique 163 -->
 
 <!-- tableau id=p163-t236 pages=163 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5391,7 +5243,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Régulation économique Programme n° 199 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5445,7 +5296,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 199 Régulation économique 165 -->
 
 <!-- tableau id=p165-t242 pages=165 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -5464,7 +5314,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Régulation économique Programme n° 199 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -5500,7 +5349,6 @@ Action n°08 (7,26%)
 Action n°09 (19,28%)
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 199 Régulation économique 167 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -5523,7 +5371,6 @@ ACTION n° 08 : Régulation des communications électroniques et des postes (ARC
 ACTION n° 09 : Soutien
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Régulation économique Programme n° 199 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5564,7 +5411,6 @@ ACTION n° 09 : Soutien
 En ce qui concerne l’indicateur 1.1, l’appropriation des nouveaux pouvoirs en matière de suites administratives s’est poursuivie en 2008. Les services ont eu davantage recours aux mesures administratives, actions qui permettent d’obtenir de la part des professionnels en infraction une mise en conformité ou une cessation des agissements illicites ou abusifs dans un délai fixé. Ces mesures ont été privilégiées chaque fois qu’un retour rapide à une situation normale était souhaitable. L’évolution positive de l’indicateur 1.2 s’explique par la mise en place par la DGCCRF, fin avril 2007, d’une procédure de traitement des micro-PAC. Cette procédure vise à apporter une suite, par le biais d'enquêtes simplifiées confiées aux directions régionales et leurs unités départementales, aux indices de pratiques anticoncurrentielles ayant un caractère géographique restreint ou des effets limités. Elle concerne des indices qui auraient fait auparavant l'objet d'un classement compte tenu des moyens à mobiliser au niveau des brigades interrégionales d'enquêtes. Elles donnent lieu à rappel de réglementation si les pratiques sont avérées. Lors de l'élaboration du PAP 2008, l'effet de cette nouvelle procédure ne pouvait pas être évalué, d'autant que le dispositif prévoyait une phase expérimentale jusqu'à la fin de l'année 2007. L’indicateur 1.3 montre que la diversification des indices s’est poursuivie. La part d’indices détectés dans les secteurs à enjeux tend à se rapprocher globalement de leur poids économique. OBJECTIF n° 2 : Rendre des décisions de qualité dans les délais
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 199 Régulation économique 169 -->
 
 ### INDICATEUR 2.1 : Délai moyen de réponse aux demandes d’avis
 
@@ -5608,7 +5454,6 @@ En ce qui concerne l’indicateur 1.1, l’appropriation des nouveaux pouvoirs e
 - Conseil de la concurrence : le résultat est conforme à la cible, mais se dégrade légèrement par rapport à 2007.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Régulation économique Programme n° 199 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### OBJECTIF n° 3 : Développer la couverture du terrain en surveillant les entreprises les plus susceptibles de mettre sur le marché des produits pouvant mettre en cause la sécurité du consommateur
 
@@ -5641,7 +5486,6 @@ Commentaires techniques
 Le taux de satisfaction des publics de la DGCCRF est mesuré sur la base d’un questionnaire accompagné d’une enveloppe préaffranchie pour la réponse, envoyé à la suite d’une demande écrite du public ou remise à la suite d’une visite. Il est obtenu par la moyenne pondérée de quatre critères : rapidité (30%), clarté (30%), documentation (20%) et taux de retour des questionnaires (20%).
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 199 Régulation économique 171 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5662,7 +5506,6 @@ L’indicateur a atteint son objectif de 87%. Si on neutralise le critère du ta
 La réforme sur la régionalisation des services de la DGCCRF a continué à produire ses effets par la rationalisation des tâches de gestion vers les échelons régionaux ou interrégionaux. Ainsi, l’objectif 2008 a été rempli.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5710,7 +5553,6 @@ La réforme sur la régionalisation des services de la DGCCRF a continué à pro
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 199 Régulation économique 173 -->
 
 <!-- tableau id=p173-t113 pages=173 -->
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
@@ -5765,14 +5607,12 @@ En LFI 2008, le plafond d’emplois du programme s’élevait à 3 994 équivale
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 La consommation des emplois du programme, soit 3 772 ETPT, se ventile comme suit entre ses actions. L’action n° 01 « Régulation concurrentielle des marchés » a employé 863 ETPT, soit – 132 ETPT par rapport au plafond d’emplois de cette action, qui correspondent à 23 % de l’ensemble des ETPT du programme. L’action a pour finalité de déterminer et de faire respecter les règles de concurrence afin de favoriser le développement d’un marché ouvert et loyal en luttant contre les pratiques restrictives de concurrence et les pratiques anticoncurrentielles collectives. L’action n° 02 « Protection économique du consommateur » a comporté 1 402 ETPT, soit – 28 ETPT par rapport au plafond d’emplois de cette action, qui correspondent à 37 % de l’ensemble des ETPT du programme. L’action a pour finalité de fixer et de faire respecter les règles relatives à l’information des consommateurs et à la loyauté des pratiques commerciales vis-à-vis des consommateurs. L’action n° 05 « Sécurité du consommateur » comporte 569 ETPT qui correspondent à 15 % de l’ensemble des ETPT du programme. L’action a pour finalité de déterminer et de faire respecter les règles de sécurité relatives à des produits alimentaires ou non alimentaires ou à des prestations de service nécessitant des précautions particulières. L'activité de la DGCCRF en matière de sécurité du consommateur a été importante en 2008, ce qui s’est traduit par une consommation d’emplois plus élevée que prévue sur cette action (+ 121 ETPT). La montée en puissance du contrôle de la première mise sur le marché (CPMM) auquel s’ajoute des actions ponctuelles mais nombreuses liées à des produits industriels (mini-motos, alarme de piscine, mélanine dans des produits laitiers, fumarate de diméthyle…) expliquent en grande partie cette hausse d'activité. L’action n° 06 « Mise en œuvre indépendante du droit de la concurrence (Conseil de la concurrence) » a employé 119 ETPT, soit – 8 ETPT par rapport au plafond d’emplois de cette action et 3 % de l’ensemble des emplois du programme. Le Conseil de la concurrence est une autorité administrative indépendante spécialisée dans l’analyse et la régulation du fonctionnement de la concurrence sur les marchés et œuvrant pour la sauvegarde de l’ordre public économique. L’action n° 07 « Régulation et contrôle des marchés de l’énergie (CRE) » correspond aux effectifs de la Commission de Régulation de l’Énergie, autorité administrative indépendante dont la mission est d’assurer le bon fonctionnement des marchés de l’électricité et du gaz naturel au profit du consommateur final. L’action a employé 128 ETPT, soit - 3 ETPT par rapport au plafond d’emplois inscrit en PAP 2008, qui correspondent à 3 % de l’ensemble des ETPT du programme. L’action n° 08 « Régulation des communications électroniques et des postes (ARCEP) » correspond aux effectifs de l’Autorité de régulation des communications électroniques et des postes, autorité administrative indépendante qui a pour finalité le développement d’une concurrence effective et loyale. L’action comporte 163 ETPT, soit – 11 ETPT par rapport au plafond d’emplois inscrit en PAP 2008, qui correspondent à 4 % de l’ensemble des ETPT du programme. L’action n° 09 « Soutien » a employé 528 ETPT, soit – 161 ETPT par rapport au plafond d’emplois inscrit en PAP 2008, qui correspondent à 14 % des effectifs du programme. L’action regroupe les personnels occupant des fonctions de soutien général (secrétariat, informatique, gestion, communication interne, etc.) tandis que les effectifs occupant des fonctions de soutien opérationnel (contentieux, formation, relations avec les autorités locales ou judiciaires, etc.) sont désormais ventilés dans les actions métiers. RÉPARTITION DES EFFECTIFS
 
 La structure des emplois du programme se caractérise en gestion par une prédominance des agents de catégories A (42 %) et B (35 %). Les écarts avec les données prévues par le PAP sur ce point (39 % d’agents de catégorie A et 35 % d’agents de catégorie B) sont donc limités. Les coûts moyens des agents du programme se sont élevés à 90 256 € pour un agent de catégorie A+, 50 145 € pour un agent de catégorie A, 38 242 € pour un agent de catégorie B et 33 764 € pour un agent de catégorie C. Ces coûts s’entendent rémunérations indiciaires, indemnitaires et cotisations sociales comprises, mais hors contribution employeur au compte d’affectation spéciale « Pensions » et hors prestations sociales. Ces montants sont proches des prévisions inscrites en en PAP 2008.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 199 Régulation économique 175 -->
 
 Pour l’année 2008, les flux d’effectifs sont retracés dans les tableaux ci-après. SORTIES RÉALISÉES EN 2008
 
@@ -5812,7 +5652,6 @@ Les dates moyennes d’entrée sont estimées au mois de mai pour les agents de 
 - des recrutements externes plus importants que prévus afin de compenser des départs à la retraite eux aussi plus nombreux. Le solde entrées/sorties s’établit donc à + 60 ETP en 2008 (hors transferts).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### COÛTS MOYENS PAR CATÉGORIE D’EMPLOIS
 
@@ -5859,7 +5698,6 @@ Pour la catégorie A+, la différence observée s’explique en partie par le fa
 Le PLF 2008 a été construit avec l’hypothèse d’une valeur du point fonction publique identique à celle de 2007 (valeur du point au 1er février 2007 : 54,4113 €). Les hausses de la valeur du point fonction publique intervenues le 1er mars 2008 (+ 0,5 %) et le 1er octobre 2008 (+ 0,3 %) ont représenté une dépense de 0,82 M€ financée par redéploiements au sein du programme. Par ailleurs, l’extension en année pleine de la revalorisation du point fonction publique intervenue au 1er février 2007 (+ 0,8%) a représenté une hausse de 0,12 M€. La garantie individuelle de pouvoir d’achat (GIPA) prévue par le décret n°2008-539 du 6 juin 2008 a été versée à 465 agents du programme pour un coût de 0,33 M€. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4 %) s’est élevé à 5,9 M€.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 199 Régulation économique 177 -->
 
 Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL, avec taux 0,1% sous plafond sécurité sociale et 0,2% sans plafond) a été de 0,8 M€.
 
@@ -5899,7 +5737,6 @@ Les crédits de titre 2 permettent la mise en œuvre de prestations interminist�
 - les allocations aux parents d’enfants handicapés (pour enfants handicapés de moins de 20 ans et pour enfants infirmes poursuivant des études). Le montant total versé en 2008 est de 1,61 M€ pour l’ensemble des deux ministères économique et financier.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### L’ACTION SOCIALE DES MINISTERES ECONOMIQUE ET FINANCIER
 
@@ -5924,7 +5761,6 @@ Les crédits de titre 2 qui lui sont consacrés sont inscrits au sein du program
 L’évolution de + 3 % de la dépense au titre du CAS pensions entre 2007 et 2008 résulte principalement de l’augmentation des taux de cotisation (effet à la hausse) et du transfert sortant de 294 ETPT en LFI 2008 (effet à la baisse).
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 199 Régulation économique 179 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -5991,7 +5827,6 @@ sur 2009
 Précision technique : Le solde des restes à payer fin 2007 (case (1)) a été mis à jour sur la base des données figurant dans les applications informatiques.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6040,7 +5875,6 @@ L’action « régulation concurrentielle des marchés », conduite par la DGCCR
 L’action « protection économique du consommateur », conduite par la DGCCRF, a pour finalité de fixer et de faire respecter les règles relatives à l’information des consommateurs et à la loyauté des pratiques commerciales vis-à-vis des consommateurs.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 199 Régulation économique 181 -->
 
 Les effectifs affectés à cette action sont légèrement inférieurs aux prévisions du projet annuel de performance 2008. Cela s'explique notamment par les vacances d'emploi constatées en 2008 par rapport au plafond d'emploi de la DGCCRF. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6084,7 +5918,6 @@ L'action 2 comprend des dépenses d'intervention en faveur des associations de c
 L'ensemble des associations nationales sont désormais destinataires des subventions aux associations locales qui leur sont affiliées, ce qui leur donne la maîtrise de la répartition de l'enveloppe et permet de simplifier la gestion administrative. Comme en 2007, la DGCCRF a opéré une modulation des subventions versées, en application des conventions pluriannuelles de financement passées, dans lesquelles les associations prenaient des engagements précis en termes de résultat.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Enfin, conformément à la demande du contrôleur budgétaire et comptable ministériel, la subvention allouée au CREDOC est désormais versée nette de toute taxe sur la valeur ajoutée. Son montant a donc été ramené à 844 552 €. ACTION n° 05 : Sécurité du consommateur
 
@@ -6127,7 +5960,6 @@ Les crédits de fonctionnement de l'action 5 portent exclusivement sur les créd
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 199 Régulation économique 183 -->
 
 Les crédits consommés correspondent à la réalisation des études menées par la commission de sécurité des consommateurs dans le cadre de sa mission de recensement des accidents et des risques de la vie courante. ACTION n° 06 : Mise en oeuvre indépendante du droit de la concurrence (Conseil de la concurrence)
 
@@ -6171,7 +6003,6 @@ De même, les dépenses informatiques sont légèrement inférieures aux prévis
 - 179 K€ d’achat de matériel : renouvellement et extension du parc bureautique, renouvellement des serveurs et divers éléments du réseau.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### Dépenses logistiques
 
@@ -6210,7 +6041,6 @@ Les frais de mission, de représentation et de réception s’élèvent à 207 K
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 199 Régulation économique 185 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6245,7 +6075,6 @@ La totalité des crédits LFI disponibles en AE après régulation et mise en r�
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6288,7 +6117,6 @@ s’élèvent à 0,80 M€ en AE et 0,75CP. Les dépenses d’immobilier représ
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 199 Régulation économique 187 -->
 
 <!-- tableau id=p187-t160 pages=187 -->
 - **Titre** : EFFECTIFS
@@ -6324,7 +6152,6 @@ Les dépenses de fonctionnement communes aux trois actions de la DGCCRF ("régul
 Ces dépenses correspondent à trois postes principaux de dépenses : Poste n°1 : Les dépenses relatives au plateau technique de base (loyers, fluides, nettoyage, entretien et aménagement des locaux…) s'élèvent à 12, 2 M€. Parmi ces dépenses, il convient de souligner l'importance du poste Loyers (6,06 M€), ainsi que celui des Loyers budgétaires (1,7 M€). Environ 40 % du parc immobilier de la DGCCRF est locatif. Le parc pouvait jusqu'à présent être considéré comme stable, les réformes liées à la réorganisation territoriale de l'Etat auront, toutefois, un impact important. Les autres postes d'importance sont les charges, locatives ou de copropriété (1,6 M€), le nettoyage des locaux (0,7 M€) ou encore le carburant (0,7 M€). Poste n°2 : Les dépenses relatives aux missions (frais de déplacement, parc automobile, frais de téléphonie, frais postaux et dépenses informatiques…), pour un montant de 7,7 M€. Parmi ces dépenses, il convient de souligner l'importance des postes frais de déplacement (transport, logement, nourriture – 1,2 M€), téléphonie (fixe et mobile – 0,7 M€), réseaux de télécoms (0,6 M€) et frais postaux (0,6 M€).
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Régulation économique Programme n° 199 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Poste n°3 : Les dépenses relatives au cadre de travail (achats de mobilier, de matériels, frais de changement de résidence, versement au FIPHFP…), pour un montant de 1 M€. La contribution de la DGCCRF au FIPHFP représente 25 % des dépenses.
 
@@ -6366,7 +6193,6 @@ Les dépenses d'investissement de la DGCCRF sont supérieures aux prévisions fi
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 199 Régulation économique 189 -->
 
 ## OPÉRATEURS
 
@@ -6416,7 +6242,6 @@ Avertissement
 L'INC a été supprimé de la liste des opérateurs de l'État à compter du 1er janvier 2009, car il ne remplit pas un des trois critères cumulatifs fixés par l'annexe 7 de la circulaire de la direction du budget du 26 février 2008 (son financement n'est pas majoritairement assuré par l'État). Il n'apparait donc plus dans le projet annuel de performance 2009. Les tableaux n'ont été complétés que pour la réalisation 2007.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Régulation économique Programme n° 199 OPÉRATEURS PLR 2008 -->
 
 Il est précisé que le nombre d'ETP rémunérés par l'INC pour l'année 2008 s'élevait à 69,5 ETP, soit 76 effectifs physiques.
 
@@ -6439,7 +6264,6 @@ L'INC, établissement public industriel et commercial, est financé à 24 % par 
 - essais ou études comparatives sur des produits ou services : 15 % - documentation, fiches pratiques, études et conseil aux associations et autres entités consuméristes : 33 % - publication INC Hebdo : 7 % - actions de formation : 3 % - émission de télévision « Consomag » : 14 % - Internet : 5 % - actions éducatives et autres prestations de service public : 15 % - accueil et réponses au courrier : 8 %. Les charges de personnel ont augmenté de 3,8 % en 2008 et la durée moyenne du crédit fournisseurs est passée de 31 jours en 2007 à 35 jours en 2008, le progrès restant toutefois sensible par rapport à 2005 (117 jours).
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 199 Régulation économique 191 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6632,7 +6456,6 @@ Soutien
 Soutien
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Régulation économique Programme n° 199 ANALYSE DES COÛTS PLR 2008 -->
 
 <!-- tableau id=p192-t147 pages=192 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -6683,7 +6506,6 @@ L’action « soutien » du programme comprend :
 - 16 % pour l’action « sécurité du consommateur ».
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 199 Régulation économique 193 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6715,7 +6537,6 @@ Modalités de déversement
 Pour la mise en œuvre du régime de contrôle applicable à la politique commune de la pêche, la direction des pêches maritimes et de l’aquaculture du ministère de l’agriculture et de la pêche reçoit l’appui des services de la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF). Dans ce cadre le programme « Gestion durable de l’agriculture, de la pêche et développement rural » de la mission « Agriculture, pêche, forêt et affaires rurales » reçoit les déversements des moyens correspondant depuis l’action « Sécurité du consommateur ». Le montant de ce déversement découle du dénombrement des agents qui participent au contrôle des pêches via l'outil de suivi de l'activité des agents de la DGCCRF. Les estimations budgétaires résultent pour le personnel de l'application de coûts moyens budgétaires. Le même principe a été retenu pour les crédits hors titre 2 pour lesquels un taux moyen budgétaire a été retenu. Les coûts de fonctionnement représentent environ 10 % des coûts salariaux. Les crédits des actions « état-major, médiation et politiques transversales », « promotion des politiques économiques, financières et de l’emploi » et « prestations d’appui et de support » du programme « Conduite et pilotage des politiques économique et financière » sont ventilés dans les différents programmes de politique publique du ministère du budget, des comptes publics et de la fonction publique (MBCPFP), d’une part, et du ministère de l’économie, de l’industrie et de l’emploi (MEIE), d’autre part. Toutefois, notamment en application de recommandations du comité interministériel d’audit des programmes (CIAP), ne sont pas réparties les fonctions d’état-major (cabinets ministériels, secrétariat général, agence centrale des achats, médiateur et haut fonctionnaire de défense et de sécurité), les fonctions de pilotage, le personnel mis à disposition d’autres administrations et les subventions versées dans le cadre de conventions à des organismes extérieurs qui ne participent pas au soutien des programmes de politique du MEIE ou du MBCPFP. De même les crédits des actions « expertise, audit, évaluation et contrôle » et « contribution au respect du droit et à la sécurité juridique » ne sont pas ventilés car leurs activités vers une multitude de bénéficiaires couvrent des montants peu significatifs. Les crédits ventilés dans le programme « Régulation économique » correspondent au soutien des effectifs de la DGCCRF contribuant à ce programme. La répartition est effectuée selon la méthode décrite supra pour la ventilation des crédits relatifs aux moyens de gestion, au prorata des ETPT.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Régulation économique Programme n° 199 ANALYSE DES COÛTS PLR 2008 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6747,7 +6568,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 199 Régulation économique 195 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 

@@ -59,7 +59,6 @@ Une forte hausse, comme proposé ici, mettrait de suivre ces objectifs de santé
 1/2
 
 <!-- p. 2 -->
-<!-- entete-page: APRÈS ART. 13 N° AS192 -->
 
 Le montant de la contribution prend en compte la quantité de sucre par litre de boisson afin d’inciter les producteurs à la réduire dans leurs recettes.
 

@@ -44,7 +44,6 @@ Voir les numéros :
 Sénat : 710, 801, 802 et T.A. 158 (2022-2023) Assemblée nationale : 1528.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 ## SOMMAIRE
 
@@ -71,7 +70,6 @@ Sénat : 710, 801, 802 et T.A. 158 (2022-2023) Assemblée nationale : 1528.
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 ### Article 8 bis B : Autoriser une convention conclue entre deux entreprises à organiser, à
 
@@ -105,7 +103,6 @@ Sénat : 710, 801, 802 et T.A. 158 (2022-2023) Assemblée nationale : 1528.
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 # AVANT-PROPOS
 
@@ -126,7 +123,6 @@ Avec la création du réseau France Travail, l’ambition est de réunir, dans l
 L’accompagnement global des demandeurs d’emploi, dans le cadre d’un contrat d’engagement, suppose une transformation majeure du service public de l’emploi, dont Pôle emploi, devenu l’opérateur France Travail, sera un acteur essentiel aux côtés des deux opérateurs spécialisés, les missions locales et les Cap emploi. Au-delà de leurs prérogatives en matière d’accompagnement social et de
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 # formation, les collectivités territoriales auront la charge de piloter, dans les territoires, ce nouveau service public qui fédérera tous les acteurs de l’insertion, organismes publics, associations ou entreprises, présents sur leurs territoires.
 
@@ -149,7 +145,6 @@ L’article 2 introduit un nouveau contrat d’engagement réciproque commun à 
 # L’article 2 bis, introduit par la commission des affaires sociales, enrichit le contenu des offres d’emploi afin d’y inclure des éléments précisant l’environnement de travail de l’entreprise et les possibilités d’organisation du poste visé par l’offre.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 L’article 3 tire les conclusions, dans le code de l’action sociale et des familles, des nouvelles mesures relatives à l’accompagnement des bénéficiaires du RSA et rénove le régime des droits et des devoirs de ces bénéficiaires en introduisant une nouvelle sanction, plus graduelle dite de « suspension-remobilisation ».
 
@@ -168,7 +163,6 @@ L’article 5 transforme Pôle emploi, opérateur central du service public de l
 L’article 6 crée une nouvelle catégorie d’organismes spécialisés dans le repérage et l’accompagnement spécifique des personnes les plus éloignées de l’emploi afin de donner un cadre juridique à l’action de ces structures de nature diverse et de les intégrer au réseau susmentionné.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 L’article 7 améliore la coordination entre les politiques régionales de formation professionnelle et les interventions ponctuelles et subsidiaires de l’État en matière de formations émergentes ou dans le cadre de plans nationaux de formation. Il ouvre également la possibilité de développer, avec l’accord des régions, une offre nationale de formation à distance et aménage, pour la rendre plus accessible, la préparation opérationnelle à l’emploi.
 
@@ -191,14 +185,12 @@ L’article 8 bis B inscrit dans la loi la règle selon laquelle la portabilité
 - L’article 10, premier des deux articles du titre IV, modifie l’architecture de la gouvernance de la politique d’accueil du jeune enfant dans une double perspective : la clarification des rôles et des missions des acteurs aux échelons national et local, d’une part ; l’instauration de nouveaux leviers d’action et la rénovation des leviers existants au profit de ces acteurs, d’autre part.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 # L’article 10 bis, introduit par la commission, rénove le régime d’inspection et de contrôle des modes d’accueil du jeune enfant.
 
 - L’article 11, unique article du titre V, habilite le Gouvernement à prendre par ordonnance, dans un délai de six mois à compter de la promulgation de la loi, les mesures nécessaires à son adaptation dans les outre-mer.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 # COMMENTAIRE DES ARTICLES
 
@@ -225,7 +217,6 @@ Enfin, le III dispose que les prestations d’accompagnement en matière d’emp
 (1) Amendements AS974 et AS994.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 Il prévoit que les personnes en relation avec le service public de l’emploi sont informées sans délai des décisions individuelles favorables ou défavorables qui les concernent. Les décisions individuelles prises par les organismes participant au service public de l’emploi sont notifiées et motivées. Les motivations exigées sont écrites et comportent l’énoncé des considérations de droit et de fait qui constituent le fondement de la décision.
 
@@ -250,7 +241,6 @@ L’article 1er vise d’une part, à inscrire en qualité de demandeurs d’emp
 (1) Article 7 du règlement d’assurance chômage du 26 juillet 2019.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 L’article L. 5411-2 impose aux demandeurs d’emploi de renouveler périodiquement leur inscription selon des modalités fixées par arrêté du ministre chargé de l’emploi et la catégorie dans laquelle ils ont été inscrits. Ils doivent également porter à la connaissance de Pôle emploi les changements affectant leur situation susceptibles d’avoir une incidence sur leur inscription comme demandeurs d’emploi.
 
@@ -279,7 +269,6 @@ D’après les données fournies par la Dares, en juillet 2023, les catégories 
 (1) Dares, « Les demandeurs d’emploi inscrits à Pôle emploi », 25 août 2023.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 # qui intervient dans le cadre d’un mandat de service public pluriannuel, a-t-elle accompagné plus de 156 000 cadres et jeunes diplômés en 2022 (1).
 
@@ -302,7 +291,6 @@ D’après les données fournies par la Dares, en juillet 2023, les catégories 
 (1) Étude d’impact accompagnant le projet de loi, p. 20. (2) Étude d’impact accompagnant le projet de loi, p. 20. (3) Ibid. (4) Drees, Minima sociaux et prestations sociales, 2022.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 - l’accompagnement « global » en partenariat avec les conseils départementaux pour assurer un suivi conjoint des professionnels de l’action sociale et du conseiller Pôle emploi.
 
@@ -329,7 +317,6 @@ Dans leur rapport comparant des services publics de l’emploi de différents pa
 (1) IGF-Igas, « Comparaison des services publics de l’emploi de différents pays européens », février 2022, p. 42. (2) Désignés couramment par le terme de « NEET ».
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 - Les allocataires du RSA sollicitent d’abord, par définition, une demande de revenu, « des moyens convenables d’existence » (article L. 262-1 du code de l’action sociale et des familles) qui valent entrée dans le parcours d’insertion. Cette demande est assortie de « droits et devoirs du bénéficiaire » en vertu des articles L. 262-27 à L. 262-39 du même code.
 
@@ -356,7 +343,6 @@ D’un point de vue qualitatif, il apparaît que les orientations proposées dif
 - Enfin, le RSA a pour particularité d’être un minimum social familialisé, défini de façon forfaitaire sur la base des ressources perçues par l’ensemble des personnes membres du foyer du demandeur de l’aide contrairement à l’allocation d’aide au retour à l’emploi. L’un des objectifs du RSA étant de favoriser l’insertion sociale et professionnelle des personnes qui le perçoivent, le droit à l’accompagnement et, le cas échéant, les devoirs associés s’appliquent à
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 # l’allocataire mais aussi à son conjoint, concubin ou partenaire lié par un pacte civil de solidarité dont les revenus sont pris en compte dans le calcul de l’allocation pour le foyer.
 
@@ -377,7 +363,6 @@ Enfin, le délai entre l’inscription et la première action d’accompagnement
 - le manque de moyens des agents, qui peuvent suivre jusqu’à 100 personnes pour les conseillers en missions locales et près de 450 personnes en moyenne chez Pôle emploi. À titre de comparaison, les conseillers des services (1) Drees, Minima sociaux et prestations sociales, 2022. (2) Le projet personnalisé d’accès à l’emploi défini à l’article L. 5411-6-1 du code du travail élaboré et actualisé conjointement par le demandeur d’emploi et Pôle emploi retrace ainsi « les actions que Pôle emploi s’engage à mettre en œuvre dans le cadre du service public de l’emploi, notamment en matière d’accompagnement personnalisé et, le cas échéant, de formation et d’aide à la mobilité ». (3) Cour des comptes, Rapport public thématique d’évaluation de politique publique, Le revenu de solidarité active, janvier 2022, p. 42.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 # publics de l’emploi en Allemagne, au Danemark ou en Flandre n’assurent le suivi que de 100 à 150 demandeurs d’emploi (1) ;
 
@@ -406,7 +391,6 @@ Tout d’abord, l’article 1er refonde la liste d’inscription des demandeurs 
 (1) Rapport Igas, Comparaison des services publics de l’emploi de différents pays européens, op.cit., p. 31. (2) Étude d’impact accompagnant le projet de loi, p. 24. (3) Proposition n° 1 de la mission de préfiguration France Travail, synthèse de la concertation, avril 2023.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 # 4° La personne qui sollicite un accompagnement par un organisme de placement spécialisé dans l’insertion professionnelle des personnes handicapées (Cap emploi).
 
@@ -427,7 +411,6 @@ Le 2° du I introduit ainsi une nouvelle section 1 bis au sein du chapitre Ier d
 (1) Avis n° 407.112 du Conseil d’État sur le projet de loi pour le plein emploi, point 5, 1er juin 2023, p. 2.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 - L’article L. 5411-5 définit les modalités d’orientation des demandeurs d’emploi vers les organismes chargés de leur accompagnement.
 
@@ -450,7 +433,6 @@ Le III précise le cadre dans lequel s’inscrit l’orientation des demandeurs 
 (1) Mission de préfiguration France Travail, synthèse de la concertation précitée, p. 35. (2) Avis n° 407.112 du Conseil d’État précité, point 6, p. 3. (3) Étude d’impact accompagnant le projet de loi, pp. 32-33.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 # logement et de garde d’enfant. En effet, les freins périphériques que peuvent rencontrer les demandeurs d’emploi dans leur démarche d’insertion professionnelle ne doivent pas être occultés.
 
@@ -475,7 +457,6 @@ Un décret, pris après avis du comité France Travail, fixe les conditions dans
 - L’article L. 5411-5-1 prévoit, en son I, que l’organisme référent chargé d’accompagner le demandeur d’emploi réalise conjointement avec lui un diagnostic global de sa situation, suivant un référentiel défini par le comité national France (1) Dans son point 7, le Conseil d’État rappelle que l’article 21 de la Constitution permet de confier à une autorité de l’État autre que le Premier ministre le soin de fixer des normes permettant de mettre en œuvre une loi dès lors que cette habilitation ne concerne que des mesures de portée limitée tant par leur champ d’application que par leur contenu.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 Travail. Ce diagnostic global s’inscrit dans la continuité de l’inscription et de l’orientation désormais facilitées et aux délais raccourcis. Il vise à identifier avec la personne ses besoins et les contraintes personnelles éventuelles qu’elle rencontre freinant son insertion dans l’emploi.
 
@@ -506,7 +487,6 @@ En deuxième lieu, elle a adopté un amendement de M. Philippe Mouiller (groupe 
 # Ensuite, elle a tenu à préciser que les critères d’orientation du demandeur d’emploi vers l’organisme référent chargé d’assurer son accompagnement sont définis par les collectivités territoriales, l’État et les partenaires sociaux dans le cadre du comité national France Travail, puis approuvés par le ministre, plutôt qu’ils soient fixés par arrêté ministériel après un simple avis du comité national.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 Suivant la même logique, elle a proposé que la liste des informations devant être transmises et la périodicité de leur transmission soient fixées par les collectivités territoriales, l’État et les partenaires sociaux dans le cadre du comité national France Travail, puis approuvées par le ministre, plutôt qu’elles soient fixées unilatéralement par arrêté ministériel.
 
@@ -521,7 +501,6 @@ Sur proposition de la rapporteure, elle a précisé que les décisions de réori
 - Sur proposition du rapporteur (3), elle a, en partie, réécrit le second alinéa du I de l’article L. 5411-5-1 afin d’harmoniser sa rédaction avec celle du premier (1) Amendements AS1470, AS842, AS997, AS1119, AS1238, AS1253, AS1268 et AS1295. (2) Amendement AS70. (3) Amendement AS1471.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 alinéa du III, ces deux alinéas faisant référence aux difficultés particulières potentiellement rencontrées par le demandeur d’emploi. Elle a ainsi introduit la « garde d’enfant » comme une difficulté pouvant faire temporairement obstacle à la recherche d’emploi ainsi que la « mobilité » par l’adoption d’un sous-amendement de M. Arthur Delaporte et plusieurs de ses collègues du groupe Socialistes et apparentés (1) avec avis favorable du rapporteur. En cohérence, elle a ainsi ajouté parmi les difficultés devant être prises en compte au moment de la décision d’orientation « la situation de proche aidant », sur proposition du rapporteur (2), et la « mobilité », sur propositions identiques de Mme Justine Gruet et plusieurs de ses collègues du groupe Les Républicains ainsi que de MM. Pierre Dharréville et Yannick Monnet (groupe Gauche démocrate et républicaine - NUPES) (3).
 
@@ -534,7 +513,6 @@ alinéa du III, ces deux alinéas faisant référence aux difficultés particuli
 (1) Sous-amendement AS1502. (2) Amendement AS1472. (3) Amendements AS530 et AS820. (4) Amendement AS231. (5) Amendements AS1456, AS1248 et AS1263.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 # Article 2 Redéfinir les droits et devoirs des demandeurs d’emploi
 
@@ -561,7 +539,6 @@ Dans le détail, le PPAE précise, en tenant compte de la formation du demandeur
 (1) Article 1er de la loi n° 2008-758 du 1er août 2008 relative aux droits et devoirs des demandeurs d’emploi. (2) Circulaire DGEFP n° 2008-18 du 5 novembre 2008 relative à la mise en œuvre du projet personnalisé d’accès à l’emploi et à l’offre raisonnable d’emploi.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 # faciliter son retour à l’emploi, notamment en matière d’accompagnement personnalisé et, le cas échéant, de formation et d’aide à la mobilité. Il doit s’agir d’un plan individualisé.
 
@@ -592,7 +569,6 @@ Le PPAE est actualisé périodiquement. À cette occasion, les éléments consti
 (1) Article 46 de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels. (2) Voir commentaire de l’article 1er.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 ## Un premier bilan d’étape encourageant pour le contrat d’engagement jeune
 
@@ -629,7 +605,6 @@ En application des articles L. 262-35 et L. 262-36 du code de l’action sociale
 # Ce dispositif est décrit au commentaire de l’article 3.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 # b. Un régime de sanctions distinct
 
@@ -672,7 +647,6 @@ Source : données fournies par Pôle emploi aux rapporteurs.
 (1) Avis n° 407.112 du Conseil d’État précité, point 8, p. 4.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 # La part des radiations à la suite du refus de deux offres raisonnables d’emploi est extrêmement résiduelle puisque 139 radiations seulement ont été prononcées pour ce motif en 2022 (1).
 
@@ -711,7 +685,6 @@ La radiation entraîne l’impossibilité d’obtenir une nouvelle inscription p
 - pour les jeunes engagés en CEJ et inscrits comme demandeurs d’emploi, les modalités de sanction spécifiques au contrat d’engagement priment sur celles (1) Données fournies par Pôle emploi aux rapporteurs. (2) Décret n° 2022-199 du 18 février 2022 relatif au contrat d’engagement jeune et portant diverses mesures d’application de l’article 208 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 # applicables aux demandeurs d’emploi, sauf en cas de fraudes, si le jeune perçoit également l’allocation d’aide au retour à l’emploi ;
 
@@ -742,7 +715,6 @@ L’intitulé de la section 2 du chapitre Ier du titre Ier du livre IV de la cin
 (1) Igas, Évaluation d’étape de l’accompagnement des jeunes dans le cadre du contrat engagement jeune, mars 2023, p. 7. (2) Mission de préfiguration France Travail, synthèse de la concertation précitée, p. 20.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 # avec l’organisme référent vers lequel elle a été orientée un contrat d’engagement dans un délai fixé par décret. Ce contrat d’engagement est périodiquement actualisé dans les mêmes formes.
 
@@ -765,7 +737,6 @@ Sur le modèle du PPAE, le contrat d’engagement, élaboré en fonction des bes
 (1) Avis n° 407.112 du Conseil d’État précité, point 8, p. 3. (2) Conseil d’État, 28 décembre 2018, n° 411846.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 - si le projet professionnel du demandeur d’emploi comporte la recherche d’une activité salariée et si ce projet est « suffisamment établi », le contrat d’engagement définit dès lors les éléments constitutifs de l’ORE que le demandeur est tenu d’accepter ;
 
@@ -788,7 +759,6 @@ Le a du 4° du I renomme la section 1 du chapitre VI du titre II du livre IV de 
 Lors des auditions, la question des modalités de contrôle a pu être soulevée, certains acteurs plaidant pour une consolidation de l’approche globale du « contrôle de la recherche d’emploi », moins automatique et plus en phase avec la situation propre des demandeurs d’emploi, développée par des équipes spécialisées de Pôle depuis quelques années. Cette ambition rejoint l’une des propositions de la mission de préfiguration préconisant de « déployer des équipes territoriales pluridisciplinaires dédiées au contrôle des engagements afin de rendre le régime de sanctions plus adapté aux situations et plus effectif » (1). En l’état actuel des débats, il n’est, néanmoins, pas apparu opportun de reprendre cette proposition dans le cadre du projet de loi ayant vocation à poser un cadre plus général du régime des droits et devoirs.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 # Il est à préciser que les typologies de sanctions actuellement prévues dans le code du travail sont maintenues. Seules les mesures relatives aux bénéficiaires du RSA font l’objet d’une révision à l’article 3 du projet de loi.
 
@@ -807,7 +777,6 @@ Lors de son audition, le haut-commissaire Thibaut Guilluy a mis en garde contre 
 (1) Proposition n° 68 de la mission de préfiguration France Travail.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 - Le III précise que l’opérateur France Travail, le président du conseil départemental et les missions locales peuvent, par convention, organiser des modalités conjointes de contrôle.
 
@@ -840,7 +809,6 @@ Pour chaque demandeur d’emploi dont il assure, à cette date, l’accompagneme
 - Outre des amendements rédactionnels et de coordination, la commission des affaires sociales a, comme sur l’ensemble des articles du projet de loi, modifié la dénomination de l’opérateur France Travail pour maintenir la dénomination actuelle de Pôle emploi.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 - Elle a, de surcroît, fait évoluer le texte sur plusieurs points en commission.
 
@@ -859,7 +827,6 @@ Ils ont ensuite précisé, par l’adoption de deux amendements identiques de Mm
 Enfin, ils ont adopté – avec un avis défavorable du Gouvernement – un amendement de Mme Brigitte Nicoleau (groupe Les Républicains) proposant d’une part, d’élargir l’information sur le contrôle des engagements des demandeurs d’emploi à tous les comités France Travail et non seulement aux comités départementaux et d’autre part, d’étendre l’objet de cet échange d’information aux résultats de contrôle en plus de la mise en œuvre de ce contrôle.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 ## 4. Les modifications apportées par la commission
 
@@ -874,7 +841,6 @@ Enfin, ils ont adopté – avec un avis défavorable du Gouvernement – un amen
 - Enfin, toujours sur proposition du rapporteur (4), elle a supprimé le 6° de l’article L. 5135-2 du code du travail, introduit par le Sénat, au motif que cette (1) Amendement AS126. (2) Amendements AS1483, AS1225 et AS1264. (3) Amendement AS1477. (4) Amendement AS1481.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 disposition visant à permettre aux prescripteurs habilités de l’insertion par l’activité économique de prescrire les périodes de mise en situation en milieu professionnel définies à l’article L. 5135-2 du code du travail est déjà possible dans le cadre d’une convention conclue avec les acteurs du service public de l’insertion et de l’emploi.
 
@@ -899,7 +865,6 @@ Il insère un nouvel article L. 5331-5-1 au sein du code du travail qui dispose 
 (1) Amendements AS1456, AS1248 et AS1263. (2) Amendement AS1287.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 # Article 3 Renforcer les droits et devoirs des bénéficiaires du revenu de solidarité active
 
@@ -928,7 +893,6 @@ Le RSA est une allocation différentielle, familialisée, qui complète les ress
 (1) Loi n° 2008-1249 du 1er décembre 2008 généralisant le revenu de solidarité active et réformant les politiques d’insertion. (2) Loi n° 88-1088 du 1er décembre 1988 relative au revenu minimum d’insertion. (3) Au 1er avril 2023, son montant s’élève à 1 040,56 euros pour une personne avec un enfant.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 <!-- tableau id=p038-t096 pages=38 -->
 - **Titre** : MONTANTS FORFAITAIRES AU 1ER AVRIL 2023
@@ -969,7 +933,6 @@ Au total, avec une dépense d’allocation s’élevant à 11,7 milliards d’eu
 (1)  Le financement et la gestion du RSA ont été recentralisés de manière pérenne dans trois collectivités d’outre-mer : la Guyane, Mayotte et La Réunion. Trois départements sont en phase d’expérimentation : la Seine-Saint-Denis et les Pyrénées-Orientales depuis le 1er janvier 2022 et l’Ariège depuis le 1er janvier 2023.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 # (10,4 milliards), l’aide sociale à l’enfance (8,3 milliards) et l’aide sociale aux personnes handicapées et en perte d’autonomie (8,1 milliards) (1).
 
@@ -996,7 +959,6 @@ Le RSA étant une allocation familialisée, les mêmes droits et devoirs s’app
 (1) Cour des comptes, Le revenu de solidarité active, rapport public thématique précité, pp. 47-48. (2) Article D. 262-65 du code de l’action sociale et des familles. (3) Drees, Minima sociaux et prestations sociales, édition 2022. (4) Article L. 262-27 du code de l’action sociale et des familles.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 # Le président du conseil départemental tient compte de la situation du bénéficiaire dans le choix de l’orientation :
 
@@ -1027,7 +989,6 @@ Organismes du SPE autres que Pôle emploi
 Source : Drees, Enquête OARSA, 2021.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 - L’organisme vers lequel le bénéficiaire du RSA a été orienté désigne le référent unique chargé de le suivre. La contractualisation des droits et devoirs est formalisée :
 
@@ -1057,7 +1018,6 @@ Le régime de sanctions relève de la compétence du président du conseil dépa
 (1) Voir le commentaire de l’article 2. (2) Article R. 262-28 du code de l’action sociale et des familles.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 - En application de l’article L. 262-37 du code de l’action sociale et des familles, la suspension s’applique dans les situations suivantes :
 
@@ -1082,7 +1042,6 @@ La sanction ne peut intervenir sans que le bénéficiaire, assisté à sa demand
 (1) Article L. 262-38 du code de l’action sociale et des familles.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 # b. Un cadre jugé insatisfaisant qui a déjà fait l’objet d’évolutions et d’expérimentations
 
@@ -1101,7 +1060,6 @@ La sanction ne peut intervenir sans que le bénéficiaire, assisté à sa demand
 (1) Cour des comptes, Le revenu de solidarité active, rapport public thématique, janvier 2022. (2) Cour des comptes, Le revenu de solidarité active, rapport public thématique précité, p. 119.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 #### DÉLAIS D’ORIENTATION DES BÉNÉFICIAIRES DU RSA EN 2019
 
@@ -1116,7 +1074,6 @@ Source : commission des affaires sociales.
 25 % dans le Pas-de-Calais.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 Par ailleurs, le nombre de réorientations qui permettraient de corriger une mauvaise trajectoire pour permettre un accompagnement plus cohérent du bénéficiaire est extrêmement résiduel puisque selon la Drees, seules 6 % des personnes ont connu un changement de type d’accompagnement en 2021 (1).
 
@@ -1141,7 +1098,6 @@ En effet, seuls 48 % des bénéficiaires orientés disposent effectivement d’u
 (1) Drees, Minima sociaux et prestations sociales, édition 2022.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 # L’une des mesures phares (1) pour renforcer l’accompagnement des bénéficiaires du RSA se traduit par deux objectifs quantitatifs :
 
@@ -1164,7 +1120,6 @@ Cette mesure relativement couronnée de succès s’inscrit, par ailleurs, dans 
 (1) Mesure 3.8 : pour généraliser l’accompagnement vers l’emploi des allocataires, un État garant du service public de l’insertion : renforcement des droits et devoirs et obligation contractualisée avec les départements de réaliser sous un mois l’instruction de la demande et l’orientation de tout nouveau bénéficiaire. (2) Comité d’évaluation de la stratégie nationale de prévention et de lutte contre la pauvreté, rapport 2022, juillet 2022. (3) Évaluation de l’expérimentation sur 14 territoires d’un service public de l’insertion et de l’emploi (SPIE), mars 2022.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 #### LES DIX-HUIT TERRITOIRES PILOTES DE L’EXPÉRIMENTATION
 
@@ -1185,7 +1140,6 @@ La mise en œuvre de cette expérimentation déployée depuis le printemps 2023 
 - un ciblage exhaustif de l’ensemble des bénéficiaires du RSA sur un bassin de vie donné ;
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 - une orientation accélérée et facilitée sur la base d’un référentiel d’orientation partagé ;
 
@@ -1210,7 +1164,6 @@ Le Gouvernement a fait le choix aux articles 1er et 2 de créer un contrat d’e
 (1) Avis n° 407.112 du Conseil d’État précité, point 11, p. 5.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 # a. L’inscription des engagements des bénéficiaires du RSA dans le droit commun des demandeurs d’emploi
 
@@ -1235,7 +1188,6 @@ Suivant les préconisations de la mission de préfiguration qui fait le constat 
 (1) Article D. 262-25. (2) Voir le commentaire de l’article 2. (3) Mission de préfiguration France Travail, synthèse de la concertation précitée, p. 20.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 # i. La « suspension-remobilisation »
 
@@ -1268,7 +1220,6 @@ Afin de clarifier l’articulation entre les deux sanctions, le terme actuel de 
 Le III de l’article L. 262-37 dispose que la durée et le montant des décisions de suspension et de suppression sont fixés au regard de la situation particulière du bénéficiaire, dont notamment la composition de son foyer, et en fonction de la nature et de la fréquence des manquements constatés. Interpelé sur ce point lors des
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 # travaux préparatoires, le rapporteur insiste sur la reconduction des garanties actuelles existantes pour le bénéficiaire.
 
@@ -1291,7 +1242,6 @@ Si le président du conseil départemental statue lui-même, il ne pourra prendr
 - dans le cas d’une suppression, le président du conseil départemental ne peut prendre une mesure plus sévère que celle proposée par l’opérateur sans que le bénéficiaire ait été préalablement mis en demeure de faire connaître ses observations et que l’avis de l’équipe pluridisciplinaire ait été recueilli.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 Dans tous les cas où le président du conseil départemental prononcera une sanction à l’égard d’un bénéficiaire du RSA dont l’opérateur France Travail est l’organisme référent, il devra informer ce dernier de la nature, de la durée et du montant de la sanction qu’il a prononcée.
 
@@ -1314,7 +1264,6 @@ L’option de confier la compétence d’orientation pour tous les demandeurs d�
 (1) Avis n° 407.112 du Conseil d’État précité, point 13, p. 6.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 # Cette disposition vise à s’assurer d’une orientation accélérée des bénéficiaires du RSA en comparaison avec les délais trop longs et trop hétérogènes selon les départements constatés aujourd’hui.
 
@@ -1341,7 +1290,6 @@ L’option de confier la compétence d’orientation pour tous les demandeurs d�
 L’article L. 262-42 du code de l’action sociale et des familles est complété afin de prévoir que dans le cadre de la participation du département au réseau France Travail, le président du département partage avec les autres membres du réseau les données à caractère personnel nécessaires à l’identification des bénéficiaires du RSA, en particulier celles relatives à l’orientation et à l’accompagnement (12° du I).
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 En outre, l’article L. 263-4-1 du même code, introduit par la loi relative à la différenciation, la décentralisation, la déconcentration du 21 février 2022 (1), qui prévoit une action coordonnée des acteurs de l’insertion pour fournir un accompagnement personnalisé aux personnes rencontrant des difficultés sociales et professionnelles ainsi que des échanges de données à caractère personnel entre ces acteurs afin de favoriser la complémentarité des actions engagées est ainsi modifié (14° du I) :
 
@@ -1364,7 +1312,6 @@ Le 1° du II prend les dispositions nécessaires pour adapter dans ces collectiv
 (1) Article 168 de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale. (2) Article 43 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022. (3) Article 132 de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 ## 3. Les modifications apportées par le Sénat
 
@@ -1385,7 +1332,6 @@ Enfin, elle a adopté un amendement de la rapporteure prévoyant que le décret 
 - En séance publique, les sénateurs ont adopté un amendement du Gouvernement – avec avis favorable de la commission – rétablissant le principe selon lequel le silence du président du conseil départemental dans un délai donné vaudra accord de la sanction de suspension du RSA.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 ## 4. Les modifications apportées par la commission
 
@@ -1404,7 +1350,6 @@ Enfin, elle a adopté un amendement de la rapporteure prévoyant que le décret 
 (1) Amendement AS487. (2) Amendement AS1277. (3) Amendement AS1478. (4) Amendements AS1479 et AS1274. (5) Amendements AS1456, AS1248 et AS1263.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 ## TITRE II UN RENFORCEMENT DES MISSIONS DES ACTEURS AU SERVICE DU PLEIN EMPLOI GRÂCE À UNE ORGANISATION RÉNOVÉE ET UNE COORDINATION PLUS EFFICIENTE
 
@@ -1437,7 +1382,6 @@ Le service public de l’emploi est assuré à la fois par un opérateur de l’
 (1) Article L. 5312-1 du code du travail. (2) Article L. 5315-1 du code du travail.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 - l’Unedic (1).
 
@@ -1464,7 +1408,6 @@ Elle est dirigée par un directeur général nommé par décret, après avis de 
 (1) Article L. 5427-1 du code du travail. (2) Article L. 5311-4 du code du travail. (3) Article L. 5132-2 du code du travail. (4) Missions locales pour l’insertion professionnelle et sociale des jeunes, articles L. 5314-1 à L. 5314-4 du code du travail. (5) Article L. 5132-1 du code du travail. (6) Article L. 5312-6 du code du travail. (7) Article L. 5312-10 du code du travail. (8) Étude d’impact accompagnant le projet de loi, p. 75. (9) Article L. 5314-1 du code du travail.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 Figurant parmi les recommandations du rapport de Bertrand Schwartz au Premier ministre Pierre Mauroy (1), la création des missions locales procède de l’ordonnance du 26 mars 1982 (2), dans un premier temps à titre expérimental, afin d’« apporter aux jeunes une aide plus étendue, dépassant l’orientation professionnelle, leur permettant d’élaborer un projet d’insertion sociale et professionnelle, et de le mettre en œuvre dans tous ses aspects de vie quotidienne » (3).
 
@@ -1483,7 +1426,6 @@ Elles accueillent tous les jeunes de 16 à 25 ans et concentrent plus particuli�
 Documentation française, 1981. (2) Article 4 de l’ordonnance n° 82-273 du 26 mars 1982 relative aux mesures destinées à assurer aux jeunes de seize à dix-huit ans une qualification professionnelle et à faciliter leur insertion sociale. (3) Rapport au Président de la République sur l’ordonnance n° 82-273 du 26 mars 1982 précitée. (4) Article 7 de la loi n° 89-905 du 19 décembre 1989 favorisant le retour à l’emploi et la lutte contre l’exclusion professionnelle (5) Article 2 de la loi n° 2005-32 du 18 janvier 2005 de programmation pour la cohésion sociale. (6) Article L. 5314-1 du code du travail. (7) https://www.unml.info/le-reseau/les-chiffres-cles/ (8) Selon l’étude d’impact accompagnant le projet de loi, p. 75, seules 5 % missions locales sont constituées sous forme de groupement d’intérêt public. (9) https://www.unml.info/le-reseau/les-chiffres-cles/ (10) Not in education, employment or training. (11) https://www.unml.info/le-reseau/les-chiffres-cles/ (12) Article L. 114-1 du code de l’éducation.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 - d’accompagner vers l’emploi et l’autonomie les jeunes de 16 à 25 ans révolus en difficulté et confronté à un risque d’exclusion professionnelle (1). Il s’agit alors de la mise en œuvre du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (Pacea) (2) ou du contrat d’engagement jeune (CEJ) (3).
 
@@ -1506,7 +1448,6 @@ D’autre part, l’expertise des Cap emploi s’adresse également à l’ensem
 #### emploi#:~:text=Ils%20sont%20en%20charge%20de,150%20000%20employeurs%20chaque%20ann%C3 %A9e.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 # iii. La multiplicité des compétences en matière de politiques de l’emploi et de l’insertion
 
@@ -1531,7 +1472,6 @@ Enfin, les communes et intercommunalités peuvent agir dans le domaine de l’ac
 (1) Pour une description de la répartition des compétences en matière de formation professionnelle, se référer au commentaire de l’article 7. (2) Article L. 6121-2 du code du travail. (3) Article L. 4211-1 du code général des collectivités territoriales. (4) Article L. 115-2 du code de l’action sociale et des familles. (5) Article L. 2573-32 du code général des collectivités territoriales. (6) Étude d’impact accompagnant le projet de loi, p. 77.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 emploi, les gestionnaires des deux fonds en faveur des personnes en situation de handicap et le Conseil national handicap et emploi des organismes de placement spécialisés (Cheops) (1), dont l’objectif était la mise en œuvre des lieux unique d’accompagnement (LUA) au sein des agences Pôle emploi.
 
@@ -1552,7 +1492,6 @@ Le déploiement, depuis mars 2022, du CEJ a renforcé la coopération entre Pôl
 - d’une part, dès 2019, dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté (SNPLP), des conventions d’appui à la lutte contre la pauvreté et d’accès à l’emploi 2019-2022 ont été conclues entre les départements et l’État, garantissant un financement supplémentaire de ce dernier en contrepartie de la fixation d’objectifs communs et d’engagements sur les résultats en matière d’accompagnement. Ces conventions visent à améliorer l’insertion professionnelle (1) Convention cadre entre l’État, l’Agefiph, le FIPHFP, Cheops et Pôle emploi, 4 septembre 2020. (2) Igas, Évaluation du partenariat renforcé entre Pôle emploi et les missions locales, rapport n° 2018-058R, décembre 2018. (3) Accord-cadre sur le partenariat renforcé entre l’État, Pôle emploi, le Conseil national des missions locales et l’Union nationale des missions locales, 2015-2017. (4) Étude d’impact accompagnant le projet de loi, p. 76. (5) Article L. 262-13 du code de l’action sociale et des familles.
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 # des bénéficiaires du RSA grâce à une accélération de l’orientation et l’intégration d’une double approche d’accompagnement sociale et professionnelle ;
 
@@ -1571,7 +1510,6 @@ Selon le rapport de la mission (4), « le choix de France Travail est donc celui
 #### (1) https://travail-emploi.gouv.fr/emploi-et-insertion/service-public-insertion-emploi-spie/article/le-service- public-de-l-insertion-et-de-l-emploi-spie-c-est-quoi (2) Source : Insee. (3) Dares, La situation du marché du travail au 2e trimestre 2023, 28 août 2023. (4) Mission de préfiguration France Travail, France Travail, une transformation profonde de notre action collective pour atteindre le plein emploi et permettre ainsi l’accès de tous à l’autonomie et la dignité par le travail, avril 2023, p. 15. (5) https://travail-emploi.gouv.fr/actualites/presse/communiques-de-presse/article/m-olivier-dussopt-ministre- du-travail-du-plein-emploi-et-de-l-insertion-annonce
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 - le diagnostic partagé des besoins sociaux et professionnels de chaque personne en vue de favoriser son retour à l’emploi ;
 
@@ -1600,7 +1538,6 @@ La mise en œuvre des 15 à 20 heures d’actions hebdomadaires obligatoires par
 (1) Mission de préfiguration France Travail, ibid., p. 31.
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 - un « effet de concurrence » ressenti par les opérateurs de l’emploi et de l’insertion ;
 
@@ -1617,7 +1554,6 @@ La mise en œuvre des 15 à 20 heures d’actions hebdomadaires obligatoires par
 Dans cette nouvelle architecture, les opérateurs historiques du service public de l’emploi sont consolidés avec, d’une part, Pôle emploi, qui deviendrait l’opérateur France Travail, chargé de coordonner le réseau et de lui fournir les outils nécessaires à son action, et, d’autre part, les deux opérateurs spécialisés que sont les missions locales et les Cap emploi. Le réseau France Travail associerait également l’ensemble des acteurs, publics comme privés, qui apportent des réponses aux besoins des demandeurs d’emploi et, en particulier, ceux qui en sont le plus éloignés.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 Source : rapport de la mission de préfiguration de France Travail.
 
@@ -1636,7 +1572,6 @@ Source : rapport de la mission de préfiguration de France Travail.
 Reprenant les missions assignées au service public de l’emploi par l’article L. 5311-1 du code du travail, le I du nouvel article L. 5311-7 du même code dispose que le réseau France Travail met en œuvre « les missions d’accueil, d’orientation, d’accompagnement, de formation, d’insertion, de placement des
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 # personnes à la recherche d’un emploi ou rencontrant des difficultés sociales et professionnelles et, s’il y a lieu, de versement de revenus de remplacement, d’allocations ou d’aides aux demandeurs d’emploi ».
 
@@ -1659,7 +1594,6 @@ Reprenant les missions assignées au service public de l’emploi par l’articl
 Le nouvel article L. 5311-8 du code du travail prévoit que les acteurs du réseau France Travail « coordonnent l’exercice de leurs compétences et favorisent la complémentarité de leurs actions, afin d’assurer le suivi et la continuité des parcours d’insertion ainsi que la réalisation des actions d’accompagnement socio-professionnel des bénéficiaires ».
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 ## Les missions des membres du réseau France Travail (I de l’article L. 5311-8 du code du travail)
 
@@ -1682,7 +1616,6 @@ Le comité national France Travail élabore une charte qui définit les engageme
 (1) Institué par l’article L. 5311-9 du code du travail introduit par l’article 4 du projet de loi. (2) Avis n° 407.112 du Conseil d’État sur le projet de loi pour le plein emploi, point 16, 1er juin 2023, p. 8.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 ## Les engagements prévus par la charte d’engagements (II de l’article L. 5311-8 du code du travail)
 
@@ -1707,7 +1640,6 @@ Le comité national France Travail élabore une charte qui définit les engageme
 (1) Article L. 5311-11 du code du travail introduit par l’article 4 du projet de loi. (2) Avis n° 407.112 du Conseil d’État précité, point 16, p. 8.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 # i. Le comité national France Travail
 
@@ -1738,7 +1670,6 @@ Le comité national France Travail élabore une charte qui définit les engageme
 (1) Article L. 5411-5 du code du travail dans sa rédaction résultant de l’article 1er du projet de loi. (2) Article L. 5312-3 du code du travail dans sa rédaction résultant de l’article 5 du projet de loi. (3) Id.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 ## Composition du comité national France Travail (II de l’article L. 5311-9 du code du travail)
 
@@ -1769,7 +1700,6 @@ En revanche, il a proposé au Gouvernement, qui a suivi son avis, de préciser d
 (1) Avis n° 407.112 du Conseil d’État précité, point 17, p. 9. (2) Avis n° 407.112 du Conseil d’État précité, point 20, p. 10.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 # et à l’évaluation de ces actions font l’objet, en cohérence avec la suggestion du Conseil d’État sur ce point (1), d’une approbation par le ministre chargé du travail (2).
 
@@ -1782,7 +1712,6 @@ Un décret en Conseil d’État détermine la composition et les modalités d’
 (1) Avis n° 407.112 du Conseil d’État précité, point 20, p. 10. (2) Il s’agit des actes relatifs aux missions mentionnées aux 3°, 4° et 6° du I de l’article L. 5311-9 du code du travail introduit par l’article 4 du projet de loi. (3) Article L. 5311-11 du code du travail introduit par l’article 4 du projet de loi.
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 ## Missions et attributions des comités territoriaux France Travail (II de l’article L. 5311-10 du code du travail)
 
@@ -1811,7 +1740,6 @@ Le comité départemental peut faire réaliser des audits au sein des opérateur
 (1) Id. (2) Article L. 6123-3 du code du travail dans sa rédaction résultant de l’article 4 du projet de loi. (3) Aux termes de l’article L. 6123-3 du code du travail, le Crefop « a pour mission d’assurer la coordination entre les acteurs des politiques d’orientation, de formation professionnelle et d’emploi et la cohérence des programmes de formation dans la région ».
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 # ainsi que les missions et attributions communes à tous les comités territoriaux (1) et spécifiques aux comités régionaux.
 
@@ -1838,7 +1766,6 @@ Le chapitre Ier bis inséré par le 2° du I du présent article comprend une se
 (1) Article L. 6123-3 du code du travail dans sa rédaction résultant de l’article 4 du projet de loi.
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 # 3° La composition et les modalités d’organisation et de fonctionnement des comités territoriaux France Travail ;
 
@@ -1867,7 +1794,6 @@ Le chapitre Ier bis inséré par le 2° du I du présent article comprend une se
 - le b prévoit, conformément à l’article L. 5311-10 du code du travail, introduit par le présent article, que le comité régional France Travail est institué au sein du Crefop, sauf dans les cas où il s’y substitue. Il définit également les missions de ce comité, « chargé de la concertation relative aux politiques de l’emploi sur le territoire, de la coordination des acteurs du réseau France Travail défini à l’article L. 5311-7, s’agissant notamment des interventions de la région, de l’État
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 # et de l’opérateur France Travail en matière de formation professionnelle, ainsi que des autres missions prévues au II de l’article article 5311-10 » ;
 
@@ -1902,7 +1828,6 @@ Le chapitre Ier bis inséré par le 2° du I du présent article comprend une se
 (1) Loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale.
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 # a. Les modifications apportées en commission
 
@@ -1927,7 +1852,6 @@ Un amendement de Mme Corinne Féret et des membres du groupe Socialiste, Écolog
 (1) Article L. 5131-2 du code du travail. (2) Article L. 5313-1 du code du travail.
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 L’organisation des comités locaux France Travail a également été modifiée lors de l’examen en commission. Un amendement de Mme Françoise Gatel (groupe Union Centriste) confie ainsi au préfet du département, et non plus celui de la région, le soin de délimiter les limites géographiques dans lesquels sont institués les comités locaux France Travail. Il prévoit, en outre, que les associations départementales de maires désignent les représentants des collectivités territoriales dans ces comités, au lieu du préfet de région, après avis des collectivités membres. L’institution des comités sera, enfin, décidée sur proposition du comité régional ou du comité départemental, jugé, par la commission, mieux à même d’identifier la nécessité de leur mise en place.
 
@@ -1950,7 +1874,6 @@ Un amendement de Mme Agnès Canayer (groupe Les Républicains) a ajouté, avec l
 (1) Article L. 5213-13 du code du travail.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 Les sénateurs, au travers de plusieurs amendements identiques de M. Étienne Blanc (groupe Les Républicains), Mmes Véronique Guillotin (groupe du Rassemblement Démocratique et Social Européen), Mme Françoise Gatel (groupe Union Centriste), Mme Corinne Féret et les membres du groupe Socialiste, Écologiste et Républicain et Mme Raymonde Poncet Monge (groupe Écologiste - Solidarité et Territoires), et contre l’avis de la commission et du Gouvernement, ont supprimé le renvoi à un décret en Conseil d’État pour fixer la composition, les missions et attributions et le fonctionnement des commissions pouvant être instituées au sein du Crefop.
 
@@ -1971,7 +1894,6 @@ Outre des amendements identiques du rapporteur, de Mme Michèle Peyron et plusie
 (1) S’agissant de la dénomination du réseau et de l’opérateur principal du service public de l’emploi, se référer au commentaire de l’article 5. (2) Article L. 344‑2 du code de l’action sociale et des familles.
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 # groupe Rassemblement National ainsi que de Mme Marie-Charlotte Garin, des associations représentatives des usagers, notamment des personnes handicapées.
 
@@ -1990,7 +1912,6 @@ Outre des amendements identiques du rapporteur, de Mme Michèle Peyron et plusie
 # D’une part, un amendement du rapporteur est revenu sur le mécanisme introduit au sénat consistant à confier au préfet de département plutôt qu’à celui de la région la création du comité local et aux comités régionaux ou départementaux
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 concernés l’initiative de cette création, instituant une hiérarchie entre les différents niveaux de gouvernance. Il reviendra bien au préfet de région d’installer le comité mais celui-ci pourra tenir compte des propositions formulées par les comités régionaux et départementaux.
 
@@ -2009,7 +1930,6 @@ D’autre part, s’agissant de la désignation du co-président du comité loca
 - La commission a également adopté une série d’amendements identiques du rapporteur, de MM. Pierre Dharréville et Yannick Monnet (groupe Gauche démocrate et républicaine - NUPES), de Mme Christine Decodts et plusieurs de ses collègues du groupe Renaissance, de M. Arthur Delaporte et plusieurs de ses collègues du groupe Socialistes et apparentés ainsi que de M. François Gernigon et ses collègues du groupe Horizons et apparentés, tendant à clarifier les rôles respectifs des missions locales et de l’opérateur France Travail auprès duquel
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 # l’inscription des jeunes ne sera obligatoire que dans le cadre d’un parcours contractualisé.
 
@@ -2032,7 +1952,6 @@ L’article 4 bis ouvre la faculté pour les employeurs de préciser l’environ
 (1) L’article L. 1132-1 du code du travail interdit toute discrimination à l’embauche, l’exécution et la rupture du contrat de travail liant un employeur et un salarié en raison de son origine, de son sexe, de ses mœurs, de son orientation sexuelle, de son identité de genre, de son âge, de sa situation de famille ou de sa grossesse, de ses caractéristiques génétiques, de la particulière vulnérabilité résultant de sa situation économique, apparente ou connue de son auteur, de son appartenance ou de sa non-appartenance, vraie ou supposée, à une ethnie, une nation ou une prétendue race, de ses opinions politiques, de ses activités syndicales ou mutualistes, de son exercice d’un mandat électif, de ses convictions religieuses, de son apparence physique, développés par l’opérateur France Travail et les organismes de placement membres du service public de l’emploi (1), en particulier les Cap emploi (2), permettent une prise en compte du handicap dans la rédaction des offres d’emploi et du profil des demandeurs d’emploi.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 # D’une part, les demandeurs d’emploi en situation de handicap doivent pouvoir faire état, à leur initiative ou avec leur consentement exprès, de leur handicap dans leur profil utilisateur.
 
@@ -2059,7 +1978,6 @@ L’article 5 transforme l’opérateur historique du service public de l’empl
 de son nom de famille, de son lieu de résidence ou de sa domiciliation bancaire, ou en raison de son état de santé, de sa perte d’autonomie ou de son handicap, de sa capacité à s’exprimer dans une langue autre que le français, de sa qualité de lanceur d’alerte, de facilitateur ou de personne en lien avec un lanceur d’alerte. (1) Aux termes du 1° de l’article L. 5311-4 du code du travail il s’agit des organismes publics ou privés dont l’objet consiste en la fourniture de services relatifs au placement, à l’insertion, à la formation et à l’accompagnement des demandeurs d’emploi. (2) 1° bis de l’article L. 5311-4 du code du travail. (3) Loi n° 2008-126 du 13 février 2008 relative à la réforme de l’organisation du service public de l’emploi. (4) Ordonnance n° 67-578 du 13 juillet 1967 portant création d’une agence nationale pour l’emploi.
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 - et des structures relevant de l’association pour l’emploi dans l’industrie et le commerce (Assedic), association créée à la suite de la mise en place de l’assurance chômage par la convention entre partenaires sociaux le 31 décembre 1958, dont elle était chargée de la mise en œuvre.
 
@@ -2068,7 +1986,6 @@ de son nom de famille, de son lieu de résidence ou de sa domiciliation bancaire
 (1) Article L. 5312-1 du code du travail. (2) Article L. 5311-1 du code du travail.
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 ## Les missions de Pôle emploi (Article L. 5312-1 du code du travail)
 
@@ -2091,7 +2008,6 @@ de son nom de famille, de son lieu de résidence ou de sa domiciliation bancaire
 - Depuis 2019, les moyens humains et financiers de Pôle emploi ont été significativement renforcés afin d’accompagner le retour au plein emploi dans le contexte de la mise en œuvre de nouveaux dispositifs d’accompagnement des publics les plus fragiles.
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 <!-- tableau id=p086-t096 pages=86 -->
 - **Titre** : RESSOURCES DE PÔLE EMPLOI ENTRE 2019 ET 2023
@@ -2114,7 +2030,6 @@ Le budget de fonctionnement de Pôle emploi est principalement financé par une 
 # Ces recettes ont permis d’accroître les effectifs de Pôle emploi depuis 2019, notamment dans le cadre du déploiement du CEJ et afin de répondre aux difficultés de recrutement dans les entreprises.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 <!-- tableau id=p087-t098 pages=87 -->
 - **Titre** : ÉVOLUTION DES EFFECTIFS DE PÔLE EMPLOI ENTRE 2019 ET 2023
@@ -2149,7 +2064,6 @@ La réforme de l’accompagnement des bénéficiaires du RSA sera plus spécifiq
 (1) Mission de préfiguration France Travail, France Travail, une transformation profonde de notre action collective pour atteindre le plein emploi et permettre ainsi l’accès de tous à l’autonomie et la dignité par le travail, avril 2023.
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 ## 2. Le dispositif proposé par le projet de loi
 
@@ -2178,7 +2092,6 @@ En effet, le changement complet d’approche que suppose France Travail doit êt
 # Le b étend la mission d’expertise sur l’évolution des emplois, prévue au 1° de même article, à celle sur les parcours professionnels et les compétences, ce qui englobe la notion actuelle de qualifications. Il assigne également à Pôle emploi la mission d’évaluer « les résultats des actions d’accompagnement, en particulier la durée des emplois retrouvés ».
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 La mission d’orientation des personnes inscrites à Pôle emploi figurera désormais, aux termes du e, au 3° dudit article L. 5312-1, dans les conditions fixées à l’article L. 5411-5, dans sa rédaction résultant de l’article 1er du projet de loi, afin de veiller à la continuité des parcours des personnes inscrites. L’opérateur France Travail sera également chargé du contrôle des engagements des demandeurs d’emploi. En conséquence, le e supprime la mission d’orientation qui figurait au 2° dudit article L. 5312-1.
 
@@ -2201,7 +2114,6 @@ D’autre part, l’opérateur devra formuler à la CDAPH (2) des propositions e
 (1) Maisons départementales des personnes handicapées (article L. 146-3 du code de l’action sociale et des familles). (2) Commission des droits et de l’autonomie des personnes handicapées (article L. 146-9 du code de l’action sociale et des familles). (3) Article L. 146-9 du code de l’action sociale et des familles dans sa rédaction résultant de l’article 9 du projet de loi.
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 ## Les missions de l’opérateur France Travail pour la mise en œuvre des actions du réseau (II de l’article L. 5312-1 du code du travail)
 
@@ -2232,7 +2144,6 @@ D’autre part, l’opérateur devra formuler à la CDAPH (2) des propositions e
 - en second lieu, le comité de suivi de l’application de la convention et d’évaluation de sa mise en œuvre sera désormais également chargé de s’assurer que (1) Au sens de l’article L. 2113-2 du code de la commande publique. (2) Article 36 de la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel.
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 # les conditions de mises en œuvre de la convention s’inscrivent en cohérence avec les orientations du comité national France Travail (b).
 
@@ -2257,7 +2168,6 @@ Enfin, le IV prévoit une entrée en vigueur du présent article au 1er janvier 
 - d’autre part, à l’initiative de sa rapporteure et en cohérence avec l’amendement adopté à l’article 4 prévoyant qu’un cahier des charges identifie les (1) Ordonnance n° 2005-649 du 6 juin 2005 relative aux marchés passés par certaines personnes publiques ou privées non soumises au code des marchés publics. (2) Ordonnance n° 2015-899 du 23 juillet 2015 relative aux marchés publics.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 besoins des membres du réseau pour assurer l’interopérabilité de leurs systèmes d’information, la commission a précisé que la nouvelle mission de l’opérateur France Travail en matière de conception et de mise à disposition d’outils et services numériques communs devrait respecter ledit cahier des charges.
 
@@ -2276,7 +2186,6 @@ Afin de répondre à la critique formulée par le Sénat quant au risque de conf
 # * * *
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 # Article 6 Instituer les organismes chargés du repérage et de l’accompagnement spécifique des personnes les plus éloignées de l’emploi
 
@@ -2305,7 +2214,6 @@ Le nouvel article L. 5316-1 dispose que des organismes publics ou privés peuven
 (1) Étude d’impact accompagnant le projet de loi, p. 132. (2) Id., p. 132.
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 # S’inspirant des programmes déjà expérimentés, notamment le plan d’investissement dans les compétences, ces organismes déclineront leur action en trois temps :
 
@@ -2330,7 +2238,6 @@ L’article L. 5316-2 précise les conditions dans lesquelles ces organismes son
 # * * *
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 # Article 7 Clarifier les compétences respectives de l’État et de la région en matière de formation professionnelle des demandeurs d’emploi
 
@@ -2353,7 +2260,6 @@ La loi du 20 décembre 1993 (2) a répondu à un certain nombre de revendication
 (1) Article 82 de la loi n° 83-8 du 7 janvier 1983 relative à la répartition de compétences entre les communes, les départements, les régions et l’État, dite « loi Defferre ». (2) Loi n° 93-1313 du 20 décembre 1993 quinquennale relative au travail, à l’emploi et à la formation professionnelle.
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 La loi de décentralisation du 13 août 2004 (1) a clarifié la compétence de droit commun de la région en matière de formation en inscrivant à l’article L. 214-12 du code de l’éducation le principe selon lequel « la région définit et met en œuvre la politique régionale d’apprentissage et de formation professionnelle des jeunes et des adultes à la recherche d’un emploi ou d’une nouvelle orientation professionnelle » (2).
 
@@ -2376,7 +2282,6 @@ Au demeurant, afin d’assurer l’effectivité du service public régional de l
 (1) Loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales. (2) Article 8 de la loi n° 2004-809 du 13 août 2004 précitée. (3) Loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale. (4) 4° et 5° du II de l’article L. 6121-2 du code du travail. (5) I de l’article L. 6121-2 du code du travail. (6) Article L. 6121-1 du code du travail. (7) Article L. 6122-1 du code du travail. (8) Article L. 6122-3 du code du travail. (9) Article L. 6122-4 du code du travail.
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 Pôle emploi dispose de prérogatives en matière de formation. Il attribue ainsi les aides individuelles à la formation et peut procéder à l’achat de formations collectives dans le cadre d’une convention avec la région qui en précise l’objet et les modalités. Il peut aussi procéder ou contribuer à l’achat de formations dans le cadre des compétences subsidiaires de l’État en matière de formation ou dans le cadre d’un programme national de formation à destination des demandeurs d’emploi peu qualifiés (1).
 
@@ -2395,7 +2300,6 @@ Ces compétences de l’État en matière de formation et de coordination de son
 (1) Article L. 6121-4 du code du travail. (2) Article 18 de la loi n° 2009-1437 du 24 novembre 2009 relative à l’orientation et à la formation professionnelle tout au long de la vie. (3) Article 21 de l’accord national interprofessionnel du 7 janvier 2009 sur le développement de la formation tout au long de la vie professionnelle, la professionnalisation et la sécurisation des parcours professionnels. (4) Article L. 6326-2 du code du travail. (5) Article 7 de la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale.
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 - aux salariés bénéficiaires d’un contrat à durée déterminée (CDD) ou d’un contrat à durée indéterminée (CDI) dans le cadre d’un contrat unique d’insertion (CUI) (1) ;
 
@@ -2422,7 +2326,6 @@ Selon l’étude d’impact du projet de loi, ces formations démontrent une for
 (1) Article L. 5134-19-1 du code du travail. (2) Article L. 5132-4 du code du travail. (3) Article L. 6326-4 du code du travail. (4) L’article renvoyait initialement aux contrats de professionnalisation à durée indéterminée mais il permet désormais la signature de tout contrat de professionnalisation d’une durée minimale de douze mois depuis la loi n° 2011-893 du 28 juillet 2011 pour le développement de l’alternance et la sécurisation des parcours professionnels. (5) Article 22 de la loi n° 2011-893 du 28 juillet 2011 pour le développement de l’alternance et la sécurisation des parcours professionnels.
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 # en œuvre dans les secteurs du commerce et de la réparation automobiles, de l’hébergement et la restauration, des activités administratives et des transports (1).
 
@@ -2445,7 +2348,6 @@ Les régions développent par ailleurs des offres de FOAD dans le cadre de leurs
 (1) Étude d’impact accompagnant le projet de loi, p. 144. (2) Massive Open Online Course. (3) https://travail-emploi.gouv.fr/actualites/l-actualite-du-ministere/article/plan-d-investissement-2018-2022- former-2-millions-de-demandeurs-d-emploi (4) Source : Pôle emploi.
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 # Dans la perspective d’une évolution des compétences de l’État en matière de formation à distance ouverte, il conviendra de prévenir les redondances et de s’assurer de l’absence d’offre régionale concurrente.
 
@@ -2470,7 +2372,6 @@ Il supprime, par ailleurs, la limitation de ces programmes au seul profit des je
 # Le 2° modifie l’article L. 6326-1 du code du travail afin d’aménager les conditions d’accès à la préparation opérationnelle à l’emploi individuelle et son exécution.
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 # Le a ouvre le bénéfice de la POEI aux travailleurs handicapés employés dans une entreprise adaptée (1).
 
@@ -2497,7 +2398,6 @@ D’une part, à l’initiative de sa rapporteure, la commission a précisé que
 (1) Article L. 5213-13 du code du travail. (2) Étude d’impact accompagnant le projet de loi, p. 149. (3) Avis n° 407.112 du Conseil d’État sur le projet de loi pour le plein emploi, point 22, 1er juin 2023, p. 10.
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 # Républicain, supprimant la possibilité pour l’État de déployer une offre nationale de formation ouverte ou à distance (FOAD).
 
@@ -2520,7 +2420,6 @@ Le dernier amendement réintroduit la faculté pour l’État d’organiser et d
 L’article 8 contient plusieurs mesures destinées à favoriser l’insertion professionnelle des personnes en situation de handicap, dans le prolongement des actions engagées au cours de la précédente législature, de sorte que soit atteint l’objectif du plein emploi, conformément au cap fixé par la dernière conférence nationale du handicap.
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 ## 1. Le droit en vigueur
 
@@ -2543,7 +2442,6 @@ Source : Dares, L’obligation d’emploi des travailleurs handicapés en 2020 e
 - l’aménagement des modalités d’acquittement de l’OETH afin de favoriser l’embauche directe de travailleurs handicapés, quelles que soient la durée et la nature du contrat de travail (contrat à durée indéterminée ou CDI, contrat à durée déterminée ou CDD, contrat d’intérim, stage, mise en situation en milieu (1) Loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. (2) Voir l’article 67 de la loi n° 2018-771 du 5 septembre 2018. (3) Loi n° 87-517 du 10 juillet 1987 en faveur de l’emploi des travailleurs handicapés. (4) Toutefois, seul l’employeur de vingt salariés et plus est tenu d’employer des bénéficiaires de l’obligation d’emploi des travailleurs handicapés (BOETH) mentionnés à l’article L. 5212-13 du code du travail dans la proportion minimale de 6 % de l’effectif total de ses salariés, en application des articles L. 5212-2 et L. 5212-4 du même code.
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 professionnel, etc.). Ainsi, la loi a ôté à l’employeur la faculté de s’acquitter partiellement de son obligation en passant des contrats de fourniture, de sous-traitance ou de prestations de services avec des entreprises adaptées (EA), des centres de distribution de travail à domicile (CDTD), des établissements ou services d’aide par le travail (Esat) ou des travailleurs indépendants handicapés (TIH) ;
 
@@ -2576,7 +2474,6 @@ professionnel, etc.). Ainsi, la loi a ôté à l’employeur la faculté de s’
 (1) La durée de trois ans peut être renouvelée une fois. (2) Le fonds est géré par l’Association de gestion du fonds pour l’insertion professionnelle des personnes handicapées (Agefiph). (3) Voir l’article 68 de la loi n° 2018-771 du 5 septembre 2018.
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 # mais aussi la généralisation de la présence d’un référent chargé d’orienter, d’informer et d’accompagner les personnes en situation de handicap – le « référent handicap » – dans toute entreprise comptant au moins 250 salariés (1).
 
@@ -2603,7 +2500,6 @@ Le nombre de demandeurs d’emploi en situation de handicap a connu une baisse c
 (DEBOETH). (6) Étude d’impact accompagnant le projet de loi, p. 155.
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 # diminué au cours de la période récente : on en recensait 198 916 à la fin de l’année 2022 contre 233 637 un an plus tôt (1).
 
@@ -2620,7 +2516,6 @@ Entre 2020 et 2021, la part des entreprises qui remplissaient leur obligation pa
 (1) Rapport (n° 801, session ordinaire de 2022-2023) fait au nom de la commission des affaires sociales sur le projet de loi pour le plein emploi par Mme Pascale Gruny, enregistré à la présidence du Sénat le 28 juin 2023, p. 92. (2) Étude d’impact accompagnant le projet de loi, p. 156. (3) Article D. 5212-3 du code du travail. (4) Dares, L’obligation d’emploi des travailleurs handicapés en 2020 et 2021, Résultats, n° 54, novembre 2022, p. 2. (5) Ce taux est obtenu en rapportant le nombre de bénéficiaires en emploi direct dans les entreprises assujetties, en équivalent temps plein (ETP) et après majoration, à l’effectif attendu pour satisfaire l’obligation légale. (6) Dares, op. cit., p. 2. (7) Id. (8) Ibid., pp. 1-2.
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 <!-- tableau id=p107-t096 pages=107 -->
 - **Titre** : LES ENTREPRISES ASSUJETTIES ET L’OBLIGATION D’EMPLOI DES TRAVAILLEURS HANDICAPÉS (OETH)
@@ -2656,7 +2551,6 @@ p : données provisoires. Lecture : en 2021, le nombre de bénéficiaires de l�
 (1) Au quatrième trimestre de l’année 2022.
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 Les travailleurs reconnus handicapés par la commission des droits et de l’autonomie des personnes handicapées (CDAPH) (1), qui représentent 6,5 % de la population âgée de 15 à 64 ans, sont plus souvent inactifs que les autres travailleurs (58 % contre 29 %) tandis que les actifs sont plus souvent au chômage (36 % sont en emploi contre 65 % de la population en âge de travailler). Par ailleurs, les demandeurs d’emploi reconnus handicapés, plus âgés et moins diplômés que les autres demandeurs d’emploi, accèdent moins souvent que ces derniers à l’emploi au cours de l’année qui suit leur inscription à Pôle emploi (2).
 
@@ -2677,7 +2571,6 @@ L’article 8 comprend plusieurs mesures favorisant l’insertion professionnell
 (1) Soit les personnes qui se sont vues reconnaître la qualité de travailleur handicapé (RQTH). (2) Étude d’impact accompagnant le projet de loi, p. 156. Ces chiffres se rapportent à l’année 2020. (3) Ibid., p. 157. (4) Mentionnée à l’article L. 241-5 du code de l’action sociale et des familles.
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 de la MDPH, et que cette reconnaissance s’accompagne d’une orientation vers un Esat, vers le marché du travail ou vers un centre de rééducation professionnelle (CRP). Il précise aussi que l’orientation vers un Esat, le marché du travail ou un CRP vaut reconnaissance de la qualité de travailleur handicapé.
 
@@ -2704,7 +2597,6 @@ Pour y être éligibles, les autres bénéficiaires de l’OETH mentionnés à l
 - Le 1° du I de l’article 8, qui insère dans le code du travail un article L. 5212-13-1, met un terme à la différence de traitement entre ces catégories de personnes et étend à l’ensemble des bénéficiaires évoqués ci-dessus l’application (1) Loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale (dite loi 3DS). (2) Mentionnée à l’article L. 541-1 du code de la sécurité sociale. (3) Mentionnée à l’article L. 245-1 du code de l’action sociale et des familles. (4) Article L. 5213-2-1 du code du travail. (5) Article L. 5213-13-1 du code du travail. (6) Article L. 6222-2 du code du travail. (7) Article L. 6341-7 du code du travail. (8) Article D. 312-161-30 du code de l’action sociale et des familles.
 
 <!-- p. 110 -->
-<!-- entete-page: — 110 — -->
 
 des dispositifs qui ne sont aujourd’hui ouverts qu’aux titulaires d’une RQTH (1). Mesure de justice sociale, gage de simplification du droit, facteur d’allègement de la charge de travail des MDPH, ce changement répond à une demande formulée depuis longtemps par le secteur associatif.
 
@@ -2723,7 +2615,6 @@ Du reste, l’article L. 5213-2 ne précisera plus que la sortie d’un Esat ver
 - L’article L. 5213-2-1 du code du travail, issu de la loi du 8 août 2016 (6), ouvre aux travailleurs reconnus handicapés par la CDAPH la possibilité de (1) Ne sont pas concernés par la modification les bénéficiaires de l’obligation d’emploi des travailleurs handicapés (BOETH) mentionnés au 5° de l’article L. 5212-13 du code du travail, à savoir les bénéficiaires des emplois réservés mentionnés aux articles L. 241-3 et L. 241-4 du code des pensions militaires d’invalidité et des victimes de guerre. (2) Étude d’impact accompagnant le projet de loi, p. 163. (3) Id. (4) Id. (5) Voir le commentaire de l’article 9 du projet de loi. (6) Loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels.
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 bénéficier d’un dispositif d’emploi accompagné, mobilisé en complément des services, aides et prestations existants, qui consiste dans un accompagnement médico-social et un soutien à l’insertion professionnelle conçu pour leur permettre d’accéder et de se maintenir dans l’emploi rémunéré sur le marché du travail. L’une des particularités du dispositif, qui peut être sollicité tout au long du parcours professionnel, réside dans le fait que l’accompagnement profite à la fois au travailleur et à l’employeur.
 
@@ -2740,7 +2631,6 @@ Depuis l’année 2022, et suivant les prescriptions de la circulaire du 31 déc
 (1) Loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020. (2) Un organisme de placement spécialisé dans l’insertion professionnelle des personnes handicapées (Cap emploi – article L. 5214-3-1 du code du travail), Pôle emploi (article L. 5312-1 du code du travail) ou une mission locale pour l’insertion professionnelle et sociale des jeunes (article L. 5314-1 du code du travail). (3) Circulaire n° DGCS/SD3B/SD5A/DGEFP/METH/2021/237 du 31 décembre 2021 relative au fonctionnement et au déploiement des dispositifs emploi accompagné en mode plateforme. (4) Étude d’impact accompagnant le projet de loi, p. 161. (5) Rapport (n° 801, session ordinaire de 2022-2023) précité, p. 94. (6) Étude d’impact accompagnant le projet de loi, p. 162.
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 - Le 3° du I de l’article 8 modifie le régime juridique du dispositif pour favoriser sa montée en puissance, moyennant la simplification de sa gestion, et faciliter l’établissement de synergies avec les autres solutions déployées pour encourager l’insertion et le maintien en emploi de ce public.
 
@@ -2759,7 +2649,6 @@ Les articles 78 et 79 de la loi du 5 septembre 2018 ont autorisé deux expérime
 (1) Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023.
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 ## L’entreprise adaptée (articles L. 5213-13 à L. 5213-19-1 du code du travail)
 
@@ -2788,7 +2677,6 @@ Il ne peut avoir une durée inférieure à quatre mois et il peut être renouvel
 (1) La durée du renouvellement ne peut excéder le terme de l’action de formation concernée.
 
 <!-- p. 114 -->
-<!-- entete-page: — 114 — -->
 
 Si la durée hebdomadaire de travail ne peut en principe être inférieure à vingt heures, le contrat peut prévoir ce cas de figure pour que soient déployées des modalités d’accompagnement du projet professionnel adaptées aux possibilités du salarié. La durée peut varier sur tout ou partie de la période couverte par le contrat sans dépasser la durée légale hebdomadaire.
 
@@ -2807,7 +2695,6 @@ Si la durée hebdomadaire de travail ne peut en principe être inférieure à vi
 (1) Dans les conditions prévues aux articles L. 5135-1 et suivants du code du travail. (2) D’après les informations transmises par la délégation générale à l’emploi et à la formation professionnelle. (3) Id. (4) Étude d’impact accompagnant le projet de loi, p. 174. (5) Rapport d’évaluation (n° 4922, XVe législature) de la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel fait au nom de la commission des affaires sociales par Mme Catherine Fabre et M. Gérard Cherpion, M. Sylvain Maillard et M. Joël Aviragnet, Mme Carole Grandjean et Mme Michèle de Vaucouleurs, enregistré à la présidence de l’Assemblée nationale le 19 janvier 2022, p. 205. (6) D’après les informations transmises à vos rapporteurs par la délégation générale à l’emploi et à la formation professionnelle.
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 — -->
 
 <!-- tableau id=p115-t096 pages=115 -->
 - **Titre** : NOMBRE D’ENTREPRISES ADAPTÉES HABILITÉES À CONCLURE DES « CDD TREMPLIN »
@@ -2836,7 +2723,6 @@ Si la durée hebdomadaire de travail ne peut en principe être inférieure à vi
 (1) Voir le chapitre Ier du titre V du livre II de la première partie de ce code. (2) D’après les informations transmises par la délégation générale à l’emploi et à la formation professionnelle.
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 — -->
 
 #### NOMBRE D’ENTREPRISES ADAPTÉES
 
@@ -2865,7 +2751,6 @@ L’article L. 5213-13-3 permettra la conclusion d’un contrat de mission entre
 (1) Le dispositif sera ouvert à l’ensemble des entreprises adaptées alors que l’expérimentation ne pouvait être mise en œuvre que par les entreprises adaptées agréées par le ministre chargé de l’emploi.
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 — -->
 
 # L’article L. 5213-13-3 permettra également la conclusion, entre les mêmes parties, d’un CDI intérimaire au sens de l’article L. 1251-58-1 dudit code (1).
 
@@ -2894,7 +2779,6 @@ Le second ajoutait à la liste des bénéficiaires de l’OETH, établie à l’
 L. 5213-18 et l’article L. 5213-15 du code du travail.
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 — -->
 
 D’abord, elle a jugé opportun que le dispositif d’emploi accompagné, bien que piloté par l’État, reste organisé sous la forme de plateformes départementales de services intégrés, compte tenu du caractère très récent du déploiement de cette nouvelle organisation.
 
@@ -2913,7 +2797,6 @@ Ils ont, du reste, adopté un amendement de Mme Raymonde Poncet Monge, avec le s
 (1) Voir le commentaire de l’article 9 du projet de loi. (2) Il s’agit des personnes mentionnées à l’article L. 351-5 du code général de la fonction publique. (3) Voir le décret n° 2020-1216 du 2 octobre 2020 relatif aux missions et aux conditions d’organisation et de fonctionnement des établissements et services de préorientation et de réadaptation professionnelle pour les personnes handicapées.
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 — -->
 
 ## 4. Les modifications apportées par la commission
 
@@ -2946,7 +2829,6 @@ Le présent article, issu d’un amendement porté par le Gouvernement en séanc
 (1) La liste des informations conservées sera définie par arrêté du ministre chargé de la formation professionnelle.
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 — -->
 
 Chaque titulaire d’un compte personnel de formation (CPF) – dispositif également géré par la Caisse des dépôts – aura la possibilité, sur un espace personnel sécurisé, de déclarer des informations se rapportant à sa situation personnelle, de les consulter et d’en disposer. Ces informations ne pourront être consultées par une tierce personne que sur autorisation du titulaire.
 
@@ -2973,7 +2855,6 @@ L’article L. 5213-6, par exemple, charge l’employeur de prendre les mesures 
 (1) Le refus de prendre des mesures de cette nature peut être constitutif d’une discrimination au sens de l’article L. 1133-3 du code du travail.
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 # Du reste, il lui confie le soin de s’assurer que sont accessibles tant les logiciels installés sur le poste de travail des personnes en question que le poste lui-même pour les besoins du télétravail.
 
@@ -3008,7 +2889,6 @@ Le présent article, issu d’un amendement porté par le Gouvernement en séanc
 (1) Aux termes de l’article L. 5213-10 du code du travail, « [l]’État peut attribuer une aide financière du fonds de développement pour l’insertion professionnelle des handicapés à tout employeur soumis à l’obligation d’emploi de travailleurs handicapés afin de faciliter la mise ou la remise au travail en milieu ordinaire de production des personnes handicapées. « Cette aide peut également être destinée à compenser les charges supplémentaires d’encadrement. »
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 — -->
 
 ## 3. Les modifications apportées par la commission
 
@@ -3033,7 +2913,6 @@ L’article 142 de la loi du 21 février 2022 (3) a prorogé l’expérimentatio
 (1) Loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. (2) La liste des bénéficiaires de l’obligation d’emploi des travailleurs handicapés (OETH) est mentionnée à l’article L. 5212-13 du code du travail. (3) Loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale (dite loi 3DS).
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 — -->
 
 ## Les cas de recours à un salarié temporaire
 
@@ -3068,7 +2947,6 @@ L’article 142 de la loi du 21 février 2022 (3) a prorogé l’expérimentatio
 « 3° Lorsque l’entreprise de travail temporaire et l’entreprise utilisatrice s’engagent à assurer une formation professionnelle au salarié par la voie de l’apprentissage, en vue de l’obtention d’une qualification professionnelle sanctionnée par un diplôme ou un titre à finalité professionnelle enregistré au répertoire national des certifications professionnelles. Cette formation est dispensée pour partie dans l’entreprise utilisatrice et pour partie en centre de formation d’apprentis ou section d’apprentissage en application de l’article L. 6221-1. »
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 — -->
 
 ## 2. Le dispositif adopté par le Sénat
 
@@ -3095,7 +2973,6 @@ Cette évolution de la législation paraît justifiée, les EATT, elles-aussi cr
 (1) Par exemple, le conjoint, partenaire lié par un pacte civil de solidarité (pacs) ou concubin, ou encore les enfants d’une personne invalide titulaire d’une pension militaire d’invalidité, d’une victime civile de guerre ou d’une victime d’un acte de terrorisme. (2) Voir le commentaire de l’article 8 du projet de loi. (3) Exposé sommaire de l’amendement n° 2030 présenté par le Gouvernement à l’occasion de la discussion à l’Assemblée nationale, en première lecture, du projet de loi pour la liberté de choisir son avenir professionnel.
 
 <!-- p. 125 -->
-<!-- entete-page: — 125 — -->
 
 ## 1. Le droit en vigueur
 
@@ -3114,7 +2991,6 @@ Ces personnes peuvent être mises à disposition d’une entreprise, d’une col
 (1) Article R. 344-6 du code de l’action sociale et des familles. (2) Ou par son représentant légal s’il s’agit d’un mineur ou, s’il s’agit d’un majeur faisant l’objet d’une mesure de protection juridique avec représentation relative à la personne qui n’est pas apte à exprimer sa volonté, par la personne chargée de cette mesure. (3) Article L. 5213-2 du code du travail. (4) Article L. 344-2 du code de l’action sociale et des familles. (5) Articles L. 344-2-4 et R. 344-16 du code de l’action sociale et des familles. (6) Article L. 1221-2 du code du travail. (7) Articles L. 1242-2 et L. 1242-3 du code du travail. (8) Article L. 1251-1 du code du travail.
 
 <!-- p. 126 -->
-<!-- entete-page: — 126 — -->
 
 (CUI-CAE) (1), un contrat unique d’insertion-contrat initiative-emploi (CUI-CIE) (2), un contrat d’apprentissage (3) ou un contrat de professionnalisation (4), elles peuvent bénéficier d’une convention passée entre l’Esat, l’employeur et, éventuellement, le service d’accompagnement à la vie sociale (SAVS). La convention arrête les modalités de l’aide apportée aux travailleurs handicapés et à leurs employeurs par l’Esat et, le cas échéant, le SAVS. En cas de rupture du contrat de travail ou d’absence de recrutement définitif, les personnes sont réintégrées de plein droit dans l’Esat d’origine ou, à défaut, dans un autre Esat avec lequel un accord a été conclu à cet effet (5).
 
@@ -3127,7 +3003,6 @@ Si elles ne bénéficient pas des droits ouverts aux salariés par le code du tr
 (1) Article L. 5134-20 du code du travail. (2) Article L. 5134-65 du code du travail. (3) Article L. 6221-1 du code du travail. (4) Article L. 6325-1 du code du travail. (5) Article L. 344-2-5 du code de l’action sociale et des familles. (6) Article L. 243-4 du code de l’action sociale et des familles. (7) Annexe 3-9 du code de l’action sociale et des familles. (8) Article R. 243-6 du code de l’action sociale et des familles. (9) Articles L. 243-4 et R. 243-5 du code de l’action sociale et des familles. (10) Article L. 344-2-1 du code de l’action sociale et des familles. (11) Article L. 344-2-2 du code de l’action sociale et des familles.
 
 <!-- p. 127 -->
-<!-- entete-page: — 127 — -->
 
 - 120 000 personnes handicapées sont aujourd’hui accompagnées par près de 1 400 Esat (1).
 
@@ -3150,7 +3025,6 @@ Il énonce la règle selon laquelle le travailleur handicapé qui quitte un Esat
 (1) Étude d’impact accompagnant le projet de loi, p. 177. (2) Loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale (dite loi 3DS). (3) Décret n° 2022-1561 du 13 décembre 2022 relatif au parcours professionnel et aux droits des travailleurs handicapés admis en établissements et services d’aide par le travail. (4) Voir le commentaire de l’article 8 du projet de loi.
 
 <!-- p. 128 -->
-<!-- entete-page: — 128 — -->
 
 # de plein droit dans l’Esat d’origine ou, à défaut, dans un autre Esat avec lequel un accord a été conclu à cet effet (1).
 
@@ -3169,7 +3043,6 @@ Au demeurant, le décret du 13 décembre 2022 aménage les conditions dans lesqu
 (1) Article R. 5213-1-2 du code du travail. (2) Article R. 243-3-1 du code de l’action sociale et des familles. (3) Décret n° 2022-1614 du 22 décembre 2022 relatif au calcul de l’allocation aux adultes handicapés en cas d’activité simultanée et à temps partiel en milieu ordinaire et dans un établissement et service d’aide par le travail. (4) Étude d’impact accompagnant le projet de loi, p. 178. (5) Article R. 243-1 du code de l’action sociale et des familles. (6) Décret n° 2022-1561 du 13 décembre 2022. (7) Articles R. 243-12 et R. 243-13 du code de l’action sociale et des familles. (8) Article R. 243-11-1 du code de l’action sociale et des familles.
 
 <!-- p. 129 -->
-<!-- entete-page: — 129 — -->
 
 # Dans un registre différent, il leur ouvre la faculté d’élire, pour une durée de trois ans renouvelable, un délégué chargé de les représenter auprès de la direction de l’établissement ou du service, sur des situations d’ordre individuel (1).
 
@@ -3192,7 +3065,6 @@ Le 1° du I complète l’article L. 146-9 du code de l’action sociale et des 
 (1) Article R. 243-13-1 du code de l’action sociale et des familles. (2) Article R. 344-7-1 du code de l’action sociale et des familles.
 
 <!-- p. 130 -->
-<!-- entete-page: — 130 — -->
 
 La procédure sera encadrée par une convention, dont le modèle et le contenu seront définis par décret, conclue au plus tard le 1er janvier 2027, conformément au III de l’article 9, entre la MDPH et les deux acteurs du service public de l’emploi mentionnés ci-dessus.
 
@@ -3217,7 +3089,6 @@ La procédure sera encadrée par une convention, dont le modèle et le contenu s
 # Pour l’application de ces dispositions, l’Esat s’acquitte des obligations que les textes mettent à la charge de l’employeur.
 
 <!-- p. 131 -->
-<!-- entete-page: — 131 — -->
 
 # ii. La reconnaissance de nouveaux droits adaptés aux spécificités du public accueilli en Esat
 
@@ -3240,7 +3111,6 @@ Enfin, l’article L. 344-2-10 ouvre aux personnes handicapées accueillies en E
 (1) Cet article a été créé par le décret n° 2022-1561 du 13 décembre 2022. (2) Il s’agit des réunions prévues à l’article L. 2315-21 du code du travail. (3) Il s’agit de la commission prévue à l’article L. 2315-36 du code du travail. (4) En application des II et III de l’article L. 911-7 du code de la sécurité sociale.
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 - Deux précisions complémentaires méritent d’être apportées.
 
@@ -3251,7 +3121,6 @@ Ensuite, font actuellement l’objet d’une réflexion les questions de l’aug
 L’action des pouvoirs publics en faveur de l’amélioration de la situation des travailleurs accueillis en Esat ne se résume donc pas aux mesures proposées dans le présent projet de loi. Et, au-delà de son utilité sociale évidente, cette action aura également pour vertu de renforcer la conformité de notre législation aux exigences internationales (Convention de l’Organisation des Nations unies relative aux droits des personnes handicapées du 13 décembre 2006) et européennes (Charte des droits fondamentaux du 18 décembre 2000).
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 ## Extraits de la Charte des droits fondamentaux de l’Union européenne
 
@@ -3286,7 +3155,6 @@ Le 5° du I modifie l’article L. 344-2-5 du code de l’action sociale et des 
 (1) À titre d’illustration, le coût du financement d’une complémentaire santé par les établissements ou les services d’aide par le travail (ESAT) pour leurs travailleurs est évalué à 36 millions d’euros par le Gouvernement (étude d’impact accompagnement le projet de loi, p. 185). (2) Contrat de travail à durée indéterminée (CDI), contrat de travail à durée déterminée (CDD), contrat de travail temporaire, contrat unique d’insertion-contrat d’accompagnement dans l’emploi (CUI-CAE), contrat unique d’insertion-contrat initiative-emploi, contrat d’apprentissage ou contrat de professionnalisation.
 
 <!-- p. 134 -->
-<!-- entete-page: — 134 — -->
 
 convention d’appui entre l’Esat, l’employeur et, éventuellement, le SAVS, sauf opposition dudit travailleur ou de son représentant légal (a). Par ailleurs, il complète le même article pour y inscrire la règle – supprimée par cohérence de l’article L. 5213-2 du code du travail (1) – suivant laquelle la sortie d’un Esat s’effectue dans le cadre d’un parcours renforcé en emploi, dans des conditions déterminées par décret (b).
 
@@ -3311,7 +3179,6 @@ Sur proposition de Mme Raymonde Poncet Monge (groupe Écologiste – Solidarité
 (1) Voir le commentaire de l’article 8 du projet de loi.
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 ## TITRE III BIS ÉVALUATION DU DISPOSITIF FRANCE TRAVAIL (Division nouvelle)
 
@@ -3344,7 +3211,6 @@ Issu d’un amendement de M. Nicolas Turquois et plusieurs de ses collègues du 
 ## L’article 10 modifie l’architecture de la gouvernance de la politique d’accueil du jeune enfant selon une double logique : la clarification des rôles et des missions des acteurs aux plans national et local d’une part, et l’instauration de nouveaux leviers d’action et la rénovation de leviers existants au profit de ces acteurs d’autre part.
 
 <!-- p. 136 -->
-<!-- entete-page: — 136 — -->
 
 ## Les mesures qu’il porte s’inscrivent dans la perspective de la mise en place du service public de la petite enfance, qui suppose d’autres évolutions. Cette étape est nécessaire dans le processus de construction de la société du plein emploi.
 
@@ -3365,7 +3231,6 @@ Cette même année, le taux de couverture reculait d’un point, en raison de l�
 (1) Convention d’objectifs et de gestion (COG) 2023-2027 entre l’État et la caisse nationale des allocations familiales, p. 13. (2) Étude d’impact accompagnant le projet de loi, p. 190. (3) Les écoles préélémentaires et les salariés à domicile comptaient respectivement pour 5,5 % et 3,5 % des places d’accueil proposées (étude d’impact accompagnant le projet de loi, p. 190). (4) Étude d’impact accompagnant le projet de loi, p. 191.
 
 <!-- p. 137 -->
-<!-- entete-page: — 137 — -->
 
 # réalité de 17 000 places au cours de la période, sous l’effet du recul de l’offre en accueil individuel (assistants maternels) et en école préélémentaire (1).
 
@@ -3390,7 +3255,6 @@ Elle est inégalement répartie sur le territoire. En 2019, la capacité d’acc
 (1) Direction générale du trésor, Les inégalités d’accès aux crèches et leurs enjeux économiques, n° 322, janvier 2023, p. 3.
 
 <!-- p. 138 -->
-<!-- entete-page: — 138 — -->
 
 #### CAPACITÉ THÉORIQUE D’ACCUEIL PAR LES MODES D’ACCUEIL FORMEL POUR 100 ENFANTS DE MOINS DE 3 ANS AU 31 DÉCEMBRE 2019
 
@@ -3405,7 +3269,6 @@ Source : Observatoire national de la petite enfance, L’accueil du jeune enfant
 (1) Direction générale du trésor, op. cit., p. 7.
 
 <!-- p. 139 -->
-<!-- entete-page: — 139 — -->
 
 Globalement, l’offre est insuffisante, à l’échelle nationale, tous modes d’accueil confondus. 30 000 places nettes de crèche (1) devaient être créées en application de la convention d’objectifs et de gestion (COG) 2018-2022 conclue entre l’État et la caisse nationale des allocations familiales (Cnaf) mais la moitié d’entre elles seulement a vu le jour (2). Dans le même temps, le nombre de places proposées par les assistants maternels a diminué et, d’ici à 2030, ce sont 40 % des professionnels relevant de cette catégorie qui seront partis en retraite (3).
 
@@ -3418,7 +3281,6 @@ L’offre présente, en outre, une qualité très hétérogène, ainsi qu’il r
 (1) Il s’agit de crèches financées par la prestation de service unique (PSU). (2) Plusieurs phénomènes expliquent ce résultat : les difficultés liées au financement des projets éprouvées par les collectivités territoriales, l’insuffisance des terrains mobilisables pour la construction des structures, notamment dans les zones géographiques où la pression immobilière est forte, ou encore l’accentuation de la pénurie de professionnels de la petite enfance (étude d’impact accompagnant le projet de loi, p. 193). (3) Étude d’impact accompagnant le projet de loi, p. 192. (4) Direction générale du trésor, op. cit., p. 9. (5) Étude d’impact accompagnant le projet de loi, p. 191. (6) Igas, Qualité de l’accueil et prévention de la maltraitance dans les crèches, mars 2023. (7) Étude d’impact accompagnant le projet de loi, p. 195. (8) En 2019, 60,4 % des enfants de 0 à 2 ans bénéficient d’un mode de garde formel contre 38,9 % en moyenne dans les pays de l’Organisation de coopération et de développement économiques (direction générale du trésor, op. cit., p. 4). (9) Direction générale du trésor, op. cit., p. 5. (10) Étude d’impact accompagnant le projet de loi, pp. 191-192. (11) Direction générale du trésor, op. cit., p. 7.
 
 <!-- p. 140 -->
-<!-- entete-page: — 140 — -->
 
 Or, les inégalités d’accès aux modes de garde formels créent des inégalités de destin. Les études scientifiques montrent en effet que ces modalités favorisent le développement cognitif (apprentissage du langage par exemple) et non-cognitif (apprentissage de la vie en collectivité par exemple) des enfants, à plus forte raison lorsque ces derniers bénéficient d’un système d’accueil collectif. Elles montrent aussi que les effets bénéfiques sont plus marqués chez les enfants issus d’un milieu modeste (1).
 
@@ -3443,7 +3305,6 @@ Encourager l’accès à un mode d’accueil est donc « un levier d’investiss
 familiales, pp. 13-14.
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 - financer les places d’accueil en maîtrisant le reste à charge des collectivités et des familles en fonction de leurs capacités de financement ;
 
@@ -3473,7 +3334,6 @@ Le département exerce une compétence obligatoire dans le domaine de l’accuei
 (1) https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044126586. (2) Étude d’impact accompagnant le projet de loi, p. 193. (3) Direction générale du trésor, op. cit., p. 3. (4) Article L. 2324-1 du code de la santé publique. (5) Article L. 421-3 du code de l’action sociale et des familles.
 
 <!-- p. 142 -->
-<!-- entete-page: — 142 — -->
 
 Par ailleurs, le comité départemental des services aux familles, créé par l’ordonnance du 19 mai 2021 (1), assure la coordination des acteurs qui interviennent dans ce domaine comme dans celui du soutien à la parentalité. Instance de réflexion, de conseil, de proposition et de suivi sur les questions propres à l’organisation, au fonctionnement, au maintien et au développement des services aux familles, il est présidé par le préfet de département (2), entouré du président du conseil départemental, d’un représentant des communes et intercommunalités du département et du président du conseil d’administration de la CAF.
 
@@ -3500,7 +3360,6 @@ En vertu de l’article L. 214-5 du code de l’action sociale et des familles, 
 (1) Ordonnance n° 2021-611 du 19 mai 2021 relative aux services aux familles. (2) Dans les développements qui suivent, lorsqu’il est fait référence au préfet, il s’agit systématiquement du préfet de département. (3) Étude d’impact accompagnant le projet de loi, p. 194.
 
 <!-- p. 143 -->
-<!-- entete-page: — 143 — -->
 
 ## Le contenu du schéma départemental des services aux familles pluriannuel (extraits de l’article D. 214-2 du code de l’action sociale et des familles)
 
@@ -3533,7 +3392,6 @@ Elles participent au financement de la grande majorité des crèches, qu’elles
 (1) Ibid., p. 193.
 
 <!-- p. 144 -->
-<!-- entete-page: — 144 — -->
 
 - préciser les perspectives de développement ou de redéploiement des équipements et services pour la petite enfance et le soutien à la parentalité qui apparaissent nécessaires, ainsi que le calendrier de réalisation et le coût prévisionnel des opérations à l’échelon communal.
 
@@ -3552,7 +3410,6 @@ Enfin, les communes et leurs groupements, comme d’autres catégories de collec
 (1) Rapport (n° 801, session ordinaire de 2022-2023) fait au nom de la commission des affaires sociales sur le projet de loi pour le plein emploi par Mme Pascale Gruny, enregistré à la présidence du Sénat le 28 juin 2023, p. 114. (2) Étude d’impact accompagnant le projet de loi, p. 193. (3) Circulaire 2020-01 du 16 janvier 2020 de la Caisse nationale des allocations familiales sur le déploiement des conventions territoriales globales (CTG) et des nouvelles modalités de financement en remplacement des contrats enfance jeunesse (CE), p. 4. (4) Id.
 
 <!-- p. 145 -->
-<!-- entete-page: — 145 — -->
 
 # droits et l’optimisation des interventions des acteurs de la petite enfance et du soutien à la parentalité notamment.
 
@@ -3583,7 +3440,6 @@ Il y a donc lieu de légiférer pour lever ces obstacles et créer les condition
 #### (1) https://www.caf.fr/partenaires/convention-territoriale-globale
 
 <!-- p. 146 -->
-<!-- entete-page: — 146 — -->
 
 Au III du même article, il sera précisé que l’État, les collectivités territoriales et les organismes de sécurité sociale participent à la politique d’accueil du jeune enfant en tenant compte des priorités et objectifs nationaux évoqués ci-dessus.
 
@@ -3608,7 +3464,6 @@ Le 2° du I de l’article 10 insère dans le code de l’action sociale et des 
 (1) Étude d’impact accompagnant le projet de loi, p. 202. (2) Il s’agit des matières relevant du 4° du II de l’article L. 2111-1 du code de la santé publique. (3) Il s’agit des modes d’accueil mentionnés aux 1° et 2° du I de l’article L. 214-1-1 du code de l’action sociale et des familles.
 
 <!-- p. 147 -->
-<!-- entete-page: — 147 — -->
 
 - planifier, au vu du recensement des besoins, le développement des modes d’accueil du jeune enfant (1) ;
 
@@ -3629,7 +3484,6 @@ Pour mettre en œuvre l’information et l’accompagnement des familles, et pou
 (1) Il s’agit des modes d’accueil mentionnés au I de l’article L. 214-1-1 du code de l’action sociale et des familles. (2) Id. (3) Les communes de moins de 3 500 habitants comptent en moyenne moins de vingt enfants de moins de trois ans et six naissances par an. (4) Étude d’impact accompagnant le projet de loi, p. 203. (5) Il s’agit des particuliers mentionnés au 4° de l’article L. 133-5-6 du code de la sécurité sociale. (6) Étude d’impact accompagnant le projet de loi, p. 203.
 
 <!-- p. 148 -->
-<!-- entete-page: — 148 — -->
 
 # Le III ajoute que ces compétences seront mises en œuvre par l’autorité délégataire dans le respect des seuils de population évoqués plus haut (1).
 
@@ -3654,7 +3508,6 @@ Le 3° du I de l’article 10 réécrit l’article L. 214-2 du code de l’acti
 (1) Le nombre d’habitants dont il est tenu compte correspond à la population totale de l’ensemble des communes ayant transféré leur compétence d’autorité organisatrice. (2) Étude d’impact accompagnant le projet de loi, p. 204 (données au 1er janvier 2023). (3) À l’heure actuelle, le schéma pluriannuel de développement des services aux familles peut être élaboré par l’ensemble des communes sur le fondement de l’article L. 214-2 du code de l’action sociale et des familles. (4) Prévues au II de l’article L. 214-1-1 du code de l’action sociale et des familles.
 
 <!-- p. 149 -->
-<!-- entete-page: — 149 — -->
 
 - détailler les modalités d’accompagnement des modes d’accueil implantés localement, notamment en matière de qualité d’accueil et d’amélioration continue des pratiques professionnelles.
 
@@ -3677,7 +3530,6 @@ Le I de cet article ouvre au comité départemental des services aux familles la
 (1) Défini à l’article L. 214-5 du code de l’action sociale et des familles. (2) Mentionné à l’article L. 214-5 du code de l’action sociale et des familles. (3) « Tout transfert de compétences entre l’État et les collectivités territoriales s’accompagne de l’attribution de ressources équivalentes à celles qui étaient consacrées à leur exercice. Toute création ou extension de compétences ayant pour conséquence d’augmenter les dépenses des collectivités territoriales est accompagnée de ressources déterminées par la loi. » (4) L’article L. 214-3 du code de l’action sociale et des familles prévoit actuellement que les communes membres d’établissements publics de coopération intercommunale peuvent déléguer à ceux-ci le soin d’établir le schéma pluriannuel de développement des services aux familles.
 
 <!-- p. 150 -->
-<!-- entete-page: — 150 — -->
 
 - s’il constate une incompatibilité de tout ou partie des dispositions du même schéma avec le schéma départemental des services aux familles ;
 
@@ -3702,7 +3554,6 @@ Le 7° du I de l’article 10 insère dans le code de l’action sociale et des 
 - des zones caractérisées par une offre d’accueil du jeune enfant insuffisante ou par des difficultés dans l’accès à l’offre, pour lesquelles des dispositifs d’aide (1) Étude d’impact accompagnant le projet de loi, p. 206. (2) Ces modifications pourront être apportées par le préfet ou l’autorité organisatrice.
 
 <!-- p. 151 -->
-<!-- entete-page: — 151 — -->
 
 # spécifiques pourront être mis en place, notamment par les organismes débiteurs de prestations familiales ;
 
@@ -3723,7 +3574,6 @@ Parce que « la capacité à dégager du foncier pour l’installation d’une c
 (1) En application de l’article L. 2324-1 du code de la santé publique. (2) La région est chargée par l’article L. 451-2 du code de l’action sociale et des familles de la définition et de la mise en œuvre de la politique de formation des travailleurs sociaux. (3) Étude d’impact accompagnant le projet de loi, p. 200.
 
 <!-- p. 152 -->
-<!-- entete-page: — 152 — -->
 
 # f. Garantir le concours de la Caisse nationale des allocations familiales pour la mise en œuvre de la politique d’accueil du jeune enfant
 
@@ -3746,7 +3596,6 @@ En deuxième lieu, elle n’a pas souhaité conserver au préfet la faculté que
 (1) Exposé sommaire de l’amendement COM-236.
 
 <!-- p. 153 -->
-<!-- entete-page: — 153 — -->
 
 En troisième lieu, elle a jugé préférable de reporter au 1er septembre 2026 l’entrée en vigueur des mesures appelées à s’appliquer au 1er septembre 2025 de sorte qu’elles soient prises par les exécutifs locaux issus des prochaines élections municipales (qui se tiendront au premier semestre de l’année 2026). La commission y a vu le moyen « d’assurer la cohérence dans le temps et le respect des engagements pris, notamment dans le cadre des schémas pluriannuels de maintien et de développement de l’offre d’accueil du jeune enfant » (1).
 
@@ -3769,7 +3618,6 @@ Ils ont, enfin, effectué une coordination proposée par la commission et contes
 (1) Exposé sommaire de l’amendement COM-239. (2) Exposé sommaire de l’amendement n° 636.
 
 <!-- p. 154 -->
-<!-- entete-page: — 154 — -->
 
 # a. La définition d’objectifs nationaux de développement de l’offre d’accueil
 
@@ -3792,7 +3640,6 @@ En premier lieu, la commission a adopté un amendement de M. Didier Le Gac et pl
 En deuxième lieu, elle a adopté trois amendements identiques de Mme Nicole Dubré-Chirat et plusieurs de ses collègues du groupe Renaissance, de M. François Gernigon et ses collègues du groupe Horizons et apparentés ainsi que de M. Nicolas Turquois et plusieurs de ses collègues du groupe Démocrate (MoDem et Indépendants), tendant à rétablir l’obligation pour les communes de plus de 3 500 habitants de mettre en œuvre le schéma pluriannuel de maintien et de
 
 <!-- p. 155 -->
-<!-- entete-page: — 155 — -->
 
 # développement de l’offre d’accueil du jeune enfant, selon des modalités adaptées par voie réglementaire (1) pour celles de moins de 10 000 habitants, cependant.
 
@@ -3809,7 +3656,6 @@ En sixième et dernier lieu, la commission a adopté quatre amendements identiqu
 (1) La précision selon laquelle l’adaptation se ferait par voie réglementaire est issue d’un sous-amendement de la rapporteure.
 
 <!-- p. 156 -->
-<!-- entete-page: — 156 — -->
 
 # c. La nouvelle mission confiée au relais petite enfance (RPE)
 
@@ -3840,7 +3686,6 @@ L’article 10 bis, issu d’un amendement du Gouvernement adopté par la commis
 # La durée de l’autorisation d’ouverture d’un EAJE sera limitée à quinze ans, en cohérence avec la durée applicable pour les établissements sociaux et médico-sociaux (ESMS).
 
 <!-- p. 157 -->
-<!-- entete-page: — 157 — -->
 
 - L’article précise le rôle des acteurs chargés du contrôle des EAJE.
 
@@ -3857,7 +3702,6 @@ Il sera chargé, en lien avec le président du conseil départemental et le dire
 # * * *
 
 <!-- p. 158 -->
-<!-- entete-page: — 158 — -->
 
 ## TITRE V DISPOSITIONS APPLICABLES DANS LES TERRITOIRES D’OUTRE-MER
 
@@ -3882,7 +3726,6 @@ Par ailleurs, à la demande des collectivités, le financement et la gestion du 
 (1) Article 81 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019. (2) Article 81 de la loi n° 2018-1317 du 28 décembre 2018 précitée. (3) Article 77 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020.
 
 <!-- p. 159 -->
-<!-- entete-page: — 159 — -->
 
 # Le second alinéa dispose qu’un projet de loi de ratification devra être déposé devant le Parlement dans un délai de six mois à compter de la publication des ordonnances.
 
@@ -3891,7 +3734,6 @@ Par ailleurs, à la demande des collectivités, le financement et la gestion du 
 - La commission des affaires sociales a adopté deux amendements rédactionnels des rapporteurs.
 
 <!-- p. 161 -->
-<!-- entete-page: — 161 — -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -3916,7 +3758,6 @@ Je suis très heureux de vous présenter ce projet de loi pour le plein emploi, 
 #### (1) https://videos.assemblee-nationale.fr/video.13840769_650856d4301db.commission-des-affaires-sociales-- m-olivier-dussopt-ministre-du-travail-sur-le-projet-de-loi-pou-18-septembre-2023
 
 <!-- p. 162 -->
-<!-- entete-page: — 162 — -->
 
 Après des décennies de chômage de masse, le taux de chômage est certes au plus bas depuis 1982, et le taux d’emploi au plus haut depuis que l’Insee le mesure, c’est-à-dire 1975, y compris pour les jeunes et les seniors, mais nous devons poursuivre notre action, afin d’atteindre le plein emploi.
 
@@ -3933,7 +3774,6 @@ La conviction, c’est que personne n’est inemployable. Ce projet de loi enten
 En septembre 2022, j’ai confié une mission de concertation et de préfiguration à M. Thibaut Guilluy, haut-commissaire à l’emploi et à l’engagement des entreprises. Il m’a rendu son rapport le 17 avril, au terme de huit mois de concertation avec l’ensemble des acteurs. Ce travail considérable a abouti à un ensemble de propositions, dont certaines trouveront une traduction législative ou réglementaire, tandis que d’autres, qui ne relèvent ni de la loi, ni du règlement, mais des bonnes pratiques, contribueront également à améliorer l’accompagnement des personnes les plus éloignées de l’emploi. Le projet de loi que je vous présente reprend l’essentiel des principes établis par la mission, rendus consensuels par la concertation.
 
 <!-- p. 163 -->
-<!-- entete-page: — 163 — -->
 
 Ce texte comporte un volet relatif à l’emploi des personnes en situation de handicap, qui a lui aussi fait l’objet d’une large concertation et qui reprend les annonces faites par le Président de la République lors de la Conférence nationale du handicap (CNH), qui s’est réunie le 26 avril. Une vingtaine de mesures pour l’emploi des personnes en situation de handicap ont fait l’objet d’un consensus au sein de la CNH. Celles qui nécessitent une traduction législative figurent dans ce texte.
 
@@ -3950,7 +3790,6 @@ D’abord, l’ensemble des personnes en recherche d’emploi, notamment les all
 Ensuite, le parcours d’accompagnement sera formalisé dans le cadre d’un contrat d’engagement rénové et unifié. Pour plus de lisibilité et d’efficacité, ce nouveau contrat sera proposé à tous les demandeurs d’emploi, quelle que soit leur situation. Il détaillera les engagements réciproques pris avec l’organisme référent, les ateliers et actions de formation, de mise en situation professionnelle ou de levée de freins à l’emploi proposés et les engagements d’assiduité et de participation de la personne accompagnée. Il ne s’agit évidemment pas de travail gratuit, ni de bénévolat obligatoire, mais bien d’activités d’insertion et de formation pour permettre le retour à l’emploi.
 
 <!-- p. 164 -->
-<!-- entete-page: — 164 — -->
 
 Ce contrat intégrera un plan d’action précisant les objectifs d’insertion sociale et professionnelle du demandeur d’emploi, qui tiendra compte de sa situation. Les expérimentations montrent qu’il est essentiel, pour avoir le diagnostic le plus complet, d’associer le point de vue des travailleurs sociaux du département ou de la caisse d’allocations familiales (CAF) et celui des conseillers en insertion professionnelle de Pôle emploi. Une fois le diagnostic posé, il importera de lever les freins rencontrés par le demandeur d’emploi en matière de logement, de garde d’enfant, de santé ou de mobilité. Il sera également tenu compte, et c’est un apport du Sénat que je veux saluer, de la situation spécifique des proches aidants et des familles monoparentales.
 
@@ -3961,7 +3800,6 @@ Ce nouveau contrat proposera un accompagnement intensif et personnalisé. Le Sé
 Enfin, pour que cet accompagnement intègre une offre de formation adaptée, nous confortons le principe de contractualisation pluriannuelle entre l’État et les régions pour la formation, donc la poursuite du plan d’investissement dans les compétences (PIC). La priorité sera donnée à l’insertion des publics fragiles et à l’accompagnement des recrutements dans les métiers en tension et dans ceux de la transition écologique, qui seront des gisements d’emploi dans les dix années à venir. Afin de viser le public le plus large, nous proposons que les formations financées dans le cadre du PIC soient désormais accessibles à des demandeurs d’emploi jusqu’à bac + 2, et plus seulement à des demandeurs d’emploi ayant un niveau inférieur au baccalauréat. Chacun sait que de jeunes bacheliers ayant connu un
 
 <!-- p. 165 -->
-<!-- entete-page: — 165 — -->
 
 # problème d’orientation ou un échec en première année se trouvent sans solution et sont privés de l’accès aux formations financées dans le cadre du PIC.
 
@@ -3974,7 +3812,6 @@ Afin que la gouvernance soit la plus territorialisée possible, nous proposons q
 Je souligne que nous ne touchons pas aux compétences des collectivités locales. Pas un article, pas une disposition ne revient sur la répartition des compétences entre l’État et les collectivités. Pas un article ne revient sur la répartition des compétences entre les collectivités elles-mêmes : les régions gardent leurs prérogatives pleines et entières sur la formation, comme les départements sur l’insertion et les communes et les établissements publics de coopération intercommunale (EPCI) sur l’action sociale de proximité, le logement et les transports. L’État et les collectivités auront conjointement la main pour définir et orienter l’action des opérateurs et des partenaires du réseau. Les collectivités n’auront pas moins de compétences, mais plus de visibilité, et elles seront associées, avec une voix délibérative, à la définition des orientations du service public de
 
 <!-- p. 166 -->
-<!-- entete-page: — 166 — -->
 
 # l’emploi, ce qui n’est pas le cas aujourd’hui, ni au niveau national, ni au niveau régional. Pour atteindre le plein emploi, il faut lever des freins et garantir l’accès à la formation et à l’insertion : cela doit nécessairement impliquer les collectivités.
 
@@ -3987,7 +3824,6 @@ Le troisième chantier poursuit l’engagement que nous avons pris de favoriser 
 C’est un changement de paradigme, puisque l’orientation en milieu ordinaire devient un droit commun. Cela permettra la construction d’un projet professionnel défini sur la base d’immersions dans différents environnements : établissement et service d’aide par le travail (Esat), entreprise adaptée, entreprise ordinaire avec emploi accompagné, emploi ordinaire. Nous souhaitons mettre un terme aux orientations prononcées uniquement sur la base d’un dossier administratif, sans tenir compte de la capacité et de la volonté des personnes de travailler en milieu ordinaire. Par ailleurs, la trajectoire de développement de
 
 <!-- p. 167 -->
-<!-- entete-page: — 167 — -->
 
 # l’emploi accompagné, qui permet de soutenir les personnes en situation de handicap invisible, est confortée, et son pilotage sera confié, d’ici à 2027, au ministère du travail.
 
@@ -4006,7 +3842,6 @@ Ce projet de loi devra évidemment mobiliser des moyens financiers sur toute la 
 # Des moyens supplémentaires seront donc inscrits dans le projet de loi de finances pour 2024, avec une montée en charge des moyens accordés à Pôle emploi, qui augmenteront de 300 millions d’euros en 2024, de 500 millions en 2025, de
 
 <!-- p. 168 -->
-<!-- entete-page: — 168 — -->
 
 750 millions en 2026 et de 1 milliard en 2027. Ces moyens seront financés par la trajectoire de subvention versée par l’État à Pôle emploi, mais aussi par la trajectoire de la contribution de l’Unedic à Pôle emploi, rendue possible, notamment, par les économies permises par les différentes réformes de l’assurance chômage. Le financement de France Travail passera également par un nouveau cadre de contractualisation entre l’État et les départements : en 2024, l’État consacrera 170 millions à cette contractualisation, afin de financer la montée en charge de l’offre de service et de l’accompagnement rénové des allocataires du RSA, qui se déploient actuellement dans dix-huit bassins d’emploi faisant l’objet d’une expérimentation – qui a vocation à s’élargir. Je l’ai dit, nous allons aussi investir massivement dans la contractualisation avec les régions, au travers du plan d’investissement dans les compétences.
 
@@ -4021,7 +3856,6 @@ D’autres questions n’ont pas suscité la même unanimité. Je pense notammen
 # M. Paul Christophe, rapporteur pour les titres Ier et II. Le projet de loi dont nous entamons l’examen traduit la volonté politique du Gouvernement et de sa majorité d’atteindre le plein emploi grâce à la transformation du service public de l’emploi et à l’intensification de l’accompagnement des demandeurs d’emploi et
 
 <!-- p. 169 -->
-<!-- entete-page: — 169 — -->
 
 des bénéficiaires du RSA. Il trouve sa source dans les travaux de préfiguration conduits par le haut-commissaire à l’emploi et à l’engagement des entreprises, M. Thibaut Guilluy, et les expérimentations en cours sur nos territoires. Il s’inscrit dans un contexte d’amélioration significative du marché du travail dont notre pays peut être fier. Non seulement notre taux de chômage est historiquement bas, à 7,2 %, mais la part de CDI est aussi très élevée parmi les emplois créés. Malgré ces résultats très encourageants, une partie de nos concitoyens reste durablement éloignée de l’emploi et, mécaniquement, enfermée dans une situation de très grande précarité. C’est un constat dont personne ne peut se satisfaire.
 
@@ -4034,7 +3868,6 @@ Nous devrons débattre de la meilleure manière d’appliquer ce plan d’action
 En cas d’échec de l’accompagnement, se traduisant par des manquements répétés du demandeur d’emploi à ses obligations, il existe déjà un régime de sanctions, qui se traduit par la suppression de l’allocation et la rupture de l’accompagnement. Nous souhaitons faire évoluer cette logique. L’article 3 construit ainsi un régime de sanctions plus progressif par la création d’une sanction dite de suspension-remobilisation. Par celle-ci, le bénéficiaire verra son allocation
 
 <!-- p. 170 -->
-<!-- entete-page: — 170 — -->
 
 # suspendue temporairement. S’il reprend son parcours et les devoirs qui lui sont liés, ses droits seront restaurés et ses allocations lui seront restituées.
 
@@ -4051,7 +3884,6 @@ Si l’article 6 vise à mieux repérer les personnes les plus éloignées de l�
 Les articles du titre III rassemblent des dispositions qui tendent à favoriser l’accès à l’emploi et le maintien en emploi des personnes en situation de handicap. Elles s’inscrivent dans le prolongement des réformes conduites sous la précédente législature, de la refonte du régime de l’obligation d’emploi des travailleurs handicapés (OETH) au programme Cap vers l’entreprise inclusive 2018-2022, du rapprochement des réseaux de Pôle emploi et de Cap emploi au plan de transformation des Esat – entre autres. Ces réformes ont eu des effets positifs, puisque le taux de chômage des personnes en situation de handicap est passé de 19 à 13 % entre 2017 et 2022 et que le taux d’emploi direct des bénéficiaires de l’OETH évolue positivement depuis l’entrée en vigueur de la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel.
 
 <!-- p. 171 -->
-<!-- entete-page: — 171 — -->
 
 Ces résultats sont encourageants, mais insuffisants, tant les marges de progrès demeurent importantes. Il y a donc lieu que le Parlement légifère pour améliorer la situation de ce public, dans le respect des orientations dégagées par la mission de préfiguration de France Travail et des engagements formulés par la Conférence nationale du handicap. Avec ce texte, la majorité présidentielle s’y emploie.
 
@@ -4068,7 +3900,6 @@ L’article 9 traduit lui aussi plusieurs annonces faites lors de la Conférence
 Le Sénat a apporté quelques modifications aux articles du titre III qui, pour l’essentiel, ne soulèvent pas de difficulté. Je présenterai toutefois un amendement pour supprimer le dispositif ouvrant la voie à une modulation à la baisse du montant de la contribution versée par l’employeur pour s’acquitter de l’OETH, qui résulterait
 
 <!-- p. 172 -->
-<!-- entete-page: — 172 — -->
 
 # de l’effort consenti en matière de maintien dans l’emploi ou de recrutement direct des bénéficiaires de l’OETH, notamment ceux qui sont lourdement handicapés.
 
@@ -4083,7 +3914,6 @@ Avec la majorité, je vous proposerai de revenir sur certaines de ces évolution
 # Mme la présidente Charlotte Parmentier-Lecocq. Nous en venons aux interventions des orateurs des groupes.
 
 <!-- p. 173 -->
-<!-- entete-page: — 173 — -->
 
 # Mmes Peyron et Dubré-Chirat se partageront le temps de parole du groupe Renaissance.
 
@@ -4102,7 +3932,6 @@ Nous proposerons de rétablir le changement de dénomination de Pôle emploi en 
 Mme Nicole Dubré-Chirat (RE). La Conférence nationale du handicap s’est tenue au printemps dernier et a été suivie par l’organisation de concertations avec les ministères concernés. Ces travaux ont débouché sur dix-sept mesures centrées notamment sur la reconnaissance du handicap, l’accès à la formation, l’accompagnement des personnes en situation de handicap en recherche d’emploi. Ce projet réaffirme l’orientation de toute personne dans un circuit simplifié, plus lisible et mieux adapté à ses besoins, notamment pour ces dernières.
 
 <!-- p. 174 -->
-<!-- entete-page: — 174 — -->
 
 En 2018 et 2020, un rapprochement de Pôle emploi et Cap emploi a été proposé afin de mieux appréhender les besoins et d’accompagner la personne handicapée mais, aussi, l’entreprise qui l’accueille. Ce dispositif ne fonctionne pas de la même façon selon les territoires. Quels sont les bénéfices de ce travail commun alors que ces organismes sont positionnés au sein du réseau France Travail et doivent travailler en complémentarité pour que ce soit le travail qui s’adapte à la personne et non la personne à l’emploi ?
 
@@ -4123,7 +3952,6 @@ Selon nous, la clef du succès d’une telle réforme repose sur l’améliorati
 # Enfin, le coût de cette réforme. Vous avez évoqué 2,7 milliards d’euros, alors que notre déficit public est abyssal. Comment comptez-vous financer votre projet ?
 
 <!-- p. 175 -->
-<!-- entete-page: — 175 — -->
 
 En fin de compte, vous instaurez un dispositif de gouvernance voué à l’immobilisme et défendez un projet de loi qui ne comporte aucune mesure courageuse. Le changement de nom de Pôle emploi, qui deviendra France Travail, est inutile et ne fera qu’accentuer la confusion. De surcroît, combien coûtera au contribuable le changement de toutes les enseignes et de tous les logos ? Est-ce donc là votre seule priorité pour les Français ?
 
@@ -4140,7 +3968,6 @@ Notre logique, à l’inverse, vise à lutter réellement contre les destruction
 # Le Préambule de la Constitution fonde un droit à l’aide sociale pour les personnes sans ressource, mais d’elle, vous ne gardez que les rouages vous permettant de gouverner contre le peuple. À l’inverse, ce sont les principes républicains de liberté, d’égalité et de fraternité que nous devons faire vivre.
 
 <!-- p. 176 -->
-<!-- entete-page: — 176 — -->
 
 # M. Philippe Juvin (LR). Vous avez raison, madame la présidente, il faut s’intéresser au fond.
 
@@ -4155,7 +3982,6 @@ Ensuite, l’obligation de 15 heures d’activité hebdomadaires pour l’ensemb
 # Enfin, nous vous alertons sur le coût financier de cette réforme, estimé entre 2 et 3 milliards sur trois ans. L’étude d’impact est très intéressante sur un plan sociologique, administratif ou philosophique, mais elle ne fait état d’aucun chiffre ;
 
 <!-- p. 177 -->
-<!-- entete-page: — 177 — -->
 
 or nous sommes bien obligés de nous demander qui paie et avec quoi. Le rapport du haut-commissaire à l’emploi et à l’engagement des entreprises apporte quelques précisions qui ne manquent pas d’intérêt, puisque c’est l’Unedic qui sera probablement ponctionnée, malgré ses 42 milliards d’euros de dette prévus en 2025. Une telle question ne saurait être évacuée.
 
@@ -4176,7 +4002,6 @@ Pour répondre à de tels défis, le Gouvernement a présenté ce projet de loi 
 # Ce projet est constitué autour de trois grands objectifs.
 
 <!-- p. 178 -->
-<!-- entete-page: — 178 — -->
 
 Tout d’abord, l’amélioration de la gouvernance du service public de l’emploi à partir de la création du réseau France Travail. Ce texte pose un cadre de coopération en faisant le pari du dialogue et de la coordination, avec une mise en œuvre progressive dans laquelle la confiance envers les territoires, les différents acteurs et les demandeurs d’emploi est primordiale.
 
@@ -4195,7 +4020,6 @@ Pourtant, telle était la promesse du RMI défendue par les socialistes et Miche
 # Contrairement à ce qu’a dit un ancien ministre de l’intérieur Renaissance, l’allocation, ce n’est pas la réponse des lâches. Votre projet de stigmatisation, de mise sous contrôle des allocataires, est d’abord vide d’humanité.
 
 <!-- p. 179 -->
-<!-- entete-page: — 179 — -->
 
 Le vide, c’est également celui dans lequel vous précipitez les Français, dans la continuité de vos travaux de sape du modèle social. Après avoir amputé l’assurance chômage tout en faisant basculer les chômeurs en fin de droit vers le RSA, après avoir volé deux ans de vie aux Français avec votre réforme des retraites, si injuste, qui maintiendra plus longtemps au RSA des centaines de milliers de seniors sans emploi, nous vous retrouvons aujourd’hui avec une réforme de ce dernier qui, en fin de compte, se traduira par une exclusion de l’allocation de ces chômeurs ou de ces seniors.
 
@@ -4212,7 +4036,6 @@ Vous allez intégrer des millions de personnes dans l’opérateur France Travai
 Doit-on être rassuré par les micro-mesures concernant le handicap ou la petite enfance ? Nous aurions aimé que des textes spécifiques soient consacrés à ces questions essentielles afin de faire preuve d’une véritable ambition et d’instaurer une véritable politique publique digne de ce nom.
 
 <!-- p. 180 -->
-<!-- entete-page: — 180 — -->
 
 # Nous, socialistes, choisirons de défendre le droit opposable à l’accompagnement, l’inconditionnalité du RSA, l’automaticité d’un revenu minimum d’existence fixé à un niveau décent et ouvert aux moins de 25 ans.
 
@@ -4233,7 +4056,6 @@ Avec la création du réseau France Travail, l’inscription de toute personne s
 Le contrat d’engagement unique remplace la mosaïque en vigueur et clarifie les droits et les devoirs de tous. Nous soutiendrons l’introduction d’une clause pour les 15 heures d’activité des bénéficiaires du RSA, en nous assurant que celles-ci soient adaptées à leurs besoins et à leurs difficultés.
 
 <!-- p. 181 -->
-<!-- entete-page: — 181 — -->
 
 Le texte présente également un certain nombre de mesures pour les travailleurs en situation de handicap. S’établissant à 12 % en 2022, leur taux de chômage est au plus bas depuis huit ans. Il s’agit là d’une avancée notable, notamment en comparaison du taux de chômage global, qui est passé de 8 % à 7 % entre juin 2021 et juin 2022. Toutefois, nous devons et pouvons mieux faire.
 
@@ -4252,7 +4074,6 @@ La pauvreté touche 9 millions de nos concitoyens, dont 3 millions d’enfants ;
 Pour une personne seule, il s’élève à 598,54 euros. Votre réforme est aussi abjecte qu’inefficace, comme vous l’expliqueront toutes les associations venant en aide aux plus démunis là où l’État fait défaut. ATD Quart Monde, Secours catholique, Fondation Abbé Pierre, les trente-quatre fédérations et associations nationales de lutte contre la pauvreté, réunies au sein du collectif Alerte, toutes dressent le même constat.
 
 <!-- p. 182 -->
-<!-- entete-page: — 182 — -->
 
 # Les personnes les plus pauvres ont tout d’abord besoin d’être libérées de la peur du lendemain. Être pauvre, c’est avant tout une charge mentale, des privations, c’est compter chaque dépense, c’est être en moins bonne santé physique et mentale.
 
@@ -4271,7 +4092,6 @@ Les femmes occupent huit emplois à temps partiel sur dix. Elles exercent bien s
 Pourtant, les idées ne manquent pas et nous vous en faisons part régulièrement : aides aux familles monoparentales, revalorisation des emplois à prédominance féminine et prise en compte de leur pénibilité, refonte du congé paternité. Non seulement vous n’activez aucune de ces mesures pour endiguer les
 
 <!-- p. 183 -->
-<!-- entete-page: — 183 — -->
 
 # phénomènes que je viens de décrire mais celles que vous proposez risquent d’aggraver la situation.
 
@@ -4290,7 +4110,6 @@ Si nous pouvons souscrire à une nécessaire clarification des circuits et à un
 # La description de l’entité France Travail est assez difficile à appréhender, avec ses comités à tous les échelons territoriaux, son réseau associant tous les organismes d’accompagnement, le public et le privé, sans distinction. Précisément, nous assistons à la privatisation d’une part des prestations du service public de l’emploi.
 
 <!-- p. 184 -->
-<!-- entete-page: — 184 — -->
 
 Nous comprenons que le comité national présidant aux grandes orientations sera en définitive aux mains de votre ministère. Si cette concentration du pouvoir a le mérite de simplifier la « lecture » de ce que sera France Travail, elle nous laisse perplexes quant au projet politique, à la place des élus « très » locaux, au risque d’accroissement de la concurrence des territoires et à la marge de manœuvre des différents opérateurs, qui n’ont pas tous la même vocation. Les missions locales, notamment, s’inquiètent de l’amputation de leurs missions d’accompagnement des jeunes dans tous les aspects de la vie.
 
@@ -4307,7 +4126,6 @@ Se pose enfin la question des moyens. Dans la lettre de cadrage adressée aux or
 # À propos de l’outre-mer, vous annoncez des mesures réglementaires mais quelle est la nature des distinctions que vous faites ? Je me fais ainsi le porte-parole de nos collègues ultramarins, qui souhaitent que soient débattues et votées les mesures concernant les outre-mer, ce que nous souhaitons également.
 
 <!-- p. 185 -->
-<!-- entete-page: — 185 — -->
 
 # M. Benjamin Saint-Huile (LIOT). Nous croyons à l’émancipation par le travail et à la logique du mérite. Dès lors, nous nous étonnons du calendrier que vous avez retenu.
 
@@ -4324,7 +4142,6 @@ Si vous vous adressez au segment électoral des travailleurs pauvres – qui ont
 Nous sommes favorables à un engagement renforcé et réciproque – j’insiste sur ce dernier mot, qui ne figure plus dans le texte. Je le dis avec force, nous croyons à la libre adhésion : vous ne contraindrez personne, car la logique de la carotte et du bâton ne fonctionne pas. La condition de la réussite – qui nécessite de se donner du temps – réside dans la validation par l’allocataire d’un projet avec les professionnels qui le suivent.
 
 <!-- p. 186 -->
-<!-- entete-page: — 186 — -->
 
 Par ailleurs, nous partageons l’objectif d’un rapprochement avec les territoires en matière de gouvernance. Je fais partie des élus qui ont longtemps milité pour que les territoires soient en mesure de peser sur les objectifs fixés par le service public de l’emploi. Quant aux moyens, d’autres collègues l’ont évoqué, ils doivent impérativement être à la hauteur des objectifs que vous vous fixez. À cet égard, nous nous étonnons que vous choisissiez de passer par l’Unedic. Il est également curieux que nous entreprenions une réforme d’envergure sans disposer de retour d’expérimentation. Peut-être disposez-vous d’éléments que nous n’avons pas et qui vous permettent de voir clair.
 
@@ -4339,7 +4156,6 @@ S’agissant des mesures déjà mises en œuvre, j’évoquerai tout d’abord l
 Le second dispositif déjà en place est celui du rapprochement du réseau Pôle emploi avec le réseau Cap emploi, notamment l’accompagnement des personnes en situation de handicap. Les inquiétudes du début se sont dissipées, puisque le réseau Cheops (Conseil national handicap et emploi des organismes de placement spécialisés), qui coordonne l’ensemble des Cap emploi départementaux, se dit satisfait du fonctionnement actuel – montée en compétence des opérateurs et des agents de Cap emploi comme de ceux de Pôle emploi, constitution de portefeuilles dédiés, satisfaction des usagers mesurée à plus de 85 %, équipes travaillant de
 
 <!-- p. 187 -->
-<!-- entete-page: — 187 — -->
 
 # manière très polyvalente et rapprochée dans le cas des agences de Pôle emploi. Notre objectif est de démontrer que nous pouvons avoir un réseau de proximité, capable de diversifier les politiques menées en matière d’emploi.
 
@@ -4350,7 +4166,6 @@ Le PIC constitue le volet formation évoqué par MM. Juvin et Delaporte. Alors q
 Cet accès à la formation est nécessaire, si nous voulons continuer à faire baisser le chômage. J’en profite pour faire une parenthèse sur la question du chômage, évoquée par M. Juvin : si le taux de chômage nous place effectivement parmi les mauvais élèves en Europe, nous pouvons cependant tous nous réjouir qu’en quelques années, nous soyons passés d’un taux de 9,5 % à 7,1 %. Certes, c’est encore trop, ce d’autant que les entreprises connaissent, dans le même temps, des difficultés de recrutement : il y a encore beaucoup de travail, pour que l’économie, qui a créé 2 millions d’emplois en l’espace de six ans, continue à le faire, et que les mesures en matière de formation et d’accompagnement contribuent à diminuer davantage le taux de chômage. Le chômage français revêt une particularité : le niveau de tension de recrutement que nous connaissons actuellement correspond à celui qui prévaut en Allemagne ou au Danemark lorsque le taux de chômage ne dépasse pas 3 à 4 %, nous renvoyant peut-être à une composante structurelle du chômage français, s’agissant notamment du chômage de très longue durée.
 
 <!-- p. 188 -->
-<!-- entete-page: — 188 — -->
 
 Sur la question de la place des collectivités et de la gouvernance, j’ai indiqué, dans mon propos introductif, qu’aucune disposition ne remet en cause la moindre compétence des collectivités, ni ne modifie la répartition des compétences des collectivités entre elles. J’illustrerai mon propos à l’aide d’un exemple : les présidents de conseils départementaux sont compétents en matière de sanctions vis-à-vis de bénéficiaires du RSA en situation de manquement : la sanction actuellement en vigueur est celle de la radiation, à l’issue d’une commission pluridisciplinaire. Nous proposons de créer un dispositif de suspension – le rapporteur Paul Christophe l’a parfaitement décrit –, avec la possibilité d’un versement rétroactif et une grande réactivité dans la mise en œuvre.
 
@@ -4363,7 +4178,6 @@ S’agissant de la question des systèmes d’information et de leur utilité, l
 Dans le cadre de cet accompagnement, figure la question – importante – des 15 à 20 heures, évoquée par le Président de la République lors de sa campagne présidentielle. Elle s’articule autour de trois points. Premier point, le RSA est une aide inconditionnelle, dès lors que l’on remplit certains critères économiques et financiers, notamment de privation de ressources. Dès lors que la personne est éligible au RSA, il est, en l’état actuel du droit, nécessaire de signer un contrat d’engagement. Or, en pratique, seuls 47 % des allocataires le signent, non pas parce qu’ils le refusent, mais parce qu’il ne leur est pas proposé. Nous voulons que le contrat d’engagement puisse être proposé à tous, et qu’il inclue un parcours adapté, tenant compte des possibilités de chacun.
 
 <!-- p. 189 -->
-<!-- entete-page: — 189 — -->
 
 L’objectif fixé par le Sénat – de 15 à 20 heures – s’appliquerait à tous les bénéficiaires, quelle que soit leur situation. On a évoqué la nécessité de tenir compte des demandeurs d’emploi en situation de handicap et des familles monoparentales ; au-delà, un certain nombre de personnes allocataires du RSA vont être confrontées à d’énormes problèmes de mobilité, à des soucis de santé – ne relevant pas nécessairement d’un handicap reconnu comme tel, mais d’une maladie ou de difficultés –, à des soucis de garde d’enfant pour les familles monoparentales. Nous devons en tenir compte, alors que nous nous fixons un objectif très ambitieux – le niveau de 15 à 20 heures est celui qui permet la plus grande mobilisation –, en ayant conscience que nous devons parfois l’atteindre progressivement, au fil des interventions successives. Nos débats devraient nous permettre d’aboutir à un texte équilibré.
 
@@ -4372,7 +4186,6 @@ Nous disposerons de moyens nouveaux comprenant, je l’ai dit, 170 millions d’
 Ce point est lié à la question des expérimentations. M. Saint-Huile s’est interrogé sur l’opportunité d’adopter une nouvelle loi, alors que les expérimentations sont en cours. Nous menons des expérimentations avec dix-huit conseils départementaux : chacun d’entre eux a retenu un bassin d’emploi, à l’exception d’un département – la Creuse –, pour lequel l’expérimentation se fait à l’échelle départementale, pour des questions démographiques. Si les expérimentations sont réalisées maintenant, c’est parce qu’elles portent sur des modalités d’accompagnement qui n’ont aucun caractère réglementaire ou législatif. Il s’agit de regarder comment améliorer les parcours, le suivi et les types d’activités proposées : à mes yeux, il est impensable que la future loi précise la nature des activités d’insertion et de formation qui seront mises en œuvre. Le texte indique que le travail n’est pas gratuit, qu’il ne s’agit pas de bénévolat obligatoire, mais il ne peut pas aller dans le détail des propositions. Ceux d’entre vous qui ont lu le rapport
 
 <!-- p. 190 -->
-<!-- entete-page: — 190 — -->
 
 # de Thibaut Guilluy auront noté qu’il comporte, en annexe, une liste de plus de cent cinquante exemples d’activités extrêmement variées, qui n’ont pas vocation à figurer dans la loi.
 
@@ -4385,7 +4198,6 @@ La seule – double – différence pour les missions locales réside dans l’a
 Quant aux autres points évoqués, s’agissant notamment des autres sujets à débattre, comme vous le savez, à l’issue de la rencontre avec les chefs de partis, le Président de la République a annoncé la tenue d’une conférence sociale : elle se tiendra lors de la semaine du 16 octobre. Nous travaillons actuellement avec les partenaires sociaux pour en déterminer l’ordre du jour : les négociations de branche, la classification permettant de garantir une progression salariale à l’échelle d’une carrière, le temps partiel subi, le sous-emploi, l’évolution des salaires et du Smic sur plusieurs années, les conséquences et les interférences entre cette évolution des salaires et du Smic en son sein, la montée en puissance de la prime d’activité, les sorties de tunnels d’exonérations, l’égalité professionnelle y figureront. Nous restons toutefois attachés au modèle français de détermination des salaires, celui
 
 <!-- p. 191 -->
-<!-- entete-page: — 191 — -->
 
 # d’une indexation du Smic arrêtée par la loi, suivie d’une négociation de branche pour déterminer le niveau des rémunérations.
 
@@ -4400,7 +4212,6 @@ Troisièmement, M. Dharréville s’est interrogé sur la question de la reprise
 Enfin, M. Dharréville m’a posé une question importante sur l’une de mes déclarations au Sénat, où j’ai indiqué que lorsque nous aurons atteint le plein emploi, il faudra nous interroger sur le fait que des hommes et des femmes restent durablement dans des dispositifs tels que le RSA, ainsi que sur la nature de l’activité. Mon propos était de dire que nous savons que, parmi les presque 2 millions d’allocataires du RSA, des hommes et des femmes sont extrêmement profondément et violemment abîmés par la vie. Certains d’entre eux sont également confrontés à des problématiques de santé mentale, souvent mal prises en compte. Lorsque nous aurons accompagné toutes les personnes qu’il est possible de soutenir, nous devrons nous demander s’il existe une difficulté trop importante pour être surmontée. N’est-il pas hypocrite de maintenir ces personnes sur des revenus de solidarité, qui renvoient à une activité et à une insertion professionnelle ? N’y a-t-il pas d’autres dispositifs plus adaptés, ou à créer, pour tenir compte de la réalité de leur situation ? Ce débat viendra après, mais il viendra nécessairement : ne soyons pas hypocrites et assumons le fait que, parmi les allocataires du RSA, certains ont malheureusement été trop exposés par la vie pour pouvoir remonter la pente au même rythme, ou même à l’échelle d’une vie.
 
 <!-- p. 192 -->
-<!-- entete-page: — 192 — -->
 
 # Mme la présidente Charlotte Parmentier-Lecocq. Nous en venons aux questions des autres députés.
 
@@ -4413,7 +4224,6 @@ Le deuxième point concerne la coordination des nouvelles instances créées par
 Le troisième axe d’amélioration concerne, à l’article 10, les mesures pour les familles. Si l’on ne peut que soutenir votre volonté de renforcer les solutions d’accueil des enfants, je m’interroge sur la pertinence des paramètres retenus, ainsi que sur les compensations financières qui devront être garanties par l’État. Pourquoi retenir trois ans, et non pas six ans ou dix ans ? À ces âges, beaucoup de parents ont encore besoin de solutions de garde, notamment avant ou après le début de la classe, ou pendant les vacances scolaires. Qui laissera un enfant âgé de 4 ans seul ? Par ailleurs, vous envisagez de définir des zones caractérisées par un niveau d’offre d’accueil du jeune enfant particulièrement élevé, afin d’y limiter les projets. Une telle disposition ne risque-t-elle pas de s’avérer injuste ? Un tel niveau n’est bien souvent pas le fruit du hasard, mais s’obtient dans certains territoires vertueux, par l’engagement fort des familles et des collectivités territoriales : attention à ne pas les pénaliser en manquant votre cible.
 
 <!-- p. 193 -->
-<!-- entete-page: — 193 — -->
 
 M. Didier Le Gac (RE). Comme beaucoup d’entre vous j’ai mené, ces dernières semaines, des consultations pour préparer la discussion du projet de loi. J’ai rencontré des élus de la mission locale, de Pôle emploi, des associations intermédiaires de mon département : il existe une quasi-unanimité pour une meilleure coordination des différents acteurs, pour rendre plus efficaces les politiques d’insertion et de retour à l’emploi, notamment envers ceux qui sont le plus éloignés du marché du travail. Il n’est pas acceptable de laisser passer parfois plusieurs mois, entre le moment où un allocataire s’inscrit au RSA et son premier entretien, lors duquel il pourra enfin évoquer sa situation.
 
@@ -4424,7 +4234,6 @@ M. Stéphane Viry (LR). Ce projet de loi est attendu. La France a effectivement 
 Je pense également à l’emploi des seniors : il eût été opportun de marquer une volonté politique et des dispositions très concrètes sur ce sujet, qui nous préoccupe. Je l’ai dit lors de différentes auditions la semaine dernière : je m’étonne de l’absence des mots « insertion », « inclusion » ou « insertion professionnelle » dans un projet de loi qui porte sur le plein emploi. En effet, même si le marché du travail est optimisé et organisé dans le but de plus d’efficacité, le public concerné
 
 <!-- p. 194 -->
-<!-- entete-page: — 194 — -->
 
 # ne pourra pas s’en sortir s’il n’y a pas de parcours : le plein emploi ne sera pas atteint.
 
@@ -4439,7 +4248,6 @@ M. Joël Aviragnet (SOC). Nous reprenons nos travaux parlementaires par l’exam
 Ce texte vise à transformer le RSA en un salaire inférieur au Smic : cela est dangereux. En effet, imposer une activité minimum de 15 à 20 heures par semaine, sans réel accompagnement, ce n’est pas redonner de la dignité aux bénéficiaires du RSA, ni leur permettre de retrouver un travail digne ; c’est créer des travailleurs rémunérés en dessous du Smic, sans l’assumer ouvertement. Vous allez faire exploser le nombre de personnes en grande précarité. Vous l’avez déjà largement augmenté avec vos différentes réformes, comme en témoigne l’afflux massif de nouveaux bénéficiaires des Restos du cœur, en métropole comme en outre-mer. Cela peut sembler bizarre, mais ce sont des constats que vous ne faites jamais. Punir les pauvres d’être pauvres est une aberration, aussi bien éthique qu’économique. Le prix Nobel Esther Duflo l’a démontré à travers l’exemple britannique : ne suivons pas le même chemin funeste.
 
 <!-- p. 195 -->
-<!-- entete-page: — 195 — -->
 
 Il est vraisemblable que l’austérité budgétaire nous attend, aussi ma question simple : à hauteur de quelle somme le Gouvernement compte-t-il financer le fait de conditionner le RSA, en embauchant massivement des conseillers à Pôle emploi et en finançant des formations et des stages pour les allocataires ?
 
@@ -4450,7 +4258,6 @@ M. Emmanuel Fernandes (LFI - NUPES). En novembre dernier, dans une question au G
 Oui, une part importante du pays est contrainte de se serrer la ceinture. Parallèlement la fortune cumulée des cinq cents personnes les plus riches équivaut à 45 % du PIB, soit presque la moitié de la richesse produite annuellement. Cette fortune cumulée a plus que doublé depuis l’accession à la présidence de la République d’Emmanuel Macron. Le Gouvernement pourrait envisager de régler ce grave problème de répartition des richesses, considérant qu’on ne peut pas accepter qu’un tiers du pays se serre la ceinture, et que les cinq cents plus riches se gavent. Nous sommes ici, en commission des affaires sociales, et nous pourrions y travailler, mais non : vous choisissez de vous attaquer une nouvelle fois aux plus précaires, aux plus vulnérables, à celles et à ceux – surtout celles – qui ont le moins. Vous stigmatisez, vous humiliez, vous entretenez l’idée crasse que celles et ceux qui bénéficient des minima sociaux sont des fainéants qui profitent du système, alors qu’elles et ils sont en mode survie.
 
 <!-- p. 196 -->
-<!-- entete-page: — 196 — -->
 
 Ma question est donc simple : n’avez-vous pas honte – singulièrement vous, monsieur le ministre, qui, en 2017, votiez contre les budgets d’Emmanuel Macron, pour, quelques jours plus tard, rejoindre le Gouvernement pour les mettre en œuvre ?
 
@@ -4465,7 +4272,6 @@ Mme Farida Amrani (LFI - NUPES). Le projet de loi qui nous est présenté aujour
 # Ma question porte sur la programmation budgétaire de ce projet de loi. Le rapport de concertation prévoit seulement la mobilisation de 2,3 à 2,7 milliards d’euros de financements cumulés sur la période 2024-2026. Pourtant, selon les
 
 <!-- p. 197 -->
-<!-- entete-page: — 197 — -->
 
 acteurs de l’insertion, il faudrait 4 milliards d’euros par an pour tenir les objectifs d’accompagnement. Quant aux expérimentations, elles ont été financées à hauteur de 22 millions d’euros, soit 550 euros par allocataire, alors que le rapport de France Travail projette un investissement de 10 000 euros par an et par allocataire. La réalité, monsieur le ministre, c’est qu’à ce jour nous n’avons absolument aucune garantie sur le budget qui sera réellement alloué à la formation et au recrutement des agents. Nous pouvons d’ores et déjà présager que les allocataires du RSA risquent de subir des contrôles bien plus renforcés et que les sanctions seront plus dures dans le service public de l’emploi, qui n’aura de public que son nom, avec des objectifs irréalistes et surtout démagogiques, sans répondre aux besoins réels des citoyennes et des citoyens de ce pays. Y a-t-il une programmation budgétaire sérieuse et viable pour accompagner ce projet de loi ?
 
@@ -4476,7 +4282,6 @@ Mme Rachel Keke (LFI - NUPES). « Projet de loi pour le plein emploi » : quel b
 M. Victor Catteau (RN). Voici un nouveau texte sur l’emploi, avec de nouvelles promesses, de nouveaux espoirs – de nouvelles désillusions. Il est vrai, monsieur le ministre, que nous commençons à avoir l’habitude de vos projets de loi incomplets, brouillons, déconnectés de la réalité des Français. Comment expliquerez-vous à ceux qui ont cotisé chaque mois pour l’assurance chômage que leurs droits dépendront désormais d’un contrat d’engagement de 15 heures d’activité hebdomadaire ? Comment expliquerez-vous aux mères qui élèvent seules leurs enfants, aux aidants qui s’occupent de leurs proches, qu’on pourra leur retirer leur seul revenu, le maigre soutien qui les maintient hors de la pauvreté, parce qu’ils n’auront pas le temps de satisfaire aux exigences du contrat ? Comment pouvez-vous infliger cette mesure à ceux que vous avez déjà floués avec votre réforme du système de retraite, à ceux qui subissent de plein fouet la constante diminution de leur pouvoir d’achat à cause de l’inflation, à ceux qui endurent en première ligne la montée de l’insécurité et l’ensauvagement de la société ? Comment défendrez-vous auprès des conseillers de Pôle emploi l’augmentation considérable de la charge de travail que représentera le suivi intensif de tous les demandeurs d’emploi ?
 
 <!-- p. 198 -->
-<!-- entete-page: — 198 — -->
 
 Pourquoi avez-vous choisi ce titre ? Certes, vous mentionnez, timidement, les travailleurs handicapés et les professionnels de la petite enfance, mais où sont passés les jeunes, les seniors ? Les avez-vous relégués aux oubliettes de la société ? Sont-ils à vos yeux des acteurs sans valeur sur le marché du travail ? Après la tempête que fut la réforme des retraites, on s’attendait à voir émerger des solutions pour permettre à ceux que vous poussez à travailler davantage d’y parvenir. Omettre de vous y employer relève soit de l’incompétence, soit d’une flagrante indifférence.
 
@@ -4489,7 +4294,6 @@ Attention toutefois, monsieur le ministre, de ne pas recentraliser tous les disp
 # Il faut également faire attention au coût de la réforme : supérieur à 3 milliards d’euros, il sera en partie financé au moyen des cotisations des travailleurs et des entreprises, c’est-à-dire en faisant les poches de l’Unedic. Conserver le nom « Pôle emploi », qui est bien identifié, permettrait d’économiser 500 millions d’euros.
 
 <!-- p. 199 -->
-<!-- entete-page: — 199 — -->
 
 # Vous l’avez compris, le groupe Les Républicains reste à l’écoute. Nous avons deux lignes rouges : le maintien des 15 heures d’activité et l’absence de recentralisation.
 
@@ -4506,7 +4310,6 @@ Cette réforme doit constituer une véritable chance pour ceux qui sont très é
 M. Yannick Monnet (GDR - NUPES). Nous contestons votre conception de la valeur du travail ; d’ailleurs vous parlez d’« emploi », nous parlons de « travail ». Pour vous, le travail n’est plus une source d’épanouissement et un facteur d’émancipation, mais un besoin économique à satisfaire. Jamais vous ne vous interrogez sur la nature des emplois. Vous avez expliqué que l’augmentation du nombre de CDI montrait que la situation s’était améliorée en matière d’emploi. Dois-je vous rappeler qu’il existe des CDI à temps partiel contraint ?
 
 <!-- p. 200 -->
-<!-- entete-page: — 200 — -->
 
 Une étude vient de révéler que 44 % des salariés sont en état de détresse psychologique. Pourtant, selon vous, les privés d’emploi sont des fainéants qu’il faudrait contraindre à exercer une activité – dans le texte, la contrainte s’exerce sous la forme d’une sanction. Avez-vous déjà accompagné des gens privés d’emploi ? L’accompagnement ne peut passer par la coercition. Je regrette que l’expérimentation des 15 heures d’activité dans les départements n’ait fait l’objet d’aucune évaluation. Vous définissez des objectifs en matière de chiffres, pas d’accompagnement. Vous ignorez d’ailleurs les aspirations apparues depuis le covid, notamment celles des jeunes, qui ont une autre conception du travail.
 
@@ -4521,7 +4324,6 @@ Le salaire minimum est de 11,52 euros par heure ; la durée minimale du travail 
 M. le ministre. Monsieur Bazin, monsieur Neuder, vous avez évoqué le retour à l’emploi ; je partage pleinement l’importance de le valoriser. Il ne l’est pas toujours suffisamment parce que le versement des aides aux salariés modestes intervient moins vite que la perte des minima sociaux. Pour travailler sur cette
 
 <!-- p. 201 -->
-<!-- entete-page: — 201 — -->
 
 # transition, nous disposons du logiciel Estime. Il montre que la reprise d’activité est de type gagnant-gagnant, mais parfois après un délai : nous devons compenser ce décalage.
 
@@ -4540,7 +4342,6 @@ Madame Vidal, vous m’avez interrogé sur le baluchonnage. L’examen de la pro
 # MM. Aviragnet, Boyard, Fernandes et Clouet m’ont interrogé sur la philosophie du dispositif. Le RMI a été créé en 1988. Il comportait un contrat d’engagement réciproque et une possibilité de sanction. Il s’agissait d’assurer un
 
 <!-- p. 202 -->
-<!-- entete-page: — 202 — -->
 
 minimum de subsistance, selon le terme retenu, mais aussi de prévoir la sortie du dispositif. La loi prescrivait de consacrer à l’insertion 20 % des crédits affectés au RMI. En 1999, le gouvernement de Lionel Jospin a ramené cette part à 17 %. Lorsque la gestion du RSA a été décentralisée et confiée aux départements, les objectifs chiffrés ont disparu. Aujourd’hui, seuls 8 à 9 % des crédits sont consacrés à l’insertion. Nous voulons investir pour offrir aux allocataires un accompagnement à même de leur faire retrouver une activité : nous consacrerons l’an prochain 170 millions d’euros à la contractualisation et renforcerons de 300 millions les crédits de Pôle emploi.
 
@@ -4555,7 +4356,6 @@ Je dois rencontrer cette semaine François Bonneau, afin d’étudier la traject
 # Madame Rist, Pôle emploi a déployé une offre de formations qualifiantes entièrement dispensées à distance, à l’intention de demandeurs d’emploi qui connaissent d’importants problèmes de mobilité. Cela relève plutôt de la
 
 <!-- p. 203 -->
-<!-- entete-page: — 203 — -->
 
 compétence des régions, mais très peu le font. Deux dispositions du texte du Gouvernement tendaient à sécuriser la possibilité pour Pôle emploi d’appliquer ce programme de formation ouverte à distance. Le Sénat les a supprimées ; je vous proposerai de les rétablir, dans le cadre d’une convention de réciprocité permettant aux régions qui souhaitent mener de telles actions de le faire, en complément de Pôle emploi. En effet, les modules proposés sont efficaces ; ils offrent une solution à des demandeurs d’emploi qui sont parents isolés ou qui connaissent des problèmes de mobilité.
 
@@ -4572,7 +4372,6 @@ Vous avez raison, madame Autain, le RSA alloué à une personne seule s’élèv
 # * * *
 
 <!-- p. 204 -->
-<!-- entete-page: — 204 — -->
 
 ## II. EXAMEN DES ARTICLES
 
@@ -4593,7 +4392,6 @@ M. Arthur Delaporte (SOC). Le texte est relatif au plein emploi : nous nous éto
 #### (1) https://videos.assemblee-nationale.fr/video.13840769_650856d4301db.commission-des-affaires-sociales-- m-olivier-dussopt-ministre-du-travail-sur-le-projet-de-loi-pou-18-septembre-2023
 
 <!-- p. 205 -->
-<!-- entete-page: — 205 — -->
 
 # sur le plein emploi. J’espère que vous nous apporterez un éclairage plus circonstancié sur ces irrecevabilités.
 
@@ -4618,7 +4416,6 @@ M. Paul Christophe, rapporteur. Le contrat ne peut être que librement consenti 
 # La commission adopte l’amendement.
 
 <!-- p. 206 -->
-<!-- entete-page: — 206 — -->
 
 # Article 1er A (nouveau) : Réaffirmer les principes fondamentaux du service public de l’emploi et le droit à l’information des demandeurs d’emploi
 
@@ -4637,7 +4434,6 @@ M. le rapporteur. Votre amendement, madame Simonnet, vise à préciser que toute
 Vous soutenez, monsieur Clouet, que votre amendement s’inscrit dans une logique rigoureusement opposée à celle qui sous-tend le texte. Ma lecture diffère : son dispositif est en parfaite adéquation avec l’article 1er, qui prévoit que les demandeurs d’emploi, inscrits sur une liste unique, pourront bénéficier des services généraux de France Travail et des services plus spécifiques des missions locales ou
 
 <!-- p. 207 -->
-<!-- entete-page: — 207 — -->
 
 # de Cap emploi, selon leur situation. Il est donc superflu d’affirmer l’existence d’un droit opposable, dans un article sans réelle portée normative.
 
@@ -4664,7 +4460,6 @@ M. Pierre Dharréville (GDR - NUPES). Je soutiens la création d’un droit oppo
 M. Hadrien Clouet (LFI - NUPES). Cet amendement vise à faciliter la vie administrative des personnes en imposant au service public de l’emploi de notifier ses décisions en temps et en heure, ce qui est en général le cas, et surtout de les motiver par écrit, afin qu’elles soient claires. Les personnes concernées doivent
 
 <!-- p. 208 -->
-<!-- entete-page: — 208 — -->
 
 # savoir sur quelle base juridique sont prises les décisions, et à qui s’adresser pour exercer un éventuel recours.
 
@@ -4691,7 +4486,6 @@ M. Philippe Juvin (LR). Les personnes sont parfois perdues dans le dédale des d
 # La commission adopte l’amendement.
 
 <!-- p. 209 -->
-<!-- entete-page: — 209 — -->
 
 # Avant l’article 1er
 
@@ -4716,7 +4510,6 @@ M. Hadrien Clouet (LFI - NUPES). Dans la quasi-totalité des cas, lorsqu’un pr
 L’amendement précise en outre un montant forfaitaire, assez faible, mais qui garantit qu’il y a une règle pour tout le monde. Il faut éviter que le rapport annuel du médiateur de Pôle emploi ou des médiations de la CAF ne nous disent qu’il y a autant de situations différentes qu’il y a d’accidents administratifs.
 
 <!-- p. 210 -->
-<!-- entete-page: — 210 — -->
 
 # M. Philippe Juvin (LR). Nous ne soutiendrons pas cet amendement. Le juge, administratif ou judiciaire, est souverain pour fixer le montant de la réparation d’un préjudice ; l’idée d’un montant forfaitaire nous paraît incongrue.
 
@@ -4743,7 +4536,6 @@ M. Nicolas Turquois (Dem). De prime abord, cet amendement m’a semblé de bon a
 # La commission rejette l’amendement.
 
 <!-- p. 211 -->
-<!-- entete-page: — 211 — -->
 
 # Article 1er : Mieux orienter et accompagner les demandeurs d’emploi
 
@@ -4768,7 +4560,6 @@ M. Jean-Hugues Ratenon (LFI - NUPES). Cet article contrevient aux principes fond
 # Au contraire, le statut de demandeur d’emploi suppose une démarche volontaire, des conditions précises de disponibilité, et la capacité à occuper un emploi. Avec cet article, le Gouvernement réduit l’insertion au seul enjeu du placement dans l’emploi. Nous rappelons que le bloc de constitutionnalité consacre l’emploi comme un droit et non un devoir.
 
 <!-- p. 212 -->
-<!-- entete-page: — 212 — -->
 
 # Les moyens actuels et missions du service public de l’emploi ont tellement été dégradés qu’ils ne permettront pas une gestion efficace de l’afflux de 2 millions d’allocataires du RSA et de leurs conjoints.
 
@@ -4787,7 +4578,6 @@ Il n’est pas non plus nécessaire d’inscrire d’office, de cette façon, le
 M. Benjamin Saint-Huile (LIOT). Pourquoi rendre automatique l’inscription sur la liste des demandeurs d’emploi ? Si nous pouvions obtenir des réponses simples à nos questions simples, ce serait bien. S’agit-il de traiter la question du non-recours ? Ce n’est pas le bon outil. S’agit-il de faire croire aux gens qu’ils seront accompagnés un jour ? On sait bien que ce n’est pas la réalité.
 
 <!-- p. 213 -->
-<!-- entete-page: — 213 — -->
 
 # Nous nous retrouverons, je crois, sur la question des jeunes qui poussent la porte d’une mission locale, où ils viennent chercher un suivi global mais qui ne cherchent pas d’emploi.
 
@@ -4810,7 +4600,6 @@ Cela ne signifie pas que ceux qui seront inscrits auront pour seul choix de trav
 # Cette liste donnera une meilleure visibilité aux acteurs du service public de l’emploi et permettra une prise en charge plus exhaustive qu’aujourd’hui.
 
 <!-- p. 214 -->
-<!-- entete-page: — 214 — -->
 
 # S’agissant des jeunes suivis par les missions locales, un amendement viendra restreindre l’inscription obligatoire aux jeunes en recherche d’emploi qui auront signé un contrat avec les missions locales.
 
@@ -4831,7 +4620,6 @@ Il faut faire confiance à Pôle emploi pour intervenir. Il ne s’agit pas de p
 M. Pierre Dharréville (GDR - NUPES). Tous les bénéficiaires du RSA ne sont pas accompagnés comme ils en auraient le droit. C’est une réalité à laquelle il faut s’attaquer. C’est le métier des travailleurs sociaux ; et ce n’est pas un fichier qui leur serait utile, car ils connaissent ces femmes et ces hommes, ils frappent à leur porte. Les départements disposent d’un fichier des allocataires du RSA, évidemment. Ici, il s’agit d’un fichier de demandeurs d’emploi. Ce n’est pas la même chose et rien ne nous garantit qu’il y aura un accompagnement. Ce que disait Mme Taillé-Polian doit nous faire réfléchir.
 
 <!-- p. 215 -->
-<!-- entete-page: — 215 — -->
 
 # Monsieur le rapporteur, merci de nous parler de l’expérimentation : nous n’en savons rien d’autre que ce que vous venez de dire.
 
@@ -4854,7 +4642,6 @@ Mme Sophie Taillé-Polian (Ecolo - NUPES). L’article 1er a un côté un peu ab
 J’entends dire que l’inscription automatique dans un fichier garantira un suivi. C’est un leurre. Ce qui garantit l’accompagnement, c’est la présence de travailleurs sociaux ou de conseillers à l’emploi : ainsi, toutes les personnes figurant dans les fichiers des missions locales sont accompagnées. L’inscription dans ces fichiers de personnes qui ne s’y trouvent pas encore ne leur garantira pas un meilleur accompagnement si les moyens ne suivent pas. Dès lors, pourquoi introduire dans une seule base de données – celle de France Travail – un si grand nombre d’informations ? Cette question, qui intéresse beaucoup nos concitoyens, reste à ce jour sans réponse.
 
 <!-- p. 216 -->
-<!-- entete-page: — 216 — -->
 
 M. Nicolas Turquois (Dem). Selon M. Saint-Huile, la logique de Pôle emploi serait d’accompagner les individus poursuivant une démarche volontaire de recherche de l’emploi. Or on ne peut pas dire que les allocataires du RSA suivent une démarche volontaire de non-recherche de l’emploi ; on constate plutôt un non-accompagnement caractérisé ! Quelque 40 % des allocataires du RSA ne bénéficient pas ou très peu d’un suivi. Il faut donc les accompagner plutôt que de qualifier de volontaire ou d’involontaire leur démarche en matière de recherche d’emploi.
 
@@ -4867,7 +4654,6 @@ Monsieur le rapporteur, vous avez dit que l’inscription d’une personne sur l
 Monsieur Viry, vous avez évoqué l’objectif de 100 % d’accompagnement à travers le contrat d’engagement. Nous en serons malheureusement très loin puisque plus de la moitié des bénéficiaires actuels du RSA n’ont pas conclu de contrat. Nous pourrons demander au ministre quel objectif il s’est fixé – M. le rapporteur nous
 
 <!-- p. 217 -->
-<!-- entete-page: — 217 — -->
 
 # dira sans doute qu’il est de 50 % des allocataires. Ne perdons pas de vue le fait que figurer sur cette liste n’apportera aucune garantie aux allocataires du RSA ni aux demandeurs d’emploi au sens où vous l’entendez.
 
@@ -4886,7 +4672,6 @@ Il y a quelques années, dans le cadre d’un rapport d’information sur Pôle 
 # M. Philippe Juvin (LR). Je veux poser une question de fond, philosophique. Lors de la création du RSA, Martin Hirsch avait expliqué que l’expérience d’Emmaüs – la sienne – montrait que même des personnes au parcours
 
 <!-- p. 218 -->
-<!-- entete-page: — 218 — -->
 
 social très chaotique pouvaient s’en sortir par le travail à condition que l’environnement s’y prête. Le principe d’Emmaüs était précisément d’accorder une aide en contrepartie d’un travail, qu’il soit petit, moyen ou grand. Pour notre part, nous considérons le travail comme un socle de revenus, une perspective de réinsertion et le fondement philosophique de l’organisation de notre société.
 
@@ -4905,7 +4690,6 @@ M. le rapporteur. L’idée est bien d’orienter les demandeurs d’emploi et d
 # On a parfois l’impression que le RSA s’adresse aux personnes réfractaires à l’emploi. Je m’inscris en faux contre cette idée : une grande partie des allocataires du RSA souhaitent accéder à l’emploi et demandent donc des moyens supplémentaires. C’est bien ce que nous voulons faire avec ce texte – M. le ministre a détaillé tout à l’heure les moyens qui y seront consacrés.
 
 <!-- p. 219 -->
-<!-- entete-page: — 219 — -->
 
 Pierre Dharréville m’a demandé tout à l’heure quelles actions pourraient être mises en œuvre avec des moyens supplémentaires. J’ai déjà évoqué une expérimentation en cours à Tourcoing, où l’on trouve sur le même plateau un travailleur social, un coach pour l’emploi, un conseiller Pôle emploi, des partenaires de l’accompagnement, une psychologue, une assistante maternelle du service petite enfance de la ville, une puéricultrice, un chargé de relations avec les entreprises et des partenaires économiques venus aider les allocataires du RSA à rédiger un CV, les entraîner à passer des entretiens et parfois même leur proposer des offres en direct.
 
@@ -4924,7 +4708,6 @@ M. Yannick Monnet (GDR - NUPES). Monsieur le rapporteur, cela fait deux fois que
 # Par ailleurs, j’ai été un peu chagriné d’entendre des élus reprocher aux départements de mal accompagner les bénéficiaires du RSA. Dois-je vous rappeler comment les conseils départementaux voient leurs budgets malmenés et quels moyens leur sont accordés ? (Protestations.) Pour les départements de droite comme de gauche, c’est très compliqué – mais puisque vous n’en gérez pas, vous ne comprenez pas !
 
 <!-- p. 220 -->
-<!-- entete-page: — 220 — -->
 
 Nos amendements visant à supprimer cette liste ne traduisent pas une position dogmatique. Quand on accompagne des personnes en difficulté, on doit suivre deux règles : pour bien accompagner, il faut bien identifier ; le meilleur accompagnement est celui qui est consenti. En inscrivant tout le monde sur une seule et même liste, quelle que soit la situation des personnes, vous allez complexifier leur identification. Si votre projet est d’instaurer un guichet unique, géré par France Travail, dites-le clairement et donnez-lui les moyens nécessaires ! Vous pourrez alors décharger un certain nombre d’organismes de leur tâche de recensement des personnes privées d’emploi. Ne vous y trompez pas : ces personnes sont connues. Elles ne demandent pas une liste unique, mais des moyens.
 
@@ -4941,7 +4724,6 @@ Mme Clémentine Autain (LFI - NUPES). Pourquoi ne pas avoir présenté un projet
 S’agissant des départements, je suis complètement ahurie. Élue de Seine-Saint-Denis, je porte peut-être un regard un peu particulier sur cette question, mais j’ai vu les conseils départementaux subir l’explosion des dépenses liées au RSA alors que l’État n’a pas tenu sa promesse de compenser le transfert de compétence en tenant compte de cette montée en puissance au lieu de le faire en fonction des dépenses constatées précédemment. La parole de l’État a été complètement malmenée. C’est un scandale dont vous êtes en partie responsables.
 
 <!-- p. 221 -->
-<!-- entete-page: — 221 — -->
 
 # J’entends ce que vous dites à propos des expérimentations, mais les départements ont un savoir-faire dans ce domaine. Ils connaissent les problèmes. Il aurait fallu s’appuyer sur eux pour imaginer un nouveau dispositif.
 
@@ -4956,7 +4738,6 @@ Concrètement, monsieur le rapporteur, quelle sera la portée des décisions ann
 M. Erwan Balanant (Dem). Pendant dix ans, j’ai présidé une association d’insertion. Avec les bénévoles et les travailleurs sociaux, nous avons accompagné un certain nombre de personnes vers le retour à l’emploi. Nous avons connu des échecs et des succès, mais une chose est sûre : jamais les personnes très éloignées de l’emploi ne retrouvent un travail sans accompagnement. Cela rejoint la philosophie d’Emmaüs, qu’a évoquée M. Juvin, et de l’abbé Pierre : « tu participes, on va t’aider ». Certes, tout le monde n’est pas capable de travailler tout de suite. Je connais même des personnes incapables d’aller voir une assistante sociale qui les aiderait à trouver un logement. Il faut donc aller chercher ces personnes très éloignées du système et les accompagner. Leur inscription automatique sur la liste des demandeurs d’emploi faciliterait les choses. Je ne comprends pas que votre philosophie humaniste de gauche ne vous incite pas à aller chercher tout le monde. Telle est pourtant notre volonté.
 
 <!-- p. 222 -->
-<!-- entete-page: — 222 — -->
 
 Vous avez dit au rapporteur que vous aimeriez voir le résultat des expérimentations menées. Au-delà des expérimentations récentes conduites avec les départements, je salue les associations, les membres du réseau Coorace et toutes les structures qui, depuis des années, font de l’accompagnement. Nous savons que cela fonctionne.
 
@@ -4971,7 +4752,6 @@ M. Yannick Monnet (GDR - NUPES). Apparemment, pour se faire entendre, il faut ut
 Ce que demandent les salariés de Pôle emploi que nous recevons dans nos permanences et que nous accompagnons parfois, ce sont des moyens supplémentaires. Combien de fois n’avez-vous pas écrit à Pôle emploi pour demander une meilleure prise en compte de la situation des demandeurs d’emploi ? Les moyens annoncés ne sont pas tout à fait à la hauteur. Un rapport de préfiguration a estimé les besoins entre 2,3 et 2,7 milliards d’euros pour la période 2024-2026. Le ministre n’a peut-être pas donné tous les chiffres mais, a priori, le compte n’y est pas !
 
 <!-- p. 223 -->
-<!-- entete-page: — 223 — -->
 
 Mme Christine Le Nabour (RE). Toutes les mesures contenues dans ce projet de loi visent à répondre à des attentes. Nous ne pouvons nous satisfaire d’une situation où les gens sont mal accompagnés ou ne le sont que huit mois après le versement de la première prestation – ils ont alors le temps d’être complètement désocialisés et de tomber dans l’oubli ! Plus ils attendent, plus ils auront du mal à retrouver le chemin de l’emploi. Je ne critique pas les agents chargés d’assurer cet accompagnement, je dresse simplement un constat sur lequel nous pouvons tous nous retrouver.
 
@@ -4986,7 +4766,6 @@ Vous présentez l’inscription automatique comme une baguette magique ou une in
 Pôle emploi n’est même pas en mesure d’accueillir le volume actuel de ses usagers. La Dares estime ainsi qu’entre 300 000 et 400 000 emplois sont aujourd’hui vacants ; or les demandeurs d’emploi sont bien plus nombreux. Lorsque j’ai visité une agence Pôle emploi, tous les salariés m’ont accueilli avec un petit pin’s et m’ont donné des chiffres censés prouver que tout allait bien ; ce n’est qu’en échangeant avec les syndicats que nous avons appris que chaque conseiller gérait un portefeuille de 300, 700 ou 1 000 personnes. Il y a un décalage entre vous et
 
 <!-- p. 224 -->
-<!-- entete-page: — 224 — -->
 
 # nous : alors que nous avons parlé aux salariés, vous vous êtes contentés d’écouter la communication de Pôle emploi.
 
@@ -5003,7 +4782,6 @@ S’agissant enfin du budget, un rapport de préfiguration a effectivement éval
 # * * *
 
 <!-- p. 225 -->
-<!-- entete-page: — 225 — -->
 
 ## 2. Réunion du lundi 18 septembre 2023 à 21 heures (article 1er [suite])
 
@@ -5030,7 +4808,6 @@ M. Benjamin Saint-Huile (LIOT). Cet après-midi, on nous a expliqué que tout le
 #### (1) https://videos.assemblee-nationale.fr/video.13843010_65089beeda504.commission-des-affaires-sociales-- examen-du-projet-de-loi-pour-le-plein-emploi-suite-18-septembre-2023
 
 <!-- p. 226 -->
-<!-- entete-page: — 226 — -->
 
 # un emploi. On pourrait peut-être réserver la qualification de demandeur d’emploi à ces derniers.
 
@@ -5051,7 +4828,6 @@ Nous avons toutefois entendu les critiques de ceux qui craignent que le fait de 
 Ce changement de dénomination est un marqueur fort de la transformation attendue de l’opérateur, dans son offre d’accompagnement en direction des demandeurs d’emploi et des entreprises, et dans son positionnement au sein des acteurs de l’insertion et de l’emploi. Conformément aux préconisations du rapport Guilluy, il se verra confier de nouvelles missions, « pour le compte de tous et en lien avec tous », et en appui de la nouvelle gouvernance. Pour éviter toute confusion, il est proposé parallèlement que le réseau mis en place par le projet de loi soit le
 
 <!-- p. 227 -->
-<!-- entete-page: — 227 — -->
 
 # réseau des acteurs de l’insertion et de l’emploi, et les comités nationaux, régionaux, départementaux et locaux, les comités de l’insertion et de l’emploi.
 
@@ -5068,7 +4844,6 @@ Il n’est absolument pas nécessaire de changer le nom de Pôle emploi pour y f
 # M. Hadrien Clouet (LFI - NUPES). Je confirme que donner le même nom au tout et à la partie, à l’opérateur et au réseau, ne peut que créer des confusions. Les gens vont recevoir des courriers émanant de France Travail : comment sauront-
 
 <!-- p. 228 -->
-<!-- entete-page: — 228 — -->
 
 ils qui les leur adresse ? J’imagine aussi les réunions qui auront lieu entre différents acteurs de France Travail : dans les comptes rendus, on lira que France Travail a fait telle proposition, mais que France Travail a exprimé son désaccord... Tout cela n’a aucun sens !
 
@@ -5085,7 +4860,6 @@ Vous ne parlez que du nom, mais qu’en est-il de votre vision stratégique ? En
 M. Marc Ferracci (RE). Lorsque nous l’avons auditionné, le directeur général de Pôle emploi, M. Jean Bassères, nous a dit que ce changement de nom est attendu par le personnel. Il accompagnera des changements assez profonds, touchant par exemple à la gestion des processus internes ou à celle des ressources
 
 <!-- p. 229 -->
-<!-- entete-page: — 229 — -->
 
 # humaines. Celles et ceux qui ont eu à gérer des organisations savent qu’un changement de nom a de l’importance : il ne s’agit en aucun cas d’une opération de communication.
 
@@ -5100,7 +4874,6 @@ M. Philippe Juvin (LR). Que l’on choisisse un nouveau nom pour décrire ce que
 M. Nicolas Turquois (Dem). Je suis tout à fait favorable à ce que Pôle emploi devienne France Travail. En revanche, je ne comprends pas bien ce qui justifie que le réseau perde cette dénomination, qui lui aurait donné de la cohérence. Pour les travailleurs handicapés, par exemple, on aurait eu France Travail du handicap, une dénomination plus claire que l’actuel Cap emploi, que les personnes concernées – après une maladie, un accident, ou du fait de l’usure au travail – ne connaissent pas toujours. Parler du « réseau des acteurs de l’insertion et de l’emploi », c’est donner une description plus fine de la réalité, mais je trouve qu’on perd en cohérence.
 
 <!-- p. 230 -->
-<!-- entete-page: — 230 — -->
 
 M. François Gernigon (HOR). Être tous rassemblés sous le même toit n’est pas le souhait des acteurs de l’emploi. J’ai rencontré la direction de Pôle emploi dans ma circonscription, et les missions locales, et j’ai constaté que chacun a une mission spécifique et un degré de proximité différent avec les demandeurs d’emploi. Les missions locales sont beaucoup plus proches des personnes éloignées de l’emploi et beaucoup plus aptes que Pôle emploi à les ramener vers l’emploi, grâce à un suivi social. Il importe donc de bien distinguer ces acteurs, de conserver la spécificité de chacun et de ne pas tous les mettre sous le même toit.
 
@@ -5119,7 +4892,6 @@ Si encore vous nous disiez que vous allez créer des emplois et relancer l’act
 M. le rapporteur. Tel qu’il est rédigé, votre amendement exclut de la liste des demandeurs d’emploi les personnes en recherche d’emploi inscrites volontairement, les bénéficiaires du RSA et les personnes suivies par Cap emploi, pour ne garder que les jeunes en recherche d’emploi. Je crois que ce n’est pas
 
 <!-- p. 231 -->
-<!-- entete-page: — 231 — -->
 
 # exactement ce que vous souhaitez et je vous donne rendez-vous à l’alinéa 7, relatif aux jeunes suivis par les missions locales, où je pense que nous pourrons trouver un point de convergence.
 
@@ -5140,7 +4912,6 @@ Mme Marie-Charlotte Garin (Ecolo - NUPES). Nous demandons la suppression de l’
 Prenons garde à l’automatisation des décisions qu’implique l’utilisation d’algorithmes. Il faut garder de l’humain pour éviter les situations absurdes qui conduisent trop souvent à de la maltraitance institutionnelle. De nombreuses associations nous ont alertés sur ce point, notamment le Secours catholique. Le principe même de l’inscription automatique d’individus à un service public sans
 
 <!-- p. 232 -->
-<!-- entete-page: — 232 — -->
 
 # leur consentement préalable est problématique et remet à nouveau sur le tapis la question du choix et de la dignité. Nous craignons que France Travail ne devienne France Trafic et que l’État ne dirige des vies sans le feu vert des citoyens.
 
@@ -5157,7 +4928,6 @@ M. Pierre Dharréville (GDR - NUPES). Il importe d’améliorer l’accompagneme
 # La Défenseure des droits a noté que l’on peut s’interroger sur la pertinence d’une insertion contrainte, qui « risque d’être contreproductive et de constituer une ingérence non-adaptée au droit au respect de la vie privée des bénéficiaires du RSA et de leurs proches ».
 
 <!-- p. 233 -->
-<!-- entete-page: — 233 — -->
 
 M. Benjamin Saint-Huile (LIOT). J’entends la conjugalisation du RSA s’agissant des revenus, mais je ne comprends pas la nécessité de faire apparaître le conjoint en tant que demandeur d’emploi. Une enseignante qui vit avec un allocataire du RSA serait donc inscrite comme demandeuse d’emploi ? J’ai besoin de précisions.
 
@@ -5178,7 +4948,6 @@ Soyons cohérents, même si des personnes « se gavent » sans avoir d’activit
 # M. Arthur Delaporte (SOC). Il s’agit de respecter un droit constitutionnel que constitue le libre choix d’un parcours social. Lorsque l’on s’inscrit pour
 
 <!-- p. 234 -->
-<!-- entete-page: — 234 — -->
 
 bénéficier du RSA, on sait qu’il y aura un accompagnement, mais on ne cherche pas nécessairement à être inscrit à Pôle emploi. Nous souhaitons que la personne soit consentante et demande elle-même son inscription, en répondant à une question dans le formulaire d’inscription au RSA. On peut supposer que les personnes qui veulent retrouver un emploi cocheront la case.
 
@@ -5197,7 +4966,6 @@ M. Thibault Bazin (LR). D’un côté comme de l’autre, on tombe parfois dans 
 On touche là le cœur du problème, et je comprends que vous vous arc-boutiez sur ce principe, puisqu’il faut mettre tout le monde au travail. Or le ministre a dit tout à l’heure que celles et ceux qui bénéficieront d’un accompagnement, et d’une inscription automatique à France Travail, ne seront pas tous employables directement. Ils auront pourtant été inscrits directement. Il y a une incohérence fondamentale entre le discours ministériel reconnaissant – et vous-même l’avez dit – les freins périphériques qui empêchent le retour direct à l’emploi, auxquels il ne faut pas renoncer à remédier, et l’inscription automatique. Pourquoi ne pas demander leur consentement aux acteurs ? Je vois là le symbole de votre politique, qui engendre l’infantilisation et finalement le mépris des allocataires du RSA, auxquels vous niez la capacité de choisir de manière libre et éclairée leur parcours d’orientation.
 
 <!-- p. 235 -->
-<!-- entete-page: — 235 — -->
 
 M. Louis Boyard (LFI - NUPES). Monsieur Bazin, l’amendement de M. Clouet a bien révélé des caricatures : les vôtres. S’agissant des classes populaires – des personnes pauvres, disons-le –, il faut tout de suite parler d’autonomisation, d’émancipation ; il est insupportable que ces gens ne fassent rien. Par contre, pour les personnes riches, ne rien faire semble naturel, et pourquoi les contraindre à travailler ?
 
@@ -5216,7 +4984,6 @@ Mme Sandrine Rousseau (Ecolo - NUPES). Au travers de l’amendement AS531, j’a
 Mme Rachel Keke (LFI - NUPES). Votre projet de loi est un projet de contrainte à tous les niveaux. Ce n’est pas le plein emploi qui vous intéresse, c’est la pression, la punition. Vous voulez plus de pression sur les demandeurs d’emploi, les précaires et celles et ceux dans le besoin. Comme cela ne vous suffit pas, vous étendez cette logique à leur conjoint, leur concubin ou leur partenaire de pacs, en raison du lien familial. En quoi cette mesure est-elle nécessaire à la réinsertion d’une personne au RSA ? En rien ! Vous faites de l’ingérence dans la vie privée des bénéficiaires du RSA et de leurs proches : c’est une violence qui ne dit pas son nom. C’est pourquoi nous vous demandons par l’amendement AS536 de supprimer l’alinéa 6.
 
 <!-- p. 236 -->
-<!-- entete-page: — 236 — -->
 
 M. Jocelyn Dessigny (RN). La recherche d’emploi est individuelle. Elle ne concerne pas forcément le conjoint, et inscrire celui-ci comme demandeur d’emploi n’a aucun sens : c’est une ingérence dans la vie privée. On parle de personnes dont les revenus sont très modestes. Avec l’amendement AS719, je ne vois donc pas l’intérêt de cette inscription automatique, d’autant que ce conjoint ou concubin travaille peut-être déjà et qu’il n’a pas besoin d’être inscrit à Pôle emploi.
 
@@ -5231,7 +4998,6 @@ M. le rapporteur. Je ne pense pas. Vous semblez découvrir l’affaire du siècl
 # Vous ne voyez qu’une obstination à remettre à l’emploi, mais vous ne prenez pas en compte l’accompagnement social. Il permet de faire un diagnostic à 360 degrés et d’identifier une difficulté dans une famille, par exemple un conjoint sous contrainte, de façon à mieux accompagner, notamment en matière d’insertion sociale.
 
 <!-- p. 237 -->
-<!-- entete-page: — 237 — -->
 
 # Quant à la notion de risque qu’évoque la Défenseure des droits, elle n’est pas factuelle.
 
@@ -5248,7 +5014,6 @@ En outre, les conseillers et conseillères de Pôle emploi ne sont pas formés �
 M. Arthur Delaporte (SOC). La philosophie originelle de la loi, avez-vous dit, imposerait au bénéficiaire du RSA et à son conjoint les mêmes droits et devoirs. Or cela ne figure pas dans la loi avant 2009. L’article 3 de la loi de 1988 relative au revenu minimum d’insertion dispose bien que ce revenu varie « selon la composition du foyer », mais, selon l’article 11, c’est « l’intéressé [qui] doit souscrire l’engagement de participer aux activités ou actions d’insertion ». La philosophie initiale, chère à Michel Rocard, dissociait bien le revenu, qui bénéficie à un foyer, des devoirs, qui incombaient à la seule personne devant s’insérer. Cette philosophie a évolué en 2009, avec les réformes conduites par Nicolas Sarkozy. À l’époque, la gauche était déjà hostile à cette solidarisation des risques, mais aussi des obligations.
 
 <!-- p. 238 -->
-<!-- entete-page: — 238 — -->
 
 Vous pouvez considérer que, en parlant de risque, la Défenseure des droits n’évoque qu’une hypothèse, mais vous n’avez pas d’évaluation alternative à nous opposer. Sans base solide, sans aucune expérimentation ni étude, nous en sommes réduits à des conjectures et pouvons donc être légitimement inquiets. Et comme on légifère la main tremblante, on évite d’impliquer ces personnes.
 
@@ -5265,7 +5030,6 @@ Mme Anne Bergantz (Dem). Le montant du RSA est bien en lien avec la composition 
 M. le rapporteur. Nous n’avons pas réussi à vous convaincre en 2008, nous n’y parviendrons pas non plus aujourd’hui. Je rappelle avec force que ces dispositions existent déjà dans le code de l’action sociale, que le seuil des 500 euros s’apprécie déjà et qu’on ne l’introduit pas dans le texte, et que chacun signe son contrat d’engagement en lien avec le bénéfice de l’allocation sociale.
 
 <!-- p. 239 -->
-<!-- entete-page: — 239 — -->
 
 # J’entends la nécessité de répondre au risque. Mais il est pondéré par la qualité des travailleurs sociaux qui seront associés à France Travail, sans compter les moyens en progression et les formations prévues dans le dispositif.
 
@@ -5290,7 +5054,6 @@ On pourra aussi revenir sur cette forme d’expérimentation que vous avez propo
 Mme Marie-Charlotte Garin (Ecolo - NUPES). Nous voulons aussi supprimer l’inscription automatique à France Travail des jeunes sollicitant un accompagnement des missions locales. Il s’agit de réaffirmer non seulement que tous les jeunes accompagnés ne recherchent pas nécessairement un emploi, mais aussi la force et les missions spécifiques de ces structures, dont les méthodes ne
 
 <!-- p. 240 -->
-<!-- entete-page: — 240 — -->
 
 # reposent pas sur la coercition et ne souffrent pas d’un sentiment de défiance de la part de la jeunesse. L’accompagnement spécifique et pointu qu’elles proposent a fait ses preuves – bien sûr, elles pourraient avoir plus de moyens.
 
@@ -5311,7 +5074,6 @@ Toutefois, plutôt que supprimer complètement leur inscription sur la liste des
 # Je suggère le retrait des amendements au profit de l’amendement AS1470 et émets, à défaut, un avis défavorable.
 
 <!-- p. 241 -->
-<!-- entete-page: — 241 — -->
 
 M. François Ruffin (LFI - NUPES). Lors de la précédente législature, on constatait déjà, notamment après la crise du covid qui a particulièrement frappé la jeunesse, que le taux de pauvreté de celle-ci est largement supérieur au taux de pauvreté du reste de la population française. La majorité politique est à 18 ans – on peut voter. La majorité pénale est à 18 ans – on peut aller en prison. Pourquoi la majorité sociale n’est-elle pas à 18 ans ? Pourquoi ne peut-on percevoir le RSA à partir de cet âge ?
 
@@ -5332,7 +5094,6 @@ Il faut élargir l’approche de la solidarité. Il faut passer d’une approche
 # Premièrement, j’aimerais rappeler l’intérêt de l’approche des missions locales, qui abordent le jeune en difficulté dans toutes les composantes de sa vie, sous l’angle certes du travail, mais aussi de la formation, du logement, de la parentalité parfois, et du transport. Cette approche doit être généralisée à toutes les personnes éloignées de l’emploi.
 
 <!-- p. 242 -->
-<!-- entete-page: — 242 — -->
 
 Deuxièmement, quiconque a été élu local ou s’est investi dans une association sait que les personnes fragiles le sont durablement. Renouer avec l’emploi ne fait pas subitement disparaître les fragilités. Un accompagnement s’impose donc.
 
@@ -5351,7 +5112,6 @@ M. Arthur Delaporte (SOC). Puisque ce débat offre l’occasion d’évoquer le 
 L’Igas lance plusieurs alertes, notamment sur les mécanismes de sanction, qui semblent inadaptés et inefficaces, sur la croissance insuffisante du nombre de solutions accompagnant le déploiement du CEJ et sur l’évaluation précise du taux de retour à l’emploi, notamment à un emploi stable, qu’a évoqué le ministre du travail, du plein emploi et de l’insertion lors de son audition cet après-midi. Ainsi, on lit à la page 31 : « Il est quasiment impossible de tirer des conclusions robustes d’un tableau dont 50 % des effectifs sont dans la catégorie "autres" ».
 
 <!-- p. 243 -->
-<!-- entete-page: — 243 — -->
 
 Vous pouvez vous satisfaire du CEJ, qui comporte certes des mesures positives et bénéficie de bons retours d’expérience, il n’en reste pas moins que ceux de la garantie jeunes, qui ne prévoyait aucun mécanisme de sanction, étaient bons aussi, voire meilleurs d’après l’Igas.
 
@@ -5374,7 +5134,6 @@ Mme Sandrine Rousseau (Ecolo - NUPES). Les missions locales dispensent aux jeune
 # Par l’amendement AS1119, le groupe Ecologiste - NUPES propose que seuls les jeunes en recherche active d’emploi soient inscrits sur la liste nationale des demandeurs d’emploi, afin que les missions locales continuent d’accueillir tous les jeunes et les aident à accéder à l’autonomie et à l’émancipation. L’idée est de renforcer les missions locales et de ne pas transférer toutes leurs attributions à France Travail.
 
 <!-- p. 244 -->
-<!-- entete-page: — 244 — -->
 
 M. Stéphane Viry (LR). Ces amendements démontrent que l’examen en commission offre des marges de manœuvre pour faire évoluer utilement un texte par la discussion. J’espère que nous en trouverons d’autres d’ici à l’examen du texte en séance publique.
 
@@ -5391,7 +5150,6 @@ M. Arthur Delaporte (SOC). Je me réjouis qu’il y ait une forme d’unanimité
 Tous les bénéficiaires du RSA ne sont pas en recherche d’emploi ; le texte prévoit pourtant de les inscrire comme tels à France Travail. N’y voyez-vous pas, cher rapporteur, sous l’effet de votre conversion due notamment à l’insistance des missions locales, qui font un travail de plaidoyer de grande qualité en plus de leur travail d’accompagnement, une invitation à généraliser cette logique à l’ensemble du texte, comme nous vous y appelons depuis le début de son examen ?
 
 <!-- p. 245 -->
-<!-- entete-page: — 245 — -->
 
 Mme Clémentine Autain (LFI - NUPES). Je ne parviens pas à comprendre l’objectif visé par l’inscription sur la liste des demandeurs d’emploi. Pourquoi rendre impérative l’inscription de jeunes de 16, 17 ou 18 ans, suivis par les missions locales ? Pourquoi les ficher tous ? S’agit-il de constituer un grand dossier sur ces jeunes ?
 
@@ -5410,7 +5168,6 @@ Les inscrire à l’opérateur France Travail nous semble être le meilleur moye
 # Mme Farida Amrani (LFI - NUPES). Si j’ai bien compris – j’essaie de comprendre votre logique mais elle est un peu difficile à suivre –, vous voulez inscrire à France Travail les jeunes qui ne voient pas de conseiller et les gens inscrits
 
 <!-- p. 246 -->
-<!-- entete-page: — 246 — -->
 
 à Pôle emploi qui n’en ont pas encore vu, comme j’en ai rencontré dans ma circonscription. Vous dites qu’en les inscrivant à Pôle emploi, ou demain à France Travail, ils auront la garantie d’en voir un dans les plus brefs délais ? En combien de temps ? S’agira-t-il du même interlocuteur au fil du temps, condition pour faire un bon suivi ? Rien dans le texte ne le garantit. Dans les départements où cette expérimentation a été menée, combien d’inscrits à Pôle emploi ont rencontré un conseiller ?
 
@@ -5437,7 +5194,6 @@ M. Louis Boyard (LFI - NUPES). Nous avons du mal à comprendre pourquoi le raiso
 # Faute de réponse, nous commençons à douter. Nous nous demandons s’il ne s’agit pas de proposer aux bénéficiaires du RSA des rendez-vous qu’ils manqueront en raison des difficultés qu’ils vivent, pour constater qu’ils n’ont pas tenu leur contrat d’engagement et les radier. S’agit-il de procéder à une radiation de masse ? Faute de garanties, vos promesses ne tiennent pas !
 
 <!-- p. 247 -->
-<!-- entete-page: — 247 — -->
 
 M. le rapporteur. Je me demande pourquoi vous exagérez. Au « contrôle social », vous ne m’en voudrez pas d’opposer l’accompagnement social. Par ailleurs, vous m’accorderez que les jeunes ne sont pas allocataires du RSA, et ne peuvent donc être appréhendés à l’identique.
 
@@ -5456,7 +5212,6 @@ Il n’est écrit nulle part dans le projet de loi que les conseillers ne mettro
 # Il faut faire confiance aux travailleurs sociaux et aux conseillers en insertion des missions locale et de Pôle emploi, dont la tâche est de bien diagnostiquer les situations, de bien orienter les personnes et de bien identifier les freins.
 
 <!-- p. 248 -->
-<!-- entete-page: — 248 — -->
 
 M. François Gernigon (HOR). Il ne faut pas confondre les jeunes pris en charge dans leur entièreté par les missions locales, qui ne seront pas inscrits à Pôle emploi, et les personnes inscrites à Pôle emploi ayant signé un contrat d’engagement, dans le cadre duquel on tient compte des problèmes qu’elles rencontrent en chemin vers l’emploi, et pour lesquels elles ne seront pas sanctionnées. Il ne faut pas faire un amalgame entre les deux publics.
 
@@ -5473,7 +5228,6 @@ Si vous voulez sanctionner les allocataires du RSA, ils n’auront plus rien du 
 J’en viens à la question plus large des radiations – même si ce n’est pas exactement l’objet de l’amendement. Dans son rapport de 2022, le médiateur national de Pôle emploi s’inquiète du fait que certaines radiations abusives ont eu lieu parce que les problèmes liés à l’illettrisme numérique n’ont pas été suffisamment pris en compte par les conseillers. Il ne s’agit pas de leur part d’une volonté de punir, mais on ne peut pas apprécier les situations de manière individualisée lorsque l’on doit accompagner jusqu’à 1 000 personnes. Cette extrémité a été constatée dans un rapport de notre collègue Stéphane Viry, même s’il est vrai qu’en moyenne chaque conseiller s’occupe plutôt de 300 à 400 personnes. Seulement 20 % des inscrits à Pôle emploi bénéficient d’un contrat d’engagement. Cela entraîne des problèmes d’accompagnement, qui peuvent conduire à des radiations.
 
 <!-- p. 249 -->
-<!-- entete-page: — 249 — -->
 
 # Mme Marie-Charlotte Garin (Ecolo - NUPES). Je suis également très choquée : quand on souffre d’une addiction on n’a pas besoin de sanctions, mais au contraire de soins et d’un accompagnement renforcé de la part des services publics.
 
@@ -5502,7 +5256,6 @@ M. Arthur Delaporte (SOC). Le texte prévoit que lorsque des personnes en situat
 # Mme Clémentine Autain (LFI - NUPES). J’avais souhaité intervenir sur l’amendement précédent, auquel le rapporteur n’a pas répondu.
 
 <!-- p. 250 -->
-<!-- entete-page: — 250 — -->
 
 Mme Sandrine Rousseau (Ecolo - NUPES). Il n’est pas neutre de dire « personnes handicapées » ou « personnes en situation de handicap ». Cette dernière formulation correspond à une demande récurrente des associations, car les personnes en situation de handicap estiment que ce n’est pas leur corps qui est handicapé mais bien la société qui ne s’adapte pas.
 
@@ -5527,7 +5280,6 @@ M. Arthur Delaporte (SOC). Je propose au rapporteur de retirer son amendement et
 M. le rapporteur. Je répète que cet amendement n’avait pas de portée politique et ceux qui me connaissent savent que je soutiens la notion de situation de handicap. Mais il me revenait de procéder à une correction rédactionnelle pour garantir la cohérence de l’alinéa dont nous discutons avec l’article auquel il se réfère.
 
 <!-- p. 251 -->
-<!-- entete-page: — 251 — -->
 
 # Je retire mon amendement afin d’étudier la possibilité de corriger cet article en séance – sous réserve que cela ne soit pas considéré comme un cavalier législatif.
 
@@ -5554,7 +5306,6 @@ Il faut prendre en compte les caractéristiques socio-économiques des collectiv
 Le projet de loi a pour seule ambition de pousser encore plus de gens dans la grande pauvreté. La Macronie veut faire des économies sur le dos des pauvres en les radiant massivement de France Travail. Imaginez quels en seront les effets dans les outre-mer ! À La Réunion, un habitant sur quatre vit du RSA. Vous parlez d’atteindre le plein emploi dans un territoire où règne la pénurie d’emplois ; ce n’est pas sérieux et c’est, à mon sens, totalement irresponsable. Les agents de Pôle emploi sont déjà débordés. Alors imaginez avec l’inscription automatique... J’en appelle à votre sagesse.
 
 <!-- p. 252 -->
-<!-- entete-page: — 252 — -->
 
 M. le rapporteur. L’article 11 prévoit d’habiliter le Gouvernement à légiférer par ordonnance pour adapter le texte aux multiples particularités des collectivités d’outre-mer. Je pense que nous pourrons obtenir du ministre qu’il s’engage en séance à associer étroitement les élus de ces territoires à l’écriture de ces ordonnances.
 
@@ -5575,7 +5326,6 @@ M. Benjamin Saint-Huile (LIOT). Les collègues ultramarins qui siègent sur diff
 Le groupe LIOT soutient cet amendement. Certaines choses peuvent être réalisées par le biais d’ordonnances mais, comme je l’ai dit précédemment, l’ordonnance c’est le silence. Or nous ne voulons pas passer sous silence les spécificités des territoires ultramarins, où le taux de chômage et le nombre de bénéficiaires du RSA sont sans commune mesure avec ce que l’on connaît dans l’Hexagone.
 
 <!-- p. 253 -->
-<!-- entete-page: — 253 — -->
 
 # Il me semble nécessaire d’envoyer un signal à ces territoires en mentionnant dans ce texte un certain nombre d’éléments qui leur sont spécifiques, tout en s’en remettant à l’ordonnance pour déterminer les aspects plus pratiques.
 
@@ -5594,7 +5344,6 @@ Mme Danielle Simonnet (LFI - NUPES). Sur l’île de La Réunion, le taux de ch�
 Et l’on va en plus demander à tous les allocataires du RSA de s’inscrire à Pôle emploi, alors que c’est un mensonge de dire qu’ils seront vraiment accompagnés ? Cela n’est pas le cas actuellement ; comment cela serait-il possible avec encore plus de demandeurs inscrits ? Je ne crois pas que vous prévoirez les moyens humains pour garantir cet accompagnement.
 
 <!-- p. 254 -->
-<!-- entete-page: — 254 — -->
 
 # On sait qu’en fin de compte, l’objectif est de constater des manquements aux contrats d’engagements, afin de faire des économies sur le dos de ceux qui sont dans la misère.
 
@@ -5625,7 +5374,6 @@ Il s’agit de tenir compte de la nouvelle définition élargie des demandeurs d
 # Puis elle adopte l’amendement rédactionnel AS1400 de M. Paul Christophe.
 
 <!-- p. 255 -->
-<!-- entete-page: — 255 — -->
 
 # Amendement AS650 de M. Jean-Hugues Ratenon
 
@@ -5652,7 +5400,6 @@ Pourquoi faire cela ? Quel est l’enjeu politique de cette inscription, si ce n
 # M. Pierre Dharréville (GDR - NUPES). Quel est le sens de cette mesure en réalité ? On ne comprend pas pourquoi il faudrait inscrire automatiquement sur la liste des demandeurs d’emploi des gens qui sont invalides. On pourrait d’ailleurs discuter de la protection insuffisante que constitue ce statut, notamment s’agissant des revenus des personnes concernées.
 
 <!-- p. 256 -->
-<!-- entete-page: — 256 — -->
 
 # Vous n’avez pas écrit ce texte, monsieur le rapporteur, mais il est tout à fait incompréhensible et la réponse que vous avez apportée à notre collègue Delaporte nous semble insuffisante.
 
@@ -5673,7 +5420,6 @@ M. Arthur Delaporte (SOC). L’article L. 341-4 du code de la sécurité sociale
 # Or l’article L. 5411-5 du code du travail ne vise que la deuxième et la troisième de ces catégories. Nos amendements proposent donc de refuser que l’on supprime la dispense d’inscription à Pôle emploi dont ces personnes bénéficient actuellement.
 
 <!-- p. 257 -->
-<!-- entete-page: — 257 — -->
 
 Il faut mesurer ce que prévoit le texte. Les personnes totalement invalides et celles qui ont en plus besoin de l’assistance d’un tiers devront s’inscrire sur la liste des demandeurs d’emploi. On va les convoquer à Pôle emploi pour faire un petit bilan...
 
@@ -5692,7 +5438,6 @@ Mme Fanta Berete (RE). Je vous remercie, monsieur Delaporte, car je n’avais pa
 M. le rapporteur. Sans tomber dans la caricature, il est vrai que la rédaction pèche par maladresse. Je m’en remets à la sagesse de la commission sur les amendements visant à supprimer l’alinéa 12. Nous retravaillerons le texte d’ici à la séance publique et nous verrons s’il est utile d’introduire une spécification.
 
 <!-- p. 258 -->
-<!-- entete-page: — 258 — -->
 
 M. Arthur Delaporte (SOC). Il y a trois amendements en discussion commune : le premier vise à supprimer l’alinéa 12 et, par cohérence, l’alinéa 39, quand les deux suivants n’ont pour objet que la seule suppression de l’alinéa 12. Sur quel amendement l’avis de sagesse du rapporteur porte-t-il ?
 
@@ -5717,7 +5462,6 @@ M. le rapporteur. Le premier alinéa du nouvel article L. 5411-5-1 du code du tr
 En outre, le projet de loi vise à ce que les personnes concernées sortent durablement du chômage ou du RSA : notre responsabilité est donc de les accompagner vers un emploi qui leur permettra de prospérer durablement dans une entreprise. Je considère l’amendement comme satisfait et émets un avis défavorable à son adoption.
 
 <!-- p. 259 -->
-<!-- entete-page: — 259 — -->
 
 Mme Marie-Charlotte Garin (Ecolo - NUPES). Je ne suis pas d’accord avec vous, monsieur le rapporteur, car vous ne mettez jamais les entreprises face à leur responsabilité d’offrir des emplois de qualité. Or cette notion, qui prend de plus en plus d’importance, engage toutes les parties prenantes.
 
@@ -5736,7 +5480,6 @@ M. Thibault Bazin (LR). Je remercie le collègue Delaporte de poser la question 
 Monsieur le rapporteur, vous avez dit que les aspirations du demandeur d’emploi seraient prises en compte dans le contrat d’engagement, mais pourra-t-il obtenir un CDI de 35 heures payé 3 000 euros par mois ? Si une telle offre n’est pas disponible, le chômeur devra se diriger vers l’intérim. Comment saurons-nous si les
 
 <!-- p. 260 -->
-<!-- entete-page: — 260 — -->
 
 # aspirations des personnes ont été prises en compte ? Le texte fait une place plus grande à la subjectivité que l’amendement de Mme Garin.
 
@@ -5759,7 +5502,6 @@ J’espère que notre proposition, qui englobe certains amendements déposés su
 M. Arthur Delaporte (SOC). L’amendement du rapporteur réécrit l’alinéa dressant la liste des difficultés que peut éprouver un demandeur d’emploi et précise que le texte vise celles rencontrées « notamment en matière de santé, de logement, de garde d’enfant et tenant à sa situation de proche aidant ». Mon sous-amendement vise à ajouter la mobilité à cette liste, car elle fait partie des freins à l’accès à l’emploi. Il convient d’être exhaustif.
 
 <!-- p. 261 -->
-<!-- entete-page: — 261 — -->
 
 M. le rapporteur. Nous ne parviendrons jamais à l’être, cher collègue, car d’autres obstacles se dresseront peut-être dans le futur. Notre idée est de partir de l’écriture du Sénat puis d’harmoniser le texte sur la garde d’enfant et la situation de proche aidant. Notre énumération est loin d’être exhaustive, et il serait dangereux de prétendre qu’elle l’est.
 
@@ -5778,7 +5520,6 @@ M. Jocelyn Dessigny (RN). Monsieur le rapporteur, vous nous privez effectivement
 M. Pierre Dharréville (GDR - NUPES). Nous avions déposé un amendement visant à intégrer la mobilité et la situation familiale. Alors que vous n’avez que partiellement repris nos propositions – peut-être avez-vous de bonnes raisons pour cela –, nous ne pourrons pas discuter de tous les sujets freinant l’accès à l’emploi. Si vous dressez une liste, il faut tâcher de la rendre la plus exhaustive possible ; à ce titre, il est incompréhensible que la mobilité n’y figure pas.
 
 <!-- p. 262 -->
-<!-- entete-page: — 262 — -->
 
 # M. le rapporteur. C’est mal me connaître que de me prêter une quelconque malignité dans le dépôt de cet amendement. Celui-ci est mû par la volonté d’adopter, à partir des travaux du Sénat, une rédaction identique dans les alinéas 17 et 22.
 
@@ -5803,7 +5544,6 @@ M. le rapporteur. Je comprends votre volonté d’axer le plus tôt possible les
 Mme Sandrine Rousseau (Ecolo - NUPES). L’amendement vise à ce que la vocation de l’accompagnement du demandeur d’emploi ne soit pas simplement l’insertion sociale, mais psychosociale. En effet, la précarité, l’absence de travail et l’isolement sont des facteurs qui peuvent entamer la santé psychique des personnes. Être en bonne santé psychique aide à retrouver un travail ; à l’inverse, les maladies
 
 <!-- p. 263 -->
-<!-- entete-page: — 263 — -->
 
 # psychiques, qui sont les moins bien soignées et les moins bien prises en charge par notre système de sécurité sociale, constituent un obstacle sur le chemin du retour à l’emploi.
 
@@ -5826,7 +5566,6 @@ Si la situation de proche aidant semble être intégrée, ce n’est pas le cas 
 # M. le rapporteur. L’examen de cet amendement me donne l’occasion de saluer le travail de notre collègue Lebon sur l’emploi dans les territoires ultramarins. J’émets un avis défavorable sur l’amendement, car nous ne voulons pas établir de liste exhaustive des freins à l’accès à l’emploi. En outre, l’article 11 comporte des dispositions particulières pour l’outre-mer.
 
 <!-- p. 264 -->
-<!-- entete-page: — 264 — -->
 
 # La commission rejette l’amendement.
 
@@ -5851,7 +5590,6 @@ M. Arthur Delaporte (SOC). L’amendement vise à garantir le caractère collég
 # M. le rapporteur. La rénovation du service public de l’emploi par la création du nouveau réseau France Travail, ou réseau des acteurs de l’insertion et de l’emploi, a précisément pour but d’élargir la collégialité que vous appelez de vos vœux, grâce à des synergies et à des échanges entre tous les acteurs.
 
 <!-- p. 265 -->
-<!-- entete-page: — 265 — -->
 
 # Votre amendement étant satisfait, j’en demande le retrait ; à défaut, l’avis sera défavorable.
 
@@ -5864,7 +5602,6 @@ M. Hadrien Clouet (LFI - NUPES). Je soutiens cet amendement. Le texte pose des c
 # * * *
 
 <!-- p. 266 -->
-<!-- entete-page: — 266 — -->
 
 ## 3. Réunion du mardi 19 septembre 2023 à 15 heures (article 1er [suite] à article 2)
 
@@ -5891,7 +5628,6 @@ Le texte respecte les prérogatives des collectivités territoriales. M. Saint-H
 #### (1) https://videos.assemblee-nationale.fr/video.13845572_65099a31c2020.commission-des-affaires-sociales-- examen-du-projet-de-loi-pour-le-plein-emploi-suite-19-septembre-2023
 
 <!-- p. 267 -->
-<!-- entete-page: — 267 — -->
 
 # Amendement AS74 de M. Arthur Delaporte
 
@@ -5912,7 +5648,6 @@ M. Hadrien Clouet (LFI - NUPES). L’objection de M. le rapporteur n’est pas f
 M. Arthur Delaporte (SOC). Cet amendement, travaillé avec Collectif Handicaps, prévoit d’élaborer des critères d’orientation du demandeur d’emploi après avis de Pôle emploi et des associations représentatives des personnes handicapées. Il est primordial de préciser les conditions dans lesquelles Pôle emploi évaluera les besoins et réalisera l’accompagnement renforcé du demandeur d’emploi en situation de handicap. Il s’agit notamment de disposer de cahiers des charges et de référentiels précis pour les opérateurs chargés de ces missions. Les associations représentatives des personnes en situation de handicap doivent prendre
 
 <!-- p. 268 -->
-<!-- entete-page: — 268 — -->
 
 # part à la coconstruction de ces documents, afin d’éviter des disparités territoriales liées à l’interprétation de référentiels imprécis.
 
@@ -5937,7 +5672,6 @@ Pour être acceptés et adaptés aux personnes et aux acteurs chargés de les ap
 M. le rapporteur. Je comprends votre volonté de mettre en valeur l’engagement associatif, auquel nous sommes tous très attachés. Toutefois je ne suis pas certain que cet ajout ait sa place à cet endroit du texte. Le Sénat y a fait référence à l’article 2 relatif au contrat d’engagement, en ajoutant les expériences associatives aux expériences extraprofessionnelles. Je vous suggère donc de retirer vos amendements au profit de ces dispositions.
 
 <!-- p. 269 -->
-<!-- entete-page: — 269 — -->
 
 M. Hadrien Clouet (LFI - NUPES). Je soutiens ces amendements très pertinents. Tenir compte de l’engagement associatif éclaire l’usage que les allocataires font de leur temps et valorise les moments contrôlés de leur activité, en dehors des rendez-vous. Il donne un sens à des actions qui ne sont pas reconnues, voire reprochées au demandeur car elles sont considérées comme concurrentes à la recherche d’emploi.
 
@@ -5962,7 +5696,6 @@ Mme Sandrine Rousseau (Ecolo - NUPES). Faire figurer cette disposition dans la l
 # M. Hadrien Clouet (LFI - NUPES). Selon le rapporteur, le libre choix de l’organisme est garanti par le texte mais sera pourtant, simultanément, défini par un
 
 <!-- p. 270 -->
-<!-- entete-page: — 270 — -->
 
 comité national. Il y a là une contradiction. À moins que le comité national ne soit composé uniquement de chômeurs et de chômeuses, il n’y a pas de choix individuel. Vous dites que le choix sera négocié, concerté, mais ce sera à un plus haut niveau. L’objet de l’amendement n’est pas que le comité détermine dans quel cas types entrent les demandeurs, mais que l’individu, dès son inscription, puisse exprimer son vœu quant à l’organisme référent, et qu’il devienne effectif.
 
@@ -5985,7 +5718,6 @@ Mme Katiana Levavasseur (RN). Il s’agit de supprimer les mots « le cas éché
 M. Yannick Monnet (GDR - NUPES). Pour assurer à une personne un accompagnement durable et de qualité, il faut prendre en compte sa situation globale. L’expression « le cas échéant » sous-entend qu’il n’y a pas véritablement de difficulté ou qu’il faut que la personne les ait identifiées, verbalisées. Or il est compliqué pour une personne privée d’emploi d’exprimer tout cela lors du premier rendez-vous, en vue d’une orientation. Il faut admettre dès le départ que la personne connaît des difficultés, qui restent à identifier.
 
 <!-- p. 271 -->
-<!-- entete-page: — 271 — -->
 
 M. le rapporteur. Je comprends votre interpellation mais suis défavorable à ces amendements. L’idée de l’accompagnement renforcé est d’aider à mieux identifier et verbaliser des difficultés, si elles existent. L’objectif est de mieux accompagner, de mieux orienter et de mieux former, pour permettre le retour à l’emploi auquel la personne aspire. À cet égard, je ne vois pas l’intérêt de supprimer les mots « le cas échéant ». Sans eux, on stigmatise les personnes puisque l’on sous-entend qu’elles rencontrent nécessairement des difficultés particulières.
 
@@ -6004,7 +5736,6 @@ Je souhaiterais aussi que l’on s’interroge sur des outils novateurs qui faci
 M. Pierre Dharréville (GDR - NUPES). Mon amendement vise à inscrire les difficultés liées à la mobilité, inégales selon les territoires, dans les critères qui doivent être pris en compte dans l’orientation d’un demandeur d’emploi. On a sans doute en tête les propositions scandaleuses qui ont été faites, en lieu et place des « offres raisonnables d’emploi » promises. Pour certaines, l’emploi était très loin du demandeur, qui se trouvait dans l’impossibilité formelle de répondre à l’offre.
 
 <!-- p. 272 -->
-<!-- entete-page: — 272 — -->
 
 M. le rapporteur. En cohérence avec la discussion et les votes d’hier, je donne un avis défavorable aux amendements AS78 et AS76, et un avis favorable aux autres amendements, qui introduisent la notion de mobilité, comme nous l’avons fait à l’alinéa 17.
 
@@ -6027,7 +5758,6 @@ Mme Justine Gruet (LR). L’amendement AS437 a pour objectif de prendre en compt
 Mme Fanta Berete (RE). Par l’amendement AS274, nous souhaitons que la situation de proche aidant soit ajoutée à la liste des critères. Les demandeurs d’emploi qui prennent en charge des enfants ou des adultes en situation de handicap ou de perte d’autonomie doivent pouvoir bénéficier d’un aménagement, de façon à ne pas être contraints de se rendre à des activités auxquelles il ne pourrait pas se présenter.
 
 <!-- p. 273 -->
-<!-- entete-page: — 273 — -->
 
 # Mme Anne Bergantz (Dem). L’amendement AS1276 a pour objet d’ajouter la situation de proche aidant aux critères d’orientation du demandeur d’emploi.
 
@@ -6052,7 +5782,6 @@ Je partage toutefois votre volonté de préciser les voies de recours, ce que ci
 # M. Arthur Delaporte (SOC). Merci d’envisager de préciser le texte à l’article 3. La question du recours gracieux s’apparente à la demande de revoir l’orientation. L’insérer dans le texte aurait le mérite de clarifier les choses, en cas de conflit par exemple. Avoir recours à un tiers est important car le demandeur d’emploi ou l’allocataire du RSA se retrouve parfois face à un seul conseiller.
 
 <!-- p. 274 -->
-<!-- entete-page: — 274 — -->
 
 # La commission rejette l’amendement.
 
@@ -6081,7 +5810,6 @@ M. le rapporteur. Le projet de loi tend à garantir l’application de critères
 M. Hadrien Clouet (LFI - NUPES). J’irai – ce que je n’ai pas toujours l’occasion de faire – dans le même sens que M. le rapporteur. Nous voyons quelque chose de très contreproductif et même d’assez dangereux dans ces amendements : si l’orientation dépend exclusivement des besoins immédiats du système productif ou du bassin d’emploi, on renonce à des formations de qualification sur le long terme au profit d’embauches immédiates. Dans l’industrie lourde, l’aéronautique par exemple, où des projets courent sur huit à dix ans, il faut avoir des personnes déjà formées au moment où l’on embauche et, inversement, il faut former des personnes même s’il n’y a pas de besoins immédiats.
 
 <!-- p. 275 -->
-<!-- entete-page: — 275 — -->
 
 On ne peut pas se contenter d’orienter des personnes vers des formations lorsqu’il y a tout de suite des débouchés. Sinon, des personnes déjà formées dans le secteur de l’aéronautique seront envoyées en boulangerie lorsqu’il le faudra, et dès qu’elles seront en poste, on recrutera de nouveau des personnes dans l’aéronautique. Tout cela est contreproductif, contre-intuitif, absurde et économiquement néfaste.
 
@@ -6104,7 +5832,6 @@ M. le rapporteur. La transmission des données personnelles est particulièremen
 M. Pierre Dharréville (GDR - NUPES). Dans certains cas, cela va mieux en le disant et même et en l’écrivant. Il n’est pas inutile, alors que nous sommes en train de créer un gigantesque fichier et un gigantesque système d’information, de repréciser certains éléments importants. Le passage que vous venez de citer, monsieur le rapporteur, dit les choses dans l’autre sens, c’est-à-dire que les données doivent être collectées d’une manière proportionnée à l’usage qui en est fait. Nous disons, pour notre part, qu’il ne pourra pas y avoir d’autre usage, ce qui est complémentaire.
 
 <!-- p. 276 -->
-<!-- entete-page: — 276 — -->
 
 Par ailleurs, mon amendement tend à préciser dans la loi que « ces informations sont conformes au droit au respect de la vie privée ». C’est déjà prévu, mais compte tenu de ce que nous sommes en train de faire, c’est un point important qui mérite d’être réaffirmé.
 
@@ -6127,7 +5854,6 @@ Mme Sandrine Rousseau (Ecolo - NUPES). Compte tenu des informations qui peuvent 
 M. Pierre Dharréville (GDR - NUPES). Il s’agit de compléter la liste des organismes référents vers lesquels peuvent être orientés les demandeurs d’emploi, afin d’intégrer explicitement des acteurs territoriaux qui œuvrent en matière d’orientation et d’accompagnement et ainsi de veiller à la complémentarité des outils du service public de l’emploi au niveau national et au niveau local. Nous visons en l’occurrence les acteurs mobilisés dans le cadre des plans locaux pour l’insertion et l’emploi (Plie) et les maisons de l’emploi, qui sont mentionnés dans un autre article du texte.
 
 <!-- p. 277 -->
-<!-- entete-page: — 277 — -->
 
 # M. le rapporteur. Vous avez raison d’attirer l’attention sur les Plie, mais cet amendement est satisfait, notamment par l’article 4, à la suite des ajouts faits par le Sénat s’agissant de la liste des organismes concernés.
 
@@ -6152,7 +5878,6 @@ M. Thibault Bazin (LR). Il me semble qu’il faut associer à tous les échelons
 # M. François Ruffin (LFI - NUPES). J’aimerais que vous précisiez dans quel état d’esprit les demandeurs d’emploi seront orientés vers ce qui ressemblerait à des crèches. On sait qu’il existe un manque de personnel : s’agit-il d’assurer, de
 
 <!-- p. 278 -->
-<!-- entete-page: — 278 — -->
 
 manière structurelle, un remplacement ? Quelles seront les garanties en matière de compétences ? Des formations pour accéder au métier d’auxiliaire de puériculture seront-elles prévues ? Par ailleurs, on ne doit pas se contenter de 10 ou 15 heures par semaine : il faut aller vers des temps pleins et des salaires pleins – au lieu de seulement 607 euros ! Personne, parmi nous, ne vivrait avec une telle somme. Temps plein, salaire plein, c’est un principe de base qui doit être posé.
 
@@ -6173,7 +5898,6 @@ Mme Danielle Simonnet (LFI - NUPES). Nous proposons de supprimer l’alinéa 32,
 Ce n’est d’ailleurs pas un phénomène nouveau et, bien que le texte n’ait fait l’objet d’aucune étude d’impact préalable, nous pouvons consulter des études antérieures menées sur ce sujet. On a ainsi évalué en 2009 qu’un accompagnement de trois mois par Pôle emploi était plus efficace qu’un accompagnement de six mois par un opérateur privé. Une étude réalisée par la direction de l’animation de la recherche, des études et des statistiques (Dares) en 2012 a également confirmé que le recours aux opérateurs privés de placement était bien moins efficace que le recours au service public. Huit mois après leur entrée dans le dispositif, 38 % des demandeurs d’emploi accompagnés par les opérateurs privés en novembre 2009 et mars 2010 occupaient un emploi, contre 43 % de ceux accompagnés par Pôle emploi. Par ailleurs, ces derniers avaient plus fréquemment accès à un emploi
 
 <!-- p. 279 -->
-<!-- entete-page: — 279 — -->
 
 # durable – c’était le cas pour 28 % d’entre eux, contre 23 % de ceux accompagnés par un opérateur privé de placement.
 
@@ -6190,7 +5914,6 @@ Lorsque nous avons visité des agences de Pôle emploi, on nous a dit que la pri
 M. Didier Le Gac (RE). On nous dit que nous n’allons pas soutenir Pôle emploi et renforcer ses moyens, mais ce n’est pas vrai. Nous en avons déjà débattu hier et le ministre a été clair : la trajectoire prévue permettra d’augmenter les moyens de Pôle emploi de 300 millions d’euros dès l’année prochaine, de 500 millions en 2025, de 750 millions en 2026 et de 1 milliard en 2027. Dès l’année prochaine, l’opérateur Pôle emploi bénéficiera ainsi de 300 équivalents temps plein supplémentaires.
 
 <!-- p. 280 -->
-<!-- entete-page: — 280 — -->
 
 Vous avez dit hier que ce n’était pas suffisant, mais je rappelle que Pôle emploi comptait 52 928 équivalents temps plein en 2022, soit 3 000 postes de plus qu’en 2017 : un renforcement considérable a donc eu lieu. Le nombre de postes a encore augmenté de 460 en 2022, et nous en rajouterons 300 l’année prochaine. Voilà la réalité. Si nous ne voulions pas soutenir Pôle emploi, nous n’aurions pas renforcé ses moyens et ses effectifs de cette manière.
 
@@ -6209,7 +5932,6 @@ M. Philippe Juvin (LR). Peu importe la qualité de la personne qui fournit le se
 # M. Jean-Hugues Ratenon (LFI - NUPES). Nous allons dans le même sens, puisque nous demandons la suppression de l’orientation des demandeurs d’emploi vers les organismes référents privés fournissant des services relatifs au placement, à
 
 <!-- p. 281 -->
-<!-- entete-page: — 281 — -->
 
 l’insertion, à la formation, à l’accompagnement et au maintien dans l’emploi des personnes en recherche d’emploi. Il est vraiment temps de stopper la politique du sabotage du service public de l’emploi, qui se traduit par une baisse constante de ses moyens et du nombre d’agents qui y travaillent. Cette tendance a conduit à l’abandon par Pôle emploi des personnes les plus éloignées de l’emploi, par souci de rentabilité. Par ailleurs, le développement du marché du placement des demandeurs d’emploi conduit certains acteurs à faire de la détresse sociale et de la pénurie d’emplois une opportunité d’engranger des profits. Nous souhaitons que l’orientation et l’accompagnement des personnes ne soient pas délégués au secteur privé.
 
@@ -6222,7 +5944,6 @@ M. Hadrien Clouet (LFI - NUPES). Un débat très profond traverse cette commissi
 M. Arthur Delaporte (SOC). C’est effectivement une question centrale. Il ne s’agit pas de remettre en cause le travail de celles et ceux qui se sont engagés au sein d’organismes privés, mais de regarder la réalité en face. Une étude de la Dares de 2007, intitulée « Sous-traiter l’accompagnement des chômeurs », a analysé les résultats de la privatisation du service public de l’emploi dans d’autres pays. La transformation potentielle des allocataires du RSA en des sortes de Daniel Blake à la française a été évoquée hier. Mais si on veut sortir de l’exemple britannique qui a déplu à notre collègue Ferracci, on peut regarder ce qui s’est passé en Australie, où la privatisation a abouti à des effets de parking : comme l’a souligné la Productivity Commission australienne en 2002, les plus employables ont accès à de nombreux services, alors que les plus vulnérables restent longtemps en assistance intensive, sans obtenir les services de formation et d’accompagnement correspondants. Voilà ce qu’est la privatisation.
 
 <!-- p. 282 -->
-<!-- entete-page: — 282 — -->
 
 M. Yannick Monnet (GDR - NUPES). C’est en effet le cœur du débat. Premier étage de la fusée, vous supprimez le statut de demandeur d’emploi en créant une liste dans laquelle on met un peu tout. Deuxième étage, vous privatisez l’accompagnement. Or le service public n’est pas la même chose que le service au public. Quand on est un service au public, on a des critères de performance : nous risquons donc de nous retrouver face à un accompagnement à deux vitesses, dans lequel les fameuses sorties positives, autrement dit les gens les plus performants, seront gérées par des organismes privés, tandis que ce qui restera du service public de l’accompagnement s’occupera des personnes les plus en difficulté. Nous sommes contre, car cela ne serait pas le meilleur moyen d’accompagner les personnes privées d’emploi. Il n’y aurait pas, dans ces conditions, de prise en compte globale de leur situation. Les critères de performance vont à l’encontre de ce dont on a besoin : accompagner des gens prend du temps !
 
@@ -6239,7 +5960,6 @@ J’en profite pour répondre à notre collègue Le Gac. La question des moyens 
 M. Pierre Dharréville (GDR - NUPES). Nous proposons de limiter les organismes extérieurs auxquels on peut recourir aux acteurs à but non lucratif, afin d’éviter qu’il s’agisse d’entreprises ne cherchant qu’à gagner des appels d’offres et des parts de marché pour faire du profit sur le dos des chômeurs et des chômeuses.
 
 <!-- p. 283 -->
-<!-- entete-page: — 283 — -->
 
 # Ce que nous proposons de faire est tout à fait légitime pour conforter le service public.
 
@@ -6262,7 +5982,6 @@ Je ne comprends pas pourquoi vous souhaitez à tout prix avoir recours aux opér
 M. Delaporte dit que les 300 personnes nouvellement recrutées auront à s’occuper individuellement de plus de 6 000 personnes. Or la philosophie de France Travail est de s’appuyer sur les opérateurs existants, Pôle emploi, les missions locales, mais aussi les conseils départementaux, qui ont des travailleurs sociaux, pour affecter au mieux des personnes qui sont déjà là, notamment des bénéficiaires du RSA. Tout le monde ne va pas débarquer subitement à Pôle emploi ! Cet acteur, qui s’appellera désormais France Travail, contribuera à orienter et à vérifier que chacun a, dans le temps, un accompagnement.
 
 <!-- p. 284 -->
-<!-- entete-page: — 284 — -->
 
 L’alinéa 32 évoque effectivement les organismes privés faisant du placement, de l’insertion ou encore de la formation, qui sont nombreux dans les territoires. La qualité globale de l’accompagnement réalisé par le service public est reconnue, mais il existe aussi des partenaires privés qui peuvent être pertinents.
 
@@ -6285,7 +6004,6 @@ Je rappelle que Pôle emploi, même s’il fait appel à des opérateurs privés
 # M. le rapporteur. L’article 4 fait déjà mention de personnes morales. Je considère donc que votre amendement est satisfait et vous demande son retrait. À défaut, avis défavorable.
 
 <!-- p. 285 -->
-<!-- entete-page: — 285 — -->
 
 # Par ailleurs, je redis que le recours à des organismes privés aura un caractère optionnel et que France Travail restera le garant des parcours. J’espère que cela peut répondre à votre inquiétude.
 
@@ -6304,7 +6022,6 @@ Deuxième remarque : qui va payer la marge, le profit de l’opérateur privé �
 Mme Sandrine Rousseau (Ecolo - NUPES). Non seulement votre texte obligera des personnes déjà fragilisées par l’inflation, qui ne mangent pas à tous les repas, à travailler plus et à être davantage contrôlées, mais il pourrait en outre enrichir des entreprises privées grâce aux marchés que vous allez leur refiler en douce ! Comment peut-on à ce point pressurer les pauvres pour engraisser quelques cabinets privés ?
 
 <!-- p. 286 -->
-<!-- entete-page: — 286 — -->
 
 M. Arthur Delaporte (SOC). Vous n’êtes pas en mesure de nous donner la moindre donnée financière, ni la moindre trajectoire en matière d’effectifs. Depuis 2017, chaque conseiller a en portefeuille un nombre croissant de demandeurs d’emploi. Et vous prétendez que cela ira mieux demain, alors que l’on va intégrer 2 millions de personnes supplémentaires ? M. Turquois pense qu’on s’en sortira avec des tours de passe-passe... Permettez-moi plutôt de vous renvoyer à l’excellent rapport Viry, qui publie des données inquiétantes.
 
@@ -6327,7 +6044,6 @@ M. Benjamin Saint-Huile (LIOT). La création du réseau entraînera la mise en c
 Par ailleurs, si l’augmentation du nombre de personnes inscrites au regard des règles nouvelles sous-entend un accompagnement supplémentaire, il y a fort à parier que les opérateurs privés seront davantage sollicités. La question de la protection des données se pose donc avec encore plus de force, parce que les données ne seront pas enfermées dans la sphère publique. Cet amendement nous semble donc essentiel.
 
 <!-- p. 287 -->
-<!-- entete-page: — 287 — -->
 
 # M. le rapporteur. Le présent article ne saurait se soustraire aux dispositions de l’article 5 du RGPD et de l’article 4 de la loi « informatique et libertés ». Avis défavorable.
 
@@ -6348,7 +6064,6 @@ M. le rapporteur. Le contrôle des organismes référents est déjà inscrit à 
 # De plus, l’alinéa 32 dispose qu’un décret, pris après avis du comité national France Travail, fixe les conditions dans lesquelles les personnes peuvent être orientées vers d’autres organismes référents publics ou privés, ainsi que les conditions que ces derniers ont à remplir.
 
 <!-- p. 288 -->
-<!-- entete-page: — 288 — -->
 
 # Enfin, les conventions pluriannuelles d’objectifs et de moyens avec l’État ne sauraient être des outils de suivi adaptés au regard de la diversité des statuts juridiques des organismes qui seraient visés par ces conventions.
 
@@ -6369,7 +6084,6 @@ M. Didier Le Gac (RE). Fixer un nombre maximal de bénéficiaires suivis n’a p
 M. Yannick Monnet (GDR - NUPES). Les conseillers que je rencontre ne me disent absolument pas cela, mais au contraire qu’ils suivent beaucoup trop de monde ! En toute rigueur budgétaire, pour savoir combien de personnes il faudrait embaucher et déterminer le financement en conséquence, il faudrait fixer le nombre de personnes qu’un référent peut suivre. Or nous en sommes incapables. Ce rapport vise à nous éclairer sur cette question. Il peut définir un ratio maximum, ou bien une
 
 <!-- p. 289 -->
-<!-- entete-page: — 289 — -->
 
 # fourchette. Mais il faut être plus précis. Dans le projet de loi, les financements sont estimés au doigt mouillé !
 
@@ -6390,7 +6104,6 @@ M. Stéphane Viry (LR). L’amendement a pour objet d’inscrire dans la loi un 
 S’agissant de mon rapport sur Pôle emploi, j’avais conclu que celui-ci était un opérateur public très agile, très réactif et qui ne méritait pas les mauvais procès que certains lui font. J’avais toutefois relevé deux bémols concernant l’insuffisance de ses ressources humaines et un pilotage qui pourrait sans doute être plus directif. Je ne vise pas là la direction générale mais ce que l’État veut concernant sa politique
 
 <!-- p. 290 -->
-<!-- entete-page: — 290 — -->
 
 # de l’emploi. Il faudrait probablement établir une connexion plus importante entre les règles de l’assurance chômage et les dispositifs de Pôle emploi.
 
@@ -6415,7 +6128,6 @@ M. Hadrien Clouet (LFI - NUPES). Je soutiens cet amendement, d’autant plus imp
 # M. Arthur Delaporte (SOC). Les fantasmes que l’on pourrait nous prêter sur la question des algorithmes ne sont pas spécifiques aux députés de gauche et écologistes. Ainsi, selon Nicolas Duvoux, président du comité scientifique du
 
 <!-- p. 291 -->
-<!-- entete-page: — 291 — -->
 
 Conseil national des politiques de lutte contre la pauvreté et l’exclusion sociale, « ces algorithmes ont un effet de déréalisation des situations, complexes et mouvantes. Cette instabilité contribue au désajustement avec la réglementation sociale qui exige, au contraire, stabilité et prévisibilité. » Il rejoint ainsi la Défenseure des droits, qui avait elle aussi alerté sur les risques liés à l’utilisation des algorithmes.
 
@@ -6436,7 +6148,6 @@ M. Hadrien Clouet (LFI - NUPES). Vous écrivez à l’article 1er que le passage
 # De plus, cela crée le risque d’une pression politique en vue de se débarrasser d’une partie du public, par exemple en fixant à l’organisme un nombre maximal de demandeurs d’emploi. Obtenir l’accord de la personne prise en charge est donc une manière de protéger tant les salariés que les usagers.
 
 <!-- p. 292 -->
-<!-- entete-page: — 292 — -->
 
 # M. le rapporteur. Je ne pars pas du principe que les conseillers de France Travail ou les travailleurs sociaux chercheront à « se débarrasser » des demandeurs d’emploi en les réorientant vers un organisme qu’ils ne souhaitent pas rejoindre.
 
@@ -6461,7 +6172,6 @@ M. Thibault Bazin (LR). La rédaction de l’alinéa est claire : il ne s’agit
 M. Thibault Bazin (LR). Quand j’étais maire, nous avions connaissance, chaque mois, des demandeurs d’emploi résidant dans la commune. Cela permettait de mieux les accompagner, par exemple en faisant appel à eux en priorité lors des recensements. Le maire étant président de droit du centre communal d’action sociale, il a un regard particulier sur leur situation, en lien avec les associations
 
 <!-- p. 293 -->
-<!-- entete-page: — 293 — -->
 
 # caritatives. Je vous propose donc d’ajouter le maire du lieu de résidence du demandeur d’emploi à la liste des autorités pouvant être saisies pour obtenir une nouvelle décision d’orientation.
 
@@ -6482,7 +6192,6 @@ M. le rapporteur. Le texte pose un cadre, qui prévoit une montée en charge pro
 Quant au contrôle, il entre dans les prérogatives du Parlement : madame la présidente, notre commission devrait se saisir de l’évaluation et du contrôle du déploiement des dispositions du texte. Ce n’est pas au Gouvernement de produire un rapport ; j’émets donc un avis défavorable à l’adoption de l’amendement.
 
 <!-- p. 294 -->
-<!-- entete-page: — 294 — -->
 
 M. Pierre Dharréville (GDR - NUPES). Nous demandons simplement au Gouvernement d’accomplir sa part du travail et de nous fournir les éléments qu’il ne nous a pas transmis avant le dépôt du projet de loi. Rassurez-vous, monsieur le rapporteur, nous serons au rendez-vous du contrôle et nous ferons notre travail, mais les deux tâches sont distinctes.
 
@@ -6501,7 +6210,6 @@ M. Hadrien Clouet (LFI - NUPES). Les auteurs de tous ces amendements, dont l’a
 # Ces amendements ne concernent pas le fond du projet de loi, ils demandent au Gouvernement de prendre le temps d’élaborer une loi correcte, une fois les résultats de l’expérimentation connus.
 
 <!-- p. 295 -->
-<!-- entete-page: — 295 — -->
 
 M. Pierre Dharréville (GDR - NUPES). L’amendement AS708 vise à modifier la date d’entrée en vigueur de l’article 1er afin que des études approfondies sur son impact néfaste sur les plus pauvres puissent être menées. Ce délai permettra au Gouvernement de se rendre compte avec certitude que les règles qu’il compte déployer ne sont ni plébiscitées ni efficaces et qu’un retour en arrière est nécessaire.
 
@@ -6520,7 +6228,6 @@ La présence d’infirmiers supplémentaires aide-t-elle au retour à l’emploi
 M. le rapporteur. C’est l’occasion de rappeler tout l’intérêt de ces expérimentations et de lever la confusion entre le volet législatif et le volet opérationnel. Les expérimentations actuellement conduites concernent en effet les modalités pratiques de l’accompagnement des allocataires du RSA – type d’activités, orientations, diagnostics – et non des domaines relevant de la loi ou du règlement.
 
 <!-- p. 296 -->
-<!-- entete-page: — 296 — -->
 
 L’une des vocations de l’expérimentation est de partager les bonnes pratiques et d’adapter la montée en puissance du nouvel accompagnement qu’a présenté le ministre hier. La loi peut prévoir le principe de ce dispositif d’accompagnement intensif sans que les expérimentations soient achevées, d’autant que la généralisation n’est pas prévue avant 2025.
 
@@ -6535,7 +6242,6 @@ M. Pierre Dharréville (GDR - NUPES). J’apprécie les efforts de M. le rapport
 M. Nicolas Turquois (Dem). Entre l’examen du texte au Sénat et son arrivée à l’Assemblée, il y a eu une période estivale qui aurait dû être l’occasion pour chacun d’échanger avec les acteurs de l’emploi – Pôle emploi et missions locales, notamment. Certains l’ont fait et ont pu se rendre compte que tous les acteurs insistent sur la nécessité d’agir rapidement et intensément. C’est comme cela que l’on obtient l’adhésion des allocataires du RSA, puis des résultats ; en revanche, il est beaucoup
 
 <!-- p. 297 -->
-<!-- entete-page: — 297 — -->
 
 # plus difficile de réussir avec des allocataires qui n’ont pas été accompagnés pendant plusieurs années.
 
@@ -6558,7 +6264,6 @@ Dans la Creuse, l’expérimentation a consisté à assurer le suivi de 83 nouve
 M. Yannick Monnet (GDR - NUPES). Monsieur Turquois, les personnes que vous avez rencontrées n’ont pas pu vous dire qu’il fallait agir vite, ou pas seulement. Les demandeurs d’emploi se trouvent dans différentes situations : pour ceux qui viennent de perdre leur emploi et vont en trouver un rapidement, il convient en effet de faire preuve de célérité dans l’orientation, mais de très nombreux autres se situent loin de l’emploi. Pour ces derniers, il faut du temps pour tisser une relation utile. Les personnes qui accompagnent les demandeurs d’emploi nous demandent de disposer de ce temps, ce qui n’est actuellement pas le cas. Plutôt que d’agir vite, il faut agir correctement. D’ailleurs, des collègues ont dit tout à l’heure que l’important était d’avoir un accompagnement, mais non : l’important est d’avoir un bon accompagnement. Sans les résultats des expérimentations, nous ne pourrons pas concevoir de bon accompagnement.
 
 <!-- p. 298 -->
-<!-- entete-page: — 298 — -->
 
 On demande aux missions locales d’élaborer des critères, parfois contraignants, pour sortir des jeunes du parcours de suivi qu’elles assurent, mais encore faut-il que le marché de l’emploi ou les dispositifs de formation puissent les accueillir. Elles ont parfois du mal à atteindre les taux de sortie positive requis, cela pouvant menacer les financements. Il faudra donc examiner de plus près la question des contrôles et des contrats pluriannuels d’objectifs et de moyens, car toutes les populations n’ont pas les mêmes besoins.
 
@@ -6583,7 +6288,6 @@ Votre politique du travail nous inquiète en matière de concertation, de consul
 # M. Arthur Delaporte (SOC). Je soutiens cet amendement qui montre, de manière plus détaillée que le précédent, que la concertation est insuffisante. Vous présentez un projet de loi auquel l’ensemble des acteurs – élus, organisations syndicales, etc. – s’opposent.
 
 <!-- p. 299 -->
-<!-- entete-page: — 299 — -->
 
 Permettez-moi une petite digression : aujourd’hui a lieu une journée de mobilisation des greffiers ; il y a un mois et demi, nous avons examiné le projet de loi d’orientation et de programmation du ministère de la justice 2023-2027 ; le ministre de la justice nous a dit qu’il n’y avait aucun problème puis, à la fin de nos débats, il s’est rendu compte qu’il y en avait un ; des discussions sont en cours ; et la grève continue. Vous n’écoutez rien ni personne et, à la fin, vous allez dans le mur.
 
@@ -6600,7 +6304,6 @@ M. Arthur Delaporte (SOC). L’amendement vise à supprimer l’inscription auto
 M. le rapporteur. Oui, depuis l’adoption de ces amendements, les jeunes suivis par les missions locales sans être à la recherche d’un emploi sont sortis du dispositif d’inscription sur les listes des demandeurs d’emploi. Je suis défavorable à votre amendement compte tenu de notre discussion d’hier, d’autant que l’article 2 prévoit la fusion du CEJ et du contrat d’engagement.
 
 <!-- p. 300 -->
-<!-- entete-page: — 300 — -->
 
 M. Arthur Delaporte (SOC). En fait, l’adoption des amendements identiques a fait sortir sortis du dispositif les jeunes suivis par les missions locales, mais il faudrait adopter mon amendement pour que soit le cas des jeunes en CEJ et en Pacea. Sinon, nous risquerions de créer une forme de discrimination.
 
@@ -6621,7 +6324,6 @@ Il me paraît néanmoins important d’évaluer la mise en place de France Trava
 M. le rapporteur. Nous avons déjà débattu des demandes de rapport. Je suis extrêmement favorable à l’idée d’évaluer les dispositifs de politique publique. Le comité national France Travail aura pour mission, outre la fixation de critères, d’objectifs et d’indicateurs nécessaires au pilotage, d’établir un rapport d’évaluation. Notre commission peut proposer des évaluations complémentaires
 
 <!-- p. 301 -->
-<!-- entete-page: — 301 — -->
 
 - nous avons évoqué tout à l’heure le travail de Stéphane Viry. Je suis défavorable à ces amendements de demandes de rapport, ce qui ne nous exonère pas de conduire nos propres travaux parlementaires.
 
@@ -6650,7 +6352,6 @@ M. le rapporteur. Je vous remercie de nous rappeler l’attention particulière 
 # M. Pierre Dharréville (GDR - NUPES). L’amendement a pour but de prendre en considération les situations particulières de chaque territoire d’outre- mer ; le projet de loi ne nous paraissant pas adapté à ces territoires, l’amendement vise à exclure les collectivités régies par l’article 73 de la Constitution du périmètre géographique de l’application de ce texte de loi.
 
 <!-- p. 302 -->
-<!-- entete-page: — 302 — -->
 
 # M. le rapporteur. L’amendement fait écho à celui que vient de défendre M. Ratenon : pour les mêmes raisons, l’avis est défavorable.
 
@@ -6677,7 +6378,6 @@ M. Arthur Delaporte (SOC). Nous demandons un rapport au Gouvernement pour évalu
 # M. Pierre Dharréville (GDR - NUPES). Ces demandes de rapport permettent de rappeler une exigence que nous devons tous faire nôtre à l’endroit du
 
 <!-- p. 303 -->
-<!-- entete-page: — 303 — -->
 
 # Gouvernement, lequel se doit de nous transmettre suffisamment d’études d’impact pour que nous puissions appréhender les conséquences des réformes.
 
@@ -6704,7 +6404,6 @@ M. Hadrien Clouet (LFI - NUPES). M. Delaporte a raison de demander que nous puis
 # La commission rejette l’amendement.
 
 <!-- p. 304 -->
-<!-- entete-page: — 304 — -->
 
 # Amendement AS136 de M. Arthur Delaporte
 
@@ -6733,7 +6432,6 @@ Mme Katiana Levavasseur (RN). Je propose que, dans un délai de dix-huit mois à
 Mme Marie-Charlotte Garin (Ecolo - NUPES). Je propose que, dans un délai de six mois à compter de la promulgation de la loi, le Gouvernement remette au Parlement un rapport sur l’instauration, par conseiller de l’organisme référent, d’un ratio de demandeurs d’emploi de chacune des catégories ainsi que d’un ratio d’allocataires du revenu de solidarité active.
 
 <!-- p. 305 -->
-<!-- entete-page: — 305 — -->
 
 Le ratio idéal serait de quarante personnes par conseiller. Or, dans certains territoires, dont le « 93 », il est de 144, ce qui soulève des problèmes de qualité d’accompagnement pour les allocataires mais, aussi, de qualité de vie au travail pour les travailleurs sociaux, secteur qui peine à recruter et qu’il convient de revaloriser.
 
@@ -6758,7 +6456,6 @@ M. Pierre Dharréville (GDR - NUPES). Votre réforme aura des conséquences sur 
 M. Hadrien Clouet (LFI - NUPES). Cette demande de rapport est particulière en ce qu’elle requiert un bilan. Souvenons-nous de la fusion, en 2008, de l’Agence nationale pour l’emploi (ANPE) et de l’Association pour l’emploi dans l’industrie et le commerce (Assedic), visant à instaurer un seul métier de conseiller associant le conseil en placement et la gestion des droits. Dès lors que ce fut un échec, comment peut-on refuser un rapport tendant à éviter un même désastre social et humain ?
 
 <!-- p. 306 -->
-<!-- entete-page: — 306 — -->
 
 # Les expérimentations ont bien montré que personne n’est capable de mettre en place les 15 heures hebdomadaires et l’on constate, de surcroît, une augmentation des taux de sanction. Le service public de l’emploi doit être remis sur les rails.
 
@@ -6787,7 +6484,6 @@ Dans un délai de six mois à compter de la promulgation de la loi, le Gouvernem
 # Amendements de suppression AS55 de M. Arthur Delaporte, AS472 de Mme Marie-Charlotte Garin, AS571 de M. Jean-Hugues Ratenon, AS830 de M. Pierre Dharréville et AS1009 de M. Benjamin Saint-Huile
 
 <!-- p. 307 -->
-<!-- entete-page: — 307 — -->
 
 M. Arthur Delaporte (SOC). Cet article vise à assujettir l’ensemble des personnes inscrites à Pôle emploi à la signature d’un nouveau « contrat d’engagement », comportant un minimum de 15 heures d’activité hebdomadaire. Nous nous opposons à cette disposition qui fragilise le droit au RSA et qui risque d’accroître le non-recours.
 
@@ -6806,7 +6502,6 @@ M. Pierre Dharréville (GDR - NUPES). Cet article substitue au projet personnali
 Aussi, loin de répondre aux besoins des demandeurs d’emploi, il apparaît davantage comme une réponse stéréotypée qui, de surcroît, entretient la confusion entre le revenu de remplacement assurantiel qu’est l’allocation chômage et la prestation sociale de solidarité qu’est le RSA. Les conséquences sur la définition du « plan d’action » et de l’« offre raisonnable d’emploi » sont non négligeables et, telles que formulées, sont désavantageuses pour les personnes inscrites sur la liste des demandeurs d’emploi. Un déséquilibre dans le rapport entre les deux parties d’un éventuel contrat de travail est même possible, notamment du côté salarial.
 
 <!-- p. 308 -->
-<!-- entete-page: — 308 — -->
 
 # Enfin, nous passons d’un droit d’accompagnement à une obligation d’activité, laquelle n’est pas définie. Nous savons que ces logiques visant à occuper les gens sont assez sclérosantes.
 
@@ -6829,7 +6524,6 @@ Enfin, pour que le demandeur d’emploi puisse être l’acteur des différentes
 M. Didier Le Gac (RE). Nous revenons simplement à l’esprit du RMI et de la loi de 1988, qui rendait obligatoire la signature d’un contrat d’engagement réciproque. Celle-ci a d’ailleurs été dévoyée dès lors que l’insertion était évaluée à 20 % et qu’elle s’élève à 8 %. Nous maintenons le contrat tel qu’il existait et nous renforçons l’accompagnement. Il n’est pas question de 15 heures de travail
 
 <!-- p. 309 -->
-<!-- entete-page: — 309 — -->
 
 # obligatoire mais de 15 heures d’activité – non plus que d’uniformisation d’ailleurs puisque ces 15 heures seront fonction du diagnostic établi avec le bénéficiaire. Enfin, la loi de 1988 prévoyait également des sanctions.
 
@@ -6856,7 +6550,6 @@ Le second vise à évaluer l’efficacité des sanctions prises à l’encontre 
 # Avis défavorable.
 
 <!-- p. 310 -->
-<!-- entete-page: — 310 — -->
 
 Mme Astrid Panosyan-Bouvet (RE). M. Delaporte est professeur et sans doute connaît-il mieux que d’autres le profil des bénéficiaires du RSA. Nous savons que 16 % d’entre eux le perçoivent depuis dix ans et 42 %, ponctuellement ou durablement, depuis sept ans. Nous savons aussi combien les familles monoparentales sont concernées.
 
@@ -6877,7 +6570,6 @@ Si le texte précise que ce contrat mentionne les objectifs de résultat de l’
 Nous savons déjà que le Gouvernement ne mettra pas les moyens nécessaires pour garantir un réel accompagnement. En revanche, les allocataires du RSA subiront un renforcement du contrôle et des sanctions sans précédent, réalisé par un service public de l’emploi sous tension, pour des objectifs démagogiques, à rebours du bon sens et irréalistes. Nous souhaitons donc supprimer le contrat d’engagement unifié.
 
 <!-- p. 311 -->
-<!-- entete-page: — 311 — -->
 
 M. le rapporteur. Le contrat d’engagement constitue le socle de France Travail. Avec cette réforme, tous les demandeurs d’emploi auront la même base commune dans le cadre du nouveau contrat d’engagement – réciproque, j’insiste – qui remplacera les contrats actuels.
 
@@ -6902,7 +6594,6 @@ L’engagisme, qui a été instauré pour satisfaire les besoins de main-d’œu
 # La notion d’engagement est déjà inscrite dans notre droit. En outre, le parcours d’accompagnement et de recherche d’emploi que vous souhaitez est prévu dans le contrat d’engagement. Enfin, il ne s’agit pas d’imposer au bénéficiaire mais d’assurer la réciprocité entre lui et l’organisme référent. C’est la raison pour laquelle je suis favorable à l’ajout du mot « réciproque ».
 
 <!-- p. 312 -->
-<!-- entete-page: — 312 — -->
 
 # La commission rejette l’amendement.
 
@@ -6931,7 +6622,6 @@ M. le rapporteur. Je fais une distinction entre la base sur laquelle s’appuie 
 # Mon avis est donc défavorable.
 
 <!-- p. 313 -->
-<!-- entete-page: — 313 — -->
 
 # La commission rejette les amendements.
 
@@ -6960,7 +6650,6 @@ M. Nicolas Turquois (Dem). Nous examinons une série d’amendements destinés �
 # Amendement AS100 de M. Arthur Delaporte
 
 <!-- p. 314 -->
-<!-- entete-page: — 314 — -->
 
 # M. Arthur Delaporte (SOC). N’en déplaise à M. Turquois, les débats depuis hier sont intéressants et argumentés. Nous avons évité l’invective et les noms d’oiseaux.
 
@@ -6983,7 +6672,6 @@ Nous sommes en désaccord avec vous lorsque vous défendez la contractualisation
 Sous prétexte de les sortir rapidement de la précarité, on ne peut pas donner aux gens le strict minimum pour survivre. On doit proposer un accompagnement de qualité et faire mieux que leur laisser des miettes pour s’estimer quitte de notre rôle. C’est inadmissible d’entendre ça !
 
 <!-- p. 315 -->
-<!-- entete-page: — 315 — -->
 
 # M. Yannick Monnet (GDR - NUPES). Les propos de M. Di Filippo ne me choquent pas puisqu’ils s’inscrivent dans la continuité de la ligne que la droite a toujours défendue.
 
@@ -7010,7 +6698,6 @@ M. François Gernigon (HOR). Il est proposé de prendre par la main les bénéfi
 # La commission rejette l’amendement.
 
 <!-- p. 316 -->
-<!-- entete-page: — 316 — -->
 
 # L’amendement AS1348 de M. Benjamin Saint-Huile est retiré.
 
@@ -7033,7 +6720,6 @@ M. Arthur Delaporte (SOC). L’amendement AS92 vise à consacrer le consentement
 # M. le rapporteur. L’introduction de l’adjectif « réciproque » est de nature à lever les doutes et les craintes que vous pourriez nourrir quant à la place qu’occupera le demandeur d’emploi dans la définition de ses engagements.
 
 <!-- p. 317 -->
-<!-- entete-page: — 317 — -->
 
 Attention à ne pas tomber dans la caricature. Votre procès d’intention sur les contrats me met mal à l’aise vis-à-vis des travailleurs sociaux dont je rappelle qu’ils sont associés à leur élaboration. Ce sont de grands professionnels – il suffit d’en rencontrer pour s’en persuader.
 
@@ -7054,7 +6740,6 @@ En quoi le fait de dispenser une formation à un allocataire du RSA ou de lui de
 Comment les choses se passeront-elles finalement ? Vous avez l’habitude, comme moi, des administrations et vous savez qu’il faudra faire simple et efficace. On dira à la personne concernée : « vous avez intérêt à faire l’une des activités qu’on vous propose sinon on vous sucre le RSA ».
 
 <!-- p. 318 -->
-<!-- entete-page: — 318 — -->
 
 De nombreuses personnes au RSA que je rencontre dans ma permanence ont besoin d’un accompagnement non seulement dans la réinsertion mais aussi psychologique. Certains d’entre eux ne sont pas capables de travailler. C’est ce qui m’inquiète dans votre dispositif.
 
@@ -7079,7 +6764,6 @@ Pour M. Di Filippo, il n’y a aucune dignité dans les aides. C’est sans dout
 L’absence de libre consentement, sur lequel portait l’amendement précédent, peut être opposée juridiquement. Mon amendement vise à assurer que le contrat est adapté aux projets, aux besoins, et aux souhaits de l’individu. Cela ne coûte rien mais cela donne des garanties à des personnes qui sont déjà dans une situation de grandes vulnérabilité et précarité.
 
 <!-- p. 319 -->
-<!-- entete-page: — 319 — -->
 
 M. le rapporteur. Votre amendement est satisfait. Je vous renvoie à l’alinéa 10 aux termes duquel « le contrat d’engagement, élaboré en fonction des besoins du demandeur d’emploi, tient compte notamment de sa formation, de ses qualifications, de ses connaissances et compétences acquises au cours de ses expériences professionnelles et extra‑professionnelles, de sa situation personnelle et familiale ainsi que de la situation locale du marché du travail ».
 
@@ -7102,7 +6786,6 @@ Les personnes au RSA, avec 607 euros par mois, n’ont pas de quoi survivre. Lor
 # Mme Sandrine Rousseau (Ecolo - NUPES). La sortie du RSA ne peut pas se faire par la contrainte. Ce n’est pas en obligeant les bénéficiaires et leur conjoint à s’inscrire à Pôle emploi que vous y parviendrez. Il faut un accompagnement social et psychologique dès le début. Cela suppose des moyens et non de la contrainte.
 
 <!-- p. 320 -->
-<!-- entete-page: — 320 — -->
 
 # Je me demande qui délire. Qui délire lorsque vous imposez une obligation de travail ? Qui délire lorsque vous refusez d’indexer le RSA sur l’inflation ? Qui délire lorsque vous refusez la revalorisation de toutes les allocations ?
 
@@ -7127,7 +6810,6 @@ L’alinéa 5 permet à d’autres organismes que Pôle emploi – y compris des
 Il n’a par exemple pas à être contraint d’accepter que son parcours soit dégradé parce qu’un organisme privé, guidé par une logique lucrative, peut avoir intérêt à le placer vite dans un emploi qui ne lui correspond pas. C’est une question essentielle de liberté et de dignité.
 
 <!-- p. 321 -->
-<!-- entete-page: — 321 — -->
 
 Conseillère d’orientation et psychologue de profession, je sais qu’orienter de force ne fonctionne jamais. S’orienter, c’est forcément exercer sa liberté – certes en fonction de contraintes. On ne résoudra pas les problèmes d’emploi au détriment du libre engagement des personnes concernées.
 
@@ -7152,7 +6834,6 @@ M. Jocelyn Dessigny (RN). Il est important de pouvoir évaluer l’efficacité d
 # M. le rapporteur. Nous sommes d’accord sur le fond, mais pas sur la forme. Cette évaluation est déjà prévue au sein du réseau France Travail, puisque l’article 4 dispose qu’il revient à ce réseau « d’établir les indicateurs nécessaires au pilotage, au suivi et à l’évaluation de ces actions, et d’assurer la concertation sur les évaluations réalisées ainsi que sur les résultats observés ».
 
 <!-- p. 322 -->
-<!-- entete-page: — 322 — -->
 
 # Votre amendement est satisfait. Avis défavorable.
 
@@ -7179,7 +6860,6 @@ M. Pierre Dharréville (GDR - NUPES). Cet amendement vise à préciser que les m
 M. Fabien Di Filippo (LR). Je mets en garde au sujet des conséquences de cet amendement. Les dispositifs peuvent évoluer et l’on pourrait orienter davantage de personnes vers les missions locales – qui sont des structures associatives – ou vers de structures privées – qui peuvent tout à fait dispenser des bonnes formations, et sont parfois les seules à pouvoir le faire dans certains territoires. Dans ce cas, les mesures d’accompagnement du demandeur d’emploi ne pourraient pas être prises en compte au titre du contrat d’engagement.
 
 <!-- p. 323 -->
-<!-- entete-page: — 323 — -->
 
 # Cet amendement est donc relativement risqué et pourrait avoir des effets contraires à ceux recherchés.
 
@@ -7212,7 +6892,6 @@ M. Didier Le Gac (RE). Les conseillers professionnels de Pôle emploi, des missi
 # Vous avez indiqué que vous ne vouliez pas que les contrats d’engagement soient uniformes, mais vos nombreux amendements tendent à leur ajouter telle ou telle caractéristique obligatoire. Ce n’est pas très cohérent – d’autant plus que vous ne voulez pas de ce contrat.
 
 <!-- p. 324 -->
-<!-- entete-page: — 324 — -->
 
 # M. Arthur Delaporte (SOC). M. Le Gac cherche à faire de la provocation, car il a bien entendu compris qu’il s’agit d’un amendement de repli.
 
@@ -7239,7 +6918,6 @@ L’amendement AS319 prévoit quant à lui que le contrat d’engagement aide à
 # La rédaction actuelle recouvre déjà l’ensemble des aides pouvant être mobilisées par l’organisme référent afin de résoudre les difficultés de retour ou d’accès à l’emploi – que ce soit par le biais de l’accompagnement personnalisé, le cas échéant avec l’accès à la formation ou encore en levant l’ensemble des freins périphériques que nous avons évoqués.
 
 <!-- p. 325 -->
-<!-- entete-page: — 325 — -->
 
 # Demande de retrait.
 
@@ -7268,7 +6946,6 @@ Nous partageons l’objectif de stabilité et d’efficacité du parcours propos
 # M. le rapporteur. Nous préférons la notion de référent unique.
 
 <!-- p. 326 -->
-<!-- entete-page: — 326 — -->
 
 # Tout d’abord, ce dernier signe le contrat d’engagement réciproque, qu’il serait difficile d’élaborer avec plusieurs référents.
 
@@ -7297,7 +6974,6 @@ Le terme de référent principal répond aussi à la volonté de mettre en place
 # Mme Farida Amrani (LFI - NUPES). J’espère que nous adopterons cet amendement de manière unanime. Cela permettrait en effet d’obliger les structures d’accompagnement à recruter leurs conseillers de manière plus stable. Ces organismes ont actuellement beaucoup recours aux CDD, ce qui a pour effet un fort turnover.
 
 <!-- p. 327 -->
-<!-- entete-page: — 327 — -->
 
 M. Didier Le Gac (RE). C’est une discussion intéressante. M. Monnet nous disait précédemment qu’il était contre le contrat d’engagement réciproque car il serait uniforme. Cet amendement démontre le contraire, puisque l’on évoque à cette occasion la diversité des intervenants qui participent au réseau. Cela montre tout l’intérêt de ce contrat.
 
@@ -7324,7 +7000,6 @@ Le problème avec le contrat d’engagement réciproque est qu’on ne sait pas 
 # M. Sébastien Peytavie (Ecolo - NUPES). Cet amendement découle de l’inquiétude très sérieuse sur la capacité des équipes de France Travail à pouvoir accompagner décemment et dignement la vague des personnes en situation de handicap qui va rejoindre la liste de demandeurs d’emploi.
 
 <!-- p. 328 -->
-<!-- entete-page: — 328 — -->
 
 Ce projet de loi ne fournit en effet aucune garantie, que ce soit en matière financière, technique ou de ressources humaines, pour permettre à ces équipes de proposer un accompagnement de qualité, adapté au parcours de chacun des demandeurs d’emploi.
 
@@ -7345,7 +7020,6 @@ C’est précisément cette ambition qui est consolidée par le projet de loi, p
 Prenons l’exemple d’une fonction cruciale : l’accueil. Lorsque l’on reçoit une personne, on ne voit pas forcément qu’elle est en situation de handicap. Pourtant, il faut adapter l’accompagnement à tous les types de handicap. Cela passe par la formation. Nous pourrions nous-même tous suivre une formation aux
 
 <!-- p. 329 -->
-<!-- entete-page: — 329 — -->
 
 # questions de handicap et d’inclusion. La société n’est pas adaptée car elle n’est pas inclusive.
 
@@ -7372,7 +7046,6 @@ Nous souhaitons que les opérateurs des politiques de l’emploi soient tenus de
 # N’oublions pas que nous parlons de la vie quotidienne des gens qui sont privés d’emploi et d’insertion sociale. Les chômeurs ne sont pas responsables du chômage. Ils en sont seulement les victimes.
 
 <!-- p. 330 -->
-<!-- entete-page: — 330 — -->
 
 # C’est la raison pour laquelle je propose que les contrats d’engagement soient élaborés conjointement avec l’allocataire, et que ce dernier soit libre d’en débattre avec son référent unique.
 
@@ -7405,7 +7078,6 @@ S’il n’y a pas d’accès à la formation, on ne doit pas pouvoir retirer le
 # Nous proposons donc que France Travail élabore un contrat complet tenant compte de l’ensemble de ces éléments et qu’il ne soit pas possible de revenir sur les droits des personnes si cet organisme n’a lui-même pas rempli ses obligations.
 
 <!-- p. 331 -->
-<!-- entete-page: — 331 — -->
 
 # M. le rapporteur. Vous avez raison. Tout cela est pris en compte dans la définition des freins périphériques. Il s’agira d’être vigilant sur l’application du dispositif. L’amendement est satisfait.
 
@@ -7430,7 +7102,6 @@ M. le rapporteur. L’article 2 prévoit qu’un plan d’action élaboré conjo
 Le champ des activités qui peuvent être prévues dans le plan d’action est très large afin de s’adapter à la situation de la personne – comme son éloignement de l’emploi, ses éventuelles difficultés sociales ou son degré d’autonomie. C’est ce que l’on appelle les freins périphériques.
 
 <!-- p. 332 -->
-<!-- entete-page: — 332 — -->
 
 Le demandeur d’emploi doit s’impliquer pour être l’acteur des différentes étapes de recherche, de définition et d’aboutissement de son projet professionnel, notamment grâce à l’aide de son conseiller référent. Cela se traduit par une mobilisation du demandeur d’emploi qui passe par des engagements concrets, dont le respect peut être observé notamment à travers son assiduité et sa participation active, en fonction de sa situation – il n’y a là rien de choquant.
 
@@ -7449,7 +7120,6 @@ M. Philippe Juvin (LR). Vous êtes dans la contradiction et l’inconséquence l
 M. Nicolas Turquois (Dem). Nous débattons ici du cœur du sujet. Chacun conviendra que le fait de percevoir le RSA dans la durée est un drame social. Pour empêcher ce drame, il faut d’abord faire en sorte que les différents acteurs de l’emploi travaillent mieux ensemble : c’était l’objet de l’article 1er. L’article 2 développe ensuite la notion d’engagement. Certaines personnes sont tellement éloignées de l’emploi, durablement, qu’il peut y avoir du mou dans la corde : nous devons alors la tenir fermement en définissant un cadre, qui contient une partie volontaire et une partie d’engagement réciproque. Le fait de prévoir des sanctions peut sembler contradictoire, mais il faut maintenir cette tension pour développer un accompagnement, construire progressivement une relation de confiance et inciter les bénéficiaires à s’engager sur un chemin vers l’emploi.
 
 <!-- p. 333 -->
-<!-- entete-page: — 333 — -->
 
 M. Arthur Delaporte (SOC). Je le répète, monsieur Juvin, l’engagement premier est celui de la collectivité vis-à-vis de l’allocataire. Concrètement, la collectivité va chercher une personne précaire et prend un engagement envers elle : elle recherche les moyens, le parcours permettant de favoriser son insertion. C’est ce qu’on appelle de l’accompagnement social. Il y a une réciprocité dans la mesure où l’allocataire prend aussi des engagements, mais lui n’a pas d’obligation de résultat. Quant à vous, vous concevez la réciprocité à l’envers : vous la percevez comme un moyen de taper l’allocataire.
 
@@ -7464,7 +7134,6 @@ M. Yannick Monnet (GDR - NUPES). Nous n’avons jamais dit que nous étions cont
 # * * *
 
 <!-- p. 334 -->
-<!-- entete-page: — 334 — -->
 
 ## 4. Réunion du mardi 19 septembre 2023 à 21 heures 30 (article 2 [suite])
 
@@ -7497,7 +7166,6 @@ M. Paul Christophe, rapporteur pour les titres Ier et II. Vous voulez engager la
 #### (1) https://videos.assemblee-nationale.fr/video.13849762_6509f42eb333e.commission-des-affaires-sociales-- projet-de-loi-pour-le-plein-emploi-suite-19-septembre-2023
 
 <!-- p. 335 -->
-<!-- entete-page: — 335 — -->
 
 Nous sommes là au cœur de ce que nous contestons dans ce projet de loi. Vous voulez supprimer la qualité et le statut de demandeur d’emploi : c’est la philosophie du texte. Or le statut de demandeur d’emploi permet d’avoir des droits : en le supprimant, vous enlèverez ces droits. Vous allez constituer une sorte de liste pour la réserve de main-d’œuvre des entreprises, au sein de laquelle vous pourrez créer à votre guise de nouvelles catégories, de façon très opaque, alors qu’il en résultera forcément une incidence sur le calcul du chômage. Par ailleurs, nous dit le ministre, lorsque le plein emploi sera atteint – en tout cas sur le plan des chiffres –, il faudra débattre de la nature des allocations, ce qui est une porte ouverte pour la fusion de certaines prestations. Ce qui se passe est grave.
 
@@ -7514,7 +7182,6 @@ M. Arthur Delaporte (SOC). Nous proposons de retirer les mentions relatives à l
 M. Pierre Dharréville (GDR - NUPES). Ces termes, qui sont extrêmement infantilisants pour les personnes concernées et difficiles à apprécier, doivent être supprimés. Dans la rédaction actuelle, il est question des « engagements du demandeur d’emploi, parmi lesquels son assiduité et sa participation active ». Il y aurait donc d’autres engagements, qu’on ne connaît pas : vous établissez la moitié d’une liste, alors que vous avez expliqué qu’il fallait faire une liste complète ou s’abstenir. Je suis pour qu’on fasse confiance, comme vous l’avez souvent dit lors de nos discussions, à celles et ceux qui devront appliquer la réforme. Il n’est donc pas nécessaire d’ajouter ces mentions infantilisantes.
 
 <!-- p. 336 -->
-<!-- entete-page: — 336 — -->
 
 M. le rapporteur. Sans surprise, nous n’avons pas la même lecture. La rédaction actuelle fait référence au contrat, qui stipulera les engagements pris de manière concertée, et je ne vois pas ce qu’il y a d’infantilisant quand on écrit que ce contrat prévoit l’assiduité et la participation du demandeur d’emploi. On ne trompe ainsi personne.
 
@@ -7531,7 +7198,6 @@ M. Pierre Dharréville (GDR - NUPES). M. Le Gac a une lecture bien singulière d
 Mme Anne Bergantz (Dem). Vous nous accusez souvent, depuis le début des débats, de stigmatiser les demandeurs d’emploi, mais je trouve que c’est précisément ce que vous faites à l’égard des professionnels qui travaillent auprès d’eux et des bénéficiaires du RSA, parce que vous n’avez pas confiance en leur aptitude à faire un diagnostic, à évaluer les situations, à établir un échange avec les personnes et à construire un contrat d’engagements réciproques. Le projet de loi définit un cadre visant à promouvoir un accompagnement intensif, quand c’est possible, et rapide, parce qu’on sait que plus on intervient rapidement, mieux c’est.
 
 <!-- p. 337 -->
-<!-- entete-page: — 337 — -->
 
 # Il faut faire confiance aux demandeurs d’emploi et aux bénéficiaires du RSA, mais aussi aux professionnels qui les accompagnent.
 
@@ -7546,7 +7212,6 @@ Mme Sandrine Rousseau (Ecolo - NUPES). J’aimerais savoir ce que veut dire une 
 M. Yannick Monnet (GDR - NUPES). Ce projet de loi, excusez-moi, relève un peu du café du commerce : on a le sentiment que vous y avez mis tous vos préjugés. Si vous vous donnez la peine de proposer un alinéa relatif à l’assiduité et à la participation active, c’est que vous estimez qu’il y a un problème en matière d’accompagnement, mais sur quoi vous reposez-vous ? Quand je lis cette disposition, je comprends que vous considérez que le manque d’assiduité et de participation active est une des raisons pour lesquelles la réintégration professionnelle souhaitée ne se produit pas. C’était, d’ailleurs, un peu ce que voulait dire le Président de la République lorsqu’il a déclaré, avec beaucoup de mépris, qu’il n’y avait qu’à traverser la rue pour trouver du boulot. Concrètement, sur quoi vous fondez-vous pour penser que c’est le manque d’assiduité et de participation active qui constitue un frein ? Donnez-nous, pour que nous puissions travailler sérieusement, des éléments factuels en ce sens. Sinon, nous allons en rester à une discussion de café du commerce, où l’on explique que les chômeurs sont des feignants et que s’ils n’ont pas de travail, c’est bien leur faute.
 
 <!-- p. 338 -->
-<!-- entete-page: — 338 — -->
 
 # M. le rapporteur. Je vous laisse la responsabilité de l’idée selon laquelle les chômeurs seraient des feignants : ce ne sont pas du tout les termes que nous employons.
 
@@ -7567,7 +7232,6 @@ Mme Christine Le Nabour (RE). Je vais vous dire quelle est la différence avec l
 # Mme Farida Amrani (LFI - NUPES). L’assiduité, selon moi, désigne le fait d’être présent mais, si je comprends bien l’exemple qui vient d’être donné, il y aurait aussi, pour vous, une dimension qualitative. Un jeune qui n’est pas intéressé par l’emploi qui lui est proposé, parce qu’il ne lui convient pas ou que ce n’est pas du tout ce qu’il cherche, ne respecterait donc pas votre critère.
 
 <!-- p. 339 -->
-<!-- entete-page: — 339 — -->
 
 # Mme Christine Le Nabour (RE). Non, c’est une question d’activité.
 
@@ -7588,7 +7252,6 @@ M. le rapporteur. J’ai rappelé tout à l’heure que notre ambition était de
 S’agissant plus précisément du présent amendement, un accompagnement spécifique des demandeurs en situation de handicap sera réalisé par les organismes spécialisés, qui ont l’expertise pour le faire, même si l’objectif est que l’ensemble des personnels puisse réaliser convenablement un tel accompagnement. Par ailleurs, les devoirs de ces demandeurs tiendront nécessairement compte de leurs éventuelles contraintes.
 
 <!-- p. 340 -->
-<!-- entete-page: — 340 — -->
 
 # À ce stade, j’émets donc un avis défavorable à votre amendement.
 
@@ -7615,7 +7278,6 @@ Alors que la conciliation entre la vie professionnelle et la vie personnelle est
 # Vous rendez-vous compte de l’angoisse dans laquelle on va plonger les parents de familles monoparentales qui sont allocataires du RSA ? Je vous demande vraiment de les exonérer de l’obligation d’assiduité dans le cadre du contrat d’engagement. Ayez l’humanité de prendre en considération les difficultés de ces mères.
 
 <!-- p. 341 -->
-<!-- entete-page: — 341 — -->
 
 M. le rapporteur. Il sera tout à fait possible, en application de l’alinéa 10, d’adapter les engagements du demandeur d’emploi, dont son assiduité, en fonction de sa situation personnelle et familiale. Dans l’exemple que vous avez donné, une exonération serait tout à fait justifiée. Vous faites signe que non, mais cela voudrait dire que le travailleur social ne serait pas capable d’apprécier la situation : un peu de sérieux, quand même, vous grossissez le trait à l’excès. Cela fait partie des cas, le ministre l’a rappelé lors de son audition, dans lesquels le fait d’avoir manqué un rendez-vous pourra se justifier. Votre raccourci hâtif vous sert peut-être à draguer un électorat, mais il vous conduit très loin du texte.
 
@@ -7630,7 +7292,6 @@ Mme Sandrine Rousseau (Ecolo - NUPES). L’économiste Hélène Périvier a mont
 Mme Danielle Simonnet (LFI - NUPES). Je propose que, dans le prochain projet de loi de finances, nous votions à l’unanimité un amendement accordant les moyens aux collectivités de mettre en œuvre un véritable service public de la petite enfance opposable. Cela offrirait une solution à toutes les mères isolées qui demandent une place en crèche. Dans le budget de l’an dernier, vous avez asphyxié les collectivités, qui ont vu leurs dotations diminuer. Avec le projet de loi de programmation budgétaire que nous allons examiner, vous allez encore les saigner.
 
 <!-- p. 342 -->
-<!-- entete-page: — 342 — -->
 
 M. Arthur Delaporte (SOC). « Entre le maître et le serviteur, c’est la liberté qui opprime et la loi qui affranchit », affirmait Lacordaire. Il y a ici un enjeu d’émancipation. Lorsqu’on maintient un cadre flou, on fait assumer à l’agent l’appréciation de la situation. Notre rôle est de protéger les familles monoparentales. Pourquoi ne pas prévoir que le parent qui assume seul la garde des enfants n’a pas à remplir un certain nombre d’engagements ? Allons au bout de la logique.
 
@@ -7653,7 +7314,6 @@ Mme Sandrine Rousseau (Ecolo - NUPES). L’amendement AS476 vise à supprimer l�
 Vous voulez imposer 15 heures d’activité obligatoires aux allocataires du RSA quelle que soit leur situation : mère isolée, agriculteur ayant subi une mauvaise récolte, chômeur... Cet ajout vient du Sénat. Mme Gruny, sénatrice de l’Aisne, avait expliqué que ces activités seraient constituées par toute action concourant à l’insertion, par exemple du bénévolat – on est ainsi en train d’inventer le bénévolat forcé – ou de la formation, y compris des mises en situation de travail ou du recrutement par simulation. Les expérimentations en cours dans les départements comprennent des stages, qui constituent bel et bien, quoi que vous en pensiez, une forme de travail. Le ministre a affirmé qu’on pourrait aussi passer le permis de conduire ou prendre soin de soi, ce qui est peut-être pire. En effet, pour aider les gens à prendre soin d’eux, vous les menacez de leur retirer tout revenu. J’appelle cela de la torture et de l’indignité.
 
 <!-- p. 343 -->
-<!-- entete-page: — 343 — -->
 
 M. le rapporteur. Le plan d’action visé à l’alinéa 9 est l’élément structurant du contrat. Il est élaboré et signé par le demandeur d’emploi avec son organisme référent. Ces activités permettront à l’intéressé de retourner vers l’emploi et vers la dignité, au lieu d’être cantonné aux minima sociaux et de se trouver assigné à résidence. Je suis évidemment défavorable la suppression de ce plan. En revanche, il vous sera proposé une série d’amendements qui visent à assouplir la durée de 15 heures.
 
@@ -7666,7 +7326,6 @@ M. Jocelyn Dessigny (RN). Il faut définir l’activité et son objet. S’il s�
 M. Hadrien Clouet (LFI - NUPES). Monsieur le rapporteur, le bénévolat forcé, la formation par la mise en situation de travail, le recrutement par simulation ou les stages ne semblent pas vous choquer ni vous paraître hors de propos. Si toutes ces actions peuvent être demandées aux allocataires, cela signifie que le travail gratuit est autorisé. J’espère qu’il s’agit d’une erreur. Nous sommes tous d’accord pour lutter contre l’isolement en invitant les personnes à effectuer des activités, mais vous n’aiderez jamais qui que ce soit en supprimant son revenu mensuel de 608 euros. Ce sera pourtant l’une des conséquences de votre texte.
 
 <!-- p. 344 -->
-<!-- entete-page: — 344 — -->
 
 M. Arthur Delaporte (SOC). Monsieur le rapporteur, si une personne inscrite à Pôle emploi, qui ne perçoit pas l’allocation d’aide au retour à l’emploi, suit une formation agréée, pourquoi se contenterait-elle de toucher le RSA et ne demanderait-elle pas à bénéficier de la rémunération des formations de Pôle emploi (RFPE) ? Ces prestations sont-elles, ou non, complémentaires ?
 
@@ -7685,7 +7344,6 @@ M. Hadrien Clouet (LFI - NUPES). Cet amendement vise, non pas à faire de la for
 M. Philippe Juvin (LR). Selon le modèle d’Emmaüs, une aide est toujours apportée en contrepartie d’une activité. La solidarité active ne se limite pas à la redistribution ; elle a aussi pour objet de favoriser le retour à l’emploi. Nous souhaitons que toute personne qui en est capable travaille. C’est pourquoi nous souhaitons préciser que le droit au bénéfice du RSA appelle un devoir, qui est de participer à 15 heures d’activité ou de formation. J’aurai toujours une préférence pour celui qui travaille ou qui cherche du travail par rapport à l’assisté professionnel.
 
 <!-- p. 345 -->
-<!-- entete-page: — 345 — -->
 
 M. le rapporteur. S’agissant du premier amendement, je rappelle que l’allocataire du RSA bénéficie, grâce à son statut de demandeur d’emploi, du financement de sa formation. Il n’est donc pas nécessaire d’abonder le compte personnel de formation.
 
@@ -7716,7 +7374,6 @@ M. Arthur Delaporte (SOC). Cet amendement vise à ce que l’on ne mentionne pas
 # Amendement AS694 de M. Arthur Delaporte
 
 <!-- p. 346 -->
-<!-- entete-page: — 346 — -->
 
 M. Arthur Delaporte (SOC). Il s’agit de supprimer la fin de la première phrase de l’alinéa 9, qui serait rédigé ainsi : « 3° Un plan d’action, précisant les objectifs d’insertion sociale ou professionnelle. » On conserverait ainsi les dispositions initiales du texte tout en retirant la référence à la durée hebdomadaire d’activité d’au moins 15 heures, qui est inapplicable. Dans une note de la Fondation Jean-Jaurès que nous avons publiée avec quelques collègues, nous avons montré que les 15 à 20 heures représentent un budget pharaonique, qui n’est pas soutenable. Le milliard d’euros annoncé par le ministre à l’horizon 2027 ne suffira déjà pas à gérer l’inscription automatique des allocataires du RSA. À titre de comparaison, le contrat d’engagement jeune (CEJ), dont bénéficie à 300 000 personnes pendant une durée de six mois, représente un coût d’environ 600 millions. Chers collègues de la majorité, soyez raisonnables et réalistes.
 
@@ -7735,7 +7392,6 @@ M. Benjamin Saint-Huile (LIOT). Je serai sans doute assez seul en soutenant cet 
 Tout le monde a déjà souligné qu’avec 607 euros, on ne fait que survivre. Le groupe LIOT ne remettra cependant pas en cause ce montant, qui est un socle acquis, un revenu d’assistance. Nous croyons à la capacité d’un engagement réciproque, qui est du reste la philosophie du CEJ. Cela revient à dire que l’engagement volontaire dans un contrat d’engagement réciproque pourrait ouvrir droit à un accompagnement renforcé et – chose qui ne figure pas dans l’amendement pour en préserver la recevabilité – à une bonification de l’allocation. Vous choisiriez ainsi de recourir à la carotte plutôt qu’au bâton et permettriez à ceux qui veulent s’engager dans une reprise d’activité de le faire avec force, sans fragiliser pour autant ceux qui perçoivent 607 euros, et ce serait là une forme d’équilibre.
 
 <!-- p. 347 -->
-<!-- entete-page: — 347 — -->
 
 Cette proposition, que je serai sans doute seul à défendre, permettrait d’assurer la solidarité nationale, qui est un droit pour les personnes en grande difficulté, tout en donnant à certains l’envie de reprendre une activité et de s’engager dans le cadre d’une certaine réciprocité.
 
@@ -7748,7 +7404,6 @@ M. Hadrien Clouet (LFI - NUPES). M. Saint-Huile est, en effet, de moins en moins
 Mme Christine Le Nabour (RE). Je souscris pleinement à l’exposé des motifs de l’amendement, car le CEJ a été évalué par l’Inspection générale des affaires sociales (Igas). Il est vrai que 40 % seulement des bénéficiaires atteignent le seuil de 15 heures, car certaines situations ne permettent pas d’atteindre cet objectif, ou du moins sans une certaine progressivité. Vous oubliez cependant de dire que 89 % des jeunes plébiscitent la mise en activités, et que les conseillers ont la même opinion. En outre, les activités sont diverses et peuvent être aussi de nature culturelle et sportive, ou comprendre par exemple des ateliers de reprise confiance en soi. Il faut toutefois tenir compte de la situation particulière de certaines personnes. Le rapporteur nous en dira sans doute plus tout à l’heure en soutenant son amendement.
 
 <!-- p. 348 -->
-<!-- entete-page: — 348 — -->
 
 M. Yannick Monnet (GDR - NUPES). M. Saint-Huile n’est plus du tout seul et une synthèse s’opère entre ses propos et ceux qu’a tenus tout à l’heure M. Le Gac. Cet amendement, qui serait pour nous un amendement de repli, définit l’activité et le besoin d’accompagnement, dans une démarche volontaire – comme vous venez de le dire tous les deux. Cette disposition éviterait de figer les choses autour d’une activité très mal définie, et donc susceptible de soulever des problèmes d’interprétation : vous vous enlèveriez ainsi une belle épine du pied, car il n’est pas facile de mettre en œuvre 15 heures d’activité pour tout le monde quand on ne sait pas de quoi il s’agit ! Non seulement donc l’amendement nous ferait gagner du temps, mais il clarifierait également la notion d’activité.
 
@@ -7767,7 +7422,6 @@ Je suis heureux que nos collègues de la NUPES aient réagi et j’aurais voulu 
 Par ailleurs, monsieur le rapporteur, vous n’avez pas répondu à ma question : comment les 15 à 20 heures d’activité des allocataires du RSA sont-elles compatibles avec la RFPE ? En effet, lorsqu’on suit une formation, on ne touche plus le RSA.
 
 <!-- p. 349 -->
-<!-- entete-page: — 349 — -->
 
 # M. le rapporteur. Je souscris à votre objectif d’assouplissement et je vous renvoie donc à l’amendement AS1483 que je présenterai tout à l’heure. Pour le reste, nous n’écrasons pas le droit existant.
 
@@ -7788,7 +7442,6 @@ Mme Astrid Panosyan-Bouvet (RE). Je retire mon amendement. En effet, je reprocha
 # M. Pierre Dharréville (GDR - NUPES). Depuis l’origine de ce projet de loi, où il s’agissait d’imposer une contrepartie aux bénéficiaires du RSA et à certaines personnes privées d’emploi, une évolution est intervenue, substituant à cette logique une logique d’activité. Il faudrait aller au bout de cette démarche et vous convertir définitivement et complètement à la logique de l’accompagnement.
 
 <!-- p. 350 -->
-<!-- entete-page: — 350 — -->
 
 Nous contestons l’obligation de 15 à 20 heures d’activité introduite par le Sénat – qui n’a, du reste, rien inventé et s’est contenté de l’inscrire dans la loi. Cette durée a-t-elle été choisie parce qu’elle représente la moitié d’un temps plein et qu’elle se traduirait alors par la moitié d’un Smic ? C’était sans doute la démarche de départ, mais vous avez vu que ça ne marcherait pas et vous ne l’avez pas assumé, et cela d’autant moins que les entreprises ne sont pas toujours prêtes à accueillir des gens et qu’elles souhaitent avoir un personnel formé – mieux vaut, d’ailleurs, quand on occupe un emploi, y être formé.
 
@@ -7801,7 +7454,6 @@ M. Jocelyn Dessigny (RN). Comme je l’ai déjà dit, les demandeurs d’emploi 
 M. Victor Catteau (RN). Mon amendement vise à supprimer la conditionnalité du RSA à une durée minimale d’activité, et cela pour plusieurs raisons. Tout d’abord, vous allez, avec ce projet de loi, demander à des personnes qui ont parfois travaillé des années de faire des « activités » – dont la définition reste en outre assez floue – pour obtenir précisément ce pourquoi ils ont cotisé. Vous allez également augmenter de façon exponentielle le portefeuille des conseillers
 
 <!-- p. 351 -->
-<!-- entete-page: — 351 — -->
 
 # Pôle emploi – qui changeront d’ailleurs de nom. Nous voulons donc supprimer la fin de cet alinéa, qui n’a aucune raison de figurer dans ce texte de loi.
 
@@ -7822,7 +7474,6 @@ M. Stéphane Viry (LR). N’oublions pas, dans le RSA, la lettre A ! À force de
 En second lieu, chers collègues de la majorité, la refonte du RSA figurait dans le programme de campagne du président Macron, et prévoyait, sauf erreur, 15 à 20 heures d’activité pour le bénéficiaire. Il ne faut pas être pusillanimes et savoir où vous voulez aller.
 
 <!-- p. 352 -->
-<!-- entete-page: — 352 — -->
 
 M. Pierre Dharréville (GDR - NUPES). Certes, quelques évolutions ont eu lieu, et elles ne sont pas forcément négatives, même si elles ne vont pas assez loin. Nous proposons, pour notre part, de supprimer complètement la référence aux 15 à 20 heures. En effet, monsieur le rapporteur, vous ne dites pas que l’amendement que vous allez défendre prévoit l’application de ce dispositif « si cela s’avère adapté à la situation particulière du demandeur d’emploi et aux difficultés qu’il rencontre ». Vous maintenez donc la durée de 15 à 20 heures, moyennant une petite condition. Peut-être s’agit-il d’un petit arrangement entre amis auquel nous n’avons pas été conviés – et j’ignore alors si cela satisfera les députés du groupe Les Républicains. Toujours est-il que cela ne supprime pas la référence aux 15 heures inscrite dans le texte par le Sénat. Or, cette référence est inadaptée, notamment parce que les agents auront en face d’eux des personnes singulières, auxquelles il faut faire des propositions singulières.
 
@@ -7835,7 +7486,6 @@ M. Hadrien Clouet (LFI - NUPES). L’intervention de M. Viry est en effet très 
 # Mme Christine Le Nabour (RE). Monsieur Viry, il s’agissait en effet d’une promesse présidentielle, mais un principe de réalité s’est imposé depuis lors, au vu des difficultés mises en lumière par l’expérimentation du CEJ. Vous avez par
 
 <!-- p. 353 -->
-<!-- entete-page: — 353 — -->
 
 ailleurs souligné l’importance de l’activité et, de fait, comme je l’ai déjà dit, 89 % des jeunes plébiscitent cette mise en activité et 132 000 sur les 330 000 en contrat d’engagement jeune, soit 40 %, parviennent à accomplir leurs 15 heures d’activité, ce qui montre que ce n’est pas complètement impossible.
 
@@ -7858,7 +7508,6 @@ Mme Michèle Peyron (RE). Mon amendement vise à préciser les dispositions intr
 M. François Gernigon (HOR). Il importe en effet d’adapter l’accompagnement des personnes en fonction de leur situation et de permettre une progressivité.
 
 <!-- p. 354 -->
-<!-- entete-page: — 354 — -->
 
 # M. Arthur Delaporte (SOC). L’amendement n’évoque en rien une telle progressivité et sa rédaction est un peu spécieuse. Si nous l’avions proposé, vous auriez ironisé en arguant que l’adaptation va de soi.
 
@@ -7883,7 +7532,6 @@ M. Benjamin Saint-Huile (LIOT). J’étais tenté de féliciter le rapporteur po
 # M. Juvin est bien plutôt attaché au caractère irréaliste du texte : en effet, il ne sera pas possible, dans bien des cas, d’imposer 15 heures d’activité. Il place ainsi la majorité, à qui je souhaite bien du plaisir, dans une position intenable.
 
 <!-- p. 355 -->
-<!-- entete-page: — 355 — -->
 
 M. Marc Ferracci (RE). Cet amendement correspond précisément à l’esprit du programme présidentiel. Nous avons eu l’occasion de dire pendant la campagne électorale que les 15-20 heures d’activité ne sont pas adaptées à des personnes en trop grande difficulté.
 
@@ -7906,7 +7554,6 @@ M. Pierre Dharréville (GDR - NUPES). Afin de clarifier un texte encore moins li
 Mme Fanta Berete (RE). Afin de tenir compte des points de vue exprimés sur les contraintes, il s’agit de compléter l’alinéa 9 par la phrase suivante : « La durée hebdomadaire d’activité est modulable en fonction de l’évolution du projet et des besoins du demandeur d’emploi ». Néanmoins, compte tenu de la discussion que nous venons d’avoir, je le retire.
 
 <!-- p. 356 -->
-<!-- entete-page: — 356 — -->
 
 # M. Nicolas Turquois (Dem). Nous sommes attachés à la notion de progressivité, donc, de montée en puissance de l’accompagnement afin de tendre vers l’employabilité.
 
@@ -7933,7 +7580,6 @@ Selon le Préambule de la Constitution de 1946, « tout être humain qui, en rai
 # M. Arthur Delaporte (SOC). Nous proposons d’instaurer un plafond à 20 heures d’activité.
 
 <!-- p. 357 -->
-<!-- entete-page: — 357 — -->
 
 # M. le rapporteur. Avis défavorable à l’ensemble de ces amendements. Je vous invite à retravailler ces questions pour la séance publique.
 
@@ -7966,7 +7612,6 @@ Sous peine de constituer un délit de travail dissimulé, ces heures ne peuvent 
 # Comme nous avons pu l’observer en visitant des agences de Pôle emploi, des entreprises peu scrupuleuses utilisent ce public en formation et en découverte professionnelle comme une véritable main-d’œuvre.
 
 <!-- p. 358 -->
-<!-- entete-page: — 358 — -->
 
 # À vous de nous rassurer en faisant voter cet amendement et en répondant à la question que je ne cesse de poser sur la rémunération des formations de Pôle emploi.
 
@@ -7993,7 +7638,6 @@ M. le rapporteur. Évitons les procès d’intention en soupçonnant une volont�
 # Avis défavorable.
 
 <!-- p. 359 -->
-<!-- entete-page: — 359 — -->
 
 M. Hadrien Clouet (LFI - NUPES). Nous ne vous disons pas que vous souhaitez instaurer le travail gratuit mais que le cadre légal qui est posé le permet. Une obligation d’activité qui conditionne une allocation dans le cadre d’un rapport de subordination à un organisme dont les personnes dépendent pour vivre, cela ressemble tout de même beaucoup à un travail sans salaire.
 
@@ -8020,7 +7664,6 @@ Mme Sandrine Rousseau (Ecolo - NUPES). Le dispositif que vous décrivez s’insc
 # M. Arthur Delaporte (SOC). Il s’agit de s’assurer, d’une part, que le consentement du signataire du contrat d’engagement est libre, éclairé et exprès et, d’autre part, que les actions prévues dans ledit contrat sont légitimes, adaptées et pertinentes.
 
 <!-- p. 360 -->
-<!-- entete-page: — 360 — -->
 
 # M. le rapporteur. L’amendement est satisfait par le contrat d’engagement tel qu’il est défini par le texte.
 
@@ -8049,7 +7692,6 @@ M. Arthur Delaporte (SOC). L’amendement a pour objet de limiter à six mois la
 M. Arthur Delaporte (SOC). Le même argument aurait pu valoir pour le jeune qui cherche à s’insérer. Pourquoi avoir limité à six mois la durée dans le CEJ ? Les possibilités de renouvellement et de dérogation que vous mettez en avant sont très marginales. La durée est en moyenne inférieure à six mois, selon l’Igas, à cause des sorties d’emploi.
 
 <!-- p. 361 -->
-<!-- entete-page: — 361 — -->
 
 # Sans limitation de la durée, l’allocataire du RSA pourra participer vingt-cinq fois à l’atelier de coaching personnel au fil des ans.
 
@@ -8082,7 +7724,6 @@ Si vraiment toute personne dont le mode de vie n’est pas dans la norme doit ê
 # Puis, suivant l’avis du rapporteur, la commission rejette successivement les amendements AS118 et AS108 de M. Arthur Delaporte.
 
 <!-- p. 362 -->
-<!-- entete-page: — 362 — -->
 
 # Amendement AS556 de M. Hadrien Clouet
 
@@ -8113,7 +7754,6 @@ M. Arthur Delaporte (SOC). Il s’agit d’ajouter un alinéa aux termes duquel 
 # Selon l’étude de la direction de la recherche, des études, de l’évaluation et des statistiques de janvier 2023, « RSA : parmi les bénéficiaires fin 2018, deux sur cinq ont travaillé en 2019 », 40 % des allocataires occupent un emploi au cours des mois suivant la perception de la prestation.
 
 <!-- p. 363 -->
-<!-- entete-page: — 363 — -->
 
 # Il est absurde de contraindre des personnes à la réalisation d’heures d’activité alors qu’elles sont déjà dans une démarche d’insertion professionnelle.
 
@@ -8146,7 +7786,6 @@ M. Yannick Monnet (GDR - NUPES). Pour rendre le contrat d’engagement plus opé
 # Mme Katiana Levavasseur (RN). L’amendement vise à tenir compte de la situation médicale. La santé est primordiale, en particulier dans la vie professionnelle. Il ne faut pas négliger le frein que peut représenter une santé défaillante dans la recherche ou la reprise d’un emploi.
 
 <!-- p. 364 -->
-<!-- entete-page: — 364 — -->
 
 Certes, les qualifications et les expériences comptent mais certains métiers pouvant être exercés à 25 ans ne le sont plus forcément à 50, ou plus difficilement. Certains travailleurs ne sont ainsi plus en état physique de reprendre une activité qui était pourtant le cœur de leur métier. La situation personnelle du demandeur est une notion trop large, il faut spécifier la santé.
 
@@ -8167,7 +7806,6 @@ Mme Astrid Panosyan-Bouvet (RE). J’espère que mon amendement sera adopté. Il
 Près de la moitié des proches aidants font part de leur fatigue et de leur impression de se sacrifier. Il est inhumain d’imposer 15 heures d’activité à des personnes sans emploi qui aident un proche. Notre pays compte 11 millions de proches aidants. Près d’un demi-million d’entre eux, en majorité des femmes, passe 34 heures ou plus par semaine à s’occuper d’un conjoint, d’un parent ou d’un enfant en raison de son état de santé, de son âge ou d’une situation de handicap.
 
 <!-- p. 365 -->
-<!-- entete-page: — 365 — -->
 
 M. le rapporteur. Nous partageons tous la volonté de porter une attention particulière aux proches aidants. C’est la raison pour laquelle nous avons hier ajouté la situation de proche aidant parmi les critères d’orientation et d’accompagnement social. Le contrat d’engagement doit évidemment prendre en considération ces critères.
 
@@ -8198,7 +7836,6 @@ S’agissant des besoins en matière d’aménagement de l’ergonomie du poste 
 # Mme Sandrine Dogor-Such (RN). Le demandeur d’emploi doit se sentir écouté. Le contrat d’engagement ne doit donc pas prendre en compte les seuls paramètres techniques mais aussi les demandes, projets et ambitions du demandeur d’emploi, sinon celui-ci ne tiendra pas ses engagements, sera radié et ne réussira donc pas à revenir vers l’emploi.
 
 <!-- p. 366 -->
-<!-- entete-page: — 366 — -->
 
 # M. le rapporteur. Ces éléments sont déjà pris en compte dans le contrat d’engagement. Avis défavorable.
 
@@ -8235,7 +7872,6 @@ Nous souhaitons tous accélérer la prise en charge des demandeurs d’emploi ma
 # Mme Farida Amrani (LFI - NUPES). Il est crucial de rétablir l’équilibre du contrat d’engagement au profit du demandeur d’emploi.
 
 <!-- p. 367 -->
-<!-- entete-page: — 367 — -->
 
 Par cet amendement, nous souhaitons que chaque demandeur d’emploi soit informé des modalités de recours contre l’État lorsque celui-ci échoue à remplir sa mission d’accompagnement. Selon la logique coercitive et comptable du texte, une personne privée d’emploi serait coupable de ne pas s’investir suffisamment pour trouver un emploi. La réalité est tout autre : alors que l’État échoue à créer des emplois de qualité et ne tient pas sa promesse d’un accompagnement adapté aux besoins, la responsabilité est sans cesse rejetée sur les demandeurs d’emploi. Ceux-ci doivent pouvoir faire valoir leurs droits et être informés des possibilités de recours. Le contrat d’engagement doit être pleinement réciproque.
 
@@ -8258,7 +7894,6 @@ M. Nicolas Turquois (Dem). Depuis deux jours, vous déplorez le manque d’agent
 # * * *
 
 <!-- p. 368 -->
-<!-- entete-page: — 368 — -->
 
 ## 5. Réunion du mercredi 20 septembre 2023 à 9 heures 30 (article 2 [suite])
 
@@ -8285,7 +7920,6 @@ Mme Marie-Charlotte Garin (Ecolo - NUPES). Mon amendement est issu d’une propo
 #### (1) https://videos.assemblee-nationale.fr/video.13851567_650a9d4c5bb4d.commission-des-affaires-sociales-- examen-du-projet-de-loi-pour-le-plein-emploi-suite-20-septembre-2023
 
 <!-- p. 369 -->
-<!-- entete-page: — 369 — -->
 
 # Suivant l’avis du rapporteur, la commission rejette les amendements.
 
@@ -8312,7 +7946,6 @@ M. Arthur Delaporte (SOC). Cet amendement de repli vise à empêcher d’imposer
 # M. Arthur Delaporte (SOC). L’élaboration est certes conjointe, mais à la fin, ce n’est pas l’allocataire qui tranche. C’est là qu’est le problème. Le texte prévoit qu’il en élabore une, pas qu’il peut choisir de l’accepter ou non.
 
 <!-- p. 370 -->
-<!-- entete-page: — 370 — -->
 
 # La commission rejette l’amendement.
 
@@ -8339,7 +7972,6 @@ Cet amendement de repli vise à garantir la possibilité de rejeter au moins une
 # Avis défavorable.
 
 <!-- p. 371 -->
-<!-- entete-page: — 371 — -->
 
 M. Pierre Dharréville (GDR - NUPES). L’alinéa 12 dispose : « le contrat d’engagement définit les éléments constitutifs de l’offre raisonnable d’emploi que le demandeur d’emploi est tenu d’accepter ». Le contrat fixe donc les termes de l’offre d’emploi qu’il sera ensuite obligé d’accepter, même en cas de différences d’appréciation.
 
@@ -8360,7 +7992,6 @@ Le rapport de la commission d’enquête relative aux révélations des Uber Fil
 Il faut préserver le droit du demandeur d’emploi et de l’allocataire du RSA en recherche d’emploi à l’emploi salarié. Nul ne doit être soumis à une pression visant à lui faire accepter n’importe quel boulot pourri dans le cadre de l’autoentrepreuneuriat, sous contrat précaire, sans aucune protection, sous peine de radiation.
 
 <!-- p. 372 -->
-<!-- entete-page: — 372 — -->
 
 # M. le rapporteur. L’alinéa 12 commence bien par : « Si le projet professionnel du demandeur d’emploi comporte la recherche d’une activité salariée ». L’ORE devra donc tenir compte de ce critère.
 
@@ -8391,7 +8022,6 @@ M. Nicolas Turquois (Dem). Pour aller chercher les personnes les plus éloignée
 # M. Hadrien Clouet (LFI - NUPES). L’amendement pose la question de la signification de l’ORE, sous l’angle des obligations imposées aux allocataires du RSA et aux usagers du service public de l’emploi dans leur parcours.
 
 <!-- p. 373 -->
-<!-- entete-page: — 373 — -->
 
 Ces obligations peuvent être vues de deux façons. La première, dont procède le texte, voit dans les critères opposables aux demandeuses et aux demandeurs d’emploi un moyen de boucher les trous du marché du travail. Plus longtemps la personne est inscrite à Pôle emploi, plus sa valeur est révisée à la baisse, sans tenir compte de son parcours et de ses besoins sociaux. Tous les six mois, en vertu d’une clause de revoyure, on dégrade la valeur de la personne sur le marché du travail.
 
@@ -8412,7 +8042,6 @@ M. Yannick Monnet (GDR - NUPES). Nous souhaitons rétablir la notion de salaire 
 # M. le rapporteur. Nous aussi, à tel point que nous légiférons à droit constant sur ce point. Nous ne modifions en rien l’article L. 5411-6-1 du code du travail, qui fait bien référence au niveau de salaire attendu.
 
 <!-- p. 374 -->
-<!-- entete-page: — 374 — -->
 
 M. Pierre Dharréville (GDR - NUPES). Monsieur le rapporteur, vous venez vous-même d’introduire une nuance, passée un peu inaperçue. On passe du « salaire attendu » au « niveau de salaire attendu ». Cette nuance aura son importance dans la réalité concrète.
 
@@ -8441,7 +8070,6 @@ Nous proposons de garantir le respect de la volonté du demandeur d’emploi dan
 M. Didier Le Gac (RE). Chers collègues de la NUPES, vos amendements démontrent surtout votre niveau de défiance à l’égard des agents du service public de Pôle emploi et des missions locales, dont vous vous faisiez pourtant les porte-parole hier.
 
 <!-- p. 375 -->
-<!-- entete-page: — 375 — -->
 
 Le contrat d’engagement réciproque est signé entre un demandeur d’emploi ou bénéficiaire du RSA et un conseiller. Croyez-vous que celui-ci lui imposera un emploi, une zone géographique, un secteur d’activité ? À l’évidence non ! Une discussion a lieu ; elle aboutit à un diagnostic et à une confrontation. Faites confiance aux agents du service public dont c’est le métier d’accompagner les bénéficiaires du RSA.
 
@@ -8466,7 +8094,6 @@ Quant à la notion de niveau de salaire, je maintiens qu’elle est distincte de
 # En l’état, l’article L. 5411-6-1 mentionne bien le « niveau de salaire attendu ». Vérifiez. Vous nous faites un faux procès, ce qui n’est pas très sympathique. Nous légiférons à droit constant et conservons cette formulation.
 
 <!-- p. 376 -->
-<!-- entete-page: — 376 — -->
 
 Mme Monique Iborra (RE). J’ai rédigé en 2013, ce qui remonte à loin, certes, un rapport d’information sur Pôle emploi et le service public de l’emploi, que je remercie M. Delaporte d’avoir mentionné hier, même s’il m’est parfois difficile de l’écouter jusqu’au bout.
 
@@ -8487,7 +8114,6 @@ Vous dites faire confiance aux agents de Pôle emploi pour ne pas chercher à ma
 Si, comme nous, vous ne doutez pas que les agents de Pôle emploi n’imposeront pas, par une sorte de sadisme, des conditions de travail dégradées, inscrivez dans la loi, en adoptant le présent amendement, l’impossibilité de renégocier le contrat d’engagement en défaveur du demandeur d’emploi. Il faut une garantie pour protéger le demandeur d’emploi et combler le déséquilibre entre les deux parties lors de l’établissement du contrat d’engagement.
 
 <!-- p. 377 -->
-<!-- entete-page: — 377 — -->
 
 # M. le rapporteur. Nous faisons confiance aux travailleurs sociaux et aux salariés de Pôle emploi pour proposer des offres d’emploi toujours plus favorables.
 
@@ -8512,7 +8138,6 @@ Mme Sophie Taillé-Polian (Ecolo - NUPES). Tout ce que nous examinons là, ce so
 # Depuis de nombreuses années, leur capacité d’autonomie dans leur travail et de gestion humaine des personnes qui sont dans leur portefeuille est complètement entravée et réglementée. Elle est régie par deux considérations : un
 
 <!-- p. 378 -->
-<!-- entete-page: — 378 — -->
 
 nombre élevé de personnes à gérer, qui pèse sur leur capacité à calibrer humainement les réponses, et des obligations imposées dans le cadre d’une gestion par les chiffres de tout ce dont nous discutons. Dire qu’ils auront une marge de manœuvre humaine est faux, hélas.
 
@@ -8537,7 +8162,6 @@ Ce dont nous parlons est bien une « assurance » chômage. Quand on a une assur
 # Amendement AS875 de M. Yannick Monnet
 
 <!-- p. 379 -->
-<!-- entete-page: — 379 — -->
 
 M. Yannick Monnet (GDR - NUPES). J’imagine que la majorité acquiesce aux propos de Mme Valentin. Pas nous. C’est d’ailleurs un point de divergence entre nous : à gauche, nous demeurons avec une certaine constance opposés à la loi Sarkozy d’août 2008, alors qu’un certain nombre de membres de la majorité s’y sont apparemment ralliés. Chacun son parcours politique et sa cohérence. Nous, nous continuons à la combattre car nous pensons qu’elle est le pire outil pour amener les gens à l’emploi.
 
@@ -8562,7 +8186,6 @@ M. Hadrien Clouet (LFI - NUPES). Autre problème, le contrôle de l’ORE relèv
 # Amendement AS739 de Mme Katiana Levavasseur
 
 <!-- p. 380 -->
-<!-- entete-page: — 380 — -->
 
 Mme Katiana Levavasseur (RN). L’amendement vise à imposer à l’organisme référent une obligation de juste suivi des demandeurs d’emploi, qui se sentent trop souvent abandonnés dans leurs démarches. Si les demandeurs doivent respecter des engagements, l’organisme, lui, doit avoir une responsabilité accrue et faire le maximum pour les aider.
 
@@ -8597,7 +8220,6 @@ M. Arthur Delaporte (SOC). Mon amendement, élaboré avec le Collectif Handicaps
 M. Pierre Dharréville (GDR - NUPES). Nous insistons sur cette question. Je précise par ailleurs que la radiation d’une personne qui refuserait de signer ou d’actualiser le contrat qui lui est proposé débouchera sur une exclusion de droits : cela soulève des questions en cascade auxquelles nous devrons répondre.
 
 <!-- p. 381 -->
-<!-- entete-page: — 381 — -->
 
 Mme Danielle Simonnet (LFI - NUPES). Nous devons absolument exempter les personnes aidantes de l’obligation de signer un contrat d’engagement et d’effectuer 15 heures hebdomadaires. Je vous garantis qu’elles effectuent déjà bien plus ! Vous avez reconnu qu’il n’est pas possible de ne pas tenir compte de leur situation, alors adoptez ces amendements.
 
@@ -8628,7 +8250,6 @@ Mme Danielle Simonnet (LFI - NUPES). L’amendement vise à exempter des obligat
 # La commission rejette l’amendement.
 
 <!-- p. 382 -->
-<!-- entete-page: — 382 — -->
 
 # Amendement AS805 de M. Fabien Di Filippo
 
@@ -8649,7 +8270,6 @@ M. Fabien Di Filippo (LR). Vous prenez toujours les exemples qui vous arrangent,
 M. Pierre Dharréville (GDR - NUPES). L’amendement vise à redéfinir les conditions dans lesquelles un demandeur d’emploi pourrait être sanctionné en cas de refus répété d’une offre d’emploi, en précisant quelles doivent être les principales caractéristiques de cette offre. Il s’agit d’écrire le droit de manière un peu plus protectrice.
 
 <!-- p. 383 -->
-<!-- entete-page: — 383 — -->
 
 # Suivant l’avis du rapporteur, la commission rejette l’amendement.
 
@@ -8674,7 +8294,6 @@ M. Arthur Delaporte (SOC). Toutes les études montrent que les sanctions n’ont
 # Mme Sophie Taillé-Polian (Ecolo - NUPES). L’augmentation permanente des contrôles et des sanctions à l’encontre des personnes privées d’emploi ne fonctionne pas, et provoque une paupérisation massive. Mais vous refusez de rompre avec ce système. Si vous voulez favoriser l’insertion, il faut changer de logiciel.
 
 <!-- p. 384 -->
-<!-- entete-page: — 384 — -->
 
 M. Stéphane Viry (LR). Il faut arrêter de dire que le système repose sur des sanctions à tout-va : en pratique, il y a très peu de sanctions. Par nature, un contrat comporte des obligations réciproques, une procédure de contrôle et de sanction. Si l’on est contre, il faut abandonner le principe du contrat.
 
@@ -8695,7 +8314,6 @@ Vous dites que c’est un contrat d’engagement réciproque. Mais dès lors que
 M. Nicolas Turquois (Dem). Plutôt que de lire des notes, je préfère parler de mon expérience. Quand on est élu local, on accompagne des personnes en grande difficulté. On essaye d’aborder la personne dans sa globalité. Parfois, elle ne sait pas exactement vers quels métiers se tourner et on doit la guider. La sanction n’est pas formalisée : elle consiste à ne plus accompagner la personne si elle ne se mobilise pas. C’est cette démarche globale qu’appliquent déjà les missions locales et qu’il faut généraliser aux différents acteurs de l’emploi.
 
 <!-- p. 385 -->
-<!-- entete-page: — 385 — -->
 
 M. François Ruffin (LFI - NUPES). Ne faisons pas comme si le RSA fonctionnait : ce n’est pas le cas. Seules sept personnes sur dix ayant droit au RSA y ont recours – il faudrait rendre son attribution automatique, et c’était d’ailleurs une promesse du Président de la République – et seules quatre sur dix ayant droit à un accompagnement en bénéficient réellement. Ce ne sont pas les allocataires qui sont défaillants, c’est l’État et les départements et ce sont eux qui devraient se voir appliquer des sanctions.
 
@@ -8716,7 +8334,6 @@ M. Arthur Delaporte (SOC). Vous nous accusez de racisme de classe, monsieur Vinc
 # Nous sommes tous sensibles aux situations d’extrême précarité. C’est pourquoi l’anti-intellectualisme de M. Turquois, qui préfère parler des gens qu’il rencontre, est insupportable. Je vous garantis qu’il y a aussi des universitaires qui démontrent que les sanctions freinent l’accès aux droits.
 
 <!-- p. 386 -->
-<!-- entete-page: — 386 — -->
 
 M. Nicolas Turquois (Dem). Vous parliez de la personne que vous avez rencontrée à Bordeaux : l’un des enjeux de ce projet de loi est justement de faire travailler les différents opérateurs de l’emploi ensemble afin que l’information soit partagée et que les démarches administratives, qui sont particulièrement stressantes, ne soient réalisées qu’une seule fois. Et les chercheurs vous confirmeront que la déclaration de ressources est l’une des étapes les plus angoissantes pour les demandeurs du RSA. Un des objectifs du texte est de faciliter cela.
 
@@ -8737,7 +8354,6 @@ Mme Sophie Taillé-Polian (Ecolo - NUPES). Les règles qui s’imposent à ces p
 # M. Nicolas Turquois (Dem). Le fait qu’il y ait autant de personnes au RSA et en situation de grande dépendance est un scandale. Pour aller chercher ces personnes, pour les aider, le projet de loi entend faire davantage travailler ensemble
 
 <!-- p. 387 -->
-<!-- entete-page: — 387 — -->
 
 les différents acteurs de l’emploi ; il aborde l’ensemble des problématiques, notamment celle de la petite enfance, traitée à l’article 10 ; il consacre davantage de moyens à l’accompagnement. Ce n’est peut-être pas suffisant, mais nous avons la volonté de soutenir leurs projets et cela n’avait pas été fait jusqu’à présent.
 
@@ -8764,7 +8380,6 @@ Mme Sandrine Dogor-Such (RN). L’objet de l’amendement est d’éviter les ra
 Mme Clémentine Autain (LFI - NUPES). Nous sommes presque ravis d’entendre la voix d’un membre du Rassemblement national. Vous avez déposé très peu d’amendements. Vous prétendez être les représentants et les défenseurs du peuple, mais on ne vous entend pas sur un projet qui vise à contrôler davantage les
 
 <!-- p. 388 -->
-<!-- entete-page: — 388 — -->
 
 # plus pauvres et à rendre leur vie encore plus difficile. Vous êtes d’accord pour fustiger la politique dite de l’assistanat et de remise en cause des minima sociaux. Les masques tombent, clairement. Ce projet vous met mal à l’aise.
 
@@ -8791,7 +8406,6 @@ M. le rapporteur. Cet amendement revient sur l’articulation systématique, ins
 Mme Michèle Peyron (RE). Le Sénat a prévu que France Travail, lorsqu’il est l’organisme référent, propose, s’il y a lieu, au président du conseil départemental la radiation de la liste des bénéficiaires du RSA pour les motifs prévus aux articles L. 5412-1 et L. 5412-2 du code du travail, lesquels définissent la gestion de la liste des demandeurs d’emploi. Or la radiation de la liste des bénéficiaires du RSA intervient après une période où la personne ne perçoit plus l’allocation, le cas
 
 <!-- p. 389 -->
-<!-- entete-page: — 389 — -->
 
 # échéant pour des raisons extérieures. Pour bénéficier à nouveau de ce droit, il faut déposer une nouvelle demande et procéder à une nouvelle instruction.
 
@@ -8818,7 +8432,6 @@ M. Philippe Juvin (LR). Madame Keke, dans un débat politique, on peut nourrir d
 # Par ailleurs, qui paye pour le RSA ? Tout le monde, y compris les salariés les plus modestes. Il faut donc instaurer une contrepartie. Or, par cet amendement, vous entendez supprimer toute contrepartie : vous considérez que le RSA est un acquis. Nous estimons que c’est un droit dont on peut bénéficier en contrepartie de devoirs.
 
 <!-- p. 390 -->
-<!-- entete-page: — 390 — -->
 
 M. Hadrien Clouet (LFI - NUPES). Chacun parle en fonction de son histoire et de son expérience. Le collègue qui vient de dire qu’il y aurait du racisme de classe sur nos bancs, ce qui est une vue de l’esprit, joue avec un délit. S’il y a une politique de classe dans notre pays, c’est bien celle qui supprime l’impôt de solidarité sur la fortune et non celle qui entend secourir les gens au RSA. Nous jugeons votre texte moralement inacceptable, et nous le disons. Ce ne sont pas des personnes qui sont qualifiées d’immondes.
 
@@ -8841,7 +8454,6 @@ M. Yannick Monnet (GDR - NUPES). On ne peut pas dire que jusqu’à maintenant, 
 # Amendement AS104 de M. Arthur Delaporte
 
 <!-- p. 391 -->
-<!-- entete-page: — 391 — -->
 
 M. Arthur Delaporte (SOC). Cet amendement de repli vise à ce qu’une mesure de suppression du RSA ne puisse intervenir qu’après une mesure de suspension, et non de manière alternative. Autrement dit, nous vous proposons une progressivité de la sanction.
 
@@ -8868,7 +8480,6 @@ M. Arthur Delaporte (SOC). Mon amendement de repli vise à supprimer la possibil
 Mme Rachel Keke (LFI - NUPES). Par cet amendement, nous souhaitons rendre impossible la suppression du versement du RSA aux victimes de violences conjugales, qui sont un problème majeur de notre société. Cent dix-huit femmes ont été tuées par leur compagnon ou ex-compagnon en 2022. On ne peut pas ne pas en tenir compte dans les décisions politiques importantes. Les victimes de féminicides souffrent pour la plupart d’entre elles d’une grande précarité économique et
 
 <!-- p. 392 -->
-<!-- entete-page: — 392 — -->
 
 # d’isolement. Leur retirer le RSA les plonge dans l’horreur et risque d’entraîner un surcroît de violences. La société doit les protéger.
 
@@ -8897,7 +8508,6 @@ Mme Clémentine Autain (LFI - NUPES). Nous proposons de supprimer la possibilit�
 M. Didier Le Gac (RE). Vous persistez à ne réclamer que des droits et aucun devoir. L’esprit de la loi de 1988 qui a instauré le revenu minimum d’insertion (RMI) conciliait les deux. Ce qui est immonde, ce n’est pas d’instaurer un devoir, à savoir l’engagement dans des actions d’insertion, c’est que des personnes soient, depuis dix ans ou plus, allocataires du RSA sans bénéficier
 
 <!-- p. 393 -->
-<!-- entete-page: — 393 — -->
 
 # d’aucun suivi personnel. On leur donne une allocation universelle, on se donne bonne conscience, tant pis si elles sont assignées dans une trappe à précarité !
 
@@ -8924,7 +8534,6 @@ M. Arthur Delaporte (SOC). Cet amendement vise à supprimer la possibilité que 
 Nous voulons supprimer la possibilité de sanction accordée aux missions locales, d’une part car cela risque de détruire la relation de confiance nouée entre leurs agents et les jeunes, et d’autre part parce que le RSA est le seul filet de sécurité des jeunes : sans cela, ils passeront de la pauvreté à l’extrême pauvreté. Vous nous reprochez de ne pas vouloir de devoirs, mais depuis six ans, vous n’en avez jamais imposé aucun aux entreprises dont vous avez massivement baissé les impôts ! Là, il ne s’agit pas de 560 euros, mais de plusieurs millions ! L’aide pour vous est un
 
 <!-- p. 394 -->
-<!-- entete-page: — 394 — -->
 
 # coût lorsqu’elle s’adresse aux plus précaires, mais un investissement lorsqu’elle est en faveur des plus riches.
 
@@ -8947,7 +8556,6 @@ L’amendement vise à ce que les missions locales aient le pouvoir exclusif de 
 M. Hadrien Clouet (LFI - NUPES). Les missions locales ne sont pas des usines destinées à boucher les trous en remettant très rapidement les jeunes dans l’emploi, mais des instances dédiées à la citoyenneté sociale, alors que vous continuez à refuser aux jeunes le droit au RSA. Plutôt que d’opérer un contrôle, voire de suspendre un revenu, elles doivent favoriser le droit à exister en faisant le point sur les problèmes de santé, de formation et de qualification des jeunes ainsi que sur leurs ambitions professionnelles, et les accompagner jusqu’au point où ils pourront s’émanciper par eux-mêmes. C’est précisément parce qu’elles n’ont pas d’aspect disciplinaire et ne procèdent pas à des radiations ou à des contrôles qu’elles permettent aux jeunes de se réaliser. En Haute-Garonne par exemple – situation que Mme Monique Iborra connaît bien –, la mission locale envoie un bus chercher les jeunes dans les petites communes du Comminges pour les aider !
 
 <!-- p. 395 -->
-<!-- entete-page: — 395 — -->
 
 Mme Christine Le Nabour (RE). Vous ne citez que partiellement le rapport de l’Igas, qui juge le régime de sanctions inefficace et inadapté, « même si son principe est bien accepté par les conseillers », car il est complexe et trop lent. Pour rencontrer presque chaque semaine les conseillers dans la mission locale de ma circonscription, je confirme que le problème tient d’abord à la lenteur des sanctions, au cumul et à la situation des mineurs. Ne mélangez donc pas tout, ne dites pas que les missions locales ne demandent pas de sanctions, qui pourraient être aussi un outil de remobilisation.
 
@@ -8966,7 +8574,6 @@ M. le rapporteur. Le projet de loi ne fait pas évoluer le droit en vigueur sur 
 M. Arthur Delaporte (SOC). Selon le rapport de l’Igas que vous avez cité, « l’UNML précise d’ailleurs que la qualification de la sortie du jeune en “sanction” ne peut en outre intervenir que lors de l’exclusion définitive du jeune soit à la troisième sanction et encore sans pouvoir connaître le motif de cette troisième sanction ». Le régime est donc très différent : le projet de loi généralisera l’exclusion à la première sanction, pas la troisième ! Le régime des sanctions va
 
 <!-- p. 396 -->
-<!-- entete-page: — 396 — -->
 
 # donc être encore durci par rapport à un système déjà décrit par les missions locales comme impossible à évaluer et lacunaire.
 
@@ -8987,7 +8594,6 @@ Je poursuis la lecture du rapport de l’Igas : « lors de ces enquêtes dans le
 M. Philippe Juvin (LR). Cette discussion de fond est très intéressante. Certains continuent à prétendre que le RSA devrait être versé sans aucune contrepartie : que l’on cherche un travail ou non, que l’on se bouge toute la journée pour se sortir d’une situation chaotique ou que l’on reste toute la journée à manger des chips les fesses sur le canapé, cela ne fait aucune différence. Le contribuable, qui paie le RSA, aurait donc une obligation unilatérale, alors que celui qui reçoit le RSA n’en aurait aucune ? Nous croyons – et c’est une vraie différence entre nous – que le bénéficiaire du RSA, aussi modeste que soit le niveau de ce dernier, a lui aussi des obligations.
 
 <!-- p. 397 -->
-<!-- entete-page: — 397 — -->
 
 # La commission rejette l’amendement.
 
@@ -9010,7 +8616,6 @@ M. Arthur Delaporte (SOC). Nous aurions pu travailler en commun à cette rédact
 Mme Sandrine Dogor-Such (RN). En quarante ans, les missions locales ont acquis, en matière d’insertion socioprofessionnelle des jeunes, une expérience et même une expertise, s’agissant d’un public aux besoins spécifiques. Malgré l’autosatisfaction du Gouvernement, le nombre de jeunes hors études, apprentissage et emploi reste très élevé – près d’un million en France. Or, tel qu’il nous est présenté, le projet France Travail mutualise moins qu’il ne met en concurrence sur le segment qui nous intéresse, France Travail et France Travail Jeunes. Un demandeur d’emploi de 16 à 25 ans pourrait ainsi se présenter à l’un ou l’autre de
 
 <!-- p. 398 -->
-<!-- entete-page: — 398 — -->
 
 # ces guichets, alors que la recherche d’emploi dans cette tranche d’âge s’inscrit bien souvent dans un contexte social qui doit être pris en compte globalement.
 
@@ -9035,7 +8640,6 @@ Je reprends ma lecture du rapport de l’Igas : « Le conseiller pourrait ainsi 
 M. Yannick Monnet (GDR - NUPES). Cet amendement de repli vise à ce que les organismes privés accompagnant les jeunes bénéficiaires du CEJ soient à but non lucratif. En effet, dans certains secteurs du social, l’intervention d’organismes à but lucratif – je ne citerai pas de noms – a été une catastrophe. L’ouverture à la concurrence doit donc être limitée aux organismes à but non lucratif
 
 <!-- p. 399 -->
-<!-- entete-page: — 399 — -->
 
 # car, en faisant le choix du secteur concurrentiel, vous renoncerez à la qualité de l’accompagnement au profit des bénéfices que ces organismes peuvent en tirer.
 
@@ -9056,7 +8660,6 @@ Cette mesure est disproportionnée et contradictoire. Disproportionnée, car il 
 # Le Gouvernement n’a toujours pas de politique d’envergure pour la jeunesse, mais seulement trois mots : contrôle, sanction et hypocrisie. L’amendement tend donc à supprimer la possibilité de sanctions pesant sur l’allocation.
 
 <!-- p. 400 -->
-<!-- entete-page: — 400 — -->
 
 Mme Sophie Taillé-Polian (Ecolo - NUPES). La jeunesse de notre pays est en grande souffrance, qu’il s’agisse de la jeunesse étudiante, de la jeunesse salariée, qui souffre énormément de la précarité, et, bien sûr, des jeunes qui ne sont ni en emploi, ni en études, ni en formation (Neet).
 
@@ -9075,7 +8678,6 @@ Si donc une décision de sanction est prise, c’est parce qu’ils ont manqué 
 Mme Sophie Taillé-Polian (Ecolo - NUPES). Et lorsqu’on leur aura retiré cela, que leur proposera-t-on ? Une fois admis le constat d’échec, que se passera-t-il pour ces jeunes en grande difficulté et en grande rupture ? Vous ne leur proposez rien. Certains jeunes sont certes en situation d’échec, mais vous faites peser toute la responsabilité sur eux sans rien prévoir d’autre.
 
 <!-- p. 401 -->
-<!-- entete-page: — 401 — -->
 
 La directrice de la mission locale de mon territoire me dit que, s’agissant des 15 heures hebdomadaires, elle ne sait pas quoi proposer à ces jeunes si éloignés du travail. Elle n’arrive pas à trouver des intervenants, ni à construire des activités en lien avec leurs attentes. Ne niez pas la réalité et essayons plutôt de recréer des liens, au lieu de punir et de sanctionner.
 
@@ -9094,7 +8696,6 @@ Comment pouvez-vous envisager de supprimer l’allocation de 500 euros qui va av
 M. Philippe Juvin (LR). Avec 5 millions de chômeurs et alors que toutes les entreprises nous disent qu’elles cherchent en vain à embaucher, la vraie question est de savoir comment sortir de cette situation absurde. En proposant que l’allocation mensuelle ne puisse « en aucun cas être suspendue ou supprimée », l’amendement AS1020 crée, sans le dire, le revenu universel. C’est un autre débat :
 
 <!-- p. 402 -->
-<!-- entete-page: — 402 — -->
 
 # parlons-en ! Mais lorsqu’une allocation mensuelle est soumise à des obligations, ces obligations doivent être remplies. Rendre impossible la suppression de l’allocation quelle que soit l’attitude de la personne qui la touche ne peut pas fonctionner.
 
@@ -9117,7 +8718,6 @@ Concrètement, l’ensemble des prescripteurs habilités de l’insertion par l�
 La disposition dont il est question permettrait aux prescripteurs de procéder à ces prescriptions sans cette convention conclue préalablement. Il est essentiel de maintenir ce système de conventionnement afin de garantir que les prescripteurs soient en capacité d’assumer les obligations légales et réglementaires liées à ce dispositif, qu’il s’agisse de s’assurer en amont de sa pertinence, d’assurer un lien avec la structure d’accueil, de procéder à une évaluation, ou d’assumer certaines responsabilités qui lui incombent en matière d’accidents du travail et de maladies professionnelles et de responsabilité civile.
 
 <!-- p. 403 -->
-<!-- entete-page: — 403 — -->
 
 M. Arthur Delaporte (SOC). Merci, monsieur le rapporteur, pour cet amendement et pour la clarté de votre explication. Je saisis cette occasion pour répéter ma question d’hier à propos de la rémunération des formations de Pôle emploi (RFPE). Sachant qu’une personne engagée dans une PMSMP conservera sa rémunération antérieure, par exemple la RFPE, pouvez-vous me confirmer qu’une personne percevant le RSA qui suivra une formation entrera dans le régime de RFPE ?
 
@@ -9138,7 +8738,6 @@ Permettez-moi un petit calcul : le salaire horaire minimum étant de 11,52 euros
 M. Fabien Di Filippo (LR). Avec de tels raisonnements, il ne nous restera plus dans quelques années que nos yeux pour pleurer sur le décrochement de notre pays. Nous parlons ici d’actions de formation et d’insertion professionnelle, avec lesquelles il n’y a pas lieu de lier le montant du RSA.
 
 <!-- p. 404 -->
-<!-- entete-page: — 404 — -->
 
 Certaines personnes disent qu’elles n’ont tout simplement pas envie de travailler. Elles veulent rester chez elles avec l’argent public qui leur est versé – 480 euros voilà quelques années, passés à 500, puis 570 et aujourd’hui 600 euros, auxquels s’ajoutent diverses autres aides, pour le logement par exemple. Je ne dis pas que l’on vit bien avec 600 euros, mais considérez-vous qu’il soit acceptable de les prendre sans vouloir travailler ? Dites-le clairement.
 
@@ -9159,7 +8758,6 @@ Nous y avons, du reste, tous intérêt : vous parce que vous êtes convaincus qu
 Monsieur Di Filippo, on ne peut pas légiférer par l’anecdote – à moins de considérer que tous les allocataires du RSA sont des gens qui ne veulent pas travailler, ce qui n’est pas le cas. Les études sociologiques montrent que les personnes éloignées de l’emploi et abîmées par l’inactivité tiennent un discours de l’honneur : il leur est plus facile de dire qu’elles ne veulent pas travailler que
 
 <!-- p. 405 -->
-<!-- entete-page: — 405 — -->
 
 # d’avouer qu’elles sont en difficulté face au travail. Légiférer par l’anecdote, tirer une phrase de son contexte pour l’ériger en règle, c’est du populisme. Ce n’est pas acceptable.
 
@@ -9184,7 +8782,6 @@ Mme Sophie Taillé-Polian (Ecolo - NUPES). La loi fixe en effet des principes g�
 Nous savons qu’Emmanuel Macron et le Gouvernement adorent lancer des expérimentations, des concertations, des grands débats, des cahiers de doléances dont ils n’ont finalement que faire. Mais en l’occurrence, il est question de radier des personnes qui perçoivent une allocation 50 % inférieure au seuil de pauvreté !
 
 <!-- p. 406 -->
-<!-- entete-page: — 406 — -->
 
 # M. le rapporteur. Avis défavorable.
 
@@ -9213,7 +8810,6 @@ M. Jean-Hugues Ratenon (LFI - NUPES). Nous proposons la suppression de l’alin�
 # M. le rapporteur. Avis défavorable.
 
 <!-- p. 407 -->
-<!-- entete-page: — 407 — -->
 
 # M. Arthur Delaporte (SOC). Cet amendement vise d’une certaine manière à protéger 1 900 000 foyers allocataires, et plus de 3 millions de personnes en incluant les enfants.
 
@@ -9236,7 +8832,6 @@ Selon les acteurs de l’insertion, il faudrait 4 milliards d’euros par an pou
 M. le rapporteur. Une telle évaluation relève des missions dévolues au comité national France Travail mais aussi au Parlement, au titre des travaux de la mission d’évaluation et de contrôle des lois de financement de la sécurité sociale ou à partir des différents documents budgétaires. De plus, la loi se fonde sur une montée en charge progressive qu’il conviendra d’accompagner. Avis défavorable.
 
 <!-- p. 408 -->
-<!-- entete-page: — 408 — -->
 
 # M. Yannick Neuder (LR). Vouloir lutter contre la fraude, cela n’a rien d’infamant et ne signifie pas que l’on stigmatise une partie de la population.
 
@@ -9261,7 +8856,6 @@ Le Gouvernement a annoncé le lancement d’une expérimentation tendant à ce q
 # Cette description, dont le contenu précis sera déterminé par décret en Conseil d’État, peut notamment traiter de l’environnement de travail – bruit, luminosité, accessibilité – ainsi que des modalités éventuelles d’organisation du poste, tel que le recommandait le rapport de préfiguration de France Travail.
 
 <!-- p. 409 -->
-<!-- entete-page: — 409 — -->
 
 M. Pierre Dharréville (GDR - NUPES). Mon amendement, issu de propositions formulées par le Collectif Handicaps, vise également à préciser que les offres d’emploi doivent être enrichies d’éléments décrivant l’environnement de travail de l’entreprise et du poste ainsi que des modalités éventuelles d’organisation du poste pour aider le demandeur d’emploi à se positionner sur les offres qui lui correspondent.
 
@@ -9284,7 +8878,6 @@ M. Yannick Monnet (GDR - NUPES). D’abord, cessez de tout renvoyer à des expé
 M. Arthur Delaporte (SOC). S’engager dans des activités de formation a un coût qu’on ne peut pas demander à un bénéficiaire du RSA d’assumer. La nation doit se fixer pour objectif la prise en charge intégrale et sans délai des frais occasionnés par la réalisation des heures d’activité tels que les frais de transport, de nourriture, de garde d’enfants à charge, d’accès à des services numériques, de liaison téléphonique et les frais d’habillement. C’est la contrepartie du contrat d’engagement.
 
 <!-- p. 410 -->
-<!-- entete-page: — 410 — -->
 
 Selon la Fondation Jean-Jaurès, le coût de ces « freins périphériques » à l’emploi représente 50 % de l’investissement nécessaire. Mais rien n’est prévu pour les financer. Les 250 millions d’euros annoncés par le ministre sont anecdotiques, alors que les obligations s’imposeront dès l’entrée en vigueur de la loi.
 
@@ -9311,7 +8904,6 @@ M. le rapporteur. Le cadre du contrat d’engagement réciproque tel que nous l�
 # Avis défavorable.
 
 <!-- p. 411 -->
-<!-- entete-page: — 411 — -->
 
 # La commission rejette l’amendement.
 
@@ -9340,7 +8932,6 @@ On sait qu’il faut augmenter les effectifs, d’autant que 10 % des agents de 
 # * * *
 
 <!-- p. 412 -->
-<!-- entete-page: — 412 — -->
 
 ## 6. Réunion du mercredi 20 septembre 2023 à 15 heures (article 3 à article 4)
 
@@ -9369,7 +8960,6 @@ Mme la présidente Charlotte Parmentier-Lecocq. Le délai de dépôt des amendem
 #### (1) https://videos.assemblee-nationale.fr/video.13859055_650aea9eb31f5.commission-des-affaires-sociales-- examen-du-projet-de-loi-pour-le-plein-emploi-suite-20-septembre-2023
 
 <!-- p. 413 -->
-<!-- entete-page: — 413 — -->
 
 # M. Arthur Delaporte (SOC). Le début des travaux en séance publique ne peut-il être décalé d’une journée ?
 
@@ -9396,7 +8986,6 @@ Mme Danielle Simonnet (LFI - NUPES). Cet article doit être supprimé en raison 
 M. Yannick Monnet (GDR - NUPES). Cet article est celui qui suscite toutes les crispations. En effet, il durcit considérablement le régime des sanctions sans donner de moyens supplémentaires à l’accompagnement, malgré les vagues chiffres donnés par le ministre, sans évaluation des besoins.
 
 <!-- p. 414 -->
-<!-- entete-page: — 414 — -->
 
 De plus, il entérine la confusion des règles et des sanctions relatives à des personnes relevant de dispositifs différents : celles bénéficiant d’un revenu de remplacement assurantiel au nom d’un risque couvert par l’Unedic et celles bénéficiant d’une allocation de revenu minimum de la solidarité nationale, qui relève de l’État. Cela nous fait craindre le pire.
 
@@ -9419,7 +9008,6 @@ Le rapport annuel des médiateurs de Pôle emploi montre que les choix et les tr
 # M. Didier Le Gac (RE). Une telle philosophie est en vigueur depuis 1988. Les sanctions existent depuis cette époque : nous n’inventons ni ne renforçons rien. J’ai également été conseiller départemental en charge de l’insertion. Si l’allocataire
 
 <!-- p. 415 -->
-<!-- entete-page: — 415 — -->
 
 ne respecte pas ses engagements, les conseils départementaux peuvent convoquer une commission pluridisciplinaire à même de prononcer une radiation pure et simple. Nous avons introduit plus de souplesse dans ces dispositifs avec la possibilité de suspension de l’indemnité – et le maintien de l’accompagnement.
 
@@ -9444,7 +9032,6 @@ Nous défendons dans ce projet une partie de vos revendications et les rendons p
 M. Arthur Delaporte (SOC). Cet amendement est issu de propositions formulées dans le rapport Sans contreparties du Secours catholique, soutenu notamment par le Mouvement national des chômeurs et précaires et Emmaüs France. Il se fonde d’abord sur les besoins des allocataires. Lorsque ceux-ci sont volontaires pour exercer un emploi, ils sont renvoyés vers Pôle emploi ; lorsqu’ils
 
 <!-- p. 416 -->
-<!-- entete-page: — 416 — -->
 
 # rencontrent des problèmes de logement, ils sont dirigés vers les services d’insertion sociale.
 
@@ -9465,7 +9052,6 @@ Contrairement à ce que disait M. Le Gac, nous ne sommes pas à droit constant. 
 Le second amendement est plus complet et tend à supprimer les alinéas 2 à 5, 28 à 47, 49 à 52 et 56 et 57. Dans son avis sur ce projet, la Défenseure des droits souligne que « plusieurs mesures prévues pour renforcer la “mobilisation” des personnes les plus éloignées de l’emploi apparaissent de nature à porter atteinte aux droits et libertés fondamentaux des intéressés. D’abord, le recours au vocabulaire de la “ remobilisation” constitue une stigmatisation injustifiée et contradictoire avec la logique même du projet de loi. Alors que se multiplient les discours sur “l’assistanat” et l’absence de volonté de bénéficiaires du RSA d’accéder au marché de l’emploi, le projet de loi met clairement en lumière l’obligation qui pèse sur les pouvoirs publics d’offrir aux bénéficiaires de minima sociaux un accompagnement vers l’emploi tout en améliorant sa mise en œuvre. » Nous ne pouvons que rejoindre son analyse.
 
 <!-- p. 417 -->
-<!-- entete-page: — 417 — -->
 
 N’existaient à ce jour que la radiation et la suspension. Vous créez la suppression et la suspension-remobilisation, ce dernier terme étant révélateur de votre conception d’une « activation » de gens considérés comme inertes, inactifs. Bref, vous stigmatisez et vous renforcez le déséquilibre du droit.
 
@@ -9492,7 +9078,6 @@ M. le rapporteur. Si vous vous attaquez à ce que nous attaquons, nous sommes d�
 M. Philippe Juvin (LR). La signature et le respect d’un contrat en contrepartie du versement du RSA sont une exigence minimale. Nous ne pensons pas, comme vous, que le RSA doit être versé « pour rien ». L’argent du RSA vient de la poche des contribuables, auxquels nous devons des comptes.
 
 <!-- p. 418 -->
-<!-- entete-page: — 418 — -->
 
 # Un délai de carence devrait être institué avant de reverser le RSA, à la discrétion des autorités départementales, dans des cas de manquements particulièrement graves.
 
@@ -9519,7 +9104,6 @@ Les règles relatives au maintien du RSA dans les cas où le bénéficiaire de l
 # Avis défavorable.
 
 <!-- p. 419 -->
-<!-- entete-page: — 419 — -->
 
 Mme Clémentine Autain (LFI - NUPES). Le consentement à l’impôt, monsieur Juvin, est en effet un vrai sujet. La Macronie a fait en sorte de se priver d’une recette de 50 milliards d’euros. Qui a bénéficié d’une telle économie ? Les hyper-riches et les grands groupes. Avant de dépenser l’argent public, il faut en avoir ; or ceux qui devraient contribuer le plus contribuent de moins en moins et vous faites payer les plus pauvres. Cela emporte également des conséquences pour la qualité du service public de Pôle emploi, que cette loi veut détruire. Les Français n’en auront effectivement pas pour leur argent !
 
@@ -9546,7 +9130,6 @@ M. Nicolas Turquois (Dem). La dignité ne consiste pas à accorder le RSA, mais 
 # La commission rejette l’amendement.
 
 <!-- p. 420 -->
-<!-- entete-page: — 420 — -->
 
 # Amendements identiques AS147 de M. Arthur Delaporte, AS485 de Mme Marie-Charlotte Garin, AS574 de M. Jean-Hugues Ratenon et AS897 de M. Yannick Monnet
 
@@ -9573,7 +9156,6 @@ M. le rapporteur. Je rappelle que nous n’introduisons absolument rien de nouve
 M. Arthur Delaporte (SOC). Il s’agit de protéger les conjoints, car vous ne nous avez toujours pas convaincus que le dispositif proposé était à droit constant. J’ai cité ce matin l’exemple des conjoints agriculteurs exploitants, qui gagnent peu et qui, demain, seront soumis à l’obligation d’inscription à Pôle emploi alors qu’ils ne sont pas demandeurs d’emploi.
 
 <!-- p. 421 -->
-<!-- entete-page: — 421 — -->
 
 Mme Katiana Levavasseur (RN). L’amendement AS721 est lié à l’amendement AS719, qui vise à la suppression de l’inclusion automatique des conjoints sur la liste des demandeurs d’emploi, avec le même argumentaire. Cette inscription doit être personnelle.
 
@@ -9598,7 +9180,6 @@ M. Hadrien Clouet (LFI - NUPES). À défaut de vous convaincre de ne pas inscrir
 # Mme Sophie Taillé-Polian (Ecolo - NUPES). Pardonnez notre insistance, mais nous ne comprenons toujours pas pourquoi devraient être inscrits sur une liste de demandeurs d’emploi des gens qui ne demandent pas d’emploi. Autrefois, les conjoints étaient inscrits au RSA sur le même fichier que leur conjoint, mais cette loi devrait précisément être l’occasion de changer de fichier.
 
 <!-- p. 422 -->
-<!-- entete-page: — 422 — -->
 
 # La commission rejette l’amendement.
 
@@ -9627,7 +9208,6 @@ M. Fabien Di Filippo (LR). L’amendement vise à ce que toute radiation des lis
 # La commission rejette l’amendement.
 
 <!-- p. 423 -->
-<!-- entete-page: — 423 — -->
 
 # Amendement AS921 de M. Pierre Dharréville et amendements identiques AS348 de M. Arthur Delaporte et AS1023 de M. Benjamin Saint-Huile (discussion commune)
 
@@ -9646,7 +9226,6 @@ M. le rapporteur. Le contrat d’engagement réciproque inscrit à l’article 2
 M. Arthur Delaporte (SOC). L’amendement AS348 présente un intérêt complémentaire : au-delà de la suspension, il prévoit un entretien spécifique permettant de clarifier avec les personnes orientées vers l’accompagnement social les engagements réciproques.
 
 <!-- p. 424 -->
-<!-- entete-page: — 424 — -->
 
 Vous nous dites que vous êtes presque gentils puisque vous allez améliorer le droit existant en réduisant l’impact de la sanction. Ne croyez-vous pas que la suspension-remobilisation que vous introduisez encouragera, au contraire, le recours à la sanction ? Dans de nombreux départements, les conseillers départementaux qui siègent dans les commissions pluridisciplinaires indiquent que le recours à la sanction est très limité en raison même de sa sévérité. Une sanction plus facile à appliquer pourrait être plus souvent utilisée.
 
@@ -9663,7 +9242,6 @@ M. le rapporteur. Je ne partage pas cette lecture. La rédaction de l’article 
 M. Fabien Di Filippo (LR). Il ne faut pas faire comme si les engagements réciproques consistaient à imposer aux allocataires du RSA de prendre un travail sous peine de perdre leur allocation. Le but de ces contrats est précisément d’accompagner les difficultés de santé, de mobilité et de logement des personnes très éloignées de l’emploi, et il ne faut pas voir que le mauvais côté. Cette démarche peut donner lieu à des actions de formation. Ainsi, des personnes qui ne peuvent pas se déplacer peuvent recourir aux aides qui existent pour passer leur permis de conduire. Ne pas le faire, en revanche, exprimerait, une volonté manifeste de ne pas se rapprocher du marché de l’emploi. Tous les torts ne peuvent pas être toujours du seul côté des services de l’emploi et il faut tenir compte de la responsabilité individuelle, surtout avec les accompagnements financiers, humains et sociaux qui existent en France et qui pèsent tout de même du côté des bénéficiaires.
 
 <!-- p. 425 -->
-<!-- entete-page: — 425 — -->
 
 M. Arthur Delaporte (SOC). Monsieur le rapporteur, je vous ai posé tout à l’heure la question des moyens et je n’ai pas entendu votre réponse. Comment assurer la qualité de l’accompagnement et éviter que les freins à l’emploi donnent lieu à une suppression de l’allocation ?
 
@@ -9690,7 +9268,6 @@ M. Fabien Di Filippo (LR). La seule caricature que je vois est celle qui consist
 # Amendements identiques AS576 de M. Hadrien Clouet et AS902 de M. Yannick Monnet
 
 <!-- p. 426 -->
-<!-- entete-page: — 426 — -->
 
 Mme Danielle Simonnet (LFI - NUPES). À l’attention de M. Di Filippo, ce que M. Bernard Arnault a gagné en fortune supplémentaire pendant la crise sanitaire représente un quart seulement du montant du RSA pour l’ensemble des allocataires.
 
@@ -9707,7 +9284,6 @@ M. Yannick Monnet (GDR - NUPES). Monsieur Di Filippo, le meilleur moyen de payer
 # M. le rapporteur. Je souscris pleinement à cette analyse. Notre objectif est que ces personnes trouvent du travail rapidement. Les profils de certains de ces
 
 <!-- p. 427 -->
-<!-- entete-page: — 427 — -->
 
 allocataires du RSA sont très proches du travail et il suffit de peu de choses pour qu’ils y accèdent, pour autant qu’ils soient orientés vers la bonne personne. Nous avons presque pris rendez-vous pour aller ensemble à Tourcoing : vous verrez que, lorsqu’on travaille en synergie et en réseau, ce que propose précisément ce texte, les agents de Pôle emploi sont un peu plus efficaces pour accompagner vers l’emploi ces personnes repérées comme en étant très proches. Les départements, que je connais bien, n’ont pas forcément envie de déléguer aussi facilement une compétence à un opérateur, quel qu’il soit.
 
@@ -9728,7 +9304,6 @@ Par ailleurs, vous allez surcharger encore Pôle emploi, dont vous brisez les re
 # L’amendement vise à redonner aux bénéficiaires la décision quant à leur orientation professionnelle. C’est une mesure de responsabilisation, car il faut arrêter de les traiter comme des enfants sans considérer la réalité de leur situation.
 
 <!-- p. 428 -->
-<!-- entete-page: — 428 — -->
 
 # M. le rapporteur. Le choix de déléguer une compétence doit assez naturellement revenir à la personne qui l’exerce – en l’occurrence, le président du conseil départemental.
 
@@ -9761,7 +9336,6 @@ La mesure proposée permet de préserver le droit constant en maintenant la capa
 # M. Arthur Delaporte (SOC). Nous ne partageons pas, en effet, la même vision, et c’est bien là le problème. Vous allez participer à un processus de
 
 <!-- p. 429 -->
-<!-- entete-page: — 429 — -->
 
 recentralisation autoritaire, selon les mots du président du conseil départemental de la Gironde, en vous opposant à ce qui était auparavant une forme de décentralisation solidaire, où la compétence départementale d’accompagnement et d’orientation des allocataires du RSA était fondamentale.
 
@@ -9782,7 +9356,6 @@ M. le rapporteur. Vous souhaitez supprimer les dispositions relatives à la réo
 # Puis elle adopte l’amendement rédactionnel AS1444 de M. Paul Christophe.
 
 <!-- p. 430 -->
-<!-- entete-page: — 430 — -->
 
 # Amendement AS1093 de M. Jocelyn Dessigny
 
@@ -9811,7 +9384,6 @@ Mme Sandrine Rousseau (Ecolo - NUPES). L’amendement vise à garantir la récip
 # Amendement AS148 de M. Arthur Delaporte
 
 <!-- p. 431 -->
-<!-- entete-page: — 431 — -->
 
 M. Arthur Delaporte (SOC). Cet amendement de repli vise à ne pas retirer la compétence confiée en l’état du droit à l’équipe pluridisciplinaire de réalisation d’un diagnostic global de l’allocataire du RSA qui, six mois après la signature de son contrat d’engagement, ne peut s’engager dans une démarche de recherche d’emploi. Alors que les équipes pluridisciplinaires fonctionnent et obtiennent des résultats, le projet de loi prévoit de confier à Pôle emploi et au référent unique le soin de réaliser ce diagnostic global. Cela va à l’encontre de la philosophie actuelle de l’insertion, fondée sur la mise en réseau des acteurs et la présence des conseils départementaux dans le processus d’accompagnement, comme vous le savez, monsieur le rapporteur, pour être conseiller départemental.
 
@@ -9840,7 +9412,6 @@ Le nouveau diagnostic inhérent à l’incapacité du bénéficiaire du RSA de t
 Mme Danielle Simonnet (LFI - NUPES). L’amendement vise à supprimer l’alinéa 23, relatif aux réorientations des allocataires du RSA. Vous fabriquez une machine pour les broyer. Si six à douze mois après la signature du contrat d’engagement, le bénéficiaire du RSA n’a pas trouvé d’emploi, il faut réviser son contrat et le réorienter vers un nouvel organisme. Tous les six mois, l’allocataire peut se retrouver à changer de suivi. Croyez-vous deux secondes que ça va marcher ? J’aimerais qu’on évalue pendant ce laps de temps combien d’emplois ont été créés grâce à la politique du Gouvernement. Au contraire, allez voir les expérimentations des territoires zéro chômeur de longue durée. C’est génial ! On signe des contrats à durée indéterminée, on mobilise l’ensemble des territoires pour voir les besoins à satisfaire, et ça fonctionne ! Pourtant, le Gouvernement a diminué leur financement. Vous sabordez une expérience qui marche et vous montez une usine à gaz de maltraitance sociale.
 
 <!-- p. 432 -->
-<!-- entete-page: — 432 — -->
 
 # M. le rapporteur. Nous proposons une délégation pour aller vers un mieux-disant. Réviser son dossier avec le concours du bénéficiaire permet aussi de mieux apprécier des situations qui évoluent.
 
@@ -9867,7 +9438,6 @@ Mme Karen Erodi (LFI - NUPES). Cet amendement de repli vise à préciser que tou
 # Avis défavorable.
 
 <!-- p. 433 -->
-<!-- entete-page: — 433 — -->
 
 # M. Yannick Monnet (GDR - NUPES). Renégocier un contrat, pourquoi pas. Néanmoins, la loi doit poser des limites. Demander un contrat plus avantageux oblige le nouvel opérateur à prendre en compte ce qui s’est fait avant.
 
@@ -9892,7 +9462,6 @@ Mme Sandrine Rousseau (Ecolo - NUPES). L’amendement vise à supprimer les alin
 Mme Clémentine Autain (LFI - NUPES). Nous souhaitons supprimer la possibilité offerte au conseil départemental de supprimer ou de suspendre le versement du RSA en cas de non-respect du contrat d’engagement. Ce n’est plus une logique d’égalité devant le droit mais de dépendance, en fonction de la sensibilité du président du conseil. M. Troussel, dans mon département par exemple, aura bien du mal à appliquer une loi avec laquelle il est en désaccord. Mais, ailleurs, on imagine bien que ça puisse aller bon train pour supprimer le RSA au moindre manquement – oui, monsieur Juvin, je pense à vos amis notamment.
 
 <!-- p. 434 -->
-<!-- entete-page: — 434 — -->
 
 # M. le rapporteur. Je ne désespère pas de vous convaincre que la proposition de suspension-remobilisation est mieux-disante que la situation actuelle, qui est une suppression déguisée.
 
@@ -9919,7 +9488,6 @@ M. le rapporteur. La suspension existe déjà en réalité. Si le RSA est suspen
 # Amendement AS906 de M. Yannick Monnet
 
 <!-- p. 435 -->
-<!-- entete-page: — 435 — -->
 
 # M. Yannick Monnet (GDR - NUPES). L’amendement vise à supprimer les alinéas 28 à 57.
 
@@ -9946,7 +9514,6 @@ M. Nicolas Turquois (Dem). Au vu des résultats d’insertion du RSA, notamment 
 Cette nouvelle sanction dite suspension-remobilisation, c’est croire au mythe du Père Fouettard : affamons le pauvre et il va s’insérer ! Quelle aberration ! Nous ne sommes pas favorables à la suspension de l’allocation, sauf dans les cas de grande fraude ou d’erreur. Vous accordez à la suspension-remobilisation une vertu pédagogique. En quoi dire à un allocataire du RSA, pour lequel l’accompagnement n’est visiblement pas performant, parce qu’il n’y a aucun emploi qui a été créé sur son territoire ou parce qu’il est tombé malade, « on va voir si tu arrives à vivre sans ton RSA, si tu arrives à nourrir tes gamins » va lui permettre de trouver plus facilement un emploi qui n’existe pas ? Arrêtez ce cynisme ! En plus, vous supprimez le contradictoire et l’équipe pluridisciplinaire ! Pôle emploi pourra suspendre directement l’allocation, sans qu’on sache vraiment si ce sera le fait d’un conseiller ou d’un algorithme, parce que le bénéficiaire aura raté un rendez-vous parce que ce jour-là ses gosses étaient malades. Il n’y a pas de pédagogie qui tienne par la faim ! Ce n’est pas en affamant les pauvres qu’on les insérera mieux, c’est en créant des emplois utiles et en changeant de politique.
 
 <!-- p. 436 -->
-<!-- entete-page: — 436 — -->
 
 M. Benjamin Saint-Huile (LIOT). Le régime de sanctions actuel prévoit que, dès la première suspension, le RSA est réduit au maximum de 80 %, pour une durée d’un à trois mois. Vous dites que vous introduisez une nouvelle sanction moins douloureuse en quelque sorte. Sur le plan intellectuel, c’est assez juste, mais en réalité les règles que vous fixez vont permettre d’être sanctionné plus facilement. En supprimant l’équipe pluridisciplinaire, vous décomplexez la sanction. Elle sera mobilisable plus facilement et vous allez, de fait, plonger des bénéficiaires dans des situations très difficiles.
 
@@ -9963,7 +9530,6 @@ Mme Anne Bergantz (Dem). Depuis le début, on nous fait un procès d’intention
 # La réunion est suspendue de seize heures cinquante-cinq à dix-sept heures dix.
 
 <!-- p. 437 -->
-<!-- entete-page: — 437 — -->
 
 # Amendement AS141 de M. Arthur Delaporte
 
@@ -9992,7 +9558,6 @@ M. Jérôme Guedj (SOC). Monsieur le rapporteur, vous n’avez pas répondu à m
 M. Arthur Delaporte (SOC). Il vise à garantir le respect du principe de proportionnalité des sanctions qui seront prises à l’encontre d’un bénéficiaire du RSA qui n’aurait pas respecté le contrat d’engagement, en prenant en compte sa situation matérielle, familiale et sociale. Ces sanctions à 50 %, 80 % ou 100 % ne prennent pas en compte les spécificités de la structure familiale ou le reste à vivre, considérant les seuls les manquements de l’allocataire.
 
 <!-- p. 438 -->
-<!-- entete-page: — 438 — -->
 
 # Ne pensez-vous pas que ces seuils sont trop élevés par rapport au reste à vivre des allocataires ? Quel est le niveau moyen des sanctions ? Quelle est leur efficacité ? Combien de sanctions sont prises ? Nous devons légiférer de façon éclairée.
 
@@ -10023,7 +9588,6 @@ M. le rapporteur. Dans la même logique que celle dont procède l’alinéa 29, 
 # Avis défavorable.
 
 <!-- p. 439 -->
-<!-- entete-page: — 439 — -->
 
 # La commission rejette l’amendement.
 
@@ -10044,7 +9608,6 @@ Pour des raisons de rapidité, vous faites fi de l’équipe pluridisciplinaire,
 L’équipe pluridisciplinaire est peut-être plus longue à décider, mais elle offre la garantie d’une décision partagée et collégiale, qui a beaucoup plus de force aux yeux de l’allocataire sanctionné. Ne l’emprisonnez pas dans une relation duale ! Faisons en sorte que la pluridisciplinarité, qui a toujours été la règle sur ces questions, demeure la condition sine qua non pour que la sanction ait du sens !
 
 <!-- p. 440 -->
-<!-- entete-page: — 440 — -->
 
 Mme Marie-Charlotte Garin (Ecolo - NUPES). La suspension du versement du RSA doit être décidée uniquement après le travail d’une équipe pluridisciplinaire. Quand bien même l’allocataire peut demander l’assistance d’une personne de son choix, on ne peut pas considérer que les deux sont substituables.
 
@@ -10069,7 +9632,6 @@ M. Arthur Delaporte (SOC). L’amendement vise à supprimer la possibilité, pou
 # L’ajout de la suppression contredit l’affirmation de M. le rapporteur selon laquelle nous légiférons à droit constant. Il peut en résulter des conséquences graves :
 
 <!-- p. 441 -->
-<!-- entete-page: — 441 — -->
 
 # qui dit suppression dit nouvelle demande de RSA, nouveau délai d’instruction et allongement de la durée pendant laquelle la personne est privée de ressources.
 
@@ -10108,7 +9670,6 @@ M. Ian Boucard (LR). L’alinéa 34 prévoit la suppression du RSA par le prési
 # Amendement AS762 de Mme Katiana Levavasseur
 
 <!-- p. 442 -->
-<!-- entete-page: — 442 — -->
 
 Mme Katiana Levavasseur (RN). L’amendement vise à créer une grille d’obligations remise dès la signature du contrat d’engagement au demandeur d’emploi. Celle-ci clarifierait les responsabilités qui lui échoient et, en cas de manquement, les sanctions, appliquées proportionnellement et de façon progressive, en fonction de la nature et de la récurrence de celui-ci. Ainsi le demandeur d’emploi aurait-il la possibilité de s’adapter à ses obligations et de corriger son comportement le cas échéant. Des initiatives similaires ont été prises dans d’autres pays européens.
 
@@ -10133,7 +9694,6 @@ M. le rapporteur. Vous souhaitez empêcher la prise en compte de la composition 
 # La commission rejette l’amendement.
 
 <!-- p. 443 -->
-<!-- entete-page: — 443 — -->
 
 # Amendement AS1094 de M. Jocelyn Dessigny
 
@@ -10160,7 +9720,6 @@ M. le rapporteur. Je vous invite à déposer l’amendement en vue de l’examen
 # Avis défavorable.
 
 <!-- p. 444 -->
-<!-- entete-page: — 444 — -->
 
 # La commission rejette l’amendement.
 
@@ -10185,7 +9744,6 @@ Le droit est une matière évolutive. Nous ne pouvons pas raisonner à droit con
 M. Jérôme Guedj (SOC). Tout en demeurant opposés à la mesure de sanction inscrite dans le texte, nous souhaitons nous assurer avec cet amendement – l’avis de M. le rapporteur et celui que donnera le ministre dans l’hémicycle auront leur importance – que ni la suspension ni la suppression de l’allocation n’auront d’effets de bord entraînant la suppression d’autres prestations sociales, notamment celles versée par les caisses d’allocations familiales telles que les aides personnalisées au logement, les complémentaires santé et les aides locales extra- légales décidées par les départements ou les CCAS, toutes corrélées au bénéfice et au montant du RSA. Nous souhaitons introduire dans le texte au moins un garde-fou garantissant que le bénéfice de ces aides ne sera pas amputé par la décision de suspension ou de suppression du RSA.
 
 <!-- p. 445 -->
-<!-- entete-page: — 445 — -->
 
 # M. le rapporteur. Dans la mesure où l’article 3 ne modifie pas l’accès aux droits et aux aides sociales que vous citez, mais instaure simplement un régime de sanctions plus progressif, il n’y a pas lieu d’introduire une telle disposition.
 
@@ -10212,7 +9770,6 @@ M. le rapporteur. Je ne suis pas certain que cet aspect des choses soit celui qu
 # M. Jérôme Guedj (SOC). L’amendement AS156 est un amendement de repli. Il vise à faire en sorte que l’équipe pluridisciplinaire puisse formuler un avis préalable au prononcé de la décision de suppression mais également de suspension.
 
 <!-- p. 446 -->
-<!-- entete-page: — 446 — -->
 
 Mme Farida Amrani (LFI - NUPES). Pour rétablir l’équilibre en faveur de l’allocataire et mieux protéger ses droits, nous proposons que toute réduction ou suspension du RSA ne puisse avoir lieu sans l’avis préalable d’une équipe pluridisciplinaire tenant compte de la fragilité de la situation de l’allocataire. Nous estimons qu’il y a lieu, pour qu’ils puissent faire face à leurs devoirs, de mieux protéger leurs droits préalablement aux procédures administratives.
 
@@ -10239,7 +9796,6 @@ M. le rapporteur. D’autres cas peuvent motiver une suppression. Priver de gara
 M. Hadrien Clouet (LFI - NUPES). Les alinéas 39 à 42 opèrent un transfert de pouvoir de contrôle sur les sanctions. À l’heure actuelle, les allocataires visés font l’objet d’un contrôle par le conseil départemental. Le texte autorise le conseil départemental à transférer cette mission à Pôle emploi. Ainsi, un opérateur du service public de l’emploi se chargerait de l’accompagnement et des conclusions en matière de statut administratif des personnes.
 
 <!-- p. 447 -->
-<!-- entete-page: — 447 — -->
 
 Cela nous semble dangereux, pour plusieurs raisons. D’abord, les conseillères et les conseillers de Pôle emploi ne font pas de l’insertion sociale. Leur métier, c’est la gestion des droits et le placement. Dès lors, ils seraient placés en porte-à-faux entre leurs compétences telles qu’elles sont reconnues dans la convention collective et ce que le texte leur demande de faire.
 
@@ -10260,7 +9816,6 @@ Dans la version initiale du projet de loi, en matière de suppression et de susp
 # Le Sénat a souhaité que cette délégation soit nécessairement autorisée par une délibération du conseil départemental. Cette précision apporte une garantie bienvenue. Les présidents de conseil départemental qui le souhaitent pourront, bien évidemment, intervenir directement et indiquer à Pôle emploi qu’ils entendent instruire le dossier pour décider eux-mêmes d’appliquer ou non la suspension.
 
 <!-- p. 448 -->
-<!-- entete-page: — 448 — -->
 
 En revanche, si un conseiller de Pôle emploi – demain de France Travail – propose la suspension de l’allocation et si le président du département ne se manifeste absolument pas dans un délai qui devra être fixé par décret, après concertation avec l’Assemblée des départements de France, ce silence vaudrait en quelque sorte accord. La suspension serait mise en œuvre dès lors que le président du conseil départemental n’aurait pas manifesté son intention de reprendre la compétence ou de bloquer la suspension.
 
@@ -10281,7 +9836,6 @@ Vous dites, monsieur le rapporteur, que les conseillers en placement opèrent, s
 Mme la présidente Charlotte Parmentier-Lecocq. Il reste 614 amendements à examiner. Au rythme où avance la discussion, la réunion de ce soir risque d’être très longue.
 
 <!-- p. 449 -->
-<!-- entete-page: — 449 — -->
 
 # Je vous invite donc à défendre vos amendements en une minute. J’appelle également le rapporteur à la concision.
 
@@ -10316,7 +9870,6 @@ M. Pierre Dharréville (GDR - NUPES). La réduction toujours plus importante du 
 # M. Pierre Dharréville (GDR - NUPES). Mon amendement, élaboré avec l’Uniopss, vise à rappeler la compétence exclusive du conseil départemental en matière de suspension ou de suppression du versement du RSA.
 
 <!-- p. 450 -->
-<!-- entete-page: — 450 — -->
 
 # Mme Marie-Charlotte Garin (Ecolo - NUPES). Mon amendement a pour objet d’introduire un délai d’un mois entre la proposition de Pôle emploi et son acceptation par le président du conseil départemental.
 
@@ -10339,7 +9892,6 @@ M. Arthur Delaporte (SOC). Cet amendement, un peu provocateur, a le mérite de s
 M. Jean-Hugues Ratenon (LFI - NUPES). L’amendement vise à supprimer le délai imparti au président du conseil départemental et, plus globalement, le mécanisme de délégation du prononcé de sanctions entre le conseil départemental et l’opérateur France Travail. En effet, le texte n’indique pas l’identité des personnes qui, au sein de France Travail, fixeraient la durée et les montants de la suspension. Par ailleurs, la sanction serait prise sans l’avis d’une
 
 <!-- p. 451 -->
-<!-- entete-page: — 451 — -->
 
 # équipe pluridisciplinaire. Enfin, ce mécanisme affaiblirait les moyens de défense des allocataires, qui ne pourraient pas exposer une argumentation contradictoire de la même façon qu’aujourd’hui.
 
@@ -10372,7 +9924,6 @@ Amendements identiques AS158 de M. Arthur Delaporte, AS490 de Mme Marie-Charlott
 # M. Arthur Delaporte (SOC). Notre amendement vise à revenir sur une disposition adoptée par le Sénat, qui limite à trois mois la rétroactivité du versement des sommes retenues en application d’une décision de suspension du RSA. C’est une ligne rouge pour l’ensemble des forces qui se réclament de la République. Nous entendons éviter que la suspension-remobilisation ne devienne une suppression.
 
 <!-- p. 452 -->
-<!-- entete-page: — 452 — -->
 
 Mme Marie-Charlotte Garin (Ecolo - NUPES). Le Sénat a adopté par voie d’amendement une disposition qui limite les sommes pouvant être versées rétroactivement, lorsque l’allocataire s’est conformé à ses obligations, à un montant correspondant à trois mois de RSA. Nous vous proposons de revenir sur cette mesure.
 
@@ -10403,7 +9954,6 @@ M. Philippe Juvin (LR). Le RSA, à nos yeux, ne peut pas être inconditionnel. P
 # Amendement AS675 de M. Arthur Delaporte
 
 <!-- p. 453 -->
-<!-- entete-page: — 453 — -->
 
 # M. Arthur Delaporte (SOC). Nous proposons d’instaurer dans la loi le principe du contrôle aléatoire des demandeurs d’emploi pour garantir leur égalité statistique.
 
@@ -10438,7 +9988,6 @@ M. Arthur Delaporte (SOC). J’entends bien, monsieur le rapporteur, mais il ne 
 # M. Arthur Delaporte (SOC). Pour éviter toute redondance, je retire cet amendement, qui visait à garantir que les sanctions pourraient faire l’objet d’un recours gracieux puis contentieux devant le juge administratif.
 
 <!-- p. 454 -->
-<!-- entete-page: — 454 — -->
 
 # L’amendement est retiré.
 
@@ -10471,7 +10020,6 @@ M. Arthur Delaporte (SOC). L’amendement ne concerne que les sanctions prises p
 M. le rapporteur. L’article 3 crée un premier niveau de sanction – la suspension-remobilisation – et clarifie les liens entre le président du conseil départemental et l’opérateur France Travail pour les allocataires suivis par ce dernier. Il définit en particulier la procédure de signalement des manquements, l’opérateur France Travail pouvant formuler des propositions de sanction au président du conseil départemental. En vertu des dispositions votées par le Sénat, l’opérateur France Travail peut proposer au président du conseil départemental la radiation du bénéficiaire de la liste des bénéficiaires du RSA dès lors que celui-ci est radié de la liste des demandeurs d’emploi. Cette modification n’apparaît pas opportune compte tenu de la différence de nature entre les deux listes et des revenus qui s’y attachent. En cohérence avec les dispositions que nous avons adoptées aux articles précédents sur la radiation croisée, je vous propose la suppression de cette mesure.
 
 <!-- p. 455 -->
-<!-- entete-page: — 455 — -->
 
 # M. Arthur Delaporte (SOC). Une fois n’est pas coutume, nous partageons l’avis du rapporteur.
 
@@ -10500,7 +10048,6 @@ Mme Danielle Simonnet (LFI - NUPES). Nous souhaitons supprimer le partage, par l
 # M. Yannick Monnet (GDR - NUPES). Seules les données strictement nécessaires à l’orientation et à l’accompagnement des bénéficiaires du RSA doivent pouvoir être partagées. Parfois, le partage de données relatives à l’histoire de la personne peut être préjudiciable à son accompagnement car il contribue à son assignation sociale. Il peut être plus pertinent de s’en passer.
 
 <!-- p. 456 -->
-<!-- entete-page: — 456 — -->
 
 M. le rapporteur. L’article 3 encadre de façon pertinente la transmission d’informations. Seules peuvent être communiquées les informations permettant l’identification des bénéficiaires, l’évaluation de leur situation et le suivi de leur parcours d’insertion. Par ailleurs, cette transmission doit se conformer au RGPD et à la loi « informatique et libertés ».
 
@@ -10527,7 +10074,6 @@ M. le rapporteur. Vos demandes sont légitimes et satisfaites puisque l’aliné
 # Demande de retrait ou défavorable.
 
 <!-- p. 457 -->
-<!-- entete-page: — 457 — -->
 
 M. Arthur Delaporte (SOC). Une note de la direction des statistiques, des études et de la recherche de la Cnaf de 2022 évalue les indus frauduleux – catégorie qui inclut en réalité les erreurs de déclaration – à 1,2 milliard d’euros en 2020. Le conseil départemental de la Seine-Saint-Denis nous a indiqué que les indus frauduleux concernaient 0,23 % des allocataires. La fraude au RSA est donc très faible. L’ensemble de la fraude aux prestations sociales versées par les CAF représente 1 à 2,3 milliards d’euros en 2019.
 
@@ -10556,7 +10102,6 @@ Mme Marie-Charlotte Garin (Ecolo - NUPES). Mon amendement vise à rétablir le p
 # Amendements AS896 de M. Matthias Tavel, AS714 de Mme Karine Lebon et AS160 de M. Arthur Delaporte (discussion commune)
 
 <!-- p. 458 -->
-<!-- entete-page: — 458 — -->
 
 Mme Danielle Simonnet (LFI - NUPES). Par l’amendement AS896, nous souhaitons le report de l’entrée en vigueur de l’article 3 à la fin des expérimentations relatives à la préfiguration du réseau France Travail. Il est absurde de vouloir généraliser le dispositif alors que ces expérimentations n’ont pas encore été évaluées et révèlent même déjà des dysfonctionnements.
 
@@ -10587,7 +10132,6 @@ M. Hadrien Clouet (LFI - NUPES). Nous souhaitons que les expérimentations soien
 # M. Pierre Dharréville (GDR - NUPES). Ces amendements ont pour objet de préciser que ces dispositions ne s’appliqueront pas dans les outre-mer, où la situation sociale est très difficile.
 
 <!-- p. 459 -->
-<!-- entete-page: — 459 — -->
 
 # M. le rapporteur. Nous répondrons à cette question dans le cadre des ordonnances prévues à l’article 11, ainsi que dans celui du réseau France Travail, où une commission spécifique sera sans doute nécessaire.
 
@@ -10614,7 +10158,6 @@ M. Pierre Dharréville (GDR - NUPES). Cet article illustre le reformatage libér
 # Par ailleurs, vous mélangez tout : protection sociale et solidarité nationale ; assurance chômage et RSA. La clarté est nécessaire car les différents droits ne relèvent pas des mêmes mécanismes.
 
 <!-- p. 460 -->
-<!-- entete-page: — 460 — -->
 
 # Enfin, c’est un nouveau choc pour Pôle emploi, déjà éprouvé par les réformes précédentes. La logique adéquationniste qui sous-tend ce texte ne peut pas fonctionner compte tenu des réalités économiques et sociales.
 
@@ -10649,7 +10192,6 @@ M. Pierre Dharréville (GDR - NUPES). Le rapporteur utilise des amendements réd
 # La commission adopte l’amendement.
 
 <!-- p. 461 -->
-<!-- entete-page: — 461 — -->
 
 # Puis elle adopte successivement les amendements rédactionnels AS1380 et AS1379 de M. Paul Christophe.
 
@@ -10682,7 +10224,6 @@ M. le rapporteur. Le service public de l’éducation est chargé de la formatio
 # M. Arthur Delaporte (SOC). L’amendement a pour objet d’intégrer dans France Travail les communes et leurs groupements afin d’éviter tout conflit ultérieur dans l’interprétation du texte.
 
 <!-- p. 462 -->
-<!-- entete-page: — 462 — -->
 
 M. Benjamin Saint-Huile (LIOT). La territorialisation des politiques de l’insertion et de l’emploi est une des conditions de la réussite. Les outils territoriaux n’ont de sens que s’ils peuvent s’appuyer sur une stratégie articulée avec l’échelon national, raison pour laquelle nous souhaitons que le bloc communal soit représenté.
 
@@ -10719,7 +10260,6 @@ M. Jean-Hugues Ratenon (LFI - NUPES). L’amendement tend à supprimer la partic
 # Suivant l’avis du rapporteur, la commission rejette l’amendement.
 
 <!-- p. 463 -->
-<!-- entete-page: — 463 — -->
 
 # Amendement AS1049 de Mme Danielle Simonnet
 
@@ -10746,7 +10286,6 @@ M. François Gernigon (HOR). Les chambres d’agriculture accompagnent des perso
 # L’amendement est retiré.
 
 <!-- p. 464 -->
-<!-- entete-page: — 464 — -->
 
 # Amendement AS1036 de M. Benjamin Saint-Huile
 
@@ -10777,7 +10316,6 @@ M. Didier Le Gac (RE). Notons que ces amendements identiques viennent de tous le
 # M. le rapporteur. Avis favorable.
 
 <!-- p. 465 -->
-<!-- entete-page: — 465 — -->
 
 Mme Marie-Charlotte Garin (Ecolo - NUPES). Nous devons rester vigilants. La situation actuelle ne permet pas de garantir les droits des travailleurs en situation de handicap : de ce côté, nous avons un chantier à ouvrir. Il faut se demander si les Esat sont les entités les plus représentatives pour intégrer les personnes en situation de handicap à la gouvernance. Nous en sommes au début, et il faut creuser la question.
 
@@ -10806,7 +10344,6 @@ Mme Danielle Simonnet (LFI - NUPES). Notre amendement AS597 vise à préciser la
 # L’article 4 tend à élaborer des indicateurs mais n’en précise aucun. Il ne prévoit pas non plus de procéder à l’analyse et au bilan de la précédente fusion de l’Agence nationale pour l’emploi et des Assedic, tant sur les conditions de travail
 
 <!-- p. 466 -->
-<!-- entete-page: — 466 — -->
 
 des conseillers Pôle emploi, dont les portefeuilles ont explosé, que sur la dégradation de l’accompagnement des usagers. Avec la prise en charge de centaines d’allocataires du RSA, conformément à la loi, il apparaît impossible que l’opérateur France Travail ne subisse une dégradation supplémentaire de ses conditions de travail. De plus, le sous-effectif est patent, tant pour les conseillers – 54 000 en France contre 101 000 pour le service public de l’emploi allemand – que pour les travailleurs sociaux chargés de l’accompagnement des personnes éloignées de l’emploi ou des allocataires du RSA.
 
@@ -10833,7 +10370,6 @@ Mme Marie-Charlotte Garin (Ecolo - NUPES). Il s’agit de supprimer les alinéas
 # Défavorable.
 
 <!-- p. 467 -->
-<!-- entete-page: — 467 — -->
 
 # M. Nicolas Turquois (Dem). La mutualisation évite d’avoir à fournir à chaque fois les différents éléments d’identification. Elle favorise aussi le suivi.
 
@@ -10860,7 +10396,6 @@ M. Arthur Delaporte (SOC). Ces questions ne sont pas neutres. Le RGPD n’est pa
 # Amendement AS163 de M. Arthur Delaporte
 
 <!-- p. 468 -->
-<!-- entete-page: — 468 — -->
 
 M. Arthur Delaporte (SOC). Cet amendement de repli vise à encadrer strictement l’accès aux données personnelles par les prestataires privés de Pôle emploi. En l’état, le texte ne contient pas de garde-fous. Nous proposons de limiter l’accès aux opérateurs publics, dont la vocation non lucrative est évidente.
 
@@ -10885,7 +10420,6 @@ M. le rapporteur. Au-delà du RGPD et de la loi « informatique et libertés »,
 M. Hadrien Clouet (LFI - NUPES). L’amendement vise à disposer d’une force de rappel dans la mobilisation des données. Le système d’information concernant les demandeurs d’emploi et les salariés, dont dispose Pôle emploi, touche un large ensemble de publics, dont les données personnelles sont enregistrées – demandeurs d’emploi, bénéficiaires du RSA, Européens en mobilité, personnes débitrices de Pôle emploi, salariés ou personnes en situation de handicap qui ressortent de l’institution sans être demandeurs. Vous comptez créer un réseau reliant différents organismes d’accompagnement autour de Pôle emploi. Cette masse importante de données doit transiter entre différents organismes, car vous encouragez la mobilité. Dans ce cadre, il ne semble pas excessif de rappeler que le RGPD s’impose dès l’adoption de la loi. On sait ce n’est pas le cas aujourd’hui. Sinon, on n’aurait pas connu la fuite de données qui s’est produite, il y a quelques jours.
 
 <!-- p. 469 -->
-<!-- entete-page: — 469 — -->
 
 # Pour toutes ces raisons, il est rassurant de prévoir une telle force de rappel, qui évitera des amendements folkloriques en séance, notamment lorsque le texte ne respecte pas ces obligations minimales.
 
@@ -10914,7 +10448,6 @@ M. Hadrien Clouet (LFI - NUPES). Le mot « celle-ci » se rapportant à l’inst
 Mme Anne Bergantz (Dem). La création de France Travail nécessitera de concevoir des outils et des services numériques communs, notamment pour le partage de données en vue de produire des indicateurs communs pour le pilotage et l’évaluation des actions.
 
 <!-- p. 470 -->
-<!-- entete-page: — 470 — -->
 
 L’Unedic, membre du comité national France Travail, financeur principal de l’opérateur Pôle emploi et contributeur majeur de la réforme, doit pouvoir accéder aux données granulaires nominatives relevant de son champ. Celles-ci lui permettront d’analyser de bout en bout les parcours professionnels, afin d’assurer une indemnisation juste, d’accompagner les transitions professionnelles, de prévenir la perte d’emploi et d’adapter la réglementation aux évolutions du marché de l’emploi, tout en respectant les règles établies en matière de protection des données et de respect de la confidentialité.
 
@@ -10939,7 +10472,6 @@ M. le rapporteur. Cet amendement prévoit la signature d’une charte de coopér
 # Amendement AS1051 de M. Hadrien Clouet
 
 <!-- p. 471 -->
-<!-- entete-page: — 471 — -->
 
 # M. Hadrien Clouet (LFI - NUPES). Si le nouvel équilibre dans le service public de l’emploi ne suscite pas notre enthousiasme, le comité national concentre une partie des défauts de l’architecture proposée.
 
@@ -10970,7 +10502,6 @@ M. le rapporteur. Cet amendement vise à supprimer l’ajout, par le Sénat, de 
 # Amendement AS1317 de M. Sébastien Peytavie
 
 <!-- p. 472 -->
-<!-- entete-page: — 472 — -->
 
 Mme Marie-Charlotte Garin (Ecolo - NUPES). L’amendement, issu d’une demande du Collectif Handicaps, a pour objet d’associer les acteurs syndicaux, de la solidarité et du handicap à la construction des référentiels pour l’orientation des demandeurs d’emploi. Il répond à la nécessité de préciser les conditions dans lesquelles France Travail évaluera les besoins et réalisera l’accompagnement renforcé des demandeurs d’emploi, en particulier ceux éloignés du marché de l’emploi et en situation de handicap.
 
@@ -10991,7 +10522,6 @@ Ce serait une mise en conformité avec l’amendement que nous avons tous voté,
 Mme Marie-Charlotte Garin (Ecolo - NUPES). Il s’agit d’élaborer une charte d’engagement à destination des entreprises : cette charte d’employeurabilité serait soumise à l’approbation des syndicats représentants des employeurs et des salariés. Le texte n’aborde pas la question de la responsabilité des entreprises envers les personnes les plus éloignées de l’emploi. On ne peut pas attendre que les allocataires fassent toute la démarche ; les entreprises doivent s’impliquer en matière d’insertion, pour accueillir les publics les plus vulnérables. Retourner vers l’emploi quand on en a été éloigné très longtemps demande de l’accompagnement et une entreprise qui adapte ses dispositifs. Tel est l’objet de l’amendement.
 
 <!-- p. 473 -->
-<!-- entete-page: — 473 — -->
 
 M. le rapporteur. J’en soutiens l’idée, mais la charte n’a pas vocation à être validée par le comité national. En revanche, elle peut être déclinée dans les comités territoriaux. Je vous inviterai à les sensibiliser, une fois que vous aurez voté la loi.
 
@@ -11006,7 +10536,6 @@ Mme la présidente Charlotte Parmentier-Lecocq. Nous avons examiné 228 amendeme
 # * * *
 
 <!-- p. 474 -->
-<!-- entete-page: — 474 — -->
 
 ## 7. Réunion du mercredi 20 septembre 2023 à 21 heures 30 (article 4 [suite] à article 11)
 
@@ -11035,7 +10564,6 @@ Dans ce contexte, il convient de préciser les indicateurs de performance qui se
 #### (1) https://videos.assemblee-nationale.fr/video.13864476_650b3ec8a5f1c.commission-des-affaires-sociales-- examen-du-projet-de-loi-pour-le-plein-emploi-suite-20-septembre-2023
 
 <!-- p. 475 -->
-<!-- entete-page: — 475 — -->
 
 Mme Marie-Charlotte Garin (Ecolo - NUPES). Cet amendement vise à ce que le comité national France Travail soit copiloté par le ministre du travail et le ministre chargé de la jeunesse afin de lutter contre le chômage des jeunes et de favoriser leur insertion socioprofessionnelle.
 
@@ -11066,7 +10594,6 @@ M. le rapporteur. Vous souhaitez réserver au moins la moitié des voix aux part
 # Amendement AS662 de M. Jean-Hugues Ratenon
 
 <!-- p. 476 -->
-<!-- entete-page: — 476 — -->
 
 M. Jean-Hugues Ratenon (LFI - NUPES). Nous plaidons fermement pour que le comité national France Travail intègre systématiquement des représentants des collectivités d’outre-mer, qui présentent des spécificités marquées. Le taux de chômage élevé et le niveau de pauvreté y exacerbent les inégalités et la précarité. La présence de représentants de ces collectivités garantirait la prise en compte de leurs préoccupations et la défense de leurs intérêts.
 
@@ -11087,7 +10614,6 @@ Mme Sandrine Dogor-Such (RN). Par l’amendement AS802, nous souhaitons introdui
 Mme Marie-Charlotte Garin (Ecolo - NUPES). Il s’agit d’inclure au sein du comité national les associations représentatives des usagers, notamment les associations représentatives des personnes handicapées. Cet amendement AS1194 a été proposé par APF France handicap.
 
 <!-- p. 477 -->
-<!-- entete-page: — 477 — -->
 
 # M. Jean-François Rousset (RE). L’amendement AS777 est défendu.
 
@@ -11112,7 +10638,6 @@ M. Sébastien Peytavie (Ecolo - NUPES). Il y a dix jours, j’ai été invité a
 # En conséquence, les autres amendements tombent.
 
 <!-- p. 478 -->
-<!-- entete-page: — 478 — -->
 
 # Amendement AS964 de Mme Fanta Berete
 
@@ -11137,7 +10662,6 @@ M. le rapporteur. Les SIAE sont déjà membres du comité puisqu’elles sont me
 # Demande de retrait ou avis défavorable.
 
 <!-- p. 479 -->
-<!-- entete-page: — 479 — -->
 
 # Les amendements sont retirés.
 
@@ -11164,7 +10688,6 @@ Mme Anne Bergantz (Dem). Premier financeur de Pôle emploi, l’Unedic se verra 
 # M. Nicolas Turquois (Dem). Il ne me semble pas normal que l’Unedic participe de manière aussi importante au fonctionnement de France Travail, dans la mesure où ses excédents sont liés à la politique de l’emploi du Gouvernement. Par ailleurs, elle a, entre autres, pour mission d’accompagner le retour à l’emploi. Il paraît pertinent qu’elle dispose d’une voix délibérative compte tenu de son rôle en matière de financement. Certains équilibres sont peut-être à revoir.
 
 <!-- p. 480 -->
-<!-- entete-page: — 480 — -->
 
 M. Jocelyn Dessigny (RN). Nous nous opposerons à ces amendements, bien que l’on puisse comprendre la volonté de faire entendre la voix des organisations syndicales. Pour ce qui est de la gouvernance stratégique, politique et financière du réseau, je me demande comment on parviendra à faire travailler ensemble l’État, les collectivités territoriales et les partenaires sociaux compte tenu de la divergence de leurs intérêts dans cette instance éminemment politique.
 
@@ -11189,7 +10712,6 @@ M. Marc Ferracci (RE). J’ajouterai un argument politique. L’État, in fine, 
 # Amendement AS165 de M. Arthur Delaporte
 
 <!-- p. 481 -->
-<!-- entete-page: — 481 — -->
 
 M. Arthur Delaporte (SOC). On peut admettre que le ministre du travail fixe des orientations, mais on ne saurait accepter qu’il dispose d’un droit de veto – qui s’apparente à une extension du 49.3, à moins qu’on ne remonte jusqu’au veto royal – sur les travaux du comité national. Que le Parlement ait l’audace d’un geste d’émancipation en assumant de refuser ce droit de veto !
 
@@ -11214,7 +10736,6 @@ Aussi est-il proposé de créer une commission ultramarine, sous l’égide du c
 # Amendements identiques AS173 de M. Arthur Delaporte, AS499 de Mme Marie-Charlotte Garin, AS935 de M. Pierre Dharréville, AS1116 de M. Hadrien Clouet et AS1196 de M. Philippe Juvin
 
 <!-- p. 482 -->
-<!-- entete-page: — 482 — -->
 
 M. Arthur Delaporte (SOC). Cet amendement de repli vise à supprimer toute possibilité de réorganisation de la gouvernance régionale, en supprimant la possibilité pour le comité régional de l’emploi, de la formation et de l’orientation professionnelles (Crefop) de prendre le nom de comité régional de France Travail et d’exercer à la fois les missions du Crefop et celles des comités territoriaux de France Travail.
 
@@ -11231,7 +10752,6 @@ Mme Danielle Simonnet (LFI - NUPES). Cet amendement AS1116 a été travaillé av
 L’amendement vise à consolider le quadripartisme régional et les Crefop, en intégrant les comités territoriaux France Travail au sein des Crefop. Les prérogatives de ces derniers excédant l’accompagnement vers l’emploi, une confusion des missions des institutions selon les territoires ne représenterait en aucun cas une simplification, d’autant que les équilibres de gouvernance seraient susceptibles d’être modifiés.
 
 <!-- p. 483 -->
-<!-- entete-page: — 483 — -->
 
 M. Philippe Juvin (LR). Nous avons exprimé à plusieurs reprises notre inquiétude devant la recentralisation à laquelle procède le texte que ses défenseurs présentent comme une réforme de décentralisation : tel est le thème de l’amendement.
 
@@ -11254,7 +10774,6 @@ M. Arthur Delaporte (SOC). Il est dommage que nous n’ayons pas réussi à simp
 L’amendement vise à simplifier la gouvernance très lourde du réseau « Rail ». Plutôt que de créer trois échelons territoriaux – régional, départemental et local –, nous proposons de supprimer le niveau départemental au profit de la région, collectivité qui détient la compétence de l’emploi et de la formation professionnelle.
 
 <!-- p. 484 -->
-<!-- entete-page: — 484 — -->
 
 # Cependant, pour garantir la coordination, les départements seraient membres de droit du comité régional.
 
@@ -11275,7 +10794,6 @@ Comme vous souhaitez fragmenter la réflexion à toutes les échelles, il n’y 
 Mme Marie-Charlotte Garin (Ecolo - NUPES). Le projet de loi prévoit une gouvernance déclinée territorialement au travers de quatre comités – national, régional, départemental et local. La métropole de Lyon est pleinement concernée par toutes les dispositions législatives qui concernent les départements. Néanmoins, il faut s’assurer que le niveau départemental mentionné par le texte vise le département en tant que collectivité et non en tant que circonscription administrative, sous peine d’exclure cette métropole de Lyon pourtant partie prenante très active de la politique de l’emploi.
 
 <!-- p. 485 -->
-<!-- entete-page: — 485 — -->
 
 # M. le rapporteur. Votre amendement est satisfait car rien n’empêchera la métropole de Lyon de créer un comité ad hoc à côté du comité départemental.
 
@@ -11302,7 +10820,6 @@ Amendement AS501 de Mme Marie-Charlotte Garin, amendements identiques AS781 de M
 Alors que le projet de loi dresse la liste de la composition des comités nationaux, celle des comités territoriaux France Travail ainsi que leurs modalités d’organisation et de fonctionnement sont renvoyées à un décret, sans que la participation des partenaires sociaux, des usagers de Pôle emploi et des structures d’insertion soit acquise, alors que leur travail constitue un aspect essentiel de l’activité du réseau France Travail.
 
 <!-- p. 486 -->
-<!-- entete-page: — 486 — -->
 
 Il semble impossible, pour l’efficacité du dispositif, de constituer des comités territoriaux privés de l’expertise des partenaires sociaux et des structures d’insertion concernant les entreprises du bassin, les modalités d’insertion et les capacités du territoire à lever ou non les freins à l’emploi des publics accompagnés. Les usagers et les associations sont à même de connaître les besoins des personnes éloignées de l’emploi et d’orienter les politiques des comités locaux et départementaux.
 
@@ -11329,7 +10846,6 @@ M. le rapporteur. Il revient en partie sur une modification apportée par le Sé
 L’amendement vise à favoriser les liens et la cohérence entre les différents niveaux de comités territoriaux, en précisant que les comités régionaux et départementaux pourront formuler des propositions au préfet de région afin d’instituer des comités locaux.
 
 <!-- p. 487 -->
-<!-- entete-page: — 487 — -->
 
 # Au demeurant, l’installation progressive des comités territoriaux à l’horizon 2025 permettra de définir au mieux les articulations entre ces différentes entités.
 
@@ -11352,7 +10868,6 @@ Les comités régionaux et les Crefop fonctionnent bien, mais vous créez à cô
 M. Arthur Delaporte (SOC). Mon amendement vise à garantir une concertation avec les acteurs du bloc communal lors de la définition des périmètres des comités locaux. Le projet de loi introduit un niveau infradépartemental dont le découpage est à l’appréciation du préfet de région, après consultation des présidents de département et de région. En cohérence avec le principe de libre administration des collectivités territoriales, qui interdit notamment toute tutelle d’une collectivité sur une autre, et pour tenir compte des compétences exercées, la liste des acteurs qui feront partie de la concertation sur le découpage territorial est élargie au bloc communal. Cet amendement de l’organisation France urbaine a été rédigé en concertation avec l’Assemblée des communautés de France (ADCF).
 
 <!-- p. 488 -->
-<!-- entete-page: — 488 — -->
 
 M. le rapporteur. L’avis est défavorable sur ces amendements, qui commettent une confusion : ce n’est pas le préfet qui imposera le périmètre des comités locaux, c’est le territoire qui sollicitera le préfet. La démarche sera volontaire et adaptée aux besoins des bassins de vie. Elle partira du bas vers le haut et non l’inverse.
 
@@ -11375,7 +10890,6 @@ Cet amendement de l’organisation France urbaine a été rédigé avec l’ADCF
 # M. le rapporteur. Et c’est vous qui m’accusez de complexifier les choses ! Avis défavorable.
 
 <!-- p. 489 -->
-<!-- entete-page: — 489 — -->
 
 M. Jocelyn Dessigny (RN). Pour une fois, je vais rejoindre la position de M. le rapporteur : vous venez d’apporter, monsieur Delaporte, la parfaite démonstration de la capacité de la gauche à créer des usines à gaz, encore plus complexes que celles que le projet de loi bâtit. Nous voterons évidemment contre l’amendement.
 
@@ -11406,7 +10920,6 @@ Mme Marie-Charlotte Garin (Ecolo - NUPES). Les audits des opérateurs décidés 
 # Puis elle adopte l’amendement rédactionnel AS1397 de M. Paul Christophe.
 
 <!-- p. 490 -->
-<!-- entete-page: — 490 — -->
 
 # Amendements identiques AS504 de Mme Marie-Charlotte Garin et AS600 de Mme Farida Amrani
 
@@ -11427,7 +10940,6 @@ M. Philippe Juvin (LR). Je ne comprends pas cet amendement. Il va falloir dégag
 M. Hadrien Clouet (LFI - NUPES). Pourquoi installer des comités territoriaux pour piloter l’action locale et organiser une conférence des financeurs pour lui apporter des moyens ? Cette division entre la partie opérationnelle et la dimension financière n’a pas beaucoup de sens : soit la première est tributaire de la seconde et les décisions se prendront à la conférence des financeurs, soit cette dernière sera une coquille vide car son rôle sera circonscrit à la levée de fonds que distribuera le comité territorial.
 
 <!-- p. 491 -->
-<!-- entete-page: — 491 — -->
 
 Vous créez à nouveau des comités Théodule, dont les compétences sont tellement distinctes et étanches que personne ne prend de décision. Peut-être est-ce le seul moyen de faire encore une place au ministère du travail, mais ce système nous étonne.
 
@@ -11458,7 +10970,6 @@ M. Arthur Delaporte (SOC). J’entends ce coup de gueule. Nos amendements visent
 # M. Nicolas Turquois (Dem). Il faudrait s’occuper de l’emploi ? Regardons les chiffres : selon l’Unedic, l’emploi salarié a augmenté de 1 300 000 entre 2019, avant la crise, et 2023. Cela résulte d’une politique cohérente. Les résultats sont là, même s’il faut faire preuve d’humilité quant à ceux que nous attendons.
 
 <!-- p. 492 -->
-<!-- entete-page: — 492 — -->
 
 # La commission rejette l’amendement.
 
@@ -11491,7 +11002,6 @@ Il est d’autant plus important d’être vigilant sur la situation des mission
 Mme Josiane Corneloup (LR). Le Sénat a souhaité que la coprésidence des comités locaux de France Travail soit assurée conjointement par le représentant de l’État et un ou plusieurs représentants de collectivités territoriales ou de groupements de collectivités désignés par l’association départementale représentant les communes et intercommunalités du département.
 
 <!-- p. 493 -->
-<!-- entete-page: — 493 — -->
 
 L’articulation entre le niveau local et l’échelon régional est en effet essentielle pour gagner la bataille du plein emploi. C’est ce que démontrent au quotidien les instances constituées par les régions, telles que les comités locaux de l’emploi, de la formation et de l’orientation professionnelles en Pays de la Loire, les comités pour le développement de l’emploi en Centre-Val de Loire ou les comités d’animation territoriale emploi-formation en Normandie.
 
@@ -11522,7 +11032,6 @@ M. Arthur Delaporte (SOC). L’amendement vise à garantir une cohérence avec l
 # J’ajoute que l’amendement AS1464 qui vient d’être adopté soulève tout de même un problème démocratique, s’agissant de la coprésidence de l’instance locale sur décision du préfet.
 
 <!-- p. 494 -->
-<!-- entete-page: — 494 — -->
 
 # M. le rapporteur. Cela relève du pouvoir réglementaire. Avis défavorable.
 
@@ -11559,7 +11068,6 @@ La présence de représentants d’usagers de Pôle emploi, des missions locales
 Mme Farida Amrani (LFI - NUPES). Cet amendement de bon sens vise à ce que les comités territoriaux intègrent les représentants du personnel. Ils jouent en effet un rôle essentiel pour relayer la réalité du terrain vécue par les travailleurs du service public et de l’emploi auprès des personnes qu’ils accompagnent.
 
 <!-- p. 495 -->
-<!-- entete-page: — 495 — -->
 
 Leur présence est également indispensable pour défendre les droits des salariés des organisations du réseau France Travail, car la souffrance est bien souvent au rendez-vous des deux côtés du guichet. Leur exclusion serait antidémocratique et illustrerait une politique du chiffre.
 
@@ -11588,7 +11096,6 @@ M. Philippe Juvin (LR). Nous devons nous donner toutes les armes pour lutter con
 # M. le rapporteur. Nous tenons à rassurer les missions locales : seuls les jeunes étant accompagnés dans un cadre contractualisé vers la formation professionnelle ou l’emploi seront inscrits auprès de l’opérateur France Travail.
 
 <!-- p. 496 -->
-<!-- entete-page: — 496 — -->
 
 # M. Pierre Dharréville (GDR - NUPES). Cette proposition est issue des discussions avec l’UNML et permettra de préciser leur rôle.
 
@@ -11617,7 +11124,6 @@ Mme Katiana Levavasseur (RN). Rédigé en partenariat avec France urbaine, l’a
 # M. le rapporteur. Il me semble nécessaire de légiférer à droit constant en matière de compétences et d’organisation des collectivités.
 
 <!-- p. 497 -->
-<!-- entete-page: — 497 — -->
 
 # Avis défavorable.
 
@@ -11642,7 +11148,6 @@ Les acteurs de l’insertion agissent au plus près des personnes les plus éloi
 # M. le rapporteur. Le texte ne modifie pas le Crefop mais il importe que les SIAE soient représentées dans les comités régionaux. C’est ce que nous avons fait en les intégrant au comité national, la déclinaison se faisant ensuite par voie réglementaire. Votre noble ambition est satisfaite.
 
 <!-- p. 498 -->
-<!-- entete-page: — 498 — -->
 
 # Demande de retrait ou avis défavorable.
 
@@ -11675,7 +11180,6 @@ Mme Catherine Couturier (LFI - NUPES). Le département de la Creuse est le seul 
 C’est bien parce que nous ne disposons pas des résultats de l’expérimentation que nous voulons repousser d’un an l’entrée en vigueur de cet article 4. C’est de la simple raison, et ce genre de logique qui part du terrain a d’ailleurs présidé à la création de La République en Marche. Tout mon temps de parole n’est pas de trop pour défendre cet amendement.
 
 <!-- p. 499 -->
-<!-- entete-page: — 499 — -->
 
 # M. le rapporteur. Mon avis est défavorable sur tous les amendements créant des rapports.
 
@@ -11706,7 +11210,6 @@ M. Jocelyn Dessigny (RN). L’Aisne est un des départements concernés. L’exp
 Le projet de loi prévoit l’inscription automatique à Pôle emploi des personnes en situation de handicap. Si l’inscription dans le droit commun est une nécessité, la mise au travail forcé des personnes handicapées, sans aucune garantie de formation des personnels de France Travail au handicap, est dangereuse.
 
 <!-- p. 500 -->
-<!-- entete-page: — 500 — -->
 
 Le Gouvernement semble oublier que le handicap est le premier motif de discrimination en France et le validisme dans le monde du travail, le premier motif de saisine du Défenseur des droits. Le travail, loin d’émanciper uniformément, est aussi un lieu d’exclusion et de production de l’invalidité.
 
@@ -11735,7 +11238,6 @@ M. le rapporteur. Vous connaissez mon goût pour les rapports, monsieur Peytavie
 # M. Arthur Delaporte (SOC). L’amendement, rédigé avec APF France handicap, vise à autoriser les employeurs à préciser dans leurs offres d’emploi l’environnement de travail – bruit, luminosité, stress, accessibilité des bâtiments, horaires – afin que le demandeur d’emploi en situation de handicap candidate en connaissance de cause. Nous reprenons ainsi une proposition du rapport du haut-commissaire à l’emploi Thibaut Guilluy sur la préfiguration de France Travail.
 
 <!-- p. 501 -->
-<!-- entete-page: — 501 — -->
 
 Mme Danielle Simonnet (LFI - NUPES). Il y a de quoi être très inquiet. Alors que vous imposez l’inscription automatique à Pôle emploi des personnes en situation de handicap, vous refusez de donner des garanties sur la formation des agents.
 
@@ -11762,7 +11264,6 @@ La Creuse compte près de 3 000 bénéficiaires du RSA, qui souffrent à la fois
 Mme Karen Erodi (LFI - NUPES). Le projet de loi stigmatise les personnes les plus éloignées de l’emploi et élude la question des emplois disponibles. L’actuelle pénurie d’emplois est totalement ignorée par le Gouvernement. Si le chômage est en baisse, il faut relativiser la dynamique de l’emploi tant vantée : toutes catégories confondues, il y a plus de 5 millions de chômeurs inscrits à Pôle emploi pour 367 000 emplois vacants au deuxième trimestre 2023, selon la direction de l’animation de la recherche des études et des statistiques.
 
 <!-- p. 502 -->
-<!-- entete-page: — 502 — -->
 
 # Non, il ne suffit pas de traverser la rue pour trouver un emploi. Les chômeurs ne cherchent pas l’aumône sur le marché de l’emploi et doivent s’engager dans des emplois de proximité accessibles et surtout décents.
 
@@ -11791,7 +11292,6 @@ Mme Mathilde Hignet (LFI - NUPES). Quand, pour des raisons obscures liées aux a
 M. Hadrien Clouet (LFI - NUPES). L’amendement s’inscrit dans la continuité de nos débats sur la démocratisation du service public de l’emploi. Après les discussions sur la place des usagers dans l’organigramme – des comités territoriaux au comité national France Travail – nous vous proposons d’associer les
 
 <!-- p. 503 -->
-<!-- entete-page: — 503 — -->
 
 # usagers à la gestion des missions locales, répondant ainsi à une revendication ancienne des syndicats et des usagers.
 
@@ -11828,7 +11328,6 @@ M. Yannick Monnet (GDR - NUPES). Il s’agit de relayer la demande du Collectif 
 # L’opérateur France Travail se voit confier l’animation du réseau, la production d’indicateurs, le suivi des actions d’accompagnement et l’évaluation, l’orientation vers les organismes membres du réseau, l’élaboration du socle commun du comité national France Travail, la conception d’outils numériques, la gestion de l’académie France Travail et l’appui aux comités territoriaux.
 
 <!-- p. 504 -->
-<!-- entete-page: — 504 — -->
 
 Les auditions menées par le groupe Écologiste - NUPES ont fait apparaître les inquiétudes que soulèvent chez les acteurs institutionnels, les syndicats et les associations l’adéquation entre les objectifs fixés et les moyens financiers et humains dédiés à l’opérateur. Aujourd’hui, aucune garantie financière n’est donnée. L’exercice des nouvelles missions amputera les moyens dont dispose l’opérateur pour remplir sa mission première, l’accompagnement des demandeurs d’emploi vers un emploi durable et la protection des conditions de travail de ses salariés. Pôle emploi et ses agents seront mis sous pression.
 
@@ -11843,7 +11342,6 @@ D’autre part, nous nous opposons à la mise sous tutelle des missions locales 
 M. Pierre Dharréville (GDR - NUPES). L’évolution et la multiplication de ses missions transforment en profondeur le rôle de Pôle emploi. Pour la première fois, il aura à assumer l’animation du réseau, produire des indicateurs de suivi et d’évaluation, orienter les inscrits vers les organismes membres du réseau, mesurer les résultats des actions d’accompagnement, participer à l’élaboration du socle commun du comité national France Travail, concevoir les outils numériques, appuyer les comités territoriaux... Ces nouvelles missions ne s’accompagnent pas de moyens supplémentaires alors que ceux-ci manquent déjà. Le risque est donc bien réel de transformer Pôle emploi en un simple guichet unique d’enregistrement des inscrits et d’orientation de ces derniers vers d’autres opérateurs – Cap emploi ou les missions locales – mais aussi des prestataires privés, au prix d’une dégradation de l’accompagnement et d’une perte totale de sens du service public.
 
 <!-- p. 505 -->
-<!-- entete-page: — 505 — -->
 
 Les interrogations portent aussi sur le sens de ces nouvelles missions pour les agents de Pôle emploi qui risquent d’être absorbés par le triage, l’adressage et l’animation du réseau au détriment de l’accompagnement vers l’emploi. Pour toutes ces raisons, nous souhaitons la suppression de l’article.
 
@@ -11876,7 +11374,6 @@ M. Jocelyn Dessigny (RN). Qualification et compétence sont deux termes bien dif
 # Puis elle adopte l’amendement rédactionnel AS1407 de M. Paul Christophe.
 
 <!-- p. 506 -->
-<!-- entete-page: — 506 — -->
 
 # Amendement AS946 de M. Pierre Dharréville
 
@@ -11909,7 +11406,6 @@ M. Jocelyn Dessigny (RN). Le phénomène est sans doute marginal et je n’ai ja
 # Amendement AS941 de M. Yannick Monnet
 
 <!-- p. 507 -->
-<!-- entete-page: — 507 — -->
 
 # M. Yannick Monnet (GDR - NUPES). L’amendement vise à rétablir la mission d’orientation de Pôle emploi, que l’alinéa 6 fait disparaître à tort.
 
@@ -11938,7 +11434,6 @@ M. Pierre Dharréville (GDR - NUPES). L’amendement vise à supprimer les alin�
 # Suivant l’avis du rapporteur, la commission rejette l’amendement.
 
 <!-- p. 508 -->
-<!-- entete-page: — 508 — -->
 
 # Amendements identiques AS406 de Mme Isabelle Valentin et AS507 de Mme Marie-Charlotte Garin
 
@@ -11963,7 +11458,6 @@ M. Hadrien Clouet (LFI - NUPES). Pour illustrer ce problème, je viens de consul
 # Amendement AS948 de M. Yannick Monnet
 
 <!-- p. 509 -->
-<!-- entete-page: — 509 — -->
 
 # M. Yannick Monnet (GDR - NUPES). L’amendement vise à supprimer l’alinéa 24, répondant ainsi à l’inquiétude de l’UNML sur la prise en compte des spécificités de chacun dans la production des communs par France Travail.
 
@@ -11994,7 +11488,6 @@ M. Pierre Dharréville (GDR - NUPES). L’alinéa 27 supprime la concertation au
 # M. Nicolas Turquois (Dem). Notre collègue Clouet peut-il nous indiquer où est publiée l’offre d’emploi dont il a fait état ?
 
 <!-- p. 510 -->
-<!-- entete-page: — 510 — -->
 
 # M. Pierre Dharréville (GDR - NUPES). La légalité des offres d’emploi est un enjeu important car nous avons beaucoup de remontées sur des offres ne correspondant pas à ce que l’on est en droit d’attendre de l’opérateur.
 
@@ -12027,7 +11520,6 @@ M. Hadrien Clouet (LFI - NUPES). Cette modification est plus politique que réda
 # Mme Marie-Charlotte Garin (Ecolo - NUPES). L’article 5 prévoit de supprimer l’envoi du rapport du médiateur de Pôle emploi au Cnefop. Or ce dernier a énormément de prérogatives, et le rapport du médiateur fournit des informations utiles. Nous craignons que le but soit de faire taire une voix qui peut se montrer critique de la politique nationale de l’emploi.
 
 <!-- p. 511 -->
-<!-- entete-page: — 511 — -->
 
 # M. le rapporteur. Encore une fois, la suppression de la référence au Cnefop n’est qu’un toilettage car celui-ci n’existe plus depuis 2018.
 
@@ -12058,7 +11550,6 @@ M. Pierre Dharréville (GDR - NUPES). J’aimerais simplement comprendre pourquo
 M. Hadrien Clouet (LFI - NUPES). L’amendement vise à préciser que l’article 5 entrera en vigueur à l’expiration des expérimentations qui est en cours dans dix-huit départements. À notre grand désarroi, nous ne savons toujours rien sur les résultats de l’accompagnement et des sanctions expérimentées sur la
 
 <!-- p. 512 -->
-<!-- entete-page: — 512 — -->
 
 # situation et la vie des personnes concernées. Nous ne pouvons donc pas nous prononcer sur ce que vous proposez.
 
@@ -12089,7 +11580,6 @@ M. Arthur Delaporte (SOC). Il est minuit trois. Il y a deux cent trente et un an
 Mme la présidente Charlotte Parmentier-Lecocq. Certains députés ne souhaitent pas poursuivre l’examen du texte au-delà de minuit, d’autres souhaitent que l’on continue. Je propose que chaque groupe s’exprime sur ce point avant que nous procédions à un vote.
 
 <!-- p. 513 -->
-<!-- entete-page: — 513 — -->
 
 M. Arthur Delaporte (SOC). Il n’est pas sain de débattre de sujets aussi sérieux que l’insertion des travailleurs handicapés ou le service public de la petite enfance à deux ou trois heures du matin, quand nous ne serons plus en pleine possession de nos capacités intellectuelles. Qu’allons-nous dire aux acteurs associatifs ou aux syndicats, alors que rien ne nous empêche de continuer sereinement demain matin ? Je vous demande vraiment de renoncer à poursuivre ce soir.
 
@@ -12110,7 +11600,6 @@ M. Philippe Juvin (LR). Mais il n’est pas raisonnable de découvrir des sujets
 M. Hadrien Clouet (LFI - NUPES). Il reste un peu moins de 300 amendements : cela peut se faire demain matin. La possibilité d’ouvrir ce créneau avait d’ailleurs été évoquée. Ce soir, le nombre de collègues présents est trop faible pour assurer la qualité du travail parlementaire et les sujets de la petite enfance, du handicap et de l’outremer méritent mieux qu’un débat à trois heures du matin.
 
 <!-- p. 514 -->
-<!-- entete-page: — 514 — -->
 
 Mme Marie-Charlotte Garin (Ecolo - NUPES). Nous sommes très attachés aux questions de la petite enfance et du handicap. Je n’ai vraiment pas envie qu’on les traite au milieu de la nuit, après des heures de travail. Nous devons étudier cette partie du texte de façon sérieuse et à tête reposée, demain matin.
 
@@ -12141,7 +11630,6 @@ Mon amendement d’appel vise à plafonner la contribution de l’Unedic à Pôl
 # Sur votre amendement, mon avis est défavorable. Il ne s’agit pas de financer le RSA mais le retour à l’emploi, ce qui cohérent avec la mission de l’Unedic.
 
 <!-- p. 515 -->
-<!-- entete-page: — 515 — -->
 
 M. Arthur Delaporte (SOC). Vous ne pouvez pas dire que financer l’insertion des allocataires du RSA est comparable à financer l’indemnisation des chômeurs. L’Unedic a pour mission de procurer un revenu de remplacement et non de financer des aides sociales. Les allocataires du RSA ne sont pas des chômeurs.
 
@@ -12166,7 +11654,6 @@ M. le rapporteur. Il y a une grande confusion à propos de cet article, qui vise
 # M. Jocelyn Dessigny (RN). Je ne peux pas laisser mon collègue Delaporte parler ainsi de l’opposition. En l’occurrence, il y a deux oppositions dans cette salle : l’une respecte les règles et veut débattre de façon constructive, par respect pour les électeurs, même si elle n’est pas d’accord avec le procédé ; l’autre se contente de faire de l’obstruction et de se mettre en scène.
 
 <!-- p. 516 -->
-<!-- entete-page: — 516 — -->
 
 M. Philippe Juvin (LR). Je n’ai pas eu l’impression de faire de l’obstruction depuis trois jours. Mais ce soir, les membres de la majorité vont rester entre eux pour voter ce qui ne sera plus qu’une petite loi. J’espère qu’il y aura plus de débats en séance et que vous accepterez davantage d’entendre les oppositions. Je vous laisse à votre petite loi.
 
@@ -12187,7 +11674,6 @@ M. Benjamin Saint-Huile (LIOT). Au groupe LIOT, nous étions plutôt favorables 
 Mme la présidente Charlotte Parmentier-Lecocq. Le débat a eu lieu et nous avons voté. Certains députés ont décidé de quitter la commission, ce dont je suis vraiment désolée parce que les débats se déroulaient de façon constructive. C’est le choix des députés de ne pas soutenir leurs amendements. Il n’est pas exceptionnel qu’une commission décide de prolonger ses travaux jusqu’à deux ou trois heures du matin.
 
 <!-- p. 517 -->
-<!-- entete-page: — 517 — -->
 
 M. Arthur Delaporte (SOC). Après le départ de M. Juvin et de M. Saint-Huile et le mien, il ne vous restera plus qu’une opposition, celle que vous vous êtes choisie : l’extrême droite. Vous allez devoir continuer cette discussion pathétique entre vous. Cela m’attriste, car le débat était de qualité. Nous opposions nos visions philosophiques, nous avions préparé des amendements pour améliorer le texte et poser des garde-fous face à des dispositions qui nous paraissaient insupportables. Vous verrez que, sans opposition, c’est plus difficile.
 
@@ -12220,7 +11706,6 @@ Mme Anne Bergantz (Dem). Il s’agit de rétablir une disposition relative aux f
 # L’amendement est retiré.
 
 <!-- p. 518 -->
-<!-- entete-page: — 518 — -->
 
 # La commission adopte l’amendement rédactionnel AS1428 de M. Paul Christophe.
 
@@ -12247,7 +11732,6 @@ Le secteur associatif réclame sa suppression ou, à tout le moins, sa révision
 # La commission rejette l’amendement.
 
 <!-- p. 519 -->
-<!-- entete-page: — 519 — -->
 
 # Amendement AS984 de M. Didier Le Gac
 
@@ -12274,7 +11758,6 @@ De plus, conformément aux dispositions du règlement général sur la protectio
 # Avis défavorable.
 
 <!-- p. 520 -->
-<!-- entete-page: — 520 — -->
 
 # L’amendement est retiré.
 
@@ -12307,7 +11790,6 @@ M. Jocelyn Dessigny (RN). L’amendement AS1153, inspiré des travaux d’APF Fr
 M. Didier Le Gac (RE). Le Gouvernement n’aime pas beaucoup les demandes de rapport, mais un travail d’évaluation chiffrée des dispositions nouvelles touchant les Esat serait utile. L’article 9 est ambitieux, puisqu’il vise à faire converger les droits sociaux des travailleurs handicapés en milieu protégé avec ceux du milieu ordinaire. Il s’agit d’un objectif louable, mais les représentants des
 
 <!-- p. 521 -->
-<!-- entete-page: — 521 — -->
 
 Esat sont inquiets car ils se demandent comment ils pourront financer ces nouveaux droits individuels pour les travailleurs – mutuelle santé, transport, chèques-vacances, titres-restaurant. Ils s’interrogent sur l’ampleur du coût de ces mesures, d’où notre souhait de disposer d’un rapport sur la question.
 
@@ -12340,7 +11822,6 @@ Le Gouvernement a entendu les inquiétudes puisqu’il a validé le principe d�
 M. Nicolas Turquois (Dem). Je ne suis pas trop favorable aux demandes de rapport, mais de nombreuses associations ont regretté l’absence d’évaluations de long terme sur l’efficacité des politiques d’accompagnement vers le retour à l’emploi.
 
 <!-- p. 522 -->
-<!-- entete-page: — 522 — -->
 
 # Je souhaiterais que l’on évalue différents dispositifs d’accompagnement de personnes éloignées de l’emploi dans un délai de moyen terme, soit cinq ans après la promulgation de cette loi.
 
@@ -12367,7 +11848,6 @@ Mme la rapporteure. Le projet de loi autorise le transfert de la compétence d�
 # Les amendements étant satisfaits, j’émets un avis défavorable.
 
 <!-- p. 523 -->
-<!-- entete-page: — 523 — -->
 
 # L’amendement AS952 est retiré.
 
@@ -12394,7 +11874,6 @@ Mme Fanta Berete (RE). Je propose de reprendre une idée exposée dans plusieurs
 Le législateur doit intervenir pour que le schéma pluriannuel dresse un inventaire plus large et inclusif, qui se focalise sur les parents rencontrant le plus de difficultés pour trouver une place en crèche. Ces questions sont un axe à part entière de la justice sociale.
 
 <!-- p. 524 -->
-<!-- entete-page: — 524 — -->
 
 # Mme la rapporteure. Avis défavorable.
 
@@ -12421,7 +11900,6 @@ M. Nicolas Turquois (Dem). Il importait en effet d’abaisser le seuil, mais je 
 # La commission adopte successivement le sous-amendement et les amendements sous-amendés.
 
 <!-- p. 525 -->
-<!-- entete-page: — 525 — -->
 
 # Puis elle adopte l’amendement rédactionnel AS1489 de Mme Christine Le Nabour.
 
@@ -12448,7 +11926,6 @@ La commission adopte successivement le sous-amendement et l’amendement sous-am
 # Amendement AS1498 de Mme Christine Le Nabour
 
 <!-- p. 526 -->
-<!-- entete-page: — 526 — -->
 
 Mme la rapporteure. L’amendement vise à subordonner l’application du dispositif autorisant le relais petite enfance à accomplir des démarches administratives pour le compte des particuliers employeurs au consentement des assistants maternels. Il apparaît souhaitable de recueillir non seulement le consentement des parents, ce que prévoit déjà le texte, mais aussi celui des assistants maternels qu’ils emploient.
 
@@ -12475,7 +11952,6 @@ Si le maire n’est pas parvenu à réaliser son schéma territorial, nous propo
 # Suivant l’avis de la rapporteure, la commission adopte l’amendement.
 
 <!-- p. 527 -->
-<!-- entete-page: — 527 — -->
 
 # En conséquence, les amendements AS210 de M. Arthur Delaporte, AS1162 de Mme Danielle Simonnet et AS342 de Mme Emmanuelle Anthoine tombent.
 
@@ -12502,7 +11978,6 @@ Mme la rapporteure. Les priorités des services de la PMI sont fixées par le mi
 # La commission adopte l’amendement.
 
 <!-- p. 528 -->
-<!-- entete-page: — 528 — -->
 
 # Amendement AS1495 de Mme Christine Le Nabour
 
@@ -12529,7 +12004,6 @@ Le texte prévoit que les dispositions sur les compétences des autorités organ
 # M. Nicolas Turquois (Dem). Ce serait une avancée. La garde d’enfant est souvent un frein majeur au retour à l’emploi. J’invite le Gouvernement à aller vers les petites communes, notamment rurales, pour les informer et les inciter à imaginer des solutions : faire garder les enfants par mamie, ça n’existe plus, même à la campagne.
 
 <!-- p. 529 -->
-<!-- entete-page: — 529 — -->
 
 M. Jocelyn Dessigny (RN). Je reconnais le problème que pose le chevauchement avec les élections municipales. Cependant, le choix du 1er janvier 2025 risque de mettre en difficulté certaines municipalités : les dossiers et les montages financiers prennent du temps, et le délai me paraît trop court. J’aurais plutôt opté pour un report en 2027, et au 1er septembre puisque cela correspond à la rentrée scolaire.
 
@@ -12554,7 +12028,6 @@ M. Jocelyn Dessigny (RN). Il ne faut pas confondre vitesse et précipitation. Le
 # Amendement AS1113 du Gouvernement
 
 <!-- p. 530 -->
-<!-- entete-page: — 530 — -->
 
 Mme la ministre. À la suite du décès dramatique d’une petite fille dans une crèche en juin 2022 du fait d’actes de maltraitance, un rapport avait été demandé à l’Igas. Rendu public au printemps dernier, il pointe des faiblesses dans notre culture du contrôle, qui n’est pas ancrée dans notre pays.
 
@@ -12579,7 +12052,6 @@ M. Didier Le Gac (RE). Nous devons nous féliciter du renforcement des contrôle
 # Mme Katiana Levavasseur (RN). L’amendement demande un rapport sur les formations sanitaires et sociales, notamment sur leurs capacités d’accueil. Les dérives observées récemment dans les crèches ont de multiples causes mais on peut déjà pointer du doigt un manque criant de personnel, qui peut s’expliquer par le nombre insuffisant de places dans les formations.
 
 <!-- p. 531 -->
-<!-- entete-page: — 531 — -->
 
 # Mme la rapporteure. L’amélioration de la qualité des formations ne passe pas par la remise d’un rapport au Parlement, mais par l’adaptation de leur contenu aux besoins du secteur de la petite enfance.
 
@@ -12604,7 +12076,6 @@ M. Didier Le Gac (RE). Nous devons nous féliciter du renforcement des contrôle
 # * * *
 
 <!-- p. 533 -->
-<!-- entete-page: — 533 — -->
 
 # ANNEXES
 
@@ -12633,7 +12104,6 @@ M. Didier Le Gac (RE). Nous devons nous féliciter du renforcement des contrôle
 - Intercommunalités de France – M. Laurent Trogrlic, secrétaire national, président de la commission développement économique et enseignement supérieur, M. Romain Briot, directeur général adjoint en charge du pôle cohésion, Mme Charlotte Sorrin-Descamps, directrice générale adjointe en charge du pôle développement économique, et Mme Marie Morvan, conseillère cohésion sociale
 
 <!-- p. 534 -->
-<!-- entete-page: — 534 — -->
 
 - Audition commune :
 
@@ -12660,7 +12130,6 @@ M. Didier Le Gac (RE). Nous devons nous féliciter du renforcement des contrôle
 - Collectif alerte – M. Noam Leandri, président, Mme Carole Saleres, conseillère nationale emploi, travail, formation et ressources à l’APF France handicap, M. Daniel Verger, responsable accès au travail et protection sociale au Secours catholique-Caritas France, M. Henri Simore, chargé des questions d’insertion, d’emploi, de logements à ATD Quart Monde, M. Tarek
 
 <!-- p. 535 -->
-<!-- entete-page: — 535 — -->
 
 # Daher, directeur général d’Emmaüs France, et Mme Charlotte Penot, conseillère technique lutte contre l’exclusion
 
@@ -12685,7 +12154,6 @@ M. Didier Le Gac (RE). Nous devons nous féliciter du renforcement des contrôle
 ## * Ces représentants d’intérêts ont procédé à leur inscription sur le répertoire de la Haute Autorité pour la transparence de la vie publique s’engageant ainsi dans une démarche de transparence et de respect du code de conduite établi par le Bureau de l’Assemblée nationale.
 
 <!-- p. 537 -->
-<!-- entete-page: — 537 — -->
 
 <!-- tableau id=p537-t133 pages=537-540 -->
 - **Titre** : ANNEXE N° 2 : TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
@@ -12726,4 +12194,3 @@ M. Didier Le Gac (RE). Nous devons nous féliciter du renforcement des contrôle
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: — 540 — -->

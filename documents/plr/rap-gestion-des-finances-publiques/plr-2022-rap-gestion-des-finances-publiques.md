@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -154,7 +153,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Gestion des finances publiques
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion des finances publiques Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -185,7 +183,6 @@ Le MEFSIN s’inscrit dans la dynamique interministérielle de réforme de la po
 Dans le prolongement de la circulaire du Premier ministre du 25 février 2020 relative aux engagements de l’État pour des services publics écoresponsables, d’une part, et du Plan d’action climat du ministère présenté le 29 avril 2021, d’autre part, le développement durable a constitué un axe majeur d’évolutions des organisations. Le MEFSIN s’est ainsi engagé dans une démarche volontariste, « Bercy vert », pour fédérer l’ensemble de ses services et agents autour de thématiques écoresponsables, et a fait réaliser le bilan des émissions de gaz à effet de serre (BEGES) de l’administration centrale.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Gestion des finances publiques Mission 9 -->
 
 En outre, en lien avec la direction du budget, un outil de datavisualisation a été créé et mis en ligne pour les équipes du secrétariat général des MEF afin de présenter de manière synthétique et interactive les principaux résultats de la deuxième édition du budget vert (nouvelle classification des dépenses budgétaires et fiscales selon leur impact sur l’environnement associé à une identification des ressources publiques à caractère environnemental).
 
@@ -216,7 +213,6 @@ Portée par le Secrétariat général, la réforme de l’action sociale minist�
 La DGFIP continue quant à elle de déployer son nouveau réseau de proximité afin de renforcer sa présence dans les territoires tout en modernisant l’organisation de ses services. Les collectivités territoriales disposant d’une telle implantation se montrent très satisfaites par ce dispositif, ainsi que par celui des conseillers aux décideurs locaux.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion des finances publiques Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Dans le domaine de la relation de confiance et de l’accompagnement des entreprises, la DGFIP poursuit son action en faveur des entreprises, notamment via le dispositif de partenariat fiscal.
 
@@ -247,7 +243,6 @@ En 2022, la maîtrise des délais de paiement de la dépense publique a été as
 Dans le domaine de la qualité des comptes locaux, les premiers comptes financiers uniques (CFU) ont été mis en place en 2022 (75 collectivités expérimentatrices, 237 CFU produits en comptant les budgets annexes). Le premier bilan réalisé fait état de retours très positifs de l’ensemble des acteurs.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Gestion des finances publiques Mission 11 -->
 
 ##### COMPTABILITÉ ANALYTIQUE
 
@@ -298,7 +293,6 @@ Le numérateur correspond à la somme des réponses apportées dans les délais 
 Côté DGDDI, il correspond au numérateur du sous-indicateur 2.1.1 « Taux de réponse aux demandes de rescrit dans les délais réglementaires » du programme 302.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion des finances publiques Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Côté DGFiP, il correspond au numérateur du sous-indicateur 2.1.3 « Taux de réponse de la DGFiP aux demandes de rescrit dans le délai de trois mois (rescrit général) » du programme 156.
 
@@ -321,7 +315,6 @@ Pour la composante DGDDI de l’indicateur, ces éléments sont détaillés dans
 Pour la composante DGFiP de l’indicateur, ces éléments sont détaillés dans le programme 156 (sous -indicateur 2.1.3 « Taux de réponse de la DGFiP aux demandes de rescrit dans le délai de trois mois (rescrit général)  »). En 2022, ce taux s’établit à 94,14 %, un niveau supérieur à celui constaté en 2021 (92,55 %), et très au-dessus d’une prévision (84,5 %) qui tenait compte de la haute performance atteinte au cours de la crise sanitaire. Ce résultat en hausse provient d’une légère baisse de l’activité (11 000 demandes de rescrits, soit -2 % par rapport à 2021).
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Gestion des finances publiques Mission 13 -->
 
 ##### OBJECTIF 2 : Améliorer l'efficacité de la lutte contre la fraude fiscale et du traitement des dépenses publiques, assurer
 
@@ -394,7 +387,6 @@ Remarques :
 - par construction, ce sous-indicateur ne peut faire l’objet d’aucun rétrocalcul.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion des finances publiques Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 - à compter du PAP 2022, de manière à suivre l’évolution du taux de recouvrement sur les cycles suivants de recouvrement complet, ce sous-indicateur est remplacé par le « Taux brut de recouvrement des prélèvements sur les revenus de N -2 des particuliers en mode PAS (prélèvement à la source) ».
 
@@ -455,7 +447,6 @@ Ce bon résultat trouve son origine dans la conjugaison de :
 - la déclaration automatique, qui permet à l’usager disposant de revenus pré-remplissables et n’ayant pas enregistré de changement de situation de famille ou d’adresse, d’être taxé sans intervention de sa part ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Gestion des finances publiques Mission 15 -->
 
 - la relance automatisée des défaillants déclaratifs à l’impôt sur le revenu, mise en place en 2020 en lieu et place d’une relance ciblée.
 
@@ -484,7 +475,6 @@ En matière de recouvrement des recettes des collectivités locales, le résulta
 \1. Cette volumétrie exceptionnelle résulte notamment du rattrapage en 2021 des émissions de titres qui n’ont pu être réalisées par les ordonnateurs en 2020 du fait de la crise sanitaire.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion des finances publiques Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -526,7 +516,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Gestion des finances publiques Mission 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -582,7 +571,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Gestion des finances publiques Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -644,7 +632,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Gestion des finances publiques Mission 19 -->
 
 <!-- p. 21 -->
 
@@ -653,7 +640,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 156 : Gestion fiscale et financière de l'État et du secteur public local
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -692,7 +678,6 @@ Dans le domaine du contrôle fiscal, la programmation des contrôles issus du da
 En outre, l’amélioration du taux de recouvrement des créances de contrôle fiscal s’est poursuivie, les résultats 2022 dépassant la cible initialement fixée (un peu plus de 71 % pour une cible à 68 %). Ces bons résultats s’appuient notamment sur le développement des procédures de régularisation (art. L62 du livre des procédures fiscales) et de transaction.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Bilan stratégique Programme n° 156 23 -->
 
 - Améliorer l’efficacité du traitement des dépenses et des recettes publiques et la qualité des comptes
 
@@ -723,7 +708,6 @@ En 2022, le service « Gérer mes biens immobiliers » s’est enrichi d’une
 En outre, l’année 2022 a été marquée par l’achèvement de la disparation de la taxe d’habitation sur les résidences principales et par la suppression de la contribution à l’audiovisuel public.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Bilan stratégique PLR 2022 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -752,7 +736,6 @@ En outre, l’année 2022 a été marquée par l’achèvement de la disparation
 ##### INDICATEUR 3.1 : Taux d'intervention et d'évolution de la productivité
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 25 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -808,7 +791,6 @@ Il comprend, au dénominateur, le montant des créances nettes issues du contrô
 Il exclut les créances de contrôle fiscal sur lesquelles les comptables ne peuvent pas agir (créances en procédures collectives et contestées avec sursis de paiement) ainsi que les créances relatives aux impôts locaux et à « l’exit tax ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLR 2022 -->
 
 Calculé en taux net, il mesure l'efficacité de l'action en recouvrement forcé de la DGFiP dans le cadre du contrôle fiscal. Il est donc soumis à une certaine volatilité (l'exclusion du périmètre de l'indicateur d'une créance en sursis de paiement d'un montant exceptionnel ou, à l'inverse, sa réintégration peut provoquer une variation brutale de son résultat).
 
@@ -870,7 +852,6 @@ Il correspond au rapport entre le coût constaté en PLF n+2 des dépenses fisca
 Remarque : compte tenu du calendrier de disponibilité des données composantes de l’indicateur ( cf. ci-avant : PLF n+2), la réalisation 2022 sera disponible et analysée dans le cadre du volet Voies et moyens annexé au projet de loi de finances 2024.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 27 -->
 
 #### INDICATEUR
 
@@ -915,7 +896,6 @@ Pour mémoire, la forte dégradation de l’indicateur entre 2020 et 2021 s’ex
 Enfin, une part non négligeable des dossiers pénaux de 2022 concerne, comme en 2021, la fraude au fonds de solidarité. Toutefois, l’impact sur l’activité pénale des services n’est pas pris en compte par l’indicateur CF -57 créé avant le début de la crise sanitaire et dont le périmètre exclut toutes les affaires non fiscales, alors même que les moyens et l’expertise pénale fiscale ont été mobilisés pour ce faire.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLR 2022 -->
 
 En 2022, la part des opérations en fiscalité internationale (sous-indicateur 1.1.3) s’établit à 15,05 %, un niveau en nette progression par rapport à celui enregistré en 2021 (13,15 %). Si l’indicateur se situe juste en-dessous de sa cible pour 2022 (15,25 %), il dépasse pour la première fois le seuil des 15 %).
 
@@ -936,7 +916,6 @@ La sincérité de la loi de finances implique que la qualité des prévisions fo
 L’amélioration de l’accessibilité à la norme fiscale traduit les efforts réalisés par l’administration pour assurer, dans les meilleurs délais, la mise en œuvre des dispositions fiscales adoptées par le Parlement. Sa mesure est réalisée par l’indicateur « Délais de production des textes réglementaires et de la doctrine fiscale opposable à l’administration  » (1.4), à travers le sous-indicateur « Pourcentage des instructions fiscales publiées dans le délai de 6 mois après l’entrée en vigueur du texte appliqué » (1.4.2). Le résultat de ce sous-indicateur devrait être connu à la fin du premier trimestre 2023.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 29 -->
 
 #### OBJECTIF 2 – Renforcer la qualité de service au profit des usagers et des partenaires
 
@@ -992,7 +971,6 @@ Mode de calcul :
 Exprimé en taux, déterminé à l’appui d’un questionnaire adressé à l’ensemble des entreprises ayant signé un protocole de partenariat, il mesure le taux de satisfaction des entreprises vis-à-vis des méthodes et procédures appliquées par la Direction des grandes entreprises de la DGFiP (DGE) dans le cadre de la relation de confiance (qualité des échanges, délais et qualité de traitement des rescrits, etc).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLR 2022 -->
 
 - Sous-indicateur : “Indice de satisfaction des collectivités territoriales concernant les prestations des CDL”
 
@@ -1077,7 +1055,6 @@ Commentaires techniques
 Source des données  : DGFiP
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 31 -->
 
 - Sous-indicateur : “Indice de qualité des comptes locaux”
 
@@ -1146,7 +1123,6 @@ Ce sous-indicateur mesure la proportion d'entités publiques (collectivités loc
 La dématérialisation est considérée comme totale dès lors que plus de 90 % des mandats de dépense donnant lieu à paiement sont appuyés de pièces justificatives dématérialisées et que la collectivité a adopté la signature électronique des bordereaux récapitulatifs de mandats de dépense.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLR 2022 -->
 
 - Sous-indicateur : “ Taux de paiement dématérialisé ”
 
@@ -1179,7 +1155,6 @@ Dans le domaine du conseil de proximité aux élus territoriaux, l’indice de s
 En termes de rapidité et de qualité de la transmission des informations aux usagers, l’indicateur composite « Indice de Qualité de Service » (2.1.6) s’établit en 2022 à 81,69 %, un niveau légèrement supérieur à la prévision (80,5 %) et en hausse par rapport au résultat 2021 (78,2 %).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 33 -->
 
 Les résultats relatifs à l’accueil physique et à la messagerie dépassent pour la plupart les prévisions :
 
@@ -1216,7 +1191,6 @@ En 2022, le délai de paiement par les comptables des dépenses du secteur local
 En matière de dématérialisation de l’offre de service aux usagers, la part des budgets de collectivités mettant en œuvre la dématérialisation totale (sous-indicateur 2.4.1) poursuit sa progression. Elle s’établit à 89,91  % au 31 décembre 2022 (contre 87,53 % au 31 décembre 2021), au-dessous de la prévision (95 %). Ce constat en demi-teinte mérite toutefois d’être nuancé. En effet, les organismes soumis à une obligation législative (loi n°  2014-58 du 27 janvier 2014 MAPTAM et loi n° 2015-991 du 7 août 2015 NOTRé) sont au rendez-vous de la dématérialisation avec un taux de dématérialisation au quatrième trimestre 2022 de 95,07 %.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Objectifs et indicateurs de performance PLR 2022 -->
 
 Le retrait par rapport à la cible fixée s’explique principalement par la mise en œuvre d’un contrôle allégé en partenariat dispensant un certain nombre de collectivités de la production de pièces justificatives sur certaines natures de dépenses, d’une part, et par une qualité insuffisante dans le référencement des pièces justificatives, d’autre part, éléments qui font baisser le taux de mandats accompagnés de pièces justificatives dématérialisées. En ce sens, si la qualité du référencement des pièces justificatives continue de progresser, ce sujet demeure un point d’attention puisque certaines collectivités se trouvent en dématérialisation totale des échanges sans pour autant atteindre le seuil de 90 % des mandats avec pièces justificatives dématérialisées dès lors que certains mandats ne portent pas, à tort, de référence vers des pièces dématérialisées précédemment produites (typiquement les mandats de paye).
 
@@ -1267,7 +1241,6 @@ Le taux rapporte les dépenses engagées directement et indirectement par la DGF
 S’agissant du paiement des dépenses de l’État, le dénominateur comprend les dépenses payées après ordonnancement, les opérations de paye et les dépenses de pensions des fonctionnaires. Sont en revanche exclues du périmètre, en raison de leur particularisme, les dépenses des comptes spéciaux du Trésor, les dépenses de dette publique et les dépenses en atténuation de recettes, dont l’inclusion dénaturerait la signification du taux.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Objectifs et indicateurs de performance Programme n° 156 35 -->
 
 Pour leur part, les dépenses du secteur public local correspondent à celles payées par les services déconcentrés de la DGFiP pour le compte de l'ensemble des organismes concernés (collectivités territoriales et leurs établissements publics, établissements publics de coopération intercommunale, offices d’HLM, établissements de santé et établissements médico-sociaux).
 
@@ -1310,7 +1283,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 - le traitement des actes cadastraux (+14 %) dans le cadre d’un marché dynamique, face à une baisse des effectifs (-1,6 % sur la période 2021-2022).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1377,7 +1349,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Présentation des crédits et des dépenses fiscales Programme n° 156 37 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1409,7 +1380,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p038-t136 pages=38 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -1464,7 +1434,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Présentation des crédits et des dépenses fiscales Programme n° 156 39 -->
 
 <!-- tableau id=p039-t152 pages=39 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1511,7 +1480,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p040-t136 pages=40 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -1560,7 +1528,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Présentation des crédits et des dépenses fiscales Programme n° 156 41 -->
 
 <!-- tableau id=p041-t136 pages=41 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -1601,7 +1568,6 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1632,7 +1598,6 @@ La dépense fiscale n° 110211 « Réduction d’impôt pour frais de comptabi
 Cette augmentation prévisionnelle provient de données partielles recueillies au titre des revenus 2021 pour lesquelles il est possible de constater une augmentation des montants pour frais de comptabilité et d’adhésion à un organisme agréé par rapport aux données recueillies pour l’année 2021 à la même période.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 43 -->
 
 ## Justification au premier euro
 
@@ -1685,7 +1650,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 Les crédits hors-titre 2 du programme 156 ont été réduits de 2,26 M€ en AE et en CP par rapport au PLF, conformément à l’amendement gouvernemental n° 933 du 10 décembre 2021 portant sur la mise en œuvre du plan d’économies sur les achats de l’État.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1726,7 +1690,6 @@ Les reports de crédits HT2 de la gestion 2021 sur la gestion 2022 publiés, con
 - Décret de virement de crédits HT2 n° 2022-935 du 27 juin 2022 à destination du programme 156 : 02 M€ en AE et en CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 45 -->
 
 - Décret de virement de crédits HT2 n° 2022-1517 du 05 décembre 2022 à destination du programme 156 : 2,5 M€ en AE et CP.
 
@@ -1769,7 +1732,6 @@ La réserve a été intégralement dégelée en fin de gestion, afin notamment d
 Conformément aux dispositions prévues dans le contrat d’objectifs et de moyens signé en 2020, la DGFiP a bénéficié d’un mouvement de fongibilité asymétrique, en fin de gestion, pour un montant de 50 M€ en AE et CP.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1817,7 +1779,6 @@ La ventilation des autres catégories est la suivante :
 Les transferts en gestion (4,83 ETPT) correspondent aux transferts entrants en provenance des programmes 147 (2 ETPT), 214 (5,25 ETPT), et 217 (0,33 ETPT) et au transfert sortant à destination du programme 354 (-2,75 ETPT) décrits infra dans les mouvements réglementaires.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 47 -->
 
 L’écart en emplois entre la réalisation et la LFI 2022 (après transferts en gestion) de -2 018,83 ETPT a pour origine des vacances récurrentes constatées en exécution, qui s’expliquent par une saisonnalité différente des départs en retraite et des recrutements.
 
@@ -1866,7 +1827,6 @@ Par rapport à l’année 2021 (4 408 ETP), les départs en retraite ont dimin
 - une réalisation 2022 des autres sorties définitives supérieure de +218 ETP à la prévision, en raison d’une part de sorties de contractuels plus nombreuses liées à des volumes de recrutements en progression sur les années précédentes et d’autre part à des départs dans le cadre du dispositif de rupture conventionnelle, prévu par l’article 72 de la loi de transformation de la fonction publique, mis en place à partir de 2020 et qui ont représenté 179 sorties en ETP en 2022 ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 - une réalisation 2022 des autres départs légèrement supérieure +16 ETP à la prévision. Les autres départs correspondent à des réductions de quotités de travail, des départs en détachement d’agents du ministère, des départs réalisés dans le cadre d’une mobilité interne au ministère mais impliquant un changement de programme budgétaire, des départs en congé de longue durée (CLD), en congé de formation professionnelle, en congé parental et, enfin, en disponibilité.
 
@@ -1905,7 +1865,6 @@ Les autres entrées, au nombre de 1 496, sont constituées des détachements en
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 49 -->
 
 <!-- tableau id=p049-t127 pages=49 -->
 - **Unité** : (en ETP)
@@ -1958,7 +1917,6 @@ Le programme comprend 93 025 ETPT :
 - L’action n° 09 « Soutien » comporte 12 464 ETPT qui correspondent à 13,40 % de l’ensemble des ETPT du programme.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 - L’action n° 10 « Élaboration de la législation fiscale » comporte 198 ETPT qui correspondent à 0,21 % de l’ensemble des ETPT du programme.
 
@@ -2000,7 +1958,6 @@ Les unités de gestionnaires sont exprimées en ETP : l’équivalent temps pl
 - Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d’emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins et prévision des évolutions quantitatives et qualitatives, détermination des emplois-type, anticipation des recrutements et des formations, conseil individuel des agents, élaboration des parcours professionnels.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 51 -->
 
 ##### Périmètre retenu pour les effectifs gérés
 
@@ -2089,7 +2046,6 @@ La dépense relative à l’allocation d’aide au retour à l’emploi (ARE) s�
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 L’exécution des crédits du titre 2 hors CAS Pensions s’est élevée à 4 576,2 M€, soit une exécution supérieure de 7,1 M€ par rapport à la LFI résultant du solde d’écarts positifs et négatifs par rapport à la prévision et notamment :
 
@@ -2102,7 +2058,6 @@ L’exécution des crédits du titre 2 hors CAS Pensions s’est élevée à 4 
 - Les mesures générales s’élèvent à 76,5 M€, soit une augmentation de 70,9 M€ par rapport à la LFI. Cette survaleur s’explique par les mesures prises pour lutter contre l’inflation. L’indemnité de garantie individuelle du pouvoir d’achat (7,5 M€) prévue par le décret n° 2008-539 du 6 juin 2008, et versée à 17 008 agents, génère un surcoût par rapport à la LFI de 2,4 M€. La variation du point de la fonction publique (+3,5 % au 1er juillet 2022) a quant à elle entraîné une hausse de la dépense de 60,3 M€. Enfin, les différents relèvements de l’indice minimum de traitement 2022 (IMT 343 et IMT 352) (pour 5,4 M€), majorés des EAP des mesures de relèvement 2021 (3,3 M€), ont engendré une dépense supplémentaire de 8,2 M€ par rapport aux mesures inscrites en LFI à hauteur de 0,5 M€.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 53 -->
 
 <!-- tableau id=p053-t170 pages=53 -->
 |  | Date du relèvement de l’Indice minimum | Montant Hors Cas (en M€) | ETP concernés |
@@ -2138,7 +2093,6 @@ Ces coûts s’entendent charges patronales incluses (catégorie 22 hors CAS Pen
 Le coût moyen de la catégorie A+ est supérieur au coût moyen de sortie. En effet, les sorties les plus nombreuses ont concerné des personnels bénéficiant des rémunérations les moins importantes de la catégorie A+. Le coût moyen de la catégorie C est également supérieur au coût moyen de sortie. Cette déformation est liée à la surreprésentation des contractuels, moins rémunérés en moyenne que les titulaires, dans les départs.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 Les écarts de coûts entre les données du PAP et du RAP, peu significatifs, proviennent pour l’essentiel d’une variation de la consistance de différents flux. Ainsi, sur la catégorie A une répartition différente de la typologie des entrées (notamment par concours, retours de positions, recrutements de contractuels) est constatée entre la prévision et l’exécution.
 
@@ -2185,7 +2139,6 @@ Elle a également permis de financer :
 - l’augmentation du nombre de conseillers aux décideurs locaux, qui bénéficient d’un régime indemnitaire spécifique, en lien avec la restructuration du réseau comptable de la DGFiP.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 55 -->
 
 ##### ACTION SOCIALE - HORS TITRE 2
 
@@ -2209,7 +2162,6 @@ Le ratio moyen d’efficience bureautique (REB) pour la DGFiP rapporte la somme 
 Pour la DGFiP, le nombre de postes de travail en 2022 s’élève à 122 274, en baisse par rapport à 2021 (133 259 en 2021) en raison du non remplacement de certains matériels anciens. La réalisation 2022 s’établit à 740  € de coût bureautique par poste, soit un recul de l’ordre de 14 % par rapport à la réalisation 2021. Ce recul, enregistré pour la deuxième année consécutive, s’est accentué en 2022 principalement en raison de la poursuite de la baisse des achats d’ordinateurs portables post-COVID, les agents ayant été fortement équipés dès 2020. La réduction des dépenses de téléphonie fixe individuelle contribue également à la réduction du REB en 2022.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -2255,7 +2207,6 @@ Ces obligations feront l’objet d’une entrée en vigueur progressive en tenan
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 57 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -2305,7 +2256,6 @@ La refonte de FICOBA a pour ambition de :
 - renforcer la qualité des données en définissant un nouveau dispositif de gestion des anomalies d’alimentation de FICOBA, dont le traitement est source de lourdeurs pour les banques et la DGFiP ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 - améliorer l’expérience de l’utilisateur à travers une restitution web mise aux standards actuels en termes d’accessibilité et d’ergonomie ;
 
@@ -2354,7 +2304,6 @@ Afin de garantir une meilleure fiabilité des bases de la fiscalité directe loc
 Ce projet vise, en optimisant le processus de détection des constructions ou aménagements non déclarés, à permettre de lutter plus efficacement contre les anomalies déclaratives et ainsi mieux répondre aux souhaits d’équité et de justice fiscale des citoyens, par la juste imposition des biens. Il va également offrir la possibilité de faciliter la représentation sur le plan cadastral des bâtiments et des piscines, à partir des prises de vues aériennes.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 59 -->
 
 Concrètement, les algorithmes permettent d’extraire des images aériennes publiques de l’IGN, consultables par tous sur le site internet www.geoportail.gouv.fr, les contours des immeubles bâtis ainsi que des piscines. Un traitement informatique vérifie ensuite, à partir notamment des déclarations des propriétaires effectuées auprès des services de l’urbanisme et de l’administration fiscale, si les éléments ainsi détectés sur les images sont correctement imposés aux impôts directs locaux (taxe foncière notamment). Un agent de l’administration fiscale vérifie ensuite systématiquement chaque anomalie détectée avant toute opération de relance du propriétaire du bien et in fine de taxation.
 
@@ -2393,7 +2342,6 @@ La généralisation à l’ensemble du territoire métropolitain est engagée su
 Le projet a fait l’objet d’un avis conforme de la direction interministérielle du numérique (DINUM) au titre de l’article 3 du décret n° 2019-1088, rendu le 12 novembre 2021. Le coût total du projet inclut deux années de fonctionnement. Son périmètre a été élargi afin de répondre également aux besoins de pilotage des missions foncières et cadastrales effectuées par les services départementaux des services fonciers.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 ##### GÉRER MES BIENS IMMOBILIERS - GMBI
 
@@ -2450,7 +2398,6 @@ Fin 2022 et début 2023 de nouvelles fonctionnalités ont été déployées pour
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 61 -->
 
 Le coût total du projet inclut deux années de fonctionnement, portées sur l’année 2024 et suivantes.
 
@@ -2497,7 +2444,6 @@ Le coût total du projet inclut deux années de fonctionnement, portées sur les
 Pour répondre à des besoins complémentaires exprimés dans le cadre du nouveau réseau de proximité, il a été nécessaire d’aller plus loin que ce qui était prévu initialement, en ouvrant la possibilité de disposer de périmètres distincts selon les différentes missions assignées aux structures de la DGFiP.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 L’évolution nécessaire a conduit à d’importants travaux de fiabilisation et de complètement des données issues du référentiel historique. Cette révision a généré un allongement du calendrier du projet, une charge supplémentaire sur l’ensemble des phases du projet, engendrant des coûts additionnels ainsi qu’une extension du périmètre de l’assistance externe.
 
@@ -2552,7 +2498,6 @@ La modification du coût complet et du planning prévisionnel de déploiement du
 Une provision correspondant à un trimestre est ajoutée sur le budget 2024, pour financer les ajustements du dernier lot à prévoir sur le début d’année.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 63 -->
 
 ##### PILOTAGE ET ANALYSE DU CONTRÔLE - PILAT
 
@@ -2605,7 +2550,6 @@ L’ex-DINSIC avait rendu un avis conforme pour le projet en 2019 (cf. procédur
 Une partie des applications (Portail CF, Galaxie, Vue 360) sont d’ores et déjà mises en production. Les travaux de développement relatifs au cœur du projet (« PILOT CF ») sont en cours.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 Le premier module de PILOT CF ainsi que deux nouvelles applications (ALERTES CF et ALTO 3) devraient être mises à disposition des utilisateurs d’ici fin 2023.
 
@@ -2655,7 +2599,6 @@ Compte tenu de la complexité du projet, de premiers modules sur la gestion des 
 Une feuille de route globale attendue en 2023 précisera alors les modalités de déploiement des fonctionnalités des différents modules (recouvrement des créances des particuliers, des amendes, recouvrement amiable/forcé). La Dinum sera associée à ces travaux.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 65 -->
 
 <!-- tableau id=p065-t164 pages=65 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2689,7 +2632,6 @@ Une feuille de route globale attendue en 2023 précisera alors les modalités de
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 Au 31 décembre 2022, les restes à payer du programme 156 s’établissent à 752,18 M€, en hausse par rapport à ceux enregistrés en fin de gestion 2021 (672,28 M€ en RAP 2021). Cette évolution s’explique :
 
@@ -2698,7 +2640,6 @@ Au 31 décembre 2022, les restes à payer du programme 156 s’établissent à 7
 - par la part importante des engagements informatiques enregistrés en 2022, notamment en fin de gestion.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 67 -->
 
 ### Justification par action
 
@@ -2744,7 +2685,6 @@ Ainsi, par rapport au RAP 2021, les effectifs de l’action 01 augmentent de 63�
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p068-t152 pages=68 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2794,7 +2734,6 @@ COÛTS SYNTHÉTIQUES
 L’augmentation entre 2021 et 2022 du nombre des établissements recensés par la DGE est comparable à celle du nombre des entreprises relevant de son périmètre de gestion (+1,4 % entre 2021 et 2022).
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 69 -->
 
 <!-- tableau id=p069-t158 pages=69 -->
 - **Titre** : Évolution du coût direct (en €) de gestion d’un dossier d’une grande entreprise :
@@ -2840,7 +2779,6 @@ Les effectifs consacrés à l’action n° 02 « Fiscalité des PME » corres
 - aux personnels contribuant à la mise en œuvre de cette action au sein des services centraux, des ESI, des centres des impôts fonciers (CDIF), des centres de contact (CDC), des équipes départementales de renfort (EDR), des directions régionales et départementales des finances publiques (DR/DFiP), des pôles de contrôle revenus/patrimoine (PCRP) et de la direction des créances spéciales du Trésor (DCST).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 Pour 2022, les effectifs déclarés pour l’action 02 diminuent de 64 ETPT, soit -0.3 % par rapport au RAP 2021 (18 804 ETPT). Cette baisse est moins importante qu’en 2021 en raison d’un volume global d’emplois à supprimer moins important au titre de 2022, du renfort des services informatiques en charge du développement et ce pour toutes les actions, et du transfert d’emplois au profit de la DGFiP dans le cadre du transfert de la gestion des taxes douanières. Comme l’ensemble des actions, l’action 02 est impactée par le changement d’imputation des effectifs des services communs ou en congés longue maladie. La baisse des effectifs de l’action 02 est plus significative pour la sous-action contentieux en raison de la fin du soutien de l’activité des SIP pour le traitement des demandes d’aide d’obtention du fonds de solidarité
 
@@ -2888,7 +2826,6 @@ Ces dépenses sont inférieures de 11,27 M€ en AE et 6,64 M€ en CP à la p
 - des dépenses de fonctionnement courant pour un total de 3,86 M€ en AE et 3,82 M€ en CP.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 71 -->
 
 ##### 2- les remises diverses versées aux buralistes pour la vente de timbres de 13,12 M€ en AE et en CP, sont en baisse de -6 M€ en AE et en CP par rapport à la prévision initiale (19 M€ en AE et en CP).
 
@@ -2936,7 +2873,6 @@ BNC : bénéfices non commerciaux
 BA : bénéfices agricoles
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p072-t142 pages=72 -->
 - **Titre** : Imposition à la TVA (hors périmètre DGE) :
@@ -2986,7 +2922,6 @@ Le coût de gestion d’un dossier d’une PME est en baisse entre 2021 et 2022 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 73 -->
 
 Les effectifs affectés à l’action n° 03 « Fiscalité des particuliers et fiscalité directe locale » correspondent :
 
@@ -3034,7 +2969,6 @@ Par rapport au RAP 2021, les effectifs de l’action 03 diminuent de 228  ETPT 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : 111,42 M€ EN AE ET 106,82 M€ EN CP
 
@@ -3088,7 +3022,6 @@ Elles ont enfin couvert le projet IQUIT, qui permet la dématérialisation de la
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 75 -->
 
 1 Augmentation du nombre d’articles de taxes foncières (TF ; +2,5 %) du fait de la poursuite des actions menées en faveur du prélèvement à échéance
 
@@ -3141,7 +3074,6 @@ Le coût direct de gestion d’un foyer fiscal augmente de 1 % entre 2021 et 20
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 L’action n° 05 « Gestion financière de l’État hors fiscalité » comprend une pluralité de missions :
 
@@ -3186,7 +3118,6 @@ Cette tendance s’explique également par le renforcement de certains métiers�
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 77 -->
 
 <!-- tableau id=p077-t152 pages=77 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3236,7 +3167,6 @@ Ces crédits proviennent de recettes issues de :
 - la participation de l’Agence nationale de traitement automatisé des infractions aux frais de financement des projets informatiques ROCSP et ICAM (fonds de concours 1-2-00581) ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 - la rémunération pour services rendus par les services informatiques de la DGFiP au titre de la prise en charge de la paye mensuelle des agents de divers organismes publics ayant une personnalité juridique distincte de celle de l’État (attributions de produits n° 07-2-2-380 et n° 07-2-2-385) ;
 
@@ -3281,7 +3211,6 @@ Elles correspondent aux dépenses réalisées au titre du projet PAYSAGE.
 L’évolution à la hausse des flux est liée à une reprise de l’activité suite à la crise sanitaire.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 79 -->
 
 <!-- tableau id=p079-t144 pages=79 -->
 - **Titre** : Évolution du coût direct (en €) unitaire du visa et du paiement des dépenses de l’État après ordonnancement :
@@ -3329,7 +3258,6 @@ Ils correspondent aux effectifs du service des retraites de l’État (SRE), de 
 En comparaison avec 2021, les ETPT de l’action 06 augmentent de 104 ETPT (993 en RAP 2021), soit de +10,5 %. Cette hausse concerne principalement les centres de gestion des pensions. Cela fait suite au renforcement des équipes informatiques, au changement de périmètre de l’action soutien et au redéploiement des effectifs des Services liaison et rémunérations vers les centres de pensions.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p080-t146 pages=80 -->
 - **Titre** : Les ETPT de l’action n° 06 « Gestion des pensions » se répartissent de la manière suivante :
@@ -3381,7 +3309,6 @@ En 2022, le budget de fonctionnement du SRE a permis de financer la maintenance 
 - de l’assistance à maîtrise d’œuvre et d’ouvrage, pour épauler les équipes informatiques du service dans la conduite des projets informatiques.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 81 -->
 
 Les autres dépenses de fonctionnement du SRE, d’un montant de 0,57 M€ en AE et de 0,54 M€ en CP, constituent des charges courantes liées à son activité au service de l’usager telles que :
 
@@ -3434,7 +3361,6 @@ Ces dépenses correspondent à la facturation émise par la CDC vers le SRE au t
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 Les effectifs affectés à l’action n° 07 « Gestion financière du secteur public local hors fiscalité » correspondent à :
 
@@ -3483,7 +3409,6 @@ Elles se ventilent comme suit :
 Ces dépenses ont concerné l’immobilier pour 0,054 M€ en AE et 1,16 M€ en CP, les dépenses métiers pour 0,177 M€ en AE et 0,187 M€ en CP et informatiques pour 0,038 M€ en AE et 0,046 M€ en CP, les charges de fonctionnement courant pour 0,44 M€ en AE et 0,41 M€ en CP.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 83 -->
 
 2- la part des dépenses informatiques de centrale directement rattachable à cette action, soit 5,16 M€ en AE et 6,52 M€ en CP, reste proche de la prévision initiale de 5,2 M€ en AE et en CP.
 
@@ -3530,7 +3455,6 @@ Le coût moyen du contrôle et du paiement d’une dépense du secteur public lo
 Ce coût est en augmentation entre 2021 et 2022, sous l’effet d’une hausse des dépenses de la DGFiP liée au renfort des équipes et à la revalorisation du point d’indice (+5,1 %), plus importante que celle du nombre de paiements effectués (+2,3 %).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p084-t178 pages=84 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 08 – Gestion des fonds déposés
@@ -3587,7 +3511,6 @@ Les effectifs de l’action 08 augmentent de 110 ETPT, soit +15,4 %, entre 202
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 85 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : 1,33 M€ EN AE ET 1,07 M€ EN CP
 
@@ -3636,7 +3559,6 @@ Le nombre de comptes clientèle DFT est en hausse pour la deuxième année cons�
 Les effectifs affectés à l’action « Soutien » comprennent : les personnels positionnés sur des fonctions transversales et de support (RH, formation, gestion du budget, contrôle de gestion, …) en DR/DFiP, directions nationales et spécialisées et au sein de l’administration centrale. Il s’agit de l’ensemble des activités de la DGFiP permettant aux autres acteurs du programme de réaliser leurs missions.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 Cette action inclut également les effectifs ne pouvant être rattachés directement à des fonctions « métiers » (stagiaires des écoles, agents à disposition d’autres programmes, apprentis, etc…). Le périmètre de l’action est donc plus large que la notion de fonction support.
 
@@ -3675,7 +3597,6 @@ La ventilation de l’exécution sur l’action n° 09 est présentée ci-aprè
 La sur-exécution en AE comme en CP porte principalement sur les dépenses de l’occupant et plus particulièrement sur l’entretien courant immobilier, les énergies et fluides, les loyers (AE) et les services.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 87 -->
 
 Ces dépenses immobilières regroupent notamment :
 
@@ -3716,7 +3637,6 @@ Ce poste regroupe :
 - des frais de justice, exécutés à 13,03 M€ en AE et 13,08 M€ en CP contre 21,39 M€ en AE et en CP prévus.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 3) les dépenses informatiques s’élèvent à 208,03 M€ en AE et 192,87 M€ en CP et sont en hausse de 81,86 M€ en AE et 36,52 M€ en CP par rapport aux prévisions initiales (126,17 M€ en AE et 156,36 M€ en CP)
 
@@ -3755,7 +3675,6 @@ Les crédits affectés à cette brique couvrent les frais suivants :
 \3. Les moyens généraux regroupant divers frais, tels que la contribution de la DGFiP pour le réseau France Services, les dépenses de documentation et les actions de communication pour 11,70 M€ en AE et 11,19 M€ en CP, supérieurs à la prévision (8 M€ en AE et CP).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 89 -->
 
 \4. Les dépenses de fonctionnement réalisées au profit des conditions de vie au travail, de l’action sociale et de la santé et de la sécurité au travail à hauteur de 9,7 M€ en AE et en CP, légèrement supérieure à la prévision initiale arrêtée à 8,80 M€ en AE et en CP. La DGFiP octroie principalement des subventions de fonctionnement aux associations gérant les restaurants administratifs. L’essentiel des ressources 2022 a ainsi été consacré à la restauration collective (6,2 M€).
 
@@ -3794,7 +3713,6 @@ Des dépenses exceptionnelles, non budgétées initialement dans la trajectoire 
 - l’acquisition de nouveaux serveurs.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 Enfin, afin de poursuivre l’équipement en matériel bureautique des agents de la DGFiP mais également le renouvellement du matériel vieillissant, la DGFiP a commandé plus de 13 000 ordinateurs portables et ultra-portables à destination des directions des systèmes d’informations et de l’École nationale des finances publiques, pour un total de 12,85 M€ en 2022.
 
@@ -3829,7 +3747,6 @@ Outre divers achats de matériels techniques, ce poste de dépenses concerne l�
 Ces dépenses correspondent pour partie au remboursement de dépenses supportées par l’Institut national de l’information géographie et forestière au titre d’une convention signée avec la DGFiP en 2018, sur la base des prestations réalisées.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 91 -->
 
 <!-- tableau id=p091-t178 pages=91 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 10 – Élaboration de la législation fiscale
@@ -3877,7 +3794,6 @@ Ils sont en baisse d’un ETPT par rapport au RAP 2021 (199 ETPT).
 Les crédits de fonctionnement de l’action 10 regroupent les dépenses métiers de la DLF, à savoir les frais de déplacement et frais afférents. L’écart à la prévision (0,15 M€ en AE et en CP) provient d’une sur-évaluation initiale dans frais de déplacements.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES D’INTERVENTION : 0,30 M€ EN AE ET EN CP
 
@@ -3888,7 +3804,6 @@ Elles recouvrent exclusivement les dépenses liées à la participation de la DG
 En 2022, la DGFIP est restée fortement investie dans les travaux relatifs à la mise en œuvre du plan d’action de l’OCDE de lutte contre l’érosion des bases fiscales et les transferts de bénéfices. De même, dans le cadre de négociations d’un accord visant à réformer la fiscalité internationale, elle a continué à participer aux échanges à propos de la mise en œuvre pratique d’un tel accord (élaboration des règles communes s’agissant du pilier 1 relatif à la répartition de l’impôt des multinationales ; mise en place du cadre applicatif du pilier 2 relatif à un niveau minimum d’imposition, en particulier en assurant la négociation et l’adoption de la directive européenne sur ce pilier). Elle a participé par ailleurs à la deuxième vague d’évaluations internationales relatives à l’échange automatique d’informations sur les comptes financiers et a pris part à l’évaluation par les pairs du cadre et de l’effectivité des échanges sur demande, y compris en fournissant des assesseurs pour ces évaluations.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 93 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3910,7 +3825,6 @@ En 2022, la DGFIP est restée fortement investie dans les travaux relatifs à la
 # PROGRAMME 218 : Conduite et pilotage des politiques économiques et financières
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conduite et pilotage des politiques économiques et financières Programme n° 218 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3941,7 +3855,6 @@ L’exécution 2022 a été caractérisée par la fin de la crise sanitaire et p
 Le programme a poursuivi de nombreux chantiers de modernisation et de transformation de la fonction financière de l’État, tant à l’échelle interministérielle qu’à celle du ministère.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Bilan stratégique Programme n° 218 97 -->
 
 ##### Une action interministérielle au cœur de la modernisation financière de l’État
 
@@ -3980,7 +3893,6 @@ La direction du budget a entrepris plusieurs actions visant à disposer d’une 
 - dans le sillage de la mise en œuvre d’une plateforme de datavisualisation des résultats des missions du budget général de l’État en matière de performance de la dépense publique, un outil de datavisualisation a été
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conduite et pilotage des politiques économiques et financières Programme n° 218 Bilan stratégique PLR 2022 -->
 
 ##### conçu et mis en ligne pour les équipes du secrétariat général des ministères économiques et financiers (MEF) afin de présenter de manière synthétique et interactive les principaux résultats de la deuxième édition du budget vert.
 
@@ -4021,7 +3933,6 @@ Portée par le Secrétariat général, la réforme de l’action sociale minist�
 Le FTM, piloté par le Secrétariat général, est dédié à l’accompagnement financier des projets de modernisation et d’innovation numérique des directions. Depuis son démarrage en 2018, ce fonds a permis le lancement de plus de 200 projets (dont 63 projets en 2022), pour un montant moyen de 360 k€. La mise en œuvre de ces projets s’est poursuivie en 2022, en cohérence avec les objectifs numériques du MEFSIN : accompagnement des start-ups d’État, politique de la donnée et usages avancés du big data, mise en œuvre de l’intelligence artificielle et du RPA (robotic process automation) pour l’automatisation des tâches répétitives, évolution vers le cloud computing, dématérialisation des procédures et modalités de travail innovantes des services. Coup de pouce essentiel au lancement de ces projets, le FTM a été pérennisé dans le cadre du budget quinquennal 2023-2027 avec une dotation annuelle de 10 M€.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Bilan stratégique Programme n° 218 99 -->
 
 - La poursuite de la modernisation des fonctions support dans un objectif de plus grande efficacité des services
 
@@ -4060,7 +3971,6 @@ Dans le prolongement de la circulaire du Premier ministre du 25 février 2020 
 ##### INDICATEUR 3.5 : Efficience de la gestion immobilière
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conduite et pilotage des politiques économiques et financières Programme n° 218 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4115,7 +4025,6 @@ Source des données :  CGefi
 La mesure de la satisfaction des prestations s’évalue grâce à un questionnaire adressé aux commanditaires  : ce questionnaire est adressé aux directions partenaires pour les missions de contrôle et à des commanditaires pour les missions de conseil.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Objectifs et indicateurs de performance Programme n° 218 101 -->
 
 Mode de calcul : la satisfaction des commanditaires des prestations est mesurée à travers plusieurs critères. Chaque critère est apprécié sur une échelle à quatre niveaux : « très insuffisant », « insuffisant », « satisfaisant », « très satisfaisant ». Chaque niveau de satisfaction est affecté d’une note allant de 1 (très insuffisant) à 4 (très satisfaisant). Le résultat de chaque sous-indicateur est la moyenne des notes obtenues ramenée à 100.
 
@@ -4158,7 +4067,6 @@ Parlement – Le taux de satisfaction du Parlement diminue de 5 points pour s’
 La qualité de l’information des PAP et des RAP est à nouveau soulignée par les participants qui mettent en avant leur précision, leur fiabilité et leur exploitabilité. Les principales propositions d’évolution concernant se rapportent à une meilleure mise en perspective pluriannuelle, qui permettrait aux parlementaires et administrateurs de mieux appréhender les évolutions des éléments qualitatifs et quantitatifs d’exercice en exercice.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques économiques et financières Programme n° 218 Objectifs et indicateurs de performance PLR 2022 -->
 
 Ministères – Les DAF ayant participé à l’enquête font état d’un taux de satisfaction égal à celui exprimé par le Parlement, avec toutefois une différence entre PAP (75 %) et RAP (87,5 %) sur la propension de chacun de ces deux types de documents à remplir l’objectif pour lequel il est établi.
 
@@ -4183,7 +4091,6 @@ L’indice global de satisfaction s’établit à 6,6, identique à celui de 2
 - la légère diminution globale de l’indice est imputable à deux catégories d’utilisateurs : les utilisateurs « entreprises » de Chorus Pro (de 6,3 à 6,1) et surtout les utilisateurs de Chorus DT (de 6,4 à 5,6), avec un niveau de satisfaction sur cette application qui diffère substantiellement selon les ministères. Plus de 2 points d’écart sont ainsi constatés entre l’indice de satisfaction des utilisateurs du ministère de la Transition écologique et de la Cohésion des territoires (6,9) et celui des utilisateurs du ministère de la Justice (4,7) auprès desquels un déploiement important de Chorus DT est intervenu en 2022.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Objectifs et indicateurs de performance Programme n° 218 103 -->
 
 #### OBJECTIF 2 – Améliorer les conditions d'emploi des personnels
 
@@ -4222,7 +4129,6 @@ Le sous-indicateur « logement » permet de s’assurer que le parc immobilier
 Les familles bénéficiaires des prestations « vacances enfants » dont les quotients familiaux sont les moins élevés, représentent 51,1 % des bénéficiaires en 2022 et le pourcentage des enfants concernés atteint quant à lui 55,8 %.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques économiques et financières Programme n° 218 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 3 – Maîtriser le coût des fonctions support
 
@@ -4279,7 +4185,6 @@ L’indicateur 3.2 complète l’indicateur 3.1 en déclinant l’indicateur d�
 Compte tenu des incertitudes quant à l’évolution des volumes d’achats de chaque département ministériel, aucun objectif de performance économique ministériel n’a été fixé pour l’exercice 2022. Par ailleurs, le décalage au niveau interministériel du déploiement du module «  performance » du Système d’information APPACH (permettant d’enregistrer les gains achats réalisés) ne permettra pas au MEF de disposer de la donnée concernant les économies d’achats des ministères économiques et financiers avant le deuxième trimestre 2023.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Objectifs et indicateurs de performance Programme n° 218 105 -->
 
 #### INDICATEUR
 
@@ -4346,7 +4251,6 @@ L’indicateur est calculé par la mise en rapport :
 - au numérateur : de la somme des dépenses bureautiques (en crédits de paiement) effectuées ou à effectuer, pour produire les services de bureautique selon les rubriques ci dessous, définies au titre de l’axe de service du référentiel interministériel des activités SIC (repris dans le recueil des règles de comptabilité budgétaire de l’État) : postes de travail, solutions d’impression, télécommunications individuelles (prises en compte à partir du RAP 2015), formations bureautiques (coûts forfaitaires ; hors coûts du personnel utilisateur et son temps passé en formation), coûts recalculés des traitements des agents affectés à l’assistance, au support bureautique et à l’exploitation des serveurs.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques économiques et financières Programme n° 218 Objectifs et indicateurs de performance PLR 2022 -->
 
 - au dénominateur : du nombre de postes bureautiques « plafonné » gérés par le ministère (PC fixes, PC portables). Ce nombre est le minimum des ETPT et des postes physiques : nombre de postes bureautiques = Min (ETPT ; postes physiques). Le nombre de postes de travail est « plafonné », c’est à dire limité à un nombre de postes correspondant à un taux d’équipement moyen de 1,1 poste par agent lorsque le nombre de postes de la direction excède ce plafond.
 
@@ -4397,7 +4301,6 @@ Les résultat des trois sous-indicateurs seront connus aux alentours de la fin a
 L’indicateur rend compte de la totalité des gains réalisés par les ministères économiques et financiers grâce à leur plan d’actions achats annuel. Il correspond à leur quote-part dans l’objectif global de l’État concernant les économies à réaliser sur les achats.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Objectifs et indicateurs de performance Programme n° 218 107 -->
 
 Le résultat 2022 de cet indicateur sera connu en avril ou en mai 2023, car il se base sur le retraitement des résultats de l’indicateur 3.1. Il sera donc publié au sein du PAP 2024.
 
@@ -4424,7 +4327,6 @@ Le ratio entretien courant / SUB a augmenté en 2022 par rapport à 2021, là o�
 Le ratio d’entretien lourd / SUB dépasse son niveau de 2021 dans une proportion plus large que prévue. Cet écart provient de travaux de mise en conformité (sécurité incendie, ascenseurs, etc.), d’une part, et d’amélioration de la performance énergétique du parc domanial (modernisation de la gestion technique centralisée, qui permet de piloter à distance les paramètres techniques des bâtiments de l’administration centrale du MEFSIN ; mise en place de bornes électriques pour les véhicules), d’autre part, plus importants qu’anticipés.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques économiques et financières Programme n° 218 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -4475,7 +4377,6 @@ Le ratio d’entretien lourd / SUB dépasse son niveau de 2021 dans une proporti
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Présentation des crédits et des dépenses fiscales Programme n° 218 109 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4518,7 +4419,6 @@ Le ratio d’entretien lourd / SUB dépasse son niveau de 2021 dans une proporti
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques économiques et financières Programme n° 218 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p110-t222 pages=110 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4560,7 +4460,6 @@ Le ratio d’entretien lourd / SUB dépasse son niveau de 2021 dans une proporti
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Présentation des crédits et des dépenses fiscales Programme n° 218 111 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4607,7 +4506,6 @@ Le ratio d’entretien lourd / SUB dépasse son niveau de 2021 dans une proporti
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques économiques et financières Programme n° 218 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p112-t136 pages=112 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -4657,7 +4555,6 @@ Le ratio d’entretien lourd / SUB dépasse son niveau de 2021 dans une proporti
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Présentation des crédits et des dépenses fiscales Programme n° 218 113 -->
 
 <!-- tableau id=p113-t136 pages=113 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -4688,7 +4585,6 @@ Le ratio d’entretien lourd / SUB dépasse son niveau de 2021 dans une proporti
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -4731,7 +4627,6 @@ Le ratio d’entretien lourd / SUB dépasse son niveau de 2021 dans une proporti
 Les crédits hors-titre 2 du programme 218 ont été réduits de 2,96 M€ en AE et en CP par rapport au PLF, conformément à l’amendement gouvernemental n° 933 du 10 décembre 2021 portant sur la mise en œuvre du plan d’économies sur les achats de l’État.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 115 -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -4764,7 +4659,6 @@ Le programme 218 « Conduite et pilotage des politiques économiques et financi
 - Sortant de 0,2 M€ en AE/CP en titre 2 (décret n° 2022-1512 du 02/12/2022), à destination du programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du Gouvernement » pour le financement de la contribution du ministère de la transformation et de la Fonction publiques à l’intendance de l’hôtel Rothelin-Charolais.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 ##### Décrets de transfert (HT2) :
 
@@ -4805,7 +4699,6 @@ Le programme 218 « Conduite et pilotage des politiques économiques et financi
 - 50 000 € en AE et CP en provenance du programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »;
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 117 -->
 
 - 15 118 € en AE et CP en provenance du programme 152 « Gendarmerie nationale » de la mission « Sécurités »;
 
@@ -4850,7 +4743,6 @@ Le programme 218 « Conduite et pilotage des politiques économiques et financi
 - Sortant de 0,1 M€ en AE/CP en titre 2 (décret n° 2022-1517 du 06/12/2022), à destination du programme 156 « Gestion fiscale et financière de l’État et du secteur public local » de la mission « Gestion des finances publiques » pour le transfert d’activité du secteur « recettes non fiscales » (RNF) vers la Direction générale des finances publiques (DGFiP) ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 - Sortant de 0,3 M€ en AE/CP en titre 2 (décret n° 2022-1517 du 06/12/2022), à destination du programme 134 « Développement des entreprises et régulations » du ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique pour le renfort de la Mission French Tech au titre du plan France 2030 ;
 
@@ -4885,7 +4777,6 @@ Le programme 218 « Conduite et pilotage des politiques économiques et financi
 - Entrant de 1 094 830 € en AE et CP hors titre 2 en provenance du programme 302 « Facilitation et sécurisation des échanges » de la mission « Gestion des finances publiques » destiné au financement de Portailpro.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 119 -->
 
 ##### Le décret n° 2022-1517 du 5 décembre 2022 a porté les virements de crédits suivants :
 
@@ -4920,7 +4811,6 @@ Le programme 218 « Conduite et pilotage des politiques économiques et financi
 - Le programme a bénéficié de deux fonds de concours en titre 2, le premier de 1,02 M€ en AE/CP (arrêté du 30/05/2022), au titre du fonds de concours correspondant au financement, par la Commission européenne, des dépenses éligibles au programme EUROP’ACT ; le second de 0,01 M€ en AE/CP (arrêté du 19/12/2022), au titre du fonds de concours correspondant au financement, par le programme DATACROS II, d’un projet présenté par l’Agence française anti-corruption (AFA).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 ##### Fonds de concours (HT2) :
 
@@ -4965,7 +4855,6 @@ La LFR n° 2022-1157 du 16 août 2022 a ouvert 5,5 M€ en AE et en CP.
 Une partie de la réserve, à hauteur de 8,2 M€ en AE et en CP, a été dégelée en cours de gestion afin de financer du matériel informatique à destination de l’Ukraine. Le reste de la réserve a été dégelée en fin de gestion, pour couvrir une partie du renouvellement de marchés d’électricité et de gardiennage ainsi que de baux non budgétés en loi de finances initiales.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 121 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -5016,7 +4905,6 @@ Les retraitements Chorus permettent un ajustement de la consommation des ETPT d
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 Le schéma d’emplois réalisé en 2022 s’élève à -53 ETP à comparer à la cible de +81 ETP fixée en LFI. Celle-ci incluant la création de +15 ETP à destination du programme 368 nouvellement créé, la cible de schéma d’emplois du programme 218 en LFI est de +66 ETP. L’écart important entre le niveau d’exécution du schéma d’emplois et la cible en LFI s’explique notamment par des difficultés de recrutement sur les métiers en tension ou les compétences rares (achat, numérique, régulation du secteur des jeux, médecine de prévention, assistants de service social), par la concurrence avec le secteur privé et par un délai de vacance frictionnelle assez long (justifié par les procédures RH) observé entre le départ d’un agent et son remplacement quand il s’agit de contractuels. Cet écart sur le schéma d’emplois est généralisé sur l’ensemble du programme et intègre un volant de vacances frictionnelles correspondant aux départs de fin d’année.
 
@@ -5067,7 +4955,6 @@ Le PAP 2022 prévoyait 973 entrées. Les mouvements réellement intervenus, hors
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 123 -->
 
 <!-- tableau id=p123-t127 pages=123 -->
 - **Unité** : (en ETP)
@@ -5134,7 +5021,6 @@ Le nombre d’apprentis représente les apprentis présents pendant l’année s
 Les principales filières d’emplois qui accueillent les apprentis au sein du programme 218 sont les filières du numérique, de la logistique, des ressources humaines, des finances et de la communication.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 ##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -5209,7 +5095,6 @@ Le montant des prestations sociales relatives aux allocations pour retour à l�
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 125 -->
 
 L’exécution des crédits de titre 2 hors CAS «  Pensions  » du programme 218 s’est élevée en 2022 à 344,0 M€, soit une exécution inférieure de 4,5 M€ à la LFI, retraitée des transferts en gestion et des fonds de concours.
 
@@ -5238,7 +5123,6 @@ L’écart à la LFI s’explique par :
 - le poste « Autres variations » des « autres variations des dépenses de personnel » en hausse de +1,7 M€ par rapport à la prévision, qui regroupe principalement la variation des rétablissements de crédits (+1,4 M€), l’indemnité télétravail (+0,7 M€), la rémunération des apprentis (-0,5 M€ par rapport à la prévision) et la variation de l’indemnité dégressive de compensation de la CSG (-0,06 M€).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p126-t164 pages=126 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5285,7 +5169,6 @@ S’agissant des extensions en année pleine, 0,24 M€ au titre de la revalori
 S’agissant des mesures statutaires, 0,03 M€ au titre de la revalorisation de la grille indiciaire de la catégorie C, 0,04 M€ au titre de la convergence du taux de promotion des catégories B et 0,87 M€ au titre de la revalorisation des médecins de prévention.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 127 -->
 
 S’agissant des mesures indemnitaires, 0,22 M€ au titre du bonus des emplois de direction, 0,3 M€ au titre de la revalorisation de barèmes indemnitaires, 1,18 M€ au titre du démarrage de la réforme de la haute fonction publique, 0,69 M€ au titre de l’introduction d’une part variable pour les agents contractuels de catégorie A+ et A et 0,01  M€ au titre de l’allocation forfaitaire « maîtres d’apprentissage ».
 
@@ -5327,7 +5210,6 @@ Périmètre  : les chiffres mentionnés concernent le périmètre des immeubles
 Les indicateurs du ratio d’efficience bureautique sont présentés dans la partie « Objectifs et indicateurs de performance » de ce RAP.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -5355,7 +5237,6 @@ Ce projet, d’un montant de 18,27 M€ (hors études préalables), est cofinan
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 129 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -5406,7 +5287,6 @@ Le projet SIRANO concerne la rénovation du système d’information décisionne
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p130-t130 pages=130 -->
 - **Titre** : Évolution du coût et de la durée
@@ -5446,7 +5326,6 @@ Ses objectifs sont plus précisément :
 - de permettre l’émergence de nouveaux services autour de l’open data.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 131 -->
 
 <!-- tableau id=p131-t130 pages=131 -->
 | Année de lancement du projet | 2017 |
@@ -5493,7 +5372,6 @@ En accès public, le portail des données essentielles de la commande publique (
 En parallèle au développement des services TNCP, les actions en matière d’accompagnement du changement à destination des différents acteurs de l’écosystème de la commande publique (Acheteurs, opérateurs économiques, éditeurs) se sont poursuivies avec l’organisation d’une dizaine d’ateliers et de webinaires. Les développements des produits et services TNCP devraient être terminés d’ici l’été 2023 et leur intégration dans PLACE fin 2023, alors que le calendrier initial du projet TNCP prévoyait sa fin en 2022.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 Le retard pris, en deux temps, s’explique ainsi :
 
@@ -5522,7 +5400,6 @@ Le projet TNCP génère des gains sur la performance des achats et des gains  E
 Par ailleurs, en permettant la diffusion d’un grand nombre de données ouvertes de la commande publique, le projet TNCP améliore la transparence en la matière et favorise le développement de nouveaux services en faveur des acheteurs publics et des entreprises qui candidatent à des marchés publics.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 133 -->
 
 <!-- tableau id=p133-t164 pages=133 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5556,7 +5433,6 @@ Par ailleurs, en permettant la diffusion d’un grand nombre de données ouverte
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 Le montant des engagements non couverts par des crédits de paiement au 31/12/2022 s’élève à 276,33  M€. Il est en diminution de près de 7 M€ par rapport aux engagements non couverts par des crédits de paiement au 31/12/2021 et correspond notamment :
 
@@ -5569,7 +5445,6 @@ Le montant des engagements non couverts par des crédits de paiement au 31/12/20
 - aux marchés en matière de communication et de formation (6,3 M€) ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 135 -->
 
 ### Justification par action
 
@@ -5616,7 +5491,6 @@ L’exécution des ETPT de l’action 02 (1 518 ETPT) est inférieure de 6 E
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p136-t144 pages=136 -->
 - **Titre** : DÉPENSES LIÉES AUX ACTIVITÉS DES ORGANISMES DE CONTRÔLE : 0,29 M€ en AE et en CP
@@ -5664,7 +5538,6 @@ La différence avec les prévisions initiales (3,2 M€ en AE et 3,9 M€ en C
 - le décalage en 2023 du paiement de l’intégralité des prestations relatives à la coupe du monde de football, celle-ci s’étant achevé le 18 décembre 2022.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 137 -->
 
 Une partie des dépenses de l’ANJ, en particulier celles relatives à la communication, l’informatique, et la dotation globale de fonctionnement, est prise en charge par les crédits du secrétariat général des ministères économiques et financiers (0,36 M€ en AE et 0,28 M€ en CP).
 
@@ -5711,7 +5584,6 @@ A ces dépenses liées aux contentieux, s’ajoute la prise en charge des frais 
 La DAJ a par ailleurs continué à bénéficier du fonds de concours « , créé en 2021, destiné à couvrir les dépenses juridiques liées au contentieux du naufrage du navire «  Le Prestige  ». Sur une dotation de 7,63 M€ en AE et CP en 2022, les dépenses se sont élevées à 0,44 M€ en AE et CP. . . Ce contentieux s’inscrit dans un processus de versement d’indemnisation long, toujours en cours et tributaire de décisions d’instances internationales et nationales.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p138-t160 pages=138 -->
 - **Titre** : SERVICE COMMUN DES LABORATOIRES (SCL) : 7,74 M€ en AE et 8,48 M€ en CP
@@ -5756,7 +5628,6 @@ L’écart par rapport à la prévision (7 M€ en AE et 7,62 M€ en CP) s’
 Les dépenses diverses de fonctionnement de l’action 02 concernent essentiellement les remboursements d’agents mis à disposition d’organismes extérieurs à l’administration (0,37 M€ en AE et 0,60 M€ en CP, le financement du marché d’audit et de l’outil de gestion des risques de la commission interministérielle de coordination des contrôles (0,79  M€ en AE et 0,23 M€ en CP) et des erreurs d’imputation pour des dépenses relevant d’autres actions (communication, informatique, ressources humaines).
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 139 -->
 
 <!-- tableau id=p139-t161 pages=139 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Prestations d'appui et support
@@ -5805,7 +5676,6 @@ L’exécution des ETPT de l’action 05 (1 950 ETPT) est inférieure de 10 
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p140-t140 pages=140 -->
 - **Titre** : L’INFORMATIQUE ET LA TÉLÉPHONIE DES SERVICES CENTRAUX : 30,88 M€ EN AE ET 30,33 M€ en CP
@@ -5856,7 +5726,6 @@ En outre, des achats plus importants que prévus de terminaux mobiles ont été 
 La dépense constatée est légèrement réduite par rapport à la prévision (-271 k€ en AE). Certains achats n’ont en effet pu être réalisés faute d’obtenir les devis dans les délais.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 141 -->
 
 ##### Services applicatifs
 
@@ -5891,7 +5760,6 @@ Le SNUM a poursuivi le projet EGIDE de gestion des biens à double usage pour le
 La sous-consommation en CP s’explique par la passation de commandes importantes en fin d’année qui n’ont pu faire l’objet d’un paiement sur 2022 et par le changement de stratégie concernant l’acquisition des licences Microsoft.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p142-t146 pages=142 -->
 - **Titre** : L’IMMOBILIER ET LA LOGISTIQUE DES SERVICES CENTRAUX : 103,66 M€ EN AE ET 105,18 M€ EN CP
@@ -5937,7 +5805,6 @@ Concernant les dépenses d’exploitation et sécurité des locaux, l’écart �
 L’écart à la prévision pour les dépenses de travaux, qui s’élèvent à 14,64  M€ en AE et 14,18 M€ en CP, s’explique par la mise en œuvre de projets de rénovation des locaux à forts enjeux budgétaires, de travaux de sécurisation ainsi que d’importants travaux de réaménagement de Bercy. Par ailleurs, l’organisation d’événements liés à la présidence française de l’Union européenne a nécessité un certain nombre de travaux au centre de conférence Pierre Mendès France. Enfin, les crédits mobilisables sur le programme 723 pour réaliser certains travaux de réhabilitation, comme ce fut le cas en 2019 et 2021, ne sont plus disponibles.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 143 -->
 
 Sur le poste de dépenses couvrant le fonctionnement immobilier, l’année 2022 a été marquée par la hausse des coûts de l’énergie. Le renouvellement du marché d’électricité 2023 pour les sites à forte consommation du MEFSIN, dont celui de Bercy, pour la période du 1er janvier 2023 au 31 décembre 2023, a conduit à la passation de bons de commande et l’engagement des dépenses à l’automne 2022, couverts par des ouvertures de crédits en loi de finances rectificative de fin d’année.
 
@@ -5984,7 +5851,6 @@ Ces dépenses se rapportent aux achats de véhicules. L’écart à la prévisio
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 L’exécution 2022 a été supérieure à la prévision (qui était de 3,22 M€ en AE et 3,30 M€ en CP) en raison notamment du coût de la formation des apprentis qui a beaucoup progressé depuis 2017 (plus de 20 % du budget de l’IGPDE). Cette sur-exécution est également due, en partie, à l’encaissement des attributions de produits à hauteur d’un montant de 0,68 M € correspondant au remboursement des prestations de formation assurées au profit de tiers externes à l’État.
 
@@ -6037,7 +5903,6 @@ Les dépenses de fonctionnement ont financé, sur les crédits généraux :
 - la formation des corps techniques de l’industrie et des mines (27 k€ en AE et CP) ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 145 -->
 
 - les actions de visibilité du ministère et la participation à des salons de recrutement (65 k€ en AE et 81 k€ en CP) ;
 
@@ -6092,7 +5957,6 @@ Elles portent sur des paiements d’engagements antérieurs qui avaient été im
 Ces dépenses concernent le versement d’une subvention annuelle de 40 000 € accordée à la Fondation nationale pour la mémoire de l’esclavage.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p146-t178 pages=146 -->
 - **Titre** : ACTION 07 – Pilotage des finances publiques et projets interministériels
@@ -6147,7 +6011,6 @@ L’exécution des ETPT de l’action 07 (568 ETPT) est inférieure de 12 ETP
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 147 -->
 
 Indépendamment de la distinction entre fonctionnement et investissement, la présentation ci-après identifie les dépenses de maintien en condition opérationnelle (MCO) des systèmes d’informations (SI) opérés par l’AIFE et les dépenses liées à la mise en œuvre de projets ou d’évolutions significatives de ces SI.
 
@@ -6186,7 +6049,6 @@ Le budget de fonctionnement de l’AIFE porte principalement les activités supp
 Le principal écart concerne le support et la maintenance avec une exécution inférieure à la prévision de 2,1  M€ en AE et de 3,3 M€ en CP. Tous les 6 ans, l’AIFE renouvelle ses marchés de tierce maintenance et de support qui constituent une part importante de son budget (entre 50 et 60 %). Les nouveaux marchés de maintenance notifiés en 2022 ont conduit à un montant inférieur aux prévisions initiales. Concernant l’accompagnement terrain, l’activité ayant repris de manière moins soutenue qu’anticipée après la crise sanitaire, les engagements relatifs aux dépenses de formation constatées sont inférieurs à la prévision.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p148-t136 pages=148 -->
 - **Titre** : DÉPENSES DE PROJETS ET ÉVOLUTIONS : 31,4 M€ EN AE ET 31,1 M€ EN CP
@@ -6229,7 +6091,6 @@ Les AE sont en retrait par rapport aux prévisions. Le projet SAP Analytics Clou
 Les difficultés rencontrées sur les travaux de stabilisation de la plateforme PLACE en 2021 avaient conduit à décaler sur 2022 un nombre important d’évolutions majeures concernant le SI marché et les services prévus dans le cadre de la transformation numérique de la commande publique (TNCP). Celles-ci n’ont pu être intégralement réalisées en 2022, compte tenu notamment de la nécessité de stabiliser le socle technique. Même si les services n’ont pu être ouverts sur l’exercice, les travaux de conception se sont poursuivis tout au long de l’année sur les différents chantiers, notamment pour pouvoir finaliser en 2023 la mise en œuvre des formulaires d’avis de publicité ainsi que des services de passation et de dépôt des offres. La consommation en AE et en CP a été au regard de ces éléments inférieure aux prévisions.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 149 -->
 
 ##### Travaux techniques requis
 
@@ -6268,7 +6129,6 @@ Ces dépenses ont permis de financer principalement :
 - les études nécessaires et les actions de formation, de communication et d’animation interministérielles pour évaluer, piloter et conduire les actions d’achat susceptibles de générer des économies (0,79 M€ en AE/CP).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p150-t161 pages=150 -->
 - **Titre** : ACTION 08 – Accompagnement du changement de l'action publique
@@ -6317,7 +6177,6 @@ L’exécution des ETPT de l’action 08 (33 ETPT) est inférieure de 5 ETPT 
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 151 -->
 
 <!-- tableau id=p151-t140 pages=151 -->
 - **Titre** : FONDS DE TRANSFORMATION MINISTÉRIEL (FTM) : 12,19 M€ EN AE ET 11,39 M€ EN CP
@@ -6355,7 +6214,6 @@ Ces dépenses concernent le financement du projet eVote, logiciel utilisé dans 
 Les crédits ouverts pour assurer le financement de l’extension du datacenter de la la direction nationale des statistiques et du commerce extérieur à Toulouse n’ont pas été exécutés et ont fait l’objet d’un report lié au décalage des travaux.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p152-t168 pages=152 -->
 - **Titre** : DÉLÉGATION « SYNTHÈSE, COORDINATION, INNOVATION » (DSCI) : 0,23 M€ EN AE ET 0,59 M€ EN CP
@@ -6400,7 +6258,6 @@ Les dépenses diverses de fonctionnement de l’action 08 concernent essentielle
 - des erreurs d’imputation, en particulier la rectification de 0,29 M€ d’engagements du SCL passés en 2021 sur l’action 8.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 153 -->
 
 <!-- tableau id=p153-t161 pages=153 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 09 – Action sociale ministérielle
@@ -6448,7 +6305,6 @@ L’exécution des ETPT de l’action 09 (644 ETPT) est inférieure de 8 ETPT
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p154-t158 pages=154 -->
 - **Titre** : Dépenses relatives aux politiques ministérielles d’action sociale, de santé et de sécurité au travail : 114,33 M€ en AE et 113,30 M€ en CP
@@ -6491,7 +6347,6 @@ Les associations socio-culturelles et sportives et la coopérative : 4,5 M€ e
 Ces dépenses sont en nette diminution par rapport à une prévision de 6,70 M€ AE/CP. Les remboursements 2022 ont été plus importants de 2,3 M€ par rapport à 2021 (dont 1,14 M€ de rétablissements de crédits au titre des quotes-parts masse salariale 2021 des directions reportés en 2022).
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 155 -->
 
 L’aide à la parentalité : 4,6 M€ en AE et 4,1 M€ en CP
 
@@ -6536,14 +6391,12 @@ L’exécution se situe au-dessus de la prévision (1 M€ en AE/CP), notamment
 Les prêts délivrés dans le cadre du dispositif d’aides et de secours au profit d’agents en difficulté étaient prévus à 0,33 M€ en AE et CP. Le dépassement constaté sur ces dépenses de guichet provient d’un accroissement des demandes de prêts.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et pilotage des politiques économiques et financières Programme n° 218 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES D’INTERVENTION : 0,04 M€ EN AE ET EN CP
 
 Il est constaté une dépense d’intervention non prévue en LFI de 40 000 € pour le financement de la prise en charge et l’accompagnement global des agents du MEFSIN victimes d’infractions pénales survenues dans le cadre de l’exercice de leur fonction (convention passée avec l’association La Fédération France Victimes).
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 157 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6566,7 +6419,6 @@ Il est constaté une dépense d’intervention non prévue en LFI de 40 000 �
 # PROGRAMME 302 : Facilitation et sécurisation des échanges
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Facilitation et sécurisation des échanges Programme n° 302 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6597,7 +6449,6 @@ Parallèlement, les services d’enquête de la DGDDI ont entravé 77 organisati
 La montée en charge du système de dédouanement pour les envois de e-commerce « DELTA H7 » s’est poursuivie, avec le dépôt de près de 77 millions de déclarations en 2022, permettant ainsi la juste fiscalisation des achats réalisés en ligne. La pression de contrôle a également été maintenue sur ce vecteur, amenant à la constatation de plus de 30.000 infractions douanières sur des flux de fret express et postal en 2022, soit une hausse de +14  % par rapport à 2021.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2022 Facilitation et sécurisation des échanges Bilan stratégique Programme n° 302 161 -->
 
 - Un accompagnement des opérateurs du commerce international étoffé, une attention donnée à un service rendu rapidement
 
@@ -6634,7 +6485,6 @@ Cela s’est notamment traduit par la consolidation du lac de données de la DGD
 ##### INDICATEUR 3.1 : Faire de la donnée un outil central de la douane
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Facilitation et sécurisation des échanges Programme n° 302 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6689,7 +6539,6 @@ Mode de calcul :
 - le nombre d’organisations criminelles identifiées et entravées par la Direction Nationale du Renseignement et des Enquêtes Douanières (DNRED) sur la base des dossiers répondant aux 4 critères suivants : dossier ayant donné lieu à la notification d’une infraction réprimée par un ou des articles du CDN /CGI prévoyant une peine d’emprisonnement d’au moins quatre ans (articles 414 alinéa 2, 414 alinéa 3, 415, 451 bis, 459 du CDN et article 1810 alinéa 10 du CGI sous couvert du 1811), dossier donnant lieu à des suites judiciaires, pour lequel existe une association structurée, établie dans le temps et comptant plus de deux personnes (cf. décision-cadre 2008/841 du Conseil du 24 octobre 2008) et dossier dont les investigations doivent être formalisées et exploitables en procédure judiciaire.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Facilitation et sécurisation des échanges Programme n° 302 163 -->
 
 #### INDICATEUR
 
@@ -6742,7 +6591,6 @@ La baisse du nombre de contentieux à enjeu en matière de tabacs (de 3 062 en 
 En matière de tabacs, les résultats exceptionnels atteints en 2022 conduisent à des quantités de tabacs saisies (649 tonnes) doubles de celles fixées pour cible (302 tonnes). Ces quantités, attendues en baisse sur précédent, se sont ainsi avérées être en hausse de 61 % par rapport à 2021 (402 tonnes), année ayant pourtant déjà établi un record de saisies. L’année 2022 est notamment marquée par une hausse particulièrement élevée des saisies de cigarettes (+300 tonnes par rapport à 2021).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Facilitation et sécurisation des échanges Programme n° 302 Objectifs et indicateurs de performance PLR 2022 -->
 
 Ces résultats s’expliquent par l’intensification des trafics, couplée à une mobilisation des services douaniers qui a permis au cours des derniers mois de l’année 2022 l’identification de lieux de stockage et le démantèlement d’usines de production de cigarettes sur le territoire national.
 
@@ -6777,7 +6625,6 @@ Dépassant la cible fixée (28 000 constatations), le résultat 2022 (30 449) 
 S’agissant de la part des constatations portant sur des stupéfiants réalisées sur ce vecteur, la forte tendance haussière observée en 2021 se confirme en 2022, avec plus de la moitié des constatations réalisées sur ce vecteur du fret express et postal portant sur cette catégorie de produit, contre moins de 30 % sur la période antérieure à 2021.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Facilitation et sécurisation des échanges Programme n° 302 165 -->
 
 #### OBJECTIF
 
@@ -6838,7 +6685,6 @@ Indicateur 2.1 – Accompagner les entreprises en sécurisant leurs opérations 
 Ce taux, bien qu’en baisse par rapport à 2021 (97 %), demeure à un niveau élevé en 2022, à plus de 94 %. Aussi, la cible fixée au PAP 2022 (supérieure à 90 %) est atteinte. Ainsi, la déconcentration de la délivrance des renseignements tarifaires contraignants intervenue en 2021, qui avait justifié la prévision sous forme de seuil, n’a pas affecté la performance de la DGDDI envers les opérateurs économiques.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Facilitation et sécurisation des échanges Programme n° 302 Objectifs et indicateurs de performance PLR 2022 -->
 
 À noter que les renseignements tarifaires contraignants continuent de représenter l’écrasante majorité des rescrits délivrés par la DGDDI (près de 90 % en 2022).
 
@@ -6884,7 +6730,6 @@ Mode de calcul : décompte manuel
 Le sous-indicateur « Nombre de cas d’usage menés dans le cadre du projet « valorisation des données » déployés » indique le nombre total de cas d’usage déployés depuis le début du programme « valorisation des données ».
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Facilitation et sécurisation des échanges Programme n° 302 167 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -6907,7 +6752,6 @@ Cinq cas d’usage avaient pu être déployés en 2021. Au 31 décembre 2022, 12
 Parmi les cas d’usage déployés en 2022 peuvent être mentionnés : « Monopole Tabacs », qui offre une visualisation géographique des débits de tabacs, regroupe les caractéristiques de ces derniers et offre un outil de simulation sur l’implantation de nouveaux débits ; « Viticulture 360 », qui permet de centraliser dans un applicatif les données relatives à la filière, avec des fonctionnalités de visualisation cartographique et graphique des données relatives au foncier, à la production et à la commercialisation.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Facilitation et sécurisation des échanges Programme n° 302 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -6962,7 +6806,6 @@ Parmi les cas d’usage déployés en 2022 peuvent être mentionnés : « Mono
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Facilitation et sécurisation des échanges Programme n° 302 169 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7009,7 +6852,6 @@ Parmi les cas d’usage déployés en 2022 peuvent être mentionnés : « Mono
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Facilitation et sécurisation des échanges Programme n° 302 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p170-t405 pages=170 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7039,7 +6881,6 @@ Parmi les cas d’usage déployés en 2022 peuvent être mentionnés : « Mono
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Facilitation et sécurisation des échanges Programme n° 302 171 -->
 
 <!-- tableau id=p171-t152 pages=171 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -7092,7 +6933,6 @@ Parmi les cas d’usage déployés en 2022 peuvent être mentionnés : « Mono
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Facilitation et sécurisation des échanges Programme n° 302 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p172-t282 pages=172 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -7133,7 +6973,6 @@ Parmi les cas d’usage déployés en 2022 peuvent être mentionnés : « Mono
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Facilitation et sécurisation des échanges Programme n° 302 173 -->
 
 <!-- tableau id=p173-t136 pages=173 -->
 - **Titre** : DÉCRETS D'AVANCE
@@ -7183,7 +7022,6 @@ Parmi les cas d’usage déployés en 2022 peuvent être mentionnés : « Mono
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Facilitation et sécurisation des échanges Programme n° 302 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7210,7 +7048,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 175 -->
 
 ## Justification au premier euro
 
@@ -7257,7 +7094,6 @@ Les crédits inscrits en projet de loi de finances pour 2022 s’élevaient à 1
 Après la prise en compte de cet amendement, les crédits votés en loi de finances initiale pour 2022 s’élèvent à 1 578 174 106 € en AE et 1 564 926 622 € en CP.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -7302,7 +7138,6 @@ Décret n° 2022-934 du 27 juin 2022 portant transfert de crédits hors titre 2
 - un transfert sortant de crédits d’un montant de 529 278 € en AE et CP, dont 509 278 € en titre 2, et de 8 ETPT, à destination du programme 176 « Police nationale » de la mission « Sécurités » et destinés au financement de l’agence nationale des données de voyage (ANDV) ;
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 177 -->
 
 - un transfert entrant de crédits de titre 2 d’un montant de 30 000 € en AE et CP, en provenance du programme 147 « Politique de la ville » de la mission « Cohésion des territoires » correspondant au remboursement de la masse salariale des agents mis à disposition par d’autres ministères pour la mise en œuvre de la politique de la ville, dans le cadre du dispositif des délégués du préfet.
 
@@ -7329,7 +7164,6 @@ Décret n° 2022-935 du 27 juin 2022 portant virement de crédits hors titre 2 
 - un virement entrant de crédits hors titre 2 d’un montant de 298 570 € en AE et CP, en provenance du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques » et destiné au financement de la location de baies informatiques au centre de la Direction nationale de la statistique et du commerce extérieur (DNSCE) à Toulouse au bénéfice de l’Agence pour l’Informatique Financière de l’État ;
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2022 -->
 
 - cinq mouvements entrant destinés au financement de prestations d’hébergement dans le Centre serveur des Douanes à Osny :
 
@@ -7362,7 +7196,6 @@ La loi de finances rectificative n° 2022-1157 du 16 août 2022 a procédé à 
 La loi de finances rectificative n° 2022-1499 du 1er décembre 2022 a procédé à une ouverture de crédits hors titre 2 d’un montant de 8 719 445 € en AE et 1 580 982 € en CP.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 179 -->
 
 Ces ouvertures de crédits en loi de finances rectificatives ont permis notamment le paiement des mises à disposition tardives de droits de douane à l’Union européenne pour un montant de 10 253 719 € en AE et en CP.
 
@@ -7401,7 +7234,6 @@ La consommation 2022 des attributions de produits s’élèvent à 0,6 M€ en 
 Sur le titre 2, la totalité de la réserve de précaution correspondant à 0,5 % de la LFI a été dégelée en fin de gestion.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2022 -->
 
 ##### Crédits hors titre 2
 
@@ -7445,7 +7277,6 @@ En LFI 2022 le plafond autorisé d’emploi s’élevait à 16 572 équivalents
 Au terme de la gestion, la consommation moyenne annuelle du plafond d’emploi s’établit à 16 381 ETPT dont 2 % de catégorie A+, 24 % de catégorie A, 44 % de catégorie B et 29 % de catégorie C.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 181 -->
 
 Le taux de consommation se situe à 98,85 %. L’écart entre la réalisation et la LFI 2022 s’explique notamment par des recrutements plus tardifs que prévu.
 
@@ -7498,7 +7329,6 @@ Les 949 départs réalisés en 2022 se décomposent comme suit :
 - les autres départs définitifs (radiation, décès, démissions, fin de contrat et rupture conventionnelle) et les autres départs (départs en détachement hors douane, congé de longue durée, congé parental et disponibilité) s’élèvent respectivement à 95 ETP et 293 ETP. Ces départs ont nettement progressé par rapport aux exercices antérieurs, notamment les ruptures conventionnelles et les départs en détachement.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p182-t154 pages=182 -->
 - **Titre** : ENTRÉES RÉALISÉES EN 2022
@@ -7552,7 +7382,6 @@ Les 758 entrées se décomposent comme suit :
 - La rubrique « Autres » réunit les services à compétence nationale de la DGDDI qui sont, par ordre décroissant des effectifs : la direction nationale des gardes-côtes de la douane (DNGCD) créée au 1 er juillet 2019, la direction nationale du renseignement et des enquêtes douanières (DNRED), la direction nationale du recrutement et de la formation professionnelle (DNRFP) comprenant les écoles de formation de la Rochelle et de Tourcoing, le centre informatique douanier (CID) et la direction nationale des statistiques et du commerce extérieur (DNSCE), le service d’enquêtes judiciaires des finances (SEJF), l’unité opérationnelle du « Passenger Name Record » (PNR) et le service d’analyse de risque et de ciblage (SARC).
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 183 -->
 
 <!-- tableau id=p183-t164 pages=183 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -7604,7 +7433,6 @@ Au titre de l’année scolaire 2021-2022, la direction générale des douanes e
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2022 -->
 
 Unités de mesures  : Les unités de gestionnaires sont exprimées en ETP : l’équivalent temps plein emploi prend en compte la quotité de travail mais pas la durée de la période d’emploi sur l’année, ni la sur-rémunération éventuelle liée au temps partiel. Les effectifs gérés sont exprimés en ETP.
 
@@ -7677,7 +7505,6 @@ Le périmètre retenu intègre les agents :
 - MAD « entrants » dont la rémunération est imputée sur un programme ministériel ;
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 185 -->
 
 - Les agents en position normale d’activité entrants ;
 
@@ -7764,7 +7591,6 @@ Les prestations relatives aux allocations pour perte d’emplois s’élèvent �
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2022 -->
 
 L’exécution des crédits de titre 2 hors CAS « Pensions » du programme s’est élevée à 873,63 M€ soit une exécution supérieure de 13,58 M€ à la LFI 2022 résultant d’écarts à la fois positifs et négatifs par rapport à la prévision et notamment :
 
@@ -7781,7 +7607,6 @@ L’exécution des crédits de titre 2 hors CAS « Pensions » du programme s�
 - d’une variation à la baisse de -5,8 M€ par rapport à la LFI du poste « Autres variations des dépenses de personnel ». La ligne « autres » des autres variations des dépenses de personnel qui s’élève à 4,5 M€ intègre des rétablissements de crédits. En 2022, les rétablissements de crédits se répartissent entre les remboursements de mises à disposition pour -1,5 M€ et les remboursements des indus sur rémunération au titre des années précédentes pour -3,03 M€.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 187 -->
 
 Par ailleurs, il convient de préciser les points suivants :
 
@@ -7824,7 +7649,6 @@ Les coûts afférents aux rémunérations d’activité s’entendent hors charg
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2022 -->
 
 Le montant des mesures catégorielles en exécution 2022 s’élève à 7,07 M€, soit +5,72 M€ par rapport aux crédits inscrits en LFI. L’enveloppe de 1,35 M€ prévue en PLF 2022 a permis le financement de la poursuite du protocole d’accord de négociation signé avec les organisations syndicales le 17 mai 2019, prévoyant une revalorisation de l’allocation complémentaire de fonction (branche opérations commerciales), de l’indemnité de risque (branche surveillance) ainsi qu’une augmentation de la rémunération des heures de nuit et du travail effectué les dimanches et jours fériés.
 
@@ -7841,7 +7665,6 @@ Les écarts à la hausse portent principalement sur :
 L’action sociale ministérielle et interministérielle est portée par le secrétariat général  ; les principaux dispositifs, montants et bénéficiaires sont présentés dans le RAP du programme 218 « Conduite et pilotage des politiques économiques et financières ».
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 189 -->
 
 <!-- tableau id=p189-t164 pages=189 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7875,7 +7698,6 @@ L’action sociale ministérielle et interministérielle est portée par le secr
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2022 -->
 
 Les engagements non couverts par des CP au 31 décembre 2022 s’élèvent à 185,3 M€, en hausse de 15,4 M€ par rapport au montant de l’exercice précédent (169,9 M€ au 31 décembre 2021).
 
@@ -7894,7 +7716,6 @@ Dans le détail, les restes à payer au 31 décembre 2022 concernent principalem
 - Les moyens de la surveillance : 40,2 M€
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 191 -->
 
 ### Justification par action
 
@@ -7944,7 +7765,6 @@ Les effectifs correspondant à cette action sont ceux des brigades de surveillan
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : 18,9 M€ EN AE ET 16,9 M€ CP
 
@@ -7973,7 +7793,6 @@ L’écart en AE s’explique par le report en 2023 de l’acquisition de 8 scan
 En ce qui concerne les moyens terrestres de la surveillance, les crédits de paiement ont été employés pour la couverture des restes à payer des loyers correspondant à la location des camions scanners mobiles (1,3 M€ en CP).
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 193 -->
 
 Concernant les investissements en informatique, les dépenses ont été d’un niveau équivalent en AE et moindres que prévues en CP (2,5 M€ anticipées et 2,6 M€ réalisées en AE ; 2,7 M€ prévues et 1 M€ exécutées en CP) avec le décalage de paiement des travaux préparatoires au raccordement du système d’informations aéronaval au système européen et d’une partie des dépenses de la modernisation du système de lecture automatisée des plaques d’immatriculation . Ces dépenses ont permis de financer les projets suivants :
 
@@ -8011,7 +7830,6 @@ En mer plus particulièrement, la DGDDI exploite un dispositif aéronaval qui co
 Les effectifs correspondent aux services de pilotage opérationnel des contrôles, des brigades de surveillance maritime, aéroterrestre et aéromaritime et à une partie des brigades de surveillance terrestre (brigades de surveillance intérieure - BSI).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p194-t172 pages=194 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8057,7 +7875,6 @@ Les crédits d’investissements correspondent aux opérations suivantes :
 - la finalisation des paiements des vedettes préalablement commandées et réceptionnées dans le cadre du programme de renouvellement de la flotte, ainsi que les restes à payer de matériels optroniques pour les aéronefs (2,5 M€ en CP).
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 195 -->
 
 L’écart en AE/CP entre la prévision inscrite dans le PAP 2022 (16,3 M€ en AE et 14,3 M€ en CP) et l’exécution s’explique essentiellement par le report de l’acquisition d’une vedette dans le cadre d’une stratégie d’achat consistant à commander deux moyens navals en 2024 pour permettre des économies d’échelle.
 
@@ -8103,7 +7920,6 @@ Elle comprend également la personnalisation des prestations offertes (mission d
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : 9,8 M€ EN AE ET 9,4 M€ CP
 
@@ -8137,7 +7953,6 @@ Les crédits d’investissement ont permis la mise œuvre des projets suivants 
 Cette action porte l’activité de la DGDDI en matière de perception et de gestion des droits et taxes qui lui sont confiées, ainsi que sa mission de régulation des filières économiques de la viticulture, du tabac et des produits pétroliers.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 197 -->
 
 <!-- tableau id=p197-t146 pages=197 -->
 - **Titre** : Effectifs
@@ -8188,7 +8003,6 @@ Les crédits d’investissement de l’action 5 ont permis de financer :
 - la participation au projet de portail commun du recouvrement PortailPro, avec l’interconnexion du système d’informations douanier et sa modernisation sur le recouvrement ;
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2022 -->
 
 - la modernisation en profondeur du système de gestion de l’accompagnement des mouvements de marchandises soumises à Accises (EMCS GAMMA) dont la réalisation sera progressive entre 2022 et 2023 ;
 
@@ -8245,7 +8059,6 @@ Le périmètre de l’action correspond aux fonctions d’état-major et de pilo
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 199 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : 176,2 M€ EN AE ET 168,7 M€ EN CP
 
@@ -8280,7 +8093,6 @@ Afin d’améliorer l’expérience utilisateur sur site, la DGDDI a augmenté l
 Pour augmenter le niveau de sécurité des services douaniers, les mises à jour des applications transverses ont été plus régulières.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2022 -->
 
 ##### Fonctionnement des services : 69,4 M€ en AE et 63,7 M€ en CP
 
@@ -8329,7 +8141,6 @@ Pour l’action 6, le montant des crédits exécutés sur le titre 5 se décompo
 - du financement de la cote-part de la DGDDI à l’extension du datacenter de la direction nationale de la statistique et du commerce extérieur par voie de décret de virement au profit du programme 218, à hauteur de 4,1 M€ ;
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 201 -->
 
 - du report de certaines opérations immobilières de grande ampleur dont celles de la direction nationale du renseignement et des enquêtes douanières, du fait d’études préalables plus importantes qu’anticipées ;
 
@@ -8370,7 +8181,6 @@ Concernant la plateforme « Big Data », qui constitue le socle technique de l
 En 2022, quatre applications mobiles métier ont été sélectionnées pour intégrer ce programme, qui vise en particulier à développer des outils et des méthodes de travail modernes pour être davantage en situation opérationnelle, La première, qui a pour vocation d’aider les agents lors des contrôles des parcelles viticoles, a été développée et essayée auprès des utilisateurs. La deuxième, dédiée à l’aide au contrôle physique des marchandises dans le cadre du dédouanement, est en cours de développement. Les troisième et quatrième, dédiées respectivement à l’aide au contrôle sanitaire et bio de denrées d’origines non animales et à l’aide au contrôle des scellés des conteneurs maritimes, sont en cours de qualification pour un lancement des développements au deuxième trimestre 2023.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Facilitation et sécurisation des échanges Programme n° 302 Justification au premier euro PLR 2022 -->
 
 Le programme de mobilité de la douane va pouvoir être accéléré grâce au fonds de transformation de l’action publique, dont il a été lauréat à l’automne 2022. Ce financement est cependant conditionné à l’avis de la DINUM au titre de l’article 3 du décret n° 2019-1088 du 25 octobre 2019 relatif au système d’informations et de communication de l’État et à la direction interministérielle du numérique.
 
@@ -8408,7 +8218,6 @@ Cette action regroupe l’ensemble des dépenses d’intervention pour le soutie
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Facilitation et sécurisation des échanges Programme n° 302 203 -->
 
 ##### DÉPENSES D’INTERVENTION : 73,2 M€ EN AE ET 73,1 M€ EN CP
 

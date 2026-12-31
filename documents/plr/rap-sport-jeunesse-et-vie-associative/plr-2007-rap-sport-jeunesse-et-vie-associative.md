@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -108,7 +107,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # ÉTATS RÉCAPITULATIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Sport, jeunesse et vie associative 7 -->
 
 #### RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -145,7 +143,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sport, jeunesse et vie associative Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -191,7 +188,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Sport, jeunesse et vie associative 9 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -245,7 +241,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 219
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 Programme n° 219 Sport 11 -->
 
 #### PROGRAMME 219
 
@@ -266,7 +261,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sport Programme n° 219 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -279,7 +273,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 La stratégie du programme « Sport », présentée dans le cadre du Projet annuel de Performance, repose sur une finalité unique : promouvoir, dans un cadre sécurisé et de qualité, la pratique physique et sportive à tout niveau, ainsi que les valeurs qu’elle véhicule : sens de l’hygiène corporelle, de l’effort, du progrès, du respect de l’autre, apprentissage des règles collectives, renforcement du lien social, universalité…. L’analyse des résultats issus des indicateurs du programme « sport » démontre que les actions menées par le ministère en 2007 permettent globalement une mise en œuvre efficace de cette stratégie. Dans le domaine du sport pour le plus grand nombre, le ministère chargé des sports soutient très prioritairement la pratique sportive licenciée car le club est porteur de valeurs (essentielles dans la « construction » des jeunes) et outil de mixité sociale. A cet égard, le constat d’un accroissement (et ce, au delà des prévisions envisagées) du nombre de licences recensées auprès des fédérations sportives conforte l’action du ministère. Plus spécifiquement, l’augmentation sensible et continue depuis plusieurs années des moyens alloués par les services déconcentrés du ministère en faveur des publics dits « cible » (personnes handicapées, jeunes filles et femmes, publics socialement défavorisés notamment au titre du plan « banlieues ») s’est poursuivi, en 2007, à un rythme supérieur aux prévisions et doit être corrélée avec l’augmentation du nombre de licences chez ces publics « cible » pour faire ressortir l’efficacité de la politique volontariste menée par le ministère chargé des sports en leur faveur. Les résultats observés en faveur de l’accroissement de la pratique sportive encadrée sont cohérents avec les enseignements tirés de l’outil recensement national des équipements sportifs, espaces et sites de pratiques (RES) développé par le ministère. Celui-ci permet, en effet, de constater que la répartition des équipements sportifs sur le territoire national tend à s’équilibrer. La présence d’une offre en équipements sportifs mieux répartie sur le territoire national constitue indéniablement un facteur favorable à l’exercice d’une pratique sportive dans des départements qui étaient auparavant moins bien pourvus en infrastructures sportives. La prise en compte, dès 2006, des premiers enseignements du RES par le comité de programmation du Centre National pour le Développement du Sport a constitué une première étape. La mise à disposition de cet outil de diagnostic et d’aide à la décision mais également la diffusion des données du RES aux acteurs du développement du sport (collectivités territoriales et mouvement sportif) constituent assurément une deuxième étape visant à favoriser une meilleure cohérence des investissements (aménagement équilibré du territoire) et créer ainsi des conditions plus favorables à la pratique sportive. Le respect de l’éthique dans le sport et la préservation de la santé des sportifs constituent également une préoccupation majeure du ministère. A cet égard, les résultats constatés en 2007 ne sont pas à la hauteur de ses attentes, pour la deuxième année consécutive, notamment dans le développement du suivi médical des sportifs de haut niveau assuré par les fédérations sportives. Une attention particulière doit continuer à être apportée à ce sujet en vue de l’amélioration de ces taux dans le cadre des conventions d’objectifs pluriannuelles à conclure avec les fédérations en 2008. L’action conduite en 2007 en faveur de la lutte contre le dopage par l’Agence française de lutte contre le dopage (A.F.L.D.) permet de confirmer l’effet dissuasif d’une lutte antidopage devenue de plus en plus efficace tout en veillant à un meilleur ciblage des contrôles inopinés réalisés. L’Etat se doit également d’apporter une contribution spécifique et significative à l’organisation et au fonctionnement du sport de haut niveau. A cet égard, la politique ministérielle de soutien à l’ensemble des fédérations sportives à travers les conventions d’objectifs est confortée par les très bons résultats de la France dans les compétitions internationales et justifie le choix d’accomplir un effort général en faveur du sport de haut niveau plutôt que de se focaliser sur quelques fédérations. L’excellente place de la France dans les compétitions internationales s’explique, non pas par une domination forte dans quelques disciplines, mais au contraire par une grande homogénéité d’ensemble des performances obtenues dans les compétitions internationales. La performance, constatée en 2007, grâce à des collectes de données qui gagnent en fiabilité, permet également de mesurer l’efficacité des actions conduites par le ministère pour contribuer à l’amélioration de l’insertion professionnelle des sportif(ves) de haut niveau. Ainsi, le "succès" des conventions d'insertion professionnelles (CIP) se confirme d'année en année : elles consistent en le recrutement d'un(e) sportif(ive) de haut niveau par un employeur public, privé ou associatif, qui prend en charge sa rémunération moyennant un concours financier limité du Ministère de la santé, de la jeunesse, des sports et de la vie associative (MSJSVA). Ce dispositif prévoit, notamment, un aménagement de l’emploi du temps des sportif(ive)s pour leur permettre de s'entraîner et de participer aux compétitions. S’agissant de la situation financière des fédérations sportives unisport, il est constaté en 2007, sur la base des comptes financiers 2006, une augmentation du nombre de structures présentant une situation financière fragile ou dégradée. Ce résultat global insatisfaisant doit être relativisé car il s’explique par la situation de trois fédérations non olympiques de taille modeste (course camarguaise, échecs, wushu), alors que toutes les autres fédérations sportives ont amélioré leur structure financière. La performance du programme « sport » a désormais atteint un niveau de maturité suffisant qui doit conduire à garantir une grande stabilité à l’ensemble des objectifs et des indicateurs assignés au programme. Cette stabilité est nécessaire afin de disposer d’un recul suffisant pour tirer tous les enseignements de l’efficience du programme et envisager, si nécessaire, des mesures correctrices. Ainsi, la responsable du programme Sport portera, en 2008, une attention plus soutenue aux politiques menées en matière d’insertion des diplômés afin d’améliorer, dans la mesure du possible, les résultats constatés en 2007 qui sont en deçà des prévisions et des engagements pris auprès des parlementaires. La mission de réflexion menée en matière de certification et de formation aux métiers du sport permettra de dégager des orientations interministérielles en vue d’une meilleure optimisation de l’offre publique de formation dans le secteur de l’activité physique. Enfin, la directrice des sports s’attache à poursuivre le développement de la fiabilité et de la standardisation de la collecte des données et à développer les sous-indicateurs, lorsque cela s’avère encore nécessaire, afin d’améliorer la qualité de l’information délivrée au Parlement. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 219 Sport 13 -->
 
 #### OBJECTIF 1 : Accroître la pratique sportive, notamment au sein des clubs, en apportant une attention particulière aux publics cible
 
@@ -294,7 +287,6 @@ La stratégie du programme « Sport », présentée dans le cadre du Projet annu
 - INDICATEUR 3.1 : Répartition des équipements sportifs sur le territoire : nombre de départements dont le taux d’équipements sportifs est inférieur à 80 % du taux moyen au plan national
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sport Programme n° 219 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 #### OBJECTIF 4 : Maintenir le rang de la France dans le sport de compétition au niveau mondial
 
@@ -309,7 +301,6 @@ La stratégie du programme « Sport », présentée dans le cadre du Projet annu
 - INDICATEUR 6.1 : Proportion de diplômés qui occupent effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme - INDICATEUR 6.2 : Qualification et insertion professionnelle des sportif(ve)s de haut niveau
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 219 Sport 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -356,7 +347,6 @@ La stratégie du programme « Sport », présentée dans le cadre du Projet annu
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sport Programme n° 219 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -395,7 +385,6 @@ La stratégie du programme « Sport », présentée dans le cadre du Projet annu
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 219 Sport 17 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -414,7 +403,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sport Programme n° 219 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -450,7 +438,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 219 Sport 19 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -507,7 +494,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sport Programme n° 219 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p020-t278 pages=20 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -526,7 +512,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 219 Sport 21 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -554,7 +539,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sport Programme n° 219 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -581,7 +565,6 @@ Action n°03 (7,82%)
 Action n°04 (12,06%)
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 219 Sport 23 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -596,7 +579,6 @@ La directrice des sports, responsable du programme sous l’autorité de la mini
 La direction des sports a le souci et la volonté d’adapter son organisation et ses modes d’intervention aux besoins et attentes de ses interlocuteurs. Elle intervient, à cet endroit, sur cinq axes : fonctions observation-analyse-prospective ; information-conseil ; formation/qualification des responsables et acteurs ; définition et contrôle de la réglementation ; promotion. Tel est notamment le cas depuis quelques années dans les secteurs de la protection des usagers, de l’observation et de l’analyse des réalités actuelles et des évolutions à prévoir des activités physiques et sportives, de la lutte contre le dopage et de sa prévention, de l’adaptation du cadre légal et réglementaire aux besoins des pratiquants et des usagers. La prise en compte des évolutions passe, au plan du droit, par la publication régulière de textes législatifs et réglementaires, mais aussi par la diffusion de très nombreux documents techniques d’information et de conseil, grâce à l’usage renforcé des technologies de l’information et de la communication. Ces textes et documents sont toujours établis à l’issue de concertations approfondies et directes avec les partenaires (collectivités territoriales, mouvement sportif) et les autres acteurs (monde économique).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sport Programme n° 219 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 L’essentiel des moyens inscrits au programme « Sport » concerne des interventions au bénéfice des fédérations sportives agréées dans le cadre de conventions d’objectifs, des subventions ou des investissements en direction des établissements sous tutelle du ministère impliqués dans les filières d’accès au sport de haut niveau et les actions de formation d’encadrants. Une partie des moyens est déconcentrée dans le cadre de budgets opérationnels de programme (régionaux), déclinés en unités opérationnelles (départementales), pour la mise en œuvre territoriale de la politique nationale. Le programme « Sport » comprend également la subvention versée pour le fonctionnement de l’Agence française de lutte contre le dopage (AFLD), autorité publique indépendante dotée de la personnalité morale créée par la loi n°2006-405 du 5 avril 2006 relative à la lutte contre le dopage et à la protection des sportifs et chargée de définir et de mettre en œuvre les actions de lutte contre le dopage. Le Centre national pour le développement du sport (CNDS), établissement public administratif, intervient en tant qu’opérateur de l’État rattaché au programme « Sport » pour le soutien financier aux actions territoriales et à la construction ou rénovation d’équipements sportifs réalisés par les collectivités locales ou les associations sportives.
 
@@ -629,7 +611,6 @@ ACTION n° 03 : Prévention par le sport et protection des sportifs
 ACTION n° 04 : Promotion des métiers du sport
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -663,7 +644,6 @@ Le nombre de licences (qui inclut les autres titres de participation) délivrée
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Commentaires techniques :
 
@@ -690,7 +670,6 @@ Commentaires techniques :
 Commentaires techniques : Il s’agit du pourcentage de licences féminines hors ATP (autres titres de participation). Pour les fédérations n’ayant pas répondu à la date du 02 avril 2008, une estimation des licences féminines a été établie sur la base du pourcentage de licences féminines délivrées en 2006 par ces dernières. Au total, cette estimation porte sur 6,9% des licences féminines. Cet indicateur est bien renseigné puisque le taux de licences féminines est inconnu pour une seule fédération et les licences non réparties par sexe ne représentent que 6,2% de l’ensemble des licences. Le champ géographique est la France entière : France métropolitaine, départements d’outre-mer et collectivités territoriales. Source des données : Mission des Etudes, de l’Observation et des Statistiques (MEOS) - MSJSVA
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 27 -->
 
 #### INDICATEUR 1.4 : Nombre de licences dans les quartiers sensibles par rapport à la moyenne nationale
 
@@ -715,7 +694,6 @@ La progression importante du nombre de licences sportives en France (yc DOM et C
 - publics socialement défavorisés (ZUS et DSR) : 19,3% réalisé en 2007 contre 17% prévu initialement. La politique volontariste menée par le ministère chargé des sports se traduit notamment dans l’évolution de la proportion des femmes licenciées. Le taux de licences féminines s’établit à 35,4 % en 2007. On observe une progression régulière du taux de licences féminines qui augmente de près de 0,4 point chaque année depuis 2005. Le taux de licences en ZUS s’établit à 10,4 % en 2007, soit 489 667 licences délivrées dans les ZUS. Il était de 10,2 % en 2006. Cette évolution traduit d’abord une amélioration du taux de réponse à l’enquête et une meilleure maîtrise de la délimitation des ZUS. Ceci conduit à une certaine prudence dans l’analyse et l’interprétation de cette évolution.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### OBJECTIF n° 2 : Promouvoir la rigueur financière et l’efficacité des fédérations sportives
 
@@ -755,7 +733,6 @@ Commentaires techniques :
 Le champ de l’indicateur est limité aux fédérations unisport disposant d’une convention d’objectifs : 89 fédérations sportives unisport sont agréées par le ministère chargé des sports. 82 ont bénéficié d’un soutien financier du ministère en 2007 et ont donc présenté, dans le cadre de leur demande de subvention, les comptes clos de l’exercice 2006. 1 nouvelle fédération olympique a été agréée en 2006 (Fédération française de hockey sur glace). Les données financières des fédérations unisport agréées bénéficiant d’un soutien financier du ministère chargé des sports sont communiquées au ministère dans les 6 mois suivant la clôture de leur exercice comptable. Les données de synthèse ne sont pas disponibles avant la fin du mois de septembre n+1. Les données présentées en réalisation d’une année n sont élaborées à partir des comptes financiers de l’année n-1. Le taux d’autofinancement d’une fédération correspond au pourcentage des ressources ne provenant pas des subventions du MSJSVA rapporté à l’ensemble des ressources de cette fédération. Le pourcentage des fédérations sportives présentant un taux d’autofinancement inférieur à 50% est de 9,8% en 2007, à comparer à l’objectif fixé à 9,9% en 2008. Ce sont toutes des fédérations olympiques. Engagées dans la préparation des jeux olympiques de Pékin en 2008, leur nombre devrait augmenter en 2007, année charnière pour le gain des quotas olympiques.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 29 -->
 
 1,2% des fédérations sportives présentent en 2006 un taux d’autofinancement inférieur à 25%, l’objectif est qu’en 2008 plus aucune fédération ne présente un tel taux. Source des données : cellule de veille financière du bureau des fédérations unisport et du sport professionnel – MSJSVA ANALYSE DES RÉSULTATS
 
@@ -777,7 +754,6 @@ La mise en œuvre de la LOLF au MSJSVA – en retenant, de façon significative,
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Commentaires techniques :
 
@@ -786,7 +762,6 @@ La notion d’équipement sportif recèle une grande diversité et une forte hé
 Les résultats constatés en 2007 montrent une baisse du nombre de départements sous-équipés au sens de l’indicateur pour 3 des 6 catégories d'équipements considérées par rapport aux données de 2006. L’indicateur reste stable pour la famille « gymnases » et se dégrade sur la famille « terrains de grands jeux ». Ces variations résultent des mouvements de population pour une part (+4,7% dans l’estimation 2007 que dans le recensement de la population de 1999), et des équipements considérés d’autre part (+ 1,2% par rapport à 2006). La prise en compte, dès 2006, des premiers enseignements du RES par le comité de programmation du CNDS a été l’un des facteurs de cette évolution. En 2007, 35 projets ont été soutenus par le CNDS dans des départements « sous équipés » au sens de l’indicateur, pour les familles d’équipements considérées. La mise à disposition de cet outil de diagnostic et d’aide à la décision, la multiplication des conventions de mise à disposition des données du RES pour les acteurs du développement du sport (collectivités territoriales et mouvement sportif), les actions de sensibilisation à la nécessité de l’actualiser de manière fiable en permanence et à la promotion de son utilisation pilotées par le ministère de la santé, de la jeunesse, des sports et de la vie associative sont, également, des éléments importants favorisant une meilleure cohérence des investissements pour un aménagement équilibré du territoire. OBJECTIF n° 4 : Maintenir le rang de la France dans le sport de compétition au niveau mondial
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 31 -->
 
 #### INDICATEUR 4.1 : Rang sportif de la France
 
@@ -810,7 +785,6 @@ Le renseignement de ce sous-indicateur n’est réactualisé que tous les quatre
 En 2007, la France se situait au 4ème rang mondial des nations, tout comme en 2006. Elle était devancée, dans l’ordre, par les États-Unis, l’Allemagne et la Chine. Elle précédait la Russie, l’Italie, le Royaume-Uni, l’Australie, la Corée du
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Sud et l’Espagne (dans cet ordre). L’excellente place de la France s’explique, non pas par une domination forte dans quelques disciplines, mais au contraire par une grande homogénéité d’ensemble des performances obtenues dans les compétitions internationales organisées par les 25 fédérations du panel. Ainsi, notre pays se classe parmi les 10 meilleures nations mondiales dans 18 des 25 sports considérés, record de présence détenu à égalité avec les États-Unis et l’Allemagne, respectivement 1er et 2ème du classement mondial. La France apparaît aussi 9 fois dans les 5 premiers, n’étant devancée en cela que par les États-Unis et l’Allemagne (respectivement 16 et 13 présences). Ce très bon résultat constitue un puissant encouragement pour la politique ministérielle de soutien à l’ensemble des fédérations sportives à travers les conventions d’objectifs, et justifie le choix d’accomplir un effort général en faveur du sport de haut niveau plutôt que de se focaliser sur quelques fédérations. La différence de résultats entre les deux sous-indicateurs s’explique principalement par des différences de structure. Concernant le 1er sous-indicateur, chaque épreuve est comptabilisée de manière égale, ce qui accorde un poids important aux sports comptant un grand nombre d’épreuves, telles que l’athlétisme (46 épreuves), la natation course (32) ou la gymnastique (18). Or, la France ne fait pas partie des cinq meilleures nations mondiales dans ces trois sports, tandis que l’Australie et la Chine sont des nations majeures, respectivement en natation et en gymnastique. Ce dernier pays avait également enregistré d’excellents résultats aux derniers Jeux Olympiques d’été dans certaines disciplines faiblement médiatisées n’appartenant pas au panel des 25 fédérations retenues dans le 2ème sous-indicateur. Inversement, le rugby, sport non olympique, en fait partie et la France constitue un des acteurs essentiels de ce sport à l’échelle internationale. Ainsi s’expliquent, pour l’essentiel, les différences de rang entre les grandes nations sportives selon le sous-indicateur considéré. Fondés sur des approches bien distinctes mais parfaitement complémentaires, ils permettent d’appréhender avec justesse la valeur de notre pays dans le sport de haut niveau au plan international. OBJECTIF n° 5 : Renforcer le respect de l’éthique dans le sport et préserver la santé des sportifs
 
@@ -828,7 +802,6 @@ Sud et l’Espagne (dans cet ordre). L’excellente place de la France s’expli
 Commentaires techniques : Le nombre de sportif(ive)s de haut niveau et de sportif(ive)s classé(e)s « espoirs » est celui des inscrits sur les listes arrêtées par le ministre chargé des sports. Le recensement du nombre de sportif(ive)s de haut niveau et de sportif(ive)s classé(e)s « espoirs » ayant bénéficié d’un suivi médical est issu des déclarations des fédérations sportives, qui sont compétentes pour organiser ce suivi, lors des discussions annuelles des conventions d’objectifs. Une enquête spécifique a été menée début 2008 pour les données 2007 et les prévisions 2008, portant sur la réalisation des bilans médicaux complets. L’objectif d’un suivi médical complet de la totalité des sportifs de haut niveau fixé dans le PAP 2007 à l’horizon 2008 a été repoussé de deux années dans le PAP 2008 et fixé à l’horizon 2010. Un suivi médical complet compte de 6 à 11 examens en fonction de la discipline sportive et de l’âge du sportif. Dès lors qu’il en manque un, le suivi médical est considéré comme partiel. Source des données : Bureau de la protection du public, de la promotion de la santé et de la prévention du dopage – MSJSVA sur la base d’une enquête réalisée auprès des fédérations sportives
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 33 -->
 
 #### INDICATEUR 5.2 : Nombre de sportif(ve)s déclaré(e)s positif(ve)s aux contrôles antidopage / nombre de sportif(ve)s contrôlé(e)s
 
@@ -871,7 +844,6 @@ Commentaires techniques :
 La part que représente le nombre d’établissements s’étant mis en conformité avec la totalité des observations formulées sous 12 mois par rapport au nombre d’établissements contrôlés est de 79,4% en 2007. L’objectif poursuivi par le ministère pour 2008 est de 95%, ce dernier indicateur – inscrit au
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 PAP pour 2007 - devant être rempli en prenant en compte les observations effectuées en n-1 (ainsi 79,4% des établissements ayant fait l’objet d’observations en 2005 se sont mis en conformité sous 12 mois). La notion « d’observation » a été affinée afin de ne prendre en compte que les observations « lourdes », telles que les mises en demeure et les fermetures d’établissements. En effet, une interprétation trop large de cette notion fait perdre de son sens à l’indicateur, étant donné que chaque contrôle donne lieu à des observations mineures, sans incidence sur la sécurité des usagers (ce qui explique des taux dans certaines régions approchant les 100%). Source des données : Bureau de la protection du public, de la promotion de la santé et de la prévention du dopage – MSJSVA sur la base d’une enquête réalisée auprès services déconcentrés du ministère ANALYSE DES RÉSULTATS
 
@@ -884,7 +856,6 @@ Le taux de sportifs de haut niveau ayant bénéficié d’un suivi médical comp
 - et de l’efficacité dans le ciblage des contrôles inopinés réalisés, en compétition comme plus ponctuellement hors compétition. Il convient de souligner que ce taux exclut les contrôles réalisés lors de compétitions internationales, car les résultats des analyses n’en sont pas connus de l’AFLD. Concernant l’indicateur 5.3, deux constats peuvent être faits sur l’année 2007 : d’une part, une hausse de 9,7% du nombre de contrôles effectués sur les établissements d’activités physiques et sportives (7979 contrôles effectués contre 7270 en 2006) et, d’autre part, une hausse de 12,5% du nombre d’établissements d’activités physiques et sportives déclarés sur l’ensemble du territoire. S’agissant des contrôles, les disparités territoriales expliquent en partie les différences qu’il peut y avoir concernant les taux de ces contrôles en fonction des départements et régions (superficie, population, nombre d’établissements déclarés…). Le nombre d’établissements déclarés augmentant chaque année, alors que le nombre de personnes en charge de ces contrôles reste constant, cet indicateur subit une baisse, alors même que le nombre réel de contrôles effectués est en hausse (cf. ci-dessus). L’amélioration de l’efficience des contrôles tient à une qualification accrue des agents du ministère (et donc, à une augmentation des formations), mais aussi au rôle que jouent ces derniers auprès des établissements en leur apportant une aide technique : explications relatives à la réglementation, réalisation d’outils d’information et de sensibilisation, …
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 35 -->
 
 #### OBJECTIF n° 6 : Adapter l’offre de formation aux évolutions des métiers et contribuer à l’insertion professionnelle des sportif(ve)s de haut niveau.
 
@@ -914,12 +885,10 @@ Commentaires techniques : Depuis 2005, un système de recueil annuel de données
 Commentaires techniques : sous-indicateur n°1 : Depuis le 17 décembre 2007, la base de données du sport de haut niveau s’appuie sur une nouvelle application informatique qui poursuit l’ambition, d’une part, d’améliorer la coordination entre les différents partenaires engagés dans le suivi socioprofessionnel des sportif(ive)s inscrit(e)s sur la liste ministérielle des sportifs de haut niveau (services déconcentrés et établissements du ministère, fédérations sportives, CNOSF…) et, d’autre part, de fiabiliser les procédures de collecte d’information en interrogeant les sportif(ive)s eux(elles)-mêmes. Depuis sa mise en ligne, une proportion importante des sportif(ive)s se sont connecté(e)s sur l’application et ont validé la totalité des informations contenues dans leur fiche de renseignement. Dans le respect de l'esprit de cet indicateur (évaluer la capacité des sportif(ive)s à préparer leur insertion professionnelle à l'issue de leur carrière sportive), les sportif(ive)s exerçant une activité salariée en qualité de sportif(ive) professionnel(le) (33 % des sportifs "Elite" en situation d'emploi en 2006) ne seront pas pris en compte pour le calcul définitif de cet indicateur. sous-indicateur n°2 : Les données utilisées pour renseigner cet indicateur sont issues d’une enquête réalisée auprès des directeurs techniques nationaux (DTN) à partir des états, fournis par le ministère, de sportif(ive)s de haut niveau classé(e)s « Senior » ou « Elite » sorti(e)s des listes deux ans avant l’enquête. A l'instar du premier sous-indicateur, les sportif(ive)s exerçant une activité salariée en qualité de sportif(ive) professionnel(le) (21 % des ancien(ne)s sportif(ive)s "Elite" et "Senior" déclaré(e)s en situation d'emploi au 15 février 2008) n'ont pas été intégré(e)s au calcul de l'indicateur. Source des Données : Bureau du sport de haut niveau, des filières et des établissements nationaux – MSJSVA ANALYSE DES RÉSULTATS
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Indicateur 6.1 : le chiffre s’élève à 64,1% pour le RAP 2007, soit une baisse de 3,7 points par rapport au chiffre transmis dans le RAP 2006. Il est important de noter que le taux d’emploi des diplômés du ministère chargé de la Jeunesse et des sports, toutes fonctions confondues, suit une évolution inverse, à savoir qu’il progresse de près de deux points par rapport au RAP 2006 passant de 77,8% à 79,6%. Il est également important de signaler que les résultats sont contrastés selon le type de diplôme. Les BP JEPS « sport » ont une propension nettement plus importante que les BEES 1er degré à exercer, au sein de leur emploi, les qualifications obtenues lors de la délivrance du diplôme considéré (respectivement 73,9% et 60,5%). Il apparaît donc que les qualifications rénovées apportent une véritable plus-value à leurs titulaires et qu’il est nécessaire de tenir compte du processus de rénovation des diplômes dans l’analyse des résultats et dans la détermination des prévisions et des objectifs. Enfin, l’écart entre le résultat constaté en 2007 et la prévision (73%) s’explique principalement par une stagnation générale de l’emploi sportif par rapport à une période (2002-2003) où l’emploi aidé s’était fortement développé, ce dont le secteur sportif avait largement bénéficié. Ce n’est plus le cas en 2007. Une grande partie des emplois créés dans la période de référence reposait sur des emplois aidés et ceux-ci ont considérablement diminué. Selon les chiffres officiels, il y a eu 39.000 emplois aidés de moins en 2007 qu'en 2006. Cette baisse a impacté le secteur sportif proportionnellement plus qu'un secteur « marchand traditionnel » dans la mesure où 80% des employeurs du secteur sport appartiennent au secteur associatif. Par ailleurs, la plupart des 1.000 emplois STAPS ont été créés au cours du dernier trimestre 2006, ce qui n'a pas été neutre sur les résultats constatés pour l’indicateur. Indicateur 6.2 : Concernant le premier sous-indicateur, le chiffre 2007 fait apparaître une nette diminution. L’écart traduit l’amélioration de la fiabilité des données et non une tendance à la dégradation. Les évolutions concernant la base de données relative aux sportif(ive)s de haut niveau permettent d'affiner leur suivi socioprofessionnel ainsi que les dispositifs spécifiques développés en faveur du double projet de ces sportif(ive)s. Les résultats enregistrés par le second sous-indicateur, en progression constante depuis 2005, révèlent un taux d’emploi des sportif(ve)s de haut niveau inséré(e)s ou en formation tout à fait exceptionnel, très supérieur à la moyenne de la population française. Sur le fond, les résultats obtenus traduisent la qualité et l'efficacité des dispositifs mis en place par le ministère pour favoriser l'insertion et la formation des sportifs de haut niveau. En matière de formation, la mise en œuvre d'une instruction, signée conjointement le 1er août 2006 par le ministre en charge des Sports, ainsi que par le ministre de chargé de l'Education Nationale a marqué un progrès important dans l'aménagement des rythmes scolaires des sportif(ive)s de haut niveau, leur permettant de poursuivre leur carrière sportive sans avoir à sacrifier leur projet de formation ou de qualification. En matière d’insertion, le "succès" des conventions d'insertion professionnelle (CIP) se confirme d'année en année : elles consistent en le recrutement d'un(e) sportif(ive) de haut niveau par un employeur public, privé ou associatif, qui prend en charge  sa rémunération moyennant un concours financier limité du MSJSVA. Ce dispositif prévoit, notamment, un aménagement de l’emploi du temps des sportif(ive)s pour leur permettre de s'entraîner et de participer aux compétitions. Le "double projet du sportif" fait donc plus que jamais l'objet d'une préoccupation prioritaire dans la politique ministérielle en matière de sport de haut niveau.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -953,14 +922,12 @@ Indicateur 6.1 : le chiffre s’élève à 64,1% pour le RAP 2007, soit une bais
 - participation de divers partenaires à la campagne de prévention des accidents en montagne (0,06M€ en AE et CP ) - participation de l’ANCV à l’opération Solidar’été 2007 (0,27M€ en AE et CP) - participation à diverses opérations d’investissement (6,54M€ d’AE et 2,52M€ de CP) ● - 2,39 M€ en AE et 3,23 M€ en CP annulés en cours de gestion par décret d’avance, ● -2,6 M€ en AE et 3,33 M€ en CP annulés en loi de finances rectificative, ● + 0,02 M€ ouverts en AE =CP par arrêté de transfert au titre de la participation du fonds interministériel pour l’accessibilité des handicapés aux travaux d’accessibilité de l’hébergement de l’école nationale de voile.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 La dotation disponible finale du programme « sport » s’est établie à 224,99 M€ en AE et à 213,42 M€ en CP. Les crédits consommés en 2007 ont été de 193,52 M€ en AE et de 203,38 M€ en CP soit un taux de consommation de 92,5 % en AE et de 94,9 % en CP par rapport à la dotation disponible, le solde en AE ayant été entièrement reporté sur 2008 et le solde en CP ayant été reporté à hauteur des 3% autorisés par la LOLF, déduction faite des crédits de fonds de concours qui on été entièrement reportés. L’analyse détaillée de l’utilisation de ces crédits fait l’objet d’un développement par catégorie au sein de chaque action du programme « Sport ». Il convient de signaler que l’examen des consommations effectives du programme met en évidence des différences de consommations soit entre titres soit entre catégories ou encore entre actions par rapport à la LFI, dues notamment à des erreurs d’imputation qui peuvent s’expliquer, comme en 2006, par :
 
 - un traitement différent des engagements selon le système comptable utilisé au niveau local, - la maîtrise encore incomplète par certains agents des nouvelles règles de comptabilité budgétaire entrainant une application erronée de la nomenclature d’exécution, - l’existence de données différentes entre INDIA et ACCORD (notamment sur l’action 02).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 39 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -1025,7 +992,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1058,7 +1024,6 @@ Le poste le plus important des dépenses de fonctionnement assurées en 2007 au 
 La politique d’acquisition du musée national du sport ayant donné lieu à des dépenses moindres que celles initialement programmées, la subvention prévue en LFI 2007 (à hauteur de 0,64M€ en AE et en CP) pour permettre à l’établissement de faire face à ses dépenses de fonctionnement courant a été ramenée en gestion à 0,5M€ (AE= CP). Les autres subventions pour charges de services imputées sur cette ligne (0,264M€ d’AE et 0,224M€ de CP) ont été principalement versées au niveau local à des CREPS pour diverses actions intéressant la promotion du sport pour le plus grand nombre. Leur financement a été rendu possible par un redéploiement des crédits d’intervention alloués aux BOP régionaux.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 41 -->
 
 <!-- tableau id=p041-t150 pages=41 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1089,7 +1054,6 @@ Les dépenses effectuées dans le cadre des opérations d’investissement des �
 Les services déconcentrés ont consacré 2,512 M€ à la promotion de la pratique sportive que ce soit par l’allocation de subventions à des clubs sportifs locaux (1,230 M€ de CP) ou par l’attribution de moyens à des collectivités publiques (pour une très large part en application de contrats éducatifs locaux: 1,158 M€ de CP) voire par un transfert direct aux ménages (0,124 M€). D’une manière générale, les responsables de BOP régionaux et d’UO locale disposent d’une marge de manœuvre pour « calibrer » au mieux, en fonction des situations locales, les moyens ressortissants aux différents dispositifs existants. La dotation initialement prévue au PAP 2007 en faveur du développement des pratiques sportives pour tous a été majorée de 5,840 M€ au titre de la réserve parlementaire. Ces crédits ont été attribués à environ 1.600 associations sportives locales pour un montant de 5,684 M€ de CP. A ces dépenses s’ajoutent 16,212 M€ de CP versés aux fédérations sportives agréées par le ministère dans le cadre des conventions d’objectifs en faveur du sport pour le plus grand nombre. 54% de cette dotation est destinée à aider la structuration territoriale des fédérations, 32% à aider au développement des stages et des compétitions de niveau local, 14% à soutenir l’organisation de compétitions. Ce montant, initialement provisionné sur la sous-action relative au soutien au mouvement sportif national de l’action 1 a été imputé sur cette ligne afin de mieux valoriser l’action du mouvement fédéral en faveur du sport pour le plus grand nombre. Il explique ainsi la différence constatée entre le Projet Annuel de Performance et les dépenses relevées dans le présent document. La présentation budgétaire ne différenciait pas au PLF 2007 ce qui relevait du développement des pratiques sportives au niveau territorial, de l’aide apportée à la structuration fédérale, car cette répartition dépend des projets présentés annuellement par les fédérations. La quasi-intégralité des crédits prévus en loi de finances (0,4M€) pour des projets de développement de la recherche et de la connaissance des réalités et de leurs évolutions dans le domaine sportif ont été consommés. 0,340 M€ ont, en effet, pu être consacrés en 2007 au financement de travaux menés sur ces  thèmes par certaines fédérations sportives et par des associations telles que AIRES.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les services déconcentrés ont, par ailleurs mobilisé 0,734 M€ de CP au titre de la participation de l’Etat à la création d’équipements d’activités physiques et sportives et d’espaces, sites et itinéraires. Cette participation s’est principalement traduite par un soutien financier aux acteurs (établissements publics, associations) du recensement des équipements sportifs, espaces et sites de pratiques (R.E.S.). Ces dépenses ont été intégralement couvertes par des redéploiements au sein de l’enveloppe allouée dans le cadre des BOP régionaux. Accès de publics spécifiques (dits « publics-cible ») à la pratique sportive et actions éducatives et sociales du sport : AE = 10,518 M€ CP = 9,819 M€
 
@@ -1100,7 +1064,6 @@ Grâce à un redéploiement sur cette ligne d’une partie de l’enveloppe pré
 Les projets relevant des programmes d’intervention annuels de la CONFEJES (participation aux politiques nationales des sports, formation des cadres, développement durable) et de la francophonie ont été soutenus à hauteur de 0,420M€ (0,5M€ avaient été prévus à cet effet en LFI).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 43 -->
 
 0,837M€ ont été consacrés à la mise en oeuvre d’actions de relations internationales et de protocoles intergouvernementaux impliquant les fédérations et établissements publics relevant du ministère chargé des sports. Le ministère est intervenu avec le Conseil de l’Europe sur les thématiques « sports & cohésion sociale » à hauteur de 0,067 M€, contre 0,150 M€ prévue en LFI, le financement de cette opération, lancée seulement en cours d’année, ayant été indexé sur le nombre de mois de déploiement. ACTION n° 02 : Développement du sport de haut niveau
 
@@ -1133,7 +1096,6 @@ Aux dépenses courantes de fonctionnement (1,23M€) que le ministère a dû eng
 En 2007, la subvention d’équilibre versée à l’INSEP s’est établie à 2,885M€ en AE = CP, représentant le double de celle initialement programmée. Cette majoration exceptionnelle trouve son origine dans le souhait du ministère de garantir aux sportifs de haut niveau un accueil de bonne qualité et des conditions de préparation optimum en 2007, année au cours de laquelle les travaux de rénovation ont débuté. Le complément exceptionnel à la subvention d’équilibre (1,516M€) a permis d’acquérir des structures provisoires pour l’accueil de certaines disciplines sportives, de prendre en charge les frais de déménagement et d’emménagement de certains des services administratifs de l’INSEP, de recourir à des prestataires extérieurs en attendant la prise en charge des prestations par  le titulaire du contrat de partenariat après l’achèvement des travaux. Par ailleurs, le ministère a subventionné l’Etablissement public de maîtrise d’ouvrage des travaux culturels (EMOC), mandataire de l’Etat pour la construction d’un nouveau pôle sportif à l’INSEP, à hauteur de 24 M€ en AE et 10,3 M€ en CP. Ces crédits étaient  programmés en dépenses d’investissement  en LFI et ont été imputés, en subvention pour charges de service public à la demande du comptable, l’EMOC étant un opérateur de l’Etat. 1,28 M€ de CP ont été versés au GIP « coupe du monde de rugby 2007 ». Les établissements publics relevant du ministère chargé des sports ont bénéficié de 1,44 M€ de CP pour soutenir le fonctionnement des filières d’accès au sport de haut niveau et contribuer à des actions de recherche.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p044-t275 pages=44 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1152,7 +1114,6 @@ Les dépenses d’investissement prévues dans le programme annuel de performanc
 - la poursuite du plan de refondation et de modernisation de l’INSEP, - des travaux de modernisation à effectuer dans les centres d’éducation populaire et de sport (CREPS), l’espace muséographique du musée national du sport et les écoles nationales placées sous la tutelle du ministère. L’exécution de ces dépenses n’apparaît que partiellement sur cette ligne, les travaux d’aménagement de l’espace muséographique du Musée national du sport ayant été imputés sur l’action 1 et l’opération de construction conduite par l’EMOC en catégorie 32 de l’action 2. S’agissant de l’INSEP, 2,48 M€ en AE et 2,35 M€ en CP ont été consacrés à la poursuite de la modernisation des équipements sportifs de la partie sud de l’INSEP par le service constructeur du Ministère des finances. De plus, 20M€ de CP ont été versés dans le cadre du contrat de partenariat public-privé au titre de la contribution financière de l’Etat à la réalisation de travaux de rénovation de la zone Nord (hébergements, locaux de formation et médicaux), conformément aux stipulations contractuelles. S’agissant des CREPS et écoles nationales, les dépenses imputées sur le titre 5 s’élèvent à 17,35 M€ en AE et 18,46 M€ en CP. Les opérations les plus importantes ont concerné la rénovation des bâtiments des CREPS de Vichy et de Dinard, les terrains de sports du CREPS de Reims, le dojo et le réseau d’eau du CREPS de Strasbourg. S’agissant du musée national du sport, les dépenses prévues en investissement dans le programme annuel de performance ont été imputées sur les dépenses de fonctionnement de l’action 01, comme précisé plus haut. Pour contribuer au financement des opérations des CREPS et des Ecoles nationales, le montant des fonds de concours attendus des collectivités territoriales avaient été estimés à 3,28 M€ en AE et à 4,26 M€ en CP. Les fonds recouvrés en 2007 s’élèvent à 6,54M€ en AE et à 2,52 M€ en CP. La différence en AE s’explique par la conclusion plus rapide que prévu des conventions Etat-collectivités territoriales pour 2 CREPS. La différence en CP s’explique par la difficulté d’estimer avec précision les montants attendus, ceux-ci étant fonction de l’état d’avancement des travaux. La consommation en 2007 qui prend en compte les fonds de concours recouvrés antérieurement à 2007 et reportés en 2007 s’élève à 6,73 M€ en AE et à 2,13M€ en CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 45 -->
 
 <!-- tableau id=p045-t150 pages=45 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1174,7 +1135,6 @@ Dans le cadre des avenants 2007 aux conventions pluriannuelles d’objectifs, le
 Compte tenu des bons résultats enregistrés par le concessionnaire du stade au cours de la saison sportive précédente, la redevance que l’État a perçue au titre de la concession du Stade de France s’est avérée particulièrement importante s’élevant à 11,9M€.  Cette redevance se déduisant contractuellement du montant de l’indemnité que l’Etat doit verser au concessionnaire pour absence de club résident (14,2M€), le ministère n’a donc versé que 2,294M€ au concessionnaire. L’écart constaté entre cette dépense et la programmation qui en avait été faite en LFI, soit 7M€, a fait l’objet d’une mesure d’annulation en LFR à hauteur de 5M€ et a permis un redéploiement pour financer des opérations d’investissements  dans des établissements du ministère chargé des sports. 0,174M€ ont permis le financement de l’exploitation du dispositif de dépollution du terrain occupé par le Stade de France. L’écart constaté par rapport aux prévisions inscrites en LFI correspond au montant du marché d’assistance au suivi de la concession du Stade signé pour 3 ans avec la société d’économie mixte Plaine commune développement. Ce marché a été imputé parmi les dépenses de fonctionnement de l’action 2
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 #### Participation de l’Etat à la mise en œuvre de grands évènements sportifs AE = 0,885 M€ CP = 0,873 M€
 
@@ -1209,7 +1169,6 @@ Le ministère a financé la réalisation de campagnes publicitaires visant à pr
 Les dépenses de fonctionnement effectuées au titre de la prévention du dopage et de la lutte contre les trafics correspondent à des frais de mission effectués par des experts à la demande du ministère.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 47 -->
 
 <!-- tableau id=p047-t150 pages=47 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1239,7 +1198,6 @@ La loi 2006-405 du 5 avril 2006 relative à la lutte contre le dopage et à la s
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1273,7 +1231,6 @@ La loi 2006-405 du 5 avril 2006 relative à la lutte contre le dopage et à la s
 0,23 M€ ont été consommés pour la mise en œuvre de la démarche qualité au sein des établissements du ministère.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 49 -->
 
 #### Actions diverses : AE = 0,27 M€ ; CP = 0,27 M€
 
@@ -1324,7 +1281,6 @@ Le programme annuel de performance 2007 ne prévoyait pas de dépenses d’inves
 6,17 M€ ont été consommés au titre du volet « Emploi-formation » des conventions d’objectifs passées avec les fédérations sportives. Ces crédits étaient initialement imputés en LFI sur l’action 1 « promotion du sport pour le plus grand nombre » et sur l’action 2 « développement du sport de haut niveau ». Les projets subventionnés relevant davantage de la promotion des métiers du sport à travers la formation, l’exécution d’une telle dépense a été imputée sur l’action 4.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 #### Formation initiale conduisant aux qualifications sportives : AE = 2,55 M€ ; CP = 2,55 M€
 
@@ -1337,7 +1293,6 @@ Le programme annuel de performance 2007 ne prévoyait pas de dépenses d’inves
 0,28 M€ ont été consommés au titre de la rémunération de stagiaires de la formation professionnelle continue inscrits à l’INSEP, à l’ENSA et à l’ENE via une convention avec le CNASEA. Ces crédits ont permis la prise en charge de 180 stagiaires et 616 mois stagiaires pour un coût moyen du mois stagiaire à 547 €.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 219 Sport 51 -->
 
 ## OPÉRATEURS
 
@@ -1377,7 +1332,6 @@ Malgré les efforts du MSJS, des difficultés techniques ont empêché la restit
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT. (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sport Programme n° 219 OPÉRATEURS PLR 2007 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -1394,7 +1348,6 @@ L’exécution 2007 des crédits alloués aux opérateurs de l’État se décom
 -0,35 M€ en AE et 0,38 M€ en CP pour des actions diverses de formation des CREPS pilotées au niveau national. Le solde des dépenses correspond aux subventions allouées principalement aux CREPS dans le cadre des BOP régionaux qui ont été imputées en catégorie 32 sur demande des contrôleurs financiers régionaux (AE=0,55M€ CP=0,57M€).
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 219 Sport 53 -->
 
 #### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1451,7 +1404,6 @@ Les 1 299 K€ de la rubrique « autres subventions et dotations » corresponden
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sport Programme n° 219 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p054-t129 pages=54 -->
 - **Titre** : Exécution 2007
@@ -1483,7 +1435,6 @@ La hausse des subventions accordées par l’Etat a été forte en 2007 : 4,4 M�
 - pour rendre plus efficace le double projet « entrainement-formation » que l’Institut développe de manière emblématique au profit des sportifs de haut niveau.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 219 Sport 55 -->
 
 Un contrat de performance est actuellement en cours de négociation avec l’INSEP. Il est prévu de présenter le contenu finalisé de ce contrat à la séance du Conseil d’administration de l’automne 2008. ECOLES NATIONALES DES SPORTS
 
@@ -1531,7 +1482,6 @@ Pour la présentation des Écoles Nationales des Sports et de leurs missions, se
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sport Programme n° 219 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p056-t129 pages=56 -->
 - **Titre** : Exécution 2007
@@ -1571,7 +1521,6 @@ Pour la présentation du Centre national pour le développement du sport et de s
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 219 Sport 57 -->
 
 Commentaires techniques :
 
@@ -1624,7 +1573,6 @@ S’agissant des ressources de l’opérateur : 244,2M€ - Les produits d’exp
 - Le CNDS a par ailleurs bénéficié de produits exceptionnels à hauteur de 6,9M€. Ceux-ci, liés pour l’essentiel aux droits de retransmission télévisuels 2006, proviennent de régularisations : ● 5,6M€ découlent de droits télévisuels ayant fait l’objet d’une erreur matérielle de déclaration sur l’imprimé fiscal,
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sport Programme n° 219 OPÉRATEURS PLR 2007 -->
 
 - 1,28M€ proviennent du remboursement sur 3 années du différentiel entre les frais d’assiette et de recouvrement perçus par l’Etat au taux de 5% au lieu de 4% légaux. S’agissant des dépenses de l’opérateur, il est rappelé que le CNDS attribue des concours financiers sous forme de subventions d’équipement ou de fonctionnement aux associations sportives, aux collectivités territoriales et à certains organismes sportifs (234,04 M€).
 - Les subventions d’équipement sportifs, qui visent à soutenir la réalisation ou la rénovation sur tout le territoire d’équipements sportifs ont atteint un taux de réalisation de 75,8% des crédits ouverts au budget.
@@ -1633,7 +1581,6 @@ S’agissant des ressources de l’opérateur : 244,2M€ - Les produits d’exp
 - Des dépenses inférieures aux prévisions de 18,2M€ s’expliquant principalement par des demandes de paiements de subventions d’équipement n’atteignant pas celles envisagées lors du vote du budget primitif ; cette situation est la conséquence des difficultés rencontrées pour mettre en place un échéancier précis de paiements portant sur la réalisation des travaux de construction ou de rénovation des équipements. En gestion 2007, les effectifs du CNDS ont été augmentés d’un ETPT – passant de 17 à 18 – afin de pérenniser la cellule d’exploitation du recensement des équipements sportifs, espaces et sites de pratiques (RES), élément fondamental pour l’examen des dossiers de subvention des équipements sportifs. Par ailleurs, pour tenir compte de la charge de travail incombant à l’établissement en 2007 en particulier dans le domaine comptable, l’établissement a été autorisé en gestion à utiliser deux ETPT supplémentaires gagés par un gel de deux ETPT sur le programme n°210 « conduite & pilotage ». Le CNDS s’est doté, depuis le 11 octobre dernier, d’un document relatif à la performance en cohérence avec les objectifs de performance du programme « sport » auquel l’opérateur apporte son concours. Un contrat de performance est actuellement en cours de négociation avec le CNDS qui intègrera notamment les données de ce document. Le CNDS a apporté une contribution décisive via la part territoriale dans les bons résultats constatés en 2007 relatifs à la hausse de la pratique sportive licenciée et dans la mobilisation des moyens en faveur des publics cible : handicapés, jeunes filles et femmes, publics socialement défavorisées (cf. indicateurs du RAP).
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 219 Sport 59 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1688,7 +1635,6 @@ Promotion des métiers du sport
 Promotion des métiers du sport
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sport Programme n° 219 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p060-t171 pages=60 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -1731,7 +1677,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 219 Sport 61 -->
 
 <!-- tableau id=p061-t113 pages=61 -->
 |  |  |
@@ -1770,7 +1715,6 @@ Après déversement externe, on constate une atténuation des écarts en pourcen
 Après ventilation externe, le programme sport représente 69,5 % des crédits de la mission (68 % en 2006).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sport Programme n° 219 ANALYSE DES COÛTS PLR 2007 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1813,7 +1757,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 219 Sport 63 -->
 
 Les coûts directs sont directement imputés à un programme et/ou une action à partir des données de comptabilité générale traduisant des consommations de ressources (comptes de classe 6 du plan comptable de l’Etat) sur l’exercice. Les restes à payer sur les conventions d’objectifs pluriannuelles signées en 2007 avec les fédérations et autres associations sportives ont été sont comptabilisées dans les provisions pour charges pour un montant de 57,9 M € en coûts directs. Le montant de 68,8 M € des provisions pour charges en coût complet intègre en plus l’équivalent financier des comptes épargne temps des personnels sport constaté au 31 décembre 2007 (11 M €). En exécution et en coûts complets, le programme Sport représente 65,7 % des crédits de la Mission Sport, Jeunesse et vie associative, soit un ratio inférieur à celui prévu en LFI après déversement (69 %). La baisse sensible de ce ratio par rapport à celui de la LFI se justifie essentiellement par la non comptabilisation dans les coûts directs et les coûts complets des dépenses d’investissement (dépenses relevant de la classe 2) qui représentent un montant important de la LFI (PPP de l’INSEP et travaux de rénovation des CREPS et des écoles).
 
@@ -1822,7 +1765,6 @@ Les coûts directs sont directement imputés à un programme et/ou une action à
 # PROGRAMME 163
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2007 Jeunesse et vie associative Programme n° 163 65 -->
 
 #### PROGRAMME 163
 
@@ -1843,7 +1785,6 @@ Les coûts directs sont directement imputés à un programme et/ou une action à
 <!-- /sommaire -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Jeunesse et vie associative Programme n° 163 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1856,7 +1797,6 @@ Les coûts directs sont directement imputés à un programme et/ou une action à
 La stratégie du programme « jeunesse et vie associative » s’est organisée en 2007 selon deux axes : 1er axe : aider les jeunes à devenir des citoyens actifs. Cet axe regroupe les actions 2 et 4 du programme. L’un des objectifs majeurs en 2007 a été de continuer à favoriser l’information des jeunes, leur prise d’initiative et leur participation, leur accès à des loisirs collectifs de qualité ainsi qu’aux échanges internationaux. Ainsi, afin de mieux répondre à la diversité des publics et des situations, la simplification du dispositif « Envie d’agir » a été amorcée en 2007. Le réseau des points d’appui « Envie d’agir » et le réseau "expert" ont été consolidés pour améliorer le maillage territorial de proximité et favoriser l’accès des jeunes des quartiers populaires et des zones rurales enclavées. En 2007, « Envie d’agir » a ainsi pu toucher 45 000 jeunes de 11 à 30 ans, dont 15 000 bénéficiaires directs (+11%). La plus forte progression concerne les créations d’activités économiques soutenues dans le cadre de « Défi jeunes » : 440 projets créateurs d’emplois contre 289 en 2006 (+52%). La fréquentation du site www.enviedagir.fr a presque doublé pour atteindre 400 000 visiteurs. Le financement des actions relatives à la participation active des jeunes aux conseils de la jeunesse a été maintenu en 2007, répondant toujours à une attente des intéressés comme des institutions. Un effort a été fait en moyens humains en vue notamment de soutenir la mise en place des conseils départementaux de la jeunesse, des sports et de la vie associative et au niveau national de renforcer les partenariats interministériels du conseil national de la jeunesse, en particulier en direction du ministère de la défense (commission Armées Jeunesse) et du ministère chargé de la sécurité routière (MEEDDAT). Le réseau « information jeunesse » a été soutenu au niveau prévu pour mettre à la disposition des jeunes une information objective et cohérente dans les 1600 structures de proximité réparties sur l’ensemble du territoire et qui délivrent aux jeunes une information à la fois généraliste, précise dans certains domaines et fiable. Ce travail de proximité a porté ses fruits dans la mesure où 91% des usagers du réseau « information jeunesse » indiquent, lors d'un sondage national réalisé dans tous les centres régionaux d’information jeunesse (CRIJ), leur satisfaction quant à la prestation de service rendue. Enfin, s’agissant des échanges interculturels et de la mobilité des jeunes, le programme a soutenu les actions de l’Office franco-allemand pour la jeunesse (OFAJ) et de l’Office franco-québécois pour la jeunesse (OFQJ) ce qui a permis de mettre en place des échanges pour environ 209 000 jeunes soit 13% de plus qu'en 2006. 2e axe : favoriser le maintien du lien social en aidant l’action des associations et des projets éducatifs des collectivités territoriales. Cet axe regroupe les actions 1,3 et 5 du programme. Le dynamisme du secteur associatif a été conforté afin d'être en mesure de poursuivre ses actions notamment dans le cadre des subventions accordées au niveau national, au profit de près de 90 associations bénéficiaires d’une convention pluriannuelle d’objectifs (CPO). Dans le même domaine, le programme a recouru au Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP), en vue d’apporter une aide à la rémunération des personnels d’animation et de gestion pour la réalisation de projets par des associations du secteur. Qu’il s’agisse des CPO nationales ou des postes FONJEP, une évaluation triennale est systématiquement mise en œuvre afin de juger de l’efficacité des actions déclarées par les associations et permet de réviser systématiquement les conditions d'attribution. Au niveau local, les responsables des BOP régionaux ont maintenu leurs moyens pour répondre aux enjeux liés aux territoires ou aux publics en difficulté. Ils ont affecté des budgets non négligeables aux projets éducatifs locaux (PEL), déjà renforcés en 2006 par un dispositif spécifique orienté vers le tissu associatif implanté dans les quartiers urbains défavorisés. Toutes ces actions sont évaluées d’une année sur l’autre par des enquêtes auprès des services déconcentrés. Par ailleurs, facteur de renforcement de l’action associative au service des causes d'intérêt général, le programme a contribué à la mise en œuvre de la loi relative au volontariat associatif, qui constitue l’un des piliers du service civil volontaire. Aux côtés du bénévolat et du salariat, le volontariat associatif est ainsi devenu le moyen privilégié de l'expression d’une volonté d'engagement à plein temps d’hommes et de femmes au service de causes d’intérêt général, pour une durée déterminée. 1 500 volontaires, en moyenne, ont intégré en 2007 le volontariat géré par la direction de la vie associative, de l’emploi et des formations (DVAEF) et cogéré par l'agence de la cohésion sociale et de l’égalité des chances (ACSE) lorsqu'il est adossé au service civil volontaire. Pour les trois premiers mois de sa mise en service le site www.volontariat.gouv.fr <http://www.volontariat.gouv.fr> a reçu 163 417 visites. Enfin, sur la question majeure de l’encadrement et du développement de structures associatives pérennes, les objectifs ont été atteints en maintenant à haut niveau l’appui en matière d’information et de conseils aux responsables associatifs bénévoles dans tous les domaines de la vie quotidienne de leurs associations. Ce soutien a été réalisé au moyen de centres de ressource et d'information pour les bénévoles (CRIB) labellisés dans chaque département, qui ont bénéficié en 2007 de 140 postes FONJEP à ce titre en liaison avec les délégués départementaux à la vie associative (DDVA) et en cohérence avec le réseau des missions d’aide et d’information des associations (MAIA). La formation des bénévoles a pu être financée dans le cadre du conseil de développement de la vie associative (CDVA) selon les prévisions de la LFI. L’année 2007 a permis de préciser les conditions de la déconcentration des crédits du CDVA dans 7 régions. Un tiers des 15 000 diplômes délivrés par le ministère relève du champ de l'animation, ce qui permet de disposer de cadres qualifiés dans ce domaine et a conduit en 2007 à poursuivre deux objectifs essentiels complémentaires : terminer la rénovation des certifications pour améliorer l’adaptation des diplômés à leur futur métier et proposer à des jeunes en difficulté d’insertion professionnelle des formations qualifiantes, notamment dans le cadre du "parcours animation sport" qui a accueilli tous diplômes confondus (sport – animation) 3 648 stagiaires en 2007.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 163 Jeunesse et vie associative 67 -->
 
 * *   * La principale difficulté du programme porte sur les moyens d’identifier l’impact réel de l’action. Le choix d’indicateurs susceptibles de valoriser précisément l’impact du programme sur les actions menées en direction de la jeunesse et de la vie associative est rendu délicat car ce dernier n’a pas le monopole d’action en matière de politique de la jeunesse ou de la vie associative. Il s’avère donc souvent difficile de dégager une spécificité des actions impulsées ou encore de définir des cibles proportionnées à son intervention. Le responsable du programme a poursuivi dans le PAP 2008 l’amélioration de la lisibilité et de la fiabilité du dispositif de performance par quelques ajustements des objectifs et des indicateurs. Ceci a eu pour conséquence des difficultés à renseigner certains indicateurs du PAP 2007. Le responsable de programme s’efforcera de rechercher une stabilité de ces indicateurs pour les années à venir. La stabilisation progressive de ces indicateurs devrait permettre, à compter de 2008, d'assurer une meilleure évaluation des résultats. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1875,7 +1815,6 @@ La stratégie du programme « jeunesse et vie associative » s’est organisée 
 - INDICATEUR 2.2 : Rapport du coût de fonctionnement des offices au nombre de jeunes échangés.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Jeunesse et vie associative Programme n° 163 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 #### OBJECTIF 3 : Soutenir les collectivités locales dans la réalisation de leurs projets éducatifs locaux en dehors de l’école
 
@@ -1902,7 +1841,6 @@ La stratégie du programme « jeunesse et vie associative » s’est organisée 
 - INDICATEUR 7.2 : Proportion d’emplois pérennisés ayant fait l’objet d’un accompagnement par un service déconcentré du MJSVA ou une structure partenaire
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 163 Jeunesse et vie associative 69 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1953,7 +1891,6 @@ La stratégie du programme « jeunesse et vie associative » s’est organisée 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Jeunesse et vie associative Programme n° 163 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1996,7 +1933,6 @@ La stratégie du programme « jeunesse et vie associative » s’est organisée 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 163 Jeunesse et vie associative 71 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2016,7 +1952,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Jeunesse et vie associative Programme n° 163 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p072-t237 pages=72 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2052,7 +1987,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 163 Jeunesse et vie associative 73 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2099,7 +2033,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Jeunesse et vie associative Programme n° 163 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -2197,15 +2130,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Jeunesse et vie associative Programme n° 163 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Jeunesse et vie associative Programme n° 163 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Jeunesse et vie associative Programme n° 163 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p076-t600 pages=76-77 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
@@ -2227,7 +2157,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 163 Jeunesse et vie associative 77 -->
 
 #### EVALUATION DES DÉPENSES FISCALES À FORTS ENJEUX
 
@@ -2253,7 +2182,6 @@ Il est difficile d’évaluer l’effet incitatif de la mesure. Toutefois, le vo
 -nombre de foyers déclarant des dons: : 5,6 millions en 2005 (4,8 millions en 2003) : + 17 % ; - montant des dons déclarés : 1,5 Md € (1,1 Md €  en 2003) : + 29 %.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Jeunesse et vie associative Programme n° 163 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p078-t131 pages=78 -->
 - **Titre** : Dons des particuliers et des entreprises dans les budgets des associations par secteur * :
@@ -2308,7 +2236,6 @@ L’objectif est d’augmenter la part des ressources issues du mécénat des en
 [^3]: 3 Source : Direction générale des Impôts, « www.impots.gouv.fr » (déclarations agrégées).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 163 Jeunesse et vie associative 79 -->
 
 ##### Appréciation de la pertinence et du degré d’atteinte de l’objectif
 
@@ -2344,7 +2271,6 @@ Le coût moyen par bénéficiaire s’élève à environ 23 000 € en 2006. La 
 [^4]: 4 Source ADMICAL 5 Le chiffrage par simulation était jugé « très bon » au PLF 2006
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Jeunesse et vie associative Programme n° 163 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2374,7 +2300,6 @@ Action n°04 (0,93%)
 Action n°05 (7,10%)
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 163 Jeunesse et vie associative 81 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -2401,7 +2326,6 @@ ACTION n° 04 : Protection des jeunes
 ACTION n° 05 : Promotion de l’animation et de l’encadrement associatif
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2437,7 +2361,6 @@ DDJS auprès des usagers institutionnels que sont les élus, les mairies, les co
 Commentaires techniques : Seule la réalisation 2007 du premier sous indicateur a pu être renseignée. Cette situation s’explique par le fait que les trois autres sous-indicateurs se sont révélés inexploitables en l’état. Plus précisément, deux sous-indicateurs ont été supprimés dans le PAP 2008 après expertise ; en effet, l’identification des jeunes accueillis (entrants et sortants) pose des difficultés déontologiques au regard de la Charte de l’information jeunesse. Le dernier sous-indicateur, difficilement interprétable (variables en numérateur et en dénominateur, sans pouvoir établir leurs liens ou leur interaction) a été modifié dans le PAP 2008.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 163 Jeunesse et vie associative 83 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -2473,7 +2396,6 @@ Commentaires techniques : Les données sont extraites de l’outil de gestion En
 Commentaires techniques : Les données sont fournies par chaque Office. Modalités de calcul de l’indicateur : Coût de fonctionnement de l’Office / nombre de jeunes échangés.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -2500,7 +2422,6 @@ Le résultat du sous-indicateur de l’OFAJ  pour 2007, meilleur qu’escompté 
 L’indicateur 3.1 permet de mesurer le rôle régulateur croissant de la Direction de la Jeunesse et de l’Education Populaire (DJEP), avec une prévision atteinte pour 2007 et qui indique une affectation de 71 % des crédits consacrés aux PEL (sur le programme JVA), à destination des zones défavorisées.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 163 Jeunesse et vie associative 85 -->
 
 #### OBJECTIF n° 4 : Améliorer les conditions de délivrance des agréments nationaux de jeunesse et d’éducation populaire
 
@@ -2533,7 +2454,6 @@ Commentaires techniques : L’application de critères démographiques dans l’
 La réalisation 2007 est très satisfaisante. Le choix de redéployer des postes affectés aux actions nationales vers des actions de proximité a permis d’atteindre l’objectif.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### OBJECTIF n° 6 : Améliorer la sécurité des mineurs accueillis collectivement à l’occasion des vacances scolaires et des loisirs
 
@@ -2560,7 +2480,6 @@ Le ministère est chargé d’assurer la sécurité physique et morale et la pro
 La clarté de la nouvelle réglementation, l’implication des organisateurs et la qualité de la formation des directeurs et animateurs de séjours ou d’accueils de loisirs commencent à porter leur fruit sur le nombre d’injonctions. La baisse constatée en 2007 sur les séjours avec hébergement provient peut-être de la forte tension calendaire évoquée au 6.1. Cette tendance devra être évaluée plus précisément à  moyen terme. Pour les séjours sans hébergements, le meilleur étalement dans la durée amène à une stabilité, qui devra aussi être validée dans la durée.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 163 Jeunesse et vie associative 87 -->
 
 #### OBJECTIF n° 7 : Adapter l’offre de formation afin de favoriser l’insertion professionnelle et la pérennisation de l’emploi associatif
 
@@ -2593,12 +2512,10 @@ Commentaires techniques : Le ministère s'est heurté à une difficulté de déf
 L’indicateur 7.1 progresse en 2007 d’un point par rapport à 2006. Cependant, au regard du nombre d’interrogés au travers de l’enquête lancée par chaque région permettant de collecter les informations nécessaires, cette évolution n’est pas suffisamment significative pour pouvoir conclure que la propension de ces diplômés dans leur poste à exercer les qualifications obtenues lors de la délivrance du diplôme a progressé entre 2006 et 2007. Par contre, il est intéressant de souligner les écarts de niveau de cet indicateur selon le type de diplôme. En effet, en 2007, les BP JEPS « animation » en emploi ont une propension plus importante que les BEATEP en emploi à exercer les qualifications obtenues lors de la délivrance du diplôme considéré (respectivement indicateur 7.1 estimé à 85,5% contre 81,6%).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Il serait donc opportun d’inclure la rénovation des diplômes dans la révision et la définition des prochaines cibles et prévisions sur le niveau de cet indicateur. Indicateur 7-2 : La trop grande subjectivité des définitions ainsi que les possibilités de différences d’interprétation des données d’un service à un autre ne permettent pas la construction d’un indicateur sûr et fiable (l’indicateur a été supprimé au PLF 2008).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 89 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2635,7 +2552,6 @@ Il serait donc opportun d’inclure la rénovation des diplômes dans la révisi
 Le programme « jeunesse et vie associative » se décompose en 2 BOP d’administration centrale et 26 BOP régionaux.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les BOP Régionaux : Les crédits sont redistribués dans les services déconcentrés en cours de gestion majoritairement au moyen de DAPG (80% en début d’année et 20% à la mi-année) et marginalement au moyen des NAPA. Les crédits versés au moyen des NAPA restent rattachés en exécution aux BOP d’administration centrale et relèvent donc de la responsabilité du responsable du BOP "administration centrale", les crédits délégués au moyen des DAPG concernent les dotations des BOP régionaux et relèvent de la responsabilité des responsables de BOP régionaux. Ils ont en charge les dépenses liées aux dispositifs déconcentrés actions 1, 2, 3, 4 et 5 (moyens de fonctionnement des DDVA, Envie d’Agir, conseils départementaux de la jeunesse, les projets éducatifs locaux, le réseau information jeunesse, les subventions aux actions partenariales locales, la rénovation des CVL, l’observation des métiers, la formation des animateurs, les bourses BAFA BAFD, l’accompagnement de l’emploi et professionnalisation de l’encadrement associatif, la VAE et la valorisation des parcours des bénévoles..) Les BOP de centrale : Un BOP « jeunesse et éducation populaire »  auquel 6 UO sont rattachées, ayant comme responsable le sous directeur des politiques de jeunesse.
 
@@ -2652,7 +2568,6 @@ Les BOP Régionaux : Les crédits sont redistribués dans les services déconcen
 BOP « VAEF » : sur 15 431 643 € en AE et 15 386 658 € en CP de crédits ouverts 15 334 505 € en AE et 14 673 683 € en CP ont été consommés, soit les taux respectifs de consommation de 99,4% en AE et 95,37% en CP.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 91 -->
 
 BOP « JEP » : sur 60 154 347 € en AE et 60 488 606 € en CP ouverts 60 078 068 € en AE et 60 333 266 € en CP ont été consommés, soit les taux respectifs de consommation de 99,87% en AE et 99,74 % en CP.
 
@@ -2661,7 +2576,6 @@ BOP « JEP » : sur 60 154 347 € en AE et 60 488 606 € en CP ouverts 60 078 
 Consommation des DAPG et DCP : sur 50 286 318 € en AE et 54 120 452 € en CP de crédits délégués 50 021 354 € en AE et  51 248 158 € en CP ont été consommés, soit les taux respectifs de consommation de 99,47% en AE et 94,7% en CP.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p092-t170 pages=92 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2691,7 +2605,6 @@ Consommation des DAPG et DCP : sur 50 286 318 € en AE et 54 120 452 € en CP 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 93 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2732,7 +2645,6 @@ AE = 15,16 M€ ; CP = 14,52 M€ 1)  5,01 M€ en AE et 4,82 M€ en CP ont ét
 -1,63 M€ en AE et 1,62 M€ en CP pour les subventions aux fédérations nationales et régionales sur projets relatifs à la vie associative. 38 conventions ont été formalisées au niveau de l’administration centrale, dont 11 conventions pluriannuelles à 69 000 € en moyenne.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 -0,48 M€ en AE et CP pour les assurances aux dirigeants bénévoles au titre de l’aide de l’Etat à la protection juridique des dirigeants et animateurs bénévoles conformément à la décision du Premier ministre lors de la conférence nationale de la vie associative le 23 janvier 2006. Cette mesure a permis à près de 250 000 dirigeants et animateurs bénévoles de bénéficier d’une assurance à prix réduit, via des contrats collectifs d’assurance. - 1,823 M€ en AE et CP au titre du volontariat pour la promotion du volontariat associatif (0,25M€), pour la compensation à l’ACOSS des exonérations prévues par la loi n° 2006-586 du 23 mai 2006 et le décret n° 2006-1749 du 23 décembre 2006 (1,5M€) et pour le remboursement par l’Etat des cotisations forfaitaires dues par les associations au titre de la protection des volontaires civils conformément aux décrets n° 2000-1159 et n° 2000-1160 du 30 novembre 2000 (0,073M€). - 1,07 M€ en AE et 0,9 M€ en CP pour soutenir les CRIB, centres de ressources et d’information des bénévoles (crédits précédemment inscrits au programme « Sport ») : pour répondre aux besoins croissants d’information des bénévoles dont l’action est de plus en plus contrainte par les lois et règlements, 20 nouvelles aides ont été apportées, en priorité dans des départements jusqu’alors dépourvus. 2)  9,51 M€ en AE et 9,06 M€ en CP ont été utilisés dans le cadre de la Sous action « Formation des bénévoles » au profit du Conseil du développement de la vie associative (CDVA). Le CDVA a vu sa dotation augmenter de 2,3% par rapport à celle de 2006. Les crédits ont été consacrés pour leur majeure partie à la formation des bénévoles. Ils ont également permis de soutenir la mise en œuvre d’actions expérimentales et d’études portant sur le développement de la vie associative.
 
@@ -2761,7 +2673,6 @@ AE = 15,16 M€ ; CP = 14,52 M€ 1)  5,01 M€ en AE et 4,82 M€ en CP ont ét
 En dépenses de fonctionnement : 1,33 M€ en AE et 1,02 M€ en CP ont été utilisés dans le cadre de la sous action « prises d’initiatives et participation des jeunes » dont 0,90 M€ en AE et 0,89 M€ en CP ont été utilisés pour Envie d’agir pour les frais d’organisation des jurys départementaux et régionaux, l’édition des outils de communication en direction des jeunes et des partenaires, les remises officielles des prix et la valorisation des lauréats en préfecture et auprès des médias, contribuant à restaurer une image positive des jeunes dans la société. Par ailleurs 0,43 M€ en AE et 0,13 M€ en CP ont été utilisés dans le cadre de la participation des jeunes. Les crédits mobilisés ont permis une installation nationale des conseils départementaux de la jeunesse, des sports et de la vie associative, conformément au décret n° 2006-665 du 7 juin 2006 relatif à la réduction et à la simplification de diverses commissions administratives, ainsi que le soutien dans les départements concernés aux projets de développement de conseils locaux de jeunes. 0,67 M€ en AE et CP ont été utilisés dans le cadre de la sous action « accès à des loisirs de qualité » pour le soutien logistique aux activités de jeunesse. En subvention pour charges de service public : 3,15 M€ en AE et en CP ont été destinés à l’INJEP, seul opérateur rattaché au programme 163, dans le cadre de la convention 2006-2008 passée entre le ministère et son opérateur pour ses dépenses de personnel, de fonctionnement et d’actions pédagogiques. La différence avec la LFI correspond, d’une part au rattachement en catégorie 32 des crédits destinés aux actions pédagogiques prévus initialement en catégorie 64 (0,54 M€), d’autre part à une diminution de la subvention de 0,16M€ dans le cadre de la réserve de précaution et des annulations de crédits.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 95 -->
 
 <!-- tableau id=p095-t386 pages=95 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2778,7 +2689,6 @@ En dépenses de fonctionnement : 1,33 M€ en AE et 1,02 M€ en CP ont été ut
 AE = 51,22 M€ ; CP = 51,67 M€ (les 6000€ en catégorie 62 et les 6989€ en catégorie 65 sont des erreurs de saisie, ces crédits doivent être rattachés aux transferts aux autres collectivités). 1.  9,09 M€ en AE et 9,12 M€ en CP ont été utilisés dans le cadre de la Sous action « Information des jeunes » dont 2,45 M€ en AE et CP à destination du CIDJ et 6,64 M€ en AE et 6,67 M€ en CP pour l’aide au fonctionnement du réseau régional information jeunesse (CRIJ), également financé par les collectivités. Ainsi, concernant le CIDJ, le ministère a soutenu non seulement le fonctionnement de l’association mais également le développement de projets spécifiques tels que l’évolution de la base de données nationale, le pilotage du portail jeunesse, le renforcement de l’accompagnement des initiatives des jeunes et la diffusion d’une encyclopédie de l’information des jeunes aux structures du réseau. Les CRIJ ont poursuivi avec vigueur une politique d’animation des bureaux et points d’information jeunesse, lesquels sont complètement pris en charge financièrement par les collectivités et les associations. Enfin, le CIDJ et les  trente CRIJ se sont aussi fortement mobilisés sur la réalisation de l’opération nationale « jobs d’été », qui a permis de proposer plus de 110.000 offres d’emploi saisonnier aux jeunes, ainsi que sur l’information dans le domaine de la création d’activité économique. 2.  6,74 M€ en AE et 6,46 M€ en CP ont été utilisés dans le cadre de la Sous action « prise d’initiatives et participation des jeunes » pour le dispositif Envie d’agir. 4,84 M€ en AE et 4,56 M€ en CP sont imputés en transfert direct aux ménages, c’est-à-dire aux lauréats, et 1,9 M€ en AE et 1,9 M€ en CP sont imputés en transfert aux autres collectivités du fait que l’octroi des bourses transite pour partie par des associations, notamment pour les lauréats mineurs ; il conviendrait dans les années à venir de les imputer en transfert indirect aux ménages et non en catégorie 64. En 2007, la qualité des projets s’est nettement accrue grâce au réseau d’accompagnement mis en place sur tout le territoire. Près de 440 créations d’activité économique ont été soutenues dans le cadre de Défi jeunes, soit une augmentation de 52%.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 \3.  21,61 M€ EN AE et 22,32 M€ en CP ont été utilisés dans le cadre de la Sous action « Accès à des loisirs de qualité » se répartissant en :
 
@@ -2796,7 +2706,6 @@ AE = 51,22 M€ ; CP = 51,67 M€ (les 6000€ en catégorie 62 et les 6989€ e
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 97 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2827,7 +2736,6 @@ AE = 40,92 M€ ; CP = 40,92 M€ (les 6000€ en catégorie 61 et les 9100€ e
 Par ailleurs, l’objectif du ministère est de répartir de façon plus équilibrée les postes sur le territoire, en prenant en compte des critères démographiques corrigés par des données socio-économiques (cf indicateur 5.1).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 La dotation initiale était de 26,2 M€, montant de la subvention attribuée au FONJEP en 2007. Cependant, le montant réel versé n’est que de 24,69 M€ en AE = CP. En effet, les montants non utilisés par le FONJEP relatifs à l’année précédente (remboursement par les associations des subventions correspondant à des départs de personnels non remplacés de manière concomitante, restitution par le FONJEP de montants correspondant aux nouveaux postes pour lesquels les recrutements de personnel interviennent postérieurement à la date d’attribution…) sont déduits par l’administration de ce qu’elle verse finalement au FONJEP (les 1,5 M€ récupérés font partie de l’annulation de crédit). Cette dotation a été mobilisée au profit de près de 2500 implantations locales dans les associations.
 
@@ -2854,7 +2762,6 @@ Les 16,20 M€ se répartissent comme suit :
 84 conventions pluriannuelles d’objectifs ont été mises en œuvre en 2007. 81 couvraient la période 2006-2008 et seulement 3 nouvelles CPO ont été conclues en 2007 pour la période 2007-2009 avant que n’intervienne le processus de révision générale des politiques publiques (RGPP) suspendant provisoirement la conclusion de nouveaux engagements pluriannuels. - 4,63 M€ en AE et 4,68 M€ en CP pour les actions partenariales locales en faveur de l’éducation populaire (dont 0,099 M€ en AE et 0,137 M€ ont transité par les collectivités territoriales, catégorie 63). Le soutien aux petites associations et associations juniors a concerné 400 structures en 2007, montrant ainsi une légère augmentation. Le constat est identique concernant l‘aide aux actions culturelles qui a touché 1 050 associations, dont 120 autour d’un projet de développement durable. - 0,26 M€ en AE et CP pour les stages de réalisation. 3) 0,0269 M€ en AE et CP au titre des réserves parlementaires. ACTION n° 04 : Protection des jeunes
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 99 -->
 
 <!-- tableau id=p099-t262 pages=99 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -2891,7 +2798,6 @@ Les crédits destinés à la rénovation des centres d'accueils collectifs de mi
 Les autorisations d’engagement sont consacrées à de nouvelles opérations de mise aux normes ou d'accessibilité aux handicapés au titre de 2007. En ce qui concerne les crédits de paiement, ceux-ci ont servi principalement aux paiements d’opérations engagées les années antérieures mais dans une proportion largement inférieure aux prévisions (5,517 M€), ceci étant dû à des retards dans l’exécution des travaux. C’est pourquoi 2,247 M€ ont été reportés en 2008 pour cette seule action (soit un total de paiement pour des opérations exécutées en 2007 de 4,7 M€). 0,017 M€ en AE et CP au titre des réserves parlementaires.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 0,5 M€ en AE et CP ont été consacrés aux annulations de crédits,  le solde de 0,2 M€ entre dans les crédits non dépensés ne faisant pas l’objet de report. ACTION n° 05 : Promotion de l’animation et de l’encadrement associatif
 
@@ -2916,7 +2822,6 @@ Les autorisations d’engagement sont consacrées à de nouvelles opérations de
 AE = 1,14 M€ ; CP = 1,09 M€ 1)  0,28 M€ en AE et en CP ont été utilisés dans le cadre de la Sous action « observation des différents aspects de l’animation » se répartissant comme suit : - 0,048 M€ en AE et CP ont été délégués à l’INJEP au titre des subventions pour charges de service public dans le cadre de la convention triennale 2006-2008 - 0,236 M€ en AE et 0,231 M€ en CP pour l’observation des métiers au titre du recueil des données régionales sur l’emploi et sur les pratiques socio-éducatives dans les champs de l’animation afin de faciliter la définition de besoins en matière de formation, en cohérence avec les données des conseils régionaux et des partenaires sociaux. 2)  0,86 M€ en AE et 0,81 M€ en CP ont été utilisés dans le cadre de la Sous action « certification : jurys d’examens et validation des acquis de l’expérience » au titre de l’organisation des certifications (examens conduisant aux diplômes d’État). 4 386 diplômes ont été délivrés en 2006 dans le champ de l'animation. Le coût moyen par diplômé en 2007 (0,86 M€ / 4 386) est estimé à 196€. [Brevet d'Aptitude de l'Animation Socio-éducative (BASE) : 20 ; Brevet d'Aptitude Professionnel d'Assistant Animateur Technicien (BAPAAT) : 861 ; Brevet d'État d'Animateur Technique de l’Éducation Populaire et de la jeunesse (BEATEP) : 2 005 ; Diplôme d'État relatif aux Fonctions d'Animateur (DEFA) : 318 ; Diplôme d'État de Directeur de Projet d'Animation et de Développement (DEDPAP) : 4 ; Brevet Professionnel de la Jeunesse, de l'Éducation Populaire et du Sport (BPJEPS) : 1 178].
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 101 -->
 
 <!-- tableau id=p101-t150 pages=101 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2934,7 +2839,6 @@ AE= 7,77 M€ ; CP = 7,78 M€ 1)  0,38 M€ en AE et CP ont été utilisés dan
 -2,29 M€ en AE et 2,34 M€ en CP dans le cadre des Parcours Animation Sport (PAS) : 3 648 jeunes se sont vus proposer un PAS dans le champ « jeunesse et sports » ; 53 % de ces jeunes sont issus des ZUS. 70 % se sont engagés dans une formation (1/4 en pré-qualification et 3/4 en formation diplômante). 45% de ces jeunes relèvent d’un parcours lié aux métiers de l’animation soit 1 645 au total. - 1,83 M€ en AE et 1,82 M€ en CP pour toutes les autres actions hors PAS, au titre de l’accompagnement de l’emploi, de la formation et de la professionnalisation de l’encadrement. Ces crédits ont permis de mener des actions ciblées centrées sur des publics particuliers, principalement au bénéfice des salariés sur contrats aidés du plan de cohésion sociale et de leurs employeurs. 4)  0,165 M€ en AE et CP ont été utilisés dans le cadre de la Sous action « certification : jurys d’examens et validation des acquis de l’expérience » et consommés pour la mise en œuvre, au niveau de l’administration centrale, d’actions d’ingénierie liées à la réforme des qualifications et à la recherche autour des métiers de l’animation (2 conventions avec des associations).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLR 2007 -->
 
 ## OPÉRATEURS
 
@@ -2972,7 +2876,6 @@ L’écart de l’exécution 2007 avec le tableau de financement de l’État de
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT. (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 163 Jeunesse et vie associative 103 -->
 
 #### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -3004,7 +2907,6 @@ L’institut national de la jeunesse et de l’éducation populaire, établissem
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p104-t284 pages=104 -->
 - **Titre** : RESSOURCES DE L’OPÉRATEUR
@@ -3046,12 +2948,10 @@ Les emplois rémunérés par l’opérateur se décomposent en 89 emplois sur su
 La subvention allouée par le ministère de la santé, de la jeunesse des sports et de la vie associative sur les crédits inscrits au programme « jeunesse et vie associative » s’est élevée à 5,2 M€.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 163 Jeunesse et vie associative 105 -->
 
 En premier lieu, cette subvention a couvert la rémunération des personnels Etat affectés à l’établissement, soit 88,93 ETPT, à hauteur de 3,9 M€. En second lieu, la subvention a permis d’allouer des moyens, à hauteur de 0,52 M€, pour le fonctionnement courant de l‘établissement. En troisième lieu, en application de la convention conclue entre le ministère de tutelle et l’institut, 0,78 M€ ont été versés à l’I.N.J.E.P. pour le financement d’actions pédagogiques. Parmi celles-ci figurent l’administration de 3 sites Internet à destination des jeunes (Site Droits des jeunes, Portail génération Cyb, site e-pop ) ainsi que la maintenance de la base de données du site « envie d’agir !» . S’inscrivent également dans le cadre de ces actions l’organisation de colloques et de séminaires, la publication d’ouvrages et l’achat de documentation, la mise en place d’études et de recherches, en particulier autour des métiers de l’animation et le soutien aux actions internationales menées par l’opérateur, le soutien au comité d’histoire et le fonctionnement du Conseil National de la Jeunesse. Sur les crédits inscrits au programme « conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative», 0,157 M€ ont été versés pour la formation continue des personnels du Ministère et de l’INJEP.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Jeunesse et vie associative Programme n° 163 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3120,7 +3020,6 @@ Promotion de l’animation et de l’encadrement associatif
 Promotion de l’animation et de l’encadrement associatif
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 163 Jeunesse et vie associative 107 -->
 
 <!-- tableau id=p107-t171 pages=107 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3153,7 +3052,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Jeunesse et vie associative Programme n° 163 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p108-t143 pages=108 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -3192,7 +3090,6 @@ Après déversement externe, on constate un accroissement des écarts en pourcen
 - dans la réduction du nombre de recrutements d’agents contractuels, occasionnels et saisonniers opérées en 2007 sur les crédits de vacation ou l’adaptation du calendrier des nominations des lauréats aux concours dans un souci de maîtrise de la masse salariale,
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 163 Jeunesse et vie associative 109 -->
 
 - dans la surévaluation de la dotation de l’action 2 (personnels du programme jeunesse et vie associative) du programme Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative. Ces éléments ont eu un impact également sur la répartition des crédits entre actions du programme jeunesse et de la vie associative :
 
@@ -3209,7 +3106,6 @@ Après déversement externe, on constate un accroissement des écarts en pourcen
 Après ventilation externe, le programme jeunesse et vie associative représente 30,5 % de la mission (32 % en 2006).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Jeunesse et vie associative Programme n° 163 ANALYSE DES COÛTS PLR 2007 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -3253,7 +3149,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 163 Jeunesse et vie associative 111 -->
 
 Les coûts directs sont établis à partir des données de comptabilité générale traduisant des consommations de ressources (comptes de classe 6 du plan comptable de l’État) sur l’exercice. Les restes à payer sur les conventions d’objectifs pluriannuelles signées en 2007 avec les associations de jeunesse et d’éducation populaire sont comptabilisées dans les provisions pour charges pour un montant de 56,6 M € en coûts directs. Le montant de 60 M € des provisions pour charges en coût complet intègre en plus l’équivalent financier des comptes épargne temps des personnels jeunesse et vie associative constaté au 31 décembre 2007 (3,4 M €). En exécution et en coûts complets, le programme Jeunesse et vie associative représente 34,3 % des crédits de la Mission Sport, Jeunesse et vie associative, soit un ratio supérieur à celui prévu en LFI après déversement (31 %). L’évolution de ce ratio n’est pas imputable au programme Jeunesse et vie associative, mais relève des évolutions constatées en matière d’investissement sur le programme Sport.
 
@@ -3262,7 +3157,6 @@ Les coûts directs sont établis à partir des données de comptabilité génér
 # PROGRAMME 210
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 113 -->
 
 #### PROGRAMME 210
 
@@ -3283,7 +3177,6 @@ Les coûts directs sont établis à partir des données de comptabilité génér
 <!-- /sommaire -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3296,7 +3189,6 @@ Les coûts directs sont établis à partir des données de comptabilité génér
 Le programme n°210 « conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative » assure une mission d’appui en direction des autres programmes opérationnels de la mission au travers de la mise en œuvre des politiques de modernisation des ressources humaines, de professionnalisation des centres d’éducation populaire et de sport (CREPS) et d’optimisation des moyens de fonctionnement des services. Il contribue ainsi à la performance des autres programmes constitutifs de la mission. Les objectifs fixés au programme sont des objectifs d’efficacité, de qualité et d’efficience, les principaux indicateurs mesurant l’aptitude du programme à améliorer la gestion qualitative des ressources humaines (gestion personnalisée, formation), à assurer la qualité des prestations de service des CREPS et à maîtriser les coûts des fonctions support. L’analyse des résultats 2007 fait apparaître une situation contrastée dès lors que le volet performance a été très sensiblement modifié en 2008 et que plusieurs indicateurs inscrits au PAP 2007 ont été abandonnés au profit d’indicateurs transversaux, interministériels, communs à l’ensemble des fonctions support. Il résulte de cette nouvelle orientation que tous les indicateurs ouverts au PAP 2007 n’ont pu être renseignés au RAP 2007. Néanmoins, l’analyse montre que des avancées ont cependant été réalisées et que les indicateurs nouveaux introduits lors de l’élaboration du projet de loi de finances 2008 ont été à chaque fois que possible renseignés pour leur valeur réelle 2007, lorsqu’ils comportaient une valeur prévisionnelle 2007 au PAP 2008. Dans le domaine des ressources humaines, l’accent a été mis sur la poursuite de l’objectif d’une gestion personnalisée de l’encadrement (indicateur n° 1-1), le renforcement des formations à partir d’une meilleure évaluation des besoins et la maîtrise du coût de la fonction de gestion des personnels (indicateur gérant/géré présenté dans le PAP 2008). Dans ce domaine, si la valeur effective du ratio « gérant/géré » apparaît très proche de la valeur cible 2007 inscrite au PAP 2008, celle du ratio « entretien de carrière » traduit les difficultés éprouvées par le ministère en 2007 pour conduire en attendant les décisions concernant la réforme de l’administration territoriale, les entretiens que les personnels de direction ont parfois souhaité différer. Les indicateurs 2007 qui concernent la formation, abandonnés au PAP 2008, n’ont pu, pour leur part, être renseignés en raison des difficultés rencontrées pour collecter les données chiffrées des plans régionaux de formation. Dans le domaine de la modernisation de la gestion des établissements placés sous la tutelle du ministère, la performance du programme s’apprécie au travers du surcroît d’établissement ayant obtenu en 2007 la certification et de l’effort réalisé par les CREPS pour satisfaire aux normes de certification ISO 9001. La performance des établissements s’apprécie également par leur aptitude à développer le taux d’occupation de leurs capacités d’hébergement et la part de leur capacité d’auto financement. L’analyse montre que trois nouveaux CREPS ont été certifiés en 2007 et que le taux d’occupation moyen des capacités d’hébergement s’est établi à 56,2% en 2007 sur la base d’une prévision de 62,7% en raison de la moindre capacité qui a résulté des travaux de rénovation des bâtiments d’hébergement au cours de l’année. L’indicateur mesurant l’auto financement des CREPS inscrit au PAP 2007 a été abandonné en 2008 au profit d’un indicateur mesurant l’évolution du nombre de CREPS justifiant d’un taux de subvention inférieur ou égal à 25%. Au regard de la prévision actualisée en 2007 (68,18%) figurant au PAP 2008, la réalisation 2007 est de 55,6%. La dégradation de l’indicateur traduit cette année la situation financière difficile qu’a connue un établissement.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative RAPPORT ANNUEL DE PERFORMANCES Programme n° 210 115 -->
 
 Dans le domaine de la modernisation et de la maîtrise du fonctionnement des services, l’action a porté sur deux leviers majeurs. En premier lieu, l’effort consenti pour renforcer la démarche de dématérialisation des procédures internes et externes a permis de dépasser l’objectif fixé en 2007. Près de 76 % des procédures informatisables existantes ont fait l’objet d’une dématérialisation permettant ainsi de simplifier de façon importante les relations avec les usagers et les partenaires et de rendre plus efficace le fonctionnement de l’administration (indicateur 3-1). En second lieu, la politique de maîtrise des dépenses de fonctionnement – dont la mesure de la performance a été introduite au PAP 2007 – a été marquée notamment par deux avancées importantes :
 
@@ -3327,7 +3219,6 @@ Dans le domaine de la modernisation et de la maîtrise du fonctionnement des ser
 - INDICATEUR 3.2 : Dépense moyenne de fonctionnement/agent (hors loyers et charges immobilières)
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3358,7 +3249,6 @@ Dans le domaine de la modernisation et de la maîtrise du fonctionnement des ser
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative CRÉDITS DU PROGRAMME Programme n° 210 117 -->
 
 <!-- tableau id=p117-t254 pages=117 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -3385,7 +3275,6 @@ Dans le domaine de la modernisation et de la maîtrise du fonctionnement des ser
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3409,7 +3298,6 @@ Dans le domaine de la modernisation et de la maîtrise du fonctionnement des ser
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative CRÉDITS DU PROGRAMME Programme n° 210 119 -->
 
 <!-- tableau id=p119-t254 pages=119 lignes="Prévision LFI 2006|Consommation 2006" -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -3431,7 +3319,6 @@ Dans le domaine de la modernisation et de la maîtrise du fonctionnement des ser
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3452,7 +3339,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative CRÉDITS DU PROGRAMME Programme n° 210 121 -->
 
 <!-- tableau id=p121-t237 pages=121 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3490,7 +3376,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3536,7 +3421,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative CRÉDITS DU PROGRAMME Programme n° 210 123 -->
 
 <!-- tableau id=p123-t137 pages=123 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -3555,7 +3439,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3588,7 +3471,6 @@ Action n°05 (9,07%)
 Action n°06 (3,99%)
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 210 125 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -3619,7 +3501,6 @@ ACTION n° 05 : Logistique, investissements et moyens généraux de l’administ
 ACTION n° 06 : Contribution aux exonérations de charges sociales sur la rémunération du droit à l’image des sportifs professionnels
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3652,7 +3533,6 @@ Commentaires techniques : L’indicateur rend compte de l’effort consenti pour
 Commentaires techniques : « indicateur non disponible en 2007 et abandonné dans le PAP 2008 » Cet indicateur, calculé sur la base des participations réelles des agents aux stages organisés dans le cadre des plans de formation (nationaux, régionaux…) mesure le coût unitaire d’une journée de formation continue. Cet indicateur est abandonné en raison des difficultés rencontrées pour collecter les données chiffrées relatives aux plans régionaux de formation relevant de la responsabilité des RBOP, en l’absence de système d’information des ressources humaines adapté.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 210 127 -->
 
 #### INDICATEUR 1.3 : Budget consacré à la formation continue / nombre d’agents bénéficiaires de la formation
 
@@ -3686,7 +3566,6 @@ La performance de la gestion des ressources humaines est recherchée au travers 
 Cet indicateur n’a pas pu être calculé en 2007 en raison de l’inadaptation du système d’information des ressources humaines et des difficultés rencontrées pour recenser l’ensemble des actions de formation réalisées au niveau local.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Il est remplacé au PAP 2008 par un nouvel indicateur mesurant le taux de formation continue des agents ayant suivi au moins une formation dans l’année. Cet indicateur a été mis en place dès 2007 et a pu être renseigné en cours de gestion. La valeur prévisionnelle actualisée 2007 de ce nouvel indicateur, inscrite au PAP 2008, est de 18%. L’évaluation des réalisations 2007 montre qu’elles se sont établies à 17,85%, soit une valeur très proche de la valeur cible retenue.
 
@@ -3711,7 +3590,6 @@ L’indicateur a été proposé au PAP 2007 en vue de mesurer la capacité du mi
 Commentaires techniques : L’indicateur permet de mesurer le nombre de centres d’éducation populaire et de sport (CREPS) certifiés ISO 9001 au regard du nombre total de CREPS du ministère de la santé, de la jeunesse, des sports et de la vie associative (administration jeunesse, sports et vie associative).
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 210 129 -->
 
 #### INDICATEUR 2.2 : Pourcentage de CREPS pour lesquels le taux de ressources propres est supérieur ou égal à 50 %.
 
@@ -3752,7 +3630,6 @@ Commentaires techniques : L’indicateur rend compte de l’effort consenti par 
 Cet objectif répond à la volonté de renforcer la professionnalisation des centres d’éducation populaire et de sport (CREPS) et la qualité de leurs prestations. En 2007, sur les quatre indicateurs constitutifs de l’objectif, l’indicateur « pourcentage de CREPS pour lesquels le taux de ressources propres est supérieur ou égal à 50% » jugé peu pertinent, a été reformulé dans le PAP 2008 et l’indicateur « pourcentage de CREPS ayant augmenté leurs ressources propres d’au moins 5% au cours des trois exercices » a été abandonné faute de données disponibles. Seuls deux indicateurs ont donc fait l’objet d’un suivi et servent à la mesure de la performance de l’objectif.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 #### Indicateur 2-1 : CREPS certifiés ISO 9001 / nombre de CREPS
 
@@ -3785,7 +3662,6 @@ Commentaires techniques : L’indicateur mesure le taux de réalisation des proc
 Commentaires techniques : L’indicateur mesure le coût de fonctionnement par agent des personnels en fonction au sein de l’administration «  jeunesse et sport » (services centraux, services déconcentrés, hors établissement). Le ratio est calculé en rapportant à la dépense recouvrant pour l’essentiel l’achat de matériel et de fournitures, le coût de fonctionnement et d’entretien du parc automobile, les frais de déplacement, les frais d’impression et les frais postaux, le nombre d’ETPT. S’agissant du mode de calcul des ETPT, il est précisé qu’un taux de présence de 33% a été retenu pour les agents occupant partiellement les locaux.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 210 131 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -3800,7 +3676,6 @@ Dans le cadre du schéma directeur d’orientation stratégique des systèmes d�
 L’augmentation « optique » du coût unitaire constaté de 2005 à 2006 résulte exclusivement des évolutions apportées à l’outil INDIA et à la meilleure appréhension du détail des postes permis par cette évolution. Il est à noter que les valeurs 2007 résultent désormais d’une approche renouvelée du suivi des données issues dorénavant de l’application ODE pour les effectifs et de l’application INDIA dans la version plus élaborée aujourd’hui disponible pour le suivi des dépenses. Les résultats observés en 2007, inférieurs à la prévision inscrite au PAP 2007, rendent compte des efforts accomplis pour mieux maîtriser certaines fonctions jugées mutualisables (achats de fournitures) et pour réduire le coût d’entretien du parc auto par une politique de renouvellement active des véhicules (dépenses imputées sur le titre 5).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3840,7 +3715,6 @@ L’augmentation « optique » du coût unitaire constaté de 2005 à 2006 résu
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 210 133 -->
 
 <!-- tableau id=p133-t113 pages=133 -->
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
@@ -3861,7 +3735,6 @@ Outre l’extension en année pleine du schéma d’emplois 2006, la variation s
 ETPT prévus : 872 -    ETPT 2007 : 955 Les agents contractuels non indicés ayant un contrat de préparation olympique et de haut niveau ainsi que les contractuels médecins étaient rattachés à tort en 2006, à la catégorie des personnels d’administration, de maintenance et de santé ; il a été nécessaire de créer au cours de l’année 2007 un code spécifique les affectant à cette catégorie d’emplois.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Par ailleurs, il s’agissait de prendre en compte le décompte spécifique appliqué par l’outil ODE pour les agents contractuels non indicés de la préparation olympique et de haut niveau qui aboutit à un affichage d’ETPT bien supérieur au nombre d’agents ; cette correction s’est concrétisée de façon significative dans le PAP 2008 où 993 ETPT sont prévus pour cette catégorie d’emplois (950 réalisés en 2006).
 
@@ -3888,7 +3761,6 @@ Les prévisions de départs en retraite des personnels relevant des corps du min
 Comme en 2006, les recrutements par concours 2007 visaient principalement à maintenir les capacités d’intervention de la mission dans les domaines du sport, de la jeunesse et de la vie associative. Le nombre de postes ouverts aux concours des corps propres s’est élevé à 77 : 60 professeurs de sport, 17 conseillers d’éducation populaire et de jeunesse. Les nominations des lauréats du concours de CEPJ ont été reportées sur la gestion 2008 (au 1er janvier 2008) afin d’en minimiser l’impact financier sur la gestion 2007 et d’assurer le paiement du premier semestre du CAS pensions des agents titulaires détachés.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 210 135 -->
 
 56 lauréats du concours de professeur de sport ont été nommés au 1er septembre 2007. S’agissant des autres motifs d’entrées, 253 sont enregistrées pour les personnels ATOSS (mutations,….) et 92 pour les personnels relevant des corps propres de la mission « jeunesse et sport » (détachement, réintégrations…).
 
@@ -3920,7 +3792,6 @@ Le solde des crédits non consommés en fin de gestion par rapport aux crédits 
 - le montant de la réserve de précaution qui n’a pas été dégelée en fin d’exercice (0,6 M€), - le transfert vers la DGAFP de la participation du ministère au « chèque emplois services universel » (CESU), soit 0,2 M€, - le gel de 0,02 M€ au profit du Centre national de développement du sport, - la nomination du Secrétaire d’Etat aux sports avec effet au 22 octobre 2007, suite au changement de gouvernement en mai 2007 – nomination intervenue tardivement dans l’année décalant ainsi la composition des nouvelles équipes ministérielles ,
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - les efforts importants à nouveau demandés tout au long de l’année aux responsables de BOP pour tenir dans le plafond de crédits de la LFI en limitant le recrutement de personnels contractuels. Catégorie 21 : rémunérations d’activité
 
@@ -3945,7 +3816,6 @@ Ces dépenses regroupent les prestations directes d’employeur (allocation pour
 L’action 1 qui concerne les personnels du programme sport représente 49% de la dépense, alors que les trois autres actions cumulées couvrent les 51% restant. En 2006, la part de la masse salariale consacrée à l’action 1 était à peu près équivalente (50%) ainsi que celle de l’action 2. Ce constat, identique sur ces deux dernières années, devra amener une modification technique de la répartition des crédits lors de l’élaboration du PLF 2009. On peut par contre noter que l’action 3 se montait à 40% de la dépense. Elle affiche en 2007 environ 2% d’augmentation qui s’explique principalement par le transfert, à compter du 1er janvier 2007, des agents exerçant leurs fonctions au sein de la mission jeunesse et sports mais rémunérés jusqu’en 2006 par le ministère de l’éducation nationale. Tous les agents concernés relevaient de cette seule action. S’agissant de l’action 4, « recrutement, formation et action sociale », il existe sur la nomenclature des comptes de l’Etat,  un compte spécifique aux « indemnités de jurys d’enseignement et de concours »  identique pour les actions 1, 2, 3 ; il s’avère que les gestionnaires imputent les indemnités de jurys et de concours sur le compte de l’action dont les lauréats relèveront (exemple : les indemnités des jurys du concours de professeur de sport sont imputées sur l’action 1 « personnels du programme sport ») au lieu d’être imputées sur l’action 4. Le montant global annuel des indemnités de jurys d’enseignement et de concours s’élève à environ 145 000 €.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 210 137 -->
 
 Pour ce qui concerne la partie formation, il s’agit souvent de personnels payés à l’acte ou à la tâche, recrutés dans ce cas précis pour effectuer une formation ; ces vacations sont imputées sur des comptes que l’on retrouve à l’identique sur les trois actions. AUTRES EFFETS DE STRUCTURE
 
@@ -3970,7 +3840,6 @@ Une enveloppe de 0,64 M€ était prévue pour les principales mesures catégori
 L’impact de l’augmentation de la cotisation employeur au fonds national d’aide au logement (+0,2%) évalué à +0,3 M€ en 2007 représente 0,4 M€. Le montant de la contribution employeur au compte d’affectation spéciale des pensions s’élève à 89,83 M€ au taux de 50,74%, pour un montant inscrit au PAP 2007 de 87,24 M€. Cet écart de 2,59 M€ correspond d’une part, au paiement du second semestre 2006 du CAS pensions des agents titulaires détachés sur contrat qui n’avait pas été pris en compte en budgétisation et d’autre part, à la hausse de 0,84 % du taux du CAS pensions (50,74% contre 49,9% en 2006).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Le décret n° 2007-1796 du 19 décembre 2007 prévoit qu’à compter du 1er janvier 2008, cette cotisation (part employeur et part agent) sera désormais précomptée mensuellement, et non à semestre échu. Cette mesure, intervenue après l’exercice de budgétisation 2008, entraînera en gestion 2008 le paiement de trois semestres de CAS pensions pour cette catégorie de personnels, alors même que deux semestres ont été budgétisés. L’estimation de l’allocation temporaire d’invalidité à hauteur de 0,53 M€ s’est vérifiée (0,52 M€). En 2007, les crédits consommés au titre des prestations sociales ont représenté 2,59 M€ dont :
 
@@ -3995,7 +3864,6 @@ Le décret n° 2007-1796 du 19 décembre 2007 prévoit qu’à compter du 1er ja
 - -0,188 M€ d'AE et –0,559 M€ de CP correspondant à un solde de crédits transférés dont :
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 210 139 -->
 
 - - 0,193 M€ (en AE=CP) sur le titre 2 pour financer les mesures sociales interministérielles annoncées par le ministre de la fonction publique et après décision du Premier ministre du 31 janvier 2007 (extension du CESU, réservation de places en crèche, réservation de logements sociaux)
 
@@ -4018,7 +3886,6 @@ Sur ces crédits, l’administration centrale a bénéficié de 114,990 M€ en 
 -292,993 M€ en AE=CP pour les dépenses de personnel - 29,159 M€ en AE et 30,189 M€ en CP pour les autres dépenses. Les consommations se sont établies à 433,805 M€ en AE et à 434,378 M€ de CP et représentent un taux de consommation de 99,243% en AE et 98,96% en CP. L’analyse détaillée des consommations de  crédits fait l’objet d’un développement par catégorie au sein des différentes actions du programme.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p140-t170 pages=140 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4047,7 +3914,6 @@ Sur ces crédits, l’administration centrale a bénéficié de 114,990 M€ en 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 210 141 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -4099,7 +3965,6 @@ Sur ces crédits, l’administration centrale a bénéficié de 114,990 M€ en 
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 En €
 
@@ -4160,7 +4025,6 @@ Organisation des concours : 0,277 M€ en AE ; 0,255 M€ en CP (hors indemnité
 - de la phase de correction des écrits et de l’organisation des épreuves orales d’admission, confiées à trois établissements (les CREPS de Wattignies et de Reims, et l’INSEP). L’écart entre la prévision et l’exécution constatée, correspondant à un taux de consommation de 77,5 %, s’explique essentiellement par la décision de ne pas organiser les concours de recrutement d’inspecteur de la jeunesse et des sports en raison des suppressions d’emplois prévues au PAP 2007 et du nombre très réduit de départs en retraite prévus au cours de l’année. Les crédits restés disponibles en fin de gestion (0,052 M€ en AE et 0,074 M€) en CP seront annulés en loi de règlement.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 210 143 -->
 
 <!-- tableau id=p143-t202 pages=143 -->
 - **Titre** : b) Formation des personnels
@@ -4212,7 +4076,6 @@ Le ministère propose des actions de formation en faveur de ses personnels dans 
 - 6 250 journées de formation statutaire pour un montant de 0,346 M€ soit un coût moyen de 55 € par journée. En ce qui concerne les journées de formation, l’écart entre la prévision globale et le réalisé s’explique par l’annulation de stages de formation, liée à l’insuffisance du nombre d’inscrits et aux moindres demandes de formation résultant le plus souvent de l’accroissement de la charge de travail des agents.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - Les plans régionaux de formation (PRF) (0,868 M€ en CP) En 2007, 15 110 journées de formation ont été réalisées pour un coût de 0,868 M€ en CP soit un coût moyen de la journée de 57 €.
 - Le plan de formation de l’administration centrale (PAC) (0,133 M€ en CP) 3 162 journées de formation ont été organisées au profit de 322 agents de l’administration centrale. Les crédits consacrés à ce dispositif ont été de 0,133 M€ en CP soit un coût moyen de la journée de 42 €. Sauf exceptions, le plan de formation de l’administration centrale ne supporte pas les coûts de déplacement et d’hébergement des stagiaires.
@@ -4240,7 +4103,6 @@ CP 15 405
 Après application de la réserve de précaution, les crédits inscrits pour financer l’action sociale en faveur des personnels du ministère ont été ramenés à 0,509 M€. Cette dotation a été abondée en cours de gestion par un redéploiement interne de crédits de l’action 05 (fonctionnement) vers l’action 04 pour un montant de 0,043 M€ en AE=CP et par un report en crédits de paiement de 0,030 M€. La dotation finale s’est donc établie à 0,553 M€ en AE et 0,583 M€ en CP.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 210 145 -->
 
 Ces crédits ont été entièrement consommés pour financer des actions en faveur des personnels de l’administration centrale, les services déconcentrés ayant redéployé pour leur part des moyens de l’action 05 pour financer des mesures d’action sociale en faveur de leur personnel. Il en résulte que l’écart constaté s’analyse comme suit : Administration centrale :
 
@@ -4292,7 +4154,6 @@ En application du principe de fongibilité, plusieurs services déconcentrés on
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4357,7 +4218,6 @@ AE - 861 849
 CP - 132 437
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 210 147 -->
 
 Les écarts constatés font apparaître une surconsommation des dépenses de fonctionnement courant rendue possible principalement par le redéploiement de crédits informatiques. La consommation pour les services centraux et déconcentrés s’analyse pour les principaux postes de dépenses comme suit (en crédits de paiement) :
 
@@ -4387,7 +4247,6 @@ Au regard des dotations disponibles pour couvrir les dépenses immobilières des
 - loyers : 4,387 M€ - entretien : 1,252 M€ - charges : 1,102 M€ - nettoyage : 1,064 M€ - impôt foncier du Stade de France et autres taxes : 0,717 M€
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - fluides : 0,711 M€ - autres dépenses : 0,023 M€ Au 31 décembre 2007, le ministère louait, pour ses services déconcentrés, 30 621 m2 dont 7 835 m2 en cités administratives, correspondant à un taux moyen d’occupation des locaux par agent de 20,94 m2 .
 
@@ -4421,7 +4280,6 @@ Pour l’administration centrale, les dépenses d’informatique et de télépho
 - Infrastructures informatiques (AE=2,282 M€, CP= 2,087 M€) La maintenance du réseau ARIANE qui relie les 160 sites du ministère depuis 2005, et offre des services mutualisés (hébergement de site Web, accès Internet) a représenté 1,142 M€ (AE=CP) à la charge de l’administration centrale. De ce fait, les dépenses de réseau des services déconcentrés, consacrées spécifiquement à Internet, restent faibles, de l’ordre de 0,052 M€. La maintenance du parc bureautique de l’administration centrale a représenté une dépense de 0,568 M€ en AE et de 0,400 M€ en CP. Le taux de vétusté des postes a encore diminué pour passer de 19% (en 2006) à environ 18% en 2007, l’effort de renouvellement des postes de travail en administration centrale demeurant particulièrement soutenu. Dans le PAP 2007, le montant estimé correspondait à 0,317 M€ (AE=CP), cet écart étant attribué en partie à l’augmentation générale des dépenses de consommables (cartouches d’imprimante) et au report de plusieurs projets qui a entraîné en cours d’année une réaffectation des crédits sur le chantier de rénovation du parc bureautique.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 210 149 -->
 
 La montée en charge de l’exploitation des téléprocédures a justifié une dépense de 0,487 M€ en AE et de 0,460 M€ en CP, liée aux systèmes centraux, serveurs d’application, infrastructures de sécurité et prestations externalisées d’exploitation. En particulier, les dépenses liées à l’exploitation de la messagerie et des serveurs évoluent peu en 2007 et s’élèvent à 0,217 M€ (en AE=CP). L’exploitation de ces infrastructures vise à offrir aux utilisateurs un niveau optimal de qualité de service et de sécurité. Le montant prévu dans le PAP 2007 s’élevait à 0,757 M€ (AE=CP), cet écart s’expliquant par le report de l’investissement destiné à l’acquisition d’une nouvelle machine à très haute disponibilité pour abriter la nouvelle version de l’application de gestion des ressources humaines (SIRHANO). Enfin, les dépenses de formation des personnels en charge des infrastructures et les dépenses de documentation technique se sont élevées à 0,085 M€ (AE=CP).
 
@@ -4433,7 +4291,6 @@ Les études et développements ont mobilisé 0,260 M€ (en CP) pour maintenir l
 - la généralisation de la téléprocédure de déclaration des centres d’accueil de mineurs, - le développement de la téléprocédure de gestion des brevets professionnels qui doit connaître un déploiement dès le début 2008, - le développement du suivi socio-professionnel des sportifs de haut-niveau, - la gestion des subventions d’équipements sportifs (projet « subventions aux équipements sportifs » du CNDS), - le lancement début 2007 du nouvel intranet, - le déploiement du nouveau système interministériel de calcul de la masse salariale (POEMS). Le marché de TMA (Tierce Maintenance Applicative) a connu son plein développement en 2007, avec une dépense chiffrée à 0,200 M€ en CP, démontrant ainsi l’intérêt et la souplesse de ce type de marché pour maintenir les applications en exploitation et offrir des prestations d’assistance dans le cadre de la réalisation de nouvelles applications. Dans le PAP 2007, le montant des crédits était estimé à 1,296 M€, notamment pour prendre en compte de nouveaux projets comme le progiciel de suivi d’activité des établissements (SACE), la gestion dématérialisée des subventions (ARGOS) ou encore la migration de l’application de GRH existante sur une version logicielle majeure. Ces projets ont été reportés à 2008, car ceux-ci sont susceptibles d’être impactés par certaines décisions de la RGPP, ce qui explique la moindre dépense en 2007 dans le domaine des nouveaux développements. Pour les services déconcentrés, les dépenses d’informatique et de télécommunication se sont établies à 2,667 M€ en AE et 2,589 M€ en CP. Elles couvrent en particulier la rénovation des postes du parc bureautique, l’entretien des matériels, la mise à jour des logiciels et le développement d’applications informatiques locales qui complètent les systèmes d’information gérés par l’administration centrale. Les dépenses de téléphonie (maintenance des installations, abonnements fixes et mobiles) ont été de 1,119 M€ en CP. Enfin, des initiatives ont également été prises par des services, soit pour mettre en place un système de carte de vie quotidienne, soit pour développer des systèmes automatisés de suivi de courrier (GED) soit pour moderniser les standards téléphoniques (téléphonie sur voie IP).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 #### ACTION DE COMMUNICATION
 
@@ -4469,7 +4326,6 @@ Les crédits consommés en 2007 pour financer la politique de communication du m
 - les revues de presse et différents abonnements pour un montant de 0,13 M€, - les actions multimédias (gestion et mise en ligne de campagnes de communication sur les sites internet et intranet) pour un montant de 0,067 M€, - la réalisation du magazine Relais (5 numéros réalisés en 2007) pour un montant de 0,1 M€.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 210 151 -->
 
 #### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -4522,7 +4378,6 @@ Les crédits consommés ont été destinés à diverses actions relatives à la 
 1,089 M€ en AE=CP pour les travaux d’entretien courant du patrimoine immobilier des CREPS,
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 0,229 M€ en AE et 0,168 M€ en CP au titre des subventions d’équilibre versées aux CREPS connaissant des difficultés ponctuelles, 0,159 M€ en AE=CP au titre du financement d’actions diverses (fonctionnement du centre national d’entraînement en altitude, prise en charge de la rémunération des personnels sur emplois gagés au CREPS de La Réunion,…). Par ailleurs, une subvention de 0,515 M€ (en AE=CP) a été accordée à l’INSEP dans le cadre du contrat de partenariat public-privé et du processus de modernisation de la gestion de l’établissement. Ce contrat prévoit le départ des agents techniques, ouvriers et de service de l’établissement et la prise en charge de leurs missions par le partenaire privé. Dans l’attente de cette prise en charge, les départs constatés en 2007 font l’objet d’une compensation destinée à financer les dépenses nouvelles que doit supporter, dans l’immédiat, l’établissement. Le solde disponible en fin de gestion de 0,061 M€ en CP a été reporté sur 2008.
 
@@ -4579,7 +4434,6 @@ AE
 - en autorisations d’engagement pour 0,020 M€ en catégorie 31 (erreur d’imputation) et pour 0,005 M€ en catégorie 32, - en crédits de paiement à hauteur de 0,025 M€ sur la catégorie 32.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 210 153 -->
 
 <!-- tableau id=p153-t148 pages=153 -->
 - **Titre** : FRAIS DE JUSTICE ET REPARATIONS CIVILES
@@ -4641,7 +4495,6 @@ AE
 [^1]: 1 366 329 1 366 275 54 CP 883 623
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 -+ 0,009 M€ de CP ont été reportés sur 2007, - -0,372 M€ en CP ont été transférés sur le programme 108 du ministère de l’intérieur, de l’outre-mer et des collectivités territoriales pour assurer le financement du relogement de la DDJS de Vaucluse dans l’ancienne caserne Chabran à Avignon, - -0,250 M€ en AE = CP d’économies ont été annulés en loi de finances rectificative, - divers mouvements internes pour un total de – 0,229 M€ en AE et – 0,206 M€ en CP (mouvement de fongibilité au profit des dépenses de fonctionnement courant des services). La dotation finale s’est établie à 4,409 M€ en AE et 5,349 M€ en CP. Les dépenses réalisées se sont établies à 3,043 M€ en AE et 4,475 M€ en CP.
 
@@ -4681,7 +4534,6 @@ Dans le cadre de la politique de renouvellement du parc automobile et conformém
 - 2 véhicules pour l’administration centrale, - 96 véhicules au titre des services déconcentrés, soit un taux de renouvellement de 19 %.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 210 155 -->
 
 Le solde de 0,054 M€ a fait l’objet d’un redéploiement par fongibilité au bénéfice du fonctionnement courant des services.
 
@@ -4711,7 +4563,6 @@ Les crédits d’intervention de cette action correspondent à la compensation f
 - Football : 22 887 085 € - Rugby : 2 669 102 € - Cyclisme : 289 447 € - Basket-ball : 199 728 € Il est rappelé que l’action 06 a fait l’objet d’un transfert au PAP 2008 sur le programme n° 219 « sport ».
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 OPÉRATEURS PLR 2007 -->
 
 ## OPÉRATEURS
 
@@ -4749,7 +4600,6 @@ Les crédits d’intervention de cette action correspondent à la compensation f
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT. (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative OPÉRATEURS Programme n° 210 157 -->
 
 #### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -4785,7 +4635,6 @@ Les CREPS (24) sont des établissements publics nationaux placés sous la tutell
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 OPÉRATEURS PLR 2007 -->
 
 #### DÉPENSES DE L’OPÉRATEUR
 
@@ -4829,7 +4678,6 @@ Commentaires techniques :
 Pour la période 2007-2009, la démarche d’externalisation de certaines fonctions logistiques a fait l’objet d’avenants financiers aux contrats initiaux (signés à la fin de l’année 2003) entre le ministère et ses établissements. Dans le cadre de cette démarche contractuelle, la prévision de fermeture de 196 emplois de techniciens et d’ouvriers de service entre le 1er septembre 2003 et le 31 août 2006 a été tenue. La compensation financière dégressive sur 5 ans prévue aux contrats continue à être versée aux établissements, et représente sur toute la période l’équivalent, en masse salariale, de 8 960 507 €. Les chefs d’établissement recherchent l’optimisation de leur gestion afin d’accroître leurs ressources propres sans pour autant sacrifier la qualité de leurs prestations et sans perdre de vue la mission de service public qui justifie leur statut d’opérateur.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative OPÉRATEURS Programme n° 210 159 -->
 
 Dans cette recherche d’optimisation de la gestion, il convient de constater que la situation des CREPS reste très différenciée en raison de poids budgétaires et d’offres de prestations très hétérogènes mais aussi de cahiers des charges plus ou moins contraignants en particulier pour ceux d’entre eux qui accueillent un nombre élevé de « pôles » de haut niveau. Si tous les CREPS ne peuvent donc développer avec le même dynamisme leur taux de ressources propres, on observe néanmoins qu’en 2007 ces mêmes ressources ont été globalement supérieures aux prévisions. Quant aux subventions versées par l’Etat et autres organismes, elles sont en 2007 conformes aux prévisions. L’examen du tableau de consolidation des emplois des opérateurs fait apparaître un nombre d’ETPT rémunérés supérieur aux prévisions. Trois raisons expliquent cet accroissement :
 
@@ -4842,7 +4690,6 @@ Dans cette recherche d’optimisation de la gestion, il convient de constater qu
 - les dispositifs d’accompagnement de l’emploi à destination des salariés sur contrats aidés du plan de cohésion sociale. 0,751 M€ en AE=CP ont été versés aux CREPS sur le programme “conduite et pilotage” pour l’organisation des formations en faveur des personnels du ministère dans le cadre du plan national et des plans régionaux de formation.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 OPÉRATEURS PLR 2007 -->
 
 #### Les actions en faveur du sport (autres que formation)
 
@@ -4853,7 +4700,6 @@ Les CREPS jouent un rôle majeur dans le cadre du soutien au sport de haut nivea
 Pour accompagner la mise en œuvre de ces politiques, les CREPS ont reçu des subventions de fonctionnement du programme « Conduite et pilotage » à hauteur de 3,845 M€ en CP dont 1,922 M€ correspondant à la compensation financière des mesures d’externalisation de certaines fonctions logistiques.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative ANALYSE DES COÛTS Programme n° 210 161 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4916,7 +4762,6 @@ Contribution aux exonérations de charges sociales sur la rémunération du droi
 Contribution aux exonérations de charges sociales sur la rémunération du droit à l’image des sportifs professionnels
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p162-t184 pages=162 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -4955,7 +4800,6 @@ La ventilation interne des crédits et des dépenses répond à un double object
 - déterminer la dépense spécifique de la fonction « soutien » en individualisant le total des moyens consacré d’une part, au recrutement, à la formation et à l’action sociale des personnels et, d’autre part, aux moyens logistiques des services. Les crédits de l’action 03 « personnels du programme Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative » sont ainsi répartis entre les actions 04 et 05 du programme ;
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative ANALYSE DES COÛTS Programme n° 210 163 -->
 
 - mieux calibrer les actions 01 et 02 relatives aux rémunérations des personnels spécifiques relevant des programmes opérationnels en tenant compte de l’activité de ces personnels et non de leur statut. C’est ainsi que des déversements croisés sont effectués entre les actions 01 et 02. La méthode de ventilation interne s’opère en deux temps :
 
@@ -4972,7 +4816,6 @@ La fongibilité exercée, à partir des actions 1 et 2 (vers l’action 3) expli
 Pour les actions 1, 2 et 3, les écarts et évolutions constatés entre l’exécution 2006 et la LFI 2006 sont maintenus en comparant l’exécution 2007 et la LFI 2007. Le PLF 2008 tient compte de ces constats  pour les actions 2 et 3. L’écart relevé en 2007 (- 1,54 M€, soit – 31,65 %) pour l’action 4 trouve, pour l’essentiel, son origine : par le niveau de la réserve de précaution (0,5 M€), dans une moindre consommation des crédits du titre 2 pour 0,680 M€, en raison du recours à des prestataires extérieurs en matière de formation continue, dans l’absence de consommation de 0,311 M€ de crédits de formation continue par les services déconcentrés.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 ANALYSE DES COÛTS PLR 2007 -->
 
 Cet écart est atténué par rapport à 2006 (- 1,79 M€, soit – 37 %). Une meilleure appréciation de l’action 5 en LFI 2007 par rapport à la LFI 2006, a permis d’améliorer l’exécution 2007 : - 4,17 M€ (- 6,91 M€ en 2006). L’écart relevé en 2007 trouve, pour l’essentiel, son origine : au niveau de la réserve de précaution de 2,25 M€, par l’annulation de 0,62 M€ de crédits fin 2007, par le report de près de 1,34 M€ sur 2008. Les réserves de précaution des actions 4 et 5 ont été partiellement utilisées pour améliorer l’exécution de l’action 6, nouvelle en 2007, pour un montant de 2,29 M€. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
@@ -5005,12 +4848,10 @@ les crédits de l’action 01 vers le programme 219 « sport », les crédits de
 - les crédits des actions 04 (recrutement, formation et action sociale) et 05 (dépenses de logistique) sont déversés au sein des deux programmes opérationnels selon la clé de répartition suivante : 68% à destination du programme 219 « sport » et 32% à destination du programme 163 « jeunesse et vie associative ».
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative ANALYSE DES COÛTS Programme n° 210 165 -->
 
 Cette clé de répartition déjà proposée en 2006 a été maintenue en 2007. Elle a été établie à partir d’enquêtes temps spécifiques qui permettent d’apprécier la ventilation du temps de travail du secteur ministériel par programme puis par action; -les crédits de l’action 6 « Contribution aux exonérations de charges sociales sur la rémunération du droit à l'image des sportifs professionnels » sont rattachés directement sur l’action 2 (« développement du sport de haut niveau ») du programme Sport. En 2008, cette action intègre de nouveau la « Contribution aux exonérations de charges sociales sur la rémunération du droit à l'image des sportifs professionnels ». A compter de 2008, le programme « Conduite et pilotage de la politique du Sport, de la Jeunesse et de la Vie associative » est à nouveau composé de 5 actions.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 ANALYSE DES COÛTS PLR 2007 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -5039,7 +4880,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2007 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative ANALYSE DES COÛTS Programme n° 210 167 -->
 
 #### ANALYSE DES COÛTS COMPLETS
 

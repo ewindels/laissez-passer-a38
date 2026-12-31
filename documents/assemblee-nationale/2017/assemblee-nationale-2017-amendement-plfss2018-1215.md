@@ -60,7 +60,6 @@ b) Le II est ainsi rédigé ;
 1/3
 
 <!-- p. 2 -->
-<!-- entete-page: APRÈS ART. 13 N° 1215 -->
 
 <!-- tableau id=p002-t086 pages=2 -->
 | Quantité de sucre en kg de sucres ajoutés par hL de boisson | Tarif applicable en euros par hL de boisson |
@@ -94,7 +93,6 @@ Ce droit d’accise, au tarif de 7,53 euros par hectolitres, qui s’ajoute au d
 2/3
 
 <!-- p. 3 -->
-<!-- entete-page: APRÈS ART. 13 N° 1215 -->
 
 Or, la réduction de la consommation de sucres, et notamment de boissons sucrées, constitue un enjeu de santé publique majeur, largement reconnu au plan scientifique. En effet, comme le montrent un récent rapport de l’ANSES et de l’INRA, « les sucres, et plus particulièrement sous forme liquide (sodas, nectars, jus de fruits, à base de concentrés, jus de fruits frais, smoothies, etc.) contribuent à la prise de poids, avec un niveau de preuve convaincant » et que « la contribution des sucres à l’excès d’apport énergétique ne doit pas être négligée notamment pour le diabète de type 2, le cancer de l’endomètre et le cancer du sein. ». Dans le même temps, il est désormais admis que 15 à 27 % des sucres ajoutés proviennent des boissons sucrées et que pour les consommateurs excessifs de ces sucres doivent pour atteindre les recommandations nutritionnelles de l’Organisation mondiale de la santé réduire leur consommation de boissons sucrées (hors jus de fruits) de 66 %.
 

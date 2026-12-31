@@ -85,12 +85,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS ÉCOLOGIE ET DÉVELOPPEMENT DURABLE 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 ÉCOLOGIE ET DÉVELOPPEMENT DURABLE RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
@@ -105,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS ÉCOLOGIE ET DÉVELOPPEMENT DURABLE 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -136,7 +133,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 ÉCOLOGIE ET DÉVELOPPEMENT DURABLE RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -167,7 +163,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions Programme n° 181 13 -->
 
 ## PROGRAMME 181
 
@@ -186,7 +181,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prévention des risques et lutte contre les pollutions Programme n° 181 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -205,7 +199,6 @@ La stratégie globale de prévention des pollutions et des risques s’appuie d�
 La stratégie globale de la politique de l’eau consiste, sur le plan technique, à se conformer à deux impératifs : d’une part, appliquer la directive cadre sur l’eau ainsi que les directives portant sur le domaine eau (eaux résiduaires urbaines (ERU), substances dangereuses prioritaires, etc.) dans la lutte contre la pollution des eaux souterraines, littorales (avec l’outil POLMAR en cas de pollution accidentelle) et de surface ; d’autre part, protéger les populations contre le risque d’inondations. Ces deux branches sont conduites grâce à des priorités : pour la pollution, rattraper le retard encore constaté sur l’application de la directive ERU et se concentrer sur la lutte contre les pollutions diffuses ; pour les inondations, travailler sur la prévision et piloter dans chaque bassin hydrographique les deux instruments de lutte contre les inondations que sont les «plans Grands Fleuves» (Rhône, Loire, Seine et Garonne) et les plans d’actions de prévention des inondations (PAPI) pour construire les ouvrages de protection et veiller au bon état morphologique des cours d’eau. Sur le plan managérial, la stratégie consiste à fédérer les services de l’Etat du MEDD et hors MEDD (notamment ceux du ministère chargé de l’Equipement, dans le cadre de la prévision des crues) et les opérateurs (agences de l’eau, CEDRE, INERIS, CEMAGREF, METEO-France) pour atteindre les deux impératifs techniques fixés. Les outils du management sont d’abord, la réforme de l’Etat qui permet de regrouper les services (aujourd’hui 22 services de prévision des crues au lieu de 52), ensuite, l’utilisation des systèmes informatiques et des capacités de simulation des services de l’Etat et des opérateurs pour accroître l’efficacité de l’action (travail par exemple, sur la carte de vigilance crues), et enfin de tous les instruments de la LOLF disponibles (organisation financière rationalisée, indicateurs) et de la propagation des bonnes pratiques, pour arriver au meilleur emploi des fonds publics. Par ailleurs, des financements divers hors budget général peuvent être rassemblés pour financer cette politique (Fonds de prévention risques naturels majeurs, futurs contrats de plans interrégionaux, partenariats divers…).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 181 Prévention des risques et lutte contre les pollutions 15 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -226,7 +219,6 @@ La stratégie globale de la politique de l’eau consiste, sur le plan technique
 - INDICATEUR 4.1 : Taux de conformité aux normes européennes en équipement des stations d’épuration - INDICATEUR 4.2 : Taux d’équivalent-habitants couverts par des stations d’épuration conformes aux normes européennes - INDICATEUR 4.3 : Diminution de la pollution de l’eau par les nitrates - INDICATEUR 4.4 : Dépenses de fonctionnement des agences de l’eau sur montant des aides versées
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prévention des risques et lutte contre les pollutions Programme n° 181 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -259,7 +251,6 @@ La stratégie globale de la politique de l’eau consiste, sur le plan technique
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions CRÉDITS DU PROGRAMME Programme n° 181 17 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -292,7 +283,6 @@ La stratégie globale de la politique de l’eau consiste, sur le plan technique
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention des risques et lutte contre les pollutions Programme n° 181 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -316,7 +306,6 @@ La stratégie globale de la politique de l’eau consiste, sur le plan technique
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions CRÉDITS DU PROGRAMME Programme n° 181 19 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -347,7 +336,6 @@ La stratégie globale de la politique de l’eau consiste, sur le plan technique
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « å » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention des risques et lutte contre les pollutions Programme n° 181 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -377,7 +365,6 @@ Action n°04 (5,44%)
 Action n°05 (7,76%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 181 Prévention des risques et lutte contre les pollutions 21 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -386,7 +373,6 @@ Dans le cadre de ses responsabilités, le ministère de l’écologie et du dév
 - le Plan Climat, - le Plan national Santé-Environnement, - le Plan de lutte contre la pollution de l’air, - le Plan de renforcement de la prévention des risques technologiques et naturels, - le Programme de modernisation de l’inspection des installations classées, - le Plan national d’action pour la prévention de la production de déchets, - le Plan national d’action contre le bruit, - le Plan national de lutte contre les inondations, - le Programme national de prévention du risque sismique. Par ailleurs, la mise en œuvre du programme implique, pour l’action 5, « Lutte contre les pollutions de l’eau et des milieux aquatiques », les agences de l’eau dont l’intervention n’est pas financée via le budget du MEDD mais directement par les redevances perçues par ces organismes. Le pilotage du programme est assuré par la secrétaire générale du ministère. Les principaux acteurs du programme, sont la direction de la prévention des pollutions et des risques, la direction de l’eau, la MIES, les DRIRE et les DIREN, les DDSV, les DDAF, les DDASS, les DDE, les services de navigation et les préfectures. La gestion du programme est assurée par deux BOP d’administration centrale, ainsi que 29 BOP déconcentrés, en cohérence avec la mise en place des pôles régionaux «Écologie et développement durable». Les établissements publics sous tutelle ou cotutelle du MEDD intervenant pour la mise en œuvre du programme sont l’ADEME, l’AFSSET, le BRGM, l’IFREMER, l’INERIS, l’IRSN, l’ONF et les agences de l’eau. La mise en œuvre du programme implique également Météo-France et des associations loi 1901 comme le CIDB, le CEDRE, l’IFFORME, ainsi que le CITEPA et les AASQA. Politique réglementaire et fiscale : voir l’action « Lutte contre les pollutions de l’eau et des milieux aquatiques » Sigles utilisés : AASQA : Association agréée de surveillance de la qualité de l'air ; ADEME : Agence de l'environnement et de la maîtrise de l'énergie ; AFPCN : Association française pour la prévention des catastrophes naturelles ; AFPS : Association française du génie parasismique ; AFSSET : Agence française de sécurité sanitaire environnementale et du travail ; ANENA : Association nationale pour l'étude de la neige et des avalanches ; BRGM : Bureau de recherches géologiques et minières ; CEDRE : Centre de documentation de recherche et d'expérimentations sur les pollutions accidentelles de l'eau ; CIDB : Centre d’information et de documentation sur le bruit ; CITEPA : Centre interprofessionnel technique d'études de la pollution atmosphérique ; CME Vaucluse : Centre méditerranéen européen ; DDAF : Directions départementales de l’agriculture et de la forêt ; DDASS : Directions départementales des affaires sanitaires et sociales ; DDE : Directions départementales de l’équipement ; DDSV : Directions départementales des services vétérinaires ; DE : Direction de l'eau ; DIREN : Directions régionales de l’environnement ; DPPR : Direction de la prévention des pollutions et des risques ; DRIRE : Directions régionales de l'industrie de la recherche et de l'environnement ; Eco-Maires : Associations des maires pour l’environnement et le développement durable ; FNCAUE :
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention des risques et lutte contre les pollutions Programme n° 181 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Fédération nationale des conseils en architecture, urbanisme et environnement ; IFFORME : Institut français des formateurs risques majeurs et protection de l'environnement ; IFREMER : Institut français de recherche pour l'exploitation de la mer ; INERIS : Institut national de l’environnement industriel et des risques ; IPGR : Institut de prévention et de gestion des risques urbains ; MEDD : Ministère de l’écologie et du développement durable ; MIES : Mission interministérielle de l'effet de serre ; ONF : Office national des forêts ; PPRN : Plans de prévention des risques naturels ; SN : Services de navigation ; UNALCI : Union nationale des associations de lutte contre les inondations RÉCAPITULATION DES ACTIONS
 
@@ -401,7 +387,6 @@ ACTION n° 04 : Gestion des déchets et évaluation des produits
 ACTION n° 05 : Lutte contre les pollutions de l’eau et des milieux aquatiques
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 181 Prévention des risques et lutte contre les pollutions 23 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -412,7 +397,6 @@ ACTION n° 05 : Lutte contre les pollutions de l’eau et des milieux aquatiques
 Les activités correspondant à l’action ont pour finalités de prévenir les risques et pollutions générés par les installations industrielles et agricoles et par les organismes génétiquement modifiés (OGM), de surveiller la qualité de l’air et de traiter les sites pollués à responsable défaillant. L’amélioration de la qualité de l’environnement sonore, le développement d’instruments pour maîtriser l’évolution des émissions de gaz à effet de serre et l’amélioration de la connaissance des risques d’un environnement pollué sur la santé sont également conduites dans le cadre de cette stratégie d’action. Les mesures mises en œuvre dans le cadre de l’action pour limiter l’exposition des personnes, des biens et de l’environnement aux risques et aux nuisances liées aux activités humaines relèvent pour une large part de l’inspection des installations classées. La France compte environ 500 000 installations classées. Parmi celles-ci, 58 000 établissements, dont 21 500 élevages, présentent un niveau de risque qui nécessite une autorisation administrative préalable. Sur le terrain, environ 1 500 agents techniques et administratifs (en équivalent temps plein) assurent l’inspection des établissements sous l’autorité du Ministre en charge de l’environnement et des préfets de département. Ils procèdent à l’instruction des demandes d’autorisation et à leur mise à jour, à des visites d’inspection, et participent à l’information sur l’état de l’environnement. En cas d’infraction, l’inspection propose des sanctions administratives au préfet et des suites pénales au procureur. L’inspection des installations classées intervient également pour réduire les émissions des installations industrielles dans l’air et dans l’eau, en particulier les émissions de substances faisant l’objet d’engagements internationaux de réduction (oxydes d’azote, dioxyde de soufre, ammoniac, composés organiques volatils) et les émissions de substances toxiques pour la santé (benzène, plomb, cadmium, mercure, dioxines, chlorure de vinyle). La prévention de la légionellose relève également de cette action. Outre la législation sur les installations classées, les principales lois qui structurent les activités déployées au titre de cette action sont les suivantes : -La loi du 30 juillet 2003 relative à la prévention des risques technologiques et naturels et à la réparation des dommages, préparée à la suite de la catastrophe de l’usine Grande Paroisse à Toulouse en vue de rendre plus efficace la prise en compte des risques dans l’urbanisme au travers de plans de prévention des risques technologiques (PPRT). Cette loi vise également à instaurer une meilleure démocratie du risque par le biais, en interne à l’entreprise, des comités d’hygiène, de sécurité et des conditions de travail, et en externe de comités locaux d’information et de concertation autour des sites à risques. Elle instaure, par ailleurs, de nouvelles obligations en matière de garanties financières et de remise en état des sites pollués, l’ADEME n’intervenant que pour assurer la maîtrise des risques sur les sites à responsable défaillant. La loi est accompagnée d’un programme global d’actions concernant la réglementation, l’organisation des services de l’Etat, l’expertise (INERIS) et la méthodologie d’évaluation des risques aux niveaux européen et national. -La loi du 30 décembre 1996 sur l’air et l’utilisation rationnelle de l’énergie qui se traduit, entre autres, par le développement de la surveillance de la qualité de l’air par des associations agréées et la préparation de plans de protection de l’atmosphère. Dans ce cadre, un plan national de lutte contre la pollution de l’air a été décidé le 5 novembre 2003 à la suite de l’épisode exceptionnel de pollution à l’ozone de l’été. Le plan climat, annoncé par le ministre de l’écologie et du développement durable le 22 juillet 2004, définit une série de mesures opérationnelles intéressant tous les secteurs de l’économie et de la vie quotidienne des français. Il vise à obtenir, dès 2010, des résultats conformes au protocole de Kyoto. Le résultat attendu est d’économiser 54 millions de tonnes d’équivalent de gaz carbonique (CO2) par an à l’horizon 2010. Un système d’échanges de quotas d’émission de gaz à effet de serre a été défini. -La loi du 31 décembre 1992 qui donne un cadre juridique à la lutte contre le bruit et comporte des mesures préventives et curatives, notamment pour les riverains des grandes infrastructures de transports. Cette loi est renforcée par un plan national d’actions contre le bruit, rendu public le 6 octobre 2003, destiné à améliorer la qualité de l’environnement sonore de nos concitoyens.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention des risques et lutte contre les pollutions Programme n° 181 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 -La loi du 9 mai 2001 créant l’AFSSE (aujourd’hui AFSSET) pour coordonner les activités d’expertise, de veille et d’alerte sanitaires environnementales. Par ailleurs, l’inspection des installations classées applique à travers la réglementation des installations classées plusieurs directives européennes, notamment les directives «IPPC» et «SEVESO». La mise en œuvre de l’action mobilise les établissements suivants, sous tutelle ou cotutelle du MEDD : l’ADEME, l’AFSSET, l’INERIS et l’IRSN. Elle repose également sur la contribution de contractants comme l’association française de normalisation (AFNOR), l’assemblée des chambres françaises de commerce et d’industrie (ACFCI), l’association de recherche contractuelle ARMINES, le BRGM, le CIDB, le CITEPA et les AASQA … ACTION n° 02 Prévention des risques naturels
 
@@ -443,7 +427,6 @@ La politique de prévention des risques naturels repose sur les composantes maje
 - Assurer une veille scientifique et technologique à l’international et promouvoir la politique française de prévention des risques à l’étranger. Le gouvernement a par ailleurs engagé fin 2005 pour une durée de six années (2005-2010) un programme national de prévention du risque sismique (PNPRS), qui constitue une priorité de l’action 02 pour les années à venir. Ce programme très opérationnel a pour objectif de réduire la vulnérabilité de la France au risque sismique. Des actions ont été engagées dès 2005, mais c’est surtout à partir de 2007 que la mobilisation va se renforcer et que des actions importantes seront conduites, notamment : amélioration de la connaissance fine, à l’échelle des quartiers, de l’intensité des dommages attendus ; information et sensibilisation du public ; amélioration des professionnels, la révision des règles de construction dans un nouveau zonage, un renforcement du contrôle du respect des règles ; préparation au risque tsunami. Le financement des actions de prévention des risques naturels s’appuie de plus en plus en plus sur la mobilisation des crédits du fonds de prévention des risques naturels majeurs (FPRNM), créé par la loi du 2 février 1995 dite « Barnier ». Ce fonds est alimenté par un prélèvement sur le produit des primes ou cotisations additionnelles relatives à la garantie contre le risque de catastrophes naturelles figurant dans les contrats d’assurances. Ses ressources annuelles s’élèvent actuellement à environ 26 M €. L’utilisation des ressources du fonds a été progressivement élargie, notamment par la loi du 30 juillet 2003 et les lois de finances initiales pour 2004 et 2006. Il permet désormais de financer diverses mesures : études préalables à l’élaboration des plans de prévention des risques naturels majeurs (PPR), expropriations, acquisitions amiables, études et travaux de prévention des risques sous maîtrise d’ouvrage des collectivités, traitement des cavités souterraines, travaux des particuliers ... L’année 2006 est la première année complète où sont engagées l’ensemble des nouvelles catégories de dépenses. La forte hausse des dépenses envisagées par le ministère nécessite d’augmenter à court terme le prélèvement sur le produit des primes ou cotisations additionnelles relatives à la garantie contre le risque de catastrophes naturelles. Cette action a un caractère interministériel marqué, les principaux ministères concernés sont ceux chargés de l’intérieur, de l’équipement, de l’agriculture et de l’outre-mer ainsi que leurs établissements publics. La mise en œuvre de l’action mobilise les établissements suivants, sous tutelle ou co-tutelle du MEDD : le BRGM, l’INERIS et l’ONF. Divers contractants peuvent apporter leur concours à la réalisation des objectifs de l’action, comme l’AFPCN, l’AFPS, l’ANENA, le BRGM, le CME Vaucluse, les Eco-Maires, le FNCAUE, les Grands ateliers de l’Ile d’Abeau, l’IPGR, Météo France, l’UNALCI, ... ACTION n° 03 Gestion des crues
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 181 Prévention des risques et lutte contre les pollutions 25 -->
 
 35,1 %
 
@@ -460,7 +443,6 @@ L’importance des dommages liés aux inondations en France (1 milliard d’euro
 - Circulaire du 13 avril 2006 relative à l'organisation de l'hydrométrie dans les DIREN et les services de prévention des crues - Circulaire du 22 mars 2006 relative à la mise en œuvre du décret n° 2005-636 du 30 mai 2005 relatif à l’organisation de l’administration dans le domaine de l’eau et aux missions du préfet coordonnateur de bassin
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention des risques et lutte contre les pollutions Programme n° 181 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 - Circulaire du 9 mars 2005 relative aux schémas directeurs de prévision des crues et aux règlements de surveillance, de prévision et de transmission de l'information sur les crues et à la mise en place des services de prévision des crues dans les bassins Adour-Garonne, Artois-Picardie, Loire-Bretagne, Rhin-Meuse, Rhône-Méditerranée et Seine-Normandie ;
 
@@ -475,7 +457,6 @@ avril 1992), de nombreuses filières ont été organisées au cours des dernièr
 août 2003). D’autres sont en cours de mise en place comme pour les déchets d’équipements électriques et électroniques ou les imprimés non sollicités. La mise en place de ces filières a permis par exemple d’augmenter le taux de recyclage des déchets d’emballages ou d’améliorer les conditions d’élimination des pneumatiques usagés. Ainsi, et pour le cas des déchets d’emballages, les objectifs en matière de recyclage fixés par la directive 94/62/CE du 20 décembre 1994 pour l’année 2001 ont été atteints (taux de recyclage global de 25% et d’au moins 15% par matériau, soit métaux, papier/carton, plastique et verre) et l’objectif de recyclage global de 55% fixé par les autorités communautaires pour 2008 devrait être atteint. S’agissant des pneumatiques usagés, l’entrée en vigueur du dispositif a permis d’assurer l’élimination des pneumatiques usagés nouvellement produits dans de bonnes conditions alors qu’auparavant, une proportion importante d’entre eux n’était pas traité et constituaient des dépôts abandonnés. 250 000 tonnes de pneumatiques usagés abandonnés ont ainsi été identifiés, la constitution de nouveaux dépôts a cessé et un programme de résorption des dépôts existants a été initié. Par ailleurs, d’importants efforts sont faits pour mieux maîtriser les impacts du traitement des déchets, avec une modernisation du cadre réglementaire, le plus souvent en transposant des directives (mise en décharge, incinération). Une action en vue de faire cesser l’apport de déchets dans les sites de stockage non autorisés a été engagée en 2004 et se poursuit et les émissions de dioxines par les incinérateurs d’ordures ménagères devraient diminuer fortement en 2006 à la suite de l’achèvement de la mise en conformité fin 2005. Ces actions sont réalisées en s’appuyant sur les inspecteurs des installations classées présents au sein des DRIRE mais aussi l’ADEME qui accompagne les acteurs locaux dans leurs démarches pour moderniser la gestion des déchets (aide à la recherche et aux procédés innovants, aides aux actions exemplaires etc.).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 181 Prévention des risques et lutte contre les pollutions 27 -->
 
 La mise en œuvre de l’action mobilise les établissements suivants, sous tutelle ou co-tutelle du MEDD : ADEME, AFSSET, BRGM et INERIS. ACTION n° 05 Lutte contre les pollutions de l’eau et des milieux aquatiques
 
@@ -494,7 +475,6 @@ Les activités correspondant à l’action « Lutte contre les pollutions de l�
 - Pollutions marines : Instructions financières POLMAR du 4/03/2002 Le projet de loi sur l’eau et les milieux aquatiques comporte des dispositions relatives à la lutte contre les pollutions diffuses.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Prévention des risques et lutte contre les pollutions 29 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -533,7 +513,6 @@ Précisions méthodologiques : La définition de l’indicateur a été revue à
 - propositions de mise en demeure ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention des risques et lutte contre les pollutions Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 - propositions de sanctions administratives : consignation de somme, travaux d’office, suspension d’activité, suppression ou fermeture de l’établissement, apposition de scellés ;
 
@@ -569,7 +548,6 @@ Précisions méthodologiques : Le sous-indicateur 1 concerne l’aspect amont (d
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Prévention des risques et lutte contre les pollutions 31 -->
 
 Précisions méthodologiques : Définition de l’indicateur : ratio de la somme des assiettes des aides apportées par l'ADEME et des surfaces des zones à réhabiliter. Cet indicateur dépend de multiples facteurs (coûts locaux des travaux publics, volonté de sécurité des maîtres d'ouvrage…), l'action de conseil de l'ADEME n'en étant qu'un élément. La grande variabilité des coûts selon le type d'impact, notamment pour les impacts forts, imposera de détailler l'indicateur en fonction des niveaux d'impacts faibles, moyens et forts.  L'ADEME intervient financièrement dans le cadre de contractualisations avec des conseils généraux. Source : ADEME (suivi des opérations aidées par l'ADEME et ses partenaires en contractualisation) après adaptation du Logiciel Interne de Suivi des activités de l'ADEME, LISA. Les résultats 2006 devraient être disponibles au 1° trimestre 2007. Une évaluation sur les années antérieures est en cours. La fourchette observée sur un échantillon d'opérations va de 8,6 €/m² à 100 €/m². OBJECTIF n°2 : Réduire la vulnérabilité des personnes, des biens et de l’environnement aux risques naturels majeurs (du point de vue du contribuable)
 
@@ -591,14 +569,12 @@ Précisions méthodologiques : Ces indicateurs rendent compte à la fois de l’
 L’objectif des travaux d’aménagement hydraulique ou de protection contre les inondations est de réduire le nombre de victimes ainsi que les dommages aux personnes et aux biens et plus globalement le coût des inondations pour les particuliers, les entreprises, les collectivités territoriales et l’État. Dans la mesure où l’État intervient en garantie de la Caisse centrale de réassurance, les travaux de prévention engagés se traduisent, à terme, par des économies pour l’État en améliorant le niveau de protection des lieux habités. Les programmes d’aménagement hydraulique ou de protection contre les inondations mobilisent l’État et les collectivités territoriales dans un cadre partenarial afin de réduire durablement le nombre de victimes des inondations et les dommages aux personnes et aux biens. L’État intervient par voie de subvention pour les programmes de travaux concernant des zones regroupant de forts enjeux en termes de population et de dommages. Pour mesurer l’efficacité des subventions accordées dans ce cadre, l’indicateur de performance proposé est le coût des subventions relatives à des projets de prévention des inondations ramené au nombre d’habitants résidant en zone inondable et ayant bénéficié d’une baisse d’aléa significative du fait des projets liés à ces subventions. Cet indicateur mesure ainsi l’efficacité des programmes de travaux en termes de service rendu aux habitants résidant en zone inondable. Il est complété par un indicateur sur le coût par habitant  qui permet de mesurer l’efficience des programmes de prévention des inondations. Indicateur n°2 : Sécurité des barrages autorisés au titre de la loi sur l’eau
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention des risques et lutte contre les pollutions Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 La circulaire 70-15 du 14 août 1970 introduit la notion de « barrage intéressant la sécurité publique » pour les ouvrages dont la rupture éventuelle aurait des répercussions graves pour les personnes. Les visites des barrages ont pour but de contrôler leur niveau d’entretien et d’exploitation. Ce contrôle s’organise autour de visites annuelles et de visites décennales plus complètes qui sont l’occasion d’un véritable bilan de l’état du barrage et du niveau de réalisation des prescriptions émises par le service de contrôle. Parmi les 341 barrages recensés aujourd’hui dans la base de données Bardigues et relevant de la loi sur l’eau, 312 barrages sont reconnus comme intéressant la sécurité publique. Parmi ces 312 barrages, seuls 196 barrages ont reçu une visite décennale depuis moins de 10 ans, soit un ratio de 63% La politique du MEDD vise à renforcer les contrôles des barrages intéressant la sécurité publique. Ainsi l’objectif est qu’en 2010 l’ensemble de ces barrages ait reçu une visite décennale. La visite décennale des barrages intéressant la sécurité publique permet aussi de déterminer le taux de conformité de ces barrages, les barrages contrôlés n’ayant pas donné lieu à une mise en demeure étant considérés comme conformes. L’action permanente et régulière du service de contrôle a ainsi pour conséquence de contribuer à la mise en conformité des barrages intéressant la sécurité publique. Indicateur n°3 : Amélioration de la diffusion et de la précision de l’information sur les crues
 
 Sous-indicateur n°1 : pourcentage de la population habitant en zone inondable bénéficiant d’atlas des zones inondables mis en ligne Les atlas des zones inondables assurent la connaissance des phénomènes auxquels sont soumises les populations résidant en zone inondable. La politique actuelle du MEDD vise à généraliser la mise en ligne des atlas des zones inondables. En 2005, 50% de la population bénéficiait d’un atlas des zones inondables disponible sur internet. Ce chiffre est amené à progresser assez rapidement, d’une part par l’achèvement de procédures de numérisation et de mises en ligne d’atlas existants et d’autre part par l’augmentation de la couverture des cours d’eau par un atlas des zones inondables (comprenant directement les étapes de mises en ligne sur internet). Sous-indicateur n°2 : fiabilité de la carte vigilance crues Lorsque cela est faisable, la prévision des crues permet d’informer les populations de l’évolution prévue et observée des phénomènes. En 2002, la ministre de l’écologie et du développement durable a engagé la réforme de l’annonce des crues par une circulaire du 1er octobre 2002. Elle comporte deux volets : -La création d’un service technique central d’appui aux services chargés de l’annonce des crues, basé à Toulouse à proximité des services centraux de Météo-France. Ce service central baptisé SCHAPI (service central d’hydrométéorologie et d’appui à la prévision des inondations) a été officiellement créé le 2 juin 2003 (date des arrêtés de création et d’organisation du SCHAPI), et inauguré le 05 septembre. Il est en place à Toulouse depuis début juillet 2003. -La réorganisation et la concentration du dispositif d’annonce des crues de l’État avec le remplacement des 52 services d’annonce des crues par 22 services de prévision des crues (SPC). L’objectif est le passage de l’annonce à la prévision des crues par des services moins nombreux aux compétences renforcées et disposant d’une taille critique suffisante pour acquérir le niveau d’expertise requis. Cette réorganisation de la prévision des crues, initiée fin 2002, a commencé à être opérationnelle à partir de 2005. Elle devrait permettre de généraliser la prévision à l’échéance 2008. En 2006, le SCHAPI a mis en œuvre de manière opérationnelle une carte nationale de vigilance crues, disponible sur internet depuis le 11 juillet 2006, à l’image de la vigilance météorologique opérationnelle depuis 2002. Cette carte nationale de vigilance crues est alimentée par les 22 SPC et elle permet au public d’accéder à toutes les données relatives aux crues prévues ou observées sur les cours d’eau inscrits dans les schémas directeurs de la prévision des crues. A chaque mise à jour de la carte, une couleur de vigilance est attribuée à chaque tronçon de cours d’eau. Il existe quatre couleurs (vert, jaune, orange et rouge) correspondant à une gradation dans le niveau d’alerte. La fiabilité de la carte de vigilance est essentiellement liée aux taux de passages en orange ou rouge non justifiés et au taux de « non-passages » en orange ou rouge non justifiés (passages en orange ou rouge qui auraient dû être faits).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Prévention des risques et lutte contre les pollutions 33 -->
 
 L’évaluation est faite par le comité de suivi, après l’événement, et permettra de savoir si en fonction des éléments dont disposait le prévisionniste au moment de la publication de la carte, il était pertinent ou non de passer en orange/rouge, respectivement de ne pas passer en orange/rouge.
 
@@ -626,7 +602,6 @@ La cible de 325 € / habitant relative au 1er sous-indicateur correspond à une
 Mode de calcul du sous-indicateur n°1 : -Numérateur = Nombre de barrages contrôlés dans l’année conformes -Dénominateur = Nombre de barrages contrôlés dans l’année Mode de calcul du sous-indicateur n°2 : -Numérateur = Nombre de barrages autorisés au titre de la loi sur l’eau ne faisant pas partie du domaine public fluvial navigable et intéressant la sécurité publique ayant fait l’objet d’une visite décennale remontant à moins de 10 ans
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention des risques et lutte contre les pollutions Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 -Dénominateur = Nombre de barrages autorisés au titre de la loi sur l’eau ne faisant pas partie du domaine public fluvial navigable et intéressant la sécurité publique Mode de calcul du sous-indicateur n°3 : Une estimation sur le nombre de contrôles par ETP a été établie à partir des résultats des sondages auprès des services qui ne relèvent pas de l’autorité du MEDD. Elle montre la difficulté d’imposer des objectifs à des agents qui ne relèvent pas de l’autorité hiérarchique du ministère. Par ailleurs, sur le plan technique, une étude lourde (0,2M€) devrait déterminer des classes de barrages en fonction de la complexité du contrôle et du risque encouru, afin qu’un tel indicateur ne pousse pas les services à accumuler les contrôles rapides au détriment de l’inspection des ouvrages les plus complexes. Source : rapport annuel d’activité des missions inter-service de l’eau à partir de 2004.
 
@@ -646,7 +621,6 @@ Mode de calcul du sous-indicateur n°1 : -Numérateur = population permanente r�
 La France a été condamnée le 23 septembre 2004 par la Cour de Justice des Communautés européennes pour retard de mise en conformité des installations d’assainissement soumises à l’échéance du 31/12/1998, ainsi que pour insuffisance de délimitation des zones sensibles. La Commission  a engagé en 2005, à l’encontre de la France, la procédure de l’article 228 du traité instituant la Communauté Européenne pour obtenir dans les meilleurs délais le respect total de cette échéance. Les retards importants pourront à terme donner lieu à la condamnation de la France au paiement de très lourdes astreintes. La Commission a également engagé en juillet 2004 contre la France un précontentieux portant sur le retard de mise en conformité des agglomérations soumises à l’échéance du 31/12/2000. Cette procédure risque d’aboutir à l’engagement d’un contentieux et, ultérieurement, à une condamnation similaire à celle qui a été prononcée en septembre 2004. Ces condamnations reflètent la situation actuelle de conformité des agglomérations d’assainissement soumises aux deux premières échéances fixées par la directive du 21 mai 1991 calculé par l'indicateur n°1 qui indique la situation de conformité en terme d’équipement des stations d’épuration en fonction de la taille des agglomérations d’assainissement et de la sensibilité du milieu de rejet. Trois échéances ont été fixées par la directive du 21 mai 1991 relative aux eaux résiduaires urbaines : -Échéance 1998 : rejets des stations d'épurations en agglomérations de + 10.000 EH en zones sensibles (EH = équivalent-habitant) -Échéance 2000 : rejets des stations d'épuration en agglomérations  de + 15.000 EH en zones normales -Échéance 2005 : toutes les autres agglomérations
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Prévention des risques et lutte contre les pollutions 35 -->
 
 Bien que l’assainissement collectif soit une compétence obligatoire des collectivités territoriales (communes), le ministère de l’écologie a été conduit à agir dans ce domaine afin d’assurer dans les meilleurs délais la résorption des retards constatés et d’assurer le suivi strict de l’avancement des procédures de mise en conformité dont la France doit rendre régulièrement compte à la Commission européenne. Le ministère de l’écologie a ainsi donné les instructions nécessaires à la mobilisation des acteurs de l’assainissement des eaux usées urbaines. Ainsi les contrôles relatifs à la conformité des stations effectués par les services de police de l’eau d’une part, et les interventions des agences de l’eau par le biais d’actions de sensibilisation des élus des collectivités locales, d’apport d’expertise sur les questions d’assainissement et d’aides financières à la mise en conformité des stations d’autre part, ont permis d’augmenter significativement le taux de conformité des stations aux normes européennes. Indicateur n° 2 : Taux d'équivalent-habitants couverts par des stations d’épuration conformes aux normes européennes
 
@@ -667,7 +641,6 @@ Les zones vulnérables au titre de la pollution par les nitrates couvrent 60 % d
 Mode de calcul de l’indicateur : -Numérateur = nombre de stations d’épuration conformes ; -Dénominateur = nombre de stations d’épuration. Les résultats réalisés et prévisionnels du sous-indicateur relatif aux stations des autres agglomérations de plus de 2000 EH portent sur les stations des agglomérations de plus de 5 000 EH pour les exercices 2004 et 2005 puis, à compter du 31-12-2005, sur les stations des agglomérations de plus de 2 000 EH.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention des risques et lutte contre les pollutions Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Le nombre de stations d’agglomérations en zones sensibles a augmenté entre 2004 et 2005 et cette variation du dénominateur explique que les données de réalisation en 2005 soient inférieures aux données de réalisation en 2004 pour ce sous-indicateur. Source : base de données ERU déployée dans les DIREN fin 2003. Cette base de données est en cours de fiabilisation et les résultats des sous-indicateurs étaient partiels jusqu’en 2006. La plus grande fiabilité des données en 2006 par rapport à 2005 a eu pour conséquence de reporter à 2015 la cible de 100 % de stations conformes initialement fixée pour 2010. Les cibles affichées pour l’année 2011 sont des cibles intermédiaires.
 
@@ -706,12 +679,10 @@ Conformément à la directive cadre sur l’eau qui impose d’atteindre le bon 
 L’objectif consiste à réaliser les gains de productivité nécessaires pour maintenir le ratio stable. Cet indicateur est calculé à partir des comptes financiers des agences, ce qui présente une difficulté conceptuelle essentielle car la totalité du budget des agences de l’eau ne peut être inscrite sur le programme 181. Il faudrait séparer le budget « pollutions » du reste du budget de l’agence, ce qui donnerait un sens à l’indicateur n° 4 en le rattachant au programme 181, mais lui ôterait toute portée réelle et gestionnaire. Il ne sert à rien en effet, de mesurer la qualité de la gestion d’un établissement public sur une partie de son budget.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Prévention des risques et lutte contre les pollutions 37 -->
 
 Mode de calcul : -Numérateur = dépenses de fonctionnement -Dénominateur = dépenses totales – dépenses de fonctionnement Les dépenses de fonctionnement comprennent les dépenses de personnel et les dépenses courantes (informatique, déplacements, communication, réceptions, fournitures…). Un ratio égal à dépenses de fonctionnement / dépenses totales ferait baisser le pourcentage affiché de 0,5 à 0,6 point. La hausse constatée entre 2004 et 2005 est indépendante de l’activité des agences : en 2004, le dénominateur du ratio a augmenté sous l’effet de la contribution de 210M€ des agences de l’eau au budget de l’État, financée à partir du fonds de roulement des agences. Cette contribution emprunte la forme d’un fonds de concours et est comptabilisée parmi les dépenses du budget de chaque agence, au titre des dépenses d’intervention. Il est donc proposé de neutraliser l’année 2004, qui ne peut servir de base.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -729,7 +700,6 @@ Mode de calcul : -Numérateur = dépenses de fonctionnement -Dénominateur = dé
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 39 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -771,7 +741,6 @@ Mode de calcul : -Numérateur = dépenses de fonctionnement -Dénominateur = dé
 - définition d'une nouvelle méthodologie d’analyse de risque,
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - élaboration des plans de prévention des risques technologiques (PPRT) et réalisation d’études sur les risques technologiques accidentels. L’article L 515-15 du Code de l’Environnement impose l’élaboration et la mise en œuvre par l’État de PPRT autour des 670 établissements SEVESO à hauts risques soit 421 plans. Sur la base de l’expérimentation conduite en 2004 et 2005 sur 8 sites pour le démarrage de cette opération, une planification de l’élaboration des plans en quatre vagues et un chiffrage prévisionnel des dépenses de l’Etat correspondant à l’élaboration (30 000 euros par plan en moyenne, fonctionnement et investissement confondus) puis à la mise en œuvre des plans ont été réalisés. La réalisation d’un plan de prévention des risques technologiques inclut notamment la réalisation d’études de vulnérabilité des enjeux, l’établissement de cartographie, la mise en place d’une procédure de concertation large. L’objectif est de lancer l’élaboration de 124 PPRT en 2006, dont la mise en œuvre démarrera en 2007 et 154 autres plans en 2007. Ceci correspond, pour 2007, à un besoin de 4,320 millions d’euros de CP (titres 3 et 5).
 
@@ -786,7 +755,6 @@ Mode de calcul : -Numérateur = dépenses de fonctionnement -Dénominateur = dé
 - la réduction des émissions polluantes notamment par la poursuite de la mise en œuvre de la directive cadre eau, de la directive COV et de la directive relative à la prévention et la réduction intégrées des pollutions (IPPC), avec notamment l’élaboration, la traduction et la diffusion des documents de référence sur les «Meilleures Techniques Disponibles à un coût économiquement acceptable»,
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 41 -->
 
 ## - la prévention des risques de légionellose liés aux tours aéroréfrigérantes ;
 
@@ -819,7 +787,6 @@ Une réserve de 2 600 000 € est intégrée à la dotation de l’action 1 pour
 Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances. Les 37 associations agréées de surveillance de la qualité de l’air (AASQA) mettent en œuvre la surveillance de la qualité de l’air au plan local pour le compte de l’Etat. Afin de s’assurer de la qualité des mesures effectuées par les AASQA, conformément à la réglementation européenne, et d’apporter un appui à l’ensemble des AASQA dans leur activité de surveillance, le laboratoire central de surveillance de la qualité de l’air (LCSQA) a été mis en place. Le centre interprofessionnel technique d’étude de la pollution atmosphérique (CITEPA) apporte «également un appui technique aux réseaux de surveillance de la qualité de l’air (évaluation des préleveurs et des analyseurs automatiques, mise en place d‘une chaîne de calibrage nationale).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p042-t137 pages=42 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -854,7 +821,6 @@ Le bruit : Il s’agit d’une part d’achever en 2 ans la constitution des obs
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 43 -->
 
 <!-- tableau id=p043-t143 pages=43 -->
 - **Titre** : Transferts aux ménages
@@ -894,7 +860,6 @@ L’article L 515-19 du Code de l’Environnement prévoit un financement par l�
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p044-t143 pages=44 -->
 - **Titre** : COÛTS SYNTHÉTIQUES
@@ -948,7 +913,6 @@ L’article L 515-19 du Code de l’Environnement prévoit un financement par l�
 - Études de connaissance des risques. Surveillance de sites sensibles (essentiellement glissements de terrain importants).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 45 -->
 
 - L’information des acquéreurs et des locataires (IAL) est une obligation instaurée par la loi «risques» de 2003, et qui concerne depuis le 1er juin 2006 toutes les transactions (achats et locations) dans les périmètres des PPR et dans les zones de sismicité. Elle nécessite une forte mobilisation des services de l’Etat pour la mise à disposition aux collectivités des documents nécessaires.
 
@@ -994,7 +958,6 @@ L’INERIS apporte son expertise dans le domaine des risques géologiques. Il es
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Il s’agit de subventions aux associations et établissements scolaires œuvrant dans le domaine des risques majeurs : écoles d’architecture, LCPC, UNALCI, Ifforme, Irma, CME, ECOMAIRES, AFPCN, Pôle grenoblois, université J. FOURNIER, ainsi qu’à d’autres organismes : CEMAGREF et ONF notamment. COÛTS SYNTHÉTIQUES
 
@@ -1044,7 +1007,6 @@ Il s’agit de subventions aux associations et établissements scolaires œuvran
 (1) Hors PITE action Plan Loire Grandeur Nature (1.800.000 € en AE et CP) -Contentieux : montant des contentieux nationaux dont l’exigibilité en 2007 est quasiment certaine ou pour lesquels la probabilité de condamnation est au moins de 50 %
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 47 -->
 
 -Etudes à caractère général : études en administration centrale relatives aux barrages et digues et dépenses des services déconcentrés relatives aux expertises sur les ouvrages jugés sensibles et aux inventaires et à l’identification des digues intéressant la sécurité publique -Cartographie des zones inondables : l’indicateur relatif au pourcentage de la population habitant en zone inondable bénéficiant d’atlas de zones inondables mis en ligne doit atteindre 90 % en 2007. L’obtention de ce résultat nécessitera de doter d’un atlas de zone inondable, de numériser et de mettre en ligne à la disposition du public habitant en zone inondable environ 5.500 km de linéaire de cours d’eau, pour un coût minimum de 180 € par kilomètre. -Entretien des cours d’eau domaniaux non navigables : le linéaire du domaine public fluvial (DPF) non navigable dont la responsabilité incombe au MEDD est de 7 589 km (y compris bassin de la Loire) et les activités d’entretien concernent chaque année environ un tiers du DPF. Le coût moyen de l’entretien du DPF est de 1.700 € par kilomètre. -SCHAPI (service central d’hydrométéorologie et d’appui à la prévision des inondations) et des 22 SPC (services de prévision des crues) : dépenses de fonctionnement concernant les études menées par le SCHAPI (construction d’un système d’échanges, recherche, etc.), la maintenance des logiciels et des petits équipements du SCHAPI et des SPC et le renouvellement du parc informatique spécifique du SCHAPI et des SPC. Le montant des AE est différent des CP du fait du caractère pluriannuel de certains contrats de maintenance. -Réseau hydrométrie : 1.500.000 € en AE/CP pour la production des données, notamment pour les frais de transmission (2 400 stations de mesure, soit environ 625 € par station) et 100.000 € en AE/CP pour la bancarisation des données. Subventions pour charges de service public
 
@@ -1067,7 +1029,6 @@ Il s’agit de subventions aux associations et établissements scolaires œuvran
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p048-t143 pages=48 -->
 - **Titre** : Dépenses pour immobilisations corporelles de l’Etat
@@ -1102,7 +1063,6 @@ Acquisition de logiciels, notamment par le SCHAPI (DEMETER, ULYSSE, MOISE, CALIP
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 49 -->
 
 <!-- tableau id=p049-t139 pages=49 -->
 - **Titre** : Transferts aux collectivités territoriales
@@ -1134,7 +1094,6 @@ Acquisition de logiciels, notamment par le SCHAPI (DEMETER, ULYSSE, MOISE, CALIP
 -Subvention au CEMAGREF : subvention pour assistance à BARDIGUES et au PATOUH (pôle d’appui technique pour les ouvrages hydrauliques) -Subventions relatives à la prévision des inondations : subventions à des laboratoires de recherche pour des études de modélisation
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p050-t143 pages=50 -->
 - **Titre** : COÛTS SYNTHÉTIQUES
@@ -1175,7 +1134,6 @@ Acquisition de logiciels, notamment par le SCHAPI (DEMETER, ULYSSE, MOISE, CALIP
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 51 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1212,7 +1170,6 @@ Deux grandes dépenses sont prévues en 2007, d’une part, la poursuite du sout
 L’AFSSET a pour mission d’assurer la protection de la santé humaine et de contribuer à assurer la sécurité sanitaire dans le domaine de l’environnement et d’évaluer les risques sanitaires liés à l’environnement. Il est prévu une subvention pour charges de service public à l’AFSSET d’un montant de 1 400 000 € en autorisations d’engagement et de 1 400 000 € en crédits de paiement. Des éléments de justification complémentaires figurent dans la partie «Opérateurs» du projet annuel de performances. L’INERIS, dans ce domaine, réalise l’évaluation des substances, des produits chimiques et des déchets. Des éléments de justification complémentaires figurent dans la partie «Opérateurs» du projet annuel de performances.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p052-t141 pages=52 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1267,7 +1224,6 @@ L’AFSSET a pour mission d’assurer la protection de la santé humaine et de c
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 53 -->
 
 -Contentieux : montant des contentieux nationaux dont l’exigibilité en 2007 est quasiment certaine ou pour lesquels la probabilité de condamnation est au moins de 50 % -Etudes à caractère général : études menées en administration centrale (évaluation de la mise en œuvre de la directive nitrates, études sur les pollutions par les pesticides, mise en œuvre du plan phytos, etc. Coût moyen = environ 50.000 €) -POLMAR : élaboration d’annexes techniques aux Plans POLMAR (atlas ou listes des sites sensibles du littoral) sous le pilotage des DIREN à la demande des préfets (coût moyen = 30.000 €). L’élaboration de ces annexes étant généralement menée sur deux ans, le montant des CP diffère de celui des AE -Suivi et mise en œuvre de la directive ERU : 150.000 € en AE/CP pour la deuxième phase de développement du système d’information sur l’assainissement (SIA) sur les stations industrielles et 50.000 € en AE/CP pour les dépenses des services déconcentrés relatives à la formation au SIA et à la sensibilisation des collectivités territoriales aux obligations communautaires en matière d’assainissement -Réseaux nitrates et pesticides : 150.000 € pour la lutte contre les pollutions par les nitrates et 50.000 € pour la lutte contre les pollutions par les pesticides (opérations partenariales pour la reconquête de la qualité des eaux et fonctionnement du réseau nitrates et du réseau pesticides, notamment dans les DOM où ces réseaux n’ont pas pu être décroisés aux agences de l’eau) Subventions pour charges de service public
 
@@ -1290,7 +1246,6 @@ Subvention à l’INERIS (Institut national de l’environnement industriel et d
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p054-t143 pages=54 -->
 - **Titre** : Dépenses pour immobilisations corporelles de l’Etat
@@ -1326,7 +1281,6 @@ Subvention à l’INERIS (Institut national de l’environnement industriel et d
 1Hors PITE action PEI Corse (1.600.000 € en AE et 2.500.000 € en CP) 2Hors PITE action marais Poitevin (125.000 € CP) -Mise en conformité des DOM et des COM avec les dispositions de la directive ERU : participation de l’Etat aux opérations réalisées par les collectivités territoriales en matière d’assainissement (taux de participation de 20 %) -DOM : 4.550.000 € en AE et 2.360.000 € en CP. Les crédits seront affectés aux stations d’épuration pour lesquelles le risque de condamnation de la France pour non application des directives européennes est le plus fort. -COM : 1.850.000 € en AE et 1.750.000 € en CP. Les crédits seront destinés en priorité à Mayotte qui sera soumise à l’application de la directive ERU à partir du moment où la collectivité aura acquis le statut de DOM. -Gestion de la transition après décroisement des aides du budget général vers les agences de l’eau : les domaines d'actions entrant dans le champ du décroisement sont la lutte contre les pollutions d'origine agricole (PMPOA II, Plan PHYTO, etc.) et les opérations de restauration des milieux dégradés (Plan Après-Mines Lorraine, Traitement des sédiments pollués du Nord-Pas-de-Calais…).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 55 -->
 
 <!-- tableau id=p055-t139 pages=55 -->
 - **Titre** : Transferts aux autres collectivités
@@ -1370,7 +1324,6 @@ Subvention à l’INERIS (Institut national de l’environnement industriel et d
 Ce montant qui inclut 580 M€ au titre de l’ADEME devrait être sensiblement réduit lorsque le travail de recollement destiné à évaluer les dettes de l’Etat vis-à-vis de l’Agence sera achevé. Il devrait conduire à une diminution substantielle de ce montant. Par ailleurs, le recours au fonds Barnier, approuvé par le votre du Parlement en première lecture de la loi sur l’eau, constitue une voie supplémentaire de couverture des engagements du programme 181.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention des risques et lutte contre les pollutions Programme n° 181 OPÉRATEURS PLF 2007 -->
 
 # OPÉRATEURS
 
@@ -1388,7 +1341,6 @@ Ce montant qui inclut 580 M€ au titre de l’ADEME devrait être sensiblement 
 Opérateurs principaux faisant l’objet d’une présentation détaillée dans le présent programme : INERIS : Institut national de l’environnement industriel et des risques ; ADEME : Agence de l’environnement et de la maîtrise de l’énergie ; AFSSET : Agence française de sécurité sanitaire de l’environnement et du travail ; Opérateurs principaux faisant l’objet d’une présentation détaillée au sein d’un autre programme : BRGM : Bureau de recherches géologiques et minières, opérateur principal de l’État faisant l’objet d’une présentation détaillée dans le programme « Recherche dans le domaine de la gestion des milieux et des ressources » de la mission interministérielle Recherche et enseignement supérieur ; Météo-France : opérateur principal de l’Etat faisant l’objet d’une présentation détaillée dans le programme « Météorologie » de la mission « Transport ». Opérateurs non principaux ne faisant pas l’objet d’une présentation détaillée : AASQA : 37 associations agréées de surveillance de la qualité de l'air. AFPCN : Association française pour la prévention des catastrophes naturelles. AFPS : Association française du génie parasismique. ARMINES : Association de recherche des écoles des mines ANENA : Association nationale pour l'étude de la neige et des avalanches. CEDRE : Centre de documentation, de recherche et d’expérimentation sur les pollutions accidentelles des eaux, association de la loi du 1er juillet 1901. CIDB : Centre d’information et de documentation sur le bruit. CITEPA : Centre interprofessionnel technique d'études de la pollution atmosphérique. IFFORME : Institut français des formateurs risques majeurs et protection de l'environnement. IPGR : Institut de prévention et de gestion des risques urbains. Les agences de l’eau ne reçoivent pas de subvention de la part de l’État mais elles interviennent à la fois dans le cadre du programme « Prévention des risques et des pollutions » et du programme « Gestion des milieux et biodiversité » dans la mesure où leurs objectifs relèvent en totalité du programme « Gestion des milieux et biodiversité » (obtenir le bon état des masses d’eau) et que leurs interventions relèvent soit du programme « Prévention des risques et des pollutions », soit du programme « Gestion des milieux et biodiversité », soit d’autres problématiques (exemple de l’alimentation en eau potable). Par commodité et pour une bonne lecture du document, la description détaillée des opérateurs « agences de l’eau » figure dans le programme « gestion des milieux et biodiversité » de la mission « Écologie et développement durable ».
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions OPÉRATEURS Programme n° 181 57 -->
 
 <!-- tableau id=p057-t147 pages=57 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS
@@ -1416,7 +1368,6 @@ Opérateurs principaux faisant l’objet d’une présentation détaillée dans 
 (1) Total des ETPT de l'établissement, toutes origines budgétaires confondues (budgétaires, taxes et redevances, ressources propres, …) * ETPT financés sur subventions du programme 181.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention des risques et lutte contre les pollutions Programme n° 181 OPÉRATEURS PLF 2007 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1456,7 +1407,6 @@ Le système de mesure de la performance des réalisations de l'ADEME sera détai
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions OPÉRATEURS Programme n° 181 59 -->
 
 <!-- tableau id=p059-t126 pages=59 -->
 - **Unité** : (En milliers d’euros)
@@ -1502,7 +1452,6 @@ Le système de mesure de la performance des réalisations de l'ADEME sera détai
 1-dépenses de personnel hors boursiers 2-Dépenses de fonctionnement autres que personnel (21,164 M€) et immobilisations du budget de fonctionnement propre de l'ADEME (4,451M€), hors charges non décaissables (dotations aux amortissements et aux provisions : 2,9 M€, valeurs comptables des actifs cédés : 1,876 M€) 3-Ces chiffres correspondent aux crédits incitatifs redistribués par l'ADEME aux maîtres d'ouvrages réalisant des opérations ayant fait l'objet d'une décision d'attribution d'aides publiques et aux dépenses relatives aux activités de soutien et d'accompagnement réalisées par l'agence (conseil, études, accompagnement des collectivités et des entreprises dans leurs démarches de développement durable, communication, information, formation, activités européennes et internationales). 4-l'écart avec le montant total du tableau "budget prévisionnel 2006 en CP" (386,982 M€) est constitué des amortissements ne donnant pas lieu à couverture par une subvention virée au résultat, soit 2,9 M€ - 2,847 M€ = 0,053 M€
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention des risques et lutte contre les pollutions Programme n° 181 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p060-t147 pages=60 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1536,7 +1485,6 @@ L’Institut national de l’environnement industriel et des risques (INERIS) es
 - un système d’assurance qualité certifié ISO 9001.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions OPÉRATEURS Programme n° 181 61 -->
 
 <!-- tableau id=p061-t162 pages=61 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -1588,7 +1536,6 @@ L'écart constaté entre les crédits inscrits en LFI 2006 et les subventions de
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prévention des risques et lutte contre les pollutions Programme n° 181 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p062-t147 pages=62 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1622,7 +1569,6 @@ L’Agence française de sécurité sanitaire de l’environnement et du travail
 - Action 4 « Gestion des déchets et évaluation des produits » : évaluation des substances et produits chimiques (notamment biocides). Au titre du programme « Amélioration de la qualité de l’emploi et des relations du travail » de la mission travail et emploi, l’Agence contribue à la réalisation de l’action 1 « Améliorer la santé et la sécurité au travail ». L’agence bénéficie également de financements au titre du programme « Recherche dans le domaine des risques et des pollutions » de la mission « Recherche et enseignement supérieur » et du programme « Veille et sécurité sanitaire » de la mission « Sécurité sanitaire ». Pour réaliser sa mission, l'AFSSET prend appui sur les services de l'Etat et travaille avec un réseau de partenaires institutionnels et d'organismes publics ou privés de recherche ou d'expertise, d'universités ou d'autres établissements d'enseignement supérieur, de collectivités territoriales. Elle établit aussi des relations étroites avec la communauté scientifique française et internationale, notamment en Europe. Pour évaluer les risques sanitaires, l'Agence fait appel à l'expertise collective externe, par l'intervention de ses Comités d'Experts Spécialisés (CES) ou de groupes de travail spécifiques (GTS) à une thématique particulière. Elle accueille donc dans ses locaux de nombreux experts de provenances diverses. L'AFSSET organise son système d'expertise collective conformément aux exigences de la norme AFNOR NFX-50-1 10, «Qualité en expertise» selon une démarche volontaire. Un contrat d'objectifs, en cours d'élaboration, fixera les priorités d'actions de l'agence pour la période 2007-2010 et ses objectifs de performance.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions OPÉRATEURS Programme n° 181 63 -->
 
 <!-- tableau id=p063-t150 pages=63 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -1667,7 +1613,6 @@ L'écart constaté entre les crédits inscrits en LFI 2006 et les subventions de
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prévention des risques et lutte contre les pollutions Programme n° 181 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p064-t147 pages=64 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1681,7 +1626,6 @@ L'écart constaté entre les crédits inscrits en LFI 2006 et les subventions de
 En 2006, l'AFSSET finance 5,5 de ses emplois sur ressources propres. En 2007, l'agence envisage de créer 10 postes au titre du développement des activités qui lui sont confiées dans le cadre du Plan Santé-Travail. La création de 2,5 postes supplémentaires financés sur ressources propres (redevances biocides et/ou subvention européenne) est également projetée pour mettre en œuvre la directive REACH.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions ANALYSE DES COÛTS Programme n° 181 65 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1822,7 +1766,6 @@ TECHNOLOGIQUES ET DÉVELOPPEMENT INDUSTRIEL
 TECHNOLOGIQUES ET DÉVELOPPEMENT INDUSTRIEL
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prévention des risques et lutte contre les pollutions Programme n° 181 ANALYSE DES COÛTS PLF 2007 -->
 
 <!-- tableau id=p066-t171 pages=66 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1861,7 +1804,6 @@ Les moyens de gestion (crédits de paiement et fonds de concours) de chaque poli
 Le MEDD a fait le choix de ne disposer d’actions comportant des crédits de soutien qu’au sein du seul programme « Conduite et pilotage des politiques environnementales et développement durable » (action « développement durable », action « management et soutien » et action « information et communication »). Les déversements du programme « Conduite et pilotage des politiques environnementales et développement durable » sur le programme « Prévention des risques et lutte contre les pollutions » sont donc de trois ordres :
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2007 Prévention des risques et lutte contre les pollutions ANALYSE DES COÛTS Programme n° 181 67 -->
 
 - masse salariale : intégralement budgétés dans l’action « management et soutien » (hors action « Commission nationale du débat public ») , les crédits de titre 2 du MEDD sont répartis entre les diverses actions de politique et d’état-major des programmes et sur les fonctions soutien, sur la base d’une ventilation prévisionnelle en ETPT du plafond d’emplois et selon un barème de coûts moyens catégoriels : le volume de titre 2 déversé sur chaque action correspond, alors, à la valorisation des ETPT mettant directement en œuvre l’action (ETPT de production) et à une part de la valorisation des ETPT de soutien, au prorata de ce que la masse salariale de production de chaque action représente de la masse salariale de production totale ;
 
@@ -1880,14 +1822,12 @@ La mise en œuvre des politiques du programme « Prévention des risques et lutt
 Le programme « Prévention des risques et lutte contre les pollutions » représente 26,30% des prévisions de crédits de paiement et fonds de concours de la mission « Ecologie et développement durable » (18,71% en ajoutant au périmètre ministériel les crédits du programme de recherche 189). En termes de dépenses prévisionnelles complètes, le programme se trouve augmenté de 124,63% et représente alors 46,75% de la mission et 35,29% de l’ensemble des 4 programmes du MEDD. Les déversements en provenance du programme « Conduite et pilotage des politiques environnementales et développement durable » représentent 35,55% des dépenses prévisionnelles complètes du programme, ceux en provenance du programme du MINEFI 7,60% (charges complémentaires de gestion des personnels des DRIRE intervenant pour le MEDD), ceux en provenance des programmes du MAP 4,55% et ceux en provenance des programmes du MTETM 7,79%., pour couvrir l’intervention de leurs agents respectifs pour le MEDD. La dépense prévisionnelle complète du programme évolue de +14,92% par rapport à 2006. Ceci s’explique par l’intégration des données du MTETM uniquement à partir de 2007 (+ 31 620 824 €) et par l’accroissement du déversement en provenance du programme « Conduite et pilotage des politiques environnementales et développement durable » (+ 23 353 870 €), compte tenu d’un nombre accru d’ETPT mobilisés par le programme en 2007 sur les risques, les pollutions et la gestion des crues et de la prise en charge directement par le MEDD d’une part plus grande part des charges de gestion des DRIRE, le déversement en provenance du MINEFI décroissant en conséquence de 5 027 212 €. Pour l’intervention de ses services pour le compte du MEDD, les déversements en provenance du MAP croissent également (+ 3 392 691 €), tandis que la dotation en crédits et les fonds de concours 2007 prévus pour le programme décroît (- 613 057 €).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prévention des risques et lutte contre les pollutions Programme n° 181 ANALYSE DES COÛTS PLF 2007 -->
 
 ## Glossaire
 
 MEDD : ministère de l’écologie et du développement durable MINEFI : ministère de l’industrie, de l’économie et des finances MAP : ministère de l’agriculture et de la pêche MTETM : ministère des transports, de l’équipement, du tourisme et de la mer MSS : ministère de la santé et des solidarités DRIRE : direction régionale de l’industrie, de la recherche et de l’environnement DGUHC : direction générale de l’urbanisme, de l’habitat et de la construction DDE : direction départementale de l’équipement SN : service de la navigation SM : service maritime RST : réseau scientifique et technique DRAF : direction régionale de l’agriculture et de la forêt DDAF : direction départementale de l’agriculture et de la forêt DDSV : direction départementale des services vétérinaires DDASS : direction départementale des affaires sanitaires et sociales ADEME : agence de l’environnement et de la maîtrise de l’énergie ETPT : équivalent temps plein travaillé
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2007 Gestion des milieux et biodiversité Programme n° 153 71 -->
 
 ## PROGRAMME 153
 
@@ -1906,7 +1846,6 @@ MEDD : ministère de l’écologie et du développement durable MINEFI : minist�
 <!-- /sommaire -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Gestion des milieux et biodiversité Programme n° 153 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1925,7 +1864,6 @@ L’appauvrissement de la diversité biologique mondiale s’accélère, constit
 ## naturel et de son évolution. La mise en œuvre du système d’information sur la nature et les paysages (déclinaison de
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 153 Gestion des milieux et biodiversité 73 -->
 
 la Stratégie nationale pour la biodiversité), s’inscrit dans cette perspective. Ce système constitue un socle de connaissances primordiales pour assurer efficacement les missions d’expertise et de contrôle et de garant environnemental. Il contribue donc pleinement à leur modernisation et participe à une meilleure prise en compte de l’environnement dans les politiques publiques et à une sensibilisation accrue des acteurs ;
 
@@ -1958,7 +1896,6 @@ la Stratégie nationale pour la biodiversité), s’inscrit dans cette perspecti
 - INDICATEUR 4.1 : Variation moyenne depuis 10 ans de l’indice d’évolution de la biodiversité avifaunistique - INDICATEUR 4.2 : Coût annuel pour le MEDD des mesures de gestion des sites Natura 2000
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Gestion des milieux et biodiversité Programme n° 153 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -1989,7 +1926,6 @@ la Stratégie nationale pour la biodiversité), s’inscrit dans cette perspecti
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 153 Gestion des milieux et biodiversité 75 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2018,7 +1954,6 @@ la Stratégie nationale pour la biodiversité), s’inscrit dans cette perspecti
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Gestion des milieux et biodiversité Programme n° 153 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p076-t237 pages=76 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2042,7 +1977,6 @@ la Stratégie nationale pour la biodiversité), s’inscrit dans cette perspecti
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 153 Gestion des milieux et biodiversité 77 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -2071,7 +2005,6 @@ la Stratégie nationale pour la biodiversité), s’inscrit dans cette perspecti
 [^2]: 2 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « å » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Gestion des milieux et biodiversité Programme n° 153 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2098,7 +2031,6 @@ Action n°03 (32,52%)
 Action n°04 (43,00%)
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 153 Gestion des milieux et biodiversité 79 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2111,7 +2043,6 @@ Alors que le programme « prévention des risques et lutte contre les pollutions
 écologique des milieux aquatiques en liant intimement préservation des milieux et satisfaction des divers usages de l’eau. Ce programme, à l’instar des deux autres programmes de la mission « écologie et développement durable », participe à la mise en œuvre de la stratégie nationale de développement durable (SNDD). Une des spécificités de ce programme réside dans l’accroissement des exigences communautaires et la multiplicité des conventions internationales. Cette spécificité se traduit par la nécessité d’honorer des engagements, tant qualitatifs que quantitatifs, afin d’atteindre un niveau élevé de protection des milieux, tout en limitant le nombre de contentieux. Une seconde particularité réside dans le caractère transversal de ce programme qui vise notamment à améliorer la conciliation des différents usages. La gestion des milieux et la biodiversité se trouvant à l’interface d’enjeux divers (environnemental, économique, social), ce programme requiert la participation d’autres missions (« agriculture, pêche, forêt et affaires rurales », « outre-mer », « transports ») et l’intervention de partenaires variés (associations, collectivités locales, entreprises) afin de répondre à l’attente forte des citoyens en ce domaine. Le pilotage du programme est assuré par la secrétaire générale du ministère. Les principaux acteurs du programme sont la direction de la nature et des paysages, la direction de l’eau, les directions régionales de l’environnement (DIREN), les directions départementales de l’agriculture et de la forêt (DDAF), de l’action sanitaire et sociale (DDASS) et de l’équipement (DDE), les services de navigation (SN), les services départementaux de l’architecture et du paysage (SDAP) et les directions départementales des services vétérinaires (DDSV). Les 23 établissements publics sous tutelle ou cotutelle du MEDD intervenant pour la mise en œuvre du programme sont : le Bureau de recherches géologiques et minières (BRGM), les 6 Agences de l’eau, le Conseil supérieur de la pêche (CSP), l’Institut français de recherche pour l’exploitation de la mer (IFREMER), les Parcs nationaux (ainsi que l’établissement public inter-parc qui verra le jour en 2007), le Conservatoire de l’espace littoral et des rivages lacustres (CELRL), le Muséum national d’histoire naturelle (MNHN), l’Office national de la chasse et de la faune sauvage (ONCFS), l’Office national des forêts (ONF), le Domaine National de Chambord, l’agence des aires marines protégées qui verra le jour en 2007. Interviennent également : des associations (Office international de l’eau, Réserves naturelles de France), des groupements d’intérêt public (GIP Atelier technique des espaces naturels). La gestion du programme est assurée par deux BOP d’administration centrale, 26 BOP déconcentrés au niveau régional, en cohérence avec la mise en place des pôles régionaux « Écologie et développement durable », ainsi que via les contrats d’objectifs qui lient l’État et ses principaux opérateurs.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Gestion des milieux et biodiversité Programme n° 153 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -2124,7 +2055,6 @@ ACTION n° 03 : Développement du réseau des espaces réglementés au titre de 
 ACTION n° 04 : Incitation à la gestion durable du patrimoine naturel
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 153 Gestion des milieux et biodiversité 81 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -2157,7 +2087,6 @@ La directive cadre sur l'eau (DCE) établit un cadre pour une politique commune 
 La loi de 1964 a lancé les bases d’une gestion qualitative et quantitative par bassin notamment en établissant un inventaire général de l’état des eaux et en créant les agences de l’eau et les comités de bassin. Avec la loi de 1992, cette organisation par bassin s’est davantage affirmée notamment dans le cadre d’une programmation concertée mise en œuvre par les schémas directeurs d’aménagement et de gestion des eaux (SDAGE) et les schémas d’aménagement et de gestion des eaux (SAGE).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Gestion des milieux et biodiversité Programme n° 153 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Les SDAGE fixent pour les grands bassins hydrographiques les orientations fondamentales d’une gestion équilibrée ; les SAGE fixent au niveau des unités hydrographiques les objectifs généraux d’utilisation, de mise en valeur et de protection des ressources en eau et des milieux associés. La directive cadre sur l’eau renforce encore ce principe, avec pour chaque bassin, un état des lieux, un programme de surveillance, un plan de gestion et un programme de mesures, ainsi que l’information et la participation du public. Le SDAGE devient l’instrument de la mise en œuvre de la politique communautaire dans le domaine de l’eau avec un positionnement renforcé. Les comités de bassin ont été chargés d’engager les travaux de mise en œuvre de la directive cadre qui aboutiront à la mise à jour des SDAGE à partir de 2005. Les activités que recouvre l’action portent sur l’organisation, le traitement et la diffusion des informations, sur la gestion participative des bassins et sur la coordination inter-bassins et sur la concertation, ainsi que sur la transparence économique des services publics de l’eau et de l’assainissement. La mise en œuvre de l’action mobilise essentiellement les agences de l’eau et le CSP, sous tutelle du MEDD, ainsi que l’OIeau (Office international de l’eau). Les principaux textes qui s’appliquent par domaines sont les suivants :
 
@@ -2186,7 +2115,6 @@ Sites inscrits et classés : 2,4 millions d’hectares, Parcs nationaux : 1,3 mi
 - convention de Bonn sur la conservation des espèces migratrices appartenant à la faune sauvage (juin 1979).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 153 Gestion des milieux et biodiversité 83 -->
 
 Elle est soumise à une obligation de résultats au regard des directives communautaires : «Oiseaux : annexes de la directive 79/409/CEE du 2 avril 1979 modifiée par les directives 91/244/CEE du 6 mars 1991, 94/24/CE du 8 juin 1994, 97/49/CE du 29 juillet 1997» et «Habitats : annexes de la directive 92/43/CEE du conseil du 21 mai 1992, modifiée par la directive 97/62/CE du 27 octobre 1997, concernant la conservation des habitats naturels ainsi que de la faune et de la flore sauvages» Elle met en œuvre une législation et une réglementation issues notamment de :
 
@@ -2221,7 +2149,6 @@ Il s’agit d’inciter à la gestion durable du patrimoine naturel par des enga
 Établissements publics : La mise en œuvre de l’action mobilise notamment 7 établissements sous tutelle ou cotutelle du MEDD : le Conservatoire de l’espace littoral et des rivages lacustres (CELRL), le Conseil supérieur de la pêche (CSP), l’Institut français de recherche pour l’exploitation de la mer (IFREMER), le Muséum national d’histoire naturelle (MNHN), l’Office national de la chasse et de la faune sauvage (ONCFS), l’Office national des forêts (ONF) et le Domaine national de Chambord (DNC). Elle implique également le GIP « Atelier technique des espaces naturels » (ATEN). Elle mobilisera également, à partir de 2007, le nouvel établissement public des aires marines protégées. Autres acteurs et partenaires : Les collectivités, les parcs naturels régionaux, les associations de protection de la nature, les conservatoires régionaux d’espaces naturels, les conservatoires botaniques nationaux, l’Inventaire forestier national.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Gestion des milieux et biodiversité Programme n° 153 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## Cadre réglementaire
 
@@ -2250,7 +2177,6 @@ La France a ratifié une quinzaine de conventions, protocoles ou accords interna
 - la loi de février 2005 relative au développement des territoires ruraux.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 153 Gestion des milieux et biodiversité 85 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2270,7 +2196,6 @@ La connaissance de l'état des milieux aquatiques et de leurs usages est un enje
 L'atteinte du « bon état » écologique ne pourra se faire sans des mesures complémentaires de renforcement de l'efficacité de la police de l'eau. En effet, la circulaire du 26 novembre 2004 relative à la déclinaison de la politique de l'État en départements dans le domaine de l'eau et l’organisation de la police de l'eau et des milieux aquatiques prévoit : -la mise en place d’un service unique de police de l’eau dans chaque département, en lieu et place des 4 à 8 services qui exerçaient ces missions auparavant ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gestion des milieux et biodiversité Programme n° 153 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 -la transformation des missions interservices de l’eau (MISE) en de véritables outils de définition d’une politique de l’eau au niveau du département et, surtout, de coordination de celle-ci avec les autres politiques de l’État. Les missions de police de l’eau consistent :
 
@@ -2295,7 +2220,6 @@ Les zones humides sont des milieux naturels spécifiques présentant un grand in
 Les Français expriment de fortes attentes vis-à-vis des collectivités territoriales pour la gestion de proximité mais aussi vis-à-vis de l’État et de l’Union européenne en ce qui concerne l’amélioration de l’état des milieux aquatiques pour les risques transnationaux. Mais ils n’ont pas toujours conscience de leur responsabilité individuelle concernant la qualité de l’eau. Dès lors, la mobilisation et la participation du public, au-delà des acteurs de l’eau habituels, telles qu’elles sont prévues par la directive cadre sur l’eau pourraient constituer un levier de prise de conscience. Cependant la multiplicité des acteurs, la diversité des échelons géographiques et administratifs, comme les conflits d’usage rendent complexe la gestion de l’eau. Aussi, des documents de planification, élaborés en concertation par les différents acteurs intéressés et dotés d’une portée juridique, organisent la gestion de l’eau et des milieux aquatiques à l’échelle d’un bassin versant. Les SDAGE sont élaborés dans chacun des grands bassins et les SAGE sur certaines portions plus restreintes du territoire en fonction des initiatives locales. Démarche participative ascendante et originale, le SAGE réunit  tous les acteurs concernés à l’échelle d’un bassin versant pour qu’ils définissent la politique de l’eau à mener sur leur bassin. Cependant, pour assurer sa sécurité juridique, le SAGE doit s’inscrire dans le cadre qui lui a été fixé par le législateur :
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 153 Gestion des milieux et biodiversité 87 -->
 
 - sur le fond, le SAGE doit respecter notamment le principe de « gestion équilibrée de la ressource en eau » sur la préservation des milieux et la satisfaction des usages (articles L210-1 et L211-1 du code de l’environnement) ;
 
@@ -2325,7 +2249,6 @@ Les espaces protégés par la voie réglementaire, tels que les réserves nature
 - soit exemplaire en matière de qualité de conservation des espèces comme des écosystèmes dits prioritaires ou menacés. Le ministère de l’écologie et du développement durable pilotera l’ensemble de ses opérateurs et de ses services déconcentrés selon les axes suivants :
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Gestion des milieux et biodiversité Programme n° 153 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 1 - cibler les instruments réglementaires de protection sur les espèces et écosystèmes reconnus aux niveaux européen et international comme devant absolument bénéficier de mesures de protection. En particulier dans les régions d’outre-mer, la richesse environnementale, la qualité des paysages naturels et ruraux et les écosystèmes spécifiques aux régions tropicales requièrent un dispositif de forte protection. Le ministère de l’écologie et du développement durable s’appuiera dans le cadre du pilotage de l’action, sur :
 
@@ -2351,7 +2274,6 @@ Précisions méthodologiques : L’indicateur est annuel. Ses valeurs cibles son
 Dans le cadre des engagements communautaires et internationaux de la France, l’objectif de cette action consiste à inciter de nombreux acteurs (opérateurs publics, propriétaires fonciers, gestionnaires de terrains, agriculteurs, forestiers…) à adopter des mesures de conservation et de gestion favorables des espaces naturels et des espèces menacées. Il s’agit en l’espèce de mettre en œuvre des outils partenariaux en complément des instruments réglementaires ayant pour finalité de contribuer à stopper la perte de biodiversité. Les parcs naturels régionaux, les conservatoires régionaux d’espaces naturels, les réserves biologiques en forêt domaniale, le réseau Natura 2000, les actions du Conservatoire du littoral et de l’Agence des aires marines protégées avec la mise en place des parcs naturels marins, et la conservation ou préservation des espèces spécifiques in ou ex situ s’inscrivent dans cette perspective.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 153 Gestion des milieux et biodiversité 89 -->
 
 Le ministère de l’écologie et du développement durable pilotera l’ensemble de ses opérateurs et de ses services déconcentrés selon les axes suivants :
 
@@ -2383,12 +2305,10 @@ Cet indicateur repose sur l’indice de diversité spécifique des oiseaux commu
 L'indicateur permet de mesurer le coût du dispositif Natura 2000 : il permet ainsi de mettre en évidence l'efficience de ce champ d'intervention du MEDD en matière d'incitation à la protection des espèces et des habitats. L’indicateur est déployé en deux sous-indicateurs : -le premier sous-indicateur est concentré sur les coûts de définition des objectifs et d’animation (Docob). Le coût mesuré va s’accroître dans les prochaines années de la phase d’élaboration des DOCOB, avant de diminuer pour tendre vers un régime de croisière correspondant à l’animation des sites. -le second sous-indicateur vise à mettre en évidence l’efficience des mesures contractuelles Natura 2000. Il met en évidence l’objectif de maîtrise des coûts des mesures contractuelles tout en intégrant la diversité des contrats à venir. En effet, la véritable « référence » ne sera obtenue qu’en vitesse de croisière, les contrats existants à l’heure actuelle n’étant pas encore entièrement représentatifs de la typologie complète des contrats à venir. Précisions méthodologiques : L’indicateur est obtenu en faisant le rapport entre les divers coûts pour le programme des mesures de gestion de l’ensemble des sites Natura 2000 (dont celles des mesures contractuelles) et le nombre de sites Natura 2000 :
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Gestion des milieux et biodiversité Programme n° 153 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 - le premier sous-indicateur représente le rapport entre les crédits dépensés annuellement pour l’élaboration et l’animation des Docob et le nombre de sites Natura 2000 concernés - le deuxième sous-indicateur mesure le coût moyen pour le MEDD des contrats Natura 2000 engagés dans l’année. Source : responsables de BOP de région et partenaires.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 91 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2405,7 +2325,6 @@ L'indicateur permet de mesurer le coût du dispositif Natura 2000 : il permet ai
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gestion des milieux et biodiversité Programme n° 153 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2445,7 +2364,6 @@ L'indicateur permet de mesurer le coût du dispositif Natura 2000 : il permet ai
 1Hors PITE action Bretagne (679.760 € en AE et CP) 2Hors PITE action Durance (100.000 € en AE/CP) -Contentieux : montant des contentieux nationaux dont l’exigibilité en 2007 est quasiment certaine ou pour lesquels la probabilité de condamnation est au moins de 50 % -Police de l’eau : 720.000 € en AE et 715.000 € en CP pour des études menées en administration centrale (développement du logiciel police de l’eau en co-financement avec le ministère de l’agriculture (CERIT), animation du réseau des chefs des missions inter-service de l’eau (MISE), accompagnement de la réforme des MISE, élaboration du rapport d’activité des MISE, etc.) et 7.563.000 € en AE/CP pour les dépenses liées à l’activité des services de police de l’eau (montant calculé en fonction du nombre d’ETP, du nombre d’actes établis (autorisations, déclarations, etc.), des caractéristiques locales des différents départements (étendue du territoire surveillé, difficultés naturelles, nombre de barrages et de digues, linéaire de cours d’eau, etc.) et des besoins en expertise technique (sous-traitance des analyses physico chimiques consécutive à la fermeture des laboratoires des DIREN, par exemple)).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 93 -->
 
 -Etudes à caractère général : études relatives à la mise en œuvre de la directive cadre sur l’eau (caractérisation des masses d’eau, évaluation de l’état écologique des masses d’eau, acquisition de données, etc.). La demande est différente en AE et CP pour tenir compte du caractère pluriannuel de certaines études. -Production et bancarisation des données qualitatives des eaux superficielles, littorales et marines : 1.850.000€ en AE/CP pour la production et la bancarisation des données qualitatives des eaux superficielles (réseau hydrobiologique sous maîtrise d’ouvrage des DIREN : 1 500 stations de mesure pour le réseau de surveillance de la qualité des eaux fonctionnant à partir de 2007. Coût moyen = environ 1.230 €/station) et 1.070.000 € en AE/CP pour la production et la bancarisation des données qualitatives des eaux littorales et marines (réseaux eaux littorales sous maîtrise d’ouvrage des DIREN : 712 stations de mesure. Coût moyen = environ 1.500 €/station) -Production et bancarisation des données quantitatives des eaux souterraines : 600.000 € en AE/CP pour la production des données quantitatives des eaux souterraines (réseau piézométrique : un peu plus de 1.000 stations de mesure. Coût moyen = environ 600 €/station)
 
@@ -2463,7 +2381,6 @@ L'indicateur permet de mesurer le coût du dispositif Natura 2000 : il permet ai
 -Subvention au CSP (Conseil supérieur de la pêche) : -7.350.000 € en AE/CP pour ses activités de police -3.150.000 € en AE/CP pour la maîtrise d’ouvrage du réseau biologique -868.000 € en AE/CP correspondant à l’augmentation des charges de pension des fonctionnaires employés par le CSP -Subvention au BRGM (Bureau de recherches géologiques et minières) : le montant des AE correspond au montant total de la convention pluriannuelle d’objectifs, soit 4.000.000 € / an x 3. La subvention se décompose ainsi : -8.586.900 € (2.862.300 € / an x 3) pour la production et la bancarisation des données quantitatives des eaux souterraines (987 stations opérationnelles pour un coût moyen de 2.900 € TTC = coût d'exploitation et de valorisation et amortissement du coût d'investissement et études préalables aux implantations) -900.000 € (300.000 € / an x 3) pour BDRHF (banque de données réseau hydrogéologique français) -1.163.100 € (387 700 € / an x 3) pour la bancarisation des données quantitatives eaux souterraines (banque de données ADES) et le suivi hydrologique -900.000 € (300.000 € / an x 3) pour l’appui aux services de l’Etat (appui au SCHAPI pour la modélisation des bassins et l’évolution des nappes et appui aux services de police de l’eau) -450.000 € (150.000 € / an x 3) pour des études et expertises en vue de la mise en œuvre de la DCE -Subvention à l’IFREMER (Institut français de recherche pour l’exploitation de la mer) : -2.000.000 € en AE/CP pour la production des données qualitatives des eaux littorales et marines (réseaux sous maîtrise d'ouvrage IFREMER) -300.000 € en AE/CP pour la bancarisation et valorisation des données qualitatives des eaux littorales et marines (banque de données Quadrige) -70.000 € en AE/CP pour l’assistance aux conventions internationales (OSPAR, Barcelone…) et à la stratégie marine -130.000 € en AE/CP pour les études et expertises en vue de la mise en œuvre de la DCE
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gestion des milieux et biodiversité Programme n° 153 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p094-t141 pages=94 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2515,7 +2432,6 @@ L'indicateur permet de mesurer le coût du dispositif Natura 2000 : il permet ai
 -Actions non décroisées : -Actions non décroisées dans les DOM : 80.000 € en AE et 50.000 € en CP pour les contrats de rivière, contrats de baie et opérations de restauration des cours d’eau. Les demandes en AE et CP diffèrent compte-tenu du caractère pluriannuel des opérations prévues en 2007. -Conventions GIP : 50.000 € en AE/CP pour chacun des trois GIP qu’il est prévu de financer en 2007(Seine aval, Loire estuarienne, littoral picard)
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 95 -->
 
 -Actions pour des économies d’eau dans le logement social : actions pour lesquelles il ne reste que des dettes. 500.000 € en CP seront dépensés en 2007 et il restera ainsi 997.500 € à solder jusqu’en 2009. Transferts aux autres collectivités
 
@@ -2552,7 +2468,6 @@ L'indicateur permet de mesurer le coût du dispositif Natura 2000 : il permet ai
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Gestion des milieux et biodiversité Programme n° 153 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p096-t151 pages=96 -->
 - **Titre** : ACTION n° 02 : Gouvernance dans le domaine de l’eau
@@ -2590,7 +2505,6 @@ L'indicateur permet de mesurer le coût du dispositif Natura 2000 : il permet ai
 -Architecture du SIEau : 260.000 € pour le référentiel hydrographique des DOM -Valorisation et accessibilité des données du SIEau : 640.000 € en AE pour la valorisation des données, 130.000 € en AE pour les laboratoires, 260.000 € en AE pour la base de données Carthage (actualisation du référentiel des masses d’eau) et 40.000 € en AE pour l’ensemble du rapportage de la directive cadre sur l’eau -Etudes à caractère général : 40.000 € en AE et 500.000 € en CP pour les études économiques relatives aux services publics d'eau et d'assainissement (SPEA) et 460.000 € en AE et 410.000 € en CP pour les études relatives aux outils de planification (Schémas directeurs d'aménagement et de gestion des eaux, SAGE) et aux programmes de mesures de la directive cadre sur l’eau -Action internationale : préparation de la présidence française de l’Union européenne, ateliers inondations dans la perspective de la rédaction de la directive relative aux inondations, frais de traductions -Coordination interbassins et concertation : deuxième tranche de l’opération « consultation du public » en application de la directive cadre sur l’eau, travaux d’impression et de diffusion des rapports et documents relatifs à l’eau, synthèse et évaluation des consultations du public, réunions du comité national de l’eau et de la Mission interministérielle de l’eau
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 97 -->
 
 <!-- tableau id=p097-t139 pages=97 -->
 - **Titre** : Subventions pour charge de service public
@@ -2643,7 +2557,6 @@ Acquisition d’un logiciel pour les redevances des agences de l’eau et coût 
 -Subventions aux offices de l’eau et comités de bassin Outre-mer : -offices de l’eau = 300 000 € (4 DOM) -comités de bassin = 200 000 € (4 DOM + Mayotte)
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Gestion des milieux et biodiversité Programme n° 153 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p098-t143 pages=98 -->
 - **Titre** : Transferts aux autres collectivités
@@ -2675,7 +2588,6 @@ Acquisition d’un logiciel pour les redevances des agences de l’eau et coût 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 99 -->
 
 <!-- tableau id=p099-t151 pages=99 -->
 - **Titre** : ACTION n° 03 : Développement du réseau des espaces réglementés au titre de la nature et des paysages
@@ -2708,7 +2620,6 @@ Réserves naturelles de France : convention pluriannuelle d’objectif avec l'as
 - des acquisitions, des aménagements et travaux induits par l’extension du territoire d’attribution, des mises aux normes de sécurité, des réhabilitations de refuges, de maisons de parcs et logements d'agents, pour un montant de 8 200 000 € en AE , et 6 200 000 € en CP. La participation de l’État au fonctionnement représente 66% du budget de fonctionnement des Parcs nationaux. Les charges de personnel des parcs représentent 70% de leur budget de fonctionnement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Gestion des milieux et biodiversité Programme n° 153 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p100-t141 pages=100 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2731,7 +2642,6 @@ Les dépenses d’intervention de cette action sont consacrées aux espaces prot
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 101 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2773,7 +2683,6 @@ Hormis Natura 2000, les subventions pour charges de service public sont dédiée
 - Agence des aires marines protégées, pour ses activités d’opérateur dans la création des parcs naturels marins, de contribution aux conseils de gestion des parcs et d’animation du réseau des gestionnaires d’aires marines protégées.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Gestion des milieux et biodiversité Programme n° 153 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p102-t113 pages=102 -->
 |  | Autorisations d’engagement | Crédits de paiement | Commentaires › - Constitution du réseau de réserves biologiques intégrales : il est prévu qu’il soit porté de 1 355 hectares à 5 000 hectares sur le territoire métropolitain. Entre 1 000 hectares et 2 000 hectares sont expertisés chaque année pour un coût évalué à 305 euros par hectare |
@@ -2803,7 +2712,6 @@ Hormis Natura 2000, les subventions pour charges de service public sont dédiée
 Les dépenses d’intervention comprises dans la présente action, hormis celles destinées à la constitution du réseau Natura 2000, visent à soutenir la gestion et les investissements des dispositifs de gestion des espaces naturels, de diffusion de la connaissance, de conduites d’inventaires et d’expertises sur les espèces animales et végétales.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 103 -->
 
 <!-- tableau id=p103-t113 pages=103 -->
 | Intitulé du dispositif | Autorisations de programme | Crédits de paiement | Commentaires |
@@ -2830,7 +2738,6 @@ Les crédits de l’action 4 mis en place dans le cadre de Natura 2000 visent à
 - mettre en œuvre des contrats Natura 2000.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Gestion des milieux et biodiversité Programme n° 153 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p104-t126 pages=104 -->
 |  | AE | CP |
@@ -2861,7 +2768,6 @@ Les crédits de l’action 4 mis en place dans le cadre de Natura 2000 visent à
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2007 Gestion des milieux et biodiversité OPÉRATEURS Programme n° 153 105 -->
 
 # OPÉRATEURS
 
@@ -2879,7 +2785,6 @@ Les crédits de l’action 4 mis en place dans le cadre de Natura 2000 visent à
 Les subventions pour charges de service public du programme «Gestion des milieux et biodiversité » sont versées aux opérateurs suivants : Opérateurs principaux de l’État faisant l’objet d’une présentation détaillée dans le présent programme : -le Conseil supérieur de la Pêche (CSP) ; -le Conservatoire de l’Espace Littoral et des Rivages Lacustres (CELRL) ; -les Parcs nationaux et le nouvel établissement « Parcs nationaux de France » ; -le nouvel établissement « Agence des aires marines protégées » ; -l’Office national de la chasse et de la faune sauvage (ONCFS). Opérateurs principaux de l’État faisant l’objet d’une présentation détaillée au sein d’un autre programme : -le BRGM (Bureau de recherches géologiques et minières), faisant l’objet d’une présentation détaillée dans le programme « Recherche dans le domaine de la gestion des milieux et des ressources » de la mission interministérielle « Recherche et enseignement supérieur » ; -l’IFREMER (Institut français de recherche pour l’exploitation de la mer », faisant l’objet d’une présentation détaillée dans le programme « Recherche dans le domaine de la gestion des milieux et des ressources » de la mission interministérielle «Recherche et enseignement supérieur» ; -l’Office national des forêts (ONF) faisant l’objet d’une présentation détaillée dans le programme « Forêt » de la mission « Agriculture, pêche forêts et affaires rurales» ; -le Muséum national d’histoire naturelle (MNHN) faisant l’objet d’une présentation détaillée dans le programme « Formations supérieures et recherches universitaires » de la mission « Recherche et enseignement supérieur ». Opérateurs non principaux ne faisant pas l’objet d’une présentation détaillée : -l’OIEau (Office international de l’eau), association de la loi du 1er juillet 1901 ; -le GIP Aten (groupement d’intérêt public Atelier technique des espaces naturels) ; -Réserves naturelles de France (RNF), association loi du 1er juillet 1901 ; -le Domaine national de Chambord. Les agences de l’eau ne reçoivent pas de subvention de la part de l’Etat mais elles interviennent à la fois dans le cadre du programme « Prévention des risques et lutte contre les pollutions » et du programme « Gestion des milieux et biodiversité » dans la mesure où leurs objectifs relèvent en totalité du programme « Gestion des milieux et biodiversité » (obtenir le bon état des masses d’eau) et que leurs interventions relèvent soit du programme « Prévention des risques et lutte contre les pollutions », soit du programme « Gestion des milieux et biodiversité », soit d’autres problématiques (exemple de l’alimentation en eau potable). Par commodité et pour une bonne lecture du document, la description détaillée des opérateurs « agences de l’eau » figure dans ce programme.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Gestion des milieux et biodiversité Programme n° 153 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p106-t147 pages=106 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS
@@ -2911,7 +2816,6 @@ La consolidation des emplois ci-dessus est exprimée en ETPT compte tenu de l’
 Les chiffres du CSP sont donnés en ETP car les systèmes de paie et de GRH actuels du CSP ne permettent pas de déterminer de façon satisfaisante le nombre d’ETPT.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2007 Gestion des milieux et biodiversité OPÉRATEURS Programme n° 153 107 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -2932,7 +2836,6 @@ Les agences de l’eau sont placées sous la tutelle du ministère de l’écolo
 Six contrats de performance (2003-2006) ont été signés par chaque directeur d’agence et le directeur de l’eau en septembre 2004. Ils s’inscrivent dans un contexte communautaire et national où l’action des agences de l’eau, comme toute politique publique, obéit de plus en plus à une logique de résultats. Ces contrats offrent un double intérêt. Ils servent, avec la définition d’objectifs et d’indicateurs, d’outils de pilotage pour la mise en œuvre des politiques communautaires et nationales. Ils constituent également un outil de management interne des changements stratégiques dans les agences. Les contrats de performance sont construits selon la même trame. Elle comprend en première partie les missions des agences et en seconde partie les moyens à mettre en œuvre.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Gestion des milieux et biodiversité Programme n° 153 OPÉRATEURS PLF 2007 -->
 
 La première partie retrace : -les priorités nationales telles que le respect des directives communautaires (eaux résiduaires urbaines, nitrates, directive cadre sur l’eau) ou la déclinaison du système national d’information sur l’eau, -les autres interventions du programme comme la restauration des cours d’eau, les zones humides, -l’information, la participation et la consultation du public prévues par la directive cadre sur l’eau. Les indicateurs communs aux six agences y figurent et seront renseignés pour la durée totale du IXème programme.
 
@@ -2962,7 +2865,6 @@ La seconde partie est consacrée aux moyens et aux mesures à mettre en œuvre. 
 Les ressources et les dépenses de l’opérateur s’équilibrent par un prélèvement sur fonds de roulement de 123,815 M€.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2007 Gestion des milieux et biodiversité OPÉRATEURS Programme n° 153 109 -->
 
 <!-- tableau id=p109-t132 pages=109 -->
 - **Titre** : Dépenses de l’opérateur (En milliers  d’euros)
@@ -3002,7 +2904,6 @@ Les ressources et les dépenses de l’opérateur s’équilibrent par un prél�
 Les actions du CSP dans les domaines de la police de l’eau et de la pêche et de la connaissance des milieux aquatiques se rattachent à l’action « Préservation du bon état écologique de l’eau et des milieux aquatiques » du programme « Gestion des milieux et biodiversité ». Le CSP contribue à améliorer l’efficacité de la police de la pêche et des milieux aquatiques et participe ainsi à la réalisation de l’objectif du programme « Gestion des milieux et biodiversité » de satisfaction aux obligations communautaires de bon état de l'eau et des milieux aquatiques en conciliant les différents usages de l'eau.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Gestion des milieux et biodiversité Programme n° 153 OPÉRATEURS PLF 2007 -->
 
 ## Nature des liens avec le Conseil supérieur de la pêche
 
@@ -3034,7 +2935,6 @@ L’activité du CSP s’inscrit dans la préservation du bon état écologique 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2007 Gestion des milieux et biodiversité OPÉRATEURS Programme n° 153 111 -->
 
 <!-- tableau id=p111-t132 pages=111 -->
 - **Titre** : Dépenses de l’opérateur (En milliers  d’euros)
@@ -3067,7 +2967,6 @@ Le Conservatoire de l’Espace Littoral et des Rivages Lacustres, établissement
 - des orientations : proximité de la mer, équilibre géographique et écologique des acquisitions, réhabilitation des grands sites nationaux, maintien des paysages agricoles traditionnels.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Gestion des milieux et biodiversité Programme n° 153 OPÉRATEURS PLF 2007 -->
 
 - des critères d’intervention : enrayer la pression urbaine, lutter contre la dégradation des terrains, répondre à la nécessité d’ouvrir au public.
 
@@ -3102,7 +3001,6 @@ Intervention foncière Efficacité socio-économique : Nombre d’hectares acqui
 Ingénierie de gestion Efficacité socio-économique : % de sites opérationnels dotés d’un document de gestion. 2005 : 36%.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2007 Gestion des milieux et biodiversité OPÉRATEURS Programme n° 153 113 -->
 
 Qualité de service : Nombre de conventions d’usage signées. 2005 : 600 convention. Efficience : Coût de couverture de l’hectare de terrain par un document de planification.
 
@@ -3155,7 +3053,6 @@ Restauration et Aménagement Efficacité socio-économique : Nombre d’hectares
 Un parc national est un espace à caractère en grande partie exceptionnel, du fait d’une combinaison unique au niveau national ou international entre géologie, diversité biologique, activités humaines et paysages ou, en d’autres termes, entre nature et culture. Sur cet espace, l’Etat met en place une organisation visant à l’excellence dans la préservation et la gestion, en créant notamment un établissement public chargé du parc. Au même titre que les grands équipements culturels les plus prestigieux, ces espaces et les modes de gestion peu artificialisants qu’ils ont suscités participent à l’identité culturelle de la nation et incarnent une part du génie national. La France compte sept parcs nationaux :
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Gestion des milieux et biodiversité Programme n° 153 OPÉRATEURS PLF 2007 -->
 
 Parc national des Cévennes ; Parc national des Écrins ; Parc national de la Guadeloupe ; Parc national du Mercantour ; Parc national de Port-Cros ; Parc national des Pyrénées Occidentales ; Parc national de la Vanoise. Établissements publics à caractère administratif, ils sont régis par le titre III du livre III du Code de l'environnement (Chapitre 1er : art. L. 331-1 et s. et R. 331-1 et s.). Ils sont chargés d'assurer la protection d'un territoire qui présente un intérêt spécial et qu'il importe de préserver contre tout effet de dégradation naturelle et de soustraire à toutes interventions artificielles susceptibles de l'altérer. Leurs missions et activités sont les suivantes :
 
@@ -3182,7 +3079,6 @@ Les parcs sont sous la tutelle du ministère de l’écologie et du développeme
 - de la protection et de la mise en valeur des territoires, par la définition de stratégies territoriales d’intervention pour la surveillance, la structuration de la connaissance et du suivi du patrimoine, l’intensification des travaux de réhabilitation du patrimoine naturel et culturel, la mise en œuvre d’une gestion conservatoire performante des milieux et des espèces, et le développement d’une politique plus ambitieuse d’accueil du public alliant sécurité, pédagogie et préservation des espaces ;
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2007 Gestion des milieux et biodiversité OPÉRATEURS Programme n° 153 115 -->
 
 - de l’inscription des parcs dans leur environnement immédiat via une charte, par le renforcement des liens et de l’association des acteurs aux décisions, et de développement des missions d’expertise et de conseil aux collectivités portant notamment sur la planification et l’aménagement de leur territoire.
 
@@ -3229,7 +3125,6 @@ L'écart constaté entre les crédits inscrits en LFI 2006 et les subventions de
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Gestion des milieux et biodiversité Programme n° 153 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p116-t147 pages=116 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3259,7 +3154,6 @@ Cet effectif correspond aux sept parcs nationaux existants. Il ne prend pas en c
 - participer à la veille écologique sur le territoire national, - contribuer à l’amélioration du service public de l’environnement, - accompagner l’aménagement et le développement des territoires ruraux,
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2007 Gestion des milieux et biodiversité OPÉRATEURS Programme n° 153 117 -->
 
 - faciliter l’évolution des pratiques agricoles et contribuer à la restauration de la petite faune sédentaire de plaine, - développer les connaissances et les outils de gestion de l’avifaune migratrice, - contribuer à l’évolution de la chasse selon les principes du développement durable, - soutenir et prendre toute sa place dans la stratégie nationale pour la biodiversité et dans son plan d’action général. Dans le cadre du contrat d’objectifs, 159 indicateurs ont été déployés dont 28 concernent plus directement la réalisation et l’évaluation des activités des missions d’intérêt général et patrimonial pour lesquelles une subvention pour charges de service public est attribuée.
 
@@ -3308,7 +3202,6 @@ Cet effectif correspond aux sept parcs nationaux existants. Il ne prend pas en c
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Gestion des milieux et biodiversité Programme n° 153 ANALYSE DES COÛTS PLF 2007 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3419,7 +3312,6 @@ POLITIIQUES D’EQUIPEMENT
 POLITIIQUES D’EQUIPEMENT
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 153 Gestion des milieux et biodiversité 119 -->
 
 <!-- tableau id=p119-t158 pages=119 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -3457,7 +3349,6 @@ Le MEDD a fait le choix de ne disposer d’actions comportant des crédits de so
 - masse salariale : intégralement budgétés dans l’action « management et soutien » (hors action « Commission nationale du débat public ») , les crédits de titre 2 du MEDD sont répartis entre les diverses actions de politique et d’état-major des programmes et sur les fonctions soutien, sur la base d’une ventilation prévisionnelle en ETPT du plafond d’emplois et selon un barème de coûts moyens catégoriels : le volume de titre 2 déversé sur chaque action correspond, alors, à la valorisation des ETPT mettant directement en œuvre l’action (ETPT de production) et à une part de la valorisation des ETPT de soutien, au prorata de ce que la masse salariale de production de chaque action représente de la masse salariale de production totale ;
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Gestion des milieux et biodiversité Programme n° 153 ANALYSE DES COÛTS PLF 2007 -->
 
 - crédits d’investissement et de fonctionnement courant : directement budgétés dans l’action « management et support » (ou préalablement déversés depuis l’action « information et communication », pour les dépenses de ces deux types non spécialisées), ces crédits sont ventilés sur les actions de politique et d’état major, au prorata de la part de la masse salariale globale préalablement déversée sur chacune d’entre elles ;
 
@@ -3478,12 +3369,10 @@ Le programme « Gestion des milieux et biodiversité » représente 27,53% des c
 MAP : ministère de l’agriculture et de la pêche MTETM : ministère des transports, de l’équipement, du tourisme et de la mer
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 153 Gestion des milieux et biodiversité 121 -->
 
 MSS : ministère de la santé et des solidarités MCC : ministère de la culture et de la communication DGUHC : direction générale de l’urbanisme, de l’habitat et de la construction DDE : direction départementale de l’équipement SN : service de la navigation SM : service maritime RST : réseau scientifique et technique DRAF : direction régionale de l’agriculture et de la forêt DDAF : direction départementale de l’agriculture et de la forêt DDSV : direction départementale des services vétérinaires DDASS : direction départementale des affaires sanitaires et sociales SDAP : service départemental de l’architecture et du patrimoine ONCFS : office national de la chasse et de la faune sauvage CELRL : conservatoire de l’espace littoral et des rivages lacustres ETPT : équivalent temps plein travaillé
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 123 -->
 
 ## PROGRAMME 211
 
@@ -3502,7 +3391,6 @@ MSS : ministère de la santé et des solidarités MCC : ministère de la culture
 <!-- /sommaire -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3519,7 +3407,6 @@ Le programme 211 est composite par la nature des actions qui le constituent et p
 - l’optimisation des dépenses par la réduction des quantités : nombre de voyageurs lors des déplacements, modalités de renouvellement du parc automobile et par une professionnalisation et une mutualisation des achats : prix des transports, prestations de téléphonie, marchés coordonnés… conduisant à une baisse des prix unitaires. Ces actions se complètent d’une sensibilisation des agents à une démarche de développement durable incitant
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable PROJET ANNUEL DE PERFORMANCES Programme n° 211 125 -->
 
 - à des comportements quotidiens plus écoresponsables : modalités d’impression, véhicules propres, économies d’énergie, tri sélectif… - à l’insertion des clauses environnementales dans les achats publics, en vertu notamment du nouveau code des marchés publics qui a renforcé cette orientation sous l’impulsion du MEDD. La recherche de la performance s’appuie également sur des orientations plus structurantes, au bénéfice de tous :
 
@@ -3552,7 +3439,6 @@ l’administration, en liaison avec l’IFORE ;
 - INDICATEUR 4.1 : taux de mobilisation des ETP - INDICATEUR 4.2 : Dépense moyenne de fonctionnement par agent
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -3591,7 +3477,6 @@ l’administration, en liaison avec l’IFORE ;
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable CRÉDITS DU PROGRAMME Programme n° 211 127 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3628,7 +3513,6 @@ l’administration, en liaison avec l’IFORE ;
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p128-t237 pages=128 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3656,7 +3540,6 @@ l’administration, en liaison avec l’IFORE ;
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable CRÉDITS DU PROGRAMME Programme n° 211 129 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -3694,7 +3577,6 @@ l’administration, en liaison avec l’IFORE ;
 [^3]: 3 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « å » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3733,14 +3615,12 @@ Action n°07 (1,16%)
 Action n°08 (0,54%)
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 211 131 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
 Le programme concerne deux types d’actions, toutes deux, à caractère transversal : celles relatives au développement durable, à l’évaluation et à l’information environnementale et celles fondées sur le management public, le pilotage des services, la coordination, le développement de méthodes, de moyens et d’outils de gestion pour l’ensemble du ministère. L’action « développement durable » recouvre l’animation et le suivi général de la mise en œuvre de la SNDD et plus particulièrement le suivi du plan climat, du volet territorial (projets territoriaux de développement durable et agendas 21) et de l’éco-responsabilité. Elle a pour objet la préparation de l’avenir, en conciliant développement économique, progrès social et sanitaire d’une part et protection de l’environnement d’autre part. Le développement durable concerne ainsi l’ensemble des politiques publiques et, notamment, celles touchant aux secteurs de l’agriculture, des transports, de l’énergie et de l’usage des sols. Les moyens inscrits dans cette action permettent de développer un partenariat avec l’ensemble des ministères, l’ADEME au titre du changement climatique, les acteurs économiques, les élus, les citoyens et les associations. Ces moyens permettent également, au  MEDD, de donner des impulsions et de créer des incitations ou proposer des méthodes pour amplifier l’action publique dans la perspective d’un développement durable mieux affirmé. L’action « évaluation et expertise » vise d’abord à produire une expertise économique en vue d’améliorer l’efficience des politiques environnementales. Comme le recommande le rapport OCDE (2004) sur les performances environnementales de la France, et à l’instar de certains pays d’Europe du Nord, il s’agit notamment de favoriser l’évaluation économique et de créer des instruments économiques en complément des instruments législatifs et réglementaires et des instruments de régulation sociale (labels, chartes, actions de communication encourageant une compétition positive) qui sont actuellement les leviers principaux de l’action publique nationale. L’action a ensuite pour objet de permettre à la fonction de « garant environnemental », conformément aux  directives européennes, d’améliorer la qualité des expertises produites au niveau central et local, sur les politiques, plans, programmes et projets à fort impact environnemental. Les autres actions du programme ont un caractère managérial, de pilotage national ou international, de production, de diffusion et communication des connaissances environnementales ou d’informations. La mise en œuvre de la politique de collecte, de traitement et de mise à disposition des données sur l’environnement, la définition et la mise en œuvre des politiques d’information et de communication du ministère, l’action internationale, la gestion des ressources humaines et financières, l’animation des services déconcentrés et des autres opérateurs publics, la fonction juridique (dont notamment la prévention des risques croissants de contentieux, compte tenu de leur important impact financier), représentent en effet, pour le MEDD, des outils stratégiques majeurs. Ce programme a également pour fonction de retracer les dépenses de personnel et de fonctionnement courant pour l’ensemble du MEDD, qui sont présentées au niveau de l’action « Management et soutien », en indiquant la répartition des emplois et des compétences entre les programmes mais en permettant de piloter la masse salariale avec unité, rigueur et efficacité. Par ailleurs, le programme héberge les moyens de la Commission Nationale du Débat Public (CNDP), autorité administrative indépendante dont le budget est rattaché à celui du MEDD depuis le 1er janvier 2004. Le pilotage du programme est assuré par le directeur général de l’administration. Les principaux acteurs impliqués dans la mise en œuvre du programme, outre la direction générale de l’administration (DGA), sont la direction des études économiques et de l’évaluation environnementale (D4E), le service des affaires internationales (SAI), le département de la communication et de l’information (DCI), le service de l’inspection générale de l’environnement (SIGE), le délégué interministériel au développement durable (DIDD) et les différents services qui sont mis à sa disposition, et d’autres services comme l’Institut français de l’environnement (IFEN - service à compétence nationale depuis 2005), l’Institut de formation de l’environnement (IFORE (SCN), les directions régionales de l’environnement (DIREN) et les Directions régionales de l’industrie de la recherche et de l’environnement (DRIRE) ainsi que d’autres opérateurs comme des associations. La gestion du programme est assurée par cinq BOP de centrale, ainsi que vingt-six BOP déconcentrés, accordés avec la mise en place des pôles régionaux « Écologie et développement durable ».
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -3761,7 +3641,6 @@ ACTION n° 07 : Evaluation et expertise
 ACTION n° 08 : Commission nationale du débat public
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 211 133 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -3782,7 +3661,6 @@ Les activités correspondant à l’action ont, pour finalités, d’animer et s
 - elle encourage l'utilisation des énergies alternatives et renouvelables, nécessaires pour réduire les émissions de gaz à effet de serre, qui favorisent de surcroît le développement local et l'emploi.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Aux côtés de l'Etat, l'ADEME agit en direction de tous les acteurs concernés par la lutte contre le changement climatique:
 
@@ -3815,14 +3693,12 @@ L’instrument diplomatique permet à la France de préconiser, avec l’Europe,
 L’instrument du droit et la production juridique et réglementaire, sur lesquels s’appuie l’action des polices administrative et judiciaire sont des leviers majeurs au service de l’action du MEDD en vue de faire respecter la protection de l’environnement et les conditions d’un développement durable. Les activités correspondant à l’action ont, pour finalités, de participer au renforcement de la qualité de la réglementation et des normes juridiques et à l’amélioration de leur application par les services chargés des polices administratives et les personnels habilités au constat des infractions. La qualité de la réglementation sera accrue pour améliorer sa lisibilité, son applicabilité comme sa sécurité juridique. La transposition des directives communautaires doit être une occasion privilégiée de mettre en œuvre ces orientations au-delà du seul respect des délais. Une charte de la qualité de la réglementation a été élaborée et publiée en 2004. Elle fixe des indicateurs permettant d’apprécier l’efficacité des actions entreprises. L’effort porte aussi sur la coordination, l’animation et le soutien aux services chargés des diverses polices spéciales. Celles-ci, regroupées sous le vocable de « police de l’environnement », concourent à des objectifs communs : préservation de la santé et de la sécurité publiques, des milieux, des ressources, des espaces, des espèces et réglementation de leur exploitation. Les services chargés d’appliquer les politiques du ministère sont très nombreux. Il est important de veiller à la mise en œuvre cohérente des réglementations environnementales par l’administration déconcentrée et les établissements publics. Ces polices doivent également bénéficier d’un renforcement de leurs moyens (cf. programmes « Prévention des risques et lutte contre les pollutions » et « Gestion des milieux et biodiversité »). L’inspection des services doit être conduite sur place et sur pièces, afin de vérifier le respect des législations environnementales. Les rapports sont rendus publics, notamment sur le site Internet du ministère, dans l’esprit de la convention d’Aarhus (1998). ACTION n° 05 Management et soutien
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 211 135 -->
 
 90,2 %
 
 Les activités correspondant à l’action ont trait aux fonctions de management et de soutien. Elles accompagnent l’ensemble des actions conduites par le MEDD : support, qualité, coordination et contrôle, pour une sécurité et une efficacité optimales. Elles concernent, en premier lieu, les ressources humaines, afin de pouvoir assurer le meilleur emploi des compétences et l’adéquation entre profil et fonctions, pour l’ensemble des emplois du service public de l’environnement. En effet, les différents programmes et actions relevant du ministère mobilisent des personnels qui appartiennent à des ministères, de corps et de métiers différents et qui sont répartis sur des emplois diversifiés. Dans le cadre d’une bonne gestion prévisionnelle des effectifs, des emplois et des compétences, les services en charge de ces politiques doivent bénéficier de la ressource humaine adaptée en quantité comme en qualité afin que les agents y trouvent, en retour, la satisfaction de leur investissement et de leurs aspirations personnelles. La gestion des ressources humaines du MEDD doit ainsi être parfaitement orchestrée avec les ministères partenaires (Équipement, Agriculture, Industrie, Santé), avec lesquels cette gestion est partagée. Au niveau de cette action, sont inscrits les effectifs sous plafond d’emplois et les crédits correspondants de la masse salariale. Ce dispositif permet de mettre en œuvre les conventions de gestion avec ces ministères. Cette action est également détaillée pour répartir, de façon indicative, les emplois et la masse salariale entre les quatre programmes du MEDD (structuration en miroir). En deuxième lieu, les activités concernent la formation professionnelle. Elles portent, en troisième lieu, sur l’amélioration de l’exercice de la tutelle et le développement du dialogue de gestion avec l’ensemble des opérateurs publics et les services déconcentrés de l’État. La complexité des initiatives et des opérations du MEDD dans le cadre de la mission écologie et développement durable exige, en effet, un pilotage précis des différents acteurs et partenaires pour assurer la cohérence des politiques publiques. Elles visent également, en quatrième lieu, à assurer une mise en place des crédits au rythme des besoins et à renforcer la fiabilité de la chaîne de la dépense. La mise en œuvre des politiques publiques de l’environnement implique, en effet, de déléguer des crédits à environ 400 ordonnateurs secondaires réguliers et jusqu’à 600, si l’on prend en compte l’ensemble des acteurs occasionnels. Aussi, il convient non seulement d’effectuer une bonne programmation des crédits mais encore d’en suivre l’utilisation dans une gestion sécurisée et transparente de la trésorerie et du budget. L’évaluation de la mise en œuvre optimale des politiques dont a la charge le MEDD et de la réalisation de l’ensemble de ses projets en matière de performance du management et de la gestion repose sur l’efficacité du dispositif d’inspection générale. Un système de contrôle de gestion interne à l’administration est également mis en place en 2005. L’Institut de formation de l’environnement (IFORE) coordonne et renforce les formations pour accroître les compétences de l’ensemble des agents du service public de l’environnement.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## ACTION n° 06 Information et communication
 
@@ -3851,12 +3727,10 @@ Les activités développées aux fins d’amélioration de l’efficience des po
 La Commission nationale du débat public (CNDP) est une autorité administrative indépendante, dont les moyens sont hébergés budgétairement par le MEDD depuis le 1er janvier 2004 et pour laquelle une action a donc été spécifiquement prévue dans le programme. Du fait du statut de la CNDP, le responsable du programme ne peut, en aucune façon, s’engager en lieu et place de son Président. L’action a donc pour seule vocation de permettre d’identifier le budget attribué à la CNDP, tenu hors de tous les mouvements de fongibilité pouvant intervenir au sein du programme.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 211 137 -->
 
 La CNDP est chargée de veiller au respect de la participation du public au processus d’élaboration des projets d’aménagement ou d’équipement d’intérêt national, dès lors qu’ils présentent de forts enjeux socio-économiques ou ont des impacts significatifs sur l’environnement ou l’aménagement du territoire. Elle organise des débats publics et mène une activité de conseil auprès des maîtres d’ouvrage et des autorités publiques. Elle veille en outre au respect des bonnes conditions d’information du public durant la phase de réalisation des projets dont elle a été saisie, jusqu’à la réception des équipements et travaux. Aucun objectif n’est mentionné car, la CNDP ne pouvant s’autosaisir, son activité dépend entièrement de l’initiative des maîtres d’ouvrage ou des autres autorités qui peuvent la saisir.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3886,7 +3760,6 @@ Cet indicateur permet de mesurer l’efficacité socio-économique d’une mesur
 Parmi les priorités fixées par le plan climat coordonné par le MEDD, l’utilisation rationnelle de l’énergie et le soutien aux énergies renouvelables relèvent d’une évolution des choix d’investissement et de production des entreprises, des comportements et des modes de consommation des citoyens et des partenariats noués avec les collectivités territoriales. L’État confie à l’ADEME, opérateur de l’action, le soin de réaliser des activités de sensibilisation, de conseil, de formation ; de financer des aides à la décision, des opérations de démonstration ou exemplaires, des investissements et des plans d’actions territoriaux concourant à la lutte contre le changement climatique ; de susciter l’utilisation rationnelle de l’énergie et le recours aux énergies renouvelables. Précisions méthodologiques : L’indicateur rapporte à la quantité de tonnes (CO2 ou équivalent pétrole) évitées pendant la durée de vie des équipements, le montant total des aides publiques consenties par l’Ademe et ses partenaires (régions ou départements) aux maîtres d’ouvrage pour la réalisation de leurs investissements. En matière d’utilisation rationnelle de l’énergie (URE), le numérateur totalise les aides à la décision des entreprises ; le dénominateur cumule les tonnes équivalent pétrole (tep) évitées par les investissements générés. Selon une méthodologie analogue appliquée aux aides aux équipements en solaire thermique des logements collectifs, est évalué le montant en euro de l’aide publique totale à la tonne de CO2 évitée. Source : Ademe. OBJECTIF n° 2 : Intégrer la dimention environnementale dans les politiques publiques par la connaissance et la capacité d’expertise environnementales (du point de vue du citoyen)
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 211 139 -->
 
 Cet objectif répond aux besoins croissants d’un pilotage fin des politiques publiques, au niveau local, national et dans les négociations internationales. Ces données participent également à l’alimentation d’un débat public transparent et démocratique, dans le respect des engagements de la France vis-à-vis de la Convention d’Aarhus (accès du public à l’information environnementale). La qualité et la disponibilité dans les délais des données permettent également à la France d’honorer ses engagements vis-à-vis de l’agence européenne de l’environnement (AEE).
 
@@ -3921,7 +3794,6 @@ Cet indicateur permet de mesurer la fonction de garant environnemental. Cette de
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Précisions méthodologiques : L’indicateur indique le pourcentage du public considérant que son comportement individuel a un impact très important sur l’amélioration de l’environnement. Source: CSA, Les Français et l’environnement : baromètre semestriel de la communication gouvernementale. OBJECTIF n° 3 : Améliorer les délais d’élaboration et la qualité de la réglementation environnementale nationale, communautaire et internationale (du point de vue du citoyen)
 
@@ -3950,7 +3822,6 @@ Directive X arrivant à échéance en novembre 2004 non transposée au 31/12/06 
 Précisions méthodologiques : Questions fermées appelant une réponse du type « tout à fait d’accord », « plutôt d’accord », « plutôt pas d’accord » et « pas du tout d’accord » sur des propositions relatives à la présence du MEDD dans les débats internationaux, sa capacité à proposer... et des questions ouvertes portant sur la citation de manifestations passées au cours desquelles le MEDD aurait particulièrement bien contribué ou insuffisamment contribué au renforcement de l’influence de la France à l’international. Source: enquête annuelle menée en janvier/février par un prestataire auprès d’une centaine de partenaires institutionnels (autres ministères, établissements publics, correspondants des institutions internationales partenaires et des autres ministères en charge de l’environnement) et non institutionnels du MEDD en matière d’action internationale.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 211 141 -->
 
 ## OBJECTIF n°4 : Optimiser la gestion des personnes et des moyens du service public de l’environnement (du point de vue de l’usager et du contribuable)
 
@@ -3977,7 +3848,6 @@ Il s’agit d’un indicateur qui mesure la performance de la gestion des ressou
 Cet indicateur permet de piloter les choix d’investissement et d’achats et, à terme, de maîtriser les dépenses, notamment les factures énergétiques et de réduire les coûts de fonctionnement. Les achats répondant aux normes de haute qualité environnementale permettront des retours sur investissement et la baisse du coût moyen de fonctionnement. Précisions méthodologiques : L’indicateur se calcule chaque année en cumulant l’ensemble des moyens de fonctionnement courant en titre 3 et hors transfert ICPE (dépenses immobilières, de logistique, de téléphonie et d’informatique) et en les rapportant aux ETPT du MEDD (hors ETPT DRIRE et DDSV). Source : MEDD.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -4021,7 +3891,6 @@ Cet indicateur permet de piloter les choix d’investissement et d’achats et, 
 Remarque méthodologique : la ventilation des crédits par catégorie d’emploi, telle que figurant au tableau ci-dessus, inclut les dépenses correspondant aux prestations sociales et allocations diverses. Le programme 211 du MEDD comprend 3 775 ETPT, dont 1 819 ETPT de catégorie A, 987 ETPT de catégorie B et 969 ETPT de catégorie C.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 143 -->
 
 ## HYPOTHÈSES DE SORTIES
 
@@ -4054,7 +3923,6 @@ Plusieurs modes de recrutement peuvent être envisagés à partir des corps des 
 Le GVT positif est estimé en moyenne pour l’ensemble des ministères partenaires à 1,75 %. La méthode de calcul appliquée au MEDD consiste à retenir le GVT positif de référence de chaque ministère partenaire. Le GVT négatif, estimé à – 0,55 % conduit à retenir, pour 2007, un GVT solde de 1,2 %.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## ÉLÉMENTS SALARIAUX
 
@@ -4099,7 +3967,6 @@ L’effectif est constitué du plafond de 3 717 ETPT autorisé en 2006 auxquel s
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 145 -->
 
 Le schéma budgétaire retenu par le ministère conduit à un pilotage de la politique de recrutement, de la masse salariale et des emplois au sein du programme 211 « Conduite et pilotage des politiques environnementales et développement durable ». Les premiers éléments de l’enquête, en cours de réalisation , permettant une estimation de la ventilation des effectifs réels au 1er janvier 2006 (ETP) par programme, conduit notamment à la répartition suivante et que précisera la comptabilité d’analyse des coûts (CAC) :
 
@@ -4118,7 +3985,6 @@ Le schéma budgétaire retenu par le ministère conduit à un pilotage de la pol
 En ce qui concerne les crédits d'action sociale, d'hygiène et de sécurité et de médecine de prévention, les crédits inscrits au titre 2, au projet de loi de finances 2007, s'élèvent à 128 783 €. Il s'agit du paiement des prestations facultatives d'action sociale versées aux agents ainsi que les frais de consultations médicales. Sont ainsi prévues, au titre de l'action sociale, les allocations aux enfants handicapés, aux parents (dont l'aide à la scolarité), les aides matérielles (secours non remboursables et prêts), tant en administration centrale - y compris pour couvrir les demandes des personnels des services à compétence nationale (SCHAPI et IFEN) qu'en services déconcentrés.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -4153,7 +4019,6 @@ Les crédits de fonctionnement courant de cette action couvrent les frais liés 
 - à la mise en œuvre du dispositif de reconnaissance et d’évaluation des projets territoriaux de développement durable (en particulier les agendas 21 locaux) faisant référence aux objectifs de la SNDD pour un montant total de 320 000 € en AE-CP dont 10 000 € permettant de compléter la mise au point de modules de formation, 10 000 € pour l’organisation d’un forum de présentation et 300 000 € destinés à la mise en place de ce dispositif de reconnaissance correspondant en moyenne à l’examen de150 dossiers en 2007 (2 journées d’étude par dossier) ;
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 147 -->
 
 - à l’éducation à l’environnement pour un développement durable (action 1 C de la SNDD) : 220 000 € en AE et CP. En appui aux actions menées par la communauté éducative, les pôles « environnement et développement durable » facilitent une meilleure prise en compte des enjeux environnementaux et de développement durable dans les actions d’éducation et de formation initiale et continue ;
 
@@ -4185,7 +4050,6 @@ Les crédits d’intervention de cette action couvrent les frais liés à l’an
 Les crédits d’intervention de cette action comprennent les crédits dédiés au partenariat associatif 4 394 451 € en AE=CP. Ces crédits sont attribués sous formes de subventions à des associations œuvrant à la prise en compte des enjeux environnementaux du développement durable, ancrées dans la société civile et dont l’action s’appuie au moins en partie sur le dynamisme de bénévoles. Sont ainsi soutenus des projets :
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - destinés à l’information des citoyens et à leur participation à un débat public ouvert et de qualité notamment dans les domaines de la préservation de la diversité biologique, du réchauffement climatique, de la maîtrise de l’énergie, de l’urbanisme et des transports, de la qualité de l’eau ainsi que des risques naturels et industriels ;
 
@@ -4205,7 +4069,6 @@ Les crédits d’intervention de cette action comprennent les crédits dédiés 
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 149 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4264,7 +4127,6 @@ Les crédits d'investissement concernent principalement la poursuite de la réno
 Ces crédits sont destinés à financer des observations relatives à la connaissance des sols et menées en partenariat avec le ministère chargé de l'agriculture et l'Institut national de la recherche agronomique (INRA) dans le cadre du
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p150-t201 pages=150 -->
 - **Titre** : Groupement d’intérêt scientifique Sol. Les crédits 2007 traduisent en base budgétaire un redéploiement interne de crédits effectué en gestion 2006. ACTION n° 03 : Action internationale
@@ -4312,7 +4174,6 @@ Les crédits de fonctionnement courant de cette action servent à conduire des a
 Les crédits d’intervention sont caractérisés de la façon suivante :
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 151 -->
 
 - élaboration des positions du MEDD sur les dossiers internationaux traitant d’environnement et de développement durable (350 000 € en AE-CP) : travaux liés à la création d’une Organisation des Nations Unies pour l’environnement (ONUE) et appui apporté à l’Institut du développement durable et des relations internationales (IDDRI) ;
 
@@ -4352,7 +4213,6 @@ Les crédits de fonctionnement courant de cette action visent à améliorer la q
 - Les travaux de codification du droit de l’environnement : 70 000 € (en titre 3, AE=CP)
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Ces travaux nécessitent l’administration d’une base de données par un logiciel dit de codification. L’achèvement du code de l’environnement en 2007 impose de moderniser le suivi et la mise à jour de ce texte riche de plus de 5 000 articles et appelé à être constamment modifié dans les années à venir.
 
@@ -4386,7 +4246,6 @@ Ces travaux nécessitent l’administration d’une base de données par un logi
 Fonctionnement des services centraux et déconcentrés : 10 250 741 AE/CP: Ce poste couvre les dépenses à la personne. En administration centrale, il s’agit des frais de déplacement, importants du fait des très nombreuses conventions internationales à suivre, des frais de correspondance, de reprographie, les achats de fournitures de bureau, de mobilier, etc. Après les efforts conduits ces dernières années sur la maîtrise des consommations de fluides par substitution d’équipements, l’accent est mis sur l’évolution des comportements individuels (consommations électriques, impressions) et l’optimisation des déplacements. Avec une dépense de 4.065.471 €, le coût par agent est de 4.765 € avec une part significative du poste transport, près de 25 % du total. Pour les services déconcentrés, la dotation est répartie au prorata des effectifs, modulée par la distance et le coût de la vie en ce qui concerne les DOM. Les dépenses de parc automobile pèsent significativement en raison du caractère interdépartemental des DIREN. La dépense totale est de 6.185.000 €, intégrant l’impact de l’accroissement des effectifs. Frais de fonctionnement de l’inspection des installations classées : 10 983 643 € AE-CP : Ils correspondent aux contrôle des installations classées pour la protection de l’environnement opéré par le réseau des DRIRE et des DDSV pour le compte du MEDD.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 153 -->
 
 Remboursement de personnels mis à disposition : 3 369 813 € en AE= CP : 1 480 000 € en AE et en CP s’agissant de personnels de la Poste et 1 889 813 € en AE et en CP s’agissant d’autres personnels. Frais de formation des agents du service public de l’environnement 2 345 790 € en AE et 1 990 747 € en CP Formation initiale des agents techniques de l’environnement (dépenses obligatoires). Cette formation sera organisée pour partie seulement sur l’année budgétaire 2007. Elle concernera trois groupes de stagiaires. La dépense s’élèvera à 160 000 € en AE et 70 000 € en CP.
 
@@ -4417,7 +4276,6 @@ Il s’agit d’une part des formations régionales sur la prévention du conten
 - Langues : 45 000 € en AE = CP.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - Crédits attribués aux DIREN : 150 000 en AE = CP. Il s’agit de crédits destinés à l’organisation au niveau régional d’actions de formation s’inscrivant dans les priorités gouvernementales : éco-responsabilité et développement durable, aide à l’élaboration de plan de formation, de projet de service, etc. Subventions à des associations au titre de l’action sociale : 910 613 € en AE-CP : En administration centrale, 276 000 € (AE=CP) au titre de la restauration collective et 100 000 € (AE=CP) au titre des loisirs, du sport et de la culture et 30 000 € (AE=CP) au titre de l’aménagement des postes handicapés. En services déconcentrés, 249 413 € (AE=CP) au titre de la restauration collective et 180 000 € (AE=CP) au titre des loisirs, du sport, de la culture et des associations. Frais liés au pilotage de la gestion des ressources humaines, à la médecine de prévention et à l’hygiène et à la sécurité : 75 200 € en AE-CP : En administration centrale, 19 200 € (AE=CP) pour la médecine de prévention au sein du SCHAPI (2 500 €, AE=CP) et de l’IFEN (3 500 €, AE=CP), pour la mise en conformité du matériel et du cabinet médical, pour les soins pharmaceutiques et la gestion de la médecine de prévention (7 000 € en AE=CP) et pour des campagnes de prévention (6 200 € en AE=CP). En services déconcentrés, 56 000 € (AE=CP) au titre de la médecine de prévention, de la mise en conformité de matériels et de bâtiments, de l’organisation du dialogue social (membres des comités d’hygiène et de sécurité et des comités hors formation), de l’organisation des relevés d’amiante (action nationale de la Fonction publique) ou de la mise au point de campagnes et plans de prévention. Organisation des concours de techniciens de l’environnement et d’agents techniques de l’environnement :
 
@@ -4438,7 +4296,6 @@ Dans un contexte de réforme de l’organisation territoriale de l’État, nota
 La croissance rapide des loyers et l’augmentation du coût des fluides liée à la crise de l’énergie ont accéléré la recherche d’économies sur ce type de dépense. Le non-renouvellement d’un bail, la réduction de certaines surfaces annexes louées permettent de maîtriser les évolutions pour 2007. Le regroupement d’implantations dispersées sur un seul site parisien, moins onéreux, est à l’étude dans le cadre du PDSI. Le ratio surface par agent est stable, à 36 m². L’ensemble des dépenses de l’administration centrale s’élève à 4.096.000 €, soit une moyenne de 4.802 €/agent. L’impact du regroupement et du transfert vers des locaux plus fonctionnels de trois DIREN permet de réduire  la croissance des dépenses. Les coûts de location sont stabilisés en 2007 et les performances énergétiques des nouveaux locaux permettent de faire face à l’envolée du prix des fluides. Sur un total de 7.000.000 €, les loyers et charges connexes s’élèvent à 5.662.000 €. Hors surfaces annexes (archives, garages, etc.), la surface par agent est de 26,3 m². Ce poste couvre également les crédits inscrits au titre du loyer budgétaire de l’administration centrale du ministère : 5 120 000 € AE-CP. Ce montant correspond au produit de la valeur vénale du bâtiment (140 000 000 €) par son niveau d’occupation (69%) avec un taux de marché (déterminé avec les services du MINEFI à 5,3 % : rendement du locatif en Ile-de-France, déduction faite des travaux d’entretien et de la marge du propriétaire). 40 M€ en AE sont inscrits au titre des frais engendrés par le déménagement du ministère, conséquence du projet d’installation de la maison de la Francophonie sur le même site (20 avenue de Ségur, 75007 Paris). Ils sont destinés à couvrir les coûts de déménagement, d’installation, de location et de fonctionnement du site de relogement du MEDD.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 155 -->
 
 ## DÉPENSES D’INFORMATIQUE
 
@@ -4468,7 +4325,6 @@ Les crédits d’investissement traduisent une augmentation significative autour
 - l’acquisition de logiciels et de référentiels permettant de satisfaire les obligations de mise à disposition des données environnementales prévues par la convention d’Aarhus, la charte de l’environnement (art. 7) et les textes pris pour leur application. Ces deux dernières actions se dérouleront sur plusieurs années. Aussi est-il prévu 3.811.519 € d’AE et 1.328.432 € de CP.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p156-t151 pages=156 -->
 - **Titre** : ACTION n° 06 : Information et communication
@@ -4494,7 +4350,6 @@ Les crédits d’investissement traduisent une augmentation significative autour
 Le ministère poursuivra en 2007 les efforts entrepris dans le domaine de l'édition pour un budget de 445 000 €. Outre le journal papier Écologie et développement durable (18 500 abonnés) du MEDD, de nombreuses publications sont prévues pour expliquer les missions du ministère, son organisation, ses programmes et ses actions. Bien sûr, le site Internet continuera à être un média privilégié pour sa réactivité et sa richesse. Par ailleurs, le MEDD va mener en 2007 pour 355 000 € des actions de communication sur ses thématiques en direction notamment du grand public : la Semaine du développement durable, grand rendez-vous national autour du développement durable, qui permet au public de mieux appréhender cette nouvelle notion ; la Semaine européenne de la mobilité qui incite du 16 au 22 septembre les citoyens à adopter de nouveaux modes de déplacement au vu des grands enjeux environnementaux comme le changement climatique ou la pollution de l'air ; « les Rendez-vous de l'écologie », « les Expos de l'écologie » et « les Écrans de l'écologie », autant de rencontres régulières sur les thèmes de l'écologie et du développement durable qui permettent au grand public de débattre avec une personnalité, de visiter le travail d'un artiste et de visionner des documentaires…L'appui en communication aux services déconcentrés s'élèvera à 480 000 €. Il leur permettra de mener des opérations spécifiques mais aussi de relayer au plan local les grandes actions de communication nationales. Pour 387 000 €, le ministère continuera à mettre à disposition de son personnel de nombreuses informations via des abonnements aux revues spécialisées et à la presse nationale quotidienne ou l'achat d’ouvrages, via la réalisation d'un panorama de presse quotidien et via l’élaboration du baromètre gouvernemental semestriel sur les sujets environnementaux. La communication accompagnera les politiques menées par le MEDD en mettant en valeur les priorités définies par la ministre et son cabinet. Le ministère sera présent sur trois salons pour 265 000 € : salon de l'Agriculture, salon des Maires et des Collectivités locales et salon Pollutec. Ces trois grands salons permettent de toucher respectivement les agriculteurs et le grand public, les élus et les professionnels de l’environnement des entreprises. En 2007, le ministère de l’écologie et du développement durable (MEDD) va, pour 100 000 €, poursuivre sa politique de mise en réseau des différents centres de documentation du ministère et des directions régionales de l’environnement (DIREN). Il s'agira de mettre en place le système d'information documentaire ministériel. L'objectif final est de mettre à disposition du public l'ensemble du fonds documentaire du MEDD via une interface web. Enfin, le ministère poursuivra avec 25 000 € la professionnalisation des agents placés sur des fonctions de documentation et de communication tant en centrale qu'en services déconcentrés ou en établissements publics, en animant les réseaux de chargés de documentation, de chargés de communication et de webmestres via l'organisation de séminaires et de formations communes.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 157 -->
 
 <!-- tableau id=p157-t164 pages=157 -->
 - **Titre** : ACTION n° 07 : Evaluation et expertise
@@ -4520,7 +4375,6 @@ Le ministère poursuivra en 2007 les efforts entrepris dans le domaine de l'édi
 Les crédits de fonctionnement courant de cette action sont destinés à maintenir la capacité financière du ministère à financer des études et à pérenniser le fonctionnement opérationnel d’instances indispensables à la préservation d’une intelligence économique et scientifique dans le domaine environnemental en France. Ces crédits correspondent à 3 273 350 € en autorisations d'engagement (AE) et en crédits de paiement (CP). Ils sont consacrés aux opérations suivantes : 1 900 867 € en AE-CP. : études d’impact, actions d’information du public relatives à la prise en compte de l’environnement dans les secteurs de l’agriculture, de l’énergie, des transports et de l’utilisation des sols ; mise en œuvre de la directive Plan-programme, élaboration du schéma directeur régional d’Ile de France (SDRIF), des schémas d’aménagement régionaux (SAR) Martinique et Guadeloupe, du Plan d'aménagement et de développement durable de la Corse, évaluation des programmes opérationnels des DOCUP et des CPER. Comme l'a souligné l'OCDE dans son rapport sur les performances environnementales de la France, et alors que les problèmes à résoudre se déplacent vers les pollutions diffuses de l’air, de l’eau ou de la production de déchets, du retard a été pris dans le recours aux instruments « économiques », ceux-ci présentant le meilleur rapport coût-efficacité. En effet, ils responsabilisent  les pollueurs en leur faisant internaliser, par un signal-prix, les coûts des dommages qu’ils occasionnent aux autres agents (éco-fiscalité et marchés de permis comme cela a été constaté avec la mise en œuvre du Plan national d’allocation des quotas (PNAQ)). Il convient donc de préserver la capacité d’étude du ministère si l’on veut assurer l’essor de ces dispositifs : 10 études à coût moyen de 50 000 €  soit 500 000 € en AE et en CP; documentation et publications : 48 083 € (AE=CP). Le développement de la formation des commissaires enquêteurs, en liaison avec la réforme des enquêtes publiques (deuxième loi d’habilitation de simplification du droit), nécessite deux sessions de formation par direction régionale de l’environnement (DIREN), d'un montant moyen de 3 000 euros (3 000 euros x 26 x 2) soit environ 156 000 € (AE=CP). La gestion du fonds d'indemnisation des commissaires enquêteurs (décret n° 2002-1341 du 5 novembre 2002) est assurée par la Caisse des dépôts et consignations. Une convention entre le ministère et la Caisse prévoit le versement à celle-ci de 500 000 € (AE=CP) en rémunération de cette activité. Le fonctionnement de deux instances est inscrit dans l'action : le Comité de la prévention et de la précaution (CPP), créé par arrêté du 30 juillet 1996, chargé d'une fonction de veille et d'alerte sur des questions d'environnement susceptibles d'avoir des incidences sur la santé humaine ; le Conseil scientifique du patrimoine naturel et de la biodiversité (CSPNB), créé par arrêté du 26 mars 2004, chargé d'une fonction de veille, de conseil, d'alerte et de réflexion prospective sur l'ensemble des questions scientifiques concernant le patrimoine naturel, terrestre et aquatique ; il permet d'apporter une expertise rigoureuse sur ces sujets sources de nombreux conflits. Frais de réunion de ces deux instances et organisation de conférences : 88 400 € (AE=CP) ; rapports d'analyses, publications : 80 000 € (AE=CP).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p158-t179 pages=158 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4564,7 +4418,6 @@ Les crédits d'intervention de cette action sont destinés à la constitution de
 Les crédits de fonctionnement courant de cette action couvrent les besoins de la Commission nationale du débat public (CNDP). L’année 2007 devrait voir le nombre de saisines et donc de débats menés par la CNDP sensiblement égal à celui de 2006. Le budget demandé pour 2007 doit d’abord couvrir des charges liées aux débats dont le coût, en prévoyant en 2007 l’ouverture de nouveaux débats et la poursuite des débats non clos en 2006, est estimé à 306 800 euros (AE=CP), dont 100 000 € de frais de déplacements CPDP et 206 800 € d’expertises complémentaires (4 x 51 700 €). Le fonctionnement de la CNDP représente également un coût de 100 000 € pour les publications (ex : le rapport annuel), 80 000 € pour les actions de pédagogie et de méthodologie de la commission, 25 000 € pour les déplacements et 96 517 € pour le fonctionnement courant de la commission.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 159 -->
 
 ## DÉPENSES D’IMMOBILIER
 
@@ -4579,7 +4432,6 @@ La CNDP est hébergée par le ministère de l’écologie et du développement d
 (*) Rappel : A l’ouverture de la gestion 2006, le montant des engagements pris au titre des autorisations d’engagement des années antérieures s’élevait à : 26.741.472 €. En 2007, 40 000 000 € sont inscrits en AE au titre des frais engendrés par le déménagement du ministère, conséquence du projet d’installation de la maison de la Francophonie sur le même site.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 OPÉRATEURS PLF 2007 -->
 
 # OPÉRATEURS
 
@@ -4597,7 +4449,6 @@ La CNDP est hébergée par le ministère de l’écologie et du développement d
 OPERATEUR PRINCIPAL : ADEME (Agence de l’environnement et de la maîtrise de l’énergie) L’ADEME intervient au niveau de l’action 1 « développement durable » du programme 211. Les 10 000 000 € (AE-CP) versés à l’ADEME par le programme 211 sont destinés à couvrir une partie de ses frais de fonctionnement. Ces crédits doivent soutenir l’action de l’ADEME dans ses opérations de lutte contre le changement climatique, plus spécialement en matière d’utilisation rationnelle de l’énergie et d’énergies renouvelables. Pour le MEDD, l’ADEME est opérateur principal du programme 181 (prévention des risques et lutte contre les pollutions) de la mission écologie et développement durable et fait l’objet d’une présentation détaillée (dont les emplois) au sein de ce programme.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable ANALYSE DES COÛTS Programme n° 211 161 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4676,7 +4527,6 @@ ET DES POLLUTIONS
 ET DES POLLUTIONS
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 ANALYSE DES COÛTS PLF 2007 -->
 
 <!-- tableau id=p162-t168 pages=162 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -4719,7 +4569,6 @@ Le MEDD a fait le choix de ne disposer d’actions comportant des crédits de so
 - pour les crédits de titre 2, trois critères supplémentaires se rajoutent : la faiblesse du plafond d’emplois total concerné, la très forte disparité des corps et statuts représentés en son sein et le mode de gestion très particulier du MEDD, qui relève de ses ministères partenaires pour disposer d’effectifs et en faire assurer la paye, en leur transférant les crédits ad hoc ; l’ensemble de ces raisons ont donc milité pour assurer une gestion centralisée du plafond d’emploi et de la masse salariale au niveau de l’action « management et soutien », seule garantie pour qu’elle puisse être réalisée de manière sûre et performante ;
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2007 Conduite et pilotage des politiques environnementales et développement durable ANALYSE DES COÛTS Programme n° 211 163 -->
 
 - la troisième raison concerne les crédits du partenariat associatif et de la communication : dans les deux cas, les thématiques embrassées sont larges et la planification doit rester modulable, pour optimiser la gestion ou saisir les opportunités maximales ; dans ce cas, le recours à la concentration des moyens et à la comptabilité d’analyse des coûts - permettant de traduire une programmation prévisionnelle et rendre compte au plus juste de la consommation effective des crédits - est préférable à une ventilation budgétaire figée des moyens a priori. Pour autant, le programme « Conduite et pilotage des politiques environnementales et développement durable » est aussi, pour partie, un programme de politique. Le déversement des actions précédemment citées se fait donc aussi pour partie sur les actions de politique ou d’état-major du programme. Ainsi, l’action « développement durable » est également action de politique, alors que l’action « management et soutien » est également action d’état-major. Pour ces raisons, ces actions ne se déversent donc que partiellement, alors que le déversement de l’action « information et communication » est intégral. Par ailleurs, l’action « Commission nationale du débat public », compte tenu du caractère d’autorité indépendante de cette structure, dispose de ses propres moyens de soutien et n’entre pas dans le périmètre de l’analyse des coûts. Modalités de rapprochement et de ventilation des dépenses de fonction de soutien dans les actions. Les déversements du programme « Conduite et pilotage des politiques environnementales et développement durable » sur les programmes « Prévention des risques et lutte contre les pollutions », « Gestion des milieux et biodiversité » et « Recherche dans le domaine des risques et des pollutions » (MIRES), ainsi que sur ses propres actions de politique ou d’état-major, sont de trois ordres :
 
@@ -4734,7 +4583,6 @@ Le MEDD a fait le choix de ne disposer d’actions comportant des crédits de so
 Le programme « Conduite et pilotage des politiques environnementales et développement durable » représente 46,17% des crédits de paiement et fonds de concours de la mission « Ecologie et développement durable » (32,85% en ajoutant au périmètre ministériel les crédits du programme de recherche). En termes de dépenses prévisionnelles complètes, il ne représente plus que 27,96% de ses crédits initiaux. Il correspond alors à 10,22% de la mission et à 7,71% l’ensemble des 4 programmes du MEDD. Les crédits du programme ont par ailleurs fait l’objet (pour 15,18%) d’un déversement interne. Les 228 643 430 € de déversements externes (essentiellement en lien avec la ventilation opérationnelle des ETPT du MEDD) concernent à 63,13% le programme « Prévention des risques et lutte contre les pollutions », à 35,56% le programme « Gestion des milieux et biodiversité » et à 1,31% le programme « Recherche dans le domaine des risques et des pollutions » (MIRES). La dépense prévisionnelle complète du programme évolue de +22,67% par rapport à 2006. Ceci s’explique essentiellement par le renforcement des crédits propres du programme, notamment de l’action «Développement durable » pour l’ADEME (10 000 000 €). En outre, en application d’une recommandation du CIAP, les crédits correspondants aux fonctions d’état major (7 579 851 €), qui avaient été déversés dans le cadre de la LFI 2006, sont désormais maintenus dans l’action « Management et soutien ».
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 ANALYSE DES COÛTS PLF 2007 -->
 
 ## Glossaire
 

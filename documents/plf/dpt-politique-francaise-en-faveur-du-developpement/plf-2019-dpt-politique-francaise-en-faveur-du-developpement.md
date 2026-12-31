@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Politique française en faveur du développement
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### POLITIQUE FRANÇAISE EN FAVEUR DU DÉVELOPPEMENT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique française en faveur du développement DPT LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -135,10 +132,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 Politique française en faveur du développement LA POLITIQUE TRANSVERSALE DPT 9 -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -171,7 +166,6 @@ La notion d’« apport de ressources » s’entend au sens d’un transfert fin
 ### La liste des organisations multilatérales éligibles à bénéficier de l’APD : http://bit.ly/liste-CAD-organisations-multi
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 11 -->
 
 ### Encadré n°2 : Où trouver les documents de cadrage stratégique de l’aide française
 
@@ -204,7 +198,6 @@ Le CICID marque également une inflexion significative du budget sur d’autres 
 - le renforcement de la contribution française au Partenariat mondial pour l’éducation (PME), qui atteindra 200 M€ sur 3 ans, comme l’a annoncé le Président de la République en février dernier lors de la conférence de reconstitution du PME au Sénégal. Sur la même période, l’AFD consacrera 100 M€ de subvention addition - nels au secteur de l’éducation de base pour renforcer l’effet de levier entre financement bilatéraux et multilaté - raux dans nos pays prioritaires et en cherchant à y valoriser l’expertise française ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - les montants alloués à la Facilité d’atténuation des vulnérabilités gérée par l’AFD (MINKA) seront doublés, pour atteindre 200 M€ par an d’ici à 2020 ;
 
@@ -229,7 +222,6 @@ L’évaluation et la transparence des dispositifs français de coopération int
 Le CICID de 2018 a validé la mise en œuvre d’une politique plus ambitieuse d’évaluation de l’aide, avec pour objectif une redevabilité accrue sur les résultats des projets et une meilleure prise en compte dans les nouveaux projets des enseignements tirés des évaluations passées. Le renforcement des synergies entre les services d'évaluation du MEAE et du ministère de l’Économie et des Finances, avec l’appui de l’AFD, devra contribuer à rendre l’aide plus efficace. Il sera par ailleurs fait rapport annuellement devant le CNDSI du résultat de ces évaluations.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 13 -->
 
 Le CICID a également décidé la création d’un observatoire des coûts de l’aide, visant à mieux mesurer et à rationaliser les coûts support et de gestion en fonction des canaux utilisés de l’APD. L’observatoire des coûts permettra une évaluation neutre des programmes de développement financés par la France et ses travaux permettront à terme de mieux définir ex-ante la pertinence des différents canaux, organismes et outils utilisés pour opérer notre l’aide.
 
@@ -252,7 +244,6 @@ En termes de cibles géographiques, la France intervient de manière différenci
 - dans les pays à revenu intermédiaire, la France s’appuie sur des prêts, dont elle se sert pour mobiliser d’autres apports financiers. Elle a développé une gamme d’instruments étendue avec des acteurs non-souverains, en particulier le secteur privé, les collectivités locales et les sociétés civiles.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### Encadré n°4 : La liste des pays prioritaires de l’aide française
 
@@ -293,7 +284,6 @@ Par ailleurs, la France a décidé de consacrer au moins 75 % de l’effort fina
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 15 -->
 
 ### Encadré n°5 : L’effort financier bilatéral de l’État
 
@@ -325,7 +315,6 @@ la suite desquelles l’État dédommage les institutions françaises telles que
 ### NB: Il est représenté ici uniquement les montants qui peuvent être ventilés, ce qui explique que le total est inférieur au total de l'APD brute française en 2016
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### CINQ GRANDES PRIORITÉS SECTORIELLES FIXÉES PAR LE CICID
 
@@ -346,7 +335,6 @@ Le CICID de 2018 a annoncé un réengagement significatif sur ce secteur au cour
 L’APD française dans le secteur de l’éducation représente 1,2 milliards d’euros d’engagements en 2017, soit 13 % des engagements bilatéraux d’APD nette totale.Les écolages en représentent la moitié. Le reste est constitué principalement d’actions de l’AFD et de bourses.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 17 -->
 
 ### La lutte contre le changement climatique
 
@@ -381,7 +369,6 @@ La France a fait le choix d’investir dans les fonds multilatéraux spécialis�
 La France s’est engagée lors de la dernière conférence de reconstitution des ressources du Fonds mondial (septembre 2016) à maintenir sa contribution à 1 Md$ sur le triennum 2017-2019. Elle reste ainsi, après les États-Unis, le deuxième financeur historique de l’organisation. La France est le premier bailleur d’UNITAID (chargé d’accélérer la réponse aux épidémies telles que le VIH/sida, la tuberculose et le paludisme, en déployant des innovations mieux adaptées, plus efficaces, et moins chères), avec environ 60 % des ressources cumulées depuis sa création en 2006. Sa contribution s’élève en 2017 à 80 M€. La France est le 6e bailleur de GAVI pour la période 2016-2020 (derrière le Royaume-Uni, la fondation Gates, la Norvège, les Etats-Unis et l’Allemagne), avec un engagement de 465 M€, à travers des mécanismes de financement innovants.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 La poursuite de cet effort financier est la concrétisation de notre engagement politique et stratégique au sein de ces fonds.
 
@@ -430,7 +417,6 @@ En matière d’eau et d’assainissement, les engagements d’APD ont atteint p
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 19 -->
 
 ### DES MOYENS FINANCIERS EN HAUSSE, DANS LE CADRE DE LA TRAJECTOIRE VERS UNE APD À 0,55 % DU REVENU NATIONAL BRUT D’ICI 2022
 
@@ -451,7 +437,6 @@ Les données définitives seront publiées par l’OCDE en décembre 2018.
 La France a enregistré en 2017 la plus forte hausse des États membres du comité d’aide au développement de l’OCDE (+16 %). Repartie à la hausse depuis 2015, l’aide française dépasse pour la première fois 10 Md€.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### Une remontée de l’aide française depuis 2015, qui dépasse pour la première fois 10 Md€ (APD française en Md€ et en % du RNB)
 
@@ -468,7 +453,6 @@ En 2017 – dernière année sur laquelle des données constatées sont disponib
 -l’APD financée par les taxes affectées (taxe sur les transactions financières, TTF, et taxe de solidarité sur les billets d’avion, TSBA). En 2017, elle représente 0,8 Md€ soit 8 % de l’aide française totale. A noter que sont ici pris en compte uniquement les montants comptabilisables en APD, c’est-à-dire décaissés par la France. Pour le FSD, ce montant est égal au montant des taxes perçues sur l’année ; pour l’AFD, il est inférieur, les dons projets de l’Agence étant généralement décaissés sur une période de 5 à 7 ans ;
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 21 -->
 
 -les autres programmes du budget de l’État et de ses opérateurs représentent 2,3 Md€. Ils comprennent en particulier les frais de formation en France d’étudiants issus de pays en développement (écolages), les frais d’accueil de réfugiés provenant de ces mêmes pays, ainsi que les travaux de recherche sur le développement, conduits notamment par l’Institut de recherche pour le développement (IRD) et le Centre de coopération internationale en recherche agronomique pour le développement (CIRAD) ;
 
@@ -497,7 +481,6 @@ Dans certains cas, seule une part de la dépense est comptabilisée, notamment p
 montant d’APD le montant total du prêt lors de son décaissement – alors que les crédits et le coût budgétaires sont généralement inférieurs, ne couvrant le plus souvent que la bonification d’intérêts ; (ii) et comptabilise en APD négative les remboursements – alors que, pour le budget de l’État ou de l’AFD, ceux-ci constituent des recettes permettant de couvrir le remboursement des ressources qui avaient été levées pour financer le prêt. Ils ne sont pas visibles sur la mission budgétaire APD.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### -le point de mesure de l’APD : celle-ci est comptabilisée lors du
 
@@ -530,7 +513,6 @@ La réforme du mode de comptabilisation à compter des opérations réalisées e
 - la poursuite de la capitalisation du fonds STOA de la Caisse des dépôts et consignations et de l’AFD.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 23 -->
 
 Ces prévisions doivent être utilisées avec précaution. Elles se fondent notamment sur les crédits de paiement du projet de loi de finances pour 2019 des différents programmes concourant à l’APD et sur les prévisions de prêts de l’AFD et du Trésor. Elles sont réalisées sur la base de l’état actuel des négociations en cours au Comité d’aide au développement (CAD) sur plusieurs aspects de la comptabilisation de l’aide (opérations de soutien au secteur privé, annulations de dettes notamment). Elles sont soumises à différents aléas, liés en particulier aux cycles projets de l’AFD, qui dépendent de l’évolution des conditions dans les pays partenaires, au taux de croissance du revenu national brut de la France, ainsi qu’à des évènements exogènes comme les annulations de dette, qui peuvent venir majorer l’APD l’année où elles se réalisent.
 
@@ -551,7 +533,6 @@ N.B. Pour les années 2016 et 2017, les données sont présentées selon l’anc
 N. B. Concernant la part de la taxe sur les transactions financières (TTF) affectée au développement, elle n’est pas chaque année intégralement comptabilisable en APD. En 2016,88 M€ ont en effet été consacrés à titre exceptionnel à remplir les engagements de paiement de bonifications de prêts à l’AFD. Or, ces dernières ne sont pas comptabilisables en APD afin de ne pas double-compter l’effort d’APD déjà mesuré à travers les prêts de l’AFD. En outre, une petit part des fonds n’ayant pas été décaissés à leur bénéficiaire final avant la fin de l’année, ils n’ont pu être comptabilisés qu’au titre de l’année 2017. De même, en 2017, la majorité de la part de TTF affectée directement à l’AFD n’a pas pu être versée par l’Agence à ses bénéficiaires finaux, les dons projets de l’AFD étant généralement décaissés en 5 à 7 ans.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### Encadré n° 9 : Où trouver des données sur l’APD française ?
 
@@ -574,7 +555,6 @@ Source : OCDE
 Les autres apports du secteur public (AASP) sont les flux financiers eux aussi opérés par les États ou le secteur public vers les économies en développement mais dont les termes ne respectent pas les conditions d’éligibilité pour être comptabilisé en APD. Il peut s’agir par exemple d’un prêt qui n’est pas suffisamment concessionnel. En France, en 2016, les AASP s’élevaient à -15 M€.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 25 -->
 
 Les financements privés comprennent : des flux de capitaux, dont les investissements directs étrangers (IDE) ; mais aussi les transferts de fonds des migrants. En France, en 2016, ces transferts de fonds des migrants en direction des pays en développement s’élevaient à 11,3 Md€ (source Banque mondiale).
 
@@ -599,7 +579,6 @@ Au total, l’impact sur le montant total d’APD d’un pays donneur variera se
 ### Retrouver le Trésor éco sur la réforme de la comptabilisation de l’APD : http://bit.ly/Trésor-éco-réforme-APD
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LES CANAUX DE TRANSMISSION DE L’AIDE
 
@@ -628,7 +607,6 @@ En 2017, 59 % de l’APD française a été allouée de manière bilatérale. L�
 La part de l’aide bilatérale baisse en 2018 du fait de la nouvelle méthode de comptabilisation des prêts. En effet, du fait de la chronique de prêts bilatéraux à l’AFD, il y a actuellement des volumes importants de décaissements par rapport aux remboursements. Le volume des prêts comptabilisé en APD était donc plus élevé avec la méthode en vigueur jusqu’en 2017 (décaissements moins versements) qu’avec la nouvelle méthode (comptabilisation de l’élément don de chaque versement).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 27 -->
 
 <!-- tableau id=p027-t129 pages=27 -->
 | 2017 APD bilatérale en Md€ 2 016 2 017 (régime transitoire) › Dons (hors annulations de dette) › Prêts bilatéraux | 2017 APD bilatérale en Md€ 2 016 2 017 (régime transitoire) › (i) Total des dons dont subventions de la mission APD (ii) Prêts nets (hors rééchelonnement de dette) Pour information: prêts bruts | 2017 APD bilatérale en Md€ 2 016 2 017 (régime transitoire) › 3 566 3 718 3 718 456 447 447 › 1 744 2 363 1 438 3 014 - - | Prévisions (nouvelle méthode) 2 018 2 019 › 3 960 3 996 506 666 › 1 700 2 250 |
@@ -664,7 +642,6 @@ Les activités pour compte propre de l’AFD sont financées à partir de trois 
 - du ministère des finances et des comptes publics (programme 110) : crédits de bonification d’intérêts pour les prêts aux États étrangers, permettant d’équilibrer les opérations financières de l’AFD consenties à des conditions plus favorables que celles du marché ; crédits permettant de financer les aides budgétaires globales, accordées sous forme de dons, et de rémunérer l'AFD pour la gestion de différents concours hors prêts (aides budgétaires globales, opérations de conversions de dettes, programme de renforcement des capacités commerciales, etc.) ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - du ministère de l’Europe et des affaires étrangères (programme 209) : crédits pour financer les dons-projets (en LFI 2017 : 353 M€ en AE et 323 M€ en CP) et la part AFD des C2D (en LFI 2017 : 53 M€ en AE=CP) ; à compter de 2010, la part de rémunération correspondant aux activités que l’AFD entreprend pour le compte du MEAE (en LFI 2017 : 36 M€ en AE=CP) ;
 
@@ -689,7 +666,6 @@ Ce dernier objectif se traduit par la promotion des priorités sectorielles fran
 Les participations et contributions de la France dans les institutions multilatérales de développement permettent d’y faire valoir les priorités géographiques et sectorielles françaises, en cohérence avec les objectifs poursuivis au niveau bilatéral.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 29 -->
 
 ### UNE AIDE AU DÉVELOPPEMENT QUI CONTINUE DE REPOSER POUR PARTIE SUR DES TAXES AFFECTÉES, QUE LE PROJET DE LOI DE FINANCES POUR 2019 VISE À RATIONALISER
 
@@ -716,7 +692,6 @@ Le projet de loi de finances pour 2019 réintègre cette part de TTF au sein de 
 La programmation de l’aide financée par les taxes affectées pour les années 2017 à 2019 est présentée dans le tableau ci-après.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p030-t135 pages=30 -->
 - **Titre** : RECETTES
@@ -764,7 +739,6 @@ La programmation de l’aide financée par les taxes affectées pour les années
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 31 -->
 
 ### RÉCAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -781,7 +755,6 @@ Faire valoir les priorités stratégiques françaises au sein des banques et fon
 Assurer une gestion efficace et rigoureuse des crédits octroyés à l'aide au développement Renforcement des partenariats et évolution de la performance des opérateurs
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### UNE MONDIALISATION MIEUX MAITRISÉE : DES ENJEUX STRATÉGIQUES POUR LA POLITIQUE DE COOPÉRATION
 
@@ -816,7 +789,6 @@ Sous-indicateur 3.1.2 « Part des engagements du FED sur l’adaptation et l’a
 Sources des données: « Dashboard » (plateforme de la Commission européenne en ligne contenant les informations statistiques sur les instruments européens de l’aide au développement). Les données relatives à 2018 sont des estimations conçues à partir de données déjà transcrites dans le Dashboard. Les valeurs indicatives de la Commission sont généralement accessibles vers mai de l’année N+1. Les chiffres définitifs seront présentés dans le rapport annuel 2019 sur les politiques de l’Union européenne en matière de développement et d’aide extérieure et leur mise en œuvre en 2018, publié par DEVCO vers fin septembre 2019. Les données 2019 et 2020 sont purement indicatives à ce stade. Elles conservent à minima les prévisions 2018, avec pour objectif d'accroître l'influence française dans la politique d'APD du FED, et ainsi de faire croître les engagements du FED pour le climat.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 33 -->
 
 Sous-indicateur 3.1.3 « Part des engagements du FED pour le sujet égalité hommes/femmes»
 
@@ -839,7 +811,6 @@ Les engagements du FED sur les questions relatives au changement climatique ont 
 L'année 2018 et les suivantes ne sont pour l'heure que prévisionnelles. Les estimations de la Commission européenne pour les prochaines années n'étant pas connues, les prévisions 2019 et cible 2020 indiquées ici conservent à minima les prévisions 2018, avec une légère augmentation. La pluriannualité de la programmation du FED est un facteur qui influence fortement ce sous-indicateur. En effet, les stratégies pays sont définies pour les périodes 2014-2020 et se déclinent par des programmes d'actions annuels (PAA) qui sont la déclinaison opérationnelle des programmes indicatifs. Les PAA sont un recueil de projets dans un ou plusieurs secteurs de concentrations, chaque projet ayant une durée distincte (36-48 mois en moyenne) et son propre calendrier de décaissement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### Sous-indicateur 3.1.3 « Part des engagements du FED pour le sujet égalité hommes/femmes »
 
@@ -876,7 +847,6 @@ Sources des données: Données budgétaires sur l’exécution de l’objectif 6
 Périmètre: P209 et taxes affectées.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 35 -->
 
 Sous-indicateur 1.1.2 à 1.1.5
 
@@ -903,7 +873,6 @@ La France s'engage avec détermination en faveur de la mise en œuvre irréversi
 L'éducation est un secteur prioritaire du CICID. Les moyens en faveur d’une éducation de base pour tous sont renforcés, notamment à travers la formation des enseignants et des éducateurs, une meilleure transition entre enseignement primaire et secondaire et une qualité de la gouvernance des systèmes éducatifs tout particulièrement dans l’espace francophone. Cent millions d'euros de subvention additionnels vont être consacrés via l'AFD au secteur de l’éducation de base. Ceci permettra de renforcer l'effet de levier entre financements bilatéraux et multilatéraux dans nos pays prioritaires en cherchant à y valoriser l'expertise française.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 La partie éducation du MEAE se retrouve davantage à travers l’action culturelle et l’enseignement du Français à l’étranger du programme 185. Toutefois la part de crédits bilatéraux devrait se stabiliser autour de 10% et plus d’ici 2022.
 
@@ -938,7 +907,6 @@ Source des données : Rapports publics du Fonds monétaire international et de l
 Mode de calcul : La soutenabilité de la dette du pays considéré est évaluée à partir des analyses de soutenabilité de la dette réalisées par le Fonds monétaire international (FMI) et la Banque mondiale. Ces analyses permettent de classer les pays en quatre catégories de risque de surendettement : situation de défaut, fort risque de surendettement, moyen ou faible. Dans une vision prospective, on considère que le critère de soutenabilité est rempli pour les pays classés dans les catégories à risque faible de surendettement (aucun dépassement des plafonds d’endettement sur les 20 ans à venir) ou à risque moyen (dépassement des plafonds uniquement en cas de chocs exogènes). En revanche, un pays présentant aujourd’hui des ratios satisfaisants mais étant considéré comme à fort risque de surendettement, ou étant en situation de défaut (dépassement des seuils plafonds dans tous les scénarios étudiés) est considéré comme ne remplissant pas le critère de soutenabilité.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 37 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -949,7 +917,6 @@ Plusieurs pays bénéficiaires de l’initiative PPTE apparaissent ainsi dans un
 Cette tendance de vulnérabilités accrues sur la dette publique risque de se poursuivre, d’où la prévision d’une baisse de l’indicateur en 2018 et 2019.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### UNE APPROCHE GLOBALE DU DÉVELOPPEMENT : MOBILISER DES LEVIERS D'ACTION MULTIPLES
 
@@ -996,7 +963,6 @@ Le calcul de l’indicateur intègre les dons et comptabilise les prêts accord�
 La détermination de cibles pour cet indicateur doit tenir compte du fait que son évolution est déterminée par les décisions stratégiques des différentes institutions auxquelles la France contribue en tant que l’un des principaux actionnaires mais qu’elle n’est pas seule à arrêter. Malgré cette contrainte, un objectif de ciblage géographique de l'aide a été fixé à 65 % sur l'Afrique subsaharienne et à 70 % sur les PMA pour 2020, reflétant les efforts déployés par la France pour faire valoir ses priorités au sein de ces institutions.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 39 -->
 
 ### OBJECTIF N° 5
 
@@ -1031,7 +997,6 @@ Observations méthodologiques : Cet indicateur permet de mesurer la part des pub
 La politique volontariste de partenariat avec les pays du Sud qui se traduit par un ensemble d'actions résolues de la part de la France et attendues de la part de ses partenaires au Sud en vue de générer, dans ces pays, une dynamique propre et une plus grande autonomie pour évoluer vers des « sociétés de la connaissance ». Après des années 2015 et 2016 marquées par des hausses, la cible 2020 traduit une augmentation contenue, le développement des enjeux actuels de recherche avec les pays du sud ayant vocation à renforcer les collaborations.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIF N° 6
 
@@ -1066,7 +1031,6 @@ Mode de calcul : Explication sur la construction de l’indicateur : la période
 La prévision 2018 (concernant les 5 protocoles signés en 2016) est actualisée à 60 % car si 3 d'entre eux ont été imputés dans le délai requis, les 2 autres ne l’ont pas été : l’un a été imputé après la fin du délai de deux ans et l’autre n’est toujours pas imputé. La prévision 2019 est fixée à 75 % car sur les 4 protocoles signés en 2017, au moins 3 d'entre eux (fourniture de locomotives électriques au Maroc ; mise en place de laiteries et centres de collecte au Sri Lanka ; développement d’un système d’informations de météorologie marine en Indonésie) sont susceptibles d’être signés dans le délai requis ; pour le dernier (soutien financier à destination des PME tunisiennes), l'incertitude est plus importante.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 41 -->
 
 ### RENFORCER LA CULTURE DU RÉSULTAT ET DÉVELOPPER LA PERFORMANCE
 
@@ -1099,7 +1063,6 @@ L’effet de levier correspond au rapport entre le montant total des engagements
 Pour 2018, la prévision actualisée d’effet de levier est de 12,4. Pour les années 2019 et 2020 (effet de levier de 7 chaque année), la prévision part de l’hypothèse d’une remontée des taux d’intérêt. La dégradation de l’effet levier entre 2018 et 2019 est par ailleurs liée à la prise en compte de la nouvelle trajectoire d’activité de l’Agence dont les bonifications accrues devront permettre d’atteindre la cible d’aide publique au développement (APD) 2022 (soit 0,55 % du RNB). Cette croissance permet de maximiser l’APD, dans l’objectif d’atteindre la cible 2022, mais dégrade l’effet de levier.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### INDICATEUR 7.2 Capacité de l'AFD et de la Banque mondiale à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement [Programme 110]
 
@@ -1129,7 +1092,6 @@ Dans le Contrat d’objectifs et de moyens (COM) de l’AFD pour la période 201
 Les objectifs de 80 % des volumes de financement allant à des projets satisfaisants se traduisent par un objectif de 75 % pour le sous-indicateur relatif à la Banque mondiale, qui ne pondère pas les projets selon leur volume. En effet, la notation « satisfaisant » est souvent plus difficile à atteindre pour les petits projets, qui ont en général lieu dans des contextes plus complexes. Cet objectif est à la fois réaliste et ambitieux alors que la France manifeste son souhait de voir la Banque mondiale améliorer l’efficacité de ses processus et de ses projets.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 43 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1172,12 +1134,10 @@ Cet indicateur est calculé en année N sur la base des décaissements de l'ann�
 En 2015, une évaluation sur la contribution de la société civile à la politique de développement de la France avait révélé que la France se situait dans la moyenne basse des pays de l'OCDE en matière d'APD transitant par la société civile. En écho aux recommandations de cette évaluation, les conclusions du Comité Interministériel de la Coopération Internationale et du Développement du 30 novembre 2016 ainsi que le document d'orientation relatif au partenariat entre le ministère et la société civile (mars 2017) ont entériné la poursuite de l'effort d’augmentation des cofinancements en faveur des OSC engagées en matière de solidarité internationale. Ces efforts ont été observés par le CAD de l'OCDE, dans le cadre de la revue par les pairs de la France en 2018, qui note un doublement de l'aide bilatérale française aux OSC et acheminée par les OSC depuis 2012. Cependant le CAD souligne le retard de la France quant à la part de l'APD transitant par les OSC (3,8 % de l’APD bilatérale en 2016, selon les chiffres de l'OCDE) comparé à l’ensemble des pays membres du CAD (15 % de l’APD bilatérale).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les conclusions du Comité Interministériel de la Coopération Internationale et du Développement du 8 février 2018, ont par ailleurs réaffirmé les engagements du gouvernement en faveur d'une augmentation des fonds transitant par les organisations de la société civile, entre 2017 et 2022. En visant un doublement des moyens de l'APD transitant par les OSC, et une augmentation de l'APD à 0,55 % du RNB de la France d'ici 2022. Le tableau ci-dessus reflète une augmentation  prévisionnelle proportionnelle et graduelle de l'APD bilatérale française et des moyens transitant par les OSC entre 2016 et 2022 selon une croissance régulière d’environ + 0,5 point par an.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1213,12 +1173,10 @@ Les conclusions du Comité Interministériel de la Coopération Internationale e
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les données présentées dans ce tableau représentent, en CP, des versements déclarables en tant qu’aide publique au développement auprès du CAD. Pour les programmes 110 et 209, les autorisations d’engagement correspondant uniquement aux AE des lignes déclarables en APD. Pour les autres programmes, les AE sont prises égales aux CP, eux-mêmes égaux à l’APD concourant à la politique transversale.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 47 -->
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1257,7 +1215,6 @@ Pour accompagner la réforme de la Direction générale de la mondialisation, de
 En PLF 2019, les crédits alloués à la coopération bilatérale s’élèvent à 1 989 773 453 € en AE et 793 450 441 € en CP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Ces crédits comprennent les dons-projets de l'Agence Française de Développement (AFD), dont une part transitant par les ONG, et ceux pilotés directement par le MEAE (FSPI). La coopération bilatérale inclut également les subventions allouées à Expertise France et Canal France International.
 
@@ -1290,7 +1247,6 @@ Les services de coopération et d’action culturelle à l’étranger sont char
 Les actions en matière d’aide au développement sont également mises en oeuvre par le ministère directement ou par des établissements publics (AFD, Canal France International et Expertise France), sous la forme de dons-projets ou d’autres instruments tels que le volontariat international ou la coopération décentralisée.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 49 -->
 
 <!-- tableau id=p049-t164 pages=49 -->
 - **Titre** : FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE (150)
@@ -1309,14 +1265,12 @@ Ces objectifs, définis en relation avec le ministère de l’Europe et des affa
 La mise en place de filières universitaires francophones au sein de grandes universités étrangères constitue un axe important de partenariat. Il s’agit notamment de l’Egypte dans le cadre du projet de création de l’université française d’Egypte, du Maroc avec l’INSA EuroMed, de la Tunisie avec le projet d’université franco-tunisienne pour l’Afrique et la Méditerranée (UFTAM) dont les premières formations doivent voir le jour à la rentrée 2019. Il faut noter également le projet d’université franco-sénégalaise (et son installation future sur le site de Diamniadio) avec un nombre limité de formations dispensées dès la rentrée 2018 en accord avec les établissements français et sénégalais d’enseignement supérieur et de recherche membres du consortium franco-sénégalais. La fondation de l’université des sciences et des technologies de Hanoï (USTH) en 2009 constitue un exemple majeur de développement d’une université en partenariat avec un consortium d’établissements d’enseignement supérieur et d’organismes de recherche français. Elle est adossée à la mise en œuvre de masters dans six domaines scientifiques et à la création d’unités mixtes internationales pour la recherche partenariale entre le Vietnam et la France. Des coopérations renforcées avec des réseaux d’établissements permettent d’approfondir des partenariats (programmes ECOS et COFECUB avec l’Amérique Latine, formations universitaires en Algérie, ect.). Avec l’Amérique latine, les programmes bilatéraux ECOS Nord (Mexique, Colombie, Venezuela), ECOS Sud (Chili, Argentine, Uruguay) et COFECUB (avec le Brésil CAPES-COFECUB et USP-COFECUB) participent également au renforcement de ces réseaux par le financement de projets bilatéraux d’excellence. Par ailleurs, avec le Mexique en particulier, la Maison Universitaire Franco-Mexicaine MUFRAMEX, placée sous tutelle du MESRI pour la partie française, et de la SEP-Ministère de l’éducation publique pour la partie mexicaine, a pour mission d’encourager la coopération entre les établissements français et mexicains. Un soutien spécifique du MESRI est également apporté à l’université libanaise St Joseph de Beyrouth. Avec le Pérou enfin, le MESRI soutient l’école doctorale franco-péruvienne en sciences de la vie, et la mobilité de doctorants co-encadrés entre France et Pérou. Dans une logique de soutien à l’insertion professionnelle, un appui est notamment apporté au Réseau Méditerranéen des écoles d’ingénieurs (RMEI), afin de favoriser la réalisation de stages en entreprises par les diplômés ingénieurs, en région Méditerranée. Enfin, de manière transversale, l’appui à la numérisation des systèmes d’enseignement supérieur irrigue nos coopérations et contribue au renforcement des réseaux (initiative IDneuf, coopération avec la communauté CODAES au Mexique, appui à l’université virtuelle de Côte d’Ivoire, à l’université numérique du Liban, etc.) L’appui à la constitution ou au renforcement des réseaux universitaires s’inscrit également dans le cadre du soutien à l’amélioration qualitative de la formation des enseignants dans les pays partenaires. Le réseau des Ecoles Supérieures du Professorat et d’Education (ESPE) est notamment sollicité : à titre d’exemple, un mémoire d’entente sera prochainement signé entre le réseau des ESPE et la représentation taïwanaise en France afin d’encadrer l'accueil pour une année universitaire d’étudiants taïwanais – prioritairement en chinois langue étrangère ou en français -  dans des ESPE afin d’y être étudiants et d’exercer en alternance des fonctions de soutien à l’enseignement de la langue chinoise (financement Taïwan). Trois étudiants ont été accueillis à Paris, Montpellier et Rennes à la rentrée 2017-2018. A terme, ce programme devrait concerner une dizaine d’étudiants par an. Dans le domaine de la formation professionnelle, des enseignants en formation continue sont accueillis au sein des Campus des Métiers et des Qualifications (CMQ) : ainsi, suite à la signature du protocole d’accord entre le ministère de l’éducation et de la culture de la République d’Indonésie et le MESRI dans le domaine de l’éducation en 2016, un partenariat a été mis en place par la DGESCO et les CMQ en lien avec l’IGEN. Il permet  l’accueil d’élèves indonésiens en BTS (50 à 60 élèves/an) et l’accueil de professeurs en formation continue. Une centaine de professeurs pourraient être accueillis en France, sur financement indonésien. Des échanges de professeurs ont également lieu : à titre d’exemple, le ministère coréen de l’éducation (MoE) finance un programme d’échange de professeurs français et coréens en 2017-2018, avec l'objectif de développer la compréhension mutuelle et les échanges d’expériences. Six binômes d’enseignants français et coréens ont été constitués. Ils ont effectué des séjours de deux semaines dans chaque pays pendant l’année scolaire 2017-2018.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### 2/ développement de formations d’ingénieurs « à la française »
 
 En Amérique latine, les programmes « France Ingénieurs TEChnologie - FITEC » (ARFITEC avec l’Argentine, BRAFITEC avec le Brésil et MEXFITEC avec le Mexique) sont des programmes bilatéraux de coopération entre établissements d’enseignement supérieur français et étrangers (Écoles et Universités) permettant la formation croisée d’ingénieurs de haut niveau (grade de master). Ils sont basés sur la notion de partenariats en réseau élaborés et développés par les établissements eux-mêmes ; ces partenariats sont proposés sous forme de projets soumis auComité mixte de pilotage créé pour chaque programme. Pour la Partie française, ces programmes sont soutenus financièrement et placés sous la responsabilité du Ministère de l’enseignement supérieur, de la recherche et de l'innovation (MESRI) et du Ministère de l'Europe et des Affaires étrangères  (MEAE) et mis en œuvre avec l’appui logistique de la Conférence des Directeurs des Écoles Françaises d’Ingénieurs (CDEFI). Plusieurs milliers d’élèves-ingénieurs ont été formés depuis la création des programmes et impliqués dans des projets conduisant à la mobilitéet aux échanges d’étudiants et d’enseignants-chercheurs, avec comme prolongements possibles le développement de la bidiplomation et l’extension à des projets de recherche. Pour le Brésil, ils ont permis depuis 2000, 7 966 mobilités entrantes d'étudiants Brésiliens et 2547 mobilités sortantes d'étudiants français. Pour le Mexique, ont été concernés depuis 2002, 790 étudiants mexicains et 200 étudiants français. Pour l'Argentine enfin, ce sont 1 145 étudiants argentins et 1 202 étudiants français qui ont bénéficié de ce programme.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 51 -->
 
 Il faut également signaler que des mobilités d'élèves ingénieurs colombiens  et dominicains, hors du cadre "FITEC" toutefois et donc sans mobilités sortantes d'étudiants français, ont également lieu. Ces mobilités concernent des cohortes moins importantes. En Asie, le MESRI aide également au démarrage de l’exportation des formations d’ingénieurs soit sous la forme de création d’antennes d’établissements à l’étranger (par le biais des instituts franco-chinois de coopération universitaires notamment : l’institut franco-chinois de l’énergie nucléaire qui constitue le département d’ingénierie nucléaire de l’université Sun Yat Sen, soutenu par un consortium coordonné par Grenoble INP), soit sous la forme de coopérations entre consortiums d’écoles françaises et étrangères (Programme de formation d’ingénieurs d’excellence au Vietnam – PFIEV, soutenu par un consortium lui aussi coordonné par Grenoble INP). Les IFC (instituts franco-chinois) sont aujourd’hui au nombre de 8 et forment 4 515 étudiants chinois « à la française » en Chine (École centrale à Pékin ; Institut sino-européen d'ingénierie de l'aviation (SIAE) à Tianjin ; École de formation d’ingénieurs nucléaires à Canton ; Université de technologie à Shanghai adossée au réseau des UT ; Ecole d’ingénieurs Paris Shanghai Jiao Tong), un IFC existe dans le domaine des sciences humaines également : l’institut franco-chinois de Renmin.
 
@@ -1329,7 +1283,6 @@ Le MESRI contribue à l’action internationale des instituts universitaires de 
 Des politiques de coopération à caractère régional impliquant plusieurs pays appartenant à un espace géographique identifié sont conduites dans le but de favoriser des partenariats structurels. La mise en œuvre de formations en partenariat de niveau master, par exemple en Amérique latine et dans les Caraïbes, grâce au programme PREFALC (programme régional France - Amérique latine - Caraïbes), ou encore le soutien financier apporté à la mise en œuvre de cotutelles de thèse. Les relations franco-haïtiennes demeurent fortes, l’impératif d’aide au développement d’Haïti restant prioritaire. Les déclarations conjointes des Présidents français et haïtiens en mai 2015 confirment que le maintien des aides aux établissements haïtiens est loin d’être superflu. La Conférence des présidents d’université (CPU) a pris en 2013 le relais de l’« Association d’universités et d’établissements français pour l’enseignement supérieur et la recherche en Haïti » (AUEFERH) dont la raison d’être était de permettre aux étudiants privés de ressources à la suite du séisme 2010 de poursuivre leurs études en France. Un consortium de coordination des coopérations universitaires avec Haïti a été mis en place, financé par une convention avec la CPU signée en mars 2015. Le MESRI soutient la restructuration du système universitaire haïtien (gouvernance, formation, création de masters délocalisés, accompagnement à la recherche, soutien au fonctionnement de la nouvelle université Roi Henri Christophe de Limonade, etc.). Le MESRI contribue également à la mise en œuvre de politiques sectorielles décidées par les plus hautes autorités de l’Etat à l’instar du discours programmatique du Président de la République à Ouagadougou (29/11/2017, Burkina Faso) dont les attendus vont au-delà des frontières du continent africain en particulier sur l’accentuation des mobilités croisées et le développement de nouveaux accords inter-établissements notamment vis-à-vis de pays où la place de la France doit être renforcée (notamment les pays africains anglophones ou lusophones).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### 5/ des actions plus ponctuelles
 
@@ -1344,7 +1297,6 @@ Pour estimer financièrement la contribution du programme à la politique transv
 Au sein du MESRI, la DAEI travaille au développement de l’internationalisation de l’enseignement supérieur. La Conférence des présidents d’université (CPU) et la Conférence des directeurs des écoles françaises d’ingénieurs (CDEFI) sont les partenaires directs du ministère pour l’élaboration et la mise en œuvre de politiques générales de coopération impliquant les établissements d’enseignement supérieur. Les opérateurs principaux du programme sont les établissements publics à caractère scientifique, culturel et professionnel (universités, grands établissements, écoles normales supérieures, écoles françaises à l’étranger) et certains établissements publics administratifs, autonomes ou rattachés tels que les écoles d’ingénieurs indépendantes sous tutelle du MESRI, les instituts d’études politiques (IEP). Parmi les établissements publics relevant de la tutelle du MESRI, le Centre international d’études pédagogiques (CIEP) et le Centre national des œuvres universitaires et scolaires (CNOUS) sont des acteurs qui se sont engagés dans la mise en œuvre des programmes de coopération au service des pouvoirs publics et des établissements d’enseignement supérieur ainsi que dans la réponse à des appels d’offres internationaux. Par ailleurs, Campus France, opérateur sous la double tutelle du MEAE et du MESRI, à travers son activité de gestion de programmes de mobilité de chercheurs, les PHC, mène une action visant à renforcer l’attractivité des études dans notre pays ce qui constitue un puissant facteur d’élévation des connaissances et des compétences des ressortissants de pays relevant de l’aide publique au développement. Sous la tutelle du MESRI et en lien avec les services de coopération et d’action culturelle (SCAC) des ambassades des pays concernés, les différents établissements poursuivent une coopération internationale selon des modalités formalisées.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 53 -->
 
 <!-- tableau id=p053-t164 pages=53 -->
 - **Titre** : AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT (110)
@@ -1375,7 +1327,6 @@ L’action 1 du programme regroupe les participations et contributions de la Fra
 Les interventions regroupées dans l’action 2 du programme 110 correspondent au financement d’organismes de coopération bilatérale, en particulier l’Agence française de développement (AFD). Elles appuient les politiques macroéconomiques et les investissements des pays en développement bénéficiaires.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Selon le principe de partenariats différenciés, la France octroie des financements dont les conditions financières dépendent du niveau de développement des pays récipiendaires. Plusieurs canaux sont utilisés. Les aides budgétaires globales (ABG), déployées essentiellement en Afrique subsaharienne, ont pour finalité d’appuyer les stratégies nationales de lutte contre la pauvreté et/ou à la stabilisation du cadre macroéconomique et l’amélioration de la gestion des finances publiques. Ces aides, généralement non affectées, transitent par le budget de l’État récipiendaire et contribuent ainsi à renforcer ses capacités à définir, mettre en œuvre et contrôler ses politiques publiques, conformément aux recommandations de la Déclaration de Paris de 2005 relative à l’efficacité de l’aide. L’AFD est chargée de la mise en œuvre des ABG. L’AFD accorde également, pour son compte propre ou pour celui de l’État, des prêts à des États, à des collectivités territoriales, à des entreprises ou encore à des collectivités d’Outre-mer. Les conditions financières de ces prêts sont ajustées en fonction du niveau de développement et d’endettement des pays bénéficiaires. Le programme 110 comprend ainsi une ligne de « bonifications de prêts dans les États étrangers », qui permet d’offrir aux bénéficiaires des conditions de taux avantageuses. Cette activité de bonification est également, jusqu’en 2018, financée par le programme 853 « Prêts à l’AFD en vue de favoriser le développement économique et social dans des États étrangers » du compte de concours financiers « Prêts à des États étrangers ». Ces montants ne sont pas directement comptabilisables en APD ; ce sont les prêts réalisés à partir de ces montants qui le sont. Le programme 110 finance par ailleurs des actions de renforcement des capacités des pays bénéficiaires de l'aide française en matière de gestion des finances publiques, de développement économique et d'intégration commerciale, à travers notamment les crédits alloués à Expertise France ainsi qu’aux programmes d’aide au commerce, en particulier le Programme de renforcement des capacités commerciales (PRCC). Le renforcement des capacités des pays bénéficiaires passe aussi par les dons du Fonds d’études et d’aide au secteur privé (FASEP) pour l’aide à la réalisation d’investissements. Le FASEP permet d’aider les maîtres d’ouvrages locaux des pays émergents à financer et réaliser des prestations d’études, d’assistance technique ou de projets-pilote, ainsi que des dispositifs de soutien au secteur privé, faisant appel au savoir-faire et à la technologie française. Le FASEP « Innovation Verte » a été mis en place depuis 2009 pour soutenir plus spécifiquement des projets-pilote mettant en œuvre des technologies environnementales innovantes. Enfin, le programme abonde le Fonds français pour l'environnement mondial (FFEM), qui cofinance dans les pays émergents et en développement des projets innovants liés à la préservation de l’environnement, à la lutte contre le changement climatique, à la protection de la biodiversité et à la gestion des eaux internationales.
 
@@ -1384,7 +1335,6 @@ Selon le principe de partenariats différenciés, la France octroie des financem
 La France met en œuvre des traitements de dette en faveur des pays les moins avancés (PMA) et des pays à revenu intermédiaire (PRI), contribuant ainsi à rétablir la soutenabilité de leur dette et leur permettant à ces pays de dégager des marges financières pour le financement de la réduction de la pauvreté, le développement et l’atteinte des ODD. La plupart de ces traitements de dette sont décidés dans le cadre du Club de Paris, groupe informel de créanciers publics dont le rôle est de trouver des solutions coordonnées et durables aux difficultés de paiement des nations endettées. Concernant les pays bénéficiaires de l’initiative en faveur des pays pauvres très endettés (PPTE), la France met en œuvre des traitements de dette plus favorables que ceux décidés dans le cadre du Club de Paris. Ces opérations sont financées conjointement par le programme 110 et par le programme 852 « Prêts à des États étrangers pour consolidation de dettes envers la France » du compte de concours financiers « Prêts à des États étrangers ». Ces crédits permettent d’indemniser les organismes porteurs des créances annulées. L’AFD, en particulier, est ainsi indemnisée pour les annulations décidées par le Club de Paris ou dans le cadre de décisions bilatérales (par exemple, dispositions de la LFI de 1990 et de la LFI de 1995, dites respectivement « Dakar 1 » et « Dakar 2 » annulant l'encours des créances d'APD sur certains pays d'Afrique subsaharienne).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 55 -->
 
 Les institutions multilatérales de développement sont elles aussi indemnisées au titre des annulations de dette décidées au cours des dernières années et en particulier au G8 Finances de Londres (juin 2005). Ces dépenses participent directement au calcul de l’APD au sens du CAD.
 
@@ -1403,7 +1353,6 @@ Le responsable du programme 110 est la directrice générale du Trésor, qui est
 Le programme 172 constitue un instrument majeur pour le pilotage du système français de recherche et d’innovation et pour la mise en œuvre des politiques nationales afférentes sous l’égide du ministère de l’enseignement supérieur, de la recherche et de l’innovation, chef de file de la politique de recherche mise en œuvre par l’intermédiaire de l’ensemble des programmes de la mission interministérielle. Le programme met en œuvre la stratégie nationale de recherche France-Europe 2020 qui a été structurée pour faire face à dix grands défis de société, en cohérence avec la stratégie de l’Union européenne en matière de recherche et d’innovation et le programme-cadre de recherche et d’innovation Horizon 2020 (2014-2020) : 1. « Gestion sobre des ressources et adaptation au changement climatique » ; 2. « Une énergie, propre, sûre et efficace » ; 3. « Stimuler le renouveau industriel » ; 4. « Santé et bien-être » ; 5. « Sécurité alimentaire et défi démographique » ; 6. « Mobilité et systèmes urbains durables » ; 7. « Société de l’information et de la communication » ; 8. « Sociétés innovantes, intégrantes et adaptatives » ; 9. « Une ambition spatiale pour l’Europe » ; 10. « Liberté et sécurité de l’Europe, de ses citoyens et de ses résidents ». Élaborée à partir du printemps 2013 de manière interministérielle et collaborative, sous la coordination du ministère chargé de la recherche et, au plan opérationnel, de la direction générale de la recherche et de l’innovation (DGRI), la stratégie nationale de recherche France-Europe 2020 a été publiée en mars 2015 et remise officiellement au Premier ministre le 14 décembre 2015. La SNR identifie d’une part des orientations de recherche répondant aux grands défis de société cités plus haut, d’autre part des programmes d’actions interdisciplinaires (biologie des systèmes, « Big data », climat, recherche et soins, culture et Homme) qui ont été soutenus par différents axes de recherche de l’appel à projets de l’ANR ou des actions du programme d’Investissements d’avenir (PIA). D’une manière générale, la SNR s’attache à développer des travaux de recherche permettant de produire des connaissances et savoir-faire nouveaux qui permettent de faire face aux défis de la société, au travers du développement de l’interdisciplinarité, d’une vision systémique des recherches et du développement du numérique. Le programme 172 s’appuie sur six éléments essentiels : ·         son poids financier (plus de 6 milliards d’euros), qui en fait le premier programme budgétaire entièrement consacré à la recherche au sein de la mission interministérielle « Recherche et enseignement supérieur » (MIRES) ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - le regroupement de tous ses opérateurs de recherche, qui couvrent la totalité des champs disciplinaires - hormis le Centre national d'études spatiales (CNES) qui relève du programme 193. Ces organismes de recherche se trouvent au cœur des coordinations stratégiques et programmatiques qui se construisent avec les établissements d’enseignement supérieur, notamment par l’intermédiaire des cinq alliances nationales de recherche couvrant les domaines de l’environnement, de l’énergie, du numérique, de la santé et des sciences humaines et sociales. Le Centre national de la recherche scientifique (CNRS), dans ses dimensions pluri et interdisciplinaires, participe à chacune des cinq alliances de recherche et couvre également d’autres champs disciplinaires (à titre d’exemple et sans être exhaustifs, on peut citer les mathématiques et la physique au sens large) ;
 
@@ -1413,7 +1362,6 @@ Le programme 172 constitue un instrument majeur pour le pilotage du système fra
 - enfin, le programme 172 retrace les moyens et dispositifs ministériels (action 1) nécessaires au pilotage du système français de recherche et d’innovation. Ces différents éléments du programme 172 ont un impact déterminant sur les opérateurs de recherche qui en relèvent directement, ainsi que pour les autres organismes de recherche et les établissements d’enseignement supérieur avec lesquels ils nouent des partenariats stratégiques. Les objectifs de ce programme ont été réaffirmés par la loi du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 57 -->
 
 Le premier est de maintenir l’excellence scientifique de la recherche française, dans un contexte international de plus en plus concurrentiel. Cette excellence se mesure par différents indicateurs : ·         le nombre et surtout la qualité des publications scientifiques : la France est le 7 ème pays en nombre d’articles publiés dans des revues de référence mondiale, son indice d’impact et sa part dans les articles les plus cités se renforcent. L'indicateur 1.1 relatif aux publications scientifiques des opérateurs du programme, qui comprend quatre sous-indicateurs bibliométriques, rend compte de cet objectif sous les angles quantitatifs (les trois premiers sous-indicateurs) et qualitatifs (4ème sous-indicateur) ; ·         les prix internationaux : depuis 2011, les chercheurs français ont obtenu différentes hautes distinctions internationales : prix Nobel (médecine, physique, économie, littérature, chimie), médaille Fields (mathématiques), prix Breakthrough (sciences de la vie et mathématiques), prix Lasker (médecine) et prix Kavli (nanosciences) ; ·          le taux de réussite aux appels d’offres européens et internationaux. Si la montée en puissance de la recherche scientifique dans les grands pays émergents comme la Chine ou la spécialisation de pays européens sur certains domaines de recherche rendent plus difficile, pour la France comme pour les autres pays industrialisés, le maintien de leur part relative dans les revues internationales de référence, l’amélioration de la reconnaissance scientifique des travaux des chercheurs français, mesurée par les citations à deux ans de leurs publications, et l’amélioration de la position française par rapport aux autres pays industrialisés comparables (Allemagne, Royaume-Uni) restent prioritaires. Le second objectif fondamental est d’accroître la valorisation et le transfert des résultats de la recherche des laboratoires publics vers les acteurs économiques ou de favoriser directement l’innovation au sein des entreprises. Les différents classements Thomson Reuters montrent l’excellence française sur cet objectif. Selon le classement Thomson Reuters 2017, cinq universités de recherche françaises sont parmi les 100 les plus innovantes du monde et quatre organismes de recherche français sont classés parmi les 25 plus innovants dans le monde (le CEA en deuxième position, le CNRS en huitième, l’INSERM en neuvième et l’Institut Pasteur en quinzième).
 
@@ -1440,7 +1388,6 @@ Le programme 172, qui regroupe désormais l’essentiel des financements destin�
 Parmi les opérateurs de recherche, deux organismes, l’IRD et le CIRAD sont, de par leur vocation, tournés vers le Sud et contribuent principalement aux politiques d’aide publique au développement. Ils inscrivent explicitement leur ambition scientifique, leur stratégie et leur action dans les objectifs du développement durable définis par les Nations
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Unies en 2015, et relayés par les politiques publiques d’aide au développement. Ils construisent des partenariats durables, fondés sur la demande des Suds, et conduisent, à l’échelle régionale, des programmes interdisciplinaires de recherche finalisée sur les enjeux sociétaux, sanitaires et environnementaux, conjointement avec les acteurs concernés : entreprises, collectivités publiques, associations, organisations non gouvernementales. Ils participent également à la formation de cadres des pays du Sud et à l’encadrement de stagiaires, de thésards et la formation de chercheurs de pays du Sud.
 
@@ -1465,7 +1412,6 @@ Le programme 231 « vie étudiante » est doté de crédits destinés principale
 - d’aides indirectes à tous les étudiants : logement et restauration, compétences assurées par le réseau des œuvres universitaires (Centre National des Œuvres Universitaires et Scolaires (CNOUS) et Centres Régionaux des Œuvres Universitaires et Scolaires (CROUS).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 59 -->
 
 Ce programme comporte également des crédits destinés aux services de médecine préventive et aux services d’activités physiques et sportives dans les universités.
 
@@ -1484,7 +1430,6 @@ Ces aides peuvent être complétées par : -des aides à la mobilité internatio
 - L’action 2 concerne les aides indirectes essentiellement le logement et la restauration. Tout étudiant peut ainsi bénéficier des repas à tarif social (3,25€) proposés dans les restaurants universitaires. Le logement étudiant s’inscrit quant à lui dans un objectif d’accueil de qualité des étudiants. Les étudiants étrangers bénéficient, au même titre que les étudiants français et dans les mêmes conditions, des restaurants et des résidences universitaires. Environ 49 000 étudiants étrangers sont logés dans le parc immobilier des CROUS et représentent ainsi 30% du total des étudiants hébergés par les CROUS. Les données disponibles ne permettent toutefois pas d’identifier l’origine géographique de ces étudiants.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - L’action 3 concerne la santé des étudiants et les activités sportives et culturelles. Les étudiants étrangers peuvent bénéficier, outre des offres culturelles et sportives proposées par les établissements et les associations étudiantes sur les campus, des actions mises en place par les services universitaires ou interuniversitaires de prévention et de promotion de la santé (SUMPPS ou SIUMPPS) et les centres de santé. Par ailleurs, les étudiants étrangers non ressortissants de l’Union européenne font partie des publics spécifiques auxquels les services universitaires et interuniversitaires de médecine préventive et de promotion de la santé proposent une visite médicale de prévention Trois des quatre actions du programme « Vie étudiante » participent à l’aide publique au développement :
 
@@ -1511,7 +1456,6 @@ L’enseignement supérieur long agronomique, agroalimentaire, vétérinaire et 
 A ce titre, des étudiants étrangers provenant des pays « APD » suivent des formations supérieures dans des établissements sous la tutelle du ministère de l’agriculture et de l’alimentation (MAA). Ces établissements contribuent à la politique française en faveur du développement. Le nombre estimé d'étudiants de la zone « APD », parmi les  954 étudiants étrangers, est de 560 pour l'année civile 2017. Sur la base d’un coût unitaire de formation pour l’Etat de 15 038€ par ingénieur, le coût global consacré à cette mobilité en France s’est élevé à 8 421 280 €.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 61 -->
 
 Pour l'année 2018 et suivantes, l’objectif est de maintenir le nombre d’étudiants accueillis à 560 par an.
 
@@ -1548,7 +1492,6 @@ La France signe avec les pays bénéficiaires, projet par projet, des protocoles
 Le programme comporte une action unique « Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France», qui retrace les prêts consentis aux pays bénéficiaires. Les prêts sont octroyés à des conditions encadrées par les règles de l’OCDE, qui fixent notamment les conditions minimales de concessionnalité des financements consentis en matière d'aide liée. S’agissant des prêts concessionnels liés, ces conditions minimales sont définies par les règles relatives aux crédits d’aide de l’Arrangement de l’OCDE sur les crédits à l’exportation bénéficiant d’un soutien public. Dans ce cadre, les décisions de financement sont prises par le ministre chargé de l’économie sur avis d’un comité interministériel présidé par la direction générale du Trésor.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN OEUVRE DE L’ACTION
 
@@ -1575,7 +1518,6 @@ Depuis 2015, compte tenu de la croissance de l’activité de l’AFD qui impose
 En autorisations d’engagement, le montant pour 2018 correspond à l’activité de prêts de l’AFD pour compte propre. Le besoin important de crédits de paiement en 2018 procède de la participation de la France à la reconstitution des ressources de l’Association internationale de développement (AID) de la Banque mondiale, pour 800 M€, les autorisations d’engagement ayant été apportées en 2017. Le solde en CP (233 M€) correspond aux activités propres de l’AFD, ce besoin étant minoré par la souscription d’une obligation perpétuelle pour 120 M€ en 2018.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 63 -->
 
 A la suite du reclassement par l’Insee des dépenses de RCS en dépense publique maastrichtienne, effectué dans le cadre de son examen du compte provisoire 2017, il a été décidé de ne pas apporter d’autorisations d’engagement supplémentaires pour les années à venir. Les autorisations d’engagement inscrites dans le PLF pour 2019 sont donc nulles. Les crédits de paiement pour 2019 (388 M€) viennent couvrir des autorisations d’engagement des années antérieures. Le programme comporte une action unique « Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers » par laquelle l’État met à disposition de l’AFD la RCS.
 
@@ -1604,7 +1546,6 @@ La France met en œuvre des traitements de dettes, en faveur des pays les moins 
 Le programme comporte une action unique. Elle retrace les prêts consentis dans le cadre d'accords de consolidation en vue du refinancement des prêts du Trésor, des prêts de l’Agence française de développement (AFD) et des échéances de prêts dues au titre de refinancements antérieurs, soit sur ressources de Natixis, soit sur ressources du Trésor. S'agissant des opérations d'annulation de créances, des crédits budgétaires du programme 110 « Aide économique et financière au développement » de la mission « Aide publique au développement » sont sollicités pour indemniser l'AFD au titre des annulations relevant du cadre de traitements par le Club de Paris ou de décisions françaises. L’indemnisation de l’AFD pour les annulations effectuées dans le cadre d’un contrat de développement et de désendettement (C2D) est réalisée par l’inscription de crédits budgétaires sur le programme 209 « Solidarité à l’égard des pays en développement » de la mission « Aide publique au développement ». Pour les créances portées directement par le Trésor, les annulations figurent d’un point de vue comptable dans le solde non reporté en loi de règlement.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN OEUVRE DU PROGRAMME
 
@@ -1641,7 +1582,6 @@ Le programme 185 participe à la politique transversale d'aide publique au déve
 Le programme 185 regroupe l’intégralité des crédits dédiés à la coopération française dans les secteurs de la culture, de la langue française, de l’attractivité, de la recherche et des enjeux globaux, mis à part les grands programmes de coopération clairement identifiés sur le programme 209 «Solidarité à l’égard des pays en développement ».
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 65 -->
 
 Toutes les actions du programme 185, à l’exception de l’action 6 (dépenses de personnel) et de l’action 7 (promotion du tourisme, avec la subvention versée à Atout France) participent à la politique transversale. La subvention du MEAE apportée à l'AEFE, imputée sur l'action 5, couvre principalement la prise en charge de personnels titulaires, l’attribution de bourses ainsi que la formation continue des enseignants. La part de cette subvention retenue au titre de l’APD correspond au coût des élèves étrangers scolarisés dans les établissements français des pays figurant sur la liste du comité d’aide au développement (CAD) de l’OCDE.
 
@@ -1676,7 +1616,6 @@ Le MEAE s’appuie en outre sur les opérateurs suivants :
 - Atout France, dont la tutelle a été étendue au MEAE en 2014, en charge du développement et de la promotion du tourisme en France.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p066-t164 pages=66 -->
 - **Titre** : ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE (105)
@@ -1705,7 +1644,6 @@ Le programme 105 contribue à l’aide publique au développement (APD) par le v
 Sur l’action n°1 « Coordination de l’action diplomatique » sont imputées les dépenses de personnel liées aux agents de la Direction des Nations Unies, des organisations internationales et de la francophonie chargés du pilotage des politiques liées à l’aide publique au développement. Les contributions relatives à l’aide publique au développement que la France verse sont imputées sur l’action n°2 « action européenne » et n°4 « Contributions internationales » du Programme 105. Concernant l’action n°2, 40% de la contribution au conseil de l’Europe est considérée comme participant à l’aide publique au développement. Quant à l’action 4, elle regroupe l’ensemble des contributions obligatoires versées aux organisations internationales et autres instruments internationaux auxquels la France est partie et qui sont rattachés, pour leur gestion, au programme. Elles incluent aussi les contributions ressortissant à la sécurité internationale et notamment aux opérations de maintien de la paix décidées par l’ONU. L’action n°5  « Coopération de sécurité et de défense » regroupe les crédits correspondants à la mise en œuvre par le ministère des Affaires étrangères de la coopération de sécurité et de défense par l’intermédiaire de la Direction de la coopération de sécurité et de défense. La coopération structurelle de sécurité et de défense visant à la stabilisation des Etats partenaires fragiles, elle participe indirectement et en grande partie de l’aide au développement. Toutefois, n’ont été retenues ici que les actions de coopération de défense et de sécurité du programme 105 concourant directement au développement, à savoir les projets de coopération dans les domaines de la protection civile, la santé, l’appui aux services civiques d’aide au développement, le déminage humanitaire et le génie travaux. Des crédits sont ainsi versés à dix projets structurants dans le domaine de la protection civile (dont une école à vocation régionale au Burkina Faso), six dans le domaine de la santé (dont trois écoles à vocation régionale au Togo, au Niger et au Gabon) et trois dans l’appui aux services civiques d’aide au développement. De même des fonds sont dédiés au fonctionnement d’une école à vocation régionale de génie travaux au Congo et une école à vocation régionale de déminage humanitaire au Bénin.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 67 -->
 
 ### SERVICES ET OPERATEURS PARTICIPANT A LA MISE EN OEUVRE DU PROGRAMME
 
@@ -1722,7 +1660,6 @@ Au sein du ministère des Affaires étrangères, plusieurs directions dédiées 
 Le programme 303 contribue à la politique française en faveur du développement au titre de la prise en charge des demandeurs d’asile qui sollicitent la protection de la France. Le dossier de chaque demandeur d’asile est instruit par l’Office français de protection des réfugiés et apatrides (OFPRA) et, en cas de recours, par la Cour nationale du droit d’asile (CNDA). Durant toute la durée d’instruction de leur dossier, les demandeurs d’asile titulaires d’une autorisation provisoire de séjour peuvent bénéficier d’une prise en charge sous la forme d’un hébergement (en centre d’accueil pour demandeurs d’asile -CADA- ou en hébergement d’urgence) et de l’allocation pour demandeur d’asile (l’ADA), instituée par la loi du 29 juillet 2015 qui réforme le droit d’asile. Par ailleurs, diverses associations reçoivent des subventions attribuées par le ministère de l’intérieur pour mener des actions en faveur des populations concernées.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les demandeurs d’asile déboutés de leur demande n’ont pas vocation à rester sur le territoire. A contrario, les demandeurs d’asile auxquels une protection a été reconnue entrent de plein droit dans un parcours d’intégration qui peut les conduire jusqu’à la naturalisation.
 
@@ -1763,7 +1700,6 @@ L’Office français de protection des réfugiés et apatrides (OFPRA) poursuit 
 - Le traitement de l’asile à la frontière. L’Office délivre au ministère de l’intérieur des avis sur les demandes d’entrée sur le territoire français au titre de l’asile.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 69 -->
 
 <!-- tableau id=p069-t164 pages=69 -->
 - **Titre** : OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L'ÉTAT (731)
@@ -1798,7 +1734,6 @@ Le programme 731 comporte cinq actions :
 2Soit la contre -valeur de 2 087 039 USD au taux de conversion euro-dollar 2018 à 0,833819723
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN OEUVRE DE L’ACTION
 
@@ -1839,7 +1774,6 @@ Force armée, la gendarmerie participe aux opérations extérieures (OPEX) dans 
 - son aptitude à servir indifféremment sous commandement militaire ou direction civile.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 71 -->
 
 Dans ce cadre, la gendarmerie nationale assure des missions :
 
@@ -1868,7 +1802,6 @@ Dans le cadre de la sécurisation des frontières extérieures de l’Union euro
 Les actions menées au sein du programme « Environnement et prospective de la politique de défense » (144) se situent en amont des actions menées par le programme « Préparation et emploi des forces » (178) de la mission « Défense ». Le programme contribue à adapter l’outil de défense notamment en participant à la stratégie d'influence de la France, à la protection et au soutien des intérêts français et européens au travers d'actions opérationnelles, notamment en termes d'industrie, de technologie et de diplomatie de défense.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### MANIÈRE DONT LE PROGRAMME PARTICIPE A LA POLITIQUE TRANSVERSALE
 
@@ -1901,7 +1834,6 @@ Le programme 178 « Préparation et emploi des forces » contribue à la politiq
 - la conduite d’actions civilo-militaires menées au profit des populations afin de faciliter l’action opérationnelle des forces.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 73 -->
 
 ### ACTIONS SUR LESQUELLES LES CREDITS SONT IMPUTES
 
@@ -1932,7 +1864,6 @@ Les crédits de l’action 15 « Affaires européennes et internationales » aff
 Les axes majeurs de cette activité sont, d’une part, le renforcement de la sécurité sanitaire mondiale, la lutte contre le VIH/sida, la prévention des maladies non transmissibles, le renforcement des systèmes de santé et la santé environnementale, d’autre part, la dimension sociale de la mondialisation, le renforcement de la démocratie sociale (soutien à la promotion et à la mise en œuvre des droits fondamentaux au travail et des conventions internationales du travail, protection sociale, dialogue social) et la lutte contre la pauvreté et les inégalités par la promotion de l’emploi.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### ACTIONS SUR LESQUELLES LES CREDITS SONT IMPUTES
 
@@ -1975,7 +1906,6 @@ En 2018, le réseau des CAS, animé et piloté par la DAEI, est constitué de 18
 L’agence de coopération technique internationale EXPERTISE France regroupe depuis le 1er janvier 2015 les principaux acteurs français de l’expertise technique internationale (dont l’ex-GIP ESTHER et l’ex-GIP INTER
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 75 -->
 
 <!-- tableau id=p075-t164 pages=75 -->
 - **Titre** : ENSEIGNEMENT TECHNIQUE AGRICOLE (143)
@@ -2010,7 +1940,6 @@ Le pilotage de ces actions est assuré par la sous-direction de la recherche, de
 Le ministère chargé des sports contribue à l’aide publique au développement par les actions de coopération menées dans le cadre de la francophonie via la conférence des ministres de la jeunesse et des sports ayant le français en partage (CONFEJES, 43 États et gouvernements francophones). Le programme « sport » de la CONFEJES concerne à la fois le sport de proximité, le sport pour personnes handicapées, la lutte contre le dopage, son programme phare étant le Fonds francophone de préparation olympique (FFPO) en faveur du développement du sport d’élite et de la promotion des sportifs de haut niveau. Ce programme attribue des bourses à des sportifs de haut niveau francophones et permet le regroupement d’athlètes, pour l’entraînement, sur différents sites de formation du continent africain.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les montants correspondent aux contributions volontaire et obligatoire versées au profit de la CONFEJES.
 
@@ -2039,7 +1968,6 @@ Ces crédits sont imputés sur l’action 02 « Actions en faveur de la jeunesse
 Le programme 149  « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture » a pour objectifs de contribuer au développement de la compétitivité des filières agricole, agroalimentaire, forestière, de la pêche et de l'aquaculture, et de faciliter leur adaptation aux exigences économiques, environnementales et sociales.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 77 -->
 
 ### MANIÈRE DONT LE PROGRAMME PARTICIPE A LA POLITIQUE TRANSVERSALE
 
@@ -2072,7 +2000,6 @@ Ces crédits financent également des opérations de coopération technique bila
 La mise en œuvre de ce volet est assurée par BusinessFrance, SOPEXA, FranceAgriMer, l'Association pour le développement des échanges internationaux de produits et techniques agroalimentaires (ADEPTA) et l’Agence pour le développement de la coopération internationale dans les domaines de l’agriculture, de l’alimentation et des espaces ruraux (ADECIA).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p078-t192 pages=78 -->
 - **Titre** : PRÉVENTION DES RISQUES (181)
@@ -2095,7 +2022,6 @@ Pour 2018, des crédits sont accordés dans le cadre des travaux du Protocole de
 - une subvention de 12 000 € à l’association IISD (International Institute for Sustainable Dévelopment)pour promouvoir le développement durable dans les décisions prises par les gouvernements, les entreprises ou les citoyens dans leur quotidien, -un montant de 9 000 €, pour le financement du réseau de mesures internationales permettant les activités de recherche et d’observations systématiques nécessaires, au Fonds d’affectation spéciale du Protocole géré par le Programme des Nations Unies pour l’Environnement (PNUE) - un versement exceptionnel de 1 824 175 € au Fonds multilatéral du Protocole de Montréal, conformément à l’engagement de la ministre pris lors de l’adoption à Kigali de l’amendement au Protocole qui a permis d’inclure les HFC dans le champ d’application du Protocole, étape importante dans la lutte contre le changement climatique ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 79 -->
 
 Par ailleurs, une contribution de 500 000 euros sera versée aux fonds d’affectation spéciale des conventions de Bâle sur les transferts transfrontières de déchets et de Rotterdam sur le contrôle du commerce international des produits chimiques, gérés par le Programme des Nations Unies pour l’Environnement (PNUE), pour renforcer les pays africains à mettre en œuvre les dispositions de ces conventions, ainsi que de la convention régionale de Bamako qui leur est associée.
 
@@ -2114,7 +2040,6 @@ La coopération monétaire entre la France et les pays africains de la Zone fran
 Le fonctionnement du compte d'opérations a été formalisé par des conventions signées entre les autorités françaises et les représentants des banques centrales de la Zone franc. Ils fonctionnent comme des comptes à vue ouverts auprès du Trésor français et sont rémunérés.
 
 <!-- p. 81 -->
-<!-- entete-page: ANNEXES -->
 
 # Politique française en faveur du développement
 
@@ -2123,7 +2048,6 @@ Le fonctionnement du compte d'opérations a été formalisé par des conventions
 ### POLITIQUE FRANÇAISE EN FAVEUR DU DÉVELOPPEMENT
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Politique française en faveur du développement DPT ANNEXES PLF 2019 -->
 
 ### TABLE DE CORRESPONDANCE DES OBJECTIFS DU DPT ET DES OBJECTIFS DES PAP
 
@@ -2143,7 +2067,6 @@ Le fonctionnement du compte d'opérations a été formalisé par des conventions
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 Politique française en faveur du développement ANNEXES DPT 83 -->
 
 ### CONCEPT D'AIDE PUBLIQUE AU DÉVELOPPEMENT
 
@@ -2162,7 +2085,6 @@ La liste des pays éligibles à l’APD est revue tous les trois ans par le CAD.
 Les règles d’éligibilité et de comptabilisation des prêts en aide publique au développement ont été modifiées lors de la réunion à haut niveau du CAD de décembre 2014 (High Level Meeting HLM). Selon les règles d’éligibilité des prêts en APD actuellement en vigueur, un prêt peut être déclaré en APD dès lors qu’il présente un élément-don d’au moins 25 % (le seuil de concessionnalité est fixé à 25 % quel que soit le pays destinataire de l’aide), mesuré par rapport à un taux d’actualisation fixe de 10 %. Les nouvelles règles d’éligibilité entreront pleinement en vigueur pour les concours d’APD relatifs à l’année 2018 (qui seront donc connus et notifiés en 2019) après une période transitoire de trois ans. Ces nouvelles règles introduisent des variations des deux paramètres de l’éligibilité : 1) seuil de concessionnalité et 2) taux d’actualisation pour le calcul de l’élément-don, en fonction dans les deux cas de la catégorie à laquelle le pays receveur de l’aide appartient. Ainsi, pour les pays les moins avancés et les pays à faible revenu (PMA et PFR), un prêt devra, pour être comptabilisé en APD, avoir un élément-don d’au moins 45 % (c’est-à-dire un seuil de concessionnalité de 45 %), calculé avec un taux d’actualisation de 9 %. Le seuil de concessionnalité pour les pays à revenu intermédiaire de tranche inférieure (PRITI) est désormais de 15 %, calculé avec un taux d’actualisation de 7 % ; celui pour les pays à revenu intermédiaire de tranche supérieur (PRITS) est de 10 %, avec un taux d’actualisation de 6 %.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Politique française en faveur du développement DPT ANNEXES PLF 2019 -->
 
 La méthode de comptabilisation actuelle des prêts consiste à prendre en compte les flux décaissés nets des remboursements. Un financement par prêt est donc notifié sur la durée entière du prêt, en flux. La réforme introduit une notification en équivalent-don (la comptabilisation se fera au moment des décaissements) : cette méthode permettra de mettre fin au système consistant à notifier des flux nets positifs dans un premier temps puis à soustraire des flux négatifs au fur et à mesure des remboursements d’un prêt : dorénavant, seule la partie correspondant à l’équivalent-don de chaque prêt sera comptabilisée. L’équivalent-don est en effet le produit du montant engagé du prêt – sa valeur nominale – et de son élément-don ; il dépend directement du mode de calcul de l’élément-don.
 
@@ -2171,7 +2093,6 @@ La méthode de comptabilisation de l’aide sera désormais plus cohérente : se
 L’aide au développement se décline en deux grandes catégories d’aide, selon qu’elle est allouée par la France à un pays donné, connu ex-ante (aide dite « bilatérale »), ou qu’elle est allouée à une institution menant des actions en faveur du développement dans des pays éligibles à l’aide publique au développement (aide « multilatérale »). La liste des organisations multilatérales éligibles à l’aide est décidée au sein du CAD.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 Politique française en faveur du développement ANNEXES DPT 85 -->
 
 ### AGENCE FRANÇAISE DE DÉVELOPPEMENT (AFD), SES INSTRUMENTS ET SES MOYENS FINANCIERS
 
@@ -2210,7 +2131,6 @@ L’AFD met en œuvre ses projets et programmes à l’aide d’une gamme varié
 - par le biais de sa filiale PROPARCO, elle octroie des prêts, prend des participations et des parts dans des fonds d’investissement en appui au développement du secteur privé ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Politique française en faveur du développement DPT ANNEXES PLF 2019 -->
 
 - elle s’appuie également sur le Fonds d’investissement et de soutien aux entreprises en Afrique (FISEA), créé en 2009 et géré par PROPARCO, pour financer les Petites et Moyennes Entreprises (PME) et Très Petites Entreprises (TPE) en Afrique sous forme de prêts participatifs ou de prises de participations, ou indirectement via des prises de parts dans des fonds d’investissement.
 
@@ -2233,7 +2153,6 @@ Les tableaux ci-après présentent (i) les ressources propres et les ressources 
 Source : AFD et DG-Trésor (ii) Ressources de l’AFD apportées par l’État (budgétaires et hors budget)
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2019 Politique française en faveur du développement ANNEXES DPT 87 -->
 
 <!-- tableau id=p087-t160 pages=87 -->
 | (iii) › Action ou programme intéressé ou nature de la dépense | Exécution 2017 › AE | Exécution 2017 › CP | LFI 2018 › AE | LFI 2018 › CP | PLF 2019 › AE | PLF 2019 › CP |
@@ -2273,7 +2192,6 @@ Source : AFD et DG-Trésor (ii) Ressources de l’AFD apportées par l’État (
 Sur le FSD, seules sont comptabilisées les opérations impliquant une activité de l’AFD, non les simples versements à des organisations multilatérales transitant par l’AFD en tant que gestionnaire du FSD.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Politique française en faveur du développement DPT ANNEXES PLF 2019 -->
 
 ### ACTIVITÉ OPÉRATIONNELLE DE L’AFD
 
@@ -2284,7 +2202,6 @@ S’agissant de la ventilation géographique des engagements de l’AFD (octrois
 (1) Liste nominative établie par le CICID en 2009 et actualisée en 2016 : Bénin, Burkina Faso, Burundi, Comores, Djibouti, Ethiopie, Guinée, Haïti, Madagascar, Mali, Mauritanie, Niger, République centrafricaine, République démocratique du Congo, Sénégal, Tchad, Togo. Le CICID du 8 février 2018 ajoute la Gambie et le Libéria. (2) Liste des pays de la Zone franc : Bénin, Burkina Faso, Côte d'Ivoire, Guinée Bissau, Mali, Niger, Sénégal, Cameroun, République centrafricaine, Congo, Gabon, Guinée Équatoriale, Tchad, Togo, Comores. (3) Liste des pays à mandat « Croissance verte et solidaire » : Chine, Thaïlande, Inde, Indonésie, Pakistan, Brésil, Mexique, Colombie, Philippines, Sri Lanka, Kazakhstan, Ouzbékistan, Arménie, Azerbaïdjan, Géorgie. (4) Liste indicative établie par le CICID en 2009 puis actualisée en 2012, 2013 et 2014 : Afghanistan, Territoires palestiniens, REP. Syrienne, REP. Soudan, Haïti, Yémen. (5) Hors FFEM et Participation. (6) Dont sous-participations PROPARCO (7) Hors FFEM et Participation. (8) Hors crédits délégués pour les autres bailleurs
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2019 Politique française en faveur du développement ANNEXES DPT 89 -->
 
 En dépit des vagues successives d’élargissement géographique du champ d’intervention de l’AFD, l’activité de l’Agence demeure caractérisée par la priorité africaine. Principale région d’intervention de l’Agence en 2017, l’Afrique subsaharienne a concentré 46 % des engagements totaux. Elle concentrait 74 % de l’effort financier de l’Agence.
 
@@ -2309,7 +2226,6 @@ S’agissant de la répartition sectorielle des engagements, le tableau suivant 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Politique française en faveur du développement DPT ANNEXES PLF 2019 -->
 
 ### EFFORT D’AIDE PUBLIQUE AU DÉVELOPPEMENT DE L’ÉTAT
 
@@ -2342,7 +2258,6 @@ Trois autres missions contribuent pour des montants élevés à l'effort d'APD :
 Les dotations en capital des banques de développement, qui interviennent à partir du compte d’affectation spéciale « Participations financières de l’État », sont comptabilisables en APD.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2019 Politique française en faveur du développement ANNEXES DPT 91 -->
 
 ### Le tableau ci-dessous retrace les crédits prévus en PLF 2019.
 
@@ -2391,7 +2306,6 @@ Les montants utilisés pour calculer l’effort d’APD correspondent à la somm
 (3) Conformément aux directives du CAD de l’OCDE, le montant retenu pour les crédits d’écolage éligibles à l’APD n’intègre pas les dépenses de personnel des actions 5 à 12 du programme 150.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Politique française en faveur du développement DPT ANNEXES PLF 2019 -->
 
 ### Les prélèvements sur recettes
 
@@ -2418,7 +2332,6 @@ Enfin, certains prêts dits de « refinancement » sont déboursés directement 
 Les quatre sections ci-dessous décrivent ces différents types de prêts, leur impact budgétaire et leur contribution à l’effort d’APD de la France.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2019 Politique française en faveur du développement ANNEXES DPT 93 -->
 
 ### 1. Les prêts concessionnels du Trésor
 
@@ -2453,7 +2366,6 @@ Dans le cadre de la politique d’aide publique au développement de la France, 
 Les décisions d’octroi des prêts de l’AFD et le niveau de bonification de ceux-ci tiennent compte des spécificités du prêt (durée par exemple), du niveau de développement du pays bénéficiaire, de sa situation financière et en particulier de son endettement, de sa position vis-à-vis de la communauté internationale et de la priorité que lui accorde la coopération française, dans le respect de l’objectif de concentration géographique de l’aide vers l’Afrique subsaharienne décidé réaffirmé en particulier par la loi n° 2014-773 du 7 juillet 2014.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Politique française en faveur du développement DPT ANNEXES PLF 2019 -->
 
 #### 2.2. Modalités de financement
 
@@ -2488,7 +2400,6 @@ Le calcul de l’impact en APD des ressources budgétaires octroyées à l’AFD
 1) A partir de 2018, les remboursements ne seront plus comptabilisés en APD négative compte tenu de la réforme de la comptabilisation qui entre en vigueur au 1er janvier 2018.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2019 Politique française en faveur du développement ANNEXES DPT 95 -->
 
 ### 3. Les prêts mis en œuvre par l’AFD pour le compte de l’État
 
@@ -2517,7 +2428,6 @@ Si le refinancement ne concerne que des montants en capital, l’opération est 
 [^3]: 3 La dernière créance ex-BFCE figurant à l’actif du compte de la mission « Prêts à des États étrangers » (i.e. les prêts concessionnels du Trésor-ex-RPE, ex-compte spécial du Trésor 903-07, les créances ex-BFCE et le compte de consolidation, ex-compte spécial du Trésor 903-17) a été inscrite dans les écritures du SCBCM Finances en 2016. Il n’y a donc plus de créance ex-BFCE.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Politique française en faveur du développement DPT ANNEXES PLF 2019 -->
 
 L’impact APD reflète ainsi :
 
@@ -2560,7 +2470,6 @@ Les annulations de créances Natixis sont quant à elles imputées sur le progra
 Les annulations portant sur des prêts du compte de concours financiers « Prêts à des États étrangers » donnent lieu à deux opérations consécutives. Lorsqu’un prêt est partiellement annulé et, pour le reste, rééchelonné, l’ensemble du prêt (parts annulée et rééchelonnée) est dans un premier temps refinancé : i.e. un nouveau prêt du Trésor est déboursé, dont le déboursement permet d’éteindre l’ancien prêt. Ce refinancement (déboursement d’un nouveau prêt) donne lieu à une dépense imputée sur le programme « Prêts à des États étrangers pour la consolidation de dettes envers la France » de la mission « Prêts à des États étrangers » (programme 852, ex CST 903-07). L’annulation est inscrite en loi de règlement en tant que solde débiteur du compte de concours financiers « Prêts à des États étrangers » non reporté sur l’exercice suivant.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2019 Politique française en faveur du développement ANNEXES DPT 97 -->
 
 <!-- tableau id=p097-t174 pages=97 -->
 - **Titre** : Le tableau ci-dessous présente, par programme et par mission, l’impact budgétaire et APD des annulations de dette.
@@ -2601,7 +2510,6 @@ Depuis 2013, le relèvement de ces plafonds d’annulation en loi de finances es
 Aucun relèvement de plafond n’a été réalisé en 2017.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Politique française en faveur du développement DPT ANNEXES PLF 2019 -->
 
 L’utilisation de ces plafonds est retracée ci-dessous :
 
@@ -2684,7 +2592,6 @@ Malawi, la Mauritanie, le Mozambique, le Rwanda, la Tanzanie ;
 Mauritanie, le Mozambique, le Rwanda, la Tanzanie et la République Démocratique du Congo ;
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2019 Politique française en faveur du développement ANNEXES DPT 99 -->
 
 - en 2014, la Bolivie, le Cameroun, le Congo, la Côte d’Ivoire, la Guinée, le Honduras, le Liberia, le Malawi, la
 
@@ -2743,7 +2650,6 @@ Tanzanie, le Tchad et la République Démocratique du Congo ;
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Politique française en faveur du développement DPT ANNEXES PLF 2019 -->
 
 <!-- tableau id=p100-t114 pages=100 -->
 | Pays méditerranéens : APD nette en millions d'euros | Pays méditerranéens : APD nette en millions d'euros | Pays méditerranéens : APD nette en millions d'euros | 2012 | 2013 | 2014 | 2015 | 2016 | 2017* |
@@ -2804,7 +2710,6 @@ Tanzanie, le Tchad et la République Démocratique du Congo ;
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2019 Politique française en faveur du développement ANNEXES 101 DPT -->
 
 <!-- tableau id=p101-t114 pages=101 -->
 | PRITS: APD nette en millions d'euros | + | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017* |
@@ -2831,7 +2736,6 @@ b : Les subventions correspondent aux subventions-projets de l’AFD, au fonds d
 e : Méthode de calcul de l’aide multilatérale imputée par l’OCDE : calcul dans un premier temps des flux d'aide que dédie une certaine agence multilatérale à un secteur en particulier comme proportion des flux d'aide totaux de la dite agence. La proportion obtenue pour chacune des agences multilatérales est appliquée aux contributions des donneurs au budget régulier de cette agence l'année n+2. Les montants résultants représentent les apports imputés des donneurs à un secteur en particulier à travers cette agence. Acronymes : Pays les moins avancés (PMA), Pays à faible revenu (PFR), Pays à revenu intermédiaire – tranche inférieure (PRITI), Pays à revenu intermédiaire – tranche supérieure (PRITS). Liste des pays en crise : Soudan du Sud, Cisjordanie et bande de Gaza, Afghanistan, Syrie, Haïti, Yémen ; Liste des pays méditerranéens retenue : Cisjordanie et bande de Gaza, Syrie, Turquie, Algérie, Égypte, Jordanie, Liban, Libye, Maroc, Tunisie
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Politique française en faveur du développement DPT ANNEXES PLF 2019 -->
 
 ### EFFORT D’AIDE PUBLIQUE AU DÉVELOPPEMENT DES COLLECTIVITÉS TERRITORIALES
 
@@ -2856,7 +2760,6 @@ Une circulaire de la Commission nationale de la coopération décentralisée (CN
 La loi Oudin-Santini de 2005 relative à la coopération internationale des collectivités territoriales a par ailleurs joué un rôle incitatif accru. Celle-ci permet aux communes et aux établissements publics de coopération intercommunale de financer, sur le budget des services publics de l'eau et de l'assainissement, des actions de coopération décentralisée, d'aide d'urgence ou de solidarité dans les domaines de l'eau et de l'assainissement. Le plafond des dépenses est fixé à 1 % des ressources affectées jusqu'ici à ces services. Cette même logique a été reprise pour l’instauration du « 1 % déchets » par l’article 14 de la loi n°2014-773 du 7 juillet 2014.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2019 Politique française en faveur du développement ANNEXES 103 DPT -->
 
 ### ÉTATS ET TERRITOIRES ÉLIGIBLES À L’APD
 
@@ -2928,7 +2831,6 @@ Nouvelle liste pour les apports 2018, 2019 et 2020 qui entrera en vigueur au 1 e
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Politique française en faveur du développement DPT ANNEXES PLF 2019 -->
 
 Source : OCDE (2014) (1) La résolution 68/L.20 de l'Assemblée générale des Nations Unies adoptée le 4 décembre 2013 stipule que la Guinée équatoriale sera retirée de la catégorie des pays les moins avancés trois ans et demi après l'adoption de la Résolution et que le Vanuatu sera retiré de la catégorie des pays les moins avancés quatre ans après l'adoption de la Résolution. (2) Antigua-et-Barbuda, le Chili et l'Uruguay ont dépassé le seuil de pays à haut revenue en 2012 et 2013. Conformément aux règles du CAD applicables à la révision de cette liste, ces trois pays seront retirés de la liste en 2017 s'ils continuent d'être des pays à haut revenu jusqu'en 2016.
 
@@ -2949,7 +2851,6 @@ Liste des Pays Prioritaires (Décision du CICID du 30 novembre 2016), entrée en
 Liste des Pays Prioritaires (Décision du CICID du 8 février 2018), entrée en vigueur pour les flux 2018 : Bénin, Burkina Faso, Burundi, Comores, Djibouti, Éthiopie, Gambie, Guinée, Haïti, Liberia, Madagascar, Mali, Mauritanie, Niger, République centrafricaine, République démocratique du Congo, Sénégal, Tchad, Togo.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2019 Politique française en faveur du développement ANNEXES 105 DPT -->
 
 ### GLOSSAIRE DES TERMES DE L’AIDE PUBLIQUE AU DÉVELOPPEMENT
 
@@ -2990,7 +2891,6 @@ Notion identifiée par le CAD depuis 1991 correspondant à un ensemble de projet
 Modalité d’aide imposant de financer l'acquisition de biens et de services exclusivement auprès de fournisseurs appartenant au pays qui a apporté les fonds d'aide.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Politique française en faveur du développement DPT ANNEXES PLF 2019 -->
 
 ### Appropriation
 
@@ -3037,7 +2937,6 @@ Document élaboré en partenariat par le MAEE pour définir pour un pays donné 
 Dépenses consenties par les donateurs et comptabilisées en aide publique au développement pour l’accueil et l’instruction d’étudiants étrangers sur leur territoire ou à l’étranger.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2019 Politique française en faveur du développement ANNEXES 107 DPT -->
 
 ### Harmonisation
 

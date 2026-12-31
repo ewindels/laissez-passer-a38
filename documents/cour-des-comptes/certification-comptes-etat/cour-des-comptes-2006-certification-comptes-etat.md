@@ -89,7 +89,6 @@ Le deuxième, ici présenté et joint également au projet de loi de règlement,
 Le troisième document est le rapport préliminaire au débat d’orientation budgétaire (Rapport sur la situation et les perspectives des finances publiques), prévu par l’article 58-3o de la LOLF. Déposé au cours du dernier trimestre de la session ordinaire, conjointement au rapport du Gouvernement sur l’évolution de l’économie nationale et sur les orientations des finances publiques, il traite des résultats de l’exécution de l’exercice antérieur, dans une analyse d’ensemble des finances publiques (État, organismes divers d’administration centrale, administrations de sécurité sociale, administrations publiques locales) et en les resituant dans une perspective de moyen terme.
 
 <!-- p. 5 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 La certification des comptes se définit comme l’opinion écrite et motivée que formule un organisme indépendant sur la conformité des états financiers d’une entité, dans tous ses aspects significatifs, à un ensemble donné de règles comptables.
 
@@ -104,7 +103,6 @@ Comme prévu par la loi organique en son article 27, l’État tient deux compta
 La certification délivrée aujourd’hui par la Cour des comptes porte donc sur les états financiers issus de la comptabilité générale, rassemblés dans le compte général de l’État, lui-même joint au projet de loi de règlement (article 54-7o de la loi organique) et comprenant la balance générale des comptes, le comptes de résultat, le bilan et ses annexes, ainsi qu’une évaluation des engagements hors bilan. En conséquence, des trois résultats que la loi de règlement arrête ou approuve en application de l’article 37 de la loi organique, la certification ne couvre que le résultat patrimonial visé au III de l’article, mais ni le résultat budgétaire visé au I, ni le résultat de trésorerie, visé au II, entendu comme le montant définitif des ressources et des charges de trésorerie présenté dans le tableau de financement.
 
 <!-- p. 6 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 3 -->
 
 L’articulation entre les deux comptabilités générale et budgétaire est également, pour les mêmes raisons, hors du champ présent de la certification. Au demeurant, les comptes de l’exécution budgétaire 2006 ont été produits à la Cour avec difficulté et trop tardivement pour permettre une vérification approfondie de cette articulation dans le délai imparti par la loi organique.
 
@@ -117,7 +115,6 @@ Les informations que l’État a données en annexe aux comptes pour compenser c
 La Cour se réfère, dans sa nouvelle mission de certification, aux normes internationales d’audit ISA (International Standards on Auditing) définies par la Fédération internationale des experts-comptables (IFAC). Ces dernières, qui ont été élaborées pour le secteur privé, prévoient que des adaptations peuvent être nécessaires pour le secteur public. De fait, plusieurs de ces normes sont inapplicables à la certification des comptes de l’État qui, contrairement aux entreprises, n’encourt pas de risques de continuité d’exploitation ; certaines autres ne peuvent être appliquées durant les premières années faute de comptes pro forma qui permettent de reconstituer les exercices antérieurs selon le nouveau référentiel comptable.
 
 <!-- p. 7 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Par ailleurs, la Cour a anticipé des dispositions procédurales qui, en accord avec les ministères concernés, devraient être insérées très prochainement dans le code des juridictions financières et consolidant la pratique d’échanges continus avec l’administration.
 
@@ -136,7 +133,6 @@ La Cour fait également référence à des « incertitudes » rencontrées dans 
 Ce sont l’intensité et la combinaison éventuelle des désaccords, des limitations et des incertitudes qui orientent le choix entre certification avec réserves, impossibilité de certifier et refus de certifier.
 
 <!-- p. 8 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 5 -->
 
 ## I - Position de la Cour sur les comptes de l’État de 2006
 
@@ -151,7 +147,6 @@ I.4. Le périmètre comptable de l’État comprend tous les services, établiss
 I.5. Le compte général de l’État est établi, pour la première fois et conformément à l’article 30 de la loi organique précitée, sur le fondement des principes et règles comptables applicables aux entreprises sous réserve des spécificités de l’État. Ces règles et principes ont été énoncés dans le recueil des normes comptables de l’État approuvé par arrêté du 21 mai 2004 et modifié par arrêté du 17 avril 2007 après avis du comité des normes de comptabilité publique. L’application de ce nouveau référentiel comptable a exigé d’importants retraitements du bilan d’ouverture au 1er janvier 2006 issu du compte général de l’administration des finances de 2005 établi selon l’ancien référentiel. Ce changement majeur a également nécessité des travaux considérables des ordonnateurs, de leurs services gestionnaires et des comptables publics visant à reconstituer, valoriser et fiabiliser les opérations d’inventaire conformément aux nouvelles règles comptables en vue de la constitution du bilan d’ouverture de 2006.
 
 <!-- p. 9 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ### 1 - Position sur le compte général de l’État
 
@@ -168,7 +163,6 @@ I.9. La Cour note tout d’abord qu’elle a été confrontée à plusieurs limi
 I.10. Les limitations générales tiennent, en premier lieu, aux systèmes d’information financière de l’État qui ne sont pas entièrement adaptés à la nouvelle comptabilité générale, ne permettent pas d’appliquer l’intégralité du référentiel comptable et ne ménagent pas systématiquement de chemin de révision permettant de remonter des états financiers aux opérations comptables d’origine et vice-versa. Elles découlent, en second lieu, des faiblesses des dispositifs de contrôle et d’audit internes à l’administration sur lesquels la Cour n’a pu que partiellement s’appuyer ; ces faiblesses actuelles n’ont pas permis d’abaisser suffisamment les risques d’erreurs significatives dans les comptes.
 
 <!-- p. 10 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 7 -->
 
 I.11. La Cour s’est aussi heurtée à des limitations spécifiques de moindre importance:
 
@@ -197,7 +191,6 @@ I.13. Le recensement des actifs du ministère de la défense, évalués dans les
 I.14. La valeur des participations de l’État dans ses opérateurs, évaluée dans les comptes de 2006 à 53,7 Md€, n’a pu être validée par la Cour en raison des multiples défauts des comptes des opérateurs. Compte tenu des limitations évoquées plus haut, l’incidence financière de ces défauts n’a pu être chiffrée.
 
 <!-- p. 11 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 I.15. Certaines immobilisations corporelles particulières de l’État (biens remis en concession, partenariats public-privé ou assimilés) ne figurent pas dans les comptes de l’exercice 2006. De même, les immobilisations incorporelles spécifiques à l’État, constituées principalement des droits que celui-ci détient à raison de l’occupation ou de l’exploitation du domaine public, n’ont pas été valorisées au bilan de l’exercice 2006. L’incidence financière de cette lacune sur les comptes de l’État n’est pas chiffrable.
 
@@ -212,7 +205,6 @@ I.19. La méthode d’évaluation du réseau routier national, ayant abouti à v
 I.20. La valeur du parc immobilier de l’État, estimée au 31 décembre 2006 à 49,1 Md€, est entachée d’incertitudes tenant aux procédures de recensement et d’inventaire des immeubles ainsi qu’aux imperfections des applications informatiques. Des anomalies dans l’évaluation de plusieurs biens et des lacunes dans leur recensement ont été mises en évidence sans que leur impact global sur les comptes ait pu être déterminé avec précision.
 
 <!-- p. 12 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 9 -->
 
 I.21. L’évaluation des créances et des droits acquis que les redevables détiennent sur le Trésor et qu’ils peuvent faire valoir d’un exercice sur l’autre n’a pu être validée par la Cour, car elle n’intégrait pour les premières qu’une partie des crédits de taxe sur la valeur ajoutée et ne prenait pas en compte, pour les seconds, les déficits reportables en avant dans le cadre de l’impôt sur les sociétés, bien que ceux-ci aient une incidence directe sur le produit de l’impôt futur. L’impact de ces omissions sur les comptes de 2006 n’a pu être chiffré.
 
@@ -227,7 +219,6 @@ I.24. La Cour estime que ces limitations, incertitudes ou désaccords doivent ê
 I.25. Par ailleurs, la Cour prend acte des engagements, précis et assortis d’un échéancier, que les autorités responsables ont pris en réponse aux difficultés qu’elle a relevées. La plupart de ces engagements sont mentionnés dans l’annexe au compte général de l’État et ont ainsi un caractère public. La Cour veillera à la réalisation de l’ensemble de ces engagements à l’occasion de ses travaux sur les comptes des prochains exercices.
 
 <!-- p. 13 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 I.26. Au vu des observations mentionnées aux paragraphes I.9 à I.23, la Cour ne peut certifier sans réserve qu’au regard des règles et principes comptables qui lui sont applicables, le compte général de l’État, dans tous ses aspects significatifs, soit régulier, sincère et donne une image fidèle de la situation financière et du patrimoine de l’État au 31 décembre 2006. Mais compte tenu à la fois des travaux déjà réalisés par l’administration pour établir le premier compte général de l’État sans avoir bénéficié d’une période transitoire, des informations détaillées contenues dans ce document et des engagements pris pour lever à court ou moyen terme les incertitudes et réduire les limitations et les désaccords qui subsistent, la Cour formule sur le compte général de l’État arrêté au 31 décembre 2006 une certification assortie de 13 réserves substantielles caractérisées dans les paragraphes précités et détaillées dans la partie II ci-dessous.
 
@@ -236,7 +227,6 @@ I.26. Au vu des observations mentionnées aux paragraphes I.9 à I.23, la Cour n
 I.27. Par ailleurs, la Cour a procédé à la vérification des informations données dans le rapport de présentation et le compte général de l’État. Les remarques et propositions de modification qu’elle a formulées ont été prises en compte et la Cour n’a plus d’observation à formuler sur leur sincérité et leur concordance avec le compte général de l’État.
 
 <!-- p. 14 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 11 -->
 
 ## II - Motivations détaillées de la position
 
@@ -249,7 +239,6 @@ II.3. Dans ce contexte, une réflexion doit être menée sur les voies et moyens
 1) Elle s’est étendue à 19 jours pour l’exercice 2006.
 
 <!-- p. 15 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 II.4. Le ministère des finances s’est engagé à aller vers une réduction de la durée de la période complémentaire, à étudier la faisabilité de la réalisation de clôtures intermédiaires sur certains cycles, à raccourcir les délais de production des comptes en recourant de manière plus systématique à des estimations et à améliorer le dossier de clôture mis à disposition du certificateur. Ces améliorations seront mises au point à partir d’un bilan de la clôture des comptes de 2006 qui sera partagé avec la Cour. Dans ce cadre, la Cour est prête à présenter en début de campagne sa stratégie d’audit sur la répartition dans le temps de ses missions intermédiaires et de ses missions finales.
 
@@ -264,7 +253,6 @@ II.7. Dans ce contexte, le producteur des comptes n’a pas cherché à invoquer
 2) « L’application [des] normes est liée à la mise en place des nouveaux systèmes d’information budgétaires et comptables de l’État. Elle ne pourra être intégralement réalisée qu’au moment où ces systèmes seront complètement déployés ».
 
 <!-- p. 16 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 13 -->
 
 a) Les risques afférents au fonctionnement actuel des systèmes
 
@@ -291,7 +279,6 @@ pour traiter des données de comptabilité générale et qui sont, dans le meill
 traiter de manière automatisée les écarts éventuels entre les données saisies par le comptable et celles émanant de l’ordonnateur ;
 
 <!-- p. 17 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 − l’infocentre India LOLF a été largement défaillant jusqu’au
 
@@ -316,7 +303,6 @@ II.10. Les audits de plusieurs applications informatiques remettantes essentiell
 professionnels, de nombreux contrôles encadrent de manière efficace les actes de gestion et les procédures programmées liées au recouvrement de l’impôt. Mais des retraitements lourds et porteurs de risques sont nécessaires pour la passation des écritures d’inventaire, ce qui n’en garantit ni l’exhaustivité ni l’exacte valorisation Ces risques sont avérés pour le calcul des produits à recevoir et des charges à payer de TVA ainsi que pour les remboursements à venir par le Trésor de crédits d’impôt sur les sociétés, qui ont été sous-évalués dans les comptes (cf. infra, § II.125, p. 42) ;
 
 <!-- p. 18 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 15 -->
 
 − pour l’application de virement des pensions PEZ, un dispositif
 
@@ -333,7 +319,6 @@ II.11. Des efforts importants ont été consentis par l’administration pour me
 II.12. C’est notamment le cas de l’application Orchidée qui sert au recensement des charges et des produits à rattacher à l’exercice. En effet, la traçabilité des écritures comptables n’est pas assurée entre les données contenues dans cette application et celles qui sont intégrées manuellement dans l’application CGL de tenue de la comptabilité générale de l’État. Il en résulte des risques de non comptabilisation ou de double comptabilisation lors de l’intégration des données en comptabilité générale dans l’application CGL par les trésoreries générales. En outre, s’agissant des charges de transfert, la sélection des opérations comptables par régime d’intervention n’a pu être mise en œuvre, car l’outil ne permet pas une analyse synthétique des programmes et actions par gestionnaire. Les développements informatiques qui auraient été nécessaires à la mise en œuvre de ce type d’analyse étaient irréalisables dans les délais impartis. L’administration s’est cependant engagée à prendre en compte les différents éléments relevés par la Cour dans une nouvelle version de l’application Orchidée.
 
 <!-- p. 19 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 II.13. Les audits informatiques de l’application PEZ et les vérifications de la Cour ont permis de constater que le chemin de révision au sein de l’application existait mais que sa complexité entraînait une incertitude sur la fiabilité des enregistrements comptables des charges de pensions et une limitation à la réalisation des vérifications de la Cour. En outre, l’application ne pouvait en aucun cas fonctionner comme une comptabilité auxiliaire par pensionné.
 
@@ -348,7 +333,6 @@ II.16.  Le projet Chorus est en cours d’élaboration. Il a pour objet de rasse
 II.17. Le programme Copernic dont le développement ne sera pas achevé avant 2010 ou 2011 a pour objectif principal de mettre en place un compte fiscal simplifié. L’un des volets essentiels pour la tenue de la comptabilité est le déploiement à horizon 2010 de l’application RSP qui assurera en deux étapes le recouvrement de l’ensemble des impôts. Au-delà des gains de productivité et de sécurisation des informations attendus, le programme Copernic doit être à même de garantir la saisie et la conservation de toutes les données nécessaires au recensement exhaustif et à l’exacte évaluation des créances et des dettes vis-à-vis des redevables et au correct rattachement des produits et des charges à l’exercice. Il doit donc pouvoir fonctionner comme une comptabilité auxiliaire, même s’il ne transmet à Chorus que des comptes rendus d’évènements, et assurer un chemin de révision ergonomique ascendant et descendant.
 
 <!-- p. 20 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 17 -->
 
 II.18. L’Opérateur national de la paye dont le déploiement est prévu entre 2010 et 2014 est un nouveau système d’information qui a pour objet d’industrialiser et de fiabiliser le processus de la paye de 2,5 millions de fonctionnaires. Il doit être articulé avec les systèmes d’information des ressources humaines des différents ministères gestionnaires de telle manière que les données administratives des agents soient très substantiellement améliorées et assurent un correct rattachement des charges et des produits à l’exercice et qu’un chemin de révision ergonomique soit garanti au certificateur.
 
@@ -367,7 +351,6 @@ a) Le contrôle interne
 II.22. Les faiblesses de l’environnement informatique n’ont été, en 2006, que partiellement corrigées par le dispositif de contrôle interne en cours de déploiement.
 
 <!-- p. 21 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 II.23. En matière comptable, le contrôle interne est un ensemble de dispositifs formalisés et permanents choisis par l’encadrement et mis en œuvre par les responsables de tous niveaux pour maîtriser le fonctionnement de leurs activités en vue de fournir une assurance raisonnable de la régularité, de la sincérité et de l’image fidèle des comptes. Il doit avoir pour effet de réduire le risque d’erreurs ou d’omissions significatives dans les comptes.
 
@@ -384,7 +367,6 @@ II.28. La situation du ministère de l’économie, des finances et de l’indus
 II.29. De manière générale, compte tenu de leurs délais d’adoption, les plans d’actions ministériels n’ont pu produire leurs effets pour l’exercice 2006. Par ailleurs, les activités de contrôle déjà mises en place, certaines préexistant à la LOLF, ne sont généralement pas formalisées, ce qui ne permet pas à la Cour de vérifier leur effectivité. En outre, les comptables publics — et notamment les contrôleurs budgétaires et comptables ministériels assignataires, dotés de moyens insuffisants pour exercer leurs responsabilités comptables — n’ont pu pleinement effectuer sur les écritures relevant de leur compétence les contrôles nécessaires, ni exercer leur rôle de garants de la qualité comptable.
 
 <!-- p. 22 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 19 -->
 
 II.30. Au total et malgré les progrès réalisés en 2006, la Cour estime que l’effectivité du contrôle interne n’était pas suffisante dans l’ensemble de l’administration pour abaisser les risques d’erreurs significatives dans les comptes à un niveau raisonnable, ce qui constitue une limitation de l’étendue des travaux de certification.
 
@@ -401,7 +383,6 @@ II.34. En outre, l’organisation de l’audit interne au plan interministériel
 II.35. Ne pouvant encore s’appuyer sur des dispositifs d’audit interne de l’administration, à l’exception de la MAEC, la Cour fait le constat d’une limitation de ses propres travaux d’audit dans le cadre de la certification.
 
 <!-- p. 23 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### 3 - Les actifs du ministère de la défense
 
@@ -420,7 +401,6 @@ II.39. Plusieurs catégories de biens sont exclues des bilans d’ouverture et d
 3) Ce chiffre est indiqué sous les réserves et limites décrites infra. Il comprend les actifs immobiliers pour 18 Md€, les immobilisations incorporelles pour 34 Md€, les autres immobilisations corporelles pour 100 Md€, et les stocks pour 33 Md€.
 
 <!-- p. 24 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 21 -->
 
 Certains matériels outre-mer, en opérations extérieures, délivrés aux formations ou placés à bord des bâtiments, ainsi que certaines munitions d’exercice et les stocks de pièces de rechange et d’outillage mis à disposition d’industriels ne sont pas recensés.
 
@@ -437,7 +417,6 @@ II.43. Les immobilisations corporelles correspondant aux armements figurent au b
 II.44. La mise en application des principes comptables de valorisation des immobilisations corporelles, incorporelles et des stocks se heurte à des difficultés pratiques considérables liées à l’ancienneté des matériels, aux procédures d’acquisition et au volume des informations concernées. La très grande majorité des matériels, et notamment ceux fabriqués sous maîtrise d’œuvre de la délégation générale pour l’armement ou par la direction des constructions navales pour les bâtiments de la marine nationale admis au service actif avant 2003, n’a pu être valorisée dans le respect des normes et des écarts importants sont constatés entre les services pour des matériels similaires. La valorisation de ces équipements a été réalisée sur la base des coûts présents dans les systèmes d’information logistiques, qui ne répondent pas aux critères posés par les normes. En effet, la norme no 6 indique que les biens sont évalués à leur coût d’acquisition. Dans le cas où ce coût ne pourrait être retrouvé, la norme admet que des méthodes statistiques puissent être utilisées pour reconstituer les coûts d’entrée. Une méthode statistique suppose néanmoins le recours à une base d’information fiable (comme par exemple des prix catalogue) permettant de limiter la marge d’erreur à un niveau acceptable. Dans le cas des matériels et des stocks du ministère de la défense, la majeure partie des actifs provient de la délégation générale pour l’armement, et sont assortis dans les systèmes d’information de prix qui ne sont pas issus d’une facturation de la délégation générale pour l’armement mais d’informations souvent non écrites dont la pertinence n’est pas auditable. Ces prix ne constituent en aucun cas une méthode statistique d’évaluation au sens de la norme. Ils auraient dû être remplacés, au moins pour les matériels les plus significatifs non encore amortis, par des évaluations affinées, homogènes entre les armées, tenant compte des meilleures estimations disponibles au sein du ministère.
 
 <!-- p. 25 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 II.45. En outre, des insuffisances ont été relevées quant aux durées d’amortissement pratiquées, qui ne traduisent pas la durée d’utilisation probable des matériels, et à l’absence systématique de dépréciations dans de nombreux services. Les coûts de démantèlement des immobilisations et des stocks en fin de vie ne font enfin l’objet d’aucun provisionnement. Ce dernier point est indiqué dans l’annexe au compte général de l’État (cf. Note 8, partie 8.2).
 
@@ -448,7 +427,6 @@ II.47. Les immobilisations incorporelles comptabilisées en 2006 sont, pour l’
 II.48. Si elle traduit en comptabilité des masses financières reflétant une réalité économique, la méthode forfaitaire retenue pour la comptabilisation des coûts de développement des programmes d’armement ne répond pas aux critères posés par la norme no 5 sur les immobilisations incorporelles. Celle-ci prévoit, en effet, des règles strictes d’enregistrement des actifs incorporels afin de s’assurer que ces actifs dénués de support physique disposent d’une base solide de comptabilisation.
 
 <!-- p. 26 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 23 -->
 
 II.49. Les stocks ne sont pas évalués selon l’une des deux méthodes autorisées par la norme no 8, soit la méthode du premier entré-premier sorti, soit celle du coût unitaire moyen pondéré. En effet, les systèmes d’information de gestion des stocks incluent le plus souvent le coût du dernier approvisionnement qui vient effacer à chaque nouvel achat les données précédentes. Cependant, cette information est mentionnée dans l’annexe au compte général de l’État (cf. partie 2, paragraphe 2.3.2).
 
@@ -465,7 +443,6 @@ II.52. L’analyse des fichiers d’inventaire du bilan de clôture a conduit à
 II.53. Les ajustements globaux comptabilisés représentent des écarts de plusieurs milliards d’euros, en plus et en moins. Ils ne se justifient que par la volonté d’ajuster les comptes sur la situation présentée dans les fichiers d’inventaires du bilan de clôture. Ils correspondent pour partie à des anomalies non identifiées. Cet ajustement sur les fichiers d’inventaires de fin 2006 entraîne des incohérences comptables qui faussent les données du bilan d’ouverture et celles du bilan de clôture et auront également des répercussions sur les comptes de la gestion 2007.
 
 <!-- p. 27 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 II.54. Il est vraisemblable que des extensions de périmètre seront à nouveau constatées dans les années à venir. Elles devront être proposées et justifiées par les responsables des inventaires.
 
@@ -484,7 +461,6 @@ non comptabilisés pour les missiles nucléaires) mais également les opération
 II.56. Les évaluations des encours d’immobilisations ont été reconstituées à partir de ces mises en service, vraisemblablement sous-estimées, mais également des flux annuels de paiements de la comptabilité qui sont venus augmenter les encours. L’ensemble des dépenses a été comptabilisé en immobilisations corporelles en cours (aucun paiement n’a été enregistré en immobilisations incorporelles en cours) et la part des dépenses immobilisables a été surestimée par rapport aux données fournies par la délégation générale pour l’armement. Au total, l’augmentation des encours d’immobilisations incorporelles de 14 Md€ à 18 Md€ entre les bilans d’ouverture et de clôture n’est pas justifiée.
 
 <!-- p. 28 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 25 -->
 
 e) Les immobilisations et charges à payer
 
@@ -505,7 +481,6 @@ II.61. Par courrier du 19 avril 2007 le directeur de cabinet du ministre de la d
 II.62. La démarche s’inscrit dans une logique de trajectoire pluriannuelle qui couvre deux aspects principaux : les travaux de la délégation générale pour l’armement pour achever la mise en place d’une gestion comptable des opérations d’armement en cours et un ensemble d’actions qui porte plus généralement sur l’extension du périmètre du bilan, les outils et méthodes et les questions de normes.
 
 <!-- p. 29 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 II.63. La trajectoire que la délégation générale pour l’armement est déterminée à suivre pour fiabiliser le traitement comptable des opérations d’armement en cours comprend notamment :
 
@@ -530,7 +505,6 @@ II.64. Cette trajectoire implique l’affectation de moyens à la fois en intern
 II.65. Le deuxième volet des engagements du ministère de la défense apporte des compléments au plan d’action ministériel de cette administration. Ceux-ci portent principalement sur l’amélioration du périmètre de recensement des actifs, sur les outils et méthodes permettant de renforcer la fiabilité et l’auditabilité des données en lien avec le département comptable ministériel, sur les précisions normatives à mettre au point en lien avec la DGCP et particulièrement l’harmonisation des règles d’amortissement des actifs et des seuils d’inscription à l’actif et de suivi des inventaires, ainsi que la définition des modalités de traitement comptable des actifs par composants et des provisions pour remise en état d’actifs (démantèlement, désamiantage, dépollution).
 
 <!-- p. 30 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 27 -->
 
 II.66. Par un courrier du 2 mai 2007, le secrétaire général pour l’administration du ministère a complété ces engagements sur deux points soulevés par la Cour.
 
@@ -551,7 +525,6 @@ II.68. Les participations financières détenues par l’État dans ses opérate
 II.69. Le ministère de l’économie, des finances et de l’industrie a d’ores et déjà engagé des travaux d’amélioration de la qualité des comptes des établissements publics nationaux (EPN) des. Un chantier de fiabilisation du parc immobilier présumé contrôlé par les EPN a été initié en 2006. Un important travail de rapprochement des données visant à confirmer les éléments du TGPE et à recenser les créances et les dettes réciproques entre l’État et ces établissements a été engagé. Des actions de sensibilisation auprès des ordonnateurs et des agents comptables aux exigences de qualité comptable et la mise en place de procédures de contrôle interne ont été poursuivies. Un infocentre a été mis en place afin d’automatiser le processus de remontée des comptes des EPN.
 
 <!-- p. 31 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 II.70. Malgré l’importance des travaux menés par les services de l’État, un certain nombre de lacunes subsistent :
 
@@ -580,7 +553,6 @@ inventaire exhaustif et fiable des biens qu’ils contrôlent ; plus rares encor
 aux EPN ont été relevées ; ainsi la date retenue pour la comptabilisation des immobilisations est parfois celle de la date d’émission du mandat, ce qui n’est pas conforme à la réglementation ; les amortissements sur les biens propres, comme l’amortissement neutralisé sur les biens dont le renouvellement incombe à l’État, ne sont pas effectués conformément aux instructions comptables ; pour la période antérieure à la mise en place des logiciels, les dépréciations ont été parfois remplacées par des amortissements.
 
 <!-- p. 32 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 29 -->
 
 − les principes et règles comptables qui s’appliquent à l’État et à
 
@@ -595,7 +567,6 @@ II.71. L’ensemble de ces lacunes conduit à constater une limitation des véri
 II.72. Le ministère des finances entend poursuivre, pour la période 2007 à 2009, ses actions de fiabilisation des biens contrôlés par les opérateurs en vue d’en assurer la valorisation correcte et la comptabilisation complète. Il s’est également engagé, en liaison avec les ministères de tutelle, à définir des cibles et un calendrier d’actions prioritaires (élargissement de l’obligation de recourir à la procédure de certification des comptes, développement du contrôle et de l’audit internes, établissement de plans d’action de fiabilisation des comptes). Des travaux spécifiques seront notamment consacrés aux établissements sous tutelle du ministère chargé de l’enseignement supérieur et de la recherche pour lesquels des faiblesses importantes ont été relevées en matière de tenue de la comptabilité. Le ministère des finances s’est également engagé à saisir le comité des normes comptables de l’État en vue de clarifier le référentiel comptable applicable, régler les conflits de normes et préparer l’étape ultérieure de consolidation des comptes de l’État avec ceux de ces entités.
 
 <!-- p. 33 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ### 5 - Les immobilisations corporelles et incorporelles spécifiques
 
@@ -612,7 +583,6 @@ II.77. Le producteur des comptes a justifié sa prudence sur le sujet général 
 II.78. Même si l’identification et la valorisation des biens concédés ou remis en concession et des immobilisations incorporelles spécifiques soulève des difficultés méthodologiques, il est manifeste et il n’est pas contesté que ces actifs particuliers auraient dû figurer au bilan de l’État au 31 décembre 2006, ce qui n’a pas pu être effectué par le producteur des comptes même si des efforts importants ont été déployés pour mieux cerner le périmètre de ces immobilisations. La Cour constate qu’il en résulte un désaccord sur la valorisation de l’actif immobilisé.
 
 <!-- p. 34 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 31 -->
 
 II.79. Le ministère des finances a pris des engagements pour 2007. Un premier chantier interministériel de recensement des contrats de concession sera lancé. Le traitement des immobilisations incorporelles spécifiques et des partenariats public-privé fera également l’objet de travaux visant à permettre une première comptabilisation pour l’exercice 2008.
 
@@ -625,7 +595,6 @@ II.81. La diminution de la durée de vie moyenne de la dette est obtenue au moye
 II.82. Dans le dispositif utilisé, l’État conserve ses emprunts émis à taux fixe sur longue période (10 ans par exemple) mais trouve sur les marchés financiers des contreparties qui acceptent de payer les intérêts à taux fixe sur un montant correspondant à une partie de ces emprunts et leur paie en échange des intérêts sur le même montant mais à un taux variable (Euribor 6 mois) qui est révisé tous les 6 mois en fonction des conditions du marché durant toute la durée du contrat (10 ans en l’occurrence). Ne souhaitant pas rester exposé au taux variable, l’État s’engage simultanément dans un deuxième contrat aux termes duquel il reçoit en principe le même taux variable que celui qu’il doit verser dans le cadre du premier contrat (Euribor 6 mois) et paye un taux fixe correspondant à une échéance un peu plus longue (2 ans). Ces contrats d’une durée plus courte que les premiers sont systématiquement renouvelés à l’échéance. La combinaison des deux types de contrat, lorsqu’ils sont parfaitement adossés l’un à l’autre, revient pour l’État à ne payer que des intérêts à taux fixe. Elle a surtout pour effet de le faire bénéficier de taux d’intérêt portant sur une durée plus courte que celle de ses emprunts émis (taux à 2 ans contre taux à 10 ans).
 
 <!-- p. 35 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 II.83. Au 31 décembre 2006, le portefeuille de contrats d’échange de taux d’intérêt figure au hors-bilan de l’État pour un montant total de 44 412 M€ (valeur nominale des contrats), avec des durées s’échelonnant entre 2 et 15 ans. Il se compose des éléments suivants :
 
@@ -652,7 +621,6 @@ II.87. Toutefois, les conditions que cette norme fixe et celles posées par les 
 II.88. En premier lieu, il ne répond pas à deux éléments constitutifs d’une couverture du risque global de taux. D’une part, il accroît l’exposition de la dette au risque de révision de taux à la fois sur le taux Euribor 6 mois et sur le taux à 2 ans, car, du fait des contrats d’échanges, le taux d’intérêt applicable aux emprunts couverts est renouvelé tous les six mois et tous les deux ans au lieu de l’être tous les dix ans. D’autre part, il suppose une anticipation sur l’évolution des taux, car il est efficace à condition notamment que les taux à court terme se maintiennent en deçà des taux à long terme. Une telle prise de position ne correspond pas à l’objectif d’une couverture du risque global de taux d’intérêt.
 
 <!-- p. 36 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 33 -->
 
 II.89. En second lieu, les modalités de mise en place, de gestion et de suivi des contrats d’échange de taux ne respectent pas les conditions prévues par la norme. Au moment de l’arrêté des comptes, la pertinence, la mise à jour et la documentation du modèle ayant servi de base à la définition de la stratégie poursuivie étaient insuffisantes pour attester l’efficacité du dispositif. Or ces éléments sont des conditions substantielles du classement d’opérations dans la catégorie de macro-couverture.
 
@@ -663,7 +631,6 @@ II.91. En ce qui concerne les modalités de gestion du dispositif, le ministère
 II.92. Par ailleurs, en ce qui concerne la qualification du dispositif mis en œuvre, le ministère a également indiqué son intention de saisir le comité des normes des difficultés rencontrées dans l’application de la norme no 11 pour les contrats d’échange de taux.
 
 <!-- p. 37 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### 7 - Le compte des opérations de la Coface effectuées avec la garantie de l’État
 
@@ -676,7 +643,6 @@ II.95. Or, un actif et un passif ne peuvent exister sans être rattachés à une
 4) Celle-ci a pour actionnaire depuis 2002 le groupe Natexis Banques Populaires, devenu Natixis en décembre 2006.
 
 <!-- p. 38 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 35 -->
 
 II.96. En outre, les normes comptables de l’État retiennent le critère de contrôle et non celui de la propriété, pour déterminer le périmètre de comptabilisation des actifs, le contrôle s’appréciant « en fonction des conditions d’utilisation du bien : pouvoir de décision sur l’utilisation, responsabilités, charges et risques liés à ce pouvoir ». Ces conditions sont remplies dans le cas d’espèce, car si la Coface dispose du pouvoir d’instruction, de décision et de gestion des polices et des sinistres, l’État se réserve le pouvoir de décision sur les demandes de promesse de garantie les plus importantes. De plus, l’État effectue chaque année au profit du budget général un prélèvement sur la trésorerie de l’établissement, qui relève de sa décision et qui correspond principalement aux récupérations sur d’anciens sinistres indemnisés auparavant par des versements du budget général. Les produits constatés à ce titre dans les comptes de l’État ont atteint 1 Md€ en 2004, 2 Md€ en 2005 et 2,5 Md€ en 2006.
 
@@ -687,7 +653,6 @@ II.98. Sans méconnaître la complexité du sujet et les contraintes qui pèsent
 II.99. Le ministère des finances s’est engagé à rechercher, en accord avec la Coface, les modifications nécessaires et notamment une amélioration de la présentation de ce compte de façon à faire apparaître clairement sa nature patrimoniale spécifique dans les comptes de la Coface. Il s’est aussi engagé à opérer les prélèvements sur ce compte dans le cadre qui sera désormais défini dans le tableau A de la loi de finances initiale ou rectificative de l’exercice. La convention financière entre l’État et la Coface sera modifiée à cette fin et pour introduire par ailleurs une disposition visant à maintenir la liquidité du compte.
 
 <!-- p. 39 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ### 8 - La section des fonds d’épargne centralisés à la Caisse des dépôts et consignations
 
@@ -700,7 +665,6 @@ II.102. Comme elle l’avait indiqué dans son rapport particulier sur les compt
 5) La base juridique de cette garantie de l’État est constituée des articles L. 221-8 et L. 518-26 du code monétaire et financier et de la loi de finances pour 1983 du 29 décembre 1982.
 
 <!-- p. 40 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 37 -->
 
 référentiels comptables internationaux (IAS 31, § 19, SIC 12, § 1 et IPSAS 8, § 24) ont tous évolué vers une consolidation des comptes d’entités sans personnalité morale avec ceux de l’entité qui les contrôle.
 
@@ -711,7 +675,6 @@ II.104. A contrario, l’État fixe les emplois des fonds d’épargne et certai
 II.105. Au regard du critère de contrôle la section des fonds d’épargne a les mêmes caractéristiques que la section générale et devrait donc être classée comme cette dernière en entité non contrôlée au compte de participations de l’État. La circonstance qu’elle n’ait pas la personnalité morale n’est pas déterminante, car les deux sections sont placées sous la même autorité. Le fait que la norme no 7 n’ait pas prévu le cas des fonds d’épargne ne saurait emporter pour conséquence qu’ils devraient être exclus de la comptabilité de l’État en tant qu’entité non contrôlée à la valeur d’acquisition. L’absence de personnalité morale n’a pas empêché l’État, en accord avec la Cour, de comptabiliser dans ses participations le service annexe d’amortissement de la dette (SAAD) qui est un service sans personnalité juridique doté d’une comptabilité distincte au sein de celle de la Société nationale des chemins de fer français (SNCF), mais non encore intégré au 31 décembre 2006.
 
 <!-- p. 41 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 II.106. La garantie de l’État étant donnée aux épargnants et non à la section des fonds d’épargne, le rattachement des actifs et des passifs constitutifs de cette section à une personne morale, la Caisse des dépôts, qui en assure la gestion « sous mandat » et, par voie de conséquence, leur valorisation parmi les entités non contrôlées par l’État, ne sont en aucune manière contraires aux dispositions du code monétaire et financier et ne préjugent en rien des questions de propriété.
 
@@ -726,7 +689,6 @@ II.109. Le réseau routier national en service figure dans les comptes au 31 dé
 II.110. À l’occasion de ses vérifications intermédiaires (cf. infra, § III.7, p. 50), la Cour avait émis des doutes sur la fiabilité de la méthode retenue pour valoriser cet actif particulier de l’État.
 
 <!-- p. 42 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 39 -->
 
 II.111. Au vu de cette difficulté, le ministère des transports, de l’équipement, du tourisme et de la mer a diligenté un audit interne afin d’expertiser la méthode. Cet audit, conduit par le Conseil général des ponts et chaussées, conclut que la valorisation du réseau routier national est réaliste. Il note néanmoins des incertitudes affectant à la fois sa valeur de reconstruction à neuf et ses dépréciations. En tout état de cause, au moment où les comptes ont été arrêtés, les conclusions de cet audit, sur lesquelles s’est appuyée l’administration pour valider l’évaluation du réseau routier, étaient partielles et provisoires. En outre, elles ont été produites à la Cour dans des délais qui ne permettaient pas leur analyse en temps utile pour les vérifications des comptes, ce qui constitue une limitation à l’étendue des travaux de certification. Pour l’ensemble de ces raisons, la Cour considère que des incertitudes demeurent sur la méthode d’évaluation des routes.
 
@@ -737,7 +699,6 @@ II.113. Par ailleurs, à titre exceptionnel, les données comptables de 2006 ont
 II.114. En ce qui concerne les infrastructures routières en cours de construction (valeur nette comptable de 9,5 Md€ au 31 décembre 2006), les contrôles effectués sur la procédure d’inventaire et de valorisation ont mis en évidence de nombreuses incertitudes sur leur recensement et, par voie de conséquence, sur la fiabilité des données chiffrées qui en résultent. L’exhaustivité et l’exactitude des données n’apparaissent pas assurées, une dizaine de directions départementales de l’équipement (DDE) ayant été défaillantes dans la fourniture des données. Parallèlement, les encours correspondant à des opérations transférées aux collectivités locales n’ont pas été sortis du bilan de l’État.
 
 <!-- p. 43 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 II.115. Ainsi, malgré le travail important accompli par les services de l’État qui constitue une base solide pour le recensement et la valorisation du réseau routier national en service, la Cour ne peut valider, en l’état, du fait des incertitudes décrites précédemment, le montant du réseau routier en service et celui des infrastructures routières en cours de construction, qui figurent dans les bilans d’ouverture et de clôture de l’exercice 2006.
 
@@ -770,7 +731,6 @@ II.117. Le patrimoine foncier et les constructions en service de l’État figur
 II.118. Cette évaluation repose, pour l’essentiel, sur des valeurs de marché. Des immeubles historiques, certains biens particuliers comme les cimetières notamment, ont toutefois été évalués à l’euro symbolique ; les établissements pénitentiaires figurent au bilan pour une valeur de 4,4 Md€ qui correspond à leur coût de remplacement déprécié pour tenir compte de leur spécificité.
 
 <!-- p. 44 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 41 -->
 
 II.119. Le recensement et l’évaluation de ce patrimoine dépendent de la tenue du tableau général des propriétés de l’État (TGPE). Cette application, présentée comme un outil de comptabilité auxiliaire, comporte plusieurs défauts. Elle ne contient, en effet, qu’un nombre limité de contrôles automatisés, dont certains sont déficients. Elle ne permet aucune historisation des données. Elle ne comporte pas d’interface avec les applications de dépense et la comptabilité générale. Dans ce contexte, la volumétrie et la complexité des contrôles manuels nécessaires à la fiabilisation et à l’intégration en comptabilité générale des données financières relatives au parc immobilier constituent une limite à la mise en œuvre de contrôles approfondis par la Cour.
 
@@ -783,7 +743,6 @@ II.122. Par ailleurs, des modifications substantielles des données sur les surf
 II.123. L’incertitude sur la valeur d’un patrimoine aussi important et aussi spécifique est aggravée par différentes faiblesses du processus d’inventaire et de valorisation. Pour ces raisons, la Cour n’a pas pu valider la valorisation de l’ensemble du parc immobilier de l’État.
 
 <!-- p. 45 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 II.124. Partageant largement ces constats, le ministère des finances s’est engagé :
 
@@ -812,7 +771,6 @@ II.126. Selon les impositions, la possibilité pour le redevable d’utiliser ce
 II.127. Les limites fonctionnelles de l’application MÉDOC, au cœur de l’architecture informatique métier de la direction générale des impôts (cf. supra, § II.14, p. 16), ne permettent pas un recensement immédiat et fiable des obligations fiscales reportables à valoriser. Cette application ancienne a été construite en fonction d’une logique de comptabilité de caisse et les événements de gestion conduisant à la constatation d’une dette en faveur des redevables ne sont pas traduits automatiquement en comptabilité générale.
 
 <!-- p. 46 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 43 -->
 
 II.128. Pour se conformer néanmoins aux principes de la comptabilité d’engagement et aux normes comptables, l’administration a valorisé à la clôture des comptes, selon une procédure alternative, les obligations fiscales reportables. Mais les résultats de ces travaux et la qualité des données produites ne mettent pas la Cour en mesure de se prononcer sur la fiabilité des écritures comptables correspondantes.
 
@@ -827,7 +785,6 @@ II.132. Dans la même logique, les impacts des déficits fiscaux en matière d�
 II.133. Les déficits n’ont pas été recensés à la clôture 2006 et leur non prise en compte sous évalue le montant des provisions de l’État envers les redevables de l’impôt sur les sociétés.
 
 <!-- p. 47 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 II.134. Or, la Cour constate que ces déficits sont connus de l’administration, car ils sont portés dans les liasses fiscales et les montants d’impôt qui leur sont liés figurent dans la comptabilité des entreprises concernées. La comptabilité de l’État doit enregistrer les effets de ces déficits, puisque le droit de l’entreprise de les déduire de son assiette imposable au cours des exercices ultérieurs jusqu’à leur épuisement constitue bien pour l’État une obligation de ne pas réclamer pour chacun de ces exercices le montant de l’impôt résultant de l’imputation ultérieure correspondant à l’assiette imposable. Les conditions de constitution d’une provision pour risques et charges sont de ce fait même réunies : l’obligation de l’État est avérée dès lors que l’entreprise revient à meilleure fortune, le montant est connu avec précision et la non rentrée de produits fiscaux est certaine. La comptabilisation d’une provision conduit à traduire plus fidèlement la réalité de la situation économique. Lors des exercices suivants, cette provision aura vocation à être reprise à hauteur des déficits fiscaux utilisés et imputés sur les bénéfices fiscaux. La comptabilité de l’État respectera ainsi le principe du rattachement à l’exercice des produits régaliens concernés en fonction de la situation fiscale des entreprises à son égard.
 
@@ -840,7 +797,6 @@ II.136. Pour pallier certaines de ces insuffisances, la direction générale des
 II.137. Dans sa mission économique et sociale, l’État finance, directement ou indirectement, de très nombreux dispositifs d’intervention à l’intention de divers bénéficiaires (ménages, entreprises, collectivités territoriales, associations, etc.). Le total des charges d’intervention s’élève au 31 décembre 2006 à un peu plus de 147 Md€ et le montant des passifs inscrits dans les comptes après prise en compte des ajustements demandés par la Cour s’élève à 29,5 Md€ de provisions pour charges, 7,2 Md€ de charges à payer et 8,2 Md€ d’autres dettes non financières.
 
 <!-- p. 48 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 45 -->
 
 II.138. Si, avant la réforme comptable, l’État avait déjà une bonne connaissance du montant des dépenses d’intervention payées chaque année, il ne chiffrait pas systématiquement ce à quoi il était engagé au-delà d’une année au titre des divers régimes d’intervention en vigueur, ni ce qui lui restait à payer en fin d’exercice.
 
@@ -851,7 +807,6 @@ II.140. La Cour constate que le producteur des comptes a consenti des efforts tr
 II.141. Au cours de ses vérifications, la Cour a notamment mis en évidence, dans le bilan d’ouverture de 2006, la difficulté de comptabiliser des provisions pour les interventions agricoles gérées par le Centre national pour l’aménagement des structures des exploitations agricoles (1 356 M€ dont 840 M€ sont constitués par les annuités futures de la contribution de l’État à l’indemnité viagère de départ, calculées sur des bases statistiques), pour les aides à l’emploi gérées par le même opérateur (1 174 M€), pour les engagements de l’État vis-à-vis de Réseau Ferré de France (320 M€), pour la contribution de l’État au régime de cessation d’activité des travailleurs salariés (276 M€).
 
 <!-- p. 49 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 II.142. Des corrections ont été apportées pour des montants très significatifs dans les comptes au titre des différentes anomalies chiffrées qui ont été relevées par la Cour dans ce domaine. Elles ont eu pour effet de dégrader la situation nette du bilan d’ouverture de 4,5 Md€ et le solde des opérations de l’exercice de 0,9 Md€. Cependant l’échantillon de vérification de la Cour ne représentait que 20 % environ des mesures d’intervention en crédits de paiement de la loi de finances initiale pour 2006, alors que les passifs à recenser dépassent le cadre strict des crédits budgétaires.
 
@@ -866,7 +821,6 @@ II.146. Il en résulte un double constat, d’une part, de limitation liée aux 
 II.147. Le ministère des finances est prêt à saisir le comité des normes pour clarifier le fait générateur de la charge et à inciter les ministères gestionnaires à analyser les principales procédures d’intervention afin d’identifier de manière précise la naissance des engagements de l’État qui nécessitent la comptabilisation de passifs.
 
 <!-- p. 50 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 47 -->
 
 ### 13 - Les comptes des Pouvoirs publics
 
@@ -881,7 +835,6 @@ II.151. À l’issue de ses travaux, l’entité tierce, qui bénéficiera pour 
 II.152. Les délais requis par cette démarche ne permettant d’aboutir à l’intégration des comptes des assemblées dans ceux de l’État qu’au titre de l’exercice 2007, la Cour des comptes ne peut que prendre acte de son impossibilité pour les comptes de l’exercice 2006. Elle relève cependant que les commissions spéciales chargées de vérifier et d’apurer les comptes des deux Assemblées ont donné quitus aux questeurs de chaque chambre de leur gestion et pris les dispositions nécessaires pour publier les rapports consacrés aux comptes des deux assemblées avant le 1er juin 2007, respectant le délai fixé par la LOLF pour le dépôt du projet de loi de règlement.
 
 <!-- p. 51 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 II.153. Une démarche similaire devra être mise en œuvre par les autres Pouvoirs publics.
 
@@ -892,7 +845,6 @@ II.153. Une démarche similaire devra être mise en œuvre par les autres Pouvoi
 II.154. Au-delà des principales observations présentées précédemment, la Cour a relevé un certain nombre d’autres anomalies dans les comptes que l’administration n’a pas souhaité ou n’a pas pu rectifier. Elles concernent notamment les relations entre l’État et la Sécurité sociale, le calcul de différentes provisions (primes d’État pour l’épargne logement, litiges fiscaux, litiges relatifs à l’application du droit communautaire, etc.) et la procédure de dépréciation des créances non fiscales. Le détail de ces observations sera communiqué aux administrations et au Parlement dans les conditions prévues par le code des juridictions financières.
 
 <!-- p. 52 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 49 -->
 
 ## III - Compte rendu des vérifications sur les comptes de 2006
 
@@ -909,7 +861,6 @@ III.4. « Acte fondateur », dans la mesure où il est le point de départ des �
 III.5. Un premier examen a été mené en septembre 2006, peu de temps après la remise par le producteur des comptes à la Cour d’une première version provisoire de la balance d’ouverture. Un second examen a été joint aux vérifications finales sur les comptes de 2006 lorsque le bilan d’ouverture a été définitivement stabilisé.
 
 <!-- p. 53 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 III.6. Les vérifications opérées avaient un double objectif :
 
@@ -932,7 +883,6 @@ III.10. La partie transversale à tous les ministères comprenait deux volets. L
 6) En vue de l’élaboration du bilan d’ouverture, la Cour avait consacré environ un tiers des recommandations de son rapport sur les comptes de 2005 à demander la passation d’écritures afin de corriger des anomalies constatées dans le bilan de clôture de 2005.
 
 <!-- p. 54 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 51 -->
 
 III.11.  La partie variable des vérifications intermédiaires avait pour objet des contrôles approfondis sur les procédures applicables aux domaines suivants :
 
@@ -945,7 +895,6 @@ III.12.  Le ministère des finances a fait l’objet de vérifications spécifiq
 III.13.  Il s’y est ajouté des vérifications chez un certain nombre d’opérateurs de l’État : Conservatoire des espaces littoraux et des rivages lacustres (CELRL), Voies navigables de France (VNF), Agence nationale pour l’amélioration de l’habitat (ANAH), Université de Paris XIII, Centre national pour l’aménagement des structures des exploitations agricoles (CNASEA), Agence pour l’enseignement du français à l’étranger (AEFE). Des informations ont été exploitées sur les autres opérateurs suivants : Agence de maîtrise d’ouvrage des travaux du ministère de la justice
 
 <!-- p. 55 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 (AMOTJ), Office français de protection des réfugiés et apatrides (OFPRA), Commissariat à l’énergie atomique (CEA), Centre national d’études spatiales (CNES), Agence nationale de valorisation de la recherche (ANVAR), Office national des forêts (ONF).
 
@@ -962,7 +911,6 @@ III.17.  Les vérifications finales, qui ont pour objectif de repérer d’éven
 III.18.  Les vérifications finales ont consisté à vérifier le respect de 7 critères d’audit : l’exhaustivité, la régularité et le correct rattachement à l’exercice des enregistrements comptables, l’existence et l’évaluation des soldes, l’exacte présentation des états financiers ainsi que la pertinence de l’information financière. Elles ont été effectuées essentiellement au moyen de tests portant sur le détail des opérations et des soldes ; la mise en œuvre de revues analytiques consistant à comparer les données d’un exercice à l’autre a été rendue impraticable dans la majorité des cas en l’absence d’information rétrospective compte tenu de la première application des normes comptables.
 
 <!-- p. 56 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2006 53 -->
 
 III.19. Des analyses informatisées des données issues de la comptabilité générale ont été conduites sur la totalité des comptes de gestion des 144 postes comptables centralisateurs, avec la collaboration d’un cabinet extérieur.
 

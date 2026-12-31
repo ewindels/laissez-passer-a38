@@ -48,7 +48,6 @@ ET PRÉSENTÉ PAR
 # M. ANTHONY BOULOGNE, rapporteur spécial ——
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 ## SOMMAIRE
 
@@ -74,7 +73,6 @@ ET PRÉSENTÉ PAR
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 # SYNTHÈSE
 
@@ -91,7 +89,6 @@ Le rapporteur, sans vouloir remettre en cause le soutien éducatif public aux te
 La politique de dédoublement, en rigidifiant l’allocation des moyens humains, contribue à empêcher une réallocation des moyens au profit de certains territoires ruraux. Or ceux-ci sont déjà fragilisés par les fermetures de classes, alors que l’école est parfois le dernier service public d’un village. Le maintien d’une offre éducative de qualité constituant un facteur déterminant dans l’attractivité d’une commune rurale, il est nécessaire que la politique de soutien du ministère de l’Éducation nationale aux territoires en difficulté fasse l’objet d’une réorientation pour mieux y intégrer la ruralité.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 # LISTE DES RECOMMANDATIONS
 
@@ -106,7 +103,6 @@ Recommandation n° 4 : Confier à la DEPP la réalisation d’une étude portant
 Recommandation n° 5 : Instaurer un moratoire sur les fermetures de classes en attendant la révision de la carte scolaire de l’éducation prioritaire puis, après la révision de cette carte, organiser les opérations de carte scolaire du premier degré selon un rythme triennal.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 # INTRODUCTION
 
@@ -125,7 +121,6 @@ Le présent rapport entend donc proposer des pistes pour rééquilibrer la réal
 (1) Cour des Comptes, L’éducation prioritaire, une politique publique à repenser 2015-2024. Communication à la commission des finances du Sénat, mai 2025, p. 24. (2) Cf. article L. 111-1 du code de l’éducation.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 ## I. UNE POLITIQUE DE DÉDOUBLEMENT COÛTEUSE ET PEU EFFICACE
 
@@ -146,7 +141,6 @@ Le périmètre de la politique d’éducation prioritaire a fortement augmenté 
 (1) Cette relance, appelée « refondation de l’éducation prioritaire », a redéfini le périmètre de l’éducation prioritaire à partir d’un indice social unique. Cet indice agrège le taux d’élèves appartenant aux catégories sociales défavorisées, le taux de boursiers, le taux d’élèves résidant dans un quartier prioritaire de la politique la ville (ou à moins de 300 mètres) et le taux d’élèves en retard à l’entrée en classe de sixième. (2) Cour des Comptes, L’éducation prioritaire, une politique publique à repenser 2015-2024. Communication à la commission des finances du Sénat, mai 2025, p. 12.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 # Rep. Par comparaison, il y avait 4 312 913 élèves scolarisés dans des établissements du premier degré public hors éducation prioritaire (1).
 
@@ -201,7 +195,6 @@ DANS LE SECTEUR PUBLIC HORS ÉDUCATION PRIORITAIRE
 Jeunesse.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 favoriser les apprentissages et la maîtrise des fondamentaux. Cette mesure vient compléter la politique de dédoublement, qui porte uniquement sur les classes de grande section, CP et CE1 situées en Rep et Rep+. Celle-ci prévoit de dédoubler les classes, avec un objectif de 12 élèves par classe (1). Le dédoublement a été mis en place en primaire selon le calendrier suivant :
 
@@ -224,7 +217,6 @@ Les ressources nécessaires à la mise en place du dédoublement ont été libé
 (1) « Rentrée 2023 : ce qui change pour les élèves », https://www.education.gouv.fr/rentree-2023-ce-qui-change-pour-les-eleves-379152 (2) Source : SNALC. (3) Cour des Comptes, L’éducation prioritaire, une politique publique à repenser 2015-2024, p. 19. (4) Source : Direction générale de l’enseignement scolaire.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 ## Dispositif « Plus de maîtres que de classes »
 
@@ -243,7 +235,6 @@ Le coût réel de la politique de l’éducation prioritaire, pour l’ensemble 
 (1) Cour des Comptes, L’éducation prioritaire, une politique publique à repenser 2015-2024, p. 20-21. (2) Ibid., p.19.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 ## C. UNE RÉFORME MAL ANTICIPÉE
 
@@ -260,7 +251,6 @@ Concrètement, il s’agit de mettre à jour le référentiel de l’éducation 
 (1) Source : SNALC et Inspection générale de l’éducation, du sport et de la recherche (IGÉSR). (2) IGÉSR. (3) DEPP, Évaluation de l’impact de la réduction de la taille des classes de CP et de CE1 en REP+ sur les résultats des élèves et les pratiques des enseignants, 2021, p. 68. (4) IGÉSR.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 # d’actualisation et de son manque d’opérationnalité directe au regard de l’évolution constante des enjeux éducatifs dans les réseaux d’éducation prioritaires » (1).
 
@@ -279,7 +269,6 @@ Le rapporteur spécial s’est penché plus spécifiquement sur l’exemple de l
 (1) Cour des comptes, L’éducation prioritaire, une politique publique à repenser 2015-2024, p. 48. (2) Ibid.  p. 24-35. (3) Cour des Comptes, L’éducation prioritaire, une politique publique à repenser 2015-2024, p. 73.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 # progrès avaient été constatés sur les résultats des élèves mais que l’entrée en CE2 était complexe.
 
@@ -292,7 +281,6 @@ De ce fait, le rapporteur spécial juge que c’est aussi la question de la rest
 (1) Rapport d’information n° 1524 déposé en conclusion des travaux de la mission d’information chargée de dresser un panorama et un bilan de l’éducation prioritaire, présenté par M. Roger Chudeau, président et Mme Agnès Carel, rapporteure, 12 juillet 2023 p. 67-68. (2) Joachim Le Floch-Imad , « L’école n’est plus un rempart face à la décivilisation, mais une caisse de réso- nance de la violence », FigaroVox, 11 juin 2025. https://www.lefigaro.fr/vox/societe/joachim-le-floch-imad-l-ecole-n-est-plus-un-rempart-face-a-la-decivilisation-mais-une-caisse-de-resonance-de-la-violence-20250610.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 ## II. DES ZONES RURALES OUBLIÉES PAR LA RÉFORME, MALGRÉ DES BESOINS TOUT AUSSI GRANDS
 
@@ -323,7 +311,6 @@ Les études menées par la DEPP montrent que la politique de dédoublement des c
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 Le cas de la Meurthe-et-Moselle est emblématique de ces écarts. Entre la rentrée 2021 et la rentrée 2024, le nombre d’élèves a davantage baissé en Rep et Rep+ (-9,2%) qu’en dehors des Rep et des Rep+ (– 6 %) mais aucune école n’a fermé en Rep et Rep+ tandis que le nombre d’écoles a baissé de 6,5 % en dehors des Rep et des Rep+.
 
@@ -363,7 +350,6 @@ Le cas de la Meurthe-et-Moselle est emblématique de ces écarts. Entre la rentr
 En ce qui concerne les fermetures de classes, le nombre de classes a baissé de 4,5 % hors éducation prioritaire entre la rentrée 2021 et la rentrée 2024, alors que le nombre d’élèves baissait de 6 %, soit un écart de 1,5 point. Le nombre de classes a baissé en Rep de 3,4 % sur la période, alors que le nombre d’élèves baissait de 8 %, soit un écart de 4,6 points. Le nombre de classes a donc proportionnellement baissé dans des proportions plus significatives hors éducation prioritaire qu’en Rep. Par contre, le nombre de classes de Rep+ a baissé de 14,9 % entre la rentrée 2021 et la rentrée 2024, chiffre légèrement supérieur à la baisse du nombre d’élèves en Rep+, qui était de 13,7 %.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 ÉVOLUTION DU NOMBRE DE CLASSES DU PREMIER DEGRÉ PUBLIC
 
@@ -388,7 +374,6 @@ En ce qui concerne plus spécifiquement les écoles rurales, les études de la D
 (1) IGÉSR. (2) Note d’information de la DEPP, n° 24-01, janvier 2024, p. 2.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 <!-- tableau id=p021-t087 pages=21 -->
 - **Titre** : ÉVOLUTION DU NOMBRE D’ÉLÈVES PAR CLASSE SELON LES ZONES GÉOGRAPHIQUES
@@ -414,7 +399,6 @@ La mauvaise adéquation de la carte de l’éducation prioritaire aux difficult�
 M. Jean‑Michel Blanquer, ministre de l’Éducation nationale et de la Jeunesse, p. 10. (3) Cour des Comptes, L’éducation prioritaire, une politique publique à repenser 2015-2024, p. 10.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 position sociale (1) inférieur à 80 sont hors des réseaux de l’éducation prioritaire alors que 632 écoles avec un indice de position sociale supérieur à 90 sont en éducation prioritaire (2). Cette situation doit être mise en relation avec les évolutions socio-économiques des territoires, qui se caractérisent notamment par une dissémination territoriale de la précarité dans le rural isolé (3).
 
@@ -425,7 +409,6 @@ Certains territoires ruraux (isolés ou marqués par une crise économique) voie
 (1) Cet indice est attribué aux familles des parents d’élèves à partir de leurs professions. (2) IGÉSR. (3) Cour des Comptes, L’éducation prioritaire, une politique publique à repenser 2015-2024, p. 27. (4) Rapport de la mission « Territoires et réussite », p. 11.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 INDICE DE POSITION SOCIALE DES ÉLÈVES ENTRÉS EN SIXIÈME EN 2018
 
@@ -498,7 +481,6 @@ Source : Note d’information de la DEPP n°19-35, octobre 2019, p. 3.
 Or le contexte socio-économique (avec d’autres facteurs, comme les conditions d’accès à l’offre scolaire) a un effet sur les parcours scolaires des élèves. Sur ce point, les territoires ruraux montrent des différences par rapport aux zones urbaines, qui sont actuellement insuffisamment prises en compte par les pouvoirs publics. Ainsi, pour une même cohorte d’élèves entrés en sixième en 2007, la DEPP a constaté que, neuf ans après, 46 % des élèves issus des communes rurales éloignées très peu denses avaient obtenu un baccalauréat général ou technologique alors que ce chiffre montait à 60 % pour les élèves issus d’une commune urbaine
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 # très dense (1). La corrélation entre réussite scolaire et scolarisation dans une zone urbaine a été confirmée récemment par une étude économétrique de la Cour des Comptes.
 
@@ -535,7 +517,6 @@ Source : Cour des Comptes, L’enseignement primaire. Une organisation en décal
 (1) Note d’information de la DEPP n° 19-35, octobre 2019, p. 4.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 # Pour le rapporteur spécial, de telles données démontrent bien la nécessité de réinvestir des moyens éducatifs dans la ruralité, au bénéfice des élèves et de l’attractivité des territoires ruraux.
 
@@ -552,7 +533,6 @@ Pour résoudre le problème des écoles « orphelines », notamment en zone rura
 (1) Rapport de la mission « Territoires et réussite », p. 11. (2) Cour des Comptes, L’éducation prioritaire, une politique publique à repenser 2015-2024, p. 31. (3) Ibid., p. 33. (4) Ibid., p. 57. (5) Ibid., p. 57-58.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 # Cette refonte doit aussi s’appuyer sur un indice d’éloignement fondé sur la distance des élèves à l’égard des établissements scolaires, de manière à renforcer l’inclusion des territoires ruraux dans les réseaux de l’éducation prioritaire.
 
@@ -571,7 +551,6 @@ La politique d’attractivité mise en place en Rep+ contribue à rendre les pos
 (1) Ibid., p. 9. (2) Ibid., p. 19. (3) Ibid., p. 33. (4) Ibid., p. 8.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 Pour favoriser le renouvellement des équipes ainsi que le renouveau des pratiques éducatives et pédagogiques, le rapporteur spécial juge utile de mettre en place des mesures de sortie progressive des enseignants de l’éducation prioritaire. La fixation d’une durée maximale d’enseignement de dix ans en Rep et Rep+ constitue une piste à étudier pour concilier les bienfaits de l’expérience enseignante, et les méfaits d’une rigidification, qui nuirait à l’ensemble de la communauté éducative et aux élèves.
 
@@ -600,7 +579,6 @@ Ils ont plusieurs missions :
 Selon les informations communiquées au rapporteur spécial par la DGESCO, au printemps 2024, seuls 86 % des départements disposaient d’un observatoire des dynamiques rurales. En février 2025, la mise en œuvre des observatoires des dynamiques rurales était achevée ou en voie d’achèvement dans la plupart des départements (à l’exception de Paris, de la Seine-Saint-Denis, du Val-de-Marne et des Hauts de Seine).
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 Les menaces de fermetures de classes ne peuvent que renforcer le déficit d’attractivité de certaines zones pour les enseignants. Elles impactent également négativement l’équipe pédagogique en place car, comme le souligne le SNALC, « les fermetures entraînent toujours la surcharge des autres classes ». Dans ces conditions, la répartition des élèves est plus compliquée et peut conduire à créer des classes multi-niveaux, ce qui complexifie la gestion de l’école. La situation est particulièrement tendue en zone rurale. En effet, les classes multi-niveaux ne sont généralement pas des « classes bucoliques avec 10 élèves et 6 niveaux de classe », pour reprendre l’expression du SNALC, mais bien plus souvent des classes à 3 ou 4 niveaux comprenant jusqu’à 27 élèves. Fermer une classe dans un établissement scolaire revient donc à surcharger les classes restantes, au détriment direct de la qualité de l’enseignement pour les élèves, de la qualité de travail des enseignants et du climat scolaire plus généralement.
 
@@ -611,7 +589,6 @@ Recommandation n° 4 : Confier à la DEPP la réalisation d’une étude portant
 Le rapporteur spécial rappelle que l’école est souvent l’un des derniers services publics qui restent dans une commune. Le maintien d’un nombre de classes suffisant pour garantir la qualité des conditions d’apprentissage est nécessaire au maintien de son attractivité et donc de l’attractivité de la commune. En outre, l’absence de visibilité sur la carte scolaire et les décisions brutales de fermetures de classes peuvent déstabiliser les dynamiques de développement mises en place par les maires (comme la construction d’un lotissement) et remettre en cause les investissements consentis pour l’amélioration du bâti scolaire. D’ailleurs, dans la contribution écrite qu’elle a fait parvenir au rapporteur spécial, l’Association des maires de France et des présidents d’intercommunalité dénonce le fait que « les décisions des directeurs académiques ne tiennent pas suffisamment compte des perspectives de développement des communes ainsi que des spécificités locales, qu’elles soient géographiques, économiques ou sociales ». Elle rappelle que les maires « ont besoin de visibilité et de garanties pour pouvoir engager plus sereinement des investissements visant à sécuriser et moderniser les écoles dans le contexte de la transition énergétique et climatique, du développement des outils numériques, de l’accueil des enfants en situation de handicap et de la continuité éducative ».
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 C’est pourquoi le rapporteur spécial propose d’instaurer un moratoire sur les fermetures de classes en attendant la révision de la carte scolaire de l’éducation prioritaire. Après la refonte de la carte de l’éducation prioritaire, la révision de la carte scolaire devra se faire dans des conditions qui garantissent une prévisibilité aux collectivités territoriales, aux équipes et aux parents. Le rapporteur spécial recommande d’organiser les opérations de carte scolaire du premier degré selon un rythme triennal, comme l’a proposé son collègue Roger Chudeau, dans sa proposition de résolution relative à l’école rurale du 19 mars 2024 (1).
 
@@ -620,7 +597,6 @@ Recommandation n° 5 : Instaurer un moratoire sur les fermetures de classes en a
 (1) Proposition de résolution relative à l’école rurale n° 2377, déposée le 14 mars 2024.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -637,7 +613,6 @@ Mesure phare de l’éducation prioritaire, initiée en 2017 sous l’impulsion 
 En dépit des promesses gouvernementales et d’un surcoût en emplois estimé par la Cour des comptes à 800 millions d’euros par an pour 16 000 équivalents temps plein (ETP), le dédoublement n’est toujours pas effectif dans de nombreuses classes. Les représentants du Syndicat national des lycées, collèges, écoles et du supérieur (Snalc) nous ont alertés sur des cas de classes dédoublées comptant jusqu’à 16 élèves dès la rentrée, du fait du manque d’enseignants.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 Concrètement, les établissements ont dû, pour dédoubler les classes, réutiliser des salles non prévues pour l’enseignement, séparer en deux des salles par une cloison, ou installer des constructions modulaires pour accueillir les élèves. Certains établissements ont été contraints d’installer deux classes dans la même salle, engendrant ainsi des tensions entre les enseignants. En outre, le dédoublement en grande section de maternelle a parfois conduit à surcharger les classes des petites sections. À l’évidence, le caractère artisanal de la mise en œuvre du dédoublement par le ministère n’est pas à la hauteur des enjeux éducatifs de cette politique.
 
@@ -652,7 +627,6 @@ Selon les chiffres de la Cour des comptes, 99 % des collèges REP+ et 81,5 % des
 Il ne s’agit nullement de démanteler la politique d’éducation prioritaire, ni de supprimer les dépenses d’éducation en faveur des quartiers et zones urbaines pour les transférer vers les campagnes. Il convient plutôt, et mon rapport s’y emploie, de distinguer les territoires qui bénéficient légitimement de moyens supplémentaires d’éducation en raison de leurs difficultés, ceux qui n’ont plus besoin de ce soutien, et enfin les zones aujourd’hui exclues qui doivent faire l’objet d’un soutien accru de l’État.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 Rénover la politique d’éducation prioritaire en prenant en considération les besoins de la ruralité permet de répondre à deux défis majeurs. Le premier concerne l’attractivité du métier d’enseignant en zone rurale. La Cour des comptes constate un écart important en matière d’attractivité pour les postes en REP+. Dans le même temps, les établissements situés dans le rural isolé font face à un déficit de candidatures. Cette situation s’explique par les avantages matériels accordés à l’éducation prioritaire : rémunération accrue et moyens d’enseignement plus importants. L’effet cumulé de l’ensemble des dispositifs favorables à l’exercice en éducation prioritaire rend difficile une sortie du système pour les enseignants qui en bénéficient. Le système actuel empêche donc la réallocation des moyens au profit d’établissements en difficulté et ne favorise aucunement le renouvellement des équipes pédagogiques.
 
@@ -671,7 +645,6 @@ Enfin, il est essentiel que les décideurs publics puissent disposer d’informa
 M. le président Éric Coquerel. Je vous remercie, monsieur le rapporteur spécial. Je partage votre position concernant la nécessité d’un moratoire sur les fermetures de classes, problématiques non seulement dans les départements ruraux, mais également dans tous les départements qui souffrent d’inégalités, comme la Seine-Saint-Denis dont je suis issu.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 Votre rapport présente une appréciation assez négative des dédoublements de classes, en dépit de l’existence d’études scientifiques qui démontrent l’inverse, à l’image de celles menées par Thomas Piketty et Mathieu Valdenaire.
 
@@ -688,7 +661,6 @@ Enfin, si je souscris à l’idée d’un moratoire sur la fermeture des classes
 M. Anthony Boulogne, rapporteur spécial. J’aimerais d’abord préciser que les chiffres mentionnés dans mon rapport sont issus des données officielles de la Depp, notamment d’un rapport datant de 2021. Ce sont sur ces données que se fonde mon constat relatif à l’impact du dédoublement sur les REP+ par rapport aux établissements hors éducation prioritaire.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 Je tiens à préciser que mon propos ne consiste pas à remettre en cause le dédoublement des classes en REP et REP+, mais à évaluer les résultats de cette politique au regard de l’investissement fourni, notamment en termes d’acquisition des savoirs fondamentaux dans le premier degré. Je souligne d’ailleurs que son coût, évalué par la Cour des comptes à 800 millions d’euros, n’inclut pas les investissements consentis par les collectivités territoriales.
 
@@ -707,7 +679,6 @@ L’un des leviers d’amélioration de l’éducation consiste précisément à
 Vous évoquez la question des affectations des enseignants. Mon expérience m’a démontré que les regroupements favorisent justement la stabilité des équipes pédagogiques, contrairement aux écoles à une ou deux classes. J’ai toujours été frappé par l’absence de politique nationale de regroupement des écoles. Actuellement, ces initiatives relèvent d’inspecteurs d’académie en coordination avec les départements et les intercommunalités, mais demeurent des démarches locales. Ne serait-ce pas un facteur déterminant pour améliorer la qualité de l’enseignement en zone rurale ?
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 Les écoles REP en zone rurale sont peu nombreuses, certes, mais elles existent – il y en a d’ailleurs une dans mon canton. L’IPS de ces écoles est d’ailleurs du même ordre que dans les écoles REP des zones urbaines. À cet égard, il convient de s’interroger sur la taille des classes. Certains experts affirment qu’il n’y a pas de différence significative sur les résultats scolaires pour des classes comptant entre dix et vingt élèves. En-dessous de ce seuil, on observerait des effets positifs et au-dessus, des effets négatifs. Si cette assertion s’avère fondée, il conviendrait de repenser notre organisation.
 
@@ -724,7 +695,6 @@ M. Anthony Boulogne, rapporteur spécial. Je ne suis pas défavorable au princip
 M. Alexandre Sabatou (RN). Monsieur le rapporteur spécial, la lecture de votre rapport éclaire parfaitement les raisons pour lesquelles, dans ma circonscription de l’Oise, nous continuons de faire face à des menaces de fermeture de classes. De nombreux habitants des zones rurales ressentent profondément cette impression désagréable que toutes les politiques sont pensées et conçues pour les grandes agglomérations. Ce sentiment d’abandon n’est pas une simple perception subjective, votre rapport confirme qu’il s’agit d’une réalité tangible vécue quotidiennement dans nos villages.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 Vous dressez un constat lucide et implacable de la politique de dédoublement des classes en éducation prioritaire : un dispositif coûteux, inéquitable et fondamentalement déconnecté de la réalité de nos territoires ruraux. On invoque l’égalité républicaine, mais dans les faits, nous assistons à l’émergence de deux France : celle des centres urbains qu’on subventionne généreusement et celle des campagnes qu’on sacrifie méthodiquement.
 
@@ -745,7 +715,6 @@ J’approuverais volontiers la proposition de M. le rapporteur spécial d’éte
 Mme Mathilde Feld (LFI-NFP). Je partage entièrement, monsieur le Président, vos observations concernant cette prétendue opposition entre rural et urbain. Cette dichotomie n’est absolument pas pertinente dans le cadre de notre débat.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 Monsieur le rapporteur spécial, votre rapport présente selon moi des lacunes importantes en termes de recommandations, particulièrement concernant les moyens alloués à l’éducation nationale. Ce point constitue véritablement l’enjeu central : les fermetures de classes résultent d’une approche purement comptable, typique de la méthode du Gouvernement, qui privilégie les tableaux Excel au détriment d’une analyse fine des réalités territoriales.
 
@@ -762,7 +731,6 @@ Je rejoins vos observations, madame Feld, sur l’attractivité des territoires 
 Des regroupements ne sauraient être décidés sans un examen des situations au cas par cas, mais la priorité doit rester la préservation des classes dans la ruralité. Parallèlement, il convient d’assurer que les moyens alloués aux écoles REP+ demeurent dans ces établissements, tout en permettant que ceux attribués à certaines écoles REP, qui n’auraient plus vocation à conserver ce statut, puissent être réorientés vers des écoles rurales. Cela nécessiterait d’établir une nouvelle labellisation, établissement par établissement, plutôt que de maintenir le rattachement systématique à un collège.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 En termes de transport scolaire et d’éloignement, il est indispensable de limiter au maximum les trajets imposés aux enfants. Un élève qui effectue 45 minutes de transport n’arrive manifestement pas dans les mêmes dispositions d’apprentissage qu’un autre ayant parcouru cinq minutes à pied avec ses parents. Cette différence impacte nécessairement l’acquisition des savoirs fondamentaux, particulièrement déterminante dans le premier degré.
 
@@ -783,7 +751,6 @@ Le problème fondamental de l’éducation nationale réside dans l’accumulati
 Votre approche idéologique de l’éducation ne vous sert qu’à dénigrer l’éducation prioritaire. Nous, socialistes, considérons qu’il est possible de construire une école publique pour tous, un lieu d’apprentissage et d’émancipation pour l’ensemble des élèves dans tout le territoire, sans les opposer entre eux. Cette ambition exige des moyens et une véritable volonté politique que nous ne trouvons ni du côté du Gouvernement, ni du côté du Rassemblement national.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 M. Anthony Boulogne, rapporteur spécial. Je ne vois nulle part dans ce rapport une volonté d’opposer les populations urbaines et rurales. Nous estimons parfaitement légitime d’évaluer des politiques éducatives prioritaires sans mettre en concurrence les villes et les campagnes. En revanche, nous établissons un constat clair : les zones rurales sont effectivement désavantagées dans le cadre de l’éducation prioritaire.
 
@@ -802,7 +769,6 @@ Il nous faut cependant reconnaître que la gestion nationale, vue de Paris, cond
 Le maintien d’une vie collective, aussi dense que diverse dans nos territoires, passe indéniablement par l’école. Ces constats devraient nous dissuader de recourir à des solutions automatiques fondées sur des critères figés lorsqu’il s’agit d’évaluer les différentes options pédagogiques.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 Il convient néanmoins d’être raisonnable et de prendre acte des réalités démographiques et sociales. Le déclin des naissances produit déjà des effets sur le taux d’encadrement, légèrement supérieur dans les zones rurales par rapport à la moyenne nationale. Ce mouvement va certainement se poursuivre. Dès lors, plutôt qu’un moratoire, nous estimons nécessaire de nous adapter aux évolutions démographiques pour améliorer la situation des classes moins chargées, avec une coordination nationale et territoriale permettant d’ajuster la carte scolaire aux spécificités locales des bassins de vie, en liaison étroite avec les communes. Sur ce constat, le groupe Les Démocrates ne s’opposera pas à la publication du rapport, sans pour autant adhérer à l’ensemble de ses conclusions.
 
@@ -821,7 +787,6 @@ Votre rapport ne mentionne pas la notion essentielle de classes multi-niveaux. D
 Dès lors, plutôt que réclamer un moratoire, ne serait-il pas préférable que l’État établisse quelques règles claires, comme un maximum de trois niveaux par classe et un minimum de quinze élèves ? Dans mon département, la moyenne s’établit à 19,2 élèves par classe, mais en zone rurale, elle tourne plutôt autour de quinze, avec parfois quatre ou cinq niveaux différents, situation difficilement gérable pour les enseignants.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 Lorsqu’une classe de regroupement pédagogique intercommunal (RPI) ne compte plus que sept élèves, comme c’est le cas dans ma circonscription, que fait-on ? Nous savons que cette situation compromet l’avenir éducatif des enfants. Vous avez pris soin d’omettre dans votre rapport qu’une fermeture d’école ne peut être décidée sans l’autorisation du maire. Poussée à l’extrême, cette logique pourrait conduire à maintenir une classe avec un seul élève et un enseignant si le maire s’oppose à sa fermeture. Or l’école du village, ce n’est pas l’école de monsieur le maire.
 
@@ -844,7 +809,6 @@ M. Nicolas Sansu (GDR). Monsieur le rapporteur spécial, la volonté de fracture
 Vous remettez en cause l’efficacité des dédoublements de classes, ce qui n’est pas acceptable. Ma circonscription comprend quarante-sept communes présentant une grande diversité de configurations : certaines comportent des QPV et des réseaux d’éducation prioritaire, d’autres sont de très petites communes avec des écoles à classe unique, tandis que d’autres encore ont mis en place des RPI. Cette position d’observateur privilégié me permet d’apprécier à la fois la diversité des situations et l’exigence commune pour la réussite scolaire des enfants. Elle me permet aussi de constater ce fait : malgré les dédoublements, le nombre d’élèves par classe en zone urbaine demeure supérieur à celui des zones rurales.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 Aussi, l’idée selon laquelle la suppression des classes dédoublées améliorerait la situation en milieu rural constitue une erreur manifeste. Nous faisons face à deux problématiques distinctes : un déficit global de moyens d’une part, et des enjeux d’organisation d’autre part, comme l’ont justement souligné MM. de Courson et Jolivet. L’école n’est pas l’école du maire, comme l’a rappelé M. Jolivet avec une certaine rudesse, mais une institution vouée à la réussite de tous les enfants.
 
@@ -863,7 +827,6 @@ Je réfute formellement toute intention d’opposer urbain et rural. Notre déma
 Enfin, j’estime que la sortie progressive des enseignants de l’éducation prioritaire et la fixation d’une durée maximale d’enseignement dans ces établissements sont à même de favoriser la revitalisation et le renouvellement des équipes pédagogiques.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 Mme Marina Ferrari (Dem). La proposition d’un moratoire sur les fermetures de classe suscite légitimement des interrogations face à une réalité démographique préoccupante. Nous constatons une diminution de 350 000 élèves entre 2017 et 2023, et une chute du taux de natalité de 7 % entre 2022 et 2023, représentant 48 000 naissances en moins. Cette tendance démographique défavorable impose le regroupement des moyens pédagogiques pour garantir l’efficience de notre système éducatif dans l’intérêt des enfants.
 
@@ -884,12 +847,10 @@ Ma deuxième recommandation consiste à réviser la carte de l’éducation prio
 La labellisation directe des établissements selon leurs propres indicateurs permettrait une allocation plus équitable des ressources. L’intégration d’un indice d’éloignement répondrait aux besoins spécifiques des territoires ruraux isolés, souvent exclus des dispositifs prioritaires. Cette refonte vise à corriger les inégalités d’accès aux ressources tout en soutenant la diversité territoriale.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 La commission autorise, en application de l’article 146 alinéa 3 du règlement de l’Assemblée nationale, la publication du rapport d’information.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 # LISTE DES PERSONNES AUDITIONNÉES PAR LE RAPPORTEUR SPÉCIAL
 
@@ -916,7 +877,6 @@ M. Charles-Henry Glaise (membre de l’Inspection générale des finances) et M.
 # Mme Axelle Charpentier, cheffe du bureau de l’appui à l’évaluation des politiques publiques et de soutien à la recherche
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 # M. Mikaël Béatriz, chef du bureau des études sur les établissements et l’éducation prioritaire
 
@@ -927,7 +887,6 @@ M. Charles-Henry Glaise (membre de l’Inspection générale des finances) et M.
 # * *
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 # CONTRIBUTIONS ÉCRITES REÇUES PAR LE RAPPORTEUR SPÉCIAL
 

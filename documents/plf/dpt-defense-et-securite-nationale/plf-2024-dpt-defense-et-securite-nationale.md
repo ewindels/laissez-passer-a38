@@ -118,7 +118,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Défense et sécurité nationale DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 ### Présentation stratégique de la politique transversale
 
@@ -143,7 +142,6 @@ Sous l’autorité de la Première ministre, le Secrétariat général de la dé
 Le Livre blanc sur la défense et la sécurité nationale de 2013 a confirmé la pertinence du concept d’une stratégie de défense et de sécurité nationale. Cette stratégie repose sur un équilibre établi entre cinq grandes fonctions : « protection », « dissuasion », « intervention », « prévention », « connaissance et anticipation ». En s’adaptant aux modifications de l’environnement stratégique, la combinaison de ces différentes fonctions permet d’assurer la sécurité nationale.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Défense et sécurité nationale DPT 9 -->
 
 La protection permet à l’État d’assurer la sécurité des citoyens, de la société et de la vie économique du pays, pour l’essentiel sur le territoire national dans l’hexagone et les outre-mer. L’intervention donne à la sécurité nationale, en étroite coordination avec nos partenaires européens et avec nos Alliés, la profondeur, la capacité d’adaptation et la mobilité nécessaires à toute stratégie de défense dans le monde du XXIe siècle. Indissociable de ces deux premières fonctions, la dissuasion nucléaire vise à protéger notre pays de toute agression d’origine étatique contre ses intérêts vitaux, d’où qu’elle vienne et quelle qu’en soit la forme.
 
@@ -166,7 +164,6 @@ Par ailleurs, le secrétaire général de la défense et de la sécurité nation
 Pour l’exercice de leurs responsabilités en matière de défense et de sécurité, les ministres concernés sont assistés par un haut fonctionnaire de défense et de sécurité qui relève directement du ministre. Ces hauts fonctionnaires animent et coordonnent, au sein du département dont ils relèvent, la politique en matière de défense, de vigilance, de prévention de crise et de situation d’urgence. Ils sont en liaison permanente avec le secrétaire général de la défense et de la sécurité nationale et avec leurs homologues des autres ministères.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Défense et sécurité nationale DPT Présentation stratégique de la politique transversale PLF 2024 -->
 
 Aux échelons territoriaux, sous l’autorité de la Première ministre et sous réserve des compétences du ministre des armées et de l’autorité judiciaire, le préfet de zone de défense et de sécurité est le délégué des ministres dans l’exercice de leurs attributions en matière de défense et de sécurité nationale. À cet effet, il dirige les services des administrations civiles de l’État dans le cadre de la zone de défense et de sécurité.
 
@@ -211,7 +208,6 @@ OBJECTIF P144-2035 : Contribuer à l'autorisation et au contrôle des transferts
 OBJECTIF P178-20283 : Commander des forces, aptes à comprendre et influencer
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la politique transversale Défense et sécurité nationale DPT 11 -->
 
 ##### AXE : Protéger la population et le territoire
 
@@ -232,7 +228,6 @@ historiques et faire face à la menace terroriste
 OBJECTIF P178-20283 : Commander des forces, aptes à comprendre et influencer
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Défense et sécurité nationale DPT Évaluation des crédits consacrés à la politique transversale PLF 2024 -->
 
 ### Évaluation des crédits consacrés à la politique transversale
 
@@ -342,10 +337,8 @@ OBJECTIF P178-20283 : Commander des forces, aptes à comprendre et influencer
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Évaluation des crédits consacrés à la politique transversale Défense et sécurité nationale DPT 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Défense et sécurité nationale DPT Évaluation des crédits consacrés à la politique transversale PLF 2024 -->
 
 ##### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
@@ -366,7 +359,6 @@ OBJECTIF P178-20283 : Commander des forces, aptes à comprendre et influencer
 # AXE 1 : Optimiser la mise en œuvre de la stratégie de sécurité nationale
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Défense et sécurité nationale DPT Optimiser la mise en œuvre de la stratégie de sécurité nationale PLF 2024 -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -404,7 +396,6 @@ OBJECTIF P178-20283 : Commander des forces, aptes à comprendre et influencer
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Optimiser la mise en œuvre de la stratégie de sécurité nationale Défense et sécurité nationale DPT 19 -->
 
 Précisions méthodologiques
 
@@ -449,7 +440,6 @@ Mode de calcul : L’ensemble des projets soutenus par le CEA (dont ceux hors N
 Pour le CNES, l’indicateur est évalué en conformité avec le protocole DGA-CNES relatif au suivi de l’exécution du programme 191, incluant notamment les comptes rendus d’activité établis dans ce cadre et sur la base des documents de suivi budgétaire présentés en conseil d’administration.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Défense et sécurité nationale DPT Optimiser la mise en œuvre de la stratégie de sécurité nationale PLF 2024 -->
 
 Numérateur : somme des montants des parts financées par le programme 191 des projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
@@ -491,7 +481,6 @@ Précisions méthodologiques
 Ces données sensibles font l’objet d’une mention de protection « Diffusion Restreinte – Spécial France ». Elles ne sont donc pas accessibles sur les documents disponibles en source ouverte. Elles sont uniquement communiquées aux commissions de Défense du Parlement.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Optimiser la mise en œuvre de la stratégie de sécurité nationale Défense et sécurité nationale DPT 21 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -524,7 +513,6 @@ Pour la France, l’année 2023-2024 comportera deux Grands Événements Sportif
 En termes de projection triennale, l’exercice ORION, dont la première édition a eu lieu au premier semestre 2023, devient la référence en la matière. Le COMCYBER y joue un rôle central dans le domaine de la LID et désormais de la L2I avec la mise à disposition de la plateforme MASTODON au profit des états-majors, directions et services.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Défense et sécurité nationale DPT Optimiser la mise en œuvre de la stratégie de sécurité nationale PLF 2024 -->
 
 #### INDICATEUR P178-20284-17546
 
@@ -563,7 +551,6 @@ Pour atteindre cette cible, le Commandement de l’espace adoptera une double ap
 L’utilisation à pleine capacité technique et opérationnelle des forces et des effectifs nécessite une activité permanente, régulière et de qualité, pour assurer dans les meilleures conditions de préparation et d’efficacité les engagements opérationnels présents ou à venir. Cela nécessite une technicité et des savoir-faire acquis par la combinaison de périodes d’entraînement et d’activité, lesquelles sont fortement dépendantes de la disponibilité technique.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Optimiser la mise en œuvre de la stratégie de sécurité nationale Défense et sécurité nationale DPT 23 -->
 
 Menée avec nos partenaires, la préparation opérationnelle des forces conditionne notre capacité à gagner dans la compétition, la contestation ou l’affrontement. Il s’agit pour cela de :
 
@@ -618,7 +605,6 @@ Le sous-indicateur est calculé à partir de trois données sources :
 - nombre de jours de disponibilité technique non pondérés.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Défense et sécurité nationale DPT Optimiser la mise en œuvre de la stratégie de sécurité nationale PLF 2024 -->
 
 MCO aéronautique :
 
@@ -675,7 +661,6 @@ Le calcul est constitué par un ratio entre le nombre de réponses positives et 
 [^2]: [2] Frégate de Défense Aérienne
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Optimiser la mise en œuvre de la stratégie de sécurité nationale Défense et sécurité nationale DPT 25 -->
 
 Source des données :
 
@@ -729,7 +714,6 @@ Les cibles d’acquisition de matériel ont été mises à jour afin de prendre 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Défense et sécurité nationale DPT Optimiser la mise en œuvre de la stratégie de sécurité nationale PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -780,7 +764,6 @@ Coût moyen de la fonction restauration-hébergement par soutenu : l’efficien
 Les modalités de calcul retenues à partir du PAP 2017 ont fait l’objet d’un cadrage porté par le système de comptabilité analytique du service du commissariat des armées (DAMIER).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Optimiser la mise en œuvre de la stratégie de sécurité nationale Défense et sécurité nationale DPT 27 -->
 
 Procédant de l’amélioration du pilotage de la performance, cette évolution méthodologique de l’outil présente les caractéristiques suivantes :
 
@@ -831,7 +814,6 @@ Précisions méthodologiques
 Ces données sensibles font l’objet d’une mention de protection « Diffusion Restreinte – Spécial France ». Elles ne sont donc pas accessibles sur les documents disponibles en source ouverte. Elles sont uniquement communiquées aux commissions de Défense du Parlement.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Défense et sécurité nationale DPT Optimiser la mise en œuvre de la stratégie de sécurité nationale PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -842,7 +824,6 @@ Ces données sensibles font l’objet d’une mention de protection « Diffusio
 # AXE 2 : Renforcer les capacités de connaissance et d'anticipation
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Défense et sécurité nationale DPT Renforcer les capacités de connaissance et d'anticipation PLF 2024 -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -883,7 +864,6 @@ Pour faire face aux aléas liés à la coordination avec les entreprises demanda
 Enfin, l’investissement dans la numérisation du processus d’inspection se poursuit.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Renforcer les capacités de connaissance et d'anticipation Défense et sécurité nationale DPT 31 -->
 
 #### OBJECTIF P178-20283 Commander des forces, aptes à comprendre et influencer-
 
@@ -929,7 +909,6 @@ Source des données :  État-major des armées (CPCO et division emploi des forc
 Cet indicateur traduit la capacité des armées, directions et services à valoriser leurs activités à des fins de signalement stratégique auprès de nos partenaires (grands subordonnés du ministre, en interministériel, étrangers, alliés ou compétiteurs).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Défense et sécurité nationale DPT Renforcer les capacités de connaissance et d'anticipation PLF 2024 -->
 
 ##### Nombre de déploiements
 
@@ -950,7 +929,6 @@ La cible annuelle est estimée à environ trois exercices par mois de niveau CPC
 # AXE 3 : Œuvrer en faveur de la prévention des crises
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Défense et sécurité nationale DPT Œuvrer en faveur de la prévention des crises PLF 2024 -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -983,7 +961,6 @@ Le nombre de dépôt de licences reste à un niveau élevé depuis 2018. Au rega
 Cependant l’amélioration de la performance de traitement des demandes d’exportation de matériels de guerre se confirme, malgré cette augmentation globale des demandes. Le rééquilibrage constaté depuis 2021 entre le nombre de nouvelles licences, les modificatifs et les prorogations se poursuit au profit de ces deux dernières, ce qui induit une instruction simplifiée des demandes.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Œuvrer en faveur de la prévention des crises Défense et sécurité nationale DPT 35 -->
 
 #### OBJECTIF P178-20283 Commander des forces, aptes à comprendre et influencer-
 
@@ -1026,7 +1003,6 @@ Cet indicateur caractérise un niveau d’activité, plus qu’un objectif de pe
 # AXE 4 : Protéger la population et le territoire
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Défense et sécurité nationale DPT Protéger la population et le territoire PLF 2024 -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -1069,7 +1045,6 @@ L’année 2022 confirme la bonne tenue du nombre de consultations (près de 40 
 Cet indicateur constitue un objectif essentiel de la plupart des cellules de crise, qui consiste à localiser les personnes dont les proches sont sans nouvelles. En 2023, la survenance de la crise au Soudan au mois d’avril a été l’occasion de tester la viabilité de cet indicateur. Les opérations menées par le CDCS en lien avec le ministère des Armées ont permis d’évacuer un total de 214 Français et ayants-droit (209 par voie aérienne et
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Protéger la population et le territoire Défense et sécurité nationale DPT 39 -->
 
 5 par voie maritime) depuis le territoire soudanais. Tous les compatriotes s’étant signalés de différentes manières au CDCS ou à notre ambassade à Khartoum ont pu être localisés, pris en charge et/ou rapatriés. Il en résulte un taux de 100 % pour cet indicateur, rapporté à cette crise. La cible pour 2023 et les années à venir demeure d’approcher le plus possible d’un objectif de 100 %. La valeur retenue de 95 % représente la marge d’erreur toujours possible pour des crises dont la durée peut parfois s’allonger dans le temps.
 
@@ -1098,7 +1073,6 @@ On observe que lors de crises courtes, sur 1 ou 2 jours, le temps d’attente es
 Le retour d’expérience a incité le CDCS à s’engager dans une réflexion d’amélioration du dispositif, tant du point de vue technique qu’humain, afin de répondre toujours au mieux aux attentes de nos compatriotes. En conséquence, le CDCS souhaite conserver la cible de 60 secondes de temps moyen d’attente d’un appelant, qui a succédé à la cible de 20 secondes, en vigueur de 2020 à 2022, systématiquement dépassée.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Défense et sécurité nationale DPT Protéger la population et le territoire PLF 2024 -->
 
 #### OBJECTIF DPT-1933 Renforcer la surveillance des espaces nationaux.
 
@@ -1147,7 +1121,6 @@ Précisions méthodologiques
 Périmètre :  Unités de gendarmerie mobile, agissant en métropole et outre-mer.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Protéger la population et le territoire Défense et sécurité nationale DPT 41 -->
 
 Mode de calcul :
 
@@ -1197,7 +1170,6 @@ Le nombre total d’interventions est le nombre des départs pour interventions 
 Le calcul du délai d’intervention est la différence entre l’heure de réception de la demande par les services de déminage et l’heure d’arrivée sur les lieux.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Défense et sécurité nationale DPT Protéger la population et le territoire PLF 2024 -->
 
 Premier sous-indicateur : Interventions sur objets suspects dans les délais des équipes prépositionnées :
 
@@ -1246,7 +1218,6 @@ Source des données :  les données sont fournies par l’Agence nationale de la
 Modalités de calcul :  la valeur de ce sous-indicateur de politique transversale SSI est obtenue par moyenne de deux indicateurs :
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Protéger la population et le territoire Défense et sécurité nationale DPT 43 -->
 
 - le taux de connexion des passerelles des organismes de l’État au centre gouvernemental de détection des attaques informatiques ;
 
@@ -1277,7 +1248,6 @@ L’OSIIC a mis en place dès sa création, en juin 2020, un schéma directeur d
 # AXE 5 : Intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités internationales
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Défense et sécurité nationale DPT Intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités internationales PLF 2024 -->
 
 ### Objectifs concourant à la politique transversale de cet axe
 
@@ -1321,7 +1291,6 @@ Source des données :
 État-major des armées (CPCO et division emploi des forces).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités Défense et sécurité nationale internationales DPT 47 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1366,7 +1335,6 @@ Source des données :
 Les chiffres fournis sont suivis mensuellement par le CPCO/J1 qui consolide les données fournies par les états-majors opérationnels des armées, directions et services EMOs pour leurs périmètres respectifs (OPEX/MCD).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Défense et sécurité nationale DPT Intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités internationales PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1410,7 +1378,6 @@ Les exercices réalisés ont été supérieurs en nombre aux exercices planifié
 Le volume global d’activité reste stable en raison notamment de la constance de l’enveloppe financière annuelle dédiée aux activités de préparation opérationnelle et du taux d’annulation pour raisons conjoncturelles sensiblement constant sauf situation exceptionnelle connue en 2020 (COVID 19). Ces annulations peuvent avoir de multiples causes : engagements opérationnels concomitants aux activités de préparation opérationnelle, indisponibilité des moyens matériels et RH joueurs, restrictions dues à l’indisponibilité de spécialistes (SIC, Protection, etc.), annulation d’activités de la part des nations hôtes, situations exceptionnelles (COVID 19, crises).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités Défense et sécurité nationale internationales DPT 49 -->
 
 ###### Niveau interarmées :
 
@@ -1461,7 +1428,6 @@ Source des données :
 Dans un contexte de retour de la conflictualité en Europe, les états-majors (EM) français de niveau 1 et 2 continueront d’être entraînés et évalués afin de maintenir leur capacité à commander une opération autonome ou au sein d’une coalition. Le Corps de réaction rapide – France (CRR-FR/ EM tactique de niveau 1 apte à assurer avec renforcement des responsabilités opératives) obtient sa certification dans un cadre
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Défense et sécurité nationale DPT Intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités internationales PLF 2024 -->
 
 OTAN, UE ou national ; elle est circonstancielle et non systématique. Cet état-major suit un processus de certification en vue d’assurer une alerte. Les grands exercices de l’OTAN (LOLE 24, STDE) constituent le cadre de cette certification.
 
@@ -1508,7 +1474,6 @@ Les données proviennent de l’état-major des armées (division emploi des for
 Nos forces pré-positionnées consacrent une part prépondérante de leur activité au partenariat militaire opérationnel. C’est particulièrement le cas pour nos deux pôles de coopération, les éléments français au Sénégal (EFS) et les éléments français au Gabon (EFG), dont c’est la mission première vers laquelle sont tournés tous leurs efforts. Au-delà de la capacité de nos forces pré-positionnées à atteindre ce résultat, ce dernier dépend aussi de nombreux paramètres susceptibles de moduler l’action militaire (évolution des choix de politique intérieure de certains partenaires, phénomènes naturels comme ce fut le cas avec la pandémie de Covid, volonté ou non de nos partenaires de travailler avec nous, demandes de formations variables des pays partenaires, évolutions des missions des Nations Unies et des missions régionales).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités Défense et sécurité nationale internationales DPT 51 -->
 
 Le contexte sécuritaire conditionne aussi beaucoup les aptitudes de nos forces. Une crise majeure comme la guerre en Ukraine conduit à réorienter des priorités dans l’emploi de nos forces et de certains moyens qui auraient pu être consacrés aux actions de formations des forces pré-positionnées.
 
@@ -1519,7 +1484,6 @@ A la suite de la décision du Président de la République, le 11 janvier, de r�
 # Présentation des crédits par programme
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 #### PROGRAMME P129 – Coordination du travail gouvernemental
 
@@ -1565,7 +1529,6 @@ Dans le domaine de la politique de défense et de sécurité nationale, la Const
 - assurer le secrétariat du comité interministériel aux crises nucléaires ou radiologiques ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 55 -->
 
 - organiser les moyens de commandement et de liaison nécessaires au Gouvernement et en faire assurer le fonctionnement ;
 
@@ -1596,7 +1559,6 @@ L’agence nationale de la sécurité des systèmes d’information (ANSSI) est 
 - délivrer des labels à des produits de sécurité.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 Créé en 2020, l’opérateur des systèmes d’information interministériels classifiés (OSIIC) est un service à compétence nationale. Il est le produit de la fusion du centre de transmissions gouvernemental (CTG) et de la sous-direction numérique de l’ANSSI. La création de cet opérateur vise à rationaliser les déploiements de moyens classifiés, à optimiser le service rendu aux autorités et à faciliter la convergence technologique des systèmes mis en œuvre. Il assure également la fonction de direction des systèmes d’information pour l’ensemble des entités composant le Secrétariat général de la défense et de la sécurité nationale. Il  met en œuvre les moyens gouvernementaux de commandement et de liaison en matière de défense et de sécurité nationale, notamment le réseau de téléphonie et de messagerie Rimbaud et le réseau intranet Isis. Il participe à la construction et à la maintenance des systèmes d’information sécurisés pour les services de l’État et de la Première ministre. Il participe à la mise en œuvre des plans gouvernementaux concourant à la continuité de l’État et de l’action gouvernementale.
 
@@ -1613,7 +1575,6 @@ Créé en 2021, le service de vigilance et de protection contre les ingérences 
 Dans le domaine des enseignements de défense et de sécurité, le secrétaire général de la défense et de la sécurité nationale assure, par délégation de la Première ministre, la tutelle de l’Institut des hautes études de défense nationale (IHEDN).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 57 -->
 
 #### PROGRAMME P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 
@@ -1653,7 +1614,6 @@ Les mesures du Plan Blessés vont ainsi permettre de développer le dispositif A
 Le Plan Blessés prévoit par ailleurs l’amélioration de la réparation des conséquences de la blessure tant pour les invalides à travers le dispositif de la réparation intégrale que pour les aidants avec l’assouplissement de l’attribution de la majoration à tierce personne en matière de pensions militaires d’invalidité.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 Par ailleurs, l’effort de solidarité en faveur des rapatriés, dont à titre principal, les supplétifs, leurs conjoints survivants et leurs enfants, poursuit son intensification en particulier à travers le financement du droit à réparation introduit par la loi du 23 février 2022 portant reconnaissance de la Nation envers les harkis et les autres personnes rapatriées d’Algérie anciennement de statut civil de droit local et réparation des préjudices subis par ceux-ci et leurs familles. Ainsi, le PLF 2024 prend en compte l’ajout de 45 nouveaux sites ouvrant droit à indemnisation décidé en Conseil des ministres du 16 mai 2023.
 
@@ -1678,7 +1638,6 @@ Le programme 169 comporte 5 actions.
 L’action n° 02 « PMI, droits et soutien aux invalides »   recouvre les dépenses relatives au paiement des pensions militaires d’invalidité des victimes de guerre (PMIVG), les droits accessoires ouverts aux titulaires d’une pension militaire d’invalidité (PMI) et les subventions et dotations allouées à l’Institution nationale des invalides (INI).Concernant les droits accessoires ouverts aux titulaires de PMI, il s’agit des soins médicaux gratuits et appareillages, conformément aux articles L. 212-1 et suivants du code des pensions militaires d’invalidité et des victimes de guerre (CPMIVG), des réductions sur les transports (articles L. 251-1 et suivants), c’est-à-dire les réductions tarifaires de 50 à 75 % pour les pensionnés dont le taux d’invalidité est d’au moins
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 59 -->
 
 25 % et la gratuité pour l’accompagnateur des plus grands invalides (taux à 100 % avec nécessité d’avoir en permanence recours à une tierce personne) et du financement du régime de sécurité sociale des pensionnés de guerre (article L232-1), qui prend en charge les pensionnés invalides à 85  % et plus qui ne détiennent pas déjà la qualité d’assuré social.
 
@@ -1711,7 +1670,6 @@ La décision du Gouvernement d’étendre la liste des structures pouvant donner
 L’action 08 « Liens armées-jeunesse »   regroupe l’ensemble des missions assurées par la direction du service national et de la jeunesse (DSNJ) dont la journée défense et citoyenneté (JDC) constitue la mission historique.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 Troisième et dernière étape du parcours de citoyenneté mais aussi et surtout clef de voûte du service national, la JDC est obligatoire pour les garçons et les filles entre la date de recensement et l’âge de 18 ans. La JDC assure la diffusion de l’esprit de défense et de sécurité auprès des jeunes Français et permet une sensibilisation à leurs droits et à leurs devoirs. En outre, la JDC a aussi pour fonction de détecter des jeunes en situation d’illettrisme et de décrochage scolaire.
 
@@ -1740,7 +1698,6 @@ Elle s’adresse plus largement à l’ensemble des citoyens par la voie :
 La politique de mémoire est conçue et conduite par la direction de la mémoire, de la culture et des archives (DMCA). Des opérateurs participent à sa mise en œuvre notamment en assurant l’entretien et la valorisation des sépultures de guerre et des HLMN qu’il s’agisse de, l’Office national des combattants et victimes de guerre (ONaC-VG) en France métropolitaine ainsi qu’en Algérie et au Maroc ou des missions de défense des ambassades à l’étranger.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 61 -->
 
 À partir de 2024, la subvention pour charges de service public du Conseil national des communes « Compagnon de la libération (CNCCL) est déplacée de l’action 3 vers l’action 9 « Politique de mémoire ».
 
@@ -1771,7 +1728,6 @@ L’année 2024 constitue la 3e annuité du contrat d’objectifs et de performa
 Le COP prévoit en 2024 la montée en puissance progressive du pôle inter-établissement, qui associe les hôpitaux d’instruction des armées Bégin, Percy et l’INI, au sein duquel est organisé, pour la blessure psychique et psychologique, le parcours de soins et de réhabilitation post-traumatique du blessé de guerre. L’année 2024 sera principalement marquée par la poursuite du déploiement de la nouvelle activité de réhabilitation psychique, en hospitalisation de jour, des blessés victimes de stress post-traumatique.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 Enjeu majeur du COP, l’année 2024 verra se poursuivre l’opération du schéma directeur d’infrastructure (SDI) avec comme jalon, dans le dernier trimestre, la livraison de la dernière phase de la tranche ferme des travaux. Cette échéance mettra à disposition le bâtiment Sud dédié à l’activité de réhabilitation psychique en hospitalisation conventionnelle, en hospitalisation de jour et en soins externes autour de plateaux techniques dédiés. À l’issue l’opération se poursuivra par la réalisation des travaux de la tranche optionnelle (bâtiment central), qui a été affermie en 2022.
 
@@ -1792,7 +1748,6 @@ En 2024, en plus de ses missions traditionnelles, l’ONaCVG devra répondre à 
 - la mention « Mort pour le service de la République » (MPSR) : instaurée par l’article 30 de la loi n° 2021-1520 du 25 novembre 2021, complétée par le décret n° 2022-618 du 22 avril 2022 ; deux commissions se sont réunies en 2023, lesquelles ont emporté l’attribution de 28 mentions.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 63 -->
 
 #### PROGRAMME P144 – Environnement et prospective de la politique de défense
 
@@ -1830,7 +1785,6 @@ Au titre du PLF 2024, la ressource du programme 144 s’élève à 2 198,4 M�
 L’action n° 03 « Recherche et exploitation du renseignement intéressant la sécurité de la France » couvre la recherche et l’exploitation du renseignement de défense à l’extérieur et à l’intérieur du territoire. Cette action couvre les crédits dédiés à la direction générale de la sécurité extérieure (DGSE) et à la direction du renseignement et de la sécurité de la défense (DRSD).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 L’année 2024 s’inscrit dans le cadre de la nouvelle loi de programmation militaire 2024-2030 qui permet à la DGSE de faire face aux défis techniques et capacitaires auxquels elle est confrontée et de préserver son autonomie stratégique.
 
@@ -1857,7 +1811,6 @@ L’action n° 07 « Prospective de défense » regroupe les crédits consacr
 L’action 7 assure la réalisation d’analyses stratégiques en vue éclairer le ministre des Armées sur l’évolution du contexte stratégique en général et plus particulièrement dans sa dimension internationale. Avec son action dans le domaine de la prospective des systèmes de forces, elle renseigne le ministre sur les choix nationaux qui permettront de définir les capacités de l’outil de défense futur et leur emploi. Elle regroupe également les crédits destinés aux études amont et aux subventions versées aux écoles d’ingénieurs sous tutelle de la DGA.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 65 -->
 
 L’analyse stratégique porte sur l’analyse prospective de l’évolution de l’environnement international, en particulier des risques et des menaces qui peuvent affecter la sécurité de la France et de l’Union européenne. L’objectif étant d’anticiper les tendances dans le moyen et long terme, en cherchant à identifier quels types de ruptures et de surprises stratégiques pourraient potentiellement affecter cet environnement, ainsi que leurs conséquences prévisibles sur la politique de défense française.
 
@@ -1890,7 +1843,6 @@ Pour 2024, les principales orientations, déclinées par système de force, se c
 - commandement et maîtrise de l’information : renseignement, maîtrise du spectre électromagnétique, communications (constellations, aéronautiques, navales et sous-marines), cyberdéfense, capacités d’action dans l’espace ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 - engagement – combat : combat air-air, engagement collaboratif naval, meutes de munitions et attaques de saturation, capacités des forces terrestres, frappe à distance, maintien de la supériorité des armements de la haute intensité ;
 
@@ -1921,7 +1873,6 @@ Elle financera la partie la plus amont (à risque) du programme annuel d’étud
 En parallèle, une subvention pour charges d’investissement permettra à l’ONERA de disposer de moyens de meilleur niveau (grands calculateurs, etc.) pour soutenir la compétitivité des produits industriels futurs. Une partie de cette subvention permettra de financer l’opération immobilière PRISME, dont l’objectif est le regroupement sur Palaiseau des équipes et des moyens situés sur les sites de Meudon et de Chatillon. Cette opération est financée partiellement par le CAS Immobilier, dans l’attente de la vente des anciens sites une fois le déménagement réalisé (à l’horizon 2025) ; le complément est financé par la subvention pour charges d’investissement.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 67 -->
 
 Les écoles d’ingénieurs sous tutelle de la DGA bénéficient d’une subvention au titre de leur rôle dans la formation d’ingénieurs de haut niveau répondant aux besoins de l’industrie de défense, dans le cadre des orientations fixées par les contrats d’objectifs et de performance.
 
@@ -1956,7 +1907,6 @@ La DGA assure la tutelle « métier » de l’Office national d’études aér
 Ces organismes forment simultanément des ingénieurs militaires des corps de l’armement, quelques officiers pour les Armées, et en majorité des ingénieurs civils destinés aux industries de haute technologie, dont celles liées à l’industrie de défense. L’ONERA participe quant à lui à la recherche dans le domaine aérospatial.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 À ces écoles, s’ajoute l’Institut Polytechnique de Paris.
 
@@ -1991,7 +1941,6 @@ Pour réaliser ces missions, un décret du 31 mai 2019 crée l’Institut polyte
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 69 -->
 
 ##### MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -2034,7 +1983,6 @@ La nomenclature par destination du programme 146 est établie à partir de cinq 
 Par ailleurs, l’action 11 « Préparation et conduite des opérations d’armement » a pour finalité d’assurer le fonctionnement de la Direction générale de l’armement (DGA) ainsi que la maîtrise d’ouvrage des programmes et des opérations d’armement en recherchant un juste équilibre entre performance technique, disponibilité des moyens d’expertise technique (centres d’essais et d’expertise), aspects financiers et respect des délais tout en satisfaisant le besoin opérationnel exprimé et en maintenant les capacités industrielles stratégiques.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 L’année 2024 est la première annuité de la nouvelle loi de programmation militaire (LPM). Elle se substitue à l’annuité 2024 de la précédente LPM qui devait se terminer en 2025 et s’inscrit en prolongement de l’annuité de transition 2023 qui pose les conditions d’entrée dans la nouvelle LPM.
 
@@ -2053,7 +2001,6 @@ Elle se caractérise par un effort d’équipement particulier dans les domaines
 [^1]: [1] Nucléaire, radiologique, bactériologique et chimique.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 71 -->
 
 #### PROGRAMME P178 – Préparation et emploi des forces
 
@@ -2081,7 +2028,6 @@ Le conflit en Ukraine marque un tournant majeur ainsi qu’une accélération br
 Face à de fortes incertitudes et à la montée des menaces, la LPM 2024-2030 porte l’ambition de préserver un modèle d’armée crédible, équilibré et cohérent, en poursuivant l’indispensable modernisation des forces et en les adaptant à l’évolution de la conflictualité. Dans cette perspective, l’année budgétaire 2024 est la première marche d’une ambition de modèle rénové pour les armées, au service d’une France souveraine qui défend son autonomie stratégique, puissance indépendante, libre de ses choix et de ses alliances et fiable comme partenaire diplomatique et militaire. Cette ambition s’inscrit dans le cadre d’alliances, en particulier au sein de l’Union européenne et de l’Organisation du traité de l’Atlantique Nord (OTAN). Elle tire les leçons de plus de vingt ans de lutte contre le terrorisme et de conflits asymétriques, entame une transformation nécessaire à la supériorité opérationnelle des armées, pour anticiper les sauts technologiques et les usages associés, notamment dans le domaine de l’espace, des fonds marins, de la cybersécurité, des drones, des différents domaines de la recherche fondamentale et appliquée issue de la physique quantique ou de l’intelligence artificielle.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### 1. Renforcer les forces morales et la cohésion nationale
 
@@ -2096,7 +2042,6 @@ En 2024, les armées maintiendront la permanence de la dissuasion nucléaire, cl
 Il ne peut y avoir de modèle capacitaire crédible, équilibré et cohérent, ni d’autonomie stratégique, sans des soutiens robustes, dont la qualité conditionne la performance opérationnelle comprenant la capacité à durer. La LPM 2024-2030 porte l’ambition de consolider les services de soutien et de renforcer leur crédibilité opérationnelle dans la perspective d’un pivot vers le nouveau référentiel opérationnel. Dès 2024, un effort sera fait sur le maintien d’un soutien territorial de proximité de qualité, par les bases de défense dont le budget est en hausse de 146 M€ par rapport à 2023. Des stocks pré-positionnés (protection balistique, panoplies NRBC…) seront constitués au juste niveau ainsi que des moyens modernes d’équipements individuels du combattant mis à disposition, avec le début des livraisons en treillis F3 BME. Les capacités de transport des munitions sont augmentées. Le soutien des forces pré-positionnées et de souveraineté est pris en compte avec le doublement des dépenses destinées aux familles de militaires ou civils affectés en outre-mer et à l’étranger. Enfin la capacité hospitalière militaire initie dès 2024 son renforcement avec notamment la réhabilitation du service de chirurgie orthopédique pour l’HIA Percy ou le renouvellement de l’IRM 3T pour l’HIA Saint-Anne.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 73 -->
 
 En conclusion, la LPM 2024-2030 porte l’ambition de préserver un modèle d’armée crédible, équilibré et cohérent qui permette d’engager les adaptations nécessaires pour faire face à l’évolution de la conflictualité. À ce titre pour l’année 2024, première marche de cette LPM, les armées porteront leurs efforts dans trois directions prioritaires. D’abord, poursuivre le renforcement des forces morales et de la cohésion nationale, au travers de leurs actions pour la jeunesse et pour l’amélioration des conditions de vie des militaires et de leurs familles. Ensuite, poursuivre le développement d’un modèle d’armée capable de s’engager dans tous les milieux et dans tous les champs, matériels et immatériels, et sur l’ensemble du spectre de la conflictualité, jusqu’à un affrontement majeur de haute intensité. Enfin, engager un renforcement des services de soutien, adapté aux exigences de performance opérationnelle de nos armées et de leur préparation face aux défis du nouveau contexte stratégique.
 
@@ -2117,7 +2062,6 @@ Inscrit dans le cadre des orientations de la loi de programmation militaire (LPM
 La DRM poursuit sa transformation. Destinée à rapprocher la recherche de l’analyse, en structurant la production du renseignement en fonction de menaces ou de thématiques particulières, la nouvelle organisation mise en œuvre depuis le 1er septembre 2022 produira ses pleins effets à l’horizon 2025. Induisant une synergie accrue avec les unités de la fonction interarmées du renseignement (FIR) et les forces prépositionnées ou déployées en opération, elle a pour ambition de démultiplier les capacités de production du renseignement, limiter les doublons, accroître la réactivité, tout en opérationnalisant davantage les échanges partenariaux. À compter de 2024, la poursuite de la montée en puissance RH et le raccordement aux outils et fonctionnalités d’ARTEMIS seront les facteurs clés de la consolidation de l’organisation en plateaux. La pleine montée en puissance de la capacité des plateaux nécessite aussi un emploi optimisé des capacités techniques, raison pour laquelle un accroissement de la convergence entre les centres techniques sera étudié.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 Les actions de la DIRISI pour l’année 2024 auront pour principaux objectifs :
 
@@ -2146,7 +2090,6 @@ L’année 2024 permettra d’engager la mise en œuvre de la transformation de 
 L’ambition de l’armée de Terre consiste à permettre à la France de disposer d’une composante terrestre durcie intégrant une réserve opérationnelle renforcée, qui agit de manière permanente et simultanée pour la protection du territoire métropolitain et ultramarin, pour la prévention et l’influence dans les zones d’intérêt de la France et pour la solidarité stratégique en Europe et au Moyen-Orient. Armée d’emploi, réactive, puissante et polyvalente, elle doit offrir une capacité de nation cadre interarmées ou de composante terrestre dans le cadre d’une force multinationale, y compris loin de ses bases, pour entraîner et vaincre sur toute la continuité du spectre compétition-contestation-affrontement. À ce titre, l’objectif de l’armée de Terre est d’être en capacité, à l’horizon 2027, d’opérationnaliser une division à deux brigades, complétée par des éléments organiques, engageable en 30 jours.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 75 -->
 
 - Action n° 03 : Préparation des forces navales
 
@@ -2173,7 +2116,6 @@ Les principaux enjeux de l’armée de l’air et de l’espace pour 2024 sont l
 - assurer la protection aérienne des Jeux Olympiques et Paralympiques de Paris 2024, en coordonnant et en intégrant notamment la lutte antidrone au niveau interministériel, en liaison avec les autorités ministérielles et interministérielles ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 - poursuivre la montée en puissance de la flotte A330 MRTT et les transitions vers de nouveaux systèmes contribuant à la dissuasion nucléaire : moyens de transmission, missile ASMPA-R(énové) et standards Rafale ;
 
@@ -2196,7 +2138,6 @@ Les principales mesures prévues pour chacune des chaînes métier du service de
 - la chaîne « Médecine hospitalière » continuera de garantir un soutien médical aux engagements opérationnels et à la prise en charge des militaires blessés. En 2024, les cinq HIA socles, l’ensemble hospitalier militaire NORD (HIA Percy et Bégin), l’ensemble hospitalier militaire SUD (HIA Sainte-Anne et Laveran) et l’HIA Clermont-Tonnerre (permettant la maîtrise du soutien médico-chirurgical de la force océanique stratégique) continueront d’être renforcés en moyens humains dans les spécialités opérationnelles et de réhabilitation. Enfin, concernant l’HIA Desgenettes, il finalisera son évolution en (AHA), structure innovante à finalité opérationnelle et régalienne constituant un maillon clé dans la déclinaison de l’ambition SSA 2030 pour la chaîne « médecine hospitalière » tout en contribuant à la concentration des efforts.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 77 -->
 
 - la chaîne de ravitaillement médical (RAVMED), après une phase de diagnostics et de définition des objectifs opérationnels portés par le soutien médical opérationnel 2030, mettra en œuvre la feuille de route établie. À cet effet, 2024 sera l’année de mise en production de différents leviers de simplification tant dans le domaine de la distribution de produits de santé que la réalisation des unités médicales opérationnelles (UMO) prévues au contrat opérationnel. L’année 2024 sera également consacrée à la mise en place d’un centre de développement capacitaire qui mettra en place les fonctionnements permettant de relever les défis de modernisation des UMO avec l’acquisition de nouveaux concepts et moyens médicaux. Les développements de nouvelles contre-mesures médicales devraient aboutir à l’obtention des autorisations de mise sur le marché et à une augmentation capacitaire ;
 
@@ -2213,7 +2154,6 @@ En ce qui concerne le SIMu, la LPM 2024-2030 vise à renforcer les capacités de
 En ce qui concerne le SCA, après avoir conduit une transformation structurelle en profondeur sur plusieurs années ayant abouti au modèle de bout en bout renforcé « SCA 22 », le SCA s’est engagé dans une feuille de route « Ambition 2030 » destinée à répondre à la vision stratégique du CEMA pour le SCA à l’horizon 2030. Dans ce contexte, le SCA portera une attention particulière en 2024 sur les enjeux suivants :
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 - la modernisation des effets d’habillement du combattant avec un passage progressif d’ici 2027 à la nouvelle tenue F3 BME (bariolage multi-environnement) au profit de l’ensemble des armées, directions et services (ADS) ;
 
@@ -2250,7 +2190,6 @@ L’action n° 7 « Surcoûts liés aux opérations intérieures » finance 
 La dotation initiale de l’action s’élèvera à 30 M€ en 2024. Outre les missions permanentes (notamment SENTINELLE), l’année 2024 sera marquée par la participation des armées à la sécurisation d’évènements majeurs, principalement les Jeux olympiques et paralympiques de Paris 2024.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 79 -->
 
 ##### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -2281,7 +2220,6 @@ Grande école militaire, l’École navale, dispense un enseignement supérieur 
 2024 va voir se poursuivre les réflexions liées aux travaux destinés à adopter des options stratégiques pour le futur de l’école. Débutés fin 2022, ces travaux se sont orientés vers 4 axes majeurs  : la formation des futurs officiers, la recherche (taille, localisation, orientations du laboratoire), l’augmentation des flux d’officiers au-delà du strict besoin de la marine et l’articulation géographique de l’établissement au sein de la rade de Brest. Les axes 2 et 3 feront l’objet d’actions concrètes en 2024 avec le renforcement de l’insertion de la recherche de l’École navale au sein du territoire, notamment au travers de projets collaboratifs, et avec l’accueil d’élèves surnuméraires à titre expérimental. L’établissement recherchera pour chacun de ces axes les partenaires les plus pertinents. Une politique d’investissement dynamique, bien que dans un contexte contraint, continuera de porter les ambitions de l’école, structurée autour de projets majeurs comme la création d’un centre d’entraînement « sécurité incendie » et le remplacement de son simulateur de navigation.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 La subvention pour charges de service public (SCSP), versée par l’État, finance les dépenses de personnel et de fonctionnement courant de l’opérateur. La subvention pour charges d’investissement (SCI) permet à l’opérateur de procéder à des dépenses d’investissements au titre de la formation et de la recherche, mais aussi de réaliser des travaux de rénovation du réseau informatique.
 
@@ -2320,7 +2258,6 @@ La subvention pour charges de service public (SCSP), versée par l’État, fina
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 81 -->
 
 ##### MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -2335,7 +2272,6 @@ L’annuité 2024 constitue la première étape de la trajectoire définie par l
 Le PLF 2024 prévoit la création de 456 ETP, dont 26 au profit du service industriel de l’aéronautique et 30 au titre de la réinternalisation des compétences du numérique. Ce schéma d’emplois s’inscrit en écart par rapport à la LPM 2024-2030 par souci de réalisme au regard des difficultés de recrutement et de fidélisation que rencontre actuellement le Ministère. Cette baisse consentie de schéma d’emplois aura aussi permis de mobiliser les dispositions de l’article 7 de la LPM et ainsi d’ajuster le volume de mesures catégorielles.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### 2. Le système d’information de l’État, outil majeur de la transformation numérique du ministère
 
@@ -2366,7 +2302,6 @@ Cette politique consiste à mettre à disposition des armées des infrastructure
 Afin de poursuivre et d’amplifier l’effort de réparation, une attention forte sera portée à la remise à niveau des infrastructures de soutien et du quotidien pour améliorer les conditions d’exercice du métier dans les emprises militaires, son attractivité et l’accompagnement des familles.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 83 -->
 
 Le budget 2024 poursuit la modernisation des hébergements en enceinte militaire des jeunes engagés et cadres célibataires, de remise à niveau des ensembles de restauration, de rénovation des lycées et des écoles militaires et, d’une manière générale, d’adaptation des immeubles d’administration générale et de soutien commun des bases de défense. La politique immobilière contribue ainsi au développement des territoires, en liaison avec les acteurs locaux, et participe à la dynamisation des tissus économiques locaux.
 
@@ -2395,7 +2330,6 @@ Le programme comprend 24 actions.
 L’action 4 « Politique immobilière » du programme 212 comprend les crédits liés aux infrastructures de défense non opérationnelles, à la transition écologique, aux dépenses de loyers ainsi que les crédits de fonctionnement et de soutien du Service infrastructure de la Défense (SID).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 La dotation budgétaire 2024 permet de maintenir les efforts engagés les années précédentes, dans le cadre du plan famille sur le logement et l’hébergement, et de continuer le déploiement volontariste de la transition écologique. D’autre part, une partie de la dotation sera consacrée à la poursuite des actions de soutien et de modernisation du SID.
 
@@ -2432,7 +2366,6 @@ Les principales mesures de l’année concernent :
 - La gestion des fonds et collections ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 85 -->
 
 - Les actions de valorisation des fonds et collections auprès du public ;
 
@@ -2461,7 +2394,6 @@ Le SGA est chargé des affaires financières, de la définition et de la mise en
 Ces missions sont conduites par les différentes directions et services fonctionnels du SGA (DAF, DRH-MD, direction des affaires juridiques (DAJ), direction des territoires, de l’immobilier et de l’environnement – DTIE, direction de la mémoire, de la culture et des archives - DMCA, service d’infrastructure de la défense - SID) et par des missions dédiées (mission achats, mission partenariats publics-privés, mission systèmes d’information d’administration et de gestion).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 La DMCA s’appuie, pour la mise en œuvre de la politique culturelle, sur les trois établissements publics à caractère administratif que sont le Musée de l’armée, le Musée national de la marine et le Musée de l’air et de l’espace et pour la gestion et la valorisation des archives, sur le SHD, service à compétence nationale.
 
@@ -2480,7 +2412,6 @@ S’agissant de l’ECPAD, l’année 2024 sera marquée par le début du récol
 En 2024, le SHOM continuera d’apporter son assistance à la Direction Générale de l’Armement (DGA) et à l’État-Major des Armées dans la conduite du programme d’armement GEODE4D qui développe le nouveau système d’information en environnement géophysique (SIEG) des armées ainsi que pour la conduite de la phase de préparation du programme d’armement CHOF (Capacité Hydrographique et Océanographique Future). L’établissement soutiendra également l’extension à l’ensemble des Outre-mer de la plate-forme nationale de l’information nautique (PING), déployée en métropole au deuxième semestre 2023.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 87 -->
 
 #### PROGRAMME P191 – Recherche duale (civile et militaire)
 
@@ -2516,7 +2447,6 @@ Concernant le CEA, les recherches prévues en 2024 portent sur les technologies 
 Le programme 191 « Recherche duale (civile et militaire) », rattaché à la mission interministérielle « Recherche et enseignement supérieur », comporte les moyens financiers versés par l’État aux opérateurs du programme pour leurs activités dans ce domaine (hors activité contractuelle). Il comporte 3 actions conduites par la direction générale de l’armement (DGA) du ministère des armées et définies conjointement avec le ministère en charge de l’enseignement supérieur et de la recherche.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 - Action n° 01 : Recherche duale dans la lutte contre la menace NRBC-E
 
@@ -2543,7 +2473,6 @@ Le responsable du programme est le Délégué général pour l’armement. Les o
 - le Commissariat à l’énergie atomique et aux énergies alternatives (CEA), pour les actions « Recherche duale en lutte contre la menace NRBC-E » et « Autres recherches et développements technologiques duaux ».
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 89 -->
 
 #### PROGRAMME P105 – Action de la France en Europe et dans le monde
 
@@ -2582,7 +2511,6 @@ Le programme 105 contribue au travers des contributions versées aux organisatio
 Le programme 105 finance également sur ses crédits la contribution de la France aux opérations de maintien de la paix (OMP) de l’ONU à hauteur de 299,76 M€ en 2023. Il convient de souligner que le programme 105 porte également depuis 2021 la contribution du MEAE au financement de la Facilité européenne pour la paix (FEP) à hauteur de 54,12 M€ en 2022 et de 67,83 M€ prévus en 2023, pour atteindre 144,0 M€ en 2024. Il s’agit d’un nouvel instrument européen, extrabudgétaire, destiné à financer (i) les coûts communs des missions et opérations militaires de PSDC et (ii) les mesures d’assistance, non-finançables par le budget de l’UE, au bénéfice d’États et d’organisations régionales partenaires de l’UE.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 L’engagement de la France en matière de défense et de sécurité nationale se traduit en outre par la lutte à un niveau international contre la criminalité organisée, notamment au moyen de contributions volontaires versées à l’Office des Nations Unies contre la Drogue et le Crime (ONUDC). Ce sont ainsi 50.000  € de contributions qui ont été versées à l’ONUDC en 2023 par le programme 105.
 
@@ -2601,7 +2529,6 @@ Le programme 105 assure le financement des actions de coopération structurelle 
 En parallèle, d’autres services et directions d’administration centrale du MEAE concourent à la contribution du programme 105 à la politique transversale de défense et sécurité nationale.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 91 -->
 
 ##### 3. Action du Centre de crise et de soutien
 
@@ -2622,7 +2549,6 @@ La première, du 8 au 14 février, à la suite des très violents séismes surve
 Une deuxième cellule de crise a été ouverte pendant 15 jours du 17 avril au 1er mai. En effet, le conflit armé opposant l’armée soudanaise du général Burhan aux milices paramilitaires [Rapid Support Forces] du général Hemeti a eu des conséquences humanitaires majeures sur la population civile et sur la sécurité des ressortissants français et étrangers dans le pays. Une opération d’évacuation d’ampleur, orchestrée par le ministère de l’Europe et des Affaires étrangères et le ministère des Armées a permis de mettre en sécurité non seulement nos compatriotes, mais aussi les agents de l’ambassade de France à Khartoum, ainsi qu’un grand nombre de ressortissants européens et étrangers, notamment via un pont aérien entre Khartoum et Djibouti. La France a également contribué à l’évacuation du personnel des Nations Unies depuis Port Soudan vers Djeddah grâce à la Frégate La Lorraine et depuis le Darfour vers le Tchad. L’opération d’évacuation dénommée « Sagittaire » a permis d’évacuer plus de 1.000 personnes de près de 60 nationalités, dont 236 Français et ayants droit.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### 4. Direction des affaires stratégiques, de sécurité et du désarmement
 
@@ -2643,7 +2569,6 @@ S’agissant de l’OSCE, la sous-direction ASD/DT a poursuivi son action pour p
 Dans la continuité des années précédentes, les crédits 2023 et 2024 seront employés pour permettre à la France de continuer à défendre ses vues, intérêts et initiatives en assurant la participation du ministère de l’Europe et des Affaires étrangères aux travaux menés au sein des enceintes de désarmement, de non- prolifération et de maîtrise des armements (missions à Vienne, Genève, New York et la Haye), ainsi que dans le cadre de l’OSCE (Vienne). Ils seront également employés à la conduite, l’organisation et la participation à des entretiens multilatéraux et bilatéraux avec nos principaux partenaires dans ce domaine.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 93 -->
 
 Dans le contexte de retour de la guerre en Europe et de multiplication des menaces et stratégies dites hybrides, la sous-direction des Affaires stratégiques et de la cybersécurité s’est fortement impliquée dans la réflexion et les efforts déployés pour assurer une souveraineté européenne en matière de sécurité et de défense. La sous-direction s’est également mobilisée pour contribuer de manière active à l’élaboration de la Boussole stratégique, à la préparation du volet sécurité et défense de notre présidence du Conseil de l’UE, à l’actualisation du Concept stratégique de l’OTAN ainsi qu’à la réarticulation de nos dispositifs au Sahel, au Levant et dans le Golfe arabo-persique (animation politique et réflexions sur l’avenir de l’opération EMASoH (Mission européenne de surveillance maritime dans le Détroit d’Ormuz).
 
@@ -2656,7 +2581,6 @@ Dans un contexte de résilience et de reconfiguration de la menace représentée
 - la lutte contre le financement du terrorisme : maintien de la mobilisation internationale sur ce sujet, suivi de l’application des engagements de l’agenda de Paris agréés lors des conférences No Money for Terror à Paris en avril 2018 puis en Inde en novembre 2022, et des dispositions de la résolution 2462 du CSNU adoptée en 2019 sous l’impulsion de la France ; obtentions de nouvelles désignations antiterroristes, au titre des régimes de sanctions européens (PC 931 et Al-Qaïda) avec un doublement du nombre de désignations aux niveaux européen et onusien (régime AQ/Daech issu de la résolution 1267).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 Concernant les drogues, la sous-direction ASD/TCO a été particulièrement active en 2022 dans le cadre de la Présidence française de l’UE (PFUE). ASD/TCO a participé aux six réunions du Groupe horizontal drogues qui ont notamment permis l’adoption, en moins d’un semestre et sous l’impulsion de la MILDECA, d’une position de compromis du Conseil sur la révision du mandat de l’Observatoire européen des drogues et des toxicomanies (OEDT). ASD/TCO était en première ligne s’agissant de la préparation et de la participation à la Commission des stupéfiants (CDS) ainsi qu’aux dialogues entre l’Union européenne et des pays tiers.
 
@@ -2675,7 +2599,6 @@ En 2023, l’activité de la sous-direction sur les dossiers drogues, outre le s
 - la définition de pistes d’appui pour répondre aux enjeux liés au narcotrafic dans certaines zones prioritaires : i) le Moyen-Orient (réunion interministérielle organisée en lien avec la direction Afrique du Nord et Moyen-Orient (ANMO), pour caractériser la menace liée au captagon, drogue de synthèse qui finance le régime syrien et le Hezbollah et contribue ainsi à l’instabilité régionale, et identifier des modalités d’appui aux pays de la région) ; ii) l’Asie centrale (entretiens avec les programmes de l’ONUDC, afin de lutter contre les conséquences du narcotrafic afghan post-retour au pouvoir des Taliban) ; iii) les Balkans (réunion dans le cadre du partenariat franco-britannique en matière de lutte contre la criminalité organisée).
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 95 -->
 
 L’engagement de la France dans la lutte contre la criminalité organisée à l’international est reflété par ses contributions volontaires versées à l’ONUDC : en 2023, le MEAE a proposé de financer des projets de lutte contre la criminalité environnementale et de lutte contre les menaces criminelles transnationales à hauteur de 2,4 M€ au total.
 
@@ -2696,7 +2619,6 @@ La sous-direction du désarmement et de la non-prolifération nucléaire (ASD/QA
 - suivi des principaux dossiers associés au régime multilatéral de contrôle de la technologie des missiles, au Code de conduite de La Haye, aux nouveaux développements dans le domaine des missiles.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 - Le désarmement nucléaire, le contrôle des armements et l’espace :
 
@@ -2733,7 +2655,6 @@ La RP continue d’œuvrer à la mise en œuvre de l’agenda lancé lors de la 
 L’activité va se poursuivre dans l’ensemble de ces domaines avec le même degré d’intensité, notamment s’agissant du soutien à l’Ukraine, et des efforts entrepris en matière de paix et de sécurité à l’égard de l’Afrique, alors que se poursuit la réarticulation de l’effort entre le Sahel et le Golfe de Guinée.  Elle impliquera de nombreux déplacements sur les théâtres d’opération ou chez les différents partenaires de l’UE.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 97 -->
 
 Par ailleurs, la France s’efforce de favoriser la présence de ses ressortissants au sein des différentes organisations multilatérales œuvrant en matière de défense et de sécurité civilo-militaire en postant des experts nationaux détachés (END) auprès des institutions européennes (Commission, Service Européen de l’Action Extérieure, etc.) sur des thèmes de sécurité et défense (prévention des conflits, réponse aux crises, contre-terrorisme et cybercriminalité). Le financement de ces experts est imputé sur les crédits du programme 105 (1,32 M€ en 2022 et 2,3 M€ en 2023). Deux mécanismes sont mis en œuvre : la mise à disposition d’agents du MEAE et le financement du placement d’experts par l’opérateur Expertise France.
 
@@ -2752,7 +2673,6 @@ L’action 5 « Coopération de sécurité et de défense » regroupe les cré
 L’action n° 6 « Soutien » regroupe les crédits engagés pour couvrir les frais de mission et de représentation des agents des directions d’administration centrale compétentes en matière de politique de défense et de sécurité nationale (ASD, CDCS et la sous-direction des Affaires politiques de NUOI [NUOI/P]).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 Enfin, l’action 7 « Réseau diplomatique » réunit les crédits relatifs à l’action du réseau et notamment des représentations permanentes concernées (OSCE, OTAN, Conférence du désarmement à Genève et le Comité politique et de sécurité à Bruxelles) consacrés à la fois aux ETP contribuant directement à la politique de défense et de sécurité nationale et aux frais de fonctionnement alloués à ces représentations.
 
@@ -2771,7 +2691,6 @@ La direction de l’Union européenne (DUE) est quant à elle chargée du suivi 
 Le Centre de crise et de soutien (CDCS) du MEAE, a vocation à coordonner et à mobiliser l’ensemble des acteurs français impliqués dans une crise à l’étranger, voire en France, dans un contexte mondial marqué par des situations sécuritaires difficiles, des catastrophes de grande ampleur et où un nombre croissant de ressortissants français vivent et voyagent à l’étranger. Il est également appelé de manière récurrente à intervenir dans le cadre de gestion de crises nationales (par exemple rapatriement des malades COVID en état critique depuis les Antilles).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 99 -->
 
 Les 162 ambassades et 16 représentations permanentes du réseau permettent de relayer l’action du MEAE en matière de défense et de sécurité nationale, en accueillant notamment les attachés de défense et d’armement du ministère de la défense et les attachés de sécurité intérieure (ASI) du service de coopération technique internationale de police (SCTIP) du ministère de l’intérieur. C’est néanmoins surtout par l’intermédiaire des représentations permanentes et des délégations françaises auprès d’organisations internationales que la politique française de défense et de sécurité nationale s’exprime.
 
@@ -2800,7 +2719,6 @@ La programmation des actions de coopération structurelle de la DCSD sur l’env
 Les actions de la DCSD s’inscrivent dans le cadre des priorités thématiques et géographiques de la loi de programmation du 4 août 2021. La majeure partie de son action s’inscrit en Afrique et dans le cadre du continuum sécurité-développement.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 La protection civile : l’année 2023 a été marquée par l’expansion significative de nos actions dans le domaine de coopération que représente la protection civile. Outil de stabilisation post-crise ou dans les pays en situation de fragilité, outil de gouvernance locale, la protection civile permet en effet de consolider les capacités régaliennes des États, tout en montrant une légitimité certaine auprès des populations, laquelle se voit renforcée quand elle permet de porter assistance à des populations sinistrées.
 
@@ -2847,7 +2765,6 @@ Protection civile : afin de répondre aux demandes croissantes émanant des gou
 - 197 000 € pour la prévention et la formation à la lutte contre les feux de forêt en Amazonie (Équateur / Bolivie / Colombie / Paraguay).
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 101 -->
 
 - le renforcement des capacités de protection civile dans neuf pays de l’Afrique de l’Ouest et centrale :
 
@@ -2890,7 +2807,6 @@ Il s’agit ainsi de finaliser en 2024 le travail de rationalisation entamé pr�
 [^1]: [1] DCAF : Geneva Centre for the Democratic Control of Armed Forces, désormais Geneva Centre for Security Sector Governance
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 #### PROGRAMME P205 – Affaires maritimes, pêche et aquaculture
 
@@ -2924,7 +2840,6 @@ Enfin, le programme finance également la société nationale de sauvetage en me
 L’Action 01 « Sécurité et sûreté maritime » du programme « Affaires maritimes » portent les crédits contribuant à la politique transversale de défense et sécurité nationale.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale 103 DPT -->
 
 ##### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -2964,7 +2879,6 @@ La politique de prévention des risques technologiques et des pollutions (action
 L’action 01 intègre la lutte contre les pollutions générées par les installations industrielles et agricoles (réduction des rejets, en particulier toxiques, mise en œuvre de la directive européenne IED relative aux émissions industrielles sur les installations les plus importantes) et la phase opérationnelle des plans de prévention des risques technologiques (PPRT) créés par la loi sur les risques de 2003 et dont les enjeux humains et financiers peuvent être importants. Elle met en œuvre en particulier des dispositifs de contrôles s’agissant de la prévention des accidents ou des émissions diffuses, liés notamment aux installations classées pour la protection de l’environnement (ICPE), aux explosifs, au transport de matières dangereuses, aux appareils à pression, aux canalisations de transport de fluides dangereux, notamment le gaz, mais également aux industries extractives. Elle met en œuvre l’action gouvernementale en matière de santé environnement, notamment pour les produits chimiques (stratégie nationale sur les perturbateurs endocriniens, nanoparticules, produits phytosanitaires…) ainsi que la mise en œuvre du 4 plan national Santé ᵉ Environnement pour la période 2021-2025.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 L’action 09 a pour objet le contrôle de la sûreté nucléaire et de la radioprotection. Assurer la protection des personnes et de l’environnement contre les risques liés aux activités nucléaires nécessite un contrôle efficace, adapté et performant des installations et activités mettant en œuvre ou utilisant des rayonnements ionisants (installations nucléaires de base, transports des matières radioactives, gestion des déchets radioactifs, installations médicales, installations de recherche…). À cette fin, l’Autorité de sûreté nucléaire (ASN), autorité administrative indépendante créée par la loi de 2006 relative à la transparence et à la sécurité en matière nucléaire, assure, au nom de l’État, le contrôle de la sûreté nucléaire et de la radioprotection. Elle contribue à l’information des citoyens. Elle propose des actions au Gouvernement ou précise la réglementation et l’assiste en cas de situation d’urgence radiologique. Le rôle de l’ASN est central dans le cadre de la relance du programme nucléaire français.
 
@@ -2983,7 +2897,6 @@ Des établissements publics sous tutelle ou co-tutelle du ministère chargé de 
 - l’Institut national de l’environnement industriel et des risques (INERIS) contribue en particulier à la prévention des risques et des pollutions générées par les installations classées, la prévention des risques du sol et du sous-sol, la gestion des risques chroniques et l’évaluation des substances et produits chimiques.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale 105 DPT -->
 
 #### PROGRAMME P218 – Conduite et pilotage des politiques économiques et financières
 
@@ -3015,7 +2928,6 @@ En tant que service de renseignement financier, Tracfin assure, grâce à ses ca
 À partir des déclarations effectuées par les 200 000 professionnels assujettis au dispositif de lutte contre le blanchiment de capitaux et le financement du terrorisme, d’une part, et des informations reçues des administrations partenaires ou des services homologues étrangers, d’autre part, Tracfin recueille, analyse, enrichit et exploite tout renseignement propre à établir l’origine ou la destination illicite d’une opération financière.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 Tracfin transmet le résultat de ses investigations, en fonction de la finalité poursuivie, soit à l’autorité judiciaire, soit aux administrations partenaires – en particulier au sein des ministères économiques et financiers ou des services de renseignement – soit à ses homologues étrangers.
 
@@ -3048,7 +2960,6 @@ Service spécialisé dont dispose le haut fonctionnaire de défense et de sécur
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale 107 DPT -->
 
 #### PROGRAMME P134 – Développement des entreprises et régulations
 
@@ -3081,7 +2992,6 @@ En 2023 et en 2024, le CCED a bénéficié en loi de finances d’une reconducti
 Parallèlement, le CCED a bénéficié de deux postes supplémentaires sur plafond d’emploi DGE portant ses effectifs à 29 ETPT.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -3115,7 +3025,6 @@ Le financement de ce type de frais par le CCED est réalisé sur la base de conv
 Le programme « Facilitation et sécurisation des échanges » regroupe l’ensemble des activités de la direction générale des douanes et droits indirects (DGDDI).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale 109 DPT -->
 
 ##### MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -3158,7 +3067,6 @@ Au sein de la DNRED, le pôle lutte anti-subversions violentes et terrorisme de 
 - sensibiliser et former les services douaniers aux menaces de radicalisations violentes, afin d’optimiser la collecte d’informations lors des contrôles.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### 2. Les directions des douanes participent à la sécurité nationale à travers la sécurisation des échanges internationaux de marchandises le contrôle des personnes et la lutte contre les flux financiers illicites
 
@@ -3189,7 +3097,6 @@ En 2015, la douane a fait de la LBC-FT le 4 pilier de son action de lutte contre
 Par le biais de l’obligation de déclaration et de divulgation en matière de mouvements physiques transfrontaliers d’argent liquide d’un montant supérieur ou égal à 10 000 € et par l’existence d’un délit spécifique de blanchiment douanier (art. 415 du code des douanes), la douane dispose d’un pouvoir de retenue de l’argent liquide et de saisie des fonds en circulation lorsqu’une opération financière avec l’étranger est établie, ainsi que de placement en retenue douanière de l’auteur d’un flagrant délit de blanchiment douanier.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 111 -->
 
 En outre, la douane met en œuvre le régime de gel des avoirs financiers (article 459 du code des douanes) liés au terrorisme – la mesure de gel pouvant être prise au niveau international (ONU), européen (UE) ou national. Les violations de ces embargos ou gels sont constitutives d’un délit prévu et réprimé par le code des douanes.
 
@@ -3210,7 +3117,6 @@ Plusieurs évolutions législatives ont renforcé les prérogatives de la DGDDI 
 En parallèle de son action sur les flux d’argent liquide, la douane est l’autorité de supervision des professionnels du secteur de l’art, des opérateurs de ventes volontaires et des négociants en métaux précieux et pierres précieuses assujettis à la législation LBC-FT. Dans ce cadre, la douane a pour mission d’exercer des contrôles chez ces professionnels assujettis (art. L561-2 du code monétaire et financier) pour s’assurer du respect des obligations LBC-FT qui leur incombent (mise en place d’un contrôle interne, obligation de vigilance, déclarations de soupçons à Tracfin, etc.). Les éventuels manquements relevés dans ce cadre sont transmis à la Commission nationale des sanctions.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 #### PROGRAMME P204 – Prévention, sécurité sanitaire et offre de soins
 
@@ -3245,7 +3151,6 @@ La mise en œuvre de mesures de gestion des alertes et des crises nécessite une
 Par ailleurs, des actions d’information sont mises en place. Elles consistent à élaborer et à diffuser les renseignements nécessaires à la conduite à tenir par le public et les professionnels en cas de retrait de produit(s), d’événement inopiné potentiellement grave ou de situation sanitaire exceptionnelle (communiqué de presse, messagerie électronique, mise en place d’un dispositif de réponse téléphonique, lettre d’information). Elles peuvent nécessiter de rechercher individuellement les personnes appartenant à un groupe de population exposée à un risque, lorsque celui-ci est découvert a posteriori.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 113 -->
 
 Au sein de la direction générale de la santé, le centre opérationnel de régulation et de réponse aux urgences sanitaires et sociales (CORRUSS) est le point d’entrée ministériel unique pour les alertes sanitaires et sociales et pour la France, le point focal national pour le règlement sanitaire international (RSI).
 
@@ -3270,7 +3175,6 @@ La mise en œuvre de la politique de sécurité sanitaire est assurée, sous l�
 Le directeur général de la santé agit en étroite concertation avec d’autres départements ministériels (direction générale de l’alimentation, direction générale du travail, direction générale de la prévention des risques, direction de l’eau, direction générale de la concurrence, de la consommation et de la répression des fraudes, direction des études économiques et de l’évaluation environnementale, etc.) et la caisse nationale d’assurance maladie (CNAM). Il s’appuie en outre sur l’expertise du haut conseil de la santé publique (HCSP), du réseau des centres nationaux de référence, des agences régionales de santé (ARS) ainsi que celle d’agences nationales de sécurité sanitaire telles que l’agence nationale de sécurité du médicament et des produits de santé (ANSM), l’agence nationale de sécurité de l’alimentation, de l’environnement et du travail (ANSES) et de l’agence nationale de santé publique (ANSP).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 #### PROGRAMME P176 – Police nationale
 
@@ -3303,7 +3207,6 @@ La défense et la sécurité nationale sont des missions essentielles de la poli
 - l’action 05 « Missions de police judiciaire et concours à la justice » correspond aux moyens consacrés par la direction nationale de la police judiciaire (DNPJ) en matière de lutte contre le terrorisme.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 115 -->
 
 ##### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -3334,7 +3237,6 @@ La direction nationale de la sécurité publique (DNSP) dispose de plusieurs typ
 Les unités d’intervention sont prioritairement chargées de la lutte contre la délinquance de proximité et les violences urbaines, du maintien ou du rétablissement de l’ordre, de la lutte contre la délinquance routière, du soutien et de l’assistance opérationnelle aux services de la police nationale. Le volume des effectifs des unités d’intervention de la DNSP s’élève à 2 322 policiers.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 - Les BAC (les brigades anti-criminalité) : Ces unités peuvent avoir une compétence de circonscription, d’agglomération, districale ou départementale. Elles sont amenées, en raison de leur technicité, à participer aux dispositifs de maintien de l’ordre, en intégrant des dispositifs civils d’interpellation d’auteurs d’infractions qui sévissent en marge ou à l’intérieur des manifestations. Ils peuvent aussi agir sous la forme d’un engagement de la brigade en unité constituée en tenue BAC de maintien de l’ordre, afin d’apporter un soutien aux effectifs traditionnels. La BAC peut aussi participer aux services d’ordre mis en place dans le cadre de rencontres sportives à risques, notamment pour l’extraction de supporters violents. Au 31 mai 2023, 3 415 effectifs sont affectés au sein de 188 brigades (outre-mer compris).
 
@@ -3351,7 +3253,6 @@ Le renforcement coordonné des directions départementales, indépendamment de l
 L’augmentation du nombre de djihadistes issus du territoire national désireux de rejoindre la zone syro-irakienne ou de commettre des actions violentes en France a porté la menace terroriste visant la France à un niveau inégalé. Les services de police observent aussi une radicalisation des mouvements contestataires tant d’ultra droite que d’ultra gauche visant à déstabiliser le régime politique. Ces mouvements ont recours à des actions s’apparentant aux méthodes utilisées par les organisations terroristes. La multiplication d’opérations de désobéissance civile, d’atteintes aux biens et aux personnes met en lumière la convergence de différents groupuscules.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 117 -->
 
 Ce nouveau contexte a renforcé la nécessité d’un pilotage opérationnel intégré de la lutte anti-terroriste par l’ensemble des services impliqués au plan du renseignement et du judiciaire, et d’un renforcement de la gouvernance de cette coordination. Ainsi, l’application de ces mesures a conduit la police nationale à :
 
@@ -3370,7 +3271,6 @@ Afin de sécuriser les sites olympiques de Paris 2024, le centre national de cer
 - La direction nationale du renseignement territorial (DNRT) appartient au second cercle de la communauté du renseignement et constitue le seul service de renseignement de la direction générale de la police nationale (DGPN). Sa compétence thématique générale et nationale (hors périmètre de la préfecture de police de Paris) l’inscrit dans une pleine participation à la politique de sécurité nationale. Elle est notamment engagée à hauteur de plus de 25 % de l’ensemble de ses capacités sur la prévention de la radicalisation et du terrorisme.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 Elle est composée de 3 035 agents au 31 mai 2023. L’échelon central dispose de 340 agents (dont 53 militaires de la gendarmerie) pour traiter les productions des 255 implantations territoriales, véritables « capteurs » sur le territoire national. Ce dernier est ainsi à même d’appréhender les problématiques à un niveau national et de détecter les phénomènes émergents.
 
@@ -3387,7 +3287,6 @@ En 2022, PHAROS a reçu 175 924 signalements, parmi lesquels, 5 004 signalemen
 L’effectif de PHAROS était de 47 enquêteurs et cadres fin 2022, dont une brigade judiciaire de dix enquêteurs permettant d’accroître la judiciarisation des signalements, notamment ceux qui rapportent des contenus en lien avec le terrorisme (apologie du terrorisme, provocation à des actes de terrorisme, menace d’attentat terroriste).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 119 -->
 
 En 2022, PHAROS a initié 36 procédures pour de tels contenus.
 
@@ -3408,7 +3307,6 @@ Trois actions de formation continue demeurent prioritaires :
 - l’utilisation de l’application API-PNR : elle porte sur les données relatives à l’enregistrement et à la réservation. Ces données sont notamment une source essentielle de comparaison pour les services judiciaires et de renseignement. Pour accéder aux informations de l’API-PNR, les différents services de police, de gendarmerie et de renseignement doivent adresser leurs requêtes auprès de l’unité information passagers (UIP), service interministériel à compétence nationale qui assure l’interface entre les données relatives aux passagers aériens et les services opérationnels, et de l’agence nationale des données de voyage (ANDV). En 2022, 420 agents ont été formés et 145 l’ont été depuis le début de l’année 2023 ;
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 - l’utilisation du fichier judiciaire national automatisé d’infractions terroristes (le FIJAIT) : ce fichier a pour finalité de prévenir le renouvellement des infractions de nature terroriste et de faciliter l’identification des auteurs. Il permet d’améliorer la surveillance des individus connus pour acte de terrorisme. Mis en service depuis le 1er juillet 2016, les services de police et de gendarmerie sont tenus d’assurer le suivi des individus inscrits dans le FIJAIT. Afin de former les agents de police nationale à l’utilisation du logiciel et de les informer sur la législation en vigueur, l’Académie de police a conçu une formation mise à disposition depuis fin 2018, d’une durée de 6 heures, en présentiel ;
 
@@ -3432,7 +3330,6 @@ En complément du dispositif de formation initiale de télépilote dispensé au 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 121 -->
 
 Précisions méthodologiques
 
@@ -3453,7 +3350,6 @@ Pour faire face à un niveau de menace élevé et persistant et répondre aux pr
 Avec la mise en œuvre des plans gouvernementaux de lutte contre la radicalisation et le terrorisme, la recherche de renseignement et la détection des signaux faibles a connu une nouvelle impulsion en ZGN, notamment par le déploiement progressif de 66 antennes gendarmerie du renseignement territorial (dont deux nouvelles antennes créées en 2022 à Wissembourg et Ambérieu en Bugey) venant renforcer essentiellement les SDRT (services départementaux du renseignement territorial) et de 10 antennes aéroportuaires, dont celles de Roissy et d’Orly rattachées à la DRPP (direction du renseignement de la préfecture de police de Paris).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 Ainsi, la gendarmerie participe à la lutte contre la radicalisation en mobilisant les analystes spécialisés mais aussi les gendarmes des unités territoriales placés au plus près de la population. La gendarmerie est notamment engagée dans le suivi des individus inscrits au FSPRT (pour un total d’environ 400 individus en tant que chef de file et d’autres en concourant d’un service partenaire), au titre d’un «  partage équilibré » avec les autres services. Elle a ainsi mis en place, depuis 2015, un dispositif adapté, animé et contrôlé depuis l’échelon central par la SDAO. Ce dispositif s’appuie, chaque fois que nécessaire, sur la mise en œuvre de techniques de renseignement qu’accorde la loi de 2015 et fait appel à des unités exécutrices possédant un haut niveau de technicité (commandement de la gendarmerie dans le cyberespace, groupes d’observation et de surveillance, GIGN). Cet engagement de la gendarmerie s’exerce selon une logique de proximité et de capacité, en lien permanent avec la DNRT (et l’ensemble des services chefs de file en cas d’engagement concourant) pour les phases d’attribution, d’évaluation et de suivi. Enfin, dans le cadre du dispositif visant à optimiser la coordination entre les différents services, la SDAO est représentée à tous les échelons des structures afférentes, sous l’égide de la DGSI.
 
@@ -3466,7 +3362,6 @@ Acteur de la politique publique de sécurité économique, la gendarmerie est é
 Sur le plan capacitaire, la gendarmerie travaille à l’amélioration de ses outils applicatifs et à la consolidation de leur cadre juridique d’emploi. A ce titre, la nouvelle version du module « Gestion de l’Information et Prévention des Atteintes à la Sécurité Publique » (GIPASP dit module « RENS ») a été déployée au profit de l’ensemble des unités de gendarmerie au cours du premier trimestre 2021. L’application « Sécurisation des Interventions et des demandes particulières de protection » (SIDPP dit module « SIP ») a également fait l’objet d’une modernisation au deuxième trimestre 2021. L’amélioration de ces systèmes applicatifs participe respectivement à une meilleure appréhension des menaces et des grands enjeux sécuritaires et à l’amélioration de la sécurisation des interventions des gendarmes ainsi que du service rendu à l’usager. En parallèle de ces chantiers techniques majeurs, la refonte juridique conduite par la DGGN en lien avec la DLPAJ a abouti à la publication du décret relatif au traitement GIPASP en décembre 2020 et à celui du module « Gestion et Sécurisation des interventions (GSI dit module « OPS ») » en 2023. Le projet de décret support de l’application métier SIP est également en cours de réexamen. Ces travaux juridiques permettent d’intégrer les nouveaux besoins opérationnels de la gendarmerie au sein de ses outils applicatifs tout en les adaptant aux évolutions de la réglementation en matière de protection des données à caractère personnel. Il est prévu de disposer d’une interface mobile sur les smartphones de dotation pour les modules «  OPS » et
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale 123 DPT -->
 
 « RENS » afin d’optimiser la collecte de l’information dans les domaines de la gestion des interventions et de la remontée du renseignement.
 
@@ -3483,7 +3378,6 @@ A ce titre dans le cadre du Dispositif d’Intervention Augmenté de la Gendarme
 La gendarmerie déploie une « sécurité quotidienne » qui vise à replacer le service du citoyen au cœur de son action, dans tous les départements, en métropole comme en outre-mer, par une déclinaison en stratégie territoriale de sécurité, en faisant effort sur certains territoires identifiés comme prioritaires (20 départements et 20 zones de sécurité prioritaire, dont 6 quartiers de reconquêtes républicaines). S’inscrivant dans une démarche de résolution de problèmes, elle adapte son dispositif au quotidien afin d’optimiser ses ressources et répondre aux attentes de la population. En 2020, la mise en place du dispositif de gestion des évènements (DGE) a été mis en place. En 2021, il a permis de dégager près de 389  000 heures de marge de manœuvre opérationnelle qui ont été réinvesties dans la présence de voie publique (PVP) dont le nombre d’heures s’est accru de 4 % entre 2021 et 2022. Le champ de la sécurité du quotidien a ainsi été renforcé (fonctions contact, prévention, et investigation) pour répondre aux attentes de la population par une présence plus visible et une proximité accrue. Avec le « plan 200 brigades » qui va permettre la création d’autant d’unités et de densifier le maillage territorial de la gendarmerie, le DGE fait partie des leviers à la disposition des échelons territoriaux de commandement pour atteindre l’objectif de doublement de la PVP dans les 10 ans.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 La gendarmerie participe également à la sécurité du citoyen au travers de sa mission de police judiciaire qui est assurée de manière complémentaire par les unités territoriales et les unités de recherches (brigades de recherches, sections de recherches, offices centraux). Ainsi, les investigations judiciaires menées sur les 1 378 914 crimes et délits constatés par la gendarmerie en 2022 ont permis d’élucider plus de 43  % de ces faits. Plaçant la victime au cœur de son action, la gendarmerie met en œuvre toutes ses capacités pour lutter contre la délinquance, sur tout le spectre des infractions allant de la délinquance de proximité, qui touche quotidiennement les citoyens, à la criminalité organisée qui peut porter des atteintes graves aux fondements économiques et sociaux de la société française.
 
@@ -3498,7 +3392,6 @@ de métropole et d’outre-mer (dont la 7e créée à Caen le 1er août 2021), l
 La participation de la gendarmerie à la protection des matières nucléaires s’est adaptée à l’évolution progressive des menaces. Elle s’est traduite par le déploiement des Pelotons Spécialisés de Protection de la Gendarmerie (PSPG) sur certains sites nucléaires et la mise en place d’escortes dédiées à la protection de certains convois de matières nucléaires.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale 125 DPT -->
 
 Les PSPG sont des unités de contre-terrorisme nucléaire[1] de la gendarmerie nationale dédiées à la protection de sites d’intérêts nucléaires. Financés par les opérateurs sur le P152, les PSPG constituent, en gestion de crise, la dernière réponse de l’opérateur et le premier niveau d’intervention de l’État. Ils sont issus du dialogue entre ce dernier et les opérateurs pour renforcer la cohérence de la politique de lutte contre le terrorisme, le sabotage et les actes de malveillance.
 
@@ -3519,7 +3412,6 @@ La menace terroriste djihadiste qui pèse sur la France depuis janvier 2015 a am
 Face à ce nouveau paradigme et à la nécessaire coordination entre armée de Terre et gendarmerie, il a été décidé en début d’année 2017, la production d’un document commun intitulé « mémento de procédures tactiques des actions conjointes sur le territoire national entre les unités de l’armée de Terre et celles de la gendarmerie nationale ». Sans portée normative, mais à vocation opérationnelle, ce document synthétique renforce l’ancrage de la gendarmerie dans la communauté militaire et valorise les synergies. Il a été signé le 10 juillet 2018 par le Directeur des Opérations et de l’Emploi et le Sous-Chef « Opérations Aéroterrestres » de l’armée de Terre. Parallèlement, un accord de coopération visant à mettre en place des actions complémentaires aux mesures déjà existantes afin de renforcer l’interopérabilité de la gendarmerie nationale et de l’armée de Terre dans les opérations de sécurité intérieure a été signé le 22 mai 2018. Cet accord comporte treize actions articulées autour de quatre lignes d’opérations relatives à la connaissance mutuelle, la formation, l’entraînement et le binômage.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 Face à cette menace, mais aussi dans le cadre d’interventions de plus en plus violentes, cette coopération est aujourd’hui renforcée par un nouveau protocole d’accord de coopération entre l’armée de Terre et la gendarmerie nationale signé le 30 août 2021, déclinant 4 domaines de coopération (ressources humaines, préparation opérationnelle, interopérabilité et partenariats), permettant par exemple aux militaires des Pelotons de surveillance et d’intervention gendarmerie (PSIG) de bénéficier d’une formation tactique complémentaire au sein des unités de l’armée de Terre, ou encore de faire participer la gendarmerie aux exercices de haute intensité et d’engagements majeurs (HEM) de l’armée de Terre (exercice ORION 2023).
 
@@ -3544,7 +3436,6 @@ En 2021, le développement de l’application ROGAT (Réponse opérationnelle de
 Dans la lutte contre le terrorisme, la gendarmerie nationale développe sa coopération à l’international, en particulier en assurant la formation d’unités d’intervention étrangères par le GIGN et ses antennes dans les domaines du tir, de l’intervention, de la protection et de l’observation-recherche. Depuis 2018, un officier supérieur est affecté en Côte d’Ivoire, à l’école nationale à vocation régionale (ENVR) destinée à former les cadres des armées étrangères en contre-terrorisme au Sahel.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale 127 DPT -->
 
 Afin de réagir immédiatement à une attaque terroriste dans un train, et dans une logique de sécurité globale des mobilités, la gendarmerie nationale, au regard de son expertise dans la lutte contre le terrorisme développé dans d’autres domaines du transport (Air Marshall et Sea Marshall), déploie depuis 2018 dans les trains « grande ligne » circulant sur le territoire national le programme « Train Marshall » en lien avec la SNCF. Des gendarmes issus du GIGN ou des pelotons d’intervention de la garde républicaine, sont ainsi insérés en toute discrétion parmi les voyageurs. Près de 2850 missions ont été effectuées depuis 2018 dont 650 en 2022.
 
@@ -3563,7 +3454,6 @@ Le plan d’action de la gendarmerie contre les cybermenaces répond aux enjeux 
 Concernant la partie sensibilisation, depuis le 1er janvier 2023, 508 767 personnes ont pu bénéficier d’actions de prévention dont des élus, des entreprises, des collectivités territoriales, des particuliers et des scolaires. Par ailleurs, depuis la mise en place de la brigade numérique, plus de 802 178 sollicitations ont été traitées dont 21 619 pour la PNAV, 7 159 procédures et 1339 interventions depuis sa création via les plateformes Masécurité.fr et « Arrêtons les violences », soit 499,6 sollicitations par jour en moyenne.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 Comme annoncé, il s’agit pour la gendarmerie nationale de mettre en œuvre sur la fonction cyber une stratégie globale couvrant l’ensemble du spectre missionnel : Prévention, Investigation, preuve numérique avancée, Coopération et Gestion de crise.
 
@@ -3588,7 +3478,6 @@ Pour atteindre la cible de 10 000 cybergendarmes à l’horizon 2024, contre 8�
 La gendarmerie poursuit sa montée en puissance en matière de préparation et de gestion d’une crise à caractère NRBC. Après avoir prépositionné ses 20 000 équipements de protection individuelle de manière stratégique sur le territoire tant en métropole qu’en outre-mer, la gendarmerie a planifié et débuté leur renouvellement (600 k€/an). En 2021, elle a précisé le cadre et les modalités de son intervention en zone contaminée par la diffusion d’une doctrine densifiée relative à la « réponse opérationnelle de la gendarmerie en cas d’événement à caractère NRBC ». Elle est complétée par la création d’une chaîne opérationnelle NRBC constituée de plus d’une centaine de conseillers placés auprès des commandants territoriaux au niveau national, zonal et départemental ainsi que de plus de 700 formateurs-relais NRBC affectés dans les unités territoriales chargés notamment d’assurer un enseignement de premier niveau de tous les personnels. Aptes à conseiller le commandement sur les risques et à appuyer la mise en œuvre de capacités spécifiques, ils sont également en mesure de renforcer la force nationale NRBC (F2NRBC) de la gendarmerie dans le cadre d’un engagement opérationnel, que ce soit sur une crise réelle ou lors d’exercices majeurs.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale 129 DPT -->
 
 La gendarmerie est également dotée d’une « task force » criminalistique NRBC s’appuyant sur les capacités de la F2NRBC, de l’Institut de recherche criminelle de la gendarmerie (IRCGN), du ComCyberGend et de l’OCLAESP. Cette « task force », unique en Europe, a vocation, notamment grâce à l’achat d’un véhicule d’intervention Biotox-Piratox (VIBP), à réaliser dans une zone contaminée par le déploiement d’un laboratoire criminalistique armé par des experts près des cours d’appel de Paris et de Versailles de l’IRCGN un maximum d’actes criminalistiques et forensiques, d’identification de victimes, d’autopsies, afin d’exploiter au plus vite les traces et indices et renseigner les autorités administratives et judiciaires. La F2NRBC et l’IRCGN travaillent à une approche intégrée de levée de doute, d’identification, de criminalistique et d’analyse criminelle en milieu dégradé (Guyane, incendie du SNA Perle, contamination Buitoni, découverte de produits toxiques en Haute-Savoie, recherche de traces au sein d’un CNPE, déploiement en Ukraine ...). La F2NRBC assure également la sécurisation NRBC de sites tels que les palais nationaux (Assemblée nationale, Sénat) ou durant des événements majeurs tels que pour le palais de justice de Paris du 8 septembre 2021 au 29 juin 2022 durant le procès des attentats du 13 novembre 2015 ou certaines rencontres diplomatiques de la PFUE 2022 (Château de Versailles, etc.).
 
@@ -3611,7 +3500,6 @@ S’agissant de la gendarmerie prévôtale, cette fonction, née au Moyen-âge, 
 Le futur prévôt est préparé à son emploi lors d’un stage de deux semaines, au cours duquel il suit près de 150 heures d’activités intenses et exigeantes. Les enseignements dispensés dans ce cadre se fondent sur une doctrine d’emploi rénovée en 2021, l’acquisition du savoir-être, des connaissances techniques et tactiques grâce auxquelles il est employable dès son arrivée sur le théâtre, et pleinement adaptable à l’environnement des opérations interarmées.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 Au 11/07/2023, 64 prévôts (14 OG et 50 SOG dont 7 gendarmes de l’air) sont déployés dans 13 pays. Afin de répondre aux besoins d’accompagnement qui découleraient d’un engagement majeur (HEM) de nos armées, le CGP formera cette année encore 200 prévôts (120 par an avant l’agression de l’Ukraine par la Russie). Un certain nombre d’entre eux a été d’ores et déjà engagé à l’occasion des exercices HEM organisés par l’EMA.
 
@@ -3652,7 +3540,6 @@ S’agissant de la préservation des intérêts français de nos emprises diplom
 L’OCLCH contribue également au respect des engagements internationaux de la France, en l’espèce la ratification en 1998 du statut de Rome instituant la cour pénale internationale (CPI), par le biais des enquêtes qu’il diligente. Celles-ci, menées sous l’autorité du parquet national antiterroriste, permettent l’exercice effectif de la compétence universelle en matière de lutte contre les crimes internationaux les plus graves.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale DPT 131 -->
 
 C’est dans ce cadre, par exemple, que des enquêteurs français de cet office et de l’IRCGN ont été projetés en Ukraine en septembre 2022 pour mettre à exécution des demandes françaises d’entraide pénale internationale.
 
@@ -3683,7 +3570,6 @@ La stratégie de sécurité nationale, telle qu’elle est définie dans le Livr
 [^1]: [1] La chaîne de contre-terrorisme nucléaire est constituée de l’ensemble des unités d’intervention spécialisée de la gendarmerie concourant à la protection physique des installations et matières nucléaires.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 ##### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -3718,7 +3604,6 @@ En tant qu’organisme de formation reconnu par l’armée de Terre et le minist
 Le groupement d’intervention du déminage est organisé pour répondre à plusieurs missions, notamment la destruction des engins de guerre des derniers conflits, la neutralisation des objets suspects et la sécurisation des voyages officiels en application du Livre blanc de la défense nationale. Il est à souligner que les missions de sensibilisation ou de formations des services spécialisés français en matière NRBC-E sont devenues pérennes. Elles sont désormais pleinement intégrées dans l’activité du groupement d’intervention du déminage (GID).
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale 133 DPT -->
 
 En 2022, l’activité du groupement d’intervention du déminage représente :
 
@@ -3757,7 +3642,6 @@ La flotte d’hélicoptères de la sécurité civile a réalisé 18 736 mission
 Le ministère de l’intérieur est chargé des missions relatives à la sécurité et aux libertés publiques ainsi qu’au bon fonctionnement des institutions locales et de la vie démocratique. Par la permanence de son fonctionnement, son maillage territorial, et sa dimension interministérielle, le réseau préfectoral assure la présence de l’État sur le territoire.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Défense et sécurité nationale DPT Présentation des crédits par programme PLF 2024 -->
 
 Depuis le 1er janvier 2020, le programme 354 regroupe :
 
@@ -3790,7 +3674,6 @@ Cette action concerne les activités de sécurité publique et civile exercées 
 Les données budgétaires sont exprimées en euros et tous titres confondus (T2, T3, T5 et T6)
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 Présentation des crédits par programme Défense et sécurité nationale 135 DPT -->
 
 Précisions méthodologiques :
 

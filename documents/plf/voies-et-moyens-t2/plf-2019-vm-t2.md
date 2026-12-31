@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2019
 
@@ -77,7 +76,6 @@ errata: []
 # Présentation générale
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2019 Présentation générale Voies et Moyens II 5 -->
 
 L’annexe Voies et Moyens tome II associée au projet de loi de finances pour 2019 permet de donner une information exhaustive sur les dispositifs de « dépenses fiscales », en détaillant notamment leur impact global sur les recettes du budget de l’État et en expliquant l’évolution de leur coût depuis le dernier projet de loi de finances. Cette annexe présente aussi des informations détaillées pour chaque dispositif de dépenses fiscales.
 
@@ -108,7 +106,6 @@ La partie « chiffrage des dépenses fiscales » permet d’obtenir une descript
 # Le concept de dépense fiscale
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2019 Le concept de dépense fiscale Voies et Moyens II 7 -->
 
 L’annexe Voies et moyens, tome II destinée au Parlement et à l'ensemble des citoyens présente les dispositions fiscales dérogatoires induisant un coût pour le budget de l'État et considérées comme des dépenses fiscales.
 
@@ -139,7 +136,6 @@ A titre d’exemple, la dépense fiscale “Crédit d'impôt au titre de l'emplo
 [^3]: 3 En application de la loi organique relative aux lois de finances (LOLF), article 51 5°b.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Le concept de dépense fiscale Voies et Moyens II PLF 2019 -->
 
 ### Présentation de la norme par impôt
 
@@ -176,7 +172,6 @@ L’impôt sur les sociétés touche l’ensemble des bénéfices réalisés en 
 Conformément aux dispositions de l'article 84 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, le taux normal de l'impôt sur les sociétés est abaissé progressivement pour atteindre 25 % en 2022, selon la trajectoire suivante :
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 Le concept de dépense fiscale Voies et Moyens II 9 -->
 
 - pour les exercices ouverts à compter du 1er janvier 2018, un taux de 28 % s'applique à l'ensemble des redevables jusqu'à 500 000 € de bénéfices ; au-delà, le taux normal de l'impôt sur les sociétés est de 33,1/3 % ;
 
@@ -219,7 +214,6 @@ La norme fiscale de référence est la taxation à 100 % des mutations exonéré
 De nombreux abattements et exonérations structurels ont été assimilés à la norme suite à la substitution du critère de généralité à celui de l’ancienneté et ont à ce titre été déclassés en PLF 2009.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Le concept de dépense fiscale Voies et Moyens II PLF 2019 -->
 
 Restent donc classés en dépenses fiscales les exonérations et abattements répondant à des objectifs poursuivis par le Gouvernement en matière de politique publique.
 
@@ -276,7 +270,6 @@ En revanche, l’application du taux réduit de TVA pour soutenir économiquemen
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 Le concept de dépense fiscale Voies et Moyens II 11 -->
 
 #### LES TAXES INTÉRIEURES DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES ET L’ÉLECTRICITÉ
 
@@ -301,7 +294,6 @@ S’agissant des mesures compensées, les coûts indiqués correspondent aux mon
 # Chiffres-clés
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 COÛT DES DÉPENSES FISCALES POUR 2019 Voies et Moyens II Chiffres-clés 13 -->
 
 ### COÛT DES DÉPENSES FISCALES POUR 2019
 
@@ -334,7 +326,6 @@ En 2019, la prévision de solde des dépenses fiscales est estimée à 98,2 Md�
 Le coût total des dépenses fiscales diminuerait en 2019 de 2 Md€, essentiellement sous l’effet de la baisse de 800 M€ du coût du  CITE, de la baisse du CICE de 480 M€, ainsi que par le passage au PFU. Par ailleurs, la hausse des dépenses fiscales liées aux mesures adoptées en LF 2018 (essentiellement la hausse de la composante carbone de la TICPE non supportée par certaines professions) viendra réduire ces diminutions.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Chiffres-clés Voies et Moyens II COÛT DES DÉPENSES FISCALES POUR 2019 PLF 2019 -->
 
 <!-- tableau id=p014-t168 pages=14-15 -->
 - **Titre** : DÉPENSES FISCALES PAR MISSION
@@ -396,7 +387,6 @@ Le coût total des dépenses fiscales diminuerait en 2019 de 2 Md€, essentiell
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 COÛT DES DÉPENSES FISCALES POUR 2019 Voies et Moyens II Chiffres-clés 15 -->
 
 <!-- tableau id=p015-t247 pages=15 -->
 - **Titre** : DÉPENSES FISCALES PAR IMPÔT
@@ -428,7 +418,6 @@ Le coût total des dépenses fiscales diminuerait en 2019 de 2 Md€, essentiell
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Chiffres-clés Voies et Moyens II BILAN DES MESURES LÉGISLATIVES IMPACTANT LE COÛT DES DÉPENSES FISCALES DEPUIS LE PRÉCÉDENT PLF PLF 2019 -->
 
 ### BILAN DES MESURES LÉGISLATIVES IMPACTANT LE COÛT DES DÉPENSES FISCALES DEPUIS LE PRÉCÉDENT PLF
 
@@ -472,15 +461,12 @@ Le tableau ci-dessous, détaille l’ensemble des créations, augmentations, sup
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 BILAN DES MESURES LÉGISLATIVES IMPACTANT LE COÛT DES DÉPENSES FISCALES DEPUIS LE PRÉCÉDENT PLF Voies et Moyens II Chiffres-clés 17 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Chiffres-clés Voies et Moyens II BILAN DES MESURES LÉGISLATIVES IMPACTANT LE COÛT DES DÉPENSES FISCALES DEPUIS LE PRÉCÉDENT PLF PLF 2019 -->
 
 [^4]: 4 Concernant les mesures adoptées en loi de finances pour 2018, les mesures présentées en article initial étant présentées en PLF 2018, seules sont donc ici prises en compte les mesures adoptées par voie d’amendement.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Chiffres-clés Voies et Moyens II BILAN DES MESURES LÉGISLATIVES IMPACTANT LE COÛT DES DÉPENSES FISCALES DEPUIS LE PRÉCÉDENT PLF PLF 2019 -->
 
 <!-- tableau id=p018-t114 pages=18-20 -->
 | Impôt | Numéro | Dépenses fiscales Fondement juridique › Créations votées | 2018 | 2019 |
@@ -551,10 +537,8 @@ Le tableau ci-dessous, détaille l’ensemble des créations, augmentations, sup
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Chiffres-clés Voies et Moyens II BILAN DES MESURES LÉGISLATIVES IMPACTANT LE COÛT DES DÉPENSES FISCALES DEPUIS LE PRÉCÉDENT PLF PLF 2019 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 DÉPENSES FISCALES LES PLUS COÛTEUSES Voies et Moyens II Chiffres-clés 21 -->
 
 ### DÉPENSES FISCALES LES PLUS COÛTEUSES
 
@@ -584,7 +568,6 @@ Le tableau ci-dessous, détaille l’ensemble des créations, augmentations, sup
 # Évolution depuis le précédent PLF
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 Évolution depuis le précédent PLF Voies et Moyens II 23 -->
 
 Les dépenses fiscales créées et supprimées depuis le dernier PLF ont été isolées ; il en est de même des mesures classées ou déclassées de la liste des dépenses fiscales, au regard de l’évolution législative.
 
@@ -599,7 +582,6 @@ Une mise à jour de la liste des dépenses fiscales est ainsi effectuée chaque 
 Enfin sont retracées dans cette section les mesures ayant fait l’objet d’un reclassement conduisant, d’une part, à la suppression d’une mesure particulière et, d’autre part à la création d’une dépense fiscale.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Évolution depuis le précédent PLF Voies et Moyens II CRÉATIONS ET SUPPRESSIONS DE DÉPENSES FISCALES PLF 2019 -->
 
 ### CRÉATIONS ET SUPPRESSIONS DE DÉPENSES FISCALES
 
@@ -634,10 +616,8 @@ Enfin sont retracées dans cette section les mesures ayant fait l’objet d’un
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 CRÉATIONS ET SUPPRESSIONS DE DÉPENSES FISCALES Évolution depuis le précédent PLF Voies et Moyens II 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Évolution depuis le précédent PLF Voies et Moyens II CRÉATIONS ET SUPPRESSIONS DE DÉPENSES FISCALES PLF 2019 -->
 
 #### SUPPRESSIONS
 
@@ -677,7 +657,6 @@ Les dépenses fiscales supprimées par le législateur sont définies comme les 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 CRÉATIONS ET SUPPRESSIONS DE DÉPENSES FISCALES Évolution depuis le précédent PLF Voies et Moyens II 27 -->
 
 <!-- tableau id=p027-t124 pages=27 -->
 - **Unité** : (en millions d’euros)
@@ -693,7 +672,6 @@ Les dépenses fiscales supprimées par le législateur sont définies comme les 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Évolution depuis le précédent PLF Voies et Moyens II CLASSEMENTS ET DÉCLASSEMENTS DE DÉPENSES FISCALES PLF 2019 -->
 
 ### CLASSEMENTS ET DÉCLASSEMENTS DE DÉPENSES FISCALES
 
@@ -702,7 +680,6 @@ Comme il y avait été invité par la commission des finances de l’Assemblée 
 [^5]: 5 Cf. Rapport d’information sur Les niches fiscales de la commission des finances de l’Assemblée nationale, présenté par MM. Didier Migaud, Président, Gillez Carrez, Rapporteur général, Jean-Pierre Brard, Jérôme Cahuzac, Charles de Courson et Gaël Yanno, rapport n°946, 5 juin 2008.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 CLASSEMENTS ET DÉCLASSEMENTS DE DÉPENSES FISCALES Évolution depuis le précédent PLF Voies et Moyens II 29 -->
 
 #### CLASSEMENTS
 
@@ -724,14 +701,12 @@ Les dépenses fiscales classées se définissent comme les mesures créées avan
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Évolution depuis le précédent PLF Voies et Moyens II CLASSEMENTS ET DÉCLASSEMENTS DE DÉPENSES FISCALES PLF 2019 -->
 
 #### DÉCLASSEMENTS
 
 Au titre du présent Voies et Moyens Tome II, aucun déclassement n'a été opéré.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 CLASSEMENTS ET DÉCLASSEMENTS DE DÉPENSES FISCALES Évolution depuis le précédent PLF Voies et Moyens II 31 -->
 
 #### RECLASSEMENT DE DÉPENSES FISCALES PAR RENUMÉROTATION
 
@@ -744,7 +719,6 @@ Au titre du présent Voies et Moyens tome II, aucune renumérotation n'a été o
 # Évolution proposée dans le présent PLF
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 CRÉATIONS ET AUGMENTATIONS DE DÉPENSES FISCALES Évolution proposée dans le présent PLF Voies et Moyens II 33 -->
 
 ### CRÉATIONS ET AUGMENTATIONS DE DÉPENSES FISCALES
 
@@ -789,7 +763,6 @@ Le tableau suivant recense les augmentations de dépenses fiscales proposées en
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Évolution depuis le précédent PLF Voies et Moyens II CRÉATIONS ET AUGMENTATIONS DE DÉPENSES FISCALES PLF 2016 -->
 
 ### SUPPRESSIONS ET DIMINUTIONS DE DÉPENSES FISCALES
 
@@ -817,7 +790,6 @@ Total 2 391 2 574 342
 #### DIMINUTIONS
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 CRÉATIONS ET AUGMENTATIONS DE DÉPENSES FISCALES Évolution proposée dans le présent PLF Voies et Moyens II 35 -->
 
 <!-- tableau id=p035-t162 pages=35 -->
 - **Titre** : Le tableau suivant recense les diminutions de dépenses fiscales proposées en PLF 2019 ayant un impact sur 2017, 2018 ou 2019.
@@ -844,7 +816,6 @@ Total 2 391 2 574 342
 # Chiffrages des dépenses fiscales
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 Chiffrages des dépenses fiscales Voies et Moyens II 37 -->
 
 MÉTHODOLOGIE
 
@@ -891,7 +862,6 @@ L’année de fin d’incidence budgétaire est précisée lorsque la dépense f
 La dernière année du fait générateur est précisée lorsque la dépense fiscale est bornée dans le temps. Dans le cas contraire, la mention « dépenses fiscale non-bornée » est précisée.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Chiffrages des dépenses fiscales Voies et Moyens II PLF 2019 -->
 
 MÉTHODOLOGIE
 
@@ -906,7 +876,6 @@ S’agissant des mesures compensées, les coûts indiqués correspondent aux mon
 La norme fiscale de référence utilisée pour chiffrer le coût de chaque dépense fiscale est présentée pour chacune d’entre elles. Elle consiste à ne pas tenir compte de l’avantage procuré par la dépense fiscale lors de la détermination de l’impôt.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 PRINCIPES DE NUMÉROTATION DES DÉPENSES FISCALES Chiffrages des dépenses fiscales Voies et Moyens II 39 -->
 
 ### PRINCIPES DE NUMÉROTATION DES DÉPENSES FISCALES
 
@@ -987,10 +956,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Chiffrages des dépenses fiscales Voies et Moyens II PRINCIPES DE NUMÉROTATION DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 NORME FISCALE DE RÉFÉRENCE Chiffrages des dépenses fiscales Voies et Moyens II 41 -->
 
 ### NORME FISCALE DE RÉFÉRENCE DES DÉPENSES FISCALES
 
@@ -1031,11 +998,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 NORME FISCALE DE RÉFÉRENCE Chiffrages des dépenses fiscales Voies et Moyens II 69 -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Déductions et abattements pratiqués sur le revenu global 2017 2018 2019 N° de la mesure Mesure -->
 
 ### IMPÔT SUR LE REVENU
 
@@ -1128,8 +1092,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 71 -->
-<!-- entete-page: (en millions d’euros) Déductions et abattements pratiqués sur le revenu global 2017 2018 2019 N° de la mesure Mesure -->
 
 ##### Abattements
 
@@ -1176,8 +1138,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2017 2018 2019 N° de la mesure Mesure -->
 
 #### CALCUL DE L'IMPÔT
 
@@ -1290,8 +1250,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 73 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 110110 Demi-part supplémentaire, ou quart de part supplémentaire en cas de résidence alternée des enfants à charge, accordée aux parents isolés
 
@@ -1403,8 +1361,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 110210 Réduction d’impôt au titre des investissements locatifs et de la souscription au capital de certaines sociétés réalisés jusqu’au 31/12/2017 et au titre des travaux de réhabilitation de logements réalisés jusqu’au 31/12/2020, dans les départements d'outre-mer, à Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, en Polynésie française, dans les îles Wallis et Futuna et les Terres australes et antarctiques françaises.
 
@@ -1515,8 +1471,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 75 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 110216 Réduction d'impôt au titre des souscriptions en numéraire au capital initial ou aux augmentations de capital de PME [européennes]
 
@@ -1625,8 +1579,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 110224 Réduction d'impôt sur le revenu à raison des investissements productifs réalisés dans les départements et collectivités d'outre-mer
 
@@ -1734,8 +1686,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 77 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 110236 Crédit d'impôt pour dépenses d'équipements de l'habitation principale en faveur de l'aide aux personnes
 
@@ -1844,8 +1794,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 110242 Réduction d'impôt pour frais de scolarité dans l'enseignement supérieur
 
@@ -1956,8 +1904,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 79 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 110248 Réduction d'impôt sur le revenu au titre des travaux de conservation ou de restauration d'objets mobiliers classés monuments historiques
 
@@ -2065,8 +2011,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 110256 Réduction d'impôt au titre des investissements effectués dans le secteur du logement social dans les départements et collectivités d'outre-mer
 
@@ -2176,8 +2120,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 81 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 110261 Réductions d'impôt sur le revenu en faveur de l'investissement locatif intermédiaire (dispositifs Duflot et Pinel)
 
@@ -2286,8 +2228,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 110307 Imposition des salaires ou des bénéfices des écrivains, des artistes et des sportifs selon une moyenne triennale ou quinquennale
 
@@ -2330,8 +2270,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 83 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2017 2018 2019 N° de la mesure Mesure -->
 
 #### TRAITEMENTS, SALAIRES, PENSIONS ET RENTES VIAGÈRES
 
@@ -2444,8 +2382,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 120112 Exonération de la contribution patronale et de la participation financière du comité d'entreprise et des organismes à caractère social au financement des chèques vacances
 
@@ -2554,8 +2490,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 85 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 120123 Exonération des vacations horaires et des avantages retraite servis aux sapeurs-pompiers volontaires
 
@@ -2663,8 +2597,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 120129 Exonération de l'aide financière versée par l'Etat aux créateurs ou repreneurs d'entreprises (prime EDEN)
 
@@ -2774,8 +2706,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 87 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 120137 Exonération d'impôt sur le revenu de l'avantage correspondant à la remise gratuite par l'employeur aux salariés de matériels informatiques (et logiciels liés) entièrement amortis, dans la limite d'un prix de revient global annuel de 2 000 €
 
@@ -2883,8 +2813,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 120142 Exonération de la prise en charge directe à titre de pensions alimentaires des dépenses d'hospitalisation ou d'hébergement en établissement : - des ascendants privés de ressources suffisantes par leurs enfants ou petits-enfants ; - des enfants majeurs infirmes dénués de ressources par leurs parents
 
@@ -2995,8 +2923,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 89 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 120202 Exonération des prestations familiales, de l'allocation aux adultes handicapés ou des pensions d'orphelin, de l'aide à la famille pour l'emploi d'une assistante maternelle agréée, de l'allocation de garde d'enfant à domicile, et, depuis le 1er janvier 2004, de la prestation d'accueil du jeune enfant
 
@@ -3124,8 +3050,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2017 2018 2019 N° de la mesure Mesure -->
 
 ##### Déductions
 
@@ -3235,8 +3159,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 91 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2017 2018 2019 N° de la mesure Mesure -->
 
 ##### Régimes spéciaux d'imposition
 
@@ -3344,8 +3266,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 120508 Prélèvement libératoire, sur option, au taux de 7,5% sur les prestations de retraite servies sous forme de capital à compter de 2011. Etalement sur 5 ans de l’imposition du versement en capital issu d’un plan d’épargne retraite populaire avant 2011
 
@@ -3391,8 +3311,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 93 -->
-<!-- entete-page: (en millions d’euros) Revenus fonciers 2017 2018 2019 N° de la mesure Mesure -->
 
 #### REVENUS FONCIERS
 
@@ -3486,8 +3404,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Revenus fonciers 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 130207 Modalités dérogatoires de prise en charge, à l'exclusion des intérêts d'emprunt, des dépenses des restauration immobilière des monuments historiques et assimilés - Dispositif "Ancien Malraux"
 
@@ -3595,8 +3511,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 95 -->
-<!-- entete-page: (en millions d’euros) Revenus fonciers 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 130214 Déduction spécifique sur les revenus des logements neufs à usage d'habitation principale (sous conditions de loyer et de ressources du locataire) : Dispositif BORLOO populaire
 
@@ -3706,8 +3620,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Revenus de capitaux mobiliers 2017 2018 2019 N° de la mesure Mesure -->
 
 #### REVENUS DE CAPITAUX MOBILIERS
 
@@ -3820,8 +3732,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 97 -->
-<!-- entete-page: (en millions d’euros) Revenus de capitaux mobiliers 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 140106 Exonération des intérêts des livrets jeune
 
@@ -3948,8 +3858,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Revenus de capitaux mobiliers 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 140120 Exonération des produits attachés à certains contrats d'assurance investis en actions ouverts avant le 1er janvier 2014
 
@@ -4076,8 +3984,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 99 -->
-<!-- entete-page: (en millions d’euros) Revenus de capitaux mobiliers 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 140126 Exonération temporaire à hauteur de 50 % des revenus de capitaux mobiliers perçus à l'étranger par des personnes physiques impatriées
 
@@ -4166,8 +4072,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Plus-values des particuliers 2017 2018 2019 N° de la mesure Mesure -->
 
 #### PLUS-VALUES DES PARTICULIERS
 
@@ -4258,8 +4162,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 101 -->
-<!-- entete-page: (en millions d’euros) Plus-values des particuliers 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 150120 Exonération des plus-values immobilières au titre de la première cession d'un logement sous condition de remploi par le cédant d'une fraction du prix de cession à l'acquisition ou la construction d'un logement affecté à son habitation principale
 
@@ -4365,8 +4267,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Plus-values des particuliers 2017 2018 2019 N° de la mesure Mesure -->
 
 ##### Plus-values réalisées lors de la cession de biens meubles : Exonérations
 
@@ -4478,8 +4378,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 103 -->
-<!-- entete-page: (en millions d’euros) Plus-values des particuliers 2017 2018 2019 N° de la mesure Mesure -->
 
 ##### Gains de cessions de valeurs mobilières : Exonérations
 
@@ -4604,8 +4502,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Plus-values des particuliers 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 150710 Exonération, sous certaines conditions, des gains nets réalisés lors des cessions à titre onéreux de titres de sociétés de capital-risque (SCR)
 
@@ -4669,8 +4565,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 105 -->
-<!-- entete-page: (en millions d’euros) Bénéfices non commerciaux 2017 2018 2019 N° de la mesure Mesure -->
 
 #### BÉNÉFICES NON COMMERCIAUX
 
@@ -4782,8 +4676,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Bénéfices non commerciaux 2017 2018 2019 N° de la mesure Mesure -->
 
 ##### Déductions
 
@@ -4872,8 +4764,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 107 -->
-<!-- entete-page: (en millions d’euros) Bénéfices agricoles 2017 2018 2019 N° de la mesure Mesure -->
 
 #### BÉNÉFICES AGRICOLES
 
@@ -4968,8 +4858,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Bénéfices agricoles 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 170307 Report d'imposition de l'indemnité destinée à couvrir les dommages causés aux récoltes par des évènements climatiques à l'exercice de constatation de cette perte
 
@@ -5010,8 +4898,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU Chiffrages des dépenses fiscales Voies et Moyens II 109 -->
-<!-- entete-page: (en millions d’euros) Bénéfices industriels et commerciaux 2017 2018 2019 N° de la mesure Mesure -->
 
 #### BÉNÉFICES INDUSTRIELS ET COMMERCIAUX
 
@@ -5102,9 +4988,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU PLF 2019 -->
-<!-- entete-page: (en millions d’euros) 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 #### DISPOSITIONS COMMUNES AUX BÉNÉFICES INDUSTRIELS ET COMMERCIAUX, BÉNÉFICES AGRICOLES ET BÉNÉFICES NON COMMERCIAUX
 
@@ -5197,9 +5080,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 111 -->
-<!-- entete-page: (en millions d’euros) 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ### IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS
 
@@ -5296,9 +5176,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux et 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### bénéfices agricoles) et à l'impôt sur les sociétés
 
@@ -5387,9 +5264,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 113 -->
-<!-- entete-page: (en millions d’euros) 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 #### DISPOSITIONS COMMUNES À L'IMPÔT SUR LE REVENU (BÉNÉFICES INDUSTRIELS ET COMMERCIAUX, BÉNÉFICES AGRICOLES ET BÉNÉFICES NON COMMERCIAUX) ET À L'IMPÔT SUR LES SOCIÉTÉS
 
@@ -5507,9 +5381,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -5619,9 +5490,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 115 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -5752,9 +5620,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -5862,9 +5727,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 117 -->
-<!-- entete-page: (en millions d’euros) 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 #### DISPOSITIONS COMMUNES À L'IMPÔT SUR LE REVENU (BÉNÉFICES INDUSTRIELS ET COMMERCIAUX ET BÉNÉFICES NON COMMERCIAUX) ET À L'IMPÔT SUR LES SOCIÉTÉS
 
@@ -5960,9 +5822,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2019 -->
-<!-- entete-page: (en millions d’euros) 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 #### DISPOSITIONS COMMUNES À L'IMPÔT SUR LE REVENU (BÉNÉFICES INDUSTRIELS ET COMMERCIAUX) ET À L'IMPÔT SUR LES SOCIÉTÉS
 
@@ -6059,9 +5918,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 119 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### à l'impôt sur les sociétés
 
@@ -6192,9 +6048,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### à l'impôt sur les sociétés
 
@@ -6305,9 +6158,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 121 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux) et 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### à l'impôt sur les sociétés
 
@@ -6416,8 +6266,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Exonérations 2017 2018 2019 N° de la mesure Mesure -->
 
 ### IMPÔT SUR LES SOCIÉTÉS
 
@@ -6508,8 +6356,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 123 -->
-<!-- entete-page: (en millions d’euros) Exonérations 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 300109 Exonération des syndicats professionnels et de leurs unions pour leurs activités portant sur l'étude et la défense des droits et des intérêts collectifs matériels ou moraux de leurs membres ou des personnes qu'ils représentent
 
@@ -6636,8 +6482,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Exonérations 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 300205 Exonération des établissements publics et des sociétés d'économie mixte chargés de l'aménagement par une convention contractée, en application du deuxième alinéa de l'article L. 300-4 du code de l'urbanisme ainsi que des sociétés d'habitations à loyer modéré régies par l'article L. 411-2 du code de la construction et de l'habitation, pour les résultats provenant des opérations réalisées dans le cadre d'une zone d'aménagement concerté
 
@@ -6743,8 +6587,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 125 -->
-<!-- entete-page: (en millions d’euros) Exonérations 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 300210 Exonération des sociétés de placement à prépondérance immobilière à capital variable (SPPICAV)
 
@@ -6833,8 +6675,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Provisions et amortissements 2017 2018 2019 N° de la mesure Mesure -->
 
 #### PROVISIONS ET AMORTISSEMENTS
 
@@ -6862,8 +6702,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 127 -->
-<!-- entete-page: (en millions d’euros) Modalités particulières d'imposition 2017 2018 2019 N° de la mesure Mesure -->
 
 #### MODALITÉS PARTICULIÈRES D'IMPOSITION
 
@@ -6954,8 +6792,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Modalités particulières d'imposition 2017 2018 2019 N° de la mesure Mesure -->
 
 ##### 320116 Franchise d'impôt sur les sociétés pour les activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n'excèdent pas 60 000 € (limite indexée, chaque année, sur la prévision de l'indice des prix à la consommation, hors tabac)
 
@@ -7063,8 +6899,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 129 -->
-<!-- entete-page: (en millions d’euros) Modalités particulières d'imposition 2017 2018 2019 N° de la mesure Mesure -->
 
 ##### 320128 Crédit d'impôt pour la production phonographique
 
@@ -7174,8 +7008,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔT SUR LES SOCIÉTÉS PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Modalités particulières d'imposition 2017 2018 2019 N° de la mesure Mesure -->
 
 ##### 320138 Déduction de la part des excédents mis en réserves impartageables par les sociétés coopératives d'intérêt collectif
 
@@ -7283,8 +7115,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2019 IMPÔT SUR LES SOCIÉTÉS Chiffrages des dépenses fiscales Voies et Moyens II 131 -->
-<!-- entete-page: (en millions d’euros) Modalités particulières d'imposition 2017 2018 2019 N° de la mesure Mesure -->
 
 ##### 320143 Réduction d'impôt pour mise à disposition d'une flotte de vélos
 
@@ -7308,8 +7138,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Chiffrages des dépenses fiscales Voies et Moyens II AUTRES IMPÔTS DIRECTS PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Impôt de solidarité sur la fortune 2017 2018 2019 N° de la mesure Mesure -->
 
 ### AUTRES IMPÔTS DIRECTS
 
@@ -7399,8 +7227,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2019 AUTRES IMPÔTS DIRECTS Chiffrages des dépenses fiscales Voies et Moyens II 133 -->
-<!-- entete-page: (en millions d’euros) Impôt de solidarité sur la fortune 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 400110 Exonération des titres reçus en contrepartie de la souscription au capital de certaines petites et moyennes entreprises
 
@@ -7510,8 +7336,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Chiffrages des dépenses fiscales Voies et Moyens II AUTRES IMPÔTS DIRECTS PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Impôt de solidarité sur la fortune 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 400203 Réduction d'impôt au titre de certains dons
 
@@ -7536,8 +7360,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2019 AUTRES IMPÔTS DIRECTS Chiffrages des dépenses fiscales Voies et Moyens II 135 -->
-<!-- entete-page: (en millions d’euros) Retenues à la source 2017 2018 2019 N° de la mesure Mesure -->
 
 #### RETENUES À LA SOURCE
 
@@ -7561,8 +7383,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Chiffrages des dépenses fiscales Voies et Moyens II AUTRES IMPÔTS DIRECTS PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Impôt sur la fortune immobilière 2017 2018 2019 N° de la mesure Mesure -->
 
 #### IMPÔT SUR LA FORTUNE IMMOBILIÈRE
 
@@ -7670,8 +7490,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2019 DROITS D'ENREGISTREMENT ET DE TIMBRE Chiffrages des dépenses fiscales Voies et Moyens II 137 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes aux droits d'enregistrement et de timbre 2017 2018 2019 N° de la mesure Mesure -->
 
 ### DROITS D'ENREGISTREMENT ET DE TIMBRE
 
@@ -7720,8 +7538,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes aux mutations à titre gratuit et à titre onéreux 2017 2018 2019 N° de la mesure Mesure -->
 
 #### DISPOSITIONS COMMUNES AUX MUTATIONS À TITRE GRATUIT ET À TITRE ONÉREUX
 
@@ -7747,8 +7563,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2019 DROITS D'ENREGISTREMENT ET DE TIMBRE Chiffrages des dépenses fiscales Voies et Moyens II 139 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre gratuit 2017 2018 2019 N° de la mesure Mesure -->
 
 #### MUTATIONS À TITRE GRATUIT
 
@@ -7855,8 +7669,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre gratuit 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 520110 Exonération partielle, sous certaines conditions, de droits de mutation à titre gratuit lors de la transmission d'entreprises exploitées sous la forme individuelle ou détenues sous forme sociale
 
@@ -7965,8 +7777,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2019 DROITS D'ENREGISTREMENT ET DE TIMBRE Chiffrages des dépenses fiscales Voies et Moyens II 141 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre gratuit 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 520118 Exonération, sous certaines conditions, de droits de mutation à titre gratuit, à concurrence des trois quarts de leur montant, en faveur des successions et donations intéressant les propriétés non bâties qui ne sont pas de nature de bois et forêts et situées dans les sites NATURA 2000, les zones centrales des parcs nationaux, les réserves naturelles, les sites classés et les espaces naturels remarquables du littoral
 
@@ -8074,8 +7884,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre gratuit 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 520126 Exonération partielle de droits de mutation à titre gratuit des immeubles et droits immobiliers, à concurrence de 50 % de leur valeur, à raison de la première transmission à titre gratuit postérieure à la reconstitution des titres de propriété y afférents et régulièrement constatés entre le 1er octobre 2014 et la 31 décembre 2027
 
@@ -8180,8 +7988,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2019 DROITS D'ENREGISTREMENT ET DE TIMBRE Chiffrages des dépenses fiscales Voies et Moyens II 143 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre gratuit 2017 2018 2019 N° de la mesure Mesure -->
 
 ##### Réductions de droits
 
@@ -8267,8 +8073,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre onéreux - Taxe de publicité foncière 2017 2018 2019 N° de la mesure Mesure -->
 
 #### MUTATIONS À TITRE ONÉREUX - TAXE DE PUBLICITÉ FONCIÈRE
 
@@ -8360,8 +8164,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2019 DROITS D'ENREGISTREMENT ET DE TIMBRE Chiffrages des dépenses fiscales Voies et Moyens II 145 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre onéreux - Taxe de publicité foncière 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 530206 Exonération du droit budgétaire de 2 % de mutation pour les acquisitions de fonds de commerce dans certaines zones prioritaires d'aménagement du territoire
 
@@ -8469,8 +8271,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Actes soumis à un droit fixe d'enregistrement ou à une taxe fixe de publicité foncière 2017 2018 2019 N° de la mesure Mesure -->
 
 #### ACTES SOUMIS À UN DROIT FIXE D'ENREGISTREMENT OU À UNE TAXE FIXE DE PUBLICITÉ FONCIÈRE
 
@@ -8494,8 +8294,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2019 DROITS D'ENREGISTREMENT ET DE TIMBRE Chiffrages des dépenses fiscales Voies et Moyens II 147 -->
-<!-- entete-page: (en millions d’euros) Partages et opérations assimilées 2017 2018 2019 N° de la mesure Mesure -->
 
 #### PARTAGES ET OPÉRATIONS ASSIMILÉES
 
@@ -8580,8 +8378,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Chiffrages des dépenses fiscales Voies et Moyens II DROITS D'ENREGISTREMENT ET DE TIMBRE PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Droits dus par les sociétés 2017 2018 2019 N° de la mesure Mesure -->
 
 #### DROITS DUS PAR LES SOCIÉTÉS
 
@@ -8672,8 +8468,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2019 DROITS D'ENREGISTREMENT ET DE TIMBRE Chiffrages des dépenses fiscales Voies et Moyens II 149 -->
-<!-- entete-page: (en millions d’euros) Prélèvement de 20% sur l'assurance vie 2017 2018 2019 N° de la mesure Mesure -->
 
 #### PRÉLÈVEMENT DE 20% SUR L'ASSURANCE VIE
 
@@ -8720,8 +8514,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Territorialité 2017 2018 2019 N° de la mesure Mesure -->
 
 ### TAXE SUR LA VALEUR AJOUTÉE
 
@@ -8749,8 +8541,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2019 TAXE SUR LA VALEUR AJOUTÉE Chiffrages des dépenses fiscales Voies et Moyens II 151 -->
-<!-- entete-page: (en millions d’euros) Régimes des départements d'Outre-Mer 2017 2018 2019 N° de la mesure Mesure -->
 
 #### RÉGIMES DES DÉPARTEMENTS D'OUTRE-MER
 
@@ -8859,8 +8649,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Régimes des départements d'Outre-Mer 2017 2018 2019 N° de la mesure Mesure -->
 
 ##### 710106 Exonérations de TVA relatives à la mise en valeur agricole de terres dans les DOM
 
@@ -8901,8 +8689,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2019 TAXE SUR LA VALEUR AJOUTÉE Chiffrages des dépenses fiscales Voies et Moyens II 153 -->
-<!-- entete-page: (en millions d’euros) Exonérations 2017 2018 2019 N° de la mesure Mesure -->
 
 #### EXONÉRATIONS
 
@@ -8998,8 +8784,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Exonérations 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 720202 Exonération de la fourniture d'eau dans les communes ou groupements de communes de moins de 3 000 habitants, avec faculté de renoncer à l'exonération
 
@@ -9066,8 +8850,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2019 TAXE SUR LA VALEUR AJOUTÉE Chiffrages des dépenses fiscales Voies et Moyens II 155 -->
-<!-- entete-page: (en millions d’euros) Assiette et taux 2017 2018 2019 N° de la mesure Mesure -->
 
 #### ASSIETTE ET TAUX
 
@@ -9158,8 +8940,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Assiette et taux 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 730207 Taux de 10% pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations, et taux de 5,5% pour la fourniture de repas par des prestataires dans les établissements publics ou privés d'enseignement du premier et du second degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA
 
@@ -9248,8 +9028,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2019 TAXE SUR LA VALEUR AJOUTÉE Chiffrages des dépenses fiscales Voies et Moyens II 157 -->
-<!-- entete-page: (en millions d’euros) Assiette et taux 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 730213 Taux de 10 % pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien, autres que les travaux de rénovation énergétiques soumis au taux de 5,5 % en application de l’article 278-0 bis A, portant sur les logements achevés depuis plus de deux ans
 
@@ -9357,8 +9135,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Assiette et taux 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 730219 Taux de 5,5% pour la fourniture de logement et de nourriture dans les établissements d’accueil des personnes âgées et handicapées, les logements-foyers mentionnés à l'article L.633-1 du code de la construction et de l'habitation et les établissements mentionnés au b du 5° et aux 8° et 10° du I de l'article L.312-1 du code de l'action sociale et des familles, les résidences hôtelières à vocation très sociale
 
@@ -9445,8 +9221,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2019 TAXE SUR LA VALEUR AJOUTÉE Chiffrages des dépenses fiscales Voies et Moyens II 159 -->
-<!-- entete-page: (en millions d’euros) Assiette et taux 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 730223 Taux de 5,5% pour les travaux d'amélioration de la qualité énergétique des locaux à usage d'habitation achevés depuis plus de deux ans ainsi que sur les travaux induits qui leur sont indissociablement liés
 
@@ -9555,8 +9329,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Chiffrages des dépenses fiscales Voies et Moyens II TAXE SUR LA VALEUR AJOUTÉE PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Assiette et taux 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 730303 Taux de 2,10 % applicable aux médicaments remboursables ou soumis à autorisation temporaire d'utilisation et aux produits sanguins
 
@@ -9643,8 +9415,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2019 TAXE SUR LA VALEUR AJOUTÉE Chiffrages des dépenses fiscales Voies et Moyens II 161 -->
-<!-- entete-page: (en millions d’euros) Régimes particuliers 2017 2018 2019 N° de la mesure Mesure -->
 
 #### RÉGIMES PARTICULIERS
 
@@ -9736,8 +9506,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Chiffrages des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur les produits énergétiques 2017 2018 2019 N° de la mesure Mesure -->
 
 ### TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
@@ -9831,8 +9599,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2019 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS Chiffrages des dépenses fiscales ÉNERGÉTIQUES Voies et Moyens II 163 -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur les produits énergétiques 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 800115 Exonération de taxe intérieure de consommation pour les produits énergétiques utilisés pour les besoins de l'extraction et de la production du gaz naturel
 
@@ -9940,8 +9706,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Chiffrages des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur les produits énergétiques 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 800203 Tarif réduit de taxe intérieure de consommation pour le gaz de pétrole liquéfié (butane, propane) utilisé comme carburant non routier
 
@@ -10048,8 +9812,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2019 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS Chiffrages des dépenses fiscales ÉNERGÉTIQUES Voies et Moyens II 165 -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur les produits énergétiques 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 800211 Tarif réduit de taxe intérieure de consommation pour les produits énergétiques utilisés dans les installations grandes consommatrices d’énergie exerçant une activité considérée comme exposée à un risque important de fuite carbone
 
@@ -10173,8 +9935,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Chiffrages des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur les produits énergétiques 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 800217 Tarif réduit de taxe intérieure de consommation du gaz naturel utilisé dans les véhicules routiers (GNV)
 
@@ -10303,8 +10063,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2019 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS Chiffrages des dépenses fiscales ÉNERGÉTIQUES Voies et Moyens II 167 -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur les produits énergétiques 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 800405 Tarif réduit de taxe intérieure de consommation (remboursement) pour le gazole non routier, le fioul lourd, le gaz naturel et le gaz de pétrole liquéfié utilisés par les exploitants agricoles
 
@@ -10349,8 +10107,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Chiffrages des dépenses fiscales Voies et Moyens II TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur la fourniture d'électricité 2017 2018 2019 N° de la mesure Mesure -->
 
 #### TAXE INTÉRIEURE DE CONSOMMATION SUR LA FOURNITURE D'ÉLECTRICITÉ
 
@@ -10441,9 +10197,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2019 Chiffrages des dépenses fiscales AUTRES DROITS Voies et Moyens II 169 -->
-<!-- entete-page: (en millions d’euros) 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ### AUTRES DROITS
 
@@ -10499,8 +10252,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Chiffrages des dépenses fiscales Voies et Moyens II AUTRES DROITS PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Contribution à l'audiovisuel public 2017 2018 2019 N° de la mesure Mesure -->
 
 #### CONTRIBUTION À L'AUDIOVISUEL PUBLIC
 
@@ -10566,8 +10317,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2019 Chiffrages des dépenses fiscales AUTRES DROITS Voies et Moyens II 171 -->
-<!-- entete-page: (en millions d’euros) Taxe annuelle sur la détention des voitures particulières les plus polluantes 2017 2018 2019 N° de la mesure Mesure -->
 
 #### TAXE ANNUELLE SUR LA DÉTENTION DES VOITURES PARTICULIÈRES LES PLUS POLLUANTES
 
@@ -10593,8 +10342,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Chiffrages des dépenses fiscales Voies et Moyens II AUTRES DROITS PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Taxe générale sur les activités polluantes 2017 2018 2019 N° de la mesure Mesure -->
 
 #### TAXE GÉNÉRALE SUR LES ACTIVITÉS POLLUANTES
 
@@ -10618,8 +10365,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2019 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 173 -->
-<!-- entete-page: (en millions d’euros) Cotisation sur la valeur ajoutée des entreprises 2017 2018 2019 N° de la mesure Mesure -->
 
 ### IMPÔTS LOCAUX
 
@@ -10712,8 +10457,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Cotisation sur la valeur ajoutée des entreprises 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 040108 Abattement en faveur des entreprises dont les établissements situés dans les départements d’outre-mer peuvent bénéficier d’un abattement sur leurs bases nettes imposables à la CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
@@ -10800,8 +10543,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2019 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 175 -->
-<!-- entete-page: (en millions d’euros) Taxe foncière sur les propriétés bâties 2017 2018 2019 N° de la mesure Mesure -->
 
 #### TAXE FONCIÈRE SUR LES PROPRIÉTÉS BÂTIES
 
@@ -10913,8 +10654,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Taxe foncière sur les propriétés bâties 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 050109 Abattement sur la base d'imposition des établissements situés dans les départements d'outre-mer
 
@@ -11042,8 +10781,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2019 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 177 -->
-<!-- entete-page: (en millions d’euros) Taxe foncière sur les propriétés bâties 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 050204 Dégrèvement égal au quart des dépenses à raison des travaux d'économie d'énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM
 
@@ -11067,8 +10804,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Taxe foncière sur les propriétés non bâties 2017 2018 2019 N° de la mesure Mesure -->
 
 #### TAXE FONCIÈRE SUR LES PROPRIÉTÉS NON BÂTIES
 
@@ -11179,8 +10914,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2019 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 179 -->
-<!-- entete-page: (en millions d’euros) Taxe foncière sur les propriétés non bâties 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 060107 Exonération en faveur de certains terrains situés dans le coeur d'un parc national sis dans un département d'outre-mer
 
@@ -11290,8 +11023,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Taxe d'habitation 2017 2018 2019 N° de la mesure Mesure -->
 
 #### TAXE D'HABITATION
 
@@ -11383,8 +11114,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2019 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 181 -->
-<!-- entete-page: (en millions d’euros) Cotisation foncière des entreprises 2017 2018 2019 N° de la mesure Mesure -->
 
 #### COTISATION FONCIÈRE DES ENTREPRISES
 
@@ -11496,8 +11225,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Chiffrages des dépenses fiscales Voies et Moyens II IMPÔTS LOCAUX PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Cotisation foncière des entreprises 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 090108 Abattement sur la base nette imposable des établissements situés dans les départements d'outre-mer
 
@@ -11605,8 +11332,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /champs -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2019 Chiffrages des dépenses fiscales IMPÔTS LOCAUX Voies et Moyens II 183 -->
-<!-- entete-page: (en millions d’euros) Cotisation foncière des entreprises 2017 2018 2019 N° de la mesure Mesure -->
 
 ##### Dégrèvements à la charge de l'Etat
 
@@ -11638,7 +11363,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 # Annexes
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2019 DÉPENSES FISCALES PAR MISSION ET PROGRAMME Voies et Moyens II Annexes 185 -->
 
 ### DÉPENSES FISCALES PAR MISSION ET PROGRAMME
 
@@ -12108,10 +11832,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2019 DÉPENSES FISCALES PAR MISSION ET PROGRAMME Voies et Moyens II Annexes 197 -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Annexes Voies et Moyens II DÉPENSES FISCALES PAR MISSION ET PROGRAMME PLF 2019 -->
 
 <!-- tableau id=p198-t123 pages=198-200 -->
 - **Unité** : (en millions d’euros)
@@ -12200,10 +11922,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Annexes Voies et Moyens II DÉPENSES FISCALES PAR MISSION ET PROGRAMME PLF 2019 -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2019 DÉPENSES FISCALES PAR BÉNÉFICIAIRE Voies et Moyens II Annexes 201 -->
 
 ### DÉPENSES FISCALES PAR BÉNÉFICIAIRE
 
@@ -12426,10 +12146,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2019 DÉPENSES FISCALES PAR BÉNÉFICIAIRE Voies et Moyens II Annexes 207 -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Annexes Voies et Moyens II DÉPENSES FISCALES PAR BÉNÉFICIAIRE PLF 2019 -->
 
 <!-- tableau id=p208-t179 pages=208 -->
 - **Titre** : ENTREPRISES, MÉNAGES
@@ -12470,7 +12188,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2019 DÉPENSES FISCALES PAR BÉNÉFICIAIRE Voies et Moyens II Annexes 209 -->
 
 <!-- tableau id=p209-t179 pages=209-215 -->
 - **Titre** : MÉNAGES
@@ -12684,10 +12401,8 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2019 DÉPENSES FISCALES PAR BÉNÉFICIAIRE Voies et Moyens II Annexes 215 -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Annexes Voies et Moyens II INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEURS DE PERFORMANCE
 
@@ -12704,7 +12419,6 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2019 TABLES DE CORRESPONDANCES JURIDIQUES DES DÉPENSES FISCALES Voies et Moyens II Annexes 217 -->
 
 ### TABLES DE CORRESPONDANCES JURIDIQUES DES DÉPENSES FISCALES
 
@@ -13292,7 +13006,6 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Annexes Voies et Moyens II TABLES DE CORRESPONDANCES JURIDIQUES DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p228-t429 pages=228-229 -->
 | Articles du Code des Douanes | Numéro de la dépense fiscale |
@@ -13332,7 +13045,6 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2019 TABLES DE CORRESPONDANCES JURIDIQUES DES DÉPENSES FISCALES Voies et Moyens II Annexes 229 -->
 
 <!-- tableau id=p229-t238 pages=229 -->
 | Non codifié par le législateur | Numéro de la dépense fiscale |
@@ -13374,7 +13086,6 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Annexes Voies et Moyens II PRÉSENTATION DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2019 -->
 
 ### PRÉSENTATION DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT
 
@@ -13385,9 +13096,6 @@ Ces mesures ne constituent pas en effet des régimes fiscaux dérogatoires pours
 Leur recensement ainsi que leur évaluation est l’objet de la présente annexe.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2019 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 231 -->
-<!-- entete-page: (en millions d’euros) Déductions et abattements pratiqués sur le revenu global 2017 2018 2019 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2017 2018 2019 N° de la mesure Mesure -->
 
 ### CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT
 
@@ -13482,11 +13190,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Calcul de l'impôt 2017 2018 2019 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Traitements, salaires, pensions et rentes viagères 2017 2018 2019 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Revenus fonciers 2017 2018 2019 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Revenus de capitaux mobiliers 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 110306 Système de décote
 
@@ -13581,9 +13284,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2019 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 233 -->
-<!-- entete-page: (en millions d’euros) Revenus de capitaux mobiliers 2017 2018 2019 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Plus-values des particuliers 2017 2018 2019 N° de la mesure Mesure -->
 
 ##### Dispositions diverses
 
@@ -13702,9 +13402,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Plus-values des particuliers 2017 2018 2019 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Bénéfices non commerciaux 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 150208 Abattement par année de détention, au-delà de la cinquième, applicable pour la détermination des plus-values de cession de biens ou droits immobiliers ou de titres de sociétés à prépondérance immobilière
 
@@ -13828,9 +13525,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2019 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 235 -->
-<!-- entete-page: (en millions d’euros) Bénéfices non commerciaux 2017 2018 2019 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Bénéfices agricoles 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 160104 Report d'imposition de la plus-value réalisée lors de l'apport, par un inventeur personne physique, d'un brevet, d'une invention brevetable ou d'un procédé de fabrication industriel à une société chargée de l'exploiter. Exonération totale de la plus-value d'apport au bout de huit ans de détention des titres reçus en rémunération de l'apport
 
@@ -13952,11 +13646,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Bénéfices agricoles 2017 2018 2019 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Bénéfices industriels et commerciaux 2017 2018 2019 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### 170304 Régime forfaitaire spécial des bois et forêts
 
@@ -14067,9 +13756,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2019 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 237 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes aux bénéfices industriels et commerciaux, bénéfices agricoles 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### et bénéfices non commerciaux
 
@@ -14195,9 +13881,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes aux bénéfices industriels et commerciaux, bénéfices agricoles 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### et bénéfices non commerciaux
 
@@ -14222,11 +13905,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2019 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 239 -->
-<!-- entete-page: (en millions d’euros) 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 #### IMPÔT SUR LE REVENU ET IMPÔT SUR LES SOCIÉTÉS
 
@@ -14336,13 +14014,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Dispositions communes à l'impôt sur le revenu (bénéfices industriels et commerciaux, 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) 2017 2018 2019 -->
-<!-- entete-page: N° de la mesure Mesure -->
 
 ###### bénéfices agricoles et bénéfices non commerciaux) et à l'impôt sur les sociétés
 
@@ -14460,9 +14131,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2019 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 241 -->
-<!-- entete-page: (en millions d’euros) Modalités particulières d'imposition 2017 2018 2019 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Régimes spéciaux 2017 2018 2019 N° de la mesure Mesure -->
 
 #### IMPÔT SUR LES SOCIÉTÉS
 
@@ -14564,9 +14232,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Régimes spéciaux 2017 2018 2019 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Contribution sur les revenus locatifs 2017 2018 2019 N° de la mesure Mesure -->
 
 ##### 330104 Régime d'intégration fiscale de droit commun des résultats des groupes de sociétés françaises
 
@@ -14627,8 +14292,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2019 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 243 -->
-<!-- entete-page: (en millions d’euros) Impôt de solidarité sur la fortune 2017 2018 2019 N° de la mesure Mesure -->
 
 #### AUTRES IMPÔTS DIRECTS
 
@@ -14679,8 +14342,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre gratuit 2017 2018 2019 N° de la mesure Mesure -->
 
 #### DROITS D'ENREGISTREMENT ET DE TIMBRE
 
@@ -14790,9 +14451,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2019 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 245 -->
-<!-- entete-page: (en millions d’euros) Mutations à titre gratuit 2017 2018 2019 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Droits dus par les sociétés 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 520206 Abattement applicable aux donations consenties au profit de neveux ou nièces
 
@@ -14921,8 +14579,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Droits dus par les sociétés 2017 2018 2019 N° de la mesure Mesure -->
 
 ###### 570203 Enregistrement gratis des constitutions et dissolutions d'organismes d'habitation à loyer modéré
 
@@ -14942,8 +14598,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2019 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 247 -->
-<!-- entete-page: (en millions d’euros) Régimes particuliers 2017 2018 2019 N° de la mesure Mesure -->
 
 #### TAXE SUR LA VALEUR AJOUTÉE
 
@@ -14969,9 +14623,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Annexes Voies et Moyens II CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT PLF 2019 -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur les produits énergétiques 2017 2018 2019 N° de la mesure Mesure -->
-<!-- entete-page: (en millions d’euros) Taxe intérieure de consommation sur la fourniture d'électricité 2017 2018 2019 N° de la mesure Mesure -->
 
 #### TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
@@ -15063,8 +14714,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2019 CHIFFRAGES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L’IMPÔT Voies et Moyens II Annexes 249 -->
-<!-- entete-page: (en millions d’euros) Taxe sur les transactions financières 2017 2018 2019 N° de la mesure Mesure -->
 
 #### AUTRES DROITS
 
@@ -15166,7 +14815,6 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- /champs -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Annexes Voies et Moyens II TABLES DE CORRESPONDANCES JURIDIQUES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L'IMPÔT PLF 2019 -->
 
 ### TABLES DE CORRESPONDANCES JURIDIQUES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L'IMPÔT
 
@@ -15280,7 +14928,6 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Annexes Voies et Moyens II TABLES DE CORRESPONDANCES JURIDIQUES DES MESURES CONSIDÉRÉES COMME DES MODALITÉS DE CALCUL DE L'IMPÔT PLF 2019 -->
 
 <!-- tableau id=p252-t378 pages=252 -->
 | Articles du Code des Douanes | Numéro de la mesure considérée comme une modalité de calcul de l’impôt |

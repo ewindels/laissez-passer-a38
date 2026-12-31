@@ -50,7 +50,6 @@ LA REPARTITION DES PRINCIPALES INFRACTIONS (Hors CSA ) Page 4 et 5 LES INFRACTIO
 1
 
 <!-- p. 7 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 #### L’EVOLUTION DES PRINCIPALES INFRACTIONS
 
@@ -75,7 +74,6 @@ Les effets d’une politique volontariste de sécurité routière dotée de moye
 [^1]: 1 Chiffres des infractions à la vitesse relevées par le CSA ayant donné lieu à l’envoi d’un avis de contravention.. 2 Chiffres provisoires de l’Observatoire national interministériel de sécurité routière.
 
 <!-- p. 8 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 #### LA REPARTITION DES PRINCIPALES INFRACTIONS (Hors CSA)
 
@@ -111,7 +109,6 @@ Les hausses notables - les contraventions aux règles de limitation de vitesse �
 - il convient de relever dans la catégorie « autres infractions » la hausse des conduites sous l’empire d’un état alcoolique inférieur à 0,8 g/l de sang (contravention) de 67 000 à 80 000 procès-verbaux, soit + 19 %. 3 Hors polices municipales. 4 Sandrine GAYMARD, maître de conférence à l’Université d’Angers, département psychologie : la conditionnalité du respect de la règle (2005).
 
 <!-- p. 9 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 Les délits : 445 000. Ils sont en progression annuelle de 12 % (399 000 en 2004). Ils représentent dorénavant 3 % de l’ensemble des infractions (1,8 % en 2003) et ce notamment en  raison de l’adoption de la loi n° 2004-204 du 9 mars 2004 portant adaptation de la justice aux évolutions de la criminalité qui a créé cinq nouveaux délits. D’autre part, le décret n° 2005-320 du 30 mars 2005 portant appli cation de la loi n° 2004-204 du 9 mars 2004 pré-citée a transformé en délit la conduite d’un véhicule avec un permis non-communautaire n’ayant pas été régularisé dans le délai imparti d’un an.
 
@@ -144,7 +141,6 @@ Ces délits se répartissent comme suit :
 <!-- /figure -->
 
 <!-- p. 10 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 #### LES INFRACTIONS AUX REGLES DE VITESSE
 
@@ -169,7 +165,6 @@ Les premiers radars automatiques ont été opérationnels le 31 octobre 2003. En
 [^5]: 5 Enquête BVA Opinion Février 2006.
 
 <!-- p. 11 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 #### La répartition par gravité Les contrôles traditionnels
 
@@ -202,7 +197,6 @@ L’application du décret n° 2004-1330 du 6 décembre 2004 relatif aux sanctio
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 #### LES INFRACTIONS LIEES A L’ALCOOLEMIE
 
@@ -234,7 +228,6 @@ Les délits de conduite sous l’empire d’un état alcoolique avec 148 000 inf
 <!-- /figure -->
 
 <!-- p. 13 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 ###### Les taux de positivité des dépistages
 
@@ -263,7 +256,6 @@ La part des tués imputables à l’alcool pour les huit premiers mois de l’an
 [^6]: 6 Etude réalisée par Gatard et associés pour la Prévention routière 2004. 7 Chiffre ONISR.
 
 <!-- p. 14 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 #### LES INFRACTIONS LIEES A L’USAGE DES STUPEFIANTS
 
@@ -274,7 +266,6 @@ Les effets des stupéfiants sur la conduite automobile sont complexes. Une étud
 La loi n° 2003-87 du 3 février 2003 relative à la cond uite sous l’influence de substances ou plantes classées comme stupéfiants et du décret du 31 mars 2003 relatif à la sécurité routière, donne compétence, désormais, aux forces de l’ordre. Lors du second semestre 2003, ces nouveaux contrôles ont fait l’objet de statistiques sur les seules opérations des services de police soit 2 138 dépistages pour 344 tests positifs. En 2004, 15 905 dépistages ont été réalisés pour 3 478 tests positifs. En 2005, 21 035 dépistages (+ 32 %) pour 7 973 tests positifs (+ 129 %). En 2005, 5 603 délits liés à l’usage de stupéfiants au volant ont été relevés pour 2 217 en 2004 soit une progression de 152 %. 922 délits pour conduite d’un véhicule en ayant fait usage de substances ou plantes classées comme stupéfiants et sous l’empire d’un état alcoolique ont été constatés contre 528 en 2004 soit une progression de 75 %. 7 Enquête SAM octobre 2005 coordonnée par l’Observatoire français des drogues et des toxicomanies en association avec la Délégation interministérielle à la sécurité routière. 8 Voir chiffres sur le taux de positivité des contrôles de l’usage des stupéfiants pour les accidents mortels de la route, (p.17).
 
 <!-- p. 15 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 <!-- figure id=p015-f103 pages=15 -->
 - **Titre** : Dépistages mensuels de stupéfiants en 2005
@@ -307,7 +298,6 @@ Il y a eu 11 millions de dépistages de l’alcoolémie en 2005 pour 21 000 dép
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 #### LE DELIT DE CONDUITE SANS PERMIS
 
@@ -318,7 +308,6 @@ Le délit de conduite sans permis de conduire est un phénomène préoccupant ta
 -le conducteur d’un véhicule de transport de personnes de plus de 9 places, titulaire de la seule catégorie B du permis de conduire ; - le conducteur d’une motocyclette de 125 cm3 titulaire depuis moins de 2 ans d’un permis de conduire de catégorie B. Le conducteur ayant reçu injonction de restituer son permis dont le solde de points est nul. Il s’agit souvent de conducteurs qui continuent à conduire pour des raisons professionnelles ou familiales avec un duplicata acquis antérieurement en prétextant la perte du titre original de conduite. Le conducteur informé d’une décision de suspension, de rétention, d’annulation ou d’interdiction d’obtenir la délivrance du permis de conduire. Il s’agit essentiellement du conducteur en état alcoolique car l’alcool est le principal motif de retrait ou de suspension du permis de conduire.
 
 <!-- p. 17 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 <!-- tableau id=p017-t056 pages=17 -->
 | DELITS DE CONDUITE SANS PERMIS | 2002 | 2003 | 2004 | 2005 | Evolution 2004/2005 |
@@ -356,7 +345,6 @@ Le délit de conduite sans permis de conduire est un phénomène préoccupant ta
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 ### II - LES TABLEAUX STATISTIQUES
 
@@ -365,7 +353,6 @@ Le délit de conduite sans permis de conduire est un phénomène préoccupant ta
 Page 16 LES CONTROLES D’ALCOOLOMIE ET D’USAGE DE STUPEFIANTS Page  17 LES PRINCIPALES INFRACTIONS Page 18 LES DELITS Page 19 LES REGLES DE CONDUITE Page 20 LES CROISEMENTS ET DEPASSEMENTS Page 21 LES PRIORITES DE PASSAGE Page 22 LES ARRETS ET STATIONNEMENTS Page 23 LES ECLAIRAGES ET SIGNALISATIONS Page 23 LES EQUIPEMENTS DES UTILISATEURS Page 24 LES REGLES ADMINISTRATIVES Page 24 LES AUTRES INFRACTIONS Pages 25 et 26 SYNTHESE GENERALE Page 27
 
 <!-- p. 20 -->
-<!-- entete-page: LES INFRACTIONS AUX REGLES DE VITESSE MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 <!-- tableau id=p020-t110 pages=20 -->
 - **Titre** : POLICE ET GENDARMERIE NATIONALES
@@ -402,7 +389,8 @@ Page 16 LES CONTROLES D’ALCOOLOMIE ET D’USAGE DE STUPEFIANTS Page  17 LES PR
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: LES CONTROLES D'ALCOOLEMIE ET D'USAGE DE STUPEFIANTS MIAT/DLPAJ/CSR/BURRV/SSR -->
+
+## LES CONTROLES D'ALCOOLEMIE ET D'USAGE DE STUPEFIANTS
 
 <!-- tableau id=p021-t086 pages=21 -->
 |  | ANNEE 2005 POLICE ET GENDARMERIE › Circonstances des épreuves de dépistage de l'alcoolémie | ANNEE 2005 POLICE ET GENDARMERIE › Dépistages (alcootest et éthylotest) | NATIONALES › Tests positifs | Taux de positivité |
@@ -447,7 +435,8 @@ TOTAL   STUPEFIANTS
 17
 
 <!-- p. 22 -->
-<!-- entete-page: LES PRINCIPALES INFRACTIONS MIAT/DLPAJ/CSR/BURRV/SSR -->
+
+## LES PRINCIPALES INFRACTIONS
 
 <!-- tableau id=p022-t072 pages=22 -->
 | ANNEE › NATINF | 2005 POLICE ET GENDARMERIE NATIONALES › 1 - Ceinture et casque | Nombre | Variation /année-1 |
@@ -485,7 +474,6 @@ TOTAL   STUPEFIANTS
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: MIAT/DLAPJ/CSR/BURRV/SSR -->
 
 <!-- tableau id=p023-t048 pages=23 -->
 - **Titre** : ETAT RECAPITULATIF DES INFRACTIONS AU CODE DE LA ROUTE CONSTATEES AU COURS DE L'ANNEE 2005
@@ -526,7 +514,6 @@ TOTAL   STUPEFIANTS
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: MIAT/DLAPJ/CSR/BURRV/SSR -->
 
 <!-- tableau id=p024-t040 pages=24 -->
 | CODE NATINF | LES REGLES DE CONDUITE | Total national |
@@ -565,7 +552,6 @@ Contraventions aux règles de conduite
 [^914]: 914 288
 
 <!-- p. 25 -->
-<!-- entete-page: MIAT/DLAPJ/CSR/BURRV/SSR -->
 
 <!-- tableau id=p025-t040 pages=25 -->
 | CODE NATINF | LA VITESSE (hors CSA) | Total national |
@@ -606,7 +592,6 @@ Contraventions à la vitesse (hors CSA)
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: MIAT/DLAPJ/CSR/BURRV/SSR -->
 
 <!-- tableau id=p026-t051 pages=26 -->
 | LES CROISEMENTS ET DEPASSEMENTS CODE NATINF (suite) | Total national |
@@ -640,7 +625,6 @@ Contraventions à la vitesse (hors CSA)
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: MIAT/DLAPJ/CSR/BURRV/SSR -->
 
 <!-- tableau id=p027-t040 pages=27 -->
 | CODE NATINF | LES ARRETS ET STATIONNEMENTS | Total national |
@@ -686,7 +670,6 @@ Contraventions aux règles sur l'éclairage et les signalisations
 [^98]: 98 104
 
 <!-- p. 28 -->
-<!-- entete-page: MIAT/DLAPJ/CSR/BURRV/SSR -->
 
 <!-- tableau id=p028-t040 pages=28 -->
 | CODE NATINF | LES EQUIPEMENTS DES UTILISATEURS ET ETAT DES VEHICULES | Total national |
@@ -728,7 +711,6 @@ Contraventions aux règles sur l'équipement des utilisateurs et l'état des vé
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: MIAT/DLAPJ/CSR/BURRV/SSR -->
 
 <!-- tableau id=p029-t040 pages=29 -->
 | CODE NATINF | LES REGLES ADMINISTRATIVES (suite) | Total national |
@@ -770,7 +752,6 @@ Contraventions aux règles administratives
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: MIAT/DLAPJ/CSR/BURRV/SSR -->
 
 <!-- tableau id=p030-t040 pages=30 -->
 | CODE NATINF | LES AUTRES INFRACTIONS (suite) | Total national |
@@ -809,7 +790,6 @@ Contraventions aux règles administratives
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 <!-- tableau id=p031-t112 pages=31 -->
 - **Titre** : SYNTHESE GENERALE
@@ -832,7 +812,6 @@ Contraventions aux règles administratives
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 ### III - LES SUSPENSIONS ADMINISTRATIVES
 
@@ -849,7 +828,6 @@ LA REPARTITION DEPARTEMENTALE Pages 34 et 35 SUSPENSIONS ET ALCOOLEMIE Pages 36 
 TABLEAUX STATISTIQUES Pages 41 à 49
 
 <!-- p. 35 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 #### L’EVOLUTION DE LA PROCEDURE DE SUSPENSION ADMINISTRATIVE
 
@@ -882,7 +860,6 @@ L’augmentation significative en 2002 est liée à l’entrée en vigueur de la
 [^50]: 50 000
 
 <!-- p. 36 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 #### LA REPARTITION PAR TYPE D’INFRACTION
 
@@ -904,7 +881,6 @@ La loi n° 2003-495 du 12 juin 2003 renforçant la lutte contre la violence rout
 Les conduites sous l’empire d’un état alcoolique représentent le motif principal des suspensions administratives du permis de conduire (129 000) avec une augmentation annuelle de 9 %. Les excès de vitesse sont en diminution de 15 %. Cependant, en 2005, ils sont à l’origine de 30 000 suspensions administratives du permis de conduire. La conduite sous l’influence de produits stupéfiants a engendré 2 000 suspensions administratives du permis de conduire en 2005 pour 780 en 2004 soit presque trois fois plus. Les autres infractions au nombre desquelles on recense notamment : l’inobservation de l’arrêt absolu imposé par le panneau « stop » ; le franchissement d’un feu tricolore au rouge fixe ;  le non-respect des règles de priorité et le délit de fuite ont entraîné 231 mesures de suspension en 2005 contre 320 en 2004.
 
 <!-- p. 37 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 ###### SUSPENSIONS DU PERMIS DE CONDUIRE
 
@@ -939,7 +915,6 @@ Les conduites sous l’empire d’un état alcoolique représentent le motif pri
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 #### LA REPARTITION DEPARTEMENTALE
 
@@ -995,7 +970,6 @@ en chiffre brut en 2005 10 Chiffres des bilans départementaux des opérations d
 <!-- /figure -->
 
 <!-- p. 40 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 #### SUSPENSIONS ET ALCOOLEMIE
 
@@ -1026,7 +1000,6 @@ Source d'après INSERM SC8 et INSEE
 <!-- /figure -->
 
 <!-- p. 42 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 #### SUSPENSIONS ET VITESSE
 
@@ -1047,12 +1020,10 @@ La moyenne nationale du nombre de suspensions administratives du permis de condu
 <!-- /figure -->
 
 <!-- p. 45 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 ## TABLEAUX STATISTIQUES
 
 <!-- p. 46 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 ###### SUSPENSIONS DU PERMIS DE CONDUIRE
 
@@ -1188,10 +1159,8 @@ La moyenne nationale du nombre de suspensions administratives du permis de condu
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 <!-- p. 51 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 <!-- tableau id=p051-t100 pages=51 -->
 - **Titre** : SUSPENSIONS DU PERMIS DE CONDUIRE - CLASSEMENT 2005
@@ -1253,7 +1222,6 @@ La moyenne nationale du nombre de suspensions administratives du permis de condu
 ###### Départements deux fois supérieurs à la moyenne nationale en 2005 : 3 640.
 
 <!-- p. 52 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 <!-- tableau id=p052-t094 pages=52 -->
 - **Titre** : SUSPENSIONS POUR ALCOOLEMIE - CLASSEMENT 2005
@@ -1314,7 +1282,6 @@ La moyenne nationale du nombre de suspensions administratives du permis de condu
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 <!-- tableau id=p053-t095 pages=53 -->
 - **Titre** : SUSPENSIONS POUR VITESSE - CLASSEMENT 2005
@@ -1375,7 +1342,6 @@ La moyenne nationale du nombre de suspensions administratives du permis de condu
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 ### IV – ASPECTS METHODOLOGIQUES
 
@@ -1388,7 +1354,6 @@ Rétention immédiate du permis de conduire : mesure prise à titre conservatoir
 51
 
 <!-- p. 57 -->
-<!-- entete-page: MIAT/DLPAJ/CSR/BURRV/SSR -->
 
 #### Pour tous renseignements complémentaires :
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -156,7 +155,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## DIRECTION DE L'ACTION DU GOUVERNEMENT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l'action du Gouvernement Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -189,7 +187,6 @@ Le programme 308 « Protection des droits et libertés » regroupe les crédit
 À l’instar de l’organisation retenue en 2008 lors de la précédente présidence française de l’Union européenne, le Gouvernement a décidé de créer un Secrétariat général de la présidence française du Conseil de l’Union européenne (SGPFUE), chargé de coordonner l’ensemble des manifestations liées à cette présidence et de piloter les dépenses associées, en lien avec les différents départements ministériels. Le SGPFUE est placé sous l’autorité du Premier ministre, ce qui souligne son caractère interministériel et son importance au sein de l’action du Gouvernement. Ce positionnement apporte visibilité et transparence dans l’autorisation parlementaire comme dans l’exécution budgétaire, et facilite les synergies ainsi que les mutualisations entre ministères.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Direction de l'action du Gouvernement Mission 9 -->
 
 La stratégie de la mission « Direction de l’action du Gouvernement » s'articulera en 2022 autour des priorités suivantes :
 
@@ -220,7 +217,6 @@ Le renforcement des moyens et effectifs de la Commission nationale de l’inform
 La fusion du Conseil supérieur de l'audiovisuel (CSA) et de la Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet (HADOPI) au sein d'un organe unique, l'Autorité de régulation de la communication audiovisuelle et numérique (ARCOM), sera effective au 1er janvier 2022. Cette autorité publique indépendante, compétente sur tout le champ des contenus audiovisuels et numériques, sera dotée de moyens accrus pour lutter contre le piratage sur internet, la désinformation et la haine en ligne, protéger les mineurs et accompagner les usagers vers des pratiques culturelles responsables, en sensibilisant notamment les plus jeunes.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Direction de l'action du Gouvernement Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### Renforcer la transparence et le respect du droit
 
@@ -260,7 +256,6 @@ Le SGPFUE coordonnera, en lien avec les différents ministères concernés, l’
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Direction de l'action du Gouvernement Mission 11 -->
 
 ### OBJECTIF 2 : Améliorer la sécurité et la performance des systèmes d'information de l'État (P129)
 
@@ -277,7 +272,6 @@ Le SGPFUE coordonnera, en lien avec les différents ministères concernés, l’
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Direction de l'action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -318,7 +312,6 @@ Le SGPFUE coordonnera, en lien avec les différents ministères concernés, l’
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Direction de l'action du Gouvernement Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -351,7 +344,6 @@ Le SGPFUE coordonnera, en lien avec les différents ministères concernés, l’
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Direction de l'action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p014-t154 pages=14 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -382,7 +374,6 @@ Le SGPFUE coordonnera, en lien avec les différents ministères concernés, l’
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Direction de l'action du Gouvernement Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -416,7 +407,6 @@ Le SGPFUE coordonnera, en lien avec les différents ministères concernés, l’
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Direction de l'action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 <!-- tableau id=p016-t154 pages=16 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -458,7 +448,6 @@ Le SGPFUE coordonnera, en lien avec les différents ministères concernés, l’
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -513,7 +502,6 @@ Dans cette perspective, la stratégie de performance du programme s’articule a
 ### INDICATEUR 3.1 Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Coordination du travail gouvernemental Programme n° 129 19 -->
 
 ### OBJECTIF 4 Eclairer la décision politique en offrant une expertise reconnue
 
@@ -548,7 +536,6 @@ Dans cette perspective, la stratégie de performance du programme s’articule a
 ### INDICATEUR 8.1 Délais moyens d’instruction et de paiement des demandes d’indemnisation des victimes des essais nucléaires
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -575,7 +562,6 @@ Depuis 1997, la Commission européenne présente régulièrement (désormais tou
 Cet objectif mérite, dans le contexte actuel, une attention encore accrue. Dans une communication intitulée «  Le droit de l’UE : une meilleure application pour de meilleurs résultats », publiée le 19 janvier 2017, la Commission européenne a en effet indiqué qu’elle réaliserait désormais « une évaluation plus structurée, plus systématique et plus efficace de la transposition et de la conformité des mesures nationales qui mettent en œuvre le droit de l’UE » et se fixerait désormais un délai de 12 mois pour saisir la CJUE en cas de défaut persistant de transposition d’une directive. Dans le cadre de tels recours, la Commission annonce qu’elle demandera systématiquement à la Cour d’infliger une somme forfaitaire assortie d’une demande de condamnation de l’État membre concerné à une astreinte financière.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 21 -->
 
 L’organisation du suivi de la transposition des directives au plan interne résulte notamment de la circulaire du 27 septembre 2004 relative à la procédure de transposition en droit interne des directives et décisions-cadres négociées dans le cadre des institutions européennes. Cette circulaire rappelle tout particulièrement que «  chaque ministère assume, dans son domaine propre, la responsabilité de la préparation de la transposition du droit européen en droit interne ». Le secrétariat général des affaires européennes (SGAE) accompagne ce processus en assurant une mission d’impulsion et de coordination en matière de transposition des directives. Un groupe de haut niveau, coprésidé par la Secrétaire générale du Gouvernement et par la Secrétaire générale des affaires européennes, se réunit à échéances régulières pour assurer le suivi des transpositions, notamment lorsqu’elles appellent un vecteur législatif.
 
@@ -639,7 +625,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Sous-indicateurs: Nombre cumulé de mesures appliquées dans un « délai inférieur ou égal à 6 mois », « entre 6 mois et 12 mois », « supérieur à 12 mois », pendant la législature
 
@@ -684,7 +669,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 -Dénominateur : nombre de directives européennes applicables au marché intérieur et devant être complètement transposées en droit interne à l’échéance de transposition fixée à la date t (désormais 31 mai ou 30 novembre).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 23 -->
 
 * nombre de directives en retard de transposition correspondant à l’objectif de 1 % pour un nombre total de directives en vigueur s’élevant à
 
@@ -752,7 +736,6 @@ Le Service d’information du Gouvernement (SIG) est notamment chargé d’infor
 - la mise en accessibilité des principales prises de parole gouvernementale, à destination des personnes en situation de handicap.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Afin de mener à bien ses missions, le SIG s’appuie sur :
 
@@ -794,7 +777,6 @@ Sources des données  :Les données sont fournies trimestriellement par le dép
 Modalités de calcul : La valeur de l'indicateur résulte d'une enquête réalisée plusieurs fois par an. Il correspond à la moyenne annuelle du taux de personnes se déclarant très bien ou bien informées sur l'action du Gouvernement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 25 -->
 
 Sous-indicateur « Nombre de visites cumulées et agrégées des sites de l'État »
 
@@ -841,7 +823,6 @@ Pour ce premier semestre 2021 et dans la continuité des constats de 2020, la fr
 Pour ces raisons, la prévision 2022 est réévaluée à 300 millions de visites cumulées et agrégées.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 2.2 – Niveau de connaissance des citoyens sur le danger des drogues
 
@@ -884,7 +865,6 @@ Cet objectif exige une coordination interministérielle forte. Celle-ci a été 
 L’action de la MILDECA est relayée sur l'ensemble du territoire par un réseau de chefs de projet en préfecture qui disposent, chaque année, d'une délégation de crédits pour impulser la mise en œuvre d’actions locales.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 27 -->
 
 Le plan national de mobilisation contre les addictions 2018-2022 prévoit une déclinaison régionale  renforcée des priorités nationales. Des feuilles de route régionales, dont la mise en œuvre a été initiée en 2019, ont pour objectif de renforcer l’efficience de l’action publique et de la gouvernance au niveau territorial en fédérant davantage les partenaires tant institutionnels que privés autour du chef de projet.
 
@@ -931,7 +911,6 @@ France Stratégie est un organisme de réflexion, d’expertise et de concertati
 - proposer des politiques, des réformes ou des orientations au Gouvernement, en mettant en lumière les arbitrages possibles, les expériences étrangères et les positions des acteurs.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 France Stratégie apporte également son appui (gestion des ressources humaines, affaires financières, certaines activités de communication) à un réseau de sept organismes : le Conseil d’analyse   économique (CAE), le Conseil d’orientation des retraites (COR), le Centre d’études prospectives et d’informations internationales (CEPII), et  trois Hauts  conseils  qui  lui  ont  été  rattachés en 2014 : le Haut Conseil pour l’avenir de l’assurance maladie (HCAAM), le Haut Conseil du financement de la protection sociale (HCFiPS), et le Haut Conseil de la famille, de l'enfance, et de l'âge (HCFEA). Le conseil d’orientation pour l’emploi (COE) est intégré à France Stratégie et sa présidence est assurée par le Commissaire général. France Stratégie héberge également le Haut Conseil pour le climat (HCC), créé par décret le 15 mai 2019 et chargé d’apporter un éclairage indépendant sur la politique du Gouvernement en matière de climat.
 
@@ -971,7 +950,6 @@ D’une manière générale, 2021 devait être, comme 2020, une année de fréqu
 Les résultats en 2019 sont le reflet de publications de travaux sur des sujets thématiques ciblées. En 2020, le nombre de visites a nettement augmenté, en raison de publications par France Stratégie et les organismes de son réseau. En particulier, France Stratégie a lancé un cycle de séminaires sur le thème des Soutenabilités qui a rencontré un franc succès en termes de visites sur le site internet, ainsi que dans la participation aux événements. France Stratégie a également publié de nombreux rapports des comité d’évaluation qu’elle coordonne et quelques publications importantes comme celle sur la mixité sociale ou encore celle concernant l’agroécologie. Enfin, les plus de trente événements organisés en 2020 ont aussi contribué aux bons résultats de visites sur le site. Les organismes du réseau ont aussi eu une forte activité en termes de publications, sur des thématiques majeures, à l’instar des retraites ou du nouvel équilibre économique international. La modernisation de plusieurs sites, tout comme une attention amplifiée de nos publics dans le contexte du confinement et de la crise sanitaire, ont fortement appuyé cette évolution. En 2021, il est prévu un intérêt toujours marqué pour l’ensemble des travaux de France Stratégie – en particulier d’évaluation – à la veille des échéances électorales de l’an prochain.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 29 -->
 
 L’année 2022 devrait s’accompagner d’une stabilisation des résultats qui pourrait perdurer en 2023, passée cette période exceptionnelle.
 
@@ -1000,7 +978,6 @@ L’indicateur sur le niveau de sécurité des systèmes d’information de l’
 - suivre le déploiement des systèmes d’information interministériels classifiés.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### Direction interministérielle du numérique et du système d'information et de communication de l'État : indicateur 13224 ou 5.2 précédemment « Niveau de maturité des systèmes d'information ministériels »
 
@@ -1043,7 +1020,6 @@ Modalités de calcul : cet indicateur se présente sous la forme d’une note de
 Il reflète l’écart entre un niveau de maturité effectif et un niveau de maturité considéré comme adéquat en fonction de l’activité du ministère. Ainsi les ministères régaliens, compte tenu de leurs  activités, doivent atteindre un niveau de maturité plus élevé que les ministères non régaliens. Ces niveaux sont déterminés à l’aide d’un guide méthodologique et d’un questionnaire établis par l‘Agence nationale de la sécurité des systèmes d’information (ANSSI) en collaboration avec les départements ministériels. Les données fournies par les ministères peuvent éventuellement être corrigées à partir des constats faits par cette agence lors de ses inspections.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 31 -->
 
 Sous-indicateur « Niveau d'avancement des grands projets interministériels en matière de sécurité des systèmes d'information »
 
@@ -1082,7 +1058,6 @@ Le retrait de cet élément de calcul, dont la croissance est très soutenue, co
 En 2021, le volume de produits et services qualifiés s’est encore accru, avec 20  % de qualifications supplémentaires par rapport à l’année précédente. Les qualifications de services de confiance au sens du règlement européen « eIDAS » n°910/2014 du 23 juillet 2014 sur l’identification électronique et les services de confiance pour les transactions électroniques sont de plus en plus nombreuses. Les nouveaux référentiels produits par l’ANSSI, les prestataires de vérification d’identité à distance et les prestataires d’assistance et de conseil en sécurité, n’ont pas encore donné lieu à de premières qualifications. Celles-ci devraient intervenir à la fin de l’année 2021 ou début de l’année 2022 en fonction de l’investissement des industriels et de la capacité des centres d’évaluation sur lesquels s’appuie l’ANSSI. L’arrivée progressive de la certification européenne, avec la négociation des premiers schémas de certifications proposés par l’ENISA, rend la projection dans les années à venir plus incertaine. En effet, la transition de qualifications nationales vers des schémas européens aura un impact encore indéfini sur le nombre de qualifications/certifications accordées.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Les déploiements de systèmes de détection au sein de l’État se sont poursuivis sur une trajectoire linéaire mais seront considérablement accélérés par l’effet du plan de relance dans lequel l’extension de la couverture de détection est une priorité. Des travaux de contractualisation sont en cours pour permettre le déploiement de nouveaux systèmes de détection dans les ministères afin de tenir compte d’évolution des infrastructures informatiques de l’État ainsi que des nouvelles méthodes employées par les attaquants, plus difficilement détectables.
 
@@ -1117,7 +1092,6 @@ Mode de calcul : N1 représente le nombre de sites sensibles RIE (voir définiti
 L’indicateur global est le ratio N1/N2 et représente le taux de sites sensibles ayant subi un incident dont la durée globale est supérieure à 4h.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 33 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1157,7 +1131,6 @@ Le sous-indicateur « Nombre d’API référencées sur API.gouv.fr » vise à
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -1194,7 +1167,6 @@ La prise de conscience progressive de la réalité de la satisfaction des usager
 L’assiette des démarches pour le calcul de l’indice change au fur et à mesure que des boutons « Je donne mon avis » sont ajoutés sur des démarches. S’il s’agit d’une nouvelle démarche ne donnant pas satisfaction, l’indice baisse. L’assiette change aussi avec environ 3 ou 4 entrées/sorties de démarches du TOP250 (Observatoire des démarches) par édition chaque trimestre. Enfin, l’indice est calculé sur une année glissante : le chiffre actuel prend donc en compte les 5 derniers mois de 2020. Le chiffre consolidé pour 2021 sera disponible à la fin de l’année.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 35 -->
 
 ### OBJECTIF
 
@@ -1248,7 +1220,6 @@ La prévision actualisée pour 2022 passe à 1 316 € contre 1 335 € lors 
 L’accroissement des matériels déployés sur les années 2021 et 2022 est lié à l’augmentation du périmètre soutenu par la DSI de la DSAF.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### SGDSN :
 
@@ -1303,7 +1274,6 @@ Le ratio "entretien lourd / SUB" :
 Le périmètre correspond aux bâtiments relevant de l’attribution directe de la DSAF en matière de gestion immobilière. Le type de surface ainsi que la nature des dépenses immobilières se déclinent selon la typologie donnée par le guide méthodologique du SPSI.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 37 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1355,7 +1325,6 @@ Modalités de calcul :
 -SGDSN: les gérants sont comptabilisés en ETP et comprennent les agents travaillant pour la gestion des civils puis des militaires dans les domaines de la gestion administrative, de la paye, du conseil mobilité carrière, de la formation et de l’action sociale. Le périmètre interne pris en compte correspond aux agents en charge de ces fonctions au sein du SAG-SGDSN, du GIC, de l’ANSSI et de l’OSIIC. Résultat : 33,4 gérants pour la cible actualisée 2021 et 33,4 pour la prévision 2022
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 -Hors SGDSN: les effectifs gérants ont été déterminés tel que préconisé dans la Fiche 13 du Guide de Performance (DB mars 2018). Identification des gérants avec la quotité de temps passé sur des fonctions d’administration, de paye-gestion des pensions, de pilotage de la formation, d’action sociale-conditions de travail dont la médecine du travail, de pilotage RH, de gestion de carrières et des compétences et de veille statutaire-règlementaire.
 
@@ -1390,7 +1359,6 @@ La prévision 2022 (2,48 %) traduit les efforts engagés par le SGDSN pour maî
 D’une manière générale, le poids relatif de cet indicateur doit être mis en regard de deux facteurs : d’une part, l’augmentation croissante des effectifs du SGDSN et la spécificité des profils recrutés et, d’autre part, l’importance de la part des effectifs contractuels et du turnover impliquant une activité soutenue de la gestion administrative.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 39 -->
 
 ### INDICATEUR transversal *
 
@@ -1446,7 +1414,6 @@ Dans le même temps, treize nouveaux projets sont recensés. Leurs écarts budg�
 Il apparaît par ailleurs que la crise sanitaire a induit des reports d’opérations depuis mars 2020, dont les effets sont visibles sur certains projets. La DINUM constate un décalage des calendriers de ces projets, non corrélés à une augmentation des budgets, qui demeurent stables.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Enfin, il convient de souligner les effets positifs des différentes actions d’accompagnement de la DINUM :
 
@@ -1493,7 +1460,6 @@ L’objectif 2022 s’inscrit dans un mouvement continu de mutualisation de la f
 Par ailleurs, un plan d’envergure des achats de l’État a été lancé en 2021 afin de réaliser des économies budgétaires à hauteur d’un milliard d’euros sur 3 ans. Les résultats de cet audit devraient permettre de fixer les nouveaux objectifs ministériels pour le prochain plan quadriennal. Ainsi pour 2021, 2022 et 2023 les montants cibles pourraient évoluer en fonction des arbitrages interministériels.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Coordination du travail gouvernemental Programme n° 129 41 -->
 
 ### INDICATEUR transversal *
 
@@ -1535,7 +1501,6 @@ L’effort en faveur de l’emploi des bénéficiaires de l’obligation d’emp
 Le CIVEN est une autorité administrative indépendante chargée d'indemniser les personnes dont elle reconnaît que la maladie, figurant sur une liste de maladies pouvant être radio-induites, a pu être causée par les rayonnements dus aux essais nucléaires français, au Sahara et en Polynésie française (loi n° 2010-2 du 5 janvier 2010).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 8.1 – Délais moyens d’instruction et de paiement des demandes d’indemnisation des victimes des essais nucléaires
 
@@ -1577,7 +1542,6 @@ Le CIVEN va mettre en place un nouvel outil informatique permettant de réduire 
 Par ailleurs, en matière de gestion des délais de paiement des indemnisations, le CIVEN a mis en place un outil collaboratif avec les services du comptable assignataire qui permettra de fluidifier les flux et d’atteindre la cible de 2 mois.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1616,7 +1580,6 @@ Par ailleurs, en matière de gestion des délais de paiement des indemnisations,
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1653,7 +1616,6 @@ Par ailleurs, en matière de gestion des délais de paiement des indemnisations,
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 45 -->
 
 <!-- tableau id=p045-t226 pages=45 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1679,7 +1641,6 @@ Par ailleurs, en matière de gestion des délais de paiement des indemnisations,
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1707,7 +1668,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 47 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1730,7 +1690,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 49 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -1775,7 +1734,6 @@ Le programme 129 « Coordination du travail gouvernemental » ne connaît pas 
 Le programme 129 fait l'objet de transferts sortants (4 ETPT et 0,22 M€, dont 0,05 M€ de CAS Pensions), à destination du programme n° 216 « Conduite et pilotage des politiques de l'Intérieur » à la suite de la décision de transférer les moyens de l'Observatoire de la laïcité à un nouveau Comité interministériel de la laïcité, rattaché au ministère de l'Intérieur.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le programme 129 fait également l'objet de transferts entrants (+6 ETPT et 0,5 M€, dont 0,07 M€ de CAS Pensions) se décomposant comme suit :
 
@@ -1826,7 +1784,6 @@ Le plafond d'emplois du programme 129 pour 2022 s'élève à 2 870 ETPT, en haus
 - un solde des transferts entrants et sortants de +2 ETPT (cf. partie relative aux transferts en ETPT).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 51 -->
 
 <!-- tableau id=p051-t178 pages=51 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1878,7 +1835,6 @@ Le schéma d'emplois du programme 129 s'élève à +107 ETP pour 2022, répartis
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p052-t178 pages=52 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -1897,7 +1853,6 @@ Le schéma d'emplois du programme 129 s'élève à +107 ETP pour 2022, répartis
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 53 -->
 
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -1961,7 +1916,6 @@ Le montant de la contribution employeur au compte d'affectation spéciale (CAS) 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La prévision d'exécution 2021 hors compte d'affectation spéciale (CAS) "Pensions" s'élève à 200,15 M€.
 
@@ -1998,7 +1952,6 @@ Les autres variations de dépenses de personnel s'élèvent à 0,66 M€ et com
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 55 -->
 
 Les coûts d'entrée supérieurs aux coûts de sortie des contractuels résultent de la haute qualification des contractuels entrants qui sont également de plus en plus expérimentés.
 
@@ -2030,7 +1983,6 @@ Les coûts d'entrée supérieurs aux coûts de sortie des contractuels résulten
 Les autres dépenses correspondent notamment à la salle de sport de Ségur et à la conciergerie.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2066,7 +2018,6 @@ Au-delà de ce premier projet « FranceConnect », un projet « FranceConnect ph
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 57 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -2106,7 +2057,6 @@ Pour les « fournisseurs de services » (administrations proposant les service
 Ces gains sont répartis entre toutes les administrations (FranceConnect est utilisé à l’été 2021 par 990 «  fournisseurs de services »). Ils sont donc difficilement chiffrables mais, à titre d'exemple, l'intégration de FranceConnect sur le seul service en ligne de consultation du solde de points du permis de conduire a permis d'éviter des milliers de présentations au guichet, et d'envois de codes confidentiels par lettre recommandée.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2137,7 +2087,6 @@ Ségur : 248 M€. Ces montants correspondent principalement aux décaissement
 Secrétariat général à la défense et à la sécurité nationale : 102,3 M€. Ce montant de restes à payer correspond principalement à des engagements pluriannuels de type immobilier (loyer pour la Tour Mercure, loyer pour le nouveau service à compétence nationale VIGINUM, loyer pour le Campus Cyber, acquisition selon la formule de la vente en état futur d’achèvement de l’implantation de l’ANSSI à Rennes), conventions de recherche, participation au financement de data center, fonctionnement de services ou maintenance programmée et corrective d'équipement, principalement dans le domaine des installations techniques, réseaux et systèmes d'information et de communication sécurisés interministériels ou gouvernementaux, dont la couverture se poursuivra en 2022.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 59 -->
 
 Soutien : 19 M€. Ces montants correspondent principalement à des engagements pluriannuels dans le cadre des fonctions support, notamment logistique (fluides, nettoyage...) et informatique, de la direction des services administratifs et financiers du Premier ministre.
 
@@ -2152,7 +2101,6 @@ Mission interministérielle de lutte contre les drogues et les conduites addicti
 Service d’information du gouvernement : 7,8 M€. Ce montant correspond principalement au décalage d’activité des campagnes de communication menées en fin d'exercice.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2202,7 +2150,6 @@ Les crédits de titre 2 inscrits sur l'action 01 permettent le financement de st
 - des commissions consultatives.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 61 -->
 
 ### 5. Comité d’indemnisation des victimes des essais nucléaires (CIVEN)
 
@@ -2252,7 +2199,6 @@ Ce budget doit permettre d’assurer les missions du service selon la programmat
 Les crédits de fonctionnement du CIVEN pour l’année 2022 s'élèvent à 200 000 € en AE et en CP.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Ce titre supporte :
 
@@ -2300,7 +2246,6 @@ L’action du secrétariat général de la défense et de la sécurité national
 - transmissions gouvernementales : il organise les moyens de commandement et de communication nécessaires au Gouvernement en matière de défense et de sécurité nationale et en fait assurer le fonctionnement. Cette action correspond en particulier aux crédits mis à disposition de l’Opérateur des systèmes d’information interministériels classifiés (OSIIC), service à compétence nationale relevant du SGDSN créé par décret du 21 avril 2020 ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 63 -->
 
 - sécurité des systèmes d’information : en qualité d’expert national, il propose et met en œuvre la politique du Gouvernement en la matière et apporte son concours aux services de l’État dans ce domaine. Cette action correspond en particulier aux crédits mis à disposition de l’Agence nationale de la sécurité des systèmes d’information (ANSSI), service à compétence nationale relevant du SGDSN créé par décret du 7 juillet 2009 ;
 
@@ -2343,7 +2288,6 @@ Le GIC est adossé administrativement et financièrement au SGDSN depuis le 1 er
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -2378,7 +2322,6 @@ Les crédits de fonctionnement du SGDSN hors GIC sont évalués à 67,7 M€ en
 - 17,6 M€ en AE et 16 M€ en CP seront consacrés aux dépenses immobilières pour les sites occupés par le SGDSN : Hôtel national des Invalides, Tour Mercure, Fort du Mont-Valérien, zone de stockage de Pantin, Campus Cyber, locaux du service de vigilance et de protection contre les ingérences numériques étrangères. En particulier, 4 M€ en AE seront consacrés à l’engagement de l’opération de remplacement des menuiseries de l’Hôtel national des Invalides classé à l’inventaire des monuments historiques. Ces crédits recouvrent l’ensemble des loyers, charges, taxes, dépenses d’énergie et de fluides, ainsi que les services aux bâtiments comme la maintenance multi technique, la sécurité, ou le nettoyage.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 65 -->
 
 #### Fonctionnement courant de la structure
 
@@ -2417,7 +2360,6 @@ Les dépenses d’investissement prévues par le SGDSN hors GIC pour 2022 sont �
 - 7,3 M€ en AE et 7,6 M€ en CP seront consacrés à l’équipement et au développement des moyens de communication électroniques sécurisés, ainsi qu’à l’investissement du SGDSN dans ses propres capacités informatiques.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 #### Coordination interministérielle de défense et sécurité nationale
 
@@ -2452,7 +2394,6 @@ Elles comprennent notamment :
 Le SGDSN prévoit une dotation de 2,6 M€ en AE et 2,4 M€ en CP pour les dépenses d’intervention au profit d’entités privées ou publiques qui œuvrent par la veille et la recherche dans le domaine de la défense et la sécurité nationale ainsi que dans le champ de la cyber sécurité. Il s’agit notamment du groupement d’intérêt public pour l’assistance aux victimes d’actes de cyber malveillance (ACYMA).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 67 -->
 
 ### ACTION 2,4 %
 
@@ -2502,7 +2443,6 @@ Le SGAE est également compétent pour connaître des questions traitées dans l
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les crédits hors titre 2 du Secrétariat général des affaires européennes (SGAE) s’élèvent à 4,1 M€ en AE et en CP.
 
@@ -2546,7 +2486,6 @@ La DSAF exerce le soutien notamment administratif du Premier ministre et de son 
 - stratégie et gestion immobilière ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 69 -->
 
 - gestion des moyens de fonctionnement et d’équipement ;
 
@@ -2607,7 +2546,6 @@ Les services soutenus dans leur fonctionnement, totalement ou partiellement, par
 - ainsi que plusieurs entités du programme 129 et du programme 308 « Protection des droits et des libertés » pour lesquelles des remboursements interviennent, en cours de gestion, au profit de l’action 10 dans le cadre de conventions de prestations (secrétariat général des affaires européennes, commissariat général à la stratégie et à la prospective, mission interministérielle de lutte contre les drogues et les conduites addictives, commission pour l’indemnisation des victimes de spoliation intervenues du fait des législations antisémites pendant l’occupation, autorités administratives indépendantes du programme 308).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 1. Dépenses immobilières du site Ségur-Fontenoy (3,3 M€ en AE et 31,7 M€ en CP)
 
@@ -2656,7 +2594,6 @@ Parmi les principaux projets informatiques (4,8 M€ en AE et 4,5 M€ en CP),
 - les projets concernant la sécurité du SI et le maintien en condition de sécurité (0,3 M€ en AE et CP).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 71 -->
 
 ### 5. Dépenses RH (4,9 M€ en AE et 5,1 M€ en CP)
 
@@ -2709,7 +2646,6 @@ Accompagnement à la mobilité  : 0,3 M€ en AE et 0,4 M€ en CP. Cette cat
 0,8 M€ en AE et CP sont prévus pour diverses dépenses RH : charges d’examens et concours, spectacle de Noël, subventions aux associations œuvrant en matière sociale, politique du handicap, accompagnement à la modernisation et à la transformation de la filière ressources humaines et activités juridiques et expertises, gratifications et frais de transport versés aux stagiaires etc.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 6. Dépenses de documentation (1,2 M€ en AE et 0,8 M€ en CP)
 
@@ -2758,7 +2694,6 @@ Les crédits d’intervention prévus pour 2022 s’élèvent à 9,7 M€ en AE
 - 0,1 M€ en AE et CP afin de maintenir un soutien pérenne à la Fondation pour la recherche scientifique (FRS) à la suite de la dissolution du GIP Conseil supérieur de la formation et de la recherche scientifique.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 73 -->
 
 ### ACTION 3,2 %
 
@@ -2804,7 +2739,6 @@ Créé par le décret n° 2000-393 du 10 mai 2000, le Conseil d’orientation d
 - apprécier les conditions requises pour assurer la viabilité financière à terme de ces régimes ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - mener une réflexion sur le financement des régimes de retraite susmentionnés et suivre l'évolution de ce financement ;
 
@@ -2843,7 +2777,6 @@ Créé par le décret n° 2003-959 du 7 octobre 2003, pérennisé par la loi n�
 Il a pour mission d’évaluer le système, de décrire la situation financière et les perspectives des régimes d’assurance maladie, d’apprécier les conditions requises pour assurer leur pérennité à terme et de veiller à la cohésion du système au regard de l’égal accès à des soins de haute qualité et d’un financement juste et équitable.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 75 -->
 
 Il peut formuler des recommandations ou propositions de réforme. Les travaux du HCAAM (rapports et avis), élaborés sur la base d’un programme de travail annuel et de saisines ministérielles, sont publics et peuvent être consultés en ligne.
 
@@ -2886,7 +2819,6 @@ Il rend chaque année un rapport sur :
 Il peut rendre des avis sur des politiques déjà adoptées, et indiquer ce qui dans ces politiques a été efficace ou non vis-à-vis de l'objectif de réduction d'émissions de gaz à effet de serre que la France s'est fixé. Il peut aussi rendre des avis sur des projets de lois en cours d'élaboration, des décrets ou des projets de décret (par exemple, la programmation pluriannuelle de l'énergie ou la stratégie nationale bas carbone).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Il peut également fournir des propositions pour informer l’ensemble des acteurs du débat politique, le Gouvernement, les parlementaires et les citoyens.
 
@@ -2934,7 +2866,6 @@ Dans ce cadre, la prévision s'établit tel qu'il suit dans les domaines suivant
 - édition et diffusion des travaux, affranchissements, actions de communication : 0,6 M€. L'éclairage de la société civile et l'organisation de débats et de concertation impliquent des dépenses d'édition, de diffusion et de communication, notamment digitale. Ces dépenses (Notes d'analyse, rapports, Lettres mensuelles) concernent notamment la diffusion, de manière ciblée, des travaux d'expertise, auprès des décideurs publics, des parlementaires, des collectivités territoriales, établissements de recherche, les partenaires sociaux, les directeurs de la stratégie des grandes entreprises, les journalistes ;
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 77 -->
 
 - déplacements en métropole et à l'étranger : 0,1 M€. Ces dépenses concernent essentiellement la participation à des colloques et séminaires (agents ou intervenants extérieurs), la présentation d'articles auprès des divers organismes de recherche.
 
@@ -2977,7 +2908,6 @@ L’essentiel de ses ressources provient de la subvention versée par le CGSP. C
 Enfin 0,5 M€ est prévu au titre d'appels à projet de recherche.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 3,9 %
 
@@ -3022,7 +2952,6 @@ Placée sous l’autorité du Premier ministre, la MILDECA est chargée de coord
 Pour la mise en œuvre de cette action, la MILDECA s’appuie sur l'Observatoire français des drogues et des toxicomanies (OFDT), un groupement d’intérêt public (GIP) à qui elle verse une subvention pour charges de service public et qui est administré par un conseil d’administration interministériel. Son rôle est d’observer les évolutions des consommations et des comportements, la diffusion des données et l’évaluation des actions menées dans le champ des drogues et des addictions.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 79 -->
 
 La MILDECA bénéficie également du produit de la vente après jugement des biens des trafiquants saisis et confisqués, qui alimente le fonds de concours n° 1-2-00864 « Produit des cessions de biens confisqués dans le cadre de la lutte contre les produits stupéfiants ». La MILDECA redistribue ces crédits, selon une clef de répartition actée en réunion interministérielle en 2007, aux ministères de l’Intérieur (Police nationale et Gendarmerie nationale), de la Justice et de l’Économie (direction générale des douanes et droits indirects) en vue de financer des projets en matière de lutte contre les trafics de stupéfiants ; 10 % des crédits sont alloués à des actions de prévention.
 
@@ -3047,7 +2976,6 @@ La lutte contre les drogues et les conduites addictives appelle une approche int
 Ce volet doit permettre d’améliorer la connaissance des routes de la drogue et d’accroître la coordination entre les ministères concernés par une mutualisation des moyens et des actions.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p080-t150 pages=80 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3090,7 +3018,6 @@ Les actions de cet opérateur sont détaillées dans la partie « opérateurs 
 Ces crédits participent à la mise en œuvre de la politique publique de lutte contre les drogues et conduites addictives telle que définie dans le plan national de mobilisation contre les addictions 2018-2022. Ils s’élèvent à 11,53  M€ en AE et CP et sont répartis entre les actions menées aux niveaux central (international et national) et territorial.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 81 -->
 
 ### Au niveau central (2,92 M€ en AE et CP)
 
@@ -3117,7 +3044,6 @@ Le fonds de concours est alimenté par les sommes et par le produit de la vente 
 Les crédits perçus tout au long d’une année par le fonds sont ouverts l’année suivante sur le budget opérationnel de programme de la MILDECA, par voie d’arrêté de report du ministre chargé du budget. Ils sont ensuite répartis entre unités opérationnelles ministérielles selon une clef actée en réunion interministérielle en 2007  : 35 % pour la police, 25 % pour la gendarmerie, 20 % pour le ministère de la justice, 10 % pour la direction générale des douanes et des droits indirects. 10 % des crédits sont réservés pour financer des actions de prévention pilotées par la MILDECA.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’usage de ces crédits est décliné en 5 objectifs pluriannuels :
 
@@ -3159,7 +3085,6 @@ Les missions de la direction interministérielle du numérique (DINUM) consisten
 Ces missions appellent une grande variété de métiers et de formats d’action : la DINUM opère le réseau d’échanges de données et de communications électroniques (réseau interministériel de l’État – RIE), veille à la qualité, à la sécurité et à la maîtrise des coûts des grands socles informatiques (cloud, bases de données, infrastructures profondes). Elle autorise le lancement des nouveaux grands projets informatiques et intervient pour éviter leurs dérives. Elle soutient la diffusion dans l’administration de la culture et des méthodes numériques (utilisations des données, recours aux méthodes agiles), la coopération avec la société civile et les écosystèmes innovants ( open data, GOV TECH). Elle collabore avec les services compétents en matière d’achat, de gestion des ressources humaines, de travail législatif ou de négociations internationales pour ce qui concerne le numérique ou les systèmes d’information.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 83 -->
 
 <!-- tableau id=p083-t150 pages=83 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3192,7 +3117,6 @@ Les crédits de fonctionnement du programme TECH.GOUV portés par le programme 1
 Cette mission consiste à labelliser des solutions et des outils numériques de qualité pour faciliter leur utilisation par les porteurs de projets publics, dans l’intérêt des usagers et des agents publics : il s’agit de définir les règles de labellisation, mettre en place un processus de labellisation équitable, constituer le catalogue de solutions labellisées, promouvoir le recours aux solutions labellisées, mieux utiliser les logiciels libres au sein de l’État.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 #### Construire une identification unifiée pour les services en ligne (mission IDNUM)
 
@@ -3237,7 +3161,6 @@ Cette mission a vocation à appuyer la transformation publique par le numérique
 Les missions continues de la DINUM sont réparties entre les axes d’intervention suivants.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 85 -->
 
 #### Performance des services numériques
 
@@ -3288,7 +3211,6 @@ L’écart de la ressource entre AE et CP correspond aux restes à payer résult
 0,6 M€ en AE et CP sont prévus pour financer le support de la DINUM aux programmes d’innovation TECH.GOUV et aux missions continues. Est également prévue en 2022 une contribution à l’organisation d’événements associant les acteurs du numérique, dans le cadre de la présidence française du Conseil de l’Union européenne.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### FONDS DE CONCOURS
 
@@ -3303,7 +3225,6 @@ La DINUM dispose de deux fonds de concours sur le programme 129 :
 Le fonds de concours n° 1-2-00336 « Participation au programme VITAM » sera clôturé en 2021, tous les restes à payer du programme VITAM étant désormais honorés.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 87 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -3341,7 +3262,6 @@ Le fonds de concours n° 1-2-00336 « Participation au programme VITAM » ser
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p088-t140 pages=88 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -3361,7 +3281,6 @@ Le fonds de concours n° 1-2-00336 « Participation au programme VITAM » ser
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 89 -->
 
 ## OPÉRATEURS
 
@@ -3400,7 +3319,6 @@ Il s'agit de l'ensemble des dossiers traités par la grande chancellerie dans se
 La gestion des dossiers de nominations et de promotions figurant dans les décrets (11  855 en 2020) comprend désormais une part importante de recherches généalogiques et historiques (environ 3 500 en 2020, mais dont le confinement et la mise en place du télétravail ont perturbé le rythme des réponses), des instructions de dossiers relatifs à la discipline et aux contingents du Grand chancelier, la consultation sur le rôle de régulation du Grand chancelier, ainsi que des autorisations de port de décorations pour les étrangers et de port de décorations étrangères pour les Français.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2022 -->
 
 Le calendrier des promotions a été modifié en 2020 pour permettre le regroupement des 4 promotions civiles à la fin de l'année. Les promotions militaires sont également publiées au mois d'octobre (sauf la Médaille militaire active qui a été publiée à la date habituelle fin mars).
 
@@ -3455,7 +3373,6 @@ D’autre part, l’institution poursuit les projets relatifs à ses missions pr
 (1) LFI et LFR le cas échéant
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 91 -->
 
 Les 6 emplois rémunérés par d’autres programmes au sein de la grande chancellerie de la Légion d'honneur sont les suivants :
 
@@ -3512,7 +3429,6 @@ En 2022, l’IHEDN consolidera le modèle de sa nouvelle offre de formation asso
 - un volet international et européen renouvelé (sessions internationales et européennes, séminaires bilatéraux).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2022 -->
 
 <!-- tableau id=p092-t150 pages=92 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3553,7 +3469,6 @@ Les effectifs sous plafond s’élèvent à 71 ETPT au titre du PLF 2022 en bais
 Le groupement d’intérêt public (GIP) Observatoire français des drogues et des toxicomanies (OFDT) a été constitué à durée indéterminée depuis le 14 juin 2018 (JORF du 19/09/2018) entre l’État (Mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA) et 12 départements ministériels) et la Fédération nationale des observatoires régionaux de santé (FNORS). Depuis 2020, l’OFDT a repris une partie des missions de l’Observatoire des jeux en application des dispositions de la loi n° 2019-489 relative à la croissance et à la transformation des entreprises du 22 mai 2019 (loi PACTE) et du décret n° 2020-494 du 28 avril 2020 relatif aux modalités de mise à disposition de l'offre de jeux et des données de jeux. L’Assemblée générale a modifié la convention constitutive du GIP OFDT le 28 juin 2021 pour prendre en compte le retrait du ministère des sports (sollicité en 2020), mieux définir ses nouvelles missions et acter le changement de nom du GIP. Celui-ci sera, à compter de la publication de l’arrêté à l’automne 2021, « Observatoire français des drogues et des tendances addictives (OFDT) ».
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 93 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -3591,7 +3506,6 @@ Un transfert de 90 000 € est prévu en provenance des services de l'État sui
 - 50 k€ en provenance du ministère des Solidarités et de la santé (Direction générale de la santé).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3640,7 +3554,6 @@ Pour 2022, l'OFDT comprendra 37 ETPT :
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Protection des droits et libertés Programme n° 308 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3689,7 +3602,6 @@ Toutes les entités du programme disposent d’un dispositif de performance. Le 
 ### INDICATEUR 2.1 Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Protection des droits et libertés Programme n° 308 97 -->
 
 ### OBJECTIF 3 Optimiser la gestion des fonctions support
 
@@ -3702,7 +3614,6 @@ Toutes les entités du programme disposent d’un dispositif de performance. Le 
 ### INDICATEUR 3.4 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3729,7 +3640,6 @@ L'objectif retenu pour le Conseil supérieur de l'audiovisuel vise à mesurer le
 L’instruction des demandes d’avis, en cas de refus de communication de documents ou de décision défavorable en matière de réutilisation des informations publiques, est une mission essentielle de la CADA. Dans un cadre plus large, elle veille au respect de la liberté d’accès et du droit de réutilisation. Les actions de la Commission pour le développement du réseau de personnes responsables au sein des autorités administratives, de la formation et de la sensibilisation des administrations conduisent à une limitation du nombre de dossiers instruits.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 99 -->
 
 ### Commission nationale de l'informatique et des libertés (CNIL)
 
@@ -3764,7 +3674,6 @@ Il est rappelé que, selon la complexité de chaque dossier, il existe un délai
 La CNIL reçoit des plaintes, principalement de particuliers, pour non-respect du RGPD et de la loi «  informatique et libertés » (près de 14 000 en 2020, dont plus de 9 000 transmises au service des plaintes). Le téléservice de « plainte en ligne », accessible sur le site cnil.fr, est utilisé par plus de 90 % des personnes qui saisissent la CNIL. Les principaux motifs de saisine sont l’opposition à figurer dans un fichier (notamment sur internet), tous secteurs d’activité confondus, et la prospection commerciale. Un nombre croissant de plaintes concerne des acteurs établis en dehors de l’Union européenne, des dispositifs technologiques innovants et des plaintes collectives émanant d’associations de défense des consommateurs ou des libertés ; plus de 12 % des plaintes reçues en 2020 concernaient des traitements transfrontaliers de données personnelles au sein de l’Union européenne nécessitant une coopération avec les homologues de la CNIL.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Les sous-indicateurs CNIL 1.3 concernent, d’une part, le délai moyen de première réponse aux saisines reçues par le service des plaintes de la CNIL et, d’autre part, le délai moyen de traitement de ces saisines (de leur réception jusqu’à leur clôture).
 
@@ -3795,7 +3704,6 @@ Le CCNE se donne comme objectif de poursuivre ses efforts en vue de la réductio
 Le délai de traitement des dossiers est calculé en tenant compte de la date de réception de la demande auprès de la CADA et de la notification des demandes d’avis et de conseil. Ce temps comprend le temps d’instruction des demandes, de plus en plus nombreuses. L’objectif est d’agir sur toutes les étapes de l’instruction afin de réduire ce délai.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 101 -->
 
 ### Indicateur « Nombre de contrôles réalisés »
 
@@ -3826,7 +3734,6 @@ Le sous-indicateur CNIL 1.4 met en évidence le nombre de vérifications conduit
 À la demande de la commission des lois du Sénat, l’indicateur du délai de publication des rapports après la visite, déjà suivi en interne, est intégré au dispositif de performance du CGLPL en 2022. Il constitue un excellent indicateur d’efficacité et de productivité de l’institution, rendant compte de la capacité de l’institution à rendre public l’ensemble de ses constats. Ce délai est comptabilisé au sein de l’institution, dans le cadre du pilotage de l’élaboration des rapports, en mois entre la date de réalisation de la mission et la mise en ligne sur le site internet de l’institution du rapport définitif, assorti des observations du Gouvernement sur son contenu.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### Indicateur « Taux d'effectivité du suivi des prises de position des autorités administratives indépendantes »
 
@@ -3875,7 +3782,6 @@ Sources de données : les données sont fournies par les directions concernées 
 Modalités de calcul : les résultats (estimation) sont obtenus à partir du quotient suivant :
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 103 -->
 
 - numérateur : nombre de saisines traitées par an (*) ;
 
@@ -3936,7 +3842,6 @@ L’année 2019 avait été marquée par une hausse significative du nombre de s
 Contre toute attente, le nombre d’alertes traitées a nettement diminué en 2020 (61  705 alertes contre 74 302 en 2019). Plusieurs affaires médiatiques liées notamment à l’épidémie du Covid ou encore à certains événements ou propos polémiques ont très vite fait monter le nombre d’alertes en début d’année. La fin de l’année 2020 a été marquée par la multiplication de petites affaires, tout comme le début de l’année 2021, qui n’ont pas donné lieu chacune à un grand nombre de saisines malgré la mise en ligne du nouveau formulaire et sa mise en avant sur le site du CSA.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 La crise sanitaire semble avoir un effet sur cette diminution. Si les communautés touchées semblent réagir massivement sur les réseaux sociaux, elles ne vont pas systématiquement jusqu’à déposer une saisine officielle. Comme en 2020, le nombre d’alertes a diminué tandis que le nombre de dossiers instruits a augmenté, puisque le nombre moyen de saisines individuelles par dossier (un dossier correspondant à une séquence nécessitant instruction par les services du Conseil) a significativement baissé. La diminution observée de l’indicateur est donc trompeuse, puisque le niveau d’activité et l’efficience se sont au contraire inscrits à la hausse.
 
@@ -3961,7 +3866,6 @@ Ce contexte de sollicitation massive du service des relations avec les publics, 
 Les actions organisationnelles et techniques conduites par le SRP pour l’accompagnement de cette progression continue des demandes reçues conduisent à redéfinir la prévision 2021 à un niveau de 1  800 sollicitations électroniques traitées/an/ETP, de 1850 en 2022, et de 1900 en 2023.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 105 -->
 
 ### INDICATEUR 1.2 – Nombre de déclarations de responsables publics contrôlées par la HATVP
 
@@ -4008,7 +3912,6 @@ Aucune élection n’est à ce jour prévue en 2023. La Haute Autorité s’atta
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -4057,7 +3960,6 @@ Source des données  : les données sont fournies par le secrétariat général
 Modalités de calcul : le délai court à compter de la date à laquelle la CNCTR reçoit un dossier de réclamation complet, comportant les informations permettant à la CNCTR d’effectuer les vérifications légales (ce mode de computation s’inspire des dispositions de l’article L. 114-5 du code des relations entre le public et l’administration).
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 107 -->
 
 Haute Autorité pour la transparence de la vie publique (HATVP)
 
@@ -4108,7 +4010,6 @@ Afin d’améliorer cet indicateur, plusieurs axes de travail ont été identifi
 - l’amélioration des processus et outils de coopération entre autorités européennes de protection des données personnelles, en lien avec la Commission européenne.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Dans la mesure où ces axes de travail ne produiront leurs effets qu’à compter de l’année 2022, la prévision 2021 est revue à 150 jours calendaires pour le sous-indicateur « Délai moyen de première réponse aux saisines reçues par le service des plaintes de la CNIL ». La prévision 2022 (100 jours) et la cible 2023 (90 jours) sont maintenues.
 
@@ -4137,7 +4038,6 @@ Enfin, la fixation d’une cible à 40 jours pour l’année 2023 paraît égale
 Le CCNE a réduit considérablement les délais d’instruction de certains dossiers liés au contexte de la crise sanitaire en 2021.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 109 -->
 
 Pour les années 2022 et 2023 il poursuivra ses efforts de réduction des délais d’instruction même en dehors d’un contexte d’urgence.
 
@@ -4186,7 +4086,6 @@ Sources des données : les données sont issues de l’application métier utili
 Modalités de calcul : somme des vérifications conduites sur l’année considérée.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4231,7 +4130,6 @@ Le cycle de production des rapports du CGLPL s’étend sur plusieurs mois à la
 - une période de traitement des réponses aux observations aboutissant à un rapport définitif ;
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 111 -->
 
 - un temps d’échange avec le Gouvernement permettant la publication du rapport définitif accompagné des observations des ministres concernés s’ils en ont produites.
 
@@ -4286,7 +4184,6 @@ Sources des données les données sont fournies par la direction du réseau et d
 Modalités de calcul : une requête ciblée sur AGORA permet de recenser tous les jugements rendus au cours de l’année écoulée pour lesquels l’Institution a présenté des observations en justice (quelle que soit l’année au cours de laquelle ces observations ont été présentées et quel que soit le degré de juridiction). On décompte ensuite, parmi ces jugements, ceux qui confirment les observations de l’Institution, pour en déduire un  ratio d’efficacité.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Commission nationale de l’informatique et des libertés (CNIL)
 
@@ -4317,7 +4214,6 @@ Cette effectivité doit être considérée au regard, d’une part, de la qualit
 La prévision 2022 et la cible 2023 sont maintenues à 90 % de suivi effectif des mises en demeure adressées aux responsables de traitement.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 113 -->
 
 ### OBJECTIF
 
@@ -4342,7 +4238,6 @@ Créé par la loi du 17 janvier 1989, le Conseil supérieur de l’audiovisuel (
 Il a également pour missions de veiller à l’accessibilité des programmes de la télévision aux personnes souffrant d'un handicap auditif ou visuel ; de veiller à la représentation de la diversité de la société française dans les médias ; de contribuer aux actions en faveur de la protection de la santé, etc. Pour toutes ces missions, le Conseil procède régulièrement à la publication d’avis, de rapports, d’études, et formule chaque année des propositions d’évolution de la législation et de la réglementation du secteur de l’audiovisuel. En intervenant publiquement par la voix de ses représentants lors d’événements nationaux et internationaux, il contribue à la visibilité des grands enjeux liés au secteur de l’audiovisuel et à l’animation du débat public sur ces thèmes.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 2.1 – Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public
 
@@ -4412,7 +4307,6 @@ La contribution du CSA au débat public revêt différentes formes :
 Modalités de calcul  : du 1er janvier au 31 décembre de  l’année N, nombre de rapports et études publiés, nombre d’interventions du Président et des membres du CSA devant les commissions parlementaires et nombre de modifications proposées.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 115 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4449,7 +4343,6 @@ La prévision pour l’ensemble de l’année avait été fixée à 20 publicati
 La CNCDH poursuit donc sur la dynamique de l’année 2020 avec un rythme de travail et de publications très soutenu.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Au plan national, le premier semestre de l’année 2021 a été marqué par une forte activité dans l’accomplissement de la mission de conseil aux pouvoirs publics, puisque l’assemblée plénière a déjà adopté 14 avis ou déclarations. La CNCDH a notamment adopté :
 
@@ -4476,7 +4369,6 @@ La CNCDH a noué un partenariat avec la Fondation pour la mémoire de l’esclav
 Au plan international, l’activité de la CNCDH a également été très intense. Aux Nations unies, elle a préparé l’examen de la France par différents comités (Comité des droits de l’homme, Comité des droits des personnes handicapées, Comité sur les droits économiques, sociaux et culturels). Dans ce cadre, la CNCDH a pu envoyer une contribution écrite aux Comités afin de leur faire part de ses observations quant à l’effectivité des droits en  France, ou intervenir en tant que conseil auprès du gouvernement dans la préparation des rapports pour ces examens.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 117 -->
 
 Par ailleurs, en vertu des engagement pris à la Conférence de Bruxelles, la CNCDH est étroitement associée au circuit de l’exécution des arrêts européens, et le ministère des Affaires étrangères saisit de façon systématique la CNCDH, soit pour recueillir ses observations sur les bilans d’exécution que déposera le gouvernement devant le Comité des ministres, soit pour recueillir ses suggestions sur les plans d’exécutions envisagés.
 
@@ -4521,7 +4413,6 @@ La prévision actualisée 2021 (67) est en très légère diminution par rapport
 La prévision 2022 est estimée sur la base d’une moyenne des réalisations constatées depuis 2016 et de la prévision actualisée 2021.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Les ratios indiqués pour 2022 et 2023 ne prennent pas en compte le potentiel d’évolution lié au projet de création de l’ARCOM au 1er janvier 2022, qui verra la fusion des deux entités CSA-HADOPI.
 
@@ -4550,7 +4441,6 @@ L’optimisation de la gestion des fonctions support est une préoccupation maje
 Concernant la fonction « ressources humaines », le maintien d’un faible nombre de personnes affectées à la gestion des personnels est à rapprocher de l’augmentation continue et importante des effectifs des personnels de la CNIL. La stabilité des effectifs chargés de la gestion, au cours de cette période, a été possible à la fois par la qualité des personnels recrutés, et par la recherche systématique des processus de gestion et des outils les mieux adaptés. Un emploi supplémentaire permanent en charge des recrutements a été alloué au SRH sur les 20 emplois accordés à la CNIL en 2021, ce qui permettra de gérer les quelque 100 mouvements annuels.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 119 -->
 
 Enfin, la CNIL poursuit les efforts entrepris pour se conformer à la loi du 10 juillet 1987 en faveur de l’emploi des travailleurs handicapés.
 
@@ -4617,7 +4507,6 @@ Le renouvellement du parc informatique de l’institution sera entièrement dép
 Par ailleurs, les solutions de télétravail ayant été développées depuis plusieurs années au sein du Défenseur des droits, aucune charge supplémentaire n’est à envisager dans les années à venir.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Par conséquent, les dépenses bureautiques propres de l’institution, valorisation des dépenses de masse salariale comprise devraient s’élever, en 2021 comme en 2022 à 250€ par poste de travail.
 
@@ -4657,7 +4546,6 @@ Le ratio est ainsi revu à 1 600€ par poste de travail pour l’année 2021, 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 121 -->
 
 Précisions méthodologiques
 
@@ -4714,7 +4602,6 @@ Sources des données : les données sont fournies par la direction de l’admin
 Modalités de calcul  : Les résultats sont obtenus à partir du quotient suivant :
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 - Numérateur : effectif gérant (ETPE) : 11,4
 
@@ -4769,7 +4656,6 @@ Le ratio effectifs gérants/effectifs gérés devraient donc être quasi stable 
 Les ratios indiqués pour 2022 et 2023 ne prennent pas en compte le potentiel d’évolution lié au projet de création de l’ARCOM au 1er janvier 2022, qui verra la fusion des deux entités CSA-HADOPI.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection des droits et libertés Programme n° 308 123 -->
 
 ### Commission nationale de l’informatique et des libertés
 
@@ -4829,7 +4715,6 @@ Modalités de calcul : les résultats sont obtenus à partir du quotient suivant
 - dénominateur : ETPT totaux.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4864,7 +4749,6 @@ Elle conduit par ailleurs des actions de sensibilisation des agents, en lien ave
 Pour illustration, la CNIL qui a porté le total des bénéficiaires de ce dispositif à 7 agents en 2021 (6 femmes et 1 homme) souhaite poursuivre ses efforts. C’est pourquoi elle affiche une augmentation du ratio à 3,2  % en 2022 (6 femmes et 2 hommes) et 3,5 % en 2023 (6 femmes et 3 hommes), malgré la hausse continue des effectifs.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection des droits et libertés Programme n° 308 125 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4903,7 +4787,6 @@ Pour illustration, la CNIL qui a porté le total des bénéficiaires de ce dispo
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Protection des droits et libertés Programme n° 308 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4940,7 +4823,6 @@ Pour illustration, la CNIL qui a porté le total des bénéficiaires de ce dispo
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection des droits et libertés Programme n° 308 127 -->
 
 <!-- tableau id=p127-t226 pages=127 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4962,7 +4844,6 @@ Pour illustration, la CNIL qui a porté le total des bénéficiaires de ce dispo
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4985,7 +4866,6 @@ Pour illustration, la CNIL qui a porté le total des bénéficiaires de ce dispo
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -5023,7 +4903,6 @@ Les crédits de titre 2 font l'objet d'un transfert entrant de 2 ETPT et de 165 
 Les crédits hors titre 2 font l'objet d'un transfert entrant à hauteur de 8 301 469 € en AE et en CP en provenance du programme 334 « Livre et industries culturelles » en vue de la fusion entre le CSA et l'Hadopi pour créer l'ARCOM au 1er janvier 2022.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 131 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -5076,7 +4955,6 @@ Le schéma d'emplois pour 2022 est de +30 ETP et correspond aux éléments suiva
 - la création de 1 ETP au Comité national consultatif d'éthique pour renforcer ses effectifs dans le cadre de l'adoption et de la mise en œuvre de la nouvelle loi de bioéthique du 2 août 2021.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5116,7 +4994,6 @@ Le schéma d'emplois pour 2022 est de +30 ETP et correspond aux éléments suiva
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 133 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -5147,7 +5024,6 @@ Les indicateurs de gestion des ressources humaines sont présentés dans le vole
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le montant de la cotisation employeur au compte d'affectation spéciale (CAS) "Pensions" est de 4 384 932  € au titre des personnels civils (taux de cotisation de 74,6 %) et de 274 671 € au titre des personnels militaires (taux de cotisation de 126,07 %) qui concerne le Contrôleur général des lieux de privation de liberté ainsi que la Commission nationale de contrôle des techniques de renseignement.
 
@@ -5197,7 +5073,6 @@ La catégorie « Débasage de dépenses au profil atypique » correspond aux �
 - mesures de restructuration (0,26 M€).
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 135 -->
 
 L'impact du schéma d'emplois de l'année 2021 s'élève à 0,84 M€ et correspond à l'effet extension en année pleine des entrées et sorties intervenues en 2021 sur l'année 2022.
 
@@ -5242,7 +5117,6 @@ S'agissant des catégories B, la faiblesse des flux fait que la comparaison entr
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le montant des mesures catégorielles est de 205 403 € pour 2022 et comprend notamment la continuation de la mise en œuvre de mesures de résorption des écarts de rémunérations femmes/hommes.
 
@@ -5263,7 +5137,6 @@ Le montant des mesures catégorielles est de 205 403 € pour 2022 et comprend 
 Le montant global de l'action sociale relative au programme 308 s'élève à 251 500 € et est composé majoritairement des dépenses concernant la restauration collective pour un montant de 181 500 € pour 302 agents.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 137 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5303,7 +5176,6 @@ La prévision des engagements non couverts par des paiements au 31 décembre 202
 L'écart entre AE et CP résulte du réengagement pour trois années en 2021 du bail des locaux du CGLPL.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5329,7 +5201,6 @@ En complément de sa mission de régulateur de la protection des données person
 La régulation des données personnelles portée par la CNIL se veut donc équilibrée dans son architecture, reposant sur deux piliers d’importance égale : en amont, l’accompagnement des opérateurs avec le développement d’instruments de sécurité juridique, d’actions et d’outils sectoriels d’accompagnement (packs de conformité, certification, codes de conduite, référentiels, service dédié à l’accompagnement des délégués à la protection des données) ; en aval, le contrôle de la mise en œuvre des traitements, à travers la gestion des plaintes, les enquêtes et les sanctions.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 139 -->
 
 <!-- tableau id=p139-t173 pages=139 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5365,7 +5236,6 @@ La commission développe également de nouveaux téléservices (désignation de 
 La CNIL poursuit également ses missions de conseil et d’expertise de haut niveau sur les matières technologiques et juridiques. Ce dernier point constitue un enjeu primordial pour la CNIL. En effet, elle est saisie sur toute disposition de projet de loi ou de décret relatifs à la protection des données à caractère personnel, et ses avis peuvent avoir un impact important tant au niveau sociétal que médiatique.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Les dépenses liées aux missions de veille, au respect du RGPD et de la Loi Informatique et Libertés (0,5 M€ en AE et CP)
 
@@ -5394,7 +5264,6 @@ La CNIL poursuit la modernisation de son infrastructure informatique. La géné
 Les dépenses d’investissement prévues s'élevant à 0,18 M€ 2022.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 141 -->
 
 ### DÉPENSES D'INTERVENTION
 
@@ -5428,7 +5297,6 @@ Le Conseil s’assure du respect des lois et de la réglementation par tous les 
 La loi n° 2013-1028 du 15 novembre 2013 a redonné au Conseil le pouvoir de nomination des présidents des sociétés France Télévisions, Radio France et France Médias Monde. Ces nominations font l'objet d'une décision motivée se fondant sur des critères de compétence et d'expérience. Les candidatures sont présentées au CSA et évaluées par ce dernier sur la base d'un projet stratégique. Par ailleurs, le Conseil est chargé du contrôle de l’application du cahier des charges des sociétés nationales de programme et émet des avis sur le suivi d’exécution de leurs contrats d’objectifs et de moyens.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Émettre des avis sur l'ensemble des activités relevant de sa compétence
 
@@ -5465,7 +5333,6 @@ Les travaux d’élaboration détaillée du premier budget de la nouvelle autori
 Le budget traduira la poursuite des missions historiques du CSA et de l'Hadopi, fusionnés dans l’ARCOM, ainsi que la mise en œuvre des nouvelles missions de supervision des plateformes, des réseaux sociaux et des sites de partage de vidéos, notamment en matière de lutte contre les contenus haineux et contre les sites internet qui tirent un profit commercial de la contrefaçon en violation des droits des créateurs.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 143 -->
 
 Pour ses dépenses de fonctionnement, le CSA fait réaliser tous les quatre ans une campagne audiovisuelle de sensibilisation à la protection des jeunes publics. Cette dépense cyclique relative à la conception, la réalisation et la mise à disposition de films est prévue en 2022 pour un montant d’environ 0,2 M€. L’ARCOM poursuivra par ailleurs la politique de mutualisation et de rationalisation des achats tout en maintenant un haut niveau d’investissement et de maintenance informatiques, que ce soit pour les directions « métiers » ou les fonctions supports. A noter que le profil de dépenses en fonctionnement présentera un caractère atypique puisque l’emménagement des équipes de l’Hadopi sur le site du CSA devrait intervenir dans le courant du premier semestre 2022.
 
@@ -5491,7 +5358,6 @@ Le CGLPL a pour mission de s’assurer du respect des droits fondamentaux des pe
 Le Contrôleur général peut être saisi par le Premier ministre, les membres du Gouvernement, les membres du Parlement, et diverses autorités administratives indépendantes. Toute personne physique ou personne morale s’étant donné pour objet le respect des droits fondamentaux, ainsi que toute personne privée de liberté elle-même, peut porter à sa connaissance des faits ou des situations susceptibles de relever de sa compétence. Il peut enfin se saisir de sa propre initiative. Le courrier adressé par les personnes détenues au Contrôleur général n'est pas soumis au contrôle de l'administration pénitentiaire.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Dans son domaine de compétences, le Contrôleur général émet des avis, formule des recommandations et peut proposer au Gouvernement la modification des textes de lois et règlements applicables. Il remet chaque année un rapport d’activité au Président de la République, au Premier ministre et au Parlement. Ce rapport est rendu public.
 
@@ -5530,7 +5396,6 @@ Les prévisions de dépenses en crédits de paiements se répartissent en trois
 - le fonctionnement courant de l’institution (entretien immobilier, fluides, informatique, réseaux, documentation, gratifications des stagiaires, action sociale, communication) pour un montant de 0,4 M€ incluant les dépenses de communication (à hauteur de 70 k€). Les dépenses de nouvelles technologies constituent un poste de dépenses de plus en plus important. La modernisation du site internet de l’institution est prévue en 2022.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 145 -->
 
 ### ACTION 3,4 %
 
@@ -5570,7 +5435,6 @@ Le CCNE organise chaque année une conférence publique sur les questions d'éth
 Les missions du CCNE ont été complétées par la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique. Avant tout projet de réforme sur les problèmes éthiques et les questions de société soulevées par les progrès de la connaissance dans les domaines de la biologie, de la médecine et de la santé, le CCNE initie l’organisation d’un débat public, sous forme d’états généraux, réunissant des conférences de citoyens choisis de manière à représenter la société dans sa diversité. A la suite du débat public, le comité établit un rapport qu'il présente devant l'Office parlementaire d'évaluation des choix scientifiques et technologiques. En l'absence de projet de réforme, le Comité est tenu d'organiser des états généraux de la bioéthique au moins une fois tous les cinq ans.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Par ailleurs, le CCNE établit et rend public un rapport annuel d'activités qui est remis au Président de la République et au Parlement. Ce rapport est étendu aux domaines de compétences de l'Agence de biomédecine et aux neurosciences. Il doit en particulier faire la synthèse des rapports d'activités que lui adressent chaque année les espaces de réflexion éthiques régionaux et interrégionaux créés par l'arrêté du 4 janvier 2012 relatif à la constitution, à la composition et au fonctionnement de ces espaces.
 
@@ -5609,7 +5473,6 @@ La CNCDH est également rapporteur national indépendant:
 Depuis 1988, elle décerne chaque année le « Prix des droits de l’homme de la République française – Liberté – Égalité – Fraternité ».
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 147 -->
 
 <!-- tableau id=p147-t150 pages=147 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5652,7 +5515,6 @@ L'organisation de la remise du « Prix des Droits de l’Homme de la Républiqu
 Les dépenses d'intervention figurant sur cette action correspondent à la remise de cinq « Prix des Droits de l’Homme de la République française – Liberté – Égalité – Fraternité » par la CNCDH (70 000 € de subvention répartis, soit 14 000 € par prix). Depuis 1988, la CNCDH remet chaque année ce Prix qui vise à récompenser les projets menés en faveur des droits de l’Homme.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 20,8 %
 
@@ -5682,7 +5544,6 @@ Pour traiter les réclamations individuelles qui lui sont soumises, l'institutio
 L'institution dispose d’une gamme importante d’outils juridiques pour régler les difficultés portées à sa connaissance, soit par la voie du règlement amiable, soit en soutenant une démarche de sanction administrative (saisine des autorités aux fins de poursuites disciplinaires ou de sanction administrative), ou judiciaire (dénonciation de certaines infractions au ministère public, présentation d’observations devant les juridictions).
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 149 -->
 
 Par ailleurs, au titre de la promotion de l’égalité et de l’accès aux droits, elle peut engager toute initiative de nature à assurer la prévention d’actes ou de comportements portant atteinte au respect des droits et des libertés individuelles ou à l’égalité de traitement (actions de communication, instauration de partenariats, développement d’études ou propositions d’évolution de la législation et de la règlementation).
 
@@ -5717,7 +5578,6 @@ La répartition prévisionnelle des crédits, pour 2022, se décline ainsi :
 - 0,8 M€ en AE et en CP consacrés au pilotage des système d’information et des outils internet de l’institution. Ces derniers nécessitent en effet des maintenances et des développements évolutifs. Par ailleurs, l’année 2022 sera consacrée à une réflexion autour de la refonte du système Internet de l’institution avec pour objectif de le rendre plus accessible et plus visible par tous les publics ;
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - 1,3 M€ en AE et en CP pour couvrir les dépenses résiduelles de fonctionnement courant, non mutualisées avec les services du Premier ministre. Il s’agit notamment de la gestion de la plateforme téléphonique généraliste (numéro 09 69 39 00 00), du service courrier, de la gratification des stagiaires ou encore des remboursements de mise à disposition d’agents de droit privé. En 2022, 0,5 M€ seront dédiés au bon fonctionnement de la plateforme anti-discriminations (0,35 M€ pour le financement de la plateforme téléphonique – numéro court 3928 – et 0,1 M€ de fonctionnement courant notamment pour l’interface numérique et le tchat).
 
@@ -5751,7 +5611,6 @@ Depuis le 1er juillet 2017, elle a également pour mission la gestion du répert
 Ce répertoire vise à renforcer la transparence du processus d’élaboration des normes, indispensable à la restauration de la confiance des citoyens dans leurs responsables publics. Il apporte également davantage de sécurité pour les responsables publics dans leurs relations avec les représentants d’intérêts.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 151 -->
 
 La loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique confie enfin à la Haute Autorité, depuis le 1er février 2020, le contrôle des allers-retours des agents publics (pour les trois fonctions publiques) entre le secteur public et le secteur privé (pantouflage, rétro-pantouflage et cumul d’activités). Ce contrôle est obligatoire pour un certain nombre d’emplois dont le niveau hiérarchique ou la nature des fonctions le justifient et dont la liste a été fixée par le décret n° 2020-69 du 30 janvier 2020 relatif aux contrôles déontologiques dans la fonction publique. La Haute Autorité peut par ailleurs être saisie pour avis pour tous les autres emplois lorsque le contrôle exercé au niveau local par l’autorité hiérarchique ou le référent déontologue n’a pas permis de lever les doutes sur une situation.
 
@@ -5798,7 +5657,6 @@ La dotation pour 2022 intègre une augmentation des ressources à hauteur de 0,7
 Les crédits hors titre 2 de la Haute autorité pour la transparence de la vie publique s’élèvent à 3,2  M€ en AE et 3,3 M€ en CP. Ces crédits recouvriront principalement des dépenses de fonctionnement.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -5846,7 +5704,6 @@ La loi n° 2015-912 du 24 juillet 2015 relative au renseignement a remplacé la 
 Les crédits hors titre 2 de la Commission nationale de contrôle des techniques de renseignement (CNCTR) sont constitués uniquement de dépenses de fonctionnement et s'élèvent à près de 0,4 M€ en AE et CP.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 153 -->
 
 Ils se répartissent ainsi :
 
@@ -5890,7 +5747,6 @@ La Commission du secret de la défense nationale (CSDN), créée par la loi n° 
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -5909,7 +5765,6 @@ En PLF 2022, la CSDN bénéficie d'une enveloppe supplémentaire afin de renouve
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5950,7 +5805,6 @@ Pour coordonner efficacement l’ensemble de ces manifestations et les dépenses
 En reconduisant l'expérience concluante de la présidence française de 2008, il a été décidé que le SGPFUE serait placé sous l’autorité du Premier ministre, ce qui souligne son caractère interministériel et son importance au sein de l’action du Gouvernement. Ce choix donne plus de visibilité et de transparence dans l’autorisation parlementaire puis dans l’exécution budgétaire et facilite les économies d’échelle. Il est conforme à l’esprit de la LOLF, et avait fait l’objet d’une appréciation positive par la Cour des comptes à l’issue de la présidence de 2008.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 Présidence française du Conseil de l'Union européenne en 2022 PRÉSENTATION STRATÉGIQUE Programme n° 359 157 -->
 
 Le succès de la présidence française en 2022 est d’autant plus crucial que plusieurs textes d'importance capitale pour l'Union européenne vont être débattus et adoptés pendant son mandat. Il s'agit d‘actes faisant partie des six initiatives clés de la Commission européenne, à savoir : le Pacte vert européen, une Europe adaptée à l'ère du numérique, une économie au service des personnes, une Europe plus forte sur la scène internationale, la promotion du mode de vie européen et un nouvel élan pour la démocratie européenne. Enfin, la clôture de la Conférence pour l'avenir de l'Europe est prévue au cours de la présidence française.
 
@@ -5969,7 +5823,6 @@ La présidence tournante offre à l’État-membre la possibilité de laisser so
 ### INDICATEUR 2.2 Coût par participant
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6004,7 +5857,6 @@ Par ailleurs, sur la base des estimations faites par la présidence allemande, l
 Les émissions totales liées aux réunions en France métropolitaine sont donc évaluées à 71 250 tonnes, auxquelles il faut ajouter 750 tonnes pour trois réunions outre-mer.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2022 Présidence française du Conseil de l'Union européenne en 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 359 159 -->
 
 ### OBJECTIF
 
@@ -6057,7 +5909,6 @@ Le périmètre retenu est celui des réunions ministérielles informelles et con
 Le nombre de participants n’est pas connu avec précision pour tous les événements mais est estimé à 20  750.  Pour un budget de 39,7 M€, le coût moyen par participant s’élève à 1 913 €.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6086,7 +5937,6 @@ Le nombre de participants n’est pas connu avec précision pour tous les évén
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2022 Présidence française du Conseil de l'Union européenne en 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 359 161 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6113,7 +5963,6 @@ Le nombre de participants n’est pas connu avec précision pour tous les évén
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p162-t226 pages=162 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6129,7 +5978,6 @@ Le nombre de participants n’est pas connu avec précision pour tous les évén
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2022 Présidence française du Conseil de l'Union européenne en 2022 JUSTIFICATION AU PREMIER EURO Programme n° 359 163 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6149,7 +5997,6 @@ Le nombre de participants n’est pas connu avec précision pour tous les évén
 La ventilation ci-dessous des crédits par ministère gestionnaire reflète la programmation du programme 359 au 31 août 2021 et est susceptible de modifications ultérieures en fonction des ajustements du programme de la présidence.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
@@ -6193,7 +6040,6 @@ Par ailleurs, les ministères des armées et de l’intérieur mettront à dispo
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2022 Présidence française du Conseil de l'Union européenne en 2022 JUSTIFICATION AU PREMIER EURO Programme n° 359 165 -->
 
 <!-- tableau id=p165-t141 pages=165 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -6243,7 +6089,6 @@ Les crédits de personnel inscrits sans emploi sur le programme 359 ont vocation
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6270,7 +6115,6 @@ Les crédits de personnel inscrits sans emploi sur le programme 359 ont vocation
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2022 Présidence française du Conseil de l'Union européenne en 2022 JUSTIFICATION AU PREMIER EURO Programme n° 359 167 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6315,7 +6159,6 @@ Les crédits de paiement demandés (37,7 M€) permettront de solder les restes
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Cette action regroupe les crédits destinés au financement des manifestations correspondant à des initiatives particulières de la France pendant son semestre de présidence proposées par les différents ministères et labellisées « Présidence française de l’Union européenne ». Il inclut également les réunions avec les pays tiers qui ne sont pas imposées par le calendrier européen.
 
@@ -6359,7 +6202,6 @@ Compte tenu du déroulement d’un grand nombre d’évènements au premier trim
 Les crédits de paiement demandés (16,3 M€) permettront de solder les restes à payer à fin 2021 et de couvrir les paiements résiduels de 2022.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2022 Présidence française du Conseil de l'Union européenne en 2022 JUSTIFICATION AU PREMIER EURO Programme n° 359 169 -->
 
 <!-- tableau id=p169-t160 pages=169 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

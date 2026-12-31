@@ -75,7 +75,6 @@ L’évolution spontanée des recettes fiscales nettes s’est ainsi avérée ne
 Le repli spontané des recettes fiscales nettes résulte notamment de celui de l’impôt sur le revenu (-0,6%) et de l’impôt sur les sociétés (-0,2 %). La TVA nette a spontanément peu progressé (0,9 %), du fait d’une hausse modérée de la demande intérieure, d’une désinflation rapide et d’une hausse des remboursements de crédits de TVA.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Des hausses d’impôt dont l’impact vient compenser la diminution spontanée des recettes
 
@@ -138,7 +137,6 @@ Après un exercice 2023 déjà marqué par un écart négatif significatif entre
 [^3]: 3 Loi du 29 décembre 2023 de finances pour 2024. 4 Loi du 6 décembre 2024 de fin de gestion pour 2024.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t146 pages=12 -->
 - **Titre** : Tableau n° 1 :  prévision et exécution des recettes fiscales nettes de l’État en 2024 (en Md€)
@@ -292,7 +290,6 @@ Source : Cour des comptes d’après direction du budget Nota bene : le montant 
 Ce léger ressaut est nourri par l’évolution positive des recettes d’impôt sur les sociétés (+0,6 Md€, soit + 1,1 %), de TVA (+ 1,6 Md€, soit 1,7 %) et des autres recettes fiscales (+ 2 Md€, soit + 3,1 %). En revanche, les recettes d’impôt sur le revenu (- 0,6 Md€, soit
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 - 0,7 %) et de la fraction « produits énergétiques » de l’accise sur les énergies (- 0,8 Md€, soit - 4,8 %) sont en baisse.
 
@@ -330,7 +327,6 @@ UNE LÉGÈRE AUGMENTATION DES ENCAISSEMENTS EN 2024 PORTÉE PAR DES HAUSSES D’
 Source : Cour des comptes d’après direction du budget
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### I - Une diminution spontanée des recettes fiscales nettes de 0,2 % en 2024, en dépit d’une hausse du PIB en valeur de 3,5 %
 
@@ -392,7 +388,6 @@ Au total et au-delà de ces aspects techniques, la période récente montre les 
 [^8]: 8 Source : évaluation préalable des articles du PLF pour 2024. 9 Le salaire moyen par tête (SMPT) nominal a augmenté de 4,1 % dans les branches marchandes non agricoles (BMNA) et de 4,1 % dans les administrations publiques (APU) en 2023 (données Insee). 10 Le SMPT réel a reculé de 0,8 % dans les BMNA et de 0,7 % dans les APU en 2023 (données Insee). 11 Le SMPT nominal a augmenté de 2,8 % dans les BMNA et de 3,8 % dans les APU en 2024 (données Insee).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : schéma simplifié des effets retardés sur l’impôt sur les revenus salariaux payé par les contribuables en 2024
 
@@ -430,7 +425,6 @@ La TVA ne progresse que faiblement à législation inchangée en 2024 (+0,9 %). 
 [^17]: 17 Le total des acomptes est stable par rapport à 2023, à 63,1 Md€. 18 L. Bach, Faibles recettes de l’impôt sur les sociétés : qui aurait pu prédire ?, Institut des politiques publiques, novembre 2024. 19 L’indice des prix à la consommation des produits pétroliers a reculé de 4,7 % en moyenne annuelle en 2024. 20 L’indice des prix à la consommation a augmenté de 2,0 % en 2024, après 4,9 % en 2023 (donnée Insee). 21 Entre 2023 et 2024, les remboursements de crédit de TVA ont crû de 74,0 Md€ à 75,2 Md€ (+1,7%). Cette évolution est très inférieure à celle des demandes de remboursements de crédits de TVA déposées par les entreprises (+ 7,4 % selon les dernières données disponibles), du fait de l’analyse de leur conformité par rapport à la législation fiscale conduite par les services de la DGFiP qui peut conduire à une réduction des montants effectivement remboursés, liés au rejet partiel ou total de certaines demandes ou à un différé de traitement budgétaire. 22 Entre 2023 et 2024, les recettes brutes de TVA, tous bénéficiaires confondus (y compris les montants transférés aux collectivités territoriales, à la sécurité sociale et à l’audiovisuel public) ont augmenté de 286 à 289,2 Md€ (+1,1 %).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Enfin, les autres recettes fiscales nettes ont reculé spontanément de 1,6 %. En particulier, les droits de mutation à titre gratuit ont baissé, à législation inchangée, de 0,3 %, après avoir progressé de 14,1 % en 2023. Cette évolution traduit notamment le retour à la normale des droits de succession (-3,9 %). Après le bond observé en 2023 sous le double effet retardé du dynamisme de la valeur du patrimoine immobilier des ménages et de la mortalité observés en 2022, ils ont fléchi en 2024 en raison de la contraction du marché immobilier en 2023 et 2024 et de la baisse de la mortalité en 2023.
 
@@ -501,7 +495,6 @@ En 2024, les mesures de transfert de TVA subissent peu d’évolutions et se mai
 [^25]: 25 L’augmentation de la part affectée est particulièrement significative en 2019 (transfert de TVA de 31,2 Md€ en contrepartie de l’augmentation des allègements de cotisations sociales et de l’affectation à l’État d’une partie des prélèvements sociaux sur les revenus du capital), et en 2021 (transferts de TVA de 9,7 Md€ aux régions afin de compenser le manque à gagner, pour celles-ci, de la baisse de leur CVAE, et de 23 Md€ aux départements et aux établissements publics de coopération intercommunale afin, d’une part, de financer la suppression de la taxe d’habitation sur les résidences principales et, d’autre part, de compenser la réaffectation des recettes de la taxe foncière sur les propriétés bâties aux communes). 26 Loi de finances rectificative pour 2022. 27 Article 162 de la loi de finances pour 2024. 28 Cour des comptes, Le budget de l’État en 2022. Résultats et gestion, avril 2023.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Ces mesures de transfert ont engendré, parallèlement, une baisse très significative de la part de la TVA dans les recettes fiscales nettes de l’État à partir de l’exercice 2019, cette part s’élevant aujourd’hui à 30 %, contre 53 % en 2018. En miroir de cette décrue de la TVA, l’IS (18 % des recettes fiscales nettes de l’État en 2024, contre 9 % en 2018) et les autres recettes fiscales (21 % des recettes fiscales nettes de l’État en 2024, contre 8 % en 2018) obéissent à une trajectoire ascendante.
 
@@ -561,7 +554,6 @@ Enfin, après que les compensations aux collectivités territoriales en contrepa
 [^31]: 31 XI de l’article 133 de la loi de finances pour 2024. 32 Le montant de 0,5 Md€ correspond intégralement à un ajustement technique qui vise à conserver des évolutions spontanées de TVA par sous-secteur équivalentes. En effet, les transferts de TVA étant des fractions, et les mesures nouvelles étant affectées en première approche à l’État, un ajustement de la répartition de l’effet des mesures nouvelles par sous-secteur est opéré.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### III - Des hausses d’impôts qui jouent positivement sur les recettes fiscales nettes
 
@@ -625,7 +617,6 @@ UNE LÉGÈRE AUGMENTATION DES ENCAISSEMENTS EN 2024 PORTÉE PAR DES HAUSSES D’
 Les mesures nouvelles issues de la loi de finances ou de la loi de financement de la sécurité sociale pour 2024, et ayant eu une incidence sur les recettes fiscales en 2024, sont au nombre de six.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La suppression progressive des boucliers tarifaires sur les gaz naturels et sur l’électricité35 s’est traduite par une hausse des tarifs normaux de la fraction « gaz naturels » (ex-TICGN) de l’accise sur les énergies, de 8 € par mégawattheure36, à compter du 1er janvier 2024, et de la fraction « électricité » de cette accise, de 20 € par mégawattheure37, à compter du 1er février 2024. Elle augmente les recettes fiscales de 5,9 Md€ en 2024.
 
@@ -664,7 +655,6 @@ La multiplication, au cours des derniers exercices, des mesures portant sur les 
 [^44]: 44 Rapport général n° 144 (2024-2025) du Sénat, tome II, fascicule 1, déposé le 21 novembre 2024. 45 L’annexe Voies et Moyens au PLF 2024 comporte cependant, au paragraphe « autres taxes intérieures », un tableau détaillant les prévisions (au titre des années N et N+1) et l’exécution (au titre de l’année N-1), des composantes électricité et gaz naturels de l’accise sur les énergies.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 La création de l’accise sur les énergies
 
@@ -715,7 +705,6 @@ Cet écart de - 22,8 Md€ par rapport à la loi de finances initiale dépasse c
 Depuis cinq ans, dans l’ensemble, les écarts entre l’exécution et la prévision des recettes fiscales nettes en loi de finances sont importants, sans toutefois de biais systématique dans les prévisions, à la hausse comme à la baisse, dans les prévisions ; après la chute observée en 2020, l’écart a été très favorable en 2021 et 2022, puis négatif au cours des deux dernières années, particulièrement en 2024. Cela rappelle le caractère exceptionnel de la période récente, marquée par la crise sanitaire, puis la sortie de confinement, la crise inflationniste et la forte hausse des taux d’intérêt. Un élément peut toutefois être souligné : alors qu’en 2023, la prévision s’était dégradée au fil des mois, affichant un écart particulièrement important par rapport à l’exécution en LFG (-2,3 %, cf. graphique n° 9), elle s’est améliorée au cours de l’année 2024, pour aboutir à un écart entre la LFG et l’exécution (+ 0,7%) d’une ampleur comparable à ceux constatés avant la crise sanitaire.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : révisions des recettes fiscales nettes entre l’exécution et la LFI d’une part et la LFR de fin d’année ou la LFG d’autre part (en %)
 
@@ -790,7 +779,6 @@ DES RECETTES FISCALES NETTES DE NOUVEAU TRÈS ÉLOIGNÉES DES PRÉVISIONS
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Source : Cour des comptes
 
@@ -849,7 +837,6 @@ L’écart supplémentaire enregistré en 2024 s’élève à - 13,6 Md€. Il s
 [^47]: 47 Pour rappel, le produit de la CRI avait été estimé, pour 2023, à 12,3 Md€ en LFI pour 2023, sur la base des prix de l’électricité d’août 2022, très élevés. Il avait été révisé à 3,7 Md€ en 2023 dans le PLF pour 2024 présenté en septembre 2023, puis à 2,7 Md€ en LFG. Il a finalement atteint 0,6 Md€ en 2023. 48 La masse salariale était attendue en hausse de 6,5 % dans les branches marchandes non agricoles en moyenne annuelle en 2023 dans le PLF pour 2024. Elle a finalement augmenté de 5,3 %.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Tableau n° 9 : décomposition de l’écart attribuable à l’année 2024 (hors déviation 2023)
 
@@ -929,7 +916,6 @@ Source : Cour des comptes
 [^50]: 50 L’élasticité était alors attendue à 0,2 en 2023. Elle a finalement atteint -0,1 en exécution. 51 La croissance spontanée des recettes fiscales nettes a été révisée à -0,4 % et l’élasticité, du fait d’une prévision de croissance du PIB en valeur inchangée par rapport au PLF pour 2025, à -0,1.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Le détail par impôt montre que l’effet de la révision spontanée se concentre sur trois grands prélèvements.
 
@@ -994,7 +980,6 @@ Les principales révisions concernent la contribution sur la rente inframarginal
 [^54]: 54 L. Bach, Faibles recettes de l’impôt sur les sociétés : qui aurait pu prédire ?, Institut des politiques publiques, novembre 2024. 55 Cour des comptes, La prévision des recettes fiscales de l’État entre 2014 et 2023, décembre 2024.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 *
 
@@ -1033,7 +1018,6 @@ Mais c’est surtout la traduction de l’environnement macroéconomique en rece
 [^58]: 58 Secrétariat permanent du HCFP, É. Dubois, G. Gilquin : Les prévisions macroéconomiques et de finances publiques du Gouvernement et leur réalisation, Note d’étude n° 2024 - 2, Septembre 2024. 59 Ces effets sont détaillés page 38. 60 L. Bach, Faibles recettes de l’impôt sur les sociétés : qui aurait pu prédire ?, Institut des politiques publiques, novembre 2024.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 - Le taux d’épargne des ménages a progressé sur l’année, alors qu’un repli était anticipé en 2024, ce qui a contribué à une composition de la croissance très différente, avec une contribution moins forte qu’attendu de la demande intérieure hors stocks et plus élevée, au contraire, de la demande publique et du commerce extérieur. L’écart entre la hausse prévue et réalisée de la consommation des ménages a atteint 0,9 point, bien au-delà de l’écart moyen entre les prévisions du Gouvernement et l’évolution observée, qui s’élève à 0,60 point sur la période 2004-2023 hors exercices 2009, 2020 et 202161.
 
@@ -1070,7 +1054,6 @@ La Cour formule les recommandations suivantes :
 ## Annexes
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t161 pages=46 -->
 - **Titre** : Annexe n° 1 :  suivi de la recommandation formulée au titre de l’exécution budgétaire 2023
@@ -1147,7 +1130,6 @@ ANNEXES
 Source : Cour des comptes d’après documents budgétaires
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : l’impôt sur les sociétés
 
@@ -1267,7 +1249,6 @@ ANNEXES
 Source : Cour des comptes d’après documents budgétaires
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : la fraction « produits énergétiques » de l’accise sur les énergies (ex-TICPE)
 

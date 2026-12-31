@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -79,7 +78,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Prévention de la délinquance et de la radicalisation
 
@@ -88,7 +86,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PRÉVENTION DE LA DÉLINQUANCE ET DE LA RADICALISATION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prévention de la délinquance et de la radicalisation DPT LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ## LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -118,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Prévention de la délinquance et de la radicalisation DPT 9 -->
 
 # PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -143,7 +139,6 @@ Cette politique s’inscrit dans une logique de coopération avec les autres ser
 Depuis la loi de finances du 29 décembre 2015 qui a prescrit la budgétisation du FIPD, le SG-CIPDR applique les orientations et administre les crédits de ce fonds, principal levier financier de la stratégie nationale de prévention de la délinquance. Il s’est ainsi enrichi depuis 2016 d’un pôle administratif et financier, chargé de la gestion budgétaire, en lien avec les services financiers du secrétariat général du ministère de l’Intérieur, et les préfectures de département.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ## La mise en œuvre des actions de prévention de la délinquance et de la radicalisation
 
@@ -172,7 +167,6 @@ Le comité scientifique de prévention de la radicalisation (COSPRAD), créé en
 À l’instar de la politique mise en œuvre depuis 2020, les préfets investiront le champ de la lutte contre le séparatisme et les différentes atteintes aux principes républicains, en veillant à soutenir ou déployer sur leur territoire toute action qui combatte ces atteintes, mais également qui promeut les principes et les valeurs de la république. Les 101 cellules départementales de lutte contre l’islamisme et le repli communautaire (CLIR) seront définitivement installées et dynamisées notamment par le soutien du SG-CIPDR. Elles permettront l’élaboration d’un diagnostic au niveau territorial du phénomène de séparatisme. L’ensemble des acteurs des CLIR bénéficiera d’une formation spécifique sur la mise en œuvre des entraves et des moyens de lutte. La réponse républicaine s’incarnera également à travers le déploiement des dispositifs de prévention éducatifs et sociaux. Ces deux axes, complétés par l’engagement de l’islam contre l’islamisme, constitueront le socle de la stratégie de lutte contre le séparatisme. Les dispositions de la loi du 24 août 2021 confortant le respect des principes républicains viendront renforcer les outils de lutte et compléter cette stratégie.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Prévention de la délinquance et de la radicalisation DPT 11 -->
 
 ## Prévention de la délinquance
 
@@ -201,7 +195,6 @@ Cette stratégie comporte 40 mesures, mais propose des actions au choix des terr
 ## Il s’agit de l’annonce du plan interministériel de prévention et de lutte contre les violences liées aux bandes et groupes informels, ainsi que la création du comité des parents contre le harcèlement.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 Refonte d’un plan précédent ayant associé une quinzaine de ministères, ce plan datant de juin 2021 a pour vocation de marquer la volonté gouvernementale de lutter contre les violences commises par les bandes  et d’apporter des réponses concrètes en matière de prévention, de détection et d’adaptation de la réponse pénale face à des passages à l’acte de la part des jeunes de plus en plus jeunes. Ce plan présente 47 fiches action détaillant les dispositifs existants pour lutter contre ces phénomènes.
 
@@ -226,7 +219,6 @@ Les différents ministères membres du CIPDR contribuent ainsi pleinement à la 
 ## 20 programmes du budget général relevant de 9 missions ont ainsi été identifiés comme contributeurs à la politique transversale de prévention de la délinquance et de la radicalisation.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Prévention de la délinquance et de la radicalisation DPT 13 -->
 
 ## RÉCAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -291,7 +283,6 @@ OBJECTIF DPT-888 : Mieux préparer et mieux prendre en charge les situations de 
 la protection de l'enfance et des personnes accueillies dans les établissements sociaux et médico sociaux
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prévention de la délinquance et de la radicalisation DPT LE RÔLE DE LA SÉCURITÉ DANS LA PRÉVENTION DE LA DÉLINQUANCE PLF 2022 -->
 
 # AXE 1 : LE RÔLE DE LA SÉCURITÉ DANS LA PRÉVENTION DE LA DÉLINQUANCE
 
@@ -337,7 +328,6 @@ Afin d’orienter à la baisse les atteintes aux biens et les cambriolages, la p
 - la mise en place de plans spécifiquement dédiés à la lutte contre les cambriolages ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 LE RÔLE DE LA SÉCURITÉ DANS LA PRÉVENTION DE LA DÉLINQUANCE Prévention de la délinquance et de la radicalisation DPT 15 -->
 
 - la généralisation du recours aux services de la police technique et scientifique (PTS) ;
 
@@ -383,7 +373,6 @@ Afin d’orienter à la baisse le nombre de victimes de violences physiques crap
 - la mobilisation des partenariats locaux, notamment avec les polices municipales, bailleurs sociaux, transporteurs publics, responsables d’établissements scolaires, services sociaux, entreprises privées de sécurité, associations de quartiers... .
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prévention de la délinquance et de la radicalisation DPT LE RÔLE DE LA SÉCURITÉ DANS LA PRÉVENTION DE LA DÉLINQUANCE PLF 2022 -->
 
 Le suivi du nombre de victimes de violences physiques non crapuleuses et sexuelles s’inscrit dans une stratégie de vigilance vis-à-vis du taux de plainte illustrée par :
 
@@ -443,7 +432,6 @@ Afin d’orienter à la baisse les AAB et particulièrement les cambriolages, la
 - développe les partenariats opérationnels de coproduction de sécurité avec les polices municipales ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 LE RÔLE DE LA SÉCURITÉ DANS LA PRÉVENTION DE LA DÉLINQUANCE Prévention de la délinquance et de la radicalisation DPT 17 -->
 
 - réactualise en permanence l’analyse des menaces, risques et vulnérabilités, et concentre ainsi les services externes sur les lieux et créneaux horaires sensibles en optant pour la visibilité ciblée (dissuasion) ou la discrétion (recherche de la flagrance) ;
 
@@ -497,7 +485,6 @@ Sous-indicateur 1.13 = nombre annuel de victimes se présentant dans les unités
 Sous-indicateur 1.14 = ((nombre total annuel de faits constatés par la gendarmerie pour des faits de violences physiques non crapuleuses (index 3, 5, 6, 7, 9, 10, 51, 52, 73) ou de violences sexuelles (index 46 à 49)) / population en zone gendarmerie (dernier recensement INSEE)) * 1000
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention de la délinquance et de la radicalisation DPT LE RÔLE DE LA SÉCURITÉ DANS LA PRÉVENTION DE LA DÉLINQUANCE PLF 2022 -->
 
 Source des données
 
@@ -534,7 +521,6 @@ La mesure de l’évolution du nombre de victimes de violences physiques non cra
 - la démarche de réponse systématique pour chaque violence intra-familiale (VIF) déclarée.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE Prévention de la délinquance et de la radicalisation DPT 19 -->
 
 # AXE 2 : LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE
 
@@ -575,7 +561,6 @@ Fréquence : mensuelle
 Le caractère désormais obligatoire, sauf décision motivée, de l’enquête ARSE lorsqu'elle est sollicitée par la personne prévenue permettra aux SPIP d’envisager et d'objectiver une éventuelle alternative à la détention provisoire, ce qui devrait se traduire par un impact positif sur l'ensemble des indicateurs, en particulier le contrôle judiciaire. Le PJL confiance prévoit une modification des textes relatives à l’ARSE en rendant systématique l’enquête ARSE au bout du 2e renouvellement de mandat de dépôt et/ou au 8e mois de détention provisoire. Cette nouvelle disposition devrait permettre de poursuivre le développement des alternatives à la détention provisoire.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention de la délinquance et de la radicalisation DPT LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE PLF 2022 -->
 
 ## INDICATEUR P107-498-498
 
@@ -618,7 +603,6 @@ La convention nationale signée entre la direction de l’administration pénite
 Il est à noter que la compétence de la formation professionnelle a été transférée depuis le 15 juin 2019 à l’ATIGIP.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 LA POLITIQUE PÉNALE ET LA PRÉVENTION DE LA RÉCIDIVE Prévention de la délinquance et de la radicalisation DPT 21 -->
 
 ## OBJECTIF DPT-906
 
@@ -662,7 +646,6 @@ Le premier sous-indicateur, le taux de fréquentation des BAV, a augmenté forte
 Concernant le second sous-indicateur, la valeur observée en 2020 est inférieure à la prévision figurant dans le PAP pour 2020. Toutefois, la mise en place d’un site de bonnes pratiques, qui recense et valorise les modes innovants afin de favoriser leur généralisation, devrait impulser des transformations dans les juridictions et ainsi induire une amélioration de ce second sous-indicateur.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention de la délinquance et de la radicalisation DPT L'ÉDUCATION ET L'APPRENTISSAGE DES RÈGLES DE VIE EN SOCIÉTÉ PLF 2022 -->
 
 # AXE 3 : L'ÉDUCATION ET L'APPRENTISSAGE DES RÈGLES DE VIE EN SOCIÉTÉ
 
@@ -698,7 +681,6 @@ Source des données  : MENJS–DEPP
 Champ  : élèves de 3e des établissements de l’enseignement public dépendant du MENJS en France métropolitaine + DROM hors Mayotte
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 L'ÉDUCATION ET L'APPRENTISSAGE DES RÈGLES DE VIE EN SOCIÉTÉ Prévention de la délinquance et de la radicalisation DPT 23 -->
 
 Mode de calcul :
 
@@ -731,7 +713,6 @@ Comme pour les évaluations de fin de cycle 3, les évaluations de fin de cycle 
 La prochaine évaluation standardisée de fin de cycle 4 aura lieu en 2022 ; ses résultats seront publiés au RAP de cette même année. Elle concernera les élèves entrés dans ce cycle à la rentrée 2019, qui auront travaillé sur toute la durée du cycle sur les programmes clarifiés à la rentrée 2018. Dès leur entrée au collège en 2018, ils auront pu bénéficier de l’accent qui a pu être mis par les équipes éducatives sur l’accompagnement personnalisé pour les élèves dont les besoins le justifient, ainsi que du dispositif « Devoirs faits », mis en place à l’automne 2017 et amplifié progressivement. Ces éléments sont de nature à anticiper une réduction des écarts entre les élèves scolarisés hors éducation prioritaire et ceux scolarisés en éducation prioritaire par rapport aux résultats de 2019.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention de la délinquance et de la radicalisation DPT L'ÉDUCATION ET L'APPRENTISSAGE DES RÈGLES DE VIE EN SOCIÉTÉ PLF 2022 -->
 
 ## OBJECTIF DPT-867
 
@@ -784,7 +765,6 @@ L’ancienneté des enseignants correspond à la différence entre la date d’o
 Cet indicateur mesure les efforts spécifiques en faveur des écoles de l’éducation prioritaire du fait de l’allègement des effectifs dans les classes et en vue d’une plus grande stabilité des équipes d’enseignants, devant permettre une meilleure prise en charge des spécificités en termes d’apprentissage. L’amélioration des résultats scolaires des élèves les plus fragiles réside dans l’apport de moyens supplémentaires et dans la transformation des pratiques pédagogiques, comme l’ont démontré de nombreux travaux de recherche.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 L'ÉDUCATION ET L'APPRENTISSAGE DES RÈGLES DE VIE EN SOCIÉTÉ Prévention de la délinquance et de la radicalisation DPT 25 -->
 
 Le sous-indicateur qui mesure les écarts du nombre d’élèves par classe entre EP et hors EP ne rend pas compte de la totalité des efforts consentis en faveur de l’éducation prioritaire : il n’intègre ni les décharges supplémentaires de direction, ni les moyens de remplacement pour les 18 demi-journées dédiées au travail en équipe, à la concertation avec les professeurs du second degré, aux relations avec les parents et à la formation, ni la création de postes de formateurs REP+ dans le premier degré.
 
@@ -799,7 +779,6 @@ Le sous-indicateur mesurant la « proportion d’enseignants avec 5 ans et plus
 Ces différentes mesures portent aujourd’hui leurs fruits puisque, après plusieurs années marquées par une érosion du vivier d’enseignants expérimentés exerçant en EP, la « proportion d’enseignants avec 5 ans et plus d’ancienneté dans une école en éducation prioritaire » s’élève en 2020 à 42,8 % (en hausse de 1,6 point par rapport à 2019). Cette progression justifie de confirmer la prévision initiale pour 2021 à 44 % et de fixer à 45 % la prévision 2022.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention de la délinquance et de la radicalisation DPT L'ÉDUCATION ET L'APPRENTISSAGE DES RÈGLES DE VIE EN SOCIÉTÉ PLF 2022 -->
 
 ## OBJECTIF DPT-868
 
@@ -849,7 +828,6 @@ Cet indicateur mesure l’effort consenti au bénéfice des collèges de l’éd
 L’attractivité des postes implantés dans les réseaux REP+ et REP et la stabilité des personnels, tout particulièrement des équipes enseignantes, constituent l'un des principaux déterminants de la réussite des élèves. La reconnaissance des fonctions exercées en EP passe ainsi par la prise en compte de l’engagement des équipes pédagogiques. Dans les REP+, le temps enseignant est organisé différemment grâce à une pondération des heures d'enseignement dans les collèges. Ainsi, en dehors des heures strictes d'enseignement, les personnels peuvent mieux se consacrer aux autres dimensions essentielles de leur métier : travailler collectivement et se former ensemble, concevoir et organiser le suivi des élèves, coopérer davantage avec les parents d'élèves.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 L'ÉDUCATION ET L'APPRENTISSAGE DES RÈGLES DE VIE EN SOCIÉTÉ Prévention de la délinquance et de la radicalisation DPT 27 -->
 
 Aux niveaux national et académique, des actions ont été engagées depuis la rentrée 2015 pour stabiliser ces équipes au travers de mesures de revalorisation notable du régime indemnitaire spécifique des personnels exerçant dans les écoles et collèges de l’éducation prioritaire (REP+ et REP) prévues par le décret n° 2015-1087 du 28 août 2015 ; par ailleurs, depuis 2017, un nouveau grade a été créé – la classe exceptionnelle – qui est « prioritairement accessible » aux enseignants ayant exercé pendant au moins huit ans en éducation prioritaire. Enfin, la rémunération indemnitaire des agents exerçant dans des établissements REP+ a été revalorisée de 1000 euros nets en 2018 puis en 2019, et le sera de nouveau à la rentrée 2021 sous la forme d'une part fixe de 400 euros et d'une part modulable dont le montant net (200, 360 ou 600 euros) sera défini par établissement, en fonction d'objectifs fixés au niveau national. Ces mesures soutiennent l’augmentation de la « proportion d’enseignants avec 5 ans et plus d’ancienneté dans un collège en éducation prioritaire », qui a progressé de 3,5 points entre 2019 et 2020 pour s’établir à 49,3 %. La prévision pour 2021 a donc été actualisée à 49,5 % (versus une prévision initiale de 48 %) et l'atteinte de la cible de 50 % fixée pour 2023 est attendue dès 2022.
 
@@ -892,7 +870,6 @@ Cet indicateur mesure le taux de réussite au brevet des collèges des élèves 
 En 2015, sont entrées simultanément en vigueur la réforme de la géographie de l’éducation prioritaire (réseaux REP+ et REP), et celle de la géographie prioritaire de la politique de la ville. Les réformes se sont traduites par une convergence des géographies d’intervention des ministères de la ville et de l’éducation nationale, qui doit permettre de cibler plus efficacement les efforts sur les établissements les plus en difficulté. La réforme de la géographie de l’éducation prioritaire s’accompagne de moyens visant notamment à permettre d’alléger les classes et à augmenter les ressources pédagogiques.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention de la délinquance et de la radicalisation DPT L'ÉDUCATION ET L'APPRENTISSAGE DES RÈGLES DE VIE EN SOCIÉTÉ PLF 2022 -->
 
 La réalisation 2020 relative au taux de réussite au diplôme national du brevet présente une évolution positive. De 2019 à 2020, la différence de taux de réussite au brevet des collèges des élèves scolarisés en collège REP +, par rapport aux élèves scolarisés hors QPV, est passée de -13,2 points à -8,0 points soit une diminution de l’écart de 5,2 points. Il est à noter qu’à la session 2020 le diplôme national du brevet (DNB) a été décerné uniquement en prenant en compte les notes obtenues au contrôle continu en raison du Covid-19 et des restrictions sanitaires imposées pour limiter la propagation du virus. Au niveau global, le taux de réussite à l’examen avait progressé de quatre points à 90,5 %. Ainsi, la comparaison des résultats de la session 2020 du DNB avec ceux des sessions antérieures doit être réalisée avec prudence.
 
@@ -937,7 +914,6 @@ Il s’agit de moyennes dont le niveau et l’évolution doivent être interpré
 * Les réalisations de 2020 correspondent à une enquête effectuée dans le contexte de la crise sanitaire du Covid-19, avec un taux de remontées de 46 % des services.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 L'ÉDUCATION ET L'APPRENTISSAGE DES RÈGLES DE VIE EN SOCIÉTÉ Prévention de la délinquance et de la radicalisation DPT 29 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -978,7 +954,6 @@ L’enquête SIVIS (système d’information et de vigilance sur la sécurité s
 Les critères d’appréciation pour l’enregistrement d’un acte donné dans l’application web, notamment pour les violences entre élèves, limitées aux actes les plus graves, sont précisément définis au regard des circonstances et des conséquences de l’acte (motivation à caractère discriminatoire, situation de harcèlement, etc.). Ils permettent de limiter la part de subjectivité des responsables d’établissement, qui ne peut être totalement écartée. Par l’atteinte grave qu’ils représentent pour l’institution scolaire, tous les incidents impliquant un personnel de l’établissement sont retenus.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention de la délinquance et de la radicalisation DPT L'ÉDUCATION ET L'APPRENTISSAGE DES RÈGLES DE VIE EN SOCIÉTÉ PLF 2022 -->
 
 Les réalisations de 2020, correspondant à l'ensemble de l’année scolaire 2019-2020, ne sont pas disponibles, du fait de la crise sanitaire résultant de la pandémie de Covid-19. Des données calculées sur les six premiers mois de 2019-2020, comparées à la même période des deux années scolaires précédentes ont été présentées au RAP 2020.
 
@@ -1001,7 +976,6 @@ Les équipes d’établissement qui s’engagent dans une démarche globale d’
 Les équipes mobiles de sécurité (EMS) interviennent dans la prévention et la gestion des situations de crise, en appui aux établissements concernés, principalement ceux qui concentrent une part importante des actes de violence grave et dans lesquels sont affectés 500 assistants de prévention et de sécurité (APS). Les chefs d’établissement sont formés à la prévention et à la gestion des crises. Ils peuvent s'appuyer, depuis la rentrée 2019, sur une équipe dédiée dans chaque département (DSDEN), mise en place dans le cadre du plan de lutte contre les violences scolaires.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 L'ACTION EN MATIÈRE SANITAIRE ET SOCIALE ET DE LUTTE CONTRE LES DROGUES Prévention de la délinquance et de la radicalisation DPT 31 -->
 
 # AXE 4 : L'ACTION EN MATIÈRE SANITAIRE ET SOCIALE ET DE LUTTE CONTRE LES DROGUES
 
@@ -1043,7 +1017,6 @@ L’indicateur est issu d’une enquête spécifique auprès des académies. L�
 *** A compter de la rentrée 2021 (prévision 2022), la visite médicale de la 6 eme année, qui permet en particulier un dépistage des troubles spécifiques du langage et des apprentissages, est organisée conformément à l'arrêté d'application de la loi du 26 juillet 2019 pour une école de la confiance.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention de la délinquance et de la radicalisation DPT L'ACTION EN MATIÈRE SANITAIRE ET SOCIALE ET DE LUTTE CONTRE LES DROGUES PLF 2022 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1084,7 +1057,6 @@ Le pourcentage de ces crédits additionnels mesure la capacité de la MILDECA à
 L’actualisation de la prévision 2021 et la cible 2022 ont été établies au regard des réalisations antérieures, des budgets MILDECA 2020 et 2021 maintenus ou prévus pour le territoire malgré les contraintes financières existantes sur le BOP MILDECA, ainsi que de l‘approfondissement en 2021 des relations entre MILDECA nationale et préfectures / chefs de projets MILDECA. Celui-ci s’est traduit en particulier par l’organisation systématique de réunions bilatérales avec les chefs de projet régionaux, l’animation de deux sessions de formation des directeurs de cabinet ayant récemment pris leurs fonctions et l’association étroite des préfectures à l’appel à projets 2021 destiné aux communes et intercommunalités.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 L'ACTION EN MATIÈRE SANITAIRE ET SOCIALE ET DE LUTTE CONTRE LES DROGUES Prévention de la délinquance et de la radicalisation DPT 33 -->
 
 L’ensemble de ces nouvelles actions devrait permettre aux chefs de projet de continuer à mobiliser les partenaires locaux sur des actions de lutte contre les addictions et, ainsi, à atteindre la cible 2021.
 
@@ -1121,7 +1093,6 @@ Les prévisions pour les années 2021-2022 sont donc portées à 75 et 76 %.
 L’évolution de cet indicateur est perçue comme un outil de pilotage de l’action interministérielle et permet d’ajuster l’action gouvernementale en matière de lutte contre les drogues et conduites addictives sur les cinq prochaines années.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention de la délinquance et de la radicalisation DPT L'ACTION EN MATIÈRE SANITAIRE ET SOCIALE ET DE LUTTE CONTRE LES DROGUES PLF 2022 -->
 
 ## L'ACTION SOCIALE EN FAVEUR DES FAMILLES
 
@@ -1157,7 +1128,6 @@ Le sous-indicateur (taux d’appels traités par un écoutant du SNATED pour 100
 Le second sous-indicateur permet de mesurer la proportion d’appels reçus par le SNATED qui peuvent donner lieu à une action des conseils départementaux au titre de leur compétence en matière de protection de l’enfance. Suite aux périodes de confinement qui ont entraîné une hausse des appels au 119, la prévision a été ajustée à 55% pour 2022. La cible 2023 confirme la stabilisation du niveau de cet indicateur.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 35 -->
 
 # PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -1218,7 +1188,6 @@ Le second sous-indicateur permet de mesurer la proportion d’appels reçus par 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## AUTRES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1233,7 +1202,6 @@ P231 Vie étudiante
 P163 Jeunesse et vie associative
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 37 -->
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1263,7 +1231,6 @@ L’action 10 « fonds interministériel de prévention de la délinquance » es
 Les crédits prévus en 2022, à hauteur de 0,27 M€, correspondent au budget de fonctionnement du SG-CIPDR (hors dépenses de personnel exécutées sur l’action 01 du programme 216). Ce budget de fonctionnement assure également le soutien de la mission interministérielle de vigilance et de lutte contre les dérives sectaires (Miviludes) et la création la même année de l’unité de contre-discours républicain (UCDR).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ### Dépenses d’intervention :
 
@@ -1307,7 +1274,6 @@ Le ministère de l’intérieur a pour mission de garantir l’exercice des droi
 Le programme 232 « Vie politique, cultuelle et associative », dont le secrétaire général est responsable, est composé en 2021 de quatre actions dont l'action n°04 « Cultes » qui recouvre le suivi des affaires relatives aux différents cultes ainsi que les crédits dédiés au plan de lutte contre le terrorisme. En 2022, le programme 232 se recentre sur le financement des élections et de la vie politique. Les crédits relatifs aux cultes sont transférés au programme 216 « Conduite et pilotage des politiques de l’intérieur » et le programme  renommé en conséquence « Vie politique ». L'action 04 du programme est supprimée en 2022 et les crédits correspondants transférés vers le programme 216, qui reprendra à sa charge les politiques menées jusqu'à présent à ce titre.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 39 -->
 
 ## CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -1336,7 +1302,6 @@ En 2020 et 2021, le montant des crédits de recherche demeure identique. Un mont
 Le bureau central des cultes de la direction des libertés publiques et des affaires juridiques du ministère de l’Intérieur est en charge de la gestion des crédits relatifs au plan de lutte contre le terrorisme et de la mise en œuvre des actions s’y rapportant.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p040-t152 pages=40 -->
 - **Titre** : P147 POLITIQUE DE LA VILLE
@@ -1374,7 +1339,6 @@ Ces contrats reposent sur trois piliers et trois axes transversaux :
 L’égalité entre les femmes et les hommes, la lutte contre les discriminations et la jeunesse, représentent les trois axes transversaux à décliner sur l’ensemble des priorités du contrat de ville et à travers ses trois piliers d’intervention.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 41 -->
 
 435 contrats de ville ont été signés en 2015 pour une période de cinq ans et ont été prorogés jusqu’en 2022 lors du vote de la loi de finances en 2019. S’appuyant sur une géographie resserrée, correspondant aux concentrations urbaines de pauvreté, ces contrats concernent environ 5,5 millions de personnes, résidant dans 1 514 quartiers prioritaires de 812 communes, en métropole et dans les outre-mer.
 
@@ -1409,7 +1373,6 @@ Le programme « Ville Vie Vacances » (VVV), contribue à la prévention de l’
 Ce programme, qui concerne toutes les périodes de vacances scolaires (dont les vacances d’été pour environ la moitié des actions soutenues) s’adresse prioritairement aux enfants et jeunes, filles et garçons, âgés de 11 à 18 ans. Il est rattaché au volet jeunesse du contrat de ville. Il vise le renforcement de la parité entre les filles et les garçons, le développement des activités organisées en dehors des quartiers pour permettre une plus grande ouverture des jeunes sur le monde extérieur, ainsi que la co-construction des projets avec les jeunes eux-mêmes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le programme VVV a été financé à hauteur de plus de 12 M€ en 2020. 2 513 projets locaux ont été soutenus dans les QPV. Ces projets, ont bénéficié à 442 000 jeunes issus de départements et ont été consacrés à des actions à dominante éducative, culturelle et sportive.
 
@@ -1436,7 +1399,6 @@ En matière d’accès aux droits, les financements de la politique de la ville 
 Les interventions de la politique de la ville dans ce domaine ne visent pas les structures ou les actions généralistes de droit commun : sont privilégiées les actions qui facilitent l’accessibilité géographique aux services publics et tendent à améliorer la qualité de l’accueil et de l’information apportée par ces services. À ce titre, près de 5 M€ sont mobilisés chaque année dans les quartiers de la politique de la ville.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 43 -->
 
 ### Les marches exploratoires des femmes
 
@@ -1465,7 +1427,6 @@ L’évaluation de ce dispositif a montré que les effets du programme sont posi
 En décembre 2016, une norme expérimentale AFNOR du métier de la médiation sociale a vu le jour, et la certification correspondante en décembre 2017. Cette norme expérimentale sera homologuée fin 2021, suite à la consultation nationale des acteurs de la médiation sociale menée par l’AFNOR.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 L’accompagnement des employeurs à l’obtention de la norme a commencé en mars 2017, financé par le Secrétariat général du Comité interministériel de prévention de la délinquance et de la radicalisation et le programme 147. Il est mené par cinq réseaux nationaux de médiation sociale auprès de leurs adhérents dans un premier temps. Depuis 2018, les services territoriaux de l’État sont sollicités pour soutenir cette action localement, notamment en direction des employeurs d’adultes-relais sur leur territoire. A ce jour, les DRJSCS des Hauts de France, de PACA, de la Nouvelle Aquitaine et de l’Île-de-France ont répondu positivement pour participer au financement  de l’accompagnement des employeurs de médiateurs sociaux sur leur territoire. Les autres DRJSCS et DDCS/PP ont privilégié des actions d’informations, et certaines soutiennent financièrement la démarche en 2021.
 
@@ -1492,7 +1453,6 @@ Le ministère de la Cohésion des territoires et des Relations avec les collecti
 - l’ambition du plan national de formation Valeurs de la République et laïcité (VRL) est d’adresser à tous, et particulièrement aux jeunes, un discours clair et sans équivoque sur ce qu’est la laïcité et ce qu’elle n’est pas, et sur le lien fort entre ce principe et les valeurs de la République.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 45 -->
 
 Le déploiement des formations s’appuie sur un kit pédagogique unique et un réseau de formateurs habilités aux niveaux national et régional, afin de s’assurer de la qualité de l’expertise et de la cohérence des messages diffusés. Les lignes directrices et les contenus du kit ont fait l’objet d’une validation par un groupe de travail partenarial, piloté par l’ANCT, réunissant plusieurs ministères ainsi que l’Observatoire de la laïcité, le Centre national de la fonction publique territoriale (CNFPT) et l’Union sociale pour l’habitat.
 
@@ -1521,7 +1481,6 @@ La circulaire du ministère de l’Intérieur du 13 juillet 2018 détaillant le 
 Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction des territoires concernés, sur les préfets délégués pour l’égalité des chances ou les sous-préfets chargés de la politique de la ville, les sous-préfets d’arrondissement, ainsi que sur les services de l’État et les délégués du préfet.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Concernant la prévention de la radicalisation, les préfets peuvent solliciter les crédits du FIPDR pour soutenir des initiatives dans les QPV (prise en charge des personnes en situation de radicalisation, accompagnement des familles…). Les délégués du préfet formés en matière de prévention de la radicalisation doivent jouer un rôle d’interface entre le niveau local et les cellules de suivi des préfectures auxquelles ils ont vocation à participer. Ils sont les interlocuteurs privilégiés du référent désigné par la collectivité territoriale et sont amenés à assurer un rôle d’appui auprès des acteurs locaux.
 
@@ -1559,7 +1518,6 @@ La politique publique de lutte contre les drogues et les conduites addictives se
 - le renforcement du renseignement opérationnel, l’adaptation des techniques et moyens d’enquête et la mutualisation des savoir-faire qu’impose la sophistication croissante des moyens de dissimulation et d’acheminement des stupéfiants ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 47 -->
 
 - la formation de l’ensemble des acteurs de la chaîne pénale à l’identification et la confiscation des avoirs criminels, et la coopération internationale pour priver les trafiquants du produit de leurs activités tout en renforçant les moyens de l’État en matière de prévention et de lutte contre le trafic.
 
@@ -1582,7 +1540,6 @@ Pour la campagne 2021, et dans la poursuite des trois exercices précédents, af
 Pour mettre en œuvre sa politique, la MILDECA s’appuie principalement sur des associations et s’assure du concours des différents services de l’État ainsi que des collectivités locales désireuses de se mobiliser pour la prévention des conduites addictives.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p048-t152 pages=48 -->
 - **Titre** : P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
@@ -1620,7 +1577,6 @@ S'agissant du programme 230 « Vie de l'élève », les conseillers principaux d
 Les crédits afférents au fonds de vie lycéenne, au comité d'éducation à la santé et à la citoyenneté, aux dispositifs « École ouverte » et « Vacances apprenantes » ainsi qu’aux associations sportives, concourent également à cette politique.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 49 -->
 
 <!-- tableau id=p049-t152 pages=49 -->
 - **Titre** : P101 ACCÈS AU DROIT ET À LA JUSTICE
@@ -1651,7 +1607,6 @@ Cette action s’appuie à la fois sur :
 Depuis 2019, le réseau de l’accès au droit est articulé avec le dispositif « France Services » afin d’offrir à tous les usagers un accès facilité aux services publics. Ainsi à ce jour, 388 point-justice sont implantés dans les 1 304 espaces France Services labellisés sur l’ensemble du territoire.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## Aide aux victimes d’infractions pénales
 
@@ -1668,7 +1623,6 @@ Trois dispositifs comportent une forte dimension de prévention de la délinquan
 - la justice restaurative. L’article 10-1 du code de procédure pénale offre « à une victime ainsi qu’à l’auteur d’une infraction [la possibilité] de participer activement à la résolution des difficultés résultant de l’infraction, et notamment à la réparation des préjudices de toute nature résultant de sa commission ». En complément de la réponse juridictionnelle, une mesure de justice restaurative associe un auteur ou des auteurs d’infractions pénales et une ou des victimes afin qu’ils envisagent ensemble les conséquences de l’acte commis, et le cas échéant, trouvent des solutions pour les dépasser, dans un objectif de rétablissement de la paix sociale. Le ministère de la justice préconise des partenariats entre les associations d'aide aux victimes, les services pénitentiaires d’insertion et de probation et les services de la protection judiciaire de la jeunesse. Le programme 101 finance plusieurs actions de nature à prévenir la récidive : rencontres condamnés-victimes (indirectes) en milieu ouvert ; rencontres auteurs-victimes (directes) en phase pré-sentencielle, des rencontres détenus victimes en phase post-sentencielle ; actions spécifiques telles que des rencontres auteurs-victimes d’accident de la route ou des médiations restauratives entre auteur et victime de violence conjugale.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 51 -->
 
 ## Précisions sur l’évaluation des crédits consacrés à la politique transversale
 
@@ -1710,7 +1664,6 @@ Sous l'autorité du garde des sceaux, ministre de la justice, et avec le concour
 Elle est l'une des cinq directions du ministère de la justice. En 2021, le budget annuel s'élève à 4,3 Md€, dont près de 1,5 Md€ hors titre 2 regroupés au sein du programme 107 et de deux comptes de commerce - CC909 « régie industrielle des établissements pénitentiaires (RIEP) » et CC912 - « cantine et travail des détenus dans le cadre pénitentiaire ». Au 1er janvier 2021, la DAP compte 42 394 agents.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Outre l'administration centrale, 187 établissements pénitentiaires et une centaine de services pénitentiaires d'insertion et de probation constituent les services déconcentrés, répartis en dix directions interrégionales ; elle compte également deux services à compétence nationale (service national du renseignement pénitentiaire (SNRP) et l’agence du travail d’intérêt général et de l’insertion professionnelle (ATIGIP), ainsi qu’une école de formation (ENAP). Au 1 er janvier 2021, l’administration pénitentiaire a en charge 237 183 personnes, dont 162 162 en milieu ouvert et 75 021 sous écrou (62 673 personnes détenues et 12 348 sous placement ou surveillance électronique).
 
@@ -1749,7 +1702,6 @@ Elle a été récemment confortée par la loi du 23 mars 2019 de programmation 2
 La circulaire du 19 mars 2008 relative aux missions et aux méthodes d’intervention des services pénitentiaires d’insertion et de probation (SPIP) définit la prévention de la récidive comme la finalité de l’action de ces services déconcentrés.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 53 -->
 
 Pour atteindre cet objectif, les SPIP développent des méthodes spécifiques permettant un accompagnement vers la sortie de délinquance des personnes placées sous main de justice sur l’ensemble de leur territoire de compétence, c’est-à-dire à l’échelle d’un département. A ce titre, ils mettent en œuvre :
 
@@ -1780,7 +1732,6 @@ Au 1er janvier 2021, 835 personnes condamnées bénéficient d’une libération
 L’action de l’administration pénitentiaire porte particulièrement sur un public de jeunes majeurs, du fait des caractéristiques de la population pénale. Au 31 décembre 2020, 20,1 % des personnes suivies hors écrou avaient entre 18 (inclus) et 25 ans (exclus). Au 1er janvier 2021, 16,9 % des personnes écrouées non détenues et 21,5 % des personnes détenues avaient entre 18 et 25 ans (exclus). Au total, ce sont donc 20,3 % des personnes placées sous main de justice qui ont entre 18 et 25 ans (exclus), au 31 décembre 2020/1er janvier 2021.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## 2- Les politiques d’insertion au profit des personnes placées sous main de justice
 
@@ -1825,7 +1776,6 @@ Six QER sont en fonctionnement : en complément des QER de la région parisienn
 La prise en charge en milieu fermé, en détention ordinaire à travers les programmes de prévention de la radicalisation violente[4] ou en quartier de prise en charge de la radicalisation (QPR), vise le désengagement de la violence et la distanciation des idées radicales à travers des activités de renforcement de l’esprit critique et de réaffiliation sociale.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 55 -->
 
 La création des QPR s’inscrit donc dans une double optique de cantonnement des personnes détenues radicalisées violentes et de déploiement du désengagement. Ces quartiers ont vocation à accueillir les personnes qui exercent, ou sont en capacité d’exercer, une forme de prosélytisme idéologique en détention ordinaire. L’administration pénitentiaire a fortement augmenté ses capacités d’accueil en 2020 et 2021 par la création de de nouveaux QPR. Les QPR en fonctionnement sont les suivants : Paris-la-Santé, Condé-sur-Sarthe, de Lille-Annœullin, d’Aix-en-Provence, de Nancy et Bourg-en-Bresse.
 
@@ -1864,7 +1814,6 @@ En outre, la programmation annuelle des services intègre des activités spécif
 - Les conférences Elles peuvent être ponctuelles, réparties tout au long de l’année, ou organisées en cycles de quelques séances renouvelées. Elles permettent d’ouvrir les actions à un grand nombre de personnes parmi la population pénale (20 à 40 personnes selon les thématiques et les possibilités logistiques de l’établissement).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Quatre thématiques complémentaires sont particulièrement identifiées comme pertinentes : la géopolitique, le fait religieux, le contre discours djihadiste ainsi que la mémoire et l’identité.
 
@@ -1919,7 +1868,6 @@ Elle se traduit à travers des dispositifs diversifiés, qui visent systématiqu
 [^5]: [5] Conseillers Pénitentiaires d’Insertion et de Probation
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 57 -->
 
 ## P166 JUSTICE JUDICIAIRE
 
@@ -1942,7 +1890,6 @@ La participation de l’autorité judiciaire aux politiques publiques locales tr
 - une meilleure connaissance et compréhension de l’institution judiciaire chez les partenaires extérieurs. En effet, les CLSPD et CISPD constituent des instances privilégiées dans lesquelles les procureurs de la République peuvent notamment rappeler les attributions du ministère public et présenter les priorités en vigueur dans leurs ressorts en matière de politique pénale. À cet égard, la circulaire du 6 novembre 2019, dans le prolongement de la circulaire de politique pénale générale du 21 mars 2018, a rappelé l’importance de l’implication du ministère public dans les politiques partenariales locales et la circulaire du 29 juin 2020 invite à un renforcement du dialogue institutionnel et des échanges d’informations entre les maires et les procureurs de la République. Cette orientation a été confirmée et approfondie par la circulaire du 15 décembre 2020 relative à la mise en œuvre de la justice de proximité soulignant la nécessité de renforcer l’implication des collectivités locales et des maires dans le traitement global des problématiques d’insécurité du quotidien. Les procureurs y sont appelés à encourager l’investissement dans les conseils locaux et intercommunaux de prévention de la délinquance tout comme à inciter le recours par les maires aux prérogatives que la loi leur attribue à l’instar du rappel à l’ordre, de la transaction municipale ou encore la création de conseils pour les droits et devoirs des familles. La circulaire préconise à ce titre l’organisation d’échanges plus réguliers et une meilleure circulation des informations dans le respect des dispositions légales ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - une complémentarité plus efficace des actions sur le terrain, via notamment une bonne coordination entre l’activité des travailleurs sociaux en commissariats ou brigades de gendarmerie et celle des associations d’aide aux victimes d’infractions. Ainsi, la circulaire générale de politique pénale du 19 septembre 2012 invite les représentants du ministère public à appeler l’attention des préfets sur la nécessité de développer des permanences d’associations d’aide aux victimes en particulier au sein des services de police et unités de gendarmerie afin d’assurer l’accompagnement et l’information des victimes dès le dépôt de plainte. La circulaire du 9 mai 2019 relative à l’amélioration du traitement des violences conjugales et à la protection des victimes encourage l’amélioration de l’accueil des victimes de violences au sein du couple et des dispositifs d’évaluation du danger ; il est notamment demandé aux procureurs de la République de généraliser le dispositif EVVI prévu par l’article 10-5 du code de procédure pénale. Dans ce même esprit, la circulaire du 28 janvier 2020 et celle du 28 septembre 2020 ont invité les parquets à généraliser les dépôts de plainte à l’hôpital ou encore la prise en charge des victimes dans un lieu unique et adapté ;
 
@@ -1959,7 +1906,6 @@ Dans le prolongement de la circulaire du Premier ministre du 23 décembre 2020 r
 Annoncée lors du Comité interministériel de prévention de la délinquance et de la radicalisation du 11 avril 2019, une phase de concertation élargie avec les associations d’élus locaux s’est ouverte le 4 juin 2019, en vue notamment de prévenir la délinquance des mineurs dans le cadre de la future stratégie de prévention de la délinquance. Il est apparu désormais nécessaire de mieux définir les contours d’une stratégie de prévention autour des jeunes et non plus seulement des mineurs pour appréhender ces phénomènes de manière plus large. La stratégie nationale 2020-2024 entend ainsi détecter plus précocement les facteurs de risque et identifier plus en amont les comportements ou les situations pouvant favoriser un passage à l’acte des jeunes, notamment au regard de la récidive afin de mieux les protéger et renforcer leur prise en charge.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 59 -->
 
 Enfin, la prévention de la radicalisation s’impose depuis quelques années comme un enjeu majeur pour l’institution judiciaire. Les procureurs de la République sont particulièrement investis à cette fin dans les politiques transversales de détection et de prévention.
 
@@ -1974,7 +1920,6 @@ Parallèlement à la création de ces instances, 15 zones particulièrement expo
 L’administration centrale œuvre à la multiplication des partenariats avec diverses associations, entreprises et organismes afin de développer les mesures alternatives à l’incarcération présentant un contenu pédagogique, tels que les TIG, travaux non rémunérés et réparations pénales, qui présentent un effet positif en termes de prévention de la récidive. Ainsi, des accords nationaux et des arrêtés d’habilitation nationale sont signés avec des opérateurs économiques, associations ou fondations à rayonnement national[2], afin d’acter et de faciliter leurs engagements citoyens tendant à favoriser la mise en œuvre d’actions de prévention de lutte contre la récidive et du travail d’intérêt général. La création de l’agence du travail d’intérêt général et de l’insertion professionnelle des personnes placées sous main de justice par le décret du 7 décembre 2018 permet notamment de renforcer davantage l’action des autorités centrales pour le développement du travail d’intérêt général, et ce en incluant des structures de l’économie sociale et solidaire comme le permet désormais la loi du 23 mars 2019.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## Précisions sur l’évaluation des crédits consacrés à la politique transversale :
 
@@ -2018,7 +1963,6 @@ La DPJJ dispose, au 1er juin 2021, de 1215 établissements et services[3] :
 [^2]: [2] - Accords du 12 janvier 2016 : L'association nationale pour la Formation Professionnelle des Adultes (AFPA), la fondation de l’Armée du Salut, l’association EMMAÜS France, l’entreprise Electricité, Réseau de Distribution France (ERDF), la société JC Decaux, le groupe La Poste, l’association Les Restaurants du Cœur – Les Relais du Cœur, le groupe SNCF et l’Union des Transports Publics et ferroviaires (UTP)
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 61 -->
 
 La DPJJ pilote la politique publique transversale « justice des mineurs » et, dans un cadre interministériel, veille à ce que les politiques publiques à destination des jeunes prennent en compte les besoins du public qui lui est confié.
 
@@ -2069,7 +2013,6 @@ La DPJJ est clairement identifiée, soit en tant que pilote/partenaire ou en tan
 La circulaire cadre pour la déclinaison territoriale des politiques de prévention de la délinquance et de prévention de la radicalisation pour les années 2020 à 2022 a vocation à soutenir les priorités d’action définies dans le cadre de la nouvelle stratégie. Outre l'appui aux actions nouvelles concernant les jeunes et leurs familles qui intéresse directement la PJJ (les actions de prévention primaire, notamment vis-à-vis des plus jeunes - moins de 12 ans - sur les champs tels que la sensibilisation au risque d'entrée dans les trafics, dans les phénomènes de bande, l’éducation aux médias et à l’information, les actions de soutien à l’exercice de l’autorité parentale, etc.), la prévention de la récidive des jeunes demeure une priorité.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 La stratégie nationale de prévention de la délinquance (SNPD) se décline, au niveau territorial, par le plan départemental de prévention de la délinquance. Les services territoriaux de la PJJ concourent à son élaboration, conformément à la circulaire de 2008.
 
@@ -2102,7 +2045,6 @@ Par ailleurs, la DPJJ déploie une action éducative à destination des mineurs 
 Le travail interinstitutionnel et pluridisciplinaire est un enjeu essentiel dans l’élaboration des projets éducatifs individualisés. L’action éducative de la DPJJ doit prendre en compte des risques éducatifs, sociaux et sanitaires accrus (rupture des liens familiaux, du parcours scolaire, passage à l’acte auto ou hétéro-agressif, troubles psychiques, etc.) engendrés par l’incarcération.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 63 -->
 
 Dans le cadre de la politique de la prévention de la récidive, la DAP et la DPJJ promeuvent la qualité du travail pluridisciplinaire. Des instructions ont été données afin que les projets d’établissements prévoient les modalités d’intervention et d’échange d’informations entre les acteurs.
 
@@ -2129,7 +2071,6 @@ Avec le ministère de l’éducation nationale, plusieurs textes cadres conjoin
 Concernant la formation et l’insertion professionnelles des jeunes pris en charge, les interlocuteurs privilégiés sont notamment les conseils régionaux, a fortiori dans le cadre de la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale. Une présence institutionnelle dans les instances de gouvernance régionales en matière de politiques d’emploi et de formation et notamment au sein des comités régionaux de l'emploi, de la formation professionnelle et de l'orientation professionnelle est visée, tout comme un conventionnement spécifique avec les régions. En outre, le rôle central des missions locales, renforcé en matière d'insertion sociale et professionnelle des jeunes de 16 à 25 ans, a conduit la DPJJ à s’investir fortement afin de réactualiser la convention de 1994 entre les ministères du travail et de la justice sur les collaborations avec les missions locales. Cet accord-cadre, signé le 7 mars 2017 et en cours d’actualisation, récapitule les modalités de coopération et de partenariat entre les services de la PJJ et de l'AP avec les missions locales, à la fois pour le public suivi en milieu ouvert et pour le public incarcéré. Il s’appuie notamment sur la co-construction d’un parcours d’insertion et de réinsertion de droit commun individualisé et contractualisé du jeune sous main de justice : à l’appui d’une évaluation de la situation du jeune réalisée par les services de la PJJ et des SPIP et complétée par celle du conseiller référent justice de la mission locale (ML) désigné, conseillers dédiés au public sous main de justice qui continuent d’être soutenus dans le cadre de la nouvelle stratégie nationale de prévention de la délinquance.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 La DPJJ participe au comité stratégique en charge du pilotage national de l’accord qui impulse et suit sa déclinaison dans les territoires. La DPJJ œuvre désormais aux côtés des autres partenaires au renouvellement de cet accord, conclu pour une durée de 3 ans pour maintenir la continuité des collaborations. La réalisation d’une évaluation de l’accord cadre devrait permettre de préparer un nouvel accord.
 
@@ -2140,7 +2081,6 @@ Enfin, dans le cadre de la stratégie nationale de prévention et de lutte contr
 - Dans le champ de la prévention de la radicalisation La politique publique de prévention de la radicalisation a été réaffirmée et renforcée par la dernière circulaire interministérielle du 23 février 2018, déclinant le plan national de prévention de la radicalisation. La DPJJ contribue pleinement à cette politique, à travers sa mission nationale de veille et d’information (MNVI), qui anime le réseau des 74 référents laïcité et citoyenneté (RLC) présents dans les DT et les DIR. Ceux-ci sont chargés du soutien aux professionnels de la PJJ dans la prise en charge des mineurs en risque de radicalisation ou de retour de zones d’opérations de groupements terroristes, de proposer des projets de prévention (prévention primaire de la radicalisation, valorisation des valeurs de la République : la citoyenneté, la laïcité, la lutte contre toute forme de racisme et de discrimination), de proposer des actions de formation et de sensibilisation des professionnels ouvertes aux partenaires. Les RLC participent aux cellules départementales de suivi de la radicalisation et d’accompagnement des familles et sont chargés d’assurer la coordination avec leurs interlocuteurs chargés de la thématique de la radicalisation sur le territoire (juridiction, préfecture, conseil départemental, éducation nationale, agence régionale de santé, etc.) et d’envisager des actions conjointes de prévention ou de formation financées notamment par le fonds interministériel de prévention de la délinquance (FIPD).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 65 -->
 
 Le cadre d’intervention de la MNVI et des RLC a été défini par la note DPJJ du 7 septembre 2015, laquelle a été actualisée au travers de la note DPJJ du 1er décembre 2020 qui remplace et abroge la note du 7 septembre 2015.
 
@@ -2181,7 +2121,6 @@ Par ailleurs, la direction de l’administration pénitentiaire (DAP) et la DPJJ
 Les conclusions d’une recherche sur le phénomène de radicalisation chez les jeunes suivis par la PJJ [3] ont apporté des préconisations à l’usage des professionnels. Les apports de cette recherche menées sur une cohorte de 133 dossiers de jeunes suivis par la PJJ, ont notamment été repris dans la version actualisée en août 2018 de la note relative à la prise en charge des mineurs en danger de radicalisation violente (fiche thématique connaissance du public). Par exemple, éviter la « sur-réaction » face aux provocations diverses d’un jeune afin d’éviter le renforcement de la logique de révolte ; ou encore, adapter la prise en charge concernant les mineurs incarcérés, en prévenant toute stigmatisation du jeune comme « terroriste » (afin notamment d’éviter qu’il n’agisse dans la surenchère prosélyte auprès de ses codétenus).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Par ailleurs, l’année 2020 a été marquée par la finalisation de l’« Étude médico-psychologique des adolescents radicalisés confiés à la Protection Judiciaire de la Jeunesse en France. Mesure comparée de la prévalence psychiatrique, de l’empathie, de la suicidalité et de la maltraitance infantile chez les mineurs poursuivis pour association de malfaiteur en vue d’une entreprise terroriste » [4]. Cette étude met en avant que les mineurs poursuivis pour AMT présentent certaines caractéristiques médico-psychologiques qui les différencient de la population générale mais aussi des délinquants « tout venants » rencontrés habituellement à la PJJ.
 
@@ -2216,7 +2155,6 @@ La mesure d’action éducative en milieu ouvert exercée par le service du sect
 L’ensemble du dispositif est évalué par un comité interministériel de suivi co-piloté par les ministères de la Justice (DPJJ), des solidarités et de la santé (SG) et de l’Intérieur (SG-CIPDR) qui se réunit tous les quatre mois.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 67 -->
 
 Les chargés de mission de la MNVI sont en lien régulier avec le SGCIPDR concernant cette politique publique. La MNVI intervient notamment lors des formations « prévention de la radicalisation » organisées par le SGCIPDR afin de présenter le dispositif de prise en charge des mineurs de retour de zone d'opérations de groupements terroristes.
 
@@ -2255,7 +2193,6 @@ La promotion des valeurs de la République au premier rang desquelles figure la 
 [^6]: [6] Action Educative en Milieu Ouvert
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le ministère de l’Enseignement supérieur, de la recherche et de l’innovation, à travers les aides directes et indirectes contribue à donner à tous les étudiants les mêmes chances d’accès et de réussite dans l’enseignement supérieur. Les lieux d’études, sont aussi des lieux de vie où doit se développer le « vivre ensemble » à travers les projets et les initiatives étudiantes dans les domaines artistique et sportif. Le programme 231 est doté de crédits destinés principalement à allouer des bourses aux étudiants inscrits dans des filières relevant du ministère chargé de l’enseignement supérieur et de la recherche.
 
@@ -2280,7 +2217,6 @@ La politique de ce programme s’inscrit dans l’axe stratégique de la préven
 - Les engagements suivants sont éligibles à ces différentes modalités de valorisation et de reconnaissance : activité bénévole au sein d'une association, activité professionnelle, activité militaire dans la réserve opérationnelle, engagement de sapeur-pompier volontaire, service civique, volontariat dans les armées, activité d’étudiant élu dans les conseils des établissements et des centres régionaux des œuvres universitaires et scolaires ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 69 -->
 
 - La participation à la vie associative étudiante dans les établissements est un excellent moyen d’intégration sociale, les associations étudiantes concourant de plus à l’amélioration de la vie de campus pour tous et à créer du lien social dans les territoires ;
 
@@ -2318,7 +2254,6 @@ Les ETPT correspondent principalement :
 - à l’activité de prévention de proximité et de prévention de la délinquance.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## 1/ La prévention de la délinquance chez les jeunes
 
@@ -2347,7 +2282,6 @@ L’engagement de la gendarmerie dans les politiques d’amélioration de la tra
 Il s’agit d’abord des missions quotidiennes de prévention de proximité consistant à assurer une présence dissuasive, visible et durable sur le terrain pour empêcher ou déceler tout comportement susceptible de porter atteinte à la sécurité des personnes et des biens, dans le cadre d'une manœuvre adaptée aux situations locales. En 2020, plus de 17,9 millions (près de 15,1 millions en 2019) d’heures-gendarme y ont ainsi été exclusivement consacrées, principalement par les brigades territoriales.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 71 -->
 
 Il s'agit ensuite des actions spécifiques menées par les officiers adjoints prévention de la délinquance, en charge de l’animation et de la coordination des actions de prévention de la délinquance au sein des groupements et par les correspondants territoriaux de prévention de la délinquance (CTP), positionnés dans chaque unité territoriale depuis septembre 2015 et participant à la conception, à l'animation et au contrôle du service des unités élémentaires dans le domaine de la prévention de la délinquance.
 
@@ -2374,7 +2308,6 @@ De manière plus générale depuis novembre 2019, la gendarmerie participe aux c
 S'agissant de la sensibilisation des entreprises, des fédérations de professionnels et des réseaux consulaires, la gendarmerie a participé, en lien avec le CIPD-R et les services de l’État, à la création d'une mallette pédagogique spécifique en vue d'uniformiser l'offre de formation sur le repérage des situation à risques, les modalités de signalements aux pouvoirs publics et les conditions de leur prise en charge dans le fonctionnement de l'entreprise (mesure 27). Après une expérimentation menée sur 5 départements, la mallette pédagogique a été diffusée aux acteurs en charge de ces opérations de sensibilisation auprès des directeurs entreprises ou comités de directions d’entreprises implantées sur leur zone de compétence territoriale (TPE, PME, grands groupes) parfois en coordination avec les services partenaires et les acteurs locaux (préfecture, CCI, DIRECCTE).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Enfin, dans une perspective similaire et à l’initiative de la DGSI, la DGGN est associée aux travaux de conception d’un réseau de conférenciers spécialisés en matière de radicalisation, armé par des policiers et des gendarmes. Ces conférenciers auront pour mission d’assurer des interventions auprès d’acteurs publics et privés, délivrant ainsi un message institutionnel harmonisé. Ce réseau fait désormais partie des objectifs du PACT et devrait être mis en œuvre en janvier 2022.
 
@@ -2405,7 +2338,6 @@ Les crédits du programme 176 dédiés à la politique transversale de préventi
 La valorisation financière est réalisée en coûts moyens complets sur la base des effectifs agissant en faveur de la politique transversale. Ils sont obtenus à partir des dépenses de personnel auxquelles sont ajoutés des coûts de fonctionnement tels que définis par l’exécution 2020, la LFI pour 2021 et le PLF 2022.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 73 -->
 
 ## CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -2426,7 +2358,6 @@ De plus, à Paris, des stages de lutte contre la récidive en collaboration avec
 La DCCRS organise enfin une opération « prévention montagne ». Ainsi, en 2020, 1 465 enfants et jeunes issus de classes primaires, collèges et centre de loisirs ont été sensibilisés aux risques en montagne.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## 2) La prévention favorisant la sécurité des personnes âgées
 
@@ -2449,7 +2380,6 @@ Le service travaille ainsi sur la détection des individus présentant des signe
 En 2020, le SCRT a suivi concomitamment 16 mesures individuelles de contrôle administratif et de surveillance (MICAS) actives. 245 visites domiciliaires (VD) ont été réalisées, contre 17 en 2019. Cette augmentation sans commune mesure est la conséquence directe de l’attentat de Conflans-Sainte-Honorine. En effet, du 16 octobre jusqu’au 30 décembre 2020, 204 visites ont été réalisées visant des objectifs du SCRT en lien avec cette actualité. Sept lieux de culte ont été fermés sur proposition des services du renseignement territorial, soit au titre de l’état d’urgence, soit à celui de la loi SILT, trois ont rouvert depuis.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 75 -->
 
 Depuis les attentats de 2015, la préfecture de police a mis en place un pôle de suivi des signalements de radicalisation islamiste intégré depuis le 5 juillet 2018 à la division études, département analyse et méthodes, de l’état-major d’agglomération. Il exerce un rôle transversal et assure l’interface avec les DTSP, les services spécialisés (DSGI/DRPP/DRPJ) et le cabinet du préfet. Leurs missions principales sont :
 
@@ -2478,7 +2408,6 @@ La DCSP s’est, par ailleurs, beaucoup investie dans le domaine de la préventi
 La vidéo-protection constitue un outil important de prévention, de dissuasion et d’élucidation des faits de délinquance, grâce aux raccordements des dispositifs de vidéo-protection (principalement de voie publique ou des services de transports urbains de voyageurs) aux centres d’informations et de commandement (CIC). La police nationale peut ainsi visionner en temps réel les images qui lui sont transmises. Cela représente une aide opérationnelle non négligeable, notamment lors de troubles à l’ordre public ou de violences urbaines. Au 5 mai 2021, 1 149 communes étaient dotées de dispositifs de vidéo-protection en zone de sécurité publique et parmi elles, 341 disposaient d’un raccordement aux CIC.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 L’opération « tranquillité vacances », étendue à toute l’année depuis 2013 pour toute période d’absence prolongée des particuliers, est réalisée en partenariat avec les polices municipales, les assureurs et les bailleurs sociaux ainsi qu’avec les compagnies républicaines de sécurité en mission de sécurisation. Ce dispositif a bénéficié en 2020 à 62 544 foyers. Le taux d’effraction des domiciles mis sous surveillance policière est infime, soit 0,05 % (32 cambriolages recensés sur les résidences surveillées). Outre la lutte contre les cambriolages, cette action de prévention contribue au développement de la relation police-population et diffuse auprès du grand public une image positive de la police nationale.
 
@@ -2499,7 +2428,6 @@ Enfin, dans le cadre du continuum de sécurité, le développement des partenari
 La sécurité des voyageurs empruntant les différents réseaux de transports collectifs régionaux constitue un enjeu important pour les franciliens mais également pour l’attractivité de l’Île-de-France et l’activité touristique. La menace terroriste persistante, les nouvelles formes de délinquance et l’accroissement des actes d’incivilité, l’extension du réseau de transport et la gestion de grands évènements sur l’agglomération parisienne, impliquent de renforcer le dispositif de sécurité. C’est pourquoi, en 2016, les représentants du gouvernement et les responsables du transport collectif en Île-de-France ont décidé de créer un nouveau centre de coordination opérationnelle dédiée à la sécurité dans les transports (CCOS) placé sous l'autorité du préfet de police. Le CCOS repose pour l’essentiel sur l’élaboration d’outils autour d'un système d'information avec une interface (gestionnaire d’événements, cartographie, liaisons radio, vidéosurveillance…) permettant l’échange d’informations en temps réel avec les systèmes des différents opérateurs (forces de l’ordre et sûreté des transports) dans le respect des compétences et prérogatives de chaque entité. L’objectif est une mise en service du CCOS en 2021.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 77 -->
 
 ## III – L’impact de la crise de la covid-19
 
@@ -2538,7 +2466,6 @@ Le programme 137 « Égalité entre les femmes et les hommes » vise à impulser
 Pour l’année 2021, les moyens du programme ont été fortement augmentés : + 11,3 M€ par rapport à la LFI 2020, soit un budget de 41,5 M€ en CP.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Cette hausse a permis un renforcement significatif des moyens attribués à :
 
@@ -2575,7 +2502,6 @@ La politique menée en la matière de lutte contre les violences faites aux femm
 Dans le domaine de l’information sur les droits, le principal partenaire est la Fédération nationale des CIDFF (FNCIDFF), association tête de réseau des 103 associations actuellement agréées en tant que centres d’information sur les droits des femmes et des familles (CIDFF) par les services déconcentrés de l’Etat afin d’informer les femmes et les familles sur leurs droits, ainsi que pour lutter contre les violences et les préjugés sexistes. Ce partenariat s’inscrit sur le fondement de conventions pluriannuelles permettant de fixer des objectifs de structuration et de pilotage du réseau, ainsi que des objectifs en matière d’accès aux droits, notamment pour les femmes victimes de violences et celles en insertion professionnelle. Il a été renouvelé dans le cadre d’une Convention pluriannuelle d’objectifs (CPO) sur la période 2020-2022.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 79 -->
 
 ## Au niveau local
 
@@ -2602,7 +2528,6 @@ La convention prévoit plus globalement, pour 2021-2023, le soutien de la direct
 En outre, dans le cadre du parcours de sortie de la prostitution créé par la loi du 13 avril 2016 renforçant la lutte contre le système prostitutionnel et accompagnant les personnes prostituées, des crédits sont réservés, d’une part, pour le financement d’associations qui vont à la rencontre, accueillent et accompagnent des personnes en situation de prostitution, et d’autre part, pour le financement de l’allocation financière d’insertion sociale et professionnelle dont la gestion est confiée par convention à la CCMSA. Cette allocation est versée pour la durée d’autorisation du parcours de sortie de la prostitution aux personnes qui s’y engagent lorsqu’elles ne peuvent prétendre aux minima sociaux.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 La poursuite et l’amplification de la mise en œuvre de la loi du 13 avril 2016 se traduit par un soutien au plan national aux grandes associations qui organisent l’information et l’accompagnement des femmes victimes d’exploitation sexuelle et par le déploiement au plan territorial des commissions départementales de lutte contre la prostitution avec examen des parcours de sortie de prostitution (PSP).
 
@@ -2629,7 +2554,6 @@ Sur le champ de la prévention de la récidive et de la prise en charge des aute
 Un soutien est aussi apporté aux actions visant à accompagner les personnes victimes de prostitution et de traite des êtres humains à des fins d’exploitation sexuelle (maraudes, permanences d’accueil, accompagnement dans l’accès aux droits), y compris dans le cadre du parcours de sortie de la prostitution. Par ailleurs, des actions de formation des professionnels et de sensibilisation des jeunes aux risques prostitutionnels sont également menées.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 81 -->
 
 ## SERVICE ET OPÉRATEURS PARTICIPANT A LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -2662,7 +2586,6 @@ Le numéro d’appel 119 « Allo Enfance en Danger » géré par le SNATED peu
 Par ailleurs, la Stratégie nationale de prévention et de protection de l’enfance présentée le 14 octobre 2019 constitue le cadre de mise en œuvre d’actions concrètes au bénéfice des enfants et de leurs familles pour renforcer l’accès à la prévention en santé de tous les enfants, améliorer la situation des enfants protégés (soit 360 000 mineurs environ), et produire une meilleure convergence des réponses à leurs besoins dans les territoires. Elle s’inscrit dans la continuité du plan « Priorité prévention » qui a fait des 1 000 premiers jours un axe phare de la politique de santé, et en complémentarité avec le plan 2020-2022 pour en finir avec les violences faites aux enfants.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 La majorité de ces actions repose sur la mise en place de contrats locaux tripartites préfet/ARS/départements portant sur la prévention et la protection de l’enfance qui ont été signés en octobre 2020 avec les 30 premiers conseils départementaux. Cette démarche va concerner 40 nouveaux départements en 2021 puis 30 en 2022.
 
@@ -2693,7 +2616,6 @@ Au total, 29 projets ont été remontés et 17 d’entre eux ont été retenus. 
 Le programme « jeunesse et vie associative » regroupe une partie des crédits alloués aux politiques en faveur de la jeunesse, de l'éducation populaire et du développement de la vie associative. Ces questions de politique publique, sont, par nature, partagées entre de multiples intervenants. Les politiques de jeunesse, comme celles qui accompagnent la vie associative ou l'éducation populaire, font en effet l'objet d'une mobilisation interministérielle importante dont il est rendu compte sur le plan budgétaire dans les documents annexés à la LFI « politiques en faveur de la jeunesse » et « effort financer de l'État en faveur des associations ». Ces politiques revêtent également une dimension partenariale : elles sont construites en lien avec l'ensemble des échelons des collectivités territoriales mais aussi en étroite collaboration avec les acteurs associatifs. Dans ce contexte, le programme jeunesse et vie associative permet à l'État de jouer un rôle d'impulsion et d'innovation, de coordination interministérielle, d'expertise et de régulation.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 83 -->
 
 ## CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -2748,7 +2670,6 @@ Enfin, la DJEPVA soutient les actions de prévention de la radicalisation qui so
 - Plan national de prévention de la radicalisation, adopté le 23 février 2018 par le Gouvernement.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## SERVICES, ASSOCIATIONS ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -2786,7 +2707,6 @@ Il ne s’agit que d’une photographie de certaines des actions en matière de 
 Ils ne prennent pas en compte le temps agent (au niveau central et déconcentré) pour prévenir et lutter contre la délinquance (certaines actions, comme la poursuite du renouvellement de l’offre d’outils de prévention, n’exigent pas de budget spécifique). Ils ne tiennent pas compte des crédits alloués à l’agence nationale du sport.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 85 -->
 
 Ils concernent la prévention de la délinquance dans le sport au sens large : prévention des incivilités, violences, discriminations et de la radicalisation dans le sport. À ce jour, la prévention et la lutte contre le dopage ne sont pas intégrées dans ce volet. Ces crédits sont doublés en 2022 afin de tenir compte du caractère prioritaire de cette politique.
 
@@ -2847,7 +2767,6 @@ Concernant la version rentrée 2020 du petit guide juridique, 19 nouveaux cas pr
 [^7]: [7] Il traitera notamment des procédures à conduire en cas de survenances de violences sexuelles. Pour la première fois, le guide comprendra trois mises en situation (notamment sur l’articulation des procédures administratives et judiciaires et l’article 40 du code de procédure pénale).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 -un état des lieux général, présentant les observations sur les trois sports analysés dans le cadre de cette étude (basket, rugby, football) ;
 
@@ -2889,7 +2808,6 @@ Les moyens de fonctionnement de l’ensemble des services de l’État, placés 
 [^12]: [12] Plaquette « prévenir la radicalisation dans le champ du sport », flash info n°2 dédié, guides juridiques, guide « laïcité et fait religieux dans le champ du sport » , « les 9 outils à votre disposition », page web dédiée pour les stagiaires en formation statutaire au CREPS de Poitiers.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 87 -->
 
 ## CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -2910,7 +2828,6 @@ A travers les activités de sécurité publique et civile exercées par les pré
 L’action 01 recouvre également les actions de coordination et de pilotage menées par les préfets délégués zone de défense, les directeurs de cabinet, les préfets et les sous-préfets territoriaux dont les activités ont été renforcées dans le cadre du plan de lutte contre la radicalisation violente et les filières terroristes.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le rôle de coordonnateur des préfets au niveau départemental a été consolidé afin de décliner au niveau départemental les mesures de prévention de la radicalisation. En parallèle, des cellules départementales de suivi de la radicalisation et d’accompagnement des familles ont été créées dans chaque département afin de coordonner l’action de l’ensemble des services déconcentrés de l’État, des collectivités et des acteurs de la prévention. Enfin, des groupes d’évaluation départementaux ont été mis en place permettant ainsi aux préfets de coordonner l’action de tous les services spécialisés dans la lutte contre la radicalisation violente.
 

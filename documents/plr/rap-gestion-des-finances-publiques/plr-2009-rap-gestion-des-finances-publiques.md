@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -124,7 +123,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2009 Gestion des finances publiques et des ressources humaines Mission 9 -->
 
 #### MISSION
 
@@ -138,7 +136,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion des finances publiques et des ressources humaines Mission BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE PLR 2009 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -175,7 +172,6 @@ Dans le cadre du renforcement de la lutte contre la fraude, de nouveaux moyens d
 Dans le contexte du plan de relance de l'économie, le haut niveau de performance des délais de paiement des dépenses publiques a été maintenu. La qualité du service rendu aux collectivités locales continue pour sa part de franchir les paliers attendus, que ce soit dans le domaine des prestations à forte valeur ajoutée, fondées sur le partenariat, ou dans le domaine de la dématérialisation des documents et pièces comptables. Les collectivités territoriales profitent directement des apports de la fusion opérée par la création de la DGFiP, et bénéficient d’une offre plus rapide, plus complète et de meilleure qualité s’agissant des informations de nature budgétaire et fiscale qui leur sont destinées.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE Mission Gestion des finances publiques et des ressources humaines 11 -->
 
 En matière de sécurisation des échanges de marchandises, l’administration des douanes a développé sa démarche de modernisation en vue de satisfaire aux exigences d’une administration de services, tout en renforçant l’efficacité de ses fonctions fiscales et de lutte contre la fraude. La nouvelle architecture du dédouanement permet désormais de simplifier, sécuriser, faciliter et accélérer les opérations du commerce international, et de favoriser ainsi leur maintien sur le territoire national. Le temps moyen d’immobilisation des marchandises dédouanées continue ainsi de diminuer en 2009.
 
@@ -200,7 +196,6 @@ La création juridique des directions départementales et régionales des financ
 Dans chaque département, un administrateur général des finances publiques est placé à la tête de ces nouvelles directions, au fur et à mesure de leur création. Il sera, au niveau déconcentré, le représentant unique de la DGFiP auprès de l’ensemble des partenaires locaux, qu’il s’agisse du préfet, des services de l’État, des collectivités locales ou des organismes locaux.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion des finances publiques et des ressources humaines Mission BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE PLR 2009 -->
 
 La mise en place du guichet fiscal unifié pour les particuliers est l’autre volet de la concrétisation de la DGFiP sur le terrain. Elle se traduit par le déploiement progressif de 698 services des impôts des particuliers (SIP) ; 260 ont été créés en 2009, portant ainsi le taux de déploiement de ces nouveaux services en fin d’année à 37 %, sensiblement au-delà de l’objectif fixé (30 %).
 
@@ -213,7 +208,6 @@ Dans le cadre de la nouvelle politique immobilière de l'État, le service Franc
 Enfin, les services de la direction générale des douanes et droits indirects (DGDDI) ont engagé la mise en œuvre du nouveau schéma de dédouanement prévu sur la période 2009-2011. Cette réorganisation s’appuie sur un réseau des bureaux de douane plus resserré et plus professionnel afin de s’adapter aux nouvelles méthodes de contrôle, fondées sur l’analyse de risque et le ciblage, sur l’échange de renseignement et l’approfondissement de la complémentarité entre les services. Le réseau des bureaux chargés du dédouanement, de la fiscalité, et des contributions indirectes, passera de plus de 250 à fin 2008 à 181 d’ici 2011, avec en particulier une réduction des structures en charge du dédouanement. Au terme d’une année de mise en place de la réforme, plus de la moitié des fermetures prévues ont été réalisées.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Gestion des finances publiques et des ressources humaines 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -271,12 +265,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion des finances publiques et des ressources humaines Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Gestion des finances publiques et des ressources humaines 15 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -371,10 +363,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion des finances publiques et des ressources humaines Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Gestion des finances publiques et des ressources humaines 17 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -476,14 +466,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Gestion des finances publiques et des ressources humaines Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 <!-- p. 20 -->
 
 # PROGRAMME 156
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 21 -->
 
 #### PROGRAMME 156
 
@@ -503,7 +491,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -522,7 +509,6 @@ Les services concernés par la mise en œuvre de ce programme sont la direction 
 - 82 regroupements départementaux du pôle « fiscalité directe locale » de la trésorerie générale et du service de direction de la fiscalité directe locale de la direction des services fiscaux ont été déployés en 2009. Les derniers le seront en 2010. Les collectivités territoriales profitent ainsi directement des apports de la fusion à la DGFiP en bénéficiant d’une communication plus rapide, plus complète et de meilleure qualité des informations de nature budgétaire et fiscale qui leur sont destinées. Les résultats 2009 en matière de communication anticipée des bases d’impôts locaux (indicateur 1.3 « Amélioration du service aux collectivités territoriales », qui a atteint 87,6 % en 2009) attestent pour leur part de la célérité de la DGFiP pour communiquer ces informations très attendues de ses partenaires du secteur public local. Enfin, des pôles de recouvrement spécialisé (PRS) ont été mis en place dans vingt départements en 2009. Ces nouvelles structures, chargées du recouvrement offensif, rapide et pugnace des créances des professionnels et des particuliers, prennent en charge les créances dont le montant, le risque de non-recouvrement ou la complexité des procédures à engager justifient l’intervention d’une équipe de spécialistes. Les PRS départementaux restants seront déployés en 2010.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local RAPPORT ANNUEL DE PERFORMANCES Programme n° 156 23 -->
 
 S’inscrivant dans une logique de performance, cette réforme permettra également de mieux répondre aux trois principales finalités du programme, présentées dans le PAP 2009, qui sont :
 
@@ -537,14 +523,12 @@ S’inscrivant dans une logique de performance, cette réforme permettra égalem
 - La lutte contre la fraude est une priorité stratégique en raison de son impact sur les finances publiques, mais aussi pour des raisons d’équité sociale, puisque la fraude porte atteinte à la solidarité nationale et à la concurrence entre les opérateurs économiques. Sur le plan international, les États du G20 se sont engagés dans la lutte contre les paradis fiscaux. Dans le cadre de la loi de finances rectificative (LFR) pour 2009, la France a adopté un dispositif de lutte contre les territoires non coopératifs : la définition des territoires non coopératifs a été introduite dans la loi ainsi qu’une série de mesures pénalisantes consistant à majorer les taux de retenue à la source applicables aux flux à destination de ces territoires, à renforcer les dispositifs anti-abus et à refuser le bénéfice du régime « mères-filles ».
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 Par ailleurs, depuis l’automne 2009, afin de lutter contre la fraude liée aux trafics dans les quartiers sensibles, une cinquantaine d’agents de la DGFiP sont dédiés au traitement fiscal des activités illégales liées à l’économie souterraine dans quarante-trois sites identifiés. La collaboration avec les agents de la Police et de la Gendarmerie nationales permet d’échanger des informations dans le but de mener des procédures de contrôle fiscal. De nouvelles mesures facilitent la conduite de ces dernières : taxation sur la base des marchandises et des sommes saisies, ou sur les éléments de train de vie. La LFR pour 2009 a renforcé les moyens d’investigation de l’administration, avec la création d’une procédure judiciaire d’enquête fiscale. Cette procédure permettra à des agents des services fiscaux dotés de prérogatives liées à la qualité d’officier de police judiciaires de rechercher et constater, dans un cadre juridique strictement délimité, la fraude fiscale complexe, notamment celle réalisée via les paradis fiscaux. La DGFiP a également été autorisée, par arrêté du 25 novembre 2009, à créer un fichier des comptes bancaires détenus à l’étranger par des personnes physiques ou morales. Ce fichier, « Evafisc », sert de base pour des opérations de contrôle. Ses informations constituent des présomptions que la DGFiP valide par le biais d’autres actions. Les résultats de l’année 2009 témoignent de l’efficacité de la lutte contre la fraude : en particulier, le pourcentage des contrôles réprimant les fraudes les plus graves, qui mesure la part des affaires classées en finalité répressive, frôle désormais les 19 % (pour un objectif de 18 %), illustrant ainsi les efforts déployés par toute la chaîne, des services de recherche à ceux de contrôle, pour mieux appréhender les schémas et pratiques frauduleuses. Parallèlement, les résultats obtenus sur l’ensemble de la chaîne de recouvrement des amendes, du spontané au contentieux, poursuivent leur progression : le taux de paiement global des amendes s’établit en 2009 à 79,7 % (pour un objectif de 78 %). Les investissements réalisés pour améliorer la mission (mise en place de nouvelles procédures de poursuites, outil de suivi des amendes…) auront ainsi permis d’améliorer progressivement les résultats depuis 2006. Deuxième axe : Assurer, pour les citoyens, la transparence des comptes publics et rendre les services au meilleur coût – deux objectifs (n° 5 et 6) et cinq indicateurs de performance, dont quatre sont indisponibles à ce stade - En 2009, pour la troisième année consécutive, les comptes de l’État (de 2008) ont été certifiés par la Cour des comptes. Cette certification, assortie de douze réserves qui constituent les pistes d’amélioration pour les années à venir, place la France au premier plan dans ce domaine puisque seuls quelques pays (Australie, Canada, Royaume-Uni et Nouvelle-Zélande) se sont engagés dans la démarche. Par ailleurs, et afin de tendre encore davantage vers l’objectif d’une image la plus fidèle possible, la comptabilité patrimoniale de l’État a été enrichie à partir de deux innovations majeures : la comptabilisation en immobilisations incorporelles au bilan de l’État, d’une part des droits d’exploitation des fréquences hertziennes, et d’autre part des droits d’émission de gaz à effet de serre attribués à la France dans le cadre du protocole de Kyoto.
 
 - La maîtrise du coût de gestion des administrations financières demeure une priorité en 2009. Elle s’est traduite par un nouvel accroissement de la productivité globale de la DGFiP et une réduction de ses coûts de gestion de l’impôt de 5 millions d’euros. Pour autant, le tassement des recettes budgétaires a contrarié l’évolution positive du taux d’intervention. Suite à la centralisation de son réseau comptable en 2008 et à la modernisation des procédures de dédouanement, la DGDDI a pour sa part amélioré en 2009 l'efficacité de son dispositif d'assiette, de recouvrement et de contrôle des droits et taxes. Une politique active de réduction des coûts de collecte des perceptions, qui s'établissent déjà à un niveau faible, a été engagée. De même, dans le cadre de la mise en place d’un véritable État-propriétaire, le service France Domaine de la DGFiP a cédé en 2009 plus de 1 500 actifs immobiliers inutiles ou inadaptés, pour un montant de plus de 450 M€. France Domaine a également engagé avec les services concernés la préparation du volet immobilier de la réforme de l’administration territoriale de l’État afin de réduire les implantations et les surfaces occupées, d’améliorer le ratio d’occupation et de réduire les loyers.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local RAPPORT ANNUEL DE PERFORMANCES Programme n° 156 25 -->
 
 Troisième axe : Améliorer la qualité des services rendus aux usagers et aux partenaires de l'État et des collectivités locales – trois objectifs (n° 7, 8 et 9), six indicateurs de performance, tous atteints - Dans le contexte du plan de relance de l'économie, dans lequel le maintien de délais performants de paiement des dépenses publiques revêt une importance majeure, les indicateurs permettant de mesurer ces délais se maintiennent en 2009 à un très bon niveau. La consolidation du délai global de paiement des dépenses de l’État l’atteste (19,69 jours). De même, en matière de paiement par les comptables des dépenses du secteur local, la première mesure réalisée en 2008 (5,7 jours), calculée alors sur près de 60 % des budgets des collectivités et établissements publics locaux de manière automatisée par l’application Hélios, se trouve confirmée en 2009 (5,9 jours pour un objectif de 8), au moment même où cette application couvre désormais près de 2 600 postes comptables (contre à peine plus de 2 000 fin 2008). L'enjeu de 2010 sera néanmoins de maintenir ce bon résultat, tout en intégrant un secteur réputé comme payant moins vite (postes hospitaliers) avec un objectif plus exigeant (7,5 jours).
 
@@ -557,7 +541,6 @@ Troisième axe : Améliorer la qualité des services rendus aux usagers et aux p
 - En matière d’aide aux entreprises, les professionnels ont bénéficié de mesures de soutien de leur trésorerie par l’accélération des remboursements d’acomptes d’impôt sur les sociétés, de crédits d’impôt recherche et de crédits de TVA (avec un résultat 2009 de 93,4 %, la part des demandes de remboursements de crédit de TVA et des restitutions d’IS ayant reçu une suite favorable ou partiellement favorable dans un délai inférieur ou égal à 30 jours a augmenté de 4 points par rapport à l’année 2008). Les règles de publicité du privilège du Trésor ont également été assouplies afin de laisser davantage de temps aux entreprises pour trouver des solutions ou solliciter un plan d’apurement de leurs dettes. Le fonctionnement des Commissions des chefs de services financiers (CCSF) a été adapté au contexte de crise, avec un formulaire de saisine simplifié et des procédures d’examen des dossiers allégées et les Comités départementaux d’examen des difficultés de financement des entreprises (CODEFI) ont été mobilisés autant que nécessaire. Enfin, la mise en œuvre des mesures de suivi de financement de l’économie et d’aide à l’accès des entreprises au crédit a conduit les préfets, les directeurs départementaux des finances publiques et les trésoriers-payeurs généraux à animer avec la Banque de France, au sein de chaque département, une cellule opérationnelle de suivi (COS) chargée d’instruire les dossiers individuels d’entreprises qui nécessitent une médiation avec les banques.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 #### Synthèse chiffrée de la performance :
 
@@ -608,7 +591,6 @@ Troisième axe : Améliorer la qualité des services rendus aux usagers et aux p
 #### INDICATEUR 6.2 Indice agrégé de suivi qualitatif des comptes locaux
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local RAPPORT ANNUEL DE PERFORMANCES Programme n° 156 27 -->
 
 #### OBJECTIF 7 Réduire les délais de paiement des dépenses publiques
 
@@ -629,7 +611,6 @@ INDICATEUR 9.2 Pourcentage de dossiers de demandes de pensions de réversion tra
 INDICATEUR 9.3 Pourcentage des courriers traités dans le délai de trois semaines, pour les correspondances classiques, et de 48 heures, pour les messages électroniques et les appels téléphoniques décrochés par une personne physique
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -670,7 +651,6 @@ INDICATEUR 9.3 Pourcentage des courriers traités dans le délai de trois semain
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local CRÉDITS DU PROGRAMME Programme n° 156 29 -->
 
 <!-- tableau id=p029-t254 pages=29 lignes="Prévision LFI 2009|Consommation 2009" -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -707,7 +687,6 @@ INDICATEUR 9.3 Pourcentage des courriers traités dans le délai de trois semain
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -743,7 +722,6 @@ INDICATEUR 9.3 Pourcentage des courriers traités dans le délai de trois semain
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local CRÉDITS DU PROGRAMME Programme n° 156 31 -->
 
 <!-- tableau id=p031-t254 pages=31 lignes="Prévision LFI 2008|Consommation 2008" -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -777,7 +755,6 @@ INDICATEUR 9.3 Pourcentage des courriers traités dans le délai de trois semain
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -801,7 +778,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local CRÉDITS DU PROGRAMME Programme n° 156 33 -->
 
 <!-- tableau id=p033-t236 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -842,7 +818,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -888,7 +863,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local CRÉDITS DU PROGRAMME Programme n° 156 35 -->
 
 <!-- tableau id=p035-t137 pages=35-36 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -975,7 +949,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p036-t506 pages=36 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -996,7 +969,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local CRÉDITS DU PROGRAMME Programme n° 156 37 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1031,7 +1003,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p038-t137 pages=38 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -1048,7 +1019,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 156 39 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1090,7 +1060,6 @@ Action n°08 (0,86%)
 Action n°09 (26,35%)
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1129,7 +1098,6 @@ ACTION n° 08 : Gestion des fonds déposés
 ACTION n° 09 : Soutien
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1180,7 +1148,6 @@ L’indicateur représente la moyenne arithmétique des deux taux suivants :
 - le taux de communication aux collectivités locales les plus importantes (Régions, Départements, EPCI à taxe professionnelle unique, Communes de plus de 50 000 habitants non intégrées à un ECPI à taxe professionnelle unique), avant le 10 septembre de l’année N, des bases simulées de taxe professionnelle des établissements dominants (couvrant au moins 80% des bases de taxe professionnelle) ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 - le taux de communication à l’ensemble des collectivités locales (Communes, Départements, Régions, Communautés de communes, etc…) des bases prévisionnelles en matière d’impôts directs locaux (états1259/1253), avant le 20 février de l’année N. Le résultat 2009 s’établit ainsi à : (97.2+78)/2, soit 87.6%. ANALYSE DES RÉSULTATS
 
@@ -1191,7 +1158,6 @@ Principale réforme du programme, la création de la DGFiP a trouvé en 2009 sa 
 - la seconde composante a trait à la communication des bases prévisionnelles des impôts directs locaux et des allocations compensatrices : l’objectif de communication au 20 février 2009, fixé à 50 %, a été là aussi largement dépassé, puisque la réalisation s’élève en la matière à 78 %.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 43 -->
 
 #### OBJECTIF n° 2 : Favoriser l’accomplissement volontaire des obligations fiscales (civisme fiscal)
 
@@ -1242,7 +1208,6 @@ Cet indicateur exprime le pourcentage de recettes totales (recettes effectives e
 Favoriser le civisme fiscal (déclaratif et de paiement) par l’accomplissement volontaire de leurs démarches et obligations fiscales par les usagers, en les encourageant à conserver un comportement responsable, constitue un des axes stratégiques de l’action de la DGFiP.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 En 2009, le civisme de paiement a globalement bien résisté, malgré la crise économique : la part des impôts professionnels acquittés spontanément à la DGFiP (indicateur 2.1) s’établit à 97,98 %, tangentant ainsi fortement l’objectif fixé (entre 98 % et 98,5 %).
 
@@ -1282,7 +1247,6 @@ L’indicateur correspond à l’agrégation pondérée des résultats de la mes
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 45 -->
 
 Source des données : Selon les engagements du programme PVFI, les mesures sont effectuées soit par un prestataire externe, soit par des enquêtes diligentées par les corps d’audit interne de la DGFiP. (*) L’engagement concernant les réponses à tous les appels aboutis est mesuré par les deux indicateurs PVFI13 et PVFI14
 
@@ -1315,7 +1279,6 @@ Les résultats obtenus en 2009 au regard de l’objectif général visant à fac
 - la stabilisation, voire la poursuite de l’amélioration des résultats obtenus par les engagements mesurés lors des audits internes. Les taux de réponse aux courriers des usagers et d’insertion dans les courriers de la mention « avec ou sans rendez-vous » sont ainsi en hausse. Ainsi, et en particulier grâce aux excellents résultats obtenus lors des trois premières mesures de l’année, l’objectif national fixé à 90 % et représentant une note maximale de 5 se trouve donc de nouveau rempli. L’attention doit néanmoins demeurer soutenue en matière d’accueil téléphonique, domaine dans lequel les engagements pris apparaissent comme les plus difficiles à respecter pleinement. 2) Dans un contexte économique peu favorable pour les entreprises et de baisse globale par rapport à 2008 des montants des principaux impôts professionnels recouvrés en 2009, la part de TVA, d’impôts sur les sociétés et de taxe sur les salaires acquittés par télé-règlement (sous-indicateur 3.2.1) au cours de l’année 2009 a été plus élevée qu’en 2008. En données cumulées au 31 décembre 2009, le taux de recouvrement par télé-règlement de ces impôts s’élève ainsi à 72,02 % des montants acquittés et dépasse sensiblement l’objectif assigné (71,5 %).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 L’analyse de ce résultat fait apparaître l’augmentation du poids de la TVA dans la performance globale de l’indicateur : les télé-règlements de TVA continuent leur progression et représentent 82,38 % du montant des télé-règlements pris en compte dans cet indicateur en 2009, contre 80,71 % en 2008. Cette tendance s’explique en particulier par la progression soutenue du nombre de nouveaux adhérents au service de télé-déclaration et de télé-règlement « TéléTVA » (+ 14 %) qui, en l’absence de nouvelle obligation, traduit l’intérêt grandissant des professionnels pour cette procédure. La part d’impôt sur les sociétés (IS) acquittée par télé-règlement enregistre également une augmentation : au titre du quatrième trimestre 2009, la part des télé-règlements d’IS remonte par rapport aux trois premiers trimestres pour représenter 48,06 % (contre 47,83 % au 31 décembre 2008). Enfin, la part de taxe sur les salaires télé-payée accuse pour sa part une légère baisse (31,48 % en 2009, contre 32,71 % en 2008). La loi de finances rectificative pour 2009, en élargissant progressivement les obligations des entreprises en matière de télé-déclaration et de télé-paiement des impôts professionnels (TVA, impôt sur les sociétés et taxe sur les salaires), devrait donner dans les prochaines années une impulsion décisive pour faire de la transmission dématérialisée le vecteur privilégié des échanges entre les usagers professionnels et l’administration fiscale. 3) Avec 9,75 millions de déclarations en ligne de l’impôt sur le revenu pour un objectif initial fixé à 8,5 millions, la campagne 2009 a été un véritable succès. Les résultats enregistrés en 2009 (sous-indicateur 3.2.2) sont en progression de plus de 30 % par rapport à 2008. Au final, environ un contribuable sur quatre a déclaré en ligne en 2009. Après des résultats 2008 en stagnation par rapport à l’année précédente, cette nouvelle progression de la déclaration en ligne est la conséquence directe des fortes innovations mises en œuvre en 2009, c’est-à-dire d’une part la déclaration en ligne sans certificat et d’autre part la déclaration « en trois clics » pour les usagers qui n’ont aucune modification à apporter à leur déclaration pré-remplie. Ces évolutions ont trouvé leur public : plus de 63 % des télé-déclarants ont utilisé la procédure sans certificat et environ 1 million de déclarations en ligne ont été souscrites avec la procédure rapide. Enfin, avec un taux de fidélité de 83,2 %, soit 10 points de plus qu’en 2008, la déclaration en ligne montre à la fois sa capacité à fidéliser les anciens télé-déclarants et à conquérir de nouveaux publics avec 2,8 millions de nouveaux télé-déclarants. 4) Le taux de paiement dématérialisé des impôts des particuliers (sous-indicateur 3.2.3) s'établit à 51,51 %, au-delà de l’objectif fixé (50 %). La progression enregistrée au cours de l’année (+ 1,36 point) résulte de l'augmentation des taux de paiement dématérialisé des impôts locaux (+ 1,58 point pour la taxe d’habitation et + 1,95 point pour les taxes foncières). Pour l’impôt sur le revenu (IR), le taux diminue de 0,36 point en un an tout en restant à un niveau très élevé de 77,93 %. Cette dernière tendance montre que les marges de progression du taux de paiement dématérialisé de l'IR sont aujourd’hui réduites, en l’absence de toute obligation. En effet, la progression de cet indicateur reste uniquement basée sur le volontariat des usagers et sur l’efficacité des campagnes de communication de grande ampleur qui sont conduites chaque année, tant au niveau national que local, par la DGFiP. OBJECTIF n° 4 : Renforcer la lutte contre la fraude fiscale et le recouvrement offensif des impôts et des amendes
 
@@ -1330,7 +1293,6 @@ L’analyse de ce résultat fait apparaître l’augmentation du poids de la TVA
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 47 -->
 
 Commentaires techniques
 
@@ -1371,7 +1333,6 @@ Au numérateur figurent les encaissements réalisés au titre des amendes forfai
 La mise en œuvre de cet objectif repose sur la détection, et la sanction effective, des comportements les plus frauduleux, concernant notamment les contribuables qui s’affranchissent délibérément du respect de leurs obligations fiscales. Elle s’accompagne d’une politique de recouvrement pugnace. La lutte contre la fraude est une priorité ministérielle en raison de son impact sur les finances publiques et pour des raisons d’équité sociale, puisqu’elle porte atteinte à la solidarité nationale et à la concurrence entre les opérateurs économiques. Les résultats de l’année 2009 témoignent, à travers une progression constante, de cette détermination. Le très bon niveau de l’indicateur mesurant la répression des fraudes les plus graves (indicateur 4.1 : 18,98 %), au-delà de l’objectif fixé (18 %), démontre les efforts déployés par toute la chaîne, des services de recherche à ceux de contrôle, pour mieux appréhender les pratiques et schémas frauduleux. Cette réalisation s’est également accompagnée par une progression dans le recouvrement des créances, mesurée par le taux brut de recouvrement DGFiP en droits et pénalités sur les créances de contrôle fiscal externe (CFE) au titre de l’année N-2 (indicateur 4.2), caractérisant les efforts faits par les acteurs du contrôle et du recouvrement, en liaison étroite, pour donner une traduction concrète aux redressements fiscaux. La mise en place de la direction générale des finances publiques fournit un cadre adapté pour de nouveaux progrès dans ce domaine, dans un contexte toutefois de difficulté accrue du fait de la crise économique. En 2009, le taux brut de recouvrement DGFiP en droits et en pénalités sur les créances de CFE de l’année 2007 s’élève à 45 % et dépasse l’objectif fixé de 43,5 %. Ce résultat correspond à une progression de recouvrement des créances de CFE portant aussi bien sur les impôts sur rôle que sur les impôts autoliquidés par rapport à 2008. Cette évolution favorable s’explique en partie par une meilleure qualité des prises en charge de CFE de 2007 par rapport à celle des prises en charge de 2006 et une meilleure synergie entre le contrôle et la mission recouvrement. En amélioration constante depuis plusieurs années (73,2 % en 2006, 75,80 % en 2007 et 76,11 % en 2008), le taux de paiement des amendes (indicateur 4.3) enregistre une nouvelle progression en 2009. Avec un résultat de 79,73 %, la progression est remarquable (+ 3,62 points par rapport à 2008) et permet de dépasser sensiblement la cible fixée à 78 % dans le PAP 2009. Ainsi, les progrès escomptés l’an dernier tendent à se confirmer et l’indicateur, qui prend en compte tant les paiements effectués en amont de la chaîne de recouvrement qu’à la suite des actions de recouvrement contentieux des comptables, traduit l’amélioration globale du dispositif. Cette évolution démontre notamment l’apport des mesures incitatives mises en place fin 2008 pour faciliter le paiement des usagers (délai supplémentaire de quinze jours offert pour le paiement par un moyen dématérialisé des amendes forfaitaires « radars » ; réduction de 20 % du montant des amendes forfaitaires majorées payées sous trente jours). OBJECTIF n° 5 : Maîtriser les coûts de gestion des administrations financières
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 #### INDICATEUR 5.1 : Taux d’intervention sur les recettes
 
@@ -1396,7 +1357,6 @@ Commentaires techniques
 - Sous-indicateur « Taux d’intervention sur les recettes douanières » : Cet indicateur est un ratio constitué, au numérateur, du coût complet de gestion des impositions perçues par la DGDDI, soit l'ensemble des charges directes de personnel, de fonctionnement et d'amortissement relatives aux fonctions d'assiette, de contrôle et de recouvrement des impositions ainsi qu'une quote-part du coût des fonctions support (direction générale, formation professionnelle, centres informatiques) et, au dénominateur, du rendement des impôts gérés par l'administration douanière. Il convient d'observer que le résultat 2009 calculé selon la méthode du rapport Lépine de 1997 (0,80 %), augmente de 0,03 point par rapport à la prévision du PAP 2009 de 0,77 %. Cette situation s'explique par une évolution défavorable des recettes douanières par rapport aux prévisions.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 49 -->
 
 Par ailleurs, il est précisé que cet indicateur a été recalculé sur une base différente pour les années 2007, 2008 et 2009 dans le cadre du PAP 2010, ce qui justifie la présence de deux résultats sur la ligne réservée à cet indicateur de la DGDDI. En effet, le coût de gestion des impositions était calculé avec un taux de contribution au CAS pension stable (41,1 %), et ce, conformément à la méthode dite Lépine encore en vigueur à la DGFIP. Cette méthode a depuis été redéfinie suite au rapport de la mission d'assistance conduite par l'Inspection Générale des Finances (IGF) en 2009. Les principales évolutions méthodologiques introduites par l'IGF sont la prise en compte du montant réel de la contribution de la DGDDI au CAS pension ainsi qu'une enquête temps menée auprès des directions déconcentrées pour déterminer précisément le périmètre de la mission fiscale, c'est à dire la part des effectifs de chaque service relevant des fonctions de gestion, de contrôle et de recouvrement des impositions.
 
@@ -1428,7 +1388,6 @@ Commentaires techniques
 - Sous-indicateur « Coûts de gestion des dépenses de l’État et du secteur public local » : Les résultats 2009 sont provisoires à ce stade. Ces sous-indicateurs représentent la valeur absolue du numérateur des deux sous-indicateurs mentionnés ci-dessus : coûts complets de la fonction de contrôle et de paiement des dépenses de l’État et du secteur public local par le réseau gestion publique de la DGFiP.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 La réalisation 2008 est définitivement arrêtée. Les résultats définitifs s’établissent à 252 M€ pour le coût de gestion des dépenses de l’État (contre 256 M€, résultat provisoire figurant dans le RAP 2008) et à 642 M€ pour le coût de gestion des dépenses du secteur public local (contre 639 M€, résultat provisoire figurant dans le RAP 2008)
 
@@ -1449,7 +1408,6 @@ Les résultats 2009 sont provisoires à ce stade. Les résultats définitifs ser
 On observe une évolution moins favorable en 2009 du taux d’intervention sur l’impôt par rapport aux prévisions. Cela est dû à la crise économique, qui a engendré une forte baisse de l’activité et donc des recettes fiscales. Ces dernières diminuent en effet en 2009 de 41 Mds €, soit une chute de plus de 12 % (dont 31 Mds € pour l’impôt sur les sociétés et 7 Mds € pour la TVA). En outre, la mise place d’un remboursement mensuel des crédits de TVA au 1er janvier 2009, dans le cadre du plan de relance de l’économie, a contribué à l’augmentation des restitutions de TVA en 2009. Ainsi, si on raisonnait à recettes constantes entre 2008 et 2009, le taux d’intervention DGFiP ressortirait à 1,17 %, et le taux global DGFiP-DGDDI ressortirait à 1,11 %. Il convient néanmoins de souligner que les coûts de gestion de l’impôt par la DGFiP continuent à diminuer en 2009. En effet, ils ressortent à 4 463 M€, soit une diminution de 5 M€ par rapport à 2008, ce qui traduit le souci constant de la DGFiP de la maîtrise de ses coûts, démarche engagée depuis plusieurs années et qui est amplifiée dans le contexte économique actuel. A compter du PAP 2011, la DGFiP produira un taux d’intervention sur l’impôt fondé sur des recettes brutes (restitutions d’impôts non déduites), dans le souci de mieux retracer sa charge de travail, engendrée par les restitutions d’impôts opérées (coûts de collecte, auxquels s’ajoute celui de la restitution). Cette méthode permettra également d’afficher un périmètre identique à celui du taux d’intervention sur les recettes douanières (DGDDI), cette méthode ayant été validée par l’Inspection générale des finances (mission d’assistance conduite en 2009). Une simulation du taux d’intervention sur l’impôt 2008 et 2009 a été réalisée sur la base de ce nouveau périmètre, plus juste. Celui-ci s’affiche à 1,01 % en 2008 (contre 1,17 %) et 1,07 % en 2009 (contre 1,31 %). Enfin, le taux global DGFiP-DGDDI ressort quant à lui à un niveau tangentant 1 % (soit 0,98 % en 2008 et 1,03 % en 2009). Les évolutions des taux d’intervention sur les produits locaux et sur les dépenses de l’État et du secteur public local feront l’objet d’une analyse dans le cadre du PAP 2011. Les résultats 2009 affichés sont provisoires. Enfin, le taux annuel d’évolution de la productivité globale de la DGFiP (indicateur 5.3) a connu une nouvelle progression en 2009 (+ 1,57 %), même si celle-ci s’avère inférieure aux prévisions. Les prévisions s’appuyaient en effet sur une hausse continue et homogène de l’ensemble des charges. Or certaines d’entre elles, impactées par la crise économique ont connu une évolution à la baisse (exemple : diminution du montant des dépenses payées par la DGFiP pour le compte de l’État, diminution du nombre d’actes immobiliers traités par la DGFiP).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 51 -->
 
 Cette tendance toutefois positive s’inscrit dans la durée et s’appuie sur la politique ambitieuse de recherche de gains d’efficacité conduite par la DGFIP. Cette démarche forte se traduit par une montée en puissance de la dématérialisation, qu’il s’agisse des usagers particuliers (déclaration en ligne de l’impôt sur le revenu, avec presque dix millions de télé-déclarations déposées en ligne en 2009), des professionnels (la télé-transmission couvre désormais la plupart des impôts déclarés et acquittés par les entreprises), ou du secteur public local (dématérialisation en progression concernant les principaux flux relatifs à la chaîne financière et comptable locale). OBJECTIF n° 6 : Améliorer la qualité comptable
 
@@ -1484,7 +1442,6 @@ Cet indice repose sur une méthode de “ scoring ” destinée à mesurer le re
 Depuis 2006, première année de certification des comptes de l’État, la qualité des comptes a constitué chaque année une préoccupation majeure. La certification obtenue en 2008, avec douze réserves, a conduit à poursuivre, pour la troisième année de certification, la mise en œuvre d’un plan d’action dont l’objectif est la limitation progressive du champ des réserves, notamment par un renforcement du dispositif de clôture des comptes et la réalisation en cours d’année d’un arrêté intermédiaire, en liaison avec les gestionnaires et le certificateur. Dans ce contexte, le renforcement du contrôle interne comptable, en vue de maîtriser les risques et d’améliorer la qualité des comptes, constitue un levier toujours fondamental. L’indicateur relatif aux jours-anomalies détectés en comptabilité (indicateur 6.1) a, comme les années précédentes, rempli sa fonction d’indicateur de résultat sur l’efficacité du dispositif de contrôle interne propre au réseau des finances publiques. Il a aussi contribué, tout en assurant un suivi permanent de la qualité des comptes, à identifier des pistes de meilleures pratiques ou de simplifications dans le traitement de certaines procédures. Le résultat obtenu en 2009 (19 jours) est pleinement conforme aux attentes (objectif : 25 jours), grâce à un effort soutenu de l’ensemble des acteurs de la qualité comptable. Le résultat provisoire de l'indice agrégé de suivi qualitatif des comptes locaux, à la clôture des comptes de l'exercice 2009, est de 112,7. Le résultat définitif ne sera connu qu'en juillet 2010, quand l'ensemble des collectivités et établissements publics locaux, notamment les plus importants d'entre eux, auront procédé à l'arrêté définitif de leurs opérations budgétaires et comptables 2009. A ce stade, la qualité des comptes des collectivités territoriales (communes et départements) ainsi que des services d'eau et d'assainissement progresse légèrement alors qu'elle apparaît plutôt stable s'agissant des établissements publics de santé et des groupements à fiscalité propre. Une très légère progression est constatée pour les aspects qui relèvent du strict respect de la réglementation. OBJECTIF n° 7 : Réduire les délais de paiement des dépenses publiques
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 #### INDICATEUR 7.1 : Délai de paiement des dépenses publiques
 
@@ -1506,7 +1463,6 @@ Commentaires techniques
 Dans le contexte du plan de relance de l'économie, dans lequel le maintien d’un haut niveau de performance dans les délais de paiement des dépenses publiques revêt une importance majeure, les indicateurs permettant de mesurer ces délais se maintiennent en 2009 à un très bon niveau.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 53 -->
 
 En matière de délai global de paiement des dépenses de l’État (sous-indicateur 7.1.1), les résultats obtenus en 2009 (19,69 jours) correspondent à la consolidation des excellents résultats enregistrés en 2008, dans un contexte marqué par de profondes évolutions organisationnelles et informatiques. L'année écoulée a ainsi vu la poursuite du déploiement du progiciel CHORUS pour trois programmes budgétaires du ministère de l'éducation nationale, pour la première fois à l'échelon national. Le résultat intègre les dépenses traitées dans le progiciel. Les services facturiers mis en place au sein des ministères ont également contribué au bilan positif de cet indicateur. Ainsi, les résultats sont en phase avec les engagements pris par la DGFiP dans le cadre du projet annuel de performance (objectif : 27 jours). Ils sont également conformes à l'objectif de réduction du délai maximal de paiement des achats sur marchés fixé à 30 jours par les décrets du 28 avril 2008. Au-delà, ils correspondent à la volonté du Gouvernement de faire de la réduction des délais de paiement de l'État un objectif majeur, particulièrement dans le contexte économique d'une situation de crise. En matière de délai de paiement par les comptables des dépenses du secteur local (sous-indicateur 7.1.2), le résultat calculé pour les collectivités suivies dans l’application Hélios révèle un léger repli en raison de l’élargissement du périmètre d’Hélios aux grandes collectivités, mais n’en demeure pas moins situé à un bon niveau (5,9 jours), permettant un dépassement sensible de l’objectif fixé à 8 jours. A l’avenir, les améliorations sensibles de cet indicateur devraient passer par des solutions de dématérialisation des échanges entre ordonnateurs et comptables. OBJECTIF n° 8 : Renforcer la qualité du service partenarial rendu au secteur public local
 
@@ -1525,7 +1481,6 @@ Commentaires techniques
 Les données relatives aux réalisations 2007, 2008 et 2009 sont issues des centralisations déclaratives des départements, sur la base des comptes rendus des comités de pilotage des CSCF le plus souvent. Chaque CSCF signée entre la DGFiP et les collectivités et établissements publics locaux à enjeux comporte, en moyenne, une quinzaine d’actions dont la réalisation est susceptible d’intervenir selon un calendrier souvent pluriannuel, de durée variable en fonction de la nature de l’action, de ses pré-requis éventuels et plus généralement du contexte précis dans lequel elle s’inscrit. L’indicateur rapporte le nombre d’actions dont la réalisation effective est achevée au 31/12/N au nombre total d’actions prévues dans les conventions signées avant le 31/12/N-1. Compte tenu de ce mode de construction, la signature de nouvelles conventions modifie chaque année la donne, augmentant le dénominateur de la totalité des nouvelles actions résultant des nouvelles conventions et réduisant mécaniquement le taux à chaque début d’année. Fin 2009, le potentiel maximum est de 342 organismes : 26 régions, 101 départements (la collectivité départementale de Mayotte a été ajoutée), 46 communes, 89 communautés urbaines ou d’agglomération de plus de 10.000 habitants, 57 centres hospitaliers comptant plus de 150 millions d’euros de produits d’exploitation, 23 OPH de plus de 10.000 logements. Au 31 décembre 2008, 195 organismes avaient signé des CSCF avec le réseau de la DGFiP : 16 régions, 75 départements, 31 communes, 35 communautés urbaines ou d’agglomération, 28 centres hospitaliers et 10 OPH. C’est la réalisation des actions des conventions signées avec ces organismes avant le 31 décembre 2008 qui est mesurée au 31 décembre 2009.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 #### INDICATEUR 8.2 : Taux de couverture de la dématérialisation dans le secteur public local
 
@@ -1544,7 +1499,6 @@ Cet indicateur rapporte le nombre de conventions signées entre les collectivit�
 En matière de réalisation des actions des conventions de service comptable et financier (CSCF) (indicateur 8.1), l’année 2009 est l’aboutissement d’un cycle. Par l’atteinte systématique des objectifs, la démonstration de l’engagement conjoint des collectivités territoriales et de leurs comptables publics à mener à bien les actions prévues a été faite. On en mesure ici le caractère dynamique qui va au-delà de la simple signature de ces partenariats à enjeu que sont les CSCF. La dématérialisation des principaux flux relatifs à la chaîne financière et comptable du secteur local (titres de recettes, mandats et pièces justificatives, paye) constitue un axe fort de modernisation des processus et d’optimisation des moyens. La conduite de cette action s’appuie sur une dynamique partenariale (signature de conventions entre les collectivités, les comptables et les CRC), dont l’efficacité est mesurée par le taux de couverture de la dématérialisation dans le secteur public local (indicateur 8.2). Le potentiel ciblé de la dématérialisation est constitué de plus de 4 700 unités, soit pour chaque domaine (recettes, dépenses, paye), les collectivités et établissements publics locaux les plus importants. Le taux de dématérialisation a atteint 44 % au 31 décembre 2009, pour se situer sensiblement au-delà de l’objectif (41 %). Sur les 2 083 conventions signées à ce jour et prises en compte dans l’indicateur, 1 288 concernent le flux « paye », 428 le domaine « recettes » et 387 le domaine « dépense ». Ainsi, le taux de couverture de l’axe « paye » atteint un niveau presque maximal (83 % du potentiel) et les taux des domaines « recette » et « dépense » continuent de progresser, notamment grâce au déploiement de la dématérialisation des titres et des mandats au format « PES » (protocole d’échange standard) d’Hélios, des délibérations et arrêtés et des pièces justificatives des marchés publics. De manière plus globale, au-delà de l’indicateur et des collectivités les plus importantes, l’intérêt pour la mise en œuvre de la dématérialisation progresse de manière significative. A ce jour, près de 5 600 conventions ont été signées dans le secteur public local, dont près de 3 500 par des collectivités de taille plus modeste que celles retenues dans l’indicateur.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 55 -->
 
 #### OBJECTIF n° 9 : Optimiser, par l’accélération des délais de traitement, la qualité du service rendu aux agents publics en matière de pension
 
@@ -1592,7 +1546,6 @@ L’indicateur est un ratio calculé de la manière suivante :
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Commentaires techniques
 
@@ -1607,7 +1560,6 @@ L'indicateur inclut, à hauteur d’un tiers pour chaque item :
 Les indicateurs adossés à cet objectif enregistrent tous en 2009 un dépassement de leurs cibles. Le pourcentage de dossiers de départs en retraite urgents traités dans le délai de deux semaines (sous-indicateur 9.1.1), bien que supérieur à la cible, se situe en 2009 à un niveau moindre de celui enregistré en 2008. Ce résultat s’explique principalement par la réalisation du premier trimestre 2009 (89,3 %), due aux dossiers impactés par l’évolution de la réglementation de la surcote et ayant nécessité pour leur traitement une adaptation des programmes informatiques (ces aménagements informatiques ayant en effet entraîné un léger différé dans le traitement des dossiers). Cette baisse de performance enregistrée au cours du premier trimestre de l’année a toutefois pu être, au moins en partie, compensée par les très bons taux de réalisation des trimestres suivants. De son côté, le pourcentage de dossiers de départs en retraite urgents traités dans un délai de deux mois (sous-indicateur 9.1.2), s’établit à plus de 97 % pour la seconde année consécutive. Cet indicateur est particulièrement important dans la mesure où il concerne les dossiers urgents, c’est-à-dire ceux parvenus au service dans le mois précédant la date d’effet de la pension. Le risque de rupture de paiement entre le traitement d’activité et le paiement de la pension par les centres régionaux de paiement apparaît donc très limité pour ces dossiers, malgré l’urgence à les traiter, grâce notamment à un suivi régulier de la production. L’efficacité de l’ensemble de la chaîne pension apparaît à travers ce résultat élevé. En matière de traitement de demandes de pensions de réversion, le pourcentage de dossiers de demandes de pensions de réversion traités dans le délai d’une semaine (indicateur 9.2), supérieur de 2 points à la cible rehaussée en 2009, apparaît d'autant plus satisfaisant qu'il porte sur une population en situation de deuil et de difficulté matérielle, où la rapidité de traitement des dossiers s'avère essentielle. Le recours croissant à des procédures de contrôle sélectif, utilisées à hauteur de 33 % en 2009, pour l'indicateur interne des dossiers dits « simples » (contre 17 % en 2007 et 28 % en 2008), a dégagé des gains de temps pour les liquidateurs, qui ont permis à ces derniers de consacrer plus de temps au traitement des pensions de réversion. Enfin, les résultats en matière de délais de traitement des courriers, des courriels et des appels téléphoniques (indicateur 9.3), en augmentation de 3 points par rapport à ceux de 2008, ont été obtenus par l’amélioration des performances du service sur chacun des trois items entrant dans le calcul de cet indicateur composite. Des efforts particuliers ont été fournis pour améliorer le taux des appels téléphoniques décrochés par une personne physique, accroissant le résultat 2009 de cet item de plus de 5 points par rapport à 2008.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 57 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1661,7 +1613,6 @@ Les indicateurs adossés à cet objectif enregistrent tous en 2009 un dépasseme
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Précisions méthodologiques
 
@@ -1692,7 +1643,6 @@ En LFI 2009, le plafond d’emplois du programme s’élevait à 124 255 équiva
 L’écart entre le schéma d’emplois du programme prévu dans le PAP soit – 2 391 ETP et le réalisé s’explique principalement par la diminution des départs en retraite (-538 ETP) alors que le niveau des recrutements a été accru (+212 ETP) pour faire face à de très fortes vacances dans le réseau. La structure des emplois du programme se caractérise, à l’issue de la gestion, par une prédominance des agents de catégorie C (40,6 %) et B (34,8 %). Au regard de la répartition initiale des emplois et de la consommation 2008, la structure des emplois apparaît stable. En outre, à l’issue de la gestion, les coûts moyens des agents du programme sont de 103 353 € pour un agent de catégorie A+, 53 153 € pour un agent de catégorie A, 38 244 € pour un agent de catégorie B, et 30 419 € pour un agent de catégorie C. Ces coûts s’entendent rémunérations indiciaires, indemnitaires et cotisations sociales comprises, mais hors contribution employeur au compte d’affectation spéciale Pensions et hors prestations sociales.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 59 -->
 
 <!-- tableau id=p059-t162 pages=59 -->
 - **Titre** : Pour l’année 2009, les flux d’effectifs sont retracés dans les tableaux ci-après. LES SORTIES RÉALISÉES EN 2009
@@ -1724,7 +1674,6 @@ Les différences entre la prévision et la réalisation s’expliquent ainsi :
 - dans le PAP 2009, la rubrique "autres entrées" ne prenait pas en compte les entrées temporaires de la filière fiscale. Pour le RAP 2009, dans un souci d'harmonisation, la rubrique "autres entrées" comprend désormais l’ensemble des entrées provisoires et des promotions inter catégorielles. Par ailleurs, un écart est constaté entre les prévisions d’entrées temporaires de la filière gestion publique et la réalisation ainsi qu’un écart de même nature sur le volume de promotions inter-catégorielles des deux filières. Les dates moyennes d’entrée intégrant l’effet des promotions inter-catégorielles s’établissent au mois de juillet pour les agents de catégorie A+, au mois d’août pour les agents de catégorie A, au mois de septembre pour les agents de catégorie B, et au mois de juin pour les agents de catégorie C. Le solde entrées/sorties est donc de -1 650 ETP en 2009 soit -1 236 ETPT (hors EAP).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1784,7 +1733,6 @@ La consommation des emplois du programme, soit 123 303 ETPT, se ventile comme su
 - L’action n°09 (« Soutien ») a employé 15 867 ETPT, soit 12,9% des effectifs du programme. Il a été procédé en 2009 à un transfert d’effectifs jusqu’à présent comptabilisés sur l’action « soutien autre que COPERNIC » (action 09-02) vers les actions « métier » (1 à 3), conformément aux attentes du Parlement et de la Cour des comptes.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 61 -->
 
 La DGFiP a en effet affiné sa méthode de répartition, désormais homogène entre les filières fiscale et gestion publique (cf. précisions dans la JPE par action de la sous-action « soutien autre que COPERNIC »).
 
@@ -1818,7 +1766,6 @@ Commentaires techniques Unités de mesure : Les effectifs de gestionnaires sont 
 - les personnels de statut d’administration centrale, - les mises à disposition « entrantes » gratuites, - les mises à disposition « sortantes » dont la rémunération est imputée sur un autre programme, - les détachés sortants, - les disponibilités, - les positions hors cadre, - les agents en congé longue durée ou grave maladie, en congé parental, congé formation (non fractionné), en position d’appel de préparation à la défense et de réserve. La diminution du ratio de 2008 à 2009 s’explique en priorité par une diminution proportionnellement plus forte des effectifs gérants que des effectifs gérés. L’administration s’est assurée que les suppressions d’emplois impactent à la fois les effectifs gérants et les effectifs gérés.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p062-t126 pages=62 -->
 - **Titre** : Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
@@ -1881,7 +1828,6 @@ Une fois l’exécution n-1 du programme 4 996,8 M€ retraitée des changements
 (1) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 63 -->
 
 #### MESURES GÉNÉRALES
 
@@ -1930,7 +1876,6 @@ L’écart avec le montant provisionné, soit 9,1 M€, s’explique notamment p
 L’évolution de la consommation entre 2008 et 2009, de 5,64 %, s’explique d’abord par l’augmentation du taux de cotisation au CAS civils (soit une hausse mécanique de 85,8 M€). Le solde est lié aux cotisations portant sur les facteurs d’évolution de la masse salariale récapitulés dans le tableau détaillant l’exécution 2009.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Par ailleurs, l’écart avec le montant provisionné en LFI 2009 au titre du CAS, soit 35,8 M€, s’explique par :
 
@@ -1977,7 +1922,6 @@ Par ailleurs, l’action sociale ministérielle (aide aux familles, logement, re
 (1) Ces montants diffèrent des dépenses constatées sur la sous-action 09-01, car ils ne tiennent pas compte des dépenses payées par la DPAEP et la DRESG (essentiellement des loyers et diverses dépenses spécifiques), mais intègrent les dépenses COPERNIC imputées préalablement sur la sous-action 09-02. Un tableau de passage est fourni dans le cadre de la JPE de l’action soutien. (2) La consommation négative d’AE s’explique principalement par la réorientation du projet RSP qui a mis fin par anticipation à un marché pour lequel des AE avaient été posées pour sa totalité. Un montant d’AE est ainsi redevenu disponible pour engager juridiquement à hauteur de 10,7 M€. Par ailleurs, une partie des besoins budgétaires de l’année 2009 a pu être satisfaite en réalisant des commandes sur des supports juridiques dont les minima avaient déjà consommé des AE au cours des gestions antérieures. Lancé début 2001 et d’une durée prévisionnelle de l’ordre de la décennie, le programme COPERNIC fait évoluer les systèmes fiscaux existants de la DGFiP vers un nouveau système d’information fiscal unique, décloisonné et partagé.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 65 -->
 
 Au service de la modernisation de l’État, il transforme la relation entre l’usager et l’administration fiscale. COPERNIC comporte aussi une dimension fondamentale d’amélioration et de modernisation des outils et conditions de travail des agents de l’administration fiscale. Programme emblématique de réforme mené conjointement par la DGI et la DGCP avant même la fusion de ces deux directions, COPERNIC représente un investissement de 911,5 M€ sur l’ensemble de la période. Le programme COPERNIC est subdivisé en tranches fonctionnelles dénommées « bascules », qui constituent des étapes d’évolution du système d’information vers le système cible.
 
@@ -2000,7 +1944,6 @@ consistant, durant l’année 2008, à dérouler, en parallèle des traitements 
 - Enjeu majeur de la DGFiP, la mise en place effective du guichet fiscal unifié s’est accompagnée en septembre 2009 de l’ouverture du service GAIA Guichet, offrant sur tout le territoire aux agents de l’accueil fiscal de proximité la possibilité de réceptionner les demandes des usagers qui dépassent le simple renseignement, puis de les transmettre au service gestionnaire avec les pièces justificatives. Ce dispositif permet à l’usager de n’avoir qu’un seul interlocuteur en cas de pluralité de services compétents.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - Enfin, un outil d’aide à la programmation du contrôle fiscal pour les professionnels, construit selon les mêmes principes que l’outil réalisé pour les particuliers, sera expérimenté en milieu d’année 2010.
 
@@ -2030,7 +1973,6 @@ Pour la DGFiP, le nombre de postes en 2009 est évalué à 158 768 (pour un plaf
 Au delà de l’effet lié à la baisse du nombre de postes, l’évolution du ratio traduit la forte hausse du coût unitaire des postes de travail (+ 31 %).
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 67 -->
 
 <!-- tableau id=p067-t184 pages=67 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2086,12 +2028,10 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2009 s�
 2009 relèvent des baux à durée ferme ainsi que des crédits affectés au financement des réformes dans le cadre de la RGPP. Ces derniers visent notamment à permettre le rapprochement des services des trésoreries et des centres des impôts en vue de créer des guichets fiscaux uniques pour les particuliers. Au 31 décembre 2009, 260 services des impôts des particuliers (SIP) avaient été créés et 352 seront livrés en 2010 pour un objectif de 750 d’ici 2012. Enfin, dans une moindre mesure des financements ont été accordés pour mettre en place les nouvelles directions départementales et régionales des finances publiques qui couvrent plus de la moitié des départements au début de l’année 2010.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - des dépenses de fonctionnement courant appelant des engagements pluriannuels (marchés à prix forfaitaire à tranche ferme) et des factures reçues après la date de clôture de transmission des dossiers au service facturier ou comptable ayant fait l’objet d’un engagement juridique. Ce solde devrait être majoritairement apuré en gestion 2010.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 69 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2138,7 +2078,6 @@ L'augmentation affichée par rapport à la prévision résulte d'une améliorati
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les dépenses de fonctionnement de l’action 01 se sont élevées à 11,04 M€ en AE et 10,60 M€ en CP. L’exécution 2009 en CP sur cette action se répartit comme suit :
 
@@ -2182,7 +2121,6 @@ Au sein de la DGFiP, la direction des grandes entreprises (DGE) assure la gestio
 Le coût direct de gestion d’un dossier par la DGE établit le rapport entre les coûts directs (personnel, fonctionnement et équipement) des services de la DGE (activités d’assiette, de recouvrement, de contrôle et de contentieux), calculés hors contribution au CAS pensions, et le nombre de dossiers gérés par la DGE. Il a baissé de près de 5 % entre 2008 et 2009. Le périmètre des coûts 2008 a été complété par rapport au PAP 2010 (ajout de dépenses d'investissement immobilier non comptabilisées) : de légers ajustements ont été effectués en conséquence sur les coûts 2008.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 71 -->
 
 <!-- tableau id=p071-t147 pages=71 -->
 - **Titre** : ACTION n° 02 : Fiscalité des PME
@@ -2225,7 +2163,6 @@ Les emplois affectés à l’action « Fiscalité des PME » correspondent :
 L'augmentation affichée par rapport à la prévision résulte d'une amélioration de la méthode de ventilation des effectifs de la DGFiP. Pour l'action 02, cette amélioration de méthode a permis de flécher des effectifs travaillant sur les actions métier auparavant comptabilisés sur la sous-action « Soutien autre que COPERNIC ». Ainsi, l'évolution entre l’exécution 2008 et celle de 2009, en appliquant la nouvelle méthode de répartition serait de - 1 214 ETPT. Les gains de productivité liés à la dématérialisation, principalement en conservation des hypothèques avec le développement important de Télé@ctes pour les échanges avec les études notariales et en services des impôts des entreprises avec le développement de la télé-transmission (déclarations de résultat et de TVA) et du télé-paiement (TVA, IS et TS) ont permis cette évolution favorable.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2241,7 +2178,6 @@ L'augmentation affichée par rapport à la prévision résulte d'une améliorati
 Les dépenses de fonctionnement de l’action 02 en 2009 se sont élevées à 52,92 M€ en AE et 56,93 M€ en CP, soit une différence avec la LFI (hors prévisions de fonds de concours) de - 5,67 M€ en AE et de - 2,51 M€ en CP, qui s’explique comme suit : a) les dépenses des directions spécialisées (DIRCOFI et DNEF) se sont élevées à 26,88 M€ en AE et 26,45 M€ en CP, soit une différence avec la prévision 2009 de + 2,88 M€ en AE et de + 2,45 M€ en CP. Cette variation provient notamment du paiement de loyers budgétaires dont les montants n’ont pas été intégrés à cette action lors de la préparation du PAP 2009 et de l’augmentation du coût des loyers et charges locatives (+ 0,87 M€) par rapport à l’année 2007. Pour mémoire, la ventilation des dépenses 2009 en CP des DIRCOFI et de la DNEF a été la suivante : charges locatives (10,90 M€), frais de déplacement (3,70 M€), dépenses liées aux locaux (2,93 M€), frais de justice (1,74 M€), frais postaux (0,94 M€), dépenses informatiques (0,70 M€), loyers budgétaires (1,37 M€) et divers achats et entretiens de matériels et achats de services (4,17 M€). b) les remises versées aux débitants de tabacs se sont élevées à 19,15 M€ en AE et 19,72 M€ en CP, soit un écart par rapport à la prévision de + 0,95 M€ en AE et + 1,52 M€ en CP. Cette hausse est notamment liée à l’augmentation de 20 % des ventes de timbres mobiles (passeports…) et de 26 % des ventes de timbres « travailleurs étrangers ». c) les dépenses d’affranchissement des centres de services informatiques (CSI) : 4,75 M€ en AE et 4,76 M€ en CP, soit un écart avec la prévision de - 0,85 M€ en AE et - 0,84 M€ en CP. Cette diminution optique résulte d’une erreur d’imputation par action de ces dépenses. d) les dépenses informatiques du titre 3 se sont élevées à 2,13 M€ en AE et 5,99 M€ en CP. La ventilation ex post des consommations de crédits informatiques permet d’afficher une exécution de 15,8 M€ en AE et 12,6 M€ en CP sur cette action. La non affectation des crédits par action lors de l’engagement de la dépense s’explique par le fait que le code action est rattaché aux marchés. Or, l’année 2009, marquée par la fusion des « process » et équipes budgétaires informatiques de l’ex-DGI et de l’ex-DGCP, n’a pas permis une affectation fine des marchés sur les sous-actions. Cet état de fait disparaîtra en 2010. Un retraitement ex post de l’action soutien sur les actions métiers a permis néanmoins d’analyser les écarts entre la prévision (10,8 M€ en AE et 11,6 M€ en CP) et l’exécution. Cet écart s’explique principalement par la réalisation de travaux non prévus initialement ou par des périmètres de projets ayant évolué au cours de l’année 2009. Il s’agit, par exemple, de la prise en compte dans l’applicatif du plan de relance (remboursement de crédit de TVA mensuelle au titre de la procédure générale), de l’amélioration de la traçabilité comptable effectuée suite au rapport de certification de la Cour des Comptes 2008. Le projet de basculement des codes NAF en code NACE, dans le cadre de l’harmonisation européenne, a vu son périmètre fortement évoluer, ce qui a entraîné une augmentation des dépenses. Enfin, la procédure de remboursement de la TVA aux entreprises de l’Union européenne non établies en France ainsi qu’aux entreprises françaises établies dans un autre État de l’Union européenne a été dématérialisée. Enfin, de nouveaux chantiers ont démarré en fin d’année 2009. Ces derniers correspondent à la prise en compte des nouveautés législatives telles que la réforme de la taxe professionnelle. e) à la marge 0,01 M€ en CP correspondent à diverses imputations erronées relevant en réalité de l’action soutien.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 73 -->
 
 #### Les fonds de concours et attributions de produits
 
@@ -2287,7 +2223,6 @@ BIC/IS : bénéfices industriels et commerciaux/impôt sur les sociétés BNC : 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p074-t132 pages=74 -->
 - **Titre** : Évolution du coût direct (en €) de gestion d’un dossier d’une PME :
@@ -2333,7 +2268,6 @@ Les emplois affectés à l’action « Fiscalité des particuliers et fiscalité
 - aux effectifs chargés du recouvrement des taxes d’urbanisme (taxes locales d’équipement et taxes associées), regroupés au sein d’un poste par département.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 75 -->
 
 <!-- tableau id=p075-t147 pages=75 -->
 - **Titre** : Ces emplois se décomposent de la manière suivante (en ETPT) :
@@ -2362,7 +2296,6 @@ L'augmentation affichée par rapport à la prévision résulte d'une améliorati
 Les dépenses de fonctionnement de l’action 03 se sont élevées à 80,69 M€ en AE et 94,82 M€ en CP, soit une différence avec la LFI (hors prévision de fonds de concours) de - 13,24 M€ en AE et - 1,60 M€ en CP. Cet écart global résulte de différents écarts de sens contraire sur plusieurs postes de dépenses : a) l’affranchissement informatique (70,5 M€ en AE et CP) : l’écart constaté entre la prévision et l’exécution, soit + 18,1 M€ en AE et CP s’explique par des dépenses d’affranchissement informatique budgétées sur l’action soutien 09-02 mais imputées directement sur l’action 03, ainsi que par l’effet sur 2009 de l’augmentation des tarifs de La Poste au 1er mars 2008 et par un accroissement du nombre de contribuables ; b) les frais d’huissier de justice (1,7 M€ en AE et CP) dont la dépense reste proche de celle de 2008. L’écart constaté entre la prévision et l’exécution de - 1,8 M€ en AE et CP résulte d’une poursuite de la rationalisation des dépenses d’huissiers de justice consécutivement aux renégociations locales en gestion 2008 de la convention nationale du 30 novembre 2005 signée entre l’ex-DGCP et la Chambre nationale des huissiers de justice, d’une difficulté à anticiper l’impact dans le temps de cette rationalisation lors de l’élaboration du PAP et de la poursuite de l’optimisation de l’activité des huissiers du Trésor ; c) les dépenses de la direction nationale des vérifications de situations fiscales (DNVSF), de la direction impôts service (DIS) et du service de la documentation nationale du cadastre (SDNC) (7,69 M€ en AE et 7,45 M€ en CP)  : l’écart constaté de + 1,39 M€ en AE et + 1,15 M€ en CP résulte notamment de la hausse des charges locatives et du paiement des loyers budgétaires à partir de 2008 (0,66 M€) prévus initialement sur l’action soutien. La ventilation des dépenses 2009 de ces directions a été la suivante : charges locatives (1,15 M€), frais de déplacement (0,82 M€), dépenses liées aux locaux (0,79 M€), frais postaux (0,68 M€), loyers budgétaires (0,66 M€), dépenses informatiques (0,47 M€), frais de justice (0,09 M€), et divers achats et entretiens de matériels et achats de services (2,78 M€).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 d) les dépenses informatiques se sont élevées à 0,76 M€ en AE et 15,13 M€ en CP, soit un écart constaté de - 30,97 M€ en AE et - 19,09 M€ en CP entre la prévision et l’exécution. La ventilation ex post des consommations de crédits informatiques (cf. explications techniques développées à l’action 02) permet néanmoins d’afficher une exécution de 14,3 M€ en AE et 21,2 M€ en CP. Ce retraitement ex post de l’action soutien sur les actions métiers permet d’analyser les écarts entre la prévision et l’exécution. Les crédits informatiques affectés à l’action 03 en 2009 ont été inférieurs aux prévisions. Cette diminution concerne à la fois les dépenses informatiques relatives aux applications des fiscalités des particuliers et celles relatives à la fiscalité directe locale. En matière de fiscalité des particuliers, le succès du nouveau service offert aux usagers de la télé-déclaration sécurisée sans certificat a permis de réduire fortement les coûts d’acquisition de ces certificats (restant obligatoires pour l’accès au compte fiscal des particuliers). De plus, la simplification du processus de télé-déclaration a entraîné une forte réduction du coût de l’assistance aux usagers. En effet, la majorité des appels à l’assistance concernait des demandes relatives aux certificats. e) à la marge, + 0,41 M€ en AE et CP correspond à diverses imputations erronées relevant en réalité de l’action soutien.
 
@@ -2395,7 +2328,6 @@ Aucun crédit d’investissement n’avait été inscrit en PLF 2009, la DGFiP n
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 77 -->
 
 La charge de la direction impôts service (DIS), composée de trois centres impôts service, dont le rôle est le renseignement des usagers particuliers (par téléphone, par courriel ou par écrit) a baissé en ce qui concerne le nombre d’appels et de courriels traités. Cette baisse résulte notamment de la forte croissance de la consultation de la rubrique « Questions-Réponses » mise en place par la direction, qui progresse de près de 15 % entre 2008 et 2009.
 
@@ -2439,7 +2371,6 @@ Le coût direct de gestion d’un foyer fiscal représente le rapport entre les 
 Ces emplois correspondent aux agents de la direction générale des douanes et des droits indirects (DGDDI) se consacrant uniquement à des tâches comptables, c’est-à-dire les agents en poste dans les recettes régionales ou affectés aux services de caisse des bureaux de douane. L’écart entre la dépense prévue et la dépense réalisée s’explique notamment par la baisse du taux de CAS à 40,46 % pour le mois de décembre 2009.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p078-t147 pages=78 -->
 - **Titre** : ACTION n° 05 : Gestion financière de l’État hors fiscalité
@@ -2486,7 +2417,6 @@ La diminution affichée par rapport à la prévision résulte d'une amélioratio
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 79 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2506,7 +2436,6 @@ Les dépenses de fonctionnement de l’action 05 se sont élevées à 14,39 M€
 Le montant des recettes sur fonds de concours et attributions de produits était estimé à 870 000 € en PLF 2009. Il s’est élevé à 1 711 422 € en exécution 2009. L’écart porte pour l’essentiel sur une attribution de produits (07-2-2-380) pour la rémunération de prestations des services rendus au titre de la prise en charge par les départements informatiques de traitement de la filière gestion publique de la paye mensuelle des agents de divers organismes publics ayant une personnalité juridique distincte de celle de l’État. La forte progression de cette attribution de produits procède de la mise en œuvre de réformes gouvernementales d’envergure qui se traduisent par le transfert des emplois et de la masse salariale du budget de l’État vers celui de ses opérateurs (loi n° 2007-1199 du 10 août 2007 et décret n° 2008-618 du 27 juin 2008). Dans ce nouveau cadre juridique, les personnels des universités rémunérés sur le budget général de l’État le sont désormais sur le budget propre des établissements. Les universités ont l’obligation d’intégrer dans la procédure de paye à façon ces personnels ce qui explique une augmentation du volume des prestations rendues par la DGFiP et de la rémunération afférente. Enfin l’attribution de produits (07-2-2-377) pour la rémunération des services rendus par les comptables directs de la DGFiP au titre du recouvrement des cotisations et contributions sociales dues à l’Établissement national des invalides de la Marine a enregistré les contributions de deux années, générant un écart de + 200 000 € entre la prévision et l’exécution.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p080-t163 pages=80 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2563,7 +2492,6 @@ Aucun crédit d’investissement n’avait été inscrit sur l’action 05 en LF
 Le coût direct du contrôle et du paiement d’une dépense de l’État après ordonnancement représente le rapport entre les coûts directs (personnel, fonctionnement et équipement) des services de la DGFiP en charge de la gestion de la dépense de l’État, calculés hors contribution au CAS pensions, et le nombre de factures payées. La baisse d’environ 3 % de la volumétrie des dépenses de l’État et la hausse concomitante des effectifs consécutive au déploiement des CBCM (renforcement des exigences en matière de qualité comptable et début de la mise en place des services facturiers) ont entraîné, en 2009, une augmentation de 11 % du coût direct unitaire du contrôle et du paiement des dépenses de l’État.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 81 -->
 
 <!-- tableau id=p081-t147 pages=81 -->
 - **Titre** : ACTION n° 06 : Gestion des pensions
@@ -2615,7 +2543,6 @@ Le service des retraites de l’État, nouvellement mis en place, voit son plafo
 Les dépenses de fonctionnement sur l’action 06 ont été de 8,58 M€ en AE et 7,76 M€ en CP, soit une différence par rapport à la LFI de - 3,33 M€ en AE et - 3,45 M€ en CP, qui reflète les écarts suivants : a) l’affranchissement informatique (3,05 M€ en AE et CP) a été inférieur aux prévisions de - 1,55 M€ en AE et CP, du fait d’une difficulté à évaluer le nombre de plis à adresser aux pensionnés de la fonction publique d’État en l’absence d’informations précises lors de l’élaboration du PAP en juillet 2008.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 b) aucune dépense informatique n’a été enregistrée sur cette action alors que les prévisions s’élevaient à 1,3 M€ en AE et 1,4 M€ en CP. La ventilation ex post des consommations de crédits informatiques (cf. explications techniques à l’action 02) permet néanmoins d’afficher une exécution de 0,2 M€ en AE et CP. L’écart constaté sur cette action résulte d’une plus forte internalisation que prévue du projet Neptune. c) les crédits de fonctionnement consommés (5,54 M€ en AE et 4,71 M€ en CP) par le service des retraites de l’État (SRE) sont inférieurs de 0,50 M€ en AE et 0,54 M€ en CP par rapport à la prévision. Cet écart s’explique notamment par un redéploiement en gestion de crédits en dépenses d’investissement essentiellement informatiques, pour un montant de 0,74 M€ en AE et 0,59 M€ en CP. Il convient de noter que le programme 156 a bénéficié, dans le cadre de la réforme de la gestion des retraites, d’un dégel de la réserve de précaution pour un montant de 4 M€ en AE et 1,5 M€ en CP. Ce dégel a notamment permis d’engager pour 0,5 M€ un marché d’assistance à maîtrise d’ouvrage d’animation interministérielle en vue de l’enrichissement des comptes individuels retraite (CIR).
 
@@ -2649,7 +2576,6 @@ Les flux d’activité de référence se sont établis, en 2009, à 4 066 163 do
 - 1 496 847 autres émoluments (contre 1 551 000 en 2008).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 83 -->
 
 <!-- tableau id=p083-t173 pages=83 -->
 - **Titre** : ACTION n° 07 : Gestion financière du secteur public local hors fiscalité
@@ -2697,7 +2623,6 @@ La hausse affichée par rapport à la prévision résulte d'une amélioration de
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les dépenses de fonctionnement réalisées en 2009 d’un montant total de 14,45 M€ en AE et 14,13 M€ en CP sont inférieures à la LFI (hors prévision de fonds de concours) de - 33,56 M€ en AE et - 36,61 M€ en CP. Cet écart concerne les postes suivants : a) les dépenses liées à l’affranchissement informatique (8,63 M€ en AE et 8,39 M€ en CP), inférieures à la prévision pour - 0,21 M€ en CP. Cet écart entre la prévision et l’exécution n’est pas significatif. b) les frais d’huissier de justice (1,62 M€ en AE et 1,65 M€ en CP) dont l’exécution se situe à - 2,88 M€ en AE et - 2,85 M€ en CP en dessous de la prévision. Cet écart résulte d’une poursuite de la rationalisation des dépenses d’huissiers de justice consécutivement aux renégociations locales en gestion 2008 de la convention nationale du 30 novembre 2005 signée entre l’ex-DGCP et la Chambre nationale des huissiers de justice, d’une difficulté à anticiper l’impact de cette rationalisation en juillet 2008 lors de l’élaboration du PAP et de la poursuite de l’optimisation de l’activité des huissiers du Trésor. c) aucune dépense informatique n’a été enregistrée sur cette action alors que les prévisions s’élevaient à 34,9 M€ en AE et 37,6 M€ en CP. La ventilation ex post des consommations de crédits informatiques (cf. explications techniques à l’action 02) permet d’afficher une exécution de 23,4 M€ en AE et 25,6 M€ en CP. Ces dépenses sont liées aux applications destinées aux collectivités locales. Les prévisions de consommations de crédits informatiques, réalisées en juillet 2008, ont été surestimées. d) les dépenses de la trésorerie générale pour l’assistance publique (TGAP) (4,2 M€ en AE et 4,1 M€ en CP) ont fait l’objet d’une imputation sur l’action 07, afin de répondre aux préconisations de la Cour des comptes visant à réduire le poids de l’action 09-02 « Soutien autre que Copernic ». Elle a été possible grâce à la maintenance dont a bénéficié l’outil de suivi budgétaire COGITO. Cette évolution technique n’étant pas connue lors de l’élaboration du PAP 2009, aucune anticipation n’a été possible.
 
@@ -2722,7 +2647,6 @@ Cet écart provient majoritairement de la difficulté à anticiper l’augmentat
 Aucune dépense d’investissement n’était prévue sur l’action 07. Le montant de 0,08 M€ d’AE figurant en exécution 2009 relève d’une erreur d’imputation, tandis que le montant de 0,05 M€ constaté en CP correspond à une dépense de travaux effectuée par la TGAP.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 85 -->
 
 #### COÛTS SYNTHÉTIQUES
 
@@ -2775,7 +2699,6 @@ Au sein du réseau de la DGFiP, les activités opérationnelles correspondant à
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2826,7 +2749,6 @@ ETPT Action 09 Sous-action 01 Soutien Copernic
 La sous-action 9-1 « Soutien COPERNIC » a enregistré entre 2008 et 2009, à périmètre constant, une diminution de 74 ETPT. Cette baisse est liée à un transfert des effectifs chargés de la maîtrise d'œuvre de l'application RSP et de l'intégration des nouvelles applications vers les bureaux du service des systèmes d'information en cours d'année.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 87 -->
 
 Conformément aux souhaits exprimés par le Parlement et la Cour des comptes, la DGFiP a affiné la méthode de ventilation de ses effectifs, réduisant ainsi le poids des effectifs de la sous-action 9-2 « Soutien autre que COPERNIC ». Ainsi, suite à ces améliorations, ce sont plus de 7 000 ETPT imputés sur cette sous-action en 2008, qui ont été fléchés sur les actions 01 à 03, relatives à la fiscalité. En appliquant la nouvelle méthode de répartition, l'évolution des effectifs entre 2008 et 2009 traduirait une diminution de 108 ETPT. Toutefois, il faut souligner que le périmètre de la sous-action « Soutien autre que COPERNIC » est plus large que la notion de « fonction support ». Cette sous-action inclut, en effet, les effectifs qui travaillent sur les fonctions support, mais aussi tous ceux qui n’ont pu être rattachés directement à des fonctions métier (stagiaires des écoles, agents à disposition d’autres programmes, etc.). Ainsi, le chiffre de 15 587 ETPT ne reflète pas le poids des seules fonctions support. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2847,7 +2769,6 @@ L’exécution en dépenses de fonctionnement sur cette sous-action a été de 7
 - les loyers et charges dus à raison des extensions immobilières intervenues depuis 2001 pour accompagner la montée en charge des équipes de maîtrise d'ouvrage et de maîtrise d'œuvre du programme (1,2 M€), - le recours à des contrats de sous-traitance informatique (8,52 M€), - des dépenses d’entretien des logiciels (4,6 M€), - divers frais d’études et recherches (0,8 M€), - le reste des dépenses est constitué d'achat de matériels ou de services, de frais d'entretien et d’autres dépenses spécifiques (2,17 M€). Il n’avait pas été budgété de crédits de titre 3 en LFI 2009 sur la sous-action « Soutien Copernic ». Ce point a été modifié en LFI 2010. Dès lors, afin d'analyser de façon cohérente l'évolution des dépenses du programme COPERNIC, il est indispensable de raisonner globalement en examinant les dépenses constatées sur le hors titre 2. La hausse constatée se limite alors à + 2,24 M€ en AE et + 20,01 M€ en CP. Elle traduit en partie le décalage dans le temps de certains chantiers, et a été couverte par une partie des reports de crédits disponibles. Un écart important demeure entre l’exécution globale (fonctionnement et investissement) constatée sur la sous-action 09-01 « Soutien Copernic » (10,6 M€ en AE et 38 M€ en CP) et la dépense indiquée au titre du grand projet Copernic (- 3,1 M€ en AE et 45,2 M€ en CP). Le tableau ci-dessous a été construit afin d’expliquer ces différences en CP :
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p088-t117 pages=88 -->
 |  |  |
@@ -2897,7 +2818,6 @@ Il convient de noter que même si la part, au sein de l’ensemble des dépenses
 Le poids des dépenses « Informatique » (51 %) sur ce bloc de dépenses est largement supérieur à la prévision (42 % soit 183,7 M€) en raison de l’absence d’imputation directe sur les actions ad hoc des dépenses de cette nature tel qu’envisagé en PAP 2009. Néanmoins la ventilation ex post des dépenses informatiques permet de ramener optiquement la dépense à 169,4 M€, soit 44 % du bloc « accomplissement des missions ». Ces crédits ont permis de financer les évolutions des applications support (pilotage, ressources humaines) ainsi que des applications transverses (portails, annuaires..) pour prendre en compte les effets de la fusion et la participation de la DGFiP à de grands projets ministériels, tels que SIRHIUS (3 M€). Les crédits hors titre 2 étant totalement fongibles, il convient de noter qu’une part des dépenses budgétées en titre 3 a été exécutée en titre 5 (voir ci-dessous la rubrique « dépenses d’investissement ») ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 89 -->
 
 - frais d’affranchissement (27 % soit 121,25 M€)
 
@@ -2931,7 +2851,6 @@ Le montant des recettes sur fonds de concours et attributions de produits était
 Pour une prévision en LFI 2009 de 8,4 M€ en AE et 18 M€ en CP, l’exécution en dépenses d’investissement a été de 2,7 M€ en AE et 20,7 M€ en CP, soit une différence de - 5,7 M€ en AE et + 2,7 M€ en CP. Une partie des reports de crédits de paiement Copernic a donc été mobilisée pour couvrir ces dépenses (cf. ci-dessus dépenses de fonctionnement de la sous-action « Soutien Copernic »). Les crédits d’investissement inscrits sur cette sous-action concernent l’achat et la production interne de logiciels (19,76 M€) ainsi que l’acquisition de matériel informatique (0,96 M€).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### SOUS-ACTION « SOUTIEN AUTRE QUE COPERNIC »
 
@@ -2965,12 +2884,10 @@ Les dépenses d’investissement de cette sous-action se sont élevées en 2009 
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 91 -->
 
 Les dépenses inscrites sur la catégorie 63 concernent notamment des subventions annuelles versées à deux relais de service public situés dans les départements de l’Indre et des Vosges, consécutivement à la suppression de trésoreries (circulaire NORINTK0600073C du ministère de l’intérieur du 02/08/2006). Les dépenses constatées sur la catégorie 64 concernent le paiement de la contribution obligatoire de la DGFiP au CIAT (Inter-American Center of Tax Administrations, Centre inter-américain des administrations centrale), à l’OCDE (Organisation de coopération et de développement économiques) et à l’IOTA (Intra-European Organisation of Tax Administrations, Organisation intra-européenne des administrations fiscales).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 ANALYSE DES COÛTS PLR 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3079,7 +2996,6 @@ STRATEGIE ECONOMIQUE ET FISCALE
 STRATEGIE ECONOMIQUE ET FISCALE
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local ANALYSE DES COÛTS Programme n° 156 93 -->
 
 <!-- tableau id=p093-t147 pages=93 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3128,7 +3044,6 @@ Présentation des fonctions de soutien. L’action « Soutien » regroupe deux s
 - Les autres crédits de l’action sont regroupés dans une sous-action « soutien hors Copernic » : Cette sous-action comprend en premier lieu les crédits correspondant à des fonctions transversales qui participent indirectement à la mise en œuvre de l’ensemble des actions. Il s’agit des fonctions d’état-major et de pilotage des services, des fonctions d’audits et de contrôles internes, de gestion des ressources humaines, de gestion des moyens et de la logistique, et de toutes autres fonctions transversales de nature voisine, dont l’exercice ne relève pas directement des actions de politique publique conduites par la Direction générale des finances publiques (DGFiP).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 ANALYSE DES COÛTS PLR 2009 -->
 
 En second lieu, elle retrace l’ensemble des crédits indivis de titres 3 et 5 de la DGFiP, qu’il s’agisse de dépenses liées aux locaux, au fonctionnement des services, aux frais de justice ou aux dépenses informatiques. Les possibilités d’affectation directe de ces crédits sur une seule action de politique étant par construction limitées, ils représentent une part importante des moyens mutualisés du programme. Modalités de rapprochement et de ventilation des crédits de soutien dans les actions du programme. Les crédits du personnel exerçant des fonctions transversales de soutien au sein du programme sont ventilés de la manière suivante sur les différentes actions :
 
@@ -3167,7 +3082,6 @@ A l’analyse, il apparaît que la prévision effectuée en LFI 2009 après vent
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local ANALYSE DES COÛTS Programme n° 156 95 -->
 
 Modalités de déversement
 
@@ -3202,7 +3116,6 @@ MOYENS DE GESTION DE POLITIQUE ET MODALITES DE VENTILATION DES CREDITS
 - au prorata des moyens alloués et utilisés (dans un cas). Ces crédits sont ensuite répartis sur les différentes actions du programme au prorata des effectifs qu’elles portent et dont le programme 218 assure le soutien ministériel.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 ANALYSE DES COÛTS PLR 2009 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -3239,7 +3152,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local ANALYSE DES COÛTS Programme n° 156 97 -->
 
 #### ANALYSE DES COÛTS COMPLETS
 
@@ -3274,7 +3186,6 @@ b) en coûts complets : le coût des fonctions soutien déversé sur le programm
 # PROGRAMME 311
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus Programme n° 311 99 -->
 
 #### PROGRAMME 311
 
@@ -3291,7 +3202,6 @@ b) en coûts complets : le coût des fonctions soutien déversé sur le programm
 <!-- /sommaire -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus Programme n° 311 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3308,12 +3218,10 @@ Le ministère du budget, des comptes publics et de la réforme de l’État s’
 L'objectif de l'expérimentation menée en 2009 en Loire-Atlantique a été de tester l'outil CHORUS, sans modifier l'organisation des services. A organisation constante, la gestion s'est déroulée dans des conditions satisfaisantes. Les services gestionnaires ont notamment pu mesurer la richesse, la traçabilité totale, ainsi que le niveau très détaillé des informations disponibles dans CHORUS. L'outil, bien que requérant au préalable une formation appropriée et spécifique, leur a permis d'effectuer le pilotage de leurs crédits et de répondre aux demandes du contrôleur financier. A la marge, et à l'appui d'un état des lieux mené à mi-année 2009, des besoins d'amélioration de l'outil ont été exprimés auprès de l'AIFE, relatifs à certaines des restitutions CHORUS. Des modifications de restitutions ont ainsi été obtenues dès l'ouverture de la gestion 2010. La perspective du déploiement généralisé de CHORUS dans les services gestionnaires de la DGFiP au 1er janvier 2011, avec la création de centres de services partagés traitant également les opérations des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE), du ministère de la santé, de la jeunesse et des sports et du ministère de la culture, s'inscrit dans une organisation et des process profondément remaniés.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus RAPPORT ANNUEL DE PERFORMANCES Programme n° 311 101 -->
 
 L'élargissement de l’expérimentation, au 1er juillet 2010, aux services déconcentrés de la DGFiP en région Champagne-Ardenne permettra, d'une part, de tester les circuits rénovés d'exécution de la dépense publique dans CHORUS et la nouvelle organisation qui en découle et, d'autre part, de conforter la validité des hypothèses faites pour la mise en place des nouveaux services (dimensionnement; formation des agents, aménagements immobiliers et équipement informatique…) avant le déploiement généralisé en janvier 2011.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus Programme n° 311 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3344,7 +3252,6 @@ L'élargissement de l’expérimentation, au 1er juillet 2010, aux services déc
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus CRÉDITS DU PROGRAMME Programme n° 311 103 -->
 
 <!-- tableau id=p103-t254 pages=103 lignes="Prévision LFI 2009|Consommation 2009" -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -3371,7 +3278,6 @@ L'élargissement de l’expérimentation, au 1er juillet 2010, aux services déc
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus Programme n° 311 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3418,7 +3324,6 @@ L'élargissement de l’expérimentation, au 1er juillet 2010, aux services déc
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus CRÉDITS DU PROGRAMME Programme n° 311 105 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3441,7 +3346,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus Programme n° 311 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p106-t236 pages=106 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3463,7 +3367,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus CRÉDITS DU PROGRAMME Programme n° 311 107 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3502,7 +3405,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus Programme n° 311 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3541,7 +3443,6 @@ Action n°08 (0,00%)
 Action n°09 (78,68%)
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 311 109 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -3564,7 +3465,6 @@ ACTION n° 08 : Gestion des fonds déposés
 ACTION n° 09 : Soutien
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus Programme n° 311 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3595,7 +3495,6 @@ ACTION n° 09 : Soutien
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus JUSTIFICATION AU PREMIER EURO Programme n° 311 111 -->
 
 <!-- tableau id=p111-t184 pages=111 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3637,7 +3536,6 @@ ACTION n° 09 : Soutien
 Les crédits du programme 311 ont été budgétés en AE=CP, compte tenu de la nature des dépenses en cause. Le solde des engagements non couverts par des CP à la fin de l’exercice 2009 est en conséquence très faible.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus Programme n° 311 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -3685,7 +3583,6 @@ Le projet annuel de performance prévoit que les crédits de titre 3 affectés �
 Les dépenses de fonctionnement de l’action 03 « Fiscalité des particuliers et fiscalité directe locale » correspondent quasi-exclusivement à des dépenses d’affranchissement des services informatiques (le solde marginal étant constitué par les frais d’huissiers de justice de la filière gestion publique directement imputables sur cette action).
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus JUSTIFICATION AU PREMIER EURO Programme n° 311 113 -->
 
 La différence constatée entre la prévision et l’exécution résulte de factures d’affranchissement dont le montant n’avait pu être évalué avec précision lors de l’élaboration du PAP. ACTION n° 05 : Gestion financière de l’État hors fiscalité
 
@@ -3728,7 +3625,6 @@ Les dépenses de fonctionnement de l’action 05 correspondent aux frais d’hui
 Les dépenses de fonctionnement de l’action 06 « Gestion des pensions » sont quasi exclusivement constituées par les dépenses d’affranchissement informatique pour 0,15 M€ en AE et CP (le solde infinitésimal étant constitué par des honoraires pour les huissiers de justice de la filière gestion publique). La différence constatée entre la prévision et l’exécution (0,05 M€) n’est pas significative.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus Programme n° 311 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p114-t147 pages=114 -->
 - **Titre** : ACTION n° 07 : Gestion financière du secteur public local hors fiscalité
@@ -3771,7 +3667,6 @@ Les dépenses de fonctionnement de l’action 07 « Gestion financière du secte
 Il est signalé que les restitutions India par compte PCE diffèrent parfois des données issues de l’application Chorus, utilisée sur ce programme dans le cadre de l’expérimentation menée. Dès lors, quelques difficultés ont été rencontrées pour apprécier exactement la nature de certaines dépenses.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus JUSTIFICATION AU PREMIER EURO Programme n° 311 115 -->
 
 Sont imputées sur l’action 09 les dépenses indivises pour lesquelles il n’a pas été possible d’effectuer une affectation directe à une action de politique publique. Globalement, ces dépenses se sont révélées très proches des prévisions mentionnées en LFI (l’écart en CP se limite en effet à 0,48 M€ en AE et à 0,17 M€ en CP). Elles concernent : a) Les loyers budgétaires : 2,49 M€ en AE et CP, pour une prévision de 2,80 M€. Cette différence résulte d’une surévaluation des loyers budgétaires du département de la Loire-Atlantique au moment de l’élaboration du PAP (lors de son estimation des loyers budgétaires, la DGFiP avait alors tenu compte de la réévaluation d’un site qui finalement n’est pas intervenue en 2009). b) Les loyers : 1,62 M€ en AE et CP, pour une prévision de 2,40 M€. L’écart constaté par rapport à la prévision initiale s’explique notamment par la résiliation d’un bail à Saint-Herblain. c) Les dépenses informatiques : 0,68 M€, pour une prévision estimée à 1 M€. Les services ont en effet mis en œuvre le principe de fongibilité des crédits, pour redéployer une partie de ces crédits sur le fonctionnement courant. d) Les dépenses de fonctionnement courant : 6,59 M€ pour une prévision de 5,40 M€. Il s’agit notamment de frais d’affranchissement (1,88 M€), d’entretien courant immobilier (0,96 M€), de fluides (0,54 M€), de frais de télécommunication (0,24 M€), de frais de justice (0,22 M€), de frais de déplacement (0,17 M€) et de divers frais de fonctionnement courant (2,57 M€). e) Enfin, les dépenses de remises diverses accordées aux débitants de tabac pour la vente de timbres fiscaux, qui relèvent normalement de l’action 02 « Fiscalité des particuliers et fiscalité directe locale » ont été imputées par erreur sur l’action « Soutien » à hauteur de 0,39 M€.
 
@@ -3787,7 +3682,6 @@ Sont imputées sur l’action 09 les dépenses indivises pour lesquelles il n’
 L’écart constaté entre les prévisions en matière d’investissement et les dépenses effectives s’élève à - 1,20 M€ en AE et à - 0,99 M€ en CP. Lors de l’élaboration du PAP 2009, la DGFiP a en effet opéré une répartition approximative des crédits entre le titre 3 et le titre 5, celle-ci n’étant pas en mesure d’estimer avec précision la part des dépenses de fonctionnement courant et de l’informatique relevant de la catégorie immobilisation plutôt que des charges. De plus, le choix final de l’utilisation des crédits délégués aux directions des finances publiques de la Loire-Atlantique leur incombe. Celles-ci ont en effet la possibilité d’optimiser ces crédits et de les consacrer aux actions qu’elles jugent prioritaires. Ont été imputées sur le titre 5 des dépenses d’investissement immobilier (0,43 M€) et d’investissement informatique (0,20 M€), les dépenses de fonctionnement courant immobilisées de par leur nature ou leur montant (0,07 M€), ainsi que des dépenses non codifiées (0,02 M€).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus Programme n° 311 ANALYSE DES COÛTS PLR 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3876,7 +3770,6 @@ Soutien
 Soutien
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus ANALYSE DES COÛTS Programme n° 311 117 -->
 
 <!-- tableau id=p117-t147 pages=117 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3921,7 +3814,6 @@ Le programme 311 « Gestion fiscale et financière de l'État et du secteur publ
 Les résultats des déversements sont conformes à ceux du 156 « Gestion fiscale et financière de l'État et du secteur public local » dont ils représentent le miroir.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus Programme n° 311 ANALYSE DES COÛTS PLR 2009 -->
 
 <!-- tableau id=p118-t156 pages=118 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -3960,7 +3852,6 @@ Une part résiduelle des dépenses du programme 311 est reversée dans le progra
 Les résultats des déversements sont conformes à ceux du programme 156, afin de reconstituer le montant des actions de ce programme.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2009 Gestion fiscale et financière de l’État et du secteur public local : expérimentations Chorus ANALYSE DES COÛTS Programme n° 311 119 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -3999,7 +3890,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 # PROGRAMME 221
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État Programme n° 221 121 -->
 
 #### PROGRAMME 221
 
@@ -4019,7 +3909,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 <!-- /sommaire -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Stratégie des finances publiques et modernisation de l’État Programme n° 221 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4043,7 +3932,6 @@ L’année 2009 constitue pour le programme « Stratégie des finances publiques
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État RAPPORT ANNUEL DE PERFORMANCES Programme n° 221 123 -->
 
 #### OBJECTIF 4 Améliorer la qualité de service aux administrations dans le domaine des systèmes d’information financière de l’Etat
 
@@ -4054,7 +3942,6 @@ L’année 2009 constitue pour le programme « Stratégie des finances publiques
 #### INDICATEUR 5.1 Taux d’avancement de la réalisation du pilote du SI paye
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Stratégie des finances publiques et modernisation de l’État Programme n° 221 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4085,7 +3972,6 @@ L’année 2009 constitue pour le programme « Stratégie des finances publiques
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État CRÉDITS DU PROGRAMME Programme n° 221 125 -->
 
 <!-- tableau id=p125-t254 pages=125 lignes="Prévision LFI 2009|Consommation 2009" -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -4112,7 +3998,6 @@ L’année 2009 constitue pour le programme « Stratégie des finances publiques
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Stratégie des finances publiques et modernisation de l’État Programme n° 221 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4155,7 +4040,6 @@ L’année 2009 constitue pour le programme « Stratégie des finances publiques
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État CRÉDITS DU PROGRAMME Programme n° 221 127 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -4176,7 +4060,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Stratégie des finances publiques et modernisation de l’État Programme n° 221 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p128-t236 pages=128 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4204,7 +4087,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État CRÉDITS DU PROGRAMME Programme n° 221 129 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4257,7 +4139,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Stratégie des finances publiques et modernisation de l’État Programme n° 221 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p130-t162 pages=130 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4268,7 +4149,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 221 Stratégie des finances publiques et modernisation de l’État 131 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -4301,7 +4181,6 @@ Action n°07 (2,54%)
 Action n°08 (1,21%)
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Stratégie des finances publiques et modernisation de l’État Programme n° 221 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -4330,7 +4209,6 @@ ACTION n° 07 : Politique de la fonction publique et modernisation de la gestion
 ACTION n° 08 : Régulation des jeux en ligne
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 221 Stratégie des finances publiques et modernisation de l’État 133 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4357,7 +4235,6 @@ Mode de calcul : l’enquête de satisfaction de la DGME a été réalisée entr
 La DGME est chargée d’animer et de conduire, en liaison avec les ministères, les travaux interministériels de modernisation de l’État. Elle travaille avec toutes les administrations, services centraux et services déconcentrés de l’État, établissements publics et collectivités territoriales, pour construire les référentiels et le cadre de la modernisation, accompagner les expérimentations et veiller à leur généralisation, mutualiser les bonnes pratiques. En entretenant un contact permanent et étroit avec les différentes administrations, en portant des initiatives interministérielles et en coordonnant les chantiers ministériels de modernisation de l’État, la DGME s’efforce d’ajuster en permanence le rythme de ses travaux et les offres d’appui qu’elle propose aux besoins précis des ministères. L’indicateur proposé porte sur le niveau de satisfaction des principaux cadres de l’État quant à l’appui apporté aux administrations par la DGME pour la conduite des travaux de modernisation de l’État, au travers d’actions telles que la mise en place des sites Internet et extranet, des lettres d’information, l’animation des réseaux interministériels, la création de modules de formation, de guides méthodologiques, l’élaboration de référentiels, un appui technique aux services, la participation aux séminaires organisés par les administrations, etc. Il faut noter que plus de huit personnes sur dix reconnaissent la qualité de l’appui de la DGME dans la réussite de leurs projets de transformation. Néanmoins, la cible, fixée à 83 %, n’a pas été atteinte en 2009. Le nouveau cadre de la réforme de l’État que constitue la révision générale des politiques publiques, marqué par une forte ambition et un rythme soutenu, sont des facteurs d’explication de la baisse relative du résultat de cet indicateur.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Stratégie des finances publiques et modernisation de l’État Programme n° 221 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 #### OBJECTIF n° 2 : Rendre visible au citoyen la modernisation de l’Etat
 
@@ -4394,7 +4271,6 @@ Commentaires techniques
 Source des données : BVA et direction du budget (base de données Farandole)
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 221 Stratégie des finances publiques et modernisation de l’État 135 -->
 
 Mode de calcul : Les deux premiers sous-indicateurs sont calculés en proportion de l’ensemble des indicateurs figurant dans les projets annuels de performances des programmes du budget général, des budgets annexes et des comptes spéciaux. La valeur de l’année N correspond au travail coordonné par la direction du budget durant l’année N pour les projets annuels de performances N+1.
 
@@ -4419,7 +4295,6 @@ Les prévisions fixées pour 2009 ont globalement été atteintes. Le sous-indic
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Stratégie des finances publiques et modernisation de l’État Programme n° 221 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Commentaires techniques
 
@@ -4442,7 +4317,6 @@ Commentaires techniques
 Mode de calcul : Le taux d’avancement du projet est déterminé par la réalisation des principales étapes nécessaires à son aboutissement. Ces étapes ont été fixées par le planning validé par les instances de gouvernance de l’ONP (Opérateur national de paye) le 13 décembre 2007. L’avancement des différentes étapes du travail de l’ONP est présenté aux instances de gouvernance de l’ONP qui les valident. Les comptes-rendus de ce comité sont utilisés par le secrétariat général de l’ONP pour déterminer si une étape est terminée ou non et si le taux de réalisation correspondant à cette étape peut ou non être retenu dans le calcul de l’indicateur. Il est attribué à chacune des étapes un pourcentage correspondant à sa part dans le total des durées des différentes étapes du projet. Le taux d’avancement est constitué par le rapport de la somme de la durée des étapes réalisées sur la somme de l’ensemble des étapes (réalisées et à réaliser). Les données peuvent être reconstituées à tout moment à partir de l’échéancier fixé le 13 décembre 2007 et la vérification des étapes déjà réalisées. L’ONP ayant été créé par décret n° 2007-903 du 15 mai 2007, aucun résultat n’est disponible pour l’indicateur pour les années antérieures à 2008.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 221 Stratégie des finances publiques et modernisation de l’État 137 -->
 
 <!-- tableau id=p137-t113 pages=137 -->
 | Principales étapes de la réalisation du pilote du SI paye | % |
@@ -4468,7 +4342,6 @@ Mode de calcul : Le taux d’avancement du projet est déterminé par la réalis
 La construction et la mise en place de la nouvelle chaîne de production de la paye des agents de l’État constituent l’objectif principal de l’ONP d’ici à 2012 ; c’est pourquoi son avancement est retracé au sein de l’indicateur 5.1. A ce jour, la réalisation du pilote SI Paye fait apparaître un taux d’avancement évalué à 37,5 %, légèrement inférieur à la prévision arrêtée lors de l’élaboration du projet annuel de performance 2009. Cet écart s’explique par la poursuite début 2010 de la phase de conception générale, qui a démarré en novembre 2009.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4518,7 +4391,6 @@ Précisions méthodologiques
 En LFI 2009, la prévision de consommation d’emplois du programme s’élevait à 1 063 équivalents temps plein travaillé (ETPT). Au terme de la gestion, la consommation moyenne annuelle s’établit à 921 ETPT, dont 21,5 % de catégorie A+, 55 % de catégorie A, 11,5 % de catégorie B, 12 % da catégorie C.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 139 -->
 
 Le taux de consommation se situe donc à 87 %. L’écart en emplois entre réalisation et LFI 2009 (après transferts en gestion) de -142 ETPT s’explique notamment par le caractère spécifique et technique de certains profils recherchés pour lesquels les délais de recrutements peuvent être sensiblement plus longs que la moyenne. Les recrutements ont été effectués principalement au cours du second semestre de l’année. Entre 2008 et 2009, l’évolution de la consommation à périmètre constant est de +33 ETPT ce qui est inférieur à l’évolution des effectifs initialement prévue en PLF (+84 ETPT). En effet, la création de l’Autorité de Régulation des Jeux en Ligne (ARJEL) a fait l’objet d’un report sur l’année 2010, en raison du décalage de la poursuite de l’examen du projet de loi relatif à l’ouverture à la concurrence et régulation du secteur des jeux d’argent et de hasard en ligne. La mission de préfiguration a ainsi volontairement décalé ses recrutements afin de tenir compte de ce calendrier.
 
@@ -4568,7 +4440,6 @@ Toutes catégories confondues, 196 départs sont intervenus en 2009 (hors transf
 Le nombre de départs constatés en 2009 est supérieur aux prévisions de départ indiquées dans le PAP 2009 du fait notamment d’une mobilité plus importante que prévue des cadres A+ et A.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les dates moyennes de sorties sont estimées à juin pour les agents de catégorie A+ et A, à avril pour les agents de catégorie B et mai pour les agents de catégorie C.
 
@@ -4626,7 +4497,6 @@ La rubrique « Autres » reprend les effectifs des deux services à compétence 
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 141 -->
 
 La consommation des emplois du programme, soit 921 ETPT, se ventile comme suit entre ses actions :
 
@@ -4689,7 +4559,6 @@ La ligne «Autres » reprend notamment les dépenses suivantes :
 Les hausses de la valeur du point fonction publique au 1er juillet 2009 (+0,5 %) et au 1er octobre 2009 (+0,3 %) ont représenté une dépense de 0,2 M€. Par ailleurs, l’extension en année pleine de la revalorisation du point fonction publique 2009 s’est élevée à 0,2 M€.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n° 2009-539 du 6 juin 2009, a été versée à 39 agents du programme pour un coût de 0,048 M€.
 
@@ -4734,7 +4603,6 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 Le montant de la cotisation employeur au Fonds national d’aide au logement a été de 0,176 M€.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 143 -->
 
 <!-- tableau id=p143-t137 pages=143 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -4766,7 +4634,6 @@ La rubrique « Autres », correspond aux prestations facultatives d’action soc
 L’ensemble des crédits transférés au titre du plan de relance de l’économie sur le programme 221 (29,781 M€) a eu pour objectif de financer la majoration temporaire du taux des avances versées sur les marchés publics de l’État, porté de 5 à 20 %. Cette mesure s’appliquait aux marchés en cours d’exécution au 1er janvier 2009 et aux marchés notifiés au plus tard le 31 décembre 2009. L’ONP a ainsi versé à la notification de son marché SI Paye une avance de 17,6 M€. La notification des nombreux marchés nécessaires au déploiement des vagues successives de Chorus a entraîné le versement par l’AIFE de plusieurs avances aux titulaires des marchés concernés, pour un montant total de 11,1 M€. 1,1 M€ n’ont pas été consommés, un titulaire de marché ayant refusé l’avance.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -4802,7 +4669,6 @@ Le coût budgétaire prévisionnel de développement du projet Chorus de 2006 à
 - la préparation de la version 4 (démarrage le 4 janvier 2010) qui étend le périmètre de la solution déployée et met en œuvre certaines fonctionnalités avancées (gestion des stocks et demande d’achat essentiellement) et des fonctions nouvelles (formulaires, dématérialisation). Cette version touche près de 11 000 utilisateurs supplémentaires de Chorus et 10 000 utilisateurs de formulaires, couvre sept ministères et porte sur vingt-quatre programmes du budget général de l’État.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 145 -->
 
 L’année 2010 est marquée par les éléments de contexte suivants :
 
@@ -4819,7 +4685,6 @@ Une analyse multicritère MAREVA a été réalisée en juillet 2007 sur le proje
 Un groupe de travail, placé sous l’égide de l’AIFE et réunissant la direction du budget, la DGFiP, la DGME et le secrétariat général des ministères économique et financier, a mené entre juillet et décembre 2009 l’actualisation du RSI, en se concentrant sur les axes « Rentabilité » et « Risques ». Les axes « Internalités » et « Externalités » du projet ont également été mis à jour. L’exercice d’actualisation mené en 2009 porte sur les gains du projet pour la sphère de l’État (sphère publique) et tient compte des éléments connus à cette date, s’agissant en particulier du déploiement de Chorus.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Évaluation de la nécessité du projet : Maintien de la note A Le projet Chorus répond à une obligation impérieuse de mettre en œuvre la LOLF avec une infrastructure technique adaptée. Outre la dimension réglementaire et technique, la mise en place d’un système d’information intégré doit conduire à une évolution sensible des organisations en administration centrale et dans les services déconcentrés. En effet, les enjeux de la LOLF et la construction de Chorus nécessitent à tous les niveaux de la sphère étatique une réorganisation de la fonction financière de l’État permettant d’améliorer l’efficience de l’action publique. De plus, le projet Chorus doit être porteur de gains de productivité liés à l’outil et à la refonte des organisations. Il doit aussi permettre de réaliser des économies induites par la mise en œuvre de meilleures pratiques en matière de procédures budgétaires et comptables. Évaluation des internalités – Sphère publique : Évolution de B vers A Les principales internalités identifiées portent sur :
 
@@ -4832,12 +4697,10 @@ Un groupe de travail, placé sous l’égide de l’AIFE et réunissant la direc
 - la valorisation et la motivation des agents (évolution des fonctions des agents, du contenu de leur travail). Par ailleurs, la possibilité d’intégrer et de traiter via Chorus des factures sous format dématérialisé sera source de gain de temps pour l’État et les fournisseurs et devrait permettre une diminution des intérêts moratoires en réduisant mécaniquement le temps moyen de traitement des factures. Ces impacts significatifs de Chorus expliquent l’évolution du cadran de B vers A.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 147 -->
 
 Évaluation des externalités pour les entités privées (entreprises et établissements) : Évolution de A vers B Les principales externalités identifiées portent sur les gains qualitatifs externes (gain en image, réduction des délais de paiement pour les fournisseurs, accès simplifié et économies liées à l’envoi de factures dématérialisées). Elles ne sont pas encore mesurables et seront difficilement quantifiables. Évaluation de la maîtrise du risque : Maintien de la note D Le projet Chorus fait l’objet d’un suivi sur la base d’un tableau de bord présenté en comité d’orientation stratégique et structuré autour des thèmes suivants : contexte stratégique, construction de la solution Chorus, architecture technique et sécurité, déploiement, fonctionnement permanent, trajectoire et RSI, gouvernance et communication. Sur le plan technique, le projet Chorus doit disposer d’une architecture capable de supporter un nombre d’utilisateurs ministériels estimé à 25 000 dans l’ensemble des services de l’État (administration centrale et services déconcentrés). L’objectif de l’administration est de rester dans le standard du progiciel et de limiter au maximum les développements spécifiques. Dans ce contexte, les risques techniques sont réels mais inhérents à tout projet innovant. S’agissant du déploiement, la dimension « conduite du changement » est prise en compte avec la constitution d’une équipe dédiée à l’AIFE et des équipes affectées sur cette mission dans les ministères. Évaluation de la rentabilité – Sphère étatique : Évolution de A vers B Lors de son audition à l'Assemblée nationale, devant la commission des finances, de l'économie générale et du contrôle budgétaire, le 13 janvier 2009, le Ministre du Budget avait pris l'engagement de présenter au Parlement des éléments d'actualisation du retour sur investissement de Chorus au regard des premiers déploiements. Le scénario retenu initialement fixait le coût total de Chorus sur la période 2006-2015 à 1 110,4 M€ avec une valeur actuelle nette (VAN) de 866 M€ et un gain annuel récurrent estimé à 465 M€. S’agissant des gains d’effectifs liés à la réorganisation de la chaîne de la dépense de l’État et à la professionnalisation des agents, grâce à la mise en place de centres de services partagés au niveau régional et à la généralisation des services facturiers, les travaux menés par les ministères, tant en administration centrale (exemple du ministère de la justice) que dans les services déconcentrés (exemple du ministère de l’éducation nationale), permettent à ce stade de conserver les hypothèses initiales. S’agissant de l’évaluation du coût du projet, au vu des éléments connus à ce jour, le coût total de Chorus sur la période 2006-2015 est estimé à 1 009 M€, avec une valeur actualisée nette de 757 M€ et un gain annuel récurrent estimé à 432 M€. La diminution, à ce stade, du coût global de Chorus, s’explique par la diminution des coûts récurrents (grâce à la diminution du nombre d’utilisateurs de l’application qui permet notamment une réduction du nombre de licences). La diminution de la VAN et celle du gain récurrent annuel s’expliquent, quant à elles, par des décalages de coûts et de gains liés à l’évolution de la trajectoire de Chorus. La moitié des investissements ont en effet été réalisés au second semestre 2009 alors que dans les premiers scénarios de l’IGF (réalisés au lancement du projet en 2006), les investissements étaient réalisés pour moitié au premier semestre 2008. La rentabilité a été évaluée sur 2006-2015, soit dix années correspondant à la durée habituelle d’évaluation des projets dans le cadre d’études de RSI. Cette durée n’a pas été modifiée.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p148-t184 pages=148 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4881,7 +4744,6 @@ Les engagements restant à couvrir par des crédits de paiements au 31 décembre
 - 66 % se rapportent aux programmes Accord et surtout Chorus, - 21 % sont liés au développement du SIRH-Paye, - 11 % sont relatifs au réseau interministériel SIGMA, dont le support juridique a été renouvelé en 2009 pour une durée de trois ans. Environ deux tiers de ces engagements doivent être soldés par des CP en 2010 et le tiers restant devrait l’être en 2011.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 149 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -4925,7 +4787,6 @@ Suite à une erreur d’imputation dans les outils de gestion, des crédits de l
 - l’exécution des marchés relatifs à la modernisation de la gestion financière de l’État. Le montant des crédits consommés à ce titre s’est établi à 2,1 M€ en AE et à 1,3 M€ en CP, ce qui traduit une accélération dans la réalisation de ces marchés par rapport à 2008. La sous-consommation relative des CP est due au décalage des paiements liés à l’exécution des marchés.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p150-t173 pages=150 -->
 - **Titre** : ACTION n° 04 : Modernisation de l’Etat
@@ -4973,7 +4834,6 @@ De plus, lors de la bascule 2008 à 2009 dans le système d'information financie
 Les crédits de titre 3 portent les projets de la DGME, à l’exception de la part amortissable des logiciels développés en interne d’un coût de développement supérieur à 1 M€ et des subventions octroyées.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 151 -->
 
 <!-- tableau id=p151-t152 pages=151 -->
 - **Titre** : Ces crédits ont permis à la direction générale de la modernisation de l’État (DGME) de mener en 2009 les actions et projets prévus dans les quatre domaines suivants :
@@ -5002,7 +4862,6 @@ La DGME apporte son concours à la conception, à la planification et à la mise
 La réussite de la transformation nécessite d’abord que le programme et la gouvernance de la transformation au sein de chaque ministère soient fixés. Ensuite, la mise en œuvre des mesures prioritaires décidées lors des CMPP doit être sécurisée. L’aide de la DGME est ainsi apportée sur des projets de réorganisation, tant au niveau central qu’au niveau déconcentré ou d’élaboration de projets de services. Enfin, des avancées emblématiques, qui ont un impact rapidement communicable aux agents et aux citoyens – comme la réduction fin 2009 des délais de paiement au sein du service facturier des ministères économique et financier – doivent être identifiées et sécurisées. 6,18 M€ en AE et 9,68 M€ en CP ont été consommés en 2009 pour réaliser cette mission. c) Sécuriser les axes de travail interministériels à fort impact
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Il s’agit notamment d’accompagner les ministères à prendre en compte l’impact des réformes sur les ressources humaines ou d’en tirer les conséquences en termes d’optimisation des fonctions support. 5,38 M€ en AE et 3,33 M€ en CP ont été consommés en 2009 pour réaliser cette mission. 3) Projets
 
@@ -5023,7 +4882,6 @@ En matière d’accueil, pour aider les ministères à hisser leurs services au 
 « Mon.Service-public.fr » a franchi le cap des 300 000 abonnés et compte plus de 12 000 visites par jour. Le dispositif est maintenant bien installé dans les usages de l’administration électronique et bénéficie d’une excellente fiabilité. En 2009, une quinzaine de nouveaux partenaires ont été raccordés à « Mon.Service-public.fr », offrant ainsi un accès unifié à la quasi-totalité de la sphère sociale. A l’occasion d’une communication en Conseil des ministres le 9 décembre 2009, « Mon.Service-public.fr » a en outre été positionné comme le guichet unique des démarches administratives en ligne, ce qui augure d’un ambitieux déploiement.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 153 -->
 
 Les crédits de titre 3 sur ce projet sont relatifs à l’hébergement et l’exploitation de ce dispositif ; en 2009, cela représente 1,19 M€ en AE et 2,36 M€ en CP. d) Démarches en ligne
 
@@ -5047,7 +4905,6 @@ Ces crédits portent essentiellement des dépenses relatives à l’immobilisati
 - « Mon service-public » (0,31 M€ en AE et 1,29 M€ en CP), - « Ma démarche en ligne » (2,79 M€ en AE), - serveur de formulaires et subvention en ligne (2,38 M€ en AE et 3,53 M€ en CP).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p154-t150 pages=154 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5100,7 +4957,6 @@ Cette action supporte 198 ETPT affectés à l’Agence pour l’informatique fin
 La consommation restituée comprend les dépenses de fonctionnement du titre 3, mais également les dépenses d’investissement du titre 5 qui sont classées en charges de la classe 6 du Plan comptable de l’État. La consommation révisée ne porte que sur les seuls moyens de fonctionnement de l’AIFE imputés budgétairement sur le titre 3. En effet, le périmètre du budget de fonctionnement de l’Agence se limite aux opérations de gestion courante de la structure : les charges immobilières, la logistique, les formations, les frais de missions et de déplacements, les moyens informatiques et les frais de télécommunications. Par grandes catégories de dépenses, la consommation du budget de fonctionnement de l’AIFE se décline comme suit :
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 155 -->
 
 <!-- tableau id=p155-t201 pages=155 -->
 | Catégorie | Autorisations d’engagement consommées | Crédits de paiement consommés |
@@ -5137,7 +4993,6 @@ Précisions :
 La consommation restituée porte sur les seules dépenses d’investissement du titre 5 imputées en immobilisations de la classe 2 du Plan comptable de l’État. La consommation révisée intègre non seulement les dépenses de classe 2 mais également les charges de classe 6 afférentes à des opérations d’investissement et rattachées budgétairement au titre 5 pour les motifs suivants. L’AIFE a pour mission de construire, développer, déployer et maintenir les systèmes d’information financière de l’État. Les projets informatiques qu’elle conduit sont assimilés à des opérations d’investissement imputables sur le titre 5 « dépenses d’investissement » dès la programmation budgétaire initiale. L’imputation comptable intervient dans Accord LOLF au moment de la mise en paiement sur la base du dossier de liquidation, qui intègre le code catégorie de l’imputation budgétaire. Cette technique d’imputation comptable engendre des écarts de consommation budgétaire dans la mesure où la nature exacte de la dépense n’est connue qu’au moment de la liquidation. A cette étape du cycle de la dépense, un traitement différencié est opéré entre les opérations immobilisables à imputer en classe 2 et donc sur le titre 5 « dépenses d’investissement » et celles qui se rattachent à des charges de fonctionnement (classe 6) avec une imputation sur le titre 3 en comptabilité budgétaire. En application de la norme comptable n° 5 portant sur les immobilisations, l’une des conditions de comptabilisation des projets informatiques à l’actif du bilan de l’État est le bénéfice attendu et probable des avantages économiques futurs ou du potentiel de services rendus. La norme comptable prévoit que le seuil de projet informatique est fixé à 1 million d’euros, seuil à partir duquel les éléments d’un projet informatique sont susceptibles d’être immobilisés. Tel est le cas pour le SCN SIFE, dont la vocation est de construire des systèmes d’information financière interministériels de valeur significative. Dans ce contexte réglementaire et considérant que chaque marché, support juridique d’Accord LOLF et du programme Chorus constitue une opération d’investissement au sens de l’article 8 de la LOLF, « ensemble cohérent et de nature à être mis en service ou exécuté sans adjonction », les engagements de dépenses de l’AIFE sur ses projets informatiques sont systématiquement imputés sur le titre 5 « dépenses d’investissement ». Toutefois, chaque projet comporte plusieurs phases de réalisation dont seuls la conception détaillée, le développement et la maintenance évolutive sont immobilisables en application des dispositions de la norme comptable n° 5. Au moment de la mise en paiement, les opérations constitutives de ces phases sont définitivement imputées en investissement. En revanche, les opérations telles que la conception générale et le déploiement d’un projet, qui sont assimilées à des charges, sont traitées comme des dépenses de fonctionnement. Le reclassement opéré dans les applications au moment de la liquidation et de la mise en paiement engendre ainsi des consommations minorées sur le titre 5 « dépenses d’investissement » et oblige à opérer des corrections pour reconstituer la réalité financière de chaque tranche fonctionnelle d’un programme d’investissement. Cette procédure se traduit par une consommation globale sur le titre 5 de 155,9 M€ en AE et de 163,8 M€ en CP. Au regard des prévisions du PAP 2009, les consommations budgétaires se répartissent de la manière suivante :
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p156-t287 pages=156 -->
 | (en millions d’euros) | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
@@ -5165,7 +5020,6 @@ Ce domaine d’activités regroupe les travaux d’assistance et de support à l
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 157 -->
 
 Le principal poste de dépenses « Accord LOLF » porte sur le fonctionnement permanent de la solution applicative et la maintenance de son architecture technique qui doivent être assurés dans des conditions optimales d’exploitation et de qualité de service jusqu’à son remplacement par le système d’information Chorus. Système cible Chorus
 
@@ -5189,7 +5043,6 @@ Le principal poste de dépenses « Accord LOLF » porte sur le fonctionnement pe
 Formulaires » : 0,9 M€), -   de l’assistance à maîtrise d’ouvrage (0,6 M€).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p158-t147 pages=158 -->
 - **Titre** : ACTION n° 06 : Systèmes d’information et production de la paye
@@ -5239,7 +5092,6 @@ Suite à une erreur d’imputation au niveau de l’action n° 04 dans les outil
 Les autorisations d’engagement consommées sur le titre 5 ont trait, pour l’essentiel, au marché SI Paye. En 2009, l’ensemble des crédits relatifs à la tranche ferme forfaitaire du marché a été engagé, soit 88,3 M€.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 159 -->
 
 S’agissant des crédits de paiement, 32,6 M€ ont été consommés dans le cadre du marché SI Paye, dont 17,6 M€ au titre de l’avance forfaitaire du marché. Le solde des crédits consommés en AE et en CP correspond aux dépenses effectuées dans le cadre du marché « Noyau SIRH commun », passé en 2005 par l’Agence pour le développement de l’administration électronique (ADAE) avec la société SAP, dont le suivi d’exécution a été repris par l’ONP. GRANDS PROJETS
 
@@ -5278,7 +5130,6 @@ L’Opérateur national de paye conduit au niveau interministériel la mise en �
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p160-t171 pages=160 -->
 - **Titre** : EFFECTIFS
@@ -5313,7 +5164,6 @@ La Mission de préfiguration de l’ARJEL a été créée en avril 2009. L’exe
 - d’autre part, les dépenses liées à l’information des opérateurs et des joueurs ainsi que les dépenses liées au contentieux juridique ne pouvaient pas être engagées avant l’ouverture du marché.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État ANALYSE DES COÛTS Programme n° 221 161 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5408,7 +5258,6 @@ SOUTIEN DE LA POLITIQUE DE  LA DÉFENSE
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Stratégie des finances publiques et modernisation de l’État Programme n° 221 ANALYSE DES COÛTS PLR 2009 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -5452,7 +5301,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État ANALYSE DES COÛTS Programme n° 221 163 -->
 
 Modalités de déversement
 
@@ -5483,7 +5331,6 @@ MOYENS DE GESTION DE POLITIQUE ET MODALITES DE VENTILATION DES CREDITS
 Les ventilations croisées des dépenses de soutien ou polyvalentes entre les programmes politique ou de soutien au prorata des ressources affectées à la réalisation de chaque action paraît pertinente. Les écarts constatés en analyse des coûts s’expliquent en gestion mais ne sont pas imputables à des évolutions des modalités de déversement.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Stratégie des finances publiques et modernisation de l’État Programme n° 221 ANALYSE DES COÛTS PLR 2009 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -5521,7 +5368,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 - en coûts complets : le coût des fonctions soutien déversées sur le programme selon les modalités précisées dans la présentation de l’analyse des coûts des programmes « Conduite et pilotage des politiques économique et financière ».
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2009 Stratégie des finances publiques et modernisation de l’État ANALYSE DES COÛTS Programme n° 221 165 -->
 
 L’écart entre la consommation budgétaire et les charges portées en comptabilité générale au cours de l’exercice 2009, s’explique principalement :
 
@@ -5538,7 +5384,6 @@ L’écart entre la consommation budgétaire et les charges portées en comptabi
 # PROGRAMME 218
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière Programme n° 218 167 -->
 
 #### PROGRAMME 218
 
@@ -5558,7 +5403,6 @@ L’écart entre la consommation budgétaire et les charges portées en comptabi
 <!-- /sommaire -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et pilotage des politiques économique et financière Programme n° 218 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5577,7 +5421,6 @@ L’écart entre la consommation budgétaire et les charges portées en comptabi
 - renforcer la cohérence et la convergence des politiques menées par les programmes des ministères, notamment grâce à l’action du secrétariat général, - améliorer la qualité des services rendus, aussi bien vers les publics externes que les publics internes aux ministères, - accroître les résultats, tant au niveau économique, que social et environnemental, des activités de gestion des moyens. L’engagement des acteurs du programme dans le processus de proposition (corps d’inspection et de contrôle) et de mise en œuvre des mesures de la révision générale des politiques publiques (RGPP) s’est poursuivi en 2009. Le secrétariat général s’est fortement impliqué dans la mise en œuvre des mesures RGPP de portée ministérielle : création des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE) et des directions départementales interministérielles (DDI), notamment pour ce qui concerne l’accompagnement des réformes dans toutes leurs dimensions : sociales, immobilières, indemnitaires… En lien avec les travaux conduits par l’Opérateur national de paye (ONP), le secrétariat général s’est également mobilisé sur le développement du SIRH ministériel SIRHIUS, vers lequel l’ensemble des SIRH des différentes directions des deux ministères doit converger, et a piloté les travaux permettant de définir la future organisation de la fonction RH (centres de gestion RH mutualisés).
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière RAPPORT ANNUEL DE PERFORMANCES Programme n° 218 169 -->
 
 #### L’année 2009 a enfin vu l’engagement, le développement ou la concrétisation de plusieurs chantiers visant au développement d’une GRH individualisée, plus qualitative, avec : - le lancement d’une démarche de labellisation des ministères dans le cadre de la politique volontariste voulue par
 
@@ -5588,7 +5431,6 @@ les ministres en faveur de la diversité et de l’égalité professionnelle. Ce
 - la finalisation du répertoire des métiers ministériels, support indispensable au développement d’une gestion individuelle et collective des métiers et des compétences. Les démarches engagées les années précédentes pour améliorer la qualité des services rendus aux bénéficiaires des prestations du programme ont été approfondies. Ainsi dans le domaine des ressources humaines, la direction des personnels et de l’adaptation de l’environnement professionnel (DPAEP) a signé une nouvelle version des contrats de service avec la direction du budget, la direction générale du trésor (DGT) et la direction des affaires juridiques (DAJ) et a signé des contrats avec trois nouvelles structures : la direction générale de l’administration et de la fonction publique (DGAFP), la direction générale de l’emploi et de la formation professionnelle (DGEFP), la direction générale de la compétitivité, de l’industrie et des services (DGCIS). La DAJ a pour sa part signé quatre nouvelles conventions de service avec ses clients et ses partenaires (contrôle général économique et financier, direction générale des finances publiques, service des achats de l’État, ministère de l’écologie, de l’énergie, du développement durable et de la mer), afin d’améliorer l’organisation du travail en commun et la qualité de la prestation finale. En outre, en application des décisions issues de la RGPP (juillet 2008), la DPAEP a mené à bien le chantier de réorganisation de la fonction financière de l’administration centrale, qui s’est traduit au 1er janvier 2010 par la création d’un centre de prestations financières (CPFi) organisé autour du progiciel de gestion intégré Chorus. Ce centre de services partagés a vocation à exécuter une grande partie des opérations financières de structures d’administration centrale ou de « têtes de réseau », au fur et à mesure du déploiement de Chorus. Les travaux de préfiguration d’un centre de services partagés RH d’administration centrale ont également été engagés. En matière de maîtrise des coûts, l’année 2009 a vu la création du service des achats de l’État (SAE), en application des décisions du conseil de modernisation des politiques publiques. Ce service à compétence nationale, rattaché au ministre chargé du budget, a une compétence interministérielle. Il est chargé de définir et de mettre en œuvre les stratégies d’achats concernant les achats courants des services de l’État, ainsi que de conduire un programme de professionnalisation des organisations achat. Par ailleurs, il poursuit l’action menée par l’ex-agence centrale des achats (ACA) au profit des directions et services des ministères économique et financier. Les opérateurs de l’État peuvent également participer à la mise en œuvre de la politique du SAE. Une importante réorganisation a été menée par le SIRCOM : recentrage sur la stratégie de communication, fermeture des CRICOM dans le cadre de la réforme territoriale de l’État, arrêt de certains supports devenus obsolètes. Enfin, la fin de l’année 2009 a été marquée par la décision des ministres de créer un nouveau secrétariat général élargi au service de communication et à la DPAEP. Cette décision traduit la volonté de renforcer les fonctions de coordination et de pilotage des politiques ministérielles dont le secrétariat général a la charge et d’assurer, par ce regroupement fonctionnel, des circuits de travail plus fluides et une meilleure qualité de service aux directions des ministères et à leurs agents. La réorganisation doit se mettre en place dès le printemps 2010. D’une manière générale, la performance du programme apparaît en léger retrait par rapport à 2008. En effet, un seul objectif est pleinement atteint (objectif n° 2 « Améliorer la qualité des prestations de conseil et d’audit »). L’objectif n° 3 « Mettre en œuvre une gestion personnalisée des ressources humaines » n’est pas atteint. Les objectifs n° 1, 4 et 5 ne sont pas atteints dans leur totalité, puisque certains indicateurs ont des résultats inférieurs aux prévisions. Ces résultats contrastés peuvent résulter des réorganisations touchant les services, qui ont pu affecter indirectement certains processus ou actions.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Conduite et pilotage des politiques économique et financière Programme n° 218 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 <!-- tableau id=p170-t176 pages=170 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -5614,7 +5456,6 @@ les ministres en faveur de la diversité et de l’égalité professionnelle. Ce
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière CRÉDITS DU PROGRAMME Programme n° 218 171 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5665,7 +5506,6 @@ les ministres en faveur de la diversité et de l’égalité professionnelle. Ce
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conduite et pilotage des politiques économique et financière Programme n° 218 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5708,7 +5548,6 @@ les ministres en faveur de la diversité et de l’égalité professionnelle. Ce
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière CRÉDITS DU PROGRAMME Programme n° 218 173 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -5728,7 +5567,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conduite et pilotage des politiques économique et financière Programme n° 218 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p174-t236 pages=174 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5759,7 +5597,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière CRÉDITS DU PROGRAMME Programme n° 218 175 -->
 
 <!-- tableau id=p175-t237 pages=175 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5772,7 +5609,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conduite et pilotage des politiques économique et financière Programme n° 218 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5818,7 +5654,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière CRÉDITS DU PROGRAMME Programme n° 218 177 -->
 
 <!-- tableau id=p177-t137 pages=177 -->
 - **Titre** : DÉCRET D’ANNULATION
@@ -5912,7 +5747,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conduite et pilotage des politiques économique et financière Programme n° 218 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p178-t602 pages=178 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -5925,7 +5759,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière CRÉDITS DU PROGRAMME Programme n° 218 179 -->
 
 <!-- tableau id=p179-t137 pages=179 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -5936,7 +5769,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et pilotage des politiques économique et financière Programme n° 218 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -5966,7 +5798,6 @@ Action n°04 (1,96%)
 Action n°05 (54,24%)
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 218 Conduite et pilotage des politiques économique et financière 181 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -6025,7 +5856,6 @@ ACTION n° 04 : Contribution au respect du droit et à la sécurité juridique
 ACTION n° 05 : Prestations d’appui et support
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et pilotage des politiques économique et financière Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6078,7 +5908,6 @@ Une étude est réalisée par ministère (économie et budget).
 La finalité de la communication conduite à partir des crédits de ce programme est d’accroître la connaissance et la compréhension par le plus grand nombre des mesures entrant dans le périmètre d’action des ministères économique et financier et pour lesquelles il existe un lien entre taux de notoriété et taux d’adhésion. Deux indicateurs sont extraits des observatoires externes et internes, réalisés auprès respectivement du grand public et des agents des ministères, et permettent d’apprécier le « taux de notoriété moyen des projets ou actions ministériels auprès du grand public » et le « taux de connaissance déclaré par les agents des évolutions ministérielles ». Les résultats des indicateurs rattachés à cet objectif sont supérieur aux prévisions pour le premier et inférieur pour le second.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 Conduite et pilotage des politiques économique et financière 183 -->
 
 En ce qui concerne l’indicateur 1.1, la cible 2009 a été fixée à 54,5 %, en légère progression par rapport à 2007 sans avoir connaissance de la progression exceptionnelle des résultats 2008, marqués par une forte médiatisation des lois « TEPA » (travail, emploi et pouvoir d’achat) et « LME » (loi de modernisation de l’économie) et des mesures liées à l’impôt et à la crise financière. En 2009, la notoriété des actions ministérielles progresse de nouveau notablement au-delà des prévisions effectuées (+ 8,2 points par rapport à la cible 2009 et + 6,5 points par rapport aux résultats 2008). Les actions du ministère de l’économie, de l’industrie et de l’emploi les mieux mémorisées sont les mesures de soutien à l’activité et à l’emploi, notamment la baisse de la TVA dans la restauration, les mesures pour l’emploi des jeunes ou l’auto-entreprenariat, qui ont fait l’objet de nombreuses actions d’information. S’agissant du ministère du budget, des comptes publics, de la fonction publique et de la réforme de l’État, la communication sur la réforme de la taxe professionnelle et sur la lutte contre les fraudes fiscales et sociales a été très importante. En ce qui concerne l’indicateur 1.2, le résultat est inférieur aux prévisions de 5,5 points. Il progresse cependant par rapport à celui obtenu en 2008 (+ 14,5 points) pour revenir à un niveau proche de celui de 2007. Cet écart de près de 15 points entre 2008 et 2009 tient pour partie au changement de libellé de la question intervenu lors de la vague de novembre 2008 (les chantiers de modernisation avaient alors été inscrits « dans le cadre de la RGPP »). Cette modification a entraîné une rupture dans l’historique des résultats et a montré que les personnels ne faisaient pas nécessairement le lien entre les changements ministériels et la politique gouvernementale de révision générale des politiques publiques. En 2009, la question a été posée selon la formulation antérieure à novembre 2008 afin de poursuivre la comparaison des données. Le niveau de connaissance mesuré en 2009 est en augmentation d’1,5 point par rapport à 2007. La connaissance de la démarche de modernisation s’améliore à la DGDDI, à la DGCCRF ainsi qu’à la DGCIS. Le niveau de connaissance des agents sur des chantiers précis continue de progresser, notamment sur celui de la réorganisation de la DGFiP. OBJECTIF n° 2 : Améliorer la qualité des prestations de conseil et d’audit
 
@@ -6111,7 +5940,6 @@ La mesure de la satisfaction s’appuie sur un dispositif basé sur un questionn
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conduite et pilotage des politiques économique et financière Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Commentaires techniques
 
@@ -6150,7 +5978,6 @@ NB : le calcul de l’indicateur cumulé sur l’année a évolué en 2009, pass
 Sur cet objectif, les trois indicateurs présentent des résultats supérieurs aux prévisions. L’Inspection générale des finances maintient ses bons résultats des années précédentes. Elle a renforcé son dispositif de suivi des réponses des commanditaires en instaurant un système d’alerte en cas d’absence de réponse afin d’améliorer le taux de retour de réponses obtenues aux questionnaires envoyés pour garantir encore davantage la représentativité des données collectées. Le deuxième indicateur concerne les directions partenaires du CGEFi au titre de ses fonctions de contrôle et les commanditaires des missions d’audit ou de conseil qu’il assure par ailleurs. Les résultats portent sur 22 fiches d’enquête et 13 missions de contrôle. Le taux obtenu en 2009 (100 %) confirme une tendance déjà notée en 2008. Les objectifs revus à la baisse en 2008, compte tenu du nouveau mode de calcul plus exigeant, sont largement dépassés. S’agissant du 3ème indicateur, la forte mobilisation de l’encadrement et des équipes de la DAJ a permis un résultat 2009 qui dépasse de 7,8 points la prévision (89 %) de l’indicateur 2.3. Ce résultat est d’autant plus notable qu’il a été atteint dans un contexte de réorganisation de la direction. Les consultations entrant dans le périmètre de l’indicateur ont progressé de 17 % (497 en 2009 contre 423 en 2008).
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 Conduite et pilotage des politiques économique et financière 185 -->
 
 #### OBJECTIF n° 3 : Mettre en oeuvre une gestion personnalisée des ressources humaines
 
@@ -6201,7 +6028,6 @@ Mode de calcul : cet indicateur doit permettre de mesurer les efforts des minist
 La gestion personnalisée des ressources humaines vise à donner à chaque agent les moyens d’adapter ses compétences à l’évolution de ses fonctions par la formation, d’exprimer ses aspirations professionnelles et d’avoir une meilleure lisibilité sur ses perspectives d’évolution professionnelle au moyen de l’entretien d’évaluation-notation. L’entretien annuel est un élément important de la gestion plus individualisée de la gestion des ressources humaines. L’indicateur 3.1 affiche une baisse de 3,1 points par rapport à 2008, qui résulte directement d’un décalage du calendrier de la campagne d’évaluation au sein de la direction générale des finances publiques (DGFiP), qui est de loin la plus grosse direction à réseau des ministères économique et financier et qui a été particulièrement impactée par des opérations de fusion et de restructuration de services. En revanche, huit des onze directions et services gestionnaires soumis au dispositif d’évaluation-notation, moins impactées par la RGPP, affichent des taux de réalisation supérieurs à 60 % (six d’entre eux dépassent les 75 %, avec des résultats s’échelonnant de 77,6 % à 93,5 %) et améliorent sensiblement leur performance par rapport aux années précédentes.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et pilotage des politiques économique et financière Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 En ce qui concerne l’indicateur 3. 2, le taux de réalisation enregistre une diminution de 1 point par rapport à 2008 et se situe à 1,6 point de la prévision. Cette diminution est liée au contexte de réorganisation des services notamment à la DGFiP et à la DGCCRF qui a rendu plus difficile le départ en formation des agents. Ces réorganisations nécessitent cependant un accompagnement par le biais de formations qui se mettent en place en 2010. OBJECTIF n° 4 : Améliorer les conditions d’emploi, de travail et de vie des agents et de leurs familles par la mise en oeuvre de prestations d’action sociale adaptées.
 
@@ -6232,7 +6058,6 @@ Mode de calcul :
 - au numérateur, du nombre de familles inscrites dans le logiciel ULYSSE (gestion automatisée des inscriptions en colonies de vacances) ayant un quotient familial fiscal mensuel compris entre les tranches 1 à 6 incluses (grille tarifaire EPAF), soit 10 449 familles en 2009, - au dénominateur, du nombre total de familles inscrites. Les « inscrits » recensent les familles qui ont déposé une demande d’inscription à une prestation « vacances enfants » pour la période considérée, quel que soit leur tranche d’appartenance. Le quotient familial fiscal mensuel est l’élément déterminant du calcul du tarif du séjour. Le seuil de 1 000 euros (6ème tranche tarifaire de la grille EPAF) a été retenu car il correspond à un revenu net mensuel d’environ 3 000 euros pour une famille avec deux enfants, soit environ trois fois le montant du SMIC (valeur nette au 1er janvier 2010) ou bien deux fois le salaire médian.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 Conduite et pilotage des politiques économique et financière 187 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -6259,7 +6084,6 @@ L’année 2007 a été la dernière année du programme initial fixé à l’ag
 L’indicateur synthétique s’appuie sur deux données de base : les prix obtenus (comparaison dans le temps de l’évolution en pourcentage ou en valeur absolue des prix contractualisés pour des produits ou services identiques ou similaires) et les niveaux de dépenses. Le gain résulte soit de l’application de l’évolution en pourcentage du prix à la dépense constatée lors de l’année de référence, soit de l’application du prix en euros à une prévision de commande en volume lorsque celle-ci peut être établie. La méthode permet donc d’additionner les gains obtenus à volumes constants avec ceux résultant d’une diminution des volumes commandés qui provient également d’une amélioration de la gestion. Le périmètre de la mesure correspond à la totalité des crédits de fonctionnement des ministères économique et financier.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et pilotage des politiques économique et financière Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 #### INDICATEUR 5.2 : Effectifs affectés à la gestion des ressources humaines rapportés aux effectifs gérés
 
@@ -6314,7 +6138,6 @@ Cet indicateur est calculé par la mise en rapport :
 Cette nouvelle définition a été prise en compte pour le RAP 2009 et les valeurs des ratios 2007 et 2008 ont été mises à niveau en conséquence. En outre, une erreur matérielle a été corrigée par rapport à la valeur des ratios selon cette nouvelle méthode et affichés dans le PAP 2010.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 Conduite et pilotage des politiques économique et financière 189 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -6339,7 +6162,6 @@ Ce résultat provient essentiellement des opérations des fusions de services et
 - une évolution significative du poste « consommables » sur la partie « matériel », dont il est encore difficile de savoir si elle résulte d’une meilleure prise en compte de la dépense ou bien d’un réel accroissement.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6389,7 +6211,6 @@ En LFI 2009, la prévision de consommation d’emplois du programme s’élevait
 - la mise en œuvre du schéma d’emplois 2009 ;
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 191 -->
 
 - l’impact conséquent de l’extension en année pleine des recrutements de la fin 2008 liés à création de la Médiation du crédit, à l’accélération de la politique d’intégration des personnels du SCOSA, jusqu’alors mis à disposition du programme 218, et enfin aux détachements des fonctionnaires ex-France Télécom.
 
@@ -6439,7 +6260,6 @@ Les « autres départs définitifs » sont supérieurs aux prévisions, en raiso
 Les dates moyennes de sorties s’établissent au mois de juin pour l’ensemble des agents.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### ENTRÉES RÉALISÉES EN 2009
 
@@ -6495,7 +6315,6 @@ L’action n° 02 (« Expertise, audit, évaluation et contrôle ») a employé 
 L’action n° 03 (« Promotion des politiques économique, financière et de l’emploi ») a comporté 174 ETPT qui représentent 3,28 % de l’ensemble des ETPT du programme.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 193 -->
 
 L’action n° 04 (« Contribution au respect du droit et à la sécurité juridique ») a mobilisé 195 ETPT qui correspondent à 3,66 % de l’ensemble des ETPT du programme.
 
@@ -6549,7 +6368,6 @@ Les principales dépenses reprises dans la rubrique « Autres » sont les suivan
 - le retard de la mise en œuvre du transfert au ministère de l’écologie, de l’énergie, du développement durable et de la mer des compétences relatives au contrôle et à la protection des installations nucléaires, subordonnée à la publication de textes réglementaires.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p194-t113 pages=194 -->
 | Catégorie d’emploi | Coûts d’entrée (1) Prévision | Réalisation | Coûts de sortie (1) Prévision | Réalisation |
@@ -6592,7 +6410,6 @@ Les principales mesures catégorielles mises en œuvre en gestion 2009 représen
 Le glissement vieillesse technicité (GVT) négatif représente l’effet sur la masse salariale résultant de l’écart des rémunérations entre les agents sortants et entrants. Le programme 218 présente la spécificité d’un solde positif de 1,752 M€ à ce titre qui s’explique par un coût supérieur des arrivées par rapport à celui des départs, compte tenu notamment du niveau de carrière avancé des agents entrants. Par ailleurs, les personnels du programme ont connu une évolution de leur rémunération liée au GVT positif (effet de carrière). Cette évolution est estimée à 2,816 M€ en 2009 et correspond à un taux de 1,71 %.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 195 -->
 
 <!-- tableau id=p195-t150 pages=195 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -6647,7 +6464,6 @@ Les crédits du titre 2 permettent la mise en œuvre de prestations interminist�
 - les allocations aux parents d’enfants handicapés (pour enfants handicapés de moins de 20 ans et pour enfants infirmes poursuivant des études). Le montant total versé en 2009 est de 1,76 M€ pour l’ensemble des deux ministères économique et financier.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### L’action sociale des ministères économique et financier
 
@@ -6683,7 +6499,6 @@ La 1ère campagne emploi, lancée en mai 2009 sur les crédits du SIRCOM pour un
 La 2ème campagne publicitaire, en liaison avec le ministère chargé de la mise en œuvre du plan de relance et le Service d’information du Gouvernement (SIG), a été réalisée sur différents supports médias : radio, télévision et Internet. Intitulée « Priorité à l’emploi, des solutions pour rebondir », elle s’est déroulée d’octobre à novembre 2009. On peut retrouver cette campagne de promotion web sur le site Internet dédié www.nosemplois.gouv.fr.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 197 -->
 
 #### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -6719,7 +6534,6 @@ Nota : les notes INTERNALITÉS et EXTERNALITÉS rendent compte des gains et autr
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### Enjeux du projet
 
@@ -6750,7 +6564,6 @@ Externalité (note A) : le projet permet un gain de temps significatif pour l’
 Internalité (note C) : le projet donne la possibilité de construire des indicateurs d’activité (fonction statistique) et il permet d’enrichir le contenu des missions des agents du service des archives (formation des producteurs d’archive, classement et indexation de la production administrative).
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 199 -->
 
 #### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -6777,7 +6590,6 @@ Internalité (note C) : le projet donne la possibilité de construire des indica
 * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS « Gestion du patrimoine immobilier de l'État ». (1) Les surfaces mentionnées ici sont celles gérées par l'administration centrale des ministères économique et financier. Elles correspondent aux surfaces retenues dans le cadre du SPSI 2008-2013. Ces superficies intègrent les surfaces occupées par la DGEFP, l’ex-direction du tourisme (intégrée dans la DGCIS en 2009) et la DGAFP. Les effectifs dits « d'administration centrale » sont constitués d'agents pouvant être affectés à Paris, en région parisienne (sites de Montreuil, de Noisy-le-Grand, etc.) ou en province (service des retraites de l’État, antennes DPAEP, etc.). Les différentes notions de surface du RAP ont été retraitées par rapport à celles figurant dans le PAP pour tenir compte des nouvelles définitions établies par France Domaine en 2009. L'effet est notamment significatif sur la SUB et la SUN. (2) La SHON (Surface Hors Œuvres Nette) intègre l'ensemble des surfaces de plateaux (parkings et sous-sols compris) des immeubles de bureaux détenus par l'administration centrale des ministères économique et financier. (3) La SUB (Surface Utile Brute) intègre les plateaux de bureau aménagés (hors liaisons verticales, parkings et locaux techniques). (4) La SUN (Surface Utile Nette) est égale à la somme de toutes les surfaces d'espaces de travail (bureaux et salles de réunions privatives). (5) Ce ratio de 0,81 (0,92 dans le PAP) est la résultante des nouveaux modes de calcul (cf.1). (6) Dans un souci d'objectivité, il a été porté dans cette case le montant des effectifs physiques réellement abrités par l'ensemble du parc concerné (et non par les seuls ETPT à statut d'administration centrale). Dans ce total, figurent des agents de statuts très différents : agents de statut d'administration centrale, agents des services déconcentrés travaillant en centrale, agents d'autorités administratives indépendantes, agents de services à compétence nationale, personnels de sociétés de services. Dans ces conditions, il est très difficile de consolider les ETPT logés dans le parc concerné. (7) Ce ratio concerne le rapport SUB (cf. repère 2) / effectifs physiques (cf. repère 4). Ce ratio de 30,4 m² est à mettre en perspective avec le ratio Surface utile nette de bureaux / effectifs physiques, qui ressort à 15,3 m². (8) Les crédits affectés pour l'entretien lourd du parc domanial sont imputés sur le programme 309 (hors plan de relance) auxquels ont été ajoutés les crédits imputés sur le programme 218 et consacrés en 2009 aux travaux d'entretien des bâtiments.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p200-t184 pages=200 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -6823,7 +6635,6 @@ L’évolution du solde des engagements non couverts par des paiements entre 200
 - le financement des remboursements réalisés au profit des opérateurs de communication pour permettre la mise en place des interceptions légales (art. D. 98-7, IV, a et b du code des postes et des communications électroniques) pour un montant de 22 M€.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 201 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -6863,7 +6674,6 @@ L’évolution du solde des engagements non couverts par des paiements entre 200
 Les dépenses de fonctionnement courant de l’exercice 2009 inscrites sur l’action n° 01 s’élèvent à 153,26 M€ en AE et 164,35 M€ en CP soit un écart de - 19,6 M€ en AE et - 8,3 M€ en CP par rapport à la LFI. S’agissant des AE, une annulation est intervenue en cours de gestion à hauteur de 18,98 M€ afin de corriger une erreur technique intervenue lors des travaux de fin de gestion 2008 : des AE de la direction générale de la modernisation de l’État (DGME) consommées en 2008 mais n’ayant pas fait l’objet d’une consommation en CP sur le programme 221 « Stratégie des finances publiques et modernisation de l’État » ont basculé à tort sur le programme 218 « Conduite et pilotage des politiques économique et financière ». Ces 18,98 M€ d’AE ont fait l’objet d’un désengagement sur le programme 218, avant une annulation en LFR de fin d’année (avec une ouverture à due concurrence sur le programme 221). Ce désengagement se traduit par une consommation négative d’AE dans les systèmes d’information financiers qui ne correspond pas à la réalité des engagements des structures du programme 218. Par conséquent, la présentation de la justification au premier euro des AE consommées en titre 3 de l’action n° 1 se base sur un niveau de consommation de 162,67 M€, soit + 9,41 M€ par rapport au niveau réel de consommation (153,26 M€). Les 9,57 M€ restants ont impacté le titre 3 de l’action n° 05.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### ACTIONS INNOVANTES (2,92 M€ EN AE ET 2,59 M€ EN CP)
 
@@ -6886,7 +6696,6 @@ Trésor (AFT), l’agence centrale des achats (ACA), l’Opérateur national de 
 Les dépenses d’action sociale se sont élevées en 2009 à 141,04 M€ en AE et 143,47 M€ en CP, pour une prévision en PAP 2009 de 153,14 M€ en AE et CP. L’écart entre les montants prévus au PAP et les crédits consommés s’explique essentiellement par des annulations de crédits intervenus en cours de gestion. Les dépenses d’action sociale s’articulent autour de six axes principaux : a) La restauration : 64,09 M€ en AE et 66,63 M€ en CP ont été consacrés à la politique ministérielle de restauration (pour une prévision de 67,96 M€ en AE et en CP). En 2009, environ 10 millions de repas et 7,26 millions de titres-restaurants ont été délivrés. b) Le logement, les aides et prêts : 22,56 M€ en AE et CP ont été consacrés au logement, aux aides et prêts (pour une prévision de 22,53 M€ en AE et CP). Cette dépense correspond essentiellement au montant de la subvention (22,48 M€) versée à l’association ALPAF (Association pour le logement du personnel des administrations financières). Cette subvention a permis à ALPAF de réserver 301 logements en 2009 (contre 271 en 2008). Le parc total de logements s’élève désormais à la fin de l’année 2009 à 10 114 logements, dont 8 948 en Ile-de-France. La subvention a permis également le financement d’aides à la première installation (environ 4 000 bénéficiaires en 2009). Enfin, 0,08 M€ ont permis de financer des équipements pour les foyers meublés destinés aux jeunes fonctionnaires. c) Les vacances loisirs : une subvention de 28,79 M€ en AE et CP (pour une prévision de 30,66 M€ en AE et CP) a été versée à l’association EPAF (Éducation Plein Air Finances), en charge du tourisme social des ministères économique et financier. Cette subvention a permis d’accueillir 14 376 enfants, dont 368 porteurs d’un handicap (contre respectivement 14 636 et 344 en 2008) et de proposer des séjours de vacances pour les familles (33 030 bénéficiaires en 2009, contre 30 836 en 2008). d) La protection sociale complémentaire : 13,6 M€ ont été versés à la MGEFI (mutuelle générale de l’économie, des finances et de l’industrie), mutuelle désignée référente pour les ministères économique et financier. L’écart avec la prévision du PAP (19 M€) s’explique par l’entrée en vigueur au 1er avril 2009 de la convention signée entre les ministères et la MGEFI. Conformément aux dispositions réglementaires, la régularisation au titre de l'année 2009 sera effectuée au cours du deuxième trimestre de l'année 2010, en fonction du montant réel des transferts de solidarité réalisés sur la période considérée.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 203 -->
 
 e) La petite enfance : 1,88 M€ en AE et 1,74 M€ en CP ont été consacrés à la petite enfance (pour une prévision de 2,0 M€ en AE et CP). Ces crédits ont permis la réservation de 23 berceaux supplémentaires en 2009, ce qui porte le nombre total de ceux-ci à 415 (contre 392 en 2008). L’écart entre la prévision et la consommation s’explique essentiellement par le léger report d’un projet de réservation de places en crèche qui n’a pu aboutir en 2009. f) Les subventions aux associations socioculturelles : 3,41 M€ en AE et CP ont été versés aux associations pour une prévision de 3,19 M€ en AE et CP. En outre, 4,7 M€ en AE et en CP ont été consacrés aux actions menées par les conseils départementaux d’action sociale (pour une prévision de 5,0 M€). Les actions menées localement sont destinées aux actifs, aux retraités et aux enfants des personnels. Les dépenses relatives à l’arbre de Noël représentent le poste le plus important (3 M€). Enfin, 2,01 M€ en AE et 2,04 M€ en CP ont été consacrés à l’administration générale et au fonctionnement du réseau d’action sociale et de médecine de prévention (plus de 600 personnes au total, délégués départementaux d’action sociale, assistants de délégation, assistants de service social, médecins et infirmiers), pour une prévision de 2,37 M€ en AE et en CP. En 2009, les dépenses ont été contenues, s’agissant notamment des dépenses de fonctionnement courant, frais de missions et affranchissement.
 
@@ -6922,7 +6731,6 @@ Les dépenses d’investissement de l’exercice 2009 inscrites sur l’action n
 Les crédits ont permis de financer notamment des opérations de rénovation de restaurants administratifs en province, de centres de vacances et de locaux hébergeant des délégations départementales de l’action sociale à hauteur de 1,86 M€ en AE et 2,05 M€ en CP.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 La répartition des dépenses d’investissement a été la suivante :
 
@@ -6976,7 +6784,6 @@ Les prêts délivrés dans le cadre du dispositif d’aides et de secours au pro
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 205 -->
 
 Les dépenses exécutées en 2009 (0,87 M€ en AE et en CP) concernent le remboursement d’agents mis à disposition par des organismes extérieurs à l’administration.
 
@@ -7023,7 +6830,6 @@ Les crédits d’intervention inscrits en LFI (0,015 M€ en AE et CP) ont été
 L’exécution budgétaire 2009 s’élève à 17,67 M€ en AE et à 18,25 M€ en CP. La mise en œuvre d’un transfert de crédits en provenance du programme 316 « Soutien exceptionnel à l’activité économique et à l’emploi » (l’un des programmes porteurs des crédits « plan de relance »), ainsi que l’arrivée de recettes exceptionnelles du Fonds social européen (fonds de concours) expliquent que la consommation 2009 soit supérieure au budget initial, permettant de prendre en charge des dépenses supplémentaires sur les activités campagnes et emploi.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### CAMPAGNES DE PUBLICITÉ ET ACTIONS DE PROMOTION
 
@@ -7058,7 +6864,6 @@ Internet) : 1,42 M€ en AE et 1,36 M€ en CP, -   production de supports (docu
 CP. b) actions événementielles : participation des ministères aux salons, organisation de colloques et d’événements (1,72 M€ en AE et 1,83 M€ en CP) : On constate des dépenses supérieures aux prévisions, des événements de communication non prévus ayant été réalisés à la demande des ministres, comme par exemple les états généraux de l’automobile, les états généraux de la restauration, le forum emplois verts ou les assises de la consommation. Parmi les événements organisés par le SIRCOM, on peut en outre citer le colloque éco-entreprises, le Salon des entrepreneurs, le Salon des maires, etc.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 207 -->
 
 c) fonctionnement général (1,41 M€ en AE et 1,15 M€ en CP) -   opérations régionales et moyens de fonctionnement des CRICOM : 0,28 M€ en AE et en CP, -   dépenses transversales et actions de conseil en communication : 1,03 M€ en AE et 0,77 M€ en CP, -   remboursement de la rémunération d’un agent mis à disposition du SIRCOM : 0,10 M€ en AE et en CP.
 
@@ -7098,7 +6903,6 @@ Les publications Les Notes bleues de Bercy et Industrie ayant été supprimées 
 L’exécution des dépenses de fonctionnement s’élève à 3,59 M€ en AE et 4,99 M€ en CP, soit un écart de + 0,57 M€ en AE et - 0,97 M€ en CP avec la LFI.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les crédits consommés ont servi à couvrir les dépenses intervenues en 2009 au titre :
 
@@ -7137,7 +6941,6 @@ Les crédits consommés ont servi à couvrir les dépenses intervenues en 2009 a
 Les dépenses de fonctionnement courant inscrites sur l’action n° 05 (313,28 M€ en AE et 270,08 M€ en CP) font apparaître des écarts de - 56,91 M€ en AE et + 3,68 M€ en CP avec la prévision inscrite en LFI (370,18 M€ en AE et 266,39 M€ en CP, prévisions de fonds de concours inclues). S’agissant des AE, une annulation est intervenue en cours de gestion à hauteur de 18,98 M€ afin de corriger une erreur technique intervenue lors des travaux de fin de gestion 2008 : des autorisations d’engagement de la direction générale de la modernisation de l’État (DGME) consommées en 2008 mais n’ayant pas fait l’objet d’une consommation en CP sur le programme 221 « Stratégie des finances publiques et modernisation de l’État » ont basculé à tort sur le programme 218 « Conduite et pilotage des politiques économique et financière ». Ces 18,98 M€ d’AE ont fait l’objet d’un désengagement sur le programme 218, avant une annulation en LFR de fin d’année (avec une ouverture à due concurrence sur le programme 221). Ce désengagement se traduit par une consommation négative dans les systèmes d’information financiers qui ne correspond pas à la réalité des engagements des structures du programme 218. La présentation de la justification au premier euro des AE consommées en titre 3 de l’action n° 05 se base sur un niveau de consommation de 323,28 M€, soit + 9,57 M€ par rapport au niveau réel de consommation. Les 9,41 M€ restant ont impacté le titre 3 de l’action n° 01.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 209 -->
 
 #### INFORMATIQUE, TÉLÉPHONIE ET AUDIOVISUEL : 28,61 M€ EN AE ET 28,70 M€ EN CP
 
@@ -7170,7 +6973,6 @@ Ces dépenses représentent en 2009 10,08 M€ en AE et 11,30 M€ en CP. Les d�
 - achat de consommables : 0,46 M€ en AE et en CP. Les achats bureautiques ont augmentés de 4 %. Les prix issus des enchères électroniques inversées réalisées dans le cadre des marchés ministériels du SAE, pas entièrement prévisibles, ont évolué de façon hétérogène. L’augmentation de 8 % du prix unitaire des unités centrales s’est appliquée à un volume d'achat en hausse (11 %). La baisse de 23 % du prix unitaire des portables a favorisé une hausse du volume des achats pour répondre aux besoins de mobilité de l'administration centrale. La baisse de 36 % du prix unitaire des écrans a accentué l’effet de la réduction en volume des achats (- 33 %), le renouvellement des écrans n'étant plus concomitant au renouvellement des unités centrales. La poursuite de la politique de rationalisation des coûts d’impression s’est concrétisée par une diminution des dépenses consacrées à l’achat d’imprimantes et de consommables. Cette politique s’exprimait autour de deux axes forts : un objectif fixé d’une solution d’impression (imprimante, copieur, fax) pour au moins quatre utilisateurs et le déploiement de copieurs multifonctions en réseau. Les serveurs utilisés par la DPAEP sont progressivement virtualisés et consolidés afin d’en diminuer le nombre et la variété (remplacement de serveurs individuels par des serveurs de type SAN), d’où une gestion plus facile et des coûts réduits, notamment de maintenance. La DPAEP prend également en charge la maintenance matérielle des infrastructures et la maintenance logicielle des applications « métiers » et des applications de gestion développées pour l’administration centrale. Ce poste, tout comme celui de l’assistance et de la maintenance, a été plus important que prévu. Cela s’explique par les besoins importants des directions d’administration centrale et l'augmentation régulière du nombre d'applications, correspondant à une informatisation accrue des procédures.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 b) Dépenses de fonctionnement téléphonique
 
@@ -7217,7 +7019,6 @@ Au titre du développement des projets informatiques, la dépense a été de 8,6
 - développer la mobilité, le nomadisme et le télétravail pour que les agents soient aussi productifs que possible tout en adaptant la technique à la variété d’exercice des fonctions.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 211 -->
 
 La demande de crédit pour l’année 2009 était ciblée sur quelques projets à fort enjeu budgétaire et fonctionnel :
 
@@ -7246,7 +7047,6 @@ La gestion des implantations immobilières des services centraux a représenté 
 CP (soit un écart à la prévision de - 0,2 M€ en AE et en CP) ;
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - les marchés de maintenance : 11,76 M€ en AE et en CP (la dépense est inférieure de 3,17 M€ en AE et en CP en raison de coût d‘exploitation plus faible des bâtiments nouveaux par rapport aux bâtiments cédés) ;
 
@@ -7297,7 +7097,6 @@ La consommation 2009 s’élève à 38,37 M€ en AE et 40,76 M€ en CP. Par ra
 - le fonctionnement de l’hôtel des ministres, du centre de conférences et des salles de réunion : 96 226 convives à l’hôtel des ministres, 1 515 réunions au centre de conférences et 16 040 autres réunions dans les salles de réunion des ministères, pour un coût égal à 2,67 M€ ;
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 213 -->
 
 - l’accueil : 500 à 600 visiteurs et plus de 3 000 appels téléphoniques par jour, pour un montant de dépenses égal à
 
@@ -7328,7 +7127,6 @@ Les dépenses du SCN TRACFIN se sont élevées en 2009 à 0,33 M€ en AE et CP 
 Des dépenses ont été exécutées sur le titre 3 de l’action n° 05 à hauteur de 0,12 M€ en AE et 0,11 M€ en CP suite à une erreur d’imputation. Ces dépenses auraient dû être imputées en titre 6.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### DÉPENSES DIVERSES (4,92 M€ EN AE ET CP)
 
@@ -7356,7 +7154,6 @@ Bien qu’aucune dotation n’ait été prévue en titre 5, une dépense à haut
 En 2009, le budget d’investissement du service immobilier a été transféré sur le programme 309 « Entretien des bâtiments de l’État », pour un montant de 10,33 M€ en AE = CP.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 215 -->
 
 Les CP consommés à hauteur de 1,35 M€ l’ont été sur des AE affectées sur des opérations antérieures à l’année 2009. Les crédits ont été consacrés pour l’essentiel aux travaux d’entretien sur les bâtiments locatifs ainsi qu’à des réaménagements des services centraux.
 
@@ -7386,7 +7183,6 @@ Les dépenses relatives aux opérations dans le secteur des communications élec
 - 0,29 M€ de dépenses diverses.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conduite et pilotage des politiques économique et financière Programme n° 218 ANALYSE DES COÛTS PLR 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7571,7 +7367,6 @@ PREVENTION DES RISQUES
 PREVENTION DES RISQUES
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière ANALYSE DES COÛTS Programme n° 218 217 -->
 
 <!-- tableau id=p217-t147 pages=217 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -7612,7 +7407,6 @@ Outre les fonctions soutien mutualisées qui ont vocation à se déverser dans l
 [^1]: 1 - Les fonctions support des services centraux : - la fonction « gestion des ressources humaines » des personnels d’administration centrale est répartie au prorata des ETPT 2009 (moyenne annuelle) payés par la DPAEP ;
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conduite et pilotage des politiques économique et financière Programme n° 218 ANALYSE DES COÛTS PLR 2009 -->
 
 - la répartition de la fonction « logistique » s’effectue à l’aide d’une clé établie à partir de dépenses directes (dotation globale de fonctionnement, dépenses du parc automobile et dépenses spécifiques) et de dépenses indirectes (personnel et fonctionnement) calculées au prorata du nombre d’agents en fonction dans les services centraux en 2009 ;
 
@@ -7640,7 +7434,6 @@ La prévision 2009 après ventilation interne s’est avérée pertinente puisqu
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière ANALYSE DES COÛTS Programme n° 218 219 -->
 
 <!-- tableau id=p219-t113 pages=219 -->
 |  |  |
@@ -7676,7 +7469,6 @@ Le programme « Conduite et pilotage des politiques économique et financière �
 \4. « contribution au respect du droit et à la sécurité juridique » : activités prises en charge par la direction des affaires juridiques. 5. « prestations d’appui et de support » : prestations en matière de systèmes d’information et d’administration électronique, de logistique, d’immobilier, de ressources humaines et de formation. Les dépenses du programme ont été ventilées en gestion 2009 en tenant compte des enseignements des exercices précédents. Le périmètre des déversements se concentre sur les fonctions soutien clairement identifiables. C’est ainsi que si les actions n° 1, 3 et 5 sont ventilées dans les différents programmes de politique, ne sont pas répartis les dépenses et coûts des fonctions d’état-major et de pilotage (cabinets ministériels, secrétariat général, service des achats de l’État, médiateur et haut fonctionnaire de défense et de sécurité, TRACFIN et l’agence pour la valorisation de l’État [APIE]). Ne sont pas ventilés également les dépenses et les coûts des personnels mis à disposition d’autres administrations et les subventions versées dans le cadre de conventions à des organismes extérieurs qui ne participent pas au soutien des programmes de politique des ministères économique et financier. De même, les dépenses et les coûts des actions n° 2 et 4 ne sont pas déversés car leurs activités vers une multitude de bénéficiaires couvrent des montants unitaires peu significatifs.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conduite et pilotage des politiques économique et financière Programme n° 218 ANALYSE DES COÛTS PLR 2009 -->
 
 Une fois la ventilation des dépenses et des coûts internes au programme réalisée selon les modalités précisées supra, les dépenses et coûts de soutien des actions n° 1, 3 et 5 font l’objet d’un déversement vers les programmes de politique selon un dispositif décomposé en deux temps :
 
@@ -7710,7 +7502,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques économique et financière ANALYSE DES COÛTS Programme n° 218 221 -->
 
 <!-- tableau id=p221-t113 pages=221 -->
 |  |  |
@@ -7754,7 +7545,6 @@ L’écart entre la consommation budgétaire et les charges portées en comptabi
 # PROGRAMME 302
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2009 Facilitation et sécurisation des échanges Programme n° 302 223 -->
 
 #### PROGRAMME 302
 
@@ -7774,7 +7564,6 @@ L’écart entre la consommation budgétaire et les charges portées en comptabi
 <!-- /sommaire -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Facilitation et sécurisation des échanges Programme n° 302 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7787,7 +7576,6 @@ L’écart entre la consommation budgétaire et les charges portées en comptabi
 Les résultats obtenus en 2009 sont dans la continuité de ceux obtenus en 2008 et confirment l'efficacité de la DGDDI dans son rôle de régulation des échanges de marchandises, avec le double objectif de mise en place d'un environnement favorable à la compétitivité des entreprises, en accompagnant leur expansion économique et commerciale, et de protection des citoyens et des consommateurs, en sécurisant la chaîne logistique. Les missions douanières s'exercent dans un environnement caractérisé par la mondialisation des échanges de marchandises et de capitaux, et par un contexte européen très structurant, tant sur le plan juridique que sur le plan opérationnel. Au cours des années récentes, outre l'objectif de lever les entraves à la liberté des échanges, la nécessité de garantir un niveau de sécurité satisfaisant pour les citoyens s'est imposée au regard des risques socio-économiques liés aux évolutions des échanges internationaux, à la multiplicité grandissante des sources d'approvisionnement et à l'émergence de nouvelles menaces (terrorisme, prolifération d'armes de destruction massive, etc…). Au niveau européen, la réalisation de ce double objectif s'appuie principalement sur le développement de réseaux informatisés transeuropéens (douane électronique) et sur la coopération internationale. Au niveau national, la DGDDI s'attache à répondre à cette double attente de facilitation des échanges commerciaux et de sécurité des citoyens et des consommateurs par la poursuite de sa démarche de modernisation. Ainsi, la DGDDI a poursuivi la mise en œuvre de son programme DELT@ (dédouanement en ligne par traitement automatisé) permettant notamment d'améliorer la fluidité de la chaîne logistique. La DGDDI, administration de services, a engagé de nombreuses initiatives visant à favoriser la compétitivité des entreprises, à faciliter leur accès aux marchés étrangers et à simplifier leurs démarches à l'égard de l'administration douanière. Par ailleurs, l'échange d'informations et les démarches d'analyse de risque sont devenus des fondements indispensables à l'organisation de contrôles adaptés à l'ampleur des échanges. La DGDDI s'est attachée à réaliser des contrôles moins nombreux au moment du dédouanement des marchandises mais mieux ciblés et donc plus efficaces. Depuis plusieurs années, outre les adaptations de structures et d'organisation, l'évolution des méthodes de travail vise à assurer la qualité de la surveillance et du contrôle des marchandises entrant ou circulant sur le territoire national, tout en garantissant la fluidité des échanges réalisés dans le respect du cadre légal. Afin d’inscrire la stratégie de la douane dans la durée et préciser les moyens qui, sous réserve de l’autorisation législative, lui sont alloués pour atteindre ses objectifs, un contrat pluriannuel de performance a été signé le 22 juillet 2009 pour la période 2009-2011. Ce document, qui fixe les axes stratégiques de l’activité de la douane, constitue un cadre de référence tant pour les agents que pour l’action des services. Il réaffirme ainsi les différentes missions de la douane comme administration de service, d’action et de protection, notamment dans le cadre de sa mission de lutte contre la fraude, et enfin comme administration fiscale. Ce contrat détermine le cadre d’évolution de la DGDDI pour les trois prochaines années en définissant les chantiers stratégiques à conduire d’ici 2010.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 302 Facilitation et sécurisation des échanges 225 -->
 
 #### Les engagements du contrat pluriannuel de performance, qui fixent les objectifs du service, sont au nombre de quatre : - la douane, une administration de service : la DGDDI affirme depuis plusieurs années son rôle économique afin de
 
@@ -7824,7 +7612,6 @@ soutenir la compétitivité des entreprises à l’international et améliorer l
 #### INDICATEUR 5.1 Taux de satisfaction des usagers
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Facilitation et sécurisation des échanges Programme n° 302 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7855,7 +7642,6 @@ soutenir la compétitivité des entreprises à l’international et améliorer l
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 302 Facilitation et sécurisation des échanges 227 -->
 
 <!-- tableau id=p227-t254 pages=227 lignes="Prévision LFI 2009|Consommation 2009" -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -7882,7 +7668,6 @@ soutenir la compétitivité des entreprises à l’international et améliorer l
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Facilitation et sécurisation des échanges Programme n° 302 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7929,7 +7714,6 @@ soutenir la compétitivité des entreprises à l’international et améliorer l
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 302 Facilitation et sécurisation des échanges 229 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -7950,7 +7734,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Facilitation et sécurisation des échanges Programme n° 302 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p230-t236 pages=230 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7992,7 +7775,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 302 Facilitation et sécurisation des échanges 231 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8047,7 +7829,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Facilitation et sécurisation des échanges Programme n° 302 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p232-t230 pages=232-233 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -8132,7 +7913,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 302 Facilitation et sécurisation des échanges 233 -->
 
 <!-- tableau id=p233-t578 pages=233 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -8153,7 +7933,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Facilitation et sécurisation des échanges Programme n° 302 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -8186,7 +7965,6 @@ Action n°05 (25,83%)
 Action n°06 (24,02%)
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 302 Facilitation et sécurisation des échanges 235 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -8209,7 +7987,6 @@ ACTION n° 05 : Encadrement des filières économiques soumises à régulation f
 ACTION n° 06 : Soutien des services opérationnels
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8240,7 +8017,6 @@ Source des données : DGDDI Mode de calcul : Les indicateurs sont calculés de m
 - Indicateurs relatifs aux tabacs et cigarettes Les résultats progressent de 3 % par rapport à 2008, soit un total de 264 tonnes saisies (220 tonnes de cigarettes et 44 tonnes de tabacs) pour un montant total de 60,8 M€. Le maintien d'une pression régulière des contrôles à tous les stades de la chaîne d'approvisionnement et de distribution a permis d'obtenir un nombre de constatations en hausse par rapport aux deux exercices précédents.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 302 Facilitation et sécurisation des échanges 237 -->
 
 - Indicateur relatif à la contrefaçon Le nombre d'articles de contrefaçon saisis est en augmentation de 10 % par rapport à l'année 2008. OBJECTIF n° 2 : Augmenter la vitesse de passage en douane
 
@@ -8285,7 +8061,6 @@ Mode de calcul :
 L'indicateur mesure dans le temps d'activité total des agents de la surveillance (hors congé annuel) la part qu'ils consacrent à des actions de contrôle sur le terrain. L'écart entre les deux provient des activités de support, y compris opérationnel (entraînement au tir, formation professionnelle, entretien des matériels...), des activités de gestion et d'encadrement, ou encore des absences diverses constatées, y compris les congés de maladie.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 #### INDICATEUR 3.2 : Indice de contrôle de navires en mer pour 24 heures en mer
 
@@ -8336,7 +8111,6 @@ L'indicateur est calculé automatiquement à partir des données provenant d'une
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 302 Facilitation et sécurisation des échanges 239 -->
 
 Commentaires techniques
 
@@ -8375,7 +8149,6 @@ La mesure du taux de satisfaction vis-à-vis de l'accueil des usagers dans les s
 Le résultat se stabilise et témoigne des mesures prises par la DGDDI pour améliorer l'accueil des usagers. Cet indicateur n'est plus repris au PAP 2010.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8423,7 +8196,6 @@ Précisions méthodologiques
 En LFI 2009, la prévision de consommation d’emplois du programme s’élevait à 17 506 équivalents temps plein travaillé (ETPT). Au terme de la gestion, la consommation moyenne annuelle s’établit à 17 269 ETPT, dont 1,56 % de catégorie A+, 19,24 % de catégorie A, 39,95 % de catégorie B et 39,25 % de catégorie C. Le taux de consommation se situe donc à 98,65 % et l’écart en emplois entre réalisation et LFI 2009 (après transferts en gestion) s’établit à -236 ETPT.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 241 -->
 
 Entre 2008 et 2009, l’évolution de la consommation à périmètre constant est de - 363 ETPT et traduit l’extension en année pleine des suppressions d’emplois intervenues en 2008, la mise en œuvre du schéma d’emplois 2009 ainsi que l’effet des transferts d’emplois prévus en LFI 2009.
 
@@ -8467,7 +8239,6 @@ La structure des emplois du programme se caractérise en gestion par une prédom
 Toutes catégories confondues, 841 départs sont intervenus en 2009 (hors transferts) dont 598 au titre des départs en retraite, soit 436 ETPT. Les dates moyennes de sorties sont estimées au mois de juin pour les agents de catégorie A, au mois de juillet pour les agents de catégories B et C.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Comme le tableau ci-dessus le montre, le nombre de départs constatés en 2009 est inférieur aux prévisions de départ indiquées dans le PAP 2009 en raison d’une révision à la baisse des départs à la retraite (-18 par rapport au PAP) et de moindres départs temporaires (détachements, disponibilités, etc.).
 
@@ -8507,7 +8278,6 @@ Les différences entre la prévision et la réalisation qui apparaissent dans le
 Les effectifs repris dans la rubrique « Administration centrale » comprennent le personnel des services centraux de l’administration des douanes. Les services régionaux correspondent aux BOP territoriaux de la douane. Les services à l'étranger regroupent les attachés douaniers, les attachés douaniers adjoints, les contractuels de droits locaux et les volontaires internationaux. Enfin, la rubrique « Autres » réunit les services à compétence nationale de la DGDDI (Centre informatique douanier, Direction nationale des recherches et des enquêtes douanières, Direction nationale du recrutement et de la formation professionnelle, Direction nationale des statistiques et du commerce extérieur), ainsi que le Service national de douane judiciaire.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 243 -->
 
 <!-- tableau id=p243-t135 pages=243 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -8564,7 +8334,6 @@ Cet indicateur intègre l’ensemble des personnels affectés à la gestion des 
 (1) mise à disposition (MAD) (2) congé de longue durée (CLD), congé de fin d’activité (CFA)
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p244-t150 pages=244 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -8619,7 +8388,6 @@ Une fois l’exécution 2008 du programme 302 retraitée des changements de pér
 Les hausses de la valeur du point fonction publique au 1er juillet 2009 (+0,5 %) et au 1er octobre 2009 (+0,3 %) ont représenté une dépense de 2,08 M€. Par ailleurs, l’extension en année pleine de la revalorisation du point fonction publique 2008 s’est élevée à 1,96 M€.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 245 -->
 
 L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n°2009-539 du 6 juin 2009, a été versée à 1 007 agents du programme pour un coût de 0,56 M€.
 
@@ -8666,7 +8434,6 @@ Un glissement vieillesse technicité (GVT) négatif de - 5,59 M€ euros représ
 L’évolution de la consommation entre 2008 et 2009, de 4,29 %, s’explique d’abord par l’augmentation du taux de cotisation (soit une hausse mécanique de 19,83 M€), le solde étant lié aux cotisations portant sur les facteurs d’évolution de la masse salariale récapitulés dans le tableau détaillant l’exécution 2009. Par ailleurs, l’écart avec le montant provisionné en LFI 2009 au titre du CAS, soit 5,81 M€, s’explique principalement par la baisse du taux de cotisation au CAS civils + ATI à 40,46 % pour le seul mois de décembre 2009. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires du programme a été de 20,41 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement a été de 2,02 M€.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p246-t264 pages=246 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -8703,7 +8470,6 @@ L’écart (- 0,88 M€) avec le montant inscrit à ce titre en PAP 2009 s’exp
 Le programme 302 a été abondé en gestion par un des neuf décrets de transferts pris en 2009, dans le cadre du plan de relance de l’économie et pour un montant de 3 360 000 € en crédits de paiement, au titre du financement de la majoration temporaire du taux des avances sur les marchés publics de l’Etat. Ces crédits ont financé des avances dans le cadre de marchés afférents aux projets informatiques de la Douane ainsi que des opérations d’investissement relatives à son parc aéronaval. Leur utilisation est retracée dans les tableaux suivants :
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 247 -->
 
 <!-- tableau id=p247-t136 pages=247 -->
 - **Titre** : Tableau n° 1
@@ -8740,7 +8506,6 @@ Le programme 302 a été abondé en gestion par un des neuf décrets de transfer
 Les téléprocédures de dédouanement DELT@ ont permis de dématérialiser les déclarations en douane de manière adaptée aux processus des entreprises effectuant de l'import/export : entreprises dédouanant à domicile (5 000 entreprises), entreprises du secteur logistique (2 050 entreprises opérant pour 150 000 clients) et opérateurs de fret express (le dernier téléservice développé est DELT@-X). DELT@ a remplacé, mi-2008, le système historique SOFI qui avait une couverture fonctionnelle plus réduite. Orienté vers les entreprises, masquant et réduisant la dépendance à l'organisation administrative et géographique des bureaux de douane, DELT@ réduit sensiblement certaines tâches de gestion (archivage, recevabilité, ciblage, etc.) et facilite l'adaptation du réseau des bureaux de douane à la réalité des flux de marchandises, dans un contexte de compétitivité de la France par rapport aux autres principales plaques tournantes logistiques européennes. Le déploiement a commencé en 2007 pour les opérateurs domiciliés, puis en 2008 pour les entreprises logistiques et en 2009 pour les spécialistes du fret express. DELT@ représente un volume de près de dix millions de déclarations en rythme annuel. DELT@ constitue aussi le socle permettant d’intégrer les évolutions communautaires du programme européen « E-Customs » : nouveau formulaire de déclaration (DAU 2007, document administratif unique), codifications tarifaires et réglementaires communautaires (tarif communautaire), réforme du système de contrôle des exportations (ECS : dématérialisation du justificatif fiscal d’exportation et mise en place du volet « sûreté – sécurité ») et réforme du système de contrôle des importations (ICS : phase de conformation communautaire débutée fin 2009). DELT@, service à l’accès totalement gratuit depuis le 1er janvier 2010, a permis d'accélérer le dédouanement, en s'intégrant directement au système d’information de la chaîne logistique des entreprises, en permettant aux déclarants de préparer les déclarations et en réduisant le temps moyen d'immobilisation des marchandises (de 8 min 43 s en 2007 à 7 min 43 s en 2008, puis 7 min 09 s en 2009).
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Le coût global du projet est de 21 M€, y compris son déploiement sur l’ensemble des bureaux de douane. Ce coût se décompose en 15 463 hommes/jour d'études et développement interne, 10 830 hommes/jour de conduite du changement et formation interne, de 5,5 M€ de développement sous-traité et d'un coût de matériel et logiciel système de 2,8 M€. L'adaptation des bureaux de douane aux réalités des flux logistiques, en cours de mise en place, et la réduction des tâches de gestion résultant de DELT@, qui interviendront sur la période 2009-2011, permettront d'économiser à l'issue du processus près de 20 M€ par an, correspondant pour l'essentiel aux gains de productivité estimés à 500 ETPT. COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -8780,7 +8545,6 @@ Le coût global du projet est de 21 M€, y compris son déploiement sur l’ens
 Pour apprécier le coût des actions (dépenses hors titre 2), la DGDDI dispose d’une application interne de répartition des charges de fonctionnement entre services. Le résultat de cette comptabilité analytique est ensuite déversé dans une base de données qui regroupe également les dépenses de personnel (en provenance des fichiers de la paye). Cette application intègre également le référentiel des services douaniers, au sein duquel une association est établie entre chaque service douanier et une action du programme 302 (pour les services polyvalents, sur la base de leur activité dominante). Par ailleurs, les dépenses afférentes à certaines charges de fonctionnement (principalement les subventions aux œuvres sociales) sont réparties entre les actions du programme 302 sur la base de la consommation d’ETPT de chaque action.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 249 -->
 
 Au terme de ce dispositif, la DGDDI est ainsi capable d’apprécier le coût de chacune des actions du programme 302 indépendamment de l’imputation comptable par action donnée lors de l’exécution de la dépense (la plus grande partie des dépenses hors titre 2 est imputée en exécution comptable sur l’action n° 06 « Soutien des services opérationnels »). Les traitements réalisés permettent également de corriger les erreurs d’imputation ayant pu intervenir lors de l’exécution. On peut considérer que le dispositif décrit ci-dessus constitue la première étape de la comptabilité d’analyse des coûts.
 
@@ -8846,7 +8610,6 @@ Par ailleurs, le tableau figurant ci-dessous a pour objet de compléter la prés
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les écarts entre les montants retracés dans ce tableau et ceux indiqués dans le tableau de synthèse « Présentation par action et titre des crédits ouverts et des crédits consommés » correspondent à la correction de certaines erreurs d’imputation :
 
@@ -8866,7 +8629,6 @@ Les écarts entre les montants retracés dans ce tableau et ceux indiqués dans 
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 251 -->
 
 Les écarts, parfois significatifs, entre la prévision et l’exécution résultent des facteurs suivants :
 
@@ -8879,7 +8641,6 @@ Les écarts, parfois significatifs, entre la prévision et l’exécution résul
 - le comportement des agents économiques ayant recours aux services proposés par la douane (vente d’informations statistiques et prestations fournies en dehors des heures légales d’ouverture des bureaux).
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p252-t180 pages=252 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -8926,12 +8687,10 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2009 ret
 - le solde (soit 12,34 M€) correspond essentiellement à des marchés afférents à des dépenses de fonctionnement de toute nature (informatique, réseaux, moyens de fonctionnement de la surveillance…). Au montant de 41,7 M€ d’AE non couvertes par des CP au 31 décembre 2009 figurant dans l’échéancier ci-dessus doit être ajouté un montant de 10,13 M€, mis à disposition du ministère de la défense fin 2009 pour l'achat du premier avion visé par le plan de renouvellement de la flotte aérienne douanière, dont le marché à été notifié en début d'année 2010. L’opération est en effet menée par la délégation générale à l’armement (DGA), qui passe le marché. Ces 10,13 M€ d'AE ont basculé sur le programme 146, géré dans CHORUS (NAPA du programme 302 vers le programme 146), et ne sont donc pas repris dans le montant de 41,7 M€ d’AE non couvertes par des paiements indiqué dans l'échéancier, bien qu’ils servent à des dépenses de la DGDDI.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 253 -->
 
 Plus de la moitié des engagements non couverts par des paiements au 31 décembre 2009 devrait être soldée au cours de l’année 2010. Les paiements attendus en 2010 au titre des opérations relevant du titre 5 s’élèvent à 26,68 M€, dont 16,85 M€ pour les moyens de la surveillance, 4,53 M€ pour les opérations immobilières et 5,31 M€ pour les opérations informatiques.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -8984,7 +8743,6 @@ Les crédits de fonctionnement utilisés dans le cadre de l’action n° 01 couv
 - des dépenses relatives aux missions opérationnelles (c'est-à-dire les dépenses liées aux équipements de la branche de la surveillance – moyens de détection, uniformes, etc. – les frais de déplacement, le parc automobile des unités de surveillance, les frais de téléphonie et frais postaux ainsi que les dépenses informatiques) pour un montant de 10,87 M€ (AE=CP).
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 255 -->
 
 <!-- tableau id=p255-t150 pages=255 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -9045,7 +8803,6 @@ CP.
 Les crédits d’intervention de l’action n° 01 correspondent à une partie de la subvention due à la collectivité départementale de Mayotte en application de l’alinéa 1er de l’article 65 de la loi du 11 juillet 2001 relative à Mayotte, qui prévoit que l’État prend progressivement en charge les dépenses de personnel, de matériels, de loyers, de fonctionnement et d’équipement des services qui relèvent de sa compétence. Le montant indiqué ci-dessus représente la fraction de la subvention imputable à l’action n° 01 (le montant global de la subvention s’est élevé à 1,08 M€ en 2009).
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### COÛTS SYNTHÉTIQUES
 
@@ -9091,7 +8848,6 @@ Coût complet économique d’une heure opérationnelle de contrôle d’initiat
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 257 -->
 
 Les crédits de fonctionnement utilisés dans le cadre de l’action n° 02 couvrent :
 
@@ -9146,7 +8902,6 @@ Marseille pour un montant de 1,8 M€ en AE et de 0,05 M€ de CP ;
 L’imputation de dépenses sur un compte de classe 7 résulte d’une erreur d’imputation. Le montant de 400 € apparaissant en consommation a été intégré dans les dépenses de fonctionnement de l’action en exécution retraitée.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### COÛTS SYNTHÉTIQUES
 
@@ -9192,7 +8947,6 @@ Coût moyen d’une journée d’enquête : 421 euros. La journée d’enquête 
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 259 -->
 
 Les crédits de fonctionnement  utilisés dans le cadre de l’action n° 03 couvrent :
 
@@ -9234,7 +8988,6 @@ Les crédits de titre 5 consacrés à l’action ont permis les investissements 
 - de répondre à des sollicitations européennes (Frontex, EMSA, MARE…) sur des théâtres distants.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 L’échéancier prévisionnel des dépenses afférentes au renouvellement des trois appareils prévus sur la période 2009-2011 est le suivant :
 
@@ -9279,7 +9032,6 @@ Coût complet économique d’une heure opérationnelle de contrôle contraint :
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 261 -->
 
 <!-- tableau id=p261-t158 pages=261 -->
 - **Titre** : EFFECTIFS
@@ -9340,7 +9092,6 @@ Les crédits de fonctionnement utilisés dans le cadre de l’action n° 04 ont 
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les crédits de titre 5 consacrés à l’action n° 04 ont permis les investissements suivants : 1. Informatique (0,79 M€ en AE et 3,48 M€ en CP) :
 
@@ -9375,7 +9126,6 @@ en raison du souhait du responsable de programme de réexaminer les conditions d
 Les crédits d’intervention de l’action n° 04 correspondent à une partie de la subvention due à la collectivité départementale de Mayotte en application de l’alinéa 1er de l’article 65 de la loi du 11 juillet 2001 relative à Mayotte, qui prévoit que l’État prend progressivement en charge les dépenses de personnel, de matériel, de loyer, de fonctionnement et d’équipement des services qui relèvent de sa compétence. Le montant indiqué ci-dessus représente la fraction de la subvention imputable à l’action n° 04. Le montant global de la subvention versée en 2009 s’élève à 1,08 M€.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 263 -->
 
 <!-- tableau id=p263-t149 pages=263 -->
 - **Titre** : COÛTS SYNTHÉTIQUES
@@ -9413,7 +9163,6 @@ Les crédits d’intervention de l’action n° 04 correspondent à une partie d
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -9473,7 +9222,6 @@ Les crédits de titre 5 consacrés à l’action n° 05 ont permis :
 - le renouvellement du parc automobile utilisé par les services de l’action n° 05 pour un montant de 0,09 M€.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 265 -->
 
 L’écart entre la prévision et l’exécution tient pour l’essentiel au fait que les crédits destinés à l’application GAMMA ont été repris dans l’action n° 04 dans la LFI 2009.
 
@@ -9508,7 +9256,6 @@ Les dépenses d’intervention dédiées à l’action n° 05 ont permis la couv
 - baisse de plus de 25 % : la remise compensatoire est égale à 80 % de la remise nette perdue ou 90 % pour les départements en difficulté qui sont ceux dont le chiffre d'affaires diminue d'au moins 5 % par rapport à 2002. En 2009, les départements en difficulté sont les Ardennes, l'Ariège, l'Aude, la Haute-Garonne, les Landes, la Meurthe-et-Moselle, la Meuse, la Moselle, le Nord, le Pas-de-Calais, les Pyrénées-Atlantiques, les Hautes-Pyrénées, les Pyrénées-Orientales, le Bas-Rhin, le Haut-Rhin et le Territoire de Belfort. La « remise nette » est la remise consentie aux buralistes par leurs fournisseurs sur le prix de vente au détail des produits et constitue leur rémunération. Les taux de la remise sont fixés par arrêté. Depuis le 1er janvier 2008, le taux de la remise nette pour les ventes de cigares et de cigarillos est de 7 %. Celui applicable aux ventes des autres produits du tabac progresse de 0,125 point par an jusqu'en 2011. Il est de 6,250 % depuis le 1er janvier 2009. La remise compensatoire est versée sous forme d'acomptes mensuels au plus tard le dernier jour de chaque mois de l'année en cours. Chaque acompte mensuel est égal au douzième d'un montant correspondant à 70 % de la remise compensatoire due au titre de l'année précédente. Le solde éventuel est versé au débitant au mois de janvier suivant l'année au titre de laquelle la remise compensatoire est due. En cas de solde négatif, le montant que le débitant doit rembourser à l'administration vient en déduction de la rémunération due au titre de l'année suivante. Une diminution des montants versés au titre de la remise compensatoire est observée en raison de la baisse du nombre des buralistes et du rétablissement du chiffre d'affaires lié à la diminution des achats transfrontaliers. En cas de hausse de prix, une recrudescence des ventes transfrontalières pourrait provoquer une dégradation de la situation des buralistes les plus exposés et donc une hausse de la remise compensatoire. Cette tendance pourrait s'inverser en cas de hausse simultanée des prix dans certains États frontaliers (Espagne par exemple). Le coût 2009 de la remise compensatoire s’élève à 45,35 M€.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - Les « indemnités de fin d'activité » (IFA classiques et rurales) (8 M€ prévus dans le PAP 2009) (décrets n° 2006-471 du 24 avril 2006 et n° 2007-857 du 14 mai 2007). Elles sont versées aux débitants qui souhaitent cesser leur activité de buraliste car la viabilité économique de leur point de vente n'est plus assurée. Les aides sont attribuées par un comité où siègent paritairement des représentants de l'administration et des buralistes. On constate une diminution du nombre d'attributaires mais une augmentation des montants versés. Pour l'année 2009, 105 indemnités de fin d'activité ont été mises en paiement (dont 30 indemnités au titre de cessations d’activité en milieu rural) pour un montant global de 6,53 M€. 2.2. Les autres versements effectués au profit des débitants de tabac (prévus à hauteur de 158,7 M€ dans le PAP 2009) :
 
@@ -9529,7 +9276,6 @@ Les dépenses d’intervention dédiées à l’action n° 05 ont permis la couv
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 267 -->
 
 <!-- tableau id=p267-t160 pages=267 -->
 - **Titre** : ACTION n° 06 : Soutien des services opérationnels
@@ -9581,7 +9327,6 @@ Les crédits de fonctionnement utilisés dans le cadre de l’action n° 06 ont 
 - des dépenses relatives aux missions opérationnelles (c'est-à-dire les dépenses liées aux frais de déplacement, le parc automobile, les frais de téléphonie et frais postaux, les matériels, fournitures et prestations spécifiques ainsi que les dépenses informatiques) pour un montant de 33,90 M€ en AE et de 38,16 M€ en CP. Les crédits repris au titre du plateau technique de base comportent un montant de loyers budgétaires égal à 6,81 M€ (AE=CP) au titre des immeubles occupés par les services chargés du soutien. Le dispositif des loyers budgétaires représente un montant global, toutes actions confondues, de 7,39 M€ (7,44 M€ prévus en LFI 2009). Les crédits relatifs aux locaux, exposés ci-dessus mais également au titre des actions n° 01 à 05, concernent 1 197 immeubles (propriété domaniale ou location) pour un total de 558 133 m² (surfaces SHON).
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les crédits relatifs aux agents, exposés ci-dessus mais également au titre des actions n° 01 à 05, retracent notamment le versement de subventions à des œuvres sociales au nombre desquels figure la Masse des douanes, instituée par le décret n° 97-1181 du 24 décembre 1997. Cet établissement public administratif a pour objet de pourvoir au logement des agents des services des douanes dans les localités où les nécessités du service l'exigent et où les logements font défaut ou sont d'un prix trop élevé. Le directeur général des douanes et droits indirects est président de l'EPA. La Masse des douanes gère 3 753 logements, dont 2 501 logements domaniaux et 1 252 logements locatifs pris en réservation auprès de bailleurs sociaux. Entre 2004 et 2009, le parc a diminué de 8 % environ. Le budget annuel de l’EPA s’élève à environ 20 M€ par an. L’établissement a bénéficié d’une subvention annuelle d’un montant égal à 622 364 € en 2009. Les 97 ETPT mis à disposition de la Masse des douanes ont représenté un coût de 5,6 M€ en titre 2 et de 1,75 M€ en AE et 1,88 M€ en CP en titre 3. Les crédits consacrés aux missions opérationnelles précitées ont permis de faire face aux dépenses informatiques des processus supports ou de pilotage, mais également indivises (socle technique centralisé et local et réseaux) pour un montant global de 8,09 M€ en AE et de 12,34 M€ en CP. Le parc bureautique de la DGDDI est évalué à 16 345 micro-ordinateurs en 2009. Les dépenses liées au parc automobile exposées dans les actions n° 01 à 06 concernent un parc composé de 2 927 véhicules automobiles et 451 motocyclettes. Cette action porte également les dépenses de fonctionnement relatives à l’action n° 04 « Fiscalité des marchandises et des moyens de transport » du programme 156 « Gestion fiscale et financière de l’État et du secteur public local ». Ces dépenses feront l’objet d’une ventilation analytique dans le cadre de la comptabilité d’analyse des coûts.
 
@@ -9619,7 +9364,6 @@ Il s’agit des dépenses d’entretien du parc immobilier domanial occupé par 
 Un montant de 1,11 M€ (AE=CP) a été consacré au renouvellement du système informatique de gestion des ressources humaines dans le cadre d’un projet mené au niveau ministériel.
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 269 -->
 
 Des crédits, à hauteur de 4,46 M€ en AE et de 4,01 M€ en CP ont été consacrés à des applications de gestion interne (comptabilité) ou à l’amélioration et à la sécurisation du système d’information de la douane. Ces montants comprennent les développements liés au projet de migration de la téléphonie classique vers la téléphonie internet (prévus pour un montant de 1,2 M€) pour un montant de 0,42 M€.
 
@@ -9650,7 +9394,6 @@ La dépense correspond au versement à l’Organisation mondiale des douanes (OM
 Coût d’une journée stagiaire en formation initiale : 212 € En formation initiale, la diminution du nombre de stagiaires combinée aux coûts fixes inhérents au fonctionnement des écoles conduit mécaniquement à l’augmentation du coût de la journée stagiaire Coût d’une journée stagiaire en formation continue : 337 € En formation continue, les formations sont plus courtes mais s’adressent à un nombre plus grand de stagiaires, ce qui se traduit par une augmentation du coût unitaire.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Facilitation et sécurisation des échanges Programme n° 302 ANALYSE DES COÛTS PLR 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -9763,7 +9506,6 @@ Soutien des services opérationnels
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2009 Facilitation et sécurisation des échanges ANALYSE DES COÛTS Programme n° 302 271 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -9792,7 +9534,6 @@ MOYENS DE GESTION DE POLITIQUE Les personnels de la DGDDI participent à la mise
 - à des crédits de fonctionnement ou d’investissement, qui sont imputés sur cette fonction à défaut de pouvoir être directement rattachés à une fonction opérationnelle.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Facilitation et sécurisation des échanges Programme n° 302 ANALYSE DES COÛTS PLR 2009 -->
 
 La répartition des dépenses de l’action « Soutien » du programme sur chacune des actions opérationnelles concernées s’effectue, en l’état, au prorata des effectifs participant à sa mise en œuvre, soit :
 
@@ -9841,7 +9582,6 @@ Toutefois, notamment en application de recommandations du comité interministér
 De même les crédits des actions « Expertise, audit, évaluation et contrôle » et « Contribution au respect du droit et à la sécurité juridique » du programme 218 ne sont pas ventilés car leurs activités vers une multitude de bénéficiaires couvrent des montants peu significatifs.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2009 Facilitation et sécurisation des échanges ANALYSE DES COÛTS Programme n° 302 273 -->
 
 Les clés de répartition retenues pour procéder à ces déversements sont identiques à celles appliquées pour la ventilation des crédits de l’action « Soutien des services opérationnels » sur les actions politiques du programme « Facilitation et sécurisation des échanges », décrites supra.
 
@@ -9866,7 +9606,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Facilitation et sécurisation des échanges Programme n° 302 ANALYSE DES COÛTS PLR 2009 -->
 
 <!-- tableau id=p274-t113 pages=274 -->
 |  |  |
@@ -9893,7 +9632,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 # PROGRAMME 148
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2009 Fonction publique Programme n° 148 277 -->
 
 #### PROGRAMME 148
 
@@ -9914,7 +9652,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 <!-- /sommaire -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Fonction publique Programme n° 148 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -9933,7 +9670,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 - la mise en place d’un nouvel espace statutaire pour la catégorie B, la poursuite des fusions des corps et celle du développement de la rémunération à la performance ;
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 148 Fonction publique 279 -->
 
 - la modernisation et la simplification des mécanismes de recrutement pour accroître leur professionnalisation et leur efficacité, tout en contribuant à une plus grande diversité des profils et à la promotion de l’égalité des chances. La rénovation des concours a été engagée par les ministères sous l’impulsion de la démarche pilotée par la DGAFP à la suite des rapports des missions Desforges et Dorne-Corraze dans le cadre de la révision générale du contenu des concours (RGCC). Par ailleurs, dans le cadre du plan en faveur de la diversité dans les écoles de la fonction publique, 20 classes préparatoires intégrées (CPI) ont été ouvertes pour l’ensemble des ministères et accueillent 450 élèves. Ces instruments sont plus que jamais les leviers d’un accompagnement réussi de la réforme et de la modernisation de la gestion des ressources humaines. Leur appropriation par les ministères s’est accentuée, comme en témoignent l’atteinte ou le dépassement des cibles des indicateurs concernés. Par ailleurs, le ministère chargé de la fonction publique a poursuivi sa politique de modernisation des opérateurs de formation interministériels que sont l'École nationale d'administration (ENA) et les instituts régionaux d'administration (IRA), en mettant en œuvre les réformes qu'impose l'adaptation aux nouveaux champs de l'action publique, tant en matière de contenu pédagogique que d'organisation, et tout en demeurant attaché aux principes fondateurs qui ont présidé à la création de ces établissements. Outre la mise en place des CPI, déjà mentionnée, l'année 2009 a ainsi été marquée par l’élaboration du premier contrat d'objectifs et de performance de l'ENA (officiellement signée le 1er mars 2010) et par le renouvellement du contrat d’objectifs et de performance des IRA. Enfin, conformément à l’objectif d’amélioration des politiques sociales prévues par les différents accords salariaux, les priorités en matière d’investissement pour l’action sociale ont été mises en œuvre de manière renforcée dans le domaine de rénovation des restaurants inter-administratifs, la réservation de logements sociaux et de berceaux dans les crèches, avec un double souci d’adéquation avec les besoins des agents et d’optimisation des coûts de gestion de ces prestations. Les résultats obtenus en la matière confortent la stratégie de performance mise en place, dans un contexte où l’action sociale a accentué sa dimension politique en tant que composante à part entière du pouvoir d’achat des fonctionnaires et de la politique salariale de l’État. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9954,7 +9690,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Fonction publique Programme n° 148 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9993,7 +9728,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 148 Fonction publique 281 -->
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -10024,7 +9758,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Fonction publique Programme n° 148 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -10041,7 +9774,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 148 Fonction publique 283 -->
 
 <!-- tableau id=p283-t236 pages=283 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -10079,7 +9811,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Fonction publique Programme n° 148 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -10123,7 +9854,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 148 Fonction publique 285 -->
 
 <!-- tableau id=p285-t137 pages=285 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -10165,7 +9895,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Fonction publique Programme n° 148 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -10186,7 +9915,6 @@ Action n°01 (34,90%)
 Action n°02 (65,10%)
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 148 Fonction publique 287 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -10205,7 +9933,6 @@ ACTION n° 01 : Formation des fonctionnaires
 ACTION n° 02 : Action sociale interministérielle
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -10254,7 +9981,6 @@ Chaque ministère se voit ensuite attribuer un coefficient de pondération en fo
 Indicateur 1.1 : degré de mise en œuvre par l’ensemble des DRH ministérielles d’une stratégie de GPRH. Ce dispositif, expérimenté dans un premier temps avec sept ministères volontaires, a été étendu en 2007 à l’ensemble des ministères (circulaire du 16 novembre 2006). En 2009, la DGAFP a tenu seize conférences avec les DRH ministérielles destinées à examiner la traduction en GRH des décisions prises par les conseils de modernisation des politiques publiques (CMPP) et intégrées dans les budgets pluriannuels de personnel sur la période 2009-2011, en se fondant sur les schémas stratégiques de GRH.
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 289 -->
 
 Pour 2009, la prévision figurant dans le PAP a été dépassée : le taux de mise en œuvre d'une stratégie de GPRH a atteint 88 % (contre 85 % prévus au PAP). Ce résultat se décompose de la manière suivante :
 
@@ -10294,7 +10020,6 @@ En ce qui concerne l’ENA, le périmètre est différent. Le coût d’un élè
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 #### INDICATEUR 2.3 : Mise en oeuvre de la reconnaissance des acquis de l’expérience professionnelle
 
@@ -10321,7 +10046,6 @@ Cet indicateur a été supprimé au PAP 2010 ; en effet, il ne reflétait pas su
 La cible fixée en PAP 2010 (mise en place d’une modalité de RAEP dans au moins un concours ou examen professionnel par 70 % des ministères) a été dépassée, pour atteindre 75 %. Cet indicateur a été remplacé en 2010 par un nouvel indicateur « état d’avancement de la politique de rénovation des concours» au périmètre plus élargi ; la reconnaissance des acquis de l’expérience, mesure phare de la loi de modernisation de la fonction publique du 2 février 2007 étant une des composantes majeures de la réforme des voies d’accès aux examens et concours.
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 291 -->
 
 #### OBJECTIF n° 3 : Optimiser la gestion des prestations d’action sociale interministérielle
 
@@ -10378,7 +10102,6 @@ Fiabilité :
 CESU 0-3 ans et CESU 3-6 ans : évaluation basée sur les dossiers de demandes 2009 instruites au 31 décembre 2009.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 #### INDICATEUR 3.3 : Taux de pénétration des prestations CESU- garde d’enfant 0/3 ans- garde d’enfant 3/6 ans
 
@@ -10405,7 +10128,6 @@ Indicateur 3.1 : Pourcentage des restaurants inter-administratifs dont l’envir
 En 2009, le terme de la convention liant l’État à MFP Services pour la gestion des prestations « Chèque-vacances », « Aide ménagère à domicile » et « Aide à l’installation des personnels » a permis un réexamen du coût de gestion des prestations interministérielles d’action sociale. Les gains induits par la mise en œuvre d’une procédure de mise en concurrence ont permis d’optimiser l’utilisation des crédits consacrés à l’action sociale interministérielle. En 2009, les frais de gestion versés par l’État aux gestionnaires des prestations interministérielles d’action sociale représentent 3,79 % du coût total des prestations. L’objectif est atteint.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 293 -->
 
 La diminution constatée des coûts de gestion en 2009 par rapport à la réalisation 2008 est notamment due :
 
@@ -10418,7 +10140,6 @@ La diminution constatée des coûts de gestion en 2009 par rapport à la réalis
 Pour sa troisième année pleine d’exploitation, la prestation interministérielle d’action sociale « CESU garde d’enfant 0-3 ans » a révélé un rythme de progression toujours très soutenu, alors qu’une relative stabilisation était attendue après deux années particulièrement dynamiques. Avec environ 90 000 ouvertures de droits ayant donné lieu à une émission de titres en 2009, le « CESU garde d’enfant 0-3 ans » a d’ores et déjà atteint la cible définie à l’occasion de sa mise en place en 2006. La prestation « CESU garde d’enfant 3-6 ans », entrée en exploitation à l’automne 2007, a également montré un fort dynamisme avec 61 000 ouvertures de droits enregistrées en 2009. Son taux de pénétration au regard de la cible initiale dépasse ainsi les 80 %. Au total, la réalisation sur le périmètre de l’indicateur est très largement supérieure à la prévision établie dans le cadre du PAP 2009, dépassant même de près de 10 points la prévision actualisée en milieu d’année 2009. Ce très bon résultat révèle l’importante notoriété que celles-ci ont déjà acquise auprès des agents, ainsi que la bonne adéquation avec leurs besoins en termes de garde d’enfant.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -10467,12 +10188,10 @@ Pour sa troisième année pleine d’exploitation, la prestation interministéri
 Les crédits de personnel ont permis de rémunérer les fonctionnaires qui assurent des formations. Cette formation est déconcentrée au niveau des préfets de région et des préfets de Saint-Pierre-et-Miquelon et de Mayotte.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 295 -->
 
 L'objectif recherché par la DGAFP est d’améliorer la qualité des formations dispensées et d’optimiser le coût associé en matière de formation interministérielle. Le recours à des fonctionnaires en tant que formateurs permet d'organiser des formations plus adaptées aux besoins des services déconcentrés. L’écart à la LFI (0,2 M€ au lieu des 0,5 M€ prévus) s’explique par les difficultés rencontrées pour recruter des formateurs fonctionnaires. La dotation 2010 a été ajustée (0,35 M€ prévus en LFI 2010) pour tenir compte de cette sous-consommation récurrente.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p296-t180 pages=296 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -10513,7 +10232,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2009 s�
 - en investissement, ces engagements non couverts concernent des opérations de rénovation de restaurants inter- administratifs. 200 M€ d’AE ouvertes en 2009 au titre de marchés pluriannuels, mais devenues sans objet à la suite d’un changement de la forme juridique des marchés passés, ont fait l’objet d’une annulation en loi de finances rectificative.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 297 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -10560,7 +10278,6 @@ Les crédits ont concouru au financement :
 - au niveau central avec le soutien qui est reconduit à destination de différents dispositifs de formation mise en place de l’École de la GRH pour 0,05 M€. Ce dispositif de mise en réseau des connaissances destiné à améliorer la formation dans le domaine de la GRH, créé en 2007, est organisé autour de grands chantiers (construction de référentiels de formation, mutualisation des ressources, labellisation des formations) ;
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - à l’échelon déconcentré (co-animation avec le ministère chargé de l'intérieur du réseau des délégués régionaux à la formation) : 1,45 M€ ont été mobilisés, notamment pour le déploiement des plates-formes régionales d’appui à la GRH, destinées notamment à accompagner, au plan local, les réorganisations issues de la RGPP.
 
@@ -10590,7 +10307,6 @@ L’attribution de subventions aux organisations syndicales représentatives de 
 Les dépenses consacrées au versement de l’allocation pour la diversité dans la fonction publique se sont élevées à 1,89 M€ (1,84 M€ imputés dans la catégorie « transfert aux ménages ») et 0,05 M€ dans la catégorie « transferts aux autres collectivités ») ; leur financement a été assuré par transfert de crédits en provenance du programme 231 « Vie étudiante ». ACTION n° 02 : Action sociale interministérielle
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 299 -->
 
 <!-- tableau id=p299-t198 pages=299 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -10620,7 +10336,6 @@ L’enveloppe budgétaire consacrée aux chèques-vacances (bonification de l’
 Avec environ 90 000 ouvertures de droits en 2009, la prestation CESU garde d’enfant 0-3 ans a témoigné d’un très fort dynamisme. Le dispositif a ainsi généré une dépense de 26,3 M€ en CP. Près de 97 % correspond au paiement de la valeur d’émission des titres. Les dépenses consacrées à la prestation CESU garde d’enfant 3-6 ans se sont élevées à 16,3 M€ en CP (dont plus de 96 % pour l’émission des titres). Plus de 60 000 ouvertures de droits ont en effet été enregistrées pour cette année. Au total, la dépense a été de 42,64 M€ pour 150 000 bénéficiaires (contre 101 000 bénéficiaires prévus). Cette majoration de la dépense a été rendue possible par un redéploiement des crédits entre prestations.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### Réservations de places en crèches : 5,3 M€ (LFI : 9,4 M€)
 
@@ -10641,7 +10356,6 @@ Les crédits ouverts en 2009 pour ce dispositif étaient de 7,3 M€, pour une d
 0,02 M€, correspondant à la rémunération du gestionnaire pour son activité d’instruction des dossiers et la prise en charge par l’État des intérêts sur les prêts consentis, ont été dépensés en 2009. Environ 200 agents se sont vu accorder cette prestation au titre de l’année 2009. L’écart à la prévision s’explique par le peu d’intérêt porté à cette prestation par les agents ne voulant pas s’engager dans des prêts en cette période de crise.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 301 -->
 
 #### Réservations de logements sociaux : 6,07 M€ (LFI : 5,82 M€)
 
@@ -10682,7 +10396,6 @@ Orléans Coligny, Pau et Saint-Lô ;
 - poursuivre les opérations pluriannuelles engagées, dont notamment Annecy, Bastia, Carcassonne et Nancy ;
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - commencer les travaux d’opérations particulièrement lourdes : Bobigny, Melun et Paris-Barbet de Jouy ;
 
@@ -10707,7 +10420,6 @@ Quimper et Tulle. Pour autant, la mise en œuvre au titre de l’année 2009 du 
 Le montant de la participation annuelle de l’État au financement de la caisse nationale de solidarité pour l’autonomie (CNSA) est revalorisé chaque année par arrêté du ministre chargé de la sécurité sociale, conformément à l’évolution prévisionnelle des prix à la consommation hors tabac, prévue dans le rapport économique et financier annexé à la loi de finances pour l’année considérée (article L. 14-10-4 du Code de l’action sociale et des familles). Le montant de la participation de l’État pour 2009 a été fixé à 1 968 687 €. Une dépense de 0,13 M€ apparaît par ailleurs en « Transferts aux autres collectivités » suite à une mauvaise imputation mais se rattache à la sous-action restauration.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2009 OPÉRATEURS Programme n° 148 Fonction publique 303 -->
 
 ## OPÉRATEURS
 
@@ -10757,7 +10469,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d’emplois du ministère.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Fonction publique Programme n° 148 OPÉRATEURS PLR 2009 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -10766,7 +10477,6 @@ L’écart entre l’exécution 2009 et les crédits inscrits en LFI, soit 2,57 
 - pour l’ENA : + 1,37 M€ - pour les IRA : + 1,20 M€. En outre, les IRA ont bénéficié de 0,49 M€ supplémentaires financés par un transfert et un virement de crédits en provenance de divers ministères, au titre des recrutements complémentaires des IRA.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2009 OPÉRATEURS Programme n° 148 Fonction publique 305 -->
 
 #### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -10820,7 +10530,6 @@ Par ailleurs, 0,07 M€ ont été versés pour financer une partie des charges l
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Fonction publique Programme n° 148 OPÉRATEURS PLR 2009 -->
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -10870,7 +10579,6 @@ Les charges de personnels représentent une part importante des dépenses totale
 - stagiaires des cycles préparatoires : 146 ETP (pour une prévision de 183 ETP). La différence concerne les stagiaires des différents cycles préparatoires. L’exercice 2009 est, en effet, marqué par un nombre exceptionnellement important de postes non pourvus et de démissions en cours de cycle, qui explique l’écart de 37 ETP par rapport à la prévision, basée sur le nombre de postes offerts aux concours d’accès aux cycles préparatoires. L’École contribue à la performance du programme au travers de l’objectif n° 02 « Optimiser la formation des fonctionnaires ». L’indicateur associé est le coût complet par élève de formation initiale.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2009 OPÉRATEURS Programme n° 148 Fonction publique 307 -->
 
 Le souhait de formaliser dans un document-cadre les liens entre l'ENA et sa tutelle, tout en mettant en œuvre les réformes qu'impose l'adaptation aux nouveaux champs de l'action publique, tant en matière de contenu pédagogique que d'organisation, dans le respect des principes fondateurs qui ont présidé à la création de l'École, ont conduit à l’élaboration, en 2009, du premier contrat d'objectifs et de performance de l'ENA ; celui-ci a été officiellement signé le 1er mars 2010. Destiné à inscrire les évolutions stratégiques indispensables de l'ENA et à favoriser la programmation de ses activités et l'optimisation de ses moyens budgétaires et de ses ressources humaines, ce document-cadre a retenu quatre priorités :
 
@@ -10900,7 +10608,6 @@ La subvention pour charges de service public des IRA prévue en LFI a été comp
 - deux transferts et un virement de crédits en provenance de plusieurs ministères, pour un total de 0,49 M€, ont permis de compléter la dotation des IRA pour financer des recrutements complémentaires d’attachés demandés par les ministères.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Fonction publique Programme n° 148 OPÉRATEURS PLR 2009 -->
 
 #### COMPTE FINANCIER 2009 DE L’OPÉRATEUR
 
@@ -10964,14 +10671,12 @@ Les dépenses ont été ventilées par destination à partir des éléments de c
 (1) Pour la « Prévision 2009 », il s’agit du plafond des autorisations d’emplois prévues en LFI 2009.
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2009 OPÉRATEURS Programme n° 148 Fonction publique 309 -->
 
 #### ANALYSE DES RÉSULTATS
 
 S’agissant des dépenses, il est à noter que les élèves en formation et les personnels en fonction au sein des opérateurs étant rémunérés sur le budget des opérateurs, les charges de personnels représentent une part prépondérante des dépenses totales (hors investissements) des Instituts régionaux d’administration (89,2 %). S’agissant des emplois (ETP), les 876 ETP rémunérés par les cinq instituts se décomposent en 754 ETP d’élèves et 122 personnels en fonction au sein des établissements (pour, respectivement, 722 et 167 ETP prévus en LFI). Les IRA contribuent à la performance du programme au travers de l’objectif n° 2 « Optimiser la formation des fonctionnaires ». L’indicateur associé est le coût par élève de formation initiale. Le contrat d’objectifs et de performance des IRA a été renouvelé le 6 juillet 2009.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Fonction publique Programme n° 148 ANALYSE DES COÛTS PLR 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -11058,7 +10763,6 @@ Action sociale interministérielle
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 148 Fonction publique 311 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -11107,7 +10811,6 @@ La structuration du programme par action en 2009 ne diffère pas de celle exista
 - du programme « Coordination du travail gouvernemental » pour les crédits relatifs à la gestion mutualisée des bâtiments des services du Premier Ministre qui abritent la DGAFP.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Fonction publique Programme n° 148 ANALYSE DES COÛTS PLR 2009 -->
 
 MOYENS DE GESTION DE POLITIQUE ET MODALITES DE VENTILATION DES CREDITS Les crédits de rémunération des agents de la DGAFP sont budgétairement rattachés à l’action « Politique de la fonction publique et modernisation de la gestion des ressources humaines » du programme « Stratégie des finances publiques et modernisation de l’État ». Dans le cadre de l’analyse des coûts du programme « Fonction publique », la masse salariale de la DGAFP est ventilée sur les deux actions du programme. En outre, le programme « Coordination du travail gouvernemental » continue, en 2009, à porter toutes les dépenses inhérentes à la gestion des bâtiments occupés par la DGAFP au 32 rue de Babylone (location, entretien des bâtiments, gardiennage, nettoyage, énergie, etc.), au prorata des m² occupées par la DGAFP ; les crédits correspondants sont reventilés sur les deux actions du programme « Fonction publique ». FONCTIONS DE SOUTIEN MINISTERIELLES ET MODALITES DE VENTILATION DES CREDITS
 
@@ -11134,7 +10837,6 @@ Le programme « Conduite et pilotage des politiques économique et financière �
 Les ventilations croisées des dépenses de soutien ou polyvalentes entre les programmes politique ou de soutien au prorata des ressources affectées à la réalisation de chaque action paraît pertinente ; les écarts constatés en analyse des coûts s’expliquent en gestion mais ne sont pas imputables à des évolutions des modalités de déversement.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 148 Fonction publique 313 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -11165,7 +10867,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 # PROGRAMME 309
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2009 Entretien des bâtiments de l’État Programme n° 309 315 -->
 
 #### PROGRAMME 309
 
@@ -11185,7 +10886,6 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 <!-- /sommaire -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Entretien des bâtiments de l’État Programme n° 309 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -11210,7 +10910,6 @@ Le programme n°309 a pour finalité de regrouper sur un programme unique les cr
 #### INDICATEUR 3.1 Pourcentage des bâtiments de bureaux de l’Etat ayant fait l’objet d’un audit énergétique
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 309 Entretien des bâtiments de l’État 317 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -11245,7 +10944,6 @@ Le programme n°309 a pour finalité de regrouper sur un programme unique les cr
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Entretien des bâtiments de l’État Programme n° 309 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -11261,7 +10959,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 309 Entretien des bâtiments de l’État 319 -->
 
 <!-- tableau id=p319-t236 pages=319 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -11283,7 +10980,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Entretien des bâtiments de l’État Programme n° 309 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -11318,7 +11014,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 309 Entretien des bâtiments de l’État 321 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -11332,7 +11027,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Entretien des bâtiments de l’État Programme n° 309 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -11341,7 +11035,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 ACTION n° 01 : Entretien immobilier
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 309 Entretien des bâtiments de l’État 323 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11362,7 +11055,6 @@ Commentaires techniques Pour 2009, compte tenu de l’importance des audits et e
 Seuls les crédits de la LFI ont été pris en compte au dénominateur. En effet, l’intégration des crédits du Plan de Relance de l’Économie, représentant 182% de crédits supplémentaires, auraient artificiellement dégradé la mesure de cet indicateur. Dans la mesure où les consommations par sous-action n’ont pas permis de disposer d’informations représentatives, le ratio est calculé sur la base des programmations présentées et validées en Comité de la Politique Immobilière (CPI) de chacun des ministères. Cette imputation par sous-action y a été vérifiée et éventuellement corrigée au fil des échanges entre les ministères et le service France Domaine de la DGFIP. Cette méthode, qui se fonde sur une hypothèse de réalisation intégrale des opérations programmées, conduit à une évaluation de l’indicateur à 22%, d’un ordre de grandeur comparable à la cible de la LFI 2009. Ce résultat doit être confirmé et suivi attentivement dans les années à venir.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Entretien des bâtiments de l’État Programme n° 309 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 #### OBJECTIF n° 2 : Sécuriser le parc immobilier par la réalisation des contrôles règlementaires
 
@@ -11383,7 +11075,6 @@ Est considéré comme réalisé le contrôle réglementaire ayant fait l’objet
 La détermination du pourcentage de réalisation des contrôles réglementaires, limité à l’aspect “ Sécurité incendie ” pour 2009, présente encore des limites significatives. Les contrôles réglementaires correspondent à de petits marchés, souvent passés bâtiment par bâtiment, pour lesquels les ministères ne disposent pas, sauf exception, d’outil centralisé de suivi des contrôles réglementaires. Ils sont parfois imputés sur des programmes autres que le programme 309. L’intégration de ces contrôles dans le calcul de l’indicateur a un sens opérationnel, mais ne rejoint pas l’objectif des indicateurs de performances dédiés à mesurer l’efficacité des crédits affectés au seul programme. Dans ces conditions, l’évaluation de l’indicateur s’est faite à partir d’une enquête menée auprès des ministères dans laquelle leur étaient demandés le nombre et les surfaces de bâtiments contrôlables et contrôlés, en distinguant les contrôles réalisés sur le programme n° 309 ou sur les autres programmes. Les ministères qui ont répondu l’ont fait pour 255 bâtiments représentants 448 000 m² SUB. Sur ce périmètre 82 bâtiments pour 319 000 m² SUB ont fait l’objet de contrôles réglementaires sur le volet Sécurité incendie, soit 32% en nombre et 71% en surface. 43% de ces contrôles réglementaires ont été financés depuis le programme n° 309. Cet échantillon limité a été complété par une analyse parallèle menée sur les fiches bâtimentaires des SPSI. Elle conduit à une évaluation de 30% des bâtiments faisant l’objet de contrôles réglementaires en sécurité incendie. Des actions sont à l’étude afin de remédier aux limites constatées à la fiabilité des résultats de cet indicateur.
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 309 Entretien des bâtiments de l’État 325 -->
 
 #### OBJECTIF n° 3 : Conduire la rénovation thermique des bâtiments de l’Etat
 
@@ -11402,7 +11093,6 @@ Commentaires techniques Le recensement des audits est effectué par la cellule d
 L’évaluation de l’indicateur s’est faite à partir d’une enquête menée auprès des ministères dans laquelle leur étaient demandés le nombre et surfaces de bâtiments auditables et audités, en distinguant les contrôles réalisés sur le programme n° 309 ou sur les autres programmes. Les ministères ayant répondu à l’enquête ont permis d’identifier 628 implantations auditables pour 660 000 m². 240 implantations, représentant 312 000 m² ont fait l’objet d’un audit énergétique, en très grande majorité financé sur le programme n° 309. L’indicateur est donc évalué à 47 %, pour un échantillon que l’on doit cependant considérer comme très limité. Dans le cadre du volet État exemplaire du Plan de Relance de l’Économie, les données fournies par le MEEDDM sur les bâtiments ayant fait l’objet d’un audit énergétique en 2009 concernent un nombre de bâtiments et de surfaces nettement plus importants (cf. analyse du plan de relance). Pour autant, la structure de ces données ne permet pas de les croiser avec celles du référentiel immobilier pour en déduire un taux de réalisation des audits. Cette absence actuelle de centralisation des résultats d’audits a conduit le service France Domaine de la DGFIP à développer, tester sur une région et déployer sur tout le territoire, un outil de collecte des données d’audits. Il sera implémenté en 2010 et permettra en fin d’année de mesurer plus précisément les efforts d’audits qu’a menés l’État afin de mieux connaitre son patrimoine.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Entretien des bâtiments de l’État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -11443,7 +11133,6 @@ La dotation de 216,7 M€ en AE ouverte par quatre décrets de transferts se dé
 - 16,7 M€ transférés en fin de gestion afin de permettre la mise en œuvre d'opérations liées à la réorganisation de services. Les engagements correspondants n'ont pu être effectués en fin de gestion. Cette dotation permettra de mettre en œuvre ces opérations en 2010 après report.
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 309 Entretien des bâtiments de l’État 327 -->
 
 #### TRAVAUX
 
@@ -11483,7 +11172,6 @@ La structure budgétaire du programme 309 ne permet pas d’identifier la consom
 Le programme 309 est constitué d’une unique action “ Entretien ” comportant une sous-action spécifique au plan de relance (n°6).
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Entretien des bâtiments de l’État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p328-t143 pages=328 -->
 - **Titre** : La répartition de la consommation par titre est la suivante :
@@ -11501,7 +11189,6 @@ Une partie des crédits déléguée en titre 3 se sont révélée concerner en r
 La consommation globale est de 90% en AE et 77% en CP. Elle est jugée satisfaisante compte tenu de la multiplicité de petites opérations menées, du nouveau circuit budgétaire utilisé avec une délégation innovante aux préfets de région, de la rapidité de l’appel à projet ayant conduit à plus de 300 substitutions d’opérations jugées ensuite non viables au niveau local.
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 309 Entretien des bâtiments de l’État 329 -->
 
 <!-- tableau id=p329-t180 pages=329 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -11536,7 +11223,6 @@ La consommation globale est de 90% en AE et 77% en CP. Elle est jugée satisfais
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Entretien des bâtiments de l’État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -11625,7 +11311,6 @@ La consommation supérieure à la prévision s’explique par des transferts de 
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 309 Entretien des bâtiments de l’État 331 -->
 
 La consommation des crédits sur ce programme nouvellement créé a été lourdement impactée par l’ajout en début d’exercice des crédits du volet “ État exemplaire ” du Plan de Relance. Cette arrivée massive de crédits PRE a ralenti la consommation attendue sur les crédits de la LFI. La consommation des dotations LFI a donc été relativement faible (66,5% en AE et 40,3% en CP). Les crédits LFI ont été répartis sur 812 opérations d’un montant moyen de 64 000 €. Cinq ministères (MAAP, MBCPRE, MCC, MEN et MIOMCT) gèrent des projets d’ampleurs (150 à 400k€ / opération) sur ces dotations alors que les autres ministères hébergent des opérations plus modestes (35k€).
 
@@ -11634,7 +11319,6 @@ La consommation est effectuée à 22 % par des ordonnateurs principaux et 78 % p
 La répartition par ministère, pour les seuls crédits hors plan de relance, est décrite dans les tableaux qui suivent.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Entretien des bâtiments de l’État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 100%
 
@@ -11753,7 +11437,6 @@ CP HPR
 % Non Programmé La plus grande partie des crédits hors plan de relance (72 %) est utilisée à des travaux lourds (incluant les travaux dits Grenelle). La maintenance corrective y prend également une part importante (19 %).
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 309 Entretien des bâtiments de l’État 333 -->
 
 <!-- tableau id=p333-t150 pages=333 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -11776,7 +11459,6 @@ En exécution, la majeure partie de la dépense correspond à des opérations d�
 Les transferts aux autres collectivités correspondent au financement d’opérations entrant dans le cadre du plan de relance mais assurées par diverses collectivités.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Entretien des bâtiments de l’État Programme n° 309 ANALYSE DES COÛTS PLR 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -11977,7 +11659,6 @@ SOUTIEN DE LA POLITIQUE DE L’ÉDUCATION NATIONALE
 SOUTIEN DE LA POLITIQUE DE L’ÉDUCATION NATIONALE
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 309 Entretien des bâtiments de l’État 335 -->
 
 BUDGET, COMPTES PUBLICS, FONCTION PUBLIQUE ET REFORME DE L’ETAT
 
@@ -12148,7 +11829,6 @@ JEUNESSE ET VIE ASSOCIATIVE
 JEUNESSE ET VIE ASSOCIATIVE
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Entretien des bâtiments de l’État Programme n° 309 ANALYSE DES COÛTS PLR 2009 -->
 
 <!-- tableau id=p336-t147 pages=336 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -12182,7 +11862,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 309 Entretien des bâtiments de l’État 337 -->
 
 <!-- tableau id=p337-t113 pages=337-338 -->
 | Ventilation des dépenses de pilotage, de soutien et/ou de polyvalence vers (+) ou en provenance (-) d’autres programmes | \+109 252 300 |
@@ -12225,7 +11904,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Entretien des bâtiments de l’État Programme n° 309 ANALYSE DES COÛTS PLR 2009 -->
 
 Modalités de déversement
 
@@ -12243,7 +11921,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 309 Entretien des bâtiments de l’État 339 -->
 
 <!-- tableau id=p339-t113 pages=339 -->
 |  |  |
@@ -12286,7 +11963,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Entretien des bâtiments de l’État Programme n° 309 ANALYSE DES COÛTS PLR 2009 -->
 
 #### ANALYSE DES COÛTS COMPLETS
 
@@ -12301,7 +11977,6 @@ Cela étant, le montant brut des charges à payer 2009 ainsi porté sur le progr
 - d’autre part, du montant des dotations aux provisions pour charges constatées en 2009, net des reprises, à due concurrence de +3,499 M€ (dont 95% concerne la sous-action 15 « plan de relance »). Les coûts directs ainsi construits ont été déversés dans les mêmes proportions que les dépenses budgétaires exécutées.
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 343 -->
 
 #### MISE EN ŒUVRE DES DÉCISIONS DE LA RÉVISION GÉNÉRALE DES POLITIQUES PUBLIQUES
 
@@ -12316,7 +11991,6 @@ Conformément à l’article 1223 de la loi de finances pour 2010 du 30 décembr
 [^3]: 3 « Le Gouvernement joint au projet de loi de règlement des comptes et rapport de gestion une annexe présentant, pour l'année, un bilan des mesures décidées en conseil de modernisation des politiques publiques depuis 2007 et arrivées à leur terme. Cette présentation fait apparaître et justifie, pour chaque mesure, la date de réalisation effective ou les délais d'exécution prévus, en indiquant les échéances initialement fixées, et les économies nettes constatées ou attendues en conséquence, en précisant le montant initialement prévu et après révision éventuelle. »
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 ## LES PRINCIPALES RÉALISATIONS DE LA RGPP AU COURS DE L’ANNÉE 2009
 
@@ -12348,7 +12022,6 @@ Le contexte dans lequel intervient l’État s’est profondément transformé d
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 345 -->
 
 #### DES DÉPENSES DE FONCTIONNEMENT MAÎTRISÉES
 
@@ -12369,7 +12042,6 @@ A l’instar de nombreux pays européens (Grande-Bretagne, Danemark, Suède), la
 - En matière de gestion et de comptabilité de l’État, le programme Chorus, qui vise à réunir autour d'une application informatique unique l'ensemble des acteurs de la chaîne de la dépense, soit près de 35 000 utilisateurs (gestionnaires, ordonnateurs, comptables…) est en cours de déploiement. Il permettra d’automatiser de nombreux contrôles, de centraliser les dépenses publiques et leur suivi et ainsi de fiabiliser les comptes de l’État. A l’issue des travaux du dernier trimestre 2009 pilotés par l’Agence de l’information financière de l’État, plus de 20 000 agents utilisent ce nouvel outil, soit plus de la moitié du public concerné. Les gains en effectifs s’élèveront à au moins 3 500 ETP sur cette fonction transverse lorsqu’auront été déployées les réorganisations induites par Chorus.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 #### DES PREMIÈRES INITIATIVES POUR MAÎTRISER LES DÉPENSES D’INTERVENTION
 
@@ -12397,7 +12069,6 @@ De même, la création du Centre interarmées de la solde, de 8 centres ministé
 Par ailleurs, le premier accord sur la santé et la sécurité au travail dans la fonction publique a été conclu le 20 novembre 2009. Il a été signé par sept des huit organisations syndicales représentatives de la fonction publique et l’ensemble des employeurs publics. Cet accord, qui concerne les 5,2 millions d’agents titulaires et contractuels de la fonction publique, consacre d’importantes avancées : mise en place d’un observatoire de la santé et de la sécurité au travail dans la fonction publique, développement d’une véritable culture de prévention, élargissement des missions des comités d’hygiène et de sécurité dans les fonctions publiques d’État et territoriale, définition d’un plan d’action national de lutte contre les risques psychosociaux et simplification des procédures de reconnaissance des atteintes à la santé (invalidité, accident du travail, maladie professionnelle).
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 347 -->
 
 Enfin, le suivi individualisé des agents se développe afin d’instaurer une culture du résultat au sein de l’administration : un entretien d’évaluation a remplacé la notation ; la rémunération en fonction des résultats est étendue aux cadres administratifs de l’État par l’intermédiaire d’une prime de fonction et de résultats ; des entretiens et des bilans de carrière ont été créés. 3. LES CONSÉQUENCES OPÉRATIONNELLES DE LA MISE EN ŒUVRE DES RÉFORMES
 
@@ -12422,7 +12093,6 @@ De très nombreuses missions ont fait l’objet d’un recentrage et d’un meil
 - Le rapprochement police-gendarmerie doit permettre de rationaliser et mutualiser les fonctions support de ces deux forces, et notamment les dispositifs de formation continue. Par ailleurs, le réseau des écoles de formation initiale a été réduit. Les moyens dégagés par ces réformes sont redéployés pour renforcer la présence des forces de sécurité sur le terrain.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 Au total, la RGPP a permis de réorienter une partie des moyens et des effectifs de la police et de la gendarmerie sur des missions directement liées à la sécurité publique. Le renforcement de nouvelles missions
 
@@ -12447,7 +12117,6 @@ La réorganisation de l’administration déconcentrée de l’État a égalemen
 - Au niveau régional, 21 directions régionales de l’environnement, de l’aménagement et du logement (DREAL) sont opérationnelles depuis le 1er janvier 2010 par fusion des services régionaux des anciens ministères de l’équipement, de l’environnement et de l’industrie (hors misions développement industriel et météorologie). Ces nouvelles directions permettent au MEEDDM de disposer d’un pôle régional unifié, échelon de pilotage de ses politiques sur le territoire, autour de l’enjeu du développement durable en intégrant des domaines larges de compétences : ressources naturelles-paysages et biodiversité, risques naturels et technologiques, aménagement-urbanisme-logement, déplacements-transports et infrastructures, énergie et climat.
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 349 -->
 
 - Par ailleurs, 21 directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE) sur les 22 prévues ont été créées en février 2010 à partir du regroupement de 8 services ou directions préexistantes; celle d’Ile de France devrait l’être en juillet 2010. Ces directions sont chargées, en région, de la politique du travail, du développement des entreprises et de l’emploi. Elles assurent également le bon fonctionnement des marchés et des relations commerciales.
 
@@ -12474,7 +12143,6 @@ La réforme de la carte judiciaire visait à renforcer la qualité de la justice
 Au 1er janvier 2010, plusieurs implantations ont été fermées pour être intégrées dans des juridictions voisines. C’est le cas de 178 tribunaux d’instance, 55 tribunaux de commerce, 62 conseils des prud’hommes et 2 tribunaux de grande instance.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 Dans le même temps, des juridictions ont été ouvertes dans les territoires sous-dotés. On compte ainsi sept nouveaux tribunaux d’instance, six nouveaux tribunaux de commerce et un conseil des prud’hommes nouvellement créé.
 
@@ -12489,7 +12157,6 @@ La RGPP a permis la fusion de la direction générale des impôts et de la direc
 La RGPP s’est aussi traduite par l’amélioration de l’organisation des structures du ministère de la défense avec la création depuis le 1er janvier 2010 de 7 nouvelles bases de défense s’ajoutant aux 11 premières bases expérimentales mises en place en 2009. Ces bases permettent de mutualiser les services administratifs et les fonctions support des trois armées jusqu’alors dispersés en de multiples sites.
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 351 -->
 
 ## BILAN DES MESURES ARRIVÉES À LEUR TERME
 
@@ -12508,7 +12175,6 @@ D’autres réformes peuvent nécessiter un temps de mise en œuvre relativement
 Enfin, des initiatives supplémentaires de simplification sont venues compléter en octobre 2009 les mesures existantes. La simplification des démarches administratives est en effet au cœur de la révision générale des politiques publiques et en constitue un des axes forts. Ainsi, si certaines de ces réformes pourront être effectives au cours de l’année 2010 comme la déclaration en ligne des informations nécessaires à la création des associations, la simplification des demandes adressées par les personnes handicapées et la simplification des démarches liées au décès d’un proche, d’autres nécessiteront des délais plus longs pour expérimenter les nouveaux dispositifs puis les déployer. Ainsi, la possibilité de s’inscrire par voie électronique sur les listes électorales a d’abord été expérimentée avec 3 communes (Le Havre, Issy-les-Moulineaux et Aixe-sur-Vienne) en 2009. Cette réforme doit désormais se généraliser auprès des communes volontaires au cours de l’année 2010. Il en va de même du recensement citoyen via internet. Ce dispositif est testé avec succès depuis novembre 2009 auprès de quelques communes et est entré en phase de généralisation depuis janvier 2010. Ces éléments doivent être pris en considération pour comprendre les résultats présentés concernant les mesures finies et anticiper les prochaines échéances. Ainsi, si plus de 15 % des mesures sont clôturées au 31 décembre 2009, près d’un tiers des réformes restantes devraient aboutir au 31 décembre 2010 et l’essentiel du reliquat à la fin de l’année 2011. MINISTÈRE DES AFFAIRES ÉTRANGÈRES ET EUROPÉENNES
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 #### MISE EN PLACE DÈS L'ÉTÉ 2008 D'UN CENTRE OPÉRATIONNEL DE RÉACTION AUX CRISES, À VOCATION INTERMINISTÉRIELLE
 
@@ -12531,7 +12197,6 @@ Comores (juin 2009)
 Plus récemment encore, à la suite du séisme qui a frappé Haïti le 12 janvier 2010, l’action des 50 agents du centre de crise a été déterminante pour réunir les premières informations disponibles sur la communauté française dans ce pays. Elle a également permis, en liaison avec la Sécurité civile, la mobilisation et l’acheminement sans délai de l’aide d’urgence à Port-au-Prince. Le centre de crise a dépêché sur place une équipe de six spécialistes des questions consulaires, notamment en qui concerne les actes d’état-civil à l’étranger et les questions d’adoption internationale. Une cellule de réponse téléphonique a également réuni près de 150 agents volontaires.
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 353 -->
 
 #### TRANSFERT DES CRÉDITS CORRESPONDANT À LA GESTION INFORMATIQUE DES VISAS AU MINISTÈRE CHARGÉ DE L’IMMIGRATION POUR LUI PERMETTRE D’EXERCER SA RESPONSABILITÉ DE MISE EN ŒUVRE OPÉRATIONNELLE DE LA POLITIQUE DES VISAS
 
@@ -12550,7 +12215,6 @@ Présentée lors du troisième CMPP du 11 juin 2008, cette mesure vise à garant
 La mesure a pour objectif de renforcer la coopération entre les différents services des ambassades en substituant une logique fonctionnelle à la logique institutionnelle et ministérielle. Les pôles sont organisés par métier, autour des thèmes transversaux comme les problématiques du développement, les questions militaires ou de sécurité. Chaque pôle de compétence doit permettre de définir des priorités partagées au niveau du pays et d’éviter la juxtaposition des plans d’actions et des stratégies élaborées par chaque ministère. La mise en place des pôles conforte l’ambassadeur dans sa vocation à coordonner l’action extérieure de l’État et à fédérer ses différentes composantes à l’étranger. La nature et la composition des pôles de compétence sont proposées par chaque ambassadeur en fonction des services présents dans son ambassade et des priorités d’actions locales. Les ambassades hors zone OCDE doivent a minima mettre en place des pôles développement rassemblant les services de coopération et d’actions culturelles (SCAC), l’institut culturel, le représentant local de l’Agence Française de Développement et le chef de la mission économique.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 ##### Exécution du calendrier
 
@@ -12567,7 +12231,6 @@ La réforme vise à améliorer l’efficacité de l’administration centrale en
 La mesure est déclarée finie depuis le 15 juin 2009 en conformité avec le calendrier initial qui prévoyait le déménagement physique de 188 personnes concernées en septembre 2008 et un premier bilan en juin 2009.
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 355 -->
 
 ##### Évaluation des résultats opérationnels
 
@@ -12594,7 +12257,6 @@ Présentée lors du troisième CMPP du 11 juin 2008, cette mesure s’inscrit da
 Le financement de l’hydraulique d’intérêt local a été transféré aux départements en 1983. Seuls les crédits relatifs au financement des opérations d’hydraulique d’intérêt national ou régional sont restés inscrits au budget du MAAP, ainsi que les crédits consacrés aux grands aménagements régionaux via le financement des sociétés d’aménagement régional (SAR). Depuis 2004, les biens dont l’exploitation est concédée aux SAR peuvent être transférés aux régions qui le demandent. En 2008, il restait trois SAR : la Société du Canal de Provence (SCP), la Compagnie nationale d’aménagement de la région du Bas Rhône et du Languedoc (CNABRL) et la Compagnie d’aménagement des coteaux de Gascogne (CACG). Il a donc été décidé de transférer aux régions les biens de l’État dont l’exploitation est concédée à ces SAR, après apurement des dettes et respect des engagements de l’État. La région Midi-Pyrénées a refusé le transfert des biens de la CACG, les biens des deux autres SAR ont été transférés aux régions concernées. Exécution du calendrier
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 Cette mesure est déclarée finie depuis le mois de décembre 2009 en conformité avec le calendrier initial qui prévoyait la fin des autorisations d’engagement pour les dépenses relatives à la Société du Canal de Provence  (SCP) et de la Compagnie nationale d’aménagement de la région du Bas-Rhône Languedoc (BRL) au mois de janvier 2009. L’apurement de la dette de la BRL s’effectue selon un protocole d’accord transactionnel en trois tranches : les deux premières tranches ont été payées comme prévu: 4,2M€ au 1er juin 2008 et 3,5M€ au 15 mai 2009. La troisième tranche, d’un montant de 3,36M€, doit être versée au plus tard le 15 mai 2010. Évaluation des résultats opérationnels
 
@@ -12611,7 +12273,6 @@ Depuis 1998, trois mécanismes principaux étaient dédiés à l’aide à la ce
 La mesure est déclarée finie depuis le mois de décembre 2009 en conformité avec le calendrier initial qui prévoyait l’arrêt des paiements au titre du congé formation au 31 décembre 2009.
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 357 -->
 
 ##### Évaluation des résultats opérationnels
 
@@ -12630,7 +12291,6 @@ La mesure est déclarée finie suite à la mise à jour au 30 juin 2009 du recen
 Un premier recensement des obligations d’information (OI) a été effectué au 31 mars 2008 mettant en évidence 8 836 OI. Les données évoluant au gré des modifications législatives et réglementaires, il a été nécessaire de les mettre à jour. Au 30 juin 2009, une mise a jour a permis  de comptabiliser 10 182 OI. Ce travail permet ainsi de constituer un capital de données publiques réutilisables (au sens de la directive communautaire du 17/11/2003 et des travaux de l’Agence du patrimoine immatériel de l’État (APIE), diffusables gratuitement ou par octroi de licences, évolutives et vivantes. Il a été décidé de confier à la direction de l’information légale et administrative (DILA) la responsabilité et l’actualisation régulière du référentiel des obligations d’information, après avoir procédé au transfert de compétences adéquat. Ce transfert a été réalisé au cours du deuxième trimestre 2009 et est matérialisé par une convention entre la DILA et la direction générale de la modernisation de l’État (DGME) en date de juillet 2009. Cette mesure se poursuit au travers de la réforme portant sur la mise en œuvre de plans de simplification avec un objectif de réduction des charges administratives pesant sur les entreprises de l’ordre de 25%.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 #### MESURE DES CHARGES ADMINISTRATIVES POUR LES OBLIGATIONS JUGÉES PRIORITAIRES PAR LES ENTREPRISES ET LES SERVICES INSTRUISANT LES DOSSIERS
 
@@ -12653,7 +12313,6 @@ Conformément au calendrier initial, la totalité des responsables ministériels
 La désignation des RMA a été posée dès l‘origine comme une condition nécessaire au succès de la réforme des achats. Le SAE a en effet besoin d’interlocuteurs disposant d’une forte légitimité, leur permettant d’assumer avec efficacité leur rôle d’animation de la fonction achats dans leur ministère et de relais des prescriptions interministérielles du SAE. Le rôle de certains RMA peut en outre s’étendre à des responsabilités opérationnelles sur certains domaines d’achats. Le déploiement des RMA s’est appuyé sur l’expérience réussie des ministères les plus avancés dans ce domaine. En effet, au-delà de l’exemple donné par l’agence centrale des achats préexistant au sein des ministères économique et financier, les RMA des ministères de la défense, de l’intérieur ou de  l’éducation nationale, mis en place de manière anticipée, ont ouvert la voie.
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 359 -->
 
 La désignation de l’ensemble a été acquise au tout début 2009. Ces RMA étant installés et intégrés au comité des achats réuni mensuellement par le SAE, ils sont parties prenantes de tous les travaux permettant la montée en puissance de la réforme.
 
@@ -12674,7 +12333,6 @@ L’administration centrale unifiée de la DGFiP a permis de resserrer le nombre
 Présentée lors du premier CMPP du 12 décembre 2007, la mesure visait à soumettre pour la première fois au vote du Parlement un budget de l’État sur 3 ans (2009 à 2011).
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 ##### Principaux objectifs de la mesure
 
@@ -12693,7 +12351,6 @@ Présentée lors du premier CMPP tenu le 12 décembre 2007, la mesure visait à 
 Dans le prolongement des premières études lancées dès le 14 mai 2008, le rattachement de la DGAFP au ministère du budget est assuré par décret du 22 décembre 2008 pour une entrée en vigueur de la mesure au 1er janvier 2009. Le calendrier a été totalement respecté dans ses volets budgétaires avec une prise en charge en gestion des personnels à effet du 1er janvier 2009. Le décret n° 2010-352 du 1er avril 2010, relatif aux attributions du ministre du travail, de la solidarité et de la fonction publique, maintient le rattachement opéré, en confiant au ministère financier le soin d’assurer la gestion quotidienne de la DGAFP et de ses agents.
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 361 -->
 
 ##### Évaluation des résultats opérationnels
 
@@ -12716,7 +12373,6 @@ Les décrets du 15 juillet 2009 n° 2009-869 relatif aux attributions du ministr
 - programmation des effectifs, équipements et infrastructures. La mesure a renforcé l'autorité du CEMA sur les chefs d'état-major d'armée qui deviennent ses conseillers et ses assistants et lui donnent la responsabilité de tous les soutiens des armées (disparition de la distinction entre soutien interarmées et le soutien terre, air et mer).
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 Le DGA et le SGA voient leurs responsabilités précisées : renforcement des pouvoirs en matière financière et de contrôle de la masse salariale pour le SGA, transformation et clarification du rôle du DGA vis à vis du CEMA dans la conduite des opérations d'armement.
 
@@ -12737,7 +12393,6 @@ Présentée lors du premier CMPP du 12 décembre 2007, cette mesure vise à rati
 L’année 2007 a vu la création inédite d’un ministère en charge de répondre aux enjeux environnementaux et climatiques du XXIème siècle. Ce ministère, issu du regroupement de 4 pôles ministériels (équipement, écologie, énergie, aménagement du territoire), s’est organisé sur la base des décisions du Grenelle de l’environnement. Cette démarche s’est traduite par une refondation de l’administration centrale. Une organisation transversale a été mise en place autour d’un nombre restreint de directions : un secrétariat général, un commissariat général au développement durable (CGDD), cinq directions générales et deux délégations.
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 363 -->
 
 Afin de favoriser les synergies entre les multiples métiers réunis, cette réforme s’est traduite par un regroupement de l’ensemble des services sur le site de la Défense. Exécution du calendrier
 
@@ -12758,7 +12413,6 @@ Deux structures interministérielles complètent cette organisation : la délég
 Enfin, le regroupement de la quasi-totalité des services sur le site de la Défense pour constituer les nouvelles directions générales d’administration centrale du ministère de l’écologie, de l’énergie, du développement durable et de la mer a conduit au déménagement de 3 830 agents (sur les 5 800 agents de l’administration centrale, transfert depuis Paris intra muros de 1380 agents et déménagement de 2 450 agents sur le site de la Défense).
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 ##### Impact budgétaire de la mesure
 
@@ -12781,7 +12435,6 @@ Présentée lors du premier CMPP du 12 décembre 2007, cette mesure visait à me
 [^4]: 4 Ces gains en ETP et l'économie de masse salariale correspondante seront pris en compte dans la construction du budget triennal 2011-2013
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 365 -->
 
 ##### Principaux objectifs de la mesure
 
@@ -12802,7 +12455,6 @@ La lettre de mission a été signée par le Premier ministre le 3 avril 2008. La
 Les propositions du rapport visent à permettre l’adaptation du système actuel de recrutement et de formation des ingénieurs publics. Il propose une approche de leurs parcours professionnels dans le souci d’un emploi optimal des compétences techniques des hauts fonctionnaires à formation scientifique et d’une plus grande mobilité professionnelle passant par des parcours diversifiés. Il présente enfin les grands enjeux de l’évolution de ces corps afin de préserver l’équilibre entre la nécessaire spécialisation des compétences et la diversification du vivier de recrutement des plus hauts dirigeants de l’État.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 #### MINISTÈRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
@@ -12835,7 +12487,6 @@ La mesure est déclarée finie depuis le 3 décembre 2008, date de signature du 
 L’Inspection générale du tourisme a été supprimée par le décret du 3 décembre 2008 et ses attributions transférées au service du contrôle général économique et financier du ministère de l’économie.
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 367 -->
 
 #### CRÉATION D'UNE AUTORITÉ CHARGÉE DE GARANTIR L'INDÉPENDANCE DU SYSTÈME STATISTIQUE
 
@@ -12864,7 +12515,6 @@ Présentée lors du deuxième CMPP du 4 avril 2008, cette mesure répond à l’
 La création de l’Autorité de la concurrence visait à renforcer l’indépendance du contrôle de la concurrence et à améliorer l’efficacité dans le traitement des dossiers, conformément aux pratiques de la plupart des autres pays européens.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 ##### Exécution du calendrier
 
@@ -12889,7 +12539,6 @@ Le rattachement administratif du SESSI à l’INSEE a été réalisé le 1er jan
 - Les moyens dédiés à la production statistique ont été complètement intégrés au sein du programme de travail triennal de l’INSEE, afin de conduire plus efficacement la rationalisation du programme d’enquêtes dont la cohérence et la coordination sera renforcée.
 
 <!-- p. 369 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 369 -->
 
 #### CREATION D’UNE AGENCE DE GESTION DES MOYENS DÉDIÉS AU RÉSEAU DU MINISTÈRE DE L’ECONOMIE ET DE SES OPÉRATEURS POUR ACCOMPAGNER LE TRANSFERT PROGRESSIF DE L'ACTIVITÉ COMMERCIALE DES MISSIONS ÉCONOMIQUES VERS UBIFRANCE
 
@@ -12916,7 +12565,6 @@ Le 15 septembre 2008, la DGCIS et la DGEFP ont signé un protocole de coopérati
 2009 (services à la personne et soutien au secteur des hôtels-cafés-restaurants) ;
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 - ajustement des dénominations des structures pour renforcer leur adéquation avec la réalité des missions exercées par arrêtés du 12 et du 26 janvier 2009. Tout au long de l’année 2009 et dans un contexte de crise économique, le suivi des mutations et des restructurations d’entreprises a nécessité une collaboration plus étroite et systématique des deux directions. Ainsi, la DGCIS et la DGEFP participent ensemble aux entretiens des conseillers en charge des mutations. Elles y apportent des éclairages complémentaires sur les questions relatives au positionnement des entreprises dans leur environnement et à la conduite des politiques en matière d’accompagnement social et territorial des mesures de restructuration. Les approches différenciées et complémentaires en matière de mutations économiques de chacune des directions ont ainsi permis d’optimiser le traitement des nombreux dossiers d’entreprises en difficultés : tandis que la DGCIS aborde les mutations à partir d’une entrée économique, technologique et sectorielle, la DGEFP appréhende ces mutations en agissant sur leur impact prévisible ou avéré sur l’emploi, les métiers et les qualifications.
 
@@ -12931,7 +12579,6 @@ Conformément au calendrier initial, la mesure est déclarée finie depuis le 23
 Une convention cadre nationale signée le 23 avril 2008 entre la direction générale du Trésor et de la politique économique (DGTPE), Ubifrance, l’Assemblée des chambres françaises de commerce et d’industrie (ACFCI) et l’Union des chambres de commerce et d’industrie françaises à l’étranger (UCCIFE) a fixé le cadre du partenariat stratégique. Concernant l’étranger, des conventions pays par pays ont été signées entre Ubifrance et les Chambres de commerce et d’industrie françaises à l’étranger. Pour la France, la convention nationale a été déclinée au sein de conventions région par région entre Ubifrance, les Chambres régionales de commerce et d’industrie et les Chambres de commerce et d’industrie. La dernière de ces conventions a été signée le 23 septembre 2009. Ce partenariat stratégique entre les différents acteurs a permis d’augmenter le nombre de nouvelles entreprises accompagnées à l’étranger au-delà de l’objectif initial (2 834 pour une cible fixée à 2 800).
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 371 -->
 
 #### MINISTÈRE DE L’EDUCATION NATIONALE
 
@@ -12954,7 +12601,6 @@ Les élèves de classe de CE1 et de CM2 sont évalués en français et en mathé
 La mesure est déclarée finie depuis le mois de décembre 2009, suite à l’analyse des résultats de l’évaluation 2009 et à la réalisation du protocole 2010.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 ##### Évaluation des résultats opérationnels
 
@@ -12975,7 +12621,6 @@ De 85 % à 90 % des communes ont mis en place le service d'accueil lors de la gr
 Présentée lors du deuxième CMPP du 4 avril 2008, la réforme de l’accompagnement éducatif vise à offrir des services d’aide aux devoirs, de pratique sportive et d’activité culturelle à tous les élèves volontaires dans le cadre d’un horaire périscolaire.
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 373 -->
 
 ##### Principaux objectifs de la mesure
 
@@ -13000,7 +12645,6 @@ Les élèves ont gagné, selon les niveaux de classes, entre quinze jours et tro
 Le renouvellement des programmes de l’école primaire a été proposé lors du deuxième CMPP du 4 avril 2008.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 Ces programmes fixent les connaissances et compétences à atteindre à la fin de chaque palier du socle commun. Ils fixent également, pour la première fois, des progressions annuelles en français et en mathématiques permettant de donner la même feuille de route à tous les enseignants. Principaux objectifs de la mesure
 
@@ -13019,7 +12663,6 @@ Ce dispositif permet l’amélioration de la cohérence de la politique régiona
 La mesure est déclarée finie suite au courrier du 25 février 2009 de l’ARF au MESR, déclinant la proposition de transfert des dispositifs (CRT, CDT, PFT) en faveur de la diffusion technologique, tout en réaffirmant son attachement à une conception plus globale et intégrée du rôle des régions dans le soutien à l’innovation.
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 375 -->
 
 ##### Évaluation des résultats opérationnels
 
@@ -13056,7 +12699,6 @@ Décidée lors du deuxième CMPP du 4 avril 2008, la mesure propose la réorgani
 La réorganisation de l’administration centrale du MESR a pour but de repositionner le ministère dans ses missions et ses relations avec les établissements d'enseignement supérieur et de recherche en étant stratège, innovant et transparent - stratège pour anticiper et proposer des initiatives d'évolution du système et des priorités scientifiques, innovant en privilégiant une approche transversale de l'enseignement supérieur et de la recherche avec l'université au cœur du système, transparent en clarifiant les règles d'allocation des moyens et les règles du jeu de la contractualisation avec les établissements d'enseignement supérieur et de recherche. Enfin, la réorganisation doit permettre de fluidifier les liens entre les fonctions « cœur de métier » et « fonction support » du ministère. Exécution du calendrier
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 La mesure est déclarée finie suite à la mise en place et au bon fonctionnement du pôle dédié au financement et à la contractualisation avec les universités qui s’est doté des compétences nécessaires pour accomplir sa mission. Évaluation des résultats opérationnels
 
@@ -13083,7 +12725,6 @@ Présentée lors du deuxième CMPP du 4 avril 2008, cette mesure répond à l’
 Cette mesure vise à faciliter l’identification des interlocuteurs au sein de l’administration en matière de visas et à développer une plus grande synergie entre le réseau consulaire et les services du ministère chargé de l’immigration.
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 377 -->
 
 ##### Exécution du calendrier
 
@@ -13108,7 +12749,6 @@ Les résultats obtenus sont très positifs pour chacune des trois missions de l�
 - L’asile à la frontière, où la baisse des flux génère une stabilisation de la productivité par agent (2 795 dossiers pour un objectif de 5 000) mais où le délai d’instruction de 2,1 jours est meilleur que l’objectif de 4 jours fixé par le contrat. Parallèlement, les indicateurs de qualité sont en très nette progression. Le taux d’entretien avec les demandeurs d’asile connait par exemple une hausse continue pour s’élever à 76% en 2009. Le taux d’annulation des décisions de l’OFPRA par la Cour nationale du droit d’asile (CNDA) diminue. En 2007, la part des annulations dans les décisions positives s’élevait à 61% alors qu’elle est de 50% en 2009. Enfin, l’établissement a développé ses capacités d’adaptation et sa réactivité face aux situations d’urgence (procédures prioritaires, développement des missions outre-mer et pérennisation de l’antenne de Basse-Terre, procédures de réinstallation, opération d’accueil de bénéficiaires d’une protection internationale à Malte, etc.).
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 Ces résultats ont été obtenus en faisant évoluer en profondeur le fonctionnement et l’organisation de l’établissement. En effet, les moyens de l’établissement ont été recentrés sur les fonctions d’instruction, sans remettre en cause les activités concourant à la qualité des décisions rendues (fonctions juridiques et de documentation notamment). Le nombre d’agents instructeurs s’est accru par redéploiement interne : il correspond à la cible fixé par le COM (120,8 ETP instructeurs), tout en respectant le ratio de 80% d’agents titulaires et 20% d’agents contractuels.
 
@@ -13127,7 +12767,6 @@ Conformément au calendrier initial, la mesure est déclarée finie en janvier 2
 Ce sont in fine 250 millions d’euros qui ont été transférés vers d’autres administrations. A titre d’illustration, les crédits de gestion des contrats aidés du programme 138 « Emploi outre-mer » (150 millions d’euros) ont été transférés vers la mission « Travail et emploi », directement compétente sur le sujet. Le maintien des crédits relatifs au logement au sein de la mission « Outre-mer » prend en compte les réformes introduites par la loi pour le développement économique des outre-mer du 27 mai 2009 (LODEOM) qui vise à rénover profondément les outils pour cette politique prioritaire pour l‘outre-mer.
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 379 -->
 
 #### MINISTÈRE DE LA JUSTICE ET DES LIBERTÉS
 
@@ -13152,7 +12791,6 @@ Conformément au calendrier initial, la mesure est déclarée finie depuis le 1e
 La loi organique du 15 avril 2009 rend obligatoire la réalisation d’études d’impact sur les projets de loi. Dans ce cadre, la mesure des conséquences des nouvelles lois sur les instances judiciaires a revêtu pour le ministère de la justice une importance toute particulière.  Elles ont engendré la réalisation d’évaluations préalables de ses propres lois et des lois émanant d’autres ministères qui ont un impact sur l’ordonnancement juridique et sur ses moyens. Depuis la loi organique du 15 avril 2009, 8 études d’impact ont été réalisées par le ministère de la justice et des libertés dont 2 sur des projets de loi élaborés par d’autres ministères.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 Un guide méthodologique pour coordonner la conduite des études d’impact au sein du ministère a été remis aux directions et services au mois de mai 2009. Il présente la démarche à conduire pour élaborer les études d'impacts des textes législatifs portés par le ministère et de ceux auxquels il participe. MINISTÈRE DE LA SANTÉ ET DES SPORTS
 
@@ -13173,7 +12811,6 @@ Le gain réalisé en 2009 est de 5 ETP.
 Présentée lors du troisième CMPP du 11 juin 2008, cette mesure répondait à l’objectif de maîtrise des dépenses de l’assurance maladie et de coordination de l’action avec la Haute Autorité de Santé et l’État.
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 381 -->
 
 ##### Principaux objectifs de la mesure
 
@@ -13196,7 +12833,6 @@ La LFSS 2009 avait acté une révision des paramètres du dispositif d’exonér
 - l’aménagement des seuils de déclenchement du mécanisme du DIC selon les disciplines sportives, - l’adaptation des conventions collectives en vigueur pour se conformer à ces nouveaux seuils, - mutation des conventions collectives en vue de prendre en compte la réforme du DIC. La suppression de l’exonération de charges sociales au titre du DIC, initialement prévue le 30 juin 2012 a finalement été adoptée plus tôt, par l’article 22 de la LFSS 2010 et sera applicable dès le 1er juillet 2010. Cette suppression permettra d’économiser des dépenses de remboursement à l’ACOSS dont le montant est difficile à prévoir et n’a cessé de progresser au cours des dernières années. Ainsi, le coût de ce dispositif a atteint 39,8 M€ en 2009 (contre 26 M€ initialement budgétisés).
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 ##### Impact budgétaire de la mesure
 
@@ -13219,7 +12855,6 @@ CLARIFICATION DU RÔLE ET DE LA POSITION DES MISSIONS ET DES DÉLÉGATIONS DANS 
 Présentée lors du deuxième CMPP du 4 avril 2008, cette mesure répond à l’objectif de renforcement des capacités de régulation économique du secteur hospitalier et donc des dépenses publiques de santé.
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 383 -->
 
 ##### Principaux objectifs de la mesure
 
@@ -13240,7 +12875,6 @@ L'abrogation est intervenue par voie réglementaire (art.2 du décret n°2008-10
 Simplification administrative par suppression d’une entité.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 #### PRISE EN CHARGE DES MISSIONS DU COMITÉ D’ENQUÊTE SUR LES COÛTS ET LES RENDEMENTS DES SERVICES PUBLICS PAR LA COUR DES COMPTES
 
@@ -13271,7 +12905,6 @@ Cette réforme entre dans le cadre de la mise en cohérence des organisations av
 L’abrogation a été réalisée par voie réglementaire 20 mars 2008 (décret n°2008-273)
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 385 -->
 
 ##### Évaluation des résultats opérationnels
 
@@ -13296,7 +12929,6 @@ La mesure vise à accélérer les délais de mise en œuvre des réorganisations
 Depuis le 29 février 2008 et la publication du décret n° 2008-208, la consultation préalable du Conseil d'État en matière d'organisation des services d'administration centrale n'est plus requise.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 ##### Évaluation des résultats opérationnels
 
@@ -13327,7 +12959,6 @@ Le décret du 28 février 2008 supprime la consultation préalable du Conseil d�
 197 commissions à caractère consultatif ont été supprimées le 8 juin 2009.
 
 <!-- p. 387 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 387 -->
 
 #### MINISTÈRE DU TRAVAIL, DES RELATIONS SOCIALES, DE LA FAMILLE, DE LA SOLIDARITÉ ET DE LA VILLE
 
@@ -13346,7 +12977,6 @@ Le mécanisme des OIN est régulièrement utilisé depuis sa mise en place. En e
 Le recours aux OIN permet d’optimiser l’utilisation des fonds publics en matière de rénovation urbaine. La procédure s’accompagne cependant systématiquement de la création d’un établissement public d’aménagement cofinancé par l’État.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES PLR 2009 -->
 
 #### RÉFORME DE L’ADMINISTRATION TERRITORIALE DE L’ÉTAT
 
@@ -13363,7 +12993,6 @@ Le cadre d’action de l’État territorial est régionalisé. Le préfet de r�
 Il adresse des instructions aux préfets des départements de la région ; Il peut également évoquer, par arrêté, et pour une durée limitée, tout ou partie d’une compétence à des fins de coordination régionale ; dans ce cas, il prend les décisions correspondantes en lieu et place des préfets de département. Le préfet de département est confirmé dans sa responsabilité de mise en œuvre des politiques publiques en exécution des orientations régionales, au plus près des citoyens. Dépositaire de l’autorité de l’État dans le département, il a seul la responsabilité de l’ordre public et du respect des lois. Les traductions opérationnelles de la régionalisation du cadre d’action de l’État territorial continueront de faire l’objet d’un suivi dans le cadre de la RGPP, s’agissant plus particulièrement de la mesure du premier CMPP sur le sujet et de la mesure visant à faire du niveau régional le niveau de droit commun du pilotage des politiques publiques de l’État dans les territoires.
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2009 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 389 -->
 
 L’ORGANISATION INTERMINISTÉRIELLE DES SECRÉTARIATS GÉNÉRAUX POUR LES AFFAIRES RÉGIONALES (SGAR) SERA CONSOLIDÉE, NOTAMMENT AU TRAVERS DE LA SÉLECTION DES SECRÉTAIRES GÉNÉRAUX ET DU PORTAGE BUDGÉTAIRE DES CHARGES DE MISSION. ILS ASSURERONT ÉGALEMENT LE PILOTAGE DES MUTUALISATIONS A L’ÉCHELLE RÉGIONALE.
 

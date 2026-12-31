@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -83,7 +82,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2012 Mission Outre-mer 7 -->
 
 #### MISSION
 
@@ -94,7 +92,6 @@ Présentation de la programmation pluriannuelle 8
 Récapitulation des crédits 12
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Outre-mer Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -138,7 +135,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Outre-mer 9 -->
 
 <!-- tableau id=p009-t147 pages=9 -->
 - **Titre** : 2012 / PLAFONDS DE LA MISSION
@@ -171,7 +167,6 @@ Parmi les indicateurs couvrant les programmes de la mission « Outre-mer », tro
 \3. l’indicateur «Pourcentage des crédits de l'action n°1 "logement" engagés dans le cadre d'une convention d'action foncière » (programme « Conditions de vie outre-mer »). 1) La finalité du programme 138 « Emploi outre-mer » est de faciliter la création d’emplois et l’accès au marché du travail des ultramarins. Ce programme s’inscrit dans une réalité économique des régions d’outre-mer marquée par des taux de chômage nettement plus élevés qu’en métropole, avec un nombre particulièrement important de chômeurs de longue durée, de bénéficiaires du RMI et de jeunes sans emploi de moins de 30 ans. Le niveau élevé du taux de chômage nécessite l’effort soutenu de l’État afin de réduire l’écart existant avec la métropole. Cet objectif se concrétise notamment au travers de la diminution du coût du travail par l’exonération des charges sociales patronales qui favorise la création d’emplois pérennes par les entreprises du secteur marchand des départements d’outre-mer et à Saint-Pierre-et-Miquelon. L’indicateur n°1 ci-dessus mesure les résultats obtenus dans ce domaine.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Outre-mer Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 2) Parmi les dispositifs mis en œuvre pour les jeunes ultramarins, le Service militaire adapté (SMA) implanté dans les territoires d’outre-mer développe une action particulièrement efficace. Le SMA est un organisme de formation à caractère éducatif et professionnel qui offre à une partie de la jeunesse ultramarine, sous statut de volontaire dans les armées, la possibilité de retrouver un comportement citoyen et une vraie employabilité. Cette formation globale est fondée sur les règles de vie et de discipline militaires. Elle est renforcée par l’accompagnement permanent des volontaires et un suivi individualisé. En février 2009, le Président de la République a annoncé le doublement de la capacité de formation du SMA. L’indicateur n°2 ci-dessus mesure le niveau d’efficacité de cet outil en termes d’insertion sur le marché du travail. 3) L’action de l’État dans le domaine du logement et de la résorption de l’habitat insalubre dans les territoires d’outre-mer relève, depuis 1997, du ministère en charge de l’outre-mer, qui en fait une de ses priorités. Ainsi, en 2012, 35% des autorisations d’engagement du programme 123 « Conditions de vie outre-mer » sont consacrés à cette politique. Le ministère en charge de l’outre-mer développe et finance sur son budget des actions spécifiques d’aide à la pierre, d’amélioration de l’habitat et de résorption de l’habitat insalubre. Un des objectifs principaux est de favoriser l’augmentation de l’offre de logements par le développement de la construction de logements sociaux. Afin de permettre une meilleure mobilisation du foncier et d’augmenter la production de logements sociaux, le ministère chargé de l’outre-mer a souhaité conclure des conventions d’action foncière (CAFO) avec les communes des départements d’outre-mer de Guadeloupe, de Martinique et de La Réunion. L’indicateur n°3 vise à mesurer la mobilisation des crédits de l’action 1 dans le cadre de ces conventions.
 
@@ -197,7 +192,6 @@ Parmi les indicateurs couvrant les programmes de la mission « Outre-mer », tro
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Outre-mer 11 -->
 
 #### OBJECTIF : Mieux répondre au besoin de logement social
 
@@ -213,7 +207,6 @@ Parmi les indicateurs couvrant les programmes de la mission « Outre-mer », tro
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Outre-mer Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -237,7 +230,6 @@ Parmi les indicateurs couvrant les programmes de la mission « Outre-mer », tro
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2012 RÉCAPITULATION DES CRÉDITS Mission Outre-mer 13 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -267,7 +259,6 @@ Parmi les indicateurs couvrant les programmes de la mission « Outre-mer », tro
 # PROGRAMME 138
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 Programme n° 138 Emploi outre-mer 15 -->
 
 #### PROGRAMME 138
 
@@ -288,7 +279,6 @@ Parmi les indicateurs couvrant les programmes de la mission « Outre-mer », tro
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Emploi outre-mer Programme n° 138 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -317,7 +307,6 @@ Le marché du travail outre-mer nécessite de mettre en œuvre deux types d’ac
 #### INDICATEUR 2.2 Taux d’insertion professionnelle des jeunes ayant bénéficié d’une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 138 Emploi outre-mer 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -344,7 +333,6 @@ Le marché du travail outre-mer nécessite de mettre en œuvre deux types d’ac
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -369,7 +357,6 @@ Le marché du travail outre-mer nécessite de mettre en œuvre deux types d’ac
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 138 Emploi outre-mer 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -395,7 +382,6 @@ Le marché du travail outre-mer nécessite de mettre en œuvre deux types d’ac
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 #### DÉPENSES FISCALES1
 
@@ -452,20 +438,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 138 Emploi outre-mer 21 -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 138 Emploi outre-mer 21 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Emploi outre-mer Programme n° 138 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -486,7 +468,6 @@ Action n° 01 (83,60 %)
 Action n° 02 (16,40 %)
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 138 Emploi outre-mer 23 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -497,7 +478,6 @@ ACTION n° 01 : Soutien aux entreprises
 ACTION n° 02 : Aide à l’insertion et à la qualification professionnelle
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Emploi outre-mer Programme n° 138 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -508,7 +488,6 @@ ACTION n° 02 : Aide à l’insertion et à la qualification professionnelle
 Cette action, dont l’objectif essentiel est la diminution des coûts de production et particulièrement du coût du travail, vise à favoriser la création d’emplois pérennes par les entreprises du secteur marchand des départements d’outre-mer et de Saint-Pierre-et-Miquelon, par un allègement de leurs charges d’exploitation. Le principal dispositif mis en œuvre dans le cadre de cette action est constitué des exonérations de cotisations de sécurité sociale à la charge des employeurs. Les mesures d’abaissement du coût du travail dont peuvent bénéficier les entreprises du secteur marchand correspondent à des allègements et exonérations sur les cotisations patronales de sécurité sociale. Ces allègements et exonérations concernent les entreprises de moins de 11 salariés et celles des secteurs d’activité suivants : bâtiment et travaux publics, transport aérien, maritime et fluvial pour les personnels assurant la desserte des DOM, industrie, restauration, presse, production audiovisuelle, énergies renouvelables, NTIC, pêche, culture marine, aquaculture, agriculture, coopératives, centres d’appel, tourisme, hôtellerie. Le dispositif des exonérations de cotisations patronales de sécurité sociale a été modifié par l’article 159 de la loi de finances pour 2009 et par l’article 25 de la loi pour le développement économique des outre-mer (LODEOM) du 27 mai 2009. La finalité de cette réforme a été de renforcer l’efficacité de l’intervention publique et de faciliter l’embauche des cadres intermédiaires, en particulier des jeunes ultramarins, par l’institution d’un mécanisme de dégressivité des exonérations en faveur des salaires pour lesquels l’impact est le plus fort et par le renforcement des exonérations sur des secteurs prioritaires (tels que le tourisme, les énergies renouvelables, l’environnement, l’agro-nutrition, la recherche, le développement et les technologies de l’information et de la communication) identifiés par les acteurs économiques eux-mêmes dans les DOM comme présentant des enjeux particuliers en matière de développement endogène. Ces exonérations renforcées concernent également les entreprises situées dans les zones franches d’activité instituées par la LODEOM pour répondre au déficit de compétitivité constatées dans ces zones par un allègement des charges fiscales. Sont concernés par cet allègement l’impôt sur les bénéfices (IR/IS), la taxe professionnelle, la taxe sur le foncier bâti et dans certains cas, la taxe sur le foncier non bâti. Le niveau de ces allègements est plus élevé dans les zones géographiques connaissant les handicaps structurels les plus lourds, comme la Guyane ou les îles du sud de la Guadeloupe, ainsi que pour les entreprises des secteurs prioritaires. Par ailleurs, l’article 24 de la LODEOM a créé une aide à la production des entreprises situées dans les départements d’outre-mer, à Saint-Pierre-et-Miquelon, Saint-Martin, Saint-Barthélemy et Wallis-et-Futuna, destinée à abaisser le coût du fret des matières premières ou des produits importés et à compenser ainsi l’éloignement géographique par rapport à l’Union européenne. Cette aide peut bénéficier à toute entreprise hors certains secteurs (automobile, industries charbonnières et métallurgiques). Dans les DOM, cette aide vient s’articuler avec l’allocation additionnelle spécifique de compensation des surcoûts liés aux handicaps des régions ultrapériphériques prise en charge par l’Union européenne et peut être complétée par des aides des collectivités. Enfin, conformément à l’article 26 de la LODEOM, une aide budgétaire est octroyée pour la rénovation des hôtels de plus de 15 ans situés dans les départements d’outre-mer, à Mayotte, à Saint-Martin et à Saint-Pierre-et-Miquelon. Elle a pour objet d’améliorer l’offre d’hébergement dans ces territoires et ainsi de favoriser l’activité touristique locale.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 138 Emploi outre-mer 25 -->
 
 #### ACTION n° 02 Aide à l’insertion et à la qualification professionnelle
 
@@ -559,7 +538,6 @@ cette activité regroupe l’ensemble des dispositifs particuliers mis en œuvre
 d’évaluation des politiques de l’État outre-mer, créée par la LODEOM.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -591,7 +569,6 @@ Précisions méthodologiques
 Source des données : Source externe : ACOSS (agence centrale des organismes de sécurité sociale). Les données sont fournies par l’ACOSS en février de chaque année et font l’objet de mises à jour annuelles. Les chiffres des réalisations indiquées dans le tableau ci-dessus sont donc susceptibles d’être revus dans les prochains documents budgétaires. Explications sur la construction de l’indicateur : L’indicateur concerne la Guadeloupe, la Guyane, la Martinique et la Réunion.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 138 Emploi outre-mer 27 -->
 
 Les entreprises prises en compte dans ces DOM sont celles appartenant aux secteurs mentionnés dans la description du programme ainsi que celles comportant moins de 11 salariés.
 
@@ -614,7 +591,6 @@ L’indicateur 2.2 mesure, en référence à la convention d’objectifs et de m
 - Une meilleure mise en relation entre un projet d’insertion et l’offre de qualification : depuis 2010, LADOM a mis en œuvre un nouveau mode de pilotage des parcours fondé prioritairement sur l’élaboration d’une programmation définie en relation étroite avec les opérateurs économiques. Il s’agit de lier plus étroitement le vivier de candidats aux besoins de qualifications identifiés par le réseau des délégations régionales et une mise en relation efficiente par la définition d’un plan de formation adapté aux besoins exprimés par les employeurs potentiels.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Emploi outre-mer Programme n° 138 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 - La mise en place pendant la formation d’une démarche d’identification des offres d’emploi : l’idée est d’intégrer la phase d’accompagnement vers l’emploi le plus tôt possible pendant la formation, sans attendre son terme. Ainsi, l’orientation prioritaire vers l’emploi en alternance constitue un axe majeur de développement, la démarche de professionnalisation étant étroitement liée à la dynamique d’insertion dans un poste de travail.
 
@@ -653,7 +629,6 @@ Précisions méthodologiques
 Source des données : Source externe : LADOM (L’agence de l’outre-mer pour la mobilité) LADOM réalise des enquêtes auprès des bénéficiaires des mesures de formation professionnelle en mobilité et le suivi est informatisé. L’indicateur est calculé uniquement pour les bénéficiaires dont les situations sont connues. Le pourcentage de réponses aux enquêtes sur le devenir des bénéficiaires des mesures (nombre des dossiers renseignés) a donc une conséquence directe sur le calcul de l’indicateur. Explications sur la construction de l’indicateur : L’insertion professionnelle à laquelle l’indicateur fait référence est une solution durable au regard de l’emploi, et se comprend donc au sens large car il peut s’agir d’un CDI, d’un CDD de plus de 6 mois ou d’une action de formation qualifiante. L’indicateur est calculé pour les jeunes ayant bénéficié du dispositif de formation professionnelle en mobilité, 6 mois après la sortie de la mesure.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -706,7 +681,6 @@ Source des données : Source externe : LADOM (L’agence de l’outre-mer pour l
 Ce tableau n’inclut pas les transferts.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Le programme 138 relevant du ministère de l’Intérieur, de l’outre-mer, des collectivités territoriales et de l’immigration comprend les 4 866 ETPT du Service militaire adapté (SMA), dont 35 ETPT pour le personnel administratif, 32 ETPT pour le personnel technique, 974 ETPT pour le personnel militaire d’encadrement, 14 ETPT pour les ouvriers d’État et 3 811 ETPT pour les volontaires. Les cadres militaires, les volontaires ainsi que les personnels civils sont recrutés tout au long de l’année, sur la base de remplacements concomitants. Leur date d’entrée-sortie est donc fixée par convention au 1er janvier. La catégorie « personnel administratif » regroupe un personnel de catégorie B, un contractuel de droit public et 33 agents de catégorie C. Un agent de catégorie B, 13 contractuels de droit public, 3 contractuels de droit privé et 15 agents de catégorie C constituent la catégorie « personnel technique ». Les militaires se répartissent en 154 officiers, 479 sous-officiers et 341 militaires du rang dont 175 engagés volontaires de l’armée de terre (EVAT) et 166 engagés volontaires du service militaire adapté (EVSMA). Les coûts moyens par catégorie hors CAS et avec CAS sont les suivants :
 
@@ -731,7 +705,6 @@ En application de règles de gestion propres au ministère de la Défense, il n�
 Pour les volontaires du Service militaire adapté, 3 238 départs sont attendus pour cause de fin de contrat, ces contrats pouvant aller de 6 mois pour un volontaire stagiaire à 60 mois maximum pour un volontaire technicien. La volonté de faire bénéficier du dispositif SMA, un plus grand nombre de jeunes ultramarins dans le cadre du SMA 6 000, s’est notamment traduite à compter de 2011 par une accélération des sorties (et des entrées) par rapport aux années antérieures. En 2012, 3 811 entrées sont attendues pour compenser les 3 238 départs et pour tenir compte de l’incorporation de 151 volontaires techniciens supplémentaires. Les volontaires techniciens renouvelant le plus souvent au moins une fois leur contrat annuel, les sorties sont donc différées sur les années à venir. Les entrées ont lieu en début de mois lors des incorporations prévues dans le plan de recrutement de chaque unité. Ces plans de recrutement nécessitent assez communément des ajustements en cours d’année dont il est rendu compte, notamment, lors des points de situations budgétaires à 4 et 8 mois.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 31 -->
 
 #### AUTRES EFFETS DE STRUCTURE
 
@@ -767,7 +740,6 @@ Les 30 ETPT de l’administration centrale correspondent aux postes de l’état
 Le plafond d’emplois indiqué pour le programme 138 comprend 4 866 ETPT. Le personnel de ce programme est intégralement imputé sur l’action n°02 « Aides à l’insertion et à la qualification professionnelle ». Il s’agit du personnel civil et militaire du service militaire adapté.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p032-t150 pages=32 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -820,7 +792,6 @@ Les effectifs consacrés à la gestion sont définis par les documents d’organ
 La ligne « autres » comprend l’augmentation des crédits de la catégorie 23 engendrée par l’augmentation des effectifs du programme en 2012 (effet volume du SMA 6000), soit 0,2 M€.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 33 -->
 
 <!-- tableau id=p033-t162 pages=33 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -858,7 +829,6 @@ Il est à noter que les volontaires techniciens (à solde forfaitaire) et les vo
 Du fait de leurs statuts, les catégories de personnel du SMA bénéficient des mesures catégorielles du ministère de la Défense.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Les principales mesures catégorielles attendues sont énumérées ci-dessous :
 
@@ -894,7 +864,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 Une enveloppe pour les prestations sociales de 1 539 075 € a été prévue pour le programme 138. Le montant de la cotisation employeur à la caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires du programme est de 117 136 €.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 35 -->
 
 <!-- tableau id=p035-t150 pages=35 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -918,7 +887,6 @@ Les prestations sociales devraient représenter 1,54 M€. Elles sont versées p
 Aucun crédit destiné à l’action sociale n’est prévu sur ce programme.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p036-t173 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -954,7 +922,6 @@ Aucun crédit destiné à l’action sociale n’est prévu sur ce programme.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les travaux d’apurement des autorisations d’engagement, menés préalablement à la mise en place en 2011 du nouveau progiciel CHORUS et poursuivis au cours de l’exercice 2011, devraient permettre de réduire sensiblement les restes à payer à l’échéance du 31/12/2011. Ainsi, un certain nombre d’opérations anciennes, pour un montant de l’ordre de 6 M€, devrait être clôturé cette année, ramenant le niveau des restes à payer au 31 décembre 2011 à 47,2 M€.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 37 -->
 
 En conséquence, le solde des engagements non couverts par des crédits de paiement au 31/12/2012 ne devrait s’élever qu’à 22,1 M€ et correspond essentiellement :
 
@@ -965,7 +932,6 @@ En conséquence, le solde des engagements non couverts par des crédits de paiem
 - au financement des dépenses engagées pour la prise en charge des stagiaires intégrés en 2010 et 2011 dans le dispositif de formation en mobilité (9,4 M€). Pour mémoire, les dettes à l’égard des organismes de sécurité sociale concernant les compensations pour exonérations de charges sociales ont été particulièrement réduites, passant de 479 M€ au 1er janvier 2009 à 19 M€ au 1er janvier 2011.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1001,7 +967,6 @@ Un dispositif incitatif et différencié de celui de la métropole a ainsi été
 - un allègement supplémentaire est prévu pour les entreprises de moins de onze salariés. Lorsque la rémunération horaire est comprise entre 1,4 SMIC et 2,2 SMIC, le montant des exonérations est égal à celui calculé pour une rémunération horaire égale à 1,4 SMIC. Au-delà du seuil de 2,2 SMIC, le montant des exonérations décroît de manière linéaire et devient nul lorsque la rémunération horaire est égale à 3,8 SMIC.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 39 -->
 
 - une mesure d’exonération plus incitative est prévue pour les entreprises relevant de secteurs d’activité ou de zones géographiques prioritaires telles que définies par la loi pour le développement économique des outre-mer. Pour ces entreprises, les exonérations sont totales pour les rémunérations inférieures à 1,6 SMIC ; de 1,6 à 2,5 SMIC, le montant des exonérations est égal à celui calculé pour une rémunération horaire égale à 1,6 SMIC ; à partir du seuil de 2,5 SMIC, le montant des exonérations décroît de manière linéaire et devient nul lorsque la rémunération horaire est égale à 4,5 SMIC.
 
@@ -1031,7 +996,6 @@ Le plafond d’emploi indiqué pour le programme 138 s’établit à 4 866 ETPT.
 Le personnel de ce programme est intégralement imputé sur l’action n°02 « Aides à l’insertion et à la qualification professionnelle » de ce programme. Il s’agit de personnel civil et militaire du Service militaire adapté.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1083,7 +1047,6 @@ Il est enfin à noter qu’en cours de gestion, 12 290 000 € en AE et CP doive
 Les dépenses de transport représentent 1 784 890 €, dont plus de 90% de transport aérien, et celles des changements de résidence s’élèvent à 2 437 155 €. Elles concernent les officiers, sous-officiers et engagés volontaires et leurs familles (420 mutations) affectés dans les formations du Service militaire adapté pour deux ou trois ans
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 41 -->
 
 #### CATÉGORIE 32 – SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1118,7 +1081,6 @@ Dans le cadre de la montée en puissance quadriennale du « SMA 6 000 », l’ef
 Enfin, des études relatives à des opérations complètes d’infrastructure touchant à la fois l’hébergement, la formation et le soutien seront poursuivies à Saint-Martin, où est prévue l’implantation d’une antenne du service militaire adapté. Ces opérations pluriannuelles se concrétiseront en 2011 par la réalisation d'un marché en partenariat public privé pour un coût estimatif de 30 M€ sur 30 ans.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 En cours de gestion, 520 000 € en AE et CP doivent abonder cette catégorie de dépenses par rattachement de fonds de concours au titre de fonds européens (FEDER) et de divers fonds régionaux.
 
@@ -1155,7 +1117,6 @@ A cet effet, l’agence de l’outre-mer pour la mobilité (LADOM), chargée de 
 Ce dispositif d’aides concourt au financement des frais d’installation et de formation. Il permet également l’attribution aux stagiaires d’une indemnité mensuelle durant la période de formation, suivie d’un accompagnement post mobilité permettant au stagiaire d’assurer les dépenses liées à sa recherche d’emploi pendant une période de 2 mois après sa sortie de formation.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 43 -->
 
 20 322 945 € en AE et en CP sont prévus pour ce dispositif en 2012, répartis de la manière suivante :
 
@@ -1186,7 +1147,6 @@ Des mesures d’accompagnement vers l’emploi ont été mises en place dans les
 - Jeunes stagiaires du développement (JSD) Défini par la circulaire du ministère en charge de l’outre-mer du 18 août 1986, ce dispositif spécifique, mis en place sur les mêmes principes que les CDL, favorise l’insertion des jeunes en difficulté de Nouvelle-Calédonie. L’objectif est de permettre la résorption du chômage des jeunes âgés de 18 à 26 ans. Ce dispositif limite le temps de travail à 22h30 par semaine afin de permettre aux jeunes de participer à des actions de formation complémentaire.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 #### CATÉGORIE 62 – TRANSFERTS AUX ENTREPRISES
 
@@ -1207,7 +1167,6 @@ Le ministère chargé de l’outre-mer finance par ailleurs d’autres mesures d
 - Structuration du dialogue social Ces interventions conduites au titre du dialogue social outre-mer concernent principalement le financement d‘actions structurantes et de long terme en faveur de l’évolution des formes de concertation entre les partenaires sociaux, par la formation des représentants des organisations syndicales et l’organisation de sessions de dialogue social notamment. L’objectif est d’améliorer les pratiques en termes de négociation collective, afin de prévenir ou de résoudre, dans les meilleures conditions possibles, les conflits sociaux susceptibles de mettre en difficulté les entreprises et l’économie des collectivités territoriales d’outre-mer.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2012 OPÉRATEURS Programme n° 138 Emploi outre-mer 45 -->
 
 ## OPÉRATEURS
 
@@ -1242,7 +1201,6 @@ La loi pour le développement économique de l’outre-mer prévoyait la constit
 L'évaluation des besoins en termes de personnel supplémentaire pour l’exercice 2011 était de 30 ETP, comptabilisés hors plafond, pour assurer des fonctions de guichet, d'instruction des dossiers et de contrôle. Dans la mesure où les discussions menées par LADOM avec les différentes collectivités pour la mise en place des GIP n’aboutiront pas de manière concrète d’ici la fin de 2011 et devront se poursuivre, il est proposé, dans le cadre du PLF 2012, de consolider les 30 ETP dans le plafond d’emploi de LADOM. Cette mesure intervient toutefois sans préjudice du respect par l’agence de la norme de réduction de 1,5 % de ses effectifs pérennes.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Emploi outre-mer Programme n° 138 OPÉRATEURS PLF 2012 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1281,7 +1239,6 @@ Compte tenu de la montée en puissance des nouveaux dispositifs définis par la 
 Dans son rôle d’opérateur, LADOM assure la prise en charge des parcours de formation, conformément aux orientations définies par l’État, les conseils régionaux et les différents exécutifs des collectivités d’outre-mer. Sa connaissance des programmes et des filières lui permet de procéder à des achats de formation les plus adaptés aux besoins et aux contraintes du marché de la formation et de l’emploi à l’échelon local. Cette connaissance lui permet par ailleurs une meilleure maîtrise des coûts ainsi qu’un contrôle optimisé de la qualité des actions menées.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2012 OPÉRATEURS Programme n° 138 Emploi outre-mer 47 -->
 
 Avec son organisation territoriale, l’Agence dispose d’une compétence transversale « d’assembleur de parcours de formation » :
 
@@ -1310,7 +1267,6 @@ L’objectif est d’instaurer des actions de formation professionnelle adaptée
 - Assurer de manière efficiente et homogène l’exercice de la continuité territoriale Depuis l’entrée en vigueur le 19 novembre 2010 des décrets d’application des dispositions de la loi du 27 mai 2009 pour le développement économique des outre-mer (articles 49 et 50 de la loi, codifiés aux articles L 1803-1 à L 1803-9 du code des transports), les nouveaux dispositifs de continuité territoriale sont effectifs. La gestion du Passeport-Mobilité Etudes, du Passeport-Mobilité Formation Professionnelle et de l’aide à la continuité territoriale est assurée par LADOM dans les départements d’Outre-mer (y compris Mayotte), à Saint-Barthélemy et à Saint-Martin. Une convention de gestion, prévue à l’article 2 du décret du 18 novembre 2010 relatif au fonctionnement et à la gestion du fonds de continuité territoriale, a été signée entre l’État et LADOM le 9 décembre 2010 afin de préciser les conditions dans lesquelles l’agence assure la gestion, le versement et le contrôle des aides ainsi que les modalités par lesquelles elle rend compte de leur utilisation. LADOM vise à assurer avec efficience la gestion des dispositifs, une amélioration de la qualité et une homogénéité des services rendus aux populations afin de renforcer la visibilité de l’action publique, la responsabilisation des acteurs et la recherche systématique de résultats.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Emploi outre-mer Programme n° 138 OPÉRATEURS PLF 2012 -->
 
 #### PILOTAGE STRATÉGIQUE DE LADOM
 
@@ -1346,7 +1302,6 @@ En 2012, le montant des crédits versés par l’État s’élèvera à 64 552 4
 35 125 000 €) et seront destinés aux dépenses d’intervention.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2012 OPÉRATEURS Programme n° 138 Emploi outre-mer 49 -->
 
 #### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
@@ -1387,7 +1342,6 @@ La mise en œuvre de la politique d’accompagnement de la mobilité implique pl
 Cette mutualisation est d’autant plus importante qu’elle permet à l’agence de démultiplier les participations : fonds d’assurance formation et entreprises qui financent les contrats en alternance, régions de métropole qui ouvrent leurs programmes au public de LADOM, notamment. En 2011, l’opérateur prévoit d’adapter ses moyens de fonctionnement  et ses charges d’intervention afin de faire face à la montée en puissance des dispositifs de continuité territoriale qui lui ont été confiés dans le cadre de la LODEOM du 27 mai 2009, depuis novembre 2010.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Emploi outre-mer Programme n° 138 OPÉRATEURS PLF 2012 -->
 
 #### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -1415,7 +1369,6 @@ Dans son budget prévisionnel 2011, l’opérateur prévoit 450 K€ de dotation
 (1) La réalisation 2010 reprend la présentation du RAP 2010. Les personnels employés par LADOM sont rémunérés par elle et le ministère en charge de l’outre-mer ne met pas de personnels à sa disposition. En 2011, son plafond d’emplois est passé de 124 à 122. Initialement fixé à 120, il s’élèvera à 150 en 2012 après consolidation des 30 ETP précédemment hors plafond.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2012 ANALYSE DES COÛTS Programme n° 138 Emploi outre-mer 51 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1484,7 +1437,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Emploi outre-mer Programme n° 138 ANALYSE DES COÛTS PLF 2012 -->
 
 #### OBSERVATIONS
 
@@ -1497,7 +1449,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 # PROGRAMME 123
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2012 Conditions de vie outre-mer Programme n° 123 55 -->
 
 #### PROGRAMME 123
 
@@ -1518,7 +1469,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Conditions de vie outre-mer Programme n° 123 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1545,7 +1495,6 @@ Les dispositifs mis en œuvre par le programme 123 convergent vers l’objectif 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 123 Conditions de vie outre-mer 57 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1584,7 +1533,6 @@ Les dispositifs mis en œuvre par le programme 123 convergent vers l’objectif 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1621,7 +1569,6 @@ Les dispositifs mis en œuvre par le programme 123 convergent vers l’objectif 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 123 Conditions de vie outre-mer 59 -->
 
 <!-- tableau id=p059-t237 pages=59 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1641,7 +1588,6 @@ Les dispositifs mis en œuvre par le programme 123 convergent vers l’objectif 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 #### DÉPENSES FISCALES3
 
@@ -1730,20 +1676,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 123 Conditions de vie outre-mer 61 -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 123 Conditions de vie outre-mer 61 -->
 
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p062-t162 pages=62 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (6)
@@ -1788,7 +1730,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 123 Conditions de vie outre-mer 63 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1827,7 +1768,6 @@ Action n° 08 (2,10 %)
 Action n° 09 (4,07 %)
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1850,7 +1790,6 @@ La finalité de ce programme est d’améliorer les conditions de vie des popula
 - Action n°09 : « Appui à l’accès aux financements bancaires ». Cette action vise à faciliter la mise en œuvre de politiques publiques par l’intermédiaire d’une intervention financière ou technique de l’Agence française de développement au profit des collectivités territoriales.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 123 Conditions de vie outre-mer 65 -->
 
 #### RÉCAPITULATION DES ACTIONS
 
@@ -1871,7 +1810,6 @@ ACTION n° 08 : Fonds exceptionnel d’investissement
 ACTION n° 09 : Appui à l’accès aux financements bancaires
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -1898,7 +1836,6 @@ prévoyant la possibilité d'une décote totale des terrains de l'État dès lor
 La nécessaire poursuite de l’effort de construction se heurte de plus en plus à des difficultés liées à l’insuffisance de foncier constructible.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 123 Conditions de vie outre-mer 67 -->
 
 Des actions d’aménagement doivent donc impérativement être entreprises par les collectivités territoriales, compétentes en la matière. Au vu de l’ampleur des besoins, l’État accompagne ces politiques, au travers notamment de sa participation aux fonds régionaux d’aménagement foncier et urbain (FRAFU), afin de favoriser la production d’espaces destinés à accueillir de nouveaux logements. Le ministère en charge de l’outre-mer participe en outre, sous forme de subventions, au cofinancement des opérations de rénovation urbaine menées dans le cadre de l’ANRU.
 
@@ -1931,7 +1868,6 @@ Ce thème regroupe l’ensemble des moyens destinés à assurer un développemen
 L’objectif est ici de privilégier les axes de recherche spécifiques à l’outre-mer qui nécessitent un soutien financier particulier. Il s’agit de contribuer à créer ou à maintenir un tissu de recherche local, notamment en favorisant les actions associant les centres de recherche locaux (universités, centres hospitaliers) à de grands organismes de recherche.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 Ces actions de recherche permettent de mieux appréhender les problématiques propres à l’outre-mer dans les domaines de l’environnement, de la biodiversité, des pathologies médicales ou en matière économique et sociale. Elles participent également, au travers des projets de recherche appliquée et d’expérimentations, à l’amélioration de la compétitivité des territoires ultramarins.
 
@@ -1968,7 +1904,6 @@ Cette action vise à améliorer la cohésion sociale et à favoriser l’égalit
 Les collectivités d’outre-mer sont confrontées à des problèmes de santé publique identiques à ceux de métropole, mais également à des difficultés spécifiques liées notamment au climat tropical (paludisme, dengue, chikungunya) ou à l’environnement (mercure en Guyane, chlordécone aux Antilles, amiante en Nouvelle-Calédonie). Parallèlement, le contexte socio-économique de l’outre-mer accentue certains phénomènes d’exclusion : femmes en situation de détresse, pratiques addictives (alcoolisme, toxicomanie). La situation épidémiologique des DOM au regard du VIH/SIDA reste préoccupante. Cette situation rend particulièrement nécessaire le renforcement des actions menées dans le domaine sanitaire et social, sachant que l’intervention du ministère en charge de l’outre-mer est complémentaire de politiques menées par d’autres ministères. Dans le domaine sanitaire et social, cette action vise ainsi à :
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 123 Conditions de vie outre-mer 69 -->
 
 - améliorer l’état de santé des populations d’outre-mer, par le développement d’actions d’information et de prévention, la veille sanitaire, la lutte contre les pathologies, spécifiques ou non, et la garantie d’un accès à des soins de qualité ;
 
@@ -2001,7 +1936,6 @@ pour la réalisation de documentaires sur l’outre-mer et des fonds d’échang
 - un fonds d’aide à la diffusion par voie hertzienne terrestre en mode numérique des services de télévision ultramarins en clair à vocation locale (chaînes privées locales) mis en place en 2011.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 Promotion de la jeunesse et du sport Cette activité contribue :
 
@@ -2040,7 +1974,6 @@ La plupart de ces dotations spécifiques complètent les dotations de droit comm
 Les collectivités d’outre-mer sont soumises à de nombreux aléas naturels, cycloniques, sismiques, volcaniques, à des pluies et inondations de forte intensité, ainsi qu’à des risques technologiques forts pour une population de plus en plus concentrée dans les zones urbaines. Les catastrophes naturelles, d’une violence parfois extrême, peuvent avoir des conséquences graves sur les infrastructures, l’activité économique, notamment dans le secteur agricole, et déstabiliser gravement l’équilibre social des collectivités concernées. Au travers des instruments financiers dont il dispose, l’État finance au titre d’une aide d’urgence les besoins des populations frappées par les catastrophes naturelles en situation de précarité avérée. Ces crédits permettent notamment l’achat de produits de première nécessité. Peut également être prise en charge l’indemnisation partielle des biens mobiliers des particuliers non assurés, des dégâts causés à l’agriculture et enfin des dégâts causés aux infrastructures et équipements des collectivités territoriales. Ces crédits sont mis en œuvre par la délégation générale à l’outre-mer, après décision du comité interministériel du fonds de secours.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 123 Conditions de vie outre-mer 71 -->
 
 #### Actions de sécurité et de défense civiles
 
@@ -2063,7 +1996,6 @@ Les fonds européens (FEDER) mobilisés au titre des programmes de coopération 
 - opération s’inscrivant dans les priorités retenues par le comité de gestion bénéficiaire, présidé par le représentant de l’État et associant toutes les parties intéressées au développement régional (services de l’État, départements, régions, communes). Enfin, des crédits de fonctionnement sont destinés à faciliter la participation de délégations françaises à des réunions ou des organisations permettant de faire valoir et défendre les intérêts des collectivités d’outre-mer dans leur environnement géographique ou de favoriser une stratégie de coopération régionale.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 #### ACTION n° 08 Fonds exceptionnel d’investissement
 
@@ -2082,7 +2014,6 @@ Il s’agit de favoriser les investissements des acteurs publics et privés en f
 - améliorer la cohésion sociale dans les collectivités d’Outre-mer en favorisant le développement des secteurs de la santé, de l'éducation, du logement et de l'aménagement urbain. Les partenaires publics et le secteur privé pourront ainsi bénéficier d’une aide technique de l’AFD ainsi que d’un appui à l’accès bancaire, sous diverses formes : des prêts à taux concessionnel, des prêts au taux du marché ou, pour le secteur privé, la mise en place par l’AFD de ses propres produits de garantie de prêts bancaires.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 123 Conditions de vie outre-mer 73 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2120,7 +2051,6 @@ N.B.:
 - Le dispositif CAFO n’est pas applicable à Mayotte.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conditions de vie outre-mer Programme n° 123 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 - L’indicateur porte, à compter du PAP 2009, sur le dispositif de la convention d’action foncière (CAFO) mis en place en 2009 en remplacement de la convention de programmation urbaine (CPU) qui n’a pas pu être mise en œuvre.
 
@@ -2161,7 +2091,6 @@ La Guadeloupe n’ayant pas apporté de réponse à l’enquête OPS 2009, la r�
 L’objectif 2 « Accompagner les collectivités d’outre-mer dans leur action en faveur de l’aménagement et du développement durable » est transversal à plusieurs actions du programme. L’aménagement et le développement durable des territoires sont effet des priorités des actions n°02 « Aménagement du territoire » et n°08 « Fonds exceptionnel d’investissement » qui permettent au ministère en charge de l’outre-mer de contribuer au financement des infrastructures et équipements publics collectifs dans les collectivités d’outre-mer. La nouvelle aide à la reconversion de l’économie polynésienne (ex dotation globale de développement économique -DGDE), imputée sur l’action n°06 « Collectivités territoriales », répond également, pour sa part consacrée aux investissements prioritaires de la Polynésie Française, à cette préoccupation. Le ministère en charge de l’outre-mer participe au financement de plusieurs dispositifs contractuels entre les acteurs publics (CPER, contrats de projets, contrats de développement et conventions particulières). Il assume également un rôle essentiel dans la coordination interministérielle et le suivi de ces dispositifs. C’est pourquoi le ministère en charge de l’outre-mer s’est doté d’un indicateur permettant de mesurer sa capacité à mobiliser ses partenaires ministériels et les collectivités en faveur des engagements pris dans le cadre des contrats. L’indicateur 2.1, « Respect du taux de cofinancement prévu dans les opérations contractualisées », permet ainsi de s’assurer que la participation relative des différents partenaires du contrat au cours de son exécution respecte l’équilibre global prévu initialement.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 123 Conditions de vie outre-mer 75 -->
 
 Par ailleurs, le Grenelle de l’environnement et les États Généraux de l’Outre-mer ont confirmé la priorité qui doit être donnée aux opérations en faveur du développement durable de l’outre-mer, notamment dans le cadre de l’aménagement du territoire. En effet, l’outre-mer contribue pour une part importante à la position privilégiée de la France sur la scène internationale au regard des enjeux environnementaux. L’outre-mer français, riche de ressources et de diversité, est dans le même temps en retard en termes d’infrastructures concourant à la protection de l’environnement, comme la gestion des déchets, l’assainissement des eaux ou la production d’énergie. L’indicateur 2.2 « Part des subventions octroyées pour des opérations ayant trait à la protection et à la valorisation de l’environnement outre-mer » mesure l’effort mené par le ministère en charge de l’outre-mer en faveur de l’environnement dans le cadre des opérations structurantes contractualisées et des subventions plus ponctuelles de l’action n°02 « Aménagement du territoire », ainsi que du financement des équipements publics collectifs de l’action n°08 « Fonds exceptionnel d’investissement ».
 
@@ -2197,7 +2126,6 @@ L’indicateur se mesure chaque année, en cumulé à partir de la première ann
 L’année de la cible est celle de la fin des CPER (2013). Cependant, l’année de fin du contrat est décalée pour la Nouvelle-Calédonie (2016) et Wallis-et-Futuna (2016).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conditions de vie outre-mer Programme n° 123 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 #### INDICATEUR 2.2 : Part des subventions octroyées pour des opérations ayant trait à la protection et à la valorisation de l’environnement outre-mer
 
@@ -2216,7 +2144,6 @@ Source des données : Préfectures, hauts-commissariats, administrations supéri
 Cet objectif est rattaché à l’action n°03 « Continuité territoriale ». Il traduit la priorité identifiée par le ministère en charge de l’outre-mer de contribuer au développement d’une politique de continuité territoriale. Il s’efforce de couvrir les besoins des publics cibles des passeports-mobilité et de l’aide à la continuité territoriale en matière sociale, éducative et professionnelle. Depuis l’entrée en vigueur de la réforme de la continuité territoriale induite par la loi de développement économique des outre-mer du 27 mai 2009, l’Agence de l’outre-mer pour la mobilité (LADOM) a vu son champ de compétences élargi. Elle est dorénavant chargée de mettre en œuvre pour le compte de l’État les dispositifs d’aide à la mobilité, dans les départements d’Outre-mer y compris Mayotte, Saint-Barthélemy et Saint-Martin. Dans les autres territoires ultramarins, la gestion des dispositifs précités relèvent de la compétence des collectivités. Les prévisions de 2011 sont maintenues et reconduites pour 2012. Elles tiennent compte de la réforme de la continuité territoriale et prévoient des coûts moyens à la baisse, expliqués par le ciblage des aides vers les publics les plus démunis : les étudiants boursiers, éligibles au passeport mobilité étude, bénéficient d’une prise en charge intégrale et le montant de l’aide à la continuité territoriale évolue selon un seuil de ressources défini par arrêté. Les réalisations 2010 de l’aide à la continuité territoriale et du passeport mobilité formation professionnelle ont conforté voire d’ores et déjà dépassé les objectifs fixés. Cependant, le but étant de contenir l’évolution des coûts et non de diminuer le coût moyen des aides en deçà des seuils décrétés, il n’y a pas lieu de réviser les prévisions initiales. La même logique s’applique au passeport mobilité étude. L’Etat veille néanmoins à une rationalisation des dépenses afin d’atteindre les seuils fixés.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 123 Conditions de vie outre-mer 77 -->
 
 #### INDICATEUR 3.1 : Coût moyen des dispositifs de continuité territoriale
 
@@ -2250,7 +2177,6 @@ Source des données :
 - Zone Atlantique : Guadeloupe, Martinique, Guyane, Saint-Pierre-et-Miquelon, Saint-Barthélemy et Saint-Martin - Zone Océan indien : La Réunion, Mayotte - Zone Pacifique : Nouvelle-Calédonie, îles Wallis et Futuna, Polynésie française Cet indicateur se comprend comme le rapport entre la dépense pour chaque dispositif de continuité territoriale et le nombre de bénéficiaires de ces dispositifs. Au PAP 2011, la correction du coût moyen par l’évolution du prix du pétrole a été abandonnée afin d’améliorer la lisibilité du dispositif. Les réalisations 2009 ont par conséquent été actualisées.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2292,7 +2218,6 @@ Source des données :
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 79 -->
 
 <!-- tableau id=p079-t173 pages=79 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2330,7 +2255,6 @@ Source des données :
 Les efforts entrepris en 2009 et 2010 au niveau du traitement et de la fiabilisation des autorisations d'engagements les plus anciennes, dans la perspective notamment de la mise en œuvre de Chorus, ont permis de procéder à des clôtures d'opérations et à des retraits d'engagements à hauteur de 119 M€ au cours de la gestion 2010.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 La bascule effective dans CHORUS a par ailleurs permis aux services locaux de détecter un nombre important d’engagements anciens qui pourraient être définitivement annulés en fin d’exercice 2011, car portant sur des opérations ayant connu des difficultés de réalisation.
 
@@ -2345,7 +2269,6 @@ Au regard de ces estimations, à l’issue de l’exercice 2012, 1,5 milliards d
 Ces restes à payer concernent essentiellement les subventions d’investissement en faveur du logement social (60%) ainsi que les opérations engagées dans le cadre des contrats de projets et de développement (30%) ou du fonds exceptionnel d’investissement qui se déroulent sur plusieurs exercices.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 81 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2389,7 +2312,6 @@ Suite à la remise des conclusions de cette mission, la mise en place d’un gro
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 #### CATÉGORIE 61 – TRANSFERTS AUX MÉNAGES
 
@@ -2412,7 +2334,6 @@ Les aides à l’amélioration de l’habitat sont régies par l’arrêté du 2
 Ce dispositif relève de la loi n° 96-1241 du 30 décembre 1996 et du décret n° 98-1081 du 30 novembre 1998. Il est complété par la circulaire du 2 août 2004 relative aux circuits financiers et comptables des versements des produits domaniaux aux agences pour la mise en valeur des espaces urbains de la zone des cinquante pas géométriques des départements de la Guadeloupe et de la Martinique. L’article 3 de la loi du 30 décembre 1996 crée une aide exceptionnelle en faveur des personnes désireuses d’acquérir la parcelle cessible du domaine de l'État située dans la zone dite des cinquante pas géométriques sur laquelle a été édifiée, avant 1995, leur résidence principale. Le montant total consacré à ce dispositif est de 500 000 € en AE/CP. Le coût moyen des aides se maintient à 8 750 €.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 83 -->
 
 #### CATÉGORIE 62 – TRANSFERTS AUX ENTREPRISES
 
@@ -2437,7 +2358,6 @@ Des crédits à hauteur de  116 400 000 € en AE sont prévus pour le financeme
 La loi pour le développement économique des outre-mer a introduit un mécanisme de défiscalisation dédié au logement social. Des logements locatifs sociaux peuvent être financés grâce à un mécanisme de rétrocession à l’opérateur de logement social d’une partie de l’avantage fiscal bénéficiant aux investisseurs privés. Dans la plupart des cas, l’apport de la défiscalisation est insuffisant et nécessite l’octroi d’une subvention complémentaire. Une enveloppe de 19 900 000 € en AE est ainsi prévue pour 2011, pour un objectif relevé à 3 000 logements. En outre, l’augmentation de l’enveloppe sur cette ligne doit permettre de financer une proportion plus importante de logements locatifs très sociaux (LLTS).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ##### Logements spécifiques : logements étudiants, hébergement d’urgence et établissements d’hébergement de personnes âgées en difficulté (EHPAD)
 
@@ -2458,7 +2378,6 @@ Cette enveloppe doit permettre la réalisation d’études ou actions pilotées 
 AE = 64 000 000 € CP = 58 400 000 € Fonds régional d’aménagement foncier urbain (FRAFU) à destination du logement social et de la viabilisation des quartiers d’habitat spontané AE =  28 000 000 € ; CP = 27 000 000 € Le dispositif des FRAFU, institué par la loi d’orientation pour l’outre-mer n° 2000-1207 du 13 décembre 2000 et par le décret n° 2002-666 du 29 avril 2002 relatif aux fonds d’aménagement foncier et urbain dans les départements d’outre-mer, a été modifié par le décret n° 2009-787 du 23 juin 2009. Ces textes visent à améliorer l’efficacité des FRAFU afin de concentrer l’action publique sur la production de foncier aménagé. Cette évolution du dispositif permet notamment à l’État de financer seul, à partir des crédits de l’action n°01 du programme 123, des opérations d’aménagement destinées à l’accroissement du logement social (selon des modalités et des taux qui seront précisés dans l’arrêté et la circulaire complétant le décret susvisé), les crédits issus des opérations contractuelles de l’action n°02 finançant les autres objets éligibles au fonds. L’une des mesures prévues par la circulaire est la possibilité d’étendre le financement des équipements de viabilisation primaire aux quartiers d’habitat spontané et/ou insalubre. Il en est de même pour le financement des équipements de viabilisation secondaire, qui correspondent aux travaux de voiries et de réseaux divers destinés à raccorder aux réseaux primaires les opérations d’aménagement, essentiellement à vocation de construction de logements, soit en extension, soit en restructuration de quartiers existants ou de quartiers d’habitat spontané et/ou insalubre. Pour ce dispositif, il a été prévu une enveloppe de 28 000 000 € en AE.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 85 -->
 
 #### Résorption de l'habitat insalubre (RHI) dans les DOM, à Mayotte et à Saint-Pierre-et-Miquelon AE = 36 000 000 € ; CP = 31 400 000 €
 
@@ -2496,7 +2415,6 @@ Dans tous les cas, ce sont les conditions objectives d’insalubrité, de danger
 Le ministère en charge de l’outre-mer, en sa qualité d’autorité de gestion du programme national d’assistance technique (PNAT) objectif 1, gère une enveloppe de 100 000 € qui constitue une part des contreparties publiques nationales des fonds européens alloués à ce programme. En complément des crédits d’assistance technique gérés par l’État au niveau régional, ce programme vise à apporter un appui à la mise en œuvre des programmes européens d’objectif de convergence dans les quatre DOM, notamment par des actions de formation ou l’organisation de séminaires.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Il est à noter qu’en cours de gestion, 150 000 € viendront abonder cette enveloppe, par voie de rattachement de fonds de concours, correspondant à la contribution de l'Union européenne à ce programme national d'assistance technique.
 
@@ -2531,7 +2449,6 @@ L’éligibilité au fonds d’autres opérations d’investissement public et p
 Ce nouveau fonds a ainsi une double vocation : soutenir l’initiative privée, en permettant notamment le développement de l’emploi salarié et une amélioration de la productivité, et compléter les efforts réalisés en matière d’investissement public, en priorisant  les structures collectives destinées à l’enfance et à la jeunesse.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 87 -->
 
 Au regard de cette évolution, le budget attribué à ce fonds s’élève pour 2012 à 10 000 000 € en AE et 5 800 000 € en CP, dont 70% seront consacrés au développement d’infrastructures publiques et 30% aux projets d’investissement du secteur privé. Autres interventions : relance du tourisme outre-mer      (AE = CP : 800 000 €)
 
@@ -2560,7 +2477,6 @@ Pour 2012, 53,5 M€ en AE et 36,1 M€ en CP sont prévus au titre de ces contr
 - La Réunion : 17,3 M€ en AE et 12,2 M€ en CP. La politique contractuelle menée par la Réunion en 2012 visera principalement les opérations d’aménagement, les grands équipements structurants en matière d’assainissement et d’eau potable et l’adéquation de la ressource en eau.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 b) Contrats de projet et de développement dans les collectivités d’outre-mer et la Nouvelle-Calédonie
 
@@ -2595,7 +2511,6 @@ Pour l’année 2012, sont mobilisés à ce titre 1 900 000 € en AE et en CP, 
 En outre, comme en 2011, un montant de 3 300 000 € est destiné en 2012 au financement du plan de confortement antisismique des écoles aux Antilles (plan séisme Antilles).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 89 -->
 
 Par ailleurs, le ministère en charge de l’Outre-mer participera au financement d’une opération pilote de résorption de l’habitat insalubre en Nouvelle-Calédonie.
 
@@ -2614,7 +2529,6 @@ Ces crédits contribuent à la mise en œuvre du programme d’évaluation de la
 Ces crédits permettent aussi le financement annuel de programmes de recherche choisis après appel à projets qui, compte tenu de leur volume réduit, ne pourraient être financés par le ministère en charge de la recherche. Cet appui permet de conforter la politique ministérielle, notamment telle que définie dans le volet « valorisation des ressources écologiques » de la Stratégie de croissance pour l’outre-mer (STRACOM) 2009, et d’améliorer la connaissance des pathologies médicales spécifiques à l’outre-mer et la prise en charge des patients.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Par ailleurs, des études ponctuelles seront également mises en œuvre en fonction de l’actualité socio-économique de l’outre-mer.
 
@@ -2633,7 +2547,6 @@ En effet, conformément aux dispositions de l’Accord de Nouméa, l’agence a 
 Les crédits alloués par la mission outre-mer, à hauteur de 1 000 000 € en 2012, permettent de contribuer au budget de fonctionnement et d’intervention de cet organisme.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 91 -->
 
 <!-- tableau id=p091-t151 pages=91 -->
 - **Titre** : ACTION n° 03 : Continuité territoriale
@@ -2684,7 +2597,6 @@ Seule la prise en charge du transport est financée sur le programme 123, les au
 étant imputées sur le programme 138.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p092-t149 pages=92 -->
 - **Titre** : Le tableau ci-dessous recense les différents critères d’éligibilité et les montants des aides du fonds de continuité territoriale.
@@ -2717,7 +2629,6 @@ La région a choisi de confier la gestion de son dispositif à LADOM, qui gère 
 - passeport mobilité Formation professionnelle (aide au transport) : 7 M€ en AE et en CP. Sur les 45,3 M€ du fonds de continuité territoriale, 35 M€ seront gérés directement par LADOM, le solde faisant l’objet d’une gestion dérogatoire par les collectivités d’outre-mer (Polynésie française, Nouvelle-Calédonie, Wallis-et-Futuna, Saint-Pierre-et-Miquelon).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 93 -->
 
 #### CATÉGORIE 62 – TRANSFERTS AUX ENTREPRISES
 
@@ -2744,7 +2655,6 @@ Créé par les articles 40 et 63 de la loi du 13 décembre 2000 d’orientation 
 Ce dispositif relève des avenants annuels du protocole d’accord État / collectivités du 22 décembre 2003 et s’adresse à des associations sportives.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p094-t151 pages=94 -->
 - **Titre** : ACTION n° 04 : Sanitaire, social, culture, jeunesse et sports
@@ -2788,7 +2698,6 @@ Pour accompagner les éditeurs de services de télévision locale financièremen
 Cette dotation assure le fonctionnement de l'agence de santé, qui présente une situation tout à fait particulière puisqu'elle ne bénéficie d'aucune ressource propre et que son financement est intégralement pris en charge par l'État. En outre, le système de santé local repose exclusivement sur l'agence. Cet établissement public national à caractère administratif, au-delà de ses missions d’hospitalisation, est chargé de l’élaboration du programme de santé du territoire, de sa mise en œuvre sur le plan de la médecine, préventive et curative, et de la délivrance de médicaments. L'effort budgétaire permettant d’améliorer le fonctionnement et la gestion de cet établissement sera donc poursuivi et accru en 2012, la dotation de fonctionnement progressant de 1 % (248 230 €) par rapport à 2011. Actions sanitaires et sociales      (AE = CP : 6 022 220 €)
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 95 -->
 
 L’État participe au financement d’actions de santé initiées par les collectivités. Il s’agit notamment à Mayotte de la prise en charge par l’État des personnes non affiliées à l’assurance maladie. Des subventions sont par ailleurs attribuées à des associations œuvrant dans le secteur sanitaire ou social, sur présentation de projets d’actions concernant l’outre-mer ou les ultramarins. Dans ce cadre, une enveloppe de 200 000 € est notamment réservée à des actions d’information et de communication menées par les associations des DOM en matière de lutte contre les addictions, dans la perspective du Plan gouvernemental de lutte contre les drogues et les toxicomanies 2012-2016, en cours d’élaboration. Le ministère en charge de l’outre-mer contribuera également au Plan national de lutte contre le VIH/SIDA et les autres IST 2010-2014 (programme spécifique outre-mer) à hauteur de 200 000 € en 2012. Culture, jeunesse et sports (AE=CP : 3 150 000 €)
 
@@ -2811,7 +2720,6 @@ Pour 2012, 1 750 000 € sont réservés pour le financement de diverses actions
 - Soutien aux projets en faveur de la jeunesse et manifestations sportives : le ministère en charge de l’outre-mer accorde des subventions à certaines associations sur la base de projets relatifs aux sports ou à la jeunesse. Il participe également au financement de grandes manifestations sportives ultra-marines ou s’inscrivant dans l’environnement géographique des collectivités d’outre-mer (par exemple, les jeux de l’Océan Indien ou la préparation des mini jeux du Pacifique). 200 000 € seront mobilisés en 2012 pour ces opérations.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p096-t151 pages=96 -->
 - **Titre** : ACTION n° 06 : Collectivités territoriales
@@ -2858,7 +2766,6 @@ Cette dotation permet à la préfecture de la Guyane d’affréter des moyens a�
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 97 -->
 
 #### CATÉGORIE 61 – TRANSFERTS AUX MÉNAGES
 
@@ -2887,7 +2794,6 @@ Le régime de l’aide à la reconversion de l’économie polynésienne a été
 - la dotation territoriale pour l’investissement de 9 055 200 € en AE et CP versée aux communes pour les appuyer dans leurs investissements en matière d’assainissement, d’eau, d’équipements scolaires, de traitements de déchets notamment ;
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 - un dispositif contractuel entre l’État et la Polynésie sur les projets d’investissement prioritaires : 51 312 800 € en AE et 15 393 840 € en CP sont prévus pour les opérations qui seront engagées en 2012 et pour couvrir les engagements de 2011.
 
@@ -2918,7 +2824,6 @@ Ces crédits, versés sous forme de subvention aux collectivités territoriales,
 Au regard des besoins constatés en terme de mise en œuvre d’un état civil exhaustif à Mayotte, le versement de cette dotation, dont l’extinction était prévue à fin 2008, a été prorogé jusqu’en 2013 par l’article L.2572-62 du code général des collectivités territoriales. Cette prorogation maintient la répartition de cette dotation entre les communes de Mayotte au prorata de leur population. La réforme de l’état civil à Mayotte constitue une réforme prioritaire avec la mise en place de la départementalisation. Le montant annuel de cette dotation est fixé à 300 000 €.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 99 -->
 
 #### Agence de développement économique de Nouvelle-Calédonie (ADECAL) (AE = CP : 260 000 €)
 
@@ -2960,7 +2865,6 @@ Ils permettent en outre le financement de conférences de coopération régional
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 #### CATÉGORIE 64 – TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -2998,7 +2902,6 @@ Le fonds exceptionnel d’investissement, créé par l’article 31 de la loi po
 Ce fonds, dont le montant est fixé chaque année par la loi de finances, s’inscrit dans une démarche de soutien au développement des infrastructures et équipements déterminants pour le développement social et économique des collectivités d’outre-mer, en complément des projets déjà financés dans le cadre des contrats et conventions signés entre l’État et ces collectivités.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 101 -->
 
 Dans le cadre de ce fonds, le ministère en charge de l’outre-mer met l’accent sur les projets d’équipements structurants favorisant le développement économique des territoires et les conditions de vie de leurs habitants notamment par :
 
@@ -3037,7 +2940,6 @@ Dans les départements et collectivités d’outre-mer de Saint-Martin et Saint-
 La faiblesse de l’accompagnement des projets agricoles et forestiers par les banques (partiellement compensée par les dispositifs de défiscalisation et le système des subventions publiques) freine l’installation des jeunes agriculteurs et la capacité de développement des agriculteurs installés. C’est pourquoi, suite aux États généraux de l’outre-mer et au
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Conseil interministériel de l’outre-mer, l’État a souhaité prendre des mesures en vue de faciliter l’accès au crédit bancaire des entrepreneurs du secteur agricole, de la filière bois, de la pêche et de l’aquaculture par la mise en place d’un fonds de garantie bancaire spécifique doté à hauteur de 20 millions d’euros sur la période 2010-2013. 10 M€ ont déjà été affectés à ce fonds en 2010.
 
@@ -3056,7 +2958,6 @@ Pour 2012, l’AFD a reçu mandat d’axer ses interventions sur le secteur publ
 Pour 2012, 30 000 000 € en AE et 6 533 333 € en CP devraient être consacrés à la bonification par l’État des prêts octroyés par l’AFD en faveur des collectivités territoriales. Grâce à un effet de levier de 8,7 sur les PCL ce sont au total près de 360 M€ de prêts bonifiés qui devraient être accordés en 2012. En 2010, 61 prêts ont été accordés, et 70 devraient l’être en 2011.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2012 OPÉRATEURS Programme n° 123 Conditions de vie outre-mer 103 -->
 
 ## OPÉRATEURS
 
@@ -3074,7 +2975,6 @@ Pour 2012, 30 000 000 € en AE et 6 533 333 € en CP devraient être consacré
 Les crédits versés en transfert par le programme 123 sont destinés à l’Agence de l’Outre-mer pour la mobilité (LADOM).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conditions de vie outre-mer Programme n° 123 ANALYSE DES COÛTS PLF 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3137,7 +3037,6 @@ Appui à l'accès aux financements bancaires
 Appui à l'accès aux financements bancaires
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2012 ANALYSE DES COÛTS Programme n° 123 Conditions de vie outre-mer 105 -->
 
 <!-- tableau id=p105-t171 pages=105 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE

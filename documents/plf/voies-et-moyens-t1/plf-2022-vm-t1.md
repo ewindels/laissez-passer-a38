@@ -27,7 +27,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2022
 
@@ -84,7 +83,6 @@ errata:
 # Introduction
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Introduction Voies et Moyens I PLF 2022 -->
 
 #### LA POURSUITE DE L‘AMÉLIORATION DE LA PRÉSENTATION
 
@@ -97,7 +95,6 @@ Comme en 2020 et 2021, l’évaluation des voies et moyens annexée au PLF pour 
 # Évaluation des recettes du budget général
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Évaluation des recettes du budget général Voies et Moyens I PRÉVISION DES RECETTES FISCALES ET NON FISCALES PLF 2022 -->
 
 ## PRÉVISION DES RECETTES FISCALES ET NON FISCALES
 
@@ -139,7 +136,6 @@ Pour chacune des recettes, le document comprend trois éléments : le retour su
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉVISION DES RECETTES FISCALES ET NON FISCALES Évaluation des recettes du budget général Voies et Moyens I 9 -->
 
 L’élasticité des recettes fiscales de l’État, qui correspond à leur évolution à législation constante rapportée à la croissance nominale du PIB, est de 1,7 pour 2021 et 1,1 en 2022. Les recettes fiscales nettes présenteraient donc spontanément un rebond plus marqué en 2021, en raison  de la sur-réaction à l’activité de l’impôt sur les sociétés, de la TICPE et de la TVA. La progression des recettes fiscales de l’État serait légèrement supérieure à la croissance de l'activité en 2022.
 
@@ -174,7 +170,6 @@ En 2021, les recettes non fiscales s’établiraient à 22,2 Md€, en moins-va
 Par rapport à la LFR I, l'écart s'explique principalement par la révision de l'échéancier des versements européens au titre de la Facilité pour la Reprise et la Résilience (-4,9 Md€) ainsi que des rémunérations de la garantie de l'État (-0,9 Md€). Cette baisse est en partie compensée par la hausse des amendes de la concurrence (+0,6  Md€) et par le dynamisme des recettes issues de la vente des quotas carbone (+0,6 Md€).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Évaluation des recettes du budget général Voies et Moyens I PRÉVISION DES RECETTES FISCALES ET NON FISCALES PLF 2022 -->
 
 #### PREVISIONS DES RECETTES DE L’ETAT POUR L’ANNEE 2022
 
@@ -203,7 +198,6 @@ Il s’agit des mesures législatives nouvelles figurant, sauf exception dûment
 Le projet de loi de finances pour 2022 intègre des mesures fiscales qui conduiront à minorer le total des recettes fiscales nettes en 2022 de -0,7 Md€. Il s’agit principalement de la contemporanéisation du crédit d'impôt Services à la personne (prévu en PLFSS 2022).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉVISION DES RECETTES FISCALES ET NON FISCALES Évaluation des recettes du budget général Voies et Moyens I 11 -->
 
 #### MESURES DE PERIMETRE ET TRANSFERTS EN RECETTES DU PRESENT PLF
 
@@ -214,7 +208,6 @@ En 2022, ces mesures concernent notamment :
 - la reprise de fiscalité sur la recentralisation du RSA Seine-Saint-Denis (+59 M€ sur la ligne 1704, +171 M€ sur la ligne 1601 et + 234 M€ sur la ligne 1501)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Évaluation des recettes du budget général Voies et Moyens I MESURES DE PÉRIMÈTRE ET DE TRANSFERT PLF 2022 -->
 
 ## TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT
 
@@ -240,7 +233,6 @@ En 2022, ces mesures concernent notamment :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 MESURES NOUVELLES AU PRÉSENT PLF Évaluation des recettes du budget général Voies et Moyens I 13 -->
 
 ## TABLEAU RÉCAPITULATIF DES MESURES NOUVELLES AU PRÉSENT PLF
 
@@ -263,7 +255,6 @@ En 2022, ces mesures concernent notamment :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Évaluation des recettes du budget général Voies et Moyens I ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL PLF 2022 -->
 
 ## ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL
 
@@ -353,7 +344,6 @@ La ligne B6 correspond au programme 201.
 # Recettes fiscales
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Recettes fiscales Voies et Moyens I IMPÔT NET SUR LE REVENU PLF 2022 -->
 
 ## IMPÔT NET SUR LE REVENU
 
@@ -403,7 +393,6 @@ L’assiette imposable est considérée au niveau du foyer fiscal et résulte de
 - bénéfices agricoles.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 IMPÔT NET SUR LE REVENU Recettes fiscales Voies et Moyens I 17 -->
 
 <!-- tableau id=p017-t167 pages=17 -->
 - **Titre** : Le barème proposé dans le cadre du présent PLF est le suivant (par rapport à 2021, les seuils des tranches sont revalorisés avec l’inflation) :
@@ -452,7 +441,6 @@ Les autres postes constituant les recettes brutes d’impôt sur le revenu sont�
 - les recettes de prélèvement forfaitaire unique (PFU), acompte prélevé à la source sur les dividendes et intérêts au taux de 12,8 %.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Recettes fiscales Voies et Moyens I IMPÔT NET SUR LE REVENU PLF 2022 -->
 
 De ces recettes brutes sont retranchés les remboursements et dégrèvements (R&D) d’impôt sur le revenu, constitués principalement des R&D liés aux remboursements et restitutions relatifs à la mécanique de l’impôt d’une part et à des acomptes de crédits et de réductions d'impôts d’autre part.
 
@@ -485,7 +473,6 @@ La prévision des recettes en N au titre des revenus de l’année N-1 nécessit
 Par ailleurs, en cours d’année, des remontées comptables - qu’elles concernent les statistiques tirées des émissions d’impôt ou, désormais les données sur le PAS - permettent d’affiner les prévisions au fil de l’eau.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 IMPÔT NET SUR LE REVENU Recettes fiscales Voies et Moyens I 19 -->
 
 ###### 2.2. Prévision des émissions et des recettes du PAS
 
@@ -514,7 +501,6 @@ Les recettes d’impôt sur le revenu pour 2022 sont estimées à 82,4 Md€, s
 L’évolution spontanée de l’impôt est évaluée à + 8,5 % du fait notamment du dynamisme des revenus 2021 auxquels s'applique le barème progressif, couplé avec une masse salariale 2022 dynamique. Par ailleurs, la prévision intègre notamment la mesure de transformation du crédit d'impôt services à la personne en dispositif contemporain prévue par le PLFSS 2022 (-1,1 Md€ en 2022), ainsi que l’amortissement fiscal des fonds de commerce nouvellement acquis dans le cadre du Plan Indépendants (- 0,1 Md€). Les mesures nouvelles antérieures au présent projet de loi de finances baisseraient le rendement de l’impôt sur le revenu de - 0,2 Md€.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Recettes fiscales Voies et Moyens I IMPÔT NET SUR LE REVENU PLF 2022 -->
 
 <!-- tableau id=p020-t141 pages=20 -->
 | En Md€ | Exécution 2020 | Prévision 2021 | Prévision 2022 |
@@ -630,10 +616,8 @@ L’évolution spontanée de l’impôt est évaluée à + 8,5 % du fait notam
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 IMPÔT NET SUR LE REVENU Recettes fiscales Voies et Moyens I 23 -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D'ÉMISSION DE RÔLES PLF 2022 -->
 
 ## AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D'ÉMISSION DE RÔLES
 
@@ -677,7 +661,6 @@ La prévision s’établit à 2 463 M€ en 2022, soit une relative stabilité
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 IMPÔT NET SUR LES SOCIÉTÉS Recettes fiscales Voies et Moyens I 25 -->
 
 ## IMPÔT NET SUR LES SOCIÉTÉS
 
@@ -716,7 +699,6 @@ Une trajectoire de baisse du taux normal d’IS applicable à l’ensemble des r
 L’impôt sur les sociétés est versé par les sociétés selon un système d’acomptes et de solde. L’impôt dû au titre de l’année N (s’appuyant donc sur le bénéfice imposable de l’année N) est liquidé au cours de l’année N+1. Au cours de l’année N, les sociétés versent quatre acomptes en mars, juin, septembre et décembre. Le montant des acomptes est déterminé d’après le bénéfice fiscal du dernier exercice clos.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Recettes fiscales Voies et Moyens I IMPÔT NET SUR LES SOCIÉTÉS PLF 2022 -->
 
 La liquidation de l’impôt est faite par la société le 15 mai de l’année N+1 (pour les sociétés clôturant leur exercice au 31 décembre) sans démarche préalable. Le solde éventuel est calculé après déduction des acomptes payés en N et après imputation de créances du report en arrière des déficits et autres réductions ou crédits d’impôt.
 
@@ -746,7 +728,6 @@ Exemple : en 2022, les sociétés auront à verser :
 - l’impôt supplémentaire pouvant résulter soit du contrôle par les services de la DGFiP de la liquidation faite par l’entreprise, soit des opérations de contrôle fiscal externe, et qui est recouvré par voie d’avis de mise en recouvrement.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 IMPÔT NET SUR LES SOCIÉTÉS Recettes fiscales Voies et Moyens I 27 -->
 
 Sont par ailleurs restitués aux entreprises les montants suivants :
 
@@ -785,7 +766,6 @@ L’évolution du bénéfice fiscal a été revue à -14,0 % en 2020 (contre �
 Les recettes d’impôt sur les sociétés ont été en 2020 inférieures de - 11,9 Md€ à la prévision de la LFI 2020, du fait de la révision à la baisse du bénéfice fiscal (-14,0 % contre +5,7 % au moment du PLF 2020) à la suite de la crise sanitaire et économique. En 2020, des modalités de paiement de l’impôt ont été instaurées afin de permettre la reprise progressive de l’activité à l’issue du premier confinement. Ainsi, les entreprises ont eu des facilités de versement des acomptes tout au long de l’année, avec notamment l’autorisation de reporter au 15 juin le versement de l’acompte prévu au 15 mars. Par ailleurs, ces facilités de paiement ont été complétées par la proposition de remboursements accélérés de crédits d’impôts pour les entreprises.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recettes fiscales Voies et Moyens I IMPÔT NET SUR LES SOCIÉTÉS PLF 2022 -->
 
 #### RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2021
 
@@ -847,10 +827,8 @@ En 2022, les recettes d’impôt sur les sociétés augmenteraient de +3,1 Md�
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 IMPÔT NET SUR LES SOCIÉTÉS Recettes fiscales Voies et Moyens I 29 -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recettes fiscales Voies et Moyens I IMPÔT NET SUR LES SOCIÉTÉS PLF 2022 -->
 
 <!-- tableau id=p030-t125 pages=30-31 -->
 - **Unité** : (en milliers d'euros)
@@ -908,10 +886,8 @@ En 2022, les recettes d’impôt sur les sociétés augmenteraient de +3,1 Md�
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 IMPÔT NET SUR LES SOCIÉTÉS Recettes fiscales Voies et Moyens I 31 -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recettes fiscales Voies et Moyens I IMPÔT NET SUR LES SOCIÉTÉS PLF 2022 -->
 
 <!-- tableau id=p032-t125 pages=32 -->
 - **Unité** : (en milliers d'euros)
@@ -926,7 +902,6 @@ En 2022, les recettes d’impôt sur les sociétés augmenteraient de +3,1 Md�
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS Recettes fiscales Voies et Moyens I 33 -->
 
 ## CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS
 
@@ -967,7 +942,6 @@ La prévision s’établit à 1 385 M€ en 2022, en hausse par rapport à la p
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recettes fiscales Voies et Moyens I CONTRIBUTION DE LA CAISSE DES DÉPÔTS ET CONSIGNATIONS REPRÉSENTATIVE DE L'IMPÔT SUR LES SOCIÉTÉS PLF 2022 -->
 
 ## CONTRIBUTION DE LA CAISSE DES DÉPÔTS ET CONSIGNATIONS REPRÉSENTATIVE DE L'IMPÔT SUR LES SOCIÉTÉS
 
@@ -1005,7 +979,6 @@ La prévision s’établit à 300 M€ pour 2022, soit une baisse de 71 M€ p
 Évolution spontanée -71 000
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales Voies et Moyens I 35 -->
 
 ## AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES
 
@@ -1061,7 +1034,6 @@ La prévision s’établit à 300 M€ pour 2022, soit une baisse de 71 M€ p
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2022 -->
 
 ### Retenues à la source sur certains bénéfices non commerciaux et de l'impôt sur le revenu (ligne 1401)
 
@@ -1103,7 +1075,6 @@ La prévision s’établit à 4 159 M€ en 2021, en plus-value de 173 M€ p
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales Voies et Moyens I 37 -->
 
 ### Précompte dû par les sociétés au titre de certains bénéfices distribués (loi n°65-566 du 12 juillet 1965 art 3) (ligne 1404)
 
@@ -1144,7 +1115,6 @@ Les recettes seraient nulles en 2022.
 Les recettes se sont élevées à 2 016 M€ en 2020, contre une prévision à 2 105 M€ dans la LFI 2020, l'assiette de l'IFI étant évaluée en N-1, ce qui explique la stabilité de cet impôt malgré la crise sanitaire.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2022 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2021
 
@@ -1196,7 +1166,6 @@ Les recettes se sont élevées à 1 M€ en 2020, en moins-value par rapport à
 La prévision s’établit à 1 M€ en 2021, en baisse de 3 M€ par rapport à la LFI 2021.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales Voies et Moyens I 39 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
@@ -1239,7 +1208,6 @@ La prévision s’établit à 28 M€ en 2022, soit un niveau stable par rappor
 Évolution spontanée 1 467
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2022 -->
 
 ### Taxe forfaitaire sur les métaux précieux, les bijoux, les objets d'art, de collection et d'antiquité (ligne 1413)
 
@@ -1281,7 +1249,6 @@ Les recettes seraient nulles en 2022.
 La taxe sur les surfaces commerciales (TASCOM) a été transférée aux collectivités territoriales en 2011, dans le cadre de la réforme de la taxe professionnelle. L’État perçoit donc des reliquats de TASCOM au titre de l’exercice 2010. Toutefois, depuis 2015, l’État perçoit également le produit de majoration de 50 % de la taxe sur les surfaces commerciales pour les établissements dont la surface de vente excède 2 500 m². Cette majoration due au titre d’une année est payée en deux fois sous forme d’un premier acompte versé l’année précédant l’imposition et régularisée l’année d’imposition.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales Voies et Moyens I 41 -->
 
 #### RETOUR SUR 2020
 
@@ -1328,7 +1295,6 @@ La prévision s’établit à 1 M€ en 2021, en légère baisse par rapport à
 Les prélèvements de solidarité, jusqu’alors affectés au Fonds de solidarité vieillesse et affectés à l’État depuis le 1er janvier 2018, sont assis sur les revenus du patrimoine et les produits de placement, au taux de 7,5 % depuis le 1er janvier 2019 (contre 2 % avant cette date).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2022 -->
 
 #### RETOUR SUR 2020
 
@@ -1370,7 +1336,6 @@ La prévision s’établit à 443 M€ en 2021, en hausse de 85 M€ par rappo
 La prévision s’établit à 518 M€ en 2022, en hausse de 75 M€ par rapport à la prévision pour 2021 au vu des dernières publications des résultats des entreprises contributrices à cette taxe.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales Voies et Moyens I 43 -->
 
 (en milliers d'euros)
 
@@ -1415,7 +1380,6 @@ La prévision s’établit à 64 M€ en 2022, en lien avec la baisse des somme
 Évolution spontanée -891 000
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2022 -->
 
 ### Cotisation foncière des entreprises (affectation temporaire à l'État en 2010) (ligne 1498)
 
@@ -1466,7 +1430,6 @@ La prévision révisée s’établit à 894 M€ pour 2021, en baisse de 136 M
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales Voies et Moyens I 45 -->
 
 <!-- tableau id=p045-t140 pages=45 -->
 - **Unité** : (en milliers d'euros)
@@ -1489,7 +1452,6 @@ La prévision révisée s’établit à 894 M€ pour 2021, en baisse de 136 M
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Recettes fiscales Voies et Moyens I TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2022 -->
 
 ## TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
@@ -1534,7 +1496,6 @@ Comme pour les autres grands impôts, les recettes de TICPE revenant à l’Éta
 C’est sur la TICPE totale (avant transferts aux collectivités territoriales) que s’effectue la prévision de
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES Recettes fiscales Voies et Moyens I 47 -->
 
 TICPE. Cette prévision s’appuie principalement, à tarifs donnés, sur des effets volume purs et des effets de structure :
 
@@ -1567,7 +1528,6 @@ La prévision de TICPE État nette s’établit à 17,5 Md€ en 2021, soit une
 L’évolution spontanée de la TICPE budgétaire de l’État serait de +34,7 %, après -18,7 % en 2020.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Recettes fiscales Voies et Moyens I TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES PLF 2022 -->
 
 #### L’EVALUATION PROPOSEE POUR 2022
 
@@ -1637,10 +1597,8 @@ Après transferts, les recettes de TICPE nette atteindraient 18,4 Md€ en 2022
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES Recettes fiscales Voies et Moyens I 49 -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Recettes fiscales Voies et Moyens I TAXE SUR LA VALEUR AJOUTÉE PLF 2022 -->
 
 ## TAXE SUR LA VALEUR AJOUTÉE
 
@@ -1685,7 +1643,6 @@ Des taux proportionnels s’appliquent à différentes catégories de produits :
 Chaque mois, l’entreprise calcule la TVA encaissée sur les ventes du mois précédent écoulé. Elle impute sur ce montant la TVA acquittée au cours du processus de production, lors de consommations intermédiaires ou d’investissements réalisés, à hauteur notamment d’un éventuel prorata de non-déductibilité (PND). Peuvent également être imputés les crédits de TVA antérieurs n’ayant pas encore fait l’objet de demandes de remboursement.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 TAXE SUR LA VALEUR AJOUTÉE Recettes fiscales Voies et Moyens I 51 -->
 
 Dans le cas où le solde est créditeur, l’entreprise dispose d’un nouveau crédit de TVA qui, s’il n’est pas imputé par la suite, peut, en règle générale, donner lieu à remboursement.
 
@@ -1718,7 +1675,6 @@ La taxe sur la valeur ajoutée s’établit en 2020 à 113,8 Md€, en moins-va
 L’évolution spontanée de la TVA s’est établie à -7,2 % au sens de la comptabilité nationale pour l’ensemble des administrations publiques, inférieure de -0,7 point à la croissance des emplois taxables.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Recettes fiscales Voies et Moyens I TAXE SUR LA VALEUR AJOUTÉE PLF 2022 -->
 
 #### RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2021
 
@@ -1764,10 +1720,8 @@ Enfin, la prévision tient compte de l’impact de l’article du présent proje
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 TAXE SUR LA VALEUR AJOUTÉE Recettes fiscales Voies et Moyens I 53 -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Recettes fiscales Voies et Moyens I ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2022 -->
 
 ## ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES
 
@@ -1854,7 +1808,6 @@ Enfin, la prévision tient compte de l’impact de l’article du présent proje
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 55 -->
 
 ### Droits de mutations à titre onéreux (lignes 1701 - 1704)
 
@@ -1873,7 +1826,6 @@ Les recettes se sont élevées à 642 M€ en 2020, contre une prévision à  
 - 22 M€ de mutations à titre onéreux d’immeubles et droits immobiliers.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Recettes fiscales Voies et Moyens I ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2022 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2021
 
@@ -1926,7 +1878,6 @@ Les recettes se sont élevées à 12 620 M€ (dont 219 M€ d’opérations 
 La prévision s’établit à 14 219 M€ en 2021, en hausse de + 1 959 M€ par rapport à la LFI 2021 et de + 468 M€ par rapport à la LFR I, au regard du dynamisme des encaissements constatés à fin juillet.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 57 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
@@ -1979,7 +1930,6 @@ La prévision s’établit à 456 M€ en 2022, en hausse de 24 M€ par rappo
 Évolution spontanée 23 831
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Recettes fiscales Voies et Moyens I ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2022 -->
 
 ### Taxe de publicité foncière (ligne 1713)
 
@@ -2024,7 +1974,6 @@ La prévision s’établit à 359 M€ en 2021, en hausse de +67 M€ par rapp
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 59 -->
 
 ### Recettes diverses et pénalités (ligne 1716)
 
@@ -2070,7 +2019,6 @@ La prévision s’établit à 375 M€ en 2022, en hausse de + 107 M€ par r
 Cette ligne a enregistré 0 M€ de recettes en 2020, en ligne avec la prévision de la LFI 2020. Les recettes seraient nulles en 2021 et 2022.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Recettes fiscales Voies et Moyens I ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2022 -->
 
 ### Produit de la taxe additionnelle à la taxe sur les certifications d'immatriculation des véhicules (ligne 1726)
 
@@ -2110,7 +2058,6 @@ La prévision s’établit à 10 059 M€ en 2021, en légère moins-value par
 La prévision s’établit à 10 463 M€ en 2022, en hausse de 405 M€ par rapport à la prévision pour 2021, en cohérence avec le scénario macroéconomique d’ensemble et en particulier les prévisions d’activité en volume.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 61 -->
 
 <!-- tableau id=p061-t135 pages=61 -->
 | en M€ | Exécution 2020 | Prévision 2021 | Prévision 2022 |
@@ -2160,7 +2107,6 @@ La prévision s’établit à 5 M€ en 2022, soit un niveau identique à celui
 Évolution spontanée 250
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Recettes fiscales Voies et Moyens I ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2022 -->
 
 ### Amendes et confiscations (ligne 1755)
 
@@ -2206,7 +2152,6 @@ La prévision s’établit à 870 M€ en 2021, en hausse de + 114 M€ par r
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 63 -->
 
 ### Taxe et droits de consommation sur les tabacs (ligne 1761)
 
@@ -2257,7 +2202,6 @@ La prévision est nulle en 2021. En effet, la modification des modalités de pai
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Recettes fiscales Voies et Moyens I ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2022 -->
 
 ### Autres droits et recettes à différents titres (ligne 1769)
 
@@ -2308,7 +2252,6 @@ Les recettes se sont élevées à 10 M€ en 2020, presque en ligne avec la pr�
 Les recettes se sont élevées à 51 M€ en 2020, en légère moins-value par rapport à la prévision de la LFI 2020 (55 M€).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 65 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2021
 
@@ -2358,7 +2301,6 @@ Les recettes se sont élevées à 574 M€ en 2020, en ligne avec la prévision
 L’exécution s’élèvera à 568 M€, le montant en question ayant déjà été encaissé au premier semestre de l’année.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Recettes fiscales Voies et Moyens I ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2022 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
@@ -2411,7 +2353,6 @@ La prévision s’établit à 2 770 M€ en 2021, soit une plus-value de +209�
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 67 -->
 
 ### Prélèvements sur le produit des jeux dans les casinos (ligne 1786)
 
@@ -2462,7 +2403,6 @@ La prévision s’établit à 404 M€ en 2021, soit un niveau légèrement inf
 Les recettes se sont élevées à 546 M€ en 2020, contre une prévision à 586 M€ dans la LFI 2020, en lien avec la crise sanitaire.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Recettes fiscales Voies et Moyens I ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2022 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2021
 
@@ -2511,7 +2451,6 @@ Les recettes se sont élevées à 1 257 M€ en 2020, soit une plus-value de +
 La prévision s’établit à 1 210 M€ en 2021, en hausse de +166 M€ par rapport à la prévision de la LFI 2021 au regard des encaissements constatés à fin juillet. Elle correspond à un retour à la normale du volume des transactions, après une année 2020 exceptionnelle, avec un niveau élevé du prix des actifs.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 ENREGISTREMENT TIMBRE AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales Voies et Moyens I 69 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
@@ -2551,7 +2490,6 @@ La prévision s’établit à 979 M€ en 2022, en hausse de +180 M€ par rap
 # Remboursements et dégrèvements
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Remboursements et dégrèvements Voies et Moyens I RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS PLF 2022 -->
 
 ## RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS
 
@@ -2604,12 +2542,10 @@ La prévision s’établit à 979 M€ en 2022, en hausse de +180 M€ par rap
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS Remboursements et dégrèvements Voies et Moyens I 73 -->
 
 Les variations en LFR sont présentées et votées au programme. L'impact sur les recettes nettes est dans l'évolution des recettes.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS ÉVALUATIFS) PLF 2022 -->
 
 ## REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS ÉVALUATIFS)
 
@@ -2636,7 +2572,6 @@ La partie « Remboursements et dégrèvements » de l’évaluation des voies 
 La présentation du programme, des actions, des objectifs et des indicateurs correspondants est effectuée dans le cadre du projet annuel de performances de la mission « Remboursements et dégrèvements».
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS Remboursements et dégrèvements ÉVALUATIFS) Voies et Moyens I 75 -->
 
 #### RETOUR SUR 2020
 
@@ -2681,7 +2616,6 @@ Les remboursements et dégrèvements liés à la gestion des produits de l’Ét
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS ÉVALUATIFS) PLF 2022 -->
 
 ### Remboursements et dégrèvements liées à des politiques publiques
 
@@ -2733,7 +2667,6 @@ Les remboursements et dégrèvements liés à la gestion des produits de l’Ét
 Évolution spontanée 6 000
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS Remboursements et dégrèvements ÉVALUATIFS) Voies et Moyens I 77 -->
 
 <!-- tableau id=p077-t135 pages=77 -->
 - **Titre** : Crédit d'impôt contemporain - Services aux particuliers (200-12-10)
@@ -2767,7 +2700,6 @@ Les remboursements et dégrèvements liés à la gestion des produits de l’Ét
 (en milliers d'euros)
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) PLF 2022 -->
 
 ## REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS)
 
@@ -2819,7 +2751,6 @@ Les remboursements et dégrèvements d’impôts locaux sont estimés pour 2022 
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS Remboursements et dégrèvements ÉVALUATIFS) Voies et Moyens I 79 -->
 
 ### Taxes foncières
 
@@ -2844,7 +2775,6 @@ Admission en non valeur d'impôts locaux (201-04-01)
 # Recettes non fiscales
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) PLF 2022 -->
 
 ##### TABLEAU RÉCAPITULATIF
 
@@ -2895,7 +2825,6 @@ Cette évolution se décompose de la manière suivante :
 - Les remboursements et intérêts des prêts, avances et autres immobilisations financières sont à un niveau moins élevé qu’anticipé en LFI 2020 (-0,8 Md€) compte tenu du changement d’imputation du remboursement au titre d’investissements qui avaient concerné Oséo. Ce remboursement, finalement effectué sur le compte de concours financiers « Prêts et avances à des particuliers ou à des organismes privés », conduit à afficher une moins-value de 0,5 Md€ ;
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) Recettes non fiscales Voies et Moyens I 83 -->
 
 - Les amendes, sanctions, pénalités et frais de poursuites sont plus élevées que les prévisions de la LFI 2020 (+3,5 Md€) compte tenu notamment de la convention judiciaire d’intérêt public signée avec la société Airbus (+2,1 Md€) et des sanctions prononcées par l’Autorité de la concurrence (+1,5 Md€) ;
 
@@ -2938,7 +2867,6 @@ En LFI 2021, une prévision de recettes non fiscales de 25,3 Md€ avait été 
 - La légère hausse des recettes accidentelles du fait du versement d’intérêts moratoires à la suite de la conclusion d’un contentieux (+0,2 Md€) ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) PLF 2022 -->
 
 <!-- tableau id=p084-t120 pages=84 -->
 |  |  |
@@ -2987,7 +2915,6 @@ Cette évolution s’explique par :
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 DIVIDENDES ET RECETTES ASSIMILÉES Recettes non fiscales Voies et Moyens I 85 -->
 
 ## DIVIDENDES ET RECETTES ASSIMILÉES
 
@@ -3029,7 +2956,6 @@ La loi de finances initiale pour 2021 prévoyait un rendement de 2 965 M€ su
 Le PLF pour 2022 prévoit un montant révisé de 2 556 M€ pour 2021. Cet écart avec la LFI s’explique en grande partie par la révision du dividende versé par la Banque de France (-0,8 Md€) en raison de l’imputation sur la ligne 2199
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Recettes non fiscales Voies et Moyens I DIVIDENDES ET RECETTES ASSIMILÉES PLF 2022 -->
 
 « Autres dividendes » du versement qu’elle réalise au titre du mécanisme de financement des engagements de retraite de ses agents (- 0,7 Md€). Cette baisse est néanmoins compensée par l’augmentation du versement de la Caisse des dépôts et consignations (+0,4 Md€).
 
@@ -3070,7 +2996,6 @@ Le PLF pour 2022 prévoit 1,4 Md€ de recettes sur cette ligne, anticipant une
 Évolution spontanée 548 673
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 DIVIDENDES ET RECETTES ASSIMILÉES Recettes non fiscales Voies et Moyens I 87 -->
 
 ### Autres dividendes et recettes assimilées (ligne 2199)
 
@@ -3099,7 +3024,6 @@ Le PLF pour 2022 prévoit un montant de 49 M€.
 Évolution spontanée -800 900
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Recettes non fiscales Voies et Moyens I PRODUITS DU DOMAINE DE L'ÉTAT PLF 2022 -->
 
 ## PRODUITS DU DOMAINE DE L'ÉTAT
 
@@ -3140,7 +3064,6 @@ Finalement, l’exécution 2020 s’établit à 184 M€, proche du montant pr�
 La loi de finances initiale pour 2021 prévoyait un rendement de 181 M€, montant maintenu lors de la LFR I pour 2021 et de la prévision du PLF pour 2022.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 PRODUITS DU DOMAINE DE L'ÉTAT Recettes non fiscales Voies et Moyens I 89 -->
 
 #### Prévision pour 2022
 
@@ -3181,7 +3104,6 @@ L’exécution 2019 s’établissait à 278 M€.
 La loi de finances initiale pour 2020 prévoyait un montant de 120 M€, prévision révisée à la hausse en LFR IV à 251 M€, compte tenu du niveau des encaissements constatés au cours de l’année.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Recettes non fiscales Voies et Moyens I PRODUITS DU DOMAINE DE L'ÉTAT PLF 2022 -->
 
 Finalement, l’exécution 2020 s’établit à 211 M€.
 
@@ -3220,7 +3142,6 @@ Le PLF pour 2022 maintient cette prévision.
 Le PLF pour 2022 prévoit un montant de 703 M€, soit un niveau identique à celui prévu en 2021.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 PRODUITS DU DOMAINE DE L'ÉTAT Recettes non fiscales Voies et Moyens I 91 -->
 
 ### Autres produits de cessions d'actifs (ligne 2212)
 
@@ -3261,7 +3182,6 @@ La loi de finances initiale pour 2020 prévoyait un montant de 6 M€, prévisi
 La loi de finances pour 2021 prévoyait un rendement de 1 M€, prévision maintenue en LFR I pour 2021. Le PLF pour 2022 maintient également cette prévision.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Recettes non fiscales Voies et Moyens I PRODUITS DU DOMAINE DE L'ÉTAT PLF 2022 -->
 
 #### Prévision pour 2022
 
@@ -3272,7 +3192,6 @@ Le PLF pour 2022 prévoit un rendement de 2 M€.
 Évolution spontanée 1 000
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 PRODUITS DE LA VENTE DE BIENS ET SERVICES Recettes non fiscales Voies et Moyens I 93 -->
 
 ## PRODUITS DE LA VENTE DE BIENS ET SERVICES
 
@@ -3311,7 +3230,6 @@ La loi de finances initiale pour 2020 prévoyait un montant de 456 M€, prévi
 Finalement, l’exécution 2020 s’établit à 413 M€.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Recettes non fiscales Voies et Moyens I PRODUITS DE LA VENTE DE BIENS ET SERVICES PLF 2022 -->
 
 #### Prévision pour 2021
 
@@ -3355,7 +3273,6 @@ Le PLF pour 2022 prévoit un montant de 1 165 M€, proche du niveau prévu en
 Évolution spontanée 39 484
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 PRODUITS DE LA VENTE DE BIENS ET SERVICES Recettes non fiscales Voies et Moyens I 95 -->
 
 ### Rémunération des prestations assurées par les services du Trésor Public au titre de la collecte de l'épargne (ligne 2304)
 
@@ -3397,7 +3314,6 @@ Les encaissements attendus sur cette ligne en 2021 et 2022 sont quasiment nuls.
 Cette ligne recueille notamment le produit des recettes des transports aériens par moyens militaires et celui des rémunérations des prestations rendues par divers services ministériels : recettes résultant de prestations d'ingénierie, comme par exemple celles assurées par les laboratoires régionaux des Ponts et chaussées (LRPC) ou des centres d’études techniques de l’Équipement (CETE), des services rendus par le ministère de l'agriculture lors de la délivrance de certificats capacitaires relatifs au dressage des chiens au mordant et à l'exercice d'activités liées aux animaux d'espèces domestiques. La redevance pour service rendu relative aux coûts de traitement d'une demande d'autorisation d'exploitation de fréquence à des systèmes satellitaire s’impute également sur la ligne, ainsi que le produit des recettes perçues en cas de concours à un huissier de la police nationale et le produit des vacations prévues en cas d'intervention de la police nationale.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Recettes non fiscales Voies et Moyens I PRODUITS DE LA VENTE DE BIENS ET SERVICES PLF 2022 -->
 
 Le niveau des recettes enregistré sur cette ligne était affecté notamment par la réorientation des prestations d’ingénierie concurrentielle opérée par l’État et en considération des règles européennes. La prestation d’ingénierie dite « concurrentielle », qui s’exerçait dans le cadre des marchés publics, est définitivement supprimée au 1er janvier 2012.
 
@@ -3441,7 +3357,6 @@ L’exécution 2019 s’établissait à 313 M€.
 La loi de finances initiale pour 2020 prévoyait un montant de 500 M€, prévision révisée à 303 M€, le prix du quota carbone étant inférieur à celui initialement anticipé. Les reversements au budget général de la partie des recettes des enchères carbone excédant le plafond fixé à l’agence nationale de l’habitat (ANAH) ont donc été revus à la baisse.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 PRODUITS DE LA VENTE DE BIENS ET SERVICES Recettes non fiscales Voies et Moyens I 97 -->
 
 Finalement, l’exécution 2020 s’établit à 316 M€.
 
@@ -3460,7 +3375,6 @@ Le PLF pour 2022 prévoit un montant à 962 M€. Cette prévision tient compte
 Évolution spontanée -69 000
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES PLF 2022 -->
 
 ## REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES
 
@@ -3504,7 +3418,6 @@ Celui-ci comprend :
 Le montant des intérêts des programmes 851 et 853 est relativement stable dans le temps. En revanche, les intérêts liés au programme 852 sont plus volatils car dépendants des calendriers et du résultat de négociations multilatérales relatives aux rééchelonnements de dettes. Les intérêts du programme 854 étant liés aux prêts bilatéraux accordés à la Grèce avant l’instauration du mécanisme européen de stabilité financière, ils fluctuent essentiellement en fonction du taux de l’Euribor.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES Recettes non fiscales Voies et Moyens I 99 -->
 
 #### Exécution 2020
 
@@ -3545,7 +3458,6 @@ La loi de finances initiale pour 2021 prévoyait un montant de 3 M€, montant 
 Le PLF pour 2022 prévoit un montant de 4 M€, proche de celui prévu en 2021.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES PLF 2022 -->
 
 (en milliers d'euros)
 
@@ -3591,7 +3503,6 @@ Cette ligne retrace également les reversements d'intérêts des prêts consenti
 L’exécution 2019 s’établissait à 48 M€.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES Recettes non fiscales Voies et Moyens I 101 -->
 
 La loi de finances initiale pour 2020 prévoyait un montant de 45  M€, prévision révisée à 20 M€ en LFR IV pour 2020. Finalement, l’exécution 2020 s’établit à 84 M€.
 
@@ -3630,7 +3541,6 @@ Le PLF pour 2022 prévoit un rendement de 108 M€.
 Évolution spontanée -693
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES PLF 2022 -->
 
 ### Autres avances remboursables sous conditions (ligne 2412)
 
@@ -3678,7 +3588,6 @@ La loi de finances pour 2021 prévoyait un montant de 13 M€, maintenu lors de
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES Recettes non fiscales Voies et Moyens I 103 -->
 
 ### Autres remboursements d'avances, de prêts et d'autres créances immobilisées (ligne 2499)
 
@@ -3705,7 +3614,6 @@ Le PLF pour 2022 prévoit un montant de 191 M€ en raison des retours financie
 Évolution spontanée 11 000
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Recettes non fiscales Voies et Moyens I AMENDES SANCTIONS PÉNALITÉS ET FRAIS DE POURSUITES PLF 2022 -->
 
 ## AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES
 
@@ -3752,7 +3660,6 @@ La loi de finances initiale pour 2021 prévoyait 652 M€ de recettes sur la li
 Le PLF pour 2022 maintient cette prévision.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 AMENDES SANCTIONS PÉNALITÉS ET FRAIS DE POURSUITES Recettes non fiscales Voies et Moyens I 105 -->
 
 #### Prévision pour 2022
 
@@ -3797,7 +3704,6 @@ La ligne 2503 est complémentaire à la ligne 2502. Elle a, par conséquent, voc
 L’exécution 2019 s’établissait à 122 M€.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Recettes non fiscales Voies et Moyens I AMENDES SANCTIONS PÉNALITÉS ET FRAIS DE POURSUITES PLF 2022 -->
 
 La loi de finances initiale pour 2020 prévoyait un montant de 41 M€, prévision révisée à 80 M€ en LFR IV pour 2020 pour prendre en compte les encaissements constatés à date.
 
@@ -3842,7 +3748,6 @@ La loi de finances initiale pour 2021 prévoyait un montant de 15 M€, montant
 Le PLF pour 2022 prévoit un montant de 13 M€.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 AMENDES SANCTIONS PÉNALITÉS ET FRAIS DE POURSUITES Recettes non fiscales Voies et Moyens I 107 -->
 
 (en milliers d'euros)
 
@@ -3879,7 +3784,6 @@ Cette ligne comprend l’ensemble des paiements de frais émis dans le cadre de 
 Le produit de cette ligne est en baisse depuis 2013, du fait principalement de la réforme des procédures de recouvrement des produits locaux et plus particulièrement de la suppression, en 2012, des frais de commandement, suite à l’instauration de la mise en demeure sans frais.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Recettes non fiscales Voies et Moyens I AMENDES SANCTIONS PÉNALITÉS ET FRAIS DE POURSUITES PLF 2022 -->
 
 #### Exécution 2020
 
@@ -3932,7 +3836,6 @@ La loi de finances initiale pour 2021 prévoyait un montant de 10 M€, mainten
 Cette ligne comprend l’ensemble des paiements sur les intérêts moratoires liquidés durant l’action en recouvrement forcé des comptables publics sur les restes à recouvrer des créances de toute nature inscrites dans leurs comptes. Ces encaissements sont par nature très volatils.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 AMENDES SANCTIONS PÉNALITÉS ET FRAIS DE POURSUITES Recettes non fiscales Voies et Moyens I 109 -->
 
 #### Exécution 2020
 
@@ -3979,7 +3882,6 @@ Le PLF pour 2022 prévoit un montant de 2 M€.
 Évolution spontanée -1 173
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Recettes non fiscales Voies et Moyens I DIVERS PLF 2022 -->
 
 ## DIVERS
 
@@ -4026,7 +3928,6 @@ Le PLF pour 2022 prévoit un montant de 2 M€.
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 DIVERS Recettes non fiscales Voies et Moyens I 111 -->
 
 ### Reversements de Natixis (ligne 2601)
 
@@ -4074,7 +3975,6 @@ Le PLF pour 2022 prévoit un montant de 75 M€.
 Évolution spontanée 75 000
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Recettes non fiscales Voies et Moyens I DIVERS PLF 2022 -->
 
 ### Prélèvements sur les fonds d'épargne gérés par la Caisse des Dépôts et Consignations (ligne 2603)
 
@@ -4119,7 +4019,6 @@ L’exécution 2019 s’établissait à 211 M€.
 La loi de finances initiale pour 2020 prévoyait un montant de 210 M€, prévision révisée à 709 M€ en LFR IV pour 2020 en raison des primes générées par les prêts garantis par l’État.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 DIVERS Recettes non fiscales Voies et Moyens I 113 -->
 
 Finalement, l’exécution 2020 s’établit à 479 M€.
 
@@ -4160,7 +4059,6 @@ Le PLF pour 2022 prévoit un montant de 80 M€. Ce montant anticipe une repris
 Évolution spontanée 10 835
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Recettes non fiscales Voies et Moyens I DIVERS PLF 2022 -->
 
 ### Redevances et divers produits pour frais de contrôle et de gestion (ligne 2612)
 
@@ -4202,7 +4100,6 @@ La loi de finances initiale pour 2020 prévoyait un montant de 0 M€.
 Finalement, l’exécution 2020 s’établit à 0 M€.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 DIVERS Recettes non fiscales Voies et Moyens I 115 -->
 
 #### Prévision pour 2021
 
@@ -4237,7 +4134,6 @@ Les recettes seraient nulles en 2021 et 2022.
 Évolution spontanée -394
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Recettes non fiscales Voies et Moyens I DIVERS PLF 2022 -->
 
 ### Commissions et frais de trésorerie perçus par l'État dans le cadre de son activité régalienne (ligne 2615)
 
@@ -4286,7 +4182,6 @@ Le PLF pour 2022 prévoit un montant de 9 M€.
 Évolution spontanée 2 532
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 DIVERS Recettes non fiscales Voies et Moyens I 117 -->
 
 ### Recouvrement des indemnisations versées par l'État au titre des expulsions locatives (ligne 2617)
 
@@ -4335,7 +4230,6 @@ Le PLF pour 2022 maintient cette prévision à 3 M€.
 Le PLF pour 2022 prévoit un montant de 5 M€ (en milliers d'euros)
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Recettes non fiscales Voies et Moyens I DIVERS PLF 2022 -->
 
 Évolution spontanée 2 105
 
@@ -4368,7 +4262,6 @@ Le PLF pour 2022 prévoit un montant de 20 M€.
 Évolution spontanée -9 960
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 DIVERS Recettes non fiscales Voies et Moyens I 119 -->
 
 ### Recouvrements après admission en non-valeur (ligne 2621)
 
@@ -4407,7 +4300,6 @@ La loi de finances initiale pour 2020 prévoyait un montant de 6 M€.
 Finalement, l’exécution 2020 s’établit à 0 M€.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Recettes non fiscales Voies et Moyens I DIVERS PLF 2022 -->
 
 #### Prévision pour 2021
 
@@ -4449,7 +4341,6 @@ Le PLF pour 2022 prévoit un montant de 27 M€.
 Évolution spontanée -9 596
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 DIVERS Recettes non fiscales Voies et Moyens I 121 -->
 
 ### Intérêts divers (hors immobilisations financières) (ligne 2624)
 
@@ -4494,7 +4385,6 @@ La loi de finances initiale pour 2021 prévoyait un montant de 1 M€, prévisi
 Le PLF pour 2022 prévoit un montant de 1 M€.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Recettes non fiscales Voies et Moyens I DIVERS PLF 2022 -->
 
 (en milliers d'euros)
 
@@ -4536,7 +4426,6 @@ Cette ligne accueille notamment les reversements par les établissements financi
 La ligne enregistre aussi la contribution forfaitaire représentative des frais de réacheminement des étrangers dans leur pays d’origine, les versements par France Télécom de l'indemnité compensatrice forfaitaire prévue par la loi du 2 juillet 1990 relative à l'organisation du service public de la poste et des télécommunications, les versements de l'ACOSS relatifs à la régularisation des remboursements au titre du FNS (Fonds national de solidarité), divers versements de l’ONU, le remboursement de l’aide exceptionnelle versée par le secrétariat d’État à l’Outre-mer, zone dite «des 50 pas géométriques», les reversements au titre du FEOGA-Garantie et POSEÏDOM-Sucre, les versements relatifs aux débets juridictionnels, ainsi que diverses autres recettes.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 DIVERS Recettes non fiscales Voies et Moyens I 123 -->
 
 ##### Exécution 2020
 
@@ -4577,7 +4466,6 @@ Cette hausse s’explique notamment par l’estimation à 700 M€ des reversem
 Le PLF pour 2022 maintient cette prévision à 1 249 M€.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Recettes non fiscales Voies et Moyens I DIVERS PLF 2022 -->
 
 #### Prévision pour 2022
 
@@ -4625,7 +4513,6 @@ Le PLF pour 2022 prévoit un montant de 395 M€, moyenne observée ces derniè
 # Prélèvements sur les recettes de l'État
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2022 -->
 
 ## PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES
 
@@ -4675,7 +4562,6 @@ Le PLF pour 2022 prévoit un montant de 395 M€, moyenne observée ces derniè
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Prélèvements sur les recettes de l'État Voies et Moyens I 127 -->
 
 ### Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement (ligne 3101)
 
@@ -4699,7 +4585,6 @@ Le montant de la DGF pour 2022 s’élève à 26,8 Md€ et a été évalué co
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2022 -->
 
 ### Prélèvement sur les recettes de l'État au titre de la dotation spéciale pour le logement des instituteurs (ligne 3103)
 
@@ -4729,7 +4614,6 @@ Pour répondre notamment aux conséquences financières de la fermeture programm
 La dotation en PLF 2022 s’élève à 50 M€, soit la reconduction du montant inscrit en LFI 2021.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Prélèvements sur les recettes de l'État Voies et Moyens I 129 -->
 
 ### Prélèvement sur les recettes de l'État au profit du Fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) (ligne 3106)
 
@@ -4763,7 +4647,6 @@ Le PLF 2021 consacre une hausse de ce PSR de 41 M€ du fait du dynamisme des b
 Évolution spontanée 17 513
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2022 -->
 
 ### Dotation élu local (ligne 3108)
 
@@ -4802,7 +4685,6 @@ Les crédits du fonds sont répartis en trois parts :
 - une deuxième part au titre de la péréquation (30 % du fonds). Elle est répartie en prenant en compte les critères de ressources et de charges des départements, tels que le potentiel financier et le nombre d’allocataires du RMI (RSA aujourd’hui) rapporté au nombre d’habitants ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Prélèvements sur les recettes de l'État Voies et Moyens I 131 -->
 
 - une troisième part au titre de l’insertion (30 % du fonds), qui vise à accompagner les politiques de retour à l’emploi (Revenu de solidarité active (RSA) et contrats de travail aidés). Les critères de répartition de cette troisième part ont été modifiés par la LFI 2017 afin de tenir compte des besoins identifiés sur chaque territoire, et des efforts réalisés par les départements en matière de financement des contrats aidés.
 
@@ -4833,7 +4715,6 @@ En matière d’investissement, le transfert de compétences des lycées est com
 Le PLF 2022 reconduit la dotation de l’exercice 2008 de chaque région pour un montant total de à 661 M€.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2022 -->
 
 ### Dotation globale de construction et d'équipement scolaire (ligne 3118)
 
@@ -4865,7 +4746,6 @@ Instauré par l’article 77 de la loi de finances pour 2010 (n° 2009-1673 du 3
 Depuis 2011, seules certaines allocations compensatrices composant la dotation pour transferts de compensations d’exonérations de fiscalité directe locale (DTCE dite « dot² ») des régions et des départements étaient incluses dans le périmètre des variables d’ajustement des concours financiers de l’État, et ainsi soumises à minoration. Depuis la LFI 2018, l’intégralité des allocations compensatrices composant la dot² est soumise à minoration.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Prélèvements sur les recettes de l'État Voies et Moyens I 133 -->
 
 A l’instar de ce qui est pratiqué sur la DCRTP, la dot² se voit minorée dans le cadre du mécanisme des variables d’ajustement à hauteur de -25 M€ par rapport à la LFI 2021 (-25 M€ pour les régions).
 
@@ -4896,7 +4776,6 @@ Le montant prévu en PLF 2022 reconduit celui inscrit en LFI 2021, soit 107 M�
 À compter du 1er janvier 2000, un fonds de compensation des nuisances aéroportuaires des communes riveraines de l'aéroport de Paris-Charles-de-Gaulle, ainsi qu'un fonds de compensation des nuisances aéroportuaires des communes riveraines de l'aéroport de Paris-Orly ont été créés.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2022 -->
 
 Le PLF 2022 est stable par rapport à la LFI 2021, soit 6,8 M€.
 
@@ -4925,7 +4804,6 @@ L’article 141 de la loi n° 2017-256 du 28 février 2017 de programmation rela
 Le PLF 2022 reconduit le montant de ce PSR à hauteur de 27 M€.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Prélèvements sur les recettes de l'État Voies et Moyens I 135 -->
 
 ### Prélèvement sur les recettes de l'État au profit des régions au titre de la neutralisation financière de la réforme de l'apprentissage (ligne 3137)
 
@@ -4954,7 +4832,6 @@ Le montant de la dotation est égal à la différence entre le produit moyen de 
 La dotation fait l’objet d’un acompte versé en 2020, sur le fondement d’une estimation des pertes de recettes fiscales et de produits d’utilisation du domaine subies au cours de cet exercice, puis d’un ajustement en 2021. La différence entre le montant de la dotation définitive, calculée une fois connues les pertes réelles subies en 2020, et cet acompte, est versée en 2021. Si l’acompte est supérieur à la dotation définitive, la collectivité concernée doit reverser cet excédent. Le dispositif a été prorogé en
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2022 -->
 
 2021 pour les recettes fiscales.
 
@@ -4985,7 +4862,6 @@ L’article 23 de la LFR 3 pour 2020 institue une dotation destinée à compense
 Le montant de la dotation versée à chaque collectivité mentionnée aux I et II est égal à la différence, si elle est positive, entre le montant moyen des recettes prévues aux mêmes I et II perçues entre 2017 et
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Prélèvements sur les recettes de l'État Voies et Moyens I 137 -->
 
 2019 et le montant de ces mêmes recettes perçues en 2020.
 
@@ -5016,7 +4892,6 @@ Ce dispositif est estimé pour l’année 2021 à 1,4 M€, contre 7 M€ en 2
 L’article 29 de la LFI pour 2021 a institué un prélèvement sur les recettes de l’État destiné à compenser aux collectivités territoriales la perte de recettes due à la réduction de 50 % des valeurs locatives de TFPB et de CFE pour les établissements industriels. Cet allègement d’impôt des entreprises industrielles s’inscrit dans le cadre de la réforme des impôts de production,
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2022 -->
 
 La compensation, via ce PSR, est dynamique et est égale au produit obtenu en multipliant, chaque année, la perte de bases résultant de la mesure par le taux de TFPB et de CFE appliqué en 2020 dans la commune ou l’établissement public de coopération intercommunale.
 
@@ -5043,7 +4918,6 @@ L’article 80 de la loi de finances pour 2021 a institué pour cette seule ann�
 Le montant de ce PSR était évalué, pour l’année 2021, à 60 M€. Il ne sera néanmoins pas été exécuté du fait de recettes de DMTO plus importantes qu’anticipé.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Prélèvements sur les recettes de l'État Voies et Moyens I 139 -->
 
 ### Prélèvement exceptionnel sur les recettes de l’État au profit des collectivités territoriales et des groupements de communes qui procèdent à l’abandon ou à la renonciation définitive de loyers (ligne 3152)
 
@@ -5056,7 +4930,6 @@ Ce PSR, évalué à 10 M€ en 2021, n’est pas reconduit en 2022.
 Évolution spontanée -10 000
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE L'UNION EUROPÉENNE PLF 2022 -->
 
 ## PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE L'UNION EUROPÉENNE
 
@@ -5084,7 +4957,6 @@ Le prélèvement sur recettes au profit de l’Union européenne (PSR-UE) était
 Au cours de l’exercice 2021, cinq projets de budgets rectificatifs ont été présentés par la Commission. Cumulés, les projets de budgets rectificatifs n° 1 (budgétisation de la réserve d’ajustement au Brexit), n° 2 (financement de la réaction à la Covid-19 en particulier des certificats verts numériques et de l’incubateur HERA et intégration des ajustements et des mises à jour liés à l’adoption définitive du cadre financier pluriannuel), n° 3 (report du solde excédentaire de l’année antérieure) et n° 4 (actualisation des bases et clés de contribution des États à la suite du comité consultatif des ressources propres (CCRP) de mai 2021, ainsi que budgétisation d’amendes et variation de la contribution britannique au titre de l’accord de retrait entré en vigueur le 31 janvier 2020), et n°5 (support humanitaire d’urgence aux réfugiés en Turquie) conduisent au total à une baisse du PSR-UE. Seuls les projets de budgets rectificatifs n°2 et 3 ont été définitivement adoptés par l’autorité budgétaire. Sur la base de ces différents éléments, ainsi que divers ajustements techniques (corrections sur exercices antérieurs, recettes diverses), la prévision du PSR-UE est diminuée de - 715 M€ par rapport à la prévision inscrite en LFI ; elle est ainsi révisée à 26 485 M€.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE L'UNION Prélèvements sur les recettes de l'État EUROPÉENNE Voies et Moyens I 141 -->
 
 Néanmoins, une incertitude pèse encore à ce stade de l’année sur la prévision de PSR-UE pour 2021. Celle-ci est liée au niveau exact d’exécution en dépenses du budget 2021 de l’Union européenne, qui pourrait le moment venu faire l’objet d’un ajustement par la Commission (à la hausse ou à la baisse), ainsi qu’à divers ajustements en recettes.
 
@@ -5136,7 +5008,6 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 # Fonds de concours
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Fonds de concours Voies et Moyens I FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS PLF 2022 -->
 
 ## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -5320,14 +5191,12 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS Fonds de concours Voies et Moyens I 147 -->
 
 <!-- p. 149 -->
 
 # Produit des impôts affectés à des personnes morales autres que l’État
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS PLF 2022 -->
 
 L’article 51-1° de la loi organique relative aux lois de finances (LOLF) du 1er août 2001 impose de faire figurer en annexe au projet de loi de finances de l’année la liste et l’évaluation par bénéficiaire ou catégorie de bénéficiaires des impositions de toutes natures affectées à des personnes morales autres que l’État.
 
@@ -5370,7 +5239,6 @@ Les symboles ou abréviations suivants signifient :
 - PLF : projet de loi de finances initiale ;
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 Produit des impôts affectés à des personnes morales autres que l’État FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS Voies et Moyens I 151 -->
 
 - LOLF : loi organique relative aux lois de finances ;
 
@@ -5403,7 +5271,6 @@ En loi de finances initiale pour 2012, le principe du plafonnement a été mis e
 À l’occasion de la loi de finances initiale pour 2013, le champ du plafonnement a été élargi à 12 nouvelles taxes affectées bénéficiant à 12 nouveaux bénéficiaires ou groupes de bénéficiaires. Cet élargissement a porté principalement sur les ressources affectées aux organismes consulaires (chambres de commerce et d’industrie, chambres de métiers et de l’artisanat, chambres d’agriculture, dont les ressources représentaient près de 84  % du montant global des nouvelles ressources plafonnées) conduisant à faire passer le périmètre des ressources plafonnées de 3,0 Md€ en 2012 à 5,1 Md€ en 2013. Une mesure complémentaire d’extension de périmètre des ressources affectées plafonnées a également été adoptée en loi du 29 décembre 2012 de finances rectificative pour 2012, portant le périmètre 2013 des ressources plafonnées à 5,2 Md€.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS PLF 2022 -->
 
 Dans la loi de finances initiale pour 2014, le mécanisme de plafonnement concernait 59 dispositifs pour un montant total de 5,6 Md€. Ont notamment été intégrées au champ d’application du mécanisme les ressources affectées à l’Autorité des marchés financiers (AMF) et à l’Autorité de contrôle prudentiel (ACPR). Une taxe supplémentaire, affectée à l’Agence nationale des titres sécurisés (ANTS), a été intégrée à l’occasion de la loi de finances rectificative pour 2014. Enfin quatre taxes supplémentaires, dont deux affectées à France Agrimer, une à l’Agence de services et de paiement (ASP) et une à l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES) ont été intégrées à l’occasion de la seconde loi de finances rectificative pour 2014.
 
@@ -5426,7 +5293,6 @@ Par ailleurs, les règles de gouvernance des finances publiques ont également �
 Dans le prolongement des orientations de la loi de programmation des finances publiques (LPFP) pour les années 2014 à 2019, l’article 18 de la loi de programmation des finances publiques pour les années 2018 à 2022 prévoit que l'affectation d'une imposition de toutes natures à des tiers autres que les collectivités territoriales, les établissements publics de coopération intercommunale et les organismes de sécurité sociale ne peut être instituée ou maintenue que si elle répond à l'un des critères suivants :
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2022 Produit des impôts affectés à des personnes morales autres que l’État FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS Voies et Moyens I 153 -->
 
 - la ressource résulte d'un service rendu par l'affectataire à un usager et son montant doit pouvoir s’apprécier sur des bases objectives ;
 
@@ -5490,7 +5356,6 @@ Cette évolution s’explique notamment par :
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS PLF 2022 -->
 
 <!-- tableau id=p154-t611 pages=154 -->
 - **Titre** : Taxes dont le plafond diminue aux termes du PLF 2022
@@ -5506,7 +5371,6 @@ Cette évolution s’explique notamment par :
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2022 Produit des impôts affectés à des personnes morales autres que l’État FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS Voies et Moyens I 155 -->
 
 ##### Le programme de suppression des taxes à faible rendement
 
@@ -5544,7 +5408,6 @@ Les principaux écrêtements constatés en 2020 concernent :
 - le prélèvement sur le produit des primes ou cotisations additionnelles relatives à la garantie contre le risque de catastrophes naturelles affecté au Fonds de prévention des risques naturels majeurs (+0,1 Md€).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS PLF 2022 -->
 
 ## RÉPARTITION PAR CATÉGORIE JURIDIQUE DU BÉNÉFICIAIRE
 
@@ -5590,7 +5453,6 @@ Une case est vide si aucun bénéficiaire n'existe pour la nature juridique en r
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PLAFONNÉES Voies et Moyens I 157 -->
 
 ## TAXES AFFECTÉES PLAFONNÉES
 
@@ -5691,10 +5553,8 @@ Chaque total partiel et le total général d'un produit cumulent le produit des 
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2022 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PLAFONNÉES Voies et Moyens I 161 -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2022 -->
 
 ## TAXES AFFECTÉES PAR BÉNÉFICIAIRE
 
@@ -5733,7 +5593,6 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2022 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 163 -->
 
 <!-- tableau id=p163-t118 pages=163 -->
 | Description - Taxe sur la vente des produits phytopharmaceutiques disposant d’une autorisation de mise sur le marché (AMM) article L. 253-8-2-VI du Code rural - Taxe sur les déclarations et notifications de produit du tabac Décret du 22 aout 2016 | Exécution 2020 4 300 1 000 | (recettes nettes en milliers d'euros) Prévision Prévision 2021 2022 4 300 16 000 | (recettes nettes en milliers d'euros) Prévision Prévision 2021 2022 4 300 16 000 |
@@ -5752,7 +5611,6 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2022 -->
 
 <!-- tableau id=p164-t118 pages=164 -->
 - **Titre** : (recettes nettes en milliers d'euros) Exécution Prévision Prévision Description 2020 2021 2022 Droit de sécurité Art. L2221-6 du Code des transports et art 3.1 de la loi n°2006-10 du 5 janvier 2006 relative à la sécurité et au développement des transports
@@ -5772,7 +5630,6 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2022 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 165 -->
 
 <!-- tableau id=p165-t118 pages=165 -->
 | Description | Exécution 2020 | Prévision 2021 | (recettes nettes en milliers d'euros) Prévision 2022 |
@@ -5798,7 +5655,6 @@ Une case est grisée quand la taxe n'existe pas.
 Fraction des Prélèvements sociaux sur les jeux prévus aux art. L137-20 à L137-22 du Code de la sécurité sociale Art. L137-24 du Code de la sécurité sociale
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2022 -->
 
 <!-- tableau id=p166-t118 pages=166 -->
 | Description | Exécution 2020 | (recettes nettes Prévision 2021 | en milliers d'euros) Prévision 2022 |
@@ -5827,7 +5683,6 @@ Contributions pour frais de contrôle Art. L612-20 du Code monétaire et financi
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2022 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 167 -->
 
 <!-- tableau id=p167-t118 pages=167 -->
 | Exécution Description 2020 - Taxe exceptionnelle sur la réserve de capitalisation (exit-tax) Néant Art. 23 de la LFI 2011 - Taxe sur les véhicules de société (TVS) 796 972 Art. L. 1010 du CGI et art. L. 131-8 du Code de la sécurité sociale - Taxe spéciale sur les conventions d'assurance automobile 915 801 Art. 991 à 1004 du CGI - Contribution sociale généralisée (CSG) 11 646 000 Art L136-1 à L136-8 du Code de la sécurité sociale et art. 1600-0-C et 1600-0-D du CGI | Exécution Description 2020 - Taxe exceptionnelle sur la réserve de capitalisation (exit-tax) Néant Art. 23 de la LFI 2011 - Taxe sur les véhicules de société (TVS) 796 972 Art. L. 1010 du CGI et art. L. 131-8 du Code de la sécurité sociale - Taxe spéciale sur les conventions d'assurance automobile 915 801 Art. 991 à 1004 du CGI - Contribution sociale généralisée (CSG) 11 646 000 Art L136-1 à L136-8 du Code de la sécurité sociale et art. 1600-0-C et 1600-0-D du CGI | (recettes nettes en milliers d'euros) Prévision Prévision 2021 2022 Néant Néant 804 942 792 991 1 091 244 1 121 799 12 337 000 12 724 000 | (recettes nettes en milliers d'euros) Prévision Prévision 2021 2022 Néant Néant 804 942 792 991 1 091 244 1 121 799 12 337 000 12 724 000 |
@@ -5843,7 +5698,6 @@ Contributions pour frais de contrôle Art. L612-20 du Code monétaire et financi
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2022 -->
 
 <!-- tableau id=p168-t118 pages=168 -->
 | Description Taxe sur les salaires Art. 231 du CGI et art. L131-8 du Code de la sécurité sociale | Exécution 2020 | (recettes Prévision 2021 | nettes en milliers d'euros) Prévision 2022 |
@@ -5858,7 +5712,6 @@ Contributions pour frais de contrôle Art. L612-20 du Code monétaire et financi
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2022 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 169 -->
 
 <!-- tableau id=p169-t118 pages=169 -->
 | Description - Contribution exceptionnelle des organismes complémentaires en santé aux dépenses liées à la gestion de l'épidémie de Covid-19 Art. 3 et 10 du PLFSS 2021 - Droit de licence sur la rémunération des débitants de tabacs Art. L. 568 du CGI et art. L.131-8 du Code de la sécurité sociale | Exécution 2020 970 689 418 081 | (recettes nettes en milliers d'euros) Prévision Prévision 2021 2022 500 000 Néant 380 939 385 892 | (recettes nettes en milliers d'euros) Prévision Prévision 2021 2022 500 000 Néant 380 939 385 892 |
@@ -5883,7 +5736,6 @@ Cotisation au profit des caisses d’assurances d’accidents agricoles d’Alsa
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2022 -->
 
 <!-- tableau id=p170-t118 pages=170 -->
 | Description Redevance proportionnelle sur l'énergie hydraulique Loi du 16 octobre 1919 › Communes ou EPCI (établissements publics de coopération intercommunale) à fiscalité propre et Départements - part communale - Redevances communale et départementale des mines Art. 1519 et 1587 du CGI - Taxe communale sur la consommation finale d'électricité (TCFE) Art. L2333-2 et suiv. du Code général des collectivités territoriales (modifiés par le I de l’art. 23 de la loi n° 2010-1488 dite « NOME ») - Taxe sur les remontées mécaniques Art. L2333-49 à L2333-53, L3333-4 à L3333-7 du Code général des collectivités territoriales › Communes ou EPCI (établissements publics de coopération intercommunale) à fiscalité propre et Départements - 35 783 part intercommunale - Redevances communale et départementale des mines 818 Art. 1519 et 1587 du CGI - Taxe communale sur la consommation finale d'électricité (TCFE) 34 220 Art. L.5212-24 et suiv., L.5214-23 et L.5216-8 du Code général des collectivités territoriales - Taxe sur les remontées mécaniques 744 Art. L2333-49 à L2333-53, L3333-4 à L3333-7 du Code général des collectivités territoriales › Communes ou Groupements de communes (parts communale et intercommunale) - Taxe d’aménagement Art L.331-1 à L.331-46 du Code de l’urbanisme (créée à/c du 1er mars 2012, art. 28 LFR 2010) - Taxes locales d'équipement Art 1585 A et 1635 bis B du CGI (abrogés à/c du 1er mars 2012 : art. 28 de la LFR 2010 n° 2010-1658) | Exécution 2020 › 886 018 20 270 817 810 47 939 › Communes ou EPCI (établissements publics de coopération intercommunale) à fiscalité propre et Départements - 35 783 part intercommunale - Redevances communale et départementale des mines 818 Art. 1519 et 1587 du CGI - Taxe communale sur la consommation finale d'électricité (TCFE) 34 220 Art. L.5212-24 et suiv., L.5214-23 et L.5216-8 du Code général des collectivités territoriales - Taxe sur les remontées mécaniques 744 Art. L2333-49 à L2333-53, L3333-4 à L3333-7 du Code général des collectivités territoriales › 1 136 632 1 104 498 32 134 | (recettes nettes Prévision 2021 › 886 018 20 270 817 810 47 939 › 35 783 818 34 220 744 › 1 136 632 1 104 498 32 134 | en milliers d'euros) Prévision 2022 › 886 018 20 270 817 810 47 939 › 35 783 818 34 220 744 › 1 136 632 1 104 498 32 134 |
@@ -5900,7 +5752,6 @@ Cotisation au profit des caisses d’assurances d’accidents agricoles d’Alsa
 Art. 28 de la LFR-IV 2010 et art. L.331-35 et suiv. du Code de l'urbanisme
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2022 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 171 -->
 
 <!-- tableau id=p171-t118 pages=171 -->
 | Description | Exécution 2020 | (recettes nettes Prévision 2021 | en milliers d'euros) Prévision 2022 |
@@ -5919,7 +5770,6 @@ Art. 28 de la LFR-IV 2010 et art. L.331-35 et suiv. du Code de l'urbanisme
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2022 -->
 
 <!-- tableau id=p172-t118 pages=172 -->
 | Exécution Description 2020 - Droit annuel de francisation et de navigation en Corse; droit de passeport en Corse 4 470 Art. 222 à 226 et 238 à 240 du Code des douanes - Droit de consommation sur les tabacs dans les DOM 125 799 Art. 268 du Code des douanes et art. 575 E bis du CGI - Taxe due par les entreprises de transport public aérien et maritime 22 537 Art.1599 vicies du CGI › Régions - Taxe sur les permis de conduire Art. 1599 terdecies du CGI - Taxe sur les certificats d'immatriculation des véhicules (cartes grises) Art. 1599 quindecies du CGI - Taxe intérieure de consommation sur les produits énergétiques (TICPE) - part Grenelle Art. 94 de la LFI 2010, art. 11 et 12 de la loi n° 2009-967 du 3 août 2009 de programmation relative à la mise en œuvre du Grenelle de l'environnement, et art. 265 A bis du Code des douanes - Taxe intérieure de consommation sur les produits énergétique (TICPE dont part modulable) Art. 40 de la LFI 2006 et art. 36 de la LFI 2012 › Région de la Guyane Taxe due par les concessionnaires de mines d'or, les amodiataires des concessions de mines d'or et les titulaires de permis et d'autorisations d'exploitation de mines d'or exploitées en Guyane (taxe additionnelle aurifère) Art. 1599 Quinquies B du CGI › Région Ile-de-France - Taxe d’aménagement Art L.331-4 du Code de l’urbanisme (créée à/c du 1er mars 2012, art. 28 LFR 2010) - Taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces catégories de locaux perçue dans la région Ile-de-France Art. 231 ter du CGI (affectation partielle art. L4414-7 du Code général des collectivités locales) - Redevance pour création de bureaux ou de locaux de recherche en région Ile-de-France Art. L.520-1 à L.520-11 du Code de l'urbanisme › Régions de la Guadeloupe, de la Martinique, de la Guyane et de la Réunion - Taxe spéciale de consommation sur les carburants Art. 266 quater du Code des douanes - Taxe due par les entreprises de transport public aérien et maritime sur les passagers embarqués Art. 285 ter du Code des douanes - Droits assimilés au droit d'octroi de mer sur les rhums et spiritueux à base d'alcool de cru Art. L 4434-1 du Code général des collectivités territoriales et lois n° 63-778 du 31/07/63 et n° 72-1147 du 23/12/72 | Exécution Description 2020 - Droit annuel de francisation et de navigation en Corse; droit de passeport en Corse 4 470 Art. 222 à 226 et 238 à 240 du Code des douanes - Droit de consommation sur les tabacs dans les DOM 125 799 Art. 268 du Code des douanes et art. 575 E bis du CGI - Taxe due par les entreprises de transport public aérien et maritime 22 537 Art.1599 vicies du CGI › 6 679 302 2 830 2 091 291 250 583 4 334 598 › Néant › 49 156 49 156 Néant › 530 464 501 917 25 045 3 502 | (recettes nettes en milliers d'euros) Prévision Prévision 2021 2022 4 470 4 470 125 799 125 799 22 537 22 537 › 6 679 302 2 830 2 091 291 250 583 4 334 598 › Néant › 49 156 49 156 Néant › 530 464 501 917 25 045 3 502 | (recettes nettes en milliers d'euros) Prévision Prévision 2021 2022 4 470 4 470 125 799 125 799 22 537 22 537 › 6 679 302 2 830 2 091 291 250 583 4 334 598 › Néant › 49 156 49 156 Néant › 530 464 501 917 25 045 3 502 |
@@ -5934,7 +5784,6 @@ Art. 28 de la LFR-IV 2010 et art. L.331-35 et suiv. du Code de l'urbanisme
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2022 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 173 -->
 
 <!-- tableau id=p173-t118 pages=173 -->
 | Description - TA-CVAE - Taxe additionnelle à la cotisation sur la valeur ajoutée des entreprises pour frais de chambres de commerce et d'industrie de région Art. 1600 (III) du CGI - TA-CFE - fraction CCI-R de la Taxe additionnelle à la cotisation foncière des entreprises pour frais de chambres de commerce et d’industrie de région Art. 1600 (I et II) du CGI (modifié par l'art. 9 de la loi n° 2010-853 de refonte du réseau consulaire) | Exécution 2020 255 117 588 149 | (recettes nettes en milliers d'euros) Prévision Prévision 2021 2022 241 117 233 000 400 149 270 095 | (recettes nettes en milliers d'euros) Prévision Prévision 2021 2022 241 117 233 000 400 149 270 095 |
@@ -5958,7 +5807,6 @@ Art. 28 de la LFR-IV 2010 et art. L.331-35 et suiv. du Code de l'urbanisme
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2022 -->
 
 <!-- tableau id=p174-t118 pages=174 -->
 | Description - PEFPC : Participation au financement de la formation des professions non salariées (Artistes auteurs) correspondant au minimum à 0,1 % au du montant annuel du plafond de la SS Art. L. 6331-65 du code du travail et suivant - PEFPC : Participation au financement de la formation des intermittents correspondant au minimum à 2 % des rémunérations versées Art. L. 6331-55 du code du travail et suivant | Exécution 2020 10 376 30 246 | (recettes nettes en milliers d'euros) Prévision Prévision 2021 2022 10 376 10 376 30 246 30 246 | (recettes nettes en milliers d'euros) Prévision Prévision 2021 2022 10 376 10 376 30 246 30 246 |
@@ -5980,7 +5828,6 @@ Art. 28 de la LFR-IV 2010 et art. L.331-35 et suiv. du Code de l'urbanisme
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2022 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 175 -->
 
 <!-- tableau id=p175-t118 pages=175 -->
 | (recettes nettes en milliers d'euros) Exécution Prévision Prévision Description 2020 2021 2022 PEFPC : Participation au financement de la formation des professions non salariées (Entreprises du Vivant, agriculture) correspondant à 0,15 % du montant annuel du plafond de la SS Art. L. 6331-53 du Code du travail (agrément conjoint travail et pêche) | (recettes nettes en milliers d'euros) Exécution Prévision Prévision Description 2020 2021 2022 PEFPC : Participation au financement de la formation des professions non salariées (Entreprises du Vivant, agriculture) correspondant à 0,15 % du montant annuel du plafond de la SS Art. L. 6331-53 du Code du travail (agrément conjoint travail et pêche) | (recettes nettes en milliers d'euros) Exécution Prévision Prévision Description 2020 2021 2022 PEFPC : Participation au financement de la formation des professions non salariées (Entreprises du Vivant, agriculture) correspondant à 0,15 % du montant annuel du plafond de la SS Art. L. 6331-53 du Code du travail (agrément conjoint travail et pêche) | (recettes nettes en milliers d'euros) Exécution Prévision Prévision Description 2020 2021 2022 PEFPC : Participation au financement de la formation des professions non salariées (Entreprises du Vivant, agriculture) correspondant à 0,15 % du montant annuel du plafond de la SS Art. L. 6331-53 du Code du travail (agrément conjoint travail et pêche) |
@@ -6002,7 +5849,6 @@ Art. 28 de la LFR-IV 2010 et art. L.331-35 et suiv. du Code de l'urbanisme
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2022 -->
 
 <!-- tableau id=p176-t118 pages=176 -->
 | (recettes nettes en milliers d'euros) Exécution Prévision Prévision Description 2020 2021 2022 Taxe pour le développement des industries des matériaux de construction regroupant les industries du béton, de la terre cuite et des roches ornementales et de construction Art. 71 F de la LFR 2003 | (recettes nettes en milliers d'euros) Exécution Prévision Prévision Description 2020 2021 2022 Taxe pour le développement des industries des matériaux de construction regroupant les industries du béton, de la terre cuite et des roches ornementales et de construction Art. 71 F de la LFR 2003 | (recettes nettes en milliers d'euros) Exécution Prévision Prévision Description 2020 2021 2022 Taxe pour le développement des industries des matériaux de construction regroupant les industries du béton, de la terre cuite et des roches ornementales et de construction Art. 71 F de la LFR 2003 | (recettes nettes en milliers d'euros) Exécution Prévision Prévision Description 2020 2021 2022 Taxe pour le développement des industries des matériaux de construction regroupant les industries du béton, de la terre cuite et des roches ornementales et de construction Art. 71 F de la LFR 2003 |
@@ -6024,7 +5870,6 @@ Art. 28 de la LFR-IV 2010 et art. L.331-35 et suiv. du Code de l'urbanisme
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2022 Produit des impôts affectés à des personnes morales autres que l’État TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 177 -->
 
 <!-- tableau id=p177-t118 pages=177 -->
 | Description | Exécution 2020 | (recettes nettes Prévision 2021 | en milliers d'euros) Prévision 2022 |
@@ -6046,7 +5891,6 @@ Art. 28 de la LFR-IV 2010 et art. L.331-35 et suiv. du Code de l'urbanisme
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2022 -->
 
 <!-- tableau id=p178-t118 pages=178 -->
 | (recettes nettes en milliers d'euros) Exécution Prévision Prévision Description 2020 2021 2022 Taxes spéciales d'équipement Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du CGI et art. L321-1 et L324-1 du Code de l'urbanisme | (recettes nettes en milliers d'euros) Exécution Prévision Prévision Description 2020 2021 2022 Taxes spéciales d'équipement Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du CGI et art. L321-1 et L324-1 du Code de l'urbanisme | (recettes nettes en milliers d'euros) Exécution Prévision Prévision Description 2020 2021 2022 Taxes spéciales d'équipement Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du CGI et art. L321-1 et L324-1 du Code de l'urbanisme | (recettes nettes en milliers d'euros) Exécution Prévision Prévision Description 2020 2021 2022 Taxes spéciales d'équipement Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du CGI et art. L321-1 et L324-1 du Code de l'urbanisme |
@@ -6061,7 +5905,6 @@ Art. 28 de la LFR-IV 2010 et art. L.331-35 et suiv. du Code de l'urbanisme
 # Mesures fiscales adoptées depuis le dépôt du précédent PLF
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Mesures fiscales adoptées depuis le dépôt du précédent PLF Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2022 -->
 
 <!-- tableau id=p180-t136 pages=180 -->
 - **Unité** : (en milliers d'euros)
@@ -6091,7 +5934,6 @@ Art. 28 de la LFR-IV 2010 et art. L.331-35 et suiv. du Code de l'urbanisme
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2022 Mesures fiscales adoptées depuis le dépôt du précédent PLF TAXES AFFECTÉES PAR BÉNÉFICIAIRE Voies et Moyens I 181 -->
 
 <!-- tableau id=p181-t120 pages=181 -->
 | Impôt/Loi/Mesure fiscale | 2022 (en milliers d'euros) |

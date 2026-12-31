@@ -57,7 +57,6 @@ ANNUEL ANNUEL ANNUEL ANNUEL 2013 2013 2013 2013 Tome II
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - 4 - Le complexe Cap’ Découverte à Carmaux (Tarn) : un lourd déficit chronique, une indispensable réduction des activités commerciales .......... 521 — p. 531
@@ -82,7 +81,6 @@ Ce tome II s’ouvre, comme les deux éditions précédentes, sur la présentati
 Dix-huit cas sont ensuite détaillés. Ils sont classés en trois catégories en fonction du degré de mise en œuvre des recommandations précédemment formulées. Comme dans la sélection des sujets traités dans le tome I, la place du secteur public local a été étoffée, avec sept cas examinés sur dix-huit, soit près de 40 %.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Chacune des trois catégories est désormais matérialisée par une couleur :
 
@@ -191,7 +189,6 @@ Le suivi assuré par la Cour a deux effets principaux :
 administrations et les organismes contrôlés doivent rendre compte à la Cour de la mise en œuvre des recommandations qu’elle a formulées ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 − en second lieu, au sein même de la Cour, il contribue à
 
@@ -242,7 +239,6 @@ Le fort accroissement du nombre des recommandations suivies (1213 en 2012 contre
 Au total, l’indicateur 2012 révèle surtout une stabilité du taux des suites constatées pour les trois dernières années (2010-2012), dans une fourchette de 70 %-72 %.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ##### 5 - Un éclairage particulier : les effets des recommandations formulées en 2011 pour deux catégories de travaux
 
@@ -319,7 +315,6 @@ Le service de santé des armées a adopté un projet de modernisation présenté
 Dans son rapport de 2010, la Cour avait relevé que la formation militaire des praticiens du service de santé des armées était insuffisante.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Elle ne représentait qu’environ 4 % de la formation dispensée aux praticiens militaires. En y ajoutant certaines formations médico-militaires et des cours de langue, cette part ne dépassait pas 8 %.
 
@@ -364,7 +359,6 @@ Le service de santé des armées a redéfini sa politique en la matière. En app
 Les conditions particulières du déploiement en Afghanistan, en particulier la participation de très petits groupes de soldats aux opérations aux côtés des forces afghanes, avaient mis en évidence la nécessité de disposer, en plus des médecins et infirmiers des forces, de militaires, notamment les auxiliaires sanitaires, formés aux techniques du secourisme au combat. Afin de mieux préparer ces personnels dits « périmédicaux » à faire face aux urgences vitales, le service de santé des armées a mis en place en février 2009 une formation d’« aptitude de sauvetage au combat » de niveau 22. La Cour recommandait de poursuivre et d’élargir les efforts de formation.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 L’objectif de former 150 auxiliaires sanitaires par an a été atteint sur la période 2009-2012 et la cible initiale de 600 personnels formés a été atteinte avant l’échéance de quatre ans.
 
@@ -395,7 +389,6 @@ Un plan d’actions « troubles psychiques post-traumatiques dans les armées 20
 La complémentarité entre psychologues des armées et psychiatres du service de santé reste cependant à définir précisément. Les premiers, présents en permanence sur les théâtres d’opérations, notamment en Afghanistan, sont chargés du soutien psycho-social, tourné vers le groupe et l’environnement des militaires. De leur côté, les psychiatres du service de santé sont chargés du soutien médico-psychologique, tourné vers l'individu, qui permet le dépistage de troubles et la mise en œuvre de soins appropriés. Ils consultent dans les hôpitaux militaires de métropole mais peuvent aussi être prépositionnés (Afghanistan, Djibouti) ou envoyés ponctuellement sur le terrain. Dans ce dernier cas, il peut en résulter une confusion avec les psychologues des armées tant que les modes d’intervention des différents acteurs ne seront pas clairement définis. Une des orientations du plan d’actions de 2011 vise précisément à remédier à cette insuffisance.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### B - Une coopération avec les alliés encore modeste
 
@@ -434,7 +427,6 @@ En 2011, l’aide médicale aux populations représentait 35 % des consultations
 [^6]: 6 Il s’agit de la recommandation relative aux deux heures avant l’arrivée en structure chirurgicale. En l’absence même de données, le service de santé des armées considère que la première recommandation de l’OTAN est structurellement satisfaite par la formation de « sauvetage au combat » mise en place depuis 2008.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ## III - La réforme de la médecine d’unité a été
 
@@ -473,7 +465,6 @@ Le nombre de jours consacrés à la médecine de soins est très faible : 3,4 jo
 La réorganisation a été l’occasion d’améliorer la répartition géographique du soutien médical de la gendarmerie, qui représente environ un tiers des effectifs soutenus par le service. Une délégation de gestion cadre entre l’état-major des armées et la direction générale de la gendarmerie nationale devait fixer la contribution de la gendarmerie, rattachée au ministère de l’Intérieur depuis trois ans, au financement du service de santé. Ce document n’est toujours pas signé.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Enfin, la Cour avait constaté en 2010 que les implantations du service de santé outre-mer et à l’étranger étaient surdimensionnées en personnels administratifs et médicaux, dans des proportions que le soutien aux familles des militaires8 n’expliquait pas. Entre 2010 et 2012, les effectifs des directions interarmées du service de santé ont diminué de près de 8 % et le nombre de médecins militaires de 13 %. Cependant, le nombre de militaires à soutenir a décru dans des proportions comparables, si bien que le ratio de soutien n’a que peu évolué.
 
@@ -508,7 +499,6 @@ Un tel mécanisme de facturation forfaitaire répondrait en partie à l’object
 [^9]: 9 Cette caisse représente l’enjeu financier le plus important car elle prend en charge les dépenses des militaires (87 % des consultations et 79 % des actes infirmiers hors service) et d’une partie de leurs ayants-droit.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ## IV - Les neuf hôpitaux militaires ont réduit leur déficit et resserré leurs liens avec le système civil de
 
@@ -551,7 +541,6 @@ Les produits proviennent à 85 % de l’activité de soins au profit de patients
 [^11]: 11 Pour les soins de suite, la réadaptation et la psychiatrie, le service de santé précise que l’écart par rapport aux objectifs est volontaire, dans la mesure où ces activités restent en sous dotation globale contrairement aux prévisions.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les autres produits (15 % du total) correspondent à la valorisation des prestations des hôpitaux en direction du ministère de la défense (soins aux armées, conseil au commandement, enseignement). Ces « produits régaliens » ne sont pas des recettes versées par le budget du ministère de la défense ; ils ne sont calculés que pour pouvoir déterminer le déficit des hôpitaux militaires. Ils sont eux aussi en augmentation depuis 2009 (+ 31 M€), année où ils étaient particulièrement faibles.
 
@@ -596,7 +585,6 @@ Dès 2011, des mutualisations ont été recherchées avec l’union des groupeme
 Les achats non spécifiques devaient être transférés en janvier 2012 aux autres pouvoirs adjudicateurs métiers du ministère. Cependant, l’incapacité de ces entités à fournir des informations comptables fiables et complètes a conduit les hôpitaux militaires à ne transférer que très peu de segments d’achat (le gardiennage et les espaces verts soit 2 M€).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les hôpitaux militaires ont, par ailleurs, mis en commun entre eux certaines activités (stérilisation, laboratoires de biologie clinique).
 
@@ -648,7 +636,6 @@ Depuis 2010, la concertation entre le service de santé des armées et le minist
 Au niveau national, le ministre de la défense et le ministre chargé de la santé ont adopté l’arrêté du 25 juin 2010 qui précise les capacités, les activités de soins, les équipements et les missions d’intérêt général prises en charge par les hôpitaux militaires. La préparation de cet arrêté a été réalisée conjointement par le service de santé et la direction générale de l’offre de soins (DGOS) du ministère de la santé, après consultation des six agences régionales de santé (ARS) concernées. L’arrêté devant être mise à jour tous les deux ans, le projet d’arrêté pour 2012 a de même fait l’objet d’une consultation réciproque. Par ailleurs, la volonté de coopération a été réaffirmée dans une lettre adressée par le ministre de la défense au ministre de la santé le 22 juin 2011. A la suite de cet échange, un officier de liaison du service de santé a été affecté à la DGOS en septembre 2012.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 En ce qui concerne les relations locales entre le service et le ministère de la santé, une directive du service de santé du 17 janvier 2011 encourage mais encadre fortement les relations entre hôpitaux militaires et ARS.
 
@@ -677,7 +664,6 @@ Si l’impulsion politique donnée par la direction centrale du service vise eff
 Les projets de coopération ou partenariat sont nombreux et les modalités financières de collaboration assez précises, mais rares sont les chiffrages des économies réalisables ou les estimations du supplément de recettes générées. Par ailleurs, certains projets ne sont en réalité que la reprise, sous une forme différente, de coopérations antérieures.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les deux projets de groupements sanitaires les plus avancés ont été signés entre l’hôpital du Val-de-Grâce et le groupement hospitalier Cochin en décembre 2011, d’une part, et entre l’hôpital Robert Picqué de Bordeaux et la maison de santé protestante Bagatelle en mai 2012, d’autre part.
 
@@ -718,7 +704,6 @@ Les efforts pour réduire le déséquilibre financier des hôpitaux marquent, to
 La Cour invite le service de santé à rationaliser et à spécialiser ses structures tout en augmentant l’activité médicale qui constitue son cœur de métier. Des progrès sont encore possibles en matière de coopération avec les acteurs du système civil de santé et passent notamment par une plus grande liberté d’action laissée, au niveau local, aux hôpitaux militaires.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 La Cour formule les recommandations suivantes :
 
@@ -735,7 +720,6 @@ La Cour formule les recommandations suivantes :
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 REPONSE DE LA MINISTRE DES AFFAIRES SOCIALES
 
@@ -764,7 +748,6 @@ La médecine militaire sera réformée dans ses deux composantes que sont la mé
 Une approche plurielle, aux niveaux national, régional et local, permettra de mieux inscrire l’action du SSA dans les politiques de santé publique. Une concertation et une collaboration plus étroites, concrétisées par des partenariats solides, représenteront pour le SSA de réels avantages en termes de qualité du service rendu, d’attractivité et d’efficience. Ces retombées dépassent largement le cadre hospitalier par l’impact qu’elles peuvent avoir sur le soutien des forces, particulièrement au travers du parcours de soins des militaires et de tous les membres de la communauté de défense. La mission opérationnelle spécifique au profit des forces devant être sanctuarisée, il conviendra de définir avec précision le cadre permettant au SSA de la remplir pleinement. Ce rapprochement concerté, grâce auquel ce service devient un acteur à part entière des politiques de santé publique, traduit une nouvelle conception du soutien des forces associant ministère de la défense, ministère de la santé et société civile. Ce nouveau modèle fait ainsi entrer pleinement dans la défense et la sécurité nationale l’ensemble des acteurs de la santé, prêts à répondre de façon organisée et coordonnée à une crise sanitaire, grâce à des coopérations étroites au quotidien.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Une nouvelle dynamique de transformation du service sera impulsée en faisant porter l’effort d’une part sur les systèmes d’information nécessaires non seulement au suivi des activités mais également à la qualité de leur réalisation, d’autre part sur la formation, dont l’axe opérationnel sera valorisé et le dispositif densifié, et en troisième lieu, sur la gouvernance qui respectera les principes de simplification, de délégation, de décloisonnement et de responsabilisation.
 
@@ -807,7 +790,6 @@ Lors de son précédent contrôle (période 1995-2005), la Cour avait été part
 [^13]: 13 Equivalent vingt pieds (unité de mesure internationale).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 A l’occasion d’un nouveau contrôle (période 2006-2011), la Cour a pu dresser un bilan des actions entreprises par le port, mais aussi d’en apprécier, en partie, les résultats.
 
@@ -906,7 +888,6 @@ Enfin, le port autonome de la Guadeloupe est particulièrement présent dans le 
 [^14]: 14 La croisière basée consiste à rattacher des bâtiments de croisière à un port, point de départ (voire d’arrivée) de l’excursion maritime. La croisière de transit correspond aux escales effectuées par les paquebots pour permettre aux passagers de visiter l’île et aux équipages de reconditionner les navires.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ##### 2 - Une activité essentiellement portée par le marché guadeloupéen
 
@@ -979,7 +960,6 @@ L’activité portuaire est surtout portée par la marchandise conteneurisée. H
 L’évolution du trafic de vrac solide est assez irrégulière. Depuis 2004, ce trafic ne constitue plus l’activité principale du port. Les mouvements à la hausse ou à la baisse sont liés à l’activité économique de l’île. Ainsi, en matière d’importations, les besoins en engrais (production agricole) et en charbon (production d’électricité) sont très fluctuants. L’effondrement de la construction pèse sur l’activité portuaire. En ce qui concerne les exportations, le trafic de sable local connaît de grandes variations, souvent dues à des problèmes d’extraction ou à la disponibilité des barges. La production sucrière connaît également des difficultés.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le trafic de vrac liquide est constitué à plus de 98 % de produits pétroliers raffinés destinés à la consommation guadeloupéenne (société SARA), au fonctionnement d’une centrale au fuel d’EDF et à la réexportation vers la Guyane.
 
@@ -1053,7 +1033,6 @@ S’agissant du transbordement, le port a perçu les enjeux liés à cette activ
 Ces deux activités restent toutefois soumises au facteur concurrentiel, ainsi qu’aux soubresauts locaux, tout mouvement social d’ampleur pouvant rapidement et durablement entraîner la désaffection des opérateurs et des touristes.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### 2 - La forte concurrence dans la Caraïbe
 
@@ -1092,7 +1071,6 @@ La moyenne des investissements réalisés, de 2006 à 2011, s’établit aux env
 Les investissements enregistrent quelques décalages avec les prévisions et présentent aussi certaines disparités entre les années, la tendance à vouloir maîtriser le volume des investissements ayant été régulièrement rappelée par le contrôle financier dans un contexte d’incertitude économique. Ainsi, l’année 2011, avec 7,8 M€, enregistre presque trois fois moins d’investissements que l’année 2008, avec 21,4 M€. Il importe donc de mieux cerner les besoins d’investissements d’autant plus que le grand projet de port risque de les faire changer d’échelle.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Le projet d’entreprise 2009-2015 fait apparaître une rupture. A partir de 2013, le programme pluriannuel d’investissements intègre de nouvelles dépenses beaucoup plus élevées qui concernent essentiellement le grand projet de port et certains projets en réflexion (aménagement de la base yachts et nautisme). La nature du financement changera radicalement après 2012. Les investissements qui étaient jusqu’à présent majoritairement financés sur fonds propres du port le seront désormais majoritairement par l’emprunt.
 
@@ -1139,7 +1117,6 @@ Dès son entrée en fonction, en avril 2008, et à l’incitation du président 
 Il en est résulté que si la position géographique de Pointe-à-Pitre est moins satisfaisante que celle d’autres ports de la région quand on ne considère qu’un seul des critères (déviation pour les routes Est-Ouest ou Nord-Sud), elle représente, en revanche, l’un des meilleurs compromis sur la base des deux critères pris ensemble. Les faiblesses du port se situent davantage dans le champ social (fiabilité, coût de la main d’œuvre).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Un débat public a ensuite été ouvert à partir d’une réponse du port au nouveau défi régional. Il a été proposé de construire un autre terminal à conteneurs, vis-à-vis du terminal existant de Jarry, capable d’accueillir des navires de 6 500 EVP (au lieu de 2 500 EVP) et de porter les capacités actuelles de stockage de 300 000 EVP à 800 000 EVP.
 
@@ -1184,7 +1161,6 @@ Lors de son précédent contrôle, la Cour avait constaté l’absence de réuni
 En revanche, plusieurs changements sont intervenus à la tête du port, avec notamment l’absence de directeur général pendant treize mois (mars 2007 – avril 2008). Si la suppléance n’a pas posé de difficultés majeures, cette situation a retardé d‘autant l’élaboration de la stratégie du port autonome. Les chantiers et projets les plus structurants n’ont pu être menés qu’à partir de 2008.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ### B - Des avancées de gestion à poursuivre
 
@@ -1235,7 +1211,6 @@ Le dernier conflit social majeur qu’ait connu le port autonome remonte à 2004
 Ayant sensibilisé ses interlocuteurs aux conséquences d’un mouvement social interne d’ampleur, la direction a obtenu, des organisations syndicales, la signature, en mai 2011, d’un protocole d’accord pour une organisation du travail fiable et de qualité pour les agents postés (dispositif d’alerte sociale, service garanti aux clients, organisation du travail en transbordement ou encore mise en œuvre, si nécessaire, d’un régime d’astreinte et d’un fonctionnement permettant un travail en continu 24 heures sur 24). Ce protocole, aux mesures expérimentales, comporte une contrepartie financière (1 800 € par an par agent).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Par ailleurs, l’absentéisme (congés hors longue maladie) a été divisé par deux entre 2008 et 2009, et poursuit sa tendance à la baisse Aucun nouveau dispositif spécifique n’ayant été mis en œuvre (la prime d’assiduité existe depuis 1975), cette évolution est à mettre au crédit de l’équipe dirigeante et des actions entreprises pour sensibiliser les agents aux attentes des clients en matière de fiabilité.
 
@@ -1287,7 +1262,6 @@ Cette augmentation s’explique, en grande partie, par des mesures obligatoires 
 [^15]: 15 Ce ratio ne doit pas excéder trois.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Pour autant, certaines dépenses de fonctionnement doivent être davantage maîtrisées. Les frais de mission ont doublé, passant de 0,15 M€ à 0,3 M€. Les dépenses effectuées au titre des locations mobilières, hors portiques (0,68 M€), sont passées de 0,26 M€ à 0,4 M€. Elles concernent, notamment, la flotte de véhicules en location longue durée pour 20 000 € par mois et les photocopieurs pour 10 000 € par mois, mais également le local de la capitainerie au « World trade center » de Pointe-à-Pitre (87 492 € par an).
 
@@ -1332,7 +1306,6 @@ La majoration pour ancienneté est de plus en plus coûteuse pour le port, en ra
 [^16]: 16 Convention collective de l’Union des ports autonomes et des chambres de commerce et d'industrie maritimes (UPACCIM), devenue Union des ports de France (UPF).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 En plus du régime favorable de rémunération, certains agents ont pu bénéficier de pratiques contestables.
 
@@ -1378,7 +1351,6 @@ Au terme de son contrôle, la Cour recommande :
 <!-- /sommaire -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET
 
@@ -1413,7 +1385,6 @@ En effet, conformément aux préconisations de la Cour, et à l'instar de la ré
 Depuis le 1er janvier 2013, le port autonome de la Guadeloupe a désormais le statut d'un grand port maritime (GPM), aligné sur le modèle des grands ports maritimes métropolitains, statut acté par le décret n° 2012-1103 du 1er octobre 2012 pris pour l'application de la loi du
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 22 février 2012 portant réforme portuaire en Outre-mer et paru au JORF du 2 octobre 2012.
 
@@ -1440,7 +1411,6 @@ Il revient à l'État, en lien avec les directions générales de ces deux ports
 Telles sont les observations que nous souhaitions porter à votre connaissance.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 RÉPONSE DU MINISTRE DES OUTRE-MER
 
@@ -1483,7 +1453,6 @@ Si nous ne sous-estimons pas que l’évolution de la masse salariale du Port Au
 Par contre, nous savons qu’à périmètre comparable, nos dépenses de fonctionnement ont été fortement réduites (- 20 %) et cela a pu être vérifié et constaté par notre Conseil d’Administration chaque année au titre du suivi de notre Plan d’Entreprise.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Les dépenses supplémentaires observées par la Cour (études, locations, missions, formations…) n’étant que le reflet normal, logique et conjoncturel d’un port bouleversant son fonctionnement, ses habitudes et mettant en œuvre une stratégie nouvelle et ambitieuse.
 
@@ -1508,7 +1477,6 @@ Le suivi annuel de l’application du plan de redressement établi sur une duré
 [^17]: 17 Dont la validité a été confirmée par le Conseil d’État.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Ce redressement, largement imputable aux efforts supplémentaires demandés aux contribuables d’Hénin-Beaumont, reste précaire.
 
@@ -1547,7 +1515,6 @@ En 2008, le déficit des comptes était imputable à la section de fonctionnemen
 Ainsi, la part des charges de personnel dans les dépenses de fonctionnement, particulièrement importante en 2009 (63,1 %) a pu revenir au niveau de la moyenne des communes comparables (53,7 %), conformément à l’objectif du plan de redressement. Cela a permis de faire face à l’augmentation des charges financières, liée à l’existence d’emprunts structurés à barrière de change Euro/Franc suisse, sans remettre en cause le redressement opéré.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 La seule réduction des charges, aussi énergique fût-elle, ne suffisait cependant pas à rétablir l’équilibre des comptes. Le plan de redressement avait donc prévu une augmentation conséquente de la pression fiscale. Ainsi les taux d’imposition ont-ils augmenté de 19,80 %, entre 2007 et 2009.
 
@@ -1582,7 +1549,6 @@ La pérennité de ce redressement dépendra de la prudence avec laquelle la coll
 La Cour rappelle les recommandations formulées dans l’avis de la chambre régionale des comptes du 2 août 2012 et invite  la commune à :
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 \1. veiller à la maîtrise des dépenses de fonctionnement et plus particulièrement de celles relatives aux participations et subventions ; 2. s’assurer que la politique fiscale de la collectivité reste à l’avenir compatible avec un équilibre durable des comptes ; 3. mener une politique d’investissement réaliste, adaptée aux possibilités effectives de mobilisation des financements, dans le cadre d’une maîtrise de l’endettement ; 4. poursuivre les efforts entrepris pour améliorer la gestion et la fiabilité des comptes.
 
@@ -1610,7 +1576,6 @@ La Cour rappelle donc sa recommandation de modifier les dispositions du code gé
 Ancien Maire d’Hénin-Beaumont
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 RÉPONSE DU MINISTRE DE L’INTÉRIEUR
 
@@ -1639,7 +1604,6 @@ Vous indiquez que les préconisations formulées par la Cour dans ses précéden
 Le Gouvernement examine la possibilité d'insérer des dispositions en ce sens dans le projet de loi de décentralisation et de réforme de l'action publique actuellement soumis à la concertation et qui sera prochainement examiné par le Parlement.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 RÉPONSE DU PRÉFET DU PAS-DE-CALAIS
 
@@ -1668,7 +1632,6 @@ Mais la forte détérioration de la situation financière a été facilitée par
 Fort de cette expérience, si j’avais à faire valoir une recommandation, elle consisterait à renforcer le niveau d’information des élus lors du débat d’orientations budgétaires qui devrait répondre aux mêmes exigences que l’information sur l’état de la dette. Une analyse prospective de l’autofinancement, de la politique fiscale et de la stratégie d’investissement devrait figurer sous la forme d’un dossier support dont le contenu serait fixé réglementairement pour permettre la tenue du débat.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Le respect de ces pratiques rendrait moins aisé de masquer la dégradation financière à l’assemblée délibérante et permettrait à cette dernière d’exercer pleinement ses prérogatives sans attendre la saisine de la chambre des comptes par le Préfet.
 
@@ -1719,7 +1682,6 @@ les entreprises restait à un niveau insuffisant, en raison notamment de la faib
 [^19]: 19 Cf. Cour des comptes, Rapport public thématique : La formation professionnelle tout au long de la vie. Octobre 2008, p. 70 et suivantes.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 La Cour faisait donc des recommandations pour corriger ces dysfonctionnements : diminution drastique du nombre des OPCA, création de structures propres à mobiliser et à orienter l’effort de formation vers les salariés les moins qualifiés. Elle ajoutait qu’à défaut de progrès significatif dans ce sens, « la question se poserait de façon pressante de transférer la collecte des fonds de la formation professionnelle (…) à un organisme unique, voire aux URSSAF ».
 
@@ -1764,7 +1726,6 @@ Pour les sommes dues au titre du plan de formation, l’obligation légale corre
 [^20]: 20 Ces organismes sont les OPACIF (organismes paritaires agréés au titre du CIF), constitués des FONGECIF (fonds de gestion des CIF), organisés sur une base territoriale, et des AGECIF, qui gèrent la collecte des fonds du CIF au niveau d’une entreprise. Il est à noter que certains OPCA sont également agréés au titre du CIF. 21 Le plan de formation est un document qui recense l’ensemble des actions de formations prévues par un employeur au bénéfice de ses salariés. Ces actions peuvent avoir pour objets une adaptation au poste de travail, l’évolution ou le maintien d’un salarié dans l’emploi ou le développement des compétences. 22 Les sommes collectées au titre de la professionnalisation financent des actions de formation en alternance, notamment dans le cadre du « contrat de profession-nalisation », des « périodes de professionnalisation » et du droit individuel à la formation (DIF).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 En pratique, la plupart des entreprises de plus de 10 salariés vont au-
 
@@ -1819,7 +1780,6 @@ du 20 septembre 2011 à 7,4 % du montant global de la collecte. Cette part globa
 « conventions d’objectifs et de moyens » (COM) passées entre l’Etat et chacun des OPCA, d’individualiser à l’intérieur de ce 25 Arrêté du 4 janvier 1996 relatif au plafonnement des frais de gestion et d’information des organismes collecteurs agréés au titre des articles L. 952-1, L. 953-1, L. 961-9 du code du travail et de l’article 30 de la loi de finances pour 1985.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 plafond global un niveau de frais alloué à chaque organisme au vu d’éléments objectivés (typologie des adhérents, performance de gestion, volume d’activité). Ces conventions prévoient, par ailleurs, la production d’indicateurs de gestion permettant aux services de l’État de suivre l’activité de chaque collecteur. Les conventions d’objectifs et de moyens conclues en 2012 ont vu leur objet limité à la question des frais de gestion. Rien pourtant dans la loi du 24 novembre 2009 n’interdit que ces conventions comportent des dispositions plus ambitieuses, relatives notamment aux types de formations financées ou aux publics visés.
 
@@ -1864,7 +1824,6 @@ Résultant de l’accord national interprofessionnel du 7 janvier 2009 et de la 
 [^26]: 26 Aucun cahier des charges destiné à arrêter les fonctionnalités et les caractéristiques techniques de cet outil n’a été élaboré à ce jour.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Comme ce dernier, il est chargé d’une mission de péréquation financière consistant à opérer une redistribution des ressources entre les OPCA en fonction notamment de leurs besoins de financement. Il reçoit, en outre, une mission nouvelle de sécurisation des parcours professionnels consistant à orienter l’effort de formation professionnelle vers les salariés les moins qualifiés ou les plus fragiles ainsi que vers les demandeurs d’emploi. Pour cela, il a la faculté de financer des actions de formation ciblées sur des publics prioritaires et cofinancées par les OPCA, l’Etat ainsi que d’autres partenaires dont les régions.
 
@@ -1897,7 +1856,6 @@ En augmentant les ressources du fonds paritaire de sécurisation des parcours pr
 [^27]: 27 Sous réserve de conditions de durée et d’accès à une qualification ou une certification.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ##### La péréquation au regard de la collecte totale au titre de la
 
@@ -1956,7 +1914,6 @@ Par ailleurs, alors que le FPSPP a notamment été créé dans le but de favoris
 [^28]: 28 Ces constats et les recommandations associées sont détaillés dans le Rapport public thématique de la Cour : le marché du travail : face à un chômage élevé, mieux cibler les politiques. Janvier 2013.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 Cette réforme du système de financement de la formation professionnelle reste toutefois inaboutie. Ainsi, les économies qui étaient attendues de la restructuration des OPCA et de la création des conventions d’objectifs et de moyens ne se sont pas réalisées. Au contraire, les frais de gestion des OPCA ont poursuivi leur hausse en 2012, limitant fortement la portée des mesures prises. L’écart avec les frais de gestion des URSSAF, loin de diminuer, a donc augmenté. Par ailleurs, la création du fonds paritaire de sécurisation des parcours professionnels (FPSPP) a été accompagnée de difficultés de démarrage qui ont restreint son efficacité.
 
@@ -1979,7 +1936,6 @@ La Cour formule les recommandations suivantes :
 <!-- /sommaire -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 RÉPONSE COMMUNE DU MINISTRE DU TRAVAIL, DE L’EMPLOI,
 
@@ -2024,7 +1980,6 @@ S’agissant du nouveau système de plafonnement des frais :
 Si ce nouveau système permet à la fois de pallier les déficiences du précédent (à savoir le dépassement des plafonds par les OPCA et une logique de moyens peu incitative aux économies) et de financer une offre de services davantage étoffée au profit des TPE-PME, la Cour des comptes pointe deux difficultés dans sa mise en œuvre : une augmentation des niveaux de frais entre 2010 et 2012 et un suivi complexe par l’Etat.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 En premier lieu, concernant les moyens alloués dans le cadre des COM, au vu de leur comparaison avec les frais exposés par les OPCA au titre l’année 2010 la Cour des comptes déplore une augmentation des frais de gestion de 14,6 M€, de 2010 à 2012 (soit une progression de 4,2 %).
 
@@ -2065,7 +2020,6 @@ Par ailleurs, dans le cadre du suivi des COM imposé par la réglementation, les
 Au vu de ces entretiens et du bilan de la mise en œuvre des COM, la prochaine génération pourrait être l’occasion de réinterroger la pertinence de certains indicateurs et d’envisager des ajustements.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 S’agissant des observations relatives au FPSPP
 
@@ -2098,7 +2052,6 @@ Le Gouvernement est pleinement conscient de cet enjeu. Aussi, dans le cadre des 
 En conclusion, je vous confirme que je resterai particulièrement attentif à la prise en compte de vos recommandations sur un sujet décisif pour 1'emploi et pour la compétitivité de notre pays, qui représente par ailleurs un enjeu financier de premier plan.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 RÉPONSE DU PRÉSIDENT DU FONDS PARITAIRE DE SÉCURISATION DES PARCOURS PROFESSIONNELS (FPSPP)
 
@@ -2137,7 +2090,6 @@ Le tableau fait apparaître une forte progression des décaissements du FPSPP en
 Enfin cela pose la question de la raison d’être de la mutualisation. Pour jouer pleinement son rôle, elle ne peut par principe bénéficier à tous les OPCA. La mutualisation permet de rendre disponibles des ressources pour des secteurs professionnels ou des territoires qui en ont besoin plus que d’autres. Il faut donc que des besoins existent et soient identifiés. La loi pose comme première condition pour bénéficier de la péréquation le besoin de financement et les règles de justification de ce besoin. Or, en 2012, sur 20 OPCA, 12 ne sont pas en besoin de financement, leurs ressources prévisionnelles excédant leurs emplois prévisionnels.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 2) Sur la fonction de financement de projets à stabiliser
 
@@ -2182,7 +2134,6 @@ Sur ce point, la réponse ayant été apportée par le CPNFP dans le cadre de sa
 Au niveau national, le Conseil national de la formation professionnelle tout au long de la vie (CNFPTLV) doit avoir les moyens de remplir pleinement son rôle de définition des orientations pluriannuelles et des priorités annuelles de la formation professionnelle, conformément à la loi orientation-formation de 2009. Les partenaires sociaux regrettent que le CNFPTLV n’ait pu pleinement jouer son rôle en cette période. Ils constatent que les textes réglementaires nécessaires à l’exercice de ces missions ont été publiés alors que les travaux d’élaboration des Contrats de Plan Régionaux de Développement de la Formation étaient déjà en cours dans de nombreuses régions.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 Il est utile, en particulier en période de crise, que soit identifiée une instance opérationnelle de concertation regroupant l’Etat, les conseils régionaux et les partenaires sociaux pour coordonner des actions tant au niveau national, que dans chacune des régions. Les partenaires sociaux notent que des progrès significatifs de coordination ont été enregistrés en 2008 et 2009.
 
@@ -2231,7 +2182,6 @@ Plus récemment, au début de l’automne 2012, plusieurs actions nouvelles ont 
 C’est dans ce contexte en forte évolution que la Cour a dressé un bilan de la réforme engagée en 2009 concernant les institutions de la PEEC (I), le réseau des collecteurs (II), l’évolution de l’emploi des fonds de la PEEC  et les perspectives financières (III).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 ###### Le 1 % logement et ses acteurs
 
@@ -2272,7 +2222,6 @@ Selon la direction générale du Trésor, les orientations de l’État récemme
 [^30]: 30 Il y avait 37 associés au début de 2012. Aux deux organisations patronales et aux cinq organisations de salariés représentatives au plan national s’ajoutaient trente collecteurs : 27 comités interprofessionnels du logement (CIL) et 3 chambres de commerce et d’industrie (CCI). Depuis l’été 2012, plus aucune chambre de commerce et d’industrie n’est collectrice du 1 % ni associée de l’UESL.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 ### B - L’ANPEEC, une agence désormais indépendante
 
@@ -2309,7 +2258,6 @@ Certes, la concertation annoncée a bien eu lieu sous l’égide de la direction
 La Cour souligne que cette nouvelle entité, pour jouer efficacement son rôle, devrait se voir conférer des prérogatives étendues en matière d’évaluation et d’études, comme en dispose actuellement l’ANPEEC.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 ### D - La dissolution des associations AEL et APELS
 
@@ -2344,7 +2292,6 @@ On comptait, en 2012, 22 comités actifs en métropole. Plus de la moitié de la
 Ayant contrôlé 17 comités interprofessionnels du logement sur 24, l’ANPEEC a établi fin 2011 un premier rapport de synthèse sur « les conditions et les conséquences des regroupements des collecteurs ». Il apparaît que très souvent les nouvelles entités consistent en une juxtaposition des anciennes, avec le risque de doublons et de surcoûts correspondants ; l’organisation reste dépendante des implantations territoriales préalables et se redéfinit peu par filière d’activité. Dans la majorité des cas, les traités de fusion  prévoient l’absence de licenciement économique, le maintien sur leur territoire des personnels des comités fusionnés, le maintien ou la compensation des avantages sociaux et la mise en place d’une gestion prévisionnelle des emplois et des carrières.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 Cette réorganisation a donné naissance en métropole à six grands groupes représentant 60 % de la collecte,  neuf CIL en collectant entre 2 % et 5 % et sept en collectant moins de 2 % chacun31.
 
@@ -2383,7 +2330,6 @@ L’UESL souligne toutefois que des actions ont été engagées par les comités
 [^32]: 32 Les données des années 2009 et 2010 ne sont définitives que pour environ 85 % de la collecte, en l’absence de données disponibles pour plusieurs collecteurs fusionnés. Des données provisoires ont été utilisées pour les organismes dont les données définitives n’étaient pas disponibles ; en l’absence de données provisoires, une estimation a été faite à partir des ratios des organismes à données définitives. 33 ANPEEC, Conditions et conséquences des regroupements des collecteurs, Synthèse, septembre 2011, p. 17.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 Selon une enquête réalisée par l’UESL auprès des CIL sur la base des comptes 2010 et 2011 et non entièrement comparable avec les données de l’ANPEEC, les coûts de gestion auraient déjà diminué de 4,5 % en 2011, mais la baisse du ratio « coûts de gestion/ressources annuelles » est plus modeste (- 1,6 %) en raison de la diminution de la collecte.
 
@@ -2416,7 +2362,6 @@ La  recommandation de l’UESL laisse subsister d’autres points faibles comme 
 Ce sont, toutefois, moins les rémunérations des dirigeants en activité que les conditions de leur départ, en retraite ou non, qui donnent lieu aux plus insistantes observations de l’Agence nationale pour la participation des employeurs à l’effort de construction (ANPEEC) et 34 Un groupe de travail a été chargé de proposer sur ce point une doctrine qui devait être fixée avant la fin de 2012.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 recommandations de l’Union des entreprises et des salariés pour le logement (UESL), et appellent une complète mise en ordre.
 
@@ -2459,7 +2404,6 @@ L’ANPEEC a demandé à tous les collecteurs d’établir une cartographie de l
 Une recommandation de l’UESL du 16 février 2010 a fait obligation aux CIL de constituer leur comité d’audit. C’est désormais le cas, tous ont tracé une cartographie de leurs risques et une présentation d’ensemble a été faite en 2012 au conseil de surveillance de l’UESL. Des informations devront être transmises chaque année au comité d’audit de l’UESL, la démarche de gestion des risques étant conduite de façon commune entre l’UESL, les CIL, l’association Foncière Logement (AFL)
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 et l’Association pour l’accès aux garanties locatives (APAGL)37. Le fonctionnement de l’ensemble du système sera  audité par l’ANPEEC.
 
@@ -2502,7 +2446,6 @@ Une première combinaison doit être  faite des comptes de l’UESL et des CIL s
 [^40]: 40 L'objet des comptes consolidés est de présenter la situation financière d'un ensemble d’entités, telles des sociétés, comme si celles-ci ne formaient qu'une seule et même entité. Les ensembles dont la cohésion ne résulte pas de liens de participation peuvent établir des comptes combinés afin de présenter les comptes de cet ensemble comme si celui-ci était formé d’une seule entité. 41 « Les CIL et les personnes morales constituant avec eux une communauté d’intérêts économiques, établissent et publient chaque année des comptes combinés, ainsi qu’un rapport sur la gestion du groupe, à la diligence du conseil d’administration du CIL ».
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 Des propositions devraient être faites, à l’été 2013, pour une combinaison des comptes de l’UESL, des groupes CIL et de l’Association Foncière Logement, avec certification par des commissaires aux comptes. Ces comptes combinés seraient publiés au printemps 2014.
 
@@ -2551,7 +2494,6 @@ L’évolution  la plus notable est la forte contraction des retours de prêts a
 En 2006, puis de nouveau en 2009, la Cour avait recommandé une évaluation de l’efficacité sociale  des différents emplois des fonds de la participation des employeurs à l’effort de construction (PEEC) afin de décider de leur maintien, de leur suppression ou de leur réorientation.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 En 2010, elle constatait que la description des emplois du 1 %, arrêtée par décret en application de la loi du 25 mars 2009, était désormais rendue publique, mettant ainsi fin à l’opacité des anciennes conventions. Elle relevait, toutefois, que les choix ne résultaient toujours pas d’une évaluation comparée de l’utilité des emplois, mais plutôt d’un compromis entre les acteurs.
 
@@ -2597,7 +2539,6 @@ Les emplois ont subi, comme les ressources, une érosion marquée (- 12 %) au co
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 Les concours aux personnes physiques - prêts comme subventions - ont ainsi baissé presque de moitié en quatre ans ; cette évolution est largement imputable aux  prêts travaux (300 M€ en 2009, 47 M€ en 2011).
 
@@ -2638,7 +2579,6 @@ Ces à-coups se retrouvent avec le prêt « pass-foncier »43 dont le flux annue
 [^42]: 42 Au 31 décembre 2010, les encours étaient évalués au minimum à 2 Md€. L’ANPEEC précise : « Le montant des encours du pass-travaux est probablement plus important car une fraction de ces prêts est a priori incluse dans le montant de 2 109 millions d’euros correspondant à d’anciens prêts Accession et à des aides non ventilées ». 43 Prêt à taux réduit à remboursement différé accordé sous forme de bail à construction pour le financement de l’acquisition ou de la construction d’un logement neuf affecté à la résidence principale. 44 N’étant pas remboursés avant une vingtaine d’années, ces prêts ont une incidence négative sur l’équilibre financier de la participation des employeurs à l’effort de construction (PEEC). 45 Prêt à taux réduit pour le financement de l’acquisition ou de la construction d’un logement affecté à la résidence principale. La durée du prêt n’excède pas 25 ans et le taux d’intérêt n’excède pas 3 %.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 Si les décisions les plus récentes répondent à un souci de mieux
 
@@ -2693,7 +2633,6 @@ Dans ce contexte dégradé, il a été convenu, par une lettre d’engagement mu
 Ce recours à l'emprunt, pour un nouvel effort de construction de logements sociaux, permettrait à l’État de le faire financer sans solliciter de moyens budgétaires, comme lorsque des agences  nationales - telles que l’Agence nationale pour la rénovation urbaine (ANRU) et l’Agence nationale de l’habitat (ANAH) - sont financées par Action Logement.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 Il s’agirait d’une débudgétisation, regrettable en tant que telle et, de surcroît, en l’espèce, appuyée sur un endettement d’Action Logement (ce qui n’est pas le cas pour l’ANRU ou l’ANAH). En outre, si cet endettement était utilisé afin de verser des  subventions,  cela pourrait fragiliser la situation financière d’Action Logement, qui n’aurait pas d’actif à inscrire à son bilan en contrepartie de sa dette, ni de produits pour la rembourser, sinon en  préemptant des ressources futures de la PEEC.
 
@@ -2757,7 +2696,6 @@ Pour l’État :
 Ministre de l’écologie, du développement durable et de l’énergie
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU MINISTRE DÉLÉGUÉ AUPRES DU MINISTRE DE
 
@@ -2784,7 +2722,6 @@ Dans la lettre d'engagement mutuel signée le 12 novembre 2012 entre l'Etat et l
 Ces financements permettront de lisser 1'effort complémentaire consenti par les partenaires sociaux de mobilisation d'1,5 milliard d'euros en faveur du logement social sur 2013-2015, sans déstabiliser la trésorerie d'Action Logement et sans remettre immédiatement en cause les autres emplois de la PEEC en faveur du logement.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 RÉPONSE DE LA MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET
 
@@ -2823,7 +2760,6 @@ L'ANPEEC a ainsi préconisé la tenue de comptes combinés établis pour chaque 
 L'obligation à la publication de comptes de groupe, qui ne peut résulter que d'une disposition législative, fera partie des sujets abordés dans le cadre de la concertation que j'engage avec les partenaires sociaux sur l'évolution de la PEEC à la suite de la signature le 12 novembre 2012 de la lettre d'engagement mutuel entre l'État et l'UESL.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 Des dispositions spécifiques relatives aux comptes combinés pourraient ainsi être introduites dans le prochain projet de loi relatif au logement et à l'urbanisme. Ces dispositions constituent toutefois un enjeu particulier dans un contexte marqué par les difficultés récurrentes des collecteurs à produire des balances comptables normées et fiabilisées sur des périmètres beaucoup plus restreints.
 
@@ -2854,7 +2790,6 @@ Enfin, la situation financière du réseau Action logement, quoique affectée pa
 Au-delà de la période triennale à venir, la lettre d'engagement mutuel consacre l'objectif de soutenabilité du modèle Action logement, qui constitue un axe majeur du dialogue entre l'État et l'UESL que j'ai ouvert sur sa mise en œuvre.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 REPONSE DU PRÉSIDENT DE L’AGENCE NATIONALE POUR
 
@@ -2903,7 +2838,6 @@ La Cour incite l’UESL à poursuivre la réforme du mouvement. Les Partenaires 
 - Redéfinir les relations avec l’Etat autour du retour à la contractualisation et à la parité des contributions.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 Dans cette perspective, le Conseil de surveillance du 3 décembre 2012 a déjà acté :
 
@@ -2964,7 +2898,6 @@ La Cour relevait que les dispositifs mis en place dans le contexte de l'urgence 
 Une nouvelle crise est intervenue à l’automne 2011 sans que les établissements de crédit précédemment soutenus aient fait appel à ces dispositifs. Toutefois, l’État a dû intervenir à l’automne 2012, sous forme d’octroi de garanties, en faveur de deux banques en difficulté déjà soutenues en 2008-2009, le Crédit immobilier de France et la Banque PSA Finance. Par ailleurs, le groupe Dexia a continué à bénéficier de soutiens, le dernier en date ayant pris la forme d’une augmentation de 48 Lettre du 6 février 2009 au Premier président de la Cour.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 capital souscrite par l’État français à hauteur environ de 2,6 Md€. Les soutiens à ce groupe feront l’objet ultérieurement d’un examen particulier par la Cour.
 
@@ -3001,7 +2934,6 @@ La Cour relevait que dès 2009 l’activité de la Société de prise de partici
 [^52]: 52 Deux arrêtés du 1er octobre 2010 ont porté le plafond par déposant et par établissement à 100 000€. Une contribution des banques de 270 M€ a financé le relèvement du plafond. 53 International Accounting Standards Board et Financial Accounting Standards Board.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 Le plan de soutien de 2008
 
@@ -3042,7 +2974,6 @@ Le conseil d’administration a examiné un rapport à cet effet en octobre 2010
 [^57]: 57 La valeur au bilan au 31 décembre 2009 était de 78,1 Md€, compte tenu des contrevaleurs en euros des emprunts en devises. 58 La provision pour charges est de 95 680 €.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 Aucune suite n’a été donnée à ce jour aux orientations arrêtées par le conseil d’administration s’agissant des groupes de travail et de l’élaboration d’un cahier des charges.
 
@@ -3091,7 +3022,6 @@ administrations publiques en recettes, dépenses et dettes au sens de Maastricht
 [^61]: 61 La valeur nette correspond au capital social (50 M€) majoré des résultats cumulés sur la période 2008-2011 (1,1 M€).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 − la comptabilité patrimoniale décrit les actifs et passifs au bilan
 
@@ -3152,7 +3082,6 @@ Il en résulte, comme expliqué plus haut au sujet du dividende complémentaire 
 Le bilan complet des concours aux établissements de crédit ne peut être dressé pour l’instant, en raison des engagements en faveur de Dexia qui concernent à la fois l’État et d’autres entités publiques ainsi que de l’octroi de garanties financières par l’État en faveur de deux établissements de crédit à partir de 2012.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 a) L’évolution des aides apportées à Dexia
 
@@ -3201,7 +3130,6 @@ Banque PSA Finance est la filiale bancaire du groupe PSA qui assure les prestati
 Une disposition a été inscrite dans la loi de finances rectificative de fin d’année 2012. L’État a décidé d’octroyer sa garantie sur des émissions obligataires de Banque PSA Finance, pour un montant maximum de 7 Md€ d’ici à fin 2016 en complément d’un effort des  banques créancières du groupe.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 Les modalités de garantie en faveur de PSA finance dans la loi de
 
@@ -3240,7 +3168,6 @@ L’État suit encore aujourd’hui, d’une part, l’évolution des encours de
 [^63]: 63 Les encours de crédit ont baissé au Royaume-Uni (- 7,4%), en Allemagne (- 1,8%) et en Espagne (- 4,2%) en 2009.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 ###### Le processus d’élaboration des reportings adressés à la direction
 
@@ -3285,7 +3212,6 @@ L’évolution des encours de prêts assortis de garanties constitue un indicate
 [^64]: 64 La distinction permettrait de connaître le volume des crédits de trésorerie distribué par le secteur bancaire aux collectivités territoriales et sa corrélation avec le volume des dépôts au Trésor qui ne sont pas rémunérés. 65 Les garanties revêtent plusieurs formes : la caution d’organismes spécialisés tels OSEO, la mise en gage de biens acquis par les entreprises et celle de biens détenus par les entrepreneurs individuels. 66 D’après le rapport annuel 2011 de l’établissement public industriel et commercial OSEO.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 Les reportings représentent donc un outil d’alerte et de dialogue avec le secteur bancaire indispensable pour assurer un pilotage précis du suivi du financement de l’économie. La nécessité de maintenir une offre de crédit adéquate en période de faible croissance incite à pérenniser ces suivis et à les adapter afin de permettre une connaissance plus fine de certains segments.
 
@@ -3336,7 +3262,6 @@ Concernant le financement des collectivités territoriales, une enveloppe except
 [^68]: 68 L’encours des prêts consacrés à ces emplois s’élevait à 118,4 Md€ fin 2011 sur un total de bilan de 234 Md€. 69 Elle est composée de deux tranches : 3 Md€ distribuées par la Caisse des dépôts et consignations et les établissements bancaires ; 2 Md€ par la seule Caisse. 70 Communiqué de presse de la fédération bancaire française du 20 février 2012.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 Dans le domaine du financement d’infrastructures durables, le Fonds d’épargne a engagé plus de 6 Md€ sur 11,5 Md€ d’enveloppes en cours à la fin de 2011.
 
@@ -3373,7 +3298,6 @@ Dans ses travaux précédents, la Cour indiquait que la réglementation relative
 Selon le contrôleur des rémunérations78, les nouvelles dispositions correspondent toutefois à un stade de la réflexion qui ne remet pas en cause la philosophie de base du système des rémunérations, toujours fondé sur des critères de performance et donc sur l'intéressement aux résultats obtenus des personnels en cause, dans des proportions qui restent 75 Les directeurs départementaux de la Banque de France sont les médiateurs locaux du crédit aux entreprises. 76 Le CIRI est compétent pour les entreprises de plus de 400 salariés tandis que les entreprises de moins de 400 salariés relèvent des comités départementaux d’examen des problèmes de financement des entreprises (CODEFI), équivalents locaux du CIRI, placés sous l’autorité du préfet. 77  Les 22 commissaires au redressement productif ont pour mission de soutenir les entreprises de moins de 400 salariés dans la résolution de leurs difficultés et d’animer une cellule régionale de veille et d'alerte précoce. 78 Mission de M. Camdessus, gouverneur honoraire de la Banque de France, dans le cadre de la convention SPPE signée par les établissements le 7 décembre 2009. La mission, temporaire, s'est limitée à la vérification des cent premières attributions de bonus au plan mondial par chaque établissement.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 substantielles. En outre, la concurrence dans l'emploi de ces professionnels se maintient entre les banques et rend malaisée toute modification des fondements du système.
 
@@ -3410,7 +3334,6 @@ En outre, les entreprises assujetties publient une fois par an les informations 
 [^83]: 83 Cet examen figure au rapport d’activité 2010 de l’Autorité de contrôle prudentiel, paru en 2011. 84 Règlement du comité de la réglementation bancaire et financière (CRBF) n° 97-02 du 21 février 1997, renforçant constamment les obligations des établissements assujettis.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 b) Des pouvoirs de portée contraignante
 
@@ -3459,7 +3382,6 @@ S’agissant du secteur bancaire, ce vote pourrait s’appliquer aussi aux envel
 La question des rémunérations a fait l'objet de réglementations dans la plupart des États. Des initiatives se sont poursuivies au plan international mais les actions entreprises n'ont guère eu d'effets tangibles.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 a) L’interprétation des réglementations, facteur d’inégalité de
 
@@ -3500,7 +3422,6 @@ Recommandations antérieures :
 \1. mettre effectivement en place une procédure de recouvrement dans l’hypothèse du défaut d’une banque (SFEF) ; 2. rendre plus lisibles les structures dédiées au traitement des entreprises en difficultés, aux plans local et national, en rapprochant la Médiation du crédit du comité interministériel de restructuration industrielle, des comités départementaux d’examen des problèmes de financement des entreprises, et des commissaires au redressement productif (direction générale du Trésor) ;
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 Recommandations nouvelles :
 
@@ -3519,7 +3440,6 @@ Recommandations nouvelles :
 <!-- /sommaire -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE
 
@@ -3544,7 +3464,6 @@ Cette situation ne doit cependant pas entraîner un relâchement du suivi de l'E
 Nous partageons par ailleurs pleinement la réflexion de la Cour sur la nécessaire vigilance de l'Etat quant aux risques qui seraient susceptibles d'être transférés vers le secteur public. Il convient en effet de veiller à ce que les contraintes pesant sur le secteur bancaire ne se traduisent pas par un recours accru à des garanties de l'Etat, ou à des financements directs émanant du secteur public dans la mesure où une telle évolution pourrait alors se traduire par une pression accrue sur la croissance de la dette publique. A cet égard, il conviendrait toutefois de souligner que les interventions mentionnées par la Cour du Fonds d'épargne et d'Oséo constituent des interventions ponctuelles, effectuées dans le cadre du plan de relance ou d'une enveloppe spécifique destinées aux collectivités locales pour le premier et dans le cadre d'interventions exceptionnelles pour le second.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 La Cour s'inquiète par ailleurs de l'apparente superposition du médiateur du crédit, du CIRI, des CODEFI et des commissaires au redressement productif. Il s'agit d'abord de dispositifs souples et réactifs, qui ont vocation à utiliser les administrations existantes. Le médiateur du crédit repose ainsi sur le réseau de la Banque de France et les commissaires au redressement productif sur les administrations locales et plus particulièrement les Direccte. La mission du médiateur de crédit, à savoir aider les entreprises à résoudre avec leurs banques des difficultés de financement, a été prolongée au-delà du 31 décembre 2012. La médiation du crédit a, au cours des dernières années, pleinement trouvé son positionnement, en venant utilement compléter le champ d'intervention du CIRI et des CODEFI (restructuration financière et/ou industrielle, pour les entreprises respectivement de plus de 400 salariés / de moins de 400 salariés). Les commissaires au redressement productif sont apparus très récemment. Leur mission est davantage orientée sur l'aspect industriel, pour les entreprises de moins de 400 salariés. Elle s'articule pleinement avec celle des CODEFI.
 
@@ -3561,7 +3480,6 @@ l'ensemble des entreprises. Elle fait l'objet d'une réflexion dans le cadre du 
 Nous partageons enfin l'appréciation de la Cour qui relève les difficultés persistantes dans la coordination internationale des règles en matière de rémunérations, particulièrement vis-à-vis des juridictions situées hors de l'Union européenne. Ces difficultés se concentrent, comme le relève la Cour, principalement sur la valeur contraignante des normes relatives à la structure des rémunérations (différé minimal et part indexée) ainsi que sur l'absence de définition précise de la population concernée. Nous souhaitons que le Conseil de stabilité financière (Financial Stability Board, FSB) maintienne à ce sujet une pression qui permette de faire évoluer graduellement les pratiques des établissements.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 RÉPONSE DU GOUVERNEUR DE LA BANQUE DE FRANCE
 
@@ -3588,7 +3506,6 @@ De surcroît, comme le constate la Cour, l’encours de prêts de la SFEF est à
 Les programmes de contrôle seront poursuivis avec la rigueur et l’intensité nécessaires jusqu'à l'extinction des encours de la Société.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 RÉPONSE DU PRÉSIDENT DE LA FÉDÉRATION BANCAIRE
 
@@ -3627,7 +3544,6 @@ Pour la recommandation 6, la Cour recommande « d’Inscrire dans la loi une dis
 Cette question est plus générale. Des réflexions européennes et françaises (Code AFEP / MEDEF) non limitées aux seuls établissements de crédit, sont déjà très largement engagées.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 RÉPONSE DE LA MÉDIATRICE NATIONALE DU CREDIT
 
@@ -3644,7 +3560,6 @@ Ce rapport appelle plusieurs remarques de ma part. En effet, dans le paragraphe 
 #### Source : Aqueduc du Grand Nouméa : longueur totale de 60 km.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 Le cadre juridique spécifique
 
@@ -3677,7 +3592,6 @@ La chambre territoriale des comptes avait donc recommandé au syndicat de revoir
 Le contrat et ses enjeux financiers concernant près des deux tiers de la population de la Nouvelle-Calédonie, la chambre a souhaité, en 2012, s’assurer du suivi de cette recommandation.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 Elle a constaté qu’en dépit d’évolutions contractuelles significatives (I), un nouveau mode d’exploitation reste à mettre en place (II).
 
@@ -3714,7 +3628,6 @@ L’exigence d’un niveau minimum de rémunération variable répond au princip
 Sur le plan financier, la principale observation de la chambre en 2008 portait sur l’importance excessive de la part garantie dans la rémunération du concessionnaire.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 Le montant de cette part garantie, dénommée « abonnement » dans le contrat de concession, est réparti entre les usagers au moyen d’un surprix au m3 qui s’ajoute à leur facture d’eau. Les distributeurs d’eau perçoivent ce surprix et le reversent à la SADET.
 
@@ -3761,7 +3674,6 @@ En outre, les comptes rendus annuels d’exploitation fournis par le concessionn
 La toile de fond de cette situation est un potentiel commercial très faible en raison du surdimensionnement de l’équipement.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 En effet, après plus de dix ans de fonctionnement de l’aqueduc, la consommation d’eau du Grand Nouméa progresse beaucoup plus lentement que prévu dans le schéma initial de l’opération. Malgré une augmentation de 38 % de la population - de 118 800 habitants en 1996 à 167 300 habitants en 2009 -, la demande en eau n’a progressé que de 10 % (de 16,5 Mm3 en 1996 à 18,3 Mm3 en 2009).
 
@@ -3802,7 +3714,6 @@ En cas de rachat partiel ou total, ou du versement d’une indemnité de résili
 [^86]: 86 Cour des comptes, Rapport public annuel 2012 : Syndicat intercommunal à vocation multiple (SIVOM) de Voh-Kone-Pouembout in.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 31 décembre 2010, ainsi que des amortissements de caducité enregistrés par celui-ci, soit 14,4 M€ au 31 décembre 2010.
 
@@ -3837,7 +3748,6 @@ La Cour et la chambre territoriale recommandent dès lors au syndicat de :
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 RÉPONSE DU MINISTRE DE L'INTÉRIEUR
 
@@ -3860,7 +3770,6 @@ Pour ma part, je partage les conclusions du rapport tendant à rééquilibrer le
 Les services de l’État se tiennent à la disposition des collectivités de la Nouvelle-Calédonie pour leur apporter conseil et expertise, dans le respect des compétences propres à ces collectivités territoriales ou à la Nouvelle-Calédonie elle-même.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 RÉPONSE DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE
 
@@ -3899,7 +3808,6 @@ Aujourd’hui le poids dans les recettes de l’investissement initial et de son
 [^87]: 87 Par suite d'une erreur matérielle, l’édition imprimée du rapport public annuel diffusé par la Documentation française a comporté une réponse incomplète du président de la société anonyme des eaux de la Tontouta (Sadet). Cette erreur a été rectifiée dans la présente version du rapport mise en ligne le 12 février 2013 sur le site Internet de la Cour des comptes.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 Ce rappel du premier audit de la Chambre territoriale des comptes devrait donc être complété par ces observations et/ou par la réponse du SIVU au rapport d’observations définitives de la Chambre territoriale des comptes du 18 avril 2008, réponse qui récusait catégoriquement cette appréciation de surdimensionnement.
 
@@ -3952,7 +3860,6 @@ Le rapport mentionne des recettes jugées très excessives au regard du coût de
 Comme indiqué dans nos commentaires sur la présentation, le ratio établi entre le coût initial de construction et les recettes du concessionnaire sur la durée du contrat n’a pas de sens dans la mesure où les recettes doivent, au-delà de l’amortissement de l’investissement initial, couvrir les coûts de financement, les coûts d’exploitation et de renouvellement. Ce ratio donne une image erronée de l’économie du contrat (voir ci-dessous).
 
 <!-- p. 208 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 Le rapport signale un bénéfice opérationnel de 20 %.
 
@@ -4007,7 +3914,6 @@ En résumé, la Cour examine quatre options pour répondre au souhait du SIGN de
 - reste le projet d’acquisition par le SIGN de la majorité du capital de la SADET, qui deviendrait de ce fait une SEM.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 De notre point de vue, cette dernière solution ne se heurte à aucune difficulté de nature juridique et nous sommes disposés à en négocier les modalités avec le SIGN.
 
@@ -4096,7 +4002,6 @@ Depuis ces constats, un contrôle de suivi montre que la loi  du 1er juillet 201
 [^88]: 88 Selon, l’article L. 330-1 du code de la consommation. 89 La loi instituant une procédure collective de surendettement des particuliers est la loi dite « Neiertz » du 31 décembre 1989.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 Le surendettement touche 757 000 ménages92. Chaque année, un flux de plus de 200 000 nouveaux dossiers (232 493 en 2011) doit être traité par les succursales de la Banque de France. Ce phénomène progresse.
 
@@ -4143,7 +4048,6 @@ Elle renforce les obligations des établissements prêteurs qui vérifient la so
 Le traitement administratif du surendettement a également été modifié. La procédure de rétablissement personnel a été simplifiée afin d’accélérer le traitement des situations.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 ###### Le traitement du surendettement depuis la loi du 1er juillet 2010
 
@@ -4196,7 +4100,6 @@ Le remboursement du crédit renouvelable est réduit dans le temps afin de dimin
 [^95]: 95 Le crédit personnel est une catégorie de crédit à la consommation, qui n’est pas affecté à un projet précis. Le crédit affecté sert à financer un produit ou un service défini dans le contrat de crédit. Le capital, dans ces deux types de crédit, est amortissable, contrairement au crédit renouvelable qui constitue de fait une ligne de crédit permanente.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 Enfin, le délai au terme duquel un prêteur doit proposer à l’emprunteur de clôturer son crédit renouvelable resté inactif passe de trois à deux ans.
 
@@ -4235,7 +4138,6 @@ Néanmoins, l’impact de la loi sur le surendettement est difficilement mesurab
 [^97]: 97 Comité consultatif du secteur financier, rapport sur L’impact de l’entrée en vigueur de la loi du 1er juillet 2010 portant réforme du crédit à la consommation. Septembre 2012. 98 Par exemple 15 € par an pour une carte bancaire internationale Visa ou Mastercard, avec une deuxième carte gratuite. 99 En 2011, 6,3 % des ménages en sont titulaires, contre 7,7 % en 2009.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 Tout au plus peut-on noter une baisse de la proportion de crédits renouvelables détenus par les ménages surendettés depuis le début de l’année 2011 : 76 % en juin 2012 contre 79 % en mars 2011.
 
@@ -4276,7 +4178,6 @@ Des comparaisons internationales pourraient également utilement être menées, 
 [^100]: 100 En Belgique, où existe depuis 2003 un tel fichier, la « centrale des crédits aux particuliers », le coût de mise en place s’est élevé à 3,6 M€, et le coût de fonctionnement annuel à 4,3 M€, entièrement supporté par les établissements de crédit. 101 Comme précédemment cité, la Banque de France évalue ces effacements à 1,3 Md€ entre juillet 2011 et juin 2012. 102 Proposition de loi n° 4087, rejetée en séance du 26 janvier 2012.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 ## II - Le pilotage : des lignes directrices mieux
 
@@ -4317,7 +4218,6 @@ La circulaire du 29 août 2011 précitée, a permis de mieux encadrer les décis
 Une très grande convergence existe aujourd’hui entre départements : les écarts de charges courantes sont de 3 € seulement pour une personne seule (700 € à Paris, dans les Yvelines et en Seine-Saint-Denis, 697 € dans les sept départements provinciaux examinés). Il appartient aux commissions de surendettement d’apprécier ces barèmes avec discernement pour prendre en compte les spécificités locales, notamment en matière de consommation énergétique103.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 ### B - Des lacunes dans l’évaluation du surendettement
 
@@ -4354,7 +4254,6 @@ Aux coûts de gestion évoqués précédemment, il faut ajouter le montant des a
 [^104]: 104 En 2012, 1471 agents équivalents temps plein (hors effectifs de support) sont affectés au traitement du surendettement. 105 L’État, aujourd’hui, rembourse à la Banque de France la quasi-totalité des charges que celle-ci supporte en matière de gestion des dossiers de surendettement. 106 30 M€ d’annulations de dettes fiscales, 35 M€ d’annulations de dettes sociales (caisses d’allocations familiales - remboursements de trop perçus d’allocations -, fond de solidarité logement, Pôle emploi, caisses de retraite) et 63 M€ d’annulations d’autres créances publiques (par exemple, impayés de loyer auprès de bailleurs sociaux).
 
 <!-- p. 228 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 Sur la période comprise entre juillet 2011 et juin 2012, le montant total des dettes publiques et privées effacées dans le cadre de procédures de rétablissement personnel s’élève à 1,3 Md€. Il s’agit de la première estimation réalisée par la Banque de France sur le sujet.
 
@@ -4397,7 +4296,6 @@ Si les commissions de surendettement, pour les deux tiers des dossiers examinés
 [^107]: 107 Il s’agit du rééchelonnement du paiement des dettes, de l’imputation prioritaire des paiements sur le capital, de la réduction du taux d’intérêt sur les échéances reportées ou rééchelonnées, de la suspension de l’exigibilité des créances autres qu’alimentaires. 108 Sont qualifiés de « redépôts » les dossiers déposés par des personnes ayant déjà saisi la commission par le passé, quelle qu’ait été l’issue de cette précédente saisie. 109 Le nombre de dossiers orientés en procédure amiable est de 145 821 en 2011, contre 65 776 dossiers orientés en procédures de rétablissement personnel.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 COUR DES COMPTES -->
 
 Plusieurs facteurs expliquent cette évolution. D’une part, les barèmes qui servent à calculer le budget des ménages nécessaire à leur vie courante ont été harmonisés à la hausse. Cela a favorisé, toutes choses égales par ailleurs, une diminution des capacités contributives des personnes surendettées et leur orientation vers une procédure de rétablissement personnel plutôt que vers une phase amiable. D’autre part, il est aujourd’hui plus difficile d’aboutir à un accord car la durée du délai de remboursement maximal a été réduite de dix à huit ans, ce qui restreint la proportion de surendettés qui peuvent répondre à un plan.
 
@@ -4436,7 +4334,6 @@ Il n’existe toutefois pas de corrélation mécanique et exclusive entre la fr�
 Ces chiffres montrent que la pauvreté et la précarité sociale ne sont pas les seuls déterminants du surendettement, même si le poids de ces facteurs progresse. Tout d’abord, les populations les plus pauvres, faute d’accès au crédit, ne sont pas nécessairement concernées par le 110 Aisne, Paris, Seine-Saint-Denis, Yvelines, Vendée, Loire-Atlantique, Bas-Rhin, Bouches-du-Rhône, Pas-de-Calais et Eure. 111 Un individu (ou un ménage) est considéré comme pauvre lorsqu'il vit dans un ménage dont le niveau de vie est inférieur au seuil de pauvreté. Ce seuil est de 964 € mensuels en 2012 pour une personne seule.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 surendettement. Par ailleurs, d’autres facteurs que le niveau de ressources peuvent contribuer à expliquer le surendettement : la séparation, la maladie, l’imprévoyance à gérer son budget, etc.
 
@@ -4479,7 +4376,6 @@ La Cour avait regretté, en 2010, le faible niveau de productivité de la Banque
 Entre 2009 et 2011, la Banque de France a fait face à un accroissement significatif du flux annuel de dossiers déposés (188 485 en 2008, 232 493 en 2011) ainsi qu’à un pic d’activité consécutif à la mise en œuvre du nouveau régime législatif. La loi du 1er juillet 2010 a transféré une charge importante de travail des tribunaux vers les commissions de surendettement. Elle a également alourdi la procédure ce qui s’est traduit notamment par un accroissement du nombre de courriers recommandés et l’élaboration de mesures nouvelles (les mesures imposées).
 
 <!-- p. 234 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 Pour répondre à ces enjeux, la Banque de France, dans un premier temps, a privilégié une augmentation de ses effectifs départementaux, de sorte que la productivité n’a pas sensiblement évolué. Le nombre moyen de dossiers traités par agent112 et par an était de 162 en 2009, il est de 155 en 2010 et de 160 en 2011.
 
@@ -4518,7 +4414,6 @@ Le surendettement est aujourd’hui principalement abordé par les pouvoirs publ
 En 2010, la Cour regrettait l’absence de suivi des personnes surendettées, et recommandait la mise en place d’un signalement aux services sociaux des conseils généraux et l’orientation des surendettés vers des associations familiales ou de consommateurs susceptibles d’assurer une formation « à la gestion familiale ».
 
 <!-- p. 236 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 ##### 1 - Des dispositions législatives de portée réduite
 
@@ -4559,7 +4454,6 @@ En effet, la prévention du surendettement s’insère dans l’objectif de « l
 [^115]: 115 CRESUS est une association reconnue d’utilité publique, initialement fondée en Alsace, mais qui fédère désormais un réseau de 24 associations présentes dans 18 régions.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 Or, l’absence complète des ministères sociaux fait apparaître que l’Etat n’a pas à ce jour défini d’objectif de réduction du surendettement, de priorités dans les actions préventives à mener, ni précisé les moyens pour accompagner les personnes en difficulté financière. De même, il est resté absent des coopérations entre acteurs locaux, initiées ici et là. À l’avenir, il devrait veiller à ce que celles-ci se généralisent à l’ensemble du territoire, notamment  pour identifier les publics concernés (ménages en grande difficulté financière), évaluer les besoins de formation des travailleurs sociaux et de soutien direct aux personnes déjà surendettées.
 
@@ -4603,7 +4497,6 @@ Elle y ajoute les deux nouvelles recommandations suivantes :
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, ET DU MINISTRE DÉLÉGUÉ CHARGÉ DU BUDGET ET
 
@@ -4634,7 +4527,6 @@ La Cour recommande que les « établissements financiers prêteurs économisant 
 En revanche, nous ne sommes pas favorables à l'harmonisation du délai d'inscription au Fichier national des incidents de remboursement des crédits aux particuliers (FICP) avec la durée des plans de redressement. En effet, une telle mesure reviendrait à supprimer la possibilité de radiation anticipée du FICP lorsque les mesures de traitement sont mises en œuvre sans incident, ce qui serait de facto défavorable aux personnes surendettées.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 Il s'agissait d'une demande forte des associations que la loi de 2010 était venue satisfaire.
 
@@ -4665,7 +4557,6 @@ A l'issue des travaux de la Conférence, le Premier ministre a affiché la volon
 La stratégie de prévention du surendettement et d'accompagnement des ménages surendettés sera précisée dans le cadre du Plan pluriannuel de lutte contre la pauvreté qui sera adopté par le Comité interministériel de lutte contre l'exclusion que le Premier ministre réunira le 21 janvier 2013, garantissant l'engagement de l'Etat dans ce domaine.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 S'agissant plus particulièrement du maintien dans le logement et du traitement du surendettement, la Cour des Comptes estime dans son projet de rapport public annuel, que les textes relatifs au surendettement et au logement ne sont pas articulés. Elle indique en particulier que la recevabilité d'une demande de traitement d'une situation de surendettement implique nécessairement l'interdiction au débiteur de régler ses dettes, y compris ses dettes de loyer alors même que le maintien dans le logement est souvent conditionné au respect d'un plan d'apurement impliquant nécessairement le règlement progressif des dettes de loyer.
 
@@ -4700,7 +4591,6 @@ On ne peut donc partager le point de vue de la Cour des comptes selon lequel les
 Enfin, s'agissant de la recommandation n° 3 « Intégrer la prévention du surendettement et l'accompagnement des ménages surendettés dans les objectifs du ministère chargé de la cohésion sociale et dans les relations conventionnelles entre l'État et la Caisse nationale des allocations familiales », il est précisé que dans le cadre de la négociation de la prochaine convention d'objectifs et de gestion (COG) entre l'État et la Caisse nationale des allocations familiales (CNAF), un renforcement des actions des caisses d'allocations familiales en matière de prévention des expulsions est envisagé. Le souci du maintien des familles dans le logement, notamment dans le cas d'impayés de loyer, fait donc partie des préoccupations de la CNAF et de l'État et doit se traduire par le développement d'actions concrètes actuellement en cours de négociation pour la prochaine COG qui doit débuter en 2013.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 RÉPONSE DE LA MINISTRE DE L’ÉGALITÉ DES TERRITOIRES
 
@@ -4735,7 +4625,6 @@ Je partage l'objectif d'intégration des commissions de surendettement dans les 
 Je rejoins également la préconisation de la Cour d'intégrer la prévention du surendettement et de l'accompagnement des ménages surendettés dans les relations contractuelles entre l'Etat et la Caisse Nationale des Allocations Familiales. Je travaille actuellement, avec la ministre chargée des affaires sociales sur les nouveaux objectifs qui seront définis par la prochaine convention d'objectifs et de gestion. La question de la prévention et du traitement des impayés de loyer des bénéficiaires d'une aide au logement en est un des axes de travail, essentiel pour éviter les situations de rupture ou d'exclusion des allocataires et mieux prévenir les expulsions locatives, en lien avec tous les acteurs concernés.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 De manière générale, il me semble nécessaire de trouver les moyens d'une meilleure coordination entre tous les acteurs impliqués dans la chaîne de prévention des expulsions.
 
@@ -4788,7 +4677,6 @@ Ce procédé expose donc l'usager au danger de « l'argent-tentation », de « l
 Il s'agit d'une génération de cartes que les établissements bancaires tendent à substituer à la carte bancaire traditionnelle. Elle intègre une réserve de crédit, les banquiers faisant valoir auprès de leurs clients l'avantage supposé d'une telle formule.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 La loi du 1er juillet 2010 a validé ce type de carte en posant pour principe que le règlement s'exécute cash/comptant sauf à ce que le titulaire choisisse une imputation sur la réserve, c'est-à-dire en mettant en œuvre le crédit renouvelable. Cette protection repose donc sur la prétendue liberté de choix que peut exercer l'usager au moment du règlement ; or, cette liberté paraît éminemment insuffisante à protéger les usagers contre le risque du mal-endettement lié à une modalité qui apparaît facteur de « l'argent-tentation », « l'argent facile ».
 
@@ -4821,7 +4709,6 @@ C'est dire que la politique publique devrait viser au titre de la prévention, l
 L'Afub formule donc le vœu que la réflexion guidant la prévention des risques de surendettement soit étendue à ces facteurs de mise en danger des usagers.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 REPONSE DE LA DIRECTRICE GÉNÉRALE DE LA FÉDÉRATION BANCAIRE FRANÇAISE (FBF)
 
@@ -4848,7 +4735,6 @@ Les enquêtes typologiques successives de la Banque de France, qui analysent tou
 Le profil ainsi tracé de personnes à très faibles revenus, seules, sans emploi et sans capacité financière pour assurer au minimum les dépenses du quotidien avant même le remboursement de quelque dette que ce soit, est totalement différent de celui des personnes qui accèdent au crédit (cf. analyses de l’OCM - observatoire des crédits aux ménages), c’est-à-dire avec un emploi, une capacité de remboursement de crédit et souvent en couple. Ce décalage de profil est doublé également d’un décalage important dans le temps (entre le dernier accès au crédit et le dépôt d’un dossier) qui est pointé par la Cour des comptes, lorsqu’elle note que « l’impact de la loi Lagarde est difficilement mesurable aujourd’hui. Les dossiers actuellement soumis aux commissions et aux tribunaux portent (…) sur des dettes antérieures à l’entrée en vigueur de la loi du 1er juillet 2010 ». La situation personnelle et financière de ces personnes aujourd’hui surendettées a donc changé radicalement entre le moment de l’accès au crédit et le premier dépôt d’un dossier de surendettement (pour celles qui ont des crédits). Il y a eu des évènements bouleversant soit progressivement, soit brutalement la situation budgétaire de ces ménages.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 COUR DES COMPTES -->
 
 La FBF invite la Cour à prendre en compte dans toute son analyse cette réalité et soutient les préconisations visant à développer les études pour mieux comprendre les chemins menant au surendettement et identifier ainsi les indicateurs d’alerte réellement pertinents pour adapter les dispositifs de prévention, d’accompagnement afin d’agir aux moments clés.
 
@@ -4881,7 +4767,6 @@ développement  ci-dessous rappelle les mesures de la loi Lagarde (extrait du ra
 - obligations spécifiques pour le crédit renouvelable de vérification de la solvabilité tout au long de l’exécution du contrat (article L. 311-16) ; la loi prévoit la consultation obligatoire du FICP avant de proposer la reconduction annuelle du contrat et, tous les 3 ans, une vérification complète de la solvabilité dans les mêmes conditions que lors de la souscription du crédit ; le prêteur peut, à tout moment, s’il constate une dégradation de la solvabilité de l’emprunteur, réduire le plafond, suspendre l’usage du crédit ou ne pas proposer la reconduction d’un contrat de crédit renouvelable. Le non-respect de ces obligations est sanctionné par une amende de 1 500 €.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 COUR DES COMPTES -->
 
 Au-delà de la vérification de la solvabilité à proprement parler, de très nombreuses mesures ont été prises pour « responsabiliser » les prêteurs :
 
@@ -4912,7 +4797,6 @@ Ceci n’est pas surprenant puisqu’un fichier positif serait une réponse logi
 La Cour des comptes suggère avec pertinence de mener des comparaisons internationales. Des études existent au niveau européen comme celle demandée en 2008 par la Commission européenne119 à trois grands instituts. Elle avait comme objectif d’analyser la nature et les causes du surendettement, de passer en revue les définitions et les mesures du surendettement existantes afin de proposer une définition et des indicateurs communs et enfin de présenter et évaluer les politiques de lutte contre le surendettement. La Commission européenne avait également réuni un groupe 119 Synthèse en français : www.oee.fr/files/leaflet_overindebtedness_fr.pdf.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 COUR DES COMPTES -->
 
 d’experts, qui a montré la très grande variété de fichiers en Europe, tant par leur finalité, par leur mode de fonctionnement, par leur périmètre, sans qu’il soit possible d’établir un lien de causalité entre surendettement et nature du fichier. Si on cherche une configuration culturelle, juridique proche de celle de la France, il faut alors regarder en Belgique, où un fichier positif existe depuis 2004. Au mieux ce fichier a eu un impact nul sur les chiffres du surendettement (pourtant on note une augmentation trois fois supérieures du nombre de dossiers de surendettement en Belgique par rapport à la France entre 2006 et 2010, sans différence sur le montant moyen quasi identique mais avec un ratio très défavorable en Belgique par rapport au montant moyen de l’endettement en crédit des ménages), mais il a surtout amené à plus d’endettement des ménages par le crédit sans réelle croissance de l’accès à de nouveaux emprunteurs car ces crédits ont été souscrits pour l’essentiel par les personnes déjà endettées (cf. étude du Professeur Georges Gloukoviezoff). Face au problème manifeste d’efficacité, la Banque Nationale de Belgique a recherché d’autres solutions. Elle a notamment publié une étude démontrant un lien prédictif fort entre les retards de paiement en téléphonie mobile et les impayés de crédit.
 
@@ -4951,7 +4835,6 @@ FRANÇAISE DES SOCIÉTÉS FINANCIÈRES
 Je vous confirme que je n'ai pas d'observations complémentaires à celles que j'ai déjà faites parvenir par courrier dans le cadre de la consultation contradictoire à la fin du mois de novembre dernier, qui ont été partiellement prises en compte, et ne souhaite donc pas apporter de réponse à ce rapport.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 RÉPONSE DU PRÉSIDENT DE L’UNION FÉDÉRALE DES
 
@@ -4988,7 +4871,6 @@ La loi Lagarde avait pour objectif de rétablir la liberté de choix du consomma
 Le problème de l’alternative est encore plus criant sur internet. En dépit de l’adoption de l’article L. 311-8-1 du Code de la Consommation destiné à ce canal, la plupart des établissements de crédit ne respecte pas les obligations de présentation d’alternative au crédit renouvelable. Lors des simulations sur les sites, quel que soit l’objectif du crédit demandé, dans dix cas sur douze la demande n’aboutit qu’à la proposition d’un crédit renouvelable sans aucune présentation d’une véritable alternative en crédit amortissable et ce, jusqu’à des montants très élevés (en moyenne 3 500 €).
 
 <!-- p. 268 -->
-<!-- entete-page: 268 COUR DES COMPTES -->
 
 Nous avons porté plainte contre certains de ces établissements pour non-respect de la loi Lagarde sur l’alternative au crédit renouvelable.
 
@@ -5029,7 +4911,6 @@ Sur l’accompagnement des consommateurs en situation de surendettement.
 Nous nous associons aux constats de la Cour et confirmons l’intérêt, comme dans le département du Bas-Rhin, de la mise en place de structures centrales de relais au niveau départemental pour aiguiller les personnes surendettées ou en situation de fragilité vers les bons interlocuteurs. Dans cette optique, la proposition de l’atelier « Inclusion bancaire et lutte contre le surendettement » de la récente Conférence nationale contre la pauvreté (à laquelle l’UFC-Que Choisir a contribué), de créer des Points Conseils Budget sur l’ensemble du territoire nous semble tout-à-fait adéquate.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 COUR DES COMPTES -->
 
 Pour permettre la mise en place de réponses adaptées : la mise en place d’une collecte de données fiables.
 
@@ -5060,7 +4941,6 @@ La décennie 2000-2010 a en outre coïncidé avec des réformes profondes du min
 Ce constat est aussi la conséquence de la crise sociale survenue au Centre des monuments nationaux à partir de 2010, mettant en cause sa gouvernance et les pratiques de relations humaines qui régnaient dans l’établissement. Ces circonstances ont contribué à la détérioration des relations entre l’établissement et sa tutelle, et rendue plus difficile sa réforme.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 COUR DES COMPTES -->
 
 ## I - Les constats de la Cour en 2010 : une décennie
 
@@ -5097,7 +4977,6 @@ La maîtrise d’ouvrage des travaux financés par ce mécanisme, y compris pour
 [^122]: 122 Les difficultés de financement des monuments historiques avaient conduit la représentation nationale à souhaiter l’affectation d’une taxe ou d’une ressource particulière sur le modèle de l’affectation aux besoins du patrimoine du produit de la loterie nationale britannique à travers le Heritage Lottery Fund. Après l’abandon en 2008 de la recette tirée des droits de mutation à titre onéreux, une partie du produit de la taxe sur les jeux en ligne a été affectée au Centre des monuments nationaux aux termes de l’article 47 de la loi n° 2010-476 du 12 mai 2010 relative à la ouverture à la concurrence et à la régulation du secteur des jeux d’argent et de hasard en ligne, dans la limite de 10 M€, puis, dans la loi de finances pour 2012, de 8 M€. 123 Article 48 de la loi de finances pour 2007.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 COUR DES COMPTES -->
 
 ### C - Les hésitations de l’État sur la compétence de
 
@@ -5132,7 +5011,6 @@ Depuis la remise à la commission des finances du Sénat du rapport de la Cour, 
 [^125]: 125 Cf. Rapport d'information du Sénat n° 48/2010-2011 de M. Yann Gaillard : Le Centre des monuments nationaux : un colosse aux pieds d'argile ?
 
 <!-- p. 276 -->
-<!-- entete-page: 276 COUR DES COMPTES -->
 
 Enfin, dans le contexte d’aisance financière relevée par la Cour en 2010, l’établissement public disposait des marges de manœuvre pour resserrer sa gestion et développer des outils performants à l’appui de celle-ci.
 
@@ -5177,7 +5055,6 @@ Ces propositions de loi ne semblent plus d’actualité et, selon le ministère,
 En matière de maîtrise d’ouvrage, la Cour avait pris note de la volonté de l’établissement de développer sa capacité au profit des monuments qui lui étaient affectés, tout en recommandant qu’elle s’inscrive dans une répartition équilibrée des fonctions de maîtrise d’ouvrage au sein de la sphère culturelle publique faisant si possible place à des mutualisations. Elle s’était par ailleurs inquiétée de la lenteur de la montée en charge de la capacité de maîtrise d’ouvrage du CMN et de la sous-consommation correspondante des crédits de restauration du centre. 126 Proposition de loi dite « Férat-Legendre » adoptée en première lecture au Sénat le 26 janvier 2010.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 COUR DES COMPTES -->
 
 Après des hésitations initiales, le ministère a soutenu le CMN dans sa volonté de faire du développement de la maîtrise d’ouvrage un axe stratégique majeur.
 
@@ -5231,7 +5108,6 @@ Alors qu’un document contractuel était prévu dès 2000 par le décret statut
 Le ministère de la culture et de la communication a indiqué que ce contrat avait fait l’objet « d’un lent processus d’élaboration entre 2005 et 2010 ». La démarche contractuelle avec l’établissement a été relancée après plusieurs interruptions en décembre 2009. Le contrat de performances a été finalement approuvé le 30 novembre 2011 par le conseil d’administration du CMN, en l’absence des représentants du personnel dans le contexte de la crise sociale que connaissait l’établissement. Il couvre la période 2012-2014.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 COUR DES COMPTES -->
 
 Il prévoit un renforcement des outils de pilotage du CMN et le développement à échéance de la fin de 2012, d’une comptabilité en coûts complets.
 
@@ -5284,7 +5160,6 @@ La Cour recommande enfin de :
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 COUR DES COMPTES -->
 
 RÉPONSE DE LA MINISTRE DE LA CULTURE
 
@@ -5313,7 +5188,6 @@ Dans ce contexte, le développement des recettes propres du CMN constituera natu
 Ainsi que le souligne la Cour, la part des ressources propres dans le financement des charges de fonctionnement de l'établissement s'est accrue sur la période récente, passant de 75,3 % en 2010 à 76,1 % en 2011. Si cette hausse est essentiellement portée par un excellent niveau de fréquentation, le ministère partage pleinement le souci de la Cour d'assigner d'ambitieux objectifs de hausse aux autres leviers de recettes de l'établissement. Le contrat de performance a déjà permis de fixer des indicateurs chiffrés relatifs au développement des recettes commerciales et domaniales, ainsi que des progressions de la marge brute des éditions et des recettes de mécénat. Ce suivi est instauré au moment où la nouvelle direction s'engage avec la tutelle dans une réflexion d'ensemble sur ces sujets.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 COUR DES COMPTES -->
 
 Comme l'indique la Cour, la formalisation d'un contrat de performance avec les tutelles, fin 2011, a constitué un acte fondateur dans le nécessaire chantier de modernisation de la gestion du CMN. Avec sa tutelle, la nouvelle direction souhaite procéder à une actualisation du contrat de performance au premier semestre 2013, afin de renforcer les objectifs assignés et de prendre pleinement la mesure des réformes préconisées par la Cour.
 
@@ -5336,7 +5210,6 @@ Votre rapport souligne également la nécessité de mobiliser les ressources fin
 Enfin, la Cour recommande de réexaminer 1'affectation au CMN de la taxe sur les jeux en ligne. Je rappelle que la loi de programmation des finances publiques pour les années 2012 à 2017 du 31 décembre 2012 dispose que le Gouvernement présentera d'ici le 30 juin 2013 un rapport procédant à une évaluation de l'ensemble des impositions de toutes natures affectées à des tiers portant à la fois sur le rendement, la pertinence de l'affectation de ces impositions et l'opportunité de réintégrer la ressource correspondante au sein du budget général de 1'Etat.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 COUR DES COMPTES -->
 
 RÉPONSE DU PRÉSIDENT DU CENTRE DES MONUMENTS
 
@@ -5385,7 +5258,6 @@ Le précédent contrôle de la Cour avait donné lieu à une publication dans le
 Au terme de ses investigations, la Cour constate que, si de réels progrès ont été accomplis dans la gestion de l’établissement, plusieurs insuffisances subsistent. En outre, de nouvelles difficultés sont apparues, liées, en particulier, aux relations conflictuelles avec Defacto, le nouvel établissement public local chargé de l’exploitation des équipements du quartier d’affaires.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 COUR DES COMPTES -->
 
 ## I - De l’EPAD à l’EPADESA
 
@@ -5440,7 +5312,6 @@ Les travaux préparatoires ont été conduits essentiellement par l’EPAD et pa
 [^130]: 130 Le mot « transfert » utilisé seul doit être entendu dans le présent texte comme désignant le transfert de l’activité d’exploitation, tandis que l’expression « transfert en pleine propriété » fait référence à l’une des deux modalités juridiques du transfert, l’autre étant la mise à disposition. 131 Ministère de l’écologie, du développement et de l’aménagement durable, et ministère du budget, des comptes publics et de la fonction publique.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 COUR DES COMPTES -->
 
 Le conseil d’administration de l’EPAD a validé les propositions en deux temps.
 
@@ -5473,7 +5344,6 @@ Les modalités retenues lors de la création de Defacto, loin de décharger l’
 [^136]: 136 Cette règlementation, fixée par le décret du 24 juin 2005, a été adoptée après l’incendie du tunnel du Mont-Blanc et s’applique aux voies souterraines d’une longueur supérieure à 300 mètres. 137 Le rapport du préfet des Hauts-de-Seine sur « le plan de sécurité et de sûreté de la Défense » (mai 2007), appuyé sur le diagnostic de la commission nationale d’évaluation de la sécurité des ouvrages routiers, appelle la mise en œuvre d’un plan de sécurité complet des voies couvertes et désigne l’EPAD comme l’autorité compétente. À la suite de la création de Defacto, les deux établissements interviennent de concert : l’EPADESA est maître d’ouvrage pour la rénovation et le renforcement des dispositions constructives et des équipements d’exploitation et de sécurité de l’ensemble des voies couvertes, Defacto est chargé de la logistique.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 COUR DES COMPTES -->
 
 ##### 3 - Des incertitudes juridiques paralysantes
 
@@ -5518,7 +5388,6 @@ La faculté de créer un projet d’intérêt général138, notamment pour qu’
 [^138]: 138 Dispositif prévu par l’article R. 121-3 du code de l’urbanisme.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 COUR DES COMPTES -->
 
 Une telle situation ne paraît pas compatible avec le souci de développer un site d’intérêt national comme La Défense. Elle illustre l’inconvénient majeur qui résulte de l’émiettement des collectivités locales qui caractérise la région Ile-de-France et aboutit à conférer à des communes le pouvoir d’entraver des opérations dont la dimension dépasse largement leur territoire.
 
@@ -5557,7 +5426,6 @@ Or la réalisation de ces projets ambitieux et coûteux ne coïncide pas avec le
 [^142]: 142 Les autres projets portent sur le prolongement du tramway T2 au nord jusqu’au pont de Bezons, le projet de prolongement du tramway T1 de Gennevilliers au pont de Bezons (études en cours), à horizon 2016, et le projet de la ceinture ouest du TGV reliant Roissy et Massy-Palaiseau (échéance évoquée : 2030).
 
 <!-- p. 302 -->
-<!-- entete-page: 302 COUR DES COMPTES -->
 
 Par ailleurs, aucune participation de l’EPADESA au financement de ces infrastructures (hormis un montant de 3 M€ destiné au tramway T2) n’est programmée aujourd’hui, alors que le plan de renouveau de La Défense prévoyait que l’EPAD consacre une partie de sa marge au financement des infrastructures de transport (le chiffre de 100 M€ était avancé. Toutefois, l’établissement investit dans l’opération Cœur de quartier près de 60 M€ pour l’aménagement de la gare, dans le cadre du pôle multimodal de Nanterre-Université.
 
@@ -5592,7 +5460,6 @@ Le décret du 2 juillet 2010 portant création de l’EPADESA a modifié la comp
 [^145]: 145 Pour la période 2013-2018, près de 600 000 m² de bureaux supplémentaires sont attendus, compte tenu des autorisations de construire délivrées et des perspectives de démolition. 146 Outre la personnalité qualifiée désignée par le Premier ministre, le conseil d’administration comprend six membres représentant l’État (ministres chargés de l’urbanisme, des transports, de l’architecture, de l’économie, du budget et des collectivités territoriales) et neuf membres représentant les autres collectivités publiques (région, conseil général des Hauts-de-Seine, villes de Courbevoie, La Garenne-Colombes, Nanterre, Puteaux et Paris). Le conseil général (comme à l’EPAD) et la ville de Nanterre ont chacun deux représentants. La tutelle de l’EPADESA est exercée par le ministre chargé de l’urbanisme.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 COUR DES COMPTES -->
 
 Ces dispositions permettent au conseil d’être plus régulièrement informé et d’intervenir davantage dans la vie de l’établissement.
 
@@ -5627,7 +5494,6 @@ Le processus de sélection, conduit par l’EPAD, est très informel. En janvier
 [^147]: 147 Les décrets de création des deux établissements publics prévoient la représentation des mêmes collectivités territoriales aux deux conseils d’administration.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 COUR DES COMPTES -->
 
 La fermeture du centre est alors programmée pour le 30 juin 2010.
 
@@ -5668,7 +5534,6 @@ Plusieurs dérives ont été relevées dans la composition des délégations don
 [^150]: 150 Le contrôle a fait apparaitre que plusieurs dossiers individuels sont mal documentés (absence des fiches de paie du précédent poste, curriculum vitae très succincts). 151 Ce montant prend en compte les dépenses de l’ensemble des participants prises en charge par l’établissement.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 COUR DES COMPTES -->
 
 La Cour, tout en prenant acte des engagements de l’EPADESA à réduire désormais la composition des délégations, regrette que les nouvelles règles, adoptées en février 2012, maintiennent la possibilité de prendre en charge les frais d’agents ou de personnalités extérieures dont les fonctions sont sans lien direct avec la mission.
 
@@ -5711,7 +5576,6 @@ Au côté des « opérations » et des « affaires », qui sont des notions util
 [^154]: 154 La prévision à fin d’affaire (PFA) établit le bilan financier pluriannuel de chaque opération en recensant l’ensemble des recettes et des dépenses (y compris le coût des fonctions support de l’aménageur, évalué à partir de la comptabilité analytique) qui s’y rattachent.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 COUR DES COMPTES -->
 
 Les projets, unités de base pour la gestion matérielle et humaine des activités, sont confiés à des chargés d’opération, au sein de trois directions opérationnelles découpées sur une base sectorielle (Puteaux/Courbevoie/Seine-Arche).
 
@@ -5754,7 +5618,6 @@ Les prévisions financières pluriannuelles ne comprennent aucune consolidation 
 [^156]: 156 L’aménageur retient une valeur intermédiaire dans la fourchette fixée par l’étude technique de 2011. 157 L’investisseur n’est pas encore connu dans les opérations en développement. 158 Le protocole de vente n’a été signé qu’en novembre 2012.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 COUR DES COMPTES -->
 
 Le plan de renouveau prévoyait, pour 2013, un accroissement des surfaces de bureaux d’au moins 450 000 m² et la construction de 1400 logements. Ces objectifs ne sont atteints qu’en partie. L’EPADESA affichait, en mars 2012, des prévisions de réalisation de l’ordre d’un million de mètres carrés de bureaux à horizon 2017159, dont la moitié seulement fin 2013. Le volet « logement » du plan de renouveau n’a encore donné lieu à aucune réalisation dans le quartier d’affaires : le seul projet étudié par l’EPADESA160 (opération de la ZAC Charcot, 70 000 m²), classé en opération en développement jusqu’en 2011, a été ensuite transféré à la ville de Puteaux. Cette dernière a approuvé la création de la ZAC en octobre 2012.
 
@@ -5799,7 +5662,6 @@ L’une retrace les dépenses et les recettes auxquelles l’établissement fera
 [^162]: 162 C’est le cas pour les opérations Carpe Diem, Generali, Majunga, Hoche et Phare. 163 La présentation des prévisions au dernier conseil d’administration de l’exercice 12 a été ajustée en ce sens.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 COUR DES COMPTES -->
 
 Le sous-total 1 (reconstitué par la Cour dans le tableau ci-après) fait apparaître un déficit de 269 M€, alors que l’autre (sous-total 2) présente une marge de 347 M€ et permet de couvrir les pertes attendues sur les opérations certaines.
 
@@ -5845,7 +5707,6 @@ Pour l’État :
 \2. recourir à la procédure de « projet d’intérêt général » en cas de blocages de nature à entraver le développement du site ;
 
 <!-- p. 316 -->
-<!-- entete-page: 316 COUR DES COMPTES -->
 
 Pour l’EPADESA :
 
@@ -5880,7 +5741,6 @@ Pour l’EPADESA :
 Ministre de l’écologie, du développement durable et de l’énergie
 
 <!-- p. 318 -->
-<!-- entete-page: 318 COUR DES COMPTES -->
 
 RÉPONSE DE LA MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET
 
@@ -5913,7 +5773,6 @@ Malgré sa longue histoire et son modèle urbain spécifique, l'EPAD, devenu EPA
 Enfin, des éléments contextuels exogènes relatifs, d'une part, à la desserte du territoire de la Défense Seine Arche et, d'autre part, aux perspectives macroéconomiques du quartier d'affaires sont identifiés par la Cour comme faisant peser de forts risques sur l'activité de l'EPADESA.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 COUR DES COMPTES -->
 
 La Défense Seine Arche, qui concentre de très forts enjeux à l'échelle de la métropole francilienne et au-delà, est un nœud de transports en commun dont les projets d'infrastructures en cours, notamment dans le cadre du Grand Paris, ne pourront que renforcer la desserte. Je m'attache d'ores et déjà à améliorer la qualité des déplacements pour tous les usagers du territoire, en étant consciente de l'attention à accorder à l'adéquation temporelle entre l'arrivée de nouveaux usagers et la mise en place de nouvelles capacités de transport.
 
@@ -5948,7 +5807,6 @@ Outre les évolutions spécifiques à l'EPAD devenu EPADESA, il est apparu néce
 Dans le cadre du plan de renouveau de la Défense, la loi n°  2007-254 du 27 février 2007 a créé l'établissement public de gestion du quartier d'affaires de la Défense (EPGD également dénommé DEFACTO). Cet établissement public local à caractère industriel et commercial (regroupant les 2 communes précitées ainsi que le département des Hauts-de-Seine et financé obligatoirement par leurs contributions) est habilité à gérer les ouvrages et espaces publics et services d'intérêt général, situés dans le périmètre de l'opération d'intérêt national de la Défense qui lui sont soit transférés, soit mis à disposition.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 COUR DES COMPTES -->
 
 Cette évolution devait permettre de remédier à la situation anormale, relevée dans votre rapport de 2008, qui conduisait l'EPAD à assumer le rôle d'exploitant des équipements publics du quartier de La Défense.
 
@@ -5987,7 +5845,6 @@ Ainsi, lors du conseil d'administration du 18 octobre 2012 de l'EPADESA, le pré
 - une vision d'ensemble sur le territoire, issue d'une gouvernance stratégique efficace, manque au sein du conseil d'administration. Un projet cohérent doit inscrire La Défense Seine Arche, sous l'égide de l'EPADESA, comme l'un des territoires majeurs du Grand Paris, dont il faut améliorer la mixité fonctionnelle, la desserte et la qualité urbaine.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 COUR DES COMPTES -->
 
 - l'action de l'EPADESA doit s'inscrire dans un aménagement concerté avec les communes et leurs groupements, dans le respect des prérogatives de chacun mais au service d'un projet commun. Un schéma d'aménagement d'ensemble (soumis à concertation) doit venir, à court terme, solder une réflexion partagée sur l'aménagement et le développement du territoire.
 
@@ -6008,7 +5865,6 @@ La Cour souligne les limites des dispositions législatives et réglementaires o
 La Cour note par ailleurs plusieurs dérives en matière de ressources humaines et de fonctionnement. Je souhaite, comme la Cour, que la rationalisation de ces dépenses, amorcée récemment, soit poursuivie, et demanderai au contrôle général économique et financier (CGEFi) de m'en rendre compte.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 COUR DES COMPTES -->
 
 RÉPONSE DU DIRECTEUR GÉNÉRAL DE L’ÉTABLISSEMENT
 
@@ -6063,7 +5919,6 @@ L’EPADESA demande à la Cour des comptes de préciser ses recommandations rela
 [^165]: 165 QCA : Quartier Central d’Affaires.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 COUR DES COMPTES -->
 
 Telles sont les informations complémentaires en réponse que l’EPADESA a pensé utile de porter à la connaissance de la Cour des comptes.
 
@@ -6090,7 +5945,6 @@ Le régime du transfert en pleine propriété, en comparaison de celui de la mis
 Dans une note de bas de page du rapport, vous indiquez que « Ces orientations concernent notamment le transfert en pleine propriété, la liste des opérations d’aménagement pour lesquelles l’EPAD conserve la propriété des biens, le coût de remise en état à la charge de l’EPAD et la garantie trentenaire. ».
 
 <!-- p. 330 -->
-<!-- entete-page: 330 COUR DES COMPTES -->
 
 Cette observation appelle de notre part la réponse suivante :
 
@@ -6133,7 +5987,6 @@ Ces administrateurs qui siègent au Conseil d’Administration de l’EPADESA et
 Ils défendent les intérêts de la collectivité dont ils sont le représentant, au sein du Conseil d’Administration de l’EPADESA comme de celui de Defacto. Les sujets abordés au cours des Conseils d’Administrations des deux établissements étant parfois communs ou proches, il est cohérent que les représentants désignés par les collectivités soient les mêmes pour défendre la position de la collectivité au sein des deux Conseils.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 COUR DES COMPTES -->
 
 Dans le rapport, vous indiquez que « […] au cours de l’année 2011, le dossier des charges exceptionnelles liées au transfert des actifs n’a-t-il pu être débattu en conseil, en raison des dissensions au sujet des dépenses de remise aux normes des parkings».
 
@@ -6170,7 +6023,6 @@ Avec la création de Defacto, dont les missions ne se réduisent pas au simple e
 [^166]: 166 Article L.328-2 du code de l’urbanisme.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 COUR DES COMPTES -->
 
 S’il fallait considérer toute opération de rénovation de faibles ampleur et complexité comme constituant une opération d’aménagement, cela reviendrait en réalité à déposséder Defacto de sa compétence, puisque l’aménageur se considérerait comme compétent pour tout projet de travaux sur le site.
 
@@ -6209,7 +6061,6 @@ Ces difficultés financières proviennent de l’EPADESA et non de Defacto : ell
 Malgré l’état de dégradation du patrimoine et une connaissance approximative des actifs concernés, ces mêmes Collectivités Locales ont accepté de décharger l’EPADESA pour le futur de lourdes charges d’entretien et de renouvellement des biens et ouvrages publics de La Défense.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 COUR DES COMPTES -->
 
 Leurs contributions financières significatives n’ont d’ailleurs cessé d’augmenter depuis la création de Defacto, avec un doublement du niveau des subventions entres 2009 (9,5 M€) et 2013 (18 M€ environ). Ces contributions ont vocation à s’alourdir, sous un triple effet : dépenses de gestion liées à un patrimoine mal connu, dépenses de gestion liées à des nouveaux ouvrages et équipements réalisés par l’aménageur, dépenses résultant de l’accroissement indispensable du niveau de service.
 
@@ -6260,7 +6111,6 @@ La tarification du régime AT/MP constitue aussi un puissant agent de préventio
 [^167]: 167 Cour des comptes, Rapport public thématique : La gestion du risque accidents du travail et risques professionnels. Février 2002, p 74.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 COUR DES COMPTES -->
 
 Les investigations de la Cour se sont concentrées sur les actions de prévention que développe la branche directement auprès des entreprises et des salariés, en accompagnement de nombreux autres acteurs qui concourent à la politique de santé au travail.
 
@@ -6295,7 +6145,6 @@ En ce qui concerne les maladies professionnelles, seuls des indicateurs absolus 
 [^170]: 170 Le taux de fréquence est le nombre d’accidents avec arrêt de travail supérieur à un jour par million d’heures de travail, alors que l’indice de fréquence est le nombre d’accidents de travail pour 1 000 salariés. Le taux de gravité est le nombre de journées perdues par incapacité temporaire pour 1 000 heures travaillées alors que l’indice de gravité est la somme des taux d’incapacité par million d’heures de travail. 171 Cet indicateur est légèrement inférieur au précédent car une même personne peut être atteinte de plusieurs maladies professionnelles. 172 Cet indicateur est, pour la même raison, légèrement inférieur au précédent.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 COUR DES COMPTES -->
 
 Cet appareil statistique permet, certes, d’affiner les analyses en distinguant les différents types de sinistralité (concentration et dispersion des sinistres) mais il présente deux inconvénients majeurs :
 
@@ -6356,7 +6205,6 @@ Les troubles musculo-squelettiques constituaient déjà une des trois priorités
 [^175]: 175 Cet indicateur figure certes dans les publications du service tarification mais n’est pas utilisé, à titre principal, pour hiérarchiser les priorités de la branche et pour compléter les autres indicateurs actuellement utilisés. 176 Source Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS), direction des risques professionnels, Nos actions de prévention 2010-2012.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 COUR DES COMPTES -->
 
 Comme le montre le tableau ci-après, ce sont plus particulièrement les troubles musculo-squelettiques relevant du  tableau177 57 (affections péri-articulaires provoquées par certains gestes et postures de travail) qui concentrent  l’essentiel des maladies professionnelles.
 
@@ -6407,7 +6255,6 @@ Rien dans l’exposition à la globalisation, le degré de développement écono
 [^179]: 179 Le positionnement de l’Allemagne est dû notamment au fait qu’un taux d’incapacité permanente de 20 % est requis pour pouvoir demander la reconnaissance d’un accident du travail ou d’une maladie professionnelle. 180 Rapport de la commission. Juin 2011, p.43.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 COUR DES COMPTES -->
 
 La branche a, en tout état de cause, récemment procédé à une redéfinition partielle des conditions du bénéfice de l’indemnisation. Le décret du 17 octobre 2011 a ainsi précisé, pour les troubles musculo-squelettiques de l’épaule, les appellations des pathologies, en prévoyant des objectivations par imagerie par résonance magnétique (IRM) pour les affections chroniques, en allongeant les délais de prise en charge et en substituant une liste limitative de travaux précis au critère flou du caractère habituel et répété d’un geste, ce qui devrait permettre de remédier à la variabilité importante du nombre de reconnaissances constatée entre les différentes caisses d’assurance maladie et de désengorger le dispositif de reconnaissance. Il serait souhaitable que cet effort soit poursuivi pour les autres pathologies du tableau 57 (coude, poignet, main, doigt, genou).
 
@@ -6436,7 +6283,6 @@ Il  serait ainsi opportun que l’institut national de recherche et de sécurit�
 [^182]: 182 Il y a environ 50 demandes de qualification par an - 51 en 2008, 56 en 2009 - qui sont reconnues à près de 40 % comme accidents du travail. 183 Cf. « Expositions psycho-sociales et santé : état des connaissances épidémiologiques », INRS, DMT assistance, 3ème trimestre 2011.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 COUR DES COMPTES -->
 
 ## II - Une affectation de moyens déconnectée des
 
@@ -6473,7 +6319,6 @@ Au sein des caisses d’assurance retraite et de santé au travail, les effectif
 La question de l’adéquation des effectifs à la charge de travail ou à la sinistralité ne paraît pas faire non plus l’objet d’une attention particulière. Si l’on rapproche le coût du risque du nombre d’agents par caisse d’assurance retraite et de santé au travail, on constate des écarts difficilement justifiables.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 COUR DES COMPTES -->
 
 <!-- tableau id=p350-t192 pages=350 -->
 - **Titre** : Tableau n° 3 : coût du risque par équivalent temps plein (ETP)
@@ -6529,7 +6374,6 @@ Presqu’aucune caisse d’assurance retraite et de santé au travail n’a pu �
 [^187]: 187 Etude 2009-081 : Caractérisation des entreprises ayant signé un contrat de prévention entre 1999 et 2007. Direction des risques professionnels de la caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS), juin 2009.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 COUR DES COMPTES -->
 
 ###### Le projet Points noirs-Points gris
 
@@ -6571,7 +6415,6 @@ La caisse nationale a précisé que le programme supposait une mobilisation des 
 [^189]: 189 Selon l’étude de la direction des risques professionnels de la caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS) 2011-077 de juin 2011 « Coûts des maladies professionnelles examinées par la commission prévue par l’article L. 176-2 du code de la sécurité sociale », le coût moyen d’un cancer professionnel serait compris entre 5 000 et 7 500 €, ce qui ne prend pas en compte les frais supportés par l’assurance maladie avant le certificat médical initial. 190 Une fiche établissement est ouverte lorsque l’établissement correspondant est identifié comme exposant potentiellement les salariés qui y travaillent à des produits susceptibles de provoquer des cancers professionnels. 191 Une action est terminée lorsque l’entreprise a mis en œuvre la mesure de prévention attendue à la suite du diagnostic effectué par la branche. 192 Effectifs identifiés comme exposés lors de l’ouverture des fiches. 193 Effectifs considérés comme soustraits aux risques lorsque les actions sont terminées.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 COUR DES COMPTES -->
 
 ##### 2 - Les programmes BTP, grande distribution et intérim
 
@@ -6614,7 +6457,6 @@ La prévention en matière d’accidents du travail et de maladies professionnel
 [^196]: 196 Ce choix assumé par la CNAMTS ne porte que sur des facteurs secondaires et ne peut, en conséquence, n’avoir que de faibles effets sur le taux de sinistres routiers. 197 Selon le baromètre santé 2010 de l’institut national de prévention et d’éducation pour la santé (INPES), « la consommation d’alcool sur le lieu de travail (hors repas et pots) concerne 16,4 % des actifs occupés (18,9 % des hommes et 10,3 % des femmes). 40 % des actifs occupés déclarent avoir consommé de l’alcool à la sortie du travail entre collègues (43 % des hommes et 32,6 % des femmes) ».
 
 <!-- p. 356 -->
-<!-- entete-page: 356 COUR DES COMPTES -->
 
 À cet égard, la branche doit relever un triple défi :
 
@@ -6647,7 +6489,6 @@ La Cour formule les recommandations suivantes :
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 COUR DES COMPTES -->
 
 RÉPONSE COMMUNE DE LA MINISTRE DES AFFAIRES SOCIALES
 
@@ -6670,7 +6511,6 @@ LES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES 359
 d’ailleurs permis de revoir, en tenant compte de nouvelles connaissances scientifiques, la désignation et l’intitulé des pathologies, liste de travaux ainsi que les délais de prise en charge, ce qui devrait permettre une amélioration et une homogénéisation du traitement des situations. Pour autant, il convient de rappeler que le système prévoit un certain nombre de critères permettant d’assurer que seuls les TMS d’origine professionnelle sont pris en charge par la branche ATMP (délai entre l’exposition au risque et la réalisation de celui-ci, liste des travaux réalisé.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 COUR DES COMPTES -->
 
 RÉPONSE DU MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
@@ -6693,7 +6533,6 @@ A propos de la prévention des troubles musculo-squelettiques, la Cour des compt
 S'agissant de la prévention des risques psychosociaux, il est vrai qu'elle requiert une meilleure connaissance de ces risques, qui constituent un objet important et sensible de la politique de santé au travail. Plusieurs chantiers ont été ouverts en ce sens. Ainsi les prochaines exploitations d'études ou enquêtes régulières (étude Conditions de travail 2012, enquête Santé et itinéraire professionnel 2010, SUMER 2010) devraient-elles comporter des volets substantiels sur les risques psychosociaux.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 COUR DES COMPTES -->
 
 RÉPONSE DU DIRECTEUR GÉNÉRAL DE LA CAISSE NATIONALE
 
@@ -6732,7 +6571,6 @@ La Cour souligne également une efficacité insuffisamment démontrée des incit
 La Cour regrette que les programmes de prévention ne ciblent pas les causes majeures de ce risque. Les priorités d’actions de la branche accidents du travail-maladies professionnelles ne portent effectivement pas majoritairement sur les facteurs  d’accidents que sont l’alcool, la vitesse, la prise de toxiques ou encore l’utilisation de téléphone portable, mais sur des axes spécifiques au milieu du travail, comme la sécurisation des véhicules professionnels, ou encore la prévention de l’alcoolisme en milieu professionnel. Ce choix volontaire procède de la nécessité de construire une action spécifique au milieu professionnel, complémentaire de celle plus générale des pouvoirs publics, afin d’éviter des redondances de politiques publiques. Les actions de la branche sont d’ailleurs menées en pleines coopération avec les autres acteurs publics, le Directeur des Risques Professionnels présidant le Comité de pilotage pour la prévention du risque routier professionnel, et étant membre du Conseil national de la sécurité routière (CNSR).
 
 <!-- p. 364 -->
-<!-- entete-page: 364 COUR DES COMPTES -->
 
 En conclusion, les orientations et les programmes de l’actuelle COG AT-MP tendent à mieux structurer les actions des Caisses dans le sens évoqué par la Cour. Cette évolution, très sensible par rapport à la situation antérieure, a d’ores et déjà porté ses fruits : les programmes nationaux d’actions coordonnées (PNAC) constituent un ferment puissant de cohérence du réseau. Cette option sera renforcée dans la prochaine COG AT-MP, aujourd’hui en cours de préparation. Le pilotage par la Direction des Risques Professionnels (DRP) de la CNAMTS sera renforcé, en développant une animation du réseau s’appuyant sur l’analyse des inégalités de sinistralités, d’une part, et sur celle de la dispersion des moyens mis en œuvre, d’autre part.
 
@@ -6751,7 +6589,6 @@ La Cour a contrôlé au cours des dernières années certains d’entre eux : le
 Une forte dynamique est constatée dans ce secteur (I), dans le cadre d’une gouvernance incertaine (II), avec pour conséquence de nombreux retards ou faiblesses qui nuisent au plein développement de ces téléservices (III).
 
 <!-- p. 366 -->
-<!-- entete-page: 366 COUR DES COMPTES -->
 
 Résumé des principales recommandations de la Cour (2008-2010)
 
@@ -6804,7 +6641,6 @@ La carte Vitale 2 dispose d'une sécurité renforcée et d’une capacité mémo
 [^201]: 201 Le régime général n’a identifié aucune carte Vitale falsifiée ou frauduleusement modifiée. Il n’a pas recensé les usages frauduleux de cartes valides, qui seraient très peu nombreux. La caisse nationale de l’assurance maladie des travailleurs salariés ne dispose que d’un agrégat « Usurpation droits - Usage frauduleux de carte Vitale, falsification ou fausse attestation de droits », qui recouvre un champ plus large que la seule fraude à la carte Vitale. Sans que cela soit exhaustif, seules 56 fraudes ont été dénombrées à ce titre en 2010, qui ont entraîné 21 saisines du parquet, une pénalité financière et 20 demandes de restitution de remboursements totalisant 255 668 €. Un recensement exhaustif serait utile car des problèmes de cartes Vitale en doublon ou non invalidée subsistent.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 COUR DES COMPTES -->
 
 ###### L’abandon de fonctionnalités de la carte Vitale 2
 
@@ -6837,7 +6673,6 @@ Le dossier pharmaceutique (DP), ouvert et géré par l’ordre des pharmaciens, 
 L’assurance maladie a entrepris de généraliser l’usage d’internet pour des téléservices utilisés à partir de postes de travail banalisés en le substituant à un système fermé comme l’a jusqu’à maintenant été le dispositif SESAM. A cet effet, la caisse nationale de l’assurance maladie des travailleurs salariés (CNAMTS) développe depuis 2010 le projet DESIR, pour remplacer progressivement ce dernier et étendre ses propres téléservices. Ces derniers sont déjà utilisés par une partie des professionnels de santé, avec 40 000 utilisateurs enregistrés qui saisissent en temps réel les déclarations de médecin traitant (27 % du total mi-
 
 <!-- p. 370 -->
-<!-- entete-page: 370 COUR DES COMPTES -->
 
 2012), les demandes d’accord préalable, de protocoles de soins de longue durée, d’arrêts de travail et qui accèdent à un historique des remboursements (mis en place depuis 2008 à un coût supérieur à 10 M€, mais fort peu utilisé).
 
@@ -6866,7 +6701,6 @@ Créés à partir de 2002, les groupements de coopération sanitaire (GCS) en in
 L’agence régionale de santé en est systématiquement membre, mais ne siège que dans quatre cas dans l’instance opérationnelle. Elle n’a signé ou préparé une convention avec le groupement de coopération sanitaire que dans huit cas et le prévoit dans neuf cas.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 COUR DES COMPTES -->
 
 Les effectifs salariés (226) de ces nouveaux maîtres d’ouvrage ont
 
@@ -6909,7 +6743,6 @@ La deuxième maîtrise d’ouvrage stratégique est celle de la direction de la 
 [^203]: 203 La maîtrise d’ouvrage stratégique décide des grandes orientations à moyen et long terme (objectifs, enjeux), dans des documents orientant les choix technologiques : par exemple, mise en commun de systèmes entre régimes, champ du dossier médical personnel, création d’un téléservice, photographie sur la carte Vitale, outils prioritaires de sécurisation des données, de lutte contre la fraude, etc. Les trois équipes mentionnées ici totalisent une vingtaine d’emplois spécialisés. Elles n’exercent pas une expertise informatique, cette dernière relevant des maîtres d’ouvrage et des maîtres d’œuvre chargés de produire les systèmes eux-mêmes.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 COUR DES COMPTES -->
 
 La troisième maîtrise d’ouvrage stratégique est celle de la délégation à la stratégie des systèmes d’information de santé (DSSIS) placée sous l’autorité du secrétaire général du ministère204. Un document d’orientation stratégique en matière de « e-santé » en cours de validation devrait préciser, plus d’un an après la création de cette délégation, le périmètre de ses activités et leur coordination avec les directions de l’administration centrale.
 
@@ -6938,7 +6771,6 @@ Pour sa part, la caisse nationale de l’assurance maladie des travailleurs sala
 Son schéma directeur informatique, validé par la direction de la sécurité sociale en 2011, comporte deux importants programmes : « 1 » (bouquet de téléservices à destination des assurés) et « 2 » (téléservices à destination des professionnels de santé). Leurs objectifs stratégiques sont étroitement liés aux enjeux inscrits dans la convention précitée : renforcer 205 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, chapitre XIII, la productivité dans les organismes de sécurité sociale du régime général. Sept. 2011, p. 381. 206 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, chapitre XI, Les transports de patients à la charge de l’assurance maladie, Septembre  2012, p. 310 ; chapitre XVIII, Les indemnités journalières versées au titre de la malade, p. 516. Le même rapport a souligné, a contrario, les inconvénients résultant de perturbations entrainant la non-délivrance de cartes Vitale (page 211) ou de l’impossibilité de les lire (p. 334). 207 Cour des comptes, Rapport 2010 sur l’application des lois de financement de la sécurité sociale, chapitre VI. Le système d’information de la branche maladie. Septembre 2010, p. 131.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 COUR DES COMPTES -->
 
 la qualité des soins, réduire le déséquilibre financier de l’assurance maladie, poursuivre l’amélioration de la qualité de service, avec des systèmes d’information réactifs et performants. Une nouvelle génération technologique permettant d’accélérer les traitements des feuilles de soins a été programmée, non plus par lots mais en temps réel ou légèrement différé. Une large palette d’autres services est en développement. Le principe de ce basculement fondé sur l’usage étendu d’Internet et l’évolution vers de nouveaux téléservices sont conformes aux standards technologiques actuels.
 
@@ -6963,7 +6795,6 @@ Ces difficultés sont aggravées par la réalisation de cette nouvelle solution 
 [^208]: 208 Centre technique des institutions de prévoyance (CTIP), fédération française des sociétés d’assurance (FFSA), fédération des mutuelles de France (FMF) et fédération nationale de la mutualité française (FNMF). Le ministère souligne, au demeurant, que les organismes d’assurance complémentaire ainsi fédérés ont toujours été attachés à un cloisonnement entre leurs propres systèmes et celui de l’assurance maladie obligatoire : cela les a conduit en 2012, toujours selon le ministère, à traiter en télétransmission moins d’un million de demandes de remboursement électroniques (DRE) par mois à comparer aux 100 millions de feuilles de soin électroniques (FSE) mensuelles traitées par l’assurance maladie obligatoire. 209 Les organismes d’assurance maladie complémentaires mentionnent d’ores et déjà que la CNAMTS a refusé d’inclure dans les flux de données SESAM Vitale les codes adoptés par eux pour plus de précision dans la gestion des actes de prévention, des devis et des prises en charge, ce qui leur a interdit d’en dématérialiser et donc d’en optimiser la gestion. 210 Les méthodes agiles reposent sur un cycle de développement qualifié d’itératif, incrémental et adaptatif, selon douze principes communs qui tendent à satisfaire avec pragmatisme le donneur d’ordre.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 COUR DES COMPTES -->
 
 Le conseil de surveillance de SESAM Vitale avait, à l’automne 2012, été réuni trois fois seulement depuis 2007. Il a été mis devant le fait accompli. Le comité directeur du GIE a bien été informé de la nouvelle stratégie de la CNAMTS, mais sans pouvoir peser sur les choix. L’accord-cadre inter-régimes sur lequel restera fondée la télétransmission des feuilles de soins et l’émission des cartes Vitale jusqu’à la mise en service du nouveau dispositif, au-delà de 2016, est ainsi de facto vidé de l’essentiel de sa substance. Ce recul va à l’encontre des préconisations de la Cour qui visaient notamment à renforcer la coordination des acteurs et la cohérence des stratégies poursuivies.
 
@@ -6994,7 +6825,6 @@ Si des progrès ont été accomplis ces dernières années, des mesures fortes d
 Après une longue phase de recherches, d’expérimentations régionales et de développements infructueux lancée en 2005, ce système de dossiers individuels est accessible nationalement sur internet depuis 2011. Il permet de grouper les données de suivi du patient : traitements, analyses, antécédents médicaux et chirurgicaux, comptes-rendus hospitaliers, radiologies, prévention. Deux ans après le déploiement selon une technologie enfin stabilisée, l’État n’avait cependant pas encore publié le décret définissant le champ du dossier médical personnel (DMP), dans l’attente, en accord avec la Commission nationale de l’informatique et des libertés (CNIL), de disposer de suffisamment d’éléments d’appréciation du fonctionnement du dispositif.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 COUR DES COMPTES -->
 
 Fin 2012, quelque 260 000 DMP avaient été ouverts, à un rythme quotidien d’un millier de créations et de deux mille dépôts de document mais sans que l’on puisse à ce stade se prononcer sur l’efficience du dispositif, faute notamment d’un volume suffisant de documents saisis et d’un ciblage sur des sites pilote et sur des populations prioritaires (par exemple malades en affections de longue durée), ce qui aurait facilité l’appréciation de son apport.
 
@@ -7025,7 +6855,6 @@ Parallèlement au DMP, l’assurance maladie a instauré par la convention médi
 [^211]: 211 Cour des comptes, du présent Rapport public annuel 2013, tome I-1, deuxième partie, chapitre I, Le médecin traitant et le parcours de soins coordonnés : une réforme inaboutie.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 COUR DES COMPTES -->
 
 ### B - Des difficultés à régler dans les téléservices réservés
 
@@ -7058,7 +6887,6 @@ Après la définition des principes fondateurs mi-2012, les premiers référenti
 Une homologation de logiciels a été entreprise par la direction générale de l’offre de soins dans le cadre du programme Hôpital numérique, mais elle ne sera étendue à l’informatique des professionnels de santé libéraux et du domaine médico-social qu’à plus long terme. Elle porte notamment sur la compatibilité de logiciels avec le dossier médical personnel, leur labellisation pour les maisons et pôles de santé et des certifications relevant de la Haute Autorité de santé en matière d’aide à la prescription.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 COUR DES COMPTES -->
 
 ##### 2 - Les problèmes liés à l’utilisation de la carte de professionnel de santé
 
@@ -7089,7 +6917,6 @@ Des incitations supplémentaires ont été instaurées par la convention médica
 Le programme 2 de la caisse nationale de l’assurance maladie des travailleurs salariés (CNAMTS) permettra d’alléger considérablement les 215 S’agissant d’une autre source d’économies, la dématérialisation des pièces justificatives destinées à la branche maladie, voir : Cour des comptes, Rapport 2012 sur l’application des lois de financement de la sécurité sociale. Septembre 2012, p. 63.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 COUR DES COMPTES -->
 
 contraintes ergonomiques et le coût du poste de travail du professionnel de santé. Il a prévu des référentiels et des cahiers des charges permettant aux éditeurs d’intégrer les téléservices dans les logiciels pour professionnels de santé de ville et conduisant à terme à abandonner le dispositif SESAM de transfert différé des données de facturation, qui sera assuré instantanément par Internet. Le GIE SESAM Vitale en assure une partie de la maîtrise d’œuvre, ainsi que celle du cadre d’interopérabilité entre téléservices et d’accès, tardivement mis en chantier, par les terminaux « nomades » évoqués plus haut.
 
@@ -7122,7 +6949,6 @@ L’offre industrielle est décisive du fait que les téléservices ne deviennen
 La difficulté est démultipliée par la variété des systèmes. Quelques 160 sociétés éditent environ 270 logiciels concurrents. Cette dispersion est largement atténuée par le fait que les quinze premiers éditeurs ont été choisis par environ 80 % des professionnels, ce qui leur donne les moyens d’adapter assez rapidement leurs logiciels, si les modifications réglementaires et stratégiques ne s’accumulent plus sans priorité clairement assumée par le ministère. Inversement, un seul fournisseur subsiste au terme de fusions successives pour les lecteurs de cartes propres à SESAM Vitale, ce qui peut être considéré comme une fragilité.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 COUR DES COMPTES -->
 
 Les représentants de l’industrie considèrent que sur les perspectives d’évolution à moyen terme, comme sur les changements réglementaires et tarifaires à paramétrer à très court terme, la concertation avec le ministère et avec la branche maladie demeure trop limitée pour leur apporter la visibilité nécessaire à leur stratégie de développement en termes d’adaptation, de compétitivité et de rentabilisation de l’outil industriel.
 
@@ -7159,7 +6985,6 @@ S’agissant plus spécifiquement du dossier médical personnel :
 [^216]: 216 Voir l’encadré résumant les principales de la Cour (2008-2010), notamment les recommandations n° 1, n° 3, n° 4, n° 5, n° 8, et n° 10.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 COUR DES COMPTES -->
 
 \5. formaliser la stratégie, la méthode et le calendrier d’interopérabilité entre le dossier médical personnel et les dossiers patients hospitaliers et les autres dispositifs similaires ; 6. faire établir entre l’ordre des pharmaciens et le GIP ASIP Santé un protocole définissant les modalités et le calendrier d’un rapprochement entre le dossier médical personnel et le dossier pharmaceutique ; 7. prévoir l’intégration systématique du dossier médical personnel dans le cadre de la politique conventionnelle de la caisse nationale de l’assurance maladie des travailleurs salariés avec les professions libérales de santé ; 8. identifier les coûts liés au dossier médical personnel et à son évaluation médico-économique en termes de gains d’efficience du système de soins et d’économies pour l’assurance maladie.
 
@@ -7188,7 +7013,6 @@ S’agissant plus spécifiquement du dossier médical personnel :
 Délégué général de la Fédération « Les entreprises des systèmes d’information sanitaires et sociaux » ( LESSIS)
 
 <!-- p. 392 -->
-<!-- entete-page: 392 COUR DES COMPTES -->
 
 RÉPONSE DE LA MINISTRE DES AFFAIRES SOCIALES
 
@@ -7229,7 +7053,6 @@ Je partage l’appréciation portée par la Cour concernant les risques qui peuv
 La CNAMTS, dans le cadre de sa convention d’objectif et de gestion et de son schéma directeur des systèmes d’information, a engagé, avec un réel volontarisme, la modernisation de son système d’information en mettant en œuvre notamment, ainsi que le souligne le rapport, des bouquets de télé-services, conformes à l’état de l’art technologique, à destination de ses assurés et des professionnels de santé, ainsi que des employeurs. Cette orientation lui permettra de valoriser son patrimoine applicatif et de se dégager des contraintes inhérentes aux technologies propriétaires dont l’obsolescence croissante risquerait, à terme, d’obérer sa capacité à aligner son système d’information sur les enjeux métier de l’assurance maladie et d’une manière plus générale sur les politiques publiques de sécurité sociale et de santé.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 COUR DES COMPTES -->
 
 C’est dans ce contexte que les services de l’Etat ont approuvé, en juillet 2011, le schéma directeur des systèmes d’information de la CNAMTS qui comporte notamment un programme ambitieux de développement de télé-services destinés aux professionnels de santé (programme 2).
 
@@ -7272,7 +7095,6 @@ Dans ce contexte, le ministère veillera à la compatibilité et l’interopéra
 S’agissant du troisième point, il convient de rappeler que l’objectif majeur de la concertation entre les organismes d’assurance maladie obligatoire est de s’assurer, d’une part, que l’offre de télé-services destinée aux professionnels de santé soit une solution inter-régimes transparente pour ces professionnels et couvrant l’ensemble des assurés sociaux, quel que soit leur régime de rattachement, et, d’autre part, que les moyens mis en œuvre soient mutualisés entre ces organismes.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 COUR DES COMPTES -->
 
 Ainsi, la réussite de ce programme est étroitement liée à l’effectivité de l’association de tous les organismes concernés, y compris les SLM (Sections Locales Mutualistes). Ainsi, l’équipe projet du programme comprend des représentants  de la MSA, du RSI et de la MFP.
 
@@ -7311,7 +7133,6 @@ Je considère comme une priorité de garantir l'interopérabilité des différen
 L’Etat et l’assurance maladie doivent avoir pour objectif principal de simplifier l’utilisation des systèmes d'information et télé-services de santé par les professionnels comme par les patients et les citoyens, d’en élever le niveau de sécurité et de confidentialité et d’en maîtriser les coûts.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 COUR DES COMPTES -->
 
 RÉPONSE DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU BUDGET
 
@@ -7346,7 +7167,6 @@ Progressivement, le développement de l'adhésion des professionnels à ces nouv
 Concernant l’assertion portée par la Cour d'une réalisation « brique par brique », la CNAMTS tient à préciser que les objectifs stratégiques du programme sont étroitement liés aux enjeux inscrits dans la convention d’objectifs et de gestion signée entre la CNAMTS et l'Etat :
 
 <!-- p. 400 -->
-<!-- entete-page: 400 COUR DES COMPTES -->
 
 − contribuer à renforcer la qualité des soins.
 
@@ -7407,7 +7227,6 @@ Au-delà de l’aspect technologique qui, comme vous le soulignez, est conforme 
 Si la CNAMTS assume effectivement les développements de certains composants informatiques des services inter régimes, le pilotage du programme associe l’ensemble des acteurs des autres régimes pour ce qui est de la conception et de l’architecture du système. En effet, au-delà des orientations stratégiques qui ont fait l’objet de débats lors de réunions périodiques avec l’ensemble des caisses membres de l’UNCAM, la gouvernance du programme s’articule autour d’un comité de pilotage inter régime qui associe la MSA, le RSI, la CNMSS désignée comme représentant de l’UNRS, et un certain nombre de mutuelles délégataires du régime obligatoire.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 COUR DES COMPTES -->
 
 Ces évolutions se mettent par ailleurs en œuvre dans un contexte plus général de réduction du nombre des systèmes d'information des organismes gestionnaires des régimes d'assurance maladie, pour des raisons tendant à la fois à la complexité des évolutions règlementaires et au coût de développement de ces systèmes.
 
@@ -7436,7 +7255,6 @@ Au-delà des projets d'évolutions progressives des fonctionnalités du système
 Toutes ces actions tendent à maintenir la dynamique d'évolution de services et de composants en cours, et à conforter les missions du GIE SESAM-Vitale tout en permettant aux équipes d'appréhender progressivement les évolutions du système de facturation SESAM-Vitale vers le futur système de facturation en ligne.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 COUR DES COMPTES -->
 
 RÉPONSE DU DIRECTEUR GÉNÉRAL DE LA FÉDÉRATION
 
@@ -7463,7 +7281,6 @@ La FNMF s’associe pleinement aux recommandations de la Cour pour améliorer la
 Elle saura alors se mobiliser pour apporter sa contribution au développement des téléservices et à l’amélioration des systèmes d’information de santé.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 COUR DES COMPTES -->
 
 RÉPONSE DU DIRECTEUR DE L’AGENCE DES SYSTÈMES
 
@@ -7512,7 +7329,6 @@ La CPS3 se présente en fait comme trois cartes en une : une carte CPS2ter, une 
 - Une carte CPS2ter pour assurer la compatibilité avec les applications déjà déployées sur le terrain. Les applications utilisant les API Sesam-Vitale, l'API CPS et/ou la Cryptolib CPS sont toujours en mesure, sans évolutions, de fonctionner avec la CPS3.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 COUR DES COMPTES -->
 
 - Une nouvelle carte conforme au standard industriel (IAS-ECC), qui représente la cible vers laquelle toutes les applications terrain doivent migrer à terme. La carte IAS-ECC constitue le standard choisi en France pour l’Administration. Ce standard prend en compte le standard européen ECC (European Citizen Card) et représente le socle de développement de l’ensemble de l’identité et donc de l’économie numérique en Europe. Encore récent, il doit permettre une offre industrielle interopérable et la normalisation des échanges entre la carte et le terminal (qu’il s’agisse d’un poste de travail personnel ou professionnel).
 
@@ -7545,7 +7361,6 @@ L’offre de services en cours de réalisation exclut toute contestation des cho
 Les échanges avec les industriels sur ce sujet comme sur le programme de travail de l’agence en général s’appuient sur une information régulière, notamment via les publications sur le site esante.gouv.fr et l’organisation périodique des « Journées Nationales des Industriels » très suivies par quelques 200 sociétés du secteur qui saluent la qualité du dialogue ainsi instauré.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 COUR DES COMPTES -->
 
 RÉPONSE DU DIRECTEUR GÉNÉRAL DU GROUPEMENT
 
@@ -7594,7 +7409,6 @@ Le rapport de la Cour rappelle que « la phase de transition (du système de té
 En complément  de la question soulevée sur la cible et la feuille de route devant conduire au remplacement total de SESAM-Vitale, il nous parait utile de préciser qu’il n’y a pas d’ambiguïté pour le GIE SESAM-Vitale quant à l’objectif de maintien en condition du système opérationnel avec une exigence élevée de qualité de services. Dans ce cadre, et contrairement à ce que pourrait suggérer  le rapport de la Cour, le GIE, à la demande de ses membres prévoit dans son plan d’actions d’assurer toutes les maintenances et évolutions nécessaires au service de télétransmission y compris, celles qui, comme les « droits en ligne » s’appuieront dès 2013 sur la nouvelle infrastructure de la CNAMTS.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 COUR DES COMPTES -->
 
 RÉPONSE DU SECRÉTAIRE GÉNÉRAL DE L’UNION
 
@@ -7613,7 +7427,6 @@ INSTITUTIONS DE PRÉVOYANCE (CTIP)
 Nous avions eu l'opportunité de nous exprimer, début novembre dernier, sur la version provisoire de ce document. Nous constatons que la version définitive que vous avez bien voulu nous communiquer, aborde les points essentiels de ce dossier. En conséquence, nous n'avons pas de remarque à formuler.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 COUR DES COMPTES -->
 
 RÉPONSE DU PRÉSIDENT DE LA FÉDÉRATION FRANÇAISE
 
@@ -7634,7 +7447,6 @@ L'ORDRE DES PHARMACIENS
 Je vous informe que le Conseil national de l'Ordre des pharmaciens n'a pas d'observation à porter sur ce document.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 COUR DES COMPTES -->
 
 RÉPONSE DU PRÉSIDENT DE LA HAUTE AUTORITÉ DE SANTÉ
 
@@ -7681,7 +7493,6 @@ Pourtant, cinq années plus tard, à l’issue d’un nouveau contrôle des comp
 D’autres constats apparaissent plus préoccupants encore. Le déclin de l’activité du CNED s’est poursuivi (I). L’établissement n’est pas en mesure de maîtriser des éléments clés de sa gestion (II). La mise à jour du cadre juridique délimitant les missions de service public de l’enseignement à distance reste peu cohérente (III). Enfin, le CNED et sa tutelle ont annoncé récemment une réorientation stratégique vers le domaine de la «formation en ligne »217, qui risque de se heurter à la fragilité des moyens humains, techniques et pédagogiques du Centre(IV)
 
 <!-- p. 420 -->
-<!-- entete-page: 420 COUR DES COMPTES -->
 
 Placé sous la tutelle du ministre de l’éducation nationale et du ministre de l’enseignement supérieur et de la recherche, le centre national d’enseignement à distance revendique la conception de 300 formations se déclinant en 3 000 modules, la mise à disposition d’outils et de méthodes de diffusion de contenus, le suivi pédagogique de chaque apprenant et l’intégration des technologies numériques dans les pratiques pédagogiques de l’enseignement à distance.
 
@@ -7720,7 +7531,6 @@ La cohérence de l'offre de formation du CNED n’est pas suffisamment assurée 
 [^219]: 219 Par exemple, les préparations aux examens de l’enseignement scolaire. 220 Par exemple, les diplômes professionnels, les formations de soutien scolaire, les concours et examens du domaine sanitaire et social, etc.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 COUR DES COMPTES -->
 
 La réforme tarifaire engagée en 2009 - qui s’est traduite par une augmentation moyenne en deux ans de 35 % du tarif des prestations relevant du marché - n’a pourtant pas été couplée à une redéfinition de l’offre de formation. En conséquence, si cette réforme a permis au CNED de stabiliser son chiffre d’affaires, elle s’est également traduite par une nouvelle baisse du nombre des inscrits.
 
@@ -7766,7 +7576,6 @@ Ce constat est d’autant plus préoccupant que, selon le directeur général, �
 L’absence de comptabilité analytique ne permet toujours pas à l’établissement de distinguer les prestations commerciales des prestations de service public et, par voie de conséquence, de justifier le montant de la subvention pour charges de service public. Elle ne permet pas non plus de fonder le montant des redevances facturées aux usagers du service public.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 COUR DES COMPTES -->
 
 Le CNED n’est pas davantage en mesure de s’assurer que les tarifs pratiqués sur le marché couvrent bien les coûts de revient de l’établissement, ce qui l’expose à des contentieux devant l’autorité de la concurrence.
 
@@ -7818,7 +7627,6 @@ En 2007, le ministère s’était engagé, en réponse aux observations de la Co
 [^223]: 223 Selon les chiffres de 2007. 224 Sections de techniciens supérieurs - Brevets de techniciens supérieurs (BTS), classes préparatoires aux grandes écoles.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 COUR DES COMPTES -->
 
 Conformément à cet engagement, un décret d’application a été publié le 27 février 2009. Ce texte charge le CNED d’assurer, pour le compte de l’État, le service public d’enseignement à distance, et précise : « A ce titre, il dispense un service d'enseignement à destination des élèves, notamment ceux qui relèvent de l'instruction obligatoire, ayant vocation à être accueillis dans un des établissements mentionnés aux articles L. 132-1 et L. 132-2225 et ne pouvant être scolarisés totalement ou partiellement dans un de ces établissements ».
 
@@ -7861,7 +7669,6 @@ Depuis la mise en œuvre de la loi du 23 avril 2005 d'orientation et de programm
 Pourtant, les moyens du CNED ne sont pas orientés, de façon coordonnée avec les établissements scolaires, vers l’accompagnement individualisé des élèves au-delà des heures de classe. Ils ne sont pas davantage utilisés pour aider les élèves en cas d’absence temporaire d’enseignants ou bien encore pour assurer à distance l’enseignement d’options ne justifiant pas d’effectifs suffisants au sein d’un établissement.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 COUR DES COMPTES -->
 
 Enfin, de façon générale, se pose la question de la capacité de l’établissement à associer ses prestations à distance à l’enseignement en présence des élèves. Ce positionnement, hybride parce qu’il combine les enseignements à distance et en présence, est actuellement développé par le CNED pour des prestations commerciales (notamment de formation continue et d’apprentissage, en partenariat avec les GRETA226), alors que les possibilités d’intervention du Centre à l’appui des établissements scolaires sont fort peu explorées : ainsi, faute d’un couplage entre les besoins recensés par les établissements scolaires et l’offre du CNED, celui-ci n’occupe pas toute la place qu’il pourrait prendre, par exemple, dans le domaine du soutien scolaire.
 
@@ -7898,7 +7705,6 @@ En effet, il fait valoir que « l’effort de notre développement devra se fair
 Or ce secteur est précisément celui pour lequel le CNED a enregistré le plus fort recul ces dernières années. Alors même que le marché de la formation professionnelle était en croissance d’environ 8 % par an, le nombre d’inscrits au CNED s’est effondré en dix années, passant de 59 500 inscrits en 1999 à 13 500 en 2009. Sur un marché global évalué à la même date à 31 Md€, le CNED n’en captait plus que
 
 <!-- p. 430 -->
-<!-- entete-page: 430 COUR DES COMPTES -->
 
 5 M€. Ce domaine d’intervention est  fortement concurrentiel et animé par de très nombreux intervenants, si bien que la légitimité de la présence d’un acteur public supplémentaire et son aptitude à y réussir peuvent prêter à interrogation.
 
@@ -7941,7 +7747,6 @@ En conséquence, la Cour formule les recommandations suivantes :
 \1. préciser le champ du service public et de la gratuité de l’enseignement à distance de façon cohérente avec les dispositions applicables au service public de l’enseignement scolaire ; 2. définir des objectifs et des modalités d’intégration de la formation en ligne dans  l’enseignement scolaire et en tirer les conséquences dans le contrat pluiriannuel ; 3. déterminer dans ce cadre le contenu des missions éventuellement assignées au CNED en matière de formation en ligne et les modalités correspondantes de  coordination de l’établissement avec les autres opérateurs et les services déconcentrés de l’éducation nationale ; 4. adapter les moyens en personnel du CNED aux missions ainsi définies.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 COUR DES COMPTES -->
 
 - au CNED :
 
@@ -7961,7 +7766,6 @@ En conséquence, la Cour formule les recommandations suivantes :
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 COUR DES COMPTES -->
 
 RÉPONSE DU MINISTRE DE L'ÉDUCATION NATIONALE
 
@@ -7988,7 +7792,6 @@ C’est aussi dans ce cadre que devra être clarifiée la question du périmètr
 L’article L. 132-2 du code de l’éducation dispose que « l’enseignement est gratuit pour les élèves des lycées et collèges publics qui donnent l’enseignement du second degré, ainsi que pour les élèves des classes préparatoires aux grandes écoles et à l’enseignement supérieur des établissements d’enseignement public du second degré ». Cet article n’établit pas un principe d’instruction gratuite de l’enseignement public du second degré ; la gratuité n’est ni liée à l’âge de l’enfant, ni même au niveau d’enseignement qu’il reçoit, mais à l’inscription de ce dernier dans un EPLE. Plus qu’un droit pour les élèves à recevoir un enseignement gratuit, cet article impose aux collèges et lycées publics l’obligation de ne pas percevoir de droit d’inscription. Le CNED n’est pas soumis à cette obligation.
 
 <!-- p. 436 -->
-<!-- entete-page: 436 COUR DES COMPTES -->
 
 Enfin, et au-delà d’une stricte analyse du droit actuel, il me semble nécessaire de revisiter la question de la gratuité dans le contexte du développement de l’accès en ligne des cours. Celui-ci permet d’envisager le développement, pour tous les publics relevant du service public d’un accès optionnel, mais soumis à redevance, à des documents papier, parallèlement à la restructuration de l’outil industriel et à l’indispensable évolution du modèle économique du CNED.
 
@@ -8011,7 +7814,6 @@ Sur la préparation aux concours enseignants de l'Éducation nationale, la Cour 
 Par ailleurs, la réforme de la formation des enseignants introduit un nouvel outil, l'école supérieure du professorat et de l'éducation (ESPE). Cette nouvelle composante universitaire aura pour mission d'organiser la formation des futurs enseignants mais aussi jouer un rôle majeur dans la formation continue des enseignants. Le CNED devra tisser des liens forts avec les universités afin d'adapter son offre de formation à distance avec la nouvelle organisation des masters « métiers de l'enseignement, de l'éducation et de la formation » ainsi que les nouveaux contenus de concours.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 COUR DES COMPTES -->
 
 RÉPONSE DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE
 
@@ -8038,7 +7840,6 @@ Dans l'intérêt d'une meilleure visibilité pour les parties prenantes et d'une
 Enfin, je prends note des observations de la Cour sur le recours aux postes adaptés, qui renvoient à la question plus générale de la gestion des ressources humaines de l'éducation nationale.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 COUR DES COMPTES -->
 
 RÉPONSE DU DIRECTEUR DU CENTRE NATIONAL
 
@@ -8097,7 +7898,6 @@ Alors que les recommandations de la Cour avaient vocation à constituer une feui
 AEF a connu une évolution chaotique et une grave dérive financière.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 COUR DES COMPTES -->
 
 ## I - Une fusion laborieuse
 
@@ -8142,7 +7942,6 @@ Dans son audit d’octobre 2011 sur la situation financière de l’AEF, l’ins
 [^228]: 228 La France détient 66,6 % des parts de TV5 Monde (dont 49 % détenues par l’AEF et 17,6 % par France Télévisions, Arte et l’institut national de l’audiovisuel). Les autres parts de TV5 Monde sont réparties entre la Suisse, la Communauté française de Belgique, le Canada et le Québec.
 
 <!-- p. 446 -->
-<!-- entete-page: 446 COUR DES COMPTES -->
 
 Le rapport d’information sur la réforme de l’audiovisuel extérieur de la France, publié par l’Assemblée nationale en mars 2012, a, pour sa part, envisagé de rendre le groupe France Télévisions actionnaire principal de TV5 Monde et de renforcer les liens des autres composantes de l’AEF avec France Télévisions et Radio France.
 
@@ -8179,7 +7978,6 @@ Cette tutelle partagée rend nécessaire la désignation d’un chef de file qui
 Ce ministère, qui exerçait à titre principal, à l’origine, la tutelle de l’audiovisuel extérieur, s’est désengagé afin de prévenir des risques de conflits d’intérêt. Il comportait autrefois une direction de l’audiovisuel extérieur dotée d’une cinquantaine d’agents dont ne subsiste plus qu’une sous-direction d’une dizaine d’agents, où un seul assure le suivi à temps plein de l’AEF. Pour autant, il est partie prenante des décisions concernant l’AEF. Il a, par exemple, conduit les analyses pour mieux cibler les zones géographiques de diffusion de l’AEF, en s’appuyant notamment sur l’expertise de ses postes diplomatiques.
 
 <!-- p. 448 -->
-<!-- entete-page: 448 COUR DES COMPTES -->
 
 Toutefois, les interventions du ministère des affaires étrangères se font au cas par cas et demeurent bien en deçà des enjeux que constitue l’action internationale de l’AEF. Ces enjeux justifient pleinement la création d’un comité stratégique dont le ministère serait l’acteur central.
 
@@ -8214,7 +8012,6 @@ Les projections réalisées en 2008 par l’AEF se fondaient sur une hausse de 1
 En fait, le développement de l’audience, qui devait permettre d’accroître l’attractivité du groupe auprès des annonceurs, a été remis en cause. D’une part, l’année 2009 a été marquée par la dégradation de la conjoncture économique, ce qui a conduit à une réduction des budgets des annonceurs. D’autre part, les difficiles négociations menées avec la filiale de France Télévisions, dénommée France Télévisions Publicité (FTP), au cours du second semestre 2009, ont perturbé la stratégie de recherche d’annonceurs et réduit les ressources initialement escomptées. La démarche d’externalisation, qui visait la commercialisation des espaces publicitaires de toutes les filiales de l’AEF, s’est finalement limitée à France 24, l’AEF conservant en interne la régie publicitaire de RFI et de Monte-Carlo Doualiya. En outre, la réorganisation du dispositif interne à l’AEF au cours de l’année 2010 a été préjudiciable aux recettes publicitaires de ces entreprises.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 COUR DES COMPTES -->
 
 Du fait de tous ces aléas, l’AEF a dû réviser à la baisse ses prévisions de ressources propres. Le plan d’affaires de la holding a été remanié à maintes reprises entre avril 2008 et février 2011, avec, à chaque fois, des prévisions moins élevées à court terme, mais toujours ambitieuses au-delà. Si le premier plan misait sur 26 M€ de ressources propres en 2012 et 39 M€ en 2013 (hors TV5 Monde), celui de février 2011 n’affichait plus que 9 M€ en 2012 et 19 M€ en 2015.
 
@@ -8247,7 +8044,6 @@ Selon les calculs de l’AEF, la mise en œuvre du premier plan de sauvegarde de
 [^230]: 230 Comme l’a relevé l’inspection générale des finances, 61 agents âgés de plus de 60 ans ont été admis parmi les bénéficiaires du plan. Le montant global des indemnités qui leur ont été versées s’est élevé à 10,1 M€, soit près de dix fois le montant des indemnités qui leur auraient été versées en cas de départ non anticipé à la retraite.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 COUR DES COMPTES -->
 
 Depuis la constitution de l’entreprise unique en janvier 2012, un second plan de sauvegarde de l’emploi concerne RFI, mais également France 24 et Monte-Carlo Doualiya. Il prévoit la suppression de 126 postes par des départs uniquement fondés sur le volontariat. Ces suppressions visent à limiter les doublons au sein de la nouvelle structure unique et à permettre aux 69 personnes de RFI, dont le départ n’avait pas été accepté dans le cadre du premier plan, de postuler à nouveau. L'économie attendue en année pleine de cette opération devait s'élever à 9,6 M€, soit, selon l’AEF, un retour sur investissement de deux ans et demi.
 
@@ -8280,7 +8076,6 @@ Cette entreprise publique a bénéficié, entre 2008 et 2011, de financements cr
 [^231]: 231 Le programme budgétaire 844 relève de la mission « Avances à l’audiovisuel public » qui est un compte de concours financiers regroupant les ressources publiques destinées aux organismes de l’audiovisuel public financés par la contribution à l’audiovisuel public (anciennement nommée « redevance »).
 
 <!-- p. 454 -->
-<!-- entete-page: 454 COUR DES COMPTES -->
 
 Une telle évolution, peu compatible avec la situation des finances publiques, devrait toutefois être contenue. 314,2 M€ ont été inscrits en loi de finances initiale pour 2012, soit une réduction de près de 16 %.
 
@@ -8317,7 +8112,6 @@ Le projet de regrouper les implantations de RFI et de France 24 remonte à avril
 Le regroupement a nécessité la prise à bail d’un immeuble, à proximité de France 24, appelé « Ilot 10 ». Cette opération était estimée à 24,9 M€ dont 21,5 M€ à prendre en charge par l’État. Le but était de disposer d’un seul site, des communications physiques étant possibles entre les bâtiments. D’une surface de 14 536 m2, le plateau de l’« Ilot
 
 <!-- p. 456 -->
-<!-- entete-page: 456 COUR DES COMPTES -->
 
 10 » devait permettre d’accueillir RFI ainsi qu’une partie des collaborateurs de Monte-Carlo Doualiya et de France 24. Toutefois, le comité d'entreprise de RFI a demandé à la direction de l’AEF que l’immeuble soit exclusivement réservé aux collaborateurs de RFI. L’expertise considérait que cet immeuble ne pouvait accueillir plus de 609 salariés, alors même que les architectes de l’AEF, se fondant sur les normes AFNOR, estimaient pouvoir en accueillir entre 650 et 700.
 
@@ -8360,7 +8154,6 @@ En 2009 en effet, l’AEF s’est doté d’un « baromètre » de suivi de son 
 [^232]: 232 Cette démarche devrait conduire à élargir les modulations salariales, sur la base d’une évaluation annuelle des compétences des agents.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 COUR DES COMPTES -->
 
 Ces initiatives constituent des progrès, même s’il ne s’agit pas de mesures d’audience réelle. En effet, ces mesures se fondent sur des réponses à des sondages qui ne permettent pas de distinguer l’audience effective des émissions de l’AEF de la simple connaissance de leur existence. En outre, la comparaison des données, année après année, est difficile, en raison des évolutions apportées aux méthodes de mesure de l’AEF.
 
@@ -8393,7 +8186,6 @@ La question de la disponibilité des antennes de l’AEF, en direct sur l’Inte
 [^234]: 234 Albanais, allemand, lao, polonais, serbo-croate et turc.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 COUR DES COMPTES -->
 
 Les diffusions radiophoniques en ondes courtes et moyennes sont progressivement délaissées par les auditeurs dans de nombreuses régions du monde, au bénéfice d’autres vecteurs tels que la FM, Internet ou la téléphonie mobile.
 
@@ -8426,7 +8218,6 @@ Enfin, l’AEF a connu une expansion de son audience mais au prix d’une augmen
 Des choix s’imposent donc à la société AEF pour définir ses cibles géographiques et technologiques, mais aussi pour dégager les financements nécessaires à ses ambitions.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 COUR DES COMPTES -->
 
 En conséquence, la Cour formule les recommandations suivantes :
 
@@ -8450,7 +8241,6 @@ Destinataire n’ayant pas répondu
 Ancien président-directeur général de l’audiovisuel extérieur de la France
 
 <!-- p. 464 -->
-<!-- entete-page: 464 COUR DES COMPTES -->
 
 RÉPONSE DU MINISTRE DES AFFAIRES ÉTRANGÈRES
 
@@ -8471,7 +8261,6 @@ L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 465
 France 24, RFI et TV5 Monde sont pour la France des outils d'influence extérieure essentiels. Aux côtés du Ministère de la Culture et de la Communication, ce Ministère veille à la meilleure adaptation de ce dispositif à l'évolution des enjeux internationaux. Son réseau diplomatique et culturel dans le monde contribue activement à son développement, dans des contextes locaux où les conditions de partenariats varient selon les situations politiques et technologiques.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 COUR DES COMPTES -->
 
 RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES
 
@@ -8500,7 +8289,6 @@ que votre rapport appelle de ses vœux et auxquelles nous sommes naturellement t
 Enfin, s'agissant de votre proposition de désigner le ministère des affaires étrangères comme principal responsable de la définition des orientations stratégiques de cette entreprise dans le secteur international, nous tenons à souligner la grande qualité de la coordination interministérielle entre les différentes tutelles de l'AEF et la nécessité que les positions de l'Etat restent définies dans un tel cadre. Par ailleurs, s'il est en effet fondamental que des priorités géographiques soient clairement définies en cohérence avec la stratégie diplomatique et économique du pays, il appartient aux seules instances de gouvernance de 1'entreprise de définir la stratégie de celle-ci dans le cadre des priorités définies avec l'Etat dans le COM. Le comité stratégique dont vous proposez la création ne pourrait jouer à ce titre qu’un rôle d’appui du conseil d’administration, qui reste en toute hypothèse la seule instance de décision en la matière.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 COUR DES COMPTES -->
 
 RÉPONSE DE LA MINISTRE DE LA CULTURE
 
@@ -8545,7 +8333,6 @@ Comme le relève la Cour, le non aboutissement des négociations sur le COM est 
 La Cour souligne les financements croissants dont a bénéficié l'AEF entre 2008 et 2011. Il me semble nécessaire de préciser que les montants évoqués dans le rapport intègrent les aides exceptionnelles de l'État, qui ont financé uniquement des dépenses d'investissement, de transition et des mesures ponctuelles (recapitalisation de RFI, déménagement de RFI à proximité de France 24, plans de sauvegarde de l'emploi).
 
 <!-- p. 470 -->
-<!-- entete-page: 470 COUR DES COMPTES -->
 
 En dehors de ces apports exceptionnels, la dotation publique à l'AEF a représenté 300 M€ en 2009, 312,6 M€ en 2010 et 326,7 M€ en 2011. Les moyens mis à disposition de l'AEF pour remplir sa mission ont été réduits à 314,2 M€ en 2012 (hors complément transitoire dû au moratoire décidé pendant la mission de Jean-Paul Cluzel).
 
@@ -8584,7 +8371,6 @@ La Cour critique à la fois le faible rôle du Ministère des Affaires étrangè
 L’AEF n’a pas à intervenir dans l’organisation de ses tutelles. Elle rappelle, toutefois, que l’exercice de la tutelle se partage entre d’un côté, le ministère de la Culture et de la Communication et le ministère des Affaires Etrangères, tutelles fonctionnelles, et de l’autre, le ministère de l’Economie et des Finances (Agence des participations de l’Etat et direction du Budget), tutelle financière. Chacune de ces administrations exerce une responsabilité spécifique. Ainsi la tutelle « culture » peut faire valoir son expertise au titre de l’évolution des médias, tout en apportant sa contribution à la définition de la trajectoire financière avec Bercy (les crédits budgétaires sont inscrits sur son programme et elle répartit, avec l’accord de la direction du budget, le produit de la contribution audiovisuelle publique). La tutelle « Affaires étrangères » fait part des priorités géopolitiques de son ministère dans la conduite de la politique audiovisuelle extérieure de la France. Chacune de ces deux tutelles de mission sont pilotes dans leur champ respectif.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 COUR DES COMPTES -->
 
 A ce titre, l’élaboration et la rédaction du projet de COM 2011/2014 ont donné toute leur place à ces deux tutelles fonctionnelles qui se sont réparties les tâches entre la première mission au caractère géostratégique affirmée et dont le chef de file était le MAE et la deuxième mission où l’intervenant principal était le MCC, Bercy étant chef de file pour la troisième mission. Mais il est vrai que la multiplicité des tutelles peut aussi diluer les responsabilités et la capacité d’appréhension des enjeux dans leur globalité.
 
@@ -8623,7 +8409,6 @@ Enfin, si on ajoute que toutes les entités de l’AEF sont à l’équilibre fi
 Initialement, l’AEF a défini un modèle économique risqué :
 
 <!-- p. 474 -->
-<!-- entete-page: 474 COUR DES COMPTES -->
 
 − la réalisation d’économies par des plans de départs, des
 
@@ -8676,7 +8461,6 @@ Malgré ce retour sur investissement pour l’Etat, l’AEF a su financer, sans 
 représentent chaque année 2,0 M€ soit, sur la période 2009 – 2012, un coût cumulé de 8,0 M€. Ce glissement annuel de masse salariale est en général financé par l’Etat chaque année pour les autres entreprises de l’audiovisuel public. En outre il convient d’attirer l’attention sur la structure particulière de coûts des médias qui composent l’AEF : dans une chaîne d’information en continu ou dans une radio, les contenus sont synonymes de salaires. Dès lors que l’Etat accepte une évolution des salaires dans le cadre des NAO (négociations annuelles obligatoires) et que les financements ne suivent pas la même évolution, la société est confrontée tôt ou tard à un effet de ciseau ;
 
 <!-- p. 476 -->
-<!-- entete-page: 476 COUR DES COMPTES -->
 
 − la poursuite du développement de France 24 qui n’était pas
 
@@ -8739,7 +8523,6 @@ Dans le cadre des financements publics exceptionnels, il convient donc de bien d
 [^236]: 236 Montant aussitôt récupéré par le budget de l’Etat, donc sans incidence sur les équilibres budgétaires.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 COUR DES COMPTES -->
 
 Les dépenses de déménagement de RFI et de MCD ne peuvent être confondues avec le financement de l’activité récurrente de l’AEF. Cette dotation exceptionnelle versée au titre du financement d’une partie du coût du projet immobilier ne concoure pas plus à l’activité habituelle de l’AEF que le chantier de réhabilitation de la Maison de la Radio ne bénéficie à l’exploitation courante de Radio France.
 
@@ -8780,7 +8563,6 @@ Cependant, la volonté d’avancer vite a prévalu sur la nécessité de penser 
 Dès lors, le calendrier de mise en œuvre du projet immobilier a été fortement décalé du fait d’imprévus, de l’opposition des instances représentatives du personnel de RFI (qui ont toujours refusé le déménagement), puis du moratoire imposé par l’Etat pendant le déroulement de la mission menée par J.-P. Cluzel. La recherche par la nouvelle direction de l’apaisement du climat social (en permettant aux IRP d’exercer leurs droits) a finalement permis d’obtenir l’avis des instances compétentes et le démarrage du déménagement des rédactions début décembre 2012. Mais tous ces retards font que sur un coût global du déménagement de 45 M€ les doubles loyers représentent plus de 11 M€ (dont 4 M€ au titre du moratoire et du décalage du calendrier de déménagement post moratoire). Toutefois, ce coût global reste un montant raisonnable compte tenu de la superficie globale du projet (14 500 m2). Hors mobilier et agencement, le coût de rénovation du bâtiment s’élève à 16 M€, soit un coût de 1 100€/m², ce qui est cohérent au regard de la norme communément admise pour de tel projet : 1 000€/m² pour des installations de bureaux et 1 300€/m² pour des installations techniques. Ce montant supporte également la comparaison avec les coûts des autres projets immobiliers menés ces dernières années (cf. France Télévisions) ou en cours (cf. Radio France).
 
 <!-- p. 480 -->
-<!-- entete-page: 480 COUR DES COMPTES -->
 
 En outre, il convient de rappeler que, sur les 45 M€, l’AEF prend à sa charge plus de 17 M€ qui se traduisent par une augmentation de ses dotations aux amortissements à partir de 2013, qui vient réduire d’autant les marges de manœuvres sur son cœur de métier.
 
@@ -8825,7 +8607,6 @@ A ce jour, les médias de l’AEF et son partenaire, TV5 Monde, mutualisent l’
 Par ailleurs, le contrat de l’étude EMS, réalisée par l’Institut Synovate, qui est une étude d’audience de leaders d’opinion sur l’ensemble de l’Europe à laquelle tous les concurrents TV d’AEF souscrivent car c’est un impératif pour les régies publicitaires, est négocié au niveau groupe, à la fois pour France 24 et TV5 Monde.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 COUR DES COMPTES -->
 
 Mener des études coûte cher. Le budget alloué aux médias de l’audiovisuel extérieur permettait antérieurement de mesurer moins de 30 pays par entité. Les synergies mises en place permettent désormais de mesurer plus de 40 pays à budget constant.
 
@@ -8862,7 +8643,6 @@ La stratégie de l’AEF a été réorientée le 12 juillet 2012 autour de la r�
 Le 8 octobre dernier -date de prise de fonction de la nouvelle Présidente directrice générale - la société était en état de choc et totalement désorganisée : deux plans de départs volontaires non ciblés portant sur 22 % des effectifs (niveau jamais atteint dans l’audiovisuel public, il convient de le rappeler), accompagnés d’une fusion brutale et insuffisamment préparée et d’un déménagement mal accepté, auraient pu avoir raison de son existence même. La société était dépourvue de DRH depuis 3 mois alors que 104 accords sociaux étaient tombés avec la fusion (février 2012) et devaient être renégociés avant le 31 mai 2013. Les délits d’entrave caractérisaient la gestion des instances sociales :
 
 <!-- p. 484 -->
-<!-- entete-page: 484 COUR DES COMPTES -->
 
 − pas de convocation du CE de RFI ;
 
@@ -8897,7 +8677,6 @@ Une réflexion est actuellement en cours pour améliorer l’organisation de la 
 Une réflexion stratégique a été lancée pour chaque chaine lors de séminaires ouverts à l’ensemble du personnel sur une base participative et interactive. Ces journées de réflexion ont recueilli un réel engouement, avec une importante mobilisation des salariés des trois médias. Elles ont permis de mesurer leur professionnalisme, leur engagement mais aussi leur très grande attente. Ce projet qui proposera une stratégie de distribution, accompagnée d’une politique de marketing–communication adéquate, selon une approche par pays, média, langue et support tant linéaire que non linéaire, servira de base de négociation au Contrat d’Objectifs et de Moyens avec l’Etat dont la conclusion est prévue dans le courant du premier semestre 2013 (selon le calendrier proposé par la DGMIC).
 
 <!-- p. 486 -->
-<!-- entete-page: 486 COUR DES COMPTES -->
 
 III – Problématique budgétaire
 
@@ -8936,7 +8715,6 @@ Les négociations avec les tutelles dans le cadre du futur Contrat d’Objectifs
 Aujourd’hui la dotation publique allouée à l’Audiovisuel Extérieur de la France dans son ensemble représente 8,7 % des financements de l’audiovisuel public français, ce qui est somme toute très faible au regard des missions imparties à une chaîne généraliste mondiale sous-titrée en 13 langues (TV5 Monde), trois chaînes mondiales d’information en continu en trois langues (France 24), une radio internationale en douze langues (RFI) et une radio arabophone présente dans le monde arabe (MCD).
 
 <!-- p. 488 -->
-<!-- entete-page: 488 COUR DES COMPTES -->
 
 La politique menée jusqu’à présent, avec des calendriers mal maîtrisés, consistant à piloter les activités et le développement de l’AEF par une approche purement budgétaire visant à réduire les coûts, a atteint ses limites. Le changement de stratégie décidé par l’Etat en juillet 2012 doit permettre à l’AEF et aux médias qui la composent d’assurer la pérennisation et le développement de leur activité en réaffirmant l’importance de leurs missions fondamentales dans un cadre social et humain stabilisé. L’Etat doit accompagner ce nouveau départ si sa volonté est bien de doter la France d’un dispositif audiovisuel extérieur à la mesure des enjeux de notre temps.
 
@@ -8957,7 +8735,6 @@ Le rapport public annuel 2009 de la Cour faisait état de la volonté des minist
 [^237]: 237 Communication adressée par le premier président de la Cour des comptes à un ministre pour lui faire part des observations formulées par la Cour à l'issue d'un contrôle.
 
 <!-- p. 490 -->
-<!-- entete-page: 490 COUR DES COMPTES -->
 
 Un nouveau contrôle de la Cour sur la gestion de la caisse, portant sur les exercices 2006 à 2011, a mis en évidence que les dysfonctionnements signalés en 2008 et en 2009 ont perduré, tandis que le statu quo continue de prévaloir en ce qui concerne le rôle et l’organisation de la caisse.
 
@@ -9004,7 +8781,6 @@ Le taux définitif de non-paiement des indemnités est celui constaté à l’is
 [^238]: 238 Cette période part chaque année du 1er avril et se termine le 31 mars de l’année suivante.
 
 <!-- p. 492 -->
-<!-- entete-page: 492 COUR DES COMPTES -->
 
 Ainsi, pendant encore cinq exercices après le précédent contrôle de la Cour, le niveau – croissant - des indemnités définitivement impayées a été constamment supérieur au plancher constaté à la fin de l’exercice 2001-2002 (7 %), jusqu’à atteindre près de 10 % des indemnités dues, soit près de 20 M€ en mars 2011. Ces chiffres dépassent donc un niveau déjà signalé par la Cour comme excessif.
 
@@ -9051,7 +8827,6 @@ Au total, il apparaît que, dans le cadre législatif et réglementaire actuel, 
 [^239]: 239 Cet objectif se matérialise par un taux de provisionnement des indemnités à hauteur de 97 %.
 
 <!-- p. 494 -->
-<!-- entete-page: 494 COUR DES COMPTES -->
 
 ### B - L’assiette et le versement des cotisations sociales
 
@@ -9092,7 +8867,6 @@ Le ministère chargé des affaires sociales indique qu’un amendement du gouver
 [^241]: 241 Dont la caisse des congés payés du secteur des spectacles.
 
 <!-- p. 496 -->
-<!-- entete-page: 496 COUR DES COMPTES -->
 
 b) Les cotisations à l’AGS
 
@@ -9133,7 +8907,6 @@ entre 2006 et 2011, en raison du changement de mode de traitement des demandes d
 [^242]: 242 Total des postes : achats et charges externes, [y compris les coûts de gestion du guichet unique du spectacle occasionnel (GUSO)], impôts et taxes, salaires, charges sociales, dotations aux amortissements et dotations (nettes) aux provisions (source : commissaires aux comptes de la caisse des congés spectacles). Le GUSO, géré par Pôle emploi, est le dispositif (obligatoire) simplifié de déclaration et de paiement des cotisations sociales destiné aux employeurs qui n'ont pas le spectacle vivant comme activité principale.
 
 <!-- p. 498 -->
-<!-- entete-page: 498 COUR DES COMPTES -->
 
 − les dépenses de fonctionnement informatique ont progressé
 
@@ -9176,7 +8949,6 @@ Deux documents portant la signature du président ont bien accordé les relèvem
 La Cour relève, en outre, que l’augmentation du taux de paiement des indemnités de congés payés ne figure pas parmi les objectifs explicites fixés au délégué général, alors même qu’il s’agit de la principale obligation de la caisse vis-à-vis des intermittents.
 
 <!-- p. 500 -->
-<!-- entete-page: 500 COUR DES COMPTES -->
 
 Enfin, entre août 2009 et juillet 2011, le nouveau délégué général a continué de profiter du contrat de location du véhicule de fonction de son prédécesseur. Toutefois, à la différence de la déléguée générale précédente, l’utilisation personnelle de ce véhicule n’a pas été déclarée comme avantage en nature. Sur la base du montant de l’avantage en nature déclaré par son prédécesseur, les sommes non déclarées pendant 23 mois par le délégué général actuel représentent au total 6 686 €. Le délégué général s’est engagé à régulariser cet avantage auprès de l’URSSAF et des services fiscaux.
 
@@ -9219,7 +8991,6 @@ Dans sa réponse au rapport public annuel 2009, le président de la caisse indiq
 Selon la caisse elle-même, au 1er janvier 2009, « aucun contrôle interne n’a fait l’objet de mise en œuvre ». Même si elle explique, par ailleurs, qu’elle a mis en place des procédures pour limiter les risques de fraude, sécuriser les opérations financières et définir ou actualiser des procédures pour une organisation plus efficace, il n’en demeure pas moins que plusieurs des actions annoncées par le président de la caisse, début 2009, n’ont pas été menées à bien, notamment en ce qui concerne le recueil de procédures. La structuration d’un contrôle interne centralisé n’a pas constitué une priorité pour la caisse.
 
 <!-- p. 502 -->
-<!-- entete-page: 502 COUR DES COMPTES -->
 
 ## III - Une réforme annoncée mais toujours pas mise
 
@@ -9258,7 +9029,6 @@ Ce rapport n’apporte donc pas de contribution déterminante à l’appui de l�
 [^243]: 243 Direction de l’animation de la recherche, des études et des statistiques du ministère chargé du travail. 244 Département des études de la prospective et des statistiques du ministère chargé de la culture.
 
 <!-- p. 504 -->
-<!-- entete-page: 504 COUR DES COMPTES -->
 
 ###### Le groupe de protection sociale AUDIENS
 
@@ -9303,7 +9073,6 @@ Les arguments souvent avancés en faveur de ce maintien ne paraissent pas conclu
 Un premier argument fait valoir que, du fait d’un versement des indemnités en une seule fois à compter du mois de mai, le régime aurait un caractère incitatif à la prise effective de congés par rapport au versement fractionné de petites sommes à la fin de chaque contrat. Cet argument sous-entend que les congés seraient à prendre en une seule fois, ce qui n’est déjà plus le cas de la plupart des salariés et, vraisemblablement encore moins, des intermittents. Il n’existe au demeurant, pour le moment, aucun contrôle ni sur la date de début de congé245, ni sur l'utilisation que fait le salarié de cette période - vrai congé ou travail rémunéré. L’argument revient en fait à justifier, sur la base d’une conception de la prise de congés ne correspondant plus aux pratiques actuelles, le maintien d’un mode de paiement dont il a éte démontré qu'il ne bénéficie pas à une partie des intermittents, ce qui est pour ces derniers un obstacle plus grand à la prise effective des congés.
 
 <!-- p. 506 -->
-<!-- entete-page: 506 COUR DES COMPTES -->
 
 Un autre argument, qui n’est pas davantage décisif, soutient que le calcul actuel de l’indemnité de congé payé des intermittents, incluant dans sa base l’indemnité de l’année antérieure, serait plus favorable que l’indemnité compensatrice de droit commun qui n’en tient pas compte. Or, la loi ne fixe que le montant minimal de l’indemnité compensatrice, rien n’empêcherait de décider, par la voie conventionnelle, d’un mode de calcul plus favorable de cette indemnité en cas de retour au régime de droit commun pour les intermittents.
 
@@ -9357,7 +9126,6 @@ La Cour recommande d’appliquer le droit commun, - i.e., le paiement direct des
 <!-- /tableau -->
 
 <!-- p. 510 -->
-<!-- entete-page: 510 COUR DES COMPTES -->
 
 RÉPONSE DU MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
@@ -9398,7 +9166,6 @@ Dans l'immédiat, il convient, d'une part, que la Caisse procède à la régular
 Tel est le sens de la demande formelle adressée conjointement par le Directeur général du travail et le Directeur général de la création artistique au président et au délégué général de la Caisse.
 
 <!-- p. 512 -->
-<!-- entete-page: 512 COUR DES COMPTES -->
 
 RÉPONSE DE LA MINISTRE DE LA CULTURE
 
@@ -9429,7 +9196,6 @@ Mais ces constats ne me paraissent pas devoir remettre en cause le principe mêm
 En revanche, et afin d'améliorer la prestation offerte, le Gouvernement, s'appuyant sur les observations déjà formulées par la Cour dans son rapport public de 2009, a engagé un processus de réforme de la gouvernance de l'organisme associé à une délégation de la gestion opérationnelle au groupe AUDIENS dans le cadre d'un contrat d'objectifs et de progrès. Cette mesure doit être mise en œuvre dans les meilleurs délais, notamment dans son volet de rapprochement opérationnel. La finalisation de cette réforme requiert l'adhésion des membres de l'association. Considérant que le conseil d'administration n'est plus en mesure de délibérer valablement et que le recours à la cooptation prévue par des statuts serait dans ce cas abusive, il a été demandé au président et au délégué général de procéder - dans les meilleurs délais - à l'élection d'un nouveau conseil d'administration dans les conditions statutaires. Ce nouveau conseil devra procéder aussi rapidement que possible au transfert de la gestion des congés à AUDIENS.
 
 <!-- p. 514 -->
-<!-- entete-page: 514 COUR DES COMPTES -->
 
 RÉPONSE DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU BUDGET
 
@@ -9464,7 +9230,6 @@ Le rapport définitif n'a pu exclure que la substitution du versement d'un compl
 La Caisse met enfin en œuvre une mutualisation complète des indemnités de congés payés, si bien que les salariés qui les ont demandées les perçoivent toujours et immédiatement, même si leur employeur n'a pas encore acquitté ses cotisations à la Caisse.
 
 <!-- p. 516 -->
-<!-- entete-page: 516 COUR DES COMPTES -->
 
 Il est donc probable que la disparition du système mutualisé des congés payés auquel les organisations syndicales sont attachées entraînerait une régression du statut social des intermittents du spectacle.
 
@@ -9493,7 +9258,6 @@ de la part de la personne en laquelle le Conseil d'Administration avait placé s
 Au total les réformes engagées depuis 2007 ont sensiblement amélioré le versement des indemnités de congés payés aux bénéficiaires selon le seul dispositif qui permet aux intermittents du spectacle de prendre effectivement leurs congés payés.
 
 <!-- p. 518 -->
-<!-- entete-page: 518 COUR DES COMPTES -->
 
 RÉPONSE DU DÉLÉGUÉ GÉNÉRAL DE LA CAISSE LES CONGÉS
 
@@ -9542,7 +9306,6 @@ La forte hausse du coût de l'opération par rapport à l'estimation s’est rap
 [^246]: 246 Blaye-les-Mines, Cagnac-les-Mines, Carmaux, Le Garric, Saint-Benoît-de-Carmaux et Taix.
 
 <!-- p. 522 -->
-<!-- entete-page: 522 COUR DES COMPTES -->
 
 En 2007, la Cour et la chambre régionale des comptes de Midi-Pyrénées mettaient tout particulièrement en exergue les difficultés d’exploitation du site, l’impossibilité d’assurer l’équilibre financier de l’opération et un bilan socio-économique décevant. De même, la dualité des structures ne favorisait pas une vision d'ensemble de l'opération, les six communes fondatrices du syndicat de la Découverte ne disposant pas de l'envergure financière permettant d'assurer le portage de l'opération.
 
@@ -9567,7 +9330,6 @@ Source : Cap’ Découverte.
 Le syndicat mixte assure, également, la gestion de la maison de la musique, un équipement culturel proposant des concerts et des manifestations « d’arts croisés » (cirque, danse, musique) dans deux salles de spectacles (630 et 200 places) et grâce à des studios d’enregistrement. Il accueille également, en résidence, des artistes pour la préparation de leur spectacle. Ce deuxième ensemble d’activités est retracé dans un budget annexe du syndicat mixte.
 
 <!-- p. 524 -->
-<!-- entete-page: 524 COUR DES COMPTES -->
 
 Enfin, un parc de loisirs d’une superficie de 91 hectares est confié, par délégation de service public247, à une société privée. Cette délégation de service public est suivie dans un deuxième budget annexe du syndicat mixte.
 
@@ -9627,7 +9389,6 @@ La faible attractivité d’un site, confronté à une offre régionale fortemen
 Aussi, le complexe s’est-il réorienté vers un équipement de loisir familial, s’adressant principalement à une clientèle de proximité. Dans ces conditions, il ne dispose pas, sur le plan commercial, de marge de progression suffisante pour envisager une croissance significative de sa fréquentation, et partant, de ses ressources propres.
 
 <!-- p. 526 -->
-<!-- entete-page: 526 COUR DES COMPTES -->
 
 Dans l’équilibre global, il convient également de prendre en considération la fréquentation liée au pôle « spectacles » et à l’activité de la maison de la musique. En 2012, celle-ci a accueilli 20 000 visiteurs et 9 250 artistes, alors que les prévisions initiales portaient sur 113 250 entrées248.
 
@@ -9668,7 +9429,6 @@ S’élevant en 2012 à 5,41 M€, le budget de fonctionnement du syndicat mixte
 Ainsi, pour un montant de recettes de fonctionnement inférieur à 1 M€ (0,81 M€ en 2012), le déficit de fonctionnement à couvrir par les collectivités s’élève à 4,6 M€.
 
 <!-- p. 528 -->
-<!-- entete-page: 528 COUR DES COMPTES -->
 
 Depuis la refonte de ses statuts intervenue le 29 décembre 2006, l’équilibre financier du syndicat mixte est assuré par les collectivités territoriales membres. En 2012, elles auront ainsi versé un montant total de 4,6 M€ de subventions d’équilibre, émanant de la région Midi-Pyrénées (2,14 M€), du département du Tarn (2,14M€) et du syndicat de la Découverte (0,32M€)251. Sur la période 2009 à 2011, la part des aides publiques représente ainsi près de 99 % des recettes totales du syndicat mixte.
 
@@ -9705,7 +9465,6 @@ Dans son compte-rendu du 4 avril 2012, le comité syndical indique qu'une partie
 [^252]: 252 L'article 1er de l'arrêté du 29 décembre 2006 a modifié celui du 2 octobre 2000 ; le syndicat mixte a désormais pour objet « de réaliser ou faire réaliser toutes opérations foncières, d'aménagement, d'équipement et immobilières portant sur le domaine dont il est propriétaire et toutes opérations pouvant concourir au développement de ce domaine ; (il est également chargé) d'assurer ou de faire assurer la gestion des biens et activités situés dans l'emprise du domaine dont il est propriétaire et l'exécution des conventions ».
 
 <!-- p. 530 -->
-<!-- entete-page: 530 COUR DES COMPTES -->
 
 Dans ces conditions, il ne fait pas de doute qu’à périmètre constant, la nécessité d’investir dans le renouvellement et la maintenance des équipements va inéluctablement s’imposer aux collectivités territoriales concernées.
 
@@ -9742,7 +9501,6 @@ Le renouvellement de la délégation de service public, avec pour objectif de r�
 Au-delà, l’enjeu est, à ce jour, de réduire, voire de supprimer totalement, l’activité commerciale assurée par le délégataire (tyrolienne, téléski nautique, pistes de descentes) afin de diminuer les coûts d’exploitation et, par voie de conséquence, le montant du déficit pesant sur les collectivités publiques. Le complexe Cap’Découverte doit pouvoir s’orienter vers une activité centrée sur un parc en libre accès pour le public, des salles de spectacles, une auberge et un camping. Une telle orientation aurait le mérite de réduire les engagements financiers à venir des collectivités territoriales du Tarn.
 
 <!-- p. 532 -->
-<!-- entete-page: 532 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATION _________
 
@@ -9772,7 +9530,6 @@ assurée par le délégataire (tyrolienne, téléski nautique, pistes de descent
 <!-- /tableau -->
 
 <!-- p. 534 -->
-<!-- entete-page: 534 COUR DES COMPTES -->
 
 RÉPONSE DU MINISTRE DE L’INTÉRIEUR
 
@@ -9807,7 +9564,6 @@ Il est effectif que le site n'a pas atteint à ce jour la fréquentation que ses
 Pour autant, une telle infrastructure peut constituer un pôle porteur pour le développement d'un tourisme de proximité et d'excursion, susceptible de répondre aux attentes de publics qui modifient leurs comportements et leur consommation touristique.
 
 <!-- p. 536 -->
-<!-- entete-page: 536 COUR DES COMPTES -->
 
 Que ce soit dans le cadre d'une recherche d'authenticité, qui se traduit par une appétence de plus en plus affirmée pour le tourisme vert ou patrimonial par exemple, ou en raison de restrictions du budget vacances, les offres telles que celles proposées par CAP'Découverte connaissent une nouvelle attractivité.
 
@@ -9830,7 +9586,6 @@ RÉPONSE DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE L’ÉCONOMIE ET DES FINA
 Je partage dans son ensemble votre analyse et je ne souhaite pas apporter d’éléments complémentaires à votre rapport.
 
 <!-- p. 538 -->
-<!-- entete-page: 538 COUR DES COMPTES -->
 
 RÉPONSE DU PRÉSIDENT DU CONSEIL RÉGIONAL
 
@@ -9875,7 +9630,6 @@ Là encore, je reste d’autant plus à l’aise pour vous en parler que je suis
 En outre, et bien avant que la Cour n’en fasse la préconisation, j’ajoute que j’ai pris l’initiative d’un rapprochement entre la Maison de la Musique du S.M.A.D. Cap Découverte et la Scène Nationale « Les Cordeliers » d’Albi, justement afin de rechercher la mutualisation et la complémentarité que vous évoquez.
 
 <!-- p. 540 -->
-<!-- entete-page: 540 COUR DES COMPTES -->
 
 Pour être plus précis encore, dans ma réponse, j’indique que, sur proposition de la Région, une collaboration a vu le jour et s’est formalisée, entre l’association gérant la Scène Nationale d’Albi et le S.M.A.D. Cap Découverte, dont dépend la Maison de la Musique, au travers d’accords de co-réalisation, lesquels sont effectifs à la date de ce courrier.
 
@@ -9920,7 +9674,6 @@ En effet, il n’était pas concevable, pour reprendre les préconisations de l�
 - le remboursement anticipé des prêts.
 
 <!-- p. 542 -->
-<!-- entete-page: 542 COUR DES COMPTES -->
 
 auxquels se seraient ajoutés les coûts d’entretien liés au libre accès et le coût social et économique auquel aurait été à nouveau confronté ce bassin.
 
@@ -9941,7 +9694,6 @@ LE COMPLEXE CAP’ DÉCOUVERTE À CARMAUX (TARN)                                
 Le Conseil Général du Tarn a jusqu’à présent toujours privilégié la dimension d’aménagement du territoire de ce projet, bien au-delà des 800 hectares de son périmètre, en considérant que, même déficitaire, Cap Découverte fait partie d’une démarche globale, tant en faveur du développement économique du Carmausin, que dans le cadre de l’offre d’activités et d’équipements nécessaire au développement touristique de l’ensemble du Département.
 
 <!-- p. 544 -->
-<!-- entete-page: 544 COUR DES COMPTES -->
 
 RÉPONSE DU PRÉSIDENT DU SYNDICAT MIXTE POUR
 
@@ -9990,7 +9742,6 @@ En conclusion, il apparaît que le SMAD a su faire des choix qui allient la dimi
 Je peux revendiquer la place du SMAD comme acteur du développement local. Il contribue et permet, au travers de son rayonnement, de son patrimoine et de ses capacités d’accueil, à l’œuvre collective et à l’esprit politique des actions déployées par ses collectivités adhérentes, au bien-être de chacun à un coût tout à fait acceptable.
 
 <!-- p. 546 -->
-<!-- entete-page: 546 COUR DES COMPTES -->
 
 Il reste maintenant à poursuivre nos investigations pour limiter les conséquences irréversibles de l’exploitation houillère sur la qualité de l’eau et le milieu naturel. L’ensemble des collectivités adhérentes du SMAD est partie prenante de cet enjeu incontournable pour l’avenir de nos concitoyens et pour s’inscrire durablement dans une gestion ambitieuse en matière de reconversion industrielle.
 
@@ -10015,7 +9766,6 @@ Ces financements n’avaient pu enrayer la dégradation de la situation financi�
 [^253]: 253 Cour des comptes, Rapport public annuel 2007, pp. 515 à 569.
 
 <!-- p. 548 -->
-<!-- entete-page: 548 COUR DES COMPTES -->
 
 Le maire n’a pas mis en œuvre les recommandations que la chambre a formulées depuis 2003 dans ses rapports d’observations définitives et ses 29 avis budgétaires.
 
@@ -10056,7 +9806,6 @@ Toutes les communes du périmètre d’intervention de Marne-la-Vallée ont conn
 La population du Val de Bussy représente aujourd’hui 24 % de celle de Marne-la-Vallée. Au sein du secteur III, avec ses 22 000 habitants, Bussy-Saint-Georges concentre 32 % de la population du Val de Bussy et 8 % de la population totale de Marne-la-Vallée.
 
 <!-- p. 550 -->
-<!-- entete-page: 550 COUR DES COMPTES -->
 
 <!-- tableau id=p550-t191 pages=550 -->
 - **Titre** : Évolution du nombre d’habitants de Marne-la-Vallée
@@ -10110,7 +9859,6 @@ Les relations avec l’aménageur public EPAMARNE sont toujours complexes, l’�
 L’examen de la fiabilité des comptes met en évidence de graves manquements aux règles budgétaires et comptables, ainsi qu’aux dispositions du code général des collectivités territoriales, en matière de rattachement des charges. Les autorisations budgétaires votées par le conseil municipal s’avèrent régulièrement insuffisantes, les factures relatives à des prestations effectuées au cours d’un exercice sont, de fait, enregistrées sur le plus proche exercice permettant leur paiement.
 
 <!-- p. 552 -->
-<!-- entete-page: 552 COUR DES COMPTES -->
 
 Cette pratique récurrente a permis de reporter en 2009 2,2 M€ de factures relatives à l’exercice 2008, puis d’atteindre un pic en 2010 avec un montant de 5,2 M€ de factures reportées. En 2011, ce montant était encore de 2,1 M€.
 
@@ -10151,7 +9899,6 @@ Cette pratique constatée à Pont-Saint-Esprit (Gard)257 ou Hénin-Beaumont (Pas
 [^257]: 257 Cour des comptes, Rapport public annuel 2009, pp. 347 à 362 et Rapport public annuel 2012 (tome II), pp347 à 366. 258 Cour des comptes, Rapport public annuel 2010, pp. 434 à 457.
 
 <!-- p. 554 -->
-<!-- entete-page: 554 COUR DES COMPTES -->
 
 Cour, de modifier le code général des collectivités territoriales pour y faire obstacle.
 
@@ -10196,7 +9943,6 @@ Les deux autres contrats ont trait, pour l’un, à la réalisation d’un compl
 La commune a ainsi, en recourant à la formule du contrat de partenariat, potentiellement accru de façon significative (42 M€) son endettement total qui pourrait atteindre 112 M€. En faisant ces choix, elle s’est lancée dans des projets dont les dimensions dépassent largement les besoins strictement liés à l’accroissement démographique. 260 La recherche d’un emprunt bancaire de 22 M€ en 2010 et 2011 n’a jamais abouti, mais a consommé 83 750 € de frais d’intermédiaires.
 
 <!-- p. 556 -->
-<!-- entete-page: 556 COUR DES COMPTES -->
 
 ### D - Un doublement des taux d’imposition entre 2006 et
 
@@ -10247,7 +9993,6 @@ Pour la commune de Bussy-Saint-Georges :
 <!-- /tableau -->
 
 <!-- p. 560 -->
-<!-- entete-page: 560 COUR DES COMPTES -->
 
 RÉPONSE DU MINISTRE DE L’INTÉRIEUR
 
@@ -10278,7 +10023,6 @@ Vous indiquez que les préconisations formulées par la Cour dans ses précéden
 Le Gouvernement examine la possibilité d'insérer des dispositions en ce sens dans le projet de loi de décentralisation et de réforme de l'action publique actuellement soumis à la concertation et qui sera prochainement examiné par le Parlement.
 
 <!-- p. 562 -->
-<!-- entete-page: 562 COUR DES COMPTES -->
 
 RÉPONSE DE LA PRÉFÈTE DE SEINE-ET-MARNE
 
@@ -10301,7 +10045,6 @@ Enfin, la collectivité conteste devant le juge administratif les arrêtés de r
 En conclusion, malgré de multiples saisines, depuis 2003, de la Chambre Régionale des Comptes ou du tribunal administratif et malgré plusieurs plans de redressement proposés par la CRC, la situation financière de la commune continue à être extrêmement dégradée et aggravée par les dérives de gestion constatées. Dans ce contexte, les conditions pour le rétablissement de l'équilibre ne me paraissent donc pas réunies et seule une modification des dispositions du code général des collectivités territoriales, que vous préconisez, pourrait donner à l'Etat les moyens d'agir efficacement et de lutter contre les carences de l'équipe municipale.
 
 <!-- p. 564 -->
-<!-- entete-page: 564 COUR DES COMPTES -->
 
 RÉPONSE DU MAIRE DE BUSSY-SAINT-GEORGES
 
@@ -10342,7 +10085,6 @@ L’impact de la politique d’aménagement de la ville nouvelle
 Le rapport de la Cour des comptes, et en premier lieu son projet d'intitulé, traitant à charge de la gestion de la Commune de Bussy Saint-Georges appelle une réponse forte de la collectivité territoriale, ainsi qu'elle y est invitée par votre haute juridiction conformément aux dispositions du Code des juridictions financières prévoyant le caractère contradictoire de la présente procédure de contrôle. Si la Cour reconnaît "l'impact de la politique d'aménagement de la ville nouvelle", la juridiction financière effectue néanmoins, à l'identique de la Chambre régionale des comptes, un contrôle de la gestion propre à une collectivité territoriale de droit commun et non à une ville qui a subi de l'Etat une croissance démographique de 15 % par an pendant 15 années sans que le financement des équipements publics nécessaires soit substantiellement assuré par son aménageur EPAMARNE.
 
 <!-- p. 566 -->
-<!-- entete-page: 566 COUR DES COMPTES -->
 
 La préfète de Seine-et-Marne et le Directeur général d'EPAMARNE sont destinataires de l'extrait du rapport annuel. Cependant, ces institutions ne sont pas simples témoins de l'évolution de Bussy Saint-Georges, les préfets qui se sont succédé ainsi qu'EPAMARNE ayant une responsabilité déterminante dans le rythme de développement de l'Opération d'intérêt national (OIN) Bussy Saint-Georges. Au moment où ceux-ci imposent à Bussy Saint-Georges une sur-densification de l'urbanisation à 4 500 logements dans la ZAC du Sycomore contre la résistance opposée par les élus.
 
@@ -10379,7 +10121,6 @@ Le recrutement d’une nouvelle responsable des finances expérimentée ainsi qu
 [^265]: 265 Cf. Code des juridictions financières (CJF) commenté, Ed. 2011, sous l’article L. 232-1, page 319.
 
 <!-- p. 568 -->
-<!-- entete-page: 568 COUR DES COMPTES -->
 
 L’amélioration du processus de commande publique et l’enregistrement des marchés notifiés contribuent au suivi précis de cette comptabilité d’engagement.
 
@@ -10436,7 +10177,6 @@ De plus, jusqu'en 2007, l'État versait à la commune une subvention annuelle d'
 En 2005, la Commune s'était engagée à respecter un plan triennal de 2006 à 2008. Suivant ce plan triennal, le résultat de fonctionnement de 2008 devait se monter à 1 627 763 €. Il s'est établi à 1 887 282 €. Toujours en 2008, le montant à rembourser sur le capital de la dette devait se monter à 3 398 659 €. Il a été de 3 303 238 €. Le résultat de 2008 devait être négatif selon les prévisions du plan, à concurrence de 5 493 896 €. Il n'a été négatif qu'à concurrence de 1 999 499 €. Le résultat cumulé à fin 2008 qui devait être négatif selon le plan triennal à hauteur de 3 664 836 € a été positif à hauteur de 1 153 417 €. Les résultats de gestion de la Commune ont donc été meilleurs que ceux prévus dans le plan triennal de redressement élaboré par le représentant de l’Etat.
 
 <!-- p. 570 -->
-<!-- entete-page: 570 COUR DES COMPTES -->
 
 ###### La dette
 
@@ -10486,7 +10226,6 @@ Au surplus, la transposition en droit français de cet outil d’investissement 
 Dans ces conditions, qualifier d’« hasardeux » le recours par la Ville de Bussy Saint-Georges au contrat de partenariat, constitue une appréciation contestable.
 
 <!-- p. 572 -->
-<!-- entete-page: 572 COUR DES COMPTES -->
 
 Au contraire, la Ville a fait usage d’un dispositif contractuel éprouvé et réfléchi.
 
@@ -10547,7 +10286,6 @@ La décision d’augmenter les taux d’imposition de 50 % a été imposée en 2
 [^267]: 267 Alors que les taux étaient restés stables depuis plusieurs exercices.
 
 <!-- p. 574 -->
-<!-- entete-page: 574 COUR DES COMPTES -->
 
 Une décision unilatérale brutale intervenue au plus mauvais moment en pleine crise économique, insupportable socialement, selon une approche purement comptable268.
 
@@ -10608,7 +10346,6 @@ Cette situation est d’autant plus regrettable que le coût du nouvel équipeme
 Source : Cour des comptes (support carte IEDOM 2008 Institut d’émission des départements d’Outre-mer)
 
 <!-- p. 580 -->
-<!-- entete-page: 580 COUR DES COMPTES -->
 
 ## I - Un équipement coûteux
 
@@ -10645,7 +10382,6 @@ L’intention déclarée du syndicat mixte intercommunal est d’aligner les tar
 Le syndicat a d’ailleurs décidé de solliciter de la région une subvention de 300 000 €. Cette aide s’ajouterait aux contributions de ses membres (110 000 €) pour assurer l’équilibre de fonctionnement du service, dont le coût annuel est évalué à 820 000 €. Dans cette hypothèse, les fonds publics représenteraient 50 % des recettes annuelles de fonctionnement du syndicat275.
 
 <!-- p. 582 -->
-<!-- entete-page: 582 COUR DES COMPTES -->
 
 ## II - Une mauvaise adéquation aux besoins
 
@@ -10688,7 +10424,6 @@ La chambre s’inquiétait également d’un possible retard dans la mise en ser
 L’absence d’un abattoir en Basse-Terre depuis 2004 n’a pu qu’inciter à l’abattage clandestin. Ce phénomène, difficile à quantifier, entraîne à la fois des risques sanitaires et des problèmes économiques : concurrence déloyale vis-à-vis des bouchers qui se fournissent dans les abattoirs, réduction des recettes des abattoirs existants qui se trouvent privés des moyens de moderniser leurs équipements, etc.
 
 <!-- p. 584 -->
-<!-- entete-page: 584 COUR DES COMPTES -->
 
 Le simple fait que la suspension des activités de l’abattoir de Baillif n’ait pas entraîné d’augmentation significative des volumes traités par l’abattoir du Moule suffit à attester la réalité du phénomène278.
 
@@ -10723,7 +10458,6 @@ Par une délibération du 27 décembre 2011, le conseil régional a décidé « 
 [^280]: 280 Courriel du 24 octobre 2012 du directeur adjoint de l’alimentation, de l’agriculture et de la forêt au magistrat rapporteur. 281 Lettre du 16 septembre 2008 du préfet de Guadeloupe au président du conseil régional. Ce courrier a été transmis par la directrice générale de la SEMSAMAR à l’appui de sa lettre au président de la chambre régionale des comptes. 282 Le raccordement de l’abattoir de Gourbeyre au réseau d’eau potable, qui est de la compétence de la communauté d’agglomération du Sud Basse-Terre (CASBT), semble soulever des problèmes en raison, notamment, de l’insuffisance du volume d’eau disponible dans le quartier de Galéan. La présidente de la CASBT signale que l’abattoir « a été édifié (…) sur un terrain initialement destiné à la zone logistique du Port de Basse-Terre », qu’elle n’a pas été consultée lors de la délivrance du permis de construire et qu’elle n’a été saisie que tardivement « par le syndicat de l’abattoir pour le raccordement en eau de cette structure » (lettre du 25 janvier 2012 au préfet). Pour le président du conseil régional, il s’agit « d’arguties » visant « à faire obstacle à la mise en service de l’abattoir de Galéan, pour des raisons strictement politiciennes » (lettre du 10 novembre 2011 à la présidente de la CASBT).
 
 <!-- p. 586 -->
-<!-- entete-page: 586 COUR DES COMPTES -->
 
 La recomposition de l’intercommunalité rend peu viable l’exploitation du nouvel abattoir par le syndicat. Fin 2011, la communauté de communes a été transformée en une communauté d’agglomération et celle-ci a intégré la compétence « abattoir ». Il en a résulté le retrait du syndicat pour cette compétence.
 
@@ -10766,7 +10500,6 @@ en fixant les tarifs de l’ancien abattoir de Baillif à un niveau artificielle
 [^286]: 286 Lettre du 11 septembre 2012 de la présidente de la communauté d’agglomération du Sud Basse-Terre (CASBT) au président de la chambre régionale des comptes.
 
 <!-- p. 588 -->
-<!-- entete-page: 588 COUR DES COMPTES -->
 
 abattoir de Baillif après la suspension de ses activités287 et retardé la mise en œuvre d’une solution en exigeant la maîtrise d’ouvrage de l’opération ; − l’entreprise chargée de la construction du nouvel abattoir n’a
 
@@ -10811,7 +10544,6 @@ Destinataire n’ayant pas répondu
 Président du syndicat mixte intercommunal de l’abattoir de la Basse-Terre
 
 <!-- p. 592 -->
-<!-- entete-page: 592 COUR DES COMPTES -->
 
 RÉPONSE DU MINISTRE DE L’INTÉRIEUR
 
@@ -10828,7 +10560,6 @@ L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU BUDGET
 Je vous informe que ce rapport n’appelle pas d’observations particulières de ma part.
 
 <!-- p. 594 -->
-<!-- entete-page: 594 COUR DES COMPTES -->
 
 RÉPONSE DU PRÉFET DE REGION DE LA GUADELOUPE
 
@@ -10849,7 +10580,6 @@ DE LA GUADELOUPE
 Je vous informe que je ne souhaite pas apporter de réponse à ce rapport.
 
 <!-- p. 596 -->
-<!-- entete-page: 596 COUR DES COMPTES -->
 
 RÉPONSE DE LA PRÉSIDENTE DU CONSEIL RÉGIONAL
 
@@ -10915,7 +10645,6 @@ RÉPONSE DE LA PRÉSIDENTE DE LA SEMSAMAR
 Nous n’avons pas d’observations particulières à formuler.
 
 <!-- p. 600 -->
-<!-- entete-page: 600 COUR DES COMPTES -->
 
 RÉPONSE DE LA PRÉSIDENTE DE LA COMMUNAUTÉ
 
@@ -10964,7 +10693,6 @@ Pour ce nouvel abattoir, afin de répondre d'une part aux besoins importants d'a
 Il faut de plus tenir compte des pertes de charges liées à la distribution (longueur des conduites, décalages) ce qui se traduit - idéalement et afin de sécuriser au maximum la distribution - par un coefficient de sécurité de 25 %, et donc une cote basse du réservoir à + 300 m NGG.
 
 <!-- p. 602 -->
-<!-- entete-page: 602 COUR DES COMPTES -->
 
 Si Monsieur le Préfet avait consulté les services, conformément au code de l'urbanisme, ce sont ces prescriptions qui auraient été exigées pour procéder au raccordement de ces installations.
 
@@ -11017,7 +10745,6 @@ Tous ces éléments d'irrégularités, toutes ces prescriptions non respectées,
 Ainsi donc, vous conviendrez qu'il ne s'agit nullement de la part de la Communauté d'un blocage contre le conseil régional mais d'une grande prudence et une vigilance exemplaire dans le suivi d'un dossier qui dès le départ nous est apparu sans fondement alors que nous avions un projet de réhabilitation de l'abattoir de Baillif, à proximité de la nouvelle station d'épuration.
 
 <!-- p. 604 -->
-<!-- entete-page: 604 COUR DES COMPTES -->
 
 Deux courriers adressés au Conseil Régional les 04 octobre 2011 et 15 novembre 2011, et la lettre du 11 novembre 2011 à la SEMSAMAR, société d'économie mixte, maître d'ouvrage délégué par la région Guadeloupe, démontrent bien la volonté de la CASBT de respecter toutes les prescriptions en la matière, qui sont source de responsabilités pour un établissement public.
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -96,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Santé
 
@@ -110,7 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Santé Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -135,7 +132,6 @@ La prévention et l’éducation pour la santé sont ainsi au cœur des politiqu
 Les agences sanitaires apportent par ailleurs leur concours à la réalisation des objectifs de santé publique. A ce titre, le programme 204 verse à deux d’entre elles une subvention pour charges de service public (INCa et ANSES).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Santé 9 -->
 
 Le programme 183 « Protection maladie » vise à assurer, en complément des politiques de sécurité sociale, un effort de la solidarité nationale en faveur de l’accès aux soins des publics parmi les plus défavorisés et de l’indemnisation des victimes de l’amiante. Il finance ainsi principalement l’aide médicale de l’État (AME), dont la gestion est assurée par la caisse nationale de l’assurance maladie, ainsi que le fonds d’indemnisation des victimes de l’amiante (FIVA).
 
@@ -170,7 +166,6 @@ Une première simplification du financement des agences sanitaires apportant leu
 Pour l’année 2020, le Gouvernement améliorera la gestion et la régulation des dépenses d’AME et de soins urgents, et renforcera les contrôles dans le cadre de programmes d’actions ambitieux.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Santé Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 Ainsi les projets de centralisation de l’instruction des demandes d’AME et de traitement des factures de «  soins urgents » permettront d’obtenir des gains d’efficience et d’efficacité dans la gestion de ces deux dispositifs. Les plans de contrôle seront également renforcés au moment de l’ouverture des droits et a posteriori, grâce notamment à la détection des dissimulations de visas à l’aide de l’outil VISABIO.
 
@@ -217,7 +212,6 @@ L’enquête EU-SILC/SRCV ne couvre pas les personnes placées dans des institut
 Cet indicateur synthétique transversal reflète l’impact de déterminants multiples liés aux conditions de vie et d’utilisation du système de santé, et peut présenter une sensibilité à leurs évolutions. En particulier, le pourcentage pour l’ensemble de la population est sensible au vieillissement de celle-ci et une comparaison par classe d’âge est susceptible d’être plus appropriée.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Santé 11 -->
 
 L’écart entre hommes et femmes est constaté avec une grande régularité, mais il reste difficile de déterminer dans quelle mesure il reflète une charge de morbidité différente ou des propensions différentes à déclarer un moins bon état de santé perçu.
 
@@ -259,7 +253,6 @@ Cet indicateur est basé sur des données auto-déclarées et est donc, dans une
 Cet indicateur synthétique permet d’apprécier dans quelle mesure les années de vie gagnées par l’allongement de l’espérance de vie sont vécues sans altération des capacités fonctionnelles liées à des problèmes de santé. Son évolution reflète l’impact cumulé de déterminants multiples tout au long de la vie.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Santé Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -302,7 +295,6 @@ Cet indicateur synthétique permet d’apprécier dans quelle mesure les années
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Mission Santé 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -341,7 +333,6 @@ Cet indicateur synthétique permet d’apprécier dans quelle mesure les années
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Santé Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -354,7 +345,6 @@ Cet indicateur synthétique permet d’apprécier dans quelle mesure les années
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 204 -->
 
 # Prévention sécurité sanitaire et offre de soins
 
@@ -373,7 +363,6 @@ Cet indicateur synthétique permet d’apprécier dans quelle mesure les années
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -406,7 +395,6 @@ Ces priorités recouvrent largement les axes principaux du programme :
 Le pilotage stratégique des agences nationales s’exerce via une instance dédiée : le comité d’animation du système d’agences (CASA). L’ordonnance n° 2016-967 du 15 juillet 2016 et le décret n° 2017-1590 du 20 novembre 2017 fixent les missions et l’organisation du comité chargé de coordonner, dans le respect de leurs compétences respectives, l’exercice des missions des membres du CASA : l’établissement français du sang (EFS), l’agence nationale chargée de la sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES), l’agence nationale de santé publique (ANSP), l’institut national du cancer (INCa), l’agence de la biomédecine (ABM), l’agence nationale de sécurité du médicament et des produits de santé (ANSM), la haute autorité de santé (HAS), l’autorité de sûreté nucléaire (ASN) et l’institut de radioprotection et de sûreté nucléaire (IRSN). Le CASA assure la coordination des missions des agences ainsi que l’harmonisation des pratiques. Il est doté d’un programme de travail annuel, mis en œuvre lors des séances mensuelles, plénières ou thématiques. Celles-ci se déclinent en 3 axes : santé environnement, santé des populations, produits et pratiques de santé. Il est un lieu de mise en cohérence et de co-construction entre les agences et la tutelle et entre les agences et les autres administrations centrales, également membres de l’instance.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Prévention sécurité sanitaire et offre de soins PRÉSENTATION STRATÉGIQUE Programme n° 204 17 -->
 
 - Promouvoir la recherche et mobiliser les connaissances scientifiques pour une meilleure politique de santé publique
 
@@ -425,7 +413,6 @@ Un portail sur les données probantes en matière d’interventions de préventi
 Le développement de systèmes d’informations (SI) sécurisés et accessibles y compris en situation de mobilité sera poursuivi afin de renforcer l’information et la sécurité des patients. Dans un contexte de menace terroriste renforcée, le travail de définition des doctrines sanitaires de préparation et d’intervention adaptées aux différentes menaces (par arme de guerre, nucléaires, radiologiques, biologiques, chimiques (NRBC), etc.) sera poursuivi, en lien avec les travaux interministériels. Cet axe sera accompagné par la mise en place de moyens adaptés et par le renforcement du dispositif de formation à l’attention de l’ensemble des acteurs de crise sanitaire. Une attention particulière sera accordée aux mesures d’accompagnement et de suivi des victimes, autour du renforcement du réseau des cellules d’urgence médico-psychologiques et du système de gestion sanitaire des victimes d’attentats dont le déploiement sera poursuivi en lien avec celui des SAMU pour permettre une identification rapide des victimes et le suivi de leur parcours de soins. Dans le cadre de la réforme des vigilances sanitaires, le portail des signalements des événements sanitaires indésirables a été ouvert en mars 2017. Cette action de simplification et fiabilisation des déclarations sera poursuivie et amplifiée par l’interopérabilité de ce portail avec les SI des agences de sécurité sanitaire. En outre, afin d’accroître la capacité à analyser et pré-traiter les signalements d’évènements sanitaires indésirables, l’intelligence artificielle (IA) sera expérimentée sur le SI portail des signalements avec le concours de la direction interministérielle du numérique et du système d'information et de communication (DINSIC). S’agissant des outils fiabilisés permettant de communiquer en situation de crise sanitaire, la messagerie sécurisée « DGS Urgent » sera remplacée en 2020 par une utilisation complémentaire de deux solutions externes proposées et expérimentées avec l’aide de sociétés spécialisées en transfert de données de santé (Innovelan et Sarbacane).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 - Moderniser l’offre de soins dans le cadre de la stratégie de transformation du système de santé
 
@@ -457,7 +444,6 @@ Une attention particulière sera également prêtée aux spécificités des Outr
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention sécurité sanitaire et offre de soins Programme n° 204 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -498,7 +484,6 @@ Cette couverture est estimée chaque saison par l'ANSP-Santé publique France à
 L’indicateur est constitué par le rapport entre le nombre de personnes âgées de 65 ans ou plus pour lesquelles il y a eu délivrance d’un vaccin antigrippal pendant la campagne annuelle de vaccination sur le nombre d’assurés sociaux ou d’ayant droits âgés de 65 ans ou plus  (données individuelles DCIR, 98 % des assurés sociaux).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -541,7 +526,6 @@ Pour mémoire, la prévision calculée en 2014 partait du réalisé 2012-2013 et
 En 2019, la prévision d’évolution pour les années 2019 à 2023 a été revue en fonction du taux de participation réalisé en 2018 (2017-2018), avec une progression différenciée selon les régions, de façon à atteindre la cible de 50 % en 2023 (2022-2023).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention sécurité sanitaire et offre de soins Programme n° 204 21 -->
 
 Afin d'atteindre la cible, plusieurs opérations de communication/sensibilisation sont organisées chaque année. Les opérations se déroulent autour de l’opération « Mars bleu », opération décalée au 2ème semestre en 2019, du fait de la transition de marché des tests de dépistage :
 
@@ -590,7 +574,6 @@ Cela se traduit notamment par :
 Les premiers résultats sont déjà visibles avec 1,6 millions de fumeurs quotidiens en moins en 2 ans.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### OBJECTIF
 
@@ -633,7 +616,6 @@ Compte tenu des aléas liés à l’échantillonnage et au contexte de la produc
 La qualité microbiologique de l’eau distribuée s’est nettement améliorée entre 2012 et 2015, passant de 16,7 % d’unités de distribution (UDI) présentant des dépassements des limites de qualité pour les paramètres biologiques à 12,5 %. Depuis 2015, ce pourcentage s’est stabilisé. Par ailleurs, le pourcentage de population alimentée par de l’eau ayant été non conforme au cours de l’année est relativement stable (entre 2,2 % et 2,5  % entre 2015 et 2017). Les non-conformités microbiologiques concernent principalement les petits réseaux de distribution : sur l’année 2018, 16,9
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention sécurité sanitaire et offre de soins Programme n° 204 23 -->
 
 % des UDI desservant moins de 500 habitants ont été non conformes (2 337 UDI sur 13 859), alors que seulement 5,6 % des UDI desservant plus de 500 habitants ont été non conformes (576 UDI sur 10 331).
 
@@ -678,7 +660,6 @@ La prévision actualisée fixée pour cet indicateur a été maintenue pour l’
 Ce maintien de la cible respecte le cadre de la politique de qualité mise en œuvre au sein du CORRUSS et prend en compte l’analyse de l’impact des situations sanitaires exceptionnelles sur le fonctionnement du bureau. En effet, lorsque le centre de crise du CORRUSS est activé, le calcul de l’indicateur doit être écarté. Cette cible garantit la poursuite de la démarche de sécurisation des processus de réception et d’analyse des signalements. Le CORRUSS poursuit par ailleurs la démarche d’évaluation de l’efficacité des actions d’amélioration mises en œuvre reposant sur des indicateurs et un contrôle interne réalisé de façon hebdomadaire.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Délai de traitement des autorisations de mise sur le marché (AMM)
 
@@ -696,7 +677,6 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 Cet indicateur n'est pas maintenu en raison du transfert du financement de l'ANSM à l'assurance maladie en 2020.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention sécurité sanitaire et offre de soins Programme n° 204 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -735,7 +715,6 @@ Cet indicateur n'est pas maintenu en raison du transfert du financement de l'ANS
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -770,7 +749,6 @@ Cet indicateur n'est pas maintenu en raison du transfert du financement de l'ANS
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention sécurité sanitaire et offre de soins Programme n° 204 27 -->
 
 <!-- tableau id=p027-t226 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -791,7 +769,6 @@ Cet indicateur n'est pas maintenu en raison du transfert du financement de l'ANS
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -824,10 +801,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention sécurité sanitaire et offre de soins Programme n° 204 29 -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -862,7 +837,6 @@ Le programme 204 est impacté en 2020 par trois mesures de périmètre entre le 
 D'autre part, les crédits perçus en 2019 par l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) au titre de la contribution pour les déclarations et notifications des produits du vapotage font l'objet d'une rebudgétisation sur le programme 204 à hauteur de 8,0 M€ en AE et en CP, suite à la suppression de cette taxe en 2020.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 31 -->
 
 <!-- tableau id=p031-t136 pages=31 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -906,7 +880,6 @@ Transferts sortants
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -940,7 +913,6 @@ Transferts sortants
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 33 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -982,7 +954,6 @@ Par nature très transversale, cette sous-action regroupe notamment une partie d
 Le réseau associatif, par son aspect transversal, constitue un partenaire essentiel à la réalisation des priorités de santé publique, avec l’articulation de ses actions avec celles de l’ensemble des acteurs que sont les agences régionales de santé, les opérateurs ou encore l’Assurance maladie. L’effet de levier des associations est incontestable. Les partenariats établis avec des associations de dimension nationale qui assurent une fonction de tête de réseau seront ainsi poursuivis, avec pour objectifs le développement de la santé publique et de ses savoir-faire en appui à l’élaboration et à la mise en œuvre de la politique de santé. Plus précisément, la consolidation des thématiques subventionnées en 2020 le sera en cohérence avec le Plan national de santé publique « Priorité prévention », comme cela a été le cas au cours des deux années précédentes. Ainsi, en cohérence avec la stratégie nationale de santé sexuelle, la DGS poursuivra son travail avec les associations de lutte contre le VIH et plus globalement sur les infections sexuellement transmissibles. Il en ira de même de l’hépatite C, dont l’inscription prioritaire répond à l’objectif de disparition de cette maladie à horizon 2025 conformément à la mesure phare n°9 du plan priorité prévention et des infections sexuellement transmissibles. L’alcool, les drogues et la réduction des risques demeureront des enjeux importants du partenariat. Les thématiques annoncées lors du Comité interministériel pour la santé (CIS) de juillet 2019 seront également portées dans ce cadre : Nutrition-Santé, et Sports-Santé. Selon la thématique considérée, les financements associatifs en question sont portés par les action 12 « Santé des populations », 14 « Prévention des maladies chroniques et qualité de vie des malades » et 15 « Prévention des risques liés à l’environnement et à l’alimentation ».
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 En complément des actions thématiques, des actions seront également financées en direction des territoires avec trois têtes de réseaux dont l’objectif est l’implication des villes dans les politiques de santé. Les réseaux ont une couverture nationale comportant près de 120 villes ou communautés d’agglomération, dont toutes les capitales régionales. Les associations principales qui sont subventionnées sont les suivantes : associations élus santé publique et territoires, association réseau français des villes-santé de l’organisation mondiale de la santé, association plate-forme nationale des ressources ateliers santé. Du fait de leur caractère transversal, ces financements, estimés à 0,72  M€ en 2020, sont portés par l’action 11 du programme 204.
 
@@ -1001,7 +972,6 @@ Des crédits seront ainsi alloués pour des actions de prévention et de promoti
 Un effort particulier sera poursuivi pour permettre à l’administration territoriale de santé de Saint-Pierre-et-Miquelon de prolonger ses actions en matière de prévention et tout particulièrement celles consacrées à la santé-environnement et à la lutte contre les maladies chroniques.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 35 -->
 
 - Affaires européennes et internationales (0,26 M€ en AE et CP)
 
@@ -1026,7 +996,6 @@ Ces crédits mis en œuvre en administration centrale permettent de financer :
 - l’observation en santé au niveau régional et local, en soutenant d’une part la mise à disposition sur Internet de la base « Score Santé » qui regroupe au niveau national l’ensemble des indicateurs disponibles au niveau régional ou infra régional, et d’autre part, l’amélioration de la qualité des travaux réalisés par les observatoires régionaux de santé en appui aux ARS et aux collectivités locales (Fédération nationale des observatoires régionaux de santé – FNORS) ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - le programme de recherche en santé publique coordonné par l’Institut de recherche en santé publique (IReSP). L’accent est mis sur le développement de la recherche dans le domaine de la prévention et sur les projets pluridisciplinaires portant sur les services de santé mais aussi plus largement sur le système de santé, en priorisant sur la coordination et les parcours de santé, les patients-usagers, les transformations et innovations, l’équité et les inégalités de santé, et l’évaluation ;
 
@@ -1053,7 +1022,6 @@ La stratégie du numérique en santé pilotée par la déléguée ministérielle
 Le carnet de vaccination électronique (CVE), le portail des signalements des évènements sanitaires indésirables mais aussi le carnet de santé électronique constitueront des chantiers de référence pour illustrer et mettre en œuvre la stratégie ministérielle du numérique en santé.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 37 -->
 
 La réglementation applicable au champ sanitaire fait aussi intervenir le levier numérique avec trois projets identifiés
 
@@ -1086,7 +1054,6 @@ En outre, l'Etat verse une dotation à l'Office national d'indemnisation des acc
 - l'indemnisation des accidents vaccinaux (vaccinations obligatoires) survenus depuis le 1er janvier 2006 ainsi que l’indemnisation des victimes de mesures sanitaires d’urgence ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - l'indemnisation, pour le compte de l’Etat ou en substitution d’autres responsables (exploitants et professionnels de santé) des victimes du valproate de sodium et de ses dérivés (Dépakine). Les frais de fonctionnement de ce dispositif d’indemnisation et de celui relatif à l’indemnisation des victimes du benfluorex, adossés à l’ONIAM, sont également pris en charge par cette dotation.
 
@@ -1128,7 +1095,6 @@ Il s’agit de mettre les populations les plus vulnérables au cœur des politiq
 Ces crédits financent notamment des actions en direction des migrants, des personnes en situation d’exclusion, des exilés dépourvus de protection maladie, des populations rom et gens du voyage. Des crédits soutiennent également des actions dans le cadre de la feuille de route santé des personnes placées sous-main de justice (PPSMJ) 2019-
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 39 -->
 
 2022 : il s’agira notamment de contribuer à l’amélioration de la connaissance de l’état de santé des personnes détenues en évaluant l’outil de recueil épidémiologique mis en place dans 4 régions pilotes par l’observatoire régional de la santé et du social (OR2S) lors de l’entrée en détention et de participer au financement d’une étude nationale sur l’état de santé des jeunes pris en charge par la protection judiciaire de la jeunesse.
 
@@ -1157,7 +1123,6 @@ Les actions en direction des jeunes s’intègrent dans différents plans, progr
 En matière de santé de l’enfant, ils permettront de soutenir des actions visant à améliorer la prévention des troubles sensoriels et des apprentissages, d'améliorer et de promouvoir la qualité de l'accueil et de la prise en charge des enfants malades en milieu intra et extra hospitalier, par la création, l’édition et la diffusion d'outils destinés aux enfants, aux familles, aux équipes soignantes et à toutes personnes concernées par la prise en charge de l'enfant.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Traumatismes et violences (0,12 M€ en AE et CP)
 
@@ -1194,7 +1159,6 @@ Cette action rassemble les crédits du programme dédiés aux politiques publiqu
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 41 -->
 
 ### Les maladies neurodégénératives et maladies liées au vieillissement (0,30 M€ en AE et CP)
 
@@ -1221,7 +1185,6 @@ Le tabagisme constitue la première cause de mortalité évitable et la premièr
 Malgré une diminution régulière de la consommation moyenne d’alcool pur par Français de 15 ans et plus, celle-ci reste particulièrement élevée avec deux unités et demie d’alcool (25 grammes par jour) par personne. De ce fait, l’alcool est une source majeure de dommages sociaux et sanitaires. Sa part dans la mortalité évitable est majeure et on estime à près de 50 000 le nombre annuel de décès liés à l’usage d’alcool. Le plan « Priorité prévention » définit des actions prioritaires en matière de lutte contre les usages nocifs d’alcool articulées autour de la prévention et de la prise en charge, avec une attention particulière portée à la prévention de la consommation d’alcool au cours de la grossesse, compte tenu des conséquences possibles sur le fœtus, et à la protection des jeunes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - Autres pratiques addictives à risques
 
@@ -1244,7 +1207,6 @@ Un conseil stratégique a été installé par la ministre chargée de la santé 
 Les crédits permettront de soutenir des opérateurs concourant à cette politique de promotion et de prévention en santé mentale, ainsi que les acteurs associatifs qui mènent des actions de promotion et de prévention dans ce champ.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 43 -->
 
 ### Autres maladies chroniques (1,1 M€ en AE et CP)
 
@@ -1275,7 +1237,6 @@ La prévention des grossesses non désirées est inscrite dans les actuels sché
 - Concernant les hépatites virales B et C
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les données de prévalence des hépatites B et C en population générale en 2016 (environ 135 000 individus pour chacune de ces hépatites) montrent que des efforts demeurent nécessaires pour atteindre les objectifs d’élimination des hépatites C et B. Bien que l’activité de dépistage des hépatites virales B et C, du VIH, soit importante en France, trop de personnes demeurent non testées et porteuses d’infections virales non diagnostiquées.
 
@@ -1314,7 +1275,6 @@ b) les actions de la feuille de route tuberculose :
 Le siège du Centre international de la recherche contre le cancer (CIRC) est implanté à Lyon depuis 1972. Fruit d’une initiative française, le CIRC est l’agence spécialisée de l’Organisation mondiale de la Santé pour le cancer. La vétusté des bâtiments actuels a conduit le CIRC, la Métropole du Grand-Lyon, la Région et l’Etat à rechercher une solution de relocalisation. Une convention cadre signée en décembre 2015 prévoit la répartition des financements du projet entre l’Etat (17 M€), la Région (13 M€) et la Métropole du Grand-Lyon (18 M€), cette dernière assurant également la maîtrise d’ouvrage du projet. La contribution du ministère des solidarités et de la santé s’établit à 5,333 M€, à part égale avec le ministère de l’Europe et des affaires étrangères et le ministère de l’Enseignement supérieur et de la recherche. Le montant prévu en 2020 s’établit à 2 M€ en CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 45 -->
 
 Institut national du cancer (INCa) (41,27 M€ en AE et CP)
 
@@ -1342,7 +1302,6 @@ Ces crédits regroupent principalement des dépenses d’intervention sous forme
 Ils sont constitués, dans une moindre mesure, de dépenses de fonctionnement destinées essentiellement au développement de normes et de référentiels techniques et à la réalisation de mesures ou d’études prévues par certains plans et réglementations (plan radon, plan national santé environnement 3, plan d’action interministériel amiante).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p046-t152 pages=46 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1389,7 +1348,6 @@ Ces crédits serviront à financer des actions :
 - liés à la pratique le bronzage en cabine ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 47 -->
 
 - liés à la lutte contre l’insalubrité et à la promotion d’un habitat favorable à la santé ;
 
@@ -1437,7 +1395,6 @@ Les crédits alloués à l’action 16 « Veille et sécurité sanitaire » pe
 Une attention particulière est également apportée à la démarche qualité du centre opérationnel de réception et de régulation des urgences sanitaires et sociales (CORRUSS) et à la base de données du système d’alerte des établissements de santé.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p048-t152 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1475,7 +1432,6 @@ Ces crédits serviront à financer les missions relatives aux laboratoires bioto
 Des crédits seront en outre mobilisés pour la politique de planification d’exercices de crise du ministère (élaboration de guides méthodologiques), ainsi qu’une partie du fonctionnement du centre national de formation civilo-militaire.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 49 -->
 
 ### Gestion des alertes et des crises sanitaires (0,11 M€ AE et en CP)
 
@@ -1520,7 +1476,6 @@ Cette action rassemble les crédits dédiés à l’amélioration de la qualité
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Actions relatives à la politique des pratiques et des produits de santé (4,1 M€ en AE et en CP)
 
@@ -1552,7 +1507,6 @@ L’Etat versait jusqu’en 2019 une subvention pour charges de service public �
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 51 -->
 
 ### ACTION n° 19 25,3%
 
@@ -1596,7 +1550,6 @@ Ces crédits permettent d'abord le développement d’études, d’enquêtes et 
 A compter de 2020, le financement du programme PHARE de performance des achats hospitaliers destiné à accompagner les groupements hospitaliers de territoires (GHT) s’inscrit également sur le programme 204 pour un montant de 2,3 M€.  Ce programme apporte plus précisément des appuis méthodologiques pour assurer la montée en puissance des organisations achat de GHT (diagnostic, recommandations, appuis à la mise en œuvre…), pour structurer des processus d’achat et élaborer des Plans d’actions achat de territoire. Il apporte également un appui dans la mise en œuvre des actions achat complexes, la réalisation d’études d’optimisation logistiques des infrastructures (entrepôts) et prestations (distribution), l’élaboration d’outils d’aide au pilotage et le support aux GHT pour l’optimisation de leurs marchés de transports HéliSMUR.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Une partie de ces crédits est également destinée à la passation de conventions ou l’achat de prestations diverses pour accompagner la mise en œuvre de la stratégie de transformation du système de santé « Ma santé 2022 » dont est issue la loi du 24 juillet 2019 relative à l’organisation et à la transformation du système de santé. Cette réforme globale vise à instaurer une meilleure organisation du système de santé dans les territoires grâce notamment à une meilleure organisation des professionnels de santé et à la mise en place de nouvelles structures de santé de proximité pour garantir l’égal accès aux soins des usagers. En outre, la loi promeut la modernisation des parcours et carrières des professionnels de santé ainsi que le développement du numérique dans le champ de la santé.
 
@@ -1623,7 +1576,6 @@ Les crédits alloués au GIP ASIP contribuent au financement du répertoire part
 Le GIP ASIP santé est principalement financé par des crédits de l'assurance maladie.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 53 -->
 
 ### La gestion du processus de délivrance des certifications professionnelles dans le champ sanitaire (3,64 M€ en AE et CP)
 
@@ -1634,7 +1586,6 @@ Ils prennent également en charge l’information au public relative à la valid
 Il est précisé que 1,4 M€ en AE et CP relevant de ce dispositif est imputé en dépenses de personnel (titre 2), au titre d'indemnités de frais de jurys.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1670,7 +1621,6 @@ Le financement de l'Agence nationale de santé publique (ANSP) ainsi que de l'Ag
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 55 -->
 
 <!-- tableau id=p055-t139 pages=55 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -1692,7 +1642,6 @@ Le financement de l'Agence nationale de santé publique (ANSP) ainsi que de l'Ag
 Les 1450 ETPT sortants du programme budgétaire 204 "Prévention, sécurité sanitaire et offre de soins" correspondent aux emplois sous plafond des deux agences dont le financement est transféré en 2020 à l'assurance maladie : 889 ETPT pour l'Agence nationale de sécurité du médicament et des produits de santé (ANSM) et 561 ETPT pour l'Agence nationale de santé publique (ANSP).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2020 -->
 
 ## OPÉRATEURS
 
@@ -1725,7 +1674,6 @@ L’ambition de cette stratégie est d’améliorer le service rendu aux personn
 Ces préoccupations sont d’autant plus fortes que l’on n’enregistre que très peu de progrès ces dernières années sur ces différents champs.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 Prévention sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 57 -->
 
 L’INCa poursuivra donc la triple ambition, dans le cadre de la stratégie décennale de lutte contre le cancer :
 
@@ -1761,7 +1709,6 @@ La différence de SCSP entre le tableau de financement et le compte de résultat
 En 2020, le montant de la SCSP est de 41,3 M€ en AE et CP.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -1784,7 +1731,6 @@ En 2019, le niveau global d’emplois autorisés se situe à 149 ETPT (137 sous
 En 2020, le niveau global d’emplois autorisés se situe à 149 ETPT  dont 134 ETPT sous plafond LFI. Dans une logique de surcroît d’activités lié à des projets particuliers tels que la pédiatrie, le dossier chlordécone, le tabac, le nombre d'ETPT hors plafond sera augmenté de 3 ETPT, recrutés en CDDOD d’une durée maximale de 3 ans. Les contrats seront adossés à des financements dédiés.
 
 <!-- p. 59 -->
-<!-- entete-page: PROGRAMME 183 -->
 
 # Protection maladie
 
@@ -1802,7 +1748,6 @@ En 2020, le niveau global d’emplois autorisés se situe à 149 ETPT  dont 134
 <!-- /sommaire -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Protection maladie Programme n° 183 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1839,7 +1784,6 @@ Certains indicateurs du programme ont évolué dernièrement, de manière à fou
 ### INDICATEUR Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection maladie Programme n° 183 61 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1882,7 +1826,6 @@ Précisions méthodologiques
 Source des données : Caisse nationale de l’assurance maladie (CNAM)
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Mode de calcul : L’indicateur mesure le pourcentage de dossiers de demande d’AME attribués et renouvelés ayant fait l’objet d’un contrôle aléatoire approfondi par l’agent comptable (justification de l’identité, des ressources déclarées, de la stabilité et de la régularité de la résidence), rapporté au nombre total de dossiers de demande d’AME attribués et renouvelés. Les taux de contrôle par l’agent comptable indiqués par les CPAM et CGSS sont agrégés par la CNAM pour obtenir le taux moyen national.
 
@@ -1925,7 +1868,6 @@ Mode de calcul : suivi mensuel de l’évolution des délais moyens des offres 
 Les offres « présentées » correspondent aux demandes transmises au FIVA, traitées par le juriste responsable du dossier, validées en pré-visa par l’agence comptable et envoyées à la victime.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection maladie Programme n° 183 63 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1967,12 +1909,10 @@ Les mesures mises en place depuis 2012 (dématérialisation des documents et cir
 [^1]: [1] Préjudices moraux, préjudices physiques, préjudice d’agrément et préjudice esthétique.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Ainsi, le délai réglementaire est largement respecté en 2019 avec un délai moyen pour les victimes de 1 mois au cours des sept premiers mois de l’année et une prévision de réalisation de l’indicateur estimée à 96  % en moyenne. Néanmoins, il demeure un aléa correspondant aux cas où l’absence de pièces nécessaires au paiement par l’agence comptable requiert des relances pouvant entraîner le non-respect du délai réglementaire. C’est pourquoi, les prévisions sont légèrement inférieures à la cible fixée à 99 %.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 65 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1999,7 +1939,6 @@ Ainsi, le délai réglementaire est largement respecté en 2019 avec un délai m
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2024,7 +1963,6 @@ Ainsi, le délai réglementaire est largement respecté en 2019 avec un délai m
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 67 -->
 
 <!-- tableau id=p067-t226 pages=67 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2037,7 +1975,6 @@ Ainsi, le délai réglementaire est largement respecté en 2019 avec un délai m
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -2066,7 +2003,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 69 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2081,7 +2017,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -2106,7 +2041,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 71 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2138,7 +2072,6 @@ iii) l’aide médicale pour les personnes gardées à vue (5ème alinéa de l�
 Ces trois derniers dispositifs donnent lieu à des délégations de crédits aux directions départementales chargées de la cohésion sociale, pour paiement des dépenses de soins directement aux professionnels et établissements de santé.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Acteurs du dispositif
 
@@ -2175,7 +2108,6 @@ L’AME permet la prise en charge en tiers payant des frais de santé de ces per
 En offrant également à ses bénéficiaires un accès aux soins de ville, l’AME permet la prise en charge en amont des pathologies, et évite ainsi les surcoûts liés à des soins retardés et pratiqués dans l’urgence. Les prestations de ville constituent ainsi 35 % des dépenses en 2018, parmi lesquelles les honoraires des médecins généralistes et spécialistes, des chirurgiens-dentistes et des auxiliaires médicaux représentent 37 % des dépenses et les dépenses de médicaments et dispositifs médicaux 50 %.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 73 -->
 
 Sur 106 CPAM ou CGSS, dix seulement concentrent 66 % de la dépense : la CPAM de Paris finance 20 % de la dépense d’AME totale (France entière), les autres caisses d’Île-de-France représentent 30 % de la dépense totale, celle de Cayenne 7 % et celle de Marseille 6 %.
 
@@ -2217,7 +2149,6 @@ Plus de la moitié de ces séjours concerne le champ de la médecine (dont 28  
 Le principal déterminant des dépenses d’AME et de « soins urgents » est le nombre de bénéficiaires, qui suit l’évolution des flux migratoires, paramètre par nature difficilement maîtrisable par le responsable du programme. Ces dépenses varient également en fonction de la nature des soins consommés et les tarifs qui y sont associés.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Des réformes visant à une plus grande efficience et une plus grande maîtrise des dépenses ont néanmoins été menées (cf. tableau ci-après), notamment sur la base des conclusions des missions d’audit menées par les services de l’inspection générale des affaires sociales (IGAS) et de l’inspection générale des finances (IGF) en 2007 et 2010. La principale mesure d’économie a été l’alignement de la tarification des séjours hospitaliers pour les soins somatiques des patients AME et « soins urgents » sur celle des assurés sociaux, permettant de réaliser entre 82 et 191 millions d’euros d’économies par an sur le champ de l’AME.
 
@@ -2244,7 +2175,6 @@ Ainsi les projets de centralisation permettront de renforcer l’efficience des 
 Le traitement des factures de « soins urgents » fait également l’objet d’une centralisation progressive depuis le 11 juin 2018. La caisse de Paris gère ainsi les factures des 8 caisses d’Ile-de-France, tandis que la caisse de Calais a pris en charge le traitement des factures de 27 caisses à ce jour. La reprise progressive des autres organismes, y compris dans les DOM, s’effectuera jusqu’en 2021.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 75 -->
 
 ### Un renforcement significatif du plan de contrôle des dispositifs d’AME et de soins urgents est également mis en œuvre
 
@@ -2275,7 +2205,6 @@ La Cnam met ainsi en œuvre des contrôles ciblés sur les consommations de soin
 Un programme national de contrôle rénové est mis en œuvre depuis juin 2019 afin de vérifier la stabilité de la résidence des assurés et bénéficiaires de l’AME, sur la base de requêtes dans les bases de données détectant les multi-hébergeurs, d’échanges avec les consulats, de l’exploitation des signalements d’organismes externes (CAF, Pôle Emploi, DGFIP, consulats) et internes (via le Centre national des soins à l’étranger), afin de vérifier que les bénéficiaires résident en France depuis au moins 3 mois à l’ouverture des droits, puis au moins six mois pendant l’année de versement des prestations.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Seront également mises en œuvre à compter de 2020 de nouvelles actions de contrôles sur les «  soins urgents ». Ainsi, le caractère « urgent » des soins sera régulièrement vérifié au travers d’enquêtes du service médical placé près des caisses sur un échantillon de dossiers.
 
@@ -2318,7 +2247,6 @@ Ce poste de dépenses de l’action AME regroupe :
 Le montant des crédits prévus pour 2020 au titre de ce dernier poste de dépenses d’AME est reconduit à hauteur de 1,5 M€.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 77 -->
 
 ### ACTION n° 03 0,8%
 
@@ -2352,7 +2280,6 @@ Les ressources du FIVA sont constituées pour l’essentiel d’une dotation de 
 Le rôle dévolu au conseil est majeur en matière de politique d’indemnisation. Les décisions d’indemnisation peuvent en effet faire l’objet de contestation devant les cours d’appel et les montants fixés sont mis à la charge du FIVA.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le fonds est administré par un conseil d’administration composé de vingt-deux membres, outre le président – magistrat – siègent 5 représentants de l’État, huit représentants des organisations patronales (trois membres) et syndicales (cinq membres), quatre membres des organisations nationales d’aide aux victimes de l’amiante, quatre personnalités qualifiées dans les domaines de compétence du fonds.
 
@@ -2396,7 +2323,6 @@ Pour 2020, les dépenses du FIVA devraient s’élever à 385 M€ tandis que se
 [^1]: [1] Les montants versés par l’Etat à ce titre varient en fonction du nombre de dossiers et du nombre d’actions subrogatoires, qui aboutissent en général au stade de la phase amiable, engagées par le FIVA envers les ministères concernés. En 2018, ces recettes ont représenté 9,4 M€ (dont 72% versés par la fonction publique d’Etat).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 79 -->
 
 Pour mémoire, depuis 2010, dans un souci de bonne gestion de la trésorerie de la sécurité sociale, le FIVA n’appelle auprès de la CNAM et de l’ACOSS que la trésorerie nécessaire à la couverture de ses besoins réels. Le FIVA ne place donc plus ses disponibilités sur des périodes longues comme antérieurement.
 
@@ -2433,7 +2359,6 @@ Ainsi, compte tenu des différents facteurs listés plus haut et des hypothèses
 - Pour 2020 : entre 290 et 350 M€, soit une valeur centrale à 320 M€.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Aux dépenses d’indemnisations s’ajoutent les dotations aux provisions (53 M€ en 2019 et 54 M€ en 2020), les dépenses de gestion administrative, qui, du fait de la concrétisation du projet de relocalisation du FIVA, sont susceptibles de connaître en 2020 une légère variation haussière par rapport à la période 2017-2019, ainsi que diverses autres charges de gestion, quasi nulles sur les deux exercices.
 

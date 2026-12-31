@@ -89,7 +89,6 @@ Entre 2022 et 2024, le programme 732 - Désendettement de l’État et d’étab
 [^1]: 1 Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 732, à savoir la mobilisation des produits des participations financières de l’État ou de leurs cessions à des fins de remboursement de la dette.
 
@@ -132,7 +131,6 @@ La Cour a déjà signalé, lors des précédentes notes d’exécution budgétai
 [^3]: 3 L’APE différencie un périmètre APE et hors APE également en recettes. Les recettes APE intègrent toutes les recettes budgétaires ou de cessions n’ayant pas pour destination soit les PIA, soit les opérations typées COVID ou Relance. Ces recettes ont vocation à financer la politique de l’État actionnaire, les banques multilatérales, etc.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Parlement, la nomenclature des actions du programme 731 empêche quant à elle le suivi des opérations prévues et réalisées. Par ailleurs le volet de performance du compte, s’il a été récemment enrichi, pourrait encore être développé sur les deux programmes qui le composent, afin de donner aux parlementaires, au moins ex post, une vision précise et qualitative du pilotage de ces participations par l’APE.
 
@@ -165,7 +163,6 @@ S’agissant des recettes (détaillées dans le chapitre I), les versements du b
 [^4]: 4 Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances. 5 Les conditions d’utilisation du compte, en recettes comme en dépenses, sont définies à l’article 48 de la loi de finances pour 2006.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 S’agissant des dépenses (détaillées dans le chapitre II), l’exécution est sensiblement inférieure aux crédits ouverts : le CAS bénéficiait en 2025 d’une autorisation de dépenses de 4,42 Md€ dont 3,40 Md€ ont effectivement été consommés, soit une sous-exécution de 1,02 Md€ (23 % des crédits ouverts). Cette sous-exécution découle de la sous-consommation des crédits ouverts au titre du financement du plan France 2030 (350 M€ versés contre 995 M€ prévus) et, dans une moindre mesure, de la sous-exécution persistante des dépenses en faveur de fonds sectoriels divers. L’activité périmètre hors APE est en forte baisse, en raison de la suppression par la LFI pour 2025 du mécanisme de budgétisation de l’amortissement de la dette COVID, qui avait représenté 6,45 Md€ en 2024. La Cour avait recommandé à plusieurs reprises l’extinction de ce montage. Les dépenses du périmètre APE (2,33 Md€) sont en forte hausse en 2025 (+42 % en 2024), bien qu’inférieures aux prévisions (2,65 Md€ inscrits dans le projet annuel de performance (PAP) annexé au PLF pour 2025). Comme les années précédentes, elles ont financé des opérations, en quasi-totalité confidentielles, dans des entreprises stratégiques, notamment dans les secteurs des télécommunications et de l’identité numérique, ou des sociétés en difficulté du portefeuille de l’État actionnaire.
 
@@ -224,7 +221,6 @@ Source : données APE. Solde au 31 décembre pour chaque année
 [^2]: 2 000
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t134 pages=14 -->
 - **Titre** : Tableau n° 1 : évolution du solde comptable en 2025 (Md€)
@@ -257,7 +253,6 @@ Le poids des principales participations du périmètre APE fin 2024 est rappelé
 [^6]: 6 Contre 86 à fin 2024. Selon le rapport d’activité 2024-2025 de l’APE, le périmètre couvrait 86 entités au 30 juin 2025. Une sortie de capital et quatre entrées sont ensuite intervenues au second semestre 2025.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Schéma n° 2 : principales participations de l’APE au 31 décembre 2024
 
@@ -325,7 +320,6 @@ Prévision Exécution Opérations relevant du périmètre de l'APE Budget géné
 [^7]: 7 Décret n° 2025-903 du 5 septembre 2025. L’entrée dans le périmètre d’Eutelstat SA n’a pas encore été inscrite dans l’annexe du décret.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t114 pages=18 -->
 |  | Prévision | Exécution |
@@ -383,7 +377,6 @@ Toutefois, en accord avec le CBCM, le responsable de programme a pu disposer dè
 [^8]: 8 Article 21 de la LOLF. 9 Le report du solde comptable d’un CAS est de droit, sauf disposition contraire d’une loi de finances. En application de l’article 37 de la LOLF, la loi relative aux résultats de la gestion arrête les montants des soldes non reportés. Dans l’attente de la promulgation de cette loi, un report anticipé est effectué dès l’ouverture de l’exercice par décision de la direction du budget matérialisée dans Chorus. L’absence d’adoption de la loi relative aux résultats de la gestion et portant approbation des comptes n’a pas fait obstacle à ce que les crédits soient finalement dûment reportés.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Ainsi, la période de services votés n’a pas occasionné de difficultés majeures pour l’APE, qui
 
@@ -482,7 +475,6 @@ Ainsi, à la fin de l’année 2022, 4,08 Md€ de crédits restaient disponible
 [^10]: 10 Sous le nom de Financement des opérations patrimoniales en 2021 et en 2022 sur le compte d’affectation spéciale « Participations financières de l’État ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 La loi de finances de fin de gestion pour 2024 a annulé 161,00 M€ de crédits sur le programme
 
@@ -552,7 +544,6 @@ Source : Cour des comptes
 [^14]: 14 Le PAP pour 2026 indique que le programme 367 servira d’une part au financement d’opérations patrimoniales sinon non réalisables du fait d’un décalage temporel attendu entre la perception des recettes du CAS et le décaissement prévisionnel des dépenses en gestion 2026 (à hauteur de 485,3 M€). D’autre part, ce programme sera mis à contribution au titre du financement complémentaire (i) des opérations du périmètre APE et (ii) des Banques multilatérales de développement et du Fonds Agro-alimentaire, non couvertes par les recettes précédentes pour un total de 707,8 M€, sans que la répartition entre périmètres APE et hors APE ne soit explicitée. 15 Arrêté du 3 mars 2026 portant report de crédits.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Ainsi, le maintien du programme 367, créé en 2021 dans le contexte de la crise COVID, est à la fois injustifié et source de difficultés de prévisions. Afin d’une part d’aller plus loin que les annulations de crédits successives par décret et en loi de finances de fin de gestion (LFG) et d’autre part de permettre le retour à un financement du CAS conforme à ses principes constitutifs, la suppression du programme 367 est donc nécessaire. Sa pérennisation de fait, malgré son caractère dérogatoire au regard des principes budgétaires, contribue à écarter le CAS de son modèle originel et favorise des reports de crédits persistants et élevés qui fragilisent la maîtrise de la dépense publique. Après la suppression du programme 369, la suppression du programme 367 permettrait ainsi de conforter la normalisation du fonctionnement du CAS PFE. La direction du budget est favorable à cette recommandation. A l’inverse l’APE estime justifié le maintien du programme 367 afin de disposer de moyens budgétaires adaptés à la poursuite des opérations patrimoniales portées par le CAS. Elle souligne néanmoins la nécessité d’une réflexion sur la diversification des ressources du compte.
 
@@ -602,7 +593,6 @@ Le sous-jacent de la loi de finances pour 2025 prévoyait 728 M€ de recettes a
 [^16]: 16 Toutes les conventions de l’État avec Bpifrance ou la CDC sont publiées au Journal officiel de la République française ; certaines précisent même le rythme d’engagement et volume des tranches successives.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les recettes au titre de l’activité de l’APE se sont finalement élevées à 43,41 M€, soit 6 % des recettes prévues. Ces recettes sont en baisse par rapport aux 118,48 M€ de recettes exécutées sur le périmètre APE en 2024. Elles résultent de trois opérations :
 
@@ -639,7 +629,6 @@ L’exécution 2025 est marquée par une diminution quasi continue du niveau du 
 [^20]: 20 Avenant du 18 novembre 2025 aux conventions entre l'État, la Caisse des dépôts et consignations, l'EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement. 21 Il précise en outre que « parmi les recettes doivent notamment être reversées au CAS PFE les produits de cession, plus-values de cession, remboursement en capital de prêt d'actionnaire ou de prêts participatifs, remboursement en capital ou plus-value dans le cadre de la souscription à un fonds d'investissement ou un fonds de fonds, intérêts capitalisés, bonification de liquidation, réductions de capital, remboursement d'avance en compte courant d'actionnaire et avance en compte courant d'associés, remboursement d'obligations convertibles ». 22 Article 3.6 de la convention du 29 décembre 2015 entre l'État et la Caisse des dépôts et consignations relative au programme d'investissements d'avenir (action « Fonds de fonds de retournement ») : « Les produits susvisés identifiés par l'Opérateur au cours de l'année concernée sont reversés par l'Opérateur au compte d'affectation spéciale « Participations financières de l'État », puis reversés à l'État à des fins de désendettement via le programme 732. ». Cette convention semble être la seule à avoir ce mécanisme de reversement au programme 732. 23 Le solde comptable est en réalité la somme de quatre soldes : un solde relatif aux opérations COVID, un solde relatif au désendettement, un solde spécial pour le Fonds Quartiers (puisque le CAS a bénéficié en 2024 de l’intégralité de la recette pour les dépenses pluriannuelles) et un solde représentant les opérations hors des trois autres champs. Ces soldes n’ont pas vocation à être fongibles, ce qui peut compliquer le suivi du CAS.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : évolution mensuelle du solde comptable réel sur 2025 (M€)
 
@@ -736,7 +725,6 @@ Source : Chorus. Solde au 31 décembre
 Le solde du CAS a donc été divisé presque par dix en l’espace de trois ans. Il est désormais inférieur au niveau considéré comme par adéquat par l’APE en début d’exercice (entre 800 M€ et 1 Md€). Néanmoins, cette évolution est conforme aux recommandations formulées par la Cour dans les notes d’exécution précédentes et a permis de réduire le recours aux versements budgétaires. La possibilité d’utiliser le solde du compte comme une recette n’est cependant plus pérenne, ce qui doit inviter à une réflexion plus large sur les ressources du CAS.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t069 pages=30 -->
 |  |
@@ -765,7 +753,6 @@ Le CAS PFE voit transiter des dépenses au titre de politiques sectorielles, qui
 Les dépenses exécutées en 2025 sont inférieures aux prévisions initiales pour les programmes d’investissement d’avenir (PIA) et France 2030. Alors que la LFI pour 2025 prévoyait 1,3 Md€ d’investissements en fonds propres au titre des PIA et du plan France 2030, seuls 640 M€ ont été exécutés. Si les dépenses au titre du PIA 3 sont conformes aux prévisions
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 (300 M€), celles destinées à financer les actions de France 2030 ont été plus faibles que prévues, en raison de la non-exécution de trois actions. Au total, seules 35 % des dépenses prévues pour le PIA 4 et France 2030 ont été exécutées. Pour l’action « Accélération de la croissance" - volet « French Tech Souveraineté », le CAS a versé 100 % des montants prévus à Bpifrance, ce qui toutefois ne signifie pas que cette dernière les a déjà reversés à tous les bénéficiaires finaux.
 
@@ -821,7 +808,6 @@ Par ailleurs, contrairement aux prévisions, le CAS n’a pas financé en 2025, 
 [^24]: 24 Arrêté du 8 juillet 2021 autorisant la souscription de l'État au fonds commun de placement Fonds Innovation Défense.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t147 pages=34 -->
 - **Titre** : Tableau n° 7 :  financement par le solde du CAS PFE des fonds du programme 358 (en M€)
@@ -867,7 +853,6 @@ Au-delà des difficultés du fonds FFRER, la multiplication des fonds financés 
 [^26]: 26 Le FFRER a souscrit à trois fonds en 2021, six en 2022, trois en 2023, quatre en 2024, et deux en 2025. 27 L’engagement, matérialisé par une décision du comité d’investissement du FFRER, concerne un projet d’un fonds bénéficiaire donné, porté par une société de gestion professionnelle. La souscription intervient dans un deuxième temps, dans la limite du montant de l’engagement et aux côtés des autres souscripteurs du fonds concerné (régions et partenaires privés). Enfin, les appels de fonds sont réalisés, dans la limite du montant souscrit et au rythme des besoins, pour réaliser des investissements dans les entreprises bénéficiaires.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### 4 - Les autres dépenses hors du périmètre APE : une exécution proche de la prévision
 
@@ -917,7 +902,6 @@ Le CAS a également financé des dépenses au profit de banques multilatérales 
 Les dépenses du CAS au titre du périmètre APE sont en augmentation en 2025 par rapport à 2024, s’élevant à 2,33 Md€ pour 1,64 Md€ en 2024, soit une hausse de 42 %, sans pour autant retrouver les montants élevés des années 2020-2023, qui résultaient des opérations liées à la crise sanitaire et à la prise de contrôle à 100 % d’EDF. Cependant, le maintien d’un niveau élevé de ressources disponibles grâce aux reports accumulés sur le solde du compte a permis de financer une diversité d’opérations, qui ne sont pas toujours en lien avec l’objet du CAS (cf. infra).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t134 pages=38 -->
 - **Titre** : Tableau n° 9 : opérations du périmètre APE en 2025(en M€)
@@ -983,7 +967,6 @@ Le montant des dépenses exécutées sur le périmètre APE est proche de celui 
 [^30]: 30 Ce financement, qui n’a pas été exécuté, visait à soutenir le projet de valorisation immobilière du site de Pessac, dont le modèle économique fait l’objet d’incertitudes cf. Cour des comptes, La Monnaie de Paris, septembre 2025, p.51.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### 2 - Une diversité d’opérations du périmètre APE, notamment dans des secteurs stratégiques
 
@@ -1024,7 +1007,6 @@ Dans un contexte de crise en Nouvelle-Calédonie37, et de chute des cours mondia
 [^35]: 35 Arrêté du 31 mars 2025 décidant la souscription par l'État à l'augmentation de capital de la société anonyme Laboratoire français du fractionnement et des biotechnologies 36 Arrêté du 20 novembre 2025 décidant la souscription par l'État à l'augmentation de capital de la société anonyme Laboratoire français du fractionnement et des biotechnologies 37 Cf. CTC Nouvelle Calédonie, La situation des finances publiques locales de la Nouvelle Calédonie en 2024, rapport, décembre 2025.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Ces opérations de soutien peuvent interroger. Le financement par le CAS doit, en effet, avoir une nature patrimoniale, c'est-à-dire une contrepartie directe par des titres ou créances détenues par l'État, qui soit pérenne et se traduise directement et positivement sur son bilan. Or, ce caractère patrimonial ne semble pas assuré pour des opérations en faveur d’une entreprise telle que SLN, qui connaît d’importantes difficultés . Les notes d’exécution budgétaire précédentes avaient déjà souligné les risques liés aux financements accordés à SLN dans son référé sur les soutiens à la filière du nickel en Nouvelle-Calédonie40. Au regard des montants engagés, les risques associés à ces interventions doivent être retracés en comptabilité générale via des provisions ou des dépréciations associées.
 
@@ -1065,7 +1047,6 @@ La programmation par actions des opérations liées aux PIA et à France 2030 es
 [^41]: 41 L’action 2 du programme 731, qui couvrait le désendettement, a été supprimée avec la création du programme 732 dédié à ces opérations.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Si la définition des actions a une valeur indicative et relève des choix du responsable de programme, la nomenclature du programme 731 entrave la lisibilité du compte et la bonne information du Parlement, déjà limitées par la nature des opérations du CAS et l’extension de son champ au-delà des interventions de l’État-actionnaire.
 
@@ -1102,7 +1083,6 @@ L’indicateur relatif à la réduction de la dette du programme 732, se borne �
 [^44]: 44 Dans le cadre de comptes combinés, les entités contrôlées du périmètre sont intégrées globalement à 100 %, ligne à ligne, dans le compte de résultat et dans le bilan combinés, quel que soit le niveau effectif de la participation 45 J.-. F. Husson, Projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2024 : Exposé général et examen des articles, rapport, juin 2025.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 #### D - Un suivi perfectible des sujets extra-financiers dans la documentation budgétaire
 
@@ -1139,7 +1119,6 @@ Le PAP annexé au projet de loi de finances pour 2026 prévoit une reprise impor
 Dans ce contexte, l’affectation au CAS en recettes de l’ensemble des dividendes issus des participations de l’État pourrait contribuer à clarifier son financement. Dans son rapport sur l’État actionnaire de février 2022, la Cour soulignait combien les règles applicables au CAS PFE limitaient ses marges de manœuvre pour conduire ses opérations patrimoniales et créaient une rigidité dans l’utilisation des ressources disponibles. Parce qu’il dissocie les opérations en capital (gérées par l’APE) et les dividendes (alimentant le budget général), le cadre budgétaire est inadapté à l’activité de gestion d’un portefeuille de participations. Il ne favorise ni une gestion dynamique du portefeuille, qui supposerait une souplesse accrue dans l’utilisation des produits issus des participations, ni une contribution significative au désendettement de l’État. En effet, les dividendes en numéraire issus de ces participations (4,72 Md€ en 2025) ne sont pas enregistrés sur le CAS et constituent des recettes non fiscales du budget général de l’État, conformément à l’article 48 de la loi de finances pour 2006. Comme la Cour l’a déjà recommandé dans son rapport sur l’APE de juillet 2024, une réflexion doit être engagée sur ce point afin de concilier le financement du CAS avec la nécessité de préserver la situation financière des entreprises du portefeuille de l’État actionnaire. L’APE est favorable à cette évolution qui peut contribuer à la diversification des ressources du CAS. Elle souligne toutefois qu’elle doit s’inscrire dans la réflexion globale sur le financement du CAS et nécessiterait une évolution législative. À l’inverse, la direction du Budget estime que les dividendes doivent rester des recettes du budget général, à des fins de cohérence d’ensemble, de lisibilité et de traçabilité budgétaires.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 La part des dépenses hors périmètre APE est en net recul, grâce à la suppression du mécanisme d’apurement de la dette COVID sur le programme 732 et à la diminution des interventions au titre des PIA et France 2030 sur le programme 731. Elle demeure toutefois substantielle (31 % des dépenses). Il convient de relever que sur période longue, l’évolution de la part des dépenses hors périmètre APE est marquée par une grande volatilité avec des pics parfois très importants. Cette tendance interroge sur la capacité du compte à remplir sa vocation initiale de véhicule de financement des participations de l’État. Elle crée également une confusion des responsabilités, l’APE, responsable de programme, n’étant à l’origine que d’une part minoritaire des dépenses.
 
@@ -1234,7 +1213,6 @@ Malgré les améliorations intervenues au cours de l’exercice 2025, une révis
 [^50]: 50 Selon l’article 22 de la LOLF, les comptes de commerce « retracent des opérations de caractère industriel et commercial effectuées à titre accessoire par des services de l’État non dotés de la personnalité morale ». La loi de finances fixe un plafond de découvert et les prévisions de dépenses sont évaluatives. Ils concernent, par exemple, des opérations de gestion de la dette et de la trésorerie de l’État, les armées (approvisionnement en produits pétroliers) ou les établissements pénitentiaires (cantine et travail des détenus dans le cadre pénitentiaire, régie industrielle des établissements pénitentiaires).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 - la spécialisation du CAS PFE pour les opérations contrôlées effectivement par l’APE (« CAS APE »), en sortant du CAS les autres opérations qui demeureraient retracées dans leurs programmes budgétaires d’origine. Ceci permettrait de clarifier les responsabilités du commissaire des participations de l’État sur son périmètre d’opérations et des différents acteurs pour les dépenses financées par le budget général. Ce scénario pourrait être complété par l’intégration en recettes du CAS PFE des dividendes reçus par l’État, proposée supra ;
 
@@ -1263,7 +1241,6 @@ LES POINTS D’ATTENTION POUR L’AVENIR
 Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB ..................................................... 54 Annexe n° 2 : suivi des recommandations formulées par la NEB 2024................................................. 55
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

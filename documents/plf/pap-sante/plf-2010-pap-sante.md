@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -92,7 +91,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2010 Mission Santé 7 -->
 
 #### MISSION
 
@@ -105,7 +103,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Santé Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -134,7 +131,6 @@ Le relèvement du plafond de crédits de la mission en 2010 par rapport à celui
 A la suite de la Révision générale des politiques publiques (RGPP) et conformément aux décisions du Conseil de modernisation du 4 avril 2008, le ministère s’est engagé dans une profonde action de modernisation. La mise en place des agences régionales de santé, au début de 2010, constitue à ce titre un axe majeur de déploiement de la politique de santé. L’année 2010 sera en effet consacrée à la mise en place effective de 26 nouveaux opérateurs de l’Etat, les agences régionales de santé (ARS) créées par la loi n°2009-879 du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires (HPST). Les agences régionales de santé seront en effet créées au cours du premier trimestre de l’année 2010. Il s’agit d’une réforme majeure du pilotage territorial des politiques de santé. En effet,
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Santé 9 -->
 
 - D’une part, les agences régionales de santé sont des établissements publics, avec à leur tête un directeur général nommé en Conseil des ministres, et regroupant les services de l’Etat (partie sanitaire des DRASS et DDASS), l’agence régionale de l’hospitalisation (ARH), le groupement régional de santé publique (GRSP), l’union régionale des caisses d’assurance maladie (URCAM), la partie « maladie » de la caisse régionale d’assurance maladie et des effectifs de la direction régionale du service médical de l’assurance maladie.
 
@@ -147,7 +143,6 @@ A la suite de la Révision générale des politiques publiques (RGPP) et conform
 - organisation, orientation et régulation de l’ensemble de l’offre de services en santé (prévention, soins de premier recours, établissements de santé, établissements et services médico-sociaux, structures de soins) au service d’objectifs de qualité, d’efficacité, d’efficience et de respect de l’objectif national des dépenses de l’assurance maladie. Le pilotage des politiques de santé est donc conduit à évoluer tant en région qu’au niveau national pour tirer toutes les conséquences de la logique de transversalité et de déconcentration qui est au cœur de la réforme. La loi du 21 juillet a prévu à cet effet la création d’un Conseil national de pilotage des agences régionales de santé qui sera l’instance de pilotage du réseau des 26 agences régionales de santé. Ce Conseil, présidé par le ministre chargé de la santé et de l’assurance maladie et le ministre chargé des personnes âgées et des personnes handicapées, donne aux ARS leurs directives pour la mise en œuvre de la politique de santé sur le territoire, veille à la cohérence des politiques que les agences ont à mettre en œuvre en termes de santé publique, d’organisation de l’offre de soins et de prise en charge médico-sociale et de gestion du risque, valide les objectifs des agences et conduit l’animation de leur réseau. Le CNP évalue périodiquement les résultats de l’action des agences et leurs directeurs généraux. Les autres opérateurs de l’Etat sur le champ de la santé, en particulier les agences sanitaires, l’InVS et l’INPES, ainsi que la HAS, ont vocation à être associés au conseil national de pilotage des ARS. La création des ARS et la mise en place d’un pilotage national renouvelé pour ces 26 opérateurs de l’Etat s’accompagneront d’évolutions dans la construction budgétaire des programmes de la mission « Santé » en particulier le programme 204. La construction de la nomenclature des actions du programme a été adaptée pour d’ores et déjà prendre en compte la création de ces 26 établissements publics. Cela se traduit ainsi dans le cadre du présent PLF par un transfert de crédits de la Mission Santé (programme 171« Offre de soins et qualité du système de soins ») vers la Mission Solidarité, insertion et égalité des chances, vers le programme 124 « Conduite et soutien des politiques sanitaires et sociales », qui portera donc l’ensemble des concours de l’Etat relatifs au fonctionnement des ARS. Par ailleurs, la RGPP fixe pour objectif d’optimiser le fonctionnement des structures intervenant dans le domaine de la santé et préconise le regroupement d’agences sanitaires en pôles cohérents. A cet effet, la loi du 21 juillet 2009 relative à l’hôpital, aux patients, à la santé et aux territoires prévoit la création d’un nouvel établissement public reprenant l’ensemble des missions exercées par l’agence française de sécurité sanitaire des aliments (AFSSA) et l’agence française de sécurité sanitaire de l’environnement et du travail (AFSSET). Ces deux agences assurent l’expertise sur la plus grande partie des effecteurs/facteurs de risques sur la santé humaine. Leur regroupement, outre une rationalisation de la gestion, amènera une lisibilité accrue du système d’expertise sanitaire en intégrant l’ensemble des expositions.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Santé Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
 
 #### 2009-2011 / RAPPEL DES MONTANTS VOTÉS DANS LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
 
@@ -178,7 +173,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 (1) Ce montant correspond au plafond 2010 du budget triennal actualisé pour le PLF 2010 qui figure dans le rapport préparatoire au débat d'orientation des finances publiques. (2) Ce montant tient compte des modifications de périmètre impactant la mission : transferts de crédits entre missions du budget général et budgétisation ou débudgétisation de crédits (comme par exemple les loyers budgétaires ou la décentralisation).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2010 INDICATEURS PRINCIPAUX DE LA MISSION Mission Santé 11 -->
 
 ## INDICATEURS PRINCIPAUX DE LA MISSION
 
@@ -220,7 +214,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Santé Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -248,7 +241,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2010 RÉCAPITULATION DES CRÉDITS Mission Santé 13 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -274,7 +266,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 # PROGRAMME 204
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2010 Prévention et sécurité sanitaire Programme n° 204 15 -->
 
 #### PROGRAMME 204
 
@@ -293,7 +284,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prévention et sécurité sanitaire Programme n° 204 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -306,7 +296,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 Ce programme, issu en 2009 de la fusion des programmes « santé publique et prévention » et « veille et sécurité sanitaires », concentre l’ensemble des moyens d’intervention budgétaires de l’État en matière de santé publique. Il traduit les deux axes majeurs des politiques de santé publique conduites par l’État ces dernières années : la prévention et la sécurité sanitaire. Ces crédits constituent avant tout d’importants leviers pour le déploiement d’actions publiques dont une grande majorité est portée par le système de santé dans son ensemble et financée par l’assurance maladie. La France, comparée à d’autres pays européens, est bien classée pour l’espérance de vie à la naissance mais elle connaît encore un taux de mortalité prématurée avant 65 ans élevé. La finalité première de ce programme est donc de soutenir la conception de stratégies de santé susceptibles d’augmenter le capital d’années de vie en bonne santé en France. On estime aujourd’hui que 80 % des maladies cardiovasculaires pourraient être prévenues par la réduction du tabac, de l’alcool, du stress, par le développement de l’exercice physique et par une alimentation équilibrée. Ces éléments justifient la nécessité de poursuivre une politique de prévention, active, volontaire et massive. Cette politique repose sur des éléments de connaissance prévisibles, comme le vieillissement de la population, mais elle doit désormais intégrer des évolutions moins connues des déterminants de santé, en particulier en matière d’environnement. Au cœur des actions de l’État, à l’autre bout de la chaîne en matière de risques, ce programme soutient également le déploiement de la politique de sécurité sanitaire : il vise à réduire au minimum la vulnérabilité de la population à des événements sanitaires graves menaçant la santé collective. Les progrès en matière de connaissance et d’anticipation des risques ont été importants ces dernières années et sont rendus possibles par les avancées de la recherche en santé et le déploiement d’une expertise de haut niveau dans le cadre d’un réseau d’agences sanitaires fortement structurées, qui assurent la crédibilité des actions de santé publique. C’est une caractéristique de ce programme que de pouvoir compter sur ses différents opérateurs (AFSSAPS, AFSSA, AFSSET, ABM, INPES, InVS, INCa, EPRUS, EHESP) pour assurer la veille, l’expertise, la gestion de la réponse aux événements sanitaires que peut connaître notre pays. La place des agences sanitaires continue à s’affirmer par la structuration de leur action dans des contrats d’objectifs et de moyens ou des contrats de performance (AFSSAPS, ABM, AFSSA, AFSSET). La coordination de l’ensemble des opérateurs est systématiquement organisée sur les sujets d’intérêt commun, qu’il s’agisse de questions de santé publique stricto sensu ou de sécurité sanitaire (meilleure anticipation des crises, affirmation de stratégies de réponse…). Ce travail est développé au sein du comité d’animation du système d’agences (CASA) mis en place au printemps 2008 et réunissant régulièrement, sous la présidence du directeur général de la santé, les responsables des opérateurs principalement concernés par les problématiques abordées (INPES, ABM, AFSSAPS, AFSSA, AFSSET, IRSN, EFS, EPRUS, INCa, INSERM), ainsi qu’un représentant de la Haute autorité de santé. L’année 2010 sera principalement consacrée à l’élaboration de la nouvelle loi de santé publique, à la révision de la loi relative à la bioéthique, au déploiement des nouveaux plans de santé publique ainsi qu’à la mise en place effective de 26 nouveaux opérateurs de l’État, les agences régionales de santé (ARS) créées par la loi n°2009-879 du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires (HPST).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 204 Prévention et sécurité sanitaire 17 -->
 
 Les agences régionales de santé seront en effet créées au cours du premier trimestre de l’année 2010. Il s’agit d’une réforme majeure du pilotage territorial des politiques de santé dont l’un des objectifs essentiels est de développer la prévention et réduire les inégalités de santé. Les agences régionales de santé sont des établissements publics, avec à leur tête un directeur général nommé en Conseil des ministres, et regroupant les services de l’État (partie sanitaire des DRASS et DDASS), l’agence régionale de l’hospitalisation (ARH), le groupement régional de santé publique (GRSP), l’union régionale des caisses d’assurance maladie (URCAM), la partie « maladie » de la caisse régionale d’assurance maladie et des effectifs de la direction régionale du service médical de l’assurance maladie. Les agences régionales ont un champ de compétences très large :
 
@@ -317,12 +306,10 @@ Les agences régionales de santé seront en effet créées au cours du premier t
 - organisation, orientation et régulation de l’ensemble de l’offre de services en santé (prévention, soins de premier recours, établissements de santé, établissements et services médico-sociaux, structures de soins) au service d’objectifs de qualité, d’efficacité, d’efficience et de respect de l’objectif national des dépenses de l’assurance maladie. Cette vision renouvelée de l’organisation régionale de la santé trouvera à se concrétiser dans le projet régional prévu par l’article L1434-1 du code de la santé publique et en particulier dans le schéma régional de prévention. Ce schéma régional de prévention, comme le prévoit la loi, inclut notamment les dispositions relatives à la prévention, à la promotion de la santé, à la santé environnementale et à la sécurité sanitaire. Les crédits du programme 204 jusqu’à présent délégués aux services déconcentrés seront attribués sous forme de dotation aux agences régionales de santé pour mettre en œuvre les programmes d’action du projet régional de santé. L’année 2010 sera, dans ce domaine, une année de transition puisque les ARS ne seront pas créées au 1er janvier 2010, c’est pourquoi la nomenclature du programme a d’ores et déjà été adaptée de manière à prendre en compte cette évolution. Les principaux domaines stratégiques du programme restent inchangés par rapport à 2009 au sein d’un programme qui met en valeur les synergies entre les différents segments de l’action publique. Les actions de pilotage du programme visent principalement à améliorer les connaissances et à fonder les politiques sur les résultats scientifiques. La prise en compte de l’École des hautes études en santé publique (EHESP), grand établissement d’enseignement et de recherche qui historiquement forme les fonctionnaires des services déconcentrés et dont le contrat d’objectifs et de moyens avec l’État prévoit le développement de cursus universitaires et de la recherche, est de nature à accroître la proximité des progrès de la connaissance et de l’action de terrain. Au niveau national, il s’agit également d’amplifier l’induction réciproque de la recherche et de l’action publique en santé grâce au travail du comité ministériel d’orientation de la recherche (COMIOR) au sein du ministère, animé par le directeur général de la santé. Ces orientations participent d’une même démarche de renforcement du rôle de pilote du ministère chargé de la santé dans la conception et la coordination de la mise en œuvre de la politique de santé, politique interministérielle par nature et qui nécessite l’engagement d’une multitude d’acteurs, publics et privés, au service de la santé de nos concitoyens. Le soutien au dispositif d’observation régionale de la santé, de manière à mettre à la disposition des ARS des outils de connaissance, en particulier dans la lutte contre les inégalités de santé, sera poursuivi. Sur la base des premiers résultats du Haut conseil de la santé publique portant sur l’évaluation de la loi du 9 août 2004 relative à la politique de santé publique, le chantier de la révision de la loi sera lancé. Au plan régional, les actions de prévention et de promotion de la santé lancées dans le cadre des PRSP seront poursuivies et développées par les ARS. Elles s’inscriront dans les nouveaux schémas de prévention prévus par la loi HPST au titre des projets régionaux de santé.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention et sécurité sanitaire Programme n° 204 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 L’action sur les déterminants de santé que sont les consommations à risque (tabac, alcool, drogues illicites…) constitue une part importante des dépenses des programmes de prévention et de promotion de la santé. L’action des pouvoirs publics dans ce domaine repose également sur ses récentes mesures législatives portées par la loi HPST, de nature à faire évoluer les comportements individuels : en matière d’alcool, renforcement et clarification de l’interdiction de vente aux mineurs, interdiction des ventes et offres de type open bars, réglementation des « happy hours » et encadrement de la publicité sur le média internet ; en matière de tabac, l’interdiction des cigarettes bonbons. L’INPES poursuivra ses campagnes de prévention tout en assurant le développement d’outils structurants de promotion, en relation avec les différents acteurs de la santé publique tels que les écoles, les collectivités locales et les associations. Le plan cancer 2, lancé mi-2009 et s’appuyant sur les premiers résultats de l’évaluation du précédent plan, entrera dans sa première pleine année de réalisation. Il permettra de poursuivre de manière structurelle la lutte contre l’une des premières causes de décès en France. Au-delà de l’action sur les déterminants (alcool, tabac…), le déploiement du dépistage organisé reste un enjeu majeur durant cette période, en particulier pour atteindre des taux de population dépistée rendant efficaces ces programmes. L’INCa est conforté dans son rôle d’opérateur de l’État chargé de la coordination de la lutte contre le cancer, compte tenu de l’importance en santé de cette pathologie et de la nécessité de mieux fédérer l’ensemble des acteurs pour progresser. En matière de lutte contre le VIH et les autres infections sexuellement transmissibles, le programme d’actions orienté vers les populations et territoires prioritaires (migrants, homosexuels, habitants des départements français d’Amérique) reste justifié au regard des données épidémiologiques. Il s’agit notamment de mettre l’accent sur les campagnes de prévention nationales et locales, en particulier en direction des jeunes, ainsi que de poursuivre le soutien aux structures de prise en charge des personnes séropositives et d’aide à domicile, gérées localement par les associations. Un programme pluriannuel d’action de lutte contre le VIH / Sida et les IST sera mis en place en 2010. L’organisation des activités de vaccination et de lutte contre la tuberculose, reprises par l’État dans le cadre de la recentralisation, continue également à mobiliser d’importants crédits, gérés par les services déconcentrés aujourd’hui et par les ARS en 2010, en relation avec les collectivités locales qui ont décidé de continuer à mettre en œuvre ces actions. Le nouveau de plan de lutte contre les hépatites B et C (2008-2011), annoncé en février 2009, sera pleinement opérationnel en 2010. La plupart de ces programmes thématiques intègrent des objectifs et des orientations ciblant spécifiquement les jeunes. En effet, les problèmes de santé de cette population sont souvent en lien avec des comportements dont les conséquences peuvent être invalidantes à plus ou moins long terme sur le plan physique, psychique ou social. L’objectif est donc de prévenir ces comportements ou de réduire leurs conséquences en termes de morbidité et de mortalité. Les principes de protection de la jeunesse et de précocité des actions de santé, énoncés dans le rapport annexé à la loi du 9 août 2004, font de la santé des jeunes un enjeu prioritaire de la politique de santé publique. La ministre chargée de la santé a arrêté en 2008 un important programme d’actions pour la santé des jeunes dont le déploiement est prévu jusqu’en 2011. En raison de la nature des dépenses nécessaires à la mise en œuvre du plan Alzheimer, les crédits dans ce domaine ne sont pas tous portés par le programme « Prévention et sécurité sanitaire » ; la mobilisation de l’État restera très forte en 2010 dans la lutte contre les maladies neuro-dégénératives. Le deuxième programme national nutrition santé (PNNS-2) s’achèvera en 2010. Il concerne les carences et les excès les plus courants dans l’alimentation et la prévention des maladies associées (cancer, maladies cardiovasculaires et diabète notamment). Il retient comme axes stratégiques prioritaires la participation du système de santé à la prise en charge de l’obésité, l’éducation à la santé et l’amélioration de la qualité nutritionnelle des produits alimentaires, ainsi que la promotion des actions locales en faveur d’un meilleur comportement nutritionnel. Après une évaluation réalisée par l’IGAS au dernier trimestre 2009, un PNNS-3 sera défini dans le cadre de la future loi de santé publique préparée en 2010. Dans le domaine de la santé environnementale, la qualité des eaux reste un enjeu majeur pour la santé humaine. La poursuite du plan interministériel « chlordécone» aux Antilles, coordonné par la direction générale de la santé, témoigne de la nécessité de déployer des moyens de grande ampleur en cas de pollution par des résidus de pesticides pouvant présenter des risques, à terme, pour la santé. La structuration progressive de la toxicovigilance se poursuivra en 2010 en relation avec l’ensemble des agences sanitaires concernées.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 204 Prévention et sécurité sanitaire 19 -->
 
 En 2010, le ministère chargé de la santé assurera directement le pilotage d'environ un tiers des 60 mesures du deuxième Plan national santé environnement (PNSE2) dont l'objectif est de réduire les inégalités environnementales vis-à-vis des populations les plus vulnérables vivant dans des zones où existent des pollutions liées à la qualité de l'air, au bruit et aux habitations insalubres. Les mesures de ce plan seront déclinées au plan régional en 2010. D’autres actions sont également à poursuivre : la lutte contre les méningites, en particulier dans les départements de Seine-Maritime et de la Somme, ou bien encore la lutte contre les maladies à transmission vectorielle, notamment dans les départements d’outre-mer. La lutte contre les moustiques, incluant la réduction de l’insalubrité et des mesures de prévention de proximité, en partenariat avec les collectivités territoriales, nécessite une action continue. Les résultats de la commission confiée au professeur Girard, dont le rapport a été remis à la ministre de la santé en juin 2009, contribueront à poursuivre la réflexion sur l’organisation de la lutte anti-vectorielle. Enfin, l’année 2010, comme l’année 2009, restera consacrée à la poursuite de la lutte contre la pandémie grippale de type A/H1N1 mise en œuvre par les pouvoirs publics et déclinée dans chaque région. Au cœur de ce dispositif, l’établissement de préparation et de réponse aux urgences sanitaires (EPRUS) occupe désormais une place centrale. Il a repris en gestion l’essentiel des acquisitions et des renouvellements des produits de santé et organisé les conditions de déploiement de la réserve sanitaire et eu à déployer dès le début de la pandémie les moyens de protection de la population (acheminement de masques et de tamiflu vers les hôpitaux de référence). Cette mission va se poursuivre avec la mise en place de la vaccination impliquant d’importants moyens logistiques. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -352,7 +339,6 @@ En 2010, le ministère chargé de la santé assurera directement le pilotage d'e
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention et sécurité sanitaire Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -376,7 +362,6 @@ En 2010, le ministère chargé de la santé assurera directement le pilotage d'e
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention et sécurité sanitaire 21 -->
 
 <!-- tableau id=p021-t254 pages=21 -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -396,7 +381,6 @@ En 2010, le ministère chargé de la santé assurera directement le pilotage d'e
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention et sécurité sanitaire Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -431,7 +415,6 @@ En 2010, le ministère chargé de la santé assurera directement le pilotage d'e
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention et sécurité sanitaire 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -450,7 +433,6 @@ En 2010, le ministère chargé de la santé assurera directement le pilotage d'e
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention et sécurité sanitaire Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 #### DÉPENSES FISCALES1
 
@@ -491,7 +473,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention et sécurité sanitaire 25 -->
 
 <!-- tableau id=p025-t137 pages=25 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -508,7 +489,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention et sécurité sanitaire Programme n° 204 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -544,7 +524,6 @@ Action n°16 (10,60%)
 Action n°17 (5,08%)
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 204 Prévention et sécurité sanitaire 27 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -561,7 +540,6 @@ Le programme s’articule avec les autres programmes de l’État qui traitent �
 Le responsable du programme est le directeur général de la santé, en lien étroit avec les autres partenaires : directions du ministère ou d’autres départements ministériels (direction générale de l’alimentation, direction générale du travail, direction générale de la prévention des risques, direction de l’eau, direction générale de la concurrence, de la consommation et de la répression des fraudes, direction des études économiques et de l’évaluation environnementale,…), Caisse Nationale d’Assurance Maladie des Travailleurs Salariés (CNAMTS), comité national de santé publique mis en place en 2006, groupements régionaux de santé publique (GRSP), réseau des centres nationaux de référence, Haut conseil de la santé publique, cellules interrégionales d’épidémiologie, ou encore centres de coordination de lutte contre les infections nosocomiales (CCLIN) au niveau local. La mise en œuvre de certaines actions (vaccination, dépistage des cancers, lutte contre la tuberculose et les infections sexuellement transmissibles) qui étaient de la responsabilité des conseils généraux a été placée par la loi du 13 août 2004 relative aux libertés et responsabilités locales, dans le champ de compétence de l’État, à compter du 1er janvier 2006. Le transfert des activités s’effectue progressivement et implique des transferts financiers importants. En matière de sécurité sanitaire, des réunions hebdomadaires regroupent, autour du directeur général de la santé, les directeurs des agences sanitaires et des représentants de la direction de l’hospitalisation et de l’organisation des soins, de la direction générale de l’alimentation, de la direction de la sécurité civile et de la direction générale de la concurrence, de la consommation et de la répression des fraudes, ainsi que de l’autorité de sûreté nucléaire.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention et sécurité sanitaire Programme n° 204 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Enfin, la délégation interministérielle à la lutte contre la grippe aviaire (décret n° 2005-1057 du 30 août 2005) constitue également un acteur essentiel du programme.
 
@@ -586,7 +564,6 @@ La politique réglementaire est structurée par :
 -la loi du 4 mars 2002 relative aux droits des malades et à la qualité du système de santé, -  la loi du 6 août 2004 relative à la bioéthique, -  la loi du 22 avril 2005 relative aux droits des malades et à la fin de vie ; - la loi du 9 août 2004 relative à la politique de santé publique (LPSP) intégrant la définition de 100 objectifs de santé publique et 5 plans stratégiques (cancer, santé-environnement, violence, maladies rares et maladies chroniques) ; - la loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie ; - la loi n° 2007-294 du 5 mars 2007 relative à la préparation du système de santé à des menaces sanitaires de grande ampleur, - la loi n°2009-879 du 21 juillet 2009 portant réforme de l'hôpital et relative aux patients, à la santé et aux territoires (HPST) ; - les lois de financement de la sécurité sociale. Les lois relatives aux libertés et responsabilités locales et à l’assurance maladie, les lois de simplification administrative, les ordonnances associées ont également des répercussions sur ce programme. L’ordonnance du 1er septembre 2005 et le décret du 11 juin 2006 ont ainsi élargi les missions de l’AFSSE à la santé au travail pour créer l’AFSSET.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 204 Prévention et sécurité sanitaire 29 -->
 
 On peut enfin citer le poids important des directives européennes et leur transposition en 2006, 2007 et 2008 (notamment la loi n° 2007-248 du 26 février 2007 portant diverses dispositions d’adaptation au droit communautaire dans le domaine du médicament et l'ordonnance n° 2007-613 du 26 avril 2007). Enfin, l'entrée en vigueur le 15 juin 2007 du nouveau règlement sanitaire international (RSI), adopté en 2005 et qui remplace sa précédente version datant de 1969, a donné lieu à 6 dispositions législatives inscrites dans la loi HPST visant à introduire et à régir le contrôle sanitaire aux frontières. Les décrets d’application sont en cours d’élaboration. Ce paysage réglementaire pourrait se compléter en 2010 par deux révisions de loi :
 
@@ -611,7 +588,6 @@ ACTION n° 17 : Qualité, sécurité et gestion des produits de santé et du cor
 ACTION n° 18 : Politique territoriale de santé
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention et sécurité sanitaire Programme n° 204 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -636,7 +612,6 @@ En matière de veille, de surveillance, d’évaluation et d’expertise, le min
 Dans le cadre de la réforme de la politique de la recherche, le ministère chargé de la santé souhaite jouer pleinement son rôle de définition des besoins de recherche en appui aux politiques publiques relevant de son domaine : il s’agit notamment d’élaborer les orientations en matière de recherche biomédicale et en santé et d’exercer la cotutelle sur l’INSERM. Outre les études et recherches développées au sein de chaque thématique portée par le ministère chargé de la santé dans les unités opérationnelles concernées, la politique de recherche s’appuie, d’une part, sur le développement de l’Institut de recherche en santé publique (IReSP), désormais adossé à l’INSERM et, d’autre part, sur des études transversales. Parmi les outils épidémiologiques sur lesquels peuvent s’appuyer l’analyse de l’évolution de la santé et l’identification des déterminants sur lesquels peut agir la politique de santé, seule une observation suivie et prospective permet de repérer les étapes majeures des processus de santé et de clarifier le sens des relations causales impliquant des facteurs de risque multiples, le recours au système de soins et de prévention, et la trajectoire médicale, professionnelle et sociale des personnes. La DGS participe aussi activement au développement de trois projets en ce sens :
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 204 Prévention et sécurité sanitaire 31 -->
 
 -la cohorte ELFE sera constituée d’un échantillon de 20 000 enfants représentatif des naissances survenues en France en 2010 ou 2011, et qui seront suivis de la naissance à l’âge adulte dans une approche pluridisciplinaire ; - la cohorte CONSTANCES inclura un échantillon de 200 000 personnes de plus de 18 ans, représentatif de la population de même tranche d’âge couverte par le régime général de sécurité sociale ; - le projet NUTRINET-SANTE vise à constituer une cohorte de plus de 500 000 adultes de plus de 18 ans, dont la moitié de plus de 45 ans, pour l’analyse des relations entre, d’une part, les apports en nutriments, aliments et les comportements alimentaires, d’autre part, la morbidité globale et spécifique, en particulier par cancer ou maladies cardio-vasculaires. Ce soutien s'inscrit dans le cadre de la "Très Grande Infrastucture de Recherche (TGIR)" destinée à soutenir la mise en œuvre de grandes études de cohortes d'intérêt général, mise en place au sein de l'Institut de santé publique (Inserm/Alliance) à l'initiative de la DGRI avec l'appui de la DGS.
 
@@ -655,7 +630,6 @@ Cette sous-action comporte la subvention pour charges de service public versée 
 La France, comme d’autres pays européens, souffre d’importantes inégalités au sein de sa population en matière de santé. Les plus instruits, les catégories professionnelles les plus qualifiées et les ménages les plus aisés bénéficient d’une espérance de vie plus longue : ainsi, à 35 ans, un cadre bénéficie d’environ sept années supplémentaires d’espérance de vie par rapport à un ouvrier. Les plus favorisés socialement sont aussi en meilleure santé ; d’ailleurs, ils bénéficient plus souvent d’actions de prévention ou de dépistage. Corriger ces inégalités et garantir les meilleures chances pour tous au risque de maladie est donc un enjeu important pour la politique de santé publique. Celle-ci vise à apporter au grand public mais aussi aux plus fragiles l’information et l’éducation en santé dont ils ont besoin. Le principal opérateur du ministère pour la prévention et l’éducation en santé est l’institut national de prévention et d’éducation pour la santé (INPES).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention et sécurité sanitaire Programme n° 204 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### L’action de l’INPES en matière de prévention et d’éducation en santé
 
@@ -672,7 +646,6 @@ L’amélioration de l’état de santé des populations en situation de précar
 Trois grands types d’action sont développés : agir sur la santé des mères et des enfants, réduire le nombre des grossesses non désirées par une amélioration de l’accès à la contraception, améliorer l’accès à l’interruption volontaire de grossesse. L’état de santé des enfants demeure globalement satisfaisant mais des inégalités sociales et/ou territoriales d’accès à la prévention et aux soins, aggravées par les problèmes de démographie médicale, persistent. Les enfants les plus vulnérables (grands prématurés, porteurs de handicaps) doivent pouvoir bénéficier de mesures de suivi et de prévention renforcées et validées pour minimiser les conséquences de cette vulnérabilité sur le développement puis sur leur insertion sociale et scolaire.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 204 Prévention et sécurité sanitaire 33 -->
 
 Une stratégie d’actions a été mise en place en 2009 et sera poursuivie en 2010, consistant à :
 
@@ -691,7 +664,6 @@ Suite à la publication du rapport « Violence et santé » remis au ministre ch
 1 - développer la connaissance de ce phénomène et notamment des interactions existantes entre la violence et d’autres déterminants de santé tels que l’alcool ; 2 - renforcer la prévention par une meilleure information de la population et des professionnels de santé ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention et sécurité sanitaire Programme n° 204 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 3 - favoriser le repérage précoce de toute forme de violence ; 4 - améliorer la prise en charge des victimes par l’identification des modes d’intervention les plus adaptés selon la nature des violences et de leurs conséquences sur la santé ; 5 - promouvoir les bonnes pratiques professionnelles lors de la prise en charge des victimes et renforcer la coordination entre tous les acteurs concernés (santé, police, justice,…) ; 6 - renforcer les compétences des professionnels de santé pour la prise en charge des auteurs de violence. De plus, la société est dans une recherche permanente d’un équilibre entre prise de risque et exigence de sécurité, celle-ci étant de plus en plus ressentie comme un droit dans les pays développés. Il incombe aux pouvoirs publics de permettre une meilleure anticipation des différents risques encourus, de garantir la protection des populations par la préparation de celles-ci et de mobiliser tous les moyens encourageant la solidarité. La loi n°2004-806 du 13 août 2004 relative à la politique de santé publique prévoit un cours obligatoire sur les gestes de premiers secours pour tous les collégiens et élèves. De même, la loi n°2004-811 du 13 août 2004 relative à la modernisation de la sécurité civile fixe l’obligation dans la scolarité de tout élève d’une sensibilisation à la prévention des risques, aux missions des services de secours, à la formation aux premiers secours et à l’enseignement des règles générales de sécurité. Cette obligation conduit le ministère chargé de la santé à réfléchir aux conditions permettant à la population d’acquérir des comportements adaptés afin que chacun soit en mesure d’assurer sa sauvegarde et de contribuer à celle des autres. Des actions seront réalisées notamment sur l’initiation de la population aux « 3 gestes qui sauvent : alerter, masser et défibriller » devant une victime d’un arrêt cardiaque. L’Inpes apportera son soutien aux associations qui œuvrent dans ce domaine pour la réalisation d’une campagne télévisée de grande envergure dans ce domaine. L’accompagnement du développement de défibrillateurs cardiaques externes sur l’ensemble du territoire par la définition d’un contenu minimal de connaissances destiné à la population est en cours d’élaboration. Pour la rentrée scolaire 2009/2010, une brochure de sensibilisation à l’intention des enseignants sur l’éducation des jeunes à la responsabilité face aux risques a été réalisée en collaboration avec les ministères de l’Intérieur et de l’Education nationale et sera diffusée très largement afin de mobiliser les équipes pédagogiques sur ce thème, dans le respect des programmes scolaires. Par ailleurs, des actions seront également menées pour prévenir les accidents de la vie courante, en particulier chez l’enfant et les personnes âgées (chutes), les accidents, parfois mortels, liés à la pratique de jeux dangereux (jeux d’évanouissement tels que le jeu du foulard pouvant entraîner la mort par strangulation) et les accidents routiers. ACTION n° 13 Prévention des risques infectieux et des risques liés aux soins
 
@@ -700,7 +672,6 @@ Suite à la publication du rapport « Violence et santé » remis au ministre ch
 Cette action s’inscrit dans une approche globale du risque infectieux. Elle s’exerce par le croisement des approches dans la détermination des mesures de prévention et de gestion des risques, afin de n'en négliger aucune (sociétale, comportementale, environnementale, sanitaire). Dans le champ des maladies communautaires, elle se décline au travers de politiques de prévention et de prise en charge des maladies transmissibles, qu’il s’agisse par exemple des infections par le VIH, des infections sexuellement transmissibles, des infections par les virus des hépatites, de la grippe ou de la tuberculose. Cette action contribue, dans ce dernier domaine, à la politique vaccinale de l’État. L’action porte également l’élaboration et la mise en application de la politique de lutte contre les infections à transmission vectorielle. Elle traite enfin, de la définition des principes et mesures de réduction et de gestion des risques liés aux soins, qu'ils soient de nature infectieuse ou non, ainsi que de ceux visant à préserver l'efficacité des antibiotiques.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 204 Prévention et sécurité sanitaire 35 -->
 
 #### VIH/SIDA/IST/Hépatites
 
@@ -711,7 +682,6 @@ VIH / Sida et infections sexuellement transmissibles (IST) En l’absence de vac
 La lutte anti-vectorielle (LAV) consiste à surveiller et contrôler les insectes vecteurs de maladies humaines (paludisme, dengue, chikungunya, virus du Nil occidental, fièvre de la vallée du Rift…). Cette lutte, principalement mise en œuvre afin de prévenir l’émergence d’épidémies, est également utilisée comme outil de gestion lors de phénomènes épidémiques. Désormais, la LAV doit être conduite de manière intégrée. A ce titre, l’ensemble des outils permettant la réduction des populations vectorielles doit être mis en œuvre : lutte chimique (utilisation d’insecticides, larvicides et adulticides), lutte biologique (bio-pesticides, utilisation de prédateurs des larves de moustiques), hygiène et assainissement des milieux (résorption des déchets, entretien des espaces verts et des plans d’eau…) et mobilisation communautaire (mise en place d’actions régulières d’information, d’éducation et de sensibilisation du public, des professionnels de santé et des différents acteurs institutionnels impliqués).Le développement et la mise en œuvre de nouvelles techniques de lutte doivent également être soutenus (moustiques stériles). A cet effet, des actions régulières de lutte contre les vecteurs et de surveillance entomologique sont menées. Ces actions concernent non seulement les départements et collectivités d’Outre-mer qui sont de facto soumis à une pression épidémique particulièrement importante, mais aussi les départements du sud de la France, soumis à des risques de dissémination de certaines arboviroses. Par ailleurs, l’Institut de recherche pour le développement (IRD) saisi en 2008 sur les évolutions à conduire dans le domaine de la prévention et de la gestion des maladies à transmission vectorielle a rendu son rapport en février 2009. Les recommandations issues de ce rapport, notamment l’identification d’un centre d’expertise dédié aux vecteurs, seront mises en œuvre en 2010.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention et sécurité sanitaire Programme n° 204 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### Tuberculose et vaccinations
 
@@ -722,7 +692,6 @@ La lutte contre la tuberculose L’évolution épidémiologique de la tuberculos
 Outre les actions de vigilance, la lutte contre les événements indésirables infectieux et non infectieux associés aux soins fait partie intégrante de la politique de santé publique. Il est important que les professionnels de santé, quelle que soit leur origine, y participent. Dans cet objectif, le ministère chargé de la santé est impliqué dans cette lutte qui concourt à la qualité des soins. Trois types d’action sont conduits : Lutte contre les infections associées aux soins De nombreux progrès ont été réalisés ces dernières années. Une compréhension plus claire de la circulation des patients entre la prise en charge en ville, l’admission en établissement de santé puis, le cas échéant, l’hébergement transitoire ou définitif dans un établissement médico-social (parfois émaillé de brefs séjours à nouveau en établissement de santé) a conduit à modifier la vision des infections associées aux soins jusqu’alors axée sur une approche nosocomiale. La prévention de ces infections doit donc se concevoir dans le champ plus large du parcours de soins. C’est ainsi que le premier plan national stratégique de prévention des infections associées aux soins va être lancé en 2009. Sa mise en place dés 2009 permettra ainsi de conforter l’expérience de prés de 20 ans dans les établissements de santé et l’étendre aux autres secteurs de soins de ville, établissements médicosociaux. Cependant, le dispositif actuel se heurte à un certain nombre d’inadaptations face à l’organisation des soins et au développement de nouveaux phénomènes épidémiques, notamment dans les établissements médico-sociaux. Un nouveau programme sera décliné en articulation avec la lutte contre les événements indésirables associés aux soins, en général. Déclaration des événements indésirables graves liés aux soins Il s’agit de la mise en œuvre de l'obligation de déclaration des événements indésirables graves liés aux soins (EIG) par les professionnels et établissements de santé, inscrite dans la loi du 9 août 2004 relative à la politique de santé publique. Les enjeux sont la définition du dispositif de déclaration et le développement de la démarche de gestion des risques dans les établissements de santé et parmi les professionnels de santé. Afin de mettre en place un dispositif qui réponde à l’enjeu de santé publique que représente les EIG une expérimentation se déroule actuellement dans quatre régions : Aquitaine, Franche-Comté, Rhône-Alpes, Ile de France. A l’issue de ces expérimentations qui prendront fin  mi 2010, le diapositif de déclaration des EIG pourra être précisé par voie réglementaire.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 204 Prévention et sécurité sanitaire 37 -->
 
 Plan pour préserver l’efficacité des antibiotiques La surconsommation d’antibiotiques a participé à l’apparition de nombreuses résistances bactériennes, en ville et à l’hôpital. Pour lutter contre ces résistances, le ministère chargé de la santé impulse la mise en œuvre d’un plan d’actions pluriannuel (2007-2010) de maîtrise et de rationalisation de la prescription des antibiotiques. Ce plan qui arrive à échéance en 2010 bénéficiera d’une évaluation qui contribuera à la définition des orientations à donner à ce plan à compter de 2011. ACTION n° 14 Prévention des maladies chroniques et qualité de vie des malades
 
@@ -735,7 +704,6 @@ La maladie d’Alzheimer La maladie d’Alzheimer apparaît principalement aprè
 -à la prévention et aux dépistages des facteurs de risque liés au vieillissement lors du départ à la retraite (outils pour les consultations médicales et référentiels) ; - à la prévention des facteurs de risque et des pathologies influençant la qualité de vie (articulation avec les plans cancer, qualité de vie des patients atteints de maladies chroniques, santé bucco dentaire) ; - à la promotion du bon usage des médicaments.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention et sécurité sanitaire Programme n° 204 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### Cancer (y compris INCa) dont dépistages et maintien à domicile (MAD)
 
@@ -746,7 +714,6 @@ Les cancers sont devenus la première cause de mortalité en France et demeurent
 Alcool Il s’agit d’éviter les risques liés aux consommations de boissons alcooliques par une politique active de prévention et de prise en charge visant à réduire la consommation d’alcool moyenne par habitant et les usages à risques et nocifs associés. L’objectif est, notamment, une diminution du nombre annuel de décès attribuables à l’alcool, estimé en France à 37 000. Un axe important de la politique en direction des jeunes sera mis en œuvre dans le cadre de l’application des mesures de la loi portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires : renforcement et clarification de l’interdiction de vente aux mineurs, interdiction des ventes et offres de types open bars, réglementation des « happys hours » et encadrement de la publicité sur le média internet. Tabac Il s’agit de lutter contre la consommation de tabac, par une politique de prévention active et de prise en charge par une « dénormalisation » de l’usage du tabac, première cause de mortalité évitable (66 000 décès par an) et première cause de cancer. Un des axes spécifiques est la lutte contre le tabagisme passif, à l’origine de 5 000 décès par an en France, dont la mesure phare est le renforcement de l’interdiction de fumer dans les lieux à usage collectif par le décret du 15 novembre 2006 entré en vigueur en deux étapes, 2007 puis 2008 pour le cas des lieux dits de convivialité (cafés, restaurants, discothèques, casinos…). L’enjeu est également de réduire l’attractivité des produits du tabac pour les plus jeunes, notamment avec l’interdiction des cigarettes bonbons ou encore l’élargissement de l’interdiction de vente de tabac aux mineurs de 16 à 18 ans dans le cadre de la loi portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires En 2010, il conviendra également de poursuivre la mise en œuvre des lignes directrices adoptées en 2008 dans le cadre des travaux de la convention cadre internationale de lutte antitabac de l’OMS (CCLAT). Elles concernent l’étiquetage des produits du tabac, la publicité, mais aussi les relations des pouvoirs publics avec l’industrie du tabac. Autres pratiques à risques Ce versant sanitaire de la lutte contre la toxicomanie comprend à la fois la prévention, la prise en charge et la réduction des risques chez les usagers de drogues. Les principaux enjeux concernent à la fois l’amélioration des pratiques de prise en charge (en particulier s’agissant des traitements de substitution aux opiacés), l’adaptation de la politique de réduction des risques à l’évolution des usages et des populations, mais aussi une prévention plus efficace des consommations. Les trousses de prévention (matériel d’injection stérile), les programmes d’échanges de seringues mais également les réseaux toxicomanie ville-hôpital ou les interventions sanitaires en milieux festifs sont, notamment, financés dans ce cadre, ainsi que l’accompagnement de la rénovation des établissements médico-sociaux du secteur (centres de soins, d’accompagnement et de prévention en addictologie - CSAPA - et centres d’accueil et d’accompagnement à la réduction des risques des usagers de drogues - CAARRUD). Le plan gouvernemental 2008-2011 renforce, notamment, la prévention en réhabilitant le rôle des parents comme éducateurs.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 204 Prévention et sécurité sanitaire 39 -->
 
 #### Santé mentale dont suicide
 
@@ -759,7 +726,6 @@ Près de 15 millions de personnes, soit 20 % de la population, sont atteintes d�
 -aider chaque patient à mieux connaître sa maladie pour mieux la gérer ; - élargir la pratique médicale vers la prévention ; - faciliter la vie quotidienne des malades ; - mieux connaître les conséquences de la maladie sur la qualité de vie des personnes.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention et sécurité sanitaire Programme n° 204 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 La prise en compte des besoins des patients et l’évolution de la prise en charge médicale de ces malades passent par une nouvelle relation soignant / soigné, à travers le développement des programmes d’accompagnement personnalisé et de l’éducation thérapeutique. Un plan national d’amélioration de la prise en charge de la douleur 2006-2010 est en cours de mise en oeuvre, avec une priorité sur la formation des professionnels de santé dans tous les champs d’exercice et un programme national de diffusion de la formation dans le secteur médico-social sur la douleur et les soins palliatifs. Par ailleurs, un plan de développement des soins palliatifs a été lancé en 2008 et prévoit le passage de 100.000 à 200.000 en quatre ans du nombre de patients pris en charge. Les maladies chroniques comportent notamment les maladies rares, les affections musculo-squelettiques, le diabète et les maladies endocriniennes, les maladies rénales et du sang. Les priorités sont de développer le dépistage précoce de ces affections, d’améliorer la prise en charge et la qualité de vie des malades, de développer l’information et les formations des patients et des professionnels de santé. ACTION n° 15 Prévention des risques liés à l’environnement, au travail et à l’alimentation
 
@@ -778,7 +744,6 @@ L’enjeu est de mieux connaître l’impact de la pollution des milieux et de l
 -alimentation ; - habitat et bruit ; - risques chimiques et physiques, qualité de l’air et déchets ; - qualité des eaux d’alimentation et des eaux de baignade. Il s’agit, d’une part, de mettre en œuvre des actions de surveillance, de définition de procédures, de référentiels et de normes, d’autre part, de mener des études et de développer des systèmes d’information pour améliorer les connaissances. Une part des ces actions seront réalisées au titre du deuxième Plan national santé environnement (PNSE2). Le ministère chargé de la santé assure le pilotage d'environ un tiers des 60 mesures du plan dont l'objectif est de réduire les inégalités environnementales vis-à-vis des populations les plus vulnérables, familles et public sensibles ou défavorisés vivant dans des zones où existent des pollutions liées à la qualité de l'air, au bruit et aux habitations insalubres. Les mesures de ce plan sont déclinées aux échelons régionaux en 2010. La poursuite des plans chlordécone aux Antilles et PCB avec l’étude d’imprégnation nationale est également une des priorités de cette action. Ces deux plans mettent bien en évidence l’importance du vecteur alimentaire dans l’exposition de la population aux polluants persistants de l’environnement. Dans ces deux domaines, le ministère chargé de la santé finance principalement des actions de surveillance des conséquences sanitaires de ces contaminations. Une pollution d’autre nature, d’apparition plus récente, fera l’objet d’une attention particulière : la contamination des produits de la mer par des algues toxiques. A partir de 2009, les actions menées en services déconcentrés dans le cadre du plan « chlordécone » ont été intégrées au programme d’interventions territoriales de l’État (PITE), relevant du ministère de l’intérieur.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 204 Prévention et sécurité sanitaire 41 -->
 
 #### Expertise, évaluation des risques
 
@@ -795,7 +760,6 @@ Cette action a pour finalité de garantir qu’en cas de survenue d’un risque,
 La mise en œuvre de mesures de gestion des alertes et des crises nécessite une évaluation du signal d’alerte. Cette évaluation mobilise l’ensemble des informations et des connaissances pertinentes pour analyser le signal, le qualifier en alerte et prendre les décisions nécessaires. Elle a pour objet la prise de décision en réponse aux situations d’urgence, d’exception ou de crise. Elle peut prendre place dans le cadre de l’activation d’un plan particulier.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention et sécurité sanitaire Programme n° 204 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Les plans ont pour finalité de faciliter la mise en œuvre la plus rapide possible des organisations et des actions pertinentes en réponse à une situation sanitaire d’urgence ou d’exception. Ils consistent, pour chaque situation déjà identifiée, en des documents détaillant les procédures à respecter, les actions appropriées et les acteurs responsables. Sont incluses la participation à des exercices, ainsi que l’élaboration et l’exploitation des retours d’expérience. Ainsi, le plan de lutte contre la pandémie grippale et le plan canicule développés en 2004, ont été régulièrement actualisés. L’annexe « Peste – Charbon – Tularémie » du plan ministériel « Biotox » a été finalisée pour diffusion à l’été 2007. Des exercices (variole, canicule, biotox, pandémie grippale) avec retour d’expérience ont été conduits au niveau national et local. Par ailleurs, des actions d’information sont mises en place. Elles consistent à élaborer et à diffuser les renseignements nécessaires à la conduite à tenir par le public et les professionnels en cas de retrait de produit(s), d’événement inopiné potentiellement grave, ou de situation exceptionnelle (communiqué de presse, messagerie électronique, mise en place d’un dispositif de réponse téléphonique, lettre d’information). Elles peuvent nécessiter de rechercher individuellement les personnes appartenant à un groupe de population exposée à un risque, lorsque celui-ci est découvert a posteriori. Enfin, du fait de l’extension des missions du département, une organisation fonctionnelle a été mise en place avec un point d’entrée ministériel unique pour les alertes sanitaires et sociales, sous la forme du Centre opérationnel de réception et de régulation des urgences sanitaires et sociales (CORRUSS). Le CORRUSS a ainsi été désigné pour la France comme point focal national pour le règlement sanitaire international (RSI).
 
@@ -810,7 +774,6 @@ Cette action rassemble les crédits dédiés aux politiques publiques visant à 
 -la définition des principes de qualité et d’évaluation des pratiques de soins des professionnels de santé ; l’élaboration de recommandations de bonnes pratiques pour la réalisation des actes et des pratiques de soins, l’encadrement de ces actes et pratiques ainsi que les actes à visée esthétique et les pratiques non conventionnelles à visée thérapeutique ; - l’organisation et la coordination du fonctionnement des comités de protection des personnes dans la recherche biomédicale ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 204 Prévention et sécurité sanitaire 43 -->
 
 -la conception des politiques relatives aux médicaments à usage humain, aux dispositifs médicaux, aux produits cosmétiques, aux matières premières à usage pharmaceutique ainsi que la définition des modalités d’un accès rapide aux produits de santé innovants ; - la conception des politiques relatives à la qualité et à la sécurité des éléments et produits du corps humain ainsi que les règles éthiques et les modalités d’encadrement des activités liées à ces éléments et produits. La mise en œuvre de ces politiques qui repose sur des textes normatifs est assurée par plusieurs établissements dont deux sont opérateurs de l’État : l’Agence française de sécurité sanitaire des produits de santé (AFSSAPS) et l’Agence de la biomédecine (ABM), qui représentent la quasi-totalité des crédits de l’action.
 
@@ -823,7 +786,6 @@ Cette sous-action recouvre le champ d’intervention de l’AFSSAPS. L’agence 
 Cette sous-action recouvre le champ d’action de l’Agence de la biomédecine. L’ABM est le principal acteur de la biomédecine. Elle est chargée de participer à la conception et de mettre en œuvre l’ensemble des règles régissant les activités relatives d’une part, au prélèvement d’organes, tissus et cellules d’origine humaine en vue de greffe ou à des fins scientifiques et de préparation des greffons, d’autre part, à la reproduction, à l’embryologie et aux examens génétiques. L’ABM est enfin compétente dans le domaine la recherche sur l’embryon et les cellules souches embryonnaires. Ainsi, afin d’améliorer l’accès à la greffe d’organes, de tissus et de cellules, l’ABM est chargée de la gestion des listes d’attente et de la répartition des greffons ainsi que du suivi des personnes greffées. Pour améliorer les conditions de prise en charge des activités d’assistance médicale à la procréation (AMP) et de diagnostics anténataux (diagnostic prénatal, préimplantatoire) et des examens des caractéristiques génétiques, elle suit et évalue les activités thérapeutiques et biologiques relevant de ses compétences, délivre les autorisations et agréments nécessaires. L’ABM a également pour mission de promouvoir le don d’organes, de tissus, de cellules et le don de gamètes auprès du grand public et de contribuer à l’information et à la formation des professionnels de santé dans ses domaines de compétence. Enfin, l’ABM instruit  les dossiers de demande d’autorisation de recherches sur l’embryon et délivre les autorisations. La loi du 6 août 2004 relative à la bioéthique prévoit sa révision dans un délai de cinq ans, montrant ainsi la volonté du législateur de suivre l’évolution de la société, de la médecine et de la science dans des domaines où le questionnement éthique est important. Cette révision permettra de prendre en compte les évolutions tant des besoins en santé publique, que de la science, de la société et de la réflexion éthique. Les enjeux sont majeurs et concernent notamment la recherche sur les cellules souches embryonnaires, le diagnostic préimplantatoire, les tests génétiques et les conditions d’accès des couples à l’assistance médicale à la procréation. Depuis 2008 plusieurs rapports d’analyses et de propositions ont été rendus pour préparer la révision de la loi, notamment ceux du Conseil d’Etat, du Conseil consultatif national d’éthique (CCNE) et  de l’Agence de la biomédecine. Afin de ne pas réserver le débat aux experts, le Président de la République a confié l’organisation d’Etats généraux de la bioéthique à un comité de pilotage composé de hautes personnalités du secteur et présidé par le député Jean Léonetti. Le comité a décidé l’organisation de trois forums citoyens en juin ; un groupe de citoyens représentatifs de la population française a ainsi examiné le 9 juin 2009 la question de la recherche sur l’embryon et du diagnostic prénatal (à Marseille), le 11 juin la question de l’assistance médicale à la procréation (à Rennes) et le 16 juin celle des greffes et de la génétique (à Strasbourg). Ces trois forums se sont conclus, le 23 juin, par un colloque national, à Paris, au cours duquel a été présentée la synthèse de leurs travaux. Les travaux des forums se sont intégrés dans un mouvement plus large de consultation et de débat partout en France. Des débats et conférences ont en effet été organisés dans toutes les régions par les Espaces éthiques des CHU, les représentants des grandes familles philosophiques et spirituelles. Pour contribuer à la diffusion de ces débats, un site Internet a été créé, à l’adresse www.etatsgenerauxdelabioethique.fr.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention et sécurité sanitaire Programme n° 204 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### Autres actions
 
@@ -832,7 +794,6 @@ Il s’agit des autres interventions menées permettant la définition et à la 
 Cette action a vocation à accueillir les dotations dédiées aux ARS, dès que celles-ci seront mises en place. Elle correspond à la mise en œuvre de la loi n° 2009-879 du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires et à la création des ces nouveaux opérateurs de l'Etat. Sa création répond à une exigence de simplification de la gestion des crédits ; les ARS recevront ainsi une subvention globale au titre des actions de santé publique financées par le présent programme. En 2010, cette action est dotée à zéro en loi de finances initiale en raison de la création des ARS en cours du premier semestre de l’année 2010, sans que la date effective soit déjà précisément connue.  L'année 2010 correspond, dans ces conditions, à une année de transition. La présentation des opérateurs ARS figure dans le projet annuel de performance du programme « conduite et soutien des politiques sanitaires et sociales » (n° 124) (mission « solidarité, insertion et égalité des chances), qui porte les moyens de fonctionnement de l’administration sanitaire et sociale.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention et sécurité sanitaire 45 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -858,7 +819,6 @@ La participation des représentants d’usagers est mesurée par la présence ef
 L’information et l’éducation du public sur les pratiques à risques conduisant à des pathologies graves peuvent être des leviers de réduction des inégalités de santé en apportant à chacun les connaissances et données objectives pour se prémunir de ces dangers. C’est pourquoi un enjeu majeur de l’éducation en santé est d’approcher certains groupes de population particulièrement exposés à certains risques. Les indicateurs retenus portent sur des pathologies à forte morbidité/mortalité telles que le SIDA ou le cancer ainsi que sur les déterminants majeurs de mortalité prématurée, en quasi-totalité évitable, que sont l’alcool et le tabac. Afin de rendre compte des disparités territoriales et de pouvoir mieux les corriger, un sous indicateur relatif aux écarts entre régions a été introduit concernant les thématiques du dépistage du cancer du sein, du diagnostic VIH et de la prévalence du tabagisme.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention et sécurité sanitaire Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 #### INDICATEUR 2.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
 
@@ -911,7 +871,6 @@ Précisions méthodologiques
 Les volumes d’alcool sont calculés à partir des recettes fiscales sur les alcools (droits spécifiques) fournis par la direction générale des douanes et des droits indirects. Les données de population sont fournies par l’INSEE.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention et sécurité sanitaire 47 -->
 
 Il existe une incertitude sur l’évaluation des consommations non taxées d’alcool (production domestique, circuits de ventes non officiels). Il n’existe pas d’autre méthode simple de calcul des volumes d’alcool consommés. L’unité est exprimée en alcool pur par habitant. Depuis les années 60, cette consommation a largement baissée, mais on peut constater une relative stabilisation ces dernières années. La diminution de -0,2l par an a été calculée sur la base de la réduction moyenne annuelle sur la période 2004-2008 Source des données : Observatoire français des drogues et des toxicomanies - Direction de la recherche, des études de l’évaluation et statistiques (DREES).
 
@@ -949,7 +908,6 @@ Précisions méthodologiques
 L’indicateur est renseigné sur la base d’enquêtes réalisées auprès d’un échantillon représentatif de personnes (quotas appliqués aux variables suivantes : sexe, âge, profession et catégorie sociale (PCS) du chef de famille après stratification par région et catégorie d’agglomération). La réalisation 2008 est une moyenne des résultats obtenus à l’issue de deux campagnes menées auprès du grand public en juin 2008 : l’une portant sur la promotion des fruits et légumes en conserve et surgelés, l’autre portant sur la promotion des féculents. Source des données : INPES-Institut BVA
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention et sécurité sanitaire Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 #### INDICATEUR 3.2 : Prévalence de l’obésité et du surpoids chez l’enfant
 
@@ -984,7 +942,6 @@ Précisions méthodologiques
 Indicateur relatif aux paramètres microbiologiques : Il s’agit du rapport entre la population ayant été alimentée par de l’eau non conforme pour les paramètres microbiologiques, et la population alimentée par de l’eau ayant fait l’objet d’un contrôle sanitaire par les directions départementales des affaires sanitaires et sociales (DDASS). Les paramètres microbiologiques pris en compte concernent les Escherichia coli et les entérocoques. Un taux d’anomalie de 5% est toléré. Cela signifie qu’est considérée comme population alimentée par de l’eau non-conforme, la population résidant dans une unité de distribution, pour laquelle moins de 95% des prélèvements bactériologiques sont conformes.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention et sécurité sanitaire 49 -->
 
 Indicateur relatif aux pesticides : La proportion de la population alimentée par de l’eau non conforme pour les pesticides est estimée à partir d’informations fournies par les DDASS à partir des résultats du contrôle sanitaire, ces informations n’étant pas disponibles pour moins de 1% de la population (en particulier, du fait du délai de mise en œuvre et de la faible fréquence des analyses de pesticides pour les plus petites unités de distribution). Source de données : Les données sont issues de la base de données du système d'information en santé-environnement sur les eaux ("SISE-Eaux") du ministère chargé de la santé et complétées par des informations recueillies auprès des DDASS, pour le cas des pesticides. Commentaires : Le ministère chargé de la santé proposera de remplacer, pour 2011, les 2 sous-indicateurs « paramètres microbiologiques » et « pesticides » par l’indicateur « nombre d’unités de distribution d’eau (UDI) faisant l’objet de dépassements récurrents (dépassement de plus de 30 jours) des limites de qualité ». Cet indicateur aurait l’avantage d’être plus global (ensemble des paramètres bénéficiant d’une limite de qualité) et d’être cohérent avec le tableau de bord national des unités de distribution prioritaires que Le ministère chargé de la santé a prévu de mettre en place en 2009. A côté de cet indicateur dont les leviers d’actions sont essentiellement curatifs, le ministère chargé de la santé propose également de retenir un indicateur permettant de suivre la mise en place d’actions préventives, à savoir le pourcentage de captages d’eau protégés par des périmètres de protection (en débit). Cet indicateur permettra de mesurer l’avancement des procédures de DUP des captages d’eau.
 
@@ -1005,7 +962,6 @@ Il s’agit du nombre d'enquêtes déclenchées suite à une déclaration obliga
 Mieux se préparer et mieux répondre aux urgences sanitaires était l’un des objectifs de la réorganisation de la direction général de la santé (DGS) et de la nouvelle répartition des compétences entre les directions du ministère chargé de la santé, mises en place par le décret du 11 mai 2007. Faire face aux menaces sanitaires comprend trois phases : anticiper le risque, planifier la réponse, puis conduire la gestion de l’événement. Le département des urgences sanitaires (DUS), au sein de la DGS, assure cette mission, en lien avec l’ensemble des directions et des agences de sécurité sanitaire. Ce travail de préparation et de réponse requiert une collaboration étroite avec les services déconcentrés, à l’échelon zonal et départemental notamment, et avec tous les acteurs de la santé. Ainsi, deux indicateurs ont été retenus pour évaluer la qualité de la préparation aux crises sanitaires des services. En premier lieu, le pourcentage des plans nationaux et de procédures ayant fait l’objet d’un retour d’expérience ou d’un exercice au cours des trois dernières années a pour but de s’assurer qu’aucun plan n’est laissé en déshérence et que chacun bénéficie d’une remise à jour ou refonte au moins une fois tous les trois ans. En second lieu, le pourcentage de membres de la réserve sanitaire d’intervention ayant bénéficiés d’une formation dans l’année écoulée. Afin de renforcer le système de défense sanitaire, un nouvel établissement public a été créé par la loi n° 2007-294 du 5 mars 2007 relative à la préparation du système de santé à des menaces sanitaires de grande ampleur : l’établissement de préparation et de réponse aux urgences sanitaires (EPRUS). Cet établissement a pour mission la gestion administrative et financière de la réserve sanitaire et la distribution des produits et services nécessaires à la protection de la population face aux menaces sanitaires graves.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention et sécurité sanitaire Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 #### INDICATEUR 5.1 : Pourcentage de plans nationaux et de procédures ayant fait l’objet d’un retour d’expérience ou d’un exercice au cours des trois dernières années
 
@@ -1053,7 +1009,6 @@ Précisions méthodologiques
 Les données de l’activité de greffe en France sont enregistrées dans la base de données nationale CRISTAL, gérée par l’Agence de la biomédecine. Cette base de données fait l’objet d’un suivi et d’un contrôle de qualité réguliers et permet de disposer d’une vision nationale en temps réel. L’indicateur correspond au nombre total de greffes d’organes à partir de donneurs décédés en état de mort encéphalique et à cœur arrêté, ainsi que de donneurs vivants. L’année cible de l’indicateur est maintenue à 2010, dans une optique cohérence avec le contrat de performance de l’ABM. Source des données : Agence de la biomédecine (ABM).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Prévention et sécurité sanitaire 51 -->
 
 #### OBJECTIF n° 7 : Améliorer les fonctions de contrôle et de police sanitaire
 
@@ -1075,7 +1030,6 @@ Précisions méthodologiques
 Délai moyen AMM nationale : Le délai de traitement s’entend entre la date de réception par l’AFSSAPS du dossier et la notification d’AMM ou de demande d’informations complémentaires après premier passage en commission d’AMM (ou groupe de travail s’il s’agit d’AMM génériques). Quand la recevabilité technico-réglementaire n’est pas effective, ce délai inclut les échanges avec le demandeur, échanges de durée très variable dépendant des délais de réponse des entreprises et de la teneur de leurs observations. Ce délai est calculé sur le flux des nouvelles demandes. Délai moyen AMM reconnaissance mutuelle & décentralisées : Le délai de traitement s’entend entre la réception par l’AFSSAPS des dossiers de traduction conformes envoyés par le demandeur et la notification de l’AMM. Source des données : AFSSAPS.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention et sécurité sanitaire Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1119,7 +1073,6 @@ Délai moyen AMM nationale : Le délai de traitement s’entend entre la date de
 Dans le cadre des contrats de projet État – Région 2007-2013, deux régions ont souhaité contractualiser : la région Provence-Alpes-Côte-d’Azur et la région Pays de la Loire. A ce titre, 1,02 M€ en AE et CP sont prévus en 2010 dans le cadre de ces contrats (PACA : 0,6 M€ et Pays de la Loire : 0,42 M€).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention et sécurité sanitaire 53 -->
 
 #### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -1128,7 +1081,6 @@ Dans le cadre des contrats de projet État – Région 2007-2013, deux régions 
 Les crédits du programme servent principalement à la mise en œuvre des plans de santé publique et notamment des plans stratégiques (cancer, santé-environnement, maladies chroniques, maladies rares) définis dans le cadre du rapport annexé à la loi relative à la politique de santé publique promulguée en août 2004. Une part importante des crédits (46,9% en AE et 48,3% en CP) sert au financement des dix opérateurs du programme.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention et sécurité sanitaire Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p054-t170 pages=54 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1167,7 +1119,6 @@ non couverts par des paiements au 31/12/2008
 Enfin, un certain nombre des restes à payer apparaissant dans les systèmes d’information à fin 2008 (dans la case (3)), correspondent à des reliquats mécaniques régularisés ou en cours de régularisation, qui n’appelleront pas de besoin de CP (marchés transférés, révision des montants d’AE consommés).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention et sécurité sanitaire 55 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1196,7 +1147,6 @@ Enfin, un certain nombre des restes à payer apparaissant dans les systèmes d�
 \1. Actions de soutien et de partenariats pour relayer la politique de santé publique : 1,50 M€ en AE et 1,75 M€ en CP 0,30 M€ en AE et CP seront consacrés au fonctionnement de la conférence nationale de santé (CNS). La CNS est consultée par le gouvernement lors de la préparation du projet de loi définissant les objectifs de la santé publique ; elle formule des avis et propositions sur les plans et programmes de santé ou afin d’améliorer le système de santé en France. Elle contribue à l’organisation de débats publics sur les questions de santé et elle est chargée de réaliser un rapport annuel sur le respect des droits des usagers du système de santé. Mise en place en 2006, la Conférence nationale de santé a déployé progressivement  l’ensemble de ses missions : elle prévoit en 2010 l’organisation de deux ou trois débats publics ainsi qu’une contribution conséquente à la journée européenne sur les droits des patients du 18 avril 2010. 0,60 M€ en AE et CP sont destinés à la maîtrise d’ouvrage et la maintenance des systèmes d’information. Les systèmes d’information développés visent à assurer le pilotage des politiques de santé publique et le suivi de la gestion des subventions versées au monde associatif. Ils permettent l’analyse des actions engagées (système d’information des PRSP, base SAFRANS), la poursuite des projets de dématérialisation des certificats de naissance et de décès ainsi que la modernisation des méthodes et outils de travail. 0,60 M€ en AE et 0,85 M€ en CP sont prévus au titre des dépenses de fonctionnement général (location de salles, organisation de colloques et séminaires, publication au BOAMP et au JOUE, marché de retranscription de réunions et d’audit des associations…) ainsi que des dépenses de communication de la DGS. Ces dépenses seront principalement liées à la réalisation du rapport annuel 2009 de la direction, la rédaction de dossiers scientifiques pour le site Internet du ministère, la refonte du portail sante.fr associé à la création d'un univers graphique spécifique pour certains outils de la direction dans son domaine d'activité, à destination principalement des professionnels de santé et des services déconcentrés de l'Etat.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention et sécurité sanitaire Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### 2. Veille, surveillance, évaluation et expertise : 0,57 M€ en AE et 0,73 M€ en CP
 
@@ -1223,7 +1173,6 @@ Ces crédits correspondent :
 - 2,60 M€ en AE et CP sont prévus pour le soutien à la territorialisation des politiques de santé. Le cadre régional a été retenu comme le niveau optimal d’impulsion et de coordination de la politique régionale de santé publique. Toutefois, il est indispensable d’une part de développer les politiques dans un cadre plus restreint, au plus prêt des besoins de la population, en particulier par la mise œuvre des démarches territoriales, notamment les ateliers santé ville (ASV).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention et sécurité sanitaire 57 -->
 
 <!-- tableau id=p057-t154 pages=57 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1253,7 +1202,6 @@ En matière de soutien et partenariat avec les associations d’usagers et de pr
 - 0,02 M€ en CP contribuent au financement du projet « I2SARE » (2008-2010), retenu par les services de la Commission Européenne dans le cadre de l’appel à propositions 2007 du programme d’action communautaire de santé publique (2003-2008), dont la FNORS est chef de file. Ce projet a pour but d’analyser les inégalités de santé dans les régions d’Europe. 0,18 M€ en AE et CP sont également destinés à la contribution de la France au financement de l’Organisation panaméricaine de la santé (OPS/PAHO). Ces crédits sont issus d’un transfert provenant du programme 105 "Action de la France en Europe et dans le monde".
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention et sécurité sanitaire Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### 2. Etudes et recherche : 2,20 M€ en AE et 2,26 M€ en CP
 
@@ -1279,7 +1227,6 @@ En matière de frais de justice, il est également prévu une subvention à l’
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention et sécurité sanitaire 59 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1315,7 +1262,6 @@ Ces crédits seront consacrés à :
 - actions d’éducation à la santé : il s’agit notamment d’actions de dépistage et repérage précoce, d’études et recherches, d’appui méthodologique, d’actions d’information, de sensibilisation et de communication, de prises en charge collectives ou individuelles, et de travail en réseau.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention et sécurité sanitaire Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### 2. Santé de la mère et de l’enfant : 2,25 M€ en AE et CP
 
@@ -1342,7 +1288,6 @@ Ces crédits sont destinés notamment à l’achat de kits de prélèvement sang
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention et sécurité sanitaire 61 -->
 
 #### TRANSFERTS AUX AUTRES COLLECTIVITES
 
@@ -1383,7 +1328,6 @@ Ces crédits permettent le financement d’actions contre la violence. Plusieurs
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prévention et sécurité sanitaire Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### DEPENSES DE FONCTIONNEMENT COURANT
 
@@ -1418,7 +1362,6 @@ Ces crédits sont principalement destinés au financement d’études contribuan
 - au fonctionnement des comités de suivi des plans ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention et sécurité sanitaire 63 -->
 
 - à une action d’ensemble visant à renforcer la prévention des infections associées aux soins en chirurgie dentaire et en stomatologie ;
 
@@ -1445,7 +1388,6 @@ Les crédits sont destinés à assurer le financement  de la lutte contre les ar
 - financer des études sur l’efficacité et les conséquences sur l’homme et sur l’environnement des produits répulsifs ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prévention et sécurité sanitaire Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - consolider la mise en place de la prévention (campagnes d’information notamment), préparer les systèmes d’alerte, équiper les laboratoires, lutter contre les moustiques par l’achat d’insecticides et de répulsifs ;
 
@@ -1466,7 +1408,6 @@ Les crédits sont destinés à assurer le financement  de la lutte contre les ar
 - 7,32 M€ en AE et 7,50 M€ en CP pour le nouveau plan de prévention du VIH/SIDA et IST 2010-2013 pour 2010 : Ces crédits centraux sont destinés à accompagner le nouveau plan quadriennal de lutte contre le VIH et les IST prévu pour fin 2009. Ce nouveau plan devrait intégrer une approche populationnelle (migrants, population des DOM, hommes ayant des relations sexuelles avec d'autres hommes et communautés LGBT (lesbiennes, gays, bisexuels et transsexuels), population générale et populations en situation de vulnérabilités) pour aborder les stratégies de prévention et dépistage spécifiques à chacune de ces populations. Il prendra en compte la dimension territoriale de l’épidémie et s’attachera à faciliter son déploiement par les agences régionales de santé (ARS) au niveau régional. Pour leur plus grande partie, les crédits nationaux sont destinés à soutenir les actions d’information, de prévention et dépistage, de soutien et d’accompagnement des associations dites « têtes de réseaux », en direction des personnes atteintes, des publics prioritaires (personnes homosexuelles et personnes migrantes) et de la population générale (notamment les femmes). Une quarantaine d’associations ainsi soutenues chaque année participent à la mise en œuvre des actions des plans de lutte contre le VIH-SIDA. Ces crédits serviront également à renforcer :
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention et sécurité sanitaire 65 -->
 
 - les interventions associatives innovantes en faveur des publics prioritaires s’inscrivant dans le cadre de ce nouveau plan ;
 
@@ -1501,7 +1442,6 @@ Ces crédits sont dédiés à :
 - au déploiement du projet « e-bug » (matériel éducatif à destination des enseignants et des élèves qui concerne l’utilisation des antibiotiques et de façon plus globale la prévention des risques infectieux), - au soutien à la 3ème journée européenne de sensibilisation aux antibiotiques et aux résistances bactériennes du 18 novembre,
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prévention et sécurité sanitaire Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - à l'élaboration et la diffusion de documents d'information et de sensibilisation, - à l'organisation d'un événement médiatique, - à l’évaluation du plan national qui arrive à échéance en 2010. 0,14 M€ en AE et CP seront destinés à la prévention des évènements indésirables graves pour la poursuite de l’expérimentation de la déclaration des événements indésirables graves prévue par l’article 117-III de la loi n°2004-806 du 9 août 2004 relative à la politique de santé publique permettant de financer ainsi la fin de l’expérimentation en Rhône-Alpes et en Ile-de-France. 0,71 M€ en AE et 1,01 M€ en CP sont prévus pour le financement du plan national stratégique de prévention des infections associées aux soins 2009-2013 et seront consacrés aux opérations suivantes:
 
@@ -1536,7 +1476,6 @@ Ces crédits sont prévus en administration centrale, pour la  poursuite du Plan
 Les crédits destinés à la lutte contre le cancer en administration centrale serviront au financement d’une étude relative à l’amélioration du dispositif des dépistages organisés des cancers.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention et sécurité sanitaire 67 -->
 
 \3. Pratiques addictives et à risques (y compris alcool et tabac) : 1,90 M€ en AE et 2,12 M€ en CP Ces crédits sont inscrits au niveau central pour financer :
 
@@ -1575,7 +1514,6 @@ Ces crédits sont destinés, au niveau central, à financer en particulier les a
 Ces crédits sont plus particulièrement destinés à financer des actions de prévention des maladies liées au vieillissement dans le cadre des orientations du Plan « Bien vieillir ». En ce qui concerne la mise en œuvre des mesures du Plan Alzheimer, les crédits pourront financer le suivi de la mise en œuvre du plan au niveau local, dans la suite de l’impulsion donnée par l’organisation des assises régionales en 2009.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prévention et sécurité sanitaire Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### 2. Cancer : 41,30 M€ en AE et CP
 
@@ -1596,7 +1534,6 @@ Ces crédits sont destinés à financer des actions relatives à l’aide à la 
 Le montant des crédits affectés à l’échelon régional sur la thématique des maladies chroniques peut apparaître faible par rapport aux crédits conservés en administration centrale. Mais la prise en charge de ces maladies relève en premier lieu des financements de l’assurance maladie. Au niveau régional, ces crédits ont vocation à financer des actions destinées à améliorer l’insertion sociale des personnes atteintes de maladies chroniques et notamment les enfants ou à développer la pratique d’une activité physique adaptée aux malades. Le développement d’une coordination régionale des ressources en éducation du patient sera également soutenu.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention et sécurité sanitaire 69 -->
 
 <!-- tableau id=p069-t154 pages=69 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1631,7 +1568,6 @@ Ces crédits participent à la mise en œuvre du plan gouvernemental de lutte co
 - s’agissant des autres pratiques à risques, 9 associations nationales sont subventionnées : 5 dans le domaine de la réduction des risques et 4 dans le domaine de la lutte contre la toxicomanie.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Prévention et sécurité sanitaire Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### 3. Santé mentale : 1,57 M€ en AE et 1,20 M€ en CP
 
@@ -1654,7 +1590,6 @@ Pour 2010, la poursuite du plan « Qualité de vie des personnes atteintes de ma
 - la formation de patients experts (association de malades/ institut de formation). 1,70 M€ en AE et CP concernent les maladies cardio-vasculaires et sont destinés à la création d’un registre national de l’arrêt cardiaque et à la mise en place d’une cartographie de l’installation de défibrillateurs cardiaques externes sur l’ensemble du territoire. 0,10 M€ en AE et 0,22 M€ en CP seront destinés aux actions concernant les maladies rénales et maladies du sang (hors cancer), les affections musculo-squelettiques et le diabète et les maladies endocriniennes. 0,35 M€ en AE et CP sont consacrés aux actions relatives aux autres maladies chroniques et aux actions relevant du domaine des soins palliatifs et du plan « Douleur ».
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention et sécurité sanitaire 71 -->
 
 0,82 M€ en AE et 0,87M€ en CP sont inscrits au titre des maladies rares. Ces crédits sont destinés, au niveau central, à la poursuite en 2010 des actions dans le domaine des maladies rares dans le cadre d’un nouveau plan Maladies rares faisant suite au plan 2005-2008, dont  0,30 M€ pour la poursuite du financement du site internet « Orphanet » destiné à diffuser des informations relatives aux maladies rares. ACTION n° 15 : Prévention des risques liés à l’environnement, au travail et à l’alimentation
 
@@ -1693,7 +1628,6 @@ Dix-huit actions du Plan national santé environnement 2 (PNSE2) feront l’obje
 - la poursuite de la mise en œuvre du plan chlordécone dans les Antilles notamment sous l’angle de la surveillance des effets sanitaires (registres des cancers et des malformations, système de toxicovigilance) et de l’information de la population ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Prévention et sécurité sanitaire Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - la lutte contre le bruit notamment pour renforcer la police contre les nuisances sonores et le financement de nouvelles études pour améliorer la connaissance des niveaux et des conséquences sanitaires de l’exposition des français au bruit ;
 
@@ -1718,7 +1652,6 @@ Dix-huit actions du Plan national santé environnement 2 (PNSE2) feront l’obje
 - l’organisation du diplôme de thanatopracteur et la contribution au fonctionnement du Haut Conseil des biotechnologies créé en 2008.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention et sécurité sanitaire 73 -->
 
 #### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1759,7 +1692,6 @@ Ces crédits sont destinés à poursuivre les actions prévues dans le cadre des
 0,45 M€ en AE et 0,48 M€ en CP, dans le cadre du PNNS2 serviront à la poursuite du financement d’actions de formation, d’information, de communication - à travers notamment l’organisation d’ateliers ou de sessions de formation destinés aux réseaux sociaux - ainsi qu’au renforcement du travail d’information régulière sur le thème de la nutrition auprès de la population et des professionnels de santé. La collaboration avec les collectivités territoriales et l’aide aux actions innovantes qu’elle peuvent promouvoir en matière de nutrition, avec l’aide des nouveaux outils informatiques notamment, seront développées et valorisées. Les actions s’inscrivant dans le cadre des trois nouveaux chantiers récemment ouverts pour favoriser l’activité physique et le sport, inciter les Françaises à recourir à l’allaitement maternel, mieux prendre en compte les exigences gustatives dans l’alimentation afin de mieux concilier santé et plaisir seront poursuivies.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Prévention et sécurité sanitaire Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 La poursuite de l’étude Nutrinet, étude de cohorte sur les comportements alimentaires et les relations nutrition-santé, initiée en 2009 sera financée via le budget de l’InVS. La cohorte comprend une large population (plus de 500 000 sujets recrutés par internet et intégration de deux cohortes existantes : Constance et Suvimax) de plus de 18 ans qui sera surveillée pendant une période longue (plus de 5 ans). L’objectif principal est d’étudier les relations entre les apports en nutriments, aliments, comportements alimentaires et la mortalité globale et spécifique (par cancers ou maladies cardiovasculaires).
 
@@ -1792,7 +1724,6 @@ Ces crédits sont destinés au financement d’activités internationales par le
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention et sécurité sanitaire 75 -->
 
 #### DEPENSES DE FONCTIONNEMENT COURANT
 
@@ -1832,7 +1763,6 @@ Les crédits de subvention sur cette action concernent l’Établissement de Pr�
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Prévention et sécurité sanitaire Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1882,7 +1812,6 @@ Ces crédits représentent 0,06 M€ en AE et CP et seront consacrés aux action
 - soutien et partenariat avec « Les rencontres annuelles de pharmacologie clinique de Giens » : la convention annuelle de « parrainage » permet à la DGS d’inscrire des thématiques et débats à l’occasion de ces rencontres de haut niveau des professionnels autour de sujets de santé publique prioritaires pour le ministère chargé de la santé ;
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention et sécurité sanitaire 77 -->
 
 - soutien et partenariat avec la Conférence nationale des comités de protection des personnes pour la recherche biomédicale (CNCP). La convention 2010 portera principalement sur un soutien aux frais de fonctionnement des comités, l’organisation de leur conférence annuelle ainsi que la poursuite du développement d’une application informatique commune aux comités. ACTION n° 18 : Politique territoriale de santé
 
@@ -1900,7 +1829,6 @@ Ces crédits représentent 0,06 M€ en AE et CP et seront consacrés aux action
 Cette action a vocation à accueillir les dotations dédiées aux ARS, dès que celles-ci seront mises en place. Elle correspond à la mise en œuvre de la loi n° 2009-879 du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires et à la création des ces nouveaux opérateurs de l'Etat. Sa création répond à une exigence de simplification de la gestion des crédits ; les ARS recevront ainsi une subvention globale au titre des actions de santé publique financées par le présent programme. En 2010, cette action est dotée à zéro en loi de finances initiale en raison de la création des ARS en cours du premier semestre de l’année 2010, sans que la date effective soit déjà précisément connue. L'année 2010 correspond, dans ces conditions, à une année de transition. La présentation des opérateurs ARS figure dans le projet annuel de performance du programme « conduite et soutien des politiques sanitaires et sociales » (n° 124) (mission « solidarité, insertion et égalité des chances »), qui porte les moyens de fonctionnement de l’administration sanitaire et sociale.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Prévention et sécurité sanitaire Programme n° 204 OPÉRATEURS PLF 2010 -->
 
 ## OPÉRATEURS
 
@@ -1960,7 +1888,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2010 Prévention et sécurité sanitaire OPÉRATEURS Programme n° 204 79 -->
 
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
@@ -1979,7 +1906,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (3) Selon les informations fournies dans le PAP du programme chef de file. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Prévention et sécurité sanitaire Programme n° 204 OPÉRATEURS PLF 2010 -->
 
 #### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2016,7 +1942,6 @@ Les orientations stratégiques définies dans le contrat de performance de l'Age
 - structurer l'Agence de la biomédecine au meilleur coût. Chacune des orientations stratégiques est accompagnée d’indicateurs d’activité et de performance. Le suivi de ces indicateurs prend en compte le fait que la plupart des actions de l’Agence de la biomédecine sont menées en association avec d’autres acteurs de santé, notamment les établissements de santé et les professionnels de santé, hospitaliers et libéraux. L’agence de la biomédecine suit l’indicateur « nombre de greffes d’organes ».
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2010 Prévention et sécurité sanitaire OPÉRATEURS Programme n° 204 81 -->
 
 <!-- tableau id=p081-t144 pages=81 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2055,7 +1980,6 @@ Le PLF 2010 intègre plus spécifiquement le financement, par l’augmentation d
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Prévention et sécurité sanitaire Programme n° 204 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p082-t131 pages=82 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2098,7 +2022,6 @@ Le total des charges non décaissables qui sont déduites des frais de fonctionn
 Le GIP ADALIS (Addictions Drogues Alcool Info Service) est un groupement d’intérêt public interministériel qui a pour objet la gestion de service d’information, de prévention, d’orientation et de conseil à distance concernant les addictions, avec et sans substance telles que l’alcool, les drogues et les jeux, dans le respect des orientations du plan gouvernemental contre les drogues et les toxicomanies 2008-2011 et en coordination avec les autres dispositifs intervenant dans le champ de la téléphonie « santé ».
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2010 Prévention et sécurité sanitaire OPÉRATEURS Programme n° 204 83 -->
 
 Il a, notamment, pour fonction la gestion de services accessibles par téléphone et par internet, ainsi que la gestion du répertoire national des structures spécialisées dans les différents domaines de l’addictologie. Ce GIP, créé pour une période de deux ans à compter du 1er janvier 2009 s’est substitué au groupement d’intérêt public « Drogues Alcool Tabac Info Services » (DATIS). Sa création répond à la nécessité d’offrir un service adapté aux enjeux actuels de la prévention et de la prise en charge des addictions, notamment par la prise en compte des addictions sans substances dont celles aux jeux. Le ministère de la santé et des sports a engagé une rationalisation de la téléphonie sanitaire dont l’INPES et le GIP ADALIS constituent des acteurs majeurs. Dans ce contexte, et dans l’attente de la détermination du schéma définitif de ce projet, il a été décidé de maintenir à titre dérogatoire le GIP ADALIS ex-DATIS dans le statut d’opérateur en PLF 2010 bien que les crédits soient attribués au GIP ADALIS par l’INPES dans le cadre de son pilotage national de la téléphonie sociale.
 
@@ -2143,7 +2066,6 @@ Il a, notamment, pour fonction la gestion de services accessibles par téléphon
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Prévention et sécurité sanitaire Programme n° 204 OPÉRATEURS PLF 2010 -->
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2190,7 +2112,6 @@ Les missions de l’AFSSA sont définies par le code de la santé publique (nota
 La mission de l'AFSSA se décline, dans son domaine de compétence, en sept missions opérationnelles générales complétées par une mission opérationnelle spécifique au domaine du médicament vétérinaire, qui ont été formalisées dans le contrat d’objectifs et de moyens signé avec l’État le 4 avril 2007. L’AFSSA assure ainsi l’évaluation des risques sanitaires et nutritionnels et, le cas échéant, des bénéfices, émet des recommandations ou des propositions de mesures de nature à préserver la santé publique, la santé et le bien-être des animaux, la santé des végétaux et de l'environnement, exerce des fonctions de laboratoires de référence nationaux, communautaires ou internationaux, conduit et impulse des études et des recherches et des actions de formation et d’information. Elle a également une mission de surveillance, de veille et d’alerte dans son domaine de compétence. De façon générale, elle assure un appui scientifique et technique aux autorités publiques. Pour les médicaments vétérinaires, elle dispose de compétences spécifiques, y compris de police sanitaire qu’elle exerce via l’Agence nationale du médicament vétérinaire (ANMV) placée en son sein.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2010 Prévention et sécurité sanitaire OPÉRATEURS Programme n° 204 85 -->
 
 L’AFSSA se rattache à l’action n° 15 « Prévention des risques liés à l’environnement, au travail et à l’alimentation », sous action n°15.3 « Expertise, évaluation des risques ».
 
@@ -2225,7 +2146,6 @@ L’Agence française de sécurité sanitaire des produits de santé (AFSSAPS), 
 Mise en place en mars 1999, l’AFSSAPS a hérité des compétences de l’Agence du médicament, créée par la loi du 18 janvier 1994, mais a aussi reçu des missions élargies à l’ensemble des produits de santé en vue de garantir leur efficacité, leur qualité et leur bon usage. Sa compétence s’applique à tous les produits de santé destinés à l’homme : médicaments et matières premières, dispositifs médicaux, dispositifs médicaux de diagnostic in vitro (réactifs), produits biologiques d’origine humaine (produits sanguins labiles, organes, tissus, cellules, produits de thérapie génique et de thérapie cellulaire), produits thérapeutiques annexes, ainsi qu’aux produits à usage cosmétique et aux produits de tatouage. Elle a reçu en 2006 une nouvelle compétence d’autorisation des recherches biomédicales portant sur les produits de santé, puis est devenue, en 2008, le « guichet unique » pour toutes les autorisations de recherches biomédicales en France. Ces attributions élargies en matière d’évaluation des essais cliniques ont été prises en charge en maintenant des délais d’examen maitrisés, sensiblement inférieurs aux délais plafonds prévus par les textes. Elle a également en 2008 été chargée d'évaluer les médicaments de prescription médicale facultative susceptibles de figurer sur le liste des médicaments directement accessibles devant le comptoir des officines, ou " produits de médication officinale", qu'elle doit désormais établir et actualiser. Contrat de performance
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Prévention et sécurité sanitaire Programme n° 204 OPÉRATEURS PLF 2010 -->
 
 L’AFSSAPS a signé le 16 octobre 2007 un contrat de performance avec l’État. Ce contrat, qui porte sur la période 2007-2010, précise les orientations stratégiques fixées à l’agence, les engagements de chacun des signataires ainsi que les modalités de suivi et d’évaluation de sa mise en œuvre. Ambition 2010 : Projet d’établissement de l’AFSSAPS 2008 – 2010
 
@@ -2249,7 +2169,6 @@ La subvention pour charges de service public (8,4 M€ en 2008, 9,5 M€ en 2009
 Les ventes de prestations ont représentées 11 % des recettes de fonctionnement en 2008. Les autres produits de gestion courante représentent 79 % des recettes de fonctionnement de l’agence en 2008, soit 85 M€. Ils proviennent principalement de droits, taxes et redevances (taxes sur les autorisations de mise sur le marché 39 M€, taxes sur les spécialités pharmaceutiques 20 M€, taxes sur les dispositifs médicaux 16 M€, redevances sur la publicité 5 M€, taxes sur les recherches et collections biologiques 2 M€, redevances sur le contrôle national de qualité 2 M€ et de taxes diverses pour 0,1 M€.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2010 Prévention et sécurité sanitaire OPÉRATEURS Programme n° 204 87 -->
 
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
@@ -2308,7 +2227,6 @@ Les ventes de prestations ont représentées 11 % des recettes de fonctionnement
 (1) La réalisation 2008 reprend la présentation du RAP 2008.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Prévention et sécurité sanitaire Programme n° 204 OPÉRATEURS PLF 2010 -->
 
 #### AFSSET - AGENCE FRANÇAISE DE SÉCURITÉ SANITAIRE DE L’ENVIRONNEMENT ET DU TRAVAIL
 
@@ -2331,7 +2249,6 @@ Les principaux domaines d’activités d’expertise en évaluation des risques 
 En 2010, l’AFSSET apportera sa contribution à la mise en œuvre du plan santé-environnement II. Conformément aux analyses de la mission RGPP, notamment pour en optimiser le fonctionnement et rendre plus lisible le système des agences d'expertise sanitaire, intégrer l'ensemble des expositions, en élargir la pluridisciplinarité, la loi 2009-879 du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires habilite le gouvernement à procéder par ordonnance à la reconfiguration de l’AFSSET et de l’AFSSA en vue de leur rapprochement.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2010 Prévention et sécurité sanitaire OPÉRATEURS Programme n° 204 89 -->
 
 <!-- tableau id=p089-t157 pages=89 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2367,7 +2284,6 @@ L’établissement de préparation et de réponse aux urgences sanitaires (EPRUS
 - le cas échéant, de financer des actions de prévention des risques sanitaires majeurs. Afin d’assurer ses missions, l’EPRUS dispose de stocks constitués dans le cadre des plans de réponse aux menaces notamment des médicaments (vaccins, antidotes, antiviraux) des dispositifs médicaux (masques chirurgicaux, seringues, aiguilles, conteneurs, etc.) et des dispositifs de protection individuelle (masques FFP2). A partir du mois d’avril 2009, la pandémie de grippe A (H1N1) a mis en évidence la forte capacité de réaction de l’EPRUS. En application des directives du ministère de la santé, l’EPRUS a joué un rôle logistique clef dans l’achat et la distribution des masques et antiviraux sur l’ensemble du territoire français.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Prévention et sécurité sanitaire Programme n° 204 OPÉRATEURS PLF 2010 -->
 
 C’est dans ce cadre que l’EPRUS a perçu une dotation complémentaire de 46 477 861 € au titre du décret d’avance n°2009-862 du 13 juillet 2009 pour financer les acquisitions de masques complémentaires pour différents ministères hors secteur de la santé. Toujours dans le cadre de la pandémie grippale l’action de l’EPRUS a permis de contractualiser avec les principaux laboratoires pharmaceutiques afin de permettre l’acquisition de 94 millions de doses de vaccins nécessaires à la vaccination de la population. L’EPRUS a également contractualisé avec les différents prestataires afin de fournir et de distribuer l’ensemble du matériel nécessaire à cette vaccination. La réserve sanitaire gérée par l’EPRUS, et dont les modalités d’accès ont été simplifiées au mois d’août 2009, a connue en cours d’année une forte montée en puissance. C’est dans le cadre de la lutte contre la pandémie de grippe A/H1N1 que, pour la première fois, la réserve a été sollicitée afin d’envoyer des renforts dans certaines collectivités d’outre-mer. Projets 2010 : A ce stade, et compte tenu des incertitudes liées à l’évolution de l’épidémie, il est difficile d’établir avec précision une programmation 2010. A minima, l’exercice 2010 se placera donc dans la continuité des actions entreprises en 2009 et le poste principal des dépenses sera constitué par l’achat des produits de santé faisant suite aux dépenses engagées en 2009 pour la lutte contre la pandémie de grippe A/H1N1. Les dépenses 2010 concerneront donc :
 
@@ -2389,7 +2305,6 @@ C’est dans ce cadre que l’EPRUS a perçu une dotation complémentaire de 46 
 L’établissement de préparation et de réponse aux urgences sanitaires est financé par une contribution des régimes obligatoires d’assurance maladie qui s’élève en loi de financement de la sécurité sociale pour 2009 à 44 M€ en autorisations d’engagement et de crédits de paiement.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2010 Prévention et sécurité sanitaire OPÉRATEURS Programme n° 204 91 -->
 
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
@@ -2443,7 +2358,6 @@ L’Institut National du Cancer (INCa) a une mission générale de coordination 
 - l’amélioration des connaissances sur les facteurs de risque ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Prévention et sécurité sanitaire Programme n° 204 OPÉRATEURS PLF 2010 -->
 
 - le développement du repérage, du dépistage et du diagnostic précoce ;
 
@@ -2477,7 +2391,6 @@ Les recettes de l’INCa se composent de deux subventions pour charges de servic
 - d’une subvention européenne de 539 000 € dans cadre du projet CoCan CPG « coordination of cancer clinical practice guidelines ».
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2010 Prévention et sécurité sanitaire OPÉRATEURS Programme n° 204 93 -->
 
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
@@ -2537,7 +2450,6 @@ Les recettes de l’INCa se composent de deux subventions pour charges de servic
 (1) La réalisation 2008 reprend la présentation du RAP 2008. Dans le cadre de la réorientation des activités de l’INCa, ses effectifs on été ramenés de 170 ETP en 2009 à 165 en 2010.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Prévention et sécurité sanitaire Programme n° 204 OPÉRATEURS PLF 2010 -->
 
 #### INPES - INSTITUT NATIONAL DE PRÉVENTION ET D’ÉDUCATION POUR LA SANTÉ
 
@@ -2569,7 +2481,6 @@ La loi relative à la politique de santé publique du 9 août 2004 a précisé e
 L’INPES perçoit une contribution des régimes obligatoires d’assurance maladie qui s’élève en 2009 à 66,2 M€.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2010 Prévention et sécurité sanitaire OPÉRATEURS Programme n° 204 95 -->
 
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
@@ -2627,7 +2538,6 @@ L’INPES perçoit une contribution des régimes obligatoires d’assurance mala
 (1) La réalisation 2008 reprend la présentation du RAP 2008. Le nombre des emplois rémunérés sous plafond de l’INPES sera porté de 145 ETP et 140 ETPT en 2009 à 148 ETP et 143 ETPT en 2010, dans le cadre du pilotage du GIP-DATIS par l’INPES.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Prévention et sécurité sanitaire Programme n° 204 OPÉRATEURS PLF 2010 -->
 
 #### INVS - INSTITUT DE VEILLE SANITAIRE
 
@@ -2642,7 +2552,6 @@ L’Institut de veille sanitaire (InVS), établissement public de l’Etat, plac
 - 14% pour les activités régionales ; - 2% pour la coordination des alertes. Au sein de ces thèmes de surveillance, les priorités 2009 sont les suivantes : - poursuivre la consolidation des réseaux de surveillance (centres nationaux de référence (CNR) sur les risques infectieux émergents, registres dont ceux du cancer, maladies à caractère professionnelles) ; - renforcer les capacités d’alerte et de réponse de l’Institut, notamment en cas de crise sanitaire majeure ;
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2010 Prévention et sécurité sanitaire OPÉRATEURS Programme n° 204 97 -->
 
 -poursuivre la montée en charge des Cellules interrégionales d’épidémiologie (17 Cire) qui constituent le maillage régional de l’alerte et de la veille sanitaire, tant en métropole qu’outre-mer ; - améliorer la coordination de la toxico-vigilance et de la biosurveillance ; Dans le cadre des missions de veille, de surveillance et d’alerte qui lui sont confiées par la loi, l’InVS se trouve actuellement très largement impliqué dans la surveillance et le contrôle de la pandémie de grippe A (H1N1) 2009. Son rôle est d’apporter en permanence, de façon réactive, les éléments nécessaires à la connaissance de l’épidémie, de son évolution et de ses paramètres, à sa gestion par les autorités de santé et à la protection des plus vulnérables. Cette mission mobilise à des degrés divers, et pour plusieurs mois, une grande partie des personnels de l’institut. Ceci a contraint l’Institut d’une part, à rééchelonner le calendrier de certaines activités, comme par exemple l’exploitation des résultats des études menées par d’autres agences auxquelles l’InVS participe, de la valorisation des données par la production de livrables, de la rédaction d’articles ou de rapports portant sur l’analyse des données recueillies et d’autre part, à renforcer transitoirement les effectifs en CIRE (Cellule interrégional d’épidémiologie). L’augmentation du plafond d’emploi de 5 ETP en 2010, permettra à l’InVS de pérenniser certains de ces emplois afin de consolider les CIRE en tant qu’échelon opérationnel régional dédié à l’alerte, l’analyse et l’évaluation du risque ainsi qu’à l’investigation.
 
@@ -2675,7 +2584,6 @@ L’Institut de veille sanitaire (InVS), établissement public de l’Etat, plac
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Prévention et sécurité sanitaire Programme n° 204 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p098-t131 pages=98 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2716,7 +2624,6 @@ L’Institut de veille sanitaire (InVS), établissement public de l’Etat, plac
 (1) La réalisation 2008 reprend la présentation du RAP 2008. Le nombre des emplois rémunérés sous plafond de l’InVS est porté de 427,5 en 2009 à 432,5 ETP en 2010 et de 382,9 ETPT en 2009 à 387,9 ETPT en 2010, afin de renforcer les cellules interrégionales d’épidémiologie (CIRE).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 204 Prévention et sécurité sanitaire 99 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2795,7 +2702,6 @@ humain
 humain
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Prévention et sécurité sanitaire Programme n° 204 ANALYSE DES COÛTS PLF 2010 -->
 
 <!-- tableau id=p100-t171 pages=100 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2833,7 +2739,6 @@ Les fonctions soutien dont bénéficie le présent programme proviennent en exte
 - des crédits de personnel et de fonctionnement courant indivis des services centraux et déconcentrés destinés aux actions de modernisation de l’administration sanitaire et sociale, frais de gestion et d’organisation des concours liés à l’activité du programme, frais de contentieux, loyers, exploitation et entretien du patrimoine immobilier, formation, action sociale, ainsi que les remboursement de mises à disposition en provenance de l’action « Soutien de l’administration sanitaire et sociale » .
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 204 Prévention et sécurité sanitaire 101 -->
 
 #### COMMENTAIRE DES RESULTATS
 
@@ -2848,7 +2753,6 @@ En LFI 2009 le présent programme a reçu 36% des crédits du programme « Condu
 # PROGRAMME 171
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2010 Offre de soins et qualité du système de soins Programme n° 171 103 -->
 
 #### PROGRAMME 171
 
@@ -2867,7 +2771,6 @@ En LFI 2009 le présent programme a reçu 36% des crédits du programme « Condu
 <!-- /sommaire -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Offre de soins et qualité du système de soins Programme n° 171 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2892,7 +2795,6 @@ S’agissant de la formation des professionnels de santé, l’inscription et le
 #### L’année 2010 sera marquée par l’application de la loi relative à l’hôpital, aux patients, à la santé et aux territoires. A cet égard, dans le cadre de la création des agences régionales de santé (ARS), structures unifiées ayant
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 171 Offre de soins et qualité du système de soins 105 -->
 
 vocation à optimiser la complémentarité des politiques menées par l’Etat et l’Assurance-Maladie, cette action voit disparaître en  2010 les agences régionales de l’hospitalisation (ARH) qui constituaient le principal opérateur du programme. Les moyens destinés aux ARH sont transférés à cet effet sur le programme « conduite et soutien des politiques sanitaires et sociales » de la mission Solidarité, insertion et égalité des chances, qui portera la subvention de fonctionnement versée par l’Etat aux ARS dès leur mise en place.
 
@@ -2915,7 +2817,6 @@ INDICATEUR 3.1 Taux d’internes ayant effectué l’année-recherche qui partic
 #### INDICATEUR 4.1 Pourcentage des étudiants en médecine s’orientant vers la médecine générale de premier recours
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Offre de soins et qualité du système de soins Programme n° 171 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2942,7 +2843,6 @@ INDICATEUR 3.1 Taux d’internes ayant effectué l’année-recherche qui partic
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 171 Offre de soins et qualité du système de soins 107 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -2967,7 +2867,6 @@ INDICATEUR 3.1 Taux d’internes ayant effectué l’année-recherche qui partic
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Offre de soins et qualité du système de soins Programme n° 171 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p108-t237 pages=108 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2985,7 +2884,6 @@ INDICATEUR 3.1 Taux d’internes ayant effectué l’année-recherche qui partic
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 171 Offre de soins et qualité du système de soins 109 -->
 
 #### DÉPENSES FISCALES3
 
@@ -3021,7 +2919,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Offre de soins et qualité du système de soins Programme n° 171 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p110-t137 pages=110 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
@@ -3037,7 +2934,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 171 Offre de soins et qualité du système de soins 111 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3058,7 +2954,6 @@ Action n°01 (89,41%)
 Action n°03 (10,59%)
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Offre de soins et qualité du système de soins Programme n° 171 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -3079,7 +2974,6 @@ ACTION n° 01 : Niveau et qualité de l’offre de soins
 ACTION n° 03 : Modernisation du système de soins
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 171 Offre de soins et qualité du système de soins 113 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -3112,7 +3006,6 @@ Cette action recouvre :
 L’ATIH a été créée par le décret n°2000-1282 du 26 décembre 2000 afin de répondre aux besoins liés à la remontée des données du programme de médicalisation des systèmes d’information et à leur exploitation (article L.6113-8 du code de la santé publique). Avec la mise en œuvre de la tarification à l’activité et le déploiement des recueils de données des autres champs d’activité (hospitalisation à domicile, soins de suite et de réadaptation…), l’ATIH a vu son domaine d’intervention s’étendre.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Offre de soins et qualité du système de soins Programme n° 171 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Aujourd’hui, l’ATIH assure les cinq missions suivantes :
 
@@ -3131,7 +3024,6 @@ Créée par la loi n° 2004-810 du 13 août 2004 relative à l'assurance maladie
 - elle appuie les professionnels de santé dans l’amélioration continue de leurs pratiques cliniques, pour prodiguer aux patients des soins plus efficaces, plus sûrs et plus efficients.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 171 Offre de soins et qualité du système de soins 115 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3166,7 +3058,6 @@ L’amélioration de la qualité et de l’efficacité du système de soins pass
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Offre de soins et qualité du système de soins Programme n° 171 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Précisions méthodologiques
 
@@ -3206,7 +3097,6 @@ Il est donc apparu nécessaire de quantifier par un indicateur, l’attractivit�
 Afin de garantir une offre de soins ambulatoires de premier recours, organisée, efficiente et accessible, un effort particulier est porté sur la médecine générale de manière à promouvoir la médecine générale de premier recours. Le nombre de poste offert aux ECN est au final toujours supérieur au nombre d’étudiants réellement affectés. En général, les postes non pourvus se portent  quasi exclusivement sur la médecine générale. C’est pour cette raison que depuis 2007 plus de la moitié des postes offerts sont ouverts dans cette filière (53,4 % en 2007 et 56,1 % en 2008 avec respectivement 49 et 51 % d’étudiants affectés). Le but visé est de s'assurer, conformément à l’objectif précité du ministère chargé de la santé de garantir une offre de soins ambulatoires de premier recours, qu'un minimum de 50 % des étudiants en médecine se dirigent vers la médecine générale de premier recours à l’issue des ECN.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 171 Offre de soins et qualité du système de soins 117 -->
 
 #### INDICATEUR 4.1 : Pourcentage des étudiants en médecine s’orientant vers la médecine générale de premier recours
 
@@ -3223,7 +3113,6 @@ Précisions méthodologiques
 Il s’agit de mesurer via des enquêtes de population le taux d’externes ayant choisi la spécialité médecine générale à la suite de l’examen classant national. L'objectif étant de s'assurer, conformément aux souhaits du ministère de la santé, qu'un minimum de 50 % des étudiants en médecine se dirigent vers la médecine générale de premier recours.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Offre de soins et qualité du système de soins Programme n° 171 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3244,7 +3133,6 @@ Il s’agit de mesurer via des enquêtes de population le taux d’externes ayan
 Les dépenses de personnel figurent dans le programme “ Conduite et soutien des politiques sanitaires et sociales ” de la mission “ Solidarité, insertion et égalité des chances ”.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 171 Offre de soins et qualité du système de soins 119 -->
 
 <!-- tableau id=p119-t173 pages=119 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3267,7 +3155,6 @@ Les dépenses de personnel figurent dans le programme “ Conduite et soutien de
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Offre de soins et qualité du système de soins Programme n° 171 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -3318,7 +3205,6 @@ Les crédits d’intervention de cette action couvrent trois types de dépenses 
 -la formation des internes (stages extra-hospitaliers ; stages pratiques ; honoraires pédagogiques) ;
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 171 Offre de soins et qualité du système de soins 121 -->
 
 -l’année-recherche ; - la subvention accordée à la Haute autorité de santé. Ces crédits s’élèvent au total à  107 170 160 € en AE et CP en 2010 et se répartissent entre ces actions comme suit. 1 – La formation médicale des internes
 
@@ -3337,7 +3223,6 @@ En 2010, les crédits destinés à la formation médicale des internes représen
 Les crédits prévus pour l’année-recherche totalisent 6 097 562 € en AE et CP en 2010. Instituée par un arrêté du 27 septembre 1985 au profit des étudiants en médecine et en pharmacie et étendue à l’odontologie par un arrêté modifié du 22 janvier 1996, l’année-recherche est un dispositif offert aux mieux classés de l’internat leur permettant d’effectuer, durant celui-ci, une année de recherche médicale ou biomédicale financée par l’État dans le cadre d’un master de recherche. Les crédits alloués permettront de financer 180 postes au titre de l’année 2010
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Offre de soins et qualité du système de soins Programme n° 171 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### 3 – La subvention prévue pour la Haute autorité de santé (HAS)
 
@@ -3372,7 +3257,6 @@ Les crédits de fonctionnement courant prévus au titre de cette action sont des
 - formation des acteurs : élaboration des supports de formation, initialisation du déploiement.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 171 Offre de soins et qualité du système de soins 123 -->
 
 <!-- tableau id=p123-t117 pages=123 -->
 | Objet | Nombre jours travaillés | Coût unitaire | Coût total |
@@ -3399,7 +3283,6 @@ L’ATIH a été créée par le décret n° 2000-1282 du 26 décembre 2000 afin 
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Offre de soins et qualité du système de soins Programme n° 171 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p124-t154 pages=124 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3412,7 +3295,6 @@ L’ATIH a été créée par le décret n° 2000-1282 du 26 décembre 2000 afin 
 Les crédits d’intervention prévus pour cette action concernent la subvention au groupement d’intérêt public – Carte de professionnel de santé (GIP-CPS) ; ils ont vocation à être affectés au groupement d’intérêt public  « Agence pour le développement des Systèmes d’Informations de santé Partagés » (GIP-ASIP Santé), lors du transfert des activités et des moyens précité. Créé en 2009, le groupement d’intérêt public  « Agence pour le développement des Systèmes d’Informations de santé Partagés » (GIP-ASIP Santé) a notamment vocation à  reprendre les activités du GIP-CPS. Plus largement, les missions de cette nouvelle agence sont de développer l’informatique communicante de santé, d’assurer la cohérence et l’interopérabilité des systèmes, de fédérer les initiatives de partage de données de santé et de piloter des projets structurants comme la Télémédecine. La subvention du programme “ Offre de soins et qualité du système de soins ” réservée pour le GIP CPS – ou le GIP-ASIP si le GIP-CPS se voit dissous avant la fin de l’exercice 2009- s’élève à 770.000 € en AE et CP pour 2010.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2010 Offre de soins et qualité du système de soins OPÉRATEURS Programme n° 171 125 -->
 
 ## OPÉRATEURS
 
@@ -3463,7 +3345,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Offre de soins et qualité du système de soins Programme n° 171 OPÉRATEURS PLF 2010 -->
 
 #### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3489,7 +3370,6 @@ Ce service MT2A est géré dans le cadre d’un budget annexe et financé par le
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2010 Offre de soins et qualité du système de soins OPÉRATEURS Programme n° 171 127 -->
 
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
@@ -3540,7 +3420,6 @@ Ce service MT2A est géré dans le cadre d’un budget annexe et financé par le
 Le Centre national de gestion des praticiens hospitaliers et des personnels de direction de la fonction publique hospitalière (CNG) est un établissement public à caractère administratif qui a été créé par les pouvoirs publics dans un contexte où les administrations centrales se recentrent sur leurs véritables missions d’orientations stratégiques, de pilotage et de contrôle. Prévu par l'ordonnance du 1er septembre 2005 portant diverses dispositions relatives aux établissements de santé et à certains personnels de la fonction publique hospitalière, le Centre national de gestion, dont le fonctionnement est effectif depuis la rentrée 2007 (mais juridiquement mis en place le 13/12/2007, date de son conseil d’administration d’installation) prend en charge la gestion du personnel hospitalier (directeur d’hôpital, d’établissement sanitaire et social, d’établissement social et médico-social, directeur de soins, praticien hospitalier, attaché d’administration hospitalière …) ainsi que l'organisation de tous les concours pour ces professions, hors internat et examen classant national.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Offre de soins et qualité du système de soins Programme n° 171 OPÉRATEURS PLF 2010 -->
 
 Les modalités de financement du CNG sont définies par l’article 116 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière.
 
@@ -3586,7 +3465,6 @@ Les modalités de financement du CNG sont définies par l’article 116 de la lo
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2010 Offre de soins et qualité du système de soins OPÉRATEURS Programme n° 171 129 -->
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3611,7 +3489,6 @@ Les modalités de financement du CNG sont définies par l’article 116 de la lo
 (1) La réalisation 2008 reprend la présentation du RAP 2008.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Offre de soins et qualité du système de soins Programme n° 171 ANALYSE DES COÛTS PLF 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3681,7 +3558,6 @@ Modernisation du système de soins
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2010 Offre de soins et qualité du système de soins ANALYSE DES COÛTS Programme n° 171 131 -->
 
 #### OBSERVATIONS
 
@@ -3704,7 +3580,6 @@ Le présent programme reçoit 17,4 % des crédits du programme « Conduite et so
 # PROGRAMME 183
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2010 Protection maladie Programme n° 183 133 -->
 
 #### PROGRAMME 183
 
@@ -3723,7 +3598,6 @@ Le présent programme reçoit 17,4 % des crédits du programme « Conduite et so
 <!-- /sommaire -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Protection maladie Programme n° 183 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3750,7 +3624,6 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 183 Protection maladie 135 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3779,7 +3652,6 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3806,7 +3678,6 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 183 Protection maladie 137 -->
 
 <!-- tableau id=p137-t237 pages=137 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3819,7 +3690,6 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 #### DÉPENSES FISCALES5
 
@@ -3874,20 +3744,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 183 Protection maladie 139 -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 183 Protection maladie 139 -->
 
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection maladie Programme n° 183 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3911,7 +3777,6 @@ Action n°02 (91,45%)
 Action n°03 (8,55%)
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 183 Protection maladie 141 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -3930,7 +3795,6 @@ ACTION n° 02 : Aide médicale de l’Etat
 ACTION n° 03 : Fonds d’indemnisation des victimes de l’amiante
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection maladie Programme n° 183 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -3939,7 +3803,6 @@ ACTION n° 03 : Fonds d’indemnisation des victimes de l’amiante
 Les régimes obligatoires de sécurité sociale couvrent la majeure partie (77%) de la dépense de santé. Une part non négligeable demeure toutefois à la charge des assurés, dont la plupart, dans le cadre d'un contrat collectif ou à titre individuel, souscrivent un contrat d’assurance complémentaire ou adhèrent à une mutuelle. On estime, ainsi, qu’environ 92 % de la population est couverte par une assurance complémentaire, y compris les titulaires de la couverture maladie universelle complémentaire (CMUc). Le taux de couverture complémentaire est ainsi, au total, le plus élevé des pays industrialisés. L’absence de couverture complémentaire est majoritairement liée à des considérations pécuniaires, alors même que la faiblesse des revenus expose davantage aux conséquences financières d’une absence d’assurance. La loi du 27 juillet 1999 a, d'une part, généralisé la couverture maladie de base et, d’autre part, créé la CMUc, qui confère une protection complémentaire publique, complète et gratuite, sous condition de ressources et de résidence. Les bénéficiaires de cette couverture voient leurs soins pris en charge à 100 %, sans possibilité de dépassement de la part des professionnels, et n’ont pas à consentir d’avance de frais (tiers payant). Il s’agit de garantir et d’améliorer un haut niveau de protection complémentaire pour les personnes dont les revenus sont les plus faibles, en maîtrisant l’évolution de la dépense par une prolongation des mécanismes mis en place dans le cadre de la réforme de l’assurance maladie issue de la loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie. C’est pourquoi, en contrepartie de la gratuité de la couverture complémentaire, ont été instaurés divers mécanismes subordonnant le bénéfice de la CMUc au respect de certaines règles : le dépassement autorisé en cas de non respect du parcours de soins coordonné peut être mis à la charge du bénéficiaire (loi n° 2004-810 du 13 août 2004), la dispense d’avance de frais est subordonnée à l’acceptation de médicaments génériques (loi de financement de la sécurité sociale [LFSS] pour 2007). Par ailleurs, les mécanismes permettant de détecter les fraudes au droit à la CMUc, présents dès l’origine, ont été renforcés : les possibilités d’échanges d’informations entre organismes sont étendues à l’administration fiscale et à l’ensemble des organismes de sécurité sociale depuis la loi de finances pour 2003, la LFSS pour 2006 a rendu obligatoire pour les caisses le déclenchement d’enquêtes en cas de fraude soupçonnée et de dépôt de plainte si elle est avérée, au-dessus d’un certain seuil, la LFSS pour 2007 a instauré un mécanisme permettant de ne pas attribuer ou renouveler la CMUc lorsque le train de vie est en disproportion marquée avec les ressources déclarées et les LFSS pour 2008 et  pour 2009 ont étendu à la CMUc, à l’aide au paiement d’une assurance complémentaire de santé (ACS) et à l’AME les pénalités prévues en cas d’inobservation de la réglementation entraînant une prise en charge indue par l’assurance maladie. En complément du dispositif de CMUc, la loi n° 2004-810 du 13 août 2004 a instauré, à compter du 1er janvier 2005, une aide au paiement d’une assurance complémentaire de santé (ACS) permettant aux foyers disposant de ressources supérieures au plafond de la CMUc de moins de 15 % de bénéficier d’une déduction sur leur prime ou cotisation d’assurance complémentaire dont le montant annuel s’élevait en 2005 à 75 € par personne couverte de moins de 25 ans, 150 € par personne couverte de 25 à 59 ans, 250 € par personne couverte de 60 ans et plus. Ces montants ont été revalorisés respectivement à 100 €, 200 € et 400 € à compter du 1er janvier 2006, dans la cadre de la LFSS 2006. La LFSS pour 2007 a relevé le plafond de ressources au niveau du plafond de la CMU complémentaire majoré de 20 %. La loi portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires a relevé le montant de l’aide pour les personnes de 60 ans et plus à 500 € et créé une tranche d’âge supplémentaire, de 50 à 59 ans en relevant pour cette tranche le montant de l’aide de 200 € à 350 €. L’action engagée pour l’accès à la protection maladie complémentaire a pour objet d’améliorer le taux de couverture complémentaire en s’assurant du bon fonctionnement de la CMUc (objectif n° 1) au moyen de données comparées sur l’accès aux soins et les dépenses (indicateur n° 1.1) et de mesures de contrôle des ressources (indicateur n° 1.2).
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 183 Protection maladie 143 -->
 
 #### Les acteurs du dispositif
 
@@ -3971,7 +3834,6 @@ La loi de financement de la sécurité sociale pour 2009 et la loi de finances i
 - la dotation d’équilibre de l’Etat versée au fonds CMU est maintenue (article L.862-3 du code de la sécurité sociale), mais étant donnés les résultats prévisionnels positifs en 2009 et 2010, celle-ci sera nulle sur les deux exercices. Les modalités de financement du fonds pour 2010 sont précisées dans la partie relative à la justification des crédits.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection maladie Programme n° 183 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### ACTION n° 02 Aide médicale de l’Etat
 
@@ -3996,7 +3858,6 @@ L’aide médicale de l’État (AME) est entrée en vigueur le 1er janvier 2000
 - la moyenne d’âge est de 30 ans ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 183 Protection maladie 145 -->
 
 - La spécificité des dépenses des bénéficiaires de l’AME par comparaison avec les assurés sociaux demeure : les dépenses sont principalement hospitalières (71 %, données CNAMTS de l’année 2006) ou liées à l’achat de médicaments (20%).
 
@@ -4023,7 +3884,6 @@ Suite aux propositions du rapport IGAS/IGF sur l’AME une expérimentation d’
 Les personnes relevant du livre IV du code de la sécurité sociale (affiliés du régime général et affiliés d’autres régimes soumis à son application) bénéficient d’une couverture contre les accidents du travail et maladies professionnelles, entièrement financée par les contributions des employeurs. Cette législation ancienne (1898), qui fut la première législation en matière de protection sociale, permet aux victimes de maladies professionnelles ou d’accidents du travail, d’obtenir auprès de la sécurité sociale une indemnisation forfaitaire de leurs préjudices. Ce compromis historique est la pierre angulaire d'un dispositif d'indemnisation qui se veut essentiellement non contentieux et dérogatoire du droit commun, posant le principe de l'immunité civile de l’employeur. La réparation dite forfaitaire n'assure pas la réparation de tous les préjudices. Les études scientifiques et notamment le rapport INSERM de 1996 ont mis en évidence la nocivité de l’amiante et l’ampleur de la catastrophe sanitaire liée à son utilisation massive. C’est dans ce contexte que l’utilisation de l’amiante a été interdite à partir du 1er janvier 1997 et qu’a été créé le Fonds d’indemnisation des victimes de l’amiante (FIVA), établissement public administratif (article 53 de la loi de financement de la sécurité sociale pour 2001). Ce fonds est chargé d’assurer la réparation des préjudices subis par les victimes de l’amiante. Aussi, apparaît-il comme un organisme complémentaire d’indemnisation pour les victimes reconnues atteintes d’une maladie professionnelle, et comme l’unique organisme indemnisateur pour les personnes ne bénéficiant pas d’une couverture contre les risques accidents du travail et maladies professionnelles, notamment les personnes atteintes de pathologies causées par l’amiante du fait de leur exposition à un titre autre que professionnel.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection maladie Programme n° 183 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 #### Les acteurs du dispositif
 
@@ -4046,7 +3906,6 @@ Le financement du FIVA est assuré par :
 Devant les difficultés croissantes, dues notamment à l’accroissement des demandes d’indemnisation et la complexification des dossiers à instruire, rencontrées par le FIVA pour mener à bien les tâches qui lui sont confiées, les ministres ont chargé en janvier 2008 les inspections générales des affaires sociales et des finances de la réalisation d’un audit du FIVA. Le rapport, remis en juillet 2008, a mis en évidence un retard de traitement. Le FIVA a réalisé un inventaire en avril 2009 qui a montré que le nombre de dossiers de victimes en instance –« en flux et en stock »– était de 16 000 ; si le rythme des nouvelles demandes d’indemnisation de victimes se maintient à hauteur de 8 000 dossiers par an, il apparait nécessaire de traiter 12 000 dossiers de victimes par an d’ici 2012 pour apurer le stock des dossiers en instance. L’évaluation du coût d’indemnisation de ces 12 000 dossiers de victimes est établie à partir des estimations réalisées lors de l’inventaire d’avril 2009 et de la répartition des indemnisations par pathologies lors des exercices précédents, le coût moyen variant fortement entre l’indemnisation d’une pathologie maligne et une pathologie bénigne. Une cellule spéciale a été mise en place courant 2009 pour traiter les dossiers en instance ; l’impact sur l’activité ne devrait toutefois se faire ressentir qu’en 2010. Le coût d’indemnisation correspondant au stock des 16 000 dossiers de victimes en instance est estimé entre 650 M€ et 950 M€.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 183 Protection maladie 147 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4090,7 +3949,6 @@ En brut, les données sont exprimées en points d’écart pour les deux premier
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Précisions méthodologiques
 
@@ -4128,7 +3986,6 @@ Précisions méthodologiques
 - Sources des données : CNAMTS. Ce nouvel indicateur de contrôle a été élaboré par la CNAMTS et plusieurs caisses d’assurance-maladie en 2007. Ces règles de gestion sont généralisées à toutes les caisses depuis janvier 2008. Les résultats en hausse retenus en cible pour 2011 reflètent l’objectif de développement de l’activité de contrôle des caisses. L’indicateur principal mesure un taux de dossiers ayant fait l’objet d’un contrôle approfondi des moyens d’existence, avec convocation du demandeur au guichet de la CPAM ou de la CGSS. Le calcul correspond au total du nombre de dossiers de demandes avec des déclarations de ressources égales à zéro ayant donné lieu à un entretien sur le total du nombre de dossiers de demandes. Le 2ème sous-indicateur mesure le taux de dossier des demandes AME dont les ressources déclarées préalablement à zéro ont fait l’objet de modifications de déclaration suite aux entretiens individuels. Le calcul correspond au total du nombre de dossiers de demandes ayant fait l’objet de modifications de déclaration de ressources sur le total du nombre de dossiers de demandes avec des déclarations de ressources égales à zéro ayant donné lieu à un entretien.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 183 Protection maladie 149 -->
 
 #### OBJECTIF n° 3 : Réduire les délais de présentation et de paiement des offres d’indemnisation du FIVA
 
@@ -4164,7 +4021,6 @@ Précisions méthodologiques suivi mensuel de l'évolution des délais de paieme
 - Sources des données : FIVA.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4186,7 +4042,6 @@ Précisions méthodologiques suivi mensuel de l'évolution des délais de paieme
 Les dépenses de personnel figurent dans le programme “ Conduite et soutien des politiques sanitaires et sociales ”.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 183 Protection maladie 151 -->
 
 <!-- tableau id=p151-t173 pages=151 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4213,7 +4068,6 @@ Les dépenses de personnel figurent dans le programme “ Conduite et soutien de
 - des transferts de crédits opérés au titre du financement des pôles d’excellence rurale, dont les montants en AE et en CP diffèrent.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -4245,7 +4099,6 @@ Les crédits de l’action “Accès à la protection maladie complémentaire”
 - les dépenses de fonctionnement stabilisées au montant de 1 M€. Parallèlement, le Fonds CMUc devrait affecter ses réserves à la CNAMTS en 2010 conformément à l’article L. 862-3 du code de la sécurité sociale.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 183 Protection maladie 153 -->
 
 <!-- tableau id=p153-t175 pages=153 -->
 - **Titre** : ACTION n° 02 : Aide médicale de l’Etat
@@ -4271,7 +4124,6 @@ Les crédits de l’action “ Aide médicale de l’État ” (AME) recouvrent 
 - des mesures visant à mieux maîtriser sa dépense, dont la mise en œuvre a commencé en 2008 et qui joueraient en base à partir de 2009 à hauteur de -5 M€. La dotation au titre de l'AME de droit commun s’élève à 481 M€, en augmentation de 45M€ par rapport au montant retenu en LFI pour 2009 (soit + 10,3%) et correspond au niveau des dépenses supportées par la CNAMTS pour cet exercice. 2°) Deuxième poste de dépenses de l’action AME, une dotation forfaitaire est, depuis 2004, versée par l’État à la CNAMTS au titre des dépenses de soins urgents des étrangers résidant en France en situation irrégulière mais ne justifiant pas d’une résidence ininterrompue depuis plus de trois mois (article L.254-1 du code de l’action sociale et des familles). Compte tenu des dépenses réelles constatées par la CNAMTS à ce titre (68 M€ en 2007, 70,6 M€, 73M€ et 75,6 M€ en prévision respectivement pour 2008, 2009 et 2010), le montant du concours forfaitaire de l’État est passé de 20 M€ en 2007 à 40 M€ pour 2008. En 2010, le montant de la dotation est maintenue à 40 M€. 3°) Enfin, un dernier poste de dépenses de l’action AME regroupe les délégations de crédits pour le remboursement direct et ponctuel de prises en charge exceptionnelles, par la ministre en charge de la santé, de personnes françaises ou étrangères présentes sur le territoire nationale mais ne résidant pas en France (AME dite “ humanitaire ”) et pour le paiement des hospitalisations de patients évacués par l’hôpital de Mayotte vers des établissements de santé de la Réunion et de métropole. Le montant des crédits prévus pour 2009 au titre de ce dernier poste de dépenses d’AME est de 4 M€ pour l’AME humanitaire et 10 M€ pour les hospitalisations de patients évacués de Mayotte vers la Réunion. ACTION n° 03 : Fonds d’indemnisation des victimes de l’amiante
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p154-t240 pages=154 -->
 |  | Titre 2 | Hors titre 2 | Total |
@@ -4316,7 +4168,6 @@ Les crédits de l’action FIVA correspondent à la subvention allouée au fonds
 - les autres produits s’élèveraient à 35 M€ et comprennent principalement les reprises sur provisions.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 183 Protection maladie 155 -->
 
 Les prévisions de dépenses du FIVA s’élèvent à 600M€, et prennent en compte :
 
@@ -4325,7 +4176,6 @@ Les prévisions de dépenses du FIVA s’élèvent à 600M€, et prennent en co
 - des dépenses d’indemnisation à hauteur de 591M€, soit une forte augmentation par rapport à 2009 (+42%). Ce montant correspond au paiement de l’indemnisation pour 12 000 dossiers de victimes, soit le nombre de dossiers par an que le FIVA doit traiter pour rattraper d’ici 2012 le retard de traitement accumulé jusqu’au début de l’année 2009. Le rapport d’audit réalisé conjointement par les inspections générales des affaires sociales et des finances en 2008 a mis en évidence ce retard de traitement. A la suite de ce rapport, le FIVA a réalisé un inventaire, au mois d’avril 2009. Celui-ci a décompté un nombre de dossiers en instance –« en flux et en stock »– de 16 000 ; si le rythme des nouvelles demandes d’indemnisation se maintient à hauteur de 8 000 dossiers par an, il apparait nécessaire de traiter 12 000 dossiers par an d’ici 2013 pour apurer le stock des dossiers en instance. L’évaluation du coût d’indemnisation de ces 12 000 dossiers est établie à partir des estimations réalisées lors de l’inventaire d’avril 2009 et de la répartition des indemnisations par pathologies lors des exercices précédents, le coût moyen variant fortement entre l’indemnisation d’une pathologie maligne et une pathologie bénigne. Une cellule d’urgence est mise en place de manière progressive – compte tenu des contraintes inhérentes au déménagement concomitant de certains services du fonds – sur la période 2009-2010, aux fins d’apurement de ce stock de dossiers en instance. Un premier bilan pourra en être tiré au terme de l’année 2010. Le déficit du FIVA atteindrait en conséquence -200 M€ en 2010 mais l’excédent cumulé demeurerait positif. L’excédent cumulé fin 2008 s’élevant à 300 M€, les déficits prévisionnels des exercices 2009 et 2010 devraient pouvoir être couverts sans nécessiter de dotation complémentaire. L’excédent cumulé du FIVA fin 2010 est ainsi estimé à 75 M€.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Protection maladie Programme n° 183 OPÉRATEURS PLF 2010 -->
 
 ## OPÉRATEURS
 
@@ -4375,7 +4225,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 183 Protection maladie 157 -->
 
 #### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4407,7 +4256,6 @@ L’article 12 de la loi de financement de la sécurité sociale pour 2009 a int
 - Le dispositif d’aide à l’acquisition d’une complémentaire santé –ACS– n’est plus financé par dotation de l’assurance maladie mais sur les fonds propres du fonds CMUc : la subvention, à hauteur de 87,3M€ en 2008, n’a plus lieu d’être en 2009 (ligne « autres subventions »).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Protection maladie Programme n° 183 OPÉRATEURS PLF 2010 -->
 
 - L’importance de l’augmentation des dépenses d’intervention en 2009 (+25%) et des recettes fiscales (+33%) s’explique par la hausse du forfait annuel par bénéficiaire sur la base duquel le fonds rembourse les organismes gestionnaires (+9%) et par la modification de la présentation des comptes (articles L.862-2 et L.862-3 du code de la sécurité sociale) : à partir du 1er janvier 2009, conformément à la règle de non contraction des recettes et des dépenses et en application de la loi de financement pour 2009, la totalité de la contribution des organismes complémentaires est portée en recettes, tandis que les déductions au titre du financement de la CMUc et de l’ACS par les organismes complémentaires opérées sur cette contribution (estimées à 325M€ en 2009) sont désormais portées en dépenses au lieu de venir en diminution des recettes.
 
@@ -4454,7 +4302,6 @@ L’article 12 de la loi de financement de la sécurité sociale pour 2009 a int
 (1) La réalisation 2008 reprend la présentation du RAP 2008.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 183 Protection maladie 159 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4525,7 +4372,6 @@ Fonds d’indemnisation des victimes de l’amiante
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Protection maladie Programme n° 183 ANALYSE DES COÛTS PLF 2010 -->
 
 #### OBSERVATIONS
 

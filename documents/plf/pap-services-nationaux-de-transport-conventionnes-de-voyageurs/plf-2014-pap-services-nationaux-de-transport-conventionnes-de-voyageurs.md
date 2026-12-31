@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -81,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Services nationaux de transport conventionnés de voyageurs
 
@@ -116,12 +114,10 @@ a) les contributions liées à l’exploitation des services nationaux de transp
 b) les contributions liées au matériel roulant des services nationaux de transport de voyageurs conventionnés par l’État ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Services nationaux de transport conventionnés de voyageurs Mission PLF 2014 -->
 
 c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études et de missions de conseil juridique, financier ou technique directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice des services nationaux de transport conventionnés de voyageurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Services nationaux de transport conventionnés de voyageurs 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -141,7 +137,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Services nationaux de transport conventionnés de voyageurs Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2014 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -156,7 +151,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2014 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -174,7 +168,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Services nationaux de transport conventionnés de voyageurs Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -190,7 +183,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 785 -->
 
 # Exploitation des services nationaux de transport conventionnés
 
@@ -208,7 +200,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Exploitation des services nationaux de transport conventionnés Programme n° 785 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -227,7 +218,6 @@ Dans le contexte de mise en œuvre du règlement européen n°1370/2007 du 23 oc
 - les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études et de missions de conseil juridique, financier ou technique directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice pour ce qui concerne l’exploitation des services nationaux de transport conventionnés de voyageurs. Ce programme permet donc de contribuer au financement de l’exploitation des trains d’équilibre du territoire, en assurant la transparence nécessaire à la maîtrise des coûts d’exploitation de ces trains par l’exploitant et en garantissant le respect par l’exploitant des obligations de service public qui lui sont assignées.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2014 Exploitation des services nationaux de transport conventionnés PROJET ANNUEL DE PERFORMANCES Programme n° 785 15 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -242,7 +232,6 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 ### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -277,7 +266,6 @@ La contribution à l’exploitation a été calculée sur la base de prévisions
 La valeur prévisionnelle de l’indicateur pour l’année 2014 est stable par rapport à celle de l’année 2013. En effet, les données nécessaires à son calcul ne seront définitivement établies qu’une fois signé l’avenant de prolongation de la convention TET. Il est conservé la valeur cible pour 2015, précédemment proposée dans le PAP 2013 sous réserve de la négociation de la prochaine convention, la prolongation de l’actuelle convention en cours de préparation ne portant que sur l’année 2014.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2014 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 17 -->
 
 ### INDICATEUR 1.2 : Taux de remplissage
 
@@ -319,14 +307,12 @@ Précisions méthodologiques
 La ponctualité terminus est définie comme le pourcentage des trains arrivant avec moins de 10 min de retard, pour les trains de jour, et moins de 15 min de retard pour les trains de nuit. Elle est définie relation par relation et mesurée par l’outil Bréhat de la SNCF, toutes causes confondues, sur l’ensemble du périmètre des trains d’équilibre du territoire, en distinguant les trains de jour et les trains de nuit. Source des données : SNCF.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 La prévision pour l’année 2014 des valeurs de l’indicateur a été faite sur la base d’une reconduction de la valeur de l’indicateur pour l’année 2013. En effet, celles-ci ne seront définitivement établies qu’une fois signé l’avenant de prolongation de la convention TET. Il est conservé la valeur cible pour 2015, précédemment proposée dans le PAP 2013 sous réserve de la négociation de la prochaine convention, la prolongation de l’actuelle convention en cours de préparation ne portant que sur l’année 2014.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 Exploitation des services nationaux de transport conventionnés 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -353,7 +339,6 @@ La prévision pour l’année 2014 des valeurs de l’indicateur a été faite s
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -378,7 +363,6 @@ La prévision pour l’année 2014 des valeurs de l’indicateur a été faite s
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 Exploitation des services nationaux de transport conventionnés 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -393,7 +377,6 @@ La prévision pour l’année 2014 des valeurs de l’indicateur a été faite s
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -408,7 +391,6 @@ La prévision pour l’année 2014 des valeurs de l’indicateur a été faite s
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2014 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 23 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -473,7 +455,6 @@ Totaux 191 000 000 35 000 000 0 0
 La prévision des engagements non couverts par des paiements au 31 décembre 2013 de 35 M€ correspond au reliquat de la facture au titre de l’année 2013 qui sera soldée début 2014, une fois que la facture définitive aura été transmise par la SNCF.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -511,7 +492,6 @@ La loi de finances pour l’année 2012 prévoyait une augmentation des crédits
 - le maintien de certaines dessertes dont la suppression avait initialement été envisagée dans le cadre des négociations de la convention – il s’agit notamment du maintien de cinq allers-retours entre Paris et Belfort pour une durée d’observation de 18 mois après la mise en service de la ligne à grande vitesse Rhin-Rhône ;
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2014 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 25 -->
 
 - la réévaluation de certaines charges facturées au prix réel, telles que l’augmentation du coût des services en gare suite à l’établissement d’un barème pour les prestations communes de gares et connexions supérieur aux hypothèses retenues pour la convention, ou bien un renchérissement du poste lié aux échanges de matériels du fait de locations plus importantes que prévu auprès des autres activités par l’exploitant ;
 
@@ -549,14 +529,12 @@ Le recours à des compétences extérieures s’avère nécessaire pour garantir
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
 Il s’agit en particulier de financer le contrôle de la qualité de service perçue par les voyageurs des services nationaux de transport conventionnés. A cet effet, il est prévu une dotation de 200 000 € pour couvrir le coût des travaux d’étude et d’enquête de satisfaction. Ces dernières, concentrées sur la qualité de service perçue par les passagers clients des trains d’équilibre du territoire, et complémentaires aux enquêtes réalisées en propre par la SNCF, permettent à l’autorité organisatrice de s’assurer de l’objectivité des informations concernant l'exploitation de services de transport conventionnés par l'État.
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 786 -->
 
 # Matériel roulant des services nationaux de transport conventionnés
 
@@ -574,7 +552,6 @@ Il s’agit en particulier de financer le contrôle de la qualité de service pe
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -593,7 +570,6 @@ Dans le contexte de mise en œuvre du règlement européen n°1370/2007 du 23 oc
 - les dépenses relatives aux frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice. Ce programme permet donc de contribuer au financement du matériel roulant en assurant la transparence nécessaire à la maîtrise des coûts relatifs à la maintenance de régénération du matériel roulant existant affecté à l’exploitation des trains d’équilibre du territoire.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2014 Matériel roulant des services nationaux de transport conventionnés PROJET ANNUEL DE PERFORMANCES Programme n° 786 29 -->
 
 L'âge élevé du parc de matériel roulant rend inévitable son remplacement dans les prochaines années. Compte tenu des potentiels d'utilisation très inégaux des matériels, la priorité devra porter sur le renouvellement rapide des locomotives thermiques. Pour garantir la continuité de desserte des lignes exploitées en mode thermique, le renouvellement des locomotives thermiques doit donc se préparer dans les meilleurs délais. La durée de vie résiduelle des voitures Corail offre, à l'inverse, une certaine souplesse, qui peut permettre d’envisager, le cas échéant, pour tenir compte des contraintes financières, la réalisation de nouvelles rénovations avant leur remplacement. Enfin, la plupart des locomotives électriques disposent d’un potentiel d'utilisation au-delà de 2025. Le 9 juillet dernier, le Premier ministre a annoncé le renouvellement du matériel roulant des trains d’équilibre du territoire entre 2015 et 2025, parmi les nouveaux investissements de mobilité programmés pour l’avenir. Dans ce cadre, une première tranche ferme de 500 M€, avec une option de 100 M€, correspondant au renouvellement urgent des anciennes locomotives diesel et des voitures par des automoteurs neufs, doit être engagée pour viser une livraison des nouveaux trains à partir de 2015. Les premiers paiements relatifs à cet investissement interviendront à compter de 2014, avec le concours de l’Agence de financement des infrastructures de France. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -604,7 +580,6 @@ L'âge élevé du parc de matériel roulant rend inévitable son remplacement da
 ### INDICATEUR 1.2 Nombre de trains supprimés du fait d’une cause matériel roulant (du point de vue de l’usager) (nouvel indicateur)
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -631,7 +606,6 @@ La contribution au matériel roulant est la somme des amortissements et frais fi
 La dégradation de l’indicateur trouve sa source dans l’augmentation des efforts financiers nécessaires au maintien en condition opérationnelle d’un matériel roulant vieillissant, afin de maintenir un périmètre d’exploitation important. La valeur prévisionnelle de l’indicateur prévision pour l’année 2014 est stable par rapport à celle de l’année 2013. En effet, les données nécessaires à son calcul ne seront définitivement établies qu’une fois signé l’avenant de prolongation de la convention TET. Il est conservé la valeur cible pour 2015, précédemment proposée dans le PAP 2013 sous réserve de la négociation de la prochaine convention, la prolongation de l’actuelle convention en cours de préparation ne portant que sur l’année 2014.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 Matériel roulant des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 786 31 -->
 
 ### INDICATEUR 1.2 : Nombre de trains supprimés du fait d’une cause matériel roulant (du point de vue de l’usager) (nouvel indicateur)
 
@@ -652,7 +626,6 @@ Les défaillances de matériel roulant sont la première cause de suppression de
 La valeur prévisionnelle de l’indicateur prévision pour l’année 2014 est stable par rapport à celle de l’année 2013. En effet, les données nécessaires à son calcul ne seront définitivement établies qu’une fois signé l’avenant de prolongation de la convention TET. Il est conservé la valeur cible pour 2015, précédemment proposée dans le PAP 2013 sous réserve de la négociation de la prochaine convention, la prolongation de l’actuelle convention en cours de préparation ne portant que sur l’année 2014.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -679,7 +652,6 @@ La valeur prévisionnelle de l’indicateur prévision pour l’année 2014 est 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 Matériel roulant des services nationaux de transport conventionnés 33 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -704,7 +676,6 @@ La valeur prévisionnelle de l’indicateur prévision pour l’année 2014 est 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p034-t237 pages=34 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -719,7 +690,6 @@ La valeur prévisionnelle de l’indicateur prévision pour l’année 2014 est 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2014 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -734,7 +704,6 @@ La valeur prévisionnelle de l’indicateur prévision pour l’année 2014 est 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p036-t170 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -767,7 +736,6 @@ La valeur prévisionnelle de l’indicateur prévision pour l’année 2014 est 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2014 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 37 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -808,7 +776,6 @@ Sur la durée de la convention, pour la période 2011-2013, la compensation tota
 L’action n° 02 couvre le financement des dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études et de missions de conseil juridique, financier ou technique directement liés à l'exercice des responsabilités d'autorité organisatrice pour ce qui concerne l’exploitation des services nationaux de transport conventionnés de voyageurs.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p038-t149 pages=38 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

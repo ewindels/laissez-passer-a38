@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -108,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances à l’audiovisuel public
 
@@ -117,7 +115,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AVANCES À L’AUDIOVISUEL PUBLIC
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à l’audiovisuel public Mission PRÉSENTATION DU COMPTE PLR 2013 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -138,7 +135,6 @@ Le ministre chargé du budget est l'ordonnateur principal de ce compte, qui repr
 - le programme 845 : « Institut national de l’audiovisuel » retrace les crédits alloués à l’Institut national de l’audiovisuel.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 ÉQUILIBRE DU COMPTE ET RECETTES Mission Avances à l’audiovisuel public 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -164,7 +160,6 @@ Le ministre chargé du budget est l'ordonnateur principal de ce compte, qui repr
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à l’audiovisuel public Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2013 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -176,7 +171,6 @@ Le ministre chargé du budget est l'ordonnateur principal de ce compte, qui repr
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS Mission Avances à l’audiovisuel public 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -214,7 +208,6 @@ Le ministre chargé du budget est l'ordonnateur principal de ce compte, qui repr
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à l’audiovisuel public Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -234,7 +227,6 @@ Le ministre chargé du budget est l'ordonnateur principal de ce compte, qui repr
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS Mission Avances à l’audiovisuel public 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -254,7 +246,6 @@ Le ministre chargé du budget est l'ordonnateur principal de ce compte, qui repr
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 841 -->
 
 # France Télévisions
 
@@ -272,7 +263,6 @@ Le ministre chargé du budget est l'ordonnateur principal de ce compte, qui repr
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 France Télévisions Programme n° 841 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -293,7 +283,6 @@ Depuis janvier 2009, l’activité de France Télévisions est marquée par la m
 - en 2013, comme depuis 2009, France Télévisions a bénéficié, en complément de la dotation du présent programme, d'une dotation du budget général (programme 313) destinée à compenser l'augmentation du coût net de service public du fait des pertes de recettes commerciales occasionnées par la disparition partielle de la publicité sur les chaînes de France Télévisions. À la suite de la nomination de M. Rémy Pflimlin à la présidence de France Télévisions le 22 août 2010, et conformément à l'article 53 de la loi du 30 septembre 1986 relative à la liberté de communication, l’État et la société ont engagé en début d’année 2011 des négociations en vue d’aboutir à un nouveau contrat d'objectifs et de moyens (COM) pour la période 2011 2015, qui a été signé le 22 novembre 2011. Après deux années de mise en œuvre, la modification substantielle de l’équilibre du COM intervenue dans un contexte de dégradation du marché publicitaire et de forte contrainte pour les finances publiques a conduit l’Etat et l’entreprise à mener entre la fin 2012 et le printemps 2013 une réflexion stratégique visant à réviser certains objectifs du COM 2011-2015, pour assurer un retour à l'équilibre financier de l’entreprise en 2015 et garantir ainsi sa capacité à assurer ses missions de service public. Ces travaux de révision du COM ont abouti à signature le 22 novembre 2013 par l'Etat et la société d'un avenant 2013-2015 au COM 2011-2015 de France Télévisions. Ce document formalise un nouvel équilibre qui conforte la place du service public dans un secteur audiovisuel hautement concurrentiel, nonobstant la forte diminution des recettes publicitaires de l’entreprise et sa contribution à l'effort national de redressement des finances publiques. Le périmètre des offres de France Télévisions est préservé, et la stratégie d'affirmation de la spécificité du service public confirmée. 2013 est donc le premier exercice de mise en œuvre de l'avenant au COM. Les résultats contenus dans le présent rapport annuel de performance doivent donc être analysés à l'aune de ce nouveau contexte et de ces nouveaux objectifs. L’exercice 2013 voit les recettes nettes disponibles de France Télévisions diminuer par rapport à l’année 2012 et plus fortement que ce qui était prévu au plan d’affaires, dans un contexte marqué notamment par le renforcement de la concurrence. Toutefois, en dépit de la baisse des recettes nettes disponibles, les investissements dans la création sont préservés, traduisant ainsi la priorité accordée à la création patrimoniale par France Télévisions.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 841 France Télévisions 17 -->
 
 Dans ce contexte de concurrence accrue, le groupe France Télévisions voit sa part d’audience globale reculer. Les audiences de France 2 sont orientées à la baisse. France 3 est en léger recul mais est parvenue à stabiliser sa grille de journée, à la différence de France 5 qui voit ses performances se tasser en journée, tandis que l'avant soirée et les premières parties de soirée sont stables. France 4 est en baisse sur son cœur de cible, les 15-34 ans et fera l’objet d’un repositionnement éditorial au premier semestre 2014, conformément aux engagements pris dans l’avenant au COM 2013-2015. La couverture hebdomadaire des chaînes du groupe à 78 % demeure supérieure à l’objectif (75%), bien qu'elle baisse de 2 points sur un an. Il convient également de tenir compte du fait que l’année 2012, a été portée, en particulier sur France 2, par une riche actualité politique (élections présidentielles et législatives) et sportive (Jeux Olympiques de Londres). Sur Internet, les développements se sont largement poursuivis en 2013 autour notamment des thématiques du service public, l’éducation et de la culture. Les résultats enregistrés en 2013 attestent d'une progression continue de la fréquentation des sites du groupe. Les indicateurs de gestion, dont les données correspondent à la dernière reprévision budgétaire 2013, dans l'attente de la clôture définitive des comptes sociaux, appellent plusieurs constats. L’avenant au COM 2013-2015 repose sur une hypothèse de réduction du volume de l’emploi total (permanent et non permanent) à l’horizon 2015, par rapport au niveau d'emploi prévu au budget 2012. La mise en œuvre de cet objectif se traduit, dès l’exercice 2013 et en dépit de leur part de rigidité, par une quasi stabilisation des charges de personnel par rapport à 2012. Par ailleurs, du fait de la baisse des recettes publicitaires décrite supra et de la diminution des ressources propres hors publicité, les ressources propres décroissant plus fortement que les ressources totales. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -322,7 +311,6 @@ Dans ce contexte de concurrence accrue, le groupe France Télévisions voit sa p
 ### INDICATEUR 3.3 Part des ressources propres rapportées aux ressources totales
 
 <!-- p. 18 -->
-<!-- entete-page: 18 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -353,7 +341,6 @@ Mode de calcul : L'indicateur mesure le taux de croissance des investissements d
 (*) Le niveau des investissements dans la production audiovisuelle et des dépenses consacrées, parmi ceux-ci, à l’écriture et au développement ne pourront être considérés comme définitif qu’à l’issue de l’instruction, par le CSA, des déclarations de production de France Télévisions. Depuis 2011,  par “ investissements dans la création ”, on entend les investissements dans les œuvres audiovisuelles au sens du contrat d’objectifs et de moyens (COM) 2011-2015 de France Télévisions et de son avenant pour la période 2013-2015, à savoir les dépenses consacrées à la production audiovisuelle conformément aux obligations réglementaires du groupe, auxquelles sont ajoutés les investissements dans les documentaires régionaux et ultramarins. Source des données : France Télévisions.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 19 -->
 
 ### INDICATEUR 1.2 : Part des dépenses de programmes dans les dépenses totales
 
@@ -402,7 +389,6 @@ Commentaires techniques
 Source des données : France Télévisions, COM 2011-2015 et avenant au COM 2013-2015.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Mode de calcul : (*) : le projet annuel de performance 2013 ayant été conçu alors que la négociation de l’avenant au COM 2013-2015 n’était pas achevée, aucune cible n’avait été fixée sur cette période. Le premier chiffre pour 2011 correspond à l’ancien indicateur de l’avenant au COM 2009-2012, qui ne prenait en compte que les programmes audio-décrits diffusés en soirée. L’indicateur s’entend depuis 2011 (COM 2011-2015 et avenant au COM 2013-2015) sur l’ensemble de la diffusion. Le décompte de 2013 n’intègre pas l’audio-description de 32 épisodes du programme court humoristique Vestiaires, diffusé à une heure de grande écoute, qui relate sur un ton décalé la vie dans le monde du handisport.
 
@@ -411,7 +397,6 @@ Mode de calcul : (*) : le projet annuel de performance 2013 ayant été conçu a
 L’exercice 2013 voit les recettes nettes disponibles de France Télévisions s’établir à 2 498,6 M€ et diminuer de - 2,5% par rapport à l’année 2012 (2 561,8 M€), plus fortement que ce qui était prévu au plan d’affaires. En effet, les recettes publicitaires s’élèvent à 321,2 M€, en retrait de -18,8 M€ (-5,5 %) par rapport à l’objectif. Dans un contexte de renforcement de la concurrence (montée en puissance rapide des 6 nouvelles chaînes lancées fin 2012, nouvelle offre de D8), d’abondance inédite de l’offre d’écrans puissants de soirée et de concentration des investissements des annonceurs sur ces tranches horaires, les audiences commerciales du groupe, qui en est absent, sont en retrait. Dans ce contexte de baisse des recettes nettes disponibles, les investissements dans la création s’élèvent à 415,5 M€. Ce montant est en retrait de -1,2% par rapport à 2012 (420,4), mais cette diminution est à la fois moins forte que ce que prévoyait l’avenant au COM (de 420 M€, le plancher d’engagement dans la création en valeur absolue a été révisé à 400 M€, soit -5%) et proportionnellement moins marquée que celle des ressources. L’évolution de l’indicateur traduit ainsi la place préservée de la création patrimoniale parmi les priorités de France Télévisions, en dépit de la contrainte économique. La préservation d’un niveau très significatif d’engagement en faveur de la création a également été portée par la prise en compte dans les déclarations de production, à compter de 2013, de dépenses de promotion des œuvres, mais aussi d’un volume plus important de dépenses d’adaptation aux personnes aveugles et malvoyantes, d’un niveau d’investissement dans les documentaires régionaux en légère augmentation, ainsi que par la prise en compte décalée de dépenses intervenues en 2012, ainsi que le permet désormais le cahier des charges de France Télévisions. S’agissant de la part des investissements dans la création consacrée à l’écriture et au développement, l’augmentation du ratio (2,7% en 2013 contre 2,5% en 2012) traduit l’augmentation des dépenses de développement en valeur absolue, cependant que le niveau global des dépenses de création marque un léger infléchissement. L’évolution de l’indicateur est conforme aux engagements du COM 2011-2015 et de l’avenant au COM pour 2013-2015. Il traduit notamment, s’agissant de la fiction, les effets de la Charte de développement et de son avenant, signés en 2011 et 2012, qui formalisent et renforcent l’accompagnement de la démarche de développement. Avec la croissance naturelle du nombre de nouveaux programmes, pour lesquels France Télévisions acquiert les droits de diffusion en offre de rattrapage, l'année 2013 voit légèrement progresser la part des programmes proposés en télévision de rattrapage. Toutefois, l’entreprise n’est pas encore en mesure de disposer des droits en rattrapage de l’intégralité des programmes des chaînes du groupe. Si favorable soit elle, cette dynamique ne permet donc pas à France Télévisions d’atteindre  l’objectif fixé par le législateur dans la loi du 5 mars 2009, et reprise dans le cahier des charges de France Télévisions, de rendre accessible en rattrapage la totalité de l’offre, hors cinéma et le cas échéant retransmissions sportives. La promotion et l’exposition des offres et programmes de France Télévisions progressent néanmoins de façon très significative, comme en témoigne la forte croissance de la fréquentation de francetv.pluzz (le service de rattrapage de France Télévisions), tout comme celle du nombre de vidéos vues sur l’ensemble des supports et plateformes. L’augmentation de l’offre de programmes accessibles aux personnes aveugles et malvoyantes correspond à un engagement important du COM 2011-2015 de France Télévisions, avec le passage progressif d’un programme audio-décrit par semaine en 2011 à deux par jour en moyenne en 2015. Cet engagement a été préservé dans l’avenant 2013-2015 au COM 2011-2015, en dépit de la contrainte économique. Pour soutenir cette montée en charge, la capacité technique de diffusion de programmes audio-décrits a été progressivement étendue aux régies finales et antennes de France 4, France 5  puis France 3, quand ce service n’était précédemment proposé que par France 2. Cette mise à niveau a rendu possible la diffusion en 2013 de 412 programmes audio-décrits au total, pour un objectif initial de 365. L’audio-description bénéficie désormais de cases bien identifiées par le public, tant en matière de cinéma que de fiction française. OBJECTIF n° 2 : S’adresser au public le plus large dans un environnement numérique
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 21 -->
 
 ### INDICATEUR 2.1 : Audience des chaînes
 
@@ -463,7 +448,6 @@ Part d’audience de France Télévisions sur les 4-49 ans, rapportée à la par
 Sources des données : Médiamétrie et France Télévisions.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### INDICATEUR 2.2 : Nombre de visites des sites Internet
 
@@ -496,7 +480,6 @@ Consécutivement à l’élargissement du paysage de la TNT gratuite fin 2012, l
 - France 3 cède 0.2 point, à 9.5%. Toutefois, grâce à la stabilisation de la grille de journée, autour de programmes nationaux à caractère régionaux (Midi en France et Météo à la Carte) et d’émissions de jeux la chaîne, progresse dans l’univers des chaînes historiques (16.7% en 2013 vs 16.6% un an plus tôt).
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 23 -->
 
 - France 5 s’affiche en retrait de 0.2 point, à 3.3%, en raison d’un tassement de ses performances en journée. Néanmoins, son avant soirée et ses premières parties de soirée sont stables.
 
@@ -521,7 +504,6 @@ Commentaires techniques
 Source des données : France Télévisions, COM 2011-2015 et avenant au COM 2013-2015. Mode de calcul : (*) : La prévision “ PAP 2013 ” et la cible 2015 ne sont pas renseignées, le dispositif de performance 2013 ayant été élaboré avant que ne soit achevée la négociation de l’avenant au COM 2013-2015. En 2011 et 2012, et en cohérence avec l’approche retenue dans le COM 2011-2015, les coûts techniques de diffusion ne sont pas pris en compte, car leur évolution sur cette période était pour l’essentiel exogène aux décisions de l’entreprise (processus d’extinction de la diffusion analogique). Sont en revanche pris en compte au dénominateur : les coûts techniques de la télévision mobile personnelle (TMP) et de la bande passante Internet et la part de France Télévisions dans le financement du GIP “ France Télé Numérique ”. A compter de 2013 (avenant au COM 2013-2015 et PAP 2014), ces coûts techniques de diffusion sont réintégrées compte tenu de l’achèvement du processus de déploiement de la TNT. Pour assurer un suivi continu de l'indicateur dans le temps, les résultats issus des deux méthodologies sont présentés pour 2011, 2012 et 2013 (le premier chiffre traduit l’ancienne méthode de calcul ; le second, la nouvelle). Les charges liées spécifiquement au plan de départ volontaire (hors indemnités de départ en retraite) ne sont pas prises en compte. Le réalisé 2011 affiché ici correspond aux comptes arrêtés. Il diffère légèrement du chiffre du PAP 2013 qui correspondait à une reprévision. Le réalisé 2012 affiché ici correspond aux comptes arrêtés. Il diffère légèrement du chiffre du RAP 2012 qui correspondait à une reprévision (les comptes 2012 n'ayant pas encore été arrêtés au moment de la rédaction du RAP 2012).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 <!-- tableau id=p024-t148 pages=24 -->
 - **Titre** : Indicateur de suivi 3-1-1 : Part de l’emploi non permanent dans l’emploi total pour le groupe France Télévisions
@@ -560,7 +542,6 @@ Source des données : France Télévisions, COM 2011-2015 et avenant au COM 2013
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 841 France Télévisions 25 -->
 
 Commentaires techniques
 
@@ -591,12 +572,10 @@ L’avenant au COM 2013-2015 repose sur une hypothèse de réduction du volume d
 L’évolution de l’indicateur retraçant la part des charges de fonctionnement hors programmes et hors personnels rapportées aux charges opérationnelles hors coûts de diffusion doit s’analyser à l’aune de la forte rigidité de certains postes de charges liés au fonctionnement quotidien de l’entreprise et des antennes, soumis à l’inflation ou à des glissements naturels (loyers et baux, sécurité, contrats pluriannuels de service et de maintenance technique et informatique, impôts et taxes). On note par ailleurs une progression des amortissements, liée à la mise en service d’investissements engagés dans le COM 2011-2015), et une poursuite de l’augmentation des “ échanges marchandises ” au titre de la communication, lesquels apparaissent en charges mais ne sont pas des flux monétaires, et sont par ailleurs neutralisés en produits. Part des ressources propres rapportées aux ressources totales
 
 <!-- p. 26 -->
-<!-- entete-page: 26 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Les recettes de publicité et de parrainage s’établissaient en reprévision de fin d’année à 321,2 M€, en baisse de 51,0 M€ par rapport à 2012, et de 18,8 M€ par rapport au budget initial. Les derniers chiffres de l’atterrissage devraient toutefois être en très légère augmentation. Dans une conjoncture économique globale difficile, marquée par la poursuite de la dégradation du marché publicitaire de la télévision, les ressources propres de France Télévisions s’établissent, en reprévision de fin d’année, en baisse de 16,2% par rapport à 2012 et en retrait de 9,4% par rapport au budget. Cette situation est liée à la montée en puissance rapide des 6 nouvelles chaînes lancées fin 2012, et de D8, après son rachat par Canal +. Dans ce contexte de concurrence accrue, les audiences de France Télévisions sur les cibles commerciales ont été orientées à la baisse en 2013. Dans un marché en diminution nette estimée à -5%, et un paysage TNT qui offre aux annonceurs une abondance d’écrans puissants, sur lesquels se concentrent désormais les investissements, l’absence de publicité commerciale en soirée constitue un handicap pour France Télévisions, qui de surcroît, et contrairement à ses concurrentes historiques, ne dispose pas de nouvelles chaînes pour compenser la perte de valeur de ses écrans de journée par une stratégie de volume. Les ressources propres hors publicité s'élèvent à 70,5 M€, en baisse marquée de 24,4 M€ sur un an. Le niveau des recettes de parrainage est sensiblement conforme au budget mais en retrait de près de 10 M€ par rapport à 2012, dans des proportions comparables à celles que connaît le reste du marché. Sur le poste des “ autres activités ”, l’exercice est marqué par un résultat dégradé pour FTVEN, dont les recettes baissent de 11,4 M€ sur un an et sont en retrait de 14,3 M€ par rapport au budget, cependant que les charges (en particulier les amortissements d’investissements intervenus au cours des exercices précédents) progressent fortement. Par ailleurs, après une année 2012 marqué par une forte activité (sport et élections), le résultat de la filière de production est lui aussi en baisse. Dans ces conditions, les ressources propres décroissant plus fortement que les ressources totales (-2,7%), le ratio connaît une tendance défavorable.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 841 France Télévisions 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -631,7 +610,6 @@ Les recettes de publicité et de parrainage s’établissaient en reprévision d
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -658,7 +636,6 @@ Les recettes de publicité et de parrainage s’établissaient en reprévision d
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 841 France Télévisions 29 -->
 
 <!-- tableau id=p029-t236 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -676,7 +653,6 @@ Les recettes de publicité et de parrainage s’établissaient en reprévision d
 (*) y.c. FDC et ADP
 
 <!-- p. 30 -->
-<!-- entete-page: 30 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -697,7 +673,6 @@ Les recettes de publicité et de parrainage s’établissaient en reprévision d
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 841 France Télévisions 31 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -733,7 +708,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -770,7 +744,6 @@ Le plan d'affaires de l'avenant 2013-2015 au COM 2011-2015 de France Télévisio
 Il n’y a pas de réserve de précaution sur ce programme.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 33 -->
 
 <!-- tableau id=p033-t170 pages=33 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -806,14 +779,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 34 -->
-<!-- entete-page: 34 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’exécution du programme s’effectuant en AE=CP, aucun reste à payer n’est à relever au 31/12/2013.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -839,7 +810,6 @@ L’exécution du programme s’effectuant en AE=CP, aucun reste à payer n’es
 I. Une année marquée par la signature d’un avenant au COM. Conformément à l’article 53 de la loi du 30 septembre 1986 relative à la liberté de communication, la nomination de M. Pflimlin à la présidence de France Télévisions (FTV) le 22 juillet 2010 a amené l’État et la société à signer le 22 novembre 2011 un contrat d’objectifs et de moyens (COM) pour la période 2011-2015. Après deux années de mise en œuvre, la modification substantielle de l’équilibre du COM intervenue dans un  contexte de dégradation du marché publicitaire et de forte contrainte pour les finances publiques a conduit l’Etat et l’entreprise à mener entre la fin 2012 et le printemps 2013 une réflexion stratégique visant à réviser certains objectifs du COM 2011-2015, pour assurer un retour à l'équilibre financier de l’entreprise en 2015 et garantir ainsi sa capacité à assurer ses missions de service public. Ces travaux de révision du COM ont abouti à signature le 22 novembre 2013 par l'Etat et la société d'un avenant 2013-2015 au COM 2011-2015 de France Télévisions. Ce document formalise un nouvel équilibre qui conforte la place du service public dans un secteur audiovisuel hautement concurrentiel, nonobstant la forte diminution des recettes publicitaires de l’entreprise et sa contribution à l'effort national de redressement des finances publiques. Le périmètre des offres de France Télévisions est préservé, et la stratégie d'affirmation de la spécificité du service public confirmée. Ce projet d’avenant conforte ainsi la stratégie ambitieuse défendue par l'entreprise et soutenue par l’État, qui se traduit par les engagements suivants : - aller à la rencontre de tous les publics grâce à des chaînes aux identités renforcées, des programmes harmonisés par cible et une offre numérique complète; - placer la création au cœur de la stratégie de l'entreprise notamment au travers du renouvellement des formats ; - être exemplaire dans les relations avec le secteur de la production cinématographie et audiovisuelle, les publics et les équipes, en veillant à défendre la pluralisme, la diversité et le sens de la responsabilité ; - achever la mise en place de l'entreprise commune afin d’améliorer son efficacité opérationnelle et d’inscrire la stratégie du groupe dans un contexte de développement rapide des nouvelles technologies. Ainsi, l'investissement de l'entreprise dans la création française et européenne est maintenu à un niveau élevé. Le cahier des charges de France Télévisions prévoit que l'entreprise consacre chaque année 20 % d'un chiffre d'affaires de référence à la production audiovisuelle et 3,5 % à la production cinématographique. Ces obligations sont maintenues. Les niveaux planchers en valeur absolue sont, eux, adaptés par rapport au COM 2011-2015, pour tenir compte de la révision à la baisse des ressources de l’entreprise. De même, l’importance accordée par France Télévisions à l'information, qui a été un succès depuis quelques années, est confirmée, moyennant l'optimisation des moyens des rédactions. La programmation locale et régionale demeure également un élément structurant de l'offre de service public de l'entreprise. Les Outre-mer Première, chaînes généralistes de proximité, qui ont été créées au moment du lancement de la TNT en Outre-mer en octobre 2010, poursuivront leur développement. France 3, quant à elle, cherchera à conforter la lisibilité de son offre régionale, en s'appuyant sur le succès des éditions d'information et en optimisant les conditions de production des programmes régionaux. Parallèlement à la mise en œuvre des objectifs stratégiques, éditoriaux et économiques assignés au réseau régional de France 3 sur la période couverte par l'avenant au COM. L'avenant prévoit que l’État engage, en lien avec l’entreprise, une réflexion sur l'offre de proximité du service public après 2015. Une mission sur l'avenir de l'offre régionale et locale de France 3 a ainsi été lancée en décembre 2013. En outre, l’offre à destination des enfants, qui est au cœur des missions du service public, sera renforcée par une plate-forme numérique dédiée et par une présence plus importante sur l’antenne de France 4. Enfin, cet avenant est également l'occasion de conforter la stratégie de développement numérique du groupe, de préciser les lignes éditoriales de France Ô et de France 4, mais aussi de formaliser de nouveaux engagements en matière d'égalité entre hommes et femmes ou de déontologie relative aux achats de programmes. Pour mettre en œuvre cette stratégie ambitieuse en dépit de ressources en baisse et assurer un retour à l'équilibre en fin de période, le plan d’affaires associé à l’avenant au COM repose, par rapport à la trajectoire du COM signé en 2011, sur : - un effort d'économies renforcé, portant sur l'ensemble des activités de l'entreprise et supposant en particulier une inflexion des effectifs légèrement plus forte que prévu dans le COM 2011-2015 ; - une trajectoire de financement public correspondant à celle de la loi de programmation pluriannuelle des finances publiques pour la période 2013-2015, majorée, pour sa part issue de la contribution à l’audiovisuel public (CAP – ex-redevance audiovisuelle) des recettes additionnelles consécutives à la revalorisation de deux euros de son montant votée en loi de finances initiale 2013. Cette trajectoire doit être approuvée par le Parlement dans le respect du principe d'annualité budgétaire des finances publiques. Ainsi, le niveau de ressource publique connaîtra au total entre 2012 et 2015, une baisse de -1,7 %, après une hausse de 2,6 % enregistrée en début de COM, entre 2011 et 2012. Il s’agit donc d’une contribution adaptée à l’effort de redressement des comptes publics. L''imprévisibilité de l'évolution du marché publicitaire à court terme, dans un contexte de renforcement de la concurrence, et la présence de variables exogènes influant sur l'efficacité de certaines mesures d'économies constituent des éléments d’incertitude sur le plan d’affaires. Ces aléas peuvent d’ailleurs jouer négativement ou positivement. S’il est difficile d’en mesurer la part structurelle de la part conjoncturelle. La perte de puissance de l’offre publicitaire de France Télévisions s’est, pour sa part, confirmée depuis la signature de l’avenant au COM, et se traduit fin 2013 par un retard de l’ordre de 15 à 20 M€ sur le budget, et en baisse d’environ 50 M€ par rapport à 2012. Compte tenu de ces d'aléas, l'entreprise et l’État sont convenus de se réserver la possibilité d'un réexamen des conditions du retour à l’équilibre à échéances régulières.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 II. La dernière prévision du résultat de France Télévisions pour 2013 se traduit par un résultat d’exploitation et un résultat net très dégradés liés à la prise en compte d’un élément exceptionnel. Note importante : à la date de rédaction du présent rapport, les comptes de l’année 2013 n’ont pas encore été arrêtés par le conseil d’administration de France Télévisions. Les données financières présentées ici correspondent donc à la dernière prévision soumise au conseil d’administration du 18 décembre 2013. Le bilan n’est pas disponible, pour cette même raison. Cette reprévision est comparée au budget 2013 après répartition du gel et intégration de la provision de 89 M€ liée à la politique d'adaptation de l'emploi. En effet, si cette provision n'a pas été inscrite au budget 2013 tel que voté en décembre 2012, elle figure pour autant dans la trajectoire financière 2013 de l'avenant 2013-2015 au COM signé le 22 novembre 2013. Depuis 2009, la dotation issue du présent programme est complétée par une dotation complémentaire, issue du programme 313 “ Contribution à l’audiovisuel et à la diversité radiophonique ” de la mission “ Médias, livre et industries culturelles ” du budget général, afin de compenser l'augmentation du coût net de service public consécutive à la suppression de la publicité après 20 heures. Le conseil d'administration de France Télévisions a adopté le budget 2013 le 14 décembre 2012. Ces dernières s’élèveraient en 2013 à 2 501,9 M€ HT, c’est-à-dire au niveau de la LFI pour 2013, soit 2 253,1 M€ HT au titre du présent programme et 248,8 M€ HT au titre de la dotation complémentaire issue du budget général de l’État. Le plan d'affaires de l'avenant 2013-2015 au COM de France Télévisions prévoyait pour 2013 l'attribution à l’entreprise de l'intégralité des crédits votés en LFI. Le respect intégral des montants prévus en LFI, et donc le renoncement à toute annulation de crédits sur les 31 M€ de subvention budgétaire gelés en cours d’exercice, ont été actés en loi de finance rectificative du 29 décembre 2013. Les recettes de publicité et de parrainage s’établissaient en reprévision de fin d’année à 321,2 M€, en baisse de 51,0 M€ par rapport à 2012, et de 18,8 M€ par rapport au budget initial. Les derniers chiffres de l’atterrissage devaient toutefois être en très légère augmentation. Les prélèvements (commission de régies, versement au compte de soutien, versement aux sociétés d’auteurs et taxe sur les salaires) sont en baisse à 327,5 M€ (-4,3 % sur un an), du fait de la baisse des ressources brutes. Les recettes nettes disponibles s’établissent donc à 2 498,7 M€, en diminution de 63,1 M€ (-2,5 %) par rapport à 2012, et en retrait de 15,9 M€ (- 0,6 %) par rapport au budget. Le coût des programmes est de 2 079,3 M€, en baisse de 28,6 M€ (- 1,4 %) par rapport à 2012, et en économie de 12,2 M€ (-0,6%) par rapport au budget initial.
 
@@ -850,7 +820,6 @@ II. La dernière prévision du résultat de France Télévisions pour 2013 se tr
 - Programme national : 1 069,7 M€ (- 1,3 M€ / budget, soit - 0,1 % ; - 18,0 M€ / 2012, soit - 1,7 %)
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 39 -->
 
 Le coût des programmes nationaux devrait être inférieur de 18 M€ au montant de 2012 (-1,7%) et de -1,3 M€ au budget initial (-0,1%) Cette baisse traduit les efforts qui ont été engagés par les antennes, dès 2012, pour contribuer à limiter l’impact de la diminution des ressources sur le résultat du groupe, tout en veillant à préserver les audiences, et sans remettre en cause la politique 2013 d’investissement dans la création.
 
@@ -859,7 +828,6 @@ Le coût des programmes nationaux devrait être inférieur de 18 M€ au montant
 - Programme régional Outre Mer : 187,0M€ (au niveau du budget ; +0,8 M€ / 2012, soit +0,4 %) Le coût de grille du programme régional ultramarin s’établit à 187M€, soit en légère progression par rapport à 2012 et conforme au budget initial. Cette stabilité traduit des économies engagées par les Outremers Première, et prévues dans le cadre du budget, permettant de dégager des ressources affectées au coût des grilles de plein exercice des antennes des outremers premières. Au stade de la reprévision de fin d’exercice, la masse salariale de l’entreprise unique (c'est-à-dire sans les filiales) issue des comptes sociaux, s'établissait à 900,1 M€ pour 2013. Elle était en baisse de – 1,5 % par rapport au budget 2013 (913,9 M€), du fait essentiellement de la baisse des effectifs. L'année 2013 a en effet été marquée par une forte baisse des effectifs, poursuivant l’inflexion commencée à l’été 2012. Au stade de la reprévision, les effectifs moyens sur l’année 2013 s’établissaient ainsi à 10 157 ETP, soit une baisse de 159 ETP par rapport au budget 2013 (10.316), et de 334 ETP par rapport au réalisé 2012 (10.491). Les premiers éléments de clôture confirment et amplifient cette tendance, et devraient conduire à un volume définitif d’ETP pour 2013 de l’ordre de 10.120. Les coûts techniques de diffusion sont en économie de 9,3 M€ (-9,4 %) par rapport au budget. Cet écart est lié ç la signature d'avenants après la construction budgétaire), et à une évolution plus favorable des charges, notamment par la renégociation des conditions contractuelles. Les autres dépenses du diffuseur à 357,6 M€ sont en augmentation de 2,1 % (7,2 M€) par rapport au budget 2013 et de 4,2 % (14,5 M€) sur un an. Des rattrapages salariaux sur d'anciens litiges et des dépassements sur le support des antennes contribuent à expliquer ces écarts. Les autres résultats opérationnels liés aux activités de diversification de France Télévisions (producteur, gestion de droit, régie, etc.) s’établissent à 21,7 M€, en retrait de 16,8 M€ par rapport à 2012 (- 35,6 %) et de 8,7 M€ par rapport au budget 2013 (38,2 M€). Cette évolution est essentiellement liée à la révision à la baisse du chiffre d’affaires publicitaire qui se traduit par une diminution significative de la commission de régie de FTP. Enfin, la reprévision de fin d’année, fait apparaître un résultat financier à –5 M€, en ligne avec la prévision initiale (-5 M€). Il devrait toutefois être légèrement amélioré dans les comptes 2013 définitifs. La reprévision incluait dans les coûts de transition (autres éléments du compte de résultat métier) un montant de 89 M€ destiné à financer les coûts du plan de réduction des effectifs (provision pour litiges liés à la non-reconduction d’un nombre significatif de personnels non-permanents, et provision relative au plan de départs volontaires, inscrite dans l'avenant 2013-2015 au COM après avoir été présentée aux instances sociales de l’entreprise et au conseil d’administration. A ce stade de l’examen des comptes, ce montant pourrait se trouver très légèrement inférieur aux prévisions initiales. En définitive, la reprévision de fin d’exercice aboutissait à un résultat opérationnel du diffuseur (avant autres éléments) globalement en ligne avec le budget, à –64,8 M€ contre –62,4 M€, en dépit de ressources publicitaires en baisse de près de 20 M€ par rapport au budget. Cela résulte essentiellement des efforts produits par l’entreprise sur la maîtrise des charges opérationnelles, prévues en baisse au stade de la reprévision (à 2 563 M€ contre 2 577 M€ au budget). L'exercice 2013 devrait être déficitaire de 126,4 M€, à un niveau toutefois inférieur de 6,5 M€ à la prévision de l'avenant au COM (résultat courant à -132,9 M€ en 2013).
 
 <!-- p. 43 -->
-<!-- entete-page: PROGRAMME 842 -->
 
 # ARTE France
 
@@ -877,7 +845,6 @@ Le coût des programmes nationaux devrait être inférieur de 18 M€ au montant
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 ARTE France Programme n° 842 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -910,7 +877,6 @@ Conformément aux dispositions de l'article 53 de la loi n° 86-1067 du 30 septe
 - la maîtrise de l’emploi et de la masse salariale, et l’optimisation de la gestion. La progression continue des audiences d’ARTE France depuis 2012 confirme la stratégie de relance par l’investissement prioritaire dans les programmes, avec 2 % de part d’audience en 2013 et une progression de 11 % sur un an. Malgré un niveau de dotation inférieur aux prévisions du COM, ARTE s’est efforcée de maintenir son niveau d’investissements dans la création française et européenne en 2013 au moins au niveau de celui fixé pour la 1ère année du COM en 2012 (77 M€). Les développements numériques engagés par ARTE France, notamment les programmes créés spécialement pour le web et les offres bi-média accompagnant les programmes antenne, ont porté en 2013 les audiences multimédia : Arte.tv enregistre une progression de 25 % sur l’année (6,5 millions de visiteurs uniques par mois et 10,8 millions de visites par mois) et de 96 % sur l’offre mobile (500 000 visiteurs uniques par mois et 1,7 million de visites par mois). Enfin, ARTE France s’est illustrée en 2013 par ses efforts de bonne gestion, notamment en contenant ses charges courantes et de diffusion et grâce à un développement des ressources propres. La mobilisation du fonds de roulement net disponible (report à nouveau) pour assurer la trajectoire d’investissements directs dans les programmes prévu s’est élevée in fine à 0,5 M€. Note : la clôture des comptes d'ARTE France n'est pas définitive à la date de rédaction de ce RAP 2013 et les chiffres présentés ci-dessous n'ont pas été validés par les commissaires aux comptes de la société.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 842 ARTE France 45 -->
 
 <!-- tableau id=p045-t151 pages=45 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -930,7 +896,6 @@ Conformément aux dispositions de l'article 53 de la loi n° 86-1067 du 30 septe
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -967,7 +932,6 @@ Commentaires techniques Part des ressources (hors prélèvement sur fonds de rou
 Commentaires techniques Part des investissements dans la création audiovisuelle et cinématographique française et européenne (fiction, cinéma, animation, documentaire, spectacle vivant) consacrés aux conventions de développement. Réalisation 2013 : Grâce à d’importants efforts, ARTE France a augmenté sensiblement ces deux dernières années la part de ses investissements dans la création consacrée au développement de nouveaux projets, y compris dans sa dimension bi-média. Cette stratégie est un des moyens d’ARTE France pour favoriser l’innovation et les nouvelles écritures, propres à diversifier l’offre de programmes proposée. ARTE France s’efforcera de poursuivre cette démarche ambitieuse sur toute la durée du COM. Sources des données : ARTE France
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 47 -->
 
 <!-- tableau id=p047-t133 pages=47 -->
 - **Titre** : Indicateur de contexte 1-1-3 : Part des programmes de création européenne dans les programmes de création diffusés :
@@ -1020,7 +984,6 @@ Mode de calcul : Pourcentage des contrats engagés par la filiale AFC ayant fait
 Commentaires techniques Depuis 2012, le calcul du pourcentage ne prend en compte que les programmes fournis par ARTE France et qui sont éligibles au sous titrage sourd et malentendant (STSM) ; n’entrent donc pas en compte les programmes fournis par ARTE Deutschland et par ARTE GEIE. Sources des données : ARTE France et COM 2012 – 2016.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1051,7 +1014,6 @@ Les objectifs fixés par le contrat d’objectifs et de moyens à ARTE France en
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 49 -->
 
 Commentaires techniques
 
@@ -1101,7 +1063,6 @@ Mode de calcul : Nombre de visites moyennes quotidiennes et mensuelles sur l’e
 Audience cumulée : L’audience cumulée 15 minutes non consécutives d’ARTE est stable à un niveau élevé en 2013, après avoir enregistré une progression de + 38 % entre 2011 et 2012. Part d’audience en % : ARTE a réalisé 2 % de pda en 2013, contre 1,8 % en 2012 et 1,5 % en 2011, ce qui représente une hausse de + 11 % sur un an et de + 33 % en deux ans.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Enfin, l’audience cumulée européenne est quasi stable, mais il convient de souligner que la pda d’ARTE est en nette hausse en France (+ 33 % en deux ans) et en Allemagne, où la chaîne a obtenu 0,9 % de pda en 2013 (audience record de la chaîne), contre 0,76 % en 2012, ce qui représente une hausse de + 18 % sur un an. Au total plus de 98 millions de téléspectateurs ont regardé ARTE en 2013 dans les deux pays : 52 millions en France et 46 millions en Allemagne (seuil de vision de 15 minutes consécutives). En hausse de 8 millions par rapport à 2012.
 
@@ -1128,7 +1089,6 @@ Commentaires techniques
 Source des données : ARTE France et COM 2012 – 2016.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 51 -->
 
 Mode de calcul : Il s’agit des dépenses de personnel permanent et des dépenses de personnel de renfort et de remplacement rapportées aux charges d’exploitation. Cet indicateur n’intègre pas  les suppléments de cachet versés aux ayants droit lors des rediffusions de programmes. Indicateur de suivi 3-1-1 : Nombre d'ETP permanents et non-permanents
 
@@ -1174,7 +1134,6 @@ Les dépenses de structure sont également maîtrisées grâce à un effort impo
 Les charges d’exploitation d’ARTE France sont maîtrisées grâce à une gestion rigoureuse des dépenses courantes. Cette démarche volontariste qui touche l’ensemble des charges de structure contribue à la nécessaire préservation des investissements dans les programmes dans un contexte budgétaire très contraint. Elle ne peut cependant, à elle seule, préserver les moyens destinés à l’éditorial compte tenu des rabots successifs opérés sur la ressource publique et du poids relatif de charges contraintes (double charge de diffusion SD et HD, maintien d’une contribution paritaire au GEIE).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1209,7 +1168,6 @@ Les charges d’exploitation d’ARTE France sont maîtrisées grâce à une ges
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 53 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1236,7 +1194,6 @@ Les charges d’exploitation d’ARTE France sont maîtrisées grâce à une ges
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p054-t236 pages=54 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1254,7 +1211,6 @@ Les charges d’exploitation d’ARTE France sont maîtrisées grâce à une ges
 (*) y.c. FDC et ADP
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 55 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1275,7 +1231,6 @@ Les charges d’exploitation d’ARTE France sont maîtrisées grâce à une ges
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1308,7 +1263,6 @@ La dotation allouée à ARTE France via le programme 842 a été réduite en LFR
 Il n’y a pas de réserve de précaution sur ce programme.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 57 -->
 
 <!-- tableau id=p057-t170 pages=57 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1344,14 +1298,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 58 -->
-<!-- entete-page: 58 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’exécution de ce programme s’effectuant en AE=CP, aucun reste à payer n’est à relever au 31/12/2013.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 59 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1377,7 +1329,6 @@ L’exécution de ce programme s’effectuant en AE=CP, aucun reste à payer n�
 L’activité en 2013 : La progression continue des audiences valide la stratégie d’ARTE qui maintient ses efforts de bonne gestion dans un contexte budgétaire contraint. L’année 2013 constitue la 2e année d’application du contrat d’objectifs et de moyens (COM) signé avec l’Etat pour la période 2012-2016 et de la mise en œuvre de la stratégie définie dans ce cadre. Cette stratégie qui a produit ses premiers résultats positifs en 2012 a été poursuivie en 2013 malgré un contexte budgétaire très contraint. ARTE est ainsi parvenue en deux ans à des résultats particulièrement probants à la faveur d’une stratégie éditoriale et de développement numérique soutenue par les pouvoirs publics et d’une constante maîtrise de sa gestion. A.  La priorité donnée au renouveau éditorial en investissant sur des programmes originaux et de qualité paye en termes d’image et d’audience pour ARTE qui construit pas à pas un nouveau modèle de télévision bi-média antenne-web L’audience d’ARTE qui se dégradait depuis le lancement de la TNT, a progressé de + 11 % en un an et de + 33 % en deux ans (2 % de part d’audience en 2013 vs 1,5 % en 2011). C’est la plus forte progression des chaînes historiques dans un contexte de concurrence accrue par la recomposition accélérée du secteur (constitution de groupes privés multi-chaînes, extension du nombre de chaînes TNT gratuites - notamment l’arrivée de six nouvelles TNT HD en 2012 - et généralisation des offres TV numériques via l’Internet fixe et mobile) Cette progression est d’autant plus appréciable qu’elle concerne toutes les tranches horaires, tous les genres de programmes (information, fiction, cinéma, documentaires et spectacles), la France et l’Allemagne (où l’audience atteint un record absolu de 0,9 % en 2013) et tous les écrans fixes et mobiles. L’offre Internet fixe et désormais de plus en plus mobile a atteint un niveau d’audience record : 10,8 millions de visites/mois sur Arte.tv en 2013 vs 6,8 millions en 2011 et 1,5 million de visites/mois via les applications mobiles vs 0,4 million en 2011. Cette croissance est portée par l’ensemble des offres d’ARTE : Arte+7 (tv de rattrapage) a plus que doublé en 2 ans (8 millions de vidéos vues/mois vs 3,8 millions en 2011) et les plateformes web Arte Concert, Arte Creative et Arte Future ont toutes connu des croissances à deux chiffres.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ARTE est parvenue à ces résultats en investissant prioritairement dans les programmes. La participation au redressement des finances publiques a cependant contraint la chaîne à diminuer les montants investis dans les programmes (129,68 M€ en 2013 vs 133,14 M€ en 2012). ARTE s’est efforcée de maintenir son niveau d’investissements dans la création française et européenne en 2013 au moins au niveau de celui fixé pour la 1ère année du COM en 2012 (77 M€). B.  Une gestion maîtrisée et adaptée à cette nouvelle stratégie qui doit continuer à bénéficier du soutien de l’Etat actionnaire. La poursuite de cette stratégie en 2013 a été possible grâce à l’effort de l’Etat la 1ère année du COM (2012), aux efforts constants depuis lors de bonne gestion et à une mobilisation de l’ensemble des équipes d’ARTE France. S’agissant de ses charges hors programmes, l’entreprise a bénéficié des conditions favorables de renégociation des contrats la liant aux opérateurs de réseaux pour ses charges de diffusion. ARTE maintient par ailleurs une gestion rigoureuse de ses dépenses courantes déjà à l’économie (loyer, déplacements, impression, téléphonie…). 2013 a également permis d’investir dans la modernisation d’outils de gestion métier numériques (“ ARTE Budget ”, “ SOPHIA ” base d’administration des programmes dont le développement s’achèvera en 2014) indispensables au fonctionnement d’une entreprise audiovisuelle. Le décrochage de la redevance par rapport au COM déjà perceptible en 2012 et accentué en 2013 et 2014 fait cependant courir le risque de perdre le terrain éditorial reconquis depuis deux ans. Les comptes d’ARTE en 2013 : une exécution sous contrainte. La participation de l’entreprise au redressement des finances publiques s’est traduite par un écart de - 13,7 M€ de la contribution à l’audiovisuel public en 2013 par rapport à l’objectif initialement fixé par le Contrat d’Objectifs et de Moyens 2012-2016. Ainsi, en 2013 :
 
@@ -1386,12 +1337,10 @@ ARTE est parvenue à ces résultats en investissant prioritairement dans les pro
 - les productions d’œuvres européennes de fiction, cinéma, documentaire et spectacle d’un montant de 81,61 M€ sont en recul de près de - 3 % par rapport à 2012, mais restent au-dessus de l’objectif fixé pour 2012, 1ère année du COM (77M€). ARTE France s’est efforcée d’optimiser ses ressources et charges (économies sur les charges de diffusion et stricte maîtrise des charges courantes, développement des recettes propres). La mobilisation du fonds de roulement net disponible (report à nouveau) pour assurer la trajectoire d’investissements directs dans les programmes prévu s’est élevée in fine à 0,5 M€. La contribution à l’audiovisuel public allouée à ARTE France en 2013 s’établit à 262,6 M€ HT (268,12 M€ TTC), soit une stabilité par rapport au financement 2012 (262,6 M€ HT). A l’instar de 2013, le budget 2014 d’ARTE France prévoit une mobilisation du fonds de roulement net disponible – à hauteur de 4 M€ - pour assurer la stabilité du niveau d’investissements dans les programmes. Au total, la société affiche au titre de l’exercice 2013 un résultat budgétaire équilibré après prélèvement sur le fonds de roulement de 0,5M€ et un résultat comptable de 1,28M€ après impôts, lié aux mécanismes de comptabilisation des programmes, auquel s’ajoute 0,65M€ de reprise de la provision constituée pour charges de réaménagement des fréquences. La société s’est efforcée, en cours d’année, pour maintenir la trajectoire des investissements programmes et limiter la mobilisation du fonds de roulement de rechercher des économies sur la partie hors programmes – qui ne sont pas susceptibles d’être retrouvées chaque année, en particulier sur les charges de diffusion. Elle y est parvenue et a également développé ses capacités de mobilisation de ressources propres. Ainsi, les recettes commerciales ont été supérieures de + 16 % par rapport au budget 2013 et de + 46% par rapport aux réalisations 2012, résultat d’autant plus remarquable dans un contexte de crise du marché des éditions de biens culturels. Les coûts de structure restent maîtrisés (- 0,37 M€ par rapport aux prévisions), tout comme les coûts de personnel (- 0,55 M€). La maîtrise de ces charges, associée à l’augmentation des ressources propres, a permis de diminuer le prélèvement sur le fonds de roulement par rapport aux prévisions initiales.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 61 -->
 
 La masse salariale s'élève à 23,1 M€ pour un effectif de 265 équivalents temps plein (ETP) en 2013 (moyenne pondérée) contre 261 ETP en 2012. Les comptes sociaux ne seront définitivement approuvés qu'en juin 2014. Ils sont fournis dans leur version provisoire. Est également présenté le tableau budgétaire.
 
 <!-- p. 67 -->
-<!-- entete-page: PROGRAMME 843 -->
 
 # Radio France
 
@@ -1409,7 +1358,6 @@ La masse salariale s'élève à 23,1 M€ pour un effectif de 265 équivalents t
 <!-- /sommaire -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Radio France Programme n° 843 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1444,7 +1392,6 @@ Conformément aux dispositions de l'article 53 de la loi n° 86-1067 du 30 septe
 - la maîtrise de l’emploi et de la masse salariale, et l’optimisation de la gestion. En 2013, Radio France a confirmé sa capacité à proposer une offre radiophonique de service public dans un paysage radiophonique de plus en plus concurrentiel. Après l’année électorale ayant dynamisé les audiences en 2012, celles-ci retrouvent leur niveau antérieur, avec 25,8 % d’audience cumulée soit 13,5 millions d’auditeurs par jour, dont 300 000 nouveaux auditeurs. Radio France a par ailleurs poursuivi ses développements numériques, avec un volume croissant de programmes mis à disposition en podcasts (68 %) et un total de 9,8 M de podcasts téléchargés, soit une augmentation de 17,8 % sur l’année permettant à Radio France de se maintenir au rang de premier groupe radiophonique en écoute différée. La situation financière de Radio France demeure maîtrisée en 2013. La part des charges de personnel dans les charges d'exploitation est maintenue à un niveau conforme aux objectifs. La part des ressources propres dans les ressources totales, en baisse continue depuis 2009, demeure cependant au-dessus des objectifs assignés. Enfin, les travaux du chantier de réhabilitation (engagé en juin 2009) ont atteint en 2013 la fin de la phase 2, avec la fin des travaux du Studio 104 et l’engagement de ceux de l’Auditorium. La fin du chantier est aujourd’hui prévue pour juillet 2017, soit environ un an de retard par rapport aux prévisions du COM. La réouverture au public de la Maison de Radio France, devenue un lieu pluridisciplinaire axé sur la transmission, est prévue pour novembre 2014. Note : la clôture des comptes de Radio France n'est pas effective. Ces éléments n’ont pas encore été présentés ni approuvés par les organes sociaux de Radio France, et doivent donc être considérés comme provisoires.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 843 Radio France 69 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1471,7 +1418,6 @@ Conformément aux dispositions de l'article 53 de la loi n° 86-1067 du 30 septe
 ### INDICATEUR 3.3 Part des ressources propres dans les ressources totales
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1518,7 +1464,6 @@ Mode de calcul : La méthodologie de calcul du volume d’heures produites et di
 Radio France est aujourd'hui un acteur de service public de premier plan pour la vie musicale et culturelle française. Avec plus de 14 millions d’auditeurs chaque jour sur ses antennes, Radio France est le premier prescripteur de musique en France. Les actions en faveur de la musique seront poursuivies. Les chaînes seront impliquées en constituant des espaces de culture et de débat, en soutenant la création musicale et les nouveaux talents ainsi que la fiction radiophonique. Les formations musicales, en lien avec France Musique, renforceront leur rôle pédagogique et veilleront à élargir leurs publics. Elles disposeront d'un auditorium dans la Maison de Radio France rénovée, qui sera progressivement mis en service d’ici à la fin de l’année 2014.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 71 -->
 
 ### Diversité de la programmation musicale
 
@@ -1549,7 +1494,6 @@ En 2013, Radio France a poursuivi la mise en place d’une offre de musique en l
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Commentaires techniques
 
@@ -1606,7 +1550,6 @@ Source des données : Médiamétrie e-stat, Radio France, COM 2010-2014.
 Mode de calcul : Le nombre de téléchargements comptabilise le nombre de fois où l’appel à un téléchargement d’une émission en podcast a été mesuré par Médiamétrie e-stat. Les anciens chiffres de podcasts provenaient de TV radio, alors que Radio France se base désormais sur les chiffres d’eStat, exprimés en moyenne mensuelle. La mesure des podcasts par Médiamétrie eStat a commencé en novembre 2009. Compte tenu des incertitudes sur les modes de consommation en 2015, la cible ne peut pas être définie.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 73 -->
 
 ### INDICATEUR 2.3 : Fréquentation des concerts des formations musicales
 
@@ -1631,7 +1574,6 @@ Mode de calcul : La fréquentation des concerts des formations musicales constit
 Après une année électorale qui a porté l’audience de la radio, le média retrouve son niveau antérieur avec une audience cumulée de 81.7 %, gagnant 300 000 auditeurs par rapport à 2012. Avec 25.8 % d’audience cumulée, Radio France rassemble chaque jour 13.5 millions d’auditeurs. La part d’audience du groupe à 23.1% est la meilleure après le record de l’an dernier (23.5 %). France Inter termine l’année avec un score de 10 % et France Info atteint une audience cumulée de 8.1 %, confrontée à des pratiques, en matière d’information, en constante évolution. France Bleu, avec une audience cumulée de 7.6 %, progresse pour la deuxième année consécutive et  confirme sa place de radio de proximité. La place singulière de France Culture au sein du paysage radiophonique attire de nouveaux publics avec désormais 9,1 % d’audience cumulée sur 3 semaines, et 2 points d’audience cumulée sur un jour moyen. Enfin, France Musique atteint en 2013 l’objectif fixé dans le PAP, avec 10,9 % d’audience cumulée sur 3 semaines en 2013, démontrant sa capacité à fidéliser son public. Les résultats d’audience du Mouv’, qui sont stables par rapport à 2012, sont toujours très en deçà de l’objectif de 0,8 % d’audience cumulée du PAP 2013, avec un réalisé de 0,4 %. Toutefois, la nouvelle grille du Mouv’ lancée en janvier 2014, avec une programmation musicale qui atteint 70% du temps d’antenne, devrait permettre de tendre vers l’objectif de 1 % d’audience cumulée en 2015. Globalement, pour l’ensemble des antennes de Radio France, l’audience nationale cumulée sur un jour moyen s’établit en 2013 à 25,6%, soit légèrement en dessous de la cible du PAP 2013 (26%).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 L’audience cumulée des 35-49 ans et celle des 13-34 ans baissent légèrement, et dans les mêmes proportions (-2 points) en 2013. Radio France note cependant que la sous-représentation des jeunes est également constatée sur les stations privées généralistes, l’écoute de la radio par les jeunes étant concentrée sur les stations musicales. Pour s’adapter au public jeune et aux nouveaux usages de la radio (30% des jeunes de 13 à 25 ans écoutent la radio sur un Smartphone), Radio France a largement investi le champ du numérique, en rénovant ses sites, et en développant ses applications (cf. indicateur suivant) Nombre de podcasts téléchargés Radio France s'est engagée à intégrer au mieux les nouveaux modes de consommation des émissions radiophoniques dans son offre de service public, notamment pour fidéliser un auditoire plus jeune. Le nombre de téléchargements a augmenté de 17,8 % en un an et dépasse largement la cible fixée. Cette augmentation est corrélée à la croissance de la part du volume horaire de programmes hebdomadaires mis à disposition en podcast, qui continue également sa progression en 2013 (cf. indicateur 1.3). Il atteint en 2013 un niveau de 9,8M environ de podcast téléchargés, en conformité avec son COM 2010-2014 qui fixe à Radio France un objectif de maintien au rang de premier groupe radiophonique en audience en différé. France Inter, en particulier, est la radio la plus podcastée de France et creuse largement l’écart avec près de 5 millions de téléchargements. France Culture réalise également une très bonne performance, avec près de 3.5 millions de téléchargements de podcasts. Enfin, France Info, le Mouv’, France Musique et France Bleu sont également en hausse avec respectivement +7 %, +10 %, +8 % et +10 % lors des derniers sondages Médiamétrie. La fixation d'une cible en 2015 demeure difficile, compte tenu de l'évolution rapide des modes de consommation.
 
@@ -1665,7 +1607,6 @@ Mode de calcul : Les charges salariales totales, comprenant personnels permanent
 Ces données s'entendent hors stagiaires et contrats de formation en alternance, hors intégration de cachetiers et pigistes et hors nouveaux collaborateurs refacturés à des tiers. La méthodologie de calcul des ETP CDD est identique à celle du COM 2010 - 2014.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 75 -->
 
 Sources des données : Radio France rapports d’exécution du COM 2010-2014.
 
@@ -1712,7 +1653,6 @@ Les charges de personnel ont progressé de 0,8 % entre 2012 et 2013 alors que su
 Le volume d'heures produites et diffusées rapporté au total des effectifs permanents s'établit à 59,2 heures par ETP en 2013, en léger retrait par rapport à 2012. L'augmentation de 23,7 ETP, principalement liée à l'ouverture de la station France Bleu Saint-Etienne Loire en cours d'année 2013, n'a pas intégralement été compensée par le volume d’heures produit par la station, d’autant que 2012 était une année bissextile et comportait donc une journée supplémentaire de production par rapport à l’année 2013 et que les stations France Bleu ont davantage utilisé les programmes du réseau national en 2013 qu'en 2012.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### Analyse du résultat de l’indicateur 3.3
 
@@ -1723,7 +1663,6 @@ La part des ressources propres dans les ressources totales s'élève à 8,4 % en
 La situation financière de Radio France demeure saine et bien maîtrisée en 2013, avec des indicateurs de performance conformes aux cibles fixées, traduisant la volonté claire de l’entreprise de développer la part de ses recettes propres et de maîtriser ses différents postes de charges, en particulier sa masse salariale.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 77 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1758,7 +1697,6 @@ La situation financière de Radio France demeure saine et bien maîtrisée en 20
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1785,7 +1723,6 @@ La situation financière de Radio France demeure saine et bien maîtrisée en 20
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 79 -->
 
 <!-- tableau id=p079-t236 pages=79 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1803,7 +1740,6 @@ La situation financière de Radio France demeure saine et bien maîtrisée en 20
 (*) y.c. FDC et ADP
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1824,7 +1760,6 @@ La situation financière de Radio France demeure saine et bien maîtrisée en 20
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 81 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -1850,7 +1785,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1883,7 +1817,6 @@ La dotation allouée à Radio France a été réduite de 6,25 M€ HT par rappor
 Il n’y a pas de réserve de précaution sur ce programme qui ne comporte qu’une action, “Radio France”.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 83 -->
 
 <!-- tableau id=p083-t170 pages=83 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1919,14 +1852,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’exécution du programme s’effectuant en AE=CP, aucun reste à payer n’est à relever au 31/12/2013.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 85 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1960,7 +1891,6 @@ Après une année électorale qui a porté l’audience  de la radio, le média 
 L’année 2013 a conforté l’engagement de Radio France dans l’accompagnement des nouveaux usages de la Radio en rendant accessible la radio sur des supports très prisés par les jeunes générations (développement des applications, sites Internet, accès à la radio via Smartphone etc.). Les audiences de l’année 2013 sur  les nouveaux supports numériques ont nettement progressé, avec une moyenne annuelle de 3,3 millions de visiteurs uniques, par mois, sur l’ensemble des sites de Radio France – sites qui ont par ailleurs été renouvelés. En 2013, la stratégie de développement a reposé sur trois axes :
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Intégrer les nouvelles dimensions de la radio au cœur de tous les nouveaux projets techniques et éditoriaux, avec la mise en place d’une chaîne de production et d’édition de données textes et visuelles de qualité ; la production de versions vidéos (différé ou simulcast) des programmes de flux ;
 
@@ -1991,7 +1921,6 @@ Innover sur les formats, les offres et les productions : en 2013, Radio France a
 - L'écoute de rattrapage représente près d'un million de sessions d'écoute par mois pour France Culture. Les comptes de Radio France en 2013 : un exercice marqué par la contribution de Radio France au plan de retour à l’équilibre des finances publiques et à un effort accru de maîtrise de ses charges. Note : les éléments donnés ici sont issus des projets de comptes et rapport de gestion 2013. A la date d’élaboration du RAP 2013, ces éléments n’ont pas encore été présentés ni approuvés par les organes sociaux de Radio France. Ils doivent donc être considérés comme provisoires. En 2013, les concours publics versés à Radio France se sont élevés à 605,5 M€ HT (618,2 M€ TTC), décomposés en une dotation de fonctionnement de 574,4 M€ HT et en une dotation d’investissement de 31,1 M€ HT.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 87 -->
 
 La LFI 2013 prévoyait une ressource publique issue du présent programme de 611,7 M€ HT (624,6 M€ TTC). Elle se décomposait en 582,6 M€ HT pour le fonctionnement et 29,1 M€ HT pour l’équipement (à savoir le financement de la réhabilitation de la Maison de Radio France), contre 614,8 M€ HT (627,7 M€ TTC) en 2012, soit une diminution de 0,5 %. L’écart de -25,1 M€ HT par rapport au niveau inscrit dans le COM pour 2013 s'explique par la contribution de Radio France au retour à l’équilibre des finances publiques. La somme effectivement versée à Radio France a finalement été inférieure de 6,3 M€ HT au montant prévu en LFI 2013. En effet, la LFR du 29 décembre 2013 a opéré une diminution de 6,3 M€ HT, dont -3,0 M€ portant intégralement sur le fonctionnement au titre de la reprise d’une provision pour négociations salariales qui n’ont finalement pas abouti en 2013, et - 3,3 M€ au titre de la neutralisation des effets du Crédit d’Impôt Compétitivité Emploi qui se retrouve en minoration de charges. En outre, Radio France et l’État ont convenu, en fin d'année 2013, de requalifier 2,0 M€ HT de subvention de fonctionnement en subvention d’investissement compte tenu des besoins de financement liés au chantier de la réhabilitation. Radio France présente un résultat d’exploitation négatif. D’un montant de -1,2 M€ (après réintégration dans les produits d’exploitation des subventions d’investissement virées au compte de résultat, dont le montant s'élève à 5,9 M€), celui-ci est en diminution par rapport à 2012 (- 7,5 M€), ce qui s'explique par :
 
@@ -2002,7 +1931,6 @@ La LFI 2013 prévoyait une ressource publique issue du présent programme de 611
 - une augmentation de 2,3 M€ des dotations aux amortissements et aux provisions, nettes des reprises de provisions et des subventions d’investissement virées au compte de résultat. En effet, les dotations sont en hausse de 10,7 M€, portant exclusivement sur les provisions, notamment sur la provision pour indemnités de départ en retraite et sur les provisions pour dépréciation d’actif circulant (comptabilisées dans le cadre de litiges passés perdus en appel en 2013 et faisant l’objet de pourvoi en Cassation), financées majoritairement par des reprises de provisions. Les reprises et subventions d’investissement virées au compte de résultat connaissent, pour leur part, une hausse de 8,4 M€ par rapport à 2012, portant pour 8,9 M€ sur les reprises de provisions (cf. supra). Le résultat financier 2013 s’élève à 1,9 M€, en légère baisse par rapport à 2012 (- 0,1 M€). Le résultat exceptionnel (déduction faite des subventions virées au compte de résultat réintégrées dans les produits d’exploitation) s’élève à -3,3 M€, en raison principalement de la comptabilisation de dépréciation accélérée des immobilisations qui seront détruites dans le cadre du chantier de réhabilitation. Après prise en compte du Crédit d’Impôt Compétitivité Emploi, qui s’élève à -3,5 M€, l’entreprise dégage sur l’exercice un résultat net de 0,9 M€. La trésorerie nette au 31 décembre 2013 s'établit à 23,8 M€ contre 61,8 M€ au 31 décembre 2012, soit une diminution de 38,1 M€ imputable aux décaissements intervenus dans la cadre du chantier de réhabilitation.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p088-t144 pages=88 -->
 - **Titre** : Les principales données financières issues du projet de comptes 2013 sont présentées ci-après :
@@ -2039,7 +1967,6 @@ La LFI 2013 prévoyait une ressource publique issue du présent programme de 611
 Les investissements hors réhabilitation se sont élevés à 18,8 M€ en 2013.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 89 -->
 
 <!-- tableau id=p089-t151 pages=89 -->
 - **Titre** : S’agissant du financement de l’investissement nécessaire à la réhabilitation de la Maison de la radio, le tableau ci-dessous présente les réalisés 2011 à 2013 :
@@ -2060,7 +1987,6 @@ Les investissements hors réhabilitation se sont élevés à 18,8 M€ en 2013.
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PROGRAMME 844 -->
 
 # Contribution au financement de l’action audiovisuelle extérieure
 
@@ -2077,7 +2003,6 @@ Les investissements hors réhabilitation se sont élevés à 18,8 M€ en 2013.
 <!-- /sommaire -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2090,7 +2015,6 @@ Les investissements hors réhabilitation se sont élevés à 18,8 M€ en 2013.
 Le programme 844 “ Contribution au financement de l’action audiovisuelle extérieure ” retrace les crédits issus du compte de concours financiers “ Avances à l’audiovisuel public ” alloués à France Médias Monde (FMM). Ces crédits en faveur de FMM sont complétés par ceux du programme 115 “ Action audiovisuelle extérieure ” de la mission “ Médias, livre et industries culturelles ”. La mesure de la performance concernant France Médias Monde est traitée au sein du RAP du programme 115. La société France Médias Monde, qui est la nouvelle dénomination de la société en charge de l’audiovisuel extérieur (anciennement société “ Audiovisuel Extérieur de la France ”, AEF), est une société nationale de programme conformément au IV de l’article 44 de la loi n°86-1067 du 30 septembre 1986 relative à la liberté de communication, dont la mission est de “ contribuer à la diffusion et à la promotion de la langue française, des cultures française et francophone, ainsi qu’au rayonnement de la France dans le monde, notamment par la programmation et la diffusion d’émissions de télévision et de radio ou de services de communication au public en ligne relatifs à l’actualité française, francophone, européenne et internationale ”. Le cahier des charges de la société en charge de l’audiovisuel extérieur de la France, pris pour application de l’article 48 de la loi n°86-1067 du 30 septembre 1986 relative à la liberté de communication, a été publié par le décret n° 2014-60 en date du 27 janvier 2014. TV5 Monde est une chaîne multilatérale francophone basée à Paris, associant les radiodiffuseurs publics de la France, de la Belgique, de la Suisse, du Canada et du Québec. Sa mission, définie dans sa “ Charte ”, consiste à servir de vitrine à l’ensemble de la Francophonie, à promouvoir la diversité culturelle, à refléter sa dimension multilatérale, à favoriser les échanges de programmes entre les pays francophones et l’exportation internationale de programmes francophones, à être un lieu de coopération entre les radiodiffuseurs partenaires, et veiller à refléter leurs programmes, ainsi qu’à favoriser l’expression de la créativité audiovisuelle et cinématographique francophone. Elle diffuse ses programmes par câble ou satellite dans plus de 200 pays et territoires dans le Monde, représentant plus de 243 millions de foyers : TV5 Monde constitue ainsi l’un des 3 plus grands réseaux mondiaux de télévision, aux côtés de MTV et de CNN. Née d’une volonté commune franco-marocaine, Médi1 (Radio Méditerranée Internationale) est détenue à 51 % par les partenaires marocains (à 25,5 % par la Banque marocaine du commerce extérieur et à 25,5 % par le SFG) et à 49 % par la France, par l’intermédiaire de la Compagnie internationale de radio et télévision (CIRT). Cette radio bilingue franco-marocaine diffuse au Maroc et en Algérie des programmes d’information et de divertissement. Fin 2013, la plupart des grandes étapes de la réforme de l’audiovisuel extérieur ont été réalisées. À la suite de la fusion juridique de l'AEF, France 24 et RFI (et sa filiale Monte Carlo Doualiya), le 13 février 2012, et dans le cadre des prérogatives du rapport de la mission d’évaluation de la fusion confiée à M. Jean-Paul Cluzel le 5 juin 2012, la société a décidé d’abandonner le projet de fusion des rédactions afin de bénéficier de la richesse éditoriale spécifique à chaque antenne et de leur complémentarité. C’est donc dans le cadre d’une entité unique mais dotée de rédactions autonomes que la mise en place de synergies au sein du groupe, concentrée sur les fonctions support, a permis de gagner en efficacité et de limiter les frais généraux. Le regroupement des équipes de RFI et de France 24 dans les mêmes locaux a également été achevé en février 2013. Par ailleurs, France Télévisions est redevenu le premier actionnaire de TV5 Monde le 23 mai 2013. Enfin, afin de marquer la transformation en cours dans la société en charge de l’audiovisuel extérieur, celle-ci a changé de dénomination sociale le 27 juin 2013 et s’intitule désormais France Médias Monde (FMM).
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2013 Contribution au financement de l’action audiovisuelle extérieure RAPPORT ANNUEL DE PERFORMANCES Programme n° 844 93 -->
 
 Par ailleurs, en 2013, FMM a élaboré son premier contrat d’objectifs et de moyens (COM) pour la période 2013-2015. Ce COM, signé le 9 avril 2014, permettra de :
 
@@ -2111,7 +2035,6 @@ Par ailleurs, en 2013, FMM a élaboré son premier contrat d’objectifs et de m
 - le renforcement de ses partenariats avec les autres sociétés de l’audiovisuel public, plus particulièrement avec France Télévisions et France Médias Monde. L’activité de TV5 Monde a également été marqué par la modernisation de son dispositif de production et de diffusion qui permet à présent une diffusion en HD des programmes de la chaîne.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2144,7 +2067,6 @@ Par ailleurs, en 2013, FMM a élaboré son premier contrat d’objectifs et de m
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 844 Contribution au financement de l’action audiovisuelle extérieure 95 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2171,7 +2093,6 @@ Par ailleurs, en 2013, FMM a élaboré son premier contrat d’objectifs et de m
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p096-t236 pages=96 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2189,7 +2110,6 @@ Par ailleurs, en 2013, FMM a élaboré son premier contrat d’objectifs et de m
 (*) y.c. FDC et ADP
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 844 Contribution au financement de l’action audiovisuelle extérieure 97 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2204,7 +2124,6 @@ Par ailleurs, en 2013, FMM a élaboré son premier contrat d’objectifs et de m
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2225,7 +2144,6 @@ Par ailleurs, en 2013, FMM a élaboré son premier contrat d’objectifs et de m
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2013 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 99 -->
 
 <!-- tableau id=p099-t170 pages=99 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2261,7 +2179,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2289,7 +2206,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 La relance de l’audiovisuel extérieur de la France entamé durant l’été 2012 s’est traduit par une réorientation de la stratégie de l’audiovisuel extérieur de la France autour de la réaffirmation de l’identité des médias et de l’abandon de la fusion de leurs rédactions et par la nomination d’une nouvelle direction. L’exercice 2013 fut, pour France Médias Monde, une année de consolidation de ces changements autour des actions suivantes : L’élaboration d’un contrat d’objectifs et de moyens Le plan stratégique (Printemps 2013), élaboré dans le cadre d’une démarche participative et interactive ouverte à l’ensemble du personnel de l’entreprise, a servi de base à l’élaboration du contrat d’objectifs et de moyens (COM) 2013 – 2015. Ce COM, après avoir reçu un avis favorable des différentes commissions parlementaires concernées et du CSA, a été approuvé par le conseil d’administration de France Médias Monde du 30 janvier 2014 et signé le 9 avril 2014 . Ce contrat d’objectifs et de moyens doit notamment permettre à FMM de consolider la couverture mondiale de France 24 , de continuer à adapter le programme de RFI et de MCD aux publics ciblés, notamment par les langues de diffusion, de renforcer la diffusion sur tous les supports numériques et d’approfondir les synergies, tant en interne qu’avec les autres acteurs de l’audiovisuel extérieur. L’achèvement du regroupement des équipes de FMM Le regroupement des équipes de RFI, de MCD et de France 24 dans les mêmes locaux s’est achevé fin février 2013. RFI, MCD et l’ensemble des fonctions supports sont désormais installées dans le nouvel immeuble contigu et ouvert sur France 24 et occupent une surface de 14 500 m2 avec 14 studios/régies et 5 studios de post-production. France Médias Monde bénéficie ainsi d’un outil de production moderne, capable de faire face aux développements qui lui sont imposés par des marchés de plus en plus compétitifs. Les aménagements et l’optimisation des implantations devront néanmoins se poursuivre, tout particulièrement pour France 24 en raison de l’obsolescence de ses équipements après 7 ans d’activité et de leur nécessaire migration en haute définition.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2013 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 101 -->
 
 Le renouvellement de l’offre de programmes Les grilles et les contenus des trois antennes de France Médias Monde ont été modifiés et rénovés (en mai pour RFI, en novembre pour Monte Carlo Doualiya et en décembre pour France 24). L’habillage de France 24 a été renouvelé en décembre 2013, ceux de RFI et de MCD seront renouvelés en mars 2014. Chaque antenne a vu ses supports multimédias renouvelés. MCD, France 24 et RFI ont bénéficié d’une refonte de leurs sites internet respectivement en septembre, décembre 2013 et février 2014. La consolidation de la politique de distribution et de diffusion des différents médias À travers, la signature de nouveaux accords de distribution en Inde et au Royaume-Uni notamment, 50 millions de foyers supplémentaires peuvent recevoir France 24 fin 2013. La mise en œuvre d’une nouvelle organisation de l’entreprise France Médias Monde a poursuivi la mise en œuvre d’une nouvelle organisation de l’entreprise dans le cadre notamment de l’abandon de la fusion des rédactions et de la mutualisation des fonctions supports ainsi que la remise en place de procédures et outils de gestion opérationnels. La restauration d’un climat de confiance avec les salariés et la normalisation des relations sociales Après plusieurs années de tension, marquées par une forte incertitude organisationnelle et deux plans de départs volontaires, le dialogue social à l’intérieur de France Médias Monde a été relancé en 2013 et laisse espérer une mise en œuvre de l’harmonisation sociale dans un climat apaisé et constructif en 2014. FMM a lancé, début 2013, les négociations devant conduire à la fusion des instances représentatives du personnel, condition préalable à la bonne marche des négociations concernant l’harmonisation salariale selon la société. Fin 2013, le regroupement des instances représentatives du personnel avec désormais un seul comité d’entreprise et un seul CHSCT s’est achevé permettant ainsi de lancer les négociations relatives à l’harmonisation sociale au premier semestre 2014. Le rattachement capitalistique de TV5 Monde à France Télévisions France Télévisions est redevenu le premier actionnaire de TV5 Monde avec 49 % du capital de la chaîne à la suite de la cession de 36,4 % du capital de la société TV5 Monde, par FMM, à la société France Télévisions, pour un montant de 0,45 M€, le 23 mai 2013. France Médias Monde reste partenaire et actionnaire à hauteur de 12,6 % de la chaîne francophone. Le changement de dénomination sociale Afin de symboliser la nouvelle stratégie de l’entreprise et dans le but de se doter d’une appellation plus adaptée au marché, la société “ Audiovisuel extérieur de la France ” a changé de dénomination pour s’appeler désormais “ France Médias Monde ” par décision de l’Assemblée générale extraordinaire du 27 juin 2013. 2. LES COMPTES EN 2013 :
 
@@ -2298,17 +2214,14 @@ Le renouvellement de l’offre de programmes Les grilles et les contenus des tro
 Sur le plan financier, France Médias Monde a réalisé en 2013 un résultat net à l’équilibre.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Contribution au financement de l’action audiovisuelle extérieure Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Les produits d’exploitation de France Médias Monde sont en recul de 0,5 M€ par rapport à 2012 et atteignent 248,1 M€. La subvention publique 2013 allouée à France Médias Monde est de 238,0 M€ en progression de 0,5 M€. Dans le cadre de la loi de finance rectificative pour 2013, la dotation publique allouée à France Médias Monde, prévue en LFI à 238,7 M€, a été réduite de 0,7 M€ afin de neutraliser l'effet du crédit d'impôt compétitivité emploi. En 2013,les ressources propres de France Médias Monde sont en recul de 2,6 M€ (-24,4%) par rapport à 2012. Elles atteignent 8,1 M€. Le principal facteur de cette forte baisse provient de la chute des recettes issues de la commercialisation des espaces publicitaires de France 24 (-66,6%). Une partie de cette baisse était attendue du fait de la fin du mécanisme de chiffre d’affaires publicitaires minimum garanti par France Télévisions Publicité (FTP) dont a bénéficié France 24 en 2011 et 2012. En effet, les chiffres d’affaires effectivement réalisés par FTP au cours de ces deux années étaient largement en deça des minimums garantis offerts à France Médias Monde. En 2012, le chiffre d'affaires réel net chaîne de France 24 était de 2,3 M€ pour un minimum garantie de 3,9 M€ . Toutefois, les performances de la régie publicitaire de France Télévisions se sont avérées inférieures aux prévisions. En effet, le chiffre d'affaires net chaîne issues de la commercialisation des espaces publcitaires de France 24 s'élèvent à 1,6 M€ en 2013 ce qui correspond à un écart de 1,1 M€ par rapport au budget prévisionnel 2013 de France Médias Monde (2,7 M€). Par ailleurs, les autres ressources propres de la chaîne sont en recul de 0,4 M€ en raison de la perte des subventions européennes (0,9 M€)  attachées au contrat Euranet Les autres produits d'exploitation sont en revanche en  forte hausse et atteignent 2,1 M€ en 2013. Cette augmentation de 1,6 M€ correspond au changement de méthode de financement de l'investissement. En 2013, les charges d’exploitation s’élèvent à 247,6 M€, en augmentation de 3,9 M€ par rapport à 2012. Les principaux facteurs d’évolution entre 2012 et 2013 sont les suivants : une augmentation du coût des grilles de programme dans le cadre du renforcement des grilles et contenus des différentes antennes ; une augmentation des coûts de distribution et de diffusion avec notamment le développement de la distribution de France 24 : développement en Inde et sur la côte ouest des Etats-Unis, renforcement au Royaume-Uni avec le contrat Virgin, reconduction du contrat sur la TNT en Italie, etc. ; la relance du développement des nouveaux médias. Les charges de personnel, hors éléments exceptionnels couverts par des reprises de provision (*), se sont élevées en 2013 à 126,8 M€  en augmentation de 2,1 M€ (+ 1,7 %)  par rapport à 2012, en ligne avec la projection 2013. La hausse de la masse salariale s’explique principalement par l’effet glissement vieillissement technicité, l’impact des négociations annuelles obligatoires et les embauches liées à la mise en œuvre des nouvelles grilles de programme (hausse de 9 ETP permanents). Cette hausse est en partie compensée par l’effet en année pleine sur 2013 des économies réalisées grâce aux nombreux départs dans le cadre du plan de départ volontaire mis en place après la fusion juridique.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2013 Contribution au financement de l’action audiovisuelle extérieure JUSTIFICATION AU PREMIER EURO Programme n° 844 103 -->
 
 (*) Éléments exceptionnels impactant les comptes 64 au moment du décaissement des charges, mais sans impact sur le résultat, car compensés par des reprises de provision (compte comptable 78), les charges en question ayant été provisionnées sur les années antérieures. (exemple : traitement des coûts du plan de départ volontaire post fusion).
 
 <!-- p. 105 -->
-<!-- entete-page: PROGRAMME 845 -->
 
 # Institut national de l’audiovisuel
 
@@ -2326,7 +2239,6 @@ Les produits d’exploitation de France Médias Monde sont en recul de 0,5 M€ 
 <!-- /sommaire -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Institut national de l’audiovisuel Programme n° 845 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2339,7 +2251,6 @@ Les produits d’exploitation de France Médias Monde sont en recul de 0,5 M€ 
 Comme en dispose l’article 49 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, l’Institut national de l’audiovisuel (INA) est chargé de conserver et de mettre en valeur le patrimoine audiovisuel national. Ses trois principales missions sont précisées par son cahier des charges consolidé par décret du 21 mars 2007 : 1. la conservation du patrimoine audiovisuel national, à savoir : - assurer la collecte des programmes audiovisuels ; - préserver et restaurer les fonds ; - offrir des services documentaires renouvelés et efficaces ; - renforcer l’accessibilité aux images et aux sons dans l’environnement Internet. 2. l’exploitation et la mise à disposition de ce patrimoine, à savoir : - développer l’exploitation commerciale des fonds ; - valoriser les archives à des fins scientifiques, éducatives et culturelles. 3. l’accompagnement des évolutions du secteur audiovisuel à travers ses activités de recherche, de production et de formation, à savoir : - renforcer la convergence des activités de recherche et expérimentation vers la mission patrimoniale ; - accroître le caractère innovant de la production de créations et de recherches ; - orienter la formation professionnelle vers les technologies numériques. Depuis le 1er janvier 1995, le fonds initial de l’INA s’est enrichi des programmes des chaînes nationales de télévision privée et publique et des réseaux nationaux de programmes radiophoniques collectés au titre du dépôt légal de la radio et de la télévision, créé par la loi du 20 juin 1992. Par ailleurs, en vertu de la loi du 1er août 2006, dite loi DADVSI, portant modification des dispositions du Code du Patrimoine, le dépôt légal du web a été confié “ aux organismes dépositaires ”, chargés de procéder à la collecte  “ des signes, signaux, écrits, images, sons ou messages de toute nature ”. Ainsi, l’INA a été désigné comme l'un des responsables du dépôt légal, qu’il gère pour le compte de l’État. En application de l’article 53-I de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, l’État et l’INA ont signé le 29 juillet 2010 un troisième contrat d’objectifs et de moyens (COM), pour la période 2010-2014. L'année 2012 constitue donc la troisième année d'exécution du COM 2010-2014. Celui-ci définit dans un cadre prospectif et pluriannuel la stratégie de développement de l’Institut, les améliorations de gestion à mettre en œuvre, et les moyens afférents permettant d’y parvenir. En 2013, l'INA s'est attaché à poursuivre les objectifs fixés par le COM, à savoir : - la sauvegarde du patrimoine audiovisuel et l’enrichissement des collections ; - le développement de l’exploitation des fonds, les services aux professionnels et l'offre grand public ; - la constitution et la diffusion de nouveaux savoirs et compétences, notamment à destination du monde éducatif ; - l'amélioration de l’efficacité et la qualité de la gestion.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 845 Institut national de l’audiovisuel 107 -->
 
 Ces priorités sont ici regroupées en trois objectifs. En ce qui concerne la conservation et la valorisation du patrimoine audiovisuel, l'INA avance de façon satisfaisante dans le projet de sauvegarde numérique (PSN) intégrale des fonds menacés, initié en 1999 et qui doit durer jusqu’en 2015. Selon les dernières estimations, 86 % des fonds de l'INA menacés de dégradation ont déjà été numérisés. L’effort de mise à disposition des fonds auprès du grand public se poursuit également, avec une progression du volume horaire mis en ligne sur le site ina.fr supérieure aux prévisions. S'agissant de la valorisation des savoirs et des compétences, l'INA a poursuivi la refonte de son catalogue d’offre de formation professionnelle, menée depuis 2011 et a lancé deux nouvelles formations longues (chef de projet multimedia, technicien supérieur en informatique audiovisuel) et une nouvelle filière( management des équipes à l’ère du numérique). Toutefois, les effets de la modernisation de son offre de formation ne se traduisent pas encore par une progression de ses ressources propres dans ce domaine. En matière de gestion, malgré l’augmentation de ses charges de personnel relative à la mise en œuvre du nouvel accord d’entreprise conclu fin 2012, l'INA a globalement maîtrisé l'évolution de ses charges en 2013 grâce à des redéploiements et des économies réalisés en cours d'exercice. En revanche, les ressources propres de l’INA connaissent une baisse de 2,7 % par rapport à 2012 mais reste supérieures aux niveaux de 2011 et 2010. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2362,7 +2273,6 @@ Ces priorités sont ici regroupées en trois objectifs. En ce qui concerne la co
 ### INDICATEUR 3.3 Part des ressources propres rapportées aux ressources totales
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Institut national de l’audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2403,7 +2313,6 @@ Source des données : INA, rapports d’exécution  du COM 2010-2014. Mode de ca
 En 2013, la mission de conservation et de valorisation du patrimoine se poursuit avec succès puisque tant la sauvegarde (indicateur 1.1.) que la mise à disposition pour le grand public (indicateur 1.2.) sont en avance par rapport aux rythmes prévus par le COM. Concernant la part de sauvegarde des fonds menacés de dégradation sauvegardée en numérique, l'objectif de l'année est dépassé puisque 86 % des fonds menacés de dégradation sont désormais sauvegardés pour un objectif initial de 83 %. Fin décembre 2013, les volumes cumulés sauvegardés représentent 88 894 heures pour le support film, 202 600 heures pour le support vidéo et 363 162 heures pour le support radio. Fin décembre 2013, le nombre d’heures de programmes audio et vidéo consultables par le grand public s’élevait à 40 473 heures. 3 788 heures supplémentaires ont été rendu accessibles au grand public par rapport à 2012. Le travail d’enrichissement du fonds disponible en ligne sur Ina.fr s’est traduit par un étoffement de l’offre VàD  (fictions et séries, documentaires, collections, animation), un élargissement et une diversification de l’offre audio et le lancement de web productions.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 845 Institut national de l’audiovisuel 109 -->
 
 ### OBJECTIF n° 2 : Constituer et transmettre les savoirs et les compétences
 
@@ -2455,7 +2364,6 @@ Mode de calcul : Coût du personnel permanent, rapporté à la somme des coûts 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Institut national de l’audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### INDICATEUR 3.2 : Frais généraux rapportés aux charges d’exploitation
 
@@ -2506,12 +2414,10 @@ Mode de calcul : recettes commerciales rapportées aux recettes totales (recette
 L’objectif n°3 “ Assurer la maîtrise de l’emploi et de la masse salariale et optimiser la gestion ” est atteint au regard des prévisions du PAP 2013. Le taux des charges de personnel sur les charges d’exploitation est de 57,1 % en 2013, en progression de 3,4 points par rapport à 2012. La progression des charges de personnel de 3,1M€ et par une baisse des charges d’exploitation de 2M€ par rapport à 2012 entraînent mécaniquement la progression du ratio. La progression de 4,6 % des charges de personnel (intermittents, personnel permanent et non permanent) est principalement liée à l’application du nouvel accord d’entreprise qui a entraîné une réévaluation de certaines fonctions et éléments variables pour 1,4 M€ et la progression des provisions pour congés payés et indemnités de départ et contentieux progressent pour 0,8 M€. Par ailleurs,  les négociations annuelles obligatoires des salaires ont participé à la progression des charges de personnel pour 1,2 M€ mais elle a été en partie compensée par l’effet des décalages de recrutement (0,6M€)  et par la baisse des charges liées aux comptes épargne temps (0,1M€).
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 845 Institut national de l’audiovisuel 111 -->
 
 Le rapport des frais généraux sur le total des charges d'exploitation est de 3,4 %, supérieur à l’objectif actualisé et au réalisé 2012 de 0,4 point. Cette augmentation s’explique d’une part, par la baisse de 2M€ des charges totales par rapport à 2012 qui implique une progression mécanique du ratio, d’autre part, par la progression des frais généraux de 0,4M€ correspondant à la hausse des charges d’énergie et des charges locatives. Enfin, la part du chiffre d’affaires commercial sur les ressources totales est de 31,8 %, en retrait de 1,1 points par rapport à 2012. Ce recul s’explique par la diminution du chiffre d’affaires commercial de l’INA de 3 %, soit une baisse de 1,1M€ par rapport à 2012. Le principal facteur de cette baisse est la difficulté rencontrée par l’activité de cessions d’archives dont le chiffre d’affaires est en retrait de 1,3M€ en 2013. En effet, la conjoncture économique difficile a fortement impacté les budgets des clients historiques de l’INA, consacrés à l’achat d’archives.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Institut national de l’audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2546,7 +2452,6 @@ Le rapport des frais généraux sur le total des charges d'exploitation est de 3
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 845 Institut national de l’audiovisuel 113 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2573,7 +2478,6 @@ Le rapport des frais généraux sur le total des charges d'exploitation est de 3
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Institut national de l’audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p114-t236 pages=114 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2591,7 +2495,6 @@ Le rapport des frais généraux sur le total des charges d'exploitation est de 3
 (*) y.c. FDC et ADP
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 845 Institut national de l’audiovisuel 115 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2612,7 +2515,6 @@ Le rapport des frais généraux sur le total des charges d'exploitation est de 3
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Institut national de l’audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -2638,7 +2540,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 117 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2671,7 +2572,6 @@ La dotation allouée à l’INA via le programme 845 a été réduite en LFR du 
 Il n’y a pas de réserve de précaution sur ce programme.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2788,14 +2688,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^91]: 91 772 789 91 772 789 0
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 119 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’exécution de ce programme s’effectuant en AE=CP, aucun reste à payer n’est à relever au 31/12/2013.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2829,7 +2727,6 @@ L’exécution de ce programme s’effectuant en AE=CP, aucun reste à payer n�
 - effectuant la sauvegarde et la numérisation d’archives audiovisuelles de la radio et de la télévision menacées de disparition du fait de leur dégradation (fonds RFO, fonds beta, fonds radiophoniques anciens...) dont la numérisation n'était pas prévue dans le cadre du PSN. Planifiée à l’horizon 2018, la numérisation des fonds RFO a débuté en juin 2013 à Saint-Pierre-et-Miquelon et se poursuit actuellement en Martinique ;
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 121 -->
 
 - numérisant des archives audiovisuelles du secteur privé, selon un modèle “ numérisation contre droits ”. Ce projet consiste en une prise de mandats d'exploitation d'archives audiovisuelles du secteur privé, l'INA prenant à sa charge l'investissement initial et conservant des revenus de l'exploitation des fonds pendant une durée déterminée. Une première tranche d'investissement (15,9 M€) représentant la numérisation de 221 000 heures, a été validée. Cette première tranche d'investissement est financée à hauteur d'1/3 par une subvention, 1/3 par prêt et 1/3 par autofinancement de l'INA, soit 5,3 M€ pour chaque part. Pour éviter le risque d’obsolescence des collections historiques et développer leur attractivité commerciale, l’INA a poursuivi en 2013 sa politique d’accueil de nouveaux fonds. L’année 2013 aura ainsi été marquée, entre autres, par la conclusion d’un mandat avec la Fédération française de football, et la signature d’un accord avec l’État Sud-Africain, portant sur la conservation et l’exploitation des enregistrements des procès des leaders de l’ANC en 1963-1964. En novembre 2013, l’INA a également noué un nouveau type d’accord commercial avec la Sonuma (archives de la RTBF), en mettant à sa disposition sa plate-forme technique de commercialisation Ina MEDIAPRO. Le développement de la conservation des archives a permis de poursuivre la valorisation du patrimoine :
 
@@ -2838,7 +2735,6 @@ L’exécution de ce programme s’effectuant en AE=CP, aucun reste à payer n�
 - pour le grand public, le site ina.fr propose plus de 40 000 heures d'archives de télévision et de radio, en progression de près de 3 800 heures par rapport à 2011. Grâce notamment à la nouvelle version d’Ina.fr lancée en mars 2013, l’audience du site est en nette progression (+20%), avec près de 3,5 millions de médias vus chaque mois en moyenne sur l’année 2013. Sur le plan de la production, l’INA a produit ou coproduit, en 2013, 54 documentaires représentant un volume horaire de 55 x 52’ pour de nombreux diffuseurs tant publics que privés. Au cours de cette même année, 44 documentaires produits ou coproduits par l’INA auront été diffusés sur une chaîne de télévision. Parmi ceux-ci, 77 % des diffusions auront été effectuées sur une chaîne “ historique ”. L’INA marque son choix de diversifier les canaux de diffusion de ses productions en s’adressant à tous les diffuseurs. Par ailleurs, 80 % des productions auront été diffusées en 2013 sur au moins deux écrans marquant les synergies entre productions, Ina.fr et Ina Éditions. Les négociations de la nouvelle convention cadre entre l’INA et Radio France se sont achevées sur un accord en novembre. La signature officielle de cette convention d’une durée de 5 ans s’est déroulée le 16 janvier 2014. Elle assure à l’INA la pérennité de 27 % du chiffre d’affaires de sa direction des collections, offre à Radio France des droits élargis aux archives et renforce le catalogue de l’INA. Dans le cadre des relations sociales, l'INA a mis en œuvre en 2013 le nouvel accord d’entreprise conclu fin 2012 avec les partenaires sociaux. L’INA veille à valoriser les qualifications et les compétences de ses collaborateurs et à maintenir la souplesse et la réactivité de son organisation interne. Dans le domaine de la formation, l'INA a poursuivi la refonte de son catalogue d’offre de formation professionnelle qui comprend à ce jour près de 500 stages dont 20 % de nouveautés. Deux nouvelles formations longues (chef de projet multimédias, technicien supérieur en informatique audiovisuel) et une nouvelle filière (management des équipes à l’ère du numérique) ont été créées. Par ailleurs, les diplômes Bac + 5 “ Ina sup ” dispensées à l’INA ont obtenu le grade de Master, attribué par le Ministère de l’enseignement supérieur et de la recherche. Afin de renforcer ses activités de formation en se rapprochant au plus près de ses clients, l’INA a inauguré en novembre 2013 un nouveau plateau de plus de 1000 m2 à Issy-les-Moulineaux, au cœur du quartier d’affaires “ Issy-Val de Seine ”. L’INA poursuit l’élaboration de son projet immobilier situé à Bry-sur-Marne, visant notamment à sécuriser la conservation des données.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 \2. LES COMPTES DE L’INA EN 2013 : malgré la conjoncture économique qui l’entoure, grâce à une saine gestion, l’INA affiche pour la seizième année consécutive un résultat positif. En préambule, il convient de souligner à la date de rédaction du présent rapport, les comptes de l’année 2013 n’ont pas encore été arrêtés par le conseil d’administration de l’INA. Les données comptables et financières transmises par l’INA correspondent à celles en cours d’examen par les commissaires aux comptes. Les indicateurs financiers de la partie “ Performance ” ont été calculés sur la base des  données comptables et financières évoquées supra.
 
@@ -2847,7 +2743,6 @@ L’exécution de ce programme s’effectuant en AE=CP, aucun reste à payer n�
 Le chiffre d’affaires 2013 s’élève à 39,8 M€, en retrait de 3%, soit une baisse de 1,1 M€ par rapport à 2012. L’ensemble des directions opérationnelles connaît une diminution de son chiffre d’affaires. La direction des Contenus affiche une décroissance de son CA de 0,7 M€. Les cessions d’archives (extraits, intégrales et licences vidéo) perdent 1,3 M€, pour atteindre 11,3 M€, partiellement compensés par une progression sur les productions audiovisuelles (+0,1 M€, soit 3,4 M€), les éditions multimédia (+0,3 M€, soit 2,4 M€) et les ventes réalisées par le service culturel et éducatif (+0,3 M€, soit 1 M€). Le chiffre d’affaires de la direction des Collections est en retrait de 0,2 M€. Suite à la renégociation de la convention avec France Télévisions, la partie hors forfait avait été soldée en 2012, entraînant une facturation de 0,5 M€, non renouvelée en 2013. En contrepartie, la part forfaitaire est en progression de 0,3 M€ entre 2012 et 2013. Dans le cadre des investissements d’avenir, 0,1 M€ de subvention sont pris en compte dans le chiffre d’affaires 2013. La Direction de l’Enseignement, de la Recherche et de la Formation connaît également une perte de chiffre d’affaires de 0,2 M€. Les activités d’Enseignement supérieur et d’expertises sont en progression de 0,1 M€ chacune. Le chiffre d’affaires de la Formation professionnelle décroît de 0,4 M€. Pour mémoire, 2012 enregistrait un chiffre d’affaires exceptionnel de 0,2 M€ suite à la résolution d’un différend commercial. De plus, les formations spécifiques n’ont pas pu atteindre le même niveau de chiffre d’affaires qu’en 2012. Par ailleurs, la dotation publique de fonctionnement progresse de 1,8 M€ à 85,3 M€ entre 2012 et 2013. La dotation globale (fonctionnement + investissement) est en retrait de 0,6 M€ à 89,9M€, conformément à la loi de finances rectificative du 29 décembre 2013. Cette diminution de 0,6M€ correspond à la neutralisation de l'effet du crédit d'impôt compétitivité emploi. B.  Les  charges d’exploitation progresse de 0,3% à 128M€. Les charges d’exploitation hors personnel s’élèvent à 40,7 M€, en diminution de 12 % soit une baisse de 5,6 M€  par rapport à 2012. Il convient de rappeler qu'en 2012  la comptabilisation intégrale de la charge d’assurances liées à la revalorisation du risque estimé de l’indemnité de départ en retraite avait entraîné une hausse exceptionnelle des charges d’exploitation hors personnel de 7,6M€. Les charges de personnel (intermittents, personnel permanent et non permanent) sont en progression de 4,6 % (+3,1M€) entre 2012 et 2013. La progression de la masse salariale permanent est liée principalement au nouvel accord d’entreprise qui a entraîné une réévaluation de certaines fonctions et éléments variables pour 1,4 M€ et à la négociation annuelle des salaires (+1,2 M€). Les provisions pour congés payés et indemnités de départ et contentieux sont également en hausse (+0,8 M€). Les charges de personnel sont cependant en économie par rapport au budget de 1 ,2 M€, en raison notamment de recrutements qui ont été reportés.  Les décalages de recrutement ont permis une économie de 0,6 M€ par rapport à 2012 et le paiement des comptes épargne temps est en diminution de 0,1 M€. Le nombre d’ETP fin décembre 2013 était de 934, lorsque le budget prévoyait un plafond à 980.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 123 -->
 
 Les charges d'amortissement et les reprises de provisions progressent de 2,9 M€ (+ 20,3 %) à 17,2 M€. C. Le résultat avant impôt et intéressement de l’INA est de 3 M€. Le résultat d’exploitation de l’INA s'élève à -2,9 M€, améliorée de 0,3 M€ par rapport à 2012. Le résultat exceptionnel de 5,9 M€ comprend principalement l’étalement de la dotation publique d’investissement pour 5,7 M€. Le solde correspond à des cessions d’actifs. Au final, le résultat net de l’INA avant impôt et intéressement s’élève à 3 M€. Compte de résultat
 
@@ -2872,7 +2767,6 @@ Les charges d'amortissement et les reprises de provisions progressent de 2,9 M�
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 D.  Les investissements 2013 de l'INA : Les investissements de l’Ina s’élèvent à 17 562 K€ en 2013 en retrait de 0,1M€ par rapport à 2012. Il convient de souligner un écart de 2,8M€ par rapport au budget 2103 qui s’explique principalement par le report de certains investissements notamment concernant le projet immobilier (0,9 M€) et les investissements d’avenir (0,8M€).
 

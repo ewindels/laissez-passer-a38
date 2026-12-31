@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -37,7 +36,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 3 -->
 
 # Mission
 
@@ -48,7 +46,6 @@ errata: []
 ## Programme 334 – Intégration et accès à la nationalité française
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 5 -->
 
 ## Sommaire
 
@@ -74,7 +71,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 7 -->
 
 # Synthèse
 
@@ -95,7 +91,6 @@ Le programme 303, qui porte les dépenses liées à l’asile, représente 89 % 
 Comme lors des trois années précédentes, l’exécution 2011 de la mission montre une consommation de crédits très largement supérieure - +29 % - à la dotation initiale inscrite en LFI, de 161,07 M€ en AE et de 162,26 M€ en CP. Ce fort décalage, en gestion, entre les crédits votés et ceux exécutés résulte de l’augmentation des demandes d’asile et de la difficulté à réduire les délais d’instruction de ces demandes.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 #### 2 - Une budgétisation insincère
 
@@ -120,7 +115,6 @@ Des ajustements ont été opérés dans le budget triennal 2011-2013 afin de pre
 L’écart entre la LFI et l’exécution budgétaire constatée ex post est demeuré très important en 2011. Comme l’an passé, l’exercice a été caractérisé par des hypothèses de budgétisation irréalistes qui ont abouti à une sous-évaluation de plus de 30 % des crédits nécessaires au financement des dispositifs liés à l’asile. Le nombre de demandeurs d’asile déjà entrés sur le territoire et le caractère contraint des dépenses induites par leur présence conduisent la Cour à constater l’insincérité de la budgétisation. Par ailleurs, aucune autre irrégularité n’affecte la mission.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 9 -->
 
 Les résultats décrits par les indicateurs sont davantage le reflet de l’activité des services que de la performance des politiques menées. Ainsi, le pilotage des services déconcentrés et des opérateurs par le SGII n’est pas assis sur des critères de performance mais plus fondé sur un suivi ex post.
 
@@ -135,7 +129,6 @@ La Cour formule au titre de l’exercice 2011 trois recommandations principales 
 - Augmenter encore les efforts de recrutement exceptionnels en faveur de l’OFPRA et de la CNDA, afin de résorber le stock des demandes en attente, et de permettre ainsi la diminution du coût de la présence des demandeurs d’asile en attente d’une décision définitive.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 11 -->
 
 # Introduction
 
@@ -154,7 +147,6 @@ S’agissant du contrôle budgétaire, le CBCM anciennement chargé du ministèr
 La mission Immigration, asile et intégration comporte, depuis qu’elle a été créée, deux programmes, le 104-Intégration et accès à la nationalité française, et le 303-Immigration et asile. Elle regroupe les crédits de fonctionnement de la sous-direction des visas, située à Nantes, les crédits finançant l’exercice du droit d’asile (instruction des demandes, des recours, prise en charge, accueil et hébergement des demandeurs), les crédits de fonctionnement et l’immobilier des centres de rétention administrative, y compris les actions d’assistance aux étrangers qui y sont menées, les crédits de fonctionnement des fonctions support du SGII, les crédits finançant l’accueil et l’intégration des migrants, ainsi que l’aide au retour et à la réinsertion, par le biais notamment de l’OFII, enfin les moyens de fonctionnement de la sous-direction de l’accès à la nationalité française située à Rezé.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le programme 303, qui porte les dépenses liées à l’asile, représente 89 % de la mission (647 M€ sur 725 M€ dépenses nettes 2011).
 
@@ -187,7 +179,6 @@ La mission est affectée de façon majeure par les évolutions de la demande d�
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 13 -->
 
 <!-- tableau id=p013-t173 pages=13 -->
 | Programmes | + | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › LFI | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › Crédits disponibles (a) | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › Dépenses nettes (b) |
@@ -219,7 +210,6 @@ L’analyse du tableau ci-dessus, présentant l’exécution 2011 de la mission 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 15 -->
 
 Sur l’ensemble de la mission, en 2011, les crédits disponibles augmentent de 14,64 % en AE et de 11,31 % en CP et les crédits consommés, de 10,95 % en AE et de 11,02 % en CP par rapport à 2010. Les reports de crédits de 2010 vers 2011 ont respecté la règle des 3 % posée par l’article 15 de la LOLF (hors fonds de concours).
 
@@ -238,7 +228,6 @@ La maquette budgétaire de la mission a peu évolué en 2011 par rapport à 2010
 Toutefois, il a été décidé, au sein du programme 104-Intégration et accès à la nationalité française, de donner une lisibilité plus importante aux interventions menées dans le cadre de la politique d’intégration en faveur des réfugiés dits statutaires, ceux à qui le statut de réfugié a été accordé par une décision de l’OFPRA ou de la CNDA. Une action spécifique a ainsi été créée au PLF 2011, l’action 15 « Actions d’intégration des réfugiés » regroupant les dispositifs spécifiques mis en œuvre.  Par ailleurs, l’action 13 « Aide au retour et à la réinsertion » du programme 104 a été supprimée. En effet, l’aide à la réinsertion familiale et sociale des migrants pouvant y prétendre nécessite la signature d’accords bilatéraux avec les pays d’origine. A ce jour, aucun accord n’ayant été signé, aucun crédit n'est inscrit.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 En PLF 2012, il n’est prévu aucune modification de la maquette budgétaire de la mission Immigration, asile et intégration.
 
@@ -259,7 +248,6 @@ Le budget 2011, qui constituait la première annuité de la loi de programmation
 finances publiques pour 2009-2011(LPFP), pour tenir compte de l’évolution haussière de la demande d’asile qui conduisait à une sous-dotation des inscriptions en loi de finances initiale en matière d’hébergement d’urgence (HU) et de versement de l’ATA.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 17 -->
 
 <!-- tableau id=p017-t200 pages=17 -->
 - **Titre** : LFI 2010 à 2012 et dépenses effectives (en M€)
@@ -297,7 +285,6 @@ demandeurs dans l’attente de leur entrée en CADA et les demandeurs dont le st
 emploi aux demandeurs d’asile qui ne sont pas hébergés en CADA. Le nombre de places en CADA n’augmentant pas ces dernières années, en dehors de la création de 1 000 places en 2010, et le nombre de demandeurs croissant, les postes de dépenses consacrés à l’HU et à l’ATA augmentent, par un mécanisme de vases communicants.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La demande d’asile, après avoir augmenté de 19,2 % en 2009, a encore cru de 10 % en 2010 et de 8,2 % en 2011. La prévision de son évolution est influencée par les forts aléas liés à la conjoncture internationale, qui déterminent le nombre de personnes effectuant une demande d’asile en France chaque année. Les retournements de tendance ne sont pas faciles à anticiper. Ainsi, la réforme de 2003 a introduit en France la notion de pays sûr1 pour la prise en compte de la demande : les ressortissants de ces pays font, depuis lors, l’objet d’une procédure dite « prioritaire » par l’opérateur, plus rapide, qui a entraîné à l’époque une diminution sensible du nombre de demandeurs d’asile en France. Cette évolution s’est poursuivie, jusqu’à atteindre un point bas en 2007. La tendance s’est ensuite inversée, conduisant à une forte augmentation du nombre de demandeurs les quatre dernières années.
 
@@ -324,7 +311,6 @@ En 2010, les délais cumulés d’examen devant ces deux instances avaient attei
 [^1]: 1 par la loi du 10 décembre 2003
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 19 -->
 
 Il en résulte une très forte inertie des dépenses liées à la présence sur le territoire des demandeurs d’asile, qu’ils soient hébergés en CADA, en HU ou titulaires de l’ATA.
 
@@ -354,7 +340,6 @@ Compte tenu de la nature des interventions du SGII, la principale difficulté de
 La JPE est mise en œuvre, en fonction des prévisions de ces différents flux, sur la base de coûts unitaires moyens par prestation, multipliés par le volume attendu de publics concernés. Pour la rédaction des documents budgétaires, PAP 2011 et RAP 2010, les services ont pu s’appuyer sur un historique d’exécution plus large (2007 à 2010, partiellement), ainsi que sur les indications résultant des dispositifs de pilotage des politiques suivies par les responsables de BOP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Aux travaux antérieurs de connaissance des coûts des centres d’accueil des demandeurs d’asile (CADA), s’est ajoutée en 2011 l’élaboration d’un référentiel de coûts des prestations délivrées. En 2012, ce référentiel devrait permettre aux services déconcentrés de mieux cadrer les dotations globales de financement des CADA. D’autres travaux d’audit conduits les années antérieures sur l’éloignement, ainsi que sur les centres de rétention administrative (CRA) et les locaux de rétention administrative (LRA) ont permis d’en renforcer le suivi budgétaire également.
 
@@ -365,7 +350,6 @@ Sur le programme 104, 72,84 M€ en AE et en CP ont été ouverts en LFI. Le pro
 La LFR de juillet 2011 s’est accompagnée d’une annulation de 430 860 € à partir du surgel effectué en mai 2011 et à partir des crédits mis en réserve initialement. Un décret d'annulation de crédits de 1,9 M€ a été pris en fin d’exercice pour gager l’ouverture de crédits pour l'ATA sur le programme 303. La dotation finale s’est élevée à 80,59 M€ en AE et 81,07 M€ en CP. Les crédits consommés pour ce programme sont supérieurs aux crédits en LFI de 5,29 M€ en AE, soit 7,26 % de plus que les crédits initiaux et 4,59 M€ en CP, soit 6,30 % de plus que les crédits initiaux. Les crédits consommés sont inférieurs de 2,46 M€ aux crédits disponibles en AE, soit 3,05 % de moins que les crédits initiaux, et 3,64 M€ en CP, soit 4,49 % de moins que les crédits initiaux. Sur le programme 303, 490,88 M€ en AE et 488,63 M€ en CP ont été ouverts en LFI. Les abondements budgétaires intervenus sur le programme 303, par redéploiement de crédits (fongibilité) et ouverture de moyens complémentaires par décret d’avance et en loi de finances rectificative, ont permis de financer les dispositifs liés à la demande d’asile, en augmentation continue depuis trois ans et toujours sous-estimés en LFI. En outre, en fin d’année, toutes les ressources disponibles du programme, hors fonds de concours, ont été mobilisées afin de régler en totalité les besoins de l’asile, en particulier ceux liés au paiement de l’ATA. La dotation finale (crédits disponibles) s’est élevée à 682,23 M€ en AE et 660,65 M€ en CP.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 21 -->
 
 Les crédits consommés pour ce programme sont supérieurs aux crédits en LFI de 155,78 M€ en AE (soit 31,73 % de plus que les crédits initiaux) et de 155,67 M€ en CP (soit 32,27 % de plus que les crédits initiaux).
 
@@ -384,7 +368,6 @@ Le budget de la mission Immigration accueil et intégration est sous-doté de fa
 L’exécution 2011, telle qu’elle apparaît dans le tableau page 19/20, des dépenses de la mission Immigration, asile et intégration s’élève à 95,0 % en AE. La sous-consommation par rapport aux crédits ouverts inclut 6,35 M€ de fonds de concours européens dont le report est de droit et 25,00 M€ correspondant à des AE affectées pour financer la construction du nouveau CRA de Mayotte. En CP, l’exécution est de
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 97,6 %, la sous-consommation par rapport aux crédits ouverts incluant 9,83 M€ de fonds de concours européens. Sur l’action 3 du programme 303, il existe une sous-consommation de 25 M€ en AE, du fait du retard pris sur l’opération de construction du CRA de Mayotte, pour laquelle la dotation est entièrement affectée mais pas encore engagée. Par ailleurs, cette action a généré une autre sous consommation relative aux crédits liés à l’éloignement, à hauteur de 1,9 M€ et de 4,4 M€ sur le fonctionnement hôtelier des CRA. Sur l’action 1, deux fonds de concours n’ont pas été totalement consommés pour 1,25 M€ (assistance technique) et 2,93 M€ (informatique).
 
@@ -401,7 +384,6 @@ Sur l’ensemble de la mission Immigration, asile et intégration, les dépenses
 Les principales augmentations de la mission entre 2010 et 2011 portent sur le titre 3, qui regroupe les dépenses de fonctionnement (+8,74 % en AE et +12,14 % en CP) et le titre 6 qui regroupe les dépenses d’intervention (+7,22 % en AE et +5,92 % en CP). Elles concernent le programme 303 : +12,89 % en AE et +17,10 % en CP sur le titre 3 ; +9,77 % en AE et +8,36 % en CP sur le titre 6. Ces augmentations reflètent l’augmentation des demandes d’asile, sous-évaluées en LFI. Cette sous-évaluation a conduit à abonder les crédits destinés à l’ATA, fin 2011.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 23 -->
 
 La sous-dotation au titre de l’hébergement des demandeurs d’asile se répercute sur les dépenses au titre de l’hébergement d’urgence de droit commun du programme 177-Prévention de l’exclusion et insertion des personnes vulnérables, lui-même sous-doté de façon récurrente. La part des personnes déboutées de leur demande d’asile et qui demeurent sur le territoire en situation de détresse serait la première cause de la progression des dépenses d’hébergement d’urgence du programme 177-ces dernières années.
 
@@ -432,7 +414,6 @@ L’adéquation entre crédits ouverts en LFI et crédits consommés pour les CA
 L’augmentation des dépenses de la mission Immigration, asile et intégration est une tendance lourde, les dépenses augmentant continuellement d’une année sur l’autre entre 2008 et 2011, tant en AE qu’en CP ; entre 2008 et 2011, les AE augmentent de presque 21 % et les CP, de 24 %.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Ces augmentations sont liées à l’augmentation des dépenses liées à l’asile, continue depuis 2008, et sous-budgétisée chaque année en LFI.
 
@@ -457,7 +438,6 @@ La mesure de fongibilité asymétrique est mise en œuvre uniquement sur le prog
 En 2010, la dette à l’égard de Pôle Emploi, l’opérateur qui verse l’ATA aux demandeurs d’asile non hébergés en CADA, n’avait pas pu être réglée en fin de gestion, et constituait un report de charges de 6 M€. En 2011 au contraire, les efforts en gestion ont permis de verser à Pôle Emploi les crédits liés à l’ATA. Il n’y a donc pas eu de report de charges en 2011 au titre d’une insuffisance de crédits. Quant aux charges à payer, leur montant définitif par programme est en cours d’évaluation.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 25 -->
 
 ##### Estimation des restes à payer par programme (recensement sur
 
@@ -500,7 +480,6 @@ Aucune irrégularité n’a été constatée en 2011 en matière de gestion des 
 -Le schéma d’emplois 2011 était relativement volontariste, avec un niveau élevé de recrutement sur le premier trimestre. Or, le visa tardif des DPG retardant toute procédure de recrutement, la difficulté de recruter rapidement des titulaires compte tenu des différentes procédures applicables dans le cadre des délégations de gestion avec les ministères partenaires et le décalage de la CAP de l’Intérieur au mois de décembre ont entraîné un report d’une partie des entrées prévisionnelles ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 -L’impact en 2011, non prévu au moment de la confection du PLF 2011, de la disparition du cabinet du ministre qui s’est traduite par la sortie de 23 ETP de l’ex-ministère de l’immigration ;
 
@@ -526,7 +505,6 @@ La règle du 1 sur 2 ne s’applique qu’au programme 303, seul détenteur de c
 Le schéma d’emplois 2011 du SGII a été fixé à 0 afin de compenser l’effort supplémentaire réalisé dès la gestion 2009 (-38 ETP) et 2010 (-4 ETP) au regard de l’objectif fixé en triennal, soit -31 ETP, au titre de la mesure RGPP. Aucune mesure catégorielle n’était associée à la suppression des emplois inscrite en LFI et liée aux départs en retraite. Néanmoins, les agents ont pu bénéficier des mesures indemnitaires de leur ministère d’origine dont le coût n’a pu être quantifié par le SGII. L’intégration fin 2010 de l’ex-ministère de l’immigration au ministère de l’intérieur a induit la suppression de 20 ETPT du plafond d’emplois du SGII dans le PLF 2012.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 27 -->
 
 ### C - GESTION BUDGETAIRE ET DEMARCHE DE
 
@@ -559,7 +537,6 @@ Le SGII se définit comme une "administration d'état major" dont la mission est
 Toutefois le dialogue de gestion ne peut pas être mené avec un nombre si élevé d’intervenants extérieurs, et le pilotage des services mettant en œuvre ces politiques reste partiel. Il s’est matérialisé, en décembre 2010, par une réunion des préfets, comme l’année précédente, permettant de présenter les enjeux des actions menées et des résultats attendus pour 2011, ainsi que les moyens financiers alloués. Il est demandé aux préfets de région, dans le cadre de l'élaboration de leurs BOP, une déclinaison départementale des objectifs fixés dans la lutte contre l'immigration irrégulière. Par ailleurs, le SGII veille à la prise en compte de ses indicateurs dans l'infocentre de pilotage de la performance de l'administration territoriale (délivrance des titres, naturalisation, demande d'asile).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le dialogue de gestion est également conduit régulièrement par le service de l’asile avec les services déconcentrés, permettant d’aborder, dans chaque région, les questions budgétaires ainsi que les problématiques liées à l’asile. Ces réunions régionales seront menées également fin 2012. S’agissant du programme 104, les services du SGII participent aux dialogues de gestion organisés par les ministères sociaux avec les DRJSCE pour le pilotage des programmes régionaux d’intégration des personnes immigrées (PRIPI).
 
@@ -570,7 +547,6 @@ La réforme des modes de gestion et d’organisation des CRA, dont le SGII a la 
 La maquette "objectifs/indicateurs" des programmes 104 et 303 ayant été simplifiée en 2010, celle-ci enregistre peu de modifications en 2011. D'une manière générale, les indicateurs ont bénéficié de précisions dans leur intitulé ou leur méthodologie quand cela s'avérait nécessaire (indicateurs relatifs à la lutte contre l'immigration). Pour le programme 104, la généralisation de la déconcentration de la procédure de naturalisation en préfecture mise en place dans le cadre de la Révision générale des politiques publiques a nécessité l'introduction d'un nouvel indicateur pour remplacer celui qui devenait, du fait de la réforme, inopérant.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 29 -->
 
 S’agissant du programme 303, l'indicateur relatif à l'occupation des places de CADA par des demandeurs d'asile a été élargi aux autres personnes autorisées, permettant ainsi de tenir compte de l'ensemble de la population susceptible d'y être hébergée, ce qui est souhaitable. L’indicateur relatif à l’immigration de travail « Pourcentage des étrangers admis au séjour au titre de l’immigration de travail (hors nouveaux Etats membres de l’UE) a été maintenu dans le PAP. Comme les années précédentes, il faut souligner le fait que cet indicateur ne permet pas d’apprécier la part finale des actifs dans la population étrangère accueillie, dès lors que des étrangers admis au séjour pour d’autres motifs que le travail, tels que la famille ou l’asile, sont également autorisés à travailler. Il devrait donc être supprimé.
 
@@ -641,7 +617,6 @@ Les crédits disponibles de la mission Immigration, asile intégration sont sup�
 De même, les dépenses de la mission excèdent en 2011 en AE comme en CP les plafonds du budget triennal 2009-2011 (en AE,
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 31 -->
 
 0,725 M€ en exécution et 0,602 M€ en prévision 2011 soit un dépassement de 20,43 % et en CP, 0,724 M€ en exécution et 0,602 M€ en prévision 2011 soit un dépassement de 20,27 %).
 
@@ -682,7 +657,6 @@ Ecart avec l’exécution du budget triennal 2011-2013
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les crédits disponibles (en AE, 0,763 Md€ et en CP, 0,742 Md€) sont supérieurs aux prévisions du budget triennal 2011-2013 (en AE 0,564 Md€ en prévision 2011, soit un dépassement de 35,28 % et en CP, 0,562 Md€ en prévision 2011, soit un dépassement de 32,03 %).
 
@@ -705,7 +679,6 @@ L’exécution 2011 se caractérise, comme les années précédentes, par des in
 Des ajustements avaient été opérés dans le cadre de la LFI 2011 et du budget triennal 2011-2013 concernant les dispositifs de prise en charge des demandeurs d’asile, afin de prendre en compte l’évolution à la hausse de la demande d’asile. Ils sont apparus insuffisants en 2011, et il a été décidé, dans le cadre de la préparation du budget 2012, de renforcer les dispositifs de prise en charge des demandeurs d’asile mais également les structures de gestion de la demande d’asile, à savoir l’OFPRA et la CNDA. Ainsi, la LFI 2012 a ouvert 86,56 M€ supplémentaires sur ces 2 dispositifs d’intervention répartis comme suit : 50,91 M€ pour l’hébergement d’urgence et 36,65 M€ pour l’allocation temporaire d’attente.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 33 -->
 
 <!-- tableau id=p033-t215 pages=33 -->
 - **Titre** : Evolution des dotations pour HU et ATA
@@ -738,7 +711,6 @@ La programmation pluriannuelle est fortement affectée, pour le programme 303, p
 Il n’y a pas eu de dépenses fiscales en 2011 pour les programmes gérés par le SGII.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### C - LA GESTION DES CREDITS DU TITRE 6 : LES
 
@@ -763,7 +735,6 @@ Créé en 1952, l’OFPRA est un établissement public administratif placé, dep
 Depuis 2009, la Cour nationale du droit d’asile (CNDA) est compétente pour l’examen des recours formés contre les décisions de l’OFPRA sur les demandes d’asile. Elle est rattachée au programme
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 35 -->
 
 165-Conseil d’Etat et autres juridictions administratives de la mission Conseil et contrôle de l’Etat.
 
@@ -786,7 +757,6 @@ Il n’existe pas à ce jour d’outil mis en œuvre par l’ex-ministère en ch
 Toutefois, un contrôle ex post des emplois totaux est instauré par la production de tableaux retraçant la consommation mensuelle des effectifs (ETP) et de la masse salariale, qui sont transmis régulièrement au service de l’administration générale et des finances du SGII ainsi que, tous les quadrimestres, au contrôleur budgétaire et comptable ministériel près le ministère de la santé. Enfin, l’OFII procède, en plus du suivi mensuel des crédits de rémunération, à la présentation d’un rapport relatif à la gestion des ressources humaines de l’établissement lors des sessions du conseil d’administration.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Selon le SGII, au sein de l’OFII, les effectifs ont subi depuis 2008 une baisse de 73 ETP, sur une base initiale de 922 ETP. La direction du budget insiste toutefois sur l’insuffisance du suivi de l’exécution des emplois de l’OFII, en indiquant que l’opérateur a dépassé son plafond d’emplois autorisé de 15 ETP en 2011 : « Malgré les alertes et rappels de la direction du budget sur la nécessité de respecter son plafond d’emploi au 31 décembre 2011, l’OFII n’a pas pris les mesures ad hoc pour corriger la trajectoire de dépassement qui était pourtant identifiée dès l’été 2011. Il est impératif que cet opérateur mette en œuvre des mesures de redressement ainsi que les outils nécessaires afin de parvenir à une gestion prévisionnelle des emplois permettant de respecter désormais son plafond d’emploi autorisé ».
 
@@ -809,7 +779,6 @@ Le Ministère de l'intérieur, de l'outre-mer, des collectivités et de l'immigr
 Le contrat d'objectifs et de moyens (COM) signé en 2008 avec l'OFPRA est élaboré autour de trois grands objectifs (stratégique, d'activité, d'amélioration de la gestion) documentés par des indicateurs de suivi d'activité (nombre de dossiers traités dans l'année) et plus généralement de performance, dont certains reprennent ceux figurant au projet annuel de performance du programme 303 (indicateur 3.1 "Délai de l'examen d'une demande d'asile par l'OFPRA"). Le contrat avec l’OFPRA a été prolongé d’un an, afin qu’un nouveau document puisse être conclu sur la même période que la programmation budgétaire 2013-2016.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 37 -->
 
 De même, le contrat d'objectifs et de performance (COP) signé avec l'OFII en juillet 2010 est renégocié en 2012. Il comportait des objectifs, qui se déclinent en indicateurs de suivi d'activité (nombre de dossiers déposés) et plus généralement en indicateurs de performance, certains reprenant les indicateurs des PAP (indicateur 1.1 du programme 104 « Taux d'étrangers bénéficiaires d'une prescription linguistique dans le cadre du contrat d'accueil et d'intégration qui obtiennent le DILF » et, pour le programme 303, indicateur 2.1 "Pourcentage d'hébergement en CADA des demandeurs d'asile en cours de procédure remplissant les conditions d'accès à cet hébergement" et indicateur 2.2 "pourcentage des places occupées par des demandeurs d'asile et autres personnes autorisées").
 
@@ -830,7 +799,6 @@ l’ensemble des opérateurs : les opérateurs adressent mensuellement les balan
 S’agissant de l’OFII, le COP a fait l’objet d’une réunion de suivi le 4 mai 2011. Un prochain comité de pilotage devrait se tenir en avril 2012. Entretemps sont transmis au SGII les rapports d’activité remis aux réunions du CA et des tableaux de bord par métiers, « attestant », selon le SGII, « du suivi des indicateurs reprenant les objectifs du COP ». Chaque réunion du CA, indique le SGII, est précédée d’une réunion dite « pré-CA » tenue « sous l’égide du SGII ». Enfin, l’établissement
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 « coordonne ses activités avec celles du SGII en termes de communication, mais également de stratégie de systèmes d’information ». V  -  LES RECOMMANDATIONS DE LA COUR
 
@@ -847,7 +815,6 @@ La demande d’asile enregistre depuis 2008 une croissance très dynamique à la
 Toutefois, les efforts pour augmenter les capacités de traitement de la demande d’asile au sein de l’OFPRA et de la CNDA produisent avec délai leurs effets, étant données les nécessaires formations dont doivent bénéficier les agents recrutés. Ainsi, le délai d’examen des demandes qui était de 20 mois en moyenne en 2010 reste à un niveau très élevé en 2011, puisqu’il est encore de 17 mois et quatre jours. Dès lors, il convient de maintenir la recommandation visant à réévaluer l’évolution tendancielle de la demande d’asile et de préciser que les conséquences doivent en être tirées sur la programmation des crédits. Par ailleurs, l’enjeu lié au renforcement des moyens de l’OFPRA et de la CNDA justifie la formulation d’une recommandation spécifique à ce sujet.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 39 -->
 
 b) « Améliorer les capacités de pilotage du SGII à l’égard des
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2008
 
@@ -98,7 +97,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Prêts à des États étrangers 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -127,7 +125,6 @@ La première section est :
 Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts à des États étrangers Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -170,7 +167,6 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Prêts à des États étrangers 9 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -197,14 +193,12 @@ Les recettes constatées sur la section 2 « Prêts à des États étrangers pou
 Il avait été prévu en LFI 2008  533,78 M€ de recettes, dont 229,74 M€ de recettes directes et 304,04 M€ de recettes par refinancement. Les recettes directes enregistrées sur la gestion 2008 s’élèvent à 568,41 M€. Les recettes par refinancement sont de 42,95 M€. L’écart sur les recettes directes s’explique par deux opérations de remboursement anticipé avec le Gabon (368,4 M€) et la Pologne (54 M€). Les moindres recettes par refinancement sont dues au report des traitements de dette au profit de la République de Côte d’Ivoire et de la République Démocratique du Congo. Ces pays, ayant pris du retard dans leur programme de réformes avec le FMI, n’ont pas pu demander le traitement de leur dette en Club de Paris en 2008.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts à des États étrangers Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n° 3 :
 
 Provenant uniquement de remboursements sur des prêts à taux fixe et dix ans de différé alloués par la DGTPE à l’AFD, les recettes de cette section sont déterminées sur la base des engagements effectués (environ 1,1 Md€) sur l’ensemble des vingt années antérieures à 1998. La recette de l’année n correspond habituellement à la somme des échéances de juin n et décembre n (pour la partie en capital uniquement, la partie en intérêts revenant au budget général). Cependant, à titre exceptionnel, l’échéance de décembre 2007 a été rattachée à l’exercice 2008 car elle a été encaissée trop tardivement pour un rattachement à l’exercice 2007. Ceci explique que la recette 2007 correspondait à la seule échéance (en capital) de juin 2007 (soit 29,4 M€), tandis que la recette 2008 correspond à la somme de la deuxième échéance 2007 (23,8 M€) et des deux échéances 2008 (52,7 M€) pour la partie en capital uniquement (soit 76,5 M€ au total).
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Prêts à des États étrangers 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -231,7 +225,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts à des États étrangers Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -250,7 +243,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Prêts à des États étrangers 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -273,7 +265,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 851
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2008 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 15 -->
 
 ### PROGRAMME 851
 
@@ -290,7 +281,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -337,7 +327,6 @@ Services-Santé-Agriculture Transports
 Asie centrale Asie du sud-est Caucase-Balkans
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2008 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure RAPPORT ANNUEL DE PERFORMANCES Programme n° 851 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -346,7 +335,6 @@ Asie centrale Asie du sud-est Caucase-Balkans
 INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature (mesuré l’année de l’imputation)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -379,7 +367,6 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2008 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure CRÉDITS DU PROGRAMME Programme n° 851 19 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -406,7 +393,6 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p020-t236 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -424,7 +410,6 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2008 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 851 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -438,7 +423,6 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -455,7 +439,6 @@ En 2008 les pays suivants étaient éligibles : Algérie, Azerbaïdjan, Chine, �
 ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2008 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 851 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -496,7 +479,6 @@ En 2008, l’indicateur se situe à 100 %, pour une prévision révisée à 80 %
 Différents facteurs exogènes, indépendants de l’activité du programme (évolution de la conjoncture économique dans les pays concernés, forte concurrence internationale, déroulement des procédures d’approbation locales, délais de passation des marchés, etc.), conditionnent pour une large part la concrétisation de ces décisions, notamment en termes de délais. Ces circonstances expliquent également la variabilité annuelle du nombre de projets concernés.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -517,7 +499,6 @@ Différents facteurs exogènes, indépendants de l’activité du programme (év
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2008 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure JUSTIFICATION AU PREMIER EURO Programme n° 851 25 -->
 
 <!-- tableau id=p025-t173 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -544,7 +525,6 @@ Différents facteurs exogènes, indépendants de l’activité du programme (év
 Observation concernant le montant des AE non affectées au 31/12/2008 : étant donné le caractère évaluatif des crédits du présent programme, ce montant n’apparaît pas significatif.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -578,7 +558,6 @@ La consommation de CP (164,81 M€) correspond aux paiements effectués par l’
 [^1]: 1 Les crédits du compte de concours financiers « Prêts à des États Étrangers » sont évaluatifs. 2 Des pays supplémentaires peuvent être inscrits sur la liste des pays éligibles sur décision du Ministre.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2008 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure JUSTIFICATION AU PREMIER EURO Programme n° 851 27 -->
 
 Pour les AE comme pour les CP, la concrétisation de décisions de financement liées à des interventions dans des États étrangers dépend fortement d’un certain nombre de facteurs exogènes (forte concurrence internationale, déroulement des procédures d’approbation locales, délais de passation des marchés, etc.) faisant peser des aléas sur les délais d’engagements et de tirages.
 
@@ -587,7 +566,6 @@ Pour les AE comme pour les CP, la concrétisation de décisions de financement l
 # PROGRAMME 852
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2008 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 29 -->
 
 ### PROGRAMME 852
 
@@ -604,7 +582,6 @@ Pour les AE comme pour les CP, la concrétisation de décisions de financement l
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -621,7 +598,6 @@ Depuis le milieu des années 90, la France a activement participé, au sein de l
 ### INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’initiative en faveur des pays pauvres très endettés
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2008 Prêts à des États étrangers pour consolidation de dettes envers la France CRÉDITS DU PROGRAMME Programme n° 852 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -656,7 +632,6 @@ Depuis le milieu des années 90, la France a activement participé, au sein de l
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -683,7 +658,6 @@ Depuis le milieu des années 90, la France a activement participé, au sein de l
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2008 Prêts à des États étrangers pour consolidation de dettes envers la France CRÉDITS DU PROGRAMME Programme n° 852 33 -->
 
 <!-- tableau id=p033-t236 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -701,7 +675,6 @@ Depuis le milieu des années 90, la France a activement participé, au sein de l
 (*) y.c. FDC et ADP
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -724,7 +697,6 @@ Depuis le milieu des années 90, la France a activement participé, au sein de l
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2008 Prêts à des États étrangers pour consolidation de dettes envers la France RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 852 35 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -738,7 +710,6 @@ Depuis le milieu des années 90, la France a activement participé, au sein de l
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -767,7 +738,6 @@ S'agissant des opérations d'annulation de créances, des crédits budgétaires 
 ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2008 Prêts à des États étrangers pour consolidation de dettes envers la France OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 852 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -798,7 +768,6 @@ Plusieurs facteurs peuvent influer sur la situation d’endettement extérieur �
 - une dégradation de la situation économique des pays ayant franchi le point d’achèvement. La forte volatilité du prix des matières premières enregistrée ces derniers mois a pu en particulier affecter la situation externe de pays très sensibles aux évolutions des termes de l’échange.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -819,7 +788,6 @@ Plusieurs facteurs peuvent influer sur la situation d’endettement extérieur �
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2008 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 39 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -882,7 +850,6 @@ sur 2009
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -918,7 +885,6 @@ Enfin, l’écart entre la consommation de CP et les AE engagées en 2008 est la
 # PROGRAMME 853
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2008 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États Programme n° 853 étrangers 43 -->
 
 ### PROGRAMME 853
 
@@ -934,7 +900,6 @@ Enfin, l’écart entre la consommation de CP et les AE engagées en 2008 est la
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -953,7 +918,6 @@ Les dépenses de ce programme contribuent, à travers le financement de l'Agence
 Le présent programme de la mission « Prêts à des États étrangers » participe au financement d’instruments d’intervention similaires à ceux mis en place par l’AFD à partir du programme « Aide économique et financière au développement » (n° 110) de la mission interministérielle « Aide publique au développement » du budget général, voire dans certains cas cofinancés par le programme 110. Les performances du présent programme ne peuvent donc être isolées ; en conséquence, les objectifs structurants définis dans le cadre du programme 110, ainsi que les indicateurs de performance correspondants, sont communs aux deux programmes et intégrés en totalité dans les projets et rapports annuels de performances relatifs au programme 110.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2008 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États CRÉDITS DU PROGRAMME Programme n° 853 étrangers 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -986,7 +950,6 @@ Le présent programme de la mission « Prêts à des États étrangers » partic
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1013,7 +976,6 @@ Le présent programme de la mission « Prêts à des États étrangers » partic
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2008 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États CRÉDITS DU PROGRAMME Programme n° 853 étrangers 47 -->
 
 <!-- tableau id=p047-t236 pages=47 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1052,7 +1014,6 @@ Le présent programme de la mission « Prêts à des États étrangers » partic
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2008 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 853 étrangers 49 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1079,7 +1040,6 @@ Le présent programme de la mission « Prêts à des États étrangers » partic
 ACTION n° 01 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR 2008 -->
 
 <!-- tableau id=p050-t052 pages=50 -->
 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |
@@ -1106,7 +1066,6 @@ ACTION n° 01 : Prêts à l’Agence française de développement en vue de favo
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2008 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États JUSTIFICATION AU PREMIER EURO Programme n° 853 étrangers 51 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -1169,7 +1128,6 @@ sur 2009
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1207,7 +1165,6 @@ Les engagements  2008, soit 318 M€, correspondent :
 - pour 145 M€, au financement partiel des prêts non souverains de l’AFD, conjointement avec le programme « Aide économique et financière au développement » ; la forte croissance de ce montant s’explique par l’infléchissement de l’activité de l’AFD vers les contreparties non souveraines, tel qu’affiché dans le Plan d’Orientation Stratégique 2007-2012 de l’AFD (objectif de 50 % d’engagements non souverains dans les États Étrangers). Le développement de l’activité non souveraine s’exprime également en Afrique, où ce type d’intervention contribuera de manière significative au doublement des engagements de l’AFD sur la période 2008-2012, tel qu’annoncé par le Président de la République. En effet sur les 10 Md€ d’engagements du Groupe AFD en Afrique que recouvre cet objectif, environ un quart devrait prendre la forme de prêts non souverains concessionnels, financés en partie par le biais du présent programme.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2008 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États JUSTIFICATION AU PREMIER EURO Programme n° 853 étrangers 53 -->
 
 Le dépassement du montant inscrit en LFI (+ 49 M€) a été compensé par une moindre consommation (- 27 M€) des crédits de bonification mis à disposition via le programme 110 du budget général, permettant de respecter le plafond de « coût-État » fixé par la lettre-plafond adressée à l’AFD par la DGTPE (l’écart entre les deux montants tient à un « coût-État » différent pour les bonifications du programme 110 et les RCS du programme 853).
 

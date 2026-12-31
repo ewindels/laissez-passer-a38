@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -155,7 +154,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Plan de relance
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Plan de relance Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -176,7 +174,6 @@ La mission est structurée autour de trois programmes, dont la direction du budg
 Le programme 362 « Écologie » retrace les crédits qui contribuent à la transition écologique de l’économie pour générer une croissance durable et juste. À ce titre, il porte un grand plan de rénovation énergétique des bâtiments, ciblant tant le bâti public que les logements privés, le logement social ou les locaux de TPE et PME. L’évolution des modes de transport constitue également un enjeu central, qui se traduit par des moyens sans précédent au sein des actions relatives aux infrastructures et mobilités vertes, ainsi qu’aux technologies vertes, avec des mesures d’investissement en infrastructures, de soutien à la transformation des filières ferroviaires, automobile et aéronautique, et à la demande en véhicules propres. Ce programme porte une ambition renouvelée pour limiter l’impact écologique de l’activité humaine, qu’il s’agisse de la mer, de la biodiversité et de l’artificialisation des sols, de la décarbonation de l’industrie, ou de l’accélération de la transition agricole.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Plan de relance Mission 9 -->
 
 Le programme 363 « Compétitivité » a pour ambition de servir la reconquête de la compétitivité et de la résilience économique et technologique de la France. Cela passe en particulier par le renforcement de la compétitivité des entreprises : au-delà des baisses d’impôt de production, sont déployées des mesures de financement des entreprises et de soutien au développement d’activités industrielles, notamment dans des secteurs stratégiques, sur l’ensemble du territoire français, avec un impact direct attendu sur l’emploi  ; le soutien à l’export est par ailleurs amplifié, en particulier auprès des PME et des ETI. Cette compétitivité sera également renforcée par la préservation d’emplois de recherche et développement, ainsi que par le soutien des secteurs clés tels que le spatial ou la culture. La modernisation de l’État et la mise à niveau numérique de ses services, centraux et déconcentrés, autant que des services des collectivités constitue un autre axe fort d’intervention.
 
@@ -197,7 +194,6 @@ Le PLF 2023 prévoit l’ouverture de 4,4 Md€ de crédits de paiement pour co
 - les crédits de paiement ouverts en lois de finances au titre des dispositifs de la mission « Plan de relance » vont rapidement décroître en 2024 (2,5 Md€) et 2025 (0,6 Md€), en cohérence avec le double objectif de célérité du déploiement du plan (plusde 90 % des crédits devraient être engagés à la fin 2022) et de non pérennisation de dépenses par nature exceptionnelles.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Plan de relance Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -241,7 +237,6 @@ Source des données : Chorus pour les données de consommation et pour les cré
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Plan de relance Mission 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -305,10 +300,8 @@ Source des données : Chorus pour les données de consommation et pour les cré
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Plan de relance Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Plan de relance Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -371,10 +364,8 @@ Source des données : Chorus pour les données de consommation et pour les cré
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Plan de relance Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Plan de relance Mission 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -406,7 +397,6 @@ Source des données : Chorus pour les données de consommation et pour les cré
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Écologie Programme n° 362 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -425,7 +415,6 @@ La relance de l’investissement dans les infrastructures et mobilités vertes c
 Par ailleurs, pour répondre au besoin du maintien en bon état des écosystèmes terrestres, littoraux, maritimes et aquatiques, de manière à permettre aux territoires de s’adapter aux effets du changement climatique et d’être plus résilients, le programme « Écologie » intervient en faveur de la biodiversité et de la lutte contre l’artificialisation des sols. Cette action a pour objectif de réaliser des opérations de réparation écologique et d’aider les territoires et les filières dans leur transition écologique. Ces projets peuvent comprendre l’adaptation d’infrastructures routières et ferroviaires, des conurbations ou des barrages, des actions de désimperméabilisation et de désartificialisation. Un fonds en particulier finance des opérations de recyclage des friches urbaines et industrielles. L’objectif de cette action est également d’aider les collectivités locales à construire plus dense en versant une prime aux maires accordant des permis de construire permettant de limiter l’artificialisation et l’étalement urbain. Si l’Outre-mer peut bénéficier de l’ensemble des mesures, une partie des moyens de cette action est spécifiquement consacrée à l’Outre-mer, au titre du renforcement des infrastructures antisismiques aux Antilles (en priorité les hôpitaux et bâtiments publics), ou encore de la modernisation des réseaux d’eau.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 362 Écologie 19 -->
 
 Dans un contexte où les enjeux environnementaux et climatiques sont majeurs pour notre agriculture, il importe également d’accélérer la transition de notre modèle agricole vers des systèmes plus résilients : l’importance de notre souveraineté alimentaire, qui se traduit notamment par le plan protéines, ou encore les demandes pour des produits locaux, qui se retrouvent dans le développement d’une alimentation saine, sûre, durable, de qualité et locale dans les cantines scolaires des petites communes, ou encore au travers des projets alimentaires territoriaux (PAT), n’ont fait que confirmer ce besoin. L’effort d’investissement dans le renouvellement des agro-équipements ainsi que sur le secteur forestier vise à contribuer à une modernisation et une transformation durable du secteur ainsi qu’à la réduction de la pollution. Une attention particulière est enfin portée sur l’élevage et le bien-être animal.
 
@@ -456,7 +445,6 @@ Enfin, les moyens déployés par ce programme ont pour objectif d’appuyer le d
 ##### INDICATEUR 5.1 : Émissions moyennes de CO2 des véhicules neufs
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Écologie Programme n° 362 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -499,7 +487,6 @@ La rénovation thermique des bâtiments publics financée par le plan de relance
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 362 Écologie 21 -->
 
 Précisions méthodologiques
 
@@ -534,7 +521,6 @@ Mode de calcul  : Le nombre de dossiers (propriétaires occupants de tous les d
 La mise en œuvre des premières obligations découlant de la loi climat/résilience sera complétée par la mise en place progressive à partir de 2023 des organismes agréés « Mon Accompagnateur Rénov’ » permettant d’accompagner les ménages au cœur des territoires et devrait permettre de soutenir la dynamique de montée en charge dès 2023. Par ailleurs, une redéfinition et une simplification du suivi et de l’obtention du « bonus passoire » est actuellement en cours d’étude afin d’assurer l’atteinte des objectifs.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Écologie Programme n° 362 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 4 – Développer la part des modes alternatifs à la route
 
@@ -581,7 +567,6 @@ La part modale du vélo dans les trajets domicile-travail ne bénéficie pas des
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 362 Écologie 23 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -624,7 +609,6 @@ Pour les années 2021 et 2022, d’une part il est constaté un retard d’un an
 La part modale vélo sur le domicile-travail n’est pas connue pour 2021, faute d’enquête de recensement pour cause de crise sanitaire. Néanmoins, la pratique du vélo s’est développée dans ce contexte de crise et de mobilisation de l’État et des collectivités pour aménagements d’itinéraires cyclables sécurisés. Cet essor du vélo devrait se retrouver dans les parts modales 2022 et 2023, estimées à 4,4 et 5.1 % respectivement.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Écologie Programme n° 362 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 5 – Réduction des émissions moyennes de CO2 des véhicules neufs
 
@@ -663,7 +647,6 @@ Alors que la tendance était plutôt à la stagnation voire à la remontée lég
 La valeur inchangée jusqu’à fin 2024 de l’objectif d’émissions fixé au niveau européen à 95 gCO2/km et le contexte de crise du marché automobile pourraient expliquer cette stabilisation et entraîner un ralentissement de cette dynamique d’évolution à la baisse des émissions moyennes de CO2/km des voitures particulières neuves.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 362 Écologie 25 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -724,7 +707,6 @@ La valeur inchangée jusqu’à fin 2024 de l’objectif d’émissions fixé au
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Écologie Programme n° 362 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p026-t226 pages=26 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -782,10 +764,8 @@ La valeur inchangée jusqu’à fin 2024 de l’objectif d’émissions fixé au
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 362 Écologie 27 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Écologie Programme n° 362 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -809,7 +789,6 @@ La valeur inchangée jusqu’à fin 2024 de l’objectif d’émissions fixé au
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 362 Écologie 29 -->
 
 ### Dépenses pluriannuelles
 
@@ -840,7 +819,6 @@ La valeur inchangée jusqu’à fin 2024 de l’objectif d’émissions fixé au
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Écologie Programme n° 362 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -885,7 +863,6 @@ Dans le cadre du volet écologie du Plan de relance, 4 214 projets de rénovati
 Pour 2023, 372,2 M€ de crédits de paiement seront ouverts en plus des 729 M€ de crédits de paiement ouverts en 2022 pour la poursuite des opérations engagées.Concernant la rénovation énergétique en faveur des collectivités, 148 M€ sont prévus en 2023.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 362 Écologie 31 -->
 
 ##### Rénovation énergétique - Agence nationale du Sport (ANS) : 37,25 M€ de CP en 2023
 
@@ -928,7 +905,6 @@ L’ADEME propose aux entreprises un pack « Écoconception » d’aides pour 
 - Offre « gré à gré » : aides aux diagnostics écoconception, aux études de mise en œuvre d’une démarche d’écoconception et aux investissements associés.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Écologie Programme n° 362 Justification au premier euro PLF 2023 -->
 
 Un partenariat avec BPI a été mis en œuvre afin d’accompagner les entreprises dans la mise en place d’une démarche d’écoconception prévoyant une première évaluation du coût environnemental d’un produit, service ou procédé à travers un diagnostic. L’enveloppe de 1 M€ permettra de financer 100 diagnostics en 2023, à destination uniquement des TPE, ETI, PME.
 
@@ -952,7 +928,6 @@ L’action 2 « Biodiversité, lutte contre l’artificialisation » recouvre l
 L’objectif est le maintien des écosystèmes terrestres, littoraux, maritimes et aquatiques en bon état, de manière à permettre aux territoires de s’adapter plus facilement aux effets du changement climatique et à divers risques pour ainsi être plus résilients.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 362 Écologie 33 -->
 
 <!-- tableau id=p033-t156 pages=33 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -991,7 +966,6 @@ L’accompagnement du Cerema lors de ces 3 éditions ainsi que le lancement d’
 Les besoins de CP sont destinés aux porteurs de projets lauréats du fonds versées en fonction de l’avancement des travaux réalisés dans le cadre de l’opération de recyclage des friches et selon l’échéancier prévu dans la convention signée avec l’État. Les besoins en CP sont évalués à 300 M€ pour 2023.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Écologie Programme n° 362 Justification au premier euro PLF 2023 -->
 
 ##### Biodiversité sur les territoires : 113,8 M€ de CP en 2023
 
@@ -1024,7 +998,6 @@ Les crédits consommés en 2022 étaient à destination :
 Les crédits prévus pour 2023 seront à destination des services déconcentrés, des parcs nationaux et de l’OFB. Ainsi, les structures poursuivront le suivi et le paiement des projets engagés. Par exemple, le parc national de la Vanoise achèvera la rénovation des refuges dans le parc national de la Vanoise et le parc amazonien de Guyane terminera les aménagements pour l’accueil du public dans les sentiers et les maisons du Parc.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 362 Écologie 35 -->
 
 ###### Protection du littoral :
 
@@ -1057,7 +1030,6 @@ Les bâtiments utiles à la gestion de crise devant faire l’objet d’un renfo
 Cette mesure vise à soutenir la modernisation des réseaux d’adduction d’eau potable, la mise aux normes des stations de traitement des eaux usées, la rénovation des réseaux d’assainissement et le dé-raccordement des rejets d’eau pluviale des réseaux d’assainissement et leur infiltration à la source. La totalité des AE a été engagée en 2021 et des paiements ont eu lieu en 2022. Au total, plus de 30 projets ont été achevés. Les besoins de CP 2023 sont estimés à 83,6 M€ et seront à destination des agences de l’eau pour la totalité de la somme.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Écologie Programme n° 362 Justification au premier euro PLF 2023 -->
 
 ###### Plan Eau Outre-mer :
 
@@ -1097,7 +1069,6 @@ Afin de réduire significativement les émissions directes de gaz à effet de se
 Pour encourager le développement de la part des énergies renouvelables dans la consommation énergétique des entreprises industrielles, une enveloppe est dédiée au soutien à des projets d’installation de chaudières biomasse, via des aides à l’investissement et au fonctionnement. Cette mesure permet ainsi de favoriser l’utilisation par l’industrie de chaleur issue de la biomasse, en substitution à de la chaleur issue d’énergies fossiles.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 362 Écologie 37 -->
 
 <!-- tableau id=p037-t178 pages=37 -->
 - **Titre** : ACTION 04 – Économie circulaire et circuits courts
@@ -1145,7 +1116,6 @@ L’intégralité des dispositifs d’aide de l’Ademe pour ce volet est déplo
 - Enfin, sur le dispositif « traçabilité bâtiment », 0,3 M€ seront engagés en 2022.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Écologie Programme n° 362 Justification au premier euro PLF 2023 -->
 
 Dans ce contexte, les crédits 2023 seront majoritairement à destination de ORPLAST ainsi que du réemploi, de la réparation et de la substitution des plastiques .
 
@@ -1185,7 +1155,6 @@ L’action Transition agricole du plan de relance vise à accélérer la transfo
 En 2023, 206 M€ de crédits de paiement sont demandés afin de financer les restes à payer sur engagements depuis le début du plan de relance.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 362 Écologie 39 -->
 
 <!-- tableau id=p039-t156 pages=39 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1229,7 +1198,6 @@ La création de nouvelles filières et la structuration des filières existantes
 Cette mesure vise à permettre aux agriculteurs qui s’installent de bénéficier d’un diagnostic et bilan carbone suivis d’un plan d’action et d’un accompagnement personnalisé pour s’engager dans un processus d’amélioration de la performance environnementale de leur exploitation. Elle leur permet de s’engager dans la transition agro-écologique et de se mobiliser dans la lutte contre le changement climatique. Les projets concernent principalement les grandes cultures, la polyculture-élevage, l’élevage (ruminants et porcins, pour l’essentiel), la viticulture, le maraîchage sous serre et l’arboriculture.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Écologie Programme n° 362 Justification au premier euro PLF 2023 -->
 
 ##### Plan Protéines végétales (16 M€ en CP en 2023)
 
@@ -1278,7 +1246,6 @@ Cette mesure vise à soutenir des projets locaux de refuges et d’association p
 Une prime à la conversion est destinée aux exploitants agricoles souhaitant acquérir des agro-équipements plus performants sur le plan environnemental afin de réduire leur consommation de produits phytosanitaires (le glyphosate par exemple), mais également de développer de nouvelles pratiques agro-écologiques (cultures combinées, amélioration de la couverture des sols, par exemple).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 362 Écologie 41 -->
 
 ###### Investissements dans des équipements de protection contre les aléas climatiques
 
@@ -1312,7 +1279,6 @@ Les collectivités territoriales pourront également être bénéficiaires des a
 Cette action du plan de relance soutient le développement de solutions vertueuses dans l’ensemble des dimensions du développement durable en matière de pêche et culture marine ainsi que d’infrastructures et d’équipements portuaires. Les ports, maillon clé de la logistique et de l’offre touristique et des territoires où ils sont implantés, doivent en effet poursuivre et intensifier leur action résolue et ambitieuse en matière d’exemplarité environnementale. Cette action a également vocation à accompagner la modernisation de la flotte de navires des affaires maritimes. Concernant la pêche et l’aquaculture, la vocation première des crédits mobilisés sera d’apporter des financements à des projets permettant de renforcer la performance environnementale et sociale du secteur, tout en renforçant sa résilience économique.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Écologie Programme n° 362 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p042-t179 pages=42 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1351,7 +1317,6 @@ L’action prévoit en 2023 de mobiliser 44 M€ en CP pour couvrir les restes 
 Les crédits du volet « soutien à l’investissement pour la modernisation du matériel d’exploitation, de transformation et de commercialisation des filières pêche et aquaculture » seront versés à FranceAgriMer (FAM) pour permettre de poursuivre la mise en place d’un programme d’aide aux projets d’investissements par appel à projets (AAP) pour les acteurs des filières de la pêche et de l’aquaculture (PME, organisations professionnelles, collectivités territoriales, établissements publics…).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 362 Écologie 43 -->
 
 Les crédits du volet « soutien aux projets de dynamisation de la filière pêche et aquaculture » sont destinés au programme d’aide aux opérations d’investissement pour les entreprises des filières pêche et aquaculture sur le format « guichet ».
 
@@ -1385,7 +1350,6 @@ Une partie des crédits de cette mesure est dédiée au financement des projets 
 L’action Infrastructures et mobilités vertes finance des solutions de mobilité plus respectueuses de l’environnement ; elle s’inscrit dans la logique des propositions portées par la Convention Citoyenne pour le Climat. En cohérence avec les objectifs définis par la loi d’orientation des mobilités (LOM), l’action concerne à la fois les transports individuels et les transports collectifs, afin d’avoir un impact positif pour le plus grand nombre d’utilisateurs. Les mesures portées par cette action permettront de diminuer l’empreinte carbone et environnementale des transports et de développer la part modale des modes de transports non routiers (ferroviaire et vélo notamment) tout en répondant aux problématiques d’accessibilité et de desserte des territoires.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Écologie Programme n° 362 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p044-t156 pages=44 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1431,7 +1395,6 @@ Bornes électriques : (15 M€)
 Les principales sociétés concessionnaires d’autoroute, telles que APRR, SANEF ou VINCI, ont toutes lancé leurs appels d’offres pour équiper en infrastructures de recharge les aires de service du réseau routier national dont elles sont concessionnaires. Les opérateurs de recharge sélectionnés bénéficient du financement prévu dans l’accompagnement du développement du réseau. Les sociétés concessionnaires doivent équiper l’intégralité des aires d’ici fin 2022. Le montant des paiements est estimé à 15 M€ en 2023.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 362 Écologie 45 -->
 
 ###### Ligne ferroviaire Lyon-Turin, voies navigables, voies réservées :
 
@@ -1462,7 +1425,6 @@ En 2022, l’arrêté du 15 mars 2022 a prévu d’affecter les crédits de la r
 Les réalisations s’étaleront sur 2022, 2023 et 2024 ce qui conduira à des décaissements de crédits jusqu’en 2024 voire 2025.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Écologie Programme n° 362 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p046-t161 pages=46 -->
 - **Titre** : ACTION 08 – Énergies et technologies vertes
@@ -1502,7 +1464,6 @@ La participation française au Projet Important d’Intérêt Européen Commun (
 - la décarbonation de l’industrie.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 362 Écologie 47 -->
 
 ##### Plans de soutien aéronautique et automobile : 82,2 M€ de CP en 2023
 
@@ -1523,7 +1484,6 @@ Au niveau programmatique, cette action a permis de lancer un ensemble de projets
 En 2023, 24,4 M€ de CP seront ouverts pour la modernisation industrielle et renforcement des compétences dans la filière.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Écologie Programme n° 362 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p048-t161 pages=48 -->
 - **Titre** : ACTION 09 – Dotation régionale d'investissement
@@ -1559,7 +1519,6 @@ Les ouvertures de crédits de paiement en 2023, à hauteur de 183,3 M€, perme
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Compétitivité Programme n° 363 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1580,7 +1539,6 @@ Par ailleurs, un plan de soutien à l’export (action n° 3) est déployé : 
 En outre, les crédits du plan de relance pour le financement de fonds d’étude et d’aide au secteur privé (FASEP) permettent de renforcer le soutien aux entreprises françaises qui souhaitent se positionner en amont de grands projets d’infrastructures ou de services dans les pays en développement ou les accompagner dans leur transition écologique.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 363 Compétitivité 51 -->
 
 La mise à niveau numérique de l’État, des territoires et des entreprises (action n° 4), ainsi que la modernisation des administrations régaliennes, constituent un enjeu central de modernisation au service de l’objectif de compétitivité porté par le programme. Un grand plan d’action pour moderniser les infrastructures numériques de L’État, des territoires et des entreprises est ainsi financé, notamment par le biais d’appels à projets, avec deux objectifs distincts  : monter en gamme pour les TPE, PME et ETI, grâce à un accompagnement vers les technologies de l’industrie du futur ou encore les solutions d’intelligence artificielle ; améliorer le service public pour L’État et les collectivités, à la fois par la qualité de vie au travail, par l’efficacité de l’action publique et par l’amélioration de la relation entre les usagers et ces services, par le biais d’un effort sans précédent en faveur des infrastructures et des équipements sur tous les territoires pour le confort des agents et des usagers.
 
@@ -1613,7 +1571,6 @@ Enfin, le secteur culturel fait l’objet de mesures spécifiques de soutien et 
 ##### INDICATEUR 5.1 : Rang de la France au sein de l’UE en matière d’intégration des technologies dans les entreprises
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Compétitivité Programme n° 363 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1643,7 +1600,6 @@ Cet objectif permet de mesurer l’efficacité des dispositifs de soutien aux en
 Ces interventions ont vocation à combler les défaillances du marché qui peuvent exister dans certains cas, notamment pour le financement des TPE, PME ou ETI, sans pour autant se substituer à l’intervention des acteurs privés. Les indicateurs de performance doivent permettre d’apprécier si les soutiens financiers apportés par Bpifrance sont ciblés sur les entreprises dont la croissance est limitée par leur capacité de financement et de mesurer l’effet des garanties sur le volume d’investissement déployé par les fonds dans les entreprises. Ils illustrent la capacité de Bpifrance à être un facteur de croissance pour les entreprises financées et un facteur d’accélération de déploiement des capitaux dans l’économie pour les fonds soutenus.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 363 Compétitivité 53 -->
 
 #### INDICATEUR
 
@@ -1682,7 +1638,6 @@ Le résultat 2021 indique que le taux de survie à trois ans des entreprises cr�
 Il convient toutefois de noter que l’évolution future de cet indicateur est soumise à de nombreuses inconnues indépendantes de l’action de Bpifrance. Ces aléas incluent notamment le comportement de la demande de financement émanant des entreprises sur les différents segments de marché couverts par la garantie, cette demande étant susceptible de varier en fonction de la conjoncture. D’autre part, le recours ou non à la garantie pour servir cette demande dépend du comportement des banques partenaires (politique commerciale, stratégie de gestion du risque, perception de ce niveau de risque en lien avec la conjoncture, etc…). Enfin, les performances des entreprises bénéficiaires ainsi que celles du contrefactuel dépendent également de nombreux facteurs indépendants de l’action de Bpifrance, et notamment de l’évolution de la conjoncture.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Compétitivité Programme n° 363 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1723,7 +1678,6 @@ Cet objectif se matérialise par le soutien à l’investissement des projets de
 Cela passe également par un soutien aux projets de localisation de l’activité industrielle dans les territoires. En effet, 70 % de l’industrie est située en dehors des grandes agglomérations et 71 % des investissements industriels étrangers sont localisés dans des communes de moins de 20 000 habitants. La crise a profondément affecté ce tissu industriel et risque de mettre durablement à l’arrêt l’investissement dans de nombreuses entreprises. Dans le cadre du Plan de relance, il a ainsi été décidé une action au plus près des territoires, afin de soutenir ces écosystèmes industriels locaux fragilisés et d’accélérer leurs projets d’investissements productifs, en particulier dans les Territoires d’industrie, contribuant à la relance de l’économie, la transition de l’industrie et la relocalisation de la production sur des segments stratégiques. Il prend la forme d’un soutien aux projets d’investissement à dimension industrielle, engagés dès la fin de l’année 2020 et susceptibles d’avoir des retombées socio-économiques fortes pour les territoires. Les projets sont identifiés dans les régions. La démarche est co-construite entre l’État et les Régions, animée dans le cadre du programme Territoires d’industrie.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 363 Compétitivité 55 -->
 
 #### INDICATEUR
 
@@ -1771,7 +1725,6 @@ Périmètre  : uniquement le flux de nouveaux contrats signés durant la périod
 Modalités de calcul : Nombre de missions VIE engagées dans les PME et les ETI.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Compétitivité Programme n° 363 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1810,7 +1763,6 @@ Aucune cible n’est prévue pour les années 2023 et suivantes, la mesure étan
 La numérisation des entreprises est un enjeu de compétitivité et de productivité de notre économie : la digitalisation des processus, la vente en ligne, la réputation et la notoriété sur internet, l’analyse des données, les choix informatiques (cloud) constituent un réservoir de croissance. La France est actuellement classée à la 11 ème place en Europe pour l’intégration des technologies numériques par les entreprises (Digital Economy and Society Index, 2020).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 363 Compétitivité 57 -->
 
 #### INDICATEUR
 
@@ -1851,7 +1803,6 @@ Pour améliorer l’intégration des technologies dans les PME et TPE française
 - 160 000 formations dans le cadre de France Num (formations-actions et MOOC Ma TPE a rdv avec le numérique).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Compétitivité Programme n° 363 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1900,7 +1851,6 @@ Pour améliorer l’intégration des technologies dans les PME et TPE française
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 363 Compétitivité 59 -->
 
 <!-- tableau id=p059-t226 pages=59 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1955,10 +1905,8 @@ Pour améliorer l’intégration des technologies dans les PME et TPE française
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Compétitivité Programme n° 363 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 363 Compétitivité 61 -->
 
 ## Justification au premier euro
 
@@ -1979,7 +1927,6 @@ Pour améliorer l’intégration des technologies dans les PME et TPE française
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Compétitivité Programme n° 363 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -2010,7 +1957,6 @@ Pour améliorer l’intégration des technologies dans les PME et TPE française
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 363 Compétitivité 63 -->
 
 ### Justification par action
 
@@ -2053,7 +1999,6 @@ Afin de poursuivre la réalisation des mesures de ce volet en 2023, initiée pou
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Compétitivité Programme n° 363 Justification au premier euro PLF 2023 -->
 
 Le Plan de relance comprend un axe relatif à la souveraineté technologique et industrielle, qui se matérialise notamment par un soutien à l’innovation ainsi qu’à la relocalisation, afin d’assurer l’indépendance et la résilience de l’économie française.
 
@@ -2089,7 +2034,6 @@ Le Plan de relance apporte un soutien financier aux entreprises, en particulier 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 363 Compétitivité 65 -->
 
 #### ACTION
 
@@ -2131,7 +2075,6 @@ Il s’agit d’appuyer les initiatives numériques à fort impact au sein de l�
 Sac à dos numérique de l’agent public : 15,0 M€ de CP en 2023 Il s’agit de moderniser le poste de travail des agents qui répond insuffisamment aux enjeux de mobilité, d’efficience, de personnalisation, de collaboration et de satisfaction des attentes des agents . L’objectif est de rechercher un meilleur compromis entre performance et sécurité, et d’accompagner les équipes à l’adaptation de leur fonctionnement autour d’outils numériques, afin de renforcer l’efficacité des agents, d’améliorer leur qualité de vie au travail et accroître l’attractivité de la fonction publique. Ces dépenses sont effectuées en titre 3 – dépenses de fonctionnement.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Compétitivité Programme n° 363 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p066-t188 pages=66 -->
 - **Titre** : ACTION 05 – Culture
@@ -2178,7 +2121,6 @@ Ces crédits seront mobilisés pour le paiement des décaissements associés aux
 - réinvestissement dans les autres équipements patrimoniaux (musées, archéologie, archives, etc.) afin de soutenir les investissements des collectivités territoriales dans ces institutions patrimoniales qui irriguent le territoire.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 363 Compétitivité 67 -->
 
 <!-- tableau id=p067-t161 pages=67 -->
 - **Titre** : ACTION 06 – Commandes militaires
@@ -2217,7 +2159,6 @@ En PLF pour 2023, 36,5 M€ de CP sont ouverts pour poursuivre le financement d
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Cohésion Programme n° 364 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2252,7 +2193,6 @@ Par ailleurs, le soutien aux personnes précaires est renforcé, par l’interm�
 Enfin, des efforts sont également consentis en faveur de la recherche (action n° 5) et de la coopération sanitaire (action n° 8) : des crédits additionnels à la trajectoire de la loi de programmation pour la recherche sont prévus dans le cadre du plan de relance au sein de ce programme pour accélérer la montée en charge des interventions de l’Agence nationale de la recherche ; des actions de soutien à des projets dans le secteur de la sécurité sanitaire et pour l’accès à un vaccin seront mises en place dans les pays en développement.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 364 Cohésion 71 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2273,7 +2213,6 @@ Enfin, des efforts sont également consentis en faveur de la recherche (action n
 ##### INDICATEUR 3.1 : Faciliter l'insertion dans l'emploi des jeunes
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Cohésion Programme n° 364 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2319,7 +2258,6 @@ Précisions méthodologiques
 Source des données :  Il s’agit du nombre d’entreprises ayant formulé une demande d’indemnisation auprès de l’agence de service des paiements (ASP). La donnée est produite par le système d’information de l’ASP. Elle fait ensuite l’objet d’un retraitement par le ministère du travail.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 364 Cohésion 73 -->
 
 #### INDICATEUR
 
@@ -2365,7 +2303,6 @@ Entre 2018 et 2021, l’alternance a connu une hausse sans précédent portée p
 Une aide à l’embauche des jeunes de moins de 26 ans a également été mise en œuvre.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Cohésion Programme n° 364 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -2422,7 +2359,6 @@ Point d’attention  : à partir de l’exercice 2021, les données de « réa
 En 2021, 733 200 contrats d’apprentissage ont été signés soit une hausse de 38 % par rapport à 2020, où 530 400 contrats avaient été signés, constituant déjà une augmentation de plus de 40 % par rapport à l’année 2019. En 2023, le Gouvernement poursuit son soutien à l’apprentissage avec l’objectif de poursuivre la dynamique d’entrées en contrats d’apprentissage, afin d’atteindre le million d’entrées en contrat d’ici 2027.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 364 Cohésion 75 -->
 
 Concernant l’insertion dans l’emploi, les dispositions de la loi du 5 septembre 2018 ont permis aux entreprises de s’inscrire dans une dynamique nouvelle en matière d’apprentissage, positionnant cette voie de formation au cœur des politiques de recrutements. L’apprentissage est désormais perçu comme une voie d’excellence qui permet à la fois de faciliter l’insertion professionnelle des jeunes et de renforcer les compétences détenues au sein des entreprises.
 
@@ -2443,7 +2379,6 @@ Enfin, les taux d’insertion dans l’emploi sont mesurés par le dispositif In
 Concernant les contrats de professionnalisation, ceux-ci sont de plus en plus utilisés pour former à un certificat de qualification professionnelle (CQP) ou une certification de branche, montrant l’intérêt de ce type de contrat pour l’acquisition de compétences correspondant aux besoins à court terme des entreprises et justifiant les projections à la hausse du taux d’insertion dans l’emploi après cette voie de formation.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Cohésion Programme n° 364 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2496,7 +2431,6 @@ Concernant les contrats de professionnalisation, ceux-ci sont de plus en plus ut
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 364 Cohésion 77 -->
 
 <!-- tableau id=p077-t201 pages=77 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -2538,7 +2472,6 @@ Concernant les contrats de professionnalisation, ceux-ci sont de plus en plus ut
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Cohésion Programme n° 364 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -2561,7 +2494,6 @@ Concernant les contrats de professionnalisation, ceux-ci sont de plus en plus ut
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 364 Cohésion 79 -->
 
 ### Dépenses pluriannuelles
 
@@ -2597,7 +2529,6 @@ Concernant les contrats de professionnalisation, ceux-ci sont de plus en plus ut
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Cohésion Programme n° 364 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -2639,7 +2570,6 @@ Les crédits ouverts visent à financer les restes-à-payer des primes exception
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 364 Cohésion 81 -->
 
 <!-- tableau id=p081-t161 pages=81 -->
 - **Titre** : ACTION 03 – Handicap
@@ -2687,7 +2617,6 @@ Les crédits ouverts visent à financer les restes-à-payer des primes exception
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cohésion Programme n° 364 Justification au premier euro PLF 2023 -->
 
 Le plan de relance se veut à la fois solidaire et territorial avec le souci d’impliquer et concerner tous les territoires à toutes les échelles. Ainsi, tant les Outre-mer, les territoires ruraux ou urbains, les villes de toutes tailles que les départements et les régions pourront bénéficier des moyens consacrés à la dynamisation territoriale. Il se traduira notamment par des contractualisations avec les collectivités locales pour accélérer la relance dans tous les territoires.
 
@@ -2724,7 +2653,6 @@ Ces crédits permettent enfin le déploiement du programme des Fabriques de terr
 Pour l’année 2023, une enveloppe de crédits de 113,21 M€ en CP est prévue pour assurer les paiements des projets en cours de réalisation
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 364 Cohésion 83 -->
 
 ##### Aide au développement d’une offre de tourisme durable. : 15,0 M€ de CP en 2023
 
@@ -2752,7 +2680,6 @@ Ces actions se poursuivront opérationnellement en 2023, au regard de la durée 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cohésion Programme n° 364 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

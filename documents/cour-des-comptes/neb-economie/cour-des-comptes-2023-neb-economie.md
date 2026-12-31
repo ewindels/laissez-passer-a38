@@ -72,7 +72,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - CHAPITRE III LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE SOUTIEN AUX ENTREPRISES ET À L’ÉCONOMIE — p. 47
@@ -108,7 +107,6 @@ Les dépenses totales se sont finalement établies à 5,05 Md€, soit moins des
 Les dépenses de masse salariale (+2,9 %) et les dépense de fonctionnement (+12,6 %) progressent de façon maîtrisée dans un contexte d’inflation soutenue. La hausse des dépenses de fonctionnement résulte pour moitié du rattachement à la mission Économie de l’opérateur
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Atout France, en lien avec la centralisation au ministère de l’économie de la politique relative au tourisme.
 
@@ -173,7 +171,6 @@ S’y ajoutent des crédits s’inscrivant dans une logique de projet au sein du
 [^6]: 6 Cour des comptes, Analyse de l’exécution budgétaire 2021 de la mission Économie, avril 2023, p 41. 7 Projet de loi de finance rectificatif 2021 n°1.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Mission Économie
 
@@ -260,7 +257,6 @@ Le montant des crédits de paiement voté en lois de finances initiale (LFI) pou
 Par rapport à 2022, les crédits de la mission Économie inscrits en LFI pour 2023 ont quasiment doublé tant en AE (+122 %) qu’en CP (+97 %).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : de la LFI 2022 à la LFI 2023 (CP, en M€)
 
@@ -297,7 +293,6 @@ La principale hausse des dépenses d’intervention présentée en LFI sur le pr
 [^11]: 11 Cour des comptes, L’épargne réglementée, 2016-2021, observations définitives, 2022. 12 Les crédits prévus sur le programme 134 pour le transport postal de presse augmentent de 10 M€ entre la LFI 2022 (30 M€) et la LFI 2023 (40 M€). Cependant, la dépense constatée en 2022 ayant été de 84 M€, la dépense constatée en 2023 (40 M€) diminue de 44 M€ par rapport à 2022. Ce phénomène est lié au fait que la DGE verse cette compensation, au titre d’une année N, sur les deux exercices N et N+1.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 auparavant financé au sein de la mission Investissements d’avenir et 5,4 M€ pour le financement de la participation à l’exposition universelle d’Osaka.
 
@@ -344,7 +339,6 @@ Contrairement à 2022, aucun décret d’avance n’est venu abonder les crédit
 [^14]: 14 Conformément à l'article 33 de la loi organique n° 2021-1836 du 28 décembre 2021. 15 Amendement n° II-3254. 16 Projet de loi de finances rectificative n° 1 pour 2022, p 98.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le principal mouvement concerne le programme 343 qui a bénéficié d’un transfert en gestion de 15,5 M€ en AE uniquement, en provenance du programme 349 - Transformation publique. Ces crédits seront reportés sur 2024 afin d’abonder la nouvelle action 3 « Inclusion numérique » du programme 343 créée par la LFI 2024 afin de financer le dispositif des conseillers numériques des maisons France Services.
 
@@ -429,7 +423,6 @@ Les dépenses d’intervention atteignent 3,6 Md€ en 2023 contre 2,4 Md€ en 
 Les dépenses du guichet « gaz et électricité » des entreprises créé dans le cadre du Plan de résilience atteignent 1,1 Md€ en 2023 pour 6,9 Md€ de crédits ouverts (4 Md€ votés en LFI pour 2023 et 2,9 Md€ issus de reports de 2022). Le taux de consommation des crédits de cette mesure est de 16 % en 2023 après une exécution de 2,6 % en 2022. La budgétisation de ces aides a été excessive pour la seconde année consécutive, comme la Cour l’avait signalé en avril 202317 (cf. point d’attention 2.1.A).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 La compensation carbone en faveur des entreprises électro-intensives constitue la deuxième dépense la plus dynamique de la mission : elle progresse de 475 M€ par rapport à 2022 (+149 %) pour s’établir à 793 M€. Portée par la consommation électrique des entreprises et par un prix du carbone destiné à poursuivre sa hausse d’ici à 2030, cette dépense pourrait connaître une augmentation tendancielle de 200 M€ à 400 M€ par an d’ici à 2027 (cf. 1.4).
 
@@ -499,7 +492,6 @@ D’autre part, la progression de ces dépenses traduit la lente montée en char
 [^23]: 23 Décret n° 2023-1117 du 30 novembre 2023 portant création d'une aide pour les services réguliers de transport public de personnes routiers et guidés urbains particulièrement affectés par la crise sanitaire de 2020. 24 Cf. décision de la Commission européenne du 30 novembre 2023 : aide d’État SA.108576(2023/N), Compensation du dommage subi par la RATP en raison de la pandémie de COVID-19. Après une pré-notification le 7 juillet, la France notifié cette aide à la Commission européenne le 20 novembre 2023. 25 Plan pour la reconquête et la transformation du tourisme (plan « Destination France »), présenté le 20 novembre 2021 par le Premier ministre. 26 Décret n° 2023-993 du 27 octobre 2023 relatif à l'instauration du fonds territorial d'accessibilité à destination des micro, petites et moyennes entreprises classées établissements recevant du public de cinquième catégorie.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Même diminuées des dépenses liées à la crise sanitaire et à la guerre en Ukraine, les dépenses d’intervention de la mission Économie augmentent de 50 % par rapport à 2022, prolongeant le rythme d’augmentation observé depuis 2019 (+51 % par an en moyenne).
 
@@ -577,7 +569,6 @@ Source : Cour des comptes d’après les données transmises par le RFFiM
 Les dépenses de masse salariale de la mission Économie s’établissent à 904,1 M€ en 2022, dont 217,5 M€ de versements au CAS Pensions. Ces dépenses progressent de 25,3 M€ (contre 12,8 M€ en 2022). Cette augmentation résulte à hauteur de 12,1 M€ des mesures d’augmentation de la valeur du point d’indice décidées en juillet 2022 (+3,5 %) et 2023 (+1,5 %). Le coût des mesures catégorielles augmente de 7,7 M€ et les dépenses relatives à la garantie individuelle de pouvoir d’achat (GIPA) et aux bas salaires de 1,6 M€ par rapport à 2022.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : masse salariale de la Mission Économie
 
@@ -655,7 +646,6 @@ Les restes à payer de la mission diminuent de 470 M€ par rapport à 2022, en 
 [^29]: 29 Convention du 20 décembre 2022 conclue entre l’État, Bpifrance SA et Bpifrance Assurance Export. 30 Annexe 1 de la convention du 20 décembre 2022 précitée. 31 Cf. 1.3.A p 21.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### IV - Une trajectoire budgétaire dont la conformité aux plafonds pluriannuels reste à garantir
 
@@ -706,7 +696,6 @@ Concernant l’année 2024, 304 M€ ont été annulés le 21 février 202435, m
 [^34]: 34 L’intensité de l’aide, correspondant actuellement à 75 % des coûts indirects éligibles de l’entreprise, est fixée à l’article L. 122-8 du code de l’énergie. 35 Décret n° 2024-124 du 21 février 2024 portant annulation de crédits. Les annulations portent sur 177 M€ pour le programme 134, 117 M€ pour le Plan France très haut débit (programme 343), 8 M€ pour le programme 305 et 2 M€ pour le programme 220. 36 Arrêté du 12 mars 2024 portant report de crédits.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Pour la mission Économie, les crédits reportés pour le financement de mesures nouvelles en 2024 sont donc d’un montant dix fois supérieur à celui des crédits annulés fin février pour « réduire les dépenses de l’État et maîtriser son déficit »38.
 
@@ -751,7 +740,6 @@ D’autre part, l’administration disposait d’informations montrant que ses h
 [^40]: 40 Insee, Note de conjoncture - décembre 2022, 15 décembre 2022 p. 8. Enquête disponible en ligne : Les entreprises face à la hausse des prix de l’énergie : des situations et des réactions contrastées. 41 Encadrement temporaire de crise pour les mesures d’aide d’État visant à soutenir l’économie à la suite de l’agression de la Russie contre l’Ukraine, communication de la Commission européenne du 23 mars 2022 (2022/C 131 I/01). 42 Insee, Note de conjoncture - décembre 2022, 15 décembre 2022.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Face à ces facteurs de limitation de la dépense, les facteurs d’augmentation pour 2023 (assouplissement des critères pour les aides de faible montant, hausse des plafonds, éligibilité des opérateurs publics45) n’ont pas été évalués convenablement.
 
@@ -790,7 +778,6 @@ En revanche, l’aide est intervenue dans le contexte de négociations entre la 
 [^49]: 49 Art. 1er du décret n° 2023-1117 du 30 novembre 2023 portant création d'une aide pour les services réguliers de transport public de personnes routiers et guidés urbains particulièrement affectés par la crise sanitaire de 2020. 50 Articles 2 et 3 du décret n° 2023-1117 précité. 51 Cf. Décision de la Commission européenne du 30 novembre 2023 : Aide d’État SA.108576(2023/N), Compensation du dommage subi par la RATP en raison de la pandémie de covid 19. 52 Soit une perte brute de 80,9 M€ diminué d’un montant de 30 M€ lié notamment à l’abattement des charges sociales et taxes sur les rémunérations sur le chômage partiel et à des régularisations de recettes publicitaires.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Dans ce contexte, la justification de cette aide, qui n’a été mentionnée dans aucun document budgétaire du PLF 2023, pas plus que dans le PLFG 2023, soulève des interrogations.
 
@@ -829,7 +816,6 @@ Par ailleurs, le schéma d’emploi du programme 220 était fixé à +4 ETP57. L
 [^54]: 54 Cour des comptes, Institut national de la statistique et des études économiques, exercices 2016-2021, observations définitives, juillet 2022. 55 Arrêté du 11 août 2023 relatif aux conditions de tarification s'appliquant aux prestations de service effectuées par l'Institut national de la statistique et des études économiques. 56 Le respect des cibles n’est pas encore connu pour certaines actions. 57 - 4 en LFI, porté à + 4 à la suite des mouvements opérés en gestion : transfert de 3 ETP attachés au service ProConnect depuis le programme 318 et augmentation de 5 élèves de la promotion de l’ENSAI (attachés statisticiens), soit +8 ETP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t152 pages=38 -->
 - **Titre** : Tableau n° 3 : la trajectoire budgétaire prévue par les COM 2019-2022 et 2023-2025 et la consommation par l’Insee (en M€)
@@ -887,7 +873,6 @@ La rémunération de la Banque de France au titre des actions qu’elle effectue
 [^58]: 58 Institut d’émission des départements d’outre-mer, société filiale de la Banque de France qui assure, par délégation de cette dernière, les missions de banque centrale dans les départements et collectivités d'outre-mer dont la monnaie est l'euro. 59 Institut d’émission d’outre-mer, établissement public rattaché à la Banque de France qui assure le rôle de banque centrale dans les collectivités ayant pour monnaie le franc Pacifique.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Le contrat fixe un volume prévisionnel de dossiers de surendettements, sur la base duquel est arrêté le montant de la rémunération. En application des modalités d’ajustement du contrat de performance à la volumétrie réelle pour l’année n+1 dans les cas où le nombre de dossiers serait supérieur ou inférieur à 5 000 pour l’année n-1 par rapport à celui mentionné dans l’échéancier, les montants prévus pour l’année 2023 ont été revus par avenant60.
 
@@ -951,7 +936,6 @@ En contrepartie de la rémunération de 303 M€ versée au titre de la MAB, l�
 [^61]: 61 Arrêté du 9 août 2021 fixant la rémunération complémentaire de La Banque Postale au titre des obligations qui lui incombent en matière de distribution et de fonctionnement du livret A 62 Conformément à la décision de la commission du 20 décembre 2011 relative à l’application de l’article 106, paragraphe 2, du traité sur le fonctionnement de l’Union européenne aux aides d’État sous forme de compensations de service public octroyées à certaines entreprises chargées de la gestion de services d’intérêt économique général (22) 63 Article L.221-6 du code monétaire et financier. 64 Art. 184 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Or le décret du 6 décembre 202366 fourni par l’administration comme base juridique à ce prélèvement est relatif à la rémunération de la garantie octroyée par l’État au fonds d’épargne pour un montant total de 600 M€, (contre 310 M€ en 2022), dont 303 M€ constituent en fait le versement permettant de neutraliser le coût des missions d’accessibilité bancaire.
 
@@ -984,7 +968,6 @@ Doté de 900 M€ par l’ex-programme 323, le fonds a été abondé par les cr�
 [^73]: 73 Les chiffres de ce paragraphe sont repris de l’avenant n° 1 du 9 janvier 2023 à la convention à la convention du 10 décembre 2021 entre l’État et la CDC relative à la gestion des fonds du plan « France très haut débit ». 74 Total des consommations d’AE au 31/12/23.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t138 pages=44 -->
 - **Titre** : Tableau n° 5 : consommation des crédits au titre du Plan France très haut débit
@@ -1043,7 +1026,6 @@ Bien que la direction du budget estime que « les conditions de marché pourraie
 78L’échéance des derniers paiements pour le programme 364 est passée de 2025 à 2027 entre le PLF 2023 et le PLF 2024. 79 PAP 2022 de la Mission Économie, p. 152. 80 En 2022, le programme 367 a été financé par des reports de crédit de 2 Md€, l’ouverture de 0,7 Md€ en LFI et de 12,7 Md€ en LFR, en vue de l’offre publique d’achat de l’État concernant EDF. Sur ce total de 15,4 Md€, 11,4 Md€ ont été versés au CAS PFE en 2023. 81 Arrêté du 10 mars 2023 portant report de crédits.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 moins partiellement, de futures opérations patrimoniales par des recettes de cessions et de limiter les versements issus du budget général », le programme 367 a été maintenu en 2024. Compte tenu de l’absence de crédits demandés au PLF 2024, seul un nouveau report de crédits de 2 Md€, permettra le financement du programme, sans que les perspectives de dépense aient pourtant été précisées.
 
@@ -1074,7 +1056,6 @@ Toutefois, le montant de 7,4 Md€ de dépenses fiscales figurant au PLF de 2024
 [^85]: 85 Cf. annexe 3 concernant le chiffrage de dépenses fiscales pour 2022. 86 Dépenses fiscales n° 90202, 210328, 220106, 220107, 260101 et 260201. 87 Dépenses fiscales n° 200401 et 230102.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Ainsi, trois mesures pérennes88 ne sont pas chiffrées pour 2023 au PLF 2024, pour un montant que la Cour évalue à 0,5 Md€ (coût constaté en 2022). Par ailleurs, du fait du « bouclier tarifaire » appliqué depuis 2022, le tarif de référence (22,5 €/MWh) et les tarifs réduits de taxe sur la consommation finale d’électricité (TCFE) ont tous été ramenés à 0,5 €/MWh89 en réponse à la hausse des prix de l’énergie. Le coût de cet alignement s’est élevé à 8,8 Md€ en 2023 concernant l’accise sur l’électricité90. Cette mesure se substitue provisoirement aux dépenses fiscales de la mission Économie concernant la TCFE, mais cette moindre recette liée aux tarifs réduits de TCFE, d’un coût de 1,4 Md€ pour la mission en 2021, subsiste. Du fait de l’application mécanique des conventions de présentation de l’administration, ce coût n’est plus directement visible au sein des documents budgétaires.
 
@@ -1107,7 +1088,6 @@ Conformément à la recommandation formulée par la Cour au titre de l’exercic
 [^94]: 94 Cour des comptes, Analyse de l’exécution budgétaire 2021 de la mission Économie, juillet 2022, p 51. 95 Inspection générale des finances, Conseil général de l’économie, Suivi et mesure de la performance des dépenses fiscales du programme 134, juin 2022. 96 Cour des comptes, Analyse de l’exécution budgétaire 2022 de la mission Économie, avril 2023, p 51-52. 97 Mesure n° 300204 - Exonération d’impôt sur les sociétés de la valeur nette de l’avantage en nature consenti par les personnes morales pour transférer gratuitement à leurs membres la jouissance d’un bien meuble ou immeuble. 98 Mesure n°110228 - Crédit d’impôt au titre de la souscription de parts de fonds d’investissement de proximité. 99 Mesure n°730221- Taux de 10 % applicable aux ventes à consommer sur place, à l’exception des ventes de boissons alcooliques.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Pour 2023, la direction de la législation fiscale (DLF) indique qu’elle a proposé d’inscrire dans un programme d’évaluation cinq mesures100 parmi celles dont l’IGF et le CGE avaient proposé l’évaluation. Ce processus n’a donc connu aucun progrès entre juin 2022 et février 2024.
 
@@ -1159,7 +1139,6 @@ L’INPI est un établissement public dont la mission principale est d’instrui
 [^104]: 104 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et à la transformation des entreprises.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 L’année 2023 a été marquée par les difficultés liées à la mise en place du guichet unique des formalités d’entreprises et la création du registre général des données des entreprises, prévus par les articles 1 et 2 de la loi PACTE. Le guichet unique a été ouvert aux grand public (entreprises et particuliers) le 1er janvier 2022, en parallèle du maintien des dispositifs des six réseaux de centres de formalités des entreprises (CFE) dont la fermeture est intervenue le 31 décembre 2022. Le registre national des entreprises (RNE) devait être opérationnel au 1er janvier 2023, en dépit de difficultés récurrentes105. Ces difficultés se sont poursuivies et ont occasionné de nombreux dysfonctionnements, conduisant à reporter le déploiement et à rétablir le dispositif antérieur, Infogreffe, jusqu’au 30 juin 2023. Un audit flash a été mené par la Cour des comptes106, recommandant l’adoption d’un plan d’action partagé par les parties prenantes.
 
@@ -1203,7 +1182,6 @@ L’opérateur connait également une diminution de son plafond d’emploi, lié
 [^110]: 110 Hors salaires des VIE. 111 Cour des comptes, Les dispositifs de soutien à l’exportation. Une efficacité à renforcer, un modèle à repenser, rapport public thématique, octobre 2022.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### III - La fiscalité affectée à certains organismes
 
@@ -1269,7 +1247,6 @@ Le contrat d’objectifs et de performance 2023-2027, signé le 12 avril 2023, n
 [^116]: 116 Cour des comptes, Les chambres de commerce et d’industrie et les chambres de métier et de l’artisanat : des réseaux en mutation, un avenir à mieux définir, rapport public annuel 2021.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ### IV - Les fonds sans personnalité juridique
 
@@ -1298,7 +1275,6 @@ La Cour formule la recommandation suivante :
 ## Annexes
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : évolution de la rémunération de la Banque de France au regard des prestations effectuées
 
@@ -1380,7 +1356,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t158 pages=62 -->
 - **Titre** : Annexe n° 3 :  suivi des recommandations

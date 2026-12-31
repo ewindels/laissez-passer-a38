@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2019
 
@@ -86,7 +85,6 @@ Par ailleurs, les contributions des opérateurs à la réalisation des dépenses
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 7 -->
 
 ## LA NOTION D’OPÉRATEURS DE L’ÉTAT
 
@@ -127,7 +125,6 @@ C’est sur la base de l’ensemble de ces critères permettant de caractériser
 Les opérateurs de l’État perçoivent une subvention pour charges de service public (SCSP) destinée à couvrir leurs dépenses d’exploitation courante (personnels rémunérés par l’opérateur et fonctionnement). Seuls les organismes qualifiés d’opérateurs de l’État peuvent recevoir des subventions pour charges de service public, imputées en catégorie 32 de la nomenclature par nature du budget de l’État. En effet, les organismes n’ayant pas la qualification d’opérateur n’ont pas vocation à recevoir des subventions d’exploitation récurrentes et les subventions que l’État leur octroie sont imputées en dépenses d’intervention du budget de l’État (titre 6). La SCSP peut être soumise à un taux de mise en réserve réduit tenant compte de la part destinée à couvrir les dépenses de personnel des opérateurs. Les taux de mise en réserve retenus par le gouvernement figurent chaque année dans l’exposé général des motifs du projet de loi de finances (PLF).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Opérateurs de l’État PLF 2019 -->
 
 Les opérateurs sont soumis à un plafond d'autorisations d'emplois voté chaque année par le Parlement (article 64 de la LFI 2008). Ce plafond d’emplois est voté au niveau du programme.
 
@@ -154,7 +151,6 @@ Si les notions d’opérateur de l’État et d’ODAC sont proches, tous les op
 Le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (« décret GBCP ») a créé la notion d’ « organismes ». Entités relevant du champ d’application des titres I et III de ce décret, les « organismes » ont été l’objet d’une refonte de leur régime budgétaire et comptable, avec pour objectif de garantir une meilleure maîtrise de leurs dépenses et la modernisation de leur gestion. Le champ du décret GBCP est adossé à la notion d’APU, mettant ainsi en œuvre les principes de régularité et de sincérité des comptes des APU posé à l’article 47-2 de la Constitution et permettant la mise en œuvre de la stratégie pluriannuelle des finances publiques portant sur ce même périmètre.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 9 -->
 
 ## LE PAYSAGE DES OPÉRATEURS DE L’ÉTAT EN 2019
 
@@ -185,7 +181,6 @@ L’établissement public du domaine de Chambord est sorti du champ des opérate
 L’Agence pour la rénovation urbaine (ANRU) sort également du champ des opérateurs en 2019, en dépit de ses caractéristiques relevant, en principe, du périmètre des opérateurs de l’État (missions de service public, contrôle de l’État, financement public via des subventions budgétaires et des contributions issues de taxes affectées, classification par l’Insee comme organisme divers d’administration centrale au sens de la comptabilité nationale).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Opérateurs de l’État PLF 2019 -->
 
 - 5 suppressions :
 
@@ -204,7 +199,6 @@ L’établissement public du Palais de justice de Paris (EPPJP) devrait être di
 L'École nationale supérieure de céramique industrielle a été intégrée à l'université de Limoges (décret n° 2016-1741 du 15 décembre 2016).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 11 -->
 
 ## DIVERSITÉ ET HÉTÉROGÉNÉITÉ DU PAYSAGE
 
@@ -245,7 +239,6 @@ Le champ des opérateurs se caractérise par une grande hétérogénéité quant
 Source PAP 2019
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p012-t122 pages=12 -->
 - **Titre** : Les opérateurs (hors catégories d’opérateurs) dont les effectifs sont les moins élevés :
@@ -268,7 +261,6 @@ Emplois en fonction dans l’opérateur qu’ils soient rémunérés par l’op�
 et ressources des opérateurs (subventions État + taxes affectées) Source PAP 2019
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 13 -->
 
 Emplois en fonction dans l’opérateur qu’ils soient rémunérés par l’opérateur ou par l’État ou d’autres organismes
 
@@ -296,7 +288,6 @@ et ressources des opérateurs (subventions État + taxes affectées) Source PAP 
 Le champ des opérateurs de l’État se caractérise également par une grande variété de politiques publiques mises en œuvre, couvrant la quasi-totalité du périmètre d’intervention de l’État. Les 484 opérateurs de l’État du PLF 2019 sont rattachés à 55 programmes relevant de 25 missions différentes du budget général.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Opérateurs de l’État PLF 2019 -->
 
 Source PAP 2019
 
@@ -305,7 +296,6 @@ Source PAP 2019
 Certains programmes dépendent très largement des opérateurs pour conduire leurs politiques publiques. Le tableau ci-dessous recense les programmes dont au moins 30 % des crédits sont destinés aux opérateurs (ou à l’opérateur) qu’ils financent. Le volume de crédits (Titre 3, 6 et 7 en crédits de paiement) destinés aux opérateurs cités ci-dessous représente 38 Mds€ au PLF 2019 sur un total de 44 Mds€ inscrits en faveur des opérateurs dans le budget de l’État, soit 86 %.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 15 -->
 
 <!-- tableau id=p015-t105 pages=15 -->
 - **Titre** : Pourcentage des financements aux opérateurs dans les crédits du programme
@@ -349,7 +339,6 @@ Certains programmes dépendent très largement des opérateurs pour conduire leu
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérateurs de l’État PLF 2019 -->
 
 ## Des financements révélateurs de la diversité des missions des opérateurs
 
@@ -394,7 +383,6 @@ Les autres opérateurs peuvent être regroupés selon d’autres typologies. Ain
 - Les opérateurs de contrôle et de régulation d’une activité ou d’un secteur : le Conseil national des activités privées de sécurité (CNAPS) ; l’Agence nationale des fréquences (ANFr) ; l’Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (ANSéS) ; l’Agence nationale de sécurité du médicament et des produits de santé (ANSM), l’Agence nationale de contrôle du logement social (ANCOLS) ; l’Établissement public de sécurité ferroviaire (EPSF) ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 17 -->
 
 - Les opérateurs de recherche et d’expertise : le Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement (CEREMA) ; l’Institut national de l'environnement industriel et des risques (INERIS) ; le Bureau de recherches géologiques et minières (BRGM) ; l’Institut de recherche pour le développement (IRD) ;
 
@@ -409,7 +397,6 @@ Les autres opérateurs peuvent être regroupés selon d’autres typologies. Ain
 - Les opérateurs de productions artistiques : théâtres, opéras, orchestres.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérateurs de l’État PLF 2019 -->
 
 ## LES DÉMARCHES DE RATIONALISATION DU PAYSAGE DES OPÉRATEURS DE L’ÉTAT
 
@@ -432,7 +419,6 @@ Hors opérateurs créés à la suite de fusion, 69 nouveaux opérateurs ont ét�
 De plus, près de 80 opérateurs ont disparu suite à des fusions. Une quarantaine de fusions impliquant 106 opérateurs a conduit à la naissance de 28 nouveaux établissements. Parmi les fusions d’opérateurs les plus importantes réalisées, on peut citer le Réseau Canopé en 2015 résultant de la fusion du Centre national de documentation pédagogique (CNDP) et des Centres régionaux de documentation pédagogique (CRDP), l’Agence française de la biodiversité (AFB) née en 2016 de la fusion de quatre établissements : l’Office national de l'eau et des milieux aquatiques (ONEMA), Parc nationaux de France, l’Agence des aires maritimes protégées et le groupement d'intérêt public Atelier technique des espaces naturels (GIP ATEN), « Santé publique France » en 2016 qui regroupe quatre établissements : l’Établissement de préparation et de réponse aux urgences sanitaires (EPRUS), l’Institut de veille sanitaire (INVS), l’Institut national de prévention et d'éducation pour la santé (INPES) et le Groupement d'intérêt public Addictions drogues alcool info service (GIP Adalis) et les Agences régionales de santé passées de 26 à 17 en 2016 dans le cadre de la réforme territoriale. Les fusions opérées depuis 2008 ont conduit également à réduire sensiblement le nombre d’établissements publics à caractère scientifique, culturel et professionnel (EPSCP), donnant lieu à la création de nouveaux établissements de taille plus importante mais en moins grand nombre : les universités d’Aix-Marseille, de Lorraine, de Bordeaux, de Grenoble, de Clermont-Ferrand et plus récemment, Sorbonne université et l’université de Lille. Des fusions ont également concerné les écoles d’ingénieurs (l’Institut Mines Télécom né de la fusion de l’Institut Mines-Télécom avec 5 écoles de mines en 2017), ainsi que des écoles d’enseignement agricole. Au final, le nombre des opérateurs de la mission recherche et enseignement supérieur a été abaissé de 320 à 270 opérateurs.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 19 -->
 
 ## Les ré-internalisations
 
@@ -445,7 +431,6 @@ Certains opérateurs ont été dissous comme le GIP pour l’Éducation numériq
 Source : jaunes opérateurs 2008 à 2018
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérateurs de l’État PLF 2019 -->
 
 ## LES FINANCEMENTS DE L’ÉTAT ET LES EMPLOIS DES OPÉRATEURS DE L’ÉTAT EN 2019
 
@@ -479,7 +464,6 @@ En PLF 2019, les 484 opérateurs de l’État bénéficieront d'un total de 50 5
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 21 -->
 
 ## Les subventions pour charges de service public (SCSP)
 
@@ -510,7 +494,6 @@ Sur un total de 26 opérateurs bénéficiaires de taxes affectées au PLF 2019, 
 Le tableau ci-dessous ne présente qu’une vision partielle des ressources fiscales affectées. Le périmètre pris en compte ne porte que sur le champ strict des opérateurs. Ainsi les ressources fiscales versées aux chambres de commerce et d’industrie et autres entités ne sont pas présentées dans la mesure où ces organismes ne sont pas qualifiés d’opérateurs de l’Etat. La présentation globale des taxes affectées figure à l’annexe du PLF « Évaluations des voies et moyens » – Tome I – Les évaluations de recettes.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p022-t166 pages=22 -->
 - **Titre** : Taxes affectées aux opérateurs de l'Etat
@@ -553,7 +536,6 @@ Le tableau ci-dessous ne présente qu’une vision partielle des ressources fisc
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 23 -->
 
 ## FINANCEMENT DE L’ÉTAT AUX OPÉRATEURS DE L’ÉTAT À PÉRIMÈTRE CONSTANT
 
@@ -600,7 +582,6 @@ source PAP 2019  et Voies et moyens tome 1
 A champ constant, les financements de l’État à ses opérateurs diminuent pour la seconde année consécutive (-1,4 % en PLF 2019 par rapport à la LFI 2018 au format PLF 2019).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérateurs de l’État PLF 2019 -->
 
 ## EMPLOIS DES OPÉRATEURS DE L’ÉTAT EN PLF 2019
 
@@ -652,7 +633,6 @@ L’évolution courante des autorisations d’emplois des opérateurs entre la l
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 25 -->
 
 <!-- tableau id=p025-t102 pages=25 -->
 - **Titre** : Détail des emplois rémunérés par les opérateurs
@@ -719,7 +699,6 @@ L’évolution courante des autorisations d’emplois des opérateurs entre la l
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérateurs de l’État PLF 2019 -->
 
 ## LES CADRES DE GOUVERNANCE ET DE GESTION
 
@@ -742,12 +721,10 @@ Cette réforme a unifié le cadre budgétaire et comptable des organismes qui y 
 Dans le prolongement des orientations du programme « Action publique 2022 », le décret GBCP a récemment été révisé par un décret du 24 septembre 2018 dans un objectif de plus grande responsabilisation des gestionnaires et d’allégement des contrôles a priori. En application de ces dernières évolutions, le contrôle des actes de personnel est allégé dans le champ de l’État comme des organismes et les contrôles pourront être davantage modulés au regard des enjeux et des risques. Les ordonnateurs des organismes pourront également plus aisément disposer des marges de manœuvre dégagées en gestion avec un recours moins  encadré à la fongibilité asymétrique. Cette récente modernisation de la gestion budgétaire et comptable publique ouvre également la voie à la mise en œuvre d’expérimentations, avec notamment la possibilité de déroger aux règles relatives à l’exercice de la tutelle des organismes fixées au décret GBCP.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 27 -->
 
 # BUDGETS INITIAUX 2018 DES OPÉRATEURS DE L’ÉTAT
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérateurs de l’État PLF 2019 -->
 
 ## Académie des technologies
 
@@ -796,7 +773,6 @@ Dans le prolongement des orientations du programme « Action publique 2022 », l
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 29 -->
 
 ## ADEME - Agence de l'environnement et de la maîtrise de l'énergie
 
@@ -852,7 +828,6 @@ Dans le prolongement des orientations du programme « Action publique 2022 », l
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérateurs de l’État PLF 2019 -->
 
 ## AEFE - Agence pour l'enseignement français à l'étranger
 
@@ -900,7 +875,6 @@ Dans le prolongement des orientations du programme « Action publique 2022 », l
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 31 -->
 
 ## AFA - Agence française de l'adoption
 
@@ -947,7 +921,6 @@ Dans le prolongement des orientations du programme « Action publique 2022 », l
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérateurs de l’État PLF 2019 -->
 
 ## AFB - Agence française pour la biodiversité
 
@@ -1002,7 +975,6 @@ Dans le prolongement des orientations du programme « Action publique 2022 », l
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 33 -->
 
 ## AFITF - Agence de financement des infrastructures de transport de France
 
@@ -1051,7 +1023,6 @@ Dans le prolongement des orientations du programme « Action publique 2022 », l
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérateurs de l’État PLF 2019 -->
 
 ## AFPA - Agence nationale pour la formation professionnelle des adultes
 
@@ -1092,7 +1063,6 @@ Dans le prolongement des orientations du programme « Action publique 2022 », l
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 35 -->
 
 ## AFR - Académie de France à Rome
 
@@ -1146,7 +1116,6 @@ Dans le prolongement des orientations du programme « Action publique 2022 », l
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p036-t126 pages=36 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -1198,7 +1167,6 @@ Dans le prolongement des orientations du programme « Action publique 2022 », l
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 37 -->
 
 <!-- tableau id=p037-t103 pages=37 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -1252,7 +1220,6 @@ Dans le prolongement des orientations du programme « Action publique 2022 », l
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p038-t114 pages=38 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -1305,7 +1272,6 @@ Dans le prolongement des orientations du programme « Action publique 2022 », l
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 39 -->
 
 <!-- tableau id=p039-t103 pages=39 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -1358,7 +1324,6 @@ Dans le prolongement des orientations du programme « Action publique 2022 », l
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p040-t114 pages=40 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -1414,7 +1379,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 41 -->
 
 <!-- tableau id=p041-t103 pages=41 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -1467,7 +1431,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p042-t114 pages=42 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -1524,7 +1487,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 43 -->
 
 <!-- tableau id=p043-t103 pages=43 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -1574,7 +1536,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p044-t114 pages=44 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -1630,7 +1591,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 45 -->
 
 <!-- tableau id=p045-t120 pages=45 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -1679,7 +1639,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p046-t130 pages=46 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -1730,7 +1689,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 47 -->
 
 <!-- tableau id=p047-t120 pages=47 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -1780,7 +1738,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p048-t130 pages=48 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -1837,7 +1794,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 49 -->
 
 <!-- tableau id=p049-t120 pages=49 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -1896,7 +1852,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p050-t130 pages=50 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -1958,7 +1913,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 51 -->
 
 ## ASC - Agence du Service Civique
 
@@ -2019,7 +1973,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Opérateurs de l’État PLF 2019 -->
 
 ## ASP - Agence de services et de paiement
 
@@ -2073,7 +2026,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 53 -->
 
 ## Associations de coordination technique agricole et des industries agroalimentaires
 
@@ -2126,7 +2078,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Opérateurs de l’État PLF 2019 -->
 
 ## Atout-France
 
@@ -2179,7 +2130,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 55 -->
 
 ## Autres opérateurs d'enseignement supérieur et de recherche
 
@@ -2247,7 +2197,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Opérateurs de l’État PLF 2019 -->
 
 ## BnF - Bibliothèque nationale de France
 
@@ -2288,7 +2237,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 57 -->
 
 <!-- tableau id=p057-t133 pages=57 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -2342,7 +2290,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p058-t130 pages=58 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -2397,7 +2344,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 59 -->
 
 ## DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2453,7 +2399,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p060-t130 pages=60 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -2505,7 +2450,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 61 -->
 
 <!-- tableau id=p061-t120 pages=61 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -2556,7 +2500,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p062-t130 pages=62 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -2611,7 +2554,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 63 -->
 
 ## DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2675,7 +2617,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p064-t130 pages=64 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -2729,7 +2670,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 65 -->
 
 ## DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2777,7 +2717,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Opérateurs de l’État PLF 2019 -->
 
 ## Centre national des arts du cirque
 
@@ -2815,7 +2754,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 67 -->
 
 <!-- tableau id=p067-t103 pages=67 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -2856,7 +2794,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Opérateurs de l’État PLF 2019 -->
 
 ## CEREQ - Centre d'Etudes et de Recherches sur les Qualifications
 
@@ -2909,7 +2846,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 69 -->
 
 ## CGLLS - Caisse de garantie du logement locatif social
 
@@ -2962,7 +2898,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Opérateurs de l’État PLF 2019 -->
 
 ## CIEP - Centre international d'études pédagogiques
 
@@ -3014,7 +2949,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 71 -->
 
 ## CIFAD - Centre Interministériel de Formation Anti Drogue
 
@@ -3063,7 +2997,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Opérateurs de l’État PLF 2019 -->
 
 ## Cinémathèque française
 
@@ -3102,7 +3035,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 73 -->
 
 ## CIRAD - Centre de coopération internationale en recherche agronomique pour le développement
 
@@ -3161,7 +3093,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Opérateurs de l’État PLF 2019 -->
 
 ## CITEPA - Centre interprofessionnel technique d'études de la pollution atmosphérique
 
@@ -3209,7 +3140,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 75 -->
 
 ## CMN - Centre des monuments nationaux
 
@@ -3262,7 +3192,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Opérateurs de l’État PLF 2019 -->
 
 ## CNAC-GP - Centre national d'art et de culture - Georges Pompidou
 
@@ -3317,7 +3246,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 77 -->
 
 ## CNAP - Centre national des arts plastiques
 
@@ -3370,7 +3298,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p078-t126 pages=78 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -3421,7 +3348,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 79 -->
 
 <!-- tableau id=p079-t103 pages=79 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -3475,7 +3401,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p080-t114 pages=80 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -3528,7 +3453,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 81 -->
 
 <!-- tableau id=p081-t103 pages=81 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -3581,7 +3505,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p082-t114 pages=82 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -3637,7 +3560,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 83 -->
 
 <!-- tableau id=p083-t103 pages=83 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -3691,7 +3613,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p084-t114 pages=84 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -3748,7 +3669,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 (1) voté
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 85 -->
 
 <!-- tableau id=p085-t096 pages=85 -->
 - **Unité** : (en milliers d’euros)
@@ -3798,7 +3718,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p086-t114 pages=86 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -3851,7 +3770,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 87 -->
 
 <!-- tableau id=p087-t120 pages=87 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -3904,7 +3822,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p088-t130 pages=88 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -3952,7 +3869,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 89 -->
 
 ## Comédie Française
 
@@ -4007,7 +3923,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Opérateurs de l’État PLF 2019 -->
 
 ## Communautés d'universités et établissements
 
@@ -4074,7 +3989,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 91 -->
 
 ## Ecole du Louvre
 
@@ -4109,7 +4023,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Opérateurs de l’État PLF 2019 -->
 
 ## Ecole navale
 
@@ -4162,7 +4075,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 93 -->
 
 ## Ecoles d'architecture - Ecoles nationales supérieures d'architecture
 
@@ -4213,7 +4125,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Opérateurs de l’État PLF 2019 -->
 
 ## Ecoles d'art en Région
 
@@ -4270,7 +4181,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 95 -->
 
 <!-- tableau id=p095-t116 pages=95 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -4327,7 +4237,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p096-t114 pages=96 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -4372,7 +4281,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 97 -->
 
 ## Ecoles nationales des sports
 
@@ -4424,7 +4332,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Opérateurs de l’État PLF 2019 -->
 
 ## ECPAD - Etablissement de communication et de production audiovisuelle de la défense
 
@@ -4479,7 +4386,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 99 -->
 
 ## ENAC - Ecole nationale de l'aviation civile
 
@@ -4532,7 +4438,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Opérateurs de l’État PLF 2019 -->
 
 ## ENA - Ecole nationale d'administration
 
@@ -4586,7 +4491,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 101 -->
 
 ## ENAP - Ecole nationale de l'administration pénitentiaire
 
@@ -4637,7 +4541,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Opérateurs de l’État PLF 2019 -->
 
 ## ENIM - Etablissement national des invalides de la marine
 
@@ -4685,7 +4588,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 103 -->
 
 ## ENM - Ecole nationale de la magistrature
 
@@ -4741,7 +4643,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Opérateurs de l’État PLF 2019 -->
 
 ## ENPC - Ecole nationale des Ponts et Chaussées
 
@@ -4795,7 +4696,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 105 -->
 
 ## ENSAD - Ecole nationale supérieure des arts décoratifs
 
@@ -4849,7 +4749,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p106-t126 pages=106 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -4897,7 +4796,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 107 -->
 
 <!-- tableau id=p107-t103 pages=107 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -4931,7 +4829,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Opérateurs de l’État PLF 2019 -->
 
 ## ENSM - Ecole nationale supérieure maritime
 
@@ -4984,7 +4881,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 109 -->
 
 ## ENSMIS - Ecole nationale supérieure des métiers de l'image et du son
 
@@ -5041,7 +4937,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p110-t126 pages=110 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -5095,7 +4990,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 111 -->
 
 <!-- tableau id=p111-t103 pages=111 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -5149,7 +5043,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p112-t114 pages=112 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -5203,7 +5096,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 113 -->
 
 <!-- tableau id=p113-t103 pages=113 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -5257,7 +5149,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p114-t114 pages=114 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -5309,7 +5200,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 115 -->
 
 <!-- tableau id=p115-t116 pages=115 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -5359,7 +5249,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p116-t114 pages=116 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -5413,7 +5302,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 117 -->
 
 <!-- tableau id=p117-t103 pages=117 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -5464,7 +5352,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p118-t114 pages=118 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -5520,7 +5407,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 119 -->
 
 <!-- tableau id=p119-t103 pages=119 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -5572,7 +5458,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p120-t114 pages=120 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -5626,7 +5511,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 121 -->
 
 <!-- tableau id=p121-t103 pages=121 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -5679,7 +5563,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p122-t114 pages=122 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -5735,7 +5618,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 123 -->
 
 <!-- tableau id=p123-t103 pages=123 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -5791,7 +5673,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p124-t114 pages=124 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -5846,7 +5727,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 125 -->
 
 <!-- tableau id=p125-t103 pages=125 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -5899,7 +5779,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p126-t114 pages=126 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -5952,7 +5831,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 127 -->
 
 <!-- tableau id=p127-t103 pages=127 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -6005,7 +5883,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Opérateurs de l’État PLF 2019 -->
 
 ## GENES - Groupement des écoles nationales d'économie et statistique
 
@@ -6061,7 +5938,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 129 -->
 
 ## Génopole
 
@@ -6124,7 +6000,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Opérateurs de l’État PLF 2019 -->
 
 ## GEODERIS
 
@@ -6178,7 +6053,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 131 -->
 
 ## GIP - BIO - Agence française pour le développement et la promotion de l'agriculture biologique
 
@@ -6232,7 +6106,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Opérateurs de l’État PLF 2019 -->
 
 ## Grande Chancellerie de la Légion d'Honneur
 
@@ -6284,7 +6157,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 133 -->
 
 ## Groupe Mines Télécom
 
@@ -6338,7 +6210,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Opérateurs de l’État PLF 2019 -->
 
 ## IFCE - Institut français du cheval et de l'équitation
 
@@ -6399,7 +6270,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 135 -->
 
 ## IFPEN - IFP Energies Nouvelles
 
@@ -6459,7 +6329,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Opérateurs de l’État PLF 2019 -->
 
 ## IFREMER - Institut français de recherche pour l'exploitation de la mer
 
@@ -6514,7 +6383,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 137 -->
 
 <!-- tableau id=p137-t144 pages=137 -->
 - **Titre** : IFSTTAR - Institut français des sciences et technologies des transports, de l'aménagement et des réseaux
@@ -6572,7 +6440,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Opérateurs de l’État PLF 2019 -->
 
 ## IGN - Institut national de l'information géographique et forestière
 
@@ -6625,7 +6492,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 139 -->
 
 ## IHEDN - Institut des hautes études de Défense nationale
 
@@ -6675,7 +6541,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Opérateurs de l’État PLF 2019 -->
 
 ## IHEST - Institut des Hautes Etudes pour la Science et la Technologie
 
@@ -6721,7 +6586,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 141 -->
 
 ## INAO - Institut national de l'origine et de la qualité
 
@@ -6778,7 +6642,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Opérateurs de l’État PLF 2019 -->
 
 ## INCa - Institut National du Cancer
 
@@ -6834,7 +6697,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 143 -->
 
 <!-- tableau id=p143-t162 pages=143 -->
 - **Titre** : INED - Institut national d'études démographiques
@@ -6888,7 +6750,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Opérateurs de l’État PLF 2019 -->
 
 ## INERIS - Institut national de l'environnement industriel et des risques
 
@@ -6944,7 +6805,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 145 -->
 
 ## INFOMA - Institut national de formation des personnels du ministère de l'agriculture
 
@@ -6997,7 +6857,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Opérateurs de l’État PLF 2019 -->
 
 ## INHES-J - Institut national des hautes études de la sécurité et de la justice
 
@@ -7048,7 +6907,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 147 -->
 
 ## INI - Institution nationale des Invalides
 
@@ -7099,7 +6957,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Opérateurs de l’État PLF 2019 -->
 
 ## INPI - Institut national de la propriété industrielle
 
@@ -7147,7 +7004,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 149 -->
 
 ## INP - Institut national du patrimoine
 
@@ -7204,7 +7060,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p150-t126 pages=150 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -7262,7 +7117,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 (1) voté
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 151 -->
 
 <!-- tableau id=p151-t096 pages=151 -->
 - **Unité** : (en milliers d’euros)
@@ -7313,7 +7167,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p152-t114 pages=152 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -7370,7 +7223,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 (1) voté
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 153 -->
 
 <!-- tableau id=p153-t096 pages=153 -->
 - **Unité** : (en milliers d’euros)
@@ -7424,7 +7276,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p154-t114 pages=154 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -7467,7 +7318,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 155 -->
 
 <!-- tableau id=p155-t132 pages=155 -->
 - **Titre** : INSERM - Institut national de la santé et de la recherche médicale
@@ -7518,7 +7368,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Opérateurs de l’État PLF 2019 -->
 
 ## Institut Français
 
@@ -7571,7 +7420,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 157 -->
 
 ## Instituts régionaux d'administration
 
@@ -7620,7 +7468,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Opérateurs de l’État PLF 2019 -->
 
 ## INTEFP - Institut national du travail, de l'emploi et de la formation professionnelle
 
@@ -7667,7 +7514,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 159 -->
 
 ## IPEV - Institut polaire français Paul-Emile Victor
 
@@ -7720,7 +7566,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p160-t142 pages=160 -->
 - **Titre** : IRD - Institut de recherche pour le développement
@@ -7778,7 +7623,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 161 -->
 
 ## IRSN - Institut de radioprotection et de sûreté nucléaire
 
@@ -7836,7 +7680,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p162-t167 pages=162 -->
 - **Titre** : IRSTEA - Institut national de recherche en sciences et technologies pour l'environnement et l'agriculture
@@ -7884,7 +7727,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 163 -->
 
 ## ISAE - Institut supérieur de l'aéronautique et de l'espace
 
@@ -7938,7 +7780,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Opérateurs de l’État PLF 2019 -->
 
 ## LADOM - L'agence de l'Outre-mer pour la mobilité
 
@@ -7988,7 +7829,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 165 -->
 
 ## LNE - Laboratoire national de métrologie et d'essais
 
@@ -8042,7 +7882,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Opérateurs de l’État PLF 2019 -->
 
 ## Météo-France
 
@@ -8098,7 +7937,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 167 -->
 
 ## Mission de recherche 'Droit et Justice'
 
@@ -8151,7 +7989,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Opérateurs de l’État PLF 2019 -->
 
 ## MNS - Musée national du sport
 
@@ -8201,7 +8038,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 169 -->
 
 ## MuCEM - Musée des civilisations de l'Europe et de la Méditerranée
 
@@ -8255,7 +8091,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Opérateurs de l’État PLF 2019 -->
 
 ## Musée d'Orsay et musée de l'Orangerie
 
@@ -8307,7 +8142,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 171 -->
 
 ## Musée de l'air et de l'espace
 
@@ -8361,7 +8195,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Opérateurs de l’État PLF 2019 -->
 
 ## Musée de l'armée
 
@@ -8432,7 +8265,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 173 -->
 
 ## Musée des arts décoratifs
 
@@ -8470,7 +8302,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Opérateurs de l’État PLF 2019 -->
 
 ## Musée du Louvre
 
@@ -8524,7 +8355,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 175 -->
 
 ## Musée Guimet
 
@@ -8583,7 +8413,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p176-t126 pages=176 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -8639,7 +8468,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 177 -->
 
 <!-- tableau id=p177-t120 pages=177 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -8690,7 +8518,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Opérateurs de l’État PLF 2019 -->
 
 ## ODEADOM - Office de développement de l'économie agricole d'Outre-mer
 
@@ -8741,7 +8568,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 179 -->
 
 ## OFDT - Observatoire Français des Drogues et des Toxicomanies
 
@@ -8791,7 +8617,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Opérateurs de l’État PLF 2019 -->
 
 ## OFII - Office français de l'immigration et de l'intégration
 
@@ -8842,7 +8667,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 181 -->
 
 ## OFPRA - Office français de protection des réfugiés et apatrides
 
@@ -8892,7 +8716,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Opérateurs de l’État PLF 2019 -->
 
 ## ONAC-VG - Office national des anciens combattants et victimes de guerre
 
@@ -8948,7 +8771,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 183 -->
 
 ## ONCFS - Office national de la chasse et de la faune sauvage
 
@@ -9002,7 +8824,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Opérateurs de l’État PLF 2019 -->
 
 ## ONERA - Office national d'études et de recherches aérospatiales
 
@@ -9055,7 +8876,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 185 -->
 
 ## ONF - Office national des forêts
 
@@ -9110,7 +8930,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Opérateurs de l’État PLF 2019 -->
 
 ## ONISEP - Office national d'information sur les enseignements et les professions
 
@@ -9161,7 +8980,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 187 -->
 
 ## Opéra comique
 
@@ -9215,7 +9033,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Opérateurs de l’État PLF 2019 -->
 
 ## Opéra national de Paris
 
@@ -9270,7 +9087,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 189 -->
 
 ## Opérateurs de soutien à l'enseignement supérieur et à la recherche
 
@@ -9331,7 +9147,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Opérateurs de l’État PLF 2019 -->
 
 ## OPPIC - Opérateur du patrimoine et des projets immobiliers de la Culture
 
@@ -9382,7 +9197,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 191 -->
 
 ## Orchestre de Paris
 
@@ -9420,7 +9234,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p192-t114 pages=192 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -9471,7 +9284,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 193 -->
 
 <!-- tableau id=p193-t103 pages=193 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -9527,7 +9339,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p194-t114 pages=194 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -9577,7 +9388,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 195 -->
 
 <!-- tableau id=p195-t103 pages=195 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -9630,7 +9440,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p196-t114 pages=196 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -9683,7 +9492,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 197 -->
 
 <!-- tableau id=p197-t103 pages=197 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -9740,7 +9548,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p198-t130 pages=198 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -9791,7 +9598,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 199 -->
 
 <!-- tableau id=p199-t120 pages=199 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -9836,7 +9642,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p200-t114 pages=200 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -9871,7 +9676,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 201 -->
 
 ## SOLIDEO - Société de livraison des équipements olympiques et paralympiques
 
@@ -9929,7 +9733,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Opérateurs de l’État PLF 2019 -->
 
 ## Théâtre national de Chaillot
 
@@ -9981,7 +9784,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 203 -->
 
 <!-- tableau id=p203-t116 pages=203 -->
 - **Titre** : Équilibre financier (budget initial 2018) (en milliers d’euros)
@@ -10031,7 +9833,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Opérateurs de l’État PLF 2019 -->
 
 ## TNS - Théâtre national de Strasbourg
 
@@ -10069,7 +9870,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 ## Universcience
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 205 -->
 
 <!-- tableau id=p205-t103 pages=205 -->
 - **Titre** : Autorisations budgétaires (en milliers d’euros)
@@ -10125,7 +9925,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 ## Universités et assimilés
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p206-t114 pages=206 -->
 - **Titre** : Autorisations budgétaires (en milliers d’euros)
@@ -10190,7 +9989,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 207 -->
 
 ## VNF - Voies navigables de France
 
@@ -10230,7 +10028,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p208-t130 pages=208 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -10284,7 +10081,6 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 209 -->
 
 <!-- tableau id=p209-t120 pages=209 -->
 - **Titre** : DÉPENSES 2018 DE L’OPÉRATEUR PAR DESTINATION
@@ -10300,12 +10096,10 @@ Avertissement : les dépenses 2018 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 211 -->
 
 # ANNEXES
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Opérateurs de l’État PLF 2019 -->
 
 ## LISTE DES OPÉRATEURS DE L’ÉTAT
 
@@ -10512,7 +10306,6 @@ La liste ci-dessous est téléchargeable en format Excel sur le Forum de la perf
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Opérateurs de l’État PLF 2019 -->
 
 ## DÉTAIL DES CATÉGORIES D’OPÉRATEURS PAR ORDRE ALPHABÉTIQUE
 
@@ -10530,7 +10323,6 @@ La liste ci-dessous est téléchargeable en format Excel sur le Forum de la perf
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 219 -->
 
 <!-- tableau id=p219-t148 pages=219 -->
 - **Titre** : CATÉGORIE : ARS - Agences régionales de santé (rattachée au programme 124  : Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative [ Solidarité, insertion et égalité des chances ])
@@ -10610,7 +10402,6 @@ La liste ci-dessous est téléchargeable en format Excel sur le Forum de la perf
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p220-t533 pages=220 -->
 - **Titre** : CATÉGORIE : Communautés d'universités et établissements (rattachée au programme 150  : Formations supérieures et recherche universitaire [ Recherche et enseignement supérieur ])
@@ -10639,7 +10430,6 @@ La liste ci-dessous est téléchargeable en format Excel sur le Forum de la perf
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 221 -->
 
 <!-- tableau id=p221-t140 pages=221 -->
 - **Titre** : CATÉGORIE : Ecoles d'architecture - Ecoles nationales supérieures d'architecture (rattachée au programme 224  : Transmission des savoirs et démocratisation de la culture [ Culture ])
@@ -10702,7 +10492,6 @@ La liste ci-dessous est téléchargeable en format Excel sur le Forum de la perf
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p222-t346 pages=222 -->
 - **Titre** : CATÉGORIE : Ecoles et formations d'ingénieurs (rattachée au programme 150  : Formations supérieures et recherche universitaire [ Recherche et enseignement supérieur ])
@@ -10746,7 +10535,6 @@ La liste ci-dessous est téléchargeable en format Excel sur le Forum de la perf
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 223 -->
 
 <!-- tableau id=p223-t166 pages=223 -->
 - **Titre** : CATÉGORIE : Ecoles nationales des sports (rattachée au programme 219  : Sport [ Sport, jeunesse et vie associative ])
@@ -10827,7 +10615,6 @@ La liste ci-dessous est téléchargeable en format Excel sur le Forum de la perf
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p224-t581 pages=224 -->
 - **Titre** : CATÉGORIE : Parcs nationaux (rattachée au programme 113  : Paysages, eau et biodiversité [ Écologie, développement et mobilité durables ])
@@ -10847,7 +10634,6 @@ La liste ci-dessous est téléchargeable en format Excel sur le Forum de la perf
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 225 -->
 
 <!-- tableau id=p225-t127 pages=225 -->
 - **Titre** : CATÉGORIE : Réseau des oeuvres universitaires et scolaires (rattachée au programme 231  : Vie étudiante [ Recherche et enseignement supérieur ])
@@ -10963,10 +10749,8 @@ La liste ci-dessous est téléchargeable en format Excel sur le Forum de la perf
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 227 -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Opérateurs de l’État PLF 2019 -->
 
 ## DÉTAIL DES FINANCEMENTS DE L’ÉTAT AUX OPÉRATEURS : PLF 2019
 
@@ -11018,7 +10802,6 @@ Le tableau ci-dessous détaille les financements alloués par l’État aux opé
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 229 -->
 
 <!-- tableau id=p229-t090 pages=229-230 -->
 | Mission / Programme / Nature de la dépense | LFI 2018 en milliers d’euros › Autorisations d’engagement | LFI 2018 en milliers d’euros › Crédits de paiement | PLF 2019 en milliers d’euros › Autorisations d’engagement | PLF 2019 en milliers d’euros › Crédits de paiement |
@@ -11090,7 +10873,6 @@ Le tableau ci-dessous détaille les financements alloués par l’État aux opé
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p230-t378 pages=230 -->
 | Mission « Défense » |  |  |  |  |
@@ -11131,7 +10913,6 @@ Le tableau ci-dessous détaille les financements alloués par l’État aux opé
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 231 -->
 
 <!-- tableau id=p231-t090 pages=231-233 -->
 | Mission / Programme / Nature de la dépense | LFI 2018 en milliers d’euros › Autorisations d’engagement | LFI 2018 en milliers d’euros › Crédits de paiement | PLF 2019 en milliers d’euros › Autorisations d’engagement | PLF 2019 en milliers d’euros › Crédits de paiement |
@@ -11266,7 +11047,6 @@ Le tableau ci-dessous détaille les financements alloués par l’État aux opé
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 233 -->
 
 Mission «  Recherche et enseignement supérieur  »
 
@@ -11287,7 +11067,6 @@ Mission «  Recherche et enseignement supérieur  »
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p234-t100 pages=234-236 -->
 | Mission / Programme / Nature de la dépense | LFI 2018 en milliers d’euros › Autorisations d’engagement | LFI 2018 en milliers d’euros | Crédits de paiement | PLF 2019 en milliers d’euros › Autorisations Crédits d’engagement de paiement |
@@ -11411,7 +11190,6 @@ Mission «  Recherche et enseignement supérieur  »
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p236-t476 pages=236-237 -->
 | Mission / Programme / Nature de la dépense | LFI 2018 en milliers d’euros › Autorisations d’engagement | LFI 2018 en milliers d’euros › Crédits de paiement | PLF 2019 en milliers d’euros › Autorisations d’engagement | PLF 2019 en milliers d’euros › Crédits de paiement |
@@ -11462,10 +11240,8 @@ Mission «  Recherche et enseignement supérieur  »
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 237 -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Opérateurs de l’État PLF 2019 -->
 
 ## DÉTAIL DES DETTES ET ENGAGEMENTS HORS BILAN (AU 31/12/2017)
 
@@ -11504,7 +11280,6 @@ Précisions méthodologiques : Les données présentées dans les tableaux suiva
 [^1]: 1 Avances conditionnées de l’État : avances consenties par l’État, en général à des entreprises publiques, qui ne sont remboursables que si certaines conditions sont remplies et sont transformées en subventions dans le cas contraire.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 239 -->
 
 ## MISSION : Défense
 
@@ -11553,7 +11328,6 @@ Précisions méthodologiques : Les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Opérateurs de l’État PLF 2019 -->
 
 ## AFB - Agence française pour la biodiversité
 
@@ -11613,7 +11387,6 @@ Précisions méthodologiques : Les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 241 -->
 
 ## ANGDM - Agence nationale pour la garantie des droits des mineurs
 
@@ -11664,7 +11437,6 @@ Précisions méthodologiques : Les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Opérateurs de l’État PLF 2019 -->
 
 ## CNL - Centre national du livre
 
@@ -11719,7 +11491,6 @@ Précisions méthodologiques : Les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 243 -->
 
 ## IFREMER - Institut français de recherche pour l'exploitation de la mer
 
@@ -11765,7 +11536,6 @@ Précisions méthodologiques : Les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Opérateurs de l’État PLF 2019 -->
 
 ## PROGRAMME 190 : Recherche dans les domaines de l'énergie, du développement et de la mobilité durables
 
@@ -11812,7 +11582,6 @@ Précisions méthodologiques : Les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 245 -->
 
 ## PROGRAMME 186 : Recherche culturelle et culture scientifique
 
@@ -11859,7 +11628,6 @@ Précisions méthodologiques : Les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Opérateurs de l’État PLF 2019 -->
 
 ## MISSION : Santé
 
@@ -11913,7 +11681,6 @@ Précisions méthodologiques : Les données présentées dans les tableaux suiva
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 247 -->
 
 En ce qui concerne les engagements hors bilan de l’établissement (251,2 M€) Depuis la création du CNDS, il appartient au Conseil d’administration d’adopter l’attribution de subventions permettant le financement de nouveaux projets de construction ou de rénovation d’équipements sportifs, y compris dans le cadre des politiques contractuelles. Les subventions d’équipement n’étant soldées qu’à l’issue de la réalisation conforme de l’opération subventionnée et après vérification du montant des dépenses effectivement exposées par le porteur de projet, elles engendrent un niveau important d’engagements à caractère pluriannuel. Les engagements pluriannuels représentent donc un enjeu majeur pour l’établissement et sont liés à la nature même des opérations de l’établissement, s’agissant tout particulièrement des subventions d’équipement et plus récemment du financement des mesures emplois via la part territoriale. Depuis l’exercice 2012, la gouvernance de l’établissement s’est ainsi attachée à la maîtrise des capacités d’engagement de l’établissement afin de limiter l’impact sur les budgets des années à venir et préserver ainsi sa soutenabilité budgétaire. Au 31/12/2017, il reste à honorer un montant total d’engagements de 251,2 M€ (248,8 M€ au 31/12/2016) qui se ventile selon les trois principales destinations suivantes :
 
@@ -11954,7 +11721,6 @@ En ce qui concerne les engagements hors bilan de l’établissement (251,2 M€)
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Opérateurs de l’État PLF 2019 -->
 
 L’EPIDe est locataire auprès de la société 2IDE. L’établissement loue actuellement 8 centres d’insertion, à ce titre l’établissement est redevable auprès de la société 2IDE de loyers jusqu’en 2037. Par bail, l’établissement s’est engagé à verser la totalité des loyers, soit par une location jusqu’au terme du bail, soit par le versement de la totalité des loyers.
 
@@ -11971,7 +11737,6 @@ L’EPIDe est locataire auprès de la société 2IDE. L’établissement loue ac
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 249 -->
 
 <!-- tableau id=p249-t133 pages=249-255 -->
 - **Titre** : DÉTAIL DES FINANCEMENTS ÉTAT EXÉCUTÉS (2015-2017)
@@ -12309,10 +12074,8 @@ L’EPIDe est locataire auprès de la société 2IDE. L’établissement loue ac
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 255 -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p256-t096 pages=256-264 -->
 | 2016 › Mission | Programme | Opérateurs | AE SCSP | CP SCSP | AE Dotations en fonds propres | CP Dotations en fonds propres | AE transferts | En euros › CP transferts |
@@ -12640,10 +12403,8 @@ L’EPIDe est locataire auprès de la société 2IDE. L’établissement loue ac
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Opérateurs de l’État PLF 2019 -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 265 -->
 
 <!-- tableau id=p265-t100 pages=265-274 -->
 | 2017 › Mission | Programme | Opérateur | AE SCSP | CP SCSP | AE Dotations en fonds propres | CP Dotations en fonds propres | AE transferts | en euros › CP transferts |
@@ -13031,10 +12792,8 @@ L’EPIDe est locataire auprès de la société 2IDE. L’établissement loue ac
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Opérateurs de l’État PLF 2019 -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 275 -->
 
 <!-- tableau id=p275-t128 pages=275 -->
 - **Titre** : DÉTAIL DES TAXES AFFECTÉES REÇUES PAR LES OPÉRATEURS ( 2015 - 2017 )
@@ -13077,7 +12836,6 @@ L’EPIDe est locataire auprès de la société 2IDE. L’établissement loue ac
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p276-t157 pages=276-283 -->
 - **Titre** : DÉTAIL DES RESSOURCES PROPRES ( 2015 - 2017 )
@@ -13290,10 +13048,8 @@ L’EPIDe est locataire auprès de la société 2IDE. L’établissement loue ac
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 283 -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p284-t159 pages=284-290 -->
 - **Titre** : DÉTAIL DES EMPLOIS DES OPÉRATEURS ( 2015 - 2017 )
@@ -13509,10 +13265,8 @@ L’EPIDe est locataire auprès de la société 2IDE. L’établissement loue ac
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Opérateurs de l’État PLF 2019 -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 291 -->
 
 <!-- tableau id=p291-t134 pages=291-293 -->
 - **Titre** : DÉTAIL DE LA MASSE SALARIALE DES OPÉRATEURS ( 2015 - 2017 )
@@ -13648,10 +13402,8 @@ L’EPIDe est locataire auprès de la société 2IDE. L’établissement loue ac
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 293 -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Opérateurs de l’État PLF 2019 -->
 
 Missions et opérateurs
 
@@ -13712,7 +13464,6 @@ Masse salariale en K€ Programme Exécution
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 295 -->
 
 <!-- tableau id=p295-t091 pages=295 -->
 | Missions et opérateurs Masse salariale en K€ | Programme | Exécution 2015 | Exécution 2016 | Exécution 2017 |
@@ -13764,7 +13515,6 @@ Masse salariale en K€ Programme Exécution
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Opérateurs de l’État PLF 2019 -->
 
 ## DÉTAIL DE LA SITUATION FINANCIÈRE DES OPÉRATEURS (2015 - 2017)
 
@@ -13977,10 +13727,8 @@ Masse salariale en K€ Programme Exécution
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Opérateurs de l’État PLF 2019 -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 303 -->
 
 ## DÉTAIL DES DONNÉES IMMOBILIÈRES RELATIVES AUX OPÉRATEURS PAR MINISTÈRE
 
@@ -14009,7 +13757,6 @@ Source : RT en date de référence au 10/10/2018 et Chorus Re-FX en date de réf
 [^2]: 2 Soit 608 040 m² SUN et 39 255 postes de travail.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Opérateurs de l’État PLF 2019 -->
 
 ## Evolution de la surface utile brute du parc des opérateurs de l’État (31.12.2017)
 
@@ -14069,7 +13816,6 @@ Source : RT en date de référence au 10/10/2018 et Chorus Re-FX en date de réf
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 305 -->
 
 ## DÉTAIL GOUVERNANCE
 
@@ -14112,7 +13858,6 @@ INFOMA - Institut national de formation des personnels du ministère de l'agricu
 Pas de contrat d'objectifs.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p306-t100 pages=306 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -14184,7 +13929,6 @@ Théâtre national de l'Odéon 10/01/2017
 TNS - Théâtre national de Strasbourg 26/05/2015
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 307 -->
 
 <!-- tableau id=p307-t090 pages=307 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -14269,7 +14013,6 @@ IHEDN - Institut des hautes études de
 Défense nationale 2015-2017
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Opérateurs de l’État PLF 2019 -->
 
 Date de signature de la lettre de mission
 
@@ -14321,7 +14064,6 @@ ENSM - Ecole nationale supérieure
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 309 -->
 
 <!-- tableau id=p309-t090 pages=309 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -14367,7 +14109,6 @@ Recherches sur les Qualifications 2014-2017 Le contrat d'objectifs et de perform
 CEREQ - Centre d'Etudes et de
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p310-t097 pages=310 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -14447,7 +14188,6 @@ LADOM - L'agence de l'Outre-mer pour la
 mobilité
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 311 -->
 
 Date de signature de la lettre de mission
 
@@ -14503,7 +14243,6 @@ Réseau des oeuvres universitaires et
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p312-t096 pages=312 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -14528,7 +14267,6 @@ Réseau des oeuvres universitaires et
 Universcience 2017-20120 28/01/2016
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 313 -->
 
 <!-- tableau id=p313-t090 pages=313 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -14595,7 +14333,6 @@ Les lettres de mission des directeurs généraux des ARS leur sont notifiées po
 ARS - Agences régionales de santé
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p314-t100 pages=314 -->
 | Mission / Programme / Opérateur | Période couverte par le contrat d’objectifs et de performance | Date de signature de la lettre de mission | Précisions |
@@ -14665,7 +14402,6 @@ ANTAI - Agence nationale de traitement
 automatisé des infractions 2016-2019 27/03/2015
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 315 -->
 
 ## SYNTHÈSE DES 10 PLUS IMPORTANTES RÉMUNÉRATIONS BRUTES TOTALES DES ORGANISMES
 
@@ -14763,10 +14499,8 @@ Le Parlement a inscrit dans la LPFP 2014-2019 une nouvelle exigence d’informat
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 319 -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p320-t105 pages=320-324 -->
 - **Titre** : Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
@@ -14875,10 +14609,8 @@ Le Parlement a inscrit dans la LPFP 2014-2019 une nouvelle exigence d’informat
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Opérateurs de l’État PLF 2019 -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 325 -->
 
 <!-- tableau id=p325-t094 pages=325 -->
 - **Titre** : Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
@@ -14908,7 +14640,6 @@ Le Parlement a inscrit dans la LPFP 2014-2019 une nouvelle exigence d’informat
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Opérateurs de l’État PLF 2019 -->
 
 <!-- tableau id=p326-t105 pages=326-327 -->
 - **Titre** : Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
@@ -14946,7 +14677,6 @@ Le Parlement a inscrit dans la LPFP 2014-2019 une nouvelle exigence d’informat
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 327 -->
 
 ## DÉTAIL DES CATÉGORIES
 
@@ -15304,7 +15034,6 @@ Le Parlement a inscrit dans la LPFP 2014-2019 une nouvelle exigence d’informat
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2019 Opérateurs de l’État 345 -->
 
 ## LISTE DES ORGANISMES EN COMPTABILITÉ BUDGÉTAIRE
 
@@ -15331,4 +15060,3 @@ Le Parlement a inscrit dans la LPFP 2014-2019 une nouvelle exigence d’informat
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Opérateurs de l’État PLF 2019 -->

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -86,7 +85,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participation de la France au désendettement de la Grèce
 
@@ -95,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PARTICIPATION DE LA FRANCE AU DÉSENDETTEMENT DE LA GRÈCE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participation de la France au désendettement de la Grèce Mission PRÉSENTATION DU COMPTE PLR 2015 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -112,7 +109,6 @@ a) le versement de la France à la Grèce au titre de la restitution à cet Éta
 b) des rétrocessions de trop-perçu à la Banque de France.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 Participation de la France au désendettement de la Grèce ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -130,7 +126,6 @@ b) des rétrocessions de trop-perçu à la Banque de France.
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participation de la France au désendettement de la Grèce Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2015 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -146,7 +141,6 @@ Les recettes du CAS proviennent intégralement du dividende versé par la Banque
 Le montant des recettes en 2015 est égal à celui qui était inscrit en loi de finances initiale (LFI). En raison de la suspension du dispositif en 2015, le versement du montant correspondant aux titres du portefeuille dit SMP n’a pas été effectué en 2015. La reprise des versements pourra intervenir avec la réactivation du dispositif et à l'issue de la première revue conduite dans le cadre du troisième programme d'assistance financière.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 Participation de la France au désendettement de la Grèce RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -168,7 +162,6 @@ Le montant des recettes en 2015 est égal à celui qui était inscrit en loi de 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participation de la France au désendettement de la Grèce Mission RÉCAPITULATION DES CRÉDITS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -183,7 +176,6 @@ Le montant des recettes en 2015 est égal à celui qui était inscrit en loi de 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2015 Participation de la France au désendettement de la Grèce RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -197,7 +189,6 @@ Le montant des recettes en 2015 est égal à celui qui était inscrit en loi de 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 795 -->
 
 # Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs
 
@@ -214,7 +205,6 @@ Le montant des recettes en 2015 est égal à celui qui était inscrit en loi de 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -231,7 +221,6 @@ Ces versements annuels se font comptablement en affectation du résultat de la B
 Ce dispositif est suspendu depuis le 30 juin 2015 et l’arrêt du deuxième programme d’assistance financière en Grèce. Il pourrait être réactivé par l’Eurogroupe, en lien avec le troisième programme d’assistance financière octroyé à la Grèce le 20 août 2015, notamment dans le cadre des mesures de dette qui pourront être examinées à l’issue de la première revue du programme courant 2016.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES revenus perçus sur les titres grecs Programme n° 795 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -266,7 +255,6 @@ Ce dispositif est suspendu depuis le 30 juin 2015 et l’arrêt du deuxième pro
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -297,7 +285,6 @@ Ce dispositif est suspendu depuis le 30 juin 2015 et l’arrêt du deuxième pro
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES revenus perçus sur les titres grecs Programme n° 795 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -315,7 +302,6 @@ Ce dispositif est suspendu depuis le 30 juin 2015 et l’arrêt du deuxième pro
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -330,7 +316,6 @@ Ce dispositif est suspendu depuis le 30 juin 2015 et l’arrêt du deuxième pro
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -361,7 +346,6 @@ Ce dispositif est suspendu depuis le 30 juin 2015 et l’arrêt du deuxième pro
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p022-t161 pages=22 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -397,7 +381,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2015 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -406,7 +389,6 @@ Concernant la restitution des revenus sur les titres grecs détenus en compte pr
 Concernant la restitution des revenus sur les titres grecs détenus au titre du programme pour les marchés de titres, si le dispositif est reconduit, les versements de la Banque de France seront effectués annuellement, de sorte que les AE seront ouvertes et consommées annuellement, au même rythme que les CP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -433,7 +415,6 @@ En vertu de la convention du 3 mai 2012, la Banque de France a versé à l’Ét
 Si le dispositif est reconduit, les décaissements du compte d'affectation spéciale au profit de la Grèce devraient s'étaler jusqu'en 2020, conformément au calendrier arrêté par l'Eurogroupe. Celui-ci consiste en plusieurs versements annuels jusqu'en 2020 pour atteindre à cette date, en cumulé, 754,3 M€. Le montant du versement prévu pour 2015 était de 123,5 M€ ; le versement n'a pas été réalisé en raison de la suspension du dispositif.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 25 -->
 
 <!-- tableau id=p025-t203 pages=25 -->
 - **Titre** : ACTION N° 02 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus au titre du portefeuille dit SMP
@@ -463,7 +444,6 @@ En raison de la suspension du dispositif en 2015, le versement du montant corres
 L’impact du compte sur le déficit budgétaire annuel de l’État a donc été nul en 2013 et 2014 et positif en 2015.
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 796 -->
 
 # Rétrocessions de trop-perçus à la Banque de France
 
@@ -476,7 +456,6 @@ L’impact du compte sur le déficit budgétaire annuel de l’État a donc ét�
 Bilan stratégique du rapport annuel de performances 28
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -491,7 +470,6 @@ Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas é
 Le compte d’affectation spéciale est ouvert du 1er septembre 2012 jusqu’au 31 décembre 2020. Si les conventions du 3 mai 2012 et du 26 juin 2013 devaient être révisées durant cette période et si un reversement à la Banque de France devait être décidé dans ce cadre, le présent programme serait doté des crédits nécessaires à ce reversement.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Rétrocessions de trop-perçus à la Banque de France Programme n° 796 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -524,7 +502,6 @@ Le compte d’affectation spéciale est ouvert du 1er septembre 2012 jusqu’au 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 

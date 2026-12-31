@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -84,7 +83,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2010 Avances aux collectivités territoriales Mission 7 -->
 
 ### COMPTE DE CONCOURS FINANCIERS
 
@@ -107,7 +105,6 @@ Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, article 46, I et I
 Avances aux collectivités territoriales rencontrant des difficultés momentanées de trésorerie ou décidant de contracter un emprunt : Ordonnance n° 2002-1450 du 12 décembre 2002, article 6, codifié à l'article L. 2574-18 du CGCT (communes de Mayotte) ; Ordonnance n° 2005-432 du 6 mai 2005, article 29, codifié à l'article L. 2581-1 du CGCT (Saint-Pierre-et-Miquelon) ; Loi n° 2007-224 du 21 février 2007, article 1er (II et IV), codifié aux articles L. 6173-7, L. 6173-8, L. 6473-8 et L. 6473-9 (collectivités de Mayotte et de Saint-Pierre-et-Miquelon).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission PLF 2010 -->
 
 Objet : Ce compte de concours financiers est composé de deux sections :
 
@@ -116,7 +113,6 @@ Objet : Ce compte de concours financiers est composé de deux sections :
 - la seconde section retrace les avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes ; l’ordonnateur principal en est le ministre chargé du budget.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2010 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Avances aux collectivités territoriales 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -139,7 +135,6 @@ Objet : Ce compte de concours financiers est composé de deux sections :
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2010 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -177,7 +172,6 @@ La prévision 2010 intègre une progression des émissions et recouvrements d’
 Toutefois, l’État assurera directement la compensation aux collectivités locales des effets de la réforme de la taxe professionnelle (31,6 Md€ par voie de prélèvement sur recettes). Corrélativement, il n’y aura donc plus de recouvrements au titre de la taxe professionnelle, hormis sur les titres émis antérieurement à l’année 2010. Ce sont ces titres émis antérieurement à l’année 2010 qui conduisent à un solde positif de 4,85 Md€. La plupart de ces titres émis antérieurement à l’année 2010 trouvent par ailleurs leur contrepartie en dégrèvements de la mission « Remboursements et dégrèvements ».
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2010 RÉCAPITULATION DES CRÉDITS Mission Avances aux collectivités territoriales 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -199,7 +193,6 @@ Toutefois, l’État assurera directement la compensation aux collectivités loc
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -219,7 +212,6 @@ Toutefois, l’État assurera directement la compensation aux collectivités loc
 # PROGRAMME 832
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2010 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 15 -->
 
 ## PROGRAMME 832
 
@@ -234,7 +226,6 @@ Toutefois, l’État assurera directement la compensation aux collectivités loc
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -245,7 +236,6 @@ Toutefois, l’État assurera directement la compensation aux collectivités loc
 ### Responsable du programme n° 832 : Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2010 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -286,7 +276,6 @@ Toutefois, l’État assurera directement la compensation aux collectivités loc
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -325,7 +314,6 @@ Toutefois, l’État assurera directement la compensation aux collectivités loc
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2010 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -338,7 +326,6 @@ Toutefois, l’État assurera directement la compensation aux collectivités loc
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -359,7 +346,6 @@ Action n°01 (88,24%)
 Action n°02 (11,76%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2010 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 832 21 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -390,7 +376,6 @@ ACTION n° 03 : Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 
 ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -423,7 +408,6 @@ L'objet de cette action est de permettre au ministre de l'économie, de l’indu
 En application de l’article L. 2336-2 du CGCT, le ministre chargé de l’économie et des finances est autorisé à accorder les avances susmentionnées. On observe cependant qu’aucune avance n'a été accordée à ce titre depuis plusieurs années. Ces avances, qui doivent être remboursées sur le produit de l'emprunt réalisé et portent intérêt au taux de cet emprunt, sont devenues peu attractives depuis quelques années, par suite de la baisse des taux d'intérêt du marché, auquel les collectivités locales ont largement accès.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2010 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 832 23 -->
 
 ### ACTION n° 03 Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
 
@@ -442,7 +426,6 @@ Le nouveau dispositif mis en place pour dix ans a introduit un coefficient de d�
 Depuis 1990, la Nouvelle-Calédonie est débitrice d'une somme de 289,65 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -459,7 +442,6 @@ Depuis 1990, la Nouvelle-Calédonie est débitrice d'une somme de 289,65 M€.
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2010 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 25 -->
 
 <!-- tableau id=p025-t173 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -482,7 +464,6 @@ Depuis 1990, la Nouvelle-Calédonie est débitrice d'une somme de 289,65 M€.
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -528,7 +509,6 @@ Les avances supérieures à 45 735 € ne peuvent être accordées que par le mi
 Le solde de ces crédits, qui s'élève à 1 243 560 €, est réservé à la procédure centralisée. Ce montant est nécessaire en cas d'une éventuelle demande d'utilisation de ce dispositif par une ou plusieurs collectivités. Il offre une marge de manœuvre immédiate.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2010 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 27 -->
 
 <!-- tableau id=p027-t209 pages=27 -->
 - **Titre** : ACTION n° 02 : Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales
@@ -567,7 +547,6 @@ La provision inscrite en 2009 est reconduite en 2010, afin de pouvoir donner sat
 Aucun crédit n’est ouvert en 2010 au titre de cette action.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p028-t196 pages=28 -->
 - **Titre** : ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
@@ -589,7 +568,6 @@ Aucun crédit n’est ouvert en 2010 au titre de cette action.
 # PROGRAMME 833
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2010 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers Programme n° 833 organismes 31 -->
 
 ### PROGRAMME 833
 
@@ -606,7 +584,6 @@ Aucun crédit n’est ouvert en 2010 au titre de cette action.
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -646,7 +623,6 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2010 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 organismes 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -673,7 +649,6 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -698,7 +673,6 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2010 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 organismes 35 -->
 
 <!-- tableau id=p035-t237 pages=35 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -711,7 +685,6 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -732,7 +705,6 @@ Action n°01 (90,69%)
 Action n°02 (9,31%)
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2010 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 833 organismes 37 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -749,7 +721,6 @@ ACTION n° 01 : Avances sur le montant des impositions revenant aux régions, d�
 ACTION n° 02 : Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -780,7 +751,6 @@ Cette part est obtenue, pour l’ensemble des départements, par l’application
 Chaque département reçoit un pourcentage du produit des fractions de tarif de gazole et de super sans plomb appliquées aux quantités de carburant consommées l’année de versement. Ces fractions sont par contre calculées sur la base des dépenses exécutées par l’État en 2003, année précédant celle du transfert de la compétence, et des dépenses exécutées par le département en 2004 au titre du RMA, rapporté au montant total de ces dépenses dans l’ensemble des départements.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2010 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 833 organismes 39 -->
 
 Ces versements sont effectués mensuellement, par douzièmes, à raison du montant du droit à compensation du département. Si le produit affecté à chaque département en vertu du pourcentage de la fraction de tarif qui lui est attribuée par la loi de finances représente un montant supérieur au montant de son droit à compensation, la différence fait l’objet d’un versement complémentaire dès ce montant connu.
 
@@ -797,7 +767,6 @@ Au total, la part de TIPP affectée aux départements au titre du RSA s’établ
 Ces versements sont effectués mensuellement, par douzièmes, à raison du montant du droit à compensation du département. Si le produit affecté à chaque département en vertu du pourcentage de la fraction de tarif qui lui est attribuée par la loi de finances représente un montant supérieur au montant de son droit à compensation, la différence fait l’objet d’un versement complémentaire dès ce montant connu.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -810,7 +779,6 @@ La circulaire interministérielle du 21 novembre 2006 prévoit que les fonds son
 Il convient d’observer qu’au titre d’un mois donné les versements d’avances sont effectués normalement en une seule fois par le comptable, quelle que soit la collectivité. Il est donc inutile de suivre les dates de versement par collectivité.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2010 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 833 organismes 41 -->
 
 ### INDICATEUR 1.1 : Pourcentage des opérations de versement réalisé par le comptable à la date prévue
 
@@ -829,7 +797,6 @@ Le ratio est égal au nombre d’opérations réalisées à la date prévue rapp
 Source des données : DGFiP / Comptabilité générale de l’État.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### OBJECTIF n° 2 : Mettre les avances sur TIPP à disposition des départements à une date certaine
 
@@ -856,7 +823,6 @@ Le ratio est égal au nombre d’opérations réalisées à la date prévue rapp
 Source des données : DGFiP / Comptabilité générale de l’État.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2010 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 833 organismes 43 -->
 
 ### OBJECTIF n° 3 : Assurer aux collectivités une recette certaine correspondant à la totalité des taxes et impositions directes locales émises au titre d’une année donnée
 
@@ -897,7 +863,6 @@ Le rapprochement s’effectue au 31 décembre de l’année, au niveau national.
 Source des données : DGFiP / Comptabilité générale de l’État (Infocentre comptable).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF 2010 -->
 
 <!-- tableau id=p044-t053 pages=44 -->
 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers |
@@ -919,7 +884,6 @@ Source des données : DGFiP / Comptabilité générale de l’État (Infocentre 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2010 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 45 -->
 
 <!-- tableau id=p045-t173 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -942,7 +906,6 @@ Source des données : DGFiP / Comptabilité générale de l’État (Infocentre 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -972,7 +935,6 @@ Les crédits sont ajustés de la suppression de la taxe professionnelle en 2010.
 Les éléments de prévision des émissions d’impôts directs locaux pour 2010 sont fournis dans le cadre de l’évaluation des recettes de la section de compte ; la part des crédits correspondants aux remboursements et dégrèvements se trouve justifiée au programme du budget général intitulé : “ Remboursements et dégrèvements d’impôts locaux ”.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2010 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 47 -->
 
 <!-- tableau id=p047-t224 pages=47 -->
 - **Titre** : ACTION n° 02 : Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers

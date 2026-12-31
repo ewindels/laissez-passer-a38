@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2008
 
@@ -92,7 +91,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Avances aux collectivités territoriales 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -103,7 +101,6 @@ Ce compte de concours financiers est composé de deux sections :
 - la seconde section retrace les avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes ; l’ordonnateur principal en est le ministre chargé du budget.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -142,7 +139,6 @@ Ce compte de concours financiers est composé de deux sections :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Avances aux collectivités territoriales 9 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -182,7 +178,6 @@ Depuis 2006, la section retrace également le recouvrement et le reversement de 
 La prévision 2008 intégrait une progression des émissions et recouvrements d’impôts locaux de l’ordre de 4 % par rapport à la LFI pour 2007, basée essentiellement sur le dynamisme des bases d’impositions. En gestion 2008, les émissions ont progressé comme prévu (+ 4,94 %) mais les recouvrements ont progressé de manière légèrement plus faible (+ 4,29 %).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -204,7 +199,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2008 PRÉSENTATION DU COMPTE Mission Avances aux collectivités territoriales 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -224,7 +218,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -247,7 +240,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 832
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2008 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 15 -->
 
 ### PROGRAMME 832
 
@@ -263,7 +255,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -280,7 +271,6 @@ La stratégie du programme consiste à traiter les demandes dans des délais ré
 En 2008, une collectivité a fait une demande d’avance au titre du programme 832.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2008 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie CRÉDITS DU PROGRAMME Programme n° 832 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -327,7 +317,6 @@ En 2008, une collectivité a fait une demande d’avance au titre du programme 8
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -372,7 +361,6 @@ En 2008, une collectivité a fait une demande d’avance au titre du programme 8
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2008 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie CRÉDITS DU PROGRAMME Programme n° 832 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -390,7 +378,6 @@ En 2008, une collectivité a fait une demande d’avance au titre du programme 8
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -417,7 +404,6 @@ Action n°03 (0,00%)
 Action n°04 (0,00%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2008 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 832 21 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -446,7 +432,6 @@ ACTION n° 03 : Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 
 ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -471,7 +456,6 @@ ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2008 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 23 -->
 
 <!-- tableau id=p023-t173 pages=23 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -495,7 +479,6 @@ ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -548,7 +531,6 @@ Aucune collectivité n’a effectué de demande d’avance au titre de l’artic
 # PROGRAMME 833
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2008 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers Programme n° 833 organismes 27 -->
 
 ### PROGRAMME 833
 
@@ -565,7 +547,6 @@ Aucune collectivité n’a effectué de demande d’avance au titre de l’artic
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -603,7 +584,6 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2008 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers CRÉDITS DU PROGRAMME Programme n° 833 organismes 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -640,7 +620,6 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -671,7 +650,6 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2008 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers CRÉDITS DU PROGRAMME Programme n° 833 organismes 31 -->
 
 <!-- tableau id=p031-t236 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -695,7 +673,6 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 (*) y.c. FDC et ADP
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -716,7 +693,6 @@ Action n°01 (93,85%)
 Action n°02 (6,15%)
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2008 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 833 organismes 33 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -741,7 +717,6 @@ ACTION n° 01 : Avances sur le montant des impositions revenant aux régions, d�
 ACTION n° 02 : Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -770,7 +745,6 @@ Il convient d’observer, qu’au titre d’un mois donné, les versements d’a
 Le taux de retard de versement de 0,08 % constaté en 2008 ne concerne qu’une trésorerie générale sur les 100 qui versent des avances sur impositions sur chacun des 12 mois de l’année. Ce retard de versement  a été limité à 1 jour.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2008 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 833 organismes 35 -->
 
 ### OBJECTIF n° 2 : Mettre les avances sur TIPP à disposition des départements à une date certaine
 
@@ -797,7 +771,6 @@ Il convient d’observer, qu’au titre d’un mois donné, les versements d’a
 Au titre de l’exercice 2008, la mesure nouvelle de versement à date fixe à compter de 2007 enregistre une nette amélioration qui la rapproche des normes déjà existantes au titre de l’objectif n° 1.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### OBJECTIF n° 3 : Assurer aux collectivités une recette certaine correspondant à la totalité des taxes et impositions directes locales émises au titre d’une année donnée
 
@@ -832,7 +805,6 @@ En 2007, l’écart représentait 0,2 % des avances versées.
 L’écart est expliqué par les montants correspondant aux émissions de rôles d’imposition intervenues le 31 décembre, dont l’anticipation ne peut relever que d’une estimation au plus près en liaison avec l’ex-DGI. Cet écart demeure très marginal au regard du montant annuel des avances. Les sommes correspondantes sont reversées aux collectivités dans les premiers jours du mois de janvier suivant.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2008 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 833 organismes 37 -->
 
 ### OBJECTIF n° 4 : Réduire le délai de remboursement par les collectivités des sommes versées à tort par l’État
 
@@ -865,7 +837,6 @@ La régularisation du compte 463.444 est habituellement opérée par prélèveme
 En 2008, le pourcentage d’apurement de 98,28 % est désormais très proche de l’objectif de recouvrement intégral.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR 2008 -->
 
 <!-- tableau id=p038-t053 pages=38 -->
 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers |
@@ -895,7 +866,6 @@ En 2008, le pourcentage d’apurement de 98,28 % est désormais très proche de 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2008 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 39 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -958,7 +928,6 @@ sur 2009
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR 2008 -->
 
 <!-- tableau id=p040-t053 pages=40 -->
 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers |
@@ -993,7 +962,6 @@ Les crédits inscrits pour 2008 à cette action constituent le support budgétai
 Les éléments de prévision des émissions d’impôts directs locaux pour 2008 sont fournis dans le cadre de l’évaluation des recettes de la section de compte ; la part des crédits correspondants aux remboursements et dégrèvements se trouve justifiée au programme du budget général intitulé : « Remboursements et dégrèvements d’impôts locaux ».
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2008 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 41 -->
 
 <!-- tableau id=p041-t188 pages=41 -->
 - **Titre** : ACTION n° 02 : Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers

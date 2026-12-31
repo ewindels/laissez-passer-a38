@@ -32,7 +32,6 @@ errata: []
 #### MAI 2013
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission
 
@@ -47,7 +46,6 @@ errata: []
 ## Programme 147 – Politique de la ville et Grand Paris
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 3 -->
 
 ##### Sommaire
 
@@ -73,7 +71,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -96,7 +93,6 @@ Les besoins de crédits complémentaires ont concerné la contribution d’équi
 On peut regretter que par amendement au PLF, les crédits représentant la contribution de l’Etat au FNAL aient été réduits de 80 M€ au titre des économies attendues de la moindre revalorisation du barème des aides au logement au regard de l’évolution de l’indice de référence 1 La société du Grand Paris a cependant été autorisée à relever son plafond d’emploi en gestion 2012 de 65 à 105 ETP (+40 ETP), par redéploiement d’effectifs en provenance de ses ministères de tutelle.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 5 -->
 
 des loyers, étalon habituel, alors que, dans le même temps, les prévisions actualisées relatives aux recettes et dépenses du FNAL laissaient déjà apparaître une sous-budgétisation de ce poste.
 
@@ -115,7 +111,6 @@ En 2012, l’exécution de la mission Ville et Logement s’est caractérisée p
 Comme en 2010 et 2011, des irrégularités ont été constatées en 2012, concentrées sur le programme 135 : le recyclage non autorisé  d’AE d’années antérieures ; une utilisation irrégulière de la procédure d’exception de paiement prévue par le système de gestion CHORUS ; enfin, des dépenses de fonctionnement mal budgétées, ce qui a permis aux gestionnaires de s’affranchir de la règle générale de réduction des dépenses de fonctionnement.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le dispositif de suivi de la performance, pâtit, à titre principal, de l’absence durable d’indicateurs représentatifs de la mission. En outre plusieurs insuffisances continuent d’affecter les indicateurs de programme, rendant difficile leur exploitation. ___________ PRINCIPALES RECOMMANDATIONS  __________
 
@@ -134,7 +129,6 @@ La Cour formule les recommandations suivantes au titre de l’exercice 2012 :
 -Recommandation n°6 : pourvoir la mission d’indicateurs représentatifs de ses objectifs ; fiabiliser les indicateurs de performance dans la durée, et s’assurer qu’ils puissent être renseignés annuellement.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 7 -->
 
 ## Introduction et présentation de la mission
 
@@ -151,7 +145,6 @@ En outre, sur les cinq opérateurs principaux rattachés à la mission (l’Agen
 Il apparaît donc que la politique du logement n’est que partiellement mise en œuvre au moyen des crédits budgétaires de la mission Ville et Logement.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## I - Les dépenses de l’exercice et la gestion des crédits
 
@@ -197,7 +190,6 @@ Cet écart s’explique essentiellement par :
 -une ouverture nette de 255 M€ de crédits en LFR de fin d’année, rendue nécessaire par la sous-budgétisation récurrente et pour une part structurelle  de la contribution d’équilibre de l’Etat au FNAL, pour le financement des aides personnelles au logement (programme 109), et par une dérive des dépenses d’hébergement d’urgence en cours de gestion (programme 177), qui constituaient des zones de risque identifiées par la Cour  dans son rapport sur la situation des finances publiques de juin 2012 ;
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 9 -->
 
 Sur ces deux postes de dépense, les dépassements ont atteint en cours de gestion 259 M€2 et 94 M€, soit 353 M€ cumulés, supérieurs à l’hypothèse haute retenue en juin par la Cour. Les ouvertures nettes de crédit en LFR se sont toutefois limitées à 255 M€, compte tenu des crédits de report disponibles sur le programme 177 d’une part, des annulations opérées sur les programmes 135 et 147 d’autre part.
 
@@ -214,7 +206,6 @@ Sur le périmètre de la mission, les dépenses sont stables entre 2011 et 2012,
 [^2]: 2 La dépense inscrite sur le programme 109 venant solder l’équilibre du FNAL, son évolution s’explique par le fait que les dépenses augmentent beaucoup plus rapidement que les recettes.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ### B - La programmation des crédits
 
@@ -229,7 +220,6 @@ La  budgétisation du programme 109 est rendue problématique par le fait que le
 Les crédits d’aide à la pierre, qui constituent plus de 90 % des crédits d’intervention (titre 6) du programme 135, s’exécutent sur plusieurs années, selon des clefs de paiement longues, à l’instar des crédits d’investissement de titre 5, et font donc l’objet d’une budgétisation différente en AE et en CP. La LFI 2012 a autorisé 496 M€ en AE et 360 M€ en CP sur le programme 135, contre respectivement 542 M€ et 502 M€ en LFI 2011, soit un rebasage de 46 M€ et 142 M€. Y compris les fonds de concours attendus au titre du prélèvement sur le potentiel financier des organismes HLM, les crédits de paiement se sont élevés à 500 M€ en 2012, contre 582 M€ en 2011, soit une diminution de 82 M€.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 11 -->
 
 Les crédits du programme 177 ont été stabilisés en LFI 2012 à hauteur de 1 206 M€ (contre 1204 M€ en 2011). Sur les différents dispositifs d’hébergement et de logement adapté (action 12), qui représentent plus de 90 % des crédits du programme, les crédits votés en LFI 2012 étaient en hausse de 8,6 M€ par rapport à ceux de la LFI 2011, résultante d’une baisse de 16 M€ sur l’hébergement, et d’une hausse de 25 M€ sur les dispositifs de veille sociale et de logement adapté (maison relais et logement intermédiaire). Les économies attendues sur l’hébergement reposaient sur un effort de recentrage des structures sur leurs missions d’hébergement, de rationalisation des taux d’encadrement et de rapprochement des tarifs (convergence tarifaire) grâce à une politique volontariste de conventionnement avec les opérateurs, à nombre de places quasi-stabilisé.
 
@@ -244,7 +234,6 @@ Sur le programme 147, l’écart entre le montant des crédits inscrits en LFI a
 [^3]: 3 L’Etat remboursant a posteriori à l’Union économique et sociale pour le logement (UESL) la part des compensations versées par cette dernière aux entreprises d’assurance, à raison de l’excédent de sinistralité constaté sur les publics « Etat ».
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 55 M€ en 2010 et encore de 47 M€ en 2011, il n’a été que de 3 M€ en 2012.
 
@@ -261,7 +250,6 @@ Enfin une dette d’environ 15 M€ était identifiée fin 2011 sur le programme
 [^4]: 4 Aide au logement temporaire 5 Aide forfaitaire, selon un barème variant en fonction de la taille du logement et de son implantation, compensant le loyer et les charges ; ce dispositif est co-financé par l’Etat et la CNAF 6 Aide versée aux collectivités locales ou autres organismes gestionnaires d’aires d’accueil de gens du voyage, et co-financée par l’Etat et la CNAF 7 Clef de co-financement de l’Etat de 45 % au lieu de 50 %
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 13 -->
 
 ### C - La gestion des crédits en cours d’exercice
 
@@ -284,7 +272,6 @@ Le programme 135 a subi un décalage dans le calendrier prévu de rattachement d
 [^8]: 8 La loi de finances pour 2011 a profondément modifié le prélèvement sur le potentiel financier. Les taux du barème sont fixés par arrêté du ministère du logement. L’arrêté est paru le 31 août 2011 et la collecte par la CGLLS s’est effectuée du 5 septembre au 17 décembre 2011.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Comme déjà évoqué, le programme 177 a bénéficié de 39,6 M€ de reports en CP (37,5 M€ en AE). Ces reports qui correspondent pour l’essentiel à des crédits ouverts par le décret d’avance du 30 novembre 2011, auraient été annoncés par le Premier ministre. Ce détournement manifeste de la procédure du décret d’avances, la condition d’urgence faisant à l’évidence défaut, avait été critiqué par la Cour l’an dernier.
 
@@ -301,7 +288,6 @@ La LFR du 14 mars 2012 a procédé à 7,5 M€ d’annulations de crédits sur l
 Par rapport aux crédits inscrits en LFI et attendus par voie de fonds de concours, soit 500 M€, le programme 135 aura enregistré une « sous-9 La sous-consommation des crédits inscrits sur l’action 3 Garantie des risques locatifs (7,9 M€ consommés pour 12 M€ inscrits en LFI) n’a permis de réduire que de manière minime le besoin d’ouverture.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 15 -->
 
 consommation » de 125 M€ en crédits de paiement en 2012, qui résulte à la fois des annulations opérées en LFR en cours de gestion, du décalage des crédits rattachés par fonds de concours,  et du gel tardif de 36 M€ qui n’ont pu être consommés. Les conséquences en termes de report de charges sont difficiles à apprécier, faute d’éléments fiables sur le niveau des reports de charges fin 2011. Mais selon le ministère, les reports de charges identifiés ne seraient que de 97 M€ fin 2012. Cela signifie que pour une part, la sous-consommation constatée en 2012 a pu être compensée par la mobilisation des marges de trésorerie excédentaires chez les délégataires d’aides à la pierre.
 
@@ -314,7 +300,6 @@ Pour la mission, les dépenses de fonctionnement ne sont significatives que pour
 Certaines dépenses de fonctionnement (cas du numéro unique de demandeur de logement social), dont l’utilité n’est au demeurant pas contestée, ne sont en effet pas budgétées et font l’objet d’abondements récurrents en gestion depuis les crédits de titre 6 du programme, ce qui conduit le responsable de programme à s’exonérer, en exécution, de la règle générale de réduction des dépenses de fonctionnement.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### B - Les dépenses d’intervention (titre 6)
 
@@ -365,7 +350,6 @@ Les dépenses d’intervention de la mission peuvent, aux trois-quarts, être qu
 Pour le programme 109, entre 2010 et 2012, la subvention d’équilibre versée est passée de 5 553 M€ à 5 734 M€, soit une augmentation de 181 M€. Cela s’explique par deux phénomènes concomitants : une augmentation très significative des prestations APL (+
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 17 -->
 
 539 M€) et dans une proportion moindre de l’ALS (+171 M€), soit 710 M€ de charges supplémentaires (hors frais de gestion) et des ressources assises sur des cotisations sociales qui augmentent à un rythme moindre (+510 M€), malgré un relèvement de la contribution du Fonds national des prestations familiales. Les dépenses discrétionnaires du programme (action 2 « information relative au logement et accompagnement des publics en difficulté ») respectent l’objectif d’une baisse de 10% sur le triennal.
 
@@ -376,7 +360,6 @@ A périmètre constant, les dépenses d’intervention du programme 177 ont dimi
 Cette dynamique des dépenses d’hébergement d’urgence en 2012 s’explique avant tout par une augmentation du volume d’activité, liée à des facteurs structurels (accueil dans les structures d’hébergement d’urgence des  demandeurs d’asile déboutés de leur demande, mais aussi en cas de saturation des centres d’accueil des demandeurs d’asile ; évolution du profil des personnes hébergées - accueil de familles et non plus seulement de personnes isolées…) ou plus conjoncturels (prolongement de la crise économique, rigueur particulière de l’hiver). Le nombre de places hivernales a été sensiblement augmenté, de même que le nombre de nuitées d’hôtel, et la date de clôture de la période hivernale a été retardée par rapport à 2011. Cependant, cette forte hausse des dépenses semble également due, pour partie, à un report de charges de 2011 vers 2012, les structures d’hébergement ayant connu des tensions de trésorerie fin 2011. Sans ce facteur, la forte progression des dépenses entre 2011 et 2012, plus que proportionnelle, semble-t-il10, au volume d’activité mesuré par le nombre de places ouvertes, serait difficile à comprendre. Entre 2010 et 2011, c’est en effet une évolution contraire qui avait été observée : le nombre de places en hébergement d’urgence et de nuitées d’hôtel avait significativement augmenté, alors même que les dépenses d’hébergement d’urgence diminuaient. Or, cette évolution favorable de la dynamique de la dépense en 2011 ne semble pas pouvoir s’expliquer par la seule baisse des coûts à la place, au demeurant légère. La politique de convergence tarifaire qui a été engagée n’en est encore, en 2012, qu’au stade du recensement des coûts dans un référentiel national des prestations et des coûts, et n’a pas encore produit ses effets.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Sur les autres dépenses discrétionnaires du programme 177 (prévention de l’exclusion, aide alimentaire, conduite de la politique de lutte contre l’exclusion), une réduction conforme à l’objectif de diminution des dépenses d’intervention a été enregistrée  sur la période 2010-2012.
 
@@ -387,7 +370,6 @@ S’agissant des exonérations de cotisations sociales en ZFU/ZRU, la forte bais
 [^10]: 10 Sur la base des chiffres de nombres de places au 30 juin 2012
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 19 -->
 
 ### C - Les dépenses fiscales
 
@@ -417,7 +399,6 @@ Quelques dépenses fiscales voient leur coût prévisionnel pour 2012 significat
 [^11]: 11 Ne seront pas analysées ici les dépenses fiscales contribuant aux objectifs de la mission à titre subsidiaire, comme le crédit d’impôt pour dépenses d’équipements de l’habitation principale en faveur des économies d’énergie, dans la mesure où elles sont rattachées à titre principal à une autre mission.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les dépenses fiscales dont la dynamique est la plus forte entre 2011 et 2012  sont le crédit d’impôt pour intérêts d’emprunt déjà cité, et les dispositifs Scellier et Scellier intermédiaire.
 
@@ -434,7 +415,6 @@ Le solde net n’est donc que de deux dépenses fiscales supprimées sur le pér
 La Cour prend toutefois acte de l’engagement du ministère de l’égalité des territoires et du logement, dans sa réponse, de poursuivre l’effort de rationalisation des dépenses fiscales rattachées au programme  135, en tenant compte de leur finalité au regard de la politique du logement et de leur efficacité et efficience respectives.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 21 -->
 
 La Cour prend également note avec intérêt de la réponse de la direction de la législation fiscale aux termes de laquelle des conférences fiscales se tiendront pour la première fois dans le cadre de la préparation du budget 2014, sur le modèle des conférences budgétaires, au cours desquelles le point sera fait sur les suites données par les responsables de programme au rapport d’évaluation des dépenses fiscales et des niches sociales de juin 2011 précité.
 
@@ -447,7 +427,6 @@ En revanche, les nouveaux recentrages intervenus en 2ème et 3ème LFR 2012, qui
 [^12]: 12 En termes générationnels, le coût de la dépense fiscale liée aux dispositifs Scellier a été divisé par 4 entre 2009 et 2012 (890 M€ en 2012, contre 3 405 M€ en 2009).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### D - Les opérateurs
 
@@ -468,7 +447,6 @@ Le programme 147 porte la subvention pour charges de service public de l’ACSé
 Une subvention pour charge de service public, inscrite en LFI 2012, aurait dû être versée à l’ANAH à partir du programme 135. Comme en 2010 et 2011, les crédits correspondants ont en réalité été redéployés en cours de gestion au profit des BOP régionaux pour financer les travaux d’office réalisés en matière de lutte contre l’habitat indigne par les services de l’Etat en lieu et place de l’ANAH, qui ne dispose pas du pouvoir de police. On peut déplorer à cet égard une mauvaise pratique de budgétisation (il s’agit moins d’une subvention pour charge de service public que d’une subvention d’investissement). La Cour prend acte qu’il a été mis fin à cette pratique en 2013.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 23 -->
 
 #### 3 - Le respect du plafond d’emplois
 
@@ -485,7 +463,6 @@ Les dépenses de fonctionnement de l’ANRU ont, quant à elles, baissé de 6 % 
 Pour la CGLLS, les dépenses de fonctionnement hors personnel diminuent entre 2010 et la prévision d’exécution 2012 de 11,3 %, la direction générale ayant engagé sur cette période une démarche de mutualisation et d’optimisation des moyens.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 b) Dépenses d’intervention
 
@@ -504,7 +481,6 @@ Trois sujets méritent d’être mentionnés.
 En premier lieu, la procédure dite d’exception de paiement, mise en place lors du déploiement de l’application informatique CHORUS, qui permet de réaliser le processus de la dépense jusqu’à la validation par le comptable, mais pas jusqu’au décaissement a été utilisée de manière irrégulière. En effet, cette souplesse permet en toute fin de gestion de faire valider une dépense par le comptable alors que, sur une ligne budgétaire, les crédits ne sont plus disponibles, dès lors qu’il reste des crédits disponibles ailleurs sur le programme. Or, en l’espèce, plus aucun crédit n’était disponible sur l’ensemble du programme. Cette procédure a néanmoins été utilisée pour un montant de 20,4 M€ au-delà des crédits disponibles à l’échelle du programme 135. Il en résulte qu’au 31 décembre 2012, la comptabilité budgétaire était faussée (surestimation de la dépense, et sous-estimation des charges à payer). La régularisation a été effectuée a posteriori, début janvier.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 25 -->
 
 En second lieu, des recyclages d’AE antérieures non autorisés sur le programme 135, pour un montant d’au moins 16,7 M€, ont été relevés par le contrôleur financier.
 
@@ -521,7 +497,6 @@ En 2011, la Cour avait observé que les indicateurs avaient été fiabilisés da
 Ainsi, par exemple, alors que le programme 109 est stable en général, le périmètre de l’indicateur 2.1 «  pourcentage de personnes logées dans l’année provenant d’un CHRS » a été modifié en 2011. Dans le PAP 2012, non seulement les données 2009 et 2010 ne sont pas renseignées, mais les données relatives à la réalisation 2011 ne sont pas disponibles. Dans la mesure où seuls trois indicateurs figurent dans le volet performance du P109, cela signifie qu’un tiers n’est pas exploitable. Le secrétaire général du ministère chargé du logement a indiqué à ce propos que le nouvel indicateur 2.1, dont les résultats sont désormais fiables, améliore la connaissance de l’insertion des personnes en grande difficulté, mais a confirmé qu’il n’est pas possible d’en reconstituer l’historique avant 2012.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 En outre, le volet performance du programme 147 a été profondément modifié en 2012 afin notamment de prendre en compte certaines propositions du CIAP. On observe cependant qu’alors même que des carences quant aux renseignements de certains indicateurs sont régulièrement constatées, dues à un décalage trop important entre la période de disponibilités des données et la période d’élaboration des RAP et des PAP13 (cf. en particulier les deux indicateurs de l’objectif 1 « renforcer la mixité fonctionnelle des territoires urbains prioritaires »), ces indicateurs sont conservés car considérés « comme fondamentaux  par la direction du budget et le SG-CIV 14».
 
@@ -536,7 +511,6 @@ Toutefois, on note que dans le cadre du dialogue de gestion avec les responsable
 L’analyse pour l’exercice 2012 confirme les constats opérés depuis plusieurs années au regard de l’absence de lien entre performance et budgétisation. Au demeurant, le fait que certains gros opérateurs 13 NEB 2010, et rapport n° 3775 déposé dans le cadre du PLF 2012 par le rapporteur spécial de la mission ville et logement  - volet ville- M. le député François GOULARD. 14 Dossier de restitution de la conférence de performance  / exercice 2012 essentiels à la réalisation des objectifs de la mission soient débudgétisés (ANAH, ANRU) distend encore ce lien.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 27 -->
 
 ### C - La soutenabilité budgétaire
 
@@ -553,7 +527,6 @@ Au titre des dépenses particulièrement dynamiques, ce sont naturellement les a
 Les restes à payer de la mission se concentrent sur les programmes 135 et 147. S’agissant du programme 135, les restes à payer sur engagements antérieurs à fin 2012, tels qu’ils ressortent du système d’information Chorus, sont en hausse par rapport à 2011, l’essentiel concernant les aides à la pierre : 2 008 M€ contre 1 904 M€ fin 2011. Le montant et l’échelonnement de ces restes à payer méritent toutefois d’être fiabilisés et stabilisés, à la lumière des travaux menés par le ministère gestionnaire et le CBCM sur les clefs de paiement pertinentes à appliquer en budgétisation, au regard du rythme d’exécution des opérations de logement social financées. En effet, l’application rétroactive de clefs plus longues aux engagements passés conduit à modifier substantiellement la chronique des restes à payer, et le montant lui-même. En outre, les gestionnaires constatent empiriquement un « taux de chute » statistique d’environ 10 % aux restes à payer théoriques. La Cour prend acte que le ministère de l’égalité des territoires partage la recommandation de la Cour de fiabiliser les restes à payer du programme 135 et s’engage à mener à bonne fin les travaux engagés en ce sens dans le courant de l’année 2013.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 S’agissant du programme 147, les restes à payer s’élèvent à fin 2012 à 1 654 M€. Mais ces montants intègrent des restes à payer désormais caducs de 1 638 M€ au titre des engagements passés de l’Etat au profit du PNRU, désormais financé entièrement par l’ANRU sur ressources débudgétisées, et qu’il conviendrait donc d’effacer de la comptabilité budgétaire. La Cour prend acte de l’engagement du secrétaire général du comité interministériel des villes de réexaminer la situation comptable de ces engagements de l’Etat relatifs aux PNRU.
 
@@ -568,7 +541,6 @@ La Cour formulait cinq recommandations en 2011 :
 La Cour constate que la budgétisation a été relativement améliorée sur le programme 177 s’agissant des dispositifs d’hébergement (si l’on excepte le report abusif des crédits ouverts par décret d’avances fin 2011), mais non pour d’autres dispositifs du programme. De même, ces progrès n’ont pas concerné le programme 109 : au contraire, les crédits inscrits ont été réduits par amendement en LFI, sans que les prévisions de dépenses et de recettes du FNAL n’aient été au même moment actualisées.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 29 -->
 
 -Recentrer le programme 177 sur l’hébergement des personnes défavorisées ;
 
@@ -593,7 +565,6 @@ Au titre de 2012, la Cour renouvelle les trois premières recommandations :
 -Réduire le nombre et le coût des dépenses fiscales, en tirant les enseignements de leurs évaluations, en particulier celles contenues dans le rapport de juin 2011 du Comité d’évaluation, et en mettant en priorité l’accent sur les dispositifs jugés les moins efficaces ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 -Veiller à une budgétisation plus sincère :
 

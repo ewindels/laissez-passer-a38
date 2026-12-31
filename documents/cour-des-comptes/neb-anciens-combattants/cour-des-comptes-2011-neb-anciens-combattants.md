@@ -28,7 +28,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -45,7 +44,6 @@ errata:
 ##### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 3 -->
 
 # Mission interministérielle « Anciens combattants, mémoire et liens
 
@@ -82,7 +80,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 5 -->
 
 # Synthèse
 
@@ -105,7 +102,6 @@ La prévision budgétaire du programme 158 s’est améliorée et il n’a pas e
 La Cour formule trois principales recommandations au titre de l’exercice 2011, portant sur les points suivants :
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 \1. Les documents budgétaires : le programme 169 traduit l’effort en faveur des anciens combattants et des invalides de guerre. L’importance des sommes en jeu nécessite une présentation plus explicite et plus détaillée des hypothèses retenues pour sa construction. 2. Performance : Concernant le programme 169, les deux indicateurs de l’objectif 3 affichent des résultats en-deçà des cibles visées, notamment le sous-indicateur 3.2 « nombre moyen de dossiers et cartes et titres traités par agent de l’ONAC ». Le ministère de la Défense devra rechercher les leviers pour améliorer ces résultats.
 
@@ -114,7 +110,6 @@ Quant au programme 158, le pilotage de l’activité est peu lié au dispositif 
 \3. Dépenses fiscales : la « justification au premier euro » (JPE) des dépenses fiscales du programme 169, représentant 430 M€, soit 13 % des crédits de paiements de la mission, doit être améliorée. Pour le programme 158, les rentes, pensions et indemnités sont exonérées de l’impôt sur le revenu et, dans certains cas, de celui sur la fortune. Les dépenses fiscales correspondantes doivent donc figurer dans les documents budgétaires.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 7 -->
 
 # Introduction
 
@@ -139,7 +134,6 @@ réparation pour les orphelins dont les parents ont été victimes de persécuti
 financière en reconnaissance des souffrances endurées par les orphelins dont les parents ont été victimes d’actes de barbarie. Ces dispositifs conduisent soit à verser un capital ou une rente aux orphelins soit à indemniser les victimes de spoliation ou leurs ayant-droits, avec, dans ce dernier cas, des conséquences financières pouvant significativement varier entre les dossiers.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### 2 - Les modifications de périmètre et d’architecture
 
@@ -167,7 +161,6 @@ Le programme 169, qui porte les crédits correspondants aux droits des anciens c
 Les dépenses fiscales de la mission sont relatives au seul programme 169 et portent sur les avantages versés aux anciens combattants. Elles sont estimées à 430 M€, soit l’équivalent de 14 % des crédits de paiement de la mission. Il est regrettable que les documents budgétaires ne précisent pas les hypothèses de calcul de ces dépenses fiscales qui sont seulement estimées. En les intégrant, le poids de la
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 9 -->
 
 ###### mission dédiée aux anciens combattants et victimes de guerre atteint plus de 3,7 Md€.
 
@@ -196,7 +189,6 @@ Les dépenses fiscales de la mission sont relatives au seul programme 169 et por
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t173 pages=10 -->
 | Programmes | + | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › LFI | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
@@ -218,7 +210,6 @@ Globalement la prévision budgétaire est cohérente avec l’exécution, sous r
 Les tableaux ci-après montrent l’évolution des crédits entre 2010 et 2011, en AE et en CP.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 11 -->
 
 <!-- tableau id=p011-t201 pages=11 -->
 - **Titre** : Comparaison 2010/2011 - autorisations d'engagements
@@ -255,7 +246,6 @@ Sur 2010 et 2011, le taux d’exécution des programmes 167 et 169 a été très
 Le programme 167 couvre les politiques concourant à l’esprit de défense et à la relation entre la nation et les forces armées. Jusqu’à 2010, il s’articulait autour de l’organisation de la journée d’appel de préparation à la défense (JAPD) et de la politique de mémoire, correspondant à ses deux actions. Le programme 169 retrace le dispositif en faveur du monde combattant. La maquette budgétaire de la mission a un peu évolué pour le projet de loi de finances pour 2011, le ministère profitant de la première année du nouveau budget triennal budgétaire pour y intégrer quatre modifications liées à la réforme globale du ministère.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 a) La Journée Défense et Citoyenneté (JDC) succède à la JAPD
 
@@ -278,7 +268,6 @@ l’aménagement de la fonction support dans le cadre des bases de défense d’
 Dans le cadre de cette réforme, il a été prévu de supprimer 845 emplois en sus de transferts avec un impact sur le titre 2, entre 2011 et 2012, représentant un total de 14,84 M€ détaillé dans le tableau ci-après :
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 13 -->
 
 <!-- tableau id=p013-t196 pages=13 -->
 - **Titre** : Tableau n°4 : Impact budgétaire de la réforme
@@ -307,7 +296,6 @@ La loi n° 2010-2 du 5 janvier 2010 et le décret n° 2010-653 du 11 juin 2010 p
 Les demandeurs doivent avoir séjourné ou résidé, durant certaines périodes entre 1960 et 1998, près des centres sahariens d’expérimentation ou en Polynésie française, et être atteints de pathologies radio-induites dont la liste est fixée par le décret d’application du 11 juin 2010. Un comité d’indemnisation présente au ministre de la défense une recommandation sur les suites à donner à chaque demande ; il apprécie le lien de causalité entre les conditions de l’exposition et la maladie, puis arrête le calcul de l'indemnisation allouée en capital. En 2011, deux indemnisations ont été accordées (20 000 € et 16 000 €), d'autres expertises sont en cours. La dotation inscrite en LFI 2011, 10 M€, est supérieure aux indemnités versées et s’inscrit dans les reports de crédits. Environ 600 demandes ont été reçues et pour faire face aux potentielles actions subrogatoires des caisses de sécurité sociale, la dotation de la LFI 2011 a été reconduite pour 2012.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 e) La retranscription budgétaire des réformes en 2011
 
@@ -332,7 +320,6 @@ Les crédits des programmes relevaient, en 2011, de cinq BOP et de sept UO sous 
 MD) pour le BOP 169-72 C « Réparation » (administration de la dette viagère , gestion des droits liés aux pensions militaires d’invalidité, majoration des rentes mutualistes des anciens combattants et victimes de guerre, subventions à l’Institution nationale des invalides, réparation des conséquences sanitaires des essais nucléaires français) avec deux UO (action sociale et pensions), − la direction de la mémoire du patrimoine et des archives (DMPA)
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 15 -->
 
 pour le BOP 169-75 C « Reconnaissance » (subventions aux associations et œuvres diverses, indemnités, pécules et frais de voyages sur les tombes, action sociale en faveur du monde combattant via une subvention à l’ONAC) et pour le BOP 167-75 C « Politique de mémoire » avec deux UO (reconnaissance et mémoire), − la direction des statuts, des pensions et de la réinsertion sociale
 
@@ -357,7 +344,6 @@ Les hypothèses de budgétisation de ce programme 167 sont classiques. Le budget
 Le programme 169 est différent par la nature de ses dépenses. Les crédits de titre 2 soldent les rémunérations des agents de l’ex-DSPRS dont les emplois sont transférés au programme 167.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Les crédits hors titre 2 couvrent des dépenses d’intervention dont :
 
@@ -382,7 +368,6 @@ La valeur du point PMI est révisé proportionnellement à « l’indice de trai
 [^1]: 1 Comme pour les PMI, les effectifs de retraités sont appelés à diminuer. Le nombre de sorties brutes du dispositif devrait se situer autour de 60 000 en 2011. Les effectifs passent ainsi de 1 338 201 pensionnés en 2010 à 1 278 201 en 2011.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 17 -->
 
 La revalorisation d’un point de la retraite a un coût budgétaire annuel de 18,5 M€ qui, en raison du mécanisme de paiement n’a d’effet complet que l’année suivante.
 
@@ -401,7 +386,6 @@ Les pensions d’invalidité constituent le principal poste de dépenses de la m
 [^2]: 2 Entre le 31 décembre 2000 et le 31 décembre 2011, les effectifs pensionnés ont diminué de plus de 37 % avec une baisse comprise entre 12 000 et 27 000, selon les années. En 2011, on devrait compter, selon la Direction du Budget, 295 531 pensionnés contre 309 940 en 2010, soit 14 400 de moins. La consommation des crédits suit cette tendance.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Au regard de ces sommes, les informations du projet annuel de performance sont laconiques et se limitent à un tableau récapitulant les crédits consommés et le nombre de pensionnés et une hypothèse de diminution de ce nombre de -4,8 %, identique à celle de 2010. Il serait souhaitable d’y ajouter des éléments statistiques sur les bénéficiaires des pensions d’invalidité, physionomie, répartition par décile financier, pyramide des âges, causes des invalidités, coût moyen d'une pension, ...etc.
 
@@ -420,7 +404,6 @@ La subvention attribuée à l'ONAC-VG pour l’action sociale en faveur des ress
 Le ministère n’a prévu aucune réserve de gestion sur ces deux programmes, en dehors des réserves obligatoires (réserve de précaution et réserve au titre de l’Etat exemplaire) en raison de dépenses de caractère obligatoire.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 19 -->
 
 #### Le programme 158
 
@@ -447,7 +430,6 @@ est déterminé d’après les résultats de la campagne de certificats de vie e
 restreint de décisions nouvelles (28 en 2010 dont 16 dossiers d’indemnisation en capital). De fait, les quelques dizaines d’entrées attendues sont compensées par les sorties du dispositif. Action 02 – Indemnisation des orphelins de parents victimes d’actes de barbarie : pour les rentes au 1er janvier 2011, la même méthode que pour l’action 01 conduit à 8105 bénéficiaires et un coût 2011 des rentes de 492,51 €/mois. Les demandeurs sont encore nombreux et il a été estimé pour 2011 200 nouveaux dossiers dont 120 indemnisations en capitaux et 80 rentes nouvelles compte tenu de la répartition des années antérieures. La prévision a ainsi été de 3,3 M€ pour les indemnisations en capital et de 0.4 M€ pour les rentes nouvelles (10,5 mois d’arriérés de rente en moyenne).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 De manière générale, les nouveaux dossiers intégrés dans la construction du budget du programme sont ceux connus des entités chargées de l’indemnisation et la détermination du montant des rentes repose sur le nombre de crédits-rentiers vivants résultant des deux campagnes de certification de vie réalisées par l’ONAC chaque année. Il est enfin tenu compte de la revalorisation des rentes qui a lieu chaque année depuis le 1er janvier 2009.
 
@@ -476,7 +458,6 @@ annulé 0,14 M€ en AE et CP, au titre de la contribution du ministère au plan
 0,1 M€ en AE et CP, pour la contribution du ministère à la couverture de la charge née pour l’Etat du jugement rendu par la Cour d’appel de Paris dans le cadre de cessions de matériels de guerre (frégates) à Taïwan. Le titre 2 a fait l’objet de plusieurs mesures de régulation par mouvements réglementaires ; leurs montants modestes n'ont pas remis en cause la gestion 2011.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 21 -->
 
 Programme 169-Reconnaissance et réparation en faveur du monde combattant
 
@@ -501,7 +482,6 @@ Programme 158 : Les crédits ont évolué de la façon suivante depuis le vote d
 [^3]: 3 Le solde (-0,58 M€) est prélevé sur les reports de crédits sur 2011. 4 Le solde (-5,86 M€) est prélevé sur les reports de crédits sur 2011.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Cette année, le programme n’a pas bénéficié de nouvelle dotation, contrairement aux années précédentes, mais a connu des annulations pour 8,2 M€, soit 7 % des crédits du programme :
 
@@ -545,7 +525,6 @@ statistiques ci-après : Indemnisation des victimes de spoliations : Depuis octo
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 23 -->
 
 Le nombre de dossiers est en nette réduction.
 
@@ -598,7 +577,6 @@ Les 32 649 demandes ont conduit à 22 012 décisions d’indemnisation et à 2 0
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Là aussi, les demandes sont en diminution.
 
@@ -627,7 +605,6 @@ L’effet de l’augmentation de 17,5 M€ de la dotation par la LFI 2011 a ét�
 La mise en réserve de précaution, applicable au niveau du programme 167, s'est établie à 0,5 % sur le titre 2 (AE/CP) et à 5 % sur les autres titres (AE/CP). Les annulations de crédits de la loi de finances rectificative n°2011-1117 du 19 septembre 2011 ont porté en totalité sur les montants mis en réserve, soit 0,097 M€ en AE et CP. En complément, un gel de crédits au titre du « Fonds Etat exemplaire » (FEE) a été appliqué au programme (0,24 M€ en AE et CP) ; la mise en réserve a été levée par tamponné n°47 du 2 novembre 2011 pour couvrir des besoins de l’exercice 2011.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 25 -->
 
 La mise en réserve de précaution du programme 169 a été réduite à 2,45 M€ en AE et CP pour tenir compte de la proportion des dépenses de personnel dans les subventions pour charge de service public des opérateurs. Comme pour le programme 167, les annulations de crédits reposent en totalité sur les montants mis en réserve (11,63 M€ en AE et CP). La levée de la réserve sur les crédits LFI a également été réalisée par tamponné n°47 du 2 novembre 2011.
 
@@ -650,7 +627,6 @@ Pour le programme 158, le budget 2011 prend en compte le versement à l’ONAC-V
 [^5]: 5 INI : Institution nationale des invalides
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les programmes ont peu connu de mesures de régulation budgétaire. Par manque de marges de manœuvre sur le titre 2, les mesures de fongibilité asymétrique ne sont plus mises en œuvre par les responsables des trois programmes.
 
@@ -683,7 +659,6 @@ d'effectifs de la LFI 2010 ;
 31 décembre 2011. Ces réductions sont complétées par des transferts (-228 ETPT) portant le schéma d’emplois total du programme à -390 ETPT (avec une correction technique du plafond d’emplois de+120 ETPT).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 27 -->
 
 <!-- tableau id=p027-t191 pages=27 -->
 - **Titre** : Consommation d’emploi sur la mission
@@ -719,7 +694,6 @@ Pour les programmes 167 et 169 les dépenses de titre 2 sont détaillées ci-apr
 Le taux d’exécution des crédits ouverts est très élevé (proche de 100 %) et dans ces conditions, le responsable de programme peut difficilement saturer son plafond d’emploi.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### C - GESTION BUDGETAIRE ET DEMARCHE DE
 
@@ -751,7 +725,6 @@ indicateur 2 : Le coût moyen par participant apprécie l’efficience de l’ac
 est appréhendé à l’aide de deux sous -indicateurs à partir du questionnaire.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 29 -->
 
 − L’indicateur 1.2, coût moyen par participant (du point de vue
 
@@ -768,7 +741,6 @@ La performance du programme 167 est axée sur la JDC, ce qui est cohérent avec 
 Le programme 169 qui est le « pivot » de la mission avec plus de 3 milliards d’euros en PLF 2011 a l’ambition de garantir à ses bénéficiaires des prestations de qualité tout en assurant l’efficience de l’activité.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 La structuration de ses objectifs et indicateurs avait été simplifiée en 2010 et n’a pas été modifiée depuis. Elle apparaît sur le tableau ci-après :
 
@@ -796,7 +768,6 @@ efficacité et la meilleure qualité possible » est mesuré par l’indicateur 
 gratuits avec la meilleure efficacité possible » est mesuré par l’indicateur 2.1 « nombre moyen de dossiers médicaux gratuits traités par agent » qui n’a pas de traduction budgétaire directe. Comme outil de suivi de productivité, il peut contribuer à évaluer l’efficience du nouveau dispositif. Il est porté par la DSPRS en liaison avec la CNMSS. − l’objectif n°3 : « Fournir les prestations de l’ONAC au moindre
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 31 -->
 
 coût et avec la meilleure efficacité possible » est mesuré par deux indicateurs : le 3.1 « coût moyen (dépenses de personnel et fonctionnement) par acte de solidarité » et le 3.2 « nombre moyen de dossiers de cartes et titres traités par agent »  qui doivent fournir des éléments d’appréciation de l’efficience des services de l’ONAC et contribuer à évaluer les ajustements des effectifs affectés à cette mission. Les renseignements nécessaires au calcul des indicateurs sont fournis par les services départementaux de l’ONAC.
 
@@ -809,7 +780,6 @@ Dans le cadre du projet d’établissement et de la préparation du contrat d’
 Bien que le programme ait deux actions et mette en œuvre trois dispositifs, le PAP ne comporte qu’un seul objectif : « améliorer le délai de paiement des dossiers d’indemnisation des victimes de spoliations après l’émission des recommandations favorables » dont la réalisation est appréciée par un seul indicateur, « délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (résidents français et non-résidents) après émission de la recommandation », mis en place en 2010. Il est composé de deux sous-indicateurs, un pour les victimes résidentes, l’autre pour les non résidentes.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 La mesure de la performance du programme est imparfaite :
 
@@ -826,7 +796,6 @@ En effet, contrairement aux procédures d’indemnisation des orphelins, le doss
 La procédure d’instruction des demandes déposées par les orphelins est différente. Les dispositions des décrets du 13 juillet 2000 et du 27 juillet 2004 prévoient que le dossier du demandeur est réputé complet à réception par le service instructeur de l’ensemble des pièces justificatives, y compris bancaires. En conséquence, la notification au comptable de la décision d’indemnisation signée par le Premier ministre s’accompagne de la transmission des justificatifs collectés, en amont, par le service instructeur. Le règlement au bénéficiaire final intervient, s’il s’agit d’un capital, dans le trimestre suivant celui au cours duquel la décision accordant la mesure de réparation a été prise, conformément aux dispositions des décrets précités (art.5) et s’il s’agit d’une rente, dans un délai moyen de deux mois après la prise de décision par le Premier ministre.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 33 -->
 
 En conséquence, il n’est pas envisagé de mettre en place un nouveau dispositif de mesure de la performance ».
 
@@ -864,7 +833,6 @@ Les cibles devront faire l’objet d’une nouvelle étude pour être fixées à
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 35 -->
 
 Programme 169 : Les objectifs affichés en termes de cibles comparés aux résultats atteints pour chaque indicateur (et sous-indicateur) apparaissent sur le tableau ci-après :
 
@@ -880,7 +848,6 @@ Programme 169 : Les objectifs affichés en termes de cibles comparés aux résul
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Fournir les prestations médicales, paramédica les et hôtelières aux pensionnair es de l’INI au meilleur rapport qualité-coût
 
@@ -905,7 +872,6 @@ Programme 158 : Les objectifs comparés aux résultats figurent dans le tableau 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 37 -->
 
 spoliations (résidents français et non-résidents après émission de la recommandat ion)
 
@@ -936,7 +902,6 @@ Pour les programmes 167 et 169, les deux indicateurs de l’objectif 3 ont des r
 Le seul indicateur du programme 158, ne couvre que 18 % des crédits et n’est qu’un indicateur de qualité de service.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ## III - ANALYSE SPECIFIQUE DE QUATRE
 
@@ -971,7 +936,6 @@ Globalement, la loi de programmation des finances publiques du 9 février 2009 p
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 39 -->
 
 Crédits disponibles 3 351 255 756 3 321 217 992 3 227 000 325
 
@@ -1012,7 +976,6 @@ La loi de programmation des finances publiques du 28 décembre 2010 a arrêté u
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t173 pages=40 -->
 | Mission Anciens combattants, mémoires et liens avec la nation fonds de concours) | Crédits de paiement (CP) |
@@ -1042,7 +1005,6 @@ Le reste à payer au programme 167, au 31 décembre 2011, est de 10,18 M€ mais
 Le reste à payer du programme 169 correspond à l’avance des majorations aux souscripteurs faite par les organismes mutualistes en année n et remboursée par l’Etat en année n+ 1. Conformément à une demande de la Cour de 2009, cette avance est désormais comptabilisée en charges à payer en fin d’année n. Budgétairement, elle est engagée et payée en année n+ 1.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 41 -->
 
 Les AE affectées non engagées au 31 décembre 2011 : Les programmes 167 et 169 ne font pas apparaître d’AE affectées non engagées.
 
@@ -1071,7 +1033,6 @@ La réalisation des programmes a été conforme au budget triennal. Pour la pér
 Les dépenses fiscales inscrites au programme 169 recouvrent cinq mesures figurant en annexe 5.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Elles sont évaluées par la direction générale des finances publiques à partir de données venant des déclarations des revenus et des droits d'enregistrement. Les services financiers du ministère chargé de la Défense et des Anciens Combattants ne sont pas associés à leur mise en œuvre et à leur suivi.
 
@@ -1086,7 +1047,6 @@ Pour le programme 158, le PAP ne fait apparaître aucune dépense fiscale alors 
 Dans sa réponse, ce responsable indique que les services du Premier Ministre étudieront avec la direction du budget, le renseignement de la partie dépenses fiscales du programme 158 pour le projet de loi de finances 2013. Le directeur du budget indique que la dépense fiscale, aujourd’hui uniquement imputée sur le programme 169, sera rattachée à titre subsidiaire au programme 158, à compter du PLF 2013. Cette solution n’est pas satisfaisante ; la Cour estime que les dépenses fiscales du programme 158 doivent lui être directement imputées.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 43 -->
 
 Pour le programme 158, les rentes, pensions et indemnités sont dispensées de l’impôt sur le revenu ou sur la fortune en raison de l’extension de l’article 81 du CGI aux victimes de la barbarie et des mesures antisémites. Le responsable du programme doit donc faire apparaître les dépenses fiscales correspondantes dans les documents destinés au Parlement.
 
@@ -1109,7 +1069,6 @@ Pour chaque régime d’indemnisation, une convention, conclue entre les service
 La rémunération de l’ONAC était imputée sur des crédits du titre 6. A la demande de la Cour, ils le sont désormais sur des crédits de titre 3
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 (332 000 euros pour l’action 01 et de 168 000 euros pour l’action 02 prévus en 2012).
 
@@ -1132,7 +1091,6 @@ Un contrat d’objectifs et de moyens pour la période 2009–2013 a été étab
 Le suivi de l’utilisation des subventions est effectué à partir des documents budgétaires et comptables présentés par les établissements à leur conseil d’administration (en principe en mai, juin et octobre) ;
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 45 -->
 
 l’examen est complété lors de la production du compte financier. Les crédits du titre 6 font l’objet d’un suivi régulier spécifique s’apparentant à une comptabilité de caisse.
 
@@ -1172,7 +1130,6 @@ indemnités, pécules et frais de voyages sur les tombes (titre 6 du programme 1
 programme 167. Concernant l’INI, la subvention est de 13 450 102 euros.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ## IV - LES RECOMMANDATIONS DE LA COUR
 
@@ -1195,7 +1152,6 @@ Les frais de gestion perçus par l’ONAC, qui rémunèrent son activité de « 
 conventions par lesquelles le Premier ministre déléguait à l’ONAC les crédits nécessaires aux indemnisations : Ces conventions qui dataient de 2001 et 2005, étaient rédigées sur la base d’un système hybride de gestion en compte de tiers et en ressources affectées. Or, au vu des dispositions réglementaires, seul l’Etat prend un engagement définitif vis-à-vis des bénéficiaires finaux, les victimes de spoliations ou les orphelins. De ce fait les dépenses d’intervention du Programme 158 étaient des « transferts effectués indirectement par des organismes tiers relevant du périmètre des opérateurs des politiques de l’Etat dans leur rôle de re-distributeur » et la gestion en compte de tiers était la plus adaptée.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 47 -->
 
 La DSAF et l’ONAC ont rédigé, sur cette base, une nouvelle convention-cadre qui sera effective en 2012.
 
@@ -1226,7 +1182,6 @@ La Cour formule les recommandations suivantes au titre de l’exercice 2011, por
 [^6]: 6 Il s’agit ici des transferts réalisés en construction budgétaire et non pas de mouvements de gestion
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 L F I 2 0 1 1 ( C P ) L F I 2 0 1 1 ( A E )
 
@@ -1249,7 +1204,6 @@ a n c ie n s combattants
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 51 -->
 
 a) Programme 167-Liens entre la Nation et son armée
 
@@ -1280,7 +1234,6 @@ combattant
 Sur le titre 2, le solde des transferts sortants du programme 169 est de -3,65 M€ hors CAS Pensions. Il correspond à la valorisation de la masse salariale associée à – 117 ETPT estimée à partir de coûts moyens par catégorie de personnel et par programme.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Le programme 169 transfère :
 
@@ -1315,7 +1268,6 @@ compte d'un solde de transfert vers le hors titre 2 de –0,54 M€ et de transf
 212 dans le cadre du transfert de 28 véhicules légers de la gamme commerciale à l'ONAC-VG ;
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 53 -->
 
 −  un transfert entrant de+0,04 M€ en provenance du programme
 
@@ -1344,7 +1296,6 @@ de la DSPRS au profit du programme 212 ;
 comprises) au titre de la CNMSS, de l'ONAC et au profit de l'expertise médicale.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### Annexe 2 : Nomenclature budgétaire par destination des programmes 167 et 169 - LFI 2011.
 
@@ -1366,7 +1317,6 @@ Annexe 2 : Nomenclature budgétaire par destination des programmes 167 et 169 - 
 dé i lid
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 55 -->
 
 <!-- tableau id=p055-t173 pages=55 -->
 | Mission Anciens combattants, mémoires et liens avec la nation | Mission Anciens combattants, mémoires et liens avec la nation | Mission Anciens combattants, mémoires et liens avec la nation | Mission Anciens combattants, mémoires et liens avec la nation |
@@ -1409,7 +1359,6 @@ Programmation et exécution des crédits en 2011 -Crédits de paiement en €
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS 57 -->
 
 Total mission (hors programme 158)
 

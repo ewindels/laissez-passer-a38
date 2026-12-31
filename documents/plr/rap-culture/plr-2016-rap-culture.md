@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -104,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Culture
 
@@ -119,7 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -132,7 +129,6 @@ Aux termes du décret n°2014-411 du 16 mai 2014 relatif aux attributions du min
 Les orientations stratégiques proposées au projet annuel de performances de la mission « Culture » s’inscrivent, dans le respect de ces missions, dans la continuité des priorités fixées ces trois dernières années, et dans le contexte global de redressement des comptes publics. La mission comporte trois programmes couvrant chacun une partie du champ concerné. Dans ce cadre, le ministère a, en 2016, organisé son action autour de plusieurs priorités déclinées par chacun de ces programmes : préserver, enrichir, mettre en valeur et rendre accessible au public le plus large le patrimoine culturel, favoriser la création des œuvres de l’art et de l’esprit, encourager les pratiques et enseignements artistiques et contribuer au développement de l’éducation artistique et culturelle. L’action du ministère dans le champ des trois programmes de la mission Culture a été fortement marquée en 2016 par l’adoption de la loi n°2016-925 du 7 juillet 2016 relative à la liberté de la création, à l’architecture et au patrimoine (LCAP). Rappelant à son article premier le principe de liberté de création artistique, elle fixe pour la première fois, dans le domaine de la création, un cadre législatif clair à la politique de labellisations qui structure le paysage culturel français. Dans le domaine des patrimoines, elle valorise les territoires en modernisant le droit du patrimoine, en adaptant la protection aux enjeux actuels (rénovation de la réglementation des espaces protégés, renforcement de la protection du patrimoine mondial), tout en clarifiant les servitudes et les procédures. Elle permet également de mieux prendre en compte la dimension scientifique de la protection du patrimoine archéologique, en clarifiant les responsabilités de chacun des acteurs. Enfin, dans le domaine de l’architecture, la loi LCAP introduit la notion de qualité architecturale dans le code du patrimoine et renforce le rôle de l’architecte. Le ministère de la culture et de la communication a par ailleurs mobilisé des moyens humains et financiers importants dans le courant de l’année 2016 afin d'accompagner le secteur du spectacle et des musées, fortement affectés par les conséquences des attentats de janvier et novembre 2015 puis de juillet 2016.. Le ministère a ainsi renforcé son action en matière de mise en sécurité des établissements et de promotion des musées et monuments. Il a également abondé en cours d’année le fonds d’urgence en faveur du spectacle vivant et octroyé des subventions exceptionnelles aux opérateurs patrimoniaux.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Culture Mission 9 -->
 
 ### PRESERVER, ENRICHIR, METTRE EN VALEUR ET RENDRE ACCESSIBLE LE PATRIMOINE CULTUREL
 
@@ -157,7 +153,6 @@ Le ministère a conforté en 2016 son action de soutien à la création en faveu
 Pour les arts plastiques, l’État a intensifié son soutien aux créateurs plasticiens au travers des commandes publiques et du CNAP, et renforcé sa politique d’appui à la commande publique des collectivités, des fonds régionaux d’art contemporain (FRAC) et des centres d’art, ainsi que du 1% artistique, grâce à la mobilisation de moyens nouveaux, notamment dans les territoires les moins bien pourvus. Cet effort a également permis d’engager l’élaboration des schémas d’orientation des arts visuels, les SODAVI.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 En termes de soutien à la diffusion des arts plastiques, l’État a participé, en lien avec les collectivités territoriales, au développement et à la diversification des lieux de présentation, d’acquisition et de production d’œuvres plastiques contemporaines sur l’ensemble du territoire (centres d’art, fonds régionaux d’art contemporain, lieux de production et de résidences). Il a également lancé le chantier de déménagement du CNAP afin de permettre à l’établissement de disposer de réserves adaptées à sa collection.
 
@@ -182,7 +177,6 @@ Sur le plan international, le ministère a poursuivi son action en faveur de l�
 Au niveau européen, le ministère a notamment mobilisé ses principaux partenaires en faveur d’un droit d’auteur respectueux de la création et rémunérateur des créateurs, d’un juste financement de la culture à l’ère numérique et d’un soutien aux industries culturelles du XXIe siècle.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Culture Mission 11 -->
 
 Dans les territoires, le ministère de la culture et de la communication a été fortement mobilisé sur la mise en œuvre de la réforme de l'administration territoriale de l’État dans le double contexte du regroupement des régions et de la mise en œuvre de la charte de la déconcentration.
 
@@ -217,7 +211,6 @@ Pour le programme « Transmission des savoirs et démocratisation de la culture 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Culture Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ### OBJECTIF MCB.2 (P224.1) : Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur
 
@@ -256,7 +249,6 @@ Pour le programme « Transmission des savoirs et démocratisation de la culture 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Culture Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -296,7 +288,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Culture Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -338,7 +329,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Culture Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -396,10 +386,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Culture Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Culture Mission 17 -->
 
 ## ANALYSE DES COÛTS
 
@@ -422,7 +410,6 @@ Au RAP 2016, après opérations de déversements sur tous les programmes rattach
 La principale contribution aux déversements de la mission est portée par l’action 07 « Fonctions de soutien du ministère » du programme 224 « Transmission des savoirs et démocratisation de la culture » sur l’ensemble des programmes rattachés au ministère de la culture et de la communication (MCC) pour un montant total de 723,3 M€ correspondant à une différence de - 95,7% entre les dépenses complètes et les dépenses directes de cette action. Après déversements des dépenses de l’action 07, les dépenses complètes du programme 224 représentent 587,5 M€, soit une différence de - 48,2% par rapport aux dépenses directes.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Culture Mission ANALYSE DES COÛTS PLR 2016 -->
 
 Les programmes de la mission « Culture » bénéficient également de déversements extérieurs du programme 309 « Entretien des bâtiments de l’État » (+ 2,7 M€), du programme 333 « Moyens mutualisés des administrations déconcentrées » (+ 8,4 M€) et du programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » (+ 1,8 M€). Le principal bénéficiaire de ces déversements extérieurs est le programme 175 « Patrimoines » (+ 7,2 M€).
 
@@ -433,7 +420,6 @@ Les déversements du programme 224 « Transmission des savoirs et démocratisati
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Culture Mission 19 -->
 
 ### ANALYSE DES ÉCARTS ENTRE DÉPENSES COMPLÈTES ET CRÉDITS LFI COMPLETS
 
@@ -467,7 +453,6 @@ Aucune évolution méthodologique n’est à noter entre le PLF, la LFI et le RA
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Culture Mission ANALYSE DES COÛTS PLR 2016 -->
 
 <!-- tableau id=p020-t123 pages=20 -->
 - **Unité** : (en milliers d’euros)
@@ -509,7 +494,6 @@ Les dépenses directes de la mission « Culture » sont plus élevées que les c
 - Le troisième bloc concerne les provisions. Rattachées à l’exercice en comptabilité générale, elles ne sont transcrites dans les dépenses directes qu’à leur décaissement effectif. L’incidence nette en 2016 est de + 6,3 M€. Supérieures aux dotations comptables 2016, les dépenses directes traduisent ainsi la régularisation des opérations constatées en comptabilité générale au cours des exercices précédents.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Culture Mission 21 -->
 
 L’analyse détaillée par programme fait ressortir les données significatives suivantes :
 
@@ -520,7 +504,6 @@ L’analyse détaillée par programme fait ressortir les données significatives
 - Le programme 131 est caractérisé par sa stabilité et une neutralité relative de ses opérations. Les éléments de passage des dépenses directes aux coûts directs sont essentiellement le fait de sa politique d’investissement : 31 M€, soit 12% de l’indicateur de la mission « Culture ». Les charges à payer nettes marquent une légère hausse de + 2,9 M€. Elles neutralisent partiellement l’évolution inégale des charges à payer du programme 224.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 175 -->
 
 # Patrimoines
 
@@ -537,7 +520,6 @@ L’analyse détaillée par programme fait ressortir les données significatives
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -566,7 +548,6 @@ Compte tenu des effets de cette baisse sur les établissements concernés plusie
 - plusieurs actions de promotion des musées et monuments auprès des touristes, en particulier étrangers, avec notamment la présentation de la saison culturelle 2017. En partenariat avec la ville de Paris et la Région Île-de-France et avec le soutien actif d’Atout France, l’ensemble des programmations des établissements culturels de la capitale et de l’Île-de-France fait ainsi l’objet, pour la première fois, d’une campagne de promotion intitulée « Saison culturelle 2017 » en France et à l’étranger. Le partenariat « Escales Culture », mis en place avec Air France, qui permet de diffuser sur les 40 000 écrans des avions long-courriers de sa flotte des films produits par le ministère présentant les lieux emblématiques du patrimoine français, participe également du même objectif de valorisation. Parallèlement, et au-delà de l’accessibilité physique du patrimoine qu’illustre un taux d’ouverture des salles des musées nationaux de 92,1 %, la politique d’élargissement de l’accès au patrimoine s’est traduite en 2016 par :
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 25 -->
 
 - l’accueil d’enfants et de jeunes dans le cadre du projet national d’éducation artistique et culturelle (EAC), au travers notamment du dispositif « La classe l’Oeuvre ! » (projet pédagogique construit autour de l’étude d’œuvres d’art), des « Portes du temps » (qui devient, à partir de l’édition 2017, « C’est mon patrimoine ! ») ou de la mise en œuvre, depuis l’automne 2016, de l’accueil de publics prioritaires le jour habituel de fermeture du musée d’Orsay, du Louvre et de Versailles ;
 
@@ -585,7 +566,6 @@ Des crédits du programme ont également été réservés pour venir en aide aux
 Le programme « Patrimoines » permet également de nombreuses interventions sur les objets mobiliers protégés, en particulier dans les territoires ruraux mais aussi sur le patrimoine technique. Ainsi, le canot de sauvetage Patron François Morin et la gabarre Audiernais ont été mis à l’eau à l’occasion des fêtes maritimes de Brest en juillet 2016. Dans le domaine du patrimoine instrumental, plusieurs chantiers de restauration d’orgues se sont achevés en 2016, tels que les orgues de l’église Notre-Dame de Nantilly à Saumur (49), de la basilique Notre-Dame d’Alençon (61) ou de l’église Saint-Martin de Pfaffenheim (68),
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 Les efforts entrepris pour mobiliser les partenaires publics ou privés dans le cadre des opérations de travaux de restauration des monuments historiques n’appartenant pas à l’État se sont poursuivis. L’effet levier de ces opérations, qui enregistre un léger recul compte tenu du repositionnement financier de certains départements (pour 1 € engagé par l’État en 2015, les partenaires ont engagé 2€), permet de démultiplier l’effet mobilisateur de la contribution de l’État.
 
@@ -600,7 +580,6 @@ Deux nouvelles collections (musée des Dentelles et Broderies de Caudry, musée 
 En termes d’acquisitions, 2016 a été une année exceptionnelle, avec l’achat conjoint, pour le Louvre et le Rijksmuseum d’Amsterdam, d’une paire de portraits de Rembrandt et la donation de la collection Hays au bénéfice du musée d’Orsay. Les collections nationales se sont également enrichies d’œuvres importantes, à l’instar d’un tableau-reliquaire pour le musée de Cluny, tandis que les musées nationaux conservant des collections napoléoniennes ont su profiter de la vente Forbes consacrée à Napoléon III.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 27 -->
 
 - en matière d’archéologie, l’année a été marqué par la finalisation (décret et arrêté du 2 novembre 2016) et la mise en œuvre du nouveau dispositif de financement des diagnostics réalisés par les collectivités territoriales adopté en loi de finances pour 2016, qui permet aux collectivités de ne plus être soumises aux aléas de la perception et du reversement de la redevance d’archéologie préventive et de percevoir une subvention en lien avec leur activité de diagnostics archéologiques.
 
@@ -627,7 +606,6 @@ Elle valorise les territoires en modernisant le droit du patrimoine et en adapta
 - en harmonisant les délais et les procédures dans les sites patrimoniaux remarquables et les abords de monuments historiques.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 Un formulaire Cerfa unique pour les autorisations de travaux sur monuments historiques, qui se substitue aux quatre modèles existants et permet de couvrir sept types de procédures, a été mis en ligne sur le site service-public.fr. Le portail Internet du ministère de la culture et de la communication a été mis à jour en ce qui concerne les monuments historiques et leurs abords, les sites patrimoniaux remarquables et le patrimoine mondial. Ce portail s’est enrichi avec la mise en ligne de fiches pratiques à destination des propriétaires et des maîtres d’œuvre.
 
@@ -650,7 +628,6 @@ Le programme « Patrimoines » est porteur de collaborations fortes avec les col
 - en matière de promotion d’une architecture de qualité, le ministère développe les avis et les conseils délivrés aux particuliers et aux maîtres d’ouvrage, dans les espaces protégés et en dehors (près de 400 000 avis sont rendus chaque année par les architectes des Bâtiments de France, dont la moitié à titre de conseil), sur les projets de construction, de réhabilitation, d’aménagement ou encore d’équipements.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 29 -->
 
 - dans le domaine des musées de France, les opérations de post-récolement ont fait l’objet d’une circulaire méthodologique diffusée largement et ont fait, depuis, l’objet de nombreuses formations.
 
@@ -665,7 +642,6 @@ L’année 2016 a été marquée par le développement de l’assistance techniq
 Ces propositions sont également à l’origine de la conférence internationale qui a réuni à Abu Dabi, les 2 et 3 décembre 2016, des chefs d’États et de gouvernements, des organisations internationales et des experts mondialement reconnus et a conduit à la création d’un fonds international pour la protection du patrimoine en péril. La mise en place de ce fonds constituera un élément clé pour la protection du patrimoine en danger dans les zones en conflit avec l’objectif de financer différentes opérations : prévention et préparation aux mesures d’urgences, mise en place de celles-ci pendant le conflit et actions post-conflit.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ### 5) L’animation des réseaux professionnels au service de l’architecture et du patrimoine
 
@@ -678,7 +654,6 @@ Dans ce contexte de mutation numérique et alors que les archives nationales von
 En matière de musées, l’année 2016 a été marquée par les travaux de la mission Musées du XXIe siècle, confiée à Jacqueline Eidelman, conservatrice générale du patrimoine. Cette mission s’est appuyée sur un comité de pilotage, ainsi que sur les compétences du réseau des Musées de France, pour réaliser un état des lieux, proposer des lignes d’action innovantes et formuler des recommandations concrètes. Le comité de pilotage s’est réparti en quatre groupes de travail thématiques composé chacun de professionnels des musées, d’un universitaire et d’un directeur de musée étranger: le musée éthique et citoyen, le musée protéiforme, le musée inclusif et collaboratif, le musée comme écosystème professionnel créatif. De multiples rencontres avec les professionnels et leurs partenaires ont été organisées sous différentes formes : entretiens, auditions et tables-rondes sectorielles, rencontres avec les organisations syndicales et professionnelles, présentation et débats lors de colloques, journées d’études et séminaires, huit étapes territoriales organisées avec les directions régionales des affaires culturelles. Plusieurs rencontres se sont tenues avec des élus à l’Assemblée Nationale, au Sénat, au ministère de la culture et de la communication et lors des étapes territoriales. Une consultation en ligne et une enquête nationale ont permis à 3 000 de nos concitoyens d’exprimer leurs attentes. Au total, 700 personnes ont été rencontrées. Le rapport de la mission a été remis le 3 mars 2017 à la ministre de la culture et de la communication qui a annoncé différentes actions à mener pour lui donner suite.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 31 -->
 
 La mobilisation du ministère en faveur de la restitution aux ayants droits des œuvres spoliées pendant la Seconde Guerre mondiale s’est encore renforcée : le groupe de travail a élargi son champ d’investigation afin d’identifier davantage de propriétaires au moment de la spoliation, tandis que le mécénat de compétence de Généalogistes de France a permis d’identifier des ayants droit, ce qui a pu donner lieu à deux nouvelles restitutions.
 
@@ -703,7 +678,6 @@ La sensibilisation des publics à la richesse et à l'évolution du français a 
 La consommation 2016 s’élève à 874,84 M€ en AE (dont 769,06 M€ hors affectation et 105,78 M€ sur tranches fonctionnelles) et 858,78 M€ en CP.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 L’emploi des crédits (engagements hors TF + affectations 2016) s’élève à :
 
@@ -732,7 +706,6 @@ Les orientations stratégiques pour l’année 2017 s’articulent autour des ax
 - la préparation de l’année européenne du patrimoine prévue en 2018.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 33 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -761,7 +734,6 @@ Les orientations stratégiques pour l’année 2017 s’articulent autour des ax
 ### INDICATEUR 3.2 Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -806,7 +778,6 @@ I = N1 / N2, exprimé en %, où :
 N1 = Somme des crédits de paiements (CP) exécutés en DRAC sur les titres 3 et 6 (fonctionnement) pour l’entretien des monuments historiques classés ou inscrits + montant des CP exécutés par le CMN pour l’entretien des bâtiments (classés ou inscrits) (crédits de fonctionnement uniquement) (en euros) au cours de l’année civile considérée ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 35 -->
 
 N2 = Somme des CP exécutés sur les titres 5 et 6 (investissement) pour la restauration des monuments historiques classés ou inscrits + montant des CP exécutés par le CMN pour les travaux de restauration des bâtiments (classés ou inscrits) au cours de l’année civile considérée (crédits d’investissement uniquement) (en euros).
 
@@ -857,7 +828,6 @@ N1 = coût total des travaux à la date de réception ;
 N2 = coût des travaux prévu à l’avant-projet définitif (soit coût actualisé à la valeur moyenne des indices pour des travaux prévus à l’APD).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 2ᵉ ligne : La valeur de l’indicateur est N1 / N2 en % avec :
 
@@ -876,7 +846,6 @@ En matière d’archéologie préventive (indicateur 1.3), les taux de prescript
 Concernant la qualité de la maîtrise d’ouvrage État (indicateur 1.4), le ministère a poursuivi ses efforts pour s’assurer à la fois du respect des coûts des opérations réalisées par l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC) et du respect de la programmation des projets de restauration des monuments historiques réalisés en DRAC. Concernant le respect des coûts des opérations conduites par l’OPPIC, le premier sous-indicateur, qui porte sur les opérations passées sous convention-cadre, reste, en 2016, en dessous du plafond fixé à 100 %. En effet, la proportion entre le coût total à la réception des travaux et le coût prévu dans l’avant-projet définitif (APD) des opérations passées sous conventions-cadre terminées dans l’année s’établit à 87,34 %. Ce bon résultat s’explique à la fois par une optimisation soutenue des évaluations des coûts globaux initiaux, la fusion d’appels d’offre, la qualité des offres des prestataires retenus et la non mobilisation d’enveloppes d’aléas. Il convient toutefois de nuancer cette performance au regard d’un panel d’opérations beaucoup plus réduit en 2016 (7 opérations) qu’en 2015 (12 opérations). Le chiffre 2016 du second indicateur est également conforme à la cible : pour les opérations sous convention de mandat de maîtrise d’ouvrage en cours et terminées dans l’année, la proportion entre le coût total et le coût prévu dans les conventions de mandats initiales (corrigées uniquement des révisions de prix), qui s’élève à 110,62 %, est inférieure à la cible de 115 %, seuil pour lequel il est estimé que les modifications n’ont pas d’impact sur la structure du projet, par analogie au seuil maximum de tolérance accepté pour les maîtres d’œuvre. On notera que ce sous-indicateur est en constante amélioration depuis trois ans, couronnant ainsi une politique volontariste en matière de suivi des investissements structurants du programme.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 37 -->
 
 ### OBJECTIF N° 2
 
@@ -903,7 +872,6 @@ Source des données : 1ère et 2ᵉ lignes : elles prennent en compte l’ensemb
 Mode de calcul : 1ère ligne : moyenne des taux d’ouverture quotidiens pondérés par la surface (le taux d’ouverture quotidien correspond au rapport entre les surfaces ouvertes au public et les surfaces totales ouvrables de présentation des collections permanentes). La valeur de l’indicateur est (N1xN2) / (N3xN4) avec : N1 = nombre total de m² de présentation des collections permanentes réellement ouverts au public ; N2 = nombre réel d’heures d’ouverture au public ; N3 = nombre total de m² de présentation des collections permanentes en état d’être ouverts au public ; N4 = nombre théorique d’heures d’ouverture au public. 2ᵉ ligne : I = N1/N2 exprimé en euros par m² de salles ouvertes avec : N1 : coût total de la surveillance de jour des collections permanentes dans les musées nationaux, avec N1 = X1 + X2 + X3 avec : X1 : dépenses de personnel des corps de surveillance de jour des collections permanentes dont vacations ; X2 : coût de la sous-traitance éventuelle de la surveillance de jour des collections permanentes ; X3 : coût de maintenance des outils de surveillance, des postes de contrôle et des équipements de sécurité des collections permanentes (caméras, câbles, détecteurs, contacteurs, etc.) ; N2 : nombre total de m² de présentation des collections permanentes ouverts dans les musées nationaux. 3ᵉ ligne : Périmètre : ensemble des services d’archives nationales (SCN), des services d’archives départementales (soit 104 services). I = N1 / N2, exprimé en %, où : N1 = nombre de documents mis en ligne au sein du périmètre en année n ; N2 = nombre de documents numérisés en année n.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 2.2 mission Fréquentation des institutions patrimoniales et architecturales
 
@@ -928,7 +896,6 @@ Mode de calcul : 1ère ligne : l’indicateur est égal à la somme des entrées
 3ᵉ ligne : I = I1 / I2 exprimé en % avec : I1 = somme des 18-25 ans résidents de l’Union européenne ayant fréquenté les collections permanentes des musées nationaux, des monuments nationaux et des collections permanentes de la CAPA ; I2 = somme des visites (payantes et gratuites) dans l’année des collections permanentes des musées nationaux du programme Patrimoines, des monuments nationaux (monuments nationaux ouverts à la visite et gérés par le CMN et le Domaine national de Chambord) et des collections permanentes de la CAPA.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 39 -->
 
 ### INDICATEUR 2.3 Taux de satisfaction du public des institutions et des sites patrimoniaux
 
@@ -958,7 +925,6 @@ La diffusion et la transmission des œuvres patrimoniales constituent un axe fon
 Pour la fréquentation physique des institutions patrimoniales et architecturales (indicateur 2.2), les résultats 2016 enregistrent une baisse globale de -8 % par rapport à 2015 avec près de 38,3 millions de visites, soit un niveau inférieur à la valeur prévisionnelle attendue de 40 millions. On observe une baisse de -7,8 % pour les musées nationaux et de -7 % pour les monuments nationaux. La fréquentation n’en demeure pas moins à un niveau élevé, dans un contexte national et international marqué par les événements tragiques liés au terrorisme, ainsi que par les intempéries. Rappelons que les années 2012, 2013 et 2014 ont atteint des records historiques de fréquentation en dépassant les 43 millions de visites.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 En ce qui concerne les musées nationaux, le repli s’explique par la baisse de fréquentation, notamment du public étranger, dans les établissements emblématiques touchés également par des fermetures exceptionnelles liées aux risques de crues et aux inondations du printemps. Le Louvre enregistre 7,1 millions de visites (-16 %) avec 1,4 million de visites en moins par rapport à 2015. Le musée d’Orsay atteint les 4,2 millions de visites (-15 %), celui du Quai Branly – Jacques Chirac plus de 1,1 million de visites (-12%). Le domaine national de Versailles enregistre 6,7 millions de visites (-10 %) dont 1,4 million pour les spectacles, soit -10 % par rapport à 2015. En revanche, le CNAC-GP et Les Arts décoratifs ont connu une hausse de leur fréquentation grâce au succès de leurs expositions temporaires : ainsi, le centre Pompidou atteint près de 3,4 millions de visites (+9 %) et les Arts Décoratifs doublent pratiquement leur fréquentation par rapport à 2015 avec 654 000 visites.
 
@@ -979,7 +945,6 @@ La politique du ministère en faveur du jeune public s’est poursuivie en 2016.
 Pour les monuments nationaux, elle s’établit à 17,9 %, soit près de 1,7 million de visites chez les moins de 18 ans.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 41 -->
 
 Les mesures de gratuité en faveur des 18-25 ans résidents de l’Union européenne ont bénéficié à plus de 25,6 millions de 18-25 ans dans les établissements relevant du programme « Patrimoines » depuis l’entrée en vigueur de la mesure en avril 2009, dont 3,3 millions en 2016. La part des 18-25 ans dans la fréquentation des monuments nationaux et des collections permanentes des musées nationaux s’établit à 10,3 % en 2016 et est conforme à la valeur prévisionnelle attendue (>10%). Cette fréquentation reste toujours plus élevée dans les musées nationaux (la part des 18-25 ans y représente 10,7 % de la fréquentation des collections permanentes) que dans les monuments nationaux (9,5 %).
 
@@ -998,7 +963,6 @@ L’indicateur sur le coût de la surveillance de jour des collections permanent
 Pour les archives nationales, la part des documents textuels et iconographiques mis en ligne par les services d’archives publiques est restée sensiblement la même entre 2015 et 2016. Si le chiffre en valeur absolue est, pour sa part, en augmentation (+4 %), cette stabilité s’explique par une augmentation concomitante du nombre de documents numérisés et par la réglementation en vigueur en matière de diffusion en ligne de documents comportant des données à caractère personnel.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Patrimoines Programme n° 175 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 3
 
@@ -1037,7 +1001,6 @@ Source des données : Comptes financiers des musées nationaux suivants : CNAC-G
 Mode de calcul : I = N1 / (N2 + N3) avec : N1 = somme des ressources propres provenant des activités des institutions patrimoniales et architecturales (billetterie, domanial et valorisation du site, activités commerciales et éditoriales, mécénat financier pour le fonctionnement…) ; N2 = somme des ressources totales de l’établissement (dont subvention pour charge de service public) ; N3 = valorisation des personnels État travaillant au sein des établissements.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 43 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1050,7 +1013,6 @@ Concernant le taux de ressources propres des institutions patrimoniales (indicat
 Certaines institutions patrimoniales recevant un public majoritairement national ont enregistré des augmentations en 2016, grâce notamment à la qualité de l’offre culturelle proposée au public. Ainsi le CNAC-GP enregistre un taux de ressources propres en progression de 1,85 point entre 2015 et 2016. Le musée des Arts décoratifs enregistre quant à lui une hausse de 47 % de ses recettes propres. À l’inverse, les lieux les plus touristiques ont accusé une très forte dégradation de leurs ressources propres, compte tenu de la baisse des flux de touristes étrangers. Le taux de ressources propres du Musée d’Orsay recule ainsi de -3 % par rapport à 2015, pour s’établir à 50,67 %. Au Musée du Louvre, le retrait est plus marqué encore : le taux de ressources propres, ramené à 48,23 % en 2016, enregistre un recul de -9 % par rapport à 2015.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1083,7 +1045,6 @@ Certaines institutions patrimoniales recevant un public majoritairement national
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 45 -->
 
 <!-- tableau id=p045-t256 pages=45 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -1112,7 +1073,6 @@ Certaines institutions patrimoniales recevant un public majoritairement national
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1163,7 +1123,6 @@ Certaines institutions patrimoniales recevant un public majoritairement national
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 47 -->
 
 <!-- tableau id=p047-t237 pages=47 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1204,7 +1163,6 @@ Certaines institutions patrimoniales recevant un public majoritairement national
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1251,7 +1209,6 @@ Certaines institutions patrimoniales recevant un public majoritairement national
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 49 -->
 
 <!-- tableau id=p049-t138 pages=49 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -1310,7 +1267,6 @@ Certaines institutions patrimoniales recevant un public majoritairement national
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p050-t164 pages=50 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1329,7 +1285,6 @@ Certaines institutions patrimoniales recevant un public majoritairement national
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 51 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1361,20 +1316,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 53 -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 51 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 53 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1423,7 +1374,6 @@ Les amendements AN n°II-9 (-5 000 000€ en AE=CP) et n°261 (+1 125 068€ en 
 Compte tenu de ces éléments, la LFI 2016 a doté le programme « Patrimoines » de 908,53 M€ en AE et 869,77 M€ en CP.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 55 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1466,7 +1416,6 @@ Les crédits du programme ont aussi fait l’objet d’annulations à hauteur de
 - annulation de 2 500 000 € en AE=CP par décret n°2016-1301 du 3 octobre 2016 portant ouverture et annulation de crédits à titre d'avance. Cette annulation porte sur des crédits mis en réserve ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - Le budget du programme a enfin été diminué de 7 765 369 € en AE et 7 664 592 € en CP par décret n°2016-1652 du 2 décembre 2016 portant ouverture et annulation de crédits à titre d'avance. Cette annulation porte sur les crédits mis en réserve.
 
@@ -1505,7 +1454,6 @@ La construction du centre de conservation et de ressources (CCR) du Musée des c
 Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet a été revu à la hausse suite à la livraison du bâtiment et l’échéancier du PPP a été actualisé afin de prendre en compte les dépenses réellement effectuées. Le versement des loyers a débuté en 2012. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,7 M€ en AE et 29,9 M€ en CP), des frais financiers (21,9 M€) et du fonctionnement pendant les 25 années du contrat (35,6 M€), soit un coût total de 92,2 M€ à l'issue de celui-ci en 2037.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 57 -->
 
 <!-- tableau id=p057-t114 pages=57 lignes=AE|CP -->
 |  |  | 2014 et avant › Prévision | 2014 et avant › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2016 › Consommation | 2017 › Prévision | 2018 › Prévision | 2019 et après › Prévision |
@@ -1559,7 +1507,6 @@ CPER 2007-2014
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### CPER 2007-2014
 
@@ -1709,12 +1656,10 @@ Un premier ajustement des priorités et des projets inscrits au titre du CPER 20
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 61 -->
 
 Le montant des subventions pour charges de service public en LFI 2016 comprend des crédits non répartis à hauteur de 6,77 M€ : 3,27 M€ au titre de la compensation de la mise en œuvre de la loi n°2010-347 du 12 mars 2012, dite "Sauvadet" et 3,5 M€ pour la compensation de la gratuité enseignants. Le montant des dotations en fonds propres en LFI 2016 comprend 0,19 M€ de crédits "monuments historiques" à répartir.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p062-t161 pages=62 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1750,7 +1695,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 63 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1781,7 +1725,6 @@ Les restes à payer sur crédits centraux correspondent notamment :
 Les restes à payer sur les crédits gérés par les DRAC concernent essentiellement la politique d’investissement du programme en faveur de la restauration des monuments historiques (74 %), par exemple au titre des travaux de restauration de la cathédrale de Rouen en Normandie (2,49 M€), de la cathédrale de Bordeaux en Nouvelle-Aquitaine (1,66 M€), de la cathédrale d'Orléans en Centre Val-de-Loire (1,33 M€) ou encore de la restauration des couvertures du chœur de la cathédrale de Reims en Grand-Est (1,30 M€), puis des musées territoriaux (17 %), dont notamment la rénovation du musée des beaux-arts de Dijon en Bourgogne (5,32 M€) ou encore la restauration du musée Clémenceau de Mouilleron en Pareds (2,19 M€) et l'extension du musée des beaux-arts de Nantes (1,04 M€) en Pays-de-la-Loire.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1823,7 +1766,6 @@ L’action 01 « Patrimoine monumental » est présentée sous deux rubriques  :
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 65 -->
 
 ### Tableau général des crédits consacrés à l'entretien et à la restauration des monuments historiques
 
@@ -1888,7 +1830,6 @@ En CP, les écarts se justifient par les mouvements suivants :
 - Dégel de fin de gestion portant sur la brique « Monuments historiques » à hauteur de 30,79 M€ dont 20,45 M€ ont cependant été fongibilisés au profit d’autres destinations : INRAP (10 M€), remboursement de la dette contractée auprès de l’Agence France Trésor (2,1 M€) et Fonds national d’archéologie préventive (2 M€). Par ailleurs, 6,35 M€ ont été utilisés pour les opérateurs (hors MH) pour compenser les effets induits par les attentats ;
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - Fongibilité pour couvrir les besoins de fonctionnement des dispositifs et institutions œuvrant dans le domaine du patrimoine archéologique et muséal à hauteur de 3,37 M€ ;
 
@@ -1929,7 +1870,6 @@ Ces crédits centraux sont destinés au financement des travaux d’entretien du
 - la restauration de la toiture et des façades de l’aile Est du Palais de l’Alma (1,17 M€ en CP).
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 67 -->
 
 - crédits déconcentrés : 52,03 M€ en AE et 50,05 M€ en CP Il s'agit des crédits déconcentrés d'investissement finançant la restauration des monuments historiques sous maîtrise d'ouvrage de l’État en région. Peuvent notamment être citées : la restauration de la cathédrale de Saint Jean-Baptiste de Lyon (0,75 M€ en CP), la restauration de la cathédrale de Rouen (2,05 M€ en CP) et la restauration de la cathédrale Major à Marseille (1,4 M€ en CP).
 
@@ -1963,7 +1903,6 @@ Par rapport à la LFI, les écarts suivants sont enregistrés :
 - un complément pour la restauration des étangs de Corot de la ville d’Avray et pour la mise en œuvre des premières mesures de réparation des dégâts des inondations à hauteur de 0,85 M€ en AE=CP ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - un complément pour les travaux induits par l’implantation de la cité des arts sur le domaine de Saint-Cloud à hauteur de 0,05 M€ en AE=CP ;
 
@@ -2011,7 +1950,6 @@ L'écart entre la LFI et l'exécution s'explique notamment par :
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 69 -->
 
 Les écarts entre la LFI et l’exécution 2016 s'expliquent notamment, après application de la mise en réserve de précaution et du transfert des crédits relatif à la compensation de la gratuité d’accès aux collections permanentes des enseignants, par :
 
@@ -2050,7 +1988,6 @@ Ces subventions, versées aux associations sur l'ensemble du territoire, visent 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p070-t150 pages=70 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2102,7 +2039,6 @@ Ces subventions, versées aux associations sur l'ensemble du territoire, visent 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 71 -->
 
 Dépenses de fonctionnement courant : 2,57 M€ en AE et 2,28 M€ en CP
 
@@ -2147,7 +2083,6 @@ Initialement prévus en fonctionnement, ces crédits ont essentiellement contrib
 Initialement prévus en « transferts aux autres collectivités » à hauteur de 8,91 M€ en AE=CP, une partie de ces crédits a été ventilée sur les autres catégories budgétaires du titre 6.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Crédits centraux : 1,48 M€ en AE=CP
 
@@ -2186,7 +2121,6 @@ L'écart à la LFI s'explique par la diminution de la dotation en raison de la r
 AE=CP et par un complément de 0,47 M€ en AE=CP pour les travaux de renforcement de la terrasse n°4 du pavillon de tête de l’aile du palais de Chaillot.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 73 -->
 
 <!-- tableau id=p073-t162 pages=73 -->
 - **Titre** : ACTION N° 03 Patrimoine des musées de France
@@ -2236,7 +2170,6 @@ Dépenses de fonctionnement courant : 23,79 M€ en AE et 20,07 M€ CP
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Au regard de la LFI 2016, l'exécution présentée ci-dessus intègre les crédits inscrits en LFI en investissement au titre de la restauration des collections nationales qui sont très majoritairement consommés en fonctionnement.
 
@@ -2268,7 +2201,6 @@ Par ailleurs, au sein des crédits centraux, 2,38 M€ en AE et 2,69 M€ en CP 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 75 -->
 
 ### Les versements effectués pour ces opérateurs « musées » appellent les précisions suivantes :
 
@@ -2310,7 +2242,6 @@ Par ailleurs, au sein des crédits centraux, 2,38 M€ en AE et 2,69 M€ en CP 
 - les CP non versés en 2015 ont fait l'objet d'un paiement en 2016 pour l’établissement public du musée et du domaine national de Versailles.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### 3. Les opérateurs dont l’activité muséale n’est pas prépondérante : Institut national d’histoire de l’art et Réunion des musées nationaux-Grand Palais
 
@@ -2356,7 +2287,6 @@ DEPENSES D’INVESTISSEMENT : 10,26 M€ en AE et 8,20 M€ en CP
 Ces crédits ont été exécutés notamment pour l’aménagement de la maison natale de Clemenceau du musée national de Mouilleron-en-Pareds en région pays de la Loire (2,1 M€ en AE et 0,153 M€ en CP) et pour la rénovation du musée et la mise en valeur des vestiges archéologiques du musée de Blérancourt (0,7 M€ en AE et 1,89 M€ en CP).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 77 -->
 
 <!-- tableau id=p077-t150 pages=77 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2408,7 +2338,6 @@ Transferts aux autres collectivités: 6,74 M€ en AE et 6,80 M€ en CP
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Est également financé sur ces crédits :
 
@@ -2456,7 +2385,6 @@ L’écart entre la LFI et l'exécution est lié :
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 79 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2510,7 +2438,6 @@ Les dépenses d’investissement se répartissent comme suit :
 - Centre national du microfilm et de la numérisation (CNMN) : 0,06 M€ en AE et 0,15 M€ en CP permettant notamment la rénovation du domaine à Saint-Gilles et les opérations de numérisation du centre ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - Service interministériel des archives de France (SIAF) : 0,26 M€ en CP pour le portail internet « francearchives.fr». Les autres dépenses en investissement concernent les Archives nationales de l’Outre-Mer (ANOM) à hauteur de 0,33 M€ en AE et 0,26 M€ en CP.
 
@@ -2551,7 +2478,6 @@ DEPENSES D’INTERVENTION : 8,07 M€ en AE et 5,83 M€ en CP
 - les archives départementales du Loir et Cher pour 1 M€ en AE.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 81 -->
 
 <!-- tableau id=p081-t162 pages=81 -->
 - **Titre** : ACTION N° 07 Patrimoine linguistique
@@ -2603,7 +2529,6 @@ Les crédits d’intervention destinés à assurer les missions de la délégati
 - Crédits centraux : 1,79 M€ en AE et en CP Ces crédits ont notamment contribué au financement des actions renforçant la présence et l'usage du français sur les réseaux numériques, ainsi que l’enrichissement et le développement de la langue française et des langues de France.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Ils contribuent également à la sensibilisation des publics et au développement d'espaces d'expression à l'image de la « journée de la langue Française » et de la « journée européenne des langues ». Par ailleurs, des actions de promotion des langues de France sont également pilotées en administration centrale, à l’instar de l’organisation de travaux de normalisation sur le plurilinguisme et le multilinguisme et la normalisation des claviers français (AFNOR).
 
@@ -2641,7 +2566,6 @@ Une subvention pour charges de service public a été versée au Centre des monu
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 83 -->
 
 Les dépenses d’investissement s’élèvent à 3,07 M€ en AE et 3,17 M€ en CP.
 
@@ -2689,7 +2613,6 @@ Ces crédits ont notamment permis les acquisitions suivantes à hauteur de :
 - 0,29 M€ en AE=CP pour un pastel par Jean-Baptiste Perronneau à destination du musée des beaux arts d’Orléans ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - 0,21 M€ en AE=CP pour une épée de grand écuyer de Lorraine exécutée pour le prince Marc de Beauvau-Craon, 1728, destinée au Palais des ducs de Lorraine, musée lorrain de la ville de Nancy.
 
@@ -2735,7 +2658,6 @@ Au regard de la LFI, les crédits complémentaires ouverts aux établissements p
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 85 -->
 
 ### Au total, l’exécution de l’action 9 s’élève à 145,57 M€ en AE et 154,41 M€ en CP
 
@@ -2779,7 +2701,6 @@ Au regard de la LFI, les crédits complémentaires ouverts aux établissements p
 - de la subvention de fonctionnement visant à couvrir la réalisation des opérations de diagnostics d’archéologie préventive (80,69 M€ en AE=CP). Ces crédits intègrent en outre 10 M€ en AE=CP de consolidation de la trésorerie de l’INRAP et 2,1 M€ en AE=CP de remboursement de l’avance consentie par l’agence France Trésor (AFT) qui ont tous deux été assurés dans le cadre du dégel de fin de gestion.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p086-t150 pages=86 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2822,7 +2743,6 @@ Ces crédits ont permis de financer à hauteur de 9,88 M€ en AE=CP les collect
 - le musée archéologique d’Argentomagus (0,1 M€ en CP).
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 87 -->
 
 Transferts aux autres collectivités : 39,05 M€ en AE et 40,87 M€ en CP
 
@@ -2847,7 +2767,6 @@ Transferts aux autres collectivités : 39,05 M€ en AE et 40,87 M€ en CP
 Les dépenses d'opérations financières s'élèvent à 1,47 M€ en AE=CP. Ces crédits correspondent à la dotation en fonds propres allouée à l’INRAP pour couvrir les dépenses d’investissement nécessaires à la réalisation des diagnostics.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 ## OPÉRATEURS
 
@@ -2874,7 +2793,6 @@ Les dépenses d'opérations financières s'élèvent à 1,47 M€ en AE=CP. Ces 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 89 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -2906,7 +2824,6 @@ Les dépenses d'opérations financières s'élèvent à 1,47 M€ en AE=CP. Ces 
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p090-t138 pages=90 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -2937,7 +2854,6 @@ La différence entre le niveau d’ETPT au 31 décembre 2015 et celui au 31 déc
 - du redéploiement de 25 ETPT au profit de 4 opérateurs gagé par une diminution du plafond d’un autre opérateur du programme.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 91 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2968,7 +2884,6 @@ Le premier projet scientifique et culturel du Musée des monuments français a �
 Un contrat de performance est en cours de négociation et fera l’objet d’une approbation en conseil d’administration au premier semestre 2017.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p092-t144 pages=92 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3026,7 +2941,6 @@ L’écart entre les crédits votés en LFI 2016 et l’exécution 2016 sur le p
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 93 -->
 
 <!-- tableau id=p093-t130 pages=93 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3079,7 +2993,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p094-t149 pages=94 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3126,7 +3039,6 @@ Les AE ouvertes en 2016 ont notamment permis de mettre en place le marché d’a
 Malgré les efforts consentis, l’évolution des ressources propres reste fragile, elles s’établissent en effet en baisse de 15 % par rapport à 2015. Des ajustements ont été apportés successivement en cours d’exercice pour prendre en compte les moindres recettes attendues. La billetterie ainsi que les prestations de formation enregistrent les plus fortes baisses, avec respectivement -46 % et -31 %. À l’inverse on notera le maintien du chiffre d’affaires des locations et la hausse de celui des mécénats et partenariats, après plusieurs années de baisse continue.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 95 -->
 
 <!-- tableau id=p095-t150 pages=95 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3186,7 +3098,6 @@ L’écart entre le plafond notifié en 2016 et l’exécution (-7 ETPT) s’exp
 - la diminution du recours à des CDD.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 ### CMN - Centre des monuments nationaux
 
@@ -3219,7 +3130,6 @@ Parmi les réalisations 2016 du plan d'actions achat, peuvent être citées :
 - l’amélioration de la gestion du parc automobile : la maintenance et l'assurance de la flotte automobile ont été confiées à deux prestataires afin d'optimiser l'entretien et la réparation des véhicules. Le plan de gestion de la flotte automobile du CMN en application de la circulaire du Premier ministre du 16 février 2015 relative à la mutualisation et à l’optimisation de la gestion du parc automobile de l’État et des opérateurs a également été validé. Il en découle une valorisation des acquisitions de véhicules hybrides et électriques (55 % des renouvellements envisagés au titre de 2016 et 2017).
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 97 -->
 
 <!-- tableau id=p097-t157 pages=97 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3271,7 +3181,6 @@ En investissement, l’écart s’explique par :
 - 152 k€ en AE=CP de subventions complémentaires au titre des acquisitions de l’établissement dont 112 k€ provenant des crédits du Fonds du patrimoine. Enfin, le CMN a bénéficié de transferts de 108 k€ en provenance du programme 175 « Patrimoines », de 125 k€ du programme 224 « Transmission des savoirs et démocratisation de la culture » et de 30 k€ du programme 186 « Recherche culturelle et culture scientifique » pour le soutien aux Éditions du patrimoine.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -3322,7 +3231,6 @@ Les ressources de fonctionnement se composent principalement de 46,6 M€ de rec
 Les autres ressources d’investissement sont constituées de mécénat.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 99 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3389,7 +3297,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 34 559 324
 En fonctionnement, l'impact des attentats, qui n'avait pu être complètement mesuré lors de l'élaboration du BI 2016, et les conséquences des aléas météorologiques du printemps 2016 sur la fréquentation des monuments d’Île-de-France ont conduit à revoir à la baisse les recettes prévisionnelles dans le cadre du budget rectificatif (BR) n°2.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 Cependant, l'augmentation de certains tarifs (notamment à l'Arc de Triomphe) a permis de maintenir le niveau 2015 des ressources propres issues des droits d'entrée.
 
@@ -3433,7 +3340,6 @@ Il est à noter que les cibles en dépenses d'investissement et en recettes fix�
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 101 -->
 
 <!-- tableau id=p101-t148 pages=101 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3466,7 +3372,6 @@ Le plafond d’emplois du CMN (935 ETPT) a augmenté de 27 ETPT en LFI 2016 au r
 La fréquentation s'établit à 3 335 509 visites, soit + 9 % par rapport à 2015 du fait du succès des expositions « Paul Klee » (381 153 visiteurs), « Magritte » (597 390 visiteurs), « Beat Generation » (227 270 visiteurs) et « Anselm Kiefer » (297 795 visiteurs). En revanche, on constate une nette baisse de la fréquentation des collections permanentes liée notamment à la diminution des publics touristiques suite aux attentats de 2015 et 2016. L'année 2016 s’est également caractérisée par la préparation du 40 e anniversaire du Centre Pompidou avec la réalisation en 2017 de 75 événements en partenariat avec plusieurs institutions culturelles, musées, centres d’art, festivals sur l'ensemble du territoire. L’établissement a continué à enrichir son site internet, le Centre Pompidou Virtuel, en poursuivant la numérisation de ses œuvres ainsi que des fonds audiovisuels entreprise dans le cadre du partenariat avec l’INA. En région, le Centre Pompidou a également poursuivi sa collaboration avec le Centre Pompidou Metz qui a accueilli 300 000 visiteurs en 2016. La politique de rayonnement à l’international a été marquée par l’accueil de 165 289 visiteurs en 2016 par le Centre Pompidou provisoire à Malaga ainsi que par l’itinérance de plusieurs expositions à Londres, Madrid ou Düsseldorf, et par le succès confirmé des expositions hors les murs telles que « Matisse et son temps » à Martigny en Suisse et « Masterpieces » à Shanghai. En ce qui concerne les investissements, des travaux de rénovation des équipements se sont poursuivis en 2016 dans le cadre du plan pluriannuel d’investissement mis en place depuis 2011 (mise en sécurité des ascenseurs, sanitaires du Forum, amélioration des équipements de supervision des conditions climatiques). En parallèle, le Centre mène d’autres projets structurants comme la rénovation de la canopée, financée sur les crédits issus de la participation de l’établissement au projet du Louvre Abou Dabi pour un montant de 1,4 M€. Ce projet vise à moderniser l’entrée principale en la sécurisant davantage et en améliorant les conditions d’accès du public. Enfin, l’établissement a confié à l’OPPIC des études de conception en vue de la réalisation d’un schéma directeur de rénovation technique. Ce schéma directeur a vocation à se substituer au plan pluriannuel d’investissement. Des premières études de maîtrise d’œuvre pour les travaux sur la succession d’escaliers mécaniques en façade (la « chenille ») ont été lancées en 2016. Les études de conception relatives au schéma directeur global seront lancées en 2017.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -3499,7 +3404,6 @@ Les perspectives d'achat 2016 et 2017-2019 ont été présentées dans le cadre 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 103 -->
 
 L’écart entre les crédits votés en LFI 2016 et l’exécution 2016 sur le programme 175 « Patrimoines » s’explique en fonctionnement par :
 
@@ -3558,7 +3462,6 @@ Le résultat de fonctionnement au compte financier 2016 s’établit à 1 242 k�
 Les recettes de fonctionnement sont en augmentation de 4 818 k€ correspondant d’une part au complément de subvention exceptionnel de 3 500 k€ perçu en fin d’exercice et, d’autre part, à l’augmentation des ressources propres de 1 318 k€ par rapport aux prévisions.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 La capacité d’autofinancement s’élève à 4 836 k€ contre 1 826 k€ au budget initial. Le fonds de roulement présente un abondement de 6 314 k€. Les ressources propres de fonctionnement se composent essentiellement de 15 293 k€ de recettes de billetterie, 3 988 k€ de mécénat financier, 5 169 k€ de recettes domaniales (3 348 k€ de redevances et concessions et 1 218 k€ de recettes liées aux locations d’espaces), de 2 893 k€ de recettes commerciales et de 5 169 k€ liés à la valorisation des collections. Les ressources d’investissement autres que celles de l’État sont constituées de mécénats et de dons d’acquisitions d’œuvres.
 
@@ -3601,7 +3504,6 @@ Les principaux écarts entre BI et CF 2016 s’expliquent par :
 - -157 k€ sur l’enveloppe globale des dépenses de personnel par rapport au BI 2016 grâce à des mesures de maîtrise de la masse salariale, dont la dynamique demeure importante.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 105 -->
 
 <!-- tableau id=p105-t149 pages=105 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3658,7 +3560,6 @@ Le solde budgétaire s’établit à 6 287 k€ en compte financier 2016 contre 
 - recettes diverses : 2 247 k€.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 Enfin, les recettes propres fléchées (8 143 k€) se décomposent comme suit :
 
@@ -3722,7 +3623,6 @@ La trésorerie en fin d’exercice s’établit à 30 135 k€ contre 23 587 k�
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 107 -->
 
 La gestion prudentielle des effectifs est due à la nécessité de maîtriser la masse salariale contrainte tout au long de l’année. Les principaux écarts entre le plafond notifié et l’exécution 2016 s’expliquent par les délais de vacance mise en place entre chaque recrutement (9 mois en moyenne en 2016) et de moindres recrutements d’agents temporaires.
 
@@ -3763,7 +3663,6 @@ Dans le cadre de ses activités de recherche et d'enseignement, une quinzaine de
 S’agissant du domaine patrimonial et de la recherche, l’année 2016 a été marquée par la venue en septembre d’une délégation Wayana de Guyane française. Cette rencontre a permis d’étudier et de documenter, à partir de savoirs traditionnels, 190 pièces conservées au musée. Ce précieux travail de connaissance et de transmission est le fruit d’une collaboration scientifique étroite entre les deux départements du musée, dans le cadre du Labex « Les passés dans le présent ».
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 En ce qui concerne les investissements, l'année 2016 a vu l’achèvement de plusieurs chantiers significatifs, notamment les travaux effectués pour le renouvellement du système de traitement de l'air dans les espaces administratifs, le remplacement du Système de Sécurité Incendie (SSI) ou encore l'amélioration de la présentation de l'offre culturelle et de la modularité des espaces d'exposition temporaires.
 
@@ -3802,7 +3701,6 @@ L’écart entre les crédits votés en LFI 2016 et l’exécution 2016 sur le p
 - le versement d’une subvention de 400 k€ en AE=CP en cours de gestion afin de compenser l’impact des attentats et des crues sur le fonctionnement de l’établissement. Sur le programme 150 « Formations supérieures et recherche universitaire », le ministère de l’Éducation nationale, de l'Enseignement supérieur et de la Recherche a versé en 2016 la subvention pour charges de service public qui intègre le rattrapage de l’écart de subvention non versé en 2015 (309,8 k€) et la compensation de la gratuité d’accès (264,5 k€). Deux années de subventions d’investissement (au titre de 2015 et 2016) pour un total de 552 k€ ont par ailleurs été versées à l’établissement.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 109 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -3847,7 +3745,6 @@ S'agissant des dépenses de fonctionnement, des économies ont pu être réalis�
 En investissement, l’écart entre la prévision et l’exécution est principalement lié aux reports de crédits enregistrés en budgets rectificatifs pour l’achèvement des projets engagés par l’établissement (notamment le renouvellement du système de traitement de l’air et du SSI) et pour l’acquisition d’œuvres d’art.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3912,7 +3809,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 2 620 2 162
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 111 -->
 
 Les enveloppes de personnel et de fonctionnement ont été consommées à hauteur de 98 % en CP par rapport à l’autorisation votée au second budget rectificatif (BR2).
 
@@ -3954,7 +3850,6 @@ Les recettes se décomposent ainsi : 44,8 M€ de subventions, 1,8 M€ de méc�
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p112-t148 pages=112 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4001,7 +3896,6 @@ Par ailleurs, plusieurs expositions ont aussi été programmées : « Le roi est
 L’établissement a par ailleurs participé à quatre expositions hors les murs : « Marie-Antoinette, une reine à Versailles » à Tokyo, « Versailles, Treasures from the palace » à Canberra, « Le château de Versailles en 100 chefs-d’œuvre » en partenariat avec la région des Hauts-de-France et la ville d’Arras et « Le goût de la parure. Portraits du château de Versailles », au château d’Angers en partenariat avec le Centre des monuments nationaux.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 113 -->
 
 En ce qui concerne les investissements, le programme de modernisation technique et de mise en sécurité du corps central s’est poursuivi, tout comme les travaux de restauration et de remeublement de la Maison de la Reine, à Trianon. De même, le programme de restauration des salons des Grands Appartements continue avec le chantier du plafond de la salle des gardes de la Reine, ainsi que la prochaine restauration du salon de la Paix grâce au mécénat. Dans les jardins, le bassin des Enfants dorés a été remis en eau à l’automne 2016 grâce au mécénat.
 
@@ -4045,7 +3939,6 @@ L'écart entre les crédits votés en LFI 2016 et l'exécution 2016 sur le progr
 - le versement exceptionnel de 3 000 k€ en AE=CP afin de compenser l’impact des attentats sur l’établissement.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -4108,7 +4001,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 115 -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
@@ -4157,7 +4049,6 @@ Les recettes propres sont essentiellement liées à la billetterie (45,5 M€), 
 En fonctionnement, les crédits ont été exécutés à hauteur de 92 %.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 En investissement, la sous exécution budgétaire est de 6,7 M€ sur la destination Patrimoines.
 
@@ -4201,7 +4092,6 @@ Par conséquent, la réelle sous consommation budgétaire de l’enveloppe d’i
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 117 -->
 
 <!-- tableau id=p117-t148 pages=117 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4254,7 +4144,6 @@ L’établissement dispose d’un plan action achats qui répond à quatre objec
 - l’optimisation de la maîtrise des dépenses et la réalisation de gains financiers ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 - la sensibilisation des agents à la réglementation des marchés publics ;
 
@@ -4310,7 +4199,6 @@ En investissement, l’écart s’explique par :
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 119 -->
 
 <!-- tableau id=p119-t130 pages=119 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -4361,7 +4249,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p120-t149 pages=120 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4421,7 +4308,6 @@ La section d’investissement comprend les crédits alloués dans le cadre de la
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 121 -->
 
 <!-- tableau id=p121-t126 pages=121 -->
 - **Unité** : (en milliers d’euros)
@@ -4472,7 +4358,6 @@ Les ressources de mécénat (1,2 M€) sont en augmentation par rapport aux ann�
 Ces derniers, qui s’élèvent en 2016 à 9,86 M€, ont principalement porté sur la construction de la halle d'accueil, la restauration de la place Saint Louis, des jardins à la française et de la grande promenade, la rénovation des parkings, la plantation de la vigne de l'Ormetrou ainsi que la poursuite de la restauration des tours du château et du mur d'enceinte.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 Des dépenses de mise en sécurité, de ravinement et de réparations ont été engagées au second semestre, à la suite des inondations qui ont notamment causé l’effondrement de 150 mètres du mur d’enceinte et endommagé une digue, un pavillon d’entrée du XVIIe siècle et une ancienne bergerie du XVIIIe siècle.
 
@@ -4522,7 +4407,6 @@ L’écart entre les crédits votés en LFI 2016 et l’exécution 2016 sur le p
 - l’application de la mise en réserve de précaution pour la subvention pour charges de service public.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 123 -->
 
 <!-- tableau id=p123-t148 pages=123 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4565,7 +4449,6 @@ Le décret n°2016-1126 du 11 août 2016 a modifié la gouvernance de l’établ
 Le directeur général délégué dispose, quant à lui, de compétences étendues tournées vers le fonctionnement général de l’établissement.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 Le président et le directeur général délégué disposent respectivement d’une lettre de mission du 8 décembre 2016 et du 21 décembre 2016.
 
@@ -4609,7 +4492,6 @@ L’INRAP a également bénéficié d’une subvention de 410 k€ en AE=CP à p
 En investissement, l’écart s’explique par l’application de la mise en réserve de précaution (-128 k€ en AE=CP).
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 125 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -4658,7 +4540,6 @@ Les charges de fonctionnement sont inférieures de 8,9 M€ par rapport au BR2, 
 Le taux d’exécution des dépenses d’investissement s’élève à 60,3 % par rapport aux prévisions retenues au BR2. Ce niveau de consommation résulte du plan d’économie et de l’arrêt anticipé du mandatement dans le contexte de la bascule GBCP.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -4722,7 +4603,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 2 208
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 127 -->
 
 Les budgets 2016 de l’établissement n’ont pas été présentés selon les modalités prévues par le GBCP (1 er budget = BI 2017).
 
@@ -4778,7 +4658,6 @@ Les états financiers de l’établissement ne sont pas présentés selon les mo
 Le taux de consommation global du plafond 2016 est de 93 % (contre 91 % en 2015). L’écart entre la prévision et l’exécution s’explique par le gel des emplois vacants et le moindre recours à l’emploi CDD opérés dès juillet 2016 par l’établissement afin de maîtriser ses dépenses.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 ### Musée des arts décoratifs
 
@@ -4820,7 +4699,6 @@ L’établissement ne dispose pas de contrat de performance.
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 129 -->
 
 L’écart entre les crédits votés en LFI 2016 et l’exécution sur le programme 175 « Patrimoines » s’explique en fonctionnement par :
 
@@ -4861,7 +4739,6 @@ Des manifestations exceptionnelles ont également permis d’attirer le public �
 L’établissement a poursuivi tout au long de l’année une démarche de diversification des publics et d’expérimentation en matière de médiation événementielle, variant les formats et multipliant les partenariats notamment avec les opérateurs culturels du territoire.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 En 2016, le Mucem a accueilli 42 779 élèves en visites guidées ou autonomes et pour des séances de cinéma. À l’occasion de l’événement « Les Echappées foraines », le Mucem a plus particulièrement accueilli 1 000 élèves (du 12 au 16 décembre) pour une programmation ludique et pédagogique tournée autour des arts forains. Plus de la moitié des classes venait des réseaux d’éducation prioritaire, le Mucem assurant les frais de déplacement pour ces écoles.
 
@@ -4915,7 +4792,6 @@ L’écart entre les crédits votés en LFI 2016 et l’exécution 2016 s’expl
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 131 -->
 
 <!-- tableau id=p131-t130 pages=131 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -4975,7 +4851,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p132-t162 pages=132 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5032,7 +4907,6 @@ La gestion 2016 dégage un solde budgétaire positif de 68 k€. Les recettes 20
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 133 -->
 
 <!-- tableau id=p133-t138 pages=133 -->
 - **Unité** : (en milliers d’euros)
@@ -5081,7 +4955,6 @@ Le musée de l’Orangerie a attiré pour sa part un peu plus de 780 000 entrée
 L’année 2016 a par ailleurs donné lieu à la mise en œuvre d’une série de mesures destinées à renforcer la sécurité du public et des collections.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 En matière de travaux, les études destinées à la modernisation du système de sûreté et de contrôle d'accès du musée d'Orsay ont été poursuivies et un appel d'offres sera lancé début 2017. D’importantes décisions ont été prises en 2016 en faveur de la création de nouveaux espaces muséographiques au sein du musée d’Orsay, dans les locaux abritant actuellement la bibliothèque et la documentation. Parallèlement, les travaux de réaménagement des salles du niveau médian, côté Seine, ainsi que du ravalement de la façade nord du musée d'Orsay ont été reportés de trois ans. En revanche, des études ont été poursuivies pour la rénovation des salles d'expositions temporaires, qui seront fermées pour travaux au second semestre 2017.
 
@@ -5115,7 +4988,6 @@ L'année 2016 a été marquée par une économie de 10 % sur le marché de netto
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 135 -->
 
 L’écart entre les crédits votés en LFI 2016 et l’exécution 2016 sur le programme « Patrimoines » s’explique en fonctionnement par :
 
@@ -5166,7 +5038,6 @@ L’écart entre les crédits votés en LFI 2016 et l’exécution 2016 sur le p
 Nota : l'écart avec le tableau relatif au financement de l’État s'explique par la subvention en provenance du ministère du travail pour soutenir le recrutement d’agents via le dispositif des contrats aidés. Les recettes propres se décomposent ainsi : 19,9 M€ pour la billetterie, 2,7 M€ de mécénat financier, 3 M€ pour les recettes domaniales et la valorisation du site (2,1 M€ au titre des redevances et des concessions et 0,9 M€ au titre des locations d'espaces), 1 M€ de recettes liées aux activités commerciales et 4,6 M€ d'autres ressources notamment liées à la valorisation des collections. Les ressources d’investissement dégagées en 2016 se rapportent, pour 2,1 M€ à la troisième annuité des contreparties de la participation du musée au projet du Louvre Abu Dhabi et pour 0,3 M€ au mécénat obtenu du Crédit Agricole pour les restaurations d’œuvres de grands formats. L’année 2016 s'achève sur un résultat bénéficiaire de 2,5 M€, légèrement inférieur à celui qui était attendu au budget rectificatif adopté en décembre 2016 (3,4 M€), lequel tenait compte de la baisse de fréquentation et de la perte de billetterie en résultant. En cumul sur les deux musées, cette baisse atteint 10 %. En ce qui concerne les recettes de fonctionnement, l’écart avec les prévisions du dernier budget rectificatif est de -1,3 M€. Ce résultat est principalement dû au solde, en deçà des attentes, des recettes liées au « Paris Museum Pass » en provenance de l’association Intermusées. Cette diminution est légèrement compensée par une sous exécution des dépenses par rapport aux dernières prévisions (-0,3 M€). La capacité d’autofinancement s’établit à 5,1 M€. Le montant des investissements réalisés s’élevant à un montant inférieur aux prévisions du budget rectificatif (7,6 M€ contre 10,2 M€), l’exercice 2016 se clôt par un prélèvement sur le fonds de roulement limité à 0,02 M€, au lieu des 3,0 M€ prévus au dernier budget rectificatif.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -5197,7 +5068,6 @@ Avertissement
 L’exécution budgétaire 2016 se trouve, en comptabilité budgétaire, proche des montants prévus au dernier budget rectificatif puisque seules les dépenses d’investissement présentent un écart sensible aux prévisions. Les dépenses de masse salariale s’élèvent à 11,7 M€, contre 12,1 M€ prévus au dernier budget rectificatif (soit un taux de consommation de 96,5 %). En fonctionnement, les dépenses liées aux collections ont été inférieures aux prévisions de 0,2 M€ en AE et de 0,1 M€ en CP. Cette situation résulte essentiellement de l’ajournement du chantier des salles muséographiques du Médian Seine, en prévision desquelles d’importants mouvements d’œuvres avaient été programmés. Les dépenses liées à la programmation culturelle s’établissent à 6,6 M€ en AE, soit le montant prévu, et à 7,1 M€ en CP, contre 6,6 M€ prévus. Le dépassement constaté en CP (+0,5 M€) est essentiellement imputable à l’enregistrement d’opérations de partenariats médias, pour un total de 1,3 M€ contre 1,0 M€ prévus, dont 0,4 M€ au titre de partenariats conclus en 2015. Les dépenses liées aux bâtiments sont globalement conformes aux prévisions en AE (10,2 M€) et inférieures de 0,5 M€ aux prévisions en CP. Les dépenses liées aux fonctions support sont supérieures de 0,4 M€ au montant prévu en AE, du fait de l’engagement de plusieurs partenariats médias et parrainages en nature concernant la communication institutionnelle, conclus notamment à l’occasion de la célébration des 30 ans du musée d’Orsay, avec Aéroports de Paris, Air France ou des agences de communication. En investissement, les AE non consommées (1,8 M€) relèvent pour 0,8 M€ d’économies réelles sur des lignes liées aux investissements courants, mais sont aussi la conséquence pour 1 M€ de reports d’engagements de dépenses, dont 0,8 M€ concernent des chantiers de travaux et 0,2 M€ des investissements informatiques. Les CP non consommés (2,6 M€) s’expliquent à hauteur de 0,8 M€ par les mêmes économies de constatation, à hauteur de 0,3 M€ par des engagements non payés sur des lignes d’investissement courant et à hauteur de 1,5 M€ par des reports de dépenses sur de grandes opérations.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 137 -->
 
 <!-- tableau id=p137-t387 pages=137 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5240,7 +5110,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 2 739
 Le montant total des recettes encaissées s’élève à 44,4 M€, soit le montant prévu au dernier budget rectificatif. Les dépenses de fonctionnement (hors personnel) sont également en ligne avec les dernières estimations : elles s’élèvent à 24,9 M€ en AE pour une autorisation de 25,0 M€ (99,6 %) et à 24,8 M€ en CP pour un budget de 25,1 M€ (98,6 %). En investissement, les AE sont consommées à hauteur de 80 % (7,4 M€ pour 9,2 M€ votés) et les CP à hauteur de 74 % (7,6 M€ pour 10,2 M€ votés).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 Le solde budgétaire résultant des dépenses et recettes exécutées affiche un excédent de 0,3 M€ en lieu et place du prélèvement de 3,0 M€ sur la trésorerie prévu au dernier budget rectificatif, compte tenu notamment de l’écart aux prévisions de décaissements en investissement.
 
@@ -5282,7 +5151,6 @@ En investissement, les recettes propres sont issues des contreparties de la part
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 139 -->
 
 <!-- tableau id=p139-t148 pages=139 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5329,7 +5197,6 @@ Par ailleurs, le Pavillon de l'Horloge, nouveau parcours de visite sur trois niv
 Le chantier du Louvre Abou Dabi s’est également poursuivi en 2016.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 Enfin, la création à Liévin d’un centre de conservation des collections du musée du Louvre doit permettre de faire face au risque de crue centennale tout en le dotant d'équipements de conservation neufs. Les études de maîtrise d’œuvre de ce projet stratégique ont avancé au cours de l’année écoulée et la phase projet a été validée en décembre 2016.
 
@@ -5375,7 +5242,6 @@ L’écart entre les crédits votés en LFI 2016 et l’exécution 2016 sur le p
 - un versement complémentaire de 100 k€ en AE=CP pour le financement d’une étude sur le circuit de l’eau en cas de crue.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 141 -->
 
 En investissement, l’écart s’explique par :
 
@@ -5430,7 +5296,6 @@ La gestion 2016 a amené l’établissement à revoir substantiellement ses équ
 - d’un ajustement des hypothèses de recettes à la suite de la baisse de la fréquentation payante (-13,2 M€ de recettes de billetterie) et d’une révision des hypothèses de mécénat pour les expositions temporaires ( -1,1 M€) au regard du contexte économique dégradé.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 Le prélèvement sur le fonds de roulement comptable de l’établissement à hauteur de 22,1 M€ s’explique essentiellement par :
 
@@ -5483,7 +5348,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 143 -->
 
 <!-- tableau id=p143-t125 pages=143 -->
 - **Unité** : (en milliers d’euros)
@@ -5522,7 +5386,6 @@ Les dépenses d'investissement 2016 sont en nette augmentation par rapport à 20
 Les recettes se composent essentiellement de 63 M€ de billetterie, 11,6 M€ de mécénat financier 10,8 M€ de recettes domaniales et 3,2 M€ de recettes liées aux activités commerciales. Les autres recettes proviennent principalement des versements de l’Agence France Muséums dans le cadre du projet du Louvre Abou Dabi, ainsi que du fonds de dotation (21,5 M€).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p144-t150 pages=144 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5574,7 +5437,6 @@ Les recettes se composent essentiellement de 63 M€ de billetterie, 11,6 M€ d
 L’écart entre le plafond voté en LFI 2016 et l’exécution 2016 (-29 ETPT) s’explique principalement par des vacances de poste liées aux délais de recrutement.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 145 -->
 
 ### Musée Guimet
 
@@ -5616,7 +5478,6 @@ Le contrat de performance de l’établissement est en cours d’élaboration et
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 L’écart entre les crédits votés en LFI 2016 et l’exécution 2016 sur le programme 175 « Patrimoines » s’explique en fonctionnement par :
 
@@ -5661,7 +5522,6 @@ Dans le cadre d'un partenariat avec l'école nationale des beaux-arts, le musée
 L’année 2016 a enfin été fortement marquée par le projet de rapprochement administratif avec le musée Gustave Moreau qui a été rendu effectif par le décret n° 2017-133 du 3 février 2017 relatif à l’Établissement public du musée national Jean-Jacques Henner et du musée national Gustave Moreau.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 147 -->
 
 <!-- tableau id=p147-t157 pages=147 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5709,7 +5569,6 @@ L’année 2016 a été marquée par la tenue de l’exposition « Gustave Morea
 En parallèle de cette exposition temporaire et de celle consacrée au street artist Codex Urbanus, à l'occasion de la Nuit des musées, l’établissement a poursuivi ses actions auprès de différents publics par le biais de médiations et par le développement de ses activités culturelles : concerts, ateliers pour jeunes publics individuels et scolaires, cycles de conférence, cours et stage de dessins. En outre, de nombreux prêts ont été consentis et des projets d'expositions consacrées à Gustave Moreau à l'étranger sont à l’étude.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 L’année 2016 a par ailleurs vu se réaliser le projet de rapprochement administratif avec le musée Jean-Jacques Henner, rendu effectif par le décret n° 2017-133 du 3 février 2017 relatif à l’Établissement public du musée national Jean-Jacques Henner et du musée national Gustave Moreau. Les équipes du musée ont été mobilisées tout au long de l’année par la préparation de ce décret, l’établissement d’un nouvel organigramme et la présentation dans les instances communes aux deux musées (Comité technique, CHSCT).
 
@@ -5751,7 +5610,6 @@ L’écart entre les crédits votés en LFI 2016 et l’exécution 2016 s’expl
 Le dépassement (0,5 ETPT) du plafond notifié en 2016 (1,5 ETPT) fait suite aux recrutements nécessaires pour assurer l'ouverture du musée en continu les week-ends.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 149 -->
 
 ### Musée Picasso
 
@@ -5793,7 +5651,6 @@ L’écart entre les crédits votés en LFI 2016 et l’exécution 2016 sur le p
 - une subvention exceptionnelle de 850 k€ en AE=CP pour compenser l’impact des attentats sur le fonctionnement de l’établissement. En investissement, l’écart s’explique par l’application de la mise en réserve de précaution (-23 k€ en AE=CP).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p150-t148 pages=150 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5830,7 +5687,6 @@ Malgré la conjoncture générale, l’activité événementielle a dégagé un 
 En termes d’investissements, le montant des dépenses s’établit à 16 M€ en crédit de paiement (CP), en hausse de 9,3 M€ par rapport à 2015. Cette forte augmentation est principalement liée au schéma directeur de restauration et d’aménagement (SDRA) du Grand Palais (8,2 M€ de CP contre 0,7 M€ en 2015).
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 151 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -5876,7 +5732,6 @@ Un projet de décret en cours de finalisation, modifiant le décret statutaire d
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 L’écart entre les crédits votés en LFI 2016 et l’exécution 2016 sur le programme « Patrimoines » s’explique en fonctionnement par :
 
@@ -5937,7 +5792,6 @@ Le programme 131 « Création » a versé 650 k€  en AE=CP au titre de l’exp
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 175 Patrimoines 153 -->
 
 L’écart entre le tableau de financement et le compte financier concernant les ressources de l’État s’explique principalement par le versement d’une subvention depuis le fonds du patrimoine au titre des acquisitions réalisées par la RMN-GP et non recensée au budget initial.
 
@@ -5999,7 +5853,6 @@ Cette différence s'explique principalement par :
 - des départs à la retraite et des fins de détachements non remplacés.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Patrimoines Programme n° 175 OPÉRATEURS PLR 2016 -->
 
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
@@ -6014,7 +5867,6 @@ Cette différence s'explique principalement par :
 (1)  Somme des crédits encaissés / consommés par l’opérateur de 2010 à 2015 au titre des différents projets auxquels il participe (qu’il en soit le coordinateur ou non). Ces chiffres sont repris des PAP 2017. (2) Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016. Ces chiffres sont repris des PAP 2017. (3) Crédits réellement reçus / consommés par l’opérateur pendant l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- p. 155 -->
-<!-- entete-page: PROGRAMME 131 -->
 
 # Création
 
@@ -6031,7 +5883,6 @@ Cette différence s'explique principalement par :
 <!-- /sommaire -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Création Programme n° 131 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6056,7 +5907,6 @@ Un travail de consolidation des modes d’interventions en faveur de la créatio
 L’année 2016 a également été marquée par la modernisation des outils d’observation. La loi LCAP a ainsi créé au sein du CNV un observatoire de l’économie de la musique. Le ministère de la Culture et de la Communication (MCC) a considéré qu’il était indispensable de concevoir un dispositif permettant une approche globale de la filière musicale afin de prendre en compte de façon cohérente la diversité des besoins, l’émergence des talents, la dynamique de la création et l’irrigation des territoires. L’année 2017 verra ainsi l’adoption du décret d’application et la mise en place concrète de cet observatoire. Par ailleurs, afin de renforcer la connaissance des secteurs de la création, un observatoire de la création artistique sera mis en place en 2017. Il aura vocation à couvrir le champ du spectacle vivant et des arts plastiques, ainsi que des industries créatives et des activités économiques qui sont liées à ces deux champs : industrie musicale, mode, design, photographie, métiers d’art, facture instrumentale. Il aura un rôle d’animation, de centralisation, de coordination, de partage et de mise en cohérence des données avec les différents acteurs, pour faciliter les bilans et diagnostics portés sur le secteur et s’articulera avec l’observatoire de l’économie de la musique. Enfin, l’année 2016 a également permis l’instauration de nouveaux dispositifs de soutien, de modernisation et de rénovation des organismes d’intérêt général (OIG) dans le secteur musical.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Programme n° 131 Création 157 -->
 
 ### Des moyens supplémentaires pour renforcer le soutien à la création, la diffusion des œuvres et l’accès à la culture pour tous
 
@@ -6079,7 +5929,6 @@ Dans le secteur de la photographie, le ministère a réitéré son engagement en
 Enfin, dans le domaine du design, à la suite de la « mission design » réalisée en 2013, de nouveaux projets en faveur de la reconnaissance des designers, de la lisibilité des formations et de la diffusion du design ont été mis en place.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Création Programme n° 131 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ### Soutien aux entreprises connaissant des difficultés suite aux attentats
 
@@ -6104,7 +5953,6 @@ Pour le secteur des arts plastiques, le ministère a contribué à l’améliora
 L’organisation fin 2015 d’une conférence pour l’emploi fut suivie début 2016 de la signature par l’État et les partenaires sociaux d’un plan pour l’emploi. L’année 2016 a par ailleurs vu la mise en œuvre pour la première fois  et sur les bases de ces nouvelles dispositions, d’une négociation collective d’assurance chômage des salariés du spectacle par les partenaires sociaux professionnels du spectacle. Les négociations avec les représentants d’employeurs et de salariés du spectacle ont abouti à un accord qui est une première étape pour concilier économies du régime et avancées des droits sociaux, dans le nouveau cadre prévu par la loi à l’initiative du Gouvernement. Enfin, un fonds national pour l’emploi pérenne dans le spectacle (FONPEPS), porté par le programme 224 « Transmission des savoirs et démocratisation de la culture »,a été créé dans le cadre des débats budgétaires de la LFI 2017. Il a été décidé que l’État l’abonderait à hauteur de 90 M€.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Programme n° 131 Création 159 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6131,7 +5979,6 @@ L’organisation fin 2015 d’une conférence pour l’emploi fut suivie début 
 ### INDICATEUR 4.2 Intensité de représentation et de diffusion des spectacles
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6185,7 +6032,6 @@ Commentaires techniques
 Sources des données : pour les centres dramatiques nationaux : application lime survey CDN. Pour l’Opéra national de Paris et les théâtres nationaux: enquête réalisée par la DGCA.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 161 -->
 
 N1/N2 en % où :
 
@@ -6210,7 +6056,6 @@ La place de la création dans les structures de production augmente à 43 % des 
 Dans les autres institutions (hors répertoire), le taux de création est resté stable par rapport à 2015, ce résultat ne devant pas occulter la grande hétérogénéité des résultats des établissements : le taux de création sur les trois dernières saisons est de 37 % pour Théâtre de la Colline contre 66 % pour le Théâtre national de Chaillot. Il convient enfin de souligner que le taux de création du Théâtre de la Colline est en baisse de 18 points par rapport à 2015 puisque l’établissement n’a pas présenté de nouvelle création en 2016, année de transition entre deux directions.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 2
 
@@ -6280,7 +6125,6 @@ N2 = Somme de la masse salariale totale des structures (personnels artistiques, 
 2ème ligne : N1 / N2 en % où :
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 163 -->
 
 N1 = Montant des acquisitions et des commandes réalisées auprès d’artistes par les FRAC et le CNAP + Montant des acquisitions et des commandes réalisées auprès des galeries par les FRAC et le CNAP x 50 % (coefficient correctif qui permet de ne pas prendre en compte dans le calcul de l'indicateur la part versée aux galeristes pour de telles transactions) ;
 
@@ -6305,7 +6149,6 @@ En termes de soutien à l’emploi artistique dans le secteur du spectacle vivan
 Dans le secteur des arts plastiques, le MCC fixe au CNAP des objectifs pour ce qui concerne les acquisitions du fonds national d’art contemporain (FNAC) et de la commande publique nationale. Les acquisitions des fonds régionaux d’art contemporains (FRAC) sont cofinancées par l’État et les régions sur proposition des comités techniques d’achat indépendants. La part de la rémunération des artistes dans les dépenses des FRAC et du CNAP se maintient au même niveau que 2015, soit 7 %.  Ce maintien s’explique par le fait que 3 FRAC ont dû reporter leurs dépenses d’acquisitions sur 2017 du fait du départ de l’équipe de direction.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 3
 
@@ -6355,7 +6198,6 @@ N2 = Nombre cumulé de visiteurs dans les murs et hors les murs des lieux de cr�
 Le ministère de la Culture et de la Communication encourage le développement de la fréquentation des lieux culturels subventionnés, notamment par les jeunes publics. Les indicateurs retenus mesurent, d’une part, le niveau de fréquentation des institutions dans le domaine du spectacle vivant et des arts plastiques et, d’autre part, la proportion du public scolaire dans cette fréquentation. Les résultats obtenus au titre de l’année 2016 pour les établissements de spectacle vivant attestent d’une augmentation de la fréquentation avec le maintien de la part relative des scolaires accueillis au sein de ces structures.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 165 -->
 
 La fréquentation payante au siège pour l’ensemble des institutions de spectacle vivant augmente par rapport à 2015 et se situe au-delà de la prévision. Il convient de préciser en outre que certaines données relatives aux scènes nationales et aux centres dramatiques nationaux sont encore manquantes. Ces chiffres sont donc provisoires et seront consolidés dans le PAP 2018. Par ailleurs, ayant ouvert en janvier 2015, les chiffres 2016 de la Philharmonie de Paris correspondent à la première saison d’exploitation allant de septembre 2015 à juin 2016. Il faudra donc attendre septembre 2017 pour que la comparaison de saison à saison soit pertinente.
 
@@ -6374,7 +6216,6 @@ Dans le secteur des arts plastiques, les résultats de la fréquentation apparai
 Dans le secteur des arts plastiques, la part du public scolaire dans la fréquentation des lieux subventionnés enregistre une hausse de 2 points par rapport à 2015, année fortement marquée par les annulations des visites scolaires dans le cadre du Plan Vigipirate-Alerte Attentat en Île-de-France (janvier et novembre 2015). La cible triennale est ainsi atteinte, ce qui est encourageant au vu du contexte toujours particulier entourant les sorties scolaires.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 4
 
@@ -6445,7 +6286,6 @@ N1 / N2 avec :
 N1 = Nombre total de représentations (toutes salles confondues) au siège dans les réseaux de diffusion considérés durant la saison n.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 131 Création 167 -->
 
 Les institutions de diffusion considérées sont les suivantes : Opéra national de Paris, Opéra comique, Cité de la musique, Philharmonie de Paris, Comédie Française, Tn Odéon, Tn de la Colline, Tn de Chaillot, Tn de Strasbourg, EPPGHV, centres dramatiques nationaux, scènes nationales.
 
@@ -6478,14 +6318,12 @@ L’indicateur 4.2.1 mesurant le nombre de représentations des créations au si
 L’indicateur 4.2.2 mesure la durée d’exploitation moyenne des spectacles sur une saison et dans un même lieu. Il s’inscrit dans une politique volontariste du ministère de la Culture et de la Communication visant à développer l’allongement du nombre de représentations des spectacles sur une même saison au sein des établissements de spectacle vivant. Cette politique a en effet une influence positive en matière d’emploi, d’économie du secteur ainsi que sur le développement et l’élargissement des publics. Elle est mise en œuvre en prenant en compte la capacité d’allonger la durée d’exploitation selon les bassins de vie.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Création Programme n° 131 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 En 2016, la moyenne du nombre de représentations par spectacle s’élève à 3,07et reste donc assez stable par rapport à 2015. Cette moyenne est toutefois à nuancer compte tenu de la grande hétérogénéité des structures prises en compte dans le calcul de l’indicateur. Au sein des opérateurs du spectacle vivant, la moyenne s’élève à 5,06. Pour les scènes labellisées, la moyenne est de 2,87.
 
 Malgré cette volonté politique forte de progression du nombre de représentations (inscription de l’objectif dans les contrats de performance et dans les lettres de mission des dirigeants), le résultat de 2016 reste inférieur à la prévision actualisée.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 169 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6524,7 +6362,6 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6555,7 +6392,6 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 171 -->
 
 <!-- tableau id=p171-t237 pages=171 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6593,7 +6429,6 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6634,7 +6469,6 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 173 -->
 
 <!-- tableau id=p173-t138 pages=173 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -6670,7 +6504,6 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -6695,15 +6528,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 175 -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 175 -->
 
 <!-- tableau id=p175-t379 pages=175 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
@@ -6721,7 +6551,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6758,7 +6587,6 @@ Dans le cadre du projet de loi de finances pour 2016, le Gouvernement a demandé
 Le tableau ci-dessous détaille par action le passage du PLF à la LFI :
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 177 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -6787,7 +6615,6 @@ En début de gestion 2016, la réserve de précaution appliquée aux crédits du
 A des fins de régulation budgétaire, l’intégralité des reports hors fonds de concours et hors AENE obtenus par arrêté du 31 mars 2016 a fait l’objet d’un surgel. Pour le programme « Création », ce surgel s’est élevé à 10,17 M€ en AE et 1,18 M€ en CP. Au regard des besoins du programme, l’intégralité de ces crédits a été dégelée en cours de gestion. A la suite de l’annonce du Premier ministre du 7 avril 2016 concernant le renforcement des crédits dédiés à la Culture, 31,90 M€ en AE=CP, correspondant au gel des crédits d’intervention en fonctionnement du programme, ont été dégelés. Enfin, dans le cadre du schéma de fin de gestion, le programme « Création » a pu bénéficier d’un dégel d’un montant de 10,50 M€ en AE et 11,31 M€ en CP. Une annulation par décret d’avance, d’un montant de 0,02 M€ en AE=CP, est également intervenue pour mesures techniques (remboursement de l’avance consentie au titre des recrutements d’apprentis minorée des annulations relatives au dispositif « Sauvadet »).
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -6836,7 +6663,6 @@ Action 1 Les scènes nationales de Bourges et de Chalon-sur-Saône, le Pôle nat
 Action 2 Le Centre régional de la photographie de Douchy-les-Mines.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 179 -->
 
 <!-- tableau id=p179-t165 pages=179-180 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -6930,10 +6756,8 @@ Action 2 Le Centre régional de la photographie de Douchy-les-Mines.
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 181 -->
 
 <!-- tableau id=p181-t151 pages=181 -->
 - **Titre** : La différence entre la somme des subventions pour charges de service public indiquées dans la partie « Justification au premier euro » et celle résultant des fiches opérateurs s’explique comme suit :
@@ -6952,7 +6776,6 @@ Action 2 Le Centre régional de la photographie de Douchy-les-Mines.
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p182-t161 pages=182 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -6988,7 +6811,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 183 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7011,7 +6833,6 @@ Les restes à payer les plus significatifs en services déconcentrés sont :
 La majeure partie des restes à payer des services déconcentrés s’inscrit dans le cadre des contrats de projets/plans État-région (CPER). D’un montant total de 27,50 M€ (soit 63,4 %), ils se répartissent entre 12,17 M€ de restes à payer relatifs à la vague de CPER 2007-2014 et 15,33 M€ de restes à payer relatifs à la vague 2015-2020.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7054,7 +6875,6 @@ Ces dépenses non prévues en LFI et financées par redéploiement des crédits 
 Le solde, d’un montant inférieur à 0,02 M€ en CP, correspond à diverses dépenses exécutées par erreur d’imputation sur la catégorie 31.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 185 -->
 
 ### Subventions pour charges de service public
 
@@ -7092,7 +6912,6 @@ L'exécution, supérieure de 5,77 M€ en AE=CP par rapport à la LFI s'explique
 Le détail de ces mouvements est décliné par structure dans le volet opérateur du rapport annuel de performances.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p186-t138 pages=186 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -7137,7 +6956,6 @@ Enfin deux éléments techniques expliquent le niveau de consommation des crédi
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 187 -->
 
 ### Les dépenses d’intervention s’élèvent à 386,73 M€ en AE et 381,63 M€ en CP
 
@@ -7189,7 +7007,6 @@ En 2016, la consommation des crédits d’aides à la création et aux nouvelles
 L’écart entre les AE et les CP s’explique principalement par le niveau de paiements effectués au titre de la commande musicale pour les œuvres effectivement livrées en 2016.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Soutien aux artistes et aux équipes artistiques : 12,86 M€ en AE=CP exécutés contre 11,5 M€ en AE=CP inscrits en LFI
 
@@ -7214,7 +7031,6 @@ Les structures suivantes ont notamment été financées :
 -au titre de la recherche (8,4 M€) : principalement l’IRCAM à hauteur de 5,67 M€ et le Centre de musique baroque de Versailles (2,54 M€) ; - au titre des centres de ressources (5,16 M€) : principalement Artcena, structure issue du rapprochement entre le Centre national du théâtre et l’association Hors les murs (2,98 M€), le centre d’Information et de ressources pour les musiques actuelles (IRMA, 0,83 M€) et le Hall de la chanson (0,59 M€) ; - au titre du patrimoine dans le domaine du spectacle vivant (0,9 M€) : la Maison Jean Vilar (0,27 M€), la Société d’histoire du théâtre (0,09 M€) ou encore la Bibliothèque Malher (0,16 M€).
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 189 -->
 
 L’écart avec les crédits prévus en LFI s’explique principalement par des subventions complémentaires exceptionnelles versées :
 
@@ -7239,7 +7055,6 @@ Structuration des professions et de l'économie du secteur du spectacle vivant :
 ### 2) Les dépenses d’intervention en investissement de l’administration centrale
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p190-t121 pages=190 -->
 | Projets | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
@@ -7279,7 +7094,6 @@ Ces dépenses ont permis le financement des dispositifs d’intervention gérés
 Les mesures nouvelles, d’un montant total de 12,5 M€ pour l’action 1 (dont 9 M€ inscrits au titre des crédits déconcentrés), ont été décidées au PLF 2016 pour abonder notamment le soutien aux équipes indépendantes, aux labels, aux résidences et aux ateliers de fabrique artistique.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 191 -->
 
 <!-- tableau id=p191-t140 pages=191 -->
 - **Titre** : L’ensemble des dépenses est décliné par dispositifs et bénéficiaires dans le tableau ci-dessous :
@@ -7337,7 +7151,6 @@ Les dépenses, en AE=CP, ont été exécutées à hauteur de 297,14 M€ pour un
 L’exécution des dépenses relatives aux labels, supérieure à la prévision en LFI 2016, s’explique en premier lieu par des abondements effectués dans le cadre du soutien aux résidences visant à permettre à de jeunes équipes artistiques de pouvoir bénéficier d’un meilleur partage des outils de production mis à la disposition des institutions et d’autre part, pour amplifier les efforts de diffusion et de rééquilibrage territorial au bénéfice des territoires les plus éloignés de l’offre artistique.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Certains labels ont connu par ailleurs des changements de périmètre. C’est notamment le cas pour celui des scènes nationales qui s’est élargi en 2016 en raison de la labellisation de l’union des théâtres de Toulon-Chateauvallon et la réunion de la scène nationale de Douai et de la scène conventionnée d’Arras. Cela a eu pour conséquence d’augmenter de plus de 1,5 M€ le périmètre du label scène nationale.
 
@@ -7356,7 +7169,6 @@ La moindre exécution sur le dispositif des lieux non labellisés dans le domain
 Enfin, l’exécution supérieure constatée pour les dispositifs de résidences résulte principalement des mesures nouvelles importantes décidées en LFI 2016 visant à développer les résidences en milieu rural et soutenir la jeune création émergente (cf. circulaire du 8 juin 2016 relative au soutien d’artistes et d’équipes artistiques dans le cadre des résidences). Ces moyens nouveaux ont bénéficié soit à des compagnies avec lieux non labellisés comme les ateliers de fabrique artistique, soit à des jeunes compagnies en résidences dans les labels.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 193 -->
 
 Au-delà de ces variations, les dépenses d’intervention de l’action 1 du programme « Création » restent caractérisées par la permanence de leur structure de dépense :
 
@@ -7389,7 +7201,6 @@ La surconsommation d’AE s’explique en partie par la correction technique eff
 La surconsommation de CP s’explique principalement par la correction technique de l’imputation erronée de 1,29 M€ de crédits d’investissement, représentant une trentaine de restes à payer en fonctionnement. Les crédits ont alimenté les opérations d’investissement suivantes : la Comédie de Saint Étienne en Auvergne Rhône-Alpes, mais aussi le théâtre de Caen en Normandie, le théâtre national de Bretagne à Rennes, la friche de la Belle de Mai à Marseille, l’Opéra et le théâtre du Nord à Lille.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p194-t150 pages=194 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -7432,7 +7243,6 @@ L'exécution, supérieure de 4,55 M€ en AE et 4,99 M€ en CP par rapport à l
 -un mouvement de fongibilité de dotation en fonds propres vers les subventions pour charges de service public (-1,06 M€ en AE=CP).
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 195 -->
 
 <!-- tableau id=p195-t162 pages=195 -->
 - **Titre** : ACTION N° 02 Soutien à la création, à la production et à la diffusion des arts plastiques
@@ -7468,7 +7278,6 @@ Au total, le montant des crédits disponibles de l’action 2 s’élèvent, apr
 Les dépenses du Mobilier national et des manufactures des Gobelins, de Beauvais et de la Savonnerie (service à compétence nationale) ont représenté 5,39 M€ en AE et 5,28 M€ en CP pour une prévision à 3,93 M€ en AE et 3,80 M€ en CP (hors FDC et ADP). Cette exécution, supérieure de 1,46 M€ en AE et 1,48 M€ en CP par rapport à la prévision de la LFI, résulte d’une part d’un report des crédits relatifs aux ouvertures d’attributions de produits en faveur du Mobilier national au titre de 2015 (0,17 M€ en AE=CP), de la consommation partielle des attributions de produits rattachées en 2016 (0,28 M€ en AE=CP sur les 0,34 M€ de crédits ouverts dans ce cadre) et, d’autre part, d’une délégation complémentaire de crédits (+1,01 M€ en AE et 1,04 M€ en CP) afin de financer le renouvellement de maté riel, notamment pour le chantier des collections, la conservation préventive, l’entretien et la modernisation de l’outil de production.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les autres dépenses de fonctionnement exécutées sur ce titre (0,07 M€ en AE et 0,04 M€ en CP) correspondent pour l’essentiel à des opérations exécutées à l’échelon déconcentré par erreur d’imputation sur la catégorie 31.
 
@@ -7516,7 +7325,6 @@ Après retraitement d’une erreur d’imputation comptable d’un montant de 4 
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 197 -->
 
 La sous-consommation constatée par rapport aux crédits ouverts en LFI s’explique par deux facteurs principaux :
 
@@ -7556,7 +7364,6 @@ L'exécution est supérieure en AE et inférieure en CP par rapport aux crédits
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 A -  DEPENSES D’INTERVENTION SUR CREDITS CENTRAUX
 
@@ -7596,7 +7403,6 @@ Les crédits prévus en LFI au titre des lieux non labellisés constituaient la 
 Les crédits inscrits au titre de la commande publique (soit 1,66 M€ après gel) ont été délégués en gestion en DRAC à hauteur de 1,04 M€ en AE=CP, au CNAP pour un montant de 0,43 M€ en AE=CP et redéployés à hauteur de 0,15 M€ à la RMN pour « Monumenta » (pour l’exposition Empires de l’artiste chinois Huang Yong Ping).
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 199 -->
 
 Les crédits versés au CNAP ont notamment permis de financer :
 
@@ -7633,7 +7439,6 @@ Les dépenses ont été exécutées en fonctionnement à hauteur de 21,96 M€ e
 Ces crédits ont permis de financer des dispositifs d’intervention gérés par les DRAC en faveur des activités des institutions, des artistes, des festivals et des lieux structurants de création et de diffusion des arts plastiques. Ainsi, l’accompagnement des FRAC « nouvelle génération », des centres d’art, mais aussi des dispositifs d’aides aux projets et des allocations d’ateliers d’artistes ou résidences, a été poursuivi en lien avec les régions.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les crédits exécutés en fonctionnement sur l’action 2 se répartissent de la manière suivante :
 
@@ -7668,7 +7473,6 @@ Les dépenses d’acquisitions et de charges des collections des FRAC ont été 
 Par ailleurs, concernant la commande publique, il convient de noter que ces crédits, après instruction de la procédure au niveau central, ont été exécutés au niveau déconcentré à hauteur de 1,04 M€ en AE=CP alors que la prévision était de 1,8 M€ en AE=CP.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 201 -->
 
 Les crédits consacrés à la commande publique ont permis d’aider de nombreuses collectivités à financer les études et la réalisation d’œuvres dans l’espace public (Œuvreuses d’Estefania Penafiel Loaiza, rendant hommage aux femmes anonymes qui ont repris, à partir de la Première Guerre mondiale, métiers et tâches alors réservés aux hommes, à Chalezeule ou encore Ma montagne de Camille Henrot en hommage aux vachers du Cantal à Pailherols), les études artistiques pour le nouveau métro de Rennes, le tram-train de la métropole de Bordeaux, ou encore une quarantaine de projets soutenus dans le cadre de l’appel à projets national « street art ».
 
@@ -7704,7 +7508,6 @@ Cette exécution s'explique par :
 Les dépenses exécutées sur cette catégorie, d’un montant de 0,28 M€ en AE=CP, correspondent à la subvention d'investissement courant versée au Palais de Tokyo.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 ## OPÉRATEURS
 
@@ -7748,7 +7551,6 @@ Les dépenses exécutées sur cette catégorie, d’un montant de 0,28 M€ en A
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 203 -->
 
 <!-- tableau id=p203-t164 pages=203 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -7773,7 +7575,6 @@ Schéma d’emplois 2016 en ETP -18 9
 La réalisation positive du schéma d’emplois 2016 s’explique par la résorption progressive, en 2016 par les opérateurs, des vacances constatées sous plafond au 31 décembre 2015.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -7800,7 +7601,6 @@ Par décret du Président de la République en date du 28 décembre 2016, Mathil
 Le contrat de performance de l’établissement pour les années 2015-2017 a été signé le 8 décembre 2015. Le CND a présenté en conseil d’administration une cartographie des risques et un plan d’action CICF actualisés au conseil d’administration du 6 novembre 2015. Une nouvelle communication est prévue au conseil d’administration du 28 mars 2017. Enfin, le Plan pluriannuel d’investissement actualisé pour les années 2016-2018 a été présenté au Conseil d’administration du 25 novembre 2016.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 205 -->
 
 <!-- tableau id=p205-t157 pages=205 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -7854,7 +7654,6 @@ L’écart entre le niveau de subvention prévu en LFI 2016 et l’exécution d�
 Les 105 ETPT sous plafond permettent la mise en œuvre par le CND de la formation diplômante au certificat d’aptitude de professeur de danse à destination des artistes chorégraphiques sur les années où une session est organisée. L’écart entre le plafond prévu en loi de finances initiale et la réalisation est dû à plusieurs vacances de postes. Les emplois hors plafond correspondent à deux contrats aidés.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 ### Etablissement public de la Cité de la musique – Philharmonie de Paris
 
@@ -7881,7 +7680,6 @@ Le nouveau contrat d’objectifs et de performance de l’établissement a été
 Le schéma pluriannuel de stratégie immobilière (SPSI) a vocation à être renouvelé dans le cadre de la démarche transversale pilotée par la DIE.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 207 -->
 
 <!-- tableau id=p207-t144 pages=207 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -7929,7 +7727,6 @@ L’établissement a par ailleurs bénéficié de plusieurs dotations complémen
 - le versement d’une subvention de 2 000 k€ correspondant à la contribution du ministère au remboursement d’une partie de l’avance accordée par l’Agence France Trésor pour le rachat de la salle Pleyel en 2009 (ce montant apparaît dans le tableau de financement abrégé et vient s’ajouter aux 4 352 k€ de remboursement versé par le ministère fin 2015 et imputé en 2016 dans les comptes de l’opérateur).
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -7976,7 +7773,6 @@ Le résultat positif constaté en 2016 découle d’une fréquentation exception
 Par ailleurs, la levée partielle du gel sur la subvention de fonctionnement de 1 M€ TTC (soit 985 k€ HT) a permis de ramener les SACD Cité et Philharmonie quasiment à l’équilibre en couvrant les dépenses de sécurité s’élevant au total à 963 k€ sur 2016 et liées au plan Vigipirate. La bonne fréquentation et à la maîtrise des charges en fin de gestion ont fini d’apurer les déficits restant sur ces deux SACD.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 209 -->
 
 Le résultat bénéficiaire de l’exécution 2016 débouche sur une CAF de 3,1 M€ (contre 3,8 M€ au CF 2015) et un prélèvement sur fonds de roulement de 3 M€ lié exclusivement au règlement des derniers marchés de construction. Dans ce contexte, le FDR net comptable au 31 décembre 2016 s’établit à 14,34 M€ (contre 17,3 M€ en 2015) permettant le remboursement de l’annuité 2016 de l’avance AFT pour le rachat de la salle Pleyel. Retraité des provisions, cautions des locataires et reprogrammations d’investissements sur l’exercice suivant, le FDR s’élève à 3,57 M€, soit 17 jours de fonctionnement.
 
@@ -8011,7 +7807,6 @@ Pour Pleyel : - 2,7 M€ de recettes liées aux loyers perçus et 0,8 M€ de ch
 -1,1 M€ de recettes de mécénat.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -8053,7 +7848,6 @@ En raison du caractère complexe des opérations de bascule des systèmes d'info
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 211 -->
 
 <!-- tableau id=p211-t125 pages=211 -->
 - **Unité** : (en milliers d’euros)
@@ -8113,7 +7907,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 13 218
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p212-t148 pages=212 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -8144,7 +7937,6 @@ En 2016, le CNAP a soutenu les artistes et les professionnels via des acquisitio
 Le directeur du CNAP, Yves Robert, dispose d’une lettre de mission qui lui a été adressée par la ministre de la Culture et de la Communication en juillet 2015. Le schéma pluriannuel de stratégie immobilière (SPSI) a été présenté au CA de mars 2015. Il a vocation à être renouvelé dans le cadre de la démarche transversale pilotée par la DIE. Le contrat de performance de l’établissement a été adopté en conseil d’administration d’avril 2014 et couvre la période 2014-2016.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 213 -->
 
 <!-- tableau id=p213-t157 pages=213 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -8192,7 +7984,6 @@ En titre 3, l’écart de 3 ETPT entre la LFI et l’exécution 2016 est dû not
 En titre 2, l’écart de 2 ETPT entre la LFI et l’exécution 2016, s’explique par de la vacance.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 ### CNV - Centre national de la chanson, des variétés et du jazz
 
@@ -8229,7 +8020,6 @@ Enfin, le schéma pluriannuel de stratégie immobilière (SPSI) a vocation à ê
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 215 -->
 
 L’écart entre le niveau de subvention prévu en LFI 2016 et l’exécution s’explique par les versements suivants : En fonctionnement :
 
@@ -8256,7 +8046,6 @@ L’écart entre le niveau de subvention prévu en LFI 2016 et l’exécution s�
 L'écart entre exécution 2015 et la prévision 2016 se justifie par un relèvement, acté en LFI 2016, du plafond d’emploi du CNV de 2 ETPT supplémentaires dédiés aux fonctions administratives de l’établissement. L'écart entre la prévision 2016 et l’exécution 2016 s'explique, en partie, par l’octroi en cours d’exercice, à titre exceptionnel pour l’année 2016, de 2 ETPT supplémentaires destinés à la gestion du Fonds d’urgence pour le spectacle vivant. Les emplois aidés correspondent à deux emplois d’avenir employés au service de perception de la taxe fiscale depuis janvier 2014. Un autre emploi d’avenir embauché en 2015 est dédié au service d’accueil de l’établissement. Enfin, le quatrième emploi aidé intégré fin 2016 est un contrat d’apprentissage affecté au service comptable. Au total, ces quatre emplois représentent 3 ETPT en 2016.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 ### Comédie Française
 
@@ -8288,7 +8077,6 @@ L’écart entre le niveau de subvention prévu en LFI 2016 et l’exécution s�
 - la levée partielle de la mise en réserve à hauteur de 381 k€.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 217 -->
 
 Par ailleurs la Comédie-Française a bénéficié d’une subvention exceptionnelle, d’un montant de 26 k€ en CP, versée par le programme 224 « Transmission des savoirs et démocratisation de la culture ». En investissement :
 
@@ -8341,7 +8129,6 @@ Au niveau du compte de résultat, les charges totales se sont élevées à 38 22
 - les produits liés au mécénat et aux partenariats supérieurs de 577 k€ ;
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 - des charges de fonctionnement moindres à hauteur de 934 k€ ;
 
@@ -8398,7 +8185,6 @@ En comptabilité budgétaire, les dépenses du théâtre en ordre de marche (31 
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 219 -->
 
 <!-- tableau id=p219-t125 pages=219 -->
 - **Unité** : (en milliers d’euros)
@@ -8458,7 +8244,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 914
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p220-t148 pages=220 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -8491,7 +8276,6 @@ Concernant la politique achats, plusieurs contrats avec les prestataires ont ét
 Le schéma pluriannuel de stratégie immobilière (SPSI) a vocation à être renouvelé dans le cadre de la démarche transversale pilotée par la DIE.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 221 -->
 
 <!-- tableau id=p221-t157 pages=221 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -8531,7 +8315,6 @@ Face aux difficultés économiques, l’Ensemble intercontemporain a réduit son
 La fréquentation payante et gratuite des manifestations culturelles s’est élevée en 2016 à plus de 428 000 spectateurs. L’année 2016 a été marquée par la mise en place d’un axe de programmation Enfance/Jeunesse consacré au jeune public ainsi que par l’inauguration, le 21 mai, dans le Pavillon Paul Delouvrier, d’un nouvel espace intitulé « Little Villette » ou sont désormais organisés des ateliers, des spectacles et des activés gratuites pour les enfants et les familles. En 2016, la Villette a inauguré un nouveau festival pluridisciplinaire « 100 % », investissant, du 22 mars au 17 avril, l’ensemble des bâtiments du Parc (Grande Halle, Folies, Espace WIP) mais aussi le plein air et l’espace chapiteaux. Ce nouveau festival a conjugué spectacles, installations, concerts, ateliers, parcours et rencontres en invitant les spectateurs à découvrir la diversité des artistes soutenus tout au long de l’année dans le cadre des résidences et voir le meilleur de la création actuelle sur la scène internationale. Enfin, dans le cadre de l’euro 2016 en France, l’EPPGHV a organisé de nombreux évènements festifs et fédérateurs tels que « Foot Foraine », nécessitant une reconfiguration des espaces, compte tenu des risques d’attentat.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -8575,7 +8358,6 @@ Didier Fusillier a été nommé Président de l’établissement public du parc 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 223 -->
 
 <!-- tableau id=p223-t130 pages=223 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -8632,7 +8414,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
@@ -8675,7 +8456,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 3 460 1 404
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 225 -->
 
 <!-- tableau id=p225-t150 pages=225 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8729,7 +8509,6 @@ L’exécution du plafond d’emplois est conforme à la prévision LFI et s’�
 L’écart entre l’exécution 2015 et 2016 (-1 ETPT) s’explique par le schéma d’emplois de l’opérateur adopté dans le cadre de la LFI 2016.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 ### Etablissement public Cité de la céramique - Sèvres et Limoges
 
@@ -8767,7 +8546,6 @@ Les trois axes du projet stratégique de la nouvelle Directrice s’articulent a
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 227 -->
 
 L’écart entre l’exécution et la prévision LFI 2016 s’explique par les mouvements suivants : En fonctionnement :
 
@@ -8820,7 +8598,6 @@ L’écart entre l’exécution et la prévision LFI 2016 s’explique par les m
 Le budget exécuté 2016 s'élève à 6 984 720 €, soit une augmentation de 9 % par rapport au budget exécuté 2015 (6 400 924 €) et au budget initial 2016 (6 408 729 €). La rationalisation des dépenses de fonctionnement initiée par l'établissement dans un contexte de forte contrainte budgétaire a été reconduite et accrue en 2016. Le résultat s’élève à 978 036 €.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 Il dégage une capacité d'autofinancement de 1 041 033 €. Après prise en compte de cet abondement, le fonds de roulement de l'établissement s'établit au 31 décembre 2016 à 3 866 549 €. Les principales ressources propres décaissables de l’établissement se décomposent ainsi :
 
@@ -8875,7 +8652,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 229 -->
 
 <!-- tableau id=p229-t125 pages=229 -->
 - **Unité** : (en milliers d’euros)
@@ -8937,7 +8713,6 @@ En crédits de paiements (CP), les dépenses d'investissement s’élèvent à 3
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p230-t174 pages=230 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -8974,7 +8749,6 @@ Dans le contexte de cette fermeture, aucune production lyrique n'a été présen
 Afin d’accompagner les agents durant cette période de fermeture, un accord-cadre relatif à la préservation de l’emploi du personnel permanent a été conclu entre la direction et les partenaires sociaux. Cet accord a permis, d’une part de mobiliser une partie des équipes sur le suivi des travaux, la préparation de la saison de réouverture, les tournées et les événements prévus durant la fermeture et d’autre part d’organiser des mises à disposition auprès d’autres établissements culturels ou de faire monter en compétences les personnels de l’établissement grâce à des formations longues.
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 231 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -9034,7 +8808,6 @@ L’écart entre le niveau de subvention prévu en LFI 2016 et l’exécution s�
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p232-t138 pages=232 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -9085,7 +8858,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 233 -->
 
 <!-- tableau id=p233-t175 pages=233 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -9143,7 +8915,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 452
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p234-t126 pages=234 -->
 - **Unité** : (en milliers d’euros)
@@ -9188,7 +8959,6 @@ Plus de 820 000 spectateurs sont venus assister aux représentations de l’Opé
 L’année 2016 reflète également les premiers effets des orientations inscrites dans le contrat d’objectifs et de performance, signé en juin 2016, notamment en ce qui concerne le projet artistique, le développement du numérique, la préparation des nouvelles générations d’artistes et des spectateurs, la prévention des risques et l’amélioration de la sécurité.
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 235 -->
 
 Il s’agit aussi d’une année marquée par les conséquences des attentats de janvier et novembre 2015, ainsi que de juillet 2016, et des mouvements sociaux du printemps sur le projet de loi travail. Ces évènements ont fortement marqué l’activité de l’établissement : baisse de la fréquentation notamment sur les visites du Palais Garnier, annulations de spectacles, dépenses supplémentaires pour la sécurisation des lieux, etc.
 
@@ -9236,7 +9006,6 @@ L’écart entre le niveau de subvention prévu en LFI 2016 et l’exécution s�
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p236-t130 pages=236 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -9281,7 +9050,6 @@ Dans ce contexte, le FDR net comptable au 31 décembre 2016 s’établit à 39,9
 À noter qu’en dépit de ces éléments, le solde budgétaire de l’OnP est positif (+8 M€) du fait de la régularisation de la comptabilisation des recettes de billetterie en mode GBCP (inscription de la recette en année n, rattachée au spectacle qu’elle finance).
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 237 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -9348,7 +9116,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 6 689
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p238-t150 pages=238 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9402,7 +9169,6 @@ Au cours de la gestion 2016, une correction technique de -136 ETPT est intervenu
 Cependant, au dernier trimestre de l’année 2016, il est apparu que l’établissement ne serait pas en mesure de respecter ce plafond d’emplois. Un plan d’action ainsi qu’un contrôle renforcé sur les emplois ont été mis en place afin de permettre un respect du plafond en 2017. Compte tenu du dépassement identifié en gestion 2016, le plafond d’emplois de l’établissement a dû être relevé de +24 ETPT, gagés sur d’autres établissements.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 239 -->
 
 ### Orchestre de Paris
 
@@ -9431,7 +9197,6 @@ Bruno Hamard est Directeur général de l’Orchestre de Paris depuis le 1 er ja
 En exécution, le niveau de subvention pour charges de service public est conforme à celui inscrit en LFI 2016, du fait de la levée totale de la mise en réserve à hauteur de 132 k€.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p240-t148 pages=240 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -9460,7 +9225,6 @@ Par décret du Président de la République en date du 4 juillet 2016, Didier De
 Le contrat de performance, conclu entre le ministère de la Culture et de la Communication et l'établissement et fixant les objectifs pour les années 2013 à 2015 a été prolongé par un avenant pour l’année 2016. Un nouveau contrat est en cours d’élaboration pour la période 2017-2019. L’état d’avancement des procédures relatives au contrôle interne est présenté annuellement au conseil d’administration à l’occasion de l’approbation du compte financier (dernière communication lors de la séance du 16 mars 2016). Le schéma pluriannuel de stratégie immobilière (SPSI) a vocation à être renouvelé dans le cadre de la démarche transversale pilotée par la DIE.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 241 -->
 
 <!-- tableau id=p241-t157 pages=241 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -9500,7 +9264,6 @@ L’écart entre le niveau de subvention prévu en LFI 2016 et celui qui a été
 Entre 2015 et 2016, trois postes ont été créés : un responsable de maintenance, un régisseur audiovisuel et une personne en charge du mécénat. L'écart entre la prévision 2016 et l’exécution 2016 s'explique en partie par le départ de l’artiste en résidence permanente, par l’abandon d’un projet de poste d’agent comptable mutualisé ainsi que par la vacance sur plusieurs postes. Le contexte de fermeture de la salle Gémier, qui a entrainé une diminution de l’activité du théâtre, explique la non-saturation du plafond constatée au cours des dernières années. Les emplois hors plafond correspondent à deux contrats de professionnalisation.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 ### Théâtre national de la Colline
 
@@ -9540,7 +9303,6 @@ L’écart entre le niveau de subvention prévu en LFI 2016 et celui qui a été
 - une levée partielle de la mise en réserve à hauteur de 154 k€.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 243 -->
 
 Par ailleurs, le Théâtre national de la Colline a bénéficié d’une subvention exceptionnelle, d’un montant de 26 k€, versée en cours de gestion par le programme 224 « Transmission des savoirs et démocratisation de la culture » (cat. 31).
 
@@ -9585,7 +9347,6 @@ La marge de financement de l’activité artistique, qui connaît une érosion c
 Par décret du Président de la République en date du 13 janvier 2016, Stéphane Braunschweig a été nommé directeur du Théâtre national de l'Odéon à compter du 15 janvier 2016. Il dispose d’une lettre de mission qui lui a été adressée par la ministre de la Culture et de la Communication le 10 janvier 2017.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 Le contrat de performance 2017-2020 de l’établissement est finalisé. Il a été présenté au premier conseil d’administration de l’année 2017.
 
@@ -9637,7 +9398,6 @@ L’écart entre le niveau de subvention prévu en LFI 2016 et l’exécution d�
 En matière d’emploi, l’exécution du plafond a été conforme aux prévisions LFI 2016, soit 131 ETPT.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 131 Création 245 -->
 
 ### TNS - Théâtre national de Strasbourg
 
@@ -9687,7 +9447,6 @@ L’écart entre le niveau de subvention prévu en LFI 2016 et l’exécution d�
 - la levée totale de la mise en réserve à hauteur de 310 k€.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Création Programme n° 131 OPÉRATEURS PLR 2016 -->
 
 Le Théâtre national de Strasbourg a par ailleurs bénéficié de subventions exceptionnelles attribuées par le programme 224 « Transmission des savoirs et démocratisation de la culture » :
 
@@ -9720,7 +9479,6 @@ Le Théâtre national de Strasbourg a par ailleurs bénéficié de subventions e
 L'écart entre la prévision LFI 2016 et l’exécution des emplois (1 ETPT) s'explique par de la vacance frictionnelle.
 
 <!-- p. 247 -->
-<!-- entete-page: PROGRAMME 224 -->
 
 # Transmission des savoirs et démocratisation de la culture
 
@@ -9737,7 +9495,6 @@ L'écart entre la prévision LFI 2016 et l’exécution des emplois (1 ETPT) s'e
 <!-- /sommaire -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -9756,28 +9513,24 @@ Le programme n° 224 « Transmission des savoirs et démocratisation de la cultu
 En 2016, le ministère de la Culture et de la Communication a poursuivi ses efforts en matière de structuration de l’enseignement supérieur Culture (ESC) qui regroupe près de 37 000 étudiants dans les secteurs de l’architecture, du patrimoine, des arts plastiques, du spectacle vivant, du cinéma et de l’audiovisuel. Les établissements d’ESC sont tous, quelle que soit leur situation statutaire, sous le contrôle pédagogique de l’État et délivrent des diplômes nationaux créés par le ministère et déjà très largement intégrés dans le schéma Licence, Master, Doctorat (LMD). Cette intégration dans le LMD est quasiment réalisée dans le grade de Master et en cours d’approfondissement dans les grades de Licence et de Doctorat. Ce dernier grade est déjà proposé dans les écoles nationales supérieures d’architecture, tandis qu’il est en cours d’élaboration dans le domaine du patrimoine. Le ministère s’emploie également, dans le domaine de la création artistique, à accompagner les établissements concernés dans la finalisation des programmes doctoraux de création. En 2016, la coopération des écoles de l’enseignement supérieur Culture avec les universités a été poursuivie et encouragée par le ministère, qui a notamment soutenu le développement de partenariats avec les acteurs de la formation et de la recherche. La performance de l’enseignement supérieur Culture est attestée par l’enquête annuelle d’insertion professionnelle des diplômés Culture, qui indique que, trois ans après leur diplôme, près de 86,8 % des diplômés en 2013 ont une activité professionnelle, dont 78,3 % dans le champ du diplôme. L’attractivité de l’ESC passe notamment par des mesures de modernisation de la gouvernance des établissements, en particulier la refonte du statut des écoles nationales supérieures d’architecture. La loi n°2016-925 du 7 juillet 2016 relative à la liberté de la création, à l’architecture et au patrimoine (LCAP) procède ainsi à la modernisation et au renforcement des missions des écoles de la création artistique et d’architecture, via notamment la création du Conseil national de l’enseignement supérieur et de la recherche artistiques et culturelle (CNESERAC). Instance consultative constituant un « Parlement » des écoles et structures de recherche relevant du ministère de la Culture et de la Communication, le CNSESERAC sera également un lieu d’échange et de dialogue avec les professionnels et les acteurs de la formation et de la recherche, ainsi qu’une instance opérationnelle instruisant les questions sectorielles. La mise en œuvre des mesures issues des Assises de la Jeune Création organisées en 2015 s’est poursuivie en 2016 via notamment le développement des classes préparatoires publiques pour l’ESC ou l’appel à projets « Soutien à la professionnalisation et à la création d’activités » qui vise à favoriser l’insertion des jeunes diplômés. En matière de diversité, on peut citer la mise en place par la loi LCAP d’un système d’agrément des classes préparatoires publiques en arts plastiques et en spectacle vivant et l’octroi à leurs élèves du statut d’étudiant, incluant le volet sécurité sociale étudiante.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture RAPPORT ANNUEL DE PERFORMANCES Programme n° 224 249 -->
 
 ### DEMOCRATISATION CULTURELLE ET ACCES A LA CULTURE
 
 En matière de démocratisation culturelle et d’accès à la culture, la politique du ministère de la Culture et de la Communication se décline sous différentes formes. Dans le cadre de la priorité gouvernementale accordée à la jeunesse, le plan national pour l’éducation artistique et culturelle (EAC), formalisé par la circulaire du 3 mai 2013 des ministères chargés de la Culture et de l’Éducation nationale, vise notamment à permettre la mise en place de parcours d’EAC sur l’ensemble du territoire. En 2016, les crédits alloués à l’EAC ont exercé un effet de levier et ont ainsi permis d’intensifier la dynamique des conventionnements avec les collectivités territoriales (plus de 350 conventions sur tous les territoires). Les moyens supplémentaires ont notamment été destinés  aux actions en faveur de l’égalité et de la citoyenneté dont les jeunes ont été les premiers bénéficiaires. C’est dans cette dynamique interministérielle et multipartite que s’inscrit la Charte de l’EAC élaborée par le Haut Conseil de l’Éducation Artistique et Culturelle et présentée le 8 juillet 2016 par les ministres en charge de la Culture et de l’Éducation nationale. Il s’agit d’une politique inclusive à destination de tous les jeunes et sur tous les territoires qui s’est notamment traduite par le lancement du dispositif conjoint « Création en cours », permettant à 100 jeunes artistes d’aller à la rencontre des élèves dans 100 écoles sur tout le territoire. Au niveau national, le ministère a poursuivi son soutien à l’enseignement en histoire des arts, en améliorant les fonctionnalités de son portail www.histoiredesarts.culture.fr, qui met à disposition des élèves, parents d’élèves et enseignants 5 000 ressources pédagogiques. Le ministère a également élargi le champ de son action à l’éducation aux médias et à l’information, en partenariat avec le ministère de l’Éducation nationale d’une part et le ministère de la Justice d’autre part, en mettant en place des programmes à destination des jeunes sous protection judiciaire. De plus, un nouveau dispositif national « Journalistes en résidences » a été lancé en 2016 permettant de soutenir l’intervention de 48 journalistes notamment dans les quartiers de la politique de la ville ou les zones rurales isolées. Concernant le développement culturel dans les territoires prioritaires, les conventions de développement culturel à destination des territoires ruraux et périurbains ont perduré en 2016. Leur objectif est de rendre plus cohérentes et plus visibles les actions communes du ministère et des collectivités en ciblant les territoires déficitaires en termes d’équipements culturels et de valoriser la culture comme levier de développement. Dans le cadre de la politique de la ville, la convention signée le 5 mars 2014 entre les ministères en charge de la Ville et de la Culture signée, prolongée par une instruction du 21 mai 2015, a permis de développer des volets culturels dans l’ensemble des contrats de ville. Une attention particulière a été donnée à la jeunesse. Dans un souci de redynamisation de la politique interministérielle du tourisme culturel et de mise en réseau des professionnels, le ministère a organisé le 16 décembre 2016 les premières rencontres du tourisme culturel, en présence des ministres en charge de la Culture et de la promotion du Tourisme. De plus, une convention de partenariat a été signée entre le ministère et l’Union nationale des associations de tourisme et de plein air (UNAT) visant à développer la dimension culturelle du tourisme social et solidaire. Le ministère poursuit également son action de démocratisation culturelle dans le domaine des politiques interministérielles et partenariales telles que le handicap, la santé et la justice. Les Rencontres Scène Jeunesse destinées aux mineurs concernés par la protection judiciaire de la jeunesse (PJJ) se sont ainsi tenues en juin 2016. Le ministère a également mené, en lien avec les services du ministère de la Justice, le renouvellement de la convention avec l’école nationale de l’administration pénitentiaire dans un objectif de formation à la méthodologie de projets culturels pour les futurs professionnels de la justice (surveillants, directeurs de prison), mais aussi afin de faciliter l’accès des élèves de l'école à l'offre artistique et culturelle de proximité. Parties prenantes de cette dynamique, plusieurs opérateurs culturels tels que le Palais de Tokyo, Versailles, le Louvre, le Centre Pompidou et la Réunion des Musées Nationaux-Grand Palais ont signé des conventions avec les services du ministère de la Justice pour développer l’accès à la culture des personnes sous main de justice. La Commission nationale Culture et Handicap s’est tenue le 27 janvier 2016 et a été l’occasion de dresser un état des lieux de la  mise en œuvre de la loi de 2005 sur l’accessibilité dans le domaine culturel tant au niveau du bâti que de l’offre et des contenus. De nouveaux outils ont été réalisés par le ministère à destination des professionnels de la culture, parmi lesquels un baromètre d'accessibilité aux sites internet des établissements publics Culture et un guide pratique consacré aux expositions et parcours de visite accessibles. En 2016, l’ensemble des conventions pluriannuelles d’objectifs avec les 11 fédérations d’éducation populaire et les 8 associations nationales de solidarité ont été renouvelées, permettant d’y introduire de nouvelles orientations prioritaires : jeunesse, éducation aux médias, numérique, etc. La première charte Culture-Gens du voyage a également été signée le 22 septembre 2016 par la ministre et les huit associations représentatives des gens du voyage, tziganes et cirques de tradition familiale. En lien avec certains grands établissements, le ministère développe des enquêtes relatives à l’évolution des pratiques culturelles des Français (fréquentation, lecture, pratiques numériques, etc.) ou à l’étude des publics (publics « acquis », publics à conquérir). Ainsi, le département des études, de la prospective et des statistiques (DEPS) a coordonné un travail éditorial consacré à la question des publics et du numérique. En 2016, le ministère a restructuré son organisation concernant le numérique, afin de mieux accompagner la transition numérique des politiques, des métiers et de l'action culturels. Il a poursuivi son soutien à la diffusion des ressources et données culturelles numériques, en priorisant les usages collaboratifs et leur réutilisation, notamment grâce au lancement de la plate-forme de mise à disposition des données publiques culturelles – open data (data.culturecommunication.gouv.fr). Par ailleurs, face aux destructions et aux menaces pesant sur le patrimoine du Proche-Orient, le ministère a mobilisé les outils et technologies numériques au service de la préservation et de la diffusion du patrimoine au plus grand nombre, à travers le site www.patrimoineprocheorient.fr. Le ministère a également développé une politique volontariste de soutien à l’innovation numérique, en tissant de nouveaux liens avec les acteurs du numérique, dans le secteur de l’économie numérique comme dans celui de la recherche et développement (R&D). Plusieurs expérimentations ont été conduites en 2016 et le succès rencontré par l’appel à projets Services numériques innovants, refondu en 2016, a permis d’identifier des projets inédits, qui seront testés dans un dialogue constructif avec des institutions culturelles. Au niveau territorial, les DRAC ont poursuivi leur soutien à l’émergence et au développement de pratiques innovantes et numériques, à travers le financement de lieux ressources sur le numérique, de résidences et projets de création artistique numérique et de manifestations d'art numérique.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ### POLITIQUE INTERNATIONALE
 
 Au plan européen et international, le ministère a poursuivi son action en faveur de l’accueil des cultures étrangères en France, de la valorisation de la culture française et de ses savoir-faire à l’étranger et de la nécessaire reconnaissance de la spécificité culturelle dans les politiques publiques. L'année 2016 a ainsi été marquée par la fin de la saison croisée France – Corée et par le lancement de la saison croisée France – Colombie en décembre 2016. Le ministère s’est fortement investi tant  sur les contenus que sur financement des divers événements à venir : la Foire du livre de Francfort 2017 pour laquelle la France est invitée d’honneur (saison française en Allemagne en marge de la Foire du livre), la saison croisée France-Israël qui se déroulera en 2018, ainsi la saison croisée France-Roumanie en 2019, qui se déroulera parallèlement au centenaire de la fondation de la Roumanie moderne et à la Présidence roumaine de l’Union européenne. En 2016, près de deux cents professionnels étrangers, venant de plus de 40 pays, ont bénéficié des programmes d’accueil du ministère (« Courants du monde », « Séjours culture », « Odyssées », etc.). Le nombre croissant de candidatures  témoigne de la pertinence des programmes du ministère au regard des attentes des partenaires étrangers. Le jumelage entre les ministères français et tunisien de la Culture, dans le cadre d’un appel d’offres de l’UE constitue le premier pas d’une démarche de développement de l’offre d’expertise à l’international. Ce jumelage, doté par l’Union européenne d'un million d'euros pour assurer principalement le financement de plus de 500 jours d'expertise, sera une première expérience pour le ministère et servira à capitaliser pour des projets futurs. Le ministère diffuse également son expertise à l’international via les « Rencontres Malraux », rencontres d’experts du ministère ou des établissements autour d'une thématique spécifique de politique culturelle. En 2016, deux rencontres ont été organisées : la première à Taïwan sur la question de la gestion des structures culturelles et la seconde en Argentine sur le thème du musée au XXIe siècle. La situation au Proche et au Moyen-Orient continue de mobiliser fortement le ministère de la Culture, au travers de plusieurs initiatives. Le soutien spécial à destination des artistes réfugiés a ainsi été prolongé via plusieurs associations. Ce soutien est venu compléter l’action du Président de la République menée en faveur du patrimoine en danger dans les zones de conflit. La conférence internationale d’Abou Dabi les 2 et 3 décembre 2016, organisée en partenariat avec les Émirats Arabes Unis, a contribué à sensibiliser et à mobiliser la communauté internationale sur la question du patrimoine en péril et a abouti au lancement d’un fonds international de sauvegarde du patrimoine en péril. Au niveau européen également, le ministère se positionne pour une meilleure prise en compte de la culture et pour le plein respect de la diversité culturelle dans toutes les politiques de l’Union européenne. En mobilisant ses principaux partenaires européens, il œuvre pour peser sur les orientations communautaires en faveur d’un droit d’auteur respectueux de la création et rémunérateur pour les créateurs, d’un juste financement de la culture à l’ère du numérique et d’un soutien aux industries culturelles du XXI e siècle. Ces principes directeurs ont notamment été défendus à l’occasion de la révision de la directive sur les services de médias audiovisuels et de la réforme de la TVA sur les biens culturels. Le ministère a aussi contribué à élaborer la position de la France en matière de lutte contre le trafic des biens culturels. Une initiative conjointe menée avec l’Allemagne et l’Italie a ainsi débouché sur l’annonce par la Commission, le 2 février 2016, d’une proposition législative visant à lutter contre le commerce illicite de biens culturels. Le ministère a par ailleurs poursuivi ses efforts au sein de l’UNESCO, notamment en faveur de la réaffirmation des principes de la convention du 20 octobre 2015 relative à la promotion et à la protection de la diversité des expressions culturelles (reconnaissance de la double nature des biens culturels, droit des États à mener des politiques de soutien à la culture, soutien aux artistes). Un travail approfondi a été mené sur la directive opérationnelle pour la mise en œuvre de la convention à l'ère numérique, qui a été approuvée lors de la X e session ordinaire du comité intergouvernemental des 12-15 décembre 2016. Enfin, en se voyant confier la co-tutelle sur l'Institut français, aux côtés du ministère des affaires étrangères et du développement international par la loi LCAP, le ministère assurera une présence plus forte dans la gouvernance de l'établissement.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture RAPPORT ANNUEL DE PERFORMANCES Programme n° 224 251 -->
 
 ### OPTIMISATION DES MOYENS DE FONCTIONNEMENT
 
 En 2016, le ministère de la Culture et de la Communication a poursuivi ses efforts en matière de rationalisation de ses moyens et d’amélioration de l’efficience de ses fonctions de soutien. En matière de systèmes d’information, 2016 a vu le démarrage du nouveau schéma directeur triennal. Sont à noter le démarrage opérationnel de l’offre interministérielle de gestion RH « RenoiRH », le lancement de la rationalisation du site Internet du ministère et du projet de collecte des informations de billetterie des spectacles vivants prévu par la loi LCAP.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Transmission des savoirs et démocratisation de la culture Programme n° 224 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 Le plan d’accompagnement informatique dans le cadre de la réforme territoriale a été mené à son terme, conduisant notamment à l’ouverture des ressources partagées inter-sites, au déploiement de 45 postes nomades, à la création de 12 nouvelles salles de visioconférence et au démarrage de projets de gestion électronique de courriers. Le ministère a continué à participer aux travaux interministériels pilotés par la Direction interministérielle du numérique et du système d’information et de communication de l’État (DINSIC) et a initié les travaux d’harmonisation dans le cadre de l’administration territoriale de l’État au niveau régional. C’est dans ce cadre que le projet Elise (regroupement des serveurs informatiques en administration centrale et déménagement vers le site des Douanes situé à Osny) a été lancé. Le ministère contribue également, avec les ministères des Affaires étrangères et de la Défense, au programme interministériel VITAM, visant au développement et à la mise en place de plateformes d'archivage électronique définitif. En termes de modernisation, le ministère a également continué à œuvrer activement aux travaux interministériels pilotés par le Secrétariat Général de la Modernisation de l’Action Publique (SGMAP). Il a ainsi terminé l’évaluation du dispositif de licence d’entrepreneur de spectacles vivants ainsi que celle de la politique publique de démocratisation culturelle. Parallèlement, il a procédé à des mesures de simplification en direction des usagers dans les domaines du patrimoine, du spectacle vivant, de la presse et du cinéma. En matière immobilière, le schéma pluriannuel de stratégie immobilière (SPSI) 2015-2019 pour l’administration centrale du ministère a été finalisé fin 2015. Il s’agit d’un projet ambitieux destiné à réunir les services de l’administration centrale dans trois bâtiments emblématiques du ministère. Parmi les différents scénarios qui lui ont été présentés, le Conseil immobilier de l’État a retenu le projet qui, en maintenant les services de l’administration centrale proches les uns des autres, permet d’assurer un bon accomplissement des missions tout en valorisant le patrimoine immobilier exceptionnel du ministère. Le financement de cette opération est estimé à 32,57 M€. Les années 2016 et 2017 sont consacrées aux études tandis que la mise en œuvre opérationnelle se déroulera en 2018 et 2019.
 
@@ -9798,7 +9551,6 @@ En 2016, le ministère de la Culture et de la Communication a été fortement mo
 - à inciter ses établissements d'enseignement supérieur à développer des partenariats avec les universités, notamment via la participation aux regroupements territoriaux.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture RAPPORT ANNUEL DE PERFORMANCES Programme n° 224 253 -->
 
 En matière de culture à l’université, le ministère s’attachera à développer en 2017 les actions interministérielles prévues dans la cadre de la Convention « Université, lieu de culture », conclue entre le ministère de la Culture et de la Communication, le ministère de l’Enseignement supérieur et de la Recherche et la Conférence des présidents d’université. En matière d’accès à la culture et d’éducation artistique et culturelle, le ministère  :
 
@@ -9837,7 +9589,6 @@ En matière de culture à l’université, le ministère s’attachera à dével
 ### INDICATEUR 3.6 Indicateur transversal d'efficience de la fonction achats
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9871,7 +9622,6 @@ Le taux d’insertion dans le champ du diplôme est en légère baisse passant d
 Pour les diplômés (hors poursuite d’une formation), la situation se répartit comme suit : après 3 ans, 80,3 % occupent un emploi en rapport avec la formation reçue, 8,5 % occupent un emploi sans rapport avec la formation reçue, 10,7 % sont en recherche d’emploi et 2,4 % sont dans une autre situation (retraite, parents au foyer, année sabbatique, création d’activité, etc.).
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 255 -->
 
 Le taux d’insertion dans le champ de l’architecture est en légère baisse, passant de 85,7 % en 2015 à 83,9 % en 2016. Ce taux d’insertion professionnelle demeure relativement élevé compte tenu de la dégradation du marché de l’emploi dans le secteur de la construction constatée depuis 2011. Le secteur de la construction constitue le principal recruteur des diplômés en architecture qui représentent près de la moitié des diplômés interrogés (47 %). Malgré la légère baisse observée par rapport à l’année précédente, ces résultats confirment l’amélioration en tendance dans ce champ d’activité culturelle. Par ailleurs, le taux de recherche d’emploi est en baisse par rapport à 2015 (8,5 % en 2016 contre 10,8 % en 2015).Ces résultats confirment néanmoins l’amélioration globale amorcée dans ce champ culturel depuis 2015. Ainsi, si le taux d’insertion professionnelle dans le champ est en légère baisse, le taux de recherche d’emploi diminue significativement par rapport à 2015 (8,5 % en 2016 contre 10,8 % en  2015).
 
@@ -9900,7 +9650,6 @@ Il est à noter que la comparaison entre 2015 et 2016 doit être relativisée co
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Commentaires techniques
 
@@ -9940,7 +9689,6 @@ Commentaires techniques
 Périmètre : établissements publics d’enseignement supérieur du programme 224 Mode de calcul : 1ère ligne : le nombre d’établissements d’enseignement supérieur en conformité avec la loi de 2005 relative à l’accessibilité des personnes en situation de handicap (PMR, handicap auditif, visuel…) est rapporté au nombre total d’établissements d’enseignement supérieur dépendant du programme 224. Cet indicateur a été revu en cohérence avec les agendas d’accessibilité programmée à 3,6 et 9 ans.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 257 -->
 
 2ème ligne : le nombre d’établissements d’enseignement supérieur en conformité avec la loi de 1975 sur les personnes à mobilité réduite (PMR) est rapporté au nombre total d’établissements d’enseignement supérieur dépendant du programme 224. Cette conformité dépend de la date de rénovation des écoles, les écoles ayant été rénovées après l’entrée en vigueur de la loi ont ainsi été mises en conformité. Ce chiffre est donné pour information et n’est donc pas assorti de prévision.
 
@@ -9969,7 +9717,6 @@ En termes d’accessibilité, le ministère poursuit ses efforts à destination 
 En 2015, les diagnostics et bilans menés par le secrétariat général du ministère et l’opérateur du patrimoine et des projets immobiliers de la culture (OPPIC) dans le cadre des agendas d’accessibilité programmée (Ad’AP) ont fait apparaître qu’un certain nombre de travaux doivent être réalisés afin d'obtenir une attestation de conformité aux dispositions de la loi de 2005. Ces études ont révélé qu’un certain nombre d’établissements considérés auparavant comme accessibles doivent engager de menus travaux de mise en conformité, réduisant ainsi la part d’établissements considérés comme accessibles aux personnes en situation de handicap. En 2016, une partie de ces travaux a pu être réalisée (principalement des travaux d’aménagement, de rénovation ou de mise à jour d’équipement) ce qui explique l’amélioration de l’indicateur d’accessibilité.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Par ailleurs, les diagnostics réalisés ont également abouti à la production d’études de maîtrise d’œuvre. Des travaux, parfois conséquents, sont nécessaires dans plusieurs écoles pour respecter les exigences de la loi de 2005. On peut citer à ce titre : l’école nationale supérieure des beaux-arts (ENSBA), le conservatoire national supérieur de musique et de danse de Lyon (CNSMDL), le conservatoire national supérieur de musique et de danse de Paris (CNSMDP), etc. Les Agendas d’accessibilité programmée (Ad’AP) fixés en 2015 permettent de remettre en perspective les moyens disponibles et les travaux à mener, notamment la prise en compte du fait que certains de ces établissements sont situés dans des bâtiments classés monuments historiques (ENSBA, école nationale supérieure d’art de Bourges, etc.) ou dans des bâtiments anciens (plus de trente ans) et dont la mise en accessibilité implique des rénovations de fond (école nationale supérieure de Cergy, école d’architecture de Paris-La Villette, etc.).
 
@@ -10013,7 +9760,6 @@ NB : les effectifs sont affichés pour information et ne font pas l’objet de p
 Source des données : Service des ressources humaines
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 259 -->
 
 ### INDICATEUR 3.3 transversal Ratio d'efficience bureautique
 
@@ -10059,7 +9805,6 @@ Commentaires techniques
 Périmètre : bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 par rapport aux effectifs sous plafond d'emplois du ministère. Mode de calcul : (bénéficiaires de l'obligation d'emploi au 1er janvier de l’année écoulée + nombre d'unités déductibles) / effectif total x 100 Source des données : service des ressources humaines. NB : le résultat de cet indicateur est affiné au cours du 1er trimestre de chaque année pour transmission définitive fin mai au FIPHFP.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Transmission des savoirs et démocratisation de la culture Programme n° 224 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 3.6 transversal Indicateur transversal d'efficience de la fonction achats
 
@@ -10088,7 +9833,6 @@ Efficience de la fonction des ressources humaines (indicateur 3.2)
 En 2016, les effectifs gérés ont diminué, dans le prolongement de la tendance observée en 2014 et 2015. Sur les effectifs gérants, la poursuite des titularisations « Sauvadet » en 2017 permet d'envisager une légère décroissance du ratio sur la période. Au-delà de la cible du PAP en 2016 (2,30 %) et de la réalisation, le ratio prévisionnel pour la période 2017/2018 demeure à 2,40 %. Il est à noter que depuis le 1er janvier 2016, le ministère de la Culture et de la Communication dispose d'un nouvel outil (RenoiRH) dont le premier lot lié à la gestion administrative permet de suivre notamment les dossiers agents, la carrière, les emplois avant la mise en œuvre du prochain module relatif à la préparation de la paie, la gestion de la formation ou encore la dématérialisation de la gestion des évaluations. Le déploiement de ce nouveau système d’information et les opérations de reprise de données induites (qui se poursuivent en 2017) ainsi que la mise en œuvre de la réforme Sauvadet ont mobilisé, au SRH, plus de ressources que les années précédentes notamment en termes de vacations.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 224 261 -->
 
 Ratio d’efficience bureautique (indicateur 3.3) En 2016, contrairement aux années précédentes et conformément aux directives interministérielles de la DINSIC, le calcul prend en compte l’ensemble des dépenses bureautiques du ministère, y-compris les dépenses de télécommunication individuelles. Ces dépenses englobent les achats réalisés dans le cadre de l’uniformisation des outils bureautiques sur l’ensemble du ministère pour un montant de 1,8 M€ sur un parc de 6 200 postes, ce qui représente un investissement pour trois à six ans. L’écart avec les années précédentes s’explique également par l’extension du périmètre ayant permis de prendre en compte tous les services du ministère. A noter par ailleurs que dans le cadre de la réforme territoriale, des mesures d’accompagnement à la mobilité des agents ont été mises en œuvre avec notamment l’achat de 45 postes nomades et la création de 12 nouvelles salles de visioconférences.
 
@@ -10113,7 +9857,6 @@ En 2016, le nombre de marchés a été plus important qu’en 2015. L’accroiss
 Comme chaque année, la réalisation 2016 reste provisoire à cette date dans l’attente de la validation des mesures de gains sur les principaux marchés par la Direction des Achats de l’État.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -10160,7 +9903,6 @@ Comme chaque année, la réalisation 2016 reste provisoire à cette date dans l�
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transmission des savoirs et démocratisation de la culture Programme n° 224 263 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -10199,7 +9941,6 @@ Comme chaque année, la réalisation 2016 reste provisoire à cette date dans l�
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p264-t237 pages=264 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -10242,7 +9983,6 @@ Comme chaque année, la réalisation 2016 reste provisoire à cette date dans l�
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transmission des savoirs et démocratisation de la culture Programme n° 224 265 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -10290,7 +10030,6 @@ Comme chaque année, la réalisation 2016 reste provisoire à cette date dans l�
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p266-t150 pages=266 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -10346,7 +10085,6 @@ Comme chaque année, la réalisation 2016 reste provisoire à cette date dans l�
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transmission des savoirs et démocratisation de la culture Programme n° 224 267 -->
 
 <!-- tableau id=p267-t138 pages=267 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -10365,7 +10103,6 @@ Comme chaque année, la réalisation 2016 reste provisoire à cette date dans l�
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -10416,7 +10153,6 @@ L’amendement n°261 adopté par l’Assemblée nationale a procédé aux modif
 - Une minoration de crédits à hauteur de 12 754 € en AE=CP dont 12 010 € de crédits de titre 2 au titre du transfert de la gestion des fonds européens.
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 269 -->
 
 L’amendement n°II-9 adopté par l’Assemblée Nationale a procédé aux modifications de crédits suivantes :
 
@@ -10449,7 +10185,6 @@ Le décret n°2016-1300du 3 octobre 2016 a annulé 3 350 000 € AE=CP sur la r�
 Le décret n°2016-1652 du 2 décembre 2016 a procédé à l’annulation de 8 397 667 € en AE et 14 128 334 € en CP hors crédits de titre 2 sur la réserve de précaution du programme.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La loi n° 2016-1918 de finances rectificative du 29 décembre 2016 a ouvert 1 000 € en AE=CP sur les crédits hors titre 2 du programme 224 au titre de réimputation de réserve parlementaire.
 
@@ -10476,7 +10211,6 @@ Le décret n°2016-1652 du 2 décembre 2016 a procédé à l’ouverture sur le 
 Les arrêtés des 21 et 25 novembre 2016 en provenance du programme 551 « Provision relative aux rémunérations publiques » ouvrent 336 306 € en AE=CP sur les crédits de titre 2 du programme 224 (hors CAS « Pensions »). Ces crédits sont destinés à compenser le versement par le ministère de la Culture et de la Communication de l’indemnité PARRE (Prime d’accompagnement à la réorganisation régionale de l’État) destinée aux agents impactés par la loi NOTRE en raison de la fusion des régions.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 271 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -10495,7 +10229,6 @@ Le détail des fonds de concours et des attributions de produit rattachés en 20
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 En complément du tableau ci-dessus, les modalités d’utilisation de la réserve de précaution en gestion 2016 sont détaillées chronologiquement dans le tableau ci-dessous :
 
@@ -10535,7 +10268,6 @@ Le détail des transferts en gestion figurant en colonne (4)est présenté ci-de
 - le transfert entrant de 1 ETPT en provenance du programme 147 « Politique de la ville », au titre du remboursement de la mise à disposition d’un agent du ministère de la culture et de la communication en tant que délégué du préfet de Haute-Garonne pour les quartiers prioritaires.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 273 -->
 
 <!-- tableau id=p273-t150 pages=273 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -10583,7 +10315,6 @@ Les effectifs mis à disposition par le ministère de la culture et de la commun
 Sont comptabilisés dans la catégorie « autres » les agents affectés dans les services à compétence nationale (1764 ETPT / 1793 ETP), dans les archives départementales (253 ETPT / 259 ETP) et les bibliothèques municipales classées (91 ETPT / 95 ETP), à l’Institut national d’histoire de l’art (28 ETPT / 36 ETP), ainsi que les fonctionnaires stagiaires de l’Institut national du patrimoine (22 ETPT / 18 ETP) et du Centre national des hautes études de Chaillot (12 ETPT / 17 ETP).
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p274-t186 pages=274 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -10657,7 +10388,6 @@ Le ministère de la culture et de la communication n’a pas versé directement 
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 275 -->
 
 Partant d’une exécution 2015 de 461 534 195€, le socle d’exécution de l’année 2016 s’élevait à 467 842 737€ après débasage des dépenses non reconductibles et des recettes exceptionnelles de l’année 2015 :
 
@@ -10697,7 +10427,6 @@ L’économie relative à la suppression de l’IE CSG s’élève à 13 678 €
 Les coûts d’entrée et de sortie constatés sont supérieurs aux prévisions établies dans le cadre de la LFI 2016 pour la filière administrative et légèrement inférieurs pour les trois autres filières. Il s’avère en outre que la répartition des entrées et sorties par motif a été particulièrement différente de celle qui avait été anticipée pour la filière administrative. Or l’impact des différents types de flux n’est pas neutre en termes de coûts ; ainsi une arrivée par voie de détachement se fera en moyenne à un coût plus élevé qu’une entrée par concours.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p276-t135 pages=276 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -10747,7 +10476,6 @@ La ligne « autres » comprend les subventions aux associations du personnel, la
 Du fait de son recalibrage, le projet Subventions ne fait plus partie des grands projets Système d'information suivis spécifiquement par le ministère de la Culture et par la DINSIC et ne fait donc pas l'objet d'un développement dans le RAP.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 277 -->
 
 <!-- tableau id=p277-t130 pages=277 -->
 |  |  |
@@ -10798,7 +10526,6 @@ Le projet étant jusqu’en 2016 en phase de cadrage, les consommations de créd
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Depuis le lancement du projet, sa durée prévisionnelle a augmenté de 4 mois. Dans la mesure où les moyens humains doivent être maintenus jusqu'à l'achèvement du projet, les charges de titre 2 ont également été augmentées, avec une incidence directe sur le coût global.
 
@@ -10841,7 +10568,6 @@ En septembre 2016 l'outil a été livré par l’Institut de recherche et d’in
 Le coût du projet a été réduit par rapport à l’estimation initiale, à la fois sur le T2 et sur les coûts directs. Cela s’explique à la fois par le léger retard pris sur les développements et sur une optimisation des fonds alloués dans le cadre du PIA. La durée totale re-estimée du projet reste constante. Le projet portant sur une expérimentation, les gains quantitatifs n'ont pas été mesurés à ce stade.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 279 -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -10882,7 +10608,6 @@ En 2016, les crédits exécutés au titre des CPER 2015-2020 sur le programme 22
  Sur l’action 1, le ministère a lancé les travaux sur l’École nationale supérieure de la photographie (ENSP) d’Arles à hauteur de 5,92 M€ en CP au titre du CPER ainsi que ceux de l’École nationale supérieure des beaux-arts de Nantes Métropole (ENSBANM) pour 1,20 M€ en CP, et a poursuivi l’équipement du Fresnoy-Studio national des arts contemporains à Tourcoing pour 0,2 M€ en AE=CP. Par ailleurs, des études de programmation à hauteur de 0,002 M€ en AE=CP ont été financées au titre de la création d’un pôle d’enseignement supérieur de la musique à Aix-en-Provence (Institut d'enseignement Supérieur de la Musique) ;  Sur l’action 2, ont été financés le projet « Breizh creative » de constitution d’une plateforme numérique de production et de diffusion de contenus susceptibles d’alimenter la structuration d’une offre télévisuelle régionale (0,1 M€ en AE=CP), le développement d’Aquitaine cultures connectées (0,27 M€ en AE=CP) ainsi que le soutien à l’institut culturel basque (0,20 M€ en AE=CP).
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p280-t165 pages=280-282 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -11019,10 +10744,8 @@ En 2016, les crédits exécutés au titre des CPER 2015-2020 sur le programme 22
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 283 -->
 
 <!-- tableau id=p283-t161 pages=283 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -11058,7 +10781,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -11081,7 +10803,6 @@ Les restes à payer fin 2016 sur le programme 224 « Transmission des savoirs et
 - Sur les crédits déconcentrés, aux travaux du pôle culturel de Micheville (3,8 M€), de l’école supérieure des Beaux-Arts de Nantes Métropole (2,3 M€), de l’Institut international de la marionnette (2 M€), de la réhabilitation du Centre de formation professionnelle aux techniques du spectacle à Bagnolet (1,6 M€).
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 285 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -11110,7 +10831,6 @@ Les restes à payer fin 2016 sur le programme 224 « Transmission des savoirs et
 Ces dépenses qui n’étaient pas prévues en LFI se décomposent de la manière suivante :
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les crédits consommés au titre de la plateforme « jeune Création » ont permis de passer un marché d’assistance à maîtrise d’ouvrage pour la réalisation de l’expression du besoin du site internet « réseau social collaboratif de la jeune création ». Les divers marchés en lien avec l’enseignement supérieur Culture (ESC) correspondent principalement aux marchés Biblire et Six&Dix, concernant le système de gestion commun des ressources documentaires des ENSA. Il est à noter qu’en 2016, les frais de gestion du CNOUS (695 462 € en AE=CP) n’ont pas pu être versés en raison d’une difficulté technique liée à la convention entre le MCC et le CNOUS.
 
@@ -11127,7 +10847,6 @@ L’exécution des subventions pour charges de service public est supérieure à
 Les crédits destinés à la mise en œuvre de la loi dite « Sauvadet » prévus en LFI 2016 (1,70 M€) ont été bloqués en gestion pour assurer le financement d’éventuels surcoûts découlant des titularisations. Une partie de ces crédits a été transférée sur le titre 2 dans le cadre du schéma de fin de gestion pour couvrir les surcoûts supportés par le titre 2 à la suite des titularisations des agents. Il est à noter que les coûts liés à l’adhésion aux communautés d’universités et établissements ont été intégrés dans les subventions des opérateurs en catégorie 32.
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 287 -->
 
 Par ailleurs, des crédits d’investissement de l’ENSA Lyon (1k€ en CP) ont été par erreur imputés en catégorie 32 et ont donc été rétablis et justifiés en tant que dépenses d’investissement (en titre 5). De même, 0,08 M€ en AE et 0,13 M€ en CP sont à traiter en tant que dépenses d’intervention (en titre 6) et seront justifiés comme tels. Ces crédits correspondent notamment aux subventions versées à la Fémis. L’exécution des subventions pour charges de service public par établissement est retracée dans la partie « opérateurs » du RAP.
 
@@ -11147,7 +10866,6 @@ Une part des opérations d’investissement programmées en titre 5 a été exé
 Ces dépenses se décomposent donc de la manière suivante :
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Il est à noter que l’exécution négative en AE se matérialise par une diminution de la consommation réelle liée à deux rétablissements de crédits (- 1,04 M€ en AE=CP correspondant au solde reversé par l’OPPIC sur les travaux de l’ENSA Belleville et - 2,9 M€ en AE=CP sur l’ENSA Val-de-Seine) ainsi qu’à des retraits d’AE sur engagements antérieurs (- 0,28 M€ en AE sur le CNAC et - 0,21 M€ en AE sur l’ENSArt Cergy).
 
@@ -11172,7 +10890,6 @@ Le projet, inscrit au CPER 2015-2020, de construction d’une nouvelle École na
 Le MCC s’est acquitté à hauteur de 0,10 M€ en CP des restes à payer sur la reprise de la verrière Erasme de l’École nationale supérieure des arts décoratifs (ENSAD) à la suite de problèmes d'étanchéité.
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 289 -->
 
 0,50 M€ en AE et 0,44 M€ en CP ont permis de financer au sein de l’École nationale supérieure de la création in-dustrielle (ENSCI), des travaux d’entretien lourd, d’isolation des façades, de désamiantage, ainsi que l’installation d’un portique de sécurité et la mise en œuvre du diagnostic énergétique.
 
@@ -11201,7 +10918,6 @@ Ces crédits ont principalement permis de mener des travaux d’accessibilité �
 Une partie importante de ces crédits (3,29 M€ en AE=CP) a été exécutée en dépenses d’opérations financières (catégorie 72).
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p290-t150 pages=290 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -11233,7 +10949,6 @@ Les dépenses de bourses correspondent à différents types d’aides :
 Ces crédits permettent également de financer un fonds national d’aides annuelles d’urgence (FNAU), exécuté à hauteur de 0,41 M€. Depuis 2011, le ministère de la Culture et de la Communication a mis en place une aide au mérite, sur une durée de 3 ans, pour les bacheliers boursiers obtenant une mention très bien et intégrant l’enseignement supérieur culture. Le montant individuel versé (1 800 €) a été diminué de 50 % à partir de la rentrée universitaire 2015-2016 pour les entrants mais se prolonge à l’identique pour les bénéficiaires des années antérieures jusqu’à ce qu’ils aient atteint le niveau licence. La rentrée universitaire 2016-2017 a en outre été marquée par la création de l’ARPE, dispositif créé postérieurement à la LFI 2016 et donc non budgété.
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 291 -->
 
 Par ailleurs, les aides destinées aux étudiants en situation de handicap ont été exécutées en totalité en subventions pour charges de service public (catégorie 32) à hauteur de 193 151 € en AE=CP. Il est à rappeler qu’en 2016, les frais de gestion du CNOUS n’ont pas pu être versés en raison d’une erreur technique liée à la mise en œuvre de la convention entre le ministère et le CNOUS.
 
@@ -11252,7 +10967,6 @@ La consommation s’élève à 16,16 M€ pour une prévision en LFI 2016 de 16 
 Ces crédits ont permis de financer des actions de formation continue dans le domaine du spectacle vivant, qui permettent aux professionnels du secteur (artistes, techniciens) de renforcer leur insertion sur le marché du travail. Le ministère de la Culture et de la Communication soutient également les structures de formation initiale du spectacle vivant. A ce titre peuvent être cités les Centres supérieurs de formation des enseignants de la danse et de la musique (CEFEDEM), les Centres d’études supérieures de musique et de danse (CESMD) ainsi que certains organismes de formation, comme l’Institut supérieur des techniciens du spectacle d’Avignon – ISTS. Les collectivités territoriales contribuent à hauteur d’environ 30% des budgets de ces structures. La montée en charge du dispositif de constitution des pôles supérieurs d’enseignement du spectacle vivant s’est poursuivie en 2016. À terme, toutes les formations supérieures devraient être intégrées dans des pôles d'enseignement supérieur délivrant des formations d’interprètes et d'enseignants, constitués en établissements publics de coopération culturelle (EPCC). Ces crédits ont également financé les conservatoires à rayonnement régional (CRR) et conservatoires à rayonnement départemental (CRD) intégrés à des pôles d’enseignement supérieur du spectacle vivant.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Patrimoine : 0,07 M€ en AE=CP
 
@@ -11283,7 +10997,6 @@ En dehors de ces opérations, ces crédits ont permis le lancement ou la poursui
 -le lancement des études de programmation dans le cadre de la création d’un pôle d’enseignement supérieur de la musique à Aix-en-Provence (Institut d'enseignement Supérieur de la Musique) à hauteur de 0,02 M€ en AE=CP ; - s’agissant de l’Académie Fratellini, des restes à payer à hauteur de 0,40 M€ en CP au titre de l’acquisition de matériels et de la rénovation d'un espace de recherche, ainsi que 0,05 M€ en AE pour le lancement d’une étude-diagnostic sur l’état du site de l’Académie en vue d’un éventuel projet de restructuration ; - la poursuite du renouvellement des équipements pédagogiques du Fresnoy, studio national des arts contemporains en Nord-Pas-de-Calais pour 0,20 M€ en AE et 0,23 M€ en CP - l’acquittement des restes à payer sur l’équipement numérique de l’IIM pour 0,08 M€ en CP ; - les restes à payer au titre du pôle d’enseignement supérieur du spectacle vivant Bretagne/Pays-de-la-Loire (le Pont Supérieur) concernant la constitution du pôle à hauteur de 0,25 M€ en CP et l’acquisition de mobilier à hauteur de 0,09 M€ en CP.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 293 -->
 
 <!-- tableau id=p293-t164 pages=293 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -11302,7 +11015,6 @@ L’écart entre les AE et les CP résulte du blocage des paiements intervenu en
 Le détail par opérateur est présenté dans la partie « Opérateurs » du présent document.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p294-t162 pages=294 -->
 - **Titre** : ACTION N° 02 Soutien à la démocratisation et à l'éducation artistique et culturelle
@@ -11337,7 +11049,6 @@ Il est à noter qu’une partie des crédits inscrits en dépenses de fonctionne
 ### Subventions pour charges de service public : 6,04 M€ en AE=CP
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 295 -->
 
 Des crédits inscrits en LFI 2016 en dépenses d’intervention (2,86 M€) ont été exécutés par erreur en subventions pour charges de service public et seront justifiés avec les crédits d’intervention.
 
@@ -11373,7 +11084,6 @@ L’exécution 2016 des dépenses pour immobilisations corporelles de l’État 
 Les dépenses d’intervention s’élèvent à 98 874 397 € en AE et 95 721 828 € en CP. Comme évoqué supra, à ces crédits s’ajoutent des crédits exécutés à tort à hauteur de 58 303 € en AE et 140 488 € en catégorie 31 et 2 861 356 € en AE=CP en catégorie 32. Ainsi les dépenses d’intervention s’élèvent en réalité à 101 794 056 € en AE et 98 723 671 € en CP et se décomposent comme suit :
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La sur-exécution des crédits déconcentrés par rapport à la LFI 2016 s’explique principalement par un redéploiement de crédits de plus de 12 M€ vers les crédits d’intervention d’accès à la culture et d’éducation artistique et culturelle (EAC), particulièrement en direction des jeunes en territoires prioritaires,conformément aux priorités ministérielles.
 
@@ -11384,7 +11094,6 @@ Après réimputation des erreurs comptables, les dépenses d’intervention en f
 La sur-exécution des crédits déconcentrés par rapport à la LFI 2016 s’explique principalement par un dégel des crédits d’intervention d’accès à la culture et d’éducation artistique et culturelle (EAC) supérieur à la mise en réserve de précaution initiale. En 2016, le ministère de la Culture et de la Communication a obtenu une mesure de dégel à hauteur de 18,21 M€ en AE=CP sur le programme 224 dont une part significative a été fléchée sur des actions d’EAC (crédits d’intervention de l’action 2) particulièrement en direction des jeunes en territoire prioritaires.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 297 -->
 
 ### 1) Actions menées dans le domaine de l’éducation artistique et culturelle
 
@@ -11415,7 +11124,6 @@ En 2016, le plan pluriannuel d’éducation artistique et culturelle (plan EAC) 
 - Ces actions ont été menées en articulation avec les dispositifs existants (dispositifs partenariaux, projets fédérateurs, programmes de sensibilisation, etc.).
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Sur les 9,42 M€ de mesures nouvelles obtenues en 2016 au titre de la diversité et de la jeunesse dans les conservatoires, 7,92 M€ ont permis d’accompagner les conservatoires classés. Ce soutien s’appuie sur une dynamique d’ouverture au profit de la jeunesse dans toute sa diversité, le renouvellement des pratiques pédagogiques ainsi que l’élargissement et la diversification des esthétiques enseignées.
 
@@ -11432,7 +11140,6 @@ Au-delà de l’aide structurante décrite ci-dessus dans le domaine de la musiq
 Enfin, des programmes de sensibilisation (2,28 M€ en AE et 2,25 M€ en CP) sont également mis en place en région afin de permettre une première approche de la culture sous des formats variés. On citera notamment les opérations « Architecture au collège », « Adoptez un jardin », des actions de sensibilisation au spectacle vivant ou menées en partenariat avec les lycées agricoles, les CROUS, les actions pédagogiques des villes et pays d’art et d’histoire (VPAH), etc.
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 299 -->
 
 ### Nombre d’enfants bénéficiaires d’actions d’éducation artistique et culturelle par rapport aux crédits consacrés à l’éducation artistique et culturelle (source : OPUS, mars 2017) :
 
@@ -11457,7 +11164,6 @@ Ces dispositifs gérés en administration centrale et par les DRAC concernent le
 Les services déconcentrés (13,52 M€ en AE et 13,51 M€ en CP) soutiennent des projets de différentes natures en direction des publics spécifiques. Dans le domaine de la justice, sont par exemple financés les programmes culturels des maisons d'arrêt et centres pénitentiaires : mise en place d’ateliers audiovisuels (lecture de l'image, analyse et programmation), d’ateliers d'écriture, de pratiques théâtrales, musicales, chorégraphiques ou d'arts plastiques, etc. Sont aussi soutenus des projets à destination des jeunes suivis par les services de la protection judiciaire de la jeunesse, notamment des ateliers autour des cultures urbaines. Dans le domaine du handicap, les crédits déconcentrés sont destinés à des associations œuvrant à l'accès à l'offre culturelle et à la pratique artistique pour les personnes en situation de handicap, qu'il soit visuel, auditif, moteur ou mental. Ont ainsi été financés des outils visant à faciliter le déplacement des personnes à mobilité réduite dans les musées, des expositions accessibles au public malvoyant, l'audiodescription, ou la mise à disposition de tablettes pour les malentendants pour le spectacle vivant, des ateliers de créations et d'initiations à l'art dramatique pour un public jeune sourd ou malentendant, etc. Le ministère s’est également attaché à soutenir des rencontres régionales à destination des professionnels mais aussi des plateformes numériques.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Dans le domaine de la santé, plusieurs DRAC ont mis en place des appels à projets conjoints avec les agences régionales de santé (ARS) afin de sélectionner notamment des projets de résidences d'artistes dans les centres hospitaliers (compagnies chorégraphiques, artistes plasticiens, etc.) qui ont donné lieu à des ateliers de sensibilisation et de pratiques à destination des personnes hospitalisées, mais également de leurs familles et du personnel soignant. Ces actions peuvent également se dérouler dans les structures relevant du domaine médico-social comme les instituts médico-éducatifs (IME) ou les établissements d'aide aux personnes âgées. La lutte contre l’exclusion est axée autour des quartiers en difficulté, des territoires ruraux et des outre-mer.
 
@@ -11476,7 +11182,6 @@ Enfin, les crédits centraux ont permis dans les domaines de la lutte contre l�
 Les DRAC ont favorisé l’émergence et le développement de pratiques innovantes et numériques à hauteur de 1,79 M€ en AE et 1,81 M€ en CP. Elles ont participé pour ce faire au financement de lieux ressources tels que des espaces culture multimédias, des médiathèques, des résidences d’artistes axées sur l’action artistique et sur l’expérimentation, des friches industrielles reconverties pour l’accueil d’actions artistiques, cinématographiques, théâtrales, etc.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 301 -->
 
 En 2016, sur crédits centraux (0,81 M€ en AE et 0,72 M€ en CP), le ministère a principalement lancé le projet « Palmyre » (0,69 M€ en AE=CP) avec lequel le ministère de la Culture et de la Communication a souhaité mobiliser les outils et technologies numériques au service de la connaissance et de la préservation du patrimoine menacé. L’objectif est de permettre la poursuite du travail des chercheurs, mais aussi de donner à voir et à comprendre à tous les publics ce que furent les civilisations et les sites aujourd’hui attaqués.
 
@@ -11501,7 +11206,6 @@ Réserve parlementaire (7,97 M€ en AE=CP) : Les 7,97 M€ exécutés en action
 Ces crédits se répartissent de la manière suivante :
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Une part de l’action numérique du ministère de la Culture et de la Communication s’est appuyée sur des projets numériques et de numérisation en investissement. A ce titre, on peut citer : les restes à payer sur la numérisation des archives audiovisuelles d’Aubervilliers, la numérisation des registres de délibérations du conseil municipal de Chelles, la numérisation d’une partie des archives municipales de Choisy-le-Roi, etc. L’exécution négative en AE s’explique par des retraits d’engagements sur certaines opérations anciennes de numérisation.
 
@@ -11524,7 +11228,6 @@ Au-delà des crédits de fonctionnement présentés ci-dessus, le ministère de 
 -la mise à disposition exceptionnelle d’une subvention complémentaire pour réaliser des travaux urgents de sécurité sur les courettes de l’établissement (0,5 M€ en AE=CP) ; - le versement des 2,1 M€ en AE prévus en LFI 2015 au titre de l’initialisation de travaux de sécurité sur le bâtiment de l’EPPPD-MNHI et de l’aquarium tropical et dont l’engagement avait été décalé à 2016 ; - le dégel de la totalité des crédits inscrits en LFI pour l’établissement (dégel de la catégorie 32 et de la catégorie 72 fléchés sur les besoins de remise en état du bâtiment) à hauteur de 0,22 M€ en AE et 0,39 M€ en CP ; - l’engagement des 0,74 M€ en AE correspondant au rétablissement de crédits obtenu en investissement (catégorie 51) et intégré au plan de financement des travaux de sécurité et de l’aquarium. Le rétablissement de crédits étant intervenu postérieurement à la date limite de paiement en fin de gestion 2016, les CP n’ont pas pu être versés et sont demandés en reports sur l’exercice 2017.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 303 -->
 
 <!-- tableau id=p303-t193 pages=303 -->
 - **Titre** : ACTION N° 06 Action culturelle internationale
@@ -11561,7 +11264,6 @@ Les crédits inscrits en subventions pour charges de service public 0,04 M€ en
 -la subvention à hauteur de 0,01 M€ en AE=CP versée à la communauté d’agglomération Cap Excellence destinée à soutenir les actions d’éducation artistique et culturelle et d’accès à la culture des compagnies dramatiques haïtiennes. Ces crédits sont à réimputer en dépenses d’intervention ;
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 -la subvention à hauteur de 0,03 M€ en AE=CP versée au centre national de la danse (CND) de Pantin dans le cadre de l’année franco-américaine de danse et d’idées. Ces crédits sont à réimputer en dépenses d’intervention.
 
@@ -11591,7 +11293,6 @@ Le soutien à la francophonie, en particulier à l’Organisation internationale
 Le ministère finance également l’accompagnement des porteurs de projets culturels qui recherchent des financements communautaires. En 2016, ce financement, à hauteur de 0,48 M€, était destiné à Relais Culture Europe, structure qui conseille et oriente les professionnels français dans leurs recherches de financements dans le cadre du programme « Culture » de l’Union européenne.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 305 -->
 
 Par ailleurs, le ministère de la Culture et de la Communication apporte sa participation aux réseaux professionnels susceptibles d’accroître l’influence et le rayonnement de la culture française dans le monde. À ce titre, on peut citer le financement du Conseil international des monuments et des sites (ICOMOS) qui œuvre à la conservation des monuments et des sites patrimoniaux dans le monde (0,05 M€).
 
@@ -11621,7 +11322,6 @@ Au titre de l’accueil des professionnels de la culture et des artistes étrang
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 En 2016, 756,8 M€ en AE et 756,1 M€ en CP ont été exécutés sur les fonctions de soutien du ministère dont 668,7 M€ en AE=CP au titre des dépenses de personnel (titre 2) et 88 M€ en AE et 87,4 M€ en CP au titre des autres dépenses de fonctionnement du ministère (hors titre 2).
 
@@ -11648,7 +11348,6 @@ Par ailleurs, 396 665 € en AE et 389 373 € en CP correspondant à des dépen
 Le montant réel des dépenses de fonctionnement de l’action 7 s’établit donc à 73 685 122 € en AE et 75 122 960 € en CP. Ces dépenses se décomposent de la manière suivante :
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 307 -->
 
 ### Dépenses immobilières et frais liés aux locaux : 3,64 M€ en AE et 6,62 M€ en CP hors loyers budgétaires, et 18,85 M€ en AE=CP de loyers budgétaires
 
@@ -11687,7 +11386,6 @@ On peut notamment citer les dépenses relatives :
 -aux associations de personnel à hauteur de 1,46 M€.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Informatique : 17,33 M€ en AE et 16,46 M€ en CP
 
@@ -11714,7 +11412,6 @@ Ces crédits correspondent à la subvention de fonctionnement versée à l’op�
 L’écart entre la LFI 2016 (10,38 M€) et l’exécution s’explique principalement par la mise en réserve de précaution (- 0,24 M€) et une mise à disposition de crédits en gestion au titre de l’apprentissage (+ 0,04 M€). Le détail de l’exécution est présenté dans le volet « Opérateurs » du RAP.
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 309 -->
 
 <!-- tableau id=p309-t150 pages=309 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -11752,7 +11449,6 @@ Ces crédits (0,05 M€ en AE et 0,04 M€ en CP) correspondent à des études e
 Par ailleurs, les 7 000 € en AE=CP prévus en LFI 2016 au titre de la réserve parlementaire ont été exécutés sur l’ac-tion 2.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 ## OPÉRATEURS
 
@@ -11782,7 +11478,6 @@ L’écart entre la LFI et la réalisation 2016 correspond à des subventions ve
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 311 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -11812,7 +11507,6 @@ L’écart entre la LFI et la réalisation 2016 correspond à des subventions ve
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p312-t138 pages=312 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -11843,7 +11537,6 @@ La différence entre le niveau d’ETPT au 31 décembre 2015 et celui au 31 déc
 Le responsable du programme n'est pas en mesure d'indiquer l'exécution du schéma d'emplois.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 313 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -11889,7 +11582,6 @@ En investissement, l’écart entre crédits votés et exécution découle de l�
 Concernant le programme 175, l’écart s’explique par l’application de la mise en réserve sur la dotation en fonds propres pour 68 k€.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p314-t162 pages=314 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -11928,7 +11620,6 @@ Dans le cadre de ses missions, le CNAC mène une politique d’accueil en résid
 Le contrat de performance 2017-2019 a été présenté et adopté au CA de décembre 2016.
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 315 -->
 
 <!-- tableau id=p315-t144 pages=315 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -11976,7 +11667,6 @@ L’année 2016 a permis de développer le rayonnement international de l’éco
 Enfin, a été créée en 2016 une formation d’artiste intervenant en milieu scolaire qui accueille un comédien issu du premier cycle du Conservatoire.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 ### Gouvernance
 
@@ -12026,7 +11716,6 @@ En investissement, l’écart entre crédits votés et exécution découle du ve
 Les emplois hors plafond correspondent à un contrat d’apprentissage, à des recrutements sur conventions pédagogiques (recettes fléchées) ainsi qu’à des recrutements lors des locations d’espace.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 317 -->
 
 ### CNSMD Lyon - Conservatoire national supérieur de musique et de danse de Lyon
 
@@ -12068,7 +11757,6 @@ En fonctionnement, l’écart entre les crédits votés en LFI 2016 et l’exéc
 En investissement, les écarts entre la LFI et l’exécution découlent du versement de subventions exceptionnelles pour la mise en accessibilité des bâtiments dans le cadre de l’agenda d’accessibilité programmée à hauteur de 494 k€ et pour les travaux relatifs au glissement de terrain et à l'agrandissement pour un total de 3 279 k€.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -12123,7 +11811,6 @@ Concernant les investissements, les recettes ont été de 4,5 M€  répartis co
 Nb : l’écart entre la dotation en fonds propres versée à l’établissement et les subventions inscrites dans le compte de résultat est due au rattachement à l’exercice 2017 d’une subvention d’investissement à hauteur de 3,7M€. Les produits de transfert (intervention) ont été inscrits, par erreur, en SCSP dans le compte de résultat.
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 319 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -12190,7 +11877,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 2 086
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p320-t150 pages=320 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12246,7 +11932,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 2 086
 L'établissement a accueilli un jeune en contrat d'avenir (à la régie) et un jeune en contrat d'apprentissage (au service communication) comptabilisés hors plafond.
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 321 -->
 
 ### CNSMD Paris - Conservatoire national supérieur de musique et de danse de Paris
 
@@ -12296,7 +11981,6 @@ En fonctionnement, l’écart entre les crédits votés en LFI 2016 et l’exéc
 - le versement de deux subventions exceptionnelles pour la poursuite des travaux en cours sur le bâtiment pour un total de 3 041 k€.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -12341,7 +12025,6 @@ Programme Erasmus (80 k€), dons et legs (599 k€), recettes de partenariat  (
 Les subventions versées en transfert à l’établissement ont été imputées par erreur en SCSP dans son compte de résultat.
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 323 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -12406,7 +12089,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 6 564
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 ### Analyse des écarts entre le budget prévisionnel et l’exécution 2016
 
@@ -12450,7 +12132,6 @@ S’agissant plus spécifiquement des opérations de travaux, 4,39 M€ euros on
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 325 -->
 
 <!-- tableau id=p325-t148 pages=325 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12497,7 +12178,6 @@ L’établissement dispose d’un plan d’actions achat qui prévoit notamment 
 Enfin, l’établissement est doté d’un contrat de performance pour la période 2015-2017 signé le 15 avril 2015.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p326-t157 pages=326 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -12549,7 +12229,6 @@ En investissement, l’écart s’explique par l’application de la mise en ré
 La loi n°2013-660 dite loi Fioraso de juillet 2013, en instaurant la tutelle conjointe des ministères chargés de l’architecture et de l’enseignement supérieur et de la recherche, a conforté le rapprochement des écoles nationales supérieures d’architecture et de paysage avec les universités, dans le cadre des communautés d’universités et d’établissements (comUE). Les ENSA sont désormais accréditées pour délivrer les diplômes d’architecture de premier et second cycles, voire de 3e cycle ainsi que des masters universitaires.
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 327 -->
 
 L’année 2016 a été marquée par la poursuite de nombreux chantiers juridiques liés aux propositions du rapport de Vincent Feltesse d’avril 2013 :
 
@@ -12578,7 +12257,6 @@ En 2016, l’ENSAP de Bordeaux et les ENSA de Grenoble, Lyon, Toulouse et Saint-
 En matière d’investissement immobilier, les travaux de mise aux normes accessibilité lancés en 2012 ont été poursuivis. L’ensemble des agendas d’accessibilité programmée (AD’AP) ont été déposés dans le calendrier prévu. Concernant les grands projets immobiliers, les travaux de réhabilitation de l’ENSA de Strasbourg sont terminés et les locaux ont été inaugurés en octobre 2016.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 Concernant les nouveaux chantiers en réflexion au sein du service de l’architecture, la Commission ministérielle des projets immobiliers (CMPI) du 20 octobre 2015 a examiné le projet de relocalisation de l’ENSA Marseille, dans le cadre de l’Institut Méditerranéen de la Ville et des Territoires (IMVT) sur le site de la ZAC Saint-Charles et a donné un avis favorable. L’année 2016 a été consacrée à la fiabilisation des apports de chaque financeur.
 
@@ -12626,7 +12304,6 @@ En investissement, l’écart s’explique sur le programme 224 par l’applicat
 Enfin, les écoles ont bénéficié de transferts à hauteur de 1 680 k€ principalement pour les aides à la mobilité mais également au titre du Fonds national d’aide d’urgence.
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 329 -->
 
 Sur le programme 186 « Recherche culturelle et culture scientifique », l’écart par rapport à la LFI 2016 s’explique par l’application de la mise en réserve de précaution pour 65 k€.
 
@@ -12677,7 +12354,6 @@ La plupart des ENSA ont obtenu de leur contrôleur régional un délai suppléme
 - l'ajustement des prévisions au regard des activités pédagogiques (actions internationales, colloques, aide et renforcement du monitorat-tutorat, adhésion aux COMUE,) ou des appels à projet (recherche, structuration des partenariats) pour lesquels des subventions complémentaires sont versées par le ministère en cours d'année.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 En investissement, certaines écoles ont opéré des prélèvements sur leurs fonds de roulement afin de mener les travaux de sécurité et d'aménagement nécessaires au sein de leurs locaux. De plus, des opérations lourdes (étanchéité des toitures et huisseries de l’ENSA Bretagne, étanchéité de l’ENSA et du Paysage de Bordeaux, travaux d'électricité dans les bâtiments de l’ENSA Lille, rénovation des bâtiments de l’ENSA Normandie) ont été programmés et les crédits délégués aux écoles.
 
@@ -12740,7 +12416,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 7 941
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 331 -->
 
 <!-- tableau id=p331-t176 pages=331 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12796,7 +12471,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 7 941
 L’écart entre le plafond LFI et la réalisation 2016 pour les emplois rémunérés par les écoles (102 ETPT) s’explique principalement par des délais de vacances importants dans un réseau où de nombreuses écoles sont situées en région, sans vivier de compétences « enseignement supérieur et recherche ».
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 Concernant les effectifs rémunérés par l’État, l'écart entre la LFI 2016 et la réalisation 2016 (49 ETP, soit -2,8 %) est un écart frictionnel auquel s’ajoutent en 2016 des effets de calendrier (10 recrutements interministériels ayant reçu l’aval des CAP d’automne 2016 pour des arrivées en 2017, ainsi que 10 recrutements en interne fin 2016, dont les arrivées sont prévues en 2017). Concernant les enseignants T2, le plafond a été entièrement saturé.
 
@@ -12829,7 +12503,6 @@ Concernant l’école d’Arles, l’année 2016 a été marquée par le lanceme
 Pour les autres écoles, à noter également en 2016 la création à Dijon de l'unité de recherche Art & société en partenariat avec la Maison des sciences de l'Homme, ainsi que l’inauguration du laboratoire de recherche CCE (Céramique Comme Expérience) et de l’atelier POP Bijou à Limoges.
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 333 -->
 
 ### Gouvernance
 
@@ -12883,7 +12556,6 @@ En investissement, l’écart entre les crédits votés et l’exécution s’ex
 - dans le cadre de mesures de régulation intervenues en fin de gestion 2015, les versements de 450 k€ en dotations en fonds propres prévus sur 2015 ont été versés en 2016. À noter également, le versement de 53 k€ en AE et 16 k€ en CP au titre du programme 186 « Recherche culturelle et culture scientifique ».
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p334-t148 pages=334 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12924,7 +12596,6 @@ Les objectifs du contrat de performance 2017-2020 ont été arrêtés en concert
 Marc Partouche, directeur de l’école nationale supérieure des arts décoratifs, dispose d’une lettre de mission adressée par la ministre de la Culture et de la Communication le 23 juillet 2014.
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 335 -->
 
 <!-- tableau id=p335-t157 pages=335 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -12968,7 +12639,6 @@ En investissement, l’écart s’explique par  le versement d’une subvention 
 L'écart entre la prévision et l’exécution 2016 s’explique par une fiabilisation de la comptabilisation en équivalent temps plein des effectifs d’enseignants sur contrats à temps incomplet, la masse salariale et les effectifs physiques restant inchangés. Les emplois hors plafond correspondent à 1 emploi mécéné (0,5 ETPT), 1 contrat doctoral et 1 contrat post-doctoral.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 ### ENSBA - Ecole nationale supérieure des beaux-arts
 
@@ -13014,7 +12684,6 @@ En fonctionnement, l’écart entre les crédits votés en LFI 2016 et l’exéc
 En investissement, l’écart entre la LFI et l’exécution découle de l’application de la mise en réserve sur la dotation en fonds propres pour 32 k€ et de sa levée partielle à hauteur de 16 k€.
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 337 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -13065,7 +12734,6 @@ Outre les financements de l’État, les principales ressources encaissables de 
 Les autres subventions intègrent les recettes de mécénat pour un montant total de 1,29 M€ et le versement de subventions en provenance d’organismes internationaux.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -13132,7 +12800,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 354 428
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 339 -->
 
 <!-- tableau id=p339-t150 pages=339 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13188,7 +12855,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 354 428
 La réalisation 2016 en emplois de titre 3 est conforme à la prévision, l'ensemble des postes vacants d'enseignants ayant été pourvus.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 ### ENSCI - Ecole nationale supérieure de création industrielle
 
@@ -13226,7 +12892,6 @@ En fonctionnement, l’écart entre les crédits votés en LFI 2016 et l’exéc
 - le versement d’une subvention de 6 k€ inscrite en transferts au titre du Fonds national d’aide d’urgence annuelle culture. En investissement, l’écart s’explique par le versement d’une subvention exceptionnelle pour la mise en accessibilité des bâtiments à hauteur de 272 k€ ainsi que le versement en 2016 de 92 k€ en CP initialement prévus sur l’exercice 2015. Sur le programme 192, l’écart entre la LFI et l’exécution s’explique par l’application de la mise en réserve pour 37 k€.
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 341 -->
 
 <!-- tableau id=p341-t148 pages=341 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13269,7 +12934,6 @@ L’année 2016 a été marquée par la nomination d’une nouvelle Directrice g
 Un contrat de performance est en cours d’exécution et couvre la période 2016-2018.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 L’école a formalisé sa politique achats en présentant, lors du conseil d’administration du 2 mai 2016 :
 
@@ -13319,7 +12983,6 @@ En fonctionnement, les crédits versés par le programme 224 à l’établisseme
 L'écart de 1  ETPT entre la prévision et l’exécution 2016 s’explique par des emplois occupés à temps partiel, des agents en congé maladie ainsi que des vacances de poste liées au temps nécessaire pour le recrutement de personnels permanents.
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 343 -->
 
 ### EPPD - Etablissement public du palais de la porte Dorée (Cité nationale de l'histoire de l'immigration et aquarium)
 
@@ -13369,7 +13032,6 @@ L’établissement s’est doté d’un plan d’action de la stratégie de resp
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 L’écart entre les crédits votés en LFI 2016 et l’exécution 2016 sur le programme Transmission des savoirs et démocratisation de la culture s’explique en fonctionnement par l’application de la réserve de précaution à hauteur de 130 k€ et par le versement de 6 k€ au titre du  financement des contrats d’apprentissage conclus par l’établissement En investissement, l’écart s’explique par :
 
@@ -13414,7 +13076,6 @@ L’écart entre les crédits votés en LFI 2016 et l’exécution 2016 sur le p
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 345 -->
 
 L’établissement présente un résultat positif de 792 k€. Les recettes autres que les subventions progressent de 28 % grâce notamment aux locations commerciales des espaces et à la billetterie. Les dépenses de fonctionnement connaissent une évolution maîtrisée avec une stabilisation des dépenses de personnel.
 
@@ -13465,7 +13126,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p346-t125 pages=346 -->
 - **Unité** : (en milliers d’euros)
@@ -13517,7 +13177,6 @@ Les ressources propres de l’établissement représentent 15 % des recettes glo
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 347 -->
 
 <!-- tableau id=p347-t126 pages=347 -->
 - **Unité** : (en milliers d’euros)
@@ -13570,7 +13229,6 @@ Le renouvellement de l'habilitation du diplôme de restaurateur du patrimoine de
 La formation permanente constitue un important levier de ressources propres et d’action territoriale (sessions organisées à Paris, en province et dans les DROM-COM). L’année 2016 a été marquée par l’innovation, avec la première offre de formation permanente à distance.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 En matière de recherche et de diffusion scientifique, l’INP est membre de la Communauté d’universités et établissements (comUE), héSam Université (Laboratoire d’excellence (Labex), « Créations, Art et Patrimoines » (CAP)) et, depuis le 1er janvier 2015, de la Fondation des sciences du patrimoine (Labex Patrima). En 2016, l'INP est devenu membre du Réseau des écoles de service public (RESP).
 
@@ -13608,7 +13266,6 @@ Un nouveau contrat de performance couvrant la période 2016-2018 a été approuv
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 349 -->
 
 L’écart entre les crédits votés en LFI 2016 et l’exécution 2016 sur le programme 224 « Transmission des savoirs et démocratisation de la culture » s’explique en fonctionnement par :
 
@@ -13651,7 +13308,6 @@ L’établissement a également bénéficié de transferts :
 L'écart, s’agissant des emplois rémunérés par l’établissement, entre le plafond de la LFI et l’exécution 2016 est essentiellement lié aux vacances temporaires de poste et aux temps partiels.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 ### OPPIC - Opérateur du patrimoine et des projets immobiliers de la Culture
 
@@ -13684,7 +13340,6 @@ En outre, l’année 2016 est marquée – pour les comptes de tiers – par la 
 Par ailleurs, l’établissement a poursuivi les travaux de clôtures comptables partielles et définitives des opérations à la fois en convention-cadre Culture et en conventions de mandat (soit un total de 94 opérations clôturées) afin de contribuer à l’amélioration de la sincérité des comptes de l’État. L’encours de l’OPPIC a ainsi diminué de 11 % par rapport à 2015. Le niveau actuel fin 2016 (769 M€) est, en termes de qualité comptable, représentatif du volume réel des opérations suivies par l’opérateur. Il se répartit à hauteur de 79 % pour les conventions de mandat et de 21 % pour les conventions-cadre.
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 351 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -13732,7 +13387,6 @@ L’écart entre les crédits votés en LFI 2016 sur le programme 224 « transmi
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p352-t138 pages=352 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -13771,7 +13425,6 @@ Le résultat comptable devient excédentaire pour la première fois depuis 2012,
 Le compte financier 2016 présente en conséquence une insuffisance d’autofinancement en nette amélioration par rapport à l’estimation initiale : 0,96 M€ contre 1,56 M€ au budget initial 2016. La tendance à la baisse du fonds de roulement depuis 2012 se maintient mais dans des proportions moindres qu’au cours des exercices précédents (-1,53 % entre 2015 et 2016). Le niveau de trésorerie est réduit de 4,5 % par rapport à celui de 2015. Cette tendance à la baisse se constate aussi bien pour la trésorerie liée aux comptes de tiers (-4,5 %) que pour celle concernant le budget propre de l’Oppic (-3,7 %).
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2016 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 353 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -13832,7 +13485,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 723 363
 Les variations constatées sur l’enveloppe de personnel s’expliquent par la reprogrammation des crédits à l’occasion des deux exercices budgétaires rectificatifs 2016 qui ont permis d’optimiser la consommation de la masse salariale, associée à une gestion plus dynamique du plafond d’emploi de l’établissement. Les variations sur l’enveloppe de fonctionnement sont principalement liées à la prise en compte de charges à payer et aux reprogrammations en 2017 de dépenses engagées en 2016. Les variations sur l’enveloppe d’investissement sont dues à des évolutions de classement appliquées au renouvellement du parc informatique : les achats finalement réalisés s’étant avérés inférieurs au seuil des immobilisations, ils ont été financés sur l’enveloppe de fonctionnement.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2016 -->
 
 Le solde budgétaire reste déficitaire (-363 k€) mais en forte amélioration de 52 % par rapport au compte financier 2015 (-754 k€).
 

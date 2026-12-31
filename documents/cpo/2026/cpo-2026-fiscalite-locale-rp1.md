@@ -71,7 +71,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 3 -->
 
 <!-- sommaire -->
 - 3. LA GOUVERNANCE DES FINANCES LOCALES EN QUESTION — p. 81
@@ -86,7 +85,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 # SYNTHÈSE
 
@@ -101,7 +99,6 @@ Pour corriger ces déséquilibres et répondre aux besoins différenciés des di
 Au-delà de la stricte mécanique des recettes, le rapport observe que la crise actuelle est une crise de gouvernance, dont le pivot est l'absence de visibilité pluriannuelle pour les collectivités territoriales. Face à la place de plus en plus importante de la fiscalité transférée dans les recettes fiscales locales et à la nécessité de participer à l’effort de redressement des comptes publics, les modalités de pilotage doivent se réinventer. Rompant avec l'unilatéralisme issu du cadre normatif actuel, plusieurs modèles de gouvernance sont mis en perspective. Au terme de cet examen, le rapport préconise l'instauration d'un tiers de confiance permettant d'objectiver les trajectoires financières locales.
 
 <!-- p. 5 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 5 -->
 
 # LISTE DES CONSTATS
 
@@ -114,7 +111,6 @@ Constat n° 3 : Au regard de l’analyse de l’ensemble des objectifs d’une �
 Constat n° 4 : Un modèle de gouvernance qui n’a pas suivi la modification du panier des recettes fiscales.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 # LISTE DES PROPOSITIONS
 
@@ -131,7 +127,6 @@ Sous-proposition n° 2 : Diminuer le nombre de taxes de faible rendement affect�
 Proposition n° 4 : Refonder la gouvernance des finances locales autour d’une programmation pluriannuelle des recettes, en confiant à un tiers de confiance indépendant l’établissement d’un diagnostic objectivé des finances locales, et en renforçant la concertation entre l’État et les collectivités territoriales sur leur contribution au redressement des finances publiques et les modalités de sa mise en œuvre.
 
 <!-- p. 7 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 7 -->
 
 # INTRODUCTION
 
@@ -148,7 +143,6 @@ La deuxième partie explore les scénarios de refonte du panier de ressources, e
 Enfin, la troisième partie interroge la gouvernance des finances locales, en proposant de nouveaux modèles de régulation partenariale avec l'État, fondés sur l'impératif de prévisibilité budgétaire.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 ## 1. Les dynamiques et la structure des recettes fiscales locales révèlent un paysage fiscal local profondément modifié
 
@@ -175,7 +169,6 @@ Source : rapporteurs, d’après DGCL. Données DGFiP, comptes de gestion ; budg
 [^3]: 3 Commissariat général au Plan, note d’analyse n°159 « Dépenses locales : pour un nouveau contrat entre collectivités et État », avril 2026
 
 <!-- p. 9 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 9 -->
 
 ### Graphique n° 2 : Les recettes fiscales dans le total des recettes de fonctionnement des CT en 2011
 
@@ -194,7 +187,6 @@ Source : rapporteurs, d’après DGCL. Données DGFiP, comptes de gestion ; budg
 [^9]: 9 Cons. const., déc. no 2004-500 DC du 29 juillet 2004, cons. 20.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 [^10]: 10 Article 72-2 de la Constitution
 
@@ -213,7 +205,6 @@ Source : rapporteurs, d’après DGCL. Données DGFiP, comptes de gestion ; budg
 [^17]: 17 LOI n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022
 
 <!-- p. 11 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 11 -->
 
 la logique de gel nominal des années précédentes, il ne compense pas pour autant intégralement l’érosion monétaire : la DGF poursuit ainsi son recul en euros constants.
 
@@ -224,7 +215,6 @@ Graphique n° 3 :  Évolution comparée de la DGF et de la TVA de compensation (
 Source : rapporteurs, d’après données du DESL Pour leur part, les redevances et recettes tarifaires, d’une nature très hétérogène, s’établissent en 2024 à près de 13 Md€ pour l’ensemble des collectivités territoriales avec un quasi-monopole du bloc communal : 11,6 Md€ pour le bloc communal, 0,52 Md€ pour les départements et 0,76 Md€ pour les régions. Cette prépondérance du bloc communal s'explique par la nature même de ses compétences. En tant qu'échelon de gestion des services publics de proximité et des prestations quotidiennes, le bloc communal perçoit l'essentiel des participations des usagers liés à l'eau, l'assainissement, les ordures ménagères, ainsi que les tarifs des services périscolaires (cantines) ou culturels. À l'inverse, les départements et les régions (recettes domaniales principalement) gèrent principalement des politiques de transfert ou de grands équipements, où la part facturée directement à l'usager est structurellement marginale ou plus fortement subventionnée.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 ### Les sections de fonctionnement et d’investissement
 
@@ -271,7 +261,6 @@ Source : rapporteurs, d’après rapports de l’OFGL 2025 et 2012 (OFL) Sur l�
 [^22]: 22 En montant toutes APUL, le taux est 14,7% - FIPECO
 
 <!-- p. 13 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 13 -->
 
 Au sein de la section de fonctionnement, les recettes fiscales représentent un enjeu majeur pour les collectivités territoriales. En effet, chaque type de recettes présente des avantages et des inconvénients qui lui sont propres. Le poids de la fiscalité propre dans le panier de ressources constitue un levier déterminant du pilotage local, tant sur le plan stratégique qu'opérationnel. En permettant la modulation des taux, elle contribue à déterminer l’autofinancement disponible. Cette capacité de mobilisation fiscale est l’un des facteurs qui détermine in fine l’arbitrage entre fonctionnement et investissement, simple renouvellement des immobilisations et lancement de nouveaux investissements, tout en sécurisant l’accès à l’emprunt, la solvabilité future de la collectivité dépendant de la garantie implicite de l’État mais aussi de l’évolution prévisible de ses recettes. À l'inverse des dotations ou de la fiscalité transférée, la fiscalité propre exerce une fonction de responsabilisation. Elle incite les exécutifs à une gestion rigoureuse de la dépense afin de limiter la pression fiscale, sous peine de risquer le mécontentement des électeurs contribuables, une délocalisation des bases économiques ou une dégradation de l'attractivité territoriale. Cette fonction ne peut toutefois s’exercer que si la dépense est discrétionnaire, ce qui n’est pas le cas, par exemple, pour les dépenses sociales des départements. Ce rôle auto-régulateur se distingue nettement de celui des dotations dont l’évolution constitue une contrainte externe, pilotée par l’État, peuvent générer des dépenses supplémentaires. Comme l’a souligné la Cour des comptes en 201823, la maîtrise des dotations par l’État agit comme un puissant frein : la baisse de la DGF à compter de 2014 a ainsi provoqué une rupture de tendance, démontrant que la contrainte sur les transferts financiers demeure l'un des principaux vecteurs de ralentissement de la dépense locale.
 
@@ -290,7 +279,6 @@ Longtemps, la définition de la fiscalité locale a relevé du critère de l’a
 [^28]: 28 Surpression progressive par la loi de finances pour 2017 et 2025, sur un calendrier de 2018 à 2023
 
 <!-- p. 14 -->
-<!-- entete-page: 14 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 Tableau n° 1 : Répartition des impôts et taxes affectés aux collectivités locales et
 
@@ -308,7 +296,6 @@ leurs groupements et répartition en % des impôts partagés entre les strates
 [^29]: 29 Voir ci-dessous 1.1.3
 
 <!-- p. 15 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 15 -->
 
 - Certificats d'immatriculation - Taxe d’apprentissage et formation professionnelle (79) - Taxe d'aménagement (1%) - Taxe de séjour (1%) - Corse et Outre-mer (47%) - Taxes sur les Locaux à usage de bureaux (99,9%) Source : rapporteurs d’après rapport de l’OFGL 2025 / * Non compris le coefficient correcteur. ** Dont Octroi de mer Les impositions directes (la taxe foncière sur les propriétés bâties, la taxe d’habitation sur les résidences secondaires et autres locaux meublés non affectés à l’habitation principale, la taxe foncière sur les propriétés non bâties, la cotisation foncière de entreprises) et les taxes annexes ou assimilées (imposition forfaitaire des entreprises de réseau, taxe sur les surfaces commerciales…) dont le produit total a représenté près de 69 Md€ en 2024 (soit 37% de l’ensemble de la fiscalité locale) sont aujourd’hui presque intégralement affectées au bloc communal. Seule l’IFER, la GEMAPI et la TASA font exception à ce constat.
 
@@ -339,7 +326,6 @@ En application du 1 du I de l'article 1636 B sexies du CGI :
 [^30]: 30 Notamment dans les limites de la règle de liaison entre les taux.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 Si les départements et les régions percevaient en 2015, respectivement, 26% et 6% du produit de la fiscalité directe locale, leur part a pratiquement disparu au bénéfice quasi-exclusif du bloc communal.
 
@@ -378,7 +364,6 @@ Si les départements et les régions percevaient en 2015, respectivement, 26% et
 [^34]: 34 Cour des Comptes, Les taxes à faible rendement, avril 2025 ; IGF, Les taxes à faible rendement, 2014
 
 <!-- p. 17 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 17 -->
 
 ### Graphique n° 5 :Evolution des principales recettes fiscales entre 2017 et 2024
 
@@ -395,7 +380,6 @@ gestion – budgets principaux et annexes, champs : ensembles des collectivités
 [^38]: 38 Voir BIS n° 186 et 201, les finances des départements 2023 et 2024
 
 <!-- p. 18 -->
-<!-- entete-page: 18 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 La fiscalité locale actuelle résulte ainsi plus d'un empilement de sédiments législatifs sans cohérence particulière. Si une tendance à la spécialisation des impôts aux bases foncières semble acquise pour le bloc communal, celle-ci ne traduirait pour une partie de la doctrine qu’« une spécialisation en trompe l’œil »39 de la fiscalité locale car cette spécialisation n’est toujours pas acquise en tant que fondement de la répartition des recettes fiscales entre les différentes collectivités. L'aspiration à une spécialisation de la fiscalité locale, reposant sur l'affectation exclusive d'une imposition à une catégorie unique de collectivités, constitue une problématique récurrente du débat sur la réforme de la fiscalité locale40.. S’inscrivant dans la continuité des travaux de la commission Fouquet sur la réforme de la taxe professionnelle41, le rapport Bur-Richard42 soulignait en 2018 que la suppression de la taxe d'habitation offrait une opportunité pour clarifier la répartition des ressources fiscales par échelon territorial. Une telle architecture fiscale présente un double intérêt : elle permet au contribuable d'identifier précisément l'autorité détentrice du pouvoir fiscal pour chaque impôt, renforçant ainsi la responsabilité politique des élus locaux, et restaure une plus grande lisibilité dans le financement des politiques publiques locales43. Au-delà du niveau de répartition des recettes, l'organisation administrative et juridique de la fiscalité locale se caractérise par un profond éclatement normatif, les sources du droit étant dispersées entre le code général des impôts, le code général des collectivités territoriales, le code des impositions sur les biens et services (CIBS), ainsi que divers textes isolés44. Cette fragmentation se reflète dans la multiplicité des acteurs institutionnels impliqués, où la gestion est partagée entre la DGFIP, la DGCL, les services propres des collectivités pour des taxes spécifiques comme la taxe de séjour, voire, historiquement, l'administration des douanes.
 
@@ -418,7 +402,6 @@ Avant la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010 portant la
 [^46]: 46 Cf. 1.1.1 ci-dessus et rapport particulier n° 4 consacré à l’autonomie financières. Article 72-2 de la Constitution : « les recettes fiscales et les autres ressources propres des collectivités territoriales représentent, pour chaque catégorie de collectivités, une part déterminante de l’ensemble de leurs ressources » et l’article LO. 1114-2 du CGCT.
 
 <!-- p. 19 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 19 -->
 
 ### Graphique n° 6 : Répartition des impôts directs et des autres contributions entre les collectivités territoriales en 2011 et 2024
 
@@ -459,7 +442,6 @@ Source : Rapporteurs, d’après chiffres du DESL ; comptes consolidé (Source :
 [^48]: 48 LOI n° 2015-1785 du 29 décembre 2015 de finances pour 2016
 
 <!-- p. 20 -->
-<!-- entete-page: 20 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 Cette trajectoire s'est accélérée à compter de 2021 dans le cadre de la politique de baisse des impôts de production. Le plan de relance49 a conduit à une réduction de moitié des valeurs locatives industrielles et à la suppression progressive de la CVAE50, dont le terme définitif est désormais fixé à 2030 par la loi de finances pour 2025. Ces mesures ont entraîné une baisse faciale des recettes fiscales locales de 33 % en 2021, le produit chutant de 97,8 à 65,6 Md€. Cette contraction est toutefois restée neutre pour les budgets locaux, l'État ayant compensé ces pertes par des transferts massifs de TVA, à hauteur de 32,6 Md€ sur un total de 37,4 Md€. Selon la Cour des comptes, ce mécanisme de compensation par la TVA a procuré un gain net estimé à plus de 4 milliards d'euros en 2022 pour les collectivités. Enfin, pour soutenir l'attractivité économique, l'État a instauré en 2023 un fonds national doté de 600 M€, utilisant une fraction de la TVA pour inciter à l'implantation d'activités nouvelles.
 
@@ -482,7 +464,6 @@ Cette trajectoire s'est accélérée à compter de 2021 dans le cadre de la poli
 [^51]: 51 Avis du Conseil économique, social et environnemental, Pour une réforme globale de la fiscalité locale, Conseil économique, social et environnemental, 10 avril 2018,
 
 <!-- p. 21 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 21 -->
 
 ## 1.1.4. Les réformes de la décennie 2010 ont restructuré l'exercice des compétences sans unifier la trajectoire des dépenses locales
 
@@ -507,14 +488,12 @@ Au cours de la décennie 2010, l’architecture institutionnelle a connu plusieu
 [^59]: 59 À travers le SRADDT, qui englobe des thématiques transversales telles que la mobilité, l'énergie et la gestion des déchets
 
 <!-- p. 22 -->
-<!-- entete-page: 22 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 [^60]: 60 LOI n° 2015-1785 du 29 décembre 2015 de finances pour 2015
 
 [^61]: 61 Loi n° 2015-29 du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral
 
 <!-- p. 23 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 23 -->
 
 <!-- tableau id=p023-t102 pages=23 -->
 - **Titre** : Tableau n° 6 : Présentation simplifiée des compétences des collectivités territoriales
@@ -538,7 +517,6 @@ Au cours de la décennie 2010, l’architecture institutionnelle a connu plusieu
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 <!-- tableau id=p024-t089 pages=24 -->
 - **Titre** : Tableau n° 7 : Compétences à chef de filât par strate de collectivité en 2024
@@ -561,7 +539,6 @@ Selon la Cour des comptes62, la participation des collectivités territoriales �
 [^64]: 64 Note d’analyse n°159 « Dépenses locales : pour un nouveau contrat entre collectivités et État », avril 2026.
 
 <!-- p. 25 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 25 -->
 
 ### Graphique n° 7 : Écarts de structure entre la France et une sélection de pays européens, en points des dépenses totales, en 2009 et 2023
 
@@ -584,7 +561,6 @@ Dépenses d'intervention Charges financières
 Source : rapporteurs, d’après données du DESL
 
 <!-- p. 26 -->
-<!-- entete-page: 26 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 ### Graphique n° 9 : Répartition des dépenses de fonctionnement des CT en 2024
 
@@ -615,7 +591,6 @@ Source : rapporteurs, d’après données du DESL L’échelon départemental co
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 27 -->
 
 <!-- tableau id=p027-t089 pages=27 -->
 - **Titre** : Tableau n° 9 : Excédent de la section de fonctionnement en 2024 (en Md€)
@@ -636,7 +611,6 @@ Source : données OFGL Au sein du bloc communal, les dépenses d’investissemen
 [^65]: 65 Hors établissements publics locaux, des syndicats mixtes ou encore des services départements d’incendie et de secours.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 Alors que les collectivités doivent faire face à des charges d'investissement lourdes pour la transition écologique et à des dépenses de fonctionnement en partie rigides, un certain nombre d’interrogation se porte sur la nature même de leurs recettes. Le rapport Bur-Richard66 préconisait ainsi de répartir la ressource entre niveaux de collectivités en cohérence avec leurs missions, pour simplifier l’organisation générale, générer des économies et responsabiliser les décideurs. L'organisation institutionnelle telle qu’issue de la loi NOTRe de 2015 se caractérise par une spécialisation croissante des blocs de compétences, actée par la suppression de la clause de compétence générale pour les départements et les régions. Ce resserrement voit les régions se concentrer sur les leviers du développement local, tandis que les départements se recentrent sur l'action sociale et les missions territoriales structurantes comme la gestion des collèges, de la voirie et le soutien aux communes. Cette logique repose sur un principe d'adossement où, par exemple, la fiscalité économique devrait prioritairement financer les politiques de développement des entreprises. Un tel couplage permettrait d'instaurer un véritable mécanisme d'intéressement pour les collectivités et leurs groupements, en liant directement le dynamisme de leurs recettes territoriales à l'efficacité des politiques publiques qu'ils déploient sur leur bassin de vie, mais il peut aussi accroître les inégalités de ressources, les collectivités déjà attractives économiquement bénéficiant de recettes supplémentaires. Dans son avis rendu en 201867, le CESE plaidait également pour une architecture fiscale fondée sur une corrélation étroite entre l'origine de la ressource et la finalité de la compétence. Cette approche préconisait une affectation différenciée des fractions d'impôts nationaux selon l'échelon territorial, dans laquelle les départements percevraient une part de contribution sociale généralisée (CSG) pour financer leurs politiques de solidarité, tandis que le bloc intercommunal recevrait une fraction de l'impôt sur le revenu, en résonance avec ses compétences de proximité liées au cadre de vie quotidien. Cette interrogation sur la cohérence des recettes peut aussi être formulée différemment. La problématique est alors moins celle d’une liaison sectorielle entre l’assiette des impôts locaux et les dépenses financées, que la capacité du rendement de la fiscalité locale à évoluer de concert avec l’évolution spontanée des dépenses de la strate concernée. Cette logique apparaît d'autant plus pertinente pour les départements, dont la structure budgétaire et la trajectoire des dépenses les singularisent fortement par rapport aux autres strates de collectivités. Leur situation spécifique, marquée par une forte exposition aux cycles sociaux, justifie un examen approfondi de l'adéquation de leurs ressources à leurs compétences.
 
@@ -649,7 +623,6 @@ Si les départements ont perdu la compétence générale, leurs compétences d�
 [^67]: 67 Avis du Conseil économique, social et environnemental, Pour une réforme globale de la fiscalité locale, précité
 
 <!-- p. 29 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 29 -->
 
 Graphique n° 11 :  Dépenses de fonctionnement par fonction 2024 (en Md€)
 
@@ -666,7 +639,6 @@ Source : rapporteurs, d’après chiffres DESL
 [^69]: 69 Articles L213-1 et L214-4 du Code de l’éducation
 
 <!-- p. 30 -->
-<!-- entete-page: 30 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 À titre de comparaison, les dépenses de fonctionnement par fonction des autres strates se décomposent de la façon suivante en 2024 :
 
@@ -683,7 +655,6 @@ Graphique n° 14 :  Dépenses de fonctionnement par fonction des régions en 202
 Source : rapporteurs, d’après chiffre DESL
 
 <!-- p. 31 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 31 -->
 
 L'importance relative des dépenses consacrées aux transports et aux infrastructures concrétise l'affirmation de la région comme chef de file de la mobilité et de l'aménagement du territoire, accélérée par les lois NOTRe et LOM70. L'action régionale se caractérise par une forte intensité en capital, conjuguant d'importantes dépenses d'investissement matériel (renouvellement du matériel roulant, modernisation des réseaux ferroviaires régionaux et infrastructures routières) et des contributions d'exploitation lourdes pour la compensation des obligations de service public. Pour leur part, les recettes de fonctionnement des départements ont progressé de près de 10 Md€ depuis 2012, soit environ 18 %, pour atteindre plus de 70 Md€ en 2024. Entre 2012 et 2022, les recettes des départements ont même progressé davantage que l’inflation cumulée (12,6 % contre 12,3%), là où les dépenses de fonctionnement progressaient d’environ 10 %. Cette évolution n’a pas eu d’impact significatif en matière d’autofinancement. Alors que les départements dégageaient une épargne brute de 5 Md€71 en 2012, cet excédent a dépassé 7 Md€ en 2023.
 
@@ -692,7 +663,6 @@ L'importance relative des dépenses consacrées aux transports et aux infrastruc
 [^71]: 71 Les finances des collectivités territoriales en 2012, OFGL
 
 <!-- p. 32 -->
-<!-- entete-page: 32 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 Graphique n° 15 :  Recettes de fonctionnement des départements en 2011 et 2024
 
@@ -711,7 +681,6 @@ Source : rapporteurs, d’après DESL L’architecture financière des départem
 [^73]: 73 Article L. 3334-16-3 du CGCT
 
 <!-- p. 33 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 33 -->
 
 Toutefois, le caractère figé du FMDI limite son efficacité face à l'augmentation annuelle continue de cette charge. En complément, le fonds de sauvegarde intervient comme un mécanisme de secours exceptionnel pour les collectivités les plus vulnérables, fragilisées simultanément par la volatilité de leurs recettes de DMTO et l'alourdissement de leurs obligations sociales. Enfin, ce système est complété par les concours de la Caisse Nationale de Solidarité pour l'Autonomie (CNSA), financés notamment par une fraction du produit de la CSG, renforçant ainsi la dépendance des départements à des financements nationaux pour l'exercice de leurs compétences de solidarité. Depuis 2012, on note une progression globale des ressources, paradoxalement corrélée à un affaiblissement structurel de leurs marges de manœuvre fiscales. Si le dynamisme des recettes est porté, depuis 2018, par l'affectation d'une fraction de TVA (20,70 Md€ en 2024) en compensation de la suppression de la part départementale de TFPB et de la CVAE, ce basculement a profondément altéré la nature du budget des départements. En substituant à la fiscalité directe, sur laquelle les élus disposaient d'un pouvoir de taux, une fiscalité transférée non pilotable directement, il en est résulté une rigidification du panier de recettes départemental. En 2024, ce processus aboutit à une structure où près de la moitié des recettes de fonctionnement repose sur une fiscalité transférée. Les DMTO  sur lesquels les départements bénéficient d’un pouvoir de taux, sont par ailleurs en pratique dans la majorité des cas au taux maximum prévu par la loi Ces mutations réduisent significativement les marges de manœuvre budgétaires des départements et fragilisent leur capacité d'ajustement face à l'évolution de leurs dépenses obligatoires.
 
@@ -720,7 +689,6 @@ Graphique n° 17 :  Décomposition des recettes des départements en 2024 (en %)
 Source : rapporteurs, d’après chiffres du DESL La combinaison d'une fiscalité privée de pouvoir de taux et de dépenses juridiquement obligatoires et structurellement dynamiques crée un effet de ciseau d'une dimension inédite. En l'absence de capacité de modulation des recettes pour absorber l'impact des chocs conjoncturels ou des revalorisations nationales des prestations d'aide sociale, l'ajustement budgétaire s'opère par l’écrasement des dépenses non sociales (investissements, entretien des infrastructures routières et soutien financier à l'ingénierie territoriale au profit des communes rurales).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 Cette situation induit une vulnérabilité accrue face à la volatilité des DMTO, dont la répartition territoriale demeure par ailleurs profondément inégale. Cette instabilité structurelle impose ainsi la mise en œuvre de mécanismes de régulation et de mise en réserve des ressources74, que ce soit à l'échelle locale ou par l'intermédiaire du Comité des finances locales (CFL), afin de sécuriser les trajectoires budgétaires départementales.
 
@@ -741,7 +709,6 @@ Cette situation induit une vulnérabilité accrue face à la volatilité des DMT
 [^74]: 74 Article 12 du décret du 15 juillet 2022, portant diverses mesures relatives aux dotations de l’État aux collectivités territoriales, à la péréquation des ressources fiscales, à la fiscalité locale et aux règles budgétaires et comptables applicables aux collectivités territoriales, prévoit les conditions et les modalités d’affectation en réserves budgétaires des recettes de DMTO perçues par les départements. Cette mise en réserve est codifiée au nouvel article R.3321-4 du CGCT
 
 <!-- p. 35 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 35 -->
 
 Dans un rapport relatif aux dynamiques des dépenses sociales75, les inspections générales ont alerté sur les risques pesant sur la soutenabilité financière des départements dans les années à venir. En effet, les départements devront faire face au vieillissement démographique, qui devrait s’accélérer à compter de 2030, et qui sera, toutes choses égales par ailleurs, un facteur de fragilisation de leur situation financière.
 
@@ -772,7 +739,6 @@ Solde de gestion traduisant la différence entre les recettes et les dépenses d
 [^79]: 79 Solde des opérations réelles de la section de fonctionnement (recettes réelles de fonctionnement – dépenses réelles de fonctionnement y compris les intérêts de la dette)
 
 <!-- p. 36 -->
-<!-- entete-page: 36 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 ### Graphique n° 18 : Évolution du taux d’épargne brute des collectivités territoriales et de leurs groupements
 
@@ -785,7 +751,6 @@ Dans un rapport de juillet 202580, la Cour des comptes souligne la santé financ
 [^80]: 80 Les finances publiques locales – Fascicule 1, Cour des Comptes – Juillet 2025
 
 <!-- p. 37 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 37 -->
 
 ### Graphique n° 19 : Évolution des produits, des bases et des taux moyens de la TFPB, de 2014 à 2024
 
@@ -798,7 +763,6 @@ Source : DGCL. Données DGFiP, REI (données 2024) ; Banatic Depuis 201981, on o
 [^83]: 83 Solde positif du compte du Trésor
 
 <!-- p. 38 -->
-<!-- entete-page: 38 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 ### Graphique n° 20 : Trésorerie du bloc communal (en Md€)
 
@@ -811,7 +775,6 @@ Source : IGA-IGF, La rationalisation du soutien de l’Etat à l’investissemen
 [^84]: 84 Majoritairement des communes de montagne et dans une proportion plus faible des communes touristiques.
 
 <!-- p. 39 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 39 -->
 
 Si elles disposent d’un panier de recettes diversifiées et dynamiques, les communes peuvent s’appuyer par ailleurs sur un potentiel de recettes fiscales non encore exploité du fait du retard pris par  la révision des valeurs locatives des locaux d’habitation, mais également du levier tarifaire, encore sous-exploité85.
 
@@ -832,7 +795,6 @@ Avant le rebond des recettes de DMTO en 2025 (cf. 1.1.4.3 ci-avant), la situatio
 [^90]: 90 BIS sur les finances des départements, septembre 2025
 
 <!-- p. 40 -->
-<!-- entete-page: 40 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 La trésorerie des départements subit également au cours de cette période une détérioration rapide. Elle a été presque divisée par deux (-45%) entre fin 2022 et fin 2024 malgré l'inflation. En 2024, un département sur trois se trouvait sous le seuil d'alerte, et 12 départements avaient même une épargne nette négative. En 2025, le nombre de départements en zone d’alerte était toutefois retombé à 20 en raison notamment de la remontée du montant des DMTO.
 
@@ -847,7 +809,6 @@ Source : DGCL. Données DGFiP, comptes de gestion - budgets principaux. Évoluti
 [^91]: 91 BIS sur les finances des régions, septembre 2025
 
 <!-- p. 41 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 41 -->
 
 Le taux d’épargne brute des régions diminue sur longue période mais reste à un niveau supérieur par rapport aux autres strates de collectivités locales : l’épargne brute constitue la première ressource d’investissement des régions (à hauteur de 45 % des recettes d’investissement), à parité avec les dotations et les subventions (45 %), constituées en partie de fonds européens dont elles assurent pour une part la gestion. Même s’il a chuté entre 2008 et 2014, le taux d’épargne brute des régions s’établit par ailleurs autour de 20 % depuis lors, ce qui démontre une capacité à dégager de l’excédent dans la section de fonctionnement de leurs budgets. Aucune région n’a un taux d’épargne brute inférieur au seuil d’alerte de 8 %.
 
@@ -868,7 +829,6 @@ La structure de la fiscalité locale était complexe avant 2010 : outre les impo
 [^93]: 93 X. Cabannes, B. Poujade, « Introduction. Fiscalité locale : perspectives d’évolution », Revue française de finances publiques, 2015/3, n° 131, pp. 3 à 5.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 La complexité s’est accrue en particulier avec le développement de la fiscalité nationale partagée, en particulier à partir de 2018. Cette fiscalité appartient à la catégorie de la fiscalité locale en tant qu’elle est considérée comme une ressource propre au sens de l’autonomie financière locale (article LO. 1114-2 du code général des collectivités territoriales). Cette fiscalité nationale partagée a contribué à une diversification des sources de financement des collectivités territoriales et, par-là même, à l’accroissement de sa complexité. Si une affectation de taxe sur la valeur ajoutée a été initialement mise en place uniquement au profit des régions afin de remplacer la dotation globale de fonctionnement en 2018, à la demande des conseils régionaux pour bénéficier du dynamisme de cet impôt, cette affectation a été largement étendue depuis lors, spécifiquement afin de compenser la baisse des impôts de production. Elle constitue désormais à part entière une source de financement des collectivités territoriales, toutes strates de collectivités confondues. Au-delà, la multiplication des taxes additionnelles participe de la complexité de la structure de la fiscalité locale. Ces taxes additionnelles ne sont pas toujours affectées aux collectivités territoriales. En revanche, elles peuvent être adossées à des taxes dont bénéficient les collectivités. Par exemple, la taxe de séjour existe depuis la loi du 13 avril 1910 au profit du bloc communal. Une première taxe additionnelle de 10 % a été créée au profit des départements par la loi du 26 mars 192794. Dans la période récente, quatre taxes additionnelles à la taxe de séjour ont été créées, au profit de la Société de la Ligne Nouvelle Provence Côte d'Azur, la Société du Grand Projet du Sud-Ouest et la Société de la Ligne Nouvelle Montpellier-Perpignan (créées à compter de 2023, au taux de 34 %), de la Société des grands projets (créée en 2024, au taux de 15 %) et Île-de-France Mobilités (créée en 2024, au taux de 200 %), ce dans le but de financer des projets spécifiques, sans pour autant prévoir le caractère temporaire de ces taxes. Ces taxes additionnelles suivent un circuit de recouvrement particulièrement complexe : recouvrées par les collectivités territoriales, elles doivent ensuite être reversées aux personnes morales bénéficiaires, ce qui peut occasionner des difficultés pratiques95. Ainsi, sans que les collectivités puissent bénéficier de leur produit, elles sont associées à ces prélèvements, au détriment de l’intelligibilité du système fiscal. Certaines collectivités choisissent toutefois de préciser sur leurs applicatifs de déclaration qu’elles ne sont pas décisionnaires de certaines taxes qu’elles collectent96. Malgré cette complexité, il doit être observé que le nombre et le volume des impositions de toute nature à faible rendement affectées aux collectivités n’est pas majoritaire dans le niveau global des impositions de toute nature à faible rendement, tous affectataires confondus. Sur 192 taxes à faible rendement identifiées, 41 sont affectées aux collectivités locales97. La complexité et le manque de lisibilité du système fiscal local résultent aussi d’autres facteurs qui préexistaient avant 2010 sans que les réformes qui ont suivi aient permis d’y remédier complétement. En premier lieu, les impositions sont réparties entre les différentes strates de collectivités (voir infra § 3.3). De plus, les impositions facultatives ont pour conséquence que, d’une collectivité à l’autre, des modalités de financement différentes des services publics sont mises en œuvre. Il en est ainsi notamment de la taxe d’enlèvement des ordures ménagères ou encore de la taxe dite « GEMAPI » (pour « Gestion des milieux aquatiques et prévention des inondations »). Enfin, des régimes souvent complexes sont prévus pour ces impositions qui rendent leur appréhension par le citoyen malaisée. A titre d’illustration, un amendement parlementaire a été adopté à l’article 89 de la loi de finances pour 2025 dont l’objectif était de maintenir l’assujettissement et le paiement de la cotisation foncière des entreprises dans le cas de sites industriels en cours de démantèlement et de dépollution, afin d’encourager l’achèvement dudit démantèlement et de répondre à une problématique de certaines collectivités locales où des sites qui ne sont plus en activité ne sont néanmoins pas déconstruits. Ce dispositif s’est avéré inapplicable dans les faits et a finalement été supprimé dès l’année suivante98 : l’imposition est due sur une activité en cours au 1er janvier de l’année ; en l’absence d’activité, il n’est pas possible de percevoir la cotisation foncière des entreprises, la mesure ne devenant applicable que l’année de la cessation d’activité. En outre, quand bien même cette imposition serait possible, celle-ci serait nulle puisque la CFE a pour base d'imposition les biens fonciers dont le redevable dispose pour son activité. Or, en cas de démantèlement, le redevable ne dispose plus des biens pour son activité.
 
@@ -881,7 +841,6 @@ La complexité s’est accrue en particulier avec le développement de la fiscal
 [^97]: 97 CPO, « Les impôts et taxes affectées », Les notes du CPO, n° 8, septembre 2024.
 
 <!-- p. 43 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 43 -->
 
 ## 1.3.2. Un pouvoir de taux différent entre strates de collectivités
 
@@ -905,7 +864,6 @@ Les réformes récentes ont accentué les différences entre strates de collecti
 [^99]: 99 Source DGFIP, Taux de la fiscalité directe 2025 votés par les communes et Taux de la fiscalité directe 2025 votés par les EPCI.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 1 822 ont un taux supérieur ou égal à 50 %, procurant une marge d’augmentation du taux de taxe foncière sur les propriétés bâties de +100 % à la plupart d’entre elles. De plus, les communes ont bénéficié en matière de pouvoir de taux d’une réforme récente relative à la taxe sur la vacance des locaux d’habitation. Selon l’exposé sommaire de l’amendement n° 3460 au projet de loi de finances pour 2026 du gouvernement100 qui l’a instituée, elle permet de substituer à la taxe sur les logements vacants en zone tendue et à la taxe d’habitation sur les logements vacants en zone non tendue, une seule imposition affectée au bloc communal distincte de la taxe d’habitation sur les résidences secondaires. Facultative, elle a pour objectif de renforcer les outils à la main des communes pour lutter contre la vacance des locaux d’habitation. Le pouvoir de taux qui y est instauré est plus favorable aux communes que les anciennes dispositions. Il s’agit d’un pouvoir de taux autonome sans règle de lien, les collectivités étant par suite libres de choisir leur taux dans la fourchette prévue par le législateur. Sur délibération, la commune peut choisir d’atteindre le taux de 60 % (à partir de la deuxième année de vacance) en zone tendue, et de 50 % en zone non tendue. S’agissant des départements, le pouvoir de taux est limité aux droits de mutation à titre onéreux et à la taxe d’aménagement. Ainsi, pour les droits de mutation à titre onéreux, le taux était jusqu’à la loi de finances pour 2025 limité à 4,5 %. L’article 116 de la loi de finances pour 2025, afin d’augmenter les possibilités de financement des départements, a autorisé les départements à augmenter le taux de 0,5 % pour atteindre 5 %, pour une période transitoire allant du 1er avril 2025 au 31 mars 2028. L’augmentation est exclue pour les primo-accédants dans le cadre de l’acquisition de leur résidence principale. L’article donne également la faculté aux départements de réduire, voire d’exonérer, de droits de mutation à titre onéreux les primo-accédants, sous conditions. Cette mesure a également permis d’améliorer leur pouvoir de taux, dès lors que la plupart des départements avaient atteint le plafond de taux. Au 1er juillet 2026, 89 départements avaient choisi de mettre en œuvre leur pouvoir de taux pour augmenter le taux des droits de mutation à titre onéreux à 5 %. Par ailleurs, la part départementale de la taxe d’aménagement ne peut excéder 2,5 %101. Les régions ont, quant à elles, enregistré une perte de leur pouvoir de taux à la suite de la réforme de la taxe professionnelle de 2010. Avec la taxe professionnelle, les régions bénéficiaient d’un pouvoir de taux qui s’appliquait sur 58 % de la base imposable102. Contrairement à la cotisation foncière des entreprises, au bénéfice des communes, la CVAE issue de la réforme de 2010 voyait son taux fixé au niveau national. Ainsi, les régions ont perdu leur pouvoir de taux principal à cette occasion. Aujourd’hui, elles bénéficient d’un pouvoir de taux sur la taxe sur les certificats d’immatriculation103. Le pouvoir de taux prend la forme du choix d’un tarif. Ce choix est cependant limité par un plafond de 60 €, le produit de la taxe étant obtenu en multipliant ce tarif à la puissance administrative du véhicule. En matière de taxe d’aménagement, seule la région Île-de-France est autorisée à l’instituer104, et son taux est limité à 1 %105. Le taux peut être différencié selon les départements de la région.
 
@@ -922,7 +880,6 @@ Les réformes récentes ont accentué les différences entre strates de collecti
 [^105]: 105 Article 1635 quater M, III du code général des impôts.
 
 <!-- p. 45 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 45 -->
 
 ## 1.3.3. Une spécialisation « souple » des impôts locaux
 
@@ -947,7 +904,6 @@ Depuis 2010, les réformes de la fiscalité locale ont eu des conséquences sur 
 [^112]: 112 Article 113 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 ## 1.4.1. Pour les collectivités territoriales, un gain initial résultant de la restructuration de leur financement
 
@@ -964,7 +920,6 @@ La suppression de la taxe d’habitation sur les résidences principales a été
 [^115]: 115 CC, 28 décembre 2017, n° 2017-758 DC, Loi de finances pour 2018, cons. 15.
 
 <!-- p. 47 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 47 -->
 
 ### Tableau n° 12 : Présentation des étapes de la suppression de la taxe d’habitation sur les résidences principales
 
@@ -981,7 +936,6 @@ L’objectif du coefficient correcteur (ou « COCO »), créé par la loi de fin
 - En pratique, le coefficient correcteur se traduit chaque année, pour les communes surcompensées, par une retenue sur le versement des recettes de taxe foncière sur les propriétés bâties et, pour les communes sous-compensées, par le versement d’un complément de recettes de taxe foncière sur les propriétés bâties. En complément, un abondement de l’État constitué d’une fraction des frais de gestion prélevés sur les impositions locales est versé, afin de garantir les ressources des communes sous-compensées qui ne seraient pas couvertes par les montants versés par les communes surcompensées. Il s’agit ainsi d’une compensation dynamique financée par des recettes fiscales locales qui évoluent comme les bases de taxe foncière sur les propriétés bâties. Plusieurs adaptations du dispositif sont intervenues en faveur des communes.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 L’article 29 de la loi de finances pour 2021 a étendu son application pour prendre en compte dans son calcul la dotation de l’État afférente à la réforme des impôts de production afin d’en neutraliser les effets. L’article 41 de la loi de finances pour 2022 a révisé le calcul : les rôles supplémentaires de taxe foncière sur les propriétés bâties ne sont plus pris en compte dans le panier de ressources transférées, afin d’éviter les coefficients correcteurs négatifs en raison de rôles supplémentaires de taxe foncière trop importants ; les rôles supplémentaires de taxe d’habitation au titre de 2020 émis entre le 1er janvier et le 15 novembre 2021 sont pris en compte dans le panier de ressources supprimées pour tenir compte des difficultés de mise à jour des bases d’imposition de la taxe lors de la crise sanitaire. Enfin, il a été ajouté à la règle de calcul du coefficient correcteur le produit de la part de taxe affecté au syndicat de communes116. Plusieurs critiques ont été émises à l’égard de ce coefficient correcteur117 : les effets de seuils affectent négativement le coefficient en raison du seuil de 10 000 € ; les communes rurales seraient pénalisées par rapport aux communes urbaines ; il aurait pour conséquence une perte de lien entre la fiscalité locale et le territoire. Source : rapporteurs Les départements, en raison de la perte de taxe foncière, ont également bénéficié d’un transfert de taxe sur la valeur ajoutée. Enfin, une dotation a été octroyée aux régions pour compenser la perte des frais de gestion de la taxe d’habitation. Au total, la Cour des comptes a estimé le gain de cette réforme pour les collectivités territoriales, après déduction de l’incidence de l’augmentation des bases des impôts locaux concernés en 2021 (+ 0,2 %) et 2022 (+ 3,4 %), à 4,3 Md€ en 2022, en raison de la dynamique de taxe sur la valeur ajoutée118. Ce gain s’est atténué par la suite en raison « d’un « effet de ciseau » entre d’une part la progression ralentie des recettes de taxe sur la valeur ajoutée par rapport au produit intérieur brut en 2023 (élasticité de 0,3) et à nouveau en 2024 (une élasticité de 0,3 est aujourd’hui anticipée) et, d’autre part, une forte revalorisation des bases des impôts locaux en fonction de l’inflation constatée (+ 3,9 % en 2024, après +7,1 % en 2023, +3,4 % en 2022 et +0,2% en 2021) »119.
 
@@ -998,7 +952,6 @@ La taxe d’habitation sur les résidences principales constituait un impôt inj
 [^119]: 119 Cour des comptes, « L’évolution de la répartition des impôts locaux entre ménages et entreprises et la (dé)territorialisation de l’impôt », janvier 2025.
 
 <!-- p. 49 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 49 -->
 
 Par ailleurs, la suppression de la taxe d’habitation sur les résidences principales aurait privé les communes de tout « retour sur investissement » en cas d’investissement local ou d’accueil de populations nouvelles. La fin de la taxe d’habitation priverait ainsi les communes vertueuses d’une récompense, sous forme de rentrées fiscales additionnelles, si les valeurs locatives de la commune sont soutenues par les effets de la politique de développement de la collectivité ou par l’accroissement de la population. Toutefois, les communes demeurent directement intéressées par la dynamique des valeurs locatives, au titre de la taxe foncière, mais également au titre des compensations de la perte de taxe d’habitation qui, par le jeu du coefficient correcteur (« CoCo »), assure à la commune une recette indexée sur la dynamique qui aurait été celle de la taxe d’habitation si elle avait subsisté.
 
@@ -1039,7 +992,6 @@ Le graphique ci-dessous présente l’évolution du rendement de l’ancienne ta
 [^120]: 120 Article 1467, 2° du code général des impôts.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 <!-- tableau id=p050-t064 pages=50 -->
 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
@@ -1082,7 +1034,6 @@ Les valeurs locatives des établissements industriels ont fait l’objet d’une
 [^122]: 122 Article 129 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026.
 
 <!-- p. 51 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 51 -->
 
 (99,2 % en 2021, 98,5 % en 2022, puis 95,5 % en 2023) compte tenu de l’augmentation tendancielle des taux de taxe foncière sur les propriétés bâties et de cotisation foncière des entreprises123.
 
@@ -1103,7 +1054,6 @@ Certaines réformes de la fiscalité locale peuvent avoir un effet positif sur l
 [^126]: 126 Article 1518 bis du code général des impôts.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 Graphique n° 25 :  Partage de la TVA nette totale depuis 2017
 
@@ -1116,7 +1066,6 @@ Source : direction du budget Au total, les pertes de recettes pour l’Etat des 
 [^129]: 129 Cour des comptes, « L’évolution de la répartition des impôts locaux entre ménages et entreprises et la (dé)territorialisation de l’impôt », janvier 2025.
 
 <!-- p. 53 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 53 -->
 
 ### compensations de l’État aux collectivités territoriales ont été financées une augmentation de sa dette.
 
@@ -1131,7 +1080,6 @@ Comme le constate le baromètre des prélèvements fiscaux et sociaux en France 
 [^131]: 131 Baromètre des prélèvements fiscaux et sociaux, Troisième édition (2025) et mise en perspective, Colloque - 20e anniversaire du CPO, 27 novembre 2025. L’observation des résultats du baromètre fait même apparaître une diminution de la confiance dans l’utilisation de l’argent public par l’Etat tandis que, globalement, le niveau reste similaire pour les communes et les départements.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 ## 1.4.3.2. Une réduction du champ d’application de la fiscalité directe locale dont il résulte une baisse du nombre de contribuables locaux
 
@@ -1154,7 +1102,6 @@ Une récente analyse de la Cour des comptes, dont certains éléments sont rappe
 [^137]: 137 Cour des comptes, « L’évolution de la répartition des impôts locaux entre ménages et entreprises et la (dé)territorialisation de l’impôt », janvier 2025.
 
 <!-- p. 55 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 55 -->
 
 # 2. Les scénarios d'évolution de la structure de la fiscalité locale
 
@@ -1171,7 +1118,6 @@ Il existe des objectifs généraux qui tendent vers une évolution de la fiscali
 [^140]: 140 Données Eurostat.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 ## 2.1.1. Des objectifs revendiqués différents selon les strates de collectivités pour justifier la création d’un nouvel impôt local
 
@@ -1202,7 +1148,6 @@ Une des justifications d’un nouvel impôt local est la demande d’accroisseme
 [^145]: 145 Article 7 de la loi constitutionnelle n° 2003-276 du 28 mars 2003.
 
 <!-- p. 57 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 57 -->
 
 ### Tableau n° 15 : Evolution du ratio d’autonomie financière depuis 2003
 
@@ -1215,7 +1160,6 @@ Source : rapport sur les finances locales annexé au projet de loi de finances p
 [^148]: 148 Et, pour la région Île-de-France, à la taxe d’aménagement, mais dans la limite de 1 %.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 Pour mémoire, le sujet de l’autonomie financière locale est étudié par le rapport particulier n° 4.
 
@@ -1226,7 +1170,6 @@ En réponse à la suppression de la taxe d’habitation sur les résidences prin
 [^149]: 149 Michel Verpeaux, « La décentralisation et la démocratie locale », Titre VII, n° 9, octobre 2022.
 
 <!-- p. 59 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 59 -->
 
 ## 2.1.2. Des objectifs annexes
 
@@ -1239,7 +1182,6 @@ Des propositions de création d’un impôt local sont régulièrement présent�
 [^150]: 150 Rapport d’information sur l’articulation des politiques publiques ayant un impact sur la lutte contre l’artificialisation des sols, Assemblée nationale, Mmes Sandrine Le Feur et Constance de Pélichy, 9 avril 2025.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 ## 2.2.1. Un nouvel impôt local ?
 
@@ -1264,7 +1206,6 @@ Si le gouvernement avait proposé d’initier une réflexion à ce sujet en 2024
 [^156]: 156 Le Monde, « Budget : François Bayrou rejette l’idée de créer un nouvel impôt local », 30 avril 2025.
 
 <!-- p. 61 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 61 -->
 
 ### Détail des propositions de création d’une contribution civique universelle
 
@@ -1303,7 +1244,6 @@ Un impôt forfaitaire par tête soulève une question de conformité au principe
 Il conviendrait donc que l’impôt soit suffisamment modulé selon le revenu par part (ou le bénéfice s’il a vocation à s’appliquer aussi aux entreprises) pour qu’il puisse être présenté comme un impôt frappant le revenu (ou le bénéfice). Or, un barème avec des montants forfaitaires pour différentes tranches de revenu par part participerait de la complexité du système fiscal local.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 En deuxième lieu, une telle imposition pourrait être perçue comme une forme de rétablissement de la taxe d’habitation sur les résidences principales. Au-delà, un impôt forfaitaire, légèrement modulé selon le revenu, pourrait être perçu comme injuste et porteur d’un risque de faible acceptabilité. En effet, ce type d’imposition présente de grandes similitudes avec l’expérience de la poll tax du gouvernement de Margaret Thatcher, en 1990 ; devant les violentes contestations, cet impôt avait été supprimé un an après son instauration. Outre les contestations d’ordre politique, l’administration britannique avait rencontré de nombreuses difficultés de gestion du fait de stratégies pour échapper à l’imposition notamment par certaines populations très mobiles, sachant qu’elles s’attachaient à changer de collectivité avant la date de réception de l’avis d’impôt. La principale critique relevait de ce qu’elle était injuste, inutilement onéreuse pour les personnes les plus modestes, en dépit des tarifs moins élevés, en particulier pour les étudiants et les personnes sans emploi.
 
@@ -1328,7 +1268,6 @@ En premier lieu, les exigences constitutionnelles liées à un tel impôt ne per
 [^159]: 159 Voir en ce sens France Urbaine, « Impôt résidentiel local : être force de proposition », 26 janvier 2024.
 
 <!-- p. 63 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 63 -->
 
 ### Jurisprudence du Conseil constitutionnel sur le cumul d’impositions pesant sur un même revenu
 
@@ -1355,7 +1294,6 @@ Or, le taux marginal d’imposition maximum d’une personne percevant des reven
 [^162]: 162 (45 + 4) x 93,2 % + 17,2, soit les taux maxima d’IR et de CEHR appliqués à une assiette calculée après déduction partielle de la CSG (6,8 %), auxquels est ajouté le taux global de prélèvements sociaux applicable à ces revenus du patrimoine.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 En second lieu, un tel impôt pourrait conduire à prélever un impôt d’un montant différent sur deux foyers fiscaux aux capacités contributives identiques, au seul motif qu’ils résident dans le ressort géographique de collectivités territoriales distinctes. Selon une jurisprudence constante du Conseil constitutionnel, « le principe d’égalité ne s’oppose ni à ce que le législateur règle de façon différente des situations différentes, ni à ce qu’il déroge à l’égalité pour des raisons d’intérêt général, pourvu que, dans l’un et l’autre cas, la différence de traitement qui en résulte soit en rapport direct avec l’objet de la loi qui l’établit »163. Au cas particulier, la nature de la différence de traitement induite en l’espèce, à savoir une participation différenciée aux charges publiques à raison des capacités contributives appréhendées par les revenus des personnes physiques, serait sans lien avec l’objectif de l’impôt, qu’il s’agisse d’un objectif de rendement, de pouvoir de taux ou de rétablissement d’un lien entre les décideurs locaux et les citoyens.
 
@@ -1372,7 +1310,6 @@ Ce sujet, étudié dans le cadre du rapport particulier n° 3, est rappelé pour
 [^164]: 164 Avis du Conseil d’Etat du 31 janvier 2019, points 42 à 44.
 
 <!-- p. 65 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 65 -->
 
 ## 2.2.1.3. L’affectation d’une part de contribution sociale généralisée au profit des départements
 
@@ -1409,7 +1346,6 @@ La contribution sociale généralisée (CSG) est une imposition qui présente de
 [^171]: 171 Commission des comptes sociaux, « Les comptes de la sécurité sociale : résultats 2024, prévisions 2025 et 2026 », octobre 2025.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 ## 2.2.1.3.1. Rappel des propositions relatives à la contribution sociale généralisée
 
@@ -1432,7 +1368,6 @@ La contribution sociale généralisée est composée de quatre impositions prév
 [^177]: 177 Article 24 de la loi n° 2025-199 du 28 février 2025 de financement de la sécurité sociale pour 2025.
 
 <!-- p. 67 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 67 -->
 
 Malgré la complexité de ses différentes composantes et de la répartition entre affectataires, elle présente en cela une certaine cohérence. Si les départements assument bien des missions relevant de la solidarité, ils exercent également d’autres missions qui leur sont rattachées historiquement, telles que la gestion des collèges, la voirie départementale, etc. Affecter une part de contribution sociale généralisée aux départements aurait donc pour conséquence de rompre la cohérence globale des affectations de cet impôt. Il contribuerait à la complexification de la structure de la CSG. Ce transfert de CSG porterait atteinte à la lisibilité du financement de la sécurité sociale comme des finances locales. La fragmentation d’impôts nationaux entre les administrations de sécurité sociale et les collectivités territoriales contribue à brouiller la frontière entre les impositions nationales et les impositions locales et à complexifier le pilotage global des prélèvements obligatoires. Il complexifie également les prélèvements sociaux pour les entreprises et les ménages, avec un risque en termes d’acceptabilité. Du point de vue du financement de la sécurité sociale, se pose la question du financement alternatif lié à la perte d’une part de CSG. La CSG représente 20 % des recettes des régimes de base et du FSV. Un transfert de 10 Md€ de CSG, pour reprendre la proposition du rapport de mai 2024, représenterait une perte de recettes significative pour les organismes de sécurité sociale, dans un contexte de besoin de financement structurellement croissant de la sécurité sociale. Le risque sous-jacent serait la mise en place d’une compensation qui serait susceptible de peser en définitive sur les dépenses et les recettes de l’État. Par ailleurs, sauf mise en place d’une puissante péréquation, la localisation de l’assiette de la CSG générerait des différences de dynamique locale entre les départements au regard de leurs caractéristiques socioéconomiques et démographiques. Or, la mise en place d’une telle péréquation rendrait totalement artificielle la territorialisation de la CSG, et manquerait par suite de rétablir un lien entre le décideur local et le contribuable. Ce sujet, étudié dans le cadre du rapport particulier n° 2, est rappelé pour mémoire.
 
@@ -1445,7 +1380,6 @@ Une telle affectation présente plusieurs facteurs de complexité d’un point d
 [^178]: 178 CC, 28 décembre 1990, n° 90-285 DC, Loi de finances pour 1991.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 - Au niveau du droit de l’Union européenne se pose également la question des effets de bord qu’une telle réforme pourrait créer. Le règlement (CE) n° 883/2004 du 29 avril 2004 impose une interdiction de payer les cotisations sociales de deux États membres. Il n’existe pas de règle similaire en matière d’impôts quoiqu’un des objets des conventions fiscales bilatérales soit d’empêcher les situations de double imposition. C’est d’ailleurs sur le fondement de ce règlement n°883/2004 que la Cour de justice a condamné la France à propos de la nature juridique de la CSG. En 1990, après le vote de la loi de finances instituant la CSG, la Conseil constitutionnel a décidé que ce prélèvement faisait partie des « impositions de toute nature », en rejetant en totalité les demandes des requérants fondées sur la qualification de cotisation sociale de la CSG (CC, 28 décembre 1990, n°90-285 DC). En 1998, la chambre sociale de la Cour de cassation, sur le fondement de l’article 62 de la Constitution, a suivi la position du Conseil constitutionnel et a qualifié la CSG d’imposition de toute nature (Cass. Soc., 25 mars 1998, n°95-45198). Pourtant, en 2001, la chambre sociale change de position et qualifie la CSG de cotisation sociale (Cass. Soc. 5 avril 2001, n°99-18886). Elle a en fait adopté la position de la Cour de justice qui, quelques mois auparavant, s’était prononcée sur le sujet, par deux arrêts du 15 février 2000 (CJCE, 15 février 2000, aff. C-34/98 et C-169/98), qui concernaient pour l’une la CSG et pour l’autre la CRDS. Après un recours en manquement de la Commission européenne, la Cour de justice s’est prononcée spécifiquement, dans l’affaire C-169/98, sur le cas des travailleurs transfrontaliers, et donc uniquement sur la CSG sur les revenus d’activité et de remplacement. Ces travailleurs bénéficiaient de la sécurité sociale de l’État membre dans lequel ils vivent, mais payaient la CSG française. Au titre du règlement n° 1408/71 (devenu 883/2004), qui institue la règle de l’unicité de la législation applicable selon laquelle un résident de l’Union européenne ne doit pas payer les cotisations sociales de deux États membres (elle s’étend aux pays de l’EEE et à la Suisse), la perception de la CSG a été considérée comme constituant un double prélèvement social. Or, le règlement interdit explicitement une telle pratique. Il en résultait, selon la Cour de justice, une inégalité de traitement au regard des libertés de circulation et d’établissement en ce que la CSG s’applique de manière identique à tous les résidents de France, mais ceux qui travaillent dans un autre État membre contribuent au financement de la sécurité sociale de cet État et doivent par ailleurs financer, même si ce n’est que partiellement, la sécurité sociale de l’État de résidence, tandis que les autres résidents sont exclusivement tenus de cotiser au régime de sécurité sociale l’État de résidence. La Cour de justice avait alors jugé qu’en raison de ses caractéristiques et de son objet, la CSG devrait être qualifiée d’impôt échappant au champ d’application du règlement. Mais le fait qu’un prélèvement soit qualifié d’impôt dans un État membre n’empêche pas qu’il puisse être dans le champ d’application du règlement. La CSG entrait alors dans le champ du règlement en raison de son affectation spécifique et exclusive à la sécurité sociale, qui est donc l’unique critère retenu par la Cour de justice pour qualifier une cotisation sociale. Cela est tiré du lien qui existe entre l’obligation de cotiser et le droit à une prestation, qui n’existerait pas pour quelqu’un résidant à l’étranger. Le gouvernement a par la suite maintenu sa position mais s’est mis en conformité avec le droit de l’Union en adoptant l’ordonnance n° 2001-377 du 2 mai 2001, qui a préféré supprimer l’imposition à la CSG sur les revenus d’activité et de remplacement des travailleurs transfrontaliers ne bénéficiant pas de régime obligatoire de sécurité sociale en France. En 2004, le Conseil d’État a confirmé la position du Conseil constitutionnel de 1996 en ajoutant que la CSG était bien un impôt « alors même que la CJCE a jugé que ces mêmes prélèvements en tant qu’ils frappaient des salaires et avaient pour effet de financer des régimes de sécurité sociale entraient dans le champ d’application des règlements communautaires régissant le droit d’assujettir les travailleurs frontaliers à des cotisations sociales » (CE, 7 janvier 2004, n°237395, Martin). En résultait une apparente divergence de jurisprudence. La Cour de cassation a en 2012 clarifié la situation et expliqué en quoi ces solutions étaient compatibles : « si la contribution sociale généralisée entre dans la catégorie des ‘‘impositions de toute nature’’ au sens de l’article 34 de la Constitution, (…) cette contribution revêt également, du fait de son affectation exclusive au financement de divers régimes de sécurité sociale, la nature d’une cotisation sociale au sens de l’article 13 du règlement CEE n°1408/71 » (Cass. Soc., 31 mai 2012, n°11-10762, Esso c/ Kalfon). En étant placées dans un référentiel juridique différent, les deux solutions se justifient par un fondement différent. Le Conseil d’État se fonde sur la loi et l’article 62 de la Constitution pour rendre sa décision, quand la Cour de cassation se fonde sur le droit de l’Union européenne avec le règlement n° 883/2004. Ces deux solutions sont issues d’une divergence de conception : pour le Conseil d’État et le Conseil constitutionnel, la CSG est un impôt en vertu de son objet tandis que la Cour de justice la fait rentrer dans le champ d’application du règlement portant sur les cotisations sociales en raison de son affectation. À ce titre, une affectation de CSG aux départements pourrait avoir une conséquence sur cette qualification et entraîner l’imposition des transfrontaliers. Il pourrait être argué que, via la CNSA, la CSG finance déjà les départements. Toutefois, l’affectation directe est au bénéfice de la CNSA qui est bien une administration de sécurité sociale183. Il serait inédit qu’un organisme n’exerçant pas de mission relevant de la sécurité sociale soit directement affectataire d’une part de CSG. Une lecture littérale visant une affectation directe créerait un risque juridique de requalification de la CSG en impôt au sens de l’Union européenne. En conclusion, les propositions de nouveaux impôts locaux, devant être prévus à taux de prélèvements obligatoires constant, ont pour conséquence de créer une complexité supplémentaire, ce qui peut avoir des conséquences en termes d’acceptabilité pour les contribuables, mais aussi en matière de gestion. Ils créent également des risques pour les
 
@@ -1458,12 +1392,10 @@ Une telle affectation présente plusieurs facteurs de complexité d’un point d
 [^182]: 182 CE, 5 mai 2021, n° 438897, Société hôtelière de la porte de Sèvres.
 
 <!-- p. 69 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 69 -->
 
 [^183]: 183 Article R. 111-1 du code de la sécurité sociale.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 finances de l’État. Par ailleurs, alors que les moyens de la mise en place d’un nouvel impôt local sont conséquents, ils ne permettent pas d’affirmer que les objectifs des collectivités locales pourront être atteints. Un nouvel impôt local, qu’il s’agisse strictement d’un nouvel impôt ou d’une nouvelle affectation d’un impôt existant, ne doit pas être privilégié au regard de l’accroissement de la complexité de la structure de la fiscalité locale et des risques pour les finances publiques. Des solutions non fiscales peuvent être envisagées. De plus, les objectifs poursuivis par les collectivités peuvent aussi l’être autrement que par la création d’un nouvel impôt local, via l’optimisation de l’ensemble des outils existants et une rénovation de la fiscalité existante.
 
@@ -1486,7 +1418,6 @@ Dans une certaine mesure, les collectivités ont également la faculté de modul
 [^185]: 185 CE, 28 février 1996, n° 150520.
 
 <!-- p. 71 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 71 -->
 
 S’agissant des services publics administratifs à caractère facultatif, il est prévu depuis 1998 par la loi que les tarifs peuvent être fixés en fonction du niveau du revenu des usagers et du nombre de personnes vivant au foyer, instaurant une possibilité de tarification sociale pour ces services187.
 
@@ -1515,7 +1446,6 @@ En ce sens, le recours aux redevances doit être encouragé. Il peut être envis
 [^189]: 189 CE, 28 novembre 2018, n° 413839, Société Euro Cargo Rail.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 ## 2.2.2.1.3. Un accroissement raisonné du recours aux redevances
 
@@ -1540,7 +1470,6 @@ Enfin, le recours aux redevances ne peut en tout état de cause pas permettre de
 [^193]: 193 Cour des comptes, « La tarification des services publics locaux », avril 2026.
 
 <!-- p. 73 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 73 -->
 
 Il résulte de ce qui précède qu’il n’est possible d’envisager les redevances que comme un financement complémentaire dont la part peut être accrue. Un accroissement du recours aux redevances pourrait contribuer à répondre aux objectifs des collectivités territoriales, notamment en termes de démocratie locale. Il doit cependant être encadré pour assurer le respect des règles de tarification.
 
@@ -1565,7 +1494,6 @@ La taxe de séjour est une taxe dynamique à la main des collectivités. Pour la
 [^194]: 194 Article L. 2333-37 du code général des collectivités territoriales.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 - La taxe de séjour « forfaitaire »195 due par les hébergeurs. Elle est assise sur la capacité d’accueil de l’établissement concerné en fonction de sa période d’ouverture, mais est indépendante du nombre de personnes effectivement accueillies et est soumise à un tarif fixé par un barème. En 2024, seulement 1 % des communes et EPCI ont opté pour le régime forfaitaire, et 7 % pour le régime mixte intégrant une taxe forfaitaire pour quelques catégories d’établissements. La gestion de la taxe de séjour relève des collectivités territoriales à l’exception des sanctions qui relèvent du juge judiciaire, par dérogation à la compétence de principe de la direction générale des finances publiques, et l’essentiel du contentieux relève du juge judiciaire et non du juge administratif. Enfin, à la part principale, s’ajoutent aujourd’hui des taxes additionnelles prélevées par les communes et les EPCI et reversées à ses affectataires. Une première taxe additionnelle de 10 % a été créée au profit des départements par la loi du 26 mars 1927196. Dans la période récente, quatre taxes additionnelles à la taxe de séjour ont été créées, au profit de la Société de la Ligne Nouvelle Provence Côte d'Azur, la Société du Grand Projet du Sud-Ouest et la Société de la Ligne Nouvelle Montpellier-Perpignan (créées à compter de 2023, au taux de 34 %), de la Société des grands projets (créée en 2024, au taux de 15 %) et Île-de-France mobilités (créée en 2024, au taux de 200 %), ce dans le but de financer des projets spécifiques, sans pour autant prévoir le caractère temporaire de ces taxes. Ces taxes additionnelles suivent un circuit de recouvrement particulièrement complexe : recouvrées par les collectivités territoriales, elles doivent ensuite être reversées aux personnes morales bénéficiaires. Ainsi, de nombreuses pistes de simplification pourraient être mises en œuvre. En premier lieu, la taxe forfaitaire pourrait être supprimée. Marginalement instituée par les collectivités, elle fait l’objet de contestations de la part des professionnels du tourisme, notamment parce qu’elle ne tient pas compte de la fréquentation réelle de l’établissement. En second lieu, l’instauration d’une seule taxe de séjour proportionnelle dite « ad valorem » assise sur le prix de la nuitée constituerait une simplification qui alignerait la France sur certains modèles étrangers. Cette proposition vise à asseoir la taxe non plus sur un barème fixé sur des tarifs en fonction de la nature de l’hébergement et le nombre de personnes mais sur le prix de la nuitée via une taxation proportionnelle, comme c’est déjà le cas pour les meublés de tourisme. Les trois modes de taxation seraient remplacés par un seul mode, un taux unique étant fixé par chaque collectivité de manière à conserver le rendement souhaité. Une telle taxation proportionnelle existe déjà en Allemagne, aux Pays-Bas ou en Écosse. Afin de maintenir une incitation au classement des hôtels de tourisme, il serait possible de prévoir un taux plus élevé pour les établissements non classés. En troisième lieu, supprimer la règle d’affectation obligatoire de la taxe de séjour aux dépenses touristiques redonnerait aux communes des marges de liberté dans l’utilisation de leurs ressources. Cette règle crée une exception au principe de non affectation des recettes aux dépenses. Les dépenses liées au tourisme sont très larges, dès lors qu’elles favorisent la fréquentation touristique. Selon le guide pratique de la taxe de séjour produit par la direction générale des collectivités locales, il peut s’agir « par exemple, des dépenses couvrant des travaux d’amélioration qualitative de l’espace public, des dépenses liées à la politique de communication, à la politique culturelle, sportive de la commune ou du groupement, etc. » Cela permet déjà de faire entrer des dépenses très indirectement liées au tourisme dans le champ de l’affectation de la taxe de séjour. Cette affectation pourrait par conséquent être remise en cause en vue de la simplification de la taxe.
 
@@ -1574,7 +1502,6 @@ La taxe de séjour est une taxe dynamique à la main des collectivités. Pour la
 [^196]: 196 Actuel article L. 3333-1 du code général des collectivités territoriales.
 
 <!-- p. 75 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 75 -->
 
 En quatrième lieu, la multiplicité des taxes de séjour procède de leur complexité. Il conviendrait de supprimer les taxes additionnelles, créées récemment, qui ne présentent pas de cohérence d’ensemble avec la taxe de séjour d’origine et ne sont pas toujours affectées aux collectivités (telles que la taxe additionnelle au bénéfice de la Société des grands projets ou celle au bénéfice d’Île-de-France Mobilités). Cette simplification offrirait une meilleure intelligibilité et une meilleure acceptation du dispositif pour les contribuables et pour les collectivités. En cinquième lieu, la simplification pourrait passer par l’élargissement du champ à l’ensemble des communes ou des EPCI, sans critère lié à l’importance du tourisme. Cette taxe touche tous les non-résidents (y compris lors de séjours professionnels), et non uniquement les touristes. Il ne s’agit pas d’une taxe sur le tourisme, et par suite il ne paraît pas pertinent d’exclure les communes ne remplissant pas ce critère de la faculté d’instaurer la taxe de séjour. Enfin, les obligations déclaratives, le contrôle, le recouvrement et les sanctions, ainsi que le contentieux, doivent être modernisés. Chaque collectivité a son propre modèle de déclaration mis à la disposition des déclarants, et son propre site internet, ce qui nuit à l’intelligibilité du dispositif pour l’hébergeur. Une déclaration en ligne unique et uniformisée sur un site internet unique pour les hébergeurs permettrait de pallier ces inconvénients. Une expérimentation en cours (Faritas en juin 2024 pour les intermédiaires), mise en place sur le fondement de l’article 129 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, pourrait donner des enseignements utiles pour la mise en place d’un tel outil. De plus, en matière de contrôle, il existe un manque de traçabilité des contrôles effectués par les collectivités, sans savoir notamment si ces dernières ont la capacité d’y procéder lorsqu’elles ont instauré une telle taxe. Quant aux sanctions, elles sont plus difficilement applicables que pour d’autres taxes. Par exemple, les amendes de l’article L. 2333-34-1 du code général des collectivités territoriales sont prononcées par le président du tribunal judiciaire statuant en la forme des référés, sur demande de la commune, sans qu’elles puissent être prononcées directement par l’administration fiscale au cours d’un contrôle. Enfin, le contentieux revient principalement au juge judiciaire, ce qui ne semble pas justifié au regard de la répartition actuelle du plein contentieux de l’imposition (les impôts locaux relevant généralement du juge administratif). Une solution à étudier dans le cadre de cette modernisation pourrait être le transfert de la gestion de la taxe de séjour des communes vers la DGFIP. L’ensemble de ces pistes de simplification permettrait au global de redonner plus de marges de manœuvre et par suite de liberté aux communes, tout en maximisant le potentiel de cette taxe.
 
@@ -1593,7 +1520,6 @@ La taxe sur les surfaces commerciales est une imposition créée en 1972, à l�
 [^197]: 197 DGFIP, Brochure pratique impôts locaux 2025.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 Son rendement est en augmentation : il était de l’ordre de 700 à 800 M€ entre 2014 et 2021, puis a augmenté régulièrement pour atteindre 1 Md€ en 2024198. Avec l’essor des entreprises du e-commerce, cet impôt est de plus en plus décrié comme étant inadapté à l’économie numérique. Chaque année, des parlementaires déposent des amendements afin d’étendre le champ de la taxe aux entrepôts de stockage des entreprises exerçant une activité de vente électronique199. Une modernisation de cette taxe pourrait ainsi être envisagée pour inclure les entreprises du e-commerce dans le champ de cette taxe. Toutefois, une telle modernisation présente plusieurs difficultés. Elle devrait être calibrée afin de ne pas pénaliser le secteur de la logistique. Il est à noter qu'un certain nombre d'opérateurs du e-commerce ne disposent pas d'un entrepôt spécifique, mais simplement d'espaces de stockage chez les logisticiens transporteurs ; ces derniers seront donc les premiers pénalisés. Elle risque également d’accroître la charge fiscale sur les entreprises françaises sans s’appliquer aux plateformes étrangères qui n’ont pas ou peu d’entrepôts en France, nuisant à la compétitivité. Dans le même sens, il existe également un risque de délocalisation des opérateurs dans des juridictions limitrophes. Elle nécessiterait de revoir l’objectif de la taxe : par exemple, retenir un seuil de surface de 400 m² se justifie aujourd’hui au regard de la finalité de la taxe qui est d'imposer les établissements selon leur taille, mais n'est pas pertinent au regard de l'objectif de zéro artificialisation nette ni de l'objectif de rééquilibrage entre le commerce en ligne et le commerce physique. De plus, si l'objectif est de taxer les surfaces de stockage, il ne paraît pas cohérent d'exonérer les surfaces de stockage des opérateurs qui disposent, par ailleurs, de surfaces de commerce de détail. Néanmoins, un groupe de travail créé en février 2020 par la commission des finances de l’Assemblée nationale, afin d’établir un diagnostic de la taxe sur les surfaces commerciales et de formuler des propositions de modernisation, recommandait de ne pas élargir la Tascom aux entrepôts. Ainsi, une autre piste, plus radicale, pourrait être de supprimer cette taxe mais se heurte aux fortes contraintes pesant sur les finances publiques.
 
@@ -1606,7 +1532,6 @@ Afin d’améliorer le rendement des impôts locaux, il pourrait être envisagé
 [^199]: 199 Exemple des amendements n° 2126, 2127 et 703 en première lecture au Sénat du projet de loi de finances pour 2026.
 
 <!-- p. 77 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 77 -->
 
 ## 2.2.2.2.4. La suppression de l’affectation obligatoire du produit de la part départementale de la taxe d’aménagement à certaines dépenses
 
@@ -1621,7 +1546,6 @@ Ce sujet, étudié dans le cadre du rapport particulier n° 2, est rappelé pour
 [^201]: 201 Article L. 1612-22 du code général des collectivités territoriales.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 Elle repose sur une méthode tarifaire (tarif exprimé en €/m²) déterminée en fonction du marché locatif ou, lorsque les locaux présentent des caractéristiques exceptionnelles, sur une évaluation par voie d’appréciation directe (article 1498 du CGI). La valeur locative doit faire l’objet d’une révision tous les 6 ans. Toutefois, la loi de finances pour 2026 a reporté à 2027 la première actualisation sexennale de la valeur locative des locaux professionnels. S’agissant des locaux d’habitation, au nombre de 47 millions, la valeur locative cadastrale est calculée forfaitairement à partir des conditions du marché locatif de 1970. Malgré de nombreuses tentatives d’actualiser ces valeurs, aucune révision n’a été effectuée à ce jour, celles-ci étant régulièrement reportées. Cette valeur locative est obsolète et ne permet pas de tenir compte des particularités actuelles des locaux d’habitation. Elle peut donner lieu à des difficultés, comme cela a été le cas en novembre 2025 lorsque la décision a été prise de modifier les éléments de confort de 7 millions de locaux, ce qui a eu pour conséquence une augmentation inattendue de la taxe foncière pour de nombreux contribuables. Cette révision est programmée, mais la loi de finances pour 2026 l’a à nouveau reportée. Ces reports récurrents de la révision des valeurs locatives nuisent à la justice fiscale, voire au rendement des impôts directs locaux. Par ailleurs, d’autres pistes de modernisation font l’objet d’études, telles que le remplacement de l’assiette des impôts directs locaux par la valeur vénale et non plus la valeur locative, aux fins d’une actualisation instantanée sans nécessiter de révision régulière.
 
@@ -1632,14 +1556,12 @@ Les relations fiscales entre l’État et les collectivités territoriales se tr
 [^202]: 202 À titre d'exemple, la TSB reste l’apanage de l’Île-de-France, où elle vise à corriger les déséquilibres du marché immobilier, et de la région PACA, pour le financement de la Ligne Nouvelle Provence Côte d'Azur (LNPCA).
 
 <!-- p. 79 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 79 -->
 
 Leur valeur locative cadastrale repose, depuis 2017, sur une méthode tarifaire (tarif exprimé en euros par mètre carré) déterminée en fonction du marché locatif ou, lorsque les locaux présentent des caractéristiques exceptionnelles, sur une évaluation par voie d’appréciation directe203. Pour l’application de la méthode tarifaire, les locaux sont classés en dix sous-groupes (magasins et lieux de vente, bureaux et locaux divers assimilables, lieux de dépôt ou de stockage et parcs de stationnement, etc.), comprenant au total 39 catégories, en fonction de leur nature et de leur destination. Les tarifs par mètre carré sont déterminés par catégorie de propriété sur la base des loyers moyens constatés dans chaque secteur d'évaluation. Ces secteurs, allant de 1 pour la grille tarifaire la moins élevée à 6 pour la plus élevée, regroupent les communes ou sections cadastrales de communes qui, dans le département, présentent un marché locatif homogène204. Les tarifs peuvent être majorés ou minorés par des coefficients de localisation205 destinés à tenir compte de la situation particulière de la parcelle d'assise de la propriété au sein du secteur d'évaluation (parcelle enclavée, proche des axes de communication routiers, etc.), qui peuvent être modifiés tous les deux ans par décision motivée de la commission départementale des valeurs locatives (CDVL)206. Afin de s’assurer, dans le cadre de la RVLLP, que les valeurs locatives des locaux professionnels ne s’écartent pas, au fil du temps, des loyers effectivement pratiqués et pour éviter toute déconnexion durable avec l’évolution de la réalité du marché locatif, la loi prévoit qu’il soit procédé à une actualisation régulière des paramètres collectifs d’évaluation (sectorisation du département en marchés locatifs homogènes, grilles tarifaires par secteur d’évaluation et catégorie de locaux, coefficients de localisation). C’est l’objet des actualisations prévues tous les six ans, l’année suivant celle du renouvellement des conseils municipaux207. Afin de laisser les collectivités pouvoir décider, chacune en fonction de ses besoins et des conséquences propres qu’entraînerait l’actualisation de ces valeurs locatives sur leur territoire, certains envisagent d’offrir la possibilité aux EPCI à fiscalité propre de décider de mettre en œuvre ou non l’actualisation des valeurs locatives des locaux professionnels sur leur territoire. Il s’agirait alors de revoir les conditions de mise en œuvre de l’actualisation sur le territoire national en laissant le choix aux EPCI à fiscalité propre d’appliquer les nouveaux paramètres collectifs d’évaluation des valeurs locatives des locaux professionnels situés sur l’ensemble de leur territoire. Cette révision d’initiative locale des valeurs locatives cadastrale aurait l’avantage de renforcer la responsabilité politique des élus locaux devant leurs administrés, améliorerait la prévisibilité budgétaire et moderniserait les leviers fiscaux des collectivités territoriales.  Mais cette faculté d’instituer une modalité différenciée de détermination de l’assiette d’imposition entre les territoires des EPCI à fiscalité propre, en fonction du choix des EPCI d’actualiser ou non les valeurs locatives des locaux professionnels pose néanmoins un certain nombre de questions juridiques, notamment au regard du principe d’égalité devant les charges publiques,
 
 [^203]: 203 III de l’article 1498 du CGI. 204 Article 337 de l’annexe II au CGI. 205 II, B, 2 de l’article 1498 du CGI. 206 II de l’article 1518 ter du CGI. 207 III de l’article 1518 ter du CGI.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 ## 2.2.2.3. Des taxes à faible rendement et autres taxes affectées ainsi qu’une fiscalité additionnelle à restreindre
 
@@ -1664,7 +1586,6 @@ La fiscalité additionnelle a pris une place importante autour des impôts locau
 [^213]: 213 Article 1600 du code général des impôts.
 
 <!-- p. 81 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 81 -->
 
 -moderniser les impôts anciens ou obsolètes tels que la taxe foncière, la taxe de séjour ou la taxe sur les surfaces commerciales ; - rationaliser les exonérations d’impôts directs locaux qui se sont accumulées sans cohérence globale ; - diminuer le nombre de taxes affectées aux collectivités locales ; et - supprimer la fiscalité additionnelle pour simplifier le système fiscal local.
 
@@ -1681,7 +1602,6 @@ L’architecture financière des collectivités territoriales repose sur une amb
 [^215]: 215 Aux termes de l’article 47 de la Constitution : « Le Parlement vote les projets de loi de finances dans les conditions prévues par une loi organique ».
 
 <!-- p. 82 -->
-<!-- entete-page: 82 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 [^216]: 216 Créée en avril 2009, par l'article XVII bis I de l'Instruction générale du bureau, la délégation aux collectivités territoriales et à la décentralisation, qui est chargée d'informer le Sénat sur l'état de la décentralisation et sur toute question relative aux collectivités territoriales, n’intervient pas.
 
@@ -1692,7 +1612,6 @@ L’architecture financière des collectivités territoriales repose sur une amb
 [^219]: 219 Les finances locales sont également soumises à des dispositions réglementaires codifiées dans le CGCT en matière financières et comptables (art. D. 1612-1 et s.) pour les communes (art. R. 1612-8 et s., art. R. 2311-1 et s.), les départements (art. R. 3311-2 et s.) et les régions (art. R. 4311-1 et s.).
 
 <!-- p. 83 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 83 -->
 
 ## 3.2. Les modèles de gouvernance envisagés dans le débat public font de la prévisibilité des recettes et de la participation à l’effort des redressements des comptes publics des objectifs majeurs
 
@@ -1707,14 +1626,12 @@ Le rapport de la mission confiée au député Éric Woerth, intitulé « Décent
 [^221]: 221 En ce sens, Cour des comptes, Le financement des collectivités territoriales - octobre 2022
 
 <!-- p. 84 -->
-<!-- entete-page: 84 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 L’analyse repose sur une définition organique de la décentralisation, entendue comme une modalité de partage de la souveraineté entre l’État central et les exécutifs locaux. Le rapport met toutefois en exergue une « dilution du pouvoir » contemporaine, préjudiciable à la clarté de l'action publique. Cette fragmentation des responsabilités induit des externalités négatives majeures : une inertie décisionnelle accrue, une multiplication des défaillances opérationnelles et, in fine, une dispersion inefficiente des deniers publics. Afin de remédier à ce mouvement, la mission formule 51 propositions structurantes, visant principalement une réforme globale de l’architecture territoriale sur le temps long, dont quatre se concentrent spécifiquement sur la refonte de la gouvernance des finances locales qui visent une régulation par les recettes ainsi qu’une nouvelle approche institutionnelle en substituant à la logique de tutelle une gouvernance partenariale renforcée 222. À périmètre constitutionnel constant, la mission préconise l'instauration d'une « grande conférence de financement pluriannuelle de l’action publique locale ». Réunissant l’État et les représentants de chaque strate territoriale, cette instance aurait pour vocation de stabiliser les relations financières dans la durée. Les arbitrages issus de cette concertation seraient formellement actés par un nouvel instrument législatif : la loi d’orientation des finances locales et de simplification (LOFLS). Le champ de cette négociation conventionnelle couvrirait en premier lieu la déclinaison de la trajectoire financière. Les objectifs définis par le Parlement dans la loi de programmation des finances publiques (LPFP) seraient alors précisés « de façon indicative ». Le dialogue porterait également sur la contribution des collectivités à la maîtrise des comptes publics ainsi que sur le fléchage des investissements prioritaires vers la transition écologique. Le rapport suggère en outre de définir annuellement les parts de fiscalité nationale transférées à chaque échelon, jetant les bases d'une péréquation horizontale sous l'impulsion de l'État. Il s’agit d’inscrire dans la loi organique les modalités de ce partage. Enfin, la conférence arbitrerait le niveau des fonds mis en réserve à des fins assurantielles pour sécuriser les budgets locaux face aux chocs conjoncturels. Sur les aspects strictement fiscaux, les négociations incluraient une revue des impositions directes locales — tant sur l'assiette que sur le plafonnement des taux — ainsi qu'un volet de simplification visant à alléger le stock de normes pesant sur la gestion locale. Afin d'étayer ces décisions, la mission propose une rationalisation des instances d'observation. Elle suggère la fusion du Comité des finances locales (CFL) et de l’Observatoire des finances et de la gestion publique locales (OFGL) au sein d'un unique « Observatoire des finances publiques locales ». Ce dispositif serait complété par la création d’un service national d’évaluation des politiques publiques et d’appui à la performance, visant à objectiver les coûts et les résultats de l'action publique territoriale.
 
 [^222]: 222 Recommandation 12 : Mettre en place, par la loi, une gouvernance durable et partagée des finances locales, associée à une loi d’orientation des finances locales et de simplification, des conférences annuelles et pluriannuelles de financement. Créer un nouvel observatoire des finances publiques locales. Recommandation 13 : Inscrire en loi organique la nécessité de définir les modalités de partage de l’impôt national, en associant les collectivités territoriales. Recommandation 14 : Mobiliser la nouvelle gouvernance des finances locales pour modérer les recettes nationales des collectivités territoriales, via un couloir de recettes et un régime d’auto-assurance. Recommandation 15 : Créer, sous leur contrôle, un service d’appui aux collectivités territoriales pour les accompagner dans l’amélioration de leur performance et la revue de leurs dépenses
 
 <!-- p. 85 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 85 -->
 
 ### Le CFL et l’OFGL
 
@@ -1731,7 +1648,6 @@ L'OFGL constitue une plateforme de centralisation, d'expertise et de diffusion d
 223Dans le cadre du redressement des comptes publics, la loi de programmation des finances publiques pour les années 2018 à 2022 avait fixé pour les 321 plus grandes collectivités locales, un objectif de progression de 1,2 % par an des dépenses réelles de fonctionnement, assorti d'une stabilité des concours financiers et d'un mécanisme de contractualisation avec l'État. CE mécanisme a été abandonné en 2022.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 Le bloc communal se verrait attribuer la quasi-totalité de la fiscalité foncière, y compris les DMTO. Les départements bénéficieraient d’une dotation de solidarité, d’un niveau suffisant pour couvrir plus de la moitié de leurs dépenses sociales obligatoires. Ils recevraient également une fraction territorialisée de la CSG, afin de financer leurs compétences sociales. Enfin, plusieurs impôts locaux avec pouvoir de taux leur seraient attribués (CASA, CSA, Taxe Gemapi, taxe poids lourds) afin de leur conférer un pouvoir de modulation de leurs recettes. La région, pour sa part, bénéficierait d’une fiscalité économique plus marquée, en lien avec sa compétence : une fraction d’impôt sur les sociétés territorialisée lui serait affectée, ainsi que la moitié de la cotisation foncière des entreprises avec pouvoir de taux. Ce modèle prône une simplification drastique autour du principe « une compétence, un niveau de collectivité, un impôt ». Toutefois, contrairement au principe du « panier de recettes » actuel qui, par sa diversité, offre un lissage des cycles économiques, la spécialisation expose chaque échelon à la volatilité spécifique d'une seule assiette fiscale. En outre, la proposition majeure qui réside dans le rétablissement d'un pouvoir de taux sur une base fiscale territoriale afin de restaurer le lien démocratique se heurte à l'hétérogénéité des bases fiscales. La mise en œuvre de ce modèle impose mécaniquement un recours accru à la péréquation, dont la complexité technique pourrait, par effets de bord, nuire à la lisibilité recherchée et diluer le lien recherché entre le contribuable et la collectivité en question. Enfin, l'absence actuelle de paramètres chiffrés pour définir les seuils du tunnel de croissance laisse une incertitude sur l'autonomie réelle dont disposeraient les exécutifs locaux dans ce futur cadre conventionnel.
 
@@ -1744,7 +1660,6 @@ Le rapport de la commission d’enquête sénatoriale sur la libre administratio
 [^225]: 225 IGF, L'investissement des collectivités territoriales 2023
 
 <!-- p. 87 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 87 -->
 
 ## 3.2.3. Le modèle contractuel : vers une régulation partenariale et différenciée
 
@@ -1763,7 +1678,6 @@ Arrêtés lors de la Conférence nationale des territoires du 14 décembre 2017,
 [^229]: 229 Pour mémoire, les contrats de cahors ciblé 322 collectivités,
 
 <!-- p. 88 -->
-<!-- entete-page: 88 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 ### Le Haut conseil des finances publiques
 
@@ -1780,7 +1694,6 @@ Au-delà des perspectives de réformes constitutionnelles d’envergure ou de re
 [^231]: 231 Modèle de pilotage concentré sur l’équilibre financier et le niveau de dépense, associé à un système de contrôle par l’État de prévention des dérives budgétaires
 
 <!-- p. 89 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 89 -->
 
 En outre, la gouvernance doit permettre de restaurer les conditions d’un dialogue plus transparent entre l’État et les collectivités. Ce dialogue doit être fondé sur des données et des hypothèses partagées. Un diagnostic partagé et incontestable est en effet une condition préalable indispensable au rétablissement d’un dialogue apaisé et constructif.
 
@@ -1805,7 +1718,6 @@ Les travaux du CFL pourraient enfin déboucher sur un rendez-vous politique rég
 [^232]: 232 Cour des comptes (2022), « Le financement des collectivités territoriales : des scénarios d’évolution », p. 107.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES -->
 
 Cette instance aurait vocation à débattre des grandes orientations de la trajectoire pluriannuelle des finances locales, notamment du niveau global de contribution demandé au secteur local, de sa répartition entre catégories de collectivités et de l’évolution de leurs ressources. Le CFL en préparerait les travaux et assurerait le suivi des orientations retenues, sans préjudice des compétences du Gouvernement et du Parlement en matière budgétaire.
 
@@ -1814,7 +1726,6 @@ Il s’agit de définir aussi bien une trajectoire pluriannuelle articulant rece
 [^233]: 233 Communiqué de presse du 22 Septembre 2023
 
 <!-- p. 91 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 91 -->
 
 # CONCLUSION
 
@@ -1833,7 +1744,6 @@ Cette transformation doit être appréciée à l’aune de la situation propre �
 Enfin, la montée en puissance de la fiscalité nationale partagée a réduit, pour les départements et les régions, la capacité à agir directement sur leurs recettes et accru l’importance des décisions prises au niveau national dans l’évolution de leurs équilibres financiers. Ainsi, la question de la gouvernance se rattache à celle de la prévisibilité des recettes qui nécessite une amélioration des conditions dans lesquelles sont arrêtées, anticipées et régulées les ressources locales. Dans ce cadre, les différents modèles de gouvernance doivent concilier la responsabilité des collectivités dans la conduite de leurs politiques publiques avec la responsabilité de l’État dans le pilotage des finances publiques. Une réforme de la fiscalité locale ne devrait pas être recherchée par l’ajout de nouveaux impôts, mais par une meilleure articulation entre niveau de ressources, pouvoir de décision, responsabilité et gouvernance. La question du niveau des prélèvements obligatoires doit être distinguée de celle de leur répartition entre administrations publiques et de celle du pouvoir fiscal effectivement exercé par les collectivités. La priorité pourrait par suite être donnée à une stratégie en trois temps. Il s’agit d’abord de sécuriser les situations financières qui le nécessitent, en particulier celle des départements, en recherchant une meilleure adéquation entre leurs compétences sociales et leurs ressources. Il convient ensuite de moderniser et simplifier le système fiscal existant, plutôt que d’en accroître l’empilement. Enfin, il apparaît nécessaire de refonder la gouvernance financière autour d’une information partagée, de trajectoires pluriannuelles plus prévisibles et d’une association plus étroite des collectivités à la définition des règles qui déterminent leurs ressources. La fiscalité locale pourrait ainsi évoluer non vers un nouveau cycle de création d’impôts, mais vers un système plus lisible pour les contribuables qui sont à la fois des contribuables locaux et nationaux, plus prévisible pour les élus et davantage cohérent avec les compétences exercées afin de garantir à chaque strate de collectivités territoriales un niveau de ressources en adéquation avec ses besoins de financement, tout en les faisant participer à l’effort de redressement des finances publiques.
 
 <!-- p. 93 -->
-<!-- entete-page: LE NIV EAU ET L A S TRUC TU RE DES PR ÉL ÈV EM EN TS O BL I GA TOIR ES DON T BÉN ÉFICI EN T L ES COL L EC TI VI TÉS TER RI TORI A L ES 93 -->
 
 # ANNEXE 1 – LISTE DES INTERLOCUTEURS RENCONTRÉS
 

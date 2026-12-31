@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -162,7 +161,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Transformation et fonction publiques
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Transformation et fonction publiques Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -185,7 +183,6 @@ Le programme 348 « Rénovation des cités administratives et autres sites doma
 Le programme 349 « Fonds pour la transformation de l’action publique », placé sous la responsabilité du délégué interministériel à la Transformation publique, finance l’accompagnement des transformations via le «  fonds pour la transformation de l’action publique » (FTAP), à vocation interministérielle. Ce fonds finance les coûts d’investissement nécessaires à la mise en œuvre de transformations structurelles. Les projets sont sélectionnés sur la base de procédures d’appels à projets et donnent lieu à la signature d’un contrat de transformation permettant notamment de préciser l’objet et le calendrier de réalisation du projet, sa gouvernance, les modalités de financement, les économies attendues ainsi que les indicateurs d’avancement et de résultat. Créé par la loi de finances pour 2018 et doté de 700 M€, ce fonds non pérenne entre dans le cadre du Grand plan d’investissement.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Transformation et fonction publiques Mission 9 -->
 
 Le programme 352 « Innovation et transformation numériques », piloté par la direction interministérielle du numérique (DINUM), a pour objet de financer l'émergence et le développement de produits et services numériques innovants pour résoudre des problèmes de politiques publiques et permettre à l'État d'accélérer sa transformation numérique. Il cofinance notamment le recrutement d’experts qui participent à la transformation numérique du service public en les intégrant pour quelques mois dans des équipes des administrations sur des projets d’innovation et d’amélioration du service public. Le programme mène des actions pour accélérer la transformation des politiques publiques et des méthodes de travail dans les administrations grâce aux usages et aux technologies numériques.
 
@@ -208,7 +205,6 @@ En 2021, le fonds d’accompagnement interministériel des ressources humaines (
 Au cours de l’année 2021, la Direction de l’immobilier de l’État (DIE) a poursuivi les projets de rénovation engagés. Tous les programmes de travaux avaient ainsi fait l'objet d'une validation en 2020. Seul le projet de Melun a été abandonné en 2021 portant le nombre de projets à 38. Au 31 décembre 2021, le cumul d'AE consommées depuis le début du programme s'est élevé à 680 millions d'euros en nette accélération, il était de 260M€ au début de l'année 2021. 16 marchés de travaux ont été notifiés, dont 12 en 2021, parmi lesquelles des cités de grande envergure comme Lille, Lyon et Amiens et sept nouvelles cités ont vu leurs travaux démarrer portant le nombre de cités en travaux à dix.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Transformation et fonction publiques Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Pour l'exercice 2021, il s’est également agi d’affiner les programmes en fonction des réorganisations des futurs services occupants et de continuer les processus de désignation des candidats. Les porteurs de projets ont poursuivi les études préalables avant la mise en chantier.
 
@@ -229,7 +225,6 @@ En 2021, l’AIFE a mis à disposition deux nouvelles restitutions dans Chorus q
 Les travaux engagés en 2020 par la direction générale de l’administration et de la fonction publique (DGAFP) pour une meilleure connaissance des coûts se poursuivent. La DGAFP pilote une démarche interministérielle sur les coûts de formation professionnelle continue des agents de l’État à partir d’un référentiel construit sur des données de comptabilité générale. En 2021, la DGAFP et la direction du budget (DB) ont présenté ce référentiel à l’ensemble des ministères.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Transformation et fonction publiques Mission 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -278,7 +273,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Transformation et fonction publiques Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -318,7 +312,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Transformation et fonction publiques Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -392,7 +385,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Transformation et fonction publiques Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 <!-- p. 15 -->
 
@@ -401,7 +393,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 348 : Rénovation des cités administratives et autres sites domaniaux multi-occupants
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -426,7 +417,6 @@ Au 31 décembre 2021, le cumul d'autorisations d'engagement (AE) consommées dep
 Pour l'exercice 2021, il s’est également agi d’affiner les programmes en fonction des réorganisations des futurs services occupants, et de poursuivre les processus de désignation des candidats. Les porteurs de projets ont eu à finir les études préalables, voire à gérer des aléas révélés avant la mise en chantier, inévitables dans le cas de rénovation (ex : découverte de cavités souterraines à Orléans).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Rénovation des cités administratives et autres sites domaniaux multi-Bilan stratégique Programme n° 348 occupants 17 -->
 
 Au niveau du responsable de programme, un des enjeux essentiels de cet exercice et de  l'exercice à venir est la gestion mutualisée des révisions et aléas, qui poursuit deux objectifs :
 
@@ -467,7 +457,6 @@ Au final, le montant total restant à engager en 2022 pour les opérations qui n
 ##### INDICATEUR 2.1 : Efficience énergétique - Coût du kwhep économisé
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -510,7 +499,6 @@ Source des données : Dossiers de labellisation des cités sélectionnées aprè
 Mode de calcul :  Cet indicateur permet de mesurer et de suivre l'objectif de réduction des surfaces occupées par les services et opérateurs de l’État dans le cadre des travaux financés par le P348. Répondant également à l'objectif «  Assurer la transition énergétique dans le cadre de la politique immobilière de l’État », il correspond à la somme des m² de surface utile brute (SUB) de chacun des sites qui seront libérés grâce à la densification des cités lauréates (et intègre également la différence entre surfaces actuelles des cités lauréates, et surfaces futures, à l’issue des travaux). Ces m² ont été identifiés dans les dossiers de sélection des cités lauréates et sont consolidés via les documents de suivi interne, en fonction de l’avancement de chaque projet.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Rénovation des cités administratives et autres sites domaniaux multi-Objectifs et indicateurs de performance Programme n° 348 occupants 19 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -539,7 +527,6 @@ Cet indicateur essentiel au regard des objectifs de la PIE traduit les efforts d
 L’optimisation des surfaces occupées peut être réalisée par la démolition de bâtiments vétustes ou devenus inadaptés au fonctionnement du service, par la libération de bâtiments domaniaux ou locatifs, par l’augmentation de la surface utile brute des bâtiments existants, grâce à des aménagements de locaux (combles…) ou par la reconstruction de certaines cités sur des emprises foncières nouvelles.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 Objectifs et indicateurs de performance PLR 2021 -->
 
 Le suivi des projets mis en place par la DIE vise a minima au maintien de l'objectif de 239 000 m² libérés sur l'ensemble de la durée du programme. Pour 2021, le résultat de l’indicateur est de 246 000 m² SUB optimisés. Il représente la différence de périmètre global entre la situation initiale et la situation à la livraison des projets. En effet, depuis la première crise COVID, les objectifs de densification ont été améliorés sur les projets et ont permis d'augmenter les surfaces libérées, surfaces issues essentiellement du parc locatif mais aussi de biens domaniaux
 
@@ -572,7 +559,6 @@ Cet indicateur ne se prête pas à une mesure annuelle, mais davantage à une es
 Sur la base des remontées des porteurs de projets, l’estimation actualisée du coût du Kilowatt-heure (kWh) économisé est de 7,5 €. Cet indicateur est en baisse du fait de l'abandon du projet de Melun.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Rénovation des cités administratives et autres sites domaniaux multi-Présentation des crédits et des dépenses fiscales Programme n° 348 occupants 21 -->
 
 ## Présentation des crédits
 
@@ -615,7 +601,6 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -666,7 +651,6 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Rénovation des cités administratives et autres sites domaniaux multi-Présentation des crédits et des dépenses fiscales Programme n° 348 occupants 23 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -709,7 +693,6 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p024-t136 pages=24 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -720,7 +703,6 @@ Sur la base des remontées des porteurs de projets, l’estimation actualisée d
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Rénovation des cités administratives et autres sites domaniaux multi-Justification au premier euro Programme n° 348 occupants 25 -->
 
 ## Justification au premier euro
 
@@ -757,7 +739,6 @@ Les marchés globaux de performance prévoient, comme en MOP dans le cadre d’u
 La majorité des CP de 2021 est portée par les projets majeurs, notamment les paiements relatifs aux acquisitions foncières, aux indemnités des candidats non retenus, aux avances établies dans les contrats lors des dialogues compétitifs, au paiement du bâtiment acquis en VEFA à Toulon.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 Justification au premier euro PLR 2021 -->
 
 Près de 20% des paiements constatés en 2021 correspondent à des dépenses qui ont permis la livraison de la première tranche de travaux sur la cité administrative de Rouen (qui comprend notamment une part importante de coûts de désamiantage). Cette première tranche a fait l’objet d’une réception partielle des travaux.
 
@@ -784,7 +765,6 @@ Concernant les mouvements opérés par voie réglementaire en 2021, deux transfe
 Le transfert suivant est intervenu lors du deuxième semestre 2021 pour 4 360 646 € d’AE pour les restaurants de Strasbourg ainsi que des études pour des projets de crèche à Lille et à Amiens. Dans le cadre de ce transfert, 3 966 517 € de CP ont également été versés au programme 348 au titre des restaurants de Strasbourg, d’Alençon, de Nantes et de Lille.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Rénovation des cités administratives et autres sites domaniaux multi-Justification au premier euro Programme n° 348 occupants 27 -->
 
 <!-- tableau id=p027-t136 pages=27 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -800,7 +780,6 @@ Le transfert suivant est intervenu lors du deuxième semestre 2021 pour 4 360 
 En 2021, 10 657 218 € en CP ont fait l’objet d’un blocage dans le cadre d’une réserve de précaution initiale (réserve définie à l’article 51 de la LOLF visant à respecter un plafond global de dépenses pour les programmes dotés de crédits limitatifs). Ces crédits ont été annulés en loi de finances rectificative.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p028-t164 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -834,7 +813,6 @@ En 2021, 10 657 218 € en CP ont fait l’objet d’un blocage dans le cadre
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Rénovation des cités administratives et autres sites domaniaux multi-Justification au premier euro Programme n° 348 occupants 29 -->
 
 ### Justification par action
 
@@ -868,7 +846,6 @@ Les dépenses concernées par l'action 11 études correspondent à la fois à de
 Le programme 348 étant un programme d'investissement, les dépenses de fonctionnement n'interviennent qu'à la marge.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p030-t161 pages=30 -->
 - **Titre** : ACTION 12 – Travaux et gros entretien à la charge du propriétaire
@@ -909,7 +886,6 @@ Le programme 348 étant un programme d'investissement, les dépenses de fonction
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Rénovation des cités administratives et autres sites domaniaux multi-Justification au premier euro Programme n° 348 occupants 31 -->
 
 Pour 2021, plus de la moitié de l'engagement et des paiements totaux de cette action est portée par la notification du MGP de la cité de Lille.
 
@@ -938,7 +914,6 @@ Pour les opérations de grande envergure, l’enjeu de la prévision est déterm
 # PROGRAMME 349 : Fonds pour la transformation de l'action publique
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Fonds pour la transformation de l'action publique Programme n° 349 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -963,7 +938,6 @@ L’année 2018 a été marquée par la mise en place du Fonds. La loi de fina
 La loi de finances pour 2019 a poursuivi la dynamique de transformation en ouvrant une nouvelle enveloppe de 245  M€ en AE. 32 lauréats ont été sélectionnés à l’issue des deux sessions de l’année. Une partie de ces projets fait appel aux technologies innovantes d'intelligence artificielle et de big data pour garantir une meilleure fiabilité des bases de la fiscalité directe locale, pour améliorer la sécurité de la navigation maritime, pour faciliter l’actualisation des cartes marines, pour le traitement des événements déclarés par les exploitants nucléaires français, etc. Les opérateurs sont représentés parmi les lauréats à l’image du soutien apporté à la modernisation du centre d'étude et d'expertise pour les risques, l'environnement, la mobilité et l'aménagement (CEREMA). Des améliorations concrètes seront permises pour les agents avec, par exemple, la création d'une interface utilisable en mobilité permettant d'accéder lors des contrôles en entreprise aux données pertinentes pour les agents de la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF). L’appui au déploiement de la télémédecine (notamment en milieu pénitentiaire ou à destination des agents des préfectures, de la police et de la gendarmerie) ainsi que l’accompagnement des usagers et de certains publics éloignés de l’emploi font également partie des thématiques qui se distinguent en 2019. Parallèlement, il a été décidé de déconcentrer une partie de l'enveloppe du fonds aux préfets de région afin d'accompagner leurs projets de transformation dans le cadre de la réforme de l'organisation territoriale de l'État. Une première enveloppe de 6 M€ a ainsi été mise à disposition des préfets de régions fin juillet 2019.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Fonds pour la transformation de l'action publique Bilan stratégique Programme n° 349 35 -->
 
 Cette enveloppe a été complétée en 2020 avec la déconcentration de 28 M€ supplémentaires aux préfets de région, conformément à la circulaire du 12 juin 2019 relative à la mise en œuvre de la réforme de l'organisation territoriale de l'État. Au total, les financements attribués par le FTAP en 2019 ont atteint un peu moins de 170 M€.
 
@@ -986,7 +960,6 @@ La sous-exécution par rapport aux crédits ouverts en loi de finances s’expli
 La création à l’été 2020 du Ministère de la transformation et de la fonction publiques (MTFP) a conduit à un changement de périmètre ministériel de la DITP et du FTAP, nécessaire à l’alignement de la stratégie de transformation publique et des outils à sa disposition. Depuis sa création en 2018, le P349 était sous la responsabilité de la directrice du budget. La direction interministérielle de la transformation publique assurait l’animation et la promotion du FTAP. Le rattachement de la DITP au MTFP s’est accompagné du transfert de la responsabilité du P349 de la DB à la DITP afin de réunir au sein d’un seul ministère l’expertise nécessaire à la transformation publique et les moyens financiers à sa disposition.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Fonds pour la transformation de l'action publique Programme n° 349 Bilan stratégique PLR 2021 -->
 
 Ce transfert de responsabilité a permis de regrouper au sein du MTFP le suivi budgétaire des projets et leur suivi « métier ». En effet, plus de 600 M€ du FTAP avaient déjà été attribués fin 2020. A compter de 2021, les équipes en charge de l’animation du dispositif ont progressivement diminué le temps consacré à la sélection des lauréats au bénéfice du suivi des projets et de leur accompagnement. Centraliser l’ensemble des dimensions du suivi au sein de la DITP a permis d’une part de présenter un guichet unique de suivi et de mise à disposition des fonds pour les lauréats, d’autre part de gérer budgétairement le programme en fonction des retours des administrations lauréates sur le déploiement opérationnel de leur projet.
 
@@ -1005,7 +978,6 @@ En 2021, 33,6 M€ de crédits ont été ouverts en AE et près de 138 M€ en
 ##### INDICATEUR 2.2 : Retour sur investissement attendu des projets financés
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Fonds pour la transformation de l'action publique Programme n° 349 37 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1049,7 +1021,6 @@ En ce qui concerne le délai constaté entre la fin de l'appel à projets et la 
 La hausse de 2020 par rapport aux prévisions et par rapport à 2019 s’explique par la réorganisation nécessaire du processus d’instruction de la première session dans le contexte de confinement du printemps 2020. En revanche, des délais similaires à ceux de 2019 ont été respectés pour la seconde session 2020. Malgré un décalage de la date-limite de dépôt (du 5 juin au 31 juillet) et du comité de pilotage (de fin juillet au 6 octobre), le délai d’instruction s’est élevé à 67 jours. Pour 2021, cette amélioration du délai moyen s’explique par la diminution des délais entre la clôture des dépôts de candidature et la tenue du comité de pilotage.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Fonds pour la transformation de l'action publique Programme n° 349 Objectifs et indicateurs de performance PLR 2021 -->
 
 Le délai d’instruction minimal des projets est entre 1 mois et demi et 2 mois. Cette durée incompressible s’explique par les différentes étapes qui jalonnent la sélection des projets candidats au FTAP, qui garantissent la rigueur de la sélection : instruction au fond des projets par les différentes administrations concernées (DITP, DB, DINUM) ; instruction par les membres du COPIL, dont des personnalités qualifiées extérieures ; auditions des candidats pour lesquels des précisions ou éclaircissements sont jugés nécessaires.
 
@@ -1081,7 +1052,6 @@ Mode de calcul : nombre de projets ayant un impact direct sur la qualité de ser
 L'évaluation de l'impact direct se fait sur la base du caractère immédiat et réel du lien entre le projet et le service aux usagers ou la qualité de travail des agents. Exemples : un projet de dématérialisation de formulaire ou de procédure a un impact direct ; un projet de création d'outils innovants comme un lac de données ou un nouveau système d'information n'a pas d'impact direct.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Fonds pour la transformation de l'action publique Programme n° 349 39 -->
 
 #### INDICATEUR
 
@@ -1118,7 +1088,6 @@ Les appels à projets 2019 permettent d'observer un taux à peu près similaire,
 L’enquête la plus récente réalisée entre septembre et octobre 2021, a permis de conforter les prévisions d’économies attendues une fois les projets déployer. Les économies prévisionnelles déclarées par les porteurs des projets s’établissent à fin 2021 à hauteur de 944 M€ (hors projet « plan achats de l’État » dont l'équilibre et les objectifs sont en cours de révision), soit un retour sur investissement de 1,4.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Fonds pour la transformation de l'action publique Programme n° 349 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -1153,7 +1122,6 @@ L’enquête la plus récente réalisée entre septembre et octobre 2021, a perm
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Fonds pour la transformation de l'action publique Programme n° 349 41 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1202,7 +1170,6 @@ L’enquête la plus récente réalisée entre septembre et octobre 2021, a perm
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Fonds pour la transformation de l'action publique Programme n° 349 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p042-t114 pages=42 -->
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes Consommées* en 2021 en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts Consommés* en 2021 en 2021 -2 567 246 +1 787 626 |
@@ -1244,7 +1211,6 @@ L’enquête la plus récente réalisée entre septembre et octobre 2021, a perm
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Fonds pour la transformation de l'action publique Programme n° 349 43 -->
 
 <!-- tableau id=p043-t136 pages=43 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1265,7 +1231,6 @@ L’enquête la plus récente réalisée entre septembre et octobre 2021, a perm
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Fonds pour la transformation de l'action publique Programme n° 349 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1310,7 +1275,6 @@ Le FTAP a bénéficié en 2021 d'un report de crédits s’élevant à 392 230 7
 1,3 M€ de crédits T2 ont été transférés du programme 349 aux programmes 214, 217, 354 et 218 (décret n° 2021-831 du 28 juin 2021 portant transfert de crédits). Le principe des transferts et des virements de crédits T2 est prévu depuis l'origine du FTAP et permet de couvrir les besoins en crédits T2 de certains projets lauréats du fonds. Dans des conditions limitatives, le programme 349 peut en effet financer des dépenses de masse salariale.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Fonds pour la transformation de l'action publique Justification au premier euro Programme n° 349 45 -->
 
 ##### Annulation de crédits
 
@@ -1332,7 +1296,6 @@ Les années précédentes, le programme 349 était exonéré de mise en réserve
 La DITP n’a pas effectué de mise en réserve complémentaire, préférant conserver les crédits au niveau du programme et n’effectuant les descentes de crédit au niveau du BOP, puis des UO, uniquement sur demande des porteurs de projet. Les demandes sont examinées en fonction des différentes avancées des projets, des remontées d’indicateurs et de la météo globale de chaque projet.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Fonds pour la transformation de l'action publique Programme n° 349 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p046-t164 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1366,12 +1329,10 @@ La DITP n’a pas effectué de mise en réserve complémentaire, préférant con
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Fonds pour la transformation de l'action publique Justification au premier euro Programme n° 349 47 -->
 
 L'estimation des CP nécessaires en 2021 et au-delà pour couvrir les engagements non couverts au 31 décembre 2020 est effectuée sur la base des échéanciers prévus par les contrats de transformation conclus avec les porteurs de projet, revue en fonction des déclarations des projets soit via le suivi effectué en septembre 2021 soit via des échanges directs avec les porteurs de projet.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Fonds pour la transformation de l'action publique Programme n° 349 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -1403,7 +1364,6 @@ Les projets doivent respecter plusieurs critères d’éligibilité pour être 
 \5. Pour les projets spécifiquement numériques, la conformité aux principes de l’État plateforme.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Fonds pour la transformation de l'action publique Justification au premier euro Programme n° 349 49 -->
 
 Chaque projet sélectionné donne lieu à la conclusion d'un contrat de transformation conclu entre le lauréat, d'une part, et la DB et la DITP, d'autre part. La conclusion de ces contrats s'avère un processus exigeant qui a notamment pour objet d'engager le porteur de projet sur des objectifs annuels d'économies, déclinés par nature de dépense (dépenses de personnel, autres dépenses de fonctionnement, dépenses d'investissement, etc.). La phase de contractualisation fait l'objet d'itérations approfondies entre le porteur du projet et le secrétariat du fonds : DB, DITP et, lorsque le projet comporte une dimension numérique, direction interministérielle du numérique (DINUM).
 
@@ -1436,7 +1396,6 @@ A l’échelle de la DITP, l’évaluation des projets quant à leur déroulemen
 Ces critères sont notés sur une échelle de 1 à 4 puis additionnés pour générer une note globale de risque, qui constitue la "météo" finale. A partir de cette note, une proposition de classement des risques du projet est formulée (A : Projet finalisé, B : Avancement conforme, C : Risques maîtrisés et D : Vigilance accrue).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Fonds pour la transformation de l'action publique Programme n° 349 Justification au premier euro PLR 2021 -->
 
 L’évaluation des projets se fait également au travers d’enquêtes de terrain remontées par une plateforme numérique.
 
@@ -1471,7 +1430,6 @@ Enfin, à titre exceptionnel, le FTAP peut être amené à financer des dépen
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Fonds pour la transformation de l'action publique Justification au premier euro Programme n° 349 51 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1527,7 +1485,6 @@ Plusieurs opérateurs ont fait l'objet de financement de la part du FTAP depuis 
 # PROGRAMME 351 : Fonds d'accompagnement interministériel Ressources humaines
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1544,7 +1501,6 @@ Les modalités d’organisation et de pilotage du fonds sont définies dans un c
 En 2021, 20 974 892 € dont 14 631 969 € de crédits de titre 2, ont été mobilisés sur le programme 351 pour co-financer dix-huit projets de transformation. Le fonds a été sollicité pour suivre l’accompagnement de la réforme de quatre réseaux de services déconcentrés : la transformation des pôles entreprises, emploi et économie (pôles 3E) des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE), la mise en œuvre du nouveau réseau de proximité des finances publiques (DGFIP) et la direction générale de l’aviation civile (DGAC). Par ailleurs, huit établissements publics ont également bénéficié d’un co-financement dans le cadre de leurs plans de transformation (Institut français du cheval et de l’équitation, Météo France, Voies navigables de France, Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement, Office national d’information sur les enseignements et les professions, Office Français de la Biodiversité, Centre national d’études à distance et Réunion des musées nationaux – Grand Palais). En outre, le fonds a également co-financé trois réformes de l’administration centrale, la réorganisation de la sous-direction du personnel de la direction des ressources humaines du ministère de l’intérieur, la réorganisation des services du ministère de la transition écologique et la réorganisation de la direction générale des entreprises. Enfin, le fonds a été mobilisé dans le cadre de la réforme de l'organisation territoriale de l'État (OTE) pour la réorganisation des services des ministères sociaux, pour la prolongation des préfigurations des secrétariats généraux communs départementaux et des directions départementales en charge de l’emploi, du travail et des solidarités. Il a été également mobilisé pour co-financer l’accompagnement des agents impactés par la création des secrétariats généraux communs départementaux.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Fonds d'accompagnement interministériel Ressources humaines Bilan stratégique Programme n° 351 55 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1557,7 +1513,6 @@ En 2021, 20 974 892 € dont 14 631 969 € de crédits de titre 2, ont été 
 ##### INDICATEUR 2.1 : S'assurer de l'efficience des projets co-financés
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1595,7 +1550,6 @@ Les plans de transformation ministériels connaissent des degrés de maturité e
 Fixé initialement à 60 jours en 2019, le délai moyen constaté d’instruction à compter de la réception d’un dossier complet était légèrement supérieur à 10 jours en 2019, ce qui a conduit à fixer une nouvelle cible à 50 jours en 2020. Le délai d’instruction moyen constaté pour 2020 est de 27,5 jours. L’allongement constaté en 2020 par rapport à 2019 s’explique par les impacts de la crise sanitaire et plus particulièrement la période de premier confinement au printemps. Le délai d’instruction constaté pour 2021 est de 16,8 jours. Toutefois, le délai moyen entre la réception du dossier initial et sa présentation en comité est de 59 jours. En effet, sur les dix-huit dossiers reçus en 2021, dix-sept ont fait l’objet d’une demande de compléments en cours d’instruction. Ces demandes portent pour l’essentiel sur des précisions à apporter quant aux modalités de calcul des dépenses prévisionnelles présentées dans ces dossiers. Aucun dossier n’a nécessité plus d’une itération entre les services instructeurs et les porteurs de projets. En outre, les porteurs de projets ont, dans l’ensemble, fait preuve d’une grande réactivité pour la production des éléments complémentaires demandés.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Fonds d'accompagnement interministériel Ressources humaines Objectifs et indicateurs de performance Programme n° 351 57 -->
 
 Le taux de consommation effective est de 66% en 2021. Cette moindre consommation est principalement due  à la mise en place progressive des transformations d’ampleurs et au décalage de calendrier de certaines transformations du fait de la crise sanitaire liée à la COVID 19.
 
@@ -1638,7 +1592,6 @@ En 2021, les porteurs de projet ont indiqué dans le bilan demandé à l’issue
 18 000 agents ont bénéficié d’un ou plusieurs dispositifs d’accompagnement. La quasi-totalité des dépenses porte sur des mesures d’accompagnement individuel ou collectif mettant en œuvre des dispositifs de soutien à la reconversion de type formation, coaching, bilan de compétences etc...Ces agents ont donc pu bénéficier d’une palette diversifiée et variée d’actions mises en œuvre et adaptées à la nature de chaque réorganisation.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -1673,7 +1626,6 @@ En 2021, les porteurs de projet ont indiqué dans le bilan demandé à l’issue
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Fonds d'accompagnement interministériel Ressources humaines Présentation des crédits et des dépenses fiscales Programme n° 351 59 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1717,7 +1669,6 @@ En 2021, les porteurs de projet ont indiqué dans le bilan demandé à l’issue
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1749,7 +1700,6 @@ En 2021, les porteurs de projet ont indiqué dans le bilan demandé à l’issue
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Fonds d'accompagnement interministériel Ressources humaines Justification au premier euro Programme n° 351 61 -->
 
 ## Justification au premier euro
 
@@ -1794,7 +1744,6 @@ L’amendement AN II-1773 a transféré 7,0 M€ en crédits de titre 2 et 2,0�
 Par ailleurs, les crédits hors titre 2 du programme ont été diminué de 1,7 M€ en AE=CP par l’amendement gouvernemental 1239.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 Justification au premier euro PLR 2021 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1839,7 +1788,6 @@ Pour la première fois en 2021, le programme 351 est soumis au droit commun de l
 Un mouvement de fongibilité asymétrique s’élevant à 3,15 M€ en AE et CP, a été réalisé à l’automne 2021 afin de permettre les transferts dans le cadre du cofinancement des projets.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Fonds d'accompagnement interministériel Ressources humaines Justification au premier euro Programme n° 351 63 -->
 
 <!-- tableau id=p063-t164 pages=63 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1873,7 +1821,6 @@ Un mouvement de fongibilité asymétrique s’élevant à 3,15 M€ en AE et CP
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -1917,7 +1864,6 @@ Ils se répartissent comme suit :
 - 0,34 M€ pour le programme 175 au bénéfice de la Réunion des musées nationaux – Grand Palais (co-financement à hauteur de 50% portant sur des formations et des cessations anticipée d’activité sur la base du volontariat pour un montant de 341 453€ dont 199 429€ de reliquat 2019 et 2020 ;
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Fonds d'accompagnement interministériel Ressources humaines Justification au premier euro Programme n° 351 65 -->
 
 - 0,93 M€ pour le programme 159 au bénéfice du Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (co-financement à hauteur de 50 % de PRS, d’aide à la mobilité des conjoints, d’IDV, d’ISRC, de congé de transition professionnelle, de formation à la transformation, de bilans de compétences, de coaching individuel et de formation CTP)
 
@@ -1962,7 +1908,6 @@ Les financements de titre 2 (14,6 M€) correspond à des dépenses d’accompa
 # PROGRAMME 352 : Innovation et transformation numériques
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Innovation et transformation numériques Programme n° 352 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2005,7 +1950,6 @@ Depuis 2021, la mission BETA de la DINUM construit, accélère et réalise des s
 L’appel à candidatures de la promotion 5 du programme EIG a permis de sélectionner 38 EIG issus des secteurs publics ou privés, aux expertises diverses dans les métiers de la donnée (data science et data engineering), du développement, du design et du droit. L’ouverture du programme à cette dernière expertise a été une réussite, avec le recrutement de trois juristes du numérique.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Innovation et transformation numériques Bilan stratégique Programme n° 352 69 -->
 
 Par ailleurs, dix talents du numérique ont rejoint la « brigade d’intervention numérique ». Ce nouveau dispositif internalise l’expertise « produit » au sein de l’équipe interministérielle de beta.gouv, pour conseiller, étudier et accompagner les commandes ministérielles, afin de concevoir des services numériques selon l’approche startup d’État.
 
@@ -2048,7 +1992,6 @@ Le numérique est devenu le premier canal d’accès au service public : il s’
 ##### INDICATEUR 2.3 : Nombre d'intrapreneurs formés à la méthode Startup d'État
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Innovation et transformation numériques Programme n° 352 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2109,7 +2052,6 @@ Source des données  :Tableau de suivi de l’incubateur des services numériqu
 Mode de calcul : Nombre cumulé des produits abandonnés  entre le 1er janvier et le 31 décembre de l’année N
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Innovation et transformation numériques Programme n° 352 71 -->
 
 #### INDICATEUR
 
@@ -2152,7 +2094,6 @@ Au total en 2021, 50 startups dʼÉtat ont été lancées après investigations,
 - Ma cantine : l'accompagnement des acteurs de la restauration collective, afin de proposer une alimentation de qualité, saine et durable (direction générale de l'alimentation) ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Innovation et transformation numériques Programme n° 352 Objectifs et indicateurs de performance PLR 2021 -->
 
 - Collectif objet : Préservation du patrimoine mobilier (ministère de la culture) ;
 
@@ -2201,7 +2142,6 @@ Liste des produits abandonnés en 2021 :
 - Hydrogène (ministère de la transition écologique) : accélérer la création de la filière française de production d'hydrogène décarboné.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Innovation et transformation numériques Programme n° 352 73 -->
 
 - Certains produits déjà lancés ont été arrêtés suite à un comité d’investissement où les résultats des expérimentations n’étaient pas assez concluants pour justifier une poursuite du service (manque d’impact, pas d’utilisateurs, etc) :
 
@@ -2250,7 +2190,6 @@ Application web et mobile téléchargeable gratuitement, qui révèle et relaie 
 Impact : 817 400 utilisateurs bénéficiaires /  5 630 000 réservations.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Innovation et transformation numériques Programme n° 352 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### - SignalConso
 
@@ -2297,7 +2236,6 @@ Source des données  : tableau de suivi des équipes de pilotage du programme à
 Mode de calcul : Comptage manuel réalisé auprès de tous les EIG à la fin de la promotion (à N+1).
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Innovation et transformation numériques Programme n° 352 75 -->
 
 #### INDICATEUR
 
@@ -2346,7 +2284,6 @@ Transition écologique
 - Prev-AC-Tion (ministère de la mer) : Permettre l’évaluation des politiques publiques en matière de santé et sécurité́ au travail maritime
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Innovation et transformation numériques Programme n° 352 Objectifs et indicateurs de performance PLR 2021 -->
 
 Régalien
 
@@ -2387,7 +2324,6 @@ L’une des ambitions du programme Entrepreneurs d’Intérêt Général est de 
 Cet indicateur reflète donc la capacité de l’État à améliorer sa marque employeur pour des profils numériques, offrir un environnement propice à l’innovation, s’engager dans des projets à fort impact. Il peut également être lu comme un marqueur du taux de transformation de certains projets accompagnés par le programme : ainsi, certains entrepreneurs d’intérêt général ont été recrutés à la suite de leur défi afin de faire grandir le projet.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Innovation et transformation numériques Programme n° 352 77 -->
 
 La limite de cet indicateur est qu'il ne reflète pas les autres modalités de travail avec l’administration. Par exemple, certains entrepreneurs d’intérêt général travaillent ensuite comme entrepreneurs indépendants sur des projets de l’administration. Par ailleurs, cet indicateur comptabilise tous les recrutements, quelle que soit la durée du contrat.
 
@@ -2402,7 +2338,6 @@ Cet indicateur représente le nombre d’agents publics sélectionnés lors d’
 Par ailleurs, 20 intrapreneurs ont reçu en 2021 une certification permettant de reconnaître leurs nouvelles compétences.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Innovation et transformation numériques Programme n° 352 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -2441,7 +2376,6 @@ Par ailleurs, 20 intrapreneurs ont reçu en 2021 une certification permettant de
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Innovation et transformation numériques Programme n° 352 79 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2491,7 +2425,6 @@ Par ailleurs, 20 intrapreneurs ont reçu en 2021 une certification permettant de
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Innovation et transformation numériques Programme n° 352 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p080-t185 pages=80 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2530,7 +2463,6 @@ Par ailleurs, 20 intrapreneurs ont reçu en 2021 une certification permettant de
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Innovation et transformation numériques Programme n° 352 81 -->
 
 <!-- tableau id=p081-t136 pages=81 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -2570,7 +2502,6 @@ Par ailleurs, 20 intrapreneurs ont reçu en 2021 une certification permettant de
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Innovation et transformation numériques Programme n° 352 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -2619,7 +2550,6 @@ Afin d’assurer la traçabilité des dépenses des profils rares dédiés à l�
 Cette action regroupe les crédits de titre 2 du programme 352 et des crédits de fonctionnement.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Innovation et transformation numériques Programme n° 352 83 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2666,7 +2596,6 @@ Décret n°2021-831 du 28 juin 2021 : transfert  d’un montant de 3 M€ en A
 Le montant des rattachements de crédits par voie de fonds de concours s'élève à 5,7 M€ en AE/CP.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Innovation et transformation numériques Programme n° 352 Justification au premier euro PLR 2021 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -2694,7 +2623,6 @@ La réserve disponible avant mise en place du schéma de fin de gestion était d
 - 184 224 € AE et CP hors titre 2, après annulation partielle de la réserve par la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021 .
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Innovation et transformation numériques Programme n° 352 85 -->
 
 <!-- tableau id=p085-t164 pages=85 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2728,7 +2656,6 @@ La réserve disponible avant mise en place du schéma de fin de gestion était d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Innovation et transformation numériques Programme n° 352 Justification au premier euro PLR 2021 -->
 
 Le montant des engagements relevés dans Chorus pour la gestion 2021 est de 13 M€ (cellule E2) dont :
 
@@ -2753,7 +2680,6 @@ Au 31 décembre 2021, le montant des engagements non couverts par des paiements 
 - 1,3 M€ au titre des partenariats public-public.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Innovation et transformation numériques Programme n° 352 87 -->
 
 ### Justification par action
 
@@ -2801,7 +2727,6 @@ Les moyens de l'action 01 sont constitués de crédits de fonctionnement et de c
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Innovation et transformation numériques Programme n° 352 Justification au premier euro PLR 2021 -->
 
 ##### DEPENSES DE FONCTIONNEMENT
 
@@ -2858,7 +2783,6 @@ Dans son rôle d'animation d'un réseau d'incubateurs ministériels, la DINUM mo
 - Rétablissements de crédits : - 0,5 M€ en AE/CP.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Innovation et transformation numériques Programme n° 352 89 -->
 
 ###### ACCÉLÉRATION DE PRODUITS NUMÉRIQUES PRIORITAIRES : 0,7 M€ EN AE ET 0,2 M€ EN CP
 
@@ -2910,7 +2834,6 @@ Les moyens de cette action sont constitués de :
 - crédits de fonctionnement.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Innovation et transformation numériques Programme n° 352 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p090-t152 pages=90 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2955,7 +2878,6 @@ A l’issue de tous ces mouvements, le programme affichait en fin de gestion 202
 Les dépenses d’accompagnement des profils rares dédiés à l'innovation numérique se sont élevées à  0,3 M€ en AE/CP. Elles comprennent principalement des dépenses de communication, et d’évènementiel au bénéfice des entrepreneurs d’intérêt général.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Innovation et transformation numériques Programme n° 352 91 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2979,7 +2901,6 @@ Les dépenses d’accompagnement des profils rares dédiés à l'innovation num�
 # PROGRAMME 148 : Fonction publique
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Fonction publique Programme n° 148 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3008,7 +2929,6 @@ La DGAFP est à la fois garante de la cohérence statutaire et de l’animation 
 - Fournir une expertise et proposer des orientations pour toute la fonction publique, en appui de la transformation des politiques de ressources humaines, en matière statutaire, indemnitaire et en matière de politique salariale. La DGAFP assure l’évolution du statut des fonctionnaires et en garantit l’équité et la cohérence à l’échelle interministérielle. Elle pilote également l’action sociale interministérielle.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Fonction publique Programme n° 148 95 -->
 
 L’action de la DGAFP couvre donc l’ensemble de la politique conduite en matière de fonction publique. Les crédits du programme 148 ne rendent compte que partiellement de cette mission.
 
@@ -3035,7 +2955,6 @@ L’action 3 du programme regroupe les crédits alloués au développement de Pl
 Au-delà des crédits alloués au programme 148, les actions prioritaires de la DGAFP en 2021 ont notamment été consacrées à la réforme de la haute fonction publique, la convergence indemnitaire des agents de la filière administrative de l’État, la mise en œuvre des mesures en faveur du pouvoir d’achat des agents publics annoncées dans le cadre de la conférence sur les perspectives salariales de la fonction publique, la signature du premier accord sur le télétravail dans la fonction publique le 13 juillet 2021 et la mise en place du forfait «  Télétravail », les négociations qui ont abouti à la signature de l’accord interministériel définissant les modalités de mise en œuvre de la protection sociale complémentaire, le plan Talents du service public et la création de 74 prépas Talents réparties dans toute la France, l’élaboration du code général de la fonction publique, l’action en matière de promotion de la laïcité dans le cadre du nouveau comité interministériel à la laïcité ou encore l’aboutissement des travaux de la marque employeur « Choisir le service public ».
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Fonction publique Programme n° 148 Bilan stratégique PLR 2021 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3054,7 +2973,6 @@ Au-delà des crédits alloués au programme 148, les actions prioritaires de la 
 ##### INDICATEUR 3.2 : Coût moyen annuel de réservation d'une place en crèche
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Fonction publique Programme n° 148 97 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3091,7 +3009,6 @@ En 2021, le nombre de corps de fonctionnaires relevant de l’État ou de ses é
 Après la forte réduction du nombre de corps opérée entre 2005 et 2014, cet indicateur sera intéressant à étudier avec l’impact de la réforme de la haute fonction publique les prochaines années, et notamment au regard du nombre de corps appelés à être mis en extinction ou à être supprimés. Ce mouvement est amorcé à partir du 1 er janvier 2022. Par ailleurs, l’extension de certaines mesures issues des accords dits du Ségur de la Santé à des corps paramédicaux relevant du ministère des armées, pourra également impacter à la baisse le nombre de corps de fonctionnaires de l’État. Toutefois, hors ces réformes spécifiques, les marges de réduction du nombre de corps deviennent limitées et l’indicateur est appelé à demeurer relativement stable, aux alentours de 280 corps.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Fonction publique Programme n° 148 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 2 – Optimiser la formation initiale des fonctionnaires
 
@@ -3141,7 +3058,6 @@ Le coût complet qui consiste, à partir du compte financier de l’opérateur, 
 L’indicateur est donc calculé à partir de toutes les actions concernant les élèves de la formation initiale, à savoir les concours d’entrée, la rémunération des élèves (charges sociales incluses), la formation des élèves durant la scolarité (stages, jurys et intervenants, là aussi charges sociales comprises), les dépenses liées aux personnels de l’École assurant ces missions (salaires et charges sociales), et enfin les dépenses de soutien en rapport avec ces actions.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Fonction publique Programme n° 148 99 -->
 
 Enfin, chaque coût est calculé par le rapport entre les dépenses et les effectifs suivants :
 
@@ -3188,7 +3104,6 @@ Le coût complet annuel moyen d’un élève en formation initiale de l’ENA es
 Cette baisse du coût de 2,12 % est la conséquence d’économies réalisées sur les coûts de recrutement et sur les enseignements en raison notamment du contexte sanitaire. Toutefois, une hausse de 5% par rapport au RAP 2020 est constatée. Cette hausse du coût s’analyse au regard d’une année 2020 dont les coûts de fonctionnement ont été moindres en raison de l’impact de la crise sanitaire sur la scolarité des élèves et sur les travaux d’investissement.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Fonction publique Programme n° 148 Objectifs et indicateurs de performance PLR 2021 -->
 
 Les indicateurs sur le coût de prise en charge des élèves en cycle international long permettent d’effectuer des comparaisons avec les élèves issus du concours ENA et révèlent des frais moyens relativement similaires si on exclut les coûts de rémunération.
 
@@ -3233,7 +3148,6 @@ Source des données  :DGAFP, bureau des politiques sociales, de la santé et de
 Mode de calcul : Le coût moyen est obtenu en effectuant le rapport du coût complet de réservation des berceaux (coût de la réservation du berceau sur toute la durée du marché, même lorsque celui-ci court d’une année civile à l’autre) sur le nombre de berceaux réservés pour l’année considérée.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Fonction publique Programme n° 148 101 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3252,7 +3166,6 @@ Enfin, la baisse du nombre de plans d’épargne vacances servis en 2021 a eu un
 Le coût moyen de réservation d’une place en crèche en 2021 s’est établi à 7 402 €. Ce résultat est légèrement inférieur à la réalisation 2020. De manière générale, ce montant résulte de la négociation à la baisse des prix dans le cadre de nouveaux marchés et s’inscrit dans une tendance à la baisse entamée depuis 2019. Cet indicateur permet de porter une attention particulière aux prix proposés par les candidats lors de la passation des marchés. Son suivi est en outre un élément clé dans la programmation des réservations. La baisse du coût moyen annuel de réservation d’une place en crèche permet en effet, à coût constant, d’envisager la réservation de nouvelles places.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Fonction publique Programme n° 148 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -3295,7 +3208,6 @@ Le coût moyen de réservation d’une place en crèche en 2021 s’est établi 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Fonction publique Programme n° 148 103 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3357,7 +3269,6 @@ Le coût moyen de réservation d’une place en crèche en 2021 s’est établi 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Fonction publique Programme n° 148 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p104-t405 pages=104 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3390,7 +3301,6 @@ Le coût moyen de réservation d’une place en crèche en 2021 s’est établi 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Fonction publique Programme n° 148 105 -->
 
 <!-- tableau id=p105-t268 pages=105 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -3430,7 +3340,6 @@ Le coût moyen de réservation d’une place en crèche en 2021 s’est établi 
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Fonction publique Programme n° 148 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p106-t136 pages=106 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -3450,7 +3359,6 @@ Le coût moyen de réservation d’une place en crèche en 2021 s’est établi 
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Fonction publique Programme n° 148 107 -->
 
 ## Justification au premier euro
 
@@ -3493,7 +3401,6 @@ Les crédits hors titre 2 du programme ont été abondés de 9,0 M€ en AE et 
 Les décrets n°2021-831 du 28 juin 2021 et n°2021-1509 du 19 novembre 2021 ont transféré respectivement 2,1 M€ en AE puis 4,4 M€ en AE et 4,0 M€ en CP à destination du P348 «Rénovation des cités administratives et autres sites domaniaux multi-occupants». Ces crédits ont financé des opérations de rénovation des restaurants inter-administratifs de Strasbourg, d’Alençon, de Nantes et de Lille.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Fonction publique Programme n° 148 Justification au premier euro PLR 2021 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -3521,7 +3428,6 @@ Le programme a fait l'objet d'un dégel de 1 076 553 € en AE et de 990 979€
 En fin de gestion, la réserve résiduelle de 6 199 376 € en AE et 5 920 110 € en CP a été intégralement annulée par la loi n°2021-1549 du 1er décembre 2021 de finances rectificatives pour 2021.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Fonction publique Programme n° 148 109 -->
 
 <!-- tableau id=p109-t164 pages=109 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3555,7 +3461,6 @@ En fin de gestion, la réserve résiduelle de 6 199 376 € en AE et 5 920 110�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Fonction publique Programme n° 148 Justification au premier euro PLR 2021 -->
 
 Les engagements non couverts par des paiements au 31 décembre 2021 sont évalués à 43,8  M€ et correspondent principalement :
 
@@ -3572,7 +3477,6 @@ Les engagements non couverts par des paiements au 31 décembre 2021 sont évalu�
 - à des opérations des sections régionales interministérielles d'action sociale (SRIAS) pour 0,5 M€.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Fonction publique Programme n° 148 111 -->
 
 ### Justification par action
 
@@ -3602,7 +3506,6 @@ Le plan Talents du Service public vise à remédier au constat d’une fonction 
 Ce plan emporte notamment la création de classes dites « Prépas Talents » pour accompagner les jeunes talents dans leur réussite aux concours de la fonction publique sur l’ensemble du territoire dès 2021.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Fonction publique Programme n° 148 Justification au premier euro PLR 2021 -->
 
 Il s’agit de rendre diplômantes les préparations suivies au sein des classes préparatoires « égalité des chances », pour des étudiants qui seront sélectionnés sous conditions de ressources et de mérite, sur la base d’un dossier et d’un entretien tenant compte du parcours du candidat, de ses aptitudes, de sa motivation et de son potentiel. Chaque étudiant bénéficiera d’un tutorat renforcé par des fonctionnaires et hauts-fonctionnaires en poste, en lien avec le déploiement d’une plateforme dédiée, ou des fonctionnaires stagiaires des écoles de service public, en s’appuyant notamment sur les réseaux associatifs. Le nouveau dispositif comprend en outre une aide financière plus conséquente dédiée, la Bourse Prépa Talents qui a été augmentée, son montant passant de 2 000 € à 4 000 € par an.
 
@@ -3644,7 +3547,6 @@ Ainsi, la dotation consacrée à la formation interministérielle des fonctionna
 - la mise en place d’offres interministérielles de formation pour les filières métiers transverses à l’attention de l’administration centrale et des services déconcentrés « ressources humaines », « achat public », « immobilier », « transformation de l’action publique », « numérique » dans le cadre du schéma directeur de la formation professionnelle tout au long de la vie des agents de l’État : 1,3 M€ en AE et 1,6 M€ en CP sur le budget de la formation interministérielle centrale ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Fonction publique Programme n° 148 113 -->
 
 - à l’échelon déconcentré, les actions de formation, mises en œuvre dans le cadre du réseau constitué des conseillers formation des plates-formes régionales d’appui à la GRH (PFRH), ont permis de poursuivre à la fois l’effort de mutualisation des actions de formation entre services de l’État en région et leur accompagnement dans la mise en œuvre de la réforme de l’administration territoriale de l’État. pour 1,2 M€ en AE et 1,3 M€ en CP.
 
@@ -3687,7 +3589,6 @@ La somme de 6 500 € en AE=CP a été prévue pour chaque place offerte au se
 Les classes prépa talents sont destinées à apporter un soutien matériel et pédagogique à des candidats d’origine modeste dans le cadre de leur préparation à différents concours de la fonction publique, ce qui permet à ces candidats de disposer de conditions matérielles adéquates en vue de leur réussite.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Fonction publique Programme n° 148 Justification au premier euro PLR 2021 -->
 
 - SUBVENTIONS AUX ORGANISATIONS SYNDICALES Prévision LFI 2021 : 2,2 M€ en AE et en CP Réalisé : 2,2 M€ en AE et en CP
 
@@ -3715,7 +3616,6 @@ Les prestations interministérielles d’action sociale sont de nature soit indi
 Depuis une modification intervenue en 2012, le décret n°2006-21 du 6 janvier 2006 relatif à l’action sociale au bénéfice des agents de l’État permet aux établissements publics nationaux et aux établissements publics locaux d’enseignement d’intégrer le champ de l’action sociale interministérielle, sous réserve du règlement d’une contribution financière à due concurrence des effectifs bénéficiaires. Ainsi, l'adhésion et le retrait d'établissements publics dans l’action sociale interministérielle a conduit au transfert en PLF 2021 de 2 385 393 €.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Fonction publique Programme n° 148 115 -->
 
 <!-- tableau id=p115-t152 pages=115 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3764,7 +3664,6 @@ Suite au rendez-vous salarial de juillet 2020 avec les organisations syndicales,
 La dépense 2021 au titre des chèques-vacances est inférieure à la prévision de la LFI 2021 (-2,3  M€ en AE et -2,1 M€ en CP) en raison de la baisse constatée des ouvertures de plans de chèques-vacances en 2020, liée au contexte de crise sanitaire. L’année 2021 a vu la mise en œuvre d’une mesure exceptionnelle non reconductible d’attribution d’une bonification complémentaire de 60 € aux détenteurs de plans servis en 2021. Cette mesure d’un montant de 6,8 M€ (frais de gestion inclus) a bénéficié à environ 100 000 agents et a permis de pallier la baisse structurelle de la consommation de cette prestation liée à une baisse du nombre de bénéficiaires et de plans de financement.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Fonction publique Programme n° 148 Justification au premier euro PLR 2021 -->
 
 ##### B) CHÈQUES EMPLOI SERVICE UNIVERSEL (CESU) POUR LA GARDE DES JEUNES ENFANTS DE MOINS DE 6 ANS :
 
@@ -3803,7 +3702,6 @@ Le montant total des dépenses en 2021 est supérieur à celui de la LFI 2021 (+
 Cette hausse correspond aux effets des mesures structurelles mises en place (hausse des montants d’aide +élargissement aux contractuels > 1 an). En 2021, 12 332 agents ont bénéficié du dispositif (contre 8 799 en 2020).
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Fonction publique Programme n° 148 117 -->
 
 ##### B) LE LOGEMENT D’URGENCE :
 
@@ -3854,7 +3752,6 @@ Réactivée en 2007, la prestation connaît une réelle dynamique. Dans le cadre
 L’exécution 2021 à 25,6 M€ en AE et 25,6 M€ en CP (hors fonds de concours) est inférieure à la LFI en AE (-1,6 M€) et en CP (-1,2 M€) et progresse par rapport à l’exécution 2020 (+5% en AE et +13% en CP) car le nombre de places en crèches a augmenté de manière importante en 2021 (+550 places pour un parc d‘environ 4 600 places). Ces nouvelles réservations ont été réalisées selon un rythme de facturation qui varie d’une région à l’autre, au gré de la passation/renouvellement de nouveaux marchés. Ainsi, sur la période 2019-2021, environ 1 300 places en crèches supplémentaires ont été attribuées permettant d’atteindre largement l’objectif prévu dans le cadre de l’accord relatif à l’égalité professionnelle femmes / hommes. La sous-consommation en CP est notamment constituée de factures non payées dans les délais de fin de gestion, et générera des restes à payer en 2022.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Fonction publique Programme n° 148 Justification au premier euro PLR 2021 -->
 
 Par ailleurs, cette prestation bénéficie de crédits ouverts par voie de fonds de concours relatifs aux aides financières des CAF pour le développement de l’accueil des jeunes enfants des agents de l’État en structure de garde collective dont la consommation s’est élevée à 6,6 M€ en AE et 4,2 M€ en CP.
 
@@ -3897,7 +3794,6 @@ Des dépenses d’un montant de :
 - 38 k€ en AE et 19 k€ en CP sur des crédits d’intervention.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Fonction publique Programme n° 148 119 -->
 
 ##### LES DÉPENSES D’INTERVENTION
 
@@ -3935,7 +3831,6 @@ Dans le cadre de la politique de prévention et d’accompagnement du risque de 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Fonction publique Programme n° 148 Justification au premier euro PLR 2021 -->
 
 ##### - FONDS D’INNOVATION RH :
 
@@ -3974,7 +3869,6 @@ Réalisé : 0,8 M€ en AE et 0,6 M€ en CP
 Le fonds des systèmes d'information RH finance, par l'intermédiaire de la Caisse des dépôts et consignation, la mise en œuvre du compte personnel de formation pour les 3 versants de la fonction publique.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Fonction publique Programme n° 148 121 -->
 
 ##### - FONDS ÉGALITÉ PROFESSIONNELLE :
 
@@ -4025,7 +3919,6 @@ Ces crédits ont notamment permis de financer :
 - des enquêtes auprès d’agents publics des trois versants : 3 études en 2021 (sondages sur la réforme de la haute fonction publique, le télétravail et le pass sanitaire) pour un total de 50 K€ ;
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Fonction publique Programme n° 148 Justification au premier euro PLR 2021 -->
 
 - la publication d’études statistiques, rapports annuels, guides méthodologiques et d’accompagnement sur différentes thématiques RH, et la diffusion des lettres électroniques de la DGAFP ;
 
@@ -4066,7 +3959,6 @@ Ces crédits ont notamment permis de financer :
 172 k€ en AE et 128 k€ en CP ont été imputés à tort sur des crédits de titre 6 concernant principalement le fond d’amélioration des conditions de travail.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Fonction publique Programme n° 148 123 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4103,7 +3995,6 @@ Ces crédits ont notamment permis de financer :
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Fonction publique Programme n° 148 Justification au premier euro PLR 2021 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -4168,7 +4059,6 @@ Pas de schéma d'emplois sur le personnel permanent de IRA en 2021.  L' effecti
 En revanche, un schéma d'emplois de -21 ETP sur les effectifs des élèves a été constaté en 2021.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2021 Opérateurs Fonction publique Programme n° 148 125 -->
 
 ## Opérateurs
 
@@ -4209,7 +4099,6 @@ Le solde budgétaire est excédentaire de 2,2M€ (-0,9 M€ prévu au BI) et t
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Fonction publique Programme n° 148 Opérateurs PLR 2021 -->
 
 L'augmentation de la SCSP par rapport à 2020 résulte de la revalorisation des traitements et indemnités versés aux stagiaires des cycles préparatoires et des élèves en formation initiale en apllication du décret n° 2020-1469 relatif à la rémunération des élèves de l'ENA et stagiaires des cycles préparatoires de l'ENA .
 
@@ -4257,7 +4146,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2021 Opérateurs Fonction publique Programme n° 148 127 -->
 
 <!-- tableau id=p127-t141 pages=127 -->
 - **Titre** : TRÉSORERIE
@@ -4333,7 +4221,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Fonction publique Programme n° 148 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p128-t383 pages=128 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4377,7 +4264,6 @@ Le solde budgétaire est excédentaire à hauteur de 2,2 M€ (-0,9 M€ prév
 En effet, l'année 2021 a été marquée par la crise sanitaire. Le premier semestre enregistre une activité atone en raison des différentes restrictions.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2021 Opérateurs Fonction publique Programme n° 148 129 -->
 
 Un rebond a été observé dès l'été et s'est confirmé au début du second semestre avec le retour des formations en présentiel. Néanmoins, la fin de l’exercice a de nouveau été perturbée par l’émergence du variant Omicron et aux nouvelles contraintes afférentes.
 
@@ -4425,7 +4311,6 @@ Au 1er janvier 2021, l'effectif total d'une promotion représente 83 élèves, i
 - troisième concours : 8.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Fonction publique Programme n° 148 Opérateurs PLR 2021 -->
 
 #### OPÉRATEUR IRA - Instituts régionaux d'administration
 
@@ -4448,7 +4333,6 @@ Le fait marquant de l’exercice reste, comme pour 2020, la crise sanitaire qui 
 La crise sanitaire aura permis de d’accentuer le développement des modalités pédagogiques basées sur l’utilisation du numérique. Ainsi en formation initiale, le e-learning est entré dans le quotidien des élèves tout au long de leur formation, que ce soit à l’institut ou sur leur poste d’affectation. Des classes virtuelles ont été organisées dans chaque IRA permettant à l’élève de garder le lien et d’entrer en communication simultanée avec l’intervenant. Des MOOC et autres formations dites asynchrones ont aussi été mobilisés.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2021 Opérateurs Fonction publique Programme n° 148 131 -->
 
 <!-- tableau id=p131-t149 pages=131 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4484,7 +4368,6 @@ Dans  les comptes financiers des IRA, les recettes perçues par l'État s'élè
 Les financements des programmes 231 et 147 concernent le programme des cordées de la réussite.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Fonction publique Programme n° 148 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -4539,7 +4422,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2021 Opérateurs Fonction publique Programme n° 148 133 -->
 
 <!-- tableau id=p133-t144 pages=133 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4598,7 +4480,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Fonction publique Programme n° 148 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p134-t172 pages=134 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4640,7 +4521,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 L'exercice budgétaire 2021 , encore marqué par la crise sanitaire, s'est traduit par un solde budgétaire positif (1M€) , très supérieur à la prévision initiale (solde déficitaire de 2,5 M€). Les dépenses, en légère progression par rapport à 2020, sont inférieures aux prévisions du BI. Les recettes, issues principalement des subventions de l'État , restent quant à elles conformes aux prévisions du budget initial .
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2021 Opérateurs Fonction publique Programme n° 148 135 -->
 
 <!-- tableau id=p135-t136 pages=135 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

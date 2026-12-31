@@ -62,7 +62,6 @@ Les boissons sucrées sont un fléau pour la santé publique. Déployées par de
 1/2
 
 <!-- p. 2 -->
-<!-- entete-page: APRÈS ART. 13 N° AS243 -->
 
 Cette taxe a pour objectif de favoriser la baisse de la consommation de boisson sucrée et ses recettes seront versées à l’assurance-maladie.
 

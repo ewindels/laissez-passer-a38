@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2008
 
@@ -78,7 +77,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Pilotage de l’économie française 7 -->
 
 ### RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -110,7 +108,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pilotage de l’économie française Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -142,7 +139,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Pilotage de l’économie française 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -193,7 +189,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 220
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2008 Statistiques et études économiques Programme n° 220 11 -->
 
 ### PROGRAMME 220
 
@@ -211,7 +206,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -228,7 +222,6 @@ Le programme « statistiques et études économiques » est un programme essenti
 La construction de l’Union européenne est un cadre stratégique d’orientation des activités du programme. L’Insee participe à l’élaboration de la règlementation statistique et à la production des données nécessaires à l‘analyse et à la mise en œuvre des politiques communautaires. En 2008, les engagements pris pour la diffusion des résultats des comptes nationaux trimestriels et des indices économiques conjoncturels ont été tenus. Aucun jour de retard n’a été enregistré sur les indicateurs concernés. Au cours de la présidence française de l’Union européenne, les travaux du groupe statistique du Conseil, présidé par l’Insee, ont abouti à l’adoption du règlement sur la statistique européenne. Dans le domaine du commerce extérieur, le règlement Intrastat sur les échanges de biens entre les pays membres de l’Union a été voté par le Parlement. Le règlement Extrastat sur les échanges de biens avec les pays extérieurs à l’Union a été négocié avec la Commission afin que la simplification de la collecte douanière, souhaitée pour réduire la charge pesant sur les entreprises, n’obère pas la production statistique. La position commune a été adoptée par le Conseil. Le déploiement des nouvelles nomenclatures européennes d’activité et de produits NACE rév. 2 est accompagné de l’entrée en vigueur au 1er janvier 2008 des nouvelles nomenclatures françaises (NAF rév. 2 et CPF rév.2). Cette opération a concerné en premier lieu le répertoire Sirene, dont 8 millions d’unités ont fait l’objet d’une recodification d’activité dès le 8 janvier. A terme, 80 opérations statistiques du service statistique public devront être adaptées. L’Insee a mis à disposition un important dispositif d’information sur le site insee.fr et a renforcé les moyens du Service Insee Contact chargé de répondre aux appels téléphoniques et courriels adressés par les utilisateurs du site. L’organisation de la réponse aux entreprises dans le cadre de la gestion du répertoire Sirene a été réaménagée pour alléger la charge des directions régionales. La mise en œuvre des principes du Code de bonnes pratiques de la statistique européenne adopté en 2005 par les instituts statistiques européens est conduite dans le cadre d’un Plan d’action qualité. Le Plan est actualisé chaque année et vient d’être étendu à l’ensemble du service statistique public. Un « espace qualité » est ouvert sur le site Insee.fr depuis décembre 2008. Il se réfère aux 15 principes du Code pour décrire les règles, les méthodes et les moyens qui permettent à la statistique publique de répondre le mieux possible aux exigences de la qualité.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 220 Statistiques et études économiques 13 -->
 
 La loi de Modernisation de l’Économie du 4 août 2008 (article 144) inscrit dans le droit français l’indépendance professionnelle des statisticiens publics et crée une « Autorité de la statistique publique » chargée de veiller aux principes d’indépendance professionnelle, d’objectivité, d’impartialité, de pertinence et de qualité des données produites. Elle satisfait la demande formulée sur ce point par les pairs appartenant à d’autres instituts statistiques européens lors de l’audit réalisé à l’Insee en 2007.
 
@@ -245,7 +238,6 @@ La refonte des statistiques structurelles d’entreprises, inscrite au programme
 Le bilan à mi-parcours du projet Moyen-terme 2006-2010, établi au moment de s’engager dans un nouvel exercice collectif de réflexion à l’horizon de 2015, fait apparaître un taux de réalisation élevé des actions prévues par le plan d’action. Les premières réalisations font ressortir la consolidation de l’infrastructure statistique avec l’avancement des chantiers de modernisation et la mise en place des nouvelles nomenclatures, l’adaptation au regard de la demande européenne concernant la nature des données et les délais prescrits, la prise en compte des demandes du CNIS avec la réalisation du programme d’enquêtes demandé et des travaux importants sur les inégalités. Enfin, on enregistre des avancées certaines en matière de gestion de la qualité. Avec la mise en place de la LOLF, la démarche de contrôle de gestion a favorisé le développement des tableaux de bord et des indicateurs de performance dans les unités, ainsi que l’observation des coûts dans le cadre de l’indicateur d’efficience de l’Enquête Emploi en Continu.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Statistiques et études économiques Programme n° 220 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 <!-- tableau id=p014-t176 pages=14 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -267,7 +259,6 @@ Le bilan à mi-parcours du projet Moyen-terme 2006-2010, établi au moment de s�
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 220 Statistiques et études économiques 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -318,7 +309,6 @@ Le bilan à mi-parcours du projet Moyen-terme 2006-2010, établi au moment de s�
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Statistiques et études économiques Programme n° 220 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -361,7 +351,6 @@ Le bilan à mi-parcours du projet Moyen-terme 2006-2010, établi au moment de s�
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 220 Statistiques et études économiques 17 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -381,7 +370,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Statistiques et études économiques Programme n° 220 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p018-t236 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -412,7 +400,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 220 Statistiques et études économiques 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -425,7 +412,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Statistiques et études économiques Programme n° 220 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -470,7 +456,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 220 Statistiques et études économiques 21 -->
 
 <!-- tableau id=p021-t137 pages=21-22 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -537,7 +522,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Statistiques et études économiques Programme n° 220 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p022-t266 pages=22 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -556,7 +540,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 220 Statistiques et études économiques 23 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -586,7 +569,6 @@ Action n°04 (5,15%)
 Action n°05 (33,06%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Statistiques et études économiques Programme n° 220 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -603,7 +585,6 @@ ACTION n° 04 : Formation
 ACTION n° 05 : Soutien
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 220 Statistiques et études économiques 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -634,7 +615,6 @@ Les engagements pris pour la diffusion des résultats des comptes nationaux trim
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -655,7 +635,6 @@ L’objectif de diffusion des indices économiques conjoncturels dans les délai
 L’année 2008 marque la fin du premier cycle quinquennal du nouveau recensement de la population en continu. L’INSEE a publié pour la première fois la population légale de toutes les communes calculée à partir des enquêtes annuelles de recensement et estimée à la date du 1er janvier 2006. L’objectif de procéder à la publication, selon la nouvelle méthodologie et pour l’ensemble des communes avant le 31 décembre 2008 est atteint (décret n° 2008-1477 du 30 décembre 2008). Les résultats par commune et pour chaque échelon administratif sont en ligne sur Insee.fr. Les enquêtes annuelles sont effectuées par sondage sur les communes de plus de 10 000 habitants (8% des logements chaque année) et sont exhaustives dans les communes de moins de 10 000 habitants enquêtées par cinquième sur 5 ans. Elles sont conduites en partenariat avec les communes qui mobilisent chaque année près de 18 000 agents recenseurs. La mise en place du nouveau recensement de la population est achevée. A compter de 2008, l’INSEE devra publier chaque année les populations légales de toutes les communes. Les enjeux de performance qui portaient auparavant sur le rodage des nouveaux processus à mettre en place se concentrent à partir de 2009, sur le bon déroulement des enquêtes annuelles de recensement. Un nouvel indicateur est inscrit au Projet annuel de performance du PLF 2009 pour suivre ces enquêtes et en particulier le respect des délais des phases de collecte, contrôle et saisie des données, délais nécessaires pour assurer la qualité des résultats.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 220 Statistiques et études économiques 27 -->
 
 ### OBJECTIF n° 4 : Améliorer la rapidité d’immatriculation des entreprises au répertoire SIRENE
 
@@ -686,7 +665,6 @@ Au cours des cinq dernières années, l’INSEE a renforcé ses efforts pour acc
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -713,7 +691,6 @@ L’indicateur établit le ratio entre le volume et les coûts en prenant au num
 L’indicateur mesure l’efficience de la collecte régulière de l’Enquête Emploi en Continu (EEC) et de l’enquête complémentaire qui lui est associée. La cible fixée est de ne pas dégrader l’efficience par rapport à celle observée en 2006, date à partir de laquelle le système d’observation des coûts est rendu cohérent. En 2008, le ratio à prix constant est équivalent à la valeur de 2006 marquant ainsi l’atteinte de la cible. Cependant, le résultat est moins bon que celui de 2007. En effet en 2008, d’une part la durée totale d’interview a baissé pour le module complémentaire de l’enquête principale et d’autre part, les effectifs de la division emploi à la Direction générale et du pôle de compétence EEC en région ont été renforcés de 1,2 ETP.  La quote-part des coûts fixes dans les coûts totaux a ainsi augmenté.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -763,7 +740,6 @@ L’indicateur mesure l’efficience de la collecte régulière de l’Enquête 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p030-t137 pages=30 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -809,7 +785,6 @@ Toutes catégories confondues, 458 départs sont intervenus en 2008 (hors transf
 Les dates moyennes d’entrée sont estimées à la mi-septembre pour les agents de catégorie A+, à fin août pour les agents de catégorie A, à fin septembre pour les agents de catégorie B, et à juin pour les agents de catégorie C.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 31 -->
 
 Le solde entrées/sorties s’établit donc à - 145 ETP en 2008.
 
@@ -881,7 +856,6 @@ La consommation des emplois du programme, soit 5 950 ETPT, se ventile comme suit
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### MESURES GÉNÉRALES
 
@@ -915,7 +889,6 @@ Le montant de la cotisation employeur au Fonds national d’aide au logement (FN
 La structure des emplois du programme se caractérise par une prédominance des agents de catégories B (36 %) et C (34 %). Au regard de la répartition des emplois en PAP 2008 et de la consommation 2007, la structure des emplois  du programme apparait stable.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 33 -->
 
 ### COÛTS MOYENS PAR CATÉGORIE D’EMPLOIS
 
@@ -957,7 +930,6 @@ Les crédits de titre 2 permettent la mise en œuvre de prestations interminist�
 - les allocations aux parents d’enfants handicapés (pour enfants handicapés de moins de 20 ans et pour enfants infirmes poursuivant des études). Le montant total versé en 2008 est de 1,61 million d’euros pour l’ensemble des deux ministères économique et financier.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### L’ACTION SOCIALE DES MINISTÈRES ÉCONOMIQUE ET FINANCIER
 
@@ -982,7 +954,6 @@ Les crédits de titre 2 qui lui sont consacrés sont inscrits au sein du program
 L’évolution de la consommation entre 2007 et 2008 de 8,8 %, s’explique d’abord par l’augmentation du taux de cotisation (soit une hausse mécanique de 7,78 M€). Le solde étant lié aux cotisations portant sur les facteurs d’évolution de la masse salariale récapitulés dans le tableau détaillant l’exécution 2008. Par ailleurs, l’écart avec le montant provisionné en LFI 2008 au titre du CAS, soit 1,8 M€, s’explique par un pourcentage de CAS pension modifié par rapport  à celui indiqué au moment de la prévision.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 35 -->
 
 <!-- tableau id=p035-t174 pages=35 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1009,7 +980,6 @@ L’évolution de la consommation entre 2007 et 2008 de 8,8 %, s’explique d’
 La consommation des crédits de paiement (CP) destinée à couvrir les engagements nouveaux souscrits en 2008 représente 99% de la dépense totale de CP en 2008 (titre 2 et Hors titre 2), contre 1% pour les CP consommés pour couvrir des engagements antérieurs à 2008. En ne tenant compte que des CP consommés pour couvrir des AE engagées hors titre 2, afin de neutraliser l’impact de la consommation des crédits de rémunération (373,6 M€) en AE = CP (titre 2), la répartition est respectivement de 94,8% et 5,2%.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1048,7 +1018,6 @@ La consommation des crédits de paiement (CP) destinée à couvrir les engagemen
 La consommation d’autorisations d’engagement hors titre 2 par l’ensemble du programme (86,1 M€) est inférieure de 1,5 M€ aux ouvertures d’autorisations d’engagement en 2008. Pour les crédits de paiement hors titre 2, les dépenses sur l’ensemble du programme s’élèvent à 90,2 M€, soit une sous consommation de 9,5 M€ par rapport aux crédits ouverts en gestion. La consommation globale est donc conforme dans l’ensemble aux hypothèses de la LFI. Cette situation traduit une amélioration avec une nette diminution des crédits non consommés en gestion (0,1 M€ en 2008, 16,2 M€ en 2007, 12,4 M€ en 2006). En revanche, la ventilation des crédits par action indique des écarts parfois importants entre prévisions et réalisations. L’infrastructure statistique concerne pour l’essentiel les recensements de la population réalisés par l’Insee. En 2008, le recensement annuel de population a été réalisé auprès de 8.101 communes de métropole et des DOM, soit une commune de moins de 10.000 habitants sur cinq, et toutes les communes de plus de 10.000 habitants et plus (par sondage auprès de 8% environ des habitants pour ces dernières). La population visée était de 9 millions de personnes et correspondait à 4,5 millions de logements. 540 superviseurs, agents titulaires de l’Insee principalement, ont été mobilisés en janvier-février 2008 et ont accompagnés les enquêtes de recensement réalisées sous la responsabilité des communes concernées.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 37 -->
 
 En 2008, le recensement de Wallis et Futuna a été réalisé pour un coût de 180 000 €. La consommation des CP, conforme aux prévisions initiales, s’établit à 19,3 M€ se décompose ainsi :
 
@@ -1094,7 +1063,6 @@ Une dotation forfaitaire de recensement est versée chaque année aux communes c
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p038-t158 pages=38 -->
 - **Titre** : EFFECTIFS
@@ -1145,7 +1113,6 @@ L’action « Information sur les entreprises et synthèses économiques » comp
 Les actes d’engagement et les crédits de paiement inscrits en dépenses d’investissement correspondent à des achats informatiques effectués en région.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 39 -->
 
 <!-- tableau id=p039-t147 pages=39 -->
 - **Titre** : ACTION n° 03 : Information démographique et sociale
@@ -1204,7 +1171,6 @@ Les crédits de l’action couvrent les dépenses concernant les enquêtes aupr�
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Les 2 679 € de crédits de paiement inscrits en dépenses d’investissement correspondent à des achats informatiques effectués en région et budgétés en LFI sur des crédits de fonctionnement. ACTION n° 04 : Formation
 
@@ -1262,7 +1228,6 @@ Les 3,3 M€ de consommation de crédits de paiement sont conformes aux prévisi
 Les actes d’engagement et les crédits de paiement inscrits en dépenses d’investissement correspondent à des achats informatiques effectués en région et budgétés en LFI sur des crédits de fonctionnement.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 41 -->
 
 <!-- tableau id=p041-t163 pages=41 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1312,7 +1277,6 @@ Une partie importante des dépenses de soutien en 2008 correspond à des dépens
 - 2,8 M€ concernent les dépenses de téléphone, de fax, de télécommunications informatiques et de visio- conférences ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 - 7,6 M€ concernent l’achat, la location et la maintenance de matériel et logiciels informatiques ;
 
@@ -1354,7 +1318,6 @@ Les crédits budgétés en LFI (soit 1,1 M€ en AE et 3,73 M€ en CP) concerna
 Le montant de 1362 € versés en CP correspond au solde du versement d’une subvention à des associations nationales et internationales de statisticiens.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 220 Statistiques et études économiques 43 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1474,7 +1437,6 @@ Soutien
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Statistiques et études économiques Programme n° 220 ANALYSE DES COÛTS PLR 2008 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1516,7 +1478,6 @@ L’action « Soutien » regroupe l’ensemble des activités contribuant aux au
 L’analyse des écarts entre la prévision et la réalisation des dépenses par action en 2008 s’explique par des écarts en gestion mais aussi par les évolutions dans le dispositif de déversement décrit plus haut. En effet les 4 409 981 € d’écart négatif à la prévision correspondent à la différence entre le montant des dépenses prévisionnelles de la LFI et celui des dépenses directes effectivement réalisées en 2008. Cet écart est essentiellement dû au titre 2. Les disparités qui apparaissent dans l’analyse des écarts entre la prévision et la réalisation des dépenses par action en 2008 sont liées à l’amélioration des règles de calcul des clés de répartition en exécution 2008. L’accroissement des dépenses totales de 21 178 783 € par rapport à 2007 résulte d’une augmentation conjointe du titre 2, pour 9 271 654 €, et des autres titres, pour 11 907 129 €. Les dépenses de soutien augmentent, essentiellement en raison de la prise en compte des loyers budgétaires en 2008 pour certains établissements régionaux. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 220 Statistiques et études économiques 45 -->
 
 <!-- tableau id=p045-t194 pages=45 -->
 | Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
@@ -1543,7 +1504,6 @@ Les crédits des actions « état-major, médiation et politiques transversales 
 L’écart à la prévision 2008 résulte d’une réduction des opérations de déversement du programme « Conduite et pilotage des politiques économique et financière » de l’ordre de 7 051 162 € par rapport à la prévision du PAP 2008 et de la baisse de 4 409 981 € des dépenses directes explicitée précédemment. L’accroissement des dépenses totales de 30 681 923 € par rapport à l’année 2007 résulte de l’accroissement des dépenses en gestion de 21 178 783 € et de l’augmentation de 9 503 140 € du déversement externe.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Statistiques et études économiques Programme n° 220 ANALYSE DES COÛTS PLR 2008 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1582,7 +1542,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 # PROGRAMME 305
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2008 Politique économique et de l’emploi Programme n° 305 49 -->
 
 ### PROGRAMME 305
 
@@ -1600,7 +1559,6 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Politique économique et de l’emploi Programme n° 305 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1626,7 +1584,6 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 305 Politique économique et de l’emploi 51 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1673,7 +1630,6 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Politique économique et de l’emploi Programme n° 305 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1708,7 +1664,6 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 305 Politique économique et de l’emploi 53 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1727,7 +1682,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Politique économique et de l’emploi Programme n° 305 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p054-t236 pages=54 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1756,7 +1710,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 305 Politique économique et de l’emploi 55 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1800,7 +1753,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique économique et de l’emploi Programme n° 305 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1873,20 +1825,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 305 Politique économique et de l’emploi 57 -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique économique et de l’emploi Programme n° 305 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 305 Politique économique et de l’emploi 57 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique économique et de l’emploi Programme n° 305 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1913,7 +1861,6 @@ Action n°03 (3,25%)
 Action n°04 (4,90%)
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 305 Politique économique et de l’emploi 59 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1934,7 +1881,6 @@ ACTION n° 03 : Elaboration de la législation fiscale
 ACTION n° 04 : Moyens des programmes "accès et retour à l’emploi" et "accompagnement des mutations économiques et développement de l’emploi"
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Politique économique et de l’emploi Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1958,7 +1904,6 @@ Commentaires techniques
 La présentation de l’indicateur a été modifiée dans la LFI 2009 pour faire figurer la croissance du PIB et l’inflation. Le tableau fait apparaître les écarts (en points) entre les prévisions de croissance du PIB et d’inflation effectuées, par le Gouvernement d’une part, par les instituts de conjoncture d’autre part, et la réalisation constatée. Les données de croissance et d’inflation sont entre parenthèses. Formule de calcul : prévision - réalisation Les instituts de conjonctures dont le consensus des prévisions est retenu, en tant que membres de la Conférence économique de la Nation, dans la comparaison avec les chiffres du Gouvernement, sont les suivants : Afede, Barclays, Bipe, BNP Paribas, Coe Rexecode, Crédit Agricole, Deutsche Bank, Euler Hermès, Exane, Expansion, Gam, Goldman Sachs, HSBC, JP Morgan, Morgan Stanley, Natixis, OFCE, Société Générale et UBS. La première colonne « 2006 – Réalisation » affiche les résultats semi-définitifs de la croissance du PIB et de l’inflation en 2006 tels que publiés par l’INSEE dans les Comptes nationaux le 15 mai 2008. Elle permet de constater l’écart entre les prévisions du Gouvernement, d’une part, des instituts de conjoncture de l’autre et les résultats de l’INSEE. Les prévisions du Gouvernement et des instituts de conjoncture ont été publiées en octobre 2005 dans le RESF 2006. La deuxième colonne « 2007 – Réalisation » affiche les résultats provisoires de la croissance du PIB et de l’inflation en 2007 tels que publiés par l’INSEE dans les Comptes nationaux le 15 mai 2008. Elle permet de constater l’écart entre les prévisions du Gouvernement, d’une part, celles des instituts de conjoncture de l’autre et les résultats de l’INSEE. Les prévisions du Gouvernement et des instituts de conjoncture ont été publiées en octobre 2006 dans le RESF 2007. La troisième colonne « 2008 – PAP 2008 » reprend les indications portées dans le PAP 2008 (lesquelles renvoyaient au RESF 2008 puisque les prévisions 2008 n’étaient pas encore arrêtées au moment de la finalisation du PAP 2008 du présent programme). La quatrième colonne « 2008 – Prévisions mi 2008 » affiche les prévisions de croissance et d’inflation du Gouvernement pour l’année 2008 telles que publiées dans le RESF 2008. La cinquième colonne « 2008 – Réalisation » affiche l’écart entre les prévisions de croissance et d’inflation et les résultats de la croissance effective et de l’inflation en 2008 tels que publiés dans les comptes trimestriels de l’INSEE le 13 février 2009. Elle les compare aux prévisions du Gouvernement et des instituts de conjoncture publiées dans le RESF 2008.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 305 Politique économique et de l’emploi 61 -->
 
 ### INDICATEUR 1.2 : Fiabilité des prévisions de recettes fiscales
 
@@ -1976,7 +1921,6 @@ La présentation de l’indicateur a été modifiée dans la LFI 2009 pour faire
 S’agissant de l’indicateur 1.1, les années 2006 et 2007 ont été marquées par une très grande performance de la prévision du Gouvernement. En effet, en octobre 2005, le Gouvernement avait prévu une croissance comprise entre 2,0 % et 2,5 % pour l’année 2006. Les comptes nationaux de l’INSEE, publiés le 15 mai 2008, ont évalué, dans des résultats semi-définitifs, la croissance à 2,2 % cette année-là soit pratiquement le point moyen de la prévision du Gouvernement. Le même phénomène, avec les mêmes chiffres, s’est reproduit en 2007 (même si les résultats publiés par l’INSEE ne sont encore que provisoires). S’agissant de l’écart conséquent entre la prévision de la croissance du PIB pour 2008 et sa réalisation (même si les chiffres sont encore provisoires), il faut noter que l’intensification de la crise financière à l’automne 2008 a eu un impact fort sur la croissance en moyenne annuelle, l’activité au dernier trimestre ayant chuté de 1,2%, alors même que le début de la crise avait déjà pesé sur l’activité au premier semestre. L’ampleur de ces éléments était difficilement prévisible à l’été 2007 lorsqu’a été conçu le RESF pour 2008. Pour l’inflation, l’année 2008 a été marquée par deux phénomènes qui expliquent à eux seuls l’écart de prévision dans le RESF 2008 : pendant la première partie de l’année 2008, la très forte augmentation du prix du baril de pétrole d’une part, et celle des matières premières agricoles d’autre part, ont conduit à la sous-estimation de l’inflation énergétique et alimentaire. Les écarts de prévision du Gouvernement sont très proches de ceux des instituts de conjoncture. Pour ce qui concerne l’indicateur 1.2, la prévision des recettes fiscales nettes (RFN) budgétaires en 2008 est révisée à la baisse de -7,6 Md€ par rapport au PLF 2009 (PAP). Cette révision s’explique par deux moins-values en lien avec le mauvais contexte économique. D’une part, l’impôt sur les sociétés se dégrade de -3,2 Md€ en raison des niveaux particulièrement élevés d’autolimitation en fin d’année et de moindres rentrées de 5ème acompte que prévu, tandis que la TVA budgétaire est révisée de -4,4 Md€ du fait d’une forte baisse des recettes de TVA au second semestre et d’un dynamisme marqué des remboursements.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique économique et de l’emploi Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### OBJECTIF n° 2 : Contribuer à l’accessibilité et à la clarté de la norme fiscale et accélérer la production des textes d’application de la législation fiscale
 
@@ -1997,7 +1941,6 @@ Le premier sous-indicateur retient la date de publication au Journal Officiel de
 L’objectif d’accessibilité et de clarté de la norme fiscale ainsi que de l’accélération de la production des textes d’application est mesuré à l’aune de critères qui permettent de mesurer la qualité du service rendu au contribuable. Le premier sous-indicateur porte sur la date de publication au Journal officiel des décrets et arrêtés de codification. Ces derniers mettent à jour chaque année le code général des impôts en y intégrant l’ensemble des dispositions législatives et réglementaires en vigueur au premier janvier de l’année et actualisent les divers montants, tarifs et barèmes figurant dans ce code et adaptent si nécessaire les références faites aux articles d’autres codes. Cet effort de mise à jour annuelle dans un texte unique de l’ensemble des dispositions fiscales applicables est particulièrement important dans la matière fiscale caractérisée par son évolution rapide et contribue de façon essentielle à la qualité et à la lisibilité de la norme et, ce faisant, est un élément clé de l’accessibilité au droit. Pour la première fois en 2008, l’objectif afférent à ce sous-indicateur n’a pas été atteint puisqu’un retard d’un jour a été observé. Ce retard ne tient pas à une moindre mobilisation du service, qui travaille dans des délais très contraints entre le 1er janvier – date d’entrée en vigueur des lois de finances de fin d’année – et le 31 mars. Il résulte d’un allongement des circuits de transmission pour publication des décrets et arrêtés de codification. Le second sous-indicateur correspond au pourcentage des textes d’application, décrets et instructions, publiés dans un délai de six mois suivant l’adoption des mesures qu’ils appliquent. Il vise à apprécier tant l’accessibilité et la clarté de la norme fiscale que la mesure de l’efficience de l’administration fiscale. La publication ou la mise en consultation dans un délai maximum de six mois permet notamment de s’assurer d’une application uniforme de la norme sur l’ensemble du territoire par les services et de rendre ladite norme plus lisible pour les contribuables ce qui participe pleinement à l’objectif d’accélération de la production des textes d’application de la législation fiscale. L’objectif afférent à ce dernier sous-indicateur a toujours été atteint depuis 2007 et s’inscrit pour 2008 en légère progression puisque la cible a été dépassée d’un point de pourcentage. OBJECTIF n° 3 : Assurer la transposition des directives européennes dans les délais
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 305 Politique économique et de l’emploi 63 -->
 
 ### INDICATEUR 3.1 : Pourcentage de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition
 
@@ -2017,7 +1960,6 @@ Commentaires techniques
 Les données de base de l’indicateur sont les directives non encore transposées et rentrant dans le périmètre de compétence des directions participant au programme, la Direction générale du trésor et de la politique économique (DGTPE) étant plus spécifiquement concernée. L’indicateur dénombre en flux les directives qui devraient être transposées pendant l’année et qui ne l’ont pas été. L’échéance de transposition prise en compte est celle fixée par chaque directive. Il est par ailleurs fait une distinction selon que la transposition implique des mesures de nature législative (sous-indicateur 1) ou réglementaire (sous-indicateur 2). En pourcentage, l’indicateur exprime un rapport entre d’une part au numérateur, le nombre de directives dont la date limite de transposition a été atteinte au cours de l’année de référence et pour lesquelles aucune mesure de transposition n’est intervenue, et d’autre part au dénominateur, le nombre de directives arrivées à échéance entre le 1er janvier et le 31 décembre de l’année de référence et pour lesquelles la transposition est intervenue. Le traitement des données de base revient à la DGTPE en liaison avec le Secrétariat général des affaires européennes (SGAE) qui recense les différents textes restant à transposer selon qu’ils impliquent l’adoption de dispositions de nature législative ou réglementaire. Deux limites méritent d’être signalées. D’une part, le recensement des directives non transposées ne rend pas compte des difficultés juridiques de transposition propres à chaque texte, et d’autre part, l’ensemble du calendrier de transposition n’est pas sous la maîtrise entière des services concernés ; notamment, s’agissant des transpositions par voie législative, certaines peuvent être retardées à défaut de véhicule législatif approprié, et par voie de conséquence l’adoption des textes réglementaires d’application. L’indicateur rend néanmoins compte de la performance globale de l’Etat à respecter ses engagements européens et internationaux. Il peut utilement être mis en perspective avec le second indicateur propre à cet objectif. Ils traduisent conjointement la performance de l’Etat à faire face aux chantiers de transposition de l’année et à rattraper les éventuels retards de transposition des années antérieures.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique économique et de l’emploi Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ### INDICATEUR 3.2 : Nombre de directives restant à transposer et dont la date de transposition est dépassée
 
@@ -2039,7 +1981,6 @@ Les données de base de l’indicateur sont les directives non encore transposé
 Le premier indicateur mesure le flux de directives non transposées dans les délais. Au cours de l’année 2008, deux directives pilotées par la DGTPE sont arrivées à échéance ; l’une n’a pas été transposée dans les délais. En 2007, deux directives, sur les neuf qui devaient l’être, n’avaient pas été transposées dans les délais. Aucun retard de transposition n’avait été enregistré en 2006. Le second indicateur mesure l’évolution du stock de directives non transposées dans les délais. Les résultats montrent que le stock de l’année 2007 n’a pas pu être résorbé, et l’effort de transposition devra continuer de porter dans un premier temps sur la résorption du stock de directives à transposer.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 305 Politique économique et de l’emploi 65 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2081,7 +2022,6 @@ Le premier indicateur mesure le flux de directives non transposées dans les dé
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique économique et de l’emploi Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p066-t113 pages=66 -->
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
@@ -2127,7 +2067,6 @@ Toutes catégories confondues, 311 départs sont intervenus en 2008 (hors transf
 - accélération des fins de détachement d’agents de catégorie A dans le réseau.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 305 Politique économique et de l’emploi 67 -->
 
 ### ENTRÉES RÉALISÉES EN 2008
 
@@ -2177,7 +2116,6 @@ La consommation des emplois du programme, soit 3 159 ETPT, intègre notamment, �
 Le taux de consommation du plafond d’emplois de ce programme s’est donc élevé à 96 %, l’écart entre l’exécution et le plafond d’emplois 2008 atteignant - 135 ETPT.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique économique et de l’emploi Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 La consommation des emplois du programme se ventile comme suit entre ses actions :
 
@@ -2229,7 +2167,6 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 Le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL avec taux 0,1% sous plafond sécurité sociale et 0,2% sans plafond) a été de 0,1 M€.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 305 Politique économique et de l’emploi 69 -->
 
 <!-- tableau id=p069-t135 pages=69 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -2272,7 +2209,6 @@ En 2008, les coûts moyens indiciaires et indemnitaires d’entrées/sorties par
 Les coûts moyens des agents du programme se sont élevés à 110 013 € pour un agent de catégorie A+, 81 086 € pour un agent de catégorie A, 55 533 € pour un agent de catégorie B et  31 413 € pour un agent de catégorie C. Ces coûts s’entendent rémunérations indiciaires, indemnitaires et cotisations sociales comprises, mais hors contribution employeur au compte d’affectation spéciale « Pensions » et hors prestations sociales. Hormis un écart à la prévision de +6.503 € concernant les agents de catégorie A, ces coûts moyens sont dans l’ensemble conformes aux chiffres inscrits en PAP 2008.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique économique et de l’emploi Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 L’écart constaté entre la prévision et la réalisation est notamment dû aux variations à la baisse, durant l’année 2008, des indemnités de résidence du réseau de la DGTPE.
 
@@ -2321,7 +2257,6 @@ Les crédits de titre 2 qui lui sont consacrés sont inscrits au sein du program
 - les subventions interministérielles pour séjours d’enfants (prestation interministérielle à réglementation commune sous plafond de ressources mais comportant des critères d’attribution propres à chaque ministère). La dépense s’élève à 0,38 M€ pour 2008 (le nombre de bénéficiaires et le nombre de jours subventionnés ne sont pas encore disponibles pour la période considérée). En 2007, 7 557 agents ont bénéficié de cette mesure pour un total de
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 305 Politique économique et de l’emploi 71 -->
 
 78 107 journées (colonies de vacances, centres de loisirs, séjours linguistiques notamment, hors séjours en centres de vacances, centres aérés et résidences de vacances proposés par l’action sociale des administrations économique et financière).
 
@@ -2340,7 +2275,6 @@ Les crédits de titre 2 qui lui sont consacrés sont inscrits au sein du program
 L’évolution de la dépense au titre du CAS « Pensions » entre 2007 et 2008, soit + 24 %, résulte principalement de l’augmentation des taux de cotisation et de l’effet de l’intégration de la DGEFP par transfert en LFI 2008. Par ailleurs, l’écart avec le montant prévu en LFI 2008, soit - 1,2 M€, s’explique en partie par des sorties plus importantes que prévu d’agents titulaires cotisant au CAS « Pensions ».
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique économique et de l’emploi Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p072-t170 pages=72 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2369,7 +2303,6 @@ L’évolution de la dépense au titre du CAS « Pensions » entre 2007 et 2008,
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 305 Politique économique et de l’emploi 73 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2422,7 +2355,6 @@ Aux termes de l'article L.141-7 du code monétaire et financier, l'État doit re
 - les relations avec les pays de la zone Franc ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Politique économique et de l’emploi Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 - la gestion des accords de consolidation des dettes des États étrangers ;
 
@@ -2453,7 +2385,6 @@ Compte tenu du changement de comptabilité, la Banque de France n’est plus en 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 305 Politique économique et de l’emploi 75 -->
 
 ### Les audits et les études économiques et financières
 
@@ -2482,7 +2413,6 @@ Il s’agit pour l’essentiel de crédits correspondants au coût des abonnemen
 Les montant des crédits d’intervention consommés correspondent d’une part, à la subvention annuelle que s’est engagé à verser l’État aux côtés de ses principaux partenaires européens à l’association « Bruegel » pour 157 038 € (laboratoire d’idées dédié à la recherche sur l’économie internationale et l’analyse des politiques économiques avec par exemple la création du Centre européen d’économie internationale) et d’autre part, à des dépenses liées aux initiatives de la PFUE, l’une pour l’Institut Européen de Régulation Financière (IERF) à hauteur de 500 000 €, et l’autre pour l’Institut Louis Bachelier pour 1 000 000 €, dont la vocation est de participer au développement de la recherche en finance en soutenant les activités des chercheurs, de leurs établissements et les initiatives privées.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique économique et de l’emploi Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p076-t147 pages=76 -->
 - **Titre** : ACTION n° 02 : Développement international de l’économie française
@@ -2518,7 +2448,6 @@ Les montant des crédits d’intervention consommés correspondent d’une part,
 Le montant disponible pour les crédits de fonctionnement s’est élevé à 34,8M € en AE et en CP. Globalement les dépenses 2008 se sont élevées à 22,2 M€ en AE et 29,6 M€ en CP. La plus faible consommation d’AE que de CP s’explique par l’engagement des baux pluriannuels en 2007 par les missions économiques et les directions régionales du commerce extérieur. Seuls les paiements ont été effectués en 2008. Cette expérimentation initiée en gestion 2007 n’a pas été reconduite en 2009 en raison de difficultés de gestion. Les dépenses de fonctionnement concernent environ 2 000 agents de la DGTPE en poste dans le réseau à l’étranger et en région pris en compte dans le plafond d’ETPT du programme. A l’exception des conseillers et attachés économiques qui relèvent de l’action 2, les agents en poste à l’administration centrale en charge de la gestion ou de l’animation de ce réseau sont décomptés à l’action n°01 « Définition et mise en œuvre de la politique économique et financière de la France dans le cadre national, international et européen » de ce programme. Les principaux postes de dépenses sont les suivants : déplacements, informatique, parc automobile, formation, fonctionnement courant, charges immobilières. 70% des dépenses sont effectuées à l’étranger à partir de crédits gérés par des UO locales (dotation globale de fonctionnement). La DGTPE possède 121 UO à l’étranger (une UO par pays d’implantation) et 26 UO en région. Pour les dépenses gérées en centrale (soit 30%), elles sont gérées par une UO centrale. Les crédits ont été utilisés principalement pour les marchés, les contrats informatiques, les changements de résidence des agents du réseau de la DGTPE et les remboursements des mises à disposition (MAD) des agents de la Banque de France.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 305 Politique économique et de l’emploi 77 -->
 
 La DGTPE s’est engagée dans une réduction importante du coût du fonctionnement de son réseau à l’étranger, avec une baisse de 2% du coût de fonctionnement en 2007 et en 2008, et à partir de 2009, à un recentrage sur ses activités régaliennes avec une dévolution accélérée de la fonction commerciale à l’opérateur Ubifrance. Par ailleurs, pour la deuxième année consécutive, la DGTPE a bénéficié d’un effet change favorable en raison de la bonne tenue de l’euro par rapport au dollar et au yen.
 
@@ -2557,7 +2486,6 @@ Il s’agit d’une erreur d’imputation relative à une délégation de crédi
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Politique économique et de l’emploi Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p078-t160 pages=78 -->
 - **Titre** : EFFECTIFS
@@ -2605,7 +2533,6 @@ Il s’agit d’une erreur d’imputation relative à une délégation de crédi
 Il s’agit des crédits permettant le remboursement des rémunérations des agents mis à disposition de la délégation générale à l’emploi et à la formation professionnelle, notamment par ses grands opérateurs (ANPE, AFPA, etc.) pour 1,85 M€ en AE CP consommés à hauteur de 1,74 M€. Dans un souci de cohérence et de meilleure coordination des politiques de développement avec les politiques de l’emploi, l’action n°04 du programme 305 est rattachée à partir de la LFI 2009 au programme 134 et à l’action n°19.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 305 Politique économique et de l’emploi 79 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2860,7 +2787,6 @@ PUBLIC LOCAL
 PUBLIC LOCAL
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Politique économique et de l’emploi Programme n° 305 ANALYSE DES COÛTS PLR 2008 -->
 
 <!-- tableau id=p080-t147 pages=80 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -2897,7 +2823,6 @@ Le programme ne comprend pas d’action de soutien interne. ANALYSE DES RÉSULTA
 Le programme ne comprend pas d’action de soutien interne.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 305 Politique économique et de l’emploi 81 -->
 
 <!-- tableau id=p081-t143 pages=81 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -2939,7 +2864,6 @@ Les effectifs de la DGTPE participent à la mise en œuvre de sept programmes du
 - mettre en œuvre les décisions du Gouvernement qui intéressent la politique économique et financière de l’État et la préservation de ses intérêts patrimoniaux (gestion des participations financières, de la dette et de la trésorerie de l’État), ainsi que les moyens budgétaires qui y sont associés. L’action est par ailleurs le support des crédits rémunérant les prestations d’intérêt général fournies par la Banque de France.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Politique économique et de l’emploi Programme n° 305 ANALYSE DES COÛTS PLR 2008 -->
 
 Cette action regroupe également les activités et les moyens de la DGTPE consacrés, d’une part, à la production d’informations et d’analyses destinées à fournir une expertise sur les sujets internationaux et la comparaison internationale, tant au profit des directions du MEIE, que des autres départements ministériels ou de l’ensemble du secteur économique national et, d’autre part, à la préparation et la mise en œuvre de la politique commerciale extérieure de la France. Elle supporte enfin des moyens de fonctionnement de l’agence France Trésor (AFT), soit 1,67 M€ qui correspondent principalement au coût des abonnements de l’agence aux réseaux d’information financière et à des frais de publicité des valeurs du Trésor. Ce montant est réparti au prorata des coûts salariaux. Modalités de rapprochement et de ventilation des crédits du programme « Politique économique et de l’emploi » dans les actions des six autres programmes du budget général auxquels participe la DGTPE
 
@@ -2980,7 +2904,6 @@ Les crédits des actions « état-major, médiation et politiques transversales 
 Le programme a été particulièrement impacté par les modifications des périmètres ministériels et de ceux des programmes engagées ces dernières années, ce qui rend difficile la lecture de ses résultats en matière de CAC. Pour autant, il semblerait que les résultats sont conformes aux modalités de ventilation des crédits de soutien sur le programme : les écarts constatés dans le compte-rendu de la CAC s’expliquent en gestion mais ne sont pas imputables à des évolutions des modalités de déversements par rapport à celles initialement prévus en PLF 2008.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 305 Politique économique et de l’emploi 83 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -3014,7 +2937,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Politique économique et de l’emploi Programme n° 305 ANALYSE DES COÛTS PLR 2008 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 

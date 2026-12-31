@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -155,7 +154,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Avances à l'audiovisuel public
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à l'audiovisuel public Mission Présentation du compte PLF 2023 -->
 
 ## Présentation du compte
 
@@ -219,7 +217,6 @@ La mission que constitue le volet « dépenses » du présent compte de concou
 - le programme 847 : « TV5 Monde » retrace les crédits alloués à la société TV5 Monde
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Avances à l'audiovisuel public Mission 9 -->
 
 ## Présentation stratégique de la mission
 
@@ -250,7 +247,6 @@ Dans un second temps, à l’issue de travaux associant le Parlement et dans le 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à l'audiovisuel public Mission Présentation stratégique de la mission PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -293,7 +289,6 @@ Précisions méthodologiques
 Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 000 pour FIP), Radio France, rapports d’exécution du COM 2019 et 2020.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Équilibre du compte et évaluation des recettes Avances à l'audiovisuel public Mission 11 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -328,7 +323,6 @@ Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 
 (+ : excédent ; - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à l'audiovisuel public Mission Équilibre du compte et évaluation des recettes PLF 2023 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -340,7 +334,6 @@ Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Avances à l'audiovisuel public Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -378,7 +371,6 @@ Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances à l'audiovisuel public Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- tableau id=p014-t227 pages=14 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
@@ -440,7 +432,6 @@ Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Avances à l'audiovisuel public Mission 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -482,7 +473,6 @@ Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 France Télévisions Programme n° 841 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -511,7 +501,6 @@ Ces orientations ont été réaffirmées dans le contrat d’objectifs et de moy
 Un avenant au COM 2020-2022 de l’entreprise sera négocié pour l’année 2023 au cours de l’automne 2022. Il intégrera une dotation publique de 2 430,5 M€ HT, en progression de +73,2 M€ par rapport à la dotation HT allouée en 2022 (+23,7 M€ par rapport à la dotation TTC prévue en loi de finances initiale pour 2022) et de +50,7 M€ par rapport à l’ensemble des concours publics perçus par le groupe en 2022 (2 357,3 M€ HT de dotation annuelle via le compte de concours financiers « Avances à l’audiovisuel public » et 22,5 M€ de crédits budgétaires versés au titre du plan de relance) notamment afin de financer les surcoûts liés à l’inflation, au glissement de la masse salariale ainsi qu’aux évolutions de dépenses engagées. Cette dotation comprendra 22,4 M€ visant à compenser les effets fiscaux induits par la suppression de la CAP (assujettissement à la taxe sur les salaires). Dans un second temps, un nouveau COM sera établi au cours de l’année 2023, adossé à une trajectoire de dotation pluriannuelle. Ce nouveau COM aura vocation à poursuivre la dynamique de transformation de France Télévisions.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Présentation stratégique France Télévisions Programme n° 841 19 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -536,7 +525,6 @@ Un avenant au COM 2020-2022 de l’entreprise sera négocié pour l’année 202
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 20 -->
-<!-- entete-page: 20 France Télévisions Programme n° 841 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -579,7 +567,6 @@ Mode de calcul :
 Les dépenses de programmes correspondent au coût de grille. Les dépenses totales correspondent aux charges d’exploitation du diffuseur. La réalisation 2021 correspond à l’arrêté des comptes 2021 tel qu’approuvé par le conseil d’administration du 24 mars 2022.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance France Télévisions Programme n° 841 21 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -611,7 +598,6 @@ Source des données  : Harris et IFOP. Mode de calcul  :
 - Pour la qualité de l’information, les chiffres sont issus d’une étude annuelle initiée en 2016, réalisée par l’institut IFOP auprès d’un échantillon de 2 000 individus représentatif de la population de 15 ans et plus. Les répondants ont évalué les offres d’information de France Télévisions et de ses principaux concurrents par des notes de satisfaction (note sur 10). France Télévisions mesure au premier trimestre de l’année n+1 les résultats de l’année n. L’étude de perception de la qualité de l’offre d’information du 12 au 19 février 2021 pour 2020 et du 3 au 15 mars 2022 pour 2021.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 France Télévisions Programme n° 841 Objectifs et indicateurs de performance PLF 2023 -->
 
 <!-- tableau id=p022-t140 pages=22 -->
 - **Titre** : Indicateur de suivi 1-2-1 : Volume d’heures de fiction diffusées sur les antennes de France Télévisions
@@ -669,7 +655,6 @@ France Télévisions entend maintenir un niveau élevé de qualité pour les fic
 La fiction française constitue un enjeu prioritaire pour le groupe qui continuera d’en améliorer la qualité et la singularité. Dans cette perspective, France Télévisions poursuivra notamment la diversification de sa politique de création, avec un engagement renforcé dans des coproductions européennes ambitieuses. Par ailleurs, l’entreprise compte faire évoluer son offre et diversifier les écritures, les thèmes et les supports de diffusion pour conquérir de nouveaux publics tout en conservant la solide assise de ses fictions les plus populaires.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance France Télévisions Programme n° 841 23 -->
 
 ##### Indicateur de qualité de l’information
 
@@ -706,7 +691,6 @@ Elle est mesurée à travers trois indicateurs de performance :
 - les audiences des offres numériques tous supports, qui permettent d’agréger l’ensemble de la consommation des contenus de la société sur le numérique ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 France Télévisions Programme n° 841 Objectifs et indicateurs de performance PLF 2023 -->
 
 - les vidéos vues chaque mois sur les « environnements propriétaires », autrement dit sur les offres dont France Télévisions maîtrise la distribution (France.tv principalement) ; cet indicateur est issu du COM 2020-2022 ; il permet de rendre compte de la consommation par les téléspectateurs des programmes du service public proposés au sein des offres que la société édite elle-même. Il s’agit d’un indicateur de référence sur le marché des éditeurs de contenus, notamment audiovisuels. Il rend également compte de la capacité de la société à faire venir les publics sur ses offres, sans intermédiation. Il s’agit là d’une priorité stratégique pour le service public, afin de ne pas dépendre des plateformes tierces, et de garder un lien direct et sûr dans des environnements de confiance avec les téléspectateurs ;
 
@@ -759,7 +743,6 @@ Source des données  : France Télévisions et AT Internet.
 Mode de calcul  : moyenne mensuelle en millions de visiteurs uniques (mesure AT Internet), tous écrans hors interfaces FAI des box internet, offres France.tv, Lumni, Okoo et sites propriétaires, audiences non dédupliquées.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance France Télévisions Programme n° 841 25 -->
 
 <!-- tableau id=p025-t140 pages=25 -->
 - **Titre** : Indicateur de suivi 2-1-1 : Audience 4 écrans
@@ -807,7 +790,6 @@ S’agissant des audiences linéaires : toutes les chaînes du groupe mesurées
 En 2023, le groupe entend maintenir une très forte couverture de la population et continuer à toucher tous les Français. Les cibles d’audience des chaînes de France Télévisions seront précisées dans le cadre de l’élaboration de l’avenant du COM 2020-2022 de l’entreprise.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 France Télévisions Programme n° 841 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### Audience des offres numériques
 
@@ -844,7 +826,6 @@ Le résultat d’exploitation hors éléments non récurrents est un indicateur 
 Vecteur de représentation et d’identification puissant, France Télévisions est pleinement mobilisée, à travers ses offres, pour faire progresser la conscience individuelle et collective des citoyens dans l’ensemble des champs de la responsabilité sociale et environnementale. En miroir de ses offres, son organisation interne, son fonctionnement et ses politiques de ressources humaines reflètent le même souci d’exemplarité, notamment en faveur de l’égalité entre les femmes et les hommes.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance France Télévisions Programme n° 841 27 -->
 
 #### INDICATEUR
 
@@ -899,7 +880,6 @@ Les efforts de maîtrise durable et structurelle de la masse salariale se confir
 Parallèlement à la mise en œuvre des priorités stratégiques, les efforts de maîtrise des effectifs ont été poursuivis en 2021 (avec 9 050 ETP, soit -406 ETP vs 2019) et en 2022 (avec un objectif budgétaire de 8 995 ETP, soit -55 ETP vs 2021). La masse salariale au sens de l’indicateur du COM (hors indemnités de départ en retraite et de licenciements et suppléments de cachets) est passée de 873,8 M€ en 2021 à une prévision budgétaire 2022 de 884 M€. La variation par rapport à 2021 est liée aux effets de glissements salariaux mécaniques qui ne sont pas totalement compensés par l’impact de la diminution des effectifs.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 France Télévisions Programme n° 841 Objectifs et indicateurs de performance PLF 2023 -->
 
 La maîtrise rigoureuse de la masse salariale reste un axe prioritaire pour 2023. La prévision de masse salariale pour 2023 sera précisée dans le projet d’avenant 2023 au COM 2020-2022 qui sera transmis au Parlement dans le cadre de la préparation du débat sur le PLF 2023.
 
@@ -948,7 +928,6 @@ Le budget 2022 prévoit des recettes commerciales s’établissant à 25,3 M€
 Les ressources propres et les recettes commerciales prévisionnelles pour 2023 seront précisées dans le projet d’avenant 2023 au COM 2020-2022 qui sera transmis au Parlement dans le cadre de la préparation du débat sur le PLF 2023.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance France Télévisions Programme n° 841 29 -->
 
 #### INDICATEUR
 
@@ -985,7 +964,6 @@ L’entreprise signale toutefois que l’année 2022 s’inscrit dans un context
 Les prévisions budgétaires pour 2023 seront précisées dans le projet d’avenant 2023 au COM 2020-2022 qui sera transmis au Parlement dans le cadre de la préparation du débat sur le PLF 2023, ainsi que lors de l’élaboration du budget 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 France Télévisions Programme n° 841 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1014,7 +992,6 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 Preuve de son engagement en la matière, France Télévisions a signé en juillet 2021 un nouvel accord en faveur de l’égalité professionnelle entre les femmes et les hommes. Le Groupe s’engage notamment à proposer sur ses antennes (programmes et information) ainsi que dans son environnement professionnel une juste représentation des femmes et à prévenir les stéréotypes liés au genre.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales France Télévisions Programme n° 841 31 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1043,7 +1020,6 @@ Preuve de son engagement en la matière, France Télévisions a signé en juille
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 France Télévisions Programme n° 841 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p032-t226 pages=32 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1074,7 +1050,6 @@ Preuve de son engagement en la matière, France Télévisions a signé en juille
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales France Télévisions Programme n° 841 33 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1102,7 +1077,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 France Télévisions Programme n° 841 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -1118,7 +1092,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Justification au premier euro France Télévisions Programme n° 841 35 -->
 
 ### Dépenses pluriannuelles
 
@@ -1154,7 +1127,6 @@ Totaux 2 430 513 517 0 0 0
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 France Télévisions Programme n° 841 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -1196,7 +1168,6 @@ Le budget 2023 sera présenté au Conseil d’Administration de décembre 2022.
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 ARTE France Programme n° 842 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1227,7 +1198,6 @@ Un avenant au COM 2020-2022 d’ARTE France sera négocié au cours de l’autom
 En 2023, la société entend poursuivre la stratégie formalisée par son COM actuel, à travers une offre éditoriale ambitieuse tournée vers la création originale et les programmes inédits, le déploiement numérique ainsi que le développement du caractère européen de la chaîne au-delà de l’axe franco-allemand. Cette stratégie tiendra compte, notamment, des conséquences budgétaires de la crise sanitaire et, plus récemment encore, des incidences économiques liées à la guerre en Ukraine.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 842 ARTE France 39 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1248,7 +1218,6 @@ En 2023, la société entend poursuivre la stratégie formalisée par son COM ac
 ##### INDICATEUR 3.2 : Index égalité femmes-hommes
 
 <!-- p. 40 -->
-<!-- entete-page: 40 ARTE France Programme n° 842 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1291,7 +1260,6 @@ Sources des données : ARTE France et ARTE GEIE.
 En 2022, la part des dépenses d’investissement dans les programmes sur les dépenses totales de la société (hors coût de diffusion et contribution à ARTE GEIE) devrait s’établir à 79 % contre un objectif initialement prévu de 80 %, en léger retrait par rapport aux résultats constatés au cours des exercices précédents. Ce retrait est lié d’une part à la diminution des investissements de l’entreprise dans les programmes (147,9 M€ en 2022, soit -3,43 M€ par rapport à 2021) dans le contexte de la diminution de la dotation publique (-5,4 M€), et d’autre part à la dynamique de certaines dépenses contraintes (sécurité informatique, sécurité physique, approvisionnement énergétique). En 2023, l’entreprise anticipe un niveau identique (79 %) avec toutefois un niveau d’investissement dans les programmes équivalent à celui constaté en 2022 (151,3 M€).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 842 ARTE France 41 -->
 
 En 2022 comme en 2023, les investissements en matière de programmes se dirigeront prioritairement vers la création d’œuvres originales françaises et européennes, conformément à l’objectif fixé par le COM 2020-2022 d’un minimum de 85 M€ d’engagements annuels.
 
@@ -1330,7 +1298,6 @@ Le maintien d’une part importante de programmes inédits, notamment en journé
 La programmation singulière et inédite d’ARTE enregistre des succès remarquables en Europe, confirmant ainsi l’attrait du public pour cette offre, ainsi que l’importance prise par les usages délinéarisés des programmes audiovisuels.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 ARTE France Programme n° 842 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1369,7 +1336,6 @@ En 2023, ARTE France estime que ses résultats d’audience ne devraient pas se 
 Les équipes d’ARTE France contribuent à la mise en œuvre de la stratégie d’investissements dans les programmes et du développement numérique et européen de la chaîne, avec un attachement commun à une gestion économe, responsable et innovante.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 842 ARTE France 43 -->
 
 #### INDICATEUR
 
@@ -1419,7 +1385,6 @@ S’agissant des frais généraux de l’entreprise, une hausse significative es
 Ces prévisions seront précisées dans le cadre de l’approbation du budget de l’entreprise pour l’exercice 2023 en décembre 2022.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 ARTE France Programme n° 842 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1444,7 +1409,6 @@ Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018  et 
 Conformément aux objectifs fixés par son COM 2020-2022, ARTE France entend obtenir un résultat à l’index égalité femmes-hommes supérieur ou égal à 95 % en 2022. Pour la période postérieure, ARTE France proposera de fixer cet objectif à 97 %.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 842 ARTE France 45 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1473,7 +1437,6 @@ Conformément aux objectifs fixés par son COM 2020-2022, ARTE France entend obt
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 ARTE France Programme n° 842 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p046-t226 pages=46 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1504,7 +1467,6 @@ Conformément aux objectifs fixés par son COM 2020-2022, ARTE France entend obt
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 842 ARTE France 47 -->
 
 ## Justification au premier euro
 
@@ -1520,7 +1482,6 @@ Conformément aux objectifs fixés par son COM 2020-2022, ARTE France entend obt
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 ARTE France Programme n° 842 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1556,7 +1517,6 @@ Conformément aux objectifs fixés par son COM 2020-2022, ARTE France entend obt
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 842 ARTE France 49 -->
 
 ### Justification par action
 
@@ -1594,7 +1554,6 @@ Les amortissements prévisionnels tiennent compte des investissements hors progr
 Le budget 2023 de la société sera présenté à son conseil de surveillance en décembre 2022.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 ARTE France Programme n° 842 Justification au premier euro PLF 2023 -->
 
 NB : le tableau ci-dessus ne fait pas figurer en charges le coût des effets fiscaux induits par la suppression de la CAP (19,7 M€) et en produits le montant équivalent de dotation publique destiné à le compenser.
 
@@ -1617,7 +1576,6 @@ NB : le tableau ci-dessus ne fait pas figurer en charges le coût des effets fi
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Radio France Programme n° 843 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1646,7 +1604,6 @@ Conformément aux dispositions de l’article 53 de la loi n° 86-1067 du 30 se
 Un avenant au COM 2020-2022 de l’entreprise sera négocié pour l’année 2023 au cours de l’automne 2022. Il intégrera une dotation publique de 623,4 M€ HT (dont 13,7 M€ de subvention d’investissement), en progression de +46,7 M€ par rapport à la dotation HT allouée en 2022 (+34,6 M€ par rapport à la dotation TTC prévue en loi de finances initiale pour 2022) notamment afin de financer les surcoûts liés à l’inflation, au glissement de la masse salariale ainsi qu’aux évolutions de dépenses engagées. Cette dotation comprendra 12 M€ visant à compenser les effets fiscaux induits par la suppression de la CAP (assujettissement à la taxe sur les salaires). Dans un second temps, un nouveau COM sera établi au cours de l’année 2023, adossé à une trajectoire de dotation pluriannuelle. Ce nouveau COM aura vocation à poursuivre la dynamique de transformation de Radio France.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Programme n° 843 Radio France 53 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1675,7 +1632,6 @@ Un avenant au COM 2020-2022 de l’entreprise sera négocié pour l’année 202
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Radio France Programme n° 843 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1704,7 +1660,6 @@ En 2023, Radio France poursuivra sa politique de soutien à la création musical
 Radio France souhaite s’affirmer comme un lieu unique de création et d’accès à la culture et faire ainsi de la Maison de la Radio et de la Musique un lieu ouvert à tous. Dans cette perspective, des objectifs ambitieux sont fixés en matière d’offres proposées par la Maison de la Radio et de la Musique, notamment en direction des publics jeunes et scolaires. En 2022, Radio France a mis en place une politique ambitieuse pour attirer de nouveau les publics à ses événements.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 843 Radio France 55 -->
 
 #### INDICATEUR
 
@@ -1755,7 +1710,6 @@ Sources des données : Radio France, Données issues du logiciel de billetterie.
 La prévision 2023 prend en compte la moindre disponibilité des studios pour l’organisation d’événements en public en raison du chantier de rénovation des studios de création.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Radio France Programme n° 843 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF mission 2 – S'adresser au public le plus large dans un environnement numérique
 
@@ -1796,7 +1750,6 @@ L’indicateur de fréquentation des concerts produits à la Maison de la Radio 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 843 Radio France 57 -->
 
 Précisions méthodologiques
 
@@ -1834,7 +1787,6 @@ Radio France a réalisé au cours des dernières années un travail important de
 Les prévisions 2023 fixent un objectif illustrant la stratégie ambitieuse de Radio France sur le numérique. L’objectif de la société est de maintenir la hausse de la consultation de ses contenus sur le numérique tout en maîtrisant mieux sa distribution sur les plateformes tierces par le biais de la construction d’une relation équilibrée avec les autres plateformes, notamment les GAFA.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Radio France Programme n° 843 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1879,7 +1831,6 @@ Radio France s’est également fixée pour objectif, dans le cadre de sa trajec
 Le résultat d’exploitation est attendu à l’équilibre en 2023.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 843 Radio France 59 -->
 
 ##### 3.4. Index égalité femmes-hommes.
 
@@ -1948,7 +1899,6 @@ La cible 2023 sera affinée dans le cadre de la construction du budget 2023 qui 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Radio France Programme n° 843 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -2011,7 +1961,6 @@ L’index de l’égalité professionnelle a été instauré par la loi pour la 
 L’index d’égalité professionnelle femmes / hommes de Radio France se situe à un niveau élevé (98/100) en 2021. L’entreprise prévoit de maintenir à un niveau supérieur à 93/100 en 2023.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 843 Radio France 61 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2040,7 +1989,6 @@ L’index d’égalité professionnelle femmes / hommes de Radio France se situe
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Radio France Programme n° 843 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p062-t226 pages=62 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -2071,7 +2019,6 @@ L’index d’égalité professionnelle femmes / hommes de Radio France se situe
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 843 Radio France 63 -->
 
 ## Justification au premier euro
 
@@ -2087,7 +2034,6 @@ L’index d’égalité professionnelle femmes / hommes de Radio France se situe
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Radio France Programme n° 843 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -2123,7 +2069,6 @@ L’index d’égalité professionnelle femmes / hommes de Radio France se situe
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 843 Radio France 65 -->
 
 ### Justification par action
 
@@ -2153,7 +2098,6 @@ Conformément au projet stratégique Radio France 2022 approuvé par le Conseil 
 Le plan d’affaires présenté ci-dessous détaille les différentes évolutions des produits et charges telles que Radio France peut les estimer à ce stade. Le budget pour l’année 2023 sera présenté au conseil d’administration de l’entreprise en décembre 2022.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Radio France Programme n° 843 Justification au premier euro PLF 2023 -->
 
 *Méthodologie : le compte de résultat n’intègre pas les charges d’exploitation et les produits d’exploitation liés à des partenariats réciproques, qui se compensent et sont donc neutres dans le compte de résultat.
 
@@ -2176,7 +2120,6 @@ Le plan d’affaires présenté ci-dessous détaille les différentes évolution
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 68 -->
-<!-- entete-page: 68 France Médias Monde Programme n° 844 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2215,7 +2158,6 @@ Il s’articule également autour de cinq autres axes plus spécifiques à Franc
 Un avenant au COM 2020-2022 de l’entreprise sera négocié pour l’année 2023 au cours de l’automne 2022. Il intégrera une dotation publique de 284,7 M€, en progression de +30,5 M€ HT par rapport à 2022 (+25,2 M€ par rapport à la dotation TTC prévue en loi de finances initiale pour 2022) notamment afin de financer les surcoûts liés à l’inflation, au glissement de la masse salariale ainsi qu’aux évolutions de dépenses engagées. Cette dotation comprendra 21,7 M€ visant à compenser les effets fiscaux induits par la suppression de la CAP (assujettissement à la taxe sur les salaires et perte de droit à déduction de TVA). Dans un second temps, un nouveau COM sera établi au cours de l’année 2023, adossé à une trajectoire de dotation pluriannuelle. Ce nouveau COM aura vocation à poursuivre la dynamique de transformation de France Médias Monde.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Présentation stratégique France Médias Monde Programme n° 844 69 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2244,7 +2186,6 @@ Un avenant au COM 2020-2022 de l’entreprise sera négocié pour l’année 202
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 70 -->
-<!-- entete-page: 70 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2292,7 +2233,6 @@ Pour mémoire, la hausse constatée en 2021 et 2022 par rapport à 2020 s’expl
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance France Médias Monde Programme n° 844 71 -->
 
 Précisions méthodologiques
 
@@ -2341,7 +2281,6 @@ Pour apprécier l’atteinte de cet objectif, trois indicateurs de performance o
 - Indicateur 2.2 : audience linéaire réelle totale hebdomadaire. Cet indicateur est complété par un indicateur de suivi permettant une analyse plus précise de l’évolution des audiences linéaires dans les zones géographiques stratégiques des antennes (2.2.1) ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLF 2023 -->
 
 - Indicateur 2.3 : audience des offres numériques (consommation des contenus délinéarisés tous environnements confondus). Cet indicateur est complété d’un indicateur de suivi concentré sur l’évolution des audiences numériques sur les environnements propres de la société (2.3.1).
 
@@ -2372,7 +2311,6 @@ Dans un contexte de mutations technologiques et d’évolution des modes de cons
 En complément de l’indicateur de performance numérique ci-dessus, un indicateur de suivi permet de mesurer plus particulièrement l’audience numérique des environnements propres de FMM au travers du volume moyen mensuel du nombre de visites sur les environnements en question.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance France Médias Monde Programme n° 844 73 -->
 
 #### INDICATEUR
 
@@ -2421,7 +2359,6 @@ L’empreinte numérique prend en compte : les visiteurs uniques sur les enviro
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques (2.1.1)
 
@@ -2456,7 +2393,6 @@ En 2021, les résultats de notoriété de France 24 et de RFI mesurés sur les p
 FMM anticipe une stabilité de ces mesures pour les années 2022 et 2023.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance France Médias Monde Programme n° 844 75 -->
 
 #### INDICATEUR
 
@@ -2508,7 +2444,6 @@ Les résultats d’audience pour l’Afrique francophone sont issus pour l’ess
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2535,7 +2470,6 @@ AUDIENCES DE RFI
 En 2021, l’audience hebdomadaire de RFI, mesurée dans 35 pays, s’établissait à 61,4 millions d’auditeurs, en hausse par rapport à 2020 (+5,7 %). Un nouveau pays est entré dans le périmètre en 2021 : le Rwanda.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance France Médias Monde Programme n° 844 77 -->
 
 En Afrique francophone, zone dans laquelle RFI réalise plus de 50 % de ses audiences hebdomadaires mesurées, l’audience de la radio s’établissait à 33,6 millions d’auditeurs, en hausse de 3,7 millions par rapport à 2020. Cette hausse est liée à plusieurs éléments :
 
@@ -2580,7 +2514,6 @@ Mode de calcu l : Les données sont exprimées en million de démarrages de vid
 L’indicateur du nombre de démarrages de vidéos/sons ci-dessus prend en compte les performances réalisées sur tous les environnements des médias de FMM, tant internes (environnements propres) qu’externes (partenaires, hébergeurs et agrégateurs de contenus, etc.).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLF 2023 -->
 
 La mesure des performances de FMM sur les environnements numériques s’appuie sur différents types de mesures complémentaires :
 
@@ -2623,7 +2556,6 @@ S’agissant spécifiquement de la fréquentation des environnements numériques
 Pour 2023, FMM prévoit un léger retrait (55 millions de visites mensuelles), l’entreprise anticipant une actualité internationale d’intensité moindre comme précédemment évoqué. Par ailleurs, FMM estime que les coupures des sites Internet de ses médias en Russie et au Mali, survenus en 2022, seront toujours en vigueur en 2023.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance France Médias Monde Programme n° 844 79 -->
 
 #### OBJECTIF
 
@@ -2670,7 +2602,6 @@ Mode de calcu l :
 Conformément à la méthodologie retenue dans le COM 2020-2022, les charges de personnel correspondent au périmètre des comptes 64, hors charges à payer sur litiges, départs négociés et plan de départs volontaires et hors impact en masse salariale des nouveaux projets financés par des ressources externes, mais non encore engagés à la signature du COM 2020-2022 (à l’instar du projet ENTR). L’ensemble des charges attachées à ce type de projets était précedemment retraité. Les résultats ont été actualisés en conséquence, en ligne avec ceux figurant dans les rapports annuels d’exécution du COM 2020 - 2022.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLF 2023 -->
 
 Source des données  : France Médias Monde
 
@@ -2725,7 +2656,6 @@ Ces différentes projections seront précisées dans le cadre de l’approbation
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance France Médias Monde Programme n° 844 81 -->
 
 Précisions méthodologiques
 
@@ -2770,7 +2700,6 @@ La prévision présentée en PAP 2022 ne tenait pas compte de décalages de l�
 Cette projection sera précisée dans le cadre de l’approbation du budget 2023 qui sera présenté au conseil d’administration de l’entreprise en décembre 2022.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 France Médias Monde Programme n° 844 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -2795,7 +2724,6 @@ Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et c
 FMM poursuit sa politique volontariste en faveur de l’égalité entre les femmes et les hommes tant dans sa gestion interne avec l’objectif de maintien de son score quasi-maximal obtenu à l’index de l’égalité professionnelle que sur ses antennes avec un objectif de progression de la représentation des femmes expertes et intervenantes sur France 24 et RFI.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales France Médias Monde Programme n° 844 83 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2824,7 +2752,6 @@ FMM poursuit sa politique volontariste en faveur de l’égalité entre les femm
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 France Médias Monde Programme n° 844 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p084-t226 pages=84 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -2855,7 +2782,6 @@ FMM poursuit sa politique volontariste en faveur de l’égalité entre les femm
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Justification au premier euro France Médias Monde Programme n° 844 85 -->
 
 ## Justification au premier euro
 
@@ -2871,7 +2797,6 @@ FMM poursuit sa politique volontariste en faveur de l’égalité entre les femm
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 France Médias Monde Programme n° 844 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -2907,7 +2832,6 @@ FMM poursuit sa politique volontariste en faveur de l’égalité entre les femm
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Justification au premier euro France Médias Monde Programme n° 844 87 -->
 
 ### Justification par action
 
@@ -2925,12 +2849,10 @@ FMM poursuit sa politique volontariste en faveur de l’égalité entre les femm
 Pour 2023, il est prévu d’allouer à FMM une dotation publique de de 284,7 M€, en progression de 30,5 M€ par rapport à 2022. Ce montant comprend 21,7 M€ visant à compenser les effets fiscaux induits par la suppression de la CAP (assujettissement à la taxe sur les salaires et perte de droit à déduction de TVA), ainsi que 8,8  M€ destinés à financer les effets de l’inflation sur les dépenses, le glissement de la masse salariale (y compris après revalorisation du fait de l’inflation), ainsi que les évolutions de dépenses engagées.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 France Médias Monde Programme n° 844 Justification au premier euro PLF 2023 -->
 
 Le compte de résultat analytique prévisionnel ci-dessous détaille les différentes évolutions des produits et charges telles que FMM peut les estimer à ce stade :
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Justification au premier euro France Médias Monde Programme n° 844 89 -->
 
 Le compte de résultat analytique prévisionnel pour 2023 prend en compte principalement :
 
@@ -2963,7 +2885,6 @@ Le budget pour l’année 2023 sera présenté au conseil d’administration de 
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Institut national de l'audiovisuel Programme n° 845 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3008,7 +2929,6 @@ Depuis 2015, l’INA conduit une double stratégie de large renouveau éditorial
 Cette stratégie, qui s’inscrit dans le cadre du plan de transformation de l’audiovisuel public annoncé en 2018 par le Gouvernement, a été mise au cœur du projet de transformation de l’INA pour le faire se muer aujourd’hui en un véritable média - un média patrimonial, nourri de la grande variété de ses missions, qui mêle collecte, conservation et traitement puis valorisation et exploitation des archives, décryptage du présent et création audiovisuelle, transmission des savoirs et action culturelle, recherche technologique, analyse des écosystèmes médiatiques et gestion de masse de la data.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Institut national de l'audiovisuel Programme n° 845 93 -->
 
 En application des dispositions de l’article 53 de la loi du 30 septembre 1986, un contrat d’objectifs et de moyens couvrant la période 2020-2022 a été signé le 7 mai 2021 (COM 5). De manière inédite, il comporte un volet commun à l’ensemble des entreprises audiovisuelles publiques, autour de cinq objectifs stratégiques qu’elles ont en partage, en sus d’un volet dédié aux objectifs fixés spécifiquement à l’Institut.
 
@@ -3035,7 +2955,6 @@ Un avenant au COM 5 sera négocié pour l’année 2023 au cours de l’automne 
 ##### INDICATEUR 3.3 : Index égalité femmes-hommes
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Institut national de l'audiovisuel Programme n° 845 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3060,7 +2979,6 @@ L’un des objectifs du COM 3 était de restituer au public, dans le respect des
 L’INA s’est adapté aux nouveaux modes d’accès aux contenus audiovisuels en développant la mise à disposition de ses contenus sur différentes plateformes. Aujourd’hui, l’offre de l’INA se décline sur tous les écrans, sur les plateformes vidéo, sur les réseaux sociaux, sur de nombreux sites Internet partenaires et à travers des services proposés par les principaux fournisseurs d’accès.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Institut national de l'audiovisuel Programme n° 845 95 -->
 
 Cette stratégie a permis à l’INA de toucher de nouveaux publics et de se positionner fortement sur les réseaux sociaux pour en devenir un acteur média reconnu, répondant ainsi à l’un des objectifs majeurs du COM 4 consistant à favoriser un accès facilité et augmenté aux contenus de l’INA, notamment à travers des propositions adaptées aux nouveaux usages numériques. La participation de l’Institut à la chaîne d’information continue franceinfo : depuis 2016, la réalisation en partenariat avec la chaîne LCP de l’émission Rembob’Ina en 2018, le lancement en 2020 de la plateforme de streaming madelen, la mise à disposition du nouveau site médiaclip destiné aux professionnels du secteur ainsi que le lancement d’une version optimisée de Lumni en septembre 2022 sont d’autres leviers d’accroissement de la visibilité de ses contenus à la télévision, sur les environnements numériques et pour tous les publics qui démontrent la capacité de l’Institut à s’adapter aux nouveaux usages du secteur audiovisuel.
 
@@ -3095,7 +3013,6 @@ Le nouveau périmètre du plan de sauvegarde et de numérisation (PSN) avait ét
 De nouvelles difficultés ont été mises en évidence, notamment pour la numérisation de fonds anciens sur films « Nitrate » et le reliquat des fonds « Radio » fragiles, nécessitant certaines précautions et des traitements non industrialisables en chaînes unitaires, qui pourraient affecter la réalisation de l’objectif. Toutefois, celles-ci ne remettent pas pour l’instant en question l’atteinte des cibles 2022 et 2023 qui visent à dépasser l’objectif du PSN établi fin 2019, justifiant ainsi un % supérieur à 100 % en 2023.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Institut national de l'audiovisuel Programme n° 845 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -3134,7 +3051,6 @@ Les résultats enregistrés depuis 2018 et la tendance à la hausse portée nota
 Dans le prolongement de son activité de formation professionnelle, l’INA a développé depuis 2007 une école d’enseignement supérieur de référence (Ina SUP) pour les métiers des médias audiovisuels et des nouveaux médias avec pour objectif, dans le cadre d’un ajustement d’organisation, de multiplier les synergies entre formation initiale et professionnelle.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Institut national de l'audiovisuel Programme n° 845 97 -->
 
 Ina SUP accueille plus de quatre cent étudiants par an, dont près de la moitié en alternance. Avec quinze formations du BTS au master, l’école propose un large éventail de formations à l’ensemble des métiers de la production et de la diffusion, adapté aux besoins du secteur des industries culturelles et créatives et aux évolutions numériques. Immergés dans la vie d’entreprise, à temps plein ou en alternance, les étudiants bénéficient des meilleures conditions d’apprentissage. Cette offre de formation initiale est aujourd’hui largement reconnue tant par les professionnels que par le monde académique.
 
@@ -3175,7 +3091,6 @@ Source des données  : INA.
 Le mode de calcul décrit ci-dessus permet de prendre en compte les comportements des jeunes diplômés vis-à-vis de l’entrée sur le marché du travail, et notamment la propension de plus en plus forte des diplômés du premier cycle à poursuivre leurs études. Le taux d’insertion professionnelle en 2021 atteint 84,1 %, soit un taux en progression par rapport à 2020 : les retours des entreprises elles-mêmes confirment que les formations dispensées par l’INA répondent aux besoins du secteur à la recherche de jeunes professionnels autonomes et dotés de compétences niveau « Bachelor ». On peut par ailleurs noter que les étudiants en BTS s’orientent de plus en plus vers une poursuite d’études comme le démontre une étude de la FICAM (Fédération des industries du cinéma, de l’audiovisuel et du multimédia).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Institut national de l'audiovisuel Programme n° 845 Objectifs et indicateurs de performance PLF 2023 -->
 
 L’INA prévoit que le taux d’insertion professionnelle des diplômés de ses formations se maintienne à un niveau supérieur à 75 % sur la période 2023-2025, compte tenu de la qualité et de la notoriété de ses filières d’enseignement initial, et de son travail de développement d’offres innovantes ( e-learning) et de renouvellement de ses propositions de formation.
 
@@ -3208,7 +3123,6 @@ Cet indicateur est complété par le suivi du chiffre d’affaires des activité
 Comme l’ensemble des entreprises de l’audiovisuel public, l’INA est pleinement mobilisé pour faire progresser la conscience individuelle et collective des citoyens dans l’ensemble des champs de responsabilité sociale et environnementale. Son organisation interne, son fonctionnement et ses politiques de ressources humaines reflètent le même souci d’exemplarité, notamment en faveur de l’égalité entre les femmes et les hommes. L’index égalité femme-homme, indicateur repris du COM 5, doit permettre de mesurer la pleine efficacité des mesures prises au sein de l’Institut en la matière.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Institut national de l'audiovisuel Programme n° 845 99 -->
 
 #### INDICATEUR
 
@@ -3259,7 +3173,6 @@ Cette stratégie a permis à l’Institut de réaliser des économies pérennes,
 Elle sera poursuivie en 2023. Il convient toutefois de noter que l’inflation actuelle qui touche notamment le marché de l’énergie, va entraîner une augmentation du coût de l’énergie pour l’INA.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Institut national de l'audiovisuel Programme n° 845 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -3305,7 +3218,6 @@ La prévision de chiffre d’affaires pour 2023 sera précisée dans le projet d
 [^1]: [1] Le chiffre d’affaires issu de la formation présenté dans le tableau ne correspond pas à l’intégralité du chiffre d’affaires de la Direction déléguée à l’enseignement et la formation continue (DG Campus), qui génère par ailleurs des recettes liées aux missions d’expertise et de conseil qu’elle conduit.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Institut national de l'audiovisuel Programme n° 845 101 -->
 
 #### INDICATEUR
 
@@ -3332,7 +3244,6 @@ L’index de l’égalité professionnelle a été instauré par la loi pour la 
 Depuis son instauration en 2018, l’index d’égalité professionnelle femmes / hommes de l’INA se maintient à un niveau élevé (98/100). Ce niveau a été maintenu en 2021 et il est prévu de le maintenir à nouveau pour la période 2023 à 2025.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Institut national de l'audiovisuel Programme n° 845 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3361,7 +3272,6 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Institut national de l'audiovisuel Programme n° 845 103 -->
 
 <!-- tableau id=p103-t226 pages=103 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -3392,7 +3302,6 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Institut national de l'audiovisuel Programme n° 845 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -3408,7 +3317,6 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Institut national de l'audiovisuel Programme n° 845 105 -->
 
 ### Dépenses pluriannuelles
 
@@ -3444,7 +3352,6 @@ Totaux 93 629 039 0 0 0
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Institut national de l'audiovisuel Programme n° 845 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -3498,7 +3405,6 @@ Le budget 2023 de l’établissement sera présenté à son conseil d’administ
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 108 -->
-<!-- entete-page: 108 TV5 Monde Programme n° 847 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3535,7 +3441,6 @@ La société a fondé ses prévisions budgétaires 2023 sur une dotation publiqu
 ##### INDICATEUR 3.3 : Index égalité femmes-hommes
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 847 TV5 Monde 109 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3578,7 +3483,6 @@ Ces impératifs techniques conduisent TV5 Monde à consacrer surtout depuis 2022
 Compte tenu de ces éléments, la chaîne prévoit pour 2023 une stabilité de la part des dépenses de programmes, tant destinés aux antennes linéaires qu’aux offres numériques dont TV5MONDEplus, au sein de ses dépenses d’exploitation totales.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 TV5 Monde Programme n° 847 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 2 – Développer la présence française et francophone dans le paysage audiovisuel mondial
 
@@ -3603,7 +3507,6 @@ Dans un contexte de mutations technologiques et d’évolution des modes de cons
 Cet indicateur mesure le nombre de vidéos de TV5 Monde vues sur les sites de TV5 Monde, tous environnements confondus (incluant les sites de partage vidéo), afin de mesurer la consommation effective de l’offre proposée de façon non linéaire. Depuis janvier 2016, il intègre les mesures réalisées sur les réseaux sociaux (Facebook, Youtube et Twitter en 2016, puis Instagram en 2021 et Tiktok en 2022), devenus des supports de diffusion des contenus vidéo de la chaîne. Depuis 2021 il intègre également les audiences de la plateforme AVOD TV5MONDEplus.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 847 TV5 Monde 111 -->
 
 #### INDICATEUR
 
@@ -3655,7 +3558,6 @@ Afrique du Nord et Moyen Orient – Kantar Africascope Maghreb ; Ipsos Lebanon
 Le pourcentage de notoriété totale est obtenu en divisant le nombre de répondants qui déclarent avoir entendu parler de la marque TV5 Monde, ne serait-ce que de nom, par le nombre total de personnes interrogées. En Afrique francophone, 98  % des cadres et dirigeants interrogés, et 84 % des 15 ans et +, déclarent connaître TV5MONDE.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 TV5 Monde Programme n° 847 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3693,7 +3595,6 @@ L’indicateur « consommation des contenus délinéarisés » correspond au n
 Source des données  : Analytics Suite 2 par AT Internet depuis juillet 2018, Youtube, Facebook, Twitter, Instagram et Tiktok.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 847 TV5 Monde 113 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3732,7 +3633,6 @@ Cet indicateur permet de suivre l’évolution des effectifs.
 L’objectif est de maîtriser l’évolution des frais généraux, afin de permettre une allocation maximale du budget à des dépenses concernant le cœur de métier de TV5 Monde (programmes, diffusion, développements).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 TV5 Monde Programme n° 847 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -3790,7 +3690,6 @@ Précisions méthodologiques
 Mode de calcu l : les charges de personnel prennent en compte le total des salaires, des indemnités, des primes et des charges sociales correspondantes, ainsi que les provisions (pour congés payés, RTT, etc.) et les cotisations sociales. Les charges de personnel correspondent donc aux charges enregistrées dans les comptes généraux 64, afférentes à l’ensemble des salariés, y compris les correspondants étrangers salariés, à l’exclusion des charges de personnel à caractère exceptionnel, liées aux indemnités de rupture de contrats ou aux décisions judiciaires.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 847 TV5 Monde 115 -->
 
 L’indicateur concernant les frais généraux est égal au montant des frais généraux (loyers et charges locatives, frais de gestion, taxes et contributions, amortissements des installations, coûts des fonctions supports / transverses et de la direction générale).
 
@@ -3843,7 +3742,6 @@ Mode de calcul :  Cet indicateur est défini par la loi du 5 septembre 2018 et c
 TV5 Monde entend se maintenir à un niveau supérieur à 96 points sur 100 (exécution prévisionnelle en 2022) de manière durable.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 TV5 Monde Programme n° 847 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3872,7 +3770,6 @@ TV5 Monde entend se maintenir à un niveau supérieur à 96 points sur 100 (exé
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 847 TV5 Monde 117 -->
 
 <!-- tableau id=p117-t226 pages=117 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -3903,7 +3800,6 @@ TV5 Monde entend se maintenir à un niveau supérieur à 96 points sur 100 (exé
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 TV5 Monde Programme n° 847 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -3919,7 +3815,6 @@ TV5 Monde entend se maintenir à un niveau supérieur à 96 points sur 100 (exé
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 847 TV5 Monde 119 -->
 
 ### Dépenses pluriannuelles
 
@@ -3955,7 +3850,6 @@ Totaux 79 966 333 0 0 0
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 TV5 Monde Programme n° 847 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -3987,7 +3881,6 @@ TV5 Monde entend accentuer la sensibilisation de ses publics aux enjeux environn
 Les prévisions budgétaires pour l’exercice 2023 seront présentées par la société à ses instances de gouvernance d’ici la fin de l’année et tiendront compte des axes du plan stratégique 2021-2024.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 847 TV5 Monde 121 -->
 
 Une synthèse des reprévisions à date pour 2022 et de l’avant-projet de budget pour 2023 est présentée ci-dessous.
 

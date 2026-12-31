@@ -63,7 +63,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 7 -->
 
 # Récapitulation des crédits
 
@@ -107,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 # Présidence de la République
 
@@ -128,7 +126,6 @@ L’exécution budgétaire 2024 de la présidence reflète l’efficience et la 
 Il convient de noter que les dépenses de personnel s’exécutent à hauteur de 75,8 millions d’euros, contre 72,9 millions d’euros réalisés en 2023, en augmentation de 4 %. Ce niveau d’évolution reflète l’impact en année pleine des mesures gouvernementales de revalorisation salariale sur deux années consécutives, soit +1,75 millions d’euros en 2023 et +1,65 millions d’euros en 2024.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 ### PRÉSENTATION BUDGÉTAIRE
 
@@ -145,7 +142,6 @@ Au 31 décembre 2024, les dépenses réalisées s’élèvent au total à 127,7 
 - la hausse temporaire des coûts des contrats de maintenance liés à la concession (+400 k€). En outre, la présidence présente un résultat budgétaire excédentaire au 31 décembre 2024, de +1,23 M€, permettant ainsi de reconstituer le solde de trésorerie, conformément aux engagements pris, à hauteur de 4,54 M€ au 1er janvier 2025 contre 3 M€ au 1er janvier 2024. Les dépenses sont détaillées ci-après par nature de dépenses et par destination :
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 ### A - Les dépenses de personnel (75,82 M€ en AE et en CP)
 
@@ -168,7 +164,6 @@ Elles sont en hausse de 5 % par rapport à 2023, mais elles intègrent les évol
 Les dépenses de fonctionnement liées à l’activité présidentielle à l’Élysée s’élèvent à 3,97 M€ en crédits de paiement, soit +7 % par rapport à 2023. Cette augmentation est principalement liée aux nombreux évènements majeurs organisés en France en 2024. Les économies réalisées sur l’enveloppe des déplacements ont permis de couvrir l’intégralité des besoins sur ce poste de dépenses. L’enveloppe globale de l’activité présidentielle reste maîtrisée à 24 M€, inférieure à l’enveloppe initiale (24,4 M€) et en très nette diminution par rapport au réalisé 2023 (26,9 M€), soit une baisse de 11 % au total.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ### D - Les dépenses d’investissement (8,76 M€ en AE et 9,39 M€ en CP)
 
@@ -191,7 +186,6 @@ Les recettes propres encaissées s’élèvent à 6,37 M€ en 2024 contre 4,32 
 Le volume des crédits de paiement 2024 à hauteur de 127,7 M€ est financé pour partie par la dotation et par les produits propres à hauteur de 128,94 M€. Il en résulte un excédent budgétaire de 1,23 M€. Cet excédent illustre le pilotage et les efforts de maîtrise des dépenses tout au long de l’exercice, permettant ainsi de reconstituer la trésorerie de la présidence à hauteur de 4,5 M€, conformément aux engagements pris.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 # Assemblées parlementaires
 
@@ -223,7 +217,6 @@ Le montant des crédits initiaux ouverts au titre des dotations des assemblées 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ## La Chaîne parlementaire
 
@@ -238,7 +231,6 @@ Le montant des crédits initiaux ouverts au titre des dotations de la chaîne pa
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 # Conseil constitutionnel
 
@@ -269,7 +261,6 @@ Les dépenses relatives à la Maison militaire avaient fait l’objet d’une pr
 Parallèlement, les dépenses d’investissement sont supérieures à la prévision du fait de l’articulation nécessaire entre les travaux de rénovation du hall d’accueil, et des dépenses rendues nécessaires par celui-ci pour rénover le dispositif de vidéoprotection du Conseil.
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 # Cour de justice de la République
 

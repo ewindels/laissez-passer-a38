@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -99,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Régimes sociaux et de retraite
 
@@ -115,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Régimes sociaux et de retraite Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2013 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -134,7 +131,6 @@ RATP, etc.) ou dans une profession (marins, dispositifs de préretraite des cond
 L’exercice 2013 confirme la tendance, observée depuis 2009, de changements de comportements induits par les réformes des régimes de retraites de la SNCF et de la RATP de 2008 et 2010. L’âge de départ en retraite des agents sédentaires SNCF (hors agents de conduite), fixé à 55 ans et 2 mois en 2008 atteint 56 ans et 6 mois en 2013, soit une augmentation d’un an et 4 mois en 5 ans. A la RATP, l’âge moyen de cessation d’activité des agents sédentaires est passé de 56 ans et 7 mois (2007) à 60 ans (2012). Cette hausse s’explique notamment par la suppression de la mise à la retraite d’office, l’instauration de mesures incitatives au prolongement d’activité (création d’échelons supplémentaires) ainsi que par la mise en place d’une décote à compter de 2010.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS Mission Régimes sociaux et de retraite 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -162,7 +158,6 @@ L’exercice 2013 confirme la tendance, observée depuis 2009, de changements de
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Régimes sociaux et de retraite Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -200,7 +195,6 @@ L’exercice 2013 confirme la tendance, observée depuis 2009, de changements de
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS Mission Régimes sociaux et de retraite 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -237,7 +231,6 @@ L’exercice 2013 confirme la tendance, observée depuis 2009, de changements de
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 198 -->
 
 # Régimes sociaux et de retraite des transports terrestres
 
@@ -255,7 +248,6 @@ L’exercice 2013 confirme la tendance, observée depuis 2009, de changements de
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -306,7 +298,6 @@ Les éléments les plus significatifs du programme en 2013 sont :
 ### INDICATEUR 3.3 Taux de récupération des "indus"
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 Régimes sociaux et de retraite des transports terrestres 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -347,7 +338,6 @@ Commentaires techniques
 Source des données : CPRP SNCF. Mode de calcul : rapport entre l’ensemble des coûts de gestion (dépenses de personnel, des services informatiques et d’entretien -, frais d’administration générale ainsi que charges de trésorerie) et le montant de prestations (hors charges techniques, dotations aux provisions…).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### INDICATEUR 2.2 : Coût unitaire d’une primo liquidation de pensions retraite
 
@@ -399,7 +389,6 @@ Le coût unitaire lié au processus retraite (329 €) est supérieur à l’obj
 A partir de 2011, la caisse a pu optimiser la récupération des créances courantes par l’accélération des notifications et l’étude affinée des demandes de délai. Ces actions se sont traduites, comme en 2012, par l'atteinte de l’objectif de 97 % fixé par la COG.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 Régimes sociaux et de retraite des transports terrestres 17 -->
 
 ### OBJECTIF n° 3 : Contribuer à l’équilibre du régime de retraite de la RATP, avec un objectif d’efficacité de gestion
 
@@ -451,7 +440,6 @@ Commentaires techniques
 Source des données : CRP RATP Mode de calcul du taux de récupération des indus : nombre d’indus récupérés / nombre d’indus générés. (En janvier 2013, une récupération exceptionnelle de 123 975,68 euros est à signaler.)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -470,7 +458,6 @@ Le nombre de dossiers de primo-liquidations traités est nettement en baisse par
 Comme en 2012, le montant des indus générés sur l'année 2013 est inférieur au montant récupéré sur cette même année sur le stock total des indus identifiés. Le pourcentage a donc été écrêté à 100 %. La COG avait fixé un taux de 96 % sur l’ensemble de la période 2013-2016.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 198 Régimes sociaux et de retraite des transports terrestres 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -513,7 +500,6 @@ Comme en 2012, le montant des indus générés sur l'année 2013 est inférieur 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -548,7 +534,6 @@ Comme en 2012, le montant des indus générés sur l'année 2013 est inférieur 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 198 Régimes sociaux et de retraite des transports terrestres 21 -->
 
 <!-- tableau id=p021-t236 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -566,7 +551,6 @@ Comme en 2012, le montant des indus générés sur l'année 2013 est inférieur 
 (*) y.c. FDC et ADP
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -604,7 +588,6 @@ Comme en 2012, le montant des indus générés sur l'année 2013 est inférieur 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -643,7 +626,6 @@ La réserve de précaution du programme  d’un montant de 251,1 M€ (AE=CP) a 
 - Annulation au titre du décret d’avance : 57 M€ - Dégel le 9 septembre 2013 pour préserver l’équilibre des régimes subventionnés : 174,1 M€ - Annulation du solde par LFR de fin d’année : 19,97 M€
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -762,14 +744,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^4]: 4 108 304 666 4 108 304 666 0
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 25 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les reports CP 2012 (1 127 806 €), supérieurs de 200 630 € aux reports AE 2012 (927 176 €) ont permis de couvrir l’intégralité des engagements au 31/12/2013 (et en particulier les 200 630 € d’engagements antérieurs à 2012 non couverts par des paiements au 31/12/2012).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -812,7 +792,6 @@ Les crédits inscrits sur cette action représentent une dotation d’équilibre
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2013 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 27 -->
 
 N.B. Ces chiffres sont arrondis. (1) le montant réellement utilisé par la caisse a été de 3 334,1 M€, tandis que la subvention versée à la SNCF en 2013 atteint 3 336,4 M€. En cas d’écart constaté entre les charges et les produits relatifs à une année N (s’expliquant par une différence entre la dépense de pension réellement exécutée au 31/12/N et la dépense prévisionnelle ayant servi de base au dernier appel de fonds de l’année N), il est procédé à une régularisation au cours de l’exercice N+1 par un ajustement des appels de fonds. ACTION n° 04 : Régime de retraite du personnel de la RATP
 
@@ -848,7 +827,6 @@ Les crédits inscrits sur cette action représentent une dotation d’équilibre
 N.B. En cas d’écart constaté entre les charges et les produits relatifs à une année N (s’expliquant par une différence entre la dépense de pension réellement exécutée au 31/12/N et la dépense prévisionnelle ayant servi de base au dernier appel de fonds de l’année N), il est procédé à une régularisation au cours de l’exercice N+1 par un ajustement des appels de fonds.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p028-t151 pages=28 -->
 - **Titre** : ACTION n° 05 : Autres régimes
@@ -900,7 +878,6 @@ Les crédits destinés aux pensions garanties des anciens agents des chemins de 
 Les dépenses au titre du congé de fin d’activité (CFA) ont été supérieures au montant budgété. Le dérapage constaté provient principalement de la prise en charges des carrières longues, dont le dynamisme des effectifs a été mal anticipé.
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 197 -->
 
 # Régimes de retraite et de sécurité sociale des marins
 
@@ -919,7 +896,6 @@ Les dépenses au titre du congé de fin d’activité (CFA) ont été supérieur
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Régimes de retraite et de sécurité sociale des marins Programme n° 197 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -946,7 +922,6 @@ Dans le cadre de l’optimisation de la gestion, les résultats obtenus en mati�
 ### INDICATEUR 1.3 Taux de recouvrement « global »
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 197 Régimes de retraite et de sécurité sociale des marins 31 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1008,7 +983,6 @@ Mode de calcul : le taux de recouvrement (à trois mois et à un an) est appréc
 Les taux 2012, qui sont désormais définitifs, ont été modifiés par rapport au RAP 2012. Le taux « échéance à 1 an » indiqué au titre de la réalisation 2013 est, par construction, provisoire puisse qu’il correspond au niveau de recouvrement un an après la fin de l’année 2013. Le taux « échéance 3 mois » indiqué au titre de 2013 est en revanche définitif.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1019,7 +993,6 @@ L’indicateur 1.2 relatif aux dépenses de gestion pour 1 € de pension est tr
 L’indicateur 1.3 relatif au taux de recouvrement « global » affiche un résultat provisoire, légèrement en deçà des prévisions. Au regard des éléments connus à ce jour, le montant définitif pourrait être inférieur. Au 25 février 2014, le ministre délégué au transport, à la mer et à la pêche a accepté de reporter, au titre de 2013, le paiement des cotisations du dernier trimestre 2013 de trois mois (du 5 mars au 5 juin). De plus, à titre exceptionnel, des remises gracieuses pourront être accordées « aux entreprises de pêche ayant subi un impact significatif en raison des conditions climatiques exceptionnelles ». L’impact définitif sur le recouvrement des cotisations émises en 2013 sera mentionné dans le RAP 2014.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 197 Régimes de retraite et de sécurité sociale des marins 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1056,7 +1029,6 @@ L’indicateur 1.3 relatif au taux de recouvrement « global » affiche un résu
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1087,7 +1059,6 @@ L’indicateur 1.3 relatif au taux de recouvrement « global » affiche un résu
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 197 Régimes de retraite et de sécurité sociale des marins 35 -->
 
 <!-- tableau id=p035-t236 pages=35 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1108,7 +1079,6 @@ L’indicateur 1.3 relatif au taux de recouvrement « global » affiche un résu
 (*) y.c. FDC et ADP
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1123,7 +1093,6 @@ L’indicateur 1.3 relatif au taux de recouvrement « global » affiche un résu
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1154,7 +1123,6 @@ Il n’y a eu aucune modification entre les montants du PLF et les montants de l
 La réserve de précaution du programme a été entièrement utilisée et il n’y a pas eu de mouvements de fongibilité au sein du programme.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1271,14 +1239,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^840]: 840 000 000 840 000 000 0
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2013 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 39 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’exécution du programme s’effectuant en AE=CP, aucun reste à payer n’est à relever au 31 décembre 2013.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1320,7 +1286,6 @@ Ces dépenses ont été financées, pour 10,692 M€ par le programme 197 et pou
 (3) et (4) au prorata des dépenses totales selon le poids des personnels sur l’effectif total dès lors qu’il n’est pas possible de rattacher une dépense à l’action.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2013 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 41 -->
 
 <!-- tableau id=p041-t150 pages=41 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1365,7 +1330,6 @@ Les charges de gestion au titre de l’action 3 ont été calculées au prorata 
 - 0,62 M€ pour les dépenses de personnel (1), - 0,12 M€ pour celles de logistique (2), - 0,11 M€ pour celles de fonctionnement informatique (3),
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 - 0,27 M€ pour les amortissements et provisions.
 
@@ -1387,7 +1351,6 @@ Les dépenses liées à la politique d’action sanitaire et sociale de l’éta
 Certaines dépenses, notamment pour les établissements d'hébergement pour personnes âgées dépendantes, sont différées à 2014 (0,45 M€).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2013 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 43 -->
 
 ## OPÉRATEURS
 
@@ -1430,7 +1393,6 @@ Certaines dépenses, notamment pour les établissements d'hébergement pour pers
 (*) Source : plafond voté en LFI 2012 ou le cas échéant en LFR pour la prévision et RAP 2012 pour la réalisation
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2013 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1457,7 +1419,6 @@ Les charges de fonctionnement courant se s’élèvent à 35,09 M€. Elles sont
 Les recettes de l’établissement proviennent pour 70,28 % de la subvention de l’État en provenance du programme 197 (840 M€) pour ce qui concerne la branche « vieillesse » et de la contribution d’équilibre versée par la CNAMTS (286,07 M€) pour la branche « maladie ». Les produits de l’exercice se sont élevés à 1 602,14 M€. Un produit à recevoir de 30,3 M€ a, par ailleurs été inscrit en clôture d’exercice afin d’équilibrer le résultat de la branche « maladie », les dépenses et les produits se compensant à l’euro.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2013 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 45 -->
 
 ### RÉSULTAT DE L’EXERCICE
 
@@ -1498,7 +1459,6 @@ En tenant compte du produit à recevoir inscrit sur la branche maladie, le résu
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p046-t159 pages=46 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -1557,7 +1517,6 @@ Les ressources fiscales correspondent au produit des taxes sur les tabacs versé
 Après avis du commissaire aux comptes, le compte financier a fait l’objet d’une présentation au conseil d’administration de l’ENIM.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2013 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 47 -->
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -1589,7 +1548,6 @@ Avertissement
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. Le nombre d’ETP fin 2013 (384) est inférieur aux prévisions (410). Cet écart s’explique par des recrutements qui n’étaient pas finalisés fin 2013 ainsi que par l’avance prise par l’ENIM sur sa trajectoire de diminution de ses effectifs qui devrait aboutir à 370 ETP fin 2015.
 
 <!-- p. 49 -->
-<!-- entete-page: PROGRAMME 195 -->
 
 # Régimes de retraite des mines, de la SEITA et divers
 
@@ -1607,7 +1565,6 @@ Avertissement
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1630,7 +1587,6 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 ### INDICATEUR 2.1 Taux de récupération des indus et trop versés
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 195 Régimes de retraite des mines, de la SEITA et divers 51 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1670,7 +1626,6 @@ Commentaires techniques
 Source des données : Caisse des dépôts Mode de calcul : cet indicateur rapporte le montant de la rémunération de la Caisse des dépôts par la CANSSM au montant des prestations légales versées par la Caisse des dépôts aux anciens mineurs. Ce ratio ne prend pas en compte les prestations légales versées par la Caisse des dépôts aux agents statutaires de la CANSSM, soit 8.5M€ en 2013, et qui font l’objet d’une rémunération forfaitaire de 60 000€ de la Caisse des dépôts.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### INDICATEUR 1.3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
 
@@ -1716,14 +1671,12 @@ Mode de calcul : rapport entre le montant recouvré dans l’année N et le mont
 Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2013 s’élève à 54 066 € provisionnés à hauteur de 8 884 € (la méthodologie adoptée par l’APC conduit à ne pas provisionner les créances de l’année). La provision est constituée selon la méthode suivante : Créances N provisionnées à 0 %, Créances N-1 provisionnées à 50 %, Créances N-2 et antérieur provisionnées à 100 %. Le recouvrement des indus s’effectue généralement de manière échelonnée par prélèvement sur les échéances de la pension de réversion. Les indus constatés en fin d’année N dégradent mécaniquement le taux de recouvrement de l’exercice N.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 195 Régimes de retraite des mines, de la SEITA et divers 53 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Pour le régime de retraite des mines, les trop-versés correspondent le plus souvent à des prestations servies postérieurement au décès du titulaire. Or, la retraite des mines est caractérisée par une forte population de retraités résidents à l’étranger (19%) pour lesquels le délai de connaissance des décès est plus long qu’en France. Afin de réduire ces situations, une enquête d’existence est diligentée chaque année pour les résidents à l’étranger et le versement de la pension est suspendu dès la présomption du décès. Cette enquête a permis de réduire le nombre de trop-versé. Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de la petite taille de la population des bénéficiaires. Le taux de récupération est, de ce fait, également plus sensible aux variations mais il est en amélioration par rapport à 2012.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1754,7 +1707,6 @@ Pour le régime de retraite des mines, les trop-versés correspondent le plus so
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 195 Régimes de retraite des mines, de la SEITA et divers 55 -->
 
 <!-- tableau id=p055-t254 pages=55 lignes="Prévision LFI 2013|Consommation 2013" -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -1781,7 +1733,6 @@ Pour le régime de retraite des mines, les trop-versés correspondent le plus so
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1830,7 +1781,6 @@ Pour le régime de retraite des mines, les trop-versés correspondent le plus so
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 195 Régimes de retraite des mines, de la SEITA et divers 57 -->
 
 <!-- tableau id=p057-t236 pages=57 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1850,7 +1800,6 @@ Pour le régime de retraite des mines, les trop-versés correspondent le plus so
 (*) y.c. FDC et ADP
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1879,7 +1828,6 @@ Pour le régime de retraite des mines, les trop-versés correspondent le plus so
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2013 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 59 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1921,7 +1869,6 @@ Le programme 195 a bénéficié d’un report de crédits 2012 sur 2013 de 150 0
 La réserve de précaution était de 91 135 670 € AE=CP soit 6% de la LFI. 62 567 840 € AE=CP ont été levés le 9 septembre 2013. Le solde, soit 28 567 830 €, a été annulé par la loi de finances rectificative n°2013-1279 du 29 décembre 2013.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Le responsable de programme n’a procédé à aucun mouvement de fongibilité au sein du programme.
 
@@ -1939,7 +1886,6 @@ Le responsable de programme n’a procédé à aucun mouvement de fongibilité a
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2013 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 61 -->
 
 <!-- tableau id=p061-t170 pages=61 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1975,14 +1921,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les crédits du programme 195 sont en AE=CP. Il s’agit en effet de prestations faisant l’objet d’un engagement et d’un paiement la même année. Les -63 000€ qui apparaissent comme « Engagements 2013 non couverts par des paiements au 31/12/2013 » correspondent à un retrait d’engagement effectué en 2013 sur des AE antérieures.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2013 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 63 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2029,7 +1973,6 @@ La subvention versée en 2013 à la CANSSM au titre des pensions des mineurs a �
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p064-t173 pages=64 -->
 - **Titre** : La subvention versée en 2013 à la caisse de retraite de la SEITA a été conforme au montant budgété en LFI. ACTION n° 03 : Caisse des retraites de l’Imprimerie nationale
@@ -2072,7 +2015,6 @@ La subvention versée en 2013 à la caisse de retraite de l’Imprimerie Nationa
 La subvention versée par l’État au fonds de gestion des retraites du personnel de l’ex-CRRFOM a été moins importante que prévu (600 000 € de moindre consommation). Ce régime de retraite ne compte plus que 146 bénéficiaires ce qui rend les prévisions d’exécution plus aléatoires.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2013 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 65 -->
 
 <!-- tableau id=p065-t147 pages=65 -->
 - **Titre** : ACTION n° 07 : Versements liés à la liquidation de l’ORTF
@@ -2116,6 +2058,5 @@ La subvention versée par l’État au fonds de gestion des retraites du personn
 Jusqu’au mois de mai 2013, la caisse de retraites des fonctionnaires et agents publics de Mayotte (CRFM) a continué à assurer le versement des pensions alors même que la loi n° 2001-616 du 11 juillet 2001 modifiée relative à Mayotte l'a privée de ses ressources. En effet, les fonctionnaires et agents publics de Mayotte transférés dans les corps et cadres d’emplois des trois fonctions publiques cotisent désormais aux régimes spéciaux de retraite des fonctionnaires, à savoir soit le régime des fonctionnaires de l’État administré par le service des retraites de l’État (SRE), soit le régime des fonctionnaires hospitaliers et territoriaux régi par la caisse nationale de retraite des agents des collectivités locales (CNRACL).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Ainsi, afin de permettre à la CRFM de continuer à assurer le versement des pensions jusqu’au transfert effectif de cette charge aux régimes d’accueil, un dispositif de financement provisoire de la caisse reposant sur une subvention exceptionnelle de l’État depuis le programme 195 a été mis en place en mars 2011. En 2013, cette dépense qui n’était pas budgétée en LFI s’est élevée à 5,15 M€. Cette situation a conduit l’Etat à subventionner entièrement les pensions versées par la CRFM alors qu’une part des pensions servies concerne les pensionnés de la CNRACL. En mai 2013, après la reprise en gestion par la CNRACL des pensions des fonctionnaires et agents publics de Mayotte qui lui étaient rattachés (soit 1/3 des pensions environ), la CNRACL a remboursé à l’Etat les pensions payées à ces derniers à partir du programme 195 entre 2011 et avril 2013, soit 13,18 M€. Ce remboursement s’est traduit par un rétablissement de crédits de 13,18 M€ sur le programme 195. Ces crédits ont financé les 5,15 M€ de subvention à la CRFM. La dépense de 5,15 M€ et le rétablissement de crédits de 13,18M€ se traduisent pas une consommation de -8,03 M€ sur le programme 195. Ce montant n’est pas celui qui figure dans le tableau ci-dessus car une dépense de 11 000 € (AE=CP) destinée à l’Imprimerie Nationale a été, par erreur, imputée sur cette action.

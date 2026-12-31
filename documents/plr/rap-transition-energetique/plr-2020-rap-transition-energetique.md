@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -120,7 +119,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## TRANSITION ÉNERGÉTIQUE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Transition énergétique Mission PRÉSENTATION DU COMPTE PLR 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -165,7 +163,6 @@ h) Lorsqu'elles sont liées à l'implantation d'installations produisant de l'é
 i) Des versements au profit des gestionnaires des réseaux publics d’électricité pour des projets d’interconnexion et pour un montant maximum cumulé de 42,7 millions d’euros.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Transition énergétique Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -186,7 +183,6 @@ L’objectif principal de la mission est de contribuer à porter à 40 % la par
 Le deuxième objectif est de contribuer à l'injection annuelle de 8 TWh de biométhane à l'horizon 2023. Le volume de biométhane injecté en est l’indicateur.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Transition énergétique Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2020 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -213,7 +209,6 @@ Sur le programme 764, une ouverture de crédits en autorisations d’engagement 
 Sur le programme 765, les versements de remboursement du principal de la dette liée au déficit de compensation supporté par EDF au titre des charges de service public de l’électricité (action 01 du programme) ont été réalisés conformément à l’échéancier prévu qui a pris fin en 2020. Le droit des consommateurs à demander le remboursement partiel de l’ancienne contribution au service public de l’électricité (CSPE) au titre du dispositif de plafonnement à la valeur ajoutée en vigueur jusqu’en 2015 s’est éteint en 2018. Néanmoins, les dernières demandes n’ont pas encore toutes été traitées et le solde non exécuté fait encore l’objet d’un report de crédit.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 ÉQUILIBRE DU COMPTE ET RECETTES Transition énergétique Mission 11 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -238,7 +233,6 @@ Le montant des recettes de la taxe intérieure de consommation sur les produits 
 Les recettes tirées de la mise aux enchères des garanties d’origine ont en effet été en-deçà des prévisions attendues. Les résultats de la mise aux enchères sont par nature difficilement prévisibles, en particulier en raison du caractère très récent de l’exercice. Lors de la première année du dispositif (2019), peu de mises aux enchères avaient pu être organisées, c’est pourquoi il a été de choisi de prévoir en 2020 le même budget qu’en 2019, afin d’éviter de donner des indications aux acteurs de marché et ainsi d’influer sur les résultats des mises aux enchères. Par ailleurs, les résultats sont soumis à de fortes fluctuations de la demande, pouvant osciller entre 310 000 garanties d’origine (mai 2020) et plus de 12 000 000 (février 2020).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Transition énergétique Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -272,7 +266,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Transition énergétique Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -298,7 +291,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Transition énergétique Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -332,7 +324,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## SOUTIEN À LA TRANSITION ÉNERGÉTIQUE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Soutien à la transition énergétique Programme n° 764 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -361,7 +352,6 @@ En 2020, les crédits du compte d’affectation spéciale « Transition énergé
 Les effacements de consommation d’électricité représentent des moyens efficaces et respectueux de l’environnement pour répondre notamment à la pointe de consommation constatée en hiver, en évitant la construction de moyens de production de pointe émetteurs de CO2.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 Soutien à la transition énergétique BILAN STRATÉGIQUE Programme n° 764 17 -->
 
 En outre ils contribuent à la transition énergétique et accompagnent le développement des énergies renouvelables, en apportant une réponse structurelle à l’enjeu croissant de l’intermittence de la production électrique en France et en Europe. Enfin, ils peuvent permettre des économies d’énergie, qui se traduisent par des baisses de factures, notamment pour les ménages.
 
@@ -378,7 +368,6 @@ Des appels d’offres annuels sont organisés depuis le début de l'année 2018 
 ### INDICATEUR 2.1 Volume de bio-méthane injecté
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Soutien à la transition énergétique Programme n° 764 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -417,7 +406,6 @@ Concernant l’électricité renouvelable, la production de la filière hydrauli
 S’agissant du volume de biométhane injecté, il connaît une forte hausse en 2020 par rapport à 2019 (+ 83,3  %). Les résultats sont légèrement supérieurs à la prévision actualisée (2,1 TWh). Une poursuite de cette dynamique est attendue pour 2021, au regard du nombre élevé de nouvelles installations de production de méthane mises en service en 2020.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien à la transition énergétique Programme n° 764 19 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -464,7 +452,6 @@ S’agissant du volume de biométhane injecté, il connaît une forte hausse en 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Soutien à la transition énergétique Programme n° 764 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -503,7 +490,6 @@ S’agissant du volume de biométhane injecté, il connaît une forte hausse en 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien à la transition énergétique Programme n° 764 21 -->
 
 <!-- tableau id=p021-t152 pages=21 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -551,7 +537,6 @@ S’agissant du volume de biométhane injecté, il connaît une forte hausse en 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -590,7 +575,6 @@ S’agissant du volume de biométhane injecté, il connaît une forte hausse en 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 23 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -627,7 +611,6 @@ S’agissant du volume de biométhane injecté, il connaît une forte hausse en 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 En raison de la clôture de ce compte d’affectation spéciale, les restes à payer, qui concernent uniquement les études préalables à l’implantation de l’éolien en mer, basculent en 2021 sur le programme 174 (1,6 M€).
 
@@ -650,7 +633,6 @@ Au 31 décembre 2019, ces engagements hors bilan sont évalués à hauteur de 10
 Au 31 décembre 2020, ces engagements hors bilan sont évalués à hauteur de 113,3 Md€ en euros courants (hors actualisation) dont 97,4 Md€ de soutien aux énergies renouvelables électriques, 11,4 Md€ de soutien à l’injection de biométhane et 4,5 Md€ de soutien à la cogénération au gaz naturel en métropole continentale.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 25 -->
 
 <!-- tableau id=p025-t140 pages=25 -->
 - **Titre** : Le tableau ci-dessous récapitule l’évaluation des engagements hors bilan au 31 décembre 2020 :
@@ -691,7 +673,6 @@ Les prévisions de prix chaque année sur l’horizon couvert par les marchés (
 Trajectoires de prix retenus dans le calcul des EHB 2020 (source : Direction générale de l’énergie et du climat)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - Évaluation des engagements pluriannuels pris au titre du soutien aux énergies renouvelables et à la cogénération au gaz naturel par le Comité de gestion des charges de service public de l’électricité (à fin 2019)
 
@@ -727,7 +708,6 @@ Quatre filières représentent plus des trois-quarts de cet engagement total : l
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 27 -->
 
 Le reste à payer des engagements pris avant fin 2019 se traduit par des charges annuelles, qui :
 
@@ -754,7 +734,6 @@ L’évaluation des engagements pris au titre du soutien aux énergies renouvela
 [^4]: 4 https://www.ecologie.gouv.fr/sites/default/files/Avis-CGCSPE-PPE2019.pdf
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -794,7 +773,6 @@ Dans sa délibération du 11 juillet 2019, la Commission de régulation de l’�
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 29 -->
 
 Dans sa délibération du 11 juillet 2019, la Commission de régulation de l’énergie a évalué les charges prévisionnelles de soutien aux énergies renouvelables à 5 085,1 M€ au titre de l’année 2020. Les compensations versées aux opérateurs au titre du soutien aux énergies renouvelables ont été payées en prenant en compte l’évaluation des charges à compenser pour 2020 par la Commission de régulation de l’énergie dans le cadre de sa délibération du 11 juillet 2019 corrigée par la délibération du 30 octobre 2019, intégrant les actualisations de charges au titre des années 2018 et 2019, les frais financiers associés aux compensations et d’un retraitement des charges négatives. Le montant total à verser pour l’année 2020 s’élevait à 4 612,7 M€. L’ouverture de crédit en autorisations d’engagement et en crédits de paiement à hauteur de 446,8 M€ en loi de finances rectificatives pour 2020 à la suite de la prise en compte de l’actualisation à la hausse des charges au titre de 2019 et 2020 par la Commission de régulation de l’énergie dans sa délibération du 15 juillet 2020 pour ajuster les compensations versées en 2020 au plus près des charges réellement supportées par les opérateurs, a permis de verser davantage de charges au titre de cette action. Une reventilation des crédits restants disponibles sur les actions 02 et 03 a également permis d’augmenter le montant versé au titre de cette action.
 
@@ -829,7 +807,6 @@ Les études et débats publics préalables à l’implantation de parcs éoliens
 Cette dépense correspond au financement des appels d’offres prévus par l’article L. 271-4 du code de l’énergie depuis 2018 et visant à développer les capacités d’effacement de consommation électrique.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le solde des charges prévisionnelles pour 2019, 5,3 M€, a été versé en février 2020 selon le calendrier prévu par le code de l'énergie. Dans sa délibération du 11 juillet 2019 corrigée par la délibération du 30 octobre 2019, la Commission de régulation de l’énergie avait évalué les charges à compenser au titre de l’année 2020 à 40,0 M€. Toutefois, en intégrant les réévaluations de charges au titre de 2018 et 2019 dans le cadre de ces mêmes délibérations, il n’y avait aucune charge à compenser pour 2020. Les crédits disponibles restant de cette action ont été reventilés sur l’action 01.
 
@@ -865,7 +842,6 @@ Afin de favoriser l’injection de biométhane dans les réseaux de transport et
 Dans sa délibération du 11 juillet 2019, la Commission de régulation de l’énergie a évalué à partir des déclarations des opérateurs la production prévisionnelle de biométhane soutenue en 2020 à hauteur de 3,0 TWh, pour un surcoût de 248,5 M€ au titre de l’année 2020. En intégrant les réévaluations de charges au titre de 2018 et 2019 dans le cadre de la délibération du 11 juillet 2019 corrigée de la délibération du 30 novembre 2019, le montant des charges à compenser pour 2020 s’élevait à 228,7 M€.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 31 -->
 
 Dans le détail, et conformément au calendrier de versement prévu par le code de l’énergie, 7,9  M€ de charges prévisionnelles pour 2019 ont été payées en février 2020 et 209,6 M€ de charges prévisionnelles pour 2020 ont été réglées en 2020, le solde des charges à compenser pour 2020 (19,1 M€) ayant été versé en février 2021. Les crédits disponibles restant de cette action ont été reventilés sur l’action 01.
 
@@ -905,7 +881,6 @@ Aucun paiement n’a été effectué au titre de cette action en 2020.
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -931,7 +906,6 @@ Aucun paiement n’a été effectué au titre de cette action en 2020.
 ## ENGAGEMENTS FINANCIERS LIÉS À LA TRANSITION ÉNERGÉTIQUE
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Engagements financiers liés à la transition énergétique Programme n° 765 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -972,7 +946,6 @@ Le programme 765 retrace également deux autres dépenses :
 - les remboursements liés aux régimes d’exonération de l’ancienne contribution au service public de l’électricité : les entreprises consommant plus de 7 GWh pouvaient demander le remboursement de la contribution payée au-delà de 0,5 % de leur valeur ajoutée. Cette disposition s’appliquant aux consommations réalisées jusqu’au 31 décembre 2015, les consommateurs pouvaient effectuer des demandes de remboursements jusqu'en 2018, soumises à la validation de la Commission de régulation de l’énergie. Des dossiers sont encore en cours de traitement par la Commission de régulation de l’énergie et les soldes non exécutés font l’objet d’un report de crédit.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Engagements financiers liés à la transition énergétique Programme n° 765 35 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1011,7 +984,6 @@ Le programme 765 retrace également deux autres dépenses :
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Engagements financiers liés à la transition énergétique Programme n° 765 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1042,7 +1014,6 @@ Le programme 765 retrace également deux autres dépenses :
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Engagements financiers liés à la transition énergétique Programme n° 765 37 -->
 
 <!-- tableau id=p037-t226 pages=37 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1078,7 +1049,6 @@ Le programme 765 retrace également deux autres dépenses :
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Engagements financiers liés à la transition énergétique Programme n° 765 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1113,7 +1083,6 @@ Le programme 765 retrace également deux autres dépenses :
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 Engagements financiers liés à la transition énergétique JUSTIFICATION AU PREMIER EURO Programme n° 765 39 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1150,7 +1119,6 @@ Le programme 765 retrace également deux autres dépenses :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Engagements financiers liés à la transition énergétique Programme n° 765 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 

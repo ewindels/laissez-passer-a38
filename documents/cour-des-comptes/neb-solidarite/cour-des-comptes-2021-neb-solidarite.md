@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission Solidarité, insertion et égalité des chances
 
@@ -49,7 +48,6 @@ errata: []
 Source : Cour des comptes
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 3 -->
 
 # Synthèse
 
@@ -64,7 +62,6 @@ La consommation des crédits s’élève à 29,45 Md€ en AE et 29,48 Md€ en 
 Les dépenses de personnel s’élèvent à 400,25 M€ (304,24 M€ hors CAS Pensions et 96,02 M€ au titre du CAS Pensions). La masse salariale a diminué de plus de 30 % entre 2020 et 2021 sous l’effet de la réduction des effectifs. S’agissant du seul programme 124, et sans tenir compte de la réserve de précaution, des rétablissements de crédits et de la LFR, le solde sur le hors CAS Pensions s’établit à – 17,63 M€ et à + 6,83 M€ sur le CAS Pensions, soit un total de – 10,8 M€.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Le poids des dépenses d’intervention de la mission s’est encore accru lors de l’exercice budgétaire 2021 : celles-ci représentent désormais 95,9 % des dépenses (+ 0,5 point par rapport à 2020) et s’élèvent à 28,27 Md€. Elles enregistrent une hausse de 2 % par rapport à l’exécution 2020.
 
@@ -79,7 +76,6 @@ En hausse annuelle de 1,6 %, les dépenses de la mission progressent moins rapid
 Les dépenses supplémentaires liées à la crise sanitaire sont évaluées à 134,83 M€ et les moindres dépenses à 97,86 M€, soit un solde de + 36,97 M€. Elles relèvent principalement des programmes 304 – Inclusion sociale et protection des personnes et 124 – Conduite et soutien des politiques sanitaires et sociales de la mission.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 5 -->
 
 Par ailleurs, la budgétisation des dépenses pour l’allocation aux adultes handicapés est à nouveau préoccupante en 2021. La LFI 2021 prévoit en effet un montant inférieur à la prévision CNAF la plus récente. Vu les montants financiers en jeu et la récurrence de cette sous-budgétisation, la recommandation n°1 de la NEB 2020 est réitérée en 2021.
 
@@ -88,7 +84,6 @@ Malgré leur réduction en 2021, sous l’effet combiné de la réforme de la ta
 Enfin, la mission compte deux fonds sans personnalité juridique, pour 0,3 M€ de dépenses exécutées par le fonds de gestion de l’aide à la vie familiale et sociale. Le fonds national de financement de la protection de l’enfance ne porte plus de crédits depuis 2019 et devrait être supprimé.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # Recommandations
 
@@ -99,7 +94,6 @@ Enfin, la mission compte deux fonds sans personnalité juridique, pour 0,3 M€ 
 \3. Supprimer le fonds national de financement de la protection de l’enfance (recommandation réitérée). (DGCS)
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 7 -->
 
 # Sommaire
 
@@ -134,7 +128,6 @@ Enfin, la mission compte deux fonds sans personnalité juridique, pour 0,3 M€ 
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - G - L’aide alimentaire : un dispositif qui reste fortement sollicité dans le cadre de la gestion de la crise sanitaire — p. 53
@@ -164,7 +157,6 @@ Enfin, la mission compte deux fonds sans personnalité juridique, pour 0,3 M€ 
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 9 -->
 
 ## Introduction
 
@@ -185,7 +177,6 @@ Avec 26 253 M€, la mission représente 4 % des crédits de paiement du budget 
 [^1]: 1 Le programme a été renommé à la suite des changements de périmètre impactant la mission. 2 Loi n° 2021-1549 du 1er décembre 2021 de finances rectificatives pour 2021
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Handicap et dépendance et 304 Inclusion sociale et protection des personnes, sont prépondérants : en LFI 2021, ils concentrent 95 % des crédits de paiement (CP) de la mission, respectivement 48 % et 47 %. En exécution, suite à l’ouverture de 3 200 M€ de CP, le programme 371 représente plus de 10 % des crédits de la mission.
 
@@ -211,7 +202,6 @@ Les dépenses fiscales rattachées à la mission3, évaluées à 11 140 M€, re
 [^3]: 3 Dernière estimation figurant dans l’annexe Voies et moyens du PLF 2022.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 11 -->
 
 # Chapitre I
 
@@ -230,7 +220,6 @@ L’évolution entre la LFI 2020 et la LFI 2021 se décompose de la manière sui
 [^4]: 4 Cf. 1.1.1.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : La budgétisation initiale 2021 (en CP et en M€)
 
@@ -249,7 +238,6 @@ La mission se trouve impactée par des mesures de périmètre et de transferts p
 [^5]: 5 Pour rappel, le dispositif d’aide exceptionnelle de solidarité, créé au cours de la gestion 2020 (2 027 M€ d’ouvertures de crédit) n’apparaît pas dans la programmation initiale 2020. Il n’a pas été reconduit en 2021.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 13 -->
 
 Plusieurs mesures sont induites par une modification de la répartition de compétences entre l’État et les administrations de Sécurité sociale :
 
@@ -268,7 +256,6 @@ Les autres mesures concernent le seul programme 124 pour un montant de – 195,1
 [^6]: 6 L’ASI est un minimum social pour les bénéficiaires d'une pension d'invalidité qui disposent de faibles ressources. 7 Le projet de loi de finances 2020 intégrait une mesure de périmètre de 607,4 M€ calibrée sur une estimation du montant de ces recettes. 8 Y compris le transfert de compétences au titre de l’activité du Fonds de la complémentaire santé.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 - Le transfert, vers le programme 214 – Soutien de la politique de l’éducation nationale de 2 350 emplois, de la masse salariale (173,16 M€) et des crédits de fonctionnement (13 M€) attachés à ces emplois affectés aux missions métier et support relatives aux politiques publiques du sport, de la jeunesse, de l’éducation populaire et de la vie associative. À compter du 1er janvier 2021, ces emplois sont rattachés, au niveau central, au ministère de l’éducation nationale, de la jeunesse et des sports et, au niveau déconcentré, aux services académiques.
 
@@ -285,7 +272,6 @@ De nouveaux changements de périmètre sont prévus pour 2022 :
 [^9]: 9 Elles recouvrent les prestations auxquelles ont droit les personnes qui ne peuvent pas accéder aux prestations de droit commun. Elles sont attribuées dans des circonstances exceptionnelles (frais de séjour en établissements et services médico-sociaux (ESMS) de personnes âgées ou handicapées sans domicile fixe…).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 15 -->
 
 - Une mesure de périmètre sortante de 1,8 M€ (programme 157)
 
@@ -308,7 +294,6 @@ Sur le programme 304 – Inclusion sociale et protection des personnes, les enje
 [^10]: 10 Dispositif de soutien et d’accompagnement des personnes en situation de handicap ou âgées mis en œuvre en 2020 dans le cadre de la crise sanitaire. Il vise à lutter contre l’isolement et renforcer le soutien à domicile. 11 Dont le montant est supérieur à 500 M€. D’autres dispositifs font l’objet d’une estimation par la CNAF : le RSA jeunes, les aides exceptionnelles de fin d’année. 12 Prime de fin d’année dite prime de Noël, RSA jeunes et RSA centralisé.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Pour la prévision de dépense de la prime d’activité (cf. Annexe n°3), est prise en compte, en plus de l’impact des revalorisations et des mesures nouvelles, l’évolution de l’emploi salarié. Lors de la construction du PLF 2021, la DGCS s’est appuyée sur une note de la CNAF de mai 2020 prévoyant un montant de prime d’activité en droit constaté de 9 701 M€ (soit une baisse de 1,7 % par rapport à la LFI 2020) pour un nombre de bénéficiaires estimé à 4,2 millions. La seconde prévision annuelle de la CNAF d’octobre 2020, en retrait de 209 M€ par rapport à la prévision initiale, n’a pas eu d’incidence sur le vote des crédits (9 632 M€ dont 29,1 M€ de frais de gestion).
 
@@ -319,7 +304,6 @@ Sur le programme 157, l’AAH et la GRTH représentent 99,7 % des crédits depui
 Le tendanciel retenu pour déterminer les besoins de l’allocation aux adultes handicapés (AAH) est basé sur une croissance des dépenses de 1,7 % entre 2020 et 2021 (soit + 324,8 M€), pour atteindre 11,2 Md€ en 2021. Il intégrait également une mesure nouvelle, l’extension de l’AAH-2 à Mayotte, pour un montant de 2,5 M€. Enfin, la prévision budgétaire retenait une mesure d’économie de 98 M€, en raison de la création d’une mission de conseil et d’audit des maisons départementales des personnes handicapées (MDPH), censée permettre l’harmonisation de leurs modalités de décisions d’octroi de l’allocation. Comme le rappelaient les notes d’analyse de l’exécution budgétaire pour les exercices 2019 et 2020, il « paraît toutefois difficile de réaliser des estimations d’économies sur la base d’une mission non encore installée. Le risque de sous-budgétisation des dépenses d’AAH existe dès lors pour l’exercice […]. » La création de cette mission d’audit a été insérée dans la loi de financement de la sécurité sociale pour 2022 mais le Conseil constitutionnel a censuré cette disposition au motif qu’elle n’avait « pas d’effet ou un effet trop indirect sur les dépenses ou les recettes des régimes obligatoires de base et n’[était] pas relative aux règles portant sur la gestion des risques par ces mêmes régimes ».
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 17 -->
 
 La note de la CNAF d’octobre 2020 relative aux prévisions de l’AAH, intervenue entre les deux lectures du projet de loi de finances au Parlement, faisait apparaître un besoin de financement supplémentaire de 127 M€ par rapport aux dernières prévisions de dépenses élaborées par la CNAF en juin 2020, les crédits votés ont donc été ajustés à hauteur de 130 M€ et le risque de sous-budgétisation liée à la mesure d’économie précitée a été ramené à 95 M€.
 
@@ -342,7 +326,6 @@ Hors mesures de périmètre et évolution tendancielle des dépenses, les action
 et l’aide à la vie familiale et sociale (AVFS, ex-ARFS).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Si l’exercice budgétaire 2020 a été marqué par une hausse des crédits entre la LFI et l’exécution de + 10 %, le projet de loi de finances pour l’exercice 2021 est du même ordre de grandeur que la LFI 2020 (- 163 M€ soit – 0,6 %), alors même que la mission est marquée par de fortes mesures de périmètre et de transferts sortants. À périmètre constant, les crédits de la mission enregistrent une hausse de 1,5 % (+ 384,34 M€).
 
@@ -377,7 +360,6 @@ Les facteurs suivants expliquent l’écart entre les crédits initiaux et les c
 - Des crédits non consommés en fin de gestion (0,5 % des crédits disponibles).
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 19 -->
 
 ###### Graphique n° 3 : De la LFI à l’exécution (CP, en M€)
 
@@ -392,7 +374,6 @@ Depuis 2019, les programmes 157 – Handicap et dépendance et 304 – Inclusion
 Néanmoins, les programmes 157 et 304 représentant plus de 95 % des crédits de la mission, le taux majoré de 4 % ne permet pas de rééquilibrer le taux de mise en réserve initiale qui s’élève à 0,5 % des crédits votés, soit 141,43 M€ en AE et 141,47 M€ en CP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 S’agissant du programme 304 – Inclusion sociale et protection des personnes, la ligne « services tutélaires des majeurs protégés »13 a été exonérée partiellement de réserve (0,07 % au lieu de 0,5 %), celle-ci étant déportée vers la prime d’activité dont le taux a été relevé à 0,53 % dans la mesure où la prévision d’exécution était inférieure aux crédits votés.
 
@@ -423,7 +404,6 @@ Malgré une mise en réserve de crédits adaptée à la destination des programm
 [^13]: 13 En vue de la publication de l’arrêté fixant les dotations régionales limitatives relatives aux frais de fonctionnement des services mandataires judiciaires à la protection des majeurs imputables aux prestations prises en charge par l’État pour l’année 2021.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 21 -->
 
 ### A - Des ouvertures de crédits en fin de gestion notamment pour porter l’indemnité inflation
 
@@ -442,7 +422,6 @@ Près de 24 M€ de fonds de concours ont été rattachés en cours de gestion 2
 [^14]: 14 Dont des crédits de fonds de concours permettant le financement d’enquêtes et d’opérations de communication et des charges à payer (8,8 M€) sur les budgets communication, fonctionnement des services et systèmes d’information. 15Ainsi, 8,7 M€ d’AE/CP ont été reportés pour financer des surcoûts COVID dans le champ des majeurs protégés et 3 M€ d’AE/CP pour l’aide alimentaire d’urgence.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### 2 - Des ouvertures de crédits importantes concentrées sur le nouveau programme destiné à porter l’indemnité inflation
 
@@ -459,7 +438,6 @@ Ce nouveau programme, dont la responsabilité a été confiée à la direction d
 Le dimensionnement de l’enveloppe budgétaire a été établi à partir des données disponibles auprès de l’URSSAF Caisse nationale (ex-ACOSS) pour les salariés du privé, de la DGFiP pour les retraités, des caisses de Sécurité sociale et des organismes chargés du versement de l’indemnité pour les autres publics.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 23 -->
 
 <!-- tableau id=p023-t191 pages=23 -->
 - **Titre** : Tableau n° 4 :  Prévisions budgétaires par catégorie de bénéficiaires
@@ -489,7 +467,6 @@ S’agissant du programme 304, les ouvertures de crédits sont contenues (+ 137,
 - La prise en charge des jeunes confiés à l’aide sociale à l’enfance (ASE) devenant majeurs pendant la crise sanitaire (+ 20 M€), pour couvrir les dépenses engagées par les départements qui ont mis en œuvre cette mesure.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 - La distribution de « bébé box » dans les quartiers prioritaires de la politique de la ville et les zones de revitalisation rurales16 (+ 15 M€ en AE et + 7,5 M€ en CP). Ce besoin nouveau est destiné à financer la fourniture, pour 180 000 nouveau-nés, de « sacs des 1 000 premiers jours » contenant des objets du quotidien.
 
@@ -504,7 +481,6 @@ S’agissant de la « bébé box », dont la mise en œuvre devrait relever de l
 S’agissant du programme 157, les ouvertures de crédits en fin de gestion sont également limitées (+ 170,25 M€ en AE et + 172,37 M€ en CP, soit 1 % des crédits ouverts en LFI). Elles devaient être réparties entre les deux grandes dépenses de guichet du programme (+ 90 M€ pour l’allocation aux adultes handicapés et 83 M€ pour la garantie de rémunération des travailleurs handicapés). Finalement, la totalité des crédits ouverts a été affectée à l’AAH, l’agence de services et de paiement 16 Cette nouvelle mesure intervient dans le cadre de la stratégie nationale de lutte contre la pauvreté (engagement n°1, l’égalité des chances dès les premiers pas).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 25 -->
 
 (l’ASP)17 disposant d’une trésorerie suffisante pour absorber les paiements de la GRTH.
 
@@ -529,7 +505,6 @@ Enfin, un mouvement de fongibilité a eu lieu pour un montant de près de 1 M€
 [^17]: 17 L’ASP assure le paiement de la GRTH aux établissements ou services d’aide par le travail (ESAT). 18 - 659 531 € en AE sur le programme Égalité entre les femmes et les hommes et – 9 738 € sur le programme Inclusion sociale et protection des personnes.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### 4 - Les rétablissements de crédits
 
@@ -550,7 +525,6 @@ Globalement, les dépenses des cinq programmes de la mission se sont élevées �
 - La diminution de près de 15 % des crédits du programme 304 – essentiellement sous l’effet de la non-reconduction de l’aide exceptionnelle de solidarité qui représentait 14 % des dépenses du programme en 2020. À périmètre constant et hors AES, la baisse de la consommation des crédits est limitée à 1,5 %,
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 27 -->
 
 - La baisse de 1,8 % des crédits du programme 157 – Handicap et dépendance, sous l’effet d’une mesure de périmètre. À périmètre constant, le volume des crédits consommés est en hausse de 0,3 %.
 
@@ -565,7 +539,6 @@ Sources : rapports annuels de performance 2019 et 2020, infocentre Chorus
 En 2021, les dépenses d’intervention représentent 95,9 % et sont en hausse de 2 % pour atteindre 28,28 Md€ en AE et 28,27 Md€ en CP (soit respectivement + 601 M€ et + 591 M€). Les dépenses de fonctionnement affichent une baisse de 6 % en AE mais une hausse de + 6 % en CP. Enfin, les dépenses de personnel chutent de 31 % mais elles augmentent de 1 % à périmètre constant.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : Dépenses par titre (en CP, M€)
 
@@ -586,7 +559,6 @@ En 2021, la baisse du plafond d’emplois se décomposait ainsi :
 - D’une part, à l’extension en année pleine du schéma d’emplois 2020 sur 2021 soit – 124 ETPT,
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 29 -->
 
 - D’autre part, à une hausse du schéma d’emplois 2021 de + 15 ETPT, marquant ainsi une rupture par rapport aux années précédentes qui présentaient des schémas d’emplois avec un solde négatif.
 
@@ -613,7 +585,6 @@ En fin d’année, la loi de finances rectificative n°2 a rehaussé le plafond 
 - + 45 ETPT permettant de renforcer les effectifs des directions centrales fortement impactées par la gestion de la crise sanitaire (direction générale de la cohésion sociale et direction de la recherche, des études, de l’évaluation et des statistiques).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 En gestion, le plafond d’emplois pour 2021 a été actualisé par deux décrets de transfert à hauteur de + 29 emplois19.
 
@@ -626,7 +597,6 @@ En 2022, le plafond d’emplois augmente pour la première fois depuis six ans (
 [^19]: 19 Dont + 19 ETPT entrants au titre des délégués du préfet dans les quartiers prioritaires de la politique de la ville et + 13 ETPT entrants permettant de corriger les décalages de paie constatés dans le cadre des transferts vers les ministères de l’intérieur et de l’éducation nationale, de la jeunesse et des sports.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 31 -->
 
 ###### Graphique n° 6 : Plafond d’emplois de la mission (en ETPT)
 
@@ -652,7 +622,6 @@ En exécution, le schéma d’emplois présente un solde négatif de – 79 ETP 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ##### 2 - Les dépenses de personnel
 
@@ -676,7 +645,6 @@ La dépense du titre II est exécutée à un niveau supérieur à la dotation in
 Les éléments relatifs à la décomposition de l’évolution de la masse salariale pour 2021 sont détaillés dans le tableau ci-dessous.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 33 -->
 
 <!-- tableau id=p033-t203 pages=33 -->
 - **Titre** : Tableau n° 7 :  Facteurs d’évolution de la masse salariale hors CAS Pensions (programme 124 et en M€)
@@ -720,7 +688,6 @@ Elles sont concentrées au sein du programme 124 (734,33 M€ en AE et 770,15 M�
 Les surcoûts liés à la crise sanitaire ont essentiellement pesé sur les dépenses de communication, les systèmes d’information et les agences régionales de santé (ARS) et, dans une moindre mesure, sur les études statistiques du programme.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Par ailleurs, le fonctionnement des services a connu également une forte hausse de la consommation de ses crédits :
 
@@ -749,7 +716,6 @@ Il est à noter que la politique des ressources humaines voit ses crédits de pa
 [^20]: 20 La responsabilité de l’État a été engagée pour défaut de transposition de la directive européenne CE 80-987 du 20 octobre 1980 imposant aux employeurs de souscrire une assurance garantissant le versement des pensions de retraite complémentaires. Après son placement en redressement judiciaire et suite à la cessation du versement de cette pension complémentaire par la société Ascometal à ses salariés, des demandes indemnitaires ont été déposées devant les tribunaux administratifs pour un montant de 23,6 M€. Cette directive a été transposée en droit français par la loi n°94-678. 21 Ex-terrain de l’Insee.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 35 -->
 
 suite au transfert du site « Avenue de France » au ministère de l’éducation nationale, de la jeunesse et des sports au 1er janvier 2021. Source : DFAS
 
@@ -770,7 +736,6 @@ Les dépenses de guichet représentent 98 % des dépenses d’intervention de la
 - + 179,48 M€ pour l’allocation aux adultes handicapés,
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 - + 132,8 M€ pour la prime d’activité,
 
@@ -793,7 +758,6 @@ Les dépenses supplémentaires et les moindres dépenses liées à la crise sani
 Le programme 304 - Inclusion sociale et protection des personnes avait été le programme de la mission le plus impacté par la crise sanitaire (+ 2 183,43 M€ de dépenses supplémentaires et – 110,40 M€ de moindres dépenses). En 2021, les dépenses supplémentaires sont limitées (+ 71,5 M€) et concernent principalement l’aide alimentaire (+ 15 M€) et le financement par l’État des départements pour le maintien des jeunes de l’aide sociale à l’enfance atteignant la majorité pendant la période de la crise sanitaire (+ 20 M€)22. À l’inverse, le flux d’arrivée des mineurs non accompagnés a été plus faible que prévu, générant des moindres dépenses évaluées à 94,1 M€. Le solde est négatif (- 22,6 M€).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 37 -->
 
 Le programme 124 - Conduite et soutien des politiques sanitaires et sociales a enregistré des dépenses liées à la crise sanitaire d’un montant supérieur à 2020 (63,33 M€ contre 60,93 M€ en 2020). Les principaux surcoûts, estimés par la direction des finances, des achats et des services ont affecté les postes suivants :
 
@@ -818,7 +782,6 @@ Comme chaque année, la quasi-totalité des crédits de la mission est consommé
 [^22]: 22 Le financement des cellules territoriales d'appui à l'isolement (CTAI) a été in fine pris en charge par l’assurance-maladie) pour un montant de 28,2 M€. 23 Ils avaient supporté respectivement 175,5 M€ et 5,5 M€ supplémentaires en 2020.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Concernant les charges à payer automatiques constatées au 31 décembre, elles relèvent essentiellement du programme support de la mission. Elles portent pour près de la moitié sur les systèmes d’information (7,87 M€).
 
@@ -845,7 +808,6 @@ Sur les autres programmes, les restes à payer sont résiduels en raison de la s
 [^24]: 24 Ce reliquat doit permettre le versement de l’indemnité à des bénéficiaires qui ne sont couverts par aucun organisme verseur identifié (à l’exemple de certains travailleurs frontaliers).
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 39 -->
 
 <!-- tableau id=p039-t191 pages=39 -->
 - **Titre** : Tableau n° 10 :  Les restes à payer de la mission
@@ -870,7 +832,6 @@ Dans le cadre des marchés passés au titre du Fonds social européen plus (FSE+
 [^25]: 25 Cf. page 77 du rapport sur l’impact environnemental du budget de l’État annexé au PLF 2022.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 # Chapitre II
 
@@ -889,7 +850,6 @@ D’une part, il serait opportun de mieux distinguer les dispositifs de l’acti
 [^26]: 26 De 878,09 M€ en LFI 2021, le montant porté en LFI 2022 est de 1,42 Md€. Il intègre les dépenses liées à l’expérimentation de recentralisation concernant le département de Seine-Saint-Denis, estimées à 565 M€.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 41 -->
 
 D’autre part, les actions 17 (notamment la sous actions relative à la stratégie de prévention et de protection de l’enfance) et 19 (Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes) s’inscrivent dans des logiques de contractualisation avec les collectivités territoriales, dont il est malaisé d’apprécier la portée à l’aune du seul budget de l’État. Ces actions sont également affectées par une forme d’émiettement27, et les indicateurs de performance28 ne concernent ainsi qu’une part marginale des mesures financées. Au-delà du seul suivi budgétaire, les démarches d’évaluation29 auxquelles donnent lieu ces stratégies confirment la difficulté à disposer d’une vision consolidée des actions engagées et à en apprécier la performance.
 
@@ -904,7 +864,6 @@ La dépense annuelle de prime d’activité (en droit constaté) s’est établi
 [^27]: 27 L’action 19 comprend ainsi plus d’une dizaine de mesures, indépendamment de son volet contractuel avec les collectivités qui accentue encore cette ramification. 28 Nombre d’élèves bénéficiant de repas à la cantine à un tarif inférieur ou égal à 1€ ; taux d'appels traités par le Service national téléphonique de l'enfance en danger. 29 Notamment les travaux du comité d’évaluation de la stratégie nationale de prévention et de lutte contre la pauvreté, pilotés par France Stratégie, et le rapport de l’IGAS relatif à l’évaluation de la contractualisation entre l’Etat et les collectivités territoriales dans le cadre de cette stratégie (juillet 2021). 30 Le montant maximum du bonus individuel a été revalorisé de 90 € dès 2019, et le bénéfice de la prime a été ouvert à un nouveau public en déplaçant le point de sortie du dispositif de 1,3 à 1,5 Smic pour une personne seule.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ##### 1 - Les effets complexes de la crise sanitaire sur le pilotage de la prime d’activité
 
@@ -917,7 +876,6 @@ Les crédits ouverts en LFI (9 732 M€) reposaient sur la prévision de dépens
 [^31]: 31 Note CNAF n°2021-117 DANSE du 27 octobre 2021 relative aux prévisions actualisées du nombre de bénéficiaires et des masses financières de prime d’activité à l’horizon 2025. 32 Le montant de la prime, défini pour un trimestre, est calculé sur la base des revenus d’activité du trimestre précédent, dit trimestre de référence. Pour une personne seule, sans autre ressource que ses revenus d’activité, le point de sortie de la prime d’activité se situe à 1816 € mensuels nets (1,5 fois le SMIC net à temps plein). Pour un couple avec enfant dont un seul conjoint travaille, sans autre ressource que des revenus d’activité, il se situe à 3 015 € nets (2,4 fois le SMIC). 33 La revalorisation du revenu du personnel des établissements de santé décidée dans le cadre des accords du Ségur de la santé concerne 1 370 000 ménages dont 25 % sont bénéficiaires de la prime d’activité (soit 342 000 ménages). Selon la CNAF, cette revalorisation génèrerait l’éviction de 65 000 ménages du dispositif de la prime d’activité.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 43 -->
 
 Ces variations importantes de la prévision de dépense de prime d’activité s’expliquent donc par celles des hypothèses d’évolution du marché de l’emploi et de conditions de chômage partiel, auxquelles la prime d’activité est très sensible. L’écart d’exécution par rapport aux crédits ouverts en LFI s’inscrit dans le contexte de reprise plus dynamique qu’anticipée du marché de l’emploi34. En corollaire, les dépenses de RSA et des primes de Noël ont, elles, été revues à la baisse (cf. § 2.1.2 et .3).
 
@@ -932,7 +890,6 @@ Plusieurs actions ont été engagées en 2021 pour améliorer le pilotage des d�
 Les indicateurs relatifs à la prime d’activité traduisent sa nature de dépense sociale d’activation (incitative à l’accès, au retour ou au maintien dans l’emploi des bénéficiaires). Dans le contexte de crise, les sous-indicateurs de l’indicateur « part des foyers allocataires du RSA en reprise 34 Selon les données publiées par la Dares et Pôle emploi le 26 janvier 2022, le nombre de demandeurs d’emploi en catégorie A (sans emploi et tenus de faire des actes positifs de recherche d’emploi) a baissé de 6,2 % entre octobre et décembre 2021 en France métropolitaine, après un recul de 5,8 % au troisième trimestre 2021. Sur l’ensemble de l’année 2021, ce nombre a reculé de 12,5 % pour la France entière – hors Mayotte (- 4,5 % toutes catégories de chômeurs confondues). 35 Loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 d’activité qui accèdent à la prime d’activité et se maintiennent dans l’emploi » accusent tous un léger recul entre 2019 et 2020 (entre - 0,5 et - 0,2 %). Afin de tenir compte de l’amélioration de la situation du marché de l’emploi, les prévisions ont cependant toutes été actualisées à la hausse pour l’année 2021, un nouveau relèvement étant prévu en 2022.
 
@@ -951,7 +908,6 @@ Le montant de crédits ouverts en LFI 2022 est de 508,9 M€ (+ 9 % par rapport 
 [^36]: 36 La bonification individuelle de la prime d’activité est ouverte à chacun des membres du foyer dont les revenus professionnels mensuels atteignent au moins 0,5 SMIC.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 45 -->
 
 ### C - La recentralisation du RSA : une exécution proche de l’autorisation initiale, et une mesure de périmètre importante attendue en 2022.
 
@@ -974,7 +930,6 @@ Les départements conserveront les compétences liées à l’orientation et à 
 [^37]: 37 Ce choix a été critiqué par la Cour dans son rapport Le revenu de solidarité active, publié en janvier 2022, au motif que « la recentralisation « à la carte » du financement de l’allocation à la charge de l’État ne constitue pas une réponse globale et soutenable à une difficulté qui concerne tous les départements, alors qu’elle affaiblit par ailleurs l’identité « décideur = financeur », au cœur de la décentralisation du RMI ».
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 La Seine-Saint-Denis est le premier département de métropole à expérimenter cette recentralisation dès le 1er janvier 2022, ce qui a entraîné l’inscription d’une dépense nouvelle de 564,9 M€, dont 1 M€ au titre des frais de gestion réglés à la CNAF, 524,88 M€ inscrits en mesure de périmètre, et 40 M€ en mesure nouvelle pour couvrir la dynamique annuelle de dépense.
 
@@ -991,7 +946,6 @@ D’une part, l’effet du tendanciel annuel lié à la revalorisation des dotat
 D’autre part l’abondement nécessaire pour financer l’impact de l’arrêt du Conseil d’État remettant en cause le barème issu de décret de
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 47 -->
 
 2018, qui a donné lieu à 16,9 M€ de dépenses en 202138, auxquelles s’ajoutent 3,1 M€ qui ont fait l’objet d’une demande de report sur 2022.
 
@@ -1006,7 +960,6 @@ Le montant des crédits ouverts en LFI 2022 s’élève à 733,8 M€ en AE/CP, 
 [^38]: 38 La décision du Conseil d’État annulait la disposition du code de l’action sociale et des familles qui fixait, pour les personnes dont le montant de ressources annuelles est supérieur au montant annuel de l’AAH, un taux de participation de 0,6 % sur la tranche de revenus annuels inférieure ou égale au montant annuel de l’AAH. Les modalités réglementaires des remboursements liés à cette décision de 2018 n’ont été publiées qu’en décembre 2020 (décret n° 2020-1684 du 23 décembre 2020 relatif au financement des mandataires judiciaires à la protection des majeurs), justifiant un report des dépenses correspondantes en 2021. Afin de compenser la perte de rendement résultant de l’exonération de participation sur la première tranche de revenu (jusqu’au montant de l’AAH) pour les personnes disposant de revenus supérieurs à l’AAH, un nouveau barème est entré en vigueur en 2021, qui relève les taux de participation des deux tranches supérieures. Le taux de la tranche [AAH-Smic] passe ainsi de 8,5 % à 10 % et celui la tranche [Smic – 2,5 Smic] de 20 % à 23%.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ##### 2 - La progression de l’indicateur de performance, reflet d’une convergence tarifaire des services mandataires.
 
@@ -1023,7 +976,6 @@ Présentée à l’automne 2018, la stratégie nationale de prévention et de lu
 [^39]: 39 Cette stratégie interministérielle mobilise également des crédits des programmes 102 (Accès et retour à l ’emploi), 177 (hébergement, parcours vers le logement et insertion des populations vulnérables) et 364 du plan de relance (Cohésion), ainsi que des crédits ouverts en LFSS.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 49 -->
 
 La majorité des dépenses intervient au titre de la contractualisation de l’État avec les collectivités territoriales (173,5 M€), principalement les départements (91 % de ces dépenses). Ces crédits se déploient à travers les conventions d’appui à la lutte contre la pauvreté et d’accès à l’emploi (CALPAE) qui portent sur des actions variées, en partie communes à l’ensemble des conventions. Sont notamment financés la lutte contre les sorties « sèches » de l’ASE, le renforcement de l’insertion socio-professionnelle des bénéficiaires du RSA, le développement des premiers accueils sociaux inconditionnels et des référents de parcours, la mise en place de maraudes mixtes et le renforcement de la prévention spécialisée à destination des jeunes vulnérables.
 
@@ -1036,7 +988,6 @@ Cette stratégie nationale a donné lieu à deux évaluations en 2021. La premi�
 La seconde évaluation, conduite par l’IGAS et centrée sur le processus de contractualisation avec les collectivités confirme l’intérêt du dispositif pour renforcer l’articulation des différentes politiques au service de la prévention et lutte contre la pauvreté. En revanche, elle critique, à son tour, les conditions d’évaluation et de pilotage des nombreuses actions de la stratégie.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ##### 2 - La poursuite de la montée en charge de cette stratégie en 2022
 
@@ -1053,7 +1004,6 @@ Le financement du dispositif d’accueil des MNA par le budget de l’État inte
 [^40]: 40 La protection de l’enfance, une politique inadaptée au temps de l’enfant. Rapport public thématique de la Cour des comptes (novembre 2020).
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 51 -->
 
 ###### Graphique n° 8 : Dépenses MNA (M€) - écarts exécution / LFI
 
@@ -1076,7 +1026,6 @@ La sous-exécution constatée au cours des deux derniers exercices reflète la b
 [^41]: 41 Le remboursement des dépenses des départements s’effectue à partir du 1er janvier 2019 sur la base d’un forfait de 500 € par jeune évalué, et de 90 € par jour de mise à l’abri pendant 14 jours, puis 20 € par jour pendant neuf jours maximum (soit un maximum de 1 940 € par jeune). 42 Cette participation est désormais calculée sur la base de 6 000 € par MNA supplémentaire pris en charge par l’ASE au 31 décembre de l’année (n-1) par rapport au 31 décembre de l’année (n-2), pour 75 % des jeunes concernés.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Sur la base d’une mission conjointe avec l’association des départements de France, une révision des modalités d’attribution de la participation forfaitaire de l’État à la phase de mise à l’abri et d’évaluation des personnes se présentant comme MNA est entrée en vigueur en 2021. Elle conditionne le remboursement par l’État d’une partie du forfait en matière d’évaluation à la conclusion, par le président du conseil départemental, d’une convention avec le préfet pour l’utilisation de la base de données d’appui à l’évaluation de la minorité (AEM) mise en œuvre par le ministère de l’Intérieur. Cette orientation traduit une des recommandations de la Cour en faveur d’un meilleur pilotage national du dispositif, compte tenu de la forte hétérogénéité constatée en matière d’évaluation des MNA entre départements. En janvier 2022, 83 départements ont contractualisé avec l’État.
 
@@ -1087,7 +1036,6 @@ En retenant l’hypothèse d’un retour progressif aux volumes d’arrivées de
 Présentée à l’automne 2019, et dotée de 114,8 M€ en LFI (en hausse de 75 M€ par rapport à 2020), la stratégie nationale de prévention et protection de l’enfance a donné lieu en 2021 à 79,5 M€ de dépenses en AE et 79,4 en CP, soit un taux d’exécution de 69 %. Elle repose principalement sur la conclusion de contrats tripartites entre le préfet, le conseil départemental et l’agence régionale de santé.  La sous-exécution découle pour partie des difficultés ou retards à engager certaines actions en raison du contexte sanitaire et de renouvellement des instances départementales. Au 31 décembre 2021, cette contractualisation impliquait 65 départements (29 en 2020), et vise une couverture progressive de l’ensemble du territoire en 2022. Dans cette perspective, les crédits ouverts en LFI 2022 s’élèvent à 139 M€, en hausse annuelle de 21 %.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 53 -->
 
 ##### 2 - Une relative stabilité des dépenses en faveur de la protection de l’enfance en 2022, mais des redéploiements internes entre sous actions.
 
@@ -1104,7 +1052,6 @@ La baisse des dépenses par rapport à 2020 s’explique par la non- reconductio
 [^43]: 43 Aide alimentaire : une hausse prononcée des volumes distribués par les associations en 2020 | Insee (communiqué du 26 juillet 2021)
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ##### 1. Un dispositif complexe dont la gestion progresse.
 
@@ -1127,7 +1074,6 @@ L’exercice 2021 correspondait à la dernière campagne financée par le FEAD, 
 [^44]: 44 Chaque campagne annuelle du FEAD (499 M€ à disposition de la France pour la période 2014-2021) reposait sur le versement à France AgriMer (FAM), intervenant comme organisme intermédiaire avec les associations, d’une contribution nationale sur le programme 304 à hauteur de 15 % du montant annuel des dépenses prévues. D’autre part, la Commission européenne remboursait à FAM 85 % du montant des dépenses réalisées, financées pour partie par la trésorerie de l’organisme. 45 La DGCS indique que les taux d’erreur calculés sur les deux campagnes FEAD traitées en 2020 (2018-2019) avoisinent 9 %, contre environ 20 % pour les années antérieures à 2017, confortant l’amélioration déjà relevée l’an passé.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 55 -->
 
 2014-2020 du fait des corrections financières intervenues sur les demandes de remboursement des années antérieures (76 M€) et de divers marchés infructueux. Un dernier lot de marchés d’achat de denrées a ainsi été conclu en 2021 pour un montant de 90 M€ (76,5 M€ de crédits FEAD et 13,5 M€ au titre de la part nationale), complété par les crédits de l’initiative REACT-EU lancée par la Commission européenne en réponse à la crise sanitaire, soit 132 M€ de crédits supplémentaires en 2021.
 
@@ -1153,7 +1099,6 @@ L’exercice 2021 correspondait à la dernière campagne financée par le FEAD, 
 L’action 14 « Aide alimentaire » est dotée en LFI 2022 de 56,7 M€, en baisse de 12 % par rapport aux crédits ouverts en LFI 2021, et de 29 % par rapport à l’exécution 2021. La DGCS justifie cette évolution par la baisse de l’enveloppe consacrée à la compensation des refus d’apurement par l’UE et par le taux de financement du FSE+. À compter de 2022 et jusqu’en 2027, le Fonds social européen plus (FSE+) succèdera au FEAD et financera à hauteur de 90 % (contre 85 % pour le FEAD) les marchés centralisés de denrées passés chaque année par FAM pour des distributions aux réseaux associatifs. La maquette de ce nouvel instrument financier soutenant l’aide alimentaire porte sur 647 M€ pour la période 2022-2027, dont 582 M€ de crédits FSE+.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ## II - Le programme n°157 – Handicap et dépendance
 
@@ -1174,7 +1119,6 @@ L’allocation aux adultes handicapés (AAH) est une aide financière visant à 
 [^46]: 46 Action 12 « Allocation et aides en faveur des personnes handicapées » et Action 13 « Pilotage du programme et animation des politiques inclusives ».
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 57 -->
 
 Afin de bénéficier de l’AAH, la personne handicapée doit être atteinte :
 
@@ -1193,7 +1137,6 @@ Le président de la République a par ailleurs souhaité faire de l’améliorat
 [^47]: 47 Le nombre de bénéficiaires de l’AAH-1 croît à peu près au même rythme que la croissance démographique, alors que le nombre d’allocataires de l’AAH-2 augmente de près de 7 % par an depuis 2008. 48 5ème conférence nationale du handicap (CNH) « Tous concernés, tous mobilisés » le 11 février 2020 ; 5ème comité interministériel du handicap (CIH) le 5 juillet 2021. 49 Note de la CNAF du 18 octobre 2019 : « Actualisations des prévisions de dépenses d’AAH à l’horizon 2023 ».
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Enfin, même si le gouvernement a refusé en décembre 2021 de « déconjugaliser » et donc d’individualiser la prestation lors de l’examen de la proposition de loi « portant diverses mesures de justice sociale », la mise en place d’un abattement sur les revenus du conjoint du bénéficiaire de l’AAH au PLF 2022 conduira 120 000 foyers à bénéficier d’une hausse moyenne de 110 € par mois pour une dépense supplémentaire estimée à 0,2 Md€50.
 
@@ -1208,7 +1151,6 @@ Aussi, dans son rapport relatif à l’AAH publié le 25 novembre 201951, la Cou
 [^51]: 51 Rapport public thématique de la Cour des comptes relatif à l’AAH publié le 25 novembre 2019 : https://www.ccomptes.fr/fr/publications/lallocation-aux-adultes-handicapes-aah.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 59 -->
 
 Par ailleurs, deux mesures d’économie ont récemment été mises en place pour limiter la progression de la dépense :
 
@@ -1223,7 +1165,6 @@ Des travaux menés avec la CNAF qui nécessiteront d’être poursuivis à moyen
 [^52]: 52 Prévu par décret n°2018-948 du 31 octobre 2018 portant revalorisation exceptionnelle de l’allocation aux adultes handicapés et modification du plafond des ressources pour les bénéficiaires en couple : afin d’harmoniser les plafonds de ressources de l’AAH et du RSA, une baisse progressive du plafond de ressources pour les couples bénéficiaires de l’AAH est entrée en vigueur. 53 Notes PROMES 2019-126 et DANSE 2019-199 du 20 décembre 2019 « Baisse du plafond de ressources pour les couples bénéficiaires de l’AAH », CNAF. 54 Note de la CNAF du 4 octobre 2021 « Actualisation des prévisions de dépenses d’AAH à l’horizon 2025 ».
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Suite aux recommandations de la Cour des comptes dans son rapport rendu en novembre 2019 sur l’AAH et à la note d’exécution budgétaire 202055, un travail a été mené en 2021 entre la DGCS, la DB et la CNAF afin d’améliorer l’articulation entre les prévisions retenues et le processus de budgétisation de cette prestation.
 
@@ -1240,7 +1181,6 @@ Compte tenu des montants financiers en jeu, de la forte dynamique de la dépense
 [^55]: 55 Recommandation n°1 de la NEB 2020 (DGCS, DB, CBCM) : « Prendre en compte les prévisions de consommation de la CNAF les plus récentes pour la budgétisation en LFI des dépenses de l’AAH et améliorer l’articulation entre les prévisions de la CNAF et le processus de budgétisation ». 56 CNAF, Direction du Budget (DB), DGCS, DG Trésor. 57 Note DANSE de la CNAF du 16 octobre 2020, « Actualisation des prévisions des dépenses d’AAH à l’horizon 2024 ».
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 61 -->
 
 Recommandation n°1 (DGCS, DB, CBCM) : Prendre en compte les prévisions de consommation de la CNAF les plus récentes pour la budgétisation en LFI des dépenses de l’allocation adulte handicapé (AAH) et améliorer l’articulation entre les prévisions de la CNAF et le processus de budgétisation. (recommandation réitérée).
 
@@ -1261,7 +1201,6 @@ L’évolution tendancielle de l’AAH issue de la prévision CNAF de mai 2021 i
 [^58]: 58 LFI 2021 (11,220 Md€) – Réserve de précaution (0,056 Md€) = programmation AAH 2021 (11,164 Md€). 59 La réserve de précaution du programme 157 s’élève à 63,3 M€ pour 2021 dont 56 M€ pour l’AAH. 60 Dépenses propres de l’AAH correspondant à la dernière prévision CNAF d’octobre 2021 (11,288 Md€) – Note DANSE du 4 octobre 2021. 61 L’État est désormais créditeur puisque la dette était de 44,5 M€. 62 PLF 2022 et LFI 2022 (11,783 Md€) = LFI 2021 (11,220 Md€) + 458 M€ (tendanciel CNAF) – 80 M€ (économies) + 185 M€ (abattement forfaitaire sur les revenus du conjoint).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 La budgétisation pour 2022 prend également en compte une économie demandée à hauteur de 80 M€ via une refonte du guide-barème clarifiant les critères de la restriction substantielle et durable d’accès à l’emploi (RSDAE) ou l’harmonisation des pratiques médicales en travaillant sur la formation et la certification des médecins habilités à remplir les certificats. La Cour note avec intérêt et ne manquera pas de suivre la réponse de la DGCS63 indiquant « que dans le cadre de la convention d’objectifs et de gestion (COG) signée entre l’État et la CNSA ce mois de mars 2022, il est prévu la mise en place par la CNSA d’une mission d’appui et de conseil visant notamment à améliorer le pilotage des MDPH, qui pourra intervenir spécifiquement sur ce sujet ».
 
@@ -1276,7 +1215,6 @@ Le programme 157 contribue à soutenir les établissements et services d’aide 
 [^63]: 63 Réponse de la DGCS aux observations provisoires le 10 mars 2022.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 63 -->
 
 -un financement ESAT à partir de l’activité de production, le minimum obligatoire étant fixé à 5 % du SMIC ;
 
@@ -1291,7 +1229,6 @@ L’exécution s’élève à 1,388 Md€ à fin 2021 et est ainsi conforme aux 
 [^64]: 64 Engagement pris lors du comité interministériel du handicap. 65 Un risque de dépassement avait été identifié en début de gestion, suite à l’analyse des bordereaux transmis par les établissements à l’ASP en 2020, qui avait montré un retard dans le traitement des dossiers en 2020 et laissé anticiper un effet de report de la dépense sur 2021. 66 Fermeture des ESAT pendant les périodes de confinement alors que la rémunération garantie a continué à être versée aux travailleurs en ESAT.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ##### 1 - Une augmentation des crédits alloués à l’emploi accompagné via le plan de relance
 
@@ -1310,7 +1247,6 @@ S’agissant de l’indicateur relatif à l’objectif n°1 « accroître l’ef
 [^67]: 67 Action 03 « Handicap » du Programme 364 « Cohésion » pour 2021.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 65 -->
 
 Par ailleurs, la Cour avait notamment recommandé dans son rapport de novembre 2019 consacré à l’AAH le renforcement de la gestion et du suivi de l’AAH en présentant de manière distincte dans les documents budgétaires (PAP et RAP) l’AAH-1 et l’AAH-2. Le PLF 2022 a ainsi complété l’indicateur consacré au renouvellement de l’AAH en distinguant l’AAH-1 et l’AAH-2. Cet indicateur permettra désormais, grâce à la création de deux sous-indicateurs dédiés, de distinguer les bénéficiaires de l’AAH-1 et de l’AAH-2, conformément aux recommandations formulées par la Cour68.
 
@@ -1323,7 +1259,6 @@ Enfin, l’objectif n°4 « lutter contre les situations de maltraitance des per
 [^68]: 68 Cette distinction n’est possible que pour les renouvellements, le SI ne pouvant pas distinguer entre les demandes d’AAH-1 et d’AAH-2 avant l’instruction des dossiers.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ## III - Le programme n°137 – Égalité entre les femmes et les hommes
 
@@ -1340,7 +1275,6 @@ En exécution, l’exercice 2021 se caractérise, comme en 2020, par une consomm
 [^69]: 69 Politiques publiques – Accès au droit (action 21) ; Partenariats et innovations (action 22) ; Soutien du programme égalité entre les femmes et les hommes (action 23). 70 Report de crédits de fonds de concours 2020 (12 832 € en AE et 32 647 € en CP) ; report de crédits généraux 2020 (205 619 € en AE et 430 795 € en CP ; transfert sortant de 25 750 € vers le P354 « Administration territoriale de l’État » pour le fonctionnement courant des Direction Régionales aux Droits des Femmes et à l’Egalite ultramarines ; virement de 200 000 € vers le P162 « Programme d’intervention territoriale de l’État » au titre du contrat de convergence pour la Guyane ; versement de 843 513 € en provenance de l’Agence de Gestion et de Recouvrement des Avoirs Saisis et Confisqués pour le financement des actions de prévention de la prostitution. 71 Cette priorité s’est notamment concrétisée par la loi n°2018-703 du 3 août 2018 relative à la lutte contre les violences sexistes et sexuelles ou par les mesures adoptées lors du Grenelle contre les violences conjugales dont découlent les lois du 29 décembre 2019 et du 31 juillet 2020 renforçant la prévention mais également la répression à l’encontre des actes de violences au sein du couple.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 67 -->
 
 La progression du budget alloué au programme 137 se poursuivra en LFI 2022 avec des montants s’élevant à 47,4 M€ en AE et 50,6 M€ en CP, soit une augmentation de 9,1 M€ et de près de 22 % par rapport à la LFI 2021.
 
@@ -1357,7 +1291,6 @@ Le soutien financier aux associations informant les femmes sur leurs droits ains
 [^72]: 72 Cette évolution explique l’annulation de 0,6 M€ en AE en LFR 2 correspondant à 6 mois de subventions.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 À noter que 0,3 M€ ont été alloués à la lutte contre la précarité menstruelle via la mise à disposition gratuite de protections périodiques dans les établissements du second degré.
 
@@ -1374,7 +1307,6 @@ S’agissant de l’objectif n°1 « améliorer la qualité de service en matiè
 [^73]: 73 108 bénéficiaires ont été comptabilisés fin 2018, 246 fin 2019, 312 fin 2020, en augmentation en 2021 (chiffre exact connu au cours du premier trimestre 2022).
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 69 -->
 
 L’indicateur 1.2 « accompagnement offert par les centres d’information sur les droits des femmes et des familles (CIDFF) », a été fortement impacté par la crise sanitaire. Le nombre de personnes reçues individuellement est passé de 2 280 par ETP en 2019 à 1 816 en 2020. Ainsi, les CIDFF ont dû s’adapter pour répondre aux demandes et mettre en place de nouvelles modalités d’accueil du public, notamment par voie dématérialisée, via l’organisation de permanences « éphémères » dans les centres commerciaux, et la création de nouveaux numéros de téléphone. En 2021, le retour en présentiel des équipes du CIDFF et les nouvelles modalités de contact avec le public (tchat, téléphone, visioconférence) ont permis d’obtenir quasiment un retour au niveau de réalisation de l’année 2020 avec une prévision actualisée de 1 797 personnes reçues individuellement par ETP. L’objectif est de retrouver en 2022 le niveau de réalisation de 2019.
 
@@ -1387,7 +1319,6 @@ Enfin, l’objectif n°3 « mesurer l’impact de la culture de l’égalité »
 Le Premier ministre a annoncé le 21 octobre 2021 la mise en place d’une « indemnité inflation » sous la forme d’une aide exceptionnelle de 100 €, exonérée de cotisations et contributions sociales et d’impôt sur le revenu, et exclue des ressources servant au calcul des prestations sociales. Cette aide a vocation à être versée à 38 millions de personnes résidant en France et percevant un revenu d’activité ou une pension de retraite dont le montant n’excède pas 2 000 euros nets par mois, ou percevant des prestations sociales ne dépassant pas un montant de 2000 euros par mois. L’objectif du gouvernement était de procéder au paiement effectif de l’aide entre les mois de décembre 2021 et février 2022.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Les modalités retenues74 visent un versement rapide, en une fois, par les organismes les plus naturellement en lien avec les bénéficiaires (employeurs pour les salariés, caisses de retraites pour les retraités, Pôle emploi pour les demandeurs d’emploi, CNAF pour les bénéficiaires du RSA ou de l’AAH, etc.). Les payeurs qui assurent le versement de la prime pour le compte de l’État ont vocation à être intégralement compensés via une aide au paiement de leurs cotisations sociales ou, dans de plus rares cas, des dotations budgétaires.
 
@@ -1406,7 +1337,6 @@ Recherche et Enseignement supérieur pour le versement de l’aide aux étudiant
 3,2 Md€ de titre 6 (AE/CP) étaient ouverts sur cette action unique du programme 371 en LFR, correspondant à l’estimation des populations éligibles à l’indemnité. Près de 38 millions de bénéficiaires potentiels ont été identifiés lors des travaux préparatoires, en lien notamment avec 74 Décret 2022-80 du 28 janvier 2022 relatif à la compensation du versement de l’aide exceptionnelle prévue à l’article 13 de la loi 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021 et arrêté du 14 janvier 2022 établissant l’ordre de priorité des régimes de retraite chargés du versement de l’aide exceptionnelle.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 71 -->
 
 l’ACOSS pour les salariés du secteur privé (sur la base des données individuelles issues des DSN) et la DGFIP pour les retraités.
 
@@ -1419,7 +1349,6 @@ Enfin, des ouvertures de crédits complémentaires de 0,2 Md€ ont été prévu
 La Mission Plan de Relance relève de la responsabilité de la direction du budget. Elle comprend trois programmes dont le programme 364 « Cohésion » porte plusieurs actions qui recoupent, par leur objet, le périmètre de la mission Solidarité. L’action n° 3 « Handicap » porte notamment, en lien avec les mesures du programme 157, deux mesures visant à favoriser l’insertion professionnelle des personnes en situation de handicap : l’aide à l’embauche des travailleurs handicapés et le renforcement du dispositif d’emploi accompagné (100 M€ en AE et 93,4 M€ en CP en LFI 2021, prolongés par 13,2 M€ de CP supplémentaires en LFI 2022). Le suivi de ces crédits fait l’objet d’une note d’exécution budgétaire spécifiquement consacrée au plan de relance.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 # Chapitre III
 
@@ -1442,7 +1371,6 @@ Ce chiffre de la dépense fiscale est important à un double titre :
 [^75]: 75 Ce montant est celui du tome 2 « Voies et moyens » du PLF 2022, qui actualise l’estimation portée pour 2020 en annexe du PLF 2021 (13 696 M€). Il ne correspond pas à la somme des montants des PAP. En effet, lorsqu’une dépense est non chiffrable (mention « nc » à la place du chiffrage), le PAP la compte pour 0 alors que le Voies et moyens reprend le montant d’une année antérieure s’il y en a un (un « nc » en 2021 est remplacé par le chiffrage 2020 s’il existe ; un « nc » en 2022 peut être remplacé par un chiffrage 2021 ou 2020).
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 73 -->
 
 (15,3 % en 2020 et 13 % en 2019). Sur les 34 missions du budget général, la mission Solidarité se situe sur ce plan au troisième rang, derrière les missions Économie et Cohésion des territoires.
 
@@ -1455,7 +1383,6 @@ Les dépenses fiscales de la mission concernent les programmes 157 (19 dépenses
 - n°120401 (programme 157), abattement de 10 % sur les montants des pensions (y compris les pensions alimentaires) et des retraites pour le calcul de l’impôt sur le revenu : 4 187 M€ (en baisse de 8,2 % par rapport à 2020) ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 - n°120202 (programme 304), Exonération des prestations familiales et de l'allocation aux adultes handicapés : 2 045 M€ (en hausse de 0,5 % par rapport à 2020) ;
 
@@ -1474,7 +1401,6 @@ L’incidence budgétaire de la crise ne sera toutefois précisément connue que
 Hormis une inflexion à la baisse constatée en 2018, qui résultait d’une modification de périmètre, cette réduction du niveau de dépense fiscale de la mission contraste avec la dynamique observée entre 2008 et 2020 (+ 20,2 %).
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 75 -->
 
 ### B - Des dépenses fiscales dont l’efficacité n’est pas établie
 
@@ -1493,7 +1419,6 @@ Les dépenses fiscales rattachées à la mission Solidarité ont des objectifs e
 Cette situation est particulièrement manifeste pour le programme 304 Inclusion sociale et protection des personnes, auquel sont rattachées 76 Dépenses n° 150121, 730227, 970102 et 050202. 77 Cas de la dépense fiscale n° 970102 relative à l’exonération du malus CO2 pour les véhicules accessibles en fauteuil roulant et pour les véhicules acquis par les personnes titulaires d'une carte d'invalidité, créée par la loi de finances pour 2020. 78 Cas de la dépense fiscale n° 050202 relative à la déductibilité de la taxe foncière sur les propriétés bâties versée aux collectivités territoriales des dépenses engagées par les organismes d'habitations à loyer modéré pour l'accessibilité et l'adaptation des logements aux personnes en situation de handicap.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 des dépenses fiscales relevant plutôt de la politique de la famille. Ainsi, par exemple, de l’exonération d’impôt sur le revenu pour les prestations familiales, dont la portée va au-delà de la lutte contre la pauvreté ou de la protection des personnes vulnérables.
 
@@ -1512,7 +1437,6 @@ Dans le cadre de ses travaux conduits en 2011, le comité d’évaluation des d�
 - Réduction d’impôt au titre des frais de dépendance et d’hébergement pour les personnes dépendantes accueillies en établissement spécialisé (n°110213) : 263 M€ ;
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 77 -->
 
 - Exonération de l’allocation personnalisée d’autonomie - APA (n°120205) : 125 M€ ;
 
@@ -1535,7 +1459,6 @@ D’autre part, la mesure n° 120401 relative à l’abattement de 10 % sur les 
 [^79]: 79 Revue des dépenses socio-fiscales en faveur de la politique familiale (IGF-IGAS – juillet 2021) 80 Le coût de cette dépense fiscale a été revu à la hausse par le PLF 2022 à 148 M€ en 2020 et 150 M€ en 2021 (contre 130 M€ selon le PLF 2021). 81 Rapport n°3011 de la commission des finances de l’assemblée nationale – annexe 41 Solidarité, insertion, égalité des chances – rapporteure spéciale : Mme Stella Dupont.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 L’absence de conférence fiscale en 2021 n’a pas permis aux administrations concernées de prolonger ces recommandations.
 
@@ -1552,7 +1475,6 @@ La faiblesse des résultats obtenus confirme, d’autre part, l’absence de str
 [^83]: 83 Extrait de la NEB 2020 consacrée aux dépenses fiscales : « Les dépenses fiscales souffrent d’un défaut de pilotage et d’appropriation. Par ailleurs, comme pour 2018, la Cour relève un défaut d’évaluation et l’insuffisante articulation des dispositifs avec les objectifs des politiques publiques auxquelles ils sont rattachés, même si elle note que des travaux d’évaluation confiés à l’inspection générale des finances permettent d’envisager pour l’avenir une meilleure prise en compte de ces impératifs. À ce jour, les critères permettant de s’assurer de leur efficience ne sont donc pas réunis. »
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 79 -->
 
 d’évaluation des dépenses fiscales. Le responsable des programmes et les directions budgétaire et fiscale se renvoient en effet la responsabilité du pilotage de ce sujet. L’absence persistante d’évaluation des trois plus importantes dépenses fiscales illustre en particulier la difficulté à conduire ce travail interministériel.
 
@@ -1567,7 +1489,6 @@ Les différentes directions soulignent enfin qu’aucune commande politique ne l
 [^84]: 84 Extrait de la réponse de la direction de la législation fiscale (DLF) : La DLF est tout à fait favorable au partage des données entre les administrations concernées et à l’évaluation régulière des dépenses fiscales qui permettent d’en apprécier l’efficacité et l’efficience et de proposer des mesures de suppression ou de limitation de leur coût. (…) Il convient toutefois de rappeler que les évaluations des dépenses fiscales ne relèvent pas de la compétence de la DLF, mais avant tout du ministère responsable de programme auxquelles elles sont rattachées avec l’appui de ses corps de contrôle, qui dispose de toutes les données sur les objectifs de politique publique et leur réalisation. En effet, l’évaluation des dispositifs ne saurait se cantonner à la seule restitution de données fiscales, mais requiert d’intégrer d’autres sources et analyses afin d’estimer l’incidence effective de ces mesures sur les publics visés. 85 Extrait de la réponse de la DGCS : la mise en œuvre d’un travail aussi important ne [répondrait] à aucune commande ou volonté politique de modifier la fiscalité applicable aux pensions de retraites, à l’imposition des prestations familiales et de l’AAH ou des frais de garde des enfants dans un contexte de gestion de la crise sanitaire et de ses conséquences sociales et économiques.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 #### Recommandation n°2 (DGCS, DGFIP, DB) : Mieux partager entre les administrations concernées les données relatives aux dépenses fiscales de la mission et produire une évaluation de l’efficacité et de l’efficience des trois plus importantes (recommandation réitérée)
 
@@ -1588,7 +1509,6 @@ Pour le financement de leurs dépenses de personnel et de fonctionnement, les AR
 [^86]: 86 Les ARS disposent chacune de deux budgets : un budget principal qui vise à couvrir le fonctionnement courant de l’agence (dépenses de personnel, de fonctionnement et d’investissement) et un budget annexe qui vise à couvrir le fonds d’intervention régional (FIR) et le plan d’aide à l’investissement (PAI) piloté par la CNSA et qui permet de financer des projets d’investissement dans les établissements médico-sociaux pour personnes âgées et handicapées. 87 Selon une clé de répartition du budget principal des ARS : 80 % de subvention pour charge de service public et 20 % des crédits venant de l’assurance-maladie.
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 81 -->
 
 ##### 1. Une augmentation de la subvention pour charge de service public (SCSP)
 
@@ -1614,7 +1534,6 @@ Cette dotation n’a pas permis de compenser la totalité des surcoûts (35,2 M�
 [^88]: 88 Loi n°2020-1473 du 30 novembre 2020 de finances rectificatives pour 2020. 89 Loi n°2021-1549 du 1er décembre 2021 de finances rectificatives pour 2021.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Le niveau de trésorerie des agences est estimé à 28 jours à fin 2021 et est stable par rapport à la situation à fin 2020 (29 jours). La situation reste néanmoins très différente d’une ARS à l’autre.
 
@@ -1643,7 +1562,6 @@ La LFI 2021 a fixé le plafond d’emplois des ARS à 8 289 ETPT, soit une augme
 En effet, le gouvernement a annoncé un renfort de 500 ETP à l’automne 2020 pour donner aux ARS les moyens de gérer la crise, notamment d’assurer le suivi des cas contact et du dépistage. Programmés pour les sept premiers mois de 2021 (125 ETPT en 2020 pour les trois derniers mois et 292 ETPT en 2021 pour les sept premiers mois), les renforts précités ont finalement été maintenus durant tout l’exercice 2021 (184 ETPT d’août à décembre 2021) et sont reconduits en 2022 à hauteur d’un tiers, soit 167 ETPT, pour permettre aux ARS de poursuivre leurs actions.
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 83 -->
 
 Le plafond d’emplois des ARS a ainsi été une nouvelle fois augmenté en 2021 pour s’établir à 8 473 ETPT (maintien du plafond socle de 7 997 ETPT + 476 ETPT de renforts COVID pour l’ensemble de l’année 2021).
 
@@ -1664,7 +1582,6 @@ Le financement apporté à l’opérateur par le budget de l’État est recondu
 [^90]: 90 +118 ETPT en 2022 (59 ETPT) et 2023 (59 ETPT) pour accompagner notamment les projets immobiliers et informatiques.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ###### Tableau n° 14 : Subvention versée à l’AFA et plafond d’emplois (en ETPT)
 
@@ -1679,7 +1596,6 @@ Ainsi, le projet de loi n°4264 relatif à la protection des enfants en cours d�
 [^91]: 91 Le GIP pour l’enfance en danger (GIPED) est constitué du service national d’accueil téléphonique pour l’enfance en danger et de l’observatoire national pour la protection de l’enfance.
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 85 -->
 
 Dans l’attente de sa mise en œuvre concrète au second semestre 2022, une nouvelle convention pluriannuelle portant sur la période 2020-202292 avait été conclue avec l’agence le 17 avril 2020.
 
@@ -1696,7 +1612,6 @@ L’aide, qui s’intitule désormais « aide à la vie familiale et sociale » 
 [^92]: 92 La convention repose sur cinq objectifs : optimiser l’action de l’agence à l’international ; renforcer l’information et l’accompagnement des candidats et des familles avant, pendant et après l’adoption ; renforcer l’appui de l’agence aux départements afin d’améliorer l’information, l’accompagnement et le suivi des candidats : améliorer le pilotage interne et la maîtrise des risques : contribuer à la réflexion engagée par l’Etat sur l’évolution de la gouvernance de la protection de l’enfance.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 En 2021, le montant des crédits consommés s’élève à 1 M€ (contre 0,3 M€ en 2020), correspondant à l’avance versée à la CCMSA. Dans le contexte de crise sanitaire qui a pénalisé le déploiement du nouveau dispositif, la DGCS indique toutefois que les dépenses réellement exécutées seraient inférieures à 0,3 M€, auprès d’une quarantaine de bénéficiaires, très en retrait des prévisions. Le montant de crédits ouverts en LFI était en effet de 1,73 M€ (AE/CP).
 
@@ -1709,7 +1624,6 @@ Le FNFPE n’a pris en charge que des dépenses relatives aux mineurs non accomp
 Comme depuis 2019, le FNFPE n’a donc soutenu aucune action du programme 304 en 2021. La Cour avait recommandé dès 2019 de supprimer ce fonds que rien ne justifie de maintenir. La DGCS confirme son intention de suivre cette recommandation qui nécessite un véhicule législatif adapté, tout en relevant que l’amendement proposé en ce sens dans le cadre de l’examen de la récente loi relative à la protection des enfants n’a pas été retenu.
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 87 -->
 
 #### Recommandation n° 3 (DGCS): Supprimer le fonds national de financement de la protection de l’enfance (recommandation réitérée).
 
@@ -1722,7 +1636,6 @@ En 2021, la dépense totale consacrée à la mission Solidarité s’établit à
 N.B : Par rapport au montant mentionné dans les NEB 2019 et 2020 de la mission, les dépenses fiscales des années 2019 et 2020 ont fait l’objet d’un redressement à partir des données actualisées transmises par l’administration fiscale. Source : Cour des comptes
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Au cours des cinq dernières années, l’exécution des dépenses budgétaires a toujours été supérieure aux crédits votés en LFI. Après un dépassement de crédits de plus de 10 % en 2020 (+2 737 M€), l’année 2021 reste dans la continuité avec un dépassement de plus de 12 % (3 223 M€) provoqué essentiellement par le portage de l’indemnité inflation pour 3 000 M€.
 
@@ -1733,7 +1646,6 @@ Source : Cour des comptes
 Sur cinq ans, alors que les dépenses budgétaires de la mission augmentent de 55 % (+ 10,26 Ms€), les dépenses d’intervention, dont la quasi-totalité sont des dépenses de guichet, progressent de 61 % et représentent désormais près de 96 % des crédits de la mission, réduisant ainsi la marge de manœuvre des responsables de programme dans la conduite des politiques publiques dont ils ont la charge.
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 89 -->
 
 ###### Graphique n° 12 : Dépenses par titre 2017 – 2021 (CP, Md€)
 
@@ -1742,7 +1654,6 @@ Source : Cour des comptes
 Les données extrabudgétaires s’élèvent à 595,9 M€ et comprennent la subvention pour charges de service public que l’État verse aux ARS (99,5 % des dépenses extrabudgétaires de la mission en 2021) et à l’AFA, ainsi que l’aide à la vie familiale et sociale (AVFS, ex-ARFS).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ###### Annexe n° 1 : : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1786,7 +1697,6 @@ MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 91
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 93 -->
 
 <!-- tableau id=p093-t234 pages=93 -->
 - **Titre** : Annexe n° 3 : : Comparaison entre les prévisions de la CNAF, le PLF, la LFI et les crédits consommés pour les dépenses de prime d’activité et d’AAH (en M€)
@@ -1883,7 +1793,6 @@ MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 95
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Source : Projet annuel de performances 2021
 

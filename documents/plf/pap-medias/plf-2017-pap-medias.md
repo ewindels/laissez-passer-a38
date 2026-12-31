@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -91,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Médias, livre et industries culturelles
 
@@ -106,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias, livre et industries culturelles Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -125,7 +122,6 @@ Dans le prolongement de l’appel à projets conduit avec succès en 2015 a ét�
 Présentes également sur tout le territoire, au plus près des populations, les radios associatives constituent, depuis la libéralisation des ondes au début des années quatre-vingt, un acteur irremplaçable du paysage médiatique français, qui là encore contribue de manière décisive à l’expression du pluralisme et à la cohésion sociale. Réformé en 2015 afin d’encourager encore plus efficacement les radios qui remplissent le plus activement la mission de communication sociale de proximité que le législateur leur a reconnue, le fonds de soutien à l’expression radiophonique locale (FSER) voit ses moyens renforcés en 2017 afin de faire face à l’augmentation du nombre de radios associatives éligibles aux aides, dans un contexte de diminution de leurs autres ressources.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Médias, livre et industries culturelles Mission 9 -->
 
 S’agissant du livre et de la lecture, la politique de l’État a pour objectif fondamental de soutenir le développement et la diversité de la création littéraire et de promouvoir la diffusion la plus large possible du livre et des pratiques de lecture. La régulation de l’économie du livre et les interventions en faveur du secteur ont ainsi pour ambition de préserver la diversité et la qualité de la création en maintenant les équilibres vertueux qui prévalent entre les différents acteurs de la filière, une attention renforcée étant portée au réseau des librairies indépendantes. Le développement de la lecture sur tout le territoire et en faveur de tous les publics, notamment les plus jeunes et dans les territoires insuffisamment couverts, est également l’une des priorités du ministère de la culture et de la communication, de même que l’adaptation de la Bibliothèque nationale de France (BnF) à un environnement en mutation et la valorisation du patrimoine des bibliothèques territoriales, qui constituent des enjeux de long terme. Enfin, l’accompagnement des projets de développement numérique, portés aussi bien par les acteurs de la création (éditeurs) et de la diffusion (libraires) que par les institutions patrimoniales, reste un des axes forts de la politique ministérielle en faveur du livre et de ses usages.
 
@@ -157,7 +153,6 @@ Avec la suppression progressive, achevée en 2016, de la dotation sur crédits b
 1Engagée en 2012, la réforme du financement de l’audiovisuel public, visant à rendre ce financement totalement indépendant du budget général. a été achevée en 2016 grâce à l’affectation à France Télévisions d’une part de la taxe sur les services fournis par les opérateurs de communications électroniques (TOCE). Comme en 2016, l’audiovisuel public sera donc exclusivement financé, en 2017, par le compte de concours financiers « Avances à l’audiovisuel public », alimenté uniquement par des taxes affectées. Cette évolution traduit la volonté du Gouvernement d’assurer la stabilité de la ressource publique allouée au secteur et de renforcer l’indépendance des sociétés de l’audiovisuel public, complétant ainsi la réforme de 2013 relative au mode de nomination de ses dirigeants.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Médias, livre et industries culturelles Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 - les crédits dédiés à la Compagnie internationale de radio et télévision (CIRT), anciennement inscrits à l'action 4 du programme 334 « Livre et industries culturelles », qui font désormais l’objet de l’action 7 du programme 180.
 
@@ -178,7 +173,6 @@ En 2016, a également été créé un fonds pérenne de soutien aux médias d’
 Pour ce qui concerne la politique en faveur du livre et de la lecture, la priorité a été accordée à la lecture publique. En effet, si la lecture publique relève d’abord de la compétence et donc de la responsabilité des collectivités territoriales, le ministère continue à encourager et accompagner leurs efforts en matière de développement de l’offre de lecture, de diversification des supports et de professionnalisation du réseau de lecture publique, en intégrant les objectifs prioritaires assignés en matière d'éducation artistique et culturelle. Après une augmentation d’un million d’euros en 2016, les crédits d’intervention au plan déconcentré seront encore renforcés en 2017 (+0,5 M€) pour financer de nouveaux contrats territoire-lecture au bénéfice des collectivités territoriales.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Médias, livre et industries culturelles Mission 11 -->
 
 Par ailleurs, les crédits du concours particulier « bibliothèques » de la dotation générale de décentralisation (DGD) sont mobilisés en faveur des projets non seulement d'investissements les plus significatifs mais aussi d'élargissement des horaires d'ouverture des bibliothèques territoriales, grâce à la réforme de ce concours en 2016. Ces crédits seront maintenus à 80,4 M€ en 2017. Si ces derniers sont inscrits au budget du ministère de l'Intérieur (programme 119), l'instruction des dossiers est conduite par les services déconcentrés du ministère de la culture et de la communication, en lien avec les préfectures.
 
@@ -201,7 +195,6 @@ Au niveau déconcentré, l'effort de structuration des réseaux des professionne
 Concernant plus largement l’ensemble des industries culturelles, l’évolution du contexte et les nouveaux usages numériques conduisent à la fois les acteurs de ces secteurs à adapter leurs modèles économiques et l’État à interroger les modalités de son intervention, avec pour objectifs essentiels de garantir le renouvellement et la diversité de la création et sa diffusion auprès des publics les plus larges, tout en préservant le pluralisme des acteurs et en protégeant l’exception culturelle. Dans le champ de la musique enregistrée, ces objectifs passent par une approche globale, conduisant le ministère à soutenir l’ensemble de la filière, depuis l’amont jusqu’à l’aval de la chaîne. Cette orientation se décline ainsi notamment par la mise en œuvre de l’aide à l’innovation et à la transition numérique du secteur de la musique enregistrée (qui apporte son aide aussi bien aux producteurs de musique indépendants, qu’aux distributeurs (physiques ou numériques), aux plateformes de musique en ligne ou aux intermédiaires techniques concourant à l’amélioration de l’offre légale), et par le soutien à des organismes d’intérêt général qui accompagnent le développement des producteurs de musique (en particulier le Bureau export de la musique et le Fonds pour la création musicale). La régulation de l’économie de la musique, où la transparence entre les différents acteurs et le meilleur partage de la valeur constituent des enjeux majeurs, est l’autre dimension principale de la politique de l’État sur ce secteur. L’Observatoire de l’économie de la musique du Centre national de la chanson, des variétés et du jazz (CNV) et le Médiateur de la musique, créés par la loi « Liberté de la création, architecture et patrimoine » du 7 juillet 2016, en sont deux des principaux vecteurs.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Médias, livre et industries culturelles Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -236,7 +229,6 @@ Il convient enfin de rappeler que pour les indicateurs de programme, sauf except
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2017 RÉCAPITULATION DES CRÉDITS Médias, livre et industries culturelles Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -261,7 +253,6 @@ Il convient enfin de rappeler que pour les indicateurs de programme, sauf except
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Médias, livre et industries culturelles Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -286,7 +277,6 @@ Il convient enfin de rappeler que pour les indicateurs de programme, sauf except
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2017 RÉCAPITULATION DES CRÉDITS Médias, livre et industries culturelles Mission 15 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -298,7 +288,6 @@ Il convient enfin de rappeler que pour les indicateurs de programme, sauf except
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Médias, livre et industries culturelles Mission ANALYSE DES COÛTS PLF 2017 -->
 
 ## ANALYSE DES COÛTS
 
@@ -315,7 +304,6 @@ Au PLF 2017, les crédits complets de la mission « Médias » représentent 613
 En effet, l’augmentation des crédits complets de la mission s’explique par le déversement des crédits de support regroupés exclusivement sur l’action 07 « Fonctions de soutien du ministère » du programme 224 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture » sur l’ensemble des actions des programmes rattachés au ministère de la culture et de la communication, soit 41,4 M€ déversés sur les programmes de la mission « Médias ». Les programmes de la mission « Médias » bénéficient également du déversement extérieur du programme 333 « Moyens mutualisés des administrations déconcentrées » (+0,7 M€).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2017 Médias, livre et industries culturelles ANALYSE DES COÛTS Mission 17 -->
 
 S’agissant du programme 180, il bénéficie désormais de déversements supplémentaires (+ 2 M€) par rapport au PLF 2016 du fait de l’agrandissement de son périmètre avec la création des actions 05, 06 et 07.
 
@@ -359,14 +347,12 @@ Il est à noter qu’il n’y a plus de déversements en provenance du programme
 Les programmes de la mission « Médias » ne sont pas contributeurs de déversements, mais sont uniquement bénéficiaires de déversements en provenance principalement des crédits de soutien de l’action 07 du programme 224 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture ». La méthodologie de calcul de ces déversements est détaillée dans la partie « commentaires méthodologiques » de la mission « Culture ».
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Médias, livre et industries culturelles Mission ANALYSE DES COÛTS PLF 2017 -->
 
 #### Les autres déversements perçus proviennent du programme 333 :
 
 Les crédits déversés du programme 333 « Moyens mutualisés des administrations déconcentrées » proviennent du Titre 3 de fonctionnement courant (dépenses de l’occupant), représentant les charges dites « de l’occupant »,ainsi que du Titre 2 relatif à la masse salariale représentée par les directeurs et directeurs adjoint des directions départementales interministérielles ainsi que celui des personnels de centrale travaillant au profit des services déconcentrés. Les crédits du programme 333 sont donc reversés sur les programmes sur lesquels émargent les DRAC, et ce, au prorata des effectifs d’administration déconcentrée du ministère.
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 180 -->
 
 # Presse et médias
 
@@ -384,7 +370,6 @@ Les crédits déversés du programme 333 « Moyens mutualisés des administratio
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse et médias Programme n° 180 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -411,7 +396,6 @@ En particulier, une réforme d’ensemble a été conduite sur les années 2013-
 En 2015 et 2016, l’effort de réforme a été prolongé et accentué, dans le sens d’un soutien accru au pluralisme de la presse, à la fois pour défendre les titres existants qui y contribuent, et pour appuyer la création de nouvelles publications et de nouveaux sites de presse en ligne d’information.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Presse et médias Programme n° 180 21 -->
 
 Afin d’élargir le soutien au pluralisme, l’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires (en 2015) puis l’aide à la presse hebdomadaire régionale (en 2016) ont été étendues aux titres de périodicité plus longue. Une enveloppe additionnelle d’un montant de 4 millions d’euros a été mobilisée en loi de finances pour 2016, et sera confirmée et renforcée dans le projet de loi de finances pour 2017, afin d’accompagner ces évolutions. Les crédits consacrés aux aides au pluralisme auront ainsi progressé de 40 % depuis 2015, effort inédit, à la hauteur de l’enjeu.
 
@@ -428,7 +412,6 @@ Figurent également au sein du programme 180 « Presse et médias » les crédit
 Enfin, un ensemble de dépenses fiscales concourent également au soutien de la presse. Les publications de presse sont assujetties au taux particulier de TVA de 2,1 % en métropole (1,05 % en Guadeloupe, en Martinique et à la Réunion). Ce dispositif fiscal a représenté une dépense de l’ordre de 160 M€ en 2014 et 2015, par rapport au taux réduit de 5,5 %. La loi n° 2014-237 du 27 février 2014 est venue étendre à compter du 1er février 2014 ce dispositif aux services de presse en ligne. Cette mesure est nécessaire pour rétablir la neutralité fiscale entre les différents supports de la presse. La France continue, comme l’ensemble de la presse et plusieurs partenaires européens dont l’Allemagne, de plaider pour une harmonisation à la baisse du taux sur les services de presse en ligne dans la directive européenne TVA. La Commission européenne vient d’ailleurs de lancer, le 25 juillet 2016, une consultation relative au taux de TVA réduit sur les publications fournies par voie électronique.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse et médias Programme n° 180 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 Complémentaires de la presse écrite et des autres médias professionnels, les médias de proximité (publications, sites de presse en ligne, webtélés, webradios…) non professionnels, citoyens et participatifs, contribuent de manière croissante à la vitalité du débat démocratique, en donnant la parole aux habitants des territoires, urbains et ruraux, et en favorisant son partage dans l’espace public. Dynamiques mais précaires, souvent nouveaux et de petite taille, ils agissent notamment à destination des jeunes, dans les quartiers prioritaires de la politique de la ville ou encore dans les zones rurales à revitaliser : ils  apportent ainsi une contribution essentielle au lien social sur les territoires, et participent en outre à la valorisation et au changement d’image de ceux-ci. Enfin, ils permettent à un large public de se familiariser avec la pratique journalistique, participant ainsi de l’objectif d’éducation aux médias. Pour toutes ces raisons, le ministère de la culture et de la communication a décidé d’engager une politique volontariste et durable en faveur des médias de proximité qui œuvrent sur les territoires et ne sont pas couverts par les dispositifs de soutien traditionnels, à destination de la presse en particulier (ces derniers étant conçus pour des titres édités à titre professionnel). Dans le prolongement d’un appel à projets conduit avec succès en 2015, a ainsi été décidée la mise en place d’un dispositif pérenne de soutien aux médias de proximité, financé en 2016 sur les crédits du programme 334 « Livre et industries culturelles » à hauteur de 1,5 M€. Institué par le décret du 26 avril 2016, et désormais rattaché au programme 180 « Presse et médias », le fonds de soutien aux médias d’information sociale de proximité verra sa dotation portée à 1,58 M€ en 2017.
 
@@ -467,7 +450,6 @@ Le programme 180 « Presse et médias » intègre enfin, à compter de 2017, les
 ### INDICATEUR 5.1 Part moyenne des ressources des radios locales associatives au sein de leur chiffre d'affaires, hors fonds de soutien à l'expression radiophonique locale
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -500,7 +482,6 @@ Le premier indicateur rend compte de l’accomplissement par l’Agence de ses m
 Le deuxième indicateur est un indicateur de gestion mesurant la croissance des charges d’exploitation du groupe AFP, afin de s’assurer de leur correcte maîtrise.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 1.1 Développement de produits et de marchés à fort potentiel de croissance
 
@@ -552,7 +533,6 @@ Sources des données : AFP
 A ce stade de l’exercice, la croissance prévisionnelle des charges d’exploitation en 2016 est inférieure au taux d’évolution moyen annuel retenu dans le contrat d’objectifs et de moyens de l’Agence pour la période 2014-2018 (1%). D’importants efforts de gestion ont été engagés pour y parvenir, ils seront poursuivis en 2017.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 25 -->
 
 ### OBJECTIF N° 2
 
@@ -591,7 +571,6 @@ Quant à la fréquentation des sites en ligne d’actualité et d’information 
 Source des données : Tableaux de suivi des éditeurs, validée par leur organisme professionnel : l’Alliance pour les chiffres de la presse et des médias (ACPM, issu de la fusion de l’Office de justification de la diffusion -OJD- et de AudiPresse).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -624,7 +603,6 @@ Sont considérés comme d’information politique et générale les services de 
 Source des données : Commission paritaire des publications et agences de presse (CPPAP).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 27 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -657,7 +635,6 @@ Dans un contexte budgétaire contraint, la recherche de l’efficacité et du me
 L’indicateur 3.1 mesure l’effet de levier des principales aides aux projets que sont : d’une part, les aides à la mutation et à la modernisation industrielle de la presse imprimée et les aides aux innovations technologiques de la presse en ligne, accordées dans le cadre du fonds stratégique pour le développement de la presse – FSDP (sous-indicateur 3.1.1) ; d’autre part, l’aide à la modernisation des diffuseurs de presse (sous-indicateur 3.1.2).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 L’indicateur 3.2 mesure la part des aides attribuées chaque année aux titres d’information politique et générale, rapportée à l’ensemble des aides. Faisant l’objet d’une adaptation constante pour donner une vue exacte de la politique de soutien à la presse, l’indicateur distingue aujourd’hui les aides directes (sous-indicateur 3.2.1) et les aides indirectes que constituent le taux « super-réduit » de TVA et le transport postal. Le sous-indicateur 3.2.3, introduit à l’occasion du PAP 2014, apporte une information sur l’aide la plus importante en volume, la compensation de réduction des tarifs postaux de la presse. Bien que l’intégralité des crédits concernés ait été transférée pour sa gestion au programme 134 de la mission « Économie » depuis la LFI 2014, le sous-indicateur est maintenu sur le programme 180 « Presse » car il contribue à une vision globale des aides à la presse.
 
@@ -693,7 +670,6 @@ S’agissant de l’aide à la modernisation des diffuseurs de presse (sous-indi
 - d’autre part, le fonctionnement actuel de l’aide à la modernisation des diffuseurs de presse, qui permet de postuler plusieurs fois à une subvention pour la modernisation du matériel informatique (à raison d’une demande par période de quatre années), alors que la subvention au titre de la modernisation de l’espace de vente n’est pas renouvelable. Ainsi la part d’aide versée au titre de la modernisation informatique, qui représente un investissement moindre que le renouvellement de l’espace de vente, augmente année après année, ce qui a donc tendance a faire baisser l’investissement total, et par conséquent l’effet de levier.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 29 -->
 
 ### INDICATEUR 3.2 Part de l'aide publique globale accordée à la presse d'information politique et générale
 
@@ -746,7 +722,6 @@ Les prévisions et la cible sont établies sur la base de régressions linéaire
 Source des données : Tableaux de suivi des éditeurs pour les données relatives au portage et déclarations sur l’honneur de l’OJD (ACPM depuis fin 2015) ; La Poste : données relatives à la distribution de la presse par voie postale (données OJD).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -773,7 +748,6 @@ L’indicateur 4.1 « Contribution des subventions sélectives à l’expression
 - le second sous-indicateur correspond au montant total de subventions sélectives rapporté au budget annuel du FSER.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 31 -->
 
 ### INDICATEUR 4.1 Contribution des subventions sélectives à l'expression radiophonique locale
 
@@ -809,7 +783,6 @@ Depuis la mise en place de la subvention sélective en 2007 et jusqu’en 2014 i
 La part du budget du FSER consacrée aux subventions sélectives doit être significative, traduisant ainsi le caractère incitatif du dispositif, mais doit en tout état de cause rester limitée relativement aux autres subventions, sauf à remettre en cause le principe de soutien automatique aux radios posé par l’article 80 de la loi du 30 septembre 1986. En pratique, le montant consacré aux subventions sélectives correspond au solde des crédits disponibles une fois l’ensemble des aides automatiques accordées. Ainsi, en 2015, l’augmentation du montant des aides automatiques versées par rapport à 2014 (s’agissant notamment des subventions d’exploitations et des subventions d’équipements) a eu pour effet mécanique de réduire la part des subventions sélectives à 14,2 % (contre 15,3 % en 2014).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Dans ce contexte, et malgré la hausse significative des moyens du FSER prévue dans le PLF 2017 (la dotation étant portée à 30,8 M€, soit une augmentation de plus de 5 % par rapport à 2016), la cible de 20 % des crédits consacrés à la subvention sélective, qui est maintenue pour 2017, reste ambitieuse. En effet, l’augmentation du nombre de radios associatives autorisées par le Conseil supérieur de l’audiovisuel et la hausse régulière du montant global des aides automatiques attribuées, ont pour effet de réduire symétriquement la part mobilisable pour les subventions sélectives, ce qui pousse mécaniquement à la baisse le sous-indicateur « Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique ».à critères constants d’attribution de la subvention automatique.
 
@@ -842,7 +815,6 @@ Source des données : DGMIC.
 Depuis plusieurs années, la part moyenne des ressources propres des radios associatives tend à se stabiliser autour de 60 % : les documents budgétaires fournis par les radios traduisent en effet leurs difficultés à diversifier davantage leurs sources de financement et reflètent en outre une tendance à la diminution de certaines ressources, notamment les subventions publiques autres que celles provenant du FSER. Dans ce contexte, la prévision d’un maintien de l’indicateur à son niveau actuel, avec une cible fixée à 60 % à l’horizon 2017, constitue une projection à la fois raisonnable et volontariste.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -875,7 +847,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -906,7 +877,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 35 -->
 
 <!-- tableau id=p035-t237 pages=35 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -923,7 +893,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### DÉPENSES FISCALES2
 
@@ -949,7 +918,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 37 -->
 
 <!-- tableau id=p037-t147 pages=37 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -962,7 +930,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -992,7 +959,6 @@ Le périmètre du programme 180, désormais intitulé « Presse et médias », e
 - l’action 7 « Compagnie internationale de radio et télévision (CIRT) » (ancienne action 4 du programme 334 « Livre et industries culturelles »).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 39 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1030,7 +996,6 @@ S’agissant des aides à la presse, l’écart entre la consommation d’AE et 
 Le montant des CP 2017 demandés sur AE antérieures à 2017 (15,87 M€) correspond aux crédits estimés nécessaires en 2017 pour couvrir des engagements antérieurs relatifs aux ex-fonds d’aide à la modernisation de la presse et d’aide aux services de presse en ligne avant 2012, ainsi qu’aux trois ex-sections du FSDP jusqu’en 2013 et au fonds stratégique unifié à partir de 2014.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p040-t152 pages=40 -->
 - **Titre** : Les estimations de CP pour 2018, 2019 et au-delà de 2019 sur les engagements non couverts au 31 décembre 2016 se ventilent de la façon suivante :
@@ -1046,7 +1011,6 @@ Le solde des AE 2017 non couverts par des paiements au 31 décembre 2017, estim�
 La différence importante observée entre les « Engagements sur années antérieures non couverts par des paiements au 31/12/2015 » du RAP 2015 (60 664 758 €) et l’« Évaluation des engagements non couverts par des paiements au 31/12/2016 » du PAP 2017 (38 459 259 €) s’explique par le travail important de « nettoyage », initié en 2015 et poursuivi en 2016, qui a permis d’identifier, parmi les restes à payer du programme, les engagements antérieurs à 2016 qui ne donneront plus lieu à des paiements et qui ont donc fait l’objet de retraits d’engagement avant d’être clôturés.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1078,7 +1042,6 @@ Le montant total présenté dans le projet de loi de finances initiale pour 2017
 La dotation de l’Agence est ainsi réévaluée de 5 000 000 € en PLF 2017 par rapport à la LFI 2016, afin d’accompagner l’Agence dans la mise en œuvre de son contrat d’objectifs et de moyens, levier de sa modernisation et de la consolidation de son rang d’agence mondiale. Cette hausse s’explique par la situation économique difficile de l’Agence, dans le contexte de la crise du secteur des médias, ainsi que par les besoins de régularisation de certaines situations fiscales et sociales dans les bureaux de l’Agence à l’étranger. La dotation s’éloigne donc de la trajectoire du COM, qui prévoyait pour 2017 une compensation des MIG de 106 220 859 €.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p042-t156 pages=42 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1128,7 +1091,6 @@ Les « aides au pluralisme » comprennent :
 - l’aide au pluralisme de la presse périodique régionale et locale, mentionnée ci-dessus.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 43 -->
 
 Outre les subventions versées dans ce cadre, les quotidiens éligibles à l’un ou l’autre de ces dispositifs bénéficient également d’une bonification additionnelle de leurs tarifs postaux.
 
@@ -1158,7 +1120,6 @@ Par ailleurs, le décret n° 2016-1161 du 26 août 2016 crée un fonds de soutie
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p044-t114 pages=44 -->
 | Action 2 " Aides à la presse " | AE | CP |
@@ -1204,7 +1165,6 @@ Le montant total de la dotation pour financer le fonds d’aide au portage de la
 En complément de l’aide au portage, le souhait de renforcer le soutien au développement de ce mode de distribution s’est traduit par l’adoption, en loi de finances rectificative du 20 avril 2009, d’un dispositif d’appui à l’activité des vendeurs-colporteurs (VCP) et porteurs de presse. La mesure conduit à compenser à la Sécurité sociale l’exonération de charges patronales sur les rémunérations des VCP et porteurs, ce qui permet de mettre fin aux situations de « travail au noir » et d’accompagner la montée en charge du portage.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 45 -->
 
 Les bénéficiaires sont les VCP ou porteurs de presse effectuant sur la voie publique ou par portage à domicile la vente de publications quotidiennes et assimilées, au sens de l’article 39 bis du code général des impôts, ainsi que d’hebdomadaires d’information politique et générale depuis 2014. L’exonération est applicable aux employeurs pour les porteurs de presse payante et pour les porteurs de presse gratuite, au titre de leur rémunération effective relative à l’activité de portage de presse.
 
@@ -1239,7 +1199,6 @@ L’aide attribuée au titre de la 1èe section du fonds bénéficie aux quotidi
 L’aide attribuée au titre de la 2e section bénéficie aux quotidiens qui ne sont pas éligibles à la 1ère section et qui répondent tout de même à un certain nombre de conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de publicité dans leurs recettes totales. La répartition entre les titres éligibles découle de la diffusion de chaque titre. L’aide accordée ne peut dépasser 25 % des recettes totales du titre, hors subventions publiques. En 2015, l’aide allouée au titre de la 2e section a bénéficié à une publication (comme en 2014, contre trois en 2013). En 2016 et 2017, une seule publication, concernée par l’ancien dispositif, devrait également bénéficier de l’aide octroyée au titre de cette section.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Une 3e section de l’aide a été créée en 2012. Celle-ci est réservée aux quotidiens qui étaient éligibles à la 1re section lors des trois années précédant l’année d’attribution de l’aide, mais dont les recettes publicitaires dépassent désormais 25 % de leurs recettes totales. Comme en 2014 et 2015, aucune publication ne devrait bénéficier de cette section en 2016 ni en 2017.
 
@@ -1271,7 +1230,6 @@ L’aide attribuée au titre de la 1re section du fonds bénéficie aux quotidie
 Le nombre de bénéficiaires devrait rester stable en 2017 par rapport à 2016, soit 16 bénéficiaires. Le montant moyen de l’aide serait alors de 87 500 €.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 47 -->
 
 <!-- tableau id=p047-t114 pages=47 -->
 |  | Nombre de bénéficiaires (prévisions 2017) | Aide versée (prévisions 2017) | Montant moyen de l’aide (prévisions 2017) |
@@ -1305,7 +1263,6 @@ Pour les deux premières sections, le nombre de bénéficiaires prévus et le mo
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SOUS-ACTION 03 : AIDES À LA MODERNISATION (58,86 M€)
 
@@ -1336,7 +1293,6 @@ La 1re section, dotée de 18 M€ en 2017, correspond à l’aide à la distribu
 La 2e section de l’aide à la distribution de la presse, qui sera dotée de 0,85 M€ en 2017, correspond à l’aide à la distribution de la presse française à l’étranger (il s’agit de l’ancienne section 1 du décret du 26 novembre 2004).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 49 -->
 
 Elle a pour objet d’encourager la réduction du coût de transport à l’étranger des titres diffusés par vente au numéro. Afin de renforcer son impact, cette section est prioritairement ciblée sur des zones géographiques déterminées par le directeur général des médias et des industries culturelles (en 2016, Afrique subsaharienne, Europe hors UE et Maghreb). Depuis 2008, les crédits destinés à cet objectif sont ciblés sur la seule presse d’information politique et générale.
 
@@ -1367,7 +1323,6 @@ La création du fonds stratégique pour le développement de la presse (FSDP) pa
 De 2012 à 2014, le fonds stratégique était divisé en trois sections : la 1re section pour les opérations de mutation et de modernisation industrielles (imprimeries, systèmes rédactionnels), la 2e section pour les projets numériques, la 3e section pour les projets de développement de nouveaux lectorats (jeunes, diffusion à l’étranger...). La gestion du FSDP a néanmoins été rénovée, simplifiée et unifiée en 2014. Le décret n° 2014-659 du 23 juin 2014 portant réforme des aides à la presse précise les nouvelles modalités de fonctionnement du fonds stratégique et les principes d’attribution des aides. Les trois sections qui constituaient le fonds ont été fusionnées. Les aides à la modernisation des imprimeries qui conduiraient à des surcapacités sont supprimées.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 L’ensemble des dossiers d’aide antérieurs issus soit de l’ancien fonds d’aide à la modernisation, soit de l’ancien fonds SPEL, soit du fonds stratégique avant sa réforme, continuent d’être suivis au FSDP.
 
@@ -1399,7 +1354,6 @@ ACTION N° 05 0,5 %
 Les médias de proximité, citoyens et participatifs, contribuent à la vigueur du débat démocratique en donnant la parole aux habitants des territoires, urbains et ruraux, et en favorisant son partage dans l’espace public. Dynamiques mais précaires, souvent nouveaux et de petite taille, ces magazines, webradios, webtélés, webzines, etc. agissent à destination des jeunes dans les quartiers prioritaires de la politique de la ville, ou encore dans les zones rurales à revitaliser. Ils apportent ainsi une contribution essentielle au lien social sur les territoires, et participent en outre à la valorisation et au changement d’image de ces territoires. Enfin, ils permettent à un large public de se familiariser avec la pratique journalistique, participant ainsi de l’objectif d’éducation aux médias.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 51 -->
 
 Pour toutes ces raisons, le ministère de la culture et de la communication a décidé d’engager une politique volontariste et durable en faveur des médias de proximité qui œuvrent sur les territoires et ne sont pas couverts par les dispositifs de soutien existants, à destination de la presse en particulier (ces derniers étant conçus pour des titres édités à titre professionnel).
 
@@ -1435,7 +1389,6 @@ ACTION N° 06 10,4 %
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 L’action « Soutien à l'expression radiophonique locale » couvre le financement de l’aide aux radios associatives, prévue à l’article 80 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication. Cette aide publique est versée dans le cadre du Fonds de soutien à l’expression radiophonique locale (FSER) dans le but de soutenir le secteur radiophonique local associatif, garant de l’expression du pluralisme et de la communication de proximité. Elle est attribuée aux radios locales associatives accomplissant une mission de communication sociale de proximité, lorsque leurs ressources publicitaires sont inférieures à 20 % de leur chiffre d’affaires total. Chaque année, près de 700 radios associatives bénéficient de l’aide du FSER (665 en 2015) qui représente en moyenne 40 % de leurs ressources.
 
@@ -1466,7 +1419,6 @@ Depuis le 28 février 2007, l’aide publique aux radios locales associatives es
 Le montant des frais de fonctionnement de la commission du FSER est fixé à titre prévisionnel à 0,4 % des crédits votés en LFI, soit 122 995 € pour 2017.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 53 -->
 
 Les frais de déplacement des membres de la commission qui délibèrent sur les demandes de subventions sélectives à l’action radiophonique instruites par les services de la direction générale des médias et des industries culturelles sont pris en charge par le FSER. Cette commission comprend onze membres, qui viennent siéger deux fois par mois, d’avril à février. Parmi eux, quatre représentants des radios associatives viennent de province ; leurs frais de déplacement et de séjour sont pris en charge, sur justificatif, selon le droit commun des remboursements de frais dans l’administration.
 
@@ -1503,7 +1455,6 @@ Au titre de l’année 2015, en application des  arrêtés de barèmes du 21 ao�
 Pour 2017, le montant des crédits alloués à l’action « Soutien à l’expression radiophonique locale » est porté à 30,8 M€, soit une augmentation de plus de 5 % par rapport à 2016. Cette hausse des moyens du FSER permettra de maintenir l’effort en faveur du soutien aux radios associatives, tout en faisant face à l’augmentation du nombre de demandes de subventions de fonctionnement constatée chaque année : 6 demandes nouvelles en 2016.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ACTION N° 07 0,6 %
 
@@ -1533,7 +1484,6 @@ Jusqu’en 2014, les crédits alloués à la CIRT étaient inscrits au programme
 Le niveau de dotation prévu en 2017 permet d’assurer la couverture des coûts salariaux des 14 journalistes français travaillant à Médi1.
 
 <!-- p. 55 -->
-<!-- entete-page: PROGRAMME 334 -->
 
 # Livre et industries culturelles
 
@@ -1552,7 +1502,6 @@ Le niveau de dotation prévu en 2017 permet d’assurer la couverture des coûts
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Livre et industries culturelles Programme n° 334 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1575,7 +1524,6 @@ De manière transversale, cette politique prend particulièrement en compte le d
 4Les deux actions nouvelles créées au sein de ce programme dans le cadre du PLF 2016, l’action 3 « Soutien aux médias de proximité » et l’action 4 « Compagnie internationale de radio et de télévisions (CIRT) », sont rattachées, à compter de 2017, au programme 180 désormais intitulé « Presse et médias ».
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Livre et industries culturelles Programme n° 334 57 -->
 
 Dans ce contexte, l’année 2017 sera principalement marquée par :
 
@@ -1606,7 +1554,6 @@ Dans le secteur des industries culturelles, l’intervention publique ne vise na
 Enfin, le contexte numérique conduit à faire évoluer les modalités de l’intervention publique, aussi bien en matière normative que de soutien et de régulation, en vue du maintien d’un équilibre économique propice à la diversité de la création.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Livre et industries culturelles Programme n° 334 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 Dans le secteur de la musique, la loi « Liberté de création, architecture et patrimoine » promulguée en 2016 aura ainsi notamment permis de définir les conditions de l’amélioration de la transparence des relations entre l’ensemble des parties prenantes à la chaîne de valeur (depuis la création jusqu’à la distribution), et les règles de nature à assurer une rémunération plus juste des artistes et à permettre une meilleure exposition de la musique à la radio. La mise en œuvre de ces objectifs primordiaux de politique publique sera en outre accompagnée par les mesures de conciliation du médiateur de la musique, créé par la loi. De même, l’observatoire de l’économie de la musique créé au sein du Centre national des variétés, de la chanson et du jazz (CNV)  permettra d’atteindre une meilleure connaissance des marchés – en particulier des relations entre ses différents intervenants.
 
@@ -1633,7 +1580,6 @@ Enfin, la lutte contre le piratage sera poursuivie, avec la consolidation des mo
 ### INDICATEUR 2.2 Part de marché des librairies indépendantes
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 59 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1672,7 +1618,6 @@ Sources de données : 1ère  ligne : système d’information de la BnF. 2e lign
 La tendance lourde en matière de fréquentation, observée dans la plupart des bibliothèques au monde, semble plutôt un tassement, en raison notamment des nombreuses possibilités de recherche à distance (catalogues, bibliothèques numériques, services numériques aux lecteurs) désormais proposées par les grandes bibliothèques et qui modifient les pratiques, mais aussi de la multiplication des formes de loisir culturel. Des facteurs plus conjoncturels, tels que l’impact des attentats de 2015 et 2016 et des mesures de sécurité prises en conséquence dans l’ensemble des établissements culturels recevant du public, ou plus spécifiquement l’impact des travaux de rénovation en cours à la Bibliothèque nationale de France (BnF) et à la Bibliothèque publique d’information (Bpi), viennent ponctuellement aggraver ce contexte général, pouvant justifier des prévisions pour 2016 et 2017 parfois en net retrait par rapport aux cibles initialement fixées.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Concernant la BnF, les prévisions 2016 et 2017 prennent en compte : d’une part, la reprise de la fréquentation des salles de lecture en 2015 et début 2016, liée à la plus grande attractivité de l’offre proposée et aux mesures de diversification des publics mises en œuvre à l’occasion du déploiement du projet Haut de jardin ; d’autre part, la réouverture de la zone 1 rénovée de Richelieu fin 2016, après une période de fermeture d’un trimestre. Le renforcement des mesures de contrôle d’accès dans le cadre du plan Vigipirate pourrait toutefois contribuer à limiter à court terme l’attractivité de la bibliothèque et les perspectives de fréquentation dans les prochains mois. Après plusieurs années de baisse, la fréquentation des salles de lecture a progressé, particulièrement pour les salles d’étude du Haut de jardin – auxquelles s’ajoutent, mais non comptabilisée dans l’indicateur des salles de lecture, l’utilisation des stations de travail et de lutrin hors salles, déployées lors de la rénovation des espaces (estimation 2016 : 66 000). La fréquentation des salles de recherche s’est presque stabilisée en 2015, à l’exception de Richelieu, en période de travaux. Malgré des bons résultats globaux de début d’année, entamés par des fermetures exceptionnelles liées à la crue, la fréquentation 2016 devrait rester au niveau 2015. Les effets de la dynamique de fréquentation, la poursuite des efforts de modernisation (déploiement du wifi) seront atténués par la fermeture de Richelieu, plus longue que prévue, pendant le dernier trimestre 2016. En 2017, la réouverture de la zone 1 de Richelieu avec une nouvelle offre de services (salles de lecture rénovées, informatisation des demandes de communication des documents, etc.) et, plus généralement, la poursuite d’une politique volontariste de développement des publics permettent d’escompter une reprise de la progression de fréquentation.
 
@@ -1692,7 +1637,6 @@ S’agissant des bibliothèques municipales, l’évolution des résultats enreg
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 61 -->
 
 Précisions méthodologiques
 
@@ -1715,7 +1659,6 @@ La diversité, la vitalité, l’exigence et la plus large diffusion possible de
 - d’autre part, compte tenu du rôle largement reconnu de la librairie indépendante dans la viabilité économique des projets éditoriaux les plus novateurs, une surveillance étroite de sa part de marché est nécessaire au pilotage des politiques publiques du secteur ; si l'évolution des pratiques d'achat des Français et le développement du numérique pouvaient laisser augurer une fragilisation de cette part de marché, les initiatives récentes du gouvernement visant à restaurer les équilibres concurrentiels au sein du secteur de la vente au détail de livres ainsi que l'effort de modernisation entamé conduisent à anticiper une stabilisation de l'indicateur.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 2.1 Renouvellement de la création éditoriale
 
@@ -1757,7 +1700,6 @@ Précisions méthodologiques
 Circuit librairies (grandes librairies et librairies spécialisées) du baromètre TNS Sofres sur les achats de livres, hors ventes dans les points de vente du 2e et 3e niveau (circuit « maisons de la presse, librairies-papeteries, kiosques, gares, aéroports ») et hors vente en ligne. Les autres circuits distingués par l’enquête sont : les grandes surfaces culturelles ; les grandes surfaces non spécialisées (yc Espaces culturels Leclerc), les ventes par internet (tous réseaux confondus), les ventes directes (VPC, club et courtage) et un circuit « autres » (soldeurs, écoles, marchés, salons, jardineries etc.) Sources des données : Baromètre Achats de livres TNS-Sofres, enquête sur panel représentatif de 3 000 individus de 15 ans et plus, interrogé trimestriellement  par voie postale sur le cumul de leurs achats de livres.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 63 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1774,7 +1716,6 @@ Depuis le 1er janvier 2016, le champ d’intervention du fonds d’avance à cou
 Les mesures d’ordre législatif ont consisté en l’adoption d’une loi (loi n° 2014-779 du 8 juillet 2014) visant à encadrer les conditions de vente à distance des livres en interdisant les pratiques du rabais de 5 % et la gratuité des frais de port dans le cadre de la vente en ligne, en la création d’une instance de médiation chargée de gérer les litiges susceptibles de survenir entre les libraires et les éditeurs et en la nomination d’agents publics habilités à constater les infractions aux lois relatives au prix du livre (lois de 1981 et de 2011).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1801,7 +1742,6 @@ Les mesures d’ordre législatif ont consisté en l’adoption d’une loi (loi
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 65 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1830,7 +1770,6 @@ Les mesures d’ordre législatif ont consisté en l’adoption d’une loi (loi
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p066-t237 pages=66 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1853,7 +1792,6 @@ Les mesures d’ordre législatif ont consisté en l’adoption d’une loi (loi
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 67 -->
 
 ### DÉPENSES FISCALES5
 
@@ -1876,20 +1814,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 67 -->
 
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 [^6]: 6 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 69 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1922,7 +1856,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1965,7 +1898,6 @@ L'évaluation des engagements non couverts par des paiements au 31/12/2016, soit
 L’estimation des CP pour 2018, 2019 et au-delà de 2019 sur AE nouvelles en 2017 ou antérieures à 2017 se décompose comme suit :
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 71 -->
 
 <!-- tableau id=p071-t114 pages=71 -->
 | En € | Estimation des CP 2018 sur engagements non couverts au 31/12/2017 | Estimation des CP 2019 sur engagements non couverts au 31/12/2017 | Estimation du montant maximal des CP nécessaires après 2019 pour couvrir les engagements non couverts au 31/12/2017 |
@@ -1977,7 +1909,6 @@ L’estimation des CP pour 2018, 2019 et au-delà de 2019 sur AE nouvelles en 20
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2021,7 +1952,6 @@ Par ailleurs, la BnF a conclu depuis janvier 2013, via sa filiale BnF-Partenaria
 En ce qui concerne les collections d'État conservées dans les bibliothèques territoriales (plus de 30 millions de documents), l’action du ministère de la culture et de la communication est conçue depuis 2004 autour du Plan d’action pour le patrimoine écrit, qui propose un cadre stratégique et opérationnel aux collectivités territoriales et mobilise environ 5 M€ par an (crédits de coopération BnF compris), ainsi que le réseau d’une centaine de conservateurs d'État mis à disposition d’une cinquantaine de collectivités territoriales.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 73 -->
 
 En matière de lecture publique, le ministère soutient l’action des collectivités territoriales à travers les bibliothèques municipales (environ 7 000 établissements, 16 000 si on inclut les points lecture dans les zones rurales) et les bibliothèques départementales de prêt (97 établissements) mais également l'action de structures associatives œuvrant dans le domaine de la lecture. Il peut intervenir de façon directe auprès de ses établissements publics, comme la Bibliothèque publique d’information (Bpi).
 
@@ -2046,7 +1976,6 @@ L’État intervient avant tout par l’adaptation du cadre normatif national, l
 L’État intervient également par des actions de financement direct. Lorsqu'elles sont portées par l'administration centrale, ces interventions sont étroitement liées aux missions stratégiques et normatives de l’État (compensation des coûts du transport vers les DOM en application des dispositions de la loi du 10 août 1981 sur le prix unique du livre, versement aux sociétés d'auteurs de la rémunération au titre du prêt en bibliothèques). Par ailleurs, l'administration centrale mène à bien son action stratégique et prospective par la prise en charge d'études qui servent également à l'évaluation des politiques publiques menées dans le secteur. Les interventions des échelons déconcentrés visent quant à elles à soutenir, en coordination avec les dispositifs pouvant également être mis en œuvre par les collectivités locales (contrats de progrès), les acteurs économiques locaux dans une optique d'aménagement culturel du territoire.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 L'essentiel des interventions économiques en direction du secteur du livre sont portées par le Centre national du livre (Cnl) qui, à partir de ses ressources assises sur deux taxes affectées, redistribue chaque année aux acteurs du secteur près de 30 M€ sous forme de prêts ou de subventions dans le cadre de ses missions statutaires (encourager la création et la diffusion dans une perspective de diversité et de qualité). Dans le cadre du plan de soutien à la librairie présenté en 2013, les interventions de l'établissement en faveur des librairies ont été renforcées à compter de l’exercice budgétaire 2014 (+2 M€ par redéploiement des crédits du budget de l'établissement).
 
@@ -2096,7 +2025,6 @@ Total “ Livre et lecture ” 704 381 219 719 200 6 000 000 33 584 669 260 008 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 75 -->
 
 ### Dépenses de fonctionnement courant (704 381 € en AE et en CP)
 
@@ -2146,7 +2074,6 @@ La rénovation du site historique du quadrilatère Richelieu, dont les espaces s
 Le quadrilatère nécessite une rénovation totale, son état ne garantissant plus de façon satisfaisante la sécurité des personnes et des collections patrimoniales qui y sont conservées. Le programme des travaux, dont la maîtrise d’ouvrage a été confiée à l’opérateur du patrimoine et des projets immobiliers de la culture (OPPIC), permettra le renforcement de la sécurité ainsi que la restructuration interne du bâtiment.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Le projet de rénovation, dont le coût total actualisé est estimé à 232,4 M€ (intégrant le coût des études pour la restauration des façades, hors coût de déménagement et de premier équipement), fait l’objet d’un financement interministériel. La participation du ministère de la culture et de la communication, qui s'élève à 189,75 M€ au total, est financée sur le programme 334 à hauteur de 155,25 M€, et sur le programme 175 (pour la partie monuments historiques) à hauteur de 34,5 M€. Le ministère de l'enseignement supérieur et de la recherche contribue également pour 42,7 M€, au titre de la tutelle qu'il exerce sur l'ENC et de celle qu'il partage avec le MCC sur l'INHA.
 
@@ -2193,7 +2120,6 @@ Il s'agit en premier lieu de crédits destinés aux bibliothèques municipales o
 À cette action directement financée sur crédits centraux s'ajoutent les appels à projet coordonnés au niveau central et pour lesquels les crédits correspondants seront délégués au niveau déconcentré en cours d'année : c'est le cas en particulier de l'appel à projets organisé dans le cadre du Plan d'action pour le patrimoine écrit (PAPE), qui a été financé à hauteur de 129 K€ en 2016.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 77 -->
 
 2) Le soutien à la conservation et à la diffusion du patrimoine écrit (0,4 M€) :
 
@@ -2236,7 +2162,6 @@ Parmi les actions soutenues au titre du 3ème axe ci-dessus, deux font l’objet
 Le Centre national du livre (Cnl) soutient des manifestations littéraires de qualité à rayonnement national. Les DRAC ont, quant à elles, pour mission d'aider des rencontres ou manifestations littéraires de qualité dont le rayonnement territorial est avéré et qui, de préférence, sont organisées en synergie avec d’autres disciplines. Parmi ces manifestations très diverses, on citera par exemple les salons littéraires d'envergure régionale ou l'accueil d'écrivains en résidence dès lors que ce séjour s'accompagne d'actions de rencontres avec la population du bassin d'accueil (lecture, ateliers d'écriture).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 #### Centres et agences régionales pour le livre (2,7M€)
 
@@ -2269,7 +2194,6 @@ Ces crédits ont principalement vocation à :
 - soutenir l’organisation de manifestations littéraires de qualité à un niveau local, associant des acteurs de la filière (libraires et éditeurs), et qui contribuent à valoriser la création éditoriale et les auteurs en assurant la visibilité de la production des éditeurs, notamment des plus petits d’entre eux, pour lesquels ces salons constituent des lieux privilégiés pour la diffusion de leurs ouvrages.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 79 -->
 
 ACTION N° 02 6,1 %
 
@@ -2297,7 +2221,6 @@ Cette action finance également des dispositifs de soutien spécifiques au bén�
 Des crédits sont aussi destinés au soutien des disquaires indépendants, qui sont des intermédiaires capitaux entre les créateurs et le public, dans un secteur où les ventes physiques restent importantes. Ces actions financées sur les crédits du programme 334 sont par ailleurs complétées par un dispositif d'avances remboursables dont la gestion a été confiée à l'Institut pour le financement du cinéma et des industries culturelles (IFCIC) : le fonds d'avances aux industries musicales, doté de près de 20 M€.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 L’action 2 « Industries culturelles » finance par ailleurs l'action des DRAC en faveur de la diffusion des œuvres cinématographiques, principalement à travers le soutien à des festivals d'intérêt régional et des réseaux de salles, afin de faciliter l'accès à toutes les cinématographies à un public large.
 
@@ -2332,7 +2255,6 @@ Ces crédits contribuent à soutenir des manifestations (festivals et associatio
 Les crédits inscrits à l’action 2 du programme 334 pour la subvention de la Haute autorité pour la diffusion des œuvres constituent la totalité du budget de l’HADOPI. Ils permettent de financer les missions d’appui au développement de l’offre légale et de protection des œuvres contre le téléchargement illégal confiées par le législateur à la Haute autorité, dont le dispositif de réponse graduée par l’envoi de messages d’avertissement aux internautes, la mise en place de procédures de labellisation des offres légales et des moyens de sécurisation, l’observation des usages licites et illicites, ainsi que les frais de fonctionnement de l’autorité publique indépendante (masse salariale, dépenses courantes). En 2017, la subvention de l’HADOPI sera consolidée à hauteur de 9 M€ (+500 K€), afin de donner les moyens à la Haute autorité de prendre en charge l’indemnisation des Fournisseurs d’accès à Internet (FAI) au titre des surcoûts résultant du traitement des demandes d’identification d’internautes téléchargeant illégalement des œuvres protégées par le droit d’auteur, pour se conformer à la décision du Conseil d’État du 23 décembre 2015.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2017 Livre et industries culturelles OPÉRATEURS Programme n° 334 81 -->
 
 ## OPÉRATEURS
 
@@ -2368,7 +2290,6 @@ Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour 
 (1)  La réalisation 2015 reprend la présentation du RAP 2015. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p082-t162 pages=82 -->
 - **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
@@ -2405,7 +2326,6 @@ Outre les emplois rémunérés sur le budget des opérateurs, des emplois sont d
 Rappel du schéma d’emplois 2017 en ETP -1
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2017 Livre et industries culturelles OPÉRATEURS Programme n° 334 83 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2430,7 +2350,6 @@ Depuis 2011, les moyens attribués à la BnF sont intégralement inscrits à l�
 Le deuxième contrat de performance de la Bibliothèque nationale de France a été signé le 22 mai 2014 par la ministre de la culture et de la communication et le président de l’établissement. Il met l’accent sur les valeurs de confiance, de partage et d’innovation qui guident la BnF dans l’exercice de ses missions. Les trois grandes priorités stratégiques de la Bibliothèque pour la période 2014-2016 visent à garantir l’accès aux collections nationales, aujourd’hui et demain, à partager ses richesses et ses savoir-faire et à optimiser ses ressources au service de ses missions fondamentales. Le contrat portant sur la période 2017/2021 est en cours d'élaboration.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2017 -->
 
 ### Présentation du budget / justification au premier euro
 
@@ -2470,7 +2389,6 @@ Les principaux enjeux de l'année 2017 seront les suivants :
 - Poursuivre le chantier de rénovation du quadrilatère Richelieu : tout d'abord en assurant le succès de la réouverture au public de la zone 1, avec une nouvelle offre de services (salles de lecture rénovées, informatisation des demandes de communication des documents, etc.), puis en préparant efficacement le démarrage de la phase 2 des travaux (transfert des collections et des services).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2017 Livre et industries culturelles OPÉRATEURS Programme n° 334 85 -->
 
 <!-- tableau id=p085-t158 pages=85 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2510,7 +2428,6 @@ L’augmentation de la dotation en fonds propres permettra de répondre aux beso
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p086-t130 pages=86 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2564,7 +2481,6 @@ L’augmentation de la dotation en fonds propres permettra de répondre aux beso
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2017 Livre et industries culturelles OPÉRATEURS Programme n° 334 87 -->
 
 <!-- tableau id=p087-t148 pages=87 -->
 - **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
@@ -2629,7 +2545,6 @@ Le plafond d'emplois rémunérés sur le budget propre de la BnF est maintenu en
 Ces chiffres sont repris des RAP 2015. (2)  Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016. Ces chiffres sont repris des PAP 2016. (3)  Prévision du montant des crédits encaissés / consommés par l’opérateur en 2017 (entre le 01/01/2017 et le 31/12/2017).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2017 -->
 
 ### BPI - Bibliothèque publique d'information
 
@@ -2658,7 +2573,6 @@ La Bpi, en lien avec le Centre Pompidou et l'OPPIC, travaille actuellement à la
 Les dépenses de fonctionnement inscrites au budget initial de l’année 2016 s’élèvent à 6,55 M€ (hors charges non décaissables) dont 2,85 M€ pour les personnels rémunérés directement par l’établissement et 3,7 M€ pour le fonctionnement. L’établissement parvient en 2016 à dégager un résultat positif à hauteur de 49 K€. Les charges de personnel rémunérées par l’établissement représentent 43 % des dépenses totales inscrites au compte de résultat prévisionnel, hors charges non décaissables. Les recettes de fonctionnement de l’établissement sont essentiellement composées de la subvention de l’État, soit 96 % du montant total des recettes, hors recettes non encaissables. Les ressources propres (230 K€) proviennent principalement de recettes issues de la vente de tickets repas au personnel (170 K€). Les recettes d’investissement correspondent à la subvention d’investissement (0,346 M€). Les dépenses d’investissement courant s’élèvent à 1,53 M€ dont 920 K€ destinés au projet de rénovation. L’équilibre prévisionnel est atteint entre les emplois et les ressources par la mobilisation de la capacité d’autofinancement (265 K€).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2017 Livre et industries culturelles OPÉRATEURS Programme n° 334 89 -->
 
 <!-- tableau id=p089-t114 pages=89 -->
 | Indicateurs | BI 2016 |
@@ -2708,7 +2622,6 @@ L’ajustement à la hausse de la dotation en fonds propres permettra de débute
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p090-t130 pages=90 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2762,7 +2675,6 @@ L’ajustement à la hausse de la dotation en fonds propres permettra de débute
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2017 Livre et industries culturelles OPÉRATEURS Programme n° 334 91 -->
 
 <!-- tableau id=p091-t148 pages=91 -->
 - **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
@@ -2807,7 +2719,6 @@ Le plafond d'emplois rémunérés sur le budget propre dela Bpi est maintenu en 
 Le Centre national du livre (CNL) a pour mission de favoriser la création, l’édition, la promotion et la diffusion des livres de qualité à travers des actions de soutien aux divers acteurs de la chaîne du livre (auteurs, éditeurs, libraires, bibliothèques, manifestations littéraires). Il attribue des subventions et des prêts après avis de commissions spécialisées. Les interventions du CNL répondent à un objectif à la fois d’ordre culturel et économique : d’ordre culturel, par un soutien à la création littéraire et à la diffusion des œuvres auprès du public, et d’ordre économique, par un soutien à la prise de risque économique qui accompagne les choix, en matière de création et de diffusion culturelle la plus large, des partenaires de la chaîne du livre, et notamment les éditeurs et les libraires. Le CNL est aussi un lieu d’échanges entre professionnels du livre. Cette caractéristique lui confère une place particulière et originale dans l'organisation administrative : éditeurs, auteurs et traducteurs, bibliothécaires et libraires sont étroitement associés aux actions mises en œuvre par le CNL.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2017 -->
 
 ### Action de rattachement
 
@@ -2861,7 +2772,6 @@ Dans le cadre de la stratégie du contrat de performance 2015-2017, l’année 2
 - le bilan tiré des premières évaluations des dispositifs d’aide.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2017 Livre et industries culturelles OPÉRATEURS Programme n° 334 93 -->
 
 <!-- tableau id=p093-t158 pages=93 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2913,7 +2823,6 @@ Dans le cadre de la stratégie du contrat de performance 2015-2017, l’année 2
 En 2016, le Centre national du livre a bénéficié de 13 140 € d’aide publique au titre d’un contrat aidé et de 20 000 € qui ont été transférés à la librairie de la danse dans le cadre d’une convention.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p094-t130 pages=94 -->
 - **Titre** : Autorisations budgétaires (en milliers d’euros)
@@ -2966,7 +2875,6 @@ En 2016, le Centre national du livre a bénéficié de 13 140 € d’aide publi
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2017 Livre et industries culturelles OPÉRATEURS Programme n° 334 95 -->
 
 <!-- tableau id=p095-t148 pages=95 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3011,7 +2919,6 @@ La présidente du CNC, nommée par décret du Président de la République, diri
 En 2017, le CNC accompagnera la croissance des soutiens automatiques, dont le niveau est directement lié aux performances économiques des secteurs du cinéma et de l’audiovisuel. Ces soutiens viendront, en retour, financer les investissements futurs de la filiale (développement et mise en production de nouveaux projets de films ou d’œuvres audiovisuelles, travaux de construction ou de rénovation de salles de cinéma, etc.).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2017 -->
 
 De plus, plusieurs réformes entreront en vigueur en 2017 dans le but :
 
@@ -3057,7 +2964,6 @@ Enfin, à l’occasion du déménagement des services parisiens du CNC et de la 
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2017 Livre et industries culturelles OPÉRATEURS Programme n° 334 97 -->
 
 <!-- tableau id=p097-t130 pages=97 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3092,7 +2998,6 @@ Les crédits versés par l’État en gestion 2015 correspondent à des aides po
 Les autres ressources inscrites au tableau de financement (83,5 M€) correspondent à des remboursement d’avances consenties à des professionnels par le CNC. Ces remboursements permettent, pour partie, de financer les avances prévues au sein de la section investissement.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p098-t130 pages=98 -->
 - **Titre** : Autorisations budgétaires (en milliers d’euros)
@@ -3150,7 +3055,6 @@ Le solde budgétaire traduit le lien étroit entre le budget et le bilan du CNC,
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2017 Livre et industries culturelles OPÉRATEURS Programme n° 334 99 -->
 
 <!-- tableau id=p099-t148 pages=99 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

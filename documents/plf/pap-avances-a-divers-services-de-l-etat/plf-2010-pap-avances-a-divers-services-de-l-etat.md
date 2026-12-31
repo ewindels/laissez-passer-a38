@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -91,7 +90,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2010 Avances à divers services de l’État ou organismes gérant des services publics Mission 7 -->
 
 ### COMPTE DE CONCOURS FINANCIERS
 
@@ -114,7 +112,6 @@ Objet : Ce compte de concours financiers retrace :
 Il est débité du montant des avances accordées et crédité des remboursements obtenus.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à divers services de l’État ou organismes gérant des services publics Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2010 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -136,7 +133,6 @@ Il est débité du montant des avances accordées et crédité des remboursement
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2010 Avances à divers services de l’État ou organismes gérant des services publics ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -160,7 +156,6 @@ Ligne n° 01 : Le montant des recettes prévues pour 2010 correspond au rembours
 - d’une partie de la première et de la troisième avances consenties en 2009 au BACEA, à hauteur de 20 500 000 €.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à divers services de l’État ou organismes gérant des services publics Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -178,7 +173,6 @@ Ligne n° 01 : Le montant des recettes prévues pour 2010 correspond au rembours
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2010 Avances à divers services de l’État ou organismes gérant des services publics RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -198,7 +192,6 @@ Ligne n° 01 : Le montant des recettes prévues pour 2010 correspond au rembours
 # PROGRAMME 821
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2010 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 13 -->
 
 ### PROGRAMME 821
 
@@ -215,7 +208,6 @@ Ligne n° 01 : Le montant des recettes prévues pour 2010 correspond au rembours
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -236,7 +228,6 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 ### INDICATEUR 1.1 Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2010 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES agricole commune Programme n° 821 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -261,7 +252,6 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -284,7 +274,6 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2010 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES agricole commune Programme n° 821 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -297,7 +286,6 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -311,7 +299,6 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2010 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique PRÉSENTATION DU PROGRAMME ET DES ACTIONS agricole commune Programme n° 821 19 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -342,7 +329,6 @@ L'Agence France Trésor (AFT) est chargée de mettre en œuvre les avances déci
 ACTION n° 01 : Avances au titre du préfinancement des aides communautaires de la politique agricole commune
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -351,7 +337,6 @@ ACTION n° 01 : Avances au titre du préfinancement des aides communautaires de 
 La présentation du programme, à la page précédente, vaut pour l’unique action qui lui est attachée.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2010 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique OBJECTIFS ET INDICATEURS DE PERFORMANCE agricole commune Programme n° 821 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -378,7 +363,6 @@ La mise en œuvre du principe de neutralité budgétaire passe par l'application
 Un tel principe est conforme au bon usage des deniers publics. Il évite que les avances ne constituent un mécanisme de subvention à travers un financement à coût nul ou très faible et génèrent un coût financier supplémentaire pour l'État. Pour autant, l'application d'un tel taux implique, pour l'institution bénéficiaire, un coût presque systématiquement inférieur à celui qu'aurait représenté le recours à un financement autre, de type bancaire par exemple. L'avance permet donc de financer sans surcoût pour les deniers publics les urgences ou l'exigence de continuité qui s'imposent à l'action publique.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
@@ -397,7 +381,6 @@ L'article 24 de la LOLF prévoit que la dérogation à la règle de neutralité 
 Source des données : DGTPE.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2010 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique JUSTIFICATION AU PREMIER EURO agricole commune Programme n° 821 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -411,7 +394,6 @@ Source des données : DGTPE.
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p024-t170 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -446,7 +428,6 @@ non couverts par des paiements au 31/12/2008
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2010 Avances à l’Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique JUSTIFICATION AU PREMIER EURO agricole commune Programme n° 821 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -476,7 +457,6 @@ Selon les derniers éléments disponibles, le besoin de trésorerie pour les ava
 # PROGRAMME 823
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2010 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 27 -->
 
 ### PROGRAMME 823
 
@@ -493,7 +473,6 @@ Selon les derniers éléments disponibles, le besoin de trésorerie pour les ava
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -516,7 +495,6 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 ### INDICATEUR 1.2 Respect des conditions de durée des avances du Trésor
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2010 Avances à des organismes distincts de l’État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -541,7 +519,6 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -564,7 +541,6 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2010 Avances à des organismes distincts de l’État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -577,7 +553,6 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -591,7 +566,6 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2010 Avances à des organismes distincts de l’État et gérant des services publics PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 823 33 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -614,7 +588,6 @@ L'Agence France Trésor (AFT) est chargée de mettre en œuvre les avances déci
 ACTION n° 01 : Avances à des organismes distincts de l’État et gérant des services publics
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -623,7 +596,6 @@ ACTION n° 01 : Avances à des organismes distincts de l’État et gérant des 
 La présentation du programme, à la page précédente, vaut pour l’unique action qui lui est attachée.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2010 Avances à des organismes distincts de l’État et gérant des services publics OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 823 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -668,7 +640,6 @@ L'indicateur donne le nombre d’avances ayant donné lieu à :
 L'objectif reste celui du strict respect des règles de durée.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
@@ -702,7 +673,6 @@ Source des données : DGTPE.
 Précisions méthodologiques (a) : Bénéficiaires : l’ODEADOM pour un montant de 32,5 millions €  et l’INRAP pour un montant de 7,5 millions € ; (b) : Bénéficiaires : l’OFIMER et le CNASEA pour un montant de 69,6 millions € (article 9 de la loi de règlement du 2 août 2008) ; (c) : Bénéficiaire : l’ODEADOM pour un montant de 32,5 millions € ; (d) : Bénéficiaire : l’ODEADOM pour un montant de 32,5 millions € (projet de loi de règlement pour l’exercice 2008).
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2010 Avances à des organismes distincts de l’État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -716,7 +686,6 @@ Précisions méthodologiques (a) : Bénéficiaires : l’ODEADOM pour un montant
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances à des organismes distincts de l’État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p038-t126 pages=38 -->
 | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS |  |  |  |
@@ -740,7 +709,6 @@ Précisions méthodologiques (a) : Bénéficiaires : l’ODEADOM pour un montant
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2010 Avances à des organismes distincts de l’État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 39 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -772,7 +740,6 @@ Si aucun besoin n’est actuellement planifié pour l’année 2010, il est prop
 # PROGRAMME 824
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2010 Avances à des services de l’État Programme n° 824 41 -->
 
 ### PROGRAMME 824
 
@@ -789,7 +756,6 @@ Si aucun besoin n’est actuellement planifié pour l’année 2010, il est prop
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances à des services de l’État Programme n° 824 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -812,7 +778,6 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 ### INDICATEUR 1.2 Respect des conditions de durée des avances du Trésor
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 824 Avances à des services de l’État 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -839,7 +804,6 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances à des services de l’État Programme n° 824 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -864,7 +828,6 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 824 Avances à des services de l’État 45 -->
 
 <!-- tableau id=p045-t237 pages=45 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -877,7 +840,6 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances à des services de l’État Programme n° 824 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -891,7 +853,6 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 824 Avances à des services de l’État 47 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -908,7 +869,6 @@ L'Agence France Trésor (AFT) est chargée de mettre en œuvre les avances déci
 ACTION n° 01 : Avances au budget annexe « Contrôle et exploitation aériens »
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Avances à des services de l’État Programme n° 824 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -919,7 +879,6 @@ Les ressources du budget annexe « Contrôle et exploitation aériens » sont co
 Par décision du ministre, cette dernière ressource a été remplacée par un financement au moyen d’avances.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 824 Avances à des services de l’État 49 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -966,7 +925,6 @@ L'indicateur donne le nombre d’avances ayant donné lieu à :
 L'objectif reste celui du strict respect des règles de durée.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Avances à des services de l’État Programme n° 824 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ### INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
@@ -997,7 +955,6 @@ L'article 24 de la LOLF prévoit qu'un décret en Conseil d'État est nécessair
 Précisions méthodologiques (a) : Les avances successivement accordées permettent de rembourser une partie du capital et intérêt des avances passées. Source des données : DGTPE.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 824 Avances à des services de l’État 51 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1011,7 +968,6 @@ Précisions méthodologiques (a) : Les avances successivement accordées permett
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Avances à des services de l’État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p052-t173 pages=52 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1034,7 +990,6 @@ Précisions méthodologiques (a) : Les avances successivement accordées permett
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 824 Avances à des services de l’État 53 -->
 
 ### JUSTIFICATION PAR ACTION
 

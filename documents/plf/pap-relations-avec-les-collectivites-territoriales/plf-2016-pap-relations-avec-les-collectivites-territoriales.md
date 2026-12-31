@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -91,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Relations avec les collectivités territoriales
 
@@ -106,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -131,7 +128,6 @@ Le programme 119 « Concours financiers aux collectivités territoriales et à l
 Le programme 122 « Concours spécifiques et administration » regroupe des subventions spécifiques de l’État aux collectivités territoriales (subventions exceptionnelles, dotations destinées aux collectivités d’outre-mer, crédits destinés à la prévention de la délinquance).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Relations avec les collectivités territoriales Mission 9 -->
 
 ### ÉVOLUTION DES CRÉDITS
 
@@ -182,7 +178,6 @@ Cette péréquation peut être verticale (de l’échelon national vers l’éch
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 Précisions méthodologiques
 
@@ -219,14 +214,12 @@ L’introduction d’un sous-indicateur relatif à la péréquation horizontale 
 Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Relations avec les collectivités territoriales Mission 11 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 La fixation des valeurs cibles de la prévision 2016 et de la cible 2017 traduit l’objectif de poursuite de montée en puissance de la péréquation horizontale, avec la progression des montants du FPIC (360 M€ en 2013, 570 M€ en 2014, 780 M€ en 2015 et 1 Md€ prévu pour 2016).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -250,7 +243,6 @@ La fixation des valeurs cibles de la prévision 2016 et de la cible 2017 traduit
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2016 Relations avec les collectivités territoriales RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -270,7 +262,6 @@ La fixation des valeurs cibles de la prévision 2016 et de la cible 2017 traduit
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Relations avec les collectivités territoriales Mission ANALYSE DES COÛTS PLF 2016 -->
 
 ## ANALYSE DES COÛTS
 
@@ -281,7 +272,6 @@ La fixation des valeurs cibles de la prévision 2016 et de la cible 2017 traduit
 Au PLF 2016 les crédits complets de la mission Relations avec les collectivités territoriales sont de 2 971 M€, contre des crédits directs d’un montant de 2 962M€. Le programme 122 « Concours spécifiques et administration » bénéficie en effet d’un déversement en provenance de l’action 01 « État-major et services centraux » du programme 216 « Conduite et pilotage des politiques de l’intérieur » relevant de la mission « Administration générale et territoriale de l’État ». Il s’agit des crédits de titre 2 consacrés aux personnels de la direction générale des collectivités locales. Ainsi, le montant total des crédits du programme 122 « Concours spécifiques et administration », après déversement, s’établit à 259M€ en coût complet, contre un coût direct de 250 M€.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2016 Relations avec les collectivités territoriales ANALYSE DES COÛTS Mission 15 -->
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
@@ -319,7 +309,6 @@ Au PLF 2016 les crédits complets de la mission Relations avec les collectivité
 D’un point de vue méthodologique, les règles et conventions adoptées lors de la préparation du PAP 2016 de la mission « Relations avec les collectivités territoriales » se caractérisent par leur stabilité par rapport à l’exercice 2015.
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 119 -->
 
 # Concours financiers aux collectivités territoriales et à leurs groupements
 
@@ -337,7 +326,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -366,7 +354,6 @@ Les services dont les activités sont retracées par les actions de ce programme
 ### INDICATEUR 1.2 Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2016 Concours financiers aux collectivités territoriales et à leurs groupements OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -402,7 +389,6 @@ Explications sur la construction de l’indicateur :les relevés réalisés aupr
 Après une dégradation en 2013, l’indicateur se rapproche à nouveau progressivement de la prévision, à 55 % pour la prévision actualisée 2015 ainsi que pour 2016, illustrant la poursuite de l’effort de concentration des subventions.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### INDICATEUR 1.2 Délai séparant la décision de subvention de la fin de réalisation du projet
 
@@ -425,7 +411,6 @@ Explications sur la construction de l’indicateur : l’indicateur représente 
 Les prévisions 2015 et 2016, ainsi que la cible pour 2017 (délai inférieur à 24 mois) de cet indicateur, sont stables par rapport aux années précédentes.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2016 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -460,7 +445,6 @@ Les prévisions 2015 et 2016, ainsi que la cible pour 2017 (délai inférieur à
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -493,7 +477,6 @@ Les prévisions 2015 et 2016, ainsi que la cible pour 2017 (délai inférieur à
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2016 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -506,7 +489,6 @@ Les prévisions 2015 et 2016, ainsi que la cible pour 2017 (délai inférieur à
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### DÉPENSES FISCALES1
 
@@ -529,7 +511,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2016 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -548,7 +529,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -586,7 +566,6 @@ La majeure partie du programme 119 se compose de crédits faisant l’objet d’
 Trois dotations du programme 119, la dotation d’équipement des territoires ruraux (DETR) la dotation de soutien à l’investissement des communes et de leurs groupements, et la dotation politique de la ville (DPV), font l’objet d’une consommation différenciée en AE et en CP : les AE étant notifiées lors de l’octroi de la subvention, tandis que les crédits de paiement ne sont mandatés qu’au fur et à mesure de l’achèvement des travaux.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2016 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 27 -->
 
 <!-- tableau id=p027-t140 pages=27 -->
 - **Titre** : La couverture des engagements antérieurs et nouveaux en 2016 sera réalisée selon le rythme indiqué ci-dessous :
@@ -609,7 +588,6 @@ Trois dotations du programme 119, la dotation d’équipement des territoires ru
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -653,7 +631,6 @@ Cette dotation est répartie en deux enveloppes :
 - une première enveloppe de 500 M€ d’AE pour les communes et EPCI à fiscalité propre en vue de la réalisation de projets de rénovation thermique, de transition énergétique, de développement des énergies renouvelables, de mise aux normes des équipements publics, de développement d’infrastructures en faveur de la mobilité ou de construction de logements, de réalisation d’hébergements et d’équipements publics rendus nécessaires par l’accroissement du nombre d’habitants ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2016 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 29 -->
 
 - une seconde enveloppe de 300 M€ d’AE pour les communes de moins de 50 000 habitants en vue de la réalisation d’opérations d’investissement s’inscrivant dans le cadre d’un projet global de développement du territoire concerné.
 
@@ -680,7 +657,6 @@ La DPV comprend deux enveloppes :
 Enfin, conformément à l’article 75 de la loi de programmation pour le développement économique de l’outre-mer, les communes des quatre départements d’outre-mer qui comportent plus de 5 000 habitants, et qui font l’objet d’une convention pluriannuelle avec l’ANRU au 1er janvier de l’année précédant la répartition, sont elles aussi éligibles à cette dotation. La quote-part dont elles bénéficient, est calculée sur la base d’un ratio de population majoré de 33 %.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ACTION N° 02 3,7 %
 
@@ -732,7 +708,6 @@ Ainsi, pour les communes, les transferts de compétences ont été compensés da
 La DGD est stabilisée en valeur depuis 2009 (article 30 de la LFI 2012).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2016 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 31 -->
 
 ACTION N° 03 6,1 %
 
@@ -785,7 +760,6 @@ ACTION N° 04 7,4 %
 L’action n°04 « Dotation générale de décentralisation des départements » est issue de l’intégration de l’action 02 « Dotation générale de décentralisation » du programme 120  « Concours financiers aux départements » dans le programme 119, depuis 2015.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Elle regroupe l’allocation de dotation générale de décentralisation (DGD) attribuée aux départements afin d’assurer la compensation financière des charges qui leur sont transférées.
 
@@ -827,7 +801,6 @@ Elle comprend notamment :
 - la DGD versée au Syndicat des transports d’Île-de-France (STIF) en compensation du transfert des charges exposées au titre des transports scolaires en Île-de-France, par la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales (126,59 M€) et des transferts des services participant à l’exercice des compétences transférées au STIF par la loi du 13 août 2004 précitée, dont le montant définitif s’élève à 1,51 M€ ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2016 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 33 -->
 
 - la compensation aux régions des charges résultant du décret n° 2012-70 du 20 janvier 2012 relatif aux gares de voyageurs et autres infrastructures de services du réseau ferroviaire (62,64 M€) ;
 
@@ -869,7 +842,6 @@ Cette action regroupe les crédits de la dotation générale de décentralisatio
 Ce concours vise à financer le transfert de l’organisation et du financement des transports scolaires aux collectivités ayant la qualité d’autorité organisatrice des transports urbains. En effet, la loi n° 83-663 du 22 juillet 1983 a prévu que la responsabilité de l'organisation et du fonctionnement des transports scolaires est exercée par les départements et à l'intérieur des périmètres des transports urbains, par les autorités compétentes pour l'organisation des transports urbains (communes, groupements de communes et syndicats mixtes).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### DGD - Le concours particulier en faveur des ports maritimes (51,9 M€ en AE = CP)
 
@@ -896,7 +868,6 @@ Après plusieurs réformes, le concours particulier de la DGD relatif aux biblio
 Ce concours a été créé en 2012 afin de compenser le transfert des voies d’eau (en vertu de l’article 32 de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales et des articles L.3113-1 à L.3113-4 du code général de la propriété des personnes publiques) et des services ou parties de services en charge des portions du domaine public fluvial transférées aux communes et à leurs groupements, qui ne peuvent se voir compenser ces charges sous forme de fractions de fiscalité (TICPE) à l’instar des régions ou des départements. La création de ce concours a été rendue possible par l’article 81 de la loi de finances rectificative pour 2011.
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 122 -->
 
 # Concours spécifiques et administration
 
@@ -914,7 +885,6 @@ Ce concours a été créé en 2012 afin de compenser le transfert des voies d’
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours spécifiques et administration Programme n° 122 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -941,7 +911,6 @@ Par ailleurs, le ministère de l’Intérieur tend à améliorer sa réactivité
 ### INDICATEUR 1.1 Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Concours spécifiques et administration Programme n° 122 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -974,7 +943,6 @@ Il est à noter que la définition de l’indicateur a été affinée à partir 
 L'objectif de six mois, qui a été fixé par le secrétariat général du Gouvernement, est calculé depuis 2012 à partir des délais de parution des seuls décrets d'application des lois. Cet indicateur a connu une forte amélioration depuis 2012 (13,95 mois en 2012 et 8,5 mois en 2013), ce qui a permis d’atteindre l’objectif de six mois en 2014 ; il est reconduit pour 2016.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1005,7 +973,6 @@ L'objectif de six mois, qui a été fixé par le secrétariat général du Gouve
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Concours spécifiques et administration Programme n° 122 39 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1032,7 +999,6 @@ L'objectif de six mois, qui a été fixé par le secrétariat général du Gouve
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p040-t237 pages=40 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1052,7 +1018,6 @@ L'objectif de six mois, qui a été fixé par le secrétariat général du Gouve
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1069,7 +1034,6 @@ L'objectif de six mois, qui a été fixé par le secrétariat général du Gouve
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1103,7 +1067,6 @@ L'objectif de six mois, qui a été fixé par le secrétariat général du Gouve
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 43 -->
 
 Les crédits du programme se composent :
 
@@ -1133,7 +1096,6 @@ Cette couverture pluriannuelle porte, pour une part significative, sur les subve
 - les AE ouvertes pour la dotation de solidarité en faveur de l’équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques ou géologiques ne représentent qu’une provision ; les événements climatiques étant par essence impossibles à anticiper.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1175,7 +1137,6 @@ Depuis 2009, le programme 122 comporte une subvention exceptionnelle au profit d
 Le montant des autorisations d’engagement et des crédits de paiement ouverts en loi de finances initiale a été de 5 M€ en 2009, puis de 10 M€ de 2010 à 2013.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 45 -->
 
 En 2016, aucun crédit nouveau n’est ouvert au titre de cette subvention. Pour financer les communes impactées par les dissolutions et transferts d’unités intervenus de 2011 à 2015 et ceux programmés pour l’année 2016, des redéploiements internes de crédits seront effectués.
 
@@ -1217,7 +1178,6 @@ Les crédits de l’action « Administration des relations avec les collectivit�
 \2. La DGCL assure le fonctionnement des organismes nationaux relatifs aux collectivités territoriales. Trois instances sont concernées pour un montant de 105 000 € : le conseil supérieur de la fonction publique territoriale, le conseil national de la formation des élus locaux et le conseil national des opérations funéraires. Ce budget sert essentiellement à rembourser les frais de mission des membres des commissions.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Enfin pour assurer le fonctionnement du comité des finances locales (CFL) et du Conseil national d’évaluation des normes (CNEN), un préciput, prélevé sur la dotation globale de fonctionnement (DGF), sera rattaché par voie de fonds de concours à l’action 2 du programme 122, pour un montant de 90 000 € en 2016.
 
@@ -1259,7 +1219,6 @@ L’article 180 de la loi organique n° 99-209 du 19 mars 1999 prévoit que l’
 À compter de 2010, en application de l'article 55 de la loi organique n° 99-209 du 19 mars 1999 relative à la Nouvelle-Calédonie dans sa rédaction issue de l'article 7 de la loi organique n° 2009-969 du 3 août 2009, cette dotation évolue chaque année comme la somme du taux prévisionnel d’évolution de la moyenne annuelle de l'indice des prix à la consommation (hors tabac) de l’année de versement et de la moitié du taux d'évolution du PIB en volume de l'année en cours, sous réserve que celui-ci soit positif, soit pour 2016 +1,5 %.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 47 -->
 
 En outre, par exception, et conformément à l’article 55-1 de la loi organique précitée, le droit à compensation des charges d’investissement dans les lycées évolue chaque année dans la même proportion que la variation de la moyenne sur 4 trimestres de l’indice du coût de la construction en Nouvelle-Calédonie. Pour 2016, le taux d’indexation de cette part de la DGC est de -0,09 %. En 2016, la DGC a vocation à être abondée par de nouvelles mesures de compensation résultant de la poursuite des transferts.
 
@@ -1295,12 +1254,10 @@ ACTION N° 05 26,6 %
 La loi du 5 mars 2007 a créé le Fonds interministériel de prévention de la délinquance (FIPD) « destiné à financer la réalisation d'actions dans le cadre des plans de prévention de la délinquance et dans le cadre de la contractualisation mise en œuvre entre l’État et les collectivités territoriales en matière de politique de la ville ». À compter de 2016, le FIPD est rebudgétisé sur le programme avec la disparition de l’Agence nationale pour la cohésion sociale et l’égalité des chances (ACSé) qui le gère actuellement.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Le Fonds comprend deux volets distincts : le financement de la vidéoprotection et celui des autres actions de prévention. Le Comité interministériel de prévention de la délinquance est chargé de fixer les orientations et de coordonner l’utilisation des crédits de ce fonds, notamment leur répartition nationale. En 2015, le FIPD a bénéficié d'un abondement de 20 M€ pour renforcer la lutte contre le terrorisme et en particulier pour financer des actions de prévention de la radicalisation.
 
 <!-- p. 49 -->
-<!-- entete-page: ANNEXE 1 -->
 
 # Objectifs et indicateurs de résultats des prélèvements sur recettes
 
@@ -1309,7 +1266,6 @@ Le Fonds comprend deux volets distincts : le financement de la vidéoprotection 
 ### OBJECTIFS ET INDICATEURS DE RÉSULTATS DES PRÉLÈVEMENTS SUR RECETTES
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE
 
@@ -1326,7 +1282,6 @@ La loi de finances initiale pour 2014 a poursuivi ce processus en mettant en pla
 En 2016, cette dynamique de développement de la péréquation assise sur les ressources des collectivités locales va se poursuivre, avec l’augmentation des ressources du FPIC de 780 M€ à 1 Md€.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2016 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 51 -->
 
 ## CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES, AUX DÉPARTEMENTS ET AUX RÉGIONS
 
@@ -1372,7 +1327,6 @@ La prévision pour 2016 reste stable et correspond à la cible fixée pour 2017 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2016 -->
 
 Précisions méthodologiques
 
@@ -1412,7 +1366,6 @@ Précisions méthodologiques
 L’indicateur traduit l’effort spécifique fourni en faveur de la redistribution à chaque niveau de collectivités. Les dotations de péréquation étant les plus efficaces pour réduire les inégalités, l'augmentation de leur poids relatif se traduit par un renforcement structurel de la portée péréquatrice des dotations. Par exemple, le premier sous-indicateur traduit l’effort spécifique fourni en faveur de la redistribution au niveau des communes. Ces dotations se révèlent particulièrement efficaces en termes d’intensité péréquatrice : un euro de dotations péréquatrices réduit deux fois plus les inégalités qu’un euro de dotations compensatrices (dotation forfaitaire notamment). A l’inverse, la capacité correctrice de la dotation forfaitaire décroît au fil des années sous l’effet de l’intégration de certaines compensations fiscales (et notamment de la compensation de la suppression de la part salaires de la taxe professionnelle). Il s’agit donc de mesurer par le biais de ce sous-indicateur le renforcement structurel, au sein de l’ensemble de la dotation globale de fonctionnement (DGF), des leviers les plus efficaces pour répondre à l’objectif constitutionnel de développement de la péréquation.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2016 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 53 -->
 
 Explications sur la construction de l’indicateur :
 
@@ -1457,7 +1410,6 @@ Source des données : cet indicateur est renseigné annuellement par la DGCL.
 La fixation des valeurs cibles de la prévision 2016 et de la cible 2017 traduit l’objectif de poursuite de montée en puissance de la péréquation horizontale, avec la progression des montants du FPIC (360 M€ en 2013, 570 M€ en 2014, 780 M€ en 2015 et 1 Md€ prévu pour 2016).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2016 -->
 
 ### OBJECTIF N° 3 Renforcer et achever la couverture du territoire par l’intercommunalité
 
@@ -1492,7 +1444,6 @@ Source des données : cet indicateur est renseigné annuellement par la DGCL.
 La prévision 2016 et de la cible 2017 est en ligne avec le calendrier d’achèvement de la carte de l’intercommunalité, qui laissera toutefois subsister des communes isolées, dans certains cas particuliers.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2016 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 55 -->
 
 ### INDICATEUR 3.2 Niveau du CIF (communautés d’agglomération, communautés de communes à fiscalité professionnelle unique et à fiscalité additionnelle)
 
@@ -1537,7 +1488,6 @@ Source des données : cet indicateur est renseigné annuellement par la DGCL.
 Les prévisions tiennent compte des niveaux de réalisation 2013 et 2014, dont la progression a été importante.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2016 -->
 
 ## CONCOURS SPÉCIFIQUES : LE FONDS DE SOLIDARITÉ EN FAVEUR DES COLLECTIVITÉS TERRITORIALES TOUCHÉES PAR DES CATASTROPHES NATURELLES
 
@@ -1566,7 +1516,6 @@ Explications sur la construction de l’indicateur :rapport du nombre de mois po
 La prévision 2016 tient compte d’une plus grande efficacité attendue de la nouvelle procédure d’indemnisation, qui a été réformée dans le cadre du décret du 18 juin 2015.
 
 <!-- p. 57 -->
-<!-- entete-page: ANNEXE 2 -->
 
 # Concours financiers de l'État aux collectivités territoriales
 
@@ -1575,7 +1524,6 @@ La prévision 2016 tient compte d’une plus grande efficacité attendue de la n
 ### CONCOURS FINANCIERS DE L'ÉTAT AUX COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Concours financiers de l'État aux collectivités territoriales Annexe 2 PLF 2016 -->
 
 Avertissement
 
@@ -1625,4 +1573,3 @@ Le présent tableau retrace les concours de l’État aux collectivités territo
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2016 Concours financiers de l'État aux collectivités territoriales Annexe 2 59 -->

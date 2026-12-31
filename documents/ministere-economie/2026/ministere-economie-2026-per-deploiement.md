@@ -26,7 +26,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: Chiffres de déploiement du plan d’épargne retraite (arrêtés au 30 juin 2026) -->
 
 Données détaillées
 

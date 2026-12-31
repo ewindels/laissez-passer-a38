@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -117,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Engagements financiers de l'État
 
@@ -132,7 +130,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Engagements financiers de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -155,7 +152,6 @@ Le programme 338 « Augmentation de capital de la Banque européenne d’investi
 Le Programme 344 « Fonds de soutien relatif aux prêt et contrats financiers structurés à risque » permet la désensibilisation des emprunts jugés toxiques que possèdent les collectivités locales, et d’évacuer ainsi les risques pesant sur ces contrats en les renégociant. Cette aide financière aux collectivités locales et à leurs établissements vise à apporter une solution à moindre coût pour ces dernières dans le cadre de l’assainissement de leur dette.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Engagements financiers de l'État Mission 9 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -190,7 +186,6 @@ Le Programme 344 « Fonds de soutien relatif aux prêt et contrats financiers st
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Engagements financiers de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2016 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -236,7 +231,6 @@ Le Programme 344 « Fonds de soutien relatif aux prêt et contrats financiers st
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS Engagements financiers de l'État Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -280,7 +274,6 @@ Le Programme 344 « Fonds de soutien relatif aux prêt et contrats financiers st
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Engagements financiers de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -324,7 +317,6 @@ Le Programme 344 « Fonds de soutien relatif aux prêt et contrats financiers st
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Engagements financiers de l'État Mission 13 -->
 
 ## ANALYSE DES COÛTS
 
@@ -341,7 +333,6 @@ Les dépenses complètes sont comparées aux crédits prévisionnels complets de
 ### COMPARAISON PAR ACTION DES DÉPENSES DIRECTES ET DES DÉPENSES COMPLÈTES
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Engagements financiers de l'État Mission ANALYSE DES COÛTS PLR 2016 -->
 
 ### SYNTHÈSE DES RÉSULTATS
 
@@ -358,7 +349,6 @@ Au RAP 2016, les programmes 114 et 145 ne font plus l’objet d’une comptabili
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Engagements financiers de l'État Mission 15 -->
 
 ### ANALYSE DES ÉCARTS ENTRE DÉPENSES COMPLÈTES ET CRÉDITS LFI COMPLETS
 
@@ -406,7 +396,6 @@ Au RAP 2016, les dépenses complètes des programmes de la mission « Engagement
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Engagements financiers de l'État Mission ANALYSE DES COÛTS PLR 2016 -->
 
 ### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -449,7 +438,6 @@ Le programme 117 retrace les opérations budgétaires relevant du service des in
 En 2016, comme en 2015, l’écart entre les coûts directs et les dépenses directes est principalement lié à la variation de la provision pour primes des plans d’épargne logement. Une reprise de provision a ainsi été constatée pour 110 M€ au 31 décembre 2016, contre 149 M€ l’exercice précédent. Annuellement, la variation de la provision pour primes des plans d’épargne logement est liée à la réglementation applicable et au comportement des épargnants. La provision s’établit à 1 504 M€ au 31 décembre 2016.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Engagements financiers de l'État Mission 17 -->
 
 ### Programme 168 « Majoration de rentes »
 
@@ -468,7 +456,6 @@ Ce programme étant nouvellement introduit dans les travaux d’analyse des coû
 En 2016, l’écart entre les coûts directs et les dépenses directes est principalement lié à la variation de la provision pour transferts constituée au titre du Fonds de soutien relatif aux prêts et contrats financiers structurés à risque, qui a notamment vocation à aider certaines collectivités locales à se désengager d’emprunts dits « toxiques ». Une dotation nette a ainsi été constatée pour 1 987 M€ au 31 décembre 2016. La provision s’établit à 2 040 M€ au 31 décembre 2016.
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 117 -->
 
 # Charge de la dette et trésorerie de l'État (crédits évaluatifs)
 
@@ -484,7 +471,6 @@ En 2016, l’écart entre les coûts directs et les dépenses directes est princ
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -509,7 +495,6 @@ Le taux d’information préalable par les correspondants du Trésor de leurs fl
 [^1]: 1 Les nouveaux titres de référence créés depuis 2013 sur le moyen terme (maturités de 2 à 5 ans) le sont sous la forme d’OAT, et non plus de BTAN
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 Charge de la dette et trésorerie de l'État (crédits évaluatifs) RAPPORT ANNUEL DE PERFORMANCES Programme n° 117 21 -->
 
 ### CONTRÔLE INTERNE ET FONCTIONS SUPPORT
 
@@ -544,7 +529,6 @@ La notation du système de contrôle, réalisée par un auditeur externe, reste 
 ### INDICATEUR 5.2 Incidents d’exécution des opérations de dette et de trésorerie
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -586,7 +570,6 @@ L’AFT a pour objectif d’assurer la sécurité des opérations de financement
 (*) Aucun nouveau BTAN (Bon du Trésor à intérêts Annuels) n’a été créé depuis 2013, les titres de moyen terme étant désormais, comme les titres de long terme, dénommés OAT (Obligations Assimilables du Trésor). Le dernier BTAN existant sera remboursé le 25 juillet 2017
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 Charge de la dette et trésorerie de l'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 23 -->
 
 ### OBJECTIF N° 2
 
@@ -629,7 +612,6 @@ Commentaires techniques
 Source des données : Agence France Trésor Mode de calcul : Sont retenues dans le calcul les journées où l’AFT vise une trésorerie minimale (soit, en pratique, et pour des raisons de sécurité, une cible de 70-80 M€) ainsi que celles où elle décide de maintenir un niveau du compte plus élevé (cible de 540-560 M€), l’alternative du placement sur le marché étant contraire à l’intérêt du contribuable du fait de taux de marché inférieurs à la rémunération offerte sur le compte à la Banque de France jusqu’au seuil de 550 M€. Cet indicateur n’est pas significatif (mention n.s.) lorsque le nombre de journées où une cible a pu être définie est trop faible.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 3.2 Rémunération des placements de trésorerie
 
@@ -668,7 +650,6 @@ Commentaires techniques
 Source des données : DGFiP, Agence France Trésor Mode de calcul : L’indicateur est construit à partir des annonces d’opérations financières supérieures à un million d’euros des collectivités territoriales et des établissements publics réalisées par les comptables publics : à J-1 entre 15h et 18h, les comptables sont tenus d’envoyer à la Banque de France les ordres de virement d’un montant unitaire supérieur à 1 M€ qu’ils souhaitent voir exécutés le lendemain et la Banque de France envoie à l’AFT ces informations constitutives d’annonces. Ces informations sont ensuite comparées aux réalisations, ce qui permet d’en déduire un taux d’annonce, égal au rapport entre le volume des annonces et le volume des réalisations.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 Charge de la dette et trésorerie de l'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 25 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -719,7 +700,6 @@ Notation externe du contrôle interne Cette notation repose sur un regard extér
 - système de documentation et d’information.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Cette évaluation est retranscrite par une note allant de 1 à 4 :
 
@@ -758,7 +738,6 @@ La décrue des incidents observée sur les exercices précédents s’est accél
 On peut noter l’étiage qui semble avoir été atteint dans la rubrique « autres incidents » par les incidents informatiques partenaires (au nombre de 29 en 2016 comme en 2015). Cette rubrique représente à elle seule les 3/5 e de l’ensemble des incidents reportés en 2016.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -797,7 +776,6 @@ On peut noter l’étiage qui semble avoir été atteint dans la rubrique « aut
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -826,7 +804,6 @@ On peut noter l’étiage qui semble avoir été atteint dans la rubrique « aut
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 29 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -845,7 +822,6 @@ On peut noter l’étiage qui semble avoir été atteint dans la rubrique « aut
 (*) y.c. FDC et ADP
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -866,7 +842,6 @@ On peut noter l’étiage qui semble avoir été atteint dans la rubrique « aut
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -907,7 +882,6 @@ La dépense du programme 117 « Charge de la dette et trésorerie de l’État �
 Le besoin de financement a été inférieur de 4,3 Md€ à celui projeté en LFI, en raison notamment d’un déficit budgétaire moins élevé que prévu. La baisse des taux à moyen-long terme a occasionné, comme en 2015, la réception en trésorerie d’importantes primes à l’émission, lors des réémissions de titres créés avant la baisse des taux (voir explications complémentaires ci-dessous). Les autres ressources de trésorerie atteignent ainsi +19,7 Md€ en 2016. Ces ressources additionnelles ont permis de diminuer l’endettement à court terme, à hauteur de –18,7 Md€ d’une fin d’année à l’autre. Enfin, les fonds déposés au Trésor par les correspondants ont augmenté de 1,5 Md€ par rapport à fin 2015. En conséquence de ces variations, les disponibilités du Trésor en fin d’année ont diminué de 4,6 Md€, alors que la LFI retenait une baisse de 9,0 Md€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p032-t152 pages=32 -->
 | montants en milliards d’euros | Exécution 2014 | Exécution 2015 | 2016 LFI | 2016 LFR (1) | Exécution 2016 (2) |
@@ -951,7 +925,6 @@ En raison de la baisse tendancielle des taux d’intérêt au cours de ces derni
 Les primes et décotes sont enregistrées au bilan de l’État en comptabilité générale. Elles constituent des ressources ou besoins de trésorerie dans le tableau de financement de l’État.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 33 -->
 
 La charge de la dette en comptabilité budgétaire reflète uniquement les coupons faciaux versés (les primes et décotes à l’émission sont sans effet). En revanche, en comptabilité générale de l’État et en comptabilité maastrichtienne, les primes et décotes à l’émission sont amorties de façon étalée sur toute la durée de vie du titre. De la sorte, la charge financière effective dans ces deux référentiels comptables correspond au taux d’intérêt demandé par le marché au moment de l’émission des titres, quel que soit le coupon des titres effectivement versé.
 
@@ -976,7 +949,6 @@ Taux à l’émission des BTF à 3 mois (moyenne annuelle) 2005 2,06 % 2006 2,84
 source : Banque de France ; Agence France Trésor
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Taux à moyen et long terme. Les taux à moyen et long terme sont restés à un niveau historiquement bas tout au long de l’année 2016, sous l’effet notamment de la politique accommodante de la BCE. Ils ont touché un plancher au cours de l’été, le référendum sur la sortie du Royaume-Uni de l’Union Européenne provoquant une fuite vers la qualité favorable à la dette française. Les taux se sont progressivement redressés dans la seconde partie de 2016, notamment en fin d'année. Ceci est dû notamment à l'anticipation par les marchés de politiques globalement plus expansionnistes et inflationnistes aux États-Unis, mises en place par la nouvelle administration américaine, ainsi qu’à l’effet sur l’inflation de la remontée des prix du pétrole. Ainsi, le TEC10 (taux d’échéance constante à 10 ans), qui reflète le niveau quotidien du taux d’emprunt à 10 ans français, qui était descendu jusqu’à 0,11 % le 11 juillet, a évolué ensuite entre 0,2 % et 0,4 % jusqu’en octobre, puis aux alentours de 0,8 % en novembre et décembre. Au total, les conditions de financement ont été particulièrement avantageuses en 2016, avec un taux moyen de 0,37 % sur l’ensemble des émissions de moyen et long terme, après 0,63 % en 2015 et 1,31 % en 2014.
 
@@ -999,7 +971,6 @@ source : Insee ; Agence France Trésor
 source : Insee ; Agence France Trésor
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 35 -->
 
 <!-- tableau id=p035-t149 pages=35 -->
 - **Titre** : RÉTROSPECTIVE DE LA CHARGE DE LA DETTE
@@ -1039,7 +1010,6 @@ En ce qui concerne la charge de la dette, ces deux comptabilités aboutissent à
 Le calcul des déficits publics en comptabilité nationale retient pour la charge maastrichtienne de la dette le chiffrage établi conformément à la comptabilité générale.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le tableau suivant compare les résultats selon les deux approches, depuis 2013, sur le champ de la dette négociable au sens strict (OAT, BTAN et BTF), qui représente la majeure partie des crédits ouverts sur le programme. On y remarque l’impact de plus en plus sensible de l’étalement des primes et décotes à l’émission, qui contribue à alléger de 6,2 Md€ la charge maastrichtienne en 2016 (il était de 4,6 Md€ en 2015 et de 3,2 Md€ en 2014). Cet effet résulte de la baisse prolongée des taux, le stock de titres émis à un taux inférieur à leur taux facial s’accroissant progressivement.
 
@@ -1087,7 +1057,6 @@ Les crédits figurant au programme 117 « Charge de la dette et trésorerie de l
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 37 -->
 
 Les révisions ont porté essentiellement sur la dette négociable, pour tenir compte :
 
@@ -1110,7 +1079,6 @@ Du fait de la baisse des taux courts, la dépense nette résultant des placement
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p038-t161 pages=38 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1146,7 +1114,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 39 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1177,7 +1144,6 @@ Provision pour indexation du capital des titres indexés. La plupart des titres 
 BTF. Comme en 2015, les BTF ont produit à nouveau une recette budgétaire en 2016, du fait du maintien des taux courts en territoire négatif. Le taux à l’émission des BTF à 3 mois s’est élevé à -0,54 % en moyenne en 2016, après -0,19 % en 2015.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Au total, la charge de la dette négociable au sens strict (OAT, BTAN et BTF) a diminué de 0,8 Md€ entre 2015 et 2016. Cette évolution globale se décompose comme suit : – un effet volume défavorable (impact de +1,2 Md€), lié à l’augmentation de l’encours de dette à moyen et long terme ; – un effet taux et un effet inflation favorables (impacts respectifs de -1,4 Md€ et de -0,5 Md€ sur la charge) ; – un effet calendaire (variation du coût budgétaire net des opérations de l’année sur les titres à moyen et long terme) favorable de -0,1 Md€.
 
@@ -1215,7 +1181,6 @@ Autres charges. L’augmentation des frais et commissions de gestion de la dette
 En 2016 l’encours nominal de la dette négociable a progressé de 43,8 Md€, après +50,3 Md€ en 2015. La dette à moyen terme (OAT et BTAN) a augmenté de 62,5 Md€, mais l’encours de BTF a été diminué de 18,7 Md€.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2016 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 41 -->
 
 Depuis 2013 les titres à moyen terme créés (échéances à 2 ans et à 5 ans) le sont sous forme d’OAT, et non plus de BTAN. L’encours de ces derniers diminue donc mécaniquement, les amortissements de lignes arrivées à échéance l’emportant largement sur les quelques ré-abondements de lignes anciennes. Le dernier BTAN sera amorti en juillet 2017.
 
@@ -1244,7 +1209,6 @@ Hors investissements d’avenir, la charge de rémunération des correspondants 
 Enfin, la rémunération des fonds non consommables des investissements d’avenir est à son rythme de croisière depuis 2015.
 
 <!-- p. 43 -->
-<!-- entete-page: PROGRAMME 114 -->
 
 # Appels en garantie de l'État (crédits évaluatifs)
 
@@ -1260,7 +1224,6 @@ Enfin, la rémunération des fonds non consommables des investissements d’aven
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1285,7 +1248,6 @@ Plusieurs considérations ont guidé la définition du dispositif de performance
 - les garanties sont des instruments au service de politiques sectorielles variées qui dépendent pour la plupart d’autorités administratives différentes du responsable de ce programme. La performance d’une garantie doit donc être évaluée à la lumière de la politique sectorielle qui la sous-tend. L’objectif du responsable de programme est de définir les conditions de la garantie propres à maximiser son effet de levier tout en limitant le risque financier encouru par l’État. En effet, les garanties accordées par l’État sont des engagements hors bilan qui exposent l’État à un risque financier à un terme plus ou moins éloigné. Le niveau d’exposition de l’État doit ainsi rester cantonné dans des limites raisonnables qui dépendent de l’analyse des risques et des bénéfices propres à chaque dispositif.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 45 -->
 
 - par ailleurs, l’efficacité des garanties ne peut être appréciée que sur une durée limitée, dans la plupart des cas inférieure à la durée de la garantie, qui est généralement longue. Les objectifs d’efficacité socio-économique de ce programme se rapportent ainsi aux dispositifs toujours actifs et aux garanties nouvellement octroyées.
 
@@ -1314,7 +1276,6 @@ Le plan de soutien au secteur bancaire, mis en œuvre à l’automne 2008, repos
 - 0,1 Md€ au titre des recettes de dividendes, coupons et primes de rachat, nettes de toute charge, de la SPPE.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 2/ Le soutien apporté à Dexia.
 
@@ -1337,7 +1298,6 @@ Eurostat a décidé en mars 2013 d’enregistrer en dépense budgétaire la reca
 - L’article 108 de la loi n°2012-1509 du 29 décembre 2012 de finances pour 2013 a autorisé le ministre chargé de l’économie à octroyer la garantie de l’État aux créances intragroupes et aux émissions du Crédit immobilier de France (CIF), à hauteur respectivement de 12 Md€ et 16 Md€. Les modalités de la garantie accordée par l’État au CIF ont fait l’objet d’une autorisation définitive de la Commission européenne en date du 27 novembre 2013. Au 31 décembre 2016, l’encours de la garantie octroyée par l’État au CIF s’établissait à 11,6 Md€, dont 2,1 Md€ de garantie interne et 9,5 Md€ de garantie externe. Conformément au plan de résolution notifié à la Commission européenne, le CIF a entamé le processus de fusion de ses entités opérationnelles et de centralisation de sa gestion. Sa solvabilité est restée supérieure à 12 % fin 2016, ce qui a permis, en l’absence de dégradation de la situation de solvabilité future anticipée par l’Autorité de contrôle prudentiel et de résolution, le versement de la totalité de la rémunération de la garantie. Le cumul de rémunération de la garantie perçue entre février 2013 et décembre 2016 est de 556 M€.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 47 -->
 
 - l’article 85 de la loi du 29 décembre 2012 de finances rectificative pour 2012 a autorisé le ministre chargé de l’économie à octroyer la garantie de l’État aux émissions de Banque PSA Finance (filiale bancaire du groupe Peugeot SA) réalisées entre le 1er janvier 2013 et le 31 décembre 2016 pour un encours maximal en principal de 7 Md€. Le 11 février 2013, la Commission européenne a autorisé, de manière temporaire, un plafond de garantie d’un montant de 1,2 Md€ pour une période de six mois, conformément à la réglementation communautaire en matière d'aides d’État. Après la notification par les autorités françaises d’un plan de restructuration du groupe, le 29 juillet 2013, la Commission européenne a autorisé la garantie de 7 Md€ sur 2013-2016. Au 31 décembre 2016, il ne demeurait plus d’encours de la garantie octroyée par l'État à PSA, et le dispositif de garantie a expiré au 31 décembre 2016.
 
@@ -1356,7 +1316,6 @@ Les ministres des finances européens ont décidé, lors du Conseil ECOFIN excep
 - un dispositif intergouvernemental, le Fonds européen de stabilité financière (FESF, société anonyme de droit luxembourgeois), fondé par un accord-cadre signé le 7 juin 2010 par les États membres de la zone euro (modifié par un avenant en date du 18 octobre 2011), destiné à apporter des financements aux États membres de la zone euro à hauteur de 440 Md€. Afin d’accomplir les missions prévues par l’accord-cadre, le FESF peut émettre des emprunts bénéficiant de garanties apportées par l’ensemble des États membres de la zone euro (à l’exception du Portugal, de l’Irlande, de la Grèce et de Chypre, qui bénéficient actuellement d’une clause de « step-out » du mécanisme de garantie, car ils ont fait l’objet d’un programme d’assistance financière). Le ministre chargé de l’économie a été autorisé à apporter la garantie de l’État à ce titre par l’article 3 de la loi de finances rectificative du 7 juin 2010, qui a été amendé par l’article 8 de la loi du 19 septembre 2011 de finances rectificative pour 2011 pour permettre à la France d’apporter sa garantie dans les conditions prévues dans l’avenant à l’accord-cadre. Cette garantie relève de l’action n°5 « Autres garanties » du présent programme ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 - un mécanisme communautaire géré par la Commission européenne pour le compte de l’ensemble des États membres de l’Union européenne, le Mécanisme européen de stabilité financière (MESF), qui permet à l’Union européenne de lever jusqu’à 60 Md€ (garantis par le budget communautaire) pour venir en aide à un État « faisant face à des difficultés liées à des événements exceptionnels échappant à son contrôle » (article 122.2 du TFUE).
 
@@ -1383,7 +1342,6 @@ Dans le cadre de la loi n° 2016-1918 du 29 décembre 2016 de finances rectifica
 - Articles 129 : aux emprunts contractés par la société de projet Nouvelle-Calédonie Énergie sous la forme soit de prêts auprès d'établissements de crédit et de sociétés de financement mentionnés à l'article L. 511-1 du code monétaire et financier ou d'établissements de crédit et autres organismes financiers ayant leur siège social dans un État qui n'est ni membre de l'Union européenne ni partie à l'accord sur l'Espace économique européen, soit d'émission de titres de créances. Ces emprunts sont affectés au financement des études et des travaux de construction et de mise en service d'une centrale électrique d'une puissance d'au moins 200 MW à Nouméa. Cette garantie est accordée dans la limite d'un montant total de 320 M€ en principal, pour une durée courant jusqu’au 31 décembre 2017 au plus tard. Elle est accordée à titre onéreux.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 49 -->
 
 Par ailleurs, l'article 127 de la loi n°2016-1917 du 29 décembre 2016 de finances pour 2017 a accordé la garantie de l'État aux couvertures de la garantie de change mises en place par la Coface avant le 31 décembre 2016 et transférées à Bpifrance Assurance Export.
 
@@ -1410,7 +1368,6 @@ OBJECTIF 4 Répondre aux besoins des entreprises en garanties du risque exportat
 ### INDICATEUR 4.1 Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1448,7 +1405,6 @@ L’indice moyen pondéré de risque-pays du portefeuille d’assurance-crédit 
 La dégradation de cet indice appliqué au stock et observée deux années de suite correspond notamment à la dégradation par l’OCDE de l’indice de risque financier de l’Afrique du Sud (déclassé de catégorie 3 en catégorie 4 en 2015) et du Brésil (déclassé de catégorie 3 en catégorie 4 en 2015 puis en catégorie 5 en 2016) et représentant respectivement un encours de 1,38 Md€ et 5,39 Md€ à fin 2016.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 51 -->
 
 ### Synthèse sur l’objectif
 
@@ -1496,7 +1452,6 @@ La « position nette réévaluée » du portefeuille de garanties de change au 3
 Le nombre d’entreprises ayant bénéficié de la garantie de change enregistre une baisse de dix unités par rapport à 2015. Le nombre de PME ayant eu recours à cet instrument est quasi-stable par rapport à 2015 (12 entreprises contre 13 l’année précédente). Bien que cette évolution reste peu significative eu égard au faible nombre d’entreprises concernées, la proportion de PME dans le nombre total d’entreprises ayant bénéficié de la garantie de change en 2016 passe de 19 à 21 %.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### Synthèse sur l’objectif
 
@@ -1549,7 +1504,6 @@ Le taux de retour en fin de période de garantie poursuit son augmentation et s�
 L’assurance-prospection permet d’encourager les PME à prospecter les marchés internationaux. Le nombre d’entreprises bénéficiaires de l’assurance prospection a légèrement décru en 2016 (-7 %) après avoir atteint un pic à 12 998 fin 2015. Cette stabilisation résulte des effets conjugués de la mise en place de l’assurance prospection premiers pas (A3P) en mars 2012 et, des réformes successives de l’assurance prospection qui ont permis d’améliorer et de maîtriser la procédure, sa distribution, sa gestion et sa trajectoire budgétaire. Ainsi, plus de 50 % des demandes sont aujourd’hui traitées en moins de 48 heures.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 53 -->
 
 ### OBJECTIF N° 4
 
@@ -1595,7 +1549,6 @@ S’agissant de la garantie des préfinancements, on observe une diminution de l
 Au regard des éléments présentés ci-dessus, l’objectif d’une réponse aux besoins des entreprises exportatrices en matière de garanties de cautions et de préfinancements dans le respect de l’intervention des acteurs du marché privé et sous contrainte d’une limitation de l’exposition de l’État aux entreprises les moins bien notées apparaît rempli.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1631,7 +1584,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 55 -->
 
 <!-- tableau id=p055-t256 pages=55 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -1663,7 +1615,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1695,7 +1646,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 57 -->
 
 <!-- tableau id=p057-t256 pages=57 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -1725,7 +1675,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p058-t237 pages=58 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1743,7 +1692,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 (*) y.c. FDC et ADP
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2016 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 59 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1790,7 +1738,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p060-t150 pages=60 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1805,7 +1752,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2016 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 61 -->
 
 <!-- tableau id=p061-t161 pages=61 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1841,7 +1787,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1881,7 +1826,6 @@ Les articles 120 et 121 de la loi n° 2005-1720 de finances rectificative pour 2
 L’article 20 de la loi n° 2009-431 du 20 avril 2009 de finances rectificative pour 2009 a accordé la garantie de l’État aux établissements de crédit sur les prêts qu’ils ont consentis aux opérateurs de la filière bois et destinés au financement des opérations d'achat, de mobilisation et de stockage des bois chablis issus des massifs forestiers des régions Aquitaine, Languedoc-Roussillon et Midi-Pyrénées touchés par la tempête des 24 et 25 janvier 2009. 177,8 M€ de prêts ont été accordés par les établissements de crédit et garantis par l’État. L’encours net de quotité garantie au 31 décembre 2016 est de 69 k€.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2016 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 63 -->
 
 <!-- tableau id=p063-t213 pages=63 -->
 - **Titre** : ACTION N° 02 Soutien au domaine social, logement, santé
@@ -1919,7 +1863,6 @@ Cette garantie des prêts à l'accession sociale et des prêts à taux zéro, pr
 En 2016, la SGFGAS a versé 23,36 M€ aux établissements de crédit au titre de l’indemnisation des sinistres (contre 16,04 M€ en 2015). La dépense budgétaire a été de 22,60 M€, supérieure au montant des crédits inscrits en loi de finances 2016 (16,90 M€) du fait de l’augmentation du nombre des demandes d’indemnisation. Le solde de trésorerie, d’un montant initial de 3,98 M€, grevé des indemnisations de sinistres et augmenté des sept abondements de l’État intervenus en 2016 pour un total de 22,60 M€ (cinq de 4 M€ en février, mars, juin, juillet, septembre, un versement de 1,8 M€ en novembre et le dernier de 0,8 M€ en décembre 2016), est à la fin de l’année 2016 de 3,22 M€.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le coût du dispositif en 2016 (23,36 M€) est en augmentation de 46 % par rapport à sa valeur en 2015 (16,04 M€). Cette forte augmentation s’explique par la conjonction de deux facteurs :
 
@@ -1961,7 +1904,6 @@ Les principaux motifs de déclenchement de la sinistralité au titre de 2016 res
 2Montant cumulé de sinistres pour une génération de prêts, divisé par le montant des prêts accordés pour cette génération.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2016 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 65 -->
 
 Les garanties concernant les fonds d’épargne n’ont donné lieu à aucun appel en garantie en 2016 La garantie de l’État a été accordée :
 
@@ -1994,7 +1936,6 @@ Afin de permettre à l’Unédic de procéder à des émissions obligataires, la
 [^3]: 3 Le même article prévoit une garantie des emprunts contractés en 2016 et 2017 par l’UESL auprès du fonds d’épargne, dans la limite d’un montant en principal de 200 M€, pour un projet d’investissement mis en œuvre par l’Association foncière logement (AFL).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La garantie accordée à l’Unedic s’élève à 25,3 Md€ en principal (auquel s’ajoutent les intérêts) au 31 décembre 2016, contre 21,8 Md€ au 31 décembre 2015, soit une hausse de 3,5 Md€ (+ 16 %). L’article 122 de la loi n°2016-1918 du 29 décembre 2016 a accordé la garantie de l’État pour les emprunts contractés par l’Unédic à hauteur de 5 Md€ en principal. Cette action porte également les dispositifs suivants :
 
@@ -2038,7 +1979,6 @@ Pour mémoire, l’appel de la garantie relative aux passifs environnementaux ac
 - en 2015, 4,7 M€.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2016 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 67 -->
 
 Les autres principaux dispositifs de garantie portés par cette action, qui n’ont donné lieu à aucun appel en garantie durant l’année 2016, sont les suivants :
 
@@ -2067,7 +2007,6 @@ L’article 108 de la loi n°2012-1509 de finances pour 2013 du 29 décembre 201
 L’encours garanti évolue constamment en fonction des besoins des entités internes et des émissions ou remboursements de titres par la Caisse centrale du Crédit immobilier de France. Au 31 décembre 2016, il atteignait 11,6 Md€ dont 2,1 Md€ de garantie interne et 9,5 Md€ de garantie externe.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p068-t175 pages=68 -->
 - **Titre** : ACTION N° 04 Développement international de l'économie française
@@ -2099,7 +2038,6 @@ L’assurance-crédit ne fait pas l’objet d’une dotation budgétaire. Cette 
 2) L’assurance prospection (sous-action 2) offre aux exportateurs un relais de trésorerie et une assurance contre l’échec de leurs actions de prospection à l’étranger. Seules sont éligibles à ce dispositif les entreprises dont le chiffre d’affaires est inférieur à 500 M€. Les budgets totaux garantis en 2016 au titre de cette procédure ont diminué de 17 % par rapport à 2015 pour atteindre 196 M€ contre 235 M€ en 2015. Le nombre d’entreprises bénéficiaires de la procédure est en léger déclin après une période d’augmentation constante : il atteint 12 112 entreprises au 31 décembre 2016 contre 12 998 fin 2015, et seulement 7 508 à la fin de l’année 2011. Cette stabilisation est due au ralentissement de la progression de l’assurance prospection premiers pas (« A3P »), procédure simplifiée destinée aux primo-exportateurs créée en 2012 qui compte 3 603 bénéficiaires au 31 décembre 2016 contre 4 702 bénéficiaires un an auparavant.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2016 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 69 -->
 
 L’exécution budgétaire 2016 de l’assurance-prospection qui vise à compenser les pertes réalisées en 2015 par la procédure est de 79,4 M€, en baisse par rapport à une exécution budgétaire 2015 de 111,2 M€. Ce résultat provient notamment des efforts de réforme engagés afin de faire face à la poursuite de l’augmentation du nombre de bénéficiaires, en majorité des PME, liée notamment à l’introduction début 2012 du produit forfaitaire A3P. Une augmentation parallèle des reversements des entreprises pourrait néanmoins être affectée par la conjoncture économique.
 
@@ -2118,7 +2056,6 @@ La garantie de taux d’intérêt ne nécessite pas de dotation budgétaire puis
 6) La garantie du risque exportateur (sous-action 6) recouvre deux types de garanties : la garantie des cautions et la garantie des préfinancements. En 2016, le montant d’enveloppes de cautions agréées s’est élevé à 415 M€ (contre 662 M€ en 2015), pour un nombre d’enveloppes accordées proche de celui de 2015 (280 contre 304 l’année précédente). Le montant d’enveloppes agréées pour la garantie des préfinancements a quant à lui augmenté en volume (137 M€ en 2016 contre 116 M€ en 2015) est allé de pair avec une augmentation du nombre d’enveloppes accordées (212 en 2016 contre 181 en 2015). L’encours sur ces deux procédures lancées en 2005 et 2006 atteint, au 31 décembre 2016, 1 368 M€ pour les cautions et 191 M€ pour les préfinancements.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La garantie du risque exportateur a été déficitaire de 10,5 M€ en exécution interne Coface 2015, imputée au budget 2016. Ce montant correspond principalement aux frais de gestion versés à Coface et à l’accroissement du déficit observé par rapport à l’exercice budgétaire 2015 (exécution Coface 2014) qui s’explique pour la garantie des cautions par la hausse du montant des dossiers indemnisés et pour la garantie des préfinancements par une baisse des récupérations sur dossiers indemnisés.
 
@@ -2160,14 +2097,12 @@ S’agissant des garanties apportées aux prêts de la BEI dans le cadre de son 
 Pour mémoire, le MSCA est un compte de la France géré par la BEI dans le cadre de l’accord sur les garanties pour les conventions de Lomé.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2016 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 71 -->
 
 Remarque : Un nouvel accord de partenariat entre l’UE et les pays Afrique Caraïbes Pacifique (ACP), dit Cotonou II, est entré en vigueur au 1er juillet 2008. Cet accord implique les 27 États-membres de l’UE et entraîne une modification du mécanisme de garantie accordée jusque-là par les États membres. Ce nouvel accord introduit un mécanisme de réserve (comptes MSCA), financé par une prime de risque facturée aux emprunteurs, qui sert de premier recours en cas d’impayés. Seuls les impayés résiduels restent à la charge des États-membres. En outre, les pénalités de retard ne sont plus facturées aux garants. Toutefois, ce mécanisme ne concernant que les engagements de la BEI intervenus à compter du 12 juin 2007, son impact favorable ne prendra pleinement effet, de façon progressive, qu’à moyen terme. Le montant des fonds de réserve s’élève à fin décembre 2016 à 197 M€ (en sommant les comptes MSCA et LLCA). La part française dans ces fonds est de 19,7 M€.
 
 Au 31 décembre 2016, les sinistres pris en charge sur cette facilité (d’un montant de 71,14 M€ ) sont intégralement absorbés par ce fonds de réserve.
 
 <!-- p. 73 -->
-<!-- entete-page: PROGRAMME 145 -->
 
 # Épargne
 
@@ -2183,7 +2118,6 @@ Au 31 décembre 2016, les sinistres pris en charge sur cette facilité (d’un m
 <!-- /sommaire -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Épargne Programme n° 145 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2210,7 +2144,6 @@ Enfin, à travers les dépenses fiscales qui lui sont rattachées, le programme 
 4Depuis la loi n°2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique dite « loi Sapin 2 », ce livret s’intitule désormais livret de développement durable et solidaire (LDDS)
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Programme n° 145 Épargne 75 -->
 
 diversifiée, avec une part significative d’investissements finançant les entreprises (en actions et en obligations). L’année 2016 se caractérise par une stabilité de la part des versements sur des unités de compte, qui représentent 20 % des cotisations des souscripteurs en 2016, soit une part équivalente à celle observée en 2015. Néanmoins, la part des unités de comptes dans la collecte nette a particulièrement augmenté en 2016 pour atteindre 84 %, contre 59 % en 2015. Le rôle de l’assurance-vie dans le financement de l’économie doit être accru. Dans cette optique, la loi de finances rectificative du 29 décembre 2013 a créé un cadre favorable au développement de deux nouveaux produits. Elle a prévu pour les contrats « Vie-génération », qui sont investis pour plus d’un tiers dans certains secteurs prioritaires dont les PME et ETI, un avantage fiscal spécifique et le maintien de l’antériorité fiscale pour l’ajout à un contrat d’un fonds « Croissance » offrant à un assuré de bénéficier d’une garantie partielle ou totale du capital s’il reste investi sur une durée ne pouvant être inférieure à huit ans. Ce produit peine toutefois à s’imposer du fait de l’environnement de taux très bas, avec seulement 773 M€ de collecte en 2015 et 283 M€ en 2016 pour un encours au total d’environ 2 Md€ en 2016 (source : Autorité de contrôle prudentiel et de résolution – ACPR).
 
@@ -2243,7 +2176,6 @@ Cette stratégie a pour objectifs principaux de :
 ### INDICATEUR 2.1 Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2289,7 +2221,6 @@ Commentaires techniques
 Sources des données : les données sont issues du rapport annuel du fonds d’épargne et de la direction générale du Trésor Mode de calcul : il s’agit du rapport entre le prélèvement effectué par l’État sur le fonds d’épargne et l’encours de livrets réglementés garantis par l’État : le numérateur correspond au versement de la CDC à l’État au titre de la rémunération de la garantie du passif du fonds d’épargne ; le dénominateur représente le total des encours de livrets A et LDDS en fin d’année.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 77 -->
 
 ### INDICATEUR 1.3 Taux de clôtures de PEL donnant lieu à un prêt d'épargne logement (en nombre)
 
@@ -2328,7 +2259,6 @@ La dépense budgétaire liée au paiement des primes d’épargne-logement dépe
 Pour évaluer la performance de la dépense budgétaire proprement dite, on peut rapporter le nombre de prêts PEL de l’année au nombre de primes PEL versées dans l’année. Le taux de transformation ainsi obtenu fait apparaître un résultat de 10,72 % en 2016 contre 7,28 % en 2015. Le résultat 2016 bien qu’en hausse confirme que la très grande majorité des clôtures de plans se fait sans prêt, en particulier pour les générations de plans ante 2002 pour lesquelles aucune condition n’est fixée pour l’obtention de la prime.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 2
 
@@ -2359,7 +2289,6 @@ L’indicateur porte sur les placements des assureurs mesurés en stock et non e
 Cet indicateur a été modifié dans le PAP 2016 afin de permettre un suivi plus fin des placements des organismes d’assurance-vie (notamment du financement des seules sociétés non financières), en exploitant les données de la Banque de France qui seront disponibles en septembre 2017.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 79 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2398,7 +2327,6 @@ Cet indicateur a été modifié dans le PAP 2016 afin de permettre un suivi plus
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2429,7 +2357,6 @@ Cet indicateur a été modifié dans le PAP 2016 afin de permettre un suivi plus
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 81 -->
 
 <!-- tableau id=p081-t237 pages=81 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2448,7 +2375,6 @@ Cet indicateur a été modifié dans le PAP 2016 afin de permettre un suivi plus
 (*) y.c. FDC et ADP
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2480,7 +2406,6 @@ Cet indicateur a été modifié dans le PAP 2016 afin de permettre un suivi plus
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 83 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -2526,20 +2451,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 83 -->
 
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 87 -->
 
 <!-- tableau id=p087-t147 pages=87 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -2552,7 +2473,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2601,7 +2521,6 @@ ii)          des annulations de crédits prévues par :
 - le décret n° 2016-1652 du 2 décembre 2016 pour un montant de 75,56 M€ (en AE et CP).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 89 -->
 
 <!-- tableau id=p089-t138 pages=89 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2618,7 +2537,6 @@ ii)          des annulations de crédits prévues par :
 L’écart de (-23,44 M€) en AE par rapport aux CP s’explique par la mise en place d’un surgel le 25/11/2016 accompagnant le schéma de fin de gestion.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p090-t161 pages=90 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2654,7 +2572,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 91 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2667,7 +2584,6 @@ Par ailleurs, concernant les opérations du secteur aidé du Crédit Foncier de 
 Il convient de noter que l’écart entre les AE et CP de 136 549 € résulte d’un recyclage d’engagements juridiques non consommés.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2709,7 +2625,6 @@ Les dépenses de fonctionnement intègrent également les frais de gestion de la
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 93 -->
 
 Le montant de crédits ouverts en LFI 2016 au titre du paiement des primes d’épargne-logement stricto sensu s’élève à 327,91 M€. Le montant des crédits consommés en 2016 est de 119,98 M€. Il convient de souligner que le paiement des primes PEL représente la quasi-totalité des dépenses (99 %).
 
@@ -2747,7 +2662,6 @@ En tout état de cause, l’augmentation de l’encours global de PEL – qui s�
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les dépenses de fonctionnement regroupent :
 
@@ -2778,7 +2692,6 @@ Par ailleurs, les frais de gestion de la SGFGAS relatifs aux contrôles des prê
 La dépense au titre de 2016 s’élève à 0,964 M€, soit une baisse de 28 % par rapport à 2015 (1,33 M€). Le capital restant dû (CRD) global est de 153,05 M€ au 31 décembre 2016. Au même titre que les commissions de gestion, le décalage de six mois dans le règlement des bonifications d’intérêt explique que le calcul des bonifications repose sur des CRD intermédiaires distincts du CRD arrêté au 31 décembre 2016.
 
 <!-- p. 95 -->
-<!-- entete-page: PROGRAMME 168 -->
 
 # Majoration de rentes
 
@@ -2793,7 +2706,6 @@ La dépense au titre de 2016 s’élève à 0,964 M€, soit une baisse de 28 % 
 <!-- /sommaire -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Majoration de rentes Programme n° 168 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2828,7 +2740,6 @@ Ce programme budgétaire ne comporte pas d’objectifs de performance, car les m
 Compte tenu du contexte économique, une réflexion est engagée sur la diminution de la participation de l’État aux majorations de rentes.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Majoration de rentes Programme n° 168 97 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2863,7 +2774,6 @@ Compte tenu du contexte économique, une réflexion est engagée sur la diminuti
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Majoration de rentes Programme n° 168 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2890,7 +2800,6 @@ Compte tenu du contexte économique, une réflexion est engagée sur la diminuti
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Majoration de rentes Programme n° 168 99 -->
 
 <!-- tableau id=p099-t237 pages=99 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2909,7 +2818,6 @@ Compte tenu du contexte économique, une réflexion est engagée sur la diminuti
 (*) y.c. FDC et ADP
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Majoration de rentes Programme n° 168 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2938,7 +2846,6 @@ Compte tenu du contexte économique, une réflexion est engagée sur la diminuti
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Majoration de rentes Programme n° 168 101 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2975,7 +2882,6 @@ Le montant des ouvertures et annulations de crédits s’est élevé à -1,5 M�
 Compte-tenu du niveau des ressources disponibles (149,49 M€) et de la dépense définitive du programme (32,1 M€), la gestion 2016 laisse apparaître un solde de 117,39 M€ qui fait l’objet d’un report de crédits vers la gestion 2017 (arrêté du 27 mars 2017 portant report de crédits, NOR : ECFB1701940A).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Majoration de rentes Programme n° 168 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p102-t150 pages=102 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2990,7 +2896,6 @@ Compte-tenu du niveau des ressources disponibles (149,49 M€) et de la dépense
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Majoration de rentes Programme n° 168 103 -->
 
 <!-- tableau id=p103-t161 pages=103 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3026,7 +2931,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Majoration de rentes Programme n° 168 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3068,7 +2972,6 @@ S’agissant d’un dispositif viager qui est fermé depuis 1987, la dépense bu
 Des montants qui auraient dû être placés en « transferts aux entreprises » ont été retracés, en raison d’une mauvaise imputation comptable, dans la catégorie « transferts aux autres collectivités » en LFI, pour 11,5M€ et dans la catégorie « transferts aux ménages » pour 32,1M€ en exécution.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Majoration de rentes Programme n° 168 105 -->
 
 L’État prend en charge une partie du coût des majorations légales de rentes viagères dans les conditions définies par les lois n° 48-777 du 4 mai 1948, n° 49-1098 du 2 août 1949 modifiées et de l’article 8 de la loi n° 51-695 du 24 mai 1951 modifiée et de leur décret d’application n° 70-104 du 31 janvier 1970. La gestion de ce dispositif repose sur les organismes débirentiers, c'est-à-dire les sociétés d’assurance et mutuelles, qui versent l’année N aux crédirentiers les rentes et les majorations qui leur sont dues. L’État rembourse l’année N+1 les majorations légales pour la part qui lui incombe, en vertu de la loi, au vu des versements opérés par les organismes débirentiers qui ont effectué le préfinancement, sur la base d’états justificatifs transmis par ces organismes.
 
@@ -3083,7 +2986,6 @@ Le dispositif des majorations légales est appelé à s’éteindre progressivem
 Les demandes de remboursement en 2016, au titre de 2015, ont émané de 29 sociétés d’assurance et de 10 mutuelles. Un montant de 32,1 M€ a été versé au cours de l’année 2016 aux établissements débirentiers actifs (sociétés d’assurances et mutuelles), le reste des demandes de remboursement au titre de l’année 2015 ayant été honoré en début d’année 2017 à hauteur de 117,4 M€.
 
 <!-- p. 107 -->
-<!-- entete-page: PROGRAMME 336 -->
 
 # Dotation en capital du Mécanisme européen de stabilité
 
@@ -3099,7 +3001,6 @@ Les demandes de remboursement en 2016, au titre de 2015, ont émané de 29 soci�
 <!-- /sommaire -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3130,7 +3031,6 @@ Le MES dispose d’une capacité d’engagement de 500 Md€.
 [^8]: 8 Cette clé de contribution est fondée sur les contributions à la BCE, corrigée pendant 12 ans d’une compensation temporaire en faveur des pays dont le PIB par tête est inférieur à 75 % de la moyenne de l’UE (Estonie, Malte, Slovaquie, Slovénie et, depuis 2014, Lettonie). Cette correction s’appliquera également pendant une durée de 12 ans à compter de la date de son adhésion à tout nouveau membre du MES répondant au même critère.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2016 Dotation en capital du Mécanisme européen de stabilité RAPPORT ANNUEL DE PERFORMANCES Programme n° 336 109 -->
 
 Les instruments d’assistance du MES disponibles sont :
 
@@ -3171,7 +3071,6 @@ Conformément à l’avis d’Eurostat en date du 7 avril 2011, l’impact budg�
 Enfin, la dette du MES, compte tenu de son importante capitalisation, n’est pas imputée aux États membres qui en sont actionnaires (seul le capital appelé a un impact sur la dette au sens de Maastricht).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ### INTERVENTIONS DU MES
 
@@ -3196,7 +3095,6 @@ Les données macroéconomiques confirment la dynamique de la croissance chypriot
 Néanmoins, en dépit de l’amélioration de sa situation et des récentes réformes (réforme des saisies immobilière et des droits de propriété, possibilité de céder des créances à des tiers), les déséquilibres de l’économie chypriote restent encore important (position extérieure nette et balance courante, dette privée et crédit non performant) et le secteur financier continue de peser sur l’économie réelle. La 1re revue de surveillance post-programme, qui s’est tenu fin septembre 2016, a reconnu une accélération des efforts en matière de restructuration de prêts non performants ainsi qu’une amélioration de la liquidité des banques en lien avec un regain de confiance des déposants. Elle a néanmoins appelé à renforcer encore cette dynamique de restructuration des NPL étant donné leur niveau encore très important (48 % de l’encours de prêt) et leur impact sur la profitabilité des banques.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2016 Dotation en capital du Mécanisme européen de stabilité RAPPORT ANNUEL DE PERFORMANCES Programme n° 336 111 -->
 
 ### c) Assistance financière à la Grèce
 
@@ -3217,7 +3115,6 @@ Alors que le PIB s’était contracté en 2015 (-0,2 %), l’activité a légèr
 ### INDICATEUR 1.1 Taux de revues positives
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3242,7 +3139,6 @@ Source des données : DG Trésor Mode de calcul : l’indicateur mesure le taux 
 Toute assistance financière octroyée par le MES est assortie de conditionnalités strictes, qui peuvent être de nature spécifique (par exemple portant sur la situation d’une banque particulière dans le cadre d’un programme bancaire), sectorielle (par exemple portant sur la gouvernance du secteur financier dans son ensemble) voire relatives à la politique économique générale. La Commission européenne est chargée, en lien avec la BCE (ainsi que, dans le cas du programme espagnol, l’Autorité bancaire européenne) et, lorsque cela est possible, conjointement avec le FMI, de veiller au respect de ces conditionnalités, au travers des revues des programmes d’assistance financière. Ces revues déterminent le déboursement des tranches successives de l’assistance financière. L’Espagne est sortie de programme en janvier 2014. Chypre est sortie de programme en mars 2016 sans avoir utilisé l’intégralité de l’enveloppe ouverte. La sortie anticipée de Chypre, signe du prompt rétablissement de son économie, rend la dernière revue inutile de même que sa validation. En outre, la première revue du programme grec, conclue en 2016, a été validée positivement.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dotation en capital du Mécanisme européen de stabilité Programme n° 336 113 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3275,7 +3171,6 @@ Toute assistance financière octroyée par le MES est assortie de conditionnalit
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3300,7 +3195,6 @@ Toute assistance financière octroyée par le MES est assortie de conditionnalit
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dotation en capital du Mécanisme européen de stabilité Programme n° 336 115 -->
 
 <!-- tableau id=p115-t237 pages=115 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3318,7 +3212,6 @@ Toute assistance financière octroyée par le MES est assortie de conditionnalit
 (*) y.c. FDC et ADP
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3348,7 +3241,6 @@ Toute assistance financière octroyée par le MES est assortie de conditionnalit
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2016 Dotation en capital du Mécanisme européen de stabilité JUSTIFICATION AU PREMIER EURO Programme n° 336 117 -->
 
 <!-- tableau id=p117-t161 pages=117 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3383,7 +3275,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3409,7 +3300,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 Comme prévu dans le PAP 2016 et lors du débat parlementaire relatif à l’adoption de la LFI pour 2016, aucune dépense, en AE et CP, n’a été réalisée en 2016.
 
 <!-- p. 119 -->
-<!-- entete-page: PROGRAMME 338 -->
 
 # Augmentation de capital de la Banque européenne d'investissement
 
@@ -3424,7 +3314,6 @@ Comme prévu dans le PAP 2016 et lors du débat parlementaire relatif à l’ado
 <!-- /sommaire -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3435,7 +3324,6 @@ Le programme, créé en loi de finances pour 2013 et mis en œuvre par le minist
 Cette augmentation a porté le capital souscrit de la BEI de 232,39 Md€ à 242,39 Md€. Elle a été entièrement libérée et ne comportait pas de capital appelable en cas de modification adverse des ratios de la BEI. De ce fait, la part du capital versé a été portée de 5 % à 8,919 % du capital souscrit. Ce programme n’a pas été doté de crédits en LFI 2016 et aucune dépense n’a été effectuée au cours de l’exercice 2016, l’augmentation de capital de la BEI ayant été effectuée en 2013.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2016 Augmentation de capital de la Banque européenne d'investissement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 338 121 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3468,7 +3356,6 @@ Cette augmentation a porté le capital souscrit de la BEI de 232,39 Md€ à 242
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3493,7 +3380,6 @@ Cette augmentation a porté le capital souscrit de la BEI de 232,39 Md€ à 242
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2016 Augmentation de capital de la Banque européenne d'investissement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 338 123 -->
 
 <!-- tableau id=p123-t237 pages=123 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3511,7 +3397,6 @@ Cette augmentation a porté le capital souscrit de la BEI de 232,39 Md€ à 242
 (*) y.c. FDC et ADP
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3541,7 +3426,6 @@ Cette augmentation a porté le capital souscrit de la BEI de 232,39 Md€ à 242
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2016 Augmentation de capital de la Banque européenne d'investissement JUSTIFICATION AU PREMIER EURO Programme n° 338 125 -->
 
 <!-- tableau id=p125-t161 pages=125 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3576,7 +3460,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3600,7 +3483,6 @@ Ce programme n’a pas été doté de crédits en LFI 2016 et aucune dépense n�
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PROGRAMME 344 -->
 
 # Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
 
@@ -3616,7 +3498,6 @@ Ce programme n’a pas été doté de crédits en LFI 2016 et aucune dépense n�
 <!-- /sommaire -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3647,7 +3528,6 @@ Une fois le cadre juridique sécurisé, la campagne de notification des aides au
 Les déposants ont été répartis en huit catégories distinctes : communes de plus de 10 000 habitants, communes de moins de 10 000 habitants, établissements publics de coopération intercommunale (EPCI), syndicats, offices publics de l’habitat (OPH), départements, régions, autres (services départementaux d’incendie et de secours, centres de gestion, territoires ultra-marins…).
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2016 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque RAPPORT ANNUEL DE PERFORMANCES Programme n° 344 129 -->
 
 L’ensemble de ces dossiers représentent un total de 1 163 prêts pour un encours global de 6,3 Md€ (sachant que l’en-cours total des emprunts structurés éligibles à l’intervention du fonds au 31 décembre 2013 avait été évalué à un maximum de 8 Md€), 25 % des prêts (soit 293) étant indexés sur la parité euro/franc suisse et 12 % (soit 143 prêts) sur la parité dollar/ franc suisse.
 
@@ -3680,7 +3560,6 @@ Les axes principaux de travail seront, pour les années à venir :
 9La somme des bénéficiaires concernés par chaque dispositif d’aide ou par une décision de refus/rejet/forclusion - soit 628 - est supérieure à 578 bénéficiaires : en effet, une même collectivité, si elle est détentrice de plusieurs prêts, peut alors cumuler une aide à la fois au titre du dispositif dérogatoire et du remboursement anticipé mais également être concernée par un refus d’une aide au titre d’un prêt). Cependant cette collectivité n’est comptabilisée qu’une seule fois au titre des 578 entités distinctes ayant accepté le dispositif d’aide du fonds de soutien
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3697,7 +3576,6 @@ OBJECTIF 2 Assurer un versement efficient des aides aux collectivités territori
 ### INDICATEUR 2.1 Part (en nombre) des rejets de virement
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2016 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 344 131 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3752,7 +3630,6 @@ Part (en montant) des interventions portant sur des emprunts classés hors-chart
 % S.O. 94,44 90,6 S.O. 92,65 S.O.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Commentaires techniques
 
@@ -3797,7 +3674,6 @@ Or, aujourd’hui, l’encours10 global des 1 163 prêts ayant fait l’objet d�
 10L’encours étant compris comme le capital restant dû à une date de référence fixée au 28 février 2015 (ou une date antérieure si le prêt avait déjà été désensibilisé avant cette date).
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2016 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 344 133 -->
 
 Par la suite, 115 entités  (soit 17,01 % des déposants) ont refusé l’aide ou se sont vues  notifier une décision de rejet ou de forclusion concernant 166 prêts (soit 14,27 % des prêts) pour un encours de 0,71 Md€ (soit 11 % des encours) : en conséquence l’encours global des prêts éligibles ayant fait l'objet d’une décision définitive de liquidation d’aide s’élève désormais à 5,61 Md€.
 
@@ -3832,7 +3708,6 @@ Source des données : Agence de services et de paiement Mode de calcul : rapport
 Comme attendu dans les prévisions et conformément à l’objectif fixé à l’Agence de services et de paiement, aucun rejet de virement n’a été enregistré au cours de la gestion 2016 pour les 805 virements effectués (dont 9 au titre des aides à la gestion). Cet indicateur permet ainsi d’attester de la qualité du service rendu aux entités bénéficiaires et de l’efficacité de la gestion.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3867,7 +3742,6 @@ Comme attendu dans les prévisions et conformément à l’objectif fixé à l�
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2016 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 344 135 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3894,7 +3768,6 @@ Comme attendu dans les prévisions et conformément à l’objectif fixé à l�
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p136-t237 pages=136 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3924,7 +3797,6 @@ Comme attendu dans les prévisions et conformément à l’objectif fixé à l�
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2016 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 344 137 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3962,7 +3834,6 @@ Comme attendu dans les prévisions et conformément à l’objectif fixé à l�
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4001,7 +3872,6 @@ Concernant les crédits de paiement (CP), un montant de 100 M€ a été ouvert 
 11Ce désengagement correspond à la part des aides financées à partir du solde détenu par l’ASP au titre de l’ancien fonds de soutien créé par la loi n° 2012-1510 de finances rectificative du 29 décembre 2012 et affecté au nouveau fonds de soutien. Ce solde de trésorerie ne consommant pas d’autorisations d’engagement, il convenait dès lors de désengager le montant d’autorisations d’engagement initialement prévu à hauteur de 43,515 M€.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2016 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque JUSTIFICATION AU PREMIER EURO Programme n° 344 139 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4040,7 +3910,6 @@ c) un premier dégel d’AE est intervenu au cours du mois de mai 2016 à hauteu
 d) un second dégel de CP est intervenu en novembre 2016 à hauteur de 94,221 M€ afin de permettre à l’Agence de services et de paiement de procéder au versement des aides aux entités bénéficiaires conformément aux échéanciers annexés aux conventions signées par ces dernières avec chaque représentant de l’État concerné.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p140-t161 pages=140 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4076,7 +3945,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2016 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque JUSTIFICATION AU PREMIER EURO Programme n° 344 141 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4113,7 +3981,6 @@ b) 7,200 K€ ont été consommés au titre de l’avenant à la convention sign
 Au total, le montant d’engagements non couverts par des paiements au 31 décembre 2016 s’élève à 2 728,23 M€.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4157,7 +4024,6 @@ En matière de crédits de paiement (CP) la consommation de CP s’élève à 0,
 - 21,285 K€ au titre des frais de gestion dus à l’ASP.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2016 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque JUSTIFICATION AU PREMIER EURO Programme n° 344 143 -->
 
 <!-- tableau id=p143-t150 pages=143 -->
 - **Titre** : DÉPENSES D’INTERVENTION

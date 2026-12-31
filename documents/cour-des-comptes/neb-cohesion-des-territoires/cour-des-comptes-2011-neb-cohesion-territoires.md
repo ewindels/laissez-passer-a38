@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -35,7 +34,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 3 -->
 
 # Mission
 
@@ -50,7 +48,6 @@ errata: []
 ## Programme 147 – Politique de la ville et Grand Paris
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 5 -->
 
 ## Sommaire
 
@@ -76,7 +73,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 7 -->
 
 # Synthèse
 
@@ -103,7 +99,6 @@ Les crédits consommés s’élèvent à un montant de 7,80 Md€ en AE et de 7,
 En 2010 le plan de relance avait bouleversé les prévisions initiales. Les dépassements de 2011 sont de moindre ampleur.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 #### 3 - Des indicateurs de programme majoritairement stabilisés
 
@@ -120,7 +115,6 @@ Les crédits d’intervention représentent la masse principale des crédits bud
 De nombreux opérateurs sont présents dans la mission. Dans le programme 135, l’Agence nationale de l’habitat (Anah) et la Caisse de garantie du logement locatif social (CGLLS) sont des établissements de grande taille mais seule l’Anah reçoit des crédits pour son fonctionnement : 4 millions en 2011 et 3,9 en 2012. L’Agence nationale pour la rénovation urbaine (ANRU) ne reçoit plus de subventions pour charges de service public. L’Agence pour la cohésion sociale et l’égalité des chances (ACSé) est financée par le programme 147 à hauteur de 371,5 M€ dont 11M€ pour charges de service public. L’établissement public d’insertion de la défense (EPIDe) a été subventionné par le programme 147 à hauteur de 23,7 M€ en 2011.
 
 <!-- p. 9 -->
-<!-- entete-page: 9 -->
 
 ##### Appréciation de la Cour sur la gestion de la mission en 2011
 
@@ -143,12 +137,10 @@ Au titre de l’exercice 2011, la Cour formule cinq principales recommandations 
 -Poursuivre la mutualisation des informations disponibles dans le cadre de la préparation du budget annuel et travailler à la mise au point d’un outil de prévision des crédits relatif aux aides personnelles au logement, commun à la direction du budget, à la DGALN et à la direction de la sécurité sociale ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 -Veiller à une meilleure estimation des besoins du programme 135 correspondant à la consommation observée.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 11 -->
 
 # Introduction
 
@@ -165,7 +157,6 @@ Une nouvelle action 12 «Hébergement et logement adapté»2 rassemble les dispo
 [^1]: 1 Lors de l’examen de la loi de finances initiale pour 2011, commission mixte paritaire. 2 Elle correspond à l’ancienne action 2 « Action en faveur des plus vulnérables » diminuée des crédits de l’aide au logement 2 ou ALT 2 (transférés vers l’action 11), de l’aide alimentaire (transférés vers l’action 13) et de l’action sociale en faveur des personnes prostituées ; 3La veille sociale, l’hébergement d’urgence, les centres d’hébergement et de réinsertion sociale (CHRS) comme les différents dispositifs de logement adapté : aide au logement 1 (ALT 1), maisons relais, aide à la gestion locative sociale (AGLS), intermédiation locative et accompagnement vers et dans le logement (AVDL).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Enfin, une nouvelle sous-action « Gens du voyage - aide aux collectivités et organismes gérant des aires d’accueil des gens du voyage (ALT2) » a été créée dans l’action 11 « Prévention de l’exclusion ».
 
@@ -192,15 +183,12 @@ A l’exception de l’action 4 «Rénovation urbaine et amélioration du cadre 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: 13 -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 [^4]: 4 Avec possibilité d’imputer au programme 177 les seules charges à payer.
 
 <!-- p. 13 -->
-<!-- entete-page: 13 -->
 
 Source: Cour des comptes
 
@@ -231,7 +219,6 @@ L’exécution des crédits de la mission en 2011 s’est effectuée comme suit 
 Les crédits ouverts du programme 177 excédent de 95,2 M€ (7,9 %) les crédits de la LFI en AE et de 96,23 M€ en CP (7,99 %). Ces crédits ont été pour partie reportés à hauteur de 30 M€ sur 39,5 M€ non consommés, leur ouverture étant tardive. Les crédits ouverts du programme 109 sont supérieurs de 4,6 % aux crédits de la LFI et ils ont été presque intégralement consommés à 3 000 € près.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Le taux d’engagement sur les crédits disponibles5 du programme 135 s’élève à 98,6 % en 2011 et le taux de mandatement sur crédits disponibles6 est de 100 %. Mais le volume des crédits a beaucoup varié en cours d’exécution.
 
@@ -264,7 +251,6 @@ Peu de changements de périmètres sont intervenus entre 2010 et 2011, comme on 
 [^5]: 5 Crédits disponibles après ouvertures (LFR, décrets, arrêtés de reports) et annulations au 31 décembre 2011. 6 Crédits disponibles après ouvertures (LFR, décrets, arrêtés de reports) et annulations au 31 décembre 2011 en intégrant également le fait que 25 M€ de crédits ont été gelés après arbitrage en vue d’un report de 2011 vers 2012.
 
 <!-- p. 15 -->
-<!-- entete-page: 15 -->
 
 <!-- tableau id=p015-t221 pages=15 -->
 - **Titre** : Evolution des masses budgétaires en LFI
@@ -293,7 +279,6 @@ Dans le programme 109, trois administrations travaillent sur leur propre modèle
 Dans le programme 135, les difficultés tiennent aux incertitudes sur les besoins, à la durée des conventions territoriales et au rythme de la construction qui conditionnent leur consommation.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le programme 177 a également connu en 2011 une difficulté de budgétisation initiale, malgré des progrès dans la programmation. Il a fait l'objet d’une augmentation de 102 M€ (soit 9,25 % par rapport à la LFI 2010) à l’occasion de la préparation de la loi de finances pour  2011. Celle-ci a consolidé (« rebasage ») une partie des crédits supplémentaires ouverts en 2010. En dépit de ce « rebasage », les crédits ouverts en LFI sont restés inférieurs aux crédits consommés dans le cadre de l’exécution du programme en 2010 (1 204 M€ au lieu de 1 285 M€). En 2011 comme en 2010, il s’est révélé difficile d’apprécier la croissance des besoins liés à l'accueil de personnes en situation de pauvreté et d’exclusion, dans le contexte d’une politique de « refondation » générant une rationalisation de l’offre.
 
@@ -310,7 +295,6 @@ Pour le programme 177, l’examen de soutenabilité a été renvoyé à l’avis
 [^7]: 7 Besoin net de 5013, 15 M€ soit 5552,70 M€ (dépenses 2010)-206 M€ (incidences des réformes) –mise en réserve initiale (5346,79 M€ sans la mise en réserve).
 
 <!-- p. 17 -->
-<!-- entete-page: 17 -->
 
 ### C - LES DEPENSES DE L’EXERCICE
 
@@ -341,7 +325,6 @@ Ces dépenses s’élèvent à 7,802  Md€ en AE et à 7,943 Md€ en CP pour l
 [^8]: 8 Le 29 mars 2011, le CBCM auprès des ministères des Solidarités, de la cohésion sociale, des sports et de la ville a pris acte de la nouvelle prévision budgétaire 9Au titre de la politique du logement d’abord, le contrôleur budgétaire ministériel de l’Ecologie accorde son visa, sur la base de l’avis de son collègue contrôlant le ministère des solidarités..
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### 1 - Des évolutions divergentes, des réajustements insuffisants
 
@@ -378,7 +361,6 @@ Les dépenses de la mission sont en diminution globalement et pour tous les prog
 [^10]: 10 75 M € par le décret d'avance du 30 novembre 2010 et 7,33 M€ par la loi de finances rectificative du 29 décembre) au bénéfice des dispositifs d'hébergement d'urgence, de veille sociale et des crédits de l’action 5 « rapatriés »
 
 <!-- p. 19 -->
-<!-- entete-page: 19 -->
 
 Les crédits de la LFI 2011, 7,67 Md€ en AE et 7,63 Md€ en CP sont légèrement inférieurs à ceux de 2010. L’exécution budgétaire en 2011 se situe à un niveau supérieur à celui des dotations de la LFI ; 7,80 Md€ en AE et 7,94 en CP soit respectivement +1,7 % et + 3,9 % par rapport à la loi de finances initiale. En 2010 déjà l’exécution budgétaire s’était achevée sur un niveau de dépenses supérieur aux crédits de la loi de finances. En 2011, la cause de ces mouvements se trouve dans le programme 109, qui retrace les APL (+242 M€ soit 4,5 % de la dotation) et dans le programme 177 (hébergement d’urgence) : +57 M€ soit 4,7 %.
 
@@ -399,7 +381,6 @@ La loi de finances rectificative du 28 décembre 2011 a ouvert 7,33 M€ en AE �
 Le programme 135, objet de reports et de transferts, a connu des annulations d’un  montant significatif. Les reports 2010 sur 2011 en CP ont été supérieurs aux annulations de l’année en CP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Pour le programme 147-Politique de la ville, l’exécution est également marquée par plusieurs annulations successives au cours de l’année. Les annulations se ventilent comme suit : 18,87 M€ en AE et 10,87 M€ en CP par la loi de finance rectificative du 29 juillet 2011 ; 8,6 M€ en AE et en CP par la loi de finances rectificative du 19 septembre 2011 ; et enfin  26,3 M€ en AE et en CP par le décret d’avance du 30 novembre 2011
 
@@ -414,7 +395,6 @@ Aucune dépense n’a été différée ou anticipée. La capacité de redéploie
 [^11]: 11 La surestimation des prévisions de dépenses des exonérations de charges sociales en ZFU et en ZRU a conduit à un gel complémentaire de 36,1M€ en AE équivalent aux CP. Par contre, un gel de 8 M€ en CP a été levé pour financer le fonds interministériel de prévention de la délinquance, géré par l’ACSé, un gel de 2 M€ en AE et en CP a été levé afin d’abonder le financement des contrats urbains de cohésion sociale. Un gel de 2,96 M€ en AE égales aux CP a été levé pour financer un protocole signé avec la RATP, la levée d’un autre de 12,527M€ en AE et CP est intervenu en fin d’année. Les crédits mis en réserve, déduction faite des crédits précités ont été annulés. 12 En complément des annulations du programme 135, le gel de 25 M€ de CP disponibles aux fins de report en 2012 a été décidé au profit du programme 174-Energie, climat et après-mines.
 
 <!-- p. 21 -->
-<!-- entete-page: 21 -->
 
 ### B - LA GESTION DES EMPLOIS
 
@@ -433,7 +413,6 @@ Depuis 2009, les effectifs afférents aux programmes 109 et 135 sont pris en cha
 Le volet performance de la mission a peu évolué en 2011. Les trois objectifs et indicateurs du programme 109 sont restés inchangés dans le cadre du projet annuel de performance 2011.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Doté de cinq objectifs et onze indicateurs, le programme 135 a fait l’objet pour sa part d’une analyse par le comité interministériel d’audit des programmes dont les conclusions très récentes n’ont pu être prises en compte en loi de finances pour 2011.
 
@@ -452,7 +431,6 @@ Le programme 147 comporte une difficulté particulière due au décalage entre l
 [^13]: 13 Il est à noter que quatre indicateurs de performance du programme 135 correspondent à des indicateurs d’activité de son principal opérateur, l’Anah. L’indicateur 1.3 « pourcentage de logements privés conventionnés par l’Anah par zone » car le conventionnement à loyer maîtrisé constitue une contrepartie obligatoire de l’aide Anah aux propriétaires bailleurs depuis la mise en place du nouveau régime d’aides. Cet indicateur représente donc de manière indirecte les priorités territoriales d’action de l’Anah à destination des propriétaires bailleurs
 
 <!-- p. 23 -->
-<!-- entete-page: 23 -->
 
 2011, certaines des données statistiques fournies par l’INSEE ne pouvaient être disponibles qu’au second semestre 2011. Par conséquent, certains indicateurs ne pourront pas être renseignés en « réalisation N-1 » dans ces rapports, mais les données utiles sont disponibles au moment de l’élaboration du projet annuel de performance de l’année suivante.
 
@@ -486,7 +464,6 @@ La programmation budgétaire pluriannuelle de la mission était la suivante pour
 [^14]: 14 S’agissant de la fiabilité des données transmises, il convient de souligner que le ministère ne disposant pas d’une application métier, la collecte des informations s’effectue sur une base purement déclarative.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La programmation pour les années 2011 à 2013 comprend un plafond global de dépenses de l’État et des plafonds de dépenses par mission. Les modalités de fonctionnement du budget pluriannuel visent à assurer une visibilité suffisante aux gestionnaires et à garantir le respect de la norme de dépense. Le projet de loi de finances pour 2011 a été construit à partir de l’application d’une norme de dépense dite « zéro valeur hors dette et pensions » qui stabilise en euros courants les crédits sur le périmètre de la norme élargie hors charge de la dette et pensions.
 
@@ -521,7 +498,6 @@ Dans le programme 109, les dépenses ont connu des évolutions notables depuis 3
 [^15]: 15 L’augmentation de la participation minimale des bénéficiaires des aides personnelles, l’indexation du plancher de ressources des étudiants sur l'indice de révision des loyers et la prise en compte de la situation des parents pour les étudiants non boursiers rattachés fiscalement à leurs parents.
 
 <!-- p. 25 -->
-<!-- entete-page: 25 -->
 
 Cette évolution était notamment liée à l’indexation annuelle des barèmes sur l’indice de référence des loyers16. La lettre-plafond pour 2010 a été l’objet d’un dépassement d’un montant de 423 M€ par rapport à la loi de programmation ce qui a porté le montant de la dotation 2010 pour les APL à 5 361 M€ en AE égales aux CP et ainsi celle du programme à un total de 5 369,7 M€. Le programme a également fait l’objet d’un abondement à hauteur de 191,7 M€ en loi de finances rectificative de fin d’année, ce qui porte l’augmentation à 614,7 M€ par rapport au plafond déterminé en 2009. Dès 2009, une ouverture de 558 M€ en LFR de décembre 2009 a dû être mise en œuvre, non seulement pour payer la totalité de l’augmentation des besoins du FNAL, mais aussi pour apurer les reports de charges des années passées.
 
@@ -545,7 +521,6 @@ En synthèse, les évolutions entre la programmation pluriannuelle et les réali
 [^16]: 16 Les estimations convergentes des ministères chargé du budget et chargé du logement prévoyaient que le coût de cette indexation devait être en partie compensé par une augmentation des recettes provenant des employeurs. 17 La loi de finances initiale pour 2010 a été complétée par des reports de crédits (2,9M€) et des ouvertures de crédits en décret d’avance (110 M€) et dans la dernière loi de finances rectificative (83,5 M€).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 En incluant en 2010 le programme 331 (grand emprunt), les crédits ouverts et l’exécution sont augmentés de 0,5 Md€ (8,74 Md€ et 8,70 Md€), l’écart est de 1,4 Md€.
 
@@ -594,7 +569,6 @@ L’exécution budgétaire a été la suivante sur 2011 :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: 27 -->
 
 Source : Cour des comptes 18
 
@@ -613,7 +587,6 @@ Pour le programme 109, en 2011 et dans le cadre du triennal 2011-2013, la dotati
 [^19]: 19 Parmi les incertitudes au titre de 2012 et 2013, pesait la poursuite du programme de distribution de denrées alimentaires aux personnes les plus démunies de l’union européenne. 15 M€ d’aide étaient déjà acquis au titre de 2012. Le programme étant prolongé, un part de 55 M€ supplémentaires viennent d’être votés le 15 février 2012 au parlement européen et le total s’élève donc à 70 M€ pour la France contre 72 en 2011.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le programme 135 a été revu à 558,40 M€ en AE et à 518,40 M€ en CP en projet de loi de finances pour 2011 hors fonds de concours dans le cadre du budget triennal 2011-2013. Ce plafond intègre notamment la budgétisation à hauteur de 16 M€ en AE et CP de l’action « Garantie des risques locatifs ». A périmètre courant, le plafond s’élève à 542,4 M€ en AE et 502,4 M€ en CP. Au 31 décembre 2010, le montant des AE affectées et non engagées s’élevait à 339 781 euros et au 31 décembre 2011 à 384 694 euros. Le montant des restes à payer au 31 décembre 2011 atteint 1,904 Md€.
 
@@ -681,7 +654,6 @@ Dans le programme 147, l’écart entre les crédits LFI 2011 et les dépenses 2
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 33 -->
 
 ### B - . LES DEPENSES FISCALES ET LEUR
 
@@ -700,7 +672,6 @@ Dix dépenses fiscales se détachent par leur importance au sein de la mission21
 [^20]: 20 Source : prévision du jaune fiscal de l’année afin de disposer de données homogènes, l’exécution 2011 n’étant pas connue à ce stade. 21 Dont le taux de TVA de 5,5 % pour les travaux dans des logements achevés depuis plus de deux ans (dispositif 730213) pour un coût de 5,2 Md€ en 2011, le même taux étant applicable pour des logements sociaux et assimilés dans certaines opérations (dispositif 730210) pour un coût de 1,03 Md€ en 2011, la déduction pour dépenses de grosses réparations et d’amélioration (dispositif 130201) pour un coût de 880 M€ en 2011, l’exonération des organismes HLM et OPAC de l’impôt sur les sociétés pour un coût de 700 M€ en 2011
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Mis en place en 2007, le crédit d’impôt sur le revenu à raison des intérêts des prêts contractés par les contribuables en vue de l’acquisition ou de la construction de leur habitation principale avait pour objectif d’améliorer la situation des ménages devenant propriétaires dans ce cadre et supportant de ce fait des charges financières. Un effet d’aubaine a été très tôt relevé ainsi qu’un faible effet sur la solvabilité des ménages. Cette disposition est donc été supprimée en 2011.
 
@@ -715,7 +686,6 @@ Les dépenses fiscales ont donné lieu à un rapport du comité d’évaluation 
 [^22]: 22 Ces dépenses ont fait l’objet d’une analyse détaillée dans le cadre du comité d’évaluation des dépenses fiscales et des niches fiscales dont le rapport a été remis en juin 2011. Mais l’évaluation du PTZ+ ne sera possible qu’en 2012. 23 « L’insuffisance de suivi ou la mauvaise articulation des dépenses fiscales et des niches sociales dans les politiques publiques auxquelles elles se rattachent peut également être un facteur déterminant d’inefficacité » indique le rapport du comité d’évaluation des dépenses fiscales et des niches sociales.
 
 <!-- p. 35 -->
-<!-- entete-page: 35 -->
 
 #### 3 - Le pilotage des dépenses fiscales
 
@@ -745,7 +715,6 @@ Programme 147
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION VILLE ET LOGEMENT 37 -->
 
 ### C - LA GESTION DES CREDITS DU TITRE 6 : LES
 
@@ -764,7 +733,6 @@ Le programme 109 relève entièrement du titre 6. Les aides personnelles au loge
 [^24]: 24 A l’issu de cette pré-notification, un dialogue de travail a été mené par le gestionnaire avec les directions régionales (DRJSCS) afin d’ajuster ces enveloppes et guider les services dans leur programmation.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Dans le programme 147 - Politique de la ville, les exonérations accordées aux employeurs en ZFU présentent un caractère de rigidité même si elles se révèlent régulièrement surévaluées et annulées en gestion. Leur coût a été réévalué suite à la réforme de 2009 et à celle inscrite en loi de finances pour 2012. Le reste des dépenses concerne un ensemble varié de dispositifs géré et suivi par l’ACSé. L’évolution des dépenses par dispositif montre que les transferts aux ménages augmentent de plus de 50 % (cette hausse est liée principalement à l’intégration de la subvention à l’EPIDe en 2008) alors que les transferts aux entreprises baissent de près de 160 % et les transferts aux collectivités diminuent de plus de 52 %.
 
@@ -781,7 +749,6 @@ Deux opérateurs sont en charge de la politique du logement et rattachés au pro
 [^25]: 25 Plus que leur pilotage, c’est leur évaluation initiale (programme 109) ou le calendrier de leur paiement qui doivent être améliorés (pour les deux programmes). En évolution pluriannuelle, ils diminuent globalement de 92,67 % en autorisations d’engagement et progressent de 378,41 % en crédits de paiement entre 2007 et 2011. Mais cette évolution globale connait une décélération entre 2010 et 2011, de -235,57 % en autorisation d’engagement et de -166,54 % en crédits de paiement.
 
 <!-- p. 39 -->
-<!-- entete-page: 39 -->
 
 L’IFCASS, institut de formation aux carrières administratives, sanitaires et sociales est l’opérateur du programme 177-Prévention de l’exclusion et insertion des personnes vulnérables et il est financé sur ses crédits en 2011. Cet institut est constitué sous forme de GIP. Le nombre prévisionnel d’emplois rémunérés par l’opérateur en 2011 est de 46 ETP.
 
@@ -798,7 +765,6 @@ La suppression d’un ETP au sein de l’Anah a contribué à la diminution de 1
 [^26]: 26 Le calibrage de cet opérateur a nécessité en 2011 un rapport de l’inspection générale des finances
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Dans le programme 147, le taux de mise en réserve appliqué aux subventions des opérateurs est conforme au taux fixé, soit 5 % en HT2 et 0,5 % en T2.
 
@@ -834,7 +800,6 @@ Au titre de l’année 2010, la Cour avait formulé dans le cadre de sa note d�
 La Cour recommandait de favoriser une meilleure cohérence de la mission éclatée entre logement, hébergement et politique de la ville du fait de la difficulté à retracer une stratégie globale pour la mission. Des améliorations de périmètre pouvaient être apportées, principalement au programme 177.
 
 <!-- p. 41 -->
-<!-- entete-page: 41 -->
 
 Si la structure des deux programmes 177 et 147 a été clarifiée, les améliorations de périmètre n’ont été que partiellement réalisées et une nouvelle action peu cohérente a été  ajoutée au programme 147, en raison de la nouvelle structure ministérielle.
 
@@ -853,7 +818,6 @@ L’importance du montant des dépenses fiscales rend d’autant plus nécessair
 En l’absence d’indicateurs de mission, les indicateurs des programmes devaient être fiabilisés dans la durée et leur choix devait permettre de les renseigner annuellement. Cette quatrième recommandation a été suivie d’effet sur le premier point et a conduit à des améliorations sur le second.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### B - RECAPITULATIF DES RECOMMANDATIONS
 

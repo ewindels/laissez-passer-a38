@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -77,7 +76,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Politique du tourisme
 
@@ -86,7 +84,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## POLITIQUE DU TOURISME
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique du tourisme DPT LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 ## LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -119,10 +116,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 LA POLITIQUE TRANSVERSALE Politique du tourisme DPT 9 -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique du tourisme DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 # PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -137,7 +132,6 @@ L’impact de la crise sanitaire se lit d’autre part dans d’autres statistiq
 Dans ce contexte le Président de la République a annoncé dans son allocution du 13 avril 2020 un plan d’aide spécifique pour ce secteur, décliné par le Premier ministre lors du comité interministériel du tourisme (CIT) du 14 mai 2020. Ce plan a permis d’adopter des mesures visant à soutenir en urgence le secteur, afin d’éviter les faillites et les licenciements, pour un total de près de 18 Md€ en faveur des entreprises du tourisme. Les principaux dispositifs portent sur le maintien de l’activité partielle après la période de reprise (sollicitée par 194 000 entreprises en mars et avril 2020), l’élargissement de l’accès aux aides du fonds de solidarité (perçues par 191 000 entreprises du tourisme au mois de mars pour 365 M€), le prêt garanti par l’État (PGE) (sollicité par 62 500 entreprises mi-mai pour 6,2 Md€) avec la mise en place d’un PGE Saison, les reports et exonérations de cotisations sociales (estimés à 2,2 Md€). Par ailleurs, à compter du 11 mai 2020, le Gouvernement a acté un plan de déconfinement progressif qui a permis notamment la reprise de l’activité économique, dont le tourisme.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique du tourisme DPT 11 -->
 
 S’agissant de la saison estivale 2020, elle a été plus réussie que prévu initialement, grâce à une mobilisation générale de la fréquentation française, et notamment des clientèles de proximité. En revanche, la clientèle internationale a été en très net repli par rapport à 2019, avec un recul de la fréquentation britannique, italienne et espagnole. Les clientèles belge, néerlandaise et suisse ont été plutôt bien présentes, avec toutefois des différences selon les modes d’hébergement par nationalité. La réinstauration, à la mi-août, de la quatorzaine pour les ressortissants britanniques en provenance de France, ainsi que les recommandations émises par le Gouvernement allemand à ses concitoyens concernant des séjours à Paris Île-de-France et en Provence-Alpes-Côte d’Azur, ou plus récemment par la Belgique et les Pays-Bas, vont contribuer à accentuer davantage le niveau d’incertitude existant, tenant compte du poids de ces clientèles dans la fréquentation internationale de la France. A fin août, d’autres pays étaient en train de durcir leurs conditions d’accès (Canada, Hongrie, Danemark...).
 
@@ -160,7 +154,6 @@ Depuis le projet de loi de finances pour 2012, la DGE élabore, avec la coopéra
 S’ajoutent aux crédits d’État recensés dans le présent DPT, les concours financiers des collectivités territoriales et des opérateurs institutionnels locaux (comités régionaux et départementaux du tourisme, offices du tourisme, syndicats d'initiatives), ainsi que de l’Union européenne via les différents programmes communautaires en faveur de la cohésion ou du développement économique, ce qui confirme son caractère fortement transversal.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique du tourisme DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 Le DPT tourisme devra par ailleurs répertorier les crédits affectés au tourisme dans un contexte post-crise.
 
@@ -189,7 +182,6 @@ Enfin, afin d’accélérer la transition écologique du secteur du tourisme, lo
 L’impact de la crise sanitaire a mis notamment en avant la nécessité de recréer les conditions de l’attractivité du territoire. La réassurance sanitaire créera les conditions de retours des clientèles internationales et la mise en place d’une stratégie ambitieuse permettra de gagner en compétitivité.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique du tourisme DPT 13 -->
 
 Les actions de la DGE viseront en premier lieu à répondre au déficit en ingénierie territoriale pour des projets de petite et moyenne taille, dans un contexte de forte demande des destinations de campagne amenée à s’intensifier du fait de la crise sanitaire avec un retour du tourisme de proximité en France. En particulier, un appel à projets interministériel dédié au développement d’une offre de « slow tourisme » permettra, avec un accompagnement en ingénierie par Atout France, de faire émerger des projets « slow » touristiques sur le territoire, éligibles aux financements de Bpifrance.
 
@@ -222,7 +214,6 @@ La valorisation et le développement du tourisme culturel est un élément centr
 - diversification de l’offre touristique et culturelle des territoires.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Politique du tourisme DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 Dans ce contexte, la DGE a impulsé, aux côtés du ministère de la Culture et de la Caisse des Dépôts, la création d’un fonds d’ingénierie « Tourisme et Patrimoine » visant à favoriser la rencontre entre des propriétaires publics et des opérateurs exploitants privés pour faire émerger des projets d’investissement touristique (hébergement, restauration) économiquement équilibrés au sein de sites patrimoniaux. La création de ce dispositif doté d’1 M€ a été annoncée lors du quatrième Conseil interministériel du Tourisme réuni le 17 mai 2019. Son pilotage a été confié à la Banque des Territoires et à Atout France. Il s’agit du troisième volet du programme « France Tourisme Ingénierie ».
 
@@ -245,7 +236,6 @@ La DGE poursuivra les travaux engagés pour faire du tourisme une réalité pour
 De manière plus structurelle, la DGE contribuera aux actions visant à lever les freins économiques au départ en vacances, s’agissant notamment de la dématérialisation des chèques-vacances ou de l’harmonisation et du renforcement des aides distribuées par la Caisse nationale des allocations familiales (CNAF). De même, afin de lever les freins psychologiques au départ en vacances, la direction soutiendra financièrement des associations d’aide aux publics éloignés des vacances, parmi lesquelles Vacances & Familles et Vacances Ouvertes.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique du tourisme DPT 15 -->
 
 ## [1] Les données de fréquentation hôtelière citées proviennent de : Insee Focus n°201 – 31 août 2020
 
@@ -270,7 +260,6 @@ OBJECTIF DPT-2406 : Préserver le patrimoine culturel
 OBJECTIF DPT-2408 : Protéger les ressources naturelles
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Politique du tourisme DPT AMÉLIORER L'OFFRE TOURISTIQUE ET FAVORISER L'ACCÈS D'UN PUBLIC ÉLARGI AUX VACANCES PLF 2021 -->
 
 # AXE 1 : AMÉLIORER L'OFFRE TOURISTIQUE ET FAVORISER L'ACCÈS D'UN PUBLIC ÉLARGI AUX VACANCES
 
@@ -312,7 +301,6 @@ Mode de calcul de l’indicateur : [temps cumulé des retards générés par les
 Cet indicateur mesure la part des retards aériens attribués à la navigation aérienne parmi les autres causes de retard aérien. Le ratio des vols retardés pour cause ATC est calculé sur le périmètre de tous les vols retardés d’au moins 15 minutes au départ des principaux aéroports français par l’observatoire des retards en lien avec les compagnies aériennes. Cette part s’est maintenue à un niveau inférieur à 12 % pendant quelques années, ce qui peut être considéré comme un résultat acceptable. Elle a augmenté en 2018, dans le contexte de saturation   qui a généré des régulations sans précédent. Il est proposé de maintenir cette cible à 12 % au  titre des années 2019 et 2020 et au regard de ces éléments.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 AMÉLIORER L'OFFRE TOURISTIQUE ET FAVORISER L'ACCÈS D'UN PUBLIC ÉLARGI AUX Politique du tourisme VACANCES DPT 17 -->
 
 - Retard ATC moyen par vol contrôlé
 
@@ -356,7 +344,6 @@ Le sous-indicateur n°1 dépend de la mise en place progressive d’un système 
 Pour le sous-indicateur n°2 , le renforcement des contrôles environnementaux devrait naturellement entraîner une augmentation du nombre de procédures en valeur absolue, mais pas de façon proportionnelle. Le taux de poursuites engagées sur procédures pénales devrait ainsi décroître du fait de l’effet dissuasif recherché, généré par ce renforcement.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Politique du tourisme DPT RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE SA CULTURE PLF 2021 -->
 
 # AXE 2 : RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE SA CULTURE
 
@@ -397,7 +384,6 @@ Ce sous-indicateur permet de mettre en parallèle le nombre de cours dispensées
 Périmètre : Établissements à autonomie financière pluridisciplinaires (EAF) et alliances françaises conventionnées (AF) dans le pays disposant d'un service de coopération et d'action culturelle (hors poste de présence diplomatique).
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE Politique du tourisme SA CULTURE DPT 19 -->
 
 Sous-indicateur 3 : « Nombre de candidats aux certifications en langue française »
 
@@ -432,7 +418,6 @@ La croissance de 60 000 candidats supplémentaires de la prévision actualisée
 La relative augmentation de 20 000 candidats supplémentaires de la prévision 2020 prend en compte l’impact sur le TCF pour la demande d'admission préalable (DAP) des coûts d’inscription différenciés dans les universités pour les étrangers et de la diminution constante de candidats au DILF.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Politique du tourisme DPT RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE SA CULTURE PLF 2021 -->
 
 ## INDICATEUR P361-699-2553
 
@@ -483,7 +468,6 @@ Universcience, délégation stratégie, prospective et grands événements (DSP-
 Mode de calcul : Conformément au COP 2017-2020, le taux de satisfaction des visiteurs est calculé sur la base d’une moyenne pondérée par la fréquentation de chacun des sites (Explora, Cité des sciences et de l’industrie, Cité des enfants et Palais de la Découverte). On calcule ici la part des visiteurs d’Universcience attribuant une note supérieure ou égale à 8 sur 10 à la qualité de la prestation offerte au cours de leur visite. Il s’agit d’un indicateur composite élaboré par l’établissement permettant de noter tous les aspects d’une visite. L’enquête est conduite par un observatoire des publics sur des échantillons représentatifs, tout au long de l’année, sur les espaces de la Cité des sciences (Explora, Cités des enfants) et du Palais de la découverte.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE Politique du tourisme SA CULTURE DPT 21 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -538,7 +522,6 @@ N1 = Nombre cumulé de visiteurs en sortie scolaire (classes accompagnées) dans
 N2 = Nombre cumulé de visiteurs dans les murs et hors les murs des lieux de création et de diffusion des arts plastiques subventionnés de l’année civile n.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Politique du tourisme DPT RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE SA CULTURE PLF 2021 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -576,7 +559,6 @@ Pour la ligne spectacle vivant, les données correspondent au cumul des trois sa
 Les données FRAC ont été actualisées depuis la publication du RAP 2017.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE Politique du tourisme SA CULTURE DPT 23 -->
 
 Sources des données :
 
@@ -627,7 +609,6 @@ Source des données  :
 Les données ont été actualisées en fonction des actualisations faites par les établissements pour l’année 2019.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Politique du tourisme DPT RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE SA CULTURE PLF 2021 -->
 
 Mode de calcul :
 
@@ -677,7 +658,6 @@ elle prend en compte l’ensemble des musées nationaux (liste établie par le c
 Les données RAP ont ainsi été mises à jour en fonction des données fiabilisées et consolidées des établissements pour l’année 2019.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE Politique du tourisme SA CULTURE DPT 25 -->
 
 Mode de calcul :
 
@@ -738,7 +718,6 @@ N2 : nombre de personnes ayant répondu à l'enquête.
 Le ministère s’engage à offrir aux publics des institutions culturelles relevant de la direction générale des patrimoines le niveau le plus élevé de satisfaction à l'égard de leur visite. Aussi, l’objectif est de maintenir un très haut niveau de satisfaction avec une proportion d’au moins 75 % de visiteurs se déclarant « très satisfaits ». Ce nouvel indicateur remplace les deux précédentes mesures de la satisfaction et offre un aperçu simple et lisible de l’évolution de la perception qu’ont les publics de leur expérience de visite dans les institutions culturelles patrimoniales.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Politique du tourisme DPT RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE SA CULTURE PLF 2021 -->
 
 ## INDICATEUR P185-12112-14046
 
@@ -785,7 +764,6 @@ Dans le cadre de la révision des méthodes d’évaluation des recettes tourist
 Malgré une baisse de la fréquentation touristique sur le premier semestre de l’année 2019, les recettes du tourisme international ne régressent pas, permettant d’escompter atteindre la cible fixée par le Gouvernement pour 2020.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE Politique du tourisme SA CULTURE DPT 27 -->
 
 ## OBJECTIF DPT-2406
 
@@ -818,7 +796,6 @@ N2 = Somme des CP exécutés sur les titres 5 et 6 (investissement) pour la rest
 Conformément aux recommandations du rapport de la mission d’audit de modernisation sur « la modernisation et la rationalisation de la maîtrise d’ouvrage et de la maîtrise d’œuvre sur les monuments historiques  » (avril 2006), le ministère s’engage à continuer à maintenir a minima à 15 % la part des crédits des monuments historiques allouée à la conservation en amont par rapport aux crédits alloués à la restauration. Le maintien de cet objectif dans le temps est la garantie d’une utilisation optimale des crédits ouverts en loi de finances. Les prévisions et la cible ont donc été fixées en conséquence.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Politique du tourisme DPT DÉVELOPPER UN TOURISME DURABLE RESPECTUEUX DE L'ENVIRONNEMENT PLF 2021 -->
 
 # AXE 3 : DÉVELOPPER UN TOURISME DURABLE RESPECTUEUX DE L'ENVIRONNEMENT
 
@@ -865,7 +842,6 @@ Cet indicateur relatif au taux d’identification des sources à l’origine des
 L’amélioration des techniques d’identification des navires pollueurs a eu un effet dissuasif important, car le nombre de pollutions détectées a diminué. Néanmoins, l’identité des navires qui continuent d’effectuer des rejets polluants reste difficile à établir, et nécessite l’intervention de moyens de contrôle, notamment aériens. C’est la raison pour laquelle la prévision est maintenue à 5 %.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 29 -->
 
 # PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -943,7 +919,6 @@ L’amélioration des techniques d’identification des navires pollueurs a eu u
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 31 -->
 
 ## AUTRES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -952,7 +927,6 @@ P131 Création
 P224 Soutien aux politiques du ministère de la culture
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -980,7 +954,6 @@ Pour ce faire, le Gouvernement a mis en œuvre le plan France Relance, un plan d
 Le programme 102 structure l’aide aux demandeurs d’emploi, notamment de longue durée, pour leur permettre de retrouver un emploi de qualité. Il permet ainsi de proposer une offre de services adaptée à la fois aux demandeurs d’emploi et aux entreprises en fonction de leurs caractéristiques spécifiques. L’action du ministère s’appuie sur un service public de l’emploi (SPE) constitué d’acteurs aux offres de services diverses et complémentaires, présents sur l’ensemble du territoire et travaillant à développer des synergies locales pour atteindre les objectifs communs du programme (Pôle emploi, mission locale et Cap emploi).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 33 -->
 
 Cette recherche de complémentarité sera amplifiée en 2021. En particulier, il s’agira de :
 
@@ -997,7 +970,6 @@ Le renouvellement du cadre conventionnel de l’intervention de la plupart des a
 Par ailleurs, les orientations et actions stratégiques de Pôle emploi telles que prévues dans la convention tripartite 2019-2022 conclue entre l’Etat, Pôle emploi et l’Unédic, ainsi que les objectifs et cibles associés, devront être adaptés afin de tenir compte des conséquences de la crise sanitaire et économique. Les moyens supplémentaires dont bénéficiera Pôle emploi dans la cadre du plan de relance ont vocation à faire face à une hausse du nombre de demandeurs d’emploi, tout en maintenant la qualité de l’accompagnement, en particulier en direction des publics les plus éloignés de l’emploi et les plus fragilisés, sans pour autant remettre en cause les actions structurantes de la convention tripartite qui paraissent pertinentes malgré le contexte économique dégradé (nouveau diagnostic de la situation et des besoins du demandeur d’emploi, personnalisation accrue de l’accompagnement, développement de l’accompagnement global, appui renforcé au recrutement en cas de difficultés de recrutement).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### Amélioration et territorialisation des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail
 
@@ -1020,7 +992,6 @@ En contribuant à l’accès à l’emploi des personnes les plus vulnérables, 
 Une expérimentation élargissant l’IAE au travail indépendant a par ailleurs été lancée en 2019 à la suite de la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel permettant de faire du travail indépendant un nouveau vecteur d’inclusion dans l’emploi et de construction de parcours d’insertion.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 35 -->
 
 Le Plan d'investissement dans les compétences (PIC) constitue, avec un budget dédié, un levier supplémentaire pour enrichir le contenu en formation des parcours en IAE. Actuellement, seul un tiers des personnes bénéficient d’une formation pendant leur parcours. La signature en mai 2018 d’un accord-cadre entre le secteur et les organismes paritaires collecteurs agréés (OPCA) – devenus depuis lors les opérateurs de compétences (OPCO) – a engagé une mobilisation à plus grande échelle de la dynamique de formation pour ces salariés. Cet effort s’est poursuivi en 2020 avec un budget de 75M€ dédié à l’IAE, pour conforter l’analyse quantitative et qualitative de cette dynamique, afin de l’intensifier encore.
 
@@ -1041,7 +1012,6 @@ La période inédite liée à la crise sanitaire a rappelé le rôle pivot dans 
 C’est le sens de la réforme lancée en 2019 et de l’engagement national signé avec l’Union nationale des entreprises adaptées (UNEA), APF handicap et l’Union nationale des associations de parents, de personnes handicapées mentales, et de leurs amis (UNAPEI) pour 40 000 mises en emploi supplémentaires d’ici 2022). Ces emplois peuvent concourir à une économie plus solidaire et résiliente.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Ainsi, à côté des expérimentations en cours dans les entreprises adaptées (CDD Tremplin, l’entreprise adaptée de travail temporaire), l’entreprise adaptée en milieu pénitentiaire et l’entreprise pro-inclusive doivent enrichir l’éventail de solutions mobilisables en 2021 pour rendre possible la réalisation des projets professionnels, de la valorisation des compétences des travailleurs en situation de handicap. Ces innovations constituent des évolutions majeures d’une réponse accompagnée de proximité au bénéfice des personnes en situation de handicap et des employeurs privés et publics dans les territoires en facilitant les transitions professionnelles. Elles permettent, tout en confortant la vocation économique et sociale des entreprises adaptées, de faire évoluer leur modèle en prenant en compte une plus grande mixité et diversité des publics accueillis. En effet, les personnes les plus éloignées du marché du travail, et notamment les bénéficiaires de minima sociaux dont l’allocation adulte handicapée (AAH) restent une cible prioritaire.
 
@@ -1064,7 +1034,6 @@ Plusieurs programmes du Plan d'investissement dans les compétences (PIC) renfor
 Enfin, dans le contexte de crises sanitaire et économique, le 23 juillet 2020, le Premier ministre a présenté les mesures du plan « #1jeune1solution » qui renforce sur plusieurs dispositifs mis en œuvre dans le programme 102. Ainsi, à la suite de la création des aides exceptionnelles à l'alternance, lancées au 1er juillet 2020,et à l’embauche des jeunes de moins de 26 ans, mise en œuvre depuis le 1er août 2020, de nombreux moyens supplémentaires vont être alloués à divers dispositifs, dont la création d’une nouvelle prestation d’accompagnement pour les jeunes décrocheurs de 16 à 18 ans (dans le cadre de l’obligation de formation) portée par l’Afpa « #Promo16-18, la route des possibles », le PACEA, la Garantie jeunes, ou le volontariat territorial en entreprises (VTE). L’ensemble des mesures liées au plan #1jeune1solution est décrit et financé dans la mission budgétaire dédiée au plan France Relance. Ces crédits viennent ainsi accroître les financements dédiés à ces mesures au sein du programme 102.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 37 -->
 
 <!-- tableau id=p037-t172 pages=37 -->
 - **Titre** : P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
@@ -1093,7 +1062,6 @@ Le dispositif d’activité partielle, porté jusque là par le programme 103, a
 Dès les annonces de déconfinement progressif, synonyme de reprise d’activité, le Gouvernement a décidé de réformer le dispositif d’activité partielle en deux volets : d’une part, le resserrement progressif de l’activité partielle « de droit commun », d’autre part la création du dispositif d’activité partielle de longue durée (APLD) pour soutenir l’emploi à moyen terme. L’APLD est un dispositif de soutien à l’activité économique qui offre la possibilité à une entreprise - confrontée à une réduction durable de son activité et ayant des perspectives de maintien de son activité - de diminuer l’horaire de travail de ses salariés, et de recevoir pour les heures non travaillées une allocation en contrepartie d’engagements, notamment en matière d’emploi et de formation. L’accès à ce dispositif est conditionné à la signature d’un accord collectif, au niveau de l’entreprise ou de la branche. Pour 2021, il sera financé intégralement dans le cadre de France relance sur la mission « Plan de relance » (programme 364), de même que la formation des salariés placés en activité partielle (via le FNE-formation).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 - Anticiper et accompagner les conséquences des mutations économiques sur l’emploi
 
@@ -1116,7 +1084,6 @@ Annoncé en 2017 et lancé au cours de l’année 2018, le plan d’investisseme
 Un rattrapage est en cours qui devrait permettre de résorber une grande partie du retard, d’ici la fin de l’année. En lien avec le Plan de relance qui permet de financer des parcours supplémentaires à destination des jeunes, les objectifs pour l’l’année 2021 sont en cours de révision avec l’ensemble des Régions  ; ils seront finalisés au quatrième trimestre 2020.  Au plan national, les phases de sélection des appels à projets du Plan d’investissement dans les compétences se sont poursuivies durant toute l’année 2020, Il s’agit des projets 100 % inclusion – la fabrique de la remobilisation (remobilisation et d’accompagnement social et à l’emploi ou à la formation pour 54 000 demandeurs d’emploi et chômeurs de longue durée et bénéficiaires du RSA), Intégration professionnelle des réfugiés, Repérage des invisibles (capter remobiliser les jeunes de 16 à 29 ans dits invisibles), Prépa’Apprentissage (préparer 100 000 jeunes souhaitant accéder à l’apprentissage, via un accompagnement en amont de la formation et dans l’entreprise) et Insertion par l’activité économique (permettre aux bénéficiaires des SIAE d’accéder à la formation).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 39 -->
 
 Face à la hausse prévisionnelle des entrées au chômage à venir, ces différentes actions sont essentielles car  la formation professionnelle des personnes en recherche d’emploi représente un levier pertinent de lutte contre le chômage en période basse du cycle économique. Les formations seront à la fois adaptées aux caractéristiques des publics accueillis et aux priorités sectorielles du Plan de relance. Le PIC bénéficiera, outre les financements prévus en PLF 2021 sur le programme 103, de financements supplémentaires financés sur la mission « Plan de relance » (programme 364).
 
@@ -1141,7 +1108,6 @@ Toutefois, la crise sanitaire et économique que traverse le pays fragilise cet 
 Afin de simplifier et rendre plus transparent le système de l'alternance et de la formation professionnelle, y compris dans la répartition et l’usage des fonds, l’établissement public France compétences a été créé au 1er janvier 2019.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Au-delà de ses missions de répartition des fonds, France compétences dispose d’un pouvoir de recommandations visant à assurer la convergence des niveaux de prise en charge des contrats d’apprentissage fixés par les branches professionnelles et à assurer une harmonisation dans les modalités et règles de prise en charge des projets de transition professionnelle par les commissions paritaires interprofessionnelles régionales.
 
@@ -1172,7 +1138,6 @@ Il se caractérise par une forte dimension interministérielle tant dans les ré
 - assurer la cohésion et l’équilibre des territoires et favoriser leur développement.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 41 -->
 
 Depuis le 1er janvier 2020, le programme 112 est placé sous la responsabilité de la direction générale des collectivités locales (DGCL) et géré par la nouvelle sous-direction de la cohésion et de l’aménagement du territoire (SDCAT). Pour mener à bien son action, la DGCL travaille étroitement avec l’Agence nationale de la cohésion des territoires (ANCT) et s’appuie, en région, sur les secrétaires généraux aux affaires régionales (SGAR) ainsi que sur les commissaires de massifs.
 
@@ -1199,7 +1164,6 @@ Le programme 112 participe à la politique interministérielle de l’État en f
 Par ailleurs, l’Agence nationale de la cohésion des territoires (ANCT), opérateur placé sous la tutelle des ministres en charge de l’aménagement du territoire, des collectivités locales et de la politique de la ville, participe également au suivi et à la mise en place de ces politiques. En effet, l’ANCT, à travers sa direction générale déléguée « Appui opérationnel et stratégique » et sa mission « Ruralité », est chargée, notamment, de favoriser le développement des territoires ruraux ainsi que de cerner et d’analyser les problématiques et les actions relatives à ces territoires. A ce titre, elle assure le suivi et la réflexion sur des chantiers thématiques tels que le tourisme, la culture et le patrimoine ou le développement rural et peut s’appuyer sur ses commissariats de massifs pour mettre en œuvre ces politiques au plus près des territoires.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p042-t152 pages=42 -->
 - **Titre** : P119 CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
@@ -1234,7 +1198,6 @@ L’action 1 du programme 119 concourt au soutien des investissements et projets
 La priorité « tourisme » a été identifiée en tant que telle dans les bilans de l’utilisation des crédits DETR remplis par les préfectures et consolidés au niveau central jusqu’à l’exercice 2016. Les catégories de suivi ont ensuite été rénovées afin d’opérer un suivi harmonisé des différents dispositifs de soutien à l’investissement en faveur des collectivités territoriales et ne permettent plus d’identifier les crédits fléchés sur cet axe. Pour rappel, en 2016, 335 projets, d’un montant total de 62,4 M€, ont bénéficié d’une subvention DETR au titre de la catégorie « tourisme ».
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 43 -->
 
 Les remontées d’information relatives à la DSIL n’ont jamais intégré de catégorie touristique, même si un certain nombre projets liés au développement touristique peuvent se rattacher aux priorités légales de cette dotation (art. L2334-2 du code général des collectivités territoriales) et donc être financés par elle.
 
@@ -1261,7 +1224,6 @@ La priorité tourisme n’est plus identifiée en tant que telle dans le suivi d
 Pour l’action 2, les crédits mentionnés sont consacrés à la compensation des transferts des monuments historiques, prévus par le III de l’article 97 de la loi LRL du 13 août 2004. Ils couvrent à la fois les dépenses de fonctionnement et d’investissement liées à ce transfert, ainsi que la rémunération des agents transférés à hauteur de 0,6 M€.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Les crédits mentionnés pour l’action 4 correspondent aux crédits de DGD dévolus depuis 2014 à 7 départements au titre des transferts des monuments historiques pour un montant de 702 333 €, notamment pour le transfert de 17 agents à deux départements.
 
@@ -1295,7 +1257,6 @@ En complément de l’action des collectivités, le ministère des outre-mer int
 L’État s’engage avec les collectivités dans plusieurs projets d’investissement du secteur touristique qui ont été inscrits dans les contrats de convergence et de transformation, signés en juillet 2019. Le ministère des outre-mer investira 10 millions d’euros sur 25 projets dans tous les territoires ultramarins, lesquels permettront notamment la rénovation de sentiers pédestres, la labellisation de produits touristiques, la création de cursus de formation dans le tourisme ou encore le développement de l’e-tourisme. Par ailleurs, le contrat de projets Etat-Polynésie française communes a prévu une enveloppe de 9,3 M€ pour ce secteur.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 45 -->
 
 5,8 M€ en AE et 2,5 M€ de CP ont été consommés au titre de 2019, dont 5,3 M€ en AE et 2,4 M€ en CP pour le seul territoire de la Polynésie française, et ce dans les infrastructures et l’aménagement des sites, en vue de développer l’attractivité de la collectivité. La signature tardive des contrats de convergence et de transformation, intervenue le 08 juillet 2019 entre l’État et les collectivités territoriales, a entraîné une programmation décalée par rapport aux années précédentes.
 
@@ -1328,7 +1289,6 @@ L’action du ministère de la Culture en matière de soutien à la création re
 L'offre culturelle permet d’encourager et de mieux diffuser les approches artistiques ainsi que des esthétiques nouvelles. L’offre contribue à renforcer l’attractivité et le rayonnement du territoire français : les divers événements culturels drainent chaque année des millions de visiteurs français et étrangers.  Les festivals d’été, plus particulièrement, créent de nouveaux relais touristiques et sont, à ce titre, de véritables accélérateurs économiques des territoires. Les Rencontres de la photographie d’Arles, par exemple, ont permis de générer en 2019 228 000 nuitées dans les hébergements arlésiens. Les retombées économiques directes ou indirectes pour la ville sont de 35 millions d’euros, et en matière d’emploi, le festival représente près de 100 temps plein à l’année.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Ce dynamisme culturel est lié au soutien apporté aux festivals, aux structures labellisées (centres dramatiques nationaux - CDN, centres chorégraphiques nationaux - CCN, scènes nationales - SN, scènes de musiques actuelles - SMAC, orchestres et opéras en région, mais aussi centres et fonds régionaux d’art contemporain par exemple) et aux nombreuses équipes artistiques indépendantes dans toutes les régions. Ces équipements sont la garantie d’une offre culturelle diversifiée susceptible de toucher tous les publics
 
@@ -1359,7 +1319,6 @@ Les services et opérateurs suivants participent à la mise en œuvre du program
 - un réseau dense de structures de création et de diffusion réparties sur l’ensemble du territoire et financées en partenariat avec les collectivités territoriales.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 47 -->
 
 <!-- tableau id=p047-t152 pages=47 -->
 - **Titre** : P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
@@ -1390,7 +1349,6 @@ En 2020, les crédits  budgétaires alloués permettront d’engager les action
 - Structuration de l’offre par la qualité : la qualité des prestations touristiques et de l’accueil des touristes reste une préoccupation permanente pour la destination France, qui justifie une intervention de l’Etat dans l’animation de cette politique auprès des entreprises du tourisme. Les marques nationales du tourisme (Qualité tourisme, tourisme & handicap, destination pour tous) constituent un outil de politique publique, permettant de concrétiser la qualité d’accueil et d’orienter les entreprises dans leur management pour une qualité de prestations. En 2020, le budget a permis de financer les outils informatiques à destination des entreprises (site vitrine grand public, outils d’auto-évaluation, référentiels, présentation de la stratégie) permettant d’animer cette stratégie. La procédure est, elle, externalisée en partie auprès des acteurs des territoires (réseau des comités départementaux du tourisme Tourisme & Territoires, relais qualité territoriaux).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 - Veille et intelligence économique sur le tourisme : il s’agit de poursuivre l’exploitation d’un outil structurant et très demandé par tous acteurs du tourisme : Veilleinfotourisme.fr. Avec plus de 17 000 visiteurs unitaires par mois, 44 500 pages vues (chiffres de novembre), une newsletter envoyée à 8 000 abonnés (et 17 500 abonnés Twitter), cette plateforme d’intelligence économique de la DGE met à disposition des acteurs du tourisme l’ensemble des informations stratégiques sur le tourisme, y compris les études et statistiques, provenant de plus de 600 sources. Elle est devenue une action de référence de l’Etat en termes de veille pour tout un secteur économique.
 
@@ -1413,7 +1371,6 @@ Pour le PLF 2021, les moyens de l’action n° 23 du programme 134 sont réparti
 Ces crédits seront transférés en gestion du programme 134 (DGE) vers le programme 220 (INSEE). En effet, depuis 2019, l’enquête « Suivi de la demande touristique » (SDT) des Français est reprise par l’INSEE. Ces CP permettront de couvrir les dépenses engagées sur ce marché. Les marchés SDT à venir seront soutenus via le programme 220.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 49 -->
 
 Il n’est pas prévu de crédits d’intervention pour la sous-action « Soutien aux filières – Tourisme » au PLF 2021 dans la mission « Économie ».
 
@@ -1454,7 +1411,6 @@ Les contrôles sont centrés sur les thèmes prioritaires qui ont été resserr�
 3 - Les activités et produits liés au bien-être et aux loisirs.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 L’administration centrale a également décidé d’élargir la couverture géographique nationale de l’OIV pour tenir compte du redéploiement possible des français dans des zones du territoire traditionnellement moins prisées des estivants. Pour cela, en plus des 48 départements initialement engagés, l’OIV 2020 a été ouverte à tous les autres départements volontaires, sans restriction autre que les 10 035 visites maximum à réaliser collectivement au niveau national. En conséquence, 69 départements participent à l’OIV 2020. L’OIV concerne les départements touristiques ainsi que l’ensemble du réseau autoroutier.
 
@@ -1488,7 +1444,6 @@ Non concerné.
 Il n'est pas possible de distinguer la part affectée au tourisme sur les crédits destinés à l'aide à l'insertion et à la qualification professionnelle alloués au service militaire adapté (SMA).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 51 -->
 
 Le programme 138 « Emploi Outre-mer » a pour finalité de faciliter :
 
@@ -1523,7 +1478,6 @@ Dans le secteur du tourisme, de l’hôtellerie et de la restauration, le SMA co
 Le programme 149 contribue à la « Compétitivité et à la durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture ». Ce programme vise à intervenir en synergie avec les fonds européens (FEADER, FEAMP) pour favoriser la compétitivité des exploitations et des entreprises, qui sont confrontées à des marchés nationaux et internationaux instables et à la nécessité de s'adapter à des exigences environnementale croissantes et à une demande soutenue en matière de sécurité et de qualité des produits.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -1552,7 +1506,6 @@ Les autres actions environnementales concernent principalement la mesure « gra
 Les missions précitées sont confiées à l’ONF par l’État en conformité avec le code forestier et selon les termes du contrat d’objectifs et de performance (COP) signé avec l’établissement. Les montants des conventions annuelles sont prévus en application de ce contrat d’objectifs. Ces missions d’intérêt général sont payées à coût complet. Un nouveau contrat d'objectifs et de performance de l'ONF pour la période 2021-2025, négocié au cours de l'année 2020, revalorise le montant des MIG, avec une évolution de leur contour liée à une augmentation des risques suite au changement climatique.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 53 -->
 
 Ces crédits financent les charges de fonctionnement et de personnel (fonctionnaires et ouvriers) de l’ONF et les travaux associés aux missions de service public que lui confie l’État (dunes littorales, RTM, DFCI).
 
@@ -1601,7 +1554,6 @@ Les services du ministère de l’agriculture et de l’alimentation (MAA) parti
 - au niveau déconcentré : les directions régionales de l’alimentation, de l’agriculture et de la forêt (DRAAF), les directions départementales des territoires (DDT), les commissariats de massifs.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Une partie de ces actions est également mise en œuvre par l'ONF, notamment dans le cadre des missions d’intérêt général.
 
@@ -1641,7 +1593,6 @@ Le CGDD a ainsi mobilisé 68 623 € en AE et en CP en 2019 en faveur d’associ
 - 9 000 € à l’association Noeux Environnement, pour la protection des milieux naturels, le maintien de la biodiversité et le développement de l’insertion professionnelle. L’association organise des sorties à la découverte de la faune et de la flore, guidé par un animateur et promeut les produits de la région en organisant la vente de légumes de saison.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 55 -->
 
 Le montant prévisionnel de l’enveloppe a été revu à la hausse et s’établit à 60 000 € au PLF 2021. Aucune mesure post-covid 19 n’a été prévue.
 
@@ -1683,7 +1634,6 @@ L’ensemble des opérations ainsi mises en œuvre participent à l’attractivi
 En second lieu, le PITE concourt à la politique transversale par le plan de lutte contre la prolifération des algues vertes mis en œuvre en Bretagne depuis 2010 dans le cadre de l’action 02 « Eau agriculture en Bretagne ». Au-delà des actions préventives et de la mobilisation pour améliorer les connaissances sur ce phénomène, il apporte un soutien financier aux communes pour le ramassage des algues échouées sur les plages. Cette mesure favorise ainsi les conditions d’accueil des touristes dans cette région.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Enfin, depuis 2018, l’action 09 « Littoral 21 » traduit la mobilisation de l’État en faveur du développement du territoire littoral de l'Occitanie dans le cadre du "Plan Littoral 21 pour la Méditerranée" dont le premier accord-cadre a été   signé en mars 2017 entre l’État, la région Occitanie et la Caisse des dépôts et consignations. Ce plan se décline autour de 3 axes (la résilience écologique, l’innovation économique et l’accueil et la cohésion sociale) qui concourent à développer l’attractivité touristique de l’Occitanie.
 
@@ -1723,7 +1673,6 @@ Concernant l’action 04 (PEI Corse), l’AFITF intervient en tant que contribut
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 57 -->
 
 ## MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -1752,7 +1701,6 @@ En novembre 2017, le ministère de la Culture avait présenté la stratégie plu
 - le loto et les jeux de grattage en faveur du patrimoine, permettant le financement du dispositif « patrimoine en péril », ont rencontré un grand succès. La totalité des gains (22 M€ au titre de la première édition et 25 M€ au titre de la deuxième édition) a abondé un fonds géré par la Fondation du patrimoine et dédié exclusivement à la réhabilitation du patrimoine en péril (protégé et non protégé) identifié par la mission confiée par le Président de la République à M. Stéphane Bern et pour laquelle une plateforme de signalement a été ouverte sur le site internet du ministère de la Culture. Ce nouveau dispositif, qui confirme l’intérêt des Français pour leur patrimoine, a permis de soutenir 269 projets publics ou privés en 2018 et 121 nouveaux en 2019, répartis sur tout le territoire. Il est reconduit en 2020. Cette troisième campagne permettra de soutenir 103 monuments publics et privés en péril répartis sur tout le territoire – dont une grande majorité fera parallèlement l’objet d’une souscription populaire – et de façon plus conséquente viendra en aide à 18 édifices, chacun emblématique d’une région.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 - Démarche de protection et revitalisation des centres urbains
 
@@ -1781,7 +1729,6 @@ Une convention cadre a été signée le 19 janvier 2018 pour une durée de trois
 - développer des services touristiques et culturels innovants.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 59 -->
 
 - Politique de labellisation, permettant de mettre en valeur des sites patrimoniaux et de donner une meilleure visibilité à des sites exceptionnels :
 
@@ -1812,7 +1759,6 @@ Les actions n° 1, 2 et 3 ont vocation à figurer au sein de ce document de poli
 - Action n° 2 « Architecture et espaces protégés » : la mise en œuvre de cet axe suit quatre directions : développer la sensibilisation et la formation à l’architecture du grand public et de l’ensemble des acteurs publics et privés de la construction et du cadre de vie ; renforcer la reconnaissance du patrimoine architectural des XXème et XXIème siècles et développer la capacité d’intervention architecturale sur la transformation du cadre bâti existant ; soutenir la démarche expérimentale de projets architecturaux et urbains et encourager les passerelles entre univers professionnels du cadre de vie, en lien avec les acteurs de la recherche et enfin favoriser les évolutions en matière de structuration de la profession d’architecte, afin notamment de pouvoir répondre aux enjeux sociétaux, au nécessaire développement de l’architecture du quotidien, et aux mutations de la commande ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 - Action n° 3 « Patrimoine des musées de France » : la politique du ministère de la culture en faveur des musées permet de renforcer la protection des collections tout en prenant pleinement en compte le rôle croissant des collectivités territoriales.
 
@@ -1853,7 +1799,6 @@ Les services participant à la mise en œuvre du programme sont :
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 61 -->
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT A LA POLITQUE TRANSVERSALE
 
@@ -1894,7 +1839,6 @@ Ces crédits sont notamment mis en œuvre sous la forme de subventions versées 
 L’ensemble des crédits de l’action 4 participe à la politique transversale favorisant l’attractivité du territoire et ainsi le développement du tourisme à travers notamment l’octroi de bourses d’études dans le domaine universitaire et des participations à des programmes de bourses.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 - Action 5 : « Agence pour l’enseignement français à l’étranger »
 
@@ -1929,7 +1873,6 @@ Les crédits consacrés à la politique transversale du tourisme correspondent :
 - pour l’action 7 : à l’intégralité des crédits.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 63 -->
 
 ## SUIVI DES CRÉDITS LIES A LA LUTTE CONTRE L’EPIDEMIE DE COVID-19
 
@@ -1966,7 +1909,6 @@ Ainsi, les activités de l’Institut Français, principal opérateur en matièr
 L’Agence pour l’enseignement français à l’étranger (AEFE) est l’opérateur pivot en charge du réseau des établissements d’enseignement français pour les communautés expatriées et locales dans 137 pays du monde.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Campus France participe à la politique de mobilité universitaire et scientifique ainsi qu’à la promotion de l’attractivité française.
 
@@ -1995,7 +1937,6 @@ Ce programme participe indirectement à la politique du tourisme à travers le d
 Ainsi, le programme 203 finance d’une part, indirectement l’amélioration de l’offre du tourisme fluvial par le versement d’une subvention pour charges de service public (SCSP) à Voies navigables de France (VNF), opérateur chargé de l’exploitation, de l’entretien, de la modernisation et du développement du réseau fluvial, dont une partie est dédiée au tourisme, et d’autre part, participe au développement d’un tourisme social en favorisant l’accès d’un public élargi aux vacances par le biais de tarifs sociaux mis en œuvre par la SNCF pour certaines catégories d’usagers.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 65 -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -2026,7 +1967,6 @@ Les crédits identifiés comme participant à la politique tourisme relèvent du
 Il est à noter que la méthodologie de calcul de ces tarifs sociaux ainsi que leur périmètre ont vocation à être questionnés dans le cadre de la prochaine ouverture à la concurrence des services ferroviaires.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## SUIVI DES CRÉDITS LIES A LA LUTTE CONTRE L’EPIDEMIE DE COVID-19
 
@@ -2068,7 +2008,6 @@ Celle-ci se concentre essentiellement vers :
 - le soutien à la qualité et au développement du pavillon français ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 67 -->
 
 - la participation à la protection de l’environnement marin et littoral, notamment la préparation à la lutte contre les pollutions maritimes par hydrocarbures (volet terrestre du plan POLMAR) ;
 
@@ -2095,7 +2034,6 @@ Grâce à son action interministérielle, le programme contribue à préserver l
 La communication est également un enjeu majeur des politiques publiques dans ce secteur : la filière des activités nautiques est hétérogène et représente un public important (environ 5 millions de plaisanciers réguliers et 14 millions de pratiquants réguliers ou occasionnels du nautisme). Concernant la connaissance du secteur, le ministère développe des bases d'informations, permettant la constitution de données précises sur les ports de plaisance français maritimes et en eaux intérieures. De même, le système national d’observation de la sécurité des activités nautiques est un observatoire interministériel créé en juillet 2015 qui vise à mieux connaître les caractéristiques des accidents relatifs à la plaisance et aux sports nautiques, à des fins de prévention.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -2142,7 +2080,6 @@ En cas de pollution marine majeure, le volet POLMAR/Terre de l’ORSEC départem
 Les moyens mis à disposition du préfet maritime pour Polmar/Mer sont principalement ceux de la marine nationale.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 69 -->
 
 Les moyens matériels mis à disposition des préfets de département pour la lutte sur le littoral relèvent principalement, eux, du programme 205 de la Direction des affaires maritimes et sont fournis par les 14 centres de stockage rattachés aux directions de la mer outre- mer et aux directions interrégionales de la mer en métropole. Les services départementaux de l’État assurent la mise en œuvre du dispositif Polmar/Terre: estimation des besoins en matériel pour la lutte, organisation de la réception des moyens de lutte, participation à l'organisation du nettoyage du littoral, activation des marchés de crise anticipés (notamment pour le stockage provisoire et l’évacuation des déchets).
 
@@ -2176,7 +2113,6 @@ La mortalité routière varie durant l’année. Le premier trimestre est habitu
 La mortalité lors des grandes migrations, départs et retours coïncidant avec les vacances scolaires, a fortement diminué ces dernières années car ces trajets s’effectuent majoritairement sur le réseau autoroutier, aux caractéristiques géométriques plus sûres. La gravité des accidents est réduite par les interdictions de circulation des poids lourds et transports d’enfants et par le port plus fréquent de la ceinture de sécurité.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Juillet et août rassemblent presque un quart de la mortalité des enfants de 0-14 ans sur les cinq dernières années (105 enfants tués sur 465, dont 22 piétons et 67 passagers de VT) et, en 2019, un cinquième de la mortalité annuelle (618 personnes tuées sur 3 244). Néanmoins, la mortalité de ces deux mois est en baisse de  26 % par rapport à 2010.
 
@@ -2201,7 +2137,6 @@ Un concours de photographies sur les aires d’autoroutes via Instagram, organis
 De plus, chaque année, la délégation à la sécurité routière s’adresse au public jeune, particulièrement exposé aux dangers de la route, à travers des campagnes estivales telles que « Professeur Slow » ou « Sam, le conducteur désigné », les incitant à choisir une personne qui s’engagera à rester sobre pendant la soirée afin de conduire au retour en toute sécurité.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 71 -->
 
 Plusieurs partenariats ont été à nouveau conclus en 2020 avec les radios dont l’audience est majoritairement composée d’un public jeune : NRJ, FUN et SKYROCK. Ces partenariats ont donné lieu à la diffusion de spots ou de messages à l’antenne, à des tournées estivales dans les stations balnéaires et à des actions sur les réseaux sociaux de ces radios. Enfin, de nombreux objets promotionnels ont été distribués à cette occasion.
 
@@ -2230,7 +2165,6 @@ La mise en œuvre des politiques relatives à ce programme s’organise de la ma
 Le programme s’appuie également sur des partenariats nationaux et locaux, en particulier avec les collectivités territoriales et les milieux professionnels (entreprises, CNAMTS, assurances) et associatifs.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p072-t164 pages=72 -->
 - **Titre** : P217 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
@@ -2266,7 +2200,6 @@ La DAEI subventionne également l’association CIPRA-France, qui continue de co
 L’action n° 6 « Actions nationales, européennes et internationales en faveur du développement durable » a contribué financièrement à hauteur de 100 000 € au programme des Nations unies « Tourisme durable » en 2019. La contribution pour 2020 était évaluée à 100 000 € en LFI 2019 et devrait s'élever à 100 000 € en 2021.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 73 -->
 
 L’action n° 6 « Actions nationales, européennes et internationales en faveur du développement durable » inclut également en 2020 comme les années précédentes une subvention de 27 000 € à la CIPRA-France.
 
@@ -2304,7 +2237,6 @@ Dans ce cadre, l'État soutient notamment l'organisation en France de grandes ma
 Ainsi, en 2020 se sont tenus les Jeux Olympiques de la Jeunesse, un tournoi qualificatif olympique (TQO) de basket, le championnat d’Europe de badminton, avant que le confinement ne soit imposé suite à la crise COVID 19. La France organisera fin 2020 la coupe du monde slalom en canoë- kayak et un Championnat du Monde (CM) de Judo sourds, en 2021 un TQO de karaté, un TQO de handball masculin, un TQO de Boxe, un TQO de Tir à l’Arc, l’Euro de Basket 3x  3, l’Euro de basket féminin, les Championnats d’Europe (CE) d’handisport Boccia, les CM de patinage synchronisés juniors, deux championnats du Monde de vol en planeur, les CM de vol libre, en 2022 les CM de golf, les Gymnasiades, les CM de Patinage artistique et danse,  les CM de cyclisme sur piste, les CM de cyclisme BMX, les CM de Pelote Basque, en 2023 la coupe du monde de rugby et les CM de ski alpin. Liste complète sur  : http://www.sports.gouv.fr/grands-evenements/delegue-interministeriel/evenements/article/calendrier-des-gesi-2018-2024
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Ces manifestations constituent des pôles d’attractivité déplaçant des sportifs de haut niveau, leurs cadres techniques, les responsables des fédérations sportives internationales, les médias nationaux et internationaux, des représentants du monde de l’entreprise, des spectateurs français ou étrangers et attirent autant de touristes potentiels au sein des territoires recevant ces événements.
 
@@ -2337,7 +2269,6 @@ S’agissant de l’action 1, la direction des sports contribue aux politiques p
 - la contribution à la mise en œuvre du volet sport du plan «qualité tourisme».
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 75 -->
 
 Les crédits de l’action 2, qui ont également un impact sur le tourisme, correspondent aux investissements dans les communes classées touristiques et aux études d’impact d’accueil des grands événements sportifs internationaux.
 
@@ -2366,7 +2297,6 @@ Quelques chiffres-clés méritent d'être rappelés :
 - un impact économique de court terme global de l'Euro évalué à 1,222 Mds€.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Cette étude, qui a été pleinement validée par la communauté scientifique, présente in fine plusieurs atouts :
 
@@ -2399,7 +2329,6 @@ A visée plus exploratoire, l’étude des impacts sociaux et environnementaux p
 Outre ces GESI, l’Etat soutient l’organisation des Jeux olympiques et paralympiques d'été en 2024. Ce soutien faisant l’objet d’un programme spécifique, le programme P350, la contribution de ce programme au DPT fait l’objet d’une présentation séparée.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 77 -->
 
 Concernant l’action 3, les campagnes de prévention en montagne et milieu nautique et aquatique permettent de sensibiliser les pratiquants aux règles essentielles de sécurité tout en promouvant la pratique des activités sportives. Ces campagnes se traduisent par la réalisation de nombreux outils (mémentos, affiches, fiches sécurité etc…), qui sont diffusés en versions imprimées, notamment sur des espaces prévention dans les offices de tourisme, syndicats d’initiative, bureaux des guides, et numériques. Pour les touristes étrangers, de nombreux outils sont traduits en anglais et en espagnol, ainsi qu’en néerlandais et en italien pour la campagne hivernale. Par ailleurs, deux sites internet, www.preventionhiver.sports.gouv.fr et www.preventionete.sports.gouv.fr , permettent aux usagers, français ou étrangers, de retrouver en ligne l’ensemble des outils de prévention ainsi que les principales règles de sécurité à respecter pour les activités en montagne et en milieu nautiques, aquatique et subaquatique.
 
@@ -2430,7 +2359,6 @@ Les partenaires suivants contribuent à la mise en œuvre du programme dans le d
 Jusqu’au PLF 2021, le programme 224 « Transmission des savoirs et démocratisation de la culture » regroupe les politiques transversales de l’État dans le domaine culturel. A travers ce programme, ministère de la Culture a pour mission fondamentale de favoriser l’accès des citoyens à la culture, en s’attachant notamment à soutenir le réseau des établissements d’enseignement supérieur culturel (ESC), à développer l’éducation artistique et culturelle (EAC) auprès des jeunes d’âge scolaire et universitaire, à encourager les pratiques artistiques de l’ensemble de la population et à mener des politiques ciblées tant à l’égard de catégories de publics spécifiques que dans les zones défavorisées, dont les habitants sont éloignés de l'offre culturelle pour des raisons géographiques, économiques ou sociales. Le programme 224 est aussi le programme de soutien au développement de la coopération européenne et internationale en matière culturelle, aux études et statistiques, au numérique et regroupe les dépenses de fonctionnement du ministère. Enfin, depuis le PLF 2019, la politique de l’État relative au patrimoine linguistique est transférée du programme 175 « Patrimoines » vers le programme 224.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 A compter du PLF 2021, les politiques de l’État dans le domaine culturel portées auparavant, d’une part, par le programme 186 « Recherche culturelle et culture scientifique » et, d’autre part, par le programme 224, sont regroupées au sein du nouveau programme 361 « Transmission des savoirs et démocratisation de la culture ». Le programme 224 est désormais nommé « Soutien aux politiques du ministère de la culture » et conserve les dépenses de fonctionnement du ministère ainsi que celles relatives à l’action internationale.
 
@@ -2459,7 +2387,6 @@ Depuis le déclenchement de la crise sanitaire, qui a considérablement impacté
 - notre pays a la chance de disposer d’une offre culturelle, patrimoniale et artistique, d’une exceptionnelle densité, bien répartie géographiquement et s’adressant à tous les publics ; aussi, celle-ci a un rôle essentiel à jouer dans la relance du tourisme intérieur, puis international ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 79 -->
 
 - les dispositifs #culturecheznous et #Cet été je visite la France ont fortement marqué les esprits, dans un contexte où l’innovation numérique impacte fortement le tourisme.
 
@@ -2478,7 +2405,6 @@ Au-delà des crédits budgétaires, les dépenses fiscales en faveur du cinéma 
 En 2020, le programme 224 a obtenu 2 M€ au titre de la sécurisation des sites et évènements culturels. Ce dispositif, qui a pris le relai à partir de 2019 du fonds d’urgence initialement porté par le Centre national de la chanson et des variétés et du jazz (CNV), sert à améliorer les conditions de sécurité d’accueil du public dans un contexte de menaces. Il permet de rassurer les touristes et in fine d’améliorer l’attractivité du secteur culturel et des territoires. Ce fonds est reconduit en PLF 2021.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -2514,7 +2440,6 @@ L’État a pris également toute sa part à la rédaction des statuts du Comit�
 L’État construit enfin, dès à présent, un programme interministériel d’héritage visant à développer la place du sport dans la société et à atteindre l’objectif assigné par le Premier ministre à la ministre des sports consistant à augmenter de 3 millions le nombre de pratiquants d’une activité physique et sportive. Ce programme comporte plusieurs mesures de nature à améliorer l’attractivité touristique de notre pays, qui ont fait l’objet d’une validation par le Conseil interministériel du Tourisme (CIT) présidé par le Premier ministre le 19 juillet 2018.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 81 -->
 
 5Cartographie des emplois directement mobilisés par l’organisation des Jeux Olympiques et Paralympiques de 2024 (analyse réalisée par le Comité d’organisation des Jeux Olympiques et Paralympiques de 2024, en lien avec le Centre de Droit et d’Economie du Sport de Limoges et le groupe Amnyos, mars 2019)
 
@@ -2545,7 +2470,6 @@ La SOLIDEO est la seule structure concernée par l’action 1.
 Son conseil d’administration comporte 50 % de représentants de l’État (11 ministères concernés et le délégué interministériel aux Jeux Olympiques et Paralympiques).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Les autres personnalités participant à ce CA sont les responsables exécutifs des 12 autres financeurs publics précités, le président du COJO, du Comité national olympique et sportif français (CNOSF), du Comité paralympique et sportif français (CPSF), deux représentants du personnel et deux personnalités qualifiées désignées par le Premier ministre choisies, l’une parmi les représentants des organisations représentatives des salariés et l’autre parmi les représentants des organisations représentatives des employeurs.
 
@@ -2574,7 +2498,6 @@ A partir de 2021, les politiques de l’État ayant pour objet de produire des c
 Le programme 186 participe d’une manière indirecte à la politique du tourisme en rendant accessible au plus grand nombre la culture scientifique et technique. Il vise également à la diffuser aux niveaux national et international grâce à la mise œuvre de partenariats avec les autres acteurs intervenant dans ce domaine, contribuant ainsi à renforcer l’attractivité et le rayonnement de la France à l’étranger.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 83 -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -2609,7 +2532,6 @@ Les services et opérateurs suivants participent à la mise en œuvre du program
 - Universcience.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p084-t152 pages=84 -->
 - **Titre** : P612 NAVIGATION AÉRIENNE
@@ -2644,7 +2566,6 @@ Dans ce contexte, la DSNA continuera à contribuer à l’attractivité économi
 En effet, le transport aérien doit devenir un secteur clef en matière de lutte contre le réchauffement climatique. La clientèle, en particulier touristique, y est de plus en plus sensible. La DSNA jouera un rôle important et porte un certain nombre de projets visant à réduire la consommation d’énergie et la pollution sonore, notamment au moyen de l’amélioration des trajectoires (free route, descente continue, …).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 85 -->
 
 ## MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -2688,7 +2609,6 @@ Pour le compte de la DSNA, les services participant à la mise en œuvre du prog
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -2715,7 +2635,6 @@ Enfin, une opération « on pose pour la pause » a été reconduite pendant l�
 Les crédits du programme 751 consacrés à la politique transversale « Tourisme » sont imputés sur l’unité budgétaire n° 06 intitulée « Communication » de l’action n° 03 « Soutien au programme ».
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 87 -->
 
 ## PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
@@ -2741,4 +2660,3 @@ Les crédits du programme 751 consacrés à la politique transversale « Tourism
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement des aides aux collectivités pour l’électrification rurale
 
@@ -99,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### FINANCEMENT DES AIDES AUX COLLECTIVITÉS POUR L’ÉLECTRIFICATION RURALE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement des aides aux collectivités pour l’électrification rurale Mission PRÉSENTATION DU COMPTE PLR 2012 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -114,7 +111,6 @@ a) Les aides liées au financement d'une partie du coût des travaux de dévelop
 b) Les frais liés à la gestion de ces aides.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 Financement des aides aux collectivités pour l’électrification rurale ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -134,7 +130,6 @@ b) Les frais liés à la gestion de ces aides.
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement des aides aux collectivités pour l’électrification rurale Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -149,7 +144,6 @@ b) Les frais liés à la gestion de ces aides.
 Conformément à l’article 7 de la loi n° 2011-1978 de finances rectificative pour 2011, le CAS FACÉ est alimenté par une contribution due par les gestionnaires des réseaux publics de distribution d’électricité, codifiée à l’article L. 2224-31 du code général des collectivités territoriales (CGCT). Les modalités déclaratives et de paiement de ladite contribution sont complétés par une instruction fiscale en date du 29 mars 2012 publiée au bulletin officiel des impôts du 6 avril 2012. Pour 2012, la contribution des gestionnaires de réseaux publics de distribution d’électricité a majoritairement été acquittée mensuellement, pour un montant de l’ordre de 28 M€ par mois. En effet, les principaux contributeurs au CAS FACÉ sont soumis au régime normal mensuel d’imposition en matière de TVA. Les contributions versées au bénéfice des aides à l’électrification rurale étant acquittées comme en matière de TVA, celles-ci sont donc généralement calculées mensuellement et liquidées le mois suivant. A ce titre, la contribution de décembre 2012 a été acquittée en janvier 2013, d’où l’écart constaté entre la prévision de recettes prévue en LFI et l’exécution constatée. Les recettes 2012 du compte s’élèvent donc à 367,5 M€, après prise en compte du transfert de la trésorerie de l’ancien fonds d’amortissement des charges d’électrification rurale (FACÉ) à hauteur de 18,8 M€ et enregistrée en qualité de recettes diverses ou accidentelles.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 Financement des aides aux collectivités pour l’électrification rurale RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -171,7 +165,6 @@ Conformément à l’article 7 de la loi n° 2011-1978 de finances rectificative
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement des aides aux collectivités pour l’électrification rurale Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -186,7 +179,6 @@ Conformément à l’article 7 de la loi n° 2011-1978 de finances rectificative
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 Financement des aides aux collectivités pour l’électrification rurale RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -201,7 +193,6 @@ Conformément à l’article 7 de la loi n° 2011-1978 de finances rectificative
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 793 -->
 
 # Électrification rurale
 
@@ -218,7 +209,6 @@ Conformément à l’article 7 de la loi n° 2011-1978 de finances rectificative
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Électrification rurale Programme n° 793 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -249,7 +239,6 @@ Le programme 793, dit « programme principal »,  comporte les aides mentionnée
 Enfin, le programme 793 supporte également les dépenses de fonctionnement inhérentes à la gestion des aides à l’électrification rurale. Un sous-programme intitulé « Fonction support » est prévu à cet effet dans la nomenclature d’exécution du programme définie pour 2013.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 793 Électrification rurale 17 -->
 
 ### OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -260,7 +249,6 @@ A titre exceptionnel, le CAS FACÉ ne présente pas d’objectifs et d’indicat
 - pour les dépenses : décret n° 2013-46 du 14 janvier 2013 relatif aux aides à l’électrification rurale et l’arrêté du 27 mars 2013 pris en application dudit décret.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -297,7 +285,6 @@ A titre exceptionnel, le CAS FACÉ ne présente pas d’objectifs et d’indicat
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 793 Électrification rurale 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -317,7 +304,6 @@ A titre exceptionnel, le CAS FACÉ ne présente pas d’objectifs et d’indicat
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -340,7 +326,6 @@ A titre exceptionnel, le CAS FACÉ ne présente pas d’objectifs et d’indicat
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 793 Électrification rurale 21 -->
 
 <!-- tableau id=p021-t170 pages=21 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -376,14 +361,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La faible consommation des CP 2012 du P 793 au titre des engagements contractés en 2012 par le CAS FACÉ soit 301 M€, ou repris de l’ancien fonds d’amortissement des charges d’électrification rurale (FACÉ), soit 395,6 M€, est liée à la mise en place des nouvelles procédures de gestion des aides à l’électrification rurale. Les méthodes de gestion et de paiement des aides à l’électrification rurale étant anciennes et souvent contraires aux règles de gestion des deniers publics, celles-ci ont nécessité une réforme juridique du dispositif existant en concertation avec l’ensemble des acteurs concernés : syndicats d’électrification assurant la maîtrise d’ouvrage de travaux menés sur le réseau de distribution d’électricité situé en zone rurale, gestionnaires de réseaux, représentants de l’État, instances consultatives (conseil supérieur de l’énergie, conseil à l’électrification rurale…). Conformément aux dispositions de l’article 7 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011, le CAS FACÉ a repris, lors de sa création au 1er janvier 2012, l’ensemble des droits et obligations de l’ancien fonds FACÉ. La reprise des engagements contractés par cet ancien fonds a nécessité l’ouverture de 410 M€ d’AE directement dans Chorus, dont 395,6 M€ sur le P 793. Le passif du fonds FACÉ a été pour partie soldé en 2012 pour un montant total de 202 M€, dont 199,5 M€ pour le P 793. Au 31/12/12, les restes à payer au titre des engagements contractés par l’ancien fonds FACÉ s’élèvent donc à 208 M€, soit 196,1 M€ pour le P 793. En cohérence, une ouverture exceptionnelle d’AE est demandée dans le cadre du projet de loi de règlement, afin de procéder à la régularisation ex post de cette reprise d’engagement en comptabilité budgétaire. Il convient par ailleurs de souligner que cette opération exceptionnelle de reprise du passif d’un ancien fonds extrabudgétaire a permis de continuer à engager en 2012 de nouvelles aides à l’électrification rurale au bénéfice des collectivités territoriales.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 793 Électrification rurale 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -423,7 +406,6 @@ La consommation négative correspond à des subventions imputées à tort en dé
 L’écart entre la prévision d’AE et sa réalisation s’explique par la reprise par l’État de l’ensemble des droits et obligations de l’ancien fonds FACÉ. Concernant les CP, l’écart entre la prévision et la consommation découle pour partie de la mise en place de nouvelles règles de gestion du CAS FACÉ, notamment la mise en place d’un versement des aides conditionné par l’exécution constatée des travaux (paiement sur factures). A la demande des bénéficiaires des aides, un versement prévisionnel de trésorerie, à hauteur de 10 % de l’aide, peut toutefois leur être accordé afin de leur éviter de préfinancer sur leurs ressources propres les travaux éligibles.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Eu égard, à la mise en œuvre progressive en 2012 des nouvelles règles de gestion des aides à l’électrification rurale, les ministres en charge du budget et la ministre chargée de l’énergie ont autorisé à titre exceptionnel les bénéficiaires desdites aides à pouvoir présenter des projets de financement au titre de la programmation 2012 jusqu’au 31 mars 2013. Les projets de travaux afférents seront donc engagés en 2013 dans la comptabilité publique.
 
@@ -459,7 +441,6 @@ Les dépenses non consommées en 2012 feront l’objet d’un report de charge s
 A cette consommation, s’ajoutent 4 636 € en AE et 3 757 € en CP, imputés par erreur sur l’action 01 du programme, ce qui porte, en réalité, les dépenses de fonctionnement à 18 245 € en AE et 17 218 € en CP.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 794 -->
 
 # Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries
 
@@ -474,7 +455,6 @@ OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLE
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -493,7 +473,6 @@ Le responsable de programme a changé en fin d’année 2012 : Pierre-Franck CHE
 - maîtrise de la demande en électricité. Ces sous-programmes ont pour objet d’aider à la réalisation de travaux sur les réseaux publics de distribution de l’électricité, sous maîtrise d’ouvrage des autorités organisatrices mentionnées à l’article L. 2234-31 du CGCT.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries RAPPORT ANNUEL DE PERFORMANCES Programme n° 794 27 -->
 
 ### OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -504,7 +483,6 @@ A titre exceptionnel, le CAS FACÉ ne dispose pas d’objectifs et d’indicateu
 - pour les dépenses : décret n° 2013-46 du 14 janvier 2013 relatif aux aides à l’électrification rurale et l’arrêté du 27 mars 2013 pris en application dudit décret.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -537,7 +515,6 @@ A titre exceptionnel, le CAS FACÉ ne dispose pas d’objectifs et d’indicateu
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2012 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794 29 -->
 
 <!-- tableau id=p029-t236 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -555,7 +532,6 @@ A titre exceptionnel, le CAS FACÉ ne dispose pas d’objectifs et d’indicateu
 (*) y.c. FDC et ADP
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -576,7 +552,6 @@ A titre exceptionnel, le CAS FACÉ ne dispose pas d’objectifs et d’indicateu
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries JUSTIFICATION AU PREMIER EURO Programme n° 794 31 -->
 
 <!-- tableau id=p031-t170 pages=31 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -612,14 +587,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries Programme n° 794 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La faible consommation des CP 2012 du P 794 au titre des engagements contractés en 2012 par le CAS FACÉ, soit 0 €, ou repris de l’ancien fonds d’amortissement des charges d’électrification rurale (FACÉ), soit 14,4 M€, est liée à la mise en place des nouvelles procédures de gestion des aides à l’électrification rurale. Les méthodes de gestion et de paiement des aides à l’électrification rurale étant anciennes et souvent contraires aux règles de gestion des deniers publics, celles-ci ont nécessité une réforme juridique du dispositif existant en concertation avec l’ensemble des acteurs concernés : syndicats d’électrification assurant la maîtrise d’ouvrage de travaux menés sur le réseau de distribution d’électricité situé en zone rurale, gestionnaires de réseaux, représentants de l’État, instances consultatives (conseil supérieur de l’énergie, conseil à l’électrification rurale…). Conformément aux dispositions de l’article 7 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011, le CAS FACÉ a repris, lors de sa création au 1er janvier 2012, l’ensemble des droits et obligations de l’ancien fonds FACÉ. La reprise des engagements contractés par cet ancien fonds a nécessité l’ouverture de 410 M€ d’AE directement dans Chorus, dont 14,4 M€ sur le P 794. Le passif du fonds FACÉ a été pour partie soldé en 2012 pour un montant total de 202 M€, dont 2,5 M€ pour le P 794. Au 31/12/12, les restes à payer au titre des engagements contractés par l’ancien fonds FACÉ s’élèvent donc à 208 M€, soit 11,9 M€ pour le P 794. En cohérence, une ouverture exceptionnelle d’AE est demandée dans le cadre du projet de loi de règlement, afin de procéder à la régularisation ex post de cette reprise d’engagement en comptabilité budgétaire. Il convient par ailleurs de souligner que cette opération exceptionnelle de reprise du passif d’un ancien fonds extrabudgétaire a permis de continuer à engager en 2012 de nouvelles aides à l’électrification rurale au bénéfice des collectivités territoriales.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2012 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries JUSTIFICATION AU PREMIER EURO Programme n° 794 33 -->
 
 ### JUSTIFICATION PAR ACTION
 

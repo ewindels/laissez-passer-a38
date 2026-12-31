@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Direction de l’action du Gouvernement
 
@@ -43,7 +42,6 @@ errata: []
 ###### 0,4 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Nombre de dépenses fiscales : 1
 
@@ -56,7 +54,6 @@ errata: []
 - Institut des hautes études de défense nationale (IHEDN)
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 5 -->
 
 ## Synthèse
 
@@ -77,7 +74,6 @@ Parmi les principaux postes de dépenses figure la rémunération des personnels
 Quant aux tendances de la mission, les évolutions de crédits constatées sur le programme 129 portent principalement sur la montée en puissance du Secrétariat général de la défense et de la sécurité nationale (SGDSN) et de la Direction interministérielle du numérique et des systèmes d’information et de communication (DINSIC), conformément à la volonté de renforcer la sécurité de l’Etat. Par ailleurs, les dépenses de fonctionnement, notamment immobilières, des programmes 129 et 308 devraient diminuer lorsque le projet de regroupement des services du Premier ministre dans l’ensemble immobilier Ségur-Fontenoy aboutira. Les premiers emménagements (Défenseur des droits et CNIL) sont intervenus en 2016.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 #### Les principales observations
 
@@ -94,7 +90,6 @@ La trajectoire budgétaire de la mission est apparue soutenable, sans sous-budg�
 La démarche de performance est intégrée par l’ensemble des structures de la mission, qu’il s’agisse des services administratifs ou des autorités administratives indépendantes (AAI). Ses résultats sont globalement satisfaisants, bien qu’ils ne soient pas liés aux décisions budgétaires ou non budgétaires ; la dotation étant moins corrélée à l’atteinte des objectifs qu’aux moyens nécessaires au fonctionnement des services.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 7 -->
 
 <!-- tableau id=p007-t145 pages=7 -->
 |  |
@@ -107,7 +102,6 @@ La démarche de performance est intégrée par l’ensemble des structures de la
 Aucune recommandation n’est formulée au titre de la gestion 2016.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -135,7 +129,6 @@ Aucune recommandation n’est formulée au titre de la gestion 2016.
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 9 -->
 
 ## Introduction
 
@@ -148,7 +141,6 @@ L’exercice 2016 n’a pas échappé à une tradition de modification du périm
 Les crédits exécutés de la mission se montent à 1,32 Md€ en AE (soit une moyenne d’exécution de 95 % par rapport aux crédits disponibles) et à 1,26 Md€ en CP (soit une moyenne d’exécution de 95,5 %). L’exécution du programme 333 s’est, une nouvelle fois, caractérisée par le dégel d’une partie de la réserve de précaution dès le début de la gestion. Le mécanisme de l’auto-assurance a eu des conséquences importantes sur le programme 129 qui a perdu beaucoup de marge de manœuvre.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 11 -->
 
 # 1 L’EXÉCUTION DE LA DEPENSE
 
@@ -180,14 +172,12 @@ L’évolution du périmètre budgétaire et de l’architecture de la mission a
 Pour le programme 129, les principaux changements de périmètre intervenus dans le projet de loi de finances pour 2016 sont : un transfert sortant de 11 ETPT et 1,4 M€ de titre 2 ainsi que de 0,2 M€ en AE. Le CP hors titre 2 est intervenu au titre du rattachement de la Délégation interministérielle à l’intelligence économique aux ministères économiques et financiers ; des transferts entrants hors titre 2 sont intervenus pour le financement du réseau interministériel de l’État sur le BOP SGMAP pour un montant total de 1,2 M€ en AE et CP. Un transfert entrant est intervenu à hauteur de 9 ETPT, 0,8 M€ de titre 2 ainsi que 0,03 M€ en AE et CP au titre du rattachement de la Délégation interministérielle à la lutte contre le racisme et l’antisémitisme, désormais rattachée au périmètre budgétaire des services du Premier ministre et l’inscription sur le programme des premières dotations (14,5 M€ en AE et CP) dédiées à l’opération immobilière Ségur-Fontenoy.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le rattachement au programme 308 de l’autorité de régulation de la distribution de la presse (ARDP) donne lieu à une mesure de périmètre dans le cadre du projet de loi de finances pour 2016 à hauteur de 0,15 M€ de crédits de titre 2 et de 0,4 M€ de crédits hors titre 2.
 
 En 2016, le programme 333 a vu son architecture modifiée sous l’effet de la réforme territoriale de l’État. Comme indiqué supra, il passe ainsi de 22 BOP déconcentrés à 13 BOP correspondant à l’organisation des nouvelles régions métropolitaines. En outre, les crédits de fonctionnement courants des directions régionales de la jeunesse, des sports et de la cohésion sociale métropolitaines ont été intégrés sur l’action 1 en gestion 2016 ; que les DRJSCS métropolitaines soient transformées en direction régionale et départementale (fusion avec les DDCS) ou maintenues dans les régions où la fusion n’est pas effectuée. Le transfert est intervenu en gestion par décret n° 2016-343 du 22 mars 2016. Sur l’action 3, deux transferts modifient le périmètre de l’action depuis 2016 : les emplois et les crédits de rémunération des agents affectés dans les services interministériels départementaux des systèmes d’information et de communication (agents provenant soit de préfectures soit de DDI). Une nouvelle sous-action 3-3 a ainsi été créée. 1138 emplois ont été transférés alors que le plafond d’emplois autorisé de l’action 3 était de 837 ETPT en 2015. La sous-action 3 (SGAR) a donné lieu à un transfert entrant de 51 ETP en 2016, complété par un renfort de 15 ETP en 2017. Dans le cadre de la création de la direction des achats de l’État, il a été décidé de doubler les effectifs consacrés à la fonction « achats » au niveau régional en 2016 et 2017. Ainsi le transfert au titre des plates-formes achat a concerné 26 ETPT en gestion 2016, pour un transfert à mi-année. Par ailleurs, les effectifs qui y étaient dédiés par le ministère de l’intérieur ont été regroupés sur le programme 333.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 13 -->
 
 ##### 1.1.1 Les hypothèses de budgétisation sont maîtrisées malgré les changements de périmètre
 
@@ -198,7 +188,6 @@ Pour le programme 129, les hypothèses structurantes retenues pour la prévision
 Pour le programme 308, les hypothèses structurantes retenues pour la prévision de dépenses de titre 2 intègrent, elles aussi, les principaux facteurs d’évolution des crédits de personnel. Le périmètre du programme s’est stabilisé depuis 2013 après la création du Défenseur des droits en 2012. Une diminution des crédits est constatée en AE entre la LFI 2015 et la LFI 2016, tandis que les CP augmentent (respectivement 59,9 M€ en AE et 60,3 M€ en CP hors titre 2, 38 M€ de titre 2 en LFI 2015 et 54,9
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 M€ en AE et 60,5 M€ en CP hors titre 2, ainsi que 42,3 M€ de titre 2 en LFI 2016). La diminution des autorisations d’engagement et la stabilité des crédits de paiement résultent principalement d’une baisse des autorisations d’engagement, liée aux engagements en 2015 des baux de la CNIL, et d’une augmentation des effectifs de la CNIL, de l’augmentation des moyens et de l’effectif de la CNCTR (ex-CNCIS) dans le cadre de la loi sur le renseignement, de l’augmentation des crédits de la HATVP afin d’accompagner son développement et son installation dans ses locaux au 98/102 rue de Richelieu, ainsi que d’un renforcement des effectifs de la Haute autorité, d’un ajustement des crédits du Défenseur des droits pour financer de nouvelles actions liées à la lutte contre le racisme et l’antisémitisme et d’une dotation nouvelle de 353 000 € liée au rattachement de l’ARDP au programme 308 à partir du 1er janvier 2016.
 
@@ -211,7 +200,6 @@ Pour conclure, la programmation des crédits de la mission apparaît perfectible
 Pour les programmes 129, 308 et 333, la budgétisation est faite en AE=CP sauf pour les dépenses suivantes :
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 15 -->
 
 -Les opérations d’investissement, pour lesquelles il est veillé à la couverture pluriannuelle, pour l’intégralité du coût estimé d’une opération, de chaque affectation sur tranche fonctionnelle, la budgétisation des CP correspondant aux décaissements prévus dans l’année sur chaque tranche ;
 
@@ -230,21 +218,18 @@ Le dispositif de mise en réserve initiale en début de gestion 2016 a été con
 Pour le programme 129, la mise en réserve initiale était ainsi de 1,08 M€ en crédits de titre 2, 32,8 M€ en AE hors titre 2 et 32 092 118 € en CP hors titre 2. La réserve de précaution est appliquée à tous les postes de dépenses du programme, de manière homothétique, dans un souci de traitement équitable de toutes les structures du programme. Par exception, le calcul de la réserve de précaution calculée sur la subvention pour charges de service public des opérateurs est pondéré selon les modalités fixées par circulaire de la direction du budget afin de tenir compte de la quote-part dédiée aux dépenses de personnel. De même, les montants de réserve parlementaire octroyés par amendement au projet de loi de finances sont déduits de la base taxable.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Au cours de la gestion 2016, la réserve de précaution a évolué de la manière suivante pour le programme 129. Une mesure de régulation décidée par le cabinet du Premier ministre a conduit à geler un montant complémentaire de 10 M€ en AE et CP hors titre 2 pour gager le dégel anticipé d’une partie de la réserve de précaution du programme 333. Les mouvements suivants sont intervenus : 12,6 M€ en AE et 12,23 M€ en CP ont été gelés au titre des reports généraux et d’attributions de produits, 4,6 M€ en AE et CP ont été dégelés au titre des fonds spéciaux, 0,87 M€ de titre 2 ainsi que 33,61 M€ en AE et 33,9 M€ en CP ont été dégelés en fin de gestion, 9,11 M€ en AE et CP ont été annulés sur des crédits de la réserve de précaution par décret n° 2016-1300 du 3 octobre 2016, 8,04 M€ en AE et 6,67 M€ en CP hors titre 2 ont été annulés sur des crédits de la réserve de précaution par décret n° 2016-1652 du 2 décembre 2016 et 22,14 M€ en CP ont été gelés en fin de gestion, à la demande de la direction du budget, au titre de la prévision de reports sur crédits de fonds de concours. Ces crédits ont été dégelés le 31 décembre 2016 par le CBCM et 3,52 M€ de titre 2 ont été gelés en fin de gestion puis dégelés le 31 décembre 2016 par le CBCM. Ainsi, au terme de l’exercice 2016, la réserve de précaution a été entièrement dégelée par le CBCM.
 
 Pour le programme 308, la réserve de précaution initiale, calculée pour 2016 sur la base de 0,5 % des crédits de titre 2 et 8 % des crédits hors titre 2, s’est élevée pour le programme 308 à 0,2 M€ de titre 2 et à 4,4 M€ en AE et 4,8 M€ en CP de crédits hors titre 2. Aucune catégorie de crédits n’a été dispensée de la réserve de précaution. La réserve de précaution sur les crédits hors titre 2 a d’abord fait l’objet d’un dégel partiel (3 M€ en AE et CP) en début d’exercice correspondant au dégel intégral de la réserve de précaution du CSA. Ce dégel a été accordé eu égard à la part importante (plus de 60 %) de la subvention dédiée aux dépenses de rémunération. Elle a ensuite été abondée d’un montant de 1,9 M€ en AE et 1,6 M€ en CP au titre du gel des reports. La réserve de précaution a ensuite été minorée d’un montant de 0,4 M€ en AE et CP au titre de deux tamponnés de dégel en faveur du BOP HATVP afin de lui permettre de couvrir des dépenses rendues nécessaires par l’évolution de son activité et non budgétées lors de la préparation du PLF 2016. Le décret n° 2016-1300 du 3 octobre 2016 portant ouverture et annulation de crédits à titre d'avance a annulé 1 M€ en AE et CP. Le décret n° 2016-1652 du 2 décembre 2016 portant ouverture et annulation de crédits à titre d'avance a annulé les crédits restants de la réserve de précaution, soit 1,9 M€ en AE et 2 M€ en CP de crédits hors titre 2 et 0,19 M€ en AE et CP de crédits de titre 2 (sur un total de 490 018 € en AE et CP annulés sur les crédits de titre 2).
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 17 -->
 
 Pour le programme 333, le document de répartition initiale des crédits et des emplois, visé par le contrôleur budgétaire ministériel, intègre l’arbitrage du cabinet du Premier ministre du 15 janvier 2016 relatif au montant de la réserve de précaution. S’agissant du hors titre 2, le calcul théorique de la réserve de précaution initiale de 8 % des crédits ouverts en LFI 2016 s’élevait à 44,3 M€ en AE et 33,2 M€ en CP. Pour ce qui concerne le titre 2, la réserve de précaution initiale est calculée sur la base de 0,5 % des crédits ouverts en LFI, soit 881 833 € en AE et en CP. En HT 2, une partie de la réserve de précaution a été levée dès le début de gestion pour un montant de 14,2 M€ en AE et 19,8 M€ en CP, portant ainsi la réserve de précaution à 30,1 M€ en AE et 13,4 M€ en CP, soit respectivement, 5,5 % et 3,4 % des crédits HT2 ouverts. Cette levée de réserve de précaution, tout comme les précédents exercices, est nécessaire au règlement des loyers et charges immobilières en tant que dépenses contraintes. La réserve de précaution du programme a été partiellement reconstituée en cours d’exercice par deux surgels de crédits ouverts, pour un total de 10,8 M€ d’AE et 10,9M€ de CP. Suite à ces surgels, la réserve de précaution a fait l’objet de deux dégels pour annulations, ainsi que d’un gel de fin de gestion, pour un total de 68,8 M€ d’AE et de 9,1 M€ de CP. Pour ce qui concerne le titre 2, la réserve de précaution initiale est calculée sur la base de 0,5 % des crédits ouverts en LFI, soit 881 833 € en AE et en CP (635 519 € en hors CAS et 246 314 € en CAS). La dépense de CAS « Pensions » a été plus importante que prévu et a nécessité un dégel de la réserve. En fin de gestion, un surgel de 2 018 344 € sur les crédits hors CAS « Pensions » et la réserve pour le CAS « Pensions » a été dégelée. Néanmoins, il a été possible, lors de la gestion 2016, de ne pas dégeler l’intégralité des dépenses liées aux autres dépenses immobilières et d’annuler 18 M€ en CP HT2 pour participer à l’effort budgétaire. Sans sous-estimer les difficultés liées au caractère incompressible des dépenses, la Cour estime que des marges existent et doivent être exploitées plus avant.
 
 La pratique récurrente consistant à pratiquer un surgel sur le programme 129 afin de compenser le dégel sur le programme 333, revient, dans les faits, à annihiler la réserve de précaution sur le programme 333. En effet, le programme 129 n’est pas en mesure de supporter ce surgel, lequel est immanquablement annulé à chaque exercice. Ce point a suscité un avis favorable du CBCM assorti de « fortes réserves ». La circulaire du ministre délégué chargé du budget adressée le 15 décembre 2015 aux responsables de la fonction financière dans les ministères précise les conditions de mise en place de la réserve dite de précaution, qui consiste à rendre indisponible pour les programmes du budget général une fraction des crédits dont l’ouverture est prévue par la loi de finances : le taux de mise en réserve, défini dans l’exposé général des motifs du projet de loi de finances pour 2016, est différencié pour les dépenses de personnel (titre 2) et pour les autres dépenses (hors titre 2). La circulaire prévoit explicitement les programmes qui sont exemptés de cette contribution. En l’espèce, les programmes de la mission Direction de l’action du Gouvernement ne sont pas cités. Cette circulaire n’interdit pas tout mouvement ultérieur sur les crédits mis en réserve, mais prévoit que le dégel des crédits mis en réserve revêt un caractère exceptionnel et que sa demande doit être dûment justifiée . La mise à disposition de la réserve initiale doit néanmoins être limitée à la couverture des aléas de gestion qui ne pouvaient être anticipés par le responsable de programme, ce qui n’est pas le cas du programme 333².
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ##### 1.2.2 Les mouvements effectués par voie réglementaire ou législative
 
@@ -261,7 +246,6 @@ Les transferts et virements de crédits intervenus en cours de gestion 2016 pour
 - un transfert entrant d’1 M€ en AE et CP hors titre 2, depuis le programme 122, par décret n° 2016-407 du 6 avril 2016 (convention entre le SGDSN et le SIG) ;
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 19 -->
 
 - un transfert entrant de 0,12 M€ en AE et CP hors titre 2, depuis le programme 216, par décret n° 2016-1600 du 25 novembre 2016 ;
 
@@ -290,7 +274,6 @@ Plusieurs annulations de crédits sont intervenues par décret en cours de gesti
 - une annulation de 1,87 M€ de titre 2 ainsi que 8,04 M€ en AE et 6,67 M€ en CP hors titre 2, sur la réserve de précaution, par décret n °2016-1652 du 2 décembre 2016 portant ouverture et annulation à titre d’avance.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Concernant le programme 308, il a bénéficié de reports de crédits généraux de l’exercice 2015 pour un montant total de 1 940 613 € en AE et 1 584 561 € en CP dont 2 000 € en AE et CP rattachés par voie d’attributions de produits. Il n’y a eu aucun rattachement de crédits par voie d’attribution de produits lors de l’exercice 2016. S’agissant des annulations de crédits, comme indiqué supra, plusieurs décrets portant ouverture et annulation de crédits à titre d'avance ont annulé un montant total de 3,7 M€ en AE et 3,8 M€ en CP hors titre 2, compte tenu d’une annulation sur crédits hors réserve de précaution de 0,8 M€. Ces annulations n’ont pas contraint la gestion 2016 sur le programme 308 et n’entraînent pas de conséquences pour la gestion 2017.
 
@@ -307,7 +290,6 @@ Une seule loi de finances rectificative est intervenue en 2016 (la loi n° 2016-
 Pour le programme 129, cette loi de finances rectificative a ouvert des crédits pour un montant total de 24,6 M€ en AE et CP hors titre 2. Cette ouverture sur le BOP CSIE du programme 129 a fait suite à un rétablissement de crédits sur le programme 181 « Prévention des risques » (suivi d’une annulation) au titre du programme d’investissements d’avenir avec 14,6 M€ de l’action « Véhicules et transports du futur » vers l’action « Transition numérique de l’État » mise en œuvre par la Caisse des dépôts et consignations et 10 M€ de l’action « Démonstrateurs de la transition écologique et énergétique » vers l’action « Transition numérique de l’État et modernisation de l’action publique » mise en œuvre par la Caisse des dépôts et consignations.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 21 -->
 
 Pour le programme 333, la LFR n’a porté que sur l’annulation de 0,04 M€.
 
@@ -326,7 +308,6 @@ Pour le programme 308, aucune dépense inhabituelle n’a été effectuée en fi
 Pour le programme 333, en fin d’année 2015, certains prestataires sur des nouveaux marchés interministériels n’ont pas été en mesure d’émettre les factures, créant, de fait, des charges à payer sur l’année 2016, estimées à 1 M€. Il s’agit notamment du prestataire relatif au marché de solutions d’impression, de fourniture d’électricité et celui relatif aux locations des machines à affranchir. Par ailleurs, certains loyers budgétaires n’ont pu être payés en raison de difficultés rencontrées sur Chorus. Seuls les engagements ont pu être enregistrés. C’est le cas, notamment, pour la région Picardie à hauteur de 0,1 M€. Les crédits non consommés s’élèvent à 77,7 M€ en AE et à 6,5 M€ en CP.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### 1.3 L’évolution de la dépense
 
@@ -347,7 +328,6 @@ Le programme 129 a connu une augmentation entre les gestions 2015 et 2016 de 86,
 [^1]: 1 Le programme 129 a connu une sous consommation et d’importants transferts. 2 Les crédits du fonds de concours MILDECA ne sont jamais consommés l’année de leur rattachement sur le programme 129.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 23 -->
 
 129 augmente en 2016 par rapport à 2015 de 77,6 M€ en AE et 47,5 M€ en CP. Les écarts avec le triennal sont relativement faibles, - 1,54 M€ de consommés en gestion 2016 par rapport au triennal pour le titre 2 et - 14,23 M€ en CP pour le hors titre 2.
 
@@ -356,7 +336,6 @@ Le programme 308 a diminué sa consommation d’AE de 7,78 M€ entre la gestion
 Entre 2015 et 2016, la consommation en AE et CP du programme 333 enregistre une hausse de 27,1% en AE et de 10,4 % en CP. Les différentes extensions de périmètre sur 2016 expliquent ces évolutions. Concernant les crédits hors-titre 2, l’action 01 a vu son périmètre élargi aux dépenses de fonctionnement courant des DR-D-JSCS, dotées par un transfert entrant de 5,8 M€ en mars en provenance du programme 124. Pour autant, les engagements et paiements de l’action 01 affichent une réduction de 7,8 % en AE et 4,7 % en CP. L’évolution à la baisse des AE s’explique par les économies générées par le déploiement de marchés mutualisés et par la poursuite de la réduction du parc automobile. L’évolution à la baisse des CP s’explique également par le même effet. Concernant l’action 02, la forte progression constatée en AE est liée à l’aboutissement de projets majeurs de relocalisations immobilières sur sites mutualisés, comme pour le Lugdunum à Lyon (30,3 M€) ou le site sis esplanade Compans à Toulouse (8,2 M€) ; on peut également citer des relocalisations comme celle de la DRIEE à Vincennes (8 M€), ainsi que des renouvellements de baux conséquents comme pour la DIRECCTE de Nanterre (12,2 M€) ou la DRAC de Paris (8,2 M€). Ces évolutions, ajoutées aux renégociations de baux menées, induisent une baisse des loyers budgétaires et loyers externes comprise entre - 0,9 % et - 7,2 %. Les autres dépenses immobilières affichent pour leur part une nette progression en AE (+ 11,4 %). Cette progression est portée en 2016 par les nouveaux contrats de fluides souscrits (+ 33,8 %), dont certains marchés relatifs à l’électricité, ainsi que par une forte progression des charges immobilières (+ 20 %). Concernant le T2, la principale évolution concerne le transfert entrant des effectifs des services départementaux des systèmes d’information et de communication (1 138 ETPT) ainsi que de la masse salariale correspondante (69,7 M€).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### 1.4 Une réelle soutenabilité budgétaire malgré des risques importants fragilisant l’exécution
 
@@ -369,7 +348,6 @@ Pour le programme 308, les restes à payer s’élèvent à 9,26 M€. La diminu
 [^3]: 3 Les reports combinés à l’accroissement de la rapidité des engagements du SGMAP pourraient présenter un risque de soutenabilité en 2017.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 25 -->
 
 Toutefois, ces deux dernières structures ont déménagé fin 2016 sur le site de Fontenoy. En raison du caractère tardif de ce déménagement, les engagements juridiques correspondant à ces baux n’ont pu être retirés avant la fin de l’exercice 2016. Ils ont donc basculé sur l’exercice 2017 et feront l’objet d’un retrait en début d’année, diminuant d’autant le montant des restes à payer. A titre d’exemple, hors reports des loyers et charges afférentes aux bâtiments, les restes à payer de la CNIL s’élèvent à 0,67 M€. Il n’y pas eu de dépenses d’investissement pour immobilisation corporelle ou incorporelle sur le programme 308 en 2016, à l’exception de l’acquisition de licences informatiques pour le Défenseur des droits et la CNIL. Aucune structure ne présente d’AE affectées non engagées.
 
@@ -382,7 +360,6 @@ Le programme 308 porte essentiellement sur les dépenses de personnel, 41 % des 
 Pour le programme 333, les dépenses de nature incompressible à court terme, que sont les loyers budgétaires et externes, les charges connexes à la location, les taxes et les impôts, représentent plus de 75 % des dépenses de l’action 2, soit près de 50 % des dépenses du programme. En outre, les crédits-bails à construction représentent 171 M€ de restes à payer au 31 décembre 2016, principalement pour les bâtiments le Tripode en Pays de la Loire et Ponant en Ile-de-France.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -415,7 +392,6 @@ Pour le programme 129, le plafond d’emploi s’élève à 2 639 ETPT4, soit un
 [^4]: 4 Auxquels il faut rajouter 74 ETP du GIC qui sont pris en charge par le ministère de la Défense sans convention et 7 ETP au profit de la Grande chancellerie, également sans convention.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 27 -->
 
 Pour l’année 2016, sur le programme 129, on observe une consommation de 2 587 ETPT5 pour un plafond d’emplois fixé à 2 639 ETPT. L’écart entre le plafond d’emplois autorisé et exécuté se réduit depuis 2014 (52 ETPT en 2016, 66 ETPT en 2015, 79 ETPT en 2014) en raison, d’une part, de la diminution du nombre de vacances frictionnelles constatées et d’autre part, des recrutements supplémentaires intervenus en 2016 pour armer les deux secrétariats d’État (secrétariat d’État chargé de l’Égalité réelle et celui chargé de l’aide aux victimes), suite au remaniement ministériel du 11 février 2016 ainsi que ceux destinés à favoriser l’apprentissage au sein des services du Premier ministre.
 
@@ -426,7 +402,6 @@ Le schéma d’emplois initialement arbitré au niveau du programme 129 était d
 - création de 25 ETP au titre du renforcement des moyens du GIC, suite à l'adoption de la loi du 24 juillet 2015 relative au renseignement ; 5 Chiffre issu de la restitution Chorus INF DPP17 retraité pour le SGDSN 6 Il convient de surcroit de rajouter les emplois hors plafond qui sont supportés par le ministère de la défense (7 ETP à la grande chancellerie et 74 ETP au groupement interministériel de contrôle (GIC).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 - création de 7 ETP notamment au titre de la montée en puissance de plusieurs missions au sein du Secrétariat général pour la modernisation de l'action publique (« Open Governement Partnership », réseau interministériel de l'État) ;
 
@@ -439,7 +414,6 @@ Sur le solde des transferts intervenus en 2016 de + 4 ETPT (décrit ci-dessus), 
 Pour le programme 308, le plafond d’emplois est de 533 ETPT pour 2016. Il s’élevait à 508 ETPT en 2015. Cette augmentation de 25 ETPT résulte de + 6 ETPT pour la commission nationale de l’informatique et des libertés (+ 3 ETPT au titre de l’extension année pleine du schéma d’emplois de 2015 et + 3 ETPT au titre de l’année 2016) afin d’accompagner la forte croissance de l’activité de la CNIL, compte tenu des nouveaux enjeux en matière de protection des libertés, liés au développement du numérique, de + 4 ETPT pour la Haute autorité pour la transparence de la vie publique (HATVP) afin d’accompagner la montée en puissance de l’activité de conseil et de contrôle, de + 13 ETPT pour la Commission nationale de contrôle des techniques de renseignement (CNCTR), qui a succédé à la Commission nationale de contrôle des interceptions de sécurité (CNCIS) afin de lui permettre de remplir les missions que lui confie la loi relative au renseignement du 24 juillet 2015 (+ 5 ETPT au titre de l’extension année pleine du schéma d’emplois de 2015, traités en correction techniques en 2016 et + 8 ETPT au titre de l’année 2016 dont + 4 ETPT par amendement au projet de loi de finances pour 2016) et de + 2 ETPT pour le Contrôleur général des lieux de privation de liberté (CGLPL) au titre de l’extension en année pleine du schéma d’emplois 2015, traités en correction technique sur l’année 2016 afin d’accompagner l’élargissement des compétences aux contrôles de la procédure visant les étrangers concernés par une mesure d’éloignement ainsi que de renforcer le pôle saisines du CGLPL.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 29 -->
 
 Pour l’année 2016, la consommation du plafond d’emplois constatée est de 523 ETPT pour un plafond d’emplois fixé à 533 ETPT soit une sous-consommation de 10 ETPT. L’écart entre le plafond d’emplois autorisé et le plafond d’emplois exécuté se réduit depuis 2014 en raison, d’une part, de la diminution du nombre de vacances frictionnelles constatées et, d’autre part, du recrutement d’apprentis, qui décomptent du plafond d’emplois et pour lesquels les corrections techniques du plafond d’emplois n’ont pas été réalisées en 2016. Ces corrections techniques au titre des apprentis (+ 3 ETPT) et des recrutements arbitrés en cours de gestion 2016 notamment à la HATVP (+ 6 ETPT) interviendront dans le cadre du PLF 2017.
 
@@ -450,7 +424,6 @@ Le schéma d’emplois arbitré au niveau du programme 308 est de + 22 ETP pour 
 - le Défenseur des droits a réalisé un schéma d’emplois de + 1,4 ETP pour un schéma d’emplois arbitré de + 1 ETP. Ce dépassement de + 0,4 ETP s’explique par différents changements de quotité de travail en cours d’année ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - la HATVP a réalisé un schéma d’emplois de + 10 ETP, pour un schéma d’emplois de + 4 ETP en LFI 2016. Conformément à la lettre plafond du 25 juillet 2016, la HATVP a bénéficié de + 6 ETP supplémentaires en gestion, portant ainsi son schéma d’emplois à + 10 ETP. Cette augmentation s’explique par la modification législative de périmètre liée à la promulgation de la loi relative à la déontologie, aux droits et aux obligations des fonctionnaires entrainant 40 % de déclarants supplémentaires ;
 
@@ -465,7 +438,6 @@ Pour le programme 333, en 2016, le plafond d’emplois autorisé s’élève à 
 Pour l’année 2016, on observe une consommation de 1 909,6 ETPT pour un plafond d’emplois fixé à 2 002 ETPT. Cette sous-consommation de 92,4 ETPT a trois origines :
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 31 -->
 
 - un effet de vacances frictionnelles en raison des délais de remplacement des agents dans les SGAR et les DDI. Ce phénomène s’observait également les années précédentes. Il est de 40,4 ETPT cette année. À périmètre constant, la sous-consommation en ETPT est de même niveau qu’en 2015 et en 2014 ;
 
@@ -496,7 +468,6 @@ Le schéma d’emplois (hors transferts) est de - 16,8 ETP. Le schéma d’emplo
 Les dépenses de personnel sont apparues soutenables et maîtrisées sur les trois programmes de la mission. La consommation des crédits de titre 2 est, ainsi, restée en dessous, mais très proche, de la prévision en LFI (96,4 %) soit 419,08 M€ consommés en CP. En outre, sur l’ensemble de la mission, aucun mouvement entre crédits du compte d’affectation spéciale (CAS) Pension et crédits hors CAS Pension n’a eu lieu. Un mouvement de fongibilité asymétrique a eu lieu sur le programme 129 au titre du GIC pour un montant de 1,54 M€ afin de permettre le remboursement au ministère de la Défense des dépenses de rémunération des contractuels du GIC supportées par l’un de ces services jusqu’au 30 avril. En effet, ce remboursement a été réalisé sur les crédits de fonctionnement alors que les crédits correspondants avaient été ouverts en LFI pour 2016 sur les crédits de personnels du programme 129.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Pour le programme 129, l’évolution de la consommation du titre 2, passée de 195,53 M€ en 2015 à 204,66 M€ en 2016, s’explique principalement par le transfert d’ETPT au profit du programme mais également par le schéma d’emploi, qui comprend, essentiellement, les mouvements d’entrées et de sorties des secrétariats d’Etat et la montée en puissance du SGDSN. Les mesures diverses ont concerné, très majoritairement, la variation entre 2015 et 2016 dans le paiement des collaborateurs et des agents mis à disposition par d’autres ministères, le versement de crédits hors PSOP, le rachat de jours dans le cadre du compte épargne temps, les allocations de retour à l’emploi sur l’ensemble du programme. Le GVT positif, à savoir la progression de la masse salariale des agents, représente, en outre, 0,75 M€ pour l’ensemble du programme. Les mesures catégorielles se sont élevées à 0,4 M€.
 
@@ -505,7 +476,6 @@ Pour le programme 308, la consommation du titre 2 est passée de 36,62 M€ en 2
 Pour le programme 333, les dépenses de personnel se sont élevées à 174,93 M€, contre 102,14 M€ en 2015, l’évolution s’expliquant par le socle d’exécution 2015 retraité intégrant en plus de l’exécution de 2015, le montant du transfert au titre du rattachement des SIDSIC pour un montant de 69,69 M€. Au titre des mesures catégorielles, 0,2 M€ ont été consommés en 2016. Les mesures diverses s’élèvent à 0,87 M€, se justifiant principalement par l’indemnisation des rachats de jours dans le cadre du compte épargne temps, le versement de primes d’accompagnement de la réorganisation régionale de l’Etat (0,53 M€). L’augmentation due aux mesures générales provient de l’augmentation du point d’indice.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 33 -->
 
 ### 2.2 Les dépenses de fonctionnement de l’Etat
 
@@ -529,7 +499,6 @@ L’exécution 2016 des crédits de fonctionnement du programme 129 présente un
 Pour le programme 308, les crédits de fonctionnement exécutés en CP ont augmenté, passant de 18,5 M€ en 2015 à 19,3 M€. La hausse des dépenses de fonctionnement de la HATVP (+ 25 % en CP) s’explique principalement par le développement continu de l’activité, et l’investissement spécifique en matière de prestations informatiques. En effet, la montée en puissance de la structure, qui s’est traduite par un schéma d’emplois favorable de + 10 agents sur l’année 2016, s’est accompagnée mécaniquement d’une augmentation des dépenses de fonctionnement. De plus, la Haute autorité a effectué des investissements importants en matière informatique, notamment pour la mise en place d’un outil de veille informatique ainsi que d’un registre des représentants d’intérêts, qui ont nécessité un dégel de la réserve de précaution à hauteur de 0,4 M€ en AE et CP. Les dépenses de fonctionnement de la CNIL sont en baisse de 9 % en crédits de paiement. Le CGLPL voit ses dépenses de fonctionnement croître de 3 % en CP, en raison notamment d’une augmentation importante des frais postaux et des dépenses de traduction depuis 2014 liée au traitement des réponses aux saisines reçues des personnes privées de liberté. Enfin, le Défenseur des droits a dû, tout comme la CNIL, prendre en charge les frais de remise en état des locaux auparavant occupés par la structure, après son déménagement sur le site de Fontenoy. Par ailleurs, les dépenses de fonctionnement ont baissé de 44 % en AE. Le réengagement des baux de la CNIL, du Défenseur des droits et du CGLPL en 2015 a généré un pic d’AE qui n’a pas été renouvelé en 2016.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Pour le programme 333, les crédits consommés sont passés de 412,5 M€ en 20157 à 388,58 M€ en 2016. Cette baisse est principalement imputable au déploiement de marchés mutualisés, notamment préparés par le service des achats de l’Etat (SAE), sur la plupart des segments liés au fonctionnement courant, a permis de réaliser des économies, la poursuite de la rationalisation des implantations immobilières en région et la rationalisation et de la réduction du parc automobile.
 
@@ -542,7 +511,6 @@ Concernant le programme 129, la quasi intégralité des dépenses d’interventi
 [^7]: 7 Périmètre constant en format 2016 8 Périmètre courant l’exécution 2015 était de 412,5 M€ et l’exécution 2016 était de 394,3 M€ car il faut rajouter l’élargissement de son périmètre d’intervention aux DRJSCS, compensé par un transfert en gestion de 5,7 M€ de ressources en provenance du P124
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 35 -->
 
 <!-- tableau id=p035-t194 pages=35 -->
 - **Titre** : Tableau n° 2 :  Dépenses d’intervention du programme 129
@@ -561,7 +529,6 @@ Sur le programme 129, les dépenses de titre 6 s’élèvent à 62,4 M€ en 201
 L’exécution a été conforme à la programmation, la différence résultant notamment des mesures de réserve de précaution. La LFI 2016 prévoyait 38,6 M€ sur le titre 6 ; la consommation s’est élevée à 37,7 M€. L’exécution a évolué en raison d’une consommation de la DILCRA supérieure aux prévisions en raison d’un report de 1,4 M€ et d’un abondement en fin de gestion et d’une consommation du CIVEN inférieure aux prévisions en raison des déterminants socio-économiques afférents aux indemnisations.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Par catégorie de dépenses, la répartition est la suivante :
 
@@ -584,7 +551,6 @@ Les subventions relevant du Premier ministre sont décidées par un comité d’
 L’attribution de ces subventions est encadrée par une convention annuelle d’objectifs établie entre les services du Premier ministre et le bénéficiaire de la subvention. Cette convention liste les actions que s’engage à mettre en œuvre l’association ou la fondation subventionnée. Par ailleurs, toutes les demandes de subventions sont accompagnées du rapport d’activités de l’entité qui dresse un bilan des actions menées. Ce rapport est porté à la connaissance du comité d’engagement, qui a la faculté d’en tenir compte pour déterminer le montant de subvention accordé à la structure demandeuse. Les demandes qui ne satisfont pas aux critères d’attribution du comité sont le cas échéant rejetées. L’analyse des bilans d’activité produits par les organismes subventionnés constitue un levier d’amélioration de la performance des subventions attribuées. La Cour estime souhaitable que ces documents soient effectivement produits, pour être systématiquement analysés.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 37 -->
 
 ### 2.4 Les dépenses d’investissement et d’opération financières
 
@@ -612,7 +578,6 @@ Concernant le programme 129, l’écart important entre la LFI 2016 (113,5 M€ 
 L’exécution 2016 comprend de nombreux projets d’investissements dont les principaux (supérieurs à 1 M€) sont : un projet de 2,3 M€ pour le développement des réseaux de communication gouvernementaux sécurisés, porté par le SGDSN, 1,1 M€ pour les dépenses liées aux produits de sécurité et au pilotage national de la politique de sécurité des systèmes d’information (projet porté par le SGDSN) et 2,4 M€ pour les travaux réalisés dans le cadre du schéma directeur immobilier géré sur le BOP Soutien (Hôtel de Matignon, de Cassini, de Montalivet).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Concernant le programme 308, la consommation sur crédits de titre 5 concerne principalement le BOP du Défenseur des droits. En 2016, les dépenses d’investissement se sont élevées à 0,4 M€ en AE et 0, 3 M€ en CP, dont 0,03 M€ en AE et CP pour le compte de la CNIL, destinés à l’acquisition de licences bureautiques, dans le cadre de la PSSIE (Politique de Sécurité des Systèmes d’Information de l’Etat).
 
@@ -625,7 +590,6 @@ La soutenabilité des investissements, pour la mission, est parfaitement suivie.
 Pour le programme 129, le montant total des restes à payer au 31 décembre 2016 s’élève à 464,19 M€, dont 3,9 M€ correspondant à des restes à payer sur tranches fonctionnelles, soit moins de 1 % du total. Un suivi des engagements sur tranches fonctionnelles est réalisé au niveau du responsable de programme à partir de restitutions Chorus permettant de connaître le montant des restes à payer sur chaque tranche fonctionnelle. Au niveau des responsables de BOP, les tableaux de programmation des dépenses, remis au contrôleur budgétaire dans le cadre des travaux de programmation initiale et des comptes rendus de gestion en cours d’exercice, permettent de connaître les montants de dépenses d’investissement. Le seul point d’attention concerne l’échéancier des restes à payer qui n’est pas disponible.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 39 -->
 
 ###### Tableau n° 4 : Restes à payer au 31 décembre 2016
 
@@ -658,7 +622,6 @@ L’article 17 de la loi n° 2012-1558 de programmation des finances publiques, 
 Le programme 308 n’ayant pas de dépenses d’investissement à long terme et le 333 possède des dépenses essentiellement de fonctionnement courant des services. Ainsi, les AENE du programme 333, ne représentent que 0,19 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ### 2.5 Le financement des opérateurs
 
@@ -685,7 +648,6 @@ Les subventions notifiées aux opérateurs sont nettes de la mise en réserve. C
 En 2016, six opérateurs relèvent du programme 129, dont quatre sous la tutelle d’un budget opérationnel de programme, l’institut des hautes études de défense nationale (IHEDN) et l’institut national des hautes études de la sécurité et de la justice (INHESJ) sous la tutelle du SGDSN, le centre interministériel de formation antidrogue (CIFAD) et l’observatoire français des drogues et des toxicomanies (OFDT) sous la tutelle de la MILDECA. Les deux autres opérateurs sont le conseil national des communes « compagnon de la Libération » (CNCCL) et l’ordre de la légion d’honneur.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 41 -->
 
 Les principaux critères de qualification sont rappelés dans la circulaire n° 2B2O-15-3028 du 20 août 2015 de la direction du budget qui définit les principaux critères de qualification des opérateurs : une activité de service public, un financement majoritaire par l’Etat et un contrôle direct par l’Etat. Tous les opérateurs du périmètre budgétaire des services du Premier ministre répondent à ces trois critères de qualification.
 
@@ -712,7 +674,6 @@ Sur le programme 129, les dépenses de fonctionnement évoluent comme suit de 20
 Les dépenses de fonctionnement diminuent de 11 % sur la période 2014 à 2016 (consommation réalisée en 2014 et 2015, budget prévisionnel en 2016). L’augmentation constatée dans le budget prévisionnel 2016 pour le CNCCL s’explique par les amortissements comptabilisés dans le cadre des travaux de rénovation du Musée de l’Ordre de la Libération (travaux à présent achevés). L’augmentation constatée pour l’IHEDN s’explique par le volume d’activité en hausse de l’opérateur (formations, etc.) et est en partie compensée par une majoration des ressources propres (droits d’inscription, etc.). S’agissant de l’INHESJ, l’année 2016 a été marquée par la fin du bail de l’immeuble occupé par l’opérateur à la Plaine-Saint-Denis. La fin du bail se traduit par une nette diminution des dépenses de fonctionnement de l’opérateur mais aussi par la fin du produit de sous-location de l’immeuble. Les dépenses de fonctionnement des opérateurs de la MILDECA diminuent sur le triennal 2015-2017, compte tenu de la baisse des subventions pour charge de service public et ce, malgré l’augmentation structurelle des dépenses de masse salariale. La stabilisation des crédits de fonctionnement et l’objectif de diminution intégré aux budgets initiaux 2016 et 2017 (respectivement 4,9 et 4,8 M€) s’expliquent par la refonte de la politique d’achats de la Grande chancellerie mise en œuvre depuis 2015.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 La Grande chancellerie de la Légion d’honneur et le Conseil national des communes « compagnons de la Libération » bénéficient de ressources extérieures au budget de l’État. Ainsi, la Grande chancellerie comptabilise dans ses ressources des droits de chancellerie ainsi que des frais de pensions et de trousseaux pour les élèves des maisons d’éducation dont elle assure la gestion. La Grande chancellerie perçoit également la taxe d’apprentissage pour le BTS international et les sections technologiques du lycée à la maison d’éducation de la Légion d’honneur de Saint-Denis. Ces ressources propres concourent au financement des frais de fonctionnement de l’opérateur et ne supportent que marginalement les dépenses d’investissement de la Grande chancellerie. Le Conseil national des communes « compagnons de la Libération » perçoit des montants peu élevés de ressources propres et s’efforce de développer les ressources issues du mécénat. L’opérateur a notamment reçu des dons de montants peu élevés pour le chantier de rénovation du musée de l’Ordre de la Libération. De manière anecdotique, l’ordre de la légion d’honneur et l’INHESJ perçoivent la taxe d’apprentissage dans le cadre de leurs activités de formation.
 
@@ -730,7 +691,6 @@ La Grande chancellerie de la Légion d’honneur et le Conseil national des comm
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 43 -->
 
 Concernant les emplois sous plafond, ils sont passés de 552 ETPT en 2015 à 543 ETPT en 2016 ; l’essentiel des effectifs étant celui de l’OLH, 406 ETPT, qui gère deux établissements scolaires (une baisse d’un ETPT a été actée en 2016 et en 2017). Plusieurs emplois hors plafond, correspondent à des mises à dispositions de militaires9 et d’une ouvrière de l’Etat. Le schéma d’emplois prévoit des baisses d’effectifs pour les deux opérateurs du SGDSN depuis plusieurs années, qui ont pu être réalisées sans trop de difficultés en raison des vacances relativement importantes constatées. Enfin, le CIFAD possède la particularité de n’être composé que de personnels mis à disposition par le ministère de l’intérieur et la direction générale des douanes. À l’instar des années antérieures, un effectif hors plafond, financé par le dispositif européen Reitox, est présent à l’OFDT. Aucun emploi n’a été supprimé en 2016 au sein de l’OFDT malgré la baisse des effectifs amorcée en 2015. La prochaine suppression est programmée en 2017 (- 1 ETP).
 
@@ -743,7 +703,6 @@ Deux entités du programme 129 ont réalisé des dépenses liées au PIA, le SGM
 [^9]: 9 6 ETP en 2016.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Le CGSP a exécuté des dépenses dans le cadre du PIA à partir des crédits rattachés sur le fonds de concours n° 1-2-00388 « Investissement d'avenir : Transition numérique de l’Etat et modernisation de l’action publique » par la Caisse des dépôts et consignations. Ces dépenses ont donné lieu à la conclusion d’une convention avec le CEPREMAP suite à un appel à projets de recherche lancé par la Caisse des dépôts et consignations. Le projet est porté par le CGSP et a fait l’objet d’un engagement de 0,18 M€ et d’un paiement de 0,11 M€. Le solde sera versé en 2017.
 
@@ -752,7 +711,6 @@ Le SGMAP a exécuté, au cours de l’exercice 2016, des crédits du PIA « Tran
 La consommation des crédits s’établit pour 2016 à 4,42 M€ en AE et 2,15 M€ en CP. Ces consommations s’inscrivent dans la programmation budgétaire suivante :
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 45 -->
 
 <!-- tableau id=p045-t194 pages=45 -->
 | Année | AE | CP | Périmètre projet |
@@ -774,7 +732,6 @@ La consommation des crédits s’établit pour 2016 à 4,42 M€ en AE et 2,15 M
 La seule dépense fiscale de la mission est celle du programme 129 relative à l’exonération de l’impôt sur le revenu du traitement attaché à la Légion d’honneur et à la Médaille militaire. Elle a été stable sur l’ensemble de la période 2014-2016 et est valorisée à moins de 0,5 M€. Elle n’a donné lieu à aucun rapport d’évaluation en 2016.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -785,7 +742,6 @@ La seule dépense fiscale de la mission est celle du programme 129 relative à l
 L’exécution budgétaire des programmes de la mission a été régulière et n’a, dans l’ensemble, pas présenté de sous-estimation significative des crédits. Il faut, néanmoins, noter un défaut de budgétisation du programme 129. Une partie des dépenses 2016, hors titre 2 des BOP, n’était pas budgétée dans les dotations figurant dans le document de répartition initiale des crédits et des emplois (DRICE) pour 2016 du programme 129. Ainsi, les crédits fixés en LFI 2016 ne couvraient pas le versement par le SGAE d’une subvention au GIE « Toute l’Europe » arbitré par le cabinet du Premier ministre pour un montant de 0,8 M€ en AE et CP. Ce paiement a été financé par redéploiement interne à partir du BOP Soutien, puis compensé par dégel de la réserve de précaution. Plusieurs dépenses programmées pour 2016 n’ont pu être finalisées avant la fin de gestion 2016. C’est le cas en particulier du paiement de dépenses du SGMAP liées à la présidence française du Partenariat pour un gouvernement ouvert à hauteur de 2 M€ et de dépenses de remboursement au titre des vols ETEC sur le BOP Soutien à hauteur de 1 M€, les factures n’ayant pas été adressées à temps. Ces exemples mettent en lumière la difficulté du programme 129 à anticiper les aléas de gestion qui interviennent fréquemment en cours d’exercice et qui ne peuvent être intégrés lors de la budgétisation initiale. De même, plusieurs engagements n’ont pu intervenir avant la fin de gestion 2016, s’agissant notamment de l’achat de mobilier dans le cadre du projet Ségur-Fontenoy (à hauteur de 3,4 M€ en AE). Comme indiqué précédemment, un dégel partiel de la réserve de précaution est intervenu en 2016 pour un montant total de 33,6 M€ en AE et 33,9 M€ en CP hors titre 2, et correspond principalement aux besoins suivants : 11,7 M€ en AE et CP pour le financement des fonds spéciaux, 4 M€ de CP pour le service d’information du Gouvernement (restes à payer de campagnes de communication engagées en fin de gestion 2015), 4,8 M€ en AE et CP pour financer des subventions de la délégation interministérielle à la lutte contre le racisme et l’antisémitisme qui ne disposait d’aucune dotation en LFI, le remboursement des vols ETEC (frais d’utilisation par le Premier ministre des avions gouvernementaux) non financés en LFI 2016 ainsi que la couverture des dépenses liées au remaniement gouvernemental et au renforcement des mesures de sécurisation des sites qui sont financés par le SGDSN dans le cadre de sa mission de coordination et qui sont validés lors de comités de pilotage stratégique qui se tiennent après le début de l’exercice budgétaire, pour un montant de 5,9 M€ en AE et 5,8 M€ en CP.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 47 -->
 
 Concernant le programme 129, il existe encore de nombreux ETP mis à disposition sans remboursement (au moins 81 ETP en 2016). Le transfert d’une partie des fonds spéciaux, 2,7 M€, vers le droit commun va permettre sur la gestion 2017 d’améliorer ce point.
 
@@ -800,7 +756,6 @@ Conformément aux circulaires n ° 1BE-15-3491 du secrétaire d’État au budge
 [^10]: 10 La gestion 2017 semble marquer une inflexion en ne procédant pas à la levée de la réserve du programme 333 dès le début de la gestion.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Le programme 129 bénéficie de quatre attributions de produits qui lui ont permis le rattachement de 0,15 M€ (0,1 M€ en T2 et 0,05 M€ hors T2). Le programme 308 n’a pas bénéficié de rattachements de crédits sur deux attributions de produits. Quant au programme 333, il a bénéficié d’une attribution de produits qui lui a rattaché 2,42 M€ provenant des cessions de biens mobiliers, matériels et véhicules, bénéficiant aux administrations déconcentrées.
 
@@ -813,7 +768,6 @@ La NEB 2015 présentait un risque de non-respect strict de la norme de dépense.
 Les fonds de concours sont directement portés en crédits supplémentaires, par arrêté du ministre chargé des finances, sur le programme ou la dotation concernée. En vertu du III de l’article 15 de la LOLF, les crédits des fonds de concours disponibles à la fin de l'année sont reportés sur le même programme. Depuis la circulaire n °1BE-15-3519 du 11 janvier 2016 relative aux reports de crédits de 2015 sur 2016, les crédits ouverts par voie de fonds de concours sont reportés sur le fonds de concours sur lequel s’est fait l’ouverture, et ne sont plus fondus dans les reports de crédits généraux du programme concerné. Ce changement d’imputation dans l’outil facilite le suivi des crédits de fonds de concours pour les programmes de la mission.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 49 -->
 
 Par ailleurs, il est désormais possible de connaître en temps réel dans CHORUS le montant total des crédits rattachés sur un fonds de concours. L’outil CHORUS sécurise donc la ressource en fonds de concours. En revanche, s’agissant de la consommation imputée sur fonds de concours, un aléa demeure. Le service prescripteur précise au moyen d’une commande manuelle, lors de la saisie de la dépense, si celle-ci s’impute sur fonds de concours. Ce système est susceptible d’engendrer des erreurs dans le calcul de la consommation en cas d’oubli ou inversement d’utilisation inappropriée de la commande dédiée.
 
@@ -824,7 +778,6 @@ Ces points ne permettent pas un suivi optimal des fonds de concours. La Cour est
 Comme le précise la direction du budget, le suivi de la consommation dans Chorus permet au comptable de spécifier sur quel fonds de concours une dépense a été effectuée. Toutefois cette information n’est pas obligatoire (et dans les faits incomplètement renseignée) et ne permet donc pas un suivi exhaustif des dépenses sur fonds de concours. De même le suivi précis des dépenses de fonds de concours est également rendu difficile par le fait que, dans certaines situations, les ministères doivent préfinancer les dépenses sur leurs crédits budgétaires avant d’être « remboursés » par voie de fonds de concours. La Cour estime impératif comme le fait le secrétaire général du Gouvernement de sensibiliser les responsables de budgets opérationnels de programme sur la vigilance attendue des gestionnaires pour éviter les erreurs d’imputation, s’agissant en particulier de la MILDECA dont le fonds de concours est consommé via un réseau de gestionnaires appartenant à différents ministères et réparti sur l’ensemble du territoire.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ### 3.2 La démarche de performance
 
@@ -839,7 +792,6 @@ Afin de permettre une meilleure lisibilité des dispositifs de performance du se
 Les trois indicateurs les plus représentatifs de la mission ont été retenus parce qu’ils sont emblématiques de l’action de l’État et privilégient le point de vue du citoyen. Ils mesurent les résultats obtenus pour la transposition des directives, l’exécution des lois et le niveau de maturité globale en sécurité des systèmes d’information de l’Etat et ne rendent pas compte des moyens engagés.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 51 -->
 
 Concernant les résultats, le secrétariat général du Gouvernement doit contribuer à ce que les décrets soient adoptés dans le délai raisonnable au-delà duquel, selon le juge administratif, naît une faute de l’État à n’avoir pas pris les mesures conditionnant l’application de la loi. Les résultats pour 2016 de ces sous-indicateurs figureront dans le cadre du prochain rapport annuel de performance pour 2016. Toutefois, le secrétaire d’État chargé des relations avec le Parlement a présenté le bilan semestriel de l’application des lois dans le cadre du conseil des ministres du 11 janvier 2017 : le taux d’application des lois est ainsi en forte hausse, puisqu’il vient de s’établir à 91%. Concernant l’indicateur du niveau de sécurité des systèmes d’information de l’État, les cibles ont été revues. En effet, dans le courant du premier semestre 2015, le mode de calcul de l’indicateur relatif à la maturité globale en sécurité des systèmes d’information a évolué afin de prendre en compte les éléments issus du référentiel de politique de sécurité des systèmes d’information de l’État (PSSIE) validé par le Premier ministre en juillet 2014. Le taux de déficit de transposition des directives européennes, est mesuré au travers de deux sous-indicateurs. Le premier est le taux de déficit de transposition des directives dont les résultats sont stables entre 2014 et 2015 (respectivement 0,6 % et 0,7 %). Le second rend compte du nombre de directives en retard de transpositions (7 directives en 2014 et 8 directives en 2015). Enfin, s’agissant du niveau de sécurité des systèmes d’information (SI), l’indicateur se décline en deux sous-indicateurs. Le premier rend compte de la maturité globale en sécurité des SI de l’Etat, à travers une note de 0 à 5. Pour 2015, le résultat s’établit à 2,3/5, très légèrement au-dessus de l’objectif initialement assigné (2,2). Le second sous-indicateur permet d’apprécier le niveau d’avancement des grands projets interministériels en matière de sécurité des SI. Le résultat de ce sous-indicateur progresse en 2015 pour s’établir à 83 % (contre 80 % en 2014).
 
@@ -848,14 +800,12 @@ Ces indicateurs ne permettent pas, de par leur nature et leur formulation, d’a
 Il convient, en outre, de noter que, pour le programme 333, l’indicateur relatif au taux de féminisation des postes de direction est apparu pour la première fois au PAP 2014 et est suivi depuis la création des DDI. Il porte sur une population totale de 545 postes et obtient un taux de 42 % sur 2016, avec un objectif à seulement 35 %. La forte diminution du nombre de poste a pu jouer favorablement en faveur de cet indicateur (il y avait 807 postes en 2015).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### 3.2.2 L’absence de lien entre performance et budgétisation
 
 Pour 2016, les objectifs et indicateurs principaux de la mission ne sont pas représentatifs de l’ensemble de la mission, notamment en masse budgétaire. Enfin, aucun lien n’est établi, pour l’ensemble de la mission, entre la budgétisation des crédits alloués et les résultats des indicateurs. Ainsi, la dotation des services et structures n’est-elle pas directement liée à l’atteinte de leurs objectifs, mais aux moyens nécessaires pour leur fonctionnement. Il en va, d’ailleurs, de même pour les décisions non budgétaires.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 53 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 

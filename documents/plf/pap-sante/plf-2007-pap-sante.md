@@ -85,12 +85,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS SANTÉ 7 -->
 
 ### RÉCAPITULATION DES CRÉDITS DE LA MISSION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 SANTÉ RÉCAPITULATION DES CRÉDITS PLF 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -104,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS SANTÉ 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -127,7 +124,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 SANTÉ RÉCAPITULATION DES CRÉDITS PLF 2007 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -150,7 +146,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2007 Santé publique et prévention Programme n° 204 13 -->
 
 ### PROGRAMME 204
 
@@ -169,7 +164,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Santé publique et prévention Programme n° 204 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -182,7 +176,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 La loi relative à la politique de santé publique du 9 août 2004 (LPSP) a précisé le rôle d’orientation de l’Etat et l’organisation, notamment régionale, qui doit permettre une optimisation de la coordination des moyens et de la mise en œuvre de la politique de santé publique. Les années 2005 et 2006 ont vu la mise en place des principaux dispositifs prévus par cette loi aux niveaux national et régional  (Conférence nationale de santé, conférences régionales de santé, Haut conseil de santé publique, Comité  national de santé publique, plans régionaux de santé publique, groupements régionaux de santé publique…). L’année 2006 a également été consacrée à la tenue d’Etats Généraux de la Prévention afin de renforcer l’impulsion de cette politique et la mobilisation de tous les acteurs, nationaux, régionaux et locaux. Pour l’année 2007, l’ambition est d’amplifier les réalisations afin d’atteindre les objectifs assignés au regard notamment des objectifs de santé publique discutés lors de l’élaboration de la LPSP. Les principaux domaines stratégiques d’actions en 2007 concerneront : l’observation et l’évaluation de la santé, la lutte contre le cancer, la lutte contre le SIDA, la lutte contre les pratiques à risques, la santé mentale, la nutrition et le développement du plan de lutte contre les maladies chroniques. En matière d’observation de la santé, il s’agit de poursuivre la connaissance de l’état de santé de la population au niveau national comme au niveau le plus fin (régional et territorial), afin de permettre une adaptation permanente des politiques aux besoins. Des actions seront conduites en ce sens à la suite des travaux menés en 2006 pour la préparation des plans régionaux de santé publique (PRSP). En matière d’évaluation, des progrès importants restent à réaliser : il est nécessaire de développer les bonnes pratiques entre régions et territoires. Sans être spectaculaires, ces actions sont indispensables pour permettre le développement d’une politique efficace. Le plan national de lutte contre le cancer sera poursuivi avec la mise en place de sa dernière tranche (+ 24 M€ dont 23M€ sur le programme Santé publique et prévention). Il s’agira de préparer la suite du plan. A cette fin, un contrat d’objectif et de moyens avec l’Institut national du cancer sera élaboré. L’année 2007 visera le rapprochement des objectifs européens en matière de dépistage du cancer du sein, en cherchant notamment à atteindre les populations éloignées de la démarche, notamment les femmes en situation précaire. Une évaluation du programme de dépistage du cancer du sein sera conduite afin de préparer les modalités de mise en œuvre de cette politique au cours des années à venir. L’année 2007 devrait également permettre l’accentuation de programmes spécifiques notamment dans les régions ultra-marines. Enfin, les réflexions se poursuivront sur les modalités de mise en place d’aides à domicile pour les personnes atteintes du cancer. En matière de lutte contre le SIDA, le programme d’actions 2005-2008 orienté vers les populations et territoires prioritaires (migrants, homosexuels, habitants des départements français d’Amérique) sera poursuivi. Il s’agit de mettre en œuvre des actions de prévention nationales et locales, ainsi que des actions de soutien aux structures de prise en charge des personnes séropositives et d’aide à domicile, gérées localement par les associations. Concernant les pratiques à risque, la lutte contre la consommation de tabac reste une priorité. Outre des actions d’aide aux personnes cherchant à réduire ou stopper leur consommation, des actions visant à la “ dénormalisation ” de l’image du tabac seront menées, et une forte vigilance portera sur le respect de la réglementation aussi bien en ce qui concerne les lieux publics que le milieu de travail. En matière d’alcool, de grands progrès restent à faire ; la France reste le pays européen où la consommation d’alcool est la plus importante avec des conséquences graves sur la santé  (accidents de la route, maladies cardiovasculaires en milieu de travail, syndrome d’alcoolisation fœtale…). Il s’agit donc de poursuivre et de développer toutes les formes d’actions de prévention, nationales et locales.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 204 Santé publique et prévention 15 -->
 
 En matière de drogues illicites, il convient de poursuivre et d’adapter la politique de réduction des risques, en particulier afin d’enrayer la propagation des hépatites dans la population concernée, notamment par la diffusion de matériels stériles. En matière de santé mentale, il s’agit de poursuivre la mise en œuvre du plan “ psychiatrie et santé mentale ” 2005-2008. Au cours de l’année 2007, une campagne d’information du grand public et des professionnels sera lancée sur les troubles dépressifs, et la définition d’une nouvelle stratégie d’actions face au suicide. Dans le souci d’améliorer les pratiques professionnelles, divers travaux participant à la formation des professionnels de santé seront poursuivis, le cas échéant sur la base des recommandations élaborées par la Haute Autorité de Santé ; le bon usage du médicament sera également promu. Enfin, une attention particulière sera portée sur le développement d’études épidémiologiques. L’année 2007 sera la première année complète de mise en place effective du deuxième programme national nutrition santé lancé le 6 septembre 2006. Ce nouveau programme vise à atteindre les 9 objectifs nutritionnels de la loi de santé publique ; ils concernent les carences et les excès les plus courants et la prévention des maladies associées, cancer, maladies cardiovasculaires et diabète notamment. Il retient comme axes stratégiques prioritaires la prise en charge de l’obésité par le système de santé, la qualité nutritionnelle des produits alimentaires, la promotion des actions locales. Il s’attachera à privilégier les actions au profit des populations défavorisées, les plus touchées par l’obésité. Enfin, l’année 2007 sera la première année de mise en œuvre du contrat d’objectif et de moyens préparé avec l’INPES dont un des axes essentiel est l’amélioration de la prévention et de l’éducation à la santé. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -217,7 +210,6 @@ En matière de drogues illicites, il convient de poursuivre et d’adapter la po
 - INDICATEUR 5.3 : Taux de reconnaissance des campagnes de l’InCA - INDICATEUR 5.4 : Pourcentage de cancers du sein incidents dépistés par le programme de dépistage organisé
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Santé publique et prévention Programme n° 204 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -248,7 +240,6 @@ En matière de drogues illicites, il convient de poursuivre et d’adapter la po
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 204 Santé publique et prévention 17 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -277,7 +268,6 @@ En matière de drogues illicites, il convient de poursuivre et d’adapter la po
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Santé publique et prévention Programme n° 204 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -295,7 +285,6 @@ En matière de drogues illicites, il convient de poursuivre et d’adapter la po
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 204 Santé publique et prévention 19 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -317,7 +306,6 @@ En matière de drogues illicites, il convient de poursuivre et d’adapter la po
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « å » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Santé publique et prévention Programme n° 204 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -344,7 +332,6 @@ Action n°03 (76,08%)
 Action n°04 (2,28%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 204 Santé publique et prévention 21 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -401,7 +388,6 @@ La politique réglementaire est structurée par :
 Les constats mentionnés, en particulier par le Haut comité de la santé publique, quant au paradoxe de la santé en France, - une mortalité et une morbidité relativement élevées avant 65 ans, malgré un système de soins des plus performants - relèvent au premier chef d’une politique de prévention. Ils montrent que les faiblesses de la situation française tiennent pour une grande part au déséquilibre entre soins et prévention, cette dernière n’ayant pas fait l’objet d’investissements et de développements suffisants. Ces faiblesses impliquent un besoin de renforcer les fonctions et instruments de pilotage de la politique de santé publique, besoin pris notamment en compte par la LPSP, et dont les priorités pluriannuelles auront été redéfinies au terme des Etats généraux de la prévention, tenus fin 2006. La France partage également avec la plupart des pays industrialisés une situation démographique caractérisée par le vieillissement de la population, induisant la nécessité d’actions de prévention visant à retarder les conséquences des maladies chroniques et des maladies du grand âge, dans le but d’augmenter l’espérance de vie en bonne santé. Pour répondre à cet enjeu de renforcement de la prévention, le programme comprend quatre actions correspondant aux besoins d’élaborer, de piloter et d’évaluer la politique de santé publique, d’agir sur les comportements individuels et collectifs, d’entreprendre des actions de prévention des pathologies présentant une mortalité et une morbidité élevées, d’améliorer la qualité de vie des malades et de lutter contre les handicaps. Cette politique s’inscrit dans une perspective de pluri-annualisation des actions de santé, de mobilisation et de responsabilisation de l’ensemble des acteurs sur les enjeux de santé publique et d’évolution indispensable des pratiques et des comportements. RÉCAPITULATION DES ACTIONS
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Santé publique et prévention Programme n° 204 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ACTION n° 01 : Pilotage de la politique de santé publique
 
@@ -412,7 +398,6 @@ ACTION n° 03 : Pathologies à forte morbidité/mortalité
 ACTION n° 04 : Qualité de la vie et handicaps
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 204 Santé publique et prévention 23 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -469,7 +454,6 @@ ACTION n° 04 : Qualité de la vie et handicaps
 - les associations de malades et usagers du système de santé.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Santé publique et prévention Programme n° 204 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 - Présentation du contenu de l’action 1. Actions de partenariats et de soutien destinées à relayer la politique de santé publique Cette sous-action consiste à nouer les partenariats nécessaires pour relayer la politique de santé publique au travers d’actions de formation, de conception de programmes, d’études et de recherche en santé publique et d’actions renforçant la participation des usagers, notamment dans le cadre de conventions conclues avec les associations de malades et usagers du système de santé tant au niveau national que régional. Des conventions sont également conclues dans ce cadre avec les têtes de réseaux nationaux et internationaux rassemblant différents acteurs de santé publique. Le développement de la recherche en santé publique notamment à travers le soutien aux jeunes chercheurs (programme “ avenir ” de l’INSERM) participe également à cette action.
 
@@ -490,7 +474,6 @@ Il s’agit de concevoir les orientations de santé publique dans le domaine des
 Cette sous-action regroupe les autres actions transverses aux déterminants et aux pathologies, qui comprennent  le soutien à des projets locaux ou territoriaux de santé publique dans le cadre notamment des nouveaux contrats urbains de cohésion sociale, les actions relatives à la réduction des inégalités sociales de santé dont celles des Programmes Régionaux d’Accès à la Prévention et aux Soins (PRAPS).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 204 Santé publique et prévention 25 -->
 
 ### ACTION n° 02 Déterminants de santé
 
@@ -525,7 +508,6 @@ Il s’agit de lutter contre la consommation de tabac, par une politique de pré
 [^2]: 2 boissons pré-mélangées à base d’alcool additionné de soda, de jus de fruits, d’arôme ou de colorants. Conditionnées de façon attrayante, ces boissons sont souvent à forte teneur en sucre ou édulcorant, destinée à masquer l’amertume de l’alcool.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Santé publique et prévention Programme n° 204 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### 3. Traumatismes par accidents et violences (dont violence routière)
 
@@ -550,7 +532,6 @@ Il s’agit, dans le cadre du Plan national santé-environnement (PNSE), de mieu
 [^3]: 3 Nous ne disposons pas en France de sources d’information permettant de quantifier globalement les impacts en termes de santé publique du phénomène violence tel qu’il est défini par l’OMS. Il existe cependant des données concernant les violences envers des catégories particulières de population (femmes, enfants, personnes âgées, etc.). Celles-ci proviennent de sources aussi diverses que les signalements, enquêtes, remontées de téléphonie sociale, etc.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 204 Santé publique et prévention 27 -->
 
 - L’évolution du périmètre de l’action Suite à la loi du 13 août 2004 relative aux libertés et responsabilités locales, un certain nombre d’actions de prévention sanitaire, jusque-là exercées par les départements, ont été recentralisées à l’Etat au 1er janvier 2006. Ces activités recouvrent d’une part les dépistages des cancers, d’autre part les activités de vaccinations, la lutte contre la tuberculose, la lèpre et les infections sexuellement transmissibles. Il a été laissé aux départements la possibilité de poursuivre ces activités en passant convention avec l’Etat. Environ la moitié des départements ont abandonné leur compétence en 2006 et quelques départements l’abandonneront également au 1er janvier 2007.
 
@@ -581,7 +562,6 @@ En l’absence de vaccin et de traitements éradiquant l’infection, la politiq
 Le nombre de porteurs chroniques des virus B et C est estimé à environ 500 000 : 280 821 pour le virus de l’hépatite B (Ag HBS) et 221 386 pour le virus de l’hépatite C (ARN VHC). Actuellement, on peut estimer le nombre minimum de nouvelles contaminations par le virus de l’hépatite B à 500 cas par an. Les complications (cirrhose, cancer) ou la mortalité (4 000 décès liés aux deux hépatites en 2001) peuvent être prévenues par une prise en charge précoce. Après le programme national “ hépatites virales C et B ” (2002-2005) centré sur la mise en œuvre des actions de prévention et de dépistage, la prise en charge, la surveillance épidémiologique, la recherche et l’évaluation sont suivies par un comité stratégique ; les nouvelles actions de lutte visent à améliorer les délais de prise en charge des malades, mettre en place un parcours coordonné de soins pour les patients atteints de l’hépatite C, renforcer la prévention et la prise en charge dans la population, particulièrement exposée, des usagers de drogues et inciter à la vaccination contre l’hépatite B des personnes particulièrement exposées au risque.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Santé publique et prévention Programme n° 204 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### 3. Les autres maladies infectieuses
 
@@ -614,7 +594,6 @@ Une personne sur quatre développe au cours de sa vie un trouble en santé menta
 [^3]: 3 Tuberculose, place de la vaccination dans la maîtrise de la maladie, Édition INSERM Expertise collective, novembre 2004 www .inserm.fr
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 204 Santé publique et prévention 29 -->
 
 ### 9. Santé bucco-dentaire
 
@@ -649,7 +628,6 @@ Deux grands types d’action sont développés d’une part pour agir sur la san
 - prévenir les conduites et les expositions nocives chez les femmes enceintes par une meilleure information (carnet de maternité actualisé) ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Santé publique et prévention Programme n° 204 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 - améliorer les pratiques professionnelles en contribuant à la diffusion des recommandations de bonne pratique de la
 
@@ -694,12 +672,10 @@ L’objectif est de poursuivre la mise en œuvre du plan Alzheimer 2004-2007 pou
 L’objectif est la mise en œuvre des orientations du plan “ bien vieillir ” en soutenant les actions concertées avec la Caisse nationale de solidarité pour l’autonomie (CNSA) notamment, de prévention de la perte d’autonomie (maintien de l’activité physique, du lien social) et des pathologies chroniques (ostéoporose, troubles de la vision et de l’audition…). 9. Les douleurs et les soins palliatifs
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 204 Santé publique et prévention 31 -->
 
 Cette sous-action regroupe deux priorités de l’amélioration de la qualité de vie des personnes atteintes de maladies chroniques, personnes âgées et personnes handicapées en formant les professionnels de santé sur ces problématiques.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Santé publique et prévention Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -720,7 +696,6 @@ Précisions méthodologiques : La participation effective des représentants d�
 Les indicateurs retenus concernent notamment l’alcool et le tabac. S’agissant de l’alcool, la cible 2008 correspond à l’objectif  n° 1 de la LPSP (diminuer de 20 % la consommation annuelle moyenne d’alcool par habitant de 15 ans et plus). S’agissant du tabac, les cibles à 5 ans ont été fixées en cohérence avec celles du Plan national de mobilisation contre le cancer 2003-2007 (diminution de 30% du tabagisme des jeunes et de 20% de celui des adultes) et du rapport annexé à la loi relative à la politique de santé publique (objectif n°3 : abaisser la prévalence du tabagisme quotidien de 33 à 25% chez les hommes et de 26 à 20% chez les femmes).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Santé publique et prévention 33 -->
 
 <!-- tableau id=p033-t143 pages=33 -->
 - **Titre** : INDICATEUR 2.1 : Consommation annuelle d’alcool par habitant de plus de 15 ans.
@@ -760,7 +735,6 @@ Précisions méthodologiques Tabagisme passif, campagne 2004 (puissance 1 060 Gr
 [^3]: 3 Groupe IDA (Indicateurs d’Alcoolisation) rassemble les principaux producteurs institutionnels de données sur les questions d’alcool (DGS-DHOS-DREES-INPES-INSERM-ANPAA-OFDT), des représentants des producteurs d’alcool, des professionnels de la santé et de la prévention ainsi que des chercheurs intéressés par la question des indicateurs.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Santé publique et prévention Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Campagne alcool 2004 (l’alcool, votre corps se souvient de tout). Enquête face à face par BVA auprès d’un échantillon représentatif de 1002 personnes interrogées du 13 au 18 décembre 2004 (méthode des quotas : sexe, âge, CSP du chef de famille après stratification par région et catégorie d’agglomération). A reconnu au moins un spot TV : 62% (buveurs réguliers 58%), une annonce presse : 10% (buveurs réguliers 11%), TV et presse : 65% (buveurs réguliers 60%) (593 GRP en TV, 250 GRP en presse). A comparer à 88% pour la campagne “ pas besoin d’être ivre pour en mourir ” 2003, à comparer à 50% pour la campagne 2002. Source des données : Enquête BVA - INPES OBJECTIF n° 3 : Réduire l’exposition des populations à certains risques environnementaux (du point de vue du citoyen)
 
@@ -777,7 +751,6 @@ Cet objectif concerne l’action n°2 sous-action 6. En ce qui concerne le satur
 Précisions méthodologiques : Ce rendement correspond au ratio du nombre de nouveaux cas de saturnisme (plombémies supérieures ou égales à 100 µg/L) sur le nombre de primo-dépistages chez les enfants mineurs. Il permet de caractériser la qualité du ciblage des enfants à risque. Entre 2002 et 2003, le ratio a diminué, reflétant essentiellement une augmentation du nombre de primo-dépistages. Pour 2004, le rendement peut être estimé (données en cours de consolidation) à 6,7%. Les prévisions pour 2005 et 2006 respectivement 7,5 et 9% sont fondées sur un dépistage mieux ciblé et parallèlement sur la poursuite de l’augmentation du nombre de primo-dépistages (selon une prévision de l’ordre de 7500 nouveaux dépistages annuels en raison de l’amélioration du dispositif de prise en charge des plombémies – arrêté du 18 janvier 2005). L’effort porté sur les stratégies opérationnelles locales de dépistage, qui font actuellement l’objet d’une expertise, de même que la diffusion du nouveau carnet de santé et d’un guide permettant aux professionnels de santé de mieux identifier les situations à risque, devraient conduire à l’amélioration du rendement. En se fondant sur ces prévisions, le rendement pourrait en 2007, alors que le nombre de primo-dépistages aura crû, être de l’ordre de 9,5%. Des biais sont possibles toutefois notamment ceux inhérents à l’exhaustivité des résultats communiqués par les laboratoires. Source des données : système national de surveillance du saturnisme piloté par l'InVS (les résultats de plombémies transmis par les laboratoires d'analyses aux centres anti-poisons sont collectés par l’InVS), services déconcentrés.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Santé publique et prévention 35 -->
 
 <!-- tableau id=p035-t143 pages=35 -->
 - **Titre** : INDICATEUR 3.2 : Nombre d’épisodes d’intoxication au monoxyde de carbone.
@@ -802,7 +775,6 @@ En l’absence de vaccin ou de méthode chimique efficace et disponible, l’uti
 Précisions méthodologiques : *La proposition de cible 2009 repose sur la comparaison des performances des campagnes VIH/INPES avec la moyenne des scores de performance des campagnes conduites sous l’égide du Service d’information du Gouvernement (SIG).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Santé publique et prévention Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Les données sont recueillies lors des enquêtes téléphoniques post-test des campagnes de prévention de l’INPES qui permettent d’étalonner l’indicateur sur la base des taux de reconnaissance des campagnes, norme habituellement retenue en matière de communication.
 
@@ -839,7 +811,6 @@ En matière de dépistage des cancers du sein, les objectifs sont :
 - le coût unitaire du dépistage organisé du cancer du sein ; les coûts unitaires pourraient être réduits par un taux de participation élevé et par le regroupement de structures de gestion implantées dans de petits départements ;
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 204 Santé publique et prévention 37 -->
 
 - le taux de reconnaissance des campagnes de dépistage de l’Institut national du cancer (INCA) ;
 
@@ -876,7 +847,6 @@ L’indicateur proposé vise à évaluer le coût moyen d’une personne dépist
 Précisions méthodologiques : Il s’agit du taux de reconnaissance après post-test du public (score d’agrément) sur les campagnes de communication sur le dépistage diffusées à la télévision par l’Institut national du cancer. L’indicateur pour l’année n est disponible à la fin de l’année n+1. Source de données : INCA
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Santé publique et prévention Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p038-t155 pages=38 -->
 - **Titre** : INDICATEUR 5.4 : Pourcentage de cancers du sein incidents dépistés par le programme de dépistage organisé
@@ -889,7 +859,6 @@ Précisions méthodologiques : Il s’agit du taux de reconnaissance après post
 L’indicateur proposé vise à renseigner l’efficacité du programme en termes de détection des nouveaux cancers chaque année par le programme par rapport à l’ensemble des cancers du sein diagnostiqués chaque année. Précisions méthodologiques : Numérateur : Nombre de cancers du sein dépistés dans le cadre du programme national. Il s’agit de la somme des cas de cancer diagnostiqués lors de la première mammographie et de ceux diagnostiqués lors des mammographies successives effectuées dans le cadre du programme. Les données ont pu être recueillies respectivement sur 59 départements en 2003 et sur 95 départements en 2004(*). Dénominateur : Incidence annuelle du cancer du sein chez la femme en France exprimée en nombre de cancers. Le cancer du sein chez la femme se situe par sa fréquence au premier rang des cancers dépistés et représente plus d’un tiers des cancers féminins. Environ 42 000 nouveaux cas de cancers du sein sont survenus en France en 2002 (estimation d’après C.Hill Bull. Cancer, 2006, 93 (1) : 7-11). Source de données : Les estimations de l’incidence du cancer du sein peuvent être recueillies auprès de l’INSERM, du réseau FRANCIM et de l’InVS en charge de l’évaluation du programme.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 204 Santé publique et prévention 39 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -930,12 +899,10 @@ Les crédits du programme servent principalement à la mise en œuvre des plans 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Santé publique et prévention Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Le financement des plans de santé publique s’opère au travers des crédits d’Etat mais également via l’assurance maladie notamment au travers du Fonds national de prévention, d’éducation et d’information sanitaires (FNPEIS) mais aussi des budgets hospitaliers, en particulier lorsque la mise en œuvre des plans suppose des investissements dans les structures de soins ou bien encore le développement de services de soins à la personne. L’INCA et l’INPES bénéficient également de crédits en provenance d’autres ministères (ministère chargé de la recherche pour l’INCA) ou d’autres financeurs (assurance maladie notamment). Enfin, seuls apparaissent sur le programme les crédits nécessaires à la mise en œuvre des compétences recentralisées pour les départements dans lesquels les conseils généraux ne participent plus à la mise en œuvre de ces compétences. Dans le cas contraire, les départements continuent d’être financés via leur dotation globale de fonctionnement.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 204 Santé publique et prévention 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -982,7 +949,6 @@ La LPSP confie au Haut Conseil de la Santé Publique (HCSP) les fonctions d’in
 La Conférence Nationale de Santé (CNS), instance nationale de concertation prévue par la LPSP, est organisée selon un rythme bi-annuel. Elle a pour objectif le développement de la concertation entre les différents acteurs de santé publique. Les 26 Conférences Régionales de Santé (CRS) sont les instances régionales de concertation.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Santé publique et prévention Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### - à permettre l’organisation des Etats Généraux de la Prévention.
 
@@ -1019,7 +985,6 @@ Ces crédits permettent d’organiser un séminaire budgétaire annuel, de passe
 Ces crédits correspondent à une part de la subvention à l’INPES, à hauteur de 4 020 000 €, le reste de la subvention étant ventilée sur les trois autres actions (voir détail dans la partie “ opérateurs ”). Par ailleurs, il est prévu une subvention à l’ONIAM (Office national d’indemnisation des accidents médicaux) à hauteur de 500 000 €. L’office assure, pour le compte de l’Etat, l’indemnisation des accidents vaccinaux à compter du 1er janvier 2006 ; les indemnisations au titre des périodes antérieures restant financées par des crédits d’intervention de catégorie 1.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 204 Santé publique et prévention 43 -->
 
 <!-- tableau id=p043-t154 pages=43 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1063,7 +1028,6 @@ Soutiens et partenariats avec les associations de professionnels du système de 
 Il s’agit de partenariats avec des associations têtes de réseaux avec pour objectif le développement de la culture de santé publique (la SFSP), le soutien de l’animation d’un réseau international en matière de promotion de la santé (l’UIPES), le développement des méthodes en épidémiologie de terrain pour la gestion des risques sanitaires (EPITER), l'entretien d'un réseau de correspondants et chercheurs en épidémiologie en France et dans les pays francophones (ADELF) et des actions de formation et d' appui méthodologique sur des actions de santé de proximité.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Santé publique et prévention Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### Soutien à la territorialisation des politiques régionales de santé publique :
 
@@ -1090,7 +1054,6 @@ Actions relatives aux inégalités sociales de santé 7 300 938 €
 93% de ces crédits sont utilisés au niveau régional dans le cadre des programmes régionaux d’accès à la prévention et aux soins (PRAPS), volet obligatoire des plans régionaux de santé publique. Ils visent en grande majorité des actions spécifiques alliant santé et social ainsi que des actions innovantes. Les crédits sont consacrés :
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 204 Santé publique et prévention 45 -->
 
 - à des actions d’ accompagnement des publics en situation de précarité pour l’ouverture des droits et l’accès aux soins, notamment par la création de postes de personnes relais, d’équipes mobiles d’intervention, la prise en charge de déplacements pour les personnes isolées géographiquement ;
 
@@ -1123,7 +1086,6 @@ Soutien des programmes de recherche 285 000 €
 Il s’agit de contribuer aux programmes de recherche comme le programme AVENIR mis en place par l'INSERM qui vise à soutenir les travaux de jeunes chercheurs, les actions de recherche en santé publique (notamment celles visant les méthodologies de l’évaluation en santé publique) en partenariat avec l’INSERM et l'organisation du colloque de l'IVRSP: "De la connaissance à la décision en santé publique : situation en France et dans le monde". Par ailleurs, 840.000€ ont été transférés sur le programme 192 « recherches industrielles » pour le soutien de projets dans le cadre des pôles de compétitivité.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Santé publique et prévention Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p046-t151 pages=46 -->
 - **Titre** : ACTION n° 02 : Déterminants de santé
@@ -1169,7 +1131,6 @@ Déterminants Alcool et Tabac hors actions cancer 3 050 380 €
 Traumatismes par accidents et violences 1 819 333 €
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 204 Santé publique et prévention 47 -->
 
 Le plan national de lutte pour limiter l’impact de la violence sur la santé constitue l’un des cinq plans stratégiques prévus par la loi du 9 août 2004 relative à la politique de santé publique. Ce plan aborde les relations entre la santé et diverses formes de violences et concerne des populations diverses (enfants et adolescents, personnes âgées, handicapées, dépendantes...), dans des cadres divers (famille, milieu professionnel, institutions médico-sociales, prisons, établissements scolaires...). Les dépenses visent à :
 
@@ -1208,7 +1169,6 @@ Ces crédits financent des actions de prévention et de prise en charge des toxi
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Santé publique et prévention Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Les 9 813 369 € restant se répartissent à :
 
@@ -1244,7 +1204,6 @@ Ces crédits sont destinés aux régions pour permettre :
 - la réalisation par les services déconcentrés ou leur soutien aux actions de prévention dans ces trois domaines pour un montant estimé à 900 000 €.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 204 Santé publique et prévention 49 -->
 
 <!-- tableau id=p049-t186 pages=49 -->
 - **Titre** : ACTION n° 03 : Pathologies à forte morbidité/mortalité
@@ -1285,7 +1244,6 @@ Il s’agit, à l’identique de l’an passé, essentiellement de crédits corr
 L’utilisation de ces crédits se décompose ainsi : 1) Pour le VIH/SIDA (36 429 102 €) : Les crédits nationaux (AC) s’élèvent à 5 853 466 €, les crédits déconcentrés (SD) à 30 575 636 € (84 %). Sur l’ensemble du territoire, environ 1050 organismes sont financés pour la réalisation de plus de 1300 actions. Il s’agit majoritairement d’associations locales menant des actions de proximité, seules 15 associations étant implantées sur plusieurs départements.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Santé publique et prévention Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p050-t117 pages=50 -->
 | En M€ | Crédits centraux | Crédits déconcentrés | % |
@@ -1318,7 +1276,6 @@ Au niveau de l’administration centrale, 883.700 € contribuent à poursuivre 
 - Appui aux actions des réseaux de prise en charge des personnes malades : 35.000 € ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 204 Santé publique et prévention 51 -->
 
 - Soutien aux associations d'écoute et d'information des personnes atteintes et de leur entourage : 20.000 € ;
 
@@ -1347,7 +1304,6 @@ Maladies infectieuses hors VIH/SIDA, IST et hépatites 46 184 681 €
 - 260 000 € permettent le financement des actions suivantes :
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Santé publique et prévention Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - le soutien d’actions locales vers le grand public lors de la Journée nationale de la vaccination 2007 (50 000 €) ;
 
@@ -1374,7 +1330,6 @@ Ces crédits participent à la mise en œuvre du plan de mobilisation nationale 
 - 3 390 000 € sont dédiés aux actions de lutte contre l’alcool et le tabac : ils servent à financer les six principales associations de lutte contre le tabac (notamment celles les plus mobilisées pour l'adoption de dispositions efficaces de prévention du tabagisme) et à soutenir les travaux de la conférence des parties à la convention-cadre internationale antitabac de l'OMS, au titre de la contribution de la France. Ces fonds permettent également de soutenir l'activité d'acteurs nationaux du champ de la prévention du risque alcool, dont les deux têtes de réseau des dispositifs de soins et de prévention spécialisés en alcoologie. L'amélioration des pratiques professionnelles en matière de conduites addictives, l'année de lancement du Plan Addictions voulu dans le cadre du Plan Cancer, est la troisième grande priorité d'utilisation de ces crédits ; il s'agit, en particulier, de la diffusion du repérage précoce et de l'intervention brève (RPIB) pour l'alcool, notamment dans dix nouvelles régions, de la mobilisation des médecins généralistes et de l'évaluation des pratiques professionnelles, mais aussi de la conception et de la diffusion aux professionnels de références de pratique relatives à l'aide aux femmes enceintes en difficulté avec l'alcool. Enfin, ces crédits servent à financer des travaux d'amélioration des connaissances au risque alcool (dont une méta analyse sur le risque neurologique lié à la consommation d'alcool) et d'évaluation des mesures mises en œuvre.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 204 Santé publique et prévention 53 -->
 
 Avec l'annonce des états généraux alcool (EGA) en 2006, le Ministre de la Santé et des Solidarités s'est engagé à une refonte de la politique de santé publique face au risque alcool, une stratégie nouvelle sera éditée et diffusée en 2007. La thématique alcool au travail qui émerge parmi les thèmes retenus dans les régions mobilisées dans ce cadre, fera l'objet d'un appel à projets en régions.
 
@@ -1419,7 +1374,6 @@ Ces crédits sont destinés au soutien des associations et des professionnels tr
 Santé mentale et la prévention du suicide 5 600 000 €
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Santé publique et prévention Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Ces crédits ont vocation à rejoindre à 15 % l’administration centrale pour des actions nationales et à 85 % les services déconcentrés. Les crédits nationaux à hauteur de 800 000 €  sont consacrés à :
 
@@ -1453,7 +1407,6 @@ Ces crédits permettent le financement des actions du plan de prévention santé
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 204 Santé publique et prévention 55 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1496,7 +1449,6 @@ Santé périnatale et problèmes liés à la reproduction et au développement 1
 - 300 000 € pour la réduction du nombre de grossesses non désirées, par la mise en œuvre d’une stratégie en matière de contraception qui vise à soutenir des actions portées par des associations en vue d’une part, de réduire les difficultés rencontrées par les populations en situation de vulnérabilité pour accéder à un moyen de contraception et d’autre part d’améliorer la formation des professionnels de santé en matière de prescription d’une contraception. Les services déconcentrés ont un besoin de 1 253 264 € pour l’accompagnement et le développement des actions prévues en réponse aux objectifs annexés à la loi relative à la politique de santé publique de 2004. Ces crédits servent à assurer le fonctionnement des commissions régionales de la naissance et l’entretien du quatrième mois, à engager des actions d’éducation à la santé et d’information auprès des femmes sur les risques liés aux pratiques addictives au cours de la grossesse ainsi que sur la contraception et l’IVG (environ 30% des crédits), à réaliser des études sur l’adéquation des structures accueillant les femmes enceintes pour le suivi des SROS.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Santé publique et prévention Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Santé de l’enfant et troubles de l’apprentissage 485 708 €
 
@@ -1551,7 +1503,6 @@ Les crédits sont destinés à la mise en œuvre du plan national “ qualité d
 [^600]: 600 000 €
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 204 Santé publique et prévention 57 -->
 
 - des participations à des expérimentations de coordination des soins (de type case manager et disease management) pour 250 000 € sur les mêmes pathologies. ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
@@ -1562,7 +1513,6 @@ Les crédits sont destinés à la mise en œuvre du plan national “ qualité d
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Santé publique et prévention Programme n° 204 OPÉRATEURS PLF 2007 -->
 
 # OPÉRATEURS
 
@@ -1597,7 +1547,6 @@ Commentaires : Deux opérateurs principaux, l’INPES et l’INCa, reçoivent de
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 204 Santé publique et prévention 59 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1635,7 +1584,6 @@ Action 1 : Pilotage de la politique de santé publique Action 2 : Déterminants 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Santé publique et prévention Programme n° 204 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p060-t151 pages=60 -->
 - **Titre** : Financement de l’état
@@ -1662,7 +1610,6 @@ Commentaires : la répartition des crédits par action n’est qu’indicative. 
 - Les frais de fonctionnement représentent 13% environ ; les subventions et appels à projets 12 % ; la téléphonie santé environ 10 % ; les études 4 % ; les impressions, les publications et le routage environ 12 %. Le solde est réparti entre frais techniques et honoraires. La création de 5 emplois est demandée en 2007 afin de répondre à la montée en charge de l’institut dont les missions se sont étoffées depuis 2002. On peut citer la participation à la gestion des crises sanitaires, le développement de certaines thématiques telles que la santé mentale, la représentation de l'institut dans les instances institutionnelles des GRSP … Une augmentation des dépenses d’intervention est également prévue pour prendre en compte la croissance de l’éducation pour la santé et le développement de la prévention sur différentes thématiques. Plusieurs thématiques appelleront en outre un développement renforcé : Accompagnement du Plan périnatalité : Accompagnement du PNSE : actions de sensibilisation sur la qualité de l’habitat / qualité de l’air intérieur, accidents de la vie courante, Accompagnement du PNNS 2, Accompagnement Plan maladies rares, Accompagnement du Plan hépatites : une campagne radio et un dépliant d’information.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 204 Santé publique et prévention 61 -->
 
 2006 / budget prévisionnel de l’opérateur (budget de fonctionnement)
 
@@ -1699,7 +1646,6 @@ Observations : Une dotation spécifique de 6,5 M€ a été versée en 2006 à l
 Présentation de l’opérateur : L’Institut national du cancer (INCa) a une mission générale de coordination des actions de lutte contre le cancer comportant notamment : la définition de référentiels de bonnes pratiques en cancérologie et de critères d’agrément des établissements pratiquant la cancérologie ; l’information des professionnels et du public ; la coordination et le développement de l’effort de recherche sur le cancer ; l’expertise. L’Institut est constitué, dans des conditions prévues par le décret n° 2005-419 du 3 mai 2005, sous forme d’un groupement d’intérêt public entre l’Etat et les différents acteurs de la lutte contre le cancer (caisses nationales d’assurance maladie, INSERM, CNRS, fédérations hospitalières et associations de patients). L’Etat est représenté par le ministère de la Santé et des Solidarités (directions générales de la Santé, de la Sécurité sociale et de l’Hospitalisation et de l’offre de soins) et par le ministère chargé de la recherche. L’INCa est doté d’un agent comptable désigné par arrêté du ministre chargé du budget. L’INCa se rattache à l’action n° 3 : Pathologies à forte morbidité / mortalité, sous-action 3-4 : Cancer.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Santé publique et prévention Programme n° 204 OPÉRATEURS PLF 2007 -->
 
 Dans ce cadre général, une convention lie désormais la DGS et l’INCa en matière de dépistage des cancers, avec pour objectif partagé :
 
@@ -1742,7 +1688,6 @@ La subvention pour charges de service public du ministère de la santé et des s
 Les charges de fonctionnement correspondent pour la première fois à un exercice en année pleine et à l’étiage budgétaire cible. Les charges d’investissement correspondent à la poursuite de la mise en œuvre du schéma directeur des systèmes d’information et de la préparation de la construction du futur siège de l’Institut sur l’île Seguin.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 204 Santé publique et prévention 63 -->
 
 <!-- tableau id=p063-t143 pages=63 -->
 - **Titre** : Consolidation des emplois de l’opérateur
@@ -1755,7 +1700,6 @@ Les charges de fonctionnement correspondent pour la première fois à un exercic
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Santé publique et prévention Programme n° 204 ANALYSE DES COÛTS PLF 2007 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1802,7 +1746,6 @@ Qualité de la vie et handicaps
 Qualité de la vie et handicaps
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 204 Santé publique et prévention 65 -->
 
 <!-- tableau id=p065-t168 pages=65 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1829,7 +1772,6 @@ Modalités de ventilation des dépenses du programme 1/ Le présent programme b�
 La sous-action “ santé publique et prévention ” de l’action 4 ‘gestion des politiques sanitaires ” selon une affectation directe. Les actions 2 “ statistiques, études et recherche ”, et 6 “ soutien de l’administration sanitaire et sociale ” au prorata des ETP travaillés par programme des différentes politiques sanitaires et sociales (sauf affectation directe de telle étude ou recherche). 2/ A l’intérieur du présent programme, les dépenses sont réparties entre les actions selon les mêmes critères : par affectation directe pour les personnels chargés de la gestion des politiques publiques, au prorata de ces effectifs pour les personnels chargés de la conduite et du soutien de ces politiques publiques (sauf affectation directe de telle étude ou recherche).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2007 Offre de soins et qualité du système de soins Programme n° 171 67 -->
 
 ### PROGRAMME 171
 
@@ -1848,7 +1790,6 @@ La sous-action “ santé publique et prévention ” de l’action 4 ‘gestion
 <!-- /sommaire -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Offre de soins et qualité du système de soins Programme n° 171 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1873,14 +1814,12 @@ La société consacre une part importante du produit intérieur brut à son syst
 - INDICATEUR 2.1 : Taux de levée des conditions mises à la certification par la Haute Autorité de Santé (HAS)
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 171 Offre de soins et qualité du système de soins 69 -->
 
 ### OBJECTIF 3 : Répondre aux besoins de formation des étudiants en médecine
 
 - INDICATEUR 3.1 : Taux de satisfaction, mesuré à un an et à dix ans après la fin des études, relatif aux diverses modalités de stages extrahospitaliers de troisième cycle (année recherche, autres stages d’internat extrahospitaliers, stages chez le praticien)
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Offre de soins et qualité du système de soins Programme n° 171 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -1909,7 +1848,6 @@ La société consacre une part importante du produit intérieur brut à son syst
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2007 Offre de soins et qualité du système de soins CRÉDITS DU PROGRAMME Programme n° 171 71 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1936,7 +1874,6 @@ La société consacre une part importante du produit intérieur brut à son syst
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Offre de soins et qualité du système de soins Programme n° 171 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p072-t237 pages=72 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1957,7 +1894,6 @@ La société consacre une part importante du produit intérieur brut à son syst
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2007 Offre de soins et qualité du système de soins CRÉDITS DU PROGRAMME Programme n° 171 73 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES4
 
@@ -1985,7 +1921,6 @@ La société consacre une part importante du produit intérieur brut à son syst
 [^4]: 4 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « å » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Offre de soins et qualité du système de soins Programme n° 171 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2009,7 +1944,6 @@ Action n°02 (1,34%)
 Action n°03 (32,56%)
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 171 Offre de soins et qualité du système de soins 75 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2034,7 +1968,6 @@ Action n°03 (32,56%)
 - Action 3 : Modernisation du système de soins. Un BOP permettra le pilotage de la mise en œuvre du programme par les divers acteurs rappelés ci-dessus, à l’exception des moyens matériels et humains de l’administration centrale et déconcentrée qui s’imputeront sur le programme « Conduite et soutien des politiques sanitaires et sociales ».
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Offre de soins et qualité du système de soins Programme n° 171 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -2045,7 +1978,6 @@ ACTION n° 02 : Accessibilité de l’offre de soins
 ACTION n° 03 : Modernisation du système de soins
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 171 Offre de soins et qualité du système de soins 77 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -2078,7 +2010,6 @@ En amont, l’Etat doit garantir une formation initiale et continue de haut nive
 - Agréer les conventions collectives des établissements participant au service public hospitalier. 2.5. Favoriser le progrès technique et mieux prendre en compte les résultats de la recherche. 2.6. Améliorer la qualité et l’évaluation de la qualité de l’offre de soins. 2.7. Améliorer la transparence sur la question de la qualité du système d’offre de soins. 2.8. Améliorer l’accueil des usagers.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Offre de soins et qualité du système de soins Programme n° 171 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ### ACTION n° 02 Accessibilité de l’offre de soins
 
@@ -2139,7 +2070,6 @@ L’objectif général est que toute personne le nécessitant puisse avoir accè
 - Victimes de violences ou de dérives sectaires ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 171 Offre de soins et qualité du système de soins 79 -->
 
 - Femmes, enfants et adolescents ;
 
@@ -2178,7 +2108,6 @@ Cette action recouvre :
 - Contribuer aux travaux sur les nomenclatures de santé tant au niveau national (“ résumés de séjour patients ” pour le PMSI, classification commune des actes médicaux) qu’international (classification internationale des maladies).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Offre de soins et qualité du système de soins Programme n° 171 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Par ailleurs l’ATIH est chargée de produire des applications informatiques utiles à la gestion du système de soins (dispositif d’information “ PARHTAGE ” pour les ARH, dispositif DMI2 pour le suivi du Sida et de l’hépatite C). 2.3. Le groupement d’intérêt public “ carte professionnelle de santé ” (GIP-CPS). Le groupement d’intérêt public “ carte professionnelle de santé ” (GIP-CPS) a été constitué entre l’Etat et les organismes d’assurance maladie pour étudier, mettre au point et diffuser la carte de professionnel de santé. Cette dernière est un outil sécurisé portable multifonctions contribuant à la confiance dans les échanges entre professionnels de santé. Son champ d’application tend à s’accroître notablement.
 
@@ -2191,7 +2120,6 @@ Le groupement d’intérêt public “ institut des données de santé ” est c
 Prévu par l'Ordonnance du 1er septembre 2005 portant diverses dispositions relatives aux établissements de santé et à certains personnels de la fonction publique hospitalière, le CNG, dont le fonctionnement doit être effectif début 2007, sera un établissement public à caractère administratif prenant en charge la gestion du personnel (Directeur d’hôpital, d’établissement sanitaire et social, d’établissement social et médico-social, Directeur de soins, Praticien hospitalier, attaché d’administration hospitalière …) ainsi que l'organisation de tous les concours pour ces professions, hors internat et examen classant national.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 171 Offre de soins et qualité du système de soins 81 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2210,7 +2138,6 @@ L’amélioration du niveau et de la qualité de l’offre de soins, tant hospit
 Précisions méthodologiques Chacun des sous–indicateurs ci-dessous est affecté d’un poids relatif identique. La valeur de départ est 0 par convention et la valeur cible à trois ans de 100 %. Nature : L’indicateur est composé de 5 sous-indicateurs dans les domaines suivants : Sous-indicateur n°1 : Assurer la régulation régionale de l’offre de soins : 1. Suivre et évaluer les recompositions hospitalières : mettre en place des outils de mesure et d’évaluation. 2. Développer la chirurgie ambulatoire : augmenter le taux de recours à la chirurgie ambulatoire pour cinq gestes chirurgicaux traceurs (cataracte, extraction dentaire, arthroscopie du genou, varices, adénoamygdalectomie). 3. Assurer l’articulation entre les objectifs quantifiés du SROS et le financement par le dispositif T2A : mesure de l’écart entre le prévisionnel et le réalisé pour les implantations d’équipements et le volume d’activité. Sous-indicateur n°2 : Veiller aux équilibres financiers des établissements de santé : 4. Suivre les équilibres financiers des établissements publics et  privés : établissement d’une note de conjoncture quadrimestrielle. 5. Mesurer l’effectivité des contrats de retour à l’équilibre : taux de diminution des reports à nouveau déficitaires (compte 119) des établissements sous contrat de retour à l’équilibre, couplé à l’évolution des charges sur exercices antérieurs (compte 672-8). Sous-indicateur n° 3 : Contribuer à l’optimisation de l’organisation et de la gestion interne des établissements de santé : 6. Suivre et encourager la mise en place de la nouvelle gouvernance : taux d’établissements de santé publics de la région totalement organisés en pôles y compris la délégation de gestion. 7. Développer l’utilisation des outils de gestion dans les établissements de santé : nombre d’établissements utilisant une comptabilité analytique médicalisée et des outils de benchmarking. Sous-indicateur n°4 : favoriser l'efficience des pratiques hospitalières : 8. Améliorer la qualité de la description de l'activité en organisant des contrôles sur les prestations facturées dans le cadre de la T2A : contrôle des établissements de la région en trois ans (nombre de contrôles effectués sur sites/nombre d'établissements concernés). 9. Mettre en œuvre des accords locaux d'amélioration des pratiques hospitalières : nombre d'accords locaux signés/nombre d'établissements concernés. Sous-indicateur n°5 : Développer le dialogue social en région : 10. Mettre en place un système d’informations sociales : disposer du tableau de bord social établi par la DHOS dans l’ensemble des établissements publics à 2 ans et à 3 ans dans les établissements privés pour certains indicateurs.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Offre de soins et qualité du système de soins Programme n° 171 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Modalités : Les valeurs propres à chaque sous-indicateur seront fournies annuellement par les ARH selon ce qui est prévu dans les contrats et la synthèse sera opérée par l’administration centrale. La composition de l’indicateur peut varier au cours du temps : si l’un des objectifs est atteint plus rapidement que prévu, il pourra être remplacé par un autre en cours de période triennale. OBJECTIF n° 2 : Améliorer l’impact de l’évaluation du système de santé (du point de vue du citoyen)
 
@@ -2229,7 +2156,6 @@ Précisons méthodologiques : L’indicateur est disponible sous la forme du rat
 La formation pratique des étudiants de troisième cycle de médecine et de pharmacie se fait dans le cadre de l’internat, qui se traduit par des fonctions hospitalières rémunérées. La nécessaire diversification des formations a conduit l’Etat à prendre à sa charge le financement de différents stages effectués hors de l’hôpital : -“ année-recherche ”, dispositif ouvert à une fraction de chaque génération d’internes leur permettant de faire une année de stage dans un laboratoire de recherche et de préparer un diplôme d’études approfondies (DEA) ; -“ stages extra-hospitaliers ” effectués dans d’autres structures (administrations de l’Etat, établissements publics, etc.) ; -“ stages chez le praticien ”, dispositif permettant aux futurs médecins généralistes de s’initier à tous les aspects de leur future profession auprès d’un médecin généraliste volontaire et agréé par les autorités universitaires.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 171 Offre de soins et qualité du système de soins 83 -->
 
 <!-- tableau id=p083-t191 pages=83 -->
 - **Titre** : INDICATEUR 3.1 : Taux de satisfaction, mesuré à un an et à dix ans après la fin des études, relatif aux diverses modalités de stages extrahospitaliers de troisième cycle (année recherche, autres stages d’internat extrahospitaliers, stages chez le praticien)
@@ -2243,7 +2169,6 @@ La formation pratique des étudiants de troisième cycle de médecine et de phar
 Précisions méthodologiques : Le degré de satisfaction sera mesuré par enquête sur échantillon. Deux mesures, faisant l’objet de deux sous-indicateurs, seront effectuées : l’une dans le délai d’un an après la sortie du dispositif, l’autre dans le délai de dix ans. La première devrait permettre d’évaluer le jugement porté sur la formation en tant que telle, l’autre de porter un jugement rétrospectif sur l’utilité de telles formation compte tenu de l’orientation professionnelle adoptée ensuite par le répondant.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Offre de soins et qualité du système de soins Programme n° 171 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2265,7 +2190,6 @@ Précisions méthodologiques : Le degré de satisfaction sera mesuré par enquê
 Les dépenses de personnel figurent dans le programme « Conduite et soutien des politiques sanitaires et sociales » de la mission « Solidarité et intégration ».
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 171 Offre de soins et qualité du système de soins 85 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2310,7 +2234,6 @@ Les crédits de fonctionnement se décomposent en moyens consacrés à l’organ
 - Les crédits de fonctionnement réservés à la réalisation d’études et de projets ou à l’achat de prestations s’élèvent à 1.354.144 € en AE et CP. Ils permettent le recours à des intervenants extérieurs : consultants en vue d’une aide pour la conduite de différents projets (nomenclatures d’activité des établissement sanitaires et sociaux, études comparées sur les systèmes de soins à l’étranger, évaluation des politiques publiques par exemple) ou experts pour l’assistance à la définition et mise en œuvre de projet (développement du système d’information partagé entre ARH, hôpitaux et DHOS, système d’information des urgences, architecture des radiocommunications …). Enfin, une partie de ces crédits est destinée à la passation de conventions (avec l’AFNOR par exemple dans le cadre de la normalisation) ou l’achat de prestations diverses comme la publication au Bulletin officiel des annonces des marchés publics (BOAMP).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Offre de soins et qualité du système de soins Programme n° 171 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p086-t130 pages=86 -->
 | Objet | Nombre jours travaillés | Coût unitaire | Coût total |
@@ -2336,7 +2259,6 @@ Les crédits d’intervention de cette action couvrent trois types de dépenses 
 - la formation des internes (stages extra-hospitaliers ; stages pratiques ; honoraires pédagogiques) - l’année-recherche - la subvention accordée à la Haute autorité de santé. Ces crédits correspondent à 63 110 126 € en AE et CP. 1 - Les crédits dédiés à la formation médicale des internes sont de 56 642 511 € en AE et CP. Ils correspondent à la rémunération de certains internes de spécialité qui effectuent des stages au sein d’organismes extrahospitaliers, au paiement des internes de médecine générale qui réalisent un stage obligatoire dans des cabinets libéraux ainsi qu’aux indemnités des maîtres de stages perçues, dans ce cadre, par les praticiens libéraux. Le Centre hospitalier universitaire (CHU) dont relève l’interne qui effectue soit un stage extrahospitalier, soit un stage pratique, continue, pendant ce stage, à assurer le versement des émoluments forfaitaires et des charges sociales de l’interne. Il convient de souligner que les internes de médecine générale effectuent un stage de six mois auprès de médecins généralistes agréés. Ces derniers, agréés par les unités de formation et de recherche (UFR) en qualité de maître de stage, perçoivent des honoraires pédagogiques dont l’avance est assurée par les universités de médecine et qui sont ensuite remboursées à ces dernières. Conformément aux orientations du plan de démographie médicale en date du 25 janvier 2006, une possibilité sera offerte aux étudiants de première ou de deuxième année de la deuxième partie du deuxième cycle des études médicales d’effectuer un stage, chez un médecin généraliste agréé, d’une durée de deux mois maximum. 2 - Par ailleurs, 6 415 € sont consacrés au financement des bourses d’études aux élèves et étudiants paramédicaux de Mayotte. 3 - Les crédits prévus pour l’année-recherche sont de 5 461 200 €. Instituée par un arrêté du 27 septembre 1985 au profit des étudiants en médecine et en pharmacie et étendue à l’odontologie par un arrêté modifié du 22 janvier 1996, l’année-recherche est un dispositif offert aux mieux classés de l’internat leur permettant d’effectuer, durant celui-ci, une année de recherche médicale ou biomédicale financée par l’Etat dans le cadre d’un master de recherche ou d’un diplôme d’étude approfondie (DEA). Le dispositif est en cours de modification en vue de prendre en compte les réformes intervenues au sein de l’internat en 2004. 4 - Enfin, la subvention versée à la Haute autorité de santé s’élève à 1 000 000 €.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 171 Offre de soins et qualité du système de soins 87 -->
 
 <!-- tableau id=p087-t151 pages=87 -->
 - **Titre** : ACTION n° 02 : Accessibilité de l’offre de soins
@@ -2371,7 +2293,6 @@ Les crédits d’intervention de cette action couvrent les interventions financ�
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Offre de soins et qualité du système de soins Programme n° 171 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2393,7 +2314,6 @@ Les crédits de fonctionnement courant de cette action sont destinés à couvrir
 Les crédits de cette action réservés aux subventions pour charges de service public s’élèvent à 26 944 048 € en AE et CP. Il est prévu une subvention pour charges de service public pour l’ensemble des 26 ARH de 22 059 182 € en AE et CP. Des éléments de justification complémentaires figurent dans la partie “ Opérateurs ” du projet annuel de performance du présent programme. Les trois autres opérateurs qui bénéficient d’une subvention pour charges de service public sont l’Agence technique de l’information sur l’hospitalisation (ATIH), le groupement d’intérêt public “ Carte professionnel de santé ” (GIP CPS) ainsi que le Centre national de gestion (CNG). L’ATIH a été créée par le décret n° 2000-1282 du 26 décembre 2000 afin d’optimiser les moyens à disposition du ministère chargé de la santé pour élaborer le système d’information nécessaire à la conduite de la politique hospitalière. Cet établissement public national à caractère administratif, placé sous la tutelle des ministres chargés de la santé et de la sécurité sociale, constitue une structure à vocation technique sur laquelle la direction de l’hospitalisation et de l’organisation des soins peut s’appuyer pour élaborer les outils du programme de médicalisation du système d’information (PMSI) et assurer l’exploitation des données recueillies auprès des établissement de santé. L’ATIH peut également assurer la mise en œuvre d’autres systèmes d’information sur l’hospitalisation. Depuis octobre 2002, elle est également engagée dans la réalisation du volet du programme “ Hôpital 2007 ” consacré à la prise en compte de l’activité des établissements hospitaliers  dans la détermination de leurs moyens financiers et est donc à ce titre un acteur impliqué dans la mise en place de la tarification à l’activité des établissements (T2A). La subvention de l’Etat en 2007 pour l’ATIH s’élève à 1 826 963 €. Créé en 1993, le GIP-CPS a pour objet de créer et de gérer les conditions garantissant l’indépendance et la responsabilité des différents acteurs du secteur sanitaire et social dans l’utilisation des cartes des professionnels de santé qui sont des cartes électroniques individuelles assurant la sécurisation des télétransmissions des documents liés à des actes ou prestations remboursables par l’assurance maladie. Ce GIP est constitué entre les différents acteurs concernés par l’identification des professionnels de santé : Etat, Ordres, régimes d’assurance maladie, utilisateurs de Sesam-Vitale (CNAMTS, CCMSA, CANAM) ainsi que des représentants de mutuelles et de syndicats professionnels. A l’initiative des membres du GIP, des missions d’intérêt commun relatives à la gestion des données des professionnels de santé peuvent être confiées au groupement. La subvention du programme “ Offre de soins et qualité du système de soins ” en 2007 pour le GIP CPS s’élève à 768.500 €. Dans le cadre de la réforme de l’Etat, il est prévu que les administrations centrales se recentrent sur leurs véritables missions d’orientations stratégiques, de pilotage et de contrôle.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 171 Offre de soins et qualité du système de soins 89 -->
 
 Dans ce contexte, les pouvoirs publics ont décidé la création d’un établissement public administratif, le Centre National de Gestion (CNG), pour être l’opérateur de la DHOS. L’ordonnance du 1er septembre 2005 prévoit le financement de ce centre. Le décret constitutif du CNG est, à ce stade, en cours de finalisation. L’ouverture est envisagée début 2007. Dans ce contexte, il est prévu de verser au CNG une subvention en 2007 à hauteur de 2 289 403 €. Soit :
 
@@ -2421,7 +2341,6 @@ Les crédits d’intervention de cette action couvrent des subventions d’inves
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Offre de soins et qualité du système de soins Programme n° 171 OPÉRATEURS PLF 2007 -->
 
 # OPÉRATEURS
 
@@ -2460,7 +2379,6 @@ Précision : la partie consolidation des emplois fait apparaître indistinctemen
 En 2007, il est prévu la création de 8 ETPT pour l’ATIH
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2007 Offre de soins et qualité du système de soins OPÉRATEURS Programme n° 171 91 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -2479,7 +2397,6 @@ Présentation synthétique des missions de l’opérateur : Les Agences régiona
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Offre de soins et qualité du système de soins Programme n° 171 OPÉRATEURS PLF 2007 -->
 
 ### BUDGET PREVISIONNEL DE L’OPERATEUR
 
@@ -2532,7 +2449,6 @@ Les emplois supplémentaires en 2006 pour les ARH sont financés sur le Fonds de
 Total autres emplois en fonction dans l’opérateur : 57,5  ETP
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2007 Offre de soins et qualité du système de soins ANALYSE DES COÛTS Programme n° 171 93 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2583,7 +2499,6 @@ Modernisation du système de soins
 Modernisation du système de soins
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Offre de soins et qualité du système de soins Programme n° 171 ANALYSE DES COÛTS PLF 2007 -->
 
 <!-- tableau id=p094-t168 pages=94 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2607,7 +2522,6 @@ Modernisation du système de soins
 Modalités de ventilation des dépenses du programme 1/ Le présent programme bénéficie de la ventilation des dépenses suivantes du programme “ Conduite et soutien des politiques sanitaires et sociale ” : La sous-action “ offre de soins et qualité du système de soins ” de l’action 4 “ gestion des politiques sanitaires ” selon une affectation directe. Les actions 2 “ statistiques, études et recherche ”, et 6 “ soutien de l’administration sanitaire et sociale ” au prorata des ETP travaillés par programme des différentes politiques sanitaires et sociales (sauf affectation directe de telle étude ou recherche). 2/ A l’intérieur du présent programme, les dépenses sont réparties entre les actions selon les mêmes critères : par affectation directe pour les personnels chargés de la gestion des politiques publiques, au prorata de ces effectifs pour les personnels chargés de la conduite et du soutien de ces politiques publiques (sauf affectation directe de telle étude ou recherche). 3/ L’action 3 du programme “ Offre de soins et qualité du système de soins ” a été renommée : “ Modernisation du système de soins ” conformément aux recommandations du CIAP et n’est pas déversée sur les autres actions du programme.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2007 Drogue et toxicomanie Programme n° 136 97 -->
 
 ### PROGRAMME 136
 
@@ -2626,7 +2540,6 @@ Modalités de ventilation des dépenses du programme 1/ Le présent programme b�
 <!-- /sommaire -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Drogue et toxicomanie Programme n° 136 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2641,7 +2554,6 @@ La consommation de substances psychoactives est aujourd’hui un phénomène mas
 - à proposer une véritable politique de prévention (privilégiant les jeunes générations), - à faire évoluer et respecter les législations sur l’alcool et le tabac, - à communiquer en diffusant des repères clairs sur les risques de consommation, - à lutter contre le trafic local et international et les nouvelles formes de criminalité organisée, - à mobiliser les dispositifs d’observation et de recherche, - à recadrer l’action extérieure de la France dans une approche équilibrée de réduction de l’offre et de réduction de la demande de drogue. La définition d’un nouveau plan ambitieux de lutte contre les drogues illicites, le tabac et l’alcool implique une meilleure articulation entre les différents volets (prévention, soin, ordre public). Le programme drogue et toxicomanie piloté par la MILDT s’inscrit dans cet objectif global conforme au décret du 15 septembre 1997, qui lui confie le rôle d’animation et de coordination des ministères compétents. Les objectifs de performance retenus sont donc des objectifs secondaires relatifs à la capacité de la MILDT de mobiliser l’ensemble des partenaires institutionnels autour des objectifs du plan, de rendre plus lisible et plus cohérente la politique de lutte contre la drogue au niveau central et territorial, d’améliorer la pertinence des dispositifs expérimentaux d’intervention (la MILDT n’ayant pas vocation à les financer de façon pérenne) et celle des échanges internationaux en matière de lutte contre les drogues. Depuis la validation de ce plan, plusieurs chantiers importants ont été entrepris sous l’impulsion de la MILDT. Les crédits du programme drogue et toxicomanie inscrits en LFI 2005 et 2006 ont permis en effet d’impulser de nombreuses actions du plan en donnant aux ministères intervenant dans le champ des drogues les outils et les leviers nécessaires à leur action. 2007 doit être dans ce cadre une année stratégique, à mi parcours du plan gouvernemental, qui donnera un nouvel élan permettant la mise en œuvre complète des objectifs du plan au terme de 2008. Cela passe par le renforcement de la coordination interministérielle qui doit être au cœur de la stratégie d’action de la MILDT tant au niveau territorial qu’au niveau central afin que l’ensemble des volets de la lutte contre les drogues soit pris en compte dans leur globalité et leur complémentarité. La lutte contre la drogue constitue aujourd’hui un objectif reconnu de santé publique qui a donné lieu sous le pilotage de la MILDT à la mise en place d’une prévention effective à l’école qui devra être généraliser à l’ensemble des établissements du primaire au secondaire lors de la prochaine année scolaire et à l’amélioration en cours de la réponse du système de prise en charge sanitaire et sociale à la toxicomanie et aux dépendances. Il s’agit maintenant pour la MILDT, à travers son programme, de mobiliser de façon accrue tous les services de l’Etat concernés par le champ pour qu’ils inscrivent, dans leurs propres programmes, la lutte contre la drogue comme un objectif prioritaire. Les crédits de la MILDT doivent permettre notamment, avec les services régaliens en charge de ces questions, de renforcer la lutte contre le trafic national et international de drogue, de prendre en compte la question de la drogue tant dans les politiques de prévention de la délinquance que dans celles de sécurité routière, d’intensifier l’action extérieure de la France dans ce domaine. Ils doivent aussi permettre avec les ministères sociaux d’intégrer la dimension drogue aux actions menées dans les zones urbaines sensibles, dans le milieu du travail, le milieu sportif, et l’ensemble des lieux de vie des jeunes et de leur famille. Il s’agit désormais de faire de la question des drogues un objectif, non seulement sanitaire mais aussi sociétal reconnu, pris en compte et lisible pour nos concitoyens et d’améliorer ainsi l’efficacité globale de l’action publique. Cette stratégie de coordination interministérielle accrue pour 2007 s’applique également au niveau déconcentré. Les chefs de projets en préfecture doivent mobiliser en permanence les services déconcentrés afin que les trois volets de leur plans départementaux : prévention, prise en charge, application de la loi et lutte contre le trafic - fassent l’objet d’actions fortes relayant les objectifs nationaux et participant à leur réussite. Il s’agit d’inscrire la lutte contre la drogue comme un objectif prioritaire et coordonné des plans d’action des services territoriaux de l’Etat en donnant une cohérence aux différents dispositifs concernés par le champ de la drogue. La MILDT accompagnera les actions nationales et locales qu’elle impulse en mettant également à la disposition des ministères et de leurs services déconcentrés les outils interministériels de formation, de prévention, de documentation, de recherche, de communication et d’observation nécessaires. C’est dans cet esprit notamment que le dispositif régional des centres d'information régionaux sur les drogues et les toxicomanies sera généralisé de façon à ce que toutes les régions soient couvertes au terme du plan quinquennal.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Drogue et toxicomanie Programme n° 136 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2662,7 +2574,6 @@ La consommation de substances psychoactives est aujourd’hui un phénomène mas
 - INDICATEUR 4.1 : Proportion des projets arrivés à échéance, dans les zones prioritaires, faisant l’objet d’une reprise par l’Etat bénéficiaire ou une organisation internationale
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 136 Drogue et toxicomanie 101 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -2691,7 +2602,6 @@ La consommation de substances psychoactives est aujourd’hui un phénomène mas
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Drogue et toxicomanie Programme n° 136 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2718,7 +2628,6 @@ La consommation de substances psychoactives est aujourd’hui un phénomène mas
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 136 Drogue et toxicomanie 103 -->
 
 <!-- tableau id=p103-t237 pages=103 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2736,7 +2645,6 @@ La consommation de substances psychoactives est aujourd’hui un phénomène mas
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Drogue et toxicomanie Programme n° 136 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2760,7 +2668,6 @@ Action n°02 (8,35%)
 Action n°03 (4,11%)
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 136 Drogue et toxicomanie 105 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2773,7 +2680,6 @@ Action n°03 (4,11%)
 - Opérateurs participant à la mise en œuvre globale du programme ou de plusieurs actions Le programme s’appuie sur trois opérateurs : il s’agit des trois groupements d’intérêt public (GIP) financés par les crédits du programme, l’objectif à terme étant de trouver des cofinancements avec d’autres partenaires publics:
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Drogue et toxicomanie Programme n° 136 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 - le GIP DATIS (Drogues alcool tabac info service) qui est un GIP interministériel de téléphonie sociale ayant pour vocation de conseiller et prévenir sur les consommations de substances psychoactives et de rappeler l’interdit ;
 
@@ -2796,7 +2702,6 @@ ACTION n° 02 : Expérimentation de nouveaux dispositifs partenariaux de préven
 ACTION n° 03 : Coopération internationale
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 136 Drogue et toxicomanie 107 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -2813,7 +2718,6 @@ ACTION n° 03 : Coopération internationale
 - Pilotage local et maillage du territoire Les priorités définies au niveau national sont relayées au niveau territorial par les chefs de projet “ drogues et dépendances ” nommés par les préfets dans chaque département au sein du corps des sous-préfets et qui devront être assisté d’un coordonnateur technique. Par ailleurs, le chef de projet du département chef lieu de région assurera la mise en cohérence avec les schémas régionaux existants. Il est demandé à ces chefs de projets de coordonner, sous l’autorité du préfet, les actions des services déconcentrés sur l’ensemble du champ des drogues. Leur mission se traduit par des programmes départementaux pluriannuels fixant les axes prioritaires à mettre en œuvre dans chaque département au regard des orientations du plan gouvernemental et du contexte local.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Drogue et toxicomanie Programme n° 136 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 Ces plans sont assortis chaque année d’un programme d’actions, priorisées et budgétées, qui doit concerner les trois volets de la politique publique (prévention et prise en charge, application de la loi et lutte contre le trafic). Sont ainsi financés les dispositifs suivants :
 
@@ -2842,7 +2746,6 @@ Ces plans sont assortis chaque année d’un programme d’actions, priorisées 
 - Prise en charge La MILDT pourra également accompagner des expérimentations lancées par des tiers et portant sur des nouvelles formes de prise en charge sanitaire et sociale.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 136 Drogue et toxicomanie 109 -->
 
 ### ACTION n° 03 Coopération internationale
 
@@ -2869,7 +2772,6 @@ La lutte contre la drogue appelle une approche transnationale qui s’articule a
 - en Europe, les liens noués à l’occasion d’un jumelage avec de nouveaux pays membres de l’Union européenne doivent être approfondis afin de permettre à ces Etats d’intégrer les acquis communautaires et d’échanger sur les bonnes pratiques en matière de prévention, de traitement et de répression. Un effort particulier sera engagé en direction des Etats de la CEI afin de les aider dans la mise en œuvre de programmes globaux de réduction de la demande et de réduction de l’offre. A cet effet, il convient de favoriser les échanges des compétences et des expériences menées dans d’autres pays, avec l’objectif d’un rapprochement des politiques européennes.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Drogue et toxicomanie Programme n° 136 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2888,7 +2790,6 @@ Le décret de 1997 confie à la MILDT la mission d’animer et de coordonner les
 Précisions méthodologiques : Sources des données : relevés de décision du comité interministériel, rapports annuels des programmes des ministères, comptes rendus des comités de pilotages interministériels. Collecte des objectifs opérationnels du plan et mise en forme des tableaux de bord réalisés par la MILDT avec l’ensemble des ministères et l’aide de l’OFDT. L’indicateur est construit à partir des 60 objectifs opérationnels du plan gouvernemental.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 136 Drogue et toxicomanie 111 -->
 
 ### OBJECTIF n°2 : Renforcer la cohérence de la politique publique au niveau central et territorial (du point de vue du citoyen et du contribuable)
 
@@ -2923,7 +2824,6 @@ Précisions méthodologiques : Au niveau CIRDD : sur la base des grilles d’év
 Précisions méthodologiques : certains plans territoriaux étant en cours de validation les prévisions 2006 et 2007 sont renseignées avec fragilité. Par rapport au projet de performance 2006, un ajustement des prévisions a du être effectué en fonction des informations remontées par les chefs de projet à l'échelon territorial : la mise en place du nouveau dispositif territorial plus interministériel doit permettre aux nouveaux chefs de projet de mieux impulser les services déconcentrés et de les mobiliser autour d'un projet partagé (le plan départemental) et donc d'accroître l'effet levier des crédits MILDT. Toutefois, ce dispositif qui exige une nouvelle approche intégrant tous les aspects de la lutte contre la drogue nécessite des changements importants de méthode. Ce dispositif devait se mettre en place dans tous les départements au premier janvier 2006. Sa mise en place a été aujourd'hui retardée dans certains départements. Par ailleurs, les crédits des partenaires privés initialement estimés à 5 % sont très aléatoires. Il paraît donc plus réaliste de prévoir une progression plus étalée en 2006 et 2007 en conservant la valeur cible 2008. Sources des données : Rapports d’activité des chefs de projet, rapport des CIRDD. OBJECTIF n° 3 : Améliorer la pertinence des dispositifs expérimentaux d’intervention (du point de vue du citoyen)
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Drogue et toxicomanie Programme n° 136 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 La MILDT n’a pas vocation à financer de façon pérenne les dispositifs de prévention, de prise en charge, d’ordre public qui relèvent des ministères compétents. Son rôle consiste à expérimenter pour eux des programmes innovants, à les évaluer et à les faire reprendre, s’ils sont pertinents, par les intervenants institutionnels. Afin de mesurer l’atteinte de cet objectif a été retenu un indicateur qui permettra de renseigner sur la capacité d’innovation et de pertinence des projets expérimentés ainsi que sur l’adhésion des autres administrations et partenaires aux dispositifs expérimentaux mis en œuvre. Un ensemble de référentiels d’évaluation, construit conjointement par les partenaires avec l’aide de l’OFDT, accompagné de comités de pilotage interministériel thématiques réguliers, permettent d’apprécier et de réorienter si nécessaire les projets.
 
@@ -2940,7 +2840,6 @@ Précisions méthodologiques : Chaque année la MILDT définit le nombre de disp
 L’action internationale revêt une importance particulière dans la mesure où la lutte contre la drogue appelle une approche transnationale. La MILDT, par ce programme, s’attachera à aider les ministères à mieux intervenir dans les zones géographiques sensibles, à exporter l’expérience française et à mieux connaître les expériences étrangères et européennes. Afin d’améliorer les résultats attendus des actions d’assistance technique internationales, menées conjointement par la MILDT et les ministères des affaires étrangères et de l’intérieur, un comité de pilotage de la coopération internationale définit pour une période de trois ans les zones géographiques prioritaires dans lesquelles des actions d’assistance technique sont requises. Une évaluation au terme de trois années est menée par les administrations, concernant les protocoles d’échange techniques mis en œuvre. Un suivi, à moyen et long terme, des retombées en matière de retour en sécurité intérieure est envisagé.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 136 Drogue et toxicomanie 113 -->
 
 <!-- tableau id=p113-t155 pages=113 -->
 - **Titre** : INDICATEUR 4.1 : Proportion des projets arrivés à échéance, dans les zones prioritaires, faisant l’objet d’une reprise par l’Etat bénéficiaire ou une organisation internationale
@@ -2953,7 +2852,6 @@ L’action internationale revêt une importance particulière dans la mesure où
 Précisions méthodologiques : zones prioritaires en 2005 : Etats de la CEI, Afrique, Amérique latine, Etats de la Caraïbe Sources des données : Ministère des Affaires Etrangères, Ministère de l’Intérieur, direction des douanes, direction de la gendarmerie, CIFAD, chefs de projet de régions frontalières
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Drogue et toxicomanie Programme n° 136 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2975,7 +2873,6 @@ Précisions méthodologiques : zones prioritaires en 2005 : Etats de la CEI, Afr
 Les dépenses de personnel figurent dans le programme « Conduite et soutien des politiques sanitaires et sociales » de la mission « Solidarité et intégration ».
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 136 Drogue et toxicomanie 115 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3008,7 +2905,6 @@ Les crédits de fonctionnement de cette action permettent à la MILDT d’animer
 Il est prévu le versement par la MILDT d’une subvention pour charges de service public de 8,8 millions en AE et CP afin de financer les trois opérateurs principaux du programme. Ces subventions correspondent au paiement des charges de personnels pour 5,4 M€ ( 96,4 ETP y compris les contrats de vacataires de DATIS) et pour 3,4 M€ des crédits consacrés au fonctionnement des structures permettent de mener à bien les activités qui participent à la mise en œuvre globale du programme drogue et toxicomanie ainsi qu’à plusieurs actions du programme. Pour 2007, une baisse de 0,2 million (- 2,2%) de la subvention globale aux opérateurs est opérée en raison de l’intégration de l’activité documentaire de l’association Toxibase au GIP OFDT (voir justifications complémentaires figurant dans la partie “ opérateurs ” du projet annuel de performances). Cette réforme permet par ailleurs de réduire les effectifs des opérateurs du programme qui passent de 111 à 109 ETPT.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Drogue et toxicomanie Programme n° 136 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 L’Observatoire français des drogues et des toxicomanies (GIP OFDT) apporte les éléments de réflexions et de connaissances, scientifiquement validés, à l’ensemble des acteurs publics afin de mieux articuler les trois approches de la lutte contre les drogues nécessaires à la conduite d’une politique cohérente et lisible. Le département de documentation du GIP est renforcé par intégration de l’activité précédemment assurée par l’association Toxibase. La subvention versée par la MILDT augmente de 0,3 million permettant la création de 4 ETP de documentalistes sur contrat de droit public au sein du GIP afin de poursuivre le travail engagé auprès du réseau national des CIRDD et d’offrir une documentation de haut niveau à l’ensemble des professionnels du champ. Par ailleurs, le GIP assure la publication régulière d’un état complet sur la situation des drogues en France (TENDANCES) ainsi que d’enquêtes périodiques sur les consommations (Baromètre santé, EROPP, ESCAPAD, ESPAD). Chaque année, le GIP réalise une dizaine d’études inédites à la demande de la MILDT et des ministères membres du GIP.  Point focal pour la France du réseau européen d’information sur les drogues et les toxicomanies (REITOX), le GIP perçoit à ce titre une subvention de 0,10 M€ par an. La dotation prévue pour 2007 s’élève à 3,653M€. Les deux autres opérateurs voient leurs dotations reconduites en 2007. Le centre interministériel de formation antidrogue (CIFAD) permet la diffusion des pratiques de lutte contre le trafic de stupéfiants à destination des services répressifs français en poste dans les départements français d’Amérique (DFA) et des personnels répressifs des pays de la zone d’Amérique centrale et d’Amérique du sud. Le comité de pilotage de la MILDT de février 2005 a prévu d’accroître la lisibilité du CIFAD dans l’ensemble de la zone en lui confiant le rôle de promoteur de l’ensemble des formations de haute technicité précédemment réalisées par les services des douanes et de la police nationale sur crédits de la MILDT. La dotation prévue pour 2007 s’élève à 0,518M€. Le GIP DATIS (Drogue alcools tabac info service) est un groupement d’intérêt public interministériel de téléphonie qui a pour vocation de conseiller et de prévenir sur les consommations et de rappeler l’interdit. Le GIP reçoit en moyenne 1200 appels par jour et traite environ 210 appels à contenu ; le site Internet reçoit environ 500 demandes d’informations par mois. La subvention est maintenue à son niveau de 2006, soit 4,679 M€. Des éléments de justification complémentaires figurent dans la partie “ opérateurs ” du projet annuel de performance.
 
@@ -3023,7 +2919,6 @@ L’Observatoire français des drogues et des toxicomanies (GIP OFDT) apporte le
 Les crédits d’intervention de cette action permettent à la MILDT d’impulser et de coordonner la réflexion des acteurs publics en leur donnant au niveau national et déconcentré les outils interministériels nécessaires à la conduite d’une politique cohérente et lisible. Ces dépenses d’intervention (titre 6 – catégorie 4) correspondent à 19,1 millions d’euros en AE et CP. Ces crédits d’intervention se décomposent en moyens consacrés à un programme de recherche piloté par la MILDT, dont les priorités sont définies par un conseil scientifique et qui permet de lancer des appels d’offre auprès des établissements publics de recherche, de disposer d’expertises collectives permettant à tous les ministères d’avoir le même niveau d’information sur les effets des produits, les types de consommations, les marchés des substances illicites, les déterminants socio-économiques des conduites à risques. Les crédits consacrés au programme de recherche correspondent à 1 million d’euros. En outre, le nouveau réseau régional des CIRDD en cours de constitution nécessite une enveloppe de crédits à hauteur de 3,5 millions d’euros afin de mieux répondre aux besoins locaux et permettre une mise en commun des moyens. Un CIRDD, conforme au cahier des charges élaboré par la MILDT, représente en moyenne 4 ETP et un budget global de 300.000 €, financé au démarrage à hauteur de 75% par la MILDT, l’objectif étant d’arriver à 50% de cofinancement en 2008. Au niveau national, 16 CIRDD labellisés sont prévus en 2007.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 136 Drogue et toxicomanie 117 -->
 
 Enfin, il a été demandé aux chefs de projet, sous l’autorité du préfet, de rédiger des plans pluriannuels permettant de décliner au niveau départemental le “ plan gouvernemental de lutte contre les drogues illicites, le tabac et l’alcool ”. A cette fin, les chefs de projets doivent veiller d’une part à la prise en compte des objectifs du plan gouvernemental dans leur propre plan, d’autre part à la cohérence des projets interministériels élaborés dans leur département et à l’articulation des plans départementaux de lutte contre la drogue et la toxicomanie avec les autres dispositifs locaux. La mise en œuvre de ces plans exige la poursuite de l’effort mené en 2005 et il est prévu une enveloppe pour 2007 de 14,6 millions d’euros. Cette enveloppe a été calculée sur la base de critères épidémiologiques (population jeune, nombre d’interpellations à la législation sur les stupéfiants, taux de co-morbidité alcool et tabac). Les différentes dotations seront ajustées en 2007 en fonction des plans départementaux construits autour d’objectifs et d’indicateurs permettant d’évaluer la pertinence des actions locales (déclinaison du plan, effet levier des crédits, articulation des trois volets). ACTION n° 02 : Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi
 
@@ -3054,7 +2949,6 @@ Les crédits d’intervention de cette action permettent à la MILDT d’expéri
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Drogue et toxicomanie Programme n° 136 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3075,7 +2969,6 @@ Les crédits d’intervention de cette action couvrent l’approche transnationa
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 136 Drogue et toxicomanie 119 -->
 
 # OPÉRATEURS
 
@@ -3112,7 +3005,6 @@ Les crédits d’intervention de cette action couvrent l’approche transnationa
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Drogue et toxicomanie Programme n° 136 OPÉRATEURS PLF 2007 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -3149,7 +3041,6 @@ Le GIP DATIS est un GIP interministériel de téléphonie sociale ayant pour voc
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 136 Drogue et toxicomanie 121 -->
 
 <!-- tableau id=p121-t131 pages=121 -->
 - **Titre** : Dépenses de l’opérateur (En milliers  d’euros)
@@ -3188,7 +3079,6 @@ Le CIFAD a pour objet d’organiser des actions de formation spécialisées en m
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Drogue et toxicomanie Programme n° 136 OPÉRATEURS PLF 2007 -->
 
 ### 2006 / BUDGET PREVISIONNEL DE L’OPERATEUR (BUDGET DE FONCTIONNEMENT)
 
@@ -3223,7 +3113,6 @@ Le CIFAD a pour objet d’organiser des actions de formation spécialisées en m
 Dans le cadre de sa fonction de recherche et d’étude, le GIP OFDT oriente son programme d’actions en fonction des objectifs prioritaires de la politique publique en matière de lutte contre les drogues. A cet effet, il lui a été demandé de mettre en place des études ciblées sur les consommations de cannabis ainsi que de préparer l’évaluation du plan gouvernemental. Au niveau européen, l'OFDT est, pour la France, l'organisme relais (le point focal) du réseau REITOX (réseau européen d'Information sur les drogues et les Toxicomanies), mis en place par l'observatoire européen des drogues et des toxicomanies (OEDT). Au titre de l’action n°1 du programme “ Drogue et toxicomanie ”, l’OFDT apporte les éléments de réflexions et de connaissances, scientifiquement validés, à l’ensemble des acteurs publics afin de mieux articuler les trois approches de la lutte contre la drogue nécessaires à la conduite d’une politique cohérente et lisible. Le département  de documentation du GIP est renforcé par l’intégration de l’activité précédemment assurée par l’association Toxibase. Le développement de cette fonction permettra de poursuivre le travail engagé auprès du réseau national des CIRDD et d’offrir une documentation de haut niveau à l’ensemble des professionnels du champ. L'observatoire français des drogues et des toxicomanies (OFDT) est un groupement d'intérêt public interministériel opérationnel depuis octobre 1995 placé sous l'autorité de la mission interministérielle de lutte contre la drogue et la toxicomanie (MILDT). L’Etat est représenté par les ministères concernés par la lutte contre la drogue et les toxicomanies : Santé et solidarités, Ville, Justice, Défense, Intérieur, Affaires étrangères, Economie finances et Industrie, Jeunesse et sports, Education nationale et Recherche.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 136 Drogue et toxicomanie 123 -->
 
 <!-- tableau id=p123-t151 pages=123 -->
 - **Titre** : FINANCEMENT DE L’ETAT
@@ -3269,7 +3158,6 @@ Dans le cadre de sa fonction de recherche et d’étude, le GIP OFDT oriente son
 L’association Toxibase a été créée en 1986 à la demande des pouvoirs publics afin de créer et d’animer un réseau documentaire sur le thème des drogues, destiné aux professionnels de la prévention et des soins. Son champ s’est élargi ces dernières années à la base de données législative et juridique. L’association Toxibase a été financée jusqu’en 2006 à 100% par la MILDT. Il a été décidé d’intégrer l’activité documentaire de l’association au GIP OFDT en 2007 afin de constituer un département documentaire de haut niveau au sein du groupement. Cette intégration permet de conserver l’outil documentaire sur les trois volets de la politique publique : prévention, respect de la loi, prise en charge sanitaire et de poursuivre le pilotage technique de la fonction documentaire des CIRDD régionaux. Il est rappelé pour information le financement par l’Etat de l’association Toxibase jusqu’en 2006, son budget prévisionnel pour 2006, et la consolidation de ses emplois jusqu’en 2006 (prévisionnel) :
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Drogue et toxicomanie Programme n° 136 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p124-t151 pages=124 -->
 - **Titre** : FINANCEMENT DE L’ETAT
@@ -3309,7 +3197,6 @@ L’association Toxibase a été créée en 1986 à la demande des pouvoirs publ
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 136 Drogue et toxicomanie 125 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3352,7 +3239,6 @@ Coopération internationale
 Coopération internationale
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Drogue et toxicomanie Programme n° 136 ANALYSE DES COÛTS PLF 2007 -->
 
 <!-- tableau id=p126-t168 pages=126 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE

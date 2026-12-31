@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -99,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Politique des territoires
 
@@ -114,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique des territoires Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -135,7 +132,6 @@ Le Commissariat général à l’égalité des territoires (CGET) a été créé
 - Développer un partenariat construit entre les collectivités territoriales et l’État. Le CGET coordonne l’intervention des acteurs ministériels centraux et locaux et assure l’élaboration des contrats de plan et des contrats de ville. Il anime, pilote et appuie le réseau de l’État, les réseaux professionnels, les têtes de réseau associatives, les partenaires institutionnels, les réseaux territoriaux (réseau rural, urbain, littoral, de montagne, etc.) en coordination avec les élus et les collectivités. Il coordonne la gestion des fonds européens et co-préside avec le secrétariat général des affaires européennes (SGAE) le comité État-Régions. En lien avec les collectivités et leurs représentants, le CGET est également résolu à accroître la participation des citoyens à l’élaboration et au suivi de la politique publique d’égalité des territoires, par le développement des initiatives citoyennes et la mise en place des conseils citoyens. Ainsi, chaque contrat de ville et projet de renouvellement urbain est conçu et piloté en associant les citoyens concernés.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Politique des territoires Mission 9 -->
 
 Service du Premier ministre à vocation interministérielle, le CGET, en lien avec les ministères concernés, notamment les ministères en charge de la ville et de l’aménagement du territoire, intervient sur des thématiques concrètes à fort enjeu pour les citoyens des territoires :
 
@@ -170,7 +166,6 @@ Les contrats de plan État-région (CPER) de la génération 2015-2020 : signés
 En 2016, le Premier ministre a lancé un exercice de révision des contrats de plan, inscrit dans le cadre des discussions sur la plateforme de partenariat État-Régions. Cette révision des CPER vise à ajuster le contenu des contrats de plan aux priorités des nouvelles régions et des exécutifs nouvellement élus. Elle ne constitue donc ni une révision à mi-parcours des contrats, qui permettra d’ajuster le contenu des contrats en fonction de l’avancement des projets, probablement début 2018, ni une fusion des contrats à l’échelle des nouvelles régions, qui ne pouvait être conduite dans les délais fixés. Elle porte prioritairement sur le volet enseignement supérieur et recherche et sur le volet mobilité multimodale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique des territoires Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 Les contrats de ruralité : élaborés en 2016, les contrats de ruralité s’articulent autour de six volets thématiques visant à la cohérence et à l’impact des actions en matière d’accès aux services publics, de création d’équipements, de revitalisation des bourgs-centres, de soutien à l’ingénierie ou d’animation socioculturelle. Ils seront conclus entre l’État et les pôles d'équilibre territoriaux et ruraux ou les établissements publics de coopération intercommunale et associeront les collectivités territoriales concernées et tout autre partenaire intéressé. Ces contrats s’appuieront sur les politiques territoriales existantes et permettront un effet levier sur les différents fonds mobilisés. Ils permettront ainsi un accès adapté et coordonné aux mesures en faveur de la ruralité. En 2017, au niveau national, 216 M€ en AE, issus du fonds de soutien à l’investissement local, seront dédiés aux contrats de ruralité. La priorité sera donnée à l’investissement. L’appui à l’ingénierie sera toutefois possible à hauteur de 10 % des crédits attribués.
 
@@ -185,7 +180,6 @@ Outre la politique contractuelle, le CGET développe des dispositifs d’interve
 Enfin, l’action du CGET revêt une forte dimension interministérielle, au titre de laquelle il est notamment chargé du suivi de la mise en œuvre des mesures décidées lors des comités interministériels à l’égalité et à la citoyenneté du 6 mars et du 26 octobre 2015et du 13 avril 2016 et lors des comités interministériels aux ruralités du 13 mars 2015, du 14 septembre 2015 et du 20 mai 2016. Certaines mesures mises en place à l’occasion de ces comités viennent d’ailleurs renforcer des actions conduites dans le cadre, respectivement, du programme 147 « Politique de la ville » et du programme 112 « Impulsion et coordination de la politique d’aménagement du territoire ». C’est le cas notamment de la montée en puissance des maisons de services au public en lien avec La Poste, de la mise en place des contrats de ruralité, de l’extension des programmes de réussite éducative, du renforcement des capacités d’accueil de l’établissement public d’insertion de la défense (EPIDe), avec notamment l’ouverture de deux nouveaux centres à Nîmes et Toulouse ou du soutien renforcé aux 7000 associations de proximité.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Politique des territoires Mission 11 -->
 
 Les missions du CGET s’articulent autour des trois directions qui le composent :
 
@@ -212,7 +206,6 @@ L’évolution des crédits du PITE répond aux objectifs propres à chaque acti
 - la reconquête des zones humides du Marais Poitevin et le développement durable de son attractivité. La préservation de la ressource en eau et la biodiversité ainsi que les mesures agricoles permettant la préservation des prairies permanentes constituent l’objectif principal de cette action ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique des territoires Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 - la lutte contre les impacts sanitaires, environnementaux, agricoles, économiques et sociaux de la contamination des sols et eaux en Martinique et Guadeloupe par le chlordécone (pesticide anciennement utilisé dans les bananeraies). Celle-ci s’inscrit dans le cadre d’une action de l’État initiée en 2008 et prolongée depuis par le Gouvernement jusqu’au plan « chlordécone III » couvrant à ce stade la période 2014-2020. Le programme 162 finance la part des mesures du plan correspondant au volet interministériel de l’action et nécessitant une coordination directe par le préfet de la région Martinique.
 
@@ -244,7 +237,6 @@ En outre, pour adapter l’action de l’État aux enjeux locaux et aux spécifi
 ### Par ailleurs, trente ans après la loi du 9 janvier 1985, il est nécessaire de refonder le pacte conclu entre l’État et les territoires de Montagne. Le Premier ministre a annoncé lors du conseil national de la montagne du 25 septembre 2015
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Politique des territoires Mission 13 -->
 
 qu’un nouvel acte du projet de loi de modernisation, de développement et de protection des territoires de montagne prendrait en compte ces évolutions et les besoins des habitants des différents massifs. Trois priorités ont été définies : moderniser l’organisation et la gouvernance des territoires de montagne, par la reconnaissance de leurs instances propres, nationales et de massif. Cela passe notamment par la création de postes de vice-présidents,  et par un fonctionnement plus régulier du conseil national de la montagne à travers les missions qui peuvent être déléguées à sa commission permanente ; permettre leur développement, en facilitant par exemple la réhabilitation de l’immobilier de loisir ; développer la qualité de vie dans les territoires de montagne grâce à la mobilisation dans des formes adaptées des politiques d’accès aux services publics engagées. Ce texte permettra à la fois de réaffirmer les grands principes qui ont fait l’équilibre et la réussite de la loi de 1985 et de traiter de nouveaux enjeux que sont le numérique ou le changement climatique.
 
@@ -269,7 +261,6 @@ S'inscrivant dans une géographie prioritaire resserrée et unique, la réforme 
 Dans ce cadre, l’indicateur « Rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations »a vocation à mesurer l’évolution de la situation sociale des quartiers de la politique de la ville. Les nouveaux quartiers prioritaires de la politique de la ville ont été définis par la loi de programmation pour la ville et la cohésion urbaine du 21 février 2014, à partir de la concentration de population à bas revenus. L’indicateur 3.1 correspond au rapport entre le revenu moyen des résidents des quartiers et celui des unités urbaines environnantes (indicateur de ségrégation socio-spatiale). En dehors de toute ségrégation, le revenu fiscal moyen des quartiers serait voisin de celui des agglomérations qui les abritent, et le rapport proche de 100 %. En cas de forte ségrégation, le rapport s’éloigne de 100 % et se rapproche de 0. Le rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations de 47,5% en réalisation 2015 (calculé par l’INSEE à partir de données 2013) est stable par rapport au millésime 2014. La réforme de la politique de la ville engagée en 2014 doit permettre de concentrer les actions de l’État et des collectivités de façon plus ciblée sur ces quartiers, et de résorber les écarts de développement socio-économiques entre ceux-ci et leurs unités urbaines environnantes. Cet effort s’inscrira en outre dans un contexte économique plus favorable, pour les années 2014 et 2015. En conséquence, la prévision 2016 (48 %) et la cible 2017 (50 %) sont maintenues.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Politique des territoires Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2017 -->
 
 ### - Soutenir la compétitivité et l’attractivité des territoires
 
@@ -304,7 +295,6 @@ Il convient également de noter que pour les indicateurs de programme, sauf exce
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2017 RÉCAPITULATION DES CRÉDITS Politique des territoires Mission 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -330,7 +320,6 @@ Il convient également de noter que pour les indicateurs de programme, sauf exce
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Politique des territoires Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -360,7 +349,6 @@ Il convient également de noter que pour les indicateurs de programme, sauf exce
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2017 RÉCAPITULATION DES CRÉDITS Politique des territoires Mission 17 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -373,7 +361,6 @@ Il convient également de noter que pour les indicateurs de programme, sauf exce
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Politique des territoires Mission ANALYSE DES COÛTS PLF 2017 -->
 
 ## ANALYSE DES COÛTS
 
@@ -388,7 +375,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 À l’issue des ventilations en comptabilité d’analyse des coûts, les crédits rattachés à la mission « Politique des territoires » s’établissent à 777,4 M€ pour 2017. Ils représentent un accroissement de 6 % par rapport aux crédits directs inscrits à la mission. Cette évolution résulte des déversements positifs depuis d’autres missions du budget général de l’État. Par ailleurs, les crédits directs sont affectés au sein même de la mission par des déversements internes.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2017 ANALYSE DES COÛTS Politique des territoires Mission 19 -->
 
 S’agissant du programme 112 « Impulsion et coordination de la politique d’aménagement du territoire », les actions sont impactées en analyse des coûts de la manière suivante :
 
@@ -415,7 +401,6 @@ S’agissant du programme 147, les déversements extérieurs au bénéfice du pr
 À l’issue des déversements, le programme 147 présente une augmentation de 15 % de ses crédits directs.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Politique des territoires Mission ANALYSE DES COÛTS PLF 2017 -->
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
@@ -461,7 +446,6 @@ La mission « Politique des territoires » est composée de trois programmes.
 Le programme 162 « Interventions territoriales de l’État » portant le programme des interventions territoriales de l'Etat (PITE) sous la responsabilité du ministère de l'Intérieur. Ce programme ne bénéficie d'aucun traitement en comptabilité d'analyse des coûts ;
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2017 ANALYSE DES COÛTS Politique des territoires Mission 21 -->
 
 ### LE PROGRAMME 112 « IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE »
 
@@ -496,7 +480,6 @@ Ces déversements sont le reflet de l’implication des services déconcentrés 
 - la rémunération des agents des directions départementales des territoires œuvrant à la rénovation urbaine pour la politique de la ville (P159). Ces rémunérations concernent également l’action 04 du programme 147.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 112 -->
 
 # Impulsion et coordination de la politique d'aménagement du territoire
 
@@ -517,7 +500,6 @@ Ces déversements sont le reflet de l’implication des services déconcentrés 
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -538,7 +520,6 @@ L’analyse des flux et des systèmes sur le territoire montre des interdépenda
 Les leviers financiers dont dispose le Commissariat général à l’égalité des territoires (CGET) pour mettre en œuvre la politique d’égalité des territoires sont regroupés, en partie, au sein du programme 112 « Impulsion et coordination de la politique d’aménagement du territoire ». Ce programme vise à préparer les orientations et à mettre en œuvre les décisions du Gouvernement en matière d’aménagement, de développement et d’égalité des territoires. Il se caractérise par une forte dimension interministérielle tant dans les réflexions préparatoires que dans la nature des actions engagées. Il concourt, dans le cadre d’une vision nationale, à renforcer l’attractivité économique et la compétitivité des territoires, à en assurer la cohésion et l’équilibre et, enfin, à favoriser leur développement durable. Le commissaire général à l’égalité des territoires est responsable du programme. Il dispose des moyens de fonctionnement logés sur le programme 112 et de l’ensemble des crédits d’intervention du CGET dont une partie réside au sein du programme 112 (le reste relevant du programme 147). Pour la mise en œuvre du programme au plan territorial, il s’appuie sur l’action des préfets de région et de département, des secrétaires généraux pour les affaires régionales (SGAR) et des commissaires au développement, à l’aménagement et à la promotion des massifs. Les préfets de région sont les responsables des budgets opérationnels de programme (BOP). Le commissaire général à l’égalité des territoires est responsable du BOP central, sur lequel sont gérés les crédits de fonctionnement et une partie des crédits d’intervention relevant du fonds national d’aménagement et de développement du territoire (FNADT).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire PROJET ANNUEL DE PERFORMANCES Programme n° 112 25 -->
 
 Dans le cadre de son action interministérielle, le programme contribue à la définition et à la mise en œuvre des politiques contractuelles de l’État, notamment l’achèvement des contrats de projets 2007-2014 et la mise en œuvre des contrats de plan 2015-2020. À cet effet, le CGET développe un partenariat étroit avec les collectivités territoriales, en particulier avec les conseils régionaux. Le CGET définit et suit également les politiques européennes de cohésion économique et sociale impliquant des contacts réguliers avec les institutions communautaires, en particulier la Commission européenne. Pour ces deux domaines, le CGET pilote et coordonne l’attribution des crédits relatifs à ces politiques en relation avec les ministères impliqués.
 
@@ -557,7 +538,6 @@ Les contrats de ruralité sont conclus entre l’État (représenté par le pré
 Chaque territoire devra cibler plusieurs thématiques d’intervention parmi une liste prédéfinie pour justifier de la transversalité de son projet. Parmi ces thématiques figurent notamment la mobilité au quotidien, l’accès à la santé, la redynamisation du petit commerce, la construction et la rénovation de logements, l’accès aux services au public de proximité. Les projets inscrits dans ces contrats pourront également s’appuyer sur les financements de droit commun :
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 volets territoriaux des contrats de plan État-Région (CPER), dotation d’équipement des territoires ruraux (DETR), dotation, aides spécifiques.
 
@@ -576,7 +556,6 @@ La politique de la montagne permet de favoriser, à travers le processus de cont
 Trente ans après la loi du 9 janvier 1985, il est nécessaire de refonder le pacte conclu entre l’État et les territoires de montagne. Le Premier ministre a annoncé lors du conseil national de la montagne du 25 septembre 2015 qu’un nouvel acte du projet de loi de modernisation, de développement et de protection des territoires de montagne prendrait en compte ces évolutions et les besoins des habitants des différents massifs. Trois priorités ont été définies : moderniser l’organisation et la gouvernance des territoires de montagne, par la reconnaissance de leurs instances propres ; permettre leur développement, en facilitant par exemple la réhabilitation de l’immobilier de loisir ; développer la qualité de vie dans les territoires de montagne grâce à la mobilisation dans des formes adaptées des politiques d’accès aux services publics engagées. Ce texte permettra à la fois de réaffirmer les grands principes qui ont fait l’équilibre et la réussite de la loi de 1985 et de traiter de nouveaux enjeux que sont le numérique ou le changement climatique.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire PROJET ANNUEL DE PERFORMANCES Programme n° 112 27 -->
 
 - desservir l’intégralité de la population en services de télécommunication fixe et mobile et faire du numérique une
 
@@ -599,7 +578,6 @@ Six volets pour investir dans l’avenir structurent cette nouvelle génération
 ### Les volets territoriaux des CPER portent les priorités de l’État en faveur des territoires les plus en difficulté (territoires ruraux, territoires confrontés à des difficultés socio-économiques, quartiers de la politique de la ville) et reflètent
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 également les orientations et politiques régionales de développement territorial en lien avec les stratégies des fonds européens structurels et d’investissement (FESI). Les régions bénéficient ainsi de moyens renforcés pour l’animation d’une politique d’aménagement au service de l’égalité des territoires. Le CGET soutient également l’innovation dans les territoires par le biais d’une initiative « territoires catalyseurs d’innovation » constituée de quelques projets pilotes visant à déployer des solutions nouvelles et intégrées sur les champs du développement économique, de l’aménagement, de l’énergie et de la mobilité durables.
 
@@ -618,7 +596,6 @@ La création et la mise en œuvre des politiques de clusters a permis le renforc
 Outil financier géré par le CGET, la prime d’aménagement du territoire (PAT) vise à accroître l’attractivité des territoires et à corriger les déséquilibres de développement. Elle favorise la localisation et l’émergence de projets industriels et de services créateurs d’emplois et d’investissements dans les zones prioritaires de l’aménagement du territoire. La prime d’aménagement du territoire permet en outre de renforcer la compétitivité du territoire français. Ainsi, en 2015, près de 30 % des projets primés par la PAT étaient portés par des entreprises étrangères et environ 20 % étaient « internationalement mobiles », mettant en concurrence différents sites localisés en Europe. La PAT est encadrée par la réglementation communautaire. Le décret n°2014-1056 du 16 septembre 2014 a rénové le cadre d’application de la PAT en recentrant notamment le dispositif sur le soutien aux PME.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire PROJET ANNUEL DE PERFORMANCES Programme n° 112 29 -->
 
 - accompagner le redéploiement des implantations territoriales des armées prévu par les lois de programmation
 
@@ -635,7 +612,6 @@ Ainsi, le CGET est chargé au niveau central de coordonner et de piloter, en lie
 La prospective est une mission importante du CGET qui s’inscrit dans une visée stratégique de court et moyen termes. Il s’agit en effet moins de produire des études prévisionnelles à long terme que d’analyser les enjeux caractéristiques des différents espaces français et de leurs populations pour concevoir avec les acteurs territoriaux les politiques et dispositifs nécessaires à déployer pour y répondre. Une attention particulière est portée aux espaces à forts enjeux, aux populations les plus susceptibles de pâtir des inégalités. Dans tous les cas, il s’agit d’identifier l’ensemble des leviers qui permettront de renforcer les capacités de développement des territoires et l’égalité des citoyens. Ainsi, des travaux en cours portent sur les métropoles, le périurbain, le vieillissement, la justice spatiale, les bidonvilles, les liens que tissent les métropoles avec les territoires avoisinants en matière de système productif, etc. La valorisation de ces travaux permettra également d’enrichir le débat public sur les problématiques traitées au travers de publications, de conférences et de colloques.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 \4. Rationaliser et optimiser les moyens de fonctionnement - Poursuite des mutualisations des fonctions supports SPM Le CGET, en tant que service placé sous l’autorité du Premier ministre, s’est engagé pleinement auprès des autres services du Premier ministre dans l’élaboration et la mise en œuvre de la modernisation des fonctions supports. Cette action, traduisant les décisions prises par le Gouvernement en matière de modernisation de l’action publique, prévoit notamment l’approfondissement des démarches de mutualisation des fonctions supports déjà lancées lors des années précédentes.
 
@@ -655,7 +631,6 @@ L’objectif de ce programme est d’améliorer l’efficacité des services tou
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 31 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -695,7 +670,6 @@ Explications sur la construction :
 [^2]: 2 nd sous indicateur : rapport entre le montant total des investissements réalisés par les entreprises primées (numérateur) et le montant total des engagements effectués par le CGET (dénominateur).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Les dossiers correspondants aux engagements de PAT sont hétérogènes d’une année sur l’autre et les constats en matière d’emploi effectués sur les dossiers ouverts au cours d’une année ne sont pas liés aux résultats des années adjacentes. Ainsi, la prévision initiale pour l’année 2016, établie à partir des dossiers ouverts en 2009, est supérieure aux résultats constatés en 2014 et en 2015.
 
@@ -724,7 +698,6 @@ La prévision 2016 actualisée a été revue à la baisse, soit 15 euros investi
 La cible 2017, prévue au PAP 2016, bâtie à partir du montant des investissements prévus au sein des conventions attributives de PAT de l’année 2010 (plus de 710 millions d’euros) s’élevait à 19 euros investis pour un euro de PAT attribué en 2010. Cette cible devrait être dépassée en raison des dossiers dont l’investissement est supérieur aux objectifs initiaux. Parmi les 52 dossiers de PAT, 25 entreprises ont dépassé les objectifs fixés au sein des conventions attributives. Les investissements d’ores et déjà réalisés représentent près de 103 % des montants prévus initialement. La prévision pour l’année 2017, retenant une hypothèse d’atteinte de 85 % des objectifs initiaux sur les dossiers non soldés, s’élève désormais à 22 euros d’investissements pour 1 euro de PAT attribué.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 33 -->
 
 ### INDICATEUR 1.2 mission
 
@@ -757,7 +730,6 @@ Par ailleurs, dans la continuité des travaux relatifs aux ZRR réalisés en 201
 En raison de ces éléments, l’écart du taux de création d’entreprises en zones AFR et ZRR par rapport à la moyenne nationale devrait être porté à -1,0 en 2017, conformément à la cible initiale fixée pour 2017.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### OBJECTIF N° 2
 
@@ -798,7 +770,6 @@ Fin juillet 2016, les 25 contrats de redynamisation de sites de défense (CRSD) 
 D’une manière générale, les effets des contrats ne sont donc pas immédiats et les prévisions de créations d’emploi peuvent être décalées dans le temps. L’objectif pour 2016 en termes de taux d’emplois directs créés assigné à ce dispositif, initialement fixé à 85 %, est en conséquence actualisé à 80 %. En effet, les opérations structurantes, donc potentiellement porteuses d’emplois, et souvent portées par les CRSD et PLR, ne produisent les résultats de création d’emplois attendus qu’à moyen terme. Ce différé se retrouve notamment dans les projets de réhabilitation de friches, de réaménagement des emprises, de viabilisation de ZAC futures ou encore d’opérations préalables de fouilles préventives ou de dépollution. Par ailleurs, certaines opérations inscrites dans les contrats initiaux peuvent être revues à la baisse, voire abandonnées, par les partenaires signataires au regard du contexte économique local. Ainsi, les
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 112 35 -->
 
 CRSD et les PLR font, régulièrement depuis leur mise en place, l’objet d’avenants. Ces modifications ont souvent des conséquences sur les objectifs fixés à l’origine par les contrats.
 
@@ -835,7 +806,6 @@ Pour 2016 et 2017, le périmètre retenu porte sur la population des communes de
 Compte tenu de l’accélération du déploiement des MASP, la cible 2017 devrait être atteinte dès 2016.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 Le premier sous-indicateur relatif à l’accessibilité des MSAP à moins de vingt minutes permet de mesurer l’attractivité de l’offre de proximité. Le taux de population à moins de 20 minutes d’une MSAP est estimé à 41 % pour 2016 et 2017 si les créations dans les départements peu ou pas équipés permettent d’atteindre un maillage national de 1 000 sites.
 
@@ -844,7 +814,6 @@ Le second sous-indicateur relatif à l’accessibilité des MSAP à plus de tren
 Le troisième sous-indicateur relatif aux opérateurs partenaires permet de mesurer le contenu et la diversité de l’offre de services délivrée aux usagers. La prévision actualisée pour 2016 ainsi que la cible 2017 traduisent un léger enrichissement du partenariat avec respectivement 47 % et 50 % des MSAP qui ont pour partenaires 7 opérateurs ou plus.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -873,7 +842,6 @@ Le troisième sous-indicateur relatif aux opérateurs partenaires permet de mesu
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -900,7 +868,6 @@ Le troisième sous-indicateur relatif aux opérateurs partenaires permet de mesu
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 39 -->
 
 <!-- tableau id=p039-t237 pages=39 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -925,7 +892,6 @@ Le troisième sous-indicateur relatif aux opérateurs partenaires permet de mesu
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### DÉPENSES FISCALES1
 
@@ -960,15 +926,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p042-t622 pages=42-43 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -983,15 +946,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 43 -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1029,7 +989,6 @@ Le programme 112 a bénéficié de plusieurs mesures de transferts en cours d’
 - en provenance du programme 147 « Politique de la ville » : 1 ETPT et 60 000 € en AE et CP au titre de la mutualisation sur le programme 112 de certaines fonctions au sein du CGET et d’un rétro-transfert d’emploi depuis l’ANRU.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 45 -->
 
 <!-- tableau id=p045-t145 pages=45 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -1081,7 +1040,6 @@ Les transferts d’emplois :
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Pour 2017, le schéma d’emplois – solde des entrées et sorties prévues – s’établit à – 3 ETP ventilés comme suit :
 
@@ -1131,7 +1089,6 @@ Les entrées prévues en 2017 s’établissent à 18 ETP :
 Le programme 112 « Impulsion et coordination de la politique d’aménagement du territoire » comprend 283 ETPT, répartis dans l’action 04 « Instruments de pilotage et d’études ». Ces emplois sont accompagnés, au sein de cette action, de l’intégralité de la masse salariale allouée au programme. Les effectifs du CGET sont uniquement positionnés en administration centrale.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 47 -->
 
 <!-- tableau id=p047-t152 pages=47 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -1177,7 +1134,6 @@ Le bureau des ressources humaines intervient à des degrés différents dans la 
 Dans le cadre du PLF 2017, les montants alloués au CAS Pensions (au titre des personnels civils et de l’allocation temporaire d’invalidité) sont estimés à 2 788 145 €. Cette estimation prend en compte d’une part, la contribution au CAS pensions relative au transfert du programme 216 et d’autre part, le coût du CAS lié à la prévision de l’augmentation des remboursements des agents mis à disposition en 2017.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p048-t140 pages=48 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1224,7 +1180,6 @@ Le PLF 2017 des crédits du titre 2 hors CAS Pensions évolue de 552 512 € par
 - 90 415 € correspondant aux variations 2016 sur 2017 des dépenses au titre des prestations sociales et allocations diverses et à l’économie générée en 2017 par la suppression progressive de l’IECSG en application du décret n° 2015-492 du 29 avril 2015 (3 820 €).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 49 -->
 
 <!-- tableau id=p049-t136 pages=49 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1269,7 +1224,6 @@ Les mesures catégorielles concernent le cadre de gestion des agents contractuel
 Le coût du Glissement Vieillesse Technicité (GVT) 2017 est estimé à 114 342 €, dont 180 000 € au titre du GVT positif, diminué de l’estimation du GVT négatif à - 65 659 €.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p050-t150 pages=50 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -1326,7 +1280,6 @@ Ces crédits concernent les dépenses estimées au titre de la restauration coll
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 51 -->
 
 <!-- tableau id=p051-t215 pages=51 -->
 - **Titre** : Total des crédits de paiement pour ce programme
@@ -1359,7 +1312,6 @@ Au total, les crédits affectés aux CPER, toutes générations confondues, repr
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1397,7 +1349,6 @@ La couverture des engagements 2017 nécessite un montant de 85,67 M€ en CP dè
 Cette clé d’ouverture résulte de la combinaison des différents dispositifs portés par le programme 112, qui connaissent un rythme d’ouverture de CP variable, tel qu’il est explicité ci-dessous.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 53 -->
 
 <!-- tableau id=p053-t113 pages=53 -->
 |  | Prévision d'engagements 2017 (y c. FDC et ADP prévus pour 2017) | CP 2017 sur engagements 2017 | Clé d'ouverture 2017 |
@@ -1438,7 +1389,6 @@ Le montant de 159 988 614 € de CP mobilisé en 2017 pour couvrir les engagemen
 Dans l’échéancier récapitulatif des CP ci-dessus, le montant de CP programmés en 2017, sur engagements antérieurs à 2017, permet de couvrir près de 38 % des engagements ouverts en fin d’exercice 2016. Ces engagements devraient par la suite être soldés pour 27 % de leur montant en 2018, 18 % en 2019 et 17% sur les années suivantes. Cependant, l’évaluation des restes à payer fin 2016, figurant dans le tableau d’échéancier ci-dessus, est obtenue par différence entre le niveau maximal possible des engagements fin 2016, soit la somme des restes à payer en clôture d’exercice 2015 et des AE ouvertes en 2016, et le niveau maximal des CP à consommer en 2016, soit le montant des CP ouverts en 2016. Cette évaluation n’intègre donc pas l’estimation d’un taux de chute moyen d’environ 10 % qui s’applique sur les dispositifs d’intervention adossés au programme 112, qui se matérialise par des clôtures d’engagement avant le solde intégral des subventions d’investissement octroyées, en raison des achèvements de projets pour des coûts inférieurs aux engagements initialement effectués.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1493,7 +1443,6 @@ Les dispositifs déployés dans le cadre de cette action concernent en particuli
 Les crédits de fonctionnement inscrits sur l’action 01 recouvrent deux types de dépenses.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 55 -->
 
 ### Expertises financières réalisées dans le cadre de la prime d’aménagement du territoire (PAT) : 400 000 € en AE et CP
 
@@ -1516,7 +1465,6 @@ En CP, les crédits prévus pour la PAT permettront d’une part de verser aux e
 Cette répartition correspond au constat selon lequel moins d’un cinquième des entreprises qui bénéficient d’une prime d’aménagement du territoire au cours d’un exercice sollicitent la même année le versement de l’avance facultative, dont le montant est plafonné à 40 % du montant total de l’aide allouée. Le budget programmé pour le versement de ces avances est donc calculé à partir des montants moyens des avances opérées en 2014 et 2015 au regard des engagements de ces mêmes exercices, et porte donc le montant de CP 2017 à 8 % des engagements 2017. Ce taux s’inscrit dans la tendance observée depuis 4 ans, selon laquelle le versement de l’avance dans des délais courts est une option moins usitée par les entreprises. Par ailleurs, le nouveau régime de la PAT, issu du décret n°2014-1056, conditionne désormais le versement de l’avance à la réalisation d’investissements, réduisant mécaniquement le taux de versement sur les dossiers ouverts au cours de l’année. Il en résulte une modification de la structure de répartition des paiements pour la PAT, dont le prévisionnel des décaissements de CP, selon l’année au cours de laquelle la PAT a été engagée, est résumé ci-dessous.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p056-t185 pages=56 -->
 | Année d'engagement des dossiers | Montant de CP prévu en 2017 | % |
@@ -1553,7 +1501,6 @@ Les contrats de projet 2007-2014 ne faisant plus l’objet d’engagements, les 
 - l’appui financier ou opérationnel à l’ingénierie territoriale, en particulier dans les territoires les moins dotés. Dans ce cadre, le CGET apporte des financements à certains établissements publics d’aménagements (EPA), plus particulièrement ceux de Saint-Etienne et d’Alzette-Belval.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 57 -->
 
 En CP, les montants prévus en 2017 se répartissent pour 4 761 157 € sur le paiement des opérations engagées au cours de l’exercice 2017 sur les CPER 2015-2020, soit un taux de couverture de près de 13 % des engagements de l’année, et pour 25 373 816 € pour le paiement des engagements budgétaires pris au cours des exercices antérieurs à 2017. À ce titre, ces crédits couvrant les restes à payer sont estimés à :
 
@@ -1580,7 +1527,6 @@ Le pacte État-métropoles nécessite la mise en œuvre d’une action concerté
 Les dépenses financées au titre des engagements du Gouvernement hors CPER correspondent notamment à la mise en œuvre des dispositifs de soutien aux territoires décidés lors des comités interministériels d’aménagement et de développement du territoire des années précédentes ou de décisions arrêtées par le Gouvernement sur des dispositifs spécifiques.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Pôles de compétitivité : 2 549 477 € en AE et CP
 
@@ -1614,7 +1560,6 @@ L’action 02 « Développement solidaire et équilibré des territoires » regr
 - l’amélioration de l’égalité d’accès des usagers aux services au public, dans la continuité des relais de service publics labellisés existants et de l’expérimentation « + de services au public », par la généralisation d’espaces mutualisés, les maisons de services au public (MSAP), pouvant regrouper en leur sein à la fois des services publics relevant de l’État, des collectivités territoriales ou de leurs groupements, d'organismes nationaux ou locaux chargés d'une mission de service public (Pôle Emploi, La Poste, GrDF ou opérateurs sociaux tels que la CNAF, la CNAMTS, la CNAV, la MSA, etc.), ainsi que des services privés ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 59 -->
 
 - le financement de la deuxième génération des pôles d’excellence rurale (PER) permettant de soutenir des projets innovants et structurants de développement durable des territoires ruraux ;
 
@@ -1652,7 +1597,6 @@ Les crédits d’intervention inscrits sur l’action 02 recouvrent les dépense
 La répartition prévisionnelle des AE et CP de l’année 2017 affectés aux deux générations de CPER est indiquée ci-dessous.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p060-t114 pages=60 -->
 |  | AE 2017 | CP 2017 › CP sur engagements antérieurs | CP 2017 › CP sur engagements 2017 | CP 2017 › TOTAL CP |
@@ -1695,7 +1639,6 @@ Selon des modalités identiques aux crédits inscrits sur l’action 01, les cr�
 - la cohésion sociale.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 61 -->
 
 Pour le PLF 2017, les trois quarts des AE relatives aux contrats de ruralité (216 M€) seront consacrées à l’action en faveur du développement solidaire et équilibré des territoires. En CP, les engagements contractés en 2017 au titre des contrats de ruralité pourront faire l’objet d’une couverture à hauteur de 14 %.
 
@@ -1724,7 +1667,6 @@ Le comité interministériel pour la modernisation de l’action publique du 17 
 Par ailleurs, l’ensemble des acteurs intervenant dans cette politique publique ont été fédérés autour d’une équipe d’animation nationale, confiée par arrêté ministériel du 5 mars 2014 à la caisse des dépôts et consignations. Le financement de cette cellule, en charge de l’ingénierie de mise en place du programme, d’accompagnement au déploiement des MSAP, d’animation et d’assistance au réseau et de communication, est programmé pour un montant de 1 325 000 € en AE et CP.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Enfin, l’article 98 de la loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République prescrit l’élaboration, sur le territoire de chaque département, d’un schéma départemental d’amélioration de l’accessibilité des services au public. Le programme 112 finance les diagnostics territoriaux préalables à l’élaboration de ces schémas. A cette fin, un montant de 600 000 € en AE et 978 000 € en CP permet de financer le lancement de diagnostics et de couvrir les paiements générés par les engagements déjà réalisés antérieurement à 2017.
 
@@ -1762,7 +1704,6 @@ Le CGET développe une activité d’étude prospective et d’analyse destinée
 Par ailleurs, le CGET anime plusieurs groupes de prospective pour déceler les dynamiques territoriales à l'œuvre ou en émergence et identifier les évolutions de politiques publiques à mettre en œuvre sur les territoires considérés. Ces analyses et études font l’objet, pour certaines d’entre elles, de publications ou de restitutions sous forme de séminaires. Enfin, le CGET mène une action d’évaluation des politiques de l’État en matière d’aménagement du territoire, notamment celles mises en œuvre par les CPER.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 63 -->
 
 Les crédits de fonds de concours et d’attributions de produits attendus en 2017 concernent le remboursement par le FEDER et le FSE des dépenses avancées par le CGET dans le cadre du programme national d’assistance technique interfonds « Europ’act », ainsi que le produit de cessions des biens mobiliers provenant du CGET, principalement la vente de véhicules automobiles.
 
@@ -1809,7 +1750,6 @@ Les dépenses de fonctionnement du site principal du CGET, d’un montant de 3 9
 - l’hébergement, le développement et la maintenance des sites Web, dont notamment le site du CGET et le site de l’observatoire des territoires, pour un montant de 210 000 € ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - l’achat et la maintenance de matériels et fournitures bureautiques et d’infrastructure informatique, pour un montant de 520 000 € ;
 
@@ -1840,7 +1780,6 @@ Les dépenses de fonctionnement du site principal du CGET, d’un montant de 3 9
 - les dépenses d’action sociale, notamment les frais de restauration collective : 260 000 € ;
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 65 -->
 
 - le remboursement des personnels mis à disposition du CGET, par des personnes morales autres que l’État : 230 000 €. Dépenses en matière d’activités juridiques et d’expertises : 155 000 € Ces dépenses concernent principalement des provisions en vue d’éventuels contentieux, des expertises sollicitées auprès de cabinets juridiques ou encore des expertises en vue de l’uniformisation des procédures employées par les composantes originelles du CGET.
 
@@ -1859,7 +1798,6 @@ Ces crédits se rattachent à l’activité de prospective du CGET, qu’il réa
 Les crédits d’intervention inscrits sur l’action 04 s’élèvent pour 2016 à un montant de 5 614 000 € en AE et CP. Ils se composent d’une part des contreparties dues par l’État aux programmes interrégionaux de coopération territoriale européenne (CTE), des dépenses d’animation des partenariats entre acteurs français concernés par les programmes CTE, ainsi que des dépenses correspondant aux contrôles effectués sur la certification des dépenses éligibles aux différents programmes CTE. Ces dépenses sont évaluées à 1 000 000 € en AE et CP. D’autre part, ils se composent, pour 4 614 000 €, des crédits versés en contrepartie nationale des dépenses mises en œuvre par le CGET pour répondre à sa mission d’autorité de gestion du programme national d’assistance technique Europ’act 2014-2020, qui permet d’apporter un appui aux conseils régionaux en tant qu’autorités de gestion des programmes opérationnels (P.O.) régionaux, ainsi que sa participation au programme Réseau rural. Les dépenses ainsi réalisées concernent notamment des actions de formation, d’évaluation, d’appui réglementaire, de communication, de développement, de maintenance corrective et évolutive et d’hébergement des systèmes d’information de gestion et de suivi des fonds européens (PRESAGE pour la génération 2007-2013 et SYNERGIE pour la génération 2014-2020). À ce titre, ces dépenses intègrent principalement les coûts relatifs au système d’information SYNERGIE, pour l’adapter au contenu de la génération de P.O. 2014-2020.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OPÉRATEURS PLF 2017 -->
 
 ## OPÉRATEURS
 
@@ -1880,7 +1818,6 @@ Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour 
 Les crédits versés aux opérateurs à partir du programme 112 concernent le versement à Business France de la subvention pour charges de service public de l’année 2017 (6 017 162 € en AE et CP), ainsi que les transferts opérés au profit de l’Agence de services et de paiement (ASP) au titre du dispositif des pôles d’excellence rurale (15 000 000 € en CP).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire OPÉRATEURS Programme n° 112 67 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1907,7 +1844,6 @@ L’État a ainsi élaboré des objectifs et indicateurs permettant d’assurer 
 - le nombre d’emplois prévisionnels en France créés ou maintenus par les projets d’investissements étrangers aboutis en France accompagnés par l’agence. S’agissant de l’export, le COP se concentre particulièrement sur le développement des VIE et l’accompagnement dans la durée des entreprises tout en maintenant un volume d’activité de prestations d’accompagnement à l’export à un niveau élevé (9 400 entreprises servies en moyenne par an sur 3 ans). Concernant l’activité d’investissement, l’agence s’engage notamment à accroître le nombre de projets d’investissements internationaux aboutis (500 en 2017 contre 400 fin 2014). Ces projets devront générer ou maintenir 15 500 emplois à l’horizon 2017. Là encore, l’approche qualitative sera recherchée, avec une concentration des efforts sur les projets à forte valeur ajoutée (innovation, production, logistique, etc.) et en cohérence avec les secteurs prioritaires définis par le Gouvernement. S’agissant du volet promotion, il s’agit de définir et déployer une stratégie d’influence afin d’améliorer la perception qu’ont les grands leaders d’opinions internationaux de l’attractivité de la France et de valoriser l’attractivité de la France pour les investisseurs étrangers. Dans ce cadre, l’agence développe un nombre important de partenariats, notamment avec les agences régionales de développement et les chambres de commerce et d’industrie. Afin d’assurer la participation de Business France à l’effort de redressement des comptes publics, ce COP prend également en compte la nécessité de mutualiser et d’optimiser les moyens alloués à l’opérateur et de renforcer la maîtrise des risques financiers, via le suivi d’objectifs et d’indicateurs dédiés :
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 OPÉRATEURS PLF 2017 -->
 
 - la rationalisation des moyens alloués pour préserver la soutenabilité financière de l’opérateur ;
 
@@ -1932,7 +1868,6 @@ L’État a ainsi élaboré des objectifs et indicateurs permettant d’assurer 
 ** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (134 Développement des entreprises et du tourisme).
 
 <!-- p. 69 -->
-<!-- entete-page: PROGRAMME 162 -->
 
 # Interventions territoriales de l'État
 
@@ -1950,7 +1885,6 @@ L’État a ainsi élaboré des objectifs et indicateurs permettant d’assurer 
 <!-- /sommaire -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Interventions territoriales de l'État Programme n° 162 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1971,7 +1905,6 @@ Pour l’action 6 « Plan d'action gouvernemental pour le Marais poitevin, la pr
 Concernant l’action 8 « Plan chlordécone en Martinique et en Guadeloupe », liée aux risques de contamination des sols par le chlordécone (pesticide utilisé autrefois en Martinique et en Guadeloupe), l’année 2017 verra la poursuite de la mise en œuvre du troisième plan d’action initié en 2014. Ce troisième plan, prévu jusqu'en 2020, vise non seulement à poursuivre les actions engagées pour protéger la population (recherche et surveillance des denrées) et à accompagner les professionnels fortement concernés, mais également à créer les conditions d’un développement durable de la qualité de vie sur le plan économique, sanitaire, social et culturel.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Interventions territoriales de l'État Programme n° 162 71 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1992,7 +1925,6 @@ Concernant l’action 8 « Plan chlordécone en Martinique et en Guadeloupe », 
 ### INDICATEUR 4.1 Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2029,7 +1961,6 @@ Moyenne des concentrations en nitrates dans les cours d’eau contributeurs de c
 Dans le cadre de la mise en œuvre du "Plan de lutte contre les algues vertes" en Bretagne, chaque "baie algues vertes" identifiée par le schéma départemental d'aménagement et de gestion des eaux fait l'objet d'un appel à projets de territoire, lancé par l’État, qui fixe un objectif de réduction de la teneur en nitrates. L'atteinte de cet objectif passe par une évolution de l'agriculture vers des systèmes de production à très basses fuites d'azote. Les outils mobilisés sont définis dans la charte de territoire : accompagnement pour l'élaboration d'un projet individuel d'évolution par les agriculteurs, accompagnement technique individuel et collectif, développement des systèmes herbagers, aides aux investissements, etc. La cible 2017 retenue est basée sur l'hypothèse de l'atteinte des objectifs fixés par l'ensemble des projets de territoire dans chacune des 8 baies "algues vertes" et sur une poursuite de l'amélioration constatée.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Interventions territoriales de l'État Programme n° 162 73 -->
 
 ### OBJECTIF N° 2
 
@@ -2075,7 +2006,6 @@ Sous-indicateur 1  : La cible 2017 (97%) traduit la poursuite d’un rythme ambi
 Sous-indicateur 2 : Le gain de temps de parcours est calculé en additionnant les gains réels en temps de trajet sur les principales infrastructures concernées par les travaux routiers mis en œuvre. La cible 2017 initiale (2h50) ne pourra être atteinte à la suite d’une décision de justice, prise après un accident mortel sur le chantier, ordonnant la suspension temporaire des travaux du tunnel de Propriano et retardant la livraison de la déviation initialement prévue pour fin 2016. La cible à fin du PEI est de 4h00 de gain de temps de parcours.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### OBJECTIF N° 3
 
@@ -2105,7 +2035,6 @@ Sous-indicateur 1 : Source des données : Déclaration annuelle de surfaces dans
 - au dénominateur : évolution des surfaces déclarées en prairies permanentes et prairies temporaires dans les trois départements couvrant la zone du Marais poitevin. Les données issues de la PAC, qui n’intègrent pas les surfaces n’ayant pas de vocation agricole, sont les seules qui puissent être suivies annuellement car l’utilisation d’une méthode de calcul consistant en des photographies aériennes par télédétection, plus exhaustive, est trop lourde. Sous-indicateur 2 : Source des données : Directions départementales des territoires et de la mer.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Interventions territoriales de l'État Programme n° 162 75 -->
 
 Mode de calcul :
 
@@ -2134,7 +2063,6 @@ L’objectif principal de l’action 08 du PITE consiste à réduire l’exposit
 Bien que l’ensemble des actions du plan chlordécone concourent à réduire l’exposition des populations, les leviers mobilisés concernent plus directement les mesures de soutien, de structuration et d’encadrement des filières de production locale pour parer à la contamination des denrées produites et mises sur le marché.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Interventions territoriales de l'État Programme n° 162 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### INDICATEUR 4.1 Exposition des populations de Martinique et de Guadeloupe au chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
@@ -2169,7 +2097,6 @@ A l’inverse, les plans de surveillance, pris en compte ici, concernent l’ens
 Les valeurs cibles diffèrent selon le type d'aliment considéré, compte tenu de sensibilités différentes  des denrées à la contamination des sols et des eaux par la Chlordécone. Les prévisions pour les denrées végétales et animales d'origine terrestre sont fondées sur une évolution régulière et constante des taux de non-conformité. Les résultats observés pour la production halieutique sont plus fluctuants et doivent être interprétés avec prudence, car le très grand nombre et la très forte hétérogénéité des espèces et des zones de pêche rendent les résultats très variables. Les résultats de cet indicateur ne peuvent donc être analysés que sur le long terme. L'objectif pour ces trois sous-indicateurs était de maintenir une cible constante pour 2017. Cepedant, la prévision d’exécution pour le sous-indicateur relatif au taux de non-conformité des analyses réalisées dans le cadre des plans de surveillance de la production halieutique est ramenée de 5% à 3,5%, sachant que le taux de non-conformité peut varier suivant la zone où le prélèvement a été fait et suivant l'espèce de poisson sur laquelle celui-cia été réalisé (espèces plus sensibles que d'autres provenant de zones sujettes à la contamination).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 77 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2200,7 +2127,6 @@ Les valeurs cibles diffèrent selon le type d'aliment considéré, compte tenu d
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Interventions territoriales de l'État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2229,7 +2155,6 @@ Les valeurs cibles diffèrent selon le type d'aliment considéré, compte tenu d
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 79 -->
 
 <!-- tableau id=p079-t237 pages=79 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2249,7 +2174,6 @@ Les valeurs cibles diffèrent selon le type d'aliment considéré, compte tenu d
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2266,7 +2190,6 @@ Les valeurs cibles diffèrent selon le type d'aliment considéré, compte tenu d
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 81 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2310,7 +2233,6 @@ Les engagements non couverts par des crédits de paiement au 31 décembre 2016 s
 - 1,45 M€ au titre de l’action 08 « Plan chlordécone en Martinique et en Guadeloupe ». Il faut souligner le poids des restes à payer s’agissant du volet « Transport » du PEI, financé par des crédits de l’Agence de financement des infrastructures de transport de France (AFITF), rattachés par voie de fonds de concours à l’action 04 du programme 162. Ainsi, sur les 187,7 M€ de restes à payer constatés au 31 décembre 2016, 136,5 M€ seront couverts par l’AFITF, au titre du solde des opérations relevant du volet « Transport ».
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2330,7 +2252,6 @@ La reconquête de la qualité des eaux constitue un objectif prioritaire de l'ac
 -Axe 1 : Inciter les agriculteurs et les autres acteurs à supprimer les atteintes à l'environnement ; -Axe 2 : Mesurer l'évolution de la situation environnementale des milieux et faire appliquer des solutions correctives par l'action réglementaire ; -Axe 3 : Améliorer l'évaluation des résultats, développer le retour d'expérience et amplifier la gestion prospective et le pilotage à long terme ; -Axe 4 : Lutter contre la prolifération des algues vertes
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 83 -->
 
 <!-- tableau id=p083-t156 pages=83 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2365,7 +2286,6 @@ Cet axe relève d’une démarche complète destinée à renforcer la connaissan
 S’agissant du renforcement de l’action réglementaire de l’État, cet axe permet aux services de l’État de veiller au respect et à la mise en œuvre du cadre légal : instruction des procédures administratives et contrôle in situ, en particulier pour satisfaire aux objectifs de contrôle renforcé dans les bassins versants concernés par l’ex contentieux nitrate et le « plan algues vertes ». Dans ces territoires, le taux de contrôle des exploitations soumises au régime des installations classées pour la protection de l’environnement (ICPE) reste au dessus de la moyenne régionale.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Ces crédits sont notamment consacrés :
 
@@ -2403,7 +2323,6 @@ Le programme exceptionnel d’investissements (PEI) en faveur de la Corse a ét�
 Par convention-cadre signée le 22 avril 2002, l'État et la collectivité territoriale de Corse ont fixé les grandes orientations et les masses financières du PEI dont le montant global s’établit à 1,94 Md€.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 85 -->
 
 La première convention d’application du PEI, qui a porté sur la période 2002 - 2006, a permis la programmation de 482,24 M€ d’investissements en coût total, pour un financement par l’État de 291 M€. A la fin de l'année 2015, 82,9 % des investissements sont payés (81 % fin 2013).
 
@@ -2436,7 +2355,6 @@ Les crédits d’intervention dévolus à cet axe seront consacrés principaleme
 Les crédits prévus seront principalement consacrés au développement urbain (projets de restructuration urbaine d’Ajaccio et Bastia -PRU et PRQAD). Ils continueront à concerner la modernisation des abattoirs, les équipements collectifs en matière aéroportuaire et le soutien aux procédures de reconstitution des titres de propriété portées par le Groupement d’intérêt public pour la reconstitution des titres de propriété en Corse (GIRTEC).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 AXE 3 : Résorber le déficit en services collectifs :
 
@@ -2486,7 +2404,6 @@ La mise en œuvre de cette action s’articule autour des 4 axes suivants :
 - Axe 4 « développement touristique et économique ».
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 87 -->
 
 <!-- tableau id=p087-t156 pages=87 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2519,7 +2436,6 @@ Le PITE soutient ainsi les contrats Natura 2000, les actions du Programme d'amé
 Il finance également des projets de maîtrise foncière de prairies humides et leur exploitation agricole dans des conditions propices aux objectifs assignés à la zone humide. Il accompagne les syndicats de marais dans la mise en œuvre des nouvelles règles de gestion de l'eau.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ACTION N° 08 6,8 %
 
@@ -2559,7 +2475,6 @@ Le PITE participe à la mise en œuvre de ce plan par le biais des actions suiva
 L’objectif de cet axe est d’élaborer une stratégie de développement durable afin d’améliorer la qualité de vie des populations et de permettre la modification des comportements.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 89 -->
 
 Chartes patrimoniales En Martinique, il s'agira de mettre en œuvre les deux premiers volets du plan d'actions de la charte patrimoniale qui a été signée le 3 mars 2015. La relance du fonctionnement de l'association de gestion de la charte a pris beaucoup de retard à la suite de la mise en place de la collectivité unique (CTM), qui doit désigner ses représentants au mois d'août, mettre en place les instances de gouvernance de l'association et procéder au recrutement de son équipe de facilitation au dernier trimestre 2016.
 
@@ -2578,7 +2493,6 @@ Cet axe vise à améliorer et pérenniser les actions de surveillance, initier d
 La DAAF Guadeloupe envisage de poursuivre avec l’Université des Antilles, des travaux sur la décontamination des langoustes, production locale à forte valeur ajoutée, dans la ligne de l’étude CHLOHAL.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 L’étude triplet qui constitue un plan de surveillance des denrées animales via des analyses du muscle, du foie et de la graisse des animaux à l’abattage sera poursuivie. 350 analyses en Martinique et 350 en Guadeloupe devraient permettre de faire évoluer la méthode vers une détection in vivo et des protocoles de décontamination. Il s'agira également d'initier avec les pilotes nationaux l’organisation d'un colloque scientifique de vulgarisation qui devrait se tenir en 2018.
 
@@ -2607,7 +2521,6 @@ S'agissant plus particulièrement des filières d'élevage, un plan d’ensemble
 L'axe 4 intègre également pour une grande part l'accompagnement et la reconversion des marins-pêcheurs touchés par la pollution à la chlordécone et les interdictions de pêche subséquentes. En 2017, les Directions de la mer, en étroitement collaboration avec les COREPAM, poursuivront l'attribution des aides sociales au départ à la retraite, ainsi que le diagnostic, l'accompagnement et les aides à la reconversion des professionnels souhaitant se maintenir en activité.
 
 <!-- p. 91 -->
-<!-- entete-page: PROGRAMME 147 -->
 
 # Politique de la ville
 
@@ -2626,7 +2539,6 @@ L'axe 4 intègre également pour une grande part l'accompagnement et la reconver
 <!-- /sommaire -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Politique de la ville Programme n° 147 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2645,7 +2557,6 @@ Des contrats de ville en faveur des quartiers prioritaires de la politique de la
 - la mobilisation prioritaire des moyens de droit commun. Une des innovations majeures des contrats de ville par rapport aux contrats urbains de cohésion sociale 2006-2013 repose sur leur co-construction avec les citoyens. En effet, la loi de programmation pour la ville et la cohésion urbaine prévoit de franchir une étape supplémentaire en « s’appuyant sur la mise en place de conseils citoyens » dans tous les contrats de ville (article 1er) et sur la mise en place d’une « maison du projet » pour chaque projet de renouvellement urbain (article 2). Ces nouveaux lieux de concertation et d’élaboration des politiques publiques, ouverts aux habitants, aux associations et aux acteurs locaux, ont vocation à devenir les deux piliers d’une rénovation des pratiques démocratiques dans les quartiers prioritaires de la politique de la ville. Plus de 850 conseils citoyens étaient en place début 2016 et leur déploiement devrait encore se poursuivre. En effet, le développement de ces démarches participatives sera une des priorités de l’année 2017. C’est pourquoi, un appui particulier leur sera apporté par le programme « politique de la ville » à travers des actions d’animation, de formation, de communication et d’assistance à maîtrise d’ouvrage.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Politique de la ville Programme n° 147 93 -->
 
 ### Une année marquée par le renforcement des ressources dans la continuité des décisions des Comités interministériels à l’égalité et à la citoyenneté (CIEC).
 
@@ -2678,7 +2589,6 @@ En outre, plusieurs dispositifs fiscaux sont tournés vers les quartiers priorit
 - le taux réduit de TVA pour l’accession sociale à la propriété, étendu par la loi de finances initiale pour 2015 à l’ensemble des nouveaux quartiers prioritaires de la politique de la ville définis par la loi du 21 février 2014 et à une bande de 300 mètres alentour, afin de développer la mixité sociale.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Politique de la ville Programme n° 147 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 Alors que le programme national de rénovation urbaine (PNRU) se poursuit, se prépare dans le même temps le déploiement du nouveau programme de renouvellement urbain (NPNRU), qui mobilisera 5 milliards d’euros d’équivalent- subvention au bénéfice des quartiers.
 
@@ -2704,7 +2614,6 @@ Depuis le 1er janvier 2016, la gestion des crédits du programme 147 est entièr
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 95 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2744,7 +2653,6 @@ Explications sur la construction de l’indicateur : - le nombre d’établissem
 L’indicateur 1.1 consiste à mesurer l’écart entre la densité d’établissements exerçant une activité d’industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes. L’année 2015 présente une très légère augmentation de l’écart toutes catégories confondues entre territoires entrepreneurs et unités urbaines correspondantes (évolution de -29,3 à -30,7) et une stabilisation de l’écart spécifique aux commerces. Toutefois, ce constat en termes d’écart ne doit pas masquer une augmentation sous-jacente des densités d’établissements, que ce soit dans les territoires entrepreneurs ou dans les unités urbaines avoisinantes, traduisant une dynamique positive.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 En outre, le pourcentage d’évolution de ces densités est plus élevé dans les territoires entrepreneurs que dans les unités urbaines environnantes, en particulier pour les commerces, traduisant la montée en charge progressive de la mesure fiscale associée aux territoires entrepreneurs. C’est pourquoi, si les prévisions d’écarts 2016 sont revues légèrement à la hausse, la prévision 2017 reste conforme à la cible 2017.
 
@@ -2779,7 +2687,6 @@ L’indicateur 2.1 mesure le taux de réussite au brevet des collèges des élè
 En 2015 sont entrées en vigueur la réforme de la géographie de l’éducation prioritaire (réseaux REP+ et REP), et celle de la géographie prioritaire, donnant lieu à une convergence des géographies d’intervention des ministères de la ville et de l’éducation nationale, qui doit permettre de cibler plus efficacement les efforts sur les établissements les plus critiques. Cette réforme s’accompagne de moyens visant notamment à permettre d’alléger les classes et à augmenter les ressources pédagogiques. Les taux de réussite au diplôme national du brevet sur la session 2015 sont toutefois très stables par rapport à ceux de l’année précédente. L’écart entre les établissements REP+ situés à moins de 1 000 m d’un quartier prioritaire et l’ensemble des établissements à plus de 1 000 m de ces territoires reste compris entre 13,5 et 14,0 points. Ce constat s’explique par le fait que pour que le bénéfice des nouveaux moyens déployés soit maximal, il est nécessaire que les élèves puissent en bénéficier depuis leur entrée en 6 e : ce ne sera donc sans doute pas avant le millésime 2019 du brevet (soit 4 années de collèges) que les effets seront maximaux. Compte-tenu de ces éléments, la prévision inscrite dans le PAP 2016 a été revue à la baisse (-12 points contre -10 points initialement).
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Politique de la ville Programme n° 147 97 -->
 
 Néanmoins, depuis la fin 2015, le déploiement des programmes de réussite éducative s’est poursuivi dans les collèges ayant des écoles rattachées au REP+ : les collégiens de ces établissements peuvent donc bénéficier des actions mises en œuvre dans le cadre de ce programme et financées par le programme 147, maximisant ainsi leur chance de réussite au diplôme national du brevet, ce qui permet d’envisager le maintien de la prévision 2017 à un niveau ambitieux (-7 points), conforme à la cible initialement fixée.
 
@@ -2812,7 +2719,6 @@ L’indicateur 3.1 a vocation à mesurer l’évolution de la situation sociale 
 Le rapport entre le revenu fiscal moyen par unité de consommation des QPV et celui de leurs agglomérations, de 47,5 % en réalisation 2015 (calculé par l’INSEE à partir de données 2013), est stable par rapport au millésime 2014. La réforme de la politique de la ville engagée en 2014 doit permettre de concentrer les actions de l’État et des collectivités de façon plus ciblée sur ces quartiers, et de résorber les écarts de développement socio-économiques entre ceux-ci et leurs unités urbaines environnantes. Cet effort s’inscrira en outre dans un contexte économique plus favorable, pour les années 2014 et 2015. En conséquence, la prévision 2016 (48 %) et la cible 2017 (50 %) sont maintenues.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Politique de la ville Programme n° 147 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ### OBJECTIF N° 4
 
@@ -2840,7 +2746,6 @@ Source des données : Agence nationale pour la rénovation urbaine (ANRU) Mode d
 L’indicateur 4.1 rendant compte du taux de couverture des démolitions au titre de la rénovation urbaine par des reconstructions a été détaillé, depuis le PAP 2014, par zone de tension du marché de l’habitat (zonage Scellier). L’offre locative doit être reconstituée à raison d’une reconstruction par démolition, hormis dans certains cas particuliers de l’habitat détendu, dont les critères ont été définis par le conseil d’administration de l’agence nationale pour la rénovation urbaine (ANRU). Cette cible est supérieure à 100 % dans les zones tendues, inférieure dans les zones moins tendues. Il faut souligner la décroissance de l’indicateur « Nombre de plus-cd engagés par rapport au total des engagements » (56 % en 2012 à 53 % en 2015) qui correspond à la requalification progressive, par avenant local ou national, d’une part de PLUS-CD en PLUS ou PLAI en fonction des difficultés rencontrées pour le respect des engagements en matière de relogement. Les prévisions 2017 devraient permettre le respect des cibles fixées à cette même échéance.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 99 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2871,7 +2776,6 @@ L’indicateur 4.1 rendant compte du taux de couverture des démolitions au titr
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2900,7 +2804,6 @@ L’indicateur 4.1 rendant compte du taux de couverture des démolitions au titr
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 101 -->
 
 <!-- tableau id=p101-t237 pages=101 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2926,7 +2829,6 @@ L’indicateur 4.1 rendant compte du taux de couverture des démolitions au titr
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### DÉPENSES FISCALES3
 
@@ -2951,7 +2853,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 103 -->
 
 <!-- tableau id=p103-t147 pages=103-104 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (11)
@@ -2974,10 +2875,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 105 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3024,7 +2923,6 @@ Trois transferts sortants ont été réalisés lors du PLF2017 :
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p106-t174 pages=106 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -3069,7 +2967,6 @@ Les délégués du préfet sont systématiquement positionnés en préfecture.
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 107 -->
 
 <!-- tableau id=p107-t150 pages=107 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -3128,7 +3025,6 @@ Le programme 147 porte depuis la LFI 2014 les rémunérations des délégués du
 - par décret de virement pour les agents mis à disposition par d’autres programmes relevant des services du Premier ministre ;
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 - par décret de transfert pour les agents mis à disposition par d’autres ministères ;
 
@@ -3163,7 +3059,6 @@ Dans le cadre de l’expérimentation en 2017 du nouveau dispositif des délégu
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 109 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3205,7 +3100,6 @@ Sur le périmètre du programme 147, le montant des engagements antérieurs à 2
 - les engagements juridiques du CGET non encore soldés au 31 décembre 2016 (notamment des marchés d’études pluriannuelles ou des conventions signées avec des partenaires institutionnels).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3231,7 +3125,6 @@ Les crédits du programme 147 sont répartis entre le niveau central et le nivea
 Prévus à l’article 6 de la loi n°2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine, ces nouveaux contrats de villes sont désormais signés à l’échelle intercommunale par, d’une part, l’État représenté par le préfet de département et, d’autre part, le président de l’établissement public de coopération intercommunale (EPCI), les maires des communes concernées dans le cadre d’un partenariat renforcé et les présidents d'exécutifs départementaux et régionaux. Les crédits du programme « Politique de la ville » et plus particulièrement ceux inscrits au titre de cette action constituent des crédits spécifiques, intervenant en complément des crédits de droit commun de chacune des politiques sectorielles (éducation, santé, emploi...), qu’elles soient de la compétence des collectivités locales ou de l’État. Des engagements réciproques sont formalisés sur la durée du contrat.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 111 -->
 
 Désormais concentrés sur 1 500 quartiers dont 1 300 en métropole (contre 2 500 pour les contrats urbains de cohésion sociale) répartis sur 700 communes, ces crédits sont spécifiquement réservés aux territoires présentant les plus fortes concentrations de pauvreté urbaine. Suite à la réforme, cent communes sont entrées dans la géographie de la politique de la ville et ont, pour la première fois, bénéficié en 2015 des crédits d’intervention du programme 147. Trois cents communes sont sorties de cette géographie et font l’objet d’une « veille active » visant à maintenir une attention soutenue des politiques de droit commun vis-à-vis de ces territoires. Les cartes présentant ces nouveaux quartiers prioritaires de la politique de la ville sont disponibles sur le site ville.gouv.fr. Trois priorités transversales obligatoires doivent être déclinées dans chacun des trois piliers du contrat : la jeunesse, l’égalité femmes–hommes et la lutte contre les discriminations liées à l’origine et à l’adresse. Sur ce dernier axe, le développement d’outils tels que les plans territoriaux de prévention et de lutte contre les discriminations seront financés. Ces contrats permettent ainsi de concrétiser des actions qui résultent d'un diagnostic territorial préalable, notamment au bénéfice de l’éducation et de l’accès aux savoirs de base, de l’emploi et du développement économique, de la prévention de la délinquance, de la santé et de l'accès aux soins, de l’accès aux droits et la lutte contre les discriminations, de la culture et  de l’expression artistique, du lien social, de la citoyenneté et de la participation à la vie publique, de l’accès à la pratique sportive et aux équipements sportifs, et, enfin, de l’action de réinsertion des jeunes. Le pilotage des contrats de ville est assuré localement par une instance politique réunissant l’ensemble des partenaires et par une instance de mise en œuvre technique, chargée de la préparation et de l’exécution des décisions du comité de pilotage politique. L’action des préfets et, à leurs côtés, des préfets délégués pour l’égalité des chances ou des sous-préfets chargés de mission pour la politique de la ville, des délégués du préfet et des directions départementales de la cohésion sociale (DDCS) ou directions départementales de la cohésion sociale et de la protection des populations (DDCSPP), permet, dans le cadre d’un partenariat avec les collectivités territoriales, une mobilisation au plus près des habitants des quartiers défavorisés.
 
@@ -3269,7 +3162,6 @@ Les crédits d’intervention des actions territorialisées des contrats de vill
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### I- Actions territorialisées des contrats de ville : 193,3 M€ en AE=CP
 
@@ -3294,7 +3186,6 @@ Trois programmes principaux existants et un nouveau programme concourent à cet 
 Les cordées de la réussite prennent la forme d'une mise en réseau d’établissements d’enseignement supérieur, grandes écoles, universités, IUT avec des lycées et des collèges intégrés dans une ou plusieurs cordées. Les cordées de la réussite ont pour ambition de favoriser l’expression du potentiel ou de l’ambition des élèves. Le financement de la politique de la ville permet de prendre en charge les actions (tutorat, manifestations, etc.) menées en faveur des élèves issus des quartiers prioritaires de la politique de la ville. 50 % des cordées concernent principalement les quartiers prioritaires, 370 cordées ayant été labellisées pour près de 70 000 bénéficiaires. L’État finançant la plus grande partie du programme et renforçant la part des jeunes issus des quartiers prioritaires, ceux-ci représentent environ 55 % des bénéficiaires. Dès la rentrée 2016, la mise en place des « parcours d’excellence » dont l’action démarrera prioritairement dans les collèges classés REP+ doit permettre d’augmenter le taux et le nombre de bénéficiaires issus des quartiers prioritaires. 4 M€ y sont consacrés en 2017.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 113 -->
 
 - Les internats de la réussite : Les internats visent à favoriser la réussite des élèves et des étudiants d’origine modeste, notamment ceux qui sont issus des quartiers de la politique de la ville, tout en conservant une mixité sociale au sein de ces établissements. Ces crédits permettent de couvrir la prise en charge de certains surcoûts pour les familles induits par l’accueil en internat au titre du matériel scolaire, du trousseau et du transport. 59 % des internes ont vu leur niveau scolaire s’améliorer durant leur année en internat. Les crédits prévus en 2017 sont de 1,3 M€.
 
@@ -3325,7 +3216,6 @@ Ces crédits contribuent au financement du volet santé du pilier « cohésion s
 Les ateliers santé ville constituent un outil favorisant l’émergence, l’animation et l’évaluation d’actions menées dans les quartiers prioritaires de la politique de la ville, et au bénéfice de leurs habitants. Les ASV sont pleinement intégrés aux démarches de contractualisation existantes, notamment les contrats territoriaux de santé et les contrats de ville. Un ASV peut également contribuer à l’animation locale d’un contrat local de santé (CLS) lorsque ce dernier constitue le volet santé du contrat de ville et se destine donc aux habitants des quartiers prioritaires. Dans ce cas de figure, les actions organisées au titre du volet santé du contrat de ville peuvent bénéficier de financements de l’ARS dans les conditions déterminées par le contrat de ville. L’ASV assure l’évaluation systématique de ces actions. Le coût médian d’un cofinancement ASV par le programme 147 est de 23 000 €. 262 ASV sont opérationnels.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 #### b. Autres actions financées dans le cadre du volet santé des contrats de ville : 3,6 M€
 
@@ -3346,7 +3236,6 @@ Par ailleurs, la politique de la ville est concernée par les questions d’iden
 Le ministère en charge de la politique de la ville cofinance également à hauteur de 1,2 M€ le fonds « Images de la diversité » avec le Centre national du cinéma et de l’image animée (CNC). L’action vise à donner à tous les citoyens une représentation plus fine et fidèle de la réalité française, elle contribue ainsi à faire évoluer les imaginaires, les modes de pensée et à faire vivre des valeurs communes et un message de rassemblement. Son but est de soutenir la production d’œuvres cinématographiques ou audiovisuelles selon un barème indicatif de financement et la nature des œuvres afin de refléter fidèlement la diversité française pour la rendre visible et pour modifier le regard porté sur elle par l’ensemble de la société. Le fonds « Images de la diversité » soutient des fictions, des documentaires, des films d’animation qui témoignent d’un regard singulier rendant compte des problématiques sociales ou révélant des auteurs. Enfin, un partenariat étroit a été noué entre les ministères chargés de la ville et de la culture pour mettre en œuvre les mesures retenues dans le cadre du Comité interministériel égalité et citoyenneté : lancement de deux appels à projets, l’un pour le développement des médias de proximité, avec un ciblage sur les quartiers, et l’autre visant à favoriser la maîtrise et la pratique du français par les actions culturelles. De plus, chaque contrat de ville comportera un volet culturel, comprenant notamment un partenariat privilégié avec un établissement culturel. Les directions régionales des affaires culturelles (DRAC) ont été mobilisées pour contribuer à atteindre cet objectif.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 115 -->
 
 ### 1.4. Lien social, participation citoyenne : 66,42 M€
 
@@ -3371,7 +3260,6 @@ Cette enveloppe doit aussi permettre de participer au financement de l’animati
 axe essentiel des nouveaux contrats de villes, prescrit pour la première fois par la loi du 21 février 2014 de programmation pour la ville et la cohésion urbaine. Ces conseils citoyens, respectant des règles de parité femmes-hommes, ont pour mission de favoriser l’expression de la parole des habitants des quartiers notamment ceux qui sont éloignés des processus traditionnels de participation, ainsi que la prise en compte de leur expertise d’usage dans le cadre de la politique de la ville. Ils ont vocation à participer pleinement à la co-construction des contrats de ville en étant partie prenante de la démarche contractuelle. Afin de permettre à ces habitants de mener à bien ces missions, un plan de formation a spécifiquement été mis en place pour les aider à mieux appréhender  les projets de renouvellement urbains qui vont se développer dans leur quartier.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Enfin, cette thématique intègre le programme « ville vie vacances » (VVV) au titre duquel sont développées des actions destinées prioritairement aux jeunes sans activité âgés de 11 à 18 ans, vivant dans les quartiers sensibles, permettant à ceux-ci de bénéficier d’un accès à des activités culturelles, sportives et de loisirs mais aussi d’une prise en charge éducative adaptée à leur situation, durant leur temps de vacances. Ce dispositif mobilise les services déconcentrés des ministères chargés de la justice, de la culture, des affaires étrangères et européennes, de l’intérieur, de la santé et des sports. Les caisses d’allocations familiales et les collectivités territoriales sont également impliquées. VVV constitue aujourd’hui l’un des plus importants dispositifs de la politique de la ville, avec plus de 2 961 actions financées en 2015 et portées par plus de 1 900 organismes. Ces actions bénéficient à environ 400 000 jeunes. Le critère de mixité est obligatoire pour ce dispositif avec un objectif de 50 % de filles bénéficiaires des actions mises en œuvre. L’Agence nationale des chèques vacances (ANCV) cofinance certains des projets portés dans ce cadre.
 
@@ -3398,7 +3286,6 @@ Les actions financées tendent à soutenir et à valoriser les compétences des 
 Cet axe est prioritaire au sein des contrats de ville. Les crédits pour 2017 sont maintenus au niveau de 2016, lui-même stable par rapport à 2015. Compte tenu des inégalités fortes en matière d’accès à l’emploi et au développement économique touchant les habitants des quartiers de la politique de la ville, d’un taux de chômage double par rapport à la moyenne nationale concernant majoritairement les femmes (une femme sur deux est absente du marché de l’emploi en QPV) et les jeunes (38,4 % dans les quartiers prioritaires de la politique de la ville contre 17 % dans les unités urbaines environnantes en 2014), la priorité gouvernementale est de territorialiser les politiques de droit commun dans le champ de l’emploi afin que les résidents des quartiers prioritaires, notamment les jeunes, puissent bénéficier des mesures d’accompagnement nécessaires. Ainsi la mise en œuvre des orientations se traduit par le renforcement des partenariats entre le ministère de la ville, de la jeunesse et des sports, le ministère de l’emploi et le service public de l’emploi, ainsi qu’avec les différents acteurs locaux intervenant dans ce domaine, en mobilisant des crédits d’intervention qui contribuent au financement d’actions dans le champ de l’emploi et de l’insertion dans les quartiers.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 117 -->
 
 Cet engagement du gouvernement en faveur de l’emploi dans les quartiers prioritaires a été réaffirmé à plusieurs reprises, notamment lors des comités interministériels pour l’égalité et la citoyenneté (CIEC) du 6 mars et 26 octobre 2015, et du 13 avril 2016 qui ont rappelé la nécessité de faciliter l’accès des résidents des quartiers aux différents dispositifs de droit commun et ont prévu la création de nouvelles mesures fortes et innovantes, telles que le CIE-Starter, le dispositif « réussite apprentissage » ou encore le dispositif « déclic pour l’action ».
 
@@ -3419,7 +3306,6 @@ Ces crédits sont dédiés au financement du volet « emploi et développement �
 - le soutien au parrainage : en complément de l’accompagnement par le service public de l’emploi et par les professionnels de l’insertion, il s’agit de faciliter l’accès et le maintien dans l’emploi de demandeurs d’emploi rencontrant des difficultés d’insertion professionnelle, au travers d’un accompagnement individuel et dans la durée réalisé de façon bénévole par des professionnels en postes ou retraités de différents secteurs d’activités (chef d’entreprises, artisans, professions libérales, agents de la fonction publique…). Actuellement, cette mesure est financée par l’État (programmes 102 et 147) qui soutient les opérateurs en charge du parrainage à hauteur de 305 € maximum par filleul. Ce dispositif atteint des taux de sorties positives vers l’emploi, pouvant atteindre 70% pour certains publics. Fort de ce constat, le gouvernement a souhaité lancer un plan de développement du parrainage lors du CIEC du 6 mars 2015 avec l’objectif de doubler le nombre de bénéficiaires. Dans ce cadre, les ministères de l’emploi et de la ville ont diffusé aux services une instruction conjointe le 8 mars 2016 visant à améliorer le pilotage régional du dispositif et renforcer le ciblage en direction de ces jeunes quartiers afin qu’ils représentent une part croissante des bénéficiaires. Les jeunes diplômés (Bac+3 et au-delà) des quartiers prioritaires sont particulièrement concernés par ce dispositif qui peut notamment être mobilisé dans le cadre de la mesure en leur faveur prévue lors du CIEC du 13 avril 2016.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Dans le champ du développement économique, les actions du ministère de la ville seront poursuivies et renforcées dans les domaines suivants :
 
@@ -3434,7 +3320,6 @@ Les écoles de la deuxième chance (E2C) sont des structures partenariales de st
 Géré au niveau régional, le financement de l’État est conditionné, d’une part, à un engagement de la part du porteur du projet d’entrer dans une démarche d’évaluation conduite dans le cadre de la labellisation en lien avec le réseau des
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 119 -->
 
 E2C et, d’autre part, à un objectif chiffré de recrutement des publics issus des quartiers prioritaires. Le réseau compte désormais 44 écoles sur 110 sites déployés sur 51 départements de métropole et 4 en outre-mer. 14 575 jeunes dont 32 % issus des quartiers prioritaires y ont été accueillis en 2015. Le taux de sortie en formation qualifiante ou en emploi est de 56 % (59 % en métropole). Le soutien au développement de ce dispositif est renforcé en 2017 pour atteindre 4 M€ contre 3,5 M€ en 2016.
 
@@ -3456,7 +3341,6 @@ Ces actions permettent également d’accompagner les sites en sortie de rénova
 - d’autre part, pour renforcer l’articulation entre les dimensions liées à la rénovation urbaine et les autres dimensions de la politique de la ville (développement social, emploi et développement économique, éducation, sécurité, etc.). Au-delà de cet appui au cadre de vie au sens large, les priorités d’intervention pour 2016 qui découlent notamment des CIEC des 6 mars et 26 octobre 2015 visent à Lutter contre les discriminations dans l’accès au logement, en favorisant l’égalité de traitement dans l’accès au logement et dans les mutations résidentielles, via une meilleure articulation des politiques locales d’attributions des logements sociaux avec les contrats de ville et l’harmonisation et le suivi des politiques de mixité sociale et Accompagner le relogement en mobilisant des acteurs de l’intervention sociale dans la conduite des relogements au sein d’un dispositif local, en réalisant des d’enquêtes de satisfaction auprès des ménages relogés.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### 3.2. Le volet « transport et mobilité » : 2,3 M€
 
@@ -3481,7 +3365,6 @@ Il est également possible de financer le recours à une ingénierie apportant u
 Instauré par la loi de programmation du 18 janvier 2005 pour la cohésion sociale, le programme de réussite éducative repose sur l’approche globale des difficultés rencontrées par les enfants repérés dans le cadre scolaire par une équipe pluridisciplinaire de soutien. La construction de parcours individualisés d’accompagnement social et éducatif pour les enfants (2 à 16 ans), avec leur famille, vise à surmonter ou atténuer les obstacles sociaux, familiaux, psychologiques ou sanitaires qui s’opposent à la réussite scolaire et éducative des jeunes concernés. Ce programme favorise un partenariat étroit entres les acteurs locaux (collectivités territoriales, association, centres de santé, centres médico-psychologiques…) et le ministère de l’éducation nationale, dans le cadre d’une approche plus territorialisée. Là où il existe, il doit constituer un axe fort des nouveaux contrats de ville. Le territoire national compte plus de 510 programmes de réussite éducative (PRE) actifs sur l’ensemble du territoire et ce sont donc plus de 600 communes et  1500 quartiers  qui sont directement concernés par un projet de réussite éducative. Les PRE mobilisent au total près de 5 000 professionnels aux statuts divers pour mettre en œuvre le dispositif. Depuis le début de la mise en œuvre du PRE, ce sont près de 1 200 000 situations d’enfants en difficulté qui ont bénéficié d’une intervention de la réussite éducative dont, pour 2015/2016, près de 92 000  enfants. Pour cette période, 80 % d’enfants ont bénéficié d’un parcours individualisé, soit 73 500 parmi les bénéficiaires. De plus, les comités interministériels à l’égalité et la citoyenneté ont décidé d’intensifier l’accompagnement individuel des collégiens des établissements inscrits dans le réseau REP + du ministère de l’éducation nationale, de nouveaux programmes doivent être mis en place sur les territoires prioritaires de la politique de la ville où les établissements scolaires du premier et second degré ne bénéficient pas à ce stade de ce programme (soit 20 sites concernés).
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 121 -->
 
 La dotation prévue pour 2017 doit ainsi permettre le financement des projets initiés dans les quartiers entrés dans la nouvelle géographie prioritaire et ceux concernés par le réseau REP + afin d’y créer de nouvelles actions. Concernant les territoires de veille, il est décidé de maintenir un financement de manière transitoire et dégressive jusqu’en 2017. Cette période transitoire permettra aux porteurs de projets de mieux mobiliser les crédits de droit commun ou de rechercher de nouveaux cofinancements afin de ne pas compromettre la pérennisation du dispositif.
 
@@ -3506,7 +3389,6 @@ Les adultes-relais interviennent en complément des actions traditionnelles, not
 Afin de renforcer la logique d’insertion professionnelle, des financements sont accordés pour permettre un accompagnement professionnel des adultes relais, géré au niveau régional. Il favorise la formation aux métiers de la médiation et facilite la mobilité en fin de contrat. La mise en place de ce plan a déjà produit des effets positifs puisqu’une large partie du retard de formation des adultes-relais a été désormais rattrapée. L’enveloppe est reconduite en 2017 au niveau de celle de 2016.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ACTION N° 02 11,7 %
 
@@ -3548,7 +3430,6 @@ DÉPENSES D’INTERVENTION
 Le dispositif refondu des ZFU-territoires entrepreneurs entré en vigueur à compter du 1 erjanvier 2015 constitue un régime distinct de celui antérieur des ZFU. Cette exonération d’impôt sur les bénéfices  s’appuie sur une stratégie globale de développement économique des quartiers prioritaires inscrite dans un contrat de ville ou au bénéfice de leurs habitants. Dans cette logique, les exonérations d’impôt sur les bénéfices sont ouvertes pour les entrepreneurs qui se créent ou qui s’implantent dans ces zones pendant toute la durée des contrats de ville, soit jusqu’au 31 décembre
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 123 -->
 
 \2020. Toutefois, à compter du 1er janvier 2016, le bénéfice de ces exonérations pour les entreprises s’implantant en ZFU -territoires entrepreneurs est subordonné à la signature des contrats de ville.
 
@@ -3586,7 +3467,6 @@ L’action 3 regroupe certains crédits de fonctionnement spécifiques à la pol
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -3609,7 +3489,6 @@ DÉPENSES D’INTERVENTION
 Ces crédits concourent à l’animation des acteurs de la politique de la ville à hauteur de 4,2 M€ en AE=CP. Les 21 centres de ressources de la politique de la ville contribuent à la mise en œuvre de la politique de la ville dans le cadre des missions pour lesquelles ils sont subventionnés par l’État et les collectivités locales. Il s’agit principalement de l’animation technique des réseaux d’acteurs professionnels, de la montée en compétence des acteurs locaux, et de la capitalisation et la diffusion de leur expertise territoriale. Ils s’adressent à tous les acteurs de la politique de la ville : chefs de projet, délégués du préfet, agents des services déconcentrés de l’État et des collectivités locales, agents d’organismes publics, élus locaux et responsables associatifs. Ils participent à l’animation de la politique de la ville dans les régions, pour accompagner la mise en œuvre des contrats urbains de cohésion sociale. Le cadre de référence diffusé en 2011, fixant les relations entre l'État et les centres de ressources, a fait l’objet d’une actualisation en 2015.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Politique de la ville Programme n° 147 125 -->
 
 ### ACTION N° 04
 
@@ -3630,7 +3509,6 @@ Ces crédits concourent à l’animation des acteurs de la politique de la ville
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2017 -->
 
 ## OPÉRATEURS
 
@@ -3662,7 +3540,6 @@ Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour 
 (1)  La réalisation 2015 reprend la présentation du RAP 2015. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Politique de la ville Programme n° 147 127 -->
 
 <!-- tableau id=p127-t150 pages=127 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -3683,7 +3560,6 @@ Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour 
 Rappel du schéma d’emplois 2017 en ETP -2
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2017 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3692,7 +3568,6 @@ Rappel du schéma d’emplois 2017 en ETP -2
 L'Agence nationale pour la rénovation urbaine (ANRU) est un établissement public à caractère industriel et commercial (EPIC) créé par l’article 10 de la loi n°2003-710 du 1er août 2003 d'orientation et de programmation pour la ville et la rénovation urbaine pour financer et conduire le programme national de rénovation urbaine (PNRU), dont le cadre est fixé par cette même loi. Elle apporte ainsi son soutien aux collectivités, aux établissements publics et organismes privés ou publics conduisant des opérations de restructuration urbaine, répondant aux objectifs de mixité sociale et de développement durable, tant en matière de construction ou réhabilitation de logements sociaux que d’aménagement des quartiers prioritaires de la politique de la ville. Les statuts de l’agence sont fixés par le décret n°2004-123 du 9 février 2004 modifié relatif à l'Agence nationale pour la rénovation urbaine. Le programme national de rénovation urbaine (PNRU) Les territoires visés par le PNRU sont les quartiers classés en zones urbaines sensibles (ZUS) et, à titre exceptionnel et après avis conforme du maire ou du président de l’EPCI concerné et accord du ministre chargé de la ville et du ministre chargé du logement, ceux présentant des caractéristiques économiques et sociales comparables. Le programme national de rénovation urbaine porte sur 399 projets globaux qui ont été approuvés par l’agence et dont les conventions ont été signées. Ces projets concernent 490 zones urbaines sensibles (ZUS) ou zones définies au titre de l’article 6 de la loi du 1er août 2003, 4 millions d’habitants et un montant estimé d’investissement de 45 milliards d’euros. Ils sont financés par une participation de l’ANRU d’environ 12 milliards d’euros. Ces projets portent en premier lieu sur les logements sociaux : reconstitution (141 000 logements), réhabilitation (331 000),  et démolition (148 000). Ils ont également pour objet la résidentialisation de 354 000 logements, le financement d’aménagements, d’équipements, de requalification d’habitat privé dégradé en quartiers anciens, de changement d’usage, ainsi que de l’ingénierie des projets. La date limite des engagements du PNRU a été portée à fin 2015 par la loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine. La participation financière de l’ANRU prend en compte l’ambition du projet pour la rénovation urbaine du quartier, appréciée au regard du diagnostic et de la stratégie d’action présentés par le porteur de projet. Le montant de cette aide est aussi conditionné par l’effort de la collectivité locale et des autres partenaires financiers, et modulé en fonction de la situation financière de ceux-ci. Les règles appliquées par l’ANRU pour déterminer le montant de sa participation au financement des projets sont précisées dans son règlement général approuvé par arrêté du ministre en charge de la Ville. L’ANRU mutualise, pour le financement du PNRU, les contributions financières de l’État, de l’Union des entreprises et des salariés pour le logement (UESL) – Action Logement, de la Caisse de dépôts et consignations (CDC) et de la Caisse de garantie du logement locatif social (CGLLS). L’essentiel de ses ressources est versé par l’UESL (Action logement, ex « 1% logement ») et provient de la participation des employeurs à l’effort de construction (PEEC). Le nouveau programme national de renouvellement urbain (NPNRU): La loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine, dans son article 3, crée « le nouveau programme national de renouvellement urbain » (NPNRU). Ce nouveau programme s'inscrit pleinement dans la réforme de la politique de la ville mise en place par la loi. A ce titre, les nouveaux projets de renouvellement urbain, qui concerneront exclusivement les futurs quartiers prioritaires de la politique de la ville, s'inscriront dans le cadre fixé par les contrats de ville 2014-2020, et s'articuleront avec leurs autres objectifs.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Politique de la ville Programme n° 147 129 -->
 
 Les moyens affectés au nouveau programme s’élèvent à 5 milliards d’euros d’équivalent subvention, répartis comme suit :
 
@@ -3713,7 +3588,6 @@ Urbact est un programme de coopération qui permet aux villes européennes d’�
 L’ANRU gère pour le compte du ministère chargé de la ville le programme concernant la rénovation de sept collèges dégradés.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2017 -->
 
 #### Organisation
 
@@ -3755,7 +3629,6 @@ Les crédits prévus à hauteur de 880 K€ en LFI 2016 correspondaient à la de
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Politique de la ville Programme n° 147 131 -->
 
 <!-- tableau id=p131-t130 pages=131 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3811,7 +3684,6 @@ Ses dépenses prévisionnelles s’établissent à 951 M€ en crédits de paiem
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p132-t148 pages=132 -->
 - **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
@@ -3862,7 +3734,6 @@ Ses dépenses prévisionnelles s’établissent à 951 M€ en crédits de paiem
 Le programme d’investissements d’avenir n°1 : La loi de finances rectificative n° 2010-237 du 9 mars 2010 a défini les programmes des investissements d’avenir et les conditions de leur gestion. 500 M€ ont été réservés pour le programme « Internats d’excellence et égalité des chances », dont la mise en œuvre a été confiée à l’ANRU. 352 M€ sont consacrés aux opérations de création, extension et revitalisation des internats d’excellence et 100 M€ sont mobilisés pour le développement de la culture scientifique et technique. La convention organisant les relations entre l’État et l’ANRU a été signée le 20 octobre 2010. Elle définit les modalités de gouvernance du dispositif et concerne les deux actions prévues au programme. Un budget annexe a été créé au sein de l’ANRU afin d’assurer l’étanchéité entre les procédures liées aux investissements d’avenir et celles qui relèvent des autres missions de l’ANRU.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2017 OPÉRATEURS Politique de la ville Programme n° 147 133 -->
 
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2014 (PIA II)
 
@@ -3890,7 +3761,6 @@ Le programme d’investissement d’avenir n°2 : La loi de finances n° 2013-12
 - dotée de 250 millions d'euros de fonds propres sont consacrés à l'axe 2 « Diversification des fonctions dans les quartiers prioritaires de la politique de la ville ». Ce programme s’inscrit dans le prolongement des ambitions de la politique de la ville, présentées lors du comité interministériel des villes du 19 février 2013 et traduites dans la loi de programmation pour la ville et la cohésion urbaine. Les priorités de l’action « Ville durable et solidaire, excellence environnementale du renouvellement urbain » s’inscrivent dans les perspectives ouvertes par le NPNRU, la redéfinition de la géographie prioritaire et les contrats de ville de nouvelle génération 2014-2020. L’ambition de cette action est de viser la très haute performance et l’innovation environnementale pour le renouvellement urbain. Pour y répondre, elle contribuera au financement de 20 projets qui ont été sélectionnés fin 2015 dans le cadre d'un appel à manifestation d'intérêt et qui ont fait l'objet d'un conventionnement au cours du premier semestre 2016.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2017 -->
 
 Ces projets devront permettre :
 

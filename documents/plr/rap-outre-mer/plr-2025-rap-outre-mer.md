@@ -124,7 +124,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Outre-mer
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -145,7 +144,6 @@ Les ressources mobilisées ont permis de poursuivre et d’amplifier les actions
 - L’insertion professionnelle des jeunes. En 2025, l’État a poursuivi son engagement relatif à l’insertion professionnelle des jeunes à travers plusieurs dispositifs comme le service militaire adapté (SMA) ou les actions portées par l’agence de l’outre-mer pour la mobilité (LADOM). Les moyens du SMA, dispositif militaire d’insertion socioprofessionnelle destiné aux jeunes volontaires les plus éloignés de l’emploi au sein des outre-mer français, se sont élevés à 316 M€, dont deux tiers correspondant à la masse salariale. Les crédits d’aide à la continuité territoriale gérés par LADOM sont en augmentation par rapport à 2024, ce qui reflète la montée en charge des dispositifs adoptés lors du comité interministériel de l’outre-mer (CIOM) du 18 juillet 2023.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 - L’accompagnement et la gestion de crises majeures. Le budget 2025 a été mobilisé pour faire face aux conséquences de différentes crises dans les territoires ultramarins :
 
@@ -190,7 +188,6 @@ Période de référence : les données prises en compte pour le calcul de cet in
 Si l’indicateur est > 0 : le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année est supérieur au taux de croissance global de l’emploi salarié outre-mer ou au taux de croissance de l’emploi salarié des entreprises analogues de métropole.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -218,7 +215,6 @@ La Guyane seule affiche une croissance de 2,1 points de ses effectifs, émargean
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 Commentaires techniques
 
@@ -258,7 +254,6 @@ Les jeunes femmes ont un taux d’insertion inférieur à celui des jeunes homme
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -295,12 +290,10 @@ En 2025, le ratio du nombre de demandeurs en attente d’un logement pour un log
 Cette hausse du ratio est commune à tous les départements, sans pour autant être homogène. La Guadeloupe et la Réunion sont ceux qui connaissent la plus forte augmentation de ce ratio (respectivement +1,07 et +0,77). La hausse est plus modérée en Martinique (+0,19) et en Guyane (+0,12). La Martinique reste le département où la pression est la plus forte (8,12 demandeurs pour un logement attribué). Suivent la Réunion avec un ratio de 7,74, la Guyane avec 6,61, et la Guadeloupe avec 6,52 demandeurs pour un logement attribué.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 Mayotte n’a pas pu être intégrée aux sous-indicateurs lors du démarrage de leur utilisation en raison de son adhésion trop récente au SNE. Cependant, le ratio de satisfaction de la demande est dorénavant disponible, et s’établit à 19,7 en 2025.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -335,7 +328,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -373,7 +365,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -423,7 +414,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 138 : Emploi outre-mer
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -448,7 +438,6 @@ L’amélioration de la qualification professionnelle des actifs ultramarins rep
 - de l’agence de l’outre-mer pour la mobilité (LADOM), qui, par le biais du passeport mobilité formation professionnelle (PMFP) permet à des jeunes ultramarins d’accéder à une offre de formation diversifiée et en adéquation avec leur projet professionnel, en dépit de l’éloignement géographique, pour améliorer leur employabilité. Ce dispositif a bénéficié, en 2025, d’un soutien budgétaire de 7,5 M€ en AE et 5 M€ en CP. Le programme 138 a aussi permis de soutenir le GIP Formation cadres d’avenir en Nouvelle-Calédonie (5 M€), qui vise à favoriser la formation des cadres nécessaires au développement économique et social du territoire. 0,2 M€ ont été versés à l’Institut de formation aux carrières administratives, sanitaires et sociales (IFCASS), chargé spécifiquement de conduire des actions de formation des jeunes ultramarins.
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 - du dispositif expérimental « cadres d’avenir » dont le périmètre d’expérimentation a été étendu en 2024 à Saint-Pierre-et-Miquelon et à la Guyane et qui permet à des jeunes de se voir accompagner financièrement durant leurs études en mobilité en échange d’un engagement à revenir travailler dans leur territoire d’origine.
 
@@ -469,7 +458,6 @@ Au final, l’année 2025 s’est traduite par une consommation de 99 % des AE e
 ##### INDICATEUR 2.2 : Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -510,7 +498,6 @@ Si l’indicateur est > 0 : le taux de croissance de l’emploi salarié dans le
 Les données sur l’évolution du taux de croissance de l’emploi salarié témoignent du contexte économique et social global en outre-mer. Le soutien aux entreprises, par le biais des exonérations de cotisations sociales patronales, influe sur ce contexte, sans constituer le facteur unique agissant sur la croissance ou l’emploi. Son impact diffus ne peut se mesurer aisément, ce qui conduit à privilégier une analyse tendancielle et comparative entre les secteurs exonérés et avec ceux de la France hexagonale après révision des données sur la base de la nomenclature statistique des activités économiques dans l’Union européenne (NACE 2008).
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 Les effectifs des entreprises des DROM hors Mayotte ont continué de progresser : 409 180 salariés en 2025 contre 408 304 en 2024. Ce taux de croissance (0,21 %), s’il est relativement faible, reste toutefois supérieur à celui constaté dans la France hexagonale, en repli (-0,02 %), mais est toutefois moindre que celui constaté l’année précédente (1,14 %). On observe cependant une nette divergence : les entreprises bénéficiant d’exonérations ont vu leurs effectifs reculer de 1,3 %, tandis que celles qui n’en bénéficient pas ont enregistré une hausse de 2 % en 2025.
 
@@ -536,7 +523,6 @@ En Martinique, le recul est généralisé à l’ensemble des secteurs (à l’e
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -563,7 +549,6 @@ Il conviendra cependant de prendre en compte la dégradation économique d’ens
 Les jeunes femmes ont un taux d’insertion inférieur à celui des jeunes hommes. Cette situation s’explique historiquement par des facteurs socio-culturels (maternités précoces plus fréquentes en outre-mer, et particulièrement parmi le public cible du SMA). La baisse du taux d’insertion des jeunes femmes en 2024, qui n’a pas été rattrapé en 2025, s’explique notamment par la situation de la Nouvelle-Calédonie. En effet, le RSMA-NC est historiquement le régiment présentant le plus fort taux de féminisation du SMA (plus de 46 %). Les difficultés importantes en termes d’insertion en 2024 et 2025 sur ce territoire ont donc eu des répercussions plus significatives sur le taux d’insertion des jeunes femmes que sur le taux d’insertion global (même si ce dernier a également été minoré par la situation calédonienne). Pour 2026, les cibles ont été modifiées en conférence de performance. Cette évolution a été souhaitée pour maintenir un très haut niveau tout en limitant les effets pervers qui pourraient être liés à la politique du chiffre, décorrélée des réalités socio-économiques ultramarines.
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 #### INDICATEUR
 
@@ -603,7 +588,6 @@ Après avoir connu une forte progression en 2022, à la suite de la sortie de cr
 Il est rappelé qu’en déclinaison de l’accord-cadre national LADOM / France Travail, la prescription des formations pour les demandeurs d’emploi ultramarins relève désormais de France Travail – l’action de LADOM étant recentrée depuis 2024 sur l’accompagnement des mobilités ainsi prescrites.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -650,7 +634,6 @@ Il est rappelé qu’en déclinaison de l’accord-cadre national LADOM / France
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -717,7 +700,6 @@ Il est rappelé qu’en déclinaison de l’accord-cadre national LADOM / France
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p026-t467 pages=26 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -749,7 +731,6 @@ Il est rappelé qu’en déclinaison de l’accord-cadre national LADOM / France
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 <!-- tableau id=p027-t311 pages=27 -->
 - **Titre** : ARRETES DE RATTACHEMENT DE FDC
@@ -782,7 +763,6 @@ Il est rappelé qu’en déclinaison de l’accord-cadre national LADOM / France
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p028-t164 pages=28 -->
 - **Titre** : DECRETS D'ANNULATION DE FDC OU DE ADP
@@ -821,7 +801,6 @@ Il est rappelé qu’en déclinaison de l’accord-cadre national LADOM / France
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -852,7 +831,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### Non-applicabilité provisoire de la TVA en Guyane et à Mayotte (710105)
 
@@ -875,7 +853,6 @@ Les produits concernés par ces exonérations sont les matériels d’équipemen
 Dans un objectif de soutien économique à des entreprises implantées dans certaines zones de natures très diverses, le code général des impôts (CGI) a instauré depuis 1996 plusieurs dispositifs d’allègements fiscaux consistant essentiellement en des exonérations d’impôt sur les bénéfices de ces entreprises ou d’abattements sur les bénéfices que ces dernières peuvent réaliser.
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 L’article 4 de la loi n° 2009-594 du 27 mai 2009 pour le développement économique des outre-mer a instauré un mécanisme d’abattement sur les bénéfices, codifié à l’article 44 quaterdecies du CGI et octroyé aux petites et moyennes entreprises établies dans les DROM.
 
@@ -888,7 +865,6 @@ Le champ d’application de la mesure et les taux majorés ont été renforcés 
 Le dispositif s’accompagne d’un volet en matière de fiscalité directe locale détaillé au programme 123, les entreprises éligibles bénéficiant également d’abattements en matière de cotisation foncière des entreprises (CFE), de cotisation sur la valeur ajoutée des entreprises (CVAE) et de taxe foncière sur les propriétés bâties (TFPB).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -933,7 +909,6 @@ Amendement Sénat n° II-1219 adopté le 30 novembre 2024 : minoration de 0,93 M
 Amendement Sénat n° II-1976 adopté le 14 janvier 2025 : majoration de 180 M€ en AE et en CP, afin de rehausser les crédits des compensations prévisionnelles des exonérations de cotisations sociales patronales spécifiques aux outre-mer, au regard de la dernière prévision de l’Agence centrale des organismes de sécurité sociale (Acoss) intervenue postérieurement au dépôt du projet de loi de finances.
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 Amendement Sénat n° II-1977 adopté le 14 janvier 2025 : majoration de 10 M€ en AE et 9 M€ en CP, en vue de rehausser les crédits dédiés aux prêts de développement outre-mer (PDOM).
 
@@ -974,7 +949,6 @@ Les rattachements au titre de l’exercice se sont élevés à 54,95 M€ en AE=
 - Fonds de concours n° 1-3-00874 : il s’agit à titre principal de cofinancements des collectivités territoriales où sont implantés les RSMA, à hauteur de 0,17 M€ ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 - Attribution de produits n° 2-3-00617 : il s’agit de recettes provenant de prestations diverses effectuées par le service militaire adapté dans le cadre de sa mission outre-mer, à hauteur de 0,42 M€ (en incluant le décret d’annulation n° 2026-19 du 20 janvier 2026) ;
 
@@ -1034,7 +1008,6 @@ La réserve de précaution était de 107,06 M€ en AE et 105,76 M€ en CP sur 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
@@ -1070,7 +1043,6 @@ La rémunération du personnel du SMA est assurée par plusieurs systèmes d’i
 - le personnel civil en PSOP est traité au moyen du SI ALLIANCE, le personnel civil de la Nouvelle-Calédonie via le SI TIARHE et celui de Polynésie française avec le SI METROPOL ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 - le personnel militaire et les volontaires techniciens sont rémunérés selon les régimes respectifs de la solde mensuelle et de la solde des volontaires, à partir du SI SOURCE SOLDE (successeur du SI LOUVOIS depuis avril 2020) ;
 
@@ -1101,7 +1073,6 @@ Pour rappel, les cadres militaires, le personnel civil ainsi que les volontaires
 Enfin, compte tenu de la spécificité des volontaires stagiaires, qui constituent les bénéficiaires de la politique publique portée par le SMA et qui suivent des formations professionnelles de moyenne ou longue durée, il a été décidé de ne plus suivre cette population dans le schéma d’emplois depuis 2023 : ils ne sont désormais décomptés qu’en ETPT et ne figurent pas dans le tableau des entrées-sorties.
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -1149,7 +1120,6 @@ Le plafond d’emplois du programme 138 correspond uniquement à celui du SMA. L
 Pas d’apprenti sur les années scolaires 2024-2025 et 2025-2026.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p038-t189 pages=38 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -1201,7 +1171,6 @@ L’effectif gérant est stable par rapport à l’exercice précédent.
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 L’exécution budgétaire 2025 présente une sous-consommation de 5 % par rapport à la LFI 2025. Les explications de cette sous-consommation sont multiples :
 
@@ -1245,7 +1214,6 @@ L’exécution budgétaire 2025 présente une sous-consommation de 5 % par rappo
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 La consommation du T2 HCAS a très peu augmenté entre 2024 et 2025 (+0,31 %), en particulier en raison de la forte réduction du plafond d’emplois opérée en LFI 2025.
 
@@ -1272,7 +1240,6 @@ Compte tenu de la faiblesse du flux d’entrées et de sorties du personnel civi
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 Ces coûts moyens ont été déterminés à partir des restitutions de solde et de l’exécution 2025 par compte PCE constatées dans CHORUS. Ils correspondent, pour chaque catégorie d’emplois, au coût moyen annuel hors CAS Pensions et hors prestations sociales.
 
@@ -1305,7 +1272,6 @@ Les mesures catégorielles se sont élevées à 1,58 M€, pour une prévision i
 Le programme 138 ne supporte pas l’action sociale du SMA. Celle-ci est portée par le programme 212 « Soutien à la politique de défense » de la mission « Défense ».
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1333,7 +1299,6 @@ Le programme 138 ne supporte pas l’action sociale du SMA. Celle-ci est portée
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 <!-- tableau id=p043-t171 pages=43 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1367,14 +1332,12 @@ Le programme 138 ne supporte pas l’action sociale du SMA. Celle-ci est portée
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 L’essentiel des dépenses du programme 138 s’exécutent l’année de leur engagement. Par exception, quelques dispositifs ont vocation à s’exécuter sur plusieurs exercices, et ont ainsi généré des restes à payer qui s’élèvent à 98,25 M€ au 31 décembre 2025 (+3,65 M€ depuis le 31 décembre 2024).
 
 Il s’agit principalement des dépenses du service militaire adapté (61,85 M€), des dépenses liées à la formation en mobilité, à l’insertion et à la qualification professionnelle (22,67 M€) ainsi que celles liées aux dispositifs de soutien aux entreprises et aux économies locales (12,77 M€).
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 ### Justification par action
 
@@ -1406,7 +1369,6 @@ Il s’agit principalement des dépenses du service militaire adapté (61,85 M�
 Le dispositif des exonérations de cotisations de sécurité sociale spécifique aux outre-mer, tel qu’il résulte des dispositions des articles L. 752-3-1, L. 752-3-2 et L. 752-3-3 du code de la sécurité sociale en ce qui concerne les entreprises implantées outre-mer, et des articles L. 756-4 et L. 756-5 de ce même code pour les travailleurs indépendants ultramarins, s’inscrit dans le cadre des politiques publiques menées par l’État en vue de réduire les handicaps structurels des départements, régions et collectivités d’outre-mer. Ces dispositifs constituent le principal axe financier d’intervention en matière de soutien à l’emploi dès lors qu’ils permettent la réduction du coût du travail et permettent ainsi de lutter activement contre le chômage. Ces exonérations sont compensées par l’État, conformément aux dispositions de l’article L. 131-7 du code de la sécurité sociale, à partir des crédits inscrits au programme 138 « Emploi outre-mer » de la mission « Outre-mer ». Avec 1 800 897 311 € de crédits consommés, soit 98,8 % de la part allouée en loi de finances à la compensation des exonérations de cotisations, la mission a financé l’intégralité des besoins exprimés en 2025, au titre de l’année courante, par l’ensemble des organismes de sécurité sociale.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t155 pages=46 -->
 - **Titre** : Le financement de la compensation des exonérations de cotisations s’est décliné comme suit :
@@ -1459,7 +1421,6 @@ Ainsi, les prévisions des organismes de sécurité sociale pour 2025 ont été 
 Source Urssaf Caisse nationale (ex-ACOSS) & CPS
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t167 pages=47 -->
 - **Titre** : ACTION 02 – Aide à l'insertion et à la qualification professionnelle
@@ -1502,7 +1463,6 @@ Le taux de consommation pour le fonctionnement du SMA correspond à 96 % en AE e
 Une partie importante des crédits de fonctionnement vient du rattachement de fonds de concours (près de 40 %). L’intégralité des crédits de fonctionnement prévus en loi de finances a été consommée. Ces dépenses ont permis de financer la formation professionnelle de 5731 bénéficiaires et le fonctionnement courant de huit formations administratives.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Les dépenses liées à la formation professionnelle : 56,28 M€ en AE et 55,36 M€ en CP, soit 72 % des dépenses de fonctionnement
 
@@ -1537,7 +1497,6 @@ Elles comprennent :
 - les locations immobilières : 14,83 M€ en AE et 14,79 M€ en CP Cette dépense a permis de financer 955 baux destinés à l’hébergement des agents civils et militaires d’encadrement. La tendance légèrement haussière de la dépense est liée à l’augmentation du nombre de baux contractés du fait de situations familiales différentes des encadrants ainsi qu’à la revalorisation annuelle des loyers et d’une forte tension sur le marché de la location dans les outre-mer notamment en Polynésie et en Guyane.
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 - les changements de résidence et frais de déplacements : 7,36 M€ en AE et 7,39 M€ en CP
 
@@ -1580,7 +1539,6 @@ Depuis le premier schéma directeur immobilier (SDI) du SMA validé en 2019, pou
 Ces projets complexes dans leur définition et dans le montage des marchés de travaux, ont nécessité des études de faisabilité et des diagnostics préliminaires pour leur mise en programmation. Rentrant maintenant dans les phases de conception, les calendriers et coûts de ces opérations sont donc encore susceptibles d’évoluer pour se fiabiliser ensuite à l’issue de ces études.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Les dépenses d’infrastructure : 27,11 M€ AE et 28,37 M€ CP, soit 76 % des dépenses d’investissement
 
@@ -1607,7 +1565,6 @@ Par ailleurs, sept véhicules polyvalents d’intervention ont également été 
 Le passeport pour la mobilité de la formation professionnelle (PMFP) s’adresse aux demandeurs d’emploi résidant outre-mer, souhaitant réaliser une formation en mobilité en raison de l’indisponibilité de la formation visée dans leur territoire de résidence. Il se caractérise par une prise en charge, sous conditions de ressources, des dépenses liées à la mobilité (frais pédagogiques, d’installation et de mobilité et frais de transport). Ce dispositif est géré par LADOM dans les DROM et par le représentant local de l’État dans les collectivités.
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 Quatre mesures sont prévues au PMFP :
 
@@ -1651,7 +1608,6 @@ En 2025, 1 594 nouvelles mesures ont été bénéficiaires d’au moins une aide
 Ce dispositif ainsi que celui des jeunes stagiaires du développement (JSD) font actuellement l’objet d’une évaluation par la direction générale des outre-mer (DGOM), qui doit permettre de mieux appréhender ces dispositifs pilotés localement, à en connaître les effets concrets sur l’emploi et à proposer le cas échéant une évolution de leur cadre juridique.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 - En Nouvelle-Calédonie : 0,60 M€ en AE et en CP
 
@@ -1682,7 +1638,6 @@ Les actions financées sont les suivantes :
 - Insertion emploi COM – CDEV – Bourses des îles Loyautés en Nouvelle-Calédonie : 0,84 M€ en AE et en CP Cette ligne dotée à hauteur de 838 k€ en AE=CP correspond à l’opération de fonctionnement F14-PIL « Mise en place de bourses pour études supérieures », mise en œuvre dans le cadre de la contractualisation 2024-2027. Elle vise à favoriser et accompagner la poursuite d’études pour la jeunesse loyaltienne.
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 ##### Dispositifs locaux de formation à destination des futurs cadres (6,54 M€ en AE et 6,43 M€ en CP)
 
@@ -1717,7 +1672,6 @@ Ce dispositif vise à promouvoir la formation de cadres intermédiaires et supé
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 Le programme prévoit un accompagnement psychopédagogique et un soutien financier à la mobilité dont la durée est limitée à cinq années. En contrepartie, les étudiants s’engagent à retourner dans leur collectivité d’origine à l’issue de leurs études afin d’y exercer une activité professionnelle pendant une certaine durée.
 
@@ -1750,7 +1704,6 @@ Pour 2025, le montant total du financement s’est élevé à 0,24 M€ en CP.
 La DGOM subventionne depuis 2024 et jusqu’en 2026, deux cursus : un diplôme universitaire « Ingénierie des projets européens dans les outre-mer » à l’Université de la Réunion et un master « management, parcours ingénierie, gouvernance et pilotage de grands projets » à l’Université des Antilles.
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 Pour la première promotion du diplôme universitaire 2024-2025 de l’Université de la Réunion, le taux de réussite est de 77 %. A noter que sur les 10 étudiants inscrits, 3 ont obtenu un poste en lien avec la gestion des fonds européens à la sortie.
 
@@ -1777,7 +1730,6 @@ Enfin, le plafond d’emplois de LADOM a été réduit, passant de 140 ETP en 20
 Le groupement d’intérêt public « Institut de formation aux carrières administratives, sanitaires et sociales » (IFCASS) prépare un public de jeunes ultramarins à divers concours administratifs, prioritairement orientés vers les métiers de la santé et de l’accompagnement social. Dans ce cadre, il a pour objet d’assurer en priorité la formation de jeunes originaires d’outre-mer résidant dans leur département ou territoire d’origine. En 2025, l’IFCASS a bénéficié d’une subvention de 0,22 M€, afin de lui permettre d’œuvrer pour l’insertion des jeunes ultramarins vers l’emploi ainsi qu’en matière d’accueil et d’hébergement de ces jeunes au sein de l’établissement. Ce montant, nettement inférieur au montant prévu en LFI (1,5 M€), a été ajusté en cours de gestion pour se rapprocher du besoin réel de l’opérateur, au regard du niveau de sa trésorerie. Sur l’année universitaire 2024-2025, 188 stagiaires ultramarins sont entrés en formation au sein de l’IFCASS.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Accompagnement, évaluations et dialogue social (0,40 M€ en AE et 0,41 M€ en CP)
 
@@ -1811,7 +1763,6 @@ Enfin, le ministère soutient le programme outre-mer de l’Institut des hautes 
 L’intégralité des crédits ouverts en loi de finances a été consommée et des crédits complémentaires ont été octroyés par redéploiement au sein du programme pour assurer notamment des dépenses inhérentes aux déplacements successifs de délégations ministérielles en Nouvelle-Calédonie, dans un contexte de sortie de crise.
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -1847,7 +1798,6 @@ Dans une logique de mutualisation, les dépenses d’infrastructures, certaines 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t170 pages=58 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1872,7 +1822,6 @@ La légère sous-consommation de cette action par rapport à la LFI s’explique
 Au 31 décembre 2025, les crédits consommés apparaissent supérieurs aux montants votés en LFI en AE (4,37 M€) et en CP (2,38 M€). En effet, si en raison de sa longueur (2 ans et demi en moyenne) et de sa complexité, le dispositif est difficile à appréhender pour les entreprises, une meilleure dynamique est observée grâce à une appropriation de cet outil par les acteurs économiques locaux et des approches plus opérationnelles mises en place par certains territoires.
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 Le tableau ci-dessous présente les montants versés au titre de l’aide au fret par territoire et le nombre d’entreprises subventionnées :
 
@@ -1891,7 +1840,6 @@ Le soutien accordé leur permet de disposer d’études de marché, mais aussi d
 Des actions sont par ailleurs menées afin de soutenir les collectivités ultramarines dans leurs stratégies d’attractivité des investissements directs à l’étranger, via des forums, une veille d’appels d’offres internationaux, la réalisation d’études, de kits de promotion, de campagnes de communication, ou encore l’organisation de rendez-vous avec des investisseurs.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 Le versement des CP correspond à 85 % des AE engagées, augmentés du solde sur la convention 2024 de 0,2 M€
 
@@ -1916,7 +1864,6 @@ Dans le détail, les bénéficiaires du PDOM travaillent dans le commerce (27,5 
 Une nouvelle convention quinquennale est en préparation pour entrée en vigueur en 2026.
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 ##### Soutien au micro-crédit outre-mer et à l’économie sociale et solidaire (ESS) (4,21 M€ en AE et 4,42 M€ en CP)
 
@@ -1941,7 +1888,6 @@ Le réseau associatif Initiative Outre-mer (IOM) entretient un partenariat avec 
 Depuis 2021, plus de 3400 prêts ont été engagés pour un volume de 40 M€ et 6400 emplois ont été créés ou maintenus. Sur l’exercice 2024 (derniers éléments de bilan à date), 534 entreprises ont reçu un financement engagé soit un montant total de plus de 9 M€ de prêts et 1243 emplois ont été créés. Dans le détail, la majorité des projets se situent à la Réunion (196), puis en Guadeloupe (139) et en Martinique (71). Par ailleurs, en réponse aux différentes crises qui ont touché récemment les territoires ultramarins notamment à Mayotte et en Nouvelle-Calédonie (cf infra « INC »), des aides exceptionnelles ont été attribuées.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 0,85 M€ ont permis d’alimenter un fonds de prêts d’urgence au bénéfice des entreprises mahoraises et permettre à IOM d’accorder des prêts d’honneur à des entreprises connaissant des difficultés de trésorerie, dans le contexte de sortie de la crise du début d’année 2025 et après le passage du cyclone CHIDO.
 
@@ -1976,7 +1922,6 @@ Les crédits alloués ont permis de financer divers événements mettant en lumi
 [^1]: [1] Évaluation de l’action ultramarine de l’Adie publiée en septembre 2024.
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2027,7 +1972,6 @@ Les crédits alloués ont permis de financer divers événements mettant en lumi
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p064-t168 pages=64 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -2039,7 +1983,6 @@ Les crédits alloués ont permis de financer divers événements mettant en lumi
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 ## Opérateurs
 
@@ -2068,7 +2011,6 @@ Par ailleurs, un plan de transformation a été lancé visant à renforcer l’e
 LADOM a engagé une réflexion approfondie sur l’adaptation de son organisation, tant sur le plan de sa structuration administrative que de son implantation territoriale. Un important travail de rationalisation des implantations a été réalisé afin de renforcer l’efficience et l’efficacité de l’action de l’Agence.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 L’arrêté de restructuration de LADOM a été signé le 14 mai 2025. La mise en œuvre opérationnelle de la réorganisation se poursuivra jusqu’en décembre 2026, mais a d’ores et déjà conduit à plusieurs évolutions d’effectifs, avec 12 départs enregistrés dans le cadre de la réorganisation, auxquels devraient s’ajouter d’autres mouvements à venir au fur et à mesure de l’avancement du projet.
 
@@ -2093,7 +2035,6 @@ Un premier accord-cadre entre LADOM et Pôle Emploi a été signé le 14 septemb
 - LADOM, sur l’accompagnement des formations professionnelles en mobilité au travers du dispositif « passeport pour la mobilité de la formation professionnelle (PMFP) ». Depuis 2024, LADOM cofinance certaines aides individuelles de formation (AIF) de France Travail dans le cadre de la mesure « Mobilité Formation Emploi (MFE) » du PMFP. Ces cofinancements peuvent atteindre 40 % du montant total de l’AIF. Les AE 2025 sont de 0,80 M€ et les CP 2025 sont de 0,26 M€.
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 <!-- tableau id=p067-t191 pages=67 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2116,7 +2057,6 @@ Intervention : l’Agence a reçu 5,46 M€ dans le cadre du programme 138 – E
 Investissement : depuis 2021, l’Agence ne perçoit pas de subvention d’investissement. SCSP : la subvention pour charge de service public (SCSP) couvre 59 % des frais de structure (fonctionnement, investissement et personnel) de l’opérateur. En effet, les dépenses de structure sont de 17 M€ alors que la subvention pour charge de service public s’élève à 10,05 M€.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -2162,7 +2102,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 <!-- tableau id=p069-t151 pages=69 -->
 - **Titre** : TRESORERIE
@@ -2216,7 +2155,6 @@ Au 31 décembre 2025, le solde de trésorerie est de 11,00 M€, en conformité 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p070-t151 pages=70 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -2278,7 +2216,6 @@ Au 31 décembre 2025, le solde de trésorerie est de 11,00 M€, en conformité 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 <!-- tableau id=p071-t151 pages=71 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -2303,7 +2240,6 @@ Au 31 décembre 2025, le solde de trésorerie est de 11,00 M€, en conformité 
 # PROGRAMME 123 : Conditions de vie outre-mer
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2326,7 +2262,6 @@ Les territoires ultra-marins ont été touchés par différentes crises nécessi
 La problématique de l’accès à l’eau reste essentielle sur les territoires ultra-marins en particulier pour Mayotte et la Guadeloupe. Le ministère des outre-mer a poursuivi son engagement sur ces deux territoires à travers une nouvelle aide exceptionnelle de 18 M€ contractualisée pour un an au syndicat mixte de gestion de l’eau et de l’assainissement de Guadeloupe (SMGEAG) et une nouvelle subvention de 2,8 M€ au syndicat de gestion des eaux de Mayotte (LEMA) en parallèle des financements d’infrastructures relatives à l’eau potable et à l’assainissement du plan Eau Mayotte 2024-2027.
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 L’effort du programme 123 à destination des collectivités locales est resté particulièrement important à travers des dotations spécifiques. Au total, celles-ci ont bénéficié de 139 M€ au titre de subventions d’équilibre et de 74 M€ au titre des fonds de reconstruction. Par ailleurs, le dispositif des contrats de redressement outre-mer (COROM) a porté sur 11 communes, dont deux nouvelles entrantes ayant signé en 2025 (Saint-Pierre en Martinique et Ouangani à Mayotte), permettant à ces communes dont la situation financière est en tension de bénéficier du soutien de l’État de façon contractualisée. Enfin, l’État accompagne les collectivités territoriales dans l’accès au financement bancaire à travers les prêts bonifiés de l’agence française de développement (AFD) et du soutien opérationnel avec des prestations d’ingénieries. L’année 2025 se caractérise par une consommation de 91 % des AE et de plus de 99 % des CP ouverts en lois de finances (hors fonds de concours et reports d’AENE).
 
@@ -2341,7 +2276,6 @@ L’effort du programme 123 à destination des collectivités locales est resté
 ##### INDICATEUR 2.1 : Taux de réalisation des projets d'investissement du programme 123
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2385,7 +2319,6 @@ N2 = Nombre de relogements de demandeurs au cours de l’année n (hors mutation
 L’objectif n° 1 « mieux répondre au besoin de logement social » permet de mesurer la demande et la tension sur le parc social ultramarin, ainsi que l’efficacité des réponses apportées via l’indicateur n° 1.1 « fluidité du parc de logements sociaux ».
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 Ce dernier mesure l’efficacité socio-économique de la politique de logement des populations ultramarines les plus modestes et la qualité de service rendu aux administrés. Il se décompose en deux sous-indicateurs.
 
@@ -2415,7 +2348,6 @@ Mayotte n’a pas pu être intégrée aux sous-indicateurs lors du démarrage de
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -2456,7 +2388,6 @@ N2 = nombre de projets prévu sur les CCT
 S’agissant du taux d’avancement des projets financés par le fonds exceptionnel d’investissement (FEI), l’indicateur évolue à la baisse par rapport à 2024 (46 % contre 59 % en 2024) et est inférieur à la cible 2025. Concernant les contrats de convergence et de transformation de la génération 2024-2027, sur les 324 projets initialement prévus, 120 ont fait l’objet d’un début d’exécution en 2024 ou en 2025, soit un taux de 37 %, supérieur à la cible prévue.
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2519,7 +2450,6 @@ S’agissant du taux d’avancement des projets financés par le fonds exception
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -2574,7 +2504,6 @@ S’agissant du taux d’avancement des projets financés par le fonds exception
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 <!-- tableau id=p081-t430 pages=81 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -2602,7 +2531,6 @@ S’agissant du taux d’avancement des projets financés par le fonds exception
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t157 pages=82 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2646,7 +2574,6 @@ S’agissant du taux d’avancement des projets financés par le fonds exception
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 <!-- tableau id=p083-t136 pages=83 -->
 - **Titre** : ARRETES DE REPORT DE FDC
@@ -2694,7 +2621,6 @@ S’agissant du taux d’avancement des projets financés par le fonds exception
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -2741,7 +2667,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p086-t479 pages=86-87 -->
 - **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
@@ -2758,7 +2683,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 <!-- tableau id=p087-t249 pages=87 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
@@ -2781,7 +2705,6 @@ Les trois départements et régions d’outre-mer où la taxe sur la valeur ajou
 En outre, ces départements sont marqués par un taux de chômage significativement plus élevé qu’en hexagone, ce qui induit un niveau de vie et un pouvoir d’achat réduits pour leur population. La combinaison de ces divers facteurs a amené le législateur à instaurer des taux de TVA plus faibles que sur le territoire hexagonal (le taux normal est actuellement fixé à 8,5 % par rapport au taux de 20 % existant en hexagone – soit une différence de 11,5 points – tandis que le taux réduit général dans les DROM est de 2,1 % en lieu et place des taux de 10 % et 5,5 % sur le territoire hexagonal).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 Ces taux réduits permettent de compenser les handicaps structurels que ces trois départements connaissent. Ils permettent aux entreprises de proposer leurs biens et leurs services à un prix global moins élevé du fait du différentiel de taux existant, d’une part, et ils préservent le pouvoir d’achat des populations ultramarines, d’autre part.
 
@@ -2802,7 +2725,6 @@ C’est dans ce cadre que le régime d’aide fiscale à l’investissement prod
 Après avoir créé des mécanismes d’exonération d’impôt sur les sociétés pour les entreprises établies dans les départements d’outre-mer, le législateur avait instauré un régime de déduction fiscale (codifiée en 1980 à l’article 238 bis HA du code général des impôts - CGI - puis transférée sous l’article 217 undecies) permettant aux entreprises de déduire du montant de leurs bénéfices une fraction du montant des investissements effectués dans les départements d’outre-mer (cette déduction était également applicable aux investissements effectués dans les collectivités d’outre-mer et est codifiée à l’article 217 duodecies du CGI). Parallèlement, une réduction d’impôt sur le revenu des personnes physiques au titre des investissements productifs réalisés dans les départements, collectivités d’outre-mer et en Nouvelle-Calédonie a été instaurée dans le cadre de la loi de finances pour l’année 2001 (régime dit de « défiscalisation »), ce dispositif pouvant s’accompagner d’un mécanisme de rétrocession d’une partie de l’avantage fiscal octroyé à l’investisseur. Les montages financiers effectués dans le cadre de ce dispositif sont traditionnellement réalisés par l’intermédiaire de « cabinets de montage en défiscalisation ». Ce régime a fait l’objet de plusieurs réformes successives.
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 Le législateur a instauré, dans le cadre de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014, un crédit d’impôt sur les bénéfices, qui bénéficie directement aux entreprises qui réalisent des investissements productifs neufs dans les départements d’outre-mer (le régime de défiscalisation restant seul applicable dans les collectivités d’outre-mer et en Nouvelle-Calédonie).
 
@@ -2825,7 +2747,6 @@ Il contribue à assurer davantage d’équité en réduisant les inégalités de
 Dans une optique de soutien au secteur du logement ultramarin dans son ensemble, le législateur avait instauré une réduction d’impôt sur le revenu au titre des opérations d’acquisition ou de construction de biens neufs destinés à l’affectation à la résidence principale. Ce dispositif est sorti de vigueur le 31 décembre 2017.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 Toutefois, au regard de la vétusté de certains biens immobiliers dans les départements d’outre-mer et des forts risques sismiques et cycloniques pouvant exister sur ces territoires, la réduction d’impôt demeure octroyée au titre de certaines opérations de réhabilitation et de confortement parasismique et para-cyclonique de logements privés anciens.
 
@@ -2844,7 +2765,6 @@ Enfin, le dispositif de réduction d’impôt prévu à l’article 244 quater Y
 L’ensemble de ces outils constitue un important levier pour le financement des opérations portant notamment sur le logement social en outre-mer et ont permis la réalisation d’importants programmes de construction (à titre d’exemple, le soutien financier de l’État au secteur immobilier par l’attribution d’aides notamment fiscales a permis de financer la construction et la réhabilitation de près de 40 000 logements sociaux sur les cinq dernières années, soit une moyenne de 8 000 logements par an).
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 ###### FIP DROM/COM (110260)
 
@@ -2863,7 +2783,6 @@ Le département de Mayotte se caractérise par une situation cadastrale dégrad�
 Dans ce cadre, plusieurs dispositifs destinés à faciliter la régularisation des situations de propriété ont été instaurés dans le cadre de la loi n° 2017-1775 du 28 décembre 2017 de finances rectificative pour 2017 et sont actuellement en vigueur à Mayotte. D’une part, la première transmission à titre gratuit portant sur un bien immobilier situé dans le département et postérieure à la reconstitution des titres de propriété afférents à ce bien immobilier bénéficie d’une exonération si le titre de propriété fait l’objet d’une reconstitution avant le 31 décembre 2025. Ce dispositif est détaillé dans les documents budgétaires sous le numéro 520128. D’autre part, jusqu’au 31 décembre 2025, les occupants irréguliers de biens immobiliers situés à Mayotte bénéficient d’une exonération de droits d’enregistrement ou de taxe de publicité foncière au titre des cessions effectuées par une personne publique ainsi que des actes de notoriété et des décisions judiciaires constatant la prescription acquisitive. A noter que ce dispositif, figurant dans les documents budgétaires sous le numéro 540102 a été déclassé au titre du PLF 2024 et n’est désormais plus considéré comme une dépense fiscale.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 Enfin, l’article 27 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023 a eu pour objet d’exonérer de frais d’inscription au livre foncier du département de Mayotte les actes de notoriété pris dans le cadre du dispositif exceptionnel et temporaire de résorption du désordre foncier dans l’archipel prévu par la loi n° 2017-256 du 28 février 2017 de programmation relative à l’égalité réelle outre-mer et portant autres dispositions en matière sociale et économique.
 
@@ -2882,7 +2801,6 @@ Le régime des zones franches d’activité nouvelle génération (ZFANG) dont l
 Ces divers dispositifs sont destinés à ne pas faire peser une charge trop importante sur l’outil de production ultramarin.
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 ## Justification au premier euro
 
@@ -2933,7 +2851,6 @@ Les amendements suivants ont modifié les crédits du programme 123 en 2025 :
 Amendement Sénat n° II-1978 adopté le 14 janvier 2025 : majoration de 77 M€ en AE et de 30 M€ en CP, afin de permettre à l’État de tenir ses engagements sur les contrats de convergence et de transformation (CCT) et les contrats de développement (CDEV) signés en 2024.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 Amendement Sénat n° II-1979 adopté le 14 janvier 2025 : majoration de 21 M€ en AE et de 2 M€ en CP, afin de rehausser les crédits dédiés aux bonifications de prêts au secteur public local de l’Agence française de développement (AFD).
 
@@ -2958,7 +2875,6 @@ Amendement Sénat n° II-1428 adopté le 2 décembre 2024 : majoration de 3 M �
 Amendement Sénat n° II-1676 adopté le 3 décembre 2024 : minoration de 8 M€ en AE et en CP des crédits destinés au Fonds exceptionnel d’investissement (FEI). Amendement Sénat n° II-1730 adopté le 4 décembre 2024 : majoration de 2,5 M€ en CP, en vue d’ajuster les crédits dédiés à la dotation spéciale de construction et d’équipement des établissements scolaires à Mayotte.
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 Amendement Sénat n° II-1974 adopté le 14 janvier 2025 : majoration de 100 M€ en AE et 35 M€ en CP, afin de renforcer les crédits d’intervention de l’État en faveur de Mayotte suite au passage du cyclone Chido, notamment pour couvrir des premiers besoins de financement de reconstructions des bâtiments et infrastructures publiques.
 
@@ -3000,7 +2916,6 @@ Amendement Sénat n° II-1982 adopté le 14 janvier 2025 : majoration de 21,7 M�
 Les décrets de transfert intervenus au cours de l’exercice ont minoré les crédits du programme de 20,71 M€ en AE et de 1,12 M€ en CP. Par ailleurs, la loi n° 2025-1173 de finances de fin de gestion pour 2025 du 8 décembre 2025 a annulé 31,24 M€ de crédits en AE et a ouvert 45,26 M€ de crédits en CP.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p096-t155 pages=96 -->
 - **Titre** : Le tableau ci-après détaille et précise les motifs de ces mouvements :
@@ -3038,7 +2953,6 @@ Les rattachements au titre de l’exercice se sont élevés à 27,75 M€ en AE=
 - Fonds de concours n° 1-2-00724 : il s’agit d’actions exceptionnelles en faveur du développement économique et social des outre-mer. Plus précisément, les ouvertures de crédits sur ce fonds en 2025 correspondent aux redevances payées par les marins-pêcheurs, notamment des Seychelles, qui mouillent dans les eaux territoriales françaises au large de Mayotte et des TAAF, et ce à hauteur de 0,64 M€.
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 <!-- tableau id=p097-t177 pages=97 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -3127,10 +3041,8 @@ Les crédits dégelés ont été utilisés pour :
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
 ### Dépenses pluriannuelles
 
@@ -3177,7 +3089,6 @@ Les crédits dégelés ont été utilisés pour :
 *Les montants inscrits pour la Nouvelle-Calédonie intègrent le volet fonctionnement du CDEV.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p100-t171 pages=100 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3211,7 +3122,6 @@ Les crédits dégelés ont été utilisés pour :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 Sur le programme 123, les restes à payer ont augmenté de 318,49 M€ entre le 31 décembre 2024 et le 31 décembre 2025. Le reste à payer au 31 décembre 2024 a toutefois été résorbé de 515,35 M€ au cours de la gestion 2025.
 
@@ -3226,7 +3136,6 @@ Au total, sur l’ensemble de l’année 2025, les différentes opérations de f
 Ces efforts ont également entraîné une baisse des restes à payer sur les engagements anciens, réalisés de 2011 à 2020, qui représentent 15 % du montant total des restes à payer au 31/12/2025 (26 % au 31/12/2024).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -3261,7 +3170,6 @@ Après neutralisation des retraits d’engagements des années antérieures, et 
 Il s’agit d’une aide pour l’accession à la propriété pouvant être versée aux ménages modestes pour financer l’acquisition de logements évolutifs sociaux (LES), dont les aménagements intérieurs et la finition seront à réaliser par l’accédant. Le nombre de logements construits grâce à cette aide demeure limité, ce qui s’inscrit dans la tendance constatée les années précédentes. Ainsi, 40 logements ont été financés en 2025, contre 53 logements en 2024. L’activité « accession » connaît des niveaux de financements modestes depuis l’année 2018 et la suppression de l’allocation logement accession. Le rétablissement d’une « aide à l’accession sociale et à la sortie de l’insalubrité spécifique à l’outre-mer » opéré en loi de finances pour 2020 et financée via le Fonds national d’aide au logement n’a pas permis de réelle reprise de l’activité. L’essentiel de cette activité a été porté par des projets d’accession sociale en diffus à la Réunion (30 logements).
 
 <!-- p. 103 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 103 -->
 
 Des réflexions sont actuellement menées afin d’identifier les freins à la mobilisation de l’aide au « logement évolutif social » et les pistes de sa meilleure articulation avec les autres dispositifs d’accession sociale à la propriété (tel que le prêt social location accession – PSLA, ou encore le bail réel solidaire – BRS).
 
@@ -3306,7 +3214,6 @@ Les 2 638 logements sociaux financés en 2025 se décomposent comme suit :
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Budget général / Budget annexe -->
 
 Sur l’ensemble des départements concernés, le nombre de logements sociaux, très sociaux, très sociaux adaptés et les logements-foyers financés en 2025 est en nette baisse par rapport à 2024 (de -10 %). Dans le détail, cette baisse est très marquée en Guadeloupe (-52 %), et est plus légère en Martinique (-15 %), en Guyane (-15 %) et à la Réunion (-10 %). Mayotte fait figure d’exception avec une hausse de 76 % de logements sociaux financés, traduction concrète des actions déployées par l’État pour appuyer le territoire dans sa reconstruction post-Chido. La baisse globale du nombre de logements financés (-10 %) est proportionnellement plus forte que la baisse des autorisations d’engagement consommées (-8 %), car les surcoûts liés aux contraintes des différents territoires poursuivent leur dynamique haussière (coûts liés au transport, normes parasismiques et paracycloniques, nombre plus important d’intermédiaires dans la chaîne de production et de livraison des matériaux de construction, nombre réduit d’acteurs du BTP sur les territoires).
 
@@ -3329,7 +3236,6 @@ Cette hausse s’explique notamment par la reconduite de partenariats clés dans
 Dans les territoires, ces crédits ont pu être mobilisés pour soutenir les collectivités dans différents projets, notamment dans l’élaboration ou la révision des Programmes locaux d’habitat (PLH) et des Plans intercommunaux de lutte contre l’habitat indigne (PILHI), le lancement d’études pour améliorer la connaissance (observatoire foncier, formation des métiers de la filière BTP, besoin en logement des jeunes, etc.) ou encore sur l’adaptation des règles techniques de construction ou la connaissance des filières de déchets de déconstruction.
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
 ##### Résorption de l’habitat insalubre (RHI) et travaux d’office (23,65 M€ en AE et 12,99 M€ en CP)
 
@@ -3348,7 +3254,6 @@ En 2025, l’effort de l’État en matière d’aménagement urbain dans les DR
 À Mayotte, 16,55 M€ ont été engagés en 2025, un chiffre en baisse par rapport à 2024 (25,14 M€) suite au passage du cyclone Chido mais deux fois plus élevé que celui de 2023 (6,1 M€). Dans ce département, les crédits en matière d’aménagement urbain sont essentiellement à destination de l’établissement public foncier et d’aménagement de Mayotte (EPRDM – précédemment EFPAM jusqu’en août 2025).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p106-t167 pages=106 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Aménagement du territoire
@@ -3389,7 +3294,6 @@ Après neutralisation des retraits d’engagements des années antérieures, et 
 Au titre des contrats de convergence et de transformation (CCT), pour la période 2019-2023, 0,1 M€ en AE et 16,07 M€ en CP ont été consommés.
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 Au titre des contrats de convergence et de transformation (CCT), pour la période 2024-2027, 79,71 M€ en AE et 25,09 M€ en CP ont été consommés. Les crédits du CDT de Polynésie française et du CDEV de Nouvelle Calédonie sont exposés dans les points II et III.
 
@@ -3446,7 +3350,6 @@ Sept opérations de la génération 2024-2027 engagées en 2025 dont : Dans le c
 - Les travaux de l’ISDND de Dzoumogné - création d’alvéoles au casier 1 et d’un bassin de lixiviats (1,98 M€)
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### CCT de Saint-Pierre-et-Miquelon : AE = 1,66 M€ CP = 0,59 M€
 
@@ -3501,7 +3404,6 @@ Contrat État / Province Nord 2024-2027 Les principales opérations de la géné
 - Rénovation de la Mairie (1,43 M€)
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 109 -->
 
 ###### Contrat État / Province Sud 2024-2027
 
@@ -3568,7 +3470,6 @@ Les principales opérations de la génération 2024 - 2027 engagées en 2025 son
 - Réhabilitation du complexe sportif de Fautaua – JP 2027 (4,76 M€)
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 - Construction et aménagement d’une piste d’athlétisme à Hitia’a – JP 2027 (3,08 M€)
 
@@ -3627,7 +3528,6 @@ Le total des paiements s’élève à 8,37 M€ et 10 dossiers ont pu être sold
 - Tour d’arbitrage surf à Teahupoo - JO 2024.
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 2 opérations ont été abandonnées :
 
@@ -3686,7 +3586,6 @@ Le total des paiements s’élève 1,7 M€.
 Il reste 2 opérations qui doivent s’achever dans le courant de l’exercice 2026.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### b) Volet Communes
 
@@ -3729,7 +3628,6 @@ En 2025, 0,25 M€ en AE et 0,15 M€ en CP ont été consommés pour le concour
 - Mise en place du marché de formation à destination des autorités de gestion ultra-marines : les premières sessions ont débuté en septembre 2025. Au total, de septembre à décembre 2025, ce sont 14 sessions de formations qui ont été dispensées et ont eu lieu majoritairement en présentiel. Établis sur la base des questionnaires d’évaluations renseignés par les stagiaires ainsi que des évaluations à chaud réalisées à l’issue des formations, les bilans des formations mettent en évidence une satisfaction générale de l’offre de formation.
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 - Achat d’indices maritimes pour alléger la charge administrative de gestion de l’aide au fret
 
@@ -3762,7 +3660,6 @@ Comme les années précédentes, la préfecture de Guyane a consommé 223 k€ e
 La DGOM a poursuivi son activité d’évaluation des politiques publiques et d’analyse prospective afin d’assurer l’adaptation des politiques publiques aux enjeux ultramarins. En 2025, les efforts se sont concentrés sur l’évaluation des actions d’aide à l’insertion à la qualification professionnelle dans le Pacifique, en s’intéressant aux dispositifs des chantiers de développement local et des jeunes stagiaires du développement, ainsi qu’au programme « Cadres avenir » en Nouvelle-Calédonie. Une étude des effets de l’appui à l’ingénierie apporté aux collectivités territoriales à également été menée par l’évaluation du fonds outre-mer mis en œuvre par l’agence française de développement. En parallèle, les préfectures d’outre-mer ont conduit des études relatives aux problématiques de leur territoire. Une partie des crédits ont été utilisés pour soutenir le développement de la statistique en outre-mer, via un partenariat avec l’INSEE.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Actions dans le domaine de l’environnement (5,13 M€ en AE et 4,82 M€ en CP)
 
@@ -3808,7 +3705,6 @@ Les dépenses en faveur des observatoires des prix, des marges et des revenus (O
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
 TOTAL 202 997 343 102
 
@@ -3861,7 +3757,6 @@ Province Sud 2024-2027 Les principales opérations de la génération 2024 - 202
 ##### Plan séisme Antilles (PSA) (1,42 M€ en AE et 0,51 M€ en CP)
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLRG – RAP – Budget général / Budget annexe -->
 
 Le Plan Séismes Antilles (PSA) contribue aux politiques de prévention du risque sismique aux Antilles (classement en zone de sismicité 5, dite « forte »). Adopté en 2007 par le gouvernement, prévu pour une période de 30 ans, le PSA vise à améliorer la sécurité de la population à travers le confortement ou la construction aux normes parasismiques de bâtiments publics (établissements scolaires, hospitaliers, bâtiments de gestion de crise…) et privés (logements sociaux notamment) en Martinique, Guadeloupe et à Saint-Martin et Saint-Barthélémy. Le troisième volet du PSA (PSA3) a été arrêté pour la période 2021-2027 et la contribution financière du MOM au titre de l’action 2 du P123 finance exclusivement les mesures de construction ou renforcement parasismique d’établissements scolaires. Par exemple, la Martinique a engagé 0,2 M€ sur deux opérations de confortement parasismique d’établissements scolaires.
 
@@ -3892,7 +3787,6 @@ Dans le cadre du SIA 2025, le ministère a participé au financement d’un « V
 - Climadiag agriculture (0,09 M€ en AE) En 2025, le ministère des Outre-mer finance le déploiement de l’outil Climadiag agriculture dans les départements et régions d’outre-mer. L’outil, déjà disponible dans l’hexagone et en Corse, permet de calculer localement des indicateurs agro-climatiques construits selon la trajectoire de réchauffement de référence pour l’adaptation au changement climatique (TRACC).
 
 <!-- p. 117 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 117 -->
 
 - Structuration de la filière rhum en Polynésie française (0,03 M€ en AE et 0,02 M€ en CP)
 
@@ -3931,7 +3825,6 @@ En Guadeloupe deux opérations ont été financées à hauteur de 0,71 M€ en A
 - L’opération « construction de génie civil souterrain pour la résilience des réseaux filaires THD sur Saint-Martin ». A Saint-Pierre-et-Miquelon 0,65 M€ en AE et 0,77 M€ en CP ont été consommés portant notamment sur :
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLRG – RAP – Budget général / Budget annexe -->
 
 - les frais de contentieux contre la société Charrier pour les travaux de construction du quai en eau profonde ;
 
@@ -3966,7 +3859,6 @@ En Guyane, 0,18 M€ de CP ont été consommés, pour régler notamment le solde
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 119 -->
 
 Après neutralisation des retraits d’engagements des années antérieures, et correction des erreurs d’imputation relevées sur le programme, les crédits exécutés en 2025 au titre de cette action s’élèvent à 76 792 846 € en AE et 76 590 816 € en CP.
 
@@ -4008,7 +3900,6 @@ Les dépenses globales prises en charge par LADOM sur l’exercice 2025 atteigne
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLRG – RAP – Budget général / Budget annexe -->
 
 *NB : Tableau présentant uniquement les mesures de continuité territoriale
 
@@ -4060,7 +3951,6 @@ Avec 22 M€ de dépenses, le coût de ce dispositif est en hausse de +3,4 M€ 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 121 -->
 
 <!-- tableau id=p121-t128 pages=121 -->
 | PASSEPORT MOBILITE ÉTUDES 2025 - Bénéficiaires | TOTAL |
@@ -4104,7 +3994,6 @@ Le dispositif « Cadres d’avenir » est un programme d’accompagnement d’é
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLRG – RAP – Budget général / Budget annexe -->
 
 MARTINIQUE 8 10 18
 
@@ -4129,7 +4018,6 @@ Comme les années précédentes, une subvention de 2,6 M€ (en AE=CP) a été o
 Par ailleurs, 3,06 M€ ont été consommés en AE et 2,99 M€ en CP au titre de l’aide à la continuité territoriale, ce qui représente 3 156 aides émises. Enfin, aux îles Wallis et Futuna, le total des dépenses s’est élevé à 1,68 M€ en AE et 1,66 M€ en CP pour 1 086 bénéficiaires.
 
 <!-- p. 123 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 123 -->
 
 ##### DESENCLAVEMENT – DESSERTES (10,66 M€ EN AE ET 10,63 M€ EN CP)
 
@@ -4152,7 +4040,6 @@ Le FEBECS bénéficie à des associations (fédérations sportives, associations
 Le tableau ci-après détaille les consommations budgétaires par territoire et par bénéficiaire concerné :
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p124-t413 pages=124 -->
 - **Titre** : ACTION 04 – Sanitaire, social, culture, jeunesse et sports
@@ -4181,7 +4068,6 @@ Le tableau ci-après détaille les consommations budgétaires par territoire et 
 Après neutralisation des retraits d’engagements des années antérieures, et correction des erreurs d’imputation relevées sur le programme, les crédits exécutés en 2025 au titre de cette action s’élèvent à 22 269 806 € en AE et 19 441 454 € en CP.
 
 <!-- p. 125 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 125 -->
 
 ##### AIDES SOCIALES (2,12 M€ EN AE ET EN CP)
 
@@ -4208,7 +4094,6 @@ Dans le domaine sanitaire (1,66 M€ en AE et 1,77 M€ en CP) Le ministère des
 - La santé sexuelle : actions de prévention contre les infections sexuellement transmissibles (IST) et d’accompagnement des familles, notamment en Guyane. L’infection par le VIH est encore très active dans les départements des Antilles et en Guyane et doit être combattue en poursuivant les actions d’information, de sensibilisation et de promotion de la santé sexuelle ; le MOM contribue également aux actions du Mouvement français pour le Planning Familial dans les DROM ;
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLRG – RAP – Budget général / Budget annexe -->
 
 - La lutte contre les conduites addictives et la participation financière aux études menées par l’Observatoire français des drogues et des tendances addictives (OFDT) ;
 
@@ -4253,7 +4138,6 @@ Pour l’accompagner dans la réalisation de cet ouvrage, qui sera implanté dan
 Une convention de mandat de maîtrise d’ouvrage relative aux études et au travaux a été signée le 19 juin 2025 entre le ministère des Outre-Mer et l’Oppic permettant de notifier le contrat de maîtrise d’œuvre, de conduire les études de conception, d’engager la consultation des entreprises de travaux et de faire réaliser les travaux en vue de la création du Mémorial. Dans ce cadre, 4,95 M€ ont été engagés et 2,55 M€ ont été versés à l’Oppic.
 
 <!-- p. 127 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 127 -->
 
 - Fonds d’aide aux échanges artistiques et culturels pour l’outre-mer (FEAC)
 
@@ -4296,7 +4180,6 @@ Le ministère des outre-mer accorde des subventions pour la réalisation de proj
 Ainsi, en 2025, au niveau central, 5 dossiers ont été financés pour un montant de 0,26 M€ Une partie des financements de l’action 4 du P123 a été accordée après instruction au niveau local dans le cadre de la déconcentration des crédits mise en œuvre en 2025.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2025, le ministère des outre-mer a poursuivi son soutien aux associations qui mènent des actions structurantes, de soutien et de formation des associations locales par le biais de conventions pluriannuelles d’objectifs (CPO) telles que :
 
@@ -4330,7 +4213,6 @@ Le ministère des outre-mer finance un programme de soutien à la production aud
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 129 -->
 
 <!-- tableau id=p129-t157 pages=129 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -4368,7 +4250,6 @@ Cette dotation est versée aux communes sous forme de subventions sur projets in
 S’agissant des crédits de paiements, 3,19 M€ ont été mandatés.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Dotation spéciale d’équipement scolaire en Guyane (15,19 M€ en AE et 10,85 M€ en CP)
 
@@ -4389,7 +4270,6 @@ Cette dotation, prévue au IV de l’article 181 de la loi organique n° 99-209 
 Versée en application de la loi statutaire du 29 juillet 1961, l’enseignement de second degré étant demeurée une compétence de l’État aux Îles Wallis et Futuna, cette dotation est destinée à l’entretien du lycée d’État des Îles Wallis et Futuna. Créé en 1993, son état est aujourd’hui dégradé et l’établissement ne peut plus accueillir dans des conditions de confort et de sécurité les élèves de l’île.
 
 <!-- p. 131 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 131 -->
 
 Dans le cadre des travaux de réhabilitation qui y sont menés, une tranche fonctionnelle (TF) a été mise en place de manière à sécuriser la dotation de 16 M€ accordée en 2021. Sur la TF, le Vice-rectorat a consommé en 2025, 507 488 € en AE et 353 687 € en CP.
 
@@ -4418,7 +4298,6 @@ Au total la consommation s’élève à 76,21 M€ en AE et 20,61 M€ en CP, au
 34 M€ ont été engagés pour des travaux de rénovation d’infrastructures scolaires.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Fonds de reconstruction La Réunion – Cyclone Garance (49,99 M€ en AE et 20,00 M€ en CP)
 
@@ -4447,7 +4326,6 @@ Autre composante de l’aide à la reconversion de l’économie polynésienne, 
 En 2025, Le Haut-commissariat de la République en Polynésie française a apporté une attention soutenue au pilotage de ces projets d’investissements structurants portés par le Pays, notamment en organisant des points de suivi réguliers.
 
 <!-- p. 133 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 133 -->
 
 Les opérations du 3IF ont donné lieu à un décaissement de 31,3 M€.
 
@@ -4476,7 +4354,6 @@ En 2023, deux évaluations, l’une menée par le Sénat, la seconde par une mis
 En 2025, 18 contrats sont en cours (6 en Guadeloupe, 6 en Martinique, 3 en Guyane, 1 à La Réunion et 2 à Mayotte) répartis comme suit en AE et CP, conformément aux décisions du comité de suivi national :
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Versements à divers organismes locaux en Nouvelle-Calédonie (0,12 M€ en AE et en CP)
 
@@ -4495,7 +4372,6 @@ Le fonds de secours intervient :
 \1. Pendant une catastrophe : dans le cadre d’un secours d’urgence, il permet de subvenir aux besoins de première nécessité d’une population sinistrée (alimentation, couvertures, tentes…), de financer l’acquisition de matériels destinés à protéger les bâtiments endommagés (bâches, étais…) ou de traiter les conséquences immédiates et urgentes de la catastrophe (achat de tronçonneuses, d’outillages divers…). 2. Après une catastrophe : il fournit une aide directe aux particuliers et aux entreprises à caractère artisanal ou familial, en situation économique difficile, dont les biens non assurés ont subi d’importants dommages. Les exploitants agricoles ultramarins peuvent également bénéficier du fonds de secours pour les pertes de revenus et de récolte subies par leur exploitation, ainsi que les collectivités territoriales pour les dégâts causés à leurs équipements publics non-assurables (ponts, routes, réseaux d’adduction d’eau potable, réseaux d’assainissement…).
 
 <!-- p. 135 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 135 -->
 
 \3. Le fonds de secours peut également accorder des aides exceptionnelles après des évènements particulièrement dévastateurs comme à la suite du passage des cyclones BELAL et GARANCE à La Réunion ou CHIDO à Mayotte. En 2025 ces aides exceptionnelles ont représenté 27,8 M€ en AE/CP (13,7 M€ pour La Réunion et 14,1 M€ pour Mayotte).
 
@@ -4533,7 +4409,6 @@ Un effort particulier est consacré au renforcement de l’organisation de la r�
 - Saint-Pierre-et-Miquelon : acquisition de divers matériels liée au fonctionnement de la sécurité civile et au financement de formations pour les sapeurs-pompiers de l’archipel (intervention de formateurs externes de SDIS de l’hexagone, du bataillon des marins-pompiers de Marseille) ;
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
 - Wallis-et-Futuna : poursuite du renforcement du dispositif d’alerte tsunami (sirènes d’alarme) et des centres d’accueil et de regroupement des populations de Wallis-et-Futuna ;
 
@@ -4561,7 +4436,6 @@ En 2025, l’opération Harpie a aussi permis la saisie ou la destruction de mat
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 137 -->
 
 <!-- tableau id=p137-t157 pages=137 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -4587,7 +4461,6 @@ En 2025, dans la continuité de 2024, la coopération a principalement porté su
 Les crédits ont ainsi permis de financer des secteurs traditionnels d’intervention (culture, éducation, sport), dans le cadre de projets structurants tels que la participation des jeunes mahorais aux Jeux des jeunes de l’océan Indien (90 000 €) ou des projets plus ponctuels mais essentiels pour la coopération transfrontalière marquée aussi par la COP30, tels qu’« Échos d’Amazonie » réunissant de jeunes musiciens de Guyane et du nord-est du Brésil subventionné à hauteur de 8 000 €. Enfin, ces crédits permettent de financer la participation des territoires à des instances de coopération clés telles que la commission mixte France-Brésil ou encore l’organisation de la Conférence de coopération régionale océan Indien qui s’est tenue en décembre à La Réunion. En revanche, la Conférence de coopération régionale Antilles-Guyane prévue à l’été puis fin 2025 a finalement été reportée en 2026, ce qui explique dans une large mesure la sous-consommation des crédits cette année.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p138-t154 pages=138 -->
 - **Titre** : Le tableau ci-après détaille par territoire les dépenses exécutées au titre de cette action (en €).
@@ -4630,7 +4503,6 @@ Les projets financés par le Fonds exceptionnel d’investissement (FEI) partici
 Les dotations inscrites en AE et en CP en loi de finances initiale ont en partie été redéployées au sein du programme pour cofinancer des projets prioritaires ultramarins.
 
 <!-- p. 139 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 139 -->
 
 Ainsi, le FEI a contribué à des cofinancements du CCT 2024-2027 au titre du Plan eau Mayotte 2024-2027 (3,3 M€) et au titre du volet « sport » (7,4 M€).
 
@@ -4643,12 +4515,10 @@ Sur l’ensemble des outre-mer, 97 opérations (sans les opérations de construc
 Les tableaux suivants détaillent, par thématique et par territoire concerné, les subventions allouées par le ministère au cours de l’exercice 2025 :
 
 <!-- p. 141 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 141 -->
 
 Liste des projets engagés en 2025 par territoire et communes bénéficiaires :
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p142-t616 pages=142 -->
 - **Titre** : ACTION 09 – Appui à l'accès aux financements bancaires
@@ -4660,7 +4530,6 @@ Liste des projets engagés en 2025 par territoire et communes bénéficiaires :
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 143 -->
 
 <!-- tableau id=p143-t157 pages=143 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -4686,7 +4555,6 @@ Dans ses projections actualisées au premier semestre 2025, la SOGEFOM prévoyai
 Au 30 juin 2025, l’encours des engagements valides de la SOGEFOM s’élève à 229 M€ pour 4 149 dossiers, enregistrant une hausse tant en valeur (+20 %) qu’en volume (+16 %) par rapport au 31 décembre 2024. La production enregistrée en Nouvelle-Calédonie au 31/12/2025 devrait être proche de 123 M€, soit plus du double de celle de l’année 2024 (58,9 M€). En Polynésie française, la production attendue devrait atteindre 27 M€ à fin 2025, contre 25,5 M€ au 31/12/2024. Le recours aux nouveaux produits lancés en Nouvelle-Calédonie est particulièrement important au premier semestre 2025, dans un contexte où les entreprises touchées par les émeutes de mai 2024 font face à d’importantes tensions de trésorerie. Ainsi, les sections « Conso Reconstruction TPE/PME » et « PCT Reconstruction TPE/PME » représentent désormais à elles seules 29 % de l’encours total.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLRG – RAP – Budget général / Budget annexe -->
 
 En dehors du produit « Reconstruction » mis en place en Nouvelle-Calédonie, les évolutions les plus notables en valeur par rapport au 31 décembre 2024 sont constatées sur les produits « Économie générale » et « Zones défavorisées », qui portent sur la même typologie de prêts avec garantie. Il s’agit de prêts dédiés à l’investissement des entreprises, et ces deux derniers produits représentent 58 % de l’encours total qui s’élève à 229 M€.
 
@@ -4705,7 +4573,6 @@ Les ressources dégagées par la moindre consommation constatée sur les crédit
 Le FOM est une enveloppe financée à 100 % sur les crédits de l’action 9 du programme 123 et dont la gestion est confiée à l’AFD moyennant des frais de gestion de 7 % des montants alloués. Pour les millésimes 2021, 2022, 2023, 2024 et 2025, les CP du FOM ont été versés par la DGOM sur la base d’appels de fonds de l’AFD visant à couvrir les besoins annuels projetés des bénéficiaires (essentiellement le paiement des bureaux d’études et cabinets de conseil à l’issue des prestations). Ces besoins de versement dépendent de l’avancement de projets qui s’étalent souvent sur plusieurs années pour les cas d’assistances à maîtrise d’ouvrage dans le cadre de projets d’infrastructure. Le ticket moyen des projets autorisés diminue, atteignant 0,25 M€, contre 0,34 M€ en 2024. L’année 2024 avait vu le coût moyen des enveloppes être renchéri par l’autorisation du recrutement de 12 assistants techniques de long terme (1 à 2 ans), appui en moyenne plus coûteux que les AMO (assistances à maîtrise d’ouvrage) et les études. L’écart-type des montants autorisés reste élevé, avec un maximal de 0,95 M€ et un minimal de 0,05 M€.
 
 <!-- p. 145 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 145 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4777,6 +4644,5 @@ Le FOM est une enveloppe financée à 100 % sur les crédits de l’action 9 du 
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet.

@@ -23,7 +23,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: e 17 • Le 100 % santé Le 100 % santé 17 -->
 
 En 2022, l’offre 100 % santé se stabilise pour les trois postes : optique médicale hors lentilles, prothèses auditives et dentaires. Pour les prothèses dentaires, le 100 % santé représente 43 % de la dépense ; après une très forte augmentation en 2021, ces dépenses sont quasiment stables en 2022. Pour les audioprothèses, le 100 % santé représente une part un peu plus basse (24 %) et les dépenses se replient en 2022, après une très forte hausse en 2021. En optique médicale hors lentilles, la part des équipements du 100 % santé, bien qu’en hausse, reste faible en comparaison des équipements à tarif libre. La réforme du 100 % santé s'accompagne d’une baisse prononcée de la part financée par les ménages pour les audioprothèses (36 % pour les audioprothèses en 2022 contre 63 % en 2018, dernière année avant la mise en place progressive de la réforme) et pour les prothèses dentaires (15 % contre 34 %). Ce n'est pas le cas pour le poste d’optique médicale hors lentilles (23 % en 2022 comme en 2018).
 
@@ -72,7 +71,6 @@ fortement en 2021 pour ces trois postes (+60,6 % pour les audioprothèses, +16,2
 <!-- /tableau -->
 
 <!-- p. 2 -->
-<!-- entete-page: 17 Le 100 % santé -->
 
 # La consommation d’audioprothèses diminue un peu en 2022
 
@@ -106,7 +104,6 @@ Après une hausse exceptionnelle en 2021 (+60,6 %), les dépenses d’audioproth
 <!-- /figure -->
 
 <!-- p. 3 -->
-<!-- entete-page: Le 100 % santé 17 -->
 
 <!-- figure id=p003-f01 pages=3 -->
 - **Titre** : Graphique 3 Répartition de la dépense totale des paniers d’audioprothèses par tranche d’âge
@@ -157,7 +154,6 @@ Sur l’ensemble des audioprothèses, le reste à charge des ménages diminue ne
 [^1]: Un reste à charge non nul sur les postes du panier 100 % santé peut provenir des patients ne bénéficiant pas de couverture par un organisme complémentaire et n’étant donc pas intégralement remboursé. Il peut également traduire – dans une moindre mesure – des imprécisions dans les données mobilisées (erreur de classification à un niveau fin, décalages temporels et autres erreurs de mesure), en particulier celles des organismes complémentaires.
 
 <!-- p. 4 -->
-<!-- entete-page: 17 Le 100 % santé -->
 
 <!-- figure id=p004-f01 pages=4 -->
 - **Titre** : Graphique 4 Évolution de la part du reste à charge des ménages dans la consommation d’audioprothèses
@@ -179,7 +175,6 @@ En 2022, la consommation totale de biens d’optique médicale hors lentilles at
 Le recours aux équipements du 100 % santé est un peu plus fréquent pour les verres que pour les montures. Les verres du panier A représentent ainsi 17 % des équipements consommés, contre 15 % pour les montures (graphique 6). Ces parts sont supérieures à celles calculés en pourcentage de la dépense en raison d’une différence de prix de ces équipements. Rapporté au nombre d’équipements, la dépense moyenne pour les équipements du 100 % santé représente environ 30 euros par monture et 60 euros par verre, contre environ 150 euros par monture et 175 euros par verre en moyenne pour les équipements à tarif libre. La consommation de biens d’optique médicale hors lentilles concerne l’ensemble des tranches d’âge (graphique 7). Le panier A 100 % santé est plus fréquemment choisi pour l’équipement des moins de 15 ans : ils représentent 13 % de la dépense d’équipements 100 % santé, contre 7 % de la dépense d’équipements à tarif libre.
 
 <!-- p. 5 -->
-<!-- entete-page: Le 100 % santé 17 -->
 
 <!-- figure id=p005-f01 pages=5 -->
 - **Titre** : Graphique 5 Répartition de la dépense totale d’optique médicale hors lentilles par type de panier
@@ -207,7 +202,6 @@ Le recours aux équipements du 100 % santé est un peu plus fréquent pour les v
 <!-- /figure -->
 
 <!-- p. 6 -->
-<!-- entete-page: 17 Le 100 % santé -->
 
 <!-- figure id=p006-f01 pages=6 -->
 - **Titre** : Graphique 7 Répartition de la dépense totale des paniers d’optique médicale hors lentilles par tranche d’âge
@@ -258,7 +252,6 @@ En revanche, pour les équipements du panier B au tarif libre, les organismes co
 [^1]: Un reste à charge non nul sur les postes du panier 100 % santé peut provenir des patients ne bénéficiant pas de couverture par un organisme complémentaire et n’étant donc pas intégralement remboursés. Il peut également traduire – dans une moindre mesure – des imprécisions dans les données mobilisées (erreur de classification à un niveau fin, décalages temporels et autres erreurs de mesure), en particulier celles des organismes complémentaires.
 
 <!-- p. 7 -->
-<!-- entete-page: Le 100 % santé 17 -->
 
 <!-- figure id=p007-f01 pages=7 -->
 - **Titre** : Graphique 8 Évolution de la part du reste à charge des ménages dans la consommation de biens d’optique médicale hors lentilles
@@ -280,7 +273,6 @@ En 2022, la consommation de prothèses dentaires augmente légèrement (+0,7 %) 
 En nombre de prothèses dentaires consommées, le panier 100 % santé reste majoritaire (57 % des équipements consommés en 2022) [graphique 10]. En 2022, le prix moyen des prothèses des paniers à tarif libre et à tarifs modérés est proche (un peu au-dessus de 450 euros en moyenne par équipement). Les prothèses dentaires du 100 % santé sont nettement moins onéreuses, avec un prix moyen légèrement supérieur à 250 euros. La consommation de prothèses dentaires progresse globalement avec l'âge (graphique 11). Les 60-65 ans représentent ainsi un peu plus de 10 % de la dépense, alors qu’elle est quasi nulle pour les 25-29 ans, et ce profil par âge est proche quel que soit le panier considéré. Une catégorie d’âge se distingue toutefois à cet égard : celle des plus âgés (75 ans ou plus). Ils représentent 24 % de la consommation de prothèses dentaires du panier 100 % santé (21 % pour le panier à tarifs modérés) contre 13 % des prothèses à tarif libre. Ils sont ainsi les premiers bénéficiaires de la réforme du 100 % santé en dentaire.
 
 <!-- p. 8 -->
-<!-- entete-page: 17 Le 100 % santé -->
 
 <!-- figure id=p008-f01 pages=8 -->
 - **Titre** : Graphique 9 Répartition de la dépense totale des prothèses dentaires par type de panier
@@ -333,7 +325,6 @@ En nombre de prothèses dentaires consommées, le panier 100 % santé reste majo
 <!-- /figure -->
 
 <!-- p. 9 -->
-<!-- entete-page: Le 100 % santé 17 -->
 
 ## Les organismes complémentaires financent la majeure partie des dépenses de prothèses dentaires
 
@@ -370,7 +361,6 @@ Sur le panier aux tarifs modérés, le reste à charge des ménages s’établit
 [^1]: Un reste à charge non nul sur les postes du panier 100 % santé peut provenir des patients ne bénéficiant pas de couverture par un organisme complémentaire et n’étant donc pas intégralement remboursé. Il peut également traduire – dans une moindre mesure – des imprécisions dans les données mobilisées (erreur de classification à un niveau fin, décalages temporels et autres erreurs de mesure), en particulier celles des organismes complémentaires.
 
 <!-- p. 10 -->
-<!-- entete-page: 17 Le 100 % santé -->
 
 ## La mise en place du 100 % santé
 

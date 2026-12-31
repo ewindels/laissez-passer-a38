@@ -40,7 +40,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -131,7 +130,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Justice
 
@@ -145,7 +143,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Justice Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -184,7 +181,6 @@ En 2019, le ministère bénéficiera de la création de 1 300 emplois :
 - 51 emplois seront créés à la protection judiciaire de la jeunesse afin de permettre l’ouverture de centres éducatifs fermés (CEF) dans le secteur public et de renforcer l’approche pluridisciplinaire dans le milieu ouvert ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Justice Mission 9 -->
 
 - 98 emplois seront créés au secrétariat général, essentiellement pour la poursuite du plan de transformation numérique du ministère (80 ETP). Ils permettront également d’assurer la montée en puissance de l’Agence nationale des techniques d’enquêtes numériques judiciaires (ANTEN-J) en charge des interceptions judiciaires (10 ETP) et le renforcement de la médecine de travail (8 ETP).
 
@@ -205,7 +201,6 @@ Le projet de loi de programmation 2018-2022 et de réforme pour la justice engag
 Ces chantiers de simplification s’accompagnent d’un chantier de transformation numérique de la justice. Au titre de la mise à niveau du socle technique des équipements et des matériels, premier axe du plan, l’effort engagé porte sur l’augmentation des débits des réseaux, l’amélioration du niveau de résilience, la sécurisation des données et le renforcement des capacités d’hébergement, ainsi que sur l’environnement de travail numérique des agents et la fiabilisation des outils du quotidien. Au titre du deuxième axe du plan, relatif aux évolutions applicatives, le projet Portalis, pour la justice civile, permettra la refonte des outils métiers des juridictions et la généralisation des échanges électroniques avec les auxiliaires de justice et les justiciables. S’agissant de la justice pénale, un important programme « procédure pénale numérique » est lancé avec le ministère de l’intérieur pour permettre à terme une dématérialisation de bout en bout de la chaîne pénale. Dans le domaine pénitentiaire, le projet de numérique en détention et la plate-forme du travail d’intérêt général (TIG) permettront de développer le recours à cette peine alternative à la détention. La refonte de l’application du casier judiciaire (ASTREA), la dématérialisation de l’aide juridictionnelle (SIAJ), l’archivage et la signature électronique constituent également des projets prioritaires du ministère. Enfin, les applications devront être adaptées aux évolutions procédurales et organisationnelles inscrites dans le projet de loi de programmation 2018-2022 et de réforme pour la justice. Enfin, au titre du troisième axe, qui concerne les actions d’accompagnement et de soutien aux utilisateurs, la refonte de la chaîne du soutien informatique sera engagée dès 2019. 163 M€ de crédits dont 97 M€ de crédits figurant au grand plan d’investissement de l’Etat (+ 49 % par rapport à 2018) sont inscrits dans le budget informatique 2019 à ce titre, auxquels s’ajoutent des crédits également en progression dans les budgets des directions maîtrises d’ouvrage (+ 3,5 M€ pour l’équipement des juridictions en ultra-portables, 7,3 M€ pour le numérique en détention, +0,9 M€ pour la rénovation du parc informatique de la protection judiciaire de la jeunesse). 80 emplois seront créés dans les équipes informatiques du secrétariat général ; le nombre de correspondants locaux informatiques dans les services judiciaires sera accru.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Justice Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 Privilégier une approche globale pour transformer la justice implique enfin de faire évoluer l’organisation judiciaire, pour conjuguer proximité et compétence. Le projet de loi de programmation 2018-2022 et de réforme pour la justice prévoit la fusion des tribunaux d’instance et de grande instance au 1er janvier 2020 et la possibilité, dans les quarante-six départements comportant plusieurs tribunaux de grande instance, de spécialiser des tribunaux de grande instance dans des contentieux techniques aussi bien au civil qu’au pénal, afin d’améliorer le traitement des litiges dans des matières complexes. En appel, il est prévu d’expérimenter, à compter de l’entrée en vigueur de la loi, une nouvelle organisation dans deux régions comportant plusieurs cours d’appel, afin de conférer à des chefs de cour des fonctions d’animation et de coordination pour plusieurs cours d’appel et de permettre de spécialiser des cours d’appel dans certains contentieux civils.
 
@@ -220,7 +215,6 @@ Par ailleurs, le Président de la République a fixé un objectif pluriannuel de
 Dans un contexte de surpopulation carcérale, propice aux incidents, et d’évolution des publics hébergés (détenus radicalisés notamment), les efforts de l’administration pénitentiaire se poursuivent pour renforcer la sécurité et lutter contre la radicalisation, avec le renforcement des dispositifs de sécurité déployés dans les établissements pénitentiaires (50 M€ pour les dispositifs anti-projections, radiocommunication, brouilleurs de télécommunications illicites, portiques de détections, lutte anti-drones, sécurisation des abords, équipements de sécurité pour les agents), le déploiement des équipes de sécurité pénitentiaire, la montée en charge du renseignement pénitentiaire, et la prise en charge spécifique des détenus radicalisés, par le déploiement des quartiers d’évaluation de la radicalisation (QER) et des quartiers de prise en charge de la radicalisation (QPR).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Justice Mission 11 -->
 
 Enfin, la protection judiciaire de la jeunesse poursuivra la diversification des modes de prise en charge des mineurs délinquants afin que chaque territoire dispose d’une offre de placement équilibrée de nature à répondre aux demandes des magistrats. Les mineurs bénéficieront d’un parcours éducatif cohérent, qu’ils soient suivis en milieu ouvert ou fermé. En 2019, cette orientation se traduira notamment par l’augmentation du recrutement de familles d’accueil, le lancement d’opérations immobilières destinées à adapter les locaux d’hébergement collectif à la diversification des modes de prise en charge, et le lancement du programme de construction de 20 centres éducatifs fermés supplémentaires, en vue de porter leur nombre à 72, afin de garantir aux magistrats, sur l’ensemble du territoire national, la permanence d’une réponse éducative opérationnelle et adaptée et de répondre à la demande sociale de contrôle et de sécurité.
 
@@ -253,7 +247,6 @@ La maîtrise des délais de traitement des procédures civiles constitue un enje
 Les politiques de réinsertion mises en œuvre par le ministère de la justice constituent un volet essentiel de la prévention de la récidive. Les données statistiques connues confirment l’importance des aménagements de peine pour lutter contre la récidive. Celle-ci est moins fréquemment constatée à l’égard des personnes détenues n’ayant pas fait l’objet d’une sortie sèche (indicateur 107-1.1). L’amélioration des conditions de détention est également un objectif primordial (indicateur 107-2.1).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Justice Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ### OBJECTIF MJA.1 (P166.1) : Améliorer la qualité et l'efficacité de la justice
 
@@ -289,7 +282,6 @@ Les politiques de réinsertion mises en œuvre par le ministère de la justice c
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Justice Mission 13 -->
 
 ### OBJECTIF MJA.3 : Améliorer les conditions de détention des personnes sous main de justice ainsi que les conditions de sécurité et de travail des personnels pénitentiaires
 
@@ -315,7 +307,6 @@ Les politiques de réinsertion mises en œuvre par le ministère de la justice c
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Justice Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -358,7 +349,6 @@ Les politiques de réinsertion mises en œuvre par le ministère de la justice c
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 RÉCAPITULATION DES CRÉDITS Justice Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -406,7 +396,6 @@ Les politiques de réinsertion mises en œuvre par le ministère de la justice c
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Justice Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -422,7 +411,6 @@ Les politiques de réinsertion mises en œuvre par le ministère de la justice c
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 166 -->
 
 # Justice judiciaire
 
@@ -441,7 +429,6 @@ Les politiques de réinsertion mises en œuvre par le ministère de la justice c
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Justice judiciaire Programme n° 166 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -462,7 +449,6 @@ Concernant les frais de justice, plusieurs chantiers doivent être poursuivis :
 - Poursuite de la modernisation du circuit de la dépense des frais de justice Les services judiciaires poursuivent le plan d’amélioration de maîtrise des frais de justice. Le portail des frais de justice, plate-forme internet où les prestataires enregistrent en ligne leurs mémoires de frais, a intégré le 16 décembre 2017 le portail Chorus Pro, consacré aux factures dématérialisées de l'État. Le processus de paiement continue de favoriser la réduction des délais de paiement aux prestataires. Cet outil réduit le travail de saisie des agents en charge de la gestion tout en permettant aux juridictions de disposer d’outils de pilotage fondés sur des indicateurs et une cartographie complète de la dépense.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Justice judiciaire Programme n° 166 19 -->
 
 Une expérimentation sera menée afin de mettre en place un service centralisateur régional des frais de justice sur une ou deux cours d’appel, qui serait en charge du traitement des mémoires et de la certification sur l’ensemble du ressort, et ce dans l’optique de professionnaliser les agents, d’harmoniser les pratiques et de renforcer les contrôles.
 
@@ -479,7 +465,6 @@ Au cours de l’année 2019, les premières mesures d’une refonte d’ampleur 
 Au civil, la simplification de la procédure se manifestera, en particulier, par le développement progressif des modes de règlement amiable des différends (conciliation, médiation, procédure participative par avocats), par l’extension de la représentation obligatoire, par l’accélération de la procédure de divorce (suppression de la phase de conciliation obligatoire), par le recentrage des contrôles du juge sur des points de vigilance en matière des majeurs protégés (allègement des contrôles pour des actes faisant déjà intervenir un professionnel du droit ou de la finance, adaptation des contrôles en matière de comptes de gestion), par le transfert de tâches non contentieuses (comme l’attribution aux notaires d’une compétence exclusive pour recueillir le consentement à une procréation médicalement assistée). Elle se traduira également par des mesures qui rentreront en vigueur progressivement, au regard notamment de leurs impacts informatiques ou de leur technicité, comme la création d’un mode unique de saisine judiciaire, le règlement de certains litiges sans audience selon une procédure entièrement dématérialisée, l’expérimentation d’un règlement plus rapide des litiges portant sur les pensions alimentaires, la création d’une juridiction nationale de traitement dématérialisé des injonctions de payer et le transfert à la Caisse des dépôts et consignations de la gestion des sommes saisies sur rémunération.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Justice judiciaire Programme n° 166 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 Au pénal, le projet de réforme vise à supprimer des formalités jugées superfétatoires (comme le renouvellement de l’habilitation des officiers de police judiciaire à chaque changement d’affectation), à renforcer l’efficacité des enquêtes (harmonisation du régime juridique applicable aux techniques spécifiques d’enquêtes, extension du recours à la géolocalisation, extension des enquêtes sous pseudonymes…) et à apporter une réponse plus efficace aux délits du quotidien (extension de la procédure de composition pénale à tous les délits, amélioration de la procédure de comparution sur reconnaissance préalable de culpabilité, extension de la procédure des amendes forfaitaires à certains délits…). Le projet loi de programmation 2018-2022 et de réforme pour la justice a également pour objectif de réduire les délais d’instruction et, par voie de conséquence, de détention provisoire (recours facilité à la visio-conférence, simplification de la procédure de règlement contradictoire...). Il prévoit, en outre, l’expérimentation dans dix départements au plus d’un tribunal criminel départemental pour juger les crimes punis de 15 à 20 ans (57 % des affaires actuellement jugées par les cours d’assises).
 
@@ -504,7 +489,6 @@ L'importance des modifications prévues, au regard notamment de leurs impacts in
 Ces réformes s’accompagneront de la poursuite de la transformation numérique de la justice judiciaire et, en particulier, des chantiers sur la dématérialisation des procédures.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Justice judiciaire Programme n° 166 21 -->
 
 Au civil, la poursuite des travaux du projet PORTALIS permettra en 2019 à l’ensemble des justiciables, depuis le site www.justice.fr, de suivre en ligne l’évolution de leurs dossiers et de disposer de façon dématérialisée des avis et convocations reçus. Le portail du justiciable offrira en 2019 la possibilité de saisir les juridictions et de demander l’aide juridictionnelle en ligne, puis, à l’horizon 2020, la possibilité de mener intégralement en ligne leur procédure jusqu’à l’audience. Les outils de suivi et de gestion en ligne des procédures faciliteront aussi l’accueil et l’assistance des justiciables les plus fragiles, par les greffes et l’ensemble des acteurs du réseau d’aide à l’accès au droit. Pour les juridictions, le travail de refonte des applications civiles existantes est engagé. La réécriture en 2019 du logiciel utilisé par les conseils de prud’hommes est une étape décisive dans la constitution du cœur applicatif du portail des juridictions. Ce socle logiciel permettra d’y adosser la traduction informatique des dispositions du projet loi de programmation 2018-2022 et de réforme pour la justice, notamment celles axées sur la simplification de la procédure civile, ou encore sur le renforcement de l’efficacité de l’organisation judiciaire et l’adaptation du fonctionnement des juridictions.
 
@@ -517,7 +501,6 @@ S’agissant de l’organisation judiciaire, plusieurs modifications sont envisa
 - En appel, il est prévu d’expérimenter, à compter de l’entrée en vigueur de la loi, une nouvelle organisation dans deux régions comportant plusieurs cours d’appel. Cette expérimentation permettra de conférer à des chefs de cour des fonctions d’animation et de coordination pour plusieurs cours d’appel. Elle permettra également de spécialiser des cours d’appel dans certains contentieux civils. La fusion des tribunaux de grande instance et des tribunaux d’instance, ainsi que la possibilité de spécialiser des juridictions s’accompagnera d’une politique des ressources humaines renouvelée. Une cohérence devra être recherchée entre les spécialisations des juridictions et la politique de nomination.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Justice judiciaire Programme n° 166 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -552,7 +535,6 @@ S’agissant de l’organisation judiciaire, plusieurs modifications sont envisa
 ### INDICATEUR 3.2 Nombre d'échanges dématérialisés des juridictions avec leurs partenaires
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -603,7 +585,6 @@ Ces délais doivent pouvoir être réduits sans nuire à la qualité des décisi
 L’évolution de la durée moyenne des affaires terminées doit s’interpréter en parallèle avec l’évolution du stock (en âge et en volume). Une durée moyenne en baisse alors que le stock augmente pourrait signifier que la juridiction s’attache à évacuer les affaires simples au détriment des affaires complexes. Inversement, une hausse de la durée (pendant un an ou deux) alors que le stock diminue peut signifier que la juridiction assainit la situation en terminant des affaires anciennes.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### 1.1.1. Cour de cassation
 
@@ -636,7 +617,6 @@ La situation était constante depuis 2010 : les cours d’appel étaient dans l�
 L’année 2017 marque un premier infléchissement très net de la situation difficile des cours d’appel depuis 2010. D’une part, le nombre d’affaires nouvelles a connu une baisse de -3,5 %, soit -9 000 affaires. Avec 241 200 affaires nouvelles, il s’agit du chiffre le plus faible depuis cinq ans. D’autre part, le niveau de traitement des cours d’appel a atteint son plus haut niveau depuis 2010, avec plus de 248 000 affaires traitées, soit une hausse de +3 % par rapport à 2016. Il en résulte une baisse du stock de -8 000 affaires environ, ce qui n’était plus arrivé depuis 2007.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 25 -->
 
 Ce bon résultat en terme de gestion des flux s’est porté principalement sur trois types de contentieux : le droit social, avec une baisse de 4 % des affaires nouvelles et une hausse de 7 % des affaires traitées, le droit des contrats (-9 % d’affaires nouvelles et  -1 % d’affaires traitées) et le droit de la famille (-6 % en affaires nouvelles et +3,5 % d’affaires traitées).
 
@@ -661,7 +641,6 @@ Le décret n° 2017-891 du 6 mai 2017 réforme l’appel en matière civile et t
 Ensuite, dans le projet de loi de programmation 2018-2022 et de réforme pour la justice, figurent également deux réformes susceptibles d’impacter positivement, mais dans une moindre mesure, l’activité des cours d’appel.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Tout d’abord, l’article 4 propose d’étendre la représentation obligatoire aux appels contre les décisions des TASS, des juges des enfants, des juges des tutelles, des tribunaux paritaires des baux ruraux ou des juges de l’expropriation. Cette réforme est de nature à simplifier tant le travail du magistrat que celui du greffe. La procédure sera en effet désormais une procédure écrite menée par un avocat, nécessitant la mise en place d’échanges dématérialisés entre les parties et le greffe de la juridiction ainsi que le respect de règles strictes relatives au délai d’accomplissement des actes de la procédure.
 
@@ -690,7 +669,6 @@ L’autre fait marquant se trouve dans la hausse remarquable des affaires trait�
 Les juges des libertés et de la détention, qui auparavant pouvaient être mobilisés sur le service général, sont de moins en moins disponibles et ne peuvent plus apporter ce soutien, privant ainsi les juridictions d’un levier pour constituer leurs audiences civiles et correctionnelles.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 27 -->
 
 Malgré la nette amélioration du traitement des affaires, seule sa reproduction dans le temps permettra d’atteindre une réduction des délais moyens de traitement des procédures et de l’âge moyen du stock, lesquels continuent leur progression régulière, soit +0,7 mois pour le délai moyen de traitement des procédures,  à 11,8 mois, et +0,7 mois également pour l’âge du stock, qui atteint 15,8 mois.
 
@@ -723,7 +701,6 @@ Les données de contexte peuvent aider à comprendre la difficulté pour les jug
 Ainsi, entre 2011 et 2017, le nombre de mineurs vus par les juges a augmenté chaque année de façon régulière, passant de 100 500 à 127 000, soit +26 %. Les affaires nouvelles ont augmenté sur la même période de +38 %.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Dans le même temps, si les ETPT globaux de juges des enfants ont augmenté de 11 % sur cette période, le nombre d’ETPT affectés sur l’activité civile n’a augmenté que de 5 %, ce qui représente une part  des ETPT consacrés à l’activité civile qui se stabilise autour de 59 % ces trois dernières années, alors qu’elle était d’environ 61 % les quatre années précédentes.
 
@@ -756,7 +733,6 @@ Les ordonnances de surendettement et de rétablissement personnel, activité pri
 À cet égard, il convient cependant de signaler la suppression de l'homologation des plans de surendettement par le juge qui intervenait dans 98 % des cas, en application d’une des mesures de la loi de modernisation de la justice du XXIe siècle. Les dossiers de surendettement comportant en moyenne une dizaine de parties ne seront plus à la charge des greffes, qui doivent aujourd’hui les enregistrer, et des magistrats, qui doivent les examiner.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 29 -->
 
 Enfin, les tutelles « majeurs », connaissent une augmentation régulière des affaires nouvelles (191 000 en 2014, 201 000 en 2015, 211 000 en 2016 et 233 000 en 2017), qui peut être mise en regard avec le vieillissement de la population. On note une augmentation de la procédure d’habilitation familiale, mise en place en 2016, qui permet, avec l’accord du juge, à un membre de la famille d’effectuer les actes de gestions des biens de la personne concernée. Cette procédure a été utilisée 15 000 fois en 2017 pour 2 000 en 2016 année de sa mise en œuvre. Ce système de gestion, plus souple que la tutelle ou la curatelle, permet une économie de temps pour les juges et fonctionnaires en charge de ces dossiers.
 
@@ -787,7 +763,6 @@ Cette réforme a pour objectif d’améliorer le fonctionnement de la juridictio
 - la création de deux nouvelles formations de jugement (formation restreinte de deux conseillers, qui devra statuer dans un délai de trois mois, et formation composée de quatre conseillers et d’un juge du tribunal de grande instance, qui pourra être saisie directement à la demande des parties et non plus seulement lorsque les autres formations n’auront pas réussi à s’entendre) ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 - La mise en place d’une formation initiale obligatoire à destination des conseillers, de nature à améliorer la qualité de la justice prud’homale. D’une durée de 5 jours (3 jours en e-formation et 2 jours en présentiel), elle est réalisée sous l’égide de l’École nationale de la magistrature. Mise en place à partir du renouvellement général opéré par arrêté du 14 décembre 2017, cette formation va concerner plus de 8 000 conseillers prud’hommes.
 
@@ -820,7 +795,6 @@ Dans ce contexte, la prévision de la baisse du délai sur les années à venir 
 Après une forte augmentation des délais de traitement de 2008 à 2013 (passage de 7,2 mois en moyenne à 8,8 mois), liée à un important afflux d’affaires nouvelles (jusqu’à 130 000 affaires) que les tribunaux ne parvenaient pas à traiter, les années 2015 et 2016 avaient marqué une tendance plus favorable, avec notamment, un délai moyen de traitement qui se stabilise à 8,4 mois.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 31 -->
 
 L’année 2017 n’a pas permis de maintenir la bonne dynamique constatée en 2016, le délai moyen de traitement affichant un rebond de +0,4 mois à 8,8 mois.
 
@@ -875,7 +849,6 @@ Les changements de cibles pour le triennal 2018-2020 entraînent de facto un cha
 Dès lors il est proposé un tableau complémentaire, permettant d’afficher les valeurs sur les deux dernières années (2016-2017) pour pouvoir présenter une analyse sur des chiffres homogènes.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 <!-- tableau id=p032-t114 pages=32 -->
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
@@ -920,7 +893,6 @@ La baisse de la part des juridictions affichant un délai critique est due à la
 L’année 2017 se conclut avec un délai de traitement moyen en hausse, ce qui se traduit logiquement par une hausse assez significative de la part des tribunaux dépassant le délai critique (31 % en 2017, pour 19 % en 2016 et 15 % en 2015).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 33 -->
 
 51 TGI (31 %) se situent au-dessus du délai critique désormais fixé à 12 mois, soit 17 de plus qu’en 2016 (19 %). Sur ces 51 tribunaux, près de la moitié se situe dans la tranche la plus élevée soit 13 mois et plus.
 
@@ -955,7 +927,6 @@ Au regard de l’amélioration dans le traitement du contentieux général, et m
 A ce jour, la cible 2020, ambitieuse, semble encore atteignable.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 1.3 Délai moyen de traitement des procédures pénales
 
@@ -1008,7 +979,6 @@ Le délai de traitement des crimes est en hausse depuis 2010 (40,6 mois en 2016)
 Cette hausse intervient dans un contexte où les dossiers d’assises sont de plus en plus complexes, en lien avec les crimes organisés relevant en première instance des juridictions interrégionales spécialisées, le contentieux économique et financier, les affaires de santé publique, etc .
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 35 -->
 
 Un autre indicateur calculé lors des dialogues de gestion annuels montre que, depuis 2010, le nombre de jours de sessions d’assises pour rendre un arrêt est en hausse continue, passant de 2,9 jours par arrêt en 2010 à 3,3 jours en 2017.
 
@@ -1039,7 +1009,6 @@ On relevait en effet jusqu’en 2015 le poids toujours plus important des mesure
 On note une augmentation régulière des affaires poursuivies devant le juge d’instruction (1 665 en 2015, 1 725 en 2016 et 1 815 en 2017), qui sont des affaires à délai de traitement long.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 1.4 Nombre d’affaires civiles traitées par magistrat du siège
 
@@ -1096,7 +1065,6 @@ En conséquence, la sensibilité de l’indicateur en fonction du phénomène de
 En effet, à l'exclusion des séries évoquées supra, le nombre moyen d'affaires traitées par conseiller rapporteur en 2016 serait de 106.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 37 -->
 
 ### 1.4.2. Cours d’appel
 
@@ -1137,7 +1105,6 @@ A ce jour, les juges des enfants parviennent à s’organiser pour répondre à 
 La trajectoire 2017-2020 intègre une amélioration progressive, mais raisonnable, de ce ratio.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### 1.4.5. Tribunaux d’instance (dont justice de proximité)
 
@@ -1184,7 +1151,6 @@ Concernant les données d’activité pénale, la mise en place d’un nouvel ou
 Pour l’ensemble des juridictions hors Cour de cassation, le dénominateur est constitué des ETPT traitant les activités affichées au numérateur. L'infocentre IRHIS ne peut pas encore fournir une mesure fiable des ETPT. Cet outil est en cours de développement pour traiter les données du système d'information des ressources humaines ministériel Harmonie. Pendant cette période transitoire les ETPT proviennent des déclaratifs demandés aux juridictions du programme dans le cadre des dialogues de gestion annuels. Les ETPT pour l’année N sont disponibles au mois de juin de l’année N+1. Dès lors, la valeur des sous-indicateurs n’est disponible que pour le PAP N+1.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 39 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1221,7 +1187,6 @@ Le ratio 2017 est en baisse de -3 %. En effet face à un nombre de décisions p�
 Il faut toutefois relativiser cette baisse du ratio. En effet, depuis juin 2017 les tribunaux de grande instance ont pris en charge le traitement de l’activité pénale contraventionnelle, qui relevait en presque totalité de la compétence des tribunaux d’instance.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Or, cette activité nouvellement transférée n’a pas pu être comptabilisée, ce qui explique cette baisse du ratio. Le ratio 2018 intégrera cette nouvelle activité dévolue aux juges du siège.
 
@@ -1256,7 +1221,6 @@ L’utilisation des mesures alternatives a, de plus, nettement gagné en qualit�
 Les échanges de procédures par voie dématérialisée (EIA pour échanges inter applicatifs) avec les services de police et de gendarmerie sont en voie d’achèvement, ce qui doit également participer d’une meilleure fluidité dans le traitement des procédures par les parquets, en limitant la création de stocks à l’enregistrement.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 41 -->
 
 Les modalités de poursuite les plus lourdes ou complexes à gérer (comparutions immédiates, convocations par procès verbal d’un officier de police judiciaire ou de gendarmerie ou du procureur de la République, et citations directes) sont stables (autour de 296 000 procédures), les parquets adaptant le recours à ces poursuites aux capacités de traitement des chambres correctionnelles.
 
@@ -1308,7 +1272,6 @@ Des chiffres distincts pour le civil et pour le pénal ne sont pas communiqués,
 La réalisation 2017 montre un chiffre voisin de la prévision, et même très légèrement supérieur. La baisse de la réalisation par rapport à celle de 2016 s’explique par l’existence de séries exceptionnelles de dossiers en droit du travail en 2016.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 La prévision actualisée pour 2018 a été revue à la hausse. En effet, d’importantes séries en droit du travail, parvenues au dernier trimestre 2017 devraient être traitées en 2018, soit un total de 2 090 pourvois (dont une série de 1 863 pourvois déposée le 7 décembre 2017).
 
@@ -1352,7 +1315,6 @@ Le ratio 2017 n'est pas encore disponible, en raison d’une transmission partie
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 43 -->
 
 Précisions méthodologiques
 
@@ -1413,7 +1375,6 @@ Le taux d’alternatives aux poursuites, hors mesures de rappel des obligations 
 Les mesures alternatives aux poursuites (hors infractions en matière de stupéfiants) sont listées à l'article 41-1 du code de procédure pénale.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 La mesure de l’indicateur est annuelle : une mesure provisoire en avril n+1 et une mesure définitive en juin n+1.
 
@@ -1446,7 +1407,6 @@ Concernant les mineurs, la baisse des affaires poursuivables est de -7 % (-10 50
 Pour la trajectoire 2018-2020, la cible fixée pour 2020 reste cohérente, dans la mesure où les alternatives aux poursuites restent une priorité dans les affaires concernant des mineurs. Toutefois, on constate que les poursuites de mineurs devant le juge des enfants ou le tribunal des enfants (49 000 en 2017, 48 000 en 2016, et 47000 en 2015), ainsi que celles devant un juge d’instruction (1 816 en 2017, pour 1 724 en 2015 et 1 664 en 2015), sont en constante augmentation, signe d’une évolution vers des actes plus graves commis par les mineurs, ce qui impacte à la baisse les possibilités de diriger ces mineurs vers des mesures alternatives et qui rend dès lors plus difficile l’atteinte de la cible 2020, sans que cette dernière apparaisse encore inatteignable.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 45 -->
 
 ### INDICATEUR 2.2 Délai moyen de transmission des décisions au Casier judiciaire national
 
@@ -1492,7 +1452,6 @@ Le délai médian reflète cette tendance généralisée à la hausse, il attein
 L’évolution de l’outil de calcul de ce délai explique cette hausse, car il manque un certain nombre de décisions transmises désormais par voie dématérialisée. L’outil de comptage actuel n’a pu produire un délai que sur les décisions envoyées selon l’ancienne procédure. Les services statistiques travaillent à la mise en place, pour le délai 2018, d’un outil de calcul qui prendra l’ensemble des décisions.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 2.3 Taux d'exécution des peines d'emprisonnement ferme ou en partie ferme
 
@@ -1540,7 +1499,6 @@ Dénominateur à 2 ans année N : Nombre de peines devenues exécutoires en N-2
 Numérateur à 5 ans année N : Nombre de peines devenues exécutoires en N-5, mises à exécution dans les 60 premiers mois suivant la date à laquelle la peine est devenue exécutoire
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 47 -->
 
 Dénominateur à 5 ans année N : Nombre de peines devenues exécutoires en N-5
 
@@ -1587,7 +1545,6 @@ Qu’il s’agisse des peines contradictoires ou contradictoires à signifier, e
 Les problématiques d’absentéisme, de vacances de postes, voire d’insuffisance d’effectifs, dans l’un ou l’autre de ces services perturbent de facto la fluidité du traitement  par l’ensemble de cette chaîne.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Un autre levier se situe au niveau du panel d’aménagements de peine possibles : augmentation des postes de TIG, des places en semi-liberté ou placement extérieur.
 
@@ -1636,7 +1593,6 @@ Pour rester à périmètre identique, le calcul de ce ratio n’intègre pas le 
 Avec un nombre d’affaires faisant l’objet d’une réponse pénale en légère baisse de -1 % sur la période (1 200 719 affaires en 2017 pour 1 213 280 en 2016) et une réduction du montant des frais de justice sur l’action pénale de -6,2 % à 410,3 M€ en 2017 contre 437,2 M€ en 2016, la dépense moyenne de frais de justice par affaire faisant l'objet d'une réponse pénale est en diminution sensible de -5 %, à 342 € en 2017 contre 360 € en 2017.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 49 -->
 
 En comparaison d’une valeur prévisionnelle à 310 €, le ratio de 342 € par affaire en 2017, bien que supérieur, apparaît toutefois maîtrisé eu égard à différents facteurs haussiers tels qu’une activité pénale importante, une intensification de la lutte anti-terroriste (interceptions judiciaires, géolocalisations, expertises, examens de garde à vue,…) ou encore la transposition des dernières directives européennes relatives au droit à l'information, au soutien et à la protection des victimes qui ont entraîné une augmentation forte des besoins en interprétariat et traduction. Enfin, le suivi amélioré de la dépense et sa rationalisation (envois réguliers et regroupés de mémoires de frais de justice) par le biais de Chorus Portail Pro, ont également contribué à un meilleur enregistrement et suivi des mémoires de frais et, corrélativement, une évolution haussière de la dépense.
 
@@ -1669,7 +1625,6 @@ Cependant, l'effet de ces actions est susceptible d'être freiné par des tendan
 La mise en œuvre de ces leviers d’action permet d’établir une prévision de dépense par affaire de l’ordre de 300 € à l’horizon 2020. La maîtrise des frais de justice demeure un enjeu stratégique du ministère, et s’inscrit dans une responsabilisation collective, par l’intégration d’une culture économique au profit de chaque magistrat ou fonctionnaire concerné par ces dépenses.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 3.2 Nombre d'échanges dématérialisés des juridictions avec leurs partenaires
 
@@ -1719,7 +1674,6 @@ Dans une période où l’activité reste importante, notamment en matière de c
 L’évolution sur 2018-2020  sera certainement importante. Elle est toutefois difficile à quantifier au vu des volumes en jeu ; une hausse minimale satisfaisante autour de 10 % par rapport à 2015 est envisagée.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 51 -->
 
 ##### 3.2.2. Nombre de procédures pénales adressées par les services d'enquêtes par la voie des échanges inter-applicatifs
 
@@ -1744,7 +1698,6 @@ Les juridictions rencontrent à ce jour des freins dans l’utilisation de ces E
 - Les échanges ne sont pas utilisés pour les déferrements dans les procédures émanant de la police du fait de la réception trop tardive des données. L’origine de cette difficulté est à rechercher tant dans la qualité des réseaux, que dans les circuits de validation des procédures qui ne permettent pas la mise à disposition des informations dans des délais compatibles avec un déferrement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1781,7 +1734,6 @@ Les juridictions rencontrent à ce jour des freins dans l’utilisation de ces E
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Justice judiciaire Programme n° 166 53 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1816,7 +1768,6 @@ Les juridictions rencontrent à ce jour des freins dans l’utilisation de ces E
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p054-t237 pages=54 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1840,7 +1791,6 @@ Les juridictions rencontrent à ce jour des freins dans l’utilisation de ces E
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 55 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1876,7 +1826,6 @@ Ces crédits intègrent en outre les mesures de transfert et de périmètre (+17
 Les crédits des autres titres, hors prévision de fonds de concours et d’attributions de produits, se décomposent de la manière suivante :
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p056-t114 pages=56 -->
 | Brique de budgétisation | Titre 3 › AE | CP | Titre 5 › AE | CP | Titre 6 › AE | CP | Total › AE | CP |
@@ -1919,7 +1868,6 @@ Les crédits de titre 6 programmés permettent de financer la subvention alloué
 La prévision des fonds de concours (FDC) et des attributions de produits (ADP) s’établit de la manière suivante :
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 57 -->
 
 <!-- tableau id=p057-t114 pages=57 -->
 | Nom du FDC ou de l'ADP | + | Titre | Objet | Montant AE = CP |
@@ -1950,7 +1898,6 @@ La prévision des fonds de concours (FDC) et des attributions de produits (ADP) 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Crédits titre 2
 
@@ -1979,7 +1926,6 @@ Le montant de la mesure de périmètre  est augmenté de 191 447 € de crédits
 1,7 M€ de crédits hors titre 2 font l'objet d'une mesure de périmètre sortante dans le cadre de la suppression du principe des loyers budgétaires.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 59 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -2025,7 +1971,6 @@ La constitution d’équipes autour du magistrat est poursuivie avec la créatio
 75 emplois de fonctionnaires sont créés pour accompagner le plan de transformation numérique en développant la formation aux outils informatiques, l’assistance de proximité aux utilisateurs et la conduite du changement.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 20 emplois d’assistants de prévention permettront de renforcer le soutien au personnel judiciaire et la prévention des risques psychosociaux dans un contexte de forte évolution de la justice.
 
@@ -2080,7 +2025,6 @@ La ligne « Opérateurs » regroupe les auditeurs de justice en scolarité à l�
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 61 -->
 
 ### Effectif gérants
 
@@ -2131,7 +2075,6 @@ La prévision d’effectifs gérés au titre de l’année 2019 s’élève à 3
 Les effectifs gérés sont en augmentation régulière. Les recrutements significatifs de magistrats et de fonctionnaires des dernières années produisent leurs effets. Toutefois, si les effectifs augmentent, le ratio gérants/gérés diminue légèrement car les ressources créées sont majoritairement localisées dans les juridictions et non pas sur les fonctions soutien dévolues aux ressources humaines.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p062-t151 pages=62 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2191,7 +2134,6 @@ Au sein des crédits relatifs aux prestations sociales, la prévision de consomm
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 63 -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » (-22,25 M€) concerne :
 
@@ -2252,7 +2194,6 @@ Le coût du GVT négatif (hors CAS pensions) est estimé à -24,08 M€, soit -1
 Le GVT solde ressort ainsi à -0,59 M€.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p064-t136 pages=64 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -2301,7 +2242,6 @@ L'enveloppe catégorielle 2019 d'un montant de 6,2 M€ est destinée pour l'ess
 L’action sociale de la mission «Justice» est entièrement financée par le programme 310 «Conduite et pilotage de la politique de la justice».
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 65 -->
 
 ### MARCHÉS DE PARTENARIAT
 
@@ -2339,7 +2279,6 @@ Construit sur la presqu'île de Caen, le nouveau palais de justice de Caen regro
 S'agissant des coûts d'investissement, 40 104 775 € ont été engagés depuis la signature du contrat de partenariat public-privé le 18 décembre 2012. Par ailleurs, la partie des autorisations d’engagement engagées correspondant aux indemnités de dédit (4 114 437 €), est retraitée au fur et à mesure de l’exécution du contrat et ne fera donc pas l’objet d’une couverture en CP. Ainsi, le montant des engagements début 2018 a été actualisé à 39 742 857 €.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les versements de crédits de paiement sont intervenus à la suite de la remise des clefs à la chancellerie le
 
@@ -2384,7 +2323,6 @@ S’agissant des coûts de fonctionnement et de financement, l’échéancier de
 Les points suivants renvoient aux repères du tableau précédent : 1. La prévision de la surface utile brute est établie à l’aide du ratio moyen SUB = 0,75 SHON (La surface utile brute est établie à partir des données patrimoniales renseignées par les départements immobiliers dans l’application de GPI Patrimmo Antilope). 4. Les surfaces utiles nettes (SUN), c’est-à-dire les surfaces de bureaux et locaux annexes, ne représentent qu'une part minoritaire des surfaces dans les palais de justice ; le ratio SUN/poste de travailn’est pas représentatifde l’occupation du patrimoine judiciaire. 5. Le coût de l’entretien courant correspond au coût de l’entretien courant en CP pour 2019 sur les BOP des cours d’appels. Il intègre les petits travaux et réparation. Pour mémoire, le coût de nettoyage n’est pas inclus dans le périmètre de l’entretien courant. 7. Les coûts de l’entretien lourd sont inclus dans les dépenses immobilières relevant du propriétaire et correspondent aux dépenses d’entretien lourd effectuées par le BOP « immobilier des services judiciaires» du programme 166. En AE, il s’agit du montant affecté sur des tranches fonctionnelles. En CP, il s’agit du montant mis à disposition. Le programme ne bénéficie pas de financement sur le BOP ministériel du CAS « Gestion du patrimoine immobilier de l'État ». 8. Le ratio en AE n’est pas significatif dans la mesure où il s’agit d’engagements pluriannuels.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 67 -->
 
 ### COMMENTAIRES SURFACES
 
@@ -2422,7 +2360,6 @@ Les activités suivantes sont intégrées dans le périmètre de l’entretien c
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2462,7 +2399,6 @@ Le montant estimé des engagements juridiques en cours non couverts par des cré
 L'estimation des engagements non soldés au 31 décembre 2018 se répartit comme suit :
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 69 -->
 
 <!-- tableau id=p069-t114 pages=69 -->
 | Brique de budgétisation | En M€ | En % |
@@ -2501,7 +2437,6 @@ Hors opérations relevant de contrats de partenariat public-privé, le montant p
 Ces engagements s’élevaient initialement à 986,1 M€ en AE pour le palais de justice de Paris, et 43,1 M€ en AE pour le futur palais de justice de Caen. Après la fixation des taux des deux contrats de partenariat en 2014, des retraits d’AE ont été effectués à hauteur de 96,65 M€ pour le palais de justice de Paris et de 2,97 M€ pour le palais de justice de Caen. Ces retraits portent les engagements  de la part « investissement » à hauteur de 889,5 M€ pour le palais de justice de Paris et de 40,1 M€ pour le palais de justice de Caen. Il convient de souligner qu’une partie des AE restant à couvrir en CP, estimée à 167,86 M€, ne fera a priori pas l’objet d’une couverture effective en CP. En effet, en raison des caractéristiques spécifiques des PPP, l’engagement initial en AE comprend une indemnité de dédit et un montant engagé au titre des aléas dans l’exécution des PPP (1,5 % du coût de l’investissement pour ce dernier). L’indemnité de dédit la plus forte est due dans le cas d’une résiliation intervenant juste après prise de possession de l’ouvrage et les aléas diminuent au fur et à mesure de l’exécution. Aussi, chaque année, à compter de la date de prise de possession, 1/27e d’AE de dédit engagées à la signature des contrats feront l’objet d’un retraitement, c'est-à-dire d’un désengagement . Le palais de justice de Caen a été livré le 16 juillet 2015. Le montant des restes à payer au 31 décembre 2018 sur le contrat de Caen est de 37,8 M€.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 La livraison du tribunal de Paris initialement prévue le 30 juin 2017, est effective depuis le 11 août 2017. La mise en service est intervenue le 16 avril 2018. Le montant des restes à payer au 31 décembre 2018 sur le contrat de Paris est de 868,4 M€.
 
@@ -2548,7 +2483,6 @@ Le montant des restes à payer 2018 est évalué à 58,47 M€ contre un montant
 La méthode de calcul adoptée dans le cadre du PAP 2018 a été reprise dans le PAP 2019. Le montant de 58,47 M€ intègre uniquement les restes à payer matérialisés dans Chorus.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 71 -->
 
 De plus, une majorité des paiements de frais de justice n’est pas précédée d’un engagement juridique dans Chorus. Les dépenses de frais de justice sont en effet majoritairement des dépenses sans engagement préalable (flux 4 dans Chorus). Les AE sont donc consommées au moment du pré-enregistrement de la demande de paiement.
 
@@ -2597,7 +2531,6 @@ Les CP demandés serviront à couvrir les restes à payer pour un montant estim�
 Les restes à payer en matière d’immobilier occupant et de fonctionnement courant sont notamment constitués par les charges à payer, qui devraient atteindre un niveau frictionnel en 2018.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 La hausse trouve donc essentiellement son origine dans les dépenses liées à la conclusion de baux pluriannuels (nouveaux loyers ou renouvellement de loyers) et de marchés pluriannuels. L'augmentation du nombre de ces derniers, par exemple dans le domaine des fluides, aboutit à une augmentation des dépenses de flux 1 et donc mécaniquement à celle des restes à payer.
 
@@ -2608,7 +2541,6 @@ En 2019, les frais de justice devraient représenter 17,1% du total des CP sur A
 Cette hausse traduit la volonté des services judiciaires de résorber prioritairement le stock des créances au titre des années antérieures en pré-enregistrant systématiquement dans Chorus en fin d'année les mémoires de frais de justice, opération qui consomme des AE. Par ailleurs, cette volonté est renforcée depuis la mise en œuvre du nouveau portail Chorus Pro Frais de justice qui donne aux gestionnaires une meilleure visibilité sur les mémoires reçus et en cours de traitement.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 73 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2652,7 +2584,6 @@ Des mesures d’économie à hauteur de 4 M€ ont été retenues sur l’action
 Au titre des mesures nouvelles 2019, est prévue la généralisation de l’audition de l’enfant par un tiers dans le cadre des procédures en matière matrimoniale et de responsabilité parentale, dont le coût est estimé à 1,59 M€.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ACTION N° 02 32,0 %
 
@@ -2692,7 +2623,6 @@ L’essentiel de la dépense est engagée par les officiers de police judiciaire
 Pour l’année 2019, les dépenses affectées à l’action n° 2 représentent 88,4 % de la dotation globale en frais de justice pour un montant de 446,9 M€. Elles sont en augmentation de +5,3 % comparé à la programmation 2018 (424,3 M€) et de +1,6 % par rapport à l’exécution 2017 (439,7 M€). Cette évolution est essentiellement corrélée, comme pour l’action civile, à la hausse des crédits de frais de justice arbitrés dans le cadre du PLF afin d'amorcer la diminution des charges à payer.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 75 -->
 
 La programmation prévoit différentes économies sur l’action pénale d’un montant total de 56,4 M€, résultant :
 
@@ -2728,7 +2658,6 @@ ACTION N° 03 1,3 %
 L’action couvre l’ensemble des moyens humains permettant à la Cour de cassation de remplir sa mission, de garantir la régularité des décisions judiciaires qui lui sont déférées et de veiller à l’homogénéité de l’application du droit sur l’ensemble du territoire. Ses moyens en fonctionnement courant sont inscrits sur l’action support du programme (action n° 6). Les frais de justice engagés par la Cour relèvent des actions n° 1 et 2.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ACTION N° 05 0,3 %
 
@@ -2767,7 +2696,6 @@ L'action couvre l'ensemble des moyens humains et budgétaires permettant à la d
 - les dépenses d'intervention, c'est à dire la subvention allouée au Conseil national des barreaux (CNB).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 77 -->
 
 <!-- tableau id=p077-t156 pages=77 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2810,7 +2738,6 @@ De plus, la dotation prévue bénéficie d'une mesure de périmètre à hauteur 
 Par ailleurs, la direction des services judiciaires poursuit en 2019 les démarches d’économies engagées en 2017 et 2018 au titre des dépenses d'affranchissement. L'économie envisagée est de 4 M€, dont 1,2 M€ pour le projet informatique Astréa qui permettra la dématérialisation de la délivrance des bulletins de casier judiciaire n°3 et 2,8 M€ pour la mise en œuvre d'un plan global d’économies d’affranchissement (développement de bonnes pratiques, dématérialisation de l’envoi de certains courriers, massification des flux, externalisation...).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### Immobilier occupant
 
@@ -2853,7 +2780,6 @@ En deuxième lieu, elle permet de financer les opérations importantes confiées
 Enfin, elle permet également de lancer les opérations nécessaires dans le cadre de la réalisation d’une nouvelle programmation judiciaire visant à accompagner l’évolution de l’organisation des juridictions (fusion TGI/TI, spécialisation des contentieux, création de pôles,…), absorber l’augmentation des effectifs et, à cette occasion, améliorer les conditions de travail des magistrats et fonctionnaires ainsi que l’accueil du public dans le cadre de la loi de programmation 2018 – 2022 et de la réforme de la justice (LPRJ).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 79 -->
 
 Autorisations d'engagement :
 
@@ -2898,7 +2824,6 @@ S'agissant des opérations déconcentrées (96,7 M€) :
 - 21,7 M€ financeront les opérations à confier aux départements immobiliers dans le cadre de la LPRJ.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 S'agissant des opérations confiées à l'APIJ (62,1 M€) :
 
@@ -2944,7 +2869,6 @@ La formation continue des agents est partagée entre la formation dispensée à 
 Ses moyens sont constitués des crédits de rémunération des magistrats, fonctionnaires et autres personnels qui y sont affectés et des crédits de fonctionnement correspondant aux dépenses de formation (frais de déplacement, locations de locaux).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 81 -->
 
 <!-- tableau id=p081-t156 pages=81 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2993,7 +2917,6 @@ Depuis 2007, les personnels du service de l’accès au droit et à la justice a
 L’action porte sur la mise en œuvre de la politique de l’accès au droit et à la justice qui se traduit notamment par le fonctionnement des bureaux d’aide juridictionnelle, des maisons de justice et du droit ainsi que par la gestion et l’animation des conseils départementaux de l’accès au droit.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Justice judiciaire Programme n° 166 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p082-t127 pages=82 -->
 - **Titre** : OPÉRATEURS
@@ -3038,7 +2961,6 @@ Les deux mesures nouvelles de 2018 sont reconduites en 2019, avec une répartiti
 (1)  La réalisation 2017 reprend la présentation du RAP 2017. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Justice judiciaire Programme n° 166 83 -->
 
 <!-- tableau id=p083-t151 pages=83 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -3061,7 +2983,6 @@ Rappel du schéma d’emplois 2019 en ETP 0
 Le plafond d'autorisation d’emplois (PAE) 2018 de l'ENM, seul opérateur financé par le programme, est de 222. La consommation au 31/07/2018 s’élevait à 218,1 ETPT. Les 3,9 ETPT libérés résultent des temps partiels. Par rapport aux exercices précédents, les durées de vacance de poste ont diminué grâce à une plus grande stabilité des personnels et à une meilleures anticipation des recrutements.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Justice judiciaire Programme n° 166 OPÉRATEURS PLF 2019 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3103,7 +3024,6 @@ Un contrat d'objectif et de performance (COP) sera finalisé et présenté en co
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Justice judiciaire Programme n° 166 85 -->
 
 <!-- tableau id=p085-t149 pages=85 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3126,7 +3046,6 @@ Un contrat d'objectif et de performance (COP) sera finalisé et présenté en co
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 87 -->
-<!-- entete-page: PROGRAMME 107 -->
 
 # Administration pénitentiaire
 
@@ -3145,7 +3064,6 @@ Un contrat d'objectif et de performance (COP) sera finalisé et présenté en co
 <!-- /sommaire -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Administration pénitentiaire Programme n° 107 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3166,7 +3084,6 @@ Dans le même temps, l’administration pénitentiaire continue de renforcer la 
 - renforcer la sécurité pénitentiaire.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Administration pénitentiaire Programme n° 107 89 -->
 
 ### 1. Favoriser la réinsertion
 
@@ -3181,7 +3098,6 @@ L’amélioration de la prise en charge des personnes sous main de justice et de
 Dans un contexte de forte surpopulation carcérale et face à l’évolution des publics hébergés (détenus violents, terroristes), l’administration pénitentiaire renforce l'efficacité des dispositifs de sécurité déployés dans les établissements pénitentiaires : dispositifs anti-projections, systèmes de radiocommunication, vidéosurveillance, brouilleurs de télécommunications illicites, portiques de détections, lutte anti-drones, sécurisation des abords.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Administration pénitentiaire Programme n° 107 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 En outre, de nouvelles équipes de sécurité pénitentiaire seront déployées au sein de structures prioritaires afin de prendre en charge certains détenus mais aussi pour assurer la sécurité intérieure et périmétrique des établissements pénitentiaires (dans le cadre juridique posé par la loi du 28 février 2017 relative à la sécurité publique) et prendre en charge les extractions judiciaires et médicales selon une doctrine unifiée. Par ailleurs, le renseignement pénitentiaire va continuer sa montée en charge en se structurant en service à compétence nationale : cette évolution doit permettre d’améliorer l’organisation du service (notamment au niveau déconcentré) tout en accélérant sa progression (autonomisation opérationnelle, notamment pour la mise en œuvre des techniques de recueil, poursuite des recrutements, création d’une filière, modernisation des systèmes d’information…). Enfin, la prise en charge spécifique relative aux détenus radicalisés se poursuit par le déploiement des quartiers d’évaluation de la radicalisation (QER) et des quartiers de prise en charge de la radicalisation (QPR). Elle est pilotée par la mission de lutte contre la radicalisation violente qui élabore et  met en œuvre les mesures du plan national de prévention de la radicalisation. La stratégie de prise en charge est renforcée autour de trois axes : le développement de modalités de prise en charge individualisée des profils prosélytes et dangereux, la mise en place de programmes de prévention de la radicalisation violente et le développement de programmes en milieu ouvert notamment par la création de centres de jour en région.
 
@@ -3220,7 +3136,6 @@ En outre, de nouvelles équipes de sécurité pénitentiaire seront déployées 
 ### INDICATEUR 3.3 Taux de détenus radicalisés ayant suivi un programme de prévention de la radicalisation violente
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 91 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3256,7 +3171,6 @@ L’action de l’administration pénitentiaire s’inscrira dans le cadre fixé
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -3299,7 +3213,6 @@ Ainsi, concernant le pourcentage de personnes placées sous écrou et condamnée
 De même, les cibles 2019 et 2020 relatives à l’indicateur de contexte « Pourcentage de personnes bénéficiant d'un aménagement de peine ou d'une libération sous contrainte à leur libération », ont été fixées à 27 %, soit 2 points supplémentaires par rapport à 2018.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 93 -->
 
 Outre l’augmentation du nombre de personnes bénéficiant d’un aménagement de peine, l’administration pénitentiaire préconise une diversification des aménagements de peine et notamment une augmentation du nombre de placement à l’extérieur (PE) et de semi-liberté (SL), le nombre de placements sous surveillance électronique (PSE) représentant actuellement plus de 80 % du nombre d’aménagements de peine.  Ainsi, une cible 2019 de 78,5 % pour les PSE, une cible de 13 % pour les mesures de semi-liberté et une cible de 8,5 % pour les mesures de PE ont été fixées.
 
@@ -3336,7 +3249,6 @@ Fréquence : annuelle
 La loi du 10 août 2011 introduisant l’article 741-1 du code de procédure pénale (CPP) fait obligation au SPIP de veiller à la continuité de prise en charge des PPSMJ par la remise d’une convocation à comparaître pour toute personne sortant de prison devant le SPIP territorialement compétent, dès lors que ladite personne avait fait l’objet d’une condamnation à une peine mixte ou qu’une mesure de sursis avec mise à l’épreuve était demeurée pendante au cours de la période de détention. La convocation ne saurait être supérieure à huit jours à compter de la libération s'il s'agit d'une personne condamnée ou ayant été condamnée pour une infraction pour laquelle le suivi socio-judiciaire est encouru, et ne peut être supérieure à un mois dans les autres cas. Le SPIP est alors saisi de la mesure par la convocation dans le cadre de l’article 741-1 du CPP. Un indicateur permettant de mesurer la continuité de prise en charge de la PPSMJ entre le milieu fermé et le milieu ouvert a été mis en place à compter du 1er janvier 2012, et a permis de constater que dans le cadre de la mise en œuvre de l’article 741-1 du CPP, les cas de non présentation de PPSMJ dans le délai de convocation restent limités. De manière générale, la procédure issue de l’article 741-1 du CPP est mise en œuvre de façon très satisfaisante par les services. Ainsi, pour l’année 2017, le résultat national de l’indicateur concernant la part de PPSMJ prises en charge dans les délais de convocation suivant leur libération s’élève à 86 % (respectivement de 85 % pour les PPSMJ convoquées à huit jours et de 89 % pour les PPSMJ convoquées à trente jours). Celui-ci est en hausse par rapport au résultat de l’année 2016 (+3,1 points).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Cette augmentation s’explique principalement par les différentes politiques et actions menées sur un plan organisationnel par les SPIP durant les années passées telles que la mise en place de réunions de travail entre SPIP et établissements pénitentiaires pour déterminer le rôle et les missions des différents acteurs, l’identification des raisons de non présentation des PPSMJ aux convocations, la rédaction de protocoles entre SPIP et établissements ou l’élaboration de procédures de service à destination des personnels des SPIP.
 
@@ -3375,7 +3287,6 @@ Plus précisément, les établissements ou les unités locales d’enseignement 
 Fréquence : annuelle
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 95 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3408,7 +3319,6 @@ Sources de données : données GENESIS
 Fréquence : mensuelle
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3443,7 +3353,6 @@ Pour l’année 2017, la proportion de personnes placées sous main de justice (
 Dans ce cadre, et compte tenu de la persistance des difficultés économiques, la prévision 2018 a été revue à la baisse (53%). Par ailleurs, l’analyse de cet indicateur reste limitée. En effet, il dépend du taux de renseignement effectué par les SPIP sur la plate-forme APPI. Celui-ci s’est nettement amélioré (passage de 28,8 % en 2011 à 56,5 % en 2017), même s’il doit continuer à progresser. Des actions sont mises en œuvre au niveau interrégional pour favoriser l’utilisation d’APPI et renforcer la fiabilisation des données qu’elle contient : actions de communication (sensibilisation des services sur l’importance du renseignement), de suivi et d’accompagnement (renforcement du rôle de l’encadrement des SPIP et du département des politiques d’insertion, de probation et de prévention de la récidive (DPIPPR), formations sur APPI, ...). Au niveau national, un plan d’action APPI et la mise à disposition d’un outil de pilotage devraient également permettre d’impliquer davantage les services dans cette démarche de fiabilisation des données saisies dans APPI.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 97 -->
 
 Toutefois, si la cible de cet indicateur peut difficilement augmenter de façon significative (cible 2020 fixée à 56 %), il est à noter que les victimes sont mieux prises en considération, au-delà de la réparation pécuniaire. Doit être spécifiquement mise en exergue dans ce cadre l’intégration de la justice restaurative par l’article 18 de la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales (article 10-1 du CPP). Ce modèle de justice apporte une réponse complémentaire au procès pénal, qui consiste à restaurer le lien social endommagé par l’infraction, à travers la mise en œuvre de différentes mesures associant la victime, l’auteur et la société.
 
@@ -3475,7 +3384,6 @@ Taux d'occupation des places en maison d’arrêt et quartiers maison d'arrêt :
 Mode de calcul : le taux d’occupation comprend au numérateur le nombre de détenus en maison d’arrêt et quartiers maison d’arrêt au 1 er janvier de l’année N + le nombre de détenus en maison d’arrêt et quartiers maison d’arrêt au 1 er janvier de l’année N +1. Le dénominateur est calculé en prenant le nombre de places (capacité opérationnelle) en maison d’arrêt et en quartiers maison d’arrêt au 1er janvier de l’année N + le nombre de places en maison d’arrêt et en quartiers maison d’arrêt au 1err janvier de l’année N+1.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Taux d'occupation des places en centre de détention et quartiers centre de détention :
 
@@ -3518,7 +3426,6 @@ La construction d’environ 7 000 places supplémentaires est prévue à horizon
 Pour la projection 2019-2020, la population des personnes écrouées détenues est une projection moyenne susceptible de varier en fonction de l’impact de la loi de programmation et de réforme pour la Justice. La mise en service des nouvelles cellules commencera à avoir un effet sur l’indicateur à partir de 2019-2020. Ainsi, une approche prudente des variations de la population pénale à moyen terme amène à fixer une prévision 2019 à 1,38 et de la cible 2020 à 1,42 ; elles devront être révisées dans le cadre du prochain exercice de performance.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 99 -->
 
 ### INDICATEUR 2.3 Taux d’établissements pénitentiaires labellisés dans le processus de "prise en charge et accompagnement des personnes détenues"
 
@@ -3562,7 +3469,6 @@ Mode de calcul : le taux d’occupation des unités de vie familiale (UVF) compt
 Le taux d’utilisation des parloirs familiaux est calculé avec au numérateur le nombre de ½ journées où le parloir est occupé au cours de l’année et au dénominateur le nombre de ½ journées où le parloir est accessible au cours de l’année (nombre de ½ journées d’ouverture).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Sources de données : agrégation de données de la sous-direction des missions
 
@@ -3603,7 +3509,6 @@ Fréquence : Annuelle.
 L’indicateur 2.5 a été mis en place à l’occasion du PAP 2019, la reprise par l’administration pénitentiaire des extractions judiciaires, longtemps assurées par le ministère de l’Intérieur, s’achevant en 2019. La prévision actualisée pour l’année 2018 est déterminée à partir de la tendance observée du mois de janvier au mois de juin de cette même année, période où des disparités fortes sont constatées d’un mois sur l’autre (exemple : 17,4 % en avril et 10,4 % en mai). Sur cette base, la cible 2019 correspond au niveau le plus élevé atteint sur 12 mois consécutifs (constaté de juillet 2017 à juin 2018).
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 101 -->
 
 Il convient de souligner que le service des systèmes d’information et de communication (SSIC) du secrétariat général a élaboré début 2018, avec la direction des services judiciaires, un vaste plan de déploiement de la visioconférence dans les juridictions et les établissements pénitentiaires. Ainsi, une large dotation en matériel sera mise à disposition d’ici à la fin de l’année 2019, en parallèle avec des travaux d’extension du débit des réseaux, permettant une meilleure qualité de son et d’image pour les utilisateurs et limitant les sorties de personnes détenues aux profils sensibles. Dans ce cadre, la cible 2020 a été fixée à la hausse (20 %).
 
@@ -3638,7 +3543,6 @@ Fréquence : annuelle
 Cet indicateur permet de mesurer la qualité de la garde et l’efficacité des dispositifs de sécurité mis en œuvre par l’administration pénitentiaire. Le suivi de l’indicateur hors établissement permet de disposer d’éléments complémentaires. Il y a lieu de préciser que l’ensemble des établissements pénitentiaires est retenu dans la base, y compris ceux dont le niveau de sécurisation est moins élevé, en cohérence avec la population hébergée et l’aménagement de la peine décidé par l’autorité judiciaire (quartier ou centre de semi-liberté notamment).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Les cibles ont été fixées au regard des réalisés des années précédentes et tiennent compte d’un contexte où l’accueil de profils extrêmement sensibles conduit l’administration à renforcer ses dispositifs de sécurité (sécurisation périmétrique, vidéoprotection, neutralisation des téléphones portables, drones…) et à développer le renseignement pénitentiaire.
 
@@ -3686,14 +3590,12 @@ Sources de données : Sous-direction de la sécurité pénitentiaire.
 Fréquence : Annuelle.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 103 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 Les mesures du plan national de prévention de la radicalisation (PNPR) du 23 février 2018 permettent la généralisation dans les 78 établissements d’accueil des détenus poursuivis pour des faits de terrorisme de programmes de prévention de la radicalisation violente (PPRV). Elles permettent aussi la création de nouveaux quartiers de prise en charge des personnes radicalisées (QPR), séparés de la détention ordinaire, dans lesquels les programmes de prise en charge et de désengagement de l’idéologie radicale seront développés en priorité selon des modalités renforcées (regroupement de 10 à 20 détenus dans des quartiers étanches de la détention ordinaire).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3722,7 +3624,6 @@ Les mesures du plan national de prévention de la radicalisation (PNPR) du 23 f�
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration pénitentiaire Programme n° 107 105 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3749,7 +3650,6 @@ Les mesures du plan national de prévention de la radicalisation (PNPR) du 23 f�
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p106-t237 pages=106 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3776,7 +3676,6 @@ Les mesures du plan national de prévention de la radicalisation (PNPR) du 23 f�
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 107 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3821,7 +3720,6 @@ Cette progression est liée notamment aux recrutements de 1 300 emplois supplém
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -3850,7 +3748,6 @@ Les transferts concernant le programme 107 en 2019 ont plusieurs finalités :
 -le financement de centres de jour, structures de milieu ouvert favorisant la réinsertion et l'acquisition des valeurs citoyennes, dédiées à l’accueil de personnes placées sous main de justice repérées comme radicalisées. Ce transfert provient du programme 216 « Conduite et pilotage des politiques de l'intérieur » à hauteur de 1 320 000 €.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 109 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -3891,7 +3788,6 @@ Filière de commandement : le projet de réforme statutaire prévoit une mise en
 Filière technique : le rythme et les volumes de promotions de corps n’ayant pas changé, la correction technique prise en compte au PAP 2018 demeure inchangée (9 ETPT de catégorie B passent en catégorie A et 24 ETPT de catégorie C passent en catégorie B).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Filière insertion et probation : le PAP 2018 prévoyait le passage de 3 707 ETPT de la catégorie B à la catégorie A en 2018 (3 644 conseillers pénitentiaires d’insertion et de probation et 63 assistants de service social). Compte tenu du décalage d’un an de la réforme au niveau interministériel, la correction technique 2019 consiste à effectuer cette bascule pour les créations autorisées au titre des schémas d’emplois 2018 (125 ETPT) et 2019 (148 ETPT).
 
@@ -3938,7 +3834,6 @@ Les entrées (3 634 ETP) prévues en 2019 comprennent, d’une part, le remplace
 La répartition par catégorie du nombre d’entrées et de sorties ne tient pas compte des plans de requalification, traités en corrections techniques (v. supra Emplois rémunérés par le programme).
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 111 -->
 
 ### HYPOTHÈSES DE SORTIES
 
@@ -3978,7 +3873,6 @@ Les services régionaux concentrent la majorité des ETPT alloués pour 2019 et 
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -4007,7 +3901,6 @@ L’impact budgétaire sur la contribution au CAS Pensions des transferts d’em
 Le montant des prestations sociales et allocations diverses s’élève à 10,1 M€. Il comprend notamment les prestations relatives aux allocations d’aide au retour à l’emploi, qui ont été versées en moyenne à 215 bénéficiaires par mois en 2017 pour un montant de 2,2 M€. 64 139 jours ont ainsi été indemnisés en 2017. L’augmentation de l’enveloppe prévue au titre des prestations sociales permettra notamment de couvrir la hausse du nombre de bénéficiaires observée en 2018.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 113 -->
 
 <!-- tableau id=p113-t140 pages=113 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4063,7 +3956,6 @@ Le GVT positif (ou effet de carrière) est estimé à 1,5 % en 2019, ce qui repr
 Au total, les crédits du titre 2 hors CAS Pensions du programme s’élèvent à 1 663 M€.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p114-t136 pages=114 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4104,7 +3996,6 @@ Les coûts figurant dans le tableau ci-dessus ne prennent pas en compte le coût
 L’ensemble des mesures indemnitaires sont issues du relevé de conclusions du 29 janvier 2018. Le montant de la mesure relative à la prime de fidélisation au bénéfice de certains agents de la filière de surveillance exerçant leur fonctions dans des établissements rencontrant des difficultés de recrutement est lié au débasage partiel du montant de la prime qu’il est prévu de verser d’ici la fin de l’année 2018 (+2,72 M€). En 2019, le montant du versement complémentaire sera donc de 0,69 M€ et concernera 680 agents. Au moment de la rédaction du présent document, le dispositif réglementaire n’a pas été complètement arrêté. Les mesures statutaires intègrent l’impact des plans de requalification portant sur les réformes des filières suivantes :
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 115 -->
 
 ### La filière insertion et probation
 
@@ -4155,7 +4046,6 @@ Le lot 2 de construction en AOT-LOA, lancé en octobre 2006, a permis la réalis
 - maison d’arrêt de 400 places au Mans (Coulaines), livrée en janvier 2010.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Le lot 3, réalisé dans le cadre d'un contrat de partenariat conclu en application de l’ordonnance n° 2004-559 du 17 juin 2004 et signé en février 2008, a permis la création de 1 996 places supplémentaires réparties sur les trois établissements suivants :
 
@@ -4194,7 +4084,6 @@ Les loyers ont commencé à être versés en 2009 pour les premiers sites des lo
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 117 -->
 
 <!-- tableau id=p117-t163 pages=117 -->
 - **Titre** : CONTRAT DE PARTENARIAT / CONSTRUCTION D'ETABLISSEMENTS PENITENTIAIRES : NOUVEAU PROGRAMME IMMOBILIER
@@ -4245,7 +4134,6 @@ Les loyers ont commencé à être versés en 2015 pour les premiers sites des lo
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -4285,7 +4173,6 @@ Explications suivant les repères du tableau ci-dessus : Les indicateurs immobil
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 119 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -4333,7 +4220,6 @@ La prévision du solde des engagements non couverts par des CP au 31 décembre 2
 - la couverture des marchés pluriannuels passés par les établissements en gestion publique à hauteur de131,4 M€ ;
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 S’agissant des marches de gestion déléguée (MGD), les engagements restant à couvrir au 31 décembre 2018 concernent les MGD 2015, MGD 2016 et MGD 2017. Les AE positionnées ont vocation à être couvertes par des CP au fur et à mesure du déroulement du marché, soit jusque fin 2021 et 2024 selon les marchés. Il est à noter que seul un engagement de 16,7 M€ est prévu en 2018 pour les travaux du poste central d’information de la maison d’arrêt de Fleury-Mérogis (marchés de conception, réalisation, exploitation/maintenance).
 
@@ -4356,7 +4242,6 @@ La part investissement et les intérêts intercalaires des loyers des établisse
 S’agissant des opérations immobilières, la programmation prévoit l’engagement de 821,7 M€ d’AE en 2019, à partir des AE ouvertes au PLF 2019 (116,5 M€) et du report des AE du programme immobilier pénitentiaire (705,2 M€).
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 121 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4392,7 +4277,6 @@ A titre de comparaison, au regard des dernières données disponibles du Conseil
 Le développement des alternatives à l’incarcération, et notamment du placement sous surveillance électronique, est un objectif de l’administration pénitentiaire ; au 1er juillet 2018, le taux global d’aménagement de peine s’élevait à 22,3 % des condamnés écroués. Les aménagements de peine relèvent toutefois de la seule compétence de l’autorité judiciaire, l’administration pénitentiaire étant chargée d’en assurer la mise en œuvre. Globalement, la part des peines effectuées hors détention devrait s’accroître grâce aux impacts du projet de loi de programmation et de réforme pour la justice.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p122-t140 pages=122 -->
 - **Titre** : La répartition par brique au sein de cette action est la suivante :
@@ -4440,7 +4324,6 @@ L’année 2018 devrait permettre, à droit constant, à 11 150 personnes (en mo
 Le PSE est le premier aménagement de peine sous écrou sur le territoire et concerne, au 1er juillet 2018, 11 322 personnes (dont 293 libérations sous contrainte) contre 10 791 au 1er juillet 2017, soit une hausse de 4,9 % en un an.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 123 -->
 
 En revanche, le placement sous surveillance électronique mobile n’est pas en soi un aménagement de peine. Ce dispositif vise à s’assurer que les personnes concernées respectent les obligations et interdictions imposées par l’autorité judiciaire. Le suivi et la surveillance à distance s’accompagnent nécessairement d’une prise en charge socio-éducative visant à favoriser une réinsertion sociale progressive. Cette mesure peut être prononcée dans le cadre d’une libération conditionnelle, d’une surveillance judiciaire ou d’un suivi socio-judiciaire, à ce stade.
 
@@ -4479,7 +4362,6 @@ Les autres financements dédiés à la sécurisation des établissements pénite
 - la poursuite de la sécurisation périmétrique des établissements pénitentiaires pour 1 M€ en AE=CP. ÉTABLISSEMENTS CONSTRUITS ET GÉRÉS EN AOT-LOA ET EN PPP (156,1 M€ en AE et en CP) En 2019, les montants des loyers de fonctionnement des 10 établissements des lots 1 à 3 (Roanne, Lyon Corbas, Nancy, Béziers, Poitiers, Le Havre, Le Mans, Lille-Annoeullin, Sud francilien et Nantes) s’élèvent à 110,3 M€ en AE et en CP. Les loyers des établissements de Valence, Riom et Beauvais (lots A et B), livrés en 2015, s’établissent à 32,5 M€. Le loyer de la maison d’arrêt de Paris-La-Santé s’élève à 12,7 M€.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les loyers imputés sur le titre 3 couvrent l’entretien et la maintenance, la contribution économique territoriale, les fluides, les services (pour les établissements du lot 3 uniquement) et les frais financiers des établissements concernés. Les dépenses relatives au coût d’investissement et aux intérêts intercalaires font l’objet d’une budgétisation en titre 5 (infra).
 
@@ -4514,7 +4396,6 @@ La programmation immobilière de l’administration pénitentiaire est marquée 
 - les opérations menées par les services déconcentrés (directions interrégionales des services pénitentiaires) : il s’agit de la conduite des opérations dédiées au maintien en conditions opérationnelles des établissements pénitentiaires, à leur sécurisation, leur pérennisation, leur mise aux normes réglementaires ainsi qu’à la mise en œuvre des dispositions juridiques propres à la prise en charge de la population pénale (règles pénitentiaires européennes, lutte contre les suicides, prévention des violences en détention, loi pénitentiaire, etc.) ;
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 125 -->
 
 - les opérations menées par l’Agence publique pour l’immobilier de la justice (APIJ) : il s’agit des grands programmes de construction visant à réduire le taux de sur-occupation des établissements actuels et à fermer et à fermer les établissements pénitentiaires les plus vétustes : Colmar-Mulhouse (projet de Lutterbach) ou Troyes. L’APIJ mène également de grands programmes de réhabilitation tels que ceux concernant les établissements de Paris-La-Santé ou les Baumettes (Marseille).
 
@@ -4559,7 +4440,6 @@ Les crédits inscrits en 2019 permettent de financer, selon le cas, les études 
 - centre pénitentiaire de Lutterbach ;
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 - centre pénitentiaire de Troyes ;
 
@@ -4612,7 +4492,6 @@ Les crédits de paiement correspondant à la part des loyers relative aux coûts
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 127 -->
 
 ACTION N° 02 24,8 %
 
@@ -4640,7 +4519,6 @@ Par ailleurs, il incombe à l’administration pénitentiaire de permettre aux s
 La mission de réinsertion sociale confiée à l’administration pénitentiaire s’appuie notamment sur l’insertion professionnelle, favorisée en détention par le travail pénitentiaire, la formation générale et une préparation active à la sortie.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 L’action 2 finance les activités proposées dans les établissements pénitentiaires pour préparer la réinsertion des publics qui leur sont confiés, celles-ci étant assurées soit directement par l’institution pénitentiaire, soit avec le concours d’autres administrations, collectivités territoriales ou associations. La population détenue peut présenter des difficultés de socialisation, une absence de formation initiale ou de qualification professionnelle qui obèrent sa capacité à s’intégrer durablement sur le marché du travail. Ces carences sont toutefois variables et nécessitent une prise en charge adaptée et individualisée par l’administration pénitentiaire. Les actions mises en œuvre sont ainsi de différentes natures.
 
@@ -4686,7 +4564,6 @@ L’administration pénitentiaire met également en application le « parcours d
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 129 -->
 
 <!-- tableau id=p129-t169 pages=129 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4724,7 +4601,6 @@ Le marché A est un marché multi-services et multi-techniques qui concerne 32 �
 - lot 2 : DISP de Paris et Rennes ;
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 - lot 3 : DISP de Lyon et Dijon ;
 
@@ -4767,7 +4643,6 @@ d) L’achèvement du marché dit MGD 08 :1,7 M€ en CP
 Le marché MGD 08 constituait une expérimentation d’un nouveau type de marché de gestion déléguée sur un nombre réduit de nouveaux établissements (Vendin-le-Vieil, Orléans-Saran et Beauvais). Depuis la mise en œuvre du MGD 2017, seuls les services à la personne de l’établissement de Beauvais demeurent dans le MGD 08. Ce marché s’achève le 20 juin 2019 et sera remplacé par le nouveau marché dit MGD 2019. En 2019, 1,7 M€ en CP sont prévus pour couvrir le premier semestre de fonctionnement.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 131 -->
 
 e) Le marché dit MGD 2019 (2019-2024) : 25 M€ en AE et 1,4 M€ en CP
 
@@ -4800,7 +4675,6 @@ Transport des détenus : 2,4 M€ en AE et en CP
 Cette dotation doit permettre de couvrir l’achat de carburant, d’entretien et de location ou d’acquisition de véhicules pour les établissements dans le cadre des transfèrements administratifs et médicaux de détenus. Pour une meilleure lisibilité en gestion, les deux transferts opérés dans le cadre de la dernière tranche de reprise des missions d’extractions judiciaires prévue dans les conditions arrêtées en mars 2017 par les ministres de la justice et de l’intérieur, sont positionnés sur cette dépense. Ces transferts à partir de la mission « sécurité » comprennent 16 emplois et une dotation de 0,06 M€ destinée à financer leur coût de fonctionnement ainsi que l’achat de nouveaux véhicules d’intervention. À l’issue de l’année 2019, les extractions judiciaires de l’ensemble des régions métropolitaines auront été reprises par l’administration pénitentiaire.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Pilotage des établissements en gestion publique : 79,0 M€ en AE et en CP
 
@@ -4833,7 +4707,6 @@ Enseignement :1,1 M€ en AE et en CP
 La rémunération des enseignants relève du ministère chargé de l’éducation nationale. Les dépenses assurées par l’administration pénitentiaire dans ce domaine recouvrent notamment l’achat de matériels d’enseignement et concernent à la fois les établissements en gestion déléguée et en gestion publique.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 133 -->
 
 Autres dépenses de réinsertion :16 M€ en AE et en CP
 
@@ -4863,7 +4736,6 @@ ACTION N° 04 11,5 %
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 L’action 4 vise deux axes prioritaires :
 
@@ -4914,7 +4786,6 @@ Elle comprend la formation des personnels de l’administration pénitentiaire, 
 Les dépenses imputées en titre 3 sur cette action regroupent la subvention pour charges de service public versée à l’École nationale de l’administration pénitentiaire et les dépenses liées au fonctionnement de l’administration centrale, du siège des directions interrégionales des services pénitentiaires et des services pénitentiaires d’insertion et de probation.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 135 -->
 
 LES DEPENSES DE FONCTIONNEMENT HORS ENAP (120,1 M€ en AE et 90,9 M€ en CP)
 
@@ -4947,7 +4818,6 @@ L’établissement, opérateur de l’État, reçoit une subvention pour charges
 - l’adhésion de l’ENAP aux prestations d’actions sociales interministérielles. A ce titre, un montant de 8 881 € a été transféré afin d’ouvrir le droit aux prestations sociales interministérielles aux agents de l’école.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p136-t127 pages=136 -->
 - **Titre** : OPÉRATEURS
@@ -5000,7 +4870,6 @@ L’établissement, opérateur de l’État, reçoit une subvention pour charges
 Rappel du schéma d’emplois 2019 en ETP 0
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Administration pénitentiaire Programme n° 107 137 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5043,7 +4912,6 @@ La subvention pour charges de service public couvre les dépenses de fonctionnem
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p138-t149 pages=138 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5064,7 +4932,6 @@ La subvention pour charges de service public couvre les dépenses de fonctionnem
 20 ETPT sont transférés du programme 107 (titre 2), vers son opérateur l’ENAP (titre 3), pour lui permettre de faire face à l’augmentation importante du nombre d’élèves sur la période 2018-2022 et de mettre en œuvre la réforme de la formation initiale des surveillants pénitentiaires (modification de la durée de la formation, 4 promotions par an à date fixe au lieu de 3).
 
 <!-- p. 139 -->
-<!-- entete-page: PROGRAMME 182 -->
 
 # Protection judiciaire de la jeunesse
 
@@ -5082,7 +4949,6 @@ La subvention pour charges de service public couvre les dépenses de fonctionnem
 <!-- /sommaire -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection judiciaire de la jeunesse Programme n° 182 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5107,7 +4973,6 @@ En PLF 2019, le programme bénéficie d’un budget de 720 M€ (hors contributi
 En 2019, la DPJJ poursuit son objectif de concertation entre les institutions intervenant dans le cadre de la justice des mineurs et des jeunes majeurs, que ce soit en matière civile ou pénale. Elle contribue activement à la définition d’une stratégie nationale de protection de l’enfance construite à partir des recommandations de la recherche et des corps d’inspection de l’État.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Protection judiciaire de la jeunesse Programme n° 182 141 -->
 
 Pour conforter la dynamique engagée par la note d’orientation du 30 septembre 2014, dont les axes clés sont l’individualisation de la prise en charge, la cohérence et la continuité du parcours éducatif de l’adolescent, la DPJJ continuera de mobiliser en 2019 l’ensemble de ses composantes autour de projets territoriaux et de services.
 
@@ -5140,7 +5005,6 @@ Pour répondre aux préconisations des autorités indépendantes de contrôle (c
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5159,7 +5023,6 @@ La place des activités est également réaffirmée comme outil mobilisable pour
 L’indicateur, à travers l’évolution du taux d’inscription dans un dispositif, qu’il soit de droit commun (relevant de l’Éducation nationale ou de l’insertion et de la formation professionnelle) ou plus spécialisé pour les mineurs qui ne pourraient y accéder dans l’immédiat, permet de mesurer l’atteinte de cet objectif. L’accord-cadre de partenariat pour l’insertion sociale et professionnelle des jeunes pris en charge signé le 7 mars 2017 entre le ministère du travail, de la justice et l’Union nationale des missions locales ainsi que la circulaire de partenariat entre la direction générale de l'enseignement scolaire (DGESCO) et la DPJJ, signée le 3 juillet 2015, permettent de conforter ces objectifs. Cette circulaire est accompagnée d’une note d’instruction de la DPJJ en date du 23 juillet 2015, qui comporte des indicateurs d’évaluation de la mise en œuvre du partenariat.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 143 -->
 
 L'efficacité finale de l'intervention éducative au pénal se mesure à la prévention de la réitération et de la récidive. L'axe de performance retenu est l'absence de réitération, de récidive et de nouvelles poursuites dans un délai d'un an suivant la fin de la dernière mesure éducative appliquée. Il y a récidive dès lors qu'une personne physique, déjà condamnée définitivement pour un délit ou crime, commet, dans un délai fixé par la loi, un crime ou un délit ou dans certaines conditions, une contravention de 5ème classe identique ou assimilée. La réitération, quant à elle, s'entend d'une personne qui commet une nouvelle infraction alors même que cette personne n'est pas condamnée définitivement pour une précédente infraction.
 
@@ -5197,7 +5060,6 @@ Cet indicateur mesure la réactivité dans la mise en œuvre des décisions judi
 - Le sous-indicateur 2 est relatif à l’ensemble des mesures de milieu ouvert et d’investigation prises dans un cadre pénal et soumises à l’article 12-3 de l’ordonnance du 2 février 1945 relative aux mineurs délinquants. L’objectif de cette nouvelle disposition législative est de renforcer la célérité et la qualité de l’action éducative menée à la suite du prononcé d’une décision de justice. Depuis le 1er janvier 2014, les services éducatifs ont vocation à recevoir et à prendre en charge le jeune et sa famille dans un délai de 5 jours à compter de la délivrance par le greffe d’une convocation au mineur et à sa famille. La mise en œuvre des mesures soumises à l’article 12-3 de l’ordonnance de 1945 n’a pas encore produit tous ses effets : les délais de mise à exécution des décisions des juges des enfants dépendent de la mise à disposition d’outils d’agendas partagés qui ne sont pas généralisés aujourd’hui.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 1.2 Taux d'inscription des jeunes pris en charge dans un dispositif d'insertion sociale et professionnelle ou de formation
 
@@ -5226,7 +5088,6 @@ Dans le prolongement de sa note d’orientation du 30 septembre 2014, la DPJJ fa
 Il convient de noter que les données de parcours sont très peu renseignées par les personnels éducatifs dans le logiciel GAME aujourd’hui (scolarité, formation professionnelle, emploi) et quand elles sont renseignées, elles sont peu mises à jour. Le projet de refonte du système d’information de la PJJ, avec l’application PARCOURS devrait permettre une plus grande incitation des personnels éducatifs à s’emparer de l’outil pour le suivi des mineurs dont ils ont la charge grâce notamment à un module d’évaluation de la prise en charge ainsi qu’à un module de rédaction/validation des écrits professionnels.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 145 -->
 
 ### INDICATEUR 1.3 mission
 
@@ -5263,7 +5124,6 @@ La prévention de la récidive et de la réitération est un des objectifs majeu
 L’article 17 de la loi n° 2016-297 du 14 mars 2016 relative à la protection de l’enfant prévoit qu’un protocole est conclu entre le président du conseil départemental, le préfet et l’ensemble des institutions et organismes concernés afin de mieux préparer et mieux accompagner l’accès à l’autonomie des jeunes sortant des dispositifs de l’aide sociale à l’enfance (ASE) ou de la PJJ. Ce protocole organise le partenariat entre les acteurs afin d’offrir aux jeunes de 16 à 21 ans une réponse globale en matière éducative, culturelle, sociale, de santé, de logement, de formation, d’emploi et de ressources. L’objectif est de favoriser au sein de ces territoires et au-delà des dispositifs spécifiques de prises en charge, l’émergence d’une approche globale de l’accompagnement, ainsi que de nouveaux modes de gouvernance et de coopération entre les acteurs locaux afin de favoriser l’accès des jeunes les plus vulnérables aux dispositifs de droit commun pour prévenir les risques de précarisation et de ruptures.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Enfin, un effort particulier sera fait en matière de gouvernance institutionnelle : parachèvement de la clarification des cadres hiérarchiques et fonctionnels, poursuite d’un management porteur de sens et centré sur la mise en œuvre de la continuité des parcours des jeunes.
 
@@ -5299,7 +5159,6 @@ De façon plus générale, l’élaboration et la généralisation de normes nat
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 147 -->
 
 Précisions méthodologiques
 
@@ -5341,7 +5200,6 @@ Précisions méthodologiques
 L’activité des services est mesurée différemment selon le type de mesure en nombre de journées de prise en charge pour les mesures de milieu ouvert du secteur public et les mesures de placement pour les deux secteurs.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Méthode de calcul des coûts complets : a – secteur public Le coût complet est obtenu en divisant l’ensemble des crédits associés à chaque activité (personnel, fonctionnement, investissement) par le nombre d’unités de l’activité (journées ou actes). Ces crédits intègrent des charges indirectes : le prorata des crédits de la fonction soutien relative à la gestion centralisée des personnels et des crédits de fonctionnement, ainsi que le prorata des crédits liés à la formation continue. b – secteur associatif Le financement des établissements et services du secteur associatif est établi sur la base d’un prix de journée ou d’un prix à l’acte. Les coûts complets sont des moyennes pondérées des paiements effectués dans chaque activité. Ils n’intègrent pas les coûts associés de la fonction soutien (tarification, pilotage). c – secteurs public et associatif habilité Concernant les centres éducatifs renforcés et les centres éducatifs fermés, les coûts complets des secteurs public et associatif habilité sont obtenus par des moyennes pondérées des résultats obtenus pour chaque secteur.
 
@@ -5354,7 +5212,6 @@ La masse salariale représente, de très loin, l’essentiel des dépenses. Pour
 L'évolution du dispositif de prise en charge (création de CEF, transformation des UEHC, remise à niveau du parc immobilier...) à partir de 2019 conduira à faire évoluer la cible pour 2020 qu’il est préférable de ne pas estimer à ce stade de la réforme. Il est par ailleurs envisagé de revoir le mode de calcul de cet indicateur.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection judiciaire de la jeunesse Programme n° 182 149 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5383,7 +5240,6 @@ L'évolution du dispositif de prise en charge (création de CEF, transformation 
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5410,7 +5266,6 @@ L'évolution du dispositif de prise en charge (création de CEF, transformation 
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection judiciaire de la jeunesse Programme n° 182 151 -->
 
 <!-- tableau id=p151-t237 pages=151 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5433,7 +5288,6 @@ L'évolution du dispositif de prise en charge (création de CEF, transformation 
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5474,7 +5328,6 @@ Pour l’année 2019, les crédits hors titre 2 s’élèvent, hors fonds de con
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 153 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -5518,7 +5371,6 @@ Il tient compte :
 - d’une bascule des effectifs d’éducateurs et d’assistants de service social de la catégorie « B métiers du greffe, de l'insertion et de l'éducatif » vers la catégorie « Personnels d'encadrement » (catégorie A) du fait de l’entrée en vigueur au 1er février 2019 de la réforme de la filière sociale.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p154-t149 pages=154 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -5565,7 +5417,6 @@ Les effectifs en administration centrale prennent en compte les deux transferts 
 Les effectifs régionaux comprennent les services éducatifs des 9 directions interrégionales ainsi que les effectifs de l’École nationale de protection judiciaire de la jeunesse.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 155 -->
 
 <!-- tableau id=p155-t136 pages=155 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -5620,7 +5471,6 @@ Les effectifs régionaux comprennent les services éducatifs des 9 directions in
 Il est prévu de verser au titre des allocations d’aide au retour à l’emploi (ARE) un montant de 4,62 M€ au bénéfice de 391 bénéficiaires.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p156-t140 pages=156 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5674,7 +5524,6 @@ Pour rappel, une économie identique à celle prévue en 2018 est attendue au ti
 Le taux de GVT positif est estimé à 2,1%, ce qui représente une augmentation de la masse salariale de 4,4 M€ hors CAS Pensions. Le montant lié au GVT négatif est estimé à -2,52 M€ (-1,2 % de la masse salariale). Le GVT solde s’élève ainsi à 1,89 M€.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 157 -->
 
 <!-- tableau id=p157-t136 pages=157 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5728,7 +5577,6 @@ L’action sociale de la mission «Justice» est entièrement financée par le p
 \1. Surface utile brute totale (parc domanial et locatif) : données issues de l’inventaire du patrimoine PJJ. Il s'agit du parc immobilier total comprenant également les biens immobiliers déclarés inutiles (8 043 m² SUB). 2. Surface utile nette. Elle intègre 4 271 m² déclarés inutiles. 3. Comprend les propriétés domaniales qu’utilise la PJJ (204 754 m² SUB) et qu’elle met à disposition (4 132 m² SUB). 4. Le ratio SUN / PT n’est pas renseigné car il n’est pas parlant dans le contexte de la PJJ.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 \5. Le coût prévisionnel de l’entretien courant comprend les travaux d’entretien d’infrastructure et de l’immobilier, l’achat de matériels consommables nécessaires à ces opérations, les contrôles réglementaires, ainsi que les dépenses de fluides et de nettoyage des locaux. 7. L’entretien lourd correspond aux travaux de réhabilitation que réalise la PJJ sur des emprises en propriété de l’État et en emphytéose au bénéfice de l’État (1 694 m² SUB). 8. L’augmentation de ce ratio traduit l’effort mis sur les remises en état et les réhabilitations de biens domaniaux nécessaires à la mission.
 
@@ -5737,7 +5585,6 @@ La PJJ optimise le patrimoine qu’elle utilise en aliénant les biens immobilie
 La mission de la PJJ nécessite des moyens immobiliers de natures très variées : immeubles de bureau pour les directions déconcentrées ; bureaux et salles utilisés pour recevoir, aider et orienter les mineurs et leurs familles dans les services de milieu ouvert (accueil, attente, entretien) ; ateliers et salles de classe pour les activités de jour et d’insertion ; locaux à sommeil, salles d’activité et de restauration pour les établissements de placement ; salles de cours pour l’École nationale de protection judiciaire de la jeunesse. Il est, dans le cas des services de la PJJ, peu pertinent d’appliquer indifféremment à ces locaux une seule et même norme et d’évaluer leur bonne utilisation au regard de la cible relative aux seuls immeubles de bureau. Ainsi, le ratio théorique SUN/SUB de 0,67 fixé par la direction de l’immobilier de l’État peut difficilement s’appliquer à un établissement de placement dans lequel l’essentiel des surfaces ne sert pas à des bureaux d’agents de l’État mais à accueillir les mineurs placés (chambres, salles à manger, salles d’activités, sanitaires…) ou des personnes extérieures comme les familles. Ainsi, les unités éducatives comprenant des surfaces dédiées aux mineurs pris en charge ou aux stagiaires, telles que les chambres, ateliers ou salles de cours, n’ont pas vocation à respecter les 12 m² par personne.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 159 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -5783,7 +5630,6 @@ L’évaluation des engagements non couverts par des paiements au 31 décembre 2
 - 0,8 M€ par des CP au-delà de 2021.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 - 6,6 M€ pour couvrir les engagements pluriannuels liés aux baux (dépenses de l’occupant) :
 
@@ -5822,7 +5668,6 @@ Pour l’année 2021, il restera à couvrir 6,3 M€ d’AE par des CP comme sui
 Au-delà de 2021, il restera 5,5 M€ de restes à payer en matière immobilière pour couvrir des engagements au titre des baux pluriannuels (dépenses de l’occupant).
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 161 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5854,7 +5699,6 @@ L’investigation est un acte d’instruction codifié (champ pénal) ou d’inf
 La mise en œuvre pluridisciplinaire de l’investigation est assurée par des éducateurs, des assistants de service social et des psychologues. Le respect du principe du débat contradictoire renforcé par le décret du 15 mars 2007 s’impose dans l’exercice de la mesure d’investigation.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p162-t156 pages=162 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5904,7 +5748,6 @@ La justification au premier euro est présentée en cinq blocs de dépenses corr
 S’agissant du secteur public, les dépenses de l’action 1 concernent pour 41 % les structures d’hébergement, pour 52 % le milieu ouvert, les 7 % restant correspondent aux actions éducatives menées dans les structures de pilotage.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 163 -->
 
 Répartition des coûts hors titre 2 du secteur public de l’action 1 par type de structures :
 
@@ -5927,7 +5770,6 @@ Ces crédits correspondent aux prestations réalisées par les établissements e
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p164-t114 pages=164 -->
 | Prévision de charges rattachées à l'exercice 2019 | Prévision de charges rattachées à l'exercice 2019 › Unité | Prévision de charges rattachées à l'exercice 2019 › Volume | Prévision de charges rattachées à l'exercice 2019 › Prix * › € | Prévision de charges rattachées à l'exercice 2019 › Coût › AE | Coût › CP |
@@ -5968,7 +5810,6 @@ Les crédits nécessaires aux nouvelles mesures s’élèvent à 6,9 M€. Ils s
 - le financement du surcoût issu de la prise en charge séquentielle en CEF : 0,5 M€ ;
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 165 -->
 
 - le renforcement de la pluridisciplinarité au sein des SIE associatifs, dans le cadre d’une révision des normes d’emploi de ces services : 2,6 M€ ;
 
@@ -6007,7 +5848,6 @@ Ces crédits permettront de poursuivre la réhabilitation des bâtiments éducat
 Les crédits du secteur public hors immobilier regroupent les dépenses des services d’hébergement et de milieu ouvert. Ils permettent de financer les dépenses liées directement ou indirectement à la prise en charge des jeunes.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Il s’agit de dépenses de fonctionnement estimées à 29,6 M€ en AE et 28,6 M€ en CP couvrant notamment :
 
@@ -6052,7 +5892,6 @@ Ils comprennent :
 - les gratifications allouées aux jeunes placés par décision judiciaire dans le secteur public de la PJJ conformément aux dispositions de l’arrêté du 27 décembre 2010 : 0,6 M€ en AE et CP ;
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 167 -->
 
 - la rémunération des stagiaires de la formation professionnelle : 2,3 M€ en AE et CP : Ces dépenses correspondent à des rémunérations de stages de formation professionnelle effectués par des jeunes sous main de justice et par des jeunes connus de la justice. Le montant de la rémunération varie selon l’âge du stagiaire. Le coût moyen d’un mois de stage est estimé à 410 €.
 
@@ -6090,7 +5929,6 @@ Les services déconcentrés jouent un rôle important dans le domaine des politi
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p168-t140 pages=168 -->
 - **Titre** : Le tableau ci-après détaille les crédits hors titre 2 de l’action 3 par titre :
@@ -6150,7 +5988,6 @@ Il s’agit des dépenses de fonctionnement estimées à 9,9 M€ en AE et 9,6 M
 Enfin, la brique comprend également des dépenses d’investissement (titre 5) à hauteur de 1,2 M€ en AE et CP. Elles correspondent principalement à l’acquisition de véhicules automobiles, en remplacement des véhicules anciens.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 169 -->
 
 ACTION N° 04 4,0 %
 
@@ -6209,7 +6046,6 @@ En matière d’enseignement supérieur, la PJJ met actuellement en œuvre trois
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 La justification au premier euro relative à l’action 4 est présentée en trois blocs de dépenses correspondant aux briques de budgétisation :
 
@@ -6244,7 +6080,6 @@ Ces crédits concernent le financement des dépenses relatives à la formation i
 Ces crédits concernent la subvention dédiée au financement du festival du film de l’éducation.
 
 <!-- p. 171 -->
-<!-- entete-page: PROGRAMME 101 -->
 
 # Accès au droit et à la justice
 
@@ -6262,7 +6097,6 @@ Ces crédits concernent la subvention dédiée au financement du festival du fil
 <!-- /sommaire -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Accès au droit et à la justice Programme n° 101 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6283,7 +6117,6 @@ La dématérialisation de l’aide juridictionnelle constituera un chantier prio
 Suite à la mission confiée aux inspections générales des finances et de la justice sur des pistes d’amélioration de l’aide juridictionnelle, seront également lancés des travaux pour une meilleure utilisation de l’assurance de protection juridique ainsi que sur l’évolution de la contractualisation avec les barreaux et l’expérimentation de structures d’avocats dédiées à la défense des bénéficiaires de l’aide juridictionnelle.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Accès au droit et à la justice Programme n° 101 173 -->
 
 Les progrès accomplis sont mesurés par les deux indicateurs de performance relatifs l’un au coût de traitement d’une décision d’aide juridictionnelle et l’autre au délai de traitement d’une demande d’aide juridictionnelle. De plus, le ministère de la justice continuera de suivre attentivement le troisième indicateur de performance qui concerne la mise en recouvrement des sommes avancées par l’État au titre de l’aide juridictionnelle.
 
@@ -6300,7 +6133,6 @@ L'aide aux victimes d’infractions pénales bénéficiera en 2019 d’un budget
 En outre, le budget alloué permettra de soutenir, d'une part, les travaux du comité mémoriel instauré par le Président de la République et chargé de réfléchir à la manière de commémorer les attentats et de rendre hommage aux victimes dans un esprit de rassemblement de l’ensemble de la Nation, et, d'autre part, aux côtés de cinq autres ministères, les travaux du futur centre national de ressources et de résilience, groupement d'intérêt public inscrit dans le plan interministériel d’aide aux victimes, qui aura pour tâche de recenser, promouvoir et diffuser les travaux de recherche, les savoirs et les pratiques en matière de prise en charge des victimes, notamment celles présentant un psycho-traumatisme. Enfin, lorsque, fin 2018,le déploiement des comités locaux d’aide aux victimes (CLAV) dans les départements et les collectivités d’outre-mer, prévu par le décret n° 2016-1056 du 3 août 2016 modifié, aura été achevé, la dynamique qui résulte de ce type de structure produira en 2019 son plein effet grâce à la valorisation des initiatives locales et à la coordination des diverses parties prenantes.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Accès au droit et à la justice Programme n° 101 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 Le soutien à la médiation familiale et aux espaces de rencontre parent(s) / enfant(s) constitue une réponse adaptée aux conflits qui peuvent se développer dans la sphère familiale et permet de maintenir les liens familiaux malgré les séparations ou les divorces. La mise en œuvre de cette politique repose essentiellement sur un réseau de 274 associations et services de médiation familiale ou espaces de rencontre parent(s) / enfant(s). L’objectif de ce réseau est de favoriser un règlement apaisé des conflits familiaux (médiation familiale) et le maintien des liens entre un enfant et son ou ses parent(s) dans des situations où ces derniers ne peuvent les accueillir à leur domicile (espaces de rencontre).
 
@@ -6323,7 +6155,6 @@ Après une progression exceptionnelle de 43 % entre 2017 et 2018, les crédits i
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès au droit et à la justice Programme n° 101 175 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6360,7 +6191,6 @@ La comparaison de la performance des différents BAJ en matière de délai de tr
 Afin que les BAJ prennent en compte cet objectif dans leur démarche de performance, celui-ci est systématiquement rappelé lors des dialogues de gestion. De plus, chaque trimestre, les données sur la durée moyenne de traitement, déclinées par BAJ au niveau du ressort de chaque cour d’appel, donnent lieu à un rapport d’analyse détaillée consultable sur le réseau intranet du ministère de la justice.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Pour s’assurer de l’atteinte de l’objectif, l’indicateur retenu mesure le pourcentage de BAJ qui, en moyenne, traitent les dossiers en moins de 60 jours. En 2017, le délai moyen de traitement des demandes d’aide juridictionnelle a été de 36 jours. Il traduit une amélioration par rapport à 2016 (39 jours). De même, la proportion de BAJ dépassant le seuil des 60 jours en 2017 (9,1 %) est en amélioration par rapport à 2016 (10,4%). La prévision pour 2019 et la cible pour 2020 correspondent au maintien de ce niveau de performance.
 
@@ -6393,7 +6223,6 @@ Source des données :
 Mode de calcul : Rapport de la masse salariale annuelle des BAJ au nombre annuel de décisions rendues, toutes natures confondues.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès au droit et à la justice Programme n° 101 177 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -6426,7 +6255,6 @@ Source des données :
 Le taux de mise en recouvrement des frais avancés par l’État observé en 2017 (5,4%) est inférieur à la prévision actualisée (> 7%) à l'occasion du PAP pour 2017. Cette diminution a une double origine : d'une part, la résorption progressive du stock de décisions recouvrables (pour l'ordre judiciaire, ce stock a diminué de 40 % de 2014 à 2017) ; d'autre part, l'évolution des dépenses d'aide juridictionnelle qui, du fait de la revalorisation de l'unité de valeur (UV) servant au calcul de la rétribution des avocats ainsi que du relèvement du plafond d'admission à l'aide juridictionnelle, croissent à un rythme supérieur à celui des avances engendrées par des décisions antérieures à la revalorisation de l'UV et au relèvement du plafond. Ces deux phénomènes étant transitoires, la prévision pour 2019 et la cible pour 2020 traduisent une remontée progressive du taux de recouvrement.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### OBJECTIF N° 3
 
@@ -6460,7 +6288,6 @@ Ministère de la justice, secrétariat général - service de l'expertise et de 
 Mode de calcul : Premier et second sous-indicateurs : rapport des deux nombres.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès au droit et à la justice Programme n° 101 179 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -6471,7 +6298,6 @@ Concernant le premier sous-indicateur, la cible pour l’année 2020 pour 2018 (
 En revanche, concernant le second sous-indicateur, la valeur observée en 2017 (53,3 %) révèle que la prévision actualisée pour cette année figurant dans le PAP pour 2018 (< 52 %) était trop ambitieuse. On constate, en effet, que l'appropriation et la mise en œuvre des changements organisationnels sont plus complexes dans certains ressorts et exigent davantage de temps. L'atteinte de la cible pour 2020 nécessitera une action volontariste en matière de conduite du changement.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6504,7 +6330,6 @@ En revanche, concernant le second sous-indicateur, la valeur observée en 2017 (
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès au droit et à la justice Programme n° 101 181 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6535,7 +6360,6 @@ En revanche, concernant le second sous-indicateur, la valeur observée en 2017 (
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p182-t237 pages=182 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6554,7 +6378,6 @@ En revanche, concernant le second sous-indicateur, la valeur observée en 2017 (
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès au droit et à la justice Programme n° 101 183 -->
 
 ### DÉPENSES FISCALES1
 
@@ -6580,7 +6403,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p184-t148 pages=184 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -6593,7 +6415,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 185 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6631,7 +6452,6 @@ Le programme 101 ne comporte pas de crédits titre 2 « dépenses de personnel �
 Aucune mesure de transfert n’est prévue dans le cadre du PLF 2019.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -6667,7 +6487,6 @@ Aucune mesure de transfert n’est prévue dans le cadre du PLF 2019.
 Les engagements non couverts par des paiements concernent la plateforme téléphonique « 08 victimes » et le dispositif de téléprotection des personnes en grave danger (TGD).
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 187 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6695,7 +6514,6 @@ Le montant de la contribution de l’État à la rétribution des auxiliaires de
 La loi du 10 juillet 1991 a dévolu aux barreaux la gestion des fonds versés par l’État pour rétribuer les avocats effectuant des missions d’aide juridictionnelle ou des missions relatives aux autres types d’intervention. L’État attribue à chaque barreau une dotation annuelle représentant la participation de ses membres. Cette dotation est versée à la caisse des règlements pécuniaires des avocats (CARPA) placée près du barreau et qui assure le règlement des rétributions dues aux avocats prêtant leur concours aux bénéficiaires de l’aide juridictionnelle.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 La prévision de dépense en faveur de l’aide juridictionnelle en 2019 est de 506,7 M€, financés par 423,7 M€ de crédits budgétaires (+ 27,9 M€ par rapport à la LFI de 2018, soit +7,1 %) et 83 M€ de ressources extra-budgétaires affectées au Conseil national des barreaux (stabilité par rapport à 2018).
 
@@ -6746,7 +6564,6 @@ Les dépenses de l’action « aide juridictionnelle » concernent :
 L'accroissement des admissions observé depuis 2015 s'explique essentiellement par le relèvement annuel du seuil d’admission à l’aide juridictionnelle.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 189 -->
 
 ### 1.1 – Rétribution de base des avocats via les CARPA (dépense : 407,1 M€ dont 323,5 M€ sur crédits budgétaires)
 
@@ -6795,7 +6612,6 @@ L’aide juridique prend en charge l’intervention de l’avocat auprès :
 - des personnes présentées devant le procureur de la République et suspectées d'avoir commis une infraction, – des personnes faisant l'objet d'une procédure de médiation ou de composition pénale.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 La dépense prévisionnelle traduit la stabilité de la dépense observée sur le moyen terme.
 
@@ -6837,7 +6653,6 @@ Dans un contexte où les demandes d’accès au droit se développent et concern
 Les CDAD ont pour objectif de développer, au plus près de l’usager, l’accès à l’information juridique dans tous types de lieux d’accès au droit. Tous les publics sont concernés, en particulier les personnes les plus vulnérables souvent confrontées à un cumul de difficultés juridiques et sociales nécessitant de maîtriser différents domaines du droit. Les crédits qui sont consacrés aux CDAD en 2019, stables par rapport à ceux de 2018, permettent de pérenniser le réseau des points d'accès au droit et, en particulier, de continuer à dispenser, au sein de juridictions, des consultations et des informations juridiques préalables ou alternatives à la saisine du juge et d’accompagner la transformation numérique du service public de la justice par le soutien aux publics les plus en difficulté.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 191 -->
 
 Les MJD assurent une présence judiciaire de proximité et concourent à la prévention de la délinquance, à l’aide aux victimes et à l'accès au droit. Les mesures alternatives aux poursuites et les actions tendant à la résolution amiable des conflits peuvent y prendre place.
 
@@ -6876,7 +6691,6 @@ Cette dotation servira à maintenir, voire à améliorer, la qualité du service
 - le maintien et le développement des consultations juridiques dispensées par les professions juridiques et judiciaires pour des publics particuliers, dans divers lieux de proximité et dans des établissements pénitentiaires ;
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 - la mise en place de dispositifs partenariaux, de dispositifs pluridisciplinaires et de projets portés par des CDAD, notamment pour faciliter l’accès des citoyens aux services publics numériques ;
 
@@ -6912,7 +6726,6 @@ La politique générale d’aide aux victimes s’appuie sur :
 Les crédits alloués en 2019 (28,3 M€) sont en progression de 0,6 M€ par rapport à la LFI 2018. Ils permettront de pérenniser l’action des associations locales. D’une part, le nombre de victimes d’infractions pénales continuera de progresser. D’autre part, leur prise en charge sera plus large avec un développement des consultations réalisées par des juristes, des psychologues et également du suivi social et administratif assuré le cas échéant par des travailleurs sociaux. Le renforcement du secteur associatif œuvrant à l'aide aux victimes, engagé en 2015, sera poursuivi en 2019. En effet, au-delà d’une information à caractère général sur leurs droits, il importe que les victimes les plus gravement traumatisées, et en premier lieu les victimes d'attentat, aient accès à une prise en charge pluridisciplinaire sur la durée. La dimension quantitative et qualitative de la prise en charge des victimes suppose de développer des outils de pilotage et d'évaluation du travail des associations.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 193 -->
 
 Conformément à l’article 706-15-4 du code de procédure pénale introduit par l’article 26 de la loi n° 2014-896 du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales, le ministère de la justice a mis en place des bureaux d’aide aux victimes (BAV) qui sont ouverts au sein de chaque tribunal de grande instance (TGI) et où des représentants d'une ou plusieurs associations d'aide aux victimes tiennent des permanences. Les BAV ont une mission d'information, d'aide et d'orientation de la victime tout au long de la procédure pénale et notamment au moment des audiences. Cependant, l’accompagnement des victimes ne saurait prendre fin une fois que la juridiction du premier degré a rendu sa décision. Pour éviter une rupture de la prise en charge des victimes d’infractions pénales, leur accompagnement lors des instances d’appel s’impose, en s’appuyant sur les BAV des TGI quand la cour d’appel est localisée au même endroit, ou par d'autres dispositions dans le cas contraire.
 
@@ -6933,7 +6746,6 @@ L’article 10-1 du code de procédure pénale offre « à une victime ainsi qu�
 S'agissant des victimes d'acte de terrorisme, l'instruction interministérielle du Premier ministre du 13 avril 2016 met l'accent sur une prise en charge globale des victimes ou de leurs proches depuis la survenance des faits jusqu’à la période post-crise. Dès l’activation de la cellule interministérielle d’aide aux victimes (CIAV), le secteur associatif contribue à cette prise en charge. La réactivité dans le temps de la gestion de la crise puis l’accompagnement dans la durée sous l'autorité du comité interministériel de suivi des victimes impliquent de disposer de professionnels qualifiés et aptes à agir avec les autres intervenants compétents, en lien avec le service de l'accès au droit et à la justice et de l'aide aux victimes (SADJAV) du ministère de la justice. Le programme 101 finance des actions duales comme la première orientation téléphonique, la mise en place sur tout le territoire de dispositifs pluridisciplinaires d'aide aux victimes en urgence, ou encore le renforcement des effectifs et des compétences du personnel associatif : en bénéficient les victimes d’attentat comme les autres victimes. Simultanément, au-delà de la communauté d'intervenants aux métiers divers effectuant le suivi post-crise et sur le long terme des victimes des attentats passés, des dispositifs spécifiques, qu’ils soient humains (par exemple, le réseau de référents « actes de terrorisme » prêts à intervenir à tout moment, dont l’animation incombe au niveau central et dont la couverture est nationale, l’expérience ayant démontré que les victimes et leurs familles sont originaires de tout le territoire) ou techniques (partage d'information sur les victimes entre les différents intervenants) doivent être constitués de manière permanente pour être mobilisés le plus rapidement possible en cas de besoin.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Enfin, le programme 101, aux côtés de cinq autres programmes budgétaires, soutiendra l'action du futur centre national de ressources et de résilience, dont la mise en place est confiée au DIAV et qui sera chargé de recenser, de promouvoir et de diffuser les travaux de recherche, les savoirs et les pratiques en matière de prise en charge des victimes, notamment celles présentant un psycho-traumatisme, afin de développer des contenus de formation et des référentiels.
 
@@ -6981,7 +6793,6 @@ Le financement du suivi des victimes par les associations locales se décompose 
 - suivre spécifiquement les victimes d’acte de terrorisme : ○ en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d'acte ;
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 195 -->
 
 - en développant au sein de chaque cour d'appel un dispositif pluridisciplinaire d'aide aux victimes en urgence, que ce soit sur les lieux des faits, à domicile, en hôpital ou dans les locaux de police (ce type de dépenses concerne aussi bien les victimes d'attentat que celles d'accident collectif, de violence conjugale, d'atteinte à l'intégrité physique ou d'un autre acte traumatisant) ;
 - en consolidant le réseau national de référents départementaux « actes de terrorisme » et en étendant son champ de compétences (par mise en commun de pratiques, échanges d'expériences, développement de nouveaux partenariats, etc.).
@@ -7027,7 +6838,6 @@ Cette action traduit la volonté, d’une part, de développer une résolution a
 Les crédits d’intervention en faveur des associations de médiation familiale et d’espaces de rencontre progressent de 4,2 % (+ 0,26 M€) par rapport à la LFI 2018.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### La résolution amiable des conflits dans le domaine familial
 
@@ -7065,7 +6875,6 @@ Les dépenses ont une double finalité :
 2 – Le partenariat (0,15M€) avec les fédérations et les associations nationales de médiation familiale et d’espaces de rencontre. En 2019, seront renouvelées les conventions avec les fédérations nationales de médiation familiale et d’espaces de rencontre, afin de dynamiser le réseau associatif et lui permettre de réaliser un travail de qualité dans l’intérêt des familles.
 
 <!-- p. 197 -->
-<!-- entete-page: PROGRAMME 310 -->
 
 # Conduite et pilotage de la politique de la justice
 
@@ -7084,7 +6893,6 @@ Les dépenses ont une double finalité :
 <!-- /sommaire -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conduite et pilotage de la politique de la justice Programme n° 310 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -7093,14 +6901,12 @@ Véronique MALBEC Secrétaire générale du ministère de la justice Responsable
 Placé sous la responsabilité du secrétaire général du ministère de la justice, le programme 310 « Conduite et pilotage de la politique de la justice» regroupe les moyens de l’état-major, du secrétariat général, des directions législatives et de services ou établissements d’intérêt commun pour le ministère, notamment les opérateurs immobiliers du ministère (l’Agence publique pour l’immobilier de la justice et l’Établissement public du palais de justice de Paris) ainsi que les crédits immobiliers de l’administration centrale, et finance deux fonctions transverses majeures pour l’ensemble du ministère : l’informatique ministérielle et l’action sociale. En PLF 2019, en cohérence avec le projet de loi et de programmation 2018-2022 et de réforme pour la justice, le programme bénéficie d'un budget de 431,5 M€ (hors contribution au CAS pensions) en augmentation de 41 M€ soit 10,5 %par rapport à la LFI 2018. Les crédits de rémunération (hors CAS pension) s’élèvent à 138,3 M€ (+3,3 %) tandis que les crédits hors masse salariale s’élèvent à 293,4 M€ (+14,2 %), Ces crédits supplémentaires vont permettre de renforcer les effectifs informatiques du ministère et la mise en œuvre des actions prioritaires du secrétariat général : la conduite du plan de transformation numérique du ministère et le développement de l’action sociale et de la santé sécurité au travail à destination de l’ensemble des agents. L’importance des recrutements et la constitution d’équipes projets pour la mise en œuvre du plan de transformation numérique rendent également nécessaire une extension des locaux. Enfin, le soutien apporté par les neuf délégations interrégionales (DIR-SG) aux juridictions et services territoriaux du ministère continuera à se renforcer pour répondre aux besoins des territoires. Le programme 310 bénéficie de la création de 98 emplois en 2019, dont 80 seront affectés au plan de transformation numérique (au service des systèmes d’information et de communication et dans les DIR-SG), 10 à la montée en puissance de l’agence nationale des techniques d’enquêtes numériques judiciaires (ANTENJ) et 8 au recrutement de psychologues du travail dans les DIR-SG. Les crédits informatiques du ministère atteignent 193 M€ dont 163 M€ pour le plan de transformation numérique (PTN) et 30 M€ pour la plateforme nationale d’interceptions judiciaires (PNIJ). L’effort réalisé pour la mise en œuvre du PTN est considérable, avec des crédits en progression de 28,6 %. Les crédits d’investissement du PTN (97,3 M€) sont retenus au titre du Grand plan d’investissement (GPI) de l’Etat, au service d’une justice simplifiée, plus lisible, plus accessible et plus efficace. La mise en œuvre du PTN s’articule autour de trois axes : l’adaptation du socle technique et des outils de travail (axe 1), les évolutions applicatives (axe 2) et le soutien aux utilisateurs (axe 3). Au titre de l’axe 1, la modernisation des infrastructures est un pré-requis indispensable pour améliorer la qualité et la fiabilité des services existants et notamment augmenter les débits réseaux pour fluidifier l’accès aux applications informatiques, améliorer le niveau de résilience en cas d’incident technique et renforcer les capacités des infrastructures d’hébergement.  L’effort engagé contribue aussi à la sécurisation des données, enjeu majeur de la participation du ministère à l’effort de protection des citoyens par une stratégie de cyberdéfense de ses systèmes d’information, de ses données et de ses télécommunications. Cet effort portera enfin, concernant l’environnement de travail numérique des agents, sur la fiabilisation des outils quotidiens (réseau, téléphonie, poste de travail), la mise à disposition de nouveaux matériels et la modernisation du réseau de visioconférence, afin de répondre aux attentes des agents, et de favoriser la mobilité intelligente, le travail agile et les économies d’énergie. D’ici fin 2019 près de 900 sites auront vu leur débit réseau augmenter d’un facteur 3 à 10 ; le parc de visio-conférence sera remis à niveau ; les outils de mobilité seront largement déployés dans les juridictions.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice PROJET ANNUEL DE PERFORMANCES Programme n° 310 199 -->
 
 Au titre de l’axe 2, relatif aux évolutions applicatives, le projet Portalis, pour la justice civile, permettra la refonte des outils métiers des juridictions et la généralisation des échanges électroniques avec les auxiliaires de justice et les justiciables. S’agissant de la justice pénale, un important programme « procédure pénale numérique » est lancé avec le ministère de l’intérieur pour permettre à terme une dématérialisation de bout en bout de la chaîne pénale. Dans le domaine pénitentiaire, le projet de numérique en détention facilitera certains actes de la vie courante tant pour les détenus que pour leurs proches (cantine, parloir...) et la plateforme du travail d’intérêt général (TIG) permettra de développer le recours à cette peine alternative à la détention. La refonte de l’application du casier judiciaire (ASTREA), la dématérialisation de l’aide juridictionnelle (SIAJ), l’archivage et la signature électronique constituent également des projets prioritaires du ministère. Enfin, les applications devront être adaptées aux évolutions procédurales et organisationnelles inscrites dans le projet de loi de programmation 2018-2022 et de réforme pour la justice. Des étapes importantes seront franchies en 2018-2019 : les bulletins B3 du casier judiciaire seront dématérialisés ; les justiciables pourront consulter en ligne l’avancement de leurs procédures grâce au portail du justiciable ; la communication électronique avec les avocats sera généralisée ; l’application de la chaîne pénale Cassiopée sera déployée pour le contentieux en appel ; deux sites pilotes expérimenteront la dématérialisation native de la procédure pénale ; la dématérialisation des demandes d’aide juridictionnelle sera mise en place ; la plateforme du TIG sera déployée ; les premiers services du numérique en détention seront conçus et expérimentés dans trois établissements pilotes. L’axe 3, enfin, concerne des actions d’accompagnement et de soutien aux utilisateurs sur différents aspects : structuration de la chaîne de support et de maintenance, accompagnement des personnels au changement numérique, et mise en place d’une gouvernance responsable des systèmes d’information. La refonte de la chaîne de soutien informatique, qui fait intervenir à la fois le support central, les délégations interrégionales du secrétariat général et les correspondants informatiques des juridictions et services de l’administration pénitentiaire et de la protection judiciaire de la jeunesse, est un enjeu majeur. Un groupe de travail, animé par le secrétariat général, en collaboration avec le Conseil général de l’économie et la direction interministérielle du numérique et du système d’information et de communication de l’État, et associant les directions à réseau et des représentants des cours d’appel et directions interrégionales, commencera ses travaux en septembre 2018 pour la préparer.
 
 La politique d’action sociale et d’accompagnement du handicap est également identifiée comme un axe fort pour apporter un soutien constant aux personnels avec une ressource portée à 27,4 M€ soit une augmentation de 10 % par rapport à la LFI 2018. Les ressources permettront notamment en 2019 de poursuivre les actions en matière de logement social et de restauration collective. La réservation de places en crèches s’amplifie pour répondre aux attentes exprimées par les personnels. Enfin, le montant des crédits obtenus dans le cadre du projet de loi de programmation 2018-2022 et de réforme pour la justice auquel s’ajoutent les montants de la convention avec le Fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) est de nature à soutenir une politique active en faveur du handicap, qui a déjà permis d’atteindre, pour la première fois en 2017, l’obligation légale d’emploi de 6 % de personnes en situation de handicap. La politique de rationalisation immobilière du ministère se poursuit avec l’élaboration d’un schéma pluriannuel de stratégie immobilière (SPSI) de l’administration centrale intégrant les délégations interrégionales (DIR-SG) pour 2019-2023. Après le regroupement des services centraux parisiens sur deux sites, Vendôme et le parc du Millénaire, dans le cadre de l’opération « Chancellerie 2015 », des surfaces supplémentaires sont désormais nécessaires pour faire face aux recrutements, notamment pour le renseignement pénitentiaire, l’ANTENJ et le développement des grands projets informatiques. La prise à bail de surfaces complémentaires au parc des portes de Paris, à proximité du parc du Millénaire, permet de répondre à ce besoin, dans l’attente d’un regroupement de ces services dans un ensemble cohérent et rationalisé au sein même du parc du Millénaire, qui devrait pouvoir se concrétiser en 2020. Cette extension s’accompagne d’un travail important de réallocation des espaces pour l’ensemble des implantations de l’administration centrale. Un plan de rénovation et de réhabilitation en profondeur du site historique de Vendôme est engagé depuis 2018 avec une réalisation progressive sur la période 2019-2022. Après la réalisation de travaux de clos et couvert sur l’hôtel de Bourvallais en 2018, 2019 sera consacré à la rénovation des façades de la place Vendôme. Enfin, l’installation des archives du ministère sur le nouveau site d’archivage de Russy-Bémont (Oise), se poursuit avec la perspective d’un aménagement de l’intégralité du site en 2022.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conduite et pilotage de la politique de la justice Programme n° 310 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 2019 est une année décisive pour la mise en place des neuf délégations interrégionales (DIR-SG), créées au 1er  janvier 2018 dans le cadre de la réforme du secrétariat général. Ces délégations sont des services territoriaux d’appui aux juridictions et aux services pénitentiaires et de la protection judiciaire de la jeunesse (PJJ), chargés de la mise en œuvre des politiques du secrétariat général (support informatique, immobilier, action sociale, formation, santé et sécurité au travail, exécution budgétaire et comptable, achats) dans leur ressort de compétence. L’élaboration des contrats de service des DIR-SG avec les Cours d’appel et les directions interrégionales se poursuit en vue de leur signature en 2019. Les DIR-SG devront exercer pleinement leurs compétences, étendues en 2018, notamment s’agissant de l’amélioration du support informatique et de la reprise du soutien des postes informatiques en milieu fermé, de la conduite des opérations d’investissement immobilier pour la PJJ et les immeubles tertiaires de l’administration pénitentiaire, du développement de la formation continue généraliste, et de l’optimisation des achats.
 
@@ -7123,7 +6929,6 @@ La politique d’action sociale et d’accompagnement du handicap est également
 ### INDICATEUR 1.7 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 201 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7174,7 +6979,6 @@ Mode de calcul : les projets servant de base au calcul des taux portent sur des 
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Les projets en dépassements de coûts (de plus de 5 %) sont les suivants: Douai (modification du périmètre de l’opération, appel d’offres travaux infructueux et interruption de chantier suite à la découverte d’éléments structuraux durant la phase de démolition), Lisieux (intégration des travaux de dépollution), Pointe-à-Pitre (évolution des effectifs et intégration du tribunal d’instance dans le périmètre de l’opération) et Saint-Malo (prise en compte du plan de prévention des risques littoraux). Les projets en retard (de plus de 6 mois) sont les suivants: Aix-Carnot (décalage de planning lié à la contrainte budgétaire), Douai (modification du périmètre de l’opération, appel d’offres travaux infructueux et interruption de chanter suite à la découverte d’éléments structuraux durant la phase de démolition), Lisieux (décalage de planning lié à la contrainte budgétaire), Pointe-à-Pitre (décalage de planning lié à la contrainte budgétaire), Saint-Malo (décalage de planning lié à la contrainte budgétaire), Poitiers (décalage de planning lié à la contrainte budgétaire), Mont-de-Marsan (décalage de planning lié à la contrainte budgétaire) et Lille (évolution des effectifs et décalage de la notification du marché de maitrise d’œuvre).
 
@@ -7212,7 +7016,6 @@ Les projets en dépassements de coûts (de plus de 5 %) sont les suivants: Douai
 Les projets en dépassements de coûts (de plus de 5 %) sont les suivants: CFS - Centre francilien de sécurité- (sous-estimation du coût travaux), Ducos (appel d’offres infructueux), Fleury CJD (évolution du programme), Lille-Loos (intégration d’un QPS dans le cadre du PEI) et QSL SPIP Nanterre (difficultés de chantier). Les projets en retard (de plus de 6 mois) sont les suivants: Ducos (appel d’offres infructueux et difficultés de chantier lié au site occupé), Baumettes 3 (stabilisation du programme), Basse-Terre (stabilisation du programme), CFS (reprise des études suite à la sous-estimation du budget travaux).
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 203 -->
 
 ### INDICATEUR 1.2 Dépense de soutien logistique par agent d’administration centrale
 
@@ -7271,7 +7074,6 @@ Précisions méthodologiques
 Mode de calcul : Les données sont basées sur les gains relatifs aux actions achats au sein du ministère de la justice appelés « gains achats ». Ces gains concernent les marchés publics (et assimilés) et les actions de progrès. Il s’agit de valoriser l’action de l’acheteur à travers les leviers utilisés (standardisation, mutualisation, négociation, meilleure définition du besoin, etc.). La principale méthode de calcul est fondée sur la comparaison entre un montant de référence et un nouveau montant obtenu après l’intervention de l’acheteur. L’écart de prix ou de coût est multiplié par le volume prévisionnel annuel. Est ainsi calculé un « gain achat base 12 mois » comptabilisé une seule fois, pour l’année de réalisation (notification pour les marchés).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 La collecte des données se fait au travers du logiciel impact, instrument de la mesure de la performance achats.
 
@@ -7305,7 +7107,6 @@ Source des données : secrétariat général, service des systèmes d'informatio
 - CASSIOPEE, dans son périmètre initial visant l’ensemble des tribunaux de grande instance (TGI) a été terminé en 2013. L’application CASSIOPEE, même si elle continue à bénéficier d’évolutions fonctionnelles sur ce volet TGI, est passée en maintenance. Le projet CASSIOPEE v2 visant à son extension aux cours d’appel et cour d’assises a débuté en 2014. La partie chambre des appels correctionnels est en cours de déploiement. La partie cour d’assises risque de devoir être revue pour tenir compte de l’expérimentation du Tribunal criminel départemental prévu par le projet de loi de programmation 2018-2022 et de réforme pour la Justice). Par ailleurs, l’application CASSIOPEE va devoir prendre en compte de nouveaux objectifs, notamment les impacts du programme procédure pénale numérique (PPN) de grande ampleur initié conjointement par les ministères de l’intérieur et de la justice en vue de dématérialiser de bout en bout l’ensemble de la procédure pénale.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 205 -->
 
 Pour le calcul de l’indicateur 1.4, seul le périmètre lié à la réalisation de Cassiopée v2 (cours d’appel et cour d’assises) a été pris en compte, le coût de réalisation de CASSIOPEE TGI a été exclu, ainsi que les réalisations liées aux nouveaux objectifs. Ils seront pris en compte dans un nouveau projet qui fera l’objet d’un suivi de performance.
 
@@ -7327,7 +7128,6 @@ Pour le calcul de l’indicateur 1.4, seul le périmètre lié à la réalisatio
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -7352,7 +7152,6 @@ Précisions méthodologiques
 Mode de calcul :  le ratio s’obtient par le rapport des effectifs gérants sur les effectifs gérés. Les effectifs gérants comprennent les effectifs du service des ressources humaines ainsi que ceux du pilotage et de soutien de proximité consacrant une partie de leur temps à la gestion des ressources humaines des personnels affectés en administration centrale. Les effectifs gérés sont les effectifs consommant le plafond d’autorisation d’emplois. Sont donc inclus les agents détachés entrants et les agents mis à disposition sortants. Ne sont pas comptabilisés les agents détachés sortants et les agents mis à disposition entrants qui ne consomment pas le plafond d'emplois.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 207 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -7389,7 +7188,6 @@ Le ministère de la justice mène depuis de nombreuses années une politique vol
 Au sein du ministère de la justice, le handicap est traité dans le domaine de la gestion des ressources humaines, en vue de l’insertion professionnelle avec l’objectif du maintien dans l’emploi des personnes en situation de handicap. Il s’agit de compenser le handicap en valorisant les compétences de chaque agent en situation de handicap comme pour tout agent du ministère de la justice.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Au cours de l’année 2017, le ministère a organisé de façon plus efficiente la prise en charge des personnels en situation de handicap avec la mise en place des 9 référents hygiène, sécurité, conditions de travail et handicap (HSCTH) dans les départements des ressources humaines et de l’action sociale (DRHAS) au sein des délégations interrégionales du secrétariat général (DIR-SG). Puis en 2018, la mission handicap du secrétariat général s’est renforcée avec le recrutement d’un chargé de mission pour assister la référente ministérielle dans la mise en place des marchés publics sur les sujets du handicap et consolider le déploiement des actions de la politique handicap en coordination avec les DRHAS.
 
@@ -7412,7 +7210,6 @@ Cette politique d’insertion se confirme par les efforts importants réalisés 
 Il convient de noter que la prévision 2018 actualisée montre une évolution plus importante que celle initialement envisagée.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage de la politique de la justice Programme n° 310 209 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7447,7 +7244,6 @@ Il convient de noter que la prévision 2018 actualisée montre une évolution pl
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -7480,7 +7276,6 @@ Il convient de noter que la prévision 2018 actualisée montre une évolution pl
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage de la politique de la justice Programme n° 310 211 -->
 
 <!-- tableau id=p211-t237 pages=211 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -7505,7 +7300,6 @@ Il convient de noter que la prévision 2018 actualisée montre une évolution pl
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7546,7 +7340,6 @@ Ces créations d’emplois ont pour objet :
 Les crédits hors titre 2 du programme 310 sont destinés à financer le fonctionnement de l’administration centrale du ministère de la justice (investissement et fonctionnement informatiques, dépenses immobilières, dépenses d’action sociale au profit des agents et frais généraux de l’administration centrale).
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 213 -->
 
 Pour l’année 2019, les crédits hors titre 2 du programme 310 (hors fonds de concours et attributions de produits attendus) s’élèvent à 274,14 M€ en AE et 293,39 M€ en CP, soit une augmentation de 14,32 % en CP par rapport à la LFI 2018.
 
@@ -7577,7 +7370,6 @@ Pour le hors titre 2 : +1,3 M€ destinés au renforcement des effectifs de l’
 Pour le titre 2 : -44 ETPT correspondant à un montant total de crédits T2 de -2,03 M€ dont : -30 ETPT, pour un montant total de -1,44 M€, dans le cadre du déploiement des services facturiers transférés des départements des achats et de l'exécution budgétaire et comptable (DAEBC) des délégations interrégionales du secrétariat général vers les directions régionales des finances publiques (programme 156 « Gestion fiscale et financière de l’État et du secteur public local » ; -10 ETPT, pour un montant total de -0,33 M€, en vue du transfert des fonctions support du réseau de l’État à l'étranger (programme 105 «  Action de la France en Europe et dans le monde ») ; -2 ETPT, pour un montant total de -0,13 M€, dans le cadre de la réforme de la gestion des retraites de l’État (programme 156 « Gestion fiscale et financière de l’État et du secteur public local) ; -2 ETPT, pour un montant total de -0,13 M€, pour la montée en puissance du service technique national de captation judiciaire (programme 176 « Police nationale »).
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Pour le hors titre 2 :
 
@@ -7630,7 +7422,6 @@ La répartition des 2 363 ETPT s’établit comme suit :
 La part des contractuels dans l’effectif est en moyenne de 31 % (60 % pour les personnels d’encadrement concernant surtout les emplois au titre du plan de transformation numérique du ministère ;6 % pour les personnels de greffe, de l’insertion et de l’éducatif ; 26 % pour les personnels administratifs équivalents à la catégorie B et C).
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 215 -->
 
 <!-- tableau id=p215-t149 pages=215 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -7693,7 +7484,6 @@ Les effectifs des délégations interrégionales du secrétariat général (au n
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Source IRHIS (*) Effectifs physiques des agents d'administration centrale gérés par le programme 310 et consommant le plafond d'emplois du programme 310.
 
@@ -7736,7 +7526,6 @@ Effectifs gérés : seuls les effectifs consommant le plafond d'autorisation d'e
 En 2019, le montant prévisionnel des prestations relatives aux allocations d’aide au retour à l’emploi (ARE) est de 1 M€.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 217 -->
 
 <!-- tableau id=p217-t140 pages=217 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -7778,7 +7567,6 @@ La ligne « Autres » (-1,7 M€) de la rubrique « Débasage des dépenses au p
 La ligne « Autres » (1,6 M€) de la rubrique « Rebasage des dépenses atypiques – Hors GIPA » comprend le remboursement des rémunérations d’agents mis à disposition dans les délégations interrégionales du secrétariat général du ministère de la justice (2,2 M€), notamment par le programme 107 « Administration pénitentiaire »,  les rétablissements de crédits (-1 M€) liés au remboursement par d’autres programmes des rémunérations d’agents mis à disposition ainsi que les crédits pour la rémunération des apprentis (0,4 M€). La ligne « Autres » (1 M€) de la rubrique« Autres  variations des dépenses de personnel comprend un montant de 0,6 M€ pour financer les repyramidages liés aux transferts d’emplois relatifs à la réforme du secrétariat général et un montant de 0,36 M€ permettant le recrutement de 5 ETP au titre du rattrapage de la sous-exécution 2018 (ces emplois avaient été gagés en gestion 2018 pour permettre le recrutement de 5 emplois par l’APIJ destinés à compenser les absences liés au congés de maladie, de maternité, etc.). Pour rappel, une économie identique à celle prévue en 2018 est attendue au titre du jour de carence pour maladie des agents publics (-0,07 M€).
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p218-t136 pages=218 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -7831,7 +7619,6 @@ Les mesures catégorielles concernent :
 L’action sociale en faveur des personnels du ministère de la justice (27,43 M€ hors titre 2 en 2019) est retracée par l’action 10 du programme 310. En 2019, ces crédits font l’objet d’une nouvelle répartition avec la médecine de prévention qui est désormais intégrée dans la ligne  « Prévention / secours ».
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 219 -->
 
 La ligne « Autres » intègre dorénavant les crédits pour l’action en faveur des personnes en situation de handicap (hors fonds de concours pour l’insertion des personnes handicapées dans la fonction publique). Elle comprend en oure les dépenses ayant trait à la famille et aux vacances.
 
@@ -7870,7 +7657,6 @@ Le marché initial lié au développement de la plateforme nationale des interce
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### PROJET DE DÉVELOPPEMENT DE LA PNIJ DE NOUVELLE GÉNÉRATION (V2) (2018-2025)
 
@@ -7917,7 +7703,6 @@ En parallèle de la conception de la nouvelle plateforme, la définition d’un 
 CASSIOPEE, dans son périmètre initial visant l’ensemble des tribunaux de grande instance (TGI) a été terminé en 2013. L’application CASSIOPEE, même si elle continue à bénéficier d’évolutions fonctionnelles sur ce volet TGI, est passée en maintenance.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 221 -->
 
 Le projet CASSIOPEE v2 visant à son extension aux cours d’appel et cours d’assises a débuté en 2014. La partie chambre des appels correctionnels est en cours de déploiement. Une accélération de cette phase est en cours d’étude.
 
@@ -7968,7 +7753,6 @@ En 2012 ont été mis en service à titre expérimental d'une part les premiers 
 Avec la mise en place des échanges des pièces d'exécution entre CASSIOPÉE et le casier, expérimentés depuis fin 2014 et qui seront généralisés en 2018, est sur le point d’être atteinte l'ultime étape du projet d'évolution décidé en 2008 sur le socle technologique actuel, construit en 1995.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Pour aller plus loin, et notamment permettre l'ouverture du casier 24 heures sur 24, 7 jours sur 7, permettre une traçabilité des consultations assurant la protection des données personnelles, et étendre les possibilités d'utilisation de la consultation en ligne des bulletins B1 par les magistrats, il est devenu nécessaire de refondre complètement l'architecture technique du casier.
 
@@ -8013,7 +7797,6 @@ Avec le déploiement d'Harmonie, achevé depuis 2013 pour l'ensemble des agents,
 Le nouvel objectif de la direction de projet, en conformité avec les objectifs fixés en RIM de juin 2014, est d'intégrer la pré-liquidation de la paye pour s'interfacer avec l'application PAY de la DGFiP et demain PAYSAGE. L'intégration de la pré-liquidation de la paye dans le SIRH devrait entraîner une fusion des métiers, génératrice de gain. En parallèle, il s'agit d'enrichir les fonctionnalités communes à tous les corps, notamment en matière de gestion de la formation continue, de la gestion des congés et de la gestion des temps, d'interfacer le système avec l'annuaire «pages blanches» qui délivre les identités numériques et les habilitations permettant les accès au système d'information et d'étudier la prise en compte des collaborateurs occasionnels du service public lorsqu'ils ont vocation à être rémunérés en titre 2.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 223 -->
 
 Dans le cadre du plan de transformation numérique du ministère de la justice, prévu entre 2018 et 2022, une nouvelle version du SIRH Harmonie mettra en œuvre le dossier dématérialisé de l'agent, projet interministériel DIADEM et développera le portail agent pour accroître l'offre de service : vœux de mobilité, demande de congé, demande de formation, demande administrative, consultation de la fiche carrière.
 
@@ -8058,7 +7841,6 @@ Le projet est découpé en plusieurs versions successives apportant chacune son 
 En particulier, la version 2, déployée en 2018, a vocation à améliorer considérablement le fonctionnement des SAUJ, puisqu'elle permettra au greffe de toute juridiction d'obtenir des informations sur toute procédure traitée par une autre juridiction, et ainsi renseigner plus efficacement les justiciables. Dès fin 2018, les justiciables pourront également avoir accès en ligne à des informations sur les affaires civiles et pénales qui les concernent et pourront commencer à saisir en ligne les juridictions (notamment pour des constitutions de partie civile).
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Dans les prochaines années, l’application PORTALIS devra par ailleurs prendre en compte certains des impacts de la future loi de programmation pour la justice. En premier lieu, elle devra mettre en œuvre la refonte globale de la procédure civile. Par ailleurs des dispositions nouvelles pourront amener des développements complémentaires ou des outils connexes (injonctions de payer, saisies-rémunérations, petits litiges, …). Des coûts complémentaires, de l’ordre de 30 M€, non inclus dans les chiffres indiqués dans le tableau, sont à prévoir.
 
@@ -8108,7 +7890,6 @@ L’archivage de ces données numériques doit aller au-delà de leur seule cons
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 225 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -8161,7 +7942,6 @@ Le coût total d'acquisition du bâtiment est de 241,5 M€ et se décompose com
 - 5 M€ correspondant à un complément d'avance preneur.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -8202,7 +7982,6 @@ Méthode de calcul : Les immeubles pris en compte dans le calcul des surfaces so
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 227 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -8244,7 +8023,6 @@ Les engagements sur années antérieures à 2019 non couverts par des crédits d
 - Les projets informatiques correspondant à des opérations d’investissement dont en particulier le lancement du plan de transformation numérique (PTN).
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8284,7 +8062,6 @@ DEPENSES D'INTERVENTION
 Ce poste recouvre le soutien de la garde des sceaux aux associations. Il retrace les dépenses induites par l'allocation de subventions pour les actions de portée nationale, en lien avec les activités et politiques publiques portées par le ministère de la justice. La nette diminution des crédits par rapport à 2018 s’explique par un redéploiement des contributions aux organismes internationaux et européens sur l’action 3 « Évaluation, contrôle, études et recherche ».
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 229 -->
 
 ACTION N° 02 5,8 %
 
@@ -8333,7 +8110,6 @@ EFFECTIFS
 Les 170 ETPT de l'action se répartissent entre l'inspection générale de la justice et la sous-direction de la statistique et des études.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p230-t156 pages=230 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8380,7 +8156,6 @@ ACTION N° 04 40,8 %
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 231 -->
 
 L’action 4 retrace les dépenses propres au fonctionnement généraldes services de l’administration centrale et des délégations interrégionales. Elle regroupe ainsi l’ensemble des crédits destinés à couvrir les frais de fonctionnement courant, de logistique et les dépenses immobilières. Les moyens de l'action sont constitués de crédits de personnels, de fonctionnement, d’investissement et d’intervention.
 
@@ -8416,7 +8191,6 @@ Les dépenses de fonctionnement courant regroupent principalement les frais gén
 Les emprises immobilières relevant du programme 310 sont essentiellement constituées de locaux de bureaux hébergeant les personnels de l’administration centrale et des neuf délégations interrégionales du secrétariat général. Les délégations interrégionales sont implantées dans les villes d’Aix-en-Provence, Bordeaux, Dijon, Lille, Lyon, Nancy, Paris, Rennes et Toulouse. Les dépenses immobilières comprennent principalement les loyers marchands versés aux bailleurs privés, les charges locatives, les dépenses d’énergie et de fluides, les dépenses de services à l'occupant (nettoyage, gardiennage...), ainsi que les dépenses d’exploitation et de maintenance des bâtiments. En 2019, la redevance annuelle de crédit-bail immobilier versée au titre de l’occupation du site « Olympe de Gouges » (Paris 19e) s’élèvera à 12,7 M€ en CP. La prise à bail du Bâtiment 270 à Aubervilliers (93), au cours de l'année 2018, a permis de répondre temporairement au besoin de surfaces de bureaux pour faire face à l'accroissement des effectifs de l'administration centrale, notamment dans le cadre de la mise en œuvre du plan de transformation numérique (PTN) du ministère.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Des crédits supplémentaires sont prévus en 2019 pour engager la location d’un site supplémentaire à proximité du bâtiment Olympe de Gouges, rendue nécessaire par la poursuite de l'augmentation des effectifs sur plusieurs années et la relocalisation de l'ANTEN-J. Enfin, l’année 2019 verra l'extinction du dispositif des loyers budgétaires versés à la direction de l'immobilier de l’État (DIE) par les ministères, au titre de l'occupation d'immeubles dont l'Etat est propriétaire, ce qui entraîne une diminution des crédits du programme pour un montant équivalent (5,1 M€ en 2018).
 
@@ -8450,7 +8224,6 @@ EFFECTIFS
 Les personnels de l’action 9 exercent leur activité au sein du service de l’informatique dont font partie les départements informatiques et des télécommunications des délégations interrégionales du secrétariat général, soit 573 ETPT.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 233 -->
 
 <!-- tableau id=p233-t156 pages=233 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8489,7 +8262,6 @@ Il s’agit de toutes les dépenses d’acquisition et de prestations d’infog�
 Cette activité regroupe la totalité des prestations d'exploitation, d'administration et de supervision, pour la plupart infogérées, ainsi que l’achat des matériels et logiciels des plates-formes informatiques du ministère notamment les centres de production de Nantes et d'Osny pour les applications métiers centralisées telles que GENESIS, CASSIOPEE, casier judiciaire, HARMONIE, PORTALIS.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les dépenses en termes de logiciels sont pour beaucoup des redevances et des mises à jour techniques des progiciels sur lesquels repose le fonctionnement de la majeure partie des applications nationales du ministère parmi lesquels on peut citer Oracle, Microsoft, RedHat, SAP, … Ce poste comporte également les dépenses pour l'acquisition de serveurs et scanners pour le soutien d'applications délocalisées. L'activité « Hébergement applicatif » comprend aussi les coûts du centre de service qui assure le support aux utilisateurs pour l'ensemble des applications, prestation en partie infogérée. L'augmentation des applications métier mises en service ainsi que l'exigence attendue quant à la disponibilité et au soutien de ces applications, 24 heures sur 24, 7 jours sur 7 et toute l'année pour certaines d'entre elles, entraînera un accroissement proportionnel des dépenses. De même, l'accroissement des prestations, notamment autour des nouvelles technologies orientées services (méthodologies de développement et intégration continues), sera un facteur supplémentaire de l'augmentation des dépenses liées à l'hébergement applicatif.
 
@@ -8514,7 +8286,6 @@ Le programme 310 assure, sur la base d’une organisation nationale s’appuyant
 3Réseau télématiques transeuropéens sécurisés entre administrations.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 235 -->
 
 #### c) les formations informatiques
 
@@ -8545,7 +8316,6 @@ Les travaux dans le domaine de la justice pénale porteront à la fois sur l’e
 4Plateforme nationale des interceptions judiciaires.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Le déploiement de CASSIOPÉE au profit des cours d’appel sera mené ainsi que les adaptations liées aux évolutions législatives récentes (ex : forfaitisation de certains délits, anonymisation des OPJ) ou à des améliorations fonctionnelles (gestion des scellés). Enfin, le développement de l'application de numérisation des procédures pénales (NPP) se poursuivra en 2019.
 
@@ -8576,7 +8346,6 @@ Concernant l’informatique décisionnelle, des évolutions fonctionnelles et r�
 9European criminal record information system – third country national. Dispositif d'interconnexion des casiers judiciaires des États membres de l'Union européenne relatif aux ressortissants d’États tiers.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 237 -->
 
 #### 2. Les services mutualisés
 
@@ -8603,7 +8372,6 @@ Ces comitologies seront complétées par une démarche de conduite de projet cad
 15,9 M€ d’AE et 30,1 M€ de CP sont par ailleurs prévus pour le projet de plateforme nationale des interceptions judiciaires (PNIJ) (Cf. grands projets informatiques supra).
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p238-t151 pages=238 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
@@ -8650,7 +8418,6 @@ Le nombre d’ETPT prévu pour 2019 est de 235 ETPT.
 En 2019, les moyens consacrés à l’action sociale s’élèvent à 27,43 M€ sur le titre 3. Cette dotation correspond à des prestations assurées en grande partie par des organismes tiers.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 239 -->
 
 ### La restauration (hors fondation d'Aguesseau)
 
@@ -8691,7 +8458,6 @@ La politique de la petite enfance constitue un des volets de la stratégie minis
 - aux horaires atypiques effectués par une partie importante des personnels du ministère de la justice, notamment les personnels pénitentiaires travaillant en détention, les éducateurs de la protection judiciaire de la jeunesse (PJJ) et une partie des magistrats et fonctionnaires des services judiciaires ;
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 - aux activités périscolaires pour les enfants des agents du ministère. Cette prestation constitue le deuxième volet du marché national CESU mis en place en 2016. En 2019, la dotation est réévaluée pour tenir compte de l’augmentation du nombre de bénéficiaires.
 
@@ -8720,7 +8486,6 @@ Le nombre de conventions signées avec des services privés reste significatif n
 Les actions en faveur des personnels du ministère de la justice recouvrent des dépenses d’aménagements de poste, de recrutement d’auxiliaires de vie, de travail ou de transport, de formation et de sensibilisation des agents. Ces actions sont financées pour partie par le Fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) à hauteur de 1,5 M€ dans le cadre de la convention 2018-2020 (4,5 M€) et par des crédits d’action sociale dédiés (1M€). Les efforts engagés en faveur de l’insertion professionnelle des personnes en situation de handicap ont permis au ministère d’atteindre la cible légale de 6 % en 2018, ce résultat reste à consolider en 2019.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 241 -->
 
 <!-- tableau id=p241-t127 pages=241 -->
 - **Titre** : OPÉRATEURS
@@ -8758,7 +8523,6 @@ Les actions en faveur des personnels du ministère de la justice recouvrent des 
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p242-t152 pages=242 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -8779,7 +8543,6 @@ Les actions en faveur des personnels du ministère de la justice recouvrent des 
 Rappel du schéma d’emplois 2019 en ETP 0
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 243 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -8812,7 +8575,6 @@ L’APIJ a pour mission, pour le compte du ministère de la justice et de ses é
 L’agence réalise pour le compte du ministère ou à sa demande, des études générales (études de coûts, programmation fonctionnelle et technique, impact technique et financier de nouvelles réglementations, comme le développement durable).
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLF 2019 -->
 
 En sa qualité d’opérateur au service de la politique immobilière du ministère de la justice, et forte de son expérience, l’Agence se voit confier par ses tutelles la réalisation de tous les guides et référentiels de programmation des palais de justice et des établissements pénitentiaires : ainsi le guide de programmation des palais de justice, livré en 2011, et celui des centres pénitentiaires, livré en 2012, sont régulièrement actualisés. Plus largement, elle assiste les directions de programme et plus particulièrement la direction de l’administration pénitentiaire pour tout nouveau concept d’établissement demandé. Elle intègre dans ses démarches les préoccupations de développement durable. Elle a introduit dans la gestion des opérations, des références de coûts-plafonds et de plannings-types. L’Agence a en outre mené à terme l’étude et le lancement de nouveaux marchés d’ingénierie, permettant de répondre aux contraintes de coût, de délai et de maintenabilité, tout en garantissant la haute qualité architecturale et de représentation qui doit caractériser les palais de justice. Enfin, l’APIJ assiste le ministère pour la gestion de ses opérations de maintenance du patrimoine en Antilles-Guyane, ainsi que sur l’analyse de l’occupation, et les préconisations d’évolution du site unique du ministère de la justice regroupant les directions et services d’administration centrale ; elle apporte par ailleurs un appui à l’Ecole nationale de la magistrature(ENM) dans le recrutement d’un programmiste. Les faits marquants et démarches de progrès mis en œuvre par l’APIJ portent sur :
 
@@ -8836,7 +8598,6 @@ En sa qualité d’opérateur au service de la politique immobilière du minist�
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 245 -->
 
 <!-- tableau id=p245-t149 pages=245 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -8875,7 +8636,6 @@ Le groupement d'intérêt public “Mission de recherche droit et justice”, st
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p246-t149 pages=246 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -8898,7 +8658,6 @@ Le groupement d'intérêt public “Mission de recherche droit et justice”, st
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 247 -->
-<!-- entete-page: PROGRAMME 335 -->
 
 # Conseil supérieur de la magistrature
 
@@ -8916,7 +8675,6 @@ Le groupement d'intérêt public “Mission de recherche droit et justice”, st
 <!-- /sommaire -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Conseil supérieur de la magistrature Programme n° 335 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -8947,7 +8705,6 @@ Le Conseil peut être saisi par le garde des sceaux ou par un chef de cour. Le d
 Ces dernières années ont fait apparaître la nécessité d’assurer une plus grande célérité dans le traitement des affaires, qui a conduit le Conseil à mettre en place des calendriers de procédure. Cette pratique s'est trouvée confortée par la loi organique n° 2016-1090 du 8 août 2016, qui inscrit désormais la procédure disciplinaire dans des délais contraints.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Conseil supérieur de la magistrature Programme n° 335 249 -->
 
 Depuis la réforme constitutionnelle de 2008, le Conseil peut être directement saisi par un justiciable. L’examen des plaintes est  assuré par des commissions d’admission des requêtes internes au Conseil, chargées de se prononcer sur la recevabilité des saisines. Cette mission requiert une mobilisation importante de ressources, 245 plaintes ayant été enregistrées en 2017. Une part significative de ces requêtes fait apparaître la méconnaissance du dispositif par les justiciables, qui explique le taux élevé de rejets.
 
@@ -8981,7 +8738,6 @@ Le Conseil veille enfin à communiquer sur l'exercice de ses missions et donner 
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Conseil supérieur de la magistrature Programme n° 335 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9015,7 +8771,6 @@ Précisions méthodologiques
 L’indicateur retenu traduit la durée moyenne en jours d’examen par le Conseil supérieur de la magistrature des propositions de nomination formulées par le garde des Sceaux. Il tient compte du temps nécessaire à l’instruction des dossiers par les rapporteurs, à leur examen par la formation compétente, à la conduite éventuelle d’auditions et à la restitution des avis au ministre ou à ses services. Il intègre le délai réglementaire de huit jours requis pour la fixation de l’ordre du jour de la séance au cours de laquelle le Conseil rend son avis.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil supérieur de la magistrature Programme n° 335 251 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -9028,7 +8783,6 @@ Le temps moyen d’examen des propositions du garde des sceaux s’est établi, 
 Sur la base de ces éléments, les prévisions ont été revues à la baisse. Les niveaux retenus demeurent toutefois plus élevés que la réalisation des années précédentes. Le jeu des indicateurs reste, de fait, sensible à des données conjoncturelles que ne maîtrise pas le Conseil, tenant au calendrier et au volume des saisines du garde des Sceaux. En outre, la mise en place d’une nouvelle mandature en 2019 ne disposant pas d’une expérience comparable à la mandature précédente, devrait conduite à une hausse du temps d’examen des dossiers.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9053,7 +8807,6 @@ Sur la base de ces éléments, les prévisions ont été revues à la baisse. Le
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil supérieur de la magistrature Programme n° 335 253 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -9076,7 +8829,6 @@ Sur la base de ces éléments, les prévisions ont été revues à la baisse. Le
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p254-t237 pages=254 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -9093,7 +8845,6 @@ Sur la base de ces éléments, les prévisions ont été revues à la baisse. Le
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 255 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9140,7 +8891,6 @@ Le plafond d'autorisation d'emplois du programme est maintenu à 22 ETPT pour 20
 Il est prévu en 2019 de pourvoir au remplacement des agents partants.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -9204,7 +8954,6 @@ En 2019, le plafond des emplois du Conseil supérieur de la magistrature ne devr
 - GIPA – Indemnisation des jours de CET – Mesures de restructurations – Autres
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 257 -->
 
 <!-- tableau id=p257-t129 pages=257 -->
 - **Unité** : (en millions d’euros)
@@ -9239,7 +8988,6 @@ Les montants de la rubrique « Autres variations des dépenses de personnel » c
 L’action sociale de la mission «Justice» est entièrement financée par le programme 310 «Conduite et pilotage de la politique de la justice».
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -9275,7 +9023,6 @@ L’action sociale de la mission «Justice» est entièrement financée par le p
 Les autorisations d’engagement non couvertes par des paiements au 31 décembre 2018 porteront sur un montant de 91 068 euros et se décomposent comme suit.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 259 -->
 
 Pour 2019, les crédits de paiement demandés sur les autorisations d’engagement antérieures à 2019 correspondent :
 
@@ -9304,7 +9051,6 @@ Les crédits de paiement de 2021, d’un montant de 36 668 euros sur les autoris
 Les crédits de paiement au-delà de 2021, d’un montant de 35 607 euros sur les autorisations d’engagement nouvelles en 2019, concernent l’hébergement des sites Internet, Intranet et de l’espace privé virtuel sécurisé du Conseil, en ce compris la réversibilité.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -9344,7 +9090,6 @@ L’action couvre les moyens humains et budgétaires permettant au Conseil supé
 Le budget de fonctionnement du Conseil supérieur de la magistrature (CSM) s’élève, pour 2019, à 2 144 407 euros en autorisations d’engagement (AE) et à 2 083 407euros en crédits de paiement (CP). Il est réparti suivant six types de dépenses.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 261 -->
 
 ### 1/ Les dépenses de structure
 
@@ -9385,7 +9130,6 @@ Elles correspondent aux postes suivants :
 - Frais de réception et de représentation (marché traiteur) : le marché passé en 2014 pour une durée initiale de deux ans (renouvelable deux fois un an par reconduction expresse), prendra fin le 24 décembre 2018. Pour le renouvellement de ce marché à bons de commande, 33 000 euros en AE et en CP ont été prévus en 2019 ;
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 - Frais de réception et de représentation (hors marché) : 28 000 euros en AE et en CP. Ce poste concerne des prestations qui ne sont pas prévues dans le marché traiteur du fait de leur nature ou des conditions particulières de leur exécution ;
 
@@ -9422,7 +9166,6 @@ Elles recouvrent les postes suivants :
 Le budget alloué aux dépenses informatiques pour 2019 est de 222 000 euros en autorisations d’engagement ; 153 125euros y seront consacrés en crédits de paiement.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 263 -->
 
 Ces dépenses sont liées aux postes suivants :
 

@@ -41,7 +41,6 @@ errata:
 ### Novembre 2023
 
 <!-- p. 2 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 # SOMMAIRE
 
@@ -69,7 +68,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 3 -->
 
 <!-- sommaire -->
     - 2.3.2. Réduire le nombre de logements vacants — p. 60
@@ -100,7 +98,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 <!-- sommaire -->
     - 3.4.2. Le redéploiement du taux réduit de TVA devrait contribuer au financement d’un dispositif Ma Prime Rénov' recentré sur les rénovations globales — p. 101
@@ -121,7 +118,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 5 -->
 
 # SYNTHÈSE
 
@@ -140,7 +136,6 @@ L’habitat est à l’origine des deux tiers des flux d’artificialisation tot
 La maîtrise de la construction neuve et de la consommation d’espace doit être conciliée avec les besoins de logements socialement nécessaires. La réduction des flux d’artificialisation repose principalement sur un dispositif limitant l’urbanisation nouvelle dans les documents d’urbanisme, ce qui nécessite parallèlement de densifier les secteurs déjà urbanisés ou ouverts à l’urbanisation. La fiscalité doit accompagner tant la limitation de l’urbanisation que sa densification.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Parmi les aides fiscales à la construction de logements neufs, le PTZ est fortement corrélé avec l’artificialisation des sols, même s’il en est peu la cause. Les mesures annoncées dans le PLF pour 2024 pour restreindre le champ des opérations financées, dans les zones de marché tendu, à l’achat d’un appartement dans un immeuble collectif, et, en zones détendues, à l’achat de logements anciens accompagné de travaux d’amélioration, contribuent à la mise en cohérence du dispositif avec les enjeux environnementaux. A l’opposé, les dispositifs fiscaux en faveur du logement locatif intermédiaire, la réduction d’impôt Pinel pour les particuliers, qui ne devrait pas être reconduite au-delà de 2024, et le dispositif réservé aux investisseurs institutionnels, sont peu associés à l’artificialisation.
 
@@ -157,7 +152,6 @@ Réussir la rénovation énergétique du parc privé de logements nécessite de 
 Face à ces freins, l’obligation réglementaire rencontre des limites. Confrontés à l’interdiction de louer les passoires thermiques récemment instituée, les propriétaires bailleurs peuvent, soit vendre à un propriétaire occupant qui n’est pas tenu de faire les travaux, soit basculer leur bien sur le marché des locations touristiques non soumis à cette obligation. L’obligation d’isoler les murs extérieurs à l’occasion d’un ravalement ne semble que rarement respectée. La création d’une obligation de consigner le coût d’une rénovation, à l’occasion de toute transaction sur un logement peu performant sur le plan énergétique, pourrait avoir, à long terme, un impact sur l’ensemble du parc, sous réserve de son acceptabilité par la société.
 
 <!-- p. 7 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 7 -->
 
 L’incitation par la fiscalité ou les marchés de quotas d’émissions de carbone ne suffira pas davantage à atteindre l’objectif d’un parc au niveau moyen BBC rénovation en 2050. Les perspectives de modulation, en fonction de la performance énergétique des logements, des taxes sur les transactions (DMTO) et la détention (TFPB) sont entravées par les limites du diagnostic de performance énergétique (DPE). Elles sont en outre difficile à accepter socialement, de même que la hausse du coût de l’énergie provoquée par des quotas d’émissions de carbone.
 
@@ -176,31 +170,26 @@ L’accroissement du parc de logements sociaux pour faire face aux besoins repos
 Les ressources de la participation des employeurs à l’effort de construction (PEEC), dispositif original de financement du logement fondé sur un prélèvement obligatoire, peuvent contribuer aux besoins financiers des organismes de logement social afin de réussir la rénovation énergétique de leur parc existant, mais aussi développer la part de de l’acquisition-amélioration dans la production de nouveaux logements sociaux. Cette contribution devrait être rendue plus visible dans les conventions entre l’Etat et Action Logement.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 ### LISTE DES CONSTATS
 
 Constat n°1 : Le dispositif de suivi des émissions de gaz à effet de serre et de polluants atmosphériques (CITEPA) ne permet pas d’identifier spécifiquement les émissions liées à la construction et à la rénovation. Constat n°2 : Même si, à la différence de la période précédente, les objectifs de la SNBC 2 pour la période 2019-2023 sont en passe d’être atteints, en partie en raison d’éléments conjoncturels, la France ne semble pas aujourd’hui placée sur une trajectoire permettant d’atteindre à l’horizon 2030 l’objectif, fixé au niveau de l’Union européenne, de baisse des émissions de 55 % par rapport à 1990. En particulier, les objectifs fixés pour la rénovation énergétique des logements ne sont pas atteints. Constat n°3 : Les définitions de la rénovation performante et de la rénovation globale diffèrent entre la SNBC, la loi « Climat et résilience » et les critères d’attribution des aides de l’État. En outre, ces définitions ne concordent pas avec celle d’une rénovation BBC, qui est l’objectif moyen pour l’ensemble du parc de logements, privé et social. Constat n°4 : La réduction quantitative de l’artificialisation des sols doit aller de pair avec un nouveau modèle de développement des espaces ruraux, privilégiant le développement de l’habitat à proximité de bourgs bien équipés en services divers, et autant que possible reliés par les transports en commun aux zones d’emplois et aux équipements et services les plus rares. Constat n°5 : Rien ne garantit que la baisse de l’artificialisation constatée par rapport au début des années 2010 se reproduira spontanément sur la période 2021-2030 sans une politique volontariste de maîtrise de l’urbanisation nouvelle que la fiscalité devra accompagner. Constat n°6 : La projection des besoins en logement ne peut s’effectuer utilement qu’au niveau des différents territoires. Pour améliorer la qualité et la cohérence de ces projections, un investissement important pour améliorer les outils existants et les conditions de leur utilisation est nécessaire. Erreur ! Source du renvoi introuvable.  Les conditions de la prolongation du PTZ jusqu’en 2027, recentré, en zones détendues, sur l’acquisition d’un logement existant accompagnée de travaux d’amélioration, et, en zones tendues, sur l’acquisition d’un appartement neuf, permettent une mise en cohérence avec les enjeux environnementaux. L’impact sur les flux d’artificialisation devrait toutefois être modeste, la suppression de l’accès au PTZ n’impliquant pas dans la plupart des cas que l’accédant renonce à son opération. Constat n°8 : La non reconduction de la réduction d’impôt pour investissement locatif Pinel au-delà du 31 décembre 2023, annoncée par le Gouvernement, ne devrait contribuer que de façon limitée à la réduction des flux d’artificialisation. Constat n°9 : Indépendamment des mesures de soutien financier aux ménages qui se lancent dans la rénovation de leur logement, différents leviers doivent être activés afin de favoriser le passage à l’acte de rénovation :  fiabilisation des diagnostics énergétique et du calcul des économies d’énergie attendues suite aux travaux de rénovation (hors effet rebond), contrôle de la livraison des travaux afin de s’assurer de leur qualité, formation et structuration du marché de la rénovation. Constat n°10 : Le propriétaire bailleur a la possibilité d’éviter d’engager une rénovation énergétique, soit en vendant son logement après avoir donné congé à son locataire à l’expiration du bail, soit en basculant son bien du marché résidentiel locatif vers celui de la location touristique.
 
 <!-- p. 9 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 9 -->
 
 Constat n°11 : Le pilier performance introduit dans le dispositif d’aide MaPrimeRénov’ à partir de janvier 2024 est censé inciter à la rénovation globale. Toutefois, en l’absence de normalisation des étapes à suivre, rien ne garantit que le dispositif permettra d’atteindre à terme l’objectif d’un parc de logements en moyenne BBC. Constat n°12 : Certains produits bancaires tels que le « prêt avance rénovation » ou encore l’éco-PTZ aux copropriétés semblent faire l’objet d’une défaillance du marché : chacun de ces produits est seulement proposé par deux groupes bancaires, et une seule société est disposée à apporter le cautionnement solidaire obligatoire pour les prêts aux copropriétés. Constat n°13 : Si les rénovations conduites par les bailleurs sociaux semblent de meilleure qualité que celles entreprises par les particuliers, elles aboutissent rarement à une rénovation BBC. Le rythme actuel ne permettra pas d’atteindre un parc social BBC d’ici 2050. Constat n°14 : L’Etat et les bailleurs sociaux ont décidé conjointement de travailler sur un plan stratégique de patrimoine (PSP) « décarbonation » qui devra permettre la montée en puissance de la rénovation énergétique des logements sociaux, en cohérence avec l’objectif d’un parc au niveau moyen de performance énergétique BBC rénovation à l’horizon 2050.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 ### LISTE DES PROPOSITIONS
 
 Proposition n°1 : Ouvrir à nouveau le financement PTZ aux primo-accédants à la propriété qui acquièrent en zone tendue A et B1 un logement existant en réalisant des travaux représentant au moins 25 % du coût total, dans les mêmes conditions que dans les zones B2 et C. Erreur ! Source du renvoi introuvable. Après s’être assuré que la taxation des logements vacants a un impact significatif pour réduire le taux de vacance des logements en augmentant le nombre de résidences principales, étendre largement la liste des communes soumises à la TLV en écartant seulement les territoires en déprise où l’essentiel de la vacance est indépendant de la volonté du propriétaire et ne peut être soumis à la taxe au regard de la jurisprudence du Conseil constitutionnel. Supprimer parallèlement la possibilité pour les communes et EPCI de ces derniers territoires d’instituer la taxe d’habitation sur les logements vacants (THLV).Erreur ! Source du renvoi introuvable. Proposition n°3 : Prévoir, dès maintenant, d’évaluer l’impact de la majoration de la taxe d’habitation sur les résidences secondaires, instituée suite à la LFI 2023, sur l’évolution du nombre de résidences secondaires et touristiques, ainsi que des résidences principales et des locaux logements vacants, lorsqu’on disposera d’un recul suffisant sur cette mesure. Proposition n°4 : Supprimer les conditions de faveur pour l’imposition selon le régime du micro-BIC des revenus tirés de la location des meublés de tourisme classés et des chambres d’hôtes et gites classés. Dans un deuxième temps, rapprocher et unifier à terme le régime fiscal applicable aux locations nues et aux locations meublées. Proposition n°5 : Supprimer l’abattement facultatif de 50 % qui bénéficient aux logements financés par un PTZ, pour la surface de plancher supérieure à 100 m². Proposition n°6 : Engager une réforme d’ensemble du régime d’imposition des plus-values de cession de terrains devenus constructibles comportant l’instauration de la neutralité dans le temps de l’imposition, pour l’impôt sur le revenu, les prélèvements sociaux et la taxe au profit de l’Agence de services et de paiement (ASP), par la suppression des abattements selon la durée de détention ou la durée depuis le classement en terrain constructible, et simultanément, réduire les taux de ces prélèvements sans coût pour l’État et les régimes sociaux. Proposition n°7 : Parallèlement à la baisse des taux des autres prélèvements envisagée dans la proposition n° 6, relever significativement le taux du prélèvement forfaitaire sur les plus-values de cessions de terrains nus rendus constructibles au bénéfice des communes et EPCI, de façon à augmenter les ressources des collectivités pour aménager et équiper des espaces urbains denses répondant aux attentes des habitants actuels et futurs. Erreur ! Source du renvoi introuvable. Dans le cadre de la planification écologique, étudier la mise en place à terme d’un dispositif de tarification de la consommation d’espaces naturels et agricoles permettant de reporter sur les acteurs économiques les coûts sociaux de l’artificialisation des sols, sous la forme de taxes pigouviennes, de quotas de droits à artificialiser ou de tout autre mécanisme qui paraîtrait pertinent. Proposition n°10 : Pour les équipements de chauffage fonctionnant aux énergies fossiles, étudier la possibilité de supprimer le taux réduit de 10%.Hors parc social, remonter le taux réduit de TVA de 5,5 % sur les trauvaux de rénovation énergétique au niveau du taux applicable aux autres travaux dans les logements, soit 10 %, dans les conditions actuelles.
 
 <!-- p. 11 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 11 -->
 
 Erreur ! Source du renvoi introuvable. Hors parc social, remonter le taux réduit de TVA de 5,5 % sur les trauvaux de rénovation énergétique au niveau du taux applicable aux autres travaux dans les logements, soit 10 %, dans les conditions actuelles. Proposition n°11 : Redéployer le coût du dispositif éco-PTZ afin d’augmenter les niveaux de subventions de certains ménages ou pour soutenir un autre dispositif ciblant l’accès au crédit des ménages qui en ont réellement besoin. Proposition n°12 : Conclure un avenant à la convention du 16 juin 2023 entre l’État et Action Logement pour préciser les engagements financiers d’Action Logement en faveur de la rénovation énergétique du parc social existant et pour favoriser l’augmentation de la part de la production de logements sociaux issus de l’acquisition-amélioration.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 ### INTRODUCTION
 
@@ -217,7 +206,6 @@ La troisième partie traite de la rénovation énergétique du parc privé de lo
 Enfin, la quatrième partie traite des enjeux propres au parc social, au regard de la rénovation énergétique du parc existant comme de la production de nouveaux logements sociaux, avant d’envisager la contribution des ressources de la participation des employeurs à l’effort de construction à ces actions.
 
 <!-- p. 13 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 13 -->
 
 ### 1. Les objectifs concernant la réduction des émissions de gaz à effet de serre (GES) et la maîtrise de la consommation des espaces naturels, agricoles ou forestiers affectent fortement la politique du logement
 
@@ -250,7 +238,6 @@ Pour répondre à ce nouvel objectif, plusieurs textes affectant directement ou 
 [^11]: 11 Règlement (UE) 2018/842 du Parlement européen et du Conseil du mai 2018 relatif aux réductions annuelles contraignantes des émissions de gaz à effet de serre par les États membres de 2021 à 2030 contribuant à l’action pour le climat afin de respecter les engagements pris dans le cadre de l’accord de Paris et modifiant le règlement (UE) n° 525/2013.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 -mise en place progressive, de 2026 à 2034, d’un mécanisme d'ajustement carbone aux frontières et la suppression en parallèle des quotas gratuits.
 
@@ -277,7 +264,6 @@ Les objectifs concernant le secteur de l’usage des bâtiments (18,1 % des émi
 [^3]: 3 Citepa, données au format Secten élaborées dans le cadre du Système National d’Inventaires d’Emission et de Bilans pour l’atmosphère (SNIEBA).
 
 <!-- p. 15 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 15 -->
 
 <!-- tableau id=p015-t082 pages=15 -->
 - **Titre** : Tableau n° 1 : Objectifs de réduction de GES par secteur par rapport à 2015 hors UTCAFF4
@@ -315,7 +301,6 @@ L’atteinte de l’objectif de réduction de GES reposera essentiellement sur l
 [^7]: 7 Article 2 de l’Arrêté du 29 septembre 2009 relatif au contenu et aux conditions d'attribution du label « haute performance énergétique rénovation ».
 
 <!-- p. 16 -->
-<!-- entete-page: 16 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Ce scénario permet de prendre en compte le fait qu’une partie du parc de logements ne pourra pas atteindre le niveau BBC-rénovation8, notamment pour des raisons architecturales parce qu’il n’est pas envisageable de faire une isolation par l’extérieur, bien que d’autres travaux ne soient pas exclus (isolation des murs pignons, isolation par l’intérieur…). Selon l’ADEME, ces logements représentaient 11% du parc de logement en 2015.
 
@@ -366,7 +351,6 @@ Source : rapporteurs, à partir des données supra
 [^11]: 11 Louis-Gaëtan Giraudet, La rénovation énergétique des logements : où en est-on ? novembre 2021
 
 <!-- p. 17 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 17 -->
 
 ### 1.1.2.3. La stratégie de décarbonation pour la construction des bâtiments résidentiels
 
@@ -403,7 +387,6 @@ L’impact de la tarification carbone sur les méthodes de construction dépendr
 [^12]: 12 La valeur tutélaire du carbone est une valeur exprimée en euros par tonne de CO2, qui devrait servir de référence climatique pour les choix d’investissement de tous les acteurs économiques publics et privés en France. Afin d’atteindre la neutralité carbone, le rapport Quinet II (La valeur de l’action pour le
 
 <!-- p. 18 -->
-<!-- entete-page: 18 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Dans le cadre du dispositif de suivi confié au CITEPA, les réductions des émissions de GES résultant de ces normes et de cette tarification du carbone seront imputées au secteur de l’industrie, sans possibilité d’identifier un sous-secteur de la construction (voir partie 1.1.2.1 ci-dessus).
 
@@ -426,7 +409,6 @@ climat, février 2019) propose une valeur tutélaire de 250 € la tonne en 2030
 [^14]: 14 Haut Conseil pour le Climat, Rapport annuel 2023, « Acter l’urgence, engager les moyens ».
 
 <!-- p. 19 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 19 -->
 
 Enfin, si les rénovations par geste15 ont pu donner de premiers résultats positifs, la stratégie pour atteindre les objectifs à horizon 2030 et 2050 repose sur la rénovation globale des logements (cf. supra). Le nombre actuel de rénovations globales dans le bâtiment résidentiel est très éloigné de celui inscrit dans la SNBC 2 : l’Anah l’estime, dans le parc privé à 65 93916 en 2022, tandis que l’Observatoire BBC comptabilise 18 91517 rénovations labellisées BBC la même année. Des différences importantes de périmètre et de définition peuvent expliquer l’écart entre les décomptes partiels cités ci-dessus et rendent les comparaisons délicates.
 
@@ -460,7 +442,6 @@ L’article 155 de la loi « Climat et résilience » définit, dans le cas gén
 [^18]: 18 La loi prévoit des exceptions, notamment en cas de travaux d’un coût manifestement disproportionné par rapport à la valeur du bien (50 % de la valeur vénale du bien), ou encore pour les bâtiments de classe F ou G au sens du DPE. Dans le cas de ces passoires thermiques, une rénovation énergétique est dite
 
 <!-- p. 20 -->
-<!-- entete-page: 20 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Par ailleurs, la loi « Climat et Résilience » indique que cette rénovation performante est dite « globale » lorsque l’ensemble des travaux est finalisé dans un délai maximal fixé par la loi (18 mois pour les logements individuels, 24 mois pour les logements collectifs) et que les six postes de travaux cités ci-dessus ont été traités.
 
@@ -481,7 +462,6 @@ La rénovation par étape est souvent opposée à la rénovation globale. Toutef
 performante lorsque les travaux permettent l’atteinte au moins de la classe C du DPE et que les 6 postes de travaux ont été étudiés.
 
 <!-- p. 21 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 21 -->
 
 Atteindre la performance une, deux ou trois étapes de travaux, exige toujours une approche globale de la rénovation (vision de la maison « à terme », quand elle sera performante) pour bien articuler les interfaces (jonctions physiques entre deux postes) et les interactions (dimensionnement du chauffage, de la ventilation…), que ces interfaces et interactions soient traitées simultanément ou sur plusieurs années. Il y a par ailleurs des irréversibilités dans les étapes, la réalisation de certains gestes pouvant empêcher la réalisation d’autre, et donc créer des situations de « lock-in ». Les rénovations en deux ou trois étapes de travaux peuvent amener le parc au niveau de performance requis sous réserve du bon traitement des interfaces et interactions et du regroupement de quatre à cinq postes de travaux judicieusement choisis dès la première étape.
 
@@ -518,10 +498,8 @@ Tableau n° 5 :  Principales aides fiscales et subventions nationales en faveur 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 <!-- p. 21 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 21 -->
 
 [^19]: 19 I4CE, Panorama des financements climat, Edition 2022
 
@@ -534,7 +512,6 @@ Tableau n° 5 :  Principales aides fiscales et subventions nationales en faveur 
 [^23]: 23 « La très forte baisse constatée entre 2021 et 2022 s’explique par un changement de méthode dans la comptabilisation des dépenses fiscales portant sur la TVA : ainsi, à compter du PLF2024, les coûts indiqués ne correspondent plus aux diminutions totales de recettes de TVA mais à la dépense fiscale restant à la charge de l’État après transferts aux collectivités territoriales et aux administrations de sécurité sociale » (Jaune budgétaire du PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Source : Aides fiscales : Voies et Moyens, tome II, PLF 2020 à 2024 ; Aides de l’ANAH : chiffres clés et rapports d’activité ANAH ; Plan de relance : Dossier de presse « France Relance : lancement des mesures pour la réhabilitation et la rénovation énergétique des logements sociaux ».
 
@@ -555,7 +532,6 @@ Selon cette définition, le caractère artificialisé ou non d’une surface ne 
 [^25]: 25 Définition codifiée à l’article L. 101-2-1 du code de l’urbanisme.
 
 <!-- p. 23 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 23 -->
 
 La mesure la plus fine, donnant la meilleure évaluation des flux d’artificialisation à l’échelle des communes, provient actuellement des fichiers fonciers retraités par le Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement (CEREMA), dont les données sont disponibles pour les années 2009 à 2020 (cf. Encadré n°2 :). Pour les périodes antérieures, le suivi de l’artificialisation repose sur l’enquête Teruti-Lucas et la base de données CORINE Land Cover (CLC). L’enquête Teruti Lucas donne la meilleure mesure du taux de surfaces artificialisées à l’échelle nationale et jusqu’à l’échelle départementale. Un nouvel outil de mesure, donnant une mesure plus fine de l’artificialisation, développé par l’Institut national de l'information géographique et forestière (IGN), devrait être disponible sur l’ensemble du territoire à l’horizon 2024.
 
@@ -586,7 +562,6 @@ La source Teruti est issue d’une enquête annuelle réalisée par le service s
 [^27]: 27 La surface nette totale artificialisée de 2018 à 2019 ressort à 29 259 hectares pour la France entière, selon Teruti, et 19 808 hectares, selon les fichiers fonciers.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 La première enquête, sous l’appellation Teruti, remonte à 1982. Mais des changements de méthodes sont à l’origine de ruptures dans la série. Ainsi, en 2005, l’échantillon a été adapté à l’enquête européenne Lucas. L’enquête, ainsi devenue Teruti Lucas, permet de disposer d’une série cohérente sur la période 2006-2015 qui s’ajoute aux deux séries disponibles sur la période antérieure : 1982-1990 et 1992-2003.
 
@@ -615,7 +590,6 @@ La source fiscale ne comportant que les surfaces cadastrées, le décompte de l�
 Le référentiel OCS GE (occupation du sol à grande échelle) :
 
 <!-- p. 25 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 25 -->
 
 Le référentiel OCS GE est une base de données de description de l’occupation et de l’usage du sol en cours d’élaboration sur la base du Référentiel à Grande Échelle de l’IGN. Les unités minimales de cartographie sont de 200 m² pour le bâti et de 500 m² pour le reste en zone urbaine. Ses informations sont principalement issues de photographies aériennes mises à jour tous les trois ans. Les millésimes successifs permettent de quantifier et de qualifier les évolutions de l’occupation et de l’usage des sols.
 
@@ -650,7 +624,6 @@ L’impossibilité d’infiltration des eaux de pluie à travers les sols bâtis
 [^29]: 29 CGDD (2019). EFESE – La séquestration du carbone par les écosystèmes français. La Documentation Française (ed.). Collection Théma Analyse, e-publication.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Figure n°1 :  Les échanges entre sols agricoles, espaces naturels et espaces artificialisés entre
 
@@ -671,7 +644,6 @@ Mais si la croissance du parc de logements est la cause principale de l’artifi
 [^31]: 31 Etude Caractérisation des espaces consommés par le bâti en France métropolitaine entre 2005 et 2013 par Colin Albizzati, Mathilde Poulhes et Joyce Sultan Parraud (SDES) dans Les acteurs économiques et l’environnement. Édition 2017 (INSEE).
 
 <!-- p. 27 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 27 -->
 
 La consommation d’espace par les opérations artificialisantes est, de plus, très variable. L’étude déjà citée fait apparaître qu’un logement individuel consomme en moyenne 1089 m² au lieu de 427 m²pour un logement collectif. Il conviendrait en outre de distinguer parmi différents types de maisons individuelles, plus ou moins consommateurs d’espace, depuis les maisons de ville alignées sur la rue, avec 100 m² de terrain à l’arrière, au pavillon entouré d’un terrain de plus de 2000 m². Les immeubles collectifs peuvent également être plus ou moins denses, selon le nombre d’étages ou l’importance des terrains revêtus (parking notamment) ou enherbés qui les entourent.
 
@@ -708,7 +680,6 @@ Lecture : 70,9 % de la surface artificialisée de 2009 à 2020 l'a été dans un
 [^32]: 32 En reprenant une formulation du CEREMA, la surface artificialisée chaque année est déterminée par l’équation suivante : A = [SDP x (1-RU) / DB], avec : A, la surface artificialisée chaque année, SDP, la surface de plancher construite, RU, le taux de renouvellement urbain et, DB, la densité bâtie des constructions artificialisantes,
 
 <!-- p. 28 -->
-<!-- entete-page: 28 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Graphique n° 3 :  L’artificialisation des sols de 2009 à 2020 selon la typologie en aires
 
@@ -789,7 +760,6 @@ L’artificialisation concerne également très majoritairement des territoires 
 [^33]: 33 La grille communale de densité est établie en fonction de la répartition de la population à l’intérieur de la commune. A cet effet, le territoire est découpé en carreaux de 1 kilomètre de côté pour repérer des zones agglomérées. Le classement entre les 7 postes de la grille de densité s'effectue ensuite en fonction de l'importance de ces zones agglomérées dans la commune (et non en fonction de la densité de population moyenne).
 
 <!-- p. 29 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 29 -->
 
 Graphique n° 4 :  Répartition des surfaces artificialisées de 2009 à 2020 selon la zone de
 
@@ -826,7 +796,6 @@ En fonction de ce classement, la zone la plus tendue (A bis), où l’offre de l
 Le classement des communes entre les zones A bis, A, B1, B2 et C est illustré par la carte ci-dessous.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Source : rapporteurs
 
@@ -835,7 +804,6 @@ En définitive, la Figure n°2 : ci-dessous permet d’illustrer sur la carte de
 Dans les territoires de l’ouest ou du sud les plus dynamiques, les taches sombres repérant les flux d’artificialisation les plus intenses débordent largement les pôles urbains. Dans d’autres territoires comme l’Ile-de-France ou la région lyonnaise, où les cœurs d’agglomération déjà fortement urbanisés sont peu consommateurs, l’artificialisation s’étend largement autour du pôle urbain.
 
 <!-- p. 31 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 31 -->
 
 Figure n°2 :  Carte des surfaces artificialisées de 2009 à 2020 par communes (hectares)
 
@@ -848,7 +816,6 @@ Source : rapporteurs (données fichiers fonciers retraités par le CERREMA)
 L’étalement urbain, ou périurbanisation, ou rurbanisation, est une forme de développement des agglomérations qui s’est fortement développée en France à partir des années 60 et 70. Il s’agit d’un développement de l’urbain, largement non planifié et discontinu, fondé sur l’habitat individuel. L’’étalement urbain est ainsi associé à la faible densité et à la consommation d’espaces principalement agricoles. Indépendamment de la dégradation des caractéristiques écologiques des sols qui en résulte, il est aussi à l’origine d’un accroissement des besoins de déplacements liés à l’éloignement des lieux de travail et d’étude mais aussi de nombreux équipements et services. Ces besoins de déplacements, réalisés essentiellement en automobile, constituent un obstacle important à la diminution des émissions de GES dans le secteur des transports.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Si l’étalement urbain implique l’artificialisation des sols, la réciproque n’est pas vraie. Un développement de l’espace urbanisé, planifié pour associer habitat et activités, équipements et services publics ou privés, avec une offre de transport en commun, permet de répondre à un accroissement de population en induisant des besoins de déplacements limités. Le Service des données et études statistiques (SDES)34 estime que 13 % des surfaces artificialisées de 2005 à 2013 ont fait l’objet d’une « artificialisation de masse » qui a pu s’intégrer dans un développement planifié permettant de limiter les besoins de déplacement. A l’opposé, 41 % des surfaces artificialisées relèvent d’un mitage hors de l’espace urbain qui a toutes les chances d’être associé à l’étalement urbain. Entre les deux, 45 % des surfaces artificialisées relèvent de constructions ne relevant pas de l’artificialisation de masse réalisées en continuité du bâti.
 
@@ -873,7 +840,6 @@ Une autre approche, pour évaluer dans quelle mesure l’artificialisation sur l
 [^36]: 36 De l’épicerie, à la supérette et à l’hypermarché, de la pharmacie aux différentes spécialités médicales, de la piscine au terrain de tennis, de l’école primaire au collège et au lycée, du coiffeur au restaurant, …
 
 <!-- p. 33 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 33 -->
 
 L'accroissement des besoins de déplacements, quand on s'éloigne des centres urbains vers les espaces ruraux, se mesure notamment en temps de trajet pour rejoindre les différentes gammes d'équipements. Pour les équipements structurants que sont, notamment, les hôpitaux et les médecins spécialistes, les cinémas, les hypermarchés et les lycées, cette durée moyenne se situe dans les espaces urbains entre moins de 5 minutes pour les grands centres urbains et 9 minutes dans les petites villes. Dans le rural, elle passe à 10 minutes pour les bourgs ruraux, plus de 12 minutes pour l'habitat rural dispersé et 19 minutes pour l'habitat rural très dispersé. Pour les équipements de la gamme intermédiaire, tels que les collèges, supermarchés, magasins spécialisés, police-gendarmerie et laboratoires d'analyse médicale, le temps moyen de trajet passe de moins de 3 minutes dans les différentes catégories de territoires urbains à 4 minutes dans les bourgs ruraux, plus de 5 minutes dans l'habitat rural dispersé et 9 minutes dans les communes rurales à habitat très dispersé37.
 
@@ -988,7 +954,6 @@ Constat n°4 :  La réduction quantitative de l’artificialisation des sols doi
 [^37]: 37 INSEE. La grille communale de densité à 7 niveaux. Document de travail n° 2022-18.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 ### 1.2.2. La consommation d’espaces naturels reste nettement supérieure aux objectifs fixés pour la décennie 2021-2030
 
@@ -1037,7 +1002,6 @@ Milliers d'hectares Habitat Activité Mixte Inconnu Total
 Source : rapporteurs (analyse des fichiers fonciers retraités par le CEREMA sur la période 2009-2020).
 
 <!-- p. 35 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 35 -->
 
 Ce constat sur la période 2011-2020 ne permet pas d’anticiper une poursuite de cette tendance baissière permettant de se rapprocher spontanément de l’objectif de réduction de moitié de l’artificialisation nette. En effet, la baisse observée sur cette période est intégralement acquise dès 2015, le niveau de l’artificialisation marquant ensuite un palier jusqu’en 2020, sans tendance à la hausse ou à la baisse. Mesuré par rapport au niveau moyen de ces années 2016-2020, l’acquis de réduction de la consommation d’espace n’est que de 11 % de l’effort total à accomplir.
 
@@ -1056,7 +1020,6 @@ La loi du 24 mars 2014 pour l'accès au logement et un urbanisme rénové (loi E
 Au terme de ces évolutions, la prise en compte dans l’élaboration des documents d’urbanisme d’une réduction du rythme d’artificialisation des sols est devenue obligatoire. Même si aucun taux de réduction minimum n’est fixé, cette prescription n’est pas sans conséquence juridique. Non seulement le PLU doit être compatible avec le SCoT (lorsqu’il en existe un), mais encore le juge administratif, saisi par le préfet dans le cadre du contrôle de légalité, ou par tout autre requérant ayant intérêt à agir, vérifiera la cohérence entre le diagnostic sur la consommation d’espace au cours des 10 années précédentes, les objectifs de réduction fixés, le projet d’aménagement et les actions prévues pour le mettre en œuvre. Le cas échéant, le juge annulera le PLU nouvellement adopté, rétablissant le document précédent.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Cette pression juridique croissante sur l’élaboration des documents d’urbanisme est illustrée par exemple par l’annulation en 2021 du PLU adopté en 2019 par la métropole de Toulouse (décision confirmée ensuite en appel). Dans ce cas, le juge, constatant que la consommation d’espace sur la période antérieure avait été surestimée, a considéré que l’objectif retenu correspondait à une augmentation de cette consommation.
 
@@ -1081,7 +1044,6 @@ Plusieurs études et rapports récents ont toutefois mis en évidence des blocag
 [^41]: 41 Cf. notamment le rapport de la commission pour la relance durable de la construction de logements présidée par M. François Rebsamen, Tome 1 Diagnostic et mesures phares - Septembre 2021, l’étude Les obstacles à la densification par la construction réalisée par Jean Bosvieux et Bernard Coloos pour la fédération des entreprises sociales pour l’habitat (mars 2022) et IGEDD La délégation de compétence des aides à la pierre - Produire des logements sociaux dans les métropoles (avril 2023)
 
 <!-- p. 37 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 37 -->
 
 ### 1.2.2.3. Des constructions plus économes en espace, dans un contexte de recul de l’accession à la propriété et d’augmentation des prix fonciers
 
@@ -1133,7 +1095,6 @@ D’autres facteurs, mis en évidence par le Graphique n° 8 :, sont toutefois �
 Cette amélioration de ce qu’on peut appeler l’efficacité de la construction, en termes de consommation d’espace, n’est guère imputable à l’évolution de la surface moyenne des logements (courbes du graphique n°8.b). Le recul de la part des maisons individuelles – les plus consommatrices de foncier, par rapport à l’habitat collectif - de 50 % en début de période à moins de 41 % en moyenne entre 2016 et 2020, y a en revanche contribué (graphique n°8.c) Ce taux de 41 % constitue un minimum jamais observé sur la période 1980-2020.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Graphique n° 8 :  Les ressorts de la baisse de l’artificialisation des sols liée à l’habitat
 
@@ -1148,7 +1109,6 @@ Le renchérissement du prix des terrains incite en effet les acteurs de la const
 On notera que les baisses de la proportion de maisons individuelles et de la surface des terrains à bâtir, se sont interrompues dans la seconde moitié de la décennie 2011-2020, reproduisant sensiblement le palier observé avec les flux d’artificialisation.
 
 <!-- p. 39 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 39 -->
 
 Graphique n° 9 :  La surface et le prix moyens au m² des terrains à bâtir destinés à la
 
@@ -1206,7 +1166,6 @@ Constat n°5 :  Rien ne garantit que la baisse de l’artificialisation constat�
 [^42]: 42 Par exemple, suite à la crise de 2008, le plan de relance mis en place par le Gouvernement a prévu le doublement du PTZ pour les prêts émis entre janvier 2009 et juin 2010 pour les opérations portant sur un logement neuf.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 ### 2. Maîtriser la construction de nouveaux logements et l’artificialisation des sols
 
@@ -1231,7 +1190,6 @@ Pour prendre la maîtrise la plus complète de son urbanisme, une commune ou un 
 Outre des zones naturelles ou agricoles et forestières, le PLU délimite deux types de zones dans lesquelles la construction est possible dans des conditions qu’il réglemente : des zones urbaines (zones U) et des zones à urbaniser (zones AU). Les zones U correspondent à des zones déjà urbanisées ou dont « les équipements publics existants ou en cours de réalisation ont une capacité suffisante pour desservir les constructions à implanter » (article R. 151-18 du code de l’urbanisme). Les zones AU correspondent aux « secteurs destinés à être ouverts à l'urbanisation », « les constructions y sont autorisées soit lors de la réalisation d'une opération d'aménagement d'ensemble, soit au fur et à mesure de la réalisation des équipements internes à la zone » (article R.151-20).
 
 <!-- p. 41 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 41 -->
 
 Les communes ou EPCI ont également la possibilité d’adopter un document d’urbanisme simplifié par rapport au PLU : la carte communale (CC). La CC délimite « les secteurs où les constructions sont autorisées et les secteurs où les constructions ne sont pas admises [sauf exceptions] » (article L. 161-4 du code de l’urbanisme). Elle peut ainsi élargir le périmètre constructible au-delà des parties déjà urbanisées. Mais, à la différence d’un PLU, elle ne peut pas réglementer de façon détaillée les modalités d’implantation des constructions sur les parcelles (types de constructions autorisées, densité, règles de recul, aspect des constructions, stationnement, espaces verts…). Ce sont donc les dispositions du RNU qui s’appliquent aux constructions, aménagements et installations.
 
@@ -1254,7 +1212,6 @@ Il revient en premier lieu à la région d’adapter son schéma régional d'am�
 [^44]: 44 Ou, pour les régions à statut particulier, le document en tenant lieu : le schéma directeur de la région d'Ile-de-France, le plan d'aménagement et de développement durable de Corse et les schémas d'aménagement régionaux de la Guadeloupe, la Martinique, la Guyane, la Réunion et Mayotte,
 
 <!-- p. 42 -->
-<!-- entete-page: 42 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Comme pour les autres objectifs fixés par ce document stratégique intégrateur (notamment en matière d’équilibre et d’égalité des territoires, d’implantation d’infrastructures d’intérêt régional, de désenclavement des territoires ruraux et d’habitat), l’objectif de réduction de l’artificialisation inclus dans les SRADDET s’impose aux schémas et plans de niveaux inférieurs, soit en premier lieu les SCoT et PLU.
 
@@ -1277,7 +1234,6 @@ Au terme de sa déclinaison dans les documents d’urbanisme communaux et interc
 [^48]: 48 Article L. 2231-1 du CGCT.
 
 <!-- p. 43 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 43 -->
 
 Le taux de 50 % va nettement au-delà des efforts mis en œuvre dans les documents d’urbanisme existants. Portant sur la période 2021-2030 dans son ensemble, il incite les collectivités à maîtriser dès à présent leur consommation d’espace, sans attendre la mise en conformité de leur PLU ou de leur carte communale à l’horizon du 22 février 2028. Les réactions de nombreux élus locaux, principalement issus de communes rurales, craignant de devoir renoncer à leurs projets de développement, témoignent de la force de la contrainte nouvelle qu’ils anticipent49.
 
@@ -1306,7 +1262,6 @@ Les objectifs de réduction de l’artificialisation de la loi Climat et résili
 [^52]: 52 4° de l’article L.111-4 du code de l’urbanisme.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Au 31 décembre 2022, 9 498 communes étaient soumises au RNU. Elles regroupaient 9 % des surfaces totales artificialisées de 2009 à 2020 dont 78 % dans les communes à habitat dispersé (50%) ou très dispersé (28 %)53. Pour la décennie 2021-2030, les communes ne disposant pas de document d’urbanisme – et de ce fait soumises au RNU – ne se verront réserver aucune enveloppe d’artificialisation dans le cadre de la mise en conformité des SRADDET. Les espaces naturels ou agricoles qui seront consommés sur ces communes risquent donc de se traduire par un dépassement de l’objectif global de réduction.
 
@@ -1331,7 +1286,6 @@ Il convient d’ajouter à ces paramètres démographiques des hypothèses compl
 [^53]: 53 Evaluation par les rapporteurs sur la base de la liste des communes soumises au RNU au 31 décembre 2022 communiquée par la DHUP et des flux d’artificialisation par communes issus des fichiers fonciers retraités par le CEREMA.
 
 <!-- p. 45 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 45 -->
 
 Dans le contexte actuel, les « besoins » de résidences secondaires et de logements vacants pris en compte dans les projections peuvent toutefois être négatifs ou nuls, selon des scénarios plus ou moins volontaristes, en cohérence avec les objectifs de sobriété foncière.
 
@@ -1356,7 +1310,6 @@ Les projections territorialisées des besoins en logements se sont d’ailleurs 
 [^57]: 57 Conseil National de la refondation sur le logement. 19 propositions pour réconcilier la France avec la production de logements nouveaux. 2023
 
 <!-- p. 46 -->
-<!-- entete-page: 46 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 OTELO est conçu pour faciliter le dialogue entre acteurs locaux par l’usage d’un outil commun, tout en s’adaptant aux différentes situations territoriales, par les nombreux paramètres que l’utilisateur peut fixer librement. Il permet également de mobiliser facilement de nombreuses données disponibles, tant sur la projection de la population et des ménages (scénarios élaborés par l’INSEE avec le modèle OMPHALE), que sur l’évaluation des besoins en stock au titre des différentes situations de mal logement.
 
@@ -1377,7 +1330,6 @@ Cependant, les superficies de sols artificialisées pour l’habitat ne dépende
 [^59]: 59 L’impact de ces leviers sur l’artificialisation des sols peut être synthétisé par l’équation suivante : An = [s x L x (1 – RU) / DB] – N, avec An, la surface de sols artificialisée nette, s, la surface moyenne des logements construits, RU le taux de construction en renouvellement urbain (par des surfaces des constructions sur des sols déjà artificialisés par rapport au total des surfaces construites), DB, la densité bâtie moyenne des constructions artificialisantes (surface bâtie rapportée à la surface des terrains) et N, la surface totale des sols ayant fait l’objet d’une renaturation au cours de la période.
 
 <!-- p. 47 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 47 -->
 
 - Augmenter la part des constructions sur des sols déjà artificialisés (taux de renouvellement urbain) :
 
@@ -1396,7 +1348,6 @@ Par ailleurs, toutes les formes de maisons individuelles ne sont pas équivalent
 [^60]: 60 Cf. notamment le rapport de la commission pour la relance durable de la construction de logements présidée par M. François Rebsamen, Tome 1 Diagnostic et mesures phares - Septembre 2021, l’étude Les obstacles à la densification par la construction réalisée par Jean Bosvieux et Bernard Coloos pour la fédération des entreprises sociales pour l’habitat (mars 2022) et IGEDD La délégation de compétence des aides à la pierre - Produire des logements sociaux dans les métropoles (avril 2023) 61 Voir IAURIF, Appréhender la densité. 3. Forme urbaine et densité. Note rapide sur l’occupation du sol n° 384. Juin 2005.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Les obstacles les plus évidents à ces différentes formes de densification proviennent en premier lieu de la préférence d’une majorité de Français pour la maison individuelle, autant que possible entourée d’un terrain, telle qu’elle est confirmée régulièrement depuis 1945 lors de différentes enquêtes62. La densité, souvent associée de façon impropre à la hauteur des constructions, fait également l’objet de rejets fréquents.
 
@@ -1421,7 +1372,6 @@ Le Prêt à Taux Zéro (PTZ) peut bénéficier, sous plafond de ressources, aux 
 [^62]: 62 Voir notamment : - Alain Girard, Jean Stoetzel, Désirs des Français en matière d’habitation urbaine : une enquête par sondage, PUF-Ined, 1947. - Être propriétaire de sa maison, un rêve largement partagé, quelques risques ressentis, Consommation et modes de vie, Crédoc, 2004. - Observatoire de la ville/TNS Sofres. Les Français et leur habitat. Perception de la densité et des formes d’habitat. 2007 - Baromètre annuel FFC – IFOP, Le regard des Français sur la maison individuelle et l’accès à la propriété.
 
 <!-- p. 49 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 49 -->
 
 Depuis l’origine, le dispositif a toujours été ouvert à toutes les opérations portant sur un logement neuf : achat d’un logement neuf individuel ou en immeuble collectif, auprès d’un promoteur ou construction d’une maison individuelle accompagnée ou non de l’achat du terrain. La loi de finances pour 2018 avait prévu la suppression du financement des opérations en neuf à compter de 2020, mais le législateur est revenu sur cette exclusion avant même son entrée en vigueur, dans le cadre de la LFI pour 2020.
 
@@ -1452,7 +1402,6 @@ La question se pose de savoir si le PTZ a un effet déclencheur sur les opérati
 [^64]: 64 On se réfère ici aux études suivantes : - IGF/CGPC/ANIL. Rapport d’évaluation sur le prêt à taux zéro (PTZ). 2002
 
 <!-- p. 50 -->
-<!-- entete-page: 50 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Cet effet déclencheur est toutefois très variable selon les catégories d’opérations, les territoires et les tranches des revenus des bénéficiaires. Une analyse de l’intensité de l’aide financière réelle attachée aux différentes catégories de PTZ permet d’en prendre la mesure.
 
@@ -1471,7 +1420,6 @@ L’impact du PTZ s’est en outre réduit globalement du fait de la diminution 
 [^65]: 65 Source : SGFGAS. Bilans de production annuels du PTZ.
 
 <!-- p. 51 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 51 -->
 
 Graphique n° 10 :  Le taux d’aide moyen du PTZ par rapport au coût d’opération selon la
 
@@ -1540,7 +1488,6 @@ A B1 B2 C A B1 B2 C A B1 B2 C A B1 B2 C A B1 B2 C A B1 B2 C
 Lecture : Au 2e trimestre 2022, l’aide financière associée au PTZ (équivalent subvention) représentait en moyenne 8,1 % du coût des opérations en neuf en zone A pour la tranche de revenu inférieure (tranche 1), de 5,9 % pour la tranche de revenu intermédiaire (tranche 2) et de 3,8 % pour la tranche de revenu supérieure (tranche 3). Les données pour le 2e trimestre 2023 sont provisoires. Source : SGFGAS).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 ### 2.2.1.3. Le PTZ finance des opérations de construction qui contribuent à l’artificialisation dans des territoires où le besoin en constructions nouvelles est limité
 
@@ -1625,7 +1572,6 @@ De même que les communes classées parmi les bourgs ruraux et l’habitat rural
 [^66]: 66 Seule la commune d’implantation des logements financés est déclarée par la banque à la SGFGAS qui centralise les données sur la production de PTZ.
 
 <!-- p. 53 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 53 -->
 
 Tableau n°6 : Résultat de différentes régressions linéaires mettant en évidence la corrélation entre les nombres de PTZ produits entre 2011 et 2020 selon le type d’opération (variables exogènes) et la surface totale artificialisée de 2011 à 2020 par commune en hectares (variable endogène)
 
@@ -1650,7 +1596,6 @@ Le lien statistique entre logements individuels neufs ou anciens financés par u
 Les estimations disponibles de l’effet déclencheur du PTZ (voir supra, partie 2.2.1.2) tendent également à confirmer que si les opérations financées par un PTZ dans l’individuel neuf ont largement contribué à l’artificialisation, seule une minorité d’entre elles n’aurait pas été réalisée en l’absence de PTZ. Cette proportion, difficile à chiffrer précisément, est sans doute d’autant plus faible, parmi les opérations artificialisantes, qu’elles se situent très majoritairement (72 % en 2022) en zones B2 ou C dans lesquelles les taux d’aide sont les plus faibles, du fait, notamment, de la réduction de moitié du montant du prêt depuis 2019 (cf. Graphique n° 10 :).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 ### 2.2.1.4. Vers une mise en cohérence plus complète de l’aide en faveur des primo-accédants avec les objectifs de sobriété foncière et énergétique
 
@@ -1681,7 +1626,6 @@ Outre la prise en compte des enjeux environnementaux, les nouvelles conditions a
 [^69]: 69 Cette conclusion ne paraît pas affectée significativement par l’annonce par le Gouvernement d’une extension du périmètre des zones tendues à 200 communes supplémentaires et par l’amélioration du barème, en particulier pour les bénéficiaires les plus modestes.
 
 <!-- p. 55 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 55 -->
 
 En réservant le PTZ à l’acquisition d’un appartement neuf en zone tendue et aux opérations portant sur des logements anciens avec travaux dans les zones détendues, les mesures annoncées par le Gouvernement, dans le cadre de la présentation du PLF 2024, contribuent à la mise en cohérence de cet instrument de la politique d’aide à la primo-accession avec les enjeux environnementaux de réduction de la consommation d’espaces naturels ou agricole mais aussi  de limitation des émissions de gaz à effet de serre. L’impact effectif sur les flux d’artificialisations sera toutefois limité par la faible capacité du dispositif à déclencher des opérations de construction de logements dans les zones rurales, là où l’artificialisation des sols se développe le plus rapidement (cf. supra partie 2.2.1.3).
 
@@ -1704,7 +1648,6 @@ La réduction d’impôt a toutefois connu dans les années récentes des évolu
 [^70]: 70 Les logements intermédiaires sont des logements à loyers réglementés inférieurs aux loyers du marché. Ils ont été créés en 2014 avec l'ambition de permettre l'accès à un logement abordable dans les zones tendues aux classes moyennes n'ayant pas accès au parc social.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 En 2018, le dispositif a été recentré sur les seules zones tendues A, A bis et B1 réputées présenter les besoins de construction neuve les plus importants. Auparavant, il pouvait être ouvert sur agrément préfectoral à certaines communes des zones B2 et C. Cette possibilité était toutefois peu utilisée en pratique. Dans le même temps, il a toutefois été ouvert aux communes couvertes par un contrat de redynamisation de site de défense actif (CRSD) non inclus dans les zones A, A bis ou B1.
 
@@ -1729,7 +1672,6 @@ Le dispositif est réservé à la construction de logements neufs. Mais, depuis 
 [^71]: 71 Rapport IGF/CGEDD Évaluation du dispositif d’aide fiscale à l’investissement locatif Pinel. Novembre 2019.
 
 <!-- p. 57 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 57 -->
 
 Graphique n° 12 :  répartition des logements locatifs intermédiaires financés par les investisseurs institutionnels selon la grille communale de densité comparée à celle des surfaces artificialisées
 
@@ -1809,7 +1751,6 @@ investisseurs institutionnels 2014-2022
 Source : rapporteurs à partir des données DHUP/SISAL (logements LLI) et fichiers fonciers retraités par le CEREMA (flux d’artificialisation)
 
 <!-- p. 58 -->
-<!-- entete-page: 58 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 La construction de logements répondant à des besoins objectifs dans des zones tendues avec une faible consommation de sols naturels ou agricoles est admissible au regard des enjeux environnementaux. Pour autant, comme pour le PTZ supra, on peut s’interroger sur l’exclusion des opérations portant sur l’acquisition d’immeubles existants accompagnée de travaux de réhabilitation. Le Gouvernement a toutefois annoncé, dans le cadre du PLF 2024, l’extension du dispositif fiscal à la rénovation d’immeubles anciens.
 
@@ -1842,7 +1783,6 @@ L’absence, dans le système fiscal français actuel, d’un impôt adapté pou
 La notion de sous-peuplement, comme celle de surpeuplement et de peuplement normal, résulte de la comparaison entre le nombre de pièces du logement et un nombre de pièces estimé nécessaire au ménage qui l’occupe (cf. Encadré n°5 :). Elle permet aux statisticiens d'apprécier les tensions sur l’occupation du parc de logements et leurs évolutions dans le temps. Cependant, elle ne constitue pas un bon indicateur pour identifier des ménages dont l’usage « somptuaire » des surfaces d’habitation pourrait justifier une taxation acceptable socialement.
 
 <!-- p. 59 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 59 -->
 
 Encadré n°5 :  Indice de peuplement des logements de l’INSEE
 
@@ -1875,7 +1815,6 @@ Dans le cas particulier du parc social, le législateur a pourtant prévu un dis
 [^72]: 72 Ancols, La mobilité au sein du parc social. Juillet 2022.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Ce dispositif n’est toutefois pas applicable aux locataires de plus de 65 ans ou présentant un handicap. Par ailleurs, les enfants de l'occupant ou de son conjoint faisant l'objet d'un droit de visite et d'hébergement sont compris parmi les occupants. Ainsi, le législateur a considéré nécessaire de ne pas remettre en cause le droit au maintien dans les lieux des deux facteurs principaux de sous-occupation, ce qui en réduit nettement la portée.
 
@@ -1900,7 +1839,6 @@ La vacance structurelle correspond à des situations où la vacance peut se prol
 Différents types de situations débouchent sur une vacance structurelle. Il peut s’agir de logements qui ne peuvent être réoccupés sans travaux importants que les propriétaires ne peuvent ou ne souhaitent pas financer. En outre, des propriétaires peuvent conserver un patrimoine familial dont ils n’ont pas l’usage dans l’immédiat, sans le louer par crainte des dégradations et des impayés de loyers qu’un locataire pourrait occasionner.
 
 <!-- p. 61 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 61 -->
 
 Certains logements sont conservés plusieurs années alors que leur occupant âgé a dû les quitter pour rejoindre une structure d’hébergement médicalisée. D’autres ne peuvent être vendus dans l’attente d’une succession difficile. On évoque également le comportement spéculatif de certains propriétaires qui conserveraient un logement vacant pour bénéficier de la hausse des prix en zone tendue.
 
@@ -1956,7 +1894,6 @@ Lecture : en zone A bis, le taux de vacance de 2 ans et plus était de 2,2 % en 
 [^74]: 74 Les données de la bases FILOCOM qui alimentent ce graphique ne sont disponibles que tous les deux ans, soit en 2011, 2013, 2015, 2017 et 2019 (dernière année disponible au moment de la rédaction de ce rapport).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Ce Graphique n° 14 : met également en évidence combien vacances courtes et vacances longues ont contribué, de façon différenciée selon la zone de tension, à l’augmentation des taux de vacance sur la période récente. Dans les deux zones les plus tendues, le taux de vacance de 2 ans et plus est resté sensiblement constant entre 2011 et 2019 alors que le taux de vacance de moins de 2 ans augmentait nettement. En zone B2 et plus encore en zone C, c’est le taux de vacance de longue durée qui a fortement augmenté, alors que le taux de vacance courte restait à peu près constant de 2011 à 2017, avant de marquer une remontée sensible en 2019. La zone B1 se trouve dans une situation intermédiaire avec la progression simultanée de la vacance courte et de la vacance longue de 2011 à 2019.
 
@@ -1971,7 +1908,6 @@ Ce suivi d’une cohorte de logements vacants fait apparaître en premier lieu q
 [^75]: 75 Des résultats similaires concernant la cohorte 2007 sont évoqués par le rapport de la mission IGF/CGEDD d’évaluation de politique publique sur la mobilisation des logements et des bureaux vacants (janvier 2016).
 
 <!-- p. 63 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 63 -->
 
 Graphique n° 15 :  Suivi de la cohorte des logements apparus comme vacants pour la première fois en 2011 - logements réoccupés et logements disparus par périodes biennales en pourcentage du nombre de logements demeurés vacants en début de période
 
@@ -2232,7 +2168,6 @@ Réoccupés Disparus
 Note de lecture : en zone A bis, 78,1 % des logements apparus pour la première fois comme vacants au 1er janvier 2011 ne l’étaient plus 2 ans plus tard au 1er janvier 2013 dont 76 % de logements réoccupés et 2,1 % de logements disparus (suite à démolitions, affectation à un autre usage que le logement, regroupement avec un autre logement…). Au 1er janvier 2015, 32,7 % des logements de la cohorte des vacants 2011 qui étaient encore vacants au 1er janvier 2013 avaient été réoccupés (24,2 %) ou avaient disparus du fichier des logements (8,5 %). Source : graphique rapporteurs à partir des données des fichiers FILOCOM traitées par le pôle Sciences des données de la Cour des comptes.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 ### 2.3.2.2. Les limites des approches traditionnelles de mobilisation des logements vacants sur une longue durée invitent à renouveler l’approche de la vacance
 
@@ -2249,7 +2184,6 @@ Les logements vacants effectivement mobilisés après que le propriétaire a pu 
 Enfin, les logements vacants sur une longue durée sont d’autant moins nombreux que le seuil de durée retenu est élevé et qu’ils se concentrent principalement dans des territoires peu tendus où l’offre existante couvre assez bien la demande de logements plutôt que dans les territoires en déficit d’offre qui sont principalement la cible des actions de mobilisation des logements vacants (cf. supra partie 2.3.2.2).
 
 <!-- p. 65 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 65 -->
 
 Les limites des actions ciblées spécifiquement sur la vacance de longue durée incitent à renouveler les approches en s’intéressant à la vacance de courte à moyenne durée, en forte augmentation dans les zones tendues dans les années 2010. A cet effet, les pouvoirs publics devraient en premier lieu investir dans la compréhension du phénomène, au niveau national et surtout au niveau local. Cette compréhension devrait servir de base pour inventer de nouveaux outils pour agir sur cette vacance courte. Les ensembles immobiliers faisant l’objet d’une vacance récurrente, du fait de leur état ou de leur environnement, devraient ainsi être identifiés pour faire l’objet d’un projet de transformation permettant de leur rendre leur attractivité.
 
@@ -2268,7 +2202,6 @@ Le champ d’application territorial a, quant à lui, été élargi une premièr
 [^76]: 76 Décision n° 2012-662 DC du 29 décembre 2012 relative à la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Enfin la loi de finances pour 2023 a ajouté à la définition des communes soumises à la TLV une catégorie supplémentaire de « communes dans lesquelles il existe un déséquilibre marqué entre l'offre et la demande de logements entraînant des difficultés sérieuses d'accès au logement sur l'ensemble du parc résidentiel existant, qui se caractérisent notamment par le niveau élevé des loyers, le niveau élevé des prix d'acquisition des logements anciens ou la proportion élevée de logements affectés à l'habitation autres que ceux affectés à l'habitation principale par rapport au nombre total de logements. » Cette définition a eu essentiellement pour effet de rendre la TLV applicable dans des communes – hors zones d’urbanisation continue de plus de 50 000 habitants – soumises à une forte tension du fait de la pression des résidences secondaires ou de tourisme.
 
@@ -2283,7 +2216,6 @@ Source : rapporteurs
 [^77]: 77 Décret n° 2023-822 du 25 août 2023 modifiant le décret n° 2013-392 du 10 mai 2013 relatif au champ d'application de la taxe annuelle sur les logements vacants instituée par l'article 232 du code général des impôts
 
 <!-- p. 67 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 67 -->
 
 Au terme de cette extension, le champ de la TLV couvre l’intégralité de la zone A bis (comme c’était déjà le cas avant 2023) et 97 % des communes de la zone A (82,5 % avant 2023). La part des communes de la zone B1 soumise à la taxe atteint désormais 66 % au lieu de 40 %, laissant ainsi un tiers de ces communes classées en zone tendue par le zonage A, B, C hors du champ de la TLV. Dans le même temps, 16 % des communes de la zone B2 et 9 % de celles de la zone C, réputées non tendues, sont entrées dans le champ de la TLV qui concerne ainsi globalement 45 % des communes au lieu de 32 % auparavant (cf. Graphique n° 16 :).
 
@@ -2341,7 +2273,6 @@ Les écarts entre le zonage de tension A, B, C et le nouveau zonage TLV peuvent 
 Toutefois, la situation de certaines communes connaissant indiscutablement des tensions élevées, et maintenues hors du champ de la TLV, pose question. C’est le cas par exemple, en Ile-de-France, de Rambouillet et Fontainebleau classées en zone A. La Figure n°4 : illustre également la situation du Genevois français, dont les marchés du logement connaissent les tensions les plus élevées en dehors de l’Ile-de-France. Le pays de Gex en particulier, dont les communes se répartissent entre la zone A et la zone B1, échappait pour l’essentiel à la TLV. Si quelques communes comme Divonne-les-Bains sont bien devenues imposables, ce n’est toujours pas le cas de la plupart d’entre-elles, dont la commune de Gex elle-même.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Figure n°4 :  Carte des reclassement et maintien hors zone TLV des communes du Genevois
 
@@ -2364,7 +2295,6 @@ L’extension du champ de la TLV en 2023 offre l’opportunité de réaliser, da
 [^80]: 80 Mariona Segú RITM, Université Paris Sud, Paris Saclay. The impact of taxing vacancy on housing markets: Evidence from France. Journal of Public Economics. 2019
 
 <!-- p. 69 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 69 -->
 
 Par rapport aux périodes évaluées par les deux études précédentes, on peut s’attendre à ce que l’augmentation du taux de la TLV mette en évidence un impact significatif à la baisse du taux de vacance et à la hausse du nombre de résidences principales. Si ce n’était pas le cas, il conviendrait de s’interroger sur le maintien de ce dispositif. A l’opposé, si l’efficacité de la TLV pour réduire la vacance est confirmée, une nouvelle extension de son champ d’application géographique paraît nécessaire.
 
@@ -2381,7 +2311,6 @@ Dans les secteurs où l’offre de logements est abondante, et la demande de ré
 [^81]: 81 IGEDD-IGE. Lutte contre l'attrition des résidences principales dans les zones touristiques en Corse et sur le territoire continental. Juin 2022
 
 <!-- p. 70 -->
-<!-- entete-page: 70 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 La transformation de résidences principales en locations touristiques, facilitée par les plateformes en ligne, pèse également sur le parc des grandes villes. Entre 2013 et 2019, le nombre des résidences secondaires et de tourisme à Paris s’est accru de 30 800 logements, un peu plus que les 30 500 logements supplémentaires enregistrés dans la capitale au cours de la même période. Loin de ne concerner que Paris, la croissance des locations de tourisme est d’ailleurs devenue un problème pour un grand nombre de métropoles dans le monde.
 
@@ -2398,7 +2327,6 @@ En troisième lieu, les communes soumises à la TLV peuvent instituer une majora
 L’extension du champ de la TLV en application de la LFI 2023 va permettre d’appliquer cette majoration à la généralité des communes soumises à la pression des résidences de tourisme. Dans ces communes, elle va renchérir le coût de détention des logements meublés à usage de location touristique et/ou de résidence secondaire. Elle devrait donc limiter la croissance du parc de résidences secondaires. Elle devrait également dissuader les propriétaires de locaux vacants de s’organiser pour échapper à la TLV en se mettant en état de justifier que leur logement est meublé et a minima occupé au moins 90 jours par an.
 
 <!-- p. 71 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 71 -->
 
 Ces effets devraient avoir un impact positif sur le nombre de résidences principales. Les impacts réels sont toutefois incertains. Il conviendrait donc de prévoir, dans les années à venir, une évaluation des effets de la mesure sur le développement des résidences principales, des résidences secondaires et des logements vacants, selon que la majoration a été instituée ou non par la commune et selon son montant.
 
@@ -2419,7 +2347,6 @@ Cet amendement constitue un premier pas vers un alignement des meublés de touri
 [^83]: 83 Cf. Projet de loi de finances pour 2024 (no 1680) Amendement n°I-5117 - Assemblée nationale (assemblee-nationale.fr)
 
 <!-- p. 72 -->
-<!-- entete-page: 72 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Proposition n°4 : Supprimer les conditions de faveur pour l’imposition selon le régime du micro-BIC des revenus tirés de la location des meublés de tourisme classés et des chambres d’hôtes et gites classés. Dans un deuxième temps, rapprocher et unifier à terme le régime fiscal applicable aux locations nues et aux locations meublées.
 
@@ -2440,7 +2367,6 @@ Les taux d’imposition qui s’appliquent à cette assiette forfaitaire sont fi
 Dans la pratique, les taux les plus bas sont votés dans les zones rurales alors que les communes des centres urbains recourent plus fréquemment au déplafonnement au-delà de 5 % (cf. Graphique n° 17 :). Cela est cohérent avec le fait que les coûts d’aménagement et d’équipement sont plus élevés dans les centres urbains.
 
 <!-- p. 73 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 73 -->
 
 Graphique n° 17 :  Proportion des communes qui appliquent un taux de TA déplafonné entre 5% et 20% sur tout ou partie de leur territoire selon les catégories de la grille communale de densité
 
@@ -2472,7 +2398,6 @@ Pour autant, le régime de la TA justifie certains aménagements pour favoriser 
 [^85]: 85 La construction d’une maison de 120 m² donne lieu à un abattement de 100 m² x 50 % = 50 m². Elle est dont taxé sur 120 m² - 50 m² = 70 m²
 
 <!-- p. 74 -->
-<!-- entete-page: 74 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Cet abattement peut être considéré comme un encouragement à la construction de logements. Sa suppression aurait toutefois pour effet d’augmenter significativement les coûts de construction dans les zones urbanisées denses où les taux de TA peuvent atteindre jusqu’à 20 %. Dans le même temps, l’impact sur la construction dans les zones rurales serait peu significatif au regard des taux appliqués dans ces territoires. Il serait de plus identique pour les opérations artificialisantes et celles qui ne le sont pas.
 
@@ -2491,7 +2416,6 @@ Dans ces conditions, l’abattement facultatif sur les logements financés par u
 [^86]: 86 Hors logements sociaux qui bénéficient d’exonérations spécifiques.
 
 <!-- p. 75 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 75 -->
 
 ### 2.4.2. L’augmentation de la taxe forfaitaire sur les plus-values de cession de terrains devenus constructibles doit être envisagé dans le cadre d’une mise à plat d’ensemble du régime fiscal de ces plus-values
 
@@ -2512,7 +2436,6 @@ Une augmentation du taux de cette taxe forfaitaire a pu être envisagée dans le
 [^89]: 89 Décompte par les rapporteurs à partir de la liste indicative des communes et EPCI qui ont institué la taxe communale forfaitaire sur les cessions à titre onéreux de terrains nus devenus constructibles (article 1529 du code général des impôts). DGFIP/Bureau GF-3B. 02/05/2023. Document accessible sur le site www.collectivites-locales.gouv.fr
 
 <!-- p. 76 -->
-<!-- entete-page: 76 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Les évolutions envisageables pour la taxe forfaitaire sur les plus-values sur cession de terrain devenu constructible ne peuvent toutefois être envisagées indépendamment des autres impôts et taxes qui se cumulent sur ces mêmes plus-values. A ce titre, il convient en premier lieu de prendre en compte une deuxième taxe spécifique sur les cessions de terrains devenus constructibles qui est perçue au profit de l'Agence de services et de paiement (ASP) en application de l'article 1605 nonies du CGI. Le produit de cette taxe est affecté à un fonds pour l'installation des jeunes agriculteurs. Cette dernière taxe n’est perçue que si le rapport entre le prix de cession des terrains et leur prix d’acquisition dépasse 10. Si ce rapport est compris entre 10 et 30, son taux est de 5 %. Il est de 10%, au-dessus de 30.
 
@@ -2529,7 +2452,6 @@ En définitive, une plus-value de cession de terrain devenu constructible fera d
 - pour la taxe perçue au profit de l’ASP, il est appliqué un abattement de 10 % pour chaque année à partir de la 8e année à partir de la date à laquelle le terrain est devenu constructible. L’exonération totale est ainsi acquise 18 ans après que le terrain est devenu constructible.
 
 <!-- p. 77 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 77 -->
 
 Graphique n° 18 :  Le taux effectif de la taxation des plus-values selon la durée de détention
 
@@ -2570,7 +2492,6 @@ Au regard de l’objectif de réduction de la consommation d’espace, la suppre
 [^90]: 90 Rapport d’information de M. Daniel Goldberg, Député, pour la commission des affaires économiques de l’Assemblée nationale sur la mobilisation du foncier privé en faveur du logement (2016), Rapport de M. Dominique Figeat, Mobilisation du foncier privé en faveur du logement (2016), rapport au Premier ministre de M. Jean-Luc Lagleize, Député, La maîtrise du foncier dans les opérations de construction (2019).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Cependant les retards dans l’engagement des opérations prévues, dans les secteurs réservés à cet effet, pour faire face, avec une densité bâtie raisonnable, aux besoins incompressibles de logements neufs, sont tout autant de nature à augmenter la pression en faveur de constructions diffuses, fortement artificialisantes et contribuant à l’étalement urbain. La hausse du taux de la taxe forfaitaire au bénéfice des communes et EPCI, favorisée par l’abaissement des taux des autres taxes, donnerait en outre davantage de moyens à ces collectivités pour promouvoir un urbanisme de qualité davantage susceptible d’être accepté par les habitants.
 
@@ -2590,7 +2511,6 @@ Ce seuil minimum de densité était déterminé par secteur du territoire de la 
 On peut se demander s’il ne serait pas opportun de réintroduire une forme de taxation des maîtres d’ouvrage dont les projets présentent des surfaces construites insuffisantes au regard de la surface du terrain. Plusieurs raisons conduisent cependant à penser qu’une telle mesure ne serait pas efficace dans le contexte actuel.
 
 <!-- p. 79 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 79 -->
 
 La taxation de la sous-densité ne peut avoir pour objet que d’influencer les choix des maîtres d’ouvrage en rendant plus coûteux pour eux de construire insuffisamment dense. Un promoteur privé a effet intérêt à construire, et vendre, davantage de surfaces de plancher pour mieux amortir sa charge foncière, tant que l’augmentation du coût de construction au m² induite par des formes de bâti plus denses ne compense pas cet avantage91. Il existe ainsi, de son point de vue, une densité optimale pour laquelle il est en capacité d’offrir la charge foncière maximale au propriétaire du terrain, en se donnant les meilleures chances de l’emporter sur la concurrence. Si la réglementation d’urbanisme le lui permet, son projet respectera cette densité optimale.
 
@@ -2611,7 +2531,6 @@ Au-delà des mesures d’adaptation de la fiscalité existante aux enjeux de sob
 [^93]: 93 Cf. notamment le rapport de la commission pour la relance durable de la construction de logements présidée par M. François Rebsamen, Tome 1 Diagnostic et mesures phares - Septembre 2021, l’étude Les obstacles à la densification par la construction réalisée par Jean Bosvieux et Bernard Coloos pour la fédération des entreprises sociales pour l’habitat (mars 2022) et IGEDD La délégation de compétence des aides à la pierre - Produire des logements sociaux dans les métropoles (avril 2023)
 
 <!-- p. 80 -->
-<!-- entete-page: 80 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Plusieurs options sont possibles pour un tel dispositif. Elles présentent chacune des avantages et des inconvénients qui doivent être analysés. Toutes ces options sont toutefois soumises à une condition préalable qui n’est pas réunie aujourd’hui : une connaissance fine, transparente et opposable de l’artificialisation des sols.
 
@@ -2632,7 +2551,6 @@ La mise en œuvre d’un tel dispositif a été simulée de façon théorique en
 [^95]: 95 Modellversuch Flächenzertifikatehandel, Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit, 2019.
 
 <!-- p. 81 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 81 -->
 
 Une solution alternative - qui évite d’avoir à répartir des quotas de droits à artificialiser entre les territoires, tout en intégrant dans les calculs économiques des agents, tant un coût social de l’artificialisation que l’intérêt social à renaturer certains espaces artificialisés – consisterait en un dispositif de bonus (pour renaturer) et de malus (pour artificialiser). Le tarif de ces bonus et malus serait fixé par la puissance publique. Plutôt que d’être uniformément égaux pour tous les types d’artificialisation, ils pourraient être différenciés en fonction de l’intensité des atteintes à l’environnement (sols enherbés, sols imperméabilisés bâtis ou revêtus, sols pollués en profondeur, par exemple). Le coût de restauration des qualités des sols en fonction du niveau de dégradation initial pourrait servir de référence pour cette fixation, de sorte que les bonus versés soient suffisants pour financer de telles opérations.
 
@@ -2651,12 +2569,10 @@ Pour fonder un système de taxation, de bonus / malus ou de droits à artificial
 Un tel suivi de l’état des sols pourrait être obtenu à travers la mise en place d’un dispositif d’autorisation administrative de tout changement apporté à l’état d’occupation d’une parcelle susceptible d’en altérer les qualités écologiques, généralisant les actuelles autorisations d’urbanisme.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Proposition n°8 : Dans le cadre de la planification écologique, étudier la mise en place à terme d’un dispositif de tarification de la consommation d’espaces naturels et agricoles permettant de reporter sur les acteurs économiques les coûts sociaux de l’artificialisation des sols, sous la forme de taxes pigouviennes, de quotas de droits à artificialiser ou de tout autre mécanisme qui paraîtrait pertinent.
 
 <!-- p. 83 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 83 -->
 
 ### 3. Réussir la rénovation énergétique du parc privé existant
 
@@ -2693,7 +2609,6 @@ En outre, Diaz-Rainey et Ashton (2015)97 montrent que les motivations environnem
 [^97]: 97 Investment inefficiency and the adoption of eco-innovations: The case of household energy efficiency technologies, Ivan Diaz-Rainey and John Ashton, Energy Policy, 2015, vol. 82, issue C, 105-117
 
 <!-- p. 84 -->
-<!-- entete-page: 84 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 <!-- tableau id=p084-t082 pages=84 -->
 - **Titre** : Tableau n° 9 :  Motivation des travaux réalisés par les ménages
@@ -2733,7 +2648,6 @@ Dans le secteur locatif, le locataire qui bénéficiera des économies de charge
 [^102]: 102 Possibilité pour le bailleur qui réalise des travaux d’économie d’énergie de facturer à son locataire, en complément du loyer et des charges, pendant une durée maximale de 15 ans, un montant fixe et non révisable qui ne peut être supérieur à la moitié de l’économie d’énergie estimée (article 23-1 de la loi du 6 juillet 1989 sur les baux d’habitation).
 
 <!-- p. 85 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 85 -->
 
 Dans les copropriétés, la décision d’engager des travaux sur les parties communes (chauffage collectif, isolation des murs extérieurs, de la toiture, etc.) relève d’un vote collectif de l’assemblée générale selon un processus lent et au résultat incertain, compte tenu des intérêts pas toujours convergents des copropriétaires (propriétaires bailleurs/occupants, ménages aux ressources contraintes/ménages disposant d’une épargne, accédants à la propriétés endettés/ménages sans endettement, etc.).
 
@@ -2756,7 +2670,6 @@ Enfin, la qualité de réalisation des travaux peut être insuffisante, ce qui p
 [^103]: 103 60 Millions de consommateurs, numéro de juin 2022
 
 <!-- p. 86 -->
-<!-- entete-page: 86 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 ### 3.1.4. Le marché de la rénovation doit continuer à se structurer
 
@@ -2783,7 +2696,6 @@ Source : DGCCRF, Bilan de TN, Amélioration de l’efficacité énergétique des
 [^107]: 107 DGCCRF, Bilan de TN, Amélioration de l’efficacité énergétique des logements : commercialisation et financement des équipements
 
 <!-- p. 87 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 87 -->
 
 Enfin, les dispositifs incitatifs à la rénovation énergétique doivent être complétés par des mesures d’accompagnement afin d’éviter une insuffisante disponibilité des professionnels du bâtiment, faute de formation aux enjeux de la transition écologique, ce qui peut avoir des conséquences inflationnistes. En effet, selon l’ADEME, seulement 63 000 entreprises étaient certifiées RGE fin 2022. À titre de comparaison, l’INSEE indique que la France comptait, en 2019, 512 800 unités légales dont l’activité principale relève de la construction (473 800 unités légales indépendantes, 39 000 unités appartenant à un groupe)108.
 
@@ -2808,7 +2720,6 @@ L’effet rebond direct, pour ces ménages, ne sera donc pas la conséquence d�
 [^111]: 111 ONPE, Tableau de bord de la précarité énergétique 2022 (édition mars 2023)
 
 <!-- p. 88 -->
-<!-- entete-page: 88 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 A cet effet rebond direct, peut s’ajouter un effet rebond indirect qui renvoie à une augmentation de la consommation d’énergie due à l’acquisition d’équipements (par exemple, climatisation) permise par les gains financiers suite à la rénovation énergétique. L’Agence internationale de l’énergie a d’ailleurs défini l’attitude des habitants envers les rénovations énergétiques comme un facteur clé des économies d’énergie suite à des travaux de rénovation112.
 
@@ -2833,7 +2744,6 @@ Source :  rapporteurs
 [^116]: 116 Alberini, Anna and Gans, Will and Towe, Charles, Free Riding, Upsizing, and Energy Efficiency Incentives in Maryland Homes (August 11, 2013). FEEM Working Paper No. 82.2013
 
 <!-- p. 89 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 89 -->
 
 ### 3.2. La contrainte légale sur les propriétaires ne sera pas suffisante pour ramener l’ensemble du parc de logements à un niveau BBC Rénovation
 
@@ -2852,7 +2762,6 @@ Figure n°5 :  Impact de l’étiquette DPE sur le prix du logement par région 
 Source :  Notaires de France, La valeur verte des logements en 2021, communiqué de presse – Novembre 2022
 
 <!-- p. 90 -->
-<!-- entete-page: 90 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Constat n°10 :  Le propriétaire bailleur a la possibilité d’éviter d’engager une rénovation énergétique, soit en vendant son logement après avoir donné congé à son locataire à l’expiration du bail, soit en basculant son bien du marché résidentiel locatif vers celui de la location touristique.
 
@@ -2875,7 +2784,6 @@ Dès lors, la fréquence des ravalements au niveau national est incertaine. Mêm
 [^117]: 117 DRIEAT Ile-de-France, Les ravalements des immeubles parisiens - Synthèse de l’étude sur l’impact du décret dit « travaux embarqués », août 2023.
 
 <!-- p. 91 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 91 -->
 
 L’absence de ravalement d’une façade dans le délai prescrit est passible d’une amende de 3 750 € en application de l’article L. 183-12 du code de la construction et de l’habitation. L’'ordonnance n° 2022-1076 du 29 juillet 2022 visant à renforcer le contrôle des règles de construction a, en outre, institué une amende de 45 000 €, codifiée à l’article L. 184-4 du même code, qui s’applique notamment aux infractions à l’obligation de réaliser des travaux d’isolation à l’occasion des ravalement et réfections de toiture.
 
@@ -2894,7 +2802,6 @@ Si l’obligation pèse sur le vendeur, celui-ci devrait, faute d’avoir réali
 Pour être acceptable socialement, une telle obligation devrait être annoncée plusieurs années à l’avance, de façon à laisser le temps aux propriétaires concernés de réaliser les travaux, et au marché immobilier de l’intégrer dans les prix des transactions. Elle devrait également s’appliquer progressivement, en commençant par les logements les plus énergivores. Enfin, le maintien d’un niveau élevé d’aides publiques au financement des travaux de rénovations énergétiques faciliterait sa mise en œuvre, en particulier pour les propriétaires modestes.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 ### 3.3. L’incitation par la fiscalité ou par les marchés de carbone ne peut suffire à atteindre un parc au niveau BBC Rénovation d’ici 2050
 
@@ -2923,7 +2830,6 @@ Sur ce périmètre, le CPO, dans son rapport de 2019 portant sur « la fiscalit�
 [^121]: 121 Soit 317 €2030
 
 <!-- p. 93 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 93 -->
 
 Le rapport précisait que, dans l’hypothèse d’une progression plus rapide de la trajectoire de la fiscalité carbone, l’effet attendu s’expliquait notamment par des « investissements additionnels cumulés dans la rénovation thermique des logements susceptibles d’atteindre 80 Md€ sur 2020-2050 par rapport à l’hypothèse d’une fiscalité carbone à 100 €/tCO2 en 2030, soit un triplement de ces investissements par rapport au tendanciel ».
 
@@ -2948,7 +2854,6 @@ La manque d’acceptabilité sociale de cette fiscalité pigouvienne s’illustr
 [^123]: 123 Douenne Thomas et Fabre Adrien, « La taxe carbone et son acceptabilité sociale », Regards croisés sur l'économie, vol. 26, no. 1, 2020, pp. 87-96.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Encadré n°8 :  La contestation de la fiscalité pigouvienne n’est pas seulement un phénomène
 
@@ -2967,7 +2872,6 @@ Les DMTO sont payés par l’acheteur d’un bien immobilier achevé depuis plus
 [^124]: 124 Les abattements sur l’assiette sont marginaux. Les conseils départementaux peuvent voter un abattement sur le prix de vente compris entre 7 600 € et 46 000 € (article 1594 F ter du CGI). Les Pyrénées-Atlantiques sont le seul département à avoir utilisé la faculté ouverte par l’art. 1594 E du CGI, afin de réduire de 0,70% le taux de DMTO sur certaines opérations par lot. 125 Et non progressifs contrairement au Royaume-Uni ou à certains comtés des Etats-Unis.
 
 <!-- p. 95 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 95 -->
 
 Le régime de droit commun des DMTO s’applique uniquement aux mutations de logements anciens qui ne sont pas soumis à la TVA126 lorsqu’ils sont achevés depuis plus de 5 ans. Les acquisitions de l’État et des collectivités sont exonérées.
 
@@ -2988,7 +2892,6 @@ En outre, la question de la modulation des DMTO devrait s’analyser au regard d
 [^129]: 129 Se référer au rapport particulier n°2.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Encadré n°9 :  Les DMTO tendent à limiter l’accession à la propriété
 
@@ -3011,7 +2914,6 @@ Contrairement à une modulation des DMTO qui taxerait la mutation des logements 
 [^130]: 130 Pour rappel, les Pays-Bas ont baissé en 2011 les taxes sur les mutations à titre onéreux de 6% à 2% pour les biens immobiliers existants à destination d’habitation et ont mis en œuvre une exception pour les premiers acheteurs de moins de 35 ans en janvier 2021 131 ‘Newborns prefer to live in an economy without property transfer taxes if the forgone tax revenues are replaced with higher annual property taxes, but not if revenue neutrality is achieved with higher income taxes’. Property transfer taxes, residential mobility, and welfare, Daniel Schmidt, February 2022 132 Y. Cho, S. M. Li, and L. Uren. Stamping out Stamp Duty: Property or Consumption Taxes? SSRN Scholarly Paper ID 3760893, Social Science Research Network, Rochester, NY, 2021. 133 « The effects of transaction taxes : buy-to-rent transactions rise while owner-occupier transaction fall, lower price-to-rent ratio and lower sales-to-leases ratio and increase in time for properties to sell », To own or to rent ? the effects of transaction taxes on housing markets, Han et al, juillet 2022 134 Le logement et l'économie : Des politiques à rénover, Réformes économiques - OCDE, 2011/1, p. 185-211.
 
 <!-- p. 97 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 97 -->
 
 Pour avoir un rôle réellement incitatif, la contribution complémentaire devrait représenter un montant important : en considérant l’étiquette C comme référence, le « malus incitatif » des logements de classe E à G subirait en moyenne une augmentation de plus de 100% de la TFPB135 (moyenne calculée en janvier 2015 par le CIRED, et qui devrait être mise à jour), ce qui pose la question de l’acceptabilité sociale.
 
@@ -3036,7 +2938,6 @@ La Commission européenne prévoit l’extension du marché carbone aux bâtimen
 [^137]: 137 Loyer annuel théorique que pourrait produire un immeuble bâti ou non bâti, s’il était loué dans des conditions normales 138 Cour des comptes, Taxes foncières, 2023
 
 <!-- p. 98 -->
-<!-- entete-page: 98 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 À consommation d’énergie équivalente, ce marché entraînera donc un renchérissement du coût de l’énergie pour les ménages : jusqu’à 338 € par an pour un logement classé F (données conventionnelles et non réelles), en prenant l’hypothèse que le chauffage représente 75% des émissions de GES du secteur résidentiel. En outre, avec 44,82 Mt de GES émis du fait du chauffage en 2017139, soit 1,32 Mt de GES par logement en moyenne, l’application du marché de carbone aurait entraîné une hausse du prix de l’énergie jusqu’à 60 € par an en moyenne par logement.
 
@@ -3065,7 +2966,6 @@ Un taux réduit sur l’ensemble des travaux d’entretien-amélioration a été
 [^142]: 142 Observatoire BBC (Effinergie, ADEME, Ministère de l’Ecologie), 2019, « Les Bâtiments rénovés à basse consommation : retour d’expérience ».
 
 <!-- p. 99 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 99 -->
 
 Un taux de TVA de 5,5 % a été mis en place en 2014 sur les travaux de rénovation énergétique bénéficiant du crédit d’impôt pour la rénovation énergétique (CITE). Seuls les travaux et équipements facturés par une entreprise sont concernés, et ce pour les logements achevés depuis plus de deux ans.
 
@@ -3101,7 +3001,6 @@ Tableau n° 10 :  Répartition du parc de logements par quintile de revenu selon
 [^143]: 143 Donnée définitive, PLF 2024, Voies et Moyens, Tome 2
 
 <!-- p. 100 -->
-<!-- entete-page: 100 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Cependant, il conviendrait de moduler le niveau des aides selon le revenu des ménages, ce que ne permettent pas les taux réduits de TVA. De plus, le taux réduit de TVA sur les travaux d’amélioration énergétique a un effet anti-redistributif dès lors que la part des ménages réalisant des travaux de rénovation énergétique augmente avec le décile de revenus.
 
@@ -3126,7 +3025,6 @@ La multiplicité des taux, la liste complète des équipements concernés et les
 [^145]: 145 BOI-TVA-LIQ-30-20-95, article 20.
 
 <!-- p. 101 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 101 -->
 
 Par ailleurs, la coexistence de deux taux vient réduire le signal-prix en faveur de la rénovation énergétique, au regard des autres types de rénovation. Ainsi, si le taux de 5,5 % sur les rénovations énergétiques représente une dépense fiscale de 1 390 M€ pour l’ensemble du parc social et du parc privé par rapport au taux normal de 20 %, l’avantage intrinsèque n’est plus que de 431 M€ par rapport au taux de 10 % appliqué aux autres travaux.
 
@@ -3153,7 +3051,6 @@ Tableau n° 11 :  Montant des subventions avec une réorientation des taux rédu
 base des données 2022
 
 <!-- p. 102 -->
-<!-- entete-page: 102 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 <!-- tableau id=p102-t064 pages=102 -->
 |  | Fourchette haute | Fourchette basse |
@@ -3185,7 +3082,6 @@ Lancée le 1er janvier 2020, MaPrimeRénov' (MPR) remplace le crédit d’impôt
 [^147]: 147 DG TAXUD, Study on reduced VAT applied to goods and services in the Member States of the European Union Final report
 
 <!-- p. 103 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 103 -->
 
 Avec MPR Sérénité, lorsque des propriétaires occupants à revenus modestes ou très modestes mènent des travaux de rénovation permettant un gain énergétique d'au minimum 35 %, l’aide est versée proportionnellement au coût des travaux et dans la limite d’un plafond (revenu très modeste : 65% dans la limite de 22 750 € ; revenu modeste : 50% dans la limite de 17 500 €).
 
@@ -3214,7 +3110,6 @@ Le pilier performance correspondra à des subventions ad valorem (calculé en po
 [^148]: 148 France Rénov, MaPrimeRénov’ 2024 : accélérons la rénovation énergétique, octobre 2023
 
 <!-- p. 104 -->
-<!-- entete-page: 104 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Ces subventions ad valorem permettent de répondre à des difficultés afférentes aux subventions forfaitaires, notamment la nécessité de piloter le montant de la subvention au regard de l’inflation ou encore de définir un montant spécifique pour chaque bien subventionné.
 
@@ -3252,7 +3147,6 @@ Dans ce but, il leur est imposé une obligation triennale de réalisation d’é
 [^151]: 151 Cette obligation est chiffrée en kWh cumac (ou kWhc) d’énergie finale, c’est-à-dire en kWh économisés sur la durée de vie des appareils et actualisés à un taux de 4 %
 
 <!-- p. 105 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 105 -->
 
 Ces « obligés » sont les fournisseurs d’électricité, de gaz, de fioul domestique, de chaleur et de froid dont les ventes dépassent un seuil minimum, ainsi que les distributeurs de carburant dont les ventes dépassent un certain seuil (compagnies pétrolières et entreprises de la grande distribution).
 
@@ -3283,7 +3177,6 @@ L’éco-PTZ est un dispositif permettant de réduire le coût de l’emprunt à
 [^153]: 153 SGFGAS, Bilan statistique des éco-PTZ émis en 2022
 
 <!-- p. 106 -->
-<!-- entete-page: 106 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Ce crédit d’impôt n’est pas versé aux banques au fur et à mesure de la prise en charge des intérêts : quelle que soit la durée initiale du prêt, il est versé sur 5 ans. Dès lors, dans le cadre d’un prêt sur une durée supérieure à cinq ans, le crédit d’impôt est acquis par la banque, même si le ménage effectue par la suite un remboursement anticipé.
 
@@ -3319,7 +3212,6 @@ Ce dispositif est par ailleurs accessible sans plafond de ressources. L’améli
 En outre, les banques refusent de prêter si elles considèrent le risque trop élevé. Parmi ces ménages auquel l’accès au crédit est en général refusé : les ménages à très faible revenu, les personnes trop âgées pour emprunter sur une longue durée, celles dont le taux d’endettement est trop élevé (ménage accédant à la propriété, crédit à la consommation), les ménages dont le revenu est considéré comme trop précaire (CDD, etc.), ceux dont l’historique du compte courant fait apparaître des découverts fréquents… Dans la mesure où l’Etat prend en charge les seuls intérêts, mais non le risque de défaillance pour le remboursement du capital, l’éco-PTZ, accordé par les banques sous leur seule responsabilité, ne répond pas aux besoins de ces ménages.
 
 <!-- p. 107 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 107 -->
 
 Cette difficulté est relevée par le CIRED qui conclut que les simulations réalisées à partir du modèle Res-IRF154 « surestiment grandement » le nombre d’éco-PTZ distribués, du fait des difficultés à accéder au crédit et dont il est fait abstraction dans le modèle, ce dernier traitant cette aide fiscale comme une subvention155.
 
@@ -3344,7 +3236,6 @@ Source : « Vers une Offre Universelle de Financement (OUF) – Des solutions po
 [^155]: 155 CIRED, 2018, Évaluation prospective des politiques de réduction de la demande d’énergie pour le chauffage résidentiel.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 ### 3.4.3.2. Les garanties mises en place pour faciliter l’accès au crédit de certaines catégories de ménages rencontrent des problèmes de diffusion
 
@@ -3374,7 +3265,6 @@ Plusieurs facteurs peuvent expliquer cette faible diffusion du PAR : seulement d
 [^156]: 156 Rapport pour une réhabilitation énergétique massive, simple et inclusive des logements privés par M. Olivier Sichel, directeur général délégué de la Caisse des Dépôts, directeur de la Banque des Territoires. Mars 2021.
 
 <!-- p. 109 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 109 -->
 
 ### 3.4.3.4. Le financement des restes à charge en copropriété à travers des prêts collectifs rencontre des obstacles
 
@@ -3399,12 +3289,10 @@ Le dispositif est toutefois handicapé par une offre très limitée : seules deu
 [^158]: 158 European commission, Energy efficiency upgrades in multi-owner residential buildings Review of governance and legal issues in 7 EU Member States, 2018
 
 <!-- p. 110 -->
-<!-- entete-page: 110 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Constat n°12 :  Certains produits bancaires tels que le « prêt avance rénovation » ou encore l’éco-PTZ aux copropriétés semblent faire l’objet d’une défaillance du marché : chacun de ces produits est seulement proposé par deux groupes bancaires, et une seule société est disposée à apporter le cautionnement solidaire obligatoire pour les prêts aux copropriétés.
 
 <!-- p. 111 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 111 -->
 
 ### 4. Le logement social nécessite un traitement spécifique
 
@@ -3429,7 +3317,6 @@ Par ailleurs, les logements sont situés à 85 % dans des immeubles collectifs q
 De plus, les bailleurs sociaux ont la capacité de faire appel, en interne ou en externe, aux compétences techniques nécessaires à la rénovation globale. Cette capacité est confortée par les regroupements d’organismes impulsés par la loi dite « ELAN » portant sur l’évolution du logement, de l'aménagement et du numérique (seuil minimum de 12 000 logements gérés).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Ainsi, les travaux de rénovation énergétique réalisés par les bailleurs sociaux permettent de constater une amélioration significative de l’état du parc : sur les 336 500 logements dont la rénovation a débuté et a été livrée entre 2016 et 2020, le nombre de logements classés en DPE A, B ou C augmente très fortement, passant de 10 % avant travaux, à 71 % après travaux. En moyenne le saut thermique est de 1,5 étiquette pour les rénovations, les deux tiers des opérations de rénovation ayant abouti à un saut d’au moins deux classes sur l’étiquette énergie du DPE. 159.
 
@@ -3461,7 +3348,6 @@ Le panorama des dispositifs de financement des rénovations énergétiques du pa
 [^159]: 159 ANCOLS, Etude sur la rénovation thermique des logements du parc social, juin 2022
 
 <!-- p. 113 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 113 -->
 
 Dans le cadre du plan de relance, des subventions étaient prévues en faveur des bailleurs sociaux pour les exercices 2021 et 2022. Ainsi, 445 M€ étaient consacrés au financement d’opérations de restructuration ou de réhabilitation lourdes de logements locatifs sociaux. 40 M€ complémentaires ont été consacrés au soutien de la mise en œuvre de solutions industrielles performantes et réplicables de rénovation énergétique via l’appel à projet spécifique à la massification de la rénovation exemplaire du parc locatif social (MassiRéno). Enfin, 15 M€ ont été réservés au parc locatif social des régions et départements d’outre-mer.
 
@@ -3488,7 +3374,6 @@ Le secrétariat général à la planification écologique (SGPE) estime, quant �
 Ce besoin accru de financement est accentué par la hausse des taux du livret A ces derniers mois : le passage d'un taux de 0,5 % à 3 % représente un surcoût de 3,5 Md€ d’après l'USH.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 En outre, la réduction de loyer de solidarité (RLS), régie par l’article 126 de la loi de finances pour 2017, a visé à réduire le coût, pour l’État, des aides personnalisées au logement (APL) par la création d’une réduction des loyers perçus par les organismes d’habitation à loyer modéré et les sociétés d’économie mixte gérant un parc de logements sociaux. Elle concerne les logements sociaux faisant l’objet d’un conventionnement avec l’État, ouvrant droit à APL. Ce dispositif a pris la forme d’une remise de loyer financée par les bailleurs sociaux, pour les locataires éligibles sous condition de ressources, en contrepartie d’une baisse des APL versées à ces mêmes locataires. Cette réduction de loyer vient donc réduire les recettes des bailleurs sociaux, même s’il est à souligner qu’elle avait fait l’objet de compensation à travers une baisse du taux du livret A de 0,5 point et deux plans d’accompagnement (protocole État-Mouvement habitation à loyer modéré [HLM] d’avril 2018 et Pacte d’investissement pour le logement social 2020-2022 d’avril 2019)160.
 
@@ -3513,7 +3398,6 @@ Enfin, le maintien du taux du livret A à 3% a été acté jusqu’au début de 
 [^160]: 160 Cour des comptes, La conception et la mise en œuvre du dispositif de réduction de loyer de solidarité (RLS), mars 2021
 
 <!-- p. 115 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 115 -->
 
 Constat n°14 :  L’Etat et les bailleurs sociaux ont décidé conjointement de travailler sur un plan stratégique de patrimoine (PSP) « décarbonation » qui devra permettre la montée en puissance de la rénovation énergétique des logements sociaux, en cohérence avec l’objectif d’un parc au niveau moyen de performance énergétique BBC rénovation à l’horizon 2050.
 
@@ -3542,7 +3426,6 @@ Dans la pratique, les opérations d’acquisition-amélioration recouvrent plusi
 [^161]: 161 Les logements sociaux de type PLUS correspondent au « droit commun » du logement social. Ils comportent des plafonds de ressources et des loyers supérieurs aux logements de type PLAI, accessibles aux locataires les plus modestes, et inférieurs à ceux des logements de type PLS.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 De telles opérations contribuent à plusieurs dimensions des politiques publiques du logement et du développement territorial. Elles participent à la politique de développement de l’offre globale de logement en transformant en logements des locaux non affectés à l’habitat ou en traitant des immeubles d’habitat obsolètes ou très dégradés voués à la destruction. Elles participent à la politique de traitement de l’habitat indigne (traitement d’immeubles très dégradés occupés par des ménages très modestes) et à la rénovation de centres-villes anciens (notamment dans le cadre du programme Action cœur de ville). Elles contribuent à la mixité sociale dans certains quartiers où les opportunités foncières pour la construction sont rares.
 
@@ -3567,7 +3450,6 @@ L’étude de l’ANCOLS permet également de dégager quelques facteurs qui ent
 [^163]: 163 ANCOLS. Etude sur la production de logement social par Acquisition-Amélioration. Mai 2022.
 
 <!-- p. 117 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 117 -->
 
 Le premier de ces facteurs tient à l’orientation prioritaire des organismes de logement social vers la construction neuve afin d’atteindre plus facilement les objectifs quantitatifs fixés par les pouvoirs publics. Les opérations d’acquisition, puis les travaux sur le bâti ancien sont plus complexes, notamment, parce qu’on y pratique le « sur-mesure », qu’on peut rencontrer des imprévus au cours des travaux, que la réalisation de ces travaux en milieu occupé est plus longue et complexe, et que les opérations portent en général sur un petit nombre de logements. De ce fait, les organismes sont rarement organisés pour prospecter le marché immobilier et détecter par elles-mêmes les opportunités. Ces dernières leur sont principalement apportées par les tiers (collectivités territoriales notamment).
 
@@ -3588,7 +3470,6 @@ Le surcoût de l’acquisition-amélioration par rapport au neuf a trois origine
 [^164]: 164 La CUS est un contrat conclu entre un organisme HLM et l’État en vue de définir la politique patrimoniale de l’organisme HLM, ses engagements et ses objectifs.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Graphique n° 20 :  Coût au m² des opérations de logement locatifs social en neuf et en
 
@@ -3625,7 +3506,6 @@ La participation des employeurs à l’effort de construction (PEEC) est une for
 [^165]: 165 Cf. Circulaire de la Première ministre du 29 septembre 2023 sur la mise en œuvre de la planification écologique.
 
 <!-- p. 119 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 119 -->
 
 Les versements des entreprises, autrefois répartis entre de multiples organismes collecteurs (les comités interprofessionnels du logement du CIL), sont aujourd’hui centralisés par une structure unique, Action Logement Groupe (association constituée par les partenaires sociaux), à travers une filiale (la société Action Logement Services). Les versements effectués à Action Logement Services peuvent l’être sous la forme de subventions ou de prêts sans intérêt. Les subventions étant, à la différence des prêts, immédiatement déductibles du bénéfice soumis à l’impôt, les entreprises préfèrent en général cette forme de versement (87,6% de la collecte totale en 2021).
 
@@ -3658,7 +3538,6 @@ En application de l’article L. 313-3 du CCH, les ressources de la PEEC ne peuv
 - « à la mise en œuvre du programme national de rénovation urbaine et du nouveau programme national de renouvellement urbain ; »
 
 <!-- p. 120 -->
-<!-- entete-page: 120 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 - « à la mise en œuvre du programme national de requalification des quartiers anciens dégradés ainsi qu'au soutien à l'amélioration du parc privé ; »
 
@@ -3673,7 +3552,6 @@ L’article L. 313-3 du CCH précise en outre que « la nature et les règles d'
 Le tableau n°17 synthétise l’équilibre prévisionnel des emplois et ressources d’Action Logement sur la période 2023-2027. Il fait apparaître, en premier lieu, que les politiques nationales représentent ensemble plus d’un tiers du total de 14,44 Md€ d’interventions programmées sur la période, soit 3,8 Md€ pour l’Agence Nationale pour la Rénovation Urbaine (ANRU), 0,45 Md€ pour le Fond national des aides à la pierre (FNAP), 1 Md€ pour le programme Action cœur de ville (ACV) et 45 M€ pour l’Association nationale d’information sur le logement (ANIL) et ses associations départementales affiliées. Les financements prévus pour les organismes de logement social ou intermédiaire prennent majoritairement la forme de prêts (2,25 Md€) devant les dotations en fonds propres et les subventions (1,7 Md€).
 
 <!-- p. 121 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 121 -->
 
 Tableau n° 17 :  Tableau emplois-ressources de la PEEC annexé à la convention entre l’État et
 
@@ -3682,7 +3560,6 @@ Action Logement pour la période quinquennale 2023-2027
 Source : Annexe I à la convention État-Action Logement du 16 juin 2023 (Journal officiel du 12 août 2023).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 ### 4.3.2. Une contribution aux enjeux écologiques et énergétiques dans le logement qui pourrait être mieux affirmée
 
@@ -3699,7 +3576,6 @@ Proposition n°12 :  Conclure un avenant à la convention du 16 juin 2023 entre 
 [^166]: 166 Source : étude ANCOLS déjà citée.
 
 <!-- p. 123 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 123 -->
 
 ### Annexe 1 : Liste des interlocuteurs
 
@@ -3760,7 +3636,6 @@ Sophie Daverdin, adjointe au chef de bureau de l'application du droit des sols e
 Mathilde Hervier, chargée de mission temporaire
 
 <!-- p. 124 -->
-<!-- entete-page: 124 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 #### Sous-direction de l'aménagement durable :
 
@@ -3819,7 +3694,6 @@ Christophe Viprey, Directeur général
 Brice Welty, Secrétaire général
 
 <!-- p. 125 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 125 -->
 
 Sonia Snoussi, responsable de la cellule statistique
 
@@ -3836,7 +3710,6 @@ Guy Leré, responsable du département Logement social, Prescription et Collecti
 Hoangthien Vo, chargée de conduite de projet au sein de la direction des marchés et des études
 
 <!-- p. 126 -->
-<!-- entete-page: 126 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 ### Annexe 2 : Liste des sigles et abréviations
 
@@ -3917,7 +3790,6 @@ Paysages DIA · Déclarations d’intention d’aliéner
 croissance verte
 
 <!-- p. 127 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 127 -->
 
 <!-- tableau id=p127-t065 pages=127 -->
 |  |
@@ -3974,7 +3846,6 @@ SA d’HLM · Sociétés anonymes d’habitation à loyer modéré SCoT · Sché
 ZAN · Zéro artificialisation nette
 
 <!-- p. 128 -->
-<!-- entete-page: 128 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 ### Annexe 3 : Effets pour les ménages de l’ETS 2
 
@@ -4005,7 +3876,6 @@ Par rapport à l’année 2019, la modélisation de l’année 2027 avec le scé
 Tableau 1 : Synthèse en moyenne pour les ménages pour 2019 et AME 2027
 
 <!-- p. 129 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 129 -->
 
 \1. Scénario A : ETS2 ajouté à la fiscalité existante
 
@@ -4026,7 +3896,6 @@ Côté transport, la hausse dans le cadre de la modélisation sans élasticité 
 [^167]: 167 Les élasticités de Thomas Douenne sont utilisées (The vertical and horizontal distributive effects of energy taxes: a case study of a French policy, 2018). Elles sont différenciées par déciles de revenu et taille d’unité urbaine. Ces élasticités sont de l’ordre de 0,2 côté logement, c’est-à-dire qu’une hausse du prix des énergies du logement de 10 % induit une baisse de la consommation d’énergie du logement en volume de 2 %, et de l’ordre de 0,45 côté transport, c’est-à-dire qu’une hausse du prix des carburants de 10 % induit une baisse de la consommation de carburant en volume de 4,5 %.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Tableau 4 : Synthèse en moyenne pour les ménages et sur le transport : AME 2027 et scénarios
 
@@ -4041,7 +3910,6 @@ Graphique 2 : Hausses en points de TEE induites par l’ETS2 (scénario A – sa
 Si l’on tient compte de l’effet de comportement, le surcroît de facture s’échelonne plutôt de 70€ à 130€ (Graphique 3). La hausse liée à l’ETS2, qui diffère peu entre la modélisation sans et avec élasticité, est en effet contrebalancée par les baisses de factures TVA et HT (pour plus de détail par énergie principale de chauffage, voir Annexe 2).
 
 <!-- p. 131 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 131 -->
 
 Graphique 3 : Hausses de factures et effets de comportements (scénario A – avec élasticité)
 
@@ -4050,7 +3918,6 @@ Note de lecture : en tenant compte des élasticités, la hausse de la facture to
 Tableaux 5 : émissions moyennes de CO2 (en t) par ménages
 
 <!-- p. 132 -->
-<!-- entete-page: 132 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 \2. Scénario B : ETS2 à la place de la composante carbone
 
@@ -4063,7 +3930,6 @@ Méthodologie Les résultats sont estimés par le CGDD à l’aide du modèle de
 #### Hypothèses de consommation et de prix
 
 <!-- p. 133 -->
-<!-- entete-page: FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX 133 -->
 
 #### Hypothèses sur l’évolution du parc logement
 
@@ -4084,6 +3950,5 @@ Note de lecture : en moyenne, un ménage principalement chauffé au fioul appart
 #### Hausse moyenne des factures énergétiques logement et transport selon l’énergie principale de chauffage, ventilée par déciles, dans le cadre du scénario A-avec élasticité
 
 <!-- p. 134 -->
-<!-- entete-page: 134 FISCALITE DU LOGEMENT ET ENJEUX ENVIRONNEMENTAUX -->
 
 Note de lecture : en moyenne, un ménage principalement chauffé au fioul appartenant au D2, suite à la hausse de l’ETS2, voit sa facture logement s’accroître de 107€ et celle de transport de 36€, soit au total 143€.

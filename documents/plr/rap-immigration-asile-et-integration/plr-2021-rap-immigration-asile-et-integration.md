@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -112,7 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Immigration, asile et intégration
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Immigration, asile et intégration Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -143,7 +141,6 @@ L’intégration des réfugiés est également un axe important du plan gouverne
 La politique des visas du gouvernement vise à concilier le nécessaire renforcement de l’attractivité de notre pays avec le maintien d’un haut niveau de vigilance sur la fraude et l’appréciation des risques sécuritaires et migratoires.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Immigration, asile et intégration Mission 9 -->
 
 Depuis 2014, elle se traduit par une série de facilitations en direction de publics ciblés et par la poursuite de la refonte des différentes applications numériques utilisées pour le traitement des visas. L’application France Visas est actuellement opérationnelle dans 32 postes consulaires et couvre 55 % de la demande. Elle sera déployée dans l’ensemble des postes externalisés avant la fin de l’année 2022, à hauteur de 93 % de la demande.
 
@@ -164,7 +161,6 @@ La politique d’intégration des étrangers primo-arrivants s’est caractéris
 En 2021, l’accent a été mis sur l’accompagnement des étrangers et notamment des femmes vers l’insertion professionnelle, en lien avec les priorités du comité interministériel du 6 novembre 2019 relatives à la valorisation des qualifications et de l’expérience acquises à l’étranger et à l’augmentation du taux d’activité et d’emploi des femmes primo-arrivantes. La démarche de partenariat avec les collectivités territoriales dans le cadre des « Territoires d’intégration » a également présenté des résultats encourageants avec 178 projets territoriaux d’accueil et d’intégration et 18 contrats territoriaux d’accueil et d’intégration des réfugiés (CTAIR) signés depuis 2019, dont 7 ouverts en 2021 à l’ensemble des étrangers primo-arrivants, marquant l’évolution de la dynamique partenariale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Immigration, asile et intégration Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Par ailleurs, la direction générale des étrangers en France (DGEF) en lien avec la délégation interministérielle à l’accueil et à l’intégration des réfugiés (DI-AIIR), la direction générale à l’emploi et à la formation professionnelle (DGEFP) et la délégation interministérielle à l’hébergement et à l’accès au logement (DIHAL) s’est engagée en 2021 dans la mise en place d’un programme d’accompagnement global et individualisé des réfugiés (AGIR) afin de systématiser leur accompagnement vers l’emploi et le logement via un guichet unique départemental chargé de veiller à la cohérence des parcours et à la synergie des dispositifs existants (droit commun et spécialisé).
 
@@ -189,7 +185,6 @@ Dans le contexte sécuritaire actuel, l’accent est notamment mis sur l’éloi
 [2] 81 531 premières demandes, mineurs inclus, hors réexamens.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Immigration, asile et intégration Mission 11 -->
 
 ##### BILAN DES RÉFORMES
 
@@ -214,7 +209,6 @@ Enfin, l’année 2021 a été également marquée par d’importants travaux su
 Concernant la lutte contre l’immigration irrégulière, le dispositif expérimental de préparation au retour des étrangers en situation irrégulière (DPAR), notamment des demandeurs d’asile déboutés, qui constitue un des axes du plan « Garantir le droit d’asile, mieux maîtriser les flux migratoires » continue sa montée en puissance, avec l’ouverture de 1 100 nouvelles places financées par le programme 363 du plan de relance.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Immigration, asile et intégration Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -260,7 +254,6 @@ Concernant la lutte contre l’immigration irrégulière, le dispositif expérim
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Immigration, asile et intégration Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -294,7 +287,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Immigration, asile et intégration Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -326,7 +318,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Immigration, asile et intégration Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -366,7 +357,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 303 : Immigration et asile
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Immigration et asile Programme n° 303 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -391,7 +381,6 @@ La Cour nationale du droit d'asile (CNDA) est parvenue en 2021 à traiter en flu
 Par ailleurs, le développement du parc d’hébergement s’est poursuivi avec la création de 4 000 places supplémentaires au sein du dispositif national d’accueil (DNA) : dont 1 000 places en centre d'accueil et d'examen de la situation (CAES) et 3 000 places en centre d'accueil pour demandeurs d'asile (CADA). Ces nouvelles places ont permis la mise en œuvre de l’orientation régionale, qui a concerné près de 16  000 personnes réorientées depuis l’Île-de-France vers les autres régions métropolitaines et de répondre à la saturation des dispositifs existants dans cette région, qui concentre la moitié des enregistrements de demandes d’asile. En outre, 986 places supplémentaires de CAES ont été autorisées dans le cadre du plan de relance sur le programme 363. Au 31 décembre 2021, le parc d’hébergement pour demandeurs d’asile comptait 103 914 places autorisées financées par le programme 303 et le programme 363. Des nuitées d’hôtel supplémentaires ont été financées dans plusieurs régions confrontées à des tensions migratoires et immobilières. Environ 3 200 personnes évacuées d’Afghanistan entre août et décembre 2021, à la suite de la prise de Kaboul par les talibans, ont également été prises en charge.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Immigration et asile Programme n° 303 19 -->
 
 L’homogénéisation des modalités de financement des dispositifs d’hébergement a été poursuivie. Les CAES ont bénéficié pour la première fois de conventions pluriannuelles, d’une durée de deux ans. Les conventions pluriannuelles des ex-centres d’hébergement d’urgence pour migrants (CHUM) en Île-de-France ont été également renouvelées pour deux ans. Des groupes de travail autour des contrats pluriannuels d’objectifs et de moyens (CPOM) ont été animés afin d’encourager les bonnes pratiques en la matière.
 
@@ -420,7 +409,6 @@ L'immigration professionnelle est davantage concernée par les effets de la cris
 Près de 27 700 titres de séjour « passeport talent » ont été délivrés au cours de l’année 2021 (environ 8 400 premiers titres et 19 250 titres en renouvellement), soit une baisse globale de 25 % par rapport à l’année 2020.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Immigration et asile Programme n° 303 Bilan stratégique PLR 2021 -->
 
 La France a délivré 735 070 visas en 2021 (pour 984 426 demandes), soit une hausse de 3 % par rapport à 2020. Le nombre de visas délivrés reste néanmoins en forte baisse par rapport à l’année 2019 (-77 %) en raison des effets de la crise sanitaire. La délivrance des visas de long séjour est en forte hausse par rapport à 2020 (+54 %) et retrouve presque le niveau de l’année 2019 (-3%). La Chine et la Russie sont reléguées respectivement aux 14 e et 20e  rangs pour le nombre de visas délivrés. L’Arabie Saoudite, le Maroc, l’Algérie, la Tunisie et la Turquie constituent les cinq premiers pays de délivrance des visas.
 
@@ -443,7 +431,6 @@ De même les dépenses d’investissement en vue de l’harmonisation des systè
 Enfin, les crédits liés au « sac-à-dos numérique » ont été conservés sur le programme 303. Ils ont notamment permis de financer de nouveaux capteurs pour les systèmes biométriques déployés. Ces dépenses ont vocation à faciliter le travail des agents de terrain afin de diminuer les tâches répétitives et de renforcer leur montée en compétence. Les dépenses introduites au profit des usagers, notamment dans le cadre de l’accessibilité ou de l’existence d’un compte usager unique, vise à inverser le paradigme en mettant l’usager étranger au cœur des réflexions.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Bilan stratégique Immigration et asile Programme n° 303 21 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -466,7 +453,6 @@ Enfin, les crédits liés au « sac-à-dos numérique » ont été conservés 
 ##### INDICATEUR 3.2 : Nombre d'éloignements et de départs aidés exécutés
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Immigration et asile Programme n° 303 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -519,7 +505,6 @@ Cet indicateur est sensible à l’évolution des flux de demande d’asile qui 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Immigration et asile Programme n° 303 23 -->
 
 Commentaires techniques
 
@@ -564,7 +549,6 @@ Le taux d’occupation s’établit à 84 %. Il se maintient à un niveau élev
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Immigration et asile Programme n° 303 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -603,7 +587,6 @@ L’OFPRA a rendu 139 513 décisions en 2021, soit son plus haut niveau d’acti
 L’augmentation progressive de l’activité de l’établissement depuis le mois d’octobre 2020, associée à une demande d’asile contenue, a permis une réduction massive du stock de dossiers en instance, qui s’établit à 49 325 dossiers au 31 décembre 2021, soit une diminution de 42 % par rapport au 31 décembre 2020. La résorption de la part des dossiers anciens, de plus de deux mois, qui pèse sur les délais d’instruction, a été particulièrement importante. Plus de 38 000 dossiers de plus de deux mois ont ainsi été traités, réduisant la part de ces dossiers dans le stock de 82  % en décembre 2020 à 62 % en décembre 2021. La priorisation du traitement de ces dossiers anciens explique que le délai d’instruction des demandes d’asile se soit maintenu à un niveau similaire à celui de 2020 (261 jours en 2021 contre 262 jours en 2020). Le traitement des dossiers les plus anciens, qui pèse temporairement sur le délai moyen constaté, est un préalable nécessaire à la baisse de ce dernier.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Immigration et asile Programme n° 303 25 -->
 
 Le taux de transfert des demandeurs d’asile sous procédure Dublin s’élève à 16 % en 2021. Si le nombre de transferts a progressé de 4 % en 2021 par rapport à 2020 (3 305 transferts réalisés en 2021 contre 3 189 en 2020), le taux de transfert diminue légèrement par rapport à 2020 (de 17 % à 16 %) en raison de l’augmentation du nombre d’accords.
 
@@ -656,7 +639,6 @@ Mode de calcul :
 Cet indicateur comptabilise les retours aidés et les départs volontaires aidés de ressortissants de pays tiers (RPT) et de l’Union européenne (RUE).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Immigration et asile Programme n° 303 Objectifs et indicateurs de performance PLR 2021 -->
 
 Mode de calcul :
 
@@ -677,7 +659,6 @@ Toutefois, l'éloignement des étrangers en situation irrégulière n'a jamais �
 Les dispositifs de retours aidés participent également à la politique de lutte contre l’immigration irrégulière. Toutefois, en raison de la crise sanitaire, la réalisation 2021 (2 985) a été inférieure à la prévision (4 500).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Immigration et asile Programme n° 303 27 -->
 
 ## Présentation des crédits
 
@@ -724,7 +705,6 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Immigration et asile Programme n° 303 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -763,7 +743,6 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Immigration et asile Programme n° 303 29 -->
 
 <!-- tableau id=p029-t152 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -799,7 +778,6 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Immigration et asile Programme n° 303 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -845,7 +823,6 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Immigration et asile Programme n° 303 31 -->
 
 <!-- tableau id=p031-t136 pages=31 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -875,7 +852,6 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Immigration et asile Programme n° 303 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -926,7 +902,6 @@ Les crédits de la LFI ont été modifiés au cours de la gestion 2021 par les m
 - en date du 27 janvier 2021 à hauteur de 16,93 M€ en AE et 23,17 M€ en CP au titre des fonds de concours non consommés (crédits européens et fonds britanniques rattachés) ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Immigration et asile Programme n° 303 33 -->
 
 - en date du 15 février 2021 à hauteur de 17,32 M€ en AE et 11,88 M€ en CP au titre de crédits nationaux non consommés ;
 
@@ -963,7 +938,6 @@ Le programme 303 a ainsi exécuté 17,4 M€ en AE et 16 M€ en CP au titre d
 Pour la clarté de la présentation, les dépenses liées aux fonds européens FAMI et FSI sont présentées ci-après pour chaque action dans une rubrique « fonds de concours » même si une partie des dépenses a été effectuée sur des crédits budgétaires nationaux.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Immigration et asile Programme n° 303 Justification au premier euro PLR 2021 -->
 
 Les dépenses se répartissent comme suit :
 
@@ -991,7 +965,6 @@ Par ailleurs, 4,5 M€ de crédits nationaux ont été bloqués au programme 30
 La totalité de la réserve de précaution (41,22 M€ en AE et 44,86 M€ en CP) a été annulée en loi de finances rectificative n° 2021-1549 du 1er décembre 2021.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Immigration et asile Programme n° 303 35 -->
 
 <!-- tableau id=p035-t164 pages=35 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1025,7 +998,6 @@ La totalité de la réserve de précaution (41,22 M€ en AE et 44,86 M€ en 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Immigration et asile Programme n° 303 Justification au premier euro PLR 2021 -->
 
 Le montant des restes à payer (RAP) s’élève 310,17 M€ dont 252,36 M€ de CP 2022 sur engagements non couverts au 31 décembre 2021 et 57,8 M€ de CP nécessaires après 2022.
 
@@ -1058,7 +1030,6 @@ Le marché Élipa 2 (enquête longitudinale sur l’intégration des primo-arriv
 Enfin un volume de restes à payer pour un montant de 42,68 M€ correspond à des engagements antérieurs à 2021 qui n’ont pu être finalisés/clôturés par l’AIFE.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Immigration et asile Programme n° 303 37 -->
 
 ### Justification par action
 
@@ -1097,7 +1068,6 @@ L’exécution de l’année 2021 s’est élevée à 464 113 € en AE et 417�
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Immigration et asile Programme n° 303 Justification au premier euro PLR 2021 -->
 
 Les crédits prévus en LFI 2021 (hors fonds de concours européens) s’élevaient à 1  182,4 M€ en AE et à 1 276,8 M€ en CP. Après déduction en début d’année d’une réserve de précaution de 34,3 M€ en AE et 37,8 M€ en CP, les crédits disponibles (1 148,1 M€ en AE et 1 239,1 M€ en CP) ont été complétés en gestion à hauteur de 32,2 M€ en AE et 16,3 M€ en CP par les mouvements suivants :
 
@@ -1140,7 +1110,6 @@ L’action 2 a également bénéficié de rattachements de fonds de concours au 
 L’exécution s’élève à 91 M€ en AE et CP. Elle correspond à la subvention pour charge de service public (SCSP) versée à l’opérateur.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Immigration et asile Programme n° 303 39 -->
 
 La subvention a permis de financer principalement des dépenses de personnel, dont celles correspondant aux 200 ETPT supplémentaires autorisés en LFI 2020 ainsi que des dépenses de fonctionnement courant liées à l’activité de l’établissement (frais d’interprétariat et frais postaux). Les dépenses de l’OFPRA recouvrent aussi des frais occasionnés par l’antenne de Cayenne en Guyane et les missions d’instruction en France métropolitaine, en Europe et en Afrique.
 
@@ -1165,7 +1134,6 @@ En raison de la persistance de la crise sanitaire, le niveau des flux de demande
 Par ailleurs, l’OFPRA a rendu 139 513 décisions, atteignant son plus haut niveau historique. Il s’agit d’une progression de +55 % par rapport à 2020 (89 774 décisions) et de +16 % par rapport à 2019 (120 634 décisions). Dans le contexte de la crise sanitaire, qui a partiellement affecté son activité décisionnelle et compte-tenu de la montée en charge progressive de la productivité des nouveaux officiers de protection, l’OFPRA n’a pas atteint sa cible de 170 800 décisions. Les résultats enregistrés sont toutefois significatifs. Le stock de dossiers en cours d’instruction à l’OFPRA a ainsi diminué de 42 % entre les mois de décembre 2020 (84 655 dossiers) et de décembre 2021 (49 325 dossiers). La résorption du stock des dossiers de plus de deux mois, qui pèse sur les délais d’instruction et le versement de l’allocation, a été particulièrement importante. Plus de 38 000 dossiers de plus de deux mois ont ainsi été traités, réduisant la part de ces dossiers dans le stock de 82 % en décembre 2020 à 62 % en décembre 2021.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Immigration et asile Programme n° 303 Justification au premier euro PLR 2021 -->
 
 Le nombre de décisions rendues par la Cour nationale du droit d’asile (CNDA) n’a pas enregistré la même progression en 2021. Il enregistre un net regain par rapport à 2020, année où l’activité de la juridiction a été très affectée par la crise sanitaire (42 025 décisions). Mais son niveau reste comparable à celui observé en 2019 (environ 67 000 décisions).
 
@@ -1206,7 +1174,6 @@ L’exécution correspond au financement :
 ##### Exécution 2021 : 70,9 M€ en AE et 35,5 M€ en CP
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Immigration et asile Programme n° 303 41 -->
 
 Les CAES permettent de procéder sans délai à une mise à l'abri, à l'analyse des situations administratives et à une orientation rapide vers les dispositifs d'hébergement adaptés.
 
@@ -1235,7 +1202,6 @@ L’exécution 2021 correspond à :
 - 77,9 M€ en AE et 246,8 M€ en CP pour 37 688 places en métropole sur les 38 343 autorisées à un coût journalier de 17 € (18 € en Île-de-France). La différence représente 655 places dont les autorisations d’engagement ont été reportées sur 2022 (3,7 M€ en AE). Il s’agit de places qui n’ont pas été ouvertes dans plusieurs régions en raison de difficultés de négociation sur le coût journalier avec des opérateurs ou d’acceptabilité politique au niveau local. L’exécution intègre des crédits en AE pour transformer des places d’hôtel en places d’HUDA pérennes, afin d’en stabiliser le coût ainsi qu’un dépassement de 5,2 M€ en AE et 7,5 M€ en CP pour des besoins supplémentaires en places d’hôtel dans les régions Provence-Alpes-Côte d'Azur et Occitanie ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Immigration et asile Programme n° 303 Justification au premier euro PLR 2021 -->
 
 - 17,1 M€ en AE et 17 M€ en CP pour l’HUDA en Outre-mer (Guyane, Martinique, Guadeloupe, Mayotte et La Réunion). Des compléments non prévus (13,6 M€ en AE et 13,5 en CP) ont dû être versés à la Guyane et à Mayotte qui ont fait face à une demande d’asile croissante et pour assurer la délivrance des conditions matérielles d’accueil (CMA) à Mayotte, apportant ainsi une réponse à la décision n°448453 du Conseil d’État. La demande d’asile, qui, en dépit de la crise sanitaire, s’était maintenue en Guyane à un niveau élevé en 2020, a dépassé son niveau historique de 2019 (2 848 premières demandes d’asile en 2021 contre 2 821 en 2019). A Mayotte, l’augmentation a été particulièrement importante. La demande d’asile a progressé de 82 % par rapport à 2020 (3 839 demandes en 2021 contre 2 106 en 2020) et de 36 % par rapport à 2019 (2 824 demandes) ;
 
@@ -1265,7 +1231,6 @@ L’exécution 2021 correspond à :
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Immigration et asile Programme n° 303 43 -->
 
 <!-- tableau id=p043-t152 pages=43 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1304,7 +1269,6 @@ Les dépenses d’assignation à résidence (0,84 M€ en 2021, 0,69 M€ en 2
 L’évolution du coût des laisser-passer consulaires (78 000 € en 2021, 48 000 € en 2020), est liée à la reprise des éloignements à partir du second semestre 2021.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Immigration et asile Programme n° 303 Justification au premier euro PLR 2021 -->
 
 ##### 2 - Frais d’éloignement des migrants en situation irrégulière
 
@@ -1347,7 +1311,6 @@ Le montant de la prise en charge des dispositifs sanitaire à Calais et Dunkerqu
 Les crédits pour l’accompagnement juridique et social ont permis le paiement de la convention passée avec la Croix-Rouge française pour l’assistance humanitaire dans la zone d’attente de Roissy ainsi que des marchés d’assistance juridique dans les CRA.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Immigration et asile Programme n° 303 45 -->
 
 ##### 3 - Autres dépenses
 
@@ -1387,7 +1350,6 @@ Les dépenses de fonctionnement des services de la DGEF concernent notamment les
 Elles regroupent également les dépenses au titre des prestations de réalisation d’audits d’opération de projets financés par les programmes européens du fonds asile, migration et intégration (FAMI) et du fonds sécurité intérieure (FSI).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Immigration et asile Programme n° 303 Justification au premier euro PLR 2021 -->
 
 ##### Systèmes d’information relevant de la DGEF :
 
@@ -1423,7 +1385,6 @@ Les dépenses de l’action 04 regroupent les dépenses de fonctionnement couran
 Les fonds de concours sont inclus dans les dépenses de fonctionnement.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Immigration et asile Programme n° 303 47 -->
 
 ##### 1 – Fonctionnement courant des services
 
@@ -1464,7 +1425,6 @@ DEPENSES D'INVESTISSEMENT
 Cette dépense concerne l’achat d’un véhicule dont le renouvellement s’est avéré nécessaire eu égard à sa vétusté.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Immigration et asile Programme n° 303 Justification au premier euro PLR 2021 -->
 
 ##### 2 – Systèmes d’information
 
@@ -1491,7 +1451,6 @@ DEPENSES D'INTERVENTION
 Cette dépense concerne une subvention attribuée à l’association « Gym Nat », association sportive, culturelle et de loisirs de la sous-direction de l’accès à la nationalité française.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Immigration et asile Programme n° 303 49 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1544,7 +1503,6 @@ En 2021, le programme 303 a principalement financé les opérateurs suivants :
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Immigration et asile Programme n° 303 Justification au premier euro PLR 2021 -->
 
 La consommation annuelle en ETPT s’établit à 8 unités en dessous du plafond d’emplois autorisé. L’écart constaté résulte pour l’essentiel d’une sous-consommation des 10 emplois prévus dans le cadre du traitement de la demande d’asile en Guyane (décret n°2019-1329 du 9 décembre 2019).
 
@@ -1565,7 +1523,6 @@ La consommation annuelle en ETPT s’établit à 8 unités en dessous du plafond
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Opérateurs Immigration et asile Programme n° 303 51 -->
 
 ## Opérateurs
 
@@ -1586,7 +1543,6 @@ Le taux de protection – rapport entre les décisions d’octroi d’une protec
 Au cours de l’année 2021, la mise en œuvre du dispositif de dématérialisation des convocations et de la notification des décisions de l’OFPRA a été expérimentée dans deux régions (Nouvelle-Aquitaine et Bretagne), en application des dispositions de la loi du 10 septembre 2018 pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie. Dans ce cadre, et avec le recul de 14 mois de mise en œuvre, 8 650 comptes numériques ont été ouverts, contenant 7 800 lettres d’introduction, 6 500 convocations et 5 800 décisions notifiées par voie électronique, ainsi que 1 800 documents complémentaires. Compte tenu de l’efficacité de ce dispositif, sa généralisation est envisagée dans le courant du 1er semestre 2022.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Immigration et asile Programme n° 303 Opérateurs PLR 2021 -->
 
 ##### La protection des réfugiés et des bénéficiaires de la protection subsidiaire
 
@@ -1611,7 +1567,6 @@ Au cours de l’année 2021, dans le cadre de cette gouvernance, les chantiers d
 - la prise à bail, en fin d’année 2021, sur le site de l’OFPRA, de nouvelles surfaces immobilières pour une superficie de 1 765 m2, rendue nécessaire par l’arrivée des renforts autorisés par la LFI 2020 ; les nouveaux bureaux et espaces d’accueil du public ainsi disponibles soutiendront la capacité d’entretiens et de décisions de l’OFPRA en 2022. L’effort de rationalisation des implantations immobilières de l’OFPRA sera poursuivi en 2022
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Opérateurs Immigration et asile Programme n° 303 53 -->
 
 - la transformation du service en charge de la protection administrative et juridique des personnes protégées (division de la protection). Dans la continuité de l’audit de ce service réalisé en 2020, et afin de renforcer l’efficacité, la qualité de la relation avec l’usager et le bien-être au travail, le service en charge de la protection juridique et administrative a été réorganisé en 2021. En plus de la création, en son sein, d’un service spécifique, chargé du suivi du statut, ce sont deux divisions, et non plus une seule, qui ont été mises en place, au 1er janvier 2022, pour traiter les demandes de fixation et de mise à jour de l’état civil des bénéficiaires de la protection internationale (BPI). Cette réorganisation s’accompagne du déploiement, en continu, d’outils de traitement dématérialisés des dossiers destinés à améliorer la productivité du service et la relation avec les usagers ;
 
@@ -1634,7 +1589,6 @@ Au cours de l’année 2021, dans le cadre de cette gouvernance, les chantiers d
 La différence entre la dotation inscrite en LFI 2021 (92,84 M€) et la subvention pour charge de service public versée à l’établissement (90,99 M€) correspond à la réserve de précaution (1,86 M€). Les ressources de l’établissement ont été complétées par des fonds de concours (1,5 M€ correspondant à un solde portant sur la dernière tranche d'une convention pour le financement de l’interprétariat au titre de la programmation 2014-2020 et 0,47  M€ correspondant à des soldes relatifs à deux conventions sur le FAMI portant sur la réinstallation de réfugiés en provenance d’Afrique).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Immigration et asile Programme n° 303 Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -1682,7 +1636,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 Les produits de l’exercice (93,73 M€) sont composés à 97 % par la subvention pour charges de service public et sont complétés par des subventions en provenance de fonds européens (FAMI - Fonds asile, migration, intégration) et de revenus divers. L’écart relevé avec la prévision initiale au compte financier est lié à l’enregistrement d'une créance exceptionnelle consécutive à la mise en liquidation judiciaire d’un fournisseur d’électricité (0,42 M€), ainsi qu'à des reprises de dotations aux amortissements. Les charges de l'exercice (92,99 M€) sont composées à 60 % de charges de personnel (54,98 M€) hors impôts et taxes sur les salaires. Elles présentent un écart par rapport à la prévision initiale dû aux vacances d'emplois d'agents titulaires, pourvus par des agents contractuels. Les charges de fonctionnement autres que celles liées aux dépenses de personnel (38,01 M€) enregistrent un écart à la prévision lié à la réévaluation des provisions et des dotations aux amortissements.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Opérateurs Immigration et asile Programme n° 303 55 -->
 
 Sur l'ensemble de l'exercice, les investissements (1,32 M€) sont supérieurs à la prévision initiale en raison de l'engagement à la fin de l'année de travaux d'aménagement pour la prise à bail de locaux d'une superficie de 1 768 m 2 au 1er janvier 2022. La capacité d'autofinancement (3,79 M€) est pour 20 % composée du résultat net comptable de l'exercice et 80 % de dotations aux amortissements et aux provisions.
 
@@ -1734,7 +1687,6 @@ Sur l'ensemble de l'exercice, les investissements (1,32 M€) sont supérieurs 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Immigration et asile Programme n° 303 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p056-t141 pages=56 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -1794,7 +1746,6 @@ Sur l'ensemble de l'exercice, les investissements (1,32 M€) sont supérieurs 
 A la fin de l'exercice, les dépenses s'établissent au compte financier à 91,10 M€ en autorisations d'engagement (AE) et 91,08 M€ en crédits de paiement (CP) pour des crédits ouverts au budget initial à hauteur de 87,1  M€ en AE et 93,14 M€ en CP. Le plafond des autorisations budgétaires a été relevé en cours d’exercice dans le cadre d’un budget rectificatif, à hauteur de 93,83 M€ en AE et 94,23 M€ en CP, afin de permettre la réalisation d’un projet immobilier, qui n’a cependant été engagé qu’en toute fin d’année.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Opérateurs Immigration et asile Programme n° 303 57 -->
 
 Les dépenses de personnel de 59,57 M€ (AE=CP) affichent une consommation des crédits de 4 % inférieure (-2,35 M€) à la prévision budgétaire initiale. Cette sous-consommation des crédits de personnel résulte essentiellement de la difficulté à pourvoir les emplois de titulaires et de leur remplacement partiel par des agents contractuels.
 
@@ -1833,7 +1784,6 @@ La consommation annuelle en ETPT s’établit à 8 unités en dessous du plafond
 # PROGRAMME 104 : Intégration et accès à la nationalité française
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Intégration et accès à la nationalité française Programme n° 104 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1860,7 +1810,6 @@ La signature du CIR implique le suivi d’une formation civique pour s’appropr
 Au-delà du CIR, l’étranger qui le souhaite peut poursuivre son parcours de formation linguistique délivrée par l’OFII pour atteindre le niveau A2 de connaissance du français. Ce niveau est l’une des conditions de délivrance de la carte de résident et permet à la France de se rapprocher des standards européens et de favoriser l’autonomie des étrangers, notamment par l’accès à l’emploi et à la formation professionnelle. L’étranger peut ensuite bénéficier gratuitement d’une formation linguistique de niveau B1 (50 heures) organisée également par l’OFII.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Intégration et accès à la nationalité française Bilan stratégique Programme n° 104 61 -->
 
 L’année 2021 a vu la poursuite active de la mise en œuvre des mesures décidées le 5 juin 2018 par le C2I, traduisant une amplification d’ambition et de dimension pour la politique de l’intégration avec :
 
@@ -1881,7 +1830,6 @@ En 2021, plus de 54 000 personnes ont obtenu le statut de réfugié ou le bén�
 Dans ce contexte, les centres provisoires d’hébergement (CPH), qui prennent en charge des bénéficiaires d’une protection internationale (BPI) durant les premiers mois qui suivent l’obtention de leur statut, constituent un outil majeur pour héberger, accompagner et favoriser l’intégration des réfugiés les plus vulnérables. En 2021, la capacité du parc
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Intégration et accès à la nationalité française Programme n° 104 Bilan stratégique PLR 2021 -->
 
 CPH financée par le programme 104 a été maintenue à 8 710 places. La mobilisation du plan de relance a permis de financer 458 places supplémentaires dans le cadre du programme 363.
 
@@ -1918,7 +1866,6 @@ Ces mesures mises en œuvre depuis 2018 se sont poursuivies en 2021.
 ##### INDICATEUR 2.1 : Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Intégration et accès à la nationalité française Programme n° 104 63 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1968,7 +1915,6 @@ L’indicateur « taux de conformité » pourrait évoluer en fonction du nomb
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Intégration et accès à la nationalité française Programme n° 104 Objectifs et indicateurs de performance PLR 2021 -->
 
 Commentaires techniques
 
@@ -2012,7 +1958,6 @@ Source des données :
 Ministère de l’Intérieur – Direction de l’intégration et de l’accès à la nationalité (DIAN) – Sous-direction de l’accès à la nationalité française (SDANF) – Logiciel PRENAT.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Intégration et accès à la nationalité française Programme n° 104 65 -->
 
 Mode de calcul :
 
@@ -2039,7 +1984,6 @@ S'agissant des décisions favorables, les prévisions 2021 (350 jours) avaient �
 Pour les décisions défavorables, le délai de 149 jours en 2021 est inférieur à la prévision initiale. Ces décisions sont prises directement par les plateformes ce qui permet d'atteindre un délai de traitement inférieur à celui des décisions favorables dont la chaîne de traitement implique également l'administration centrale, le service central de l'état civil puis la publication du décret au Journal officiel.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Intégration et accès à la nationalité française Programme n° 104 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -2090,7 +2034,6 @@ Pour les décisions défavorables, le délai de 149 jours en 2021 est inférieur
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Intégration et accès à la nationalité française Programme n° 104 67 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2133,7 +2076,6 @@ Pour les décisions défavorables, le délai de 149 jours en 2021 est inférieur
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Intégration et accès à la nationalité française Programme n° 104 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p068-t152 pages=68 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2169,7 +2111,6 @@ Pour les décisions défavorables, le délai de 149 jours en 2021 est inférieur
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Intégration et accès à la nationalité française Programme n° 104 69 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2220,7 +2161,6 @@ Pour les décisions défavorables, le délai de 149 jours en 2021 est inférieur
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Intégration et accès à la nationalité française Programme n° 104 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p070-t136 pages=70 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -2241,7 +2181,6 @@ Pour les décisions défavorables, le délai de 149 jours en 2021 est inférieur
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 71 -->
 
 ## Justification au premier euro
 
@@ -2284,7 +2223,6 @@ Pour les décisions défavorables, le délai de 149 jours en 2021 est inférieur
 L'amendement n° 1255 adopté par l'Assemblée nationale a entrainé une diminution des crédits hors titre 2 du programme 104 pour un montant  de 2,4 M€ en AE et CP, afin de gager par des économies complémentaires les dépenses nouvelles adoptées lors du débat parlementaire
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLR 2021 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2315,7 +2253,6 @@ Le programme 104 a versé 35,8 M€ en AE et en CP (8,1 M€ FAMI hors cas sp�
 Pour la clarté de la présentation, les dépenses liées aux fonds européens FAMI et FSI sont présentées ci-après pour chaque action dans une rubrique « fonds de concours » même si une partie des dépenses a été effectuée sur des crédits budgétaires nationaux.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 73 -->
 
 <!-- tableau id=p073-t136 pages=73 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2331,7 +2268,6 @@ Pour la clarté de la présentation, les dépenses liées aux fonds européens F
 La totalité de la réserve de précaution (24,5 M€ en AE et en CP) a été annulée en lois de finances rectificatives n° 2021-953 du 19 juillet 2021 pour 9,7 M€ en AE et en CP et n° 2021-1549 du 1er décembre 2021 pour un montant de 14,8 M€ en AE et en CP.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p074-t164 pages=74 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2367,7 +2303,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Le montant des restes à payer au 31 décembre 2021 s’élève à 2,7 M€.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 75 -->
 
 Il correspond à des charges à payer :
 
@@ -2380,7 +2315,6 @@ Il correspond à des charges à payer :
 Enfin une partie des restes à payer pour un montant de près de 1,1 M€ correspond à des engagements antérieurs à 2021 qui n’ont pu être finalisés ou clôturés par l’AIFE.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -2430,7 +2364,6 @@ En outre, 6,14 M€ de fonds européen ont été rattachés à cette action et 
 Les crédits de fonctionnement de cette action constituent la subvention pour charges de service public (SCSP) du programme 104 versées à l'OFII. Au titre de cette subvention, l'office a perçu 222,79 M€ sur les 238,07 M€ prévus en LFI.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 77 -->
 
 La modulation à la baisse des crédits versés, correspondant aux besoins de l'opérateur, résulte principalement de la mise en réserve appliquée en début d'année d'exercice.
 
@@ -2470,7 +2403,6 @@ Un report de crédits au titre des charges à payer à hauteur de 1,24 M€ a �
 S’agissant des crédits européens, 5,8 M€ ont été exécutés sur le fonds Asile, migrations et intégration (FAMI) pour des actions d’accompagnement des étrangers hors UE (4,5 M€) et des actions de professionnalisation des acteurs de l’intégration (1,3 M€).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p078-t172 pages=78 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2508,7 +2440,6 @@ Le développement du partenariat avec les collectivités locales s’est poursui
 Les dépenses d’intervention au titre du fonds Asile, migrations et intégration (FAMI) se sont élevées à 5,85  M€ en AE et 5,78 M€ en CP au lieu de 6,4 M€ initialement prévues.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 79 -->
 
 <!-- tableau id=p079-t178 pages=79 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 14 – Accès à la nationalité française
@@ -2550,7 +2481,6 @@ Cette action a bénéficié d’un abondement en provenance des actions 12 et 16
 Les dépenses d’investissement concernent principalement des travaux de sécurisation des bâtiments.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p080-t161 pages=80 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 15 – Accompagnement des réfugiés
@@ -2592,7 +2522,6 @@ Au 31 décembre 2021, les crédits ouverts (hors fonds de concours) s’élevaie
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 81 -->
 
 ##### 1 – Les centres provisoires d’hébergement (CPH)
 
@@ -2639,7 +2568,6 @@ Ces mesures concernent les dispositifs suivants :
 - la prise en charge de l’accueil, de l’hébergement et de l’accompagnement d’environ 600 agents de droit local et assimilés (ADL) évacués d’Afghanistan (2 M€). Ce dispositif a été financé pour moitié par le ministère de l’Europe et des Affaires étrangères au moyen d’un transfert d’un million d’euros au programme 104 (décret n°2021-1509 du 19 novembre 2021 portant transfert de crédits).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLR 2021 -->
 
 Ces crédits ont également permis de financer des dispositifs spécifiques tels que :
 
@@ -2681,7 +2609,6 @@ Pour accompagner le plan de traitement, dans le cadre d’un appel à projets an
 L’écart entre la prévision et l’exécution s’explique par la mise en réserve de 5 % des crédits LFI et une moindre dépense réalisée par un opérateur, ayant permis un redéploiement en fin de gestion de 0,3 M€ pour le financement de projets au titre de l’action 12 en fin de gestion et des dépenses de la sous-direction de l’accès à la nationalité française.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 83 -->
 
 <!-- tableau id=p083-t172 pages=83 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2703,7 +2630,6 @@ Concernant les dépenses d’intervention, les crédits ont permis de soutenir 
 - la prise en charge de l’aide transitoire au logement pour 0,56 M€.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2751,7 +2677,6 @@ Concernant les dépenses d’intervention, les crédits ont permis de soutenir 
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 85 -->
 
 Le schéma d'emplois de l'opérateur inscrit en LFI était stable par rapport à l’année  2020
 
@@ -2791,7 +2716,6 @@ L'établissement a ainsi dû faire face à 353 départs contre 356 l'année pré
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Intégration et accès à la nationalité française Programme n° 104 Opérateurs PLR 2021 -->
 
 ## Opérateurs
 
@@ -2818,7 +2742,6 @@ L’OFII a également en charge la mission de premier accueil des demandeurs d�
 En raison du caractère forfaitaire du marché, l’exécution 2021 de la dépense est proche de la prévision avec 33,06  M€ en CP pour 36,49 M€ inscrits au BI.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Intégration et accès à la nationalité française Opérateurs Programme n° 104 87 -->
 
 L'exécution des dépenses de fonctionnement directement associées à la dépense d’asile est en diminution en 2021 : 3,4 M€ contre 6,6 M€ inscrits au BI (transports des demandeurs d’asile et acheminement vers les centres d’hébergement d’urgence).
 
@@ -2849,7 +2772,6 @@ L’exercice de la tutelle de l’OFII est assuré par la direction générale d
 Outre la tenue de pré-CA et CA, organisés 3 fois par an et en tant que de besoin, les orientations et missions de l’OFII sont encadrées par un contrat d’objectif et de performance (COP). L’année 2021 a permis d’élaborer un nouveau COP pour la période 2021-2023, celui-ci sera signé au début de l’année 2022. Ce COP permet de suivre de manière régulière l’ensemble des activités dévolues à l’établissement. Les indicateurs de performance sont transmis à la tutelle et donnent lieu à des échanges réguliers entre la DGEF et l’OFII. D’autres réunions permettent de conforter les relations entre l’opérateur et sa tutelle.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Intégration et accès à la nationalité française Programme n° 104 Opérateurs PLR 2021 -->
 
 Par ailleurs, au niveau du RFFIM, le club des tutelles et des opérateurs du ministère de l’intérieur permet à l’OFII de présenter ses avancées et résultats, notamment dans les domaines budgétaire et immobilier.
 
@@ -2894,7 +2816,6 @@ L'OFII a bénéficié des financements suivants :
 Les 393,75 M€ versés au titre de l'ADA ne sont pas retracés dans les recettes et produits du compte financier dans la mesure où il s'agit d'un dispositif non budgétaire géré en compte de tiers.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Intégration et accès à la nationalité française Opérateurs Programme n° 104 89 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -2948,7 +2869,6 @@ Les financements effectivement perçus par l'OFII en 2021 en provenance de créd
 - au titre de l'action 2 du programme 303 : 5,17 M€ de frais de gestion ADA.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Intégration et accès à la nationalité française Programme n° 104 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p090-t141 pages=90 -->
 - **Titre** : TRÉSORERIE
@@ -3020,7 +2940,6 @@ Les financements effectivement perçus par l'OFII en 2021 en provenance de créd
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Intégration et accès à la nationalité française Opérateurs Programme n° 104 91 -->
 
 <!-- tableau id=p091-t316 pages=91 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3062,7 +2981,6 @@ Les financements effectivement perçus par l'OFII en 2021 en provenance de créd
 L'exécution budgétaire 2021 s'établit à 232,44 M€ en AE (contre 215,89 M€ au compte financier 2020, soit + 7,67 %) et 249,36 M€ en CP (contre 228,83 M€ au compte financier 2020 soit + 8,97 %). Elle est inférieure de 19,77 M€ en AE et de 20,3 M€ en CP à la prévision inscrite au budget initial (BI). Concernant le budget rectificatif (BR) voté en novembre 2020, l'exécution budgétaire est inférieure de 6,21 M€ en AE et de 12,12 M€ en CP à la prévision inscrite au budget initial (BI).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Intégration et accès à la nationalité française Programme n° 104 Opérateurs PLR 2021 -->
 
 Cette évolution résulte des sous-jacents suivant :
 

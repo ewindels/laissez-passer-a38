@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -102,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PARTICIPATION DE LA FRANCE AU DÉSENDETTEMENT DE LA GRÈCE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participation de la France au désendettement de la Grèce Mission PRÉSENTATION DU COMPTE PLF 2022 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -127,7 +125,6 @@ a) le versement de la France à la Grèce au titre de la restitution à cet Éta
 b) des rétrocessions de trop-perçus à la Banque de France.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 Participation de la France au désendettement de la Grèce PRÉSENTATION STRATÉGIQUE DE LA MISSION Mission 9 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -140,7 +137,6 @@ Cette mission est composée de deux programmes :
 - le programme 796 est le support à l'éventuelle rétrocession à la Banque de France des revenus tirés de la détention de titres grecs, qui n'auraient pas été rétrocédés à la Grèce dans l'hypothèse où elle ne remplirait pas les conditions de l'accord de l'Eurogroupe de juin 2018. Aucun mouvement en AE ni en CP n'a été observé sur ce programme jusqu'à présent.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participation de la France au désendettement de la Grèce Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2022 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -157,7 +153,6 @@ Cette mission est composée de deux programmes :
 (+ : excédent ; - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Participation de la France au désendettement de la Grèce Mission 11 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -177,7 +172,6 @@ En vertu de la nouvelle convention signée le 13 mai 2019, la Banque de France a
 Depuis 2014, seul le programme SMP donne donc lieu à la perception de recettes. Pour 2022, aucune recette n'est prévue.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participation de la France au désendettement de la Grèce Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -191,7 +185,6 @@ Depuis 2014, seul le programme SMP donne donc lieu à la perception de recettes.
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 Participation de la France au désendettement de la Grèce RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -207,7 +200,6 @@ Depuis 2014, seul le programme SMP donne donc lieu à la perception de recettes.
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participation de la France au désendettement de la Grèce Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -232,7 +224,6 @@ Depuis 2014, seul le programme SMP donne donc lieu à la perception de recettes.
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -261,7 +252,6 @@ Ce dispositif a été réactivé par l’accord de l’Eurogroupe du 22 juin 201
 Deux lettres d’instruction au MES, relatives aux revenus SMP et ANFA, visent à mettre en œuvre l’accord de l’Eurogroupe du 22 juin 2018. Ces dernières présentent les chroniques actualisées des montants devant être transférés jusqu’en 2022 par les États membres au MES. Le MES rétrocédera ensuite ces montants, par tranches, et sur autorisation de l’Eurogroupe, donnée sur la base des conclusions des missions de surveillance des institutions.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES revenus perçus sur les titres grecs Programme n° 795 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -288,7 +278,6 @@ Deux lettres d’instruction au MES, relatives aux revenus SMP et ANFA, visent �
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -311,7 +300,6 @@ Deux lettres d’instruction au MES, relatives aux revenus SMP et ANFA, visent �
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Versement de la France à la Grèce au titre de la restitution à cet État des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES revenus perçus sur les titres grecs Programme n° 795 19 -->
 
 <!-- tableau id=p019-t226 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -324,7 +312,6 @@ Deux lettres d’instruction au MES, relatives aux revenus SMP et ANFA, visent �
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -341,7 +328,6 @@ Deux lettres d’instruction au MES, relatives aux revenus SMP et ANFA, visent �
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 21 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -379,7 +365,6 @@ Totaux 98 900 000 0 0 0
 Le dispositif de rétrocession des profits SMP et ANFA, qui avait expiré en 2015 avec l’arrêt du deuxième programme d’assistance financière en Grèce (communiqué de l’Eurogroupe du 27 juin 2015), a été réactivé par l’accord de l’Eurogroupe du 22 juin 2018. Les versements à la Grèce ont en conséquence repris en 2019.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs Programme n° 795 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Au regard du nouvel échéancier de paiement communiqué en annexe aux lettres d’instruction du MES relatives aux revenus du programme pour les marchés de titre (SMP) et sur les titres grecs détenus en compte propre (ANFA), signées le 14 février 2019 :
 
@@ -388,7 +373,6 @@ Au regard du nouvel échéancier de paiement communiqué en annexe aux lettres d
 - Aucune ouverture n’est prévue au titre du programme ANFA, les AE nécessaires à la couverture des besoins sur la période 2019-2022 ayant été ouvertes en 2019 et les CP reportés annuellement pour procéder aux décaissements.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Versement de la France à la Grèce au titre de la restitution à cet État des JUSTIFICATION AU PREMIER EURO revenus perçus sur les titres grecs Programme n° 795 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -443,7 +427,6 @@ En 2020, 480,6 M€ d’autorisations d’engagement ont été ouvertes pour pe
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -462,7 +445,6 @@ Les articles 2 des conventions du 3 mai 2012 et du 26 juin 2013 prévoient que �
 Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas échéant, le reversement à la Banque de France de tout ou partie des sommes versées au compte d’affectation spéciale par la Banque de France dans l’hypothèse d’une révision dans ce sens des conventions du 3 mai 2012 et du 26 juin 2013. Le présent programme serait alors doté des crédits nécessaires au reversement à la Banque de France des montants agréés.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Rétrocessions de trop-perçus à la Banque de France Programme n° 796 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -487,7 +469,6 @@ Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas é
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -516,7 +497,6 @@ Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas é
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Rétrocessions de trop-perçus à la Banque de France JUSTIFICATION AU PREMIER EURO Programme n° 796 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -532,7 +512,6 @@ Ce programme met en œuvre cette clause de rendez-vous, en permettant, le cas é
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rétrocessions de trop-perçus à la Banque de France Programme n° 796 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -568,7 +547,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Rétrocessions de trop-perçus à la Banque de France JUSTIFICATION AU PREMIER EURO Programme n° 796 31 -->
 
 ### JUSTIFICATION PAR ACTION
 

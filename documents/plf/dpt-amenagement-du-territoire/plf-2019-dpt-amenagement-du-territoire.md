@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Aménagement du territoire
 
@@ -98,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AMÉNAGEMENT DU TERRITOIRE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aménagement du territoire DPT LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -127,7 +124,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Directeur général de l'enseignement et de la recherche
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 LA POLITIQUE TRANSVERSALE Aménagement du territoire DPT 9 -->
 
 <!-- sommaire -->
 - Numéro et intitulé du programme Responsable Mission (cf. page) 214 – Soutien de la politique de l'éducation Marie-Anne LÉVÊQUE Enseignement scolaire — p. 77
@@ -145,7 +141,6 @@ Directeur général de l'enseignement et de la recherche
 Directeur général des entreprises
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aménagement du territoire DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -170,7 +165,6 @@ Le ministre de la Cohésion des territoires est garant de la continuité territo
 Les territoires sont aujourd’hui exposés à de nouveaux enjeux et défis nécessitant une approche politique renouvelée. Mondialisation et globalisation, nouvelles modalités de production des entreprises, mobilité croissante des personnes, des biens, des capitaux et des informations, développement des  technologies de l’information et de la communication (TIC), nouveaux modes de vie, augmentation et vieillissement de la population, prise en compte de l’impératif environnemental, concentration de la population et des emplois dans les agglomérations urbaines, périurbanisation, évolution profonde et contrastée du monde rural, redéfinition des tâches de l’État, des collectivités territoriales et des acteurs de la société civile, politiques communautaires plus présentes dans une Europe élargie : tous ces phénomènes sont autant d’arguments pour réinventer les politiques d’aménagement du territoire et porter l’ambition d’un développement plus équilibré et durable des territoires. Cette ambition passe par la mise en œuvre d’un traitement différencié des territoires, qui prend en compte pour chacun d’eux leurs potentiels, leurs atouts mais aussi leurs faiblesses et leurs fragilités. Qu’ils soient ruraux, ou urbains, périurbains, de montagne, ou sur le littoral, tous les territoires sont concernés par la nécessité d’une politique territoriale destinée à promouvoir leur attractivité et réduire les inégalités. Cette politique se fonde sur les principes fondamentaux de la cohésion territoriale et du développement équilibré et durable des activités et des emplois dans les différentes parties du territoire national. Elle répond aussi à une volonté de solidarité nationale en faveur des territoires les plus en difficulté. Elle doit en effet traiter les nouveaux enjeux liés aux évolutions démographiques, économiques et sociales qui marquent notre pays. Dans ce nouveau contexte, la politique d’égalité et de cohésion des territoires, par son caractère transversal, revêt une importance stratégique, pour trois raisons principales. En premier lieu, face à une compétition économique et sociale mondialisée, l’État doit accompagner les acteurs les plus dynamiques pour développer leurs atouts et leurs complémentarités, pour améliorer leur organisation collective, et pour renforcer leurs stratégies de développement économique et de recherche, afin d’ouvrir de nouvelles perspectives d’emploi et de bien-être au service des territoires et des populations. Il s’agit d’organiser le territoire de manière à capter, retenir et accumuler les facteurs de production, et notamment les capacités d’innovation. Encourager les logiques de polarisation et les synergies aux différentes échelles territoriales est donc un premier point structurant.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Aménagement du territoire DPT 11 -->
 
 En second lieu, dans la mesure où il ne peut y avoir d’attractivité et de dynamisme sans un équilibre et une solidarité des territoires, cette logique de valorisation des ressources et des initiatives locales des secteurs les plus dynamiques est aussi la première étape de l’action en faveur des territoires les plus fragiles. En effet, la croissance organisée de territoires plus attractifs a des effets d’entraînement sur les territoires périphériques – et souvent plus fragiles – grâce à la diffusion d’activités elles-mêmes porteuses d’opportunités de développement. Il est certain que le soutien à la compétitivité n’est pas exclusif, au nom de la solidarité nationale et de l’égalité des territoires, d’une politique active de cohésion économique et sociale au profit des territoires fragilisés. Celle-ci se traduit par la valorisation de leurs potentiels et le renforcement de leurs atouts. Elle s'attache aussi à soutenir, dans les quartiers urbains en difficulté, une stratégie de développement de l'activité économique et de l'emploi, portée par des acteurs de terrain motivés et une vision d'ensemble des équilibres d'une agglomération. En dernier lieu, loin d’être un cadre contraignant pour l’essor des territoires, le développement durable s’est révélé, ces dernières années, être une source d’innovation et de compétitivité économique. De ce fait la politique d’égalité des territoires joue un rôle de premier ordre en soutenant et en suscitant des projets répondant aux exigences du développement durable notamment en favorisant des modes de transport économes en énergie, en encourageant la conciliation des activités économiques et la préservation des milieux, et en promouvant des projets de développement local qui intègrent ces enjeux. La mise en cohérence des financements de l’État se traduit particulièrement par la poursuite la contractualisation en lien avec les collectivités partenaires. A titre d’illustration, deux instruments peuvent être mentionnés.
 
@@ -207,7 +201,6 @@ Les contrats de ruralité, lancés en 2016, ont pour objectif d’assurer le dé
 ### Pour répondre aux enjeux territoriaux, l’État conduit une politique interministérielle fondée sur deux axes : « promouvoir un développement compétitif et durable des territoires » et « favoriser un aménagement équilibré et solidaire du territoire ».
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aménagement du territoire DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Ces deux orientations expriment la volonté de l’État d’harmoniser, dans une perspective de développement durable et de valorisation des territoires, les deux impératifs complémentaires que sont la solidarité et la compétitivité des territoires. Dans ce contexte, le développement durable n’est pas un secteur particulier de la politique d’égalité et de développement des territoires, mais bien un aspect transversal. L’objet de ce document de politique transversale (DPT) relatif à l’aménagement du territoire est d’offrir un aperçu complet de l’effort budgétaire de l’État en matière d’aménagement du territoire. Il est porté par 29 programmes du budget général. Chacun de ces programmes n’est pas entièrement consacré à la politique d’aménagement et de développement du territoire. Au sein de chaque programme, une analyse a été conduite pour identifier, parmi les objectifs et indicateurs de performance et les crédits inscrits sur les actions et sous-actions, les données directement concernées et à ce titre devant être intégrées au DPT, à partir des trois critères suivants :
 
@@ -228,7 +221,6 @@ Le 9 avril 2018, le Premier ministre confiait au Commissaire général à l’é
 Enfin, pour apprécier l’efficacité de la politique d’égalité et de cohésion des territoires, le CGET a mis en place, en plus du baromètre de la cohésion des territoires, un indicateur de performance permettant de suivre la disparité de la création de richesse au niveau régional. Ainsi, l’indicateur « dispersion du PIB régional par habitant » représentant l’écart type du PIB régional par habitant est suivi chaque année afin de rendre compte de la réduction (baisse de l’écart-type) ou de l’augmentation (hausse de l’écart-type) des inégalités de création de richesse entre les régions. Chaque année, l'estimation du PIB par habitant est actualisée sur les trois dernières années pour tenir compte des nouvelles informations arrivées depuis la précédente publication.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Aménagement du territoire DPT 13 -->
 
 <!-- tableau id=p013-t148 pages=13 -->
 - **Titre** : Produits Intérieurs Bruts Régionaux en euros par habitant (en euros)
@@ -285,7 +277,6 @@ Enfin, pour apprécier l’efficacité de la politique d’égalité et de cohé
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Aménagement du territoire DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### RÉCAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -298,7 +289,6 @@ Concilier activités économiques et préservation des milieux Soutenir la comp�
 Accompagner les mutations économiques et renforcer la cohésion sociale et territoriale Favoriser l'accès aux services publics Apporter une attention particulière à une répartition équilibrée des équipements sportifs sur le territoire national et promouvoir la réalisation d'équipements structurants Promouvoir la planification , la connaissance et le développement des territoires Encourager la création et la sauvegarde d'emplois durables dans le secteur marchand Réaliser au meilleur coût les projets de desserte planifiés et moderniser efficacement les réseaux de transports. Promouvoir les projets de développement local Limiter l'exposition aux risques technologiques et naturels majeurs
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Aménagement du territoire DPT 15 -->
 
 ### PROMOUVOIR UN DÉVELOPPEMENT COMPÉTITIF ET DURABLE DES TERRITOIRES
 
@@ -329,7 +319,6 @@ Source des données : DREAL / Préfecture de Corse Mode de calcul : Calcul en te
 Le gain de temps de parcours est calculé en additionnant les gains réels en temps de trajet sur les principales infrastructures concernées par les travaux routiers mis en œuvre. Deux opérations devraient être mises en service en 2019 et ainsi permettre de porter le gain de temps de parcours à 2h50 : le boulevard urbain sud de Porto Vecchio et la requalification des virages de Funtanone. La cible à la fin du PEI est de 3h35 de gain de temps de parcours.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Aménagement du territoire DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -371,7 +360,6 @@ S’agissant de la prévision 2019, la réalisation complète des conventions si
 [^2]: 2 nd sous indicateur : rapport entre le montant total des investissements réalisés par les entreprises primées (numérateur) et le montant total des engagements effectués par le CGET (dénominateur).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Aménagement du territoire DPT 17 -->
 
 En conséquence, la prévision s’établit à 20 créations ou maintiens d’emplois par tranche de 100 000 euros engagée. À titre d’illustration, les dossiers suivants participent à une moindre réalisation :
 
@@ -410,7 +398,6 @@ Les cibles 2020 ont été exprimées en 2017.
 L’élaboration de zonages spécifiques constitue un amortisseur économique important pour les zones prioritaires puisqu’ils y favorisent la création d’entreprises là où le tissu économique et social est particulièrement dégradé. Le classement en ZRR permet aux entreprises de ces territoires de bénéficier d’avantages fiscaux conséquents, notamment lors de leur création. Les AFR, quant à elles, sont destinées aux grandes entreprises et PME et permettent de subventionner l’investissement productif ou la création d’emplois liés à l’investissement.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Aménagement du territoire DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 La réalisation 2017 porte à un écart de -1,9 le taux de création d’entreprises dans les zones prioritaires par rapport à la moyenne nationale après une année 2016 à -1,6 (valeur révisée). En contexte de reprise, l’écart s’accroît du fait d’une augmentation forte du taux de création d’entreprise en France (le taux passe de 12,4 % à 13,2 % en France métropolitaine de 2015 à 2017) alors qu’elle est stable dans les zones aidées (11,3 % en 2015 et 2017). Si on se restreint au champ de l’industrie, l’écart est plus faible (-0,6 %) et il s’inscrit en baisse : il était de -0,9 % en 2015. Dans le tertiaire, notamment à destination des ménages (commerces, restaurations, etc.), l’écart est bien plus important et s’accroît, du fait d’un différentiel d’évolution démographique. La population des zones prioritaires n’augmentent que de 0,2 % par an en moyenne contre 0,5 % en métropole.
 
@@ -457,7 +444,6 @@ En adéquation avec l’objectif fixé par le ministère pour la création d’e
 La prévision pour 2018 est ainsi révisée à 483 800 emplois. La prévision initiale 2019 et la valeur cible finale 2020 sont quant à elles fixées respectivement à 498 300 et 511 200 emplois dans les éco-activités.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Aménagement du territoire DPT 19 -->
 
 ### OBJECTIF N° 4
 
@@ -494,7 +480,6 @@ En 2018, un nouveau programme « Ambition bio » est mis en place par les pouvoi
 Au regard de ces éléments, une nouvelle cible pour 2020 est fixée à 10.4 %, au lieu de 8,8 %initialement prévue.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Aménagement du territoire DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### FAVORISER UN AMÉNAGEMENT ÉQUILIBRÉ ET SOLIDAIRE DU TERRITOIRE
 
@@ -540,7 +525,6 @@ Dénominateur : nombre de décisions d’assujettissement des entreprises soumis
 1er sous indicateur : Dans le cadre du dispositif de revitalisation des territoires, les entreprises soumises à cette obligation qui ne signent pas de convention avec le préfet de département concerné doivent verser le montant de contribution fixé dans la décision d’assujettissement au Trésor public après l’émission d’un titre de perception par le préfet. Ces contributions ne bénéficient donc pas au bassin d’emploi touché par les licenciements. L’implication continue des services dans les relations avec les entreprises, notamment au travers de la négociation de la convention de revitalisation, permet d’envisager le maintien d’un taux de recouvrement faible. A plus long terme, des outils d’accompagnement des entreprises, notamment la diffusion de portefeuilles de projets adaptés aux territoires et susceptibles d’être abondés par les fonds de revitalisation, devraient permettre de réduire encore la part de ces contributions versées pour absence de convention.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Aménagement du territoire DPT 21 -->
 
 2ème sous indicateur : Dans le cadre du dispositif de revitalisation des territoires, les entreprises susceptibles d’être soumises à cette obligation sont assujetties par le préfet de département après recueil de leurs observations et appréciation de l’impact du licenciement sur le ou les bassins d’emplois concernés. Ces décisions sont susceptibles de recours contentieux devant le juge administratif. Les efforts conduits ces dernières années en matière de sécurisation juridique des décisions, notamment quant à la motivation des décisions, favorise de meilleures relations avec les entreprises concernées et une diminution prévisible des taux de recours.
 
@@ -579,7 +563,6 @@ Les DRAC ont travaillé localement avec les structures afin de réorienter une p
 Les crédits consacrés à l’EAC permettent d’envisager une prévision pour 2019 à 5,72 % et une cible 2020 actualisée à 6 %.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Aménagement du territoire DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -620,7 +603,6 @@ Le deuxième sous-indicateur relatif a l’accessibilité des MSAP à plus de 30
 La réalisation de ces sous-indicateurs illustre qu’une part croissante de la population se situe dans les zones où les MSAP sont accessibles en moins de 20 minutes ou entre 20 et 30 minutes.  Cela démontre que le maillage territorial des MSAP arrive à maturation et permet de couvrir la grande majorité de la population puisque seulement 5 % de la population sera à plus de 30 minutes d’une MSAP.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Aménagement du territoire DPT 23 -->
 
 Le troisième sous-indicateur relatif aux opérateurs partenaires permet de mesurer le contenu et la diversité de l’offre de services délivrée aux usagers. En 2019, 70 % des MSAP ont pour partenaires plus de 7 opérateurs. Ce troisième sous-indicateur, élément plus qualitatif du dispositif, voit sa prévision augmenter chaque année. Cette hausse démontre l’attractivité des MSAP pour les différents opérateurs et l’intérêt qu’ils portent à ce dispositif, dont le maillage permet d’avoir un réel impact sur l’ensemble du territoire.
 
@@ -659,7 +641,6 @@ Mode de calcul :
 - Sous-indicateur 1.2.5 : Statistique OSIRIS items « préservation santé par le sport », « prévention du dopage », « action partenariale avec les ARS », « opération Sentez-Vous sport ». Pour l'ensemble des sous-indicateurs, le ratio rapporte les crédits consacrés au montant total de la part territoriale soit 129,5 M€ en 2016 et 133,7 M€ en 2017 (hors Wallis-et-Futuna, Polynésie française, Corse et hors financements consacrés aux AMPD).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Aménagement du territoire DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -686,7 +667,6 @@ L’aide du CNDS au sein des zones urbaines carencées (QPV, NPNRU et zones urba
 Des mesures correctrices ont été prises en 2018, le seuil de 1 000 euros (en ZRR) a été étendu, aux associations dont le siège social se situe dans une commune inscrite dans un contrat de ruralité ou dans un bassin de vie comprenant au moins 50 % de la population en ZRR. Par ailleurs, est affirmé le caractère exclusif et non plus prioritaire des recrutements 2018 à opérer au sein des territoires carencés (pour maintenir le niveau des emplois à 5 070) dans le cadre de l’objectif d’atteindre 50% des crédits d’intervention du CNDS (incluant le volet équipement). Les prévisions actualisées pour 2019 et 2020 respectent les cibles initiales fixées pour 2020 dans le PAP 2018. Pour 2019, dans la perspective de la création d’une nouvelle structure partenariale nationale de financement du sport, le CNDS devrait être dissous. Les objectifs et indicateurs de performance fixés à cette nouvelle structure succéderont à ceux assignés au CNDS.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Aménagement du territoire DPT 25 -->
 
 ### OBJECTIF N° 8
 
@@ -734,7 +714,6 @@ Dénominateur :     population de la France.
 Concernant les prévisions pour les SCOT : en 2018 et plus encore en 2019 (fin de mandat électif), le nombre de SCOT approuvés, et donc la population concernée, devraient continuer à augmenter. Toutefois, suite à la réforme territoriale mise en place depuis le 1er janvier 2017, des fusions ou des extensions de périmètres de SCOT sont en cours. Autre incitation à terminer l’élaboration de SCOT en 2019: depuis le 1er janvier 2017, toutes les communes qui ne sont pas couvertes par un SCOT approuvé, sont touchées par la règle d’urbanisation limitée, ce qui incite à généraliser les SCOT. Concernant les prévisions pour les PLUi :  La prise de compétence par les EPCI sur la base d’un transfert volontaire, a été beaucoup plus importante que prévu. De même, la création de nouvelles métropoles compétentes de droit en matière de PLU a contribué à accélérer ce mouvement. Le taux global de pénétration de la planification opérationnelle à l’échelle de l’EPCI (PLU intercommunal) a donc été réévalué pour 2018 et 2019.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Aménagement du territoire DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIF N° 9
 
@@ -782,7 +761,6 @@ Si l’indicateur = 0 : le taux de croissance de l’emploi salarié dans les en
 Si l’indicateur est < 0 : le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année est inférieur au taux de croissance global de l’emploi salarié outre-mer ou au taux de croissance de l’emploi salarié des entreprises analogues de métropole.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Aménagement du territoire DPT 27 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -822,7 +800,6 @@ Le calcul de ce sous-indicateur repose sur le montant de l’investissement et s
 (1) Depuis le 01/10/2014, le calcul se conforme à la nouvelle instruction-cadre du 16 juin 2014 relative à l’évaluation des projets de transports, en s’appuyant sur la notion de bénéfice socio-économique actualisé qui se calcule comme la différence entre les avantages et les coûts de toute nature qui sont induits par l’opération et calculés par rapport à la situation de référence (le calcul est fait en monnaie constante mais les flux positifs et négatifs sont actualisés).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Aménagement du territoire DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 (2) Il peut en effet s’écouler un laps de temps non négligeable entre la DUP, correspondant au premier calcul du bénéfice socio-économique, et la décision de faire, matérialisée par l’affectation des crédits pour les premiers travaux de réalisation. (3) Calcul de la valeur médiane selon la formule suivante : (nombre de valeurs+1)/2. En cas de nombre de valeurs pair, la valeur médiane se situe au niveau de la valeur moyenne des nombres entiers entourant le point médian de l’ensemble des valeurs. Exemple : la valeur médiane d’un ensemble de 4 valeurs se situe entre la 2e et la 3e valeur c’est-à-dire à la 2,5e valeur. Il faudra calculer la moyenne entre la 2 e et la 3e valeur pour obtenir la valeur de la médiane.
 
@@ -873,7 +850,6 @@ Il n’y a pas d’opération portuaire à inscrire dans les prévisions.
 Dans le domaine fluvial, la remise en navigation du canal de condé Pommeroeul pour 2018 prévoit un bilan socio-économique très positif avec une valorisation qui multiplie par 5 le montant investi. Les raisons tiennent à la fois au niveau faible de l'investissement, aux faibles coûts d'entretien et d'exploitation au regard des gains attendus sur les coûts de transport et sur les coûts socio-environnementaux associés ainsi qu’aux reports de trafics.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Aménagement du territoire DPT 29 -->
 
 Dans le domaine ferroviaire, la mise à jour de la programmation permet d’intégrer deux opérations dans la liste des opérations de plus de 20 M€ faisant l’objet d’une signature de convention de financement attendue au cours de l’année 2018 et deux opérations au titre de 2019.
 
@@ -926,7 +902,6 @@ La programmation budgétaire des autorisations d’engagement en 2018 permet d�
 La prévision 2019 est fixée à 2. Celle-ci est inférieure à la cible. Elle traduit l’existence d’une majorité de liaisons interurbaines présentant une rentabilité moindre qu’en milieu urbain ou périurbain où le trafic et le gain de temps sont par nature plus importants.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Aménagement du territoire DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIF N° 11
 
@@ -959,7 +934,6 @@ Il est cependant proposé ici de renouveler le niveau de la cible de la DETR pou
 La fixation de la cible à 55 % laisse néanmoins l'opportunité aux préfets d'utiliser une partie de leur enveloppe pour quelques projets d'envergure, c'est-à-dire des projets dont la subvention dépasserait le niveau de 35 % du montant total de l'opération.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Aménagement du territoire DPT 31 -->
 
 ### OBJECTIF N° 12
 
@@ -986,7 +960,6 @@ L'indicateur 3.1 traduit la capacité des services à mettre en œuvre le progra
 Le processus d’élaboration d’un PPRN dure en moyenne trois ans. Le nombre de PPRN nécessaires sur l’ensemble du territoire a été estimé en 2009 à 12 500, dont 800 sur des communes de plus de 10 000 habitants. Ces chiffres sont pris comme référence pluriannuelle pour évaluer l’avancement du programme d’élaboration des PPRN. Sur la base des résultats obtenus ces dernières années et dans un contexte de révision des PPRN approuvés (qui ne sont pas pris en compte dans l’indicateur), de forts contentieux entraînant des annulations des PPRN approuvés ainsi qu’un allongement des délais de concertation avec les collectivités territoriales, une évolution annuelle de l’ordre d’un point de l’indicateur est retenue pour 2017 à 2020.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1101,10 +1074,8 @@ Le processus d’élaboration d’un PPRN dure en moyenne trois ans. Le nombre d
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 35 -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1150,10 +1121,8 @@ Le processus d’élaboration d’un PPRN dure en moyenne trois ans. Le nombre d
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 39 -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1175,7 +1144,6 @@ La politique d’aménagement territoriale est désormais construite à plusieur
 Le 17 juillet 2017, lors de la première réunion plénière de la Conférence nationale des territoires, le président de la République annonçait la création d’une Agence nationale de la cohésion des territoires. Le 9 avril 2018, le Premier ministre confiait au Commissaire général à l’égalité des territoires une mission de préfiguration de ce nouvel outil destiné à mieux accompagner les projets des collectivités, en particulier celles qui sont faiblement dotées en ingénierie ou qui sont confrontées à des difficultés particulières. Cette agence, qui fédérera plusieurs organismes, développera une offre de services pour tous les territoires, différenciée selon leurs besoins. Son organisation sera largement déconcentrée puisque les préfets de départements constitueront les délégués territoriaux de l’agence. Celle-ci interviendra dans le déploiement de grands programmes nationaux d’intervention (aménagement numérique et mobile, revitalisation des centres-villes, rénovation urbaine, accès aux services et aux soins, etc.) mais aussi en appui spécifique aux territoires en transition économique, écologique ou démographique. Cette future agence a ainsi vocation à constituer le « bras armé » de la politique de cohésion des territoires et à incarner la nouvelle forme de partenariat entre l’État et les collectivités que le Gouvernement souhaite mettre en œuvre.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 41 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE D’AMÉNAGEMENT DU TERRITOIRE
 
@@ -1194,7 +1162,6 @@ Le CGET participe également au pilotage des contrats de station proposés aux s
 La coordination et la gestion des fonds européens Le CGET, en tant qu’autorité de coordination inter-fonds et FEDER en France, s’assure de la cohérence entre les programmes opérationnels et l’accord de partenariat (adopté par la Commission européenne le 8 août 2014) qui fixe la stratégie nationale d’intervention des fonds européens en France pendant la période 2014-2020. Il s’appuie pour ce faire sur le programme national d’assistance technique inter-fonds Europ’Act qu’il pilote afin de faciliter la coordination entre l’État et les régions, de sécuriser l’exécution des fonds et améliorer la visibilité de l’action de l’Union dans le domaine des fonds européens. Les conseils régionaux assurent la gestion en quasi-totalité des fonds européens, notamment du FEDER. Ces programmes concentrent les investissements sur des projets mobilisateurs de croissance intelligente (innovation, petites et moyennes entreprises, technologies de l'information et de la communication), durable (énergies renouvelables, efficacité énergétique) et inclusive (emploi, formation, inclusion) dans les territoires afin d’atteindre les objectifs de la stratégie Europe 2020. La préparation de la future politique de cohésion de l’Union européenne a été au cœur des débats de la troisième réunion plénière de la Conférence nationale des territoires qui s’est tenue à Paris le 12 juillet 2018.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les contrats de ruralité Initiés en 2016, les contrats de ruralité visent à accompagner les projets des territoires ruraux autour de cinq axes : accès aux services et aux soins, revitalisation des centres-bourgs, attractivité du territoire, mobilités, transition écologique et cohésion sociale. Fin 2017, 463 contrats de ruralité ont été signés. Au cours du premier semestre 2018, une cinquantaine de nouveaux contrats ont été signés ou sont en voie de l’être. Les contrats signés depuis le 1er janvier 2018 font l’objet d’un financement via la dotation de soutien à l’investissement local et la dotation d’équipement des territoires ruraux sur instruction des ministres de l’Intérieur et de la cohésion des territoires. Ces concours sont regroupés au sein du programme 119.
 
@@ -1213,7 +1180,6 @@ L’accessibilité et les usages du numérique Conformément aux annonces du pr�
 L’extension de la couverture en services mobiles s’inscrit dans un accord conclu en 2018 entre l’État, les opérateurs et l’Autorité de régulation des communications électroniques et des postes (Arcep). Ainsi, les opérateurs financeront 5 000 nouveaux sites. Ce programme d’investissements, évalué à 3 Md€, s’étalera sur 6 ans. L’Arcep pourra prononcer des sanctions à l’encontre des opérateurs qui ne respecteraient pas les engagements souscrits dans le cadre des nouvelles licences d’exploitation de la 4G. Le déploiement de la 4G concernera 10 000 communes supplémentaires d’ici fin 2020. Le renforcement de la couverture des axes de transport ferroviaires et routiers sera également programmé.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 43 -->
 
 En matière de numérique, les usages doivent être expertisés et explicités puisqu’ils dynamisent le développement économique sur tous les territoires y compris les territoires les plus fragiles. Dans ce domaine, le CGET oriente particulièrement ses actions vers des politiques visant à l’équilibre entre les territoires en soutenant la mutualisation et le partage des ressources. Il a notamment été chargé, dans le cadre des comités interministériels aux ruralités, de mettre en œuvre, en concertation avec la direction générale de l’administration et de la fonction publique et avec la direction générale du travail, un plan national de développement du télétravail. Par ailleurs, le désenclavement et l’accroissement de la mobilité des habitants sont encouragés par le déploiement de plateformes de mobilité.
 
@@ -1228,7 +1194,6 @@ Le soutien à Business France et au renforcement de l’accueil des investisseme
 Accompagner le redéploiement des implantations territoriales des armées Les orientations stratégiques de la politique de défense ont rendu nécessaire une profonde réforme de l’outil de défense. L’implantation, parfois ancienne, d’unités militaires dans certains territoires représente une composante significative de la démographie et de l’activité économique locale. Ainsi, le CGET est chargé de coordonner et de piloter, en lien avec le ministère des Armées, les plans de redynamisation des territoires touchés par ces redéploiements militaires. L’objectif est de recréer un volume d’emplois et d’activité économique comparable à celui supprimé sur le territoire en cause, au moyen d’un dispositif d’accompagnement territorial des sites concernés sous forme de contrats de redynamisation de site de défense (CRSD). Huit CRSD resteront actifs sur les années 2019 et suivantes (deux CRSD seront éventuellement prolongés).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITOIRE
 
@@ -1268,7 +1233,6 @@ Ces contrats reposent sur trois piliers :
 - un pilier « cohésion sociale », avec pour objectifs prioritaires le soutien aux familles monoparentales et la solidarité entre les générations. Ce pilier assure un investissement supplémentaire dans les domaines de la petite enfance, de l’éducation, de la prévention de la délinquance, de la santé, de la culture et du développement des activités physiques et sportives. Il organise une stratégie territoriale d’accès aux droits et aux services, de promotion de la citoyenneté par l’apprentissage du français et de lutte contre les discriminations ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 45 -->
 
 - un pilier « cadre de vie et renouvellement urbain », avec pour objectif une amélioration tangible de la vie quotidienne des habitants, en particulier de ceux qui résident dans le logement social. Les contrats de ville programment les créations d’équipements, la mobilité dans le parc résidentiel et l’installation de nouvelles activités dans les quartiers. Ils détaillent les initiatives prises pour l’amélioration des relations entre la police et la population. Dans les territoires éligibles au nouveau programme national de renouvellement urbain (NPNRU), les contrats fixent les orientations et le cadre de référence pour la passation des conventions d’application de renouvellement urbain signées avec l’agence nationale pour la rénovation urbaine (ANRU) ;
 
@@ -1291,7 +1255,6 @@ De plus, pour garantir un impact réel sur l’emploi des habitants des quartier
 Il est à noter que ces évolutions ne concernent que les nouvelles créations ou implantations. Les entreprises des zones franches urbaines bénéficiant actuellement, soit avant le 1er janvier 2015, d’exonérations fiscales et sociales les conservent dans des conditions inchangées jusqu’au terme du dispositif (et au maximum jusqu’en 2028 pour les entreprises de 5 salariés au plus dont les droits ont été ouverts avant le 31 décembre 2014).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Initialement réservées aux activités commerciales de proximités (moins de 11 salariés et 2 M€ de chiffres affaires ou de total de bilan) dans les 1 514 QPV, les exonérations de fiscalité locale ont été étendues par l’article 50 de loi n° 2016-1918 de finances rectificative du 29 décembre 2016 aux établissements du secteur qui comptent moins de 50 salariés et présentent un chiffre d’affaires annuel ou un total de bilan n’excédant pas 10 M€. Les exonérations concernent la cotisation foncière des entreprises (CFE) et la taxe foncière sur les propriétés bâties (TFPB) des entreprises inscrites au registre du commerce et des sociétés (RCS) et s’appliquent dans tous les 1 514 QPV.
 
@@ -1312,7 +1275,6 @@ Des protocoles de préfiguration sont en cours de mise en œuvre, et permettront
 Le financement de ces deux programmes est principalement assuré par Action Logement sur les ressources de la participation des employeurs à l’effort de construction (PEEC), sur la base de conventions signées par l’État, Action Logement Groupe et l’ANRU. Conformément aux engagements présidentiels, l’enveloppe du NPNRU, initialement fixée à 5 Md€, a été doublée pour atteindre 10 Md€. Ce doublement de l’enveloppe de renouvellement urbain s’accompagne du retour de l’Etat au financement de l’ANRU avec une contribution d’1 Md€ sur la durée du programme, aux côtés d’Action Logement qui apporte 2 Md€ supplémentaires venant compléter la contribution initiale d’Action Logement de 5 Md€, et des bailleurs sociaux qui apporte 2 Md€ via la caisse de garantie du logement locatif social. Sur le quinquennat, le financement apporté par l’Etat sera de 200 M€, dont 15 M€ en 2018 et 185 M€ en 2019 en autorisations d’engagement, et de 15 M€ en 2018, 25 M€ en 2019, 35 M€ en 2020, 50 M€ en 2021 et 75 M€ en 2022 en crédits de paiement.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 47 -->
 
 ### SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITOIRE
 
@@ -1354,7 +1316,6 @@ Les crédits de l’action PEI retracés dans le tableau ci-dessus intègrent le
 Il s’agit, d’autre part, de l’action 09 « Plan Littoral 21 » initiée en 2018. Cette action traduit la mobilisation de l’État en faveur du développement du territoire littoral de l’Occitanie dans le cadre du « Plan Littoral 21 pour la Méditerranée » dont le premier accord-cadre a été signé en mars 2017 entre l’État, la région Occitanie et la Caisse des dépôts et consignations.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Ce plan se décline autour de trois axes :
 
@@ -1400,7 +1361,6 @@ Il participe à la politique interministérielle d’aménagement du territoire 
 - les interventions sur les territoires prioritaires (notamment les opérations d’intérêt national).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 49 -->
 
 Les EPA sont bénéficiaires de subventions pour une enveloppe annuelle de 31 M€ de crédits relevant des CPER.
 
@@ -1434,7 +1394,6 @@ Le programme 119 est issu du regroupement, notamment, des programmes 119, 120 et
 Les services dont les activités sont retracées par les actions de ce programme sont ceux de la direction générale des collectivités locales (DGCL) – sous-direction des finances locales et de l’action économique – .
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE D’AMÉNAGEMENT DU TERRITOIRE
 
@@ -1453,7 +1412,6 @@ La dotation globale d’équipement (DGE) – action 03 du programme 119 – sou
 Le PLF 2019 prévoit une réforme de cette dotation qui deviendra la « dotation de soutien à l’investissement des départements », afin de la faire contribuer de manière plus ciblée aux projets visant à renforcer la cohésion du territoire. En effet, la première fraction de la dotation – 77 % de son montant – viendra, sur décision du préfet de région et sur le modèle de la DSIL, financer les projets structurants des départements dans un objectif de cohésion des territoires. La seconde, qui continuera d’abonder la section d’investissement des budgets, sera quant à elle répartie entre les départements selon des modalités péréquatrices (insuffisance de potentiel fiscal). Le montant réparti en 2019 au titre de ces deux enveloppes restera de 212 M€.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 51 -->
 
 Rattachée depuis le 1er janvier 2015 au programme 119 (dont elle devient l’action 06), l’ancienne action 03 du programme 122 contribue à l’aménagement du territoire à travers une partie de la dotation générale de décentralisation « Concours aux bibliothèques municipales et départementales de prêt ».
 
@@ -1484,7 +1442,6 @@ Les actions de ce programme sont mises en œuvre par les services de la DGCL. Le
 La gestion de la DETR est très largement déconcentrée afin d’adapter au mieux les attributions aux besoins exprimés localement. En effet, si la répartition des crédits et le suivi budgétaire global relèvent de la direction générale des collectivités locales, c’est le représentant de l’État assisté d’une commission unique d’élus qui fixe la liste des catégories d’opérations prioritaires et les taux de subvention minimum et maximum qui leur sont applicables, et procède chaque année à la répartition des crédits. La commission donne également son avis sur les projets les plus structurants, à savoir ceux dont la subvention envisagée au titre de la DETR est supérieure à 100 000 €. Le travail d’instruction des dossiers et le paiement des subventions sont effectués par les préfectures.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 De même, la gestion de la DPV et de la DSIL est largement déconcentrée afin de répondre au mieux aux besoins locaux. La gestion de la DGE, après sa réforme, suivra également ce modèle.
 
@@ -1521,7 +1478,6 @@ Le maintien et la création d’emplois ainsi que l’amélioration de l’emplo
 L’amélioration de la compétitivité des entreprises, le renforcement de la qualification professionnelle des actifs ultramarins, notamment des jeunes, ainsi que l’accompagnement des entreprises et des territoires sont les principaux vecteurs de la politique mise en œuvre au sein du programme 138.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 53 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE D’AMÉNAGEMENT DU TERRITOIRE
 
@@ -1550,7 +1506,6 @@ Conformément aux dispositions de l’article L.131-7 du code de la sécurité s
 Par ailleurs, l’aide au fret spécifique aux entreprises situées dans les DOM, à Saint-Pierre-et-Miquelon, Saint-Martin, Saint-Barthélemy et Wallis-et-Futuna permet quant à elle de favoriser le développement économique ultramarin, d’améliorer la compétitivité dans ces territoires et de faire baisser in fine les prix à la consommation. Conformément aux termes de l’article 71 de la n° 2017-256 du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique et au décret n° 2017-1476 du 16 octobre 2017, cette aide voit en 2018 son champ d’intervention élargi, sans modification toutefois du périmètre des entreprises susceptibles d’être éligibles.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Enfin, en 2018, les crédits de l’économie sociale et solidaire ne concernent plus que des restes à payer, les appels à projets lancés à titre expérimental en 2016 et 2017 n’ayant pas été reconduits. Pour rappel, 2 385 496 € en AE et 1 850 621 € en CP ont été consommés en 2017.
 
@@ -1587,7 +1542,6 @@ L’action 04 finance l’aide au fret, ainsi qu’un série de dispositifs d’
 - Soutien au microcrédit outre-mer.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 55 -->
 
 ### SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITOIRE
 
@@ -1640,7 +1594,6 @@ Les huit actions du programme 123 s’inscrivent pleinement dans le second axe d
 Afin de mieux prendre en compte les particularités de chaque collectivité territoriale d’outre-mer, l’action de l’État dans le domaine du logement et de la résorption de l’habitat insalubre relève, depuis 1997, du pilotage du ministère des Outre-mer. Celui-ci développe et finance des actions spécifiques d’aide à la pierre, d’amélioration de l’habitat et de résorption de l’habitat insalubre avec pour objectif de promouvoir un habitat décent et adapté aux populations ultramarines. Les moyens budgétaires du programme 123 sont complétés par des mesures d’incitation fiscale, afin de permettre aux bailleurs sociaux d’utiliser un dispositif optionnel de crédit d’impôt participant à un montage financier équilibré de leurs opérations.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les priorités définies dans le plan logement outre-mer 2015-2020 se poursuivent et portent notamment sur le renforcement de l’effort en termes de construction neuve et de réhabilitation du logement social locatif, ainsi que de la résorption de l’habitat insalubre.
 
@@ -1681,7 +1634,6 @@ Cette action recouvre d’une part, le désenclavement : la finalité poursuivie
 - l’aide à la continuité territoriale (ACT), destinée à financer une partie des titres de transport des personnes résidant outre-mer entre leur collectivité de résidence et le territoire métropolitain. Cette aide présente deux niveaux d’intensité (aide simple et aide majorée) selon les ressources du foyer. En 2017, 20 846 mesures de déplacements ont été financées. Le programme 123 a inscrit 31 959 845 € en AE et en CP en LFI 2018 au titre du FCT. En 2017, 29 562 54 0€ en AE et 29 560 805 € en CP ont été consommés.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 57 -->
 
 - le fonds d’échanges éducatifs, culturels et sportifs (FEBECS) participe à la prise en charge financière des dépenses liées aux transports pour les scolaires, sportifs et artistes dans le cadre de leur participation à une manifestation ou compétition dans la zone régionale ou en métropole. Créé par la loi du 13 décembre 2000 d’orientation pour l’outre-mer 2000, il concerne les jeunes des Antilles-Guyane, de La Réunion et de Saint-Pierre-et-Miquelon, ainsi que de Wallis-et-Futuna depuis 2003 et Mayotte depuis 2013. 922 752 € en AE et 922 584 € ont été consommés sur ce dispositif en 2017. La LFI 2018 y consacre 540 000 € en A et en CP.
 
@@ -1722,7 +1674,6 @@ Créé par la loi n° 2009-594 du 27 mai 2009 pour le développement économique
 - prévention des risques majeurs ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - équipement de proximité en matière sanitaire et sociale ;
 
@@ -1759,7 +1710,6 @@ L’année 2017 (37 287 132 € en AE et 13 975 741€ en CP) a vu la mise en pl
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 59 -->
 
 Le programme 149 « Compétitivité et durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la pêche et de l’aquaculture », intègre depuis 2018 les secteurs de la pêche et l’aquaculture dans le nouveau périmètre du ministère de l’Agriculture et de l’Alimentation (MAA).
 
@@ -1794,7 +1744,6 @@ L’action 24 « Gestion équilibrée et durable des territoires » vise à favo
 Concernant la gestion des forêts françaises, conduite dans le cadre de l’action 26, l’Office national des forêts (ONF) contribue à l’aménagement du territoire par sa gestion homogène des forêts domaniales et des collectivités et par ses actions en matière de prévention des risques naturels qui est un préalable indispensable à toute politique de développement de l’espace à moyen et long terme. La restauration des terrains de montagne (RTM), notamment le boisement de zones à érosion, et la défense des forêts contre l’incendie (DFCI) sont également des volets forestiers l’action du programme « Gestion durable de la forêt et développement de la filière bois ».
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 La compétitivité de la filière bois (de la plantation à la transformation, en passant par l’aménagement des dessertes forestières) relève de l’aménagement du territoire dans la mesure où les aides à la filière sont concentrées sur des territoires défavorisés économiquement, notamment certains massifs de montagne.
 
@@ -1842,7 +1791,6 @@ Ces actions sont également mises en œuvre par les principaux opérateurs du MA
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 61 -->
 
 Le programme 203 « Infrastructures et services de transports » relève de la responsabilité de la direction générale des infrastructures des transports et de la mer (DGITM). La priorité de la politique nationale des transports est de répondre aux préoccupations premières de nos concitoyens et de nos entreprises en faveur des transports de la vie quotidienne, de la lutte contre la congestion, de l’accès à l’emploi et aux services dans les territoires, de l’optimisation de nos systèmes logistiques et réseaux de transports existants en les adaptant aux nouveaux usages et aux opportunités offertes par le numérique. Cette politique repose sur une stratégie fondée sur l’optimisation du système de transport existant et l’amélioration de sa performance (énergétique, desserte des territoires).
 
@@ -1873,7 +1821,6 @@ Dans le projet de loi de finances pour 2019 les crédits consacrés aux :
 La part de la politique des transports aériens dévolue au programme 203 est gérée conjointement par la direction du transport aérien (DTA) au sein de la direction générale de l’aviation civile (DGAC) et par la direction générale des infrastructures des transports et de la mer (DGITM).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p062-t151 pages=62 -->
 - **Titre** : PAYSAGES, EAU ET BIODIVERSITÉ (113)
@@ -1906,7 +1853,6 @@ Mi-2018, la politique des sites concerne environ 2 867 sites classés pour une s
 Certains d’entre eux, dans le cadre d’un partenariat avec les collectivités territoriales au travers des « opérations Grands Sites » (57 OGS au 1er janvier 2018), font l’objet d’actions de réhabilitation spécifiques visant à limiter l’impact des dégradations dues à leur notoriété et leur sur-fréquentation. Près de 40 millions de personnes visitent chaque année ces sites emblématiques (pont du Gard, Rocamadour, dune du Pilat, falaises d’Étretat, etc.) qui couvrent 714 000 hectares répartis sur 47 départements. Parmi ces sites, 17 bénéficient du label « Grand Site de France ».
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 63 -->
 
 La politique de préservation, de gestion et d’aménagement des paysages a, quant à elle, pour objectifs de préserver et promouvoir durablement la qualité et la diversité des paysages français, de faire du paysage une composante opérationnelle des démarches d’aménagement du territoire et de sensibiliser les populations à la valeur de leurs paysages en tant que patrimoine commun, ressource pour l’économie locale et source de bien être individuel et social.
 
@@ -1933,7 +1879,6 @@ Quatre types de démarches sont particulièrement concernés :
 En matière d’actions territoriales, l’intervention de l’État s’effectue notamment par le biais de sa participation aux contrats de plan État-régions 2015-2020, auxquels participent également les agences de l’eau et l’Agence française pour la biodiversité sur des actions relatives à la restauration des milieux aquatiques, à la lutte contre les pollutions de l’eau et à la gestion des ressources en eau.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITOIRE
 
@@ -1962,7 +1907,6 @@ Les services et opérateurs chargés de la mise en œuvre du programme 113 jouen
 Enfin, les agences de l’eau représentent un outil de solidarité au service de la cohésion territoriale et écologique, en accompagnant et finançant les acteurs locaux pour favoriser une meilleure appropriation des enjeux et la mise en œuvre d’action ou d’évolutions concrètes de préservation des milieux.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 65 -->
 
 Par leur dimension mutualiste, les programmes des agences de l’eau sont porteurs d’une forte solidarité et de péréquations favorables aux territoires. En 2016, près de 280 M€ d’aides ont été ainsi engagées sur ce dispositif par les agences de l’eau pour un objectif de 220 M€. Cette réalité est de plus en plus prégnante, les agences devenant un financeur essentiel de la politique environnementale, en milieu rural, nécessitant le maintien de taux d’aides suffisants.
 
@@ -1991,7 +1935,6 @@ Le programme 181 « Prévention des risques » est structuré autour de quatre g
 La particularité du programme réside dans sa transversalité qui vise notamment à améliorer la conciliation des différents usages. La prévention des risques se trouvant à l’interface d’enjeux divers, ce programme requiert la participation d’autres missions et l’intervention de partenaires variés afin de répondre à l’attente des citoyens en ce domaine.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 La prévention des risques technologiques et des pollutions vise la mise en œuvre des dispositifs de contrôle des pollutions générées par les installations industrielles et agricoles ainsi que l’approbation et la mise en œuvre des plans de prévention des risques technologiques (PPRT) dont les enjeux humains et financiers sont importants.
 
@@ -2019,7 +1962,6 @@ L’information et l’alerte des populations face aux risques d’inondations, 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 67 -->
 
 Le programme « Énergie, climat et après-mines » s’articule autour de trois finalités générales :
 
@@ -2057,7 +1999,6 @@ La contribution de l’action 10 « Gouvernance, évaluation, études et prospec
 - l’application des directives « plan et programmes » et « projets » reprises aux codes de l’environnement et de l’urbanisme. Ces directives imposent l’obligation de réaliser une évaluation environnementale des plans, programmes et projets susceptibles de présenter un impact environnemental (directive territoriale d’aménagement, schéma d’aménagement régional, schéma directeur de la région Île-de-France, documents d’urbanisme, projets d’infrastructures, etc.) qui sont autant d’instruments majeurs d’aménagement durable du territoire ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - le soutien à l’éducation à l’environnement et au développement durable au niveau local, ainsi qu’à l’élaboration participative et à la mise en œuvre de projets territoriaux de développement durable portés par les collectivités territoriales et les acteurs locaux dont les habitants. L’objectif est d’inciter les collectivités territoriales ou leurs groupements (régions, départements, parcs naturels régionaux, pays, intercommunalités, communes) à prendre en compte le développement durable dans l’ensemble de leurs politiques, à travers leur projet de territoire, sur la base d’un dialogue avec les citoyens et les acteurs locaux, dans un processus de co-construction, d’amélioration continue et d’évaluation participative.
 
@@ -2089,7 +2030,6 @@ Au service de ces objectifs nationaux, les opérateurs du programme sont amenés
 Le programme 150 participe à la politique d’aménagement du territoire essentiellement à travers le dispositif des CPER, contrats de projets État-région 2007-2014 et contrats de plan État-région 2015-2020.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 69 -->
 
 Sur le programme 150, les crédits dédiés au financement des CPER sont inscrits sur l’action 14 « Immobilier ». Cette action comprend l’ensemble des crédits destinés à financer les opérations immobilières des établissements d’enseignement supérieur, qu’il s’agisse de projets de construction, d’acquisition, de restructuration ou de réhabilitation, généralement inscrits dans les CPER, des interventions de mise en sécurité financées sur dotations spécifiques (y compris l’opération de désamiantage et de restructuration du campus de Jussieu dont l’établissement public d’aménagement universitaire de la région Île-de-France – EPAURIF assure la maîtrise d’ouvrage) ou de travaux de maintenance et gros entretien–renouvellement (GER) pris en charge par la dotation globale versée aux établissements.
 
@@ -2130,7 +2070,6 @@ Les projets de cette génération de CPER sont surtout des restructurations, ré
 L’enveloppe contractualisée par l’État pour l’enseignement supérieur, après une procédure de revoyure pilotée par le Premier ministre en 2016, est de 1 025,3 M€ dont 928,63 M€ sur le programme 150 et 96,67 M€ sur le programme 231 (logement étudiant).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Étant donné les ouvertures budgétaires depuis 2015, le taux d’exécution du CPER 2015-2020 en autorisations d’engagement fin 2018 sera de l’ordre de 60,8 % (623,6 M€ d’AE mises en place dont 554,7 M€ sur le programme 150 et 68,9 M€ sur le programme 231), ce qui est légèrement inférieur à une exécution théorique du CPER (4/6ᵉ soit 67 %) mais qui constitue un effort exemplaire souligné par le CGET en interministériel. Le taux de couverture en crédits de paiement des AE ouvertes depuis 2015 sera sur le programme 150 fin 2018 de l’ordre de 35 % sur le programme 150 (196,06 M€ de CP mis en place depuis 2015).
 
@@ -2162,7 +2101,6 @@ L’objectif de développer et d’améliorer le logement en faveur des étudian
 L’enveloppe contractualisée par l’État au titre des CPER 2015-2020 sur le programme 231 et destinée au financement d’opérations de logements étudiants est de 96,67 M€.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 71 -->
 
 Le taux d’exécution du CPER 2015-2020 sur le programme 231 en autorisations d’engagement sera de 71 % fin 2018 (68,9 M€ d’AE mises en place de 2015 à 2018). Ces AE ont été couvertes en crédits de paiement sur la même période à hauteur de 52,7 M€, soit un taux de couverture de 76 % des crédits déjà engagés.
 
@@ -2188,7 +2126,6 @@ Le réseau des œuvres universitaires est le principal opérateur de la mise en 
 Le programme 172 constitue un instrument majeur pour le pilotage du système français de recherche et d’innovation et pour la mise en œuvre des politiques nationales afférentes sous l’égide du ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation (MESRI), chef de file de la politique de recherche mise en œuvre par l’intermédiaire de l’ensemble des programmes de la mission interministérielle.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Le programme met en œuvre la stratégie nationale de recherche France-Europe (SNR) 2020 qui a été structurée pour faire face à dix grands défis de société (adaptation au changement climatique, sécurité alimentaire, mobilité et systèmes urbains durables, sociétés innovantes, intégrantes et adaptatives, etc.).
 
@@ -2221,7 +2158,6 @@ Les projets du CPER s’avèrent aussi structurants pour la politique de site. I
 - financer des équipements scientifiques et des démonstrateurs, en portant l’effort sur la consolidation de l’existant ;
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 73 -->
 
 - intégrer certaines opérations liées à la modernisation des très grandes infrastructures de recherche (TGIR) ;
 
@@ -2259,7 +2195,6 @@ Les régions apportent, à parité avec l’État, des moyens financiers importa
 Par ailleurs, les écoles des mines et des télécommunications contribuent activement, dans le cadre des contrats de plan État-région, au développement économique des territoires par les actions de recherche et de transfert de technologies menées en partenariat avec les entreprises locales, par leur participation à la gouvernance et aux actions des pôles de compétitivité et par leur soutien à la création d’entreprises dans leurs incubateurs (74 entreprises créées en 2017).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À L’AMÉNAGEMENT DU TERRITOIRE
 
@@ -2290,7 +2225,6 @@ L’enseignement supérieur agronomique, vétérinaire et de paysage, cursus lon
 Les écoles forment également les cadres supérieurs techniques du ministère de l’Agriculture et de l’Alimentation ainsi que les professeurs de l’enseignement technique agricole public.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 75 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE D’AMÉNAGEMENT DU TERRITOIRE
 
@@ -2324,7 +2258,6 @@ Pour la mise en œuvre de ces actions, l’enseignement supérieur et la recherc
 L’enseignement agricole est une composante du service public national d’éducation et de formation avec des missions complémentaires à l’enseignement dont celles spécifiques d’animation et de développement des territoires et d’expérimentation, d’innovation et de développement agricoles.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les établissements d’enseignement agricole dispensent des formations allant de la classe de quatrième aux classes préparatoires ou au brevet de technicien supérieur (enseignement supérieur court) dans les champs de compétence du ministère chargé de l’agriculture : production, transformation et commercialisation des produits agricoles et agroalimentaires, aménagement, environnement, services en milieu rural, etc. Ils regroupent des établissements publics (216) et des établissements privés sous contrat avec l’État et d’instituts socio-éducatifs (590) qui ont accueilli plus de 165 000 élèves et étudiants à la rentrée scolaire 2017. L’enseignement public en accueille 39 %, et 61 % sont dans l’enseignement privé à parité entre l’enseignement privé dit du « temps plein » et l’enseignement privé dit du « rythme approprié » (qui pratique une formation fondée sur l’alternance entre le temps scolaire et le temps en milieu professionnel).
 
@@ -2345,7 +2278,6 @@ Enfin, dans les zones rurales, l’établissement d’enseignement agricole est 
 Les directions régionales de l’alimentation, de l’agriculture et de la forêt (DRAAF), autorités académiques pour l’enseignement agricole, assurent la répartition et la gestion de ces crédits.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 77 -->
 
 <!-- tableau id=p077-t164 pages=77 -->
 - **Titre** : SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE (214)
@@ -2378,7 +2310,6 @@ En 2018 et 2019, outre ces opérations, les constructions du collège de Bouyoun
 - Nouvelle-Calédonie Le transfert de compétences au profit de la Nouvelle-Calédonie a pris effet le 1 er janvier 2012. Les investissements à réaliser dans les lycées existants sont désormais assurés par le territoire. En revanche, dans le cadre de la loi organique n° 2009-969 du 3 août 2009 relative à l'évolution institutionnelle de la Nouvelle-Calédonie et à la départementalisation de Mayotte, l’État doit assurer le financement des opérations de construction des lycées de Pouembout (province nord) et de Mont-Dore (province sud) dont le coût est estimé à 95 M€ pour les deux lycées, y compris le premier équipement et l’équipement pédagogique. Les crédits ont donc été consacrés à ces deux opérations depuis 2016. Les deux établissements ont été livrés à la rentrée 2018 après des ouvertures par tranches successives.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - Saint-Pierre-et-Miquelon L’État a en charge les opérations de maintenance et d’entretien lourd du lycée Émile Letournel, établissement resté à la charge de l’État.
 
@@ -2408,7 +2339,6 @@ En 2017, la participation de l’État a totalisé 3,2 M€ en AE et en CP. Elle
 Au sein du secrétariat général du MEN, le service de l’action administrative et des moyens (SAAM) est chargé du pilotage global de ces opérations d’investissement. Les rectorats et vice-rectorats d’outre-mer, en liaison avec les collectivités, assurent la programmation des opérations, voire, dans le cas de Mayotte, la maîtrise d’ouvrage.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 79 -->
 
 <!-- tableau id=p079-t164 pages=79 -->
 - **Titre** : CRÉATION (131)
@@ -2441,7 +2371,6 @@ La commande publique d’œuvres d’art veille par ailleurs à s’adresser aux
 Créé en 1951, le 1 % artistique participe aussi à cet objectif de maillage équitable du territoire. Ce dispositif consiste à consacrer à l’occasion de la construction ou de l’extension d’un bâtiment public, un financement représentant 1 % du coût des constructions à la commande ou à l’acquisition d’une ou plusieurs œuvres d’art spécialement conçues par des artistes contemporains, pour être intégrées au bâtiment considéré ou dans ses abords.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Ainsi, le soutien au secteur de la création vise à résorber les inégalités persistantes dans l’aménagement culturel du territoire entre les régions, ainsi que les déséquilibres au sein des régions elles-mêmes, souvent engendrés par le poids des métropoles régionales au détriment de leurs périphéries ou des territoires environnants.
 
@@ -2482,7 +2411,6 @@ La politique de l’État en matière de patrimoine culturel s’articule autour
 Elle s’appuie sur le développement des synergies avec les différents acteurs des politiques culturelles et tout particuliè - rement sur les partenariats entre l’État et les collectivités territoriales.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 81 -->
 
 Dans ce cadre, le programme 175 « Patrimoines » finance les politiques publiques destinées à constituer, préserver, enrichir et mettre en valeur le patrimoine muséal, monumental, archéologique, archivistique, immatériel et l’architecture et à en assurer la diffusion auprès du public le plus large. L’action du ministère vise également à améliorer la fréquentation des institutions et des sites patrimoniaux, grâce à une politique des publics active. Le développement de la fréquentation passe également par la réalisation de nouveaux équipements sur le territoire national.
 
@@ -2521,7 +2449,6 @@ S’agissant du patrimoine monumental, des monuments historiques emblématiques,
 S’agissant du patrimoine des musées de France, dans le cadre de la politique muséale menée en partenariat avec les collectivités territoriales, des travaux de rénovation et d’extension sont entrepris dans l’ensemble des régions : aménagement du pôle d’étude et de conservation des collections des musées de Strasbourg en Grand Est, poursuite de la restauration du musée Crozatier du Puy-en-Velay en Auvergne-Rhône-Alpes, musée Guéret en Nouvelle-Aquitaine ou encore l’extension du musée de la piscine de Roubaix en Hauts-de-France.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Concernant le patrimoine archivistique, l’État continue à accompagner les collectivités territoriales dans la réalisation du projet de la Maison des cultures et des mémoires de la Guyane (MCMG) dont les archives du site de Rémire-Montjoly, projet contractualisé au titre du CPER 2015-2020.
 
@@ -2560,7 +2487,6 @@ L’État agit en régions via une diversité de dispositifs d’intervention. L
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 83 -->
 
 Le programme 224 « Transmission des savoirs et démocratisation de la culture » regroupe les politiques transversales de l’État dans le domaine culturel (« enseignement supérieur Culture », accès et démocratisation de la culture, action internationale culturelle). Le ministère de la Culture a comme mission fondamentale de favoriser l’accès des citoyens à la culture, en s’attachant notamment à développer l’éducation artistique et culturelle auprès des jeunes d’âge scolaire et universitaire, à encourager les pratiques artistiques de l’ensemble de la population et à mener des politiques ciblées tant à l’égard de catégories de publics spécifiques que dans les zones défavorisées, dont les habitants sont éloignés de l’offre culturelle pour des raisons géographiques, économiques ou sociales.
 
@@ -2581,7 +2507,6 @@ La généralisation et la cohérence du parcours d’Éducation artistique et cu
 Le second volet de l’action 02 « Actions en faveur de l’accès à la culture » est consacré notamment à des dispositifs transversaux d’aménagement du territoire.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Au titre de la politique de la ville, l’engagement du ministère de la Culture s’est concrétisé par la signature d’une convention d’objectifs triennale en février 2017 avec le ministère en charge de la politique de la ville, s’inscrivant dans le prolongement de la précédente, signée en 2014.
 
@@ -2608,7 +2533,6 @@ Aussi, le ministère de la Culture mène, avec le ministère de l’Europe et de
 - accroître les synergies entre les acteurs de la culture et du tourisme, leurs organisations, les associations et réseaux représentatifs de l’offre culturelle et patrimoniale, les acteurs du tourisme social et solidaire ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 85 -->
 
 - rapprocher les compétences, développer les formations conjointes des professionnels des deux secteurs, instaurer des cadres d’échange durables comme les Rencontres du tourisme culturel initiées par le ministère de la Culture fin 2016, dont la deuxième édition est prévue en novembre 2018 ;
 
@@ -2645,7 +2569,6 @@ La réalisation des objectifs du programme s’appuie sur une coordination trans
 La finalité du programme 219 « Sport » est de contribuer, dans une démarche de développement durable, en partenariat avec les collectivités territoriales, le mouvement associatif et les partenaires privés, au développement des activités physiques et sportives dans des conditions de sécurité et d’encadrement permettant le respect de l’intégrité des personnes, le développement de leurs capacités et la transmission des valeurs éducatives. La réduction des inégalités, notamment territoriales, l’accès à la pratique et l’implantation des équipements sportifs est au cœur de ces interventions. La contribution au rayonnement de la France est assurée par le soutien aux équipes nationales qui participent aux compétitions internationales.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE D’AMÉNAGEMENT DU TERRITOIRE
 
@@ -2668,7 +2591,6 @@ Le pôle ressource national « sports de nature » (PRNSN) est un outil d’expe
 Des outils méthodologiques ont également été mis en place. Le « guide pour la mise en œuvre d’un schéma des équipements sportifs » repose sur le principe selon lequel un développement de la pratique sportive – soucieux des objectifs d’aménagement du territoire et de développement durable, de l’optimisation de l’utilisation des fonds publics, de la satisfaction de la population et d’une pleine utilisation des installations – s’appuie nécessairement sur une mise en cohérence des actions des différentes collectivités territoriales, des politiques sportives et de l’offre d’équipements. Le « diagnostic territorial approfondi » (DTA) relève quant à lui d’une démarche d’analyse de l’offre et de la demande sportives, sur un territoire donné. Associant les acteurs concernés de ce territoire, il est un outil d’aide à la décision ayant vocation à éclairer la politique à travers les projets des acteurs locaux.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 87 -->
 
 Le maintien d’une compétence partagée en matière sportive nécessite le renforcement des outils de gouvernance partagée du sport sur les territoires. C’est le sens de la mise en place des schémas de développement du sport dans les régions pour lequel un mémento a été rédigé pour accompagner les acteurs concernés. L’intervention conjointe de toutes les collectivités publiques (État/collectivités territoriales) appelle en effet une démarche active visant à assurer leur prise en compte mutuelle et leur coordination afin de rationaliser l’action publique et de partager les priorités essentielles. De manière transversale, il s’agit, pour les acteurs du sport d’un territoire, de disposer d’une vue prospective des besoins de la population concernée afin d’améliorer l’équilibre entre l’offre de pratiques et la demande, de renforcer les solidarités entre les acteurs, d’optimiser les aides de chacun par une priorisation des interventions. La première phase de la mise en place de ces schémas est de pouvoir disposer d’une vision claire et largement partagée des politiques sportives mais aussi de la demande sportive sur le territoire concerné. L’ensemble des déterminants de la pratique sportive est à considérer : les pratiquants, les encadrants (formation et emploi) et les équipements.
 
@@ -2691,7 +2613,6 @@ Des évolutions sont attendues en 2019 avec la création d’un groupement d’i
 Le programme 212 « Soutien de la politique de la défense » regroupe le financement des grandes fonctions transversales exercées par le cabinet de la ministre des Armées, le contrôle général des armées, la délégation à l’information et à la communication (DICoD) et la plus grande partie des directions du secrétariat général pour l’administration (SGA).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Le SGA apporte à la ministre des Armées et à tous les organismes du ministère une expertise sur les grands dossiers financiers, juridiques, sociaux, de ressources humaines, d’infrastructures, patrimoniaux, culturels ou touchant à l’aménagement du territoire ou à la politique économique.
 
@@ -2728,7 +2649,6 @@ Ils revêtent la forme de subventions en faveur, principalement, de quatre caté
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 89 -->
 
 Le programme 134 « Développement des entreprises et régulations » regroupe les moyens consacrés au développement des entreprises dans les secteurs de l’industrie, du commerce, de l’artisanat et des services, élément essentiel de la croissance et de l’emploi.
 
@@ -2763,7 +2683,6 @@ Afin d’assurer la réalisation de ces actions, le COP pose en principe la stab
 1Recouvrant les périmètres actuels des ministères de l’Économie et des Finances et de la Cohésion des territoires
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 À fin 2017, les résultats obtenus sont globalement en phase avec les cibles à atteindre. 65 opérations sont achevées et parmi celles-ci 31 revendues, 39 centres sont en exploitation (centres propriétés d’Epareca ou de filiales d’Eparera), 22 en production et 63 dossiers font l’objet d’études préalables (avant une éventuelle mise en investissement).
 
@@ -2800,7 +2719,6 @@ La contribution du programme à l’aménagement du territoire s’inscrit donc 
 - l’Epareca.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 91 -->
 
 <!-- tableau id=p091-t164 pages=91 -->
 - **Titre** : ACCÈS ET RETOUR À L'EMPLOI (102)
@@ -2832,7 +2750,6 @@ Cette recherche de complémentarité connaîtra une impulsion nouvelle dans le c
 - renforcer la coordination des différents acteurs du SPE dont l’action est aujourd’hui éclatée, grâce à une meilleure articulation entre Pôle emploi, les missions locales et les Cap emploi. L’objectif sera à la fois de simplifier le fonctionnement du SPE pour les usagers, de favoriser les mutualisations et d’accélérer la mise en œuvre des transformations structurelles nécessaires à la lutte contre le chômage ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - améliorer l’offre de services de Pôle emploi en direction des demandeurs d’emploi (offre personnalisée, notamment pour les personnes les plus éloignées de l’emploi avec un effort accru vers l’accompagnement global, mutation vers une approche compétences) et des entreprises (mobilisation renforcée face aux difficultés de recrutement) ;
 
@@ -2858,7 +2775,6 @@ Dans ses actions et objectifs, le programme 103 vise prioritairement à accompag
 Cette année, le Gouvernement a poursuivi l’action engagée avec la réforme du droit du travail intervenue par ordonnances en 2017. La loi pour la liberté de choisir son avenir professionnel, promulguée le 5 septembre 2018, traduit sa volonté continue de réforme du modèle social. Ainsi, cette loi modifie en profondeur les règles de gouvernance et de financement des politiques de la formation professionnelle, de l’alternance et de l’apprentissage. Elle place les personnes au cœur du système, notamment en simplifiant l’accès à la formation par une plateforme numérique et en monétisant le compte personnel de formation des actifs. Elle élargit également la couverture de l’assurance chômage pour faciliter les transitions professionnelles. Autre effort majeur du quinquennat, le plan d’investissement dans les compétences (PIC), vise quant à lui à accompagner deux millions de jeunes et de personnes non qualifiées d’ici 2022
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 93 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE D’AMÉNAGEMENT DU TERRITOIRE
 
@@ -2881,7 +2797,6 @@ D’un point de vue financier, l’offre de services regroupe actuellement diff�
 - les engagements de développement de l’emploi et des compétences (EDEC), conclus entre l’État et les branches professionnelles et dont l’objectif est d’anticiper les effets sur l’emploi des mutations économiques, de prévenir les risques d’inadaptation à l’emploi des actifs occupés et de répondre aux besoins de développement des compétences des salariés. Une partie de ces EDEC sont financés par une enveloppe dédiée des CPER ;
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Aménagement du territoire DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - un dispositif d’appui-conseil en ressources humaines ciblé notamment sur les entreprises qui ne sont pas dans le champ de la négociation obligatoire sur la GPEC, afin de faciliter l’élaboration et la mise en œuvre par ces entreprises d’une politique RH adaptée à leurs besoins, permettant ainsi la consolidation de leur développement économique ;
 
@@ -2917,7 +2832,6 @@ Le président de la République a fixé pour objectifs :
 L’objectif du Plan France Très Haut Débit consiste à atteindre les 100 % dès 2022.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Aménagement du territoire DPT 95 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE D’AMÉNAGEMENT DU TERRITOIRE
 
@@ -2938,7 +2852,6 @@ La politique d’aménagement numérique du territoire est mise en œuvre par pl
 - la CDC en tant que gestionnaire des crédits du FSN.
 
 <!-- p. 97 -->
-<!-- entete-page: ANNEXES -->
 
 # Aménagement du territoire
 
@@ -2947,7 +2860,6 @@ La politique d’aménagement numérique du territoire est mise en œuvre par pl
 ### AMÉNAGEMENT DU TERRITOIRE
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Aménagement du territoire DPT ANNEXES PLF 2019 -->
 
 ### TABLE DE CORRESPONDANCE DES OBJECTIFS DU DPT ET DES OBJECTIFS DES PAP
 
@@ -2971,7 +2883,6 @@ La politique d’aménagement numérique du territoire est mise en œuvre par pl
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2019 Aménagement du territoire ANNEXES DPT 99 -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGIONS (2007-2014)
 
@@ -2988,7 +2899,6 @@ Les contrats de projets État-Région (CPER), lancés lors du CIACT du 6 mars 20
 L’enveloppe 2007-2014 est celle après révision à mi-parcours des contrats. Ces données ont été établies sur la base des données d’engagement par région transmises par les ministères.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Aménagement du territoire DPT ANNEXES PLF 2019 -->
 
 <!-- tableau id=p100-t114 pages=100 -->
 | Missions et programmes | Enveloppe 2007-2014 | TOTAL AE 2007-2014 | Taux d'exécuton % |
@@ -3049,7 +2959,6 @@ L’enveloppe 2007-2014 est celle après révision à mi-parcours des contrats. 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2019 Aménagement du territoire ANNEXES 101 DPT -->
 
 ### CONTRATS DE PLAN ÉTAT-RÉGION (2015-2020)
 
@@ -3094,7 +3003,6 @@ Pour répondre aux enjeux des années à venir en matière d’égalité des ter
 À cette contribution de l’État, vient s’ajouter 15 Md€ apportés par les régions, soit un effort collectif à 28 milliards d’euros. Cette génération de CPER porte ainsi une ambition de mise en cohérence de l’action publique, au profit des citoyens et des territoires, au-delà de la stricte négociation financière d’une enveloppe pluriannuelle contractualisée. La dimension stratégique des CPER est fortement accrue par rapport à la génération 2007-2014 par une coordination des différents dispositifs territoriaux et une concertation plus poussée avec l’ensemble des collectivités infrarégionales, afin de tenir compte de la diversité des situations territoriales.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Aménagement du territoire DPT ANNEXES PLF 2019 -->
 
 L’année 2016 a été marquée par l’entrée en vigueur de la nouvelle carte des régions et la mise en place des nouveaux exécutifs régionaux. Afin d’ajuster le contenu des contrats de plan à ce nouveau contexte, une phase de revoyure du contenu des contrats a été ouverte à l’initiative du Premier ministre, dans le cadre de la plateforme de partenariat entre État et régions.  Elle a permis une évolution de la liste des opérations contractualisées en lien avec les priorités des nouveaux exécutifs locaux.  Cette révision, essentiellement technique, n’a pas remis en cause l’économie générale des contrats. Elle a porté prioritairement sur le volet enseignement supérieur et recherche (et notamment l’immobilier universitaire) et sur le volet mobilité multimodale, ainsi que, de manière secondaire, sur le volet territorial.
 
@@ -3141,7 +3049,6 @@ L’année 2016 a été marquée par l’entrée en vigueur de la nouvelle carte
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2019 Aménagement du territoire ANNEXES 103 DPT -->
 
 ### VENTILATION DES FONDS EUROPÉENS
 
@@ -3168,7 +3075,6 @@ Dans ce cadre, l’Union européenne confie aux États membres la gestion d’un
 Sources : Accord de partenariat du 8 août 2014
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Aménagement du territoire DPT ANNEXES PLF 2019 -->
 
 <!-- tableau id=p104-t113 pages=104-105 -->
 | Programme | Fonds | Total | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
@@ -3326,4 +3232,3 @@ Sources : Accord de partenariat du 8 août 2014
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2019 Aménagement du territoire ANNEXES 105 DPT -->

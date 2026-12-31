@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -106,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Participations financières de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l'État Mission Présentation du compte PLR 2022 -->
 
 ## Présentation du compte
 
@@ -187,7 +185,6 @@ d) les achats et souscriptions de titres, parts ou droits de sociétés ;
 e) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a) du 1° (recettes) ainsi qu’aux c) et au d) du 2° (dépenses).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Présentation du compte Participations financières de l'État Mission 9 -->
 
 Les participations financières de l’État peuvent être définies comme les droits qu’il détient sur d’autres entités, matérialisés ou non par des titres, qui créent un lien durable avec celles-ci et comportent une contrepartie figurant au bilan de l’État. Ces droits peuvent découler de la détention de parts de capital ou de l’existence d’un contrôle exercé sur elles. Une liste indicative de ces entités figure en annexe au décret n°  2004-963 du 9 septembre 2004 modifié, qui a créé l’Agence des participations de l’État (APE).
 
@@ -204,7 +201,6 @@ Les opérations retracées sur le compte sont de deux types :
 Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l'État Mission Équilibre du compte et recettes PLR 2022 -->
 
 ## Équilibre du compte et recettes
 
@@ -250,7 +246,6 @@ Le haut niveau de solde comptable définitif, soit 6 747 M€, supérieur, not
 La loi de finances initiale pour 2022 (LFI 2022) présente le CAS PFE à l’équilibre avec un niveau de dépenses et de recettes de 8 932 M€ (soit 7 047 M€ au titre du programme 731 et 1 885 M€ au titre du programme 732). La gestion 2022 présente un niveau d’exécution final en forte hausse - hors report de solde comptable de 2021 sur 2022 - marqué par un écart plus important en recettes (+8 489 M€, soit une hausse de +95 % par rapport à la LFI 2022) qu’en dépenses (+3 428 M€, soit une hausse de +38 % par rapport à la prévision annoncée en LFI 2022). Ces écarts à la hausse résultent de la conjugaison d’un très net ralentissement des opérations de financements auprès d’entreprises affectées par les conséquences économiques de la crise sanitaire liée à la COVID-19, et de la très forte hausse des dépenses d’intervention de l’État auprès d’entreprises (en l’espèce EDF) afin de préserver l’indépendance et la souveraineté de la France notamment en matière énergétique.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Équilibre du compte et recettes Participations financières de l'État Mission 11 -->
 
 ###### Ainsi, l’écart constaté en recettes de +8 489 M€ s’explique principalement par :
 
@@ -273,7 +268,6 @@ c) Les cessions par l’État auprès d’Air France- KLM de 17 669 titres supe
 Enfin, s’agissant des divers autres abondements du CAS PFE par différents programmes du budget général, un écart global de -19 M€ a été constaté en exécution au regard de ce qui avait été prévu initialement en PLF 2022.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l'État Mission Équilibre du compte et recettes PLR 2022 -->
 
 ###### Concernant l’écart constaté en dépenses de +3 428 M€, celui-ci s’explique par l’effet conjugué de deux facteurs principaux :
 
@@ -290,7 +284,6 @@ Comme le démontrent l’ensemble de ces éléments, l’écart ainsi constaté 
 Au titre du solde comptable 2022 reporté sur 2023, soit 6 746,56 M€, 234,68 M€ représentent la part réservée au financement des opérations typées COVID/Relance (appels de fonds des fonds France Nucléaire, Avenir Automobile n° 2, Ace Aéro Partenaires) et 5 243,21 M€ correspondent au montant maximum réservé à la poursuite et à la finalisation du financement de l’OPAS d’EDF.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Équilibre du compte et recettes Participations financières de l'État Mission 13 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -331,7 +324,6 @@ A) Au titre du périmètre APE :    0 €
 - Les recettes (1,55 M€) concernent certains retours sur investissement au titre des Programmes d’Investissement d’Avenir (Action « Ville de demain » et Action « Renforcement des pôles de compétitivité »).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participations financières de l'État Mission Équilibre du compte et recettes PLR 2022 -->
 
 ###### Ligne 03 :
 
@@ -380,7 +372,6 @@ Ces opérations n’étaient pas connues lors de l’élaboration du PLF 2022.
 - 78 M€ au titre de la souscription par l’État, dans le cadre du Fonds de transition, d’une part à 180 obligations simples prenant la forme de TSDI émis par la société St Jean Industries (18 M€), d’autre part à 600 obligations simples prenant la forme de TSDI émis par la société Réside Études Investissement (60 M€), en provenance du programme 358 ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Équilibre du compte et recettes Participations financières de l'État Mission 15 -->
 
 - 35 M€ au titre du fonds commun de placement dénommé « Fonds Innovation Défense » pour reversement à Bpifrance Investissement en tant que gestionnaire dudit fonds, en provenance du programme 144 ;
 
@@ -393,7 +384,6 @@ Ces opérations n’étaient pas connues lors de l’élaboration du PLF 2022.
 Tandis que le niveau d’abondement du CAS PFE via différents programmes du budget général avait été évalué initialement à 8 753,05 M€, ce dernier s’est finalement élevé à près de 15 500 M€ en raison principalement d’abondements conséquents via le programme 367, préalablement aux opérations en capital auprès de la société EDF. A l’inverse, le ralentissement confirmé en 2022 comme en 2021, des opérations typées «  COVID », s’est traduit par un faible niveau d’abondement (soit 128 M€) via le programme 358.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Participations financières de l'État Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -426,7 +416,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Participations financières de l'État Mission 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -479,7 +468,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 731 : Opérations en capital intéressant les participations financières de l'État
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -516,7 +504,6 @@ Au-delà d’une intervention en capital, l’État a eu recours à un deuxième
 Tels que le montrent les chiffres, l’intervention de l’État via le CAS PFE souligne un fort décalage entre l’enveloppe de 20 Mds€ ouverte en LFR 2020 et les montants effectivement décaissés dans le cadre de ces opérations. Or ce décalage reflète à la fois une situation économique qui n’a finalement pas exigé que l’État intervienne en sauvetage aussi massivement qu’attendu, mais surtout l’efficacité d’autres dispositifs gouvernementaux, dont les prêts garantis par l’État (PGE).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Opérations en capital intéressant les participations financières de l'État Bilan stratégique Programme n° 731 21 -->
 
 La situation actuelle, marquée par la guerre en Ukraine qui amplifie certains risques économiques, continue de présenter de fortes incertitudes pour les entreprises du périmètre de l’APE (interruption des échanges commerciaux et des approvisionnements en provenance de la Russie ; accroissement du risque de perturbation de la chaîne d’approvisionnement en matériaux et composants ; augmentation du prix des énergies constatée depuis décembre 2021). La situation géopolitique accélère les enjeux de transition énergétique et a très vite imposé des décisions fortes au cours de l’année 2022 pour assurer l’indépendance et la souveraineté de la France, dont celle de devoir détenir la pleine maîtrise de sa production d’électricité.
 
@@ -535,7 +522,6 @@ Quel que soit ce contexte, l’État actionnaire garde à l’esprit ses objecti
 [^1]: [1] 100 % du portefeuille coté réalise un bilan carbone complet, incluant les émissions indirectes, et 41 % du portefeuille non coté ; 100 % des entreprises du portefeuille coté se sont dotées d’un objectif de réduction des GES et 57 % du portefeuille non coté. Sur le portefeuille coté, pour 64 % d’entre elles cet objectif est aligné avec l’Accord de Paris, et 27 % sont engagées dans la démarche de certification pour attester de cet alignement ; la
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Bilan stratégique PLR 2022 -->
 
 politique climatique des entreprises est présentée aux organes de gouvernance de manière annuelle pour 100 % des entreprises cotées et près de la moitié des non cotées ; les critères de rémunération des cadres dirigeants intègrent l’impact carbone pour 100 % du portefeuille coté et 76 % du non coté.
 
@@ -556,7 +542,6 @@ politique climatique des entreprises est présentée aux organes de gouvernance 
 ##### INDICATEUR 2.2 : Taux des commissions versées par l'État à ses conseils
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Opérations en capital intéressant les participations financières de l'État Objectifs et indicateurs de performance Programme n° 731 23 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -605,7 +590,6 @@ Source des données  : comptes combinés (article 142-II de la loi n° 2001-42
 Mode de calcul  : les données contribuant à la formation de l’endettement net, de l’EBITDA et des capitaux propres sont issues des entités qui entrent dans le périmètre des comptes combinés de l’APE.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -653,7 +637,6 @@ Le taux de rendement de l’actionnaire (TSR) représente l’enrichissement li�
 En 2022, la valeur du portefeuille coté de l’État (84,9 Md€ au 31 décembre 2022) a enregistré une hausse de 28,5 % (+10,6 % hors EDF), en dépit d’un contexte économique plus difficile (guerre en Ukraine, inflation et hausse des taux des banques centrales) qui a pesé sur les performances des marchés actions : CAC 40 - 9,5 % et SBF -10,3 % sur la même période.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Opérations en capital intéressant les participations financières de l'État Objectifs et indicateurs de performance Programme n° 731 25 -->
 
 Cette performance du portefeuille coté de l’État se révèle être la conjonction de plusieurs facteurs :
 
@@ -677,7 +660,6 @@ Sur les dix dernières années (de fin 2012 à fin 2022), le TSR moyen annualis�
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 2 – Assurer le succès des opérations de cessions des participations financières
 
@@ -745,7 +727,6 @@ Trois types de placements, qui présentent des degrés de complexité et de mobi
 - commissions versées lors des opérations de placement auprès des particuliers.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Opérations en capital intéressant les participations financières de l'État Objectifs et indicateurs de performance Programme n° 731 27 -->
 
 Les commissions versées dans le cadre des opérations de marché réalisées par les holdings de détention détenues à 100  % par l’État sont par principe incluses dans l’indicateur.
 
@@ -762,7 +743,6 @@ Concernant l’indicateur 2.2
 Au titre de 2020, 2021 et 2022 : aucune opération de cession n’est retenue dans le calcul de l’indicateur.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -813,7 +793,6 @@ Au titre de 2020, 2021 et 2022 : aucune opération de cession n’est retenue d
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Opérations en capital intéressant les participations financières de l'État Présentation des crédits et des dépenses fiscales Programme n° 731 29 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -850,7 +829,6 @@ Au titre de 2020, 2021 et 2022 : aucune opération de cession n’est retenue d
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p030-t222 pages=30 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -892,7 +870,6 @@ Au titre de 2020, 2021 et 2022 : aucune opération de cession n’est retenue d
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Opérations en capital intéressant les participations financières de l'État Présentation des crédits et des dépenses fiscales Programme n° 731 31 -->
 
 <!-- tableau id=p031-t164 pages=31 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -903,7 +880,6 @@ Au titre de 2020, 2021 et 2022 : aucune opération de cession n’est retenue d
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -944,7 +920,6 @@ Au titre de 2020, 2021 et 2022 : aucune opération de cession n’est retenue d
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 33 -->
 
 <!-- tableau id=p033-t164 pages=33 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -978,7 +953,6 @@ Au titre de 2020, 2021 et 2022 : aucune opération de cession n’est retenue d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1018,7 +992,6 @@ L’État peut également procéder à des opérations en capital dans deux autr
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 35 -->
 
 ###### Les opérations retracées à l’action 1 au titre de l’année 2022 intéressent les entités suivantes :
 
@@ -1055,7 +1028,6 @@ L’État a donc souscrit à cette augmentation de capital, libérée en numéra
 A l’issue de cette opération, la participation directe de l’État a été portée à 75,09 %, la participation du concert formé avec l’EPIC Bpifrance demeurant inchangée (83,88 %).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLR 2022 -->
 
 - Financement des plans de transformation dans le secteur audiovisuel : 32 M€ (exactement 32 099 036 €)
 
@@ -1090,7 +1062,6 @@ Afin de permettre le retour à la compétitivité de la Société Le Nickel SLN 
 Une dotation en fonds propres de 10 M€ au profit de l’EPIC La Monnaie de Paris est intervenue le 5 mai 2022, afin de soutenir la stratégie de diversification de l’établissement public, notamment permise par la loi du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale (Loi « 3DS ») qui a étendu le périmètre de ses missions à la valorisation du patrimoine immobilier dont il est propriétaire. Cette dotation doit ainsi permettre la mise en œuvre effective d’un projet de valorisation immobilière du site industriel de Pessac, qui vise à accueillir un campus d’entreprises sur les espaces vacants du site.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 37 -->
 
 ##### - Le Laboratoire français du fractionnement et des biotechnologies (LFB) : 100,10 M€
 
@@ -1121,7 +1092,6 @@ Dans le cadre des Programmes d’investissement d’avenir du PIA 3 et conformé
 - 100 M€ ont été versés sur l’action « Démonstrateurs et territoires d’innovation de grande ambition » - Volet « Démonstrateurs ".
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLR 2022 -->
 
 ##### - Banques multilatérales de développement (BIRD, SFI, BAfD, BOAD, SII) : 129,71 M€ (exactement 129 712 369,70 €)
 
@@ -1154,7 +1124,6 @@ La France s’est engagée à contribuer pour le capital à libérer à hauteur 
 En application de la décision du Conseil d’administration n° 013/2010/CA/BOAD du 30 juin 2010, la France s’est engagée à participer à l’augmentation de capital de la Banque ouest africaine de développement (BOAD) et a signé le 21 novembre 2011 un instrument de souscription confirmant sa participation à hauteur de 64 parts appelées à partir de 2015 et 192 parts de capital appelables.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 39 -->
 
 Les parts appelées d’un montant global de 3,2 Mds FCFA (soit 4 878 368,60 €) sont libérées sur dix ans à compter de 2015. Le montant de chaque versement s’élève à 320 000 000 FCFA, soit 487 836,86 € (1 € = 655,957 FCFA). Un huitième versement de 487 836,86 € est intervenu le 7 octobre 2022.
 
@@ -1190,7 +1159,6 @@ Il peut réaliser ce type d’opérations en tant qu’investisseur, mais, le pl
 L’ensemble des opérations retracées à l’action 3 au titre de l’année 2022 s’élèvent à 5 325 M€, 83,72 % de la dépense étant rattachée aux achats de titres de la société EDF (actions et OCEANEs) intervenus à l’occasion de l’OPAS.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLR 2022 -->
 
 ###### Concernant les entités relevant du périmètre APE : 5 214,48 M€ (exactement 5 214 136 263,97 €)
 
@@ -1231,7 +1199,6 @@ Ainsi, conformément à l’arrêté du 4 juillet 2022 décidant l’acquisition
 - l’État a acquis le 12 juillet 2022, 26 415 277 actions de la société Orano SA auprès de Natixis, en qualité de fiduciaire, au prix initial de 638 019 980,68 €. Ce prix initial pourra donner lieu, le cas échéant, à un complément de prix déterminé par voie d’expert d’un montant maximum de 33 579 998,98 €, selon les termes et conditions prévus par le contrat de cession d’actions entre l’État, la société Natixis et la société Areva SA en date du 4 juillet 2022 ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 41 -->
 
 - l’État a acquis le 13 juillet 2022, 29 074 actions de la société Orano SA auprès de la société Areva SA au prix initial de 702 237,30 €. Ce prix initial pourra donner lieu, le cas échéant, à un complément de prix déterminé par voie d’expert d’un montant maximum de 36 959,86 €, selon les termes et conditions prévus par le contrat de cession d’actions conclu entre l’État et la société Areva SA en date du 4 juillet 2022.
 
@@ -1264,7 +1231,6 @@ Par décret du 24 février 1995, la société Française Donges-Metz (SFDM), dé
 A l’échéance de l’exploitation, l’État a écarté le renouvellement d'un modèle concessif ou similaire et a décidé de céder l’oléoduc DMM. L’appel d’offre à la cession du système DMM et de sa société exploitante, la SFDM, n’ayant pas donné les résultats escomptés, l’Etat a entamé les négociations nécessaires à la mise en œuvre de l’achat de la SFDM auprès de la société Bolloré Energy pour assurer, à la fin de la convention, la continuité de l’exploitation de cette infrastructure indispensable à l’approvisionnement en carburants d’une partie du territoire.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLR 2022 -->
 
 Ainsi conformément au décret n°2021-1635 du 14 décembre 2021 décidant l’acquisition par l’État d’une participation au capital de la Société Française Donges-Metz et à l’arrêté du 5 janvier 2022 fixant le prix d’acquisition, l’État a acquis, le 20 janvier 2022 :
 
@@ -1300,7 +1266,6 @@ L’État doit se comporter comme un investisseur avisé et espérer un retour f
 Les dotations aux fonds publics de capital risque sont une illustration de ce type d’investissement de nature patrimoniale.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 43 -->
 
 <!-- tableau id=p043-t152 pages=43 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1330,7 +1295,6 @@ Le CAS PFE n’a pas fait l’objet d’abondement à partir du programme 358 pr
 ##### Pour les entités ne relevant pas du périmètre APE : 1 688 M€ (exactement 1 688 000 000 €)
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLR 2022 -->
 
 ###### Concernant les opérations financées non typées « COVID » ou « Relance » :
 
@@ -1367,7 +1331,6 @@ L’ensemble du dispositif s’inscrivant dans le cadre d’opérations patrimon
 Aux côtés du Fonds Défense, l’État a souscrit le 1er décembre 2021, à hauteur de 100 M€, à un nouveau Fonds d’Investissement professionnel complémentaire, le Fonds Innovation Défense d’une durée de quinze ans, afin d’investir en actionnaire minoritaire dans des sociétés porteuses de technologies duales (civiles mais intéressant le monde de la défense). Une première libération des fonds est intervenue à hauteur de 20 M€ le 21 décembre 2021. En 2022, deux libérations supplémentaires sont intervenues, soit 20 M€ le 1er juillet 2022, puis 15 M€ le 10 octobre 2022.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 45 -->
 
 #### ACTION
 
@@ -1407,7 +1370,6 @@ Les opérations pouvant donner lieu à de tels frais ou commissions sont :
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Opérations en capital intéressant les participations financières de l'État Programme n° 731 Justification au premier euro PLR 2022 -->
 
 Au titre de l’action 5, et sur le fondement de l’article 235 ter ZD du Code général des impôts, les dépenses exécutées en 2022, soit 7 806 261,17 €, concernent le versement par l’État de la taxe sur les transactions financières, soit 0,3 % du prix d’acquisition, au titre :
 
@@ -1427,7 +1389,6 @@ Ces opérations relèvent du périmètre APE.
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Opérations en capital intéressant les participations financières de l'État Justification au premier euro Programme n° 731 47 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1449,7 +1410,6 @@ Ces opérations relèvent du périmètre APE.
 # PROGRAMME 732 : Désendettement de l'État et d'établissements publics de l'État
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1486,7 +1446,6 @@ En 2022, la part affectée à l’apurement de la dette née de la crise sanitai
 ##### INDICATEUR 1.2 : Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Désendettement de l'État et d'établissements publics de l'État Objectifs et indicateurs de performance Programme n° 732 51 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1537,7 +1496,6 @@ Mode de calcul : l’indicateur mesure la part des recettes du compte affectée
 Bien qu’aucune recette de cession n’ait été attendue en 2022, l’État a souhaité amortir progressivement à partir de 2022 le surcroît de dette résultant de la crise sanitaire liée à la COVID -19 en dotant la Caisse de la dette publique à hauteur de 1,8 Md€ avec un abondement préalable du CAS PFE à partir du budget général (programme 369).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Objectifs et indicateurs de performance PLR 2022 -->
 
 Le ratio désendettement /réinvestissement au titre de 2022 s’élève à près de 18 %. Il résulte de la part des recettes affectée au désendettement (soit 1 885 M€) par rapport à celle affectée au réinvestissement établie à hauteur de 10 475,61 M€.
 
@@ -1546,7 +1504,6 @@ Lors de l’établissement de la cible à hauteur de 26,74 %, le niveau de réi
 Au titre de l’exécution 2022, le niveau d’investissement a atteint 10 475,61 M€ alors que le niveau de désendettement est resté inchangé, abaissant ainsi le ratio désendettement /réinvestissement à 18 %.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Désendettement de l'État et d'établissements publics de l'État Présentation des crédits et des dépenses fiscales Programme n° 732 53 -->
 
 ## Présentation des crédits
 
@@ -1579,7 +1536,6 @@ Au titre de l’exécution 2022, le niveau d’investissement a atteint 10 475,
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1620,7 +1576,6 @@ Au titre de l’exécution 2022, le niveau d’investissement a atteint 10 475,
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Désendettement de l'État et d'établissements publics de l'État Justification au premier euro Programme n° 732 55 -->
 
 ## Justification au premier euro
 
@@ -1653,7 +1608,6 @@ Au titre de l’exécution 2022, le niveau d’investissement a atteint 10 475,
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p056-t164 pages=56 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1687,7 +1641,6 @@ Au titre de l’exécution 2022, le niveau d’investissement a atteint 10 475,
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Désendettement de l'État et d'établissements publics de l'État Justification au premier euro Programme n° 732 57 -->
 
 ### Justification par action
 
@@ -1726,7 +1679,6 @@ La Caisse de la dette publique sera dotée, chaque année, d’une ressource bud
 Le programme a été doté de 165 Md€ en autorisations d’engagement, dès le PLF 2022, correspondant au montant total de remboursements en capital attendus jusqu’en 2042. Le montant de crédits de paiements est ainsi calculé chaque année en fonction d’une prévision de surplus de recettes entre l’année de référence et 2020  : ils l’ont été d’1,9 Md€ en 2022.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 Justification au premier euro PLR 2022 -->
 
 La dotation annuelle sera réactivée au niveau estimé de la croissance d’une année sur l’autre. Ainsi pour 2022, le montant de la dotation est calculé sur le montant anticipé en PLF 2022.
 

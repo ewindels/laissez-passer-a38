@@ -74,7 +74,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - C - En 2024, un tassement des transferts financiers principalement imputable à la baisse des recettes de droits de mutation à titre onéreux pour la deuxième année consécutive — p. 51
@@ -175,7 +174,6 @@ TVA des régions (ex-DGF) et des départements (fonds de sauvegarde)
 Source : Cour des comptes d’après des données communiquées par la direction du budget
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La représentation des transferts financiers de l’État aux collectivités dans les documents d’information communiqués au Parlement est désormais mieux assurée. Afin de tenir compte de la transformation de leur composition depuis les récentes réformes de la fiscalité locale, le rapport sur la situation des finances publiques locales annexé au projet de loi de finances pour 2025 présente les transferts financiers de l’État aux collectivités en intégrant les fractions de TVA qui compensent la suppression de la taxe d’habitation sur les résidences principales et de la cotisation sur la valeur ajoutée des entreprises, suivant ainsi en cela la recommandation formulée par la Cour dans sa note sur l’exécution budgétaire de l’année 2023.
 
@@ -212,7 +210,6 @@ Source : Cour des comptes
 S’agissant du programme 119, l’exécution des AE (- 687 M€) comme des CP (- 253 M€) est à la baisse. À périmètre constant, après neutralisation du remplacement de dotations budgétaires en un transfert d’accise sur les produits énergétiques, ces baisses demeurent significatives en AE (- 195 M€) et en CP (- 26 M€). La baisse de consommation d’AE en 2024 résulte principalement de la consommation intégrale des crédits d’engagement du plan « Marseille en grand » en 2023 (253 M€), tandis que celle des CP reflète la diminution des dotations classiques d’investissement (- 126 M€). Ces replis sont partiellement compensés par la hausse de la dotation de soutien aux communes pour les aménités rurales (+ 58 M€ en AE et en CP) ou par de nouveaux abondements de la dotation générale de décentralisation.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 En ce qui concerne le programme 122, les consommations d’AE (+ 134 M€) et de CP (- 30 M€) ont évolué dans des sens opposés. L’augmentation des AE tient pour partie au fonds de soutien exceptionnel destiné à accompagner financièrement les collectivités à la suite des tempêtes Ciaran et Domingos (en Bretagne et dans la Manche) et de l’occurrence d’inondations exceptionnelles dans les Hauts-de-France, dont les crédits avaient été ouverts en LFI 2024  (+ 80 M€). Si les décaissements des CP ont connu des évolutions contrastées, ils sont globalement en repli, en raison notamment de la non reconduction de la dotation exceptionnelle à la collectivité territoriale de Corse afin de contribuer au financement des délégations de service public maritime et aérien (- 40 M€) ou encore de la clôture du fonds de solidarité de l’UE pour la tempête Alex (- 36 M€).
 
@@ -295,7 +292,6 @@ En 2024, les dépenses de la mission Relations avec les collectivités territori
 Les autorisations d’engagement ont évolué de façon contrastée : elles se sont repliées sur le programme 119 (- 687 M€) et progressé sur le programme 122 (+ 133 M€). Les crédits de paiement ont globalement diminué, tant pour ceux du programme 119 (- 507 M€) que pour ceux du programme 122 (- 30 M€).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Mission Relations avec les collectivités territoriales
 
@@ -338,7 +334,6 @@ Dans la loi de finances initiale (LFI) pour 2024, les crédits de la mission Rel
 [^1]: 1 Article 160 du décret n°2012-1246 relatif à la gestion budgétaire et comptable publique (GBCP).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : construction de la LFI 2024 (CP, en M€)
 
@@ -377,7 +372,6 @@ En outre, divers transferts de compétences ont justifié un abondement de la do
 [^2]: 2 L’ensemble des communes rurales dont une partie du territoire est couverte par une aire protégée ou jouxte une aire marine protégée sont désormais éligibles à la dotation « aménités rurales ». Cette mesure, qui constitue un axe du plan « France ruralités », annoncé le 15 juin 2023, vise à reconnaître et à mieux rémunérer la contribution des territoires ruraux à la préservation des réservoirs de biodiversité, des puits de carbone et des paysages. 3 Décision prise dans le cadre du comité interministériel des villes du 27 octobre 2023. 4 Décision prise dans le cadre du comité interministériel des outre-mer du 18 juillet 2023.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Par ailleurs, les crédits de la dotation de soutien en faveur de l’attractivité de la Seine-Saint-Denis, intégralement consommés en 2023, n’ont pas été reconduits en LFI 2024 et constituent une mesure d’économie non-reconductible (- 10 M€).
 
@@ -427,7 +421,6 @@ En 2024, le montant des crédits mis en réserve s’est élevé à 342 M€ en 
 [^8]: 8 Cette disposition énumère les programmes pour lesquels les CP disponibles peuvent être reportés, au-delà de la limite globale de 3 % de l'ensemble des crédits initiaux inscrits sur les mêmes titres du programme prévue par la LOLF. Le montant global de report des crédits des programmes bénéficiant de cette dérogation, incluant le programme 122, ne peut cependant excéder 5 % des crédits de paiement ouverts en LFI 2023. 9 Montant alimenté par une erreur de double comptabilisation du reliquat de 8,5 M€.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t124 pages=20 -->
 - **Titre** : Tableau n° 3 : montants des crédits mis en réserve et utilisation (en AE et en CP, en M€)
@@ -491,7 +484,6 @@ La loi de finances de fin de gestion12 (LFFG) a annulé les crédits de la missi
 [^12]: 12 Loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2023.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t110 pages=22 -->
 - **Titre** : Tableau n° 4 :  mouvements de fin de gestion adoptés en LFFG (en M€)
@@ -547,7 +539,6 @@ Les crédits de la mission Relations avec les collectivités territoriales ont �
 [^13]: 13 Dispositions de l’ordonnance du 14 juin 2022 portant prise en charge partielle par l’État, dans les zones non interconnectées au réseau métropolitain continental, des coûts associés à la conversion des usages des réseaux de gaz de pétrole liquéfié à l’électricité ou aux énergies renouvelables. 14 Cette observation donne lieu à une recommandation réitérée chaque année par la Cour dans le cadre de la note d’exécution budgétaire portant sur la mission Administration générale et territoriale de l'État.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t179 pages=24 -->
 - **Titre** : Tableau n° 5 : consommation des crédits de la mission Relations avec les collectivités territoriales (en M€)
@@ -595,7 +586,6 @@ La sous-consommation des CP sur le programme 122 (160 M€) concerne majoritaire
 L’exécution des crédits de la mission Relations avec les collectivités territoriales se caractérise par une diminution de la consommation des AE et CP, qui baissent respectivement de 554 M€, soit - 12,3 % et de 537 M€, soit - 12,1 % par rapport à 2023.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : exécution 2020-2024 (en Md€)
 
@@ -640,7 +630,6 @@ Sur le programme 119, l’année 2024 confirme la stabilisation du niveau des re
 Le niveau des restes à payer du programme 122, qui représente 5 % du stock total à l’échelle de la mission, est lui en nette progression sous l’effet du rythme progressif d’exécution des crédits alloués au titre des dispositifs de soutien aux collectivités éprouvées par des aléas climatiques ou d’autres phénomènes exceptionnels.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### B - Des reports de crédits de 2024 sur 2025 en net retrait
 
@@ -695,7 +684,6 @@ Par ailleurs, le nombre de projets susceptibles d’avoir fait l’objet d’un 
 [^18]: 18 Il ressort de l’instruction relative aux règles d’emploi des dotations de soutien à l’investissement des collectivités territoriales en 2024 du 23 février 2024 que la transition écologique figure parmi les priorités communes d’affectation à la DETR, la DSIL la DSID et la DPV, au même titre que l’accessibilité des bâtiments publics, les jeux Olympiques et Paralympiques de 2024, la rénovation et la mise en sécurité du patrimoine cultuel et le renforcement de la sécurité et de la résilience des systèmes d’information. 19 Note Analyses thématiques de l'utilisation de la DSIL et de la DETR en 2022, ministères de la transition écologique, des collectivités locales et de l’intérieur. 20 Note Les dotations de soutien à l’investissement des collectivités territoriales en 2023, ministères de la transition écologique et de cohésion des territoires, de l’intérieur et des outre-mer. 21 Articles L. 2334-36 (DETR) et L. 2334-42 (DSIL) du CGCT. 22 Lutte contre le changement climatique (i), adaptation au changement climatique et prévention des risques naturels (ii), gestion de la ressource en eau (iii), économie circulaire, déchets ; prévention des risques technologiques (iv), lutte contre les pollutions (v), biodiversité et protection des espaces naturels, agricoles et sylvicoles (vi). 23 Aux termes de l’article R. 2334-38 du CGCT, la DPV peut également financer des dépenses de fonctionnement correspondant aux objectifs fixés dans le contrat de ville.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 En définitive, la part des projets favorables à l’environnement financés par les dotations de soutien à l’investissement local demeure significativement supérieure aux cibles fixées, y compris pour la DETR et la DSID qui ont été récemment intégrées à cette démarche d’évaluation. Dès lors, ces cibles apparaissent prudentes et pourraient être revues à la hausse pour accompagner la montée en charge du soutien de l’État aux dépenses d’investissement des collectivités territoriales et de leurs groupements qui concourent à la transition écologique.
 
@@ -741,7 +729,6 @@ En CP, le recul des dépenses discrétionnaires par rapport à 2023 est la cons�
 Par ailleurs, la consommation des CP alloués au plan « Marseille en Grand » progresse pour atteindre 37 M€ (+ 6,5 M€), tandis que la dotation titres sécurisés et la dotation « aménités rurales », gérées en AE=CP, augmentent (+ 14 M€ et + 58 M€) pour s’élever, pour chacune d’elle, à 100 M€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### B - L’extinction progressive des mesures de soutien, de relance et de résilience
 
@@ -822,7 +809,6 @@ Les restes à payer résultent de la nature même de ces dotations, caractéris�
 [^26]: 26 Bien que la DPV finance des dépenses de fonctionnement et d’investissement, elle figure dans le budget opérationnel de programme « soutien à l’investissement ».
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Le rythme de décaissement est encadré par des délais réglementaires28. Les collectivités et leurs groupements bénéficiaires d’une dotation de soutien à l’investissement disposent d’un délai de deux ans, à compter de la notification de la subvention, pour informer le préfet du commencement d'exécution de l'opération subventionnée. Ce délai peut être allongé d’une année. Les mêmes bénéficiaires doivent ensuite déclarer l’achèvement d’une telle opération dans un délai de quatre ans, prorogeable de deux ans.
 
@@ -863,7 +849,6 @@ En premier lieu, la DGCL procède à une analyse des projets soutenus à partir 
 [^29]: 29 De tels engagements ne constituent pas pour autant des engagements au sens de l’article 30 du décret GBCP et ne valent pas notification de subvention au titre des années N+1 et N+2. 30 Cette règle est rappelée au V.3 de l’instruction relative aux règles d'emploi des dotations de soutien à l'investissement des collectivités territoriales du 23 février 2024 et figure aux articles L. 2334-36, L. 2334-40, L. 2334-42 et L. 3334-10 du CGCT.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En second lieu, la performance des dotations d’investissement est mesurée par les indicateurs de performance figurant dans les projets annuels de performance (PAP) et les rapports annuels de performance (RAP) du programme. Le PAP du programme 119 identifie un unique objectif, consistant à « promouvoir les projets de développement local, en assurant un équilibre entre maximisation de l’effet de levier et concentration des fonds sur des projets structurants pour les collectivités ».
 
@@ -908,7 +893,6 @@ Ces crédits ne sont pas régis par les dispositions du CGCT applicables aux dot
 [^31]: 31 Il ressort pourtant de l’instruction relative aux règles d'emploi des dotations de soutien à l'investissement des collectivités territoriales en 2024 du 23 février 2024 (V.5) que le Gouvernement entend favoriser de tels financements croisés à travers, notamment, la facilitation des démarches des porteurs de projet. Un dossier déposé au titre du « fonds vert » pourra ainsi être transmis aux services en charge de la DETR, de la DSIL, de la DSID ou de la DPV et examiné pour un financement à leur titre sans qu’un nouveau dossier doive être déposé. 32 L’instruction précitée rappelle que, sous certaines conditions - notamment le fait de ne pas dépasser le plafond de 80 % de dépenses subventionnées -, les dotations peuvent être cumulées lorsque cela est nécessaire à l’aboutissement d’un projet. Le cumul DETR-DSIL est, par ailleurs, favorisé par la mise en œuvre d’un formulaire commun (formulaire « démarches simplifiées »). 33 Les indicateurs aujourd’hui mobilisés ne prennent pas en considération le risque de surfinancement (« effet d’aubaine ») pour une collectivité en bonne santé financière ou l’éventualité qu’un porteur de projet à la situation budgétaire dégradée renonce à un investissement, même en présence d’un taux de subvention « optimisé » à 50 %. 34 Une collectivité pourrait, par exemple, choisir de soumettre des projets compatibles avec les objectifs de transition écologique pour réduire son autofinancement en ce domaine, les ressources ainsi dégagées pouvant alors être réallouées à d'autres investissements qui ne seraient pas subventionnés, sans que le niveau total des investissements « verts » ne soit augmenté. 35 Il est ici question d’évaluation socio-économique dans le sens développé notamment dans le « Guide de l’évaluation socioéconomique des investissements publics » publié par France Stratégie, qui retient un périmètre d’effets plus large que la seule évaluation financière ou environnementale. 36 Décret n° 2022-60 du 25 janvier 2022 décidant la création de la société publique locale d'aménagement d'intérêt national « Société publique des écoles marseillaises » et la souscription par l'État au capital de cette société en cours de constitution.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 En 2022, seule une avance de 1 M€ en AE et de 0,8 M€ en CP a été consommée, afin de permettre le démarrage des activités de la SPLA-IN. Les 253 M€ d’AE et 5,2 M€ de CP restants ont été reportés sur 2023.
 
@@ -955,7 +939,6 @@ En LFI 2022, deux nouvelles dotations ont été créées. L’incidence de la r�
 [^38]: 38 Des CP ont été consommés à hauteur de 4,7 M€ en 2024, issus de crédits 2023 ayant été reportés car certains arrêtés de versements n’avaient pas pu être exécutés localement avant la fin de gestion. 39 Compensation des contributions fiscalisées des syndicats intercommunaux, compensation de la taxe annuelle spéciale annuelle au profit de la région Ile-de-France et compensation de la taxe GEMAPI pour les communes et les EPCI. 40 Institué par l’article 42 de la loi de finances pour 2014, le DCP visait à diminuer le reste à charge des départements dans le financement des allocations individuelles de solidarité et consistait à leur affecter le produit des frais de gestion de la TFPB. La réduction de moitié des bases des locaux industriels assujettis à la fiscalité locale par la LFI 2021 a mécaniquement érodé ce concours financier. 41 Article 195 de la LFI 2023.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 En LFR1 202242, des crédits ont été ouverts à la suite d’une décision du Conseil constitutionnel43 ayant jugé contraire à la Constitution l’absence de prise en compte du taux syndical de la contribution fiscalisée d’une commune membre d’un syndicat dans le mécanisme correcteur de compensation de la suppression de la taxe d’habitation. Ainsi, une dotation exceptionnelle de 97 M€ a été mise en place pour compenser la perte de recettes liée à la réforme de la taxe d’habitation, pour les communes membres en 2017 d’un syndicat à contributions fiscalisées. En outre, a été créée une dotation pérenne de compensation de la taxe d’habitation, d’un montant de 10 M€ en 2022, en faveur des établissements publics de coopération intercommunale à fiscalité propre ou des communes ayant institué la taxe pour la gestion des milieux aquatiques et la prévention des inondations (Gemapi).
 
@@ -1007,7 +990,6 @@ Les dépenses d’investissement, qui représentent une part mineure du programm
 [^46]: 46 DGF des provinces de Nouvelle-Calédonie (83 M€) et dotation globale de compensation des compétences transférées (60 M€). Par ailleurs, l’organisation des élections et des consultations est financée par la mission Administration générale et territoriale de l’État et les contrats de développement par la mission Outre-mer.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### B - Les conséquences des tempêtes Alex et Ciaran et des inondations dans le nord de la France
 
@@ -1069,7 +1051,6 @@ Si les dépenses du programme 122 « Administration des relations avec les colle
 [^47]: 47 Arrêté du 9 juillet 2024 portant ouverture de crédits de fonds de concours.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Comme la Cour le recommande depuis 2015, il conviendrait de parachever les transferts des crédits de fonctionnement de la DGCL, y compris ceux du Comité des finances locales (CFL) et de l’Observatoire des finances et de la gestion locale (OFGL), vers le programme 216 – Conduite et pilotage des politiques de l’intérieur. En effet, les moyens accordés à ces deux instances sont financés par des crédits issus des programmes 122 et 216, relevant de deux missions distinctes. Par ailleurs, en 2023, l’OFGL est financé selon deux modalités différentes : par des crédits budgétaires ainsi que par des préciputs sur le PSR « dotation globale de fonctionnement » via la procédure d’attribution de produits (cf. chapitre I – II – D). Le fait que les dépenses de fonctionnement d’instances dans lesquelles sont représentés des élus locaux relèvent des attributions de la DGCL ne fait pas obstacle à ce que leur financement soit assuré par un seul et même programme budgétaire. Afin d’en assurer une meilleure traçabilité, il conviendrait que les dépenses relatives au CFL et à l’OFGL soient exclusivement financées sur des crédits budgétaires et portées sur le programme 216.
 
@@ -1134,7 +1115,6 @@ Les transferts aux collectivités relèvent à la fois de prélèvements sur rec
 Ils se composent de quatre grands ensembles :
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 - les concours financiers : ils comprennent les PSR, les crédits de la mission budgétaire
 
@@ -1189,7 +1169,6 @@ Le rapport sur la situation des finances publiques locales, annexé au PLF 2025,
 Source : Cour des comptes d’après des données communiquées par la direction du budget et la direction générale des finances publiques
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### B - Des réformes de la fiscalité locale52 qui conduisent à placer la TVA devant les PSR parmi les transferts de l’État
 
@@ -1246,7 +1225,6 @@ Entre 2018 et 2024, les transferts financiers de l’État aux collectivités te
 [^54]: 54 En 2021 et 2022, il était affecté aux communes et EPCI à hauteur de 53 % et aux départements pour 47 %.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Elle doit être mise en regard de la baisse de la fiscalité locale sur la même période. En effet, la suppression de la THRP et de la CVAE a occasionné une diminution des ressources des collectivités d’environ 40 Md€.
 
@@ -1365,7 +1343,6 @@ Sous l’effet de ces évolutions différenciées, la part des PSR dans le total
 [^55]: 55 Précisément, 995 M€ au titre de la THRS et 59 M€ au titre de la THLV. Voir Cour des comptes, rapport public thématique « Gérer mes biens immobiliers », janvier 2025. 56 En dehors des dégrèvements de la majoration de la THRS résultant de l’application du II de l’article 1407 ter du code général des impôts.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : part des PSR dans les transferts de l’État aux collectivités territoriales entre 2018 et 2024 (CP, en Md€ et en %)
 
@@ -1477,7 +1454,6 @@ Remboursements et dégrèvements ;
 [^57]: 57 Les régions ont la faculté de moduler l’une des fractions (fraction « Grenelle »).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 - les produits des amendes de police de la circulation et des radars sont retracés dans le programme 754 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières du compte d’affectation spéciale Contrôle de la circulation et du stationnement routiers ;
 
@@ -1528,7 +1504,6 @@ Cette intégration permettrait de procurer à ces transferts financiers de l’�
 [^61]: 61 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance. La Documentation française, novembre 2020, 159 p., disponible sur www.ccomptes.fr. 62 La mission serait ainsi composée de programmes correspondant aux différentes natures de transferts financiers de l’État aux collectivités. 63 Ce document budgétaire a été annexé pour la première fois au projet de loi de finances pour 2023 en remplacement du « jaune budgétaire », intitulé « Transferts de l’État aux collectivités territoriales ». Toutefois, ces deux documents n’ont pas la même portée. Si le « jaune budgétaire » constituait une annexe d’information générale, le rapport sur la situation des finances publiques locales, joint au projet de loi de finances, peut faire l’objet d’un débat au Parlement.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Elle nécessite des évolutions informatiques importantes afin d’assurer la gestion de nouvelles affectations de ressources fiscales aux collectivités. Des évolutions de cette nature ne seraient cependant pas nouvelles. En effet, depuis 2021, elles ont été effectuées pour faire transiter la plupart des fractions de TVA par le compte de concours financiers de l’État aux collectivités territoriales.
 
@@ -1565,7 +1540,6 @@ La Cour formule les recommandations suivantes :
 ## Annexes
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1596,7 +1570,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t086 pages=64 -->
 |  |  |  |  |  |

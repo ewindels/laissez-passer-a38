@@ -30,7 +30,6 @@ errata: []
 # 2020
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Avant-propos
 
@@ -39,7 +38,6 @@ En application des dispositions des articles L. 143-1 et L. 143-4 du code des ju
 La divulgation prématurée, par quelque personne que ce soit, des présentes observations provisoires, qui conservent un caractère confidentiel jusqu’à l’achèvement de la procédure contradictoire, porterait atteinte à la bonne information des citoyens par la Cour. Elle exposerait en outre à des suites judiciaires l’auteur de toute divulgation dont la teneur mettrait en cause des personnes morales ou physiques ou porterait atteinte à un secret protégé par la loi.
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 3 -->
 
 # Mission Conseil et contrôle de l’État
 
@@ -54,7 +52,6 @@ Programme 165 Conseil d’État et autres juridictions administratives
 #### Graphique n° 1 : Mission Conseil et contrôle de l’État - exécution 2020 (CP, en M€)
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 5 -->
 
 # Synthèse
 
@@ -71,14 +68,12 @@ La programmation des autres programmes de la mission est globalement stable par 
 [^1]: 1 Décret n° 2017-934 du 10 mai 2017 relatif au régime administratif et financier du Conseil économique, social et environnemental.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 L’exécution budgétaire a été marquée par la crise sanitaire même si le résultat est davantage celui d’une moindre exécution des crédits, les dépenses exceptionnelles liées à cette crise (équipements informatiques, équipement sanitaire) étant largement compensées par les économies de constatation qu’elle a engendrées (frais de justice, frais de déplacements, décalage des opérations de travaux). En HT2, sur l’ensemble de la mission, les dépenses supplémentaires sont évaluées par les responsables de programme à 2,37 M€ tandis que les économies de constatation s’élèvent à 8,95 M€. L’impact de la crise sur les dépenses de personnel est plus délicat à chiffrer mais du fait de celle-ci, les recrutements ont été décalés et la vacance des postes a pu diminuer l’exécution des crédits.
 
 La soutenabilité budgétaire des perspectives pluriannuelles de la mission est établie et les prévisions budgétaires apparaissent adaptées, sans sous-budgétisation lors de la programmation initiale.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 7 -->
 
 <!-- tableau id=p007-t210 pages=7 -->
 - **Titre** : Sommaire
@@ -91,7 +86,6 @@ La soutenabilité budgétaire des perspectives pluriannuelles de la mission est 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 9 -->
 
 # Introduction
 
@@ -108,7 +102,6 @@ Le programme 340 – Haut conseil des finances publiques (HCFP), également plac
 Les crédits exécutés de la mission s’établissent à 720,1 M€ en AE et à 690,5 M€ en CP. Cette exécution a été marquée par la crise sanitaire même si le résultat est davantage celui d’une moindre exécution des crédits, les dépenses exceptionnelles liées à cette crise étant largement compensées par les économies de constatation qu’elle a permises. En HT2, sur l’ensemble de la mission, les dépenses supplémentaires sont évaluées par les responsables de programme à 2,37 M€ tandis que les économies de constatation s’élèvent à 8,95 M€, soit une économie nette de 6,58 M€.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -127,7 +120,6 @@ Pour le programme 164 – Cour des comptes et autres juridictions financières, 
 [^2]: 2 Loi organique n°2021-27 du 15 janvier 2021 relative au Conseil économique social et environnemental
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 11 -->
 
 Pour le programme 340 - HCFP, en LFI, la masse salariale représente 96 % et les crédits de fonctionnement 4 % des CP du programme.
 
@@ -144,7 +136,6 @@ Le choix d’une juridiction administrative spécialisée est lié au risque d�
 Dans ses perspectives d’évolution en 2020, la présidente de la commission envisageait une réorganisation de celle-ci, demandait de renforcer les effectifs pour faire face au stock qui continue à augmenter à effectifs constants. Elle reposait également la question du rattachement de la juridiction auprès du Conseil d’État plutôt qu’auprès du ministère de l’intérieur, maintenant que la phase de création et de lancement était terminée.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La Cour avait formulé au titre de l’exercice 2019, pour la mission Administration générale et territoriale de l’État, une recommandation visant à rattacher la CCSP et les dépenses qui s’y rapportent au programme 165 – Conseil d’État et autres juridictions administratives de la mission Conseil et contrôle de l’État. Dans sa réponse, le Conseil d’État a fait valoir d’une part que les juridictions administratives spécialisées gagnaient à être rattachées au programme portant la politique publique à laquelle elles se rapportent et d’autre part, que la mise en œuvre de cette recommandation se heurtait à des difficultés pratiques accrues par la récente décision du Conseil constitutionnel3 jugeant contraire à la Constitution l’obligation de paiement préalable à la contestation des forfaits post-stationnement.
 
@@ -159,7 +150,6 @@ Pour le programme 165 – Conseil d’État et autres juridictions administrativ
 [^3]: 3 Décision n°2020-855 QPC du 9 septembre 2020.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 13 -->
 
 Les mesures nouvelles décidées en PLF 2020 pour le programme sont de 24 M€ en AE et 15,5 M€ en CP. Les nouvelles dépenses HT2 ont été essentiellement destinées au renforcement de la CNDA. En T2, les mesures nouvelles concernent la création de 93 emplois dont 59 pour la CNDA. Le plafond d’emploi du programme prévu en LFI passe de 4 125 à 4 224 entre 2019 et 2020. Ainsi le budget en LFI s’élevait à 439,67 M€ de CP en 2020 contre 420,2 M€ de CP en 2019 (soit une hausse de 5%) et 406,2 M€ en 2018. Pour le programme 126 - CESE, la programmation budgétaire s’est pleinement inscrite dans la continuité des années précédentes. En 2019, le CESE avait bénéficié en LFR d’une mesure nouvelle de 4,2 M€ pour l’organisation de la convention citoyenne pour le climat. Une enveloppe identique devant servir à l’organisation d’une seconde convention a été allouée au programme pour l’année 2020 dès la LFI.
 
@@ -174,7 +164,6 @@ Hors titre 2, la programmation des crédits s’effectue à l’identique en val
 Dans ce cadre, la LFI prévoyait 220,4 M€ de CP en 2020 contre 219,9 M€ en 2019 et 217,67 M€ en 2018. Pour le programme 340 - HCFP, concernant le titre 2 (2,5 ETPT), la dépense prévisionnelle a été évaluée à partir des coûts constatés l’année précédente et une évolution tendancielle. Les crédits HT2 sont stables par rapport à l’année 2019. La prévision en LFI 2020 était de 479 812 € en AE et CP contre 428 302 € en 2019 et 467 481 € en 2018.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 En conclusion, la programmation des crédits de la mission n’appelle pas de remarques particulières. Elle correspond à l’état des prévisions qui pouvaient être faites avant le début de la crise sanitaire.
 
@@ -209,7 +198,6 @@ Le CBCM des services du Premier ministre a d’ailleurs donné un avis favorable
 [^4]: 4 Pour le programme 165, un avis favorable à la programmation HT2 est donné mais celle-ci devait être complétée de certains projets adossés aux crédits de reports et d’autres ouvertures de crédits à venir. Pour les programmes 164 et 340, la CBCM a émis un avis favorable assorti d’une réserve sur la soutenabilité budgétaire de la masse salariale pour le programme 164. 5 Le CBCM n’est pas compétent pour contrôler le programme 126.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 15 -->
 
 #### Graphique n° 2 : De la LFI à l’exécution (CP, en M €)
 
@@ -224,7 +212,6 @@ Pour le programme 165 – Conseil d’État et juridictions administratives, les
 Le programme a également bénéficié d’attributions de produits à hauteur de 126 221 € en AE et CP, en recul par rapport à 2019 (243 508 € en AE et CP) principalement en provenance de cessions de biens mobiliers, de rémunérations pour services rendus par le conseil d’État ou les autres juridictions administratives et de valorisation du patrimoine immatériel.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Pour le programme 126 - CESE, les mouvements de crédits sont le résultat d’attributions de produits, correspondant aux montants perçus par le CESE au titre de la valorisation du palais d’Iéna, du remboursement des frais techniques liés à ces manifestations ou de recettes de mécénat. Leur montant s’est établi à 2,18 M€ en 2020 contre 2,4 M€ en 2019 et 2,6 M€ en 2018. Bien que l’objectif de ces recettes soit de financer les investissements du CESE, ces attributions de produits servent aujourd’hui essentiellement à financer les dépenses de fonctionnement.
 
@@ -245,7 +232,6 @@ S’agissant du programme 164 – Cour des comptes et autres juridictions financ
 [^6]: 6 Cette position se fonde sur les déclarations de Lima (1977) et de Mexico (2007) de l’INTOSAI et la résolution de l’assemblée générale des Nations Unies A/66/209 du 22 décembre 2011 relative à la promotion d’une administration publique efficace, transparente et sujette à la reddition des comptes en renforçant les institutions supérieures de contrôle. Le principe de l’indépendance des ISC implique notamment qu’elles disposent des ressources humaines et financières nécessaires à l’exercice de leurs missions, sans que l’accès à ces ressources puisse être contrôlé ou encadré par le pouvoir exécutif.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 17 -->
 
 Pour le programme 126 - CESE, une réserve de précaution a été constituée à hauteur de 0,59 M€ en AE et CP. Ces crédits ont été annulés en LFR n°2020 – 1473 du 30 novembre 2020.
 
@@ -270,7 +256,6 @@ Source : Conseil d’État
 Le programme 165 – Conseil d’État et juridictions administratives ne met pas en œuvre de réserve interne. Dans le cadre du programme 164 – Cour des comptes et juridictions financières, une réserve interne est mise en œuvre à l’initiative du responsable de programme. Il s’agit de 0,5 M€ en titre 2, qui sont intégrés à la construction de la trajectoire budgétaire de l’année, afin de couvrir les éventuels retours inopinés de personnels affectés en dehors des juridictions financières. Ce volume représente 0,3 % des crédits de titre 2.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### 1.2.3 L’exécution des crédits de la mission
 
@@ -281,7 +266,6 @@ L’exercice 2020 ne fait pas ressortir de dérives des dépenses par rapport au
 Source : Cour des comptes
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 19 -->
 
 #### Graphique n° 5 : LFI et exécution (CP, en M€)
 
@@ -300,7 +284,6 @@ En outre, la Cour nationale du droit d’asile (CNDA), rattachée au Conseil d�
 Par ailleurs, en 2020, les référés jugés en premier ressort par le Conseil d’État ont été 6 fois plus nombreux qu’en 2019. Au sein des 1 208 référés jugés en premier ressort par le Conseil d’État, 840, soit 70%, portaient sur des mesures en lien avec l’épidémie de COVID-19
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 En 2020, les tribunaux administratifs et les cours administratives d'appel ont examiné 669 questions prioritaires de constitutionnalité (QPC). Les deux niveaux de juridiction ont transmis 34 QPC au Conseil d’État, soit un taux de transmission de 5%. Le Conseil d’État en a examiné 159 et en a transmis 44 au Conseil constitutionnel, soit un taux de transmission de 28%.
 
@@ -313,7 +296,6 @@ Les impacts budgétaires de la crise apparaissent faibles au regard des crédits
 Au sein des crédits Hors titre 2 du budget du programme 165 – Conseil d’État et autres juridictions administratives, la diminution d’activité a notamment eu pour conséquence une moindre dépense de frais de justice. D’autres économies ont également été observées sur les travaux, les frais de déplacement et les formations. Ces économies ont permis en contrepartie de financer les dépenses informatiques non prévues mais rendues indispensables pour adapter l’activité au télétravail. Ces surcoûts ont été essentiellement destinés à l’acquisition d’ordinateurs portables, à l’adaptation des infrastructures réseaux et des dispositifs de sécurité.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 21 -->
 
 <!-- tableau id=p021-t189 pages=21 -->
 - **Titre** : Tableau n° 2 : Impacts budgétaires de la crise sanitaire pour le programme 165 – Conseil d’État et juridictions administratives
@@ -332,7 +314,6 @@ Concernant les crédits du titre 2 du budget du programme 165 – Conseil d’É
 La crise sanitaire a eu des conséquences importantes sur les conditions de réalisation des travaux des juridictions financières. En effet, bien qu’organisées pour poursuivre normalement leurs activités, les juridictions financières ont dû prendre en compte les conséquences du confinement et de la sollicitation des administrations et organismes contrôlés sur d'autres tâches prioritaires, qui ont pesé sur l’instruction des rapports et la contradiction, en la privant de certains de ses interlocuteurs clefs. Certains contrôles des comptes et de la gestion ont été ralentis, voire suspendus, notamment dans le domaine sanitaire et social. Cet état de fait a été encadré et régulé par l’ordonnance n° 2020-306 du 25 mars 2020 relative à la prorogation des délais échus pendant la période d'urgence sanitaire et à l'adaptation des procédures pendant cette même période. Les demandes de délais supplémentaires adressées aux juridictions financières ont ainsi été accordées et se sont traduites logiquement par un allongement des délais de jugement et d’examen des comptes et de la gestion.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t187 pages=22 -->
 - **Titre** : Tableau n° 3 : Impacts budgétaires de la crise sanitaire pour le programme 164 – Cour des comptes et autres juridictions financières
@@ -353,7 +334,6 @@ Le HCFP a rendu huit avis en 2020 soit le double du nombre d’avis rendu en 201
 En effet le HCFP dispose d’un temps très court (une semaine, souvent moins) entre la saisine du gouvernement et la remise de ses avis. En 2020, ces délais ont pu notamment pour les premiers projets de LFR se limiter à 24h.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 23 -->
 
 Compte tenu du dimensionnement du programme et de ses caractéristiques (0,43 M€ de crédits de rémunération et 0,05M€ de crédits de fonctionnement), la mesure des effets de la crise est peu pertinente. L’exécution est en deçà des crédits disponibles puisqu’elle s’établit en CP à 0,37 M€ pour le T2 et 0,01 M€ pour le HT2.
 
@@ -374,7 +354,6 @@ Par ailleurs, le CESE a maintenu sa production globale d’avis et d’études e
 Enfin, une autre priorité du Conseil a été de maintenir le plus possible le niveau de ses recettes issues des activités de valorisation du Palais d’Iéna, en dépit de la situation sanitaire traversée.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t187 pages=24 -->
 - **Titre** : Tableau n° 4 : Impacts budgétaires de la crise sanitaire pour le programme 126 - CESE
@@ -395,7 +374,6 @@ En contrepartie, certaines dépenses ont été fortement atténuées du fait des
 Enfin, des annulations de crédits à hauteur de 2,5 M€ ont été décidées à l’occasion de la LFR correspondant à l’hypothèse d’une seconde convention citoyenne qui n’a finalement pas été organisée.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 25 -->
 
 ## 1.3 Analyse de l’évolution de la dépense et de ses composantes
 
@@ -430,7 +408,6 @@ Pour le programme 164 – Cour des comptes et autres juridictions financières, 
 Pour le programme 340 - HCFP, le plafond d’emplois était maintenu à 3 ETPT en 2020. Sa consommation est de 2,5 ETPT.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Le plafond d’emplois du programme 165 – Conseil d’État et autres juridictions administratives continue d’augmenter, passant de 4 125 à 4 224 ETPT. Cet accroissement s’explique par une autorisation du schéma d’emplois 2020 de 93 ETP en LFI. S’y ajoutent 56 reports. Les créations de postes ont essentiellement été destinées à la CNDA, pour faire face à l’accroissement de son activité et réduire les délais de jugement. Toutefois, en raison de la crise sanitaire, le programme n’a pas pu réaliser l’ensemble de l’autorisation et le schéma s’établit, à 104 ETP au 31 décembre 2020. À cette raison conjoncturelle s’ajoutent des raisons plus structurelles et qui tiennent à la volatilité des populations telles que les membres du Conseil d’État et les magistrats et à la difficulté d’anticiper les départs à la retraite. Ceux-ci ont été trois fois supérieurs aux départs attendus en LFI (90 sorties pour retraite contre 29 en LFI).
 
@@ -458,7 +435,6 @@ Les dépenses de personnel s’élèvent à 582,8 M€ en 2020, soit 84 % des cr
 Pour le programme 165 - Conseil d’État et autres juridictions administratives, les crédits ouverts en LFI étaient de 361,4 M€ pour une consommation de 353,38 M€. Les mesures catégorielles (1,65 M€) correspondent à l’application du protocole « Parcours professionnels, carrière et rémunérations » (PPCR), pour 0,16 M€, la revalorisation indemnitaire des magistrats pour 1,19 M€. Le schéma d’emploi contribue également à la hausse à hauteur de 1,23 M€ tandis que le GVT solde s’établit à + 1,16 M€.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 27 -->
 
 Pour le programme 126 - CESE, les crédits ouverts en LFI étaient de 36,23 M€.et la consommation constatée dans chorus en décembre 2020 s’établit à 36,18 M€. La masse salariale du programme est de 13,06 M€ hors CAS pensions. Le T2 regroupe également l’indemnisation des membres et des personnalités associées ainsi que les montants versés à la caisse des retraites.
 
@@ -483,7 +459,6 @@ Pour le programme 340 - HCFP, les crédits initiaux étaient de 0,48 M€ pour u
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 En 2020, les crédits de fonctionnement s’élèvent à 96,42 M€ soit 15% des crédits de la mission et représentent une exécution des crédits programmés supérieure à 99%, cette exécution s’explique également par les crédits disponibles dans le cadre de reports, fonds de concours ou attributions de produit.
 
@@ -498,7 +473,6 @@ La recherche systématique d’économies, obtenues notamment grâce à la rené
 La mise en exploitation de l’application Télérecours dans les Cours administratives d’appel et les tribunaux administratif qui permet de gérer la communication dématérialisée des requêtes, des mémoires et des actes de procédure entre les juridictions administratives et les parties, a permis de réaliser des économies de frais de justice. Il a été constaté, entre 2014 et 2019, une baisse de 2,8 M€ des frais d’affranchissement (-44 %), alors que le nombre d’affaires réglées augmente (+19% dans les TA ; +15% dans les CAA). Les économies attendues par la mise en œuvre de « Télérecours citoyens » sont de l’ordre de 0,35 M€ à horizon 2022.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 29 -->
 
 Pour le programme 126 - CESE, les dépenses de fonctionnement sont stables entre 2019 et 2020. Elles s’appuient, outre les crédits de lois de finances, sur les recettes de valorisation faute d’un rebasage des crédits de fonctionnement qui devait pourtant avoir lieu cette année.
 
@@ -515,7 +489,6 @@ Les attributions de produits servent aujourd’hui essentiellement à financer l
 Pour le programme 164 – Cour des comptes et autres juridictions financières, les dépenses de fonctionnement sont stables. Les gains engendrés par la politique achat sont réinvestis dans le développement des infrastructures informatiques ou dans la formation nécessaire au maintien des compétences des équipes de contrôle. Au cours de la gestion 2020, une partie des économies induites par la crise sanitaire a notamment été réinvestie pour financer les prestations d’accompagnement dans le cadre du projet stratégique JF2025 qui vise à réformer les méthodes et l’organisation du travail de la Cour.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Pour le programme 340 - HCFP, la mutualisation de la fonction support du Haut conseil des finances publiques avec celle de la Cour des comptes s’inscrit dans le cadre de la réduction des coûts de fonctionnement. La consommation des crédits de fonctionnement en 2020 reste faible avec 10 514 €.
 
@@ -547,7 +520,6 @@ Les investissements immobiliers pour les deux tiers de l’enveloppe : l’anné
 Les investissements informatiques avec le projet le plus important de déploiement de portails applicatifs dans le domaine du contentieux administratif et les achats de véhicules pour le tiers restant.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 31 -->
 
 L’année 2020 a été caractérisée par le décalage d’opérations de travaux dont le financement sur la gestion 2021 est désormais impératif. En effet, l’écart entre les autorisations d’engagement programmées et réalisées, déjà important les années précédentes et relevées par le CBCM dans ses avis au programme, n’a pu que s’accroître du fait de la crise. Outre les décalages de l’opération relative à la CNDA et au TA de Montreuil citée ci-dessus, il s’agit notamment de la construction de la nouvelle cour administrative d’appel de Toulouse (2,8 M€), de la rénovation du TA de Paris (phase 3 - 1 M€), du relogement du TA de Guadeloupe (0,4 M€) et des opérations portant sur les bâtiments d’autres juridictions (2 M€), notamment le palais des juridictions administratives de Lyon, le TA de Montpellier, l’extension du TA de Dijon. La direction du budget mène actuellement un travail technique en collaboration avec le responsable de programme pour améliorer la visibilité des dépenses et de l’avancement du schéma pluriannuel stratégique immobilier du programme.
 
@@ -558,7 +530,6 @@ Le programme 126 - CESE n'a pas enregistré d’investissement en 2020 selon le 
 Pour le programme 164 – Cour des comptes et autres juridictions financières, les dépenses réalisées sur le titre 5 sont de 0,64 M€ en AE et 1,56 M€ en CP en diminution par rapport à 2019 pour les AE et en progression pour les CP. Plus de 90% de ces dépenses concernent la réalisation et l’achèvement de travaux immobiliers.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 # 2 SOUTENABILITÉ ET PERFORMANCE DE LA GESTION
 
@@ -605,7 +576,6 @@ Source : Cour des Comptes
 Il n’y a pas eu de sous-budgétisation.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 33 -->
 
 ### 2.1.2 La soutenabilité à court et moyen terme
 
@@ -624,7 +594,6 @@ Pour ce qui est de la soutenabilité des investissements, sur le programme, le m
 [^7]: 7 La répartition pour les opérations de plus de 0,5 M€ est la suivante : le relogement de la CNDA et du tribunal de Montreuil pour 58,8 M€, la restructuration des installations techniques et des espaces du bâtiment principal du tribunal administratif (TA) Nice pour 0,5 M€, la surélévation de la salle d'audience, la rénovation des ascenseurs et l’accessibilité du TA Paris pour 5,2 M€, la restructuration de l’aile Colette du Palais royal pour 1,1 M€, l’acquisition et relogement sur site Mazenod pour le TA de Marseille à hauteur de 1,9 M€, le relogement du TA de Guadeloupe pour 0,6 M€, la reprise de structures, l’accessibilité et l’optimisation des espaces du TA d’Amiens pour 0,5 M€, la mise à niveau technique fonctionnelle du palais de justice administrative de Lyon pour 1,3 M€, l’extension de la juridiction du TA de Dijon pour 1,6 M€ et les portails applicatifs dans le domaine du contentieux administratif pour 3,4 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les autres opérations ayant un report AENE significatif sont les suivantes :
 
@@ -649,7 +618,6 @@ L’ampleur du projet ne permettant pas le pilotage de l’opération directemen
 Le coût prévisionnel provisoire était de 61,26 M€ dont 1,26 M€ pour la rémunération de l’APIJ. Le planning initial prévoyait une installation au début de l’année 2025. Entre juillet 2018 et octobre 2019, les études et les diagnostics ont été lancés. Mais le site a été occupé par des migrants avec l’aval du maire et de certains élus, à la fin de l’année 2018, entraînant une intervention des forces de l’ordre le 29 octobre 2019. Un avenant au mandat de maîtrise d’ouvrage a été signé le 13 août 2019 afin de permettre à l’APIJ de mener les travaux de sécurisation du site après l’évacuation, d’acter les évolutions des enveloppes financières des trois composantes de la convention (préparation de l’opération, maîtrise d’œuvre et travaux) ainsi que de l’échéancier des appels de fonds, et de réviser le calendrier prévisionnel de l’opération. Ainsi, la date d’installation des deux juridictions est décalée d’un trimestre, entre le deuxième trimestre 2025 et le troisième trimestre 2025. Un comité de suivi associant le Conseil d’État, la direction de l’immobilier de l’État et la direction du budget a été instauré.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 35 -->
 
 Le budget de l’opération a été finalement arrêté à 121,38 M€ dont
 
@@ -668,7 +636,6 @@ L’abaissement du seuil de prise en compte de la pétition citoyenne associé �
 [^8]: 8 Le cadre actuel sera renouvelé par l’entrée en vigueur au 1er octobre 2021 du décret n°2021-29 du 14 janvier 2021 qui soumettra le CESE à l’obligation de dépôt au Trésor dans les conditions prévues par le décret GBCP, en limitant la possibilité de dérogation aux seules opérations liées à la caisse de retraite. 9 Loi organique n°2021-27 du 15 janvier 2021 relative au Conseil économique social et environnemental.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le renforcement du rôle des plates-formes participatives est évalué à 0,18 M€
 
@@ -687,7 +654,6 @@ Sans opérer de changement de périmètre sur le budget, la législation en 2015
 Pour ce qui est des crédits de hors titre 2, le tendanciel est en zéro valeur depuis 2017. La programmation des dépenses implique donc la prise en compte du caractère contraint de ce budget, en raison du poids des dépenses récurrentes et de leur caractère dynamique (loyers et charges, entretien des bâtiments, frais de mission, formation, action sociale etc.). Une part significative de ces dépenses est en outre directement liée à l’exercice des missions de contrôle et donc incompressible. Par ailleurs, les marges de manœuvre pour poursuivre les efforts d’économie engagés depuis plusieurs exercices sont désormais limitées et les gisements d’économies potentielles ont d’ores et déjà été très largement explorés (rationalisation du réseau des chambres régionales des comptes, politique active de mutualisation des achats).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 37 -->
 
 Pour le programme 340 - HCFP, le montant des crédits non consommés en fin d’exercice atteint 0,09 M€ en AE/CP. Il s’agit, en majorité, de crédits de titre 2. Il n’y a ni de charge à payer, ni de demande de report de crédits en fin de gestion.
 
@@ -704,7 +670,6 @@ Le délai moyen de traitement des affaires de l’enregistrement à la notificat
 Par ailleurs, tous les objectifs et indicateurs ont un impact direct sur l’élaboration du budget. En effet, les objectifs fixés à la juridiction administrative, notamment en termes de délai de jugement, sont déterminants pour définir les moyens qu’il est nécessaire d’accorder au programme, tant en ETPT qu’en crédits. Enfin, au-delà des indicateurs publiés dans les documents budgétaires, la juridiction administrative dispose d’un nombre important d’indicateurs internes qui permettent d’ajuster la capacité de jugement de chaque juridiction et, le cas échéant, de réorganiser son mode de fonctionnement.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Le programme 126 - CESE a retenu deux objectifs, à savoir « Associer les principales organisations de la société civile à l'élaboration de la politique économique sociale et environnementale de la Nation » et « Assurer le bon fonctionnement de l’institution », assortis de six indicateurs. Les principaux d’entre eux reposent sur la production consultative qui est le cœur de métier du CESE. Au vu du contexte de réforme et de changement de mandature, une réflexion sur les indicateurs de performance sera engagée au cours de l’année 2021. Comme le souhaite le responsable de programme, des indicateurs de performance à la fois plus qualitatifs et permettant de faire davantage le lien avec les enjeux budgétaires et de pilotage de l’institution seront repensés.
 
@@ -719,7 +684,6 @@ Pour le programme 165 – Conseil d’État et autres juridictions administrativ
 [^10]: 10 Cet indicateur mesure le rapport entre, d’une part, la somme des recommandations ayant conduit à une réforme (totale, partielle ou en cours), parmi à la fois les recommandations publiées par la Cour et les recommandations des CRTC suivies dans le cadre de l’application de l’article L. 243-9 du code des juridictions financières et, d’autre part, la somme des recommandations suivies par les juridictions financières, correspondant à la fois aux recommandations publiées par la Cour au cours des trois années précédentes et ayant pu faire l’objet d’un suivi et aux recommandations des CRTC suivies dans le cadre de l’application de l’article L. 2 43-9 du code des juridictions financières.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 39 -->
 
 Le délai prévisible moyen de jugement des affaires en stock a augmenté de 1 mois et 2 jours par rapport à 2019 dans les cours administratives d’appel pour s’établir à 11 mois et 27 jours et de 1 mois 18 jours dans les tribunaux administratifs pour s’établir à 10 mois et 28 jours. Le délai moyen constaté global de jugement des affaires augmente de 26 jours en 2020 dans les tribunaux administratifs et de 1 mois 7 jours dans les cours administratives d'appel, pour s’établir respectivement à 10 mois et à 1 an et 3 jours. Durant l’année 2020, dans les cours administratives d’appel, le stock des affaires de plus de 24 mois a augmenté mais reste contenue à un niveau très bas. Il ne représente que de 3,6% du stock total. En première instance, le stock des dossiers plus de 24 mois a également augmenté mais son niveau reste acceptable. Il représente 8,9 % du stock total contre 7,1 % en 2019.
 
@@ -730,7 +694,6 @@ Le nombre de décisions rendues avait, pour sa part, augmenté de plus de 40% en
 Cette progression permise par les renforcements d’effectifs intervenus en 2017 (40), 2018 (102) et 2019 (122) a été altérée par la crise puisque l’activité a diminué pour les affaires entrantes (46 046) comme les affaires traitées (42 025). De plus les renforcements d’effectifs déjà difficiles à mettre en œuvre comme en témoignent les reports année après année (cf. graphique n°6), ont été ralentis par la crise. Les audiences ont été suspendues pendant 8 semaines, puis ont repris progressivement entre 11 mai et le 1er septembre, pour tenir compte des contraintes sanitaires destinées à assurer la sécurité du public accueilli et des membres de la juridiction. La Cour a malgré tout réussi à tenir 70% des quelques 6000 audiences prévues initialement.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Le stock a progressé de 14% passant de 29 495 à 33 513 dossiers.
 
@@ -747,6 +710,5 @@ Pour le programme 126 - CESE, en 2020, le nombre global d’avis et d’études 
 Pour le programme 164 – Cour des comptes et autres juridictions financières, s’agissant du principal indicateur « Suites données aux recommandations de la Cour et des CRTC », le taux de réalisation est stable depuis 2017 aux alentours de 75%. En 2019, le mode de calcul de l’indicateur a évolué à nouveau puisque seules les recommandations formulées dans les publications de l’année n-3 sont prises en compte, et ce afin de limiter la prise en compte de recommandations trop récentes. Compte tenu de la situation sanitaire, de la mobilisation des ministères et administrations et du report des élections municipales affectant la capacité des exécutifs locaux à se conformer aux obligations de suivi des recommandations, un report de la campagne annuelle a été décidé en 2020. Les prochains résultats porteront, en 2021 sur deux campagnes annuelles de suivi des recommandations.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 41 -->
 
 Pour le programme 340 - HCFP, les résultats sont stables depuis l’origine du programme avec un taux de réalisation de l’objectif à 100 %, confirmé en 2020.

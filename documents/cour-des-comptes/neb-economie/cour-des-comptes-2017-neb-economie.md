@@ -30,7 +30,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Économie
 
@@ -43,7 +42,6 @@ errata: []
 ###### Programme 305 – Stratégie économique et fiscale
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ÉCONOMIE 3 -->
 
 ## Synthèse
 
@@ -52,7 +50,6 @@ errata: []
 ###### 1,1 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Nombre de dépenses fiscales : 77
 
@@ -65,7 +62,6 @@ Nombre de dépenses fiscales : 77
 - Institut national de la propriété industrielle
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ÉCONOMIE 5 -->
 
 Le principal enjeu financier réside dans les dépenses fiscales portées par la mission qui représentent 93 % des moyens financiers de la mission en crédits de paiement (CP). Elles sont en augmentation avec le poids croissant du crédit d’impôt en faveur de la compétitivité et de l’emploi (CICE), soit 66 % des dépenses fiscales de la mission en 2017 et 73 % en 2018, contre 62 % en 2016.
 
@@ -78,7 +74,6 @@ La mission Économie se compose de quatre programmes :
 [^1]: 1 Respectivement 68 et 9 dépenses fiscales. 2 D’après l’Évaluations des Voies et Moyens, tome 2, 2018
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : Les gestionnaires du programme 134
 
@@ -115,7 +110,6 @@ Source : Cour des comptes d’après le PAP 2017
 - le programme 305 – Stratégie économique et fiscale a vocation à aider l’exécutif à concevoir et à mettre en œuvre les politiques économiques et financières du pays. Il représente en LFI également un peu moins d’un quart des crédits ouverts de la mission (19 % en AE et 23 % en CP), 428,16 M€ en AE et en CP, hors fonds de concours et attribution de produits. Les trois actions de ce programme sont mises en œuvre par la DGT et la direction de la législation fiscale (DLF). Le programme regroupe essentiellement deux types de dépenses : la rémunération des prestations réalisées par la Banque de France (BdF) et les instituts d’émission d’outre-mer3 pour le compte de l’État (titre 3) et les crédits de personnel (titre 2, T2) de ces directions.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ÉCONOMIE 7 -->
 
 - le programme 343 – Plan ‘France Très haut débit’ (PFTHD) porte les subventions de l’État aux collectivités territoriales pour le développement des « réseaux d’initiative publique » (RIP). Ces réseaux couvrent les zones peu denses du territoire français en infrastructures de communications électroniques de très haut débit. L’objectif du plan est de couvrir l’intégralité du territoire français d’ici 2022. Les RIP nécessiteraient au total un investissement de 13 à 14 Md€, dont la moitié est financée par les pouvoir publics, l’État apportant au total 3,3 Md€.
 
@@ -134,7 +128,6 @@ En LFI pour 2017, les dépenses de personnel représentent 49,9% des dépenses d
 [^3]: 3 Institut d’émission des départements d’outre-mer (IEOM) et institut d’émission d’outre-mer (IEDOM) 4 Hors fonds de concours et attributions de produits
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 (29,8 %), les dépenses d’intervention (20,1 %) et les dépenses d’investissement (0,2 %). En exécution, la recapitalisation d’Areva représente 43,3 % des crédits, les dépenses de personnel 26,6 %, les dépenses de fonctionnement 15,6 %, les dépenses d’intervention 14,5 % et les dépenses d’investissement 0,1 %. Le plafond d’emplois de la mission, 12 160 ETPT en LFI 2017, est une nouvelle fois en baisse à périmètre constant par rapport à l’année passée ; il a été respecté en exécution (11 891 ETPT).
 
@@ -151,7 +144,6 @@ En 2017, la mission Économie a connu plusieurs transferts qui ont accru les cr�
 La multiplicité des acteurs et des moyens mobilisés nuit à la qualité du pilotage réalisé. De plus, le caractère fragmenté des actions engagées limite la capacité des gestionnaires à formaliser des indicateurs précis, fiables et spécifiques, directement liés à l’efficacité des politiques poursuivies. Le positionnement des responsables de programmes, notamment celui du programme 134 vis-à-vis des directions métiers, entrave leur capacité à avoir une visibilité et une marge de manœuvre effective en programmation et en gestion. C’est particulièrement le cas pour les cinq opérateurs de la mission, pour lesquels les responsables budgétaires ne jouent souvent qu’un rôle de synthèse des actions engagées.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ÉCONOMIE 9 -->
 
 ##### Une hausse des crédits disponibles due aux transferts et au rattrapage de dépenses 2016 qui masque des efforts à renforcer
 
@@ -172,7 +164,6 @@ Le poids financier des dépenses fiscales rattachées à la mission Économie re
 [^5]: 5 Suppression de postes de catégorie B et C au profit de la création de postes de catégorie A+ 6 Les dépenses de fonctionnement courantes de l’administration centrale sont portées par le programme 218 Conduite et pilotage des politiques économiques et financières
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Le coût du CICE s’est accru de 28 % en 2017 (16,45 Md€ en 2017 contre 12,89 Md€ en 2016) et devrait progresser encore de 27 % en 2018 (20,96 M€) à la suite de l’augmentation d’un point du taux du CICE au 1er janvier 2017. La fiabilité de ces prévisions a progressé grâce au recul sur les effets de la mise en œuvre du dispositif.
 
@@ -191,7 +182,6 @@ Le programme 343 a pour objet la mise en œuvre de l’action « réseaux d’in
 Les crédits du programme 343 sont versés à la CDC, qui en assure la gestion. Cette délégation de la gestion des crédits du programme est prévue par l’article 122 de la loi de finances rectificative (LFR) pour 2015. Cette disposition conduit à faire échapper ces crédits à la discipline et aux contraintes qui résultent notamment des règles fixées par le décret relatif à 7 S2017-1860 la gestion budgétaire et à la comptabilité publique, auxquelles la CDC, établissement sui generis, n’est pas soumise. Outre qu’elle crée les conditions de mise en œuvre de pratiques contrevenant aux règles de la gestion publique, bien que rendues régulières par une disposition législative, cette structure budgétaire a un effet sur le rôle du Parlement en matière de finances publiques puisqu’elle soustrait des dépenses de sa décision, et les fait sortir du champ des arbitrages globaux réalisés lors de l’élaboration et du vote du budget.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ÉCONOMIE 11 -->
 
 Compte tenu du nombre limité de dossiers concernés, du fait que l’instruction des dossiers et la coordination du dispositif sont déjà assurées par des services de l’État, de l’intérêt qui s’attache à ce que le suivi budgétaire soit réalisé par l’ordonnateur des crédits, et des risques induits par la soustraction des crédits du programme au respect des règles budgétaires et comptables, cette modalité de gestion des crédits du programme 343 n’apparaît pas justifiée. Elle prolonge les dispositions de gestion très critiquables du PIA. Les effets négatifs en termes de transparence de la gestion publique et l’affranchissement des grands principes budgétaires, et plus largement des contraintes de la gestion budgétaire, auxquelles elle conduit nécessitent une remise en ordre. C’est pourquoi il est recommandé de faire évoluer ce dispositif, en procédant soit à une ré-internalisation de la gestion des crédits du programme, soit à l’établissement d’une convention de mandat dans le cadre défini par la loi du 20 décembre 2014.
 
@@ -214,7 +204,6 @@ En revanche, deux recommandations n’ont pas été mises en œuvre :
 - la n° 5 sur la clarification des responsabilités de chaque service dans le suivi de la dépense fiscale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ##### Les recommandations formulées au titre de la gestion 2017
 
@@ -231,7 +220,6 @@ Recommandation n° 4 : renforcer l’estimation et l’évaluation des mesures f
 Recommandation n° 5 : modifier l’architecture de gestion du programme 343, en procédant soit à une ré-internalisation de cette gestion, soit à l’établissement d’une convention de mandat dans le cadre défini par la loi du 20 décembre 2014 (nouvelle recommandation)
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ÉCONOMIE 13 -->
 
 ## Sommaire
 
@@ -254,7 +242,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2016... 87 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2017 ......................................................................... 90
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -275,7 +262,6 @@ Du fait de la rigidité des dépenses de personnel et de l’éclatement des bud
 [^8]: 8 Les dépenses de fonctionnement courantes de l’administration centrale sont portées par le programme 218 Conduite et pilotage des politiques économiques et financières
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ÉCONOMIE 15 -->
 
 # 1 LA MAITRISE DES DEPENSES
 
@@ -312,7 +298,6 @@ Le tableau ci-dessous présente les montants des crédits initiaux alloués à l
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t176 pages=16 -->
 | CP (M€) | P134 | P220 | P305 | Total hors P343 | P343 | Total Mission |
@@ -341,7 +326,6 @@ Le tableau ci-dessous présente les montants des crédits initiaux alloués à l
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ÉCONOMIE 17 -->
 
 ### 1.1 La programmation des crédits initiaux
 
@@ -368,7 +352,6 @@ Pour le titre 2 (T2) et les emplois (ETPT10), les transferts concernent :
 [^9]: 9 Loi du 17 août 2015 relative à la transition énergétique pour la croissance verte 10 Equivalent temps plein travaillé (ETPT)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - Le renforcement du Comité économique des produits de santé vers le programme 124 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative de 0,1 M€ et 1 ETPT ;
 
@@ -393,7 +376,6 @@ D’autres modifications sont intervenues pendant la gestion (cf. 1.2.2) et sont
 [^11]: 11 Formalisé dans le programme par la création d’une action 7 « Formation initiale » 12 Centre de prestations financières (CPFi) 13 Neutralisation des quatre transferts principaux
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ÉCONOMIE 19 -->
 
 À périmètre courant, ils sont en hausse de 20,7 % en AE et 10,5 % en CP par rapport à la LFI pour 2016.
 
@@ -418,7 +400,6 @@ Les crédits de la DGCCRF augmentent de 1,8 % en AE et 1,7 % en CP.
 [^14]: 14 Neutralisation du transfert « entrant » de la rémunération des élèves du GENES et du transfert « sortant » de la masse salariale de la CRE 15 Fonds d’intervention pour les services, l’artisanat et le commerce
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les crédits de l’Autorité de la concurrence baissent de 32,7 % en AE et augmentent de 4,0 % en CP. La diminution en AE est liée à une dépense exceptionnelle engagée en 2016, à savoir le nouveau bail du site Echelle.
 
@@ -443,7 +424,6 @@ Cette hausse des crédits HT2 s’explique par :
 [^16]: 16 Avec les transferts mentionnés au 1.1.1
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ÉCONOMIE 21 -->
 
 - l’augmentation de la DFR (+ 2,9 M€) du fait de l’évolution du périmètre du recensement, modifié chaque année dans les collectivités d’outre-mer qui font l’objet d’un recensement exhaustif tous les cinq ans. En 2017, la Polynésie Française et Mayotte ont été recensées (4 M€ en PLF pour 2017) ;
 
@@ -466,7 +446,6 @@ En HT2, la légère baisse masque des évolutions contrastées selon les disposi
 - la rémunération de la Banque de France, qui représente 90 % des crédits HT2 du programme, a été stabilisée à son niveau de 2016 en PLF 2017 (250,02 M€), toutefois l’adoption d’un amendement parlementaire en LFI pour 2017 qui a conduit à minorer ce montant à 249,16 M€ ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 - des économies ont été réalisées sur certaines dépenses :
 
@@ -489,7 +468,6 @@ Sur le programme 134, la programmation des dépenses de titre 2 apparaissait sou
 [^17]: 17 DPG du programme 343 PFTHD, DGE, 31 janvier 2017 18 CRG 1 du programme 343 PFTHD, DGE, 17 mai 2017 19 CRG 2 du programme 343 PFTHD, DGE, 18 septembre 2017 20 Lettre du 8 août 2017 du directeur général des entreprises, réf. : 2017/08/1181. Selon la DGE, cette mission, en cours de finalisation, donnera lieu à un plan d’actions à conduire sur la période 2018-2020.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ÉCONOMIE 23 -->
 
 Sur le programme 220, le CBCM a émis un avis défavorable sur le hors titre 2 du fait de la nécessité d’obtenir des reports pour couvrir les dépenses obligatoires et de la non prise en compte dans la programmation de plusieurs risques identifiés : les surcoûts liés aux déménagements et deux contentieux en cours. Le premier est relatif à des demandes de dédommagement au titre du préjudice d’anxiété de la part des personnels ayant été en contact avec l’amiante du bâtiment « Tripode » et le second concerne les règles d’indemnisation des repas pour les enquêteurs et superviseurs21.
 
@@ -500,7 +478,6 @@ Sur le programme 343, le CBCM a rendu, comme en 2016, un avis défavorable22 sur
 [^21]: 21 Le second s’est soldé par un remboursement de 15 € à la plaignante 22 Gestion 2017 – Examen préalable des documents prévisionnels de gestion du BOP343-CDGE « DGE » valant avis sur le programme PFTHD, CBCM, 28 février 2017
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### 1.2 La gestion des crédits
 
@@ -530,7 +507,6 @@ Sur le programme 134, la réserve a été majorée par le gel des reports : 59,5
 Sur le programme 220, la réserve a été majorée par le gel des reports : 2,5 M€ en AE et 8,1 M€ en CP. 4 M€ en HT2 et 1 M€ en T2 ont été annulés respectivement par le décret d’avance du 20 juillet 2017 et le décret d’avance du 30 novembre 2017.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ÉCONOMIE 25 -->
 
 Sur le programme 305, la réserve a été majorée par le gel des reports : 2,6 M€ en AE et 7,2 M€ en CP. Le dégel rapide de la réserve de précaution pour les crédits HT2 (20 M€ en AE et en CP), a permis de procéder au remboursement des prestations effectuées par la BdF pour le compte de l’État en début de gestion, contrairement aux années précédentes. 2 M€ ont été annulés par le décret d’avance du 20 juillet 2017.
 
@@ -553,7 +529,6 @@ Sur le programme 134, outre des reports importants à hauteur de 60,18 M€ en A
 [^23]: 23 Tamponné n° 28 du 29 mars 2017
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Sept mouvements règlementaires ont affecté les crédits votés. Trois sont à signaler :
 
@@ -576,7 +551,6 @@ Sur le programme 305, il convient de noter principalement des reports à hauteur
 [^24]: 24 Conformément à l’arbitrage rendu lors de la RIM du 5 septembre 2016
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ÉCONOMIE 27 -->
 
 Sur le programme 343, la LFR pour 2017 a donné lieu à un transfert de 8,1 M€ en AE et en CP, depuis le programme 214 « Soutien de la politique de l’éducation nationale », pour financer l’appel à projets « Collèges numériques ruraux » et à une annulation de 4,3 M€ d’AE due à une moindre dépense sur un programme de couverture mobile de sites stratégiques. La LFR pour 2016 avait déjà ouvert 25 M€, en AE uniquement, pour les collèges ruraux, intégralement reportés en 2017. Le cumul d’AE entre les deux LFR, de 33,1 M€25, mis en regard d’une exécution totale sur cette action de 8,1 M€ en 2017, pose question quant à la gestion budgétaire des crédits du programme 343. Aucune justification n’a été apportée à l’ouverture de 8,1 M€ d’AE en LFR en sus des 25 M€ obtenus en 2017 en reports de la LFR pour 2016. Cependant, comme le fait valoir la DGE, les crédits non consommés en 2017 sur le programme 343 au titre des collèges numériques (17 M€) n’ont pas été intégralement demandés en reports en 2018 : 2 M€ ont été demandés et obtenus sur cette action.
 
@@ -593,7 +567,6 @@ L’année 2017 a été marquée par le rattrapage de l’exécution de dépense
 [^25]: 25 25 M€ LFR 2016 + 8,1 M€ LFR 2017 26 Le taux d’exécution est de 97,2 % en AE en neutralisant les 4,1 M€ de blocage d’AE. 27 7,01 jours contre 6,27 pour le programme 220, 7,87 jours au lieu de 9,38 pour le programme 134 et 12,29 jours au lieu de 13,64 pour le programme 305 28 63 596 DP en 2017 contre 48 779 en 2016
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 - 25 M€ au titre du marché de diffusion, avec Télédiffusion de France (TdF), d’un signal horaire 29pour assurer la continuité de service de ce signal au 1er janvier 2018 ;
 
@@ -623,7 +596,6 @@ Pour ce qui concerne le programme 343, les AE disponibles ont été consommées 
 [^29]: 29 Utilisé par de nombreux utilisateurs grand public et professionnels, dont certains opérateurs d’importance vitale (OIV), pour gérer leurs services, leurs équipements ou leurs infrastructures 30 Hors RIP et frais de gestion de la CDC, la consommation des crédits par rapport aux prévisions du DPG 2017 est seulement de 23 %
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ÉCONOMIE 29 -->
 
 ### 1.3 L’évolution de la dépense
 
@@ -653,7 +625,6 @@ En neutralisant la recapitalisation d’Areva, le plafond de dépense de la LPFP
 [^31]: 31 Hors recapitalisation d’Areva à hauteur de 1,5 Md€
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ##### 1.3.2 Ecarts entre les crédits initiaux et les crédits consommés
 
@@ -681,7 +652,6 @@ Les nouvelles dépenses pérennes prises en charge par la mission sont principal
 -pour le programme 134 : la prise en charge du coût de la « compensation carbone » des sites très électro-intensifs (116,7 M€ en AE/CP en LFI 2017) et la rémunération de BPIFrance Assurance Export pour la gestion des garanties publiques relatives au commerce extérieur (72,6 M€ en AE/CP en LFI 2017) ; - pour le programme 220 : la rémunération et les emplois des élèves administrateurs et attachés statisticiens du GENES pour 4,72 M€ et 113 ETPT en LFI 2017.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ÉCONOMIE 31 -->
 
 ### 1.4 La soutenabilité budgétaire
 
@@ -702,7 +672,6 @@ Le montant des reports de crédits demandés s’élève à 5,52 M€ en AE et 1
 L’augmentation de la demande des reports de crédits et des charges à payer s’explique principalement par les retards récurrents constatés dans le traitement des factures, consécutifs au changement d’organisation financière32, et le dégel tardif de 11,03 M€ en CP en fin de gestion, dont 32 Les dépenses constatées dans l’année 2017 ont été de 1,6 M€ inférieures à celles de 2016
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 8,1 M€ de reports de 2016 en grande partie liés à des recettes tardives dans un contexte de passage à la gratuité du répertoire Sirene.
 
@@ -723,7 +692,6 @@ Pour le programme 305, le montant des restes à payer s’élève à 6,1 M€. L
 Pour le programme 134, à court terme, il y a le risque de paiement de 7,1 M€ en AE=CP à une entreprise électro-intensive au titre du versement de la compensation carbone 2016 et 2017 dus au titre des années
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ÉCONOMIE 33 -->
 
 2015 et 2016. Cette aide est en phase d’analyse par la Commission européenne.
 
@@ -736,7 +704,6 @@ A contrario, BPIFrance Assurance Export est en attente d’un rescrit de la DLF 
 Le programme 220 devrait être affecté à court terme par les recours en indemnisation déposés auprès des juridictions administratives à raison du préjudice d’anxiété résultant de l’exposition d’agents de l’Insee à l’amiante (bâtiment dit « Le Tripode » qui abritait la direction régionale des Pays-de-Loire à Nantes). Ce risque a été pris en compte dans la LFI pour 2018 à hauteur de 1,23 M€ à raison de 82 agents concernés pour un montant d'indemnisation moyen de 15 000 €, contre 30 000 € demandés par chaque agent. Depuis la LFI pour 2018, le nombre de plaignants a été revu à la hausse (87 agents), soit un coût potentiel estimé désormais à 1,30 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ##### 1.4.4 Une soutenabilité du programme 343 affectée par l’indétermination pesant sur les crédits nécessaires à moyen et long termes
 
@@ -751,7 +718,6 @@ Le besoin total de crédits dépend également des technologies, plus ou moins c
 [^33]: 33 Convention du 2 septembre 2010 entre l'État et la CDC relative au PIA (action « développement de l'économie numérique »). 1 Md€ de prêts devait financer les déploiements en propre des opérateurs privés mais cette enveloppe n’a pas été mobilisée à cette fin et, a été, selon le SGPI, redéployée au bénéfice d’autres actions du PIA. 34 Les réseaux fixes de haut et très haut débit, Un premier bilan, Cour des comptes, janvier 2017, disponible sur www.ccomptes.fr 35 Réponse au questionnaire adressé par la Cour des comptes, 15 janvier 2018
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ÉCONOMIE 35 -->
 
 Cour avait appelé, en janvier 201736, à actualiser les objectifs du Plan, notamment concernant le recours aux technologies alternatives à la fibre optique (réseau de cuivre, technologies ondes hertziennes). Avec les financements résiduels prévus, soit 153 M€ en 201837, la DGE estime qu’elle atteindra un objectif de financement de 60 % des prises fibre optique en zone d’initiative publique38.
 
@@ -764,7 +730,6 @@ Sur les 2 000 M€ versés par le programme 323 à la CDC en 2010 pour alimenter
 [^36]: 36 Les réseaux fixes de haut et très haut débit, Un premier bilan, Cour des comptes, janvier 2017, disponible sur www.ccomptes.fr 37 Ce montant de 153 M€ est inférieur à la dotation LFI 2018 en AE (208 M€), du fait du financement d’autres actions par les crédits du programme 343 que les réseaux d’initiative publique, essentiellement les actions mobiles et continuité numérique territoriale. 38 Le gouvernement a annoncé la mise en place d’ici la fin d’année pour une mise en œuvre dès 2019 d’un nouveau guichet « Cohésion numérique » doté d’une enveloppe de 100 M€ (pris sur les 153 M€ de financement résiduel des RIP). Selon la DGE, « ce guichet permettra de soutenir financièrement l’installation d’équipements de réception d’Internet par satellite ou réseaux hertziens terrestres. Cette réallocation vers le financement des technologies alternatives est donc en phase avec la recommandation de la Cour d’actualiser les objectifs du Plan, notamment concernant le recours aux technologies alternatives à la fibre optique. »
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : Prévisions de consommation d’AE et de CP du
 
@@ -799,7 +764,6 @@ AE CP AE (cumul) AE (cumul) prev 2016 AE (cumul) prev 2017 CP (cumul) CP (cumul)
 Source : Cour des comptes d’après les données de la DGE Note : dans la prévision 2018 (traits pleins), les crédits (AE et CP) dédiés aux collèges ruraux numériques ont été affectés au P343 et non au FSN
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ÉCONOMIE 37 -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -818,7 +782,6 @@ Le plafond d’emplois de la mission s’élève à 12 160 ETPT (hors opérateur
 [^39]: 39 Y compris la recapitalisation d’Areva
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t145 pages=38 -->
 |  |
@@ -875,7 +838,6 @@ P134 P220 P305
 Source : Cour des comptes d’après données CBCM
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ÉCONOMIE 39 -->
 
 Sur le programme 13440, le plafond d’emplois est passé de 5 214 ETPT en LFI 2016 à 5 074 ETPT en LFI 2017. Cette réduction de 140 ETPT résulte de plusieurs facteurs :
 
@@ -896,7 +858,6 @@ Sur le programme 305, la sous-consommation de 48 ETPT constatée en 2017 est li�
 [^40]: 40 Outre les transferts mentionnés au 1.1.1
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : : Evolution de l’exécution du schéma d’emplois en
 
@@ -945,7 +906,6 @@ En budgétisation, la DGCCRF, l’Autorité de la concurrence et l’ARCEP ont v
 41La LFI 2017 est marquée par un schéma d’emplois (-22 ETP) moins important qu’en LFI 2016 (-29 ETP) en raison des nouvelles missions définies par la loi pour la croissance, l'activité et l'égalité des chances économiques
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ÉCONOMIE 41 -->
 
 Sur le programme 220, le schéma d’emplois s’établit à - 97,2 ETP pour 2017 pour un objectif à -97 ETP. La cible a été atteinte en mobilisant plusieurs leviers, tels qu’un appel accru aux recrutements extérieurs, un pilotage fin des effectifs d’enquêteurs (y compris en termes de quotités de travail) et le non-remplacement d’un départ à la retraite sur deux (258 ETPT hors enquêteurs). L’Insee a recruté ponctuellement 530 enquêteurs pour 0,75 M€42 entre la fin du mois d’août et le début du mois d’octobre 2017 pour effectuer le recensement de la population de Mayotte, le recensement de la population ne figurant pas dans les missions habituellement affectées aux enquêteurs de l’Insee dans les autres départements français. A l’avenir, le Centre statistique de Metz (CSM) est appelé à contribuer à la réalisation du schéma d’emplois global arbitré pour l’Insee, conformément à la recommandation de la Cour43.
 
@@ -968,7 +928,6 @@ De façon générale, l’année 2017 a été marquée par : la mise en œuvre d
 [^42]: 42 Pris en charge par la dotation forfaitaire de recensement. Seuls les recrutements ponctuels pour superviser le recensement a pesé sur le titre 2 du programme 220. 43 Bilan d’étape sur le transfert de services de l’Insee à Metz (octobre 2015)
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Sur le programme 134, la masse salariale hors CAS du programme à structure constante progresse de 1,6 % dans en LFI 2017, après une hausse de 0,8 % entre la LFI pour 2015 et la LFI pour 2016. Cette évolution s’explique principalement par l’impact des mesures décidées au titre de l’augmentation de la valeur du point fonction publique (1,3 M€) et de l’application du PPCR pour un montant de 2,1 M€.
 
@@ -997,7 +956,6 @@ Le non-paiement des bonifications PPCR aux agents de catégorie A de la DGCCRF d
 Pour le programme 220, la maîtrise de la masse salariale est une priorité de gestion, car elle représente 82,2 % des dépenses totales. L’année 2017 a été marquée par le transfert « entrant » en base des emplois et de la masse salariale des élèves administrateurs et attachés statisticiens du GENES en provenance du programme 192 (4,72 M€ et 113 ETPT en budgétisation, 5,68 M€ et 122 ETPT en exécution). Il permet de faciliter le bon ajustement des places offertes aux concours aux besoins estimés de l’Insee et du service statistique public à horizon de 2 à 3 ans. Une plus grande réactivité est ainsi possible en matière de gestion prévisionnelle des emplois et des compétences (GPEEC) sur le long terme, y compris pour tenir compte des besoins des autres administrations en cadres statisticiens Insee. La circulaire du 3 avril 2017 relative aux conditions d’emploi des enquêtrices et enquêteurs de l’Insee comprend une nouvelle44 revalorisation des grilles indiciaires applicables à ces personnels (703,5 ETPT), pour un coût de 0,3 M€ en 2017, sur un montant total de 23,0 M€ en 2017.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ÉCONOMIE 43 -->
 
 Pour le programme 305, le programme a financé la mise en œuvre du PPCR (0,6 M€) et la revalorisation de l’indemnité mensuelle de technicité (0,14 M€). Le montant des indemnités de résidence à l’étranger (IRE) versées en 2017 s’est élevé à 31,02 M€ (+3,3 % par rapport à 2016).
 
@@ -1025,7 +983,6 @@ Les autres dépenses de fonctionnement du programme relèvent classiquement des 
 [^44]: 44 Après une revalorisation en 2016
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 En 2017, la DGCCRF a renégocié les baux de l’ENCCRF de Montpellier, ce qui a permis une baisse des loyers de près de 43 %.
 
@@ -1038,7 +995,6 @@ S’agissant de la Banque de France, la rémunération pour les prestations qu�
 Aux termes de l’article L. 141-7 du code monétaire et financier, la Banque de France fournit des prestations pour le compte de l’État que celui-ci rémunère pour « couvrir les coûts engagés » par la Banque de France. Cette relation financière est régie par un contrat de performance signé le 21 décembre 2011 entre l’État et la Banque de France qui liste sept prestations45 et les conditions de leur rémunération. Le principe retenu est celui d’un financement aux coûts complets à partir de 2011.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ÉCONOMIE 45 -->
 
 La majorité du coût (96 % en 2016) est composée du traitement du surendettement (69 %) et de la tenue du compte du Trésor (27 %).
 
@@ -1051,7 +1007,6 @@ Le montant fixé au titre de 2017 s’élevait à 290,9 M€. Il a été revu à
 [^45]: 45 Secrétariat des commissions de surendettement ; mise en circulation des monnaies métalliques sur le territoire métropolitain ; gestion du fichier central des chèques ; appui de la BdF à la gestion des comptes d’opération des banques centrales de la zone Franc ; gestion des accords de consolidation des dettes des États étrangers; tenue du compte du Trésor public ainsi que les prestations bancaires qui s’y rattachent ; organisation des séances d’adjudication des valeurs du Trésor
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t206 pages=46 -->
 - **Titre** : Tableau n° 9 : Rémunération prévue pour les missions exercées par la Banque de France pour le compte de l’État (M€)
@@ -1070,7 +1025,6 @@ A nouveau, les coûts supportés par la Banque de France à raison des prestatio
 [^46]: 46 Fraction du déficit de compensation qui aurait été conservée par la Banque de France après paiement de l’impôt sur les sociétés versement du dividende à l’État 47 La hausse du taux de 18,6 % à 19,7 % s’explique par la disparition, en 2016, de la surtaxe de 10,7 % d’impôt sur les sociétés dont était redevable la BdF
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ÉCONOMIE 47 -->
 
 <!-- tableau id=p047-t224 pages=47 -->
 - **Titre** : Tableau n° 10 : Coûts engagés par la Banque de France pour les missions effectuées pour le compte de l’État et compensation versée par l’État (M€)
@@ -1107,7 +1061,6 @@ A nouveau, les coûts supportés par la Banque de France à raison des prestatio
 Nota bene : La minoration du dividende de 2013 versé en 2014 s’est fait sur un chiffrage provisoire de sous compensation (4,8 M€) tandis que la valeur définitive s’établissait à 5,3 M€
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 La rémunération des instituts d’émission d’outre-mer de 2016 a été payée début 2017. L’exercice 2017 a été marqué par le changement de statut de l’établissement public IEDOM en société filiale à 100 % de la Banque de France au 1er janvier 2017 en application de la loi n° 2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique.
 
@@ -1131,7 +1084,6 @@ Pour le programme 220, les dépenses de fonctionnement représentent 67,6 % des 
 S’agissant du CSM, les dépenses correspondantes se sont élevées à 1,7 M€ en 2017 et sont liées à l’occupation des locaux (0,83 M€ en loyers, 0,47 M€ en impôts/charges locatives, 0,07 M€ et gardiennage/propreté et 0,02 M€ en entretien immobilier) : en attendant l’emménagement sur le site de l’ancienne gare impériale rénovée, prévu début 2019, le CSM est amené à occuper deux bâtiments intermédiaires distincts.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ÉCONOMIE 49 -->
 
 Le déménagement des 1 200 agents de l’Insee actuellement répartis sur deux sites à Malakoff dans l’immeuble White48 à Montrouge, n’a eu lieu que début 2018. Les coûts d’installation s’élèvent à 5,42 M€49 : 2,4 M€ de CP ont été dépensés en 2017 et 3,02 M€ le seront en 2018 (mobilier : 0,8 M€ ; prestation de déménagement : 0,9 M€ ; informatique : 0,5 M€ ; répéteur réseau GSM : 0,5 M€ ; site complémentaire : 0,32 M€). Le coût de l’opération n’a été couvert en LFI qu’à hauteur de 3 M€ (1,2 M€ en LFI pour 2017 et 1,8 M€ en LFI pour 2018), soit une sous-budgétisation de 2,42 M€, dont 1,2 M€ en 2017. La demande de reports de crédits de 2017 sur 2018 a notamment vocation à couvrir ce besoin.
 
@@ -1157,7 +1109,6 @@ Sur le programme 134, l’action 3 comprend désormais essentiellement les créd
 [^48]: 48 Les dépenses d’acquisition de l’immeuble « White » (186 M€) ont été supportées par le programme 218, financées en partie par une ouverture de crédits par le décret d’avance du 20 juillet 2017 et un redéploiement de crédits au sein du programme (21 M€) 49 Prestation de déménagement : 0,9 M€, acquisition de mobilier : 2,7 M€, équipements informatiques : 1,50 M€, aménagement du site complémentaire : 0,32 M€
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 L’écart avec la LFI s’explique, d’une part, par le décalage sur 2017 d’une partie des engagements (29,1 M€ en AE) et de l’ensemble du paiement de la compensation au titre de 2015 qui aurait dû être payée en 2016 (93,6 M€ en CP), à la suite de la signature tardive de la convention entre l’État et l’agence de services et de paiement (ASP), en application de l’article R122-25 du code de l’énergie qui dispose que c’est l’ASP qui est chargée de la gestion et du versement de l’aide. En ressources, ce décalage a été rendu possible par le report sur 2017 des 93 M€ qui avaient fait l’objet d’un transfert du programme 345 au programme 134 en gestion 2016 et le redéploiement de crédits du programme 134 pour le financement de l’impasse de 2,5 M€ en AE et en CP, qui ont également fait l’objet d’un report de crédits 2016 sur 2017.
 
@@ -1172,7 +1123,6 @@ Les dossiers de demande d’aide sont déposés de l’ouverture du guichet (mi-
 -L’intensité de l’aide en année N (%) ; - Le facteur d’émission géographique en année N (t/MWh) ;
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ÉCONOMIE 51 -->
 
 -Le prix du quota correspondant à la moyenne sur l’année N-1 des prix du forward à décembre de l’année N (€/t) ; - Le référentiel d’efficacité de repli en année N, correspondant à un positionnement moyen des installations par rapport à un référentiel d’efficacité (%) ; - L’assiette de consommation éligible en N (MWh).
 
@@ -1183,14 +1133,12 @@ L’action 7 du programme comprend désormais la rémunération de BPIFrance Ass
 Comme en 2016, les aides au transport de presse représentent la dépense d’intervention la plus importante de l’action 4 (121 M€ en exécution 2017 contre 119 M€ en LFI pour 2017). En contrepartie de sa mission de service public de transport et de distribution de la presse, la Poste reçoit une compensation de l’État imputée sur le programme 134. Encadrée depuis 2009 par « les accords Schwartz », cette dépense a été renégociée à la baisse en 2016 jusqu’en 2020. Toutefois, le montant initial de 119 M€ a été majoré de 2 M€ en AE=CP lors de la RIM du 5 septembre 2016 et assuré en gestion par un transfert de 2 M€ en provenance du programme 180 – Médias et presse. L’aide à la presse pose toujours une double difficulté sur son positionnement (programme 134 versus programme 180) et sur le fond (aide au transport versus aide à la presse). La Cour réitère sa recommandation que cette subvention relève du programme 180 pour pouvoir apprécier l’efficience de l’ensemble des aides à la presse.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 A titre exceptionnel, la DGE a participé au financement d’une aide au redémarrage de l’activité pour les entreprises sinistrées à la suite des inondations et coulées de boue du 23 au 25 novembre 2016 dans les communes du département de la Haute-Corse visées par l’arrêté du 14 décembre 2016 portant reconnaissance de l'état de catastrophe naturelle (0,2 M€), de deux régimes d’aide pour les entreprises affectées par la crise migratoire à Calais (2,4 M€) et des dépenses urgentes liées au redémarrage des entreprises sinistrées à Saint-Martin et Saint-Barthélemy à la suite du passage de l’ouragan IRMA au cours de la période du 5 au 7 septembre 2017 et à sa reconnaissance de catastrophe naturelle par l'arrêté du 8 septembre 2017. Le montant global arbitré lors de la réunion interministérielle du 3 octobre 2017 est de 10 M€ pour deux ans, dont 6 M€ pour 2017 qui ont été délégués à la Dieccte Guadeloupe pour un transfert des fonds à l’ASP qui procède au versement de l’aide aux entreprises sinistrées. Celle-ci a déjà procédé au versement de l’aide sur le fondement d’une décision d’attribution de paiement valant bon à payer par la Dieccte pour un montant de 2 M€ à la date du 4 janvier 2018.
 
 ###### 2.3.1.2 Un effort à la baisse des autres dépenses d’intervention qui appelle à la rationalisation des dispositifs
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ÉCONOMIE 53 -->
 
 ###### Tableau n° 14 : Evolution des dépenses d’intervention du programme
 
@@ -1238,7 +1186,6 @@ A titre exceptionnel, la DGE a participé au financement d’une aide au redéma
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Pour le programme 134, les autres dépenses d’intervention sont dispersées, moins significatives et majoritairement à la baisse.
 
@@ -1255,7 +1202,6 @@ En ce qui concerne l’action 20 du programme 134, les dotations budgétaires en
 50Par la lettre plafond du 21 juillet 2017 51 Cf. le rapport public thématique de novembre 2016 « BPIFrance Une mise en place réussie, un développement à stabiliser, des perspectives financières à consolider », p. 128 à 132
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ÉCONOMIE 55 -->
 
 Les crédits du FISAC (16,5 M€ en AE et 10 M€ en CP) sont en baisse de 8,9 % en AE et 23,8 % en CP en budgétisation et son exécution ne s’élève qu’à 9,8 M€ en AE et 3,6 M€ en CP (- 83 % en CP entre 2016 et 2017). L’écart entre la LFI et l’exécution s’explique par le redéploiement d’une partie des crédits pour financer les aides d’urgence (cf.supra). Depuis 2015, il a été profondément rénové et se présente sous forme d’une procédure d’appel à projets, avec une déconnexion entre les AE et des CP pour étaler la dotation en CP sur l’ensemble du triennal. Le dispositif a été renforcé sur les modes d’évaluation des projets et de sélection des dossiers. Si le responsable de programme souligne les progrès constatés (clarification des rôles, répartition des missions, qualité des dossiers liée à une meilleure sélection, etc.), le dispositif mériterait d’être à nouveau évalué.
 
@@ -1268,7 +1214,6 @@ Le calcul des montants versés aux communes est régi par le décret 15 décembr
 Le taux de réponse par internet croît continument depuis sa mise en application, selon un rythme assez similaire dans les communes urbaines et rurales ; il est passé de 33 % à 46 % des foyers entre 2015 et 2017. A périmètre constant, l’Insee estime la diminution de la DFR à 1,2 M€ entre 2016 et 2017. Mais elle a été en partie compensée par l'augmentation de la valeur du point d'indice de juillet 2016 (sur lequel est indexée la DFR qui sert essentiellement à la rémunération des agents recenseurs) et par l'augmentation de la population et des logements.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t194 pages=56 -->
 - **Titre** : Tableau n° 15 : Consommation de la DFR
@@ -1297,7 +1242,6 @@ Il résulte de l’article 122 de la LFR pour 2015 organisant la délégation de
 [^52]: 52 Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015 53 Convention du 29 décembre 2015 entre l’État et la CDC relative à la gestion des fonds du PIA (action « Développement de l’économie numérique ») et du PFTHD 54 LFR n° 2015-1786 du 29 décembre 2015 pour 2015 55 Convention du 28 décembre 2016 portant avenant entre l’État et la CDC relative à la gestion des fonds du PIA (action « Développement de l’économie numérique ») et du PFTHD
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ÉCONOMIE 57 -->
 
 La CDC assure, au travers du FSN, la gestion d’une caisse, à partir de laquelle sont engagées et payées les dépenses ordonnées par l’État, et dont l’objet quasi exclusif est le paiement de subventions. La mobilisation de la CDC pour le conventionnement et le versement de subventions à des collectivités locales est difficilement justifiable, compte tenu du nombre limité de dossiers de RIP concernés56. La direction du budget souligne cependant « l’efficacité des modalités de financement qui sont celles du PIA » et privilégie une amélioration de ces modalités à une internalisation de la gestion du programme au sein du budget de l’État. La CDC se réfère, pour sa part, à la continuité des prestations qu’elle assure au titre du PIA. Ceci confirme que cette gestion déléguée a pour effet de « mixer » les crédits du programme 343 avec des crédits déjà détenus par la CDC et conduit à échapper aux règles et aux risques de remise en cause associés aux crédits budgétaires classiques, ainsi qu’aux contraintes associées à la gestion budgétaire et comptable publique (GBCP). Cette architecture permet de prolonger, pour des crédits budgétaires, les modalités de gestion du PIA, critiquées par la Cour.
 
@@ -1308,7 +1252,6 @@ La prorogation du recours à un opérateur pour la gestion de crédits budgétai
 [^56]: 56 127 dossiers de demande recensés depuis 2010 sur le site de l’ARCEP, qui incluent 91 dossiers de RIP ayant fait l’objet d’un passage en phase 1.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 En outre, ce mode de gestion apparaît coûteux. Le recours à la CDC a conduit à des paiements en 2017 à hauteur de 1,9 M€. La DGE souhaite proposer au SGPI « qu’à l’avenir le suivi et la validation des frais de gestion fasse l’objet d’un examen en CESAR ».
 
@@ -1330,7 +1273,6 @@ Compte tenu du nombre limité de dossiers concernés, du fait que l’instructio
 [^57]: 57 Réponse au questionnaire adressé par la Cour des comptes, 15 janvier 2018 58 Loi n° 2014-1545 du 20 décembre 2014 relative à la simplification de la vie des entreprises
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION ÉCONOMIE 59 -->
 
 Ces dépenses sont peu significatives : 3,1 M€ en AE et 2,3 M€ en CP (dont 1,09 M€ pour le programme 134) en exécution 2017. Elles comprennent essentiellement des investissements informatiques : 0,7 M€ pour l’Autorité de la concurrence (en particulier les développements supplémentaires de l’application Pégase), 0,39 M€ pour la DGCCRF (correspondant principalement à l’acquisition de matériels et licences informatiques dans le cadre de l’opération de regroupement des serveurs informatiques sur le site de la Douane à Osny), 0,3 M€ en AE et 0,4 M€ en CP pour l’Insee. Elles comprennent aussi pour l’Insee 1,6 M€ en AE et 0,5 M€ en CP de dépenses immobilières.
 
@@ -1351,7 +1293,6 @@ Parmi ces opérateurs, Business France représente plus de la moitié des effect
 Le poids relatif des cinq opérateurs dans l’ensemble du budget et des effectifs de l’État est de l’ordre de 0,5 %.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ##### 2.5.1 Les opérateurs n’ont consommé en 2017 que 95 % de leur enveloppe budgétaire d’intervention votée en LFI
 
@@ -1383,7 +1324,6 @@ Les SCSP ont continué à baisser sensiblement en 2017, tant en LFI (-2,9 %) qu�
 Conformément à la proportion des opérateurs dans le programme, c’est Business France qui contribue à l’essentiel de cette réduction en volume, l’EPARECA subissant la plus forte baisse en pourcentage.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION ÉCONOMIE 61 -->
 
 ###### Tableau n° 18 : Les ressources budgétaires des opérateurs de la
 
@@ -1411,7 +1351,6 @@ Dans la gestion des relations budgétaires avec ces opérateurs – et plus part
 Pour l’ANFr, quatre versements de la SCSP ont été effectués en mai, juillet, septembre et novembre 2017. En outre, l’ANFr a continué à enregistrer, comme en 2016, des recettes exceptionnelles hors SCSP provenant des redevances d’opérateurs télécoms au titre de l’utilisation des fréquences de la bande des 700 MHz. La somme globale s’élevait initialement à 95,3 M€, à recevoir en plusieurs tranches. Une première tranche de 26,4 M€ a été affectée en 2016 et une deuxième de 27,3 M€ l’a été en 2017. Les gestionnaires du programme indiquent que la dernière tranche sera bien versée courant 2018, mais qu’elle sera probablement réduite à 10 M€ en raison de moindres demandes d’accompagnement, sachant que ces fonds sont destinés à financer l’aide à la réception, à l’assistance technique et à l’équipement des téléspectateurs concernés par la réattribution des fréquences. Le solde de ces crédits, non affecté à l’ANFr, est soit reversé au budget général, soit consacré à l’indemnisation des opérateurs de diffusion de service de télévision en conséquence de l’abrogation des autorisations décidées par le Conseil Supérieur de l’Audiovisuel, dans le cadre de protocole signés avec eux conformément à l’article 41 de la LFI pour 2016, le montant de ces indemnisations étant confidentiels.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Le FNPCA, hormis son extinction programmée, de même que l’INPI, n’ont connu aucun événement significatif dans leur gestion financière et comptable au cours de l’exercice 2017.
 
@@ -1430,7 +1369,6 @@ Cette réduction, très sensible, des moyens alloués à Business France mérite
 responsables du programme : au 30 avril 2017, la DGT estimait, dans son point de situation, que « la prévision de consommation pour 2017 s’élève à 96,1 M€ en AE=CP et fait apparaître un dépassement de 1,96 M€ par rapport aux crédits disponibles » qui étaient alors encore de 94,2 M€. Il n’était donc guère logique, au vu de cette prévision d’insuffisance à fin avril, de réduire encore la dotation trois mois plus tard dans le décret d’avance de mi-juillet. Certes, grâce à des mesures de bonne gestion interne qui n’avaient pas été prises en compte dans les estimations intermédiaires, Business France a terminé l’année 2017 avec un solde légèrement excédentaire de près de un M€ contre un déficit de 4,6 M€ prévu au budget initial ;
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION ÉCONOMIE 63 -->
 
 - elle complète la chronique de forte décroissance de ce concours
 
@@ -1465,7 +1403,6 @@ La mission comporte 77 dépenses fiscales « à titre principal »59 dans le PLF
 [^59]: 59 68 sur le programme 134 et 9 sur le programme 305.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 2017 et le dépôt du PLF pour 2018, la dépense fiscale n° 820 102 relative à l’exonération de taxe intérieure sur la consommation finale d’électricité (TICFE), n’ayant plus d’incidence budgétaire à partir de 2016, a été supprimée et cinq dépenses fiscales relatives à la TTF ont été déclassées60 dans le PLF pour 2018 conformément à la recommandation de la Cour dans son rapport relatif à la TFF de juin 201761. Au total, les dépenses fiscales de la mission Économie sont estimées à 24,66 Md€62, dont 16,45 Md€ pour le seul CICE.
 
@@ -1484,7 +1421,6 @@ Ces augmentations ne sont pas compensées par la revue à la baisse de l’estim
 [^60]: 60 980101, 980102, 980103, 980104, 980105 61 S2017-1860 62 Chiffres révisés inscrits au titre de 2017 dans le RAP pour 2017 63 Le CICE est examiné au 2.7.2. 64 Contrairement au PLF pour 2016, l’estimation des dépenses fiscales relatives à la TTF, portées par le programme 305, n’ont été pas comptabilisées en PLF pour 2017 65 Le PLF pour 2018 prévoit pour 2018 une baisse de 7 % des dépenses fiscales hors CICE et une hausse de 27 % du CICE
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION ÉCONOMIE 65 -->
 
 En outre, on peut noter :
 
@@ -1503,7 +1439,6 @@ Cette situation est récurrente : la révision de l’estimation des dépenses f
 [^66]: 66 Mesures n° 120 402, 320 135, 320 141, 140 117, 110 216, 210 204, 400 202, 400 112, 210 324, 820 203.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ##### 2.7.2 Le CICE connaît une trajectoire haussière jusqu’à son remplacement en 2019
 
@@ -1544,7 +1479,6 @@ Jusqu’en 2015, les estimations de la dépense fiscale relative au CICE étaien
 [^67]: 67 Dont les rapports annuels sont disponibles sur www.strategie.gouv.fr 68 Hypothèses sous-jacentes au PLF pour 2018
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION ÉCONOMIE 67 -->
 
 Des évolutions méthodologiques ont été opérées par le ministère de l’économie et des finances à l’été 2014 pour affiner le modèle de prévision, en prenant en compte les effets budgétaires de cette mesure déjà mesurés69. Les incertitudes résiduelles se sont réduites, même si elles restent significatives en valeur absolue, une évolution d’un point de la masse salariale, du taux de recours au dispositif ou de l’imputation de la créance une année donnée représentant chacune un volume de l’ordre de 200 M€.
 
@@ -1559,7 +1493,6 @@ En termes d’impact du dispositif, le comité de suivi, tout en soulignant les 
 [^69]: 69 Le premier cycle complet d’imputation de la créance d’un exercice sera achevé en 2018, avec les derniers effets budgétaires de l’exercice 2013 70 Article n° 72 de la LFI pour 2017 71 Pour les créances 2017 d’IS : +1,8 Md€ en 2018, +0.2 Md€ en 2019, +0,2 Md€ en 2020, +0.8 Md€ en 2021 et +0,1 Md€ en 2022 72 Tenant notamment à ce que le CICE étant une mesure générale, on ne dispose pas d’un groupe « témoin » et à la difficulté de séparer l’effet du CICE de l’impact des réformes qui l’ont précédé
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 La transformation du CICE en baisse de charges
 
@@ -1576,7 +1509,6 @@ Comme l’a déjà relevé la Cour, l’estimation du coût des dépenses fiscal
 [^73]: 73 Le taux de défaillance reste toutefois plus élevé que la moyenne
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION ÉCONOMIE 69 -->
 
 ###### 2.7.3.1 L’estimation du coût des dépenses fiscales reste incomplète
 
@@ -1593,7 +1525,6 @@ Ces conférences devaient être une opportunité pour étudier des réductions d
 [^74]: 74 Une mesure jugée « non chiffrable » a une contribution nulle à l’estimation du coût total, sauf lorsqu’une évaluation est disponible pour l’une des deux années précédentes, et c’est alors ce chiffre qui est pris en compte. 75 Mesures n° 570101, 300204, 230601, 210307, 200307, 400101 et 530102. 76 Les opérations des chambres de compensation et du dépositaire central, les opérations de tenue de marché, les opérations réalisées dans le cadre de contrats de liquidité, les opérations intra-groupes et les opérations de restructuration, etc. 77 Seul un rapport d’évaluation a été prévu, mais non disponible, pour la conférence fiscale de 2016. Il concerne une mesure relative à l’amortissement exceptionnel des robots industriels, chiffrée à 2 M€
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Les dépenses fiscales de la mission Économie n’ont par ailleurs pas fait l’objet de revues de dépenses instaurées par l’article 22 de la LPFP pour 2014-2019.
 
@@ -1608,7 +1539,6 @@ A cet égard, il est regrettable que soit supprimé dans le PLF pour 2018 l’in
 [^78]: 78 Le rattachement de certaines dépenses fiscales au programme 305 reste contestable : tel est notamment le cas de la dépense fiscale n° 550 103 dont l’objectif déclaré est d’aider les personnes divorcées, de celle dont l’objectif est de favoriser les prêts familiaux (dépense fiscale n° 140 125) et de celle dont l’objectif est de favoriser les dons aux organismes d’intérêt général (dépense fiscale n° 530 102)
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION ÉCONOMIE 71 -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -1631,7 +1561,6 @@ La gestion des crédits du programme 343 par la CDC ne permet pas la mise en œu
 [^79]: 79 Convention du 29 décembre 2015 entre l’État et la CDC relative à la gestion des fonds du PIA (action « Développement de l'économie numérique ») et du PFTHD 80 Convention du 28 décembre 2016 portant avenant entre l’État et la CDC relative à la gestion des fonds du PIA (action « Développement de l'économie numérique ») et du PFTHD
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Après consolidation des données de la CDC et de la DGE, le cumul des paiements pour les réseaux d’initiative publique s’élève, fin 2017, à 237,6 M€. Le cumul des engagements depuis 2010 atteint 3 069,5 M€.
 
@@ -1644,7 +1573,6 @@ Enfin, des autorisations d’engagement sont rendues disponibles après un retra
 -une phase 2 où le projet définitif est présenté. L’accord donné vaut « engagement définitif de l’État sur un montant maximal ». Entre les deux phases, le montant de la subvention peut varier à la hausse ou à la baisse selon les caractéristiques retenues in fine (part des financements privés, nombre de prises, taux d’équipement en fibre, etc). Les autorisations d’engagement, qui n’ont plus cette qualité dès lors qu’elles sont gérées par la CDC, sont consommées lors de la phase 1, puis à nouveau en phase 2 si le montant définitif est supérieur au montant prévisionnel. Elles sont reprises si le montant est inférieur, puisque c’est par soustraction entre l’ensemble des autorisations d’engagement disponibles (dont celles rendues disponibles par ces « moindres engagements ») et l’ensemble des besoins que le montant de l’engagement juridique différentiel est calculé. Cette pratique conduit à ce que, dans le cas où le montant définitif est inférieur au montant prévisionnel, des autorisations d’engagement consommées en phase 1 soient rendues disponibles pour d’autres engagements, ce que la mise en œuvre des dispositions de l’article du décret GBCP81 ne permettrait pas dès lors que les phases 1 et 2 n’ont pas lieu au cours de la même année budgétaire.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION ÉCONOMIE 73 -->
 
 L’application des règles budgétaires aurait donc pour conséquence d’augmenter le besoin en AE : dans le cas des réseaux d’initiative publique, le montant cumulé des engagements fin 2017 atteindrait, sans « recyclage » des « autorisations d’engagements » reprises, 3 737,34 M€, contre 3 069,23 M€ dans le calcul effectué par la DGE. 668,11 M€ ont ainsi été engagés sans AE disponibles depuis 2014, dont 369,96 M€ en 2017. A titre de comparaison, ce montant est supérieur à l’intégralité des AE consommées en 2017 sur le programme 343 pour le très haut débit fixe (366 M€).
 
@@ -1684,7 +1612,6 @@ Cette pratique des reprises d’AE a une incidence sur la capacité de prévisio
 [^81]: 81 Décret n° 2012-1246 du 7 novembre 2012 relatif à la GBCP
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ###### 3.1.2.2 Des pratiques budgétaires contestables
 
@@ -1701,7 +1628,6 @@ Par ailleurs, lors de la création de l’Agence du numérique en 2014, il a ét
 [^82]: 82 Réponse de la DGE au questionnaire adressé par la Cour des comptes, 12 janvier 2018 83 Les notes signées de la secrétaire générale de la DGE accompagnant les comptes rendus de gestion du programme à l’attention du CBCM font explicitement mention de dépenses hors RIP (note du 17 mai 2017 et note du 18 septembre 2017) 84 Réunion interministérielle du 31 janvier 2014, « Préfiguration de l’Agence du numérique »
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION ÉCONOMIE 75 -->
 
 ### 3.2 La démarche de performance
 
@@ -1722,7 +1648,6 @@ La performance du programme 134 est difficile à mesurer, avec la plupart des d�
 La diversité des politiques portées par le programme, l’éclatement de son pilotage entre trois directions du MEF (DGT, DGE, DGCCRF) ainsi que plusieurs opérateurs ou AAI, l’évolution constante de son périmètre et les incessants changements de nomenclature, et l’hétérogénéité de ses objectifs, créent une grande confusion, qu’illustrent bien les énoncés des objectifs et des indicateurs eux-mêmes.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Le ministère assume cette situation en considérant que « le programme 134 comporte des indicateurs de performance macro- économique dont la réalisation ne dépend pas uniquement des crédits consommés en son sein ; ces crédits budgétaires contribuent de façon assez indistincte et transverse à la mise en œuvre de l’ensemble des objectifs de performance ». L’une des conséquences de cette approche holistique est qu’« il n’existe pas de corrélation directe et immédiate entre le dispositif d’évaluation de la performance des politiques publiques du programme et les crédits budgétaires qui lui sont affectés ».
 
@@ -1733,7 +1658,6 @@ La Cour peut admettre qu’un objectif macro-économique dispose de moyens trans
 Ces handicaps méthodologiques étant identifiés, les objectifs et indicateurs du programme 134 se présentent comme suit en 2017 :
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION ÉCONOMIE 77 -->
 
 <!-- tableau id=p077-t195 pages=77 -->
 - **Titre** : Tableau n° 20 : Objectifs et indicateurs du programme 134
@@ -1753,7 +1677,6 @@ Pour les indicateurs 1.1., 1.2 et 2.1., il a fallu attendre les chiffres du RAP 
 Pour l’indicateur 2.1, l’efficience du financement public de Business France est mesurée par « le ratio entre le financement de l’État d’une part et le nombre de nouveaux courants d’affaires conclus par les entreprises bénéficiaires de prestations individuelles, ou utilisatrices du volontariat international en entreprises (VIE) et le nombre de projets d’investissements aboutis d’autre part ». Plus grand est le nombre des nouveaux courants d’affaires et le nombre des projets d’investissements aboutis, plus petit est le ratio, et c’est sa réduction qui est considérée comme un progrès. La pertinence du ratio n’est pas avérée car une augmentation du nombre d’opérations financées par la dotation budgétaire peut être le signe d’un émiettement plutôt que d’une meilleure efficacité.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 En tout état de cause, l’évolution du ratio en 2017 n’est pas encore disponible.
 
@@ -1770,7 +1693,6 @@ Les quatre objectifs du programme 220 de l’Insee et les quatre indicateurs qui
 Ils ont été en constant progrès sur 5 ans et ont tous été largement atteints en 2017 :
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION ÉCONOMIE 79 -->
 
 <!-- tableau id=p079-t194 pages=79 -->
 - **Titre** : Tableau n° 21 : Objectifs et indicateurs du programme 220
@@ -1794,7 +1716,6 @@ Alors que ces objectifs et indicateurs suscitaient la satisfaction, l’administ
 - sur l’efficience de l’enquête emploi continu, l’administration souligne que cet indicateur « a subi ces dernières années beaucoup de perturbations externes liées à des évolutions législatives (changement du statut des enquêteurs) ou des événements extérieurs (prescription complémentaire d’Eurostat) qui rendent difficile l’interprétation des résultats ».
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Deux nouveaux indicateurs sont introduits à compter de 2018 afin d’inscrire la démarche de performance de l’Insee en cohérence avec les orientations de son plan stratégique « Insee horizon 2025 » :
 
@@ -1821,7 +1742,6 @@ La Cour formule trois observations sur cette évolution des objectifs et indicat
 Les objectifs et les indicateurs du programme 305 sont précis et documentés. Ils sont toutefois d’une nature très différente, selon qu’ils mesurent une performance qualitative (la fiabilité des prévisions de la DGT) ou quantitative (le processus de traitement des dossiers de surendettement par la Banque de France).
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION ÉCONOMIE 81 -->
 
 Les principales observations (cf. tableau infra) sont les suivantes :
 
@@ -1838,7 +1758,6 @@ Les principales observations (cf. tableau infra) sont les suivantes :
 France, sa performance est contrastée : le nombre de dossiers traités par agent augmente (165 au lieu de 154, grâce à la baisse du nombre des agents), mais le délai de traitement aussi (4,11 mois au lieu de 3,7) et le coût par dossier (1 033 € au lieu de 883 € prévus). L’administration explique ces écarts par le « stockage » de 20.000 dossiers pour tenir compte des lois « Sapin 2 » du 9 décembre 2016 et « modernisation de la justice » du 18 novembre 2016, qui ont changé certaines dispositions applicables. Hors effet de stockage, le délai de traitement moyen aurait été stable à 3,65 mois. Si l’explication du « stockage » est mathématiquement acceptable, le coût de traitement moyen des dossiers de surendettement ne cesse de progresser, passant de 870 € en 2014 à 1 033 € en 2017, soit près de 20 % de dérive en trois ans. Cette évolution provient des coûts informatiques et immobiliers, qui ont augmenté du fait des investissements réalisés en 2016-2017 et qui sont à court terme faiblement corrélés au volume des dossiers traités. Force est de constater que la convention passée en 2016 entre le Trésor et la Banque de France, motivée notamment par la recherche d’une meilleure productivité, n’apporte pas tous les effets escomptés à ce stade.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ###### La Cour recommande à l’administration et à la Banque de France de réexaminer les conditions économiques de traitement des dossiers de surendettement pour en réduire le coût moyen.
 
@@ -1856,7 +1775,6 @@ France, sa performance est contrastée : le nombre de dossiers traités par agen
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION ÉCONOMIE 83 -->
 
 ##### 3.2.4 L’indicateur de performance du programme 343 est partiel et sa définition doit être clarifiée
 
@@ -1877,7 +1795,6 @@ La base de données utilisée pour les logements est celle de l’Insee87 et cel
 [^85]: 85 3ème Conférence annuelle du PFTHD, dossier de presse, mardi 28 juin 2016 86 Observatoire des marchés des communications électroniques – Service fixes haut et très haut débit, ARCEP, 3ème trimestre 2017 87 Logement en 2014, Recensement de la population – Base indicateurs de la fiche synthétique, Insee, juin 2017 88 Base Sirene des entreprises et de leurs établissements (SIREN, SIRET), Insee, base du 1er décembre 2017 89 Décision n° 2013-1475 de l’ARCEP du 10 décembre 2013 modifiant la liste des communes des zones très denses établie par la décision n° 2009-1106 du 22 décembre 2009
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ###### Tableau n° 2 : Nombre de logements et locaux professionnels
 
@@ -1906,7 +1823,6 @@ Le chiffrage en valeur absolue n’est ainsi pas harmonisé entre l’ARCEP, qui
 [^90]: 90 Projet de décision fixant un encadrement tarifaire de l’accès à la boucle locale cuivre pour les années 2018 à 2020, 5 octobre 2017
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION ÉCONOMIE 85 -->
 
 <!-- tableau id=p085-t145 pages=85 -->
 |  |
@@ -1919,7 +1835,6 @@ Le chiffrage en valeur absolue n’est ainsi pas harmonisé entre l’ARCEP, qui
 [^91]: 91 3e Conférence annuelle du PFTHD, dossier de presse, mardi 28 juin 2016 92 17,7 millions selon l’observatoire du très haut débit, en combinant les locaux raccordés à la fibre (10,3 millions), au câble et au THD sur réseau cuivre (VDSL2). Observatoire des marchés des communications électroniques – Service fixes haut et très haut débit, ARCEP, 4ème trimestre 2017
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : Nombre de prises FttH déployées au troisième trimestre 2017 (en millions) comparé au nombre total de locaux, et
 
@@ -1961,7 +1876,6 @@ Source : Cour des comptes, d’après données ARCEP (total), observatoire du tr
 Le PFTHD prévoyait initialement un taux de déploiement de la fibre de 100 % pour la zone d’initiative privée (zone très dense et moyennement dense) mais l’atteinte de cet objectif n’est actuellement pas suivie. Même si l’indicateur actuel rend compte de l’effet de la mobilisation des crédits du programme 343, il serait utile que le Parlement puisse être complétement informé de l’atteinte de l’objectif du PFTHD, qui porte également sur la part des logements et locaux professionnels de la zone d’intervention privée. Sans procéder à la création d’un nouvel indicateur de performance, une mention, dans la documentation budgétaire, des données existantes, permettrait une information plus complète du Parlement. La DGE partage cet objectif et indique que « les données de l’observatoire de l’ARCEP relatives au déploiement en zone d’initiative privée pourront être intégrées à l’indicateur de performance du programme ».
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION ÉCONOMIE 87 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -1984,7 +1898,6 @@ Mise en œuvre en cours : les responsables administratifs de la mission Économi
 Les trois premières affirmations ne convainquent que partiellement, car elles sont en grande partie la répétition de processus existant depuis déjà plusieurs années dans le cadre de la LOLF. En revanche, la dernière concernant « Action publique 2022 » est une véritable innovation, conduite avec un souci prononcé de révision des politiques publiques et une exigence accrue de justification des programmes. La Cour peut donc considérer que cette démarche, propre au début d’un quinquennat, correspond bien à l’attente d’une révision stratégique des programmes.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Recommandation n° 2 : transférer l’aide au transport de presse vers le programme 180 – presse.
 
@@ -2003,7 +1916,6 @@ Recommandation n° 3 :  évaluer les principaux dispositifs d’intervention (FI
 Recommandation n° 4 : compléter les documents budgétaires (PAP et RAP) par des éléments de justification au premier euro pour les mesures fiscales les plus significatives, en lien avec les objectifs du programme auquel elles se rattachent.
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION ÉCONOMIE 89 -->
 
 Mise en œuvre incomplète, l’administration fournissant trois exemples de fiabilisation accrue de l’estimation des dépenses fiscales, ce qui ne correspond qu’imparfaitement à la demande de la Cour sur la justification de ces dépenses par rapport à leurs objectifs :
 
@@ -2020,7 +1932,6 @@ Non mise en œuvre, le secrétariat général des ministères économiques et fi
 La Cour ne maintient pas cette recommandation.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ### 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2017
 
@@ -2037,19 +1948,16 @@ Recommandation n° 4 : renforcer l’estimation et l’évaluation des mesures f
 Recommandation n° 5 : modifier l’architecture de gestion du programme 343, en procédant soit à une ré-internalisation de cette gestion, soit à l’établissement d’une convention de mandat dans le cadre défini par la loi du 20 décembre 2014 (nouvelle recommandation)
 
 <!-- p. 91 -->
-<!-- entete-page: MISSION ÉCONOMIE 91 -->
 
 ##### Glossaire
 
 AAI autorité administrative indépendante ACPE agence pour la création d’entreprises AENE autorisation d’engagement non engagée AFE agence France entrepreneurs AFT agence France Trésor ANFr agence national des fréquences APE agence des participations de l’État ARCEP autorité de régulation des communications électroniques et des postes ASP agence de services et de paiement CAS PFE compte d’affectation spéciale « participations financières de l’État » CBCM contrôleur budgétaire et comptable ministériel CDC caisse des dépôts et consignations CGEIET conseil général de l’économie, l’industrie, l’énergie et des technologies CICE crédit d’impôt en faveur de la compétitivité et de l’emploi CRE conseil de régulation de l’énergie CTI centre technique industriel DFR dotation forfaitaire de recensement DLF direction de la législation fiscale DGCCRF direction générale de la consommation, de la concurrence et de la répression des fraudes DGE direction générale des entreprises DGT direction générale du trésor EPARECA établissement public national d’aménagement et de restructuration des espaces commerciaux et artisanaux FISAC fonds d’intervention pour les services, l’artisanat et le commerce FNPCA fonds national de promotion et de communication de l’artisanat FSN fonds national pour la société numérique GBCP gestion budgétaire et comptable publique GENES groupe national des écoles d’économie et statistique Insee institut national de la statistique et des études économiques IEDOM institut d’émission des départements d’outre-mer IEOM institut d’émission d’outre-mer IERF institut européen de régulation financière INPI institut national de la propriété industrielle ITERG institut des corps gras LFI loi de finances initiale LFR loi de finances rectificative PFTHD plan France très haut débit PIA programme d’investissements d’avenir PLF projet de loi de finances PPCR parcours professionnels, carrières et rémunérations
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 RIP réseau d’initiative publique TdF télédiffusion de France TFA taxe fiscale affectée TTF taxe sur les transactions financières
 
 <!-- p. 93 -->
-<!-- entete-page: MISSION ÉCONOMIE 93 -->
 
 ##### Les principes du CICE
 
@@ -2070,7 +1978,6 @@ Le CICE fait l’objet d’un dispositif spécifique de suivi et d’évaluation
 [^93]: 93 Un système de préfinancement piloté principalement par BPIFrance a été mis en place pour permettre notamment aux PME de bénéficier d’un apport de trésorerie dès l’année du versement des salaires 94 Cette obligation ne concerne pas les entreprises qui relèvent de la MSA (mutualité sociale agricole)
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : Les principes du CICE
 

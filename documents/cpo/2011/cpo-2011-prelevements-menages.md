@@ -50,7 +50,6 @@ Le Conseil des prélèvements obligatoires est chargé d'apprécier l'évolution
 M. Robert BACONNIER, président et délégué général de l’association nationale des sociétés par actions, Mme Anne BOLLIET, inspectrice générale des finances, M. François CALVARIN, président directeur général de SOURIAU, M. Jean-François CHADELAT, directeur du fonds de financement de la protection complémentaire de la couverture universelle du risque maladie, M. Éric CHANEY, chef économiste d'AXA, M. Jean-Pierre COSSIN, conseiller maître à la Cour des comptes, M. Alain CHAPPERT, inspecteur général de l’INSEE, M. Dominique DULIN, conseiller à la Cour de cassation, M. Michel DURAFFOURG, inspecteur général des affaires sociales, Mme Marie-Anne FRISON-ROCHE, professeure agrégée des facultés de Droit, professeur des Universités à l’Institut d’Études politiques de Paris, M. Gérard GILMANT, directeur de l’URSSAF de la Seine-Maritime, M. Alain GUBIAN, directeur statistique et directeur financier de l’agence centrale des organismes de sécurité sociale, M. Philippe MARTIN, conseiller d'État, M. Gilles de ROBIEN, ancien ministre, Ambassadeur chargé de la promotion, de la cohésion sociale, délégué du Gouvernement auprès de l'Organisation internationale du travail, M. Gérard MOISSELIN, préfet, M. Alain TRANNOY, professeur agrégé des facultés d'économie, directeur d'études à l’École des hautes études en sciences sociales,
 
 <!-- p. 4 -->
-<!-- entete-page: 6 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le secrétariat du Conseil des prélèvements obligatoires est assuré par : Mme Catherine DÉMIER, conseillère maître à la Cour des comptes, secrétaire générale du Conseil des prélèvements obligatoires,
 
@@ -75,7 +74,6 @@ Par ailleurs, ont été auditionnés par le Conseil : M. Gabriel ZUCMAN, cherche
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: 8 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- sommaire -->
 - Chapitre II La redistributivité globale du système socio-fiscal en 2009 I. Appréciation d’ensemble du système socio-fiscal………………………………………… — p. 156
@@ -101,7 +99,6 @@ Par ailleurs, ont été auditionnés par le Conseil : M. Gabriel ZUCMAN, cherche
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 9 -->
 
 <!-- sommaire -->
 - PRINCIPALES CONSTATIONS I. Définitions et préalables méthodologiques………………………………………………... — p. 353
@@ -144,7 +141,6 @@ Le champ de l’étude conduite par le CPO ne couvre pas tous les effets redistr
 [^1]: 1 Dans ce rapport, par souci de concision, le système français des prélèvements et transferts est désigné par l’expression « système socio-fiscal ».
 
 <!-- p. 9 -->
-<!-- entete-page: 12 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le premier est constitué par les interventions de nature réglementaire. Celles-ci ne se traduisent pas nécessairement par des recettes, ou des dépenses publiques, mais peuvent avoir des effets redistributifs, plus ou moins importants selon les cas. Il en va ainsi de la fixation de certains prix sur les marchés de biens ou services, ou des facteurs de production, tels que, par exemple, la fixation d’un salaire minimum. Il en va de même des obligations applicables à certains employeurs en matière d’épargne salariale (participation, intéressement), des réglementations applicables à certaines activités qui ont pour effet, et/ou pour objet, d’en restreindre l’accès2. Il peut s’agir enfin d’obligations, ou d’interdictions, qui affectent, volontairement ou involontairement, la rentabilité de certaines activités, et donc les revenus de ceux qui y prennent part3.
 
@@ -177,7 +173,6 @@ En matière d’impôt sur le revenu, les statistiques diffusées sous forme dé
 [^4]: 4 Les déciles (au nombre de 9 : D1 à D9) partagent une distribution en dix parties d’effectifs égaux. La médiane (D5) partage une distribution en deux parties égales. Le premier décile est le seuil en dessous duquel se situent les 10% inférieurs d’une distribution. Le dernier décile est le seuil au-delà duquel se trouve les 10% supérieurs d’une distribution. Les déciles peuvent subdivisés en centiles, millimes etc...Du fait de la largeur de la distribution au-delà de D9 lorsque cette distribution porte sur le revenu, ou le patrimoine des ménages, cette subdivision ne présente d’intérêt que s’agissant de la partie supérieure de la distribution. Par commodité rédactionnelle, l’expression « les ménages appartenant au premier décile » désigne dans le rapport les ménages situés en deçà du premier décile; l’expression « les ménages appartenant au cinquième décile » désigne les ménages situés entre le quatrième et le cinquième décile ; l’expression « les ménages appartenant au dernier décile » désigne ceux situés au-delà du neuvième décile.
 
 <!-- p. 11 -->
-<!-- entete-page: 14 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 S’agissant de l’impôt de solidarité sur la fortune (ISF), les statistiques mises en ligne sur le site de la direction générale des finances publiques portent seulement sur la répartition, selon une base géographique, du nombre de redevables et du montant de l’impôt qu’ils ont acquitté.
 
@@ -210,7 +205,6 @@ Le rapport se compose de trois parties :
 lequel s’inscrit l’étude du Conseil, en l’explicitation des concepts et définitions utilisés, de celle de la méthodologie suivie, enfin des  principaux enseignements et limites de l’analyse économique pertinents vis-à-vis de l’objet du rapport ; 6 L’ISF a pu être pris en compte dans le chapitre portant sur la redistributivité globale du système socio-fiscal en 2009, mais non dans celui portant sur l’évolution de sa progressivité entre 1990 et 2009. 7 Bien que le terme ne figure dans aucun dictionnaire, il est ici employé pour désigner l’ampleur des effets redistributifs du système socio-fiscal selon différentes dimensions, essentiellement, dans le rapport, selon un plan vertical (c'est-à-dire selon le niveau de vie, ou de  revenu, voire de patrimoine), qu’horizontal (c'est-à-dire par exemple entre les ménages sans enfant, et ceux comportant des enfants).
 
 <!-- p. 13 -->
-<!-- entete-page: 16 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 − la deuxième analyse d’une part l’évolution de la progressivité
 
@@ -243,7 +237,6 @@ Le revenu disponible moyen des 10% disposant des  revenus les plus faibles étai
 [^8]: 8 OCDE : « Growing unequal ? », 2008. 9 OCDE-30.
 
 <!-- p. 16 -->
-<!-- entete-page: 20 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Selon ce rapport, les écarts de revenus disponibles auraient commencé à croître aux Etats-Unis dans les années 1970. Elles ont ensuite crû au Royaume Uni, puis dans plusieurs pays européens, dont les pays nordiques. Depuis le début des années 2000, c’est en Norvège, en Allemagne, au Canada et aux Etats-Unis que ces écarts ont le plus augmenté.
 
@@ -274,7 +267,6 @@ Dans sa dernière étude14, l’INSEE confirme que les fractiles supérieurs ont
 [^13]: 13 Pour la première fois, l’édition 2010 des Revenus et patrimoine des ménages de l’INSEE inclut des statistiques sur la distribution des revenus au sein du dernier décile de revenus, en « zoomant » jusqu’aux 0,01 % les plus aisés. Il en va de même de la suivante publiée en avril 2011. Ces statistiques utilisent les mêmes sources fiscales que l’étude de C. Landais, mais les revenus moyens par tranche y sont calculés par unité de consommation (u.c) 14 « Les revenus et le patrimoine des ménages », avril 2011, Op Cit.
 
 <!-- p. 18 -->
-<!-- entete-page: 22 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°2 : Évolution de la part du revenu total des foyers
 
@@ -377,7 +369,6 @@ Il existe deux définitions possibles de la progressivité d’un prélèvement 
 [^17]: 17 Jusqu’à ce que le taux marginal supérieur soit atteint. 18 Un prélèvement proportionnel au montant du revenu qui ne s’applique qu’au-delà d’un seuil donné est un prélèvement dont le taux moyen d’imposition croît avec le revenu sans que le taux marginal d’imposition ne soit croissant.
 
 <!-- p. 22 -->
-<!-- entete-page: 26 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Si le taux moyen d’imposition représente une fraction constante du revenu, il s’agit d’un prélèvement proportionnel à ce dernier.
 
@@ -416,7 +407,6 @@ réduira la progressivité de l’impôt car l’avantage est d’autant plus im
 [^23]: 23 V. Partie III, chapitre II. 24 V. Partie III, chapitre II. 25 Le fait que l’épargne puisse être en partie consommée lors d’une période ultérieure est analysé dans la Partie III du présent rapport.
 
 <!-- p. 24 -->
-<!-- entete-page: 28 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 déduction du montant de l’impôt calculé à partir du barème, par exemple au titre des frais de garde d’enfants de moins de 7 ans ou encore au titre des dons aux œuvres dans le cas de l’IR, le dispositif est au contraire, a priori, progressif car il autorise le même abattement pour tous les ménages quelle que soit leur tranche d’imposition et donc quels que soient leurs revenus. Etant cependant limité au montant d’impôt ex ante calculé sur le barème, le redevable ne peut en bénéficier qu’à hauteur de ce montant et ceux qui sont non-imposables ne peuvent pas en bénéficier. Ceci exclut environ la moitié des redevables au titre de l’IR, et limite l’avantage dont peuvent bénéficier ceux qui ne sont que faiblement imposés. Ces limitations font donc de la réduction d’impôt un mécanisme potentiellement régressif ; − si l’avantage fiscal prend la forme d’un crédit d’impôt dont le
 
@@ -445,7 +435,6 @@ Les statisticiens ont recours à divers indices permettant de rendre compte du c
 [^29]: 29 Et inversement, ceux qui disposent de revenus plus faibles supportent-ils un taux d’imposition plus faible ? 30 En deçà de ce seuil, son taux est égal à zéro. Il s’ensuit que le taux effectif d’imposition croît avec le revenu pour se rapprocher asymptotiquement du taux d’imposition applicable aux revenus situés au-delà du seuil. Cet impôt serait donc à classer parmi les impôts progressifs au terme de la définition retenue dans le présent rapport. 31 C'est-à-dire mesurer comment évolue le rapport D9/D1 après application de l’impôt. De même, est couramment utilisé le rapport entre le revenu moyen des deux derniers déciles et celui du revenu moyen des deux premiers (S80/S20), avant et après impôt.
 
 <!-- p. 26 -->
-<!-- entete-page: 30 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Lorsque l’on analyse une répartition à un instant donné, que l’on fait une « photographie » des effets des prélèvements obligatoires, comme c’est le cas dans le chapitre II de la Partie II, ou de ceux d’un impôt particulier tel que l’IR, comme c’est le cas dans le premier chapitre de la partie III, alors progressivité et concentration vont de pair : le produit d’un impôt progressif est nécessairement concentré. Mais un impôt dont le produit est plus concentré qu’un autre n’est pas nécessairement plus progressif35.
 
@@ -478,7 +467,6 @@ Le graphique figurant ci-dessous, extrait du rapport que le Conseil des prélèv
 [^36]: 36 Conseil des prélèvements obligatoires : « La fiscalité locale » (mai 2010).
 
 <!-- p. 28 -->
-<!-- entete-page: 32 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°4 : Taxe d’habitation en proportion du revenu
 
@@ -527,7 +515,6 @@ Nonobstant les difficultés à classer certains prélèvements liées au caract�
 [^39]: 39 La dernière revalorisation générale date de 1970. Un projet de réforme a échoué au début des années 1990. Cependant, la DGFIP a entrepris dernièrement, sur quatre départements, une expérimentation visant à réviser les bases d’imposition concernant les fonds de commerce, susceptible d’être par la suite étendue en ce qui concerne ces fonds, puis éventuellement généralisée aux autres biens immobiliers. 40 « La fiscalité locale », mai 2010, CPO.
 
 <!-- p. 30 -->
-<!-- entete-page: 34 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En effet, les prélèvements dont le poids relatif était le plus important étaient proportionnels au revenu ; la part de ceux qui étaient dégressifs était plus réduite et ceux qui étaient progressifs pesaient peu dans le total.
 
@@ -568,7 +555,6 @@ Les dépenses peuvent donc elles aussi être classées en fonction de leur carac
 décroissante des revenus des bénéficiaires peuvent ainsi être classées parmi les dépenses progressives. Elles participent au caractère progressif du système socio-fiscal. Ainsi, une allocation universelle, d’un même montant forfaitaire, versée sans conditions de ressources, est une dépense progressive puisque son montant constitue une fraction décroissante du revenu au fur et à mesure que ce dernier progresse. A fortiori, une allocation d’un montant forfaitaire, mais sous conditions de ressources, est plus progressive puisque concentrée exclusivement sur ceux qui disposent de revenus inférieurs au plafond. A titre d’exemples, les allocations de logement, le Revenu de solidarité active (RSA) ou la Prime pour l’emploi (PPE) sont des dépenses progressives. Les prestations en espèces sont donc toutes des dépenses progressives et le rapport montre d’ailleurs que les effets redistributifs verticaux de celles qui figurent dans le champ de l’étude sont particulièrement importants ; − celles qui sont attribuées proportionnellement au revenu est
 
 <!-- p. 32 -->
-<!-- entete-page: 36 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 proportionnelle à leur niveau de revenu peuvent être classées parmi les dépenses proportionnelles. De même que les prélèvements proportionnels ne modifient pas la répartition des revenus, les dépenses proportionnelles ne modifient pas davantage celle-ci. Elles n’ont donc pas d’effet redistributif vertical. Pour des raisons explicitées dans l’annexe n° 3, il paraît légitime, par exemple, de classer les dépenses régaliennes42 parmi celles-ci ; − enfin, celles dont le montant croît avec le niveau de revenu ou
 
@@ -595,7 +581,6 @@ S’agissant de leur poids, ces dépenses sont d’une ampleur très variable se
 [^45]: 45 Voir par exemple à ce sujet « La redistribution en 2009 », M.C. Cazenave, V. Bonnefoy, A. Eidelman et T. Razafindranovona, in « France, Portrait Social », INSEE Références, édition 2010. Une autre étude de l’INSEE montre que les transferts en nature (santé, éducation et logement) contribuent davantage à la réduction des inégalités de niveau de vie que les prestations monétaires prises en compte dans le présent rapport (voir Amar E., Beffy M., Marical F. et Raynaud E., « Les services publics de santé, éducation et logement contribuent deux fois plus que les transferts monétaires à la réduction des inégalités de niveau de vie », in « France, portrait social », INSEE Références, édition 2008.
 
 <!-- p. 34 -->
-<!-- entete-page: 38 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En effet, en Allemagne, cette augmentation atteint près de 16% ; au Japon, elle est légèrement supérieure à 16% ; en Italie, elle est légèrement supérieure à 17% ; au Royaume Uni, cette augmentation est légèrement supérieure à 21%. En France, elle atteint près de 23%, reflétant l’importance de ces transferts en nature46.
 
@@ -634,7 +619,6 @@ L’analyse de la redistribution dans sa dimension verticale, c'est-à-dire par 
 [^48]: 48 Selon l’INSEE, en 2008, le niveau de vie des personnes appartenant à des ménages comportant un couple et trois enfants ou plus était en moyenne de 19 620 €, alors que le niveau de vie moyen était de 22 110 €. Le niveau de vie moyen des personnes appartenant à une famille monoparentale était inférieur au niveau de vie moyen quel que soit le nombre d’enfants, l’écart croissant avec le nombre d’enfants. In INSEE : « les revenus et le patrimoine des ménages » (avril 2011). 49 S. Le Laidier, : « Les transferts en nature atténuent les inégalités de revenus », INSEE, novembre 2009.
 
 <!-- p. 36 -->
-<!-- entete-page: 40 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cette dimension verticale fait habituellement référence à la progressivité50. Tous les prélèvements qui ne sont pas proportionnels aux revenus ont pour effet et/ou pour objet de modifier leur distribution. Lorsqu’un prélèvement est progressif par rapport au revenu, il modifie cette distribution en réduisant les écarts existant entre les différents niveaux de revenus ; autrement dit, il réduit les inégalités de revenus. C’est par exemple le cas de l’IR ou de l’ISF. Lorsque le prélèvement est dégressif (ou régressif) par rapport au revenu, il augmente les inégalités de revenus. C’est par exemple le cas de la TVA, et plus encore des accises qui sont des droits fixes. Symétriquement, les dépenses publiques, ou les atténuations d’imposition, qui ne sont pas proportionnelles aux revenus, modifient également leur distribution, mais dans le sens opposé à celui des prélèvements. Alors qu’un prélèvement forfaitaire, par exemple une accise, est régressif, une prestation forfaitaire, par exemple les allocations familiales, est progressive.
 
@@ -663,7 +647,6 @@ Le principe d’équité s’applique également à cette dimension horizontale.
 [^53]: 53 Une décision postérieure du Conseil constitutionnel (DC n° 97-388 du 20 mars 1997) indique de même (à propos d’une disposition prévoyant que les versements des salariés aux plans d’épargne retraite seront déductibles de leur rémunération nette, diminuant d’autant les sommes à déclarer à l’impôt sur le revenu) : « l’avantage fiscal n’est pas de nature à porter atteinte au principe de la progressivité de l’impôt ». 54Pour une opinion sensiblement divergente de la doctrine, V. l’étude de M. Tirard (« pour une autre approche de la progressivité de l’impôt : à propos de la loi TEPA », Droit Fiscal n° 47, 19 novembre 2009). Est relevé le fait que le Conseil constitutionnel a employé l’expression « imposition globale des personnes physiques », sans mentionner stricto sensu l’IR.
 
 <!-- p. 38 -->
-<!-- entete-page: 42 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 3 - La redistribution selon d’autres dimensions
 
@@ -700,7 +683,6 @@ De ce fait, la progressivité de l’impôt appréciée à l’aune de son barè
 [^58]: 58 La question de la redistribution intergénérationnelle a été traitée dans le rapport du CPO : « La répartition des prélèvements obligatoires entre générations et la question de l’équité intergénérationnelle » (novembre 2008).
 
 <!-- p. 40 -->
-<!-- entete-page: 44 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 5 - Des effets redistributifs nécessairement imbriqués
 
@@ -739,7 +721,6 @@ Doivent être clairement distinguées, s’agissant de redistribution, les dispo
 [^59]: 59 L’échelle d’Oxford attribue 0,7 UC au deuxième adulte d’un ménage. 60 Pour déterminer le niveau de vie, l’INSEE utilise au dénominateur le revenu disponible du ménage, mais d’autres approches sont également possibles (Cf. Partie II chapitre 1). 61 Pour calculer le taux d’effort, on divise au numérateur les prélèvements par le nombre d’UC du ménage et, au dénominateur, le revenu du ménage également par ce même nombre d’unités de consommation (c'est-à-dire par le niveau de vie). 62 In « Fiscalité et redistribution », Rapport du Conseil d’analyse économique, 1998, pages 14-15.
 
 <!-- p. 42 -->
-<!-- entete-page: 46 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Encadré n° 3 : Extrait du rapport « Fiscalité et redistribution » « La distinction essentielle est à effectuer entre les opérations de redistribution « transversale » qui transfèrent du pouvoir d’achat entre des individus différents et des opérations « longitudinales » qui redistribuent du pouvoir d’achat d’un individu à lui-même à un autre point du temps. Financer des allocations logement aux moins favorisés par un impôt progressif sur le revenu peut être considéré comme une opération de redistribution transversale entre des ménages se situant dans la moitié supérieure de la distribution supérieure des revenus et des ménages se trouvant dans la moitié inférieure63. En revanche, acquitter une cotisation de retraite dans un système actuariellement équilibré peut être considéré comme un transfert que l’on se fait à soi-même dans le futur, et ceci, même si le produit de cette cotisation finance effectivement les retraités d’aujourd’hui. En effet, si le système était réellement neutre d’un point de vue actuariel, chacun recevrait au total sur sa période de retraite la somme capitalisée de l’ensemble des contributions apportées au cours de sa vie active64. Le système de retraite n’aurait donc absolument rien de distributif et serait indiscernable d’un plan d’épargne retraite ou d’assurance vie. « Un support institutionnel évident de la distinction précédente est la séparation que l’on peut faire entre toutes les prestations dites « contributives », c'est-à-dire conditionnées par le paiement de contribution durant une période de temps préalable et selon les conditions spécifiées, et les prestations non assorties de telles conditions. Seule une personne qui a acquitté durant un certain temps des cotisations de chômage a le droit à une indemnité, selon un barème préétabli, si elle perd son emploi. Jusqu’à récemment, seule une famille dont l’un des membres avait cotisé à l’assurance maladie pouvait bénéficier des prestations correspondantes. En revanche, il n’est pas besoin d’avoir contribué à une caisse quelconque pour pouvoir bénéficier de l’allocation logement, de l’aide aux parents isolés ou du revenu minimum d’insertion. Inversement, le fait d’avoir acquitté scrupuleusement durant un certain nombre d’années son impôt sur le revenu ou, de façon moins perceptible, la TVA sur ses dépenses de consommation n’ouvre droit à aucune prestation particulière. « En théorie, les choses semblent donc simples : on aurait deux types de redistribution. D’un côté le système d’assurances sociales opère une redistribution instantanée entre les cotisants et ceux qui sont touchés par les risques assurés : chômage, maladie, retraite. De l’autre, des prélèvements de nature fiscale couvrent les transferts sans contrepartie, ou « prestations non contributives », qui relèvent quant à eux d’une logique « d’assistance » plutôt que « d’assurance sociale. »
 
@@ -764,7 +745,6 @@ Ceci ne signifie pas que le système français de  couverture des risques, et en
 [^67]: 67 Dans un système de type béveridgien, la couverture est universelle, ne dépend pas d’une cotisation préalable, et le coût de la protection sociale est financé par l’impôt.
 
 <!-- p. 44 -->
-<!-- entete-page: 48 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En sens inverse, certaines dispositions visent au contraire à faire en sorte que le niveau des retraites de personnes ayant peu, ou faiblement, cotisé, dépasse celui qui serait obtenu si le régime était actuariellement neutre. C’est en particulier le cas s’agissant des femmes lorsque sont prises en compte des années de cotisations non effectuées durant les périodes où elles ont élevé des enfants, ce qui a des effets redistributifs tant horizontaux que verticaux.
 
@@ -809,7 +789,6 @@ Mais l’analyse économique incite plutôt à reformuler la question ainsi : qu
 Mais les prélèvements auxquels sont assujetties, et qu’acquittent, les entreprises pèsent nécessairement soit sur leurs clients, soit sur leurs fournisseurs, soit sur leurs salariés, soit sur leurs apporteurs de capitaux (actionnaires, ou autres). Aussi, une fois éliminés les mouvements interentreprises, clients ou fournisseurs, les prélèvements acquittés par les entreprises reposent tous sur les ménages, en leur qualité de clients, de salariés, ou d’apporteurs de capitaux69.
 
 <!-- p. 47 -->
-<!-- entete-page: 52 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Toutefois, la répartition de ces prélèvements entre les différents ménages est complexe. Les conséquences redistributives de cette répartition sont potentiellement très différentes selon la catégorie de ménages concernée : les ménages actionnaires sont par exemple fortement représentés dans les déciles supérieurs.
 
@@ -842,7 +821,6 @@ La question de l’incidence concerne au premier chef les prélèvements auxquel
 [^74]: 74 En revanche, les prélèvements sur les revenus du patrimoine sont pris en compte. De même l’ISF est pris en compte dans la « photographie 2009 » figurant dans le chapitre 2 de la Partie II. 75 Compte tenu du fait que les prélèvements pris en compte incluent également les cotisations de retraite imputées des fonctionnaires, alors que ces dernières ne figurent pas dans le champ des prélèvements obligatoires, le ratio relatif au champ de l’étude sur la progressivité du système socio-fiscal qui corrige ce biais est de 75%. Il inclut 96 % du montant des prélèvements acquittés directement ou indirectement par les ménages. 76 In E. Alix : « Traité élémentaire de sciences de finances », Ed. Rousseau, 1936, cité par M. Bouvier In « Introduction au droit fiscal et à la théorie de l’impôt », LDGD, 2010.
 
 <!-- p. 49 -->
-<!-- entete-page: 54 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### B - Le cas des taxes foncières
 
@@ -877,7 +855,6 @@ Concernant ces allocations, l’incidence, c'est-à-dire le transfert à autrui,
 [^79]: 79 Hors le « bouclier fiscal » 80 Outre le plafonnement par rapport au revenu (Art 1414 du CGI), d’autres modalités ont rendues la taxe d’habitation progressive en ce qui concerne les ménages situés entre le 1er décile et la médiane : exonérations et dégrèvements en faveur des contribuables modestes (Art 1411 du CGI), prélèvement additionnel sur les bases d’imposition élevés (Art 1641-I-3 du CGI). 81 La question de l’incidence des droits de mutation à titre onéreux dus lors de transactions immobilières se pose de la même façon : qui supporte en définitive la charge de ces droits auxquels les acquéreurs sont assujettis ? Cette charge est, en l’espèce, répartie entre les deux parties, selon leurs capacités de négociation, et donc en moyenne, sur longue période, répartie de façon sans doute égale entre elles (tout comme les honoraires dus à l’agent immobilier, le cas échéant). Mais ces deux parties n’appartiennent pas nécessairement à la même catégorie de revenus et de patrimoine, les primo-accédants disposant d’un patrimoine moins élevé, en moyenne.
 
 <!-- p. 51 -->
-<!-- entete-page: 56 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Mais si celles-ci sont, en définitive, en majeure partie captées par les propriétaires, selon des modalités voisines de celles décrites à propos des taxes foncières, alors que les propriétaires disposent, en moyenne, de revenus plus élevés que le reste des ménages, la première analyse doit être largement remise en cause.
 
@@ -912,7 +889,6 @@ Lorsque l’attribution d’une réduction d’impôt est conditionnée à la r�
 [^85]: 85 Toutefois, dans le cas de prestations en nature, des effets de second ordre peuvent apparaître. Si un service est fourni gratuitement, il sera davantage demandé et consommé et les producteurs dudit service pourront éventuellement obtenir des rémunérations et des profits plus importants si ce marché n’est pas concurrentiel. 86 Indépendamment du fait que l’incidence conduit à une captation au moins partielle des prestations par un tiers lorsque son attribution est liée à la réalisation d’une transaction, l’autre motif est que, pour un même montant budgétaire, une allocation libre d’emploi augmente mécaniquement le bien être des bénéficiaires.
 
 <!-- p. 53 -->
-<!-- entete-page: 58 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ceci explique pourquoi la demande de dispositions dérogatoires sous forme de réduction d’impôts provient rarement des contribuables, consommateurs desdits services ou biens, mais le plus souvent des producteurs de ces derniers. En effet, les intérêts des contribuables sont dispersés et le coût d’une disposition particulière, financée par l’augmentation des prélèvements est à la fois diffus et faible pour chacun d’entre eux. Mais les intérêts des producteurs sont plus concentrés, et une disposition particulière, dont le coût par contribuable est faible, peut se traduire par des revenus et des bénéfices conséquents, même s’ils ne parviennent à capter qu’une partie de la réduction d’impôt.
 
@@ -949,7 +925,6 @@ Les connaissances actuelles, telles qu’elles apparaissent dans la littérature
 [^89]: 89 L’élasticité-prix est une mesure de la sensibilité de l’offre ou de la demande d’un facteur à la variation de son prix. Ce facteur peut être un bien, ou un service, ou encore un facteur de production comme le travail et le capital. D’autres élasticités peuvent être mesurées. Ainsi, l’élasticité-revenu mesure la sensibilité de ce facteur à une variation du revenu. Sauf mention contraire, l’élasticité mentionnée dans le présent rapport désigne l’élasticité à une variation du prix. 90 L’article de synthèse rédigé par D. Fullerton et G. Metcalf dans le Handbook of Public Economics, « Tax incidence » (2002) fait le point sur les connaissances accumulées par la littérature théorique et empirique.
 
 <!-- p. 55 -->
-<!-- entete-page: 60 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### B - La question de l’imputation des charges sociales
 
@@ -982,7 +957,6 @@ Cependant, cette analyse n’est valable qu’à long terme. A court terme, comp
 [^93]: 93 Cette stabilité sur la période 1990-2007 est notamment mise en évidence dans le rapport de la mission présidée par le directeur général de l’INSEE : « Partage de la valeur ajoutée, partage des profits et écarts de rémunérations en France », mai 2009. 94 J. Gruber, “The incidence of payroll taxation: Evidence for Chile” Journal of Labor Economics, vol. 15, n°. 3, pp. 72-101, 1997.
 
 <!-- p. 57 -->
-<!-- entete-page: 62 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cependant, cette analyse n’est pas nécessairement pertinente pour les salariés rémunérés au niveau du salaire minimum, pour lesquels une augmentation des cotisations employeurs ne peut pas être répercutée sur le salaire. En revanche, celle-ci peut avoir des effets en termes d’emplois perdus, affectant de ce fait certains ménages appartenant aux premiers déciles de niveau de vie, dont l’un des membres pourrait être involontairement privé d’emploi au lieu d’occuper un emploi à bas salaire.
 
@@ -1009,7 +983,6 @@ des entreprises de secteurs concurrentiels ayant recours à des salariés peu r�
 [^98]: 98 Pour une synthèse de l’ensemble des travaux publiés jusqu’en 2006, voir V. Rémy, “Les politiques d’allégements de cotisations sociales employeurs?” Travail et emploi, vol. 105, p. 69, 2006. La « première vague » d’allègements (mesures « Balladur », puis « Juppé » a fait l’objet de nombreuses études empiriques qui sont mentionnées dans le rapport du CPO « Entreprises et niches fiscales et sociales » (octobre 2010). Ces études, qui reposent sur des méthodologies très différentes, estiment de 100 000 à 490 000 le nombre d’emplois crées ou maintenus par ces mesures. A la suite de ces dernières, une « revue » conduite par la Direction générale du Trésor et la DARES en 2008 conclut à une estimation centrale de 300 000 emplois crées ou maintenus par cette première vague d’allègements de cotisations sociales. Rapporté au coût direct de ces exonérations, le coût par emploi s’élèverait à 20 K€ par emploi, soit 27 K€ en valeur actualisé. 99 Le SMIC est d’un montant plus élevé en France que dans la plupart des pays dont le niveau de vie est comparable. Il représente également une plus forte fraction du salaire médian.
 
 <!-- p. 59 -->
-<!-- entete-page: 64 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans le premier scénario de l’analyse de l’évolution de la progressivité du système socio-fiscal figurant dans le chapitre 1 de la Partie II du rapport, la charge des cotisations sociales, salariales et patronales, (comme celle de l’ensemble des autres prélèvements annexes considérés) est attribuée intégralement aux ménages comprenant les salariés qui perçoivent la rémunération sur laquelle elles sont calculées.
 
@@ -1038,7 +1011,6 @@ S’agissant de la France, plusieurs études103 ont analysé l’effet sur les p
 [^100]: 100 Ce résultat théorique repose, outre l’hypothèse de marchés concurrentiels, sur une hypothèse technique de rendements d’échelle constants. 101 Il peut y avoir sous compensation ou sur compensation selon les cas. 102 A. Carare et S. Danninger (2008), “Inflation smoothing and the modest effect of VAT in Germany”, IMF Working Paper No. 08/175. 103 C. Carbonnier : “Who pays sales taxes? Evidence from French VAT reforms, 1987-1999” Journal of Public Economics, vol. 91, n° 5, p. 1219-1229, 2007 ; “Différence des ajustements de prix à des hausses ou baisses des taux de la TVA: un examen empirique à partir des réformes françaises de 1995 et 2000,” Économie et statistique, vol. 413, n°. 1, p. 3-20, 2008. L’auteur a également publié, en 2007, une évaluation ex ante de l’effet de la baisse de la TVA dans la restauration : “À qui profiterait une baisse de la TVA dans la restauration ?” Regards croisés sur l'économie, n°. 1, p. 145-150.
 
 <!-- p. 61 -->
-<!-- entete-page: 66 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans le premier cas, quatre mois après la baisse de la TVA, 77 % de la celle-ci aurait été répercutée, sous forme de baisse des prix, sur les consommateurs dans le secteur (très concurrentiel) des travaux et réparations immobilières. Dans le secteur de l'automobile, 57 % de la baisse de la TVA a été répercutée dans le même laps de temps.
 
@@ -1073,7 +1045,6 @@ Les développements précédents soulignent la difficulté de répartir la total
 [^107]: 107 De même que la taxe professionnelle et divers autres prélèvements de moindre ampleur auxquels sont assujetties les entreprises. 108 C’était également la justification qui était avancée lorsqu’ existait l’avoir fiscal, créé en 1965 et qui a été supprimé depuis lorsque la CJCE a jugé qu’il devait également être remboursé aux non résidents. 109 Conseil des prélèvements obligatoires, « Les prélèvements obligatoires des entreprises dans une économie globalisée », octobre 2009.
 
 <!-- p. 63 -->
-<!-- entete-page: 68 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ils soulignent également que les prélèvements auxquels sont assujettis les entreprises, quand bien même ils sont, en définitive, nécessairement répercutés en intégralité sur les ménages, ont des effets redistributifs opaques, variables dans le temps et selon les secteurs, et qu’ils ne peuvent, de ce fait, constituer un instrument efficace de redistribution.
 
@@ -1092,7 +1063,6 @@ On assigne traditionnellement à la politique fiscale trois objectifs principaux
 [^110]: 110 Une externalité existe quand le gain ou le coût perçu d’un bien ou d’un service diffère du gain ou du coût pour la société. Par exemple, un individu effectuant un trajet en voiture ne perçoit pas la totalité du coût social de ce trajet, en particulier l’encombrement du trafic et la pollution provoqués. La taxation peut dans ce cas agir pour rapprocher le coût perçu du coût social. 111 Lorsqu’un marché est peu concurrentiel, par exemple dans le cas de marchés monopolistiques ou oligopolistiques, son fonctionnement conduit à des résultats non optimaux, en particulier un niveau de production plus faible et des profits allant au-delà de la rémunération normale des facteurs de production. L’intervention publique peut alors prendre la forme de dispositions réglementaires de façon à renforcer le caractère concurrentiel de ces marchés, mais également celle d’une taxation des sur-profits réalisés.
 
 <!-- p. 65 -->
-<!-- entete-page: 70 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ces objectifs sont susceptibles d’être, ou non, contradictoires entre eux. L’objectif de redistribution peut donc entrer en conflit avec les deux autres objectifs de la politique fiscale, en particulier avec la recherche de l’efficacité économique.
 
@@ -1131,7 +1101,6 @@ Or, ce cas n’est pas seulement un cas théorique dès lors que sont pris en co
 [^115]: 115 Suppression simultanément compensée par une baisse équivalente du barème.
 
 <!-- p. 67 -->
-<!-- entete-page: 72 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 « trappe à pauvreté ». Les calculs montrent (Cf. Partie II, chapitre 2) que ce risque existe. C’est d’ailleurs la raison pour laquelle a été mis en place le RSA. Il n’est pas certain que celui-ci supprime tous ces risques.
 
@@ -1160,7 +1129,6 @@ L’optimisation fiscale et l’élasticité du revenu taxable La deuxième form
 [^118]: 118 Cf. Jaumotte, 2003 : « Les femmes sur le marché du travail : évidence empirique sur le rôle des politiques économiques et autres déterminants dans les pays de l’OCDE ». 119 Ces conclusions sont fondées, en moyenne, mais les situations sont variables : l’élasticité de l’offre de travail des indépendants est probablement plus élevée que celle des salariés. 120 Gruber, Jon et Saez, Emmanuel (2002), “The Elasticity of Taxable Incomes : Evidence and Implications”, Journal of Public Economics, 84, pp. 1-32.
 
 <!-- p. 69 -->
-<!-- entete-page: 74 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 S’agissant de l’expatriation fiscale, la concurrence fiscale joue plutôt par référence à la différence de taux moyens d’imposition que par rapport à celles entre les taux marginaux, et concerne principalement ceux disposant des revenus, les plus élevés. Les rares études disponibles tendent à relativiser les conséquences qu’emportent quelques cas très médiatisés, en particulier de sportifs professionnels. Même s’agissant de footballeurs professionnels, les mesures d’élasticité du revenu taxable, qui constitue probablement la limite haute de celle-ci, ne sont pas considérables121.
 
@@ -1199,7 +1167,6 @@ les incitations économiques à l’exercice d’un emploi pour les individus to
 À ce titre, ce mécanisme est également sujet au dilemme entre redistribution (un revenu minimum garanti important) et efficacité (un taux marginal faible). À budget constant, pour augmenter le revenu minimum garanti, il faudrait augmenter le taux marginal, en accélérant l’extinction de la prestation avec l’augmentation des revenus, ce qui conduirait par conséquent à une moindre incitation à l’emploi. Pour cette raison, il peut être justifié de conditionner les transferts à certaines caractéristiques. Par exemple, distinguer entre les transferts aux retraités et ceux concernant les actifs du bas de la distribution des revenus permet d’augmenter le revenu minimum garanti pour les retraités, sans pour autant nuire aux incitations à l’emploi des actifs.
 
 <!-- p. 71 -->
-<!-- entete-page: 76 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 2 - Dans le haut de la distribution des revenus
 
@@ -1224,7 +1191,6 @@ Ceci suggère que les deux autres paramètres déterminant les taux marginaux op
 # depuis 1990
 
 <!-- p. 73 -->
-<!-- entete-page: 78 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Pour les raisons mentionnées dans la Partie I (chapitre 2), les prélèvements dits « contributifs », c'est-à-dire les cotisations obligatoires en matière de retraite et d’assurance chômage ne figurent pas dans le champ de l’analyse conduite lorsque la progressivité du système socio-fiscal est mesurée à un moment donné, en l’espèce en 2009, comme c’est le cas dans le chapitre 2 de la présente Partie.
 
@@ -1239,7 +1205,6 @@ Les modèles de micro-simulation utilisés ont la même base commune (Cf. Annexe
 [^124]: 124 Les transferts en nature ne sont pas pris en compte dans le champ de l’analyse. 125 En revanche, l’ISF a été pris en compte dans l’analyse conduite sur l’année 2009 conduite dans le chapitre 2 de la présente Partie.
 
 <!-- p. 74 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR 79 LES MÉNAGES : -->
 
 Les différences de champ entre l’analyse conduite dans les deux chapitres de cette Partie sont résumées par le schéma suivant :
 
@@ -1268,7 +1233,6 @@ au sein du PIB (ou du revenu national128) ;
 [^127]: 127 Il s’agit d’une analyse statique, c'est-à-dire qu’elle ne prend pas en compte les éventuelles réactions comportementales des agents économiques aux changements législatifs, en particulier en matière d’offre de travail, de comportement de consommation ou d’épargne. 128 Mesurer l’importance des prélèvements en les rapportant, non au PIB, mais au Revenu National constitue la recommandation n°1 de la commission « Stiglitz, Fitoussi, Sen ». En effet, une partie du PIB, environ 14% de ce dernier, est constituée par la dépréciation du capital, et ne constitue donc pas un revenu. Il convient donc de la retrancher. Par suite, mesuré sur cette base réduite, la part des prélèvements obligatoires dans le Revenu National est supérieure au taux de prélèvements obligatoires couramment utilisé.
 
 <!-- p. 76 -->
-<!-- entete-page: 82 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 − mais également de l’évolution du caractère progressif de
 
@@ -1283,7 +1247,6 @@ Toutefois, appliquer tel quel le système socio-fiscal de 1990 à la population 
 [^129]: 129 Il s’agit du modèle de micro-simulation INES utilisé par l’INSEE et la DREES. 130 Le revenu maintenu constant est ici qualifié de « revenu de référence » des ménages. Ce revenu est le revenu net encaissé par les ménages, après déduction des cotisations sociales (salariales et patronales) et des contributions sociales (CSG, CRDS, prélèvements sociaux sur le patrimoine, mais non la CSG imposable à l’IR). Il présente l’avantage d’avoir une signification concrète pour les ménages, puisqu’il s’agit du revenu net perçu au titre des facteurs de production (travail ou capital) auxquels s’ajoutent les revenus différés (pensions de retraite et indemnités de chômage) et les pensions alimentaires. Il est très proche du « revenu fiscal de référence » au titre de l’IR.
 
 <!-- p. 77 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 83 -->
 
 Le choix131 qui a été effectué consiste à revaloriser ces barèmes en fonction de l’évolution du revenu moyen disponible ce qui permet de répondre à la question suivante.
 
@@ -1296,7 +1259,6 @@ Répondre à cette deuxième question nécessite, au contraire de l’approche r
 Le fait de conduire l’analyse à composition des ménages et distribution des revenus données a également pour effet que les résultats obtenus peuvent s’écarter des données de la comptabilité nationale. En 131 Ce choix a des conséquences importantes puisque, par exemple, revaloriser un minima social en fonction de l’inflation lui permet de conserver le même pouvoir d’achat, mais signifie concrètement le revaloriser à un taux moindre que celui des l’évolution des revenus, dont la croissance est habituellement plus rapide que l’inflation. Par suite, les bénéficiaires de ce minima s’éloignent du revenu moyen, ce d’autant plus que le temps passe, et ce minima constitue donc un élément moins progressif que par le passé.
 
 <!-- p. 78 -->
-<!-- entete-page: 84 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 effet, celle-ci prend en compte l’ensemble des facteurs d’évolutions et décrit l’évolution du poids des prélèvements obligatoires, sans neutraliser les effets de la modification de la composition des ménages ou ceux induits par l’évolution de la distribution des revenus. Cependant, les résultats obtenus demeurent cohérents avec les évolutions retracées par la comptabilité nationale.
 
@@ -1317,7 +1279,6 @@ Le poids global des prélèvements obligatoires est demeuré stable sur l’ense
 [^132]: 132 Cf. Supra note n°130, page 82.
 
 <!-- p. 79 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 85 -->
 
 ###### Graphique n°5 : Évolution du taux de prélèvements obligatoires 1980-2009
 
@@ -1365,7 +1326,6 @@ L’évolution est globalement similaire133 à celle du taux de prélèvements o
 [^133]: 133 Cependant des différences de champ expliquent que le taux moyen d’effort de 2009 n’ait pas retrouvé le niveau qui était le sien en 1990. En particulier ne sont pas pris en compte certains impôts auxquels sont assujetties les entreprises tels que la taxe professionnelle, ou l’IS dont le caractère fortement cyclique contribue à la baisse sensible du taux de prélèvement obligatoire en 2009. En effet, en 2008, ce taux était de 42,8%, soit un écart de 1,2 point avec 2009.
 
 <!-- p. 80 -->
-<!-- entete-page: 86 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°6 : Taux d’effort moyen avec les législations socio-
 
@@ -1410,7 +1370,6 @@ Elle résulte exclusivement de l’augmentation des contributions sociales, c'es
 La part de chacune des grandes catégories de prélèvements au sein de l’ensemble que constituent les prélèvements obligatoires a été modifiée, sans toutefois que les évolutions soient très marquées, sauf à la fin de la période qui a vu la part des impôts directs régresser : les cotisations et contributions sociales ont vu leur part progresser au détriment de celle des impôts, comme l’indique le tableau ci-après.
 
 <!-- p. 81 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 87 -->
 
 ###### Graphique n°7 : Part des cotisations et contributions, des prélèvements indirects et des prélèvements directs dans l’ensemble
 
@@ -1449,7 +1408,6 @@ Parmi ces prélèvements obligatoires, l'IR représente une part de plus en plus
 [^134]: 134 Les données produites actuellement par le département des comptes nationaux de l’INSEE ne permettent pas d’appréhender l’ensemble des PO, avec un niveau de détail suffisant, avant 1995. 135 Cf. Conseil des impôts : « L’impôt sur le revenu », 1990.
 
 <!-- p. 82 -->
-<!-- entete-page: 88 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La baisse du poids de l’IR est une tendance lourde : peu éloigné de son poids le plus élevé atteint en 1987 (4,7% du PIB), il représentait environ 4,3% du PIB en 1990, mais seulement 2,6 % en 2008136. Cette baisse résulte du fait que les recettes brutes tirées de l’IR stagnent autour de 50 Md€ courants depuis 1991 et représentent ainsi une fraction de plus en plus réduite du PIB.
 
@@ -1470,7 +1428,6 @@ Le 1er janvier 1991 a été mise en place la CSG qui est une contribution propor
 [^136]: 136 Eurostat.
 
 <!-- p. 83 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 89 -->
 
 Les prélèvements du « bloc » IR, CSG et CRDS représentaient donc environ 7,2 % du PIB en 2008.En y ajoutant la TH, le taux atteint environ 7,9 % du PIB.
 
@@ -1491,7 +1448,6 @@ A la suite d’augmentations répétées de ses taux139, la CSG a vu son produit
 La CRDS s’est ajoutée à la CSG à partir de 1996, tandis que le poids de l’une des ses composantes, la contribution sociale sur les revenus du patrimoine a été accrue significativement durant la période. 137 Le Conseil constitutionnel a qualifié les trois contributions sociales instituées par les articles 127 à 133 de la loi de finances pour 1991 d’ « impositions de toutes natures » (DC n° 90-285 du 28 décembre 1990). La CJCE considère qu’il s’agit d’une cotisation affectée à la protection sociale et a jugé que devaient ainsi en être exemptés les travailleurs frontaliers qui ne relèvent pas de la Sécurité sociale en France. Le fait qu’il s’agisse d’un prélèvement affecté déroge à l’un des principes constitutif d’un impôt. Cependant, constituant un transfert obligatoire sans contrepartie au profit d’une personne publique, l’analyse économique classe la CSG parmi les impôts. Une quatrième contribution sociale a été crée par la suite. Ces quatre contributions sont, sauf mention contraire, désignés dans le présent rapport sous le terme de « CSG ». 138 Source : INSEE, comptes nationaux, base 2000. 139 Il existe plusieurs contributions ici rassemblées sous le terme de « CSG » dont les taux sont variables.
 
 <!-- p. 84 -->
-<!-- entete-page: 90 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ce mouvement de fiscalisation du financement de la protection sociale a été renforcé par la mise en place progressive, à partir de 1993, d’exonérations de cotisations sociales, en particulier pour les salariés peu rémunérés. Les exonérations sont, pour la majeure partie d’entre elles, compensées par l’État, qui affecte ainsi aux administrations de sécurité sociale (ASSO) les recettes de plusieurs impôts (par exemple les droits d’accise sur les tabacs et alcools) de sorte qu’en 2008, les recettes fiscales constituent près de 30 % du financement des ASSO.
 
@@ -1516,7 +1472,6 @@ En conséquence, le système de sécurité sociale, historiquement fondé sur un
 Au cours de la période 1990-2009, le système de protection sociale a vu ses besoins de financement croître, particulièrement dans les domaines de la santé et des retraites. Aussi, les réformes ont-elles également conduit à une hausse des prélèvements. À population constante, depuis vingt ans, l’ensemble des cotisations et contributions a augmenté de 17 % et s’établit autour de 453 Md€ en 2009. Cette hausse correspond à près de 7 points supplémentaires du taux d’effort moyen des ménages, passé de 41 % du niveau de vie de référence en 1990 à 48 % en 2009.
 
 <!-- p. 85 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 91 -->
 
 La quasi-totalité de cette progression est intervenue entre 1990 et 1998. En effet, si depuis lors la part des dépenses de protection sociale dans le PIB a continué à augmenter, en revanche une part croissante de ces dépenses n’est plus financée par des prélèvements, mais par l’emprunt. Le déficit global de du compte de la protection sociale a d’ailleurs atteint en 2010 un niveau sans précédent.
 
@@ -1535,7 +1490,6 @@ maladie a diminué de 4,75 points, en contrepartie d’une hausse, en 1998, de l
 [^140]: 140 Parmi les plus importants, on peut citer, outre le régime général, le régime des indépendants, les cotisations concernant les pensions de retraites, les indemnisations chômage et le régime particulier des agriculteurs.
 
 <!-- p. 86 -->
-<!-- entete-page: 92 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 la hausse des taux pour le financement des retraites. En 1991, le plafond utilisé pour le calcul des cotisations de retraite complémentaire des cadres a été doublé, passant de quatre à huit fois le plafond de la sécurité sociale et les cotisations vieillesse des employeurs ont été déplafonnées. En 1991, les cotisations patronales familiales ont diminué de 1,6 point en contrepartie de l’introduction de la CSG qui finançait le risque famille. Par ailleurs, la cotisation vieillesse patronale déplafonnée de 1,6 point est introduite en 1991. Durant la décennie 2000, l’évolution des taxes sur salaires et des cotisations chômage a diminué la pression fiscale reposant sur les entreprises. En 2006, les cotisations vieillesse plafonnées augmentent légèrement ; − par ailleurs, les cotisations aux régimes de retraites dites
 
@@ -1552,7 +1506,6 @@ bénéficiaires de revenus de remplacement (-66 %). Cependant, cette baisse des 
 [^141]: 141 L’évolution des taux marginaux des cotisations sociales figurent en Annexe n° 6.
 
 <!-- p. 87 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 93 -->
 
 ont diminué de 20%, moins rapidement que pour les salariés, et de manière bien plus hétérogène142. Au total, en appliquant à la population 2009, les législations de 1990 et de 2009, les modifications se sont traduites par une baisse des cotisations dites salariales143 (-24 %) et par une hausse des cotisations dites patronales (+5 %).
 
@@ -1567,7 +1520,6 @@ L’augmentation du taux d’effort est imputable à l’augmentation de la part
 [^142]: 142 Le financement de la protection sociale des indépendants agricoles a fait l’objet d’une réforme engagée en 1990 et achevée en 1996. Au terme de cette réforme, les revenus professionnels sont totalement substitués au revenu cadastral dans le calcul des cotisations sociales. Cette régularisation de l’assiette des indépendants agricoles s’accompagne d’une harmonisation de leurs taux de prélèvements avec ceux des autres professions indépendantes. 143 Ici, les cotisations salariales comprennent non seulement les cotisations salariales des salariés mais également des cotisations perçues sur les revenus des indépendants et de remplacement.
 
 <!-- p. 88 -->
-<!-- entete-page: 94 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°8 : Cotisations sociales (hors exonérations) : différence
 
@@ -1606,7 +1558,6 @@ Dans l’objectif de réduire le coût du travail, ou de contenir sa hausse, afi
 144Les contrats aidés représentent une part faible et déclinante de ces dispositifs (1 Md€ en 2009 contre 1,2 Md€ en 1990, à « population » constante).
 
 <!-- p. 89 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 95 -->
 
 La principale composante de ces dispositifs est constituée des exonérations de cotisations sociales employeurs en direction des bas salaires.
 
@@ -1623,7 +1574,6 @@ L’effet plus ou moins progressif de ces exonérations dépend des hypothèses 
 Si, dans une perspective économique à long terme, (Cf. Partie I), on prend pour hypothèse d’imputer les variations des cotisations patronales aux déciles de ménages selon la proportion de salariés ciblés par ces mesures appartenant à ces déciles, ces exonérations ont alors un effet progressif très affirmé et contribuent à réduire significativement, et prioritairement, le taux d’effort des ménages dont le niveau de vie est le plus faible. Par exemple, elles réduisent alors de 13 points le taux d’effort des ménages situés dans le premier décile contre un point et demi celui des ménages appartenant au neuvième décile.
 
 <!-- p. 90 -->
-<!-- entete-page: 96 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°9 : Exonérations de cotisations sociales : taux de soutien
 
@@ -1660,7 +1610,6 @@ Cependant, l’incidence de long terme de ces dispositifs est particulièrement 
 L’effet progressif des exonérations de cotisations sociales repose en partie sur une hypothèse d’incidence fiscale assez forte : les salariés peu rémunérés, ciblés par ces mesures, en bénéficient entièrement. Ce bénéfice n’est pas nécessairement lié au fait qu’ils auraient bénéficié d’augmentations de salaires que la baisse des cotisations aurait permis de financer, mais passe plutôt par un effet d’augmentation de l’emploi de cette catégorie de salariés145. Autrement dit, ce ne sont pas nécessairement les mêmes salariés qui en bénéficient. En revanche, dans le graphique précédant, il est supposé que le bénéfice de ces exonérations est réparti entre les différentes catégories de ménages de la même façon que le sont les salariés dont les cotisations ont été affectées par ces exonérations.
 
 <!-- p. 91 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 97 -->
 
 Toutefois, les études disponibles montrent que d’autres ménages ont pu bénéficier de ces exonérations : ceux qui sont propriétaires des entreprises dans le cas où celles-ci ont augmenté leurs marges et leurs bénéfices ; ceux qui sont clients dans le cas où les entreprises auraient consenti des baisses de prix, ce qui contribue d’ailleurs à d’emploi mentionné supra.
 
@@ -1677,7 +1626,6 @@ Les résultats des simulations font apparaître que les résultats mentionnés d
 [^145]: 145 Toutes choses étant égales par ailleurs.
 
 <!-- p. 92 -->
-<!-- entete-page: 98 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°10 : Exonérations de cotisations sociales : taux de soutien des exonérations suivant différents scénarii par déciles de
 
@@ -1716,7 +1664,6 @@ Puis la CRDS a été mise en place à compter du 1er février 1996. Cette nouvel
 En 1997, le taux de la CSG sur les revenus d’activité a été porté à 3,4 % (simultanément à une baisse des cotisations maladie de 1,3 point), puis à 7,5 % en 1998 (simultanément à une baisse des cotisations maladie de 4,75 points).
 
 <!-- p. 93 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 99 -->
 
 S’agissant des revenus de remplacement (chômage, préretraites et retraites), le taux de la CSG a alors été augmenté à 6,2 %146. Les augmentations de CSG de 1997 et 1998 se sont simultanément accompagnées d’un élargissement de l’assiette à de nombreux produits de placement, à l’exception des intérêts des livrets A et assimilés, et des plus-values de valeurs mobilières sous seuil de cession.
 
@@ -1729,7 +1676,6 @@ Enfin, les contributions sociales sur les revenus d’une partie du patrimoine d
 [^146]: 146 Avec des mécanismes d’exonérations, notamment pour les retraités non imposables. 147 Contre 95% auparavant. L’abattement de la base d’imposition à la CSG et à la CRDS, désormais égal à 3% du salaire brut, est donc notablement plus faible que celui existant en matière de frais professionnels au titre de l’IR qui est égal à 10% du salaire net, soit près de trois fois plus. Toutefois, cet abattement est plafonné en matière d’IR et non en ce qui concerne le CSG. 148 En 1998, le taux de CSG imposable est de 2,4 points, celui de CSG déductible est de 5,1 points et celui de CRDS est 0,5 point, soit 8 points. L’assiette est de 95 % du revenu. En 2009, les taux restent inchangés mais l’assiette a été élargie à 97 % du revenu.
 
 <!-- p. 94 -->
-<!-- entete-page: 100 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°11 : Évolution des taux de prélèvements sociaux sur les
 
@@ -1778,7 +1724,6 @@ L’évolution de chacun des dispositifs analysés au cours des trois points pr�
 En appliquant la législation de 1990 à la population de 2009, et en faisant la différence entre les taux d’effort de 1990 et de 2009, il apparaît que les prélèvements sociaux rapportés au revenu sont désormais environ un tiers plus importants pour les ménages les plus aisés que pour les ménages les plus modestes.
 
 <!-- p. 95 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 101 -->
 
 En effet, au sein du 1er décile, les contributions ne reposent que sur une partie du revenu total, à savoir sur les revenus du travail149, les minima sociaux, par exemple, une des principales sources de revenus, en sont exclus. À l’inverse, au dernier décile, les contributions reposent sur davantage de sources de revenus, notamment les revenus d’une partie du patrimoine, plus fortement taxés.
 
@@ -1817,7 +1762,6 @@ Lecture : sous la législation de 2009, les prélèvements sociaux (cotisations 
 [^149]: 149 Les revenus de remplacement sont souvent exonérés de CSG et de CRDS. À l’inverse, la CRDS est également prélevée sur certaines prestations sociales. Cependant, les sommes taxées sont très faibles.
 
 <!-- p. 96 -->
-<!-- entete-page: 102 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 À population constante, les ménages les plus modestes ont un taux d’effort de 5 points inférieur en 2009 à celui de 1990, principalement en raison de l’hypothèse ici retenue en ce qui concerne l’imputation des exonérations de cotisations sociales150. Dans le même temps, les ménages les plus aisés ont un taux de 11 points supérieur en raison de l’introduction des contributions sociales.
 
@@ -1836,7 +1780,6 @@ Dès 1998 en effet, la progressivité du système de protection sociale mesuré 
 [^150]: 150 D’autres hypothèses d’imputation ont également été retenues, lesquelles conduisent à des résultats substantiellement différents (Cf. Infra III du présent chapitre)
 
 <!-- p. 97 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 103 -->
 
 ###### Graphique n°13 : Prélèvements sociaux : taux d’effort sous les
 
@@ -1869,7 +1812,6 @@ Depuis, le taux d’effort concernant les ménages appartenant aux deux premiers
 [^151]: 151 Cf. Partie I.
 
 <!-- p. 98 -->
-<!-- entete-page: 104 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ces prélèvements sont désormais devenus continument progressifs jusqu’au 8ème décile, légèrement dégressif s’agissant du 9ème décile, mais demeurent fortement dégressifs en ce qui concerne les ménages situés dans le dernier décile. En effet, les 10 % des personnes ayant les plus hauts revenus disposent de revenus du patrimoine beaucoup plus substantiels que les autres. Or ceux-ci ne sont pas soumis à cotisations sociales, ce qui réduit d’environ dix points le taux d’effort de ces ménages, en 2009, comme en 1998 ou en 1990, par rapport à celui du 9ème décile. Mais alors que ce taux d’effort était inférieur de près de 15 points à celui des ménages situés dans le premier décile en 1990, il lui est désormais supérieur d’un point en 2009. Cette réduction de l’écart existant en 1990 entre le taux d’effort des ménages du premier décile et celui des ménages du dernier décile serait réduite de moitié environ si l’on prenait d’autres hypothèses en matière d’imputation des exonérations sociales comme mentionné auparavant.
 
@@ -1892,7 +1834,6 @@ effet moins progressif  sur les revenus supérieurs
 Le barème général désigne le système de l’imposition par tranche de revenu avec un taux spécifique à chaque tranche. Il faut le distinguer du barème global qui tient compte des aménagements (Cf. Infra). Le barème général est l’élément principal en termes de progressivité  car il marque la volonté de prélever une part plus importante de leur revenu aux ménages ayant les ressources les plus élevées.
 
 <!-- p. 99 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 105 -->
 
 Le système d’imposition par tranche, reflet de cette logique, a vu évoluer son nombre de tranches et ses taux d’imposition : il y avait 13 tranches jusqu’en 1993, puis 7 jusqu’en 2006 et il y en a désormais 5.
 
@@ -1911,7 +1852,6 @@ Ces revenus supportent donc des taux réels plus faibles en comparaison des lég
 [^152]: 152 Il est de 41 % en 2011. Sauf mention du contraire, les taux et les montants de la législation 2009 sont calculés pour être comparables à ceux des législations 1990 et 1998. Dans ces deux législations, la majeure partie des revenus (revenus salariaux et de remplacement) était soumise à un abattement de 20 % contrairement à 2009. S’agissant de ces revenus, le taux de 40 % de 2009 correspond donc à un taux de 50% lorsque l’on le compare à celui des barèmes de 1990 et 1998. A ainsi été pris en compte le fait que l’assiette n’est plus la même.
 
 <!-- p. 100 -->
-<!-- entete-page: 106 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le graphique ci-dessous montre l’évolution du barème par tranche et l’impact de la suppression de l’abattement de 20% :
 
@@ -1940,7 +1880,6 @@ barème 90 barème 98 barème 09 apparent barème09 réel Lecture : Un revenu im
 [^153]: 153 Un ménage dont tous les revenus bénéficient de l’abattement a, dans la législation de 2009 un revenu de référence valant 1,25 fois le revenu de référence de la législation de 1990 ou de 1998 : dans ce cas, les hausses de 25 % du barème, et les baisses de 20 % des taux marginaux sont transparentes et ne lui bénéficient pas. C’est le cas de la plupart des ménages des premiers déciles et des déciles intermédiaires. Il en va autrement pour les deux déciles supérieurs : en moyenne, le rapport entre les revenus fiscaux de référence avec les deux législations est de 1,23 dans le 9° décile et de 1,20 dans le dixième. Ceci indique ainsi que les bénéficiaires de la suppression de l’abattement de 20 % sont essentiellement des ménages des derniers déciles, ce qui réduit la progressivité de l’impôt de la législation de 2009 par rapport aux deux législations précédentes.
 
 <!-- p. 101 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 107 -->
 
 c) L’évolution d’autres paramètres a  également diminué
 
@@ -1961,7 +1900,6 @@ Pour les revenus plus élevés, la décote n’intervient plus et la situation s
 [^154]: 154 Avec la minoration de 3 % du montant d’impôt, le taux apparent de la dernière tranche est de 55,1 %, supérieur à 54 % pour la législation de 1998.
 
 <!-- p. 102 -->
-<!-- entete-page: 108 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°15 : Montant d’impôt acquitté par un célibataire
 
@@ -2007,7 +1945,6 @@ L’impôt est moins progressif dans la législation de 2009 que dans la législ
 En effet, même si certains ménages font face à un barème moins avantageux dans sa version 2009 que dans les autres, ils sont peu nombreux si bien que dans tous les déciles, on règle, en moyenne, plus d’IR dans la législation de 1990 ou celle de 1998, et moins dans la version de 2009.
 
 <!-- p. 103 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 109 -->
 
 ###### Graphique n°16 : Impôt sur le revenu (hors avantages fiscaux) : taux
 
@@ -2054,7 +1991,6 @@ Le taux d’effort des ménages appartenant aux cinq premiers déciles n’a pre
 La concentration de l’impôt demeure forte puisque les trois premiers déciles payent, en moyenne, chaque année moins de 22 € d’IR, tandis que les trois derniers doivent acquitter, en moyenne, annuellement plus de 4 180 €, sauf à utiliser les dispositifs permettant de réduire cette charge. Les ménages appartenant au dernier décile de niveau de vie acquittent plus de 60 % du montant total de l’IR. Les modifications apportées aux mécanismes du quotient familial ont été prises en compte dans le graphique ci-dessus.
 
 <!-- p. 104 -->
-<!-- entete-page: 110 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Encadré n°7 : Les changements intervenus entre 1990 et 2009
 
@@ -2075,7 +2011,6 @@ La législation relative aux abattements a très peu évolué depuis 20 ans. Ce 
 [^155]: 155 Sont disponibles les données concordant avec la législation 2009 et le mode de calcul, effectué à population constante, repose sur l’hypothèse que les modifications n’ont pas d’influence significative sur les comportements déclaratifs même si l’encadré montre que les dispositions en vigueur en 1990 auraient pu inciter certains couples à déclarer leurs revenus différemment qu’ils ne le font aujourd’hui. Concernant les couples pacsés qui n’existaient pas en 1990, il est ici supposé que les couples pacsés sont imposés au même titre que les couples mariés dans ces législations, comme ils le sont en 2009.
 
 <!-- p. 105 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 111 -->
 
 Les réductions d’impôt, conduisent à une diminution de la progressivité de l’IR. En effet, le montant de réduction d’impôt auquel peuvent prétendre les ménages est inégalement réparti entre les déciles. Les déciles supérieurs de niveau de vie répondent davantage aux incitations fiscales ce qui introduit une première composante dégressive. À cela s’ajoute le fait que ces ménages s’acquittent d’un montant d’IR élevé, et ne saturent ainsi pas la contrainte liée au montant de l’impôt. En revanche, les ménages des quatre premiers déciles de niveau de vie bénéficient en moyenne de moins d’un quart du montant de réduction d’impôt auquel ils ouvrent droit.
 
@@ -2086,7 +2021,6 @@ Le graphique ci-dessous indique quel est l’effet des réductions d’impôt su
 [^156]: 156 Le nombre de pages consacrées aux réductions et crédit d’impôt de la brochure pratique de l’IR publiée par la Direction Générale des Finances Publiques, dont le format est resté sensiblement identique au cours de la période, est passé de 32 en 1998 à 92 en 2009.
 
 <!-- p. 106 -->
-<!-- entete-page: 112 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°17 : Réduction d’impôt : taux de soutien potentiel
 
@@ -2123,7 +2057,6 @@ Lecture : En 2009, les personnes du cinquième décile bénéficient en moyenne 
 Enfin, la façon dont est conçu l’impôt sur le revenu (qui présente un caractère familial) conduit à opérer une redistribution horizontale par le mécanisme du quotient familial. Cependant ce mécanisme a également des effets redistributifs verticaux car la réduction d’impôt qu’il entraîne n’est pas proportionnelle au revenu mais augmente plus que proportionnellement à ce dernier (Cf. Infra, Partie II, Chapitre 2,). Les mécanismes du quotient familial ont été modifiés à trois reprises entre 1990 et 2009 (Cf. Encadré n°7 ci-dessus). Les résultats des calculs effectués montrent que le quotient familial diminue davantage la progressivité de l’IR en 2009 qu’en 1990 et 1998. Le quotient familial ne constituant pas une réduction d’impôt, les effets de ces modifications ne sont pas intégrés dans le graphique ci-dessus, mais dans le graphique n°16.
 
 <!-- p. 107 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 113 -->
 
 ###### Graphique n°18 : Avantages fiscaux (ensemble des crédits et des réductions d’impôts): taux de soutien sous les législations de 1990,
 
@@ -2166,7 +2099,6 @@ Ces avantages fiscaux (ensemble des crédits et des réductions d’impôts) don
 Ils ont un effet significativement plus important en 2009 que ce n’était le cas en 1998 ou en 1990, et ce, en moyenne, pour tous les ménages. Cependant, ils diminuent désormais davantage le taux d’effort des ménages appartenant à la partie supérieure de la distribution qu’ils ne le faisaient en 1998 ou en 1990. S’agissant des sept premiers déciles, ces avantages réduisent, en 2009, le taux d’effort d’environ 0,2 point de niveau de vie par rapport à la situation prévalant en 1990, mais l’écart entre les situations induites par l’évolution des législations est d’environ 0,25 point pour le 8ème décile, d’environ 0,45 point pour le 9ème et d’environ 0,7 point pour le dernier décile.
 
 <!-- p. 108 -->
-<!-- entete-page: 114 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En 1990, l’écart entre la réduction du taux d’effort du dernier décile et du premier induite par ces avantages fiscaux était de 0,9 point de niveau de vie. Depuis 1998, cet écart atteint environ 1,4 point.
 
@@ -2211,7 +2143,6 @@ En % du niveau de vie
 Lecture : sous la législation de 2009, l’impôt sur le revenu des personnes du 9ème décile de niveau de vie (D9), est inférieur de 2,3 points de niveau de vie à celui qu’ils auraient acquitté sous la législation de 1990 ; Note : le niveau de vie d’une personne correspond au rapport du revenu de référence de son ménage sur le nombre d’unités de consommation qui le composent ; Source : modèle Ines (population 2009, législations 1990, 1998 et 2009), INSEE.
 
 <!-- p. 109 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 115 -->
 
 Au total, les évolutions intervenues concernant l’IR ont conduit à une diminution générale du taux d’effort des ménages. Cependant cette diminution concerne essentiellement les ménages appartenant aux déciles supérieurs de la distribution.
 
@@ -2230,7 +2161,6 @@ Ces dispositifs ont été modifiés dans le temps dans le sens d’une plus gran
 [^157]: 157 Les simulations portent donc seulement sur les exonérations et les dégrèvements accordés par l’État en supposant constante la TH brute. Les évolutions concernant les abattements qui peuvent être décidés par les collectivités locales ne sont pas prises en compte.
 
 <!-- p. 110 -->
-<!-- entete-page: 116 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Un premier élément a été l’exonération totale de TH pour les personnes bénéficiant du RMI à partir de 1990. Pour le reste, les exonérations et dégrèvements sont de même nature en 1990 et en 1998 : exonération totale pour les ménages de plus de 60 ans, ainsi que pour les veufs ou veuves et les personnes handicapées, sous certaines conditions de revenus ; montant forfaitaire à acquitter, ou déduction d’une partie de la TH brute, sous certaines conditions de revenus.
 
@@ -2243,7 +2173,6 @@ La réforme de 2000 a donc eu pour effet de rendre la taxe d’habitation progre
 Le taux d’effort, qui était auparavant le plus élevé s’agissant des ménages les plus modestes, atteint désormais son point maximum vers le 8ème décile.
 
 <!-- p. 111 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 117 -->
 
 ###### Graphique n°20 : Taxe d’habitation : taux d’effort sous les
 
@@ -2282,7 +2211,6 @@ Lecture : l’évolution des législations a rendu la taxe d’habitation davant
 La réforme de 2000 a donc eu des effets importants s’agissant des ménages situés dans les deux premiers déciles, et particulièrement ceux du premier. Compte tenu du fait qu’ils n’ont pratiquement pas bénéficié des baisses d’IR, étant pour la plupart non imposables, c’est cette réforme qui les a concernés le plus. Ceux appartenant aux déciles 3 à 6 en ont également bénéficié, mais de façon homothétique, diminuant leur taux d’effort d’environ 0,3 point en moyenne.
 
 <!-- p. 112 -->
-<!-- entete-page: 118 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### C - La forte dégressivité de la taxation indirecte
 
@@ -2307,7 +2235,6 @@ Cette baisse a eu pour effet de rendre la TIPP légèrement moins dégressive. C
 [^158]: 158 La répartition de la consommation des ménages entre les différents biens ou services est ici supposée être constante au cours de la période et représentée par la répartition issue de l’ « enquête budget des familles » conduite par l’INSEE en 2006 qui est la plus récente à ce jour.
 
 <!-- p. 113 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 119 -->
 
 À l’inverse, la part des autres accises (tabac et alcool) a fortement augmenté, mais exclusivement en raison des fortes hausses de celles relatives au tabac. Rapporté au revenu moyen, le montant des droits acquittés a augmenté de 137% sur la période159.
 
@@ -2326,7 +2253,6 @@ Les évolutions imputables à la fiscalité indirecte sont représentées dans l
 [^159]: 159 Il s’agit là de l’augmentation du prix des cigarettes les plus couramment consommées, après prise en compte d’une revalorisation identique à celle du revenu moyen. 160 Idem.
 
 <!-- p. 114 -->
-<!-- entete-page: 120 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°21 : Impôts indirects : différence entre le taux d’effort
 
@@ -2365,7 +2291,6 @@ La baisse du taux d’effort des ménages appartenant aux deux premiers déciles
 Compte tenu du fait que le taux d’épargne croît plus que proportionnellement que le revenu et qu’il est nul, voire négatif161, 161 Il y a en ce cas désépargne afin de soutenir le niveau de consommation.
 
 <!-- p. 115 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 121 -->
 
 s’agissant des ménages les plus modestes, le taux d’effort de ces ménages lié à la fiscalité indirecte est considérablement plus élevé que celui des autres ménages et décroît continuellement comme le montre le graphique figurant ci-après. A l’extrémité de la distribution des niveaux de vie, il tend nécessairement, en moyenne, vers un taux qui est substantiellement plus bas.
 
@@ -2402,7 +2327,6 @@ En adoptant une perspective différente, il est possible d’analyser la fiscali
 [^162]: 162 Il peut également s’agir de transferts familiaux. L’autoconsommation, non taxée, joue dans le même sens.
 
 <!-- p. 116 -->
-<!-- entete-page: 122 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La fiscalité indirecte est également dégressive par rapport à la consommation, mais moins nettement que par rapport au revenu. Cette dégressivité reflète la structure de consommation qui n’est pas uniformément taxée. Par exemple, la consommation de tabac, d’alcool et de carburant, fortement taxée, a un poids plus lourd dans le budget des ménages modestes que dans celui des ménages aisés. À l’inverse, la consommation de biens culturels, à la taxation réduite, par exemple 2,1 % pour la presse, est plus importante (relativement à la consommation) chez les ménages aisés, que parmi ceux appartenant au 1er décile.
 
@@ -2441,7 +2365,6 @@ En 1990 En 1998 En 2009 Lecture : les personnes les plus modestes, i.e. le premi
 Afin de dissocier l’effet des accises de celui imputable à TVA, on peut rapporter la seule TVA à la consommation, comme c’est le cas dans le graphique figurant ci-dessous :
 
 <!-- p. 117 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 123 -->
 
 ###### Graphique n°24 : Rapport entre la TVA et la consommation, par
 
@@ -2480,7 +2403,6 @@ La différence entre les deux graphiques précédents étant constituées par le
 [^163]: 163 L’analyse économique classe d’ailleurs ces biens et services parmi les « biens supérieurs », c'est-à-dire ceux dont l’élasticité par rapport au revenu est positive. La moindre taxation de ces derniers renforce donc cet effet. 164 V. également l’analyse développée Infra dans le chapitre 2 de la Partie III.
 
 <!-- p. 118 -->
-<!-- entete-page: 124 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Au total, si les évolutions du taux d’effort des ménages ont été peu marquées, c’est parce que les modifications des taxes indirectes ont été peu nombreuses. En 1990, le taux normal de TVA était de 18,6 % mais il existait alors un taux majoré à 25 % pour les biens de luxe. Ce dernier a été diminué à 22 % en 1991, puis supprimé en 1993.
 
@@ -2503,7 +2425,6 @@ Celui-ci atteste de la contribution majeure qu’apportent ces prestations au ni
 [^165]: 165 Cf. Infra, chapitre 2 de la Partie II.
 
 <!-- p. 119 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 125 -->
 
 ###### Graphique n°25 : Prestations sociales : taux de soutien sous la
 
@@ -2552,7 +2473,6 @@ Le graphique ci-dessous montre quel a été le rythme de revalorisation de ces p
 [^166]: 166 Une prestation indexée sur l’indice des prix aura moins de poids en 2009 qu’en 1990 : un montant de 100 € de 1990 correspond à 181 € en le revalorisant en fonction de l’évolution du revenu moyen (barème 1990 revalorisé pour être appliqué à la population de 2009), alors qu’il ne serait que de 135 € s’il avait été indexé sur l’indice des prix.
 
 <!-- p. 120 -->
-<!-- entete-page: 126 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°26 : Évolution des montants des prestations sociales,
 
@@ -2613,7 +2533,6 @@ Les minima sociaux regroupent différentes prestations : le RMI, l’allocation 
 [^167]: 167 Ces éléments peuvent être contradictoires, le nombre d’éligibles pouvant augmenter alors que les montants versés diminuent dans le même temps par exemple.
 
 <!-- p. 121 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 127 -->
 
 RSA168. En dépit du caractère unitaire du RSA, sont ici distingués RSA socle (classé parmi les minima sociaux) et RSA activité (classé parmi les aides à l’activité, comme la PPE169). L’allocation supplémentaire d’invalidité (ASI) figure également ici parmi les minima sociaux170.
 
@@ -2628,7 +2547,6 @@ S’agissant des autres mesures, a été intégré un forfait logement dans le c
 [^168]: 168 Sont ici comparées des législations en mettant de côté les mécanismes temporaires et les montées en charge des dispositifs pendant lesquelles tous les bénéficiaires éligibles n’ont pas recours à la prestation. En particulier, pour le RSA, il est ici pris pour hypothèse, ce qui n’est pas le cas (loin de là), qu’à compter du 1er janvier 2009, tous les ménages éligibles en ont fait la demande. Cette hypothèse vaut également pour les autres dispositifs étudiés. 169 L’objectif du RSA est plus large que la seule mise en place de sa composante « activité ». Fusionnant le Revenu minimum d’insertion (RMI) et l’Allocation de parent isolé (API), il procède à une remise à plat du processus d’accompagnement des allocataires de minima sociaux et du soutien financier qu’ils reçoivent en cas de reprise d’emploi. Sont séparées les composantes « socle » et « activité » du RSA dans une optique de comparaison des législations de 2009 et 1990, puisque, sous cette dernière, n’existaient que le RMI et l’API, qui sont comparables au RSA socle en matière de paramètres financiers. 170 Elle concerne un effectif très réduit. Les évolutions de son barème se sont produites au même rythme que pour celui du RMI.
 
 <!-- p. 122 -->
-<!-- entete-page: 128 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 b) Ces mesures ne compensent pas l’effet de la moindre revalorisation
 
@@ -2655,7 +2573,6 @@ Ces minima représentaient par conséquent des montants qui, rapportés au reven
 Au total, les minima sociaux dans leur ensemble représentent 53 % du revenu de référence des ménages appartenant au 1er décile en 2009, contre 7 % pour ceux du 2ème décile, 2 % pour ceux du 3ème décile176, et une fraction négligeable du revenu de référence des ménages appartenant aux déciles suivants. 171 Le RSA socle étant assez similaire dans son principe à l’API au RMI qu’il remplace, ce sont les paramètres financiers du RSA socle en législation 2009 que nous comparons à ceux du RMI et de l’API des législations 1990 et 1998. 172 Valeur pour une personne isolée avec un enfant. Montant aligné sur la base mensuel des allocations familiales. 173 +1 406 € annuel si on bénéficie du complément d’AAH (chefs de ménage sans activité professionnelle). 174 +2 151 € annuel si on bénéficie de la garantie ressource (chefs de ménage en incapacité de travailler). 175 En fin de période, certains minimas sociaux (AAH et minimum vieillesse) ont été revalorisés à un rythme plus rapide. Si tel n’avait pas été le cas, les écarts mentionnés dans le tableau ci-dessus en ce qui concerne ces minimas aurait été plus important. 176 Ces chiffres, comme les graphiques de cette partie, exprimés en pourcentages du niveau de vie de référence, doivent être pris avec précaution lorsque l’on compare les déciles entre eux. En effet, les revenus primaires étant inégalement répartis dans la population, une augmentation de 1 000 € du niveau de vie de chaque décile représenterait une augmentation de 33 % du pour le premier décile, de 10 % pour le deuxième et seulement 5 % pour le troisième.
 
 <!-- p. 123 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 129 -->
 
 Ils représenteraient une part plus importante du revenu des ménages en 2009 si on leur appliquait la législation de 1990 ou celle de 1998 : en effet, ceux appartenant au 1er décile recevaient 62 % de son revenu de référence sous forme de minima sociaux en 1990, et 57 % en 1998.
 
@@ -2708,7 +2625,6 @@ La majeure partie de la baisse de 9,2% du taux de soutien aux ménages appartena
 Comme pour les minima, la progressivité du barème des allocations familiales n'a pas été profondément modifiée. L’élément essentiel a cependant été la mise sous condition de ressources de l'ensemble de ces prestations au cours de l’année 1998. Cependant, cette mesure ne fut que temporaire si bien qu’elle n’est pas ici prise en compte. Par ailleurs, même sous conditions de ressources, ces prestations sont progressives (Cf. Partie I)177. De même, certaines prestations relatives à la garde des jeunes enfants n’ont pas pu être prises en compte dans la modélisation178.
 
 <!-- p. 124 -->
-<!-- entete-page: 130 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Comme les barèmes ont peu évolué, l’évolution de la redistribution opérée par les prestations familiales dépend essentiellement des montants en jeu. La législation peut faire évoluer ces montants de deux façons : en modifiant les conditions d’éligibilité, ou en modifiant le montant des prestations.
 
@@ -2723,7 +2639,6 @@ Ces plafonds, ainsi que le nombre des bénéficiaires, ont évolué comme indiqu
 [^177]: 177 Les prestations sous conditions de ressources sont constituées de toutes les prestations familiales à l’exclusion des allocations familiales, de l’allocation de soutien familial et de l'allocation d’éducation de l’enfant handicapé. 178 Dans la législation de 2009, il s’agit du complément de libre choix d’activité (CLCA) et du CMG de la PAJE ainsi que de l’Allocation de parent isolé (APA). Par symétrie, n’ont pas non plus été prises en compte les prestations qu’elles ont remplacées qui existaient avant 2004 (APE, AGED et AFEAMA). Au total, selon les comptes de la CNAF, les prestations non prises en compte représentent environ 19 % de l’ensemble des prestations versées par la CNAF en 2009, contre 17% en 2000 et 12 % en 1995. Les effets de cette exclusion ne paraissent pas susceptibles d’affecter significativement la progressivité des prestations familiales telle que mesurée dans le rapport. Bien qu’étant semble-t-il légèrement moins ciblées que les prestations qu’elles ont remplacées, ces modifications ont pu réduire légèrement la progressivité d’ensemble de celles-ci. Ceci ne signifie pas que ces dépenses rapportées au PIB auraient diminuées. 179 La limite étant étendue à 21 pour le complément familial les allocations logement et l'allocation forfaitaire existant uniquement dans la législation 2009.
 
 <!-- p. 125 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 131 -->
 
 ###### Tableau n° 2 : Plafonds et nombre de bénéficiaires des prestations
 
@@ -2759,7 +2674,6 @@ Les montants versés suivent la base mensuelle d'allocations familiales (BMAF), 
 [^180]: 180 La fin de l’abattement de 20% pour certains types de revenus a eu pour effet d’augmenter mécaniquement les revenus pris en compte pour les allocations. La CNAF a, de ce fait, revalorisé l’ensemble de ces plafonds pour tenir compte de cette hausse. Pour assurer la comparabilité avec plafonds des législations 1990 et 1998, figurent ici 80% des plafonds de 2009.
 
 <!-- p. 126 -->
-<!-- entete-page: 132 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p126-t202 pages=126 -->
 - **Titre** : Tableau n° 3 : Montant des prestations familiales
@@ -2787,7 +2701,6 @@ Au total, les taux de soutien résultant des prestations familiales sont moins �
 [^181]: 181 La fin de l’abattement de 20% pour certains types de revenus a eu pour effet d’augmenter mécaniquement les revenus pris en compte pour les allocations. La CNAF a réagit en revalorisant l’ensemble de ces plafonds pour tenir compte de cette hausse. Pour assurer la comparabilité avec plafonds des législations 1990 et 1998, sont ici pris en compte 80% des plafonds de 2009. 182 Le montant peut être majoré en fonction de l'âge de l'enfant en 2009.
 
 <!-- p. 127 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 133 -->
 
 ###### Graphique n°28 : Prestations familiales : différence entre le taux de soutien de 2009 et ceux de 1990 et 1998, par déciles de niveau de vie
 
@@ -2831,7 +2744,6 @@ Depuis 1990, les allocations logements ont toujours gardé une logique de prise 
 Tant le champ des bénéficiaires que les barèmes ont été substantiellement modifiés à plusieurs reprises. 183 Pour des raisons techniques, sont seulement prises en compte les allocations logements destinées aux locataires.
 
 <!-- p. 128 -->
-<!-- entete-page: 134 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Initialement, les allocations logements étaient réservées, d’une part, aux familles avec enfants ou aux jeunes couples (Allocation Logement Familles (ALF)), d’autre part, aux personnes âgées et aux travailleurs de moins de 25 ans vivant seuls (Allocation Logement Sociale (ALS)).
 
@@ -2852,7 +2764,6 @@ La pente des APL de la législation 1998 est la plus faible. Des ménages aux re
 [^184]: 184 Prestations Familiales, Statistique Nationale, CNAF, Direction des statistiques, des études et de la recherche. Bénéficiaire tous régimes des prestations métropole. 185 Cette diminution serait plus marquée si on la rapportait au loyer moyen.
 
 <!-- p. 129 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 135 -->
 
 Le barème des APL a en effet été réformé en 1997 et l’unification des barèmes des AL et des APL s’est achevée en 2001. Cette unification a éliminé la composante de redistribution horizontale qui était inscrite dans le barème. L’harmonisation des barèmes s’est faite « par le haut », c’est-à-dire dans le sens d’une plus grande générosité de l’allocation.
 
@@ -2907,7 +2818,6 @@ En effet, près de 5,2 millions de personnes sont concernées dans la législati
 [^186]: 186 Cet effet était plus marqué pour les ménages composés de plusieurs personnes : un couple avec deux enfants bénéficiait d’une allocation familiale tant que ses ressources annuelles étaient inférieures à 34 150 € pour les APL en 1998, inférieures à 25 500 € dans la législation 1990, et seulement 17 330 € en 2009.
 
 <!-- p. 130 -->
-<!-- entete-page: 136 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 c) Les conséquences globales des changements sur le taux de soutien
 
@@ -2961,7 +2871,6 @@ Comme rappelé dans la Partie I du rapport, les allocations ne bénéficient san
 C'est pourquoi a été testée une répartition alternative de l'allocation logement en considérant que les bénéficiaires de l'allocation ne bénéficient in fine que de 30 % du montant qui leur est attribué lorsqu'ils sont locataires dans le secteur privé187.
 
 <!-- p. 131 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 137 -->
 
 Ceci modifie substantiellement la progressivité des allocations logement. Le graphique ci dessous rend compte de cette différence sur le taux de soutien selon que cette hypothèse est prise en compte ou non.
 
@@ -3002,7 +2911,6 @@ Lecture : En 2009, les allocations logement augmentent le niveau de vie du premi
 [^187]: 187 Le solde des allocations est distribué selon un procédé d'imputation aux ménages en fonction de leur revenu foncier, pris comme indicateur du nombre de logement pour lequel le ménage est bailleur.
 
 <!-- p. 132 -->
-<!-- entete-page: 138 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 4 - Les aides à l’activité
 
@@ -3047,7 +2955,6 @@ Lecture : le RSA « activité » augmente le niveau de vie du premier décile de
 La PPE est centrée sur les individus travaillant à un salaire autour du SMIC tandis que le RSA baisse jusqu’à cette valeur. Ceci explique, en cumulant comme il est fait ici les deux dispositifs, que la composante activité du RSA bénéficie aux deux premiers déciles tandis que les suivants bénéficient plus fréquemment de la prime pour l’emploi.
 
 <!-- p. 133 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 139 -->
 
 Ces primes reposent sur des définitions différentes de celui de ménage au sens retenu par l’INSEE pour ses enquêtes ; dès lors, certains ménages appartenant aux déciles supérieurs peuvent également en bénéficier dès lors que l’un de ses membres en bénéficie188.
 
@@ -3064,7 +2971,6 @@ Cette évolution a particulièrement affecté ceux dont le niveau de vie est le 
 Le graphique ci-dessous indique quel a été l’effet de l’ensemble de ces évolutions sur le niveau de vie des ménages, c'est-à-dire sur leurs 188 Ce peut être le cas des personnes vivant sous le même toit sans lien ou encore dans les cas où un jeune a des ressources trop élevées pour être considéré comme à la charge de ses parents, et suffisamment peu pour bénéficier de la prime pour l’emploi.
 
 <!-- p. 134 -->
-<!-- entete-page: 140 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 revenus, une fois neutralisées les différences liées à l’évolution de la composition des ménages (lesquelles sont par ailleurs faibles).
 
@@ -3103,7 +3009,6 @@ en % du niveau de vie
 Lecture : sous la législation de 2009, les prestations sociales reçues par les personnes les plus modestes, i.e. le premier décile de niveau de vie (D1), sont inférieures de 10,2 points de niveau de vie à celles qu’elles auraient reçues sous la législation de 1990 ; Note : les prestations sociales retenues comprennent les minima sociaux, les allocations logement et les prestations familiales et les aides à l’activité. Le niveau de vie correspond au rapport du revenu de référence du ménage sur le nombre d’unités de consommation qui le composent ; Source : modèle Ines (population 2009, législations 1990, 1998 et 2009), INSEE.
 
 <!-- p. 135 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 141 -->
 
 ## III - Synthèse de l’évolution de la progressivité du
 
@@ -3126,7 +3031,6 @@ C’est la raison pour laquelle plusieurs scénarios ont été analysés. L’é
 Le graphique ci-dessous indique quelles ont été les variations du taux d’effort des différents ménages, classés par déciles de niveaux de vie, au terme des dispositions législatives et réglementaires en vigueur en 2009 par rapport à celles qui prévalaient en 1990. Il rend compte d’un premier scénario dans lequel les exonérations de cotisations sociales ont bénéficié aux ménages appartenant aux déciles dans lesquels se trouvaient les salariés concernés par ces exonérations.
 
 <!-- p. 136 -->
-<!-- entete-page: 142 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°34 : Différence entre le taux d’effort global de 2009
 
@@ -3173,7 +3077,6 @@ Cette augmentation a été d’autant plus marquée que les ménages appartenaie
 La plus faible augmentation du taux d’effort ménages appartenant aux premiers déciles, particulièrement les trois premiers s’explique principalement par le fait que l’évolution des prélèvements sociaux a contribué négativement à la variation de leur taux d’effort alors qu’à compter du 4ème décile, l’évolution des prélèvements sociaux y contribue positivement et de façon croissante. Cette contribution négative s’explique elle-même par le fait que les exonérations de cotisations sociales ont été ici imputées en totalité aux déciles comportant les ménages dont un (ou deux) membres sont des salariés qui ont été concernés par ces exonérations. Ceci a contribué à réduire fortement le taux d’effort moyen de ces ménages qui appartiennent surtout aux premiers déciles de la distribution.
 
 <!-- p. 137 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 143 -->
 
 ##### 2 - La hausse de la progressivité apparaît moins marquée, et inexistante à compter du 7ème décile, dès lors que l’on prend
 
@@ -3188,7 +3091,6 @@ Le graphique ci dessous rend compte des résultats obtenus selon les différente
 [^189]: 189 D’autres prélèvements ou prestations auraient sans doute pu faire l’objet d’une analyse de sensibilité.
 
 <!-- p. 138 -->
-<!-- entete-page: 144 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°35 : Différences entre le taux d’effort global de 2009 et
 
@@ -3227,7 +3129,6 @@ Ces scénarios (2, 3 et 4) emportent des conséquences sensiblement différentes
 Par rapport au scénario 1, ces scénarios augmentent par exemple le taux d’effort des ménages appartenant aux trois premiers déciles de 3 à 4 points, et celui des deux déciles suivants d’environ 2 à 2,5 points. Ils emportent ensuite des effets plus faibles sur le taux d’effort des ménages allant jusqu’au 7ème décile et sont approximativement neutres s’agissant des ménages appartenant au 8ème décile.
 
 <!-- p. 139 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 145 -->
 
 En revanche, le taux d’effort des ménages appartenant au 9ème décile est réduit d’un peu plus d’un point. Celui des ménages appartenant au décile supérieur est réduit de façon beaucoup plus importante, allant de 2 à 3,5 points.
 
@@ -3242,7 +3143,6 @@ La conclusion générale que l’on peut tirer de l’analyse est que, dans le c
 Le graphique ci-dessous rend compte de l’évolution de la progressivité du système socio-fiscal en examinant quatre champs distincts :
 
 <!-- p. 140 -->
-<!-- entete-page: 146 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 − un champ large, c'est-à-dire comprenant l’ensemble des
 
@@ -3291,7 +3191,6 @@ D1 D2 D3 D4 D5 D6 D7 D8 D9 D10
 Champ général : cotisations et contributions sociales, impôts directs et indirects, prestations sociales en excluant les cotisations patronales en excluant les cotisations et contributions sociales contributives (vieillesse, chômage et maladie) en excluant les prestations sociales Lecture : Sur le champ le plus large qui correspond ici au scénario 1, le taux d’effort des ménages appartenant au premier décile est, en moyenne, plus élevé de 0,8 % du niveau de vie de référence sous l’empire de la législation de 2009, que sous celle de 1990. La courbe du taux d’effort correspond à celle du scénario 1 évoqué précédemment et dont les résultats figurent dans le graphique n°31.En excluant les prélèvements sociaux contributifs (cotisations et contributions vieillesse, maladie et chômage), la hausse du taux d’effort du premier décile est beaucoup plus marquée (6,2 %) avec la législation 2009, comparée à celle de 1990. En excluant les cotisations patronales, mais en réintégrant les cotisations salariales contributives et les contributions sociales, l’augmentation du taux d’effort entre les législations de 2009 et de 1990 est plus marquée (7,9 %). À l’inverse, en excluant les prestations sociales (mais en réintégrant les cotisations patronales), le taux d’effort  pour les ménages appartenant au premier décile  est de 9,5 % ; Source : modèle Ines (population 2009, législations 1990 et 2009), INSEE.
 
 <!-- p. 141 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 147 -->
 
 - sur le champ le plus large, qui est celui sur lequel a été conduite l’analyse présentée dans ce chapitre, le système des prélèvements et transferts sous la législation de 2009 apparaît globalement plus progressif que celui sous la législation de 1990 (Cf. Supra);
 
@@ -3337,7 +3236,6 @@ En % du niveau de vie
 Source : modèle Ines (population 2009, législations 1990 et 2009), INSEE.
 
 <!-- p. 142 -->
-<!-- entete-page: 148 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cette approche consistant à exclure la partie patronale des cotisations sociales du champ de l’analyse repose toutefois sur l’hypothèse selon laquelle ces charges ne seraient pas, en définitive, répercutées d’une façon ou d’une autre sur les ménages, ce qui n’est exact qu’à court terme. En revanche ce champ plus restreint peut correspondre davantage à ce qui est perçu par les ménages comme constituant l’impact du système socio-fiscal sur leurs ressources courantes.
 
@@ -3354,7 +3252,6 @@ Cette évolution générale sur une période de 20 ans comprend en réalité deu
 [^190]: 190 A savoir les cotisations dites « assurantielles » (cotisations vieillesse, maladie et chômage) et les contributions à vocation assurantielle (notamment les 5,25 points de CSG dédiés à la caisse d’assurance maladie). Le champ ainsi formé est proche de celui retenu dans le chapitre II de la présente Partie. 191 Cette fraction (14%) correspond à la partie de la réduction du coefficient de Gini qui est imputable aux variations ayant affecté les cotisations et contributions dites « contributives ».
 
 <!-- p. 143 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 149 -->
 
 Les deux graphiques ci-dessous décomposent ainsi les résultats du scénario 1.
 
@@ -3405,7 +3302,6 @@ La période allant de 1990 à 1998 est marquée, dans ce scénario, par une augm
 En revanche, la période suivante, allant de 1998 à 2009, marquée par une légère baisse du taux d’effort moyen, est assez homogène et ne traduit donc pas de variation notable de la progressivité du système socio-fiscal, à l’exception du premier décile pour laquelle cette baisse est plus marquée..
 
 <!-- p. 144 -->
-<!-- entete-page: 150 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°39 : Différence entre le taux d’effort global de 2009 et
 
@@ -3454,7 +3350,6 @@ Cette différence entre les deux sous-périodes s’explique en partie par le fa
 Dans un champ plus restreint, ou en prenant d’autres hypothèses d’incidence des exonérations de cotisations sociales et des allocations logement, les résultats obtenus en ce qui concerne la décomposition en deux sous périodes sont bien sûr différents. Figure à titre d’exemple en
 
 <!-- p. 145 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 151 -->
 
 Annexe n°7 la décompositon des variations du taux d’effort par déciles entre les deux sous périodes en retenant un champ plus restreint, à savoir en excluant les cotisations dites patronales.
 
@@ -3475,7 +3370,6 @@ En conséquence, dans la législation de 2009, la réduction des inégalités de
 Les modifications des vingt dernières années ont ainsi déplacé « en amont » la redistribution. Son « centre de gravité » s’est ainsi déplacé.
 
 <!-- p. 146 -->
-<!-- entete-page: 152 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Tableau n° 4 : Contributions des quatre composantes du système
 
@@ -3506,7 +3400,6 @@ décile, acquittent moins de prélèvements sociaux en législation de 2009, com
 À l’inverse, les ménages aisés acquittent des prélèvements sociaux plus importants avec la législation de 2009. Les taux de cotisation ont en effet augmenté de manière importante pour faire face au besoin de financement croissant du système de protection sociale. De surcroît, les revenus d’une partie du patrimoine contribuent désormais au financement de la protection sociale, via la CSG et la CRDS, mais également via les autres prélèvements sur le patrimoine qui se sont accrus entre 1990 et 2009. Au total, la contribution sociale moyenne des ménages du dernier décile est plus forte, à hauteur de 11 % de leur revenu de référence, avec la législation de 2009, comparée à celle de 1990.
 
 <!-- p. 147 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 153 -->
 
 ##### 3 - L’impôt sur le revenu a perdu en importance et est devenu moins progressif
 
@@ -3535,7 +3428,6 @@ Dans un troisième temps, la fiscalité indirecte vient réduire le revenu dispo
 Ces différentes étapes peuvent être résumées par le schéma suivant :
 
 <!-- p. 149 -->
-<!-- entete-page: 156 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### Le passage du revenu primaire au revenu final des ménages
 
@@ -3552,7 +3444,6 @@ Le passage du niveau de vie initial au niveau de vie net s’effectue uniquement
 Entre le revenu net et le revenu disponible, des transferts ont lieu via le système socio-fiscal. Le total des revenus varie peu car si un peu plus de 60 Md€ sont prélevés (principalement via l’IR), un peu plus de 50 Md€ sont redistribués sous forme de prestations. Plus de 5 % du total des revenus sont redistribués entre les ménages lors de cette étape.
 
 <!-- p. 150 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 157 -->
 
 Les prestations familiales représentent près de 45 % des transferts effectués vers les ménages, les allocations logement près de 25 %. Le RSA « socle » et « activité » d’une part, l’AAH et l’allocation de solidarité aux personnes âgées (ASPA minimum vieillesse) d’autre part, représentent chacun près de 15 % des transferts.
 
@@ -3565,7 +3456,6 @@ Enfin, entre le revenu disponible et le revenu final, 110 Md€ sont prélevés 
 #### Montant des prélèvements en 2009
 
 <!-- p. 151 -->
-<!-- entete-page: 158 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 #### Montant des transferts en 2009
 
@@ -3582,7 +3472,6 @@ Les montants globaux de chacun des prélèvements et transferts attestent de leu
 Avant transferts, plus de 1,8 million de ménages disposent d’un niveau de vie annuel initial inférieur à 6 000 €, soit 500 € par mois. Ce nombre est réduit à environ 1 million après transferts. De même, 350 000 ménages ont un niveau de vie initial annuel supérieur à 100 000 € mais ce nombre est réduit à 150 000 après redistribution. Le niveau de vie des ménages les plus modestes augmente grâce aux prestations, tandis que celui des ménages les plus aisés diminue du fait de l’importance des impôts acquittés.
 
 <!-- p. 152 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 159 -->
 
 La dispersion des niveaux de vie se réduit donc en raison de la mise en œuvre des divers mécanismes de redistribution. Le nombre de ménages ayant un niveau de vie annuel compris entre 4 000 et 22 000 € augmente de 65% après les opérations de redistribution effectuées par le système socio-fiscal.
 
@@ -3620,7 +3509,6 @@ Mais cette réduction est croissante par décile de niveau de vie comme le montr
 Ainsi, les ménages appartenant au 1er décile, c'est-à-dire ceux dont le niveau de vie est le plus faible, disposent d’un niveau de vie final inférieur de 3 % à leur niveau de vie initial, tandis que ceux appartenant au dernier décile ont, en moyenne, un niveau de vie inférieur de 32 % à leur niveau de vie initial.
 
 <!-- p. 153 -->
-<!-- entete-page: 160 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ce constat est confirmé par d’autres mesures. Ainsi, le rapport inter-décile, qui rapporte le seuil de niveau de vie délimitant les 10 % de ménages les plus aisés au seuil délimitant les 10 % de ménages les plus modestes passe de 5,6 en termes de niveau de vie initial à 3,8 en termes de niveau de vie final.
 
@@ -3639,7 +3527,6 @@ La deuxième étape, c'est-à-dire le passage du niveau de vie net au niveau de 
 [^192]: 192 Le rapport inter-décile, mesurant la distance entre le niveau de vie des 10% les plus aisés et celui des 10% les plus modestes tend à reculer, mais les courbes de Lorenz restent très proches, ce qui se traduit par la stabilité de l’indice de Gini.
 
 <!-- p. 154 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 161 -->
 
 Cette étape de la redistribution a un effet très marqué sur le niveau de vie des ménages les plus modestes. Ainsi, en moyenne, le niveau de vie disponible des ménages appartenant au premier décile augmente de 44 % par rapport à son niveau de vie net. En revanche, en moyenne, le niveau de vie disponible de ceux appartenant au dernier décile diminue de 8 % par rapport à son revenu net. Par suite, le rapport inter-décile diminue significativement, passant de 5,2 à 3,3, soit une baisse de 37%. L’évolution du coefficient de Gini associé à la répartition des niveaux de vie nets et disponibles illustre cette réduction des écarts de niveau de vie : il passe de 0,30 à 0,29, soit une réduction de 22% des inégalités par rapport à la situation d’égalité complète des niveaux de vie entre tous les ménages.
 
@@ -3656,7 +3543,6 @@ Cet effet régressif est dû au caractère dégressif de la fiscalité indirecte
 Cette section analyse le passage du niveau de vie net au niveau de vie disponible, cœur du système redistributif. L’analyse ne prend donc pas en compte, à ce stade, les impôts indirects et les charges sociales qui sont prélevées « en aval » du niveau de vie disponible et dont la soustraction aboutit au revenu final.
 
 <!-- p. 155 -->
-<!-- entete-page: 162 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### A - Une redistribution concentrée sur les extrêmes
 
@@ -3675,7 +3561,6 @@ Cependant, on observe une forte variabilité à niveau de vie donné.
 Ainsi, à titre d’exemple, pour les ménages dont les revenus sont de 20 000 € par unité de consommation, le niveau de vie disponible est compris entre 17 500 et 25 000 €. Le système socio-fiscal ne traite donc pas de façon égale des ménages de même niveau de vie net.
 
 <!-- p. 156 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 163 -->
 
 Réciproquement, des ménages ayant un niveau de vie disponible de 20 000 € ont des niveaux de vie nets compris entre 16 000 et 22 000 €. Cette variabilité du système socio-fiscal tient au fait qu’à niveau de vie donné, les ménages diffèrent par d’autres caractéristiques (la présence d’enfants, la nature de leurs revenus…).
 
@@ -3696,7 +3581,6 @@ En moyenne, les ménages deviennent contributeurs nets à partir d’un niveau d
 [^193]: 193 Compte tenu de la taille de l’échantillon, les variations à l’extrémité de la distribution (qui comporte peu de ménages) ne sont pas nécessairement représentatives. La baisse du taux d’imposition à cette extrémité ne peut être tenue pour établie
 
 <!-- p. 157 -->
-<!-- entete-page: 164 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°42 : Taux moyens et taux marginaux en fonction du niveau de vie net
 
@@ -3707,7 +3591,6 @@ Une dispersion notable des taux moyens est observable, notamment pour les ménag
 Les impôts et les prestations sont tous deux progressifs sur l’ensemble de la distribution des revenus194 comme l’indique le graphique 194 Pour des raisons déjà mentionnées, il n’est pas possible de prolonger l’analyse au-delà d’un niveau de vie de 50 000 € par unité de consommation.
 
 <!-- p. 158 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 165 -->
 
 ci-dessous. Les prestations sont néanmoins plus progressives dans le bas de la distribution comme le montrent les pentes respectives des taux moyens dus aux impôts et aux prestations.
 
@@ -3724,7 +3607,6 @@ Les résultats peuvent être résumés ainsi :
 [^195]: 195 Leur progressivité peut, à un instant donné, être approchée par l’indice de progressivité de Kakwani bien qu’il soit formellement un indice de concentration (Cf. Supra Partie I, encadré n° 1).
 
 <!-- p. 159 -->
-<!-- entete-page: 166 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p159-t207 pages=159 -->
 - **Titre** : Tableau n° 6 : Progressivité et redistributivité des prestations et des impôts
@@ -3756,7 +3638,6 @@ L’IR (hors PPE) est très concentré : les 50 % de ménages situés dans la pa
 La concentration des différents impôts peut également être appréhendée par les courbes de pseudo-Lorenz comme ci-dessous :
 
 <!-- p. 160 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 167 -->
 
 ###### Graphique n°44 : Concentration des éléments fiscaux du système socio-fiscal (courbes de pseudo-Lorenz)
 
@@ -3767,7 +3648,6 @@ Le produit de l’ISF est beaucoup plus concentré que celui de l’IR : les 10 
 Enfin, la TH n’est pas globalement progressive : sa concentration est très proche de celle des niveaux de vie nets. La part des ménages les plus pauvres dans le paiement de la TH est légèrement plus faible que leur part dans les niveaux de vie nets grâce aux dispositifs d’abattements, de dégrèvements et de plafonnements. Mais, au-delà d’un certain seuil, cette relation s’inverse : les 80 % des ménages les moins aisés représentent une plus grande part dans le paiement de la TH que dans les revenus nets.
 
 <!-- p. 161 -->
-<!-- entete-page: 168 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 b) Les prestations
 
@@ -3784,7 +3664,6 @@ Lecture : Les 20 % de ménages les plus pauvres en termes de niveau de vie net p
 Les minima sociaux (AAH, ASPA et RSA « socle ») sont par nature les plus concentrés car ils visent les ménages n’ayant pas, ou peu, de revenus nets. Les allocations logement sont légèrement moins concentrées car elles décroissent moins vite que les minima sociaux et concernent des ménages à des niveaux plus élevés de la distribution des revenus. Le RSA « activité » est aussi par nature moins concentré : puisqu’il est soumis à une condition d’activité, il concernera donc également des ménages à des niveaux de vie intermédiaires. Enfin, les prestations familiales sont beaucoup moins concentrées sur les niveaux de vie faibles, même celles soumises à conditions de ressources, du fait de plafond de ressources relativement élevées.
 
 <!-- p. 162 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 169 -->
 
 Au total, dans ce champ, les prestations contribuent aux deux tiers à la réduction des écarts de niveau de vie nets.
 
@@ -3803,7 +3682,6 @@ Du côté des prestations, les allocations logement contribuent à hauteur de 21
 Les prestations familiales sont moins progressives, mais leur poids financier supérieur leur assure un effet de redistribution comparable. Parmi ces dernières, les prestations sous condition de ressources sont plus progressives, mais leur poids financier est deux fois plus réduit que celui des prestations sans condition de ressources de sorte que la majeure partie de la contribution des prestations familiales à la redistribution résulte des prestations sans condition de ressources (14% contre 8%).
 
 <!-- p. 163 -->
-<!-- entete-page: 170 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Enfin, le RSA, l’AAH et l’ASPA ont un impact redistributif un peu plus faible (14 % pour le RSA « socle » et « activité », 10 % pour l’AAH et l’ASPA) en dépit de leur progressivité marquée car ils représentent une masse de prestations plus faible.
 
@@ -3820,7 +3698,6 @@ Le système socio-fiscal répartit les prestations et les impôts de telle sorte
 Lecture : Sur 100 € de revenu disponible d’un ménage du huitième décile, 106 € viennent du revenu net et 1 € des prestations familiales sans conditions de ressources, auxquels il faut retrancher 5 € d’impôt sur le revenu (hors PPE) et 2 € de taxe d’habitation. Note : Pour chaque décile de niveau de vie, on exprime le niveau moyen des prestations et des impôts en proportion du revenu disponible moyen du décile. Champ : Ménages ordinaires de France métropolitaine. Source : Modèle de micro-simulation Saphir, législation 2009, DG Trésor.
 
 <!-- p. 164 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 171 -->
 
 Pour les ménages appartenant au 1er décile de niveau de vie disponible, le revenu net ne représente qu’un peu plus de 40 % du niveau de vie disponible. Le solde est constitué de prestations.
 
@@ -3835,7 +3712,6 @@ Les conclusions précédentes sont précisées par le tableau n° 7 ci-dessous q
 La première ligne de ce tableau indique également, pour chacun des déciles la part des « bénéficiaires nets » du système socio-fiscal, c'est-à-dire ceux pour lesquels les transferts encaissés excèdent les impôts versés. En effet, ce n’est pas parce que les ménages appartenant à un décile donné sont, en moyenne, des « contributeurs nets » (ou des « bénéficiaires nets ») qu’il en va ainsi de la totalité des ménages dudit décile.
 
 <!-- p. 165 -->
-<!-- entete-page: 172 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Tableau n° 7 : Bénéficiaires nets et contributeurs nets par décile
 
@@ -3867,7 +3743,6 @@ La part de bénéficiaires du RSA (« socle » et « activité »), de l’AAH e
 La part des ménages payant un impôt positif (avant PPE) augmente à chaque décile et la majorité des ménages, à partir du 5ème décile,  sont dans ce cas.
 
 <!-- p. 166 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 173 -->
 
 ### D - Des taux marginaux d’imposition élevés pour les
 
@@ -3890,7 +3765,6 @@ Lecture : Pour un ménage dont le niveau de vie est de 25 000 € par an, le tau
 Les taux marginaux d’imposition calculés sur la base du revenu net d’un ménage comprenant un célibataire ne percevant que des revenus d’activité sont compris entre 15 et 60 %
 
 <!-- p. 167 -->
-<!-- entete-page: 174 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les taux marginaux les plus élevés se rapportent aux ménages avec les niveaux de vie les plus faibles, et correspondent à la baisse rapide des prestations (le taux moyen d’imposition est alors très négatif). Les taux marginaux baissent ensuite, avant de se stabiliser lorsque les ménages deviennent des contributeurs nets au système socio-fiscal. Le taux marginal remonte ensuite à partir d’un niveau de vie de 25 000 € par an, sous l’effet de la hausse du taux marginal des impôts. Pour les ménages dont le niveau de vie net est inférieur à 50 000 € par an196, les taux marginaux décroissent d’abord rapidement, puis croissent lentement par la suite. Les taux marginaux obtenus sont toujours positifs et inférieurs à 100 % comme préconisé par l’analyse de la fiscalité optimale dans un objectif d’efficacité (Cf. Partie I chapitre 4).
 
@@ -3901,7 +3775,6 @@ Concernant le taux marginal d’imposition dû aux impôts, les taux observés n
 [^196]: 196 L’échantillon fiscal représentatif de l’ensemble des ménages mis à disposition de la direction général du Trésor et de l’INSEE par la DGFIP est trop faible pour permettre de produire des résultats au delà de 50 000 € de niveau de vie net. 197 Cette différence vient du fait que l’échelle d’équivalence de l’INSEE utilisée pour calculer les niveaux de vie diffère des nombres de parts fiscales utilisés pour le calcul du quotient familial.
 
 <!-- p. 168 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 175 -->
 
 Le taux marginal dû aux impôts proche de zéro pour des niveaux de vie annuel autour de 3 000 € est la conséquence de l’éligibilité à la PPE. Pour ces niveaux de vie, une augmentation des revenus d’activité induit une augmentation plus importante du revenu disponible, du fait de l’augmentation des montants de PPE.
 
@@ -3924,7 +3797,6 @@ En effet, pour un retraité ou un chômeur, son revenu net sera principalement c
 [^198]: 198 Il serait égal au rapport –pension (ou allocation) sur pension (ou allocation).
 
 <!-- p. 169 -->
-<!-- entete-page: 176 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Pour un niveau de vie donné, la moyenne du taux moyen d’imposition serait alors un mélange entre le taux d’imposition des actifs (comprenant leurs cotisations) et un taux proche de -100 % pour les inactifs. Il ne serait guère pertinent.
 
@@ -3941,7 +3813,6 @@ Il apparaît alors que le système socio-fiscal se caractérise par une progress
 [^199]: 199 La taille de l’échantillon ne permet pas de donner de résultats au-delà.
 
 <!-- p. 170 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 177 -->
 
 ### E - Eléments de comparaisons internationales
 
@@ -3962,7 +3833,6 @@ Les systèmes sociaux et fiscaux201, après avoir atténué l’effet de la mont
 [^200]: 200 Une limite méthodologique s’attache à cette étude dans la mesure où les pensions versées par des régimes publics, ainsi que les cotisations afférentes, y sont considérés comme des composantes des systèmes de redistribution alors qu’il s’agit principalement de revenus différés et de leur financement - sans visée redistributive pour l’essentiel. Elle peut notamment biaiser les comparaisons internationales. A l’échelle globale et en évolution, elle tend à majorer l’effet redistributif des finances publiques dans une période au cours de laquelle la proportion de retraités dans la population a augmenté. 201 Seule la redistribution monétaire étant prise en compte ici.
 
 <!-- p. 171 -->
-<!-- entete-page: 178 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans le même temps, l’effet du système socio-fiscal tel qu’apprécié par l’OCDE, n’aurait pas connu de changement notable en France.
 
@@ -3977,7 +3847,6 @@ Source : Croissance et inégalités (OCDE, 2008).
 L’écart entre le revenu disponible moyen des 10% les plus aisés et celui des 10% les plus pauvres serait demeuré dans un rapport de 1 à 6 contre 1 à 9 au sein de l’OCDE. Par contraste, les inégalités se sont accrues sensiblement au Royaume-Uni dans les années 80 et 90, en Allemagne dans les années 2000, et aux Etats-Unis presque continuellement au cours des 30 dernières années.
 
 <!-- p. 172 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 179 -->
 
 ##### 3 - Le système de redistribution français serait assez efficace,
 
@@ -4018,7 +3887,6 @@ L’effet redistributif peut être mesuré par la réduction du coefficient de G
 [^202]: 202 En revanche, on n’en retranche pas les cotisations de retraite afférentes, traités de la même manière que les autres prélèvements sociaux. 203 Ici constitués des impôts directs sur le revenu et la propriété ainsi que des contributions sociales payées par les salariés (hors cotisations patronales)
 
 <!-- p. 173 -->
-<!-- entete-page: 180 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Tableau n° 9 : Coefficients de Gini des revenus initiaux et
 
@@ -4051,7 +3919,6 @@ Le graphique suivant distingue dans cet effet les parts imputables respectivemen
 ###### du coefficient de Gini en Europe
 
 <!-- p. 174 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 181 -->
 
 Une fois prises en compte les pensions publiques, les inégalités de revenus initiaux apparaissent en France plus faibles qu’ailleurs en moyenne, et la redistribution assurée par les prélèvements et les transferts ne se situe plus que dans la moyenne européenne.
 
@@ -4080,7 +3947,6 @@ Ce lien entre redistribution verticale et horizontale existe également pour ce 
 La structure familiale et le type de revenus ne sont pas les seules caractéristiques qui déterminent le niveau des impôts ou des prestations afférant à un ménage particulier. D’autres caractéristiques susceptibles de modifier les uns ou les autres interviennent en effet.
 
 <!-- p. 176 -->
-<!-- entete-page: 184 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Celles-ci sont particulièrement nombreuses et contribuent également au fait que deux ménages disposant du même niveau de vie net, ne disposeront pas nécessairement du même niveau de vie disponible, ou final comme le montre le graphique n° 41 figurant au chapitre 2 supra. Certaines ne sont pas liées à la composition familiale proprement dite, mais relèvent néanmoins de la politique familiale. D’autres lui sont totalement étrangères.
 
@@ -4109,7 +3975,6 @@ ménages de niveau de vie identiques s’acquitteront un impôt d’un montant d
 La prise en compte de la composition familiale par le système socio-fiscal première relève de la politique familiale et en constitue un sous-ensemble très important, même si cette dernière emprunte également d’autres instruments, non analysés dans le présent rapport, tels que par 204 A travers les plafonds de ressources pour certaines prestations familiales (complément familial, prime de naissance et allocation de base de la prestation d’accueil du jeune enfant), barème de la PPE, abattement pour bi-activité sur les ressources utilisées pour calculer les allocations logement. 205 Majoration des allocations familiales, complément familial, allocation de rentrée scolaire, prestation d’accueil du jeun enfant, crédits d’impôts pour frais de scolarité. 206 Au titre de l’IR, les concubins non pacsés doivent remplir une déclaration séparée, tandis que les couples mariés ou pacsés sont taxés conjointement. La règle n’est pas totalement identique s’agissant de l’ISF puisque les concubins notoires, même non pacsés sont taxés conjointement.
 
 <!-- p. 177 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 185 -->
 
 exemple la tarification de certains services publics lorsque celle-ci tient compte de la composition familiale. Par extension, la prise en compte d’autres éléments à caractère familial, ou au handicap, fait également partie de cette politique familiale au sens large. L’ampleur de cette politique est généralement considérée comme constituant une particularité française, même si certains autres pays, scandinaves par exemple, accordent également une grande importance à cette dernière.
 
@@ -4143,7 +4008,6 @@ par ménages (en %) Note : Les couples considérés ici ne sont pas nécessairem
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 186 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 issus du recensement par exemple. Source : Modèle de micro-simulation Saphir, législation 2009, DG Trésor.
 
@@ -4181,7 +4045,6 @@ Ainsi, seuls 9 % des couples sans enfant appartiennent au premier quintile de ni
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 187 -->
 
 ### C - À nombre d’enfants donné, les personnes seules ont
 
@@ -4213,7 +4076,6 @@ Le taux de pauvreté augmente avec le nombre d’enfants dans le ménage : plus 
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 188 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### D - La dispersion des niveaux de vie nets est plus élevée
 
@@ -4244,7 +4106,6 @@ Les personnes seules sans enfant perçoivent 17% du total des prestations. Ces p
 A la suite du paiement des impôts directs et du versement des prestations, un couple sans enfant voit son niveau de vie net diminuer en moyenne de 7 % ; cette diminution est de 4 % pour un couple avec un enfant.
 
 <!-- p. 181 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 189 -->
 
 À l’inverse, les couples avec trois enfants bénéficient d’une augmentation de leur niveau de vie net de 13 %.
 
@@ -4278,7 +4139,6 @@ En revanche, le taux de pauvreté des familles monoparentales est supérieur à 
 [^207]: 207 INSEE : « les revenus et le patrimoine des ménages », 2011.
 
 <!-- p. 182 -->
-<!-- entete-page: 190 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### C - Les transferts entre types de famille passent plus
 
@@ -4306,7 +4166,6 @@ La différence de variation de niveau de vie entre ménages avec enfants et mén
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 191 -->
 
 ### D - La réduction des inégalités au sein d’un type de
 
@@ -4333,7 +4192,6 @@ Isoler, et donc mettre en évidence, la dimension proprement horizontale de la r
 Les couples sans enfant disposent d’un niveau de vie disponible plus faible en moyenne que des couples avec trois enfants ou plus de même niveau de vie net comme le montre le graphique ci-dessous. Cependant, au sein de la même structure familiale, des différences subsistent. Ceci peut provenir d’autres facteurs : catégorie de revenus, âge des enfants, zone géographique…
 
 <!-- p. 184 -->
-<!-- entete-page: 192 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°51 : Niveau de vie disponible en fonction du niveau de vie net selon la structure familiale (couple sans enfant versus couple avec trois enfants)
 
@@ -4350,7 +4208,6 @@ Note : Chaque point correspond à un ménage, représenté avec une couleur diff
 Le niveau de vie à partir duquel les couples avec trois enfants ou plus deviennent contributeurs nets est le double de celui à partir duquel les couples sans enfant le deviennent ; pour les personnes seules, ce rapport est trois fois plus élevé.
 
 <!-- p. 185 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 193 -->
 
 ###### Tableau n° 15 : Niveau de vie net à partir duquel les ménages
 
@@ -4379,7 +4236,6 @@ En l’absence de ces prestations, de ces dispositifs et avec un quotient famili
 L’analyse de cas-types permet d’observer l’incidence de la composition familiale, « toutes choses égales par ailleurs », comme c’est le cas sur le graphique figurant ci-dessous : 208 L’effet mesuré n’est toutefois pas entièrement imputable à la seule présence d’enfants : d’autres différences (nature des revenus, zone d’habitation…) peuvent exister. L’analyse de cas-types (Cf. Infra) permet de comparer des taux moyens d’imposition « toutes choses égales par ailleurs », en observant la situation de ménages en tous points identiques, et ne différant que par leur composition familiale.
 
 <!-- p. 186 -->
-<!-- entete-page: 194 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°52 : Taux moyens d’imposition selon des cas-types de structure familiale
 
@@ -4394,7 +4250,6 @@ La redistribution s’effectue par des voies différentes selon la situation fam
 Le graphique ci-dessous montre la décomposition du revenu disponible des ménages par quintille selon leur structure familiale :
 
 <!-- p. 187 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 195 -->
 
 ###### Graphique n°53 : Composition du niveau de vie disponible selon la
 
@@ -4409,7 +4264,6 @@ Lecture : Sur 100 € de niveau de vie disponible d’un couple sans enfant du t
 La part de niveau de vie disponible acquittée sous forme de prélèvements par les couples de trois enfants est inférieure, en moyenne, à celle des couples sans enfant, sauf pour les ménages les plus aisés, entre autres du fait du plafonnement du quotient familial. Les ménages avec enfants, même aisés, bénéficient de transferts : 3 % du niveau de vie disponible des couples avec trois enfants ou plus provient des prestations familiales sans conditions de ressources.
 
 <!-- p. 188 -->
-<!-- entete-page: 196 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## IV - Les incitations diffèrent également suivant la
 
@@ -4432,7 +4286,6 @@ Le profil des taux marginaux est encore différent pour un couple avec trois enf
 En superposant ces courbes de taux marginaux (Cf. Annexe n° 9) et en considérant une plage de revenus plus large, apparaît l’effet du quotient familial. Les familles de niveau de vie net annuel autour de 30 000 € (ce qui les situe dans le 9ème décile) font face à un taux marginal 209 Somme des taux marginaux dus aux différents impôts et prestations.
 
 <!-- p. 189 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 197 -->
 
 plus bas que les personnes seules du fait du quotient familial ; à l’inverse, les familles nombreuses très aisées, ayant un niveau de vie net annuel supérieur à 55 000 €, font face à un taux marginal plus élevé.
 
@@ -4451,7 +4304,6 @@ Ils varient relativement peu en fonction de la structure familiale, aussi bien p
 Seul le parent isolé avec 3 enfants se démarque des autres cas en obtenant un gain à la reprise d’activité notablement plus important. En plus du salaire, une partie du gain financier à la reprise d’activité provient du RSA « activité » et de la PPE. Ce gain est en partie compensé par la perte de certaines prestations, par exemple le RSA « socle » et les allocations logement. Comme les prestations familiales représentent une part importante des ressources prises en compte pour le calcul du RSA, les montants de RSA « activité » seront plus faibles que pour les autres structures familiales (les prestations familiales se substituent au RSA « activité »). Dès lors, une famille monoparentale avec trois enfants bénéficie d’un complément de PPE, alors que pour les autres structures familiales, le montant de RSA « activité » versé s’impute sur la PPE.
 
 <!-- p. 190 -->
-<!-- entete-page: 198 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## V - Les effets redistributifs du quotient familial
 
@@ -4476,7 +4328,6 @@ célibataires, mariés ou pacsés soumis à l’imposition commune, veufs, divor
 mineurs du contribuable ou enfants recueillis, enfants majeurs célibataires, personnes titulaires d’une carte d’invalidité vivant sous le toit du contribuable…). Le nombre de parts à prendre en considération pour la détermination du quotient familial fait intervenir plusieurs singularités. Les célibataires, divorcés ou veufs sans enfant à charge ont le droit à une part. Les contribuables mariés ou pacsés soumis à l’imposition commune et sans enfant à charge, ont le droit à deux parts. Les deux premiers enfants donnent droit chacun à une demi-part de quotient familial, de même que les personnes invalides à charge. Chaque enfant à charge à partir du troisième donne droit à une part entière de quotient familial au lieu d’une demi-part.
 
 <!-- p. 191 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 199 -->
 
 Des quarts de parts ou demi-parts supplémentaires sont accordées pour tenir compte de situations particulières. S’agissant des enfants à charge, une demi-part supplémentaire est accordée, pour le premier enfant aux célibataires ou divorcés qui en exercent à titre exclusif ou principal la charge, nonobstant la perception d’une pension alimentaire versée pour leur entretien. En cas de résidence alternée, chaque parent bénéficie d’un quart de parts supplémentaire pour chacun des deux premiers enfants et une demi-part à partir du troisième. Une demi-part supplémentaire est également accordée pour chaque enfant célibataire à charge titulaire de la carte d’invalidité. Une demi-part supplémentaire est également accordée pour les couples mariés ou pacsés lorsque l’un au moins des conjoints ou partenaires est invalide.
 
@@ -4485,7 +4336,6 @@ Il faut également relever que pour les enfants de 18 à 21 ans qui sont toujour
 [^210]: 210 Le quotient familial n’est pas l’unique avantage consenti aux familles dans le cadre de l’impôt sur le revenu. S’y ajoutent notamment l’exonération de l’assiette d’imposition des prestations familiales, des réductions d’impôt spécifiques pour « compenser » les frais de scolarité (à partir du collège) ainsi que les réductions au titre des coûts de garde des jeunes enfants.
 
 <!-- p. 192 -->
-<!-- entete-page: 200 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Depuis 1981, existe un plafonnement du quotient familial. L’avantage maximum en impôt résultant de l’application du quotient familial s’établissait pour les revenus 2009 à 2 301 € pour chaque demi-part qui s’ajoute à une part pour les contribuables célibataires, divorcés ou veufs et à deux parts pour les contribuables mariés ou soumis à imposition commune. En cas de résidence alternée des enfants à charge de l’un et l’autre parent, cet avantage de 2 301 € est réduit de moitié par quart de part qui s’ajoute à une part (célibataires, divorcés, veufs) ou à deux parts (couples maris ou soumis à imposition commune). Par ailleurs, pour les contribuables célibataires, divorcés ou séparés vivant seuls et supportant effectivement la charge principale ou exclusive de leurs enfants, l’avantage maximal en impôt procuré par la part entière attachée au premier enfant à charge ne peut excéder 3 980 €, le plafond de 2 301 € demeurant inchangé pour les autres demi-parts.
 
@@ -4502,7 +4352,6 @@ Il n’est pas certain que ce principe d’équité horizontale soit parfaitemen
 [^211]: 211 C’est également pour cette raison qu’une demi-part supplémentaire est accordée si un enfant est handicapé.
 
 <!-- p. 193 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 201 -->
 
 Mais, compte tenu du caractère progressif de l’IR le quotient familial a également des effets sur la distribution des revenus, en l’espèce des effets dégressifs, puisque l’économie d’impôt générée par le quotient familial croît plus que proportionnellement au revenu. De ce fait, cet avantage est fortement concentré au bénéfice des ménages disposant des revenus les plus élevés. Cette caractéristique n’a pas disparu avec le plafonnement du quotient familial mis en place au début des années 80, car le plafond est fixé à un niveau tel qu’il ne concerne que très peu de redevables, environ 2% d’entre eux.
 
@@ -4527,7 +4376,6 @@ le plus élevé concentrent 46 % de l’avantage fiscal.
 [^212]: 212 L’attribution d’une demi-part supplémentaire à compter du troisième enfant atteste du fait que le quotient familial a également un objectif nataliste si l’on considère que c’est à raison que l’ échelle d’équivalence de l’OCDE modifiée, utilisée par l’INSEE, n’attribue aucune fraction d’unité de consommation supplémentaire aux enfants de rang supérieur ou égal à trois (Cf. Infra). Il a d’ailleurs été crée à une époque (1948) où cette préoccupation était marquée
 
 <!-- p. 194 -->
-<!-- entete-page: 202 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°54 : Répartition comparée du revenu brut déclaré et de
 
@@ -4596,7 +4444,6 @@ En revanche, si le quotient familial venait à être remplacé par un crédit d�
 [^213]: 213 Éventuellement d’un montant supérieur à compter du troisième enfant. Le crédit d’impôt est utilisé aux Etats Unis à cette fin. D’autres pays (Autriche, Italie) ont opté pour une réduction d’impôt qui ne concerne donc que ceux qui règlent l’impôt, à hauteur maximum du montant du, par conséquent.
 
 <!-- p. 195 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 203 -->
 
 ### C - Les effets redistributifs et économiques du quotient
 
@@ -4613,7 +4460,6 @@ L’avantage lié au quotient conjugal, croissant avec le revenu, n’est limit�
 [^214]: 214 En tenant compte de l’échelle dite d’équivalence 215 L’évaluation des ressources des ménages préalable à l’attribution et au calcul du RSA comme du minimum vieillesse, par exemple, se fait au moyen de coefficients inférieurs, respectivement 1,5 et 1,8.
 
 <!-- p. 196 -->
-<!-- entete-page: 204 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Au total, selon une étude217 basée sur l’usage d’un modèle de micro-simulation, la proportion de couples mariés qui bénéficient du quotient conjugal atteignait 45% en 2002 (5,5 millions sur 12,1 millions à cette date). Cette proportion était de 7,1% pour ceux qui appartenaient au décile de revenus les moins élevés, et de 71,5% pour le décile supérieur. Le coût global du dispositif est estimé à 3,7 Md€. Une autre étude218, prenant en compte la PPE et en utilisant les données de 2004, estime ce coût à 6,5 Md€, soit 12% du produit de l’IR.
 
@@ -4624,7 +4470,6 @@ Une conséquence de ce mécanisme consiste dans le niveau élevé de taxation qu
 [^216]: 216 Pour un couple mono-actif gagnant entre 3500 et 9000 € par mois, in « Les concubins et l’impôt sur le revenu en France », F. Legendre et F. Thibault, Economie et statistique, n°401, 2007. 217 D. Echevin « L’individualisation de l’impôt sur le revenu : équitable ou pas ? », in Economie et prévision, n°160-161 (2003). L’auteur a utilisé un échantillon représentatif de 500 000 déclarations de revenus et l’enquête « Revenus fiscaux » qui permet de passer des foyers fiscaux aux ménages (certains ménages peuvent faire plusieurs déclarations fiscales), afin de simuler l’effet d’une éventuelle imposition séparée. 218 « Se marier ou non : le droit fiscal peut-il nous aider à choisir ? », Economie et Statistique, n°401, 2007 219 OCDE, « Refonte de l’imposition des revenus des personnes physiques », 2006. 220 Quand les deux conjoints sont actifs à temps plein, le mari gagne davantage que son épouse dans 68% des cas Source : INSEE-DGI, enquête Revenus fiscaux 2001 (actualisée législation 2004), modèle Ines.
 
 <!-- p. 197 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 205 -->
 
 La tendance à l’individualisation de l’IR est très nette sur le plan international : La France est désormais un des trois seuls pays de l’OCDE (avec le Portugal et le Luxembourg) à pratiquer l’imposition commune obligatoire. L’Allemagne et l’Irlande en font leur règle de droit commun, mais l’imposition séparée est possible. Elle constitue par ailleurs une option dans un certain nombre de pays (Canada, Espagne, Norvège, Pologne, République tchèque) où l’unité fiscale est normalement l’individu. A contrario, dix-sept pays de l’OCDE (sur 34) pratiquaient l’imposition séparée, sans autre option possible. La tendance est donc à l’individualisation de l’IR, la Suède ayant abandonné le quotient conjugal en 1971 et le Royaume-Uni en 1990, par exemple.
 
@@ -4635,7 +4480,6 @@ Enfin, certaines particularités de l’IR dérogent à la logique du quotient c
 [^221]: 221 L’étude précitée évalue à 80 000 le nombre d’emplois supplémentaires qu’induirait la baisse des taux marginaux résultant d’une imposition séparée, correspondant à un accroissement du taux d’activité féminin de 0,6 point. 222 Quand l’impôt reste inférieur à un certain seuil, il est diminué d’un montant égal à la moitié de la différence entre ce seuil et l’impôt, ce qui peut conduire à son annulation.
 
 <!-- p. 198 -->
-<!-- entete-page: 206 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## VI - Le traitement différencié des types de revenus
 
@@ -4672,7 +4516,6 @@ PRÉLÈVEMENTS OBLIGATOIRES SUR LES MÉNAGES : PROGRESSIVITÉ ET EFFETS REDISTRI
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 208 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Tableau n° 17 : Répartition du revenu net selon les déciles de
 
@@ -4695,7 +4538,6 @@ PRÉLÈVEMENTS OBLIGATOIRES SUR LES MÉNAGES : PROGRESSIVITÉ ET EFFETS REDISTRI
 Lecture : 23 % des salaires sont touchés par des ménages du dixième décile, contre 1 % pour le premier décile. Note : La catégorie « divers » présente des pourcentages négatifs car elle contient, entre autres, les pensions versées, qui sont comptées négativement. Champ : Ménages ordinaires de France métropolitaine. Source : Modèle de micro-simulation Saphir, législation 2009, DG Trésor.
 
 <!-- p. 201 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS 209 OBLIGATOIRES SUR LES MÉNAGES : -->
 
 Néanmoins, une faible fraction des ménages a pour principale source des revenus issus de leur patrimoine, même dans le dernier décile. Plus de la moitié des ménages perçoit essentiellement des salaires, un tiers des ménages touche principalement des retraites. Les ménages bénéficiant principalement de revenus de travailleurs indépendants sont concentrés aux deux extrêmes de la distribution. Dans le 1er décile, un quart de la population touche principalement des revenus issus de l’épargne régulée, sans autre source significative de revenu, les prestations n’étant pas considérées ici.
 
@@ -4716,7 +4558,6 @@ Enfin, l’IR est assis sur des revenus catégoriels qui pour certains d’entre
 [^223]: 223 Cf. Partie III, chapitre 2
 
 <!-- p. 202 -->
-<!-- entete-page: 210 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le graphique figurant ci-après indique quels sont les taux moyens d’imposition applicables à chaque catégorie de revenus224.
 
@@ -4729,7 +4570,6 @@ Pour les niveaux de vie initiaux les plus faibles, le taux moyen d’imposition 
 [^224]: 224 Puisque les catégories de revenus sont inégalement assujettis aux contributions sociales non contributives et à la CSG, est ici prise en compte une définition plus large du système socio-fiscal : sont inclus tous les prélèvements et toutes les prestations intervenant entre le niveau de vie initial et le niveau de vie disponible. Le graphique concernant les taux marginaux applicable figure en annexe
 
 <!-- p. 203 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS 211 OBLIGATOIRES SUR LES MÉNAGES : -->
 
 Pour des niveaux de vie plus importants, pour lesquels les prestations ont disparu et les ménages sont dans la troisième tranche d’imposition sur le revenu, le taux moyen est supérieur pour les salaires par rapport aux autres catégories de revenus, principalement sous l’effet des cotisations sociales, mais également de l’existence du prélèvement forfaitaire libératoire (PFL) pour les revenus de capitaux mobiliers, plus avantageux que le barème à partir d’un certain seuil.
 
@@ -4740,7 +4580,6 @@ Si le graphique précédent illustre le traitement différencié des catégories
 Champ : Ménages ordinaires de France métropolitaine. Source : Modèle de micro-simulation Saphir, législation 2009, DG Trésor.
 
 <!-- p. 204 -->
-<!-- entete-page: 212 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans le bas de la distribution des niveaux de vie, les taux marginaux sur les revenus des capitaux mobiliers et les taux marginaux sur les retraites sont légèrement supérieurs au taux marginal sur les salaires du fait de l’augmentation progressive des charges sociales sur ces revenus.
 
@@ -4751,7 +4590,6 @@ La progressivité globale du système socio-fiscal est limitée par les taux mar
 L’impact du PFL est cependant limité sur la taxation dans la gamme de revenus considérée, allant jusqu’à 50 000 € de niveau de vie. Si les revenus des capitaux mobiliers déclarés au PFL étaient soumis au barème, le taux marginal sur les revenus des capitaux mobiliers serait supérieur de 4 points de pourcentage, en moyenne pour les niveaux de vie supérieurs à 20 000 € par an. L’impact sur le taux marginal de l’ensemble des revenus, ainsi que sur les taux moyens des revenus des capitaux mobiliers, comme de l’ensemble des revenus, est négligeable jusqu’à 50 000 € de niveau de vie.
 
 <!-- p. 205 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS 213 OBLIGATOIRES SUR LES MÉNAGES : -->
 
 ###### Graphique n°57 : Impact sur les taux marginaux du prélèvement forfaitaire libératoire
 
@@ -4790,7 +4628,6 @@ Alors que le niveau des prélèvements directs pesant sur les ménages est rest�
 [^225]: 225 Sont ici dénommés « prélèvements connexes » à la CSG : la CSG affectée à la Caisse nationale de solidarité pour l’autonomie (CNSA), la contribution au remboursement de la dette sociale (CRDS), le prélèvement social de 2 % sur le revenu du capital et la contribution additionnelle au prélèvement social affectée à la CNSA.
 
 <!-- p. 208 -->
-<!-- entete-page: 218 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 2 - Un rendement fiscal stagnant en dépit du dynamisme persistant de son assiette
 
@@ -4873,7 +4710,6 @@ Si l’on réintègre les réductions et crédits d’impôt, cette concentratio
 Cette concentration peut être également appréhendée par la pseudo-courbe de Lorenz de l’impôt acquitté.
 
 <!-- p. 210 -->
-<!-- entete-page: 220 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°58 : Courbes de concentration de l’impôt sur le revenu
 
@@ -4991,7 +4827,6 @@ L’examen par centile du ratio entre l’impôt brut (ou net) et le revenu brut
 [^226]: 226 Cf. Onzième rapport du Conseil des impôts sur l’impôt sur le revenu, 1990.
 
 <!-- p. 212 -->
-<!-- entete-page: 222 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En intégrant les réductions et crédits d’impôts, ce profil d’ensemble est confirmé, mais les 38 % des ménages disposant des revenus les plus bas bénéficient de taux nets d’imposition négatifs en raison de l’existence de la PPE, allant jusqu’à -5,8 % pour le deuxième centile. L’analyse de l’extrémité de la distribution fait l’objet d’un développement ultérieur (Cf. Infra).
 
@@ -5074,7 +4909,6 @@ dégrévables totaux. La part des foyers non imposables est restée relativement
 Bien qu’en recul, un écart sensible persiste entre le nombre de foyers imposables et le nombre de foyers effectivement imposés.  Faute de série statistique disponible, la distinction entre foyers imposables et foyers imposés n’est réalisable qu’en remontant jusqu’à 2003. L’écart entre imposés et non imposés, qui s’établissait à 2 points s’est stabilisé à ce niveau, sauf en 2008 où il s’est accru de 3 points supplémentaires en raison du crédit d’impôt exceptionnel sur les revenus 2008227.
 
 <!-- p. 214 -->
-<!-- entete-page: 224 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Tableau n° 22 : Évolution de la part des imposés dans l’ensemble
 
@@ -5147,7 +4981,6 @@ Le principe de la décote consiste à diminuer l’impôt brut (donc après plaf
 Cette décote trouve son origine dans la volonté du législateur d’exonérer d’impôt les salariés rémunérés au SMIC. Jusqu’en 1980, l’exonération des célibataires rémunérés au SMIC était réalisée par le jeu d’un abattement réservé aux contribuables salariés imposés sur une part, lorsque leur revenu était inférieur à un certain plafond. Ce mécanisme fut modifié en 1981 car il présentait l’inconvénient d’introduire un ressaut d’imposition au franchissement du plafond. Plus avantageux que l’abattement, la décote a d’abord vu le plafond d’impôt de référence augmenter (1983) avant d’être généralisée, à partir des revenus 1986, aux couples et aux familles. Cette généralisation a eu un impact important, faisant alors passer le nombre de bénéficiaires de 2,8 à 7 millions de foyers. En 2010, 13,8 millions de foyers ont bénéficié de la décote, dont le principe n’a pas été remis en cause malgré la mise en place de la prime pour l’emploi. Cette décote représente une moindre recette d’impôt sur le revenu estimée par les services fiscaux à 2,088 Md€ pour 2010.
 
 <!-- p. 216 -->
-<!-- entete-page: 226 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### La prime pour l’emploi
 
@@ -5217,7 +5050,6 @@ En résulte un système de taux marginaux réels particulièrement complexe. Son
 [^228]: 228 S’ajoutent à ces dispositifs plusieurs mécanismes (notamment nombre de réductions et crédits d’impôt, ou la présence de certains revenus catégoriels taxés à taux forfaitaire ou proportionnel) qui modifient également fortement la continuité des taux marginaux d’imposition mais c’est également le cas pour la partie supérieure du barème.
 
 <!-- p. 218 -->
-<!-- entete-page: 228 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ce taux de 10 % excède fréquemment, en particulier pour les hauts revenus, les frais réellement supportés par les salariés à titre professionnel. Dans ce cas, il constitue une déduction sans réelle contrepartie comme c’est également le cas pour la déduction de 10 % plafonnée  sur les pensions230, retraites et rentes viagères à titre gratuit alors que les intéressés ne supportent pas de frais professionnels (Cf. Infra).
 
@@ -5284,7 +5116,6 @@ Taux moyen Taux marginal Source : Direction de la législation fiscale. Lecture 
 Il apparaît que l’impôt net de PPE est progressif à partir de 500 € de revenu mensuel déclaré. Le taux moyen d’imposition est alors de – 12 %, soit une PPE de 59 € par mois. Le taux moyen s’élève ensuite modérément jusqu’à 1 000 €, puis croît rapidement entre 1 000 et 1 500 €. Il s’élève ensuite plus régulièrement : 7,5 % pour un salaire mensuel de 2 500 €, 18,4 % pour un salaire mensuel déclaré de 5 400 €.
 
 <!-- p. 220 -->
-<!-- entete-page: 230 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En revanche, les taux marginaux laissent apparaître des discontinuités très significatives avec des taux marginaux parfois très élevés entre 1 000 et 1 500 € de revenu mensuel. Plusieurs ressauts apparaissent dans les taux marginaux, lesquels sont liés à des effets de seuils consécutifs à l’interaction entre le barème de l’IR proprement dit avec les dispositions de la PPE et de la décote231 .
 
@@ -5363,7 +5194,6 @@ Rapporté non pas au seul revenu brut déclaré mais à l’ensemble des revenus
 [^232]: 232 L’indice de Gini du revenu fiscal net après impôt sans PPE s’établit à 0,44165 contre 0,44245 avec PPE.
 
 <!-- p. 222 -->
-<!-- entete-page: 232 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Tableau n° 25 : Part de l’IR dans le revenu primaire des ménages
 
@@ -5451,7 +5281,6 @@ La liquidation de l’impôt, qui s’opère en plusieurs étapes, détermine le
 catégorie (traitements et salaires, pensions et rentes, revenus de capitaux mobiliers…) ;
 
 <!-- p. 224 -->
-<!-- entete-page: 234 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 − chaque catégorie de revenus prévoyant des règles propres
 
@@ -5518,7 +5347,6 @@ barème (étape 6) ; − des crédits d’impôts (étape 7) ;
 Pour chacune de ces étapes, les foyers fiscaux ont été maintenus dans l’ordre initial issu de la répartition du revenu brut déclaré.
 
 <!-- p. 226 -->
-<!-- entete-page: 236 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Résultats
 
@@ -5599,7 +5427,6 @@ Source : Calculs réalisés sur les revenus 2009 par la DGFIP. Lecture du graphi
 Examinées une à une, les étapes de liquidation de l’impôt font apparaître, comme le retrace le graphique n°67 figurant ci-après, que :
 
 <!-- p. 228 -->
-<!-- entete-page: 238 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 − la distribution des revenus avant et après impôt est peu
 
@@ -5693,7 +5520,6 @@ Les résultats obtenus peuvent également être présentés sous forme de rappor
 La détermination du revenu imposable de chaque contribuable résulte de l’application de règles successives.
 
 <!-- p. 231 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 241 -->
 
 a) Les règles de détermination du revenu imposable mettent en évidence d’importantes différences selon l’origine et la nature des
 
@@ -5716,7 +5542,6 @@ L’assiette des traitements et salaires déclarés exclut les cotisations socia
 [^233]: 233 A l’exception de la GSG dont une partie est non déductible au titre de l’IR (Cf. Infra).
 
 <!-- p. 232 -->
-<!-- entete-page: 242 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cependant ce principe d’imposition des prestations admet de très nombreuses exceptions dont une liste est donnée en Annexe n° 10.
 
@@ -5733,7 +5558,6 @@ L’érosion d’assiette induite par cette déductibilité partielle est estim�
 [^234]: 234 Cette déductibilité partielle s’explique historiquement part par le fait que la CSG a en partie remplacé des cotisations salariales elles-mêmes déductibles de l’IR.
 
 <!-- p. 233 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 243 -->
 
 Cette déductibilité évite une double imposition des ménages en les taxant à l’IR sur des sommes non perçues puisque prélevées à la source pour acquitter la CSG. A contrario, ce n’est pas le cas de la partie non déductible.
 
@@ -5754,7 +5578,6 @@ Il a bénéficié en 2007 à plus de 16 millions de personnes représentant 13,1
 [^235]: 235 Le minimum est fixé pour 2011 à 374 € et le maximum à 3 660 €.
 
 <!-- p. 234 -->
-<!-- entete-page: 244 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les effets régressifs de cet abattement résultent des éléments suivants : les foyers non-imposables ne peuvent bénéficier de l’abattement, l’avantage fiscal moyen par bénéficiaire s’accroît avec le montant de la pension puisque l’abattement est proportionnel236. Les foyers fiscaux des trois premiers déciles ne bénéficient ainsi pas de l’abattement.
 
@@ -5777,7 +5600,6 @@ prime pour l’emploi puisque l’abattement réduit le revenu fiscal de référ
 déterminée en fonction du revenu déclaré, notamment l’allocation adulte handicapé et les allocations logement (coût estimé en 2010 par la DGTPE entre 500 et 700 M€). Les personnes âgées de plus de 65 ans bénéficient par ailleurs d’un abattement spécifique pour le calcul de l’IR (Cf. B 1 b supra). Les foyers fiscaux composés de deux personnes de plus de 65 ans bénéficient d’un 236 Il existe cependant un minimum et 20 % des foyers bénéficiant de l’abattement sont concernés par le plafonnement de ce dernier. 237 Ou aux bénéficiaires de rentes constituées à titre gratuit ou de pensions alimentaires.
 
 <!-- p. 235 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 245 -->
 
 double abattement238. Cette disposition, créée au début des années 1970, bénéficie à 1,5 million de foyers et engendre une moindre recette de 245 M€.
 
@@ -5798,7 +5620,6 @@ L’une des caractéristiques de ces régimes est le fait qu’ils offrent aux r
 Le Conseil des prélèvements obligatoires relevait dans le rapport précité que les bénéfices réalisés par les indépendants peuvent être 238Le montant de l’abattement individuel est égal à 2 276 € quand la personne appartient à un foyer fiscal dont le revenu annuel n’excède pas 14  010 € et à 1 138 € quand la personne âgée appartient à un foyer fiscal dont le revenu annuel est compris entre 14 010 € et 22 590 €. 239 Conseil des prélèvements obligatoires : « la fiscalité des indépendants » (mars 2008).
 
 <!-- p. 236 -->
-<!-- entete-page: 246 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 frappés alternativement par deux impôts : l’IR et l’IS et que c’est en principe le choix de la forme juridique qui détermine la nature de l’impôt. Mais il relevait aussi que la réalité juridique était un peu différente et que certaines formes juridiques permettent à l’exploitant de choisir son mode d’imposition, ce qui constitue un cas singulier au sein de l’OCDE.
 
@@ -5817,7 +5638,6 @@ Le régime foncier de base ou « régime normal » est le régime de droit commu
 Les charges déductibles du revenu brut foncier sont particulièrement nombreuses. Jusqu’en 2006, des déductions forfaitaires étaient applicables pour la détermination des revenus fonciers concernant tant les immeubles urbains que ruraux. Une partie des frais forfaitaires a été supprimée et ces frais ne peuvent aujourd’hui être pris en compte que pour les montants réellement supportés. Sont notamment déductibles les frais d’administration et de gestion, les primes d’assurances, les dépenses de réparation et d’entretien, les dépenses d’amélioration ou d’agrandissement ainsi que les intérêts des emprunts contractés pour l’acquisition, la (re)construction, l’agrandissement, la conservation, la réparation ou l’amélioration des immeubles donnés en location ou encore les impôts locaux incombant au propriétaire.
 
 <!-- p. 237 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 247 -->
 
 Les quinze dernières années ont été caractérisées par la multiplication des possibilités de déduire des charges d’amortissement, les quotités ou durées de référence étant à chaque fois différentes : pour les logements neufs ou assimilés donnés en location jusqu’en 2001 (« Périssol »), pour les logements neufs du secteur locatif intermédiaire jusqu’en 2003 (« Besson neuf »), pour les logements neufs ou assimilés ou anciens réhabilités donnés en location depuis 2003 (« Robien classique » puis « Robien recentré »). Il faudrait y ajouter en parallèle plusieurs dispositifs spécifiques qui se sont succédés ou juxtaposés : « Besson-ancien », « Lienemann », « Robien ZRR », « Borloo neuf », « Borloo SCPI », « Borloo ancien ». Les propriétés rurales, dont le revenu brut se définit de la même façon que celui des propriétés urbaines, n’accèdent pas à ces amortissements mais se voient reconnaître des charges déductibles spécifiques : les dépenses d’amélioration dites « non rentables » des propriétés rurales bâties ou non bâties, les dépenses d’amélioration et de construction qui s’incorporent aux bâtiments d’exploitation.
 
@@ -5830,7 +5650,6 @@ d’exception dans l’IR
 ###### Les revenus de capitaux mobiliers
 
 <!-- p. 238 -->
-<!-- entete-page: 248 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les revenus de capitaux mobiliers désignent deux catégories de revenus dont l’imposition a été progressivement harmonisée, dans le sens d’une exclusion progressive du barème général d’imposition.
 
@@ -5849,7 +5668,6 @@ Alors que l'avoir fiscal n'était applicable qu'aux distributions réalisées pa
 [^240]: 240 En effet, les dividendes ne bénéficiant pas de l’abattement de 20 % applicables jusqu’alors aux traitements et salaires, maintenir la réfaction à 50 % dans un contexte d’abaissement des taux propres à chaque tranche aurait créé un avantage à leur profit.
 
 <!-- p. 239 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 249 -->
 
 Au titre des revenus 2008 imposés en 2009, la réfaction a représenté, d’après des simulations réalisées par la direction générale des finances publiques, un avantage fiscal de 1,515 Md€ pour les épargnants par rapport à une imposition au barème.
 
@@ -5866,7 +5684,6 @@ Les effets cumulés de la réfaction de 40 % et de l’abattement forfaitaire re
 [^241]: 241 Les dividendes de sociétés étrangères étaient taxés de façon plus défavorable auparavant. 242 Figurent au nombre de ces frais et charges déductibles les frais de garde des titres.
 
 <!-- p. 240 -->
-<!-- entete-page: 250 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n°68 : Économie d’impôt par rapport au barème réalisée au titre des revenus 2008 par les ménages français grâce à
 
@@ -5907,7 +5724,6 @@ L’option pour le PLF a pour effet de libérer d’IR les revenus distribués a
 [^243]: 243 Auparavant, l’option pour le prélèvement forfaitaire libératoire n’était ouverte que pour les produits de placement à revenus fixes (intérêts des obligations) sans être ouverte aux placements à revenus variables.
 
 <!-- p. 241 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 251 -->
 
 En 2009, 47 898 foyers fiscaux ont opté pour le PLF sur les dividendes et y ont soumis un montant de dividendes perçus de 5,4 Md€. Le gain fiscal dont ils ont bénéficié à ce titre s’est élevé à 77 M€.
 
@@ -5916,7 +5732,6 @@ Un examen détaillé montre que, parmi ces déclarants, une fraction très signi
 [^244]: 244 Exception faite des dividendes perçus dans le cadre d’un PEA.
 
 <!-- p. 242 -->
-<!-- entete-page: 252 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Tableau n° 28 : Ventilation de l’économie d’impôt réalisée par les
 
@@ -5966,7 +5781,6 @@ Une part importante des revenus de capitaux à produits fixes est, premièrement
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 253 -->
 
 Les produits d’épargne-logement représentent pour leur part un revenu estimé en 2009 à 6,3 Md€, également exonéré de la base des revenus de capitaux mobiliers.
 
@@ -5995,7 +5809,6 @@ En conséquence, les épargnants ne pourront effectivement se voir appliquer cet
 [^245]: 245 La réforme des plus-values immobilières, introduite par l'article 10 de la loi de finances initiale pour 2004, prévoyait une dégressivité de la taxation de 10 % par année de détention au-delà de cinq ans.
 
 <!-- p. 244 -->
-<!-- entete-page: 254 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Si la mesure générale ne produira ses effets qu’à compter de 2013, une exception a été prévue s’agissant des titres ou droits de dirigeants de PME partant à la retraite. La LFR 2005 a en effet précisé que l’abattement pour durée de détention était applicable dès l’imposition des revenus de l’année 2006, pour les cessions de titres détenus depuis plus de 6 ans par les dirigeants de PME en vue de leur départ à la retraite. Cette exception est constitutive d’une dépense fiscale classée comme telle dans les Voies et moyens.
 
@@ -6056,7 +5869,6 @@ L’article 150-0 D du code général des impôts prévoit que les moins-values 
 La même règle d’imputation des moins-values nettes réalisées au cours des dix années suivantes s’applique également pour la détermination de l’assiette des prélèvements sociaux. Mais le seuil de cession  a été supprimé dès 2010 s’agissant des prélèvements sociaux et seulement à compter de 2011 s’agissant de l’IR, ce qui a nécessité de prendre des dispositions particulières pour tenter de neutraliser les effets de cette discordance. C’est l’objet du 1° du B du VII de l’article 8 de la loi de finances pour 2011.
 
 <!-- p. 245 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 255 -->
 
 ###### L’application d’un taux forfaitaire de prélèvement au titre de l’IR remonte à 1978, mais a été unifié en 2001
 
@@ -6077,7 +5889,6 @@ Au total, la fiscalité relative aux revenus et aux plus-values générées par 
 [^246]: 246 Aucun impôt n’est dû si les cessions sont d’un montant total inférieur à 25 830 € en 2010. 247 Auparavant, l’exonération était acquise au bout de 22 ans, à raison de 5% par an après deux ans et la taxation était liquidée au barème progressif avec un quotient.
 
 <!-- p. 246 -->
-<!-- entete-page: 256 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 3 - La déduction des charges du revenu brut global permettant de déterminer le revenu net global
 
@@ -6128,7 +5939,6 @@ Les pensions alimentaires versées à des personnes non comptées à la charge d
 Depuis l’imposition des revenus de l’année 2004, sont également déductibles du revenu brut global les cotisations ou primes versées, par chaque membre d’un foyer fiscal au plan d’épargne retraite populaire (PERP), au plan d’épargne retraite entreprise (PERE), au régime
 
 <!-- p. 247 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 257 -->
 
 PREFON, au complément de retraite mutualiste, au complément de retraite des particuliers.
 
@@ -6143,7 +5953,6 @@ Les charges relatives aux monuments historiques sont également déductibles. Il
 L’impact de cette possibilité d’imputer les déficits globaux justifierait un examen approfondi. Bien que constituant en partie des charges calculées, ils ne peuvent, en tout état de cause être assimilés dans leurs mécanismes et leurs  finalités aux autres charges déductibles.
 
 <!-- p. 248 -->
-<!-- entete-page: 258 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 4 - Le quotient familial et conjugal
 
@@ -6170,7 +5979,6 @@ barème ;
 les plus élevés concentrent 64 % de l’impôt issu du seul barème.
 
 <!-- p. 249 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 259 -->
 
 ###### Graphique n°71 : Concentration comparée du revenu brut déclaré
 
@@ -6231,7 +6039,6 @@ ainsi été adopté dans le cadre du projet de loi de finances pour 2001 : les t
 finances pour 2003 ;
 
 <!-- p. 250 -->
-<!-- entete-page: 260 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 − la réforme du barème par la loi de finances pour 2006 a enfin
 
@@ -6276,7 +6083,6 @@ PRÉLÈVEMENTS OBLIGATOIRES SUR LES MÉNAGES : PROGRESSIVITÉ ET EFFETS REDISTRI
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 262 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°72 : Taux marginaux d’imposition moyens à l’IR
 
@@ -6331,7 +6137,6 @@ déclarés concentrent seulement 6 % des crédits d’impôt ;
 bruts les plus élevés concentrent à eux seuls 62 % des crédits d’impôts. Les réductions d’impôt constituent une fonction linéaire de l’impôt issu du barème.
 
 <!-- p. 253 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 263 -->
 
 ##### 7 - Exceptée la PPE, les crédits d’impôts diminuent la progressivité de l’IR
 
@@ -6408,7 +6213,6 @@ Revenu brut déclaré Prime pour l'emploi Crédits d'impôts sans PPE Impôt iss
 Source : CPO,  données DGFIP.
 
 <!-- p. 254 -->
-<!-- entete-page: 264 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## III - L’imposition des plus hauts revenus
 
@@ -6445,7 +6249,6 @@ revenus totaux au fur et à mesure que l’on monte dans la hiérarchie des reve
 [^250]: 250 J. Solard « Les très hauts revenus : des différences de plus en plus marquées entre 2004 et 2007 », INSEE Références Les revenus et le patrimoine des ménages, 2010. Plus récemment : INSEE Références, « les revenus et le patrimoine des ménages », avril 2011.
 
 <!-- p. 255 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 265 -->
 
 − le taux d’imposition des revenus des personnes à très hauts
 
@@ -6486,7 +6289,6 @@ aisés ;
 plus aisés ;
 
 <!-- p. 256 -->
-<!-- entete-page: 266 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 − 89 % des revenus bruts déclarés pour les 0,001 % des foyers au
 
@@ -6588,7 +6390,6 @@ concentrent 0,1 % des revenus et 1,6 % de l’impôt (715 M€). Graphique n°76
 Source : Données  DGFIP.
 
 <!-- p. 257 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 267 -->
 
 L’examen, pour le dernier centile de revenu brut déclaré, du ratio entre l’impôt brut (ou net) et le revenu brut déclaré, donc le taux moyen d’imposition du revenu brut déclaré, confirme la progressivité de l’IR au moins jusqu’au dernier centile. Ce taux moyen progresse très fortement de 5,2 % pour les foyers appartenant au 90ème centile à 18,4 % pour les foyers du dernier centile.
 
@@ -6625,7 +6426,6 @@ Néanmoins, concernant les ménages appartenant au dernier centile, cet effet pl
 Source : CPO,  données sur les revenus 2009 DGFIP, 6ème émission. Note : l’ échelle est  non linéaire s’agissant  du 100ème  et dernier centile. Lecture du graphique : les ménages du dernier décile ayant été classés, en abscisses, par centile de revenu croissants, la courbe en bleu représente le taux de prélèvement sur le revenu brut déclaré avant réductions et crédits d’impôt. La courbe en vert représente le taux de prélèvement sur le revenu brut déclaré après réductions et crédits d’impôt.
 
 <!-- p. 258 -->
-<!-- entete-page: 268 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ce graphique indique en outre que l’IR n’est plus progressif au sommet de la distribution puisque le taux net d’imposition décroît après le dernier millime de la distribution. Cette baisse est sensible puisque le taux net d’imposition ne dépasse pas 15 % en 2009 en ce qui concerne les foyers appartenant au dernier cent millième de la distribution.
 
@@ -6663,7 +6463,6 @@ Or, l’appareil statistique fiscale ne permet pas de mesurer de façon intégr�
 [^251]: 251 Le données fiscales concernant les revenus 2008 correspondent à la 6ème et dernière émission. Ils sont définitifs. Ceux de 2009 correspondent également à la 6ème émission.
 
 <!-- p. 259 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 269 -->
 
 C’est le cas s’agissant de tous les redevables mais cette information serait d’autant plus utile, s’agissant des contribuables les plus aisés, dans une situation de concurrence fiscale, que ces derniers sont le plus susceptibles de décider s’expatrier pour des raisons fiscales.
 
@@ -6676,7 +6475,6 @@ La création puis la montée en puissance de la CSG ont induit un élargissement
 Toutefois, d’autres traits continuent à placer l’IR à part sur le plan international, même « augmenté » de la CSG. Le poids du seul IR est trois à quatre fois inférieur à celui qu’il occupe dans les pays comparables.
 
 <!-- p. 260 -->
-<!-- entete-page: 270 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Mais, même en y ajoutant la CSG, l’écart en part de PIB avec la moyenne des Etats européens les plus comparables (UE15) reste substantiel, de l’ordre de 2 à 3 points de PIB. Ensuite, l’imposition des revenus des personnes en France n’a pas une structure aussi simple que dans les Etats scandinaves, il s’en est même encore éloigné. L’IR et la CSG ne reposent pas sur les mêmes assiettes. Les règles de l’IR à cet égard finissent par devenir plus décisives que son barème. Qu’elles aient reçu ou non la qualification de dépense fiscale, qu’elles prennent la forme d’abattements, de crédits ou de réduction d’impôt, les dispositions permettant d’atténuer la charge fiscale sont désormais exceptionnellement nombreuses. Leur abondance et leur variété (selon le statut, l’âge, certains évènements familiaux passés…) en font une originalité française. Leur développement est essentiellement le fait des réductions d’impôts, présentés comme ayant une vocation économique ou sociale (en faveur de l’investissement locatif, des économies d’énergie, du développement économique dans les DOM-TOM etc.).
 
@@ -6691,7 +6489,6 @@ L’IR demeure un impôt globalement progressif. Toutefois, son impact redistrib
 limitent le produit : déductibilité de certains abattements (voire de charges), quotient familial, réductions d’impôt et crédits d’impôt (hors PPE) ;
 
 <!-- p. 261 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 271 -->
 
 − d’autre part, en raison de la structure des revenus des foyers
 
@@ -6728,7 +6525,6 @@ Dans ce cas, cette double taxation serait alors le pendant du fait que l’épar
 [^253]: 253 Taxation simultanée au titre de la CSG mais décalée dans le temps au titre de l’IR puisque sont taxés lors d’une année donnée les revenus de l’année antérieure.
 
 <!-- p. 264 -->
-<!-- entete-page: 274 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Mais l’essentiel de l’épargne est le fait des ménages disposant des revenus leur permettant d’épargner. Le taux d’épargne croît avec le revenu, ce qui confère d’ailleurs à la TVA (et plus encore aux accises) son caractère régressif. Le plus souvent, l’essentiel de l’épargne n’est pas dépensé à une période ultérieure du cycle de vie mais accumulé, transformé en actifs de diverses natures, et cédé ensuite, soit durant l’existence de l’épargnant, soit au terme de son existence. C’est donc à ce moment là qu’il y a une deuxième taxation, à condition que soient alors perçus des droits de mutation à titre gratuit255.
 
@@ -6743,14 +6539,12 @@ La taxation de ces revenus affecte en théorie l’arbitrage des agents économi
 [^254]: 254 Ce pourcentage décroit ensuite sensiblement pour être réduit à 9% s’agissant des ménages appartenant au dernier décile (Cf. Graphique n°23). 255 C’est également le cas lorsque l’épargne est investie en actifs immobiliers en raison de l’existence des droits de mutation à titre onéreux (DTMO). 256 Comme toute taxation, deux effets de sens contraire jouent simultanément : un effet de substitution (la taxation diminue le rendement de l’épargne et rend la consommation relativement plus attrayante) et un effet revenu (on peut épargner davantage pour compenser la taxation).
 
 <!-- p. 265 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES 275 MÉNAGES : -->
 
 En revanche, un niveau de taxation plus élevé de la partie financière des actifs (c'est-à-dire de sa partie mobile) possédés par les ménages que dans d’autres pays faisant partie de la même zone de libre circulation, a fortiori dans une même zone monétaire qui supprime le risque d’une variation du change, peut conduire les détenteurs d’actifs financiers à confier la gestion de leurs actifs  à des établissements financiers situés à l’étranger. Rien dans la réglementation n’interdit de le faire, mais le contribuable, s’il réside en France, est soumis aux dispositions de la loi française, et doit déclarer à l’administration fiscale l’existence de comptes à l’étranger et les revenus en résultant, de façon qu’ils soient également taxés. La difficulté est que depuis 1989, la liberté de circulation des capitaux au sein de l’Union Européenne ne s’est pas accompagnée de la définition de règles suffisamment extensives et contraignantes260 qui s’imposeraient à tous les établissements de la zone, et de telles obligations n’existent pas à l’égard d’établissements situés à l’extérieur de l’Union Européenne. La directive 2003/48/CE du Conseil de l’Union Européenne du 3 juin 2003 visait à remédier à cette situation où certains résidents d’Etats membres échappaient à toute taxation, alors même que les intérêts de ces placements constituaient des revenus imposables dans tous les Etats membres. Mais cette directive, fruit d’un compromis, se fonde sur le modèle dit de la « coexistence » entre deux systèmes : celui de l’application d’une retenue à la source et celui de la fourniture aux autres Etats membres d’information sur les revenus de l’épargne de leurs résidents. De plus elle ne traite que du cas des seuls « intérêts » et ne s’applique que si le bénéficiaire effectif est une personne physique qui bénéficie du paiement d’intérêts pour son compte propre. Ses limites sont donc patentes et les résultats apparaissent limités261. La Commission a adopté en novembre 2008 une proposition de modification de la directive épargne afin d’étendre le champ d’application de cette dernière mais une extension de la directive à tous les types de paiements n’a pas été retenue. Le 24 avril 2009, le Parlement européen a adopté une résolution sur ce projet tendant à la renforcer mais on peut douter que des règles permettant de limiter substantiellement et l’évasion fiscale soient effectivement mises en place, non seulement à l’intérieur de l’Union Européenne mais également dans les pays tiers les plus concernés.
 
 [^257]: 257 À ce sujet, les études sont résumées par Bernheim (2002), “Taxation and saving”, in A. J. Auerbach & M. Feldstein (ed.), Handbook of Public Economics, edition 1, volume 3, chapter 18, pages 1173-1249 Elsevier. 258 Par ailleurs, une partie des revenus de l’épargne est constituée de rentes (au sens économique) que l’efficacité justifie de taxer complètement, sauf exceptions. 259 Bien que le sujet soit amplement débattu, la raison paraît résider dans le fait que les revenus du travail, comme les revenus du patrimoine, constituent des revenus d’une forme de capital, en l’espèce désignée sous le vocable de « capital humain ». 260 NDR : ce paragraphe évoquant la directive épargne doit être complété.
 
 <!-- p. 266 -->
-<!-- entete-page: 276 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dès lors, augmenter le taux de taxation des revenus de l’épargne financière à un taux substantiellement plus élevé en France pourrait se traduire  par une augmentation des flux d’expatriation de celle-ci, donc à une diminution d’assiette, voire, dans le cas extrême, à une perte de recettes en dépit d’un niveau de taxation plus élevé. Ce sont donc des considérations liées à des différences de niveaux de taxation et de fraudes potentielles qui expliquent que les revenus de l’épargne financière soient traités différemment, c'est-à-dire moins taxés que si ces revenus étaient intégrés au revenu imposable du redevable et étaient soumis au  barème de l’IR, alors que ce dernier peut aujourd’hui opter pour un PLF si tel est son intérêt262.
 
@@ -6759,7 +6553,6 @@ Ce dualisme n’est pas propre à la France. Sans que cette imposition duale ne 
 [^261]: 261 Le Luxembourg, l’Autriche, la Belgique ont chois de percevoir une retenue à la source préservant ainsi leur secret bancaire. Il en va de même de la Suisse qui a conclu, non sans difficultés, un accord avec l’Union Européenne. Les trois premiers pays se sont engagés à reverser 75 % des recettes aux pays d’origine. La retenu a la source a été fixée à 15 % pour les trois premières années d’application de la directive, c'est-à-dire jusqu’au 31 décembre 2006, puis à 20 % pendant les trois années suivantes, puis à 35 % à compter du 1er janvier 2011. La dérogation à l’échange d’informations était supposée ne pas perdurer au delà d’une date limite, variable selon les cas. Selon le rapport d’information déposé par la Commission des fiances de l’Assemblée nationale le 10 septembre 2009, les retenues à la source pour 2005 et 2006 se seraient élevées à 500 M€ seulement dont 67% en provenance de la Suisse (45% du total) et du Luxembourg (22 % du total). La France aurait bénéficié de 62,8 M€ en 2005 et 2006. Le rapport indique que les recettes versées apparaissent peu cohérentes avec le montant des avoirs éventuellement placés. 262 Si cette option n’existait plus, le taux de la CSG sur ces revenus devrait alors être abaissé car ces revenus sont davantage taxés au titre de la CSG que les autres types de revenus (Cf. Infra, chapitre 4).
 
 <!-- p. 267 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES 277 MÉNAGES : -->
 
 Ce phénomène explique qu’à l’extrémité supérieure de la distribution des revenus, l’IR devienne un impôt dégressif (Cf. Partie III, chapitre 1). En effet, plus les revenus augmentent, plus s’accroît la part des revenus non salariaux et des revenus taxés à taux forfaitaire ou proportionnel. La part de dividendes et plus-values, taxés à taux forfaitaire ou proportionnel, atteint :
 
@@ -6778,7 +6571,6 @@ supérieur (0,01 % des foyers fiscaux) ;
 [^263]: 263 Le rapport du CPO sur le patrimoine des ménages, dans sa quatrième partie sur les prélèvements assis sur les revenus du patrimoine, consacre un chapitre 2 à l’analyse comparée des régimes fiscaux en vigueur à l’étranger, complété d’une annexe V, qui décrit en détail les règles applicables chez nos principaux partenaires. 264 En particulier quand il s’agit d’exonérations intégrales et non-plafonnées, 265 Comme c’est le cas dans la modélisation développée par MM. Saez, Piketty et Landais (Op Cit.).
 
 <!-- p. 268 -->
-<!-- entete-page: 278 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### C - Les différences de taxation entre les différents usages du capital conduit à des sous-optimalités aux
 
@@ -6797,7 +6589,6 @@ S’agissant des actifs immobiliers, la rentabilité locative, lorsqu’il s’a
 [^266]: 266 Cette taxation des loyers imputés a été supprimée en raison des possibilités de déduction de charges devenues si nombreuses que le produit en était médiocre.
 
 <!-- p. 269 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES 279 MÉNAGES : -->
 
 Au cours de la période récente, ces avantages fiscaux ont également eu des conséquences importantes en termes de redistribution, car l’augmentation des valeurs foncières a conduit à une progression importante des loyers, bien que dans des proportions plus faibles, se traduisant par une diminution du revenu disponible après paiement de ce dernier, laquelle est d’autant plus marquée que le niveau de revenu est faible.
 
@@ -6812,7 +6603,6 @@ Des taux différenciés de taxe sur la consommation ne permettent pas de mieux c
 [^267]: 267 Où s’ajoute de surcroît la demande étrangère.
 
 <!-- p. 270 -->
-<!-- entete-page: 280 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Tableau n° 34 : Exemples de produits ou de services soumis à un
 
@@ -6835,7 +6625,6 @@ D’un point de vue économique, des taux d’imposition réduits ou majorés pe
 [^268]: 268 Cette conclusion est connue sous le nom de théorème d’Atkinson-Stiglitz. 269 Il convient de distinguer le cas des produits ou services soumis à un taux 0 (exportations, échanges intracommunautaires, transports internationaux) où le droit à déduction de la TVA aval demeure, de celui des biens ou services exonérés ou cette déduction n’est alors pas possible (soins médicaux et dentaires par exemple)
 
 <!-- p. 271 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES 281 MÉNAGES : -->
 
 En ce qui concerne les effets redistributifs, les accises, plus encore que la TVA, ont des effets régressifs particulièrement marqués.
 
@@ -6848,7 +6637,6 @@ Compte tenu de la dépendance que sa consommation entraîne chez les consommateu
 [^270]: 270 Une autre justification est la volonté de capter une partie de la rente pétrolière des pays producteurs. 271 Pour autant que l’offre soit elle-même élastique et qu’elle puisse répondre à la variation de la demande (Cf. Annexe 1). 272 Cette considération conduit, économiquement, à classer ce produit parmi les drogues, c'est-à-dire parmi les produits qui comportent les deux caractéristiques suivantes : une demande très fortement inélastique et un effet négatif sur la santé des consommateurs. 273 L’INSEE fait état sur la période de 25 ans antérieure à 2003 d’une élasticité d’environ -0,3. D’autres travaux suggèrent une élasticité un peu plus forte.
 
 <!-- p. 272 -->
-<!-- entete-page: 282 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Il paraît probable que la considération du rendement fiscal soit dominante s’agissant de la fiscalité du tabac. En effet, si l’objectif de santé publique consistant à en réduire sa consommation, si possible à zéro, était l’unique objectif poursuivi, le tabac serait alors taxé à un niveau tel que sa consommation baisserait fortement, au point de l’éliminer, et d’éliminer par là même la base taxable elle-même ; au besoin en affectant une partie des sommes ainsi collectées à la lutte contre le trafic de contrebande qui augmenterait inévitablement274. Mais le fait que la consommation de tabac soit stable (voire à nouveau légèrement croissante au vu des dernières statistiques Cf. Annexe n°11), suggère plutôt que les taxes et prélèvements sur le tabac sont fixés par les pouvoirs publics au niveau qui assure la maximisation des recettes fiscales, lesquelles ont atteint près de 14 Md€ en 2009275.
 
@@ -6863,7 +6651,6 @@ Elles sont donc susceptibles d’être particulièrement régressives, tant en r
 [^274]: 274 La marge potentielle des trafiquants croît avec le montant des taxes ; elle est donc d’autant plus rentable que celles-ci sont élevées. 275 L’Etat, qui dispose du monopole de distribution de ce produit, exploite cette rente de monopole de la même façon que le ferait un distributeur privé qui jouerait d’une position monopolistique identique.
 
 <!-- p. 273 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES 283 MÉNAGES : -->
 
 C’est le cas s’agissant des taxes sur l’alcool, et plus encore de celles pesant sur le tabac. En effet, la consommation  de ces produits n’est pas inélastique par rapport au revenu ; elle décroît avec le niveau de revenu. Les enquêtes « budget des familles » que l’INSEE réalise tous les cinq ans montrent en effet que la part de la consommation en volume de ces produits est plus forte au sein du premier décile et décroît ensuite avec le revenu, ce qui est d’ailleurs conforme à certaines analyses théoriques276.
 
@@ -6874,7 +6661,6 @@ S’agissant du tabac, les recherches montrent que la forte régressivité des t
 [^276]: 276 V. sur ce point, G. Becker (Prix Nobel) et de K. Murphy : « A Theory of Rational Addiction », 1988, Journal of Political Economy, 96(4), 675-700. 277 V. en particulier : « Le caractère régressif des taxes indirectes : les enseignements d’un modèle de micro-simulation », N. Ruiz et A. Trannoy, Economie et Statistique n°413, 2008. V. également R. Godefroy « Les taxes sur les cigarettes sont elles régressives ? », Economie Publique, 2003. Cette analyse faisait déjà état d’un écart de 1 à 10 s’agissant de la fraction des revenus consacrée aux taxes sur le tabac entre le premier et le dernier décile en 2000. Elle indique également que les dépenses de tabac ont augmenté trois fois plus vite pour la première moitié des revenus que pour les déciles supérieurs entre 1979 et 2000.
 
 <!-- p. 274 -->
-<!-- entete-page: 284 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les taxes sur le tabac constituent ainsi les prélèvements les plus régressifs de la fiscalité française. Lorsque le tabac a commencé à être taxé en France, en 1629, il s’agissait d’une taxe concernant une dépense de luxe, une des seules taxes frappant les privilégiés. Mais elles affectent aujourd’hui avant tout ceux qui disposent des revenus les plus faibles, et ce de façon de plus en plus marquée. Cependant, puisque l’INSEE distingue désormais, depuis l’enquête « budget des familles » de 2000-2001 entre les dépenses de cigares que celles-ci sont les seules, parmi les dépenses tabagiques, dont l’importance croît avec le revenu et que le taux de taxation frappant ces produits est cinq fois inférieur à celui appliqué aux cigarettes.
 
@@ -6901,7 +6687,6 @@ La première est que le patrimoine représente une assiette beaucoup plus large.
 [^279]: 279 Le revenu national est inférieur au PIB puisqu’on soustrait de ce dernier l’amortissement du capital pour obtenir le revenu national. Le rapport du CPO sur le patrimoine des ménages (mars 2009) indique (page 21), que patrimoine net des ménages représentait, en 2005, plus de 9 fois le revenu disponible des ménages, un multiple alors égal à celui constaté au Royaume Uni, et supérieur à celui constaté aux Etats-Unis ou en Allemagne ou il était égale à 6. 280 Rapport du CPO sur le patrimoine des ménages, page 19.
 
 <!-- p. 276 -->
-<!-- entete-page: 286 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Deuxièmement, les trois quarts du patrimoine des ménages sont composés d’actifs non financiers, immobilier principalement, lesquels sont fixes et non délocalisables, et donc non soumis aux conséquences de la concurrence fiscale. La France se distingue des autres pays par le fait que la part des actifs non financiers y est très nettement supérieure à celle que l’on observe dans les pays comparables281. Une autre partie des actifs, le capital fixe des entreprises de services dont la production doit intervenir à proximité géographique des consommateurs282, est également peu délocalisable, et il en va de même de celui des entreprises industrielles produisant des biens dont la valeur est faible par rapport à leur poids et qui, de ce fait, sont protégées de la concurrence internationale en raison de l’importance des coûts de transport par unité produite283. S’agissant de ces composantes, l’élasticité de la base taxable est ainsi nulle, ou très faible, contrairement à celle concernant les actifs financiers.
 
@@ -6912,7 +6697,6 @@ Enfin, taxer le stock de patrimoine, présente sur le plan de la technique fisca
 [^281]: 281 Environ 75% en France en 2006 contre 68% en Allemagne, 65% au Royaume Uni, 57% en Italie et 47% aux Etats-Unis (Cf. Rapport du CPO, Op cit, page 24). 282 Hôtellerie, restauration, hôpitaux, services de transports, par exemple 283 BTP, cimenteries par exemple 284 « La rente est liée à la rareté du capital. Elle peut être organisée comme dans les marchés monopolistiques ou oligopolistiques ; elle peut être naturelle comme c’est le cas du sol ; enfin elle peut être à la fois naturelle et organisée comme c’est le cas des ressources financières qui génèrent un taux d’intérêt sans risque, produit tant de l’attente que d’une rareté organisée par la politique monétaire » in « La fiscalité du patrimoine, idées pour une réforme » Institut de l’Entreprise, mais 2004
 
 <!-- p. 277 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES 287 MÉNAGES : -->
 
 Dans ces conditions, certains ont avancé l’idée consistant à supprimer les impôts sur le revenu pour les remplacer par un impôt général portant sur le stock de patrimoine physique285. Certaines études tendent à confirmer le très faible impact négatif d’un impôt sur le stock de patrimoine sur la croissance économique286, même lorsque l’impôt taxe également les actifs qui ne sont pas physiques. Toutefois, la concurrence fiscale peut modifier les analyses mentionnées ci-dessus, en particulier si le patrimoine financier, aisément délocalisable, est compris dans l’assiette d’un impôt sur le stock. Les avantages que présente, en principe, la taxation du stock de patrimoine sur le plan de l’efficacité économique ne signifient pas que les caractéristiques particulières que recouvre la taxation du stock de patrimoine en France, au travers de l’ISF et des taxes foncières, présentent un caractère optimal (Cf. Infra B-).
 
@@ -6927,7 +6711,6 @@ Cette assiette étant la plus concentrée des assiettes susceptibles de faire l�
 Les résultats de la simulation dont les résultats figurent au chapitre II de la Partie II vont dans ce sens : bien que ses recettes ne représentent 285 En particulier Maurice Allais (prix Nobel 1988). V. à ce sujet : « L’impôt sur la capital et la réforme financière », 1977. 286 Le rapport précité du CPO mentionné ainsi (page 92) une étude portant sur 20 pays de l’OCDE concluant qu’une augmentation d’un point de l’impôt sur la détention du patrimoine aurait un impact négatif sur le PIB compris entre 0,02 et 0,04 point. A. Hanson, « The Wealth Tax and Economic Growth », 2002. 287 Cf. Rapport CPO sur le Patrimoine (pages 42 et 44). 288 Au sein de cette assiette globale, le patrimoine financier est encore davantage concentré que le patrimoine en général. C’est donc cette assiette qui constitue a priori l’assiette présentant le meilleur potentiel redistributif. Cependant, étant plus mobile en raison de la libre circulation des capitaux et donc plus soumis à la concurrence fiscale, il est en définitive peu probable qu’il en aille ainsi (Cf. Infra).
 
 <!-- p. 278 -->
-<!-- entete-page: 288 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 que 0,17 % du PIB en 2009, alors que celles de l’IR en représentent 2,6%, soit un rapport de 1 à plus de 15, l’ISF contribue à hauteur de 10% à la réduction des écarts de niveaux de vie opérée par les prélèvements pris en compte dans cette modélisation, contre 90 % pour l’IR, soit un écart de 1 à 9289. L’ISF est donc comparativement plus efficace que l’IR dans le champ de la redistribution verticale.
 
@@ -6942,7 +6725,6 @@ Ces droits de mutation présentent par ailleurs un intérêt particulier sur le 
 [^289]: 289 Les effets des taxes foncières n’ont pu être pris en compte pour les raisons déjà mentionnées. 290 Ce n’est pas toujours le cas : aux Etats-Unis et en Grande Bretagne la taxation s’applique à la masse successorale, et non aux parts de chaque héritier. 291 Gale, Slemrod : « Rethinking the estate and gift tax : overview », January 2001. 292 Ceux qui héritent d’un capital substantiel manifestent une plus forte propension à quitter le marché du travail. Holz-Eakin, Douglas, Joulfaian et Rosen « The Carnegie Conjecture : some empirical evidence », Quaterly Journal of Economics, 1993. 293 Selon les dispositions des conventions fiscales internationales.
 
 <!-- p. 279 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES 289 MÉNAGES : -->
 
 La période contemporaine est marquée, en France, comme dans la plupart des pays par une augmentation rapide des revenus de ceux qui se trouvent situés en haut de la distribution de ces derniers. Elle est également marquée, dans les pays occidentaux, depuis le milieu des années 70, par, en moyenne, une baisse du taux de progression des revenus. Enfin, les patrimoines ont retrouvé un niveau qui, rapporté au PIB, est historiquement élevé, passant d’environ  2 à 6 environ depuis la dernière guerre mondiale. Dans un tel contexte, l’analyse économique suggère que la part du patrimoine nouvellement généré par la croissance économique tend à se réduire mécaniquement au profit de la part héritée, au rebours des évolutions des sociétés démocratiques depuis 1914. La tendance contemporaine serait ainsi à la reconstitution d’une société de rentes,  peu efficace au plan économique.
 
@@ -6953,7 +6735,6 @@ Cependant le poids de ces impositions demeure plus important en France qu’il n
 [^294]: 294 Le Portugal a abrogé les droits de donation et de succession en 2004 et la Suède en 2005. L’Estonie et la Slovaquie ont fait de même avant d'intégrer l’Union Européenne. L'Autriche a également supprimé ces droits en 2008. En 2010, huit Etats de l’Union Européenne ne perçoivent pas de droits de donation et de succession (Autriche, Chypre, Estonie, Lettonie, Malte, Portugal, Slovaquie et Suède).
 
 <!-- p. 280 -->
-<!-- entete-page: 290 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## III - Les droits de mutation à titre onéreux et les
 
@@ -6974,7 +6755,6 @@ Contrairement à la taxe d’habitation, aucun mécanisme n’est mis en place p
 [^295]: 295 Cf. Rapport particulier réalisé pour le Conseil des Prélèvements obligatoires sur « l’ équité et la fiscalité locale » (mais 2010) 296 C’est pour cette raison que la Cour de Karlsruhe avait enjoint, le 22 juin 2005, aux pouvoirs publics allemands de refondre d’ici au 31 décembre 1996 les principes d’évaluation du patrimoine imposable. Ceci n’ayant été fait, cela a entraîné la suppression de l’équivalent allemand de l’ISF. 297 Conseil des prélèvements Obligatoires : « La fiscalité locale », mais 2010.
 
 <!-- p. 281 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES 291 MÉNAGES : -->
 
 Etant des impôts locaux, les taux, dépendant du potentiel fiscal de la collectivité, sont très variables d’une collectivité à une autre et donc sans rapport avec les capacités contributives des redevables.
 
@@ -6997,7 +6777,6 @@ Dans certains pays, les achats de résidences principales font l’objet de mesu
 L’ISF est dû par les seules personnes physiques ayant leur domicile fiscal en France à raison de tous leurs biens, qu’ils soient situés sur le territoire national ou en dehors, lorsque la valeur totale du patrimoine ainsi détenue est supérieure au seuil de la première tranche du barème (790 000 € en 2009)298. Si l’imposition à l’ISF se fait par foyer fiscal, la notion de foyer fiscal diffère de celle prise en compte pour l’IR. Les couples de concubins non pacsés (« concubins notoires ») sont imposés ensemble sur la totalité de leur patrimoine, alors que l’imposition commune  pour l’impôt sur le revenu ne concernera que les couples mariés et partenaires pacsés. Le patrimoine des enfants majeurs n’est par ailleurs pas pris en compte pour l’ISF, même s’ils sont rattachés au foyer fiscal pour l’impôt sur le revenu. Comme en matière d’impôt sur le revenu, sont en revanche imposés séparément à l’ISF, sur leur patrimoine respectifs : les époux mariés sous le régime de la séparation de biens et ne vivant pas sous le même toit, de même que les époux en instance de séparation de corps ou de divorce et autorisés à avoir des résidences séparées.
 
 <!-- p. 282 -->
-<!-- entete-page: 292 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les principales exonérations ont trait aux biens professionnels, aux titres détenus avec un engagement de conservation  (« Pacte Dutreil ») ou aux œuvres d’art. La résidence principale bénéfice d’un abattement de 20 %, porté à 30 % en 2007 par la loi TEPA.
 
@@ -7008,7 +6787,6 @@ Depuis son rétablissement en 1988, l’ISF voit sa cotisation plafonnée par ra
 Au-delà du plafonnement de cotisation d’ISF, l’article 74 de la loi de finances pour 2006 a instauré, au profit de chaque contribuable, un droit à restitution des impositions directes pour leur fraction qui excède 60 % des revenus réalisés l’année précédant celle du paiement des impositions. Le droit à restitution, codifié aux articles 1 et 1649-0 A du code général des impôts (CGI), a pu être exercé pour la première fois en 2007, compte tenu des revenus réalisés en 2005 et des impositions versées en 2006. Les impositions prises en compte étaient l’IR, l’ISF, 298 Les personnes n’ayant pas leur domicile fiscal en France sont imposables à raison de leurs biens situés en France.
 
 <!-- p. 283 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES 293 MÉNAGES : -->
 
 ainsi que les taxes foncières et la TH sur la résidence principale. En revanche, n’étaient pas incluses les contributions sociales et impôts sociaux (CSG, CRDS, prélèvement social…).
 
@@ -7023,7 +6801,6 @@ Le plafonnement de la cotisation d’ISF et le plafonnement des impôts directs 
 [^300]: 300 La loi de finances pour 2010 avait prévu une réintégration immédiate sur une seule année, mais quelques jours plus tard la loi de finances rectificative pour 2009 a étalé cette réintégration sur quatre ans.
 
 <!-- p. 284 -->
-<!-- entete-page: 294 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 plafonnement des impôts directs. Un aménagement intervenu dans la loi de finances pour 2009 conduit à intégrer le montant des dividendes perçus hors abattement.
 
@@ -7047,7 +6824,6 @@ plafonnement des impôts directs. Un aménagement intervenu dans la loi de finan
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES 295 MÉNAGES : -->
 
 En théorie, le dispositif de plafonnement des impôts directs peut produire plusieurs effets :
 
@@ -7074,7 +6850,6 @@ moindre intérêt à générer des revenus du patrimoine dont les taux de prél�
 De 244 000 en 2000, le nombre de redevables de l’ISF est passé à près de 560 000 en 2009. Alors que moins de 0,5 % des contribuables étaient déclarés non-imposables en 2000, cette proportion a été multipliée par 16 pour passer à un peu moins de 7,5 % en 2009. L’évolution du nombre de non-imposables a été particulièrement sensible à partir de 2008, du fait des réductions d’impôts accordées dans le cadre de la loi dite « TEPA ».
 
 <!-- p. 286 -->
-<!-- entete-page: 296 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Tableau n° 36 : Évolution du nombre de redevables, d’imposables et
 
@@ -7135,7 +6910,6 @@ L’ISF représente des montants faibles pour la moitié des assujettis.
 Pour le 1er décile d’assujettis, l’ISF représente une moyenne inférieure à 63 €, avec un montant d’ISF nul pour les 7 premiers centiles. Pour le 2ème décile, l’impôt à payer reste en moyenne inférieur à 408 €, pour le troisième, il reste en moyenne inférieur à 797 € et pour le quatrième inférieur à 1 243 €. Pour près de la moitié des assujettis à l’ISF, ce dernier est probablement inférieur, voire très inférieur, au montant de la taxe foncière acquittée.
 
 <!-- p. 287 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES 297 MÉNAGES : -->
 
 ###### Graphique n°79 : Limite supérieure de la moyenne d’ISF à payer
 
@@ -7173,7 +6947,6 @@ Source : Données DGFIP.
 Au sein du dernier décile de patrimoine brut déclaré, les redevables à l’ISF voient leur cotisation progresser avec leur niveau de patrimoine. Cette progressivité est toutefois fortement atténuée par le bouclier fiscal. Avant bouclier fiscal, la cotisation va de 0,32 % du patrimoine  brut déclaré pour le 90ème centile à 0,77 % pour le dernier centile. Après bouclier fiscal, la cotisation nette ne va plus que de 0,31 % du patrimoine brut déclaré pour le 90ème centile à 0,42 % pour le dernier centile.
 
 <!-- p. 288 -->
-<!-- entete-page: 298 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°80: Cotisation d’ISF rapportée au patrimoine brut
 
@@ -7236,7 +7009,6 @@ Les 10 % de foyers situés dans le haut de la distribution des patrimoines bén�
 Le rapprochement du fichier des redevables à l’ISF en 2009 avec le revenu brut global obtenu à l’IR permet de relever que plus de 50 % des foyers imposés à l’ISF n’atteignent pas, à l’IR, la dernière tranche d’imposition.
 
 <!-- p. 289 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES 299 MÉNAGES : -->
 
 ###### Graphique n°81 : Redevables de l’ISF classés par décile de revenu
 
@@ -7321,7 +7093,6 @@ Les redevables de l’ISF présentent des revenus dominants reflétant essentiel
 Source : Données DGFIP.
 
 <!-- p. 290 -->
-<!-- entete-page: 300 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ce résultat est cohérent avec la répartition par âge des redevables de l’ISF puisque 67,9 % d’entre eux ont plus de 60 ans et 38,7 % plus de 70 ans.
 
@@ -7406,7 +7177,6 @@ ci-dessous
 Source : Données DGFIP.
 
 <!-- p. 291 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES 301 MÉNAGES : -->
 
 Examinée par décile de patrimoine brut déclaré, la composition du patrimoine est relativement stable, sauf pour le décile de patrimoine supérieur, c’est-à-dire pour les 56 000 assujettis dont le patrimoine est supérieur à 3 M€.
 
@@ -7447,7 +7217,6 @@ Source : Données DGFIP.
 L’examen de la structure de patrimoine brut déclaré du dernier décile fait ressortir la part croissante des valeurs mobilières en fonction du niveau de patrimoine. La résidence principale, qui représente 18 % du patrimoine déclaré du 90ème centile, n’en représente que 5 % pour le dernier centile. Si l’on ajoute les autres immeubles, la part de la propriété immobilière passe de 44 % à 14 % entre le 90ème centile et le dernier centile. Il faut souligner, au sein du dernier centile de patrimoine brut déclaré, le recours significatif au dispositif du pacte de conservation (« Pacte Dutreil ») : la part du patrimoine incluse dans un tel dispositif s’établit à 6 %, contre 1 % pour le 90ème centile et 3 % pour le 98ème centile.
 
 <!-- p. 292 -->
-<!-- entete-page: 302 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°86 : Décomposition du patrimoine des assujettis à l’ISF
 
@@ -7484,7 +7253,6 @@ Tout d’abord, il dispose d’une assiette trop étroite qui concerne moins de 
 Du fait en partie de cette assiette étroite, les taux d’imposition ont été fixés à des niveaux élevés qui ont d’ailleurs été augmentés depuis la recréation de cet impôt en 1988. A cette date, le taux supérieur était de
 
 <!-- p. 293 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES 303 MÉNAGES : -->
 
 1,1 %. Il a très fortement augmenté depuis et est aujourd’hui égal à 1,8%301. Avec une assiette large et un taux unique bien inférieur, l’ISF ne serait plus un impôt progressif sur le patrimoine, mais un impôt proportionnel. Cependant, à seuil d’imposition inchangé, ses recettes seraient néanmoins largement supérieures à celles d’aujourd’hui, ce qui lui conférerait une plus grande capacité redistributive.
 
@@ -7499,7 +7267,6 @@ Les pertes de recettes seraient significatives en haut et en bas de la distribut
 [^301]: 301 En 2004, le Conseil des impôts considérait que ce taux ne devait pas dépasser 1,0 %. Economiquement, le taux d’imposition doit être rapporté au rendement réel du capital, c'est-à-dire en soustrayant l’inflation du rendement nominal. Parmi les États ayant eu, ou ayant encore un impôt comparable, seule l’Espagne avait un taux marginal supérieur (2,5%). Cet impôt a été supprimé depuis. 302 Ces analyses indiquent que comme s’agissant de la distribution des revenus, le haut de la distribution des patrimoines est aisément approximé par une loi de Pareto (Cf. Annexe n°2). 303 G. Zucman : « Les hauts patrimoines fuient-ils l’ISF ? Une estimation sur la période 1995-2006» (septembre 2008). 304 L’estimation est qu’il « manque » environ 200 000 redevables dans la première tranche d’imposition compte tenu des données connues concernant la forme parétienne de la distribution des patrimoines.
 
 <!-- p. 294 -->
-<!-- entete-page: 304 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 3 - L’expatriation de redevables assujettis à l’ISF
 
@@ -7532,7 +7299,6 @@ Ces données ne portent, par construction, que sur le patrimoine taxable imposab
 [^305]: 305 La DGFIP a indiqué que les chiffres de 2009 et 2010 n’étaient pas disponibles.
 
 <!-- p. 295 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES 305 MÉNAGES : -->
 
 S’agissant de personnes poursuivant le développement d’activités économiques à l’étranger sans envisager de retour, les pertes de recettes307 dépassent celles concernant l’ISF et celles des autres impôts qu’ils auraient acquittées en France (IR, TVA, DMTG..), comme c’est le cas de redevables retraités ayant cessé leur activité économique, mais entraînent une perte d’activité économique, et donc de recettes potentielles, allant au-delà de celles les concernant directement.
 
@@ -7551,7 +7317,6 @@ Dans certains pays cette suppression s’est accompagnée de la création d’un
 [^306]: 306 Certains contribuables non imposables à l’ISF au moment de la cession de leur patrimoine professionnel ont pu s’expatrier sans être pris en compte dans les statistiques. Ils ont pu être dénombrés de 1999 à 2004 lorsque l’exit tax était en vigueur. Ceci ne modifiait alors que marginalement les flux de départs. 307 Ces pertes de recettes sont cumulatives. Aussi, la ligne « recettes » du tableau précédant retrace l’augmentation, d’une année sur l’autre, des pertes de recettes liées aux départs de redevables assujettis. 308 Souvent en raison du coût de gestion élevé de cet impôt (cas des Pays Bas) lorsque celui-ci n’était pas de types déclaratif.
 
 <!-- p. 296 -->
-<!-- entete-page: 306 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’Allemagne a par exemple supprimé son impôt sur le stock de capital/fortune (Vermögensteuergestz) en 1997, mais depuis le 1er janvier 2007 le taux de la tranche marginale de l’impôt sur le revenu a été augmenté de 3% quand le revenu annuel net imposable dépasse 250 000 €309. Et depuis le 1er janvier 2008, le champ de la nature des revenus pris en compte pour cette imposition a été étendu.
 
@@ -7570,7 +7335,6 @@ Après l’avoir mis en place à titre transitoire en 1992, l’Italie a supprim
 [^309]: 309 500 000 € pour un couple. 310 Le quatrième est la Norvège.
 
 <!-- p. 297 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES 307 MÉNAGES : -->
 
 Les Etats-Unis, ont supprimé en 2007 leur impôt sur le stock de capital/fortune, lequel existait depuis 1947. Mais au niveau des municipalités et des comtés s’applique un impôt sur la propriété (property tax), lequel fournit aux collectivités locales (comtés et municipalités) l’essentiel de leurs ressources. Les Etats fédérés déterminent le champ et les taux, et fixent le mode de calcul de la valeur des actifs, d’où une grande diversité. Selon les choix faits par les Etats, ce prélèvement peut s’apparenter à un impôt général sur le patrimoine ou à un impôt foncier. Au total, les recettes qu’il procure sont importantes et cette taxe représente leur principale ressource fiscale avec des taux parfois très élevés. Seul un petit nombre d'Etats exigent cet impôt personnel sur une assiette large (impôt annuel sur les propriétés personnelles y compris les valeurs mobilières et les choses tangibles : œuvres  d’art...) pour les résidents de leur territoire. Cette forme d'imposition, assise sur la valeur vénale des biens, et non sur la valeur locative, est de ce fait assez proche de l’ISF français.
 
@@ -7607,7 +7371,6 @@ Le « taux de prélèvements obligatoires sociaux » n’intègre pas les cotisa
 [^312]: 312 CSG 2009 : 82,8 Md€, CRDS 2009 : 5,99 Md€, cotisations sociales 2009 : 169 Md€. Source : comptes de la sécurité sociale. Ces prélèvements étant en grande partie assis sur la masse salariale, leur rendement est très lié à la conjoncture économique et suit un rythme procyclique. 313 Comptes de la sécurité sociale juin 2010.
 
 <!-- p. 299 -->
-<!-- entete-page: 310 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les Comptes de la protection sociale utilisent un indicateur plus large : le « taux de prélèvements sociaux ». Ce taux intègre les contributions publiques consacrées à la protection sociale. Il s’élève à 28,1% du PIB en 2009.
 
@@ -7639,7 +7402,6 @@ Est ici retenue la définition des prélèvements sociaux qui figurent dans les 
 [^314]: 314 PLFSS 2011, PQE financement, indicateur 2. 315 Taux de redistribution sociale : part de protection sociale dans le PIB.
 
 <!-- p. 300 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 311 -->
 
 Le tableau figurant ci-après montre l’étendue de la protection sociale en France :
 
@@ -7676,7 +7438,6 @@ sociale. Mais quel que soit le champ considéré, le fait majeur est l’augment
 Ce niveau place la France dans une situation exceptionnelle par rapport à la plupart des pays comparables, pays scandinaves exceptés.
 
 <!-- p. 301 -->
-<!-- entete-page: 312 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La suite de ce chapitre porte uniquement sur les prélèvements sociaux reposant directement sur les ménages, et non sur les prélèvements relevant des employeurs. Sont ainsi pris en compte :
 
@@ -7695,7 +7456,6 @@ Elle peut être résumée ainsi :
 [^316]: 316 La branche accidents du travail-maladies professionnelles (AT-MP) est financée exclusivement par des cotisations employeurs. Elle n’est pas examinée ici. 317 Le régime AGIRC-ARRCO est un régime dit complémentaire, mais il est obligatoire. Il est donc ici pris en compte dans le cadre des prélèvements obligatoires sociaux, contrairement aux cotisations acquittées par les ménages auprès des organismes complémentaires de santé. 318 Legal R., Raynaud D., Vidal G., « Financement des dépenses de santé et reste à charge des ménages : une approche par microsimulation », DREES, Comptes nationaux de la santé 2009, p74.
 
 <!-- p. 302 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 313 -->
 
 ##### Tableau n° 41 : Prélèvements finançant des prestations
 
@@ -7734,7 +7494,6 @@ compris les travailleurs indépendants ; − les employeurs (cotisations patrona
 affectés) ;
 
 <!-- p. 303 -->
-<!-- entete-page: 314 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 − les contributions publiques des administrations publiques
 
@@ -7757,7 +7516,6 @@ augmentent, mais de manière peu différenciée entre la part salariale et la pa
 patronales évoluent séparément du fait de la création de la CSG et des exonérations de cotisations patronales. Entre 1990 et 2007, les taux apparents salariés (CSG comprise) augmentent de trois points tandis que le taux apparent de cotisations patronales diminue de deux points jusqu’en 2005 . 319 PLFSS 2011, Programme « financement ». 320 PLFSS 2011, Programme « financement ». 321 Hennion M., Cinquante ans de financement de la protection sociale, DREES, Comptes de la protection sociale 2008.
 
 <!-- p. 304 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 315 -->
 
 L’évolution des taux marginaux de cotisations sociales au cours de la période 1990-2009 figure en Annexe n° 4.
 
@@ -7776,7 +7534,6 @@ d’assurés et des risques les concernant permet de distinguer de manière croi
 [^322]: 322 Voir partie relative au champ de l’étude, qui définit les prestations sociales, ou dépenses sociales. 323 Chadelat J-F, Le financement de la protection sociale in Revue Parlementaire n°892. 324 Rosanvallon P., « La troisième crise de l’Etat-providence ? », Le Banquet, numéro 3, 1993.
 
 <!-- p. 305 -->
-<!-- entete-page: 316 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 4 - La création de la CSG
 
@@ -7861,7 +7618,6 @@ La part des prélèvements contributifs au sein des prélèvements obligatoires 
 A partir du début des années 1990, les recettes ont été davantage diversifiées afin de trouver de nouvelles sources de financement et de réduire la part des prélèvements directement assis sur les salaires. La part des impôts et taxes affectés passe ainsi de 3,5% des ressources de la protection sociale en 1990 à 21% en 2007.
 
 <!-- p. 306 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 317 -->
 
 ###### Graphique n°88 : Diversification des ressources de la protection
 
@@ -7936,7 +7692,6 @@ Les prélèvements présentés sont ici ceux qui sont directement à la charge d
 [^325]: 325 Cumul de données de la DSS, des Comptes de la sécurité sociale de juin 2010 et de l’Unedic.
 
 <!-- p. 307 -->
-<!-- entete-page: 318 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Tableau n° 42 : Produit des prélèvements obligatoires sociaux
 
@@ -7986,7 +7741,6 @@ Les cotisations sociales salariales de sécurité sociale regroupent :
 totalité du salaire, dont le taux au 1er janvier 2011 est de 0,75% ;
 
 <!-- p. 308 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 319 -->
 
 − la cotisation d’assurance vieillesse plafonnée, assise sur la
 
@@ -8025,7 +7779,6 @@ retraite des cadres (AGIRC) acquittées par les salariés cadres de l’industri
 complémentaire des salariés (ARRCO) acquittées par les salariés non-cadres, cadres et assimilés de l’industrie, du commerce, des services et de l’agriculture ;
 
 <!-- p. 309 -->
-<!-- entete-page: 320 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 − la cotisation de l’association pour la gestion du fonds de
 
@@ -8044,7 +7797,6 @@ Les ménages sont redevables d’un taux global tenant compte à la fois du taux
 Malgré l’existence de tranches par niveau de revenus, les cotisations AGIRC-ARRCO ne sont pas progressives, pour deux raisons. D’une part, l’augmentation du taux de cotisation par tranche de revenus génère en contrepartie une augmentation des droits ouverts ; d’autre part, ces cotisations sont plafonnées, ce qui les rend dégressives au-delà du plafond puisque les plus hauts revenus ne sont plus soumis à cotisation. 326 Comptes de la sécurité sociale 2008. 327 AGIRC, rapport d’activité 2009.
 
 <!-- p. 310 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 321 -->
 
 ###### 3. Des contributions d’assurance chômage sont également acquittées par les ménages
 
@@ -8078,7 +7830,6 @@ Le nombre de cotisants à l’assurance chômage dépend fortement de la conjonc
 [^328]: 328 Arrêté ministériel du 30 mars 2009, publié au journal officiel du 1er avril 2009. 329 Circ. UNEDIC n°2007-02 du 18 janvier 2007.
 
 <!-- p. 311 -->
-<!-- entete-page: 322 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les contributions d’assurance chômage ont permis de prélever 30,562 Md€ en 2009.
 
@@ -8101,7 +7852,6 @@ Impôts cédulaires, la CSG et la CRDS ont des assiettes identiques, ne constitu
 La CSG est composée des quatre prélèvements suivants, ayant chacun leurs règles propres en matière d’assiette et de taux :
 
 <!-- p. 312 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 323 -->
 
 − la CSG sur les revenus d’activité qui représente 71,8% de
 
@@ -8148,7 +7898,6 @@ Les ménages assujettis à la CSG sur les revenus d’activité sont les personn
 [^330]: 330 Données : comptes de la sécurité sociale juin 2010. 331 Source : Comptes de la sécurité sociale, juin 2010. 332 Art. L.136-1 du code de la sécurité sociale.
 
 <!-- p. 313 -->
-<!-- entete-page: 324 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’assiette de la CSG sur les revenus d’activité est composée des salaires et assimilés et des revenus professionnels non salariés. Sont considérés comme salaires et assimilés les revenus tirés des activités donnant lieu à affiliation au régime général de sécurité sociale et ceux considérés comme des salaires par la législation fiscale. Les salaires, les indemnités pour frais professionnels, les avantages en nature sont notamment concernés. L’épargne salariale, l’intéressement ou les indemnités de rupture ou modification du contrat de travail sont assimilés à des salaires et par conséquent assujettis à la CSG. L’assiette de la CSG porte sur 97% de ces salaires et assimilés, une déduction forfaitaire pour frais professionnels de 3% du montant brut des revenus étant appliquée. Depuis la loi de financement de la sécurité sociale de 2011 (LFSS 2011), cet abattement forfaitaire est plafonné.
 
@@ -8171,7 +7920,6 @@ Comme c’est le cas s’agissant de l’IR, les pensions de retraite font donc 
 [^333]: 333 Ordonnance n°96-50 du 24 janvier 1996 ; art. L.136-2 à L.136-4 du code de la sécurité sociale. 334 Art. L.136-2 à L.136-4 du code de la sécurité sociale.
 
 <!-- p. 314 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 325 -->
 
 ###### La CSG et la CRDS sur les revenus du patrimoine et les produits de placement
 
@@ -8206,7 +7954,6 @@ d’actions et des attributions d’actions gratuites ;
 commerciaux, des bénéfices non commerciaux et des bénéfices 335 Ces articles ne s’appliquent pas à toutes les plus-values, et notamment pas à une plus-value immobilière réalisée sur la vente de la résidence principale.
 
 <!-- p. 315 -->
-<!-- entete-page: 326 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 agricoles lorsqu’ils n’ont pas été assujettis à la CSG et la CRDS au titre des revenus professionnels. Le taux de la CSG sur les revenus du patrimoine est de 8,2%, comme pour la CSG sur les produits de placement.
 
@@ -8231,7 +7978,6 @@ En ce qui concerne les produits issus des jeux, une CSG au taux de 9,5% est pré
 [^336]: 336 Art.L.136-2 à L.136-4 du code de la sécurité sociale.
 
 <!-- p. 316 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 327 -->
 
 Une CRDS est également prélevée selon les mêmes règles d’assiette que la CSG sur les sommes engagées ou les produits réalisés à l’occasion des jeux. Son taux est de 0,5%.
 
@@ -8264,7 +8010,6 @@ Il s’agit donc, économiquement, d’un prélèvement associé à une taxation
 [^337]: 337 Arrêté du 30 juin 2010 pris en application de l’article D.380-4 du code de la sécurité sociale. Ce montant est valable jusqu’au 30 septembre 2011. 338Art.L.280-2 et D.380-4 du code de la sécurité sociale. 339 Direction de la sécurité sociale, SD5A.
 
 <!-- p. 317 -->
-<!-- entete-page: 328 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## II - Progressivité et redistributivité des prélèvements sociaux reposant sur les ménages
 
@@ -8289,7 +8034,6 @@ Les autres cotisations (assurance maladie, accidents du travail, cotisations per
 A partir de 1993, les cotisations sociales sont devenues en partie progressives en raison des exonérations concernant les bas salaires.
 
 <!-- p. 318 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 329 -->
 
 b) Les éléments de progressivité des cotisations sont principalement le
 
@@ -8310,7 +8054,6 @@ L’existence de cette redistribution verticale est étayée par le fait qu’en
 [^340]: 340 Protocole du 10 mai 1967 conclue entre les signataires de la Convention collective nationale du 14 mars 1947 et de l’accord du 8 décembre 1961 relatifs aux régimes AGIRC-ARRCO.
 
 <!-- p. 319 -->
-<!-- entete-page: 330 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 2 - Bien que proportionnelle, la CSG emporte des effets redistributifs verticaux
 
@@ -8339,7 +8082,6 @@ CSG patrimoine et placements CSG jeux
 Source : CPO, Données DSS- 6SDr
 
 <!-- p. 320 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 331 -->
 
 En second lieu, la CSG a introduit de la progressivité au sein des prélèvements sociaux en faisant peser des taux plus élevés sur ces revenus concentrés chez les ménages aisés.
 
@@ -8354,7 +8096,6 @@ Si l’intégration des revenus du patrimoine et des produits de placement à l�
 Le graphique ci-après montre sur la période 1959-2007 qu’à partir des années 1990, de nouveaux types de revenus entrent  dans l’assiette des prélèvements finançant les régimes de protection sociale, mais que les revenus d’activité restent majoritaires au sein de l’assiette. Ce constat s’explique en partie du fait de la structure de l’assiette des prélèvements, mais aussi de la structure des revenus des ménages, les revenus d’activité constituant 55% de leurs revenus en 2009.
 
 <!-- p. 321 -->
-<!-- entete-page: 332 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°90 : Cotisations, CSG et autres ressources reçues par
 
@@ -8459,7 +8200,6 @@ En prenant en compte la totalité des prélèvements sociaux reposant sur les m�
 [^341]: 341 Les autres sources de financement comprennent notamment les impôts et taxes affectés autres que CSG (CRDS, taxes sur tabac, alcool) et les contributions publiques.
 
 <!-- p. 322 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 333 -->
 
 ###### Tableau n° 46 : Comparaison des taux des prélèvements sociaux reposant sur les revenus d’activité des ménages et ceux reposant sur
 
@@ -8496,7 +8236,6 @@ dans la tranche intermédiaire ;
 [^342]: 342 Une autre comparaison pourrait être effectuée en ajoutant les cotisations patronales tout en soustrayant tous les prélèvements contributifs ainsi que la partie des prélèvements correspondant aux indemnités journalières, puisqu’il s’agit de revenus différés. L’écart serait alors plus proche de 8,7 points. Les revenus d’activité resteraint moins taxés que les revenus du patrimoine et les produits de placement. 343 La CSG sur les revenus d’activité a toutefois introduit un léger élément de progressivité début 2011 avec le plafonnement à quatre plafonds de l’abattement forfaitaire de 3% pour frais professionnels.
 
 <!-- p. 323 -->
-<!-- entete-page: 334 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 − un taux plein de 6,6% pour les retraités et 6,2% pour les
 
@@ -8513,7 +8252,6 @@ La part de ménages exonérés diffère toutefois selon qu’il s’agit des ret
 [^344]: 344 Paru au journal officiel du 17 mars 2010. 345 A noter : l’exonération de CSG entraîne l’exonération de CRDS. 346 Le montant de 61 € correspond au montant en-dessous duquel les services fiscaux ne recouvrent pas l’impôt sur le revenu, le coût de recouvrement s’avérant supérieur à la somme due. 347 Rapport à la Commission des comptes de la sécurité sociale de 2009.
 
 <!-- p. 324 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 335 -->
 
 ##### Tableau n° 47 : Seuil d’exonération de CSG sur les revenus de
 
@@ -8547,7 +8285,6 @@ L’exonération de CSG sur les minima sociaux constitue un élément de progres
 Cette exonération introduit une légère part de progressivité et d’effets redistributifs au sein de la CSG. En 2009, elle concerne 348 Ces exonérations ne concernent pas les bénéficiaires d’une allocation de préretraite ayant pris effet à compter du 11 octobre 2007, qui sont redevables de la CSG au taux de 7,5 % peu importe leur niveau de revenus.
 
 <!-- p. 325 -->
-<!-- entete-page: 336 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 3,3 millions de bénéficiaires en France métropolitaine349. A titre d’exemple, l’exonération de CSG sur le RSA bénéficie à des ménages percevant, pour une personne seule, 467 € par mois et situés dans le premier décile de revenus. Il en va de même pour les bénéficiaires de l’allocation aux adultes handicapés, dont le montant mensuel maximum de l’allocation aux adultes handicapés (AAH) est de 711,95 €.
 
@@ -8592,7 +8329,6 @@ Parce qu’elle a remplacé des cotisations sociales qui étaient déductibles d
 [^349]: 349 Source : INSEE.
 
 <!-- p. 326 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 337 -->
 
 La partie de la CSG déductible au titre de l’IR s’élève à 53 Md€ en 2009350. Cette déductibilité partielle conduit à une baisse de recettes de l’IR qui a pu être évaluée, dans le cadre du présent rapport, à environ 5,3 Md€ en 2009351.
 
@@ -8617,7 +8353,6 @@ La forme de redistribution la plus spontanée, s’agissant des dépenses social
 [^350]: 350 Données DSS, 5SD. 351 Calculs : CPO, sur la base des éléments transmis par la DLFl.
 
 <!-- p. 327 -->
-<!-- entete-page: 338 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Note : sont  présentés les régimes dont le financement est en partie assuré par les ménages. La branche famille est certes en partie financée par les cotisations patronales, mais aussi par les cotisations des ménages (travailleurs indépendants, exploitants agricoles) et par la CSG.  Les cotisations sociales représentent 56% de ces recettes et la CSG 21% au titre de l’année 2009. Les accidents du travail et les maladies professionnelles, financés par des cotisations patronales, ne sont pas présentés dans le graphique.
 
@@ -8634,7 +8369,6 @@ Le COR a ainsi mis en évidence le rôle joué par les retraites dans la redistr
 [^352]: 352 PQE « famille », Objectifs et Résultats, PLFSS 2011. 353 « La répartition des prélèvements obligatoires entre générations et la question de l’équité intergénérationnelle », CPO, novembre 2008. 354 « Retraites : annuités, points ou comptes notionnels ? Options et modalités techniques », Conseil d’Orientation des Retraites, janvier 2010.
 
 <!-- p. 328 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 339 -->
 
 Il existe trois dispositions ayant des effets redistributifs dans les régimes de retraite de base : la majoration de pension pour trois enfants, l’assurance vieillesse des parents au foyer ; la validation de trimestres non cotisés au titre du chômage, de la maladie, du volontariat, de la maternité, les minima de pension : minimum contributif dans le régime général, minimum garanti dans la fonction publique.
 
@@ -8647,7 +8381,6 @@ Au total, les dispositifs de solidarité prévus dans le régime général de re
 [^355]: 355 COR, op.cit. 356 COR, op.cit. 357 Briard et Lelier (2007), « Taux de rendement de l’opération retraite et redistribution intragénérationnelle », CNAV, Retraite et société 2007/1 – n° 51.
 
 <!-- p. 329 -->
-<!-- entete-page: 340 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 c) La redistribution verticale opérée par les prestations non-
 
@@ -8689,15 +8422,12 @@ Comme le montre le tableau ci-dessous, les prestations non-contributives représ
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 341 -->
 
 <!-- p. 329 -->
-<!-- entete-page: 340 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 [^358]: 358 Beffy, Blanchet et Crenner, « Redistribution intragénérationnelle dans le système de retraite français : premières estimations à partir du modèle de microsimulation Destinie 2 », INSEE 2009.
 
 <!-- p. 330 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 341 -->
 
 Source : INSEE-DGI, enquête Revenus fiscaux et sociaux 2007 (actualisée 2009), modèle Ines, calculs Drees et INSEE. Champ : personnes vivant en France métropolitaine dans un ménage ordinaire dont le revenu net est positif ou nul et dont la personne de référence n'est pas étudiante.
 
@@ -8724,7 +8454,6 @@ Les indicateurs suivis par la DREES dans le cadre du PLFSS montrent que pour les
 DREES, enquête Revenus fiscaux et sociaux 2007 actualisée 2009, modèle INES. Champ : personnes appartenant à des ménages ordinaires vivant en métropole dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante et a moins de 60 ans.
 
 <!-- p. 331 -->
-<!-- entete-page: 342 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Si les effets des prestations familiales sur la redistribution sont bien connus, en revanche, l’impact sur la redistribution verticale des prestations relevant d’un régime assurantiel fait l’objet d’une information insuffisante.
 
@@ -8745,7 +8474,6 @@ Ce bilan cotisations/prestations est axé sur le champ de la sécurité sociale,
 [^359]: 359 « Les transferts en nature atténuent les inégalités de revenus », INSEE Première n°1264 – novembre 2009.
 
 <!-- p. 332 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 343 -->
 
 Ce bilan contributif est réalisé à un âge donné mais ne peut pas être réalisé sur un cycle de vie, les séries longitudinales nécessaires pour réaliser un tel bilan n’existant pas.
 
@@ -8766,7 +8494,6 @@ lorsqu’ils atteignent l’âge de la retraite, peu importe leur position dans 
 [^360]: 360 Les indicateurs disponibles permettent de réaliser ce bilan contributif à un âge donné mais ne permettent malheureusement pas de procéder à la même analyse sur un cycle de vie. 361 PQE, Programme « financement », données de cadrage, PLFSS 2011.
 
 <!-- p. 333 -->
-<!-- entete-page: 344 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°91 : Écart en € entre les cotisations acquittées et les prestations reçues annuellement selon le quartile de niveau de vie du
 
@@ -8809,7 +8536,6 @@ L’assurance maladie constitue un exemple significatif de dépenses publiques o
 Compte tenu de l’importance de ces dépenses et de la contribution potentiellement significative que l’assurance maladie est susceptible d’apporter à la redistribution du système socio-fiscal dans son ensemble, il paraît utile d’en dresser un aperçu, ce d’autant plus que ces dépenses n’ont pas pu être prises en compte dans les analyses chiffrées du rapport reposant sur des modèles de micro-simulation.
 
 <!-- p. 334 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 345 -->
 
 Ces dépenses sont très importantes puisque les prestations d’assurance maladie représentent 162,7 Md€362.
 
@@ -8826,7 +8552,6 @@ En revanche, les prélèvements ont, pour leur part, un caractère redistributif
 [^362]: 362 PLFSS 2011, PQE maladie, prestations d’assurance maladie au sens des comptes de la protection sociale. 363 Cette hypothèse faite en première analyse n’est pas strictement exacte (Cf. Infra 4) 364 En revanche, les mutuelles individuelles ou collectives prélèvent en général des cotisations proportionnelles aux revenus, comme le fait l’assurance maladie. 365 Un autre effet, plus important encore, serait l’effet inter temporel : le prix de la couverture croîtrait très fortement avec l’âge alors qu’il est au contraire indépendant de celui-ci en ce qui concerne l’assurance maladie.
 
 <!-- p. 335 -->
-<!-- entete-page: 346 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La spécificité du caractère redistributif de l’assurance maladie ne résulte pas du fait qu’elle organise, de façon instantanée, une redistribution entre malades et bien portants, au bénéfice des premiers ; laquelle, compte tenu de la forte concentration des dépenses sur les dernières années de la vie, entraîne une redistribution inter-temporelle particulièrement forte. C’est, en effet, le propre de n’importe quelle police d’assurance santé ou, plus généralement, de n’importe quelle police d’assurances dont la vocation est d’indemniser les victimes d’un sinistre au moyen des cotisations des assurés. Sans doute peut-on avancer que les transferts inter-temporels instantanés qu’elle opère sont plus importants qu’ils ne le seraient si le risque était pris en charge par des assurances privées, parce que le coût de l’assurance - c'est-à-dire le prélèvement exigé d’un assuré, ne croît pas avec l’âge -, alors que les primes qu’exige un assureur privé en tiennent largement compte366, et qu’elles augmenteraient par conséquent avec l’âge.
 
@@ -8839,7 +8564,6 @@ Les effets redistributifs de l’assurance maladie sont imbriqués, non mesurés
 [^366]: 366 De même que les mutuelles individuelles, mais non les mutuelles collectives de groupe. 367 Affection de longue durée. 368 En Suisse, il est obligatoire de souscrire une police d’assurance maladie et la loi fixe le périmètre de la couverture que les assureurs doivent obligatoirement prendre en charge en cas de sinistre. En revanche, contrairement à la France, la gestion du risque est prise en charge par des assureurs privés. 369 Cette nécessité de « les traiter de façon différenciée exige d’adopter un point de vue à la fois inter-temporel et transversal, sauf à commettre de considérables erreurs de perspective » comme l’indique F. Bourguignon in « Fiscalité et redistribution », rapport du CAE, 1998.
 
 <!-- p. 336 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 347 -->
 
 ##### 2 - La redistribution verticale opérée par l’assurance maladie
 
@@ -8854,7 +8578,6 @@ L’assurance maladie opère également des transferts horizontaux dépendant de
 [^370]: 370 Ce serait le cas si le risque maladie était pris en charge par des assurances privées. En revanche, s’il n’était pris en charge que par des mutuelles, ce serait moins le cas puisque les cotisations que demandent ces dernières sont généralement proportionnelles aux revenus. 371 Le rapport de la Cour des comptes sur « les prélèvements fiscaux et sociaux en France et Allemagne » (mars 2011) indique qu’en Allemagne, les personnes dont le revenu brut mensuel dépasse 4 050 € par mois ne sont pas obligées de cotiser et 11% des assurés ont ainsi optés pour un autre type de couverture (privée). Il précise que, selon la direction de la sécurité sociale, si les assurés faisant partie du dernier décile de revenu cessaient de cotiser, il s’ensuivrait une réduction d’au moins 20% des recettes de l’assurance maladie, tandis que ses dépenses ne seraient réduites que d’environ 8%, soit une perte nette de 20 Md€ pour l’assurance maladie.
 
 <!-- p. 337 -->
-<!-- entete-page: 348 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En sens inverse, ce transfert s’effectue au détriment des célibataires et des couples sans enfants, ces derniers acquittant deux primes d’assurance alors que si l’un était inactif, la couverture serait la même, mais avec une seule prime d’assurance. Ces transferts horizontaux n’existeraient pas, ou seraient, en tout cas, beaucoup plus restreints, si le risque était couvert par des assurances privées ou des mutuelles. En effet, l’on constate, s’agissant de la part des dépenses de santé non couvertes par l’assurance maladie, que la couverture complémentaire que les assurés peuvent souscrire auprès de ces organismes est toujours fonction du nombre de personnes couvertes et que l’assuré doit toujours régler une prime supplémentaire pour chaque personne couverte, même si cette prime présente souvent un caractère dégressif et qu’existent donc sans doute également des effets limités de redistribution horizontale dans ces cas.
 
@@ -8867,7 +8590,6 @@ Ainsi, l’assurance maladie opère simultanément une redistribution de type ho
 En définitive, l’assurance maladie constitue peut être, du fait des caractéristiques susmentionnées, mais également en raison des masses financières croissantes en jeu, l’instrument le plus redistributif du système socio-fiscal en France aujourd’hui.
 
 <!-- p. 338 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 349 -->
 
 ##### 4 - Quelques exemples d’effets redistributifs marqués
 
@@ -8892,7 +8614,6 @@ Les études réalisées en 2005 et en 2010 par la DREES montrent que si les mén
 [^372]: 372 PQE « maladie », Partie I, données de cadrage, indicateur 6.
 
 <!-- p. 339 -->
-<!-- entete-page: 350 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Comme le montre le graphique ci-après, les ménages des quatre premiers déciles de niveau de vie ont en effet des dépenses de santé en moyenne plus élevées que les autres ménages : ceux du 1er décile dépensent en moyenne 6 636 € par an pour leurs dépenses de santé, contre 4 224 € pour un ménage du 6ème décile et 4 621 € pour un ménage du 10ème décile.
 
@@ -8931,7 +8652,6 @@ Il n’est pas pour autant acquis que les assurés appartenant aux premiers déc
 Les dépenses de santé plus importantes pour les premiers déciles de revenus s’expliquent notamment par la taille des ménages, plus élevée dans le 1er décile que pour le reste de la population. Les ménages du 1er décile comptent ainsi 2,7 personnes en moyenne, contre une moyenne de 2,4 personnes par ménage pour l’ensemble de la population. Le taux de recours à l’hôpital plus élevé constitue l’autre particularité des ménages du 1er décile : les dépenses hospitalières de ces ménages représentent 52% de la dépense totale, contre 41 % pour les ménages du dernier décile. Pour les trois déciles suivants, les dépenses de santé élevées sont principalement le fait d’un âge moyen plus élevé que la moyenne des ménages. Plus d’un quart des ménages de ces trois déciles ont plus de 60 ans, contre en moyenne un cinquième pour l’ensemble des ménages. Enfin, les ménages de ces déciles (D2, D3 et D4) sont en moins bonne santé que ceux des autres déciles : une personne sur cinq est en ALD, contre une personne sur sept en moyenne pour l’ensemble des ménages.
 
 <!-- p. 340 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 351 -->
 
 ###### Graphique n°93 : Part (en %) de l’hôpital, de la ville et des
 
@@ -8970,7 +8690,6 @@ Cependant, le taux d’effort des ménages modestes étant plus élevé que celu
 [^373]: 373 Le HCAAM rappelle toutefois, dans son étude du 27 janvier 2011 précitée, les limites de l’indicateur du reste à charge. Il rappelle notamment que les études futures sur l’assurance maladie devront mettre en lien le calcul du reste à charge et celui du renoncement aux soins.
 
 <!-- p. 341 -->
-<!-- entete-page: 352 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 5 - Le mode de financement des transferts opérés par l’assurance maladie a changé de nature
 
@@ -8999,7 +8718,6 @@ L’analyse est prolongée en observant que depuis 2004, le niveau de vie des pl
 [^377]: 377 OCDE : « Growing unequal ? », 2008. 378 Il s’agit ici du niveau de vie disponible, c'est-à-dire du revenu disponible d’un ménage divisé par le nombre d’unités de consommation (uc). Ce niveau de vie est donc le même pour tous les membres d’un même ménage. 379 INSEE : « Les revenus et le patrimoine des ménages », avril 2011. 380 Le rapport indique que les revenus du patrimoine par unité de consommation du dernier décile ont augmenté de 11 % par an de 2004 à 2008.
 
 <!-- p. 343 -->
-<!-- entete-page: 354 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ainsi, selon ce rapport, la réduction des écarts de niveau de vie aurait cessé, tandis que se serait poursuivie l’augmentation rapide de celui des personnes appartenant aux ménages disposant des plus hauts revenus.
 
@@ -9020,7 +8738,6 @@ Un impôt, ou un prélèvement, est dit progressif par rapport au revenu si son 
 [^381]: 381 Selon la DREES, les ressources de la protection sociale sont passées de 27,6 % du PIB en 1990, à 29,6 % en 2000, 30,9 % en 2008, et enfin 31,8% en 2009.
 
 <!-- p. 344 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 355 -->
 
 Un impôt est qualifié de dégressif (ou régressif) si le taux moyen d’imposition décroît en fonction du revenu. C’est le cas de la TVA par exemple. Inversement, une réduction, ou une atténuation d’imposition, est dégressive si son montant croît plus que proportionnellement au revenu.
 
@@ -9043,7 +8760,6 @@ Si, dans le présent rapport, la plus grande partie des prélèvements ont été
 En particulier, ne sont pas pris en compte dans la mesure de la progressivité du système socio-fiscal les transferts en nature dont bénéficient les ménages, comme les dépenses d’éducation ou de santé. Or, les études conduites, notamment par l’INSEE, tendent à montrer que ces transferts contribuent de façon importante à la redistribution globale effectuée par le système socio-fiscal. Certaines, émanant de l’OCDE, indiquent que l’impact redistributif de ces transferts en nature serait plus important en France qu’en moyenne dans les pays de niveau de vie comparable, en raison de l’importance de ces dépenses dont le financement est socialisé. Le rapport décrit cependant quels sont les effets redistributifs des dépenses d’assurance maladie.
 
 <!-- p. 345 -->
-<!-- entete-page: 356 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ne sont pas non plus pris en compte les subventions et aides effectuées au profit des entreprises ou des associations dont bénéficient indirectement les ménages. Il en va de même des dépenses publiques indivisibles comme les dépenses régaliennes (défense nationale, sécurité, diplomatie, justice…).
 
@@ -9060,7 +8776,6 @@ Or, la mesure de la progressivité du système socio-fiscal est substantiellemen
 En revanche, si elles ne sont pas incluses dans le champ d’analyse, le système socio-fiscal demeure continument progressif, sauf, s’agissant de l’extrémité supérieure de la distribution des revenus en raison, essentiellement, de l’importance, à cette extrémité, des revenus du patrimoine, moins taxés que les autres types de revenus.
 
 <!-- p. 346 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 357 -->
 
 ##### 3 - Des hypothèses prises concernant l’identification des ménages bénéficiaires ultimes de certaines dépenses, ou sur qui pèsent
 
@@ -9079,7 +8794,6 @@ La mesure de l’évolution du caractère progressif du système socio-fiscal d�
 [^382]: 382 A l’exception de celles effectués en faveur de pays étrangers, comme c’est le cas s’agissant d’une partie de l’aide au développement. 383 En particulier selon le caractère plus ou moins concurrentiel des marchés sur lesquels opèrent les entreprises, et selon l’élasticité de la demande des biens ou services qu’elles produisent.
 
 <!-- p. 347 -->
-<!-- entete-page: 358 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Mais il en va également ainsi de certains transferts qui concernent directement les ménages, comme les allocations logement.
 
@@ -9104,7 +8818,6 @@ En revanche, a contribué à augmenter la progressivité du système socio-fisca
 Or, en dépit de ses taux proportionnels, la CSG est de facto plus progressive que les cotisations sociales qu’elle a remplacées en partie ; en raison également du fait qu’elle met à contribution à un taux plus élevé les revenus du patrimoine, concentrés dans le haut de la distribution des revenus et des niveaux de vie, tandis que ces derniers étaient exemptés de cotisations avant la création de la CSG en 1991. En 2008, la CSG, à laquelle s’ajoute la CRDS depuis 1996, représente des recettes atteignant 4,6% du PIB384.
 
 <!-- p. 348 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 359 -->
 
 ## B - Dans le champ de l’étude, le système socio-fiscal
 
@@ -9123,7 +8836,6 @@ Dans cette hypothèse, conforme à une analyse économique portant sur une péri
 [^384]: 384 Y compris CRDS. 385 Ces exonérations de charge n’ont pas nécessairement bénéficié aux seuls salariés ciblés par ces mesures, mais en large partie à des ménages situés dans les mêmes déciles de revenus, sous forme d’une augmentation (ou d’une moindre réduction) du nombre d’emplois que ces cotisations ont pour objet de créer, ou de maintenir.
 
 <!-- p. 349 -->
-<!-- entete-page: 360 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Cependant, ces exonérations de cotisations ont également pu bénéficier à d’autres catégories de ménages, sous forme de réduction de prix ou, éventuellement, d’augmentation de la rentabilité des entreprises concernées par ces exonérations, et donc aux ménages qui en sont propriétaires. Différentes hypothèses d’incidence de ces exonérations sont ainsi analysées.
 
@@ -9138,7 +8850,6 @@ En revanche, lorsque l’on exclut du champ d’analyse les cotisations patronal
 Enfin, si l’analyse conduite sur la période 1990-2009 sur l’évolution de la progressivité du système socio-fiscal permet de répondre à la question de savoir si les changements législatifs et réglementaires ont rendu le système socio-fiscal plus progressif, en revanche, cette analyse ne permet pas de savoir si, compte tenu de l’évolution ayant affecté simultanément la distribution des revenus, la combinaison de ces deux évolutions a eu pour résultante –ou non- de transférer, sur un plan vertical, davantage de ressources entre les ménages qu’auparavant.
 
 <!-- p. 350 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 361 -->
 
 ### C - La progressivité du système socio-fiscal a
 
@@ -9159,7 +8870,6 @@ Le taux moyen d’imposition des ménages (en incluant les prestations et la fis
 [^386]: 386 Ces taux incluent les cotisations sociales dites non « contributives » (employeurs et salariés), la CSG et la CRDS, mais non les cotisations dites « contributives » de retraite et d’assurance chômage. 387 Le niveau de vie net d’une personne est le revenu annuel net divisé par le nombre d’unités de consommation du ménage. Il s’agit du revenu avant impôts directs et prestations.
 
 <!-- p. 351 -->
-<!-- entete-page: 362 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## III - La redistributivité globale du système socio-
 
@@ -9190,7 +8900,6 @@ La dernière étape est celle aboutissant au niveau de vie final et voit au cont
 [^388]: 388 Le coefficient de Gini passe de 0,36 à 0,29.
 
 <!-- p. 352 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 363 -->
 
 ### C - La redistribution verticale s’opère essentiellement
 
@@ -9211,7 +8920,6 @@ En dépit de ces dispositions, les familles monoparentales, en nombre croissant,
 [^389]: 389 Le coefficient de Gini passe de 0,29 à 0,31. 390 Ces ménages perçoivent davantage de prestations qu’ils n’acquittent d’impôts directs.
 
 <!-- p. 353 -->
-<!-- entete-page: 364 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Une très large fraction des prestations en espèce ont avant tout un objectif de redistribution horizontale.
 
@@ -9234,7 +8942,6 @@ Dès lors, le système socio-fiscal français apparaît assez efficace pour réd
 [^391]: 391 En 2008, 53,7% des familles monoparentales avec trois enfants sont pauvres, contre 35,9 % en 2004.
 
 <!-- p. 354 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 365 -->
 
 Si l’on avait pris en compte les transferts en nature, ces écarts de revenus disponibles bruts seraient, en moyenne, encore réduits d’un quart dans les pays membres de l’OCDE, mais cette réduction supplémentaire atteindrait 30 % en France compte tenu du fait que ces transferts en nature augmenteraient de 23% le revenu disponible des ménages, soit un pourcentage supérieur à celui des autres pays.
 
@@ -9255,7 +8962,6 @@ Certaines modifications relatives à ces prestations ont cependant eu pour effet
 La diminution de la progressivité des prestations sociales est d’autant plus marquante que les prestations monétaires contribuent, pour environ les deux tiers, à la réduction des écarts entre le niveau de vie net et le niveau de vie disponible des ménages, et qu’elles assurent environ 60% du revenu disponible des personnes appartenant aux ménages situés dans le premier décile de la distribution des revenus.
 
 <!-- p. 355 -->
-<!-- entete-page: 366 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### B - L’impôt sur le revenu est devenu moins progressif et
 
@@ -9276,7 +8982,6 @@ Il est également devenu moins progressif que par le passé, ce qui concourt au 
 [^392]: 392 Les comparaisons entre les taux marginaux supérieurs relatifs à différents pays n’ont cependant de portée que lorsque l’on examine simultanément le seuil de revenu à partir duquel ce taux marginal supérieur trouve à s’appliquer.
 
 <!-- p. 356 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 367 -->
 
 L’IR n’est plus continument progressif, et devient dégressif à l’extrémité supérieure de la distribution.
 
@@ -9289,7 +8994,6 @@ Impôt familial, ont été insérés dans l’IR des éléments d’individualis
 Parallèlement à cette évolution, prolifèrent des mécanismes dérogatoires, en nombre continuellement croissant, qui ont pour effet de réduire le produit de l’IR. Qu’elles aient reçu ou non la qualification de dépense fiscale, qu’elles prennent la forme d’abattements, de crédits ou de réductions d’impôt, les dispositions permettant d’atténuer la charge fiscale sont désormais exceptionnellement nombreuses. Leur abondance et leur variété (selon le statut, l’âge, certains évènements familiaux passés…) en font une originalité française. Leur développement est essentiellement le fait des réductions d’impôts, présentées comme ayant une vocation économique ou sociale (en faveur de l’investissement locatif, des économies d’énergie, du développement économique dans les DOM-TOM etc.). Outre leur impact budgétaire et leur aspect régressif, elles présentent le risque d’être sans effet réel, ou d’orienter l’allocation des ressources de l’économie dans un sens peu efficace.
 
 <!-- p. 357 -->
-<!-- entete-page: 368 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le Conseil des prélèvements obligatoires estime qu’il ne s’agit plus désormais de procéder à des modifications visant à remédier, ici ou là, à ces insuffisances, mais d’engager une réforme ambitieuse.
 
@@ -9312,7 +9016,6 @@ La réforme de la taxe d’habitation en 2000 a eu pour effet de la rendre progr
 Ce changement a en particulier bénéficié aux ménages qui ne sont pas imposables à l’IR et qui n’ont donc pas été concernés par la baisse du taux d’effort consécutif aux modifications ayant affecté cet impôt.
 
 <!-- p. 358 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 369 -->
 
 ### E - La dégressivité de la fiscalité indirecte est demeurée
 
@@ -9335,7 +9038,6 @@ La fiscalité du patrimoine, au travers des taxes foncières, des droits de muta
 La fiscalisation du patrimoine n’est pas nécessairement incompatible avec l’efficacité économique. Elle présente, sur le plan redistributif, des avantages compte tenu de la concentration des patrimoines, plus forte que celle des revenus, tant sur un plan instantané que, s’agissant des droits de mutation à titre gratuit, dans une optique intergénérationnelle permettant d’augmenter la part du patrimoine acquise par rapport à celle qui est transmise.
 
 <!-- p. 359 -->
-<!-- entete-page: 370 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les défauts des taxes foncières (13,4 Md€ pesant directement sur les ménages en 2008) tiennent principalement à l’obsolescence des bases d’imposition qui datent de 1970. Ceux de l’ISF (4,2 Md€ en 2008) résident : d’une part dans l’étroitesse de son assiette, tant en ce qui concerne le nombre de redevables (moins de 2% des foyers), que les actifs pris en compte et elle est « mitée » par des mécanismes multiples, dont l’objet est de permettre d’atténuer, ou de supprimer l’imposition ; d’autre part dans le niveau trop élevé de ses taux, particulièrement les taux supérieurs393, dont le niveau est à l’origine des mécanismes susmentionnés. Enfin, les DMTO pesant directement sur les ménages représentent environ 8,8 Md€ en 2008. Ils n’ont pas de justification autre que le rendement fiscal, par ailleurs préjudiciables sur le plan de l’efficacité économique. Leurs caractéristiques redistributives sont par ailleurs incertaines.
 
@@ -9344,7 +9046,6 @@ Une réforme éventuelle de la fiscalité du patrimoine gagnerait ainsi à être
 [^393]: 393 Le taux marginal supérieur est passé de 1,1% à 1,8% depuis la création de l’ISF en 1988. En 2004, le conseil des impôts était d’avis que ce taux ne devait pas dépasser 1,0 %.
 
 <!-- p. 360 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 371 -->
 
 ## Conclusion générale
 
@@ -9363,7 +9064,6 @@ Enfin, plus les dépenses représentent une fraction croissante des richesses pr
 # Annexes
 
 <!-- p. 362 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 375 -->
 
 ###### ANNEXE 1 : Les effets économiques de la taxation sur les
 
@@ -9376,7 +9076,6 @@ Lorsqu’une transaction est taxée, cela induit une différence entre le prix d
 ###### Graphique n°94°: L’impact de la taxation
 
 <!-- p. 363 -->
-<!-- entete-page: 376 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La redistribution n’est pas un jeu à somme nulle, même en tenant pour négligeable le coût des opérations de transfert394.
 
@@ -9391,7 +9090,6 @@ Si, après introduction de la taxe, le prix de consommation était demeuré inch
 [^394]: 394 Ce qui n’est évidemment pas le cas, surtout lorsque interviennent des transferts de sens opposés. 395 Cas de marchés non concurrentiels, présence d’externalités.
 
 <!-- p. 364 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 377 -->
 
 ###### Graphique n°95 : cas d’une demande inélastique
 
@@ -9400,7 +9098,6 @@ Si, après introduction de la taxe, le prix de consommation était demeuré inch
 Commentaire : Les producteurs peuvent augmenter fortement le prix de vente (de Po à Pc) et la taxe est principalement supportée par les consommateurs (partie de la surface bleue située au dessus de la ligne en pointillés)
 
 <!-- p. 365 -->
-<!-- entete-page: 378 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°96 : cas d’une demande élastique et d’une offre peu
 
@@ -9413,14 +9110,12 @@ L’élasticité de la demande pour un produit est variable selon les cas. Si la
 L’analyse économique met également en évidence que l’élasticité de la demande est presque toujours plus forte à long terme qu’à court terme, du fait notamment de l’apparition de produits concurrents ou de produits utilisant de façon moins intensive le sous-produit faisant l’objet de la taxation. En conséquence, plus le temps passe, plus la possibilité de répercuter aux consommateurs la charge fiscale s’atténue. Ainsi la TIPP s'applique à tout produit qui est destiné à être utilisé, qui est mis en vente ou qui est utilisé comme carburant pour moteur, mais son montant dépend de la nature du produit. En particulier le gazole est moins taxé que l’essence : 42,84 € par hectolitre pour le premier, contre 60,69 € par hl pour la seconde (au 1er janvier 2010). À court terme, les consommateurs possédant un véhicule équipé d’un moteur à essence n’ont pas la possibilité de consommer du gazole et continuent donc d’acheter de l’essence : leur demande est faiblement élastique. Mais, à long terme, lors du renouvellement de leur véhicule, ils ont la possibilité d’opter pour un véhicule équipé d’un moteur diesel (qui nécessite du gazole comme carburant) : la demande devient plus élastique.
 
 <!-- p. 366 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 379 -->
 
 ###### Les reports de second ordre sur les autres parties prenantes
 
 Dans le cas où les entreprises ne peuvent que faiblement répercuter le prélèvement fiscal sur leurs clients, elles peuvent tenter de le répercuter auprès de leurs fournisseurs, ou de leurs salariés. Les fournisseurs n’ont pas de raison d’accepter, hormis le cas de ceux à l’égard desquels les entreprises clientes disposent d’un pouvoir important de marché vis-à-vis de leur fournisseur (pouvoir de « monopsone »). Les salariés des entreprises du secteur peuvent en revanche être conduits à supporter le poids de la taxation, soit sous forme de réduction de salaires, soit sous forme de réduction du volume d’emploi, cette possibilité de leur faire supporter le poids de la taxation dépendant notamment du pouvoir de négociation des salariés. Dans les secteurs fortement concentrés où ce pouvoir est important (ex : secteur de l’énergie, des transports) et où il n’existe par ailleurs que peu de produits substituables, au moins à court terme, cette répercussion sur les salariés sera, par suite, faible ou nulle. Dans les secteurs atomisés où ce pouvoir est faible, et ou l’élasticité de la demande des produits des entreprises du secteur est forte, ceux-ci peuvent être contraints de supporter une partie de la taxation, de sorte que l’entreprise sera en mesure de compenser une partie au moins du coût supplémentaire lié à la taxation par une baisse d’autres coûts, en l’espèce les coûts de main-d’œuvre. La fraction que l’entreprise ne parvient pas à répercuter aux parties prenantes (clients, salariés, fournisseurs) se traduira alors nécessairement par une baisse de son profit, supportée par ses actionnaires.
 
 <!-- p. 367 -->
-<!-- entete-page: 380 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### ANNEXE 2 : La « fiscalité optimale »
 
@@ -9443,7 +9138,6 @@ Dans les faits, il n’est pas possible de mettre en place une telle taxation. E
 Dès lors qu’elle est assise sur des grandeurs observables, le revenu par exemple, et lorsque ces dernières résultent de décisions économiques, (travailler ou pas, nombre d’heures travaillées…), la fiscalité tend à modifier celles-ci car les agents prennent leurs décisions (d’activité, d’investissement, de consommation,…) en fonction des revenus et des coûts après impôts.
 
 <!-- p. 368 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 381 -->
 
 La fiscalité influence leurs décisions économiques de façon plus ou moins importante. L’importance de ces effets dépend, d’une part des taux marginaux d’imposition, et d’autre part de l’élasticité de la valeur économique qui fait l’objet de la taxation, c'est-à-dire l’élasticité de l’assiette fiscale sur laquelle repose l’impôt.
 
@@ -9460,7 +9154,6 @@ Un Gouvernement inspiré par les principes de justice de Rawls397 aura pour obje
 [^396]: 396 Ou l’intensité de son effort au travail, ce qui a le même effet. 397 J. Rawls : « Theory of Justice », 1971, HUP. 398 J. Bentham : « Introduction to the Principles of Morals », 1789.
 
 <!-- p. 369 -->
-<!-- entete-page: 382 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans les faits, le décideur politique accordera plus ou moins d’importance au bien être des individus, selon ses préférences, et les contraintes qui sont les siennes399. Cependant, indépendamment du poids relatif qu’il accorde au bien être des différents individus, l’augmentation marginale du bien être d’un individu donné tend à décroître au fur et à mesure que son revenu augmente. L’augmentation de son revenu augmentera moins son bien être si son revenu est très élevé que s’il est faible, ce qui constitue l’un des fondements de la progressivité de l’impôt.
 
@@ -9479,7 +9172,6 @@ En effet, la perte agrégée d’efficacité liée à un taux marginal élevé e
 [^399]: 399 Elles sont évidemment variables selon la nature du régime politique. 400 Ces choix sont exprimés dans les modèles de fiscalité optimale par le coefficient g qui tient compte à la fois de la pondération des bien être individuels, représentative du choix politique, mais également de la perte de bien être induite, pour un individu donné, par le fait de lui retirer une fraction supplémentaire de son revenu, via la taxation (ou inversement, par l’augmentation marginale de bien être induite par un transfert en sa faveur). Le cas « rawlsien » est celui ou g vaut 1 pour l’individu le plus pauvre, et zéro dans les autres cas. L’analyse montre également que le taux marginal supérieur est indépendant des préférences politiques. En effet, g est alors égal à zéro et le taux marginal supérieur optimal est donné par la formule t= 1/1 + ae ou a est le coefficient de Pareto de la distribution et e l’élasticité du revenu taxable. Ce résultat est du au fait que l’augmentation marginale de bien être en fonction du revenu tend vers zéro. Dans ce cas, et quel que soit le poids variable qu’il accorde aux différents niveaux de revenus, g tend nécessairement vers zéro pour ceux situés à l’extrémité supérieure de la distribution. Par suite, la formule déterminant le taux optimal n’est plus influencée par ce coefficient et se simplifie alors comme précisé ci-avant. 401 Toutes choses étant égales par ailleurs, c'est-à-dire à préférences collectives et élasticités de revenu taxable données.
 
 <!-- p. 370 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 383 -->
 
 Le taux marginal optimal est plus élevé dans le bas de la distribution des revenus402
 
@@ -9494,7 +9186,6 @@ Les taux marginaux seraient élevés dans le bas de la distribution. En effet, u
 [^402]: 402 Idem 403 Si l’IR était conçu, comme ce fut le cas de 1936 à 1941, selon un système indiquant, pour chaque niveau de revenu, quel est le taux effectif applicable, on pourrait dans ce cas baisser le taux effectif d’imposition dans une zone donnée de la distribution sans que cette baisse ne profite également à tous ceux qui se trouvent dans les tranches supérieures. Il est également possible de le faire avec le barème actuel, mais cela supposerait alors d’augmenter le taux marginal des tranches supérieures. 404 Diamond, Peter (Prix Nobel 2009): “Optimal Income Taxation: An Example with a U-Shaped Pattern of Optimal Marginal Tax Rates”, American Economic Review, 1998; Saez, Emmanuel (2001), “Using Elasticities to Derive Optimal Income Tax Rates”, The Review of Economic Studies, 68, 205-229. Salanié, Bernard (2003), “The Economics of Taxation”, MIT Press. 405 L’un d’entre elles est que la distribution des revenus prenne la forme d’une loi log normale dans la première partie de la distribution et d’une loi de Pareto dans le haut de la distribution ce qui correspond aux distributions effectivement constatées dans les études empiriques sur le sujet. 406 Notamment les premiers travaux de Mirrlees.
 
 <!-- p. 371 -->
-<!-- entete-page: 384 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les taux marginaux baisseraient ensuite en arrivant dans les zones les plus denses de la distribution, correspondant à des niveaux de revenus intermédiaires. Des taux marginaux élevés dans cette partie de la distribution toucheraient un nombre important d’individus et pourraient avoir par conséquent des effets fortement négatifs en termes d’efficacité économique.
 
@@ -9505,7 +9196,6 @@ Concernant le haut de la distribution des revenus, plusieurs effets sont suscept
 ###### Graphique n°97 : Un exemple de forme de taux marginaux optimaux
 
 <!-- p. 372 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 385 -->
 
 ###### ANNEXE 3 : Les dépenses régaliennes au regard de la progressivité
 
@@ -9520,7 +9210,6 @@ Une autre optique consiste à avancer que la valeur du service en question aux y
 [^407]: 407 Ces biens sont moins « purs » en ce sens qu’une exclusion par voie de péage est possible comme le montre l’exemple des autoroutes.
 
 <!-- p. 373 -->
-<!-- entete-page: 386 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Si la Défense nationale, la Justice ou la Diplomatie peuvent être classés parmi les « services publics purs », au sens économique, les dépenses consacrées à la sécurité publique (police, gendarmerie) peuvent être analysées sous un angle légèrement différent.
 
@@ -9529,7 +9218,6 @@ En effet, le niveau de risque, contrairement au cas de la défense nationale, n�
 S’il s’avérait, par exemple, que les zones où sont davantage concentrés les titulaires de hauts revenus sont celles ou le risque est plus faible, et que le niveau de service y est plus élevé que dans les zones à forte concentration de ménages disposant de faibles revenus ou le risque serait plus élevé, alors les dépenses correspondantes pourraient être considérées comme présentant une caractère dégressif.
 
 <!-- p. 374 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 387 -->
 
 ###### ANNEXE 4 : Champs des études de la Partie II
 
@@ -9573,7 +9261,6 @@ S’il s’avérait, par exemple, que les zones où sont davantage concentrés l
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: 388 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### ANNEXE 5 : Les modèles de micro-simulation utilisés dans la Partie
 
@@ -9596,7 +9283,6 @@ On calcule pour chaque ménage les différents transferts monétaires (selon sa 
 [^408]: 408 Au 1er janvier 2008, d’après les estimations de population de l’Insee, 2,9% de la population française réside dans les DOM. En 2006, 2,4% de la population de métropole vit dans une communauté.
 
 <!-- p. 376 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 389 -->
 
 ###### 2- Le modèle SAPHIR utilisé par la Direction générale du Trésor (chapitre 2 et 3 portant sur la redistributivité du système socio-fiscal en 2009)
 
@@ -9617,7 +9303,6 @@ Le modèle prend également en compte la TVA et l’ISF qui ne sont pas recalcul
 PARIS recalcule, pour des configurations familiales et de ressources données, les transferts fiscaux et sociaux afin d’offrir une représentation du revenu des ménages. Elle permet notamment d’analyser l’évolution du revenu selon le type de ménage. Dans un souci de simplification, la maquette repose sur les hypothèses suivantes :
 
 <!-- p. 377 -->
-<!-- entete-page: 390 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 - les personnes dont les salaires sont inférieurs au Smic occupent un emploi à temps partiel rémunéré au Smic horaire ; celles dont le revenu d’activité est supérieur au Smic travaillent à temps plein ;
 
@@ -9630,7 +9315,6 @@ PARIS recalcule, pour des configurations familiales et de ressources données, l
 - les couples sont supposés mariés ou pacsés (sauf mention contraire) et les enfants ont entre 6 et 10 ans.
 
 <!-- p. 378 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 391 -->
 
 ###### ANNEXE 6 : L’évolution des taux marginaux de cotisations sociales
 
@@ -9679,7 +9363,6 @@ Lecture : le taux d’imposition marginal des cotisations salariales pour les em
 Source : INSEE
 
 <!-- p. 379 -->
-<!-- entete-page: 392 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### B. Pour les cadres
 
@@ -9722,7 +9405,6 @@ Salaire annuel brut en milliers d'euros
 Lecture : le taux d’imposition marginal des cotisations salariales pour les cadres est de 13,7 % en 2009 pour un salaire brut annuel compris entre 0 et 34 000 €. Source : INSEE
 
 <!-- p. 380 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 393 -->
 
 ###### Graphique n°99 : Taux marginal des cotisations sociales patronales A. Pour les non-cadres
 
@@ -9795,7 +9477,6 @@ Salaire annuel brut en milliers d'euros
 Lecture : le taux d’imposition marginal de cotisations patronales pour les cadres est de 40,6 % en 2009 pour un salaire brut annuel compris entre 0 et 34 000 €. Source : INSEE, calcul CPO.
 
 <!-- p. 381 -->
-<!-- entete-page: 394 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### ANNEXE 7 : Variations du taux d’effort par déciles de niveaux de
 
@@ -9870,7 +9551,6 @@ En % du niveau de vie
 -6
 
 <!-- p. 382 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 395 -->
 
 ###### ANNEXE 8 : Distributions des niveaux de vie initiaux, nets,
 
@@ -9885,7 +9565,6 @@ Lecture : 183 000 ménages ont un niveau de vie initial compris entre 1 000 € 
 Lecture : 190 000 ménages ont un niveau de vie net compris entre 1 000 € et 2 000 €. Champ : Ménages ordinaires de France métropolitaine. Source : Modèle de micro-simulation Saphir, législation 2009, DG Trésor.
 
 <!-- p. 383 -->
-<!-- entete-page: 396 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°104 : Distribution des niveaux de vie disponibles
 
@@ -9896,7 +9575,6 @@ Lecture : Moins de 7 000 ménages ont un niveau de vie disponible compris entre 
 Lecture : 78 000 ménages ont un niveau de vie net compris entre 1 000 € et 2 000 €. Champ : Ménages ordinaires de France métropolitaine. Source : Modèle de micro-simulation Saphir, législation 2009, DG Trésor
 
 <!-- p. 384 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 397 -->
 
 ###### ANNEXE 9 : Taux marginaux d’imposition (cas-types)
 
@@ -9905,21 +9583,18 @@ Lecture : 78 000 ménages ont un niveau de vie net compris entre 1 000 € et 2 
 Lecture : Entre 0 et 5 000 € de niveau de vie net annuel, le taux marginal d’imposition d’une personne seule sans enfant est de 38%. Note : Voi rAnnexe n°5 pour une description des hypothèses. Les revenus proviennent d’une activité. Source : Maquette PARIS, Législation 2010, DG Trésor.
 
 <!-- p. 385 -->
-<!-- entete-page: 398 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### Graphique n°107 : Taux marginaux selon la structure familiale
 
 Lecture : Pour un revenu de 2,5 SMIC par unité de consommation, le taux marginal d’imposition d’un couple mono-actif marié ou pacsé, sans enfant, locataire en zone géographique 2 et n’ayant que des revenus d’activité, est de 13 %. Pour une personne seule, il est de 27 %. Note : VoirAnnexe n°5 pour une description des hypothèses. Les revenus proviennent d’une activité et les couples sont mono-actifs. Source : Maquette PARIS, Législation 2010, DG Trésor.
 
 <!-- p. 386 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 399 -->
 
 ###### Graphique n°108 : Taux marginal d’imposition suivant le type de revenu – Cas d’une personne seule
 
 Lecture : Pour un niveau de vie initial annuel de 30 000 €, le taux marginal d’imposition (comprenant l’impôt sur le revenu, la CSG et les cotisations non contributives) est de 30 % pour une personne seule ne percevant que des revenus fonciers. Note : Les ménages ne perçoivent qu’un seul type de revenu. Le chômeur est supposé être sans emploi depuis un an et éligible à l’ARE à taux plein. Le retraité est supposé avoir plus de 65 ans. Les revenus des obligations ont été retenus pour représenter l’imposition des revenus des capitaux mobiliers (cf. supra). La courbe du taux moyen d’imposition du chômage est tronquée du fait du plafonnement de l’ARE. Source : Maquette PARIS, Législation 2010, DG Trésor.
 
 <!-- p. 387 -->
-<!-- entete-page: 400 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### ANNEXE 10 : Liste des prestations et éléments constitutifs du revenu
 
@@ -9970,7 +9645,6 @@ restaurants, dans la limite de 5,19 € par titre ;
 chèques-vacances (limité annuellement au montant d’un SMIC mensuel) ;
 
 <!-- p. 388 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 401 -->
 
 − la prise en charge obligatoire par l’employeur des titres
 
@@ -9989,7 +9663,6 @@ PERCO (dans la limite de 10 jours par an) ; − les indemnités compensatrices i
 correspondent à des sommes provenant de l’intéressement, et à l’issue de la période d’indisponibilité, de la participation ou d’un plan d’épargne entreprise.
 
 <!-- p. 389 -->
-<!-- entete-page: 402 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### ANNEXE 11 : L’imposition de revenus particuliers à l’IR
 
@@ -10010,7 +9683,6 @@ court et long terme (celles-ci demeurent imposables selon un mode réel). Il s�
 vente ou de fourniture de logements, et de 50 % pour les prestations de services. L’abattement ne peut être inférieur à 305 €.
 
 <!-- p. 390 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 403 -->
 
 ###### Tableau n° 53 : Options possibles en matière de BIC
 
@@ -10027,7 +9699,6 @@ des revenus. Les bénéfices non commerciaux sont principalement définis par d�
 Le régime « micro-BNC » s’adresse, sauf exclusion expresse, aux contribuables dont le montant annuel de recettes n’excède pas 27 000 € et qui sont exonérés de TVA ou bénéficient de la franchise de base en TVA. Ces contribuables sont imposés sur un bénéfice évalué forfaitairement à 66 % de leurs recettes (l’abattement prend en compte les charges sociales). Jusqu’en 2007, le régime micro BNC continuait également de s’appliquer l’année de dépassement du seuil.
 
 <!-- p. 391 -->
-<!-- entete-page: 404 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le régime de déclaration contrôlée est obligatoire pour les exploitations dont le chiffre d’affaires dépasse 27 000 € et peut être choisi sur option par les contribuables relevant du régime « micro ». Les contribuables doivent déclarer le montant exact de leur bénéfice, établi à partir de leur comptabilité de l’année. Celui-ci est constitué par l’excédent des recettes effectivement encaissées pendant l’année sur les dépenses professionnelles acquittées au cours de l’année et selon les règles en vigueur dans la profession. Le bénéfice tient compte des gains et pertes provenant d’éléments d’actifs ou de charges, d’office et de clientèle (plus ou moins-values). Sur option, le bénéfice peut être déterminé selon une comptabilité faisant état non des encaissements et décaissements, mais des créances acquises et des charges engagées. Dans tous les cas, la déclaration du contribuable est soumise au droit de contrôle de l’administration qui peut la vérifier et, le cas échéant, la rectifier dans les limites de la prescription.
 
@@ -10050,19 +9721,16 @@ Deux régimes d’imposition distincts existent pour les exploitants agricoles :
 Les exploitants dont les recettes annuelles (moyenne calculée sur les deux années précédentes) sont inférieures ou égales à 76 300 € peuvent être imposés au régime du forfait collectif. L’imposition au titre du forfait collectif consiste à fixer au niveau départemental les revenus des exploitants en fonction des productions. Chaque direction départementale des finances publiques détermine un compte type annuel pour les polycultures, d’une part, pour les cultures spécialisées (viticulture, apiculture…), d’autre part. Le code général des impôts prévoit une harmonisation au niveau national par production, afin de limiter les divergences d’évaluation. Parallèlement, les représentants des professions agricoles élaborent un compte type pour les mêmes productions. Ces deux évaluations sont comparées dans le cadre de la commission départementale des impôts directs et des taxes sur le chiffre d’affaires, composée à parité de représentants du monde agricole et de l’Etat (même si le président est un magistrat de tribunal administratif qui a voix prépondérante). A l’issue d’une négociation, un compte type départemental par production est arrêté. Afin de calculer les bénéfices agricoles de chaque exploitant, ces forfaits collectifs (par exemple pour la polyculture, le bénéfice forfaitaire par hectare) sont ensuite appliqués aux informations relatives à la consistance de l’exploitation déclarées annuellement par le chef d’exploitation. Cette obligation déclarative se limite aux seules caractéristiques physiques de l’exploitation, comme pour les polycultures la superficie des terres exploitées.
 
 <!-- p. 392 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 405 -->
 
 Hors imposition au bénéfice forfaitaire, l’imposition des revenus agricoles s’effectue par principe sous le régime du bénéfice « réel normal ». Le bénéfice est constitué par l’excès du produit brut sur les dépenses nécessitées directement par l’exercice de la profession et qui entraînent une diminution de l’actif net ou sont destinées à éviter une diminution probable de cet actif. Comme en matière de BIC, prédomine la logique de droits constatés et il est fait état, pour la détermination du bénéfice imposable, des créances acquises au cours de l’exercice, des achats définitivement conclus et des frais et charges engagés au cours de la même période. Toutefois, les produits correspondant à des créances sur la clientèle ou à des versements reçus à l’avance sont rattachés au cours d e l’exercice au cours duquel intervient la livraison des biens ou l’achèvement des prestations.
 
 Quand leurs recettes annuelles sont inférieures à 300 000 €, les exploitants peuvent avoir recours au régime « réel simplifié ». Le produit brut est déterminé dans les mêmes conditions que sous le régime du bénéfice réel normal, mais des dispositions simplifiées pour sont prévues pour l’évaluation des stocks et de l’autoconsommation. Les stocks sont évalués soit au prix de revient ou au cours du jour à la clôture si ce cours du jour est inférieur au prix de revient, soit de façon forfaitaire. Dans ce dernier cas, s’applique une décote de 20 % pour la généralité des produits finis, des produits en cours de fabrication et des animaux et de 30 % pour les bovins et produits de la viticulture. L’autoconsommation est également évaluée de façon forfaitaire. Les frais et charges sont en revanche déductibles de façon forfaitaire s’agissant des frais relatifs aux carburants consommés lors des déplacements professionnels de l’exploitant individuel, tandis que les frais généraux accessoires payés en espèce n’ont à être justifié que lorsqu’ils dépassent 1 pour 1 000 du chiffre d’affaires hors taxe.
 
 <!-- p. 393 -->
-<!-- entete-page: 406 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les bénéfices agricoles sont soumis aux mêmes règles générales de déductions des charges que les bénéfices industriels et commerciaux. Ils en diffèrent cependant pour deux dispositifs, destinés à favoriser l’investissement en agriculture, d’une part, à tenir compte des aléas auxquels est sujette l’activité agricole, d’autre part.
 
 <!-- p. 394 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 407 -->
 
 ###### ANNEXE 12 : Les dispositions fiscales concernant les monuments
 
@@ -10081,7 +9749,6 @@ Fondation du patrimoine ne percevant aucune recette peuvent déduire les charges
 patrimoine percevant des recettes peuvent déduire les travaux dans les conditions de droit commun.
 
 <!-- p. 395 -->
-<!-- entete-page: 408 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ###### ANNEXE 13 : Analyse des ressauts des ressauts du taux marginal
 
@@ -10122,7 +9789,6 @@ de la décote ;
 ensuite à 2 446 €, correspondant au passage à la troisième tranche au taux marginal de 30 %.
 
 <!-- p. 396 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 409 -->
 
 ###### ANNEXE 14 : Consommation et fiscalité applicable aux produits
 
@@ -10149,7 +9815,6 @@ Mais dans le même temps, on constate également une hausse des ventes de tabac 
 On observe également une augmentation des ventes transfrontalières légales des débitants de régions limitrophes de pays voisins ou le tabac est moins taxé qu’en France, et également la réapparition du tabac issue de la contrebande. S’agissant des achats légaux transfrontaliers, ils représentaient 12,5% du total en 2008, 10,9% en 2009 et 13,3% en 2010.
 
 <!-- p. 397 -->
-<!-- entete-page: 410 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Il semble ainsi que la consommation de tabac soit récemment à nouveau en hausse.
 
@@ -10166,6 +9831,5 @@ Il est parfois avancé que les taxes frappant le tabac ou l’alcool se justifie
 L’argument consiste à avancer que les consommateurs desdits produits développent, en moyenne, davantage de pathologies (cirrhose, maladies cardio-vascilaires, cancer du poumon et des voies respiratoires etc..) et, s’agissant de l’alcool, davantage d’arrêts de travail que les autres. Or, le coût de traitement de ces pathologies est largement socialisé, via l’assurance maladie et s,’agissant de l’alcool, les pertes de production dues à un surcroît d’arrêts de travail le sont également en partie l’assurance chômage. Cependant, il n’a pas été démontré que sur l’ensemble de leur vie, les personnes consommant de l’alcool ou du tabac soient à l’origine de davantage de dépenses santé compte tenu du fait que leur espérance de vie est, en moyenne, plus réduite que celle des autres, et ce, dans une proportion importante. Même si tel était le cas, ce qui est possible, ce surcoût ne compenserait pas l’économie réalisée par les régimes d’assurance vieillesse résultant de cette réduction de leur espérance de vie.
 
 <!-- p. 398 -->
-<!-- entete-page: PRÉLÈVEMENTS PROGRESSIVITÉ ET EFFETS REDISTRIBUTIFS OBLIGATOIRES SUR LES MÉNAGES : 411 -->
 
 En revanche, les pertes de production occasionnées par cette réduction de l’espérance de vie ont un impact plus large sur l’économie et justifie plus largement une politique visant à décourager la consommation de produits tabagiques.

@@ -35,7 +35,6 @@ errata:
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission « Anciens combattants, mémoire et liens avec la nation »
 
@@ -44,7 +43,6 @@ errata:
 ###### Programme 169 – Reconnaissance et réparation en faveur du monde combattant
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 3 -->
 
 ## Synthèse
 
@@ -53,7 +51,6 @@ errata:
 ###### 0,8 % du budget général hors R & D
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 5 -->
 
 ###### Nombre de dépenses fiscales : 6
 
@@ -64,7 +61,6 @@ errata:
 - Institution nationale des Invalides (INI)
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 <!-- tableau id=p006-t145 pages=6 -->
 |  |
@@ -102,7 +98,6 @@ La mission « anciens combattants » ne soulève pas de difficultés budgétaire
 [^1]: 1 CNCCL : Conseil national des communes « Compagnons de la Libération ». 2 Le plafond d’emplois en ETPT du programme 169 relevant du SGA du ministère de la défense est regroupé au niveau ministériel sur le programme 212 de la mission « Défense ».
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 7 -->
 
 Si la gestion ne soulève pas de difficulté, les documents budgétaires ne permettent pas de porter à la connaissance de la représentation nationale la justification de certaines des politiques conduites au titre de la solidarité avec le monde combattant, notamment pour ce qui concerne la retraite du combattant et les bonifications des rentes mutualistes.
 
@@ -123,7 +118,6 @@ Enfin, en l’état, les dispositifs d’aides financières au profit des ancien
 3 - Pour ce qui concerne les dépenses fiscales du programme 158, elles sont rattachées au programme 169 et intégrées dans la mesure n°120126. Elles devraient figurer à l’appui du programme de référence.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 4 - Enfin, les dépenses afférentes aux exonérations des indemnités versées aux victimes des essais nucléaires français et à leurs ayants-droit doivent être rattachées au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement », placée sous le contrôle du Premier ministre.
 
@@ -148,7 +142,6 @@ Aucune de ces recommandations n’a été suivie d’effet.
 4 – Rattacher les dépenses fiscales afférentes aux exonérations des indemnités versées aux victimes des essais nucléaires français et à leurs ayants droit au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement », placée sous le contrôle du Premier ministre (SGG et direction du budget - PLF 2019).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 9 -->
 
 ## Sommaire
 
@@ -171,7 +164,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2016... 42 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2017 ......................................................................... 43
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -195,7 +187,6 @@ Le programme 169 « reconnaissance et réparation en faveur du monde combattant 
 [^3]: 3 Commission pour l'indemnisation des victimes de spoliations intervenues du fait des législations antisémites en vigueur pendant l'Occupation.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 11 -->
 
 Comme l’année dernière, la Cour relève que les documents budgétaires ne permettent pas d’apprécier complètement la justification de fond de certaines des politiques mises en œuvre au profit des anciens combattants. Il s’agit plus particulièrement de la retraite du combattant, des rentes mutualistes et des dépenses fiscales associées. À ce sujet, la direction du budget (DB) relève que ces dispositifs ont été créés, dans les années qui ont suivies la fin de la Première Guerre mondiale et dans un contexte où les pensions n’étaient pas généralisées, pour indemniser « la fatigue », « l'usure », « la vieillesse prématurée et les blessures invisibles (psychiques, psychologiques) ». Mais aujourd’hui ces justifications historiques sont devenues obsolètes, selon cette direction, car :
 
@@ -210,7 +201,6 @@ C / La place du programme 158 au sein de la mission est très modeste (100,8M€
 4Novembre 2011.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ministérielle. Le programme 158 est destiné à financer trois dispositifs d’indemnisation mis en place par les décrets suivants :
 
@@ -229,7 +219,6 @@ La gestion 2017 prend en compte les nouvelles mesures de la LFI 2017 :
 -une mesure augmentant le nombre de points d’indice de la retraite du combattant, fixé à 48 points depuis le 1er juillet 2012, qui passe à 50 points au 1er janvier 2017 puis à 52 points au 1er septembre 2017 (27,4 M€ en 2017 et 60,2 M€ en année pleine). Selon le ministère des armées, cette mesure est justifiée par la volonté de compenser l’écart entre le montant de la retraite et l’évolution de l’indice des prix à la consommation et de rattraper la période 1978-2005 où le montant était figé à 33 points. Pour autant, l’inflation est déjà prise en compte dans la valeur du point d’indice. Quant au code des pensions militaires d’invalidité, il n’associe pas la retraite du combattant au pouvoir d’achat de ses bénéficiaires ou à toute autre référence économique, celle-ci n’étant d’ailleurs pas, d’un point de vue formel, une retraite ou une pension5.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 13 -->
 
 -une majoration de 100 € de l’allocation de reconnaissance en faveur des anciens membres des formations supplétives et de l’allocation viagère au profit de leurs conjoints survivants (0,57 M€).
 
@@ -238,7 +227,6 @@ La gestion 2017 prend en compte les nouvelles mesures de la LFI 2017 :
 [^5]: 5 ♦ Retraite : l’INSEE définit une pension de retraite comme un avantage principal de droit direct acquis en contrepartie de l'activité professionnelle et donc de cotisations versées (et des validations de trimestres acquis) qui y sont liées. Cet avantage peut être transféré au conjoint survivant lors du décès du bénéficiaire. On parle alors d'avantage de droit dérivé, souvent appelé pension de réversion. Si les ressources du ménage auquel appartient le retraité sont inférieures au montant du « minimum vieillesse », celui-ci peut demander à bénéficier de ce dispositif. ♦ Pension : la pension, au sens de l’article L1 du code des pensions, est une allocation pécuniaire personnelle et viagère, accordée aux fonctionnaires civils et militaires, et, après leur décès, à leurs ayants cause désignés par la loi, en rémunération des services qu'ils ont accomplis jusqu'à la cessation régulière de leurs fonctions. Le montant de la pension, qui tient compte du niveau, de la durée et de la nature des services accomplis, garantit en fin de carrière à son bénéficiaire des conditions matérielles d'existence en rapport avec la dignité de sa fonction.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les programmes ont bénéficié de 2 537 M€ ouverts en LFI 2017. Ces dotations ont diminué de 3 % par rapport à la LFI 2016 en raison, notamment, de la baisse des bénéficiaires des pensions militaires d’invalidité et de la retraite du combattant.
 
@@ -251,7 +239,6 @@ La gestion ne soulève pas de question particulière. La prévision des bonifica
 L’année 2017 intègre, à titre de mesure nouvelle, un premier relèvement du niveau de la retraite du combattant qui passe de 48 à 52 points (coût en année pleine : 60,2 M€). Le périmètre de la mission évolue, le programme 169 intégrant désormais le « Conseil national des communes « Compagnon de la Libération » », relevant jusqu’alors des services du Premier ministre. La subvention de cet opérateur figure dans la loi de finances pour 2018.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 15 -->
 
 # 1 LA MAITRISE DES DEPENSES
 
@@ -279,14 +266,12 @@ L’arrêté du 5 mai 2017 remplace les références à la direction du service 
 Par ailleurs, l’année dernière, la Cour s’était interrogée sur l’opportunité de maintenir deux imputations budgétaires différentes pour les pensions militaires d’invalidité et des victimes de guerre (PMIVG) et les rentes versées aux ouvriers d’Etat et aux fonctionnaires au titre des accidents du travail et des maladies professionnelles (AT/MP). Les premières compensent les effets des accidents en service et les maladies des militaires, en prenant en compte la particularité de la vie militaire et du champ de bataille, tandis que les secondes couvrent les AT/MP. Dans leur principe, elles sont comparables. Les rentes AT/MP sont imputées sur le programme 2126 et incluses, de ce fait, dans la loi de programmation militaire tandis que, pour les militaires, les pensions sont imputées sur le P169 et sont exclues de la LPM. Il est donc proposé au ministère des armées et à la direction du budget d’examiner les conditions du transfert de la part des pensions militaires d’invalidité acquises à titre militaire, ainsi que les autres dépenses associées, telles que les affections présumées imputables au service des militaires (APIAS – 10,4 M€ en LFI2017), vers le programme 212 de la mission « Défense ». Le programme 169 continuerait de financer les pensions dues à titre civil, qu’il s’agisse des victimes d’actes de terrorisme, d’ayant-droits de pensionnés militaires ou de certaines victimes civiles de la Seconde Guerre mondiale ou d’autres conflits. B/ La programmation des crédits
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Pour le programme 158, celle-ci est inchangée pour les différents dispositifs d’indemnisation. Il en est de même pour les programmes 167 et 169, notamment pour les dispositifs d’intervention. Concernant ce dernier programme, depuis 2016, le ministère des armées utilise une nouvelle méthode pour établir la prévision de dépense des pensions militaires d’invalidité (PMI), qui est le principal poste de dépenses de la mission (1,13 Md€, soit 44,9% de la mission ; le second poste est la retraite du combattant : 741 M€ - ce bloc de dépenses représente les trois quarts des crédits de la mission). La méthode précédente reposait sur l'utilisation d'un coût moyen, obtenu en divisant la dépense exécutée en N-1 par l'effectif moyen correspondant. Ce coût moyen était ensuite multiplié par le nombre de sorties nettes prévues pour l'année considérée, afin de déterminer la baisse prévisionnelle de la dépense. Cette méthode avait tendance à surestimer la dépense prévisionnelle qui, en sortie, diminue plus vite que les effectifs car le montant des pensions perçues dépend en effet du degré d'invalidité des bénéficiaires. Or la tranche d'âge dont les pensions sont les plus élevées subit la plus forte mortalité, ce qui entraîne une diminution de la dépense plus rapide que celle des effectifs. Sur la base de ce constat, le ministère a élaboré un autre biais, basé sur une valorisation des effectifs à droit constant. Il s’agit d’appliquer au socle de dépenses N-1 une moyenne géométrique de l’évolution de la dépense sur les trois années précédentes, pour déterminer la nouvelle base de dépense N. Cette nouvelle base est actualisée en lui appliquant à la fois les éventuels rappels des années précédentes non encore versés, mais aussi les augmentations du point de PMI de l'année N déjà publiées et les éventuelles mesures nouvelles. Cette méthode a permis des prévisions plus précises dès l’année dernière, qui se confirment cette année. D/ Les économies et les mesures nouvelles ♦ Les mesures nouvelles : de nouvelles dépenses pérennes - L’institution d’un supplément de pension pour les conjoints ou partenaires survivants âgés de moins de 40 ans et ayant au moins un enfant à charge. Ce supplément portera la pension à un montant correspondant à la pension au taux normal attribué au conjoint survivant du soldat, soit 500 points. Cette mesure vise à soutenir les conjoints survivants les plus jeunes, mariés ou pacsés à un militaire de la quatrième génération du feu et qui doivent faire face à la disparition du conjoint en raison de son sacrifice pour la France, tout en continuant à élever leurs enfants. Cette mesure était estimée à 0,13 M€ pour l’année 2017, estimation maintenue pour 2018.
 
 [^6]: 6 Les dépenses ATMP sont imputées sur le titre 2 du BOP « accompagnement des politiques RH » (P212, action 61, sous-action 01 « politiques des ressources humaines/actions sociales et autres politiques des ressources humaines ») géré par la DRH-MD, du programme 212 « Soutien de la politique de défense » de la mission ministérielle « Défense ».
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 17 -->
 
 - La hausse de deux points de la retraite du combattant au 1er janvier 2017 puis de deux points au 1er septembre 2017. Le coût de cette mesure était estimé à 27,4 M€ en 2017 et est évalué à 60 M€ en année pleine.
 
@@ -295,7 +280,6 @@ Pour le programme 158, celle-ci est inchangée pour les différents dispositifs 
 - L’Office national des anciens combattants et victimes de guerre (ONACVG) a bénéficié de 1 M€ de crédits supplémentaires en 2017 (26,4 M€) par rapport à 2016 (25,4 M€) au titre de l’action sociale afin de lui permettre de maintenir son effort en faveur des plus isolés et des plus démunis de ses ressortissants, d’améliorer l’accompagnement de la 4ème génération du feu, d’intensifier l’accompagnement des victimes d’actes de terrorisme et plus particulièrement des pupilles de la nation.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - Économies et évolution tendancielle - La subvention pour charges de service public de l’ONACVG est réduite de 0,35 M€ en LFI 2017 par rapport à la LFI 2016, suite à une diminution du nombre des emplois de l’opérateur (- 6 ETPT), pour s’établir à 56,8 M€.
 
@@ -316,7 +300,6 @@ Pour le programme 158, celle-ci est inchangée pour les différents dispositifs 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 19 -->
 
 ### 1.2 La gestion des crédits
 
@@ -331,7 +314,6 @@ La norme de dépenses de l’État a été respectée par la mission «Anciens c
 Le tableau figurant ci-après fournit le détail de l’ensemble des opérations de gestion pour les trois programmes.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t194 pages=20 -->
 - **Titre** : Tableau n° 4 : Tableau de présentation de la gestion des crédits
@@ -359,7 +341,6 @@ Le tableau figurant ci-après fournit le détail de l’ensemble des opérations
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 21 -->
 
 ###### B/ La mise en réserve
 
@@ -382,7 +363,6 @@ La mission « Anciens combattants, mémoire et liens avec la nation » a subi, e
 Le P167 a subi des annulations pour un montant total de -1,6 M€ en AE, et de -1,7 M€ en CP, montants correspondant au solde prévisionnel de gestion positif, les annulations n’ont donc pas eu d’impact sur la gestion ou sur le report de charges du programme.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le P169 a subi par décret d’avance du 20 juillet 2017 une annulation de 25 M€ en AE et en CP, portée par le BOP Réparation (22 M€) et le BOP Reconnaissance (3 M€) dans un contexte de hausse des dépenses d’allocation de reconnaissance et de moindre tendance baissière des dépenses de dette viagère. Concernant le BOP « Réparation », un moindre versement au CAS Pensions d’un montant équivalent (11 M€) et la mobilisation de la trésorerie du CAS ont permis au P169 de terminer la gestion 2017 à l’équilibre. De son côté, le « BOP Reconnaissance » a supporté une annulation de crédits de 3 M€, qui a été couverte par les crédits initialement destinés à l’ONACVG au titre de la réserve de précaution (0,8 M€) et du transfert des établissements médicaux-sociaux (EMS ; 2,2 M€). Ces deux dépenses n’ont donc pas été réalisées en 2017.
 
@@ -399,7 +379,6 @@ L’activité du P167 repose sur une estimation établie lors du DPG et actualis
 Le P169 connaît une évolution structurelle à la baisse de ses dépenses, du fait de la diminution naturelle de la population concernée par les pensions militaires d’invalidité et la retraite du combattant. Cette baisse, prise en compte dans la construction de la LFI, peut se révéler plus importante que prévue. Les reliquats qui peuvent de ce fait subsister en fin de gestion restent au demeurant minimes et connaissent une évolution à la baisse, au regard du volume financier du programme pour les trois années considérées.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 23 -->
 
 Pour le P158, la consommation des crédits hors titre 2 diminue en 2017 en raison de la baisse des frais de gestion de dossiers versés à l’ONACVG (- 6 %) et la consommation de crédits sur le titre 6 diminue de 1 % en AE et CP. La consommation, cohérente avec les années précédentes, est répartie comme suit entre les différents dispositifs subventionnés :
 
@@ -428,7 +407,6 @@ Les crédits hors titre 2 non consommés en fin d’exercice s’élèvent à 1,
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les dépenses de la mission se réduisent essentiellement en raison de la démographie des bénéficiaires des différents dispositifs d’indemnisation, de pension ou autres. Par ailleurs, l’évolution de la méthode de prévision des pensionnés devrait permettre, à l’avenir, d’améliorer le résultat de gestion.
 
@@ -443,7 +421,6 @@ Le montant du report de charges budgétaires correspond au montant des dépenses
 En revanche, les dépenses inéluctables (non constitutive d'un reste à payer (pas d'engagement l'année N) ne sont pas prises en compte dans les restes à payer, qui constituent le report de charges budgétaires. Du point de vue budgétaire, ce remboursement, traité en AE=CP, fait l'objet d'une opération à l'occasion de son décaissement. En revanche,  à la clôture N, elles conduisent à constater une charge à payer dans les comptes de l'État (comptabilité générale). Ainsi, le remboursement par l'État aux organismes mutualistes, qui ont versé en année N les sommes dues aux souscripteurs du dispositif, intervient l'année N+l. Il n’est pas pris en compte dans les restes à payer 2017.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 25 -->
 
 <!-- tableau id=p025-t204 pages=25 -->
 - **Titre** : Tableau n° 6 : Report de charges
@@ -470,7 +447,6 @@ Concernant les trois programmes, la prévision budgétaire a été bien réalis�
 Pour le programme 158, que ce soit pour le système d’indemnisation des orphelins de victimes de persécutions antisémites ou des victimes d’actes de barbarie durant la Seconde Guerre mondiale, la pyramide des âges des bénéficiaires ne permet pas de prévoir une sortie massive de ces dispositifs. Aucune forclusion n’est annoncée. Leur stabilité et les perspectives démographiques ne vont pas faire évoluer les montants budgétaires dans les années à venir.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Pour les programmes 167 et 169, la prévision budgétaire a été
 
@@ -485,7 +461,6 @@ Enfin, concernant les bonifications de rentes mutualistes, un décalage de 7,3M�
 Recommandation 1 : Examiner les conditions de transfert des crédits des « pensions militaires d’invalidité et des victimes de guerre », acquises à titre militaire, du programme 169 vers le programme 212 de la mission « Défense », sur lequel sont déjà imputées les dépenses d’accidents du travail et de maladies professionnelles du personnel civil du ministère (SGA et direction du budget - PLF 2019).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 27 -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -502,7 +477,6 @@ Les dépenses de fonctionnement du P167 (en crédits de paiements) ressortent à
 Les dépenses de fonctionnement du P169, autres que les subventions pour charges de service public, sont constituées des dépenses de gestion de la caisse nationale militaire de sécurité sociale (CNMSS). Celles-ci s’élèvent à 6 M€ en CP en 2017 soit +0,1 M€ par rapport à 2016. Ces dépenses intègrent, depuis 2016, les frais de gestion afférents aux dépenses liées aux affections présumées imputables au service (APIAS). Cette évolution n’appelle pas de remarque particulière
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### C/ Programme 158
 
@@ -530,7 +504,6 @@ Les dépenses d’intervention sur le programme 158 sont stables autour de 95 M�
 1 / L’indemnisation des victimes de spoliations (décret n° 99-78 du 10 septembre 1999) : la CIVS, instituée auprès du Premier ministre par le décret 99-78, est chargée « de rechercher et de proposer les mesures de réparation, de restitution ou d’indemnisation appropriées ». Les indemnités accordées peuvent être mises à la charge de l’État français (programme 158) ou, en application des accords de Washington passés entre le gouvernement des États-Unis et celui de la France, le 21 mars 2001, imputées sur les fonds du Fonds social juif unifié lorsqu’il s’agit d’indemniser des avoirs bancaires.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 29 -->
 
 Depuis 2000, début de la campagne d’indemnisation, 23 988 dossiers ont été transmis au Premier ministre, 21 966 d’entre eux concernent une indemnisation mise à la charge de l’État français et 1 918 concernent un rejet ou un désistement. À ce jour, 21 764 recommandations ont été traitées, ce qui représente, compte tenu des partages successoraux, 48 215 bénéficiaires indemnisés. Aucune date limite de dépôt des demandes n’étant prévue par le décret du 10 septembre 1999, une moyenne mensuelle de 10 dossiers nouveaux a été enregistrée en 2017 (requêtes matérielles, bancaires ou mixtes).
 
@@ -551,7 +524,6 @@ Depuis 2000, début de la campagne d’indemnisation, 23 988 dossiers ont été 
 D’octobre 2000, début de la campagne d’indemnisation, au 31 décembre 2016, 14 286 dossiers ont été traités dont 680 rejets. Sur les
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 13 636 décisions d’indemnisation, 6 641 bénéficiaires ont demandé à recevoir l’aide financière prévue sous la forme du capital et 6 995 sous la forme de la rente mensuelle.
 
@@ -574,7 +546,6 @@ Compte tenu des résultats des campagnes de certificats de vie réalisées chaqu
 Compte tenu des résultats des campagnes de certificats de vie réalisées chaque année par l’ONACVG, les 7 259 crédirentiers recensés au 31 décembre 2017 déterminent le montant de l’arrérage dû en 2018, hors décisions nouvelles acceptées en cours d’année sur ce dispositif non frappé de forclusion.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 31 -->
 
 <!-- tableau id=p031-t216 pages=31 -->
 - **Titre** : Tableau n° 10 : Indemnisation des orphelins de parents victimes d’actes de barbarie (décret n° 2004-751 du 23 juillet 2004)
@@ -595,7 +566,6 @@ Aujourd’hui, l’ensemble de ces dispositifs est arrivé à maturité. Le nomb
 Les dépenses d’intervention constituent l’essentiel des dépenses du programme 169 (93%). À l’exception des subventions aux associations, il s’agit de dépenses dites « de guichet » à destination des ménages qui recouvrent les postes de dépense suivants :
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t194 pages=32 -->
 - **Titre** : Tableau n° 11 : Les dépenses de Titre 6 du programme 169
@@ -621,7 +591,6 @@ Les dépenses d’intervention constituent l’essentiel des dépenses du progra
 Les dépenses d’intervention du P169 sont très majoritairement constituées de dépenses dites « à guichet ouvert » à destination des ménages dans le cadre de la mise en œuvre des dispositions législatives et règlementaires CPMIVG. Le tableau ci-dessous retrace l’évolution de ces dépenses et montre la part prépondérante des dépenses de guichet (98,7 %) :
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 33 -->
 
 <!-- tableau id=p033-t205 pages=33 -->
 - **Titre** : Tableau n° 12 : Les dépenses de guichet du P169
@@ -643,7 +612,6 @@ Aucune mesure particulière de réduction des crédits du titre 6 n’est envisa
 Au 1er janvier 2017, le P169 présentait une situation excédentaire au CAS « Pensions » à hauteur de 28,35 M€ (RC : 10,19M€ - PMI : 18,16M€). Cette somme a été partiellement mobilisée en 2017, à hauteur de 11 M€, à la suite des annulations de crédits intervenues au cours de l’été (annulations du décret du 20 juillet 2017 à hauteur de 25 M€ sur le P 169). Selon le ministère, le CAS Pension présente au 31 décembre 2017 un solde de 24,17M€ (RC : 6,51M€ - PMI : 17,66M€). Malgré les annulations de 25M€ en 2017, la trésorerie du CAS Pension s’est reconstituée pour 2018.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### 2.4 Les dépenses d’investissement et d’opérations financières
 
@@ -670,7 +638,6 @@ S’agissant de l’INI et de l’ONACVG, comme en LFI 2016, la trajectoire arr�
 [^7]: 7 Décret n° 2017-538 du 13 avril 2017 relatif au Conseil national des communes « Compagnon de la Libération »
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 35 -->
 
 -la baisse de la subvention de l’ONACVG (-6 ETPT – soit -0,307 M€) d’une part, et un transfert de crédits vers le P148 « Fonction publique » visant à ouvrir aux agents de l’ONACVG le bénéfice d’une ou plusieurs prestations d’action sociale interministérielle (transfert de 410 K€) d’autre part.
 
@@ -697,7 +664,6 @@ Montants exprimés en M€ / NC : non communiqué / Source : projets annuels de 
 [^8]: 8 En 2016, la demi-part a été accordée aux contribuables de 74 ans au lieu de 75 ans. Cette réduction d’une année du critère d’âge a entrainé en 2017 un surcoût annuel de 30M€.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 a) Présentation des dispositifs fiscaux
 
@@ -722,7 +688,6 @@ Les indemnités versées aux ayants droit des victimes de spoliation sont exoné
 Les crédits permettant de financer les indemnités versées aux victimes des essais nucléaires français et à leurs ayants-droit ont été transférés aux services du Premier ministre et sont imputés, depuis deux ans, sur le programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement », placée sous le contrôle du Premier ministre. Pour autant, les exonérations fiscales correspondantes figurent toujours dans les documents budgétaires de la mission « Anciens combattants, mémoire et liens avec la nation ».
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 37 -->
 
 Comme pour les indemnités versées aux victimes de spoliation relevant du programme 158, il est demandé de clarifier la situation budgétaire des exonérations des indemnités versées aux victimes des essais nucléaires, en les rattachant respectivement au programme au programme 129. Ces transferts ont reçu l’accord de principe de la direction du budget.
 
@@ -739,7 +704,6 @@ Les documents budgétaires ne font pas apparaître les finalités de ces disposi
 Enfin, aucune revue de ces dépenses fiscales n’a été réalisée en 2017 et aucune évaluation de la performance de ces avantages n’est envisagée par le ministère des armées, notamment dans le cadre des « revues de dépenses » prévues par la LPFP et des conférences fiscales organisées par la direction du budget avec les ministères concernés.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Seules des dépenses d’intervention du titre 6 de la mission appellent des remarques.
 
@@ -754,7 +718,6 @@ Les dépenses fiscales correspondant aux exonérations des indemnités versées 
 Recommandation 2 – Procéder à l’appréciation de la pertinence des dépenses fiscales de la mission et justifier de l’opportunité de les maintenir, dans leur totalité, à ce niveau (SGA et direction du budget – PLF 2019).
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 39 -->
 
 <!-- tableau id=p039-t187 pages=39 -->
 |  |
@@ -764,7 +727,6 @@ Recommandation 2 – Procéder à l’appréciation de la pertinence des dépens
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -787,7 +749,6 @@ Depuis 2014, les objectifs et indicateurs du programme 169 ont été modifiés c
 Au niveau de la mission, le périmètre de l’indicateur 1.1 du programme 169 relatif au « délai de traitement d’un dossier de pension militaire d’invalidité » a été étendu dans le PAP 2016 afin d’être plus représentatif de l’activité de la sous-direction des pensions (seulement 30 % de l’activité de cette sous-direction était couvert par l’indicateur 1.1 jusqu’alors). Pour autant les délais fixés (300 jours) ne sont pas tenus.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 41 -->
 
 Pour le programme 158, en vue d’apprécier la réactivité de l’État dans le paiement des dossiers d’indemnisation des victimes de spoliations dès l’émission des recommandations favorables, un objectif assorti d’un indicateur et de deux sous-indicateurs de qualité de service ont été mis en place. Le délai moyen de traitement des dossiers d’indemnisation est de 4,5 mois pour les résidents français et de 5,5 mois pour les non-résidents. Cet objectif est respecté par les services en charge de l’instruction des demandes. Il est respecté.
 
@@ -796,7 +757,6 @@ Le pilotage de l’activité des services reste encore très peu lié au disposi
 Il en est de même pour les programmes 167 et 169, dont les prévisions, les résultats et les cibles constituent un instrument de pilotage de la dépense publique par la performance pour une partie minoritaire des dotations. Pour le solde, il faut souligner le caractère très mécanique des dépenses de cette mission, ce qui rend difficile la mise en place d’une véritable structure de pilotage budgétaire.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -811,7 +771,6 @@ Le ministère considère que les dépenses fiscales sont présentées de manièr
 - La Cour recommande que les dépenses afférentes aux exonérations des indemnités versées aux victimes des essais nucléaires français et à leurs ayants droit soient rattachées au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement », placée sous le contrôle du Premier ministre.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 43 -->
 
 La mesure n’a pas été mis en œuvre.
 

@@ -86,7 +86,6 @@ Ces trois sources offrent logiquement des images assez différentes, qu’il s�
 - Quand on rapporte la surface artificialisée à la densité de population, la France apparaît plus artificialisée que les principaux États membres de l’Union européenne.
 
 <!-- p. 8 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 - L’artificialisation des sols est, sur une longue période, nettement plus rapide que la croissance de la population, et le ralentissement observé ces dernières années semble largement expliqué par le cycle de la construction.
 
@@ -125,7 +124,6 @@ Les écosystèmes naturels, agricoles et forestiers constituent des réservoirs 
 Cette définition est naturellement imparfaite, puisqu’elle revient à comptabiliser pareillement un parc urbain ou un parking goudronné. Mais les bases de données disponibles ne permettent pas de distinction plus fine, pouvant par exemple différencier l’artificialisation selon le degré d’imperméabilisation ou l’impact sur la biodiversité. Le développement de l’intelligence artificielle et de son utilisation pour l’interprétation de l’imagerie satellitaire pourrait améliorer à l’avenir cet état de fait.
 
 <!-- p. 12 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 <!-- tableau id=p012-t126 pages=12 -->
 - **Titre** : Tableau 1 – Typologie des impacts sur l’environnement de l’artificialisation des sols
@@ -147,7 +145,6 @@ Cette définition est naturellement imparfaite, puisqu’elle revient à comptab
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: Un objet mal caractérisé -->
 
 Trois principales sources de données sont disponibles pour mesurer l’artificialisation (voir encadré) :
 
@@ -170,7 +167,6 @@ Le programme de recherche CORINE (Coordination of Information on the Environment
 La base de données CORINE Land Cover repose sur l’interprétation d’images de télédétection dont l’analyse est croisée avec les cartographies et photographies aériennes existantes. Les données cartographiques de l’IGN (BD-Carto) sont notamment utilisées pour cela. Chaque image satellitaire est ainsi décomposée en unités dont la superficie minimale est de 25 ha et la largeur minimale de 100 m. Une telle résolution spatiale explique que les routes de moins de 100 m de largeur ne soient pas comptabilisées par cette méthode. Elle est définie selon des critères d’analyses harmonisés : elle correspond à une zone dont la couverture peut être considérée comme homogène (herbe, eau, forêt, etc.) ou dont la couverture est composée de zones élémentaires homogènes (tissu urbain, zone portuaire, etc.) ; elle se distingue visuellement des unités environnantes. Une nomenclature en 44 types de sols a ainsi été établie.
 
 <!-- p. 14 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 Teruti-Lucas
 
@@ -181,7 +177,6 @@ Teruti-Lucas est une enquête par sondage aréolaire1 à deux niveaux de tirage 
 [^1]: 1 Dans les méthodes d'échantillonnage, la méthode aréolaire consiste à quadriller un territoire ou une population sur lesquels doit porter l'enquête, puis à tirer au sort les aires ainsi délimitées qui seront enquêtées.
 
 <!-- p. 15 -->
-<!-- entete-page: Un objet mal caractérisé -->
 
 Une grille systématique, régulière et carrée de maille 3 km sur 3 km sert de base au tirage d’échantillon. Chaque intersection détermine un segment, soit une portion de territoire carrée de 1,5 km de côté (225 ha). L’objectif de l’enquête nationale annuelle est de visiter les points d’une partie des segments de l’échantillon, tirés au sort. Après retraitement statistique, les résultats observés sur les points d’un segment sont extrapolés pour estimer l’occupation des sols à l’échelle du territoire. Un point Teruti-Lucas représente ainsi approximativement 94 ha pour Paris, les Hauts-de-Seine, la Seine-Saint-Denis, le Val-de-Marne et le Territoire-de-Belfort ; 178 ha pour les autres départements métropolitains de 2006 à 2014 et 349 ha en 2005 ; 40 ha pour la Guadeloupe, la Martinique et la Réunion.
 
@@ -192,7 +187,6 @@ La Direction générale des finances publiques compile chaque année les donnée
 Les fichiers fonciers sont une base fiscale, fondée sur les déclarations des propriétaires. Les données restent donc majoritairement déclaratives et peuvent présenter des limites dans leur mise à jour. Les fichiers fonciers ne traitent que des données cadastrées, sans traiter le non cadastré (routes, espaces publics, etc.) qui représente 4 % de la surface du territoire national.
 
 <!-- p. 16 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 Ne s’appuyant pas sur les mêmes méthodes d’analyse, notamment en termes de résolution spatiale et de nomenclatures de terres comptabilisées, ces sources sont à l’origine de chiffrages variés des processus d’artificialisation, avec des rythmes compris entre 16 000 et 61 200 ha par an selon les sources et les périodes d’études (voir tableau 2 page suivante).
 
@@ -209,7 +203,6 @@ Les données des fichiers fonciers, enregistrées à l’échelle de la parcelle
 Dans la suite du rapport, pour la partie descriptive, nous aurons tout de même recours au cas par cas aux données issues des enquêtes CORINE Land Cover et Teruti-Lucas, qui peuvent fournir un niveau de détail ou une profondeur temporelle plus importants que les fichiers fonciers.
 
 <!-- p. 17 -->
-<!-- entete-page: Un objet mal caractérisé -->
 
 Tableau 2 – Principales sources de données d’évaluation
 
@@ -247,7 +240,6 @@ Quand on rapporte les surfaces artificialisées aux populations des principaux �
 [^1]: 1 L’édition 2018 est en cours de traitement statistique.
 
 <!-- p. 20 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 Figure 1 – Répartition des terres en France métropolitaine en 2012
 
@@ -273,7 +265,6 @@ Tableau 3 – Taux d’artificialisation moyens pondérés par la population
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: Une dynamique très hétérogène sur le territoire -->
 
 ### 2. Une artificialisation plus rapide que la croissance de la population
 
@@ -290,7 +281,6 @@ Note : il s’agit des surfaces à construire enregistrées sur les permis de co
 Source : France Stratégie, d’après les données Teruti-Lucas, Sitadel et des fichiers fonciers
 
 <!-- p. 22 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 Cette dynamique est à rapprocher du cycle de la construction : les permis de construire sont passés de 30,1 millions de m2 en 2002 à 48,2 millions en 2006, avant de retomber à 38,1 millions en 2008 puis 35,3 millions en moyenne sur 2011-2015 avant de remonter progressivement au-dessus de 36,3 millions en 2018 (base de données Sitadel, SDES-MTES). Le lien entre artificialisation et surfaces construites n’est toutefois pas direct, et ce pour deux raisons (voir encadré ci-dessous) :
 
@@ -313,7 +303,6 @@ Dans le cas d’une commune type comportant : en année n, trois parcelles cadas
 [^2]: 2 Vis-à-vis de l’artificialisation mesurée par les fichiers fonciers, un écart supplémentaire peut provenir du décalage entre le classement d’un terrain à bâtir et la délivrance du permis de construire.
 
 <!-- p. 23 -->
-<!-- entete-page: Une dynamique très hétérogène sur le territoire -->
 
 Le taux de construction en renouvellement urbain R correspond à la proportion de surface construite sur des parcelles déjà artificialisées :
 
@@ -332,7 +321,6 @@ Cette densité moyenne estimée par le Cerema à partir des données des fichier
 [^2]: 2 Cette densité est proche de celle calculée par le Cerema pour le foncier existant en 2011, qui était de 0,15. Voir Cerema (2014), Indicateurs de consommation d’espaces. Phase 2 : calcul d’indicateurs nationaux, mars.
 
 <!-- p. 24 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 ### 3. Une artificialisation inégalement répartie sur le territoire
 
@@ -347,7 +335,6 @@ La dynamique de croissance de l’artificialisation est très inégalement répa
 [^2]: 2 Agence européenne de l’environnement (2017), France Land cover 2012, Country Fact Sheet, septembre.
 
 <!-- p. 25 -->
-<!-- entete-page: Une dynamique très hétérogène sur le territoire -->
 
 Figure 32 – Variation entre 2006 et 2015 du taux de consommation d’ENAF
 
@@ -356,7 +343,6 @@ Note : une « consommation d’espace NAF de 0,6 % » correspond à une progress
 Source : d’après les fichiers fonciers de la DGFip (Cerema, 2017)
 
 <!-- p. 26 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 ### 4. Les infrastructures de transport et l’habitat individuel, premiers responsables
 
@@ -371,7 +357,6 @@ Cette artificialisation dite « de masse » est notamment observée en zone litt
 [^1]: 1 Albizatti C., Poulhes M. et Parraud J. S. (2017), op. cit.
 
 <!-- p. 27 -->
-<!-- entete-page: Une dynamique très hétérogène sur le territoire -->
 
 Tableau 4 – Répartition des surfaces artificialisées en 2014
 
@@ -413,7 +398,6 @@ Les pouvoirs publics mobilisent également un cadre fiscal particulièrement tou
 À ces instruments fiscaux s’ajoutent des politiques de soutien au logement (prêt à taux zéro, par exemple) visant à soutenir l’activité du secteur immobilier, l’accession à la propriété et le renouvellement urbain. Ces politiques jouent un rôle déterminant dans les dynamiques de construction – donc dans certains cas d’artificialisation –, en ciblant un type de logement, une zone particulière, un groupe de ménages spécifique. Ces instruments n’ont pas non plus été conçus pour l’enjeu de réduction de l’artificialisation des sols. Ainsi, à titre d’exemple, le dispositif Pinel concerne pareillement, sur l’ensemble de leur territoire, les communes en zones tendues, alors même que ces agglomérations ont en moyenne 70 % de leur territoire en zone non artificialisée (voir encadré).
 
 <!-- p. 30 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 Les effets des dispositifs de soutien à la construction
 
@@ -428,7 +412,6 @@ En moyenne, dans ces agglomérations en zone tendue, le taux d’artificialisati
 [^1]: 1 Ajaccio, Annecy, Arles, Bastia, Bayonne, Beauvais, Bordeaux, Draguignan, Fréjus, Genève/Annemasse, Grenoble, La Rochelle, La Teste-de-Buch/Arcachon, Lille, Lyon, Marseille/Aix-en-Provence, Meaux, Menton/Monaco, Montpellier, Nantes, Nice, Paris, Saint-Nazaire, Sète, Strasbourg, Thonon-les-Bains, Toulon et Toulouse.
 
 <!-- p. 31 -->
-<!-- entete-page: Une multitude d’acteurs concernés… en théorie -->
 
 ### 2. Les entreprises, incitées à s’installer en périphérie des pôles urbains
 
@@ -441,7 +424,6 @@ Le choix pour les aménageurs et promoteurs de construire en milieu périurbain 
 [^1]: 1 L’investissement dans le logement ancien grâce au dispositif Pinel est contraignant : le logement doit répondre à des critères de non-décence, être réhabilité et répondre une fois les travaux terminés à des critères et labels de performance énergétique (HPE rénovation 2009 et BBC rénovation 2009). Un expert indépendant doit par ailleurs constater l’état du logement avant et après travaux.
 
 <!-- p. 32 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 L’étalement urbain est soutenu par l’évolution des demandes et besoins des ménages. La périurbanisation ne doit plus être lue uniquement comme un choix « par défaut » pour des ménages ne pouvant accéder à la centralité urbaine pour des raisons économiques. C’est aussi un choix positif, reposant sur la recherche d’un habitat individuel plus récent et d’un contact accru avec la nature. La réduction tendancielle du coût des navettes domicile-travail ou domicile-école contribue à l’accélération de l’étalement urbain. La diffusion de la voiture individuelle contribue également au desserrement des villes. Ce desserrement peut accélérer le mitage des territoires, qui résulte de la multiplication des projets de petite taille, notamment d’habitations construites diffusément par les particuliers.
 
@@ -462,7 +444,6 @@ La sous-exploitation des logements privés ou tertiaires contribue à la demande
 [^1]: 1 Insee (2018), « 374 000 logements supplémentaires chaque année entre 2010 et 2015. La vacance résidentielle s’accentue », Insee Première, n° 1700, juin.
 
 <!-- p. 34 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 La vacance des locaux tertiaires est pour sa part liée à l’inadéquation entre l’offre et la demande. Elle s’explique également de manière structurelle, du fait de la rotation du parc immobilier et de l’influence du marché, notamment pour ce qui relève de la spéculation appliquée aux bureaux. Le prix de l’immobilier commercial connaît en effet une hausse constante en France, quel que soit le secteur concerné, depuis vingt ans.
 
@@ -481,7 +462,6 @@ L’artificialisation peut causer une perte irréversible de matière – par é
 La renaturation peut être définie comme l’ensemble des processus permettant de ramener un sol dénaturé, c’est-à-dire ayant subi des perturbations, à un état proche de son état naturel initial. C’est un processus qui peut être très long. Une renaturation complète corrige l’ensemble des dégradations subies. Elle implique de déterminer au préalable le degré d’imperméabilisation, le degré de perturbation et la position du sol artificialisé (dans la trame urbaine, écologique, dans le bassin hydrologique ou dans le paysage rural).
 
 <!-- p. 36 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 Renaturer un sol artificialisé nécessite, chronologiquement : une déconstruction ; une dépollution ; une désimperméabilisation ; la construction de technosols indispensables à la végétalisation ; enfin, une reconnexion fonctionnelle aux écosystèmes naturels environnants. Une renaturation partielle des milieux urbains peut permettre de réduire certains impacts négatifs de l’artificialisation, comme les îlots de chaleur. Les coûts des différentes étapes sont difficiles à évaluer, notamment parce qu’ils dépendent de l’importance de la transformation initiale des sols. Très peu de projets de renaturation ont été identifiés à ce jour. La quantification des gisements de terres renaturables et des coûts des différents processus de renaturation sont de ce fait délicats.
 
@@ -494,7 +474,6 @@ Le recensement des terrains renaturables est également un enjeu important. Aujo
 [^2]: 2 L’inventaire est disponible sur le site Géorisques.
 
 <!-- p. 37 -->
-<!-- entete-page: Un net ralentissement de l’artificialisation -->
 
 est possible à brève échéance
 
@@ -544,7 +523,6 @@ Tout d’abord, la surface construite commencée totale (SCtot)1 moyenne par com
 [^1]: 1 Mesurée par les surfaces ayant fait l’objet d’un permis de construire (logements, bureaux, locaux industriels, locaux agricoles, locaux d’hébergement hôtelier, locaux de service public, etc.).
 
 <!-- p. 40 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 - l’appartenance à une zone de montagne,
 
@@ -583,7 +561,6 @@ Nous utilisons ensuite cette modélisation pour projeter la surface totale de pl
 [^1]: 1 Brutel C. et Omalek L. (2002), « Projections démographiques pour la France, ses régions et ses départements à l’horizon 2030 », in Données sociales : La société française, Insee Références, édition 2002-2003, novembre.
 
 <!-- p. 41 -->
-<!-- entete-page: Un net ralentissement de l’artificialisation -->
 
 tendance observée sur la période 2007-2016 est prolongée. Enfin, les variables DGF (dotation globale de fonctionnement) par habitant et prix des terres sont maintenues constantes aux valeurs observées en 2015. Cette évaluation conduit à estimer la surface commencée à 56,3 millions de mètres carrés en 2030 et 63,9 millions de mètres carrés en 2050.
 
@@ -598,7 +575,6 @@ L’augmentation de la densité et du taux de renouvellement urbain pourraient n
 Ces différents éléments de modélisation ne permettent pas d’évaluer l’artificialisation des parcelles non cadastrées, notamment liée aux infrastructures de transport. Ce chiffrage constitue donc une sous-estimation de la consommation totale d’ENAF et devra être affiné.
 
 <!-- p. 42 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 <!-- tableau id=p042-t126 pages=42 -->
 - **Titre** : Tableau 2 – Synthèse des sorties de la modélisation
@@ -624,7 +600,6 @@ Aujourd’hui, la densité de construction pour le bâti existant varie en moyen
 [^2]: 2 Institut d’aménagement et d’urbanisme de la région Île-de-France (2005), « Appréhender la densité. 3) Formes urbaines et densité », Note rapide sur l’occupation du sol, n° 384, juin.
 
 <!-- p. 43 -->
-<!-- entete-page: Un net ralentissement de l’artificialisation -->
 
 la-Bretèche (Yvelines) à 0,75 pour des ensembles d’habitats collectifs à La Courneuve (Seine-Saint-Denis) jusqu’à 4 pour des immeubles haussmaniens du cœur de Paris.
 
@@ -637,7 +612,6 @@ Des hypothèses complémentaires ont été testées dans cet exercice de modéli
 [^1]: 1 Des exemples de logements collectifs correspondant à des taux de densité faibles, de l’ordre de 0,4, peuvent être observés dans certaines collectivités locales. Voir Roustan H. et al. (2009), ID de villes. Densité & Formes urbaines, étude, AGAM (Agence d’urbanisme de l’agglomération marseillaise), juillet.
 
 <!-- p. 44 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 Figure 4 – Typologie des formes urbaines en fonction du taux de densité observé
 
@@ -658,7 +632,6 @@ Nos propositions visent donc à mettre en œuvre les moyens les plus efficaces p
 Une comparaison avec les pays européens souligne la disparité des cadres de lutte contre l’artificialisation des terres. La Suisse a notamment engagé une politique ambitieuse reposant sur un encadrement réglementaire strict de la construction (voir encadré). En Allemagne, certains Länder comme le Baden-Württemberg et le Hesse modulent l’équivalent de la redevance assainissement en fonction de la surface imperméabilisée de la parcelle concernée, afin de distinguer les coûts liés à la collecte des eaux usées de ceux associés au ruissellement des eaux de pluie, lié à l’imperméabilisation des sols. Certaines communes allemandes mettent également en place des incitations à l’installation de revêtements perméables en diminuant le montant de cette redevance.
 
 <!-- p. 46 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 Lutte contre l’artificialisation : l’exemple suisse1
 
@@ -681,7 +654,6 @@ Les communes élaborent des plans d’affectation du sol, approuvés par les can
 [^1]: 1 Direction générale du Trésor (2016), Développement urbain et gestion économe des espaces agricoles, naturels et forestiers. Analyse comparative dans 8 pays, février.
 
 <!-- p. 47 -->
-<!-- entete-page: Principales conclusions -->
 
 minimale ou refuser certaines constructions en zone agricole s’ils ne les considèrent pas nécessaires.
 
@@ -698,7 +670,6 @@ Il est indispensable d’assurer un suivi précis de l’artificialisation au ni
 La mise en place d’un observatoire de l’artificialisation des sols en vue d’aller vers le zéro artificialisation, annoncée lors du Conseil de défense écologique du 23 mai 2019, peut contribuer à ces objectifs. Cet observatoire pourra analyser dans quelle mesure le cadastre peut être utilisé pour fonder une politique de lutte contre l’artificialisation. Il pourra également identifier les moyens d’estimer à terme l’artificialisation liée au foncier non cadastré.
 
 <!-- p. 48 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 ##### CHEF DE FILE PRESSENTI Observatoire de l’artificialisation des sols
 
@@ -721,7 +692,6 @@ CALENDRIER PRÉVISIONNEL
 - Premier recensement des terres renaturables par catégorie : été 2020 et agenda d’actions publiques
 
 <!-- p. 49 -->
-<!-- entete-page: Principales conclusions -->
 
 ### 3. Pour favoriser la densification, la rénovation et le recyclage urbains, des outils réglementaires ou fiscaux sont possibles
 
@@ -750,7 +720,6 @@ La mise en cohérence des instruments de planification implique de disposer d’
 - à l’échelle départementale, fusion des missions et compétences de la Commission départementale d’aménagement commercial et de la Commission départementale de préservation des espaces naturels, agricoles et forestiers afin de créer un conseil départemental de lutte contre l’artificialisation des terres, ouvert à l’ensemble des parties prenantes concernées et chargé de la délivrance a priori des autorisations d’artificialisation des ENAF ;
 
 <!-- p. 50 -->
-<!-- entete-page: Objectif « zéro artificialisation nette » -->
 
 - à l’échelle nationale, mise en place d’un conseil national de lutte contre l’artificialisation des terres, chargé du suivi transversal de l’ensemble des mesures mises en place, auquel serait rattaché l’observatoire de l’artificialisation des sols.
 
@@ -767,7 +736,6 @@ Afin d’atteindre le ZAN, il pourrait être pertinent de conditionner l’artif
 [^1]: 1 Dispositif réglementaire prévu par la loi n° 76-629 du 10 juillet 1976 relative à la protection de la nature, complétée par la loi n° 2010-788 du 12 juillet 2010 portant engagement national pour l'environnement et l’ordonnance n° 2016-1060 du 3 août 2016. 2 Ministère de l’Environnement, de l’Énergie et de la Mer (2017), « La séquence “éviter, réduire et compenser”, un dispositif consolidé », coll. Théma, mars.
 
 <!-- p. 51 -->
-<!-- entete-page: Principales conclusions -->
 
 dispositif présenterait l’avantage de décentraliser les connaissances des coûts de renaturation. Sa mise en place rencontre deux obstacles. En l’état, le coût de la renaturation est a priori trop élevé pour que l’offre puisse rencontrer la demande sur ce marché. Contrairement par exemple aux émissions de CO2, l’artificialisation n’est pas un processus binaire, et il ne serait pas forcément judicieux de mettre le même prix pour tout type d’artificialisation (parking ou parc), et pour n’importe quel territoire ;
 

@@ -61,7 +61,6 @@ Assemblée nationale (17ème législ.) : 1906, 1990, 1996, 2006, 2043, 2047, 204
 Sénat : 138 et 139 à 145 (2025-2026)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -81,7 +80,6 @@ Sénat : 138 et 139 à 145 (2025-2026)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - DEUXIÈME PARTIE LES PRINCIPALES OBSERVATIONS DES RAPPORTEURS SPÉCIAUX I. VERS UN DÉSENGAGEMENT DE L’ETAT DES POLITIQUES SOCIALES PORTÉES PAR LES COLLECTIVITÉS ? — p. 29
@@ -108,7 +106,6 @@ Sénat : 138 et 139 à 145 (2025-2026)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
   - EXAMEN DE L’ARTICLE RATTACHÉ — p. 51
@@ -120,7 +117,6 @@ Sénat : 138 et 139 à 145 (2025-2026)
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # L’ESSENTIEL
 
@@ -137,7 +133,6 @@ Le niveau des crédits de la mission diminuerait de près d’un milliard d’eu
 Cette diminution des dépenses s’explique par une forte baisse des dépenses de prime d’activité (- 8,8 %), principalement du fait de mesures paramétriques prises en 2025 et à venir en 2026, ce qui compense largement le dynamisme plus maîtrisé de l’AAH (+ 1,7 %). Le principe de « l’année blanche », prévu par l’article 44 du projet de loi de financement de la sécurité sociale (PLFSS) pour 2026, induit également une stabilisation des dépenses par une neutralisation de « l’effet prix ».
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Évolution des crédits de la mission entre 2018 et 2026 (CP)
 
@@ -150,7 +145,6 @@ Les crédits de la mission se caractérisent par une dynamique importante sur la
 À rebours de cette tendance, les dépenses de la mission s’établiraient largement en-deçà du plafond de 32,8 milliards d’euros prévu par l’article 13 de la loi de programmation des finances publiques.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Trajectoire prévue pour la mission par la loi de programmation
 
@@ -167,7 +161,6 @@ A. L’ARTICLE 79 DU PLF ABOUTIRAIT À PRIVER LES TRAVAILLEURS HANDICAPÉS DE 17
 Pour 108 000 allocataires de l’AAH et bénéficiaires de la prime d’activité, le montant de la première allocation est pris en compte comme un revenu professionnel pour le calcul de la seconde, une dérogation favorable aux travailleurs handicapés. L’article 79 du PLF pour 2026 prévoit néanmoins de supprimer cette modalité de calcul dérogatoire, ce qui aurait pour effet de priver de la prime d’activité 87 % des travailleurs handicapés, dont 95 % des travailleurs en ESAT, qui bénéficient aujourd’hui des deux prestations. Le montant moyen de pertes monétaires pour les personnes concernées serait de 170 euros par mois. Cette mesure engendrerait 90 millions d’euros de moindres dépenses en 2026 et 225 millions d’euros en année pleine.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Impact de l’article 79 sur les travailleurs handicapés
 
@@ -194,7 +187,6 @@ B. UN RELATIF MAINTIEN DES CRÉDITS DÉDIÉS À L’AIDE ALIMENTAIRE DANS UN CON
 L’augmentation de l’insécurité alimentaire continue d’être documentée. D’une part, les associations remarquent un accroissement des besoins en matière d’aide alimentaire : la Fédération française des banques alimentaires (FFBA) a ainsi constaté une forte hausse du nombre de demandeurs depuis 2023, passé de 1,8 à 2,4 millions de personnes. Ensuite, le public concerné change, les actifs précaires et les jeunes étant plus nombreux qu’avant la crise inflationniste. Enfin, la précarité alimentaire qualitative augmente : le taux de personnes déclarant des restrictions sur leur budget alimentaire est passé de 33 % en 2020 à 49 % en 2025.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 Évolution du sentiment de restriction sur le budget alimentaire
 
@@ -211,7 +203,6 @@ C. UNE HAUSSE DES MOYENS DÉDIÉS AUX DROITS DES FEMMES INTÉGRALEMENT CAPTÉE P
 Les crédits du programme 137 « Égalité entre les femmes et les hommes » s’élèvent à 95,6 millions d’euros en AE et en CP, soit une augmentation de 1,7 % en AE et en CP par rapport à la LFI pour 2025.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Évolution des crédits du programme 137 « Égalité entre les femmes et les hommes » entre 2017 et 2026
 
@@ -226,7 +217,6 @@ Les rapporteurs déplorent la faible augmentation des crédits dédiés aux disp
 Réunie le 28 octobre 2025, sous la présidence de M. Claude Raynal, président, la commission des finances a décidé de proposer au Sénat l’adoption, sans modification, des crédits de la mission. Elle a également décidé de proposer la suppression de l’article 79.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 Réunie le 26 novembre 2025, sous la présidence de M. Claude Raynal, président, la commission confirme définitivement ses votes émis sur toutes les missions, tous les budgets annexes, tous les comptes spéciaux et les articles rattachés aux missions, ainsi que  les amendements qu’elle a adoptés, à l’exception des votes émis pour les missions « Action extérieure de l’État », « Aide publique au développement », « Cohésion des territoires », « Culture », « Immigration, asile et intégration », « Investir pour la France de 2030 », « Monde combattant, mémoire et liens avec la Nation », « Sport, jeunesse et vie associative » ainsi que les comptes spéciaux et les articles qui s’y rattachent.
 
@@ -237,7 +227,6 @@ L’article 49 de la loi organique relative aux lois de finances (LOLF) fixe au 
 À la date d’examen en commission de la mission, le 28 octobre 2025, les rapporteurs spéciaux ont obtenu 49 % des réponses.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 # PREMIÈRE PARTIE LES GRANDS ENJEUX BUDGÉTAIRES DE LA MISSION « SOLIDARITÉ, INSERTION
 
@@ -266,7 +255,6 @@ Pour 2026, la mission se décompose en trois programmes :
 - enfin, le programme 137 « Égalité entre les femmes et les hommes » vise notamment à financer des actions d’accès au droit, de lutte contre les violences faites aux femmes et destinées à favoriser l’émancipation économique des femmes. Les crédits demandés pour 2026 s’élèvent
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 ## à 95,6 millions d’euros en AE et en CP, soit une légère hausse de 1,73 % en AE et en CP.
 
@@ -295,7 +283,6 @@ Les crédits de la mission « Solidarité, insertion et égalité des chances »
 La hausse à 90 euros du bonus individuel de la prime d’activité avait ainsi constitué en 2019 l’un des principaux vecteurs utilisés par le Gouvernement pour répondre à l’urgence sociale exprimée par le mouvement des « gilets jaunes ». Cette mesure représente un coût annuel pérenne d’environ 4,4 milliards d’euros.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 L’exercice 2020 avait ensuite été marqué par le financement d’une série de mesures d’urgence en réponse à la crise sanitaire, avec l’ouverture de 2,7 milliards d’euros en lois de finances rectificatives, au premier rang desquelles les aides exceptionnelles de solidarité (AES) en faveur des ménages modestes (1,9 milliard d’euros), ainsi qu’un plan d’urgence en faveur de l’aide alimentaire (94 millions d’euros), de l’aide sociale à l’enfance (50 millions d’euros) et de lutte contre les violences conjugales dans le contexte des confinements (4 millions d’euros).
 
@@ -310,7 +297,6 @@ Ainsi, l’année 2026 constituerait la première année depuis 2017 où les cr�
 [^1]: 1 Article 13 de la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021. 2 Conformément à l’article 13 de la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021 et au décret n° 2021-1623 du 11 décembre 2021. 3 Bénéficiaires d’une aide personnelle au logement (APL), de l’allocation de solidarité spécifique (ASS), de la prime forfaitaire pour reprise d’activité, de l’allocation équivalent retraite (AER), du revenu de solidarité active (RSA), du revenu de solidarité (RSO), de l’allocation aux adultes handicapés (AAH), de l’allocation de solidarité aux personnes âgées (ASPA) et des anciennes allocations du minimum vieillesse, de l’aide à la vie familiale et sociale des anciens migrants dans leur pays d’origine (AVFS), de l’aide financière à l’insertion sociale et professionnelle (AFIS) et de l’allocation simple pour personnes âgées.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 Évolution des crédits de la mission à périmètre courant et constant
 
@@ -329,7 +315,6 @@ Le budget demandé pour la mission « Solidarité, insertion et égalité des ch
 Les crédits de la mission s’établissent ainsi sensiblement en dessous du plafond des crédits alloués à cette mission pour 2026 par l’article 13 de la loi de programmation des finances publiques pour les années 2023-2027, fixé à 32,8 milliards d’euros à périmètre constant.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 Trajectoire prévue pour la mission par la loi de programmation
 
@@ -344,7 +329,6 @@ Alors qu’en 2025, les crédits de la mission « Solidarité, insertion et éga
 Ce constat n’est plus valable en 2026 : on constate au contraire une étroite maîtrise de la progression de l’ensemble des dépenses qui, en parallèle de la diminution sensible (environ – 1 milliard d’euros) des dépenses de prime d’activité, permet d’amorcer une baisse des crédits de la mission entre 2025 et 2026.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 <!-- tableau id=p020-t137 pages=20 -->
 - **Titre** : Évolution des crédits consacrés aux principaux dispositifs portés par la mission
@@ -379,7 +363,6 @@ Ce constat n’est plus valable en 2026 : on constate au contraire une étroite 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 ## II. LES CRÉDITS DE LA PRIME D’ACTIVITÉ ET DE L’ALLOCATION
 
@@ -404,7 +387,6 @@ La prime d’activité, créée par la loi n° 2015-994 du 17 août 2015 relativ
 La prime d’activité est ouverte aux jeunes actifs dès 18 ans, ainsi qu’aux étudiants et aux apprentis ayant perçu, au cours des trois derniers mois, un salaire mensuel supérieur à 78 % du SMIC. Elle a également été ouverte à compter du 1er juillet 20161 aux bénéficiaires de l’allocation aux adultes handicapés (AAH) qui travaillent en établissements et services d’aide par le travail (ESAT) ou en milieu ordinaire, le montant de l’AAH étant comptabilisé comme un revenu professionnel pour le calcul de la prime d’activité.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Les dépenses liées à la prime d’activité ont fortement augmenté à compter de 2019, le dispositif ayant constitué l’un des principaux vecteurs utilisés par le Gouvernement pour répondre à l’urgence sociale exprimée par le mouvement des « gilets jaunes ». Les dépenses de prime d’activité ont ainsi connu une forte augmentation ces dernières années, notamment en raison des revalorisations de son montant forfaitaire.
 
@@ -423,7 +405,6 @@ En 2025 néanmoins, une première mesure paramétrique a été prise par décret
 [^1]: 1 À compter rétroactivement du 1er janvier 2016. 2 Décret n° 2025-292 du 29 mars 2025 relatif au calcul de la prime d’activité.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 « pente », c’est-à-dire de la dégressivité de la prime en fonction des revenus, de 61 % (qui était son niveau jusqu’en 2024) à 59,85 %, ce qui pourrait « rapporter » jusqu’à 500 millions d’euros en année pleine selon l’administration.
 
@@ -446,7 +427,6 @@ En PLF pour 2026, 9,3 milliards d’euros en AE et CP sont prévus au titre de c
 Source : commission des finances du Sénat, d’après les documents budgétaires
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Cette diminution des crédits budgétés au titre de la prime d’activité résulte, selon l’administration, des mesures et hypothèses suivantes :
 
@@ -469,7 +449,6 @@ Afin de bénéficier de cette allocation, la personne handicapée doit être att
 [^1]: 1 Prévue par l’article L. 161-25 du CSS. 2 Ou plus de 16 ans pour un jeune qui n’est plus considéré à la charge des parents pour le bénéfice des prestations familiales. 3 Les modalités de cumul de l’allocation avec des revenus d’activité sont précisées par le décret n° 2010-1403 du 12 novembre 2010, et visent à encourager l’accès durable à l’emploi : pendant six mois au maximum à compter de la reprise d’un emploi, puis partiel sans limite dans le temps. 4 Ce plafond est multiplié par 1,81 pour un couple et majoré de 50 % par enfant à charge.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 Ces conditions sont appréciées par les commissions départementales des droits et de l’autonomie des personnes handicapées (CDAPH) après instruction par les maisons départementales des personnes handicapées (MDPH).
 
@@ -492,7 +471,6 @@ Source : commission des finances du Sénat, d’après les réponses au question
 [^1]: 1 Elle est durable dès lors qu’elle est d’une durée prévisible d’au moins un an à partir du dépôt de la demande.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 ## 2. Malgré un coût de la déconjugalisation plus faible qu’attendu, une augmentation des crédits tirée par l’effectif des bénéficiaires
 
@@ -521,7 +499,6 @@ Le coût de la mesure, initialement estimée par la CNAF à 83,3 millions d’eu
 [^1]: 1 MM. Arnaud Bazin et Éric Bocquet, Annexe n° 30 « Solidarité, insertion et égalité des chances » au Rapport général n° 163 (2021-2022) – 18 novembre 2021.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 b) Plusieurs mesures sont proposées par le Gouvernement pour maîtriser la
 
@@ -552,7 +529,6 @@ Cette mesure n’est pas illogique dès lors que la forte progression des béné
 [^1]: 1 Prévue par l’article L. 161-25 du CSS.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Si chacun est libre de considérer ou non ces « mesures de juste droit » comme vertueuses, les rapporteurs spéciaux rappellent que la progression du nombre de bénéficiaires de l’AAH est la résultante d’une meilleure compréhension et d’un meilleur repérage du handicap. Il s’agit donc, en dernière analyse, d’un progrès.
 
@@ -561,7 +537,6 @@ De même, les rapporteurs spéciaux relèvent que ces « mesures de juste droit 
 Les rapporteurs spéciaux prennent acte de cette orientation du Gouvernement.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 # DEUXIÈME PARTIE LES PRINCIPALES OBSERVATIONS
 
@@ -590,7 +565,6 @@ Quatre orientations ont été affirmées dès le lancement de la concertation en
 Source : réponses de la DGCS, entendue par les rapporteurs spéciaux
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Sur le programme 304, le Pacte des solidarités représentait 258,9 millions d’euros en 2026, contre 253,9 millions d’euros en 2025, soit une hausse de 2 %. Cette augmentation ne permet pas de financer la progression des crédits dédiés à la contractualisation avec les collectivités territoriales (105 millions d’euros en 2026) ; elle est plutôt, au contraire, dédiée au volet national (154 millions d’euros en 2026, contre 148 millions d’euros en 2025).
 
@@ -609,7 +583,6 @@ En 2024, les dépenses de frais d’hébergement en établissements médico-soci
 [^1]: 1 Cour des comptes, Les finances publiques locales 2025, Fascicule n° 1, juin 2025.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Les dépenses d’hébergement versées au titre de l’aide sociale à l’enfance (ASE), représentent 6,2 milliards d’euros en 2024, soit 41,6 % des frais d’hébergement en établissements médico-sociaux1. Leur forte progression (+ 500 millions d’euros, soit + 9,5 %) résulte du nombre croissant d’enfants confiés pour placement à l’ASE, soit plus de 220 000 en 2023 (+ 18,3 % depuis 2018)2.
 
@@ -632,7 +605,6 @@ Elle résulte enfin de la refonte du cadre réglementaire régissant l’accueil
 [^3]: 3 Ibid. 4 Loi n° 2023-1196 du 18 décembre 2023 pour le plein emploi.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 <!-- tableau id=p032-t207 pages=32 -->
 - **Titre** : Évolution des dépenses de l’action n° 17 entre la LFI 2025 et le PLF 2026
@@ -662,7 +634,6 @@ Selon la directeur général de la cohésion sociale, cette baisse des crédits 
 Cette baisse des financement doit également être appréhendée, selon l’administration, non par rapport à la budgétisation initiale mais par rapport à l’exécution attendue pour 2025, qui s’établit à 60 millions d’euros. La baisse prévue pour 2026 serait ainsi de « seulement » 27 %.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 ## II. MALGRÉ LA BAISSE DES CRÉDITS, LES MOYENS DÉDIÉS À L’AIDE
 
@@ -691,7 +662,6 @@ Ainsi, l’association nationale des épiceries solidaires (ANDES) a indiqué qu
 Les Restos du Cœur ont également constaté, sur l’exercice 2023-2024, un nombre de 1,3 million de personnes accueillies et 163 millions de repas servis (contre 171 millions l’année dernière et « seulement » 142 millions il y deux ans) dans leurs réseau, ce qui les a contraint à modifier leurs critères d’éligibilité afin de maîtriser leur file active. Le constat est le même chez les Banques alimentaires, leur fédération (FFBA) indiquant une forte hausse du recours à l’aide alimentaire depuis 2023, pour près de 2,4 millions de personnes en 2024 contre 1,8 million de personnes en 2018.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Concernant le profil des bénéficiaires, il a fortement évolué depuis 2022 avec, de façon inquiétante, une hausse de la part des actifs, y compris de salariés en contrat à durée indéterminée (CDI). La FFBA note même que certaines catégories de bénéficiaires sont particulièrement impactées, comme les jeunes de 15 à 25 ans (qui représentent 22 % des personnes accueillies, contre 19 % en 2018) et les très jeunes enfants (157 581 enfants de 0 à 3 ans, soit 15 % d’augmentation depuis 2022.
 
@@ -706,7 +676,6 @@ Source : commission des finances du Sénat, d’après le rapport du CRÉDOC 202
 Cette question, qui rejoint de nombreux enjeux de santé publique (71 % des bénéficiaires de l’aide alimentaire déclarent au moins un problème de santé lié à l’alimentation : surpoids, obésité, problèmes cardiovasculaires, diabète) est désormais de plus en plus traitée par les associations.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 B. L’AIDE ALIMENTAIRE : DES CRÉDITS PRÉSERVÉS DES COUPES
 
@@ -743,7 +712,6 @@ La baisse des refus d’apurement, qui traduit celle des montants des remboursem
 [^1]: 1 Ces dépenses visent à permettre à FranceAgriMer de rembourser ses emprunts non couvert par les fonds européens, faute de certification.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 ## 2. Une légère augmentation en budgétisation initiale qui masque une diminution faute d’enveloppe exceptionnelle ouverte en fin d’année
 
@@ -770,7 +738,6 @@ La comparaison avec les crédits budgétés dans les lois de finances initiales 
 [^1]: 1 Cour des comptes, L’aide alimentaire financée par l’Etat et les fonds européens, juillet 2025. 2 Communiqué inter-associatif, « Le programme Mieux manger pour tous, une approche globale vertueuse pour l’accès à l’alimentation », 8 octobre 2025. 3 Loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 En loi de finances de fin de gestion pour 2023, ce sont ainsi 40 millions d’euros – dont la moitié à l’initiative du Sénat – qui ont abondé les crédits à destination de l’aide alimentaire.
 
@@ -791,7 +758,6 @@ Programmation 2022-2027 du FSE + pour l’aide alimentaire
 Source : commission des finances du Sénat
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 En termes réels, la dotation annuelle diminuerait donc de 10 % à l’horizon 2027 d’après les hypothèses d’inflation figurant au rapport économique, social et financier (RESF) annexé au présent projet de loi de finances, réduisant donc d’autant les quantités de denrées pouvant être achetées. Les associations entendues par les rapporteurs spéciaux ont ainsi indiqué que la diminution en termes réels des fonds européens était l’une des causes de leurs difficultés.
 
@@ -804,7 +770,6 @@ En 2026, les dépenses liées à cette prise en charge des dépenses inéligible
 [^1]: 1 « Aide alimentaire : un dispositif vital, un financement menacé ? Un modèle associatif fondé sur le bénévolat à préserver », rapport d’information d’Arnaud Bazin et Éric Bocquet, fait au nom de la commission des finances du Sénat octobre 2018.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 ## III. LES ÉTABLISSEMENTS MÉDICO-SOCIAUX FINANCÉS PAR LA
 
@@ -827,7 +792,6 @@ Il semble en effet que les montants versés en 2025 ne couvrent que les surcoût
 S’agissant des structures médico-sociales financées par les départements, la situation semble encore plus complexe. À l’automne 2024, l’Assemblée des départements de France (ADF) a ainsi appelé ses membres, quitte à se mettre en délicatesse avec la législation, à ne pas mettre en œuvre
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 ## l’extension de la prime « Ségur » tant que l’État ne leur en compensait pas les conséquences financières1.
 
@@ -852,7 +816,6 @@ Depuis 2021, le Gouvernement a mis en œuvre un plan de transformation des ESAT,
 [^1]: 1 ADF, Communiqué de presse : « L’ADF appelle ses membres à ne pas mettre en œuvre l’extension de la prime « Ségur » tant que l’État ne leur en compense pas les conséquences », 13 septembre 2024.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 - s’agissant du rapprochement entre le milieu protégé – l’ESAT – et le milieu ordinaire, la mesure phare du « plan ESAT » consiste en la mise en œuvre d’un parcours renforcé en emploi, visant à favoriser les « sorties » d’ESAT tout en sécurisant de potentiels « retours ». À ce titre, le travailleurs en ESAT peuvent depuis 2023 travailler à mi-temps en milieu ordinaire, et ce sans perdre le bénéfice de l’AAH.
 
@@ -869,7 +832,6 @@ En outre, cette compensation devait être financée au sein de l’aide au poste
 [^1]: 1 Loi n° 2023-1196 du 18 décembre 2023 pour le plein emploi. 2 IGF-Igas, Convergence des droits des travailleurs handicapés en établissement et services d’aide par le travail (ESAT) vers un statut de quasi-salarié, février 2024. 3 Amendements identiques II-102, II-1734, II-1964, II-2167 et II-2170.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 En outre, les associations de défense des droits des personnes handicapées ont indiqué que les ESAT auraient bientôt à assurer une nouvelle charge spécifique, puisque l’article 14 de la loi pour le plein emploi précitée rend obligatoire pour les ESAT la participation à hauteur de 50 % au financement des frais de transport en commun correspondant aux déplacements de leurs travailleurs entre leur domicile et leur lieu de travail.
 
@@ -878,7 +840,6 @@ Ceci est rendu, bien évidemment, plus dommageable encore par le situation défi
 En conclusion, les rapporteurs spéciaux notent, non sans regret, que leurs observations passées quant aux « dangers » du rapprochement entre le statut de travailleurs en ESAT et le statut de salarié restent d’actualité.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 ## IV. UNE HAUSSE DES MOYENS DÉDIÉS À LA LUTTE CONTRE LES
 
@@ -899,7 +860,6 @@ Les rapporteurs spéciaux relèvent une légère augmentation des moyens en 2026
 Source : commission des finances du Sénat, d’après les documents budgétaires
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Les crédits du programme 137 sont toujours majoritairement composés de subventions à divers organismes ou associations pour le développement de l’accès aux droit ou la lutte contre les violences, et, marginalement, de dépenses de communication ou favorisant la culture de l’égalité. Toutefois, les crédits destinés à financer les organismes et associations sont stables, la hausse des crédits entre 2024 et 2025 étant exclusivement due à la montée en charge de l’aide universelle d’urgence.
 
@@ -922,7 +882,6 @@ L’aide universelle d’urgence est versée depuis le 28 novembre 20231 aux vic
 [^1]: 1 Loi n° 2023-140 du 28 février 2023 créant une aide universelle d’urgence pour les victimes de violences conjugales.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 Pour bénéficier de l’AUU, la personne doit attester de la situation de violences conjugales par un document de moins de 12 mois pouvant être un dépôt de plainte, une ordonnance de protection ou un signalement adressé au procureur de la République. L’aide est alors versée par la caisse d’allocations familiales de rattachement (CAF ou CMSA), dans un délai de trois à cinq jours ouvrés (selon que la personne est affiliée ou non) à compter de la réception de la demande.
 
@@ -943,7 +902,6 @@ Afin de maîtriser la croissance des dépenses du programme 137, l’administrat
 [^1]: 1 Voir notamment le décret n° 2023-1088 du 24 novembre 2023 relatif à l’aide universelle d’urgence pour les personnes victimes de violences conjugales, qui en a fixé le barème. 2 Sur la base du nombre de dépôts de plainte pour violences conjugales, des ordonnances de protection, des signalements au parquet pour violences conjugales.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 Ensuite, le choix a été fait de préserver au maximum les structures associatives sur lesquelles reposent la prévention des violences faites aux femmes et la prise en charge des victimes. Ainsi, les minorations de crédits porteraient sur les actions en faveur de l’égalité professionnelle ou sur les actions en faveur de la culture de l’égalité, ces dispositifs étant jugés moins structurants.
 
@@ -968,7 +926,6 @@ Les rapporteurs spéciaux en ont conclu que, compte-tenu du coût des BAR, de no
 [^1]: 1 Rapport d’information n° 814 (2024-2025), fait par MM. Pierre Barros et Arnaud Bazin au nom de la commission des finances du Sénat, sur l’évolution du financement de la lutte contre les violences faites aux femmes.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 b) L’amélioration de la prise en charge par les CPCA doit passer par une
 
@@ -995,7 +952,6 @@ Note : centre d’information sur les droits des femmes et des familles (CIDFF),
 Source : commission des finances du Sénat d’après les documents budgétaires
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 (1) Les centres d’information sur les droits des femmes et des familles
 
@@ -1022,7 +978,6 @@ jour (AJ) : une refonte prévue pour 2026
 Les LEAO et accueils de jour sont des dispositifs spécialisés dans l’accueil et l’accompagnement des femmes victimes de violences. Ils constituent bien souvent un dispositif de première prise en charge dans le parcours de sortie d’une situation de violences conjugales et dispensent un accompagnement : permanences juridiques, bureaux d’aide aux victimes, etc. Ils interviennent aussi en complémentarité des hébergements pour les femmes victimes de violences.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Il est donc indispensable que ces ressources soient facilement et rapidement identifiables, tant pour les victimes elles-mêmes que pour les professionnels ou partenaires concernés afin de bien orienter les victimes.
 
@@ -1045,7 +1000,6 @@ b) La mise à l’abri et l’hébergement constituent un axe majeur de progrès
 Si la création d’un parc d’hébergement dédié aux femmes victimes de violences est une réalité et s’il s’agit d’un indéniable progrès pour la mise à l’abri et la prise en charge des victimes, les rapporteurs spéciaux ont souligné que la progression du nombre de places dans le parc spécialisé semble avoir été partiellement obtenue par la conversion de places de droit commun préexistantes.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Évolution du nombre de places d’hébergement dans l’ensemble du parc et dans
 
@@ -1060,7 +1014,6 @@ C’est pourquoi les rapporteurs spéciaux considèrent que le développement de
 Dans cette optique, le développement et la généralisation du « pack nouveau départ », expérimenté dans cinq départements pilotes, dont celui du Val d’Oise où les remontées de terrain sont particulièrement positives, devrait constituer une priorité.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 # EXAMEN DE L’ARTICLE RATTACHÉ
 
@@ -1087,7 +1040,6 @@ Le montant de l’AAH est comptabilisé comme un revenu professionnel pour le ca
 [^1]: 1 À compter rétroactivement du 1er janvier 2016.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 En 2024, 108 000 personnes ont ainsi cumulé l’AAH et la prime d’activité. Parmi ces allocataires, 67 % travaillent au sein d’un établissement ou service d’aide par le travail (ESAT), et 33 % travaillent en milieu ordinaire.
 
@@ -1118,7 +1070,6 @@ Dans l’évaluation préalable du présent article, le Gouvernement souligne de
 Le Gouvernement indique d’abord que la prime d’activité visait initialement les travailleurs non-handicapés, éligibles si leurs ressources sont trop faibles au revenu de solidarité active (RSA) et non à l’AAH. Le montant du RSA étant purement différentiel (il diminue à due concurrence de l’augmentation des revenus du bénéficiaire), cette prestation aurait risqué de constituer une trappe à inactivité et à pauvreté en l’absence de la prime d’activité (qui augmente avec les revenus, bien que plus faiblement). Cette justification n’existerait pas s’agissant de l’AAH, qui intègre elle-même cette dimension d’intéressement au travail par le biais d’abattements spécifiques, si bien que le cumul AAH-prime d’activité fait, selon le Gouvernement, « conceptuellement double emploi ».
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Le Gouvernement ajoute que, dans le système actuel, le cumul entre AAH et prime d’activité peut souffrir d’effets de bord, dans la mesure où il ne permet pas de garantir que les ressources globales du foyer augmentent bien à mesure que progresse la rémunération.
 
@@ -1137,7 +1088,6 @@ La mesure proposée, en retirant le montant de l’AAH des revenus professionnel
 Outre des arguments techniques déjà évoqués supra, le Gouvernement justifie cette mesure par son impact budgétaire positif : les moindres dépenses attendues de sa mise en œuvre s’établissent ainsi à 90 millions d’euros en 2026, soit 225 millions d’euros en année pleine.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 Toutefois, les rapporteurs spéciaux estiment que le montant des économies attendues ne justifie pas d’appauvrir des personnes parmi les plus vulnérables de notre société.
 
@@ -1162,7 +1112,6 @@ Source : commission des finances du Sénat, après les auditions conduites par l
 Ces montants représentent une part importante du revenu global des personnes en situation de handicap concernés, dont les ressources sont déjà modestes.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 B. UNE MESURE INJUSTE MAIS ÉGALEMENT INCOHÉRENTE AVEC LES OBJECTIFS DÉFENDUS PAR AILLEURS PAR LES POUVOIRS PUBLICS
 
@@ -1183,7 +1132,6 @@ Les rapporteurs spéciaux invitent ainsi la commission à adopter leur amendemen
 ## Proposition de la commission : la commission des finances propose de supprimer cet article.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 # EXAMEN PAR L’ASSEMBLÉE NATIONALE
 
@@ -1192,7 +1140,6 @@ En première lecture, l’Assemblée nationale n’ayant pas adopté la premièr
 En conséquence, sont considérés comme rejetés les crédits de la mission « Solidarité, insertion et égalité des chances ».
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -1211,7 +1158,6 @@ Ainsi, alors que la mission avait été fortement sollicitée pour répondre aux
 Je souhaiterais, avant de passer la parole à mon collègue Pierre Barros, mentionner l’article 79 du PLF 2026, rattaché à la mission « Solidarité, insertion et égalité des chances ». En effet, il vise à mettre fin à une modalité dérogatoire de calcul de la prime d’activité, destinée à avantager les travailleurs handicapés. L’adoption de cet article entraînerait ainsi la perte de la prime d’activité pour 87 % des travailleurs handicapés et pour 95 % des travailleurs en établissement et service d’accompagnement par le travail
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 (Ésat), ce qui représente une perte moyenne d’environ 170 euros par mois pour les personnes concernées.
 
@@ -1232,7 +1178,6 @@ Enfin, les crédits destinés à financer la politique d’égalité entre les f
 Comme l’année précédente, l’augmentation des crédits est entièrement absorbée par la mise en œuvre de l’aide exceptionnelle d’urgence pour les victimes de violences conjugales, qui est versée en une fois, dans un délai de trois à cinq jours, aux femmes qui quittent leur foyer pour fuir leur conjoint violent. Les crédits consacrés à cette aide, qui étaient de 20,4 millions d’euros dans la LFI de 2025 et de 13 millions d’euros dans la LFI de 2024, seraient de 26,4 millions d’euros en 2026, en augmentation de 29,4 %.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 Les autres dispositifs de soutien et de prise en charge des victimes de violences conjugales demeurent globalement financés à leur niveau de 2025. Nous le déplorons, même s’il convient de préciser que le Gouvernement a choisi de préserver au maximum ces dispositifs des coupes budgétaires.
 
@@ -1247,7 +1192,6 @@ Je voudrais vous interroger sur les crédits de l’aide alimentaire. Il y a que
 Mme Christine Lavarde. – Je voudrais également vous interroger sur l’aide alimentaire. Les députés ont adopté hier soir, sur l’initiative du groupe socialiste, un amendement visant à augmenter le crédit d’impôt dont bénéficient les entreprises de la grande distribution lorsqu’elles donnent leurs invendus à des associations. Je m’étonne toutefois que, dans notre pays, de la nourriture encore consommable puisse être encore détruite. Les associations d’aide alimentaire rencontrent-elles des difficultés – de nature logistique par exemple – pour récupérer les invendus ? Le crédit d’impôt n’aura en tout cas que peu d’effets, car ces produits n’ont plus de valeur marchande.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 M. Jean-François Husson, rapporteur général. – Je suis aussi surpris de l’ampleur de ces destructions de produits alimentaires. Des initiatives ont pourtant vu le jour pour les limiter. Je pense par exemple à l’application Too Good To Go, qui incite les commerçants à regrouper les denrées périssables invendues dans des paniers qui sont vendus à faible prix, à la fin de la journée : les étudiants ou les personnes modestes peuvent venir les récupérer, et cela permet d’éviter de détruire les denrées.
 
@@ -1260,7 +1204,6 @@ Les associations déplorent des problèmes liés à la baisse de la ramasse, c'e
 Le sujet principal, c’est celui de l’inflation des denrées alimentaires que l’on a connue ces dernières années. Les budgets n’ont pas baissé, mais ils n’ont pas progressé à due proportion. Le projet de loi de finances pour 2024 avait prévu deux enveloppes supplémentaires de 20 millions d’euros – l’une adoptée sur l’initiative de l’Assemblée nationale, l’autre sur celle du Sénat.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Cette année, ces deux enveloppes ne sont pas inscrites dans le projet de loi de finances, même si ce dernier prévoit un effort de 10 millions d’euros : au total, les crédits baisseront donc de 30 millions d’euros.
 
@@ -1277,7 +1220,6 @@ La collecte des denrées alimentaires se heurte à des difficultés logistiques 
 M. Claude Raynal, président. – Je vous rappelle que nos rapporteurs ont des positions divergentes sur les crédits de cette mission.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 La commission a décidé de proposer au Sénat d'adopter, sans modification, les crédits de la mission « Solidarité, insertion et égalité des chances ».
 
@@ -1300,7 +1242,6 @@ La commission a décidé de proposer au Sénat de supprimer l’article 79.
 Réunie le 26 novembre 2025, sous la présidence de M. Claude Raynal, président, la commission confirme définitivement ses votes émis sur toutes les missions, tous les budgets annexes, tous les comptes spéciaux et les articles rattachés aux missions, ainsi que  les amendements qu’elle a adoptés, à l’exception des votes émis pour les missions « Action extérieure de l’État », « Aide publique au développement », « Cohésion des territoires », « Culture », « Immigration, asile et intégration », « Investir pour la France de 2030 », « Monde combattant, mémoire et liens avec la Nation », « Sport, jeunesse et vie associative » ainsi que les comptes spéciaux et les articles qui s’y rattachent.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -1345,7 +1286,6 @@ Réunie le 26 novembre 2025, sous la présidence de M. Claude Raynal, président
 - M. Charles RENARD, responsable des relations institutionnelles.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 ### Table ronde avec les associations d’aide alimentaire
 
@@ -1398,7 +1338,6 @@ Réunie le 26 novembre 2025, sous la présidence de M. Claude Raynal, président
 - Mme Françoise BELLOT, trésorière.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 ### Table ronde avec les associations de défense des droits des personnes handicapées
 
@@ -1425,7 +1364,6 @@ Réunie le 26 novembre 2025, sous la présidence de M. Claude Raynal, président
 ## FranceAgriMer
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 # LA LOI EN CONSTRUCTION
 

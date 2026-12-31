@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -79,7 +78,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion du patrimoine immobilier de l’État
 
@@ -110,7 +108,6 @@ C’est l’un des instruments de la politique immobilière de l’État, laquel
 Le service France Domaine de la Direction générale des finances publiques (DGFiP) est représenté au sein de chaque département par un service local placé auprès du directeur régional des finances publiques ou du directeur départemental des finances publiques. Dans le cadre de la mise en œuvre de la politique immobilière de l’État (notamment les deux circulaires du Premier ministre du 16 janvier 2009), le service France Domaine a renforcé l’encadrement de son réseau, par la mise en place de responsables de la politique immobilière de l’État (RPIE). L’une des missions essentielles des RPIE a consisté à assister les préfets pour la mise en œuvre du volet immobilier de la réforme de l’Administration territoriale de l’État, dans le cadre plus global des schémas pluriannuels de stratégie immobilière (SPSI) finalisés et mis en œuvre au niveau territorial.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l’État Mission PLF 2013 -->
 
 La mise en place d’une gestion unifiée par l’État propriétaire, sous la responsabilité du ministre du Budget, a permis de donner une nouvelle dynamique à la politique immobilière de l’État.
 
@@ -147,7 +144,6 @@ Dans le prolongement de ces réalisations, l’année 2013 verra également avan
 Deuxième secteur : les services déconcentrés de l’État sont engagés, sous l’autorité du préfet, dans un SPSI territorial. Les schémas arrêtés permettent, à horizon de quatre ans, de réduire d’un tiers le nombre d’implantations et d’environ 500 000 m2 la surface utile nette de bureaux occupés à ce titre. Cette amélioration de la performance immobilière constitue l’accompagnement immobilier de la réorganisation des services déconcentrés de l’État au niveau local.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2013 Gestion du patrimoine immobilier de l’État Mission 9 -->
 
 Troisième secteur d’application de la nouvelle politique immobilière de l’État : les opérateurs. Le travail d’évaluation de leur parc a été mené à son terme. Au 31 décembre 2011, il est valorisé à 54,5 Md€. La totalité des SPSI des opérateurs aura fait l’objet d’une approbation (ou d’un avis) par France Domaine au cours de l’année 2012. S’appuyant sur le constat que les opérateurs de l’État sont devenus un enjeu déterminant de gestion et de finances publiques, la mise en œuvre des SPSI des opérateurs doit permettre d’appliquer à ce secteur les objectifs de la politique immobilière de l’État et d’améliorer leur performance immobilière. La mise en œuvre des SPSI des opérateurs s’inscrira dans la stratégie globale de réforme et de modernisation de l’action publique, qui sera définie à l’automne 2012.
 
@@ -170,7 +166,6 @@ a) - La professionnalisation des procédures de cessions de l’État. L’État
 Par ailleurs, dans le but de s’assurer de la transparence et du mieux disant dans le domaine des cessions immobilières, les exigences procédurales ont été rappelées aux services locaux du domaine. C’est ainsi que l’organe de contrôle des cessions immobilières, la commission chargée de la transparence et de la qualité des opérations immobilières (CTQ) a été profondément modernisée par le décret n° 2012-203 du 10 février 2012. Elle est désormais saisie a priori pour veiller aux conditions de recours aux procédures particulières de cessions énumérées par l’article R. 3211-7 du code général de la propriété des personnes publiques. Parallèlement, dans le cadre de la politique générale de maîtrise des risques en vigueur au sein de la DGFiP, des guides de procédure – qui permettent d’intégrer les dernières actualisations de la politique immobilière de l’État et complètent les outils «métiers » disponibles – ont été diffusés.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l’État Mission PLF 2013 -->
 
 b) - Le perfectionnement de la gestion du compte d’affectation spéciale (CAS) « gestion du patrimoine immobilier de l’État ». L’État dispose d’un outil budgétaire au service de l’amélioration de la performance immobilière des administrations, le CAS « immobilier ». Ce dernier permet d’affecter les produits de cessions des biens de l’État (ou des biens utilisés par les opérateurs) au financement des travaux immobiliers structurants, dès lors que cette utilisation respecte un objectif de performance immobilière. A partir de 2013, le taux de retour en direction des opérations immobilières s’établit à 55 % (et 50 % à partir de 2014). Des exceptions sont prévues par le législateur s’agissant, notamment, du ministère de la défense et des biens de l’État à l’étranger. L’année 2013 sera l’occasion d’une nouvelle étape dans une gestion plus fluide et performante du CAS, avec la rénovation du fonctionnement des comités de politique immobilière (CPI), l’amélioration de la programmation des administrations, visant à mieux documenter la justification au premier euro des opérations, et une amélioration des prévisions de recettes (en s’appuyant sur le déploiement depuis le 1er janvier 2012 de l’outil de suivi des cessions – OSC).
 
@@ -181,7 +176,6 @@ d) - L’enrichissement des moyens d’intervention de l’État chargé de l’
 e) - Une meilleure connaissance de la dépense immobilière de l’État et des opérateurs. Le projet de loi de finances pour 2013 comporte pour la première fois la présentation d’un document de politique transversale consacré à l’immobilier de l’État. Ce DPT « immobilier » permet de présenter au Parlement une vision consolidée des coûts de l’immobilier, en fonctionnement et en investissement, sur un périmètre comprenant l’État et ses opérateurs. Ce DPT comporte en outre un tableau de bord de la politique immobilière de l’État. Le DPT vise ainsi à contribuer à améliorer la connaissance de la dépense immobilière, sa répartition entre les ministères occupants et l’État-propriétaire et à piloter la mise en œuvre de la politique immobilière de l’État et à évaluer ses résultats. Le DPT immobilier constitue ainsi une première approche de l’évaluation des dépenses immobilières.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2013 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Gestion du patrimoine immobilier de l’État 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -201,7 +195,6 @@ e) - Une meilleure connaissance de la dépense immobilière de l’État et des 
 (+ : excédent ;   - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l’État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2013 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -213,7 +206,6 @@ e) - Une meilleure connaissance de la dépense immobilière de l’État et des 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2013 RÉCAPITULATION DES CRÉDITS Mission Gestion du patrimoine immobilier de l’État 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -229,7 +221,6 @@ e) - Une meilleure connaissance de la dépense immobilière de l’État et des 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l’État Mission RÉCAPITULATION DES CRÉDITS PLF 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -243,7 +234,6 @@ e) - Une meilleure connaissance de la dépense immobilière de l’État et des 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 721 -->
 
 # Contribution au désendettement de l’État
 
@@ -261,7 +251,6 @@ e) - Une meilleure connaissance de la dépense immobilière de l’État et des 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contribution au désendettement de l’État Programme n° 721 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -302,7 +291,6 @@ Après avoir constaté l’encaissement en recettes du compte d’affectation sp
 L’estimation de la contribution au désendettement 2013 se calcule en appliquant le taux de 25 % aux prévisions de recettes pour 2013, déduction faite de la part relative aux cessions des ministères précités exonérés de contribution au désendettement. Les recettes brutes soumises à cette contribution ont été estimées à 500 M€, en tenant compte des prévisions de cessions faites par ministère. La contribution correspondante est de 75 M€, soit un taux effectif de 15 %, une partie significative des produits de cessions des biens attendus n’étant pas soumise à la contribution au désendettement.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2013 PROJET ANNUEL DE PERFORMANCES Programme n° 721 Contribution au désendettement de l’État 17 -->
 
 ### Objectifs :
 
@@ -321,7 +309,6 @@ Depuis 2012, un nouveau logiciel, l’outil de suivi des cessions (OSC) recense 
 ### INDICATEUR 1.2 Mesure de l’écart type des prix réalisés à la vente et évaluations domaniales
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au désendettement de l’État Programme n° 721 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -342,7 +329,6 @@ Les résultats obtenus permettent cette observation, en dépit d’une conjonctu
 Ces indicateurs permettent ainsi l’appréciation de la qualité du travail des services locaux  du domaine : fiabilité de l’appréciation, qualité des outils de mesures, et efforts pour apporter la meilleure prestation possible auprès des services demandeurs.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 721 Contribution au désendettement de l’État 19 -->
 
 ### INDICATEUR 1.1 : Écart global entre prix réalisés à la vente et évaluations domaniales
 
@@ -389,7 +375,6 @@ L’analyse de cet indicateur permet de compléter celle du premier indicateur d
 Source des données : France Domaine au travers du logiciel Outil de suivi des cessions (OSC).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -414,7 +399,6 @@ Source des données : France Domaine au travers du logiciel Outil de suivi des c
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 Contribution au désendettement de l’État 21 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -437,7 +421,6 @@ Source des données : France Domaine au travers du logiciel Outil de suivi des c
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au désendettement de l’État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -450,7 +433,6 @@ Source des données : France Domaine au travers du logiciel Outil de suivi des c
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -464,7 +446,6 @@ Source des données : France Domaine au travers du logiciel Outil de suivi des c
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au désendettement de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p024-t170 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -543,7 +524,6 @@ Pour les motifs indiqués ci-dessus, il n’y a pas d’engagements non couverts
 Il n’y a pas de CP demandés sur les années 2014 et suivantes au titre des AE nouvelles de 2013.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 721 Contribution au désendettement de l’État 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -565,7 +545,6 @@ Il n’y a pas de CP demandés sur les années 2014 et suivantes au titre des AE
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 723 -->
 
 # Contribution aux dépenses immobilières
 
@@ -583,7 +562,6 @@ Il n’y a pas de CP demandés sur les années 2014 et suivantes au titre des AE
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution aux dépenses immobilières Programme n° 723 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -610,7 +588,6 @@ Dans le cadre de la montée en charge des préfets de région au plan immobilier
 Comme indiqué dans la présentation du programme 721, une approche analytique de la dépense immobilière a été réalisée à partir des prévisions de cessions des ministères concernés. Le montant des dépenses est estimé à 520 M€ en autorisations d’engagement et à 500 M€ en crédits de paiement.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2013 PROJET ANNUEL DE PERFORMANCES Programme n° 723 Contribution aux dépenses immobilières 29 -->
 
 ### Pilotage et acteurs :
 
@@ -698,12 +675,10 @@ Depuis 2007, le service France Domaine de la DGFiP procède en effet à une étu
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution aux dépenses immobilières Programme n° 723 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 Les résultats 2011 sont satisfaisants et aboutissent à une diminution, supérieure à celles des années antérieures, de 194 957 m² de surfaces de bureaux occupés par l’État (y compris les mises à disposition et les prises à bail). Cette diminution pour 2011, additionnée à la somme des quatre années précédentes, aboutit à une réduction sur cinq années de 525 264 m² de surfaces de bureaux, dont la moitié du seul fait des ministères financiers. Cette tendance favorable s’explique notamment par la mise en œuvre des schémas pluriannuels de stratégie immobilière (SPSI) des services déconcentrés.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2013 PROJET ANNUEL DE PERFORMANCES Programme n° 723 Contribution aux dépenses immobilières 31 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -714,7 +689,6 @@ Les résultats 2011 sont satisfaisants et aboutissent à une diminution, supéri
 ### INDICATEUR 1.2 Rendement d’occupation des surfaces : nombre de m2 de SUN par poste de travail
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution aux dépenses immobilières Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -749,7 +723,6 @@ Les prévisions et résultats ne sont connus qu’à compter de 2012, date de la
 Source des données : France Domaine au travers de l’outil de suivi des cessions.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 723 Contribution aux dépenses immobilières 33 -->
 
 ### INDICATEUR 1.2 : Rendement d’occupation des surfaces : nombre de m2 de SUN par poste de travail
 
@@ -778,7 +751,6 @@ La cible ultime que l’État se doit d’atteindre est de 12 m² par poste de t
 Source des données : France Domaine.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -803,7 +775,6 @@ Source des données : France Domaine.
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 723 Contribution aux dépenses immobilières 35 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -826,7 +797,6 @@ Source des données : France Domaine.
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 <!-- tableau id=p036-t237 pages=36 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -839,7 +809,6 @@ Source des données : France Domaine.
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -853,7 +822,6 @@ Source des données : France Domaine.
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p038-t170 pages=38 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -879,7 +847,6 @@ Source des données : France Domaine.
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 39 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -913,7 +880,6 @@ Avec près de 6 années d’exécution budgétaire, l’approche à partir des c
 S’agissant des AE, la méthode moyennée ne tiendrait pas compte de la temporalité infra-annuelle du lancement des opérations et des coûts globaux d’opérations hétérogènes. Par conséquent, la méthode de programmation a été privilégiée et a permis de recenser un montant brut d’engagements juridiques nouveaux hors défense de près de 420 M€ (cf. opérations présentées ci-dessous). En intégrant les opérations nouvelles de la Défense, les engagements atteignent 620 M€. Néanmoins, un abattement de 100 M€ est réalisée à l’instar des CP au titre de la tendance naturelle des gestionnaires à surévaluer leur capacité d’engagement.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 Les principales opérations recensées, classées pour les ministères par ordre d’importance décroissante (en AE faisant l’objet d’engagements juridiques) hors ministère de la défense, sont les suivantes :
 
@@ -944,7 +910,6 @@ A titre d’exemple des éléments programmés dans le cadre des CPI, sont joint
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 723 Contribution aux dépenses immobilières 41 -->
 
 ANNEXES
 
@@ -1015,7 +980,6 @@ Il est estimé que les AE nouvelles sont consommées par tiers. L’estimation d
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 #### ANNEXE 4
 

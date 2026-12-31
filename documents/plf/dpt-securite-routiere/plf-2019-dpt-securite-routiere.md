@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -87,7 +86,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Sécurité routière
 
@@ -96,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### SÉCURITÉ ROUTIÈRE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurité routière DPT LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -126,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 administrations déconcentrées Secrétaire général du Gouvernement
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 LA POLITIQUE TRANSVERSALE Sécurité routière DPT 9 -->
 
 <!-- tableau id=p009-t114 pages=9 -->
 | Numéro et intitulé du programme | Responsable | Mission | (cf. page) |
@@ -137,7 +133,6 @@ administrations déconcentrées Secrétaire général du Gouvernement
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -176,7 +171,6 @@ La politique de la sécurité routière est par essence interministérielle :
 - Le ministère desoutre-mer veille à la bonne prise en compte des spécificités des territoires ultra-marins dans le suivi des enjeux et l’aide à l’amélioration de la sécurité.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 11 -->
 
 La coordination interministérielle est assurée par le comité interministériel de la sécurité routière (CISR) qui va fixer les orientations en matière de sécurité routière. Afin d’éclairer leurs décisions, les pouvoirs publics et le CISR bénéficient des travaux conduits dans le cadre du conseil national de sécurité routière (CNSR). Cette instance qui regroupe des acteurs privés, publics et associatifs œuvrant en matière de sécurité routière a été renouvelée en 2017 (modification du décret n° 2016-1511 du 8 novembre 2016 qui définit, sur de nouvelles bases, les missions, la composition et l’organisation du CNSR). Dans sa nouvelle configuration, le CNSR dispose de quatre commissions (usagers vulnérables, éducation routière et risque routier professionnel, véhicules- technologies innovantes- infrastructures, santé et déplacements sur la route). Il peut s’appuyer sur un comité des experts pour examiner des problématiques spécifiques. Par ailleurs, les pouvoirs publics disposent également de l’observatoire national interministériel de sécurité routière (ONISR). Placé auprès du délégué à la sécurité routière, il s’agit d’un organisme indépendant qui collecte et analyse toute donnée liée à l’accidentalité.
 
@@ -199,7 +193,6 @@ Le CISR du 9 janvier 2018 a retenu 18 mesures qui s’articulent essentiellement
 - La sécurité routière concerne chacun et le CISR a l’ambition de mobiliser le plus grand nombre possible de citoyens et d’acteurs de la vie publique en faveur de la sécurité routière : jeunes, étudiants, seniors, partenaires sociaux, agents de l’État, etc. A cet effet, les campagnes de communication permettent de sensibiliser les Français pour mieux susciter leur adhésion à un projet collectif d’amélioration de la sécurité routière en expliquant les dangers et les risques encourus. Depuis 2016, le principe éditorial retenu insiste sur les dommages collatéraux d’un accident autour de la première victime ; les proches, la famille, les amis, l’entourage et les collègues voient également leur vie durablement modifiée (campagnes « Onde de choc »).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - D’ores et déjà, certaines entreprises se mobilisent contre le risque routier professionnel : les accidents dans le cadre de déplacements liés au travail représentent 17 % de la mortalité routière en 2017 (480 personnes tuées) et sont à l’origine de 6 millions de journées de travail perdues. 36 % des accidents corporels impliquent au moins une personne en trajet domicile-travail ou en déplacement professionnel. Dans le cadre de sa politique de sensibilisation du monde professionnel à ce risque, la DSR a mobilisé plus de 900 entreprises représentant près de 3 millions de salariés autour de l’Appel national « 7 engagements pour une route plus sûre ». Parallèlement, depuis le 1er janvier 2017, les employeurs sont tenus de désigner tout conducteur, salarié ou non, auteur d’une infraction routière commise au moyen d’un de leurs véhicules d’entreprise et sont sanctionnés d’une amende, le cas échéant, si cette désignation n’est pas formalisée.
 
@@ -216,7 +209,6 @@ Le CISR du 9 janvier 2018 a retenu 18 mesures qui s’articulent essentiellement
 - Mieux faire respecter l’interdiction de la tenue en main du téléphone pendant la conduite : la conversation téléphonique est la cause d’un accident corporel sur dix. A l’avenir, les forces de l’ordre pourront retenir le permis de conduire d’une personne sanctionnée pour conduite avec usage de téléphone tenu en main dès lors qu’en même temps est commise une infraction menaçant la vie d’autrui.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 13 -->
 
 - Protéger les piétons : en 2017, on déplore 484 décès de piétons. La mortalité des piétons et le vieillissement de la population nécessitent une adaptation des infrastructures routières. Ainsi, la visibilité des piétons pourra être améliorée en aménageant les abords immédiats des passages piétons, notamment par la matérialisation d’une ligne d’effet des passages piétons en amont de ceux-ci qui indique aux véhicules l’endroit où ils doivent s’arrêter. La protection des piétons mal ou non-voyants sera renforcée par une optimisation des dispositifs sonores ou tactiles associés aux feux-rouges.
 
@@ -245,7 +237,6 @@ Améliorer la sécurité des infrastructures de transport Améliorer la sécurit
 Lutter contre l’alcool et les pratiques addictives au volant Prévenir les risques routiers professionnels Lutter contre les vitesses excessives et les comportements à risque Assurer l'efficacité du système de contrôle automatisé en termes de respect des règles du code de la route Assurer l'efficacité du procès-verbal électronique au sein des services de l'État
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LA RÉDUCTION DE L'ACCIDENTALITÉ ROUTIÈRE
 
@@ -280,7 +271,6 @@ En métropole, 3 448 personnes sont décédées en 2017, soit 29 personnes de mo
 Martinique, Guyane, Réunion, Mayotte), la mortalité routière diminue fortement (- 15%). Entre 2010 et 2017, la baisse de la mortalité dans ces départements est supérieure à celle enregistrée en métropole (respectivement -15,5% et
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 15 -->
 
 -13,6 %).
 
@@ -309,7 +299,6 @@ En 2017, le bilan de l’accidentalité routière en zone police apparaît favor
 Les forces de police restent particulièrement vigilantes et mobilisées pour lutter contre l’insécurité routière.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 La présence des effectifs de la Police nationale sur les axes routiers est restée soutenue en 2017 :
 
@@ -340,7 +329,6 @@ Des actions sont également prévues pour éduquer la population jeune : install
 La mobilisation ainsi réalisée des usagers devenant acteurs de leur propre sécurité routière devrait à terme réduire le nombre d’accidents et de tués sur les routes.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 17 -->
 
 ### INDICATEUR 1.1 Nombre annuel des tués (France métropolitaine et départements d'outre-mer) [Programme 207]
 
@@ -371,7 +359,6 @@ Entre 2016 et 2017, la mortalité diminue de 15 % dans les départements d’out
 Afin de réduire l’accidentalité routière, les efforts se poursuivent pour cibler les catégories d’usagers les plus à risque, les jeunes et les seniors, les deux-roues motorisées, ainsi que les facteurs premiers de mortalité : la vitesse, l’alcool et les stupéfiants. Lors du Comité interministériel de la sécurité routière (CISR) réuni le 9 janvier 2018, le Gouvernement a confirmé son engagement pour sauver plus de vies sur nos routes en retenant trois axes majeurs pour la politique de sécurité routière : - l’engagement de chaque citoyen en faveur de la sécurité routière ; - la protection de l’ensemble des usagers de la route ; - l’anticipation pour mettre les nouvelles technologies au service de la sécurité routière.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Ces trois axes renvoient à 18 mesures fortes dont la baisse de la vitesse maximale sur les routes à double sens sans séparateur central, une plus grande sévérité pour les conduites addictives et l’usage des téléphones mobiles en conduisant, et une protection accrue des piétons. Selon le comité des experts du Conseil national de la sécurité routière dans son rapport du 29 novembre 2013, une réduction de la vitesse maximale autorisée à 80 km/h sur les routes à double sens sans séparateur central - limitée à 90 km/h - permettra de sauver entre 300 et 400 vies par an.
 
@@ -418,7 +405,6 @@ La dissuasion, c’est-à-dire la présence ostensible sur le bord des routes et
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 19 -->
 
 Précisions méthodologiques
 
@@ -467,7 +453,6 @@ Tout accident de la route résulte d’un dysfonctionnement du système de circu
 La détermination de ces facteurs d’accidents passe par l’analyse des bulletins d’analyse des accidents corporels de la circulation (BAAC) qui sont renseignés après chaque accident. Des études seront ensuite entreprises  pour approfondir ces premières données.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### Au sein de la DSR, l’Observatoire national interministériel de sécurité routière (ONISR) pilote notamment les études d’accidentalité routière ce qui peut l’amener à solliciter les services de l’Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR), du Centre d’études et d’expertise pour les
 
@@ -492,7 +477,6 @@ Ce nouveau SI accidents vise l’unicité des chaînes de remontée et de la bas
 Le développement du nouveau SI a démarré en juin 2017 et la livraison totale du SI est prévue fin 2018, début 2019.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 21 -->
 
 ### 1-2 Données statistiques issues des BAAC
 
@@ -531,7 +515,6 @@ Au titre de sa compétence statistique, l’ONISR :
 - assure la maîtrise d’ouvrage du système d’information relatif aux accidents et aux infractions au code de la route et son interfaçage avec d’autres systèmes d’information ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - garantit la qualité de l’ensemble de la chaîne de remontée et d’analyse des accidents et des infractions au code de la route ;
 
@@ -574,7 +557,6 @@ Pour améliorer la visibilité de son offre de financement la DSR a également s
 A l’issue de la première session de cet appel à projet, plus d’une vingtaine de propositions de recherche ont été réceptionnées. Cette démarche a permis d’étendre les partenariats en France et à l’étranger comme l’Université technique nationale d’Athènes (NTUA)..
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 23 -->
 
 Elle a également fortement mobilisé les deux principaux acteurs du réseau scientifique et technique (RST) du ministère de la Transition Ecologique et Solidaire (MTES) :
 
@@ -609,7 +591,6 @@ Le deuxième objectif est centré sur la sécurité et l'ergonomie des déplacem
 Le troisième objectif vise à progresser dans les systèmes et services pour une mobilité multimodale, intelligente, propre et sans couture notamment par la mise au point de plateformes de simulation (2RM, cycliste et piétonne).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 L'axe 2 (« améliorer l’efficience et la résilience des infrastructures ») est centré sur les infrastructures, mais son troisième objectif influesur la sécurité routière ; il traite de la route du futur : route communicante, route qui accueille les véhicules automatisés.
 
@@ -650,7 +631,6 @@ Parmi les travaux achevés en 2016, on peut citer :
 - l’étude EFFIGAM (Efficacité du gilet airbag pour motocyclistes) a permis, grâce à une étude de terrain, des reconstructions numériques d’accidents et des essais expérimentaux, de confirmer l’effet protecteur du gilet airbag. Elle a identifié également des différences entre les types de gilets airbag (système «autonome», système radio, système filaire) selon le temps de détection, le temps de gonflage et les niveaux de pression des gilets testés ;
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 25 -->
 
 - l’étude ActuSAM (Actualisation des principaux résultats de l’étude SAM - Stupéfiants et Accidents Mortels), a réévalué le risque d'être responsable d'un accident mortel chez les conducteurs alcoolisés (le risque d’être responsable d’un accident mortel est multiplié par 17,8) et de quantifier le sur-risque attaché à une conduite sous l’emprise du cannabis (le risque d’être responsable d’un accident mortel est alors multiplié par 1,65).
 
@@ -677,7 +657,6 @@ Sécurité routière: contrôles, éducation routière, messages de prévention 
 - le groupe de travail sur les examens psychotechniques (GT-Psychotech) a pour objectif d’améliorer la réalisation des examens psychotechniques du permis de conduire (PC). Les travaux menés sous la coordination de l’Ifsttar devront permettre d’établir la liste des tests psychotechniques prévus en annexe 1 de l’arrêté du 26 août 2016. L’Ifsttar assure également la mise en réseau des acteurs des examens psychotechniques (psychologues réalisant ces examens, médecins agréés utilisant les avis formulés au cours de ces examens, développeurs et éditeurs de tests lorsque ce sera nécessaire) en vue de mieux les fédérer.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Enfin ce projet permettra d’identifier des besoins en matière de recherche autour des examens psychotechniques ;
 
@@ -712,7 +691,6 @@ Plusieurs nouvelles études pluriannuelles ont également été lancées en 2017
 - Memento : il s’agit d’un projet ANR piloté par le CEA-Commissariat à l'énergie atomique et aux énergies alternatives, qui vise à mesurer objectivement et en situation réelle de vie quotidienne les capacités fonctionnelles, physiques, cognitives de patients ayant survécu à un accident vasculaire cérébral que ce soit dans des environnements fermés ou ouverts ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 27 -->
 
 - Equisim : il s’agit d’une plateforme numérique permettant d'étudier les mécanismes (biomécaniques, sensoriels, cognitifs, psychologiques) impliqués dans le maintien et le rattrapage de l'équilibre humain. La prévention des risques de chute représente un enjeu de santé publique chez les personnes âgées ;
 
@@ -741,7 +719,6 @@ Automobile et Transports publics) et est un membre actif des pôles SAFE sur la 
 L’IFSTTAR est également impliqué dans des activités de normalisation commme l’ISO TC22/SC13/WG8 sur l’ergonomie et contribue à standardiser la façon d’évaluer l’effet de la distraction liée à l’utilisation de systèmes embarqués dans les véhicules.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### 3. Les travaux de recherche réalisés par le Centre d’études et d’expertise pour les risques, l’environnement, la mobilité et l’aménagement (CEREMA)
 
@@ -784,7 +761,6 @@ Le programme des activités du CEREMA comprend à la fois des études centrales 
 2017, environ un quart des actions de la « programmation centrale » sont identifiées, par les directions générales de l’administration centrale, comme des actions signalées, traitées de manière prioritaire au sein du CEREMA .
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 29 -->
 
 La programmation centrale compte 79 actions réparties selon les axes stratégiques suivants qui s’inscrivent dans le cadre des orientations stratégiques de la DSR.
 
@@ -819,7 +795,6 @@ c) Connaissance de l’accidentalité :
 - contribution au bilan annuel de la sécurité routière.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 d) Appui et développement de méthodologie pour les collectivités locales :
 
@@ -852,7 +827,6 @@ Les travaux engagés avec le CEREMA sur les thématiques précitées seront pour
 L’interdisciplinarité de la sécurité routière nécessite de faire travailler ensemble de multiples organismes d’études et de recherche.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 31 -->
 
 A l’IFSTTAR et au CEREMA, s’ajoutent l'INSERR (Institut national d'éducation routière et de recherche), les laboratoires du CNRS (Centre national de la recherche scientifique), les équipes de l'INSERM ((Institut national de la santé et de la recherche médicale) ou de l'ISPED (Institut de Santé Publique, d'Epidémiologie et de Développement) et l'UTAC qui poursuit un programme d’études des performances des véhicules en cas de choc.
 
@@ -891,7 +865,6 @@ Garches et de l'APH de Marseille.
 sur le thème des secours et des soins aux accidentés de la route.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### 4.2. La recherche au niveau européen et international
 
@@ -920,7 +893,6 @@ IN-Roads, SCOOP, ERSO).
 Enfin, l'Organisation Mondiale de la Santé (OMS) suit l'évolution de l'accidentalité routière au moyen de son Rapport de situation sur la sécurité routière (voir WHO Global Status Report for Road Safety 2015) afin de relayer l’action de prévention des partenaires gouvernementaux et associatifs.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 33 -->
 
 ### 5. L’appui de la communauté scientifique et technique au sein du Comité des experts
 
@@ -953,12 +925,10 @@ Le  Registre du Rhône recense l’ensemble des victimes d’accidents de la cir
 - assister les parties prenantes au déploiement de ce plan d’action.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Cette démarche sera intensifiée dans le cadre de la procédure d’appel à projets engagée par l’ONISR. La priorité sera donnée aux travaux d’évaluation s’orientant vers les dispositifs contribuant à faire diminuer l’accidentalité des publics cibles (usagers vulnérables, des jeunes et des seniors) ou liée à des comportements dangereux (vitesse, alcool, stupéfiants). Elle sera également donnée aux projets prenant en compte des périmètres ministériels différents, la politique de sécurité routière étant interministérielle (Intérieur, transports, justice, santé, travail, éducation).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 35 -->
 
 ### L'ÉDUCATION ROUTIÈRE À TOUS LES ÂGES
 
@@ -991,7 +961,6 @@ L’éducation à la sécurité routière (ESR) des enfants et des jeunes est un
 L’apprentissage des règles de sécurité routière par les élèves est avant tout éducatif et relève de plusieurs registres d’objectifs de compétences (connaissance des règles de circulation, de sécurité, des comportements à avoir).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 L’école, dans une démarche de coéducation, sans se substituer aux familles, a pour objectif de transmettre aux jeunes les valeurs fondamentales de la République. Pour y parvenir, elle mobilise l’ensemble des acteurs de la communauté éducative à travers la mise en place du parcours éducatif de santé (PES) pour tous les élèves, défini par la circulaire n° 2016-008 du 28 janvier 2016, et du parcours citoyen de l’élève défini par la circulaire n° 2016-092 du 20 juin 2016.
 
@@ -1030,7 +999,6 @@ l’enseignement à la sécurité routière (prévu par le code de l’éducatio
 constitue un volet qu’il convient de replacer dans le cadre de l’enseignement des règles générales de sécurité défini aux articles D. 312-40 à 312-42. La circulaire n° 2006-085 du 24 mai 2006 précise les conditions de mise en œuvre d’une éducation à la responsabilité en milieu scolaire qui concerne l'ensemble des domaines de l'éducation à la sécurité, ce qui inclut la sécurité routière.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 37 -->
 
 La loi n° 2013-595 du 8 juillet 2013 pour la refondation de l’école de la République réaffirme le principe du socle commun de connaissances, de compétences et de culture que tout élève doit acquérir au cours de sa scolarité obligatoire, toujours en articulation avec les enseignements.
 
@@ -1053,7 +1021,6 @@ ressources à destination des enseignants du premier degré.
 Par ailleurs, le réseau des coordonnateurs académiques et correspondants départementaux désignés respectivement par les recteurs et par les inspecteurs et inspectrices d’académie, directeurs et directrices académiques des services de l'éducation nationale (IA-DASEN), apporte son concours aux enseignants et chefs d’établissement qui les sollicitent.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Enfin, depuis 2013, le ministère de l’éducation nationale organise « la semaine nationale de la marche et du vélo », dont l’appellation a évolué pour l’opération 2017 (anciennement « semaine nationale du vélo à l’école et au collège »)  afin d’inciter les équipes pédagogiques à organiser des actions prenant également en compte la marche et ainsi sensibiliser les enfants, de la maternelle au collège, à l’intérêt de différents modes actifs de déplacement.
 
@@ -1084,7 +1051,6 @@ La Commission nationale des ASSR est chargée de la mise à jour de la banque de
 des épreuves ASSR et ASR et procède à une actualisation et un enrichissement de la banque.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 39 -->
 
 Le téléchargement des épreuves, perfectionné en 2012 au moyen du « tirage aléatoire » à partir de la plateforme http://assr.education-securite-routiere.fr/, permet une grande souplesse dans l’organisation des épreuves. Cet outil présente l’avantage de ne pas être seulement utilisable pour la passation des épreuves mais également pour la préparation des épreuves et pour leur correction. L’épreuve peut être préparée en ligne grâce à l’application nationale http://preparer- assr.education-securite-routiere.fr/. Chaque épreuve fait l’objet d’un diaporama de correction détaillé permettant d’aider les enseignants à accompagner les élèves.
 
@@ -1113,7 +1079,6 @@ DSR. Les conclusions de cette étude qui portait sur l’impact des actions de s
 La généralisation de cette demi-journée courant 2015-2016 a été rendue difficile  par la date de sortie de la circulaire et des projets déjà planifiés pour la rentrée suivante (plans académiques de formation déjà arrêtés). Ce contexte particulier invite à penser que la généralisation de cette mesure gagnera en progressivité. Le premier bilan de la mise en œuvre de cette mesure réalisé en septembre 2016 est en ce sens encourageant.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Cette mesure à destination des entrants en lycée et CFA publics est portée localement par le réseau des coordonnateurs académiques et correspondants départementaux sécurité routière, respectivement désignés par la rectrice ou le recteur d’académie et l’inspectrice ou l’inspecteur d’académie, directrice ou directeur académique des services de l'éducation nationale (IA-DASEN).
 
@@ -1148,7 +1113,6 @@ Depuis 2010,  la part dédiée de la subvention est déléguée pour la mise en 
 - la participation à la mise à jour de la base informatique des questions pour les épreuves ASSR et son suivi.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 41 -->
 
 La convention de partenariat pour l’éducation à la sécurité routière liant le ministère de l’éducation nationale et son opérateur Canopé est en cours de renouvellement suite à la nomination d’un chef de projet Canopé chargé du dossier de l’éducation à la sécurité routière et le transfert de l’hébergement des sites internet de Canopé Versailles vers le site de la direction générale de Canopé à Chasseneuil du Poitou.
 
@@ -1177,7 +1141,6 @@ Dans le cadre des actions préventives à l’attention des élèves du primaire
 Depuis 1972, les pistes d’éducation routière des compagnies républicaine de sécurité (CRS) permettent de sensibiliser les jeunes à partir de 14 ans à la pratique et aux risques de la conduite des deux roues motorisés. Des ateliers sont plus particulièrement dédiés aux effets de l’alcool et des produits stupéfiants et à des mises en situation d’accidents (via notamment des casques de simulation de chocs). La piste « 10 de conduite rurale » sensibilise plus particulièrement les futurs agriculteurs à la prévention et aux bons réflexes d’utilisation des engins agricoles. Durant ce parcours pédagogique les jeunes sont évalués sur leur capacité à appréhender les situations observées lors des exercices pratiques. En 2017, les pistes itinérantes et locales animées par les CRS ont permis de former 65 590 jeunes environ.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Par ailleurs, les policiers formateurs anti-drogues animent régulièrement des actions de prévention en matière de sécurité routière dans les classes de maternelles (dangers de la route), les écoles élémentaires, les collèges et les lycées, en concertation avec les chefs d’établissement.
 
@@ -1202,7 +1165,6 @@ Le soutien au global aux différents projets intégrant des actions de sensibili
 La Fédération française de cyclotourisme (FFCT) ne cesse de sensibiliser ses adhérents à la sécurité routière et au respect du Code de la route,. Elle incite au respect mutuel entre tous les usagers. Ses actions sont efficaces  car par exemple, plus de 90 % de ses adhérents portent désormais le casque . Ce travail de prévention est coordonné et mis en place par une organisation pyramidale au sein même de structures qui sont composées de commissions avec des coordonnateurs inter-régions, un délégué régional de ligue dans chaque région et des délégués départementaux ainsi que plus de 3 000 délégués de club dans tout l’Hexagone. Afin d’étendre sa contribution à la sécurité routière auprès de tous les usagers, la FFCT a aussi mis en place durant quatre ans la diffusion d’un dépliant rappelant les contraintes des cyclistes sur la route et des recommandations sur le comportement au volant dans des situations types.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 43 -->
 
 L’éducation routière, est l’activité proposée par les écoles de cyclotourisme aux jeunes jusqu’à 12 ans. Il y a trois niveaux de qualification, de l’apprentissage à l’expert. Un concours national d’éducation routière a été instauré pour les
 
@@ -1243,7 +1205,6 @@ La fédération s’engage dans les Plans d’Action à la Sécurité Routière 
 - des actions de formation et de prévention aux conduites à risques sur
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - la route (vitesse, fatigue, …) ;
 
@@ -1276,7 +1237,6 @@ En outre, il s’agit aussi d’une opportunité pour certains mineurs de réuss
 En amont de l’obtention de ces examens, la direction de la protection judiciaire de la jeunesse (DPJJ) contribue à ce que les mineurs pris en charge remplissent les conditions nécessaires à la réinscription au sein d’un parcours de formation. A titre d’exemple, l’accord-cadre signé le 7 juin 2011 avec la direction du service national et la direction de l’administration pénitentiaire poursuit cet objectif. En effet, ce protocole fixe le cadre d’organisation des journées défense et citoyenneté en milieu carcéral et en milieu ouvert pour les jeunes recensés de 16 à 25 ans. Cette démarche leur permet d’être en règle avec les obligations du code du service national avant la fin de leur prise en charge ou de leur temps de détention, et de pouvoir débuter immédiatement  après l’ensemble des démarches d’insertion. Le passage d’examens et concours soumis à l’autorité publique, dont font partie les attestations et brevets de sécurité routière ainsi que le permis de conduire, s’inscrit dans le processus de réinsertion.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 45 -->
 
 Les cours d’apprentissage de la conduite pour les jeunes pris en charge peuvent être mis en œuvre par des personnels de la DPJJ titulaires du brevet pour l'exercice de la profession d'enseignant de la conduite automobile et de la sécurité routière (BEPECASER) ou en partenariat avec des auto-écoles. Les actions de formation des professionnels sont proposées par l’école nationale de protection judiciaire de la jeunesse (ENPJJ) dans les pôles territoriaux de formation (PTF) : une session de formation permet l’accompagnement des jeunes pris en charge dans la préparation à l’ASR.
 
@@ -1295,7 +1255,6 @@ Dans le domaine de la prévention de la délinquance et de la réitération, la 
 Au sein de la direction interrégionale de la protection judiciaire de la jeunesse (DIRPJJ) Grand-Centre par exemple, des actions de sensibilisation au code de la route sont organisées dans le cadre des mesures judiciaires mises en œuvre telles que la mesure de réparation ou les stages de citoyenneté. En partenariat avec les services territoriaux de la prévention routière, sont proposées des mises en situation pour faire prendre conscience aux jeunes des risques liés à la conduite sous l’empire de produits psycho-actifs. De même, il leur est exposé à cette occasion les risques liés à la vitesse excessive, et au non-respect du code de la route. Une inspectrice du permis de conduire, chargée de mission prévention à la préfecture du Loiret, intervient régulièrement auprès des jeunes sous protection judiciaire dans le cadre de la passation du BSR ou d’actions de sensibilisation.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Dans la DIRPJJ Sud, en Haute-Garonne, le service territorial éducatif d’insertion (STEI) de Toulouse mène une action permanente de prévention de la délinquance routière, notamment par la mise en œuvre de réparations pénales ordonnées dans le cadre de délits à caractère routier. Autre exemple le centre éducatif fermé (CEF) de Nîmes a mis en place une opération de sensibilisation au port de la ceinture de sécurité.
 
@@ -1316,7 +1275,6 @@ Afin de lutter contre l’insécurité routière, les conditions doivent être r
 La réforme du permis de conduire annoncée par le ministre de l’intérieur en juin 2014 est allée dans ce sens et avait pour objectifs, d’une part, de réduire les délais de passage et donc les coûts pour les usagers, et d’autre part, de rendre le permis plus accessible pour les jeunes (rénovation du dispositif du permis à un euro par jour, mise en place de guichet unique pour les aides, etc.). Quatre années après son lancement, la réforme a produit ses effets puisque le délai moyen d’attente d’une place d’examen au permis de conduire après un échec a fortement baissé depuis 2013 ; il est passé de 98 jours en 2013 à 65 jours en mai 2018. Le délai médian est de 42 jours.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 47 -->
 
 Il convient cependant de préciser que la réduction du délai d’attente est tributaire pour une part non négligeable de candidats qui ne souhaitent pas se représenter immédiatement pour des raisons d’agenda (poursuite des études dans une autre ville), financières (ne disposent pas immédiatement des ressources nécessaires pour compléter leur formation) ou par peur d’échouer à nouveau.
 
@@ -1341,7 +1299,6 @@ Par ailleurs, le dispositif de la caution publique est entré en vigueur en sept
 Dans le cadre du nouveau mandat de gestion qui a été  signé le 28 juillet 2016 avec la Caisse des dépôts et consignations, une réforme du dispositif est en cours visant à élargir le dispositif, à simplifier la procédure d’éligibilité et mettre en œuvre l’article 67 de la loi n° 2017-86 relative à l’égalité et à la citoyenneté  qui prévoit notamment que tout bénéficiaire de l’allocation garantie jeune est éligible de droit, sous réserve de ne pas bénéficier de caution parentale ou d’un tiers, au dispositif de la caution publique mis en place pour les prêts délivrés dans le cadre du dispositif du « permis à un euro par jour » (Article L. 5131-6-1 du code du travail).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Dans ce nouveau cadre, l’objectif est de financer, en 2019, 175 920 prêts dont 107 000 prêts initiaux.
 
@@ -1393,7 +1350,6 @@ Le numérateur (coût total) intègre la masse salariale (hors postes vacants) c
 [^2]: 2 – Coût unitaire d’obtention du permis de conduire
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 49 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1420,7 +1376,6 @@ Programme 307 :  Administration territoriale
 Le système du permis à points, entré en vigueur le 1er juillet 1992, constitue un instrument efficace et privilégié du dispositif de prévention et de lutte contre l'insécurité routière, car il induit une évolution des comportements au volant de nos concitoyens.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Le système de retrait et de reconstitution de points, indexé sur la gravité des infractions commises, permet aux conducteurs contrevenants de mesurer les conséquences de leurs comportements et des risques qu’ils prennent au volant.
 
@@ -1447,7 +1402,6 @@ Le programme 307 « Administration territoriale » participe également au finan
 L’instruction des dossiers de droits à conduire est menée en préfecture mais la fabrication des titres relève de la compétence de l’ANTS qui a en charge le contrôle de la production et de la sécurisation des titres effectuées par le centre de traitement et de numérisation (CTN) et par l’Imprimerie nationale.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 51 -->
 
 Depuis le 6 novembre 2017, dans un contexte de profonde mutation liée au plan préfecture nouvelles génération, l’instruction des dossiers est effectuée au niveau de l’un des 23 centres d’expertise et de ressources titres (CERT)
 
@@ -1487,7 +1441,6 @@ Programme 176 : Police nationale,
 Programme 207 : Sécurité et éducation routières
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Si l’éducation à la sécurité routière doit s’entreprendre dès le plus jeune âge, elle doit néanmoins être entretenue tout le long de la vie. Cette éducation s'inscrit dans un processus progressif et continu : en famille, à l'école, au moment du passage de l'examen du permis de conduire et après son obtention, pendant la vie active et au-delà.
 
@@ -1512,7 +1465,6 @@ Quatre enjeux ont été retenus au niveau national et doivent être impérativem
 A partir de l’analyse de l’insécurité routière dans le département, le DGO va favoriser la mobilisation des différents partenaires locaux (services départementaux de l’État, collectivités locales, associations, chambres consulaires, etc, ) autour d’orientations et de projets qui seront déclinés dans le cadre annuel des plans départementaux d’actions de sécurité routière (PDASR).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 53 -->
 
 Ces actions pilotées directement par les services de l’État se concrétisent sur le terrain, notamment, par :
 
@@ -1541,7 +1493,6 @@ La Gendarmerie nationale (programme 152 « Gendarmerie nationale ») participe �
 Il s’agit d'une part, de renseigner, rassurer, et aider les usagers de la route et, d'autre part, de cibler les conducteurs qui ne respectent pas la réglementation. Ces actions reposent avant tout sur une présence visible des gendarmes sur les itinéraires les plus fréquentés, et les plus accidentogènes. Il s’agit également de participer à des conférences ou à des animations relatives à la sécurité routière. Les militaires de la gendarmerie participent aussi à des actions de prévention menées dans le cadre des contrats locaux de sécurité et de prévention de la délinquance.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIF N° 7
 
@@ -1580,7 +1531,6 @@ Les autres mesures en préparation pour protéger les piétons concernent l’am
 La Gendarmerie nationale (programme 152) mène des actions spécifiques pour prévenir les accidents des usagers les plus vulnérables et plus particulièrement les motocyclistes, les piétons et les seniors.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 55 -->
 
 Certaines actions sont conduites auprès des conducteurs de deux roues motorisés pour compléter la formation initiale reçue en auto-école (maîtrise de la trajectoire de sécurité et de la maniabilité de la moto). Le comportement des motocyclistes sur la route est également contrôlé (conformité du véhicule, respect des limitations de vitesse, etc...).
 
@@ -1607,7 +1557,6 @@ Afin de préserver les sites de pratiques et de proposer des conditions de roula
 Depuis 2014, la fédération a nommé un cadre en charge de la sécurisation des circuits de motocross, en s'attachant particulièrement à la protection du public. Enfin, depuis 2016, 847 circuits de motocross ont été visités et 184 « experts sécurité », désignés et formés par la fédération.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Plusieurs sessions ont permis de former 143 représentants FFM susceptibles de siéger dans les comités départementaux de la sécurité routière (CDSR), en charge de l'instruction des demandes d'organisation des manifestations (régime d'autorisation).
 
@@ -1648,7 +1597,6 @@ Dans cette perspective, la FFC souhaite participer de manière volontaire et con
 9 janvier 2018.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 57 -->
 
 Enfin, la Responsabilité Sociale des Organisations (RSO) est une préoccupation croissante de la FFC et des acteurs du cyclisme, en particulier des organisateurs de manifestations, pour mieux appréhender et mieux exercer leurs impacts sociétaux.
 
@@ -1667,7 +1615,6 @@ Amaury Sport Organisation, le Tour de France cycliste accueille cette opération
 France.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LE RENFORCEMENT DE LA SÉCURITÉ DES INFRASTRUCTURES ROUTIÈRES ET DES VÉHICULES
 
@@ -1706,7 +1653,6 @@ repose sur :
 - une politique active de contrôle des transports routiers sur l’ensemble du réseau.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 59 -->
 
 Le programme met en œuvre des démarches « globales » mais aussi des démarches «thématiques» pour améliorer la sécurité des infrastructures pour l’ensemble des usagers.
 
@@ -1731,7 +1677,6 @@ En matière de sécurité des personnels intervenant sur zones de chantiers et d
 - l’animation d’un groupe de travail avec les représentants nationaux des personnels au CHSCT ministériel sur la prévention des risques auxquels sont exposés les agents des DIR ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - l’animation d’une Commission Nationale de l’Innovation des Matériels (CNIM) qui valorise les innovations mises en œuvre par les DIR dans le champ de la sécurité des personnels.
 
@@ -1756,7 +1701,6 @@ La contribution du programme 203 « Infrastructures et services de transports »
 - l’optimisation de l’écoulement du trafic et la réduction des encombrements, en temps normal comme en situation de crise, grâce aux actions de gestion de trafic ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 61 -->
 
 - la surveillance du réseau par les agents ou de façon automatisée, qui permet de détecter rapidement les incidents et accidents et de réduire les délais d’intervention ;
 
@@ -1803,7 +1747,6 @@ b) Aménagements de sécurisation des infrastructures et de leurs équipements, 
 c) Equipements assurant l'information des usagers et la gestion du trafic.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les investissements réalisables portent donc sur les aménagements et équipements améliorant la sécurité des usagers et l’accès aux réseaux de transport en commun, mais également les aménagements de sécurisation des infrastructures et de leurs équipements, les aménagements de carrefours et les équipements assurant l’information des usagers et la gestion du trafic.
 
@@ -1830,7 +1773,6 @@ Le programme s’appuie, au niveau déconcentré, sur le réseau des directions 
 075 réceptions unitaires.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 63 -->
 
 Les DREAL assurent également la surveillance de second niveau des organismes privés qui effectuent les contrôles techniques périodiques des véhicules, véhicules légers (VL) ou poids lourds (PL). Les DREAL vérifient alors que ceux- ci effectuent les contrôles qui leur sont confiés en conformité avec les dispositions réglementaires prévues en la matière. La surveillance du système porte à la fois sur les contrôleurs et sur les installations des centres de contrôle technique selon une méthode par sondages ou de suivis particuliers selon les évaluations précédentes.
 
@@ -1853,7 +1795,6 @@ Par ailleurs, les études et travaux pré-réglementaires, nécessaires à l’�
 - le niveau sonore des véhicules.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LA LUTTE CONTRE LE NON-RESPECT DU CODE DE LA ROUTE
 
@@ -1882,7 +1823,6 @@ Ainsi, le décret n° 2018-795 du 17 septembre 2018 relatif à la sécurité rou
 Par ailleurs, les actions du programme 207 « Sécurité et éducation routières » s’inscrivent dans la lutte contre la conduite sous l’emprise d’alcool et de produits stupéfiants en organisant des campagnes de communication notamment auprès des jeunes sur les multiples risques routiers (alcool, fatigue, drogue, vitesse et risques multi- factoriels). Ces campagnes sont menées aux niveaux national et territorial dans le cadre des plans départementaux d’actions de sécurité routière (PDASR).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 65 -->
 
 Au cours du premier trimestre 2018, une campagne média d’envergure a été menée au plan national. Elle consistait en un film publicitaire qui a été diffusée au cinéma et à la télévision, pour un budget d’achat média total de 1 240 000 €
 
@@ -1911,7 +1851,6 @@ Vélivr’, porté par l’IFSTTAR et l’Université technique nationale d’At
 [^1]: 1 - Convention tripartite DSCR-IFSTTAR-CEESAR n° 2200868646 – Actualisation des principaux résultats de l’étude SAM (Stupéfiants et Accidents Mortels – ActuSAM)
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Parmi les 26 mesures annoncées par le ministre de l’intérieur en janvier 2015 figure la baisse du taux d’alcoolémie légale à 0,2 g/l sang pour les conducteurs novices. La mesure est effective depuis le 1er juillet 2015. En outre, les
 
@@ -1938,7 +1877,6 @@ Une convention visant à renforcer la sensibilisation du grand public aux effets
 La convention engage jusqu’en février 2020 les parties et met en place un kit de communication à la disposition des pharmaciens pour sensibiliser le public, lequel comprend une affiche, un film d’animation pédagogique, un dépliant destiné au public et une fiche mémo pour les pharmaciens. Ces documents rappellent les trois pictogrammes de couleur jaune, orange et rouge apposés sur les boites de certains médicaments pouvant présenter des risques pour la conduite.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 67 -->
 
 De même, le programme a contribué à renforcer les conditions de délivrance de permis de conduire. Ainsi l’arrêté du
 
@@ -1963,7 +1901,6 @@ Les kits de dépistages sanguins sont actuellement financés par les Agences Ré
 Le programme 152 « Gendarmerie nationale » participe à la répression ciblée des comportements générateurs d’accidents que sont la consommation d'alcool ou de stupéfiants. La lutte contre ces pratiques constitue un des leviers d’action de la gendarmerie pour agir contre l’insécurité routière.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 En matière d'alcool, la diversité et la multiplication des équipements (éthylotests électroniques, éthylomètres fixes ou embarqués) ont permis de réaliser  près de 9,5 millions de dépistages, et de relever 166 900 infractions pour conduite sous l’empire d’un état alcoolique (augmentation de +5.72 % par rapport à 2016).
 
@@ -1988,7 +1925,6 @@ Intervenant en appui des services mobilisés sur le terrain, l’Institut nation
 Au premier semestre 2018, 64 % des dossiers de l’INPS relatifs à la sécurité routière résultaient du recours au nouveau dispositif de dépistage par analyse salivaire.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 69 -->
 
 En matière de prévention, les 375 policiers formateurs anti drogues (PFAD) de la police nationale sensibilisent le public sur les effets des toxicomanies (drogues, alcool, médicaments). Les PFAD ont réalisé en 2017 14 873 actions de prévention, bénéficiant notamment à 434 303 élèves.
 
@@ -2005,7 +1941,6 @@ Ce dispositif est actuellement en cours de déploiement sur l’ensemble du terr
 Enfin, les réquisitions des forces de l'ordre aux fins de contrôle routier sont fréquentes. Ce renforcement des contrôles d’alcoolémie, de vitesse et de consommation de stupéfiants, sur réquisitions ou d'initiative, a démontré par le passé qu’elle participait de la baisse des accidents mortels de la circulation.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### INDICATEUR 10.1 Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool [Programme 152]
 
@@ -2052,7 +1987,6 @@ Cet indicateur permet de mesurer l’évolution de l’efficacité des contrôle
 Mode de calcul: évolution du nombre d’infractions d’alcoolémie entre l’année A et l’année A-1 / évolution du nombre d’accidents corporels dus à l’alcool entre l’année A et l’année A-1.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 71 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2103,7 +2037,6 @@ Précisions méthodologiques
 Cet indicateur permet de mesurer l’évolution de l’efficacité des contrôles de produits stupéfiants sur les accidents corporels. Plus le résultat de l’indice est supérieur à 1, plus les dépistages de produits stupéfiants sont effectués de manière pertinente (meilleur ciblage).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les données comprennent les dépistages de produits stupéfiants réalisés à l’occasion d’opérations de contrôles programmées (dépistages préventifs au moyen de kits salivaires, à la suite d’accidents routiers (souvent au moyen de prises de sang) ou après la constatation inopinée d’infractions routières. Sources des données : DCSP, DCCRS et Préfecture de Police de Paris. Mode de calcul : évolution du nombre d’infractions de conduite sous influence de produits stupéfiants entre l’année A et l’année A-1 / évolution du nombre d’accidents mortels impliquant l’usage de stupéfiants entre l’année A et l’année A-1.
 
@@ -2138,7 +2071,6 @@ La responsabilité du programme 111 incombe au directeur général du travail, q
 - l’Agence nationale pour l'amélioration des conditions de travail (ANACT).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 73 -->
 
 La contribution de la DGT s’intègre plus particulièrement dans l’axe relatif à l’amélioration des conditions de travail et de la santé au travail autour de la mise en œuvre du troisième plan santé au travail (PST3) qui fait du risque routier professionnel un des risques prioritaires pour lequel une culture de prévention volontariste doit être mise en œuvre durant la période 2016-2020.
 
@@ -2163,7 +2095,6 @@ Les travaux ainsi engagés dans le cadre de la première mesure portent sur un r
 [^2]: 2 - Source : La sécurité routière en France – Bilan de l’accidentalité de l’année 2017, Observatoire national interministériel de la sécurité routière http://www.securite-routiere.gouv.fr/la-securite-routiere/l-observatoire-national-interministeriel-de-la-securite-routiere/accidentalite-routiere/bilans-annuels
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Ces indicateurs sont en effet très attendus des acteurs de prévention puisqu’ils serviront, d’une part, à cibler les secteurs d’activité à mobiliser prioritairement et, d’autre part, seront présentés, aux représentants des branches professionnelles concernées (organisations professionnelles et organismes complémentaires) afin de les convaincre de la nécessité de mener des actions de prévention et sensibiliser les employeurs des entreprises adhérentes de la branche en question.
 
@@ -2188,7 +2119,6 @@ Dans le cadre du second volet, ils développent des actions de prévention et de
 L’ensemble de ces actions est coordonné au niveau national par la DGT avec la mise en place d’un réseau « Référents régionaux transport routier » chargé d’animer en région les agents de contrôle professionnalisés dans le contrôle du secteur du transport routier.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 75 -->
 
 Le 11 octobre 2016, un appel national en faveur de la sécurité routière a été lancé auprès des entreprises (Programme
 
@@ -2233,7 +2163,6 @@ Les principales causes d’accidents mortels demeurent la vitesse et les conduit
 GPS, DVD portable, etc.) sont également régulièrement constatés.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Pour lutter contre ces comportements à risque et encadrer les nouveaux modes de déplacement, le code de la route a fait l’objet en 2016, d’un certain nombre d’évolutions qui ont porté essentiellement sur :
 
@@ -2266,7 +2195,6 @@ Ainsi, le nombre des infractions relatives aux excès de vitesse enregistrés ho
 Près de 116 723 infractions ont été constatées par les services de la sécurité publique, soit une augmentation de 6 % environ. A Paris, le nombre des opérations de contrôle de vitesse (896 contre 735 en 2017) a permis un accroissement des infractions constatées de 26 %, avec 10 178 infraction relevées (hors CSA), contre 8 084 en 2016.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 77 -->
 
 Le traitement des procédures accidents a évolué. La direction centrale de la sécurité publique(DCSP) et la direction centrale des compagnies républicaines de sécurité (DCCRS) ont adopté l’application OODRIVE mise à disposition par l’Association pour la Gestion des Informations sur le Risque Automobile - AGIRA. Cet outil permet de dématérialiser l’envoi des procédures d’accidents de la circulation aux compagnies d’assurance. Outre le progrès technique qu’il représente dans le traitement des dossiers, ce procédé permet également d’accélérer le remboursement des victimes.
 
@@ -2293,7 +2221,6 @@ La loi du 18 novembre 2016 de modernisation de la justice a modifié le code de 
 - aux délits de défaut de permis de conduire ou de défaut d’assurance, selon des modalités devant être précisées par décret simple et par arrêté.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Cette réforme a pour objet de permettre une répression plus rapide, plus efficace et plus homogène de ces infractions, en simplifiant la procédure et les charges des juridictions, puisqu’elle évite notamment, sauf en cas de contestation devant le juge, de recourir à la procédure d’ordonnance pénale ou de poursuites devant le tribunal.  Elle prévoit la centralisation du dispositif auprès du centre national de traitement de Rennes (CNT), que gère l’Agence nationale de traitement automatisé des infractions (ANTAI) et qui, sous le contrôle de l’officier du ministère public et du procureur de la République de Rennes, recevra les procès-verbaux électronique (PVé) de constatation des infractions, adressera les
 
@@ -2322,7 +2249,6 @@ Plusieurs voies procédurales permettent aujourd’hui de sanctionner les manque
 Les compositions pénales sont des mesures alternatives, principalement utilisées pour sanctionner des conduites en état alcoolique ou sous l’emprise de stupéfiants (73%) et dans une moindre mesure, des délits « papiers » (19%). Les ordonnances pénales se partagent entre les infractions relatives à la conduite en état alcoolique ou sous l’emprise de stupéfiants (53%) le grand excès de vitesse (8%) et les délits « papiers » (36%). Enfin, les jugements prononcés en audience du tribunal correctionnel sont pour 50% des condamnations pour conduite en état alcoolique ou sous l’emprise de stupéfiants, pour 32% des condamnations pour infractions « papiers », le reste se partageant entre les infractions visant à échapper au contrôle (8%), les atteintes corporelles (6,5%), les grands excès de vitesse (2,9%) et
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 79 -->
 
 Dans trois condamnations sur dix prononcées à l’audience, l’auteur a accepté la proposition de peine qui lui a été faite par le procureur de la République, c’est la CRPC utilisée pour sanctionner la conduite en état alcoolique ou sous l’emprise de stupéfiants (64%) et les délits « papiers » (27%).
 
@@ -2364,7 +2290,6 @@ La conduite en état alcoolique représente plus de trois infractions sur quatre
 113 000 condamnations. L’évolution des peines prononcées pour cette infraction est directement liée à l’utilisation massive des procédures de compositions pénales et d’ordonnances pénales qui s’appliquent à plus de 6 infractions sur
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 10 et ne peuvent comporter que des peines d’amendes ou des mesures de substitution. Cette situation explique la progression spectaculaire des peines d’amende depuis 2003 : leur part est passée de 24% en 2003 à 50% en 2016.
 
@@ -2400,7 +2325,6 @@ S’agissant de l’amélioration de l’exécution des peines, le contentieux r
 Les condamnés pour conduite en état alcoolique sont nettement plus âgés que ceux pour infraction « papiers » : 38,5 ans en moyenne. Les moins de 25 ans ne sont que 16,4% alors que les personnes âgées de 40 ans et plus représentent 44% des condamnés. A l’inverse, les conducteurs sanctionnés pour conduite sous l’emprise de stupéfiants sont très jeunes : 46% ont moins de 25 ans.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 81 -->
 
 <!-- tableau id=p081-t136 pages=81 -->
 - **Titre** : Caractéristiques des condamnés pour conduite en état alcoolique, sous emprise de stupéfiants ou pour atteinte involontaire à la personne en 2016
@@ -2438,7 +2362,6 @@ La saisie et la confiscation des véhicules impliqués dans des infractions rout
 Le ministère de la Justice est très engagé dans la mise en œuvre des recommandations issues du comité interministériel à la sécurité routière du 2 octobre 2015, qu’il s’agisse de renforcer l’efficacité dans la recherche des infractions, notamment par la généralisation du dépistage salivaire de stupéfiants ou l’extension du contrôle automatisé à des nouvelles infractions telles que le non port du casque ou de la ceinture de sécurité
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Introduite par la loi du 26 janvier 2016 de modernisation de notre système de santé, la possibilité de permettre la caractérisation de l’infraction de conduite après usage de stupéfiants par une analyse salivaire a été introduite dans les dispositions de l’article L.325-1 du code de la route. Le décret du 24 août 2016 et l’arrêté du 13 décembre 2016, ont précisé les modalités des vérifications destinées à établir la preuve de l’usage de stupéfiants.
 
@@ -2475,7 +2398,6 @@ Des ateliers associent la DSR, l’ANTAI, la DACG, le parquet de Rennes et le CA
 La loi de modernisation de la justice du XXIe siècle a créé une infraction (contravention de 4è classe) visant à réprimer les infractions commises avec des véhicules de société. L’article L.121-6 nouveau du code de la route, dont les dispositions sont effectives depuis le 1er janvier 2017, prévoit en effet que lorsqu’une infraction à la vitesse maximale autorisée a été commise « avec un véhicule dont le titulaire du certificat d'immatriculation est une personne morale ou qui est détenu par une personne morale, le représentant légal de cette personne morale doit indiquer (…)  dans un délai de quarante-cinq jours à compter de l'envoi ou de la remise de l'avis de contravention, à l'autorité mentionnée sur cet avis, l'identité et l'adresse de la personne physique qui conduisait ce véhicule, à moins qu'il n'établisse l'existence d'un vol, d'une usurpation de plaque d'immatriculation ou de tout autre événement de force majeure.».
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 83 -->
 
 D’autres mesures sont en passe de concrétisation afin d’améliorer la répression des infractions commises par des contrevenants étrangers, par le biais de groupes de travail ayant pour objet la mise en place du permis virtuel à points, ou du fichier dit des mauvais payeurs, ou encore le recouvrement forcé des amendes à l’étranger.
 
@@ -2496,7 +2418,6 @@ L’objectif de ces stages est de sensibiliser les PPSMJ aux règles de la sécu
 Le PPR consiste à réunir un groupe d’une dizaine de personnes condamnées présentant une problématique commune liée au type de délit commis. Les participants y réfléchissent aux conséquences de leur conduite aux fins d’adapter leur comportement aux règles de vie en société. La délinquance routière constitue une thématique de PPR choisie localement par les SPIP après évaluation des besoins de son public. Des sessions sont organisées dans le cadre de ce dispositif de prise en charge.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### Formation au code de la route ou à la conduite
 
@@ -2531,7 +2452,6 @@ Le parc de radars automatiques sera constitué à la fin de l’année 2018 d’
 Pour les radars fixes, le plan de modernisation du parc lancé en 2016 s’est poursuivi en 2018. Les équipements les plus anciens sont remplacés, et la fonctionnalité du double sens est activée sur l’ensemble des axes bidirectionnels éligibles ; d’autre  part, les radars fixes classiques installés sur des axes fortement fréquentés par les poids lourds sont remplacés par des radars discriminants, dont le parc sera ainsi porté à 450 équipements à la fin de l’année 2018, et à
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 85 -->
 
 600 d’ici la fin de l’année 2019.
 
@@ -2566,7 +2486,6 @@ Elle finalisera par ailleurs, à l’échelle nationale, la mise en œuvre du pr
 Concernant le traitement des avis de contravention relevés par équipements radars, le nombre d’avis de contravention a augmenté de 6,1% entre 2016 et 2017 passant de 16,05 millions à 17,03 millions. La hausse globale du nombre de messages d’infraction (+2 % par rapport à 2016) est notamment liée à la diversification du parc de radars. Cette progression est liée  à la mise en service de nouveaux équipements (72 radars autonomes et 32 radars discriminants supplémentaires) et à l’amélioration du taux de transformation de flashs radars en avis de contravention. Cette amélioration repose également en partie sur la poursuite des partenariats mis en œuvre avec les pays européens permettant l’envoi d’avis de contravention aux contrevenants étrangers.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 En effet, une directive permet la poursuite transfrontalière des conducteurs ressortissants de l’Union européenne ayant commis des infractions routières sur le territoire français. Dans ce cadre, une procédure d’échange d’informations automatisé est d’ores et déjà opérationnelle avec, depuis juillet 2018, 16 pays de l’Union européenne (Belgique, Pays-
 
@@ -2607,7 +2526,6 @@ Mode de calcul : l’ONISR fait réaliser des mesures de vitesse sur un panel de
 Les prévisions et la cible tiennent compte de l’effet sur les comportements des usagers de la route du déploiement des radars mobiles de nouvelle génération.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 87 -->
 
 L’évolution de l’indicateur depuis 2009 est la suivante :
 
@@ -2645,7 +2563,6 @@ Pour 2019, la cible de disponibilité des radars est fixée à 93 %.
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -2688,7 +2605,6 @@ La cible prévue pour 2019 est reconduite pour 2020, soit une cible égale à 75
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 89 -->
 
 Date de mise en place des échanges de données : Luxembourg : novembre 2004 sur la base d’un accord local dans les départements 54 et 57 puis extension à l’ensemble du territoire français le 13 janvier 2016 sur la base de la directive (reprise des stocks depuis le 1er juillet 2015) Belgique : 30 juin 2012 sur la base d’un accord bilatéral Pays-Bas : 12 février 2014 (reprise des stocks depuis le 15 septembre 2013) Allemagne : 27 février 2014 (reprise des stocks depuis le 7 novembre 2013) Espagne : 29 janvier 2015 (reprise des stocks depuis 1er août 2014) Pologne : 3 août 2015 (reprise des stocks depuis le 1er janvier 2015) Roumanie : 9 novembre 2015 (reprise des stocks depuis le 1er janvier 2015) Italie : 13 janvier 2016 (reprise des stocks depuis le 1er juillet 2015) Autriche : 15 décembre 2016 (reprise des stocks depuis le 15 juin 2016) Hongrie : 3 avril 2017 (reprise des stocks depuis le 24 septembre 2016) Slovaquie : 3 avril 2017 (reprise des stocks depuis le 24 septembre 2016) République tchèque : 19 juillet 2017 (reprise des stocks depuis le 19 janvier 2017) Portugal : 1er décembre 2017 (reprise des stocks depuis le 1er juin 2017) Lituanie : 9 juillet 2018 (reprise des stocks depuis le 1er janvier 2018) Lettonie : 9 juillet 2018 (reprise des stocks depuis le 1er janvier 2018) Estonie : 9 juillet 2018 (reprise des stocks depuis le 1er janvier 2018)
 
@@ -2713,7 +2629,6 @@ Une telle dématérialisation a permis de réduire les coûts de gestion grâce 
 Par ailleurs, l’utilisation d’outils modernes et fiables pour constater l’infraction a permis de réduire les risques d’erreurs par rapport au procès-verbal manuscrit, en limitant au strict minimum les tâches de rédaction et en assurant un archivage électronique sécurisé des procès-verbaux.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Opérateur du ministère de l’intérieur financé à la fois sur le programme 753 « Contrôle et modernisation de la politique de la circulation et du stationnement routiers » et le programme 751 « Structures et dispositifs de sécurité routière », l’Agence Nationale de Traitement Automatisé des Infractions (ANTAI) a développé l’applicatif PVe, financé l’achat et la maintenance des matériels et déployé le procès-verbal électronique auprès des forces de l’ordre.
 
@@ -2736,7 +2651,6 @@ En 2017, le nombre d’avis de contravention traités par l’ANTAI pour le comp
 En 2018, le dispositif de contrôle du stationnement payant a changé pour prendre en compte la loi de modernisation de l’action publique et d’affirmation des métropoles (MAPTAM), qui dispose à son article 63, la décentralisation et la dépénalisation du stationnement payant. Cette réforme, qui offre aux collectivités la pleine compétence en matière de réglementation et de contrôle du stationnement, a impliqué la suppression de l’amende forfaitaire (PV) à 17 euros en cas de non-respect des règles de paiement du stationnement. Désormais, l’usager qui ne règle pas son stationnement payant est destinataire d’un avis de paiement de forfait de post-stationnement. Le FPS correspond à une redevance d’utilisation du domaine public que la collectivité institue et notifie en recourant, le cas échéant, à la prestation de l’ANTAI. Dans ce contexte juridique renouvelé, l’ANTAI a passé convention avec plus de 500 collectivités et notifié près de 3,5 millions de FPS au premier semestre 2018. La montée en charge de ce dispositif se poursuit au deuxième semestre 2018.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 91 -->
 
 Enfin, les prévisions 2019 tiennent compte de l’impact des contraventions pour non désignation des conducteurs par les personnes morales conformément à la loi n°2016-1547 du 18 novembre 2016 de modernisation de la justice du
 
@@ -2771,7 +2685,6 @@ La cible prévue pour 2019 est reconduite pour 2020, soit une cible égale à 96
 Une cible de 100 % ne peut être poursuivie dans la mesure où le taux demeure tributaire de la saisie initiale des données effectuées lors de la verbalisation ainsi que des retours d’informations des fichiers d’immatriculation interrogés.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Sécurité routière DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -2806,7 +2719,6 @@ Une cible de 100 % ne peut être poursuivie dans la mesure où le taux demeure t
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité routière DPT 93 -->
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -2831,7 +2743,6 @@ Les stages de sensibilisation à la sécurité routière
 En vue d’apporter une réponse pénale adaptée aux infractions routières, le législateur a consacré une nouvelle sanction sous la forme d’un stage de sensibilisation à la sécurité routière . Ces stages peuvent constituer une obligation prononcée dans le cadre de mesures probatoires (sursis avec mise à l’épreuve - SME, sursis avec obligation d’accomplir un travail d’intérêt général - STIG, ajournement avec mise à l’épreuve - AME) ou constituer une modalité d’exécution de la peine de travail d’intérêt  général (TIG). Ils peuvent également être proposés aux personnes bénéficiant d’une mesure d’aménagement de peine (placement sous surveillance électronique – PSE, libération conditionnelle - LC, semi-liberté - SL, placement extérieur - PE).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Sécurité routière DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 L’objectif de ces stages est de sensibiliser les PPSMJ aux règles de la sécurité routière. Ils sont principalement organisés en milieu ouvert et associent des partenaires institutionnels (parquets, services de police ou de gendarmerie, services de sécurité civile, etc.), ainsi que des partenaires associatifs ou des auto-écoles. Le service pénitentiaire d’insertion et de probation (SPIP) assure essentiellement, dans ce cadre, un rôle de pilotage et de conception de l'action.
 
@@ -2868,7 +2779,6 @@ Le programme 111 relève du ministère du travail, de l’emploi et du dialogue 
 - la lutte contre le travail illégal.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité routière DPT 95 -->
 
 Outre les actions financées par le programme 111 décrites dans le texte qui précède, il convient de noter que le ministère du travail contribue également à la politique transversale de la sécurité routière en siégeant :
 
@@ -2903,7 +2813,6 @@ L’ESR est sanctionnée par l’attestation de première éducation à la route
 L’APER a fait l’objet d’une rénovation définie par la circulaire n° 2016-153 du 12 octobre 2016 pour tenir compte des nouveaux programmes, de la mise en place du cycle 3 et assurer une meilleure continuité pédagogique entre l’école et le collège. Cette attestation est délivrée aux élèves du cycle 3 au terme d’un enseignement des règles essentielles de sécurité. Elle est téléchargeable et éditable à partir de l’application nationale LSU (Livret scolaire unique).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Sécurité routière DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Un document pédagogique d’accompagnement, disponible sur Éduscol, a été élaboré et mis à disposition des enseignants. Il propose une progressivité des apprentissages du cycle 1 au cycle 3 et des compétences prévues par les programmes scolaires ainsi qu’une série de situations et de projets possibles à mettre en œuvre.
 
@@ -2934,7 +2843,6 @@ Dans le second degré, comme dans le premier degré, l’ESR s’inscrit dans l�
 Le caractère obligatoire de l’apprentissage des règles de sécurité routière, quel que soit le lieu de scolarisation ou de formation du jeune, est renforcé par le caractère obligatoire des attestations scolaires de sécurité routière de premier et de second niveau (ASSR1 – ASSR2) au collège, et l’attestation de sécurité routière (ASR). L’organisation de cette dernière est financée avec le soutien du programme 207 « sécurité et éducation routières ». L’arrêté interministériel du
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité routière DPT 97 -->
 
 25 mars 2007 précise les modalités d’organisation et de délivrance de ces attestations.
 
@@ -2975,7 +2883,6 @@ DSR. Les conclusions de cette étude qui portait sur l’impact des actions de s
 Cette mesure à destination des entrants en lycée et CFA publics est portée localement par le réseau des coordonnateurs académiques et correspondants départementaux sécurité routière, respectivement désignés par la rectrice ou le recteur d’académie et l’inspectrice ou l’inspecteur d’académie, directrice ou directeur académique des services de l'éducation nationale (IA-DASEN).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Sécurité routière DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### EVALUATION DES CREDITS CONSACRES à LA POLITIQUE DE SÉCURITÉ ROUTIERE
 
@@ -3010,7 +2917,6 @@ La valorisation financière est réalisée en coûts moyens complets sur la base
 - l’activité consacrée à la sécurité routière des effectifs assurant des missions polyvalentes au sein des brigades territoriales.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité routière DPT 99 -->
 
 <!-- tableau id=p099-t164 pages=99 -->
 - **Titre** : EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE (159)
@@ -3040,7 +2946,6 @@ Ces opérateurs, placés sous la tutelle de la direction de la recherche et de l
 Le programme 159 « Expertise, information géographique et météorologie » ne porte pas de crédits destinés à la politique de sécurité routière, mais contribue à cette politique transversale par le biais du CEREMA, partenaire de la délégation à la sécurité routière.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Sécurité routière DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p100-t164 pages=100 -->
 - **Titre** : JUSTICE JUDICIAIRE (166)
@@ -3071,7 +2976,6 @@ En ce qui concerne les dépenses de personnel, la détermination de la masse sal
 En ce qui concerne les dépenses hors titre 2, elles comprennent les dépenses permettant d'assurer le fonctionnement du tribunal (fonctionnement courant et dépenses immobilières de l'occupant).
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité routière 101 DPT -->
 
 On constate une hausse de 6 % des dépenses consacrées à la politique transversale entre 2017 et 2018. Cette progression s'explique par la hausse des dépenses de titre 2 (+6 %) et des dépenses de fonctionnement courant
 
@@ -3104,7 +3008,6 @@ Le programme contribue à l’effort de la Nation en faveur de la sécurité rou
 Les crédits ont été utilisés pour la location de centres de contrôles aux fins de réception des véhicules  et des études et travaux pré-réglementaires, nécessaires à l’évolution des dispositions administratives et techniques de la réception des véhicules à moteur et de leurs équipements, visent à introduire dans le droit communautaire et la réglementation technique européenne et internationale les propositions prioritaires des experts nationaux et les argumentaires scientifiques correspondants du point de vue de la sécurité des véhicules et de leurs équipements.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Sécurité routière DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p102-t151 pages=102 -->
 - **Titre** : POLICE NATIONALE (176)
@@ -3139,7 +3042,6 @@ L’indice d’efficacité des opérations de contrôle de vitesse a été suppr
 Si la lutte contre la vitesse reste un enjeu pour les forces de police, elle ne peut plus être un indicateur de performance adapté.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité routière 103 DPT -->
 
 ### EVALUATION DES CREDITS CONSACRES A LA POLITIQUE DE SÉCURITÉ ROUTIERE
 
@@ -3174,7 +3076,6 @@ Les établissements et services chargés de la mise en œuvre du programme 182 c
 4Il s’agit d’établissements et services sociaux et médico-sociaux (ESSMS) régis par le code de l’action sociale et des familles (CASF), à l’exception des SEAT, des SEEPM et du SECJD.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Sécurité routière DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 La DPJJ se donne pour ambition de garantir la continuité du parcours éducatif de chaque jeune pris en charge 5, en renforçant l’individualisation de son projet au regard de ses besoins évalués et identifiés avec la nécessaire adaptabilité des organisations mises en places par les structures éducatives.
 
@@ -3205,7 +3106,6 @@ Dans les domaines des transports, de la construction, de l’aménagement et des
 5Note d’orientation du 30 septembre 2014 complétée par les notes la déclinant
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité routière 105 DPT -->
 
 ### EVALUATION DES CREDITS CONSACRES A LA POLITIQUE DE SÉCURITE ROUTIERE
 
@@ -3242,7 +3142,6 @@ La priorité de la politique nationale des transports est de répondre aux préo
 Le programme « Infrastructures et services de transports » (IST) regroupe l'ensemble des moyens de l'État concourant à cette politique. Celle-ci repose sur une stratégie fondée sur l’optimisation du système de transport existant et l’amélioration de sa performance (énergétique, desserte des territoires). Le programme participe à la  mise en œuvre de ces priorités en œuvrant à la fois sur les infrastructures et les services de transports routiers, ferroviaires, fluviaux, portuaires, maritimes et aéroportuaires, mais aussi à travers la sécurité, la sûreté et la régulation des secteurs économiques concernés, à l’exception de la sécurité du transport maritime qui relève du programme « Affaires maritimes » et du secteur aérien qui fait l’objet du budget annexe « Contrôle et exploitation aériens ».
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Sécurité routière DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### EVALUATION DES CREDITS CONSACRES A LA POLITIQUE DE SÉCURITÉ ROUTIERE
 
@@ -3279,7 +3178,6 @@ Le programme 204 relève du ministère des affaires sociales et de la santé. Il
 - la sécurité sanitaire.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité routière 107 DPT -->
 
 ### EVALUATION DES CREDITS CONSACRES À LA POLITIQUE DE SÉCURITÉ ROUTIERE
 
@@ -3312,7 +3210,6 @@ Le programme 207 relève du ministère de l’Intérieur. Il est sous la respons
 L’intégralité des crédits du programme 207 est considérée comme mobilisée en faveur de la politique de sécurité routière.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Sécurité routière DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p108-t172 pages=108 -->
 - **Titre** : SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE (214)
@@ -3347,7 +3244,6 @@ La convention de partenariat pour l’éducation à la sécurité routière lian
 En outre, le ministère de l’Education nationale contribue à l’effort interministériel en mettant un inspecteur d’académie, conseiller technique à la disposition de la DSR.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité routière 109 DPT -->
 
 ### EVALUATION DES CREDITS CONSACRES A LA POLITIQUE DE SÉCURITÉ ROUTIERE
 
@@ -3384,7 +3280,6 @@ Les dépenses HT2 correspondent principalement aux dépenses d’action sociale 
 SDASAP-DRH), de formation (dépenses de formation et d’organisation des concours) et aux dépenses d’immobilier (au prorata de la surface occupée par la DSR dans l’immeuble Garance). Ces dépenses sont relativement stables sur la période considérée.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Sécurité routière DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p110-t176 pages=110 -->
 - **Titre** : CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES (217)
@@ -3421,7 +3316,6 @@ ETP mettant en œuvre l'action 203-13 « Soutien, régulation, contrôle et séc
 Action 217-23 « Personnels œuvrant pour les politiques des programmes "énergie, climat et après-mines" » : 48,5 % des ETP mettant en œuvre les politiques des programmes "énergie, climat et après-mines" sont considérés comme participant de près ou de loin à la mise en œuvre de la politique de sécurité routière.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité routière 111 DPT -->
 
 <!-- tableau id=p111-t172 pages=111 -->
 - **Titre** : SPORT (219)
@@ -3452,7 +3346,6 @@ A compter de 2018, les fédérations doivent présenter un plan trisannuel sur l
 Outre les crédits consacrés à cette politique, de nombreux bénévoles sont engagés dans la mise en œuvre d’actions de sensibilisation. Le chiffrage repose donc sur une quote-part de 4 % des grands plans d’actions comprenant une dimension sécurité routière. A ce titre, les montants de 2019 présentés sont stables par rapport à 2018.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Sécurité routière DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p112-t164 pages=112 -->
 - **Titre** : ADMINISTRATION TERRITORIALE (307)
@@ -3483,7 +3376,6 @@ L'évaluation financière repose sur les dépenses de personnel des agents qui p
 La mise en œuvre du plan « préfectures nouvelle génération » (PPNG) en 2017 a  entraîné une baisse des effectifs dans les guichets en charge des droits à conduire au sein des préfectures, minorant ainsi le montant des crédits alloués à la politique de sécurité routière à compter de 2018.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité routière 113 DPT -->
 
 <!-- tableau id=p113-t151 pages=113 -->
 - **Titre** : MOYENS MUTUALISÉS DES ADMINISTRATIONS DÉCONCENTRÉES (333)
@@ -3522,7 +3414,6 @@ La baisse constatée entre la LFI 2018 et le PLF 2019 de l’estimation des cré
 Le programme 751 « Radars » relève du ministre de l’intérieur. Il est placé sous la responsabilité du délégué à la sécurité routière. Ce programme a pour finalité la lutte contre l’insécurité routière afin de réduire le nombre de personnes tuées ou blessées sur les routes en France. Il couvre l’action et les moyens mis en œuvre par l’État dans le cadre du système de contrôle automatisé, à l’exception des moyens humains nécessaires à la mise en œuvre des dispositifs mobiles et des moyens humains de l’État alloués au traitement automatisé des infractions. Le programme est financé par une fraction du produit des amendes forfaitaires dressées dans le cadre du contrôle automatisé.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Sécurité routière DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 En 2017, ce programme a fusionné avec le programme 752 « Fichier national du permis de conduire » dédié à la gestion des droits à conduire (permis de conduire à points) et s’intitule « Structures et dispositifs du contrôle routier ».
 
@@ -3559,7 +3450,6 @@ L’intégralité des crédits du programme 753 est considérée comme mobilisé
 Le programme 754 relève du ministre de l’intérieur. Il est placé sous la responsabilité du directeur général des collectivités locales. Ce programme permet le reversement d’une partie des recettes encaissées par l’État, au titre des amendes de police relatives à la circulation routière, aux collectivités territoriales, pour lutter contre la violence routière et améliorer les conditions de circulation.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité routière 115 DPT -->
 
 La mise en place d’une politique efficiente en matière de sécurité routière est ainsi obtenue grâce aux projets innovants liés aux infrastructures routières et aux modes de transport financés par un grand nombre de collectivités territoriales. Les communes, EPCI et départements sont libres de choisir les opérations à financer en fonction des besoins prioritaires qu’ils identifient au plan local.
 
@@ -3568,7 +3458,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 Comme en 2018, l’intégralité des crédits du programme 754 est considérée comme mobilisée en faveur de la politique de sécurité routière. En effet, les investissements réalisables portent sur les aménagements et équipements améliorant la sécurité des usagers et l’accès aux réseaux de transport en commun, mais également les aménagements de sécurisation des infrastructures et de leurs équipements, les aménagements de carrefours et les équipements assurant l’information des usagers et la gestion du trafic. L’intégralité de ces opérations participe à l’objectif global de lutte contre l’insécurité routière.
 
 <!-- p. 117 -->
-<!-- entete-page: ANNEXES -->
 
 # Sécurité routière
 
@@ -3577,7 +3466,6 @@ Comme en 2018, l’intégralité des crédits du programme 754 est considérée 
 ### SÉCURITÉ ROUTIÈRE
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Sécurité routière DPT ANNEXES PLF 2019 -->
 
 ### TABLE DE CORRESPONDANCE DES OBJECTIFS DU DPT ET DES OBJECTIFS DES PAP
 

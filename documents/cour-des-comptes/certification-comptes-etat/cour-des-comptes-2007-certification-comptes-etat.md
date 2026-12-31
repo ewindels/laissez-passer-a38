@@ -91,7 +91,6 @@ M. Benhaïm, Mme Brimaud, M. Carreno, Mme Chaudron, MM. Clappier, Descolonges, D
 « Exécution du budget et comptes de l’Etat » sous la présidence de M. Babusiaux, en présence de M. Alventosa, conseiller maître, rapporteur général, MM. De Mourgues, Mayaud, Houri, Bertrand, Monier, Thérond, Pannier, Lefas, Gauron, Mme Saliou, MM. Tournier, Vachia, Lefèbvre, Hayez, Mme Briguet, conseillers maîtres, membres de la formation interchambres, et de M. Filippini, avocat général.
 
 <!-- p. 5 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 1 -->
 
 # Introduction
 
@@ -106,7 +105,6 @@ Le troisième document, prévu par le 3° de l’article 58 de la LOLF, est le r
 Le 29 mai 2007, la Cour des comptes s’est prononcée, pour la première année, sur la régularité, la sincérité et la fidélité du compte général de l’État, arrêté au 31 décembre 2006. La certification était assortie de treize réserves substantielles.
 
 <!-- p. 6 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 Les normes internationales d’audit auxquelles la Cour se réfère prévoient qu’une opinion sans réserve ne peut être émise si des difficultés significatives ont été identifiées. Celles-ci peuvent être de deux ordres :
 
@@ -129,7 +127,6 @@ Le champ de la certification
 La certification délivrée par la Cour ne porte, au stade actuel, que sur les comptes annuels de l’Etat en tant que personnalité juridique et pas encore sur des comptes consolidés qui auront pour objet d’intégrer aux comptes de l’Etat ceux de l’ensemble des entités placées sous son contrôle. Elle ne s’applique actuellement qu’aux états financiers issus de la comptabilité générale et notamment au compte de résultat et au bilan que le Parlement doit approuver, aux termes de l’article 37 de la LOLF ; elle ne vise donc pas à donner une assurance raisonnable sur les deux autres résultats que le Parlement arrête en loi de règlement, à savoir le montant définitif des recettes et des dépenses budgétaires de l’exercice et le montant définitif des ressources et des charges de trésorerie présenté dans un tableau de financement, bien que ce dernier ait toutes les caractéristiques d’un état financier.
 
 <!-- p. 7 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 3 -->
 
 Bien que largement réalisée, la réconciliation entre les données de la comptabilité des recettes et des dépenses budgétaires et celles de la comptabilité générale de l’Etat ne permet pas d’expliquer tous les éléments de passage d’une comptabilité à l’autre. En outre, il reste impossible de rapprocher les consommations d’autorisations d’engagements au plan budgétaire et les engagements constatés en comptabilité générale.
 
@@ -142,7 +139,6 @@ En rapprochant les règles de la comptabilité de l’Etat de celles qui sont ap
 L’enjeu ultime de la réforme comptable est l’utilisation du nouveau vecteur d’information financière que constitue la comptabilité générale, fondée sur une approche patrimoniale exhaustive et exacte des droits et obligations de l’Etat, qui lui permet d’anticiper ses charges futures, d’optimiser sa gestion patrimoniale et de mesurer le coût complet des politiques qu’il met en œuvre, seul ou en liaison avec d’autres administrations publiques. La certification des comptes a pour objet d’en garantir la fiabilité.
 
 <!-- p. 8 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 La prise en compte du contexte de la certification
 
@@ -159,7 +155,6 @@ Le plan de l’acte de certification
 La première partie de l’acte de certification énonce la position de la Cour sur les comptes de l’Etat de 2007. La deuxième partie en précise les motivations. La troisième rend compte des vérifications opérées par la Cour, conformément aux dispositions de l’article 58-5° de la LOLF.
 
 <!-- p. 9 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 5 -->
 
 ## I - Position de la Cour sur les comptes de l’État de 2007
 
@@ -174,7 +169,6 @@ I.3. Le périmètre comptable de l’État comprend tous les services, établiss
 I.4. Le compte général de l’État est établi, conformément à l’article 30 de la loi organique précitée, sur le fondement des principes et règles comptables applicables aux entreprises sous réserve des spécificités de l’État. Ces règles et principes ont été énoncés dans le recueil des normes comptables de l’État approuvé par arrêté du 21 mai 2004 et modifié par arrêtés du 17 avril 2007 et du 13 mars 2008 après avis du comité des normes de comptabilité publique. Deux nouvelles normes sont applicables pour la première fois au titre de l’exercice 2007, d’une part les méthodes comptables, changements d’estimations comptables et corrections d’erreurs, d’autre part les évènements postérieurs à la clôture des comptes.
 
 <!-- p. 10 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 I.5. La responsabilité de la tenue et de l’établissement des comptes de l’Etat incombe aux comptables publics, qui veillent à la sincérité des enregistrements comptables et au respect des procédures conformément à l’article 31 de la loi organique précitée. Cette exigence de qualité comptable suppose la mise en place d'un dispositif de contrôle interne et d’audit interne effectif et efficace tant chez les ordonnateurs que chez les comptables et la présentation sincère d'états financiers ne comportant pas d'anomalies significatives, que celles-ci résultent de fraudes ou d'erreurs. Elle inclut également le choix et l'application de méthodes comptables appropriées ainsi que la détermination d'estimations comptables raisonnables en la circonstance.
 
@@ -189,7 +183,6 @@ I.9. Ces vérifications ont également été conduites selon les normes internat
 I.10. Les vérifications ont été planifiées et réalisées afin de recueillir tous les éléments probants utiles sur les comptes et sur les informations financières données en annexe et d’apprécier les principes comptables suivis et les estimations significatives retenues pour l’arrêté du compte général de l’Etat en vue d’obtenir une assurance raisonnable que les états financiers ne comportent pas d’anomalies significatives.
 
 <!-- p. 11 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 7 -->
 
 I.11. Le choix des vérifications mises en œuvre, y compris l'évaluation des risques inhérents et de contrôle, relève du jugement professionnel du certificateur.
 
@@ -208,7 +201,6 @@ a) Levée des limitations, désaccords et incertitudes ayant fondé trois des r�
 I.15. La Cour considère tout d’abord que les limitations et désaccords qui justifiaient sur les comptes de 2006 la formulation de trois réserves substantielles concernant les contrats d’échange de taux d’intérêt, le réseau routier national et les comptes des Pouvoirs publics, ont disparu et que la part des incertitudes qui subsistent a été réduite à un niveau acceptable pour le certificateur.
 
 <!-- p. 12 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 b) Limitations
 
@@ -227,7 +219,6 @@ I.20. Un désaccord porte sur le montant des actifs du ministère de la défense
 I.21. La Cour reconduit sur les comptes de 2007 le constat d’un désaccord portant sur la valeur des participations financières de l’Etat dans les « opérateurs » de politiques publiques (plus de 56 Md €) : leur recensement demeure déficient, leurs comptes ne donnent pas toujours une image fidèle de leur patrimoine et sont arrêtés dans un nombre encore important de cas après l’établissement du compte général de l’Etat.
 
 <!-- p. 13 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 9 -->
 
 I.22. L’absence de valorisation de l’effet des déficits fiscaux de droit commun susceptibles d’être reportés en avant constitue également un désaccord, qui se double d’une incertitude forte liée à l’application dégradée du référentiel comptable applicable aux flux et aux soldes des comptes de produits régaliens.
 
@@ -246,7 +237,6 @@ I.28. Ni l’exhaustivité du recensement ni la correcte valorisation des risque
 I.29. La faiblesse des procédures d’inventaire et la mise en œuvre incorrecte des normes comptables sont à l’origine d’une incertitude concernant certains comptes d’actifs et de passifs (immobilisation dites « non ventilées », produits constatés d’avance par l’Etat au titre des cofinancements d’immobilisations, logiciels produits en interne).
 
 <!-- p. 14 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 #### 2 - Conséquences sur la position
 
@@ -263,7 +253,6 @@ I.33. La Cour a aussi vérifié les états budgétaires utiles à la bonne compr
 I.34. En revanche, la Cour n’a pas conduit de vérifications sur le rapport de présentation du compte général de l’Etat qui, de par son statut de rapport de gestion, ne relève pas du champ de la certification ni sur le mémento sur les comptes de l’Etat qui est un document pédagogique.
 
 <!-- p. 15 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 11 -->
 
 ## II - Motivations détaillées de la position
 
@@ -282,7 +271,6 @@ II.4. L’Agence France Trésor a réalisé d’importants travaux de documentat
 II.5. Ces modifications et l’engagement pris par l’administration de faire auditer, au cours de l’exercice 2008, la portée et l’effectivité de ces travaux par un expert distinct de l’auditeur contractuel de l’Agence France Trésor permettent à la Cour de lever, au titre de l’exercice 2007, le désaccord qui avait fondé sa réserve substantielle sur les comptes de 2006.
 
 <!-- p. 16 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### Le réseau routier national
 
@@ -309,7 +297,6 @@ entretien du réseau routier ;
 audit interne sans attendre la mise en place à partir de 2009 d’un nouveau système d’information et de gestion du réseau routier national.
 
 <!-- p. 17 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 13 -->
 
 #### Les comptes des Pouvoirs publics
 
@@ -324,7 +311,6 @@ II.13. L’intégration des comptes des deux Assemblées dans le compte généra
 II.14. L’examen limité que quatre cabinets d’audit ont conduit sous la responsabilité du Conseil supérieur de l’Ordre des experts comptables sur les comptes de l’Assemblée nationale et du Sénat s’est rapproché d’un audit contractuel. Il a porté sur le bilan d’ouverture, sur le dispositif de contrôle interne mis en place au sein de chaque Assemblée et sur les comptes arrêtés au 31 décembre de l’exercice. En outre le Sénat a fait évaluer par un cabinet d’actuaires ses engagements de retraite conformément à la norme n°13 sur les engagements à mentionner dans l’annexe ; pour sa part, l’Assemblée nationale a décidé d’engager une procédure analogue au titre des comptes de l’exercice 2008. Le compte 1) Cf. arrêts du 5 novembre 1965 (Recueil Lebon, p. 586) et du 7 avril 1975 (p. 220).
 
 <!-- p. 18 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 rendu des vérifications opérées est repris dans la partie III du présent acte de certification. La Cour a notamment eu connaissance de la synthèse des recommandations faites par deux cabinets d’audit sur le dispositif de contrôle interne mis en place par les services du Sénat et l’a versée à ses dossiers de travail.
 
@@ -337,7 +323,6 @@ II.17. Enfin, conformément à la décision du Président de la République, la 
 II.18. En conséquence, les conditions sont réunies pour lever, au titre des comptes de l’Etat de 2007, les limitations et incertitudes qui avaient conduit à formuler une réserve substantielle sur les comptes des Pouvoirs publics.
 
 <!-- p. 19 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 15 -->
 
 ### B - Limitations, désaccords et incertitudes fondant des réserves sur les comptes de 2007
 
@@ -356,7 +341,6 @@ a) La trajectoire des systèmes et les progrès accomplis
 II.23. Le projet Chorus a pour objet de rassembler dans un système d’information intégré les fonctionnalités des applications interministérielles de gestion de la dépense, des recettes non fiscales et de comptabilité, d’inventaire du parc immobilier ainsi que des applications ministérielles de gestion financière. Son déploiement qui commencera au
 
 <!-- p. 20 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 1er juillet 2008 devrait notamment permettre une meilleure intégration de l’information comptable dans les systèmes actuels, limitant le retraitement manuel des données. Les avancées essentielles liées à cette intégration ne seront toutefois effectives qu’au terme de la mise en production du système cible Chorus, soit 2011 au mieux. Durant la période transitoire, il sera nécessaire de doter Chorus d’une interface permettant de convertir les données comptables au format actuel. Par ailleurs, le déploiement du projet de Refonte du Système de Paiement (RSP) de Copernic qui assurera la gestion du recouvrement de l’ensemble des impôts ne débutera pas avant 2012 et le projet ONP ne sera pas disponible avant 2014.
 
@@ -371,7 +355,6 @@ II.26. L'insuffisante intégration des systèmes d’information actuels engendr
 II.27. La conception souvent ancienne et inadaptée des applications oblige à de nombreux retraitements des données, de leur création jusqu’à leur comptabilisation finale. Ainsi, l’inadaptation des systèmes d’information logistique du ministère de la défense aux exigences de la comptabilité générale nécessite un retraitement des données qui en sont issues. La nature de ces retraitements ne permet pas de s’assurer de l’exhaustivité et de la correcte valorisation des immobilisations et des stocks comptabilisés à l’actif du bilan de l’Etat.
 
 <!-- p. 21 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 17 -->
 
 II.28. Les travaux de l'administration, consistant à développer des identifiants communs entre l’application de comptabilité générale (CGL) et les applications « remettantes » améliorent l’accès au chemin de révision. Toutefois, ils ne sont pas achevés à la fin 2007 et ne permettent pas à eux seuls de maîtriser l’ensemble des risques inhérents à l’insuffisante intégration des systèmes, ainsi que l’illustrent les exemples suivants :
 
@@ -396,7 +379,6 @@ c) Le manque de référentiels uniques et partagés
 II.29. L’insuffisance de référentiels communs à l’ensemble des systèmes et des utilisateurs ne garantit pas le traitement comptable homogène de données de même nature. A titre d’exemple, le recensement et la valorisation des créances non fiscales par les différents utilisateurs de l’application REP qui assure le suivi du recouvrement des produits divers de l’Etat ne sont pas fondés sur un processus automatique et commun à l’ensemble des utilisateurs de l’application. Faute d’un niveau suffisant de contrôles bloquants, de champs de saisie obligatoires, de contrôles de cohérence, d’une normalisation et d’une sécurisation adéquate des enregistrements, l’application Orchidée ne garantit pas le recensement uniforme et systématique des mesures d’intervention devant donner lieu à l’inscription de charges ou de provisions.
 
 <!-- p. 22 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 II.30. De même, les restitutions du ministère de la défense se révèlent hétérogènes, les services s’appuyant sur les données issues de leurs systèmes d’information logistique, qui appliquent des seuils de restitution particuliers, adaptés aux seuls besoins de suivi logistique des biens immobilisés ou stockés.
 
@@ -413,7 +395,6 @@ II.33. Les vérifications réalisées par la Cour doivent s’appuyer sur des ou
 II.34. L’infocentre India LOLF devrait en théorie constituer le principal outil. La disponibilité et la qualité des données de l’infocentre ont été sensiblement améliorées en 2007. Toutefois, cet outil présente encore d’importantes limites. Le périmètre de l’infocentre est insuffisamment étendu. Ses caractéristiques ne permettent pas d’effectuer au niveau national l’ensemble des requêtes utiles au certificateur. En outre, certaines requêtes issues d’India LOLF ne sont pas réconciliées avec les données comptables ; c’est notamment le cas de l’assiette de calcul de la provision pour dépréciation des créances non fiscales.
 
 <!-- p. 23 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 19 -->
 
 II.35. L’absence de traçabilité des mouvements enregistrés dans l’application REP, la faible disponibilité de son module de restitution statistique et l’hétérogénéité des procédures de contrôle du recouvrement dans les trésoreries générales, ne permettent pas de fiabiliser les données relatives au caractère recouvrable des créances non fiscales.
 
@@ -426,7 +407,6 @@ II.38. L’insuffisante fiabilité du codage des enregistrements dans l’applic
 II.39. La production d’états de restitution exploitables dans le cadre des travaux de certification constitue un élément déterminant du chemin de révision et de la valorisation de certaines écritures d’inventaire. En dépit des efforts consentis par l’administration, elle reste insuffisante dans certaines applications. A titre d’exemple, la multiplicité et la conception des états de gestion dans MEDOC ne permet pas d’assurer un contrôle satisfaisant des écritures comptabilisées dans CGL.
 
 <!-- p. 24 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 e) Conclusion
 
@@ -445,7 +425,6 @@ II.43. Globalement, les dispositifs de contrôle interne comptable et financier,
 II.44. Au cours de l’exercice 2007, une étape significative a été franchie en termes de conception, de développement et de compréhension de l’utilité des dispositifs de contrôle interne comptable et financier. S’appuyant généralement sur les outils proposés par la direction générale de la comptabilité publique et dans le cadre d’une démarche structurée et planifiée au moyen des plans d’action ministériels, les ministères ont poursuivi les travaux de documentation du contrôle interne et, dans un certain nombre de cas, ont tiré des conséquences organisationnelles de ces travaux en reconfigurant, par exemple, les chaînes de dépense ou en améliorant les modalités de recensement et de suivi des litiges. Les effets positifs des actions de renforcement des dispositifs de contrôle interne réalisées par la direction générale du trésor et de la politique économique constituent une illustration notable de cette dynamique.
 
 <!-- p. 25 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 21 -->
 
 II.45. De même, a pu être constatée une extension du périmètre des dispositifs de contrôle interne vers l’amont des actes de gestion, notamment dans le cadre de démarches de renforcement de la qualité juridique des actes. L’apport du contrôle interne à l’amélioration de la gestion et sa contribution à la performance sont mieux perçus dans de nombreux ministères. Toutefois, les travaux conduits au cours de l’exercice 2007 ne commenceront, dans de nombreux cas, à faire sentir leurs effets que sur les comptes des exercices 2008 et suivants.
 
@@ -454,7 +433,6 @@ II.46. Les constats opérés par la Cour au sein du ministère de la défense il
 II.47. Les limites du contrôle hiérarchisé de la dépense (CHD) qui est exercé depuis 2004 par les comptables publics lors du paiement des dépenses et est fondé sur une modulation des contrôles en fonction des risques patrimoniaux liés à la nature des opérations et aux pratiques des ordonnateurs en constituent une autre illustration. Les vérifications de la Cour auprès des trésoreries générales font apparaître des écarts par rapport aux règles nationales de retour au contrôle exhaustif qui ne sont pas toujours justifiés par une analyse des risques. Des erreurs persistantes de codification des dépenses sur marchés par les ordonnateurs et des lacunes dans les contrôles de supervision ont été relevées. Il ressort également d’un contrôle sur pièces, sur la base d’un échantillon statistique probant des mandats et dossiers de liquidation, un défaut de traçabilité de la certification du « service fait » sur les mandats (dans 60 % des cas de l’échantillon) et une sous-estimation du taux d’erreurs d’imputation comptable. La Cour a ainsi relevé un taux d’erreurs d’imputation (3,64%, dont 0,62% significatives) sensiblement supérieur à celui qui résulte du CHD (taux unique de 0,44%). Cet écart montre que le dispositif du CHD, qui poursuit ses propres finalités, ne recense pas les erreurs d’imputation comptable avec une fiabilité suffisante compte tenu des moyens mis en œuvre.
 
 <!-- p. 26 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 b) L’audit interne
 
@@ -471,7 +449,6 @@ II.52. Le ministère du budget, des comptes publics et de la fonction publique d
 II.53. Les deux ministères ont affirmé leur intention de mettre en place en 2008 un comité d’audit ayant compétence sur l’ensemble des directions. Il sera présidé par le secrétaire général et composé de toutes les directions et corps de contrôle des deux ministères. Il disposera des trois services d’audit interne cités ci-dessus.
 
 <!-- p. 27 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 23 -->
 
 II.54. Au sein du ministère de la défense, l’audit interne s’est développé au niveau du commissariat de l’air mais n’est pas encore opérationnel sur l’ensemble du périmètre ministériel au cours de l’exercice 2007. Toutefois, fin 2007, un comité d’audit, rattaché au ministre et présidé par le chef du contrôle général des armées, a été créé. Son secrétariat permanent a la charge de formaliser, en 2008, le référentiel d’audit interne ministériel. Les auditeurs internes ont commencé leurs travaux au cours du premier trimestre 2008. Cette structuration de la fonction d’audit interne ministériel constitue une évolution positive du dispositif d’évaluation et de maîtrise des risques comptables et financiers.
 
@@ -488,7 +465,6 @@ II.58. Des avancées importantes ont été enregistrées dans les travaux de la 
 2) 186 Md€ avec le patrimoine immobilier du ministère de la défense
 
 <!-- p. 28 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 II.59. Plusieurs catégories de biens qui étaient exclues du bilan de clôture 2006 du fait de leur absence totale ou partielle dans les systèmes d’information ont été intégrées au bilan de l’exercice 2007. Il en est ainsi notamment des coques et des stocks à bord des bâtiments de la marine, des avions en attente de démantèlement, des stocks de l’armée de terre gérés par la SIMMAD (structure intégrée de maintien en condition opérationnelle des matériels aéronautiques de la défense, et de certaines pièces de rechange de la DCMAT (direction centrale du matériel de l’armée de terre). En outre, les vecteurs des missiles stratégiques livrés aux armées ont été pris en compte. Au total, l’impact des augmentations de périmètre relatives aux matériels militaires peut être estimé à partir des données du département comptable ministériel à 5,3 Md€ en valeur brute et à 1 Md€ en valeur nette au 31 décembre 2007.
 
@@ -503,7 +479,6 @@ II.62. Malgré l’extension en 2007 du périmètre de recensement, plusieurs ca
 II.63. Trois satellites figurent dans les comptes. Un quatrième satellite fera l’objet d’une comptabilisation en 2008. Des matériels placés au plus près des utilisateurs finaux, d’autres qui n’ont pas de nomenclature OTAN et que les systèmes d’information logistiques ne permettent pas de recenser, ne sont pas encore comptabilisés. Il en est de même des immobilisations en service dans la marine (hors navires) et notamment des engins portuaires, bancs d’essais, matériels roulants. Enfin certains actifs « secrets » devront être recensés, au moyen de procédures de restitution spécifiques adaptées aux exigences de sécurité nationale.
 
 <!-- p. 29 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 25 -->
 
 II.64. En l’absence de reconstitution des coûts de développement sur les programmes d’armement terminés avant le 1er janvier 2006, le périmètre des immobilisations incorporelles en service liées aux programmes d’armement, qui s’élève actuellement à 20,5 Md€, n’est pas exhaustif.
 
@@ -520,7 +495,6 @@ II.68. Très généralement, les équipements et stocks sont valorisés sur la b
 II.69. Dans certains cas, il s’agit de valeurs estimées (argus, catalogues de matériels…), partiellement auditables. Dans les autres cas, pour les biens antérieurs à 2006, les factures s’avèrent, en pratique, très difficiles à retrouver ; pour les acquisitions de 2006 et 2007, les documents justificatifs ne sont pas systématiquement collectés. De plus, les systèmes d’information logistiques sont souvent inaptes à valoriser les stocks selon l’une des deux méthodes prévues par la norme n° 8 : méthode du coût moyen unitaire pondéré ou méthode du premier entré - premier sorti.
 
 <!-- p. 30 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 II.70. Seulement cinq types d’équipements, pour une valeur brute d’environ 9 Md€, ont été valorisés dans les inventaires au 31 décembre 2007 selon des coûts unitaires calculés par la délégation générale pour l’armement (DGA), alors que le ministère s’était engagé à ce que ces valeurs soient prises en compte à chaque arrêté comptable pour l’ensemble des équipements en service issus d’un programme ayant été évalué par la DGA, par une méthode analytique. Le ministère avait annoncé à la Cour qu’il analyserait, en 2007, quelques opérations d’armement d’un volume substantiel terminées avant début 2006, ce qui n’a pu être fait.
 
@@ -537,7 +511,6 @@ c) Les programmes d’armement en cours
 II.75. Le montant des équipements et des développements militaires en cours s’élève au bilan de clôture 2007 à 25,7 Md€, dont 15,5 Md€ pour les immobilisations corporelles et 10,2 Md€ pour les immobilisations incorporelles. Ces immobilisations sont en grande partie produites par la DGA.
 
 <!-- p. 31 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 27 -->
 
 II.76. L’évaluation au bilan de clôture 2007 de ces immobilisations ainsi que celle des immobilisations incorporelles en service issues des programmes d’armement de la DGA en cours de réalisation, ont été effectuées à partir d’une estimation de la DGA arrêtée au 1er janvier de l’année, à laquelle ont été ajoutés les mouvements budgétaires enregistrés au cours de l’année, bien que ceux-ci soient irréconciliables avec la méthode de comptabilisation de la DGA. Ainsi, les données comptables de fin d’exercice ne correspondent pas à l’estimation du coût des opérations d’armement réalisée par la DGA au 31 décembre 2007.
 
@@ -554,7 +527,6 @@ II.81. Par ailleurs, les engagements pris par la DGA sur les moyens humains à m
 II.82. La méthode cible de comptabilisation des programmes d’armement par la DGA est fondée sur l’analyse des marchés et vise l’identification des charges, des encours d’immobilisations corporelles et incorporelles et la valorisation de livrables principaux. Cette méthode, qui repose sur une analyse auditable des coûts d’acquisition des matériels d’armement, présente cependant dans sa version actuelle le défaut de ne pas permettre de valoriser l’ensemble des immobilisations et stocks produits dans le cadre d’une opération d’armement, et qui sont ensuite inscrits dans les inventaires des armées ou mis à disposition des industriels (bancs d’essais, simulateurs, pièces de rechange principales, lots de rechange, lots d’outillage…). Elle ne permet pas non plus de valoriser les composants d’une immobilisation complexe, dans la perspective d’une modification de la norme n° 6 qui introduirait une comptabilisation par composants.
 
 <!-- p. 32 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 II.83. En attendant le déploiement complet de cette méthode et la systématisation des fiches d’imputation budgétaro-comptable, deux méthodes transitoires ont été proposées. Pour les principales opérations d’armement, les documents de suivi de nature budgétaire ne permettent qu’une estimation dégradée des encours et des livrables principaux. Cette méthode, bien que reposant sur des données budgétaires non fiabilisées, permet cependant d’appréhender les masses économiques à recenser. Pour l’ensemble des autres opérations, la méthode globale qui est mise en œuvre ne repose sur aucune base statistique fiable et est à l’origine de très fortes incertitudes.
 
@@ -569,7 +541,6 @@ II.86. Comme en 2006, les flux budgétaires annuels et les fichiers d’inventai
 II.87. Les principes d’imputation budgétaire ne sont pas encore harmonisés entre services, et entre les inventaires en fin d’exercice et les flux de l’année, dans l’attente de la généralisation des fiches d’imputation budgétaire et comptable. Cette situation se traduit par la constitution en fin d’exercice de comptes dits « non ventilés » et non justifiés, qui regroupent des flux qui n’ont pu être rapprochés, et par des corrections globales imputées dans le bilan d’ouverture afin d’ajuster les comptes au 31 décembre 2007 sur les données des fichiers d’inventaires informatisés de fin d’exercice.
 
 <!-- p. 33 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 29 -->
 
 II.88. En conséquence, les corrections d’erreurs imputées au bilan d’ouverture ne sont pas intégralement identifiées et justifiées, contrairement aux termes de la norme n° 14, et les soldes d’entrée et les flux des comptabilités auxiliaires ne coïncident pas avec la balance générale.
 
@@ -586,7 +557,6 @@ e) Le référentiel comptable
 II.93. Le ministère de la défense s’était engagé, pour l’année 2007, à réaliser, en liaison avec la direction générale de la comptabilité publique, des travaux concernant l’harmonisation des seuils de comptabilisation qui diffèrent entre le suivi des matériels dans les systèmes d’information logistique, les règles de comptabilisation à l’actif applicables dans les fichiers d’inventaires, et l’imputation comptable des flux budgétaires. Cet engagement n’a pas encore été tenu.
 
 <!-- p. 34 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 II.94. Il s’était également engagé à clarifier les modalités de traitement comptable des actifs militaires concernant les opérations d’armement conduites en coopération internationale, les dépenses ultérieures de gros entretien, de grandes visites et de rénovations majeures, le traitement des fins de vie et les principes de comptabilisation en immobilisations ou en stocks des missiles et pièces de rechange principales. Il devait en outre participer aux réflexions relatives à la comptabilisation des immobilisations par composants, aujourd’hui non inscrite dans la norme n° 6. Les discussions effectivement engagées entre le ministère de la défense et la direction générale de la comptabilité publique, en 2007, sur ces différents sujets de traitement comptable n’ont abouti à aucune décision formelle se traduisant par une instruction comptable applicable aux comptes de 2007.
 
@@ -603,7 +573,6 @@ II.97. Les engagements du ministère de la défense doivent être actualisés et
 II.98. La norme comptable n°7 définit les opérateurs des politiques de l’Etat comme des entités dotées de la personnalité juridique (établissements publics, GIP, associations, etc.), exerçant une activité non-marchande sous le contrôle étroit de l’Etat qui leur apporte un financement majoritaire. Au 31 décembre 2007, 802 opérateurs sont recensés dans le compte général de l’Etat (contre 789 au 31 décembre 2006). Les participations que l’Etat détient dans ces entités sont inscrites à l’actif de son bilan pour un montant de 56,1 Md€ après prise en compte des écarts d’équivalence au 31 décembre 2007 (contre 53,7 Md€ au
 
 <!-- p. 35 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 31 -->
 
 31 décembre 2006). Elles représentent environ un tiers de ses immobilisations financières.
 
@@ -632,7 +601,6 @@ II.102. La qualité des comptes d’une grande majorité d’opérateurs reste t
 II.103. Les comptes de nombre d’opérateurs ne donnent pas une image fidèle de leur patrimoine. Le recensement, l’évaluation et la valorisation, dans leurs comptes, des biens qui leur sont remis en dotation par l’État présentent des insuffisances significatives (universités Paris IV et XI, Etablissement public du domaine et musée national de Versailles, etc.). Sur une première vague prévue de 77, seuls 8 opérateurs ont pu conduire le chantier de fiabilisation à son terme et 18 partiellement. Des pratiques divergentes dans l’application des règles comptables sont fréquemment relevées (date de comptabilisation, modalités d’amortissement etc.).
 
 <!-- p. 36 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 II.104. Des incertitudes significatives ont été décelées dans le recensement des passifs et des risques liés à l’activité de ces établissements et des engagements contractés dans le cadre de conventions pluriannuelles (Centre national d’études spatiales, Centre national de la recherche scientifique, Institut national de la santé et de la recherche médicale, Agence nationale pour la recherche, etc.). Sur ces sujets, des différences importantes de traitement comptable ont été relevées entre opérateurs (Agence de financement des infrastructures de transport de France, Agence nationale pour la rénovation urbaine, Agences de l’eau, etc.).
 
@@ -647,7 +615,6 @@ c) Le recensement des opérateurs
 II.107. Les modalités d’établissement de la liste des entités qualifiées d’opérateurs altèrent la qualité de leur recensement. En témoignent les nombreuses anomalies identifiées dans le compte général de l’Etat au 31 décembre 2007 (entités répondant aux critères normatifs définissant la qualité d’opérateur mais non recensées ou, à l’inverse, ne répondant pas aux critères mais dont la qualité d’opérateur est maintenue).
 
 <!-- p. 37 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 33 -->
 
 II.108. Le recensement présente des faiblesses en termes d’outils (absence de base de données), de méthode (absence de recoupement avec d’autres listes d’entités pouvant répondre aux critères, comme les organismes divers d’administration centrale en comptabilité nationale ou les associations subventionnées par l’Etat) et de contrôle interne (défaut de traçabilité des décisions de classement). Ces insuffisances expliquent que l’administration ait été, dans l’impossibilité de justifier plusieurs mouvements d’entrée et de sortie du périmètre intervenus au cours de l’exercice 2007 et, de fournir une analyse du respect des critères de classement en réponse à une liste, soumise par la Cour, de 50 entités non recensées au 31 décembre 2007.
 
@@ -664,7 +631,6 @@ II.112. Le ministère du budget, des comptes publics et de la fonction publique 
 II.113. Un échange de lettres entre la Cour, la MAEC et le Contrôle général économique et financier devrait intervenir prochainement afin de mettre en place des procédures d’audit interne des opérateurs.
 
 <!-- p. 38 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 #### 5 - Les produits régaliens
 
@@ -681,7 +647,6 @@ II.117. Or, les déficits sont connus de l’administration, car ils sont porté
 II.118. Les effets des déficits fiscaux reportables en avant doivent donc être traduits dans les comptes de l’État pour une part qui devra être estimée et qui correspondra à la diminution de produits fiscaux qui en résultera l’année de leur imputation par le redevable.
 
 <!-- p. 39 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 35 -->
 
 II.119. Le comité des normes de comptabilité publique a créé un groupe de travail ad hoc. L’administration a présenté en annexe une information relative aux déficits imputés sur les trois dernières années. Cette information reste limitée à l’impôt sur les sociétés, ne fournit que la moyenne des trois dernières années et ne valorise pas l’effet des déficits susceptibles d’être reportés en avant.
 
@@ -696,7 +661,6 @@ II.122. Au regard de l’ensemble des critères d’audit qui fondent la certifi
 II.123. En matière de comptabilisation des flux de produits à recevoir, l’administration ne se conforme que partiellement au principe de rattachement à l’exercice prévu par les normes, en raison d’une disponibilité non immédiate de l’information dans les systèmes d’information des impôts des professionnels (MEDOC) et des particuliers (ILIAD). Les écritures de produits à recevoir ne sont que très rarement issues des données déclaratives gérées dans ces systèmes, comme y conduirait la bonne application de la norme. L’exploitation systématique des données d’encaissements introduit une limite opérationnelle : celle de la période à retenir en vue du recensement. L’utilisation de cette méthode, sans prise en compte suffisante de la grande diversité du fait générateur des contributions collectées, conduit aux approximations constatées sur la comptabilisation des produits à recevoir en matière de rattachement à l’exercice dont il résulte une incertitude.
 
 <!-- p. 40 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 II.124. Les manquements aux règles de présentation nuisent à la compréhension des états financiers et entravent le contrôle des comptes concernés. Ainsi l’administration ne se conforme pas aux règles présidant aux écritures de dotation et de reprise des provisions pour litiges liés aux impôts des professionnels comme des particuliers. En opérant une compensation de ces écritures sur l’exercice, elle sous-évalue les montants des charges et des produits dans le compte de résultat. Le mode de comptabilisation des provisions retenu en matière de dépréciation des créances des redevables professionnels, aboutit à l’inverse à surévaluer les dotations et les reprises à hauteur de 5,9 Md€. De même, les obligations fiscales en l’acquit des droits d’enregistrement et du paiement de l’impôt de solidarité sur la fortune par les particuliers ne sont pas comptabilisées et présentées en diminution des produits bruts fiscaux de ces impôts. Enfin, les créances brutes et les provisions relatives aux pénalités sont valorisées et comptabilisées en masse au moment de la clôture (5,1 Md€), sans qu’il soit possible au producteur des comptes d’en assurer la ventilation par nature d’imposition, ce qui obère le contrôle de ce stock de créances.
 
@@ -707,7 +671,6 @@ II.126. L’insuffisante formalisation de certaines procédures et certaines mé
 II.127. La justification des comptes constitue une étape fondamentale du contrôle de la qualité comptable. Elle est le préalable à la réalisation de revues analytiques pertinentes, qui ont fait défaut pour le contrôle de la comptabilisation des flux liés à l’impôt. Elle garantit la maîtrise de l’information comptable dans toutes ses dimensions : valorisation, rattachement à l’exercice, présentation. Or, pour de nombreuses écritures, les justifications nécessaires n’ont été ni fournies spontanément au certificateur ni disponibles auprès du producteur des comptes, et ont dû être recherchées auprès des ordonnateurs, voire reconstituées par le certificateur. En particulier, les comptes de charges et de produits des impôts professionnels et particuliers, lorsqu’ils sont alimentés par le jeu des écritures automatisées, sont systématiquement exclus du périmètre des travaux de justification. La notion de justification des comptes retenue par l’administration s’attache essentiellement à la validation d’écritures individuelles, sans qu’il soit procédé aux analyses exhaustives et étayées des soldes, qui incombent à l’ordonnateur et au producteur des comptes.
 
 <!-- p. 41 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 37 -->
 
 II.128. Ce biais dans la justification des comptes induit des limitations importantes dans les contrôles exercés par le producteur des comptes sur la qualité de l’information fournie par l’ordonnateur, comme dans les travaux du certificateur. La Cour a constaté plusieurs défauts de comptabilisation (mauvaises imputations comptables ou erreurs arithmétiques de calcul) que le suivi de bonnes pratiques et le respect de la chaîne des contrôles comptables, de l’enregistrement des écritures à la révision organisée des comptes, auraient permis d’éviter.
 
@@ -720,7 +683,6 @@ c) Conclusion
 II.131. L’ensemble de ces éléments conduit la Cour à formuler une réserve substantielle sur la comptabilisation des produits régaliens au 31 décembre 2007.
 
 <!-- p. 42 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### 6 - Les immobilisations spécifiques
 
@@ -731,7 +693,6 @@ II.133. Pour 2007, le ministère du budget, des comptes publics et de la fonctio
 II.134. Ces réflexions n’ont pas pour effet de rendre les normes comptables en vigueur inapplicables. Elles conduisent même à considérer que le dispositif prévu par les normes n°5 et 6 est susceptible d’évoluer dans le sens de la comptabilisation d’actifs très significatifs dans les comptes de l’Etat. Il importe d’autant plus dans ce contexte que les actifs, dont la comptabilisation a déjà été prévue par les normes en vigueur, soient effectivement inscrits au bilan. A ce titre, les deux constats essentiels effectués sur les comptes 2006 sont reconduits en 2007.
 
 <!-- p. 43 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 39 -->
 
 a) Les immobilisations corporelles spécifiques
 
@@ -746,7 +707,6 @@ c) Conclusion
 II.137. Dès lors, malgré les avancées de l’exercice 2007, la Cour constate qu’il résulte des deux points précédents un désaccord et une incertitude substantiels sur l’exhaustivité et la valorisation des actifs de l’Etat. Enfin, la Cour relève que le tableau de dénombrement des concessions par grande catégorie qui figure désormais en annexe au CGE a été produit au certificateur très tardivement, ce qui a fortement limité les travaux de vérification qui ont pu être effectués.
 
 <!-- p. 44 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### 7 - Le compte des procédures publiques gérées par la Coface et la section des fonds d’épargne centralisés à la Caisse des dépôts et consignations
 
@@ -761,7 +721,6 @@ II.140. Conformément aux normes comptables de l’Etat, le critère du contrôl
 II.141. Le ministère de l’économie, de l’industrie et de l’emploi et le ministère du budget, des comptes publics et de la fonction publique ne partagent pas cette analyse. Ils considèrent que la Coface agit en son nom propre et pour le compte de l’Etat, en tant que commissionnaire. Ils en concluent à la nécessité de retracer le compte des opérations garanties par l’Etat dans les comptes de la Coface, d’une manière distincte permettant de refléter sa nature spécifique. Le désaccord était donc caractérisé dès l’année dernière.
 
 <!-- p. 45 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 41 -->
 
 II.142. Les deux ministères se sont attachés à respecter les engagements qu’ils avaient pris et qui avaient été mentionnés dans l’acte de certification. Ainsi les prélèvements opérés par l’Etat sur la trésorerie du compte s’opèrent désormais dans un cadre défini par la loi de finances. A ce titre, 2,5 Md€ ont été prélevés en cours d’année 2007 conformément à la loi de finances initiale, et 400 M€ supplémentaires en application de la loi de finances rectificative. En outre, les conditions du maintien de la liquidité du compte seront désormais fixées par la nouvelle convention financière entre l’Etat et la Coface, en cours de finalisation. Cependant, le bilan du compte de procédures publiques ne figure plus dans l’annexe du CGE, sans pour autant être repris dans l’annexe aux comptes de la Coface, ce qui marque un recul de l’information financière. Enfin, la production tardive des états financiers du compte de procédures publiques gérées par la Coface ne permet pas à la Cour d’en disposer dans des délais compatibles avec la certification des comptes de l’Etat pour 2007.
 
@@ -776,7 +735,6 @@ et consignations
 II.145. La Caisse des dépôts et consignations (CDC) a notamment pour mission de centraliser et de gérer des fonds issus de divers produits d’épargne. Elle  est classée dans les comptes de l’Etat 2007, s’agissant de sa section générale, parmi les participations de l’Etat non contrôlées. Cette situation est conforme aux critères généraux de reconnaissance du contrôle énoncés par la norme n°7 du recueil des normes comptables de l’Etat relative aux immobilisations financières. Mais c’est au travers de la section des fonds d’épargne que la Caisse joue un rôle essentiel dans le financement du logement social et de la rénovation urbaine, mission générale qui entre dans le cadre d’une politique publique.
 
 <!-- p. 46 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 II.146. Comme en 2006, la Cour considère que l’exclusion de la section des fonds d’épargne du périmètre des participations de l’Etat ne se justifie pas, car elle a pour effet de minorer la valeur des entités contrôlées et non contrôlées figurant à l’actif du bilan de l’Etat. Le ministère de l’économie, de l’industrie et de l’emploi considère qu’aucun des critères énumérés par la norme comptable de l’Etat n° 7, justifiant cette intégration, n’est réuni.
 
@@ -789,7 +747,6 @@ II.149. Selon la Cour, les critères de contrôle de la norme n°7 placent les f
 II.150. En revanche, l’Etat fixe les emplois des fonds d’épargne et certaines règles de placement des actifs financiers. Il a imposé la constitution de fonds de réserve et de garantie soumis à des règles prudentielles spécifiques qui ont pour but de protéger le budget général contre la mise en jeu de sa garantie. Il peut mettre fin au mécanisme de centralisation des fonds d’épargne. Il retire de cette activité un avantage économique significatif (prélèvement sur les fonds de réserve et de garantie de la Caisse nationale d’épargne et des caisses d’épargne, prélèvement sur les autres fonds d’épargne disposant de ressources disponibles). Enfin, il supporte en dernier ressort le risque de transformation de dépôts à vue en prêts à très long terme dont le taux d’intérêt ne peut être modulé en fonction du risque sur l’emprunteur.
 
 <!-- p. 47 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 43 -->
 
 II.151. A la suite de la réserve émise sur les comptes de l’Etat de 2006, le ministère de l’économie, de l’industrie et de l’emploi s’est engagé à clarifier les relations entre l’Etat et la CDC, gestionnaire sous mandat dans le pilotage de la gestion des fonds d’épargne. Le Gouvernement a annoncé en 2008 la réforme du livret A et du financement du logement social. Il a examiné les conséquences qui pourraient en résulter quant aux modalités de centralisation des dépôts dans les fonds d’épargne. Dans l’attente du vote de la loi de modernisation de l’économie, dont le projet a été adopté en conseil des ministres et est en cours d’examen au Parlement, aucune décision n’a cependant été prise quant à la clarification du cadre institutionnel dédié à la gestion des fonds d’épargne. Le ministère a indiqué qu’il attendait cette clarification pour en tirer les conséquences au plan comptable. En tout état de cause, au 31 décembre 2007, les comptes de la section des fonds d’épargne de la CDC ne sont toujours ni retracés dans ceux de l’Etat, ni consolidés avec ceux de la CDC.
 
@@ -804,7 +761,6 @@ II.153. Un désaccord substantiel résulte de l’exclusion du périmètre du bi
 II.154. La Cour a formulé, au titre de l’exercice 2006, une réserve substantielle fondée sur l’absence d’exhaustivité et de fiabilité des passifs d’intervention comptabilisés par l’Etat dans sa mission de régulateur économique et social. Conformément à ses engagements, le ministère du budget, des comptes publics et de la fonction publique a fortement mobilisé les ministères gestionnaires des mesures d’intervention, de manière à mieux recenser les engagements de l’Etat en la matière. Des progrès importants ont ainsi été accomplis. La norme n°2 a été modifiée. Le périmètre des passifs comptabilisés au 31 décembre 2007 a très sensiblement augmenté.
 
 <!-- p. 48 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 II.155. Au 31 décembre 2007, le total des charges d’intervention, après prise en compte des modifications demandées par la Cour, s’élève à 150,9 Md€ et le montant des passifs d’intervention à 43,2 Md€ de provisions pour charges et 11,2 Md€ de charges à payer et dettes non financières.
 
@@ -831,7 +787,6 @@ b) Le recensement et la valorisation des passifs d’intervention
 II.158. Conformément à ses engagements, l’administration a consenti un effort important en vue de recenser, dispositif par dispositif, les passifs d’intervention et de déterminer, pour chacune des mesures étudiées, le fait générateur et le mode de comptabilisation de l’engagement de l’État. Cette démarche constitue un progrès indéniable. Elle a permis de réaliser, pour 42 dispositifs identifiés par les ordonnateurs comme présentant des risques importants, des fiches d’analyse détaillées, partagées entre le producteur des comptes et les ministères gestionnaires, identifiant le fait générateur des engagements de l’Etat et les modalités de comptabilisation des passifs correspondants. Il s’agit d’un progrès significatif sur la voie d’une meilleure prise en compte des passifs d’intervention. La forte progression des provisions pour charges d’intervention, comptabilisées à hauteur de 29,5 Md€ au 31 décembre 2006 et qui atteignent 43,2 Md€ au 31 décembre 2007 démontre combien ce travail d’analyse et de recensement était nécessaire.
 
 <!-- p. 49 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 45 -->
 
 II.159. Le champ des mesures analysées n’est pas encore suffisamment représentatif de l’ensemble des passifs d’intervention. Ce périmètre devrait progresser en 2008. Le producteur des comptes a accepté les demandes d’ajustement les plus significatives adressées par la Cour, mais celle-ci n’est toujours pas en mesure de se prononcer avec une assurance raisonnable sur l’exhaustivité des passifs d’intervention comptabilisés à la fin de l’exercice. Il subsiste ainsi des incertitudes concernant le recensement et la valorisation des forfaits d’externats et des bourses sur critères sociaux financés par l’Etat et les engagements envers les bailleurs sociaux au titre des aides à la pierre.
 
@@ -842,7 +797,6 @@ II.161. La Cour rappelle à cet égard que les engagements pris par les opérate
 II.162. Certaines créances détenues par la France sur les pays pauvres très endettés font l’objet de contrats de désendettement et de développement ayant pour objet le remboursement des dettes en contrepartie du financement de projets de lutte contre la pauvreté. Ces opérations s’apparentent à des annulations de dettes. Leur traitement comptable ne correspond pas de manière satisfaisante à la nature des opérations visées et à la teneur des conventions conclues. Les dépréciations des créances actuellement comptabilisées devraient être remplacées par des provisions pour charges d’intervention. Ce reclassement, qui porte sur des enjeux potentiellement significatifs, traduirait plus fidèlement la réalité du don accordé par la France.
 
 <!-- p. 50 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 c) L’information financière sur les passifs d’intervention
 
@@ -859,7 +813,6 @@ e) L’identification du fait générateur de l’engagement de l’Etat
 II.166. La norme comptable de l’État n°2 relative aux charges est imprécise en ce qui concerne la définition du fait générateur de la constatation de la charge. La notion « d’acte attributif » est souvent difficile à déterminer et mal adaptée à un grand nombre de mesures d’aides sociales gérées, pour le compte de l’Etat, par les organismes de sécurité sociale et d’assurance chômage. L’allocation aux adultes handicapés, les allocations de solidarité ou les aides au logement constituent ainsi des engagements pris par l’Etat en application de conditions législatives et réglementaires de portée générale.
 
 <!-- p. 51 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 47 -->
 
 II.167. Ces dispositifs sociaux non conventionnels se traduisent par des décisions individuelles susceptibles de valoir pour plusieurs exercices mais soumises à des révisions périodiques, liées notamment à des critères de ressources. L’une des interprétations possibles de la norme n°2 est d’enregistrer pour ce type de dispositifs pris en charge par l’Etat soit des provisions pour charges, soit des engagements hors bilan. Or, ces dispositifs ne figurent actuellement à aucun de ces titres dans les états financiers. Leur spécificité justifie qu’une réflexion sur l’adaptation de la norme n°2 soit engagée.
 
@@ -874,7 +827,6 @@ II.169. La Cour a formulé, dans le cadre de la certification des comptes de l�
 II.170. Le patrimoine foncier et les constructions en service de l’Etat figurent dans ses comptes au 31 décembre 2007 pour une valeur nette comptable de 57,2 Md€ contre 49,1 Md€ à fin 2006. Pour l’essentiel cette évaluation repose sur des valeurs de marché à l’exception de certains biens atypiques (palais de justice, installations militaires spécifiques ou de très grande superficie…) en raison de l’absence de références de valorisation par rapport au marché. Les immeubles classés et certains biens spécifiques sont évalués à l’euro symbolique. D’autres biens comme les établissements pénitentiaires sont évalués au coût de remplacement déprécié.
 
 <!-- p. 52 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 II.171. A la suite de la réserve de la Cour sur les comptes de 2006, l’administration a pris quatre engagements principaux : 1/ évaluer sur place les biens  ayant fait l’objet de travaux réceptionnés en 2006 ou dont la surface a évolué de façon significative ; 2/ fiabiliser le recensement et l’évaluation du parc immobilier non contrôlé par l’Etat ; 3/ fiabiliser les données caractéristiques des biens dans le cadre de l’extension du mécanisme des loyers budgétaires ; 4/ mettre en place un dispositif permettant d’améliorer le recoupement entre l’inventaire du patrimoine immobilier de l’Etat et la base cadastrale.
 
@@ -887,7 +839,6 @@ II.173. Le recensement et l’évaluation du parc immobilier dépendent de la te
 II.174. La Cour note que la mise en place en 2009 du module immobilier du système Chorus pourrait se traduire par une meilleure intégration des données et une extension des fonctionnalités du dispositif actuel (procédures d’évaluation, suivi des mises en service, gestion par immeuble). La nécessité n’en demeure pas moins de tenir les engagements pris en vue de fiabiliser, à partir des outils existants, les informations relatives au parc dont dépendent l’exhaustivité et la correcte valorisation du patrimoine immobilier dans les comptes de l’Etat.
 
 <!-- p. 53 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 49 -->
 
 b) Les procédures d’inventaire et de valorisation
 
@@ -904,7 +855,6 @@ d) Conclusion
 II.178. En dépit de la trajectoire de fiabilisation engagée en 2007, l’interprétation inappropriée du référentiel comptable et l’insuffisante qualité des outils et des procédures d’inventaire continuent de faire peser une incertitude substantielle sur la valorisation et l’exhaustivité du parc immobilier inscrit au bilan de l’Etat au 31 décembre 2007.
 
 <!-- p. 54 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### 10 - Les comptes de trésorerie
 
@@ -921,7 +871,6 @@ II.182. Conformément au dispositif de contrôle interne qui leur est applicable
 II.183. L’audit d’un échantillon représentatif de postes comptables centralisateurs a révélé qu’une part significative d’entre eux n’était pas en mesure de communiquer des états de rapprochement chiffrés et documentés permettant de garantir et tracer cet ajustement, portant sur des enjeux financiers significatifs.
 
 <!-- p. 55 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 51 -->
 
 II.184. Or, cette traçabilité est fondamentale dans une logique d’information comptable et de certification. En conséquence, au regard des masses financières considérées, la formalisation de cet ajustement au niveau des trésoreries générales est nécessaire, comme la Cour l’avait recommandé dans son rapport sur les comptes de 20053.
 
@@ -942,7 +891,6 @@ II.189. Il en résulte une limitation à l’étendue des diligences du certific
 3) Cf. recommandation 46 page 32.
 
 <!-- p. 56 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 c) La trésorerie des formations militaires
 
@@ -959,7 +907,6 @@ d) Les  enregistrements comptables infra annuels
 II.194. Les écritures comptables enregistrées en cours d’année au débit ou au crédit de certains comptes de banque dans les livres du Trésor ne respectent pas certains principes définis dans les instructions comptables de l’Etat et le plan comptable général. Contrairement aux prescriptions du référentiel comptable applicable, les relevés bancaires ne sont pas systématiquement saisis en intégralité dès leur réception. Ainsi, les écritures passées en date comptable J au compte de banque retracent soit les opérations du relevé du jour J, soit les opérations du relevé du jour J-1. Elles concernent parfois des opérations plus anciennes. Le traitement comptable des relevés transmis par la Banque de France n’est pas harmonisé entre toutes les trésoreries générales. La chronologie des opérations n’est pas respectée.
 
 <!-- p. 57 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 53 -->
 
 II.195. En trésorerie générale, le compte à la Banque de France est scindé en plusieurs codes identifiant la nature des flux qui l’impactent. Chaque jour, les trésoreries sont donc destinataires de plusieurs relevés Banque de France, correspondant à chacun de ces codes. Les méthodes d’enregistrement de ces relevés varient d’une trésorerie générale à l’autre. Ainsi, les opérations peuvent être cumulées et enregistrées sous une seule écriture sans distinction du code auquel elles se rapportent. Les libellés des enregistrements comptables sont trop souvent imprécis. Ils ne permettent alors ni d’apprécier la nature des opérations imputées au débit ou au crédit du compte, ni d’identifier les références de la pièce justificative qui les appuie, en contradiction avec les exigences de qualité du plan comptable général4. La qualité du chemin de révision n’est pas assurée.
 
@@ -974,7 +921,6 @@ II.197. La gestion des risques revêt pour l’Etat, comme pour toute entité é
 4) Article 420-2 : « tout enregistrement comptable précise l’origine, le contenu et l’imputation de chaque donnée, ainsi que les références de la pièce justificative qui l’appuie »
 
 <!-- p. 58 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 des juridictions nationales, communautaires ou internationales. Toutefois, la constatation d’une provision pour risques n’est pas subordonnée au déclenchement préalable d’une procédure contentieuse. En effet, la notion de risque inhérent à l’activité de l’Etat et identifié comme tel ne se limite pas à cette seule condition.
 
@@ -991,7 +937,6 @@ II.201. Les systèmes d’information utilisés par les services juridiques des 
 II.202. Le périmètre de ce recensement diffère d’un ministère à l’autre. La procédure de recensement des litiges au niveau déconcentré mise en place par le ministère de la jeunesse, des sports et de la vie associative et le ministère de santé et de la solidarité n’a pas complètement abouti du fait de délais restreints ou de données insuffisamment fiables. C’est également le cas d’un grand nombre de préfectures qui n’ont pas mis en œuvre cette procédure sur l’exercice
 
 <!-- p. 59 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 55 -->
 
 2007, dont certaines sont concernées par des enjeux potentiellement significatifs. Parmi celles qui ont procédé au recensement des litiges, les règles de provisionnement ne sont pas toujours conformes à la procédure définie par le producteur des comptes et déclinée par l’administration centrale. Les contentieux liés à l’action en recouvrement du Trésor public, ne sont pas inclus dans le périmètre de recensement. Aucun service à compétence interministérielle, bénéficiant d’une vision exhaustive des affaires en cours à la clôture des comptes, ne recense l’ensemble des contentieux portés devant la Cour européenne des droits de l’homme (CEDH).
 
@@ -1006,7 +951,6 @@ c) Conclusion
 II.205. Il résulte de ces constats une incertitude quant à l’exhaustivité du recensement et à la valorisation des risques donnant lieu à la comptabilisation de provisions dans les comptes 2007 de l’Etat.
 
 <!-- p. 60 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 #### 12 - Autres inventaires d’actifs et de passifs
 
@@ -1025,7 +969,6 @@ II.210. Elle est établie sur le fondement de l’addition, année après année
 II.211. La valeur brute de ces immobilisations est passée de 15,7 Md€ dans le bilan d’ouverture 2006, à 12,7 Md€ dans le bilan de clôture 2007. La part des comptes non ventilés a fortement décru au sein des autres immobilisations corporelles, hors matériels militaires, passant de 69 % en balance d’ouverture 2006 à 54 % en balance de clôture 2007. La Cour n’a recueilli aucun élément justifiant une telle évolution.
 
 <!-- p. 61 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 57 -->
 
 II.212. La Cour note l’intention manifestée par le producteur des comptes de proposer des pistes d’amélioration du suivi comptable de ces immobilisations « non ventilées », passant notamment par une segmentation plus détaillée des périmètres immobilisés, dans l’objectif, à terme, d’apurer ces comptes afin d’en permettre la disparition du bilan de l'Etat. En l’attente de la définition d’un calendrier et d’une méthodologie précise, adaptée à la comptabilisation de biens unitaires nombreux et de faible valeur, la Cour rappelle la nécessité d’asseoir celle-ci sur des inventaires physiques et l’évaluation annuelle des entrées et sorties.
 
@@ -1038,7 +981,6 @@ II.214. Le producteur des comptes s’était engagé à conduire des travaux en 
 II.215. Dans l’attente du résultat des travaux de recensement et d’analyse engagés par l’administration, la Cour relève une incertitude sur les montants des produits constatés d’avance comptabilisés au titre des cofinancements d’immobilisations au 31 décembre 2007. Les données disponibles ne permettent pas de chiffrer précisément la sous-estimation de ce passif.
 
 <!-- p. 62 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 c) Les logiciels produits en interne.
 
@@ -1055,7 +997,6 @@ d) Conclusion
 II.220. L’application incorrecte du référentiel comptable, l’insuffisante appropriation par les gestionnaires des notions nécessaires à la mise en œuvre des procédures comptables et la faiblesse des procédures d’inventaire créent une incertitude sur l’exhaustivité et la valorisation de plusieurs actifs et passifs figurant au bilan de l’Etat au 31 décembre 2007.
 
 <!-- p. 63 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 59 -->
 
 ## III - Compte rendu des vérifications sur les comptes de 2007
 
@@ -1070,7 +1011,6 @@ III.4. Le calendrier d’établissement des comptes est déterminé par la LOLF,
 III.5. Le calendrier d’élaboration du projet de loi de règlement constitue une contrainte majeure, qui s’impose à l’administration comme au certificateur. Les délais d’établissement du compte général de l’Etat ne permettent ni aux ordonnateurs ni aux comptables de procéder à des contrôles donnant au producteur des comptes les moyens de fiabiliser, dans des conditions de sécurité satisfaisantes, les états financiers, notamment les opérations d’inventaire qui concourent à leur établissement. Le certificateur devrait, pour sa part, pouvoir disposer d’un délai plus long afin d’étendre le champ de ses vérifications, dans un ensemble aussi considérable et complexe que l’État. La mise à disposition de la Cour, le 13 mars 2008, d’une première balance stabilisée exploitable et l’extension au 8 avril 2008 de la date fixée par l’administration pour la réception des dernières demandes de correction constituent des progrès.
 
 <!-- p. 64 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Ces derniers demeurent insuffisants. En effet, la Cour n’a bénéficié que de 17 jours ouvrés (26 jours francs), pour mener ses vérifications finales, qui exigent la mise en œuvre de procédures lourdes de réception et de traitement des données comptables et de communication de pièces justificatives produites dans l’ensemble des services de l’État.
 
@@ -1087,7 +1027,6 @@ III.9. Les vérifications intermédiaires ont été menées au sein des 15 minis
 III.10. La partie transversale comprenait deux volets. Le premier portait sur l’analyse de l’organisation comptable ministérielle au moyen d’un examen de l’évolution des services de contrôle budgétaire et comptable ministériels depuis 2006, de l’articulation des comptabilités budgétaire et générale, des actions de fiabilisation des opérations de clôture et d’inventaire, du développement des contrats de service entre les départements comptables ministériels et les trésoreries générales et de la constitution de services facturiers. Le second volet portait sur l’évaluation du développement des dispositifs de maîtrise des risques comptables au moyen d’un examen du déploiement des dispositifs de contrôle interne, du développement de la fonction d’audit interne et des plans d’actions ministériels y afférents.
 
 <!-- p. 65 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 61 -->
 
 III.11. La partie adaptée aux enjeux comptables propres à chaque ministère selon l’organisation gouvernementale en vigueur au 1er janvier 2007 avait pour objet d’effectuer des contrôles approfondis sur les procédures applicables aux domaines suivants :
 
@@ -1116,7 +1055,6 @@ bilan et les provisions pour risques ainsi que les charges et produits de person
 − pour le ministère de l’intérieur, les immobilisations corporelles, les stocks, les charges et produits de personnel, les charges et produits de fonctionnement ainsi que les charges et produits de transfert et d’intervention ;
 
 <!-- p. 66 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 − pour le ministère des affaires étrangères et européennes, les
 
@@ -1153,14 +1091,12 @@ les engagements hors bilan et les provisions pour risques ainsi que les immobili
 III.13. En ce qui concerne les relations avec la sécurité sociale, les vérifications effectuées auprès du ministère du budget, des comptes publics et de la fonction publique ont porté sur les impôts et taxes affectés et les procédures d’inventaires comptables. L’examen du contrôle interne des opérations gérées par des organismes de sécurité sociale pour le compte de l’Etat, traduites dans les charges de transfert et d’intervention, s’est appuyé sur les vérifications effectuées par la Cour dans le cadre de la certification des comptes du régime général de sécurité sociale, en complément de celles effectuées auprès des services de l’Etat.
 
 <!-- p. 67 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 63 -->
 
 III.14. Une enquête spécifique sur l’organisation du système comptable et financier et la qualité globale des comptes a été réalisée sur un échantillon d’opérateurs de l’Etat : Agence de financement des infrastructures de transport de France (AFITF), Agence de l’eau Loire-Bretagne, Agence de l'innovation industrielle (AII), Association française de normalisation (AFNOR), Association nationale pour la formation professionnelle des adultes (AFPA), Institut français du pétrole (IFP), Institut national de la santé et de la recherche médicale (INSERM), Université de Paris IV (Sorbonne), Agence de l’eau Adour-Garonne, Agence française de sécurité sanitaire des aliments (AFSSA), Agence nationale pour la gestion des déchets radioactifs (ANDRA), Agence nationale pour la rénovation urbaine (ANRU), Agence pour l’enseignement français à l’étranger (AEFE), Bibliothèque Nationale de France (BNF), Caisse de garantie du logement locatif social (CGLLS), Etablissement public du domaine et musée national de Versailles et Université Paris XI. Cette enquête a été complétée par l’exploitation de travaux réalisés par la Cour dans le cadre de contrôles organiques pour les opérateurs de l’Etat suivants : Commissariat à l’énergie atomique (CEA), Institut nationale de l’environnement industriel et des risques (INERIS), Laboratoire central des ponts et chaussées (LCPC), Conservatoire de l'espace littoral et des rivages lacustres (CELRL), Centre national d’études spatiales (CNES) et Centre national de la recherche scientifique (CNRS).
 
 III.15. Enfin, des audits d’applications informatiques ont été réalisés afin d’évaluer les risques associés à certains composants du système d’information financière et comptable de l’Etat : TELSAT qui gère les procédures d’adjudication des titres émis par l’Agence France Trésor, SIFT Marché qui gère les opérations de marché réalisées par l’Agence France Trésor, REP qui assure le suivi des produits divers (hors produits fiscaux) de l’Etat, PSAX qui permet le suivi par le Trésor des opérations dématérialisées de la Banque de France et de l’IEDOM , PSAR qui centralise les opérations de paiement du Trésor Public en vue de leur transmission à la Banque de France, GIRAFE qui permet la gestion des rémunérations et accessoires des agents de l’Etat, VISA3 qui permet l’intégration des dossiers de pension, AGAPE qui gère la rémunération principale des enseignants du premier degré, SOFI qui permet la tenue de la comptabilité des produits régaliens perçus par la direction générale des douanes et droits indirects, les applications de recouvrement des recettes fiscales gérées par les services du Trésor Public REC, MEN et RAR ainsi que les applications DDR3 et SCR3 qui assurent la tenue de la comptabilité des postes comptables non centralisateurs du Trésor Public et leur centralisation dans les comptes de l’Etat.
 
 <!-- p. 68 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 III.16. Au terme des vérifications intermédiaires, la Cour, sur le fondement de l’article R. 137-2 du code des juridictions financières, a adressé aux secrétaires généraux des ministères, au directeur général de la comptabilité publique et aux directions concernées, le cas échéant, 21 rapports de synthèse des missions intermédiaires comportant 239 points d’attention assortis de recommandations et 16 relevés d’observations provisoires au titre des notes d’évaluation de la comptabilité, contenant 292 recommandations ou points d’attention.
 
@@ -1173,7 +1109,6 @@ III.18. La définition et l'exécution des vérifications finales ont été réa
 III.19. Les vérifications opérées sur les comptes du Sénat et de l’assemblée nationale par les cabinets désignés à cet effet par le Conseil supérieur de l’ordre des experts comptables et les diligences conduites sur les comptes du Conseil constitutionnel sous la responsabilité de son conseiller financier ont été effectuées dans le cadre d’un examen limité, selon les normes de la profession. Dans ce contexte, les cabinets désignés par le conseil supérieur de l’ordre des experts comptables ont également procédé à l’appréciation du caractère approprié du référentiel comptable adopté par chaque Assemblée, à la revue de l’application de ce référentiel aux soldes d’ouverture du bilan et aux opérations de l’exercice, la revue des principales procédures de contrôle interne concourant à la production des comptes annuels.
 
 <!-- p. 69 -->
-<!-- entete-page: CERTIFICATION DES COMPTES DE L’ÉTAT DE 2007 65 -->
 
 III.20. Des analyses informatisées des données issues de la comptabilité générale ont été conduites sur la totalité des comptes de gestion des 157 postes comptables centralisateurs.
 
@@ -1190,7 +1125,6 @@ III.25. Les ajustements demandés qui font l’objet d’un désaccord avec l’
 III.26. La Cour a vérifié la qualité de l’information financière présentée dans l’annexe aux comptes de 2007 et a adressé à l’administration 39 observations d’audit supplémentaires, comprenant chacune plusieurs demandes de modification. L’annexe aux comptes précise les options comptables prises par l’administration, les incertitudes affectant certains postes des états financiers et les observations d’audit de la Cour qui n’ont pu être matériellement intégrées dans les comptes de
 
 <!-- p. 70 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 2007 mais le seront dès 2008. L’annexe mentionne également certains engagements pris par l’administration pour améliorer la qualité des comptes conformément aux demandes de la Cour.
 
@@ -1221,7 +1155,6 @@ RAPPORTS PUBLIÉS PAR LA COUR DES COMPTES 67
 #### * Rapport sur l’application de la loi de financement de la sécurité sociale (septembre 2005)
 
 <!-- p. 72 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 #### Rapports publics thématiques :
 

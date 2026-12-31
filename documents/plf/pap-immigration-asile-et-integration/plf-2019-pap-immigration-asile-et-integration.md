@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Immigration, asile et intégration
 
@@ -106,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Immigration, asile et intégration Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -133,7 +130,6 @@ Parallèlement, et au-delà du CIR, les services de l’État au niveau local d�
 Le comité interministériel à l’intégration du 5 juin 2018 a souhaité poser les bases d’une politique d’intégration plus ambitieuse. Dans cette optique, il a décidé du doublement des volumes des forfaits de formation linguistique prescrits, qui passent respectivement à 100, 200 et 400 heures. Les stagiaires non-lecteurs, non-scripteurs bénéficieront quant à eux d’un module de formation spécifique de 600 heures. La formation civique voit elle aussi son volume horaire doubler pour passer à 24 heures avec un contenu pédagogique rénové. Par ailleurs, une dimension d’orientation et d’accompagnement professionnels est introduite dès l’étape du CIR avec un bilan de fin axé sur l’emploi et l’orientation. Enfin, l’importance de la dimension locale des politiques de l’intégration est reconnue. Des crédits plus importants seront délégués aux préfets afin de mettre en place les actions en faveur des cours de français langue professionnelle, ainsi que des mesures d’accompagnement global destinées à lever les freins à l’emploi et des actions conjointes avec les collectivités territoriales.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Immigration, asile et intégration Mission 9 -->
 
 ### 3- La garantie du droit d’asile
 
@@ -182,7 +178,6 @@ L’écart de la mission à la LPFP 2019 est de +213,5 M€ principalement dû :
 - à la prise en compte des mesures arbitrées lors du comité interministériel à l’intégration du 5 juin 2018 (94 M€).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Immigration, asile et intégration Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 S’ajoute à cela le transfert des centres d’hébergement d’urgence – migrants d’Île-de-France du programme 177 vers le programme 303 (99,6 M€) et le programme 104 (19,1 M€).
 
@@ -203,7 +198,6 @@ Le premier objectif, « réduire les délais de traitement de la demande d’asi
 - le coût moyen de gestion des formations linguistiques qui s’inscrit dans le cadre de la recherche d’une plus grande efficience de la dépense publique portée par le programme 104.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Immigration, asile et intégration Mission 11 -->
 
 Le troisième objectif retenu au niveau de la mission est « améliorer l’efficacité de la lutte contre l’immigration irrégulière ». Alors que l’Europe a connu un afflux sans précédent de migrants, la conduite d’une politique efficace de lutte contre l’immigration illégale est un enjeu majeur. L’action de l’État en la matière vise à assurer l’application effective des mesures de retours prises à l’encontre des personnes en situation irrégulière, et à garantir aux intéressés le plein exercice de leurs droits. Cet objectif implique l’exécution des décisions d’éloignement et la fourniture aux personnes concernées d’une aide juridique. Les outils dédiés à l’éloignement connaissent une diversification, en vue d’améliorer l’effectivité des éloignements : retours forcés, aides au départ volontaire, mise en place de dispositifs de réinsertion, dialogue renforcé avec les pays d’origine et de transit.
 
@@ -249,7 +243,6 @@ Pour une meilleure prise en considération de ces différents outils, deux indic
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Immigration, asile et intégration Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -272,7 +265,6 @@ Pour une meilleure prise en considération de ces différents outils, deux indic
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 RÉCAPITULATION DES CRÉDITS Immigration, asile et intégration Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -293,7 +285,6 @@ Pour une meilleure prise en considération de ces différents outils, deux indic
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Immigration, asile et intégration Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -306,7 +297,6 @@ Pour une meilleure prise en considération de ces différents outils, deux indic
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 303 -->
 
 # Immigration et asile
 
@@ -325,7 +315,6 @@ Pour une meilleure prise en considération de ces différents outils, deux indic
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Immigration et asile Programme n° 303 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -350,7 +339,6 @@ La pression migratoire exceptionnellement élevée n’a pas permis à la réfor
 Ce plan s’articule autour de plusieurs objectifs dont celui d’améliorer le traitement des demandes d’asile et les conditions d’accueil. Le délai d’examen des demandes d’asile, par l’OFPRA puis par la Cour nationale du droit d’asile (CNDA) sera ramené à 6 mois en moyenne par des mesures d’organisation portant sur chaque étape de la procédure et par le renforcement des moyens sur l’ensemble de la chaîne de l’asile. Le renforcement des moyens alloués en 2018 à l’accueil des demandeurs d’asile et au traitement de la demande d’asile (+ 150 ETP dans les services étrangers des préfectures, + 15 ETP à l’OFPRA, + 35 ETP à l’OFII et + 51 ETP à la CNDA) apporte de premiers résultats avec une réduction des délais d’enregistrement dans les guichets uniques. Ainsi depuis mai 2018, le délai moyen d’enregistrement des demandes est de 3 jours. L’OFPRA devrait être en mesure de rendre près de 125 000 décisions à la fin de l’année après en avoir rendu 115 000 en 2017, réduisant ainsi le stock des dossiers en attente. La mise en place des missions déconcentrées à Metz, Lyon et Cayenne permet également d’examiner les demandes plus rapidement. En 2019, ces premiers résultats seront amplifiés avec l’entrée en vigueur des dispositions de la loi du 10 septembre 2018 pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie . Ces dispositions permettront aux acteurs de l’asile de disposer des outils pour réduire et simplifier la procédure tout en maintenant un niveau de garantie élevé pour les demandeurs et notamment les plus vulnérables.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Immigration et asile Programme n° 303 17 -->
 
 Par ailleurs, la mise à niveau de notre dispositif d’hébergement dédié aux demandeurs d’asile doit se poursuivre. En 2018, ce dispositif a été renforcé de 4 000 places qui ouvrent progressivement depuis le 1er avril. En 2019, 3 500 places seront créées et 9 300 places de centres d’hébergement d’urgence pour migrants (CHUM) en région Île-de-France seront intégrées au dispositif d’hébergement pour demandeurs d’asile (HUDA) et pour réfugiés (CPH, cf. programme 104). Ces 12 800 places compléteront un dispositif d’hébergement réorganisé autour de trois niveaux de prise en charge :
 
@@ -371,7 +359,6 @@ La politique dans le domaine de l’immigration régulière repose sur la déliv
 Indissociable de la politique menée dans le domaine de l’immigration légale, la lutte contre l’immigration irrégulière se caractérise par un renforcement des contrôles aux frontières, des mesures d’éloignement, de lutte contre la fraude documentaire et à l’identité et de lutte contre les filières. Elle se traduit, sauf circonstances humanitaires, par des refus d’admissions au séjour, par des renvois dans d’autres États membres de l’Union européenne et par des retours dans les pays d’origine ou dans tout État où l’étranger serait admissible au séjour, ces retours pouvant être assortis d’incitations financières ou d’aides à la réinsertion versées par l’OFII. La lutte contre l’immigration irrégulière s’accompagne d’un investissement dans des dispositifs destinés à corriger la fragilité des titres et améliorer les contrôles. L’accent est mis sur la lutte contre les filières d’immigration clandestine qui exploitent les victimes de la misère humaine et qui les placent dans des situations qui favorisent leur exploitation.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Immigration et asile Programme n° 303 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 Par ailleurs, la loi n° 2016-274 du 7 mars 2016 relative au droit des étrangers en France a sécurisé le parcours de l’étranger séjournant régulièrement en France en généralisant les titres de séjour pluriannuel d’une durée de deux à quatre ans, et a contribué à l’attractivité de notre pays pour les compétences et les talents des étrangers en créant une carte de séjour de quatre ans renouvelables dénommée « Passeport talent ».
 
@@ -412,7 +399,6 @@ Enfin, de multiples facteurs politiques, économiques et sociaux, aussi bien en 
 ### INDICATEUR 3.2 Nombre de retours aidés exécutés
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -443,7 +429,6 @@ Dans le cadre de la loi du 29 juillet 2015 qui réforme le droit d’asile et du
 - le versement de l’allocation pour demandeur d’asile (ADA), qui s’est substituée en 2015 à l’allocation temporaire d’attente (ATA) et à l’allocation mensuelle de subsistance (AMS), et qui prend en compte la composition familiale dans le calcul de l’allocation. L’allocation pour demandeur d’asile n’a pas d’impact sur les résultats des indicateurs mentionnés ci-dessous. Elle participe en revanche à une prise en charge optimisée des demandeurs d’asile.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 1.1 Part des demandeurs d'asile hébergés
 
@@ -480,7 +465,6 @@ La prévision a été actualisée à 50 % (contre 64 % en prévision initiale).
 Cette actualisation s’explique par la prise en compte du nombre prévisionnel de personnes qui se situent dans la période du délai de recours auprès de la CNDA (estimé à environ 12 000 personnes) dans le nombre de demandeurs d’asile en cours de procédure. Par ailleurs, le stock prévisionnel au 31 décembre de la CNDA a été revu à la hausse par rapport à la prévision initiale en raison des mouvements de grèves des rapporteurs et des avocats et de l’arrivée tardive des renforts obtenus par la CNDA en LFI 2018 (28 rapporteurs). Ces éléments contribuent à augmenter le nombre prévisionnel de demandeurs d’asile en cours de procédure à la fin 2018 et à diminuer le résultat prévisionnel de l’indicateur qui se situe désormais autour de 50 %.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 21 -->
 
 #### Prévision 2019
 
@@ -519,7 +503,6 @@ Source des données :  DNA (Dispositif national d’accueil) géré par l’Offi
 Mode de calcul : Le pourcentage est établi de la manière suivante : Numérateur : nombre de demandeurs d’asile en cours de procédure et autres personnes autorisées hébergés au 31 décembre (en CADA et en HUDA). Dénominateur : nombre total de places d’hébergement dédiées aux demandeurs d’asile occupées au 31 décembre (en CADA et en HUDA).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Modalités d’interprétation : Ce pourcentage permet d’apprécier si les places d’hébergement (en CADA et en HUDA) sont occupées par des demandeurs d’asile et par les personnes autorisées (c’est-à-dire par les bénéficiaires d’une protection dans un délai de six mois maximum après notification de la décision et par les déboutés dans un délai d’un mois maximum après notification de la décision, selon l’article R. 744-12 du CESEDA). Ce faisant, l’indicateur évalue le taux de présence indue des réfugiés et des déboutés qui sont présents au-delà du délai réglementaire qui les autorise à y séjourner. Une évolution à la hausse de l’indicateur traduit une diminution de la présence indue dans ces lieux d’hébergement. Les objectifs de présence indue ayant été fixés à 3 % pour les déboutés et à 4 % pour les réfugiés, cet indicateur ne peut atteindre un résultat supérieur à 93 %. En prenant en compte l’impact du taux de vacance structurelle entre les entrées et les sorties, cet indicateur ne peut atteindre un résultat supérieur à 89 %.
 
@@ -548,7 +531,6 @@ Les demandes d’asile doivent faire l’objet d’un traitement plus rapide pou
 Dans le cadre du plan d’action pour garantir le droit d’asile et mieux maîtriser les flux migratoires, le délai moyen d’instruction à l’OFPRA a été fixé à deux mois.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 23 -->
 
 ### INDICATEUR 2.1 mission Délai de l'examen d'une demande d'asile par l'OFPRA
 
@@ -582,7 +564,6 @@ La prévision du délai moyen de traitement a été actualisée à 115 jours (co
 La prévision 2019 et la cible 2020 sont fixées à 60 jours, conformément aux objectifs assignés à l’OFPRA dans le cadre du plan d’action pour garantir le droit d’asile et mieux maîtriser les flux migratoires. À partir de 2019, l’OFPRA devrait être en mesure de traiter la quasi-totalité des nouvelles demandes d’asile dans un délai de deux mois, en convoquant le demandeur à l’entretien dans des délais raccourcis, de sorte que la décision lui soit transmise en moyenne deux mois après l’introduction de sa demande d’asile auprès de l’Office.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Immigration et asile Programme n° 303 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### OBJECTIF N° 3
 
@@ -620,7 +601,6 @@ L’indicateur 3.1 comptabilise les retours forcés exécutés et exclut les ret
 La part des retours hors Union européenne correspond au pourcentage des retours forcés en dehors de l’UE des ressortissants des pays tiers dans les éloignements non aidés, hors retours spontanés et renvois volontaires.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 25 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -651,7 +631,6 @@ Cet indicateur comptabilise les retours aidés et les départs volontaires aidé
 Les aides aux retours connaissent un fort dynamisme depuis 2016. Ces outils sont notamment mobilisés à l’occasion des opérations de démantèlements des camps de migrants. L’objectif est de maintenir l’augmentation des aides aux retours en 2020, dans la limite de la soutenabilité financière de cette démarche par l’Office français de l’Immigration et de l’Intégration (OFII).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -682,7 +661,6 @@ Les aides aux retours connaissent un fort dynamisme depuis 2016. Ces outils sont
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Immigration et asile Programme n° 303 27 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -711,7 +689,6 @@ Les aides aux retours connaissent un fort dynamisme depuis 2016. Ces outils sont
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p028-t237 pages=28 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -733,7 +710,6 @@ Les aides aux retours connaissent un fort dynamisme depuis 2016. Ces outils sont
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -768,7 +744,6 @@ Deux transferts sont prévus au PLF 2019 :
 - un transfert entrant de 99,6 M€ du programme 177 « hébergement, parcours vers le logement et insertion des personnes vulnérables » relatif au financement de 7 800 places d’hébergement d’urgence pour demandeur d’asile (HUDA), ex Centre d’hébergement d’urgence migrants (CHUM)d’Île-de-France.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### GRANDS PROJETS INFORMATIQUES
 
@@ -821,7 +796,6 @@ Le projet France-Visas a pour objet la refonte des applications informatiques de
 - l’extension du périmètre du projet.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 31 -->
 
 ### GAINS DU PROJET
 
@@ -885,7 +859,6 @@ Il vise principalement à :
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p032-t126 pages=32 -->
 - **Titre** : Évolution du coût et de la durée
@@ -934,7 +907,6 @@ Le SI AEF permettra également une dématérialisation des archives ainsi qu’u
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 33 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -972,7 +944,6 @@ Les AE non couvertes par des paiements au 31 décembre de l’année corresponde
 Les AE pluriannuelles ouvertes en 2019 permettront l’expérimentation en région d’un hébergement d’urgence pluriannuel ainsi qu’un engagement sur deux ans dans le cadre du transfert des places de CHUM Île-de-France.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1020,7 +991,6 @@ ACTION N° 02 87,2 %
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 35 -->
 
 Cette action a pour objectif de garantir aux demandeurs d’asile un accès à des conditions optimales de traitement de leur demande, ainsi qu’à une prise en charge de qualité en termes de conditions matérielles d’accueil pendant la durée d’instruction de cette demande.
 
@@ -1048,7 +1018,6 @@ Pour répondre à la saturation des dispositifs d’hébergement des demandeurs 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### 1 – Office français de protection des réfugiés et apatrides (OFPRA)
 
@@ -1079,7 +1048,6 @@ Si la demande d’asile reste orientée à la hausse en 2018 en raison notamment
 L’OFII, en lien étroit avec la DGEF, poursuit le travail de rationalisation de la gestion de l’allocation. L’opérateur est engagé dans un plan de maîtrise des risques liés à la dépense de l’ADA, qui donne des résultats satisfaisants. La mise en œuvre en 2019 de la loi du 10 septembre 2018 pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie donnera à l’OFII les moyens de mieux piloter l’allocation, en particulier pour le montant additionnel versé aux personnes non hébergées.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 37 -->
 
 La réduction des délais de traitement des demandes doit également se traduire par une diminution des durées de perception de l’allocation. L’augmentation du taux d’hébergement des demandeurs d’asile aura aussi un impact sur le montant additionnel versé.
 
@@ -1106,7 +1074,6 @@ En raison de l’augmentation des besoins résultant de la forte croissance de l
 Les CADA sont des structures dont l’hétérogénéité entraîne des différences de coûts, notamment en fonction des publics accueillis : personnes isolées, couples avec enfants, parents seuls avec enfants. Les centres sont de taille variable. Certains sont des structures collectives d’hébergement alors que d’autres regroupent un ensemble d’appartements. La gestion des CADA relève de diverses conventions collectives, dont l’évolution des stipulations a des incidences différentes sur les charges de personnel. La composition des effectifs dépend en outre des caractéristiques de l’établissement : par exemple, les structures collectives doivent disposer d’animateurs, de personnels d’entretien, d’une animation des espaces collectifs et de veilleurs de nuit, ce qui n’est pas le cas des structures dispersées. En outre, les frais d’interprétariat sont variables selon que l’établissement dispose ou non de bénévoles compétents ou qu’il accueille des personnes parlant des langues rares.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Le financement des CADA par l’État est assuré par une dotation globale de financement (DGF), résultant d’une analyse contradictoire entre les services déconcentrés en charge de la tarification et les gestionnaires de centres. La création d’une allocation unique versée aux demandeurs d’asile (ADA) ainsi que la baisse du temps d’encadrement de ces structures ont pour conséquence la diminution de 19 % du coût moyen à la place entre 2015 et 2016 : 19,50 € contre 24 € avant l’entrée en vigueur de la nouvelle allocation (les personnes hébergées en CADA recevant auparavant une allocation directement versée par les centres). Cette diminution traduit un effort résolu de maîtrise des coûts qui sera renouvelé en 2019, contrepartie nécessaire à l’augmentation importante du nombre de places mises à la disposition des demandeurs.
 
@@ -1135,7 +1102,6 @@ Enfin, ce parc est complété par :
 - des places en « centres d’accueil et d’évaluation des situations » (CAES) pour une prise en charge de premier niveau des personnes migrantes, y compris administrative, en amont de leur orientation vers les lieux d’hébergement, notamment en cas d’afflux massifs dans certains territoires. Les premières places ont été créées en 2017. Fin 2018, entre 2 800 et 2 900 places devraient être en fonctionnement. Le coût cible journalier a été fixé à 25 € en 2018.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 39 -->
 
 La dotation inscrite au PLF permettra le financement de l’ensemble des places du parc d’hébergement d’urgence prévu en 2018 ainsi que la création de 2 500 places supplémentaires en cours d’année et de 7 800 places de centres d’hébergement d’urgence pour migrants (CHUM) en région Île-de-France qui seront transformées en hébergement d’urgence pour demandeurs d’asile. Le parc d’hébergement d’urgence représentera près de 53 650 places en 2019 en complément du parc CADA (43 450 places à la fin 2019).
 
@@ -1160,7 +1126,6 @@ Ces orientations serviront à construire le prochain schéma national d’accuei
 À compter du 1er janvier 2014 a débuté une nouvelle programmation de fonds européens pour la période 2014-2020 qui fait suite aux fonds « SOLID », avec la création du fonds asile, migration et intégration (FAMI). Ce fonds a pour objectif de contribuer à la gestion efficace des flux migratoires ainsi qu’à la mise en œuvre, au renforcement et au développement de la politique commune en matière d’octroi de statuts protecteurs. Dans le domaine de l’asile, le FAMI permet de contribuer au financement de mesures dans le domaine du premier accueil, de l’accompagnement socio-administratif des demandeurs d’asile, de la prise en charge sanitaire et psychologique, de l’hébergement d’urgence, de la réinstallation, ainsi que de l’accompagnement de l’OFPRA pour la transposition des directives européennes (enregistrement des entretiens, interprétariat) et de l’OFII (accueil et accompagnement des demandeurs d’asile, guichets uniques).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ACTION N° 03 10,7 %
 
@@ -1202,7 +1167,6 @@ Elle intègre une dimension sociale et humanitaire au travers des actions condui
 Ces dépenses concernent le fonctionnement courant des 27 centres de rétention administrative (CRA) et des 4 locaux de rétention administrative (LRA) gérés par les unités de police de la direction centrale de la police aux frontières et de la préfecture de police de Paris, ainsi que la zone d’attente des personnes en instance (ZAPI) de Roissy. Elles regroupent l’ensemble des prestations (restauration, blanchisserie, maintenance préventive et curative des locaux, sécurité incendie) et des autres contrats nécessaires au fonctionnement des structures, y compris l’entretien immobilier des lieux de rétention (24,3 M€). Elles recouvrent également les frais d’interprétariat (3,5 M€), dans le cadre de marchés de traduction téléphonique (principalement en Île-de-France), de délivrance des laissez-passer consulaires, mais aussi d’assignation à résidence dès lors que cette mesure n’est pas liée à une mesure d’expulsion au titre de l’ordre public (articles L. 523-3 et suivants du code de séjour et de l’entrée des étrangers et du droit d’asile – CESEDA).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 41 -->
 
 La direction générale de la police nationale (DGPN) et les sous-traitants de la fonction hôtelière, tels qu’Aéroports de Paris (ADP), sont en charge de la mise en œuvre de cette action.
 
@@ -1233,7 +1197,6 @@ Ces dépenses concernent l’investissement immobilier des centres de rétention
 ### Autorisations d’engagement : 56 300 000 € Crédits de paiement : 39 200 000 €
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les crédits sollicités pour 2019 visent à un accroissement très sensible du nombre de places de rétention, pour garantir l’effectivité de l’exécution des décisions d’éloignement. Le nombre de places disponibles sera donc augmenté, par rénovation des structures existantes, création de nouveaux centres et extension de centres existants.La somme de ces opérations 2018/2019 portera l’accroissement des places de CRA à plus de 450 places.
 
@@ -1274,7 +1237,6 @@ L’accompagnement social des personnes en CRA recouvre deux prestations :
 - l’accompagnement juridique des retenus dans les CRA. L’article R. 553-14 du CESEDA pris pour l’application de l’article L. 553-6 du CESEDA prévoit que « pour permettre l’exercice effectif de leurs droits par les étrangers maintenus dans un centre de rétention administrative, le ministre chargé de l’immigration conclut une convention avec une ou plusieurs personnes morales (associations ASSFAM, Cimade, FTDA, Ordre de Malte, Forum des réfugiés) ayant pour mission d’informer les étrangers et de les aider à exercer leurs droits ».
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 43 -->
 
 L’enveloppe nécessaire à l’accompagnement juridique pour 2019 est en hausse par rapport à l’exercice précédent (+1,7 M€), du fait de l’augmentation projetée de la durée de rétention et de la progression du nombre de places ouvertes.
 
@@ -1320,7 +1282,6 @@ Ces moyens permettent de poursuivre deux objectifs principaux :
 Depuis le 1er janvier 2016, une partie des dépenses de fonctionnement a été transférée sur le programme 216 « conduite et pilotage des politiques de l’intérieur ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p044-t169 pages=44 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1368,7 +1329,6 @@ DÉPENSES D’INVESTISSEMENT : Autorisations d’engagement : 3 410 000 € Cré
 Ce domaine comprend les applications RMV (réseau mondial de la délivrance des visas) qui permet l’automatisation de la délivrance des visas (autorisations d’entrée sur le territoire français ou dans l’espace Schengen), BIONET (externalisation du recueil de données biométriques) et BIODEV (recueil de données biométriques en consulat) qui permettent le recueil des données biométriques des demandeurs de visas, la base de données VISABIO qui permet le stockage des visas biométriques transmis par le RMV pour la consultation des visas aux frontières et sur le territoire national, NVIS, plate-forme d’échange permettant l’interface entre RMV, VIS et VISABIO ainsi que le projet France-Visas. Le projet France-Visas, conduit conjointement par le ministère de l’intérieur et le ministère de l’Europe et des affaires étrangères, vise à remplacer l’application vieillissante actuelle RMV par un système d’information intégré permettant de dématérialiser le processus d’instruction de demandes de visas adressées à la France.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 45 -->
 
 ### 2.2 - Asile, séjour, éloignement
 
@@ -1393,7 +1353,6 @@ DÉPENSES DE FONCTIONNEMENT : Autorisations d’engagement : 4 162 000€ Crédi
 DÉPENSES D’INVESTISSEMENT : Autorisations d’engagement : 1 638 000 € Crédits de paiement : 2 668 000 €
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Ce domaine, qui regroupe les applications utilisées pour le contrôle des frontières, est composé de l’application VISABIO contrôle qui permet d’afficher les données sur les demandeurs de visas par interrogation de la base de données VISABIO, ainsi que l’application PARAFE (passage automatisé rapide aux frontières extérieures), système de contrôles, notamment biométriques, dans les sas automatiques pour les passages aux frontières.
 
@@ -1410,7 +1369,6 @@ DÉPENSES DE FONCTIONNEMENT : Autorisations d’engagement : 1 746 000 € Créd
 Ces fonds européens contribuent à la prise en charge des dépenses de personnel, de déplacement, d’équipement et des prestations d’évaluation et de contrôle des projets. Par ailleurs, ils participent au développement des projets des systèmes d’information.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Immigration et asile Programme n° 303 47 -->
 
 <!-- tableau id=p047-t127 pages=47 -->
 - **Titre** : OPÉRATEURS
@@ -1455,7 +1413,6 @@ Les transferts sont versés à l’OFII et correspondent à l’ADA.
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Immigration et asile Programme n° 303 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p048-t151 pages=48 -->
 - **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
@@ -1489,7 +1446,6 @@ Rappel du schéma d’emplois 2019 en ETP +10
 Le plafond d’emplois est relevé de 10 ETPT (de 795 à 805 ETPT) pour prendre en compte l’autorisation accordée en 2018 de recruter des effectifs dans le cadre de l’expérimentation menée en Guyane. L’objectif de cette expérimentation est de réorganiser la chaîne de traitement locale de l’asile dans le but de réduire les délais de traitement. Cette autorisation de recrutement a été limitée aux agents exclusivement dédiés aux missions encadrées par cette expérimentation et pour sa seule durée.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Immigration et asile Programme n° 303 49 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1518,7 +1474,6 @@ Pour réaliser ces missions, l’OFPRA est organisé autour de six divisions gé
 Un plan d’action pour la réforme de l’OFPRA qui couvre l’ensemble des missions et des activités de l’établissement a été mis en œuvre à compter du 1er septembre 2013. La totalité des mesures de ce plan est aujourd’hui en vigueur : création d’un comité d’harmonisation (réunions trimestrielles), de groupes thématiques concernant les vulnérabilités, d’un portail métier rassemblant les outils d’aide à l’instruction et à la protection, mutualisation entre les divisions d’instruction des principaux flux de demande d’asile, instauration d’un traitement adapté, octroi de la délégation de signature à des officiers de protection, généralisation de la numérisation du traitement des dossiers, modernisation du management, développement de la mobilité et de la transparence des postes, enrichissement des tâches et des parcours professionnels des agents de catégories B et C.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Immigration et asile Programme n° 303 OPÉRATEURS PLF 2019 -->
 
 ### Pilotage stratégique de l’opérateur
 
@@ -1553,7 +1508,6 @@ Une réorganisation interne de l’établissement, en cours de mise en œuvre, d
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Immigration et asile Programme n° 303 51 -->
 
 Pour 2019, la dotation s’élève à 70,6 M€. En légère augmentation par rapport à la LFI 2018 (+1 %), elle prend en compte les économies réalisées en 2018 par l’OFPRA lors du renouvellement de ses baux immobiliers. Dans un contexte prévisionnel de stabilisation de la demande d’asile en 2019, l’OFPRA disposera des moyens nécessaires, pour atteindre les objectifs en matière de délais d’instruction fixés par le plan « garantir le droit d’asile, mieux maîtriser les flux migratoires ».
 
@@ -1578,7 +1532,6 @@ Pour 2019, la dotation s’élève à 70,6 M€. En légère augmentation par ra
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 53 -->
-<!-- entete-page: PROGRAMME 104 -->
 
 # Intégration et accès à la nationalité française
 
@@ -1597,7 +1550,6 @@ Pour 2019, la dotation s’élève à 70,6 M€. En légère augmentation par ra
 <!-- /sommaire -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Intégration et accès à la nationalité française Programme n° 104 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1628,7 +1580,6 @@ Le parlementaire désigné pour la mission, Aurélien Taché, a rendu son rappor
 En écho à ces travaux, reprenant un certain nombre de préconisations du rapport et prenant en compte des propositions complémentaires pour répondre notamment aux besoins spécifiques des réfugiés, le comité interministériel à l’intégration du 5 juin 2018 a décidé d’amplifier l’effort d’intégration pour permettre réellement aux primo-arrivants de prendre une part active à la société en s’appuyant sur l’ensemble des départements ministériels.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Intégration et accès à la nationalité française Programme n° 104 55 -->
 
 Il a notamment arrêté les mesures suivantes :
 
@@ -1664,7 +1615,6 @@ En matière d’évolution des modes opératoires de l’administration, l’OFI
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Intégration et accès à la nationalité française Programme n° 104 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1702,7 +1652,6 @@ Mode de calcul : Le taux d’atteinte du niveau A1 est établi sur les résultat
 Modalités d’interprétation : L’indicateur « taux d’atteinte du niveau A1 » rend compte du pourcentage de personnes qui, ayant terminé leur formation, ont atteint ce niveau. L’indicateur « coût de gestion » évolue en fonction du nombre de formations prescrites et du nombre de personnel chargés de la gestion de la formation. L’interprétation de ce coût doit donc être regardée par rapport à l’évolution de ces deux déterminants.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Intégration et accès à la nationalité française Programme n° 104 57 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1742,7 +1691,6 @@ Précisions méthodologiques
 Source des données :  Ministère de l’Intérieur – direction de l’accueil, de l’accompagnement des étrangers et de la nationalité (DAAEN) – sous-direction de l’accès à la nationalité française (SDANF) – Logiciel PRENAT.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Intégration et accès à la nationalité française Programme n° 104 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Mode de calcul : La durée moyenne d’instruction d’un dossier de naturalisation est établie de la manière suivante : Numérateur : somme des délais de traitement des dossiers de demande de naturalisation selon l’issue du dossier traité. Dénominateur : nombre total de dossiers traités selon l’issue positive ou négative de la demande.
 
@@ -1757,7 +1705,6 @@ Ces indicateurs rendent compte du niveau de performance de la chaîne de traitem
 Le déploiement des plateformes interdépartementales a contribué dans un premier temps à une augmentation des délais. Néanmoins, une amélioration de la cible est envisagée avec le renforcement du pilotage métier par le niveau central de ces plateformes, incluant notamment la réalisation de plans d’actions par les plateformes, en vue de processus plus efficaces.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Intégration et accès à la nationalité française Programme n° 104 59 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1790,7 +1737,6 @@ Le déploiement des plateformes interdépartementales a contribué dans un premi
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1821,7 +1767,6 @@ Le déploiement des plateformes interdépartementales a contribué dans un premi
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Intégration et accès à la nationalité française Programme n° 104 61 -->
 
 <!-- tableau id=p061-t237 pages=61 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1842,7 +1787,6 @@ Le déploiement des plateformes interdépartementales a contribué dans un premi
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1878,7 +1822,6 @@ Deux transferts sont prévus au PLF 2019 :
 - un transfert entrant de 5,4 M€ du programme 177 « hébergement, parcours vers le logement et insertion des personnes vulnérables » relatif au financement des prestations associées (gestion des flux et des transports pour les CHUM) dans le cadre du transfert des places des Centres d’hébergement d’urgence migrants (CHUM) d’Île-de-France.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 63 -->
 
 <!-- tableau id=p063-t155 pages=63 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -1896,7 +1839,6 @@ Deux transferts sont prévus au PLF 2019 :
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1932,7 +1874,6 @@ Deux transferts sont prévus au PLF 2019 :
 Exception faite des reports de charges n’ayant pu faire l’objet d’un paiement en année N, la consommation des crédits est majoritairement réalisée sur l’année en AE et CP.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 65 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1958,7 +1899,6 @@ Enfin, l’OFII met en œuvre les missions relatives à l’entrée et au séjou
 Le plafond d’emplois est porté à 1 179 ETPT au PLF 2019.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p066-t156 pages=66 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1993,7 +1933,6 @@ Ces crédits financent les aides au retour et à la réinsertion c’est-à-dire
 En janvier 2014 a débuté une nouvelle programmation de fonds européens pour la période 2014-2020 avec la création du « Fonds asile, migration et intégration ». La prévision de rattachement de crédits FAMI, s’agissant de l’action 11, s’élève à 8,8 M€.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 67 -->
 
 ACTION N° 12 12,0 %
 
@@ -2033,7 +1972,6 @@ Le comité interministériel à l’intégration du 5 juin 2018 a renforcé cett
 Les dépenses d’intervention pour l’accompagnement des étrangers primo-arrivants s’inscrivent dans la réforme de la politique d’accueil et d’intégration des étrangers en situation régulière afin d’adapter les dispositifs actuels à l’évolution des besoins et des profils des migrants, tout en renforçant leur engagement dans le respect d’un parcours d’intégration républicaine dans les cinq premières années de leur arrivée en France.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les préfets sur le territoire déclinent les grandes priorités ministérielles en matière d’intégration : l’appropriation des valeurs de la République et de la société française, l’apprentissage de la langue française, et l’accompagnement global vers un accès effectif aux droits, à l’insertion professionnelle et à l’emploi. Dans cet objectif, ils contribuent à structurer et à rendre lisible et accessible, pour les professionnels institutionnels et associatifs ainsi que les étrangers primo-arrivants, l’offre de prestations linguistiques et d’accompagnement. Ils veillent à l’articulation des différents acteurs locaux, notamment associatifs, qui accompagnent les étrangers, ainsi qu’à la complémentarité des actions et des financements.
 
@@ -2063,7 +2001,6 @@ ACTION N° 14 0,2 %
 Pour de nombreux étrangers, l’acquisition de la nationalité française constitue l’aboutissement d’un parcours d’intégration réussi. L’action 14 a pour finalité de garantir une réponse efficace à la demande d’acquisition de la nationalité française en assurant les moyens de fonctionnement de la sous-direction de l’accès à la nationalité française au sein de la direction de l’accueil, de l’accompagnement des étrangers et de la nationalité du ministère de l’intérieur. Cette sous-direction est chargée de déployer la politique d’accès à la nationalité française en s’appuyant désormais sur une organisation de réseau rationalisée. Ainsi, depuis 2015, les plateformes interdépartementales issues de regroupement des services auparavant dédiés à ces fonctions en préfecture, procèdent à une première instruction des dossiers. En 2018, une réorganisation de la sous-direction centrale a permis un renforcement de la fonction de pilotage « métier » du réseau pour des décisions plus homogènes et des processus plus efficaces.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 69 -->
 
 Plusieurs catégories d’usagers sont concernées par cette action dont notamment :
 
@@ -2103,7 +2040,6 @@ ACTION N° 15 24,0 %
 L’action 15 soutient les actions en faveur des réfugiés et des bénéficiaires de la protection internationale qui ont besoin d’un accompagnement spécifique afin de faciliter leur parcours d’intégration dans la société française, notamment par l’accès au logement et à l’emploi. Elle finance, à titre principal, des centres provisoires d’hébergement des réfugiés (CPH) pour les personnes les plus vulnérables et des actions d’aides et d’accompagnement global.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p070-t194 pages=70 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2139,7 +2075,6 @@ Ces actions d’accompagnement mises en œuvre et gérées par le secteur associ
 - des actions d’accompagnement social et professionnel des bénéficiaires de la protection internationale, afin d’accélérer leur accès au logement et à l’emploi, notamment dans la perspective de désengorger le dispositif national d’accueil des demandeurs d’asile (DNA). Ces actions sont mises en œuvre par des associations à la suite d’un appel à projets qui permet de sélectionner des projets favorisant l’accès au logement, à la formation professionnelle et à l’emploi, la prise en charge médicale incluant notamment les problématiques de santé mentale liée à l’exil, le renforcement des liens avec la société civile et l’accès à la culture et au sport. L’action
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 71 -->
 
 15 finance notamment le dispositif ACCELAIR, initié en 2002 par l’association Forum-Réfugiés-Cosi dans le département du Rhône. Ce dispositif apporte une solution coordonnée en termes d’accès à l’emploi, à la formation et au logement. L’accompagnement proposé de deux ans s’adresse à tous les réfugiés. Fort de ses résultats encourageants, le dispositif a été étendu à la région Occitanie en 2018. Son développement sera poursuivi en 2019.
 
@@ -2176,7 +2111,6 @@ Le soutien aux territoires sera renforcé par le développement de projets locau
 La prévision 2019 de rattachement de crédits FAMI s’élève à 10,1 M€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ACTION N° 16 2,1 %
 
@@ -2229,7 +2163,6 @@ Pour faciliter la transformation des foyers en résidences sociales et favoriser
 - d’équiper certains logements en mobilier adapté aux personnes âgées de plus de 60 ans.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 73 -->
 
 <!-- tableau id=p073-t127 pages=73 -->
 - **Titre** : OPÉRATEURS
@@ -2280,7 +2213,6 @@ Pour faciliter la transformation des foyers en résidences sociales et favoriser
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p074-t127 pages=74 -->
 |  |
@@ -2299,7 +2231,6 @@ Ce schéma d’emplois se décompose en :
 - +70 ETP consacrés à la mise en œuvre des mesures décidées lors du comité interministériel à l’intégration du 5 juin 2018 dans le cadre du renforcement de la politique d’intégration.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 75 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2332,7 +2263,6 @@ L’exercice de la tutelle de l’OFII est assuré par la direction générale d
 Conformément aux exigences en matière de transparence, l’OFII produit chaque année un rapport d’activité et travaille en étroite collaboration avec sa tutelle sur les aspects métier et support.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLF 2019 -->
 
 Des réunions préparatoires aux conseils d’administration se tiennent systématiquement en présence des services du ministère de tutelle et de la direction du budget.
 
@@ -2380,7 +2310,6 @@ Cette hausse de crédits comprend :
 - 5,4 M€ accordés à l’OFII dans le cadre des prestations associées (gestion des flux et transports, intégration au dispositif national d’accueil) au transfert de la gestion des 9 300 places des centres d’hébergement d’urgence pour migrants à la DGEF.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 77 -->
 
 <!-- tableau id=p077-t149 pages=77 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

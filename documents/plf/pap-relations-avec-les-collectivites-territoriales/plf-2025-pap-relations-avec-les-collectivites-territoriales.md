@@ -107,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Relations avec les collectivités territoriales
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -130,7 +129,6 @@ En 2024, la loi de finances avait ouvert 4,10 Mds€ d’autorisations d’engag
 Les dotations de soutien à l’investissement des collectivités locales portées par le programme budgétaire 119 (DETR, DSIL, DSID et DPV) sont, avec le fonds vert, les principaux leviers d’accélération et d’orientation de l’investissement local : en 2023, plus de 24 000 projets portés par environ 16 000 collectivités ont été soutenus par l’État au titre de l’un de ces quatre dispositifs. Ces dotations sont polyvalentes et ont vocation à contribuer au financement de nombreuses politiques publiques : rénovation (en particulier énergétique) des bâtiments publics, création de services publics locaux, mise en accessibilité des bâtiments publics, accès aux soins (maisons de santé), mobilités, entretien des réseaux d’eau et d’assainissement, préservation du patrimoine, équipements sportifs, etc. En 2024, elles ont été une nouvelle fois plébiscitées par les collectivités, dont les dépenses d’investissement ont fortement crû depuis 2020 (+8,9 % par an) sous l’effet combiné de la relance qui a suivi la crise sanitaire, du cycle électoral et de l’inflation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 ##### Indicateur 1.1 : Pourcentage des dotations d'investissement concourant à la transition écologique (P119)
 
@@ -161,7 +159,6 @@ L’objectif de péréquation des ressources financières des collectivités loc
 Cette péréquation peut être verticale (de l’échelon national vers l’échelon local) ou horizontale (entre collectivités de même niveau).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Indicateur 2.1 : Contribution de la péréquation verticale à la réduction des écarts de richesses
 
@@ -204,7 +201,6 @@ Le sous-indicateur relatif à la péréquation verticale régionale a été supp
 L’indicateur traduit l’effort spécifique fourni en faveur de la redistribution à chaque niveau de collectivités percevant de la DGF. Les dotations de péréquation étant les plus efficaces pour réduire les inégalités, l’augmentation de leur poids relatif se traduit par un renforcement structurel de la portée péréquatrice des dotations. Par exemple, le premier sous-indicateur traduit l’effort spécifique fourni en faveur de la redistribution au niveau des communes. Ces dotations se révèlent particulièrement efficaces en termes d’intensité péréquatrice : en effet, les dotations de péréquation sont réparties en fonction d’indicateurs de ressources et de charges destinés à cibler spécifiquement les communes les plus fragiles financièrement. Il s’agit donc de mesurer par le biais de ce sous-indicateur le renforcement structurel, au sein de l’ensemble de la dotation globale de fonctionnement (DGF), des leviers les plus efficaces pour répondre à l’objectif constitutionnel de développement de la péréquation.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ##### Indicateur 2.3 : Volumes financiers relatifs consacrés à la péréquation horizontale
 
@@ -229,7 +225,6 @@ Le sous-indicateur relatif à la péréquation horizontale départementale corre
 L’introduction d’un sous-indicateur relatif à la péréquation horizontale régionale s’explique par la création en LFI pour 2013 d’un fonds national de péréquation des ressources des régions et de la collectivité territoriale de Corse. Dans la mesure où il n’est pas calculé de potentiel financier pour les régions, ce sous-indicateur est calculé par rapport aux ressources post taxe professionnelle des régions (CVAE, IFER, FNGIR), constituent l’assiette du fonds. Ce fonds était en voie d’extinction en 2021 et donc d’un montant réduit. Il est remplacé depuis 2022 par un fonds de solidarité régional au montant réduit.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -267,7 +262,6 @@ L’introduction d’un sous-indicateur relatif à la péréquation horizontale 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -305,7 +299,6 @@ L’introduction d’un sous-indicateur relatif à la péréquation horizontale 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
@@ -329,7 +322,6 @@ L’introduction d’un sous-indicateur relatif à la péréquation horizontale 
 ##### MINISTRE CONCERNEE : CATHERINE VAUTRIN, MINISTRE DU PARTENARIAT AVEC LES TERRITOIRES ET DE LA DECENTRALISATION
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -356,7 +348,6 @@ L’action n° 9 porte les crédits de la DSIL exceptionnelle, votés au plus fo
 - L’action n° 6 « dotation générale de décentralisation - concours particuliers » (272,5 M€).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -369,7 +360,6 @@ L’action n° 9 porte les crédits de la DSIL exceptionnelle, votés au plus fo
 ##### INDICATEUR 1.3 : Effet de levier des dotations de soutien à l'investissement des collectivités territoriales
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -388,7 +378,6 @@ En 2025, trois indicateurs permettront d’évaluer l’atteinte de cet objectif
 - Les cibles sont maintenues au même niveau qu’en 2024 pour l’ensemble des dotations de soutien à l’investissement local relevant du programme 119 (DETR, DSIL, DSID et DPV). Ces objectifs, ainsi que les cibles associées, sont reconduits en 2025.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 #### INDICATEUR
 
@@ -438,7 +427,6 @@ Explications sur la construction de l’indicateur : L’indicateur représente 
 La durée de 24 mois vise à mesurer la capacité des services de l’État à identifier des projets suffisamment mûrs pour être réalisés rapidement, l’allongement des délais de réalisation conduisant à une accumulation des restes à payer.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -466,7 +454,6 @@ Explications sur la construction de l’indicateur : Les données de l’indicat
 Les cibles sont maintenues au même niveau qu’en 2024 pour l’ensemble des dotations de soutien à l’investissement local relevant du programme 119 (DETR, DSIL, DSID et DPV).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -519,7 +506,6 @@ Les cibles sont maintenues au même niveau qu’en 2024 pour l’ensemble des do
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p022-t157 pages=22 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -559,7 +545,6 @@ Les cibles sont maintenues au même niveau qu’en 2024 pour l’ensemble des do
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 ## Justification au premier euro
 
@@ -590,7 +575,6 @@ En 2025, la maquette du programme 119 est stable par rapport à 2024.
 A périmètre constant, la dépense progresse de +0,4 M€ en AE et +33,8 M€ en CP. Un ajustement de +364 658 € en AE=CP permettra d’ajuster le montant de la dotation de compensation de suppression des recettes additionnelles de la taxe d’habitation par rapport à la LFI 2024 (action n° 6). En CP, la hausse s’explique principalement par la réalisation progressive des projets soutenus au titre des dotations d’investissement (+9,3 M€), dont le volume avait crû fortement pendant la crise sanitaire, ainsi que par la poursuite des opérations de rénovation dans le cadre du volet « écoles » du plan Marseille en grand (+24,1 M€).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p024-t136 pages=24 -->
 - **Titre** : TRANSFERTS EN CREDITS
@@ -616,7 +600,6 @@ A l’issue de la campagne de transferts en base pour le PLF 2025, quatre mouvem
 - Un transfert sortant de 11 517 € en AE et en CP de la DGD des départements vers le programme 217. Le montant de la DGD Départements (sous-action 0119-04-01) a été majoré de 11 517 € en AE et en CP en LFI 2024 (amendement n° 4140 adopté en 1re lecture à l’Assemblée nationale). Il s’agit d’un ajustement non pérenne de la compensation financière du transfert de compétences de l’État au profit des départements, au titre de l’application des articles 6 et 7 de la loi du 11 octobre 1985 relative à la prise en charge par l’État, les départements et les régions des dépenses de personnel, de fonctionnement et d’équipement des services placés sous leur autorité. Le P217 ayant été minoré par amendement miroir n° 4121 (Assemblée nationale, 1re lecture), il convient d’opérer un transfert sortant vers ce programme.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 ### Dépenses pluriannuelles
 
@@ -646,7 +629,6 @@ A l’issue de la campagne de transferts en base pour le PLF 2025, quatre mouvem
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -678,7 +660,6 @@ La loi de finances pour 2015 a créé une dotation politique de la ville (DPV) e
 Créée en 2016 et codifiée par la LFI 2018 à l’article 2334-42 du code général des collectivités territoriales, la DSIL finance des projets d’investissement portés par les collectivités et structurants au plan local. Les priorités de ce dispositif sont fixées par la loi : rénovation thermique, transition énergétique, développement des énergies renouvelables ; mise aux normes et sécurisation des équipements publics ; développement d’infrastructures en faveur de la mobilité ou de la construction de logements ; développement du numérique et de la téléphonie mobile ; création, transformation et rénovation des bâtiments scolaires ; réalisation d’hébergements et d’équipements publics rendus nécessaires par l’accroissement du nombre d’habitants.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 Après un abondement exceptionnel de 303 M€ en 2022, les engagements de DSIL ont retrouvé depuis 2023 leur niveau antérieur, soit 570 M€. Ce niveau d’ouvertures est reconduit en 2025. Les ouvertures de CP ont été calibrées à 531,7 M€ pour l’exercice 2025, en légère baisse par rapport à 2024 (549,4 M€) afin de tenir compte de la non-reconduction de l’abondement exceptionnel de 2022.
 
@@ -699,7 +680,6 @@ Dotation de soutien aux communes pour les aménités rurales (100 M€ en AE = C
 Cette dotation permet d’accompagner les communes qui font face à des charges résultant de leur appartenance à une zone protégée, au titre du dispositif « Natura 2000 » ou des parcs nationaux ou marins. Entre 2019 et 2024, le niveau d’ouverture a été multiplié par vingt, passant de 5 M€ à 100 M€ en AE et en CP. La LFI pour 2024 a réformé en profondeur les modalités de répartition de la dotation, renommée « dotation de soutien aux communes pour les aménités rurales », afin de reconnaître et valoriser davantage les services environnementaux rendus par les communes rurales à l’ensemble de la Nation à travers le maintien des réservoirs de biodiversité, des puits de carbone, des paysages et tous services rendus par les écosystèmes (« les aménités rurales »). Elle ajoute donc à la compensation des contraintes d’aménagement qui peuvent en découler, une reconnaissance de la contribution des collectivités territoriales à l’atteinte des objectifs de la transition écologique. Elle prévoit une augmentation significative de la dotation à 100 M€, dans le cadre de France Ruralités, et permet aussi de poursuivre l’effort de verdissement des concours financiers de l’État. En 2025, le Gouvernement confirme cet engagement financier en faveur de la reconnaissance des aménités rurales en maintenant les crédits de cette dotation à 100 M€ en AE et en CP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Plan Marseille en grand (56,8 M€ en CP) :
 
@@ -727,7 +707,6 @@ L’action n° 02 regroupe la dotation générale de décentralisation (DGD) att
 - les créations de compétences au sens de l’article 72-2 de la Constitution (la nature et le montant de la ressource de compensation sont déterminés par la loi) ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 - les extensions de compétences au sens de l’article 72-2 de la Constitution (la nature et le montant de la ressource de compensation sont également déterminés par la loi) ;
 
@@ -765,7 +744,6 @@ L’action n° 03 « Soutien aux projets des départements et des régions » po
 De même que pour les autres dotations d’investissement du programme, le montant d’AE ouvertes en 2024 est reconduit en 2025 et s’élève à 211,9 M€. Les CP ouverts pour 2025 s’élèveront à 167,7 M€, soit une hausse de
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 +12,8 M€ par rapport à 2024, destinée à tenir compte de la montée en puissance des crédits de l’ancienne part « péréquation ».
 
@@ -800,7 +778,6 @@ L’action n° 04 regroupe la dotation générale de décentralisation (DGD) att
 L’action n° 05 regroupe la dotation générale de décentralisation (DGD) attribuée aux régions, visant à assurer la compensation financière des charges qui leur sont transférées. Dans le cadre de la réforme des concours financiers initiée en 2004, tout comme la DGD des départements, la DGD des régions a fait l’objet d’un transfert financier important vers la DGF : 95 % des crédits de la DGD 2003 ont été intégrés dans la DGF 2004 (la DGF des régions ayant été créée à cette occasion). Les 5 % restants permettent d’une part de compenser de nouveaux transferts (lycées à sections binationales ou internationales, monuments historiques, etc.) et, d’autre part, de procéder à des ajustements, notamment pour les services régionaux de voyageurs (SRV).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 Elle comprend notamment :
 
@@ -832,7 +809,6 @@ L’action n° 06 regroupe les crédits de la dotation générale de décentrali
 Ce concours vise à financer le transfert de l’organisation et du financement des transports scolaires aux collectivités ayant la qualité d’autorité organisatrice des transports urbains. En effet, la loi n° 83-663 du 22 juillet 1983 prévoyait que la responsabilité de l’organisation et du fonctionnement des transports scolaires est exercée par les départements et à l’intérieur des périmètres des transports urbains, par les autorités compétentes pour l’organisation des transports urbains (communes, groupements de communes et syndicats mixtes).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 ##### DGD - Concours particulier en faveur des ports maritimes (53,5 M€ en AE = CP)
 
@@ -861,7 +837,6 @@ Les deux premières fractions de ce concours sont réparties entre les préfets 
 Ce concours a été créé en 2012 afin de compenser le transfert des voies d’eau (en vertu de l’article 32 de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales et des articles L.3113-1 à L.3113-4 du code général de la propriété des personnes publiques) et des services ou parties de services en charge des portions du domaine public fluvial transférées aux communes et à leurs groupements, qui ne peuvent se voir compenser ces charges sous forme de fractions de fiscalité (TICPE) à l’instar des régions ou des départements. Ce concours a été institué par l’article 81 de la loi de finances rectificative pour 2011.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 En 2025, il convient de prendre en compte le transfert de crédits en provenance du programme 203 à hauteur de 54 246 €, qui résulte du versement d’une dotation pérenne à l’établissement public territorial du bassin de la Dordogne (EPIDOR).
 
@@ -892,7 +867,6 @@ En 2025, le montant de cette dotation est fixé à 9,7 M€ en AE=CP et tient co
 Dans la perspective du déconfinement de mai 2020, une mesure de soutien inédite prenant la forme d’un remboursement à hauteur de 50 % des achats de masques effectués par les collectivités, dans la limite d’un prix de référence, a été annoncée par le Premier ministre. Une instruction du 6 mai 2020 a précisé les conditions de mise en œuvre de cette annonce : les achats de masques effectués par les collectivités à destination de leur population générale entre le 13 avril et le 1er juin 2020 ont ainsi été éligibles à ce concours exceptionnel. Ce concours s’est éteint en 2021.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t172 pages=34 -->
 - **Titre** : ACTION 09 – Dotation de soutien à l'investissement local exceptionnelle
@@ -916,7 +890,6 @@ Pour 2025, 114,4 M€ de CP ont été inscrits en PLF afin de tenir compte de l�
 ##### MINISTRE CONCERNEE : CATHERINE VAUTRIN, MINISTRE DU PARTENARIAT AVEC LES TERRITOIRES ET DE LA DECENTRALISATION
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -941,7 +914,6 @@ Le programme 122 « Concours spécifiques et administration » est doté d’un 
 ##### INDICATEUR 1.1 : Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -974,12 +946,10 @@ Depuis 2021, plusieurs mesures ont été prises pour accélérer l’instruction
 En 2024, les services de l’État ont été pleinement mobilisés pour soutenir les collectivités frappées par les intempéries de grande ampleur survenues depuis l’automne 2023 (notamment les tempêtes Ciaran et Aline). Sept missions interministérielles d’évaluation des dégâts ont ainsi été lancées depuis l’hiver 2023, dont plusieurs sont encore en cours. Les délais de traitement des dossiers de la DSEC dépendant directement du nombre et de l’ampleur des évènements climatiques qui surviennent au cours d’une année, le délai moyen de versement des aides devrait s’établir pour 2024 à 10,77 mois, au-dessus de la cible de six mois, mais en nette amélioration par rapport à 2023 (14,87 mois).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 Le versement d’avances permet, toutefois, de lancer les opérations de reconstruction sans attendre la remise des rapports définitifs d’évaluation des dégâts : depuis le début de l’année 2024, 30 M€ ont, par exemple, été délégués au préfet du Pas-de-Calais afin de verser des avances aux collectivités frappées par la tempête Ciaran. Le solde de la subvention pourra être versé après la remise du rapport définitif, actuellement en cours de rédaction par l’IGA et l’IGEDD.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1039,7 +1009,6 @@ Le versement d’avances permet, toutefois, de lancer les opérations de reconst
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p040-t408 pages=40 lignes="LFI 2024|PLF 2025" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
@@ -1063,7 +1032,6 @@ Le versement d’avances permet, toutefois, de lancer les opérations de reconst
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 ## Justification au premier euro
 
@@ -1082,7 +1050,6 @@ Le versement d’avances permet, toutefois, de lancer les opérations de reconst
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1112,7 +1079,6 @@ Le versement d’avances permet, toutefois, de lancer les opérations de reconst
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 ### Justification par action
 
@@ -1154,7 +1120,6 @@ L’action 01 du programme « Concours spécifiques et administration » porte �
 En application des dispositions de l’article L. 2335-2-1 du code général des collectivités territoriales (CGCT), un fonds de soutien aux communes touchées par le re-déploiement territorial des armées (FSCT) a été institué depuis 2009.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 La mission « relations avec les collectivités territoriales » comprend dans l’action 1 du programme 122 la mise en œuvre de ce dispositif qui contribue à l’accompagnement des communes concernées par la restructuration territoriale des implantations du ministère de la Défense. Le dispositif a fait l’objet d’une ouverture de crédits à hauteur de 0,3 M€ en AE et en CP en loi de finances initiales pour 2023 ; montant reconduit en 2024 et en 2025.
 
@@ -1190,7 +1155,6 @@ Les crédits de titre 3 de l’action « Administration des relations avec les c
 - le fonctionnement interne de la direction générale des collectivités locales ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 - le fonctionnement d’organismes nationaux relatifs aux collectivités territoriales ;
 
@@ -1209,7 +1173,6 @@ Le financement des projets informatiques structurants de la DGCL avait été tra
 Par ailleurs, 92 200 € en AE et en CP sont fléchés pour des dépenses de matériel informatique et le développement de petits projets informatiques en propre.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (71,2 %)
 
@@ -1243,7 +1206,6 @@ En outre, par exception, et conformément à l’article 55-1 de la loi organiqu
 Les crédits de la dotation globale de compensation (DGC) allouée à Saint-Martin visent à compenser, d’une part, des transferts de charges opérés par la loi organique n° 2007-223 du 21 février 2007 non couverts par des transferts d’impôts et, d’autre part, les charges résultant de la généralisation à compter du 1er janvier 2011 du revenu de solidarité active (RSA) prévue par l’ordonnance n° 2010-686 du 24 juin 2010. En application de l’article L.O. 6371-5 du code général des collectivités territoriales prévoyant son indexation sur le taux annuel d’évolution de la DGF, le montant de cette dotation a augmenté de 54 359 € en LFI 2024.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t244 pages=47 -->
 - **Titre** : ACTION 06 – Soutien à l’entretien du réseau routier local
@@ -1262,7 +1224,6 @@ Ce dispositif n’est pas reconduit en 2025.
 # ANNEXES
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de résultats des prélèvements sur recettes
 
@@ -1283,7 +1244,6 @@ La péréquation horizontale des ressources départementales est, quant à elle,
 Concernant la péréquation au niveau régional, la loi de finances pour 2022, dans le contexte de suppression de la CVAE perçue par les régions a remplacé le fonds national de péréquation des ressources perçues par les régions (FPRR) par un nouveau fonds de solidarité régional (FSR) dont le montant est assis sur la dynamique de la fiscalité des régions. Ce fonds, dirigé vers les régions dont les ressources issues de la réforme de la taxe professionnelle sont les plus faibles, complète la fraction de TVA attribuée à chaque région en compensation de la suppression de la CVAE et dont le montant intègre les montants attribués précédemment au titre du FPRR et du fonds national de garantie individuelle des ressources (FNGIR). Le fonds de solidarité régional (FSR) a redistribué 23,8 M€ en 2023. Son montant étant augmenté chaque année de 1,5 % de la dynamique de TVA, il s’élèvera à 26,7 M€ environ en 2024.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 Enfin, au-delà de la péréquation verticale assurée par l’État via les différentes composantes de la DGF et par les collectivités territoriales entre elles (péréquation horizontale), la péréquation des départements a récemment été renforcée par le versement d’une fraction du produit de la taxe sur la valeur ajoutée (TVA), institué par les articles 16 et 208 de la loi de finances pour 2020. Inscrit dans le cadre de la réforme de la fiscalité locale, ce versement a pour objectif d’assurer un soutien aux départements les plus fragiles et s’apparente à une compensation complémentaire du transfert de la taxe foncière sur les propriétés bâties aux communes par l’affectation aux départements d’une part supplémentaire de la TVA à compter de 2021. Cette fraction de TVA, d’un montant de 250 M€ chaque année, est ainsi répartie entre les départements qui cumulent fragilité sociale et insuffisance de ressources, en fonction de critères de ressources et de charges.
 
@@ -1292,7 +1252,6 @@ La loi organique relative aux lois de finances ne prévoit pas l’obligation de
 Ils disposent néanmoins d’un dispositif de mesure de la performance adapté à leur spécificité, reflétant la manière dont ils sont mis en œuvre par l’administration centrale ou leur capacité à atteindre les objectifs généraux assignés par le législateur.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 ## Concours financiers de l'État aux collectivités territoriales
 
@@ -1336,7 +1295,6 @@ Source des données : Cet indicateur est renseigné annuellement par la DGCL.
 Mode de calcul : Les dates indiquées correspondent à la date de mise en ligne du montant des dotations sur le site collectivites-locales.gouv.fr
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 ##### JUSTIFICATION DE LA PRÉVISION ET DE LA CIBLE
 
@@ -1371,7 +1329,6 @@ Au sein de la DGF des départements, la péréquation verticale est assurée par
 - La dotation de péréquation urbaine (DPU), pour un montant de 594 M€ ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 - La dotation de fonctionnement minimale (DFM), pour un montant de 959 M€.
 
@@ -1405,7 +1362,6 @@ Mode de calcul :
 - pour le sous-indicateur relatif à la péréquation verticale départementale, sont comptabilisées, au numérateur, les dotations de péréquation (dotation de péréquation urbaine et dotation de fonctionnement minimale) et au dénominateur le montant total de la DGF notifiée aux départements. Le sous-indicateur relatif à la péréquation régionale a été supprimé, la DGF des régions ayant été remplacée par une fraction de TVA.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 L’indicateur traduit l’effort spécifique fourni en faveur de la redistribution à chaque niveau de collectivités percevant de la DGF. Les dotations de péréquation étant les plus efficaces pour réduire les inégalités, l’augmentation de leur poids relatif se traduit par un renforcement structurel de la portée péréquatrice des dotations. Par exemple, le premier sous-indicateur traduit l’effort spécifique fourni en faveur de la redistribution au niveau des communes. Ces dotations se révèlent particulièrement efficaces en termes d’intensité péréquatrice : un euro de dotations péréquatrices réduit deux fois plus les inégalités qu’un euro de dotations compensatrices (dotation forfaitaire notamment). En effet, les dotations de péréquation sont réparties en fonction d’indicateurs de ressources et de charges destinés à cibler spécifiquement les communes les plus fragiles financièrement. Il s’agit donc de mesurer par le biais de ce sous-indicateur le renforcement structurel, au sein de l’ensemble de la dotation globale de fonctionnement (DGF), des leviers les plus efficaces pour répondre à l’objectif constitutionnel de développement de la péréquation.
 
@@ -1439,7 +1395,6 @@ Pour les communes, sont prises en compte dans le calcul du potentiel financier (
 Pour les départements, la péréquation verticale inclut la dotation de fonctionnement minimale, la dotation de péréquation urbaine et la fraction de TVA instituée par les articles 16 et 208 de la loi de finances pour 2020. La péréquation horizontale prend en compte le solde du fonds national de péréquation des DMTO et du FSDRIF.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DE LA PRÉVISION ET DE LA CIBLE
 
@@ -1474,7 +1429,6 @@ L’introduction d’un sous-indicateur relatif à la péréquation horizontale 
 Pour le bloc communal, la prévision actualisée pour 2024 et la prévision pour 2025 reflètent la stabilité de la péréquation horizontale, avec le maintien des montants du FPIC (1 Md€ depuis 2016) et du FSRIF (350 M€ depuis 2020) et la tendance à la progression des potentiels financiers agrégés, renforcée par la dégressivité des fractions de correction des potentiels financiers introduites en loi de finances pour 2021. Mécaniquement, cet indicateur est donc amené à décroître.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 Pour les départements, la diminution observée s’explique notamment par la diminution du montant du FNP DMTO dans un contexte de baisse des DMTO entre 2022 et 2023. La décision du comité des finances locales de libérer intégralement la réserve constituée depuis plusieurs années au titre de ce fonds (249 M€ en 2024), a permis en 2024 de limiter la baisse de la péréquation départementale liée au FNP DMTO (1,89 Md€ reversés au titre de ce fonds en 2024 contre 1,91 Md€ en 2023). La consommation intégrale de la réserve de ce fonds en 2024, dans un contexte de poursuite attendue de la baisse des DMTO, conduit à fixer une cible légèrement inférieure dans les années à venir pour l’indicateur de volume de péréquation horizontale des départements. Pour les régions, la suppression de la CVAE régionale a entraîné la mise en extinction du fonds de péréquation des ressources des régions (FPRR) : les montants redistribués en 2020 ont été « basés » dans la fraction de TVA attribuée aux régions en remplacement de la CVAE à compter de 2021 ; le fonds s’est limité en 2021 à répartir la seule dynamique de la CVAE régionale observée entre 2019 et 2020. Son montant est donc passé de 185 M€ en 2020 à 41,2 M€ en 2021.
 
@@ -1493,7 +1447,6 @@ INDICATEUR 3.1 : Niveau du CIF (communautés d’agglomération, communautés de
 (du point de vue du citoyen)
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t113 pages=58 -->
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2022 réalisation | 2023 réalisation | 2024 prévision PAP 2024 | 2024 prévision actualisée | 2025 prévision | 2026 cible |

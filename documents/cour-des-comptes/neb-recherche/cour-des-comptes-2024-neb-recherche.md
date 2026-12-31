@@ -134,7 +134,6 @@ Contrairement à 2023 où aucun amendement au PLF n’avait modifié la réparti
 [^1]: 1 Hors loi de finances de fin de gestion (LFFG), fonds de concours (FDC) et attributions de produits (AP). 2 Source : Jaune « Opérateurs de l’État », Annexe au PLF 2024. 3 Décret n° 2024-124 du 21 février 2024 portant annulation de crédits 4 Amendement adopté par l’Assemblée nationale n° II-2758. 5 Amendement adopté par l’Assemblée nationale n° II-2756. Lors de l’adoption de la LFI 2022, un amendement parlementaire avait déjà rehaussé les crédits du programme 172 - Recherches scientifiques et technologiques.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Les crédits inscrits en loi de finances initiale (LFI) et exécutés à l’issue de l’exercice sont en hausse par rapport à l’an dernier. Cela s’explique principalement par la poursuite de la mise en œuvre de la loi pluriannuelle de programmation pour la recherche (LPR) 2021-20306 (quatrième annuité) qui recouvre des mesures de natures différentes mais qui pèsent en majorité sur le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires : revalorisation indemnitaire des personnels de l’enseignement supérieur et de la recherche, augmentation des autorisations d’engagement de l’Agence nationale de la recherche (ANR) et financement des investissements relatifs au projet « Paris Santé Campus ». Une augmentation sensible de la subvention accordée au Commissariat à l’énergie atomique et aux énergies alternatives (CEA) via le programme 190 - Recherche dans les domaines de l’énergie du développement est à relever. L’effet en année pleine de la revalorisation des bourses sur critères sociaux (BCS) et la hausse des subventions au réseau des œuvres universitaires et scolaires (CNOUS/CROUS) sur le programme 231 - Vie étudiante contribuent aussi à la hausse générale des crédits budgétisés sur la mission. Dans une moindre mesure, la compensation de l’effet en 2024 de la hausse du point d’indice de + 1,5 % effective depuis le 1er juillet 2023 aboutit à une hausse des subventions aux opérateurs sur la quasi-totalité des programmes7.
 
@@ -193,7 +192,6 @@ L’architecture budgétaire de la MIRES présente des défauts de plusieurs ord
 De son côté, le programme 193 – Recherche spatiale placé sous la responsabilité du ministère de l’économie et des finances porte l’essentiel des crédits de recherche du CNES (et la participation à l’ESA) mais gagnerait à être complété par une annexe budgétaire consacrée à la politique spatiale dans son ensemble afin de mieux informer le Parlement au regard des enjeux de soutenabilité de cette politique structurelle portée à la fois aux niveaux français et européen.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Au-delà du respect du principe de spécialité budgétaire, certains programmes de la MIRES ont des modalités de gestion atypiques : le programme 190 – Recherche dans les domaines de l’énergie du développement et de la mobilité durables est ainsi placé sous la responsabilité du commissariat général au développement durable (CGDD) du ministère de la transition écologique, alors même que ce service n’assure pas la tutelle sur les principaux opérateurs soutenus par le programme à commencer par le CEA ; de même, le rôle de RBOP du deuxième poste de dépenses du programme est assuré par une autre direction générale du ministère, la DGAC. Cette dissociation entre financeurs et tutelles engendre une relative complexité dans le suivi du programme et complexifie le suivi de projets majeurs (ex : le réacteur Jules-Horowitz).
 
@@ -236,7 +234,6 @@ Programme  193 - Recherche spatiale
 Programme  231 - Vie étudiante
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : répartition des crédits au sein des programmes de la MIRES (LFI 2024, en CP en M€) - Total : 31 839 M€
 
@@ -297,7 +294,6 @@ MESR pour couvrir partiellement le coût en année pleine de la hausse du point 
 [^11]: 11 + 549 M€ en incluant un rattrapage d’un retard accumulé en 2022 sur le programme 193 - Recherche spatiale (20 M€) et l’inclusion dans le socle du programme 193 - Recherche spatiale de 150 M€ auparavant exécutés depuis un programme du ministère des armées.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 - Dernièrement, on peut relever parmi les principaux facteurs d’évolution des crédits de la mission + 138,5 M€ inscrits pour le renforcement de la recherche nucléaire dans le cadre de la relance de la filière sur le programme 190 - Recherche dans les domaines de l’énergie du développement12. La hausse des crédits de la MIRES hors point d’indice et revalorisations salariales associées et hors LPR peut donc être estimée à + 306,5 M€ CP contre + 679 M€ CP l’an dernier. Cet ensemble recouvre des mesures nouvelles pilotables car leurs déterminants relèvent de mesures discrétionnaires.
 
@@ -324,7 +320,6 @@ Les mesures de transfert affectent essentiellement, comme c’est le cas chaque 
 [^13]: 13 En prenant en compte les amendements ayant portés sur des mesures de transferts. 14 Pour mémoire, la Cour relevait dans la note d’exécution budgétaire de la mission interministérielle Recherche et enseignement supérieur de 2023 que la création de Toulouse School of Economics (TSE) sous la forme d’un établissement public expérimental (EPE) au 1er janvier 2023 et désormais autonome de l’université Toulouse Capitole occasionne un effet de périmètre de - 42 ETPT sur le plafond d’emploi de l’université. En effet, TSE bénéficie de ce transfert d’emplois mais, ne disposant pas de la qualification d’opérateur de l’État en 2023, ceux-ci ne sont donc ni plafonnés ni décomptés. Cette situation interroge la Cour dans la mesure où la bonne analyse du respect ou non des critères donnant lieu à la qualification d’opérateur de l’État ne figure dans aucun document reçu au cours de l’instruction. Cette absence de qualification dispense en effet l’école d’un plafond d’emploi et ne contraint pas son recours à l’endettement.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### B - L’évolution tendancielle de la dépense est à la hausse
 
@@ -361,7 +356,6 @@ Le programme 172 - Recherches scientifiques et technologiques pluridisciplinaire
 [^18]: 18 Tamponné de surgel du 16 juillet 2024 19 Tamponné de surgel du 16 juillet 2024 20 Décret de virement n° 2024-135 du 23 février 2024 21 Décret de virement n° 2024-162 du 29 février 2024
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Le programme 231 - Vie étudiante, soumis à de forts risques en exécution (évolution du nombre de boursiers, déséquilibre budgétaire du réseau des œuvres universitaires), fait l’objet d’un taux moyen de mise en réserve élevé : 162,5 M€ CP, puis 211,2 M€ CP après surgel de février soit environ 6,3 % des crédits ouverts en LFI. Cette année, le programme n’a pas fait l’objet de surgels sur les BCS compte tenu de l’achèvement de la réforme paramétrique, qui en a augmenté le coût et réduit la sous-exécution observée jusque-là chaque année22. Par ailleurs, 35 M€ ont été virés en début de gestion vers le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires pour équilibrer l’impact des annulations entre les programmes du MESR.
 
@@ -402,7 +396,6 @@ Le programme 193 - Recherche spatiale a supporté une part importante des annula
 [^25]: 25 Conformément à l’exonération de mise en réserve prévue par la circulaire DF-1BE-202-3927 du 10 novembre 2020 de la direction du Budget sur les programmes du plan « France relance ». 26 En effet, à titre expérimental, le MEFSIN présente au CBCM un document prévisionnel unique (DPU) commun à tous ses programmes budgétaires depuis 2022. C’est à l’échelle de l’ensemble de ces programmes, dont deux font partie de la MIRES (192, 193), que le respect du taux de gel annuel (5 % HT2 puis 6 % après surgel) est apprécié par le CBCM. Un tel dispositif est également appliqué au MASA, comme l’y autorise la circulaire annuelle de la direction du budget relative à la mise en œuvre de la réserve de précaution.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t138 pages=26 -->
 - **Titre** : évolution de la réserve 2022-2024 en CP (€)
@@ -443,7 +436,6 @@ Le montant total des reports de crédits sur la mission s’est élevé à 497,4
 - Du report de 376,1 M€ AE et 25,9 M€ CP sur le programme 150 - Formations supérieures, 20,7 M€ AE et 21,7 M€ CP sur le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires et 10,0 M€ AE et 16,8 M€ CP sur le programme 231 - Vie étudiante ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 - Du report de 16,2 M€ CP sur le programme 190 – Recherche dans les domaines de l’énergie du développement et de la mobilité durables (poursuite de la mise en œuvre du plan en faveur de la recherche aéronautique) - Plus de 300 M€ AE sont reportés sur le programme 150 - Formations supérieures au titre du financement du CHU Saint-Ouen Grand-Paris-Nord, qui n’a pas pu être engagé en 2023. De façon plus classique, les reports en AE s’expliquent aussi par le report dans le temps d’opérations immobilières lourdes, souvent dans le cadre de la génération de contrats de plan État-région (CPER) 2021-2027, dont la mise en œuvre a subi les retards de signature des contrats (51,7 M€ AE au total sur les programmes du MESR). Les reports de crédits issus de fonds de concours sont de 2,0 M€ AE et 108,7 M€ CP, en baisse par rapport à l’an dernier. Ils se concentrent sur le programme 192 - Recherche et enseignement supérieur en matière économique et industrielle (poursuite de la mise en œuvre du plan « Nano 2022 » pour 52,1 M€ CP). Ils n’appellent pas de remarque particulière.
 
@@ -511,14 +503,12 @@ L’exécution finale de la mission est de 31,5 Md€ AE et 31,0 Md€ CP (contr
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- p. 29 -->
 
 [^27]: 27 Outre la LFI, cela inclut les crédits issus de reports généraux ou de fonds de concours et d’attributions de produits, les crédits rattachés par fonds de concours pendant l’année, ainsi que le solde des mouvements règlementaires en gestion (transferts, virements, annulations) et l’annulation en LFFG.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Crédits disponibles : LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits + LFFG. Crédits consommés : Dépenses totales, y compris fonds de concours. Source : LFI 2024 et Chorus au 6/02/2024 pour l’exécution
 
@@ -541,7 +531,6 @@ Source : Cour des comptes
 Source : Cour des comptes
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : dépenses 2019-2023 de la mission par titre (CP, en Md€)
 
@@ -580,7 +569,6 @@ En LFI 2024, le plafond d’emplois rémunérés par les opérateurs rattachés 
 [^28]: 28 Loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023 à 2027, Article 12 : « II. - Le plafond des autorisations d'emplois des opérateurs de l'État prévu en loi de finances de l'année, spécialisé par mission, ne peut excéder de plus de 5 % en 2024, de 4 % en 2025 et 2026 et de 3 % en 2027 la consommation d'emplois constatée dans la dernière loi relative aux résultats de la gestion et portant approbation des comptes de l'année, corrigée de l'incidence des schémas d'emplois, des mesures de transfert et des mesures de périmètre intervenus ou prévus. » 29 Pour les autres programmes : - 113 ETPT pour le programme 150 - Formations supérieures, - 91 ETPT pour le programme 142 - Enseignement supérieur et recherche agricoles, -1 ETPT pour le programme 190 - Recherche dans les domaines de l’énergie du développement et de la mobilité durables, - 13 ETPT pour le programme 193 - Recherche spatiale, + 45 ETPT pour le programme 192 – Recherche et enseignement supérieur en matière économique et industrielle et + 110 ETPT pour le programme 231 - Vie étudiante.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 LFI 2022), celui-ci a donc été de nouveau réduit en LFI 2024 (- 3200 ETPT par rapport à la LFI 2023). Au total, cette disposition contribue à la sincérité des prévisions d’emplois des opérateurs de l’État sans porter préjudice aux trajectoires d’emplois prévues dans la LPR, qui peuvent être mises en œuvre sous plafond. Compte tenu des taux de vacance élevés constatés en 2022 et en 2023 sur plusieurs autres programmes de la MIRES (cf. tableau n°4), et même en tenant compte du caractère en partie structurel de cette vacance notamment sur les programmes 142 et 172, il est étonnant que les plafonds votés en 2024 restent à des niveaux élevés, qui respectent toutefois les dispositions de l’article de la LPFP précité. Il n’en demeure pas moins que la sincérité des autorisations d’emploi votées pour les opérateurs mérite d’être nettement améliorée compte tenu d’une vacance persistante.
 
@@ -648,7 +636,6 @@ Une mesure de revalorisation de plus grande ampleur (15 M€) au profit des pers
 [^30]: 30 Ce montant est différent du montant de + 542 M€ évoqué dans la partie I. du chapitre I car il s’agit ici de données d’exécution et non de prévision, qui concernent par ailleurs l’effet du point d’indice stricto sensu et non les revalorisations associées (mesures bas salaires, garantie individuelle du pouvoir d'achat (GIPA), etc.).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### C - Les dépenses d’intervention
 
@@ -691,7 +678,6 @@ vient compléter la SCSP (titre 3, catégorie 32). La répartition des crédits 
 [^33]: 33 En effet, le responsable du programme avait indiqué dans sa réponse en 2023 que « le CSTB ne perçoit pas de subvention pour charge de service public, mais une dotation en fonds propres […] utilisée pour financer des actifs matériels et immatériels de recherche. […] celui-ci investit la majeure partie de la dotation sous forme de production immobilisée dans des actifs de recherche. »
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ### III - Une tendance pluriannuelle à la hausse pour la trajectoire budgétaire de la mission
 
@@ -739,7 +725,6 @@ Les dépenses ayant un impact favorable sur les objectifs environnementaux repr�
 - 3,2 Md€ sur le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires (contre 3,1 Md€ en PLF 2023) ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 - 2,0 Md€ sur le programme 190 - Recherche dans les domaines de l'énergie, du développement et de la mobilité durables (contre 1,9 Md€ en PLF 2023). Les dépenses au titre du soutien aux activités nucléaires du CEA sont retenues comme ayant une incidence favorable sur les axes « Atténuation climat » et « Déchets » car les activités de recherche du CEA visent aussi à optimiser le volume de matières et de déchets à conditionner. Les charges nucléaires de long terme des installations du CEA visant à prévoir le démantèlement sont cotées favorables sur les axes « Déchets » et « Pollutions ». La taxe sur les installations nucléaires de base, affectée à l’IRSN et rattachée au programme, est cotée favorablement pour trois axes sur les cinq appréciés (« climat atténuation », « eaux », « pollutions » et « déchets ») ;
 
@@ -784,7 +769,6 @@ Le programme supporte principalement des crédits de titre 2 qui correspondent �
 34Ayant le statut d’EPSCP : Institut National des Sciences et Industries du Vivant et de l’Environnement (AgroParisTech) ; École Nationale Vétérinaire, Agroalimentaire et de l’Alimentation Nantes-Atlantique (ONIRIS) ; Institut National d’Enseignement Supérieur et de Recherche en alimentation, santé animale, sciences agronomiques et de l’environnement (VetAgroSup) ; Institut Agro. Ayant le statut d’EPA : École Nationale du Génie de l’Eau et de l’Environnement de Strasbourg (ENGEES) ; École Nationale Vétérinaire de Toulouse ; École Nationale Vétérinaire d’Alfort ; École Nationale Supérieure des Sciences Agronomiques de Bordeaux Aquitaine (Bordeaux Sciences Agro) ; École Nationale Supérieure de Paysage de Versailles (ENSPV) ; École Nationale Supérieure de Formation de l’Enseignement Agricole (ENSFEA).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 établissements. Un décret de décembre 202335 apporte néanmoins à ces établissements publics une certaine souplesse de gestion des agents sans que le passage aux RCE ne soit nécessaire. À la différence de l’essentiel des EPSCP, la masse salariale continue donc d’être directement exécutée sur le programme budgétaire et n’intègre pas la SCSP des établissements. Les établissements portent sur leur budget la seule masse salariale des agents contractuels sur budget (ACB).
 
@@ -825,7 +809,6 @@ Ces AE résultent selon les administrations interrogées du montage juridique et
 [^37]: 37 Le montage financier du projet Saclay prévoyait un montant de 131 M€ en produits de cession des sites de Grignon, de Claude Bernard, de Massy et du Maine. Le SGPI a avancé à Agro ParisTech à taux zéro le produit des cessions attendues. Le produit de la cession attendue de la vente de Grignon n’est pas connu. 38 L’établissement n’étant pas aux RCE, son budget total ne comprend pas la masse salariale.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Montage juridique et financier de l’ « opération Saclay » de déménagement
 
@@ -866,7 +849,6 @@ Depuis 2023, les COMP sont progressivement mis en place en remplacement du dialo
 [^40]: 40 Ingénieur de recherche praticien hospitalier (IR-PH), professeur agrégé (PRAG), enseignant-chercheur (EC).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Les COMP se traduisent budgétairement par des compléments de SCSP versés sur la base des projets de formation, de recherche et de modernisation interne négociés avec le MESR (ce qui exclut notamment le financement de hausses de masse salariale telles que le GVT – solde). Sur une enveloppe consacrée aux DSG et aux COMP de 100 M€ prévue pour 2024 (même montant qu’en 2023), 107,8 M€ ont été contractualisés (112,4 M€ l’an dernier) et 53,9 M€ versés (56,2 M€ l’an dernier). À titre de comparaison, le DSG était budgétisé à 145 M€ en 2021 sous l’effet du plan « France relance » puis 103 M€ en 2022, mais le périmètre des établissements financés dans le cadre des DSG est plus large que celui des COMP (68,5 M€ répartis sur 105 établissements en 2021 en excluant le financement exceptionnel du plan de relance ; 103 M€ répartis sur 114 établissements en 2022).
 
@@ -921,7 +903,6 @@ Le projet de campus hospitalo-universitaire Saint-Ouen Grand Paris Nord a été 
 [^42]: 42 https://www.aphp.fr/nous-connaitre/projet-detablissement/campus-hospitalo-universitaire-grand-paris-nord
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 En 2024, 312,3 M€ AE et 15,8 M€ CP ont été reportés de l’exercice 2023 afin de couvrir les besoins liés à l’engagement du marché. Au total, 437,2 M€ AE et 63,1 M€ CP ont été exécutés au titre de cette opération en 2024, générant 374 M€ de restes à payer. Sur la base des données budgétaires transmises par les administrations, il est possible d’estimer le stock total de restes à payer au titre de cette opération à 377,3 M€ (cf. tableau n°7). L’apurement de ces restes à payer sera un enjeu pluriannuel sur le programme, ainsi que l’estimation au plus juste du besoin annuel en crédits de paiement. La livraison des bâtiments destinés à l’accueil d’activités de formation et de recherche est attendue pour 2029
 
@@ -966,7 +947,6 @@ Entre la LFI 2023 et la LFI 2024, le programme 172 - Recherches scientifiques et
 « Formation-Innovation » / Groupement Eiffage SA ; Campus Grand Lille « Recherche - Cité scientifique » / Groupement Eiffage SA ; Campus lorrain - UFR Mathématiques-Informatique-Mécanique / Groupement Eiffage SA ; Campus lorrain - Biologie-Sante Brabois / Groupement Eiffage SA ; Campus prometteur Paris-Est / Groupement Univallée. 45 La hausse était de + 10 ETPT en 2021 puis + 44 ETPT en 2022.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : dépenses d’intervention en AE prévues en LFI sur le programme 172, exécution des dépenses d’intervention en AE par l’ANR et trajectoire d’AE de l’ANR dans le cadre de la LPR
 
@@ -989,7 +969,6 @@ Source : DGRI et ANR
 Source : DGRI et ANR
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### B - Les COMP des opérateurs : un suivi plus précis à mettre en œuvre compte tenu du peu de crédits aisément redéployables sur le programme
 
@@ -1062,7 +1041,6 @@ Ces dernières années, plusieurs mesures du Gouvernement destinées à préserv
 - La tarification à 1€ par repas pour les étudiants boursiers a été pérennisée, diminuant les ressources du réseau et entraînant un déficit sur cette activité (impact estimé à 51 M€ sur le réseau des œuvres en 2023 par le MESR et le CNOUS, compensation de 20 M€ en 2024) ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 - Le gel des loyers des résidences universitaires pour la cinquième année consécutive a modifié durablement l’équilibre financier de cette activité, passant d’une situation historiquement excédentaire à une situation déficitaire. Le MESR et le CNOUS estiment l’impact de la non-application de l’indice de référence des loyers (IRL) aux loyers des CROUS à 6,7 M€ en 2020, 12,2 M€ en 2021, 14,7 M€ en 2022 et 21 M€ en 2023. Au 1er septembre 2024, les loyers des résidences étudiantes ont pu augmenter de + 3,5 %, redonnant au réseau des œuvres universitaires et scolaires des marges de manœuvre financières mais sans rattraper l’effet cumulé du gel depuis 2020. Une compensation de 8,3 M€ a toutefois été versée depuis le programme en 2024 ;
 
@@ -1103,7 +1081,6 @@ Alors que des changements majeurs ont affecté le modèle de financement du rés
 [^46]: 46 « Le réseau CNOUS-CROUS : points forts, points faibles et évolution possible du modèle »
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 #### B - Une amélioration de la prévision et de l’exécution des dépenses relatives aux BCS
 
@@ -1156,7 +1133,6 @@ Le MESR indique qu’une seconde phase de la réforme des BCS est à l’étude 
 [^47]: 47 Arrêté du 13 avril 2023 fixant les taux des bourses d'enseignement supérieur du ministère de l'enseignement supérieur et de la recherche pour l'année universitaire 2023-2024. 48 Arrêté du 27 juillet 2021 relatif aux taux des bourses d'enseignement supérieur du ministère de l'enseignement supérieur, de la recherche et de l'innovation pour l'année universitaire 2021-2022. 49 Arrêté du 18 juillet 2022 relatif aux taux des bourses d'enseignement supérieur du ministère de l'enseignement supérieur et de la recherche pour l'année universitaire 2022-2023. 50 Arrêté du 13 avril 2023 fixant les plafonds de ressources relatifs aux bourses d'enseignement supérieur du ministère de l'enseignement supérieur et de la recherche pour l'année universitaire 2023-2024.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ### V - Programme 190 – Recherche dans les domaines de l’énergie du développement et de la mobilité durables
 
@@ -1191,7 +1167,6 @@ Enfin, en 2022 et 2023, une partie des crédits du programme 424 - Financement d
 [^56]: 56 La DGAC assure depuis 1976 la définition et la mise en œuvre de la politique de soutien à la R&D de la filière aéronautique. Pour appuyer et éclairer ses choix, la DGAC s’appuie depuis juillet 2008 sur le Conseil pour la recherche aéronautique civile (CORAC), instance de concertation publique-privée qui associe les grands intégrateurs de la filière, le Groupement des industries françaises aéronautiques et spatiales (GIFAS), des équipementiers et PME aéronautiques, le monde académique, les opérateurs de transport aérien, les opérateurs aéroportuaires, les services de la navigation aérienne ainsi que l’ensemble des ministères compétents. Il convient de souligner que le CORAC n’a pas de rôle décisionnaire en matière de soutien ni l’exclusivité de la présentation de projets à la DGAC. 57 Pour mémoire, dans une logique de cohérence fonctionnelle, le BOP « Recherche aéronautique » est suivi par le contrôleur budgétaire auprès du budget annexe– Contrôle et exploitation aériens, rattaché au CBCM du MTE ; le reste du programme 190 - Recherche dans les domaines de l’énergie du développement étant suivi par le contrôleur budgétaire auprès du ministère, lui aussi rattaché au CBCM du MTE.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t138 pages=62 -->
 - **Titre** : consommation des crédits du plan de soutien à la R&D aéronautique
@@ -1258,7 +1233,6 @@ Au total les dépenses pourraient être inférieures aux ressources allouées pa
 [^61]: 61 Cour des comptes, La gestion du commissariat à l’énergie atomique et aux énergies alternatives et ses grands projets. Exercices 2013-2019, 2021.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### exécution et prévision d’exécution du plan moyen à long terme (PMLT)
 
@@ -1307,7 +1281,6 @@ En définitive, l’existence du programme ne semble justifiée que par l’oppo
 L’effort budgétaire consenti pour la recherche duale ne peut être analysé correctement. Facialement, celui-ci décroît si l’on se focalise sur les crédits du programme 191 – Recherche duale (civile et militaire) : 200 M€ au milieu des années 2010, 140 M€ en 2022, puis 150 M€ depuis 2023, sans visibilité sur les moyens consacrés par ailleurs. Cette diminution, conjuguée avec l’effet de l’inflation aurait pu faire peser une incertitude sur le financement des opérations : ce risque a été levé pour 2024, avec l’abandon du projet hyperspectral fin 2023 qui a permis d’en améliorer la soutenabilité. La question des moyens de la recherche duale se reposera cependant en 2025 avec d’autant plus d’acuité que la loi de finances pour 2025 divise par deux les AE et CP du programme.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 #### B - Les modalités de gestion du programme confèrent une forme de « droit de tirage » aux opérateurs bénéficiaires
 
@@ -1342,7 +1315,6 @@ L’impact du dispositif JEI a été sous-évalué à l’origine. Le tableau ci
 [^62]: 62 Ce rapport fonde l’espoir que les jeunes entreprises pourront lever 1 Md€ de fonds complémentaires et créer 100 000 emplois d’ici à 2027 si elles sont accompagnées par un dispositif combinant l’élargissement du volet social des JEI aux JEC, la suppression du volet fiscal des JEI pour financer le renforcement de la réduction d’impôt sur le revenu des particuliers investissant dans les PME, une aide en trésorerie par un versement anticipé du CIR et un mécanisme simplifié pour l’accès à la commande publique pour les montants en deçà de 200 000 €. 63 Décret n° 2024-464 du 24 mai 2024 relatif à la définition des indicateurs de performance économique prévus au c du 3° de l'article 44 sexies-0 A du code général des impôts
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- tableau id=p068-t138 pages=68 -->
 - **Titre** : nombre de bénéficiaires du dispositif JEI sur 2013-2023
@@ -1387,7 +1359,6 @@ Compte tenu de ces éléments, il est recommandé depuis 2022 préparer un resse
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Les perspectives 2025 sont inconnues. En effet, dans la première version du PLF et du PLFSS 2025, le Gouvernement avait supprimé le volet social du dispositif JEI/JEC notamment au motif de son « efficacité marginale limitée ». Lors des débats parlementaires sur le PLFSS 2025, il avait cependant déposé un amendement qui avait été voté pour rétablir le dispositif, tout en relevant à 20 % au lieu de 15 % le taux de dépenses de R&D pour être éligible au mécanisme JEI (et en élargissant le dispositif JEC aux entreprises justifiant entre 5 % et 20 % de dépenses de R&D). L’amendement au PLF destiné à prendre en compte l’effet des dispositions précitées, rétablissant 220 M€ de crédits sur le programme (l’économie liée au resserrement étant évaluée à environ 50 M€), a été rejeté par le Parlement. La compensation est donc maintenue dans son principe, mais les crédits destinés à la financer ne sont pas budgétisés en 2025. Ceci pose une question évidente de financement de la mesure qui devra être traitée en gestion.
 
@@ -1439,7 +1410,6 @@ Un rapport de 202171 de la Cour des comptes relevait que l’effort croissant en
 [^69]: 69 C’était aussi le cas jusqu’en 2022 du plan « Batteries », désormais achevé, qui n’a plus d’incidence budgétaire sur le programme depuis 2023. 70 Soit 6 % des crédits ouverts en LFI 2024. L’article 15 de la LOLF prévoit cependant que la part des reports résultant d’un fonds de concours n’est pas décomptée dans le plafond de 3 % : hors fonds de concours, les reports généraux atteignent 1,4 % des crédits inscrits sur le programme et respectent le plafond prévu dans la LOLF. 71 Cour des comptes, Les aides publiques à l’innovation des entreprises, mai 2021 disponible sur www.ccomptes.fr.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 - mise en extinction depuis 2019 du fonds unique pour l’innovation (FUI), fonds sans personnalité juridique utilisé pour le financement des projets collaboratifs labellisés par les pôles de compétitivité, transféré au sein de la mission Investir pour la France de 2030 ; ;
 
@@ -1496,7 +1466,6 @@ Le CNES est récipiendaire d’une partie de ces crédits à hauteur de 1,07 Md�
 Une autre source de complexité réside dans le caractère pluriannuel de certains grands projets financés. C’est le cas notamment du développement du lanceur Ariane 6, projet lancé en 2014 qui devait s’achever en 2020, mais qui a pris du retard avec un premier lancement réussi en juillet 2024, et un second lancement décalé de fin 2024 à début 2025. Ce projet, comme d’autres, fait l’objet d’engagements pluriannuels pris par la France lors des réunions du conseil d’administration de l’ESA qui se tiennent au niveau ministériel, en général tous les deux ans. Lors de la conférence ministérielle de novembre 2022 à Paris, la France a ainsi souscrit 3,2 Md€ d’engagements, en progression de + 20 % par rapport à la conférence ministérielle précédente. La plus grande part de ce montant concerne les lanceurs. Sur le plan budgétaire, ces engagements sont comptabilisés en AE=CP, conformément à ce qui se pratique pour les autres organisations scientifiques internationales et sur la base d’une analyse juridique qui considère que l’engagement juridique résulte de l’appel annuel de cotisations et non des engagements pris lors des conférence ministérielles. Ainsi, la trajectoire des financements pluriannuels de l’ESA, souscrits par la France, n’apparaît pas dans les documents budgétaires annexés au PLF et au PLR. Aucun reste à payer n’est présenté à ce titre.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Pour les administrations les plus concernées (DGE, DGA, DB), ce défaut d’information est compensé par leur présence au conseil d’administration du CNES, au sein duquel un plan à moyen terme (PMT) incluant la trajectoire budgétaire de la contribution française à l’ESA est présenté. Le CNES dispose de l’information car il siège pour la France aux réunions non ministérielles du conseil d’administration de l’ESA et assure le paiement des contributions annuelles. Pour autant, ce niveau d’information n’est pas présenté au Parlement. La recommandation introduite dans la note d’exécution budgétaire de la mission interministérielle Recherche et enseignement supérieur au titre de 2024 est donc reconduite. Elle vise à améliorer l’information des décideurs publics et à attirer l’attention des parlementaires et des ministères sur la soutenabilité des engagements français pris dans le cadre de la politique spatiale (civile et militaire), en particulier vis-à-vis de l’ESA. Une annexe générale au projet de loi de finances pourrait tenir ce rôle. Si cette recommandation n’a pas encore été mise en œuvre, le responsable de programme a indiqué, lors de la contradiction, qu’il l’accueillait favorablement et envisageait d’élaborer une annexe budgétaire faisant figurer les contributions françaises à l’ESA et Eumetsat ainsi que la trajectoire budgétaire du programme. Ce travail s’appuierait sur la revue des financements nationaux de la politique spatiale que la DGE indique avoir engagée, ce qui est positif. Dans sa réponse, la DB souligne que les données peuvent être couvertes par le secret de la défense nationale et soulèvent aussi un impératif de rationalisation de la documentation budgétaire. Ces réponses plaident pour un travail interservices entre la DGE et la DB pour définir le format et le périmètre de ce document dont l’utilité serait réelle.
 
@@ -1539,7 +1508,6 @@ Le tableau n°19 montre que les crédits effectivement consommés sur la périod
 Cette trajectoire n’est plus respectée en 2024. En effet, le décret d’annulation de février 2024 a annulé - 192,9 M€ AE=CP sur le programme, cette annulation étant complétée par un surgel puis une annulation en LFFG de - 100 M€ AE=CP, soit - 292,9 M€ au total. Ces annulations ont porté à titre principal sur la contribution de la France à l’ESA (- 252,8 M€), puis sur le CNES (- 36,6 M€) et enfin sur l’EUMETSAT (- 3,5 M€). Les mouvements externes (transfert de 1,5 M€ en AE=CP vers le CNES depuis le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires au titre d’une mesure d’attractivité des EPIC, et mouvement interne de 9,1 M€ depuis la brique CNES vers la brique ESA pour le financement de surcoûts liés à la guerre en Ukraine) n’ont pas modifié l’ordre de grandeur de la répartition de l’effort. Au final, la contribution de la France à l’ESA s’est élevée à 823 M€ en 2024 contre 1 066 M€ prévus initialement. Le responsable de programme justifie ce choix compte tenu des retards constatés sur les programmes d’investissement spatiaux (que l’on constate aussi sur les programmes opérés par le CNES) ayant entraîné des décaissements moins importants que prévus, ce qui aurait permis à la France de réduire sa contribution. Cette réduction a été mis en œuvre en accord avec les autres contributeurs, sans impact sur l’avancement des projets et en mobilisant sa trésorerie excédentaire auprès de l’agence72.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 L’effet conjugué de la réduction des contributions et des retards fait naître une forte incertitude sur l’exercice 2025 et a fortiori sur les exercices suivants qui seront négociés lors de la conférence ministérielle qui se tiendra à l’automne 2025. En tout état de cause, il existe un risque de soutenabilité du programme 193 - Recherche spatiale d’autant plus que les engagements souscrits auprès de l’ESA sont supposés rester dynamiques.
 
@@ -1562,7 +1530,6 @@ et 15 M€ disponibles estimés fin 2024). Le conseil d’administration de l’
 Enfin, le caractère singulier de l’exécution 2024 rend caduque la recommandation figurant dans les notes d’exécution budgétaire de la mission interministérielle Recherche et enseignement supérieur de 2022 et 2023 consistant à rendre opérante la réserve de précaution sur le programme 193, en ne la positionnant pas sur les crédits correspondant aux engagements internationaux de la France. Cette position reste toutefois un point de vigilance dans les exercices à venir pour le responsable de programme et le contrôleur budgétaire.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1591,7 +1558,6 @@ En 2024, la MIRES compte 13 dépenses fiscales à titre principal (contre 11 en 
 [^74]: 74 Voies et moyens, tome 2 dépenses fiscales annexés aux PLF 2024 et 2025
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ###### Graphique n° 18 : dépenses fiscales et budgétaires de la mission (Md€)
 
@@ -1644,7 +1610,6 @@ Plus largement, au vu de l’enjeu financier sur la mission, un effort conjoint 
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 <!-- p. 81 -->
 
@@ -1681,7 +1646,6 @@ Sur la MIRES, 11 dépenses fiscales sur 13 visent à soutenir la recherche et l�
 - Un dernier cherche à d’encourager l'activité inventive et développer la protection des inventions (montant non-significatif). Deux dépenses fiscales concernent l’enseignement supérieur et les étudiants, et comptent pour 6% des montants estimés pour 2024 :
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 - L’exonération d’impôt sur le revenu pour les étudiants qui travaillent (3,5% des coûts) ;
 
@@ -1743,7 +1707,6 @@ Le dynamisme de la dépense s’explique par le montant des créances constatée
 Cependant, les discussions sur le PLF 2025 ont donné lieu à un effort d’ajustement du CIR, sur la base des recommandations formulées par la revue de dépenses de l’IGF publiée en mars 2024 et par l’analyse de la Cour dans le rapport « Dix ans de politiques publiques en faveur de l’industrie : des résultats encore fragiles » de novembre 2024. La loi de finances pour 2025 comprend plusieurs mesures resserrant le champ du CIR : passage de 43% à 40% du taux applicable aux frais de personnels (économie de 50 à 100 M€), suppression du doublement de l’assiette applicable aux jeunes docteurs, exclusion des dépenses de veille technologique et des frais de maintenance des brevets de l’assiette. Cet effort devrait permettre de réduire la dynamique du CIR en améliorant son ciblage, mais ne s’apparente pas à une réforme structurelle du dispositif.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ###### 2 - Le crédit d’impôt innovation (CII), prolongé pour trois ans
 
@@ -1789,7 +1752,6 @@ L’article 69 de la LFI 2024 a supprimé cette exonération fiscale pour les en
 [^79]: 79 Une JEI doit consacrer plus de 10 % de ces charges à la R&D, une JEIC entre 5 et 10% et une JEIR plus de 30 %.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ###### 5 - La réduction d’impôt pour frais de scolarité dans l’enseignement supérieur, peu incitative et peu redistributive, devrait être supprimée
 
@@ -1848,7 +1810,6 @@ Les financements aux opérateurs attribués depuis la mission interministériell
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 Source : Chorus, exécution budgétaire 2023 – Comptes budgétaires retenus pour les opérateurs : 32 (fonctionnement), 53 (investissement) et 72 (dotations en capitaux propres)
 
@@ -1904,7 +1865,6 @@ DE TRES NOMBREUX OPERATEURS ET DES DEPENSES FISCALES OCCUPANT UNE PLACE IMPORTAN
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Pour obtenir ces données, le raisonnement suivant est appliqué :
 
@@ -1935,7 +1895,6 @@ Les opérateurs rattachés au programme 150 - Formations supérieures, pour lesq
 [^82]: 82 Cour des comptes, « Le Centre national de la recherche scientifique », cf. Recommandation n°2 : « Évaluer de façon précise la trésorerie libre d’emploi du CNRS et décider de son usage, en accord avec les tutelles »
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Concernant les opérateurs rattachés au programme 231 - Vie étudiante, c’est-à-dire le réseau des œuvres universitaires et scolaires, la trésorerie fléchée se maintient à un niveau relativement stable (entre 67 % et 71 %). Cela s’explique par la forte hausse de la SCSP versée par l’État pour compenser les pertes de recettes connues par le réseau (cf. Chapitre II., Partie IV.).
 
@@ -1964,7 +1923,6 @@ Sur la base des données disponibles, et sous réserve de leur fiabilité, les o
 - Un besoin en fond de roulement négatif, qui atteint un niveau de plus en plus important (- 1,5 Md€ en 2019, presque le double en 2024) sous l’effet des avances importantes reçues ces dernières années et non encore suivies de décaissements : financements du plan de relance, de France 2030, du plan de résilience mais aussi hausse des SCSP (+ 2,62 Md€ sur la période). L’évolution de l’ANR suit une tendance contraire. Cette évolution révèle probablement la montée en puissance des décaissements liés à la mise en œuvre des PIA et de France 2030. Après avoir atteint un point haut à 16,4 Md€ en 2019 (et un BFR de - 17 Md€), l’augmentation du rythme de décaissement des crédits associés à l’engagement des crédits aboutit à trésorerie de 9,2 Md€ en 2024 pour un BFR de - 8,7 Md€.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ###### Graphique n° 22 : évolution du fond de roulement, du besoin en fond de roulement (BFR) et de la trésorerie sur 2019-2024 en Md€ (ANR à gauche ; 162 opérateurs à droite
 
@@ -2018,7 +1976,6 @@ DE TRES NOMBREUX OPERATEURS ET DES DEPENSES FISCALES OCCUPANT UNE PLACE IMPORTAN
 La dégradation progressive du résultat peut quant à elle révéler l’impact de la hausse des dépenses de fluides dans le contexte de crise énergétique (en particulier en 2021-2024, cf. graphique n°23), ainsi que la croissance des dépenses de personnel (+ 24 % sur 2019-2024).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ###### Graphique n° 23 : évolution des dépenses de personnel et d’énergie (électricité, gaz, chauffage sur réseau) de 163 opérateurs sur 2019-2024 (M€)
 
@@ -2047,7 +2004,6 @@ Selon les scénarios retenus, les différents catégories d’opérateurs ne ser
 - dans un scénario à 120 jours, des dépenses nouvelles seraient nécessaires sur le programme 150 - Formations supérieures (+ 1,2 Md€) pour faire converger les établissements inférieurs à ce seuil. Les opérateurs de recherche resteraient sujets à des mesures d’économie (- 605 M€), sauf l’INRAE (+ 101 M€).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 <!-- tableau id=p100-t165 pages=100 -->
 - **Titre** : évolutions potentielles de SCSP nécessaires pour aboutir à différents seuils de trésorerie en jours de fonctionnement dans les opérateurs de la MIRES (M€), hors ANR
@@ -2115,7 +2071,6 @@ Des éléments particuliers à certains opérateurs sont à relever. En début d
 La situation financière de l’IFPEN reste préoccupante depuis que la crise sanitaire débutée en 2020 a heurté la structure de ses ressources, en réduisant notamment les recettes issues de redevances et de prestations et recherches collaboratives. L’exécution 2024 révèle d’ailleurs des ressources propres en-deçà des attentes (-2,4 M€), conjuguées à une SCSP réduite du fait des annulations par rapport au budget initial (-2,3 M€), compensée par une maîtrise des charges (+3 M€ entre l’exécution et le BI). Pourtant, la trésorerie en fin d’exercice se réduit à 13,2 M€ (contre 30,8 M€ fin 2023), sous l’effet d’un résultat déficitaire de -15,1 M€. Des cessions de titres et une forte dynamique de ressources propres sont envisagées en 2025 pour stabiliser le niveau de trésorerie et améliorer le résultat, négatif, de l’établissement.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 L’IRSN a fusionné avec l’Autorité de sûreté nucléaire (ASN) au 1er janvier 2025, l’ensemble constituant la nouvelle Autorité de sûreté nucléaire et de radioprotection (ASNR), dont les crédits seront portés à compter de 2025 sur le programme 235 – Sûreté nucléaire et radioprotection de la mission Écologie, développement et mobilités durables. Cette fusion est intervenue dans un contexte budgétaire contraint pour l’IRSN, tenu entre autres par la loi à l’obligation d’assurer une convergence salariale à hauteur de 15 M€ en 2024, dont 12 M€ ont toutefois été compensés par une ouverture de crédits en fin de gestion. L’IRSN perçoit aussi une taxe affectée (contribution versée par les exploitants d’installations nucléaires de base) qui a connu un rendement légèrement inférieur au plafond législatif fixé à 61,1 M€ par la LFI 2024 soit 60,5 M€. Cette taxe affectée représente 20 % des ressources de l’établissement. La situation financière de l’établissement en 2024 n’appelle pas de commentaire particulier. Le faible niveau de trésorerie en fin d’exercice (10,4 M€) s’explique par l’ajustement des financements de l’IRSN au plus près des besoins jusqu’à la disparition de l’établissement au 31 décembre 2024.
 
@@ -2148,7 +2103,6 @@ Le GMT a exécuté 304,2 M€ de CP, dont 293,2 M€ de SCSP et 7,1 M€ de tran
 Au-delà des efforts consentis en faveur du développement des formations d’ingénieurs, de nombreuses subventions ont été accordées aux opérateurs du programme pour les aider à faire face à différents postes de dépenses dynamiques (frais d’énergie, inflation, revalorisation salariales) pour un montant total de 11,2 M€ en CP en 2024. Pour autant, ces crédits n’ont pas été répartis de manière homogène entre les opérateurs mais ont été fléchés au cas par cas en privilégiant les structures ayant les besoins les plus importants – ce qui correspond à une stratégie de ciblage judicieuse.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 Le GMT, dont certaines difficultés avaient été signalées par la Cour en 2023 (en particulier pour l’Institut Mines Télécom et l’École nationale supérieure des Mines), a bénéficié de 7,8 M€ de subventions dont 4,95 M€ au titre de la compensation des effets de l’inflation. En revanche, aucune mesure n’a été programmée pour compenser les effets des diverses revalorisations fonction publique (revalorisation du point en particulier) ni celle des coûts de l’énergie.
 
@@ -2195,7 +2149,6 @@ En outre, si le CNES a supporté une partie des annulations mises en œuvre sur 
 Cet effort sur les programmes 191 et 193 traduit la volonté de l’État d’accompagner une trajectoire de renforcement des moyens du CNES dans un souci de rééquilibrage entre les capacités nationales et les capacités européennes. Les moyens consentis doivent permettre au CNES d’investir dans ses ressources humaines pour assurer le renouvellent des compétences (37 % de l’effectif a plus de 55 ans) et relever les défis du « New Space » : une centaine de personnels sur 2 500 est mobilisée sur les ambitions spatiales du programme « France 2030 ».
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 L’opérateur est un EPIC qui emploie uniquement des salariés de droit privé, il n’est donc pas concerné par les mesures générales de revalorisation du point de la fonction publique. Il est néanmoins soumis au cadrage de la rémunération nette moyenne des personnes en place (RMPP) assuré par la commission interministérielle d’audit salarial du secteur public (CIASSP). À cet égard, on peut relever le dynamisme des dépenses de personnel du CNES qui passent de 267,2 M€ en 2023 à 272,8 M€ en 2024.
 
@@ -2260,7 +2213,6 @@ Les données de prévision et d’exécution de la CVEC par années civiles et u
 [^86]: 86 Le plafond fixé par la LFI 2019 était de 95 M€. Il a ensuite été relevé à 140 M€ en LFR 2019 pour tenir compte d’encaissements supérieurs à la prévision et éviter un écrêtement
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 #### B - La contribution acquittée par les exploitants d’installations nucléaires de base est affectée à l’IRSN pour la dernière fois en 2024
 
@@ -2311,7 +2263,6 @@ La Cour formule les recommandations suivantes :
 ## Annexes
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 <!-- tableau id=p112-t161 pages=112 -->
 - **Titre** : Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
@@ -2341,7 +2292,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : méthodologie retenue pour l’analyse des principaux indicateurs comptables relatifs à la situation financière des opérateurs
 
@@ -2378,7 +2328,6 @@ ANNEXES
 Les délais impartis n’ont pas permis une analyse plus fine ni un contrôle individuel des données. Ces indicateurs doivent donc être analysés avec prudence, des corrections pouvant par ailleurs être encore demandées par les commissaires aux comptes pour les établissements concernés au moment de la rédaction du rapport et certains opérateurs étant manquants.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 <!-- tableau id=p116-t161 pages=116 -->
 - **Titre** : Annexe n° 3 :  liste des opérateurs retenus pour l’analyse des indicateurs financiers
@@ -2517,7 +2466,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 <!-- p. 119 -->
 
@@ -2572,4 +2520,3 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->

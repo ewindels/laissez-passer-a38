@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -128,7 +127,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -155,7 +153,6 @@ En 2020, la mise en œuvre du plan stratégique « DILA 2021 » s’est poursu
 Le site Légifrance modernisé a été ouvert en septembre 2020. Depuis lors, les améliorations se poursuivent avec la mise en œuvre d’évolutions continues intégrant les retours des usagers. Des évolutions importantes des applications de la chaîne de production normative (Solon, Stila, BDJ) ont été engagées, intégrant des montées de version technique et des améliorations ergonomiques ou fonctionnelles.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Publications officielles et information administrative Mission 9 -->
 
 Des évolutions sont également intégrées en continu sur le site service-public.fr qui demeure, 20 ans après sa création, l’un des sites les plus consultés de la sphère publique (plus de 429 millions de visites en 2020, en hausse de 36 % par rapport à 2019). Les objectifs sont de rendre l’information administrative toujours plus accessible et lisible, et d’élargir les publics qu’il s’agisse de toucher des personnes plus éloignées de l’administration ou ayant des difficultés avec le langage administratif, de répondre aux besoins spécifiques des aidants, ou encore de proposer de nouveaux modes de diffusion de l’information notamment via des vidéos et le lancement d’une chaîne Service-public.fr sur YouTube. De nouvelles démarches en ligne ont également été proposées en 2020 afin de simplifier les relations des usagers avec l’administration : demande d’autorisation d’urbanisme, demande d’autorisation environnementale, demande d’agrément crédit impôt recherche…
 
@@ -191,7 +188,6 @@ Commentaires techniques
 Source des données : le nombre annuel des visites provient de l’application « At Internet ». Le taux de satisfaction des usagers est issu d’une enquête statistique réalisée par nos soins en ligne sur le site.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 Mode de calcul : le nombre de visites est mesuré mensuellement et extrait de l’application de «marquage» «  At Internet ». Le taux de satisfaction est mesuré à partir d’un questionnaire détaillé à la fois quantitatif et qualitatif lors de l’enquête auprès des usagers.
 
@@ -229,7 +225,6 @@ L’augmentation de l’audience est également en lien avec la mise en producti
 En parallèle, de nouveaux outils sont développés continuellement pour aider au maximum l’usager dans ses relations avec l’administration, en référençant par exemple plus exhaustivement les démarches en ligne existantes au sein de l’administration, en facilitant sa mise en relation avec un opérateur spécialisé du service 3939 Allo service public, et en proposant des formulaires Cerfa guidés facilitant leur remplissage.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Publications officielles et information administrative Mission 11 -->
 
 Des notifications automatiques ont été développées en lien avec le compte personnel de service-public.fr. Elles permettent de prévenir l’usager en cas de modifications de contenus sur une fiche ou de publication d’une actualité sur une thématique à laquelle un usager s’est abonné.
 
@@ -250,7 +245,6 @@ En complément du baromètre de satisfaction annuel, un système de notation sur
 Le nombre de visites directes sur le site legifrance.gouv.fr s’élève à 145,3 millions (145,8 millions avec les consultations du site circulaires.gouv.fr, site intégré au site legifrance.gouv.fr depuis la mise en ligne de la version modernisée en septembre 2020), soit une augmentation de 17,6 % par rapport à 2019 (123,5 millions de visites directes). Les prévisions et la cible sont dépassées. Si les années précédentes, l’audience du site était en légère croissance régulière, l’année 2020 marque une forte progression à la suite des pics de consultations constatés notamment au premier semestre avec la recherche sur Légifrance des textes liés à la Covid-19.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 Après le lancement officiel de la version bêta du site modernisé le 7 octobre 2019 par le Secrétaire d’État chargé du numérique, l’année 2020 a été marquée par l’ouverture définitive de la version modernisée du site le 12 septembre 2020. Ce nouveau site est consultable en mobilité.
 
@@ -281,7 +275,6 @@ Pour rester la clef de voûte de la diffusion du droit, Légifrance continuera d
 Le nombre d’abonnés au sommaire électronique du Journal officiel est de 108 507, en hausse de 20,7 % par rapport à 2019 (89 857) ; la prévision actualisée de 90 000 abonnés est donc dépassée. La communication faite dans la presse et les réseaux sociaux sur la version modernisée du site Légifrance ainsi que le contexte de la crise sanitaire ont eu un impact positif sur le résultat 2020 de cet indicateur.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 Publications officielles et information administrative PRÉSENTATION BUDGÉTAIRE Mission 13 -->
 
 ## PRÉSENTATION BUDGÉTAIRE
 
@@ -295,7 +288,6 @@ Le nombre d’abonnés au sommaire électronique du Journal officiel est de 108�
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission CONSTATATION DES RECETTES PLR 2020 -->
 
 ## CONSTATATION DES RECETTES
 
@@ -346,7 +338,6 @@ Le nombre d’abonnés au sommaire électronique du Journal officiel est de 108�
 Au 31 décembre 2020, le montant des recettes budgétaires s’élève à 173,2 M€, en net recul par rapport à 2019. Cette évolution est imputable, pour l’essentiel, aux effets de la crise sanitaire de la Covid-19. Elle est également liée à la gratuité des annonces publiées au JOAFE (Journal officiel associations et fondations d’entreprise) mise en place au 1 er janvier 2020.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 Publications officielles et information administrative CONSTATATION DES RECETTES Mission 15 -->
 
 Le ralentissement économique subi lors du premier confinement a généré une forte érosion des encaissements qui ont conduit la DILA à ramener à 159 M€, dans le projet de loi de finances pour 2021, la prévision de 177,3  M€ inscrite en loi de finances initiales pour 2020. Toutefois, une reprise des encaissements, avec un rattrapage en juillet et une absence de dégradation au deuxième semestre, a permis d’atteindre un niveau de recettes proche de la prévision de la LFI 2020.
 
@@ -373,7 +364,6 @@ Les recettes des travaux et prestations de service, qui incluent les travaux de 
 Les recettes diverses sont en hausse en raison principalement du recouvrement des reversements de l’opérateur SFR dans le cadre du dispositif de renseignement par téléphone (« Allo service public 3939 »). Ces encaissements portent sur les années 2018 et 2019 pour plus de 0,5 M€.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -406,7 +396,6 @@ Les recettes diverses sont en hausse en raison principalement du recouvrement de
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Publications officielles et information administrative Mission 17 -->
 
 ### RÉCAPITULATION DES EMPLOIS
 
@@ -429,7 +418,6 @@ Les recettes diverses sont en hausse en raison principalement du recouvrement de
 ## ÉDITION ET DIFFUSION
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Édition et diffusion Programme n° 623 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -458,7 +446,6 @@ La DILA a ainsi pu poursuivre les chantiers prioritaires du plan stratégique «
 Le site, qui affiche 7 millions de comptes personnels ouverts, propose ainsi plus de 3 200 fiches pédagogiques, des milliers de liens avec les ressources officielles, des démarches en ligne, des textes de références, des lettres types, des formulaires guidés, plus d’une centaine de simulateurs de situation et un annuaire recensant les coordonnées des services administratifs.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Édition et diffusion Programme n° 623 21 -->
 
 Les usagers ont également la possibilité de poser leurs questions par méls (plus de 150 000 messages ont ainsi été traités en 2020) ou par téléphone via le numéro 3939 « Allo Service public » dans le cadre d’un parcours usager totalement intégré.
 
@@ -481,7 +468,6 @@ L’imprimerie s’adapte à l’évolution des besoins des clients, avec un dé
 ### INDICATEUR 1.3 Développer l'édition numérique
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -538,7 +524,6 @@ Commentaires : les rectificatifs imputables à la DILA sont à mettre en relatio
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 23 -->
 
 Commentaires techniques
 
@@ -579,7 +564,6 @@ La DILA est également impactée par le plan de transformation numérique de la 
 Par ailleurs, depuis fin 2015, le site « BOAMP.fr » offre plusieurs fonctionnalités aux annonceurs de marchés publics et aux entreprises candidates. La DILA facilite sur le site l'identification des entreprises de toutes tailles et propose notamment l’ouverture gratuite d’un compte afin de recevoir automatiquement des alertes paramétrables sur les appels d’offres déposés par les administrations et les collectivités publiques. Ce système permet aux entreprises de pouvoir candidater plus facilement.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Le nombre de comptes ouverts sur le site BOAMP (218 298 nouveaux comptes) progresse de 7,8 % par rapport au résultat 2019. La prévision actualisée de 218 000 comptes est dépassée et la cible de 220 000 comptes est atteinte à 99,2 %.
 
@@ -606,7 +590,6 @@ Un nouveau contenu numérique de type podcast nommé « l’actualité de la vi
 L’audience de l’année 2020, première année complète d’exploitation du site rénové, montre que le site a trouvé son public.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Édition et diffusion Programme n° 623 25 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -645,7 +628,6 @@ L’audience de l’année 2020, première année complète d’exploitation du 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -676,7 +658,6 @@ L’audience de l’année 2020, première année complète d’exploitation du 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -713,7 +694,6 @@ L’audience de l’année 2020, première année complète d’exploitation du 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le programme 623 porte l'essentiel des dépenses de fonctionnement courant et la totalité des dépenses d'investissement du budget annexe.
 
@@ -738,7 +718,6 @@ Les restes à payer liés aux dépenses d’investissement sont en hausse par ra
 Les RAP devraient être couverts par des CP 2021 à hauteur de 16,5 M€.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -775,7 +754,6 @@ Cette activité budgétaire concerne l’ensemble des dépenses de collecte, de 
 Les concentrateurs d’annonces légales, qui ont en charge le traitement des annonces, sont liés à la DILA par un contrat d’utilisation du format XML pour l’envoi d’annonces de marchés publics et sont rétribués proportionnellement au chiffre d’affaires généré.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Programmés au PAP 2020 à hauteur de 3 200 000 € en AE et en CP, les crédits relatifs au traitement des annonces publiées au BOAMP ont été consommés à hauteur de 992 280 € en AE et 1 757 503 € en CP. L’écart entre la prévision indiquée au PAP 2020 et l’exécution 2020 s’explique en CP par la diminution du chiffre d’affaires réalisé sur la publication des annonces qui réduit les reversements aux concentrateurs.
 
@@ -798,7 +776,6 @@ En 2020, une consommation de 284 549 € en AE et 149 331 € en CP sur l’
 En 2020, l’exécution sur cette activité budgétaire relative aux dépenses liées aux publications de la DILA s’élève à 110 € en AE et en CP. Ce montant a fait l’objet d’une erreur d’imputation sur cette action, exécuté communément sur l’action 2 du programme 623.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 31 -->
 
 ### ACTION
 
@@ -837,7 +814,6 @@ Ces dépenses 2020 en AE et en CP se répartissent en deux briques budgétaires�
 - les coûts hors production, qui portent sur les dépenses de dites de « soutien » de la DILA, pour un total de 13 999 646€ en AE et 13 297 057 € en CP pour une estimation au PAP de 18 395 000€ en AE et 14 845 000 € en CP.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### 1) Les coûts de production
 
@@ -882,7 +858,6 @@ L’exécution 2020 de ces crédits est portée par les deux activités budgéta
 - la gestion des courriels et de l’annuaire de l’administration , dont la prévision en LFI est de 700 000 € en AE et en CP, assure le financement du service de renseignement des usagers du service public par messagerie sur le site internet service-public.fr et le traitement des courriels y afférents. La consommation 2020 s’élève à 499 832 € en AE et 469 464 € en CP.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 33 -->
 
 #### 1.4) Activités d’édition, de diffusion et de promotion
 
@@ -921,7 +896,6 @@ Les coûts hors production portent sur les activités ou le regroupement d’act
 - les solutions de partages de fichiers pour 12 984 € en AE et en CP ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - des dépenses de solutions d’impression pour 14 322 € en AE et 52 314 € en CP ;
 
@@ -972,7 +946,6 @@ Les dépenses portent sur la mise en œuvre des activités relatives au pilotage
 - l’entretien lourd qui recouvre, entre autres, des travaux lourds de gros entretien et de renouvellement des équipements ainsi que des impératifs de mise en État des locaux et de mise en conformité a donné lieu à 26 164 € en AE et 32 890 € en CP de dépenses ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 35 -->
 
 - les énergies et fluides , plus précisément les dépenses d’eau, d’air comprimé, d’électricité, de chauffage urbain et de gaz, ont généré une consommation de crédits de 572 430 € en AE et 764 490 € en CP, pour un montant estimé au PAP de 800 000 € en AE et 1 200 000 € en CP.
 
@@ -1017,7 +990,6 @@ Dans le domaine de l’information administrative, la DILA a augmenté ses capac
 - les évolutions du site vie-publique.fr pour 236 215 € en AE et 344 406 € en CP.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 1.3) Évolution des outils de gestion
 
@@ -1058,7 +1030,6 @@ Les investissements réalisés portent notamment sur le renouvellement du dispos
 La crise sanitaire de la Covid-19 a toutefois retardé la mise en œuvre des projets d’investissement de l’imprimerie en raison de la fermeture du site de Desaix lors du premier confinement avec notamment le décalage de projets initialement prévus au PAP 2020 dont notamment l’acquisition d’une nouvelle encarteuse.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 37 -->
 
 <!-- tableau id=p037-t147 pages=37 -->
 - **Titre** : Le tableau ci-dessous retrace l’ensemble des investissements réalisés par la DILA en 2020 :
@@ -1116,7 +1087,6 @@ La crise sanitaire de la Covid-19 a toutefois retardé la mise en œuvre des pro
 ## PILOTAGE ET RESSOURCES HUMAINES
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pilotage et ressources humaines Programme n° 624 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1141,7 +1111,6 @@ La DILA poursuit ses actions en faveur de l’apprentissage conformément aux en
 La DILA a poursuivi en 2020 ses efforts de maîtrise des dépenses de fonctionnement, notamment grâce à la rationalisation des moyens et des espaces, prévue au plan stratégique DILA 2021. Sur le programme 624, les dépenses de fonctionnement courant atteignent ainsi 4,6 M€ et sont en baisse de 0,3 M€ par rapport à 2019. Cette évolution est également liée, dans une moindre mesure, aux effets de la crise sanitaire. Les dépenses supplémentaires réalisées pour assurer notamment la protection des agents (achats de gels, masques, équipements…) ont été compensées par les économies très légèrement supérieures dues à la moindre fréquentation des sites de Ségur et Desaix.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 BILAN STRATÉGIQUE Pilotage et ressources humaines Programme n° 624 41 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1158,7 +1127,6 @@ La DILA a poursuivi en 2020 ses efforts de maîtrise des dépenses de fonctionne
 ### INDICATEUR 2.1 Efficience de la gestion immobilière
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1213,7 +1181,6 @@ Commentaires : Le ratio interministériel d’efficience de la gestion des resso
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 43 -->
 
 Commentaires techniques
 
@@ -1242,7 +1209,6 @@ Le nombre de postes informatiques est de 925 en 2020, soit 46 de moins qu’en 2
 Les activités liées à la production continue du Journal officiel nécessitent de plus le maintien en conditions opérationnelles d’équipements supplémentaires installés sur les sites de secours ; des astreintes techniques et fonctionnelles à distance peuvent impliquer l’utilisation de matériel supplémentaire pour garantir la continuité des services. Enfin, plus d’une dizaine de postes est également positionnée en salle de formation pour assurer les formations informatiques internes des agents.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### 1.2 Ratio d'efficience de la gestion des ressources humaines
 
@@ -1267,7 +1233,6 @@ Outre sa participation au « duoday » et des actions de sensibilisation des p
 - des actions de conseil en faveur de l’intégration de collaborateurs en situation de handicap pour les managers dans le cadre de la formation professionnelle.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 45 -->
 
 ### OBJECTIF
 
@@ -1304,7 +1269,6 @@ Le ratio provisoire SUN par poste de travail est de 13,6 m² par agent, stable p
 Dans le but de poursuivre la rationalisation immobilière, de réaliser des économies substantielles de loyer et de faciliter les échanges entre les agents, la DILA avait prévu en 2020 de regrouper un maximum d’agents en poste sur le site de « Ségur » vers le site « Desaix », site historique de la DILA. En effet, la DILA envisageait de restituer 150 m² aux services du Premier ministre. Cette opération, qui demande des travaux d’aménagement des surfaces de bureaux sur le site « Desaix », n’a été réalisée que partiellement à hauteur de 40 m², et décalée en 2021 en raison de la crise sanitaire.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1349,7 +1313,6 @@ Dans le but de poursuivre la rationalisation immobilière, de réaliser des éco
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Pilotage et ressources humaines Programme n° 624 47 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1371,7 +1334,6 @@ Dans le but de poursuivre la rationalisation immobilière, de réaliser des éco
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1407,7 +1369,6 @@ Dans le but de poursuivre la rationalisation immobilière, de réaliser des éco
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 49 -->
 
 <!-- tableau id=p049-t150 pages=49 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1455,7 +1416,6 @@ Le taux d’utilisation du plafond d’emplois ouvert en 2020 (605 ETPT) est de 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -1497,7 +1457,6 @@ Le taux de la contribution employeur au CAS pensions pour 2020 est resté inchan
 S’agissant des prestations sociales et allocations diverses, elles se chiffrent – hors caisses de pensions – à 4,2 M€ pour une prévision au PAP de 5,4 M€. Elles comportent notamment les versements effectués au titre des plans CAAPAT et CAVA, les allocations chômage ou encore les dépenses d’action sociale en titre 2.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 51 -->
 
 <!-- tableau id=p051-t141 pages=51 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1551,7 +1510,6 @@ Les autres variations concernent notamment la hausse du déficit des caisses de 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p052-t136 pages=52 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -1596,7 +1554,6 @@ Enfin, la DILA contribue au financement des associations suivantes :
 Certaines dépenses de santé (visites médicales, soins…) sont prises en charge à hauteur de 3 023 € en AE et 1 915 € en CP pour un montant estimé au PLF à 3 500 € en AE et CP.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 53 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1633,7 +1590,6 @@ Certaines dépenses de santé (visites médicales, soins…) sont prises en char
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Le programme 624 regroupe les activités dites « support », les dépenses de personnel ainsi que le coût des prestations assurées par la SACI-JO.
 
@@ -1642,7 +1598,6 @@ Ce programme présente peu d'engagements pluriannuels générant des restes à p
 Un reste à payer portant sur un EJ de la SACI-JO d’un montant de 61  066,36€, clôturé en 2018, apparaît toujours dans le montant des restes à payer issu des restitutions du progiciel CHORUS. Le besoin de couverture en CP, en 2021, des engagements antérieurs doit donc être ramené à 2 049 840€.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 55 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1681,7 +1636,6 @@ Elles portent sur :
 - les frais de gestion du parc immobilier pour 384 862 € en AE et 398 479 € en CP, qui portent principalement sur les dépenses de sécurité (gardiennage, vidéosurveillance) pour 279 894 € en AE et 334 964 € en CP pour une prévision de 300 000 € en AE et 250 000 € en CP au PLF 2020. Les dépenses de nettoyage, estimées sur cette activité à hauteur de 250 000 € en AE et CP en LFI, ont été exécutées à hauteur de 68 691 € en AE et 40 523 € en CP, l’essentiel des dépenses ayant été imputé sur le programme 623 (activité entretien courant) pour 193 613 € en AE et 360 778 € en CP. Les frais occasionnés par la gestion de la crise sanitaire s’élèvent à 58 938 € en AE et 58 123 € et concernent pour l’essentiel les coûts supplémentaires de nettoyage et de désinfection des locaux ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 - les frais postaux qui se chiffrent à 405 205 € en AE et 200 237 € en CP pour une prévision de 800 000 € en AE et CP. L’écart s’explique notamment par la dématérialisation d’une partie significative des factures du BODACC à l’occasion la fermeture complète, pendant 2 mois, du service courrier de la DILA et l’arrêt de la facturation des annonces publiées au JOAFE en raison de la gratuité accordée aux associations ;
 
@@ -1736,7 +1690,6 @@ Elles sont constituées :
 3) Les dépenses des activités juridiques et expertises représentent 4 % du total des dépenses de l’action 1 du programme 624 de la DILA avec 199 625 € en AE et 174 648 € en CP, pour une estimation de 130 000 € en AE et CP au PLF 2020.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 57 -->
 
 Elles sont constituées :
 
@@ -1786,7 +1739,6 @@ Elles sont constituées :
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -1833,7 +1785,6 @@ Elles sont constituées :
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 59 -->
 
 La consommation des crédits s’établit à 24 616 144 € en AE et 29 634 884 € en CP. En neutralisant les retraits d’AE sur exercices antérieurs, la DILA a consommé 29 634 884 € en AE et en CP en 2020 au titre des dépenses de l’action 4 « Convention État – Société anonyme de composition et d’impression des journaux officiels » du programme 624 pour une programmation initiale de 37 610 000 € en AE et en CP.
 

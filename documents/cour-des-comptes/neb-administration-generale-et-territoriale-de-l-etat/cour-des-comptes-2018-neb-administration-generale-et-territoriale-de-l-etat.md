@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ### Administration générale et territoriale de l’État
 
@@ -45,7 +44,6 @@ errata: []
 Source : Cour des comptes – données chorus
 
 <!-- p. 3 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 3 -->
 
 ### Synthèse
 
@@ -58,7 +56,6 @@ Contrairement aux années précédentes, l’exécution des crédits s’est dé
 La mission a contribué, grâce à une gestion prudentielle de sa réserve aux autres missions du ministère, confirmant ainsi sa fonction « d’assureur » ministériel. Toutefois, ce rôle, qui peut souligner la qualité de la programmation et de la gestion des crédits de la mission, ne doit pas occulter les besoins des programmes qui la composent. Ces besoins sont nombreux et amenés à se multiplier dans les années à venir comme en témoignent certains projets d’envergure dans le domaine de l’immobilier (SPSI du ministère de l’intérieur) ou de l’informatique (Réseau radio du futur). L’effet de la crise migratoire sur les services étrangers des préfectures et plus largement du ministère a des conséquences directes dans les moyens attribués à cette activité. La dynamique des programmes d’autres missions du ministère de l’intérieur a par ailleurs des conséquences sur les programmes de la mission AGTE qui ne sont pas toujours retracés dans les moyens budgétaires. Enfin, l’évolution des dépenses de personnel, et plus particulièrement du programme 307 – AT, doit être envisagée du point de vue de la soutenabilité étant donné l’effacement des efforts du schémas d’emplois par les mesures salariales ou le repyramidage issu du « Plan préfecture nouvelle génération ».
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 L’année 2018 est la première année pleine de mise en œuvre de la dématérialisation des titres avec la consolidation d’une nouvelle branche du réseau territorial composé de 54 centres d’expertise et de ressources titres (CERT)1. Les difficultés de la fin d’année 2017, liées à la délivrance des cartes grises, ont conduit à une gestion de crise tout au long du premier semestre 2018 et si celles-ci semblent contenues, elles ne sont pas résolues et ont mis en lumière la fragilité des systèmes d’information relatifs à la délivrance des titres.
 
@@ -71,7 +68,6 @@ Enfin, la démarche de performance de la mission se structure mais peine à deve
 [^1]: 1 Six CERT pour les certificats d’immatriculation des véhicules (CIV), trois CERT mixtes en outre-mer, 24 CERT permis de conduire, 21 CERT CNI et passeports auxquels il conviendrait d’ajouter les trois CERT CIV temporaires.
 
 <!-- p. 5 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 5 -->
 
 # Suivi des recommandations formulées au titre de la gestion 20172
 
@@ -88,7 +84,6 @@ La mise en réserve a été, en 2018, appliquée de manière différenciée en f
 [^2]: 2 Annexe n°2 – Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # recommandations formulées au titre de la gestion 2018
 
@@ -99,7 +94,6 @@ Recommandation n°2  : consolider les besoins de financement des différents pro
 ##### Recommandation n°3 : utiliser les résultats des indicateurs de performance en cours de gestion afin d’en faire de réels instruments de pilotage.
 
 <!-- p. 7 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 7 -->
 
 ### Sommaire
 
@@ -118,7 +112,6 @@ Introduction ...................................................................
 ###### 3.1 Les opérateurs et les taxes affectées ..................................... 45 3.2 L’analyse de la performance ................................................ 50
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ### Introduction
 
@@ -135,12 +128,10 @@ Les priorités de la stratégie ministérielle attachées à chaque programme on
 - pour le programme 307 – AT : finaliser la réforme des titres, poursuivre le plan d’accompagnement des ressources humaines des personnels de préfectures dans le cadre du plan « préfecture nouvelle génération » (PPNG) et améliorer l’accueil des usagers étrangers.
 
 <!-- p. 9 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 9 -->
 
 L’exécution 2018, compte tenu du niveau de mise en réserve bien inférieur à l’année précédente et du rebasage opéré en loi de finances initiales (LFI) des crédits de contentieux, s’est bien déroulée. Toutefois, quelques points d’attention méritent d’être soulevés quant à la soutenabilité des dépenses dans un contexte d’accélération des nouveaux projets pris en charge par le responsable de programme et ses opérateurs.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -157,7 +148,6 @@ Enfin, le transfert de missions liées à la délivrance des titres à l’ANTS 
 [^3]: 3 670.8 M€ de CP en LFI 2018. 4 96 ETPT et 8 547 398 euros de T2 provenant du programme 307 – AT. 5 119 emplois sur les 133 emplois entrants au programme.
 
 <!-- p. 11 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 11 -->
 
 ##### 1.1.2 Les sous-jacents de la programmation initiale des crédits
 
@@ -180,7 +170,6 @@ Les ressources ou moindres dépenses attendues sont de trois natures :
 - les rétablissements de crédits.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le montant conséquent des reports de crédits sur 2018 (103 M€ en CP) s’explique pour 72 M€ par les reports du programme 232 – VPCA et correspondent aux dépenses non payées en fin d’année, relatives aux élections présidentielles, législatives et sénatoriales de l’année précédente. Les reports demandés au titre du programme 216 – CPPI ont permis d’exécuter des crédits non consommés de contentieux en fin d’année 2017. Les reports du programme 307 – AT concernaient surtout des crédits issus de fonds de concours.
 
@@ -191,7 +180,6 @@ Le rétablissement de crédits est une procédure comptable d’atténuation d�
 Une requête chorus permet de déterminer le niveau de ce stock pour chaque programme. Toutefois, selon les responsables de programme cette requête n’est pas fiable. En tout état de cause, le stock de ces rétablissements de crédits n’apparaît pas suffisamment mobilisé par le responsable de la mission alors que ses marges diminuent. À titre d’exemple, la requête effectuée sur le programme 307 – AT indique un « montant restant à recouvrer » de 22,2 M€ qui doit être pris avec précaution compte tenu de la fragilité des données. Les résultats de cette requête n’ont pas été transmis par les autres programmes de la mission.
 
 <!-- p. 13 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 13 -->
 
 ##### 1.1.3 Les visas et avis du RFFIM6 et du CBCM
 
@@ -208,7 +196,6 @@ Contrairement aux années précédentes, l’exécution des crédits s’est dé
 [^6]: 6 Responsable de la fonction financière ministérielle – article 69 du décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (GBCP).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t206 pages=14 -->
 - **Titre** : Tableau n° 1 : Des crédits initiaux aux crédits consommés
@@ -236,14 +223,12 @@ Contrairement aux années précédentes, l’exécution des crédits s’est dé
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 15 -->
 
 ###### De la LFI à l’exécution (CP, en Md€)
 
 Source : Cour des comptes – données Chorus
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### 1.2.2 Une mise en réserve plus faible que les années précédentes utilisée pour la solidarité ministérielle en loi de finances rectificative
 
@@ -269,7 +254,6 @@ Pour autant, la recommandation de la Cour n’a pas été totalement mise en œu
 [^7]: 7 Répartir la mise en réserve au sein des programmes de la mission sur les dépenses ne présentant pas de caractère inéluctable.
 
 <!-- p. 17 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 17 -->
 
 Aucune mesure de dégel n’a été demandée par le responsable des programmes 232 – VCPA et 307 - AT, le seul dégel intervenu sur ces programmes ayant servi à abonder le programme 303 – Immigration et asile, au titre de la solidarité ministérielle, à hauteur de 16,3 M€8. La réserve en fin de gestion, d’un montant 32,5 M€ de crédits de paiement, concerne pour 31,18 M€ le programme 307 – AT (26,7 M€ de crédits CAS).
 
@@ -290,7 +274,6 @@ Dans ce cadre, il a été procédé en loi de finances initiale pour 2016 au tra
 [^8]: 8 Décret de virement n°2018-929 du 29 octobre 2018. 9 Tamponné n°16 du 7 décembre 2018
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Toutefois, un protocole d’accord est intervenu le 20 juillet 2015 entre les secrétaires généraux des deux ministères fixant le principe d’un maintien en gestion de ces moyens sur le programme 217 – Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables10 pour 2016 et 2017. Afin d’assurer cette gestion, le MI a dû rétrocéder au MTES les emplois et la masse salariale correspondante. Le transfert en gestion a commencé en 2018 et prendra fin en 2019.
 
@@ -307,7 +290,6 @@ La Cour demande depuis plusieurs années, la mise en place d’une convention de
 [^10]: 10 Mission Écologie, développement et mobilité durables. 11 Mission Cohésion des territoires.
 
 <!-- p. 19 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 19 -->
 
 ###### 1.2.3.2 Des crédits transférés sans rapport avec les actions du programme d’origine
 
@@ -326,7 +308,6 @@ L’article 17 de la LOLF dispose notamment que les règles relatives aux fonds 
 Cette manière de procéder n’est dès lors pas conforme aux dispositions précitées. Il conviendrait donc de revoir les modalités de financement des dépenses de personnel et de fonctionnement de la DGCL nécessitées par son concours au fonctionnement du comité des finances locales.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 La Cour avait déjà, à l’occasion de l’analyse de l’exécution budgétaire 2010 puis dans une communication12 du Procureur général, soulevé cette irrégularité. Le ministère avait, dans sa réponse, indiqué que des réflexions étaient en cours afin de concilier le respect de la LOLF et le maintien d’un lien entre le Comité des finances locales et les agents contractuels concernés.
 
@@ -339,7 +320,6 @@ Les démarches initialement engagées par le ministère pour se mettre en confor
 [^12]: 12 CPG n° 61 169 du 30 mai 2011
 
 <!-- p. 21 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 21 -->
 
 #### 1.3 L’évolution de la dépense et de ses composantes
 
@@ -358,7 +338,6 @@ L’évolution de la dépense entre 2017 et 2018 s’explique :
 - par l’évolution à la hausse des crédits de T2 de la mission de 17 M€ entre 2017 et 2018 résultant de la baisse des crédits du 232 – VPCA pour les raisons évoquée ci-dessus et l’impact de mesures catégorielles et de mesures de périmètre (CCSP et transfert des agents du MTES pour le programme 216 - CPPI).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### LFI et exécution 2018 (en M€)
 
@@ -375,7 +354,6 @@ L’écart à la hausse entre les crédits initiaux votés en loi de finances et
 La comparaison entre l’exécution 2018 et la loi de programmation des finances publiques (LPFP 2018 – 2022) montre une surconsommation des crédits de 34,48 M€. Le programme 307 – AT respecte à 0,41 M€ près la norme tandis que le programme 232 - VPCA la dépasse de 49,8 M€ compte tenu des reports de l’année 2017. Le programme 216 – CPPI dépasse la norme en HT2 et sous-exécute en T2 pour un résultat global sous la norme (14,91 M€).
 
 <!-- p. 23 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 23 -->
 
 <!-- tableau id=p023-t195 pages=23 -->
 - **Titre** : Tableau n° 2 : Comparaison LPFP – exécution 2018 – Mission AGTE
@@ -399,7 +377,6 @@ La comparaison entre l’exécution 2018 et la loi de programmation des finances
 Source : Cour des comptes – données Chorus
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### 1.3.2 Emplois et dépenses de personnel
 
@@ -423,7 +400,6 @@ Source : Cour des comptes – données ministère de l’intérieur
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 25 -->
 
 Le plafond d’emplois de la mission s’élevait à 33 169 ETPT13 soit une baisse de 484 ETPT par rapport à l’exercice précédent. Cette baisse concerne le programme 216 – CPPI pour 41 ETPT et le programme 307 – AT pour 443 ETPT :
 
@@ -440,7 +416,6 @@ L’article 11 de la LPFP 2018 – 2022 introduit un nouveau mode de calcul des 
 [^13]: 13 Plafond à 33 366 ETPT en LFI corrigé de l’application de l’article 11 de la LPFP 2018 – 2022 de – 197 ETPT. 14 L’écart d’un ETPT correspond à un ajustement technique.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 En LFI, le schéma d’emplois de la mission AGTE prévoyait une diminution de 450 ETP. Ce schéma concernait plus particulièrement le programme 307 – AT avec un objectif de - 415 ETP dans le cadre, notamment, du déploiement du PPNG. Le programme 216 – CPPI avait un schéma d’emplois négatif de 35 ETP, respecté en exécution.
 
@@ -466,7 +441,6 @@ La masse salariale de la mission augmente de 17 M€ soit 1,2 %. Cette évolutio
 L’analyse de la masse salariale doit également s’apprécier au regard des démarches d’externalisation poursuivies par le programme 307 - AT. En 2018, les mesures d’externalisation de certaines fonctions support comme l’externalisation des fonctions logistiques immobilières et résidentielles des préfectures et des résidences (EFLIR) et la suppression des gardes statiques ont coûté 7,8 M€ correspondant à une économie de
 
 <!-- p. 27 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 27 -->
 
 32,2 ETPT et portant le total des économies d’emploi réalisées depuis 2009 à 435,2 ETPT pour les EFLIR et 204 ETPT pour les gardes statiques.
 
@@ -492,7 +466,6 @@ L’évolution des dépenses de fonctionnement entre 2017 et 2018, tant en prév
 [^15]: 15 L’économie liée à la dématérialisation de la propagande était estimée par le RPROG pour l’année électorale 2017 à 168,9 M€ en CP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Démarche d’incitation aux économies de fonctionnement
 
@@ -513,7 +486,6 @@ Source : ministère de l’intérieur
 Les économies constatées sur le programme 216 – CPPI proviennent essentiellement d’une moindre dépenses contentieuse suite à l’année 2017 où de nombreux contentieux exceptionnels avaient été liquidés. Le redressement de la situation en matière de crédits de contentieux est la conséquence de l’amélioration du pilotage de l’activité et du rebasage opéré en 2018. La responsabilisation des administrations à l’origine du contentieux est également vertueuse si elle est bien anticipée par ceux-ci. Le risque de voir apparaître des contentieux orphelins aurait les mêmes conséquences que les sous-budgétisations passées.
 
 <!-- p. 29 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 29 -->
 
 ##### 1.3.4 Les dépenses d’investissement
 
@@ -541,7 +513,6 @@ Les dépenses d’investissement du programme 216 – CPPI se répartissent entr
 La sous-exécution des crédits de 37,3 M€ se répartit entre le programme 307 – AT et le programme 216 – CPPI. La sous-exécution s’explique par la minoration des crédits au titre des annulations et par le redéploiement d’une partie des crédits en fonctionnement afin de prendre en charge des travaux urgents à mener au titre de la sécurisation et de la maintenance légère des bâtiments. Pour le programme 216 – CPPI, certaines opérations ont fait l’objet d’un glissement sur deux exercices.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ##### 1.3.5 Les dépenses d’intervention
 
@@ -562,7 +533,6 @@ Les dépenses d’intervention du programme 232 – VPCA concernent l’aide pub
 S’agissant de l’aide publique aux partis politiques, les modalités de versement ont été modifiées suite à l’année électorale 2017. En effet, pour le calcul de l’aide publique 2018, dont la première fraction est calculée pour la durée de la mandature, l’application de l’article 9 de la loi de 1988 ne permettait pas de finaliser les montants exacts à verser et donc de mettre en paiement les sommes dues. Ce retard ayant généré des difficultés de trésorerie de plusieurs formations politiques, il a été décidé, en l’absence de texte l’interdisant, de verser une avance d’environ 50 % sur le total dû aux partis ou groupements politiques.
 
 <!-- p. 31 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 31 -->
 
 #### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -581,7 +551,6 @@ Toutefois, les hypothèses de budgétisation retenues dans la LPFP 2018-2022 en 
 Les restes à payer s’établissaient en fin d’année 2018 à 758,08 M€ en baisse de 86 M€ par rapport à l’année 2017. Ils sont très majoritairement positionnés sur le programme 216 – CPPI (675,5 M€), notamment du fait des crédits immobiliers (93 % des reste à payer du programme). Ce montant devrait s’alourdir avec la mise en œuvre du schéma pluriannuel de stratégie immobilière pour l’administration centrale du ministère de l’intérieur (voir infra).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Évolution des restes à payer du programme 216 – CPPI (2010 – 2018)
 
@@ -596,7 +565,6 @@ Les programmes 307 – AT et 232 – VPCA portent respectivement 78,38 M€ et 4
 Pour le programme 307 – AT, ces restes à payer ont quasiment doublé depuis 2015. Cette augmentation est déclinée dans le tableau ci-dessous. Il convient de noter qu’elle recouvre des réalités différentes comme l’engagement de grands projets dans le cadre du PNE ou encore la mise en place d’une dotation pluriannuelle pour les BOP déconcentrés permettant le paiement des dernières factures de l’année sur l’année suivante (téléphonie, entretien des locaux) mais également l’augmentation du coût de fabrication de la carte nationale d’identité.
 
 <!-- p. 33 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 33 -->
 
 <!-- tableau id=p033-t207 pages=33 -->
 - **Titre** : Tableau n° 7 : Évolution des restes à payer du programme 307 – AT (2015 – 2018)
@@ -621,7 +589,6 @@ Le PPNG constitue une réforme d’ampleur qui se traduit à la fois par la ferm
 Les difficultés de cette première année d’exercice des CERT ont conduit l’ANTS et le ministère à adopter un pilotage de gestion de crise durant plusieurs mois. La fragilité des systèmes d’information et la difficulté de l’opérateur à piloter ses prestataires (équivalent à 150 ETP en moyenne en 2018 pour les seules AMOT et téléconseillers) a conduit le ministère à adjoindre une « task force » pour redresser la situation et à ouvrir trois CERT-CIV temporaires16 afin de résorber le stock de demandes en attente. Chaque CERT-CIV permanent fera d’ailleurs l’objet d’un renforcement pérenne de 10 ETP. Cette situation présente un risque pour la soutenabilité des dépenses du fait de la dette technique constatée sur les systèmes d’information soutenant l’activité de délivrance des titres (SIV, SI permis de conduire) sans compter les nouveaux systèmes à prévoir dans la perspective de mise en œuvre de la carte d’identité électronique.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Du côté de l’ANTS, la suppression des guichets en préfectures et le recours systématique aux télé-procédures réorientent le parcours des usagers vers le centre de contact citoyens (CCC)17, dont la compétence a été renforcée. Le CCC est désormais chargé de répondre aux questions des particuliers, professionnels de l’automobile, préfectures et mairies sur les certificats d’immatriculation, passeports et permis de conduire. Cette nouvelle organisation nécessite l’externalisation de l’activité en débordement du centre d’appels. Le CCC est ainsi passé d’une équipe de 47 téléconseillers en août 2016 à plus de 200 en novembre 2018 et cette évolution pourrait être amenée à se poursuivre afin d’améliorer le taux d’appels décrochés qui s’établissait à 47 % pour l’année 201718 tandis que le temps moyen d’attente avant décroché au premier semestre 2018 était de 12 minutes pour les cartes grises et de huit minutes pour les permis de conduire.
 
@@ -632,7 +599,6 @@ Les risques de soutenabilité du programme 216 – CPPI proviennent du fait qu�
 [^16]: 16 Amiens, Charleville Mézières et Paris. 17 Un centre de contact clients multi-titres (certificat d'immatriculation, passeport, permis de conduire) et multi-canaux (appels, courriels, courriers) pour tout le territoire national basé à Charleville-Mézières. 18 COP 2018 – 2020 de l’ANTS.
 
 <!-- p. 35 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 35 -->
 
 ###### 1.4.3.3 Le futur schéma pluriannuel de stratégie immobilière pour l’administration centrale du ministère de l’intérieur
 
@@ -651,7 +617,6 @@ Le document n’a pas encore fait l’objet d’un avis du conseil immobilier de
 [^19]: 19 Annoncé par le président de la République le 18 octobre 2017, le RFF est un réseau radio à très haut débit, destiné aux équipes de secours et aux unités de sécurité intérieure (300 000 utilisateurs au moins), dans une perspective interministérielle et d’ouverture aux collectivités territoriales et opérateurs d’importance vitale (OIV). Il se veut parfaitement résilient, doit permettre l’interopérabilité des forces et répondre à l’obsolescence des réseaux actuels. Sa mise en œuvre doit contribuer à la réforme relative à la police de sécurité du quotidien et sa mise en service doit pouvoir intervenir dans la perspective de sécurisation des Jeux Olympiques de Paris 2024.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ## 2 POINTS D’ATTENTION
 
@@ -674,7 +639,6 @@ Entre 2010 et 2018, l’évolution des crédits consacrés au titre 2 sur le pro
 [^20]: 20 1 0 20 1 1 2 0 12 2 0 13 2 0 14 2 01 5 2 01 6 2 01 7 20 1 8
 
 <!-- p. 37 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 37 -->
 
 ###### Évolution comparée de l’exécution du T2 hors CAS pensions et des emplois du programme 307 - AT
 
@@ -695,7 +659,6 @@ Source : Cour des comptes
 Cette situation s’explique par les sous-jacents de la masse salariale détaillés dans le graphique ci-dessous. Les efforts en matière de schéma d’emplois (- 5 171 ETP sur la période de référence) ont été effacés et plus que compensés par une série de mesures catégorielles et générales accompagnant les réductions de postes mais également par des rebasages recouvrant des réalités très diverses. Le dernier exemple de mesure catégorielle concerne le corps préfectoral. La refonte du régime indemnitaire du corps avec le passage au régime indemnitaire des fonctionnaires de l’État (RIFSEEP) a généré une dépense supplémentaire de 3,2 M€ sur un total de 8 M€ de mesures catégorielles pour l’année 2018. Le passage au RIFSEEP s’est en effet accompagné d’une revalorisation du régime indemnitaire du corps préfectoral afin de corriger le décrochage qu’il aurait subi par rapport à d’autres corps de hauts fonctionnaires. Ce coût supplémentaire s’explique également par la neutralisation de la fiscalisation de l’ancienne prime forfaitaire pour frais de représentation fondue dans le RIFSEEP et qui, auparavant, n’était pas fiscalisée.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Les principaux facteurs d’évolution des dépenses de rémunération hors CAS pensions entre 2010 et 201820
 
@@ -706,7 +669,6 @@ L’évolution des dépenses des crédits du CAS pensions n’appelle pas d’ob
 [^20]: 20 Le rebasage de dépenses au profil atypique regroupe selon les années des dépenses du type rachat des jours de compte-épargne-temps, mesures d’accompagnement des restructurations, indemnité dite de garantie individuelle de pouvoir d’achat (GIPA), mesures bas salaires, la consommation de l’enveloppe de contractuels infra-annuels pour 2013 la catégorie « autres » regroupe des dépenses liées à l’allocation pour perte d’emploi, des dépenses de capital décès, des économies de constatation non documentées. 21 Voir annexe n°3
 
 <!-- p. 39 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 39 -->
 
 <!-- tableau id=p039-t146 pages=39 -->
 |  |  |
@@ -732,7 +694,6 @@ La dynamique des crédits liés à l’aide au retour à l’emploi (ARE) tradui
 Les emplois et la masse salariale vont être amenés à évoluer dans les années qui viennent sous l’effet des plans de repyramidage et de redéploiement associés à la mise en œuvre de PPNG II. Les schémas d’emplois devraient être moins exigeants que les années écoulées.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Le plan de redéploiement qui prévoyait initialement que 1000 emplois seraient affectés aux missions prioritaires prédéfinies22 a été revu à la baisse (603 ETP prévus) et a été réorienté. En effet, la crise migratoire a modifié les flux de redéploiement et conduit à la création de 319 ETP pérennes au sein des services étrangers sur la période 2016 – 2018.
 
@@ -747,7 +708,6 @@ La question immobilière est intrinsèquement liée aux modalités de déconcent
 [^22]: 22 Sécurité et ordre public, contrôle de légalité et contrôle budgétaire des collectivités territoriales, lutte contre la fraude, coordination territoriale de la mise en œuvre des politiques publiques.
 
 <!-- p. 41 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 41 -->
 
 Du côté de l’administration centrale, le renforcement des services spécialisés dans le cadre des plans anti-terroristes a accru les besoins d’espace et ce de manière non programmée. La direction générale de la sécurité intérieure a ainsi dû s’étendre sur deux sites supplémentaires pris en location et nécessitant de lourds travaux de sécurisation. Le 3ème site « Optimum » fait l’objet de travaux programmés à hauteur de 35 M€ alors qu’une prospection est en cours pour un site unique domanial à horizon 2023 et qu’en tout état de cause, les sites loués devront faire l’objet de curages avant restitution.
 
@@ -758,7 +718,6 @@ Pour le programme 216 - CPPI, les crédits de l’action n°5 – affaires immob
 [^23]: 23 Déconcentration et organisation des administrations centrales du 24 juillet 2018 n°6030/SG – Organisation territoriale des services publics du 24 juillet 2018 n°6029/SG. 24 Gros entretien et renouvellement
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 La DEPAFI, sous l’impulsion de la direction de l’immobilier de l’État, s’est dotée de plusieurs outils qui restent à compléter mais qui démontrent sa volonté de définir une stratégie de gestion optimisée de son patrimoine. Elle a ainsi construit un référentiel métier consacré à la maintenance et l’exploitation durable du parc immobilier au bénéfice de l’ensemble des services du ministère et définissant une méthode de programmation de la maintenance à partir d’une « grille de criticité ». Un second référentiel orienté sur les coûts de la maintenance devrait également permettre de tracer les lignes budgétaires pluriannuelles assurant la pérennité du patrimoine. Elle a également actualisé son SPSI pour la période 2018 – 2023 et été auditionnée par le conseil de l’immobilier de l’État le 14 juin 2018. L’avis de ce dernier n’a pas été rendu et à ce stade, seuls les crédits nécessaires à la création d’un site unique pour la DGSI (450 M€) sont prévus en LPFP. De nombreuses incertitudes demeurent s’agissant des localisations des différents relogements en site domanial (site unique de la DGSI, relocalisation des services de soutien implantés à l’immeuble Lumière). Les arbitrages ne sont pas rendus sur le devenir de certaines implantations (Oudinot siège du ministère des Outre-mer).
 
@@ -769,7 +728,6 @@ Plus largement, et afin d’assurer la soutenabilité budgétaire et la pérenni
 [^25]: 25 Mission Action et transformation publique
 
 <!-- p. 43 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 43 -->
 
 Recommandation n°2 (SGMI) : consolider les besoins de financement des différents projets immobiliers et de la stratégie d’entretien du parc immobilier de la mission AGTE et les mettre en regard des crédits disponibles au titre de la LPFP 2018 – 2022.
 
@@ -782,7 +740,6 @@ Le choix d’une juridiction administrative spécialisée est lié au risque d�
 [^26]: 26 Circulaire 1BE-19-3776 (NOR: CPAB 1903409C) du 15 février 2019 relative à l’organisation des conférences immobilières 2019. 27 Article 63 de la loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM)
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 La première année d’activité de la commission montre que le rythme annuel des entrées devrait se stabiliser à environ 130 000 à 140 000, soit 30 à 40 % de plus que l’hypothèse raisonnable retenue initialement lors de la préparation de la création de la juridiction. 43,82 % des procès relèvent des villes de Paris (32,95 %) et Marseille (10,87 %).
 
@@ -795,7 +752,6 @@ Le rattachement de cette juridiction à la mission AGTE est né de la nécessit�
 [^28]: 28 Rapport d’activité 2018 de la CCSP adressé à la garde des Sceaux, ministre de la justice, sous-couvert du Vice-président du Conseil d’État en application de l’article R.2333-120-28 ter du CGCT. 29 Voir annexe n°4.
 
 <!-- p. 45 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 45 -->
 
 ## 3 AUTRES ÉLÉMENTS EN VUE DE L’ÉVALUATION BUDGÉTAIRE D’ENSEMBLE
 
@@ -810,7 +766,6 @@ Le financement des deux opérateurs CNAPS et ANTS est très différent. Le CNAPS
 Le Conseil national des activités privées de sécurité (CNAPS) est un établissement public administratif chargé de la régulation de l’ensemble des activités régies par la loi du 12 juillet 1983 (surveillance et gardiennage, transport de fonds, protection physique des personnes, sécurité cynophile, sûreté aéroportuaire, agences de recherche privée, protection armée des navires).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t206 pages=46 -->
 - **Titre** : Tableau n° 8 : Dépenses de fonctionnement du CNAPS (2012 – 2018)
@@ -830,7 +785,6 @@ Comme les années précédentes, le CNAPS n’a pas été en mesure de saturer s
 [^30]: 30 Données du budget rectificatif n°2. 31 Le recours à des réservistes de la police nationale, rémunérés sur le programme 176-Police nationale, le recours à des magistrats administratifs et judiciaires pour les programmes 166- Justice judiciaire, et 165- Conseil d’État et autres juridictions administratives, la mise à disposition à titre gratuit de certains locaux.
 
 <!-- p. 47 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 47 -->
 
 Un nouveau contrat d’objectif et de performance et une lettre de mission pour le directeur ont été signés en 2018. Articulé autour de trois axes et huit objectifs, le nouveau COP s’appuie sur 22 indicateurs. Si certains résultats d’indicateurs sont satisfaisants comme le taux de contrôle des organismes de formation en sécurité privée, d’autres restent à atteindre comme le taux de réalisation des criblages récurrents32 qui s’établit à 51 % pour une cible fixée à 100 % ou encore le taux de recouvrement du produit des sanctions financières de 3 % pour l’année 2018.
 
@@ -862,7 +816,6 @@ L’ANTS est un établissement public administratif créé par décret du 22 fé
 [^32]: 32 Le criblage récurrent vise à sécuriser dans la durée la moralité des acteurs de la sécurité privée en vérifiant si les conditions de moralité sont toujours remplies. 33 Source : comptes financiers pour 2015 et 2016, prévision d’exécution pour 2018, budget initial pour 2019. 34 Prévision de l’opérateur.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Dans le cadre du plan préfectures nouvelle génération, la suppression des guichets en préfectures et le recours systématique aux télé-procédures reporte les usagers vers le centre de contact citoyens (CCC) qui relève de la compétence de l’ANTS. Le CCC est chargé de répondre aux questions des particuliers, professionnels de l’automobile, préfectures et mairies sur les questions posées par téléphone, mèls et courriers sur les certificats d’immatriculation, passeports et permis de conduire, pour tout le territoire national.
 
@@ -885,7 +838,6 @@ La première ambition du nouveau contrat d’objectifs et de performance de l’
 Pour l’année 2019, les dépenses de fonctionnement courant, sont estimées à 2,83 M€ revenant ainsi à un niveau proche de 2016 et de 2017.
 
 <!-- p. 49 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 49 -->
 
 Les dépenses relatives aux « relations usagers » sont inscrites à hauteur de 9,86 M€.
 
@@ -902,7 +854,6 @@ En parallèle, des recettes propres connaissent une dynamique de hausse particul
 [^35]: 35 Voir annexe n°5 36 Voir annexe n°6 37 Dispositif de dématérialisation sécurisée des actes d’état-civil développée par l’ANTS sous la maîtrise d’ouvrage du ministère de la justice. Les recettes s’expliquent par le prix de la consultation fixé à 2,5 euros.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le nouveau contrat d’objectifs et de performance de l’ANTS
 
@@ -927,7 +878,6 @@ Source : ministère de l’intérieur
 Les NEB précédentes soulignaient l’effort de l’administration pour compléter la démarche de performance tout en insistant sur la nécessité de renforcer le lien entre cette dernière et les hypothèses de budgétisation. L’analyse des indicateurs par programme et leurs résultats montre que la démarche de performance fait l’objet d’une appropriation inégale selon les programmes.
 
 <!-- p. 51 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 51 -->
 
 ##### 3.2.1 Programme 307 - AT : Focus sur la délivrance des titres
 
@@ -950,7 +900,6 @@ Certains indicateurs sont orientés vers l’efficacité socio-économique pour 
 Plus de la moitié des CNI et des passeports ont été délivrés dans un délai inférieur ou égal à 15 jours en 2018, soit une légère dégradation par rapport à 2017. L’analyse du volume des demandes de titres sur longue période met en évidence des pics de demandes comme en 2018 où les demandes de titres ont augmenté de 24 %. Ce phénomène a été accentué par la mise en œuvre récente des CERT nécessitant une montée en compétence. Le délai délivrance des permis de conduire (19 jours) est respecté à 97 % avec un délai moyen de 8,4 jours.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Demandes relatives aux certificats d’immatriculation des véhicules
 
@@ -969,7 +918,6 @@ Source : ministère de l’intérieur
 Au-delà des indicateurs présents dans les documents budgétaires, le responsable de programme suit d’autres leviers de performance. C’est le cas en matière de titres de séjour. Sur ce point, les données disponibles sont celles des trois premiers trimestres de l’année 2018. Le délai moyen de traitement des premières demandes d'admission au séjour est de 123 jours. Sur la même période, le délai moyen de traitement des demandes de renouvellement de séjour est de 65 jours. Ces résultats sont en dégradation par rapport à 2017. Cette dégradation est notamment imputable à la crise migratoire à laquelle les services étrangers des préfectures ont dû faire face. Des renforts en effectifs, essentiellement contractuels, leur ont été alloués pour en atténuer les effets.
 
 <!-- p. 53 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 53 -->
 
 ##### 3.2.2 Programme 216 - CPPI : une démarche de performance déconnectée des efforts de pilotage du secrétaire général du ministère de l’intérieur
 
@@ -984,7 +932,6 @@ Les indicateurs ne sont pas mobilisés en cours de gestion comme l’indique l�
 S’agissant de l’indicateur spécifique au programme et relatif à l’activité contentieuse du ministère, « taux de réussite de l’État devant les juridictions administratives et judiciaires », ses résultats ne permettent pas de faire le lien avec l’enjeu de maîtrise des dépenses de contentieux. La DLPAJ y a ajouté de nouveaux indicateurs de suivi à partir de l’exercice 2019 permettant de mesurer :
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 - le coût de la fonction auto-assurantielle par véhicule opérationnel du ministère de l’intérieur ;
 
@@ -1007,7 +954,6 @@ Source : ministère de l’intérieur
 Le coût moyen par électeur inscrit pour l’élection présidentielle de 2017 s’établit à 4,35 euros contre 4,04 euros en 2012. La hausse de cet indicateur s’explique par le nombre plus élevé de candidats (11 candidats en 2017 contre 10 en 2012 dont un candidat pour lequel le compte de campagne avait été rejeté). La hausse de 10 % du nombre de candidats se traduit par une hausse de 7,7 % du coût moyen par électeur traduisant le fait que les coûts fixes sont marginaux dans la structure de la dépense.
 
 <!-- p. 55 -->
-<!-- entete-page: Mission Administration générale et territoriale de l’État 55 -->
 
 Le coût moyen par électeur inscrit pour les élections législatives atteint 3,72 euros contre 3,50 euros. La hausse de cet indicateur, résulte d’un nombre de candidats nettement plus élevé en 2017 (7 877) qu’en 2012 (6 603). La hausse de 19 % du nombre de candidats se traduit par une hausse de 6,2 % du coût moyen par électeur confirmant le fait que les coûts fixes sont marginaux dans la structure de la dépense.
 
@@ -1018,7 +964,6 @@ Cet indicateur est utile pour procéder aux hypothèses de budgétisation et pou
 Si la démarche de performance des programmes de la mission AGTE s’est structurée ces dernières années et permet de relier la budgétisation aux objectifs, il conviendrait, pour rendre cette démarche utile au responsable du programme 216 - CPPI, de suivre les résultats des indicateurs en cours de gestion et de piloter la gestion des programmes en fonction de ceux-ci. Une meilleure articulation entre les fonctions de contrôle de gestion des ministères et les fonctions budgétaires serait de nature à créer cette synergie.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB AGTE
 
@@ -1108,7 +1053,6 @@ Mission Administration générale et territoriale de l’État 61
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t228 pages=62 -->
 - **Titre** : Annexe n° 6 : Évolution des flux croisés entre l’ANTS et la mission AGTE (2017 – 2018)

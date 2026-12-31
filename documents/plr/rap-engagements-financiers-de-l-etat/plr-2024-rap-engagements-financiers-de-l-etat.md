@@ -186,7 +186,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Engagements financiers de l'État
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -209,7 +208,6 @@ Le programme 369 « Amortissement de la dette de l’État liée à la Covid-19 
 En 2024, comme depuis 2020, la mission a été largement mobilisée face aux conséquences économiques résultant de la crise sanitaire pour permettre à l’État et aux collectivités territoriales d’assurer leur financement et pour accompagner les entreprises dans la gestion du choc qu’elles ont subi. Cet accompagnement s’est notamment traduit par la poursuite des dispositifs exceptionnels de garanties de l’État pour soutenir le financement bancaire des entreprises (PGE) et par le portage de la part française des dépenses du Fonds de garantie paneuropéen de la banque européenne d’investissement.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRESENTATIFS DE LA MISSION
 
@@ -247,7 +245,6 @@ En 2024, comme depuis 2020, la mission a été largement mobilisée face aux con
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -308,10 +305,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -363,7 +358,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -421,14 +415,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 17 -->
 
 # PROGRAMME 117 : Charge de la dette et trésorerie de l'État (crédits évaluatifs)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -453,7 +445,6 @@ La centralisation des trésoreries publiques est particulièrement aboutie en Fr
 L’AFT a poursuivi en 2024 la politique de gestion active de la trésorerie, reprise depuis le 1er mai 2023 au regard de l’évolution de la rémunération du compte unique du Trésor à la Banque de France décidée par la BCE. Cette politique de gestion active a conduit à placer des montants importants en dehors du compte avec notamment des opérations de prise en pension et des dépôts en blanc (encours moyen de 43,2 Md€ en 2024). Le taux d’information préalable par les correspondants du Trésor de leurs flux financiers reste conforme aux objectifs en 2024 (taux d’annonce de 99 % pour l’ensemble des collectivités territoriales et des établissements publics).
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 ##### CONTRÔLE INTERNE ET FONCTIONS SUPPORT
 
@@ -484,7 +475,6 @@ La notation du système de contrôle a été réalisée par un auditeur externe 
 ##### INDICATEUR 4.2 : Incidents d'exécution des opérations de dette et de trésorerie
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -532,7 +522,6 @@ Source des données : Agence France Trésor
 Mode de calcul : cet indicateur est construit à partir des données de chaque adjudication. Le taux de couverture moyen est égal à la moyenne pour chaque adjudication du rapport entre volume demandé et volume servi pondérée par le volume servi. Le pourcentage de 319 réalisé en 2023 pour les BTF signifie qu’au cours de l’année 2024 la demande pondérée lors de chaque adjudication de BTF a été en moyenne égale à 3,19 fois le volume de BTF servi.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -567,7 +556,6 @@ Cet indicateur n’est pas significatif (mention n.d.) lorsque le nombre de jour
 Dans un contexte de taux d’intérêt nouveau, et au regard de la rémunération du compte unique du Trésor à la Banque de France, la reprise de la gestion active initiée en 2023 s’est poursuivie en 2024. Elle consiste à placer, par des opérations de dépôts en blanc et des opérations de pensions, la trésorerie disponible de l’État afin de réduire le solde du compte unique du Trésor au niveau des cibles de solde en fin de journée. En 2024, l’indicateur s’établit à 92,3 %, au-dessus de la cible fixée à 85 %.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -612,7 +600,6 @@ Source des données : DGFiP, Agence France Trésor
 Mode de calcul : l’indicateur est construit à partir des annonces d’opérations financières en dépenses supérieures à un million d’euros des collectivités territoriales et des établissements publics, réalisées par les comptables publics. Les comptables sont tenus d’envoyer à la Banque de France, la veille avant 18 heures, les ordres de virement d’un montant unitaire supérieur à 1 M€ qu’ils souhaitent voir exécutés le lendemain. La Banque de France envoie à l’AFT ces informations constitutives d’annonces. Ces informations sont ensuite comparées aux réalisations. Ceci permet d’en déduire un taux d’annonce, égal au rapport entre le volume des annonces et le volume des réalisations.
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -660,7 +647,6 @@ Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT
 Notation externe du contrôle interne
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 Cette notation repose sur un regard extérieur et professionnel, celui des auditeurs réalisant chaque année l’audit des opérations de l’agence. Elle vise à vérifier l’adéquation des procédures aux activités de l’agence et aux risques associés en prenant comme référence les dispositions réglementaires en vigueur dans les établissements financiers. Elle porte sur les domaines suivants :
 
@@ -711,14 +697,12 @@ Les notations de l’indicateur 4.1 sur la qualité du système de contrôle son
 Sur l’ensemble de l’année 2024, le nombre d’incidents observés, qu’ils dégradent ou pas le solde du compte unique du Trésor à la Banque de France, est en baisse, avec 226 incidents contre 247 en 2023. Aucun incident concernant l’application du cadre général d’activité n’a été relevé en 2024 contre 2 en 2023. Les incidents qui ont dégradé le solde du compte du Trésor sont rares et de courte durée. Ils se sont établis à 7, après 3 en 2023. Cette hausse reflète notamment la matérialisation de risques opérationnels liés à l’activité de gestion active de la trésorerie, qui a connu une première année pleine en 2024 (pour mémoire elle avait commencé le 1er mai en 2023). On notera en 2024 une baisse du nombre de défauts de livraison de titres sur des opérations de pensions livrées et de rachats. Ces défauts, qui conduisent au report au lendemain du versement espèces à la contrepartie n’ayant pas livré les titres dans les délais négociés, s’élèvent à 168 contre 178 en 2023. Ces incidents augmentent momentanément la trésorerie de l’État dans la journée mais les fonds retenus (jusqu’à la livraison des titres en défaut) ont pu être replacés avant la clôture de la journée.
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 Les incidents qui ont impacté positivement le solde du compte du Trésor en fin de journée sont des défauts de règlement-livraison sur des opérations de pensions livrées lorsque les fonds retenus jusqu’à la livraison des titres en défaut n’ont pu être replacés avant la clôture de la journée ou des sommes créditées tardivement sur le compte unique sans annonce préalable.
 
 Si ces incidents opérationnels ont pu affecter la fluidité du déroulement des opérations, aucun n’a généré de risque pour la continuité financière de l’État.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -757,7 +741,6 @@ Si ces incidents opérationnels ont pu affecter la fluidité du déroulement des
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -803,7 +786,6 @@ Si ces incidents opérationnels ont pu affecter la fluidité du déroulement des
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -834,7 +816,6 @@ Si ces incidents opérationnels ont pu affecter la fluidité du déroulement des
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 ## Justification au premier euro
 
@@ -875,7 +856,6 @@ Les crédits figurant dans la synthèse ci-dessus ne tiennent pas compte du rés
 CONTEXTE DE TRÉSORERIE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2024, le besoin de financement a été supérieur de 8,5 Md€ à celui projeté en LFI, en raison d’un déficit budgétaire plus élevé que prévu. De plus, les fonds déposés au Trésor par les correspondants ont diminué de -5,9 Md€ par rapport à fin 2023, principalement en raison des collectivités locales. Les autres ressources de trésorerie sont également négatives à -8,4 Md€ en raison d’un volume important de décotes à l’émission (voir explications complémentaires ci-dessous). Par conséquent, l’endettement à court terme a augmenté de +31,9 Md€, contre +5,2 Md€ envisagée en LFI.
 
@@ -912,7 +892,6 @@ Concernant les souches nouvellement créées en 2024, le taux de coupon est arro
 Concernant l’émission de titres sur des souches anciennes, l’écart provient du fait que le taux de marché au moment de la réémission correspond rarement au taux de coupon de cette souche. Celui-ci est en effet fixé lors de la création du titre pour toute sa durée de vie. Or, d’une part les taux d’intérêt varient, d’autre part la durée d’emprunt à la réémission est inférieure à la durée initiale du titre (les taux d’intérêt sont en général différents selon les maturités).
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 Après une période de taux d’intérêt faibles, voire négatifs, de nombreuses souches anciennes portent un coupon très bas voire nul. La réémission sur ces anciennes souches en période de taux plus élevés occasionne des décotes à l’émission.
 
@@ -935,7 +914,6 @@ Taux courts. Dans un contexte de taux directeurs de la BCE élevés, les taux d�
 Taux d’intérêt à court terme source : Banque de France ; Agence France Trésor
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 Taux à moyen et long terme. Les taux d’intérêt à l’émission à moyen et long terme se sont établis à 2,91 % en 2024, contre 3,03 % en 2023 et à 2,94 % pour les titres de maturité 10 ans contre 3,02 % l’an passé.
 
@@ -950,7 +928,6 @@ Références pour les charges d’indexation – France indice base 100 en 2015
 Références pour les charges d’indexation – zone euro indice base 100 en 2015 source : Insee ; Agence France Trésor source : Eurostat ; Agence France Trésor
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 <!-- tableau id=p033-t390 pages=33 -->
 - **Titre** : RÉTROSPECTIVE DE LA CHARGE DE LA DETTE
@@ -980,7 +957,6 @@ Conformément à l’article 28 de la loi organique n° 2001-692 relative aux lo
 En ce qui concerne la charge de la dette, ces deux comptabilités aboutissent à des résultats différents. Les écarts entre les deux approches tiennent :
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 - au traitement différent des intérêts : la comptabilité budgétaire repose sur des paiements ponctuels (versement des intérêts à chaque date anniversaire du titre obligataire, par exemple). La comptabilité générale enregistre les charges en continu et étale les versements ponctuels d’intérêt sur toute la période pendant laquelle ils ont couru ;
 
@@ -1018,7 +994,6 @@ Le tableau suivant compare les résultats selon les deux approches, depuis 2021,
 Les crédits figurant au programme 117 « Charge de la dette et trésorerie de l’État » n’ont pas été modifiés lors de l’examen au Parlement du projet de loi de finances pour 2024. En application de l’article 10 de la loi organique n° 2001-692 relative aux lois de finances, ces crédits ont un caractère évaluatif.
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -1060,7 +1035,6 @@ Les révisions ont tenu compte notamment :
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1096,7 +1070,6 @@ Les révisions ont tenu compte notamment :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 ### Justification par action
 
@@ -1130,7 +1103,6 @@ Charge d’intérêt des OAT. D’une année à l’autre, la charge nette budg�
 Provision pour indexation du capital des titres indexés. L’inflation a fortement diminué en 2024, ce qui a conduit à une réduction de la charge d’indexation de -8,8 Md€ d’une année à l’autre. Charge d’intérêt des BTF. La charge budgétaire s’est établie à 6,4 Md€, en augmentation de 0,8 Md€ d’une année à l’autre. Cette augmentation est principalement le résultat d’un effet volume défavorable (+0,9 Md€).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 Au total, la charge budgétaire de la dette négociable au sens strict (OAT et BTF) a diminué de 5,0 Md€ entre 2023 et 2024. Cette évolution globale se décompose comme suit :
 
@@ -1176,7 +1148,6 @@ L’impact budgétaire de la gestion de trésorerie de l’État correspond, d�
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 En 2024, la charge nette de trésorerie s’est élevée à -116 M€. En effet, les produits des placements (1 643 M€) ont été supérieurs aux dépenses de trésorerie (1 527 M€).
 
@@ -1195,7 +1166,6 @@ En 2024, la charge nette de trésorerie s’est élevée à -116 M€. En effet,
 # PROGRAMME 114 : Appels en garantie de l'État (crédits évaluatifs)
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1226,7 +1196,6 @@ Le programme 114 a notamment poursuivi la mise en œuvre des dispositifs de gara
 ##### Prêts garantis par l’État
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 Pour faire face au choc économique lié à la crise du coronavirus, le Gouvernement a mis en œuvre, dès le début de la crise sanitaire, un dispositif exceptionnel de garanties permettant de soutenir le financement bancaire des entreprises, à hauteur de 300 Md€.
 
@@ -1259,7 +1228,6 @@ Le programme 114 met en œuvre la garantie de l’accession sociale à la propri
 ##### INDICATEUR 1.1 : Indice moyen pondéré du portefeuille des risques de l'assurance-crédit (risque pays)
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 2 : Satisfaire la demande des entreprises en couverture de risque de change, sous la contrainte de la gestion à l'équilibre de la procédure
 
@@ -1282,7 +1250,6 @@ Le programme 114 met en œuvre la garantie de l’accession sociale à la propri
 ##### INDICATEUR 5.2 : Délais d’indemnisation des banques et de paiement des commissions
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1314,7 +1281,6 @@ Pour les stocks, on somme pour i égal 0 à 7 les quantités i x (encours sur le
 Depuis plusieurs années, l’objectif d’un indice moyen pondéré de risque-pays du portefeuille d’assurance-crédit compris entre 2 et 4,5 a été retenu, tant pour le stock de garanties accordées que pour le flux de nouvelles garanties délivrées annuellement. Cet intervalle paraît approprié aux caractéristiques de la procédure d’assurance-crédit publique. En effet, un indice moyen pondéré de risque-pays du portefeuille d’assurance-crédit inférieur à 2 signifierait que l’État se substituerait au marché privé pour des catégories de risque que celui-ci peut prendre en charge. A l’inverse, un indice trop élevé serait le signe d’une prise de risque dont les conséquences financières pourraient être difficilement maîtrisables à moyen et long terme. L’indice moyen pondéré de risque-pays du portefeuille d’assurance-crédit est calculé à partir de l’évaluation du risque financier présenté par les différents pays du monde réalisée chaque année par l’OCDE. Dans le cadre de cet exercice, l’OCDE classe tous les pays en huit catégories de risques, numérotées de 0 (risque de très bonne qualité) à 7 (risque le plus élevé). Un indicateur de risque-pays peut ainsi être associé à chaque prise en garantie effectuée par Bpifrance Assurance Export. Cet indicateur permet ensuite le calcul des indices moyens pondérés présentés dans l’indicateur n° 1.1.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 Par rapport à 2023, les deux sous-indicateurs marquent :
 
@@ -1349,7 +1315,6 @@ Mode de calcul : La position nette réévaluée correspond à la valeur de march
 L’indicateur 2.1 de « position nette réévaluée » (PNR) mesure la performance des couvertures mises en place pour limiter le risque pris par l’État au titre de la procédure de garantie de change. En effet, afin de mettre en place une couverture contre les évolutions défavorables des taux de change, Bpifrance Assurance Export acquiert sur le marché, dans le cadre de la gestion de la garantie de change, des couvertures qui limitent les effets des variations indésirables du cours des devises qu’elle couvre. La PNR représente la valeur de marché du portefeuille de garanties de change (elle mesure l’écart entre les couvertures mises en place et les obligations de paiements contractées par Bpifrance Assurance Export pour le compte de l’État). L’objectif de moyen terme est de conserver chaque année une valeur positive à cet indicateur pour être en permanence potentiellement bénéficiaire dans le cadre de cette procédure. Au 31 décembre 2024 cet indicateur est en hausse nette par rapport à celle fin 2023. A noter que sur les 4,3 M€ d’augmentation, 2,5 M€ sont dus à un effet temporaire lié à des reports sur deux garanties et qui seront compensés en 2025. Par ailleurs, 1,5 M€ sont issus d’une variation « classique » provenant des « issues » (i.e. : Impacts d’Entrée-en-vigueurs et Annulation).
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 #### INDICATEUR
 
@@ -1376,7 +1341,6 @@ L’indicateur 2.2 de « nombre de PME ayant bénéficié d’une garantie de ch
 Synthèse sur l’objectif : L’objectif de satisfaction de la demande des entreprises en couverture de change sous la contrainte d’une gestion à l’équilibre de la procédure est atteint en 2024.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Encourager les PME à prospecter les marchés extérieurs
 
@@ -1409,7 +1373,6 @@ Synthèse sur l’objectif : L’assurance-prospection permet d’encourager les
 Le taux de 46,5 % (en légère baisse par rapport à 2023) démontre que près d’une PME sur deux, accompagnée par ces dispositifs, parvient à créer des opportunités export concrètes. Cependant, il doit être encore amélioré pour atteindre l’objectif de 50 %.
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 #### OBJECTIF 4 – Répondre aux besoins des entreprises en garanties du risque exportateur, tout en respectant le principe de subsidiarité et en limitant l'exposition de l'Etat sur les moins bons risques
 
@@ -1448,7 +1411,6 @@ La garantie du risque exportateur est composée de deux instruments : la garanti
 Afin d’évaluer ce risque, un indicateur portant sur la proportion de « bons risques » (entreprises notées BBB- ou mieux) et de « moins bons risques » (entreprises notées CCC ou moins) parmi les entreprises bénéficiaires de la garantie du risque exportateur a été introduit. Cet indicateur porte sur les exportateurs qui sollicitent la mise en place des cautions et des crédits de préfinancement et non sur les établissements bancaires qui octroient ces concours financiers et qui, à ce titre, sollicitent la garantie de Bpifrance Assurance Export agissant pour le compte et avec la garantie de l’État. En effet, la garantie du risque exportateur couvre le risque pris par les banques que les exportateurs ne remboursent pas les crédits de préfinancement ou les cautions si celles-ci sont appelées par l’acheteur. C’est donc sur les exportateurs – et non sur les banques bénéficiaires de la garantie – que porte le risque pris par l’État.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 L’indicateur de « pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur » est subdivisé en plusieurs sous-indicateurs. Ceux-ci permettent d’évaluer la proportion de « bons risques » et de « risques plus dégradés » par procédure (garantie des cautions et garantie des préfinancements). S’agissant des « moins bons risques », les indicateurs sont, et resteront, aussi bien présentés en nombre d’entreprises, qu’en montants. Le double suivi (en nombre d’entreprises et en montants d’engagements) permet d’éviter les distorsions dues à une concentration des encours sur un petit nombre d’entreprises. S’agissant des bons risques, les indicateurs ne sont plus que présentés en montants, plus révélateurs qu’en nombre d’entreprises.
 
@@ -1479,7 +1441,6 @@ Mode de calcul : Montant des contrôles documentaires réalisés sur l’année 
 Source des données : Bpifrance.
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -1527,7 +1488,6 @@ Réception des documents complets justifiant de l’évènement de gestion pour 
 Source des données : Données Bpifrance.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -1540,7 +1500,6 @@ L’objectif affiché par Bpifrance est d’atteindre un délai de paiement des 
 Pour l’année 2024 le délai a été calculé sur les commissions prélevées sur les PGE Résilience décaissés en 2023 et ayant fait l’objet d’une perception d’une commission lors de leur bascule en Transformation Amortissement sur 2024. Le sous indicateur 2 perdra sa pertinence sur l’année 2025, car les commissions perçues sur les mises en place PGE et les transformations en amortissement seront liées à des PGE déclarés tardivement par les banques ou des PGE anciens déjà déclarés ayant fait l’objet de régularisations par Bpifrance à la demande des Banques.
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 ## Présentation des crédits
 
@@ -1585,7 +1544,6 @@ Pour l’année 2024 le délai a été calculé sur les commissions prélevées 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p054-t136 pages=54 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -1626,7 +1584,6 @@ Pour l’année 2024 le délai a été calculé sur les commissions prélevées 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1701,7 +1658,6 @@ Pour l’année 2024 le délai a été calculé sur les commissions prélevées 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p056-t453 pages=56 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1720,7 +1676,6 @@ Pour l’année 2024 le délai a été calculé sur les commissions prélevées 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -1751,7 +1706,6 @@ Pour l’année 2024 le délai a été calculé sur les commissions prélevées 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1808,14 +1762,12 @@ Pour l’année 2024 le délai a été calculé sur les commissions prélevées 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
 Le décret n° 2024-124 du 21 février 2024 portant annulation de crédits a annulé 100 000 000 € en AE et en CP sur le programme 114. La loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2024 a ouvert 140 140 938 € en AE et en CP pour abonder le dispositif de Prêts garantis par l’État (PGE).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1851,7 +1803,6 @@ Le décret n° 2024-124 du 21 février 2024 portant annulation de crédits a ann
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 ### Justification par action
 
@@ -1888,7 +1839,6 @@ Aucun appel en garantie de l’État n’est intervenu en 2024.
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p062-t157 pages=62 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1917,7 +1867,6 @@ En 2024, le nombre moyen de déclarations de sinistres par les établissements d
 Si la sinistralité a augmenté de manière dynamique jusqu’en 2010, il convient cependant de souligner qu’elle reste très faible au regard de l’encours des prêts garantis par l’État. Un ratio « Indemnisations / Encours » sur les six dernières années conduit à une moyenne de 0,0453 %.
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 <!-- tableau id=p063-t167 pages=63 -->
 - **Titre** : ACTION 03 – Financement des entreprises et industrie
@@ -1953,7 +1902,6 @@ Ces garanties ont donné lieu en 2024 à une dépense budgétaire de 371 779 �
 ##### Le fonds de garantie publique pour les garanties exigées par un fournisseur en vue de la souscription d’un contrat de fourniture de gaz ou d’électricité et pour les contrats d’affacturage et risque s’assurance-crédit liés à ces mêmes contrats
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 Ce fonds a été créé en LFI pour 2023. Les défauts anticipés sur ce fonds ont été évalués en LFI 2024 à 30 M€. La projection initiale des sinistres sur ce dispositif était délicate dans la mesure où elle dépendait du prix du marché de l’énergie, qui présente une forte volatilité en raison du contexte international. La baisse des prix du gaz et de l’électricité en 2023 a fortement réduit la pression du coût de l’énergie pour les entreprises. Aucun acteur n’a signé de convention de réassurance avec la Caisse Centrale de Réassurance (CCR) qui assurait la gestion administrative de ce fonds. Ce Fonds de garantie n’a pas été mobilisé. Les crédits ouverts en LFI 2024 (30 M€) ont par conséquent été annulés via le décret n° 2024-124 du 21 février 2024 portant annulation de crédits Garantie aux opérateurs de voyages et de séjour (OVS)
 
@@ -1998,7 +1946,6 @@ A fin 2023, les primes collectées étaient suffisantes pour couvrir les provisi
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 <!-- tableau id=p065-t113 pages=65 -->
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP 89 500 000 22 000 000 | Crédits de paiement › Réalisation |
@@ -2017,7 +1964,6 @@ Le programme 114 compense en année N, pour chacune des procédures, l’éventu
 La dépense 2024 de 74,7 M€ correspond au déficit (inférieur à la prévision initiale) enregistré en 2023 au titre de l’assurance prospection (72,4 M€) et de la garantie du risque exportateur (2,2 M€). Les autres dispositifs de soutien financier au commerce extérieur n’ont donné lieu à aucun appel en garantie.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p066-t161 pages=66 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Autres garanties
@@ -2053,7 +1999,6 @@ La dépense 2024 de 74,7 M€ correspond au déficit (inférieur à la prévisio
 # PROGRAMME 145 : Épargne
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2080,7 +2025,6 @@ Le livret d’épargne populaire (LEP), réservé aux ménages à revenus modest
 En juillet 2023, le Ministre a pris la décision de geler les taux du Livret A et du LDDS à 3 % pour dix-huit mois, du 1er août 2023 au 1er janvier 2025. Cette décision a été prise sur proposition du gouverneur de la Banque de France, invoquant des circonstances exceptionnelles : une variation trop brutale des taux du livret A et du LDDS, à la hausse comme à la baisse, aurait été préjudiciable au financement de l’économie française du fait (i) du risque élevé d’un renchérissement du coût du crédit pour la construction et la rénovation des logements sociaux et (ii) d’un manque de visibilité pour les épargnants. Le LEP a quant à lui bénéficié de deux gestes marquants en 2024 : une rémunération maintenue de manière dérogatoire à 5 % du 1er février 2024 au 31 juillet 2024 (contre un taux à 4,4 % par application de la formule réglementaire), puis à 4 % au lieu de 3,6 % par application de la formule pour la période allant du 1er août 2024 au 31 janvier 2025.
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 Une partie des dépôts effectués sur ces produits d’épargne réglementée est centralisée au Fonds d’épargne géré par la Caisse des dépôts et consignations (CDC) et constitue une ressource privilégiée pour le financement de missions d’intérêt général (prioritairement le logement social). Les dépôts effectués sur le livret A et le LDDS et non centralisés au Fonds d’épargne sont employés au financement des PME (au moins 80 %), au financement de projets contribuant à la transition énergétique ou à la réduction de l’empreinte climatique (au moins 10 %) et au financement de l’économie sociale et solidaire (au moins 5 %). En matière d’épargne-logement, les produits concernés (CEL et PEL) sont destinés à soutenir l’effort d’épargne des ménages souhaitant réaliser un investissement immobilier. Pour les PEL et CEL ouverts jusqu’au 31 décembre 2017, l’épargne-logement est bonifiée par une prime d’État, selon la génération du PEL soit lors de la fermeture du produit soit, comme pour tous les CEL, lorsqu’un prêt d’épargne-logement est réalisé. Le paiement de ces primes est imputé sur le budget de l’État. En 2024, l’encours de PEL et de CEL a atteint 264 Md€, soit un encours en baisse (-10 %) comparativement à 2023 (294 Md€) (source SGFGAS).
 
@@ -2107,7 +2051,6 @@ La stratégie du programme « Épargne » ne se limite pas aux dispositifs finan
 ##### INDICATEUR 1.2 : Prélèvement effectué par l'État sur le fonds d'épargne
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### INDICATEUR 1.3 : Taux de clôtures de PEL donnant lieu à un prêt d'épargne logement
 
@@ -2116,7 +2059,6 @@ La stratégie du programme « Épargne » ne se limite pas aux dispositifs finan
 ##### INDICATEUR 2.1 : Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2149,7 +2091,6 @@ L’évolution de cet indicateur dépend du dynamisme du marché de la construct
 Un exercice de retraitement des données mené par la Caisse des dépôts début 2025 a abouti à une révision des résultats inscrits pour les indicateurs 2022 et 2023, qui s’établissent in fine respectivement à 163 Md€ et 168 Md€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR mission
 
@@ -2198,7 +2139,6 @@ Source des données : Les données sont transmises par la société de gestion d
 Mode de calcul : L’indicateur est construit en rapportant le nombre de prêts d’épargne logement accordés à partir d’un PEL au nombre de PEL clôturés dans l’année puis en établissant une moyenne sur les cinq dernières années.
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -2231,14 +2171,12 @@ Mode de calcul : le numérateur est le montant des placements des entreprises d�
 L’indicateur porte sur les placements des assureurs, mesurés en stock et non en flux. Les réformes engagées par la loi du 22 mai 2019 relative à la croissance et la transformation des entreprises et la loi du 23 octobre 2023 relative à l’industrie verte visent à accroître la contribution de l’assurance-vie au financement de l’économie, en particulier en orientant une part croissante de l’épargne vers le financement des PME/ETI, pour préparer les grandes transitions à venir. Cette dernière loi étant entrée en vigueur en octobre 2024, son effet potentiel n’est pas encore capturé par les chiffres présentés, qui s’arrêtent en septembre 2024.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 A noter que l’indicateur susmentionné est tiré d’un reporting spécifique sur la base de données et travaux de la Banque de France ciblant les sociétés non financières. Après mise en transparence de l’ensemble des actifs sous-jacents, le chiffrage de France Assureurs indique que 63 % des placements financent des entreprises, soit 1 482 Md€ (822 Md€ en obligations d’entreprises et 542 Md€ en actions). L’assurance joue aussi un rôle décisif dans le financement de la dette publique française avec près de 306 Md€ de dette souveraine française.
 
 La valeur de réalisation pour l’année 2024 sera connue dans le courant du 1er semestre 2025. La valeur inscrite dans le RAP correspond au résultat provisoire à la fin du 3e trimestre 2024. Pour cette même raison, la valeur définitive de l’indicateur en 2023 a été actualisée (18,2 %) par rapport à la valeur publiée dans le RAP 2023 (17,9 %).
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2277,7 +2215,6 @@ La valeur de réalisation pour l’année 2024 sera connue dans le courant du 1e
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -2324,7 +2261,6 @@ La valeur de réalisation pour l’année 2024 sera connue dans le courant du 1e
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -2355,7 +2291,6 @@ La valeur de réalisation pour l’année 2024 sera connue dans le courant du 1e
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -2414,7 +2349,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 <!-- tableau id=p081-t493 pages=81 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
@@ -2427,7 +2361,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2468,7 +2401,6 @@ Le programme 145 a bénéficié en 2024 de reports de crédits non consommés en
 Une ouverture de crédits à hauteur de 35 245 000 € en AE et en CP est intervenue via le décret n° 2024-885 du 30 août 2024 portant ouverture et annulation de crédits, pris en application de l’article 11 de la LOLF (annulation sur la dotation « Dépenses accidentelles et imprévisibles » de la mission « Crédits non répartis » et ouverture sur le programme 145 de la mission « Engagements financiers de l’État »)
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 <!-- tableau id=p083-t176 pages=83 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -2484,7 +2416,6 @@ Une ouverture de crédits à hauteur de 35 245 000 € en AE et en CP est in
 Une réserve de précaution de 3 908 648 € en AE et en CP a été constituée en début d’année, correspondant à 5,5 % des crédits ouverts en loi de finances initiale. Le dégel total de la réserve est intervenu en cours de gestion 2024.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2520,7 +2451,6 @@ Une réserve de précaution de 3 908 648 € en AE et en CP a été constituée 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 ### Justification par action
 
@@ -2556,7 +2486,6 @@ Les dépenses de fonctionnement de l’action 01 concernent les frais de gestion
 - 0,40 M€ la rémunération, dans le cadre d’un marché public, de la prestation de la SGFGAS chargée de verser les primes d’épargne-logement aux établissements bancaires et de centraliser l’information portant notamment sur la répartition en nombre et en montant des primes d’épargne-logement demandées, versées et restituées au titre des PEL et des CEL. Cette dépense est corrélée au niveau de primes versées aux établissements bancaires. Elle englobe les frais du dernier trimestre de l’année 2023 ainsi que ceux des trois premiers trimestres 2024 et générés par la gestion quotidienne des primes d’épargne-logement (dépenses courantes de personnel, dépenses informatiques, dépenses de matériel ainsi que dépenses liées aux charges fixes supportées par la SGFGAS et dont une quote-part est imputée sur la gestion des primes d’épargne-logement) ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 - 0,49 M€ les frais de gestion de la SGFGAS au titre de son rôle dans l’animation réglementaire, les traitements statistiques et le contrôle des opérations de l’épargne logement. Ces frais ont augmenté par rapport à 2023 (0,32 M€), dans un contexte de regain d’intérêt des épargnants dans la mobilisation de leurs produits d’épargne-logement engendrant une mobilisation accrue des personnels de la SGFGAS pour répondre aux questions des établissements de crédit et nécessitant un renforcement des contrôles opérés. .
 
@@ -2575,7 +2504,6 @@ Avec un encours global d’épargne-logement de 264 Md€, 2024 confirme la bais
 - pour les PEL : une baisse régulière de l’encours sur la même période (296 Md€ en 2021 et 228 Md€ en 2024).
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 <!-- tableau id=p087-t167 pages=87 -->
 - **Titre** : ACTION 02 – Instruments de financement du logement
@@ -2613,7 +2541,6 @@ Les dépenses du titre 3 regroupent :
 # PROGRAMME 355 : Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs)
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2630,7 +2557,6 @@ Les crédits du programme correspondent aux charges d’intérêt résultant de 
 Le responsable du programme est le directeur général du Trésor, auquel est rattachée l’Agence France Trésor (AFT), service à compétence nationale chargé de la gestion des emprunts et de la trésorerie de l’État. L’AFT assure la mise en paiement des échéances de la dette reprise de SNCF Réseau. Les crédits de ce programme sont évaluatifs, comme pour la charge sur la dette d’État, car une partie des emprunts est à taux variables ou indexée sur l’inflation. La charge budgétaire sur ces emprunts dépend de l’évolution des taux d’intérêt ou de l’inflation, qui ne sont pas sous le contrôle de l’administration.
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 ## Présentation des crédits
 
@@ -2665,7 +2591,6 @@ Le responsable du programme est le directeur général du Trésor, auquel est ra
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -2706,7 +2631,6 @@ Le responsable du programme est le directeur général du Trésor, auquel est ra
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -2728,7 +2652,6 @@ Le responsable du programme est le directeur général du Trésor, auquel est ra
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2755,7 +2678,6 @@ Le responsable du programme est le directeur général du Trésor, auquel est ra
 Les crédits exécutés sont un peu supérieurs aux crédits évaluatifs ouverts en loi de finances en raison de prêts à taux variables dans la dette SNCF Réseau reprise par l’État. Les crédits du programme étant évaluatifs et non limitatifs, ce dépassement n’a pas empêché l’engagement des dépenses dues. En tout état de cause, l’écart sur ces crédits évaluatifs est très faible.
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 <!-- tableau id=p095-t136 pages=95 -->
 - **Titre** : PASSAGE DU PLF A LA LFI
@@ -2768,7 +2690,6 @@ Les crédits exécutés sont un peu supérieurs aux crédits évaluatifs ouverts
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2804,7 +2725,6 @@ Les crédits exécutés sont un peu supérieurs aux crédits évaluatifs ouverts
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 ### Justification par action
 
@@ -2845,7 +2765,6 @@ La structure à fin 2024 des engagements est présentée ci-après, par type d�
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Ventilation par année d’échéance du principal de la dette de SNCF Réseau reprise par l’État
 
@@ -2856,7 +2775,6 @@ Source : AFT - dette de SNCF Réseau reprise par l’État
 # PROGRAMME 336 : Dotation du Mécanisme européen de stabilité
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2887,7 +2805,6 @@ Les interventions du MES sont subordonnées à une stricte conditionnalité, ada
 Le MES repose sur un capital souscrit par les États membres de l’Union européenne dont la monnaie est l’euro, selon une clé de contribution fixée à l’annexe I du traité instituant le MES. Pour la France, cette clef est légèrement supérieure à 20 % et diminuera marginalement lors du paiement complémentaire de la souscription au capital du MES par la Lettonie (1er janvier 2026) puis la Lituanie (1er janvier 2027) qui bénéficient, comme prévu par le Traité instituant le MES, d’une période temporaire de correction pour douze ans à compter de leur adhésion au MES. En cas d’adhésion de la Bulgarie à la zone euro et par la même occasion au Mécanisme européen de stabilité (date cible à fin 2024 : 1er janvier 2026), la part de la France au capital du MES sera là-aussi conduite à diminuer, par effet de hausse du capital total du MES au dénominateur. Le capital autorisé du MES s’élève actuellement à 704,8 Md€, et se compose de parts libérées (80,5 Md€) et de parts appelables (624,3 Md€). La souscription de la France au capital autorisé est ainsi de 142,3 Md€, dont 16,3 Md€ de parts libérées.
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 Le MES dispose d’une capacité d’engagement de 500 Md€, dont 77,9 Md€ déjà utilisés en tenant compte des remboursements ayant eu lieusur l’ensemble de l’année 2024.
 
@@ -2918,7 +2835,6 @@ L’accord intergouvernemental signé les 27 janvier et 8 février 2021 acte pri
 La souscription de la France aux parts libérées du capital autorisé du MES, d’un montant total de 16,3 Md€, a été versée en cinq tranches de 3,3 Md€ chacune. Les deux premières tranches ont été versées le 11 octobre 2012, la troisième tranche le 29 avril 2013, la quatrième le 31 octobre 2013 et la cinquième le 29 avril 2014. Le capital libéré versé par la France a également varié de manière marginale à la suite de la fin de la période de transition de certains États membres fondateurs du MES qui avaient bénéficié, en raison de critères économiques, d’une correction temporaire de leur contribution au capital du MES durant douze ans à compter de la date d’adoption de l’euro. Afin de doter rapidement le MES de l’ensemble de son capital, les autres États membres (dont la France) ont alors contribué temporairement davantage au capital du MES. Le remboursement des avances a été effectué à la fin des périodes de transition, soit en janvier 2019 pour la Slovénie (avec un versement reçu par la France de 7,2 M€), en janvier 2020 pour Malte (versement reçu de 2,9 M€), en janvier 2021 pour la Slovaquie (versement reçu de 27,6 M€) et en janvier 2023 pour l’Estonie (versement reçu de 11,4 M€).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
 Les périodes de transition accordées à la Lettonie (2014-2026), à la Lituanie (2015-2027) et à la Croatie (2023-2035) n’ont pas donné lieu à de telles avances en capital de la part des autres États membres. Elles donneront toutefois lieu à une diminution marginale de la clef de contribution au capital des autres États membres par simple effet de hausse du capital total du MES au dénominateur.
 
@@ -2935,7 +2851,6 @@ Durant l’année 2022, le resserrement de la politique monétaire de la BCE s�
 Le MES demeure engagé dans le financement de trois programmes d’assistance financière, au bénéfice de l’Espagne (programme terminé en 2013 ; montant de 41,3 Md€ déboursé, dont 11,7 Md€ d’encours à fin 2024), de Chypre (programme terminé en 2016 ; montant de 6,3 Md€ déboursé) et de la Grèce (programme terminé en 2018 ; montant de 61,9 Md€ déboursé, dont 59,8 Md€ d’encours à fin 2024). L’encours de prêt total du MES au 31 décembre 2024 est de 77,9 Md€.
 
 <!-- p. 103 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 103 -->
 
 ## Présentation des crédits
 
@@ -2981,7 +2896,6 @@ Le MES demeure engagé dans le financement de trois programmes d’assistance fi
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p104-t164 pages=104 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -3006,7 +2920,6 @@ Le MES demeure engagé dans le financement de trois programmes d’assistance fi
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
 ## Justification au premier euro
 
@@ -3039,7 +2952,6 @@ Le MES demeure engagé dans le financement de trois programmes d’assistance fi
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3075,7 +2987,6 @@ Le MES demeure engagé dans le financement de trois programmes d’assistance fi
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 ### Justification par action
 
@@ -3103,7 +3014,6 @@ Aucune dépense n’est intervenue en 2024.
 # PROGRAMME 338 : Augmentation de capital de la Banque européenne d'investissement
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3120,7 +3030,6 @@ Depuis l’année 2020, marquée d’une part par la sortie du Royaume-Uni de l�
 En 2024, aucune dépense n’est intervenue sur le programme 338.
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 ## Présentation des crédits
 
@@ -3166,7 +3075,6 @@ En 2024, aucune dépense n’est intervenue sur le programme 338.
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p112-t164 pages=112 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -3191,7 +3099,6 @@ En 2024, aucune dépense n’est intervenue sur le programme 338.
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 ## Justification au premier euro
 
@@ -3224,7 +3131,6 @@ En 2024, aucune dépense n’est intervenue sur le programme 338.
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3260,7 +3166,6 @@ En 2024, aucune dépense n’est intervenue sur le programme 338.
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
 ### Justification par action
 
@@ -3288,7 +3193,6 @@ Aucune dépense n’est intervenue en 2024.
 # PROGRAMME 344 : Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3317,7 +3221,6 @@ Le fonds de soutien est devenu pleinement opérationnel fin novembre 2014 après
 Ce transfert a été juridiquement acté par une délégation de gestion signée le 13 novembre 2017 (publication au journal officiel du 18 novembre 2017) entre le Ministre de l’Économie et des Finances et le Ministre de l’Action et des Comptes publics.
 
 <!-- p. 119 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 119 -->
 
 ##### Constats et évolutions au 31 décembre 2024
 
@@ -3345,7 +3248,6 @@ Ainsi, au 31 décembre 2024, le fonds de soutien assure la gestion de 999 prêts
 Les axes principaux de travail seront, pour les années à venir :
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLRG – RAP – Budget général / Budget annexe -->
 
 - la poursuite du versement des échéances dans le cadre du dispositif d’aide au titre du remboursement anticipé ;
 
@@ -3360,7 +3262,6 @@ Les axes principaux de travail seront, pour les années à venir :
 ##### INDICATEUR 1.1 : Part (en nombre) des rejets de virement
 
 <!-- p. 121 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 121 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3395,7 +3296,6 @@ La notion de rejet de virement fait référence à deux notions :
 Comme attendu dans les prévisions et conformément à l’objectif fixé à l’Agence de services et de paiement, aucun rejet de virement n’a été enregistré au cours de la gestion 2024 pour les 567 virements effectués. Cet indicateur permet ainsi d’attester de la qualité du service rendu aux entités bénéficiaires et de l’efficacité de la gestion.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -3443,7 +3343,6 @@ Comme attendu dans les prévisions et conformément à l’objectif fixé à l�
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 123 -->
 
 <!-- tableau id=p123-t164 pages=123 -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -3484,7 +3383,6 @@ Comme attendu dans les prévisions et conformément à l’objectif fixé à l�
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -3525,7 +3423,6 @@ Comme attendu dans les prévisions et conformément à l’objectif fixé à l�
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 125 -->
 
 ## Justification au premier euro
 
@@ -3560,7 +3457,6 @@ Concernant les crédits de paiement (CP), un montant de 187,669 M€ a été ouv
 À noter : 11,5 M€ d’AE initialement non affectées ont été techniquement désengagées en 2024 pour permettre l’engagement de ces AE « fléchées » fonds de concours. L’opération est donc neutre budgétairement sur le montant total des AE dont a bénéficié le programme.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p126-t136 pages=126 -->
 - **Titre** : PASSAGE DU PLF A LA LFI
@@ -3598,12 +3494,10 @@ Remarque : un versement partiel des fonds de concours au titre de la gestion 202
 Outre la réserve de précaution d’un montant de 11,237 M€ en CP, le programme 344 a fait l’objet de gels de crédits au cours de l’année 2024 à hauteur respectivement de 3,371 M€ en début de gestion, 6,621 M€ en juillet et 0,529 M€ en novembre.
 
 <!-- p. 127 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 127 -->
 
 Suite à l’annulation en décembre 2024 des crédits mis en réserve, la réserve disponible en fin de gestion était donc nulle.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3639,7 +3533,6 @@ Suite à l’annulation en décembre 2024 des crédits mis en réserve, la rése
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 129 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 129 -->
 
 Au global, ce sont 3 milliards d’euros d’engagements qui ont été ouverts sur le fonds de soutien, dont 50 M€ ouverts en loi de finances initiale 2014, 1,427 Md€ en loi de finances initiale pour 2015 et 1,5 milliard d’euros en loi de finances rectificative pour 2015, le reste provenant d’attributions de fonds de concours à hauteur 11,5 M€ par année depuis 2014 (soit au total 126,50 M€). Ces engagements sont suffisants pour couvrir, sur la durée de vie du fonds jusqu’en 2028, le versement de l’ensemble des aides notifiées.
 
@@ -3654,7 +3547,6 @@ a) 177,411 M€ ont été consommés au titre de la convention signée avec l’
 Au total, le montant d’engagements non couverts par des paiements au 31 décembre 2024 s’élève à 865,43 M€. Ce reliquat permettra de couvrir les crédits de paiements nécessaires aux versements des aides au titre des années 2025 à 2028.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -3692,7 +3584,6 @@ En matière d’autorisations d’engagements : une consommation d’AE à haute
 En matière de crédits de paiement : la consommation de CP s’élève à 38 335,38 €, répartis comme suit :
 
 <!-- p. 131 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 131 -->
 
 - règlement des prestations réalisées par la Banque de France à hauteur de 30 000,00 € au titre de la période 2023-2024 ;
 
@@ -3719,7 +3610,6 @@ Au 1er janvier 2024, l’ASP bénéficiait d’un solde de trésorerie de 3,426 
 En conséquence, l’ASP disposera au 1er janvier 2025 d’un solde de trésorerie à hauteur de 2,397 M€ pour le règlement des échéances d’aide en début d’année 2025.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3741,7 +3631,6 @@ En conséquence, l’ASP disposera au 1er janvier 2025 d’un solde de trésorer
 # PROGRAMME 369 : Amortissement de la dette de l'État liée à la covid-19
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3766,7 +3655,6 @@ Le responsable du programme est le directeur général du Trésor. L’AFT, serv
 ##### INDICATEUR 1.1 : Taux de réalisation de l'objectif annuel inscrit dans l'échéancier
 
 <!-- p. 135 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 135 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3795,7 +3683,6 @@ L’atteinte de l’indicateur permet de vérifier que le montant des crédits d
 L’échéance prévue pour 2024, de 6,5 Mds€, a été versée à la CDP qui a procédé aux amortissements de dette de même montant.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -3841,7 +3728,6 @@ L’échéance prévue pour 2024, de 6,5 Mds€, a été versée à la CDP qui a
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 137 -->
 
 <!-- tableau id=p137-t164 pages=137 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CREDITS DE PAIEMENT
@@ -3870,7 +3756,6 @@ L’échéance prévue pour 2024, de 6,5 Mds€, a été versée à la CDP qui a
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -3903,7 +3788,6 @@ L’échéance prévue pour 2024, de 6,5 Mds€, a été versée à la CDP qui a
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 139 -->
 
 ### Dépenses pluriannuelles
 
@@ -3939,7 +3823,6 @@ L’échéance prévue pour 2024, de 6,5 Mds€, a été versée à la CDP qui a
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -3963,7 +3846,6 @@ La dotation est ajustée au fur et à mesure de l’amortissement, à la hausse 
 - ii) si la croissance prévue en PLF de l’année n est négative : pas de dotation. Le P369 abonde le compte d’affectation spéciale « Participations financières de l’État » (programme 732) à partir duquel est réalisé le versement à la CDP. Le P732 a ainsi vocation à abonder la CDP dans le cadre de l’amortissement de la dette Covid. En 2024, 6,5 Md€ ont été versés à la CDP et employés par celle-ci pour amortir de la dette.
 
 <!-- p. 141 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 141 -->
 
 <!-- tableau id=p141-t157 pages=141 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE

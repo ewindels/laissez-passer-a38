@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Infographies de la mission Anciens combattants, mémoire et liens avec la Nation
 
@@ -45,14 +44,12 @@ errata: []
 Source : données Farandole pour les crédits budgétaires et voies et moyens Tome II du PLF 2019 pour les dépenses fiscales
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 ###### Graphique n° 2 : Crédits budgétaires de la mission Anciens combattants, mémoire et liens avec la Nation - exécution 2018 (CP, en M€)
 
 Source : données Farandole
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -67,7 +64,6 @@ Le programme 169 « reconnaissance et réparation en faveur du monde combattant 
 La place du programme 158 au sein de la mission est très modeste (101 M€ soit 4% des crédits) même si l’indemnisation des victimes des persécutions antisémites et de la barbarie constitue une politique très sensible. Ce programme est confié au Premier ministre, ce qui en fait une mission interministérielle partagée entre ce dernier et la ministre des armées.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 La gestion ne soulève pas de question particulière avec un taux d’exécution des crédits disponibles de 99% et un niveau d’annulation de crédits très faible (22,51 M€). Pour autant, la trésorerie disponible du CAS Pensions pour la retraite du combattant et les pensions militaires d’invalidité et des victimes de guerre (PMIVG), qui atteint 33 M€ en fin d’année, doit impérativement être prise en compte pour établir la budgétisation de l’exercice 2019 même si comme le souligne la direction du budget « il s’agit d’un montant faible au regard du total des crédits du programme ». Enfin, la réserve a été entièrement levée ce qui montre, cette année encore, le caractère très artificiel de ce gel de crédits alors même qu’il concerne, pour l’essentiel, des dépenses de guichet dont l’exécution a un caractère obligatoire.
 
@@ -76,7 +72,6 @@ Aux crédits budgétaires, il faut rajouter a minima et selon le calcul réalis�
 Au terme de cette instruction, la Cour formule cinq recommandations, dont trois d’entre elles ont déjà été émises en 2017 et une n’a pas été reconduite. Il s’agit de la recommandation n°1 de la NEB 2017 : « examiner les conditions de transfert des crédits des « pensions militaires d’invalidité et des victimes de guerre », acquises à titre militaire, du programme 169 vers le programme 212 de la mission « Défense », sur lequel sont déjà imputées les dépenses d’accidents du travail et de maladies professionnelles du personnel civil du ministère (SGA et direction du budget - PLF 2019) ». Cette recommandation avait été formulée à la suite du constat que, lors d’un accident, un même fait générateur pouvait conduire à un traitement budgétaire et financier différent selon que la victime est civile ou militaire. Cette année, la Cour estime que ce sujet, qui n’a pas d’enjeu de dépenses budgétaires, ne relève plus d’une recommandation formelle même si le besoin d’examiner une telle différence de traitement demeure.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # Liste des recommandations
 
@@ -91,7 +86,6 @@ Au terme de cette instruction, la Cour formule cinq recommandations, dont trois 
 #### Recommandation n° 5 (SGG et DB ; 2020) : rattacher les dépenses fiscales afférentes aux exonérations des indemnités versées aux victimes des essais nucléaires français et à leurs ayants droit au programme 129 « coordination du travail gouvernemental » de la mission « direction de l'action du Gouvernement », placée sous le contrôle du Premier ministre.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 ## Sommaire
 
@@ -114,7 +108,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2017... 45 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2018 ......................................................................... 46
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -133,7 +126,6 @@ Cette mission présente les caractéristiques suivantes :
 [^1]: 1 L’article 49 supprime la condition de nationalité de l’article L.113-6 du CPMIVG suite à la décision n°2015-530 QPC du 23mars 2016 et celle du Conseil d’État n°387277 du 22 juillet 2016 ; l’article 51 prévoit le transfert des contentieux des pensions militaires d’invalidité (PMI) vers les juridictions de droit commun ; le rapport annexé indique i) l’importance d’affermir le lien entre la jeunesse et les armées (3.1.4.2) et ii) précise qu’une évaluation des dispositifs du droit à reconnaissance et à réparation sera conduite (3.1.4.3) ; enfin l’article 3 souligne que la programmation des crédits pour la mission défense n’inclut pas les crédits d’un futur service national universel (SNU).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 -elle comprend une masse fiscale composée de six mesures dont l’évaluation du montant représenterait 743 M€, soit près de 30% des crédits budgétaires de la mission.
 
@@ -146,7 +138,6 @@ Enfin, l’architecture comptable de la mission est stable depuis 2011. Aujourd�
 [^2]: 2 Voir annexe 8 pour une proposition de maquette.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -166,7 +157,6 @@ Enfin, l’architecture comptable de la mission est stable depuis 2011. Aujourd�
 La programmation initiale en loi de finances initiale pour 2018 (LFI 2018) a connu des ajustements à la baisse de -3% par rapport à la loi de finances initiale pour 2017, qui s’élevait à 2 436 M€ (cf. graphique n°3).
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 ###### Graphique n° 3 : De la LFI 2017 à la LFI 2018
 
@@ -181,7 +171,6 @@ Les deux mesures nouvelles pérennes (6,55 M€) portent sur l’harmonisation d
 [^3]: 3 18 ETPT du service central des rapatriés (SCR) transféré à l’ONAC-VG et un personnel en provenance du Conseil national des communes « Compagnon de la Libération ». 4 En provenance du programme 216 « conduite et pilotage des politiques intérieures ». 5 En provenance du programme 129 « coordination du travail gouvernemental ».
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Enfin, le tendanciel ajuste à la baisse la programmation initiale 2018 de -85,4 M€. Les trois programmes de la mission sont concernés par cette baisse mais elle provient essentiellement (80%) de la diminution du nombre de bénéficiaires de la pension militaire d’invalidité (PMI). Le détail des mesures est le suivant :
 
@@ -198,7 +187,6 @@ La mission a bénéficié de trois mouvements de crédits supplémentaires pour 
 [^6]: 6 Il s’agit d’une revalorisation du taux des pensions de réversion des PMI au profit des conjoints survivants, liquidées avant le 3 août 1962 (passage du taux prévu pour le soldat au taux du grade). Les pensions de réversion des PMI au profit des conjoints survivants sont ainsi harmonisées au même taux, indépendamment de la date de liquidation avant ou après le 3 août 1962. Le taux d’harmonisation retenu est celui de la pension de réversion des PMI au profit des conjoints survivants, liquidées après le 3 août 1962, soit le taux du grade. 7 Allocation instituée par l’article 133 de la loi de finances pour 2016 et versée au profit des conjoints et ex-conjoints des anciens membres des formations supplétives.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 <!-- tableau id=p013-t217 pages=13 -->
 - **Titre** : Tableau n° 2 :  Mouvements de crédits budgétaires supplémentaires à ceux ouverts en LFI 2018 en M€
@@ -222,7 +210,6 @@ En fin d’année 2018, des annulations de crédits9 ont été décidées à hau
 [^8]: 8 Une mise en réserve de 3% des crédits budgétaires hors titre 2 avec une réduction pour la réserve des opérateurs, 0,5% sur les crédits budgétaires de Titre 2. 9 Loi n°2018-1104 du 10 décembre 2018 de finances rectificative pour 2018.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Tableau n° 3 : Constitution et utilisation de la réserve sur la mission
 
@@ -233,7 +220,6 @@ L’utilisation de la réserve au cours de l’exercice 2018 est très hétérog
 À la suite de ces ajustements, les crédits disponibles sur la mission anciens combattants pour l’année 2018 sont de 2 441,9 M€. Ils seront consommés à hauteur de 2 432,8 M€.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 ###### Graphique n° 4 : De la LFI 2018 à l’exécution 2018 (CP, en M€)
 
@@ -246,7 +232,6 @@ Source : Cours des comptes, données Farandole
 L’exécution 2018 de la mission anciens combattants est inférieure de 3% à celle de l’année précédente. Elle représente 98,9% des crédits de la loi de finances, ce qui est un taux de consommation des crédits budgétaires très élevé.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : Exécution 2017-2018 (Mds €)
 
@@ -263,7 +248,6 @@ La comparaison entre l’exécution des crédits 2017 et 2018 montre une baisse 
 [^10]: 10 Respectivement -1,8 M€ et -0,6 M€. 11 Décret n°99-778.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 ##### 1.3.2 Les dépenses par catégorie
 
@@ -284,7 +268,6 @@ Le deuxième poste de dépense de la mission est le titre 3 avec 94,2 M€ de cr
 [^12]: 12 ONAC-VG, INI et CNCCL.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ‐ une baisse de 4% des crédits exécutés par rapport à la programmation initiale, qui résulte de deux annulations des réserves de précaution13 et des difficultés de facturation rencontrées par la DSNJ.
 
@@ -305,7 +288,6 @@ Enfin, la mission est adossée à trois opérateurs qui disposent chacun de cré
 [^13]: 13 La réserve de précaution de 1,3 M€ sur le P167 et la réserve de précaution de l’ONAC-VG sur le P 169. 14 Article 6 de la loi n°2010-1645 du 28 décembre 2010 pour l’année 2012, l’article 11 de la loi n°2012-1558 du 31 décembre 2012 pour les années 2013 et 2014, l’article 13 de la loi n°2014-1653 du 29 décembre 2014 pour les années 2015 à 2017 et l’article 15 de la loi n’2018-32 du 22 janvier 2018 pour l’année 2018.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -326,7 +308,6 @@ En revanche, les dépenses obligatoires, au sens de l’article 95 du décret n�
 [^15]: 15 2 M€ en AE et 3 M€ en CP par arrêtés du 5 mars 2018, n°3 du 29 mars 2018 et n°5 du 29 mars 2018. 16 0,08 M€ en AE et 1,36 M€ en CP.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -345,7 +326,6 @@ Source : Cour des comptes, données Farandole
 [^17]: 17 37 € par dossier.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Ce programme assure le financement des trois dispositifs d’intervention suivants :
 
@@ -373,7 +353,6 @@ Depuis 2008, ces trois dispositifs ont représenté une indemnisation cumulée d
 La ventilation financière entre ces trois dispositifs fait apparaître une part majoritaire au profit des dispositifs d’indemnisation des orphelins des victimes de persécutions antisémites et d’actes de barbarie. Les dépenses de ces derniers dispositifs sont stabilisées, depuis plusieurs années, à leur niveau actuel.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 ##### 2.1.2 L’architecture budgétaire
 
@@ -394,7 +373,6 @@ Ce programme est composé essentiellement de crédits de titre 6 (57 %) et de ti
 [^18]: 18 Les similitudes sont : instruction par le même opérateur (ONAC-VG), modalités d’indemnisation sous forme de rente (même revalorisation automatique annuelle) ou de capital (montant légèrement différent), nature des bénéficiaires (orphelins de victimes). 19 Dispositif P158-99 et P158-2000.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Tableau n° 5 : Ventilation par titre des crédits budgétaires du programme 167 exécutés en 2018 (CP en %)
 
@@ -407,7 +385,6 @@ Les crédits de fonctionnement du programme concernent principalement (80%) les 
 ‐ pour la politique de mémoire, la sous-consommation en CP provient essentiellement de l’annulation de la réserve de précaution du programme 167 portée intégralement par l’action 02, en raison d’un moindre besoin de financement constaté en gestion.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 Les crédits du titre II de la mission anciens combattants ayant été regroupés en 2015 sur le programme 212 de la mission défense, le responsable du programme 167 ne pilote pas la masse salariale de la DSNJ.
 
@@ -422,7 +399,6 @@ Source : DAF ministère des armées
 Pour autant, le programme 167 ne couvre pas l’ensemble des coûts de la JDC. D’autres crédits budgétaires provenant de la mission « Défense » concourent au financement de la journée défense et citoyenneté, dont les crédits du programme 167 ne représentent que 13 %. Le coût budgétaire global de la JDC oscille entre 105 M€ et 111 M€ par an (hors pensions). Le ministère des armées indique que « la DSNJ a mis en œuvre dans Chorus, en 2018, une comptabilité analytique qui établit le coût moyen de la JDC. Celui-ci intègre les coûts de masse salariale afférents et va progressivement prendre en compte les coûts de soutiens mutualisés financés sur des crédits budgétaires de la mission Défense au fur et à mesure de la mise en œuvre des modèles de coûts des directions et services concernés ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### 2.2.3 La politique de mémoire : les commémorations du centenaire de la fin de la Première Guerre mondiale
 
@@ -437,7 +413,6 @@ Cette politique publique comprend de nombreux dispositifs qui pourraient être r
 La direction des patrimoines, de la mémoire et des archives (DPMA) est en charge de la politique de mémoire. Elle s’appuie sur l’ONAC-VG, qui a principalement la charge du tourisme de mémoire (12,43 M€ en 2018), du GIP20 en charge de la commémoration de la Grande guerre 20 Créé par l’arrêté du 23 décembre 2015.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 (8 M€ en 2018) et des postes diplomatiques concernés par les sites situés à l’étranger (2 M€ en 2018). Il est prévu de mettre fin à la mission du centenaire de la Première Guerre mondiale au plus tard le 31 décembre 2019.
 
@@ -456,7 +431,6 @@ Le titre 3 représente 3% des crédits du programme (77 M€). Ils correspondent
 Le programme comporte un très faible montant de titre 7 (0,8 M€).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Enfin, les dépenses d’intervention du P169, qui représentent plus de 91% de la mission (2,2 Md€), sont très majoritairement destinées à financer des dépenses de « dispositif de guichet », s’inscrivant dans le cadre de la mise en œuvre des dispositions législatives et règlementaires CPMIVG. Il est possible de les regrouper en six catégories parmi lesquelles trois21 représentent 2 047 M€. Le graphique n°10 détaille cette répartition :
 
@@ -471,7 +445,6 @@ Le paiement des pensions militaires d’invalidité, de la retraite du combattan
 [^21]: 21 La pension militaire d’invalidité (1070 M€), la retraite du combattant (740 M€) et la majoration de la rente mutualiste (237 M€). 22 Retraite du combattant (11,93 M€) et pension militaire d’invalidité (21,05 M€).
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 ##### 2.3.2 La pension militaire d’invalidité et ses droits accessoires
 
@@ -486,7 +459,6 @@ Le dispositif a fait l’objet de deux revalorisations en 2018 :
 [^23]: 23 28% perçoivent une PMI à titre d’ayant cause (conjoint, orphelin ou ascendant). 24Un taux était prévu pour le soldat si la radiation des contrôles intervenait avant le 3 août 1962 et un taux au grade si la radiation intervenait après ; l’article 125 de la loi n°2017-1837 du 30 décembre 2017 de finances pour 2018 harmonise au taux du grade.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t218 pages=30 -->
 - **Titre** : Tableau n° 7 :  Les revalorisations du point d’indice PMI par l’arrêté du 9 novembre 2018
@@ -513,7 +485,6 @@ Le montant des crédits budgétaires au profit de la retraite du combattant est 
 [^25]: 25 Article L. 212-1 CPMIVG. 26 Article L. 213-1 CPMIVG. 27 Articles L. 251-1 à L. 251-4 du CPMIVG. 28 Article L. 232-1 CPMIVG. 29 Articles L4123-5, R. 3417-3, D. 4123-6 et suivants du code de la défense.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 Sous l’effet de ces mesures, la retraite du combattant a été ainsi revalorisée trois fois au titre de l’année 2017.
 
@@ -540,7 +511,6 @@ Les rentes mutualistes sont financées par le programme 169. 341 000 crédirenti
 [^30]: 30 Voir annexe 5.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 À cette occasion, la Cour réitère les recommandations qu’elle a formulées au secrétaire général pour l’administration du ministère des armées lors du contrôle de cette allocation, qui sont les suivantes :
 
@@ -561,7 +531,6 @@ Les dispositifs en faveur des rapatriés sont regroupés au sein d’une action 
 [^31]: 31 Article 6 de la loi n°2005-158 du 23 février 2005 ; il a été actualisé par l’article 223 de la loi n°2018-1317 du 28 décembre 2018. La décision n°2010-93 QPC la déclare conforme à la Constitution.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 ‐ Enfin, un dernier sous-ensemble comprend des mesures diverses en faveur des rapatriés et des anciens supplétifs.
 
@@ -578,7 +547,6 @@ Concernant les subventions versées aux associations, la Cour recommande de s’
 [^32]: 32 Article 1er du décret n°2003-167. 33 Article 133 de la loi n°2015-1785 du 29 décembre 2015 de finances pour 2016. 34 Article L. 611-3 1° CPMIVG. 35 Article 7 de l’arrêté du 6 avril 2018.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ##### 2.3.7 L’architecture budgétaire
 
@@ -591,7 +559,6 @@ La direction du budget indique que « la mise en place d’une action pour chaqu
 #### Recommandation n° 1. (SGG et SGA, 2020) : revoir la ventilation en action et sous-action de l’architecture budgétaire des programmes de la mission.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 # 3 AUTRES ÉLÉMENTS EN VUE DE L’ÉVALUATION BUDGÉTAIRE D’ENSEMBLE
 
@@ -610,7 +577,6 @@ Selon les documents annexés aux lois de finances, les dépenses fiscales de la 
 Les dépenses fiscales de la mission anciens combattants sont détaillées par mesure dans le tableau ci-après :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t206 pages=36 -->
 - **Titre** : Tableau n° 9 : Les dépenses fiscales de la mission en M€
@@ -633,7 +599,6 @@ Le ministère n’a pas considéré opportun de modifier les mesures fiscales ac
 [^36]: 36 En 2016, la demi-part a été accordée aux contribuables de 74 ans au lieu de 75 ans. Cette réduction d’une année du critère d’âge a entrainé en 2017 un surcoût annuel de 30M€.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 ##### 3.1.2 Les caractéristiques des dépenses fiscales
 
@@ -646,7 +611,6 @@ La typologie de ces dépenses fiscales fait apparaître les caractéristiques su
 ‐ L’évaluation partielle : seules quatre dépenses fiscales de la mission font l’objet d’une évaluation chiffrée ; elles concernent toutes les dépenses fiscales rattachées à l’impôt sur le revenu pour 743 M€ ; les deux dépenses fiscales rattachées aux droits d’enregistrement et de timbre sont soit non évaluées soit négligeables dans leur montant42 ; le 37 Dépenses fiscales n°110103, n°100101, n°120126 et n°120143. 38 Dépenses fiscales n°120126, n°120143 et n°520108. 39 Dépense fiscale n°100101. 40 Dépense fiscale n°520302. 41 Dépense fiscale n°110103. 42 Le plafonnement à 305 € du montant de la dépense fiscale n°520108 relative à la réduction des droits de mutation en raison de la qualité du donataire et de l’héritier du donataire est un facteur qui peut expliquer le caractère négligeable du montant total de cette dépense fiscale, inférieur à 0,5 M€.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ministère des armées estime que l’évaluation des dépenses fiscales relève exclusivement de la direction de la législation fiscale sur la base des déclarations déposées par les contribuables.
 
@@ -657,7 +621,6 @@ ministère des armées estime que l’évaluation des dépenses fiscales relève
 [^43]: 43 Pour chaque dépense chiffrée, la fiabilité de l’estimation est précisée depuis le PLF 2006. Elle peut être « très bonne » ou « bonne ». Le chiffrage peut également constituer un simple ordre de grandeur. Enfin, un non chiffrage est aussi possible.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 ###### Graphique n° 12 : La répartition des trois principales dépenses fiscales de la mission en 2018
 
@@ -666,7 +629,6 @@ Source : Tome II PLF 2018 voies et moyens
 Les six dépenses fiscales de la mission sont uniquement rattachées au programme 169. Pour autant, les indemnisations perçues par les bénéficiaires au titre des trois dispositifs du programme 158 font l’objet d’une exonération d’imposition sur le revenu, dont le montant est inclus dans la mesure n°120126, et rattachée au programme 169. La part d’exonération relative aux trois dispositifs précités doit être individualisée et rattachée au programme dont ils relèvent.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : Dépenses budgétaires et fiscales par programme en 2018 (M€)
 
@@ -681,7 +643,6 @@ Concernant le rattachement des dépenses fiscales propres au programme 158, le s
 Pour mémoire, la mission bénéficie également de « dépenses sociales » qui constituent de moindres recettes pour la loi de financement de la sécurité sociale, notamment par exclusion de certaines allocations de l’assiette de la contribution sociale généralisée prévue par l’article
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 L. 136-1 du code de la sécurité sociale. Si le ministère des armées n’est pas en mesure de recenser et de chiffrer chacune de ces mesures, il serait souhaitable qu’il engage une démarche à ce sujet en envisageant la mise en place d’une « conférence sociale » à l’instar des conférences fiscales.
 
@@ -705,7 +666,6 @@ Les opérateurs ne bénéficient d’aucune taxe affectée et l’essentiel des 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Le montant global de la subvention pour charges de service public (SCSP) en 2018, pour les trois opérateurs, s’est élevée à 71,1 M€, en augmentation de 2% par rapport à l’exécution 2017. Cette hausse provient d’un effet de périmètre avec le rattachement du service central des rapatriés sur le programme 169. Ce transfert, issu du programme 126, augmente44 d’autant la SCSP de l’ONAC-VG. La légère baisse (-0,4%) du montant total de la SCSP constatée en exécution 2018 provient de l’absence de levée de la réserve de précaution de l’ONAC-VG45, ce qui réduit les crédits ouverts de 0,6 M€, et la réouverture du musée attaché à l’Ordre de la Libération (+0,3 M€).
 
@@ -731,7 +691,6 @@ Les effectifs et la masse salariale associée figurent dans le tableau ci-après
 [^44]: 44 Cette augmentation de SCSP comprend la masse salariale des 18 ETPT (y compris la contribution au CAS pensions) du service central des rapatriés (SCR), implanté à Agen, le coût de fonctionnement du SCR et une compensation de la taxe sur les salaires. 45 En 2018, la réserve de précaution pour les opérateurs s’est élevée à : 0,75 M€ ventilée entre 0,6 M€ pour l’ONAC-VG ; 0,13 M€ pour l’INI et 0,02 M€ pour le CNCCL. La réserve de l’INI et du CNCCL a été levée en fin d’année.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 <!-- tableau id=p043-t217 pages=43 -->
 - **Titre** : Tableau n° 12 :  Effectif et masse salariale des opérateurs - exécution 2018
@@ -757,7 +716,6 @@ Enfin, l’exercice de la tutelle sur les opérateurs comporte une dimension de 
 [^46]: 46 Circulaire n°5454/SG du 26 mars 2010.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 #### Recommandation n° 2. (SGA) : mettre en place les contrats d’objectifs pour les opérateurs qui en sont dépourvus.
 
@@ -772,7 +730,6 @@ Sur le programme 167, les trois indicateurs ne traitent que de la JDC ; les indi
 Enfin, des indicateurs dans le périmètre de la rente mutualiste et de l’action sociale des armées devraient figurer dans les documents budgétaires en raison des montants financiers en jeu. La direction du budget estime d’ailleurs que le suivi de la performance de ce dispositif de rentes mutualistes, doublement majoré, doublement défiscalisé et désocialisé, est « insuffisant ».
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 # 4 Les recommandations de la Cour
 
@@ -793,7 +750,6 @@ Le versement de la pension d’invalidité relève ainsi de deux programmes diff
 Réponse : « Les dépenses fiscales de la mission ont été créées en reconnaissance des sacrifices des anciens combattants au titre du droit à réparation pour services rendus à la Nation et compte tenu du faible montant des pensions versées. ». Le secrétariat général du Gouvernement, responsable du programme 158, a fait part de sa décision de « se rapprocher de la direction de la législation fiscale (…) afin d’examiner les conditions qui permettraient
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t145 pages=46 -->
 |  |
@@ -819,7 +775,6 @@ La Cour considère que cette recommandation n’a pas été mise en œuvre et la
 ##### Recommandation n° 1 (SGG et SGA) : revoir l’architecture budgétaire des programmes de la mission dans leur ventilation par action et par sous-action.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 ##### Recommandation n° 2 (SGA) : mettre en place les contrats d’objectifs pour les opérateurs qui en sont dépourvus.
 
@@ -973,7 +928,6 @@ Invalides au meilleur rapport qualité-coût (INI)
 Source : Cour des comptes
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 <!-- tableau id=p061-t227 pages=61 -->
 - **Titre** : Fiche de synthèse des trois opérateurs de la mission anciens combattants
@@ -995,7 +949,6 @@ Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t228 pages=62 -->
 - **Titre** : Proposition d’architecture budgétaire de la mission anciens combattants
@@ -1034,7 +987,6 @@ Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
 <!-- tableau id=p063-t187 pages=63 -->
 | 01.13 - remboursements des réductions de transport accordées aux invalides |  |

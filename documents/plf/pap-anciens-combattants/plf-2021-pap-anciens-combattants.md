@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -141,7 +140,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Anciens combattants mémoire et liens avec la Nation Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -164,7 +162,6 @@ Sur la politique mémorielle, après le cycle mémoriel 14-18 qui a permis de mo
 Le programme 169, dans la continuité des exercices antérieurs, verra également ses crédits confortés afin de consolider les droits des ressortissants du CPMIVG[1] tout en renforçant l'équité entre les différentes générations du feu. Outre la mise en œuvre des droits et avantages accordés aux combattants, anciens combattants et victimes de guerre, sera mise en œuvre une mesure nouvelle permettant d’étendre le bénéfice de la majoration (360 points) de la pension de réversion aux conjoints survivants de pensionnés directs, titulaire d'une pension dont l'indice était égal ou supérieur à 6 000 points (contre 10 000 aujourd’hui). Par ailleurs, les mesures mises en œuvre depuis 2019, comme l’extension de l’attribution de la carte du combattant aux forces françaises présentes en Algérie entre 1962 et 1964, se poursuivront en 2021 conformément au plan d’action décidé par le Président de la République en faveur des harkis et de leurs familles. L’exercice 2021 sera enfin marqué par la modernisation des deux opérateurs de la politique de reconnaissance et de réparation déployée en faveur du monde combattant, l’Office national des anciens combattants et victimes de guerre (ONAC-VG) et l’Institution nationale des invalides (INI). L’ONAC-VG conduira en effet la dématérialisation de l’ensemble des démarches spécifiques au monde combattant et l’INI poursuivra la rénovation de ses infrastructures, avec notamment la création d’un pôle de réhabilitation post-traumatique.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 Anciens combattants mémoire et liens avec la Nation PRÉSENTATION STRATÉGIQUE DE LA MISSION Mission 9 -->
 
 ### [1] Code des pensions militaires d’invalidité et des victimes de guerre
 
@@ -196,7 +193,6 @@ Le programme 169, dans la continuité des exercices antérieurs, verra égalemen
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Anciens combattants mémoire et liens avec la Nation Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -234,7 +230,6 @@ Le programme 169, dans la continuité des exercices antérieurs, verra égalemen
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Anciens combattants mémoire et liens avec la Nation Mission 11 -->
 
 <!-- tableau id=p011-t237 pages=11 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -273,7 +268,6 @@ Le programme 169, dans la continuité des exercices antérieurs, verra égalemen
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Anciens combattants mémoire et liens avec la Nation Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -301,7 +295,6 @@ Le programme 169, dans la continuité des exercices antérieurs, verra égalemen
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Anciens combattants mémoire et liens avec la Nation Mission 13 -->
 
 <!-- tableau id=p013-t166 pages=13 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -337,7 +330,6 @@ Le programme 169, dans la continuité des exercices antérieurs, verra égalemen
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Liens entre la Nation et son armée Programme n° 167 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -372,7 +364,6 @@ Dans le cadre de la mise en œuvre du service national universel (SNU), la journ
 Acteur reconnu de l’insertion socio-professionnelle durable de jeunes Français métropolitains et résidants à l’étranger les plus éloignés de l’emploi, le service militaire volontaire (SMV) a atteint sa maturité et continue à développer, au sein des bassins d’emplois locaux, ses liens avec les acteurs et les financeurs de la formation professionnelle.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Liens entre la Nation et son armée Programme n° 167 17 -->
 
 Fidèle à sa spécificité militaire d’accompagnement du jeune volontaire de bout en bout – du recrutement jusqu’à son insertion – il s’appuie sur un parcours visant à faire acquérir ou redécouvrir les savoir-faire et savoir-être nécessaires à la bonne insertion des jeunes en tant que citoyens, au travers de différentes actions pédagogiques (travail en groupe, comportementales, remise à niveau scolaire), et d’obtention de clés facilitant le retour à l’emploi (possibilité de passage du permis de conduire, compétences en secourisme, informatique). Il permet aux volontaires de suivre des formations professionnelles qualifiantes et/ou certifiantes, en adéquation avec les besoins des entreprises, favorisant ainsi l’employabilité durable.
 
@@ -397,7 +388,6 @@ Après le cycle mémoriel 14-18 qui a permis de mobiliser de nombreux acteurs et
 ### INDICATEUR 2.1 Taux d'insertion professionnelle des volontaires du SMV (service militaire volontaire)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Liens entre la Nation et son armée Programme n° 167 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -447,7 +437,6 @@ Explications sur la construction de l’indicateur : en fin de JDC, il est dema
 Le taux est calculé en retenant au numérateur, les réponses « d’accord » et « plutôt d’accord » et au dénominateur, la totalité des réponses enregistrées sur MOPATE pour cette question.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Liens entre la Nation et son armée Programme n° 167 19 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -488,7 +477,6 @@ Le coût prévisionnel est estimé à partir du volume de jeunes attendus en JDC
 Le BOP DSNJ du programme 167 n’étant constitué que de dépenses de fonctionnement « métier », les leviers susceptibles de faire varier le coût de la JDC sont limités et portent essentiellement sur l’encadrement des coûts d’alimentation et la recherche de conventions de transport. Dans ce cadre, l’augmentation du nombre de jeunes présents par salle participe à l’efficience du dispositif en diminuant le nombre de sessions de JDC et par voie de conséquence, le nombre total d’animateurs nécessaires. En 2019, il s’établissait à 43,84 jeunes par salle, soit un jeune supplémentaire par salle comparativement à 2018. Au regard des résultats 2019 et de l’incertitude liée à l’évolution du contexte sanitaire en 2020 et 2021, le coût moyen par participant, inférieur à 140 €, est reconduit en prévision pour 2021 et en cible pour 2023.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Liens entre la Nation et son armée Programme n° 167 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -529,7 +517,6 @@ Le dispositif « service militaire volontaire » (SMV) jusqu'alors expérimental
 S’agissant de 2021, le SMV s’assurera de l’adéquation entre l’offre de formation professionnelle proposée aux volontaires stagiaires et les besoins des entreprises, en examinant notamment les taux d’insertion par filière professionnelle et par région. Dans ce contexte, le taux d’insertion des jeunes volontaires supérieur à 70  % est reconduit en prévision pour 2021 et en cible pour 2023.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Liens entre la Nation et son armée Programme n° 167 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -556,7 +543,6 @@ S’agissant de 2021, le SMV s’assurera de l’adéquation entre l’offre de 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Liens entre la Nation et son armée Programme n° 167 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -595,7 +581,6 @@ S’agissant de 2021, le SMV s’assurera de l’adéquation entre l’offre de 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -616,7 +601,6 @@ RÉPARTITION PAR OPÉRATIONS STRATÉGIQUES DES CRÉDITS DU PROGRAMME 167 « LIEN
 LA NATION ET SON ARMÉE » EN AUTORISATIONS D’ENGAGNEMENT ET CRÉDITS DE PAIEMENT
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -631,7 +615,6 @@ LA NATION ET SON ARMÉE » EN AUTORISATIONS D’ENGAGNEMENT ET CRÉDITS DE PAIEM
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 25 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -667,7 +650,6 @@ Totaux 39 556 473 2 545 946 5 662 1 629 314
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -713,7 +695,6 @@ Le budget de l’action 1 garantit la préparation et la bonne conduite de la JD
 Le budget 2021 de l’action 1 est porté à 21,4 M€ en AE et 21,3 M€ en CP, marquant une hausse en AE (+ 2,9 M€) et en CP (+ 2,8 M€).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 27 -->
 
 La JDC est dotée, en 2021, de 18,38 M€ en AE et 18,26 M€ en CP, soit une augmentation de 2,42 M€ en AE et 2,31 M€ en CP, qui s’explique par la prise en compte, en année pleine, de la revalorisation de l’indemnité de transport versée aux jeunes réalisant une JDC et ne bénéficiant pas des conventions de transport.
 
@@ -749,7 +730,6 @@ Par ailleurs, l’absence de la prise en charge des repas des jeunes pendant tou
 En AE et CP, 11 667 € ont été retirés au titre du décret de virement 2021 du P167 vers le P178 (PCD).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### OPÉRATION STRATÉGIQUE : SERVICE MILITAIRE VOLONTAIRE
 
@@ -796,7 +776,6 @@ Un projet de fonds de concours spécifique au Fonds social européen a été pr�
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 29 -->
 
 <!-- tableau id=p029-t150 pages=29 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
@@ -835,7 +814,6 @@ La politique de mémoire des conflits du XXe siècle contribue à renforcer le l
 La politique de mémoire est conçue et conduite, pour le ministère des armées, par la direction des patrimoines, de la mémoire et des archives (DPMA). L’Office national des anciens combattants et victimes de guerre (ONAC-VG) participe à sa mise en œuvre en tant qu’opérateur sur le territoire, chargé notamment d’assurer l’entretien des sépultures de guerre en France métropolitaine, ainsi qu’en Algérie et au Maroc, et des hauts lieux de la mémoire nationale.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p030-t150 pages=30 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -880,7 +858,6 @@ Malgré ce changement de périmètre, ce budget augmente de 6,60 M€, ce qui a
 Les actions de mémoire recouvrent le financement des cérémonies, de la revue « Les chemins de la mémoire » et de diverses actions à caractère pédagogique, pour un montant de 4,35 M€ en AE et en CP, inchangé par rapport à 2020.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 31 -->
 
 Commémorations
 
@@ -917,7 +894,6 @@ Le budget des subventions et transferts s’élève à 2,5 M€ (1,6 M€ en 202
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### OB « Opérations « lieux de mémoire » réalisées par l'État »
 
@@ -949,7 +925,6 @@ Enfin, l’enveloppe allouée au développement des partenariats avec les territ
 Ce fonds de concours provient du remboursement par la Belgique des dépenses d’entretien des sépultures militaires belges situées en France.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 33 -->
 
 <!-- tableau id=p033-t164 pages=33 -->
 - **Titre** : SYNTHÈSE ACTION 02
@@ -977,7 +952,6 @@ Ce fonds de concours provient du remboursement par la Belgique des dépenses d�
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1009,7 +983,6 @@ Ce fonds de concours provient du remboursement par la Belgique des dépenses d�
 ### MINISTRE CONCERNÉE : FLORENCE PARLY, MINISTRE DES ARMÉES
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1046,7 +1019,6 @@ L’exercice 2021 sera également marqué par la poursuite des attributions de l
 Conformément à son nouveau contrat d’objectifs et de performance (COP), la subvention pour charges de service public de l’ONAC-VG s’établit à 55,9 M€ dont 2,5 M€ destinés à l’entretien des sépultures de guerre et des hauts lieux de mémoire. Ce nouveau COP doit permettre d’améliorer la qualité des services rendus notamment par la dématérialisation, d’ici à 2022, de l’ensemble des démarches spécifiques au monde combattant (cartes et titres, cartes d’invalidité, demandes de pensions militaires d’invalidité, etc.).
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant PRÉSENTATION STRATÉGIQUE Programme n° 169 37 -->
 
 Pour sa part, la subvention pour charges de service public de l’Institution nationale des invalides (INI) est augmentée de 0,2 M€ d’euros, pour être portée à 12,3 M€, afin d’appliquer la prime d’attractivité territoriale à son personnel et 3,7 M€ de dotations en fonds propres sont prévus afin de poursuivre le programme de travaux de rénovation de ses infrastructures qui inclut en particulier la création d’un pôle de réhabilitation post-traumatique.
 
@@ -1071,7 +1043,6 @@ Pour sa part, la subvention pour charges de service public de l’Institution na
 ### INDICATEUR 4.1 Coût de la journée d'un pensionnaire de l'INI
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1114,7 +1085,6 @@ Pour 2023, en revanche, plusieurs chantiers de modernisation d'ores et déjà la
 - le système d'information des pensions (pensions NG) permettra notamment, grâce à une accessibilité sur internet, la saisine directe par les administrés, ce qui réduira les délais de constitution des dossiers mais sera aussi facteur de simplification des processus de traitement chez tous les acteurs de la chaîne, dont la SDP ;
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 39 -->
 
 - le chantier mené par le ministère sur les liens avec le monde combattant portant sur une simplification des procédures (notamment : création d'un code numérique détaillé et commenté, possibilité de réaliser des expertises à distance dans certains domaines) ;
 
@@ -1165,7 +1135,6 @@ La progression continue de la télétransmission des factures de soins, permet u
 L’objectif de performance de l’office national des anciens combattants et des victimes de guerre (ONAC-VG) aide à améliorer la qualité du service rendu aux bénéficiaires. Il s’agit d’une part de contrôler la productivité des agents pour l’instruction des demandes de cartes et titres, et d’autre part, de mesurer la réactivité du service dans l’instruction des dossiers à travers le délai d’attribution des cartes.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 3.1 – Nombre moyen de dossiers de cartes et titres traités par agent
 
@@ -1215,7 +1184,6 @@ Précisions méthodologiques
 Mode de calcul : 3.2.1 Nombre de cartes et titres : Décompte cumulatif annuel des cartes et titres attribués 3.2.2 Délai moyen : Somme des délais entre la date de dépôt de la demande et la date de la décision favorable d’attribution / Nombre de dossiers jugés favorablement
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 41 -->
 
 Sources des données : Extraction KAPTA
 
@@ -1262,7 +1230,6 @@ Mode de calcul :
 Sources des données : département achats finances, patientèle et systèmes d’information de l’INI. Ce coût est calculé sur une base d'ouverture de 81 lits théoriques au centre des pensionnaires de l'INI, avec une projection de taux d'occupation annuel prévisionnel du centre de 98 % en 2019 et 2020. L'impact d'une économie de dépenses annuelle prévue au contrat d'objectifs et de performance (COP) 2017-2021 de l'INI, est également intégré à cette prévision actualisée du coût de la journée pensionnaire.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1271,7 +1238,6 @@ L'actualisation de la prévision 2020 tient compte de la consolidation des effor
 La prévision 2021 est actualisée conformément à la cible inscrite au contrat d'objectifs et de performance (COP) 2017-2021 de l'établissement public. Les actions de pilotage renforcé engagées par la direction de l'INI font porter leurs efforts, d'une part, sur la maîtrise des dépenses publiques de l'établissement, et d'autre part, sur l'objectif de maintien du taux d'occupation du centre des pensionnaires à hauteur de 98 %.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1302,7 +1268,6 @@ La prévision 2021 est actualisée conformément à la cible inscrite au contrat
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p044-t178 pages=44 -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -1329,7 +1294,6 @@ La prévision 2021 est actualisée conformément à la cible inscrite au contrat
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 45 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1359,7 +1323,6 @@ La prévision 2021 est actualisée conformément à la cible inscrite au contrat
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p046-t178 pages=46 -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -1387,7 +1350,6 @@ La prévision 2021 est actualisée conformément à la cible inscrite au contrat
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 47 -->
 
 <!-- tableau id=p047-t226 pages=47 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1406,7 +1368,6 @@ La prévision 2021 est actualisée conformément à la cible inscrite au contrat
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1438,10 +1399,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 49 -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1472,7 +1431,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 51 -->
 
 <!-- tableau id=p051-t132 pages=51 -->
 - **Titre** : Crédits de paiement du programme 169 inscrits au PLF 2021 (M€)
@@ -1502,7 +1460,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p052-t390 pages=52 -->
 | Année | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020* | 2021* |
@@ -1511,7 +1468,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 53 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -1549,7 +1505,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1585,7 +1540,6 @@ Totaux 1 958 000 913 7 000 000 4 900 000 7 200 000
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 55 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1634,7 +1588,6 @@ COÛTS SYNTHÉTIQUES
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -1668,7 +1621,6 @@ Les dépenses prévisionnelles de pensions 2021 sont calculées selon une métho
 Cette prévision repose sur une hypothèse de diminution des effectifs des pensionnés de 10  080 en 2020 et de 9 562 en 2021, soit une diminution moyenne de - 5,13 % par an.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 57 -->
 
 <!-- tableau id=p057-t140 pages=57 -->
 - **Titre** : Évolution des effectifs et des crédits consacrés aux pensions militaires d'invalidité et des victimes de guerre
@@ -1714,7 +1666,6 @@ La dotation inscrite au projet de budget pour 2021 s’élève à 644,8 M€, s
 La dotation prend également en compte l’extension de l’attribution de la carte du combattant aux forces françaises présentes en Algérie entre 1962 et 1964.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p058-t132 pages=58 -->
 - **Titre** : Évolution des effectifs et des crédits consacrés à la retraite du combattant
@@ -1768,7 +1719,6 @@ Cette action recouvre les droits accessoires ouverts aux titulaires d’une pens
 Les principaux intervenants dans la gestion des droits liés aux pensions militaires d’invalidité sont la Caisse nationale militaire de sécurité sociale (CNMSS) et l’Office national des anciens combattants et victimes de guerre (ONAC-VG)
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 59 -->
 
 pour les soins médicaux gratuits et l’appareillage, ainsi que la Caisse nationale d’assurance maladie (CNAM) pour le régime de sécurité sociale des pensionnés de guerre.
 
@@ -1806,7 +1756,6 @@ Les articles L. 212-1 et suivants du code des pensions militaires d’invalidit
 L’article L. 213-1 du CPMIVG dispose que les invalides pensionnés au titre du code ont droit aux appareils nécessités par les infirmités qui ont motivé la pension. Les appareils et accessoires sont fournis, réparés et remplacés aux frais de l'état tant que l'infirmité en cause nécessite l'appareillage.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La sous-action 21 retrace les crédits nécessaires à la prise en charge de ces prestations. Elle permet également de financer les frais de gestion de la CNMSS et, depuis 2011, les expertises médicales prescrites aux demandeurs de pensions militaires d’invalidité.
 
@@ -1855,7 +1804,6 @@ Pas de mesure nouvelle.
 La dotation des soins médicaux gratuits en 2021 (20,7 M€) diminue de 3,1 M€ par rapport à la LFI 2020 (23,8 M€). Cette évolution est justifiée par la baisse du nombre de bénéficiaires. Les bénéficiaires potentiels des soins gratuits sont les titulaires d'une pension militaire d'invalidité. Les demandeurs ou « bénéficiaires actifs » (utilisateurs du carnet de soins) sont estimés au tiers des invalides pensionnés (hors ayants cause).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 61 -->
 
 #### 2) Appareillage des mutilés
 
@@ -1894,7 +1842,6 @@ La dotation 2021 de 5,1 M€, en diminution par rapport à la LFI 2020 (5,3 M
 La dotation 2021, fixée à 9,2 M€, est en augmentation par rapport à celle de 2020 (8,6 M€).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Fonds de concours et attribution de produits
 
@@ -1949,7 +1896,6 @@ La dotation diminue de 0,5 M€ par rapport à la LFI 2020 (1,8 M€), pour s�
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 63 -->
 
 ### Sous-action
 
@@ -1998,7 +1944,6 @@ Cette dotation tient compte d'un trop versé prévisionnel constitué en 2020 de
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 16,2 %
 
@@ -2048,7 +1993,6 @@ Cette dotation tient compte d'un trop versé prévisionnel constitué en 2020 de
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 65 -->
 
 ### Sous-action
 
@@ -2100,7 +2044,6 @@ La dotation 2021, fixée à 221,2 M€, est en baisse de 4,9 M€ par rapport 
 [^1]: [1] Valeur du point PMI fixée à 14,68 € avec date de prise d’effet au 1er janvier 2020 – arrêté du 28 août 2020.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -2147,7 +2090,6 @@ Cette sous-action finance la prise en charge par l’État des frais de pèlerin
 En 2021, les crédits de la sous-action 33 font à nouveau l’objet d’une programmation budgétaire, à hauteur de la dotation antérieure à 2019, soit 50 000 €, après avoir été pris en charge directement par l'ONAC-VG en 2019 et 2020.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 67 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -2212,7 +2154,6 @@ La dotation finance les prestations d’action sociale délivrées par l’ONAC-
 - de renforcer la prise en charge des victimes d’actes de terrorisme, notamment des nouveaux pupilles de la Nation, dont le nombre est en augmentation sensible depuis 2015.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Sous-action
 
@@ -2255,7 +2196,6 @@ La subvention pour charges de service public (SCSP) couvre les charges de rémun
 Cette sous-action finance les subventions et dotations allouées à l’Institution nationale des invalides (INI).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 69 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -2292,7 +2232,6 @@ Concernant les subventions d’investissement, le programme 169 prévoit pour 2
 Cette sous-action retrace les crédits versés à l’Ordre de la Libération, Conseil national des communes «  Compagnon de la Libération » (OL-CNCCL). La co-présidence du conseil d’administration de cet établissement public administratif est assurée par le délégué national et, à tour de rôle, par le maire de l’une des cinq communes titulaires de la Croix de la Libération, dans l’ordre suivant : Nantes, Grenoble, Paris, Vassieux-en-Vercors et Île-de-Sein.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -2348,7 +2287,6 @@ COÛTS SYNTHÉTIQUES
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 71 -->
 
 <!-- tableau id=p071-t162 pages=71 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2395,7 +2333,6 @@ La dotation 2021 de l’action 7 s’établit à 24,78 M€.
 [^1]: [1] Jusqu’en 2019 inclus, l’allocation reconnaissance était financée sur le programme 743 (CAS « Pensions »), alimenté à partir des crédits du programme 169. Depuis la gestion 2020, le versement s’effectue directement depuis le programme 169.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2437,7 +2374,6 @@ La hausse globale constatée des crédits est artificielle. Elle est la conséqu
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 73 -->
 
 L'ONAC-VG connaîtra en 2021 une baisse importante de son plafond d'emplois (- 45 ETPT) dans le cadre de sa réorganisation. En outre, l'INI connaît également une baisse de son plafonds (-  6 ETPT) qui correspond à la trajectoire fixée dans le cadre du contrat d'objectifs et de performance.
 
@@ -2461,7 +2397,6 @@ L'ONAC-VG connaîtra en 2021 une baisse importante de son plafond d'emplois (- 
 Le plafond d'emplois du programme évolue à la baisse (- 50 ETPT) entre 2020 et 2021. L'évolution est principalement imputable à l'ONAC-VG qui présente, en 2021, un schéma d'emplois de - 44 ETP. Cette évolution est réalisée dans le cadre de la mise en œuvre du nouveau contrat d'objectifs et de performance et ne remet pas en cause la territorialisation des prestations offertes.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2021 -->
 
 ## OPÉRATEURS
 
@@ -2484,7 +2419,6 @@ Créée en vue de continuer l’œuvre de l’Hôtel royal des Invalides, fondé
 Placée sous la tutelle de la ministre déléguée auprès de la ministre des armées, chargée des anciens combattants, l’INI a signé le 27 avril 2017 avec le secrétaire d'État chargé des anciens combattants et le ministère chargé de la santé un contrat d’objectifs et de performance (COP). Le nouveau COP 2017-2021 décline, sur le plan technique, tous les axes d’orientations stratégiques du projet médical reposant sur le nouveau schéma d’organisation de l’institution et sur la mise en œuvre du projet médical partagé avec le service de santé des armées (SSA). Ce dernier désigne l’INI comme co-acteur de la mise en œuvre du parcours dédié aux militaires blessés. Cet engagement s’appuiera sur un pôle fonctionnel inter-établissement permettant la prise en charge des militaires blessés au sein d’un parcours de soins spécifique. Dans ce cadre, une convention inter partenaires décrit les modalités respectives de fonctionnement de ce nouveau projet médical partagé avec le SSA. Cette convention de coopération entre les hôpitaux d’instruction des armées (Percy et Bégin) et l’INI a été signée par la secrétaire d’État chargée des anciens combattants et victimes de guerre et la présidente du conseil d’administration de l’INI le 25 novembre 2019. Elle pose le cadre de la mise en œuvre d’un parcours de soins et de réhabilitation post-traumatique pour la prise en charge des blessés physiques et psychiques bénéficiaires du code des pensions militaires d'invalidité et des victimes de guerre et aux blessés susceptibles de relever des dispositions dudit code. Grâce au renforcement et à la structuration de la coopération entre l'INI et le SSA, la convention tend également à permettre l'émergence d'un centre de référence pour la prise en charge de ce type de victimes. Parallèlement, un programme de travaux d’infrastructure est prévu pour accompagner la mise en place du nouveau projet d’établissement. Il est notamment conditionné à une importante reconfiguration immobilière des espaces sur le site des Invalides. Le nouveau COP 2017-2021 propose une planification des travaux d’infrastructure, qui est reprise dans le schéma pluriannuel de stratégie immobilière (SPSI) de l’INI.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 75 -->
 
 La période de transition pour la mise en œuvre du nouveau projet d’établissement, correspondant à la réalisation de la totalité des travaux immobiliers et d’infrastructure, qui en raison d’une exécution en site occupé, avec maintien de l’activité hospitalière, prévoit une phase d’exécution des travaux sur une durée de sept ans.
 
@@ -2514,7 +2448,6 @@ Aux financements de l'État stricto sensu (SCSP et dotations en fonds propres ve
 [^1]: [1] Décret n° 2020-65 du 30 janvier 2020.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2547,7 +2480,6 @@ Le PLF 2021 prévoit le montant de la subvention pour charges de service public 
 L’action sociale déployée en 2021 aura, avec 25 M€ de dotations et 1,1 M€ de ressources propres, comme axes prioritaires : l’examen individualisé de chaque demande, l’accompagnement de la 4ème génération du feu (notamment en matière de reconversion professionnelle) et le soutien aux ressortissants les plus âgés et les plus dépendants. À ces axes se sont ajoutées les priorités liées à l’accompagnement des victimes d’actes de terrorisme et des pupilles de la Nation depuis les attentats de 2015.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 77 -->
 
 L’action 7 « Action en faveur des rapatriés » du programme 169 regroupe les crédits budgétaires visant à financer les prestations en faveur des rapatriés et des harkis, dont l’ONAC-VG est le pôle unique de gestion. En 2021, les crédits budgétaires dédiés au financement de l’allocation de reconnaissance s'élèveront à 18,88 M€. Par ailleurs, l’activité budgétaire « Aides et mesures en faveur des rapatriés » — qui regroupe les prestations en faveur des rapatriés ainsi que le dispositif de solidarité destiné aux enfants de harkis — sera dotée de 5,9 M€ et complétée par des ressources propres, pour une dépense totale estimée à 8 M€.
 
@@ -2591,7 +2523,6 @@ Le nouveau contrat d’objectifs et de performance (COP) d’une durée de six a
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2021 -->
 
 Les crédits transférés à l'ONAC-VG figurant dans le tableau « Financement de l'État » ne sont pas repris dans le compte de résultat du budget initial 2020 car ils financent des dispositifs gérés en compte de tiers.
 
@@ -2626,7 +2557,6 @@ Depuis le décret du 13 avril 2017, la tutelle de l’Ordre de la Libération es
 Cette loi modifie également la composition du conseil d’administration de l’Ordre de la Libération en ajoutant, aux membres déjà présents (les maires des cinq villes Compagnons et les Compagnons de la Libération) des représentants de l’État, des représentants des armées d’appartenance des unités combattantes titulaires de la croix de la Libération, des représentants d’associations œuvrant dans le domaine de la mémoire et de l’histoire de la Résistance et de la Libération et enfin certaines personnalités qualifiées.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 79 -->
 
 <!-- tableau id=p079-t177 pages=79 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -2672,7 +2602,6 @@ L'effectif sous plafond reste inchangé.
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2714,7 +2643,6 @@ S’agissant de l’indemnisation des victimes de spoliations, il est constaté 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 Indemnisation des victimes des persécutions antisémites et des actes de OBJECTIFS ET INDICATEURS DE PERFORMANCE barbarie pendant la seconde guerre mondiale Programme n° 158 83 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2754,7 +2682,6 @@ Modalités de calcul : le délai moyen de paiement des dossiers d’indemnisatio
 - délai moyen exprimé en mois entre la date de réception des décisions d'indemnisation par l'ONAC-VG et la date de versement des indemnités.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2777,7 +2704,6 @@ Ainsi, les délais moyens constatés sont stables mais difficilement compressibl
 Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi que leur report en prévision actualisée 2020 et en cible 2021 à 2023.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 Indemnisation des victimes des persécutions antisémites et des actes de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES barbarie pendant la seconde guerre mondiale Programme n° 158 85 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2804,7 +2730,6 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2829,7 +2754,6 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 Indemnisation des victimes des persécutions antisémites et des actes de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES barbarie pendant la seconde guerre mondiale Programme n° 158 87 -->
 
 <!-- tableau id=p087-t224 pages=87 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2848,7 +2772,6 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2865,7 +2788,6 @@ Avertissement Le niveau de fiabilité des chiffrages de dépenses fiscales dépe
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 89 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2882,7 +2804,6 @@ Avertissement Le niveau de fiabilité des chiffrages de dépenses fiscales dépe
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -2925,7 +2846,6 @@ Un schéma d'emplois de + 0 ETP est prévu en 2021.
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 91 -->
 
 <!-- tableau id=p091-t136 pages=91 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -2993,7 +2913,6 @@ Un schéma d'emplois de + 0 ETP est prévu en 2021.
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le rebasage des dépenses au profil atypique correspond à l'indemnisation des jours de CET pour 2 500 €.
 
@@ -3016,7 +2935,6 @@ Le montant des mesures catégorielles est de 5 300 € pour 2021 et comprend l
 L'action sociale du programme 158 (hors titre 2) est prise en charge par l'action 10 « Soutien » du programme 129 « Coordination du travail gouvernemental ».
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 93 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3054,7 +2972,6 @@ Totaux 91 659 645 0 0 0
 Le montant des engagements non couverts par des paiements au 31 décembre 2019 s'élevait à 17 771 €. Ce montant correspond à des dépenses de fonctionnement qui n'ont pu être payées avant la fin de l'exercice.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3082,7 +2999,6 @@ Les emplois de la CIVS sont les seuls à figurer au programme 158. La gestion a
 Afin de clarifier la procédure de recherche et de restitution des biens culturels (livres, œuvres d'art…) spoliés pendant la Seconde Guerre mondiale, une réorganisation des démarches a été mise en œuvre. Ainsi l’instruction des dossiers a été confiée au ministère de la culture ; cette mission doit permettre de faciliter la recherche des ayants-droits. Sur la base de cette instruction, la CIVS aura la compétence de recommander au Premier ministre la restitution des biens spoliés.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 95 -->
 
 <!-- tableau id=p095-t150 pages=95 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3147,7 +3063,6 @@ Le budget de la CIVS à Paris, qui était de 228 586 € en LFI 2020, a été
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES D'INTERVENTION
 
@@ -3166,7 +3081,6 @@ Toutefois, les recherches et instructions menées par la CIVS depuis l’année 
 Enfin, dans le but d'identifier les propriétaires d’œuvres spoliées, le décret n° 2018-829 du 1er octobre 2018 a créé une nouvelle mission au sein du ministère de la culture. Le but est de faciliter le travail avec les différents opérateurs de ce ministère qui ont la garde de certains des biens en cause et de responsabiliser pleinement les différents services concernés du ministère par la recherche des ayants droit. Sur la base de l’instruction menée au sein de cette nouvelle mission pour traiter les spoliations de biens culturels, la CIVS aura compétence pour recommander au Premier ministre la restitution des biens culturels spoliés, notamment ceux intégrés dans les collections publiques ou récupérés par la
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 97 -->
 
 France après la Seconde Guerre mondiale et confiés depuis lors à la garde des musées nationaux (MNR). Cette mission devrait aboutir à une augmentation des restitutions d'œuvres.
 
@@ -3204,7 +3118,6 @@ Pour ces orphelins, l'aide financière prend la forme, au choix du bénéficiair
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -3219,7 +3132,6 @@ Les prévisions pour 2021 sont établies, à dispositif réglementaire constant,
 Malgré la baisse du nombre de crédirentiers, les montants demandés sont en légère augmentation par rapport aux crédits fixés en loi de finances initiale pour 2020 en raison de la revalorisation du montant des rentes de 2,5  % chaque année depuis le 1er janvier 2009, conformément au décret n° 2009-1003 du 24 août 2009. Le montant de la rente mensuelle pour l'année 2021 s'élève ainsi à 630,46 €, pour un coût moyen d’arrérage annuel s’élevant à 7 566 € par crédirentier.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 99 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 

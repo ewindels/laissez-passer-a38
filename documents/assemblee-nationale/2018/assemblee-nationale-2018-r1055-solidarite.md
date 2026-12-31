@@ -206,7 +206,6 @@ ____
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 # PREMIÈRE PARTIE : L’EXÉCUTION DES CRÉDITS EN 2017
 
@@ -430,7 +429,6 @@ udget de l
 # ’exercice.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 B.  L’ABSENCE DE PILOTAGE DES DÉPENSES FISCALES RATTACHÉES À
 
@@ -464,7 +462,6 @@ Cette situation est particulièrement préjudiciable compte tenu des masses fina
 (1) Cour des comptes, note d’analyse de l’exécution budgétaire 2017 sur la mission Solidarité, insertion et égalité des chances, page 6. (2)  Sur les 20 dépenses fiscales rattachées au programme 157, quatre sont des dépenses fiscales sur impôts locaux, prises en charge par l’État. Elles sont indiquées en italique dans le tableau correspondant.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 <!-- tableau id=p008-t088 pages=8 -->
 - **Titre** : DÉPENSES FISCALES RATTACHÉES AU PROGRAMME 157
@@ -507,7 +504,6 @@ Cette situation est particulièrement préjudiciable compte tenu des masses fina
 (1) Lorsqu’une dépense fiscale est non chiffrable, le montant pris en compte correspond au dernier chiffrage connu.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 Aussi, sur les quatre recommandations de la Cour à propos de cette mission, trois concernent le suivi des dépenses fiscales. La Cour invite ainsi le Gouvernement à :
 
@@ -520,7 +516,6 @@ Aussi, sur les quatre recommandations de la Cour à propos de cette mission, tro
 Votre Rapporteure spéciale envisage d’étudier plus spécifiquement ces dépenses fiscales en vue de l’examen du projet de loi de finances pour 2019.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 II.  LA CROISSANCE DES DÉPENSES DE SOLIDARITÉ DE L’ÉTAT, PORTÉE
 
@@ -569,7 +564,6 @@ Cette évolution s’explique en partie par la suppression du programme 106 dont
 Sans changement de périmètre, la consommation de crédits sur ce programme augmente de plus de 15 % entre 2016 et 2017.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 \2.  Près de 5,3 milliards d’euros pour la prime d’activité
 
@@ -590,7 +584,6 @@ En outre, pour la première année, 3,2 millions d’euros ont permis de finance
 L’action 17, Protection et accompagnement des enfants, des jeunes et des familles vulnérables, est caractérisée par une sous-budgétisation importante, supérieure en 2017 à celle de 2016 : pour 31 millions d’euros prévus en LFI pour 2017, 34 millions d’euros en AE et 35 en CP ont été consommés sur l’exercice. Les dépenses d’intervention recouvrent à titre principal la contribution de l’État au dispositif d’accueil et d’orientation des mineurs isolés étrangers (MIE), qui atteint 20,1 millions d’euros en 2017, soit 19 % de plus qu’en 2016. Doté en LFI de 15,3 millions d’euros, le dispositif a bénéficié en cours de gestion des reports de crédits 2016 sur 2017 au titre du programme 304 à hauteur de 4,9 millions d’euros.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 Compte tenu du nombre de mineurs non accompagnés accueillis (estimation de 25 000 personnes en 2017), une mission de réflexion est menée par l’Assemblée des départements de France et les corps d’inspection pour mieux répartir le financement de la prise en charge de ces personnes entre l’État et les départements, sollicités au titre de l’aide sociale à l’enfance. Dès la loi de finances initiale pour 2018, l’État a consenti à un effort sans précédent, prévoyant 132 millions d’euros pour ce dispositif, soit bien plus que les 20,1 millions d’euros exécutés en 2017.
 
@@ -841,7 +834,6 @@ ur bénéficier
 [^7]: 7 prévoit de p nent l’âge lég ion de solida
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 (CNAF). Aussi, la Cour ne réitère pas son habituelle recommandation en faveur d’une meilleure prévision budgétaire de l’AAH.
 
@@ -876,7 +868,6 @@ Si cette consommation de crédits est bien en deçà des prévisions de la loi d
 Les deux principaux postes de dépenses du programme 137 sont les actions de prévention et de lutte contre les violences sexistes (15,13 millions d’euros de CP en exécution) et contre la prostitution et la traite des êtres humains (2,75 millions d’euros en exécution).
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 L’action 15, Prévention et lutte contre la prostitution et la traite des êtres humains, était dotée en LFI de 6,83 millions d’euros en AE et CP, mais n’affiche en exécution que 2,52 millions d’euros en AE et 2,75 en CP. Cette sous-exécution significative a conduit la Rapporteure à s’interroger sur la mise en œuvre de la loi sur la lutte contre la prostitution de 2016 dans la seconde partie du présent rapport.
 
@@ -904,14 +895,12 @@ La LFI pour 2017 prévoyait des crédits de 1 487,91 millions d’euros en AE et
 La réalisation des emplois sur ce programme atteint 10 070 ETPT en 2017, soit une sous-consommation du plafond de 186 ETPT et une diminution des effectifs de 67 ETPT par rapport à l’exécution 2016. Les dépenses de personnel augmentent cependant légèrement, passant de 723 à 733 millions d’euros entre 2016 et 2017, en raison notamment de mesures générales (augmentation du point d’indice de la fonction publique) et catégorielles (application du protocole « parcours professionnels, carrières et rémunérations »).
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 Concernant les opérateurs, la subvention aux 17 ARS, prévue par l’action 17 de ce programme, est la principale contributrice aux efforts d’économie du programme. La consommation sur cette action est très inférieure aux prévisions initiales (604,3 millions d’euros en AE et CP en LFI 2017 contre une exécution de 552,9 millions d’euros). D’après les auditions conduites par votre Rapporteure spéciale en octobre 2017, la sous-exécution du plafond d’emploi des ARS (inférieure de 187 ETPT par rapport aux prévisions de la LFI) tient surtout à l’insuffisance des crédits pour y pourvoir. En effet, les ARS n’ont pas réussi à recruter jusqu’au plafond d’emploi qui leur était ouvert. Sur ce motif, il a été jugé qu’il s’agissait d’une vacance structurelle. Cette « vacance structurelle sous plafond » est en réalité une impossibilité de recrutement parce qu’il n’y avait pas la masse salariale correspondante.
 
 La trésorerie de ces opérateurs, dont le montant pouvait justifier des diminutions de subvention il y a quelques années, ne permet désormais de faire face à seulement 14 jours de dépenses de fonctionnement – soit une durée inférieure au seuil prudentiel de 20 jours déterminé par la DFAS.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 # SECONDE PARTIE : ÉVALUATION DE LA MISE EN ŒUVRE DE DEUX AIDES RÉCENTES
 
@@ -936,7 +925,6 @@ Le présent rapport n’a pas vocation à proposer une évaluation de cette loi 
 (1)  https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000032396046&categorieLien=id (2)  Disponible en téléchargement : http://www.assemblee-nationale.fr/13/rap-info/i3334.asp (3)  Disponible en téléchargement : http://www.assemblee-nationale.fr/13/ta/ta0782.asp (4) Disponible en téléchargement : http://www.assemblee-nationale.fr/14/rap-info/i1360.asp
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 Le parcours de sortie de la prostitution, précisé à l’article L. 121-9 du code de l’action sociale et des familles, vise à permettre à « toute personne victime de la prostitution, du proxénétisme (CASF) et de la traite des êtres humains aux fins d’exploitation sexuelle […] d’accéder à des alternatives à la prostitution » grâce à :
 
@@ -961,7 +949,6 @@ Le décret instaurant l’aide financière à l’insertion sociale et professio
 (AFIS) https://www.legifrance.gouv.fr/eli/decret/2017/4/13/FDFA1703439D/jo/texte (4) Article D. 121-12-14 du CASF.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 \2.  Un premier bilan, deux ans après l’adoption de la loi
 
@@ -996,7 +983,6 @@ Cette action existait avant la création du parcours de sortie de la prostitutio
 On observe une nette augmentation de la prévision budgétaire dès 2016 (+ 2,75 millions d’euros par rapport à 2015) puis avec la mise en œuvre de la loi pour l’année 2017 (+ 1,64 million d’euros par rapport 2016).
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 Cependant, la consommation des crédits est nettement inférieure à l’engagement initial. Sur l’exécution 2017, le programme 137 a été, en proportion, le plus affecté par l’effort de redressement des comptes publics : 7,5 millions d’euros soit 25 % des crédits prévus en LFI pour 2017 ont été annulés par le décret n° 2017-1182 du 20 juillet 2017. Ces annulations portaient en grande partie sur cette action : sur les 6,63 millions d’euros prévus, 2,75 millions ont été dépensés. Il s’avère, en définitive, que la mise en œuvre du dispositif de sortie du parcours de prostitution étant décalée dans le temps, le besoin de crédits s’est révélé moindre en 2017.
 
@@ -1015,7 +1001,6 @@ D’après les auditions menées par votre Rapporteure spéciale, les commission
 Présidées par le représentant de l’État dans le département, elles sont composées « de représentants de l’État, notamment des services de police et de gendarmerie, de représentants des collectivités territoriales, d’un magistrat, de professionnels de santé et de représentants d’associations », comme le prévoit l’article L. 121-9 du CASF.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 Cette composition a été précisée par le décret du 28 octobre 2016 (1) afin d’inclure tous les acteurs impliqués dans cette nouvelle politique publique. Outre le magistrat judiciaire, le médecin et les représentants des collectivités territoriales, ces commissions rassemblent de nombreux services de l’État, sous l’impulsion des déléguées départementales aux droits des femmes : la direction départementale de la cohésion sociale, la direction départementale de la sécurité publique, la police judiciaire, la gendarmerie, les services de la préfecture en charge des étrangers, la direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE) et les services de l’éducation nationale. Y siègent également des représentants de chaque association agréée dans le département.
 
@@ -1036,7 +1021,6 @@ Les commissions départementales sont chargées de rendre un avis sur les demand
 (1) Décret n° 2016-1467 du 28 octobre 2016 relatif au parcours de sortie de la prostitution et d’insertion sociale et professionnelle et à l’agrément des associations participant à son élaboration et à sa mise en œuvre.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 Les candidats doivent avoir préalablement cessé toute activité prostitutionnelle. Cette condition sine qua non se veut également un message aux réseaux de proxénétisme : ils ne peuvent pas utiliser le parcours de sortie pour inciter des personnes à venir en toute légalité sur le territoire.
 
@@ -1057,7 +1041,6 @@ Votre Rapporteure considère que les personnes victimes de la traite des êtres 
 (1) Dans le cadre du Conseil de l’Europe, la convention de Varsovie sur la lutte contre la traite des êtres humains, signée en mai 2005, renforce les obligations des États parties en matière de garantie des droits des victimes de la traite. Son article 14 prévoit notamment que « chaque partie délivre un permis de séjour renouvelable aux victimes », lorsque « leur séjour s’avère nécessaire en raison de leur situation personnelle » ou « en raison de leur coopération avec les autorités compétences aux fins d’enquête ou de procédure pénale ».
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 On estime que près de 90 % des personnes prostituées en France sont de nationalité étrangère. L’accompagnement des ex-prostitués dans leur parcours d’insertion et la politique migratoire peuvent entrer en contradiction. Pour autant, compte tenu du nombre de parcours de sortie autorisé, l’afflux généré par ce dispositif en matière de régularisation, craint par certains, est loin de se concrétiser.
 
@@ -1076,7 +1059,6 @@ Pour ce faire, il peut être nécessaire de former les différents acteurs aux p
 Mme Stéphanie Caradec, directrice du Mouvement du Nid, considère également que la coordination des acteurs est l’une des principales forces du dispositif, mais qu’elle pourrait aller plus loin. Après l’accord préfectoral, les associations se retrouvent souvent seules pour accompagner les personnes dans la recherche d’un logement, de cours de français, d’une formation professionnelle, d’un emploi, etc. Compte tenu de la courte durée d’une autorisation (6 mois), les associations doivent obtenir des résultats rapidement en matière d’insertion. Mme Caradec regrette que le lien qui s’instaure entre associations et services de l’État lors des commissions départementales ne se poursuive pas dans l’accompagnement, afin de créer des synergies.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 # Recommandation n° 4 : favoriser l’implication des acteurs au-delà des réunions des commissions départementales.
 
@@ -1095,7 +1077,6 @@ Certaines associations, qui étaient opposées à l’esprit de la loi du 13 avr
 (1) Article R. 121-12-1 du CASF. (2) Article R. 121-12-2 du CASF.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 On peut également s’interroger sur la condition de trois années d’existence nécessaire à l’agrément. En Île-de-France, une association a été créée dans le Val-d’Oise, sous l’impulsion des services de la préfecture de région. Il faut ensuite que ces associations ex nihilo tissent des liens avec les partenaires locaux et soient en capacité d’ouvrir une permanence pour pouvoir bénéficier de l’agrément.
 
@@ -1112,7 +1093,6 @@ L’article R. 121-12-2 du CASF précise qu’une association qui demande l’ag
 (1) Données des rapports annuels de performances 2016 et 2017.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 La Rapporteure spéciale s’interroge sur l’incohérence apparente entre le manque de moyens exprimé par les acteurs associatifs et les crédits supplémentaires dédiés à cette action depuis 2015, représentant une hausse en deux ans de 780 000 euros. Au regard du coût d’accompagnement estimé ci-dessus, pour 29 personnes en parcours de sortie au 31 décembre 2017, cela représente un besoin de crédits de l’ordre de 145 000 euros. Naturellement, en matière d’accompagnement, la réflexion ne peut se réduire à un tel calcul mathématique, qui ne peut constituer qu’un indicateur parmi d’autres.
 
@@ -1129,7 +1109,6 @@ Les associations participent également aux actions de formation à destination 
 # Recommandation n° 7 : développer des actions de sensibilisation et de prévention en direction des jeunes.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 \3.  Mieux accompagner les personnes dans leur parcours d’insertion
 
@@ -1152,7 +1131,6 @@ Alertée par Mme Hélène de Rugy, directrice de l’Amicale du Nid, votre Rappo
 \2018. (2)  Loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018. https://www.legifrance.gouv.fr/eli/loi/2017/12/30/CPAX1723900L/jo/texte/#JORFARTI000036339330
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 - les ex-prostituées ont également des besoins spécifiques en matière d’accompagnement juridique lorsqu’elles portent plainte contre leur réseau, et en matière d’accès aux soins, tant physiques que psychologiques.
 
@@ -1177,7 +1155,6 @@ Pour mémoire, l’article 22 de la loi de 2016 prévoyait que le Gouvernement r
 « 4° Du dispositif d’information prévu à l’article L. 312-17-1-1 du code de l’éducation ;
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 « 5° Du dispositif de protection prévu à l’article 706-40-1 du code de procédure pénale.
 
@@ -1198,7 +1175,6 @@ Le délai de deux ans étant écoulé, votre Rapporteure spéciale souhaiterait 
 # Recommandation n° 10 : évaluer la mise en œuvre de la loi dans son ensemble.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 II.  L’AIDE À LA RÉINSERTION FAMILIALE ET SOCIALE DES ANCIENS
 
@@ -1221,7 +1197,6 @@ Cette disposition n’est devenue effective que huit ans plus tard. Sur recomman
 (1) Codifié à l’article L. 117-3 du code de l’action sociale et des familles. (2) Disponible en téléchargement : http://www.assemblee-nationale.fr/14/pdf/rap-info/i1214.pdf (3) Décret n° 2015-1239 du 6 octobre 2015 relatif à l’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine et à la création d’un fonds de gestion.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 \2.  Aucune dépense budgétaire depuis sa création
 
@@ -1260,7 +1235,6 @@ Le rapport d’information précité de M. Alexis Bachelay estimait qu’en 2013
 (1) Décret n° 2016-732 du 2 juin 2016. (2) Rapport annuel de performances de la mission Solidarité, insertion et égalité des chances, pour 2017.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 \1.  L’absence de convention signée entre l’État et la Caisse des dépôts pour le financement
 
@@ -1281,7 +1255,6 @@ Sur la partie « prestations », la Caisse des dépôts a avancé 58 000 euros (
 Le rapport annuel de performances pour 2017 précise que « les dépenses de prestation ainsi que les frais de gestion, portés par la Caisse des dépôts pour les années 2016 et 2017, feront l’objet d’un remboursement sur l’exercice 2018 ». La prévision initiale, d’un million d’euros en loi de finances pour 2018, couvre largement les frais engagés par la Caisse des dépôts.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 De toute évidence, votre Rapporteure spéciale souhaite que cette convention soit signée au plus vite, d’autant plus que le versement de l’aide pour les nouveaux allocataires a été interrompu par la Caisse des dépôts.
 
@@ -1310,7 +1283,6 @@ En outre, l’ARFS est exclusive de toute aide personnelle au logement et de tou
 (1) Les binationaux ne peuvent pas bénéficier de l’ARFS.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 # aux personnes âgées (ASPA) et l’aide personnalisée au logement (APL), dont la plupart des immigrés âgés bénéficient.
 
@@ -1331,7 +1303,6 @@ Des campagnes d’information ont été menées dans les foyers de travailleurs 
 (1)  Son montant varie en fonction des ressources du bénéficiaire, qui ne peuvent excéder 6 600 euros par an. (2)  La loi de financement de la sécurité sociale pour 2018 a prévu une revalorisation de l’ASPA en trois étapes sur deux ans : la première revalorisation de 30 euros par mois est intervenue le 1er avril 2018. Des revalorisations de 35 euros mensuels supplémentaires sont prévues en janvier 2019 et 2020.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 difficultés importantes qu’ils pourraient rencontrer pour retrouver une place en foyer ou résidence lors de leur retour ponctuel ».
 
@@ -1356,7 +1327,6 @@ Autre incongruité, le demandeur doit également fournir son dernier avis d’im
 # Par conséquent, sur les 16 demandes de renouvellement examinées par la Caisse des dépôts en 2018, seules 8 ont été attribuées mais il semble qu’aucune demande de deuxième renouvellement n’ait été validée. Or celui
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 qui perd le bénéfice de l’ARFS ne pourra plus bénéficier de l’ASPA dans la mesure où il ne pourra pas justifier d’une présence régulière en France plus de six mois par an.
 
@@ -1371,7 +1341,6 @@ Plus largement, la Rapporteure spéciale considère que cette aide ne devrait pa
 (1) Avis du Défenseur des droits, 10 mai 2016, sur le suivi des recommandations du rapport d’information sur les immigrés âgés.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -1384,7 +1353,6 @@ La vidéo de cette réunion peut être consultée sur le site de l'Assemblée na
 * *     *
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 # PERSONNES AUDITIONNÉES PAR LA RAPPORTEURE SPÉCIALE
 

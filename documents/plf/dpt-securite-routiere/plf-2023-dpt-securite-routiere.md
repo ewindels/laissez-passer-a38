@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -120,7 +119,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurité routière PLF 2023 -->
 
 DPT Présentation stratégique de la politique transversale
 
@@ -163,7 +161,6 @@ La politique de la sécurité routière est par essence interministérielle :
 - Le ministère de la Santé et de la Prévention sensibilise aux risques pour la santé et organise la chaîne des secours et de soins d’urgence ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Sécurité routière 9 -->
 
 Présentation stratégique de la politique transversale DPT
 
@@ -194,7 +191,6 @@ Le CISR du 9 janvier 2018 a retenu 18 mesures qui s’articulent essentiellement
 - Au niveau local, la mobilisation s’effectue sous la responsabilité du préfet de département qui préside le comité départemental de sécurité routière et coordonne les services de l’État. Son action est facilitée par la mise en place d’un document général d’orientations. Un nouveau document général d’orientation (DGO) élaboré et signé avec les partenaires locaux, devrait intervenir dans chaque département, à partir de 2023. Celui-ci devra décliner localement les quatre enjeux majeurs de sécurité routière : la conduite des deux-roues motorisés, les conduites à risque (alcool, stupéfiants, vitesse, distracteurs), les nouveaux modes de mobilité dite « douce » (vélo, y compris à assistance électrique, engins de déplacement personnel motorisés) et le risque routier professionnel. Les services de l’État pilotent les actions de sécurité routière inscrites dans le plan départemental d’action de sécurité routière (PDASR), lui-même conçu selon les priorités du DGO. Le plan départemental des contrôles routiers (PDCR) est également établi en lien avec le PDSAR et le DGO. Il a vocation à guider et à optimiser l’action des forces de l’ordre dans leur mission de contrôle de l’application du code de la route par les usagers et de constatation des infractions et délits routiers.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurité routière PLF 2023 -->
 
 DPT Présentation stratégique de la politique transversale
 
@@ -221,7 +217,6 @@ En 2022, de nouvelles mesures et dispositions pour renforcer la sécurité routi
 - du cadre d’évolution sur la voie publique et des conditions d’utilisation des cyclomobiles légers dits « draisiennes » (décret du 14 janvier 2022 et arrêté du 24 février 2022) ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Sécurité routière 11 -->
 
 Présentation stratégique de la politique transversale DPT
 
@@ -266,7 +261,6 @@ En 2018, 3 488 personnes ont perdu la vie sur les routes de France dont 3 248 
 En 2019, la tendance s’est confirmée en France métropolitaine : 3 498 personnes ont perdu la vie sur les routes de France en 2019 (+0,3 % par rapport à 2018), dont 3 244 en France métropolitaine (-0,1 %) et 254 en outre-mer (+5,8 %). Malgré la stagnation à l’échelle de l’ensemble du territoire, le nombre de tués n’avait jamais été aussi faible en France métropolitaine, avec 4 tués de moins qu’en 2018, Ce résultat restait donc en-dessous du niveau enregistré en 2013 pour la France métropolitaine.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurité routière PLF 2023 -->
 
 DPT Présentation stratégique de la politique transversale
 
@@ -321,7 +315,6 @@ de la route
 OBJECTIF DPT-2841 : Lutter contre l’alcool et les pratiques addictives au volant
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Sécurité routière 13 -->
 
 Évaluation des crédits consacrés à la politique transversale DPT
 
@@ -362,7 +355,6 @@ OBJECTIF DPT-2841 : Lutter contre l’alcool et les pratiques addictives au vola
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurité routière PLF 2023 -->
 
 DPT Évaluation des crédits consacrés à la politique transversale
 
@@ -381,7 +373,6 @@ DPT Évaluation des crédits consacrés à la politique transversale
 # AXE 1 : La réduction de l'accidentalité routière
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurité routière PLF 2023 -->
 
 DPT La réduction de l'accidentalité routière
 
@@ -425,7 +416,6 @@ L’année 2021 a été, dans une moindre mesure que 2020, affectée par les mes
 Le bilan sur les 7 premiers mois 2022 présente une augmentation de la mortalité routière par rapport à 2019. Le nombre de morts sur les routes au 2e semestre 2019 ayant été particulièrement bas, il faut s’attendre à ce que le nombre de tués en 2022 soit au final plus élevé qu’en 2019. Par ailleurs, près de la moitié des départements a décidé de relever la vitesse maximale autorisée à 90 km/h sur tout ou partie de leur réseau. Le bilan 2021 a permis d’identifier une augmentation des vitesses moyennes et une différence de tendance de la mortalité routière entre les départements restés à 80 km/h et ceux avec une vitesse maximale autorisée à 90 km/h. Avec un retour à la normale des déplacements, il faut donc s’attendre à ce que les vitesses moyennes en 2022 soient plus élevées qu’en 2019.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Sécurité routière 17 -->
 
 La réduction de l'accidentalité routière DPT
 
@@ -460,7 +450,6 @@ Une refonte du Système d’Information Accidents permet depuis 2019, de rassemb
 Ce nouveau SI accidents vise l’unicité des chaînes de remontée et de la base de données, une utilisation simple et intuitive, la traçabilité des modifications et l’interconnexion avec d’autres SI actuels et futurs. Ainsi il comprendra à terme, outre les données du BAAC, d’autres données présentant un caractère personnel ainsi que les données disponibles sur les routes (caractéristiques, trafics, vitesses) pour améliorer encore la qualité des données sur les accidents. De plus, ce projet prévoit d’interfacer le système avec des fichiers exogènes, tels que le système national du permis de conduire (SNPC) ou celui des immatriculations de véhicule (SIV). Ces interfaçages permettront d’obtenir
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sécurité routière PLF 2023 -->
 
 DPT La réduction de l'accidentalité routière
 
@@ -495,7 +484,6 @@ Au titre de sa compétence statistique, l’ONISR :
 - garantit la qualité de l’ensemble de la chaîne de remontée et d’analyse des accidents et des infractions au code de la route ;
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Sécurité routière 19 -->
 
 La réduction de l'accidentalité routière DPT
 
@@ -548,7 +536,6 @@ Elles consistent à réaliser, piloter, faire effectuer et évaluer des recherch
 L’université apporte un soutien, en particulier par le biais des projets retenus par le biais de l’appel à projets de la DSR, en réalisant des études et des expérimentations pour mieux connaître et appréhender les risques relatifs à l’insécurité routière. Les études et les expertises réalisées alors sont financées par les programmes 207 « Sécurité et éducation routières » et 751 « Structures et dispositifs de sécurité routière ».
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sécurité routière PLF 2023 -->
 
 DPT La réduction de l'accidentalité routière
 
@@ -575,7 +562,6 @@ La part de subvention pour charge de service public reçue par l’université G
 - PUSER – Politiques Urbaines de sécurité routière (2018/2022) :=mettre en regard l’évolution de l’accidentalité routière et ses modalités avec la mise en œuvre de la politique menée en matière de mobilité figurant dans les PDU (plans de déplacements urbains).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Sécurité routière 21 -->
 
 La réduction de l'accidentalité routière DPT
 
@@ -606,7 +592,6 @@ La réduction de l'accidentalité routière DPT
 - Retour à la conduite des 2RM (2019/2022) : étude des comportements et prises de risque « des retournants » à la conduite moto.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sécurité routière PLF 2023 -->
 
 DPT La réduction de l'accidentalité routière
 
@@ -637,7 +622,6 @@ DPT La réduction de l'accidentalité routière
 - Accompagne – Aménagement de la conduite automobile chez des patients présentant des troubles neurocognitifs (2019/2022).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Sécurité routière 23 -->
 
 La réduction de l'accidentalité routière DPT
 
@@ -670,7 +654,6 @@ Un séminaire de coordination a été organisé en novembre 2021 afin d’échan
 - Démonstration finale du projet FUI Tornado : coopération véhicule-infrastructure pour fiabiliser le franchissement de zones à faible visibilité (e.g. rond-point) par les véhicules automatisés en zone peu dense ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sécurité routière PLF 2023 -->
 
 DPT La réduction de l'accidentalité routière
 
@@ -705,7 +688,6 @@ DPT La réduction de l'accidentalité routière
 - Diplôme Inter-Universitaire d’Université « Expertise en Accidentologie et Traumatologie » : fruit d’un partenariat entre l’Université Gustave Eiffel et Aix-Marseille Université (avec la contribution de l’ENSOSP , l’École Nationale Supérieure des Officiers Sapeurs-pompiers et de l’IRCGN, l’Institut de Recherche et de Criminologie de la Gendarmerie Nationale), cette formation s’adresse à tous les professionnels désireux de bien appréhender la complexité de l’accidentologie et de la traumatologie qui en découle : magistrats, avocats, services d’ordre et de secours, assureurs, experts automobiles, responsables et formateurs en sécurité, chargés de mission sécurité de l’état, gestionnaires de réseaux, professionnels de la santé… Elle est une réponse à une demande croissante pour une formation garantissant la qualité d’une expertise en accidentologie et en traumatologie. Elle offre un large éventail dans l’analyse de l’accident : recueil de données sur site, analyse méthodologique de l’accident, analyse du choc, approches
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Sécurité routière 25 -->
 
 La réduction de l'accidentalité routière DPT
 
@@ -736,7 +718,6 @@ Depuis 2017, le Cerema reçoit sa subvention pour charge de service public sur l
 Une partie de cette subvention est consacrée aux activités que le Cerema conduit en matière de sécurité routière. Depuis 2019, le partenariat entre la délégation à la sécurité routière et le Cerema est renforcé par une convention cadre qui précise ces activités et qui attribue une subvention complémentaire financée sur les programmes 207 et 751.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sécurité routière PLF 2023 -->
 
 DPT La réduction de l'accidentalité routière
 
@@ -791,7 +772,6 @@ d) Appui et développement de méthodologie pour les collectivités locales :
 - Développer le programme de formation pour les collectivités territoriales et EPCI.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Sécurité routière 27 -->
 
 La réduction de l'accidentalité routière DPT
 
@@ -820,7 +800,6 @@ Ainsi, le projet GAZEL, en coopération avec l’Université de Bordeaux (équip
 Le projet TARPON (Traitement Automatique des Résumés de Passages aux urgences pour un Observatoire National), co-mené par l’Institut national de la santé et de la recherche médicale (INSERM) propose de construire un outil de surveillance et de recherche basé sur les 21 millions de visites annuelles aux urgences en France. Les premiers résultats montrent une part importante de victimes à vélo, supérieure aux victimes en véhicule léger ou deux-roues motorisés. Par ailleurs, les victimes en trottinette électrique prennent une part croissante de la morbidité en 2020, devenant comparable à celle des piétons.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sécurité routière PLF 2023 -->
 
 DPT La réduction de l'accidentalité routière
 
@@ -857,7 +836,6 @@ Conformément à l’article 6 du décret n° 2001-784 du 28 août 2001 portant
 Le Cerema et l’Université Gustave Eiffel y poursuivent leur mission d’expertise, aux côtés des représentants de l’INSERM, du milieu universitaire et hospitalier. Le comité des experts produit dans ce cadre des analyses et recommandations sur les grands enjeux de sécurité routière.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Sécurité routière 29 -->
 
 La réduction de l'accidentalité routière DPT
 
@@ -872,7 +850,6 @@ La priorité est donnée aux travaux d’évaluation s’orientant vers les disp
 # AXE 2 : L'éducation routière à tous les âges
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sécurité routière PLF 2023 -->
 
 DPT L'éducation routière à tous les âges
 
@@ -921,7 +898,6 @@ Les actions d’éducation à la sécurité routière sont également centrées 
 - l’autonomie et la prise de décision.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Sécurité routière 33 -->
 
 L'éducation routière à tous les âges DPT
 
@@ -952,7 +928,6 @@ L’organisation de l’ASR est financée avec le soutien du programme 207 « s
 L’ASSR1 est requise pour l’obtention du permis AM permettant de conduire un cyclomoteur tandis que l’ASSR2 ou l’ASR est nécessaire pour l’obtention du permis de conduire. Les jeunes, qui n’auraient pas passé ces ASSR, ont la possibilité de les obtenir après un examen organisé par les GRETA et portant sur des connaissances théoriques.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sécurité routière PLF 2023 -->
 
 DPT L'éducation routière à tous les âges
 
@@ -981,7 +956,6 @@ Par ailleurs, depuis 2013, le ministère de l’Éducation nationale, de la Jeun
 Les différentes situations pédagogiques mises en œuvre durant cette semaine peuvent être l’occasion de valider tout ou partie de l’attestation « Savoir rouler à vélo » (SRAV). Ce dispositif s’inscrit dans la mesure visant à « accompagner le développement de la pratique du vélo en toute sécurité » adoptée par le CISR en janvier 2018 et reprise dans le cadre du Plan Vélo et mobilités actives en septembre 2018. Ce dispositif a pour objectif l’apprentissage de la pratique autonome et sécurisée du vélo dans l’espace public pour l’ensemble des enfants avant l’entrée au collège. Il s’organise dans un cadre scolaire, périscolaire ou extrascolaire.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Sécurité routière 35 -->
 
 L'éducation routière à tous les âges DPT
 
@@ -1022,7 +996,6 @@ Comme en 2020, la réalisation d’actions de prévention a été perturbée par
 Le dispositif « permis piéton » bénéficie d’une nouvelle convention, signée le 8 avril 2019. Cette convention fait intervenir le conseiller prévention et coopération de la sécurité intérieure, l’association prévention MAIF et l’Association des Maires de France dans le cadre du partenariat « permis piéton » avec la police nationale. En 2021, 1 355 actions ont permis de sensibiliser 40 767 personnes et de délivrer ledit permis à 29 199 d’entre eux par la DCSP. Depuis 2015,
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sécurité routière PLF 2023 -->
 
 DPT L'éducation routière à tous les âges
 
@@ -1053,7 +1026,6 @@ L’apprentissage de la conduite et de la sécurité routière est un outil priv
 L’éducation à la sécurité routière (ESR) est prévue par le code de l’éducation (articles L312-13, D312-43 à D312-47-1 et R312-47) et a pour objectif de permettre aux élèves d’acquérir un comportement responsable sur l’espace routier.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Sécurité routière 37 -->
 
 L'éducation routière à tous les âges DPT
 
@@ -1076,7 +1048,6 @@ Les services déconcentrés préparent et assurent le passage de l’ASR. En 202
 La dimension prévention routière peut enfin être directement liée aux actes commis et devenir ainsi la modalité d’organisation de l’action éducative.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sécurité routière PLF 2023 -->
 
 DPT L'éducation routière à tous les âges
 
@@ -1103,7 +1074,6 @@ La nouvelle plateforme d’inscription à l’examen, destinée aux écoles de c
 Les volontaires du service national universel (SNU) bénéficient de la gratuité de la préparation au code et du remboursement de la première présentation à l’examen théorique général.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Sécurité routière 39 -->
 
 L'éducation routière à tous les âges DPT
 
@@ -1128,7 +1098,6 @@ La réforme du permis de conduire deux-roues motorisé, entrée en vigueur le 1 
 Le label « qualité des formations au sein des écoles de conduite », créé par arrêté du 26 février 2018, a été conçu pour répondre aux exigences du décret n° 2015-790 du 30 juin 2015 relatif à la qualité des actions de la formation professionnelle continue.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sécurité routière PLF 2023 -->
 
 DPT L'éducation routière à tous les âges
 
@@ -1163,7 +1132,6 @@ Ce dispositif repose sur des conventions entre l’État et :
 - 12 établissements financiers.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Sécurité routière 41 -->
 
 L'éducation routière à tous les âges DPT
 
@@ -1219,7 +1187,6 @@ En 2020, le confinement résultant de la pandémie liée au Covid-19 a provoqué
 En outre, les mesures sanitaires prises par le gouvernement durant l’année 2021 ont eu un impact sur l’organisation des examens du permis de conduire et par conséquent sur le délai annuel médian.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sécurité routière PLF 2023 -->
 
 DPT L'éducation routière à tous les âges
 
@@ -1252,7 +1219,6 @@ En parallèle le téléservice « Télépoints » permettant aux conducteurs q
 Pour 2023, les crédits du programme 751 « Structures et dispositifs de sécurité routière » permettront essentiellement, de poursuivre la modernisation du système d’information de l’éducation routière et du permis de conduire (SI ERPC) engagée en 2020. Ce projet, approuvé par la Direction du numérique de l’État en 2019, repose sur un marché public dédié et vise à répondre au développement rapide des usages numériques, au risque d’obsolescence des différentes applications composant le SI, notamment le SNPC, et à la raréfaction des compétences disponibles pour le maintien en conditions opérationnelles de technologies vieillissantes. L’aboutissement de ce programme est, dans ce contexte, indispensable pour disposer d’un système à l’état de l’art, plus évolutif et apte à répondre aux nouveaux enjeux de sécurité routière, ou d’optimisation des tâches (exemple : télétransmission des demandes de restitution de points émanant des officiers du ministère public).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Sécurité routière 43 -->
 
 L'éducation routière à tous les âges DPT
 
@@ -1283,7 +1249,6 @@ L’éducation à la sécurité routière concerne donc l’ensemble des usagers
 Dès lors, parallèlement à la mobilisation de l’opinion publique et des élus locaux, l’efficacité de l’action de l’État dans la lutte contre l’insécurité et la délinquance routières doit être renforcée par une stratégie de communication gouvernementale orientée vers la prévention, l’éducation et l’information pour mieux favoriser les changements de comportements et l’acceptabilité sociale des mesures.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sécurité routière PLF 2023 -->
 
 DPT L'éducation routière à tous les âges
 
@@ -1308,7 +1273,6 @@ Par ailleurs, en 2020, lors de la crise sanitaire, le trafic a baissé de 80 % 
 En 2021, ont été retenus les thèmes suivants : « partage de la route entre cyclistes et automobilistes », les dangers de l’alcool en conduisant ainsi que les risques liés à l’utilisation d’un téléphone portable sur la route. Les thématiques de la fatigue et de la vitesse ont également été abordées à l’été. Un grand colloque dédié à la thématique «  la mobilité des seniors » a également été organisé fin juin par la Délégation à la sécurité routière.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Sécurité routière 45 -->
 
 L'éducation routière à tous les âges DPT
 
@@ -1337,7 +1301,6 @@ Les DGO sont cosignés par l’État et les Collectivités territoriales. Ils d�
 Au cours de l’année 2022, les préfectures ont engagé la démarche de renouvellement de leurs documents généraux d’orientation pour la période 2023-2027, sous le pilotage de la Délégation à la Sécurité routière. Ces documents, attendus début 2023, définiront ainsi la stratégie locale de prévention de l’insécurité routière, en lien avec le diagnostic territorial (état de l’accidentalité et de la mortalité routière, caractéristiques des usages de la route…), pour la période 2023-2027. Ils devront décliner localement la stratégie nationale définie par la Délégation à la Sécurité routière, rappelée par la circulaire du 25 mai 2022 adressée aux préfets. Quatre enjeux principaux devront être abordés sur l’ensemble du territoire métropolitain et Outre-mer : la prévention de l’insécurité à destination des usagers des deux-roues motorisées, les conduites à risque (alcool, stupéfiants, vitesse, distracteurs), les nouveaux modes de mobilité
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sécurité routière PLF 2023 -->
 
 DPT L'éducation routière à tous les âges
 
@@ -1374,7 +1337,6 @@ Ce fut notamment le cas :
 Plus globalement, la quasi-totalité des actions en milieu universitaire et de nombreuses actions en milieu scolaire n’ont pu être réalisées en 2021.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Sécurité routière 47 -->
 
 L'éducation routière à tous les âges DPT
 
@@ -1407,7 +1369,6 @@ Il s’agit d’une part, de renseigner, rassurer, et aider les usagers de la ro
 Le contrôle avec interception est à cet égard un mode d’action qui permet d’accompagner la sanction de messages pédagogiques sur l’exposition du conducteur et des autres usagers aux risques routiers, aux dispositifs de sécurité et aux comportements dangereux.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sécurité routière PLF 2023 -->
 
 DPT L'éducation routière à tous les âges
 
@@ -1446,7 +1407,6 @@ En 2021, 227 cyclistes ont été tués dans un accident de la route. Ce chiffre 
 7 cyclistes tués sur 10 sont âgés de 55 ans ou plus, et 9 sur 10 sont des hommes.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Sécurité routière 49 -->
 
 L'éducation routière à tous les âges DPT
 
@@ -1481,7 +1441,6 @@ La Gendarmerie nationale (programme 152) mène des actions spécifiques pour pr�
 Des actions sont conduites auprès des conducteurs de deux-roues motorisés pour compléter la formation initiale reçue en auto-école (maîtrise de la trajectoire de sécurité et maniabilité de la moto) et multiplication des opérations de « reprise de guidon » pilotées par les EDSR avant la saison estivale. Le comportement des motocyclistes sur la route est également contrôlé (conformité du véhicule, respect des limitations de vitesse, etc.).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sécurité routière PLF 2023 -->
 
 DPT L'éducation routière à tous les âges
 
@@ -1500,7 +1459,6 @@ Les usagers les plus vulnérables que sont les conducteurs de deux-roues motoris
 # AXE 3 : Le renforcement de la sécurité des infrastructures routières et des véhicules
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sécurité routière PLF 2023 -->
 
 DPT Le renforcement de la sécurité des infrastructures routières et des véhicules
 
@@ -1541,7 +1499,6 @@ La contribution du Cerema à cet objectif repose sur :
 - l’assistance au maintien de la sécurité d’usage du réseau routier national non concédé (surveillance du réseau, entretien courant, interventions sur événements, service hivernal, gestion du trafic, gestion de crise, information routière) et de la qualité de son patrimoine (entretien spécialisé et régénération des routes, ouvrages d’art et équipements) ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Sécurité routière 53 -->
 
 Le renforcement de la sécurité des infrastructures routières et des véhicules DPT
 
@@ -1568,7 +1525,6 @@ Le Cerema exerce aussi une veille internationale pour analyser et transposer en 
 Comme suite à la parution de la nouvelle directive européenne 2019/1936 sur la sécurité des infrastructures routières, dans le but de sa transcription, le Cerema a rédigé un guide méthodologique sur l’application de cette directive en associant les conseils départementaux et les métropoles pour leur réseau routier interurbain. Ce guide intègre notamment certaines dispositions de la loi du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale qui verra évoluer le paysage des gestionnaires de voirie. L’introduction de la notion de sécurité inhérente des infrastructures et du classement en
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sécurité routière PLF 2023 -->
 
 DPT Le renforcement de la sécurité des infrastructures routières et des véhicules
 
@@ -1611,7 +1567,6 @@ En matière de sécurité des personnels intervenant sur zones de chantiers et d
 Le Cerema assure également l’écriture et la mise à jour de la doctrine technique pour la signalisation temporaire (travail de révision sur le manuel du chef de chantier sur routes à chaussées séparées).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Sécurité routière 55 -->
 
 Le renforcement de la sécurité des infrastructures routières et des véhicules DPT
 
@@ -1660,7 +1615,6 @@ Les investissements réalisables portent donc sur les aménagements et équipeme
 Ces opérations et projets sont détaillés dans le rapport précisant l’utilisation par l’AFITF et par les collectivités locales, des recettes qui leur sont versées par le compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers ». Ce rapport est joint en annexe du projet de loi de finances de l’année.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sécurité routière PLF 2023 -->
 
 DPT Le renforcement de la sécurité des infrastructures routières et des véhicules
 
@@ -1691,7 +1645,6 @@ Les vérifications et épreuves des citernes routières fixes, démontables ou e
 Par ailleurs, les études et travaux pré-réglementaires, nécessaires à l’évolution des dispositions administratives et techniques de la réception des véhicules à moteur et de leurs équipements, visent à introduire dans le droit communautaire et la réglementation technique européenne et internationale les propositions prioritaires des experts nationaux et les argumentaires scientifiques correspondants du point de vue de la sécurité des véhicules et de leurs équipements.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Sécurité routière 57 -->
 
 Le renforcement de la sécurité des infrastructures routières et des véhicules DPT
 
@@ -1720,7 +1673,6 @@ Le SSMVM définit annuellement un plan de contrôle et est chargé de recevoir e
 # AXE 4 : La lutte contre le non-respect du code de la route
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sécurité routière PLF 2023 -->
 
 DPT La lutte contre le non-respect du code de la route
 
@@ -1755,7 +1707,6 @@ Toujours selon cette étude, les risques estimés étant multiplicatifs, la cons
 En 2021, d’après le fichier BAAC (Bulletin d’analyse d’accidents corporels de la circulation), au minimum 436 personnes ont été tuées dans un accident après usage de stupéfiants. Cela représente 21 % des personnes tuées dans les accidents mortels dont le résultat du test est connu. Après extrapolation sur l’ensemble des accidents, on estime que 605 personnes ont été tuées en 2021 dans un accident impliquant un conducteur après usage de stupéfiants, contre 731 en 2019.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Sécurité routière 61 -->
 
 La lutte contre le non-respect du code de la route DPT
 
@@ -1804,7 +1755,6 @@ Ces premières analyses montrent également que :
 Par ailleurs, le projet scientifique TARPON actuellement conduit par l’INSERM propose de construire un outil de surveillance et de recherche fondé sur les bases de données du système d’information des urgences en France. Une première classification automatique par type de véhicule des victimes d’accidents de la circulation se présentant aux urgences du CHU de Bordeaux de 2013 à 2020, a permis de constater que parmi les victimes d’accidents qui présentent aux urgences des signes d’alcoolisation, un tiers étaient des cyclistes, un tiers des automobilistes, 22 % des usagers de deux-roues motorisés et 8 % des piétons.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sécurité routière PLF 2023 -->
 
 DPT La lutte contre le non-respect du code de la route
 
@@ -1841,7 +1791,6 @@ Les conducteurs contrôlés positifs aux stupéfiants dans les accidents mortels
 Parmi les 18-24 ans, 21 % des conducteurs contrôlés dans les accidents mortels sont positifs. Cette proportion est équivalente pour les 25-34 ans (19 %). Elle baisse fortement à partir de 45 ans (7 % pour les 45-64 ans).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Sécurité routière 63 -->
 
 La lutte contre le non-respect du code de la route DPT
 
@@ -1886,7 +1835,6 @@ Ces campagnes se décomposent en deux volets :
 - un volet en direction des jeunes, pour qui la mortalité sur la route due à une consommation excessive d’alcool (parfois en combinaison avec la drogue) constitue un problème majeur. Ces campagnes sont signées « Sam, celui qui conduit c’est celui qui ne boit pas », et incitent les jeunes à désigner un conducteur sobre qui pourra les ramener en toute sécurité après leurs soirées. Elles se déclinent de différentes façons et passent toujours
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sécurité routière PLF 2023 -->
 
 DPT La lutte contre le non-respect du code de la route
 
@@ -1915,7 +1863,6 @@ Afin d’accroître cet effort, la sécurité routière a acquis sur son budget 
 Par ailleurs, l’article 98 de la loi n° 2019-1428 du 24 décembre 2019 d’orientation des mobilités (LOM) a prévu que les préfets peuvent prononcer la suspension du permis de conduire dans le délai des 120 heures de la rétention pour les infractions pour lesquelles les vérifications prévues par les articles L. 234-4 à L. 234 6 (conduite sous l’influence de
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Sécurité routière 65 -->
 
 La lutte contre le non-respect du code de la route DPT
 
@@ -1952,7 +1899,6 @@ A ce jour, 285 établissements ont obtenu une qualification de l’Union techniq
 En 2021, 12 840 arrêtés préfectoraux ont été pris à l’encontre de contrevenants pour que leur conduite soit restreinte à des véhicules équipés d’éthylotests anti-démarrage. Depuis avril 2022, ce dispositif est mis en œuvre dans la totalité des départements métropolitains ainsi qu’en Martinique et à la Réunion.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sécurité routière PLF 2023 -->
 
 DPT La lutte contre le non-respect du code de la route
 
@@ -1983,7 +1929,6 @@ Les opérations de contrôles spécifiques suivent la même tendance, +21,01 % 
 48 301 infractions d’alcoolémie ont été relevées. Les effets de la pandémie se font néanmoins toujours sentir en matière de dépistage de l’alcoolémie, les règles sanitaires limitant l’utilisation des éthylotests électroniques. Bien qu’en hausse de +5 % par rapport à 2020, le nombre de contrôles n’a pas rattrapé le niveau de 2019.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Sécurité routière 67 -->
 
 La lutte contre le non-respect du code de la route DPT
 
@@ -2008,7 +1953,6 @@ Le programme 204 finance ainsi des actions en faveur de la prévention et de la 
 L’action de l’État dans ce domaine est complétée par les crédits de l’Objectif national de dépenses d’assurance maladie (Ondam) qui financent l’organisation sur le territoire de structures d’accueil et d’orientation pour les personnes souffrant d’addictions et développant des comportements dangereux pour elles-mêmes et pour les autres. Dans ce cadre, s’organise le déploiement de l’accompagnement médical des conducteurs en situation de mésusage d’alcool ou de troubles de l’usage de l’alcool s’exposant à une décision d’inaptitude à la conduite
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sécurité routière PLF 2023 -->
 
 DPT La lutte contre le non-respect du code de la route
 
@@ -2073,7 +2017,6 @@ Direction générale de la gendarmerie nationale (DGGN).
 Les prévisions et la cible ont été déterminées en tenant compte des orientations et objectifs ministériels, des résultats consolidés obtenus en 2021 et des réalités opérationnelles.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Sécurité routière 69 -->
 
 La lutte contre le non-respect du code de la route DPT
 
@@ -2128,7 +2071,6 @@ Ce dispositif regroupait en 2021, 261 PFAD au sein de la sécurité publique et 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sécurité routière PLF 2023 -->
 
 DPT La lutte contre le non-respect du code de la route
 
@@ -2187,7 +2129,6 @@ La responsabilité du programme 111 incombe au directeur général du travail, 
 - l’Agence nationale pour l’amélioration des conditions de travail (ANACT).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Sécurité routière 71 -->
 
 La lutte contre le non-respect du code de la route DPT
 
@@ -2214,7 +2155,6 @@ Ces documents ont vocation à être publiés chaque année afin de mobiliser les
 Les chiffres rappellent également l’ampleur du risque trajet domicile-travail qui mérite une attention particulière dans ce cadre, même si le lien avec l’activité professionnelle est a priori moins évident.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sécurité routière PLF 2023 -->
 
 DPT La lutte contre le non-respect du code de la route
 
@@ -2245,7 +2185,6 @@ A l’aune des ambitions du PST4 et du PATGM ainsi que du renouvellement à veni
 La DGT coordonne également des actions de prévention en matière de risque routier en s’appuyant sur un réseau de référents régionaux « transports routiers » chargé d’animer, en région, les agents de contrôle professionnalisés dans le contrôle du secteur du transport routier.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Sécurité routière 73 -->
 
 La lutte contre le non-respect du code de la route DPT
 
@@ -2296,7 +2235,6 @@ La 6e édition des journées de la sécurité routière au travail s’est déro
 De plus, depuis le 1er janvier 2017, conformément à l’article L. 121-6 du code de la route, les sociétés qui ne désignent pas les conducteurs auteurs d’infractions routières au volant de véhicules immatriculés au nom de la société reçoivent un avis de contravention pour non désignation de conducteur.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sécurité routière PLF 2023 -->
 
 DPT La lutte contre le non-respect du code de la route
 
@@ -2327,7 +2265,6 @@ Programme 166 : Justice judiciaire
 Les principales causes d’accidents mortels demeurent la vitesse et les conduites addictives (alcool et stupéfiants), suivies du non-respect des règles de priorité, de l’inattention et du défaut de port des équipements de sécurité (ceinture ou casque). Les accidents occasionnés par l’endormissement ou un défaut d’attention du conducteur (téléphone portable, GPS, DVD portable, etc.) sont également régulièrement constatés.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Sécurité routière 75 -->
 
 La lutte contre le non-respect du code de la route DPT
 
@@ -2356,7 +2293,6 @@ La répression des comportements générateurs d’accidents constitue un des pr
 Les services de la police nationale (programme 176) restent également mobilisés pour lutter contre les vitesses excessives et les comportements à risque. Hors dispositif de contrôle sanction automatisé (CSA), près de 135  000 infractions à la vitesse ont été constatées par les services de la sécurité publique en 2021, soit une augmentation de 13 % environ. Les services territoriaux de la direction centrale de la sécurité publique disposent d’un parc de radars embarqués : 114 équipements de terrain embarqués débarquables (ETED) et 64 équipements de terrain mobiles (ETM). L’activité de contrôle de la vitesse au moyen des équipements enregistre une légère hausse en 2021 par rapport à 2020 : 607 206 avis de contravention en 2021 contre 595 471 en 2020.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sécurité routière PLF 2023 -->
 
 DPT La lutte contre le non-respect du code de la route
 
@@ -2385,7 +2321,6 @@ La politique du garde des Sceaux en matière de circulation routière s’est in
 Dans la majorité des juridictions, le traitement de ce contentieux de masse est facilité par un recours accru aux nouvelles technologies et une diversification des réponses pénales, notamment par le recours aux procédures simplifiées et l’enrichissement du contenu des mesures alternatives aux poursuites.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Sécurité routière 77 -->
 
 La lutte contre le non-respect du code de la route DPT
 
@@ -2418,7 +2353,6 @@ Une expérimentation a été menée à compter de novembre 2018 auprès des unit
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sécurité routière PLF 2023 -->
 
 DPT La lutte contre le non-respect du code de la route
 
@@ -2443,7 +2377,6 @@ Les ordonnances pénales se partagent entre les infractions relatives à la cond
 Enfin, les jugements prononcés en audience correctionnelle relatifs au contentieux routier sont pour 49 % des condamnations pour infractions « papiers ». Pour 31 % des condamnations prononcées à l’audience, l’auteur a accepté la procédure de CRPC qui lui a été proposée par le procureur de la République (31 %).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Sécurité routière 79 -->
 
 La lutte contre le non-respect du code de la route DPT
 
@@ -2456,7 +2389,6 @@ La conduite en état alcoolique représente 61 % des infractions relatives aux 
 Parmi les condamnations prononcées pour conduite en état alcoolique, 16 % l’ont été dans le cadre d’infractions multiples en 2019 – 17 % en 2020. La peine d’emprisonnement est moins prononcée en 2020 qu’en 2019. En effet, en 2019, la peine d’emprisonnement est prononcée dans 19 % des cas lorsque la condamnation est en infraction unique (13 % en 2020), dans 63 % des cas lorsque la condamnation est prononcée dans le cadre d’une infraction multiple (52 % en 2020), et dans 83 % lorsque l’auteur de l’infraction est en état de récidive (71 % en 2020).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sécurité routière PLF 2023 -->
 
 DPT La lutte contre le non-respect du code de la route
 
@@ -2475,7 +2407,6 @@ Afin de lutter efficacement contre les infractions routières, qu’elles soient
 Ainsi, depuis 2017, des ateliers réguliers réunissent l’ANTAI, la DACG, le parquet de Rennes et les autorités compétentes des Pays-Bas (pays partenaire de l’expérimentation) et ont permis de mettre en œuvre des échanges dématérialisés de sanctions pécuniaires, dans un premier temps dans le sens France vers Pays-Bas, afin d’améliorer leur recouvrement - et partant de diminuer les commissions d’infractions à la sécurité routière. La DACG est acteur à ce titre du projet E-Codex actuellement en cours visant à concevoir un outil d’échanges dématérialisés entre les Pays-Bas et la France.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Sécurité routière 81 -->
 
 La lutte contre le non-respect du code de la route DPT
 
@@ -2486,7 +2417,6 @@ La lutte contre le non-respect du code de la route DPT
 Cette répartition par âge diffère toutefois selon la nature de l’infraction principale sanctionnée. Ainsi, les auteurs de conduite sans permis sont très jeunes (41 % en 2020, dont 3 % sont mineurs). Les jeunes sont aussi très représentés chez les condamnés pour défaut d’assurance (27 % de moins de 25 ans en 2020). En revanche, les condamnés pour conduite malgré suspension de permis sont plus âgés : les moins de 25 ans représentent en effet seulement 20 % des condamnés en 2020, leur âge moyen étant de 36 ans (contre 30 ans pour conduite sans permis et 33 ans pour défaut d’assurance). Cela s’explique par le fait que cette infraction implique d’avoir déjà été condamné à une mesure de suspension de permis auparavant.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Sécurité routière PLF 2023 -->
 
 DPT La lutte contre le non-respect du code de la route
 
@@ -2503,7 +2433,6 @@ L’implication du ministère de la justice dans le contrôle automatisé, déci
 Le procès-verbal électronique, qui rationalise la chaîne de traitement contraventionnelle en diminuant les coûts de traitement, est désormais généralisé.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Sécurité routière 83 -->
 
 La lutte contre le non-respect du code de la route DPT
 
@@ -2538,7 +2467,6 @@ Une dépêche DACG du 27 février 2017 précise les modalités d’application d
 Décidée lors du Comité interministériel de sécurité routière du 2 octobre 2015, la création d’un fichier des assurés (FVA) a été introduite dans la loi de modernisation de la justice du XXIe siècle du 18 novembre 2016. Le décret n° 2018-644 du 20 juillet 2018 a précisé les modalités de constitution, d’alimentation et de consultation de ce fichier. Constitué par l’Association pour la gestion des informations sur le risque en assurance (AGIRA), ce fichier contient les informations relatives aux contrats souscrits par les assurés : l’immatriculation du véhicule, le nom de l’assureur et le numéro du contrat avec sa période de validité. Toutes ces données sont mises à la disposition des forces de l’ordre depuis le 1er janvier 2019.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Sécurité routière PLF 2023 -->
 
 DPT La lutte contre le non-respect du code de la route
 
@@ -2559,7 +2487,6 @@ Dans le cadre de la prise en charge des auteurs d’infractions routières, les 
 En vue d’apporter une réponse pénale adaptée aux infractions routières, le législateur a consacré une nouvelle sanction sous la forme du suivi d’un stage de sensibilisation à la sécurité routière. Ces stages peuvent constituer une obligation prononcée dans le cadre de mesures probatoires (sursis avec mise à l’épreuve - SME, sursis avec obligation d’accomplir un travail d’intérêt général - STIG, ajournement avec mise à l’épreuve - AME) ou constituer une modalité d’exécution de la peine de travail d’intérêt général (TIG). Ils peuvent également être proposés aux personnes bénéficiant d’une mesure d’aménagement de peine (placement sous surveillance électronique – PSE, libération conditionnelle - LC, semi-liberté - SL, placement extérieur - PE).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Sécurité routière 85 -->
 
 La lutte contre le non-respect du code de la route DPT
 
@@ -2592,7 +2519,6 @@ Programme 751 : Structures et dispositifs de sécurité routière
 Programme 753 : Contrôle et modernisation de la politique de la circulation et du stationnement routiers
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Sécurité routière PLF 2023 -->
 
 DPT La lutte contre le non-respect du code de la route
 
@@ -2623,7 +2549,6 @@ L’ANTAI est un établissement public chargé de traiter et d’acheminer les a
 L’ANTAI poursuivra en 2023 la modernisation et la sécurisation de la chaîne de traitement des infractions et son adaptation à de nouvelles natures d’infraction ou à de nouveaux équipements afin de lui permettre de répondre de manière efficace et réactive aux nouveaux besoins de l’État et des collectivités publiques, tout en restant pleinement mobilisée face à la persistance de la crise sanitaire.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Sécurité routière 87 -->
 
 La lutte contre le non-respect du code de la route DPT
 
@@ -2658,7 +2583,6 @@ Une directive permet la poursuite transfrontalière des conducteurs ressortissan
 L’impact socio-économique est évalué par l’indicateur « Évolution des vitesses moyennes » qui a pour finalité de constater les conséquences induites sur le comportement des conducteurs par la mise en place du dispositif de contrôle automatisé.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Sécurité routière PLF 2023 -->
 
 DPT La lutte contre le non-respect du code de la route
 
@@ -2714,7 +2638,6 @@ Le ratio ACO/DIF vitesse pour les immatriculations françaises s’élève à 73
 Il s’inscrit en légère baisse par rapport à 2020 (-2,2 points) principalement en raison de lenteurs de l’interface de constatation des infractions : l’allongement des délais de traitement au second semestre a entraîné un report au début 2022 des envois d’ACO initiaux correspondant aux infractions relevées au dernier trimestre 2021. Les problèmes de lenteurs ont été résolus fin décembre 2021 : il n’y a donc plus de retard de traitement en 2022. Toutefois, ce ratio reste tout de même très supérieur à celui de 2019 (+8,3 points) grâce à la poursuite de la réhabilitation des radars dégradés en marge des mouvements sociaux et à la modernisation du parc des radars.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Sécurité routière 89 -->
 
 La lutte contre le non-respect du code de la route DPT
 
@@ -2749,7 +2672,6 @@ Sur les réseaux en agglomération la hausse est plus mesurée : +0,8 km/h pou
 Le seul réseau connaissant une baisse de la moyenne des vitesses pratiquées par les véhicules de tourisme de jour est celui des artères en centre-ville d’agglomération moyennes, passant de 42,4 km/h à 41,0 km/h (-1,4 km/h).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Sécurité routière PLF 2023 -->
 
 DPT La lutte contre le non-respect du code de la route
 
@@ -2792,7 +2714,6 @@ Programme 753 : Contrôle et modernisation de la politique de la circulation e
 Le programme 753 porte le développement du procès-verbal électronique, avec le concours du programme 152 « Gendarmerie nationale », du programme 176 « Police nationale » et du programme 166 « Justice judiciaire ». Il participe ainsi à la modernisation de la chaîne de traitement des infractions aux règles de stationnement. Il est financé au moyen d’une partie des recettes des amendes forfaitaires hors contrôle automatisé et des amendes forfaitaires majorées versées à la seconde section du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers ».
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Sécurité routière 91 -->
 
 La lutte contre le non-respect du code de la route DPT
 
@@ -2819,7 +2740,6 @@ Toutes les collectivités territoriales qui mettent en œuvre le stationnement p
 Les collectivités qui choisissent de confier à l’ANTAI la notification des FPS signent une convention dite « cycle complet ». La prestation de l’Agence, qui fait l’objet d’une refacturation, consiste à éditer et envoyer, pour le compte des collectivités, les avis de paiement de FPS au domicile des redevables.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Sécurité routière PLF 2023 -->
 
 DPT La lutte contre le non-respect du code de la route
 
@@ -2862,7 +2782,6 @@ Mode de calcul :
 - au dénominateur : nombre de dossiers d’infraction créés pour des infractions relevées à l’encontre de propriétaires de véhicule immatriculé en France, Belgique ou Suisse lorsqu’il n’y pas d’interception et de l’ensemble des personnes ayant fait l’objet d’une interception au moyen d’un dispositif de verbalisation électronique par les services de l’État au cours de l’année considérée, auquel on retire le nombre de dossiers d’infraction avec saisine validée.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Sécurité routière 93 -->
 
 La lutte contre le non-respect du code de la route DPT
 
@@ -2881,7 +2800,6 @@ La lutte contre le non-respect du code de la route DPT
 # Présentation des crédits par programme
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Sécurité routière PLF 2023 -->
 
 DPT Présentation des crédits par programme
 
@@ -2914,7 +2832,6 @@ Dans l’exercice de ses missions, l’administration pénitentiaire a mis en pl
 L’administration pénitentiaire n’est pas en mesure d’isoler le coût de sa contribution à la mise en œuvre de la politique de sécurité routière.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Sécurité routière 97 -->
 
 Présentation des crédits par programme DPT
 
@@ -2961,7 +2878,6 @@ Il participe également aux initiatives conduites par le comité interministéri
 Le responsable du programme n’est pas en mesure d’évaluer le coût de sa contribution à la mise en œuvre de la politique de sécurité routière.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Sécurité routière PLF 2023 -->
 
 DPT Présentation des crédits par programme
 
@@ -2992,7 +2908,6 @@ L’APER, et plus généralement l’ESR chez les plus jeunes, a fait l’objet 
 Le montant des crédits inscrits sur le programme 140 correspond à la valorisation de la masse salariale relative au temps passé par les personnels enseignants et de direction à l’éducation à la sécurité routière au long de la scolarité des élèves à l’école (1er degré).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Sécurité routière 99 -->
 
 Présentation des crédits par programme DPT
 
@@ -3025,7 +2940,6 @@ Le montant des crédits inscrits sur le programme 141 correspond à la valorisa
 L’intervention de ces personnels, à chaque niveau de responsabilité, est évaluée selon le temps passé et le niveau d’intervention.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Sécurité routière PLF 2023 -->
 
 DPT Présentation des crédits par programme
 
@@ -3071,7 +2985,6 @@ Les ETPT correspondent principalement à :
 - l’activité consacrée à la sécurité routière des effectifs assurant des missions polyvalentes au sein des brigades territoriales.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Sécurité routière 101 -->
 
 Présentation des crédits par programme DPT
 
@@ -3106,7 +3019,6 @@ Ces opérateurs, placés sous la tutelle du service de la recherche et de l’in
 Le programme 159 ne porte pas de crédits destinés à la politique de sécurité routière, mais contribue à cette politique transversale par le biais du CEREMA, partenaire de la délégation à la sécurité routière. La nature et le détail des dépenses faites par le CEREMA sont présentés dans l’objectif 2 « Mieux connaître les causes et les conséquences de l’insécurité routière » et l’objectif 8 « Améliorer la sécurité des infrastructures de transport ».
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Sécurité routière PLF 2023 -->
 
 DPT Présentation des crédits par programme
 
@@ -3147,7 +3059,6 @@ Pour 2022, les moyens en personnels prévus en LFI sont de 2 187 ETPT, effecti
 En ce qui concerne les dépenses de personnel, la détermination de la masse salariale est assurée par l’application du coût moyen par catégorie d’emploi au regard du nombre d’ ETPT respectifs de magistrats et de fonctionnaires, pour chaque année de gestion.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Sécurité routière 103 -->
 
 Présentation des crédits par programme DPT
 
@@ -3192,7 +3103,6 @@ Les crédits relatifs à la sécurité routière sont utilisés d’une part par
 - pour la location de centres de contrôles par les DREAL aux fins de réception des véhicules ;
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Sécurité routière PLF 2023 -->
 
 DPT Présentation des crédits par programme
 
@@ -3233,7 +3143,6 @@ L’action 03 « Sécurité routière » du programme « Police nationale »
 - la surveillance, le contrôle et la régulation, qui concerne les interventions consécutives à des accidents de la route et les contrôles routiers (vitesse, alcoolémie, conduite sous l’emprise de stupéfiants, port de la ceinture, téléphones portables).
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Sécurité routière 105 -->
 
 Présentation des crédits par programme DPT
 
@@ -3276,7 +3185,6 @@ La DPJJ dispose, au 1er juin 2022, de 1 242 établissements et services :
 - 1 014 habilités et contrôlés par le ministère de la justice (dont 238 financés exclusivement par l’État), relevant du secteur associatif habilité (SAH).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Sécurité routière PLF 2023 -->
 
 DPT Présentation des crédits par programme
 
@@ -3311,7 +3219,6 @@ Les crédits du programme 182 pris en compte dans le document de politique trans
 Le programme 190 « Recherche dans les domaines de l’énergie, du développement et de la mobilité durable » relève du ministère de la Transition énergétique. Ce programme couvre la recherche dans les domaines du développement durable, de l’énergie, des risques, des transports, de la construction et de l’aménagement.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Sécurité routière 107 -->
 
 Présentation des crédits par programme DPT
 
@@ -3350,7 +3257,6 @@ Le programme 203 « Infrastructures et services de transports » concerne à l
 Les crédits de sécurité routière correspondent à l’entretien courant du réseau routier et au contrôle du transport routier.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Sécurité routière PLF 2023 -->
 
 DPT Présentation des crédits par programme
 
@@ -3411,7 +3317,6 @@ Les dépenses prises en compte pour évaluer la contribution de ce programme se 
 .
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Sécurité routière 109 -->
 
 Présentation des crédits par programme DPT
 
@@ -3456,7 +3361,6 @@ Ce programme regroupe les moyens transversaux bénéficiant à l’ensemble des 
 La mise en œuvre repose sur des actions d’éducation à la sécurité routière à destination des élèves des établissements scolaires nécessitant l’intervention de personnels des services centraux et déconcentrés (rectorats et directions des services départementaux de l’Éducation nationale) dont les traitements relèvent du programme 214.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Sécurité routière PLF 2023 -->
 
 DPT Présentation des crédits par programme
 
@@ -3497,7 +3401,6 @@ S’agissant des dépenses de titre 2 :
 - Sur l’action 01 « « État-major et services centraux » » sont imputés les ETPT de la DLPAJ et de la DRH qui contribuent à la politique de la sécurité routière. Les dépenses T2 inscrites correspondent à la masse salariale des agents.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Sécurité routière 111 -->
 
 Présentation des crédits par programme DPT
 
@@ -3542,7 +3445,6 @@ Pour l’année 2022, la programmation des dépenses SIC participant à la polit
 En 2022, les crédits sont essentiellement liés aux systèmes d’information DICEM, TENET et HISTOVEC qui représentent 77 % en AE et en CP des dépenses programmées. Les montants programmés sur ces les projets TENET et HISTOVEC expliquent la forte augmentation de la programmation des crédits dédiés aux missions de la sécurité routière par rapport à 2021.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Sécurité routière PLF 2023 -->
 
 DPT Présentation des crédits par programme
 
@@ -3577,7 +3479,6 @@ Il assure également le financement des activités « soutien » de l’admini
 Il œuvre en faveur de la transition écologique pour un développement durable en permettant la définition et l’évaluation des politiques publiques et en portant une organisation et un pilotage de services en adéquation avec ce projet.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Sécurité routière 113 -->
 
 Présentation des crédits par programme DPT
 
@@ -3620,7 +3521,6 @@ La finalité de ce programme est de contribuer au développement du sport dans s
 Depuis le 9 janvier 2018, le CISR a adopté une mesure visant à « accompagner le développement de la pratique du vélo en toute sécurité ». L’opération « savoir rouler à vélo » permet à la direction des sports de porter cette mesure.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Sécurité routière PLF 2023 -->
 
 DPT Présentation des crédits par programme
 
@@ -3657,7 +3557,6 @@ Depuis le 1er janvier 2020, le programme 354 « Administration territoriale de
 - d’autre part, les crédits de fonctionnement et d’investissement du réseau des préfectures, des sous-préfectures, des SGAR, des DDI et des DR sous l’autorité des préfets en France métropolitaine et dans les départements, régions, collectivités uniques d’outre-mer, les hauts commissariats et les administrations supérieures et la préfecture de police pour le département des Bouches-du-Rhône
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Sécurité routière 115 -->
 
 Présentation des crédits par programme DPT
 
@@ -3700,7 +3599,6 @@ L’évaluation de la contribution financière, de ces deux actions, à la sécu
 Le programme 751 «  Structures et dispositifs de sécurité routière  » relève du ministère de l’Intérieur et des Outre-mer. Il est placé sous la responsabilité de la déléguée à la sécurité routière.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Sécurité routière PLF 2023 -->
 
 DPT Présentation des crédits par programme
 
@@ -3733,7 +3631,6 @@ Ce programme est dédié au développement du procès-verbal électronique (PVé
 L’intégralité des crédits du programme 753 est mobilisée en faveur de la politique de sécurité routière.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Sécurité routière 117 -->
 
 Présentation des crédits par programme DPT
 

@@ -76,7 +76,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - VI - LA REVUE DE DEPENSES ET LES ECONOMIES STRUCTURELLES — p. 70
@@ -105,7 +104,6 @@ En effet, le ministère des armées a fait face en gestion à de nombreux surco�
 [^1]: 1 Y compris 1,575 Md€ ouverts fin 2023, gelés et reportés à l’exercice 2024 – voir la note d’analyse de l’exécution budgétaire 2023.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 S’agissant des effectifs, le ministère des armées a réussi en 2024 à contenir les départs tout en réalisant ses recrutements à un rythme soutenu, ce qui lui a permis de réaliser un schéma d’emplois de +479 ETP, légèrement au-delà de l’objectif qu’il s’était fixé en loi de finances initiale. Les mesures générales et catégorielles dont ses agents ont bénéficié par ailleurs – notamment la mise en œuvre désormais complète de la nouvelle politique de rémunération des militaires, ou la revalorisation en fin d’année des grilles indiciaires des sous-officiers supérieurs – l’ont conduit à mobiliser l’intégralité de ses crédits de titre 2. Il n’a ainsi pu tirer parti de cette dynamique positive de recrutement pour rattraper le retard qu’il a accumulé ces dernières années par rapport à la trajectoire d’effectifs prévue par les LPM successives. À périmètre comparable, il termine ainsi l’année 2024 avec 264 824 ETP contre un sous-jacent LPM de 270 100 ETP. Ces mesures salariales améliorent l’attractivité du ministère des armées, facilitant ainsi la réalisation de ses objectifs en matière de recrutement et de fidélisation. Toutefois, elles sont intégrées au socle des dépenses de titre 2, ce qui réduit aussi les marges de manœuvre du ministère pour financer les ambitions d’augmentation d’effectifs portées par la LPM.
 
@@ -182,7 +180,6 @@ La répartition des quatre programmes de la mission Défense est restée stable 
 [^2]: 2 Le ministère des armées est également responsable de la mission Anciens combattants, mémoire et liens avec la Nation ; il gère également des crédits de la mission Recherche et enseignement supérieur. 3 Loi n° 2023-703 du 1er août 2023 relative à la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense. 4 Décret n° 2024-124 du 21 février 2024 portant annulation de crédits. 5 Loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2024.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 En ce qui concerne la nature des dépenses, le titre 2 prédomine (39,7 % des crédits, CAS Pensions inclus). Hors CAS Pensions, ces crédits représentent 15,2 % des dépenses de personnel de l’État. Les dépenses d’investissement (titre 5) rassemblent quant à elles 25,0 % des ressources de la mission : la mission Défense reste ainsi la première source des dépenses d’investissement du budget de l’État et représente 73,9 % des crédits de titre 5, contre 13,3 % de l’ensemble des dépenses6.
 
@@ -275,7 +272,6 @@ Première année couverte par la LPM 2024-2030, l’exercice 2024 respecte cette
 [^7]: 7 Un amendement parlementaire a annulé 7,6 M€ sur le programme 212 et 15 M€ sur le programme 178, en AE et CP, au titre de la compensation au profit des régions des réductions tarifaires appliquées aux militaires et à leurs familles pour les transports ferroviaires d’intérêt régional (TER, Intercités). 8 Dont 26 dédiés au SIAé, hors périmètre de la trajectoire indiquée en LPM.
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 15 -->
 
 <!-- tableau id=p015-t146 pages=15 -->
 - **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant (en M€)
@@ -306,7 +302,6 @@ En complément des crédits programmés en loi de finances initiale pour 2024, l
 [^9]: 9 Composé des opérations stratégiques suivantes : DIS, RENS, PPA, EPA, PEM, AOA, INFRA, EAC, EPM, EPP – voir les points d’attention par programme, au chapitre II. 10 Les « opérations stratégiques » constituent un niveau de regroupement des ressources budgétaires de la nomenclature par activité (direction du budget, Recueil des règles de comptabilité budgétaire de l’État, janvier 2023). 11 Notamment : 13 Rafale, 12 canons CAESAR, 282 véhicules blindés SCORPION, une FDI, un SNA Barracuda, deux A400M, deux patrouilleurs outre-mer.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Tableau n° 2 : chroniques budgétaires associées à l’agrégat « équipement »
 
@@ -334,7 +329,6 @@ Le rapport annexé à la LPM mentionne uniquement l’enveloppe globale de besoi
 La ventilation des ressources programmées en loi de finances initiale pour 2024, puis l’exercice d’ajustement annuel de la programmation militaire tenu en 2024 pour la période 2025-2030, a conduit à ajuster ces trajectoires comme suit. On constate un effort substantiel sur les munitions (+943 M€ soit +5,6 % sur la période), la défense surface-air (+578 M€ soit +12,3 %) et les drones (+513 M€ soit +8,8 %), ainsi que la création du domaine d’effort spécifique à l’intelligence artificielle (622 M€). À l’inverse, aucun axe d’effort prioritaire ne fait l’objet de réduction significative, à l’exception de l’innovation (-231 M€ soit -2,2 %).
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 17 -->
 
 <!-- tableau id=p017-t151 pages=17 -->
 - **Titre** : Tableau n° 3 : chroniques budgétaires associées aux efforts prioritaires, actualisées en LFI 2024 et en A2PM (besoins reconnus, CP, M€)
@@ -371,7 +365,6 @@ Au titre des mesures d’effort budgétaire prises par décret au printemps 2024
 Ensuite, la gestion de l’exercice 2024 a été marquée par un effort important de soutien à l’Ukraine, d’engagements opérationnels extérieurs, et de missions intérieures (en particulier la sécurisation des Jeux Olympiques et le soutien aux forces de sécurité intérieure en réponse aux événements de Nouvelle-Calédonie). C’est la raison pour laquelle la loi de finances de fin de gestion a ouvert 677,0 M€ de crédits (autorisations d’engagement et crédits de paiement) sur le programme 178 et 160,0 M€ de crédits de titre 2 (hors CAS Pensions). Ces ouvertures ont été partiellement couvertes par des annulations de crédits mis en réserve sur le programme 146
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 (-532,0 M€) et plus subsidiairement sur les programmes 212 (-40,7 M€ en AE et -37,6 M€ en CP – hors titre 2) et 144 (-33,0 M€). Ces ouvertures et annulations sont détaillées dans le tableau suivant.
 
@@ -403,7 +396,6 @@ D’abord, le « besoin d’auto-financement » excède largement, pour chacun d
 Ensuite, les opérations militaires contribuant à la réassurance des pays du flanc Est de l’OTAN (missions Lynx dans les pays Baltes et Aigle en Roumanie) avaient atteint, dès la mi-2022, le format qu’elles ont conservé en 2023 puis en 2024 – et cela même alors que le projet de loi de finances pour 2024 était toujours en cours de préparation au sein du ministère des armées. Ces opérations ne sont pas formellement concernées par l’article 5 de la loi de programmation militaire et sa clause de refinancement interministériel.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 19 -->
 
 Enfin, chaque année, la provision prévue au titre des surcoûts occasionnés par les OPEX et MISSINT s’avère tendanciellement insuffisante ; chaque année, cette sous-évaluation est expliquée par le ministère par des baisses d’effectifs engagés ou par le retrait des forces françaises de certains théâtres d’opérations ; et chaque année, les surcoûts constatés au cours de l’exercice budgétaire rendent nécessaires de difficiles arbitrages de fin de gestion, pour un volume significatif de crédits budgétaires, qui se traduisent soit par des annulations de crédits d’équipement internes à la mission Défense (comme ce fut encore le cas en 2024), soit par des ouvertures de crédits affectant en définitive l’équilibre général du budget de l’État (voir le graphique ci-après)12.
 
@@ -442,7 +434,6 @@ Note : les « ouvertures de crédits » s’entendent sur les programmes budgét
 [^12]: 12 On peut en outre se poser la question de l’opportunité d’une application automatique et complète du mécanisme de solidarité interministérielle, dans la mesure où les documents internes au ministère des armées relatifs au bouclage des travaux de LPM indiquent qu’en 2024 et 2025, une partie de l’activité aérienne prévue pour les forces a été remplacée par la moitié de l’activité OPEX : cette dernière répond donc non seulement à la volonté politique d’engager les armées au service de la sécurité nationale, qui sous-tend le mécanisme d’abondement prévu par la LPM, mais aussi très directement au maintien des compétences des pilotes.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Compte tenu de la situation générale des finances publiques, la Cour ne peut qu’insister une fois encore sur l’impérieuse nécessité d’une évaluation réaliste des dépenses de la mission Défense dès la construction des projets de loi de finances, afin de réduire les risques budgétaires en exécution aux seuls réels « aléas de gestion », c’est-à-dire aux faits nouveaux qui n’étaient pas connus dès la budgétisation.
 
@@ -457,7 +448,6 @@ En complément, la direction des affaires financières a demandé aux responsabl
 [^13]: 13 Déléguée, depuis 2022, dans les fonctions de contrôleur budgétaire – Cour des comptes, Note d’analyse de l’exécution budgétaire de la mission Défense pour l’exercice 2023, avril 2024. 14 La direction des affaires financières précise qu’elle poursuit l’approche adoptée par le CBCM avant le transfert au ministère des armées du contrôle budgétaire, « consistant à donner un avis favorable à des documents de gestion prenant en compte des hypothèses de financements interministériels pour assurer la couverture des surcoûts ». 15 Cour des comptes, Le contrôle budgétaire au ministère des armées : premier bilan de l’expérimentation, exercices 2022-2023, audit flash, avril 2024. 16 Direction du budget, Recueil des règles de comptabilité budgétaire de l’État, janvier 2023 (paragraphe II.A.2.3).
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 21 -->
 
 sur la revue de dépenses), puis les projets de loi de finances prévoyant des ressources de la mission Défense conformes à cette trajectoire sans ajustement, engendrent une tension structurelle en gestion. Le ministère des armées, lorsqu’il se heurte à des surcoûts imprévus ou une conjoncture défavorable, est vite amené soit à considérer de moindres crédits pour certains objectifs capacitaires assignés par la loi de programmation militaire, soit à militer pour la levée intégrale de la réserve de précaution indépendamment des difficultés d’ensemble de pilotage des finances publiques, un dilemme que le gestionnaire peut rarement résoudre à son seul niveau.
 
@@ -472,7 +462,6 @@ Parmi ces reports, 30,1 Md€ entrants17 concernent des autorisations d’engage
 [^17]: 17 Et 32,5 Md€ sortants – arrêté du 31 janvier 2025 portant report de crédits, NOR : ECOB2500829A. 18 Voir la section IV.C ci-dessous relative à la gestion des autorisations d’engagement affectées.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : de la LFI 2024 à l’exécution (AE, en Md€)
 
@@ -481,7 +470,6 @@ Source : Cour des comptes
 Les crédits de paiement reportés (1,6 Md€ au total pour la mission) comportaient essentiellement les crédits ouverts en fin de gestion 2023 et gelés. Ces crédits finançaient, pour 1,5 Md€, des commandes et livraisons anticipées dès mars 2023 mais ressortissant du périmètre physique de la LPM 2024-2030 ; ils incluaient par ailleurs 200 M€ alloués au programme 146 au titre du « fonds spécial pour l’équipement militaire de l’Ukraine ».
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 23 -->
 
 ###### Graphique n° 5 : de la LFI 2024 à l’exécution (CP, en Md€)
 
@@ -494,7 +482,6 @@ De fait, commence à se stabiliser la situation constatée l’an dernier, marqu
 Au cours de l’année 2024, la mission Défense a connu de nombreux virements et transferts, entrants et sortants, en particulier (pour les mouvements dépassant 10 M€) :
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 - le programme 144 a reçu 78,9 M€ d’autorisations d’engagement et de crédits de paiement, provenant pour l’essentiel (76,7 M€) du programme 129 – Coordination du travail gouvernemental19, pour le financement de besoins opérationnels de la DGSE20 ;
 
@@ -513,7 +500,6 @@ La mission Défense a également été bénéficiaire d’attributions de produi
 [^19]: 19 Décret n° 2024-604 du 26 juin 2024 portant transfert de crédits. 20 Le reste des crédits provenant des programmes 214 – Soutien de la politique de l’éducation nationale, 310 – Conduite et pilotage de la politique de la justice, 176 – Police nationale et 124 – Conduite et soutien des politiques sanitaires et sociales. 21 Décret n° 2024-602 du 26 juin 2024 portant transfert de crédits. 22 Décret n° 2024-602 du 26 juin 2024 portant transfert de crédits. 23 Décret n° 2024-601 du 26 juin 2024 portant virement de crédits. 24 Décret n° 2024-1055 du 22 novembre 2024 portant virement de crédits. 25 Décret n° 2024-1055 du 22 novembre 2024 portant virement de crédits.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 25 -->
 
 En tenant compte des reports de crédits, des mouvements réglementaires et des ressources extra-budgétaires, les crédits ouverts en 2024 s’élèvent donc au total à 101,3 Md€ en autorisations d’engagement (+49 % par rapport aux crédits ouverts en loi de finances initiale, du fait du volume important d’autorisations d’engagement affectées reportées depuis l’exercice 2023) et 59,7 Md€ en crédits de paiement (+4,9 % par rapport aux crédits ouverts en loi de finances initiale).
 
@@ -528,7 +514,6 @@ En outre, au 31 décembre 2024, 715 M€ restaient gelés sur le programme 178 e
 [^26]: 26 Le taux de mise en réserve était, en 2022 et pour les exercices précédents, de 4 % hors dépenses de titre 2 ; il était passé à 5 % en 2023. 27 Décret n° 2024-124 du 21 février 2024 portant annulation de crédits (10,0 Md€ d’autorisations d’engagement et 10,2 Md€ de crédits de paiement pour l’ensemble du budget de l’État, dont 105,8 M€ d’autorisations d’engagement et de crédits de paiement de titre 2 pour la mission Défense). 28 Présentation en comité directeur du programme 146, 24 septembre 2024.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t133 pages=26 -->
 - **Titre** : Tableau n° 5 : crédits mis en réserve (en M€)
@@ -566,7 +551,6 @@ L’annulation de crédits mis en réserve a conduit pour l’essentiel :
 En 2024, le ministère des armées a presque intégralement consommé les crédits de paiements disponibles sur la mission Défense (98,1 %, en tenant compte des annulations de fin d’année et des ressources extrabudgétaires). Le solde (1 114,2 M€) s’explique pour 715 M€ par le gel d’une partie des crédits qui avaient été ouverts en LFFG 2023 et immédiatement reportés à 2024 sur le P178, et pour 311,8 M€ sur le P146 par des rattachements tardifs de fonds de concours non consommés sur 2024 et reportés sur 2025. Rapportée aux ressources ouvertes en LFI, la consommation d’autorisations d’engagement s’établit à 88,8 %. En revanche, en tenant compte des reports entrants, en particulier les autorisations d’engagement affectées sur tranches fonctionnelles à hauteur de 30,1 Md€, et des mouvements réglementaires, la consommation de 60,2 Md€ ne représente plus que 59,5 % du total des ressources disponibles.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 27 -->
 
 ###### Graphique n° 6 : LFI et exécution 2019-2024 (AE et CP, en Md€)
 
@@ -633,7 +617,6 @@ Note : les données d’exécution incluent les reports, les mouvements régleme
 L’analyse de l’évolution des dépenses par opération stratégique (tableau ci-dessous) fait apparaître une situation hétérogène.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t146 pages=28 -->
 - **Titre** : Tableau n° 6 :  évolution des crédits exécutés du ministère par opération stratégique (CP, M€)
@@ -672,7 +655,6 @@ La hausse des crédits de fonctionnement s’explique par l’intensification de
 Les montants exécutés sur l’agrégat OPEX MISSINT ne sont pas représentatifs des surcoûts complets supportés par le ministère dans le cadre de ces opérations (cf. chapitre II). En 2024, ces surcoûts complets s’élèvent au total à 1 212,3 M€ pour les OPEX-MISSINT, contre 1 351 M€ en 2023, soit une baisse de 10 % traduisant le progressif retrait des troupes déployées en Afrique (en particulier, les dépenses liées à l’opération Barkhane dans le Sahel sont passées de 635,9 M€ à 290 M€). A contrario, le coût des missions intérieures a fortement augmenté, passant de 129,3 M€ en 2023 à 348,7 M€ en 2024, notamment du fait de la contribution des armées à la sécurisation des Jeux olympiques et paralympiques (209,9 M€).
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 29 -->
 
 Les dépenses de titre 2 ont, quant à elles, progressé de 4,1 % hors CAS Pensions, principalement du fait des mesures catégorielles (comprenant l’extension en année pleine de la troisième marche de la NPRM et la refonte des grilles indiciaires des sous-officiers supérieurs), ainsi que des mesures générales liées au rendez-vous salarial de juin 2023. L’intégralité des dépenses de titre 2 étant portées par le P212, l’analyse détaillée de l’exécution de ces crédits est présentée dans le chapitre II.
 
@@ -687,7 +669,6 @@ La mission Défense a également bénéficié de crédits issus du plan de rési
 [^29]: 29 Les écarts sont moins notables sur les programmes 144 (16,3 M€ d’économies) et 212 hors titre 2 (10 M€ de coûts supplémentaires, liés à l’évolution spécifiques des indices liées aux coûts de construction dans le secteur du bâtiment). 30 Notamment 14,5 M€ pour le remplacement d’une chaufferie charbon à Mourmelon-le-Grand, 5,7 M€ relatifs à une réhabilitation lourde de bâtiments d’hébergement de l’ESA Lyon-Bron, 0,7 M€ liés à la réhabilitation de bâtiments aux ESCC à Guer. 31 Notamment la rénovation thermique des enveloppes et la mise en place de pompes à chaleur du parc des villas de l’École polytechnique.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t147 pages=30 -->
 - **Titre** : Tableau n° 7 : crédits consommés par le ministère des armées dans le cadre des plans de relance et de résilience (M€)
@@ -720,7 +701,6 @@ Le plan de relance comprend par ailleurs un volet spécifique de soutien à l’
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 31 -->
 
 ### IV - Perspectives associées à la trajectoire budgétaire
 
@@ -743,7 +723,6 @@ Le report de charge a donc connu une très forte augmentation en 2023, s’étab
 [^32]: 32 Le report de charges est inclus dans les restes à payer. 33 Rapport annexé à la loi de programmation militaire 2019-2025, paragraphe 4.3 : « Afin de s'assurer de la soutenabilité de la programmation, le ministère s'engage sur une trajectoire prévisionnelle de maîtrise puis de réduction du report de charges qui atteindra, d'ici à 2025, son niveau structurel incompressible. Exprimé en pourcentage des crédits hors masse salariale, celui-ci sera ramené à environ 10 % à cet horizon, avec un point de passage d'environ 12 % à l'horizon 2022 ». 34 Courrier n° 08792 du 22 février 2023. 35 Ce montant inclut les 775 M€ de crédits de paiement encore gelés en fin d’année 2024 et reportés à 2025, cf. II.A.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 En outre, le ministère a dégradé l’ambition de réduction du report de charges qu’il s’était fixée sur la fin de la période de la LPM. Ainsi, la trajectoire fixée en 2023 prévoyait un report de charge proche du plafond de 20 % entre 2024 et 2028, puis une réduction à 15 % et 10 % respectivement en 2029 et 2030 (le chiffre de 10 % correspondant à l’objectif cible de la précédente LPM 2019-2025). La nouvelle trajectoire de report de charges, recueillie durant l’instruction, prévoit dorénavant un niveau à 17 % et 13 % en 2029 et 2030.
 
@@ -777,7 +756,6 @@ L’analyse de l’évolution du report de charges en 2024 par programme fait ap
 [^36]: 36 Réponse écrite de la direction des affaires financières du ministère des armées, au titre du suivi des recommandations émises pour l’exercice 2022.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 33 -->
 
 Enfin, le niveau particulièrement élevé du report de charges, au-delà de la rigidité qu’il induit sur la gestion des CP, accroît mécaniquement le montant des intérêts moratoires payés par le ministère. Ceux-ci se sont ainsi établis à 29,6 M€ en 2024 pour la mission Défense, soit une hausse de 61 % par rapport à 2023, et plus du double du montant payé en 2022 (12,7 M€).
 
@@ -798,7 +776,6 @@ Selon le rapport annuel de performances de la mission Défense, ce reste à paye
 La prévision de restes à payer à l’horizon 2030 pour le programme 146 a été significativement revue à la hausse par le ministère : elle passe de 81,3 Md€ (3,0 années de ressources) à 87,3 Md€ (3,3 années), du fait de la réévaluation du volume d’AE nécessaires aux programmes à lancer en 2025, notamment dans le domaine de la dissuasion. La prévision reste stable pour le programme 178 (passant de 42,9 Md€ à 41,8 Md€).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t189 pages=34 -->
 - **Titre** : Tableau n° 10 : restes à payer par programme (au 31 décembre, en M€)
@@ -841,7 +818,6 @@ Ces restes à payer occasionnent une rigidité importante des paiements pour les
 [^20]: 20 000
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 35 -->
 
 ###### L’augmentation régulière des restes à payer réduit d’autant le volume des dépenses pilotables sur les exercices suivants, autrement dit les possibilités ouvertes pour le lancement d’engagements nouveaux.
 
@@ -858,7 +834,6 @@ En 2024, la croissance des AEANE porte principalement sur le programme 146 (+ 3,
 [^37]: 37 Recueil des règles de comptabilité budgétaire de l’État, janvier 2023 (paragraphe IV.3.A) : « L’affectation matérialise la décision prise par un ordonnateur de réserver un montant déterminé d’autorisations d’engagement destinées à la réalisation d’une opération d’investissement individualisée. […] Elle correspond à un projet particulier et fonctionnel dont la réalisation nécessitera de procéder à plusieurs engagements juridiques répartis, le plus souvent, sur plusieurs années, par dérogation au principe d’annualité de l’autorisation d’engagement ». 38 Une fois affectée sur une tranche fonctionnelle, et hors décision explicite de retrait d’affectation, une autorisation d’engagement ne peut plus être utilisée pour une dépense autre que celles prévues au titre de cette tranche fonctionnelle.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t146 pages=36 -->
 - **Titre** : Tableau n° 11 : autorisations d’engagement affectées, non engagées (au 31 décembre, en M€)
@@ -875,7 +850,6 @@ En 2024, la croissance des AEANE porte principalement sur le programme 146 (+ 3,
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 37 -->
 
 <!-- tableau id=p037-t133 pages=37 -->
 - **Titre** : Tableau n° 12 : répartition des AEANE du programme 146 (au 31 décembre, en M€)
@@ -913,7 +887,6 @@ En 2024, la croissance des AEANE porte principalement sur le programme 146 (+ 3,
 Les trois indicateurs budgétaires que sont le report de charges, les restes à payer, et les autorisations d’engagement affectées se dégradent donc tous une nouvelle fois en 2024. Si l’augmentation des restes à payer et des AEANE peut se justifier jusqu’à un certain point par la dynamique d’investissement du ministère ces dernières années, ces indicateurs atteignent aujourd’hui un niveau qui pèse lourdement sur les marges de manœuvres du ministère en matière de crédits de paiements.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 En effet, alors même que près des trois-quarts des crédits de paiement de l’année à venir sont déjà gagés par des restes à payer des années antérieures, le ministère doit composer avec des aléas de gestion et des surcoûts opérationnels (sous-évalués en programmation et dont la couverture par des crédits interministériels39 en fin de gestion n’est pas toujours effective), tout en préservant la disponibilité de la réserve de précaution durant la majeure partie de l’année. Ces contraintes cumulées conduisent à de fortes tensions sur la trésorerie des différents programmes de la mission, croissantes d’année en année, et sur leur capacité à honorer des paiements dus au titre d’affaires nouvellement engagées. Ces tensions se matérialisent par une régulation accrue des paiements, qui survient de plus en plus tôt en cours d’exercice ; et par un report massif des engagements – en particulier sur le programme 146 – vers les dernières semaines de l’année. Cette situation fait peser un risque important sur la capacité de la mission Défense à faire face à des imprévus sans renoncement majeur dans ses dépenses.
 
@@ -930,7 +903,6 @@ Pour les missions régaliennes, le scénario contrefactuel considéré prend en 
 [^39]: 39 Selon les modalités prévues par les articles 4 et 5 de la LPM. L’article 5 précise, en matière de surcoûts relatifs aux OPEX et MISSINT : « La participation de la mission ‘Défense’ à ce financement interministériel ne peut excéder la proportion qu'elle représente dans le budget général de l'État », ce qui exclut en principe un financement exclusif par la réserve de précaution de la mission Défense.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 39 -->
 
 Par ailleurs, le « budget vert » annexé au PLF 2025 réalise une cotation de certaines dépenses de fonctionnement de l’État en 2023, par ministère (et non plus suivant la nomenclature budgétaire), qui repose sur les comptes PCE des dépenses exécutées. Les dépenses considérées ici sont principalement les achats de carburants, les déplacements des agents, les modalités de chauffage des bâtiments, les achats de véhicules, et certaines dépenses liées au numérique. Le périmètre n’inclut pas les dépenses en faveur de l’immobilier.
 
@@ -958,7 +930,6 @@ Le ministère des armées s’est doté en 2016 d’une stratégie défense dura
 [^40]: 40 Rapport sur l’impact environnemental du budget de l’État, octobre 2023, annexe au PLF 2024. 41 Dans son rapport sur la prise en compte de l’environnement dans le budget et les comptes de l’État (juillet 2023), la Cour suggère plusieurs évolutions méthodologiques (cotation plus fine au niveau des briques budgétaires, introduction de quote-part pour coter certaines dépenses) qui permettrait d’améliorer la part des crédits cotés non neutres.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### La Cour fonde donc son analyse sur les éléments portés à son attention au titre des divers plans et actions ministériels.
 
@@ -973,7 +944,6 @@ Le ministère s’est ainsi doté ces dernières années de plusieurs plans et s
 [^42]: 42 Par exemple à travers la mise à disposition de 1 250 hectares de parcelles pour accueillir des installations photovoltaïques dans le cadre du plan place au soleil. 43 Cour des Comptes, Le ministère des armées face aux défis du changement climatique, insertion au rapport public annuel 2024. Ce rapport formulait notamment quatre recommandations à l’adresse du ministère des armées : (i) quantifier les contributions de chaque action de la stratégie ministérielle de performance énergétique à l’atteinte des objectifs cibles et actualiser annuellement les trajectoires prévisionnelles ; (ii) réaliser un « bilan carbone » sur l’ensemble des services du ministère des armées, y compris pour la séquestration de carbone, et l’actualiser à la fréquence prévue par les textes ; (iii) approfondir les travaux pour optimiser les consommations d’énergie pour les mobilités opérationnelles, notamment en utilisant au mieux les données disponibles et en améliorant le recueil de celles qui sont pertinentes ; (iv) accélérer le processus d’identification des adaptations au changement climatique que les forces armées vont devoir mettre en œuvre.
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 41 -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1006,7 +976,6 @@ DGRIS.
 [^44]: 44 Projet annuel de performances 2024 du programme 144. 45 ONERA, écoles, institut Saint-Louis. 46 L’action de la DRM, service de renseignement du ministère rattaché à l’état-major des armées, relève du programme 178.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : exécution du programme 144 par OS (CP, en M€)
 
@@ -1051,7 +1020,6 @@ Sur cette ressource, 2 883,3 M€ d’autorisations d’engagement (82,6 %) ont 
 [^47]: 47 Les crédits de paiement ouverts en LFI 2024 sont en progression de 61,6 M€ par rapport à 2023 (1 906 M€ en loi de finances initiale 2023), en raison principalement de l’accroissement des crédits alloués aux opérateurs au titre des subventions pour charges d’investissement (+41,4 M€) et pour charges de service public (+10 M€).
 
 <!-- p. 45 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 45 -->
 
 ###### Graphique n° 9 : de la LFI à l’exécution, programme 144 (M€)
 
@@ -1070,7 +1038,6 @@ D’autre part, l’année a été marquée par la signature en juillet du nouve
 Alors que la date de ratification du traité n’est pas encore connue, les parties sont convenues d’une contribution supplémentaire au montant fixé par le traité actuel dès 2024, pour 16 M€. Compte tenu de la forte rigidité des dépenses du programme, ce montant supplémentaire, qui n’avait pas été anticipé en loi de finances initiale, a fait l’objet d’une demande de crédits supplémentaire pour le programme 14448. L’annulation de 33 M€ de crédits en loi de finances de fin de gestion doit donc se lire comme un effort total de 49 M€ pour le programme. Cet effort a porté sur les crédits du programme mis en réserve, conduisant au report de certaines études amont de la DGA et de l’achat d’un supercalculateur pour la DGSE.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 En outre, l’augmentation significative de cette contribution affectera un programme 144 déjà caractérisé par une forte rigidité structurelle, en particulier pour le budget opérationnel de programme DGRIS qui porte cette contribution. La part des dépenses inéluctables est en effet particulièrement élevée du fait de la contractualisation pluriannuelle des dépenses d’études et des dépenses liées aux contributions internationales et aux opérateurs. Le ministère des armées estime que l’ensemble constitué de ces dépenses et des dépenses obligatoires (report de charges) représente près de 80 % de la ressource disponible, réserve levée.
 
@@ -1089,7 +1056,6 @@ Le montant des autorisations d’engagements du programme 146 ouverts en loi de 
 [^48]: 48 Pour l’exercice 2025, l’incertitude relative à la date de ratification du nouveau traité, et donc au montant de la compensation à verser, a conduit le ministère à inscrire le montant maximum de 85 M€ en LFI 2025. 49 Projet annuel de performances 2024 du programme 146.
 
 <!-- p. 47 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 47 -->
 
 (+3,7 %). Ces crédits ont été complétés par un report de 29 001 M€ de crédits 2023 sur 2024, constitué très majoritairement d’AEANE (28 685,5 M€, soit 99 %)50.
 
@@ -1108,7 +1074,6 @@ Quant aux crédits de paiement, 16 713,2 M€ ont été consommés en 2024 (soit
 [^50]: 50 Les reports hors AEANE concernent le fonds spécial pour l’équipement militaire de l’Ukraine (200 M€) dont les crédits ont été ouverts par la LFFG du 30 novembre 2023, des décalages calendaires à 2024 de projets programmés en 2023 (59 M€) et des rattachements tardifs de fonds de concours. 51 Les attributions de produits proviennent principalement de produits de cessions de biens immobiliers (23,9 M€), de prestations diverses effectuées par le ministère dans le cadre de ses missions en métropole (44,1 M€) et de participations étrangères aux frais d’études et de fabrications relatifs aux programmes en coopération (26,3 M€). 52 Le ministère des armées rappelle que la mobilisation du produit des avoirs russes gelés correspond à une nouvelle mesure de soutien à l’Ukraine de la Facilité européenne pour la paix de l’Union européenne. Les financements associés ne sont pas libres d’usage pour le ministère : les dépenses réalisées par la DGA visent ainsi à permettre l’acquisition rapide auprès de l’industrie française de matériels prioritaires pour l’Ukraine dans les domaines des munitions, de l’artillerie et de la défense aérienne. Le reste des fonds de concours provient principalement de contributions d’États étranger – notamment le Danemark – pour l’achat de matériels par la France cédés aux forces ukrainiennes (106,8 M€), et de la contribution allemande à la coopération franco-allemande dans le domaine du transport tactique aérien (35,4 M€).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : de la LFI à l’exécution, programme 146 (M€)
 
@@ -1117,7 +1082,6 @@ Autorisations d’engagement Crédits de paiement
 Source : Cour des comptes, données ministère des armées
 
 <!-- p. 49 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 49 -->
 
 ###### Graphique n° 11 : exécution du programme 146 par OS (CP, en M€)
 
@@ -1156,14 +1120,12 @@ De surcroît, le taux élevé de la réserve de précaution (5,5 % à l’ouvert
 En outre, le programme 146 a bénéficié d’un montant de ressources extrabudgétaires inférieur à ce qu’il avait anticipé. En effet, la LPM incluait dans sa prévision de ressources extrabudgétaires une soulte de la société TechnicAtome dont le montant avait été établi au moment de l’élaboration de la LPM 2024-2030 à 500 M€ (sur un total de 659,4 M€ de ressources extrabudgétaires programmées pour le programme 146) 53. La direction du budget a indiqué, à l’occasion de l’instruction, avoir constamment contesté le réalisme du volume de crédits espérés de cette soulte. Ce montant a néanmoins été maintenu pour la construction du projet de loi de finances pour 2024, et les incertitudes liées à l’obtention de cette soulte ont été soulignées dès l’ouverture de gestion par les responsables de programme. Le ministère a toutefois considéré que l’article 4 de la LPM lui permettrait le cas échéant de bénéficier de financements complémentaires compensant la non-obtention de cette soulte54, au risque de dégrader significativement le report de charge de l’année. Le maintien de l’inscription en programmation de l’intégralité d’une ressource extrabudgétaire sur laquelle pesait manifestement une forte incertitude affecte la soutenabilité de cette programmation. En définitive, la direction du budget a indiqué que le montant de la part de la soulte revenant à l’État s’était élevé à 115,8 M€, montant qui, selon elle, ont été pris en compte pour l’arbitrage du montant des ouvertures de crédits au profit de la mission Défense en loi de finances de fin de gestion. Certes, comme l’indique le ministère des armées, la loi de programmation militaire lui ouvre la possibilité de demander des crédits supplémentaires, à due concurrence, en loi de fin de gestion ou en loi de finances pour l’année suivante. Mais ce mécanisme ne fait que reporter l’arbitrage du problème d’une discussion budgétaire à la suivante. Le vote d’une loi de finances pour 2025 conforme « à l’euro près » à la trajectoire de la LPM montre que l’aléa associé à la réalisation des ressources extrabudgétaires en 2024 n’a, en définitive, pas été couvert par de tels crédits budgétaires supplémentaires.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le ministère avait également inclus en entrée de gestion, mais non pris en compte en loi de finances initiale, un montant de 325 M€ lié à des ouvertures de crédits espérées en fin de gestion, en compensation de dépenses de re-complètement de stocks suite à des cessions de matériels aux forces ukrainiennes55. Ces dépenses s’entendent en sus de celles qui ont occasionné la consommation de 170,4 M€ de ressources extra-budgétaires issues du produit des avoirs russes gelés.
 
 [^53]: 53 Le ministère des armées indique ainsi dans sa documentation interne de bouclage des travaux de préparation de la LPM, que « la programmation des PEM repose sur une hypothèse de récupération d’une ressource extrabudgétaire issue de la soulte TechnicAtome de 500 M€ en 2024 et 150 M€ en 2025. La réalisation de cette hypothèse est de la responsabilité de la Direction du Budget, en liaison avec l’Agence des Participations de l’État ». 54 Le document de programmation unique du programme 146 relève ainsi parmi les risques de la programmation « un niveau de ressources extrabudgétaires particulièrement élevé ». L’avis du contrôle budgétaire sur la soutenabilité du programme 146 indique en retour : « je relève enfin que la programmation du programme 146 repose également sur la récupération d’une ressource extrabudgétaire de 500 M€ en 2024 issue de la soulte TechnicAtome. Je note que la non réalisation de cette hypothèse serait sans effet sur l’analyse de la soutenabilité du programme : si la ressource n’était pas intégralement perçue en 2024, elle serait mise à disposition dans le cadre du PLF 2025 (article 4 de la LPM 2024-2030) ou dans celui du schéma de fin de gestion 2024. » 55 Article 4 de la LPM : « … à ces ressources budgétaires et extrabudgétaires s'ajouteront celles nécessaires au financement de l'effort national de soutien à l'Ukraine. Elles concernent notamment le financement de contributions à la Facilité européenne pour la paix, des re-complètements nécessaires, en cas de cessions d'équipements ou de matériels, à la préservation intégrale du format des armées prévu par la programmation militaire présentée dans le rapport annexé à la présente loi ou d'aides à l'acquisition de matériels ou de prestations de défense et de sécurité. Ces moyens seront déterminés en loi de finances de l'année ou en exécution, en cohérence avec l'évolution du contexte géopolitique et militaire. »
 
 <!-- p. 51 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 51 -->
 
 Cette diminution des ressources en crédits de paiement (du fait de l’annulation de crédits en loi de finances de fin de gestion et des moindres ressources extrabudgétaires) a été partiellement compensée d’une part par l’évolution favorable du coût des facteurs (la DGA estime le gain associé à 168 M€56), et d’autre part par des reports de paiements à 2025 du fait de décalages dans les livraisons de certains équipements par les industriels, des reports d’acomptes et des décalages d’engagements de quelques mois au long de l’année 2024 (qui a pour effet de baisser le besoin de paiements)57.
 
@@ -1180,7 +1142,6 @@ Au titre du programme 178, le chef d’état-major des armées est responsable d
 [^56]: 56 Ce montant diffère de l’estimation réalisée par la direction des affaires financières, mentionnée plus haut (400 M€). L’écart entre ces deux estimations s’explique par une différence méthodologique : le calcul de la DAF se fonde sur l’actualisation du coût des facteurs appliquée à l’ensemble de la trajectoire budgétaire, sur la base d’une formule moyenne ; la DGA considère quant à elle la somme des évolutions constatées pour chaque facturation, dont les montants peuvent intégrer l’évolution du coût des facteurs sur les années antérieures. 57 Le ministère mentionne à ce titre des décalages de paiement pour les programmes Rafale F5, Rafale Simu, Défense surface-air basse couche, et Contact. 58 Le ministère a communiqué durant les entretiens avec la Cour un montant estimatif de 40 à 50 M€, à mettre en regard des 14,1 M€ payés en 2024 au titre de 2023.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 La nomenclature budgétaire permet de distinguer les dépenses relatives :
 
@@ -1207,7 +1168,6 @@ Les ressources du programme 178 en 2024 ont également été complétées par 51
 [^59]: 59 En loi de finance initiale pour 2024, la provision pour les OPEX et MISSINT du programme 178 était de 600 M€, sur un total de 800 M€ pour la mission Défense (les 200 M€ restants étant portés par le programme 212 au titre des surcoûts de titre 2). 60 Cour des comptes, Analyse de l’exécution budgétaire 2023 – mission Défense, avril 2024.
 
 <!-- p. 53 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 53 -->
 
 Enfin, la loi de finances de fin de gestion a ouvert 677 M€ de crédits au bénéfice du programme 178, afin d’assurer la couverture d’une partie des surcoûts opérationnels portés par le programme en 2024, notamment ceux liés aux OPEX et MISSINT, au soutien à l’autorité civile en Nouvelle-Calédonie et au renforcement du flanc oriental de l’OTAN.
 
@@ -1224,7 +1184,6 @@ Sur cette ressource, le ministère a consommé 16 212,5 M€ d’autorisations d
 [^61]: 61 Correspondant aux marchés de maintenance des AWACS, FDI et Mu90 (voir le tableau ci-après).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t133 pages=54 -->
 - **Titre** : Tableau n° 14 :  opérations de MCO programmées en 2024 mais non réalisées
@@ -1273,7 +1232,6 @@ Source : Cour des comptes, données ministère des armées
 [^2]: 2 000
 
 <!-- p. 55 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 55 -->
 
 #### B - Les surcoûts opérationnels et la tension sur la trésorerie du P178
 
@@ -1299,7 +1257,6 @@ La gestion 2024 s’est caractérisée par le niveau important des surcoûts li�
 [^62]: 62 Le document prévisionnel unique du programme 178, daté du 28 mars 2024, établit une estimation des surcoûts de 763 M€ pour les OPEX, 294 M€ pour les MISSINT et 650 M€ pour la réassurance du flanc Est de l’OTAN et le soutien direct à l’Ukraine. 63 Pour mémoire, la mission Défense ne supporte que la part de la contribution française correspondant aux équipements létaux ; le reste relève de la mission Action extérieure de l’État. Le montant présenté ici est net des remboursements reçus de la FEP.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Ces surcoûts ont largement excédé les ressources provisionnelles qui s’élevaient à 620,8 M€ (dont 600 M€ de provision prévue par la loi de finances initiale 2024 pour le financement des surcoûts des OPEX et MISSINT, et 20,8 M€ de fonds de concours perçus de l’ONU). Le besoin de financement complémentaire (soit 919,4 M€) a été couvert d’une part grâce à l’ouverture de 677 M€ de crédits en loi de finances de fin de gestion, et d’autre part à travers l’annulation de crédits mis en réserve (à hauteur de 242,4 M€).
 
@@ -1314,7 +1271,6 @@ En dépit de ces tensions, l’état-major des armées se félicite d’avoir r�
 [^64]: 64 La direction du budget considère en effet que tout ou partie de ces surcoûts opérationnels peut être couverte par des crédits mis en réserve par le programme 178, au titre du principe général d’auto-assurance des missions budgétaires. 65 La mise en réserve initiale de 5,5 % des crédits a été complétée de deux surgels successifs en février et août 2024, portant le taux de mise en réserve à 8,4 % pour le programme 178, soit un montant de 1 386,1 M€. 66 1 144 M€ reportés depuis l’exercice 2023, dont 715 M€ maintenus gelés tout au long de la gestion 2024.
 
 <!-- p. 57 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 57 -->
 
 L’insuffisante lisibilité des surcoûts occasionnés par les opérations extérieures et les missions intérieures, ainsi que par les missions opérationnelles à caractère stratégique
 
@@ -1335,7 +1291,6 @@ Sous la responsabilité du secrétaire général pour l’administration, le pro
 [^67]: 67 À titre d’illustration, sur l’exercice 2024, les surcoûts OPEX MISSINT d’un total de 1212,3 M€ ont été imputés pour 601,4 M€ sur les OS OPEX et MISSINT, tandis que le reste des surcoûts (480,1 M€) est porté par les OS opérationnels (dont 329,2 M€ pour l’OS Entretien programmé du matériel).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Le programme 212 finance également les politiques transverses du ministère – transformation numérique, politique immobilière et de logement, action sociale, etc. – et des fonctions de soutien mutualisé telles que les systèmes d’information d’administration et de gestion du ministère. Ces dépenses représentent, en programmation, 1,4 Md€ soit 4,3 % des crédits hors titre 2.
 
@@ -1352,7 +1307,6 @@ Le schéma d’emplois réalisé s’est ainsi établi à +479 ETP, en léger d�
 [^68]: 68 Dont +26 473 ETP au titre des entrées nouvelles et -22 108 ETP au titre des sorties définitives. 69 Pour mémoire, +1 084 civils et -3 599 militaires en exécution par rapport aux +823 civils et +724 militaires prévus en loi de finances initiale pour 2023.
 
 <!-- p. 59 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 59 -->
 
 Par employeurs, la gestion a été marquée par le transfert de 640 ETP depuis la DGA vers le BOP SRHC (qui regroupe l’ensemble du personnel civil du ministère des armées, hors DGA et hors DGSE), à l’occasion de la création de l’agence ministérielle pour l’intelligence artificielle de défense. Corrigé de ce transfert, le schéma d’emplois réalisé est très bénéficiaire à la DGSE (+107 ETP) et de l’armée de l’air (+11 ETP), au détriment du BOP SRHC (-31 ETP), du SEO (-21 ETP), de la marine nationale (-15 ETP) et du SSA (-14 ETP). Le périmètre « LPM » connaît, de façon générale, une sur-exécution de 19 ETP par rapport à la loi de finances initiale70 comme pour le SIAé (+62 ETP au lieu de +26 en loi de finances initiale).
 
@@ -1381,7 +1335,6 @@ Une reconstruction de la trajectoire des effectifs du ministère tels qu’ils s
 [^70]: 70 C’est-à-dire une sous-exécution de 281 ETP par rapport à la trajectoire de la LPM.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : évolution des effectifs (en ETP)
 
@@ -1426,7 +1379,6 @@ Le plafond d’emplois ministériel s’élève, quant à lui, à 270 554 ETPT e
 [^71]: 71 Un amendement a corrigé le plafond prévu dans le projet de loi de finances, soit 271 852 ETPT, du fait du moindre schéma d’emplois constaté en 2023 par rapport à la loi de finances initiale.
 
 <!-- p. 61 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 61 -->
 
 ###### Graphique n° 15 : évolution du plafond d’emplois (en ETPT)
 
@@ -1467,7 +1419,6 @@ Le ministère des armées justifie la confusion des données correspondant à ce
 [^72]: 72 Dont +26 ETP au profit du SIAé et +30 ETP à l’occasion de la ré-internalisation de certaines compétences numériques. 73 Ces domaines d’effort, communiqués par le ministère des armées au titre de la contradiction, ne correspondent pas aux axes capacitaires et transverses mentionnés dans le rapport annexé à la LPM.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t203 pages=62 -->
 - **Titre** : Tableau n° 17 :  création et pourvoi des postes prioritaires en LPM (en ETP)
@@ -1508,7 +1459,6 @@ Le ministère des armées justifie la confusion des données correspondant à ce
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 63 -->
 
 La lisibilité des sous-jacents de l’exécution budgétaire de la mission gagnerait à ce que le ministère des armées détaille, dans ses publications budgétaires, la trajectoire complète de ses effectifs et distingue d’une part l’effectivité des créations de poste décidées en LPM, et d’autre part la question du renouvellement du personnel géré en flux (en particulier les militaires du rang des armées).
 
@@ -1531,7 +1481,6 @@ Cette hausse de crédits programmés englobe plusieurs facteurs structurants :
 [^74]: 74 Les mesures d’attribution de points d’indice sont reportées, dans le projet annuel de performances pour 2024 de la mission Défense, parmi les mesures catégorielles soit 126 M€. C’est la raison pour laquelle les indications du projet annuel de performances indiquent 474 M€ de mesures catégorielles et 154 M€ de mesures générales.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### Graphique n° 16 : évolution des dépenses de personnel (CP, en M€)
 
@@ -1578,7 +1527,6 @@ renforcement du flanc Est et soutien direct (formations, etc.) à l’Ukraine (+
 [^75]: 75 Les hypothèses de construction du projet de loi de finances supposaient ainsi un schéma d’emplois de -3 000 ETP à fin 2023 ; le schéma d’emplois constaté s’est élevé à -2 515 ETP, mais le ministère des armées indique que l’incidence de cette évolution sur la masse salariale a été négligeable.
 
 <!-- p. 65 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 65 -->
 
 En outre, le ministère des armées a constaté durant tout l’exercice budgétaire un fort excédent dans ses cotisations au CAS Pensions. C’est la raison pour laquelle 360 M€ ont été annulés à l’occasion de la loi de finances de fin de gestion, sans effet sur la gestion concrète de la masse salariale du ministère des armées, qui se réalise hors CAS. Le ministère des armées indique avoir entrepris une révision de sa méthode d’estimation des contributions au CAS, afin de réduire l’écart temporel entre les données constatées et prévisionnelles utilisées pour calculer sa contribution et l’exercice de gestion concerné. Ces évolutions de méthode concernent :
 
@@ -1601,7 +1549,6 @@ Hors titre 2, les dépenses du programme 212 couvrent :
 [^76]: 76 Dernier alinéa de l’article 7 : « En fonction de la réalité du marché du travail, le ministère de la défense peut employer les crédits rendus disponibles par une sous-réalisation de ses cibles d'effectifs pour renforcer son attractivité et la fidélisation de ses agents. »
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 - les dépenses d’infrastructure relatives à la politique du logement familial, à l’hébergement en enceinte militaire, aux locaux de travail (dont Balard) et aux réseaux d’intérêt général (OS Infrastructures de défense) ;
 
@@ -1646,7 +1593,6 @@ Lors de l’examen du projet de loi de finances pour 2024, le Parlement a voté 
 En cours d’exécution, le BOP accueillant les dépenses d’infrastructures a reçu le transfert de 38 M€ depuis le programme 146 et 38 M€ depuis le programme 178 ; au sein du programme
 
 <!-- p. 67 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 67 -->
 
 212, ce même BOP a également bénéficié d’aménagements budgétaires77 du fait de surcoûts constatés en gestion.
 
@@ -1661,7 +1607,6 @@ Les principaux enjeux de l’exercice portaient sur les infrastructures (+126 M�
 [^77]: 77 Exonération de mise en réserve de crédits, à hauteur de 13 M€, et réallocation d’autorisations de report de charge au détriment du BOP en charge des soutiens, à hauteur de 11 M€. 78 Concession pour la rénovation, l’entretien courant et la gestion locative du parc métropolitain de logements domaniaux ainsi que la construction de près de 2 800 logements neufs d’ici 2030 et 15 000 logements à la fin de la concession.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- tableau id=p068-t175 pages=68 -->
 - **Titre** : Tableau n° 18 : écoulement pluriannuel du programme Ambition logement (CP, en M€)
@@ -1690,7 +1635,6 @@ Le programme 178 connaît quant à lui une rénovation importante de ses indicat
 [^79]: 79 Voir le chapitre III (opérateurs).
 
 <!-- p. 69 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 69 -->
 
 - les indicateurs qui mesuraient le taux de réalisation des contrats opérationnels (objectifs 1 à 4) disparaissent totalement. La construction de ces indicateurs était complexe et leur analyse délicate, comme la Cour a pu le constater à l’occasion de travaux thématiques relatifs aux contrats opérationnels des armées. Ils sont remplacés par des indicateurs 1.1 à 1.5 qui en donnent des éclairages partiels mais plus concrets : le « nombre d’états-majors tactiques aptes de niveau 1 et 2 » (1.1), le « nombre [en réalité un taux] d’exercices » réalisés au niveau des brigades terrestres ou équivalent, ou avec une dimension interarmées (1.2), le « volume de personnel militaire déployé » (1.3) ; le « taux de réalisation en matière de formation des forces étrangères par les forces pré-positionnées » (1.4), le « nombre de déploiements / d’exercices démonstratifs » (1.5), et par des indicateurs 2.2 et 2.3 relatifs au « nombre d’exercices du domaine spatial » (2.2), au « nombre d’exercices du domaine cyber » (2.3) ;
 
@@ -1705,7 +1649,6 @@ Le mouvement général constaté est celui d’une baisse du niveau d’informat
 Pour le programme 212, les indicateurs sont dans l’ensemble stables. Le ministère a revu à la baisse son objectif en matière de recours des militaires à Défense Mobilité et de taux d’accès à l’emploi des militaires qui y ont recours (indicateur 1.1), vraisemblablement du fait d’un taux de réalisation en 2023 fortement en-deçà des objectifs fixés. Au contraire, en matière de grands projets d’infrastructure (indicateur 2.1), le ministère a accru son ambition en matière de respect des coûts et des délais, sans doute pour acter de la bonne réalisation de son indicateur en 2023 ; la tendance inverse s’observe en matière de projets informatiques (indicateur 3.1), alors qu’il s’agit d’une priorité ministérielle forte. Le contenu de l’indicateur 4.1 relatif à « l’efficience immobilière du site de Balard » est quant à lui intégralement redéfini ; il faisait l’objet de difficultés d’évaluation précédemment. Enfin, l’ambition du ministère en matière d’efficience de la fonction achat (indicateur 4.2) a également augmenté en 2024.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Pour le programme 146 enfin, le contenu des indicateurs est sans évolution par rapport à 2023. On constate une forte dégradation de l’objectif de performance en matière de montant des intérêts moratoires (indicateur 2.1), qui acte a posteriori la forte dégradation des reports de charge du programme : plus la DGA doit gérer un report de charges (en particulier une dette fournisseurs) important et piloter le paiement de ses factures tôt dans l’année compte tenu des contraintes qui pèsent sur le programme 14680, plus elle prend le risque de dépasser le délai global de paiement prévu dans les marchés dont elle a la charge.
 
@@ -1730,7 +1673,6 @@ La sécurisation des Jeux olympiques et paralympiques, qui a fortement mis à co
 [^80]: 80 Voir les développements détaillés relatifs à ce programme, ci-avant. 81 Voir également à ce sujet : Cour des comptes, La LPM 2019-2025 et les capacités des armées, mai 2022.
 
 <!-- p. 71 -->
-<!-- entete-page: LES POLITIQUES PUBLIQUES 71 -->
 
 Le ministère des armées a identifié ces dépenses selon une méthodologie analogue à celle qu’il met en œuvre pour les opérations extérieures et les autres missions intérieures. Ce sont donc les surcoûts occasionnés spécifiquement par cette opération qui ont été comptés ; à l’inverse, des dépenses non spécifiques ou qui auraient été encourues même en l’absence de cette mission (par exemple un exercice de préparation à Sentinelle adapté pour les besoins spécifiques aux Jeux olympiques et paralympiques) n’ont pas été comptabilisés en surcoût82.
 
@@ -1763,7 +1705,6 @@ MISSINT, et directement imputés sur les BOP correspondants : il s’agit d’in
 [^82]: 82 Par dérogation aux méthodes comptables applicables aux OPEX, les dépenses de carburant n’ont pas été comptabilisées. 83 Contrôle général des armées, rapport sur les surcoûts de la sécurisation par les armées des Jeux olympiques et paralympiques, n° 24-113, 18 novembre 2024 (diffusion restreinte).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1786,7 +1727,6 @@ La Cour formule les recommandations suivantes :
 Les dépenses fiscales rattachées à la mission Défense représentent 125 M€ sur l’année 2024 (selon la re-prévision faite à l’occasion du dépôt du projet de loi de finances pour 2025, contre 105 M€ dans les documents annexés au projet de loi de finances pour 2024). Ce montant est à mettre en perspective avec les 49 250,7 M€ de crédits budgétaires exécutés cette année sur l’ensemble de la mission, hors CAS Pensions. Si quatre dispositifs ont engendré des dépenses fiscales, deux d’entre eux représentent 97 % du montant de 2023 ; ils sont tous deux rattachés au programme 178.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t146 pages=74 -->
 - **Titre** : Tableau n° 20 : coût budgétaire des dépenses fiscales rattachées à la mission Défense (en M€)
@@ -1834,7 +1774,6 @@ Les ressources de ces opérateurs proviennent majoritairement de subventions de 
 [^85]: 85 Arrêté du 17 décembre 2021 pris pour l'application du décret n° 2021-1701 du 17 décembre 2021 relatif à l'indemnité de sujétions d'absence opérationnelle, NOR : ARMH2134690A, qui au demeurant distingue d’ores et déjà les cas où les militaires sont déployés sans contrôle opérationnel (préparation opérationnelle), ou sous l’autorité d’un contrôleur opérationnel (mission intérieure). 86 Musée de l’armée, musée de la marine, musée de l’air et de l’espace ainsi que l’établissement de communication et de production audiovisuelle de la défense (ECPAD) et le Service hydrographique et océanographique de la marine (SHOM). 87 École polytechnique, École nationale supérieure de techniques avancées (ENSTA) Paris, ENSTA Bretagne, Institut supérieur de l'aéronautique et de l'espace (ISAE), Institut polytechnique de Paris (programme 144), École navale et École de l’air et de l’espace (programme 178). 88 Office national d’études et de recherches aérospatiales (ONERA).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Outre les opérateurs rattachés à la mission Défense, le ministère verse des subventions pour charges de service public à des opérateurs ne relevant pas de sa tutelle au travers du programme 212 : 8,3 M€ au Commissariat à l’énergie atomique et aux énergies alternatives (CEA) et 4,4 M€ à l’Institut de radioprotection et de sûreté nucléaire (IRSN)90.
 
@@ -1894,7 +1833,6 @@ Au-delà des subventions versées par l’État, les opérateurs peuvent bénéf
 [^92]: 92 Pour l’ONERA, opérateur qui présente le plus fort écart entre le montant prévu par le COP et celui de la loi de finances initiale (+7,5 M€), le ministère justifie cette évolution par la forte inflation mais aussi par la hausse du plafond d’emplois non prévue au COP (plafond fixé à 1 775 ETPT en 2024 au COP, rehaussé à 1 815 ETPT), ainsi que par un complément de 3,8 M€ pour compenser la hausse du coût de l’énergie. 93 Dans le cas particulier de l’École de l’air et de l’espace, l’écart constaté entre loi de finances initiale et versement exécuté est lié au décalage du versement du dernier quart de SCSP 2024 au premier trimestre 2025, la trésorerie de l’opérateur lui permettant d’absorber ce décalage. 94 Par exemple, les ressources propres des opérateurs de type EPSCP proviennent principalement des frais d’inscription, conventions de recherche et formations spécialisées. Les opérateurs du programme 212, plus
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Les ressources propres représentent en 2024 pour les opérateurs du ministère des armées un montant de 417,7 M€ (dont 80 % de ressources privées), soit 44 % de leurs ressources totales. Cette part est stable par rapport à 2023 (43 %). L’analyse par opérateur montre que les montants de ressources propres privées en exécution sont globalement proches des prévisions (l’écart moyen sur les treize opérateurs est de 0,5 M€). En revanche, les prévisions de ressources propres publiques se sont avérées significativement surestimées pour l’ONERA (26 M€ de ressources publiques collectées contre une prévision de 44 M€) et le SHOM (8,7 M€ contre 17,3 M€).
 
@@ -1981,7 +1919,6 @@ Source : Cour des Comptes d’après les données du ministère des armées
 [^95]: 95 Cette augmentation accompagne le développement de l’institut, qui a notamment intégré en 2024 parmi ses écoles membres l’École nationale des ponts et chaussées. 96 Selon les critères énoncés par la circulaire 2MPPAP-10-3035 du 11 juin 2010 : les EPSCP comprennent 21,8 % de leurs effectifs sur le périmètre « hors plafond », et jusqu’à 53% pour l’Institut polytechnique de Paris.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 #### B - Les fonds sans personnalité juridique
 
@@ -2024,7 +1961,6 @@ L’évolution prévisible des dépenses de la mission Défense est portée par 
 [^102]: 102 Après des versements de 3 M€ en 2018 et 1,5 M€ en 2019. 103 Avis n° HCFP-2023-2 du 27 mars 2023 relatif au projet de loi de programmation militaire pour 2024-2030.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 <!-- tableau id=p082-t175 pages=82 -->
 - **Titre** : Tableau n° 25 : effort national de défense rapporté au PIB (en Md€)
@@ -2045,7 +1981,6 @@ L’évolution prévisible des dépenses de la mission Défense est portée par 
 ## Annexes
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -2072,7 +2007,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 <!-- tableau id=p086-t114 pages=86 -->
 |  | la présence renforcée de l’OTAN sur le flanc Est de l’Europe | justifié un traitement spécifique en gestion mais ce traitement ne remet pas en question les règles définies par la LPM. Le Ministère ne pourra donc pas intégrer à la programmation de la provision OPEX-MISSINT les missions opérationnelles servant un objectif stratégique. | N’étant pas gagés, à enveloppe de crédits budgétaires conformes à la trajectoire de la LPM, par d’autres dépenses qui relèvent du périmètre « physique » de cette même LPM, ces surcoûts occasionnent chaque année une incohérence entre les dépenses prévues et les ressources associées pour la mission Défense. Ces mêmes surcoûts, non pris en compte en début d’année, occasionnent immanquablement à la fin de l’exercice budgétaire : soit un besoin de refinancement satisfait en loi de fin de gestion, au détriment d’autres missions budgétaires ou de l’équilibre général des finances publiques, soit une éviction de commandes pourtant prévues par la LPM, soit une dégradation nouvelle du report de charges de la mission. En tout état de cause, ils empêchent la représentation nationale de disposer d’une vision claire des dépenses effectivement prévues puis réalisées par le ministère des armées. Recommandation n° 3 reformulée |  |

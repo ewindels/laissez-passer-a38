@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -71,7 +70,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pouvoirs publics
 
@@ -82,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics PLR 2014 -->
 
 Mission RÉCAPITULATION DES CRÉDITS
 
@@ -116,7 +113,6 @@ Mission RÉCAPITULATION DES CRÉDITS
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2014 -->
 
 Depuis le début du quinquennat, la présidence de la République s’est engagée à réduire l’ensemble de ses dépenses, qu’il s’agisse des frais de personnels, du coût des déplacements du chef de l’État ou du fonctionnement des services en conduisant une politique rigoureuse de réduction des effectifs et de maîtrise des rémunérations, en abandonnant certaines dépenses comme les enquêtes d’opinion, en encadrant l’organisation des déplacements présidentiels et les prestations événementielles et plus généralement, en activant la mise en concurrence des principaux fournisseurs et prestataires de l’Élysée dans tous les domaines.
 
@@ -159,7 +155,6 @@ Les charges et les produits 2014 sont retracés dans le tableau ci-dessous. Comm
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 11 -->
 
 ### DESCRIPTION DES CHARGES
 
@@ -215,7 +210,6 @@ Les dépenses de déplacement liées à l’activité du Président de la Répub
 L’ensemble des dispositions mises en œuvre pour encadrer le format des délégations, attribuer les classes de transport sur le seul critère de la durée du vol et recourir, pour certaines missions, à des vols avec escale plus économiques sur les vols directs, permettent de maintenir une pression à la baisse sur les coûts des déplacements.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2014 -->
 
 La dépense finale sur ce poste demeure toutefois tributaire de l’activité internationale et diplomatique du Président de la République. En 2014, quatre-vingt-dix déplacements ont été effectués : quarante-six en France, dont quatre hors métropole (La Réunion, Mayotte, Nouvelle-Calédonie, St Pierre et Miquelon), vingt-et-un en Europe (quatorze sommets et sept visites officielles), vingt-trois hors d’Europe (dont USA, Mexique, Caucase, Canada, Australie, Comores, Afrique, Kazakhstan).
 
@@ -252,7 +246,6 @@ Pour les trois services support de la présidence de la République (intendance,
 Les marchés passés depuis le début du mandat ont produit en 2014 leur plein effet. A titre d’exemple, en 2012 le coût annuel de la maintenance technique (chauffage, menuiserie, peinture, plomberie, serrurerie) des bâtiments était de
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 0,79 M€. Le marché multi-technique a permis de remplacer trente-six prestataires par un interlocuteur unique rémunéré sur la base d’un forfait annuel de 0,49 M€, soit à la fois un gain de 0,3 M€ sur le budget annuel de maintenance et la mise en place d’une maintenance préventive et corrective rationalisée garantissant le bon entretien des équipements. Dans le domaine informatique, les achats de matériel sont réalisés systématiquement en mobilisant, non seulement l’UGAP, mais aussi les supports interministériels. Plus de trente marchés ou contrats ont à nouveau été notifiés en 2014.
 
@@ -297,7 +290,6 @@ Enfin, deux modifications d’affectation des résidences présidentielles sont 
 - l’affectation du fort de Brégançon au Centre des Monuments Nationaux (CMN). La présidence a supporté en 2014 avant transfert, la part des dépenses de fonctionnement, correspondant notamment aux marchés et contrats en cours d’exécution, pour un montant de 42 534 €,
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2014 -->
 
 ### ÉQUIPEMENTS ET TRAVAUX (3,66 M€)
 
@@ -336,7 +328,6 @@ Ce poste de dépenses, d’un montant total de 5 438 132 €, regroupe :
 Les charges comptabilisées en 2014 correspondent principalement aux valeurs résiduelles comptables des véhicules vendus au domaine.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 15 -->
 
 ### DESCRIPTION DES PRODUITS
 
@@ -375,7 +366,6 @@ Après restitution de 1,66 M€ en loi de règlement au budget de l’État, le 
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2014 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -391,7 +381,6 @@ L’utilisation de la dotation de l’Assemblée et les résultats de son exécu
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 19 -->
 
 ## SÉNAT
 
@@ -409,7 +398,6 @@ L’utilisation de la dotation du Sénat et les résultats de son exécution bud
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2014 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -430,7 +418,6 @@ L’utilisation de la dotation de la chaîne parlementaire et les résultats des
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil constitutionnel ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2014 -->
 
 ### SITUATION D’ENSEMBLE
 
@@ -485,7 +472,6 @@ Les dépenses consacrées aux relations extérieures sont inférieures au budget
 Les dépenses s’imputent sur les crédits ouverts au budget 2014 ou reportés des exercices antérieurs. Elles correspondent aux travaux de rénovation et de restauration du bâtiment. Cette année a vu principalement l’achèvement de la restauration du petit salon et le début des travaux du local mis à disposition du CMN. Elles sont inférieures à la dotation budgétaire (-43,44 %) qui prévoyait des travaux à l’entresol qui n’ont pas été réalisés en 2014.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 ÉLÉMENTS RELATIFS AUX DOTATIONS Conseil constitutionnel 23 -->
 
 <!-- tableau id=p023-t132 pages=23 -->
 - **Titre** : Action V : Frais généraux
@@ -530,7 +516,6 @@ Le solde budgétaire de 2014 est excédentaire de 1 020 774,52 € du fait pour 
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLR 2014 -->
 
 ### PRÉSENTATION DU COMPTE RENDU BUDGÉTAIRE DE LA COUR DE JUSTICE DE LA RÉPUBLIQUE
 

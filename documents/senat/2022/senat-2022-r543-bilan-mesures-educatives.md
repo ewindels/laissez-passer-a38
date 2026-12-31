@@ -45,7 +45,6 @@ Sénatrices et Sénateur
 (1) Cette commission est composée de : M. Laurent Lafon, président ; M. Max Brisson, Mme Laure Darcos, MM. Stéphane Piednoir, Michel Savin, Mme Sylvie Robert, MM. David Assouline, Julien Bargeton, Pierre Ouzoulias, Bernard Fialaire, Jean-Pierre Decool, Mme Monique de Marco, vice-présidents ; Mmes Céline Boulay-Espéronnier, Else Joseph, Marie-Pierre Monier, Sonia de La Provôté, secrétaires ; MM. Maurice Antiste, Jérémy Bacchi, Mmes Annick Billon, Alexandra Borchio Fontimp, Toine Bourrat, Céline Brulin, Samantha Cazebonne, M. Yan Chantrel, Mme Nathalie Delattre, M. Thomas Dossus, Mmes Sabine Drexler, Laurence Garnier, Béatrice Gosselin, MM. Jacques Grosperrin, Jean Hingray, Jean-Raymond Hugonet, Claude Kern, Mikaele Kulimoetoke, Michel Laugier, Pierre-Antoine Levi, Jean-Jacques Lozach, Jacques-Bernard Magner, Jean Louis Masson, Mme Catherine Morin-Desailly, MM. Philippe Nachbar, Olivier Paccaud, Damien Regnard, Bruno Retailleau, Mme Elsa Schalck, M. Lucien Stanzione, Mmes Sabine Van Heghe, Anne Ventalon, M. Cédric Vial.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -75,7 +74,6 @@ Sénatrices et Sénateur
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - B. UNE PROFONDE RÉORGANISATION SYSTÉMIQUE DE L’ÉCOLE INCLUSIVE — p. 40
@@ -117,7 +115,6 @@ Sénatrices et Sénateur
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
 - VI. ENSEIGNANT : UN MÉTIER EN MANQUE D’ATTRACTIVITÉ ? — p. 78
@@ -134,7 +131,6 @@ Sénatrices et Sénateur
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # L’ESSENTIEL
 
@@ -153,7 +149,6 @@ Seulement 4 % des professeurs des écoles considèrent que leur métier est valo
 La relation entre les personnels de l’éducation nationale et leur ministre est fortement dégradée. La multiplication des injonctions (vademecum, « guides », foires aux questions) sont autant de circulaires déguisées qui brident l’autonomie des établissements publics locaux d’enseignement et la liberté pédagogique des enseignants.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 ## II. L’ABAISSEMENT DE L’ÂGE D’INSTRUCTION À 3 ANS : UNE RÉFORME SYMBOLIQUE INSUFFISAMMENT ACCOMPAGNÉE
 
@@ -174,7 +169,6 @@ L’abaissement de l’âge d’instruction obligatoire ne s’est pas traduit p
 Au lieu de multiplier ces guides, qui limitent la liberté pédagogique des enseignants, les rapporteurs recommandent des efforts massifs en termes de formation initiale et continue.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 ## III. DES PROGRÈS EN FAVEUR DE L’ÉCOLE INCLUSIVE MAIS UNE POLITIQUE À POURSUIVRE
 
@@ -199,7 +193,6 @@ Les conditions de rémunération ont progressé mais demeurent précaires. Un AE
 Par ailleurs, l’école inclusive ne doit pas se limiter à une approche par une compensation du handicap au moyen d’un accompagnement humain. Un trop grand nombre de demandes d’accompagnement trouve leur origine dans un défaut de formation des personnels ou d’adaptation des conditions d’accueil d’un élève.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 ## IV. L’ÉCOLE PRIMAIRE : « PRIORITÉ DES PRIORITÉS »
 
@@ -228,7 +221,6 @@ Baisse démographique, fin du dispositif « plus de maîtres que de classes » �
 À la rentrée 2019, 426 triplettes ont été choisies par au moins un élève au niveau national. Il faut désormais 15 triplettes de spécialités pour retrouver 80 % des élèves de première. Mais, élèves et enseignants ont l’impression de naviguer à vue, dans une réforme mise en place de façon précipitée. Il est en effet difficile de choisir les spécialités et options sans connaître les attendus de l’enseignement supérieur.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 - L’orientation : clé de voûte du nouveau système, mais parent pauvre de l’éducation nationale
 
@@ -257,7 +249,6 @@ des enseignants estiment que leur pouvoir d’achat s’est dégradé ces cinq d
 La réforme des INSPÉ avait notamment pour objectif de renforcer la professionnalisation des futurs enseignants par l’inscription dans les maquettes pédagogiques, d’une part de stages d’observation puis en responsabilité devant les élèves, et d’autre part, par une part accrue de cours réalisés par des professionnels de terrain.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Or, trop peu de stages devant élèves sont proposés par les rectorats : en moyenne 1 contrat pour 1,6 étudiant pour le premier degré, 1 pour 1,5 étudiant pour le second degré – avec des différences fortes selon les disciplines –, et 1 pour 3,2 formations conseillers principaux d’éducation (CPE). En outre, les INSPÉ dépendent des moyens mis à disposition par les rectorats pour assurer la part des cours par des professionnels de terrain.
 
@@ -270,7 +261,6 @@ Pour les rapporteurs, il est nécessaire d’avoir une action volontariste du mi
 Les rapporteurs estiment que ces efforts doivent être poursuivis. Au-delà de primes, ils préconisent une accélération des rendez-vous de carrière, afin d’améliorer la rémunération des enseignants.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 # LES 36 PROPOSITIONS DE LA MISSION D’INFORMATION
 
@@ -301,7 +291,6 @@ Les rapporteurs estiment que ces efforts doivent être poursuivis. Au-delà de p
 \13. Encourager le recours à la mise à disposition, afin d’assurer un accompagnement de l’enfant pendant le temps périscolaire, dans le respect du droit du travail pour l’AESH.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 \14. Réaliser au cours des années scolaires 2021-2022 et 2022-2023, les formations des enseignants sur l’école inclusive prévues en 2019 et 2020, mais reportées pour cause de pandémie.
 
@@ -330,7 +319,6 @@ Les rapporteurs estiment que ces efforts doivent être poursuivis. Au-delà de p
 \26. Sanctuariser les heures d’orientation, en plus de la dotation horaire globale afin de permettre à chaque établissement de disposer des marges de manœuvre suffisantes pour les mettre en place.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 \27. Renforcer la formation des professeurs principaux et référents en matière de conseil pour la poursuite d’études.
 
@@ -353,7 +341,6 @@ Les rapporteurs estiment que ces efforts doivent être poursuivis. Au-delà de p
 \36. Mettre en place une « formation initiale continuée » permettant un meilleur accompagnement de l’enseignant durant ses premières années d’exercice.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 I. D’UNE LOI POUR L’ÉCOLE DE LA CONFIANCE À UN QUINQUENNAT MARQUÉ PAR LA DÉFIANCE
 
@@ -386,7 +373,6 @@ Force est de constater que cet objectif n’est pas atteint au regard de la déf
 [^1]: 1 Compte rendu de la séance du 14 mai 2019, Sénat.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 L’avenir de l’école semble morose : 65 % du grand public est pessimiste pour son avenir ; cette proportion atteignant 79 % chez les enseignants.
 
@@ -405,7 +391,6 @@ Selon la Direction de l’évaluation, de la prospective et de la performance (D
 [^1]: 1 Note DEPP 21.34, satisfaction professionnelle et bien-être des professeurs des écoles : résultats de l’enquête Talis 2018, septembre 2021. 2 Confinement et fermeture des écoles au printemps 2020 : le vécu des familles d’enfants scolarisés en CP et CE1, DEPP, note 22.03, janvier 2022.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 Côté Éducation nationale, les directeurs d’école soulignent les incidences positives du confinement sur les relations entre l’institution scolaire et les familles. C’est notamment le cas en REP (réseau d’éducation prioritaire) et REP + où la grande majorité de ces directeurs estiment que la mise en place de la continuité pédagogique pourrait avoir une incidence positive sur le lien entre l’école et les familles.
 
@@ -606,7 +591,6 @@ Source : DEPP, note 21.04, janvier 2021
 Les rapporteurs regrettent la multiplication des injonctions ministérielles lors de ce quinquennat : vademecum, guides ou encore foire aux questions – injonction d’un genre nouveau qui s’est développée à la faveur de la pandémie et dont les réponses font offices de règles à appliquer. Ce sont autant de « circulaires déguisées » qui réduisent l’autonomie des chefs d’établissement, des directeurs d’école ou la liberté pédagogique des enseignants.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Plus de 40 ans après la création des établissements publics locaux d’enseignement (EPLE), force est de constater que leur marge d’autonomie est de plus en plus faible. Alors que les textes réglementaires leur reconnaissent une certaine autonomie éducative et pédagogique, celle-ci est réduite à portion congrue dans les faits.
 
@@ -623,7 +607,6 @@ Dans son rapport de décembre 2021 intitulé « une école plus efficacement org
 ## Garantir aux établissements publics locaux d’enseignement la capacité d’agir dans leurs domaines d’autonomie.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Surtout, trente mois après le vote de la loi pour une école de la confiance, il ressort de l’audition des syndicats des enseignants une forte défiance des enseignants envers leur ministre. Celle-ci est accentuée par la crise sanitaire, des protocoles sanitaires successifs, souvent publiés tardivement et en constante évolution. Comme l’a souligné l’un des rapporteurs à l’occasion des questions au Gouvernement le 12 janvier dernier : « le dernier protocole sanitaire à l’école, le septième en dix-huit mois, édité le 2 janvier, appliqué le 3, modifié le 6, encadré par les préfets le 8 et assoupli le 10 par le Premier ministre, donne l’impression, selon les propos d’une directrice d’école, d’un mauvais jeu de société, dont les règles changent tous les deux jours ».
 
@@ -648,7 +631,6 @@ Quant à la relation du ministère avec ses personnels, elle a été marquée pa
 Il est urgent de faire confiance aux équipes pédagogiques, directeurs d’écoles et chefs d’établissements. Ce sont eux qui connaissent le mieux leurs élèves, leurs difficultés et besoins, leurs établissements et leurs environnements de travail.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 II. QUEL ACCOMPAGNEMENT DE L’ABAISSEMENT DE L’ÂGE D’INSTRUCTION À 3 ANS ?
 
@@ -677,7 +659,6 @@ La France fait désormais partie des pays qui positionnent l’instruction oblig
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 B. UNE RÉFORME AUX EFFETS LIMITÉS SUR LES EFFECTIFS DES
 
@@ -702,7 +683,6 @@ En effet, alors qu’on dénombrait en 2018-2019 19 008 enfants instruits en fam
 [^1]: 1 Repères et références statistiques, DEPP, 2018.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Le chiffre de 50 000 enfants instruits en famille, mis en avant par le Président de la République dans son discours aux Mureaux le 11 décembre 2020, précurseur du projet de loi confortant les principes de la République, passe sous silence l’augmentation en grande partie artificielle de ce chiffre due à l’inclusion dans les statistiques du ministère de l’éducation nationale d’enfants âgés de moins de 6 ans non scolarisés qui n’étaient pas comptabilisés jusqu’à la rentrée 2019.
 
@@ -725,7 +705,6 @@ L’article L. 442-5 du code de l’éducation prévoit que les dépenses de fon
 [^1]: 1 Chiffres du ministère de l’éducation nationale. 2 Il s’agit d’informations recueillies de manière non exhaustive à l’occasion des contrôles, l’instruction en famille se faisant pour l’année scolaire 2020-2021 sur la base d’une déclaration, sans présentation de projet pédagogique lors de celle-ci. 3 Évaluation de la mise en place de l’abaissement de l’âge de début d’instruction obligatoire, rapport de l’IGÉSR n° 2021-135, juillet 2021.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 Jusqu’à l’entrée en vigueur de la loi pour une école de la confiance, l’école maternelle ne relevait pas de l’instruction obligatoire. Les communes étaient libres de choisir si elles prenaient en charge les dépenses de fonctionnement des classes maternelles privées sous contrat – cette dépense n’ayant un caractère obligatoire que lorsque la commune en a demandé la création ou qu’elle a donné son accord au contrat d’association.
 
@@ -738,7 +717,6 @@ Fin septembre 2021, 13 académies ont transmis des demandes de ressources compl�
 Les conditions d’éligibilité à ce fonds sont complexes. Afin de répondre aux nombreuses questions des élus locaux, les services du ministère ont dû publier un vademecum pour l’application des dispositions de l’article 17 de la loi pour une école de la confiance, intégrant le schéma ci-après, quasiment caricatural, et suscitant autant de questions auprès des maires et de leurs services qu’apportant de réponses.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 La commune voit-elle ses dépenses scolaires obligatoires augmenter (public + privé)
 
@@ -787,7 +765,6 @@ Absence d’attribution de ressources
 Attribution de ressources
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Interpellé à de nombreuses reprises par le Sénat sur le coût pour les collectivités territoriales de l’abaissement de l’âge d’instruction obligatoire, notamment pour les communes qui n’avaient pas donné un avis favorable au contrat d’association, mais qui versaient tout de même une contribution aux écoles privées, le ministre a mis en avant la compensation des coûts par une baisse de la démographie scolaire à moyen terme.
 
@@ -812,7 +789,6 @@ La population en âge d’être scolarisée dans les classes élémentaires est 
 Aussi, les rapporteurs regrettent que la solution proposée par le Sénat - prévoyant que le mécanisme de compensation du surcoût lié à l’abaissement à trois ans de l’obligation d’instruction tienne compte des dépenses de fonctionnement des classes maternelles privées sous contrat réalisées par certaines collectivités territoriales antérieurement à la loi - n’ait pas été maintenu dans le texte final du projet de loi. Cet amendement permettait de prendre en compte le cas des communes qui faisaient un effort en faveur des maternelles privées, en versant - souvent dans le cadre d’une convention conclue avec l’organisme de gestion de l’établissement - un forfait sous-évalué. Le Sénat a dû y renoncer dans le cadre des compromis propres à chaque négociation lors de la recherche d’un accord en commission mixte paritaire. Le rapporteur du projet de loi pour une école de la confiance, lors des présentations des conclusions de la commission mixte paritaire en séance, était revenu sur cette concession : « nous avons dû céder sur la compensation des communes qui jusqu’alors participaient au financement des classes maternelles privées sous contrat, sans toutefois verser la totalité de la somme correspondant au coût d’un élève dans le public. Le Sénat avait clairement pris position sur le sujet, en l’inscrivant à l’article 4, considérant que l’absence d’une telle compensation, si elle pouvait se justifier sur le plan juridique, n’en constituait pas moins une injustice. Le Gouvernement et sa majorité à l’Assemblée nationale sont restés sourds à nos arguments, je le regrette. Il leur reviendra de prendre leurs responsabilités. Pour notre part, nous demeurerons vigilants quant aux modalités de compensation et aux conséquences de l’instruction obligatoire dès 3 ans sur les finances des collectivités territoriales »1.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Aujourd’hui, les communes qui avaient choisi de faire un effort financier ne reçoivent aucune compensation, alors que celles qui refusaient toute subvention sont intégralement compensées.
 
@@ -831,7 +807,6 @@ L’objectif actuel du ministère est de renforcer progressivement la scolarisat
 [^1]: 1 Compte rendu de séance du Sénat le 4 juillet 2019. 2 Compte rendu de séance de l’Assemblée nationale du 23 janvier 2019.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 ## plus de six ans après l’entrée en vigueur de la loi. Fait marquant, le taux de scolarisation des enfants de 3 à 5 ans a baissé en Guyane à la rentrée 2020 par rapport à la rentrée 2019.
 
@@ -850,7 +825,6 @@ Selon le rapport de l’inspection générale sur la mise en place de l’abaiss
 [^1]: 1 Évaluation de la mise en place de l’abaissement de l’âge de début d’instruction obligatoire, rapport de l’IGÉSR n° 2021-135, juillet 2021.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Les demandes d’assiduité sont dans leur très grande majorité satisfaites – entre 95 et 100 % de réponses positives. Les rapporteurs se félicitent que dans de très nombreux cas, d’une part, les inspecteurs de l’éducation nationale (IEN) se bornent à valider les réponses des directeurs d’école et se fient totalement à leur jugement, et d’autre part, de l’important travail de dialogue mis en place entre eux et les directeurs d’école. Dans les faits, c’est donc le processus de décision proposé par le Sénat qui s’applique. Il traduit l’absurdité de faire remonter aux DASEN (directeurs des services départementaux de l’éducation nationale) une telle décision. Aussi les rapporteurs proposent qu’elle soit prise directement par le directeur d’école qui connaît les élèves de son école, avec un contrôle a posteriori par les services du DASEN à des fins d’harmonisation des pratiques. Cela traduirait également la confiance de l’administration de l’éducation nationale envers les équipes pédagogiques, prônée dans les discours ministériels, et le fonctionnement des écoles fondé sur la collégialité. Enfin, elle tirerait les conséquences des dernières modifications législatives.
 
@@ -867,7 +841,6 @@ Aux termes de l’article L. 113-1 du code de l’éducation, « les enfants peu
 À la rentrée 2020, le taux de scolarisation des enfants de deux ans est de 9,4 %. Il varie fortement en fonction des départements : s’il est important dans l’Ouest, le Nord et le Massif central, où près d’un enfant sur cinq de deux ans est scolarisé, il est en revanche très faible dans le Loiret ou en Corse du Sud. Les réseaux de l’éducation prioritaire accueillent également une proportion plus élevée d’enfants de 2 ans (15,5 % en REP et 18,3 % en REP + à la rentrée 2020).
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Taux de scolarisation à deux ans par département à la rentrée 2020
 
@@ -894,7 +867,6 @@ taux de scolarisation des enfants de 2 ans depuis 2015
 La scolarisation précoce des enfants peut être intéressante pour les jeunes enfants qui ne sont pas accueillis en crèche ou chez un assistant maternel. Si la scolarisation des enfants précoce est une priorité du gouvernement, il est urgent de prévoir les moyens adéquats en termes d’accueil et de formation. Sur ce dernier point, le développement de l’accueil précoce doit s’accompagner d’une politique de formation des enseignants et des ATSEM (agents territoriaux spécialisés des écoles maternelles) à la spécificité de l’accueil de ces très jeunes enfants.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 ## Proposition n° 4 :
 
@@ -915,7 +887,6 @@ Les rapporteurs notent avec intérêt les directives données dans certaines cir
 Pour accompagner les enseignants, le ministère a édité en février 2019 deux guides : « pour enseigner le vocabulaire à l’école maternelle » et « pour préparer l’apprentissage de la lecture et de l’écriture à l’école maternelle ». Au lieu de multiplier ces guides, qui limitent la liberté pédagogique des enseignants, les rapporteurs jugent plus pertinents de produire des efforts massifs en termes de formation initiale et continue.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 L’intégration au sein des INSPÉ de modules spécifiques à la maternelle serait de nature à mieux préparer les futurs enseignants sur la spécificité de ces classes, que la lecture de guides au moment de la prise de poste.
 
@@ -936,7 +907,6 @@ Alors que l’école maternelle a été présentée comme une priorité par le m
 L’abaissement de l’âge d’instruction obligatoire pose des difficultés logistiques pour les collectivités territoriales, qu’il convient de recenser et de mieux prendre en compte.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Tel est notamment le cas des transports scolaires. En effet, certaines autorités organisatrices de la mobilité (AOM) n’acceptent pas le transport scolaire des enfants de moins de 3 ans. Or, les enfants nés entre le 1er septembre et le 31 décembre ont moins de trois ans révolus au moment où ils commencent leur scolarité. L’enquête réalisée par l’association nationale pour les transports éducatifs de l’enseignement public sur l’accompagnement dans les transports scolaires montre qu’à la rentrée 2020, 13 % des AOT demandaient que l’enfant ait trois ans révolus pour pouvoir utiliser les transports scolaires. Les rapporteurs se félicitent de la forte mobilisation des AOM, afin de répondre à cette nouvelle obligation légale en matière d’instruction : lors de la dernière enquête réalisée en 2012, ils étaient 81 % à imposer d’avoir 3 ans révolus pour pouvoir prendre les transports scolaires.
 
@@ -951,7 +921,6 @@ Il s’agit d’autant de coûts annexes à l’abaissement de l’âge d’inst
 [^1]: 1 Réponse du ministère de l’éducation nationale du 15 octobre 2020 à la question n° 17493 du Sénateur Jean Louis Masson.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 ## Proposition n° 8 :
 
@@ -972,7 +941,6 @@ Trois scénarii d’évolution sont envisagés par l’IGÉSR pour ces structure
 [^1]: 1 S’il existe au moins un jardin d’enfants dans 53 départements, la moitié des jardins d’enfants est concentrée sur huit départements : Paris, le Rhône, le Nord, le Bas-Rhin, les Bouches-du-Rhône, la Loire, La Réunion et le Haut-Rhin. Ces mêmes départements représentent en outre plus de 60 % des places totales (source : IGÉSR n° 2020-109, mission d’expertise sur l’avenir des jardins d’enfants, juillet 2020).
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 - la transformation en école publique est une possibilité pour les jardins d’enfants publics, mais risque de remettre en cause la spécificité et le projet d’établissement de ces structures.
 
@@ -987,7 +955,6 @@ Les rapporteurs appellent à une meilleure coordination, à l’échelle locale,
 La portée de cette loi concernait plus particulièrement deux départements où les taux de scolarisation des élèves en maternelle étaient significativement inférieurs à la moyenne nationale : Mayotte et la Guyane. En raison de difficultés intrinsèques à ces territoires, la scolarisation de tous les enfants de maternelle ne sera possible qu’en 2025, au plus tôt.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Ce sera - si les objectifs que s’est fixé le ministère sont atteints - plus de six ans après le vote de la loi, qui ne prévoyait pourtant pas d’entrée en vigueur différée de ces dispositions pour ces deux départements. C’est autant de temps d’apprentissage de perdu pour six générations d’enfants.
 
@@ -996,7 +963,6 @@ Enfin, le ministère ne semble pas avoir tiré les conséquences de cette réfor
 Quant au réseau des jardins d’enfants, qui fonctionnait bien et dont l’avenir est désormais incertain, les scenarii imaginés par l’IGESR, sont difficiles à mettre en œuvre et s’apparentent davantage à de fausses solutions.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 ## III. DES PROGRÈS EN FAVEUR DE L’ÉCOLE INCLUSIVE MAIS UNE POLITIQUE À POURSUIVRE
 
@@ -1039,7 +1005,6 @@ en millieu ordinaire
 Source : questionnaire budgétaire
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Principales évolutions législatives relatives à l’école inclusive avant 2017
 
@@ -1064,7 +1029,6 @@ Pour une première demande d’aménagement, la famille doit prendre contact ave
 L’équipe pluridisciplinaire d’évaluation (EPE) au sein de la MDPH évalue les besoins de compensation et élabore le parcours personnel de scolarisation (PPS). Il le transmet pour avis à la commission des droits et de l’autonomie des personnes handicapées qui prend la décision et émet la notification MDPH.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Gevasco : guide d’évaluation des besoins de compensation en matière de scolarisation ; CDAPH : commission des droits et de l’autonomie des personnels handicapés
 
@@ -1079,7 +1043,6 @@ La mise en place de ces PIAL traduit l’une des préconisations du rapport comm
 Depuis la rentrée 2021, il existe des PIAL sur l’ensemble du territoire national. On en dénombre 2 719 dans l’enseignement public, 307 dans l’enseignement privé sous contrat, et 994 mixtes (publics et privés sous contrat). Chaque DASEN définit un périmètre des PIAL en fonction des spécificités de son territoire : géographie, nombre d’établissements, ... Certains DASEN ont fait le choix de les organiser en fonction du secteur des collèges. À titre d’exemple, dans le Var, 78 PIAL ont été mis en place ; 20 dans la Drôme – certaines circonscriptions du premier degré pouvant comprendre jusqu’à trois PIAL ; et 68 dans les Pyrénées-Atlantiques.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 ## 2. Un premier bilan des PIAL pour les différents acteurs
 
@@ -1106,7 +1069,6 @@ b) Du point de vue des AESH : une mise en place des PIAL au bilan mitigé
 Pour certains AESH, cela a entraîné une amélioration de leurs conditions de travail, pour d’autres une dégradation de celles-ci. La coordinatrice des PIAL de la Drôme a indiqué aux rapporteurs que la perception de cette réforme dépend souvent de la manière dont les AESH voient leurs missions. La principale source de dégradation est l’augmentation du nombre d’élèves ou de classes à suivre, qui est considérée comme une dégradation plutôt que comme une évolution du métier. Dans la Drôme, un AESH accompagne en moyenne 4,15 élèves.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 La création des PIAL a également pu être perçue comme un échelon administratif supplémentaire.
 
@@ -1131,7 +1093,6 @@ Les rapporteurs ont également entendu des collectifs d’AESH opposés à la mi
 Interrogés sur les modifications brusques d’emploi du temps et des élèves accompagnés, les coordinateurs de PIAL ont indiqué qu’elles étaient notamment dues à des notifications des MDPH émises en cours d’année. Le délai d’examen de la demande d’accompagnement et de notification peut parfois être long, participant à ces notifications au fil de l’eau, en raison des fortes tensions sur les moyens humains des MDPH. L’enjeu d’une notification plus rapide dépend ainsi d’un renforcement de leurs moyens. Comme a pu l’indiquer un coordinateur de PIAL aux rapporteurs, « si ces notifications en cours d’année sont peu nombreuses, elles mettent en tension tous les acteurs des PIAL ». Les coordonnateurs de PIAL peuvent être « amenés à détricoter certaines heures mutualisées pour répondre à une notification d’accompagnement individualisée ».
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 ## Proposition n° 9 :
 
@@ -1152,7 +1113,6 @@ Signe qu’il s’agit avant tout d’un nouveau mode de gestion de ressources h
 Le recrutement des personnes chargées d’accompagner les élèves en situation de handicap a évolué. Alors qu’il s’agissait auparavant d’auxiliaires de vie scolaire, recrutés par des contrats aidés – souvent précaires –, les AESH sont désormais recrutés en CDD de trois ans, renouvelable une fois avant de se transformer en CDI. Les rapporteurs saluent cette évolution permettant un recrutement sur un contrat à durée indéterminée. De manière générale, les rapporteurs appellent à une amélioration des perspectives et parcours de carrière des AESH.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Les rapporteurs constatent également que la formation initiale a été renforcée. La circulaire n° 2019-090 du 5 juin 2019 relative au cadre de gestion des personnels exerçant des missions d’accompagnement d’élèves en situation de handicap prévoit une formation initiale de 60 heures pour ceux non titulaires d’un diplôme professionnel dans le domaine de l’aide à la personne. Ils doivent normalement bénéficier de cette formation « au plus tard à la fin du premier trimestre de l’année scolaire, voire si possible, avant la prise de fonction ». Certains coordonateurs de PIAL auditionnés par les rapporteurs ont indiqué que la formation a lieu postérieurement à la prise de poste : en décembre pour les personnes recrutées depuis septembre, et en avril pour celles recrutées entre janvier et mars. Les efforts en termes de formation initiale doivent être poursuivis.
 
@@ -1175,7 +1135,6 @@ L’objectif est que d’ici quatre ans, l’ensemble des AESH du PIAL aient sui
 Les rapporteurs saluent de telles démarches de formation mises en place par certains PIAL. Ils estiment en effet essentiel de renforcer la formation continue des AESH. Aussi, ils appellent à une ouverture plus large, que ce qui existe actuellement, des formations des plans départementaux aux AESH. Il n’est en effet pas acceptable que certains AESH financent sur leurs fonds propres des formations pour prendre en charge les besoins des élèves qu’ils accompagnent.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 ## Proposition n° 11 :
 
@@ -1202,7 +1161,6 @@ La question du turn-over des AESH a été posée lors des auditions. Il n’exis
 [^1]: 1 Pour un AESH débutant ayant un service de 24 heures par semaine, cela représente une augmentation de 45 euros bruts par mois.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 C. FACILITER L’INCLUSION DES ENFANTS EN SITUATION DE HANDICAP : DEUX PISTES D’ACTION
 
@@ -1221,7 +1179,6 @@ Enfin, lorsque l’État « recrute un AESH pour accompagner un enfant en situat
 L’article L. 917-1 du code de l’éducation permet un recrutement conjoint d’un AESH par l’État et la collectivité. Une autre solution est également possible : la mise à la disposition de la collectivité territoriale sur le fondement d’une convention conclue entre la collectivité et l’employeur, avec une prise en charge financière de cette mise à disposition par la collectivité territoriale.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 Les rapporteurs souhaitent un recours plus important à la mise à disposition – plus facile à mettre en œuvre pour certaines collectivités locales – que le recrutement conjoint. Celle-ci présente l’avantage d’avoir un contrat et un employeur unique – l’État –, charge ensuite à celui-ci d’adresser une facturation à la collectivité locale pour l’accompagnement de l’élève sur le temps périscolaire. Au nom de l’intérêt de l’enfant, qui doit primer, il n’est pas acceptable que pour des raisons administratives et de répartition de compétences, un enfant ne puisse pas accéder à la cantine ou aux activités périscolaires, par défaut d’un accompagnement dont il bénéficie pendant le temps scolaire. Cette meilleure coordination permettrait également de proposer une quotité de travail plus importante aux AESH. Cet accompagnement de l’enfant sur le temps périscolaire, et notamment lors de la pause méridienne doit se faire dans le respect du droit du travail1.
 
@@ -1242,7 +1199,6 @@ Une réflexion globale en termes d’accessibilité, d’évaluation des obstacl
 [^1]: 1 Il s’agit notamment de veiller au respect d’une pause méridienne pour l’AESH en cas de journée continue.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 Pour un directeur de MDPH auditionné, la plupart des demandes d’accompagnement trouve leur origine dans un défaut d’accessibilité, de formation des personnels ou un manque d’accompagnement en interne.
 
@@ -1287,7 +1243,6 @@ effectifs
 L’école inclusive ne peut se limiter à une approche binaire : établissements médico-sociaux/scolarisation en milieu ordinaire avec un AESH. Par ailleurs, de nombreux territoires sont sous-dotés en termes d’offres médico-sociaux pédiatriques. Les rapporteurs ont entendu la description de situations d’enfants en souffrance, faute de solutions et de modalités d’accompagnement complémentaire, parfois scolarisés une demi-journée par semaine et le reste du temps demeurant chez eux.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 ## Proposition n° 15 :
 
@@ -1306,7 +1261,6 @@ La mise en place des PIAL a entraîné des changements majeurs des conditions de
 Enfin, l’école inclusive ne doit pas se limiter à une approche par une compensation du handicap au moyen d’un accompagnement humain. Un nombre important de demandes trouve leur origine dans un défaut de formation des personnels ou d’adaptation des conditions d’accueil d’un élève.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 ## IV. L’ÉCOLE PRIMAIRE : « LA PRIORITÉ DES PRIORITÉS » POUR LE MINISTÈRE
 
@@ -1341,7 +1295,6 @@ Promesse de campagne présidentielle, le dédoublement des classes de CP et CE1 
 [^1]: 1 Hors budget dédié à l’école inclusive et aux aides sociales qui concernent également des élèves de primaire.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 Cette politique de dédoublement des classes a permis de réduire de manière effective le nombre d’enfants par classe pour ces deux niveaux.
 
@@ -1368,7 +1321,6 @@ Le dédoublement de ces classes a un coût en ETP important. Pour les classes de
 Pour le dédoublement des classes de grande section, 5 900 ETP sont prévus. À la rentrée 2021, 2 949 emplois y ont été dédiés. Autant sont encore nécessaires pour finaliser la mesure. Au total, la mise en œuvre de cette mesure nécessite 16 686 ETP.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 <!-- tableau id=p052-t126 pages=52 -->
 - **Titre** : Calendrier de déploiement du dédoublement des classes
@@ -1399,7 +1351,6 @@ Néanmoins, le budget conséquent n’a pas permis une inversion franche des dif
 [^1]: 1 Notamment l’évaluation et l’impact de la réduction de la taille des classes de CP et CE1 en REP + sur les résultats des élèves et les pratiques des enseignants, DEPP, n°2021.E04, septembre 2021.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Les évaluations de la rentrée 2020 ont été marquées par une augmentation des écarts entre les performances des élèves scolarisés dans les secteurs public hors éducation prioritaire et ceux scolarisés en éducation prioritaire. Cette hausse est particulièrement significative en français (+ 3 points dans 5 domaines), et moindre en mathématiques sauf dans deux domaines : « lire des nombres entiers » et « écrire des nombres entiers » où les écarts ont progressé de quatre points. Pour le ministère, ces résultats s’expliquent par la crise sanitaire. Il en veut pour preuve, le retour, lors des évaluations de septembre 2021, de résultats proches de ceux de septembre 2019.
 
@@ -1410,7 +1361,6 @@ hors éducation prioritaire et élèves scolarisés en éducation prioritaire (D
 Écart de performances en mathématiques en CE1 entre élèves scolarisés dans le secteur public hors éducation prioritaire et élèves scolarisés en éducation prioritaire b) Une amélioration du climat de classe et une formation continue renforcée pour les enseignants des classes dédoublées
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 Selon la DEPP, la réduction des tailles de classe permet une amélioration du climat de classe. Les enseignants de ces classes se déclarent plus confiants vis-à-vis de leur enseignement. Les rapporteurs notent que le déploiement de cette politique s’est fait dans un contexte d’un accompagnement fort des enseignants : Ainsi, les enseignants de classe de CP dédoublée ont pu bénéficier de 6 heures de formation consacrées exclusivement au niveau de CP.
 
@@ -1431,7 +1381,6 @@ Les rapporteurs soulignent que dans certains cas, en raison de contraintes sur l
 [^1]: 1 60 % des enseignants en REP déclarent recourir à la pédagogie Montessori et 59 % à la pédagogie Freinet, contre respectivement 43 % et 41 % pour l’ensemble des enseignants.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 Les effets limités du dédoublement des classes en CE1 – qui ne permettent pas de réduire davantage les écarts entre les élèves scolarisés en zone d’éducation prioritaire et non prioritaire, mais simplement de maintenir la dynamique amorcée en CP – nécessitent d’avoir une attention renforcée sur les classes de CE2 au CM2 qui ne bénéficient pas de ces mesures de limitation d’élèves.
 
@@ -1457,7 +1406,6 @@ Cette hausse brutale peut être source de perturbation pour l’élève - climat
 Renforcer, pour les classes du CE2 au CM2 ne bénéficiant pas de mesures de dédoublement, les mesures d’accompagnement scolaire, pour que les avantages en termes d’acquisition des connaissances du dédoublement ne se dissipent pas.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 Les rapporteurs ont également interrogé le ministère sur le respect du seuil de dédoublement des classes fixé à 12 élèves. Lors de son audition, Édouard Geffray, directeur général de l’enseignement scolaire, a indiqué que les dédoublements se faisaient parfois à 11 élèves, parfois à 13 élèves et dans certains cas à 14 élèves. Il a également souligné que la présence de 14 élèves dans une classe dédoublée pouvait s’expliquer par des arrivées d’élèves en cours d’année.
 
@@ -1495,7 +1443,6 @@ Les rapporteurs s’interrogent sur l’adéquation entre les besoins humains à
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 Or, le nombre d’ETP créés dans le primaire, sur l’ensemble du quinquennat, ne permet pas de répondre à ces besoins.
 
@@ -1528,7 +1475,6 @@ Les rapporteurs notent que le ministère a pu s’appuyer sur une aubaine démog
 Les rapporteurs regrettent qu’aucune évaluation de ce dispositif n’ait été réalisée. Il présentait l’avantage de permettre à un enseignant d’encadrer un petit groupe d’élèves, le reste de la classe étant pris en charge par l’autre enseignant – ce que permet moins de faire le dédoublement des classes.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 Les rapporteurs appellent à une vigilance toute particulière dans le déploiement de cette mesure, alors même que d’autres annonces gouvernementales sont également consommatrices de moyens humains supplémentaires dans le primaire. Tel est le cas du renforcement des temps de décharges des directeurs d’école : sur l’année scolaire 2021-2022, cela correspond selon les documents budgétaires à 643 ETP.
 
@@ -1549,12 +1495,10 @@ Pour l’instant, les premiers résultats sur le niveau des élèves restent mit
 Une évaluation à moyen terme sera nécessaire tout comme une attention particulière pour ces élèves au moment où ils quitteront les classes à effectifs réduits et plafonnés. L’engagement en faveur du primaire ne doit en effet pas cesser à la fin du CE1, au risque de voir les efforts du ministère perdre de leur sens.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 Enfin, les créations de postes au regard des besoins dénombrés interrogent. Si la baisse démographique, la fin du dispositif « plus de maitre que de classes » –  sans évaluation préalable – et la réforme de la formation initiale comblent en partie cette différence, les rapporteurs estiment que cette réforme ne doit pas se faire au détriment des moyens de remplacement ou par des suppressions de postes. Une vigilance toute particulière sur la mise en œuvre de ces limitations d’effectifs est nécessaire.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 ## V. LA RÉFORME DU LYCÉE : UNE RÉFORME AU MILIEU DU GUÉ
 
@@ -1607,7 +1551,6 @@ La nouvelle organisation a remplacé les trois filières S, ES et L de la voie g
 - éducation physique, pratiques et cultures sportives : nouvelle spécialité créée en première à la rentrée 2021 et de terminale à la rentrée 2022.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 En terminale, les élèves doivent abandonner une spécialité, pour ne conserver qu’une « doublette ».
 
@@ -1635,7 +1578,6 @@ La réforme du lycée s’est accompagnée d’une réforme du baccalauréat dan
 [^1]: 1 Un nouveau baccalauréat pour construire le lycée des possibles, rapport de Pierre Mathiot remis à Jean-Michel Blanquer le 24 janvier 2018.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 - avoir une organisation moins complexe, permettant notamment une reconquête du mois de juin.
 
@@ -1666,7 +1608,6 @@ Les rapporteurs notent que depuis sa mise en place en 2019 et alors même que le
 - les épreuves communes de contrôle continu – les E3C – qui devaient se tenir initialement aux deuxième et troisième trimestres de première et au premier trimestre de terminale ont été supprimées et remplacées par la moyenne annuelle des notes. Ces épreuves n’ont au final jamais pu se mettre en place, entre la contestation de la première session en février 2020 et la crise sanitaire ;
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 - les modalités de prise en compte des options ont été revues : initialement intégrées dans la moyenne du tronc commun, elles permettent désormais à l’élève de bénéficier de coefficients supplémentaires ;
 
@@ -1695,7 +1636,6 @@ a) 426 triplettes
 Pour le ministre de l’éducation nationale, « les lycéens se sont emparés de la réforme : en effet, plus de la moitié des lycéens opèrent un choix de triplettes qui ne correspond pas aux anciennes séries ».
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Les rapporteurs constatent en effet une très grande diversité dans le choix des élèves : à la rentrée 2019, 426 triplettes ont été choisies par au moins un élève au niveau national. Il faut désormais 15 triplettes pour retrouver 80 % des élèves de première.
 
@@ -1734,7 +1674,6 @@ b) Par défaut de conseil, un risque d’un choix d’une triplette inadéquate 
 Mieux préparer les élèves à leurs études supérieures et réduire le taux d’échec en licence : tel est l’un des objectifs de la réforme du lycée. Malheureusement, les conditions de mise en œuvre de cette réforme, précipitée et non accompagnée, risquent de conduire aux effets inverses à ceux recherchés pour certains élèves. En effet, les rapporteurs alertent sur le manque criant d’accompagnement des élèves dans leurs choix de spécialités en lien avec leur poursuite d’études. Des choix de triplette de spécialités, peuvent ainsi conduire des élèves à de grandes difficultés au moment de leurs vœux dans le supérieur. « L’ouverture des possibles » promise par cette réforme se transforme alors pour ces derniers en « fermeture des débouchés ».
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 c) Une baisse historique d’élèves en mathématiques
 
@@ -1753,7 +1692,6 @@ Cette réforme du lycée souligne l’existence de choix genrés par les élève
 [^1]: 1 À la rentrée 2021, des choix d’enseignements de spécialité en première et en terminale générale proche de ceux de 2020, DEPP, note 21.41, décembre 2021. 2 Source : association des professeurs de mathématiques de l’enseignement public.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Néanmoins, pour Olivier Sidokpohou, inspecteur général, chargé d’une mission d’expertise et de suivi des vœux formulés par les lycéens pour la session 2021 de Parcoursup, la réforme du lycée révèle une réalité qui se manifestait auparavant au niveau des classes préparatoires. Au sein même du baccalauréat S, qui était devenu généraliste, on constatait une différence dans le choix des spécialités ajoutant 2 heures de cours. La spécialité mathématiques comptait 60 % de garçons, celle de SVT 60 % de filles. Dans la nouvelle mouture du lycée, la proportion de filles augmente lorsque la spécialité « mathématiques » est choisie en doublette avec une spécialité autre que scientifique.
 
@@ -1780,7 +1718,6 @@ Néanmoins, pour Olivier Sidokpohou, inspecteur général, chargé d’une missi
 HGGSP : histoire-géographie, géopolitique et sciences politiques ; NSI : numérique et sciences informatiques ; LLCER : langues, littératures et civilisations étrangères et régionales
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 Inversement les garçons sont sous représentés en littérature/ langues et cultures antiques, humanités/littérature et philosophie ainsi qu’en littératures, cultures étrangères et régionales.
 
@@ -1803,7 +1740,6 @@ Or, il ressort des auditions menées que les élèves choisissent leurs spécial
 [^1]: 1 Humanités, littérature et philosophie ; langues, littératures et cultures étrangères ; histoire géographie, géopolitique et sciences politiques ; sciences économiques et sociales ; mathématiques ; physique-chimie ; SVT.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 Certains lycées ont passé des conventions avec d’autres établissements pour que leurs élèves puissent y suivre des enseignements de spécialité spécifiques. Certains établissements de zone rurale affrètent un bus pour les y amener. Cela peut se traduire par des trajets longs (jusqu’à trois heures) et l’ensemble des heures hebdomadaires (4 à 6 heures) à la suite.
 
@@ -1826,7 +1762,6 @@ Certains établissements sont confrontés au choix de proposer une option, impor
 [^1]: 1 Évaluation de la mise en œuvre des enseignements optionnels au sein du nouveau lycée général et technologique, IGÉSR n° 2021-106, juin 2021.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 Azéma a été auditionnée par les rapporteurs : l’option « mathématiques expertes » était suivie par trois élèves l’année dernière et un seul cette année, mais a été maintenue à la demande des familles en raison de son importance pour l’accès aux classes préparatoires scientifiques.
 
@@ -1849,14 +1784,12 @@ Garantir la présence des options « mathématiques expertes », « mathématiqu
 Le nombre de combinaisons de spécialités proposées par académie est 2,6 fois plus important dans l’académie de Versailles que dans celle de Corse. 14 académies proposent plus de 200 combinaisons de triplettes, 5 en ont moins de 150.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 ## Nombre de triplettes par académie (2019), DEPP (note 19.48)
 
 Les rapporteurs s’interrogent sur l’opportunité de développer le recours à l’enseignement à distance ou l’enseignement hybride afin de faciliter l’accès à des spécialités non présentes dans les établissements et permettre à ceux-ci de rester attractifs, tel que préconisé par l’inspection générale ou encore la mission flash de l’Assemblée nationale sur les spécialités en terminale dans le cadre de la réforme du baccalauréat. La question de l’accompagnement et de l’encadrement des élèves potentiellement concernés est primordiale afin de leur garantir une équité dans leur formation : matériel mis à disposition, lieu de suivi des cours, encadrement et soutien scolaire dédié … De même, cette mesure ne doit pas être perçue par le ministère comme un moyen de contraindre davantage la dotation horaire globale.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 ## Proposition n° 24 :
 
@@ -1881,7 +1814,6 @@ Certes, les programmes prévoient des heures d’orientation dès le collège, d
 Traditionnellement, les établissements financent sur leur marge d’autonomie – la dotation horaire globale – des heures d’orientation. Or, la réforme du lycée est fortement consommatrice de dotation horaire globale pour les enseignements de spécialité et les options. Comme l’a indiqué Bruno Bobkiewicz, proviseur de la cité scolaire Hectore Berlioz à Vincennes, « une fois les heures de spécialités et d’options posées, il ne me reste quasiment plus de dotation horaire globale pour faire de l’orientation ».
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 Pour les rapporteurs, les heures d’orientation doivent être exclues de la dotation horaire globale. Ce double caractère d’heures indicatives, non inscrites dans la grille horaire, conjugué à une mise en concurrence de ces heures avec les options, les dédoublements de classes ou l’aide personnalisée, risque d’accroître les inégalités territoriales, entre des lycées où la culture de l’orientation existe et d’autres moins mobilisés et dont l’équipe pédagogique préfère utiliser ces heures pour d’autres projets pédagogiques.
 
@@ -1902,7 +1834,6 @@ Les rapporteurs soulignent également la nécessité de mobiliser et de coordonn
 [^1]: 1 Un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi orientation et réussite des étudiants, communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, Cour des Comptes, février 2020.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 ## Propositions n°s 27 et 28 :
 
@@ -1921,7 +1852,6 @@ Cette réforme implique de nouvelles conditions d’enseignement pour certaines 
 Cette réforme est également particulièrement complexe pour l’élaboration des emplois du temps : périodes longues sans cours, cours tard le soir, organisation des quatre à six heures de spécialité en un bloc, pause déjeuner fortement limitée, limitation du nombre d’enseignement optionnel par élève, réduction de l’horaire hebdomadaire des enseignements optionnels, regroupement des élèves de niveaux différents au sein d’une même classe (pour le latin et le grec par exemple), regroupement des élèves des langues vivantes A et B. Les contorsions sont nombreuses pour faire coïncider les emplois du temps de chaque élève avec ses choix et les obligations horaires des programmes. Certains établissements ont fait le choix d’imposer des « menus de triplette » et de « doublettes » : le choix de tel enseignement de spécialité impose d’en prendre un autre déterminé. De telles méthodes sont à rebours de l’esprit de la réforme qui vise à laisser le choix aux élèves, mais peuvent peut-être permettre d’éviter des choix de triplettes et doublettes inadéquates pour la poursuite des études.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 La complexité de la réforme du lycée à la lumière d’un lycée de l’Indre
 
@@ -1940,7 +1870,6 @@ L’un des objectifs des réformes du lycée et du baccalauréat est de permettr
 Ils ont alerté de longue date sur le fait que la réforme sur l’orientation et la réussite des étudiants (ORE) et celle de la réforme du lycée aient été conçues en silo et mises en œuvre de manière parallèle, alors qu’elles auraient dû être liées. De manière transpartisane lors du débat sur la réforme du baccalauréat d’octobre 2018, la commission de la culture avait critiqué ce calendrier et cette mise en œuvre non coordonnée. Plusieurs sénateurs avaient même évoqué une réforme mettant « la charrue avant les bœufs  en mettant au point Parcoursup avant le nouveau bac ». Les rapporteurs tiennent à le souligner : une politique publique doit se prévoir en amont et ne peut s’expérimenter sur plusieurs générations « d’élèves cobayes ».
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Quelques aménagements ont été mis en place par l’enseignement supérieur :
 
@@ -1959,7 +1888,6 @@ Selon Olivier Sidokpohou auditionné par les rapporteurs, certaines formations �
 Les rapporteurs appellent à une mobilisation de l’ensemble des filières du supérieur pour prendre en compte la réforme du lycée et la diversité des profils, afin d’accompagner les nouveaux bacheliers dans la réussite de leurs études. Cela peut notamment prendre la forme d’un aménagement des maquettes de formation.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 L’analyse des vœux et des affectations pour les bacheliers 2021 – première cohorte issue de la réforme du lycée – témoigne également d’un bilan mitigé :
 
@@ -1986,7 +1914,6 @@ Deux ans après l’entrée en vigueur de la réforme du lycée, le premier bila
 Néanmoins, cette réforme a été menée dans la précipitation laissant aux élèves et aux enseignants une impression de « naviguer » à vue.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 Alors que l’orientation devient un facteur essentiel, elle reste un parent pauvre de l’éducation nationale. Trop peu de proviseurs et d’enseignants principaux ont suivi une formation pour accompagner leurs élèves dans leurs choix, et éviter qu’ils ne les conduisent dans une impasse pour la poursuite de leurs études.
 
@@ -1995,7 +1922,6 @@ Les établissements se retrouvent également contraints dans le déploiement de 
 Enfin, les réformes sur l’orientation et la réussite des étudiants d’une part et celle du lycée d’autre part ont été conçues en silo et mises en œuvre de manière parallèle, alors qu’elles auraient dû être liées. L’enseignement supérieur s’est trop peu saisi de la réforme du lycée, alors même que celle-ci a pour objectif de faire émerger des parcours plus personnalisés afin de mieux préparer les élèves à leurs études supérieures.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 ## VI. ENSEIGNANT : UN MÉTIER EN MANQUE D’ATTRACTIVITÉ ?
 
@@ -2016,7 +1942,6 @@ Lors de leur audition, les représentants du réseau des INSPÉ ont fait part d�
 Néanmoins, les rapporteurs ont pu constater, notamment à l’occasion de cette audition, que le déploiement de cette réforme rencontre des difficultés dans sa mise en œuvre.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 ## La sortie tardive des textes réglementaires
 
@@ -2037,7 +1962,6 @@ Or, l’un des objectifs de la réforme du master MEEF est de mieux préparer l�
 Par ailleurs, la moitié des étudiants ont fait le choix de privilégier un stage d’observation plutôt qu’en responsabilité en M2. La première raison invoquée est la crainte d’une charge de travail trop importante en M2, entre la validation du master, la préparation du concours, et le temps devant les élèves. En l’absence d’informations sur le nouveau concours, ils ne disposent pas d’éléments pour juger si le fait d’avoir effectué un stage en responsabilité – plus chronophage – sera valorisé.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Entre difficultés à trouver un stage en responsabilité et préférence de l’étudiant de M2 pour un stage d’observation, seul un étudiant sur trois dans le deuxième degré est en stage en responsabilité (45 % pour les étudiants en M2 MEEF 1er degré). La réforme de la formation initiale est donc un échec sur ce point.
 
@@ -2056,7 +1980,6 @@ Or, la mise à disposition de ces professionnels dépend de la capacité et des 
 [^1]: 1 Accroître la part des professionnels et des enseignants-chercheurs parmi les formateurs des ÉSPÉ. À terme, transformer celle-ci en structures sans formateurs propres, faisant appel aux ressources de l’éducation nationale (enseignants-formateurs) et de l’enseignement supérieur (enseignants-chercheurs), proposition du rapport d’information n° 690 de Max Brisson et Françoise Laborde : « métier d’enseignant : un cadre rénové pour renouer avec l’attractivité », 2017-2018.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 <!-- tableau id=p081-t100 pages=81 -->
 |  |
@@ -2085,7 +2008,6 @@ Dans le secondaire, on dénombre, au 31 décembre 2020, 27 653 ETP d’enseignan
 [^1]: 1 Bien-être des enseignants : que nous apprennent les données de la DEPP ? DEPP, juin 2021.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 ## 1. Un décrochage salarial pour les enseignants, notamment en début de carrière
 
@@ -2104,7 +2026,6 @@ Les salaires des professeurs sont inférieurs à celui des actifs du privé de 2
 [^1]: 1 Satisfaction professionnelle et bien-être des professeurs en 2018 : résultats de l’enquête Talis 2018, DEPP 21.34, septembre 2021. 2 Enquête d’opinion auprès des fonctionnaires pour la FSU, sondage réalisé par Ipsos du 4 au 17 janvier 2022, échantillon 1568 fonctionnaires français. 3 L’évolution des salaires des enseignants entre 2018 et 2019, note DEPP 21.31, juillet 2021. 4 Rapport annuel sur l’état de la fonction publique, édition 2021.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 Ce déclassement se fait également ressentir dans les comparaisons internationales : les enseignants français commencent et terminent leur carrière avec un salaire inférieur à la moyenne de l’UE. Selon l’OCDE, le salaire statutaire des enseignants du primaire et du secondaire après dix ou quinze ans de service est inférieur d’au moins 15 % à la moyenne de l’OCDE.
 
@@ -2141,7 +2062,6 @@ Nombre de démissions, y compris IDV1, par année scolaire
 [^1]: 1 Indemnité de départ volontaire (IDV). 2 Entre le 1er octobre de l’année n-1 et le 30 septembre de l’année n.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 ## 2. Une revalorisation, principalement financière, annoncée à l’occasion du Grenelle de l’éducation nationale à amplifier
 
@@ -2164,7 +2084,6 @@ Un contractuel en début de carrière gagne 54 euros nets de plus chaque mois. P
 -La prime d’équipement informatique, d’un montant annuel de 150 euros nets.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 -Le passage du taux de promotion à la hors-classe de 17 % à 18 %. Cette mesure concerne 1 700 enseignants par an.
 
@@ -2191,7 +2110,6 @@ En 2022, le périmètre de la prime d’attractivité doit être élargi, et doi
 Cette revalorisation complète celle entamée sous le précédent quinquennat avec le protocole PPCR.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 L’application du protocole PPCR, issu du précédent quinquennat, sur la période 2017-2022 : un milliard d’euros en faveur des personnels de l’éducation nationale
 
@@ -2219,7 +2137,6 @@ Le gain moyen résultant de ces mesures s’élève pour un enseignant stagiaire
 .
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 Exemple d’évolution de rémunération nette pour des enseignants entre 2016 et 2021
 
@@ -2237,7 +2154,6 @@ Exemple d’évolution de rémunération nette pour des enseignants entre 2016 e
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 ## 3. L’absence d’une politique sociale volontariste au sein du ministère de l’éducation nationale
 
@@ -2260,7 +2176,6 @@ Le lancement de Préau en décembre 2021 a fait l’objet de très nombreuses cr
 [^1]: 1 Rapport d’information n° 690 de Max Brisson et Françoise Laborde, « Métier d’enseignant : un cadre rénové pour renouer avec l’attractivité », Sénat, 2017-2018. 2 Audition de Jean-Michel Blanquer, ministre de l’éducation nationale devant la commission de la culture le 3 novembre 2021. 3 En raison de la pandémie, de nombreuses formations ont été annulées ou reportées en 2020 et 2021.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 Sentiment d’auto-efficacité des enseignants (enquête Talis 2018)
 
@@ -2296,7 +2211,6 @@ Paradoxalement, seule la moitié des enseignants français indiquent avoir suivi
 De manière générale, les rapporteurs alertent sur l’écueil de formations verticales, sous forme de « doxa ». Ils appellent à privilégier le recours à l’échange entre pairs, et à développer la formation continue de proximité.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Par ailleurs, les rapporteurs appellent le ministère à mieux prendre en compte les demandes et besoins des enseignants. Ils portent notamment sur l’enseignement aux élèves ayant des besoins éducatifs particuliers (plus d’un tiers des enseignants français contre 21 % pour la moyenne européenne – et 27 % en 2013) et la mise en œuvre d’approches pédagogiques individualisées (24 % des enseignants français contre 13 % pour la moyenne européenne – et 19 % en 2013).
 
@@ -2323,7 +2237,6 @@ La réforme de la formation initiale à travers la création des INSPÉ devait p
 Or, par manque de moyens et de perspectives – avec des textes réglementaires parus tardivement laissant les étudiants et les INSPÉ dans l’incertitude –, la réforme des INSPÉ a du mal à atteindre ses objectifs. Une minorité d’étudiants seulement réalise un stage en responsabilité devant les élèves.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Quant à la présence de professionnels de terrain, normalement à hauteur de 33 % des cours dispensés, elle varie selon les INSPÉ et dépend des moyens que les rectorats peuvent leur mettre à disposition.
 
@@ -2334,7 +2247,6 @@ La dernière enquête Talis de l’OCDE réalisée en février-mars 2018 montre 
 Aujourd’hui, un quart des enseignants se demandent s’ils n’auraient pas mieux fait de choisir une autre voie professionnelle. Le pari de l’attractivité du métier d’enseignant est donc loin d’être gagné.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -2353,7 +2265,6 @@ L’exercice auquel nous nous prêtons aujourd’hui est différent : il s’agi
 La première thématique analysée concerne l’école et la société. Jean-Michel Blanquer voulait renforcer le respect de la société envers les enseignants et l’institution scolaire, ainsi que bâtir une école de la confiance. C’est d’ailleurs le titre de la grande loi scolaire du quinquennat, qui a ensuite été déclinée sous forme de « slogans » dans toutes les publications du ministère de l’éducation nationale.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 Vous vous souvenez sans doute des débats riches que nous avons eus sur l’article 1er de ce projet de loi. Je ne vais pas y revenir.
 
@@ -2372,7 +2283,6 @@ J’en viens maintenant à notre deuxième mesure analysée : l’abaissement de
 L’article 11 de la loi pour une école de la confiance a abaissé l’âge d’instruction obligatoire à 3 ans. La France fait désormais partie des pays qui positionnent l’instruction obligatoire le plus tôt dans la vie – à titre de comparaison, elle est fixée à 5 ans au Royaume-Uni, 6 ans en Allemagne et en Espagne.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 S’agit-il pourtant d’une révolution, comparable aux grandes lois scolaires qu’a connues notre pays depuis Jules Ferry ? Au final, cette mesure est largement symbolique : en 2018, la quasi-totalité des enfants de 3 à 6 ans étaient déjà scolarisés. La loi n’a fait que suivre un mouvement ancien de notre société.
 
@@ -2393,7 +2303,6 @@ Au final, ces pistes d’évolution sont très difficiles à mettre en place et 
 Dernier point que je souhaite évoquer avant de laisser la parole à Annick Billon : l’accompagnement des personnels du fait de cet abaissement de l’âge d’instruction. Nous avons constaté que peu de choses avaient été faites : trop peu de plans de formations départementales ou académiques proposent des modules spécifiques, dédiés aux enseignants de maternelle. De même, il existe très peu de formations sur l’accueil en maternelle des élèves à besoins particuliers. D’ailleurs, d’après un rapport de l’inspection générale de l’éducation nationale, l’inclusion scolaire pour les élèves de 3 à 6 ans est difficile à mettre en œuvre. Le ministère a certes rédigé deux guides pour accompagner les enseignants. Mais plutôt que rédiger ce type de document très vertical, nous pensons qu’il vaudrait mieux un investissement massif sur la formation initiale et continue des enseignants de maternelle.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 Nous avons également pris connaissance d’initiatives très intéressantes de la part de DASEN. Je pense en particulier à ceux de l’Ain, de la Loire-Atlantique et du Morbihan : éviter l’affectation d’enseignants peu expérimentés dans les classes de petite section. La gestion de ces classes nécessite une maîtrise professionnelle particulière. D’ailleurs, un nombre significatif de renouvellement de stages avant la titularisation concerne des jeunes enseignants exerçant en petite section. Nous proposons ainsi d’éviter l’affectation d’enseignants peu expérimentés en petite section.
 
@@ -2410,7 +2319,6 @@ Les PIAL sont principalement un outil de gestion des ressources humaines, afin d
 Quel premier bilan en tirer ? Pour les familles, les PIAL doivent permettre d’éviter les risques de rupture dans l’accompagnement de leurs enfants. Il n’existe pour l’instant pas de bilan exhaustif. Un point positif, issu du terrain peut être souligné : le coordinateur du PIAL des Pyrénées-Atlantiques nous a indiqué avoir reçu beaucoup moins d’appels à la cellule « école inclusive » de la part des familles, depuis la mise en place du PIAL. Par ailleurs, l’enfant semble être moins la variable d’ajustement de l’emploi du temps des AESH qu’auparavant, grâce à la mutualisation. Il faut savoir qu’une notification n’indique pas un nombre d’heures d’accompagnement, mais des activités ou des moments de la journée pour lesquels un accompagnement est nécessaire.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 Dans les faits, auparavant, l’enfant bénéficiait d’un accompagnement lorsqu’il y avait un « trou » dans l’emploi du temps de l’AESH. Or, cela pouvait correspondre à un moment où il n’en avait pas forcément besoin. La mutualisation entre plusieurs élèves doit allonger la durée de la présence physique d’un AESH dans une classe et donc permettre de répondre au besoin d’accompagnement de l’élève pour une activité particulière.
 
@@ -2427,7 +2335,6 @@ L’inclusion des enfants en situation de handicap doit se poursuivre. Cela pass
 Il est néanmoins regrettable que dans de nombreux territoires, cette décision ait été mise en œuvre de manière brutale, sans concertation, mettant en difficulté les communes et par répercussion les élèves et leurs familles.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 Nous préconisons un recours plus important à la mise à disposition des AESH par l’État. Cette solution présente l’avantage pour la collectivité territoriale et l’AESH d’avoir un contrat et un employeur unique, les aspects administratifs étant ensuite réglés directement entre l’État et la commune.
 
@@ -2444,7 +2351,6 @@ Il existe un point d’amélioration notable : le climat de classe. Les enseigna
 Cela montre la nécessité d’un effort massif envers une formation continue qui répond directement aux besoins des enseignants. Cette formation doit notamment permettre le développement de nouvelles pédagogies intégrant pleinement cette réduction d’effectifs dans les classes. C’est l’une de nos préconisations.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 L’investissement massif en faveur des niveaux allant de la grande section au CE1 nécessite également d’avoir une vigilance particulière pour les classes de CE2. Les élèves d’éducation prioritaire seront confrontés à une augmentation de 6 à 7 élèves par classe à la fin du CE1, ce qui peut être source de perturbation. Nous préconisons des mesures d’accompagnement scolaire pour ces élèves qui auront connu pendant trois ans des classes à effectifs réduits.
 
@@ -2461,7 +2367,6 @@ M. Max Brisson, rapporteur. – Nous avons certes des divergences, mais nos déb
 En ce qui concerne la réforme du lycée, nous sommes au milieu du gué. Personne ne peut le contester. Je rappelle les objectifs : d’une part, la bonne articulation et fluidité entre le lycée et l’enseignement supérieur, notamment la licence, et donc la capacité du lycée à faire émerger des parcours plus personnalisés pour mieux préparer les élèves aux études supérieures afin d’éviter le décrochage dans l’enseignement supérieur. D’autre part, il y avait également la volonté de mettre fin à un fonctionnement en silo, avec la hiérarchie des filières qui s’était imposée et la prééminence de la voie S. Désormais, le choix et les résultats des lycéens dans les spécialités doivent être devenus déterminants dans la poursuite des études. Deux ans après l’entrée en vigueur de la réforme, que constate-on ? Il y a une grande diversité dans le choix réalisé par les élèves. Le ministère a recensé pour 2019 426 triplettes, choisies au moins par un élève. Pour retrouver 80 % des élèves de première, il faut associer 15 triplettes. Incontestablement les séries ont disparu. C’est à mettre à l’actif de cette réforme.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 Mais on constate également une baisse historique du nombre des élèves qui suivent un enseignement de mathématiques. Auparavant 90 % des élèves de terminale suivaient un enseignement de mathématiques. Ils ne sont plus que 59 %. Or, de nombreux débouchés nécessitent les mathématiques. Aussi, nous recommandons que tous les élèves de première et de terminale suivent un enseignement de mathématiques, qui pourrait prendre la forme de mathématiques appliquées.
 
@@ -2472,7 +2377,6 @@ On peut également dire que cette politique publique a été mise en œuvre de m
 Par ailleurs, on peut comprendre que les professeurs principaux soient désarçonnés : l’enseignement supérieur n’a pas défini les attendus par rapport aux enseignements de spécialité.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 La question de l’orientation est directement liée à celle de la dotation horaire globale (DHG) : les établissements décident de l’utilisation de la DHG pour des heures d’orientation, les dédoublements de classe, les actions de soutien aux élèves. Un proviseur de lycée nous l’a dit : « une fois les heures de spécialités et les options posées, il ne me reste quasiment plus de dotation globale horaire pour faire de l’orientation ». Au final, certains lycées le font car il y a une culture de l’orientation. D’autres ne le font pas car il n’y a pas cette culture et préfèrent faire d’autres choix. Se créent ainsi des inégalités dans le conseil permettant aux élèves de faire leurs choix éclairés. Aussi nous recommandons de sanctuariser les heures d’orientation en plus de la dotation globale horaire.
 
@@ -2487,7 +2391,6 @@ J’en viens à l’attractivité du métier d’enseignant. Notre commission se
 La réforme de la formation initiale, à travers la création des INSPÉ, devait permettre au ministère de l’éducation de reprendre la main sur le recrutement et améliorer les conditions de travail des enseignants.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 Par manque de moyens et de perspectives – avec des textes réglementaires parus tardivement laissant les étudiants et les INSPÉ dans l’incertitude –, la réforme des INSPÉ a du mal à atteindre ses objectifs. Une minorité d’étudiants seulement réalise un stage en responsabilité devant les élèves. Or c’est l’une des clés de la formation pratique des futurs enseignants. Quant à la présence de professionnels de terrain en master MEEF (Métiers de l’enseignement, de l’éducation et de la formation), elle varie selon les INSPÉ et dépend des moyens que les rectorats mettent à leur disposition.
 
@@ -2504,7 +2407,6 @@ M. Laurent Lafon, président. – Un grand merci à nos trois rapporteurs pour c
 Mme Marie-Pierre Monier, rapporteure. – Je voulais insister sur le caractère collégial de notre rapport et de nos propositions. Notre approche est conforme à la réputation du Sénat et à sa capacité à travailler dans un esprit transpartisan. J’avoue que, lorsque la mission a été lancée, je craignais que nous ne parvenions pas à un consensus au regard des positions différentes que nous avions chacun défendues par le passé. Nous avons beaucoup échangé ensemble et retenu toutes les propositions qui faisaient l’objet d’un accord entre nous. Au final, c’est ce qui assure la grande objectivité de notre bilan et qui en fait sa force.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 M. Jacques Grosperrin. – Je me réjouis de ce travail de bilan qui, à ma connaissance, n’avait pas été réalisé au terme des précédents quinquennats. La tâche des trois rapporteurs était complexe au regard de la multiplicité des sujets à aborder. Je souscris aux axes de travail qu’ils ont retenus.
 
@@ -2521,7 +2423,6 @@ Même si Jean-Michel Blanquer était sans doute, à titre personnel, très proch
 Vous nous soumettez trente-six propositions, ce qui constitue beaucoup et peu à la fois. Permettez-moi de vous poser quelques questions complémentaires. D’abord, vous avez évoqué des comparaisons internationales. Des bilans similaires des politiques éducatives ont-ils été réalisés dans d’autres pays ? Ensuite, si l’on demandait à chacun d’entre vous de mettre une note au ministre, quelle serait-elle ? Malgré l’avalanche de réformes intervenues au cours des dernières années, que manque-t-il à vos yeux de fondamental pour réussir ? N’y a-t-il pas, au final, un problème d’acceptabilité lié au trop grand nombre de réformes ? Enfin, si chacun d’entre vous ne devait conserver qu’une seule des 36 propositions, quelle serait-elle ?
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 Mme Céline Brulin. – Ce rapport est riche d’enseignements. Il est dommage qu’il n’ait pas été présenté en commission avant le débat qui s’est tenu en séance publique hier. Cela nous aurait permis d’avoir le même niveau d’informations et de disposer d’éléments factuels pour répondre au ministre, toujours très doué pour enjoliver la réalité.
 
@@ -2542,7 +2443,6 @@ Mme Céline Brulin. – Face au besoin d’école relancé par la crise sanitair
 Quelques mots enfin au sujet de Jean-Michel Blanquer. S’il est longtemps apparu comme un bon élève, son image s’est beaucoup dégradée en cette fin de quinquennat du fait de son action pendant la crise sanitaire.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 Les changements incessants de protocole dans l’éducation nationale ont suscité un mouvement social d’ampleur de la communauté éducative au cours des dernières semaines. Ces critiques n’émanent pas seulement des enseignants et sont également le fait des parents d’élèves.
 
@@ -2557,7 +2457,6 @@ En ce qui concerne le métier d’enseignant, les ambigüités sont nombreuses. 
 Il y a eu de nombreuses annonces sur l’enseignement professionnel, technique ou agricole. Mais dans les faits, ces enseignements n’ont pas été valorisés. Les inégalités se sont renforcées ou n’ont pas été traitées. Alors que le nombre d’académies concernées par la réforme de la réussite éducative va être élargi, aucune évaluation n’a été faite des premières expérimentations.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 Enfin, il y a des ambiguïtés dans les réponses par un défaut d’évaluation, ou une évaluation qui ne va pas dans le détail. Or, ces évaluations détaillées sont possibles. J’en veux pour preuve celle réalisée en matière d’éducation artistique et culturelle. Il a été démontré qu’au final c’est l’école rurale qui réussit le mieux cette mission.
 
@@ -2574,7 +2473,6 @@ En ce qui concerne l’attractivité du métier d’enseignant, il est clair qu�
 Pouvez-vous m’apporter quelques éléments complémentaires sur les recommandations suivantes : la recommandation n° 2 sur l’autonomie des établissements, la n° 3 sur la dérogation d’assiduité scolaire. En ce qui concerne la recommandation n° 8, nous avons eu de nombreuses alertes des maires sur le financement des AESH sur le temps périscolaire. Cette recommandation évoque les coûts directs et indirects de l’abaissement de l’âge d’instruction. N’est-il pas également possible d’alerter sur le financement des AESH hors temps scolaire ?
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 M. Jacques-Bernard Magner. – Je félicite les rapporteurs qui ont essayé de faire une synthèse du bilan des cinq années de l’action du Gouvernement en matière d’éducation au-delà de nos désaccords. Il est difficile d’avoir une vue commune.
 
@@ -2587,7 +2485,6 @@ Concernant la formation des enseignants, il faudrait davantage prendre en compte
 M. Julien Bargeton. – Je ferai entendre un son de cloche différent. Je suis en effet très fier de la longévité du ministre qui a conservé son poste pendant la totalité de la durée du quinquennat. La durée est un élément qui compte. Trop de ministres n’ont pas pu imprimer leur marque. Ce ministre de l’éducation aura été celui de l’école ouverte. Vous insistez peu sur la crise de la covid. Elle a pourtant eu des conséquences sur les réformes lancées par le ministère ; en outre, la France a réussi à maintenir les écoles ouvertes, plus que dans de très nombreux autres pays. Elle a d’ailleurs été saluée pour cela. Vous n’évoquez pas non plus les internats d’excellence et le programme « devoirs faits ». Cela aurait permis d’équilibrer les conclusions du rapport. Il y a une sévérité un peu injuste d’autant plus que les études citées datent souvent de 2018 comme celle sur l’attractivité du métier de professeur. Jean-Michel Blanquer n’était en poste que depuis un an. Il y a des études plus récentes qui sont plus équitables. Je ne partage pas non plus le constat d’un effondrement du nombre de jeunes femmes dans les filières scientifiques comme je ne partage pas les conclusions du rapport. Les retours de terrain que j’ai eus dans l’Est de Paris montrent par exemple que le dédoublement des classes REP et REP+ a permis d’améliorer les résultats des élèves qui habitent dans ces quartiers.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 Il ne faudrait pas que des groupes d’opposition qui ne sont pas d’accord entre eux se retrouvent pour défendre un rapport dont la tonalité est excessive. Cette vision n’est pas la mienne.
 
@@ -2602,7 +2499,6 @@ Le niveau de rémunération des enseignants en France demeure faible au regard d
 Ma question concerne non pas les 85 % de professeurs principaux n’ayant reçu aucune formation à l’orientation mais les 15 % qui indiquent en avoir reçu une. Quel a été le contenu de cette formation ? Quels bénéfices en ont tiré les enseignants ?
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 M. Olivier Paccaud. – Mon jugement sur l’élève Blanquer est nuancé : « élève prometteur mais peut mieux faire ».
 
@@ -2623,7 +2519,6 @@ L’autre écueil qui demeure, c’est la différence dans la notation dans les 
 La coordination entre l’éducation nationale et l’enseignement supérieur est un des prochains chantiers du futur quinquennat. Dans la République française du XXIème siècle, le nouvel horizon d’attentes est l’enseignement supérieur.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 Mme Catherine Morin-Desailly. – Je souhaite évoquer très rapidement la prise en compte par l’école du numérique qui façonne désormais les métiers et les compétences. La loi d’orientation pour l’avenir de 2005 avait inscrit dans le socle commun des compétences la maîtrise de l’outil technologique. Un peu moins de vingt ans plus tard, a-t-on pu évaluer la politique suivie en faveur du numérique à l’école pendant ce quinquennat (formation aux outils informatique, maîtrise des applications, codage) ?
 
@@ -2640,7 +2535,6 @@ Mme Marie-Pierre Monier, rapporteure. – La proposition n° 2 porte sur l’aut
 En ce qui concerne l’assiduité en petite section de maternelle, nous en avions débattu à l’occasion de la loi pour une école de la confiance. Un certain nombre de ces enfants n’allaient pas à l’école l’après-midi. Le rapport de l’inspection générale sur la mise en place de l’instruction à trois ans indique qu’un peu plus de 20 % des parents ont demandé un aménagement de scolarité. Ils étaient 15 % à la rentrée 2020. Ces demandes sont satisfaites à 95 %. Actuellement, le directeur rencontre les parents, en discute avec les enseignants et fait une proposition au DASEN, qui la valide. Nous aimerions que ce soit le directeur qui prenne la décision. En revanche, il nous semble important d’avoir un contrôle a posteriori pour garantir une harmonisation des pratiques à l’échelle d’un département.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 Vous avez sans doute été saisis des problèmes de transport scolaire et de la question de la présence d’un accompagnant dans les transports scolaires qui peut être à la charge des collectivités. Certains enfants, nés entre septembre et décembre, ont moins de trois ans lorsqu’ils commencent l’école.
 
@@ -2659,7 +2553,6 @@ Mme Annick Billon, rapporteure. – Nous avons dû choisir les mesures que nous 
 Si je dois retenir deux mesures ce serait les suivantes : je suis attachée à la liberté pédagogique et de décision. Aussi, je retiendrais la proposition n° 2 sur l’autonomie des établissements. En outre, la proposition n° 23 sur les mathématiques est importante. Avec la réforme du baccalauréat est apparu un déterminisme genré et social inacceptable. Nous avons une école inégalitaire.
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 Je partage les interrogations de Céline Brulin sur les moyens pour les dédoublements des classes, ainsi que sur la volonté du ministre d’avoir une école identique sur l’ensemble des territoires. Il y a un déficit de souplesse.
 
@@ -2682,7 +2575,6 @@ Certes, chacun se félicite que les écoles soient restées ouvertes. C’est à
 L’un de nos anciens collègues, Alain Duran, avait proposé la mise en place de contrats de ruralité. Ils permettent d’anticiper les évolutions démographiques et de se projeter au nom de l’intérêt de l’enfant et de l’aménagement du territoire. Une volonté partagée des politiques publiques, des collectivités et de l’État est nécessaire pour avancer sur ce type de proposition.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 La réforme de la carte de l’éducation prioritaire n’a pas pu avoir lieu. La pandémie peut expliquer.
 
@@ -2699,7 +2591,6 @@ Il y a un incontestable malaise chez les professeurs. Il ne faut pas le nier. 79
 Notre rapport ne s’appuie pas seulement sur des comparaisons internationales anciennes, mais aussi sur des rapports annuels et permanents de la DEPP. Ce sont les chiffres mêmes du ministère qui ont alimenté notre rapport, tout comme les rapports annuels de l’OCDE.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 Sur le dédoublement, la Direction de l’évaluation, de la prospective et de la performance (DEPP) indique qu’il y a un effet significatif en CP, mais qu’il n’est pas poursuivi en cours élémentaire. En outre, les écarts continuent de se creuser entre les élèves de l’éducation prioritaire et les autres.
 
@@ -2712,7 +2603,6 @@ Le rapport de nos collègues Laurent Lafon et Jean-Yves Roux sur les nouveaux te
 La commission adopte les propositions des rapporteurs et autorise la publication du rapport d’information.
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -2749,7 +2639,6 @@ Audition commune des syndicats lycéens :
 . Mouvement national des lycéens (MNL) : Mme Camille LECOMTE, co-secrétaire générale, M. Lenny GRAS, co-secrétaire général.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 Table ronde des collectifs d’accompagnants d’élèves en situation de handicap (AESH) :
 
@@ -2786,7 +2675,6 @@ Table ronde des coordonnateurs de pôles inclusifs d’accompagnement localisé 
 - Institut national supérieur du professorat et de l’éducation (INSPÉ) : M. Alain FRUGIÈRE, président du réseau des INSPÉ et directeur de l’INSPÉ de Paris, Mme Elsa LANG-RIPERT, vice-présidente du réseau des INSPÉ et directrice de l’INSPÉ de Bourgogne, Mme Anne-Lise ROTUREAU, déléguée générale du réseau des INSPÉ.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 ### Jeudi 13 janvier 2022
 

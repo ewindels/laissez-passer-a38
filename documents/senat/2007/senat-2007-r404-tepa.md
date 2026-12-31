@@ -46,7 +46,6 @@ Voir les numéros :
 Assemblée nationale (13 è me législ.) : 4, 62, 58, 59, 61 et T.A. 2 Sénat : 390 (2006-2007)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -78,7 +77,6 @@ Assemblée nationale (13 è me législ.) : 4, 62, 58, 59, 61 et T.A. 2 Sénat : 
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - EXAMEN EN COMMISSION — p. 223
@@ -87,7 +85,6 @@ Assemblée nationale (13 è me législ.) : 4, 62, 58, 59, 61 et T.A. 2 Sénat : 
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # AVANT-PROPOS
 
@@ -110,7 +107,6 @@ S’agissant de la défiscalisation des heures supplémentaires, votre commissio
 Les charges issues de cette politique, qui est certainement la plus coûteuse du « paquet fiscal » du gouvernement, apparaissent cependant limitées par rapport à l’enjeu qui est de remettre une partie de la France au travail.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 En tout état de cause il convient, selon votre rapporteur général, de tenir compte du fait que, dès lors que le système débouche sur un nombre d’heures travaillées accru, cela a pour conséquence un manque à gagner théorique mais surtout un élargissement de l’assiette des différentes contributions.
 
@@ -135,7 +131,6 @@ Sauf pour les plus aisés de nos concitoyens dont il faut admettre qu’ils cont
 [^1]: 1 Proposition de loi portant création du revenu minimum d'activité, présentée par MM. Alain Lambert et Philippe Marini n° 317 (1999-2000).
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 95 % des successions. Ainsi les Français pourront-ils, pour la quasi-totalité d’entre eux, léguer sans avoir de droits à payer le fruit d’une vie de travail.
 
@@ -156,7 +151,6 @@ Incidemment, elle saisit cette occasion pour proposer la suppression de ce que l
 La mesure permettant aux redevables de l’ISF de bénéficier, dans la limite de 50.000 euros, d’une réduction d’ISF égale à 75 % des versements effectués soit au titre de souscriptions directes ou indirectes au capital des PME, soit au titre de dons au profit d’organismes reconnus d’utilité publique ou établissement public d’enseignement supérieur ou de recherche, relève également de cette catégorie.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Votre commission y est d’autant plus favorable qu’elle correspond très largement à des initiatives antérieures de votre rapporteur général en faveur de l’impôt choisi, qu’il s’agisse de sa proposition de loi de septembre 20021 ou de l’amendement qu’il a déposé à l’occasion de la loi de finances pour 20052.
 
@@ -179,7 +173,6 @@ En revanche, votre commission des finances propose de supprimer l’article 6 bi
 [^1]: 1 Proposition de loi tendant à créer des fondations agréées d'intérêt général présentée par M. Philippe Marini n° 408 (2001-2002). 2 Rapport général n° 74 (2004-2005) de M. Philippe Marini.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 Ces mesures périphériques par rapport au texte s’inscrivent néanmoins dans une démarche tendant à réconcilier nos compatriotes avec le monde de l’entreprise.
 
@@ -192,7 +185,6 @@ Au surplus, dans cette perspective, il est clair que si la plupart des mesures c
 Le ressort de la croissance, ce ne sont pas seulement des crédits ou des flux d’argent. C’est aussi une certaine volonté de travailler et d’entreprendre. Ce texte tend à les stimuler et devrait permettre à la France d’affronter dans de meilleures conditions la concurrence internationale pour retrouver les chemins de la croissance.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 # EXAMEN DES ARTICLES
 
@@ -215,7 +207,6 @@ On constate en effet, sur longue période, un déclin quasi constant du nombre d
 La mise en place des 35 heures par le gouvernement de M. Lionel Jospin a contribué à accentuer la diminution du nombre d’heures travaillées par rapport à la tendance de long terme, comme le montre le graphique qui suit.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Evolution du nombre moyen d'heures travaillées dans l'année par chaque actif occupé en France
 
@@ -290,7 +281,6 @@ Cette évolution de la durée du travail place aujourd’hui la France en queue 
 Cette durée était sensiblement supérieure au Royaume-Uni (1.659 heures), en Espagne (1.769 heures), en Italie (1.801 heures) et aux Etats-Unis (1.804 heures), la Grèce étant le pays européen où la durée moyenne annuelle de travail est la plus élevée (2.053 heures).
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 B. LE DISPOSITIF ACTUEL D’HEURES SUPPLÉMENTAIRES ET COMPLÉMENTAIRES
 
@@ -317,7 +307,6 @@ Certaines adaptations de l’appréciation de la durée du travail ont été pos
 [^1]: 1 Un régime d'équivalence peut être mis en place, dans les professions et pour des emplois déterminés comportant des périodes d’inaction, soit par décret pris après conclusion d'une convention ou d'un accord de branche, soit par décret en Conseil d'Etat. Une durée de présence supérieure à la durée légale est alors considérée comme équivalente à la durée légale. Le régime des heures supplémentaires ne s'applique que pour les heures effectuées au-delà de la durée équivalente à la durée légale.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 * lorsque la référence est la durée moyenne hebdomadaire sur l’année, les heures effectuées au-delà de 1.607 heures par an, ainsi que les heures non déjà décomptées à ce titre et qui auraient été effectuées au-delà de 39 heures ou d’un plafond inférieur fixé par une convention ou un accord.
 
@@ -332,7 +321,6 @@ Les dispositions applicables aux forfaits annuels en heures sont régies par le 
 Dans le cas des forfaits en jours (III de l’article L. 212-5-3 précité), le nombre de jours travaillés ne peut dépasser 218 jours. Des dispositions particulières sont prévues, qui limitent la possibilité de jours de travail supplémentaires. En effet, en application de l’article L. 212-15-3 du code du travail, lorsque le nombre de jours travaillés dépasse le plafond annuel fixé par la convention ou l’accord, après déduction, le cas échéant, du nombre de jours affectés sur un compte épargne-temps ou auxquels le salarié a renoncé et des congés payés reportés, ce dernier doit bénéficier, au cours des trois premiers mois de l’année suivante, d’un nombre de jours de repos égal à ce dépassement. Ce nombre de jours réduit alors le plafond annuel de l’année durant laquelle ils sont pris. En revanche, une convention ou un accord collectif de branche, de groupe, d’entreprise ou d’établissement peut ouvrir la faculté au salarié qui le souhaite, en accord avec le chef d’entreprise, de renoncer à une partie de ses jours de repos en contrepartie d’une majoration de son salaire. Ce dispositif ne fait donc pas non plus référence à la notion d’heures supplémentaires.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 On rappellera qu’en application de l’article L. 212-5-1 du code du travail, les cadres dirigeants1 ne sont pas soumis aux règles générales relatives à la durée du travail. Dès lors, la notion d’heures supplémentaires ne s’applique pas.
 
@@ -357,7 +345,6 @@ Toutefois, l’article L. 212-4-4 du code du travail permet à la négociation c
 [^1]: 1 Sont considérés comme ayant la qualité de cadre dirigeant, en application des dispositions de l’article L. 212-15-1 du code du travail, les cadres auxquels sont confiées des responsabilités dont l’importance implique une grande indépendance dans l’organisation de leur emploi du temps, qui sont habilités à prendre des décisions de façon largement autonome et qui perçoivent une rémunération se situant dans les niveaux les plus élevés des systèmes de rémunération pratiqués dans l’entreprise ou leur établissement.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 ## 2. Une possibilité encadrée
 
@@ -380,7 +367,6 @@ Le contingent annuel d’heures supplémentaires ainsi défini ne constitue tout
 Sauf cas exceptionnels prévus par l’article L. 212-7 du code du travail, la durée maximale du travail, heures supplémentaires ou choisies incluses, est fixée à 48 heures au cours d’une même semaine et à 44 heures pour une période quelconque de douze semaines consécutives (46 heures en cas de décret pris après conclusion d’une convention ou d’un accord collectif de branche).
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 \3. Un mode de rémunération fondé sur des majorations progressives, soumis à l’impôt sur le revenu ainsi qu’aux cotisations et contributions sociales
 
@@ -403,7 +389,6 @@ Lorsque le contrat de travail prévoit la rémunération d’un certain nombre d
 Par ailleurs, ainsi qu’on l’a déjà relevé, en application de l’article L. 212-5 du code du travail, le paiement des heures supplémentaires peut être remplacé par un repos équivalent à leur paiement et aux bonifications ou majorations y afférentes, lorsqu’une convention ou un accord collectif étendu le prévoit ou, en l’absence d’une telle convention ou d’un tel accord et dans les entreprises où ne sont pas constituées de sections syndicales, lorsque le comité d’entreprise ou les délégués du personnel ne s’y opposent pas.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 b) Le droit à un repos compensateur
 
@@ -433,7 +418,6 @@ Dans le droit en vigueur, la rémunération des heures supplémentaires ainsi ef
 D’après les informations transmises à votre rapporteur général, le volume trimestriel moyen d’heures supplémentaires déclarées par les entreprises de 10 salariés ou plus oeuvrant dans les secteurs concurrentiels non agricoles se montait à 6,2 heures par trimestre, soit environ 24 heures pour l’année.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 Selon les déclarations des entreprises pour l’année 2004, 37% des salariés à temps complet des entreprises de 10 salariés ou plus des secteurs concurrentiels hors agriculture avaient effectué des heures supplémentaires au moins une fois au cours de l’année.
 
@@ -460,7 +444,6 @@ Le 1 du I du nouvel article 81 quater du code général des impôts prévoit que
 ## - des heures choisies.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Les cadres soumis au forfait annuel en heures bénéficieraient de cette exonération pour les heures effectuées au-delà de 1.607 heures par an. Ainsi qu’il a précédemment été relevé, le II de l’article L. 212-15-3 du code du travail ne prévoit pas la réalisation d’heures supplémentaires mais permet à la négociation collective d’autoriser le salarié qui le souhaite à effectuer des heures au-delà de la durée annuelle prévue par le forfait. Ces heures seront considérées comme des heures supplémentaires au sens du présent article lorsqu’elles seront réalisées au-delà de 1.607 heures par an, nonobstant la durée prévue par le forfait, y compris dans l’hypothèse où celle-ci serait supérieure.
 
@@ -473,7 +456,6 @@ Le 2 du I du nouvel article 81 quater du code général des impôts prévoit que
 Le 3 du I du nouvel article 81 quater du code général des impôts précise que cette exonération s’applique également aux salaires versés par les particuliers employeurs à leurs salariés, au titre des heures supplémentaires qu’ils effectuent. Entreraient dans ce champ, uniquement les salariés exerçant leur activité au domicile de leur employeur, conformément aux stipulations de la convention nationale des salariés du particulier employeur, en date du 24 novembre 1999. L’article 15 de cette convention collective précise que « les heures supplémentaires sont celles effectivement travaillées, effectuées au-delà de l’horaire hebdomadaire de 40 heures de travail effectif ». L’irrégularité de la durée de travail hebdomadaire, qui peut aller de 0 à 48 heures, fait que la notion d’heures complémentaires n’est pas applicable aux salariés des particuliers employeurs, ce qui explique qu’elle ne soit pas visée par le présent article.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Le 4 du I du nouvel article 81 quater couvre le champ particulier des assistants maternels, définis par l’article L. 421-1 du code de l’action sociale et des familles. Il précise que cette exonération d’impôt sur le revenu s’appliquera aux salaires qui leur seront versés au titre des heures supplémentaires ou des heures complémentaires.
 
@@ -498,7 +480,6 @@ Un plafond est toutefois posé pour la prise en compte de l’éventuelle majora
 * à 25 % pour les heures complémentaires, conformément au taux fixé pour leur majoration par l’article L. 212-4-4 du code du travail, pour les effectuées au-delà du dixième de la durée de travail prévue dans le contrat de travail ;
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 * à 25 % de la rémunération journalière (reconstituée à partir du rapport entre la rémunération annuelle et le nombre de jours convenus dans le forfait) pour les majorations de salaires versées en contrepartie du renoncement à des jours de repos par des salariés soumis à un forfait annuel en jours.
 
@@ -515,7 +496,6 @@ Trois limites destinées à prévenir des abus sont également posées par le II
 - en deuxième lieu, l’exonération ne pourra pas s’appliquer à la rémunération des heures complémentaires lorsque ces heures sont accomplies de manière régulière au sens du septième alinéa de l’article L. 212-4-3 du code de travail. En application de ce dernier, lorsque, pendant une période de douze semaines consécutives ou pendant douze semaines au cours d’une période de quinze semaines, l’horaire moyen réellement effectué par un salarié a dépassé de deux heures au moins par semaine, ou de l’équivalent mensuel de cette durée, l’horaire prévu dans son contrat, celui-ci est modifié, sous réserve d'un préavis de sept jours et sauf opposition du salarié intéressé, en ajoutant à l’horaire antérieurement fixé la différence entre cet horaire et l’horaire moyen réellement effectué. Une exception est cependant prévue : elles seront prises en compte « si elles aboutissent pendant une durée minimale prévue par décret à une augmentation à due concurrence de l’horaire contractuel de travail ». Cette durée minimale pourrait être fixée à six mois pour les contrats à durée déterminée et à la durée restant à courir pour les contrats à durée indéterminée;
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 - enfin, l’exonération ne pourra pas non plus s’appliquer au supplément d’heures supplémentaires résultant du seul abaissement, après le 1er octobre 2007, des durées hebdomadaires de travail mentionnées dans les accords ou conventions de modulation du temps de travail ou de réduction du temps de travail par l’attribution de jours de repos. Votre rapporteur général observe qu’une disposition identique aurait pu être prise en cas d’abaissement des durées annuelles de travail, ce que ne prévoit pas le présent projet de loi. En outre, il paraîtrait souhaitable de ne pas prendre comme base de référence la date du 1er octobre 2007, date d’entrée en vigueur de l’exonération, mais celle du 20 juin, date de présentation du présent projet de loi en Conseil des ministres.
 
@@ -532,7 +512,6 @@ Le IV du nouvel article 81 quater du code général des impôts prévoit, en out
 - pour les salaires versés en faisant usage des dispositifs « service emploi-entreprise » (article L. 133-5-1 à L. 133-5-3 du code de la sécurité sociale), « service chèque-emploi pour les très petites entreprises » (article L. 133-5-5 du même code), « chèque emploi-service universel » (article L. 133-8 du même code), « chèque emploi associatif » (article L. 133-8-3 du même code), ainsi que dans les cas particuliers prévus par l’article L. 531-8 du code de la sécurité sociale pour les versements des compléments de libre choix du mode de garde (dans le cadre de la prestation d’accueil du jeune enfant), ainsi que par l’article L. 812-1 du code du travail pour l’utilisation du chèque emploi-service universel dans les départements d’outre-mer et à Saint-Pierre-et-Miquelon.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 B. LES MESURES DE COORDINATION AU REGARD DU REVENU FISCAL DE RÉFÉRENCE ET DES LIMITES OUVRANT DROIT À LA PRIME POUR L’EMPLOI
 
@@ -547,7 +526,6 @@ C. UNE RÉDUCTION DES COTISATIONS SOCIALES SALARIALES
 Le IV du présent article propose d’insérer dans le code de la sécurité sociale un nouvel article L. 241-17, instituant une réduction des cotisations salariales de sécurité sociale d’un montant proportionnel à la rémunération perçue à raison des heures supplémentaires ou complémentaires accomplies à compter du 1er octobre 2007, date d’entrée en vigueur de la mesure (VIII du présent article) et exonérées, à ce titre, d’impôt sur le revenu par le nouveau dispositif proposé par le présent article.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 ## 1. Le champ d’application de la réduction
 
@@ -580,7 +558,6 @@ L’assiette de la réduction correspond ainsi à la rémunération majorée de 
 - les cotisations vieillesse de base.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 ## A contrario, n’entrent donc pas dans le champ de la réduction :
 
@@ -627,7 +604,6 @@ Le taux de la réduction sera fixé par décret. Il s’agirait d’un taux uniq
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Ainsi, bien que ne concernant que les cotisations salariales de sécurité sociale stricto sensu, le dispositif proposé engendrera in fine une exonération totale de charges sociales salariales sur les heures supplémentaires et complémentaires y ouvrant droit.
 
@@ -644,7 +620,6 @@ Le total des taux des cotisations de sécurité sociale dont est redevable un sa
 Le III du nouvel article L. 241-17 du code de la sécurité sociale pose une interdiction de principe : le non cumul de la réduction avec l’application d’autres mesures visant à réduire ou exonérer le salarié de cotisations sociales (taux réduits, assiettes ou montants forfaitaires de cotisations salariales, exonération, totale ou partielle, de cotisations salariales de sécurité sociale). En effet, un tel cumul risquerait de rendre le système social contributeur net du salarié. Ceci entrerait, ainsi, en contradiction avec le principe posé au premier alinéa du I du nouvel article L. 241-17 du code de la sécurité sociale, à savoir une réduction des cotisations sociales ne pouvant excéder la somme des cotisations et contributions sociales salariales obligatoires normalement dues.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Le cumul de ces mesures ne pourra être autorisé que par décret. Celui-ci devra tenir compte du niveau des avantages sociaux octroyés aux salariés concernés. Selon la direction de la sécurité sociale, il existerait une quarantaine de professions bénéficiant déjà de taux réduits ou d’assiette forfaitaires de cotisations sociales et donc susceptibles de se voir accorder, par décret, un cumul de ces mesures avec la réduction progressive proposée par le IV du présent article. Parmi les plus importantes : les journalistes, les mannequins et artistes du spectacle, les professions médicales exerçant à temps partiel une activité pour le compte de plusieurs employeurs, les stagiaires de la formation professionnelle continue, non rémunérés ou rémunérées par l’Etat, les détenus effectuant un travail pour le compte de l’administration.
 
@@ -655,7 +630,6 @@ Le IV du nouvel article L. 241-17 du code de la sécurité sociale prévoit que 
 S’agissant des salaires pour lesquels il est fait usage de dispositifs de simplification des formalités d’emploi (titre « emploi-entreprise » (article L. 133-5-3 du code de la sécurité sociale), « chèque emploi pour les très petites entreprises » (article L. 133-5-5 du code de sécurité sociale), « chèque emploi service universel» (article L. 133-8 du code de sécurité sociale), « chèque emploi associatif » (article L. 133-8-3 du code de sécurité sociale), dispositif mis en place dans le cadre la prestation d’accueil du jeune enfant (PAJE) (article L. 531-8 du même code de sécurité sociale) ou titre de travail simplifié (article L. 812-1 du code du travail)), des obligations déclaratives complémentaires seront définies par décret.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 D. UNE DÉDUCTION FORFAITAIRE DES COTISATIONS SOCIALES PATRONALES
 
@@ -680,7 +654,6 @@ Tandis que les entreprises qui n’ont pas réduit leur temps de travail conserv
 - A compter du 1er juillet 2007, les entreprises de moins de 20 salariés bénéficient d’une majoration supplémentaire d’exonération de cotisations au niveau du SMIC : l’allègement est porté à 28,1 points, ce qui revient à annuler totalement les cotisations patronales, hors cotisations d’accidents du travail. Source : d’après les données de la commission des comptes de la sécurité sociale (septembre 2006)
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Le graphique suivant retrace le profil des taux de cotisations sociales patronales :
 
@@ -733,7 +706,6 @@ Le I du nouvel article L. 241-18 proposé par le IV du présent article pose le 
 Notre collègue député Gilles Carrez, rapporteur général du budget à l’Assemblée nationale, estime que la notion d’heures supplémentaires se comprend ici dans une acception intégrant également les heures considérées comme des heures supplémentaires et les heures choisies, ce qui ne va pas de soi.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Il est clair, en revanche, que les rémunérations versées au titre d’heures complémentaires n’ouvriraient pas droit à déduction des cotisations sociales patronales, ceci afin de ne pas inciter les employeurs à recourir davantage au temps partiel.
 
@@ -756,7 +728,6 @@ Liée à cette réduction, la déduction forfaitaire instituée par le présent 
 Le montant de la déduction forfaitaire ne serait pas uniforme, mais varierait en fonction de la taille de l’entreprise. Le I de l’article L. 241-18 (nouveau) du code de la sécurité sociale prévoit, en effet, qu’il pourrait être majoré dans les entreprises employant au plus vingt salariés.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Le gouvernement a indiqué que ce montant serait fixé à :
 
@@ -781,7 +752,6 @@ Il est précisé (III) que ce montant serait déduit des sommes devant être ver
 Le III subordonne le bénéfice des déductions forfaitaires au respect des conditions destinées à éviter les abus, prévues au III de l’article 81 quater du code général des impôts (pas de substitution immédiate de ces salaires versés au titre des heures supplémentaires à d’autres éléments de rémunération ; exclusion du supplément d’heures supplémentaires résultant du seul abaissement, après le 1er octobre 2007, des durées hebdomadaires de travail mentionnées dans les accords ou conventions de modulation du temps de travail ou de réduction du temps de travail par l’attribution de jours de repos).
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Il prévoit également que le bénéfice de la majoration de déduction forfaitaire prévue en faveur des entreprises de 20 salariés au plus est subordonné au respect des dispositions du règlement dit « de minimis »1. Il est normal que cette subordination ne s’applique qu’à la majoration forfaitaire, le dispositif de droit commun s’appliquant à l’ensemble des entreprises.
 
@@ -802,7 +772,6 @@ Le 2° du V modifie les règles de cumul de la réduction générale des cotisat
 Il supprime tout d’abord les dispositions autorisant le cumul des dispositifs d’exonération de charges sociales visant à favoriser les embauches sous contrat de travail à durée indéterminée par certains groupements d’employeurs (définis aux articles L. 741-15-1 et L. 741-15-2 du code rural) 1 Règlement (CE) n° 1998/2006 de la Commission du 15 décembre 2006 concernant l’application des articles 87 et 88 du traité aux aides de minimis.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 avec la réduction générale des cotisations patronales de sécurité sociale : en effet, d’après les informations recueillies par votre rapporteur général, cette pratique ne serait pas un cumul dans la mesure où l’application des deux régimes serait successive, et non simultanée. Elle ne peut être simultanée sans aboutir à des niveaux de cotisation fortement négatifs.
 
@@ -821,7 +790,6 @@ Il propose, enfin, d’autoriser le cumul de ces dispositions avec les exonérat
 [^1]: 1 Aide accordée aux entreprises ou établissements qui ont réduit la durée du travail avant le 1er janvier 2000 ou, pour les entreprises de vingt salariés ou moins, avant le 1er janvier 2002 en application d'un accord collectif et qui ont procédé en contrepartie à des embauches ou ont préservé des emplois.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 F. L’ABROGATION DU RÉGIME DÉROGATOIRE DE MAJORATION
 
@@ -842,7 +810,6 @@ Le VIII du présent article fixe l’entrée en vigueur de ces dispositions. Il 
 Enfin, le IX prévoit le dépôt au Parlement d’un rapport gouvernemental d’évaluation de l’application du présent article avant le 1er juillet 2009.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 III. LES MODIFICATIONS APPORTÉES PAR L’ASSEMBLÉE NATIONALE
 
@@ -861,7 +828,6 @@ Outre des amendements de nature rédactionnelle, l’Assemblée nationale a adop
 - à l’initiative de notre collègue député Gilles Carrez, rapporteur général du budget, elle a strictement plafonné à 25 % le taux de la majoration salariale applicable aux heures complémentaires, même celles effectuées en deçà du dixième de la durée contractuelle de travail, qui n’étaient pas visées par le texte initial du présent article.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 ## L’Assemblée nationale a complété les dispositions destinées à prévenir les abus :
 
@@ -878,7 +844,6 @@ B. CONCERNANT LA RÉDUCTION DES COTISATIONS SALARIALES
 Outre des amendements de nature rédactionnelle, l’Assemblée nationale a adopté  les modifications suivantes relatives à la réduction des cotisations sociales salariales, toutes adoptées à l’initiative de notre collègue député Gilles Carrez, rapporteur général du budget :
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 - une disposition visant à étendre aux heures choisies ou heures considérées comme heures supplémentaires, les heures ouvrant droit à la réduction proportionnelle des cotisations sociales salariales ;
 
@@ -899,7 +864,6 @@ Outre des amendements de nature rédactionnelle, l’Assemblée nationale a adop
 - à l’initiative de notre collègue député Gilles Carrez, rapporteur général du budget, la suppression de la disposition, inutile, prévoyant que les déductions seraient déduites des sommes devant être versées par les employeurs aux URSSAF ou aux caisses de la Mutualité sociale agricole.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 L’Assemblée nationale a ensuite adopté un amendement de notre collègue député Dominique Tian, rapporteur pour avis au nom de la commission des affaires culturelles, familiales et sociales, tendant à insérer trois nouveaux paragraphes, afin de procéder à une modification de coordination et à permettre le cumul des dotations forfaitaires avec les mesures d’exonération de cotisations patronales qui prévoient une disposition spécifique de non cumul.
 
@@ -916,7 +880,6 @@ Outre des modifications rédactionnelles, l’Assemblée nationale a enfin adopt
 - à l’initiative de notre collègue député Gilles Carrez, rapporteur général du budget, elle a permis d’octroyer, jusqu’au 31 décembre 2008, une majoration de la déduction de cotisations sociales patronales, pour les entreprises qui dépassent aujourd’hui 20 salariés mais qui pouvaient prétendre au régime dérogatoire de paiement des quatre premières heures supplémentaires. En effet, la majoration de la déduction forfaitaire initialement prévue par le présent article concerne les entreprises de 20 salariés ou moins au cours de l’année concernée, alors que le régime dérogatoire s’appliquait aux entreprises comprenant 20 salariés ou moins au 31 mars 2005.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 - à l’initiative de nos collègues députés Gilles Carrez, rapporteur général du budget, et Charles de Courson, l’Assemblée nationale a détaillé le contenu du rapport d’évaluation transmis au Parlement, avant le 31 décembre 2008 et non plus le 1er juillet 2009. Celui-ci devra notamment rendre compte :
 
@@ -939,7 +902,6 @@ Cette mesure est l’application de l’un des engagements majeurs pris par le P
 Elle présente le double intérêt d’accroître la compétitivité de l’économie française et d’augmenter le pouvoir d’achat des salariés.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 B. L’IMPACT DE LA MESURE POUR LES SALARIÉS ET LES EMPLOYEURS
 
@@ -979,7 +941,6 @@ Effet de l'exonération fiscale sur le revenu d'un salarié célibataire à 1 SM
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Effet de l'exonération fiscale sur le revenu d'un salarié célibataire à 1,6 SMIC travaillant dans une entreprise
 
@@ -1031,7 +992,6 @@ Effet de l'exonération fiscale sur le revenu d'un salarié célibataire à 1,6 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 <!-- tableau id=p043-t126 pages=43 -->
 - **Titre** : Effet de l'exonération fiscale sur le revenu d'un salarié célibataire à 1,6 SMIC travaillant dans une entreprise de plus de 20 salariés et portant sa durée hebdomadaire de travail de 35 à 39 heures
@@ -1067,7 +1027,6 @@ Les entreprises de 20 salariés au plus au 31 mars 2005, qui bénéficiaient d�
 Il convient toutefois de relever que la dérogation dont bénéficiaient les entreprises concernées aurait de toute manière pris fin au 31 décembre 2008. Si l’on neutralise cette mesure, qui serait donc intervenue
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 ## ultérieurement, les entreprises de 20 salariés au plus bénéficient d’un traitement plus favorable, compte tenu de la majoration de déduction forfaitaire dont elles profiteront.
 
@@ -1092,7 +1051,6 @@ En pratique, on observe que plus le salaire est faible, plus les mesures propos�
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 <!-- tableau id=p045-t136 pages=45 -->
 - **Titre** : Impact mensuel pour une entreprise de moins de 20 salariés, pour 55 heures supplémentaires effectuées au cours de l'année
@@ -1131,7 +1089,6 @@ En pratique, on observe que plus le salaire est faible, plus les mesures propos�
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 <!-- tableau id=p046-t146 pages=46 -->
 - **Titre** : Impact mensuel pour une entreprise de plus de 20 salariés, pour 55 heures supplémentaires effectuées au cours de l'année
@@ -1166,7 +1123,6 @@ Le coût des exonérations ou déductions de cotisations sociales se décomposer
 - celui de la déduction forfaitaire de 1,50 euro pour les 20 salariés et moins et de 0,50 euro pour les plus de 20 salariés des cotisations patronales sur les heures supplémentaires et les forfaits jours atteindrait 240 millions d’euros en 2007 et 950 millions d’euros (dont 50 millions d’euros pour l'application de la mesure aux forfaits jours) en 2008 ;
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 - le coût de la déduction des cotisations patronales et de la neutralisation de la majoration des heures supplémentaires au sein de la réduction générale de cotisations patronales, s’établirait à 250 millions d’euros en 2007 et à un milliard d’euros en 2008.
 
@@ -1189,7 +1145,6 @@ S'agissant du chiffrage de la réduction forfaitaire des cotisations patronales 
 Ces évaluations doivent être prises en compte avec précaution, dans la mesure où elles ne tiennent pas compte d’une éventuelle augmentation du nombre d’heures supplémentaires, ce qui est pourtant l’objectif même de cette mesure.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 En outre, il n’est pas exclu que la mesure révèle des heures supplémentaires effectuées mais non déclarées, leur rémunération étant implicitement ou explicitement forfaitisée. Il est également possible que la mesure conduise à une diminution du nombre d’heures supplémentaires payées sous la forme d’un repos compensateur de remplacement donc à une augmentation du nombre d’heures supplémentaires payées et concernées par le dispositif proposé.
 
@@ -1204,7 +1159,6 @@ La situation est plus ambiguë s’agissant de la hausse des allègements géné
 [^1]: 1 Cet article dispose que « toute mesure de réduction ou d'exonération de cotisations de sécurité sociale, instituée à compter de la date d'entrée en vigueur de la loi nº 94-637 du 25 juillet 1994 relative à la sécurité sociale, donne lieu à compensation intégrale aux régimes concernés par le budget de l’Etat pendant toute la durée de son application ».
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 La réforme du financement des allègements généraux de cotisations sociales patronales
 
@@ -1247,7 +1201,6 @@ Il convient toutefois de relever que les mesures prévues par le présent articl
 [^1]: 1 Elle aurait un impact sur les encaissements à compter de novembre.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 L’ACOSS estime qu’« en l’état des prévisions actuelles, et compte tenu du plafond voté en LFSS 2007, tout retard dans la compensation dégraderait le niveau du solde du compte ACOSS et augmenterait le risque de dépassement du plafond des ressources non permanentes ». Le solde des encaissements et des tirages à la fin du mois de juin 2007 s’établissait à - 20,28 milliards d’euros.
 
@@ -1272,7 +1225,6 @@ Sous réserve de ces remarques, votre rapporteur général, qui a travaillé sur
 - un amendement de simplification, abrogeant le 1° de l’article L. 241-13 du code de la sécurité sociale prévoyant le cumul de la réduction générale des cotisations patronales des cotisations sociales avec l’aide cumul de la réduction générale de cotisations patronales de sécurité sociale avec l’aide prévue par l’article 3 de la loi d’orientation et d'incitation relative à la réduction du temps de travail1, cette possibilité de cumul étant expressément éteinte depuis le 31 mars 2004 ;
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 - un amendement de précision concernant les clauses prévoyant que les exonérations ne sont pas applicables d’une part à la rémunération d’heures supplémentaires qui n’auraient pas été considérées comme telles sans abaissement de la durée maximale hebdomadaire ou du plafond hebdomadaire, d’autre part aux heures rendues supplémentaires en raison d’une fixation conventionnelle de la durée du travail artificiellement basse, qui seraient effectuées dans le cadre d’accords d’entreprise ou de d’établissement postérieurs au 27 juin 2007. Dans les deux cas, il est proposé de prendre comme base de référence la date du 20 juin 2007, jour de présentation du présent projet de loi en Conseil des ministres, et non le 27 juin 2007, jour du dépôt du texte à l’Assemblée nationale.
 
@@ -1281,7 +1233,6 @@ Sous réserve de ces remarques, votre rapporteur général, qui a travaillé sur
 [^1]: 1 Loi nº 98-461 du 13 juin 1998.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 ARTICLE 1er bis (nouveau)
 
@@ -1306,7 +1257,6 @@ Votre rapporteur général est tout à fait favorable à une réflexion approfon
 ## Décision de la commission : votre commission vous propose d’adopter cet article sans modification
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 ARTICLE 2
 
@@ -1333,7 +1283,6 @@ Les revenus concernés par l’actuel dispositif sont ceux perçus au titre d’
 Compte tenu des revenus concernés, l’exonération s’applique aux jeunes gens ayant la qualité de collégien, de lycéen, d’élève ou d’étudiant.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 En particulier, le dispositif ne concerne pas les apprentis, qui d’une part n’ont pas de congés scolaires ou universitaires, et d’autre part, bénéficient d’un dispositif d’exonération particulier1.
 
@@ -1358,7 +1307,6 @@ A ce sujet le rapport proposait d’exclure les revenus liés à un emploi dans 
 [^1]: 1 Exonération de l’impôt sur le revenu des salaires des apprentis dans la limite du montant annuel du salaire minimum de croissance (article 81 bis du CGI). 2 Exposé des motifs, projet de loi sur le travail, l’emploi et le pouvoir d’achat.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 A. LE RELÈVEMENT DE LA LIMITE D’ÂGE À 25 ANS
 
@@ -1385,7 +1333,6 @@ III. LES MODIFICATIONS APPORTÉES PAR L’ASSEMBLÉE NATIONALE
 A l’initiative de notre collègue député Louis Giscard d’Estaing, l’Assemblée nationale a adopté avec l’accord de la commission des finances et avec l’avis favorable du gouvernement, un amendement tendant à préciser
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 ## que la mesure proposée s’applique que l’étudiant soit rattaché ou non au foyer fiscal de ses parents.
 
@@ -1412,7 +1359,6 @@ Compte tenu de ces éléments, il semble que la mesure profiterait davantage aux
 [^1]: 1 Les réponses au questionnaire de votre rapporteur général n’ont pas été fournies par les services du ministère des finances.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 ARTICLE 3
 
@@ -1439,7 +1385,6 @@ L’évolution de l’environnement économique des dernières années a toutefo
 ## Depuis 2000, les prix des biens immobiliers dans le neuf comme dans l’ancien, ont fortement progressé. Même si l’ensemble des
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 observateurs constate actuellement une décélération des prix1, les hausses successives des dix dernières années auront conduit à un doublement des prix de l’immobilier, sans proportion avec l’augmentation des revenus des ménages. Selon les indices publiés par la Chambre des notaires, sur cette période, les prix dans l’ancien ont progressé de 110 % pour les appartements et de 86,1 % pour les maisons et, dans le neuf respectivement de 40,7 % et de 41,5 %.
 
@@ -1456,7 +1401,6 @@ Le souci d’encourager l’accession sociale à la propriété, en améliorant 
 En matière fiscale, l’accession à la propriété a bénéficié, directement dans l’ancien ou indirectement dans le neuf, de la baisse des droits de mutation à titre onéreux intervenue en 1999 et en 2000. En outre, les prêts d’accession sociale à la propriété (PAS) et les prêts à taux zéro bénéficient, en matière de taxe de publicité foncière (TPF), du régime prévu en faveur des prêts conventionnés qui se traduit par une exonération de TPF pour les 1 La progression s’établit à + 9,7 % en glissement annuel au quatrième trimestre 2006, après + 11,1 % au trimestre précédent. 2 Empruntis.com.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 inscriptions hypothécaires prises en garantie du remboursement des prêts et des avances.
 
@@ -1479,7 +1423,6 @@ Enfin, l’article 28 de la loi portant engagement national pour le logement a i
 La principale aide fiscale à l’accession à la propriété a consisté pendant longtemps en une réduction d’impôt sur le revenu, pendant une durée de cinq ans, au titre des intérêts d’emprunts souscrits pour l’acquisition, la construction ou les grosses réparations de l’habitation principale. Cette réduction a concerné les emprunts conclus jusqu’au 31 décembre 1996 pour le neuf et les emprunts conclus jusqu’au 31 décembre 1997 pour l’ancien.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 Ce dispositif présentait deux inconvénients. Tout d’abord, la réduction d’impôt ne profitait pas aux ménages disposant de ressources modestes qui sont faiblement imposables ou non-imposables. En outre, elle était imputée sur l’impôt dû au titre de l’année d’acquisition du logement et ses effets étaient perçus, en moyenne, avec plus d’un an de retard. Le dispositif n’influençait donc pas vraiment la décision d’acquérir une résidence principale.
 
@@ -1488,7 +1431,6 @@ Dans le cadre des campagnes présidentielle puis législative de 2007, afin de �
 Ce système de déduction des intérêts d’emprunts est aussi un des régimes d’incitations fiscales à l'acquisition de la résidence principale les plus courants dans les pays européens voisins comme le montre le tableau suivant :
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 <!-- tableau id=p061-t147 pages=61 -->
 - **Titre** : Systèmes d’aides fiscales à l’accession  à la propriété
@@ -1512,7 +1454,6 @@ Ce système de déduction des intérêts d’emprunts est aussi un des régimes 
 Le paragraphe I du présent article insère un article 200 quaterdecies dans le code général des impôts qui fixe les règles applicables au nouveau crédit d’impôt. Les 9 paragraphes du nouvel article déterminent le périmètre du crédit d’impôt et les règles de son calcul.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 A. LE PÉRIMÈTRE DU CRÉDIT D’IMPÔT
 
@@ -1533,7 +1474,6 @@ Selon le premier alinéa du VI du nouvel article 200 quaterdecies, le logement f
 Dans le cas d’une construction ou d’une acquisition en état futur d’achèvement, les contribuables peuvent bénéficier du crédit d’impôt si le logement est destiné à être affecté, dès son achèvement, à leur habitation principale (deuxième alinéa du I du nouvel article 200 quaterdecies). Les prêts s’entendent alors de ceux qui sont contractés en vue de financer l’acquisition du terrain et les dépenses de construction. Les intérêts avant l’achèvement du logement seront pris en compte sous réserve que le contribuable prenne l’engagement d’affecter ce logement à son habitation principale, au plus tard le 31 décembre de la deuxième année qui suit celle de la conclusion du contrat de prêt (deuxième alinéa du VI).
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 En cas de non respect de cette condition d’affectation à l’habitation principale, le crédit d’impôt obtenu par le contribuable fait l’objet d’une reprise au titre de l’année mentionnée au deuxième alinéa [du VI] et il est fait application, le cas échéant, des majorations prévues à l’article 1729 du code général des impôts.
 
@@ -1550,7 +1490,6 @@ Le II du nouvel article 200 quaterdecies autorise à prendre en compte les « in
 Il exclut, en revanche, de l’assiette du crédit d’impôt, les intérêts des prêts affectés « au remboursement de tout ou partie d’autres crédits ou 1 Sont considérés comme des prêts immobiliers au sens de l’article L. 312-2 du code de la consommation « les prêts qui, quelle que soit leur qualification ou leur technique, sont consentis de manière habituelle par toute personne physique ou morale en vue de financer […], pour les immeubles à usage d'habitation ou à usage professionnel d'habitation, leur acquisition en propriété ou en jouissance, la souscription ou l'achat de parts ou actions de sociétés donnant vocation à leur attribution en propriété ou en jouissance [et] les dépenses relatives à leur construction, leur réparation, leur amélioration ou leur entretien lorsque le montant de ces dépenses est supérieur à celui fixé en exécution du dernier alinéa de l'article L. 311-3, ainsi que l'achat de terrains destinés à la construction des immeubles mentionnés […] ci-dessus ».
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 ## découverts en compte » et, en conséquence, les regroupements de prêts immobiliers et de prêts à la consommation.
 
@@ -1573,7 +1512,6 @@ En outre, le crédit d’impôt est doublement plafonné :
 [^1]: 1 En revanche, la partie des intérêts de l’emprunt correspondant aux frais d’acquisition (droits de mutation à titre onéreux et émoluments du notaire) ouvrirait droit à l’avantage fiscal.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 étant précisé que « la somme de 500 euros est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de l’un et l’autre de ses parents » (IV du nouvel article 200 quaterdecies) ;
 
@@ -1604,7 +1542,6 @@ C. L’ENTRÉE EN VIGUEUR DU CRÉDIT D’IMPÔT
 Le paragraphe II du présent article renvoie au décret les conditions d’application du dispositif et, en particulier, les obligations des prêteurs et des emprunteurs.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Le paragraphe III précise la date d’entrée en vigueur du crédit d’impôt qui s’appliquera aux intérêts payés à compter du premier jour du mois qui suit celui de la publication de la présente loi.
 
@@ -1625,7 +1562,6 @@ Un sous-amendement présenté par le gouvernement a toutefois été adopté, ave
 Enfin, l’Assemblée nationale n’a pas retenu la proposition de notre collègue député Marc Le Fur, qui n’avait pas l’avis favorable du rapporteur de la commission des finances, de rendre éligibles au dispositif les intérêts des prêts affectés à des travaux d’amélioration, de transformation et d’aménagement du logement visés aux a et b du 2 de l’article 279-0 bis du code général des impôts et qui ne sont pas éligibles, du fait de leur nature, au taux réduit de TVA. Toutefois, la ministre de l'économie, des finances et de l'emploi a précisé que les travaux « concomitants et rattachables » à l’acquisition du bien immobilier ouvriront droit au crédit d’impôt : « Le dispositif couvre les travaux. Dans le détail, cela concerne l’achat d’une résidence principale, suivi ou non de travaux immédiats ; l’achat d’un terrain suivi ou non d’une construction ; l’achat d’une ruine dans la perspective d’en faire un local d’habitation et la transformation de locaux déjà possédés en local à usage d’habitation principale »1.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 ## IV. LA POSITION DE VOTRE COMMISSION DES FINANCES
 
@@ -1660,7 +1596,6 @@ Evolution du coût du crédit d’impôt
 [^1]: 1 Débats Assemblée nationale. Jeudi 12 juillet 2007.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 Cette évaluation est basée sur la ventilation des montants empruntés par destination (résidence principale ou secondaire, travaux) et par centile, issue de l’enquête logement (données collectées en 2005 sur l’année 2004) et le montant des encours des crédits à l’habitat qui atteint 594,7 milliards d’euros en mars 2007, en croissance annuelle de 14,3 % soit un flux de 154 milliards d’euros de nouveaux crédits à l’habitat en 2006.
 
@@ -1721,7 +1656,6 @@ S’agissant de l’encadrement du dispositif dérogatoire relatif aux salariés
 Il s’interroge toutefois sur la combinaison de ce dispositif avec les autres aides fiscales prévues en cas de mutation professionnelle et, en particulier, les deux mesures figurant dans la loi de finances pour 20062 et 1 La construction de 500.000 logements par an dont 120.000 logements sociaux. 2 Loi n° 2005-1719 du 30 décembre 2005.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 qui font actuellement l’objet d’une expérimentation, avant leur éventuelle prorogation1 :
 
@@ -1753,7 +1687,6 @@ Au minimum, un recentrage de chacune des aides devra être réalisé, au vu d’
 [^1]: 1 Ces deux avantages fiscaux sont bornés au 31 décembre 2007, et c’est alors qu’il conviendra d’en effectuer le bilan. 2 Cette taxe, perçue au profit de l’Agence Nationale pour l'Amélioration de l'Habitat (ANAH), est due par les propriétaires (autres que les HLM et les Sociétés d'Economie Mixte), usufruitiers ou preneurs d'un bail à construction pour les logements habitables, non meublés et laissés vacants depuis au moins deux années consécutives jusqu'au 1er janvier de l'année d'imposition. Elle s’applique dans les communes des agglomérations de plus de 200.000 habitants dont la liste est fixée par décret (communes appartenant aux huit agglomérations suivantes : Paris, Bordeaux, Lille, Toulouse, Lyon, Montpellier, Cannes-Grasse-Antibes et Nice ).
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 Actuellement, les deux systèmes ont une logique économique et sociale qui diverge sensiblement et se manifeste par des caractéristiques différentes s’agissant notamment des publics visés et des conditions d’application. On pourrait ainsi considérer que le PTZ est une aide à l’accession alors que la déduction des intérêts d’emprunt serait une aide aux accédants.
 
@@ -1776,14 +1709,12 @@ Pour tenir compte de cette situation, il vous présente un amendement visant à 
 Ce crédit d’impôt complètera ainsi les aides particulières instituées pour les travaux d'installation ou de remplacement d'équipements spécialement conçus pour les personnes âgées ou handicapées dans une habitation principale et qui sont définies à l’article 200 quater A du code général des impôts.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 Ces aides, dont l’objet n’est pas l’acquisition de la résidence principale mais son aménagement, ne sont pas réservées aux personnes handicapées mais ouvertes à tous les contribuables. Elles s’appliquent à une liste d’équipements très précisément définie (éviers et lavabos à hauteur réglable, baignoires à porte, mains courantes) et prennent la forme d’un crédit d'impôt égal à 25 % des dépenses d'installation ou de remplacement dépenses engagées entre 2005 et 2009, dans la limite de 5.000 euros pour une personne seule et de 10.000 euros pour un couple.
 
 ## Décision de la commission : votre commission vous propose d’adopter cet article ainsi modifié.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 ARTICLE 3 bis (nouveau)
 
@@ -1806,7 +1737,6 @@ Votre rapporteur général n’est pas défavorable à cette demande de rapport,
 - plutôt qu’à l’analyse d’une mesure partielle, il eût été sans doute préférable de procéder à une évaluation globale des différents mécanismes mis en œuvre pour soutenir l’accession à la propriété et les autres aides fiscales au secteur du logement, qui représentaient 11,1 milliards d’euros en 20071 hors la nouvelle mesure proposée par le présent projet de loi ;
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 - enfin, la question centrale de la pertinence de la coexistence entre le nouveau crédit d’impôt et le prêt à taux zéro n’est pas posée.
 
@@ -1817,7 +1747,6 @@ Il vous propose donc, par amendement, de modifier, principalement sur ce dernier
 [^1]: 1 Cour des comptes, rapport sur les résultats et la gestion budgétaire des comptes de l’Etat 2006.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 ARTICLE 4
 
@@ -1838,7 +1767,6 @@ Force est de constater que le système d’imposition des mutations à titre gra
 [^1]: 1 « Successions et donations : des mutations nécessaires ». Rapport d’information n° 65 (2002-2003).
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 B. UN ALOURDISSEMENT DE LA FISCALITÉ APPLICABLE AU COURS DES VINGT-CINQ DERNIÈRES ANNÉES
 
@@ -1872,7 +1800,6 @@ Certes, en apparence, le nombre de successions imposées apparaît faible, comme
 Ces 27 % de successions imposables sont néanmoins taxées lourdement, selon le barème et les abattements présentés ci-après. Ceci explique que les droits de successions soient douloureusement perçus par les familles, qui assimilent fréquemment ces droits à un impôt sur la mort.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 <!-- tableau id=p076-t135 pages=76 -->
 - **Titre** : Tarif applicable aux droits de mutation  à titre gratuit
@@ -1916,7 +1843,6 @@ Source : articles 779 et 788 du code général des impôts
 Comme le souligne votre rapporteur général dans son rapport d’information précité, le barème applicable aux mutations à titre gratuit est largement « de bric et de broc » : « depuis l’acte dit loi de 1942 qui est venu unifier le régime fiscal des successions, celui-ci n’a fait l’objet d’aucune réforme de fond mais a évolué au gré des circonstances par ajouts successifs, dictés par des considérations d’opportunité politique ou le souci du rendement fiscal, alternant, de façon cyclique, addition de tranches supplémentaires et mesures d’allègements comme celles récemment en faveur des transmissions anticipées ».
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 Répartition des droits de succession par tranche d’imposition en fonction du lien de parenté en 2006
 
@@ -1956,7 +1882,6 @@ Répartition des droits de succession par tranche d’imposition en fonction du 
 Les allègements récents ont concerné pour l’essentiel les successions en ligne directe et les droits de succession au conjoint survivant. Ainsi, pour 7,4 milliards d’euros de droits de succession acquittés en 2006, 55,7 % concernent les frères et sœurs (25,7 % du total), les héritiers en ligne collatérale jusqu’au 4e degré (15 % du total) et  les parents au-delà du 4e degré et à des non-parents (15 % du total). Ces héritiers sont lourdement taxés. Les 51.384 héritiers parents jusqu’au 4e degré sont ainsi taxés au taux de 55 %, pour un montant moyen de droits payés de 21.700 euros. Les 21.063 héritiers, parents au-delà du 4e degré ou non-parents, sont taxés à hauteur de 60 %, pour un montant moyen de 52.700 euros. Les frères et sœurs sont, eux, taxées au-delà de 40 % : ces successions, au nombre de 110.268, supportent une cotisation moyenne de 17.160 euros.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 Ces cotisations sont à comparer à celles supportées par les héritiers en ligne directe (5.660 euros) ou par le conjoint survivant (6.200 euros). Naturellement, ces montants moyens de successions imposables masquent des disparités considérables.
 
@@ -1971,7 +1896,6 @@ Pour inciter les Français à transmettre leur patrimoine le plus tôt possible,
 [^1]: 1 « Successions et donations : des mutations nécessaires ». Rapport d’information n° 65 (2002-2003).
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 <!-- tableau id=p079-t138 pages=79 -->
 - **Titre** : Abattements applicables aux donations  en fonction de l’âge du donateur
@@ -1996,7 +1920,6 @@ Ces mesures ont eu un effet paradoxal en termes de recettes fiscales : l’allè
 Les droits et les contribuables concernés se concentrent dans le barème en ligne directe, pour des taux marginaux qui dépassent rarement 20 %.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Répartition des droits de donation par tranche d’imposition en fonction du lien de parenté en 2006
 
@@ -2037,7 +1960,6 @@ C. L’ABSENCE DE RÉFORME DU BARÈME
 Outre diverses mesures, parmi lesquelles figurait la réforme du barème de l’usufruit dont le principe a été repris à l’article 19 de la loi de finances initiale pour 20041 et la réduction du délai de rapport des donations de 10 ans à six ans, introduit par l’article 8 de la loi de finances initiale2 pour 2006, qui figuraient dans son rapport d’information précité, votre rapporteur général a affiché depuis longtemps sa volonté de limiter le nombre de tranches et de relever les seuils du barème applicable aux droits de mutation à titre 1 Loi n° 2003-1311 du 30 décembre 2003. 2 Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 gratuit. Il a ainsi présenté dans le rapport d’information précité une réforme d’ensemble du barème des droits de mutation à titre gratuit.
 
@@ -2078,7 +2000,6 @@ Récapitulation du tarif proposé par votre commission des finances
 Les gouvernements de la précédente législature n’ont pas suivi votre rapporteur général dans cette voie, apportant certes des aménagements notables, à commencer par l’introduction d’un abattement global sur les successions de 50.000 euros qui a permis l’exonération toute succession en ligne directe à concurrence de 100.000 euros (grâce à la prise en compte en plus de l’abattement globale, de l’abattement de 50.000 euros par enfant), sans procéder à une réforme d’ampleur du barème des droits de mutation à titre gratuit.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 ## II. LE DISPOSITIF PROPOSÉ PAR LE GOUVERNEMENT
 
@@ -2099,7 +2020,6 @@ En revanche, les donations au conjoint survivant et au partenaire lié par un pa
 Le VIII du présent article crée dès lors deux nouveaux articles dans le code général des impôts, les articles 790 E et les articles 790 F qui prévoient pour la perception des droits de mutation à titre gratuit entre vifs un abattement de 76.000 euros sur la part du conjoint du donateur et un abattement d’un même montant sur la part du partenaire lié par un pacte civil de solidarité. S’agissant du partenaire lié par un pacte civil de solidarité, le nouvel article 790 F du code général des impôts dispose que le bénéfice de cet abattement est remis en cause lorsque le pacte prend fin au cours de l’année civile de sa conclusion ou de l’année suivante pour un motif autre que le mariage entre les partenaires ou le décès de l’un d’entre eux.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 Par coordination, le III du présent article prévoit que l’article 777 bis du code général des impôts qui déterminait les règles applicables aux successions entre partenaires liés par un pacte civil de solidarité est abrogé.
 
@@ -2122,7 +2042,6 @@ L’impact budgétaire lié au relèvement de l’abattement à 150.000 euros de
 L’impact budgétaire lié au relèvement de l’abattement à 150.000 euros des ascendants et enfants pour la perception des droits de succession est de l’ordre de 70 millions d’euros en 2007 et de l’ordre de 760 millions d’euros en 2008.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 C. LE RELÈVEMENT DES ABATTEMENTS POUR LES FRÈRES ET SŒURS ET LA CRÉATION D’UN ABATTEMENT POUR LES NEVEUX ET NIÈCES
 
@@ -2153,7 +2072,6 @@ Plusieurs conditions doivent être observées :
 - le donataire doit être âgé de 18 ans révolus au jour de la donation ;
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 - le don doit être déclaré et enregistré par le donataire au service des impôts dans le délai d’un mois suivant son don.
 
@@ -2178,7 +2096,6 @@ Le gain de levée d’option est imposé dans les conditions suivantes :
 [^1]: 1 Cf les modifications intervenues à l’Assemblée nationale et le relèvement de cet abattement à 150.000 euros.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 Le gain de levée d’options n’est imposable, lorsque le délai d’indisponibilité fiscale est respecté1, qu’en cas de cession à titre onéreux des actions correspondantes et ce, au titre de l’année de ladite cession. Le I de l’article 163 bis C du code général des impôts renvoie pour l’imposition des gains de levée d’options au régime des plus-values de cession de valeurs mobilières et de droits sociaux défini à l’article 150-0 A qui ne permet de taxer que les cessions réalisées à titre onéreux.
 
@@ -2197,7 +2114,6 @@ Le XXI du présent article prévoit que ces dispositions s’appliquent aux opti
 [^1]: 1 Ce qui est en pratique le plus souvent le cas puisque, à défaut, le gain de levée de l’option est imposable et cotisable comme salaire.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 III. LES MODIFICATIONS APPORTÉES PAR L’ASSEMBLÉE NATIONALE
 
@@ -2218,7 +2134,6 @@ Sur cet article, votre rapporteur général vous propose deux amendements :
 - le premier tend à relever l'abattement au profit des neveux et nièces en matière de droits de mutation à titre gratuit de 5.000 euros à 7.500 euros.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 Cet abattement est à mettre en regard de celui applicable aux frères et soeurs (15.000 euros) et aux héritiers en ligne directe (150.000 euros) ;
 
@@ -2227,7 +2142,6 @@ Cet abattement est à mettre en regard de celui applicable aux frères et soeurs
 ## Décision de la commission : votre commission vous propose d’adopter cet article ainsi modifié.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 ARTICLES ADDITIONNELS APRES L’ARTICLE 4
 
@@ -2248,14 +2162,12 @@ Ces cotisations sont à comparer à celles supportées par les héritiers en lig
 Depuis l'introduction d'un bouclier fiscal à 50 %, il paraît difficile de justifier de taux marginaux aussi élevés. Pour réaliser un premier pas, dont l’effet sur les finances publiques serait limité, votre rapporteur général vous propose un amendement portant article additionnel qui prévoit que, pour la perception des droits de mutation à titre gratuit par décès, en l'absence d'ascendants ou de descendants en ligne directe, et de conjoint survivant, la part nette taxable revenant aux héritiers parents ou non parents serait soumise aux tarifs et abattements applicables aux frères et sœurs.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Ces redevables, qui n’ont pas nécessairement de liens de famille très étroits avec le défunt, mais peuvent néanmoins avoir des « liens du cœur » tout aussi affirmés, bénéficieraient ainsi de l’abattement de 15.000 euros normalement réservés aux frères et sœurs, ainsi que d’un barème moins défavorable : 35 % en-dessous de 23.000 euros, 45 % au-dessus.
 
 ## Décision de la commission : votre commission vous demande d’adopter ces deux articles additionnels.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 ARTICLE 4 bis (nouveau)
 
@@ -2284,7 +2196,6 @@ A l’initiative de notre collègue député Charles de Courson, l’Assemblée 
 En conséquence, le II de l’article 778 du code général des impôts est abrogé.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 La disposition s’appliquera aux successions ouvertes à compter de la publication de la présente loi. L’impact budgétaire de la mesure serait de l’ordre de 54 millions d’euros.
 
@@ -2299,7 +2210,6 @@ L’initiative opportune de l’Assemblée nationale répare cet oubli et permet
 ## Décision de la commission : votre commission vous propose d’adopter cet article sans modification
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 ARTICLE 5
 
@@ -2318,7 +2228,6 @@ Ce sujet, considéré à l’origine, essentiellement, comme une question de jus
 La mise en œuvre en loi de finances pour 2006 du « bouclier fiscal », a eu en outre le grand mérite de montrer que le caractère confiscatoire de l’impôt, s’il touche les « riches », concerne sur le plan quantitatif, davantage encore les « pauvres ».
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 A. IMPÔT, DROIT DE PROPRIÉTÉ ET FACULTÉS CONTRIBUTIVES
 
@@ -2339,7 +2248,6 @@ La Cour de cassation accepte dès lors de prendre en considération le caractèr
 « Attendu que la perception de l'ISF ne s'est pas traduite par l'absorption intégrale des revenus disponibles de M. et Mme X..., la cour 1 Décision n° 81-133 du 30 décembre 1981. 2 Qui ayant épuisé les voies de recours en droit interne ont ainsi pu saisir la Cour européenne des droits de l’homme.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 d'appel ayant retenu, par une appréciation souveraine, que les prélèvements fiscaux étaient inférieurs à la moitié de leurs revenus disponibles ».
 
@@ -2358,7 +2266,6 @@ La décision de la Cour constitutionnelle de Karslruhe du 22 juin 19951 constitu
 [^1]: 1 2 BVL 37/91.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 c) La Cour européenne des droits de l’homme : le principe de non-confiscation des biens
 
@@ -2373,7 +2280,6 @@ Sont contraires à la Convention européenne des droits de l’homme toutes les 
 [^1]: 1 Comm.EDH, 13 mai 1976, req. 6087/73 ; DR 5/10. 2 Comm. EDH, 20 décembre 1960, req. 511.59, Ann. Conv., vol. III p. 395. 3 Comm. EDH, 11 décembre 1986, req. 11036, Svenska Managementsgruppen/Suède ; DR 50/121.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 ## 2. La réalité fiscale française : des cas objectivement douloureux aux deux extrémités de l’éventail des revenus et des patrimoines
 
@@ -2394,7 +2300,6 @@ Il convient de mentionner enfin le cas des redevables à l’impôt de solidarit
 [^1]: 1 En ce qui concerne la taxe foncière, les exonérations s’appliquent aux titulaires de l'allocation supplémentaire prévue à l'article L. 815-2 ou L. 815-3 du code de la sécurité sociale, aux bénéficiaires de l'allocation aux adultes handicapés, quel que soit leur âge et aux personnes âgées de plus de 75 ans, lorsque le montant de leur « revenu fiscal de référence » de l'année précédente n'excède pas la limite prévue à l'article 1417-I du code général des impôts (9.014 euros).
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 B. UN DROIT EXISTANT MARQUÉ PAR L’ENTRÉE EN VIGUEUR DU BOUCLIER FISCAL ET LE MAINTIEN DU PLAFONNEMENT DE L’ISF
 
@@ -2429,7 +2334,6 @@ Quelques exemples concrets permettent d’envisager les contribuables susceptibl
 [^1]: 1 Les contribuables s’entendent évidemment des « foyers fiscaux » tels que définis par l’article 6 du code général des impôts.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 <!-- tableau id=p099-t124 pages=99 -->
 | Exemple 1 – | Famille | mono-parentale |
@@ -2452,7 +2356,6 @@ Quelques exemples concrets permettent d’envisager les contribuables susceptibl
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 \2. Le calcul du plafonnement
 
@@ -2483,7 +2386,6 @@ Les revenus à prendre en compte, définis par le 4 de l’article 1649-0 A du c
 [^1]: 1 Ces biens entrent évidemment cependant dans l’assiette de l’impôt de solidarité sur la fortune, comme dans celle de la taxe foncière.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 Ils sont constitués de trois catégories de revenus :
 
@@ -2510,7 +2412,6 @@ En diminution des revenus pris en dénominateur, le 5 de l’article 1649-0 A du
 - les pensions alimentaires déductibles du revenu global en application du 2° du II de l'article 156 du code général des impôts ;
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 - les cotisations ou primes versées au titre de l'épargne retraite facultative qui sont déductibles du revenu global : cotisations ou primes versées aux plans d'épargne retraite populaire ou dans le cadre de certains régimes de retraite supplémentaires obligatoires ou au régime Préfon ;
 
@@ -2535,7 +2436,6 @@ Par ailleurs, le 4 de l’article 1649-0 A du code général des impôts exclut 
 [^1]: 1 Juridiquement, il convient de rappeler qu’un plan d’épargne logement est une sous-catégorie des comptes d’épargne logement.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 - l’allocation aux adultes handicapés et l'allocation personnalisée d'autonomie ;
 
@@ -2548,7 +2448,6 @@ Par ailleurs, le 4 de l’article 1649-0 A du code général des impôts exclut 
 Au final, le tableau suivant récapitule le mode de prise en compte des revenus au titre du bouclier fiscal.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 <!-- tableau id=p104-t126 pages=104 -->
 - **Titre** : REVENU À PRENDRE EN COMPTE POUR LA DÉTERMINATION DU DROIT À RESTITUTION (4 de l’article 1649-0 A)
@@ -2566,14 +2465,12 @@ En application du c du 4 de l’article 1649-0 A, les revenus exonérés d'impô
 - les allocations, indemnités et prestations exonérées en application du 9° de l’article 81 : RMI, bourses d’études accordées en fonction de critères sociaux par l’État, les collectivités, les établissements publics.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 Sous réserve des exceptions mentionnées supra, les revenus français ou étrangers exonérés d’impôt sur le revenu sont pris en compte. Il s’agit notamment :  des rémunérations, prestations, rentes, pensions et revenus divers perçus au cours de l’année qui précède celle du paiement des impositions (CGI, art. 81-2° ter et suivants, 81 bis et 81 A)  des revenus exonérés d’impôt sur le revenu en France en vertu d’une convention fiscale internationale ;  des produits exonérés d'impôt sur le revenu attachés aux bons et contrats de capitalisation ainsi qu'aux placements de même nature (assurance-vie) visés à l'article 125-0 A du CGI ; Les revenus des bons ou contrats de capitalisation et des placements de même nature, autres que ceux en unités de compte, sont réputés réalisés à la date de leur inscription en compte en application du 6 de l’article 1649-0 A (à la différence des règles retenues pour l’actuel plafonnement ISF dans lequel ces revenus sont pris en compte lors du dénouement du contrat ou de retrait partiel).  des produits et plus-values que procurent les placements effectués dans le cadre d'un plan d'épargne en vue de la retraite (CGI, art. 157-5°) en cas de retrait total ou partiel ;  du gain net réalisé ou la rente viagère versée lors d'un retrait ou de la clôture d'un plan d'épargne en actions (PEA);  des intérêts et primes d'épargne des plans d'épargne logement (PEL) et des comptes d'épargne-logement (CGI, art. 157-9° bis). Les revenus des comptes d’épargne logement mentionnés aux articles L. 315-1 à L. 315-6 du code de la construction et de l’habitation sont réputés réalisés à la date de leur inscription en compte en application  du 6 de l’article 1649-0 A (à la différence des règles retenues pour l’actuel plafonnement ISF dans lequel ces revenus sont pris en compte lors du dénouement du contrat ou du rachat partiel).  des intérêts des livrets d'épargne-entreprise en cas de retrait (CGI, art. 157-9° quinquies) ;  des intérêts des livrets des caisses d'épargne (CGI, art. 157-7°) ;  des intérêts des livrets d'épargne populaire (CGI, art. 157-7 ter) ;  des intérêts des livrets jeunes (CGI, art. 157-7° quater) ;  des produits des livrets de développement durable (CGI, art. 157-9° quater) ;  des produits d’un plan d'épargne populaire (PEP) (CGI, art. 157-22°); les revenus des plans d’épargne populaire mentionnés au 22° de l’article 157 sont réputés réalisés à la date de leur inscription en compte (à la différence des règles retenues pour l’actuel plafonnement ISF dans lequel ces revenus sont pris en compte lors du dénouement du contrat ou du rachat partiel).  des gains retirés de la cession de valeurs mobilières et droits sociaux exonérés d'impôt sur le revenu ; Les plus-values sur cession de valeurs mobilières lorsque le montant annuel des cessions n’excède pas 15.000 € ne seraient pas prises en compte.  de la participation des salariés aux résultats de l'entreprise et les produits de la participation qui sont réinvestis et bloqués comme le principal (CGI, art. 157-16° bis et 163 bis AA);  de l'abondement de l'entreprise au plan d'épargne d'entreprise (PEE) et les produits des sommes placées et maintenues sur le plan.  des revenus bénéficiant des abattements ou  exonérations ci-après :
 
 - entreprises nouvelles (CGI, art. 44 sexies) - jeune entreprise innovante (CGI, art. 44 sexies A- LF 2004, art. 13) - ZFU (CGI, art. 44 octies) - BIC BA Corse (CGI, art. 44 decies) - Pôles de compétitivité (CGI, art. 44 undecies) Remarque : il est prévu, comme dans le plafonnement ISF, de ne pas retenir les revenus fictifs des logements dont le propriétaire se réserve la jouissance qui sont exonérés d’impôt sur le revenu en application de l’article 15-II du CGI.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 <!-- tableau id=p106-t117 pages=106 -->
 - **Titre** : ÉLÉMENTS VENANT EN DIMINUTION DU REVENU À PRENDRE EN COMPTE POUR LA DÉTERMINATION DU DROIT À RESTITUTION
@@ -2594,7 +2491,6 @@ Montant des pensions alimentaires déduit en application du 2° du II de l’art
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 ## 2. Le plafonnement de la cotisation d’ISF, une survivance au regard du bouclier fiscal ?
 
@@ -2625,7 +2521,6 @@ prévus à l’article 156 du CGI
 [^1]: 1 Loi n° 88-1149 du 23 décembre 1988. 2 Loi n° 90-1168 du 29 décembre 1990.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 Sont pris en compte, au dénominateur, l’ensemble des revenus réalisés, qu’ils soient imposables ou non1. Ne sont pas retenus pour le calcul des revenus les divers seuils, abattements ou réductions prévus par le code général des impôts. En revanche, les revenus soumis à l’impôt sur le revenu provenant de biens n’entrant pas dans l’assiette de l’ISF sont, eux, pris en compte. Enfin, les plus-values font partie intégrante du revenu pour le calcul du plafonnement2, y compris celles liées à la résidence principale.
 
@@ -2638,7 +2533,6 @@ En ce qui concerne le numérateur, à savoir les impositions4, l’article 885 V
 [^1]: 1 Encore faut-il se satisfaire que certains revenus dits en nature ne soient pas intégrés dans le calcul du plafonnement. La Cour de cassation, dans un arrêt récent du 25 janvier 2005 relatif au plafonnement, n’a-t-elle pas indiqué que c’est à bon droit que la Cour d’appel de Caen considère que « la jouissance d’un bien immobilier par son propriétaire constitue un revenu en nature » ? 2 Il ne faut donc pas s’étonner si les contribuables concernés ne réalisent dès lors pas leurs plus-values, surtout que celles-ci peuvent être purement nominales, et privilégient les placements capitalisés, afin de ne pas majorer leur revenu. Il s’agit d’un des effets pervers mécaniques du dispositif du plafonnement. 3 L’article 156 du code général des impôts définit les règles d’imputabilité des déficits en matière d’impôt sur le revenu. Sur ce sujet, les règles sont donc communes à l’IRPP et au plafonnement de l’ISF. 4 Il convient incidemment de noter que la formule retenue supprime tout le bénéfice d’une réduction du barème de l’IRPP pour les redevables plafonnés assujettis à l’ISF. En 1986, le taux d’imposition marginal supérieur était de 65 %, contre 48,09 % aujourd’hui. La baisse du taux marginal de l’impôt sur le revenu a été « préemptée » par une augmentation à due concurrence de la cotisation d’ISF.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 c) Le plafonnement du plafonnement
 
@@ -2655,7 +2549,6 @@ Ainsi, pour les redevables dont le patrimoine net taxable dépasse la limite sup
 [^1]: 1 Loi n° 95-1346 du 30 décembre 1995. 2 Loi n° 98-1266 du 30 décembre 1998.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 b) Pourquoi laisser subsister le plafonnement et le plafonnement du plafonnement en plus du bouclier fiscal ?
 
@@ -2683,7 +2576,6 @@ En outre, les redevables se trouvent obligés de faire une avance de trésorerie
 En revanche, le plafonnement prévu à l’article 885 V bis du code général des impôts présente une qualité que le bouclier fiscal ne possède pas, bien au contraire : celui de pouvoir s’appliquer dès le calcul de l’impôt, de manière cohérente avec le caractère déclaratif de l’impôt de solidarité sur la fortune.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 ## 2. L’accélération sensible du nombre de délocalisations fiscales en 2004 et 2005 souligne la nécessité d’un bouclier fiscal renforcé
 
@@ -2712,7 +2604,6 @@ Le chiffre est légèrement sous-estimé du fait qu’il ne prend pas en compte 
 En 2004, les délocalisations de contribuables à l’impôt de solidarité sur la fortune ont correspondu à des pertes de recettes pour l’Etat, s’agissant du seul ISF, de 16,4 millions d’euros. Le montant de pertes de recettes d’ISF pour 2005 est de 18,2 millions d’euros. Il convient toutefois d’ajouter les pertes de recettes liées à l’impôt sur le revenu, à l’imposition des plus-values, aux droits de mutation et à la TVA, soit des recettes de l’ordre de plusieurs centaines de millions d’euros par an.
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 Montant cumulé des pertes d’ISF lié à la délocalisation de redevables
 
@@ -2751,7 +2642,6 @@ Pour 2005, les fuites de bases imposables vers l’étranger auront atteint 2,2 
 Depuis 1997, et jusqu’en 2005, le montant total cumulé des bases imposables des assujettis à l’ISF qui se sont délocalisés atteint 16 milliards d’euros.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 Montant cumulé des bases imposables des redevables ISF délocalisés
 
@@ -2792,7 +2682,6 @@ L’âge moyen des redevables à l’ISF est de 66 ans, alors que celui des assu
 Le patrimoine moyen imposable des redevables délocalisés est de 3,4 millions d’euros. Parmi les 649 partants en 2005, 135 n’étaient pas redevables un an auparavant, et 114 autres deux ans auparavant. Le montant du patrimoine net et de l’impôt payé par ces 249 partants sont nettement plus faibles que ceux de l’ensemble des délocalisés (le patrimoine net moyen des délocalisés récemment redevables de l’impôt de solidarité sur la fortune est inférieur de 28 % à celui de l’ensemble des délocalisés en 2005).
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 Ainsi constate-t-on que, en 2005, le phénomène de délocalisation fiscale se démocratise : les patrimoines délocalisés1 les plus importants sont en petit nombre (15 au dessus de 20 millions d’euros, 17 entre 10 et 20 millions d’euros et un, exceptionnel, de 150 millions d’euros).
 
@@ -2818,7 +2707,6 @@ Tout laisse cependant à penser que ces mesures auront été nécessaires, mais 
 [^1]: 1 Pour leur part imposable.
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 2.780 contribuables avaient exercée leur droit à restitution au 30 juin 2007. Parmi ceux-ci, 2.228 demandes de redevables avaient été traitées, donnant lieu, in fine à 1.755 restitutions. Ces chiffres doivent être mis en perspective avec le nombre de redevables potentiels du bouclier fiscal pour 2007, de l’ordre de 93.371, dont environ 16.300 redevables à l’ISF, dont le détail figure dans le tableau ci-après.
 
@@ -2827,7 +2715,6 @@ Dès lors, l’estimation du coût du bouclier fiscal a été diminuée en 2007,
 Le présent article constitue une réponse encore perfectible aux difficultés de démarrage du bouclier fiscal.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 Redevables concernés par la version du bouclier fiscal introduite en loi de finances initiale pour 2006
 
@@ -2863,7 +2750,6 @@ Redevables concernés par la version du bouclier fiscal introduite en loi de fin
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 ## II. LE DISPOSITIF PROPOSÉ
 
@@ -2884,7 +2770,6 @@ Le f du II du présent dispositif intègrent dans la liste des impositions prise
 - d’autre part, des contributions sociales sur les revenus d’activité et de remplacement et les produits de placement (qui seraient visées au nouveau f) du 2 de l’article 1649-0 A). Il s’agit de la CSG sur les revenus d’activité et de remplacement dont l’assiette est définie aux articles L. 136-1 à L. 136-5 du code de la sécurité sociale, la CSG sur les revenus de placement, dont l’assiette est définie à l’article L. 136-7 du même code, la CRDS sur les revenus d’activité et de remplacement et la CRDS sur les revenus de placement visées respectivement à l’article 14 et à l’article 16 de l’ordonnance de 1996, le prélèvement social sur les produits de placement visé à l’article L. 245-15 du code de la sécurité sociale, et sa contribution additionnelle prévue au 2° de l’article 14-10-4 du même code.
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 Seraient donc visées les contributions sociales sur les revenus du patrimoine, les revenus d’activité et de remplacement et les produits de placement.
 
@@ -2901,7 +2786,6 @@ Par cohérence, le a) du 1° du II du présent article prévoit donc que le droi
 Les revenus de l’année 2006, qui supportent des impôts payés pour certains en 2006 et pour d’autres en 2007 sont ainsi pris en compte dans le droit à restitution ouvert à compter du 1er janvier 2008. Pour l’année de transition liée au changement d’année de référence, et afin d’éviter que ces revenus soient pris en compte deux fois au titre du bouclier fiscal, le III du présent article précise que, pour la détermination du plafonnement des impositions afférentes aux revenus réalisés en 2006, les impositions ne soient pas prises en compte lorsqu’elles l’ont déjà été pour l’exercice du droit à restitution acquis au 1er janvier 2007.
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 ## 2. La prise en compte des revenus exceptionnels fractionnés au titre du paiement de l’impôt sur le revenu
 
@@ -2918,7 +2802,6 @@ Le nombre de bénéficiaires potentiels du bouclier fiscal pour 2008 serait de l
 [^1]: 1 Cas des articles 75-0 B (bénéfices agricoles), 84 A (salaires des artistes du spectacle et des sportifs) ou 100 bis (bénéfices non commerciaux des artistes du spectacle et des sportifs). 2 Cas des articles 75-0 A (revenus exceptionnels des exploitants agricoles), 163 A (fraction imposable des indemnités de départ volontaire en retraite ou de mise en retraite et droits inscrits à un compte épargne temps utilisés pour alimenter un PERCO ou un plan d’épargne en entreprise) ou 163 bis (déblocage du plan d’épargne retraite populaire (PERP) pour accéder à la propriété).
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 Les bénéficiaires du bouclier fiscal selon les nouvelles règles du présent article
 
@@ -2948,7 +2831,6 @@ Les bénéficiaires du bouclier fiscal selon les nouvelles règles du présent a
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 III. LES MODIFICATIONS APPORTÉES PAR L’ASSEMBLÉE NATIONALE
 
@@ -2967,7 +2849,6 @@ Votre rapporteur général se félicite que le taux du bouclier fiscal soit rame
 Néanmoins, le dispositif ne rencontre pas aujourd’hui le succès attendu auprès des contribuables qui témoignent au contraire d’une certaine frilosité. Dès lors, il convient d’en comprendre les raisons. Celles-ci sont de plusieurs ordres :
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 - en premier lieu, les contribuables perçoivent mal les raisons pour lesquels ils devraient d’abord acquitter leurs impôts, au-delà même du plafond de 50 %, pour se voir restituer ensuite les sommes injustement payées. Ceci donne au droit à restitution un caractère à tonalité contentieuse sur une matière où le gouvernement cherche pourtant à affirmer un droit fondamental. En outre, ceci nourrit des rumeurs de « chèques » versés à des contribuables, relayées par la presse, sapant ainsi un dispositif dont la légitimité est pourtant incontestable, puisqu’il s’agit d’éviter tout impôt confiscatoire.
 
@@ -2980,12 +2861,10 @@ En conséquence, votre rapporteur général vous proposera un autre amendement p
 Enfin, sur le présent article, votre rapporteur général vous propose un amendement visant à supprimer la prise en charge du bouclier fiscal par les collectivités territoriales. Sur le plan pratique, le dispositif paraît compliqué et coûteux pour les administrations concernées. Il est peu responsabilisant pour les collectivités territoriales car elles contribuent toutes, au prorata de leur montant de dotation globale de fonctionnement, au financement du bouclier fiscal, sans prise en compte de leur niveau de pression fiscale. Pourquoi, en outre, les collectivités territoriales devraient-elles assumer financièrement le bouclier fiscal, au titre des impositions locales, alors que rien n’est prévu en ce qui concerne les administrations de sécurité sociale, au titre de la CSG. Un autre amendement vise à prendre en compte l’intervention de revenus exceptionnels et à proposer aux redevables une option pour lisser ces revenus au dénominateur du bouclier fiscal.
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 ## Décision de la commission : votre commission vous propose d’adopter cet article ainsi modifié
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 ARTICLES ADDITIONNELS APRES L’ARTICLE 5
 
@@ -3006,7 +2885,6 @@ Pour un grand nombre d’impositions, et au premier chef pour les impositions an
 En ce qui concerne les droits d’enregistrement, il existe certes une « prescription abrégée » de trois ans, prévue par l’article L. 180 du livre des procédures fiscales, pour les cas où « l’exigibilité des droits et taxes a été suffisamment révélée par le document enregistré ou par la déclaration, sans qu’il soit nécessaire de procéder à des recherches ultérieures », c'est-à-dire de telle sorte que le service soit mis à même de constater immédiatement, au seul vu du document présenté, l’existence du bien imposable. En pratique, en matière d’ISF, ce délai abrégé a vocation à s’appliquer aux erreurs de calcul ou d’évaluation réalisées par le redevable dans sa déclaration et non en cas d’omission de déclaration.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 Le délai de reprise décennal de droit commun a pour point de départ le fait générateur de l’impôt, à savoir pour l’ISF le 1er janvier de l’année d’imposition ou pour les droits de mutation par décès la date du décès, et plus généralement pour les droits d’enregistrement la date de la mutation.
 
@@ -3021,7 +2899,6 @@ En outre, l’impôt de solidarité sur la fortune est un impôt annuel : le rap
 On est d’ailleurs fondé à s’interroger, par ailleurs, sur les raisons qui ont conduit à assimiler, notamment pour le délai de reprise, l’impôt de solidarité sur la fortune aux droits d’enregistrement : s’ils sont assis sur le patrimoine, ces impositions en diffèrent fortement, l’ISF s’apparentant pour beaucoup de redevables à un supplément d’impôt sur le revenu, dû de manière annuelle. Cette interprétation est d’ailleurs renforcée par l’inclusion de l’ISF parmi les impôts figurant au numérateur de la fraction représentative du futur « bouclier fiscal ».
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 Il est proposé, en prenant tout particulièrement en considération les risques qu’un délai de reprise de dix ans fait courir sur le droit de propriété des redevables, d’introduire un délai de reprise de droit commun pour les droits d’enregistrement de six ans, comme cela existe pour la plupart des autres impôts. Il aurait vocation à s’appliquer aux omissions de déclarations. Le délai de « prescription abrégée » de trois ans s’appliquerait aux erreurs de déclaration.
 
@@ -3038,7 +2915,6 @@ En conséquence, votre rapporteur général vous propose un dispositif visant à
 ## Décision de la commission : votre commission vous demande d’adopter ces deux articles additionnels.
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 ARTICLE 5 bis (nouveau)
 
@@ -3061,7 +2937,6 @@ La valeur vénale réelle n'est pas définie par la loi. On considère qu'elle c
 [^1]: 1 En outre, lorsque l’insuffisance d’un bien n’excède pas 10 % de la base d’imposition (règle dite de la « tolérance du dixième »), l’administration fiscale ne procède pas à l’application de sanctions fiscales, et ne perçoit pas d’intérêt de retard même si elle rectifie néanmoins les droits à percevoir.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 B. LA RÉSIDENCE PRINCIPALE, UNE PART SIGNIFICATIVE DE L’ACTIF NET IMPOSABLE À L’ISF
 
@@ -3118,7 +2993,6 @@ La résidence principale constitue une part importante du patrimoine net imposab
 L’importance de la résidence principale est moindre dans le dernier décile. Pour les patrimoines imposables supérieurs à 15,53 millions d’euros, la part de la résidence principale dans l’assiette de l’impôt est seulement de 2,7 %.
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 30 % des assujettis à l’ISF résident dans la région parisienne. Or cette région, comme d’autres régions urbaines, mais aussi désormais les régions rurales affectées par l’augmentation de la demande des résidences secondaires, connaît depuis plusieurs années une hausse continue du prix de l’immobilier. Il en résulte mécaniquement pour les redevables à l’ISF une augmentation de la valeur vénale de leur résidence principale et donc de leur imposition.
 
@@ -3139,7 +3013,6 @@ Elle permettra de modérer la pression fiscale des ménages entrés dans le bar�
 [^1]: 1 Rapport d'information n° 351(2003-2004).
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 ARTICLE 5 ter (nouveau)
 
@@ -3166,7 +3039,6 @@ Le présent article s’inscrit dans la controverse sur l’impôt minimal, qui 
 Il convient de rappeler également que notre collègue député Pierre Méhaignerie, alors président de la commission des finances de l’Assemblée nationale, avait déjà déposé un amendement au projet de loi de finances pour 2006 tendant à plafonner les avantages fiscaux à 50 % du montant de l’impôt sur le revenu « dû à raison des revenus excédant le seuil de la dernière tranche du barème ».
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 La solution envisagée revient à compléter le « plafond d’imposition » (« bouclier fiscal ») par un « plancher d’imposition » évoluant avec l’importance des revenus, qui peut être qualifié d’« impôt minimum alternatif », à l’image de l’« Alternative Minimum Tax » existant aux Etats-Unis.
 
@@ -3187,7 +3059,6 @@ Le système d’impôt minimum alternatif est apparu à certains parlementaires 
 [^1]: 1 On rappellera notamment les considérants n°s 84 et 85 ci-après : « 84 : Considérant que la complexité de ces règles se traduit notamment par la longueur de l'article 78, par le caractère imbriqué, incompréhensible pour le contribuable, et parfois ambigu pour le professionnel, de ses dispositions, ainsi que par les très nombreux renvois qu'il comporte à d'autres dispositions elles-mêmes imbriquées ; que les incertitudes qui en résulteraient seraient source d'insécurité juridique, notamment de malentendus, de réclamations et de contentieux ; « 85 : Considérant que la complexité du dispositif organisé par l'article 78 pourrait mettre une partie des contribuables concernés hors d'état d'opérer les arbitrages auxquels les invite le législateur ; que, faute pour la loi de garantir la rationalité de ces arbitrages, serait altérée la justification de chacun des avantages fiscaux correspondants du point de vue de l'égalité devant l'impôt ».
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 Les partisans d’un tel système font valoir qu’une imposition minimale est susceptible de toucher tous les avantages fiscaux (crédit d’impôt, réduction d’impôt, diminution du revenu imposable), et serait donc plus facile à mettre en œuvre qu’un plafonnement des niches fiscales.
 
@@ -3198,7 +3069,6 @@ C’est pourquoi, exprimant par avance un franc scepticisme sur les conséquence
 ## Décision de la commission : sous le bénéfice de ces observations, votre commission vous propose d’adopter cet article sans modification.
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 ARTICLE ADDITIONNEL APRES L’ARTICLE 5 ter
 
@@ -3219,7 +3089,6 @@ Afin d’éviter qu’une partie de la rémunération de base soit transformée 
 - d’autre part, le dispositif prévoit la déductibilité des cotisations sociales des salariés (versées dans leur pays d’origine aux régimes légaux de sécurité sociale et aux régimes de prévoyance et de retraite complémentaire) exerçant temporairement leur activité professionnelle en France.
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 L’article 54 de la loi de finances rectificative pour 2005 a amélioré ce régime spécial d’imposition, pour les prises de fonctions en France et l’imposition des revenus perçus à compter du 1er janvier 2005, sur deux points :
 
@@ -3242,7 +3111,6 @@ Un raisonnement en termes de revenu brut aboutit à un résultat moins contrast�
 [^1]: 1 « La bataille des centres de décision : promouvoir la souveraineté économique de la France à l’heure de la mondialisation », rapport d’information n° 347 (2006-2007).
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 125.000 euros, le revenu net s’établit en France à 81.093 euros, soit 2,4 % de moins que la moyenne des cinq pays considérés, mais le coût pour l’employeur se situe au niveau le plus élevé avec 182.543 euros1.
 
@@ -3263,7 +3131,6 @@ Une personne est réputée résidente si elle satisfait l’un des trois critèr
 [^1]: 1 Dans les quatre autres pays, le coût varie entre 131.147 euros (Pays-Bas) et 144.600 euros (Suisse). 2 Le point 22 de l’instruction dispose ainsi que « le cas échéant, la différence entre la rémunération de la personne impatriée et la rémunération de référence est ajoutée par l’intéressé à sa rémunération imposable », sans que l’on sache si la « rémunération de référence » est celle du pays d’origine ou de France. 3 Risque d’autant plus élevé que le bénéfice de ces plans est reporté à une date lointaine.
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 - pour chaque année fiscale (du 6 avril au 5 avril de l’année suivante), si elle a séjourné au moins 183 jours (soit 6 mois) au Royaume-Uni sur une ou plusieurs périodes ;
 
@@ -3284,7 +3151,6 @@ Les résidents britanniques sont en principe imposables sur leurs revenus mondia
 En outre, les résidents ordinaires bénéficient généralement de deux contrats de travail (« dual contract »), afin de percevoir des rémunérations hors du Royaume-Uni, susceptibles d’échapper à toute taxation lorsqu’elles proviennent de sociétés off shore. Un cas fréquent consiste ainsi, pour les banquiers d’affaire et traders, à transférer leurs bonus hors de la City dans le cadre d’un contrat de travail distinct.
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 L’application de la remittance basis revêt un intérêt particulier pour les cadres de haut niveau et contribue, dans l’industrie financière, à la concentration des talents à Londres. Ce régime est conforté par la fiscalité favorable de Jersey, qui a développé une activité de gestion de fonds privés1.
 
@@ -3299,7 +3165,6 @@ Afin de le réserver aux contribuables disposant de hauts revenus (prioritaireme
 - le bénéficiaire devrait souscrire au capital d’une petite ou moyenne entreprise (PME) établie dans un Etat de la Communauté européenne, dans les conditions d’exonération définies à l’article 885 I ter du code général des impôts2, pour un montant excédant la limite supérieure de 1 Les dépôts bancaires à Jersey s’élevaient ainsi à 274 milliards d’euros en 2006. 2 Cet article dispose : « I. - Sont exonérés les titres reçus par le redevable en contrepartie de sa souscription au capital, en numéraire ou en nature par apport de biens nécessaires à l’exercice de l’activité, à l’exception des actifs immobiliers et des valeurs mobilières, d’une société répondant à la définition des petites et moyennes entreprises figurant à l’annexe I au règlement (CE) nº 70/2001 de la la première tranche du barème de l’impôt de solidarité sur la fortune (ISF), soit 750.000 euros. Cette condition vise plus particulièrement les entrepreneurs et « business angels » ayant constitué un patrimoine élevé à l’étranger et susceptibles de le réinvestir en France ;
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 - ou exercer à titre principal une activité dont la rémunération est soumise au taux maximal de la taxe sur les salaires. Cette condition entend contribuer au renforcement de la place financière de Paris en attirant des cadres « hauts potentiels » d’établissements financiers ;
 
@@ -3314,7 +3179,6 @@ Afin de limiter de possibles contestations sur les fondements du principe consti
 Commission, du 12 janvier 2001, concernant l’application des articles 87 et 88 du traité CE aux aides de l’Etat en faveur des petites et moyennes entreprises si les conditions suivantes sont réunies au 1er janvier de l’année d’imposition : « a. La société exerce exclusivement une activité industrielle, commerciale, artisanale, agricole ou libérale, à l’exclusion des activités de gestion de patrimoine mobilier définie à l’article 885 O quater, et notamment celles des organismes de placement en valeurs mobilières, et des activités de gestion ou de location d'immeubles ; « b. La société a son siège de direction effective dans un État membre de la Communauté européenne. « II. - Un décret fixe les obligations déclaratives incombant aux redevables et aux sociétés ». 1 Qui dispose : « I. Nonobstant toute disposition contraire, les agréments auxquels est subordonné l’octroi d’avantages fiscaux prévus par la loi sont délivrés par le ministre de l'économie et des finances. Sauf disposition expresse contraire, toute demande d’agrément auquel est subordonnée l’application d’un régime fiscal particulier doit être déposée préalablement à la réalisation de l’opération qui la motive. « Des arrêtés du ministre pourront instituer des procédures simplifiées et déléguer le pouvoir de décision à des agents de l’administration des impôts ayant au moins le grade de directeur départemental. « II. Des arrêtés du ministre de l’économie et des finances, pris après avis d’un organisme désigné par décret, peuvent définir, compte tenu de l’importance, de la nature ou du lieu d’exercice des activités considérées, les conditions des agréments auxquels des exonérations fiscales sont attachées en vertu des dispositions législatives ou réglementaires ».
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 - la qualification d’aide d’Etat (directe ou indirecte) pourrait être évitée, dès lors que le dispositif ferait explicitement référence à l’article 885 I ter du même code (qui renvoie lui-même au régime communautaire des aides d’Etat aux PME) et n’inciterait pas au transfert d’activités sur le territoire national, mais constituerait simplement une incitation à l’investissement dans les PME.
 
@@ -3323,7 +3187,6 @@ L’introduction de ce régime impliquerait sans doute de réexaminer certaines 
 ## Décision de la commission : votre commission vous demande d’adopter cet article additionnel.
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 ARTICLE 6
 
@@ -3344,7 +3207,6 @@ Ainsi, entre 2006 et les chiffres provisoires 2007, le nombre de redevables prog
 Entre 1997 et 2006, le nombre de redevables à l’ISF est passé de 178.899 à 456.856, soit une augmentation de 155 %. Ceci est du à une forte progression des redevables de la première tranche (750.000/1.200.000 euros) : + 140 %, mais surtout à une augmentation encore plus considérable du nombre de redevables de la deuxième tranche (1.200.000/2.380.000 euros) : + 180 %.
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 Evolution du nombre de redevables à l’ISF
 
@@ -3387,7 +3249,6 @@ Pourcentage du produit
 De 750.000 à 1.200.000 48,4% 7,8% De 1.200.000 à 2.380.000 39,5% 29,3% De 2.380.000 à 3.730.000 7,5% 16,8% De 3.730.000 à 7.140.000 3,4% 17,5% De 7.140.000 à 15.530.000 0,9% 12,6% Supérieur à 15.530.000 0,3% 16,0% Source : ministère de l’économie, des finances et de l’emploi/ Sénat
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - -->
 
 ## 1. Un impôt à rendement décroissant : la progression spectaculaire du nombre de redevables n’a pas pour corollaire une hausse du produit de l’impôt à due concurrence
 
@@ -3412,7 +3273,6 @@ Source : ministère de l’économie, des finances et de l’emploi/Sénat
 [^1]: 1 Pour les droits de mutation à titre gratuit, les montants rappelés dépassent chaque année les 200 millions d’euros.
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 La cotisation moyenne d’ISF pour la première tranche est en 2006 de 1.175 euros et de 367.637 euros pour la tranche marginale supérieure, soit un écart de 1 à 300.
 
@@ -3457,7 +3317,6 @@ de 15,225 millions d’euros
 2001 2002 2003 2004 2005 2006 Source : ministère de l’économie, des finances et de l’emploi/Sénat
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 - -->
 
 B. RENDRE L’ISF PLUS SUPPORTABLE, ET UTILE À L’INTÉRÊT GÉNÉRAL, EN CRÉANT DES DISPOSITIFS D’IMPÔT CHOISI
 
@@ -3478,7 +3337,6 @@ La liberté de choix qui peut exister pour le contribuable dans l’impôt sur l
 - le souci de dynamiser les fondations, les organismes d’enseignement supérieur et de recherche et le secteur caritatif au nom de l’investissement dans l’avenir et de la cohésion sociale.
 
 <!-- p. 145 -->
-<!-- entete-page: - 145 - -->
 
 L’effet de levier d’une réduction d’impôt au titre de l’ISF pour motif d’intérêt général est considérable au regard des capitaux détenus par les redevables concernés. La loi n° 2003-709 du 1er août 2003 relative au mécénat, aux associations et aux fondations a certes sensiblement amélioré les dispositions du code général des impôts relatives aux dons faits par les particuliers et les entreprises en faveur des actions d’intérêt général. En soutenant le mécénat sous toutes ses formes, cette loi a permis de donner une impulsion décisive pour permettre à la France de rattraper les autres grands pays développés en matière de solidarité privée.
 
@@ -3497,7 +3355,6 @@ Le jeudi 21 octobre 2004, à l’Assemblée nationale, M. Nicolas Sarkozy, alors
 « Les contribuables auraient ainsi le choix de participer, par leur ISF, soit au financement des dépenses publiques, soit au développement du projet économique d’une PME. Qui peut être contre cette proposition ? Personne de bonne foi, car il en va du dynamisme de l’économie française. (Applaudissements sur les bancs du groupe de l’Union pour un mouvement populaire et du groupe Union pour la démocratie française.)
 
 <!-- p. 146 -->
-<!-- entete-page: - 146 - -->
 
 « Que l’on me comprenne bien. Cette proposition ne porte pas sur l’assiette, monsieur Novelli, mais sur le montant de l’impôt. Le Gouvernement est prêt à discuter avec l’ensemble des familles politiques pour déterminer le quantum, ainsi que les conditions, et pour savoir si cette mesure doit être étendue aux fondations pour la recherche ou aux grandes associations humanitaires. C’est le débat parlementaire qui permettra de fixer la direction dans laquelle nous devons aller.
 
@@ -3516,7 +3373,6 @@ En outre, il introduisait une réduction d’impôt de solidarité sur la fortun
 - établissements d’enseignement supérieur ou d’enseignement artistique, publics ou privés, à but non lucratif, agréés par le ministre chargé du budget, ainsi que par le ministre chargé de l’enseignement supérieur, ou par le ministre chargé de la culture ;
 
 <!-- p. 147 -->
-<!-- entete-page: - 147 - -->
 
 - organismes sans but lucratif procédant à la fourniture gratuite de repas à des personnes en difficulté, qui contribuent à favoriser leur logement ou qui procèdent, à titre principal, à la fourniture gratuite des soins mentionnés à des personnes en difficulté.
 
@@ -3533,7 +3389,6 @@ Le présent article constitue une modalité autrement plus attractive de dévelo
 Les paragraphes II et III du présent article insèrent deux nouveaux articles dans le code général des impôts, l’article 885-0 V bis et l’article 885-0 V bis A, visant d’une part à créer une réduction d’impôt au titre des souscriptions au capital des PME, et d’autre part, à créer une réduction d’impôt de solidarité sur la fortune au titre des dons réalisés en faveur des œuvres d’intérêt général.
 
 <!-- p. 148 -->
-<!-- entete-page: - 148 - -->
 
 A. LA CRÉATION D’UNE RÉDUCTION D’IMPÔT DE SOLIDARITÉ SUR LA FORTUNE POUR INVESTISSEMENT DANS LES PME
 
@@ -3558,7 +3413,6 @@ Les a) à d) du I déterminent les conditions auxquelles doit satisfaire la soci
 [^1]: 1 Cela est déjà le cas pour l’exonération d’ISF des titres reçus en contrepartie d’une souscription au capital d’une PME, tel que défini à l’article 885 I ter du code général des impôts.
 
 <!-- p. 149 -->
-<!-- entete-page: - 149 - -->
 
 - avoir son siège de direction effective dans un Etat membre de la Communauté européenne ou dans un autre Etat partie à l’accord sur l’Espace économique européen ayant conclu avec la France une convention fiscale qui contient une clause d’assistance administrative en vue de lutter contre la fraude ou l’évasion fiscale ;
 
@@ -3581,7 +3435,6 @@ Le 1 du II de l’article 885-0 V bis prévoit que le bénéfice de l’avantage
 Le 2 du II de l’article 885-0 V bis précise que le non-respect de la condition de conservation par suite d’une fusion ou d’une scission de l’entreprise ne remet pas en cause l’avantage fiscal si les titres sont conservés jusqu’au même terme. Cet avantage fiscal n’est pas non plus remis en cause lorsque la condition de conservation n’est pas respectée par suite d’une annulation des titres pour cause de pertes ou de liquidation judiciaire.
 
 <!-- p. 150 -->
-<!-- entete-page: - 150 - -->
 
 ## 4. Les modalités d’application du dispositif
 
@@ -3604,7 +3457,6 @@ C. LA CRÉATION D’UNE RÉDUCTION D’IMPÔT DE SOLIDARITÉ SUR LA FORTUNE POUR
 Le III du présent article créer un article 885-0 V bis A dans le code général des impôts relatif aux dons en numéraire à des œuvres d’intérêt général. La réduction d’impôt de solidarité sur la fortune s’établit à 75 %, pour un montant qui ne peut excéder 50.000 euros. Ceci correspond à la cotisation d’impôt de solidarité sur la fortune d’un patrimoine net taxable de 5.697.692 euros.
 
 <!-- p. 151 -->
-<!-- entete-page: - 151 - -->
 
 L’impact budgétaire de la mesure est de l’ordre de 110 millions d’euros en 2008 et de l’ordre de 160 millions d’euros en 2009.
 
@@ -3631,7 +3483,6 @@ Le IV de l’article 885-0 V bis A prévoit que le bénéfice de l’avantage fi
 Le V de l’article 885-0 V bis A renvoie à un décret en ce qui concerne les obligations déclaratives incombant aux redevables et aux personnes concernées.
 
 <!-- p. 152 -->
-<!-- entete-page: - 152 - -->
 
 D. LA DATE D’ENTRÉE EN VIGUEUR DU PRÉSENT ARTICLE
 
@@ -3652,7 +3503,6 @@ En ce qui concerne les investissements dans les PME, les amendements suivants on
 - à l’initiative de notre collègue député Gilles Carrez au nom de la commission des finances, l’Assemblée nationale a adopté, avec l’avis favorable du gouvernement, un amendement visant à éviter les risques d’optimisation fiscale, en prévoyant que l’avantage fiscal prévu par le nouvel article 885-0 V bis ne s’applique pas aux souscriptions au capital d’une société dans laquelle le redevable ou son conjoint ou son partenaire lié par un pacte civil de la solidarité ou son concubin notoire exerce son activité professionnelle, et bénéfice ainsi d’une exonération au titre des biens professionnels en application des articles 885 O et 885 O bis du code général des impôts ;
 
 <!-- p. 153 -->
-<!-- entete-page: - 153 - -->
 
 - à l’initiative de notre collègue député Jean-Michel Fourgous, l’Assemblée nationale a adopté, malgré l’avis réservé du gouvernement, un amendement visant à ouvrir le bénéfice de la réduction d’impôt de solidarité sur la fortune de 50.000 euros aux investissements dans les fonds communs de placement à risque, fonds d’investissement de proximité et fonds communs de placement dans l’innovation « dont l’actif est composé exclusivement de titres de sociétés dont les capitaux propres sont inférieurs à 2 millions d’euros ».
 
@@ -3673,7 +3523,6 @@ Un dispositif de réduction d’impôt pour les investissements dans l’économ
 Pour préserver l’important effet de levier lié à l’investissement direct dans les PME, votre rapporteur général vous propose donc un amendement de suppression des dispositions adoptées par l’Assemblée nationale visant à inclure dans le dispositif les fonds communs de placement à risque, fonds d’investissement de proximité et fonds de commun de placement dans l’innovation, qui ne paraissent pas concernées par l’économie générale du présent article. De plus, ces dispositifs d’intermédiation avaient pour effet de neutraliser les risques pris par les souscripteurs et ne s’inscrivent pas dans la logique développée en novembre 2004 par le ministre d’Etat, ministre de l’économie et des finances, et que partageait votre commission des finances, ainsi que le montrent les citations reportées plus haut.
 
 <!-- p. 154 -->
-<!-- entete-page: - 154 - -->
 
 Enfin, votre rapporteur général émet des doutes sur la constitutionnalité d’un mécanisme qui ne paraît plus conforme aux principes d’égalité devant l’impôt appliqués habituellement par le juge constitutionnel. De son point de vue, le concept d’impôt choisi n’est acceptable que s’il existe bien une relation directe entre le souscripteur-contribuable et l’entreprise bénéficiaire, avec une implication totale, au prorata de sa participation, dans le succès ou l’échec économique de cette dernière. Telle est bien la contrepartie d’intérêt général qui doit conduire à admettre cette mesure dérogatoire. Il en irait autrement si l’on devait admettre que l’on en profite en se bornant à souscrire des produits de marché disponibles, par exemple, dans les différents réseaux bancaires.
 
@@ -3688,7 +3537,6 @@ Enfin, il vous propose un amendement de coordination avec le projet de loi relat
 ## Décision de la commission : votre commission vous propose d’adopter cet article ainsi modifié.
 
 <!-- p. 155 -->
-<!-- entete-page: - 155 - -->
 
 ARTICLE 6 bis (nouveau)
 
@@ -3709,7 +3557,6 @@ De même, le 1° du 1 de l’article 39 précité prévoit que « les rémunéra
 [^1]: 1 Ces personnes « s’entendent, suivant que l’effectif du personnel excède ou non 200 salariés, des dix ou des cinq personnes dont les rémunérations directes ou indirectes ont été les plus importantes au cours de l’exercice ».
 
 <!-- p. 156 -->
-<!-- entete-page: - 156 - -->
 
 Dans la pratique, l’appréciation du caractère excessif de la rémunération pose néanmoins des difficultés. L’administration procède généralement à des comparaisons avec des rémunérations versées aux dirigeants d’autres sociétés similaires par le secteur, la taille et le chiffre d’affaires. En cas de désaccord, les comparaisons et justifications peuvent être soumises à l’appréciation de la commission départementale des impôts.
 
@@ -3732,7 +3579,6 @@ Ainsi les indemnités consécutives à un licenciement irrégulier (non-respect 
 Toutefois, la fraction exonérée en application des deux dernières limites ne peut excéder six fois le plafond annuel de sécurité sociale en vigueur au moment du versement des indemnités, soit 186.408 euros pour les indemnités perçues en 2006 et 193.104 euros pour celles perçues en 2007.
 
 <!-- p. 157 -->
-<!-- entete-page: - 157 - -->
 
 Ce plafond a été divisé par deux par rapport à celui qui prévalait jusqu’en 2006, égal à la moitié de la première tranche de l’impôt de solidarité sur la fortune1, soit 375.000 euros pour les indemnités perçues en 2006.
 
@@ -3751,7 +3597,6 @@ En dépit des légitimes considérations d’éthique qui ont été avancées po
 [^1]: 1 Votre rapporteur général rappelle qu’à l’occasion de l’examen de l’article 2 bis du projet de loi de finances pour 2000 (qui a introduit l’article 80 duodecies précité), qui s’inscrivait dans un contexte fortement troublé par le montant des indemnités et stock options accordées à un dirigeant d’une grande entreprise, il avait présenté un amendement (non adopté) tendant à supprimer le seuil rétroactif de 2,35 millions FF prévu (soit la moitié de la première tranche de l’impôt de solidarité sur la fortune) pour aligner le régime des dirigeants et mandataires sociaux sur celui des salariés, soit une imposition au-delà de deux années de salaire brut ou à concurrence de la moitié de la somme perçue, selon le montant le plus élevé. Il avait également rappelé que la fraction non imposée à l’impôt sur le revenu le serait de toute manière au plan patrimonial au titre de l’impôt de solidarité sur la fortune. 2 Loi n° 2005-842 du 26 juillet 2005. 3 Cf. infra, commentaire de l’article 7 du présent projet de loi. 4 Dans les entreprises soumises à l’impôt sur le revenu, ces indemnités sont imposées au nom de leurs bénéficiaires comme un supplément de bénéfices, en application de la transparence fiscale.
 
 <!-- p. 158 -->
-<!-- entete-page: - 158 - -->
 
 Indépendamment d’imperfections rédactionnelles, la mesure envisagée contrevient au principe général de déductibilité des charges de personnel et ne semble pas tenir compte de l’introduction, par l’article 7 du présent projet de loi, de critères de performance du dirigeant dans l’attribution des éléments de rémunération différée. Or le nouveau dispositif a justement pour objet légitime de restaurer le caractère proportionné de l’indemnité au risque pris, au « mérite », aux résultats du dirigeant, à la contribution de ce dernier au succès ou au redressement effectif de la société.
 
@@ -3768,12 +3613,10 @@ Enfin on ne peut nier que le marché du recrutement des cadres dirigeants est ha
 [^1]: 1 Dans un arrêt du 15 février 2007, la cour administrative d’appel de Bordeaux a ainsi refusé la déduction d’une prime de licenciement au motif que la charge en cause était constitutive d’un acte anormal de gestion, dans la mesure où la société n’avait pu démontrer qu’elle était engagée dans son intérêt.
 
 <!-- p. 159 -->
-<!-- entete-page: - 159 - -->
 
 ## Décision de la commission : votre commission vous propose de supprimer cet article.
 
 <!-- p. 160 -->
-<!-- entete-page: - 160 - -->
 
 ARTICLE 7
 
@@ -3804,7 +3647,6 @@ Au moment de la prise de fonctions, le dirigeant peut recevoir des indemnités s
 Durant l’exercice de son mandat, le dirigeant, en règle générale, reçoit un salaire constitué de plusieurs parts, dont chacune répond à une finalité propre. Ce sont principalement :
 
 <!-- p. 161 -->
-<!-- entete-page: - 161 - -->
 
 - un salaire fixe, qui tend d’ordinaire à consacrer la compétence et l’expérience de l’intéressé ;
 
@@ -3831,7 +3673,6 @@ Dans une acception large de la notion, assez courante, on considère que les « 
 [^1]: 1 Chiffres donnés par l’Institut Montaigne in « Comment "bien" payer les dirigeants d’entreprises ? », Amicus Curiæ, juillet 2007. 2 On rappelle que le dirigeant, dont le lien avec la société qu’il dirige repose, à ce titre, sur un mandat, peut en outre bénéficier d’un contrat de travail, en tant que salarié, dans les conditions fixées par la loi et la jurisprudence. C’est d’ailleurs aujourd’hui une situation très répandue au sein des entreprises de premier rang. En pareil cas, dans les faits, la révocation du mandataire commande généralement la rupture de son contrat de travail.
 
 <!-- p. 162 -->
-<!-- entete-page: - 162 - -->
 
 Il faut encore noter ici que, à l’exception du salaire fixe, tous les éléments de rémunérations versés aux dirigeants sociaux, en théorie, peuvent être conditionnés à la réalisation de certains objectifs, de la part du bénéficiaire et/ou de la société, et non seulement le bonus annuel variable ; rien, juridiquement, ne l’empêche. Dans la pratique, toutefois, si une conditionnalité est implicite en la matière, elle s’avère encore exceptionnelle en termes formels.
 
@@ -3848,7 +3689,6 @@ Par ailleurs, des éléments de rémunérations peuvent être attribués au diri
 1 Dans la pratique, toutes les grandes sociétés cotées, au titre d’une bonne gouvernance d’entreprise, ont institué auprès de leurs instances de décision un comité de ce type, dont les modalités de fonctionnement sont fixées par les statuts sociaux. Composé de personnalités indépendantes, le comité se trouve chargé de proposer, sur des critères objectifs, les rémunérations que doivent recevoir les membres du conseil et ceux du management.
 
 <!-- p. 163 -->
-<!-- entete-page: - 163 - -->
 
 A. LA PUBLICITÉ DE LA RÉMUNÉRATION DES DIRIGEANTS DE SOCIÉTÉS COTÉES
 
@@ -3873,7 +3713,6 @@ L’article 138 précité de la loi de sécurité financière, par ailleurs, a p
 En outre, la loi « NRE » a consacré l’obligation qu’un rapport annuel spécial informe l’assemblée générale des opérations relatives aux options de souscription ou d’achat d’actions consenties aux mandataires sociaux. Le contenu de ce rapport est détaillé par l’article L. 225-184 du code de commerce.
 
 <!-- p. 164 -->
-<!-- entete-page: - 164 - -->
 
 b) Le complément apporté par la loi « confiance et modernisation »
 
@@ -3892,7 +3731,6 @@ On retrouve ici les exigences d’exhaustivité et d’explicitation requises en
 Avec cet alignement des règles de publicité afférentes aux éléments versés hors mandat sur celles qui visent les éléments versés durant le mandat, la transparence de l’ensemble des rémunérations des dirigeants des sociétés cotées se trouve assurée. En ce domaine, selon un classement réalisé par le cabinet Mercer1, la France figure parmi les cinq pays les plus exigeants, aux côtés des Etats-Unis, du Royaume-Uni, des Pays-Bas et de l’Australie.
 
 <!-- p. 165 -->
-<!-- entete-page: - 165 - -->
 
 B. L’APPLICATION DU RÉGIME DES CONVENTIONS RÉGLEMENTÉES AUX RÉMUNÉRATIONS DIFFÉRÉES DES DIRIGEANTS
 
@@ -3909,7 +3747,6 @@ Ont été précisément visés par la loi, en 2005, les « éléments de rémun�
 [^1]: 1 Cité par l’Institut Montaigne dans sa contribution précitée. 2 Les articles L. 225-39 et L. 225-87 du code de commerce soustraient au régime des conventions réglementées les « conventions portant sur des opérations courantes et conclues à des conditions normales » avec la société.
 
 <!-- p. 166 -->
-<!-- entete-page: - 166 - -->
 
 En revanche, les indemnités de prise de fonctions (« golden hellos ») ont été exclues du dispositif, ce qui a été justifié par la nécessité pour les entreprises de pouvoir satisfaire, le cas échéant, un recrutement rapide de mandataires sociaux.
 
@@ -3928,7 +3765,6 @@ Tout d’abord, ces rémunérations doivent recevoir l’autorisation préalable
 Ensuite, les rémunérations différées doivent faire l’objet d’un rapport spécial des commissaires aux comptes, que le président du conseil d’administration ou du conseil de surveillance doit aviser de toutes les autorisations données en la matière (articles L. 225-40, deuxième et troisième alinéas, et L. 225-88, deuxième et troisième alinéas, du code de commerce). 1 Ces critères, cumulatifs, sont les suivants : la retraite consentie est la contrepartie de services rendus à la société par le dirigeant pendant l’exercice de son mandat ; elle est proportionnée au service ainsi rendu ; la charge qu’elle représente pour la société n’apparaît pas excessive. 2 Ces dispositions ont consacré au niveau législatif la solution jurisprudentielle, constante, selon laquelle la modification du contrat de travail d’un mandataire social relève de la procédure des conventions réglementées. 3 En réalité, seule cette dernière règle relative aux modalités du vote au sein du conseil a pu, le cas échéant, contraindre à modifier la pratique antérieure à l’entrée en vigueur de la loi « confiance et la modernisation ».
 
 <!-- p. 167 -->
-<!-- entete-page: - 167 - -->
 
 Enfin, les rémunérations différées doivent être soumises à l’approbation de l’assemblée générale des actionnaires, laquelle statue sur le rapport précité des commissaires aux comptes (mêmes dispositions).
 
@@ -3945,7 +3781,6 @@ A.  LA CRÉATION D’UN RÉGIME SPÉCIAL DE CONVENTIONS RÉGLEMENTÉES POUR LES 
 Le présent article tend à compléter les mesures ci-dessus rappelées, introduites par la loi « NRE » de 2001, la loi de sécurité financière de 2003 et la loi « confiance et modernisation » de 2005. Il vise à approfondir l’exigence de transparence et, en dernière analyse, de légitimité des rémunérations versées aux mandataires sociaux. A cette fin, il crée un régime spécial de conventions réglementées, qui renforce les garanties de contrôle de l’assemblée générale des actionnaires et les règles de publicité en ce qui concerne les éléments de rémunération des dirigeants « dus ou susceptibles d’être dus à raison de la cessation ou du changement [des] fonctions, ou postérieurement à celles-ci » (mais pas, notamment, les indemnités de retraite : ne sont visés que les « parachutes dorés » au sens étroit). Surtout, il dispose que le versement de telles rémunérations devra être subordonné au respect de conditions de performance, fixées formellement et a priori.
 
 <!-- p. 168 -->
-<!-- entete-page: - 168 - -->
 
 Ces dispositions figurent dans les paragraphes I et III du présent article. Rédigés mutatis mutandis en des termes identiques, ces paragraphes modifient, respectivement, les articles L. 225-42-1 et L. 225-90-1, précités, du code de commerce, afin de régir les engagements pris, s’agissant de rémunération différée, dans les sociétés à conseil d’administration (« monistes ») d’une part, dans les sociétés à directoire et conseil de surveillance (« dualistes ») d’autre part. En outre, les paragraphes II et IV du présent article, en procédant à un aménagement des références de renvoi interne au code de commerce qui figurent aux articles L. 225-22-1 et L. 225-79-1, également précités, de ce code, étendent le dispositif proposé au cas des rémunérations différées stipulées dans le contrat de travail dont un dirigeant peut être titulaire.
 
@@ -3960,7 +3795,6 @@ Cette disposition tend à éviter les pratiques de quasi « vote bloqué » auxq
 La deuxième phrase du même alinéa du présent article précise que l’approbation de l’assemblée générale, s’agissant des rémunérations différées, est requise à chaque renouvellement du mandat des intéressés.
 
 <!-- p. 169 -->
-<!-- entete-page: - 169 - -->
 
 ## 2. La subordination des rémunérations différées à des conditions de performance des dirigeants bénéficiaires
 
@@ -3979,7 +3813,6 @@ b) Une appréciation des conditions confiée au conseil d’administration ou au
 La première phrase du cinquième alinéa de chacun des paragraphes I et III du présent article organise l’effectivité du principe d’une subordination des rémunérations différées de mandataires sociaux à des conditions de performance : elle énonce qu’« aucun versement, de quelque nature que ce soit, ne peut intervenir avant que le conseil d’administration Äou le conseil de surveillanceÇ ne constate, lors ou après la cessation ou le changement effectif des fonctions, le respect des conditions prévues ».
 
 <!-- p. 170 -->
-<!-- entete-page: - 170 - -->
 
 C’est ainsi au conseil qu’il appartiendra, au moment du départ ou du changement de fonctions du dirigeant, d’apprécier si les conditions fixées lors de la décision de la rémunération différée ont été remplies, ou pas, par le bénéficiaire ; et seul un constat positif, établi préalablement, autorisera le versement de ladite rémunération. L’Assemblée nationale, en modifiant le présent article, a précisé la manière dont la réalisation de la performance du dirigeant devrait être appréciée (cf. III ci-après).
 
@@ -3998,7 +3831,6 @@ Bien évidemment, tant les indemnités au titre de l’exécution d’une clause
 [^1]: 1 Il convient de noter que les indemnités qui bénéficient aux mandataires sociaux au titre de l’exécution d’une clause de non concurrence, bien que répandues dans la pratique, ne correspondent pas à une obligation légale, au contraire des indemnités versées au même titre, le cas échéant, à des salariés.
 
 <!-- p. 171 -->
-<!-- entete-page: - 171 - -->
 
 ## 3. La publicité donnée aux interventions du conseil d’administration ou du conseil de surveillance en matière de rémunérations différées
 
@@ -4019,7 +3851,6 @@ Là encore, l’intervention d’un décret en Conseil d’Etat est prévue, afi
 [^1]: 1 Conformément à l’usage, la double mention, par le présent article, d’une intervention réglementaire d’application, ne devrait donner lieu, en pratique, qu’à un seul décret, disposant pour les deux cas.
 
 <!-- p. 172 -->
-<!-- entete-page: - 172 - -->
 
 B.  UN RÉGIME APPLICABLE AUX « PARACHUTES » DÉJÀ ATTRIBUÉS COMME À CEUX QUI SERONT DÉCIDÉS
 
@@ -4036,7 +3867,6 @@ La deuxième phrase du second alinéa du paragraphe V du présent article prévo
 Néanmoins, l’assemblée générale des actionnaires (en application des dispositions précitées du code de commerce, auquel il est renvoyé) pourra neutraliser, par son vote, la nullité des rémunérations qui n’auront pas été mises en conformité avec le présent article. A cet effet, la quatrième phrase du second alinéa du paragraphe V de ce dernier prévoit que le rapport spécial des commissaires aux comptes, sur lequel l’assemblée générale doit se prononcer en vue de couvrir d’éventuels manquements aux règles afférentes aux conventions réglementées, « expose les circonstances en raison desquelles la mise en conformité n’a pas été faite ».
 
 <!-- p. 173 -->
-<!-- entete-page: - 173 - -->
 
 C. L’APPLICABILITÉ DU DISPOSITIF À L’OUTRE-MER
 
@@ -4057,7 +3887,6 @@ L’Assemblée nationale, en adoptant deux amendements coordonnés que proposait
 [^1]: 1 Pour mémoire, l’Assemblée nationale a par ailleurs adopté un article 6 bis nouveau, qui vise à exclure des charges déductibles de l’impôt sur les sociétés les indemnités de départ et de licenciement dont le montant dépasse, pour une personne, 1 million d’euros. On renvoie au commentaire de cet article additionnel, plus haut dans le présent rapport.
 
 <!-- p. 174 -->
-<!-- entete-page: - 174 - -->
 
 - le premier, le deuxième alinéa du paragraphe I du présent article, concernant les sociétés disposant d’un conseil d’administration ;
 
@@ -4074,7 +3903,6 @@ La modification apportée par l’Assemblée nationale sur ce point constituera 
 [^1]: 1 Nos collègues députés Gilles Carrez, rapporteur, au nom de la commission des finances, et Jean-Charles Taugourdeau, rapporteur pour avis de la commission des affaires économiques, avaient pris des initiatives concordantes, sous une forme rédactionnelle moins complète.
 
 <!-- p. 175 -->
-<!-- entete-page: - 175 - -->
 
 B. LE « RÉTABLISSEMENT LÉGISLATIF » DE L’ATTESTATION PAR LES COMMISSAIRES AUX COMPTES DES INFORMATIONS RELATIVES À LA RÉMUNÉRATION DES DIRIGEANTS
 
@@ -4097,7 +3925,6 @@ A l’initiative de notre collègue député Gilles Carrez, rapporteur général
 - la désignation des dispositions auxquelles se réfèrent sa troisième phrase a été clarifiée.
 
 <!-- p. 176 -->
-<!-- entete-page: - 176 - -->
 
 En outre, à l’initiative de notre collègue député Sébastien Huyghe, rapporteur pour avis de la commission des lois, dans le paragraphe VI, une modification de référence erronée au sein du code du commerce a été opérée.
 
@@ -4120,7 +3947,6 @@ Les récentes « affaires » évoquées ne constituent que le dernier symptôme 
 Il convient de rappeler que ces « parachutes dorés » sont d’abord apparus aux Etats-Unis, où ils ont connu leur essor au début de la décennie 1980, consécutivement au second choc pétrolier de 1979. En effet, dans le contexte de crise économique résultant de ce choc, les grandes sociétés américaines, affrontant d’importantes difficultés de gestion, ont cherché à attirer des dirigeants dont l’expérience et les qualités professionnelles leur permettraient de redresser leur bilan. Les risques étant à la hauteur des responsabilités en cause, pour susciter les vocations, il est apparu nécessaire de mettre en place une garantie financière forfaitaire en cas d’éviction de ces dirigeants (toujours possible, compte tenu de la révocabilité discrétionnaire qui caractérise le statut de mandataire social).
 
 <!-- p. 177 -->
-<!-- entete-page: - 177 - -->
 
 De leur côté, les grandes entreprises européennes, peu à peu, ont mis en œuvre le même procédé, qui s’est pérennisé indépendamment des circonstances du recrutement des intéressés.
 
@@ -4148,7 +3974,6 @@ Il convient ici d’indiquer que les dirigeants des sociétés de l’indice CAC
 [^1]: 1 Etude publiée par le journal La Tribune dans son édition du 12 juin 2007. Cette étude a été fondée sur un panel de 3.000 dirigeants, américains et européens ; on ne dispose cependant pas du nombre de dirigeants d’entreprises françaises sondés. 2 Chiffres donnés par l’Institut Montaigne dans sa contribution précitée. Cette dernière établit que le montant de la rémunération des grands dirigeants français se situe dans la norme européenne : en 2005, les dirigeants des sociétés de l’indice britannique FTSE 100 ont perçu en moyenne 2,8 millions d’euros, hors « stock-options » ; ceux des sociétés de l’indice allemand DAX 30, 3 millions d’euros hors « stocks-options ». La rémunération moyenne du dirigeant de l’une des 500 premières entreprises américaines, quant à elle, avoisine les 11 millions d’euros.
 
 <!-- p. 178 -->
-<!-- entete-page: - 178 - -->
 
 Au demeurant, la plupart des observateurs s’accordent à reconnaître que le montant des « parachutes » attribués aux dirigeants n’est pas problématique en soi, non plus que l’existence même de ces indemnités. La précarité des fonctions de mandataire social, la lourdeur des responsabilités exercées (éléments peu discutables1), voire la compétition internationale qui affecte le recrutement des équipes de direction (aspect plus discuté), suffisent à justifier ce système, pour des sommes conséquentes.
 
@@ -4165,7 +3990,6 @@ Le droit existant, tel qu’il a été rappelé ci-dessus, présente essentielle
 [^1]: 1 On observera que la jurisprudence défend l’effectivité du principe de révocation ad nutum des mandataires sociaux en invalidant les indemnités de départ dont le montant présente un caractère dissuasif pour la société.
 
 <!-- p. 179 -->
-<!-- entete-page: - 179 - -->
 
 Par ailleurs, ainsi qu’on l’a vu, le régime des conventions réglementées n’assure d’encadrement des rémunérations différées des mandataires sociaux qu’au seul stade de leur décision, non à celui de leur versement. Dans ces conditions, il est logique, à défaut d’être raisonnable, que ce versement, consécutif à la cessation ou au changement des fonctions du bénéficiaire, se résume à l’application mécanique de la décision prise ex ante. L’obligation instaurée par le présent article d’une intervention ex post du conseil d’administration ou du conseil de surveillance, chargé de constater la performance réalisée, remédie à ce point.
 
@@ -4176,7 +4000,6 @@ Enfin, et c’est la défaillance majeure, les textes applicables aux rémunéra
 [^1]: 1 On rappelle que le droit existant, en la matière, organise une « unicité de contrôle » de l’assemblée générale des sociétés cotées : les actionnaires doivent approuver, non seulement les rémunérations différées décidées par la société au bénéfice de ses dirigeants, mais aussi les rémunérations différées qui peuvent être attribuées à ces derniers par la société mère ou des filiales.
 
 <!-- p. 180 -->
-<!-- entete-page: - 180 - -->
 
 ## 2. Une moralisation bénéfique pour la vie des entreprises et qui répond aux aspirations des actionnaires
 
@@ -4189,7 +4012,6 @@ Il ne s’agit pas, cependant, de faire de la morale par pur souci de vertu. L�
 [^1]: 1 Il convient de noter que, dans des « Recommandations sur la rémunération des dirigeants mandataires sociaux de sociétés cotées » publiées en janvier 2007, le MEDEF et l’Association française des entreprises privées (AFEP) ont adopté un positionnement convergent, en considérant notamment que « les règles de fixation de la partie variable Äde la rémunération des dirigeantsÇ doivent être cohérentes avec l’évaluation faite annuellement des performances des mandataires sociaux et avec la stratégie à moyen terme de l’entreprise ». Par ailleurs, certains organismes appellent à une subordination des rémunérations différées aux performance de leurs bénéficiaires, comme l’Association française de la gestion financière (AFG) dans ses « Recommandations sur le gouvernement d’entreprise » pour 2007 : « L’AFG demande que les éventuelles indemnités de départ de toute nature des mandataires sociaux dirigeants soient proportionnelles à la durée de présence, à la rémunération et à la valorisation intrinsèque de la société durant le mandat de l’intéressé. »
 
 <!-- p. 181 -->
-<!-- entete-page: - 181 - -->
 
 L’enjeu sous-jacent au présent article consiste donc dans la recherche d’une cohésion, à la fois pour les sociétés, sous l’angle de l’adhésion au projet d’entreprise de tous les salariés  3 on pourrait dire, détournant la formule de son acception juridique : leur affectio societatis 3, et pour la société française elle-même, qu’il faut prémunir de tout risque d’une forme de « divorce » avec ses entreprises. La publicité prévue autour de l’autorisation des « parachutes », puis la nécessité d’en approuver à nouveau publiquement le versement, devraient conduire les conseils d’administration ou de surveillance à retenir des conditions de performance lisibles et justifiables, aux yeux des actionnaires comme pour le marché et, à travers eux, tant auprès des collaborateurs de chaque entreprise que pour l’opinion publique.
 
@@ -4204,7 +4026,6 @@ En tout état de cause, afin d’éclairer au mieux les actionnaires comme le ma
 - en ce qui concerne l’autorisation du « parachute », non seulement l’information que la rémunération différée a été consentie, mais, très précisément, la nature des avantages accordés, leur montant, et le détail des conditions de performance qui en subordonneront le versement, telles qu’arrêtées par le conseil d’administration ou de surveillance ;
 
 <!-- p. 182 -->
-<!-- entete-page: - 182 - -->
 
 - s’agissant du constat préalable au versement de la satisfaction des conditions prévues, outre la simple information du constat même auquel est parvenu le conseil d’administration ou de surveillance, les éléments factuels et chiffrés sur lesquels cette appréciation a été fondée.
 
@@ -4221,7 +4042,6 @@ Il convient de souligner qu’en interdisant les indemnités de départ qui ne s
 [^1]: 1 Le Companies Act adopté en 2006, dont les dispositions doivent s’appliquer à partir de 2008, renforce les prérogatives des assemblées générales britanniques en ce qui concerne la rémunération des dirigeants sociaux, y compris les éléments différés de cette rémunération, en attribuant aux actionnaires un pouvoir de blocage des décisions prises à cet égard par les conseils d’administration. 2 Etude réalisée par l’agence de communication Capitalcom conjointement avec les cabinets Deloitte et Norton Rose, juin 2007. 3 Ces déclarations concernent les sociétés Axa, BNP Paribas, Bouygues, Capgemini, Lafarge, L’Oréal et Suez. On notera en outre que deux résolutions portant approbation d’attribution d’actions gratuites ont été rejetées (au sein de Capgemini et de Vallourec), et que les résolutions sur les conventions réglementées ont été adoptées avec de courtes majorités dans quatre sociétés (France Telecom, Renault, Vallourec, Vivendi).
 
 <!-- p. 183 -->
-<!-- entete-page: - 183 - -->
 
 ## proposé, fondamentalement, tend à restaurer la légitimité des versements d’indemnités de départ, en apparentant celles-ci à une sorte de « prime de bilan », ou de « prime de résultats ».
 
@@ -4240,7 +4060,6 @@ On peut aisément concevoir que ces conditions concerneront l’évolution de la
 Ce qui importe, c’est précisément que le champ de la définition des critères soit laissé ouvert par le présent article, afin que les conseils d’administration ou de surveillance, contrôlés par l’assemblée générale, et 1 Cf. le rapport n° 347 (2006-2007) de la mission commune d’information sur la notion de centre de décision économique, présidée par votre rapporteur général et dont notre collègue Christian Gaudin a été le rapporteur.
 
 <!-- p. 184 -->
-<!-- entete-page: - 184 - -->
 
 dans la plus grande transparence, puissent les aménager librement, en fonction de la situation de l’entreprise et de la conjoncture dans laquelle évolue cette dernière. En effet, la loi n’est pas fondée à s’ingérer dans la vie des entreprises au-delà du nécessaire ; la juste régulation des pratiques, en ce domaine, est préférable à une réglementation trop rigide, et doit laisser place, autant que possible, à une « autorégulation ». Il en va de la liberté des agents économiques comme de l’efficience même des règles de droit.
 
@@ -4249,7 +4068,6 @@ Il est d’ailleurs douteux que le législateur soit bien placé pour définir l
 ## Décision de la commission : votre commission vous propose d’adopter cet article sans modification.
 
 <!-- p. 185 -->
-<!-- entete-page: - 185 - -->
 
 ARTICLE 8
 
@@ -4276,7 +4094,6 @@ Le système des minima sociaux a fait l’objet d’une analyse détaillée de l
 [^1]: 1 « Minima sociaux : concilier équité et reprise d’activité », rapport d’information n° 334 (2004-2005). Ce rapport avait été complété par notre ancienne collègue Valérie Létard dans le cadre de son rapport n° 158 (2006-2007) sur sa proposition de loi n° 425 (2005-2006) portant réforme des minima sociaux. 2 Il convient d’en ajouter une dixième, spécifique aux départements d’outre-mer : le revenu de solidarité (RSO), créé en décembre 2001 et versé aux personnes d’au moins 50 ans bénéficiaires du RMI depuis au moins deux ans, qui n’exercent pas d’activité professionnelle.
 
 <!-- p. 186 -->
-<!-- entete-page: - 186 - -->
 
 - l’allocation veuvage, qui s’adresse aux conjoints survivants d’assurés sociaux décédés ;
 
@@ -4312,7 +4129,6 @@ Le système des minima sociaux a fait l’objet d’une analyse détaillée de l
 Comme le relevait notre ancienne collègue Valérie Létard, dans son rapport précité,  « l’existence de neuf minima sociaux différents témoigne d’une approche de la pauvreté par catégorie de population, chacune bénéficiant finalement d’un statut sur mesure. Une autre attitude aurait pu consister à ne s’attacher qu'aux besoins de l’intéressé, quel que soit son statut, pour définir un revenu minimum universel, éventuellement modulé en fonction de besoins spécifiques. La comparaison avec les systèmes de minima sociaux de nos voisins européens est, à cet égard, édifiante, puisqu’elle met en lumière une spécificité française dans cette approche par statut qui se traduit par un nombre de dispositifs de minima sociaux nettement plus important qu’ailleurs ».
 
 <!-- p. 187 -->
-<!-- entete-page: - 187 - -->
 
 On dénombrait, en 2005, plus de 3,5 millions d’allocataires de minima sociaux, comme le montre le tableau qui suit :
 
@@ -4343,7 +4159,6 @@ Les minima sociaux ne représentent toutefois qu’une partie des ressources de 
 Comme le montre le tableau qui suit, les minima sociaux ne constituent qu’un tiers des transferts sociaux bénéficiant aux ménages les plus pauvres et moins de 20 % de leur revenu disponible. En comparaison, les allocations logement et les prestations familiales sans condition de ressources représentent respectivement 29 % et 23 % des transferts sociaux en leur faveur.
 
 <!-- p. 188 -->
-<!-- entete-page: - 188 - -->
 
 <!-- tableau id=p188-t099 pages=188 -->
 |  | Montants moyens mensuels (en euros) | Poids au sein des transferts sociaux | Poids au sein de l'ensemble du revenu |
@@ -4375,7 +4190,6 @@ Les droits connexes liés au statut de RMIste sont d’une grande importance, pu
 Existent par ailleurs de nombreux transferts sociaux locaux, tant départementaux que communaux, dont il est difficile d’avoir une vision exhaustive et, de ce fait, de mesurer l’impact réel.
 
 <!-- p. 189 -->
-<!-- entete-page: - 189 - -->
 
 ## 3. Une faible incitation à retrouver un emploi, compte tenu des effets de seuil
 
@@ -4398,7 +4212,6 @@ Cette réforme du dispositif d’intéressement à la reprise d’activité éta
 - une première période de trois mois au cours de laquelle le bénéficiaire cumule intégralement l’allocation RMI et son revenu d’activité ;
 
 <!-- p. 190 -->
-<!-- entete-page: - 190 - -->
 
 - une seconde période de neuf mois au cours de laquelle l’allocataire bénéficie soit d’un intéressement proportionnel (reprises d’emploi de moins de 78 heures), soit d’une prime forfaitaire (reprises d’emploi de 78 heures ou plus). Dans le premier cas, l’allocataire reste payé au titre du RMI. Dans le deuxième, il sort du paiement du RMI, sauf si la configuration familiale du foyer ou le niveau du revenu d’activité conduisent à des ressources inférieures au plafond prévu pour cette allocation.
 
@@ -4421,7 +4234,6 @@ La réforme de l’intéressement explique ainsi environ la moitié de la diminu
 Ces dispositifs, s’ils ont conduit à renforcer les incitations à reprendre un emploi, n’ont toutefois pas permis de solder la question des trappes à inactivité et sont encore sujets à critiques.
 
 <!-- p. 191 -->
-<!-- entete-page: - 191 - -->
 
 En effet, bien qu’améliorés par la loi précitée du 23 mars 2006 pour le retour à l’emploi et sur les droits et les devoirs des bénéficiaires de minima sociaux, les dispositifs d’intéressement restent multiples. Les aides créent des discontinuités importantes dans l’évolution des revenus au fur et à mesure du temps de reprise d’activité. Enfin, les situations sont encore fréquentes où un bénéficiaires du RMI ou de l’API qui reprend une activité à temps partiel enregistre une perte financière.
 
@@ -4446,7 +4258,6 @@ L’intégration ou non des aides au logement au sein de cette prestation restai
 [^1]: 1 « Au possible nous sommes tenus. La nouvelle équation sociale – 15 résolutions pour combattre la pauvreté des enfants », avril 2005.
 
 <!-- p. 192 -->
-<!-- entete-page: - 192 - -->
 
 Le dispositif imaginé par la commission « Familles, vulnérabilité, pauvreté »
 
@@ -4477,7 +4288,6 @@ Les revenus des familles seraient constitués de trois composants :
 Source : extrait du rapport précité de la commission « Familles, vulnérabilité, pauvreté »
 
 <!-- p. 193 -->
-<!-- entete-page: - 193 - -->
 
 ## 2. Le principe général posé par le présent article
 
@@ -4504,7 +4314,6 @@ Deux procédures distinctes s’appliqueraient :
 - les départements seraient responsables des expérimentations en faveur des bénéficiaires du RMI, comme ils en ont déjà la faculté avec l’article 142 de la loi de finances pour 20071. D’après l’exposé des motifs du projet de loi, trois changements doivent être relevés : l’ouverture de l’intéressement aux bénéficiaires des contrats insertion – revenu minimum d’activité (CI-RMA) et des contrats d’avenir ; l’amélioration de l’intéressement des bénéficiaires travaillant à temps très partiel, inférieur à un mi-temps ; enfin, la possibilité de transformer en une prestation unique les différentes prestations existantes (prime forfaitaire, prime de retour à l’emploi, allocation de RMI versée aux personnes en emploi). Une partie du coût de ces expérimentions pourrait être prise en charge par l’Etat ;
 
 <!-- p. 194 -->
-<!-- entete-page: - 194 - -->
 
 - l’Etat serait responsable des expérimentations en faveur des bénéficiaires de l’API et supporterait donc seul cette charge.
 
@@ -4527,7 +4336,6 @@ On peut toutefois penser que les conseils généraux tiendront compte, d’une p
 [^1]: 1 Cet article, qui s’inscrit dans le cadre de l’article 37-1 et du quatrième alinéa de l’article 72 de la Constitution, visait à confier aux départements volontaires la responsabilité des politiques en faveur de l’insertion des allocataires du RMI.
 
 <!-- p. 195 -->
-<!-- entete-page: - 195 - -->
 
 Des montants différents pour l’API et pour le RMI
 
@@ -4552,7 +4360,6 @@ a) Le coût global de l’expérimentation
 Les estimations de coût du dispositif varient assez sensiblement suivant les documents considérés. Suivant les interlocuteurs, un surcoût de 1.200, 1.500 euros ou 2.000 euros par an et par bénéficiaire a été évoqué, ce qui ferait osciller le coût de l’expérimentation entre 18 millions d’euros et 36 millions d’euros par an. 1 « Plus de droits et plus de devoirs pour les bénéficiaires des minima sociaux d'insertion », rapport présenté au Premier ministre, décembre 2005. 2 Mission d’audit de modernisation, rapport sur l’allocation de parent isolé, décembre 2006.
 
 <!-- p. 196 -->
-<!-- entete-page: - 196 - -->
 
 D’après les données transmises par les services du Haut commissaire, le budget global de l’expérimentation du RSA stricto sensu (hors aides connexes éventuelles), avoisinerait 27 millions d’euros par an.
 
@@ -4586,7 +4393,6 @@ D’après les données communiquées à votre rapporteur général, les crédit
 - 15 millions d’euros de prise en charge des dispositifs de RSA pour les bénéficiaires du RMI et de l’API ; 1 La dette de l’Etat à l’égard de la sécurité sociale a fortement augmenté au titre de ce dispositif au cours de l’exercice 2006. Elle atteint désormais 409 millions d’euros (au 31 décembre 2006). 2 Cette réforme concerne également les bénéficiaires de l’API, mais on ne dispose pas, à ce stade, d’une analyse détaillée de ses effets sur ceux-ci.
 
 <!-- p. 197 -->
-<!-- entete-page: - 197 - -->
 
 - 10 millions d’euros consacrés à l’accompagnement (mesure pour favoriser le développement de l’offre de garde, l’accompagnement social des personnes…).
 
@@ -4607,7 +4413,6 @@ a) Le surcroît de revenu attendu pour les bénéficiaires
 Le Haut commissaire a précisé de la manière suivante l’impact du dispositif devant la commission des finances de l’Assemblée nationale : « une personne seule au RMI reçoit un peu moins de 400 euros par mois. Si elle se remet à travailler à quart de temps, elle reçoit actuellement, la première année, 514 euros. Dans le nouveau dispositif, elle passera de 514 à 564. Si elle est à mi-temps, elle recevra 740 euros, à trois quarts de temps 916 euros et à plein temps 1.112 euros ».
 
 <!-- p. 198 -->
-<!-- entete-page: - 198 - -->
 
 Les cas-types suivants fournissent une illustration de l’effet du revenu de solidarité active.
 
@@ -4628,7 +4433,6 @@ L’un des éléments essentiels qui expliquent les résistances de certains bé
 A cet égard, le Haut commissaire a indiqué devant la commission des finances de l’Assemblée nationale que les personnes conserveraient le bénéfice des droits connexes tant qu’elles percevraient une fraction de RMI. Dès lors que ces droits connexes s’ajouteraient, le cas échéant, au montant du revenu garanti servant de base au calcul du RSA, des fluctuations du revenu global du bénéficiaire sont susceptibles d’intervenir en cours d’expérimentation, lorsque celui-ci cessera de percevoir une fraction de RMI.
 
 <!-- p. 199 -->
-<!-- entete-page: - 199 - -->
 
 c) Faut-il, à terme, soumettre le RSA à l’impôt sur le revenu ?
 
@@ -4649,7 +4453,6 @@ Il conviendra de préciser que, s’agissant de l’expérimentation du RSA en f
 Par ailleurs, le dossier de presse du ministère mentionne la mise en place, à compter de juillet 2007, d’un comité national d’évaluation des programmes expérimentaux, chargé de suivre la mise en place du RSA.
 
 <!-- p. 200 -->
-<!-- entete-page: - 200 - -->
 
 ## 2. Une généralisation qui pourrait précéder les résultats de l’évaluation
 
@@ -4670,7 +4473,6 @@ Il avait en effet lui-même déposé, avec notre collègue Alain Lambert, une pr
 [^1]: 1 Proposition de loi n° 317 (1999-2000), adoptée par le Sénat le 8 février 2001.
 
 <!-- p. 201 -->
-<!-- entete-page: - 201 - -->
 
 Il salue également la démarche expérimentale prévue par le présent dispositif, qui permettra de tester les options envisageables et d’éviter tout dérapage du système. Cette expérimentation devra être suivie de près, d’autant que le coût potentiel d’un RSA généralisé est très élevé et sans commune mesure avec les crédits relativement modestes mobilisés pour cette expérimentation.
 
@@ -4679,7 +4481,6 @@ Pour autant, il regrette que cette expérimentation se limite aux seuls bénéfi
 ## Décision de la commission : votre commission vous propose d’adopter cet article sans modification.
 
 <!-- p. 202 -->
-<!-- entete-page: - 202 - -->
 
 ARTICLE 9
 
@@ -4698,7 +4499,6 @@ Votre commission des finances, ainsi que le rapporteur spécial de la mission «
 En ce qui concerne la compensation financière, une fraction de la taxe intérieure de consommation sur les produits pétroliers (TIPP), selon les modalités prévues par l’article 59 de la de la loi de finances initiale pour 2004, a été attribuée aux départements.
 
 <!-- p. 203 -->
-<!-- entete-page: - 203 - -->
 
 La compensation des dépenses engendrées par le RMI s’est réalisée dans le
 
@@ -4721,7 +4521,6 @@ C’est dans ce cadre que s’est inscrite l’initiative d’expérimenter des 
 [^1]: 1 « Financement du RMI : sortir de l’impasse par une plus grande responsabilité sur les dépenses », rapport n° 2006 (2006-2007) de l’Observatoire de la décentralisation.
 
 <!-- p. 204 -->
-<!-- entete-page: - 204 - -->
 
 B. LE CHOIX DE L’EXPÉRIMENTATION PAR LES DÉPARTEMENTS : L’ARTICLE 142 DE LA LOI DE FINANCES POUR 2007
 
@@ -4742,7 +4541,6 @@ L’utilité de combiner les articles 37-1 et 72 de la Constitution est apparue 
 [^1]: 1 Pour plus de précision sur les possibilités ouvertes par l’article 142, voir le commentaire de l’article 59 rattaché au rapport spécial « Travail » de notre collègue Serge Dassault (Annexe n° 33 au rapport général, 2006-2007). 2 Rapport n° 86 (2002-2003). 3 Rapport n° 408 (2002-2003).
 
 <!-- p. 205 -->
-<!-- entete-page: - 205 - -->
 
 La possibilité d’expérimenter le transfert d’une compétence par l’article 37-1 de la Constitution, puis d’autoriser les collectivités bénéficiaires à déroger aux règles législatives et réglementaires dans le cadre fixé par la loi est donc une possibilité ouverte par la réforme constitutionnelle, possibilité pour la première fois mise en pratique par l’article 142 précité.
 
@@ -4777,7 +4575,6 @@ A. LES POSSIBILITÉS OFFERTES AUX DÉPARTEMENTS DANS LE CADRE DU RSA
 Le dispositif du RSA, tel que défini au commentaire de l’article 8 du présent projet de loi, a vocation à être expérimenté par les départements, qui sont en quelque sorte « l’espace naturel » de la lutte contre l’exclusion.
 
 <!-- p. 206 -->
-<!-- entete-page: - 206 - -->
 
 Le présent article définit le cadre dans lequel s’inscrit l’expérimentation du revenu de solidarité active (RSA) en faveur des bénéficiaires du RMI.
 
@@ -4796,7 +4593,6 @@ L’exposé des motifs du présent projet précise ainsi que ces dispositions pe
 - d’autre part (2°), les conseils généraux auront la faculté de réserver le bénéfice de l’expérimentation aux personnes résidant ou ayant élu domicile dans le département ou dans une partie du territoire du département, qui connaît des difficultés de retour à l'emploi des bénéficiaires du RMI d’une 1 Loi n° 2006-339 du 23 mars 2006 relative au retour à l’emploi et sur les droits et les devoirs des bénéficiaires de minima sociaux.
 
 <!-- p. 207 -->
-<!-- entete-page: - 207 - -->
 
 importance ou d’une nature particulière, depuis une durée qu’il détermine. Il est précisé que cette durée ne peut excéder six mois ;
 
@@ -4823,7 +4619,6 @@ Ce point appelle trois remarques :
 - enfin, selon les informations fournies à votre rapporteur général, une enveloppe globale d’environ 25 millions d’euros serait prévue, cette enveloppe constituant l’aide de l’Etat. En dehors d’une négociation entre le représentant de l’Etat et le Conseil général, le présent article ne précise pas la manière dont elle serait répartie.
 
 <!-- p. 208 -->
-<!-- entete-page: - 208 - -->
 
 III. LES MODIFICATIONS APPORTÉES À L’ASSEMBLÉE NATIONALE
 
@@ -4842,7 +4637,6 @@ Un troisième amendement complète le contenu du rapport que doivent transmettre
 - d’autre part, que si la personne cumule le bénéfice de l’API et du RMI, le RSA sera mis en œuvre au titre de l’API, donc à la charge de l’Etat.
 
 <!-- p. 209 -->
-<!-- entete-page: - 209 - -->
 
 ## IV. LA POSITION DE VOTRE COMMISSION DES FINANCES
 
@@ -4863,12 +4657,10 @@ Il est cependant évident que le succès de l’expérimentation dépendra étro
 [^1]: 1 Pour plus de précisions, voir le commentaire de l’article 10 du rapport général sur le projet de loi de finances rectificative pour 2006 rapport n° 115 (2006-2007).
 
 <!-- p. 210 -->
-<!-- entete-page: - 210 - -->
 
 ## Décision de la commission : votre commission vous propose d’adopter cet article sans modification.
 
 <!-- p. 211 -->
-<!-- entete-page: - 211 - -->
 
 ARTICLE 10
 
@@ -4891,7 +4683,6 @@ L’allocation de parent isolé (API) ayant déjà fait l’objet de dégagement
 - le nombre d’allocataires croît régulièrement (+ 5,1% en moyenne annuelle), ce qui s’explique par la forte croissance du nombre de familles monoparentales et la forte natalité de ces dernières années. Les deux types d’API connaissent toutefois une évolution divergente : les effectifs d’API longue ont crû de près de 7 % en métropole et de près de 14 % dans les départements d’outre-mer en 2006. En revanche, le nombre d’allocataires d’API courte a connu une baisse significative (- 4%), du fait principalement de l’amélioration de la situation de l’emploi. Au total, en 2006, le nombre de bénéficiaires moyen s’élève à 212.400.
 
 <!-- p. 212 -->
-<!-- entete-page: - 212 - -->
 
 L’activation récente des dépenses d’API
 
@@ -4914,7 +4705,6 @@ Le I du présent article précise que seuls pourraient entrer dans le champ de l
 Cette expérimentation relève des possibilités offertes par l’article 37-1 de la Constitution qui dispose que « la loi et le règlement peuvent comporter, pour un objet et une durée limités, des dispositions à caractère expérimental ». Le VII du présent article précise que cette durée serait de trois ans à compter de la date de publication du décret déterminant la liste des départements participant à l’expérimentation.
 
 <!-- p. 213 -->
-<!-- entete-page: - 213 - -->
 
 Le V prévoit, comme pour les bénéficiaires du RMI qui doivent prendre des engagements précis dans le cadre de leur contrat d’insertion, que des engagements réciproques au regard de l’emploi seraient pris par le bénéficiaire et l’Etat. Ces engagements seraient précisés par voie réglementaire. Il convient de rappeler que les bénéficiaires de l’API, à la différence de ceux du RMI, ne signent pas de contrat d’insertion. A cet égard, le rapport d’audit de modernisation sur l’allocation de parent isolé1 a estimé que l’API, élaborée « dans un objectif et un contexte qui sont aujourd’hui dépassés », devrait faire l’objet d’un renforcement de la démarche d’insertion.
 
@@ -4939,7 +4729,6 @@ De même que pour les bénéficiaires du RSA-RMI, le IV du présent article pré
 [^1]: 1 Mission d’audit de modernisation, rapport sur l’allocation de parent isolé, décembre 2006.
 
 <!-- p. 214 -->
-<!-- entete-page: - 214 - -->
 
 - celles de l’article L. 524-5 du code de la sécurité sociale, relatives au dispositif d’intéressement en faveur des bénéficiaires de l’API qui débutent ou reprennent des activités professionnelles ou des stages de formation ;
 
@@ -4960,7 +4749,6 @@ Le VIII du présent article prévoit que cette expérimentation est évaluée da
 En application de ces dispositions, les départements participant à l’expérimentation doivent adresser chaque année un rapport sur la mise en œuvre de ces expérimentations au représentant de l’Etat dans le département. Le gouvernement doit, par ailleurs, remettre au Parlement, avant la fin de la période d’expérimentation, un rapport d’évaluation de ces dispositifs. Ce mécanisme ne paraît pas adapté en l’espèce, le département ne pilotant pas cette expérimentation : il devrait alors revenir aux services de l’Etat dans le département de préparer ce rapport annuel sur la mise en œuvre des expérimentations au titre de l’API.
 
 <!-- p. 215 -->
-<!-- entete-page: - 215 - -->
 
 Enfin, le IX précise qu’un décret en Conseil d’Etat déterminera les conditions d’application du présent article, notamment les conditions de résidence du bénéficiaire dans les territoires où est mis en œuvre le revenu de solidarité active. Le montant du revenu garanti sera, quant à lui, fixé par décret.
 
@@ -4983,12 +4771,10 @@ Le présent article déclinant le principe défini par l’article 8 du présent
 Il observe toutefois que les modalités d’évaluation de l’expérimentation du RSA en faveur des bénéficiaires de l’API n’apparaissent pas satisfaisantes, dans la mesure où le département ne pilote pas cette expérimentation : il devrait alors revenir aux services de l’Etat dans le département de préparer le rapport annuel sur la mise en œuvre des expérimentations au titre de l’API.
 
 <!-- p. 216 -->
-<!-- entete-page: - 216 - -->
 
 ## Décision de la commission : votre commission vous propose d’adopter cet article ainsi modifié.
 
 <!-- p. 217 -->
-<!-- entete-page: - 217 - -->
 
 ARTICLE 11
 
@@ -5007,7 +4793,6 @@ L’article 11 du présent projet de loi précise donc que les départements où
 - d’autre part, selon le II de l’article 11, 10 nouveaux départements, qui devront transmettre leur candidature au plus tard le 30 septembre 2007, sous la forme d’une délibération motivée. Le 3ème alinéa de l’article prévoit que, si les candidatures excèdent le nombre de dix, les départements seront ceux dont le potentiel fiscal est le moins élevé. Les départements seront donc classés en fonction de ce critère.
 
 <!-- p. 218 -->
-<!-- entete-page: - 218 - -->
 
 ## II. LES MODIFICATIONS APPORTÉES À L’ASSEMBLÉE NATIONALE
 
@@ -5030,7 +4815,6 @@ Ainsi, la version initiale du texte prévoyait de prendre en compte le seul pote
 En effet, le RSA n’a pas pour objet, à ce stade, de régler la question de l’exclusion, mais d’être un outil utile et, en tout état de cause, dont le déploiement mérite une étude sérieuse. En conséquence, il n’était pas souhaitable de trop « réduire l’échantillon », en ne faisant rentrer qu’un certain type de départements. Le deuxième critère retenu, qui est la proportion de bénéficiaires du RMI, devrait donc rendre éligibles des départements qui auraient été exclus par le seul critère du potentiel fiscal, mais dans lesquels il sera très utile de « tester » le RSA.
 
 <!-- p. 219 -->
-<!-- entete-page: - 219 - -->
 
 Sur cet article, votre rapporteur général vous propose un amendement, qui vise à prendre en compte certains départements de la « première vague », c’est-à-dire ceux qui se sont portés volontaires pour l’expérimentation de l’article 142 de la loi de finances pour 2007.
 
@@ -5045,7 +4829,6 @@ Selon votre rapporteur général, ces départements se retrouvent dans une situa
 ## Décision de la commission : votre commission vous propose d’adopter cet article ainsi modifié.
 
 <!-- p. 220 -->
-<!-- entete-page: - 220 - -->
 
 ARTICLE 12 (nouveau)
 
@@ -5066,7 +4849,6 @@ On ne peut donc que souscrire à l’idée qu’un rapport d’étape, qui sera 
 ## Décision de la commission : votre commission vous propose d’adopter cet article sans modification.
 
 <!-- p. 221 -->
-<!-- entete-page: - 221 - -->
 
 ARTICLE 13 (nouveau)
 
@@ -5089,7 +4871,6 @@ Votre rapporteur général est sensible à l’argumentation développée par no
 ## Décision de la commission : votre commission vous propose d’adopter cet article sans modification.
 
 <!-- p. 223 -->
-<!-- entete-page: - 223 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -5114,7 +4895,6 @@ A l’article 3 bis (nouveau), relatif à un rapport sur l’impact de la déduc
 A l’article 4, relatif à la réduction de l’assiette des droits de mutation à titre gratuit et à l’imposition des stocks-options, la commission a adopté, après les interventions de M. Philippe Marini, rapporteur, Mme Nicole Bricq et M. Aymeri de Montesquiou, un premier amendement visant à relever l’abattement au profit des neveux et nièces en matière de droits de mutation à titre gratuit. Après l’intervention de M. Michel Charasse, elle a adopté un second amendement, tendant à appliquer aux donations à terme de biens présents entre époux le régime des droits de mutation par décès.
 
 <!-- p. 224 -->
-<!-- entete-page: - 224 - -->
 
 La commission a adopté deux amendements portant articles additionnels après l’article 4, le premier prévoyant de réserver aux héritiers de défunts sans descendance en ligne directe le tarif et les abattements applicables aux frères et sœurs, et le second, après l’intervention de M. Serge Dassault, prévoyant une actualisation automatique des barèmes et abattements des droits de mutation à titre gratuit.
 
@@ -5133,7 +4913,6 @@ La commission a adopté sans modification l’article 5 bis (nouveau), augmentan
 La commission a adopté, après l’intervention de M. Michel Charasse, un amendement portant article additionnel après l’article 5 ter (nouveau), introduisant un nouveau régime de « résident fiscal temporaire ».
 
 <!-- p. 225 -->
-<!-- entete-page: - 225 - -->
 
 A l’article 6, la commission a adopté un premier amendement visant à ouvrir l’avantage du bénéfice fiscal de la réduction d’ISF au titre de la souscription au capital des PME aux titres participatifs investis dans les coopératives, et un deuxième amendement visant à rendre éligibles à cette même réduction d’ISF les apports en numéraire ou en nature aux groupements fonciers agricoles. Après les interventions de MM. Jean  Arthuis, président, Philippe Adnot, Jean Jacques Jégou, Joël Bourdin et Serge Dassault, la commission a adopté un troisième amendement visant à supprimer le bénéfice de la réduction d’ISF pour les investissements dans des fonds communs de placement à risque, des fonds d’investissement de proximité et des fonds communs de placement dans l’innovation. Le rapporteur général a précisé que cet amendement était un amendement d’appel, dans l’attente d’un dispositif plus satisfaisant en faveur de l’investissement dans les PME.
 
@@ -5152,14 +4931,12 @@ A l’article 11, relatif aux choix des départements pouvant mettre en œuvre l
 La commission a adopté sans modification l’article 12 (nouveau), relatif à une demande de rapport sur l’expérimentation du RSA, et l’article 13 (nouveau), relatif à une demande de rapport sur la prime pour l’emploi.
 
 <!-- p. 226 -->
-<!-- entete-page: - 226 - -->
 
 M. Serge Dassault a alors indiqué que le pouvoir d’achat des salariés ne pouvait augmenter que si le coût de fabrication des produits et le prix des produits n’augmentaient pas. Il s’est donc prononcé en faveur de l’instauration d’une participation obligatoire à hauteur d’un tiers du résultat de l’entreprise après impôt. Il a souligné que cette participation au bénéfice constituerait un facteur de motivation important au sein de l’entreprise. M. Jean Arthuis, président, a estimé qu’une telle disposition serait en effet de nature à encourager la productivité de chaque salarié.
 
 A l’issue de cet examen, la commission a décidé de proposer au Sénat d’adopter le projet de loi en faveur du travail, de l’emploi et du pouvoir d’achat ainsi modifié.
 
 <!-- p. 227 -->
-<!-- entete-page: - 227 - -->
 
 # AUDITION DE MME CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI, ET DE M. MARTIN HIRSCH, HAUT COMMISSAIRE AUX SOLIDARITÉS ACTIVES CONTRE LA PAUVRETÉ
 
@@ -5174,7 +4951,6 @@ Mme Christine Lagarde, ministre de l’économie, des finances et de l’emploi,
 L’article premier, qui exonère de charges et défiscalise les heures supplémentaires, encourage les salariés à aller au-delà de la durée légale du travail. Un salarié payé 1.400 euros nets par mois, qui réaliserait quatre heures supplémentaires par semaine, pourrait gagner 2.500 euros de plus sur l’année. Par ailleurs, les entreprises bénéficieront d’une déduction forfaitaire de cotisations sociales patronales sur chaque heure supplémentaire, déduction qui sera plus avantageuse pour les petites entreprises puisqu’elle s’élèvera à 1,5 euro par heure, contre 0,5 euro pour les grandes entreprises. La ministre a précisé que cette différence compensait l’augmentation anticipée (de 10 % à 25 %) du taux légal de majoration de la rémunération due au titre des quatre premières heures supplémentaires pour les entreprises comprenant au plus vingt salariés au 31 mars 2005. Elle a souligné que le coût de cette disposition était de 6 milliards d’euros en année pleine, mais qu’on devait le considérer comme un investissement dans les capacités de l’économie française.
 
 <!-- p. 228 -->
-<!-- entete-page: - 228 - -->
 
 L’article 2, qui défiscalise le travail des étudiants en élargissant les dispositions actuellement en vigueur, tend à permettre à un jeune de moins de 26 ans d’exercer durant l’année une activité lui offrant un complément de revenu. Le coût de cette mesure est de 40 millions d’euros.
 
@@ -5195,7 +4971,6 @@ Mme Christine Lagarde a déclaré que le coût total du projet de loi serait de 
 M. Martin Hirsch, haut commissaire aux solidarités actives contre la pauvreté, a rappelé que les dernières statistiques de l’Insee font état d’une augmentation sensible de la proportion de personnes pauvres en France soit 12,1 % en 2005 contre 11,7 % l’année précédente, le seuil de pauvreté étant évalué à 830 euros par mois pour une personne seule. Cette augmentation de
 
 <!-- p. 229 -->
-<!-- entete-page: - 229 - -->
 
 0,4 % en un an correspond à un accroissement de 230.000 personnes et porte la population totale concernée à 7 millions.
 
@@ -5212,7 +4987,6 @@ Il est donc préférable de procéder par étapes, en s’appuyant sur les expé
 M. Martin Hirsch a pris comme exemple le cas d’une personne seule, sans enfant, allocataire du RMI à hauteur de 634 euros par mois et dont les revenus passeraient à 839 euros par mois, à la faveur de la reprise d’un travail à mi-temps (soit un gain net de 205 euros). Un an plus tard, cette même personne ne disposerait plus que de 702 euros de revenus mensuels par le simple jeu des règles de cumul, soit un supplément de 70 euros seulement par mois par rapport à sa situation initiale. Pour remédier à ce problème, il conviendrait de définir des barèmes indicatifs simples destinés aux conseils généraux afin de garantir aux publics intéressés qu’ils pourront conserver entre 60 % et 70 % des gains correspondant à une reprise d’activité professionnelle. Cette démarche sera étendue à l’Etat qui procédera de la même façon pour les personnes seules avec enfants, titulaires de l’allocation de parent isolé (API).
 
 <!-- p. 230 -->
-<!-- entete-page: - 230 - -->
 
 Si cette expérimentation donne des résultats satisfaisants, elle sera étendue aux autres minima sociaux, aux travailleurs pauvres et à l’ensemble du territoire national. Dans l’immédiat, l’Etat s’engagera sur un montant de 25 millions d’euros. Au delà de cet effort budgétaire, la puissance publique compte aussi sur la mobilisation des réseaux associatifs, sur le concours de l’ANPE ainsi que sur les caisses d’allocations familiales (Caf).
 
@@ -5225,7 +4999,6 @@ Après avoir confirmé sa pleine adhésion à l’objectif poursuivi par le proj
 Préoccupé par le mode de compensation à la sécurité sociale des exonérations de cotisations sociales que le projet de loi propose de mettre en œuvre, M. Alain Vasselle, rapporteur pour avis, a souligné la grande fragilité actuelle de la situation de la trésorerie de l’Acoss. De fait, le plafond de découvert de 28 milliards d’euros accordé par la loi de financement de la sécurité sociale pour 2007 pourrait être dépassé, en raison notamment de l’impact financier de ces mesures nouvelles que le ministère des finances évalue à 1 milliard d’euros pour les derniers mois de l’année. Par ailleurs, le supplément d’allégements prévu par l’article premier du présent projet de loi risque d’accentuer le déséquilibre affectant d’ores et déjà la compensation des allégements généraux, que la commission des comptes de la sécurité sociale estime à 850 millions d’euros.
 
 <!-- p. 231 -->
-<!-- entete-page: - 231 - -->
 
 Il s’est également demandé si certaines personnes effectuant des heures supplémentaires ne risquent pas de subir une perte de pouvoir d’achat en perdant le bénéfice de prestations versées sous condition de ressources, comme la prime pour l’emploi.
 
@@ -5236,7 +5009,6 @@ S’adressant plus particulièrement à M. Martin Hirsch, M. Alain Vasselle, rap
 En ce qui concerne la répartition du coût du RSA entre l’Etat et les collectivités territoriales, il s’est dit préoccupé par l’absence de disposition contraignante permettant de s’assurer contre le risque d’apparition d’un déséquilibre ultérieur, au détriment de ces dernières. En tout état de cause, la nouvelle procédure d’application de l’article 40 de la Constitution par le Sénat empêcherait la discussion en séance publique d’un amendement visant à garantir un partage de l’effort financier en deux parties égales. Enfin, il a demandé si le gouvernement, à l’occasion de la discussion du présent projet de loi, entend rependre une partie des dispositions de la proposition de loi de Mme Valérie Létard portant réforme des minima sociaux, adoptée par le Sénat le 24 janvier 2007.
 
 <!-- p. 232 -->
-<!-- entete-page: - 232 - -->
 
 M. Martin Hirsch a indiqué que le chiffre de 25 millions d’euros, avancé au titre de l’estimation initiale du coût du RSA, est fondé sur le scénario d’une expérimentation partielle de la mesure portant sur environ 25 % des départements, et sur  un quart de leur territoire.
 
@@ -5257,7 +5029,6 @@ S’agissant de la relation entre la prime pour l’emploi et la défiscalisatio
 M. Philippe Marini, rapporteur général, a jugé que le projet de loi était équilibré et respectait les grands équilibres macroéconomiques. Il s’est interrogé sur la compatibilité de la déduction des intérêts d’emprunt avec le prêt à taux zéro, ainsi que sur le contenu du futur projet de loi sur la modernisation de l’économie, annoncé par le Président de la République.
 
 <!-- p. 233 -->
-<!-- entete-page: - 233 - -->
 
 En réponse, Mme Christine Lagarde a jugé que la déduction des intérêts d’emprunt et le prêt à taux zéro étaient parfaitement compatibles. Elle a, par ailleurs, indiqué que le projet de loi en faveur de la modernisation de l’économie faisait l’objet d’un travail d’équipe avec les deux secrétaires d’Etat et s’inspirerait, notamment, des conclusions de la commission en charge d’un rapport sur la relance de la croissance, présidée par M. Philippe Séguin, Premier président de la Cour des comptes.
 
@@ -5272,7 +5043,6 @@ M. Pierre Bernard-Reymond a approuvé les orientations du projet de loi, notant 
 M. François Marc a fait état de son désaccord avec les orientations du projet de loi, indiquant que les dispositions allaient principalement bénéficier aux hauts revenus et au capital. Il a ainsi rappelé qu’entre 1998 et 2005 le revenu de 90 % des Français avait augmenté de 4,6 %, celui des 1 % des plus riches de 19 %, celui des 0,1 % les plus riches de 32 %, et celui des
 
 <!-- p. 234 -->
-<!-- entete-page: - 234 - -->
 
 0,01 % les plus riches de 42 % selon les données de l’Ecole d’économie de Paris. Il a estimé que les dispositions du projet de loi renforceraient cette tendance.
 
@@ -5293,7 +5063,6 @@ M. Jean Arthuis, président, a mis en lumière la crainte de certains contribuab
 En réponse à M. André Ferrand, Mme Christine Lagarde a noté que plusieurs contribuables avaient déjà exprimé le souhait de regagner la France, relevant que la meilleure garantie serait une inscription dans la Constitution de la règle du « bouclier fiscal », ce qui lui donnerait la même force que la décision de la Cour constitutionnelle fédérale allemande. En ce qui concerne la participation des anciens élèves, assujettis à l’ISF, au développement des établissements scolaires français à l’étranger, elle a noté que seuls les établissements d’enseignement supérieur étaient visés par le dispositif.
 
 <!-- p. 235 -->
-<!-- entete-page: - 235 - -->
 
 En réponse à Mme Marie-France Beaufils, elle a indiqué que le choix du gouvernement n’avait pas été de s’appuyer sur une forte hausse du SMIC, mais de privilégier la revalorisation du travail.
 
@@ -5308,7 +5077,6 @@ En réponse à M. Eric Doligé, elle a indiqué qu’en cas de restructuration d
 En réponse à M. Pierre Bernard-Reymond, M. Martin Hirsch a déclaré qu’il réfléchissait à l’impôt négatif, qui constituait une piste prometteuse.
 
 <!-- p. 237 -->
-<!-- entete-page: — 237 — -->
 
 TABLEAU  COMPARATIF
 
@@ -5341,7 +5109,6 @@ TABLEAU  COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: — 238 — -->
 
 <!-- tableau id=p238-t088 pages=238 -->
 | en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -5355,7 +5122,6 @@ TABLEAU  COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: — 239 — -->
 
 <!-- tableau id=p239-t088 pages=239 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -5376,7 +5142,6 @@ TABLEAU  COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: — 240 — -->
 
 <!-- tableau id=p240-t088 pages=240 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -5391,7 +5156,6 @@ TABLEAU  COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: — 241 — -->
 
 <!-- tableau id=p241-t088 pages=241 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission |
@@ -5408,7 +5172,6 @@ TABLEAU  COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: — 242 — -->
 
 <!-- tableau id=p242-t088 pages=242 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission | Propositions de la Commission |
@@ -5436,7 +5199,6 @@ TABLEAU  COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: — 243 — -->
 
 <!-- tableau id=p243-t088 pages=243-244 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -5458,10 +5220,8 @@ TABLEAU  COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: — 244 — -->
 
 <!-- p. 245 -->
-<!-- entete-page: — 245 — -->
 
 Texte en vigueur
 
@@ -5490,7 +5250,6 @@ Ce montant est majoré :
 a) du montant des charges déduites en application des articles 163 unvicies et 163 duovicies ainsi
 
 <!-- p. 246 -->
-<!-- entete-page: — 246 — -->
 
 <!-- tableau id=p246-t088 pages=246 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -5502,7 +5261,6 @@ a) du montant des charges déduites en application des articles 163 unvicies et 
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: — 247 — -->
 
 Texte en vigueur
 
@@ -5531,7 +5289,6 @@ I. - Afin d'inciter au retour à l'emploi ou au maintien de l'activité, il est 
 a) Des traitements et salaires définis à l'article 79 à l'exclusion des allocations chômage et de préretraite et des indemnités et rémunérations mentionnées au 3º du II de l'article L. 136-2 du code de la sécurité sociale ;
 
 <!-- p. 248 -->
-<!-- entete-page: — 248 — -->
 
 <!-- tableau id=p248-t088 pages=248-252 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -5612,10 +5369,8 @@ a) Des traitements et salaires définis à l'article 79 à l'exclusion des alloc
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: — 252 — -->
 
 <!-- p. 253 -->
-<!-- entete-page: — 253 — -->
 
 <!-- tableau id=p253-t088 pages=253 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -5632,7 +5387,6 @@ a) Des traitements et salaires définis à l'article 79 à l'exclusion des alloc
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: — 254 — -->
 
 <!-- tableau id=p254-t088 pages=254-255 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -5652,10 +5406,8 @@ a) Des traitements et salaires définis à l'article 79 à l'exclusion des alloc
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: — 255 — -->
 
 <!-- p. 256 -->
-<!-- entete-page: — 256 — -->
 
 Texte en vigueur
 
@@ -5680,7 +5432,6 @@ Ce coefficient maximal de 0,281 est également applicable aux groupements d'empl
 IV. - Dans les professions dans lesquelles le paiement des congés des salariés et des charges sur les indemnités de congés est mutualisé entre les employeurs affiliés aux caisses de compensation prévues à l'article L. 223-16 du code du travail, le montant de la réduction déterminée selon les modalités prévues au III est majoré d'un taux fixé par décret. La réduction prévue au présent article n'est pas applicable aux cotisations dues au titre de ces indemnités par lesdites caisses de compensation.
 
 <!-- p. 257 -->
-<!-- entete-page: — 257 — -->
 
 <!-- tableau id=p257-t088 pages=257 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par | l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission | Propositions de la Commission |  |
@@ -5700,7 +5451,6 @@ IV. - Dans les professions dans lesquelles le paiement des congés des salariés
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: — 258 — -->
 
 Texte en vigueur
 
@@ -5737,7 +5487,6 @@ I. - Les gains et rémunérations, au sens de l’article L. 242-1 ou de l’art
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: — 259 — -->
 
 Texte en vigueur
 
@@ -5764,7 +5513,6 @@ III. - L’exonération prévue au I est applicable, pour une durée de douze mo
 IV. - L’employeur qui remplit les conditions fixées ci-dessus en fait la déclaration par écrit à la direction
 
 <!-- p. 260 -->
-<!-- entete-page: — 260 — -->
 
 <!-- tableau id=p260-t088 pages=260-262 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -5800,10 +5548,8 @@ IV. - L’employeur qui remplit les conditions fixées ci-dessus en fait la déc
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: — 262 — -->
 
 <!-- p. 263 -->
-<!-- entete-page: — 263 — -->
 
 Texte en vigueur
 
@@ -5828,7 +5574,6 @@ L’exonération applicable aux contrats et actions mentionnés au premier alin�
 Le montant de l’exonération est égal à celui des cotisations afférentes à la fraction de la rémunération n’excédant pas le produit du salaire minimum de croissance par le nombre d’heures rémunérées, dans la limite de la durée légale du travail calculée sur le mois, ou, si elle est inférieure, la durée conventionnelle applicable dans l’établissement.
 
 <!-- p. 264 -->
-<!-- entete-page: — 264 — -->
 
 Texte en vigueur
 
@@ -5865,7 +5610,6 @@ V ter (nouveau).– Le sixième alinéa de l’article L. 981-6 du code du
 Il est subordonné au respect par l’employeur des obligations mises à sa charge par le présent chapitre. Un décret en Conseil d’Etat fixe les conditions dans lesquelles le bénéfice de l’exonération peut être retiré en cas de manquement à ces
 
 <!-- p. 265 -->
-<!-- entete-page: — 265 — -->
 
 <!-- tableau id=p265-t088 pages=265-268 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -5911,10 +5655,8 @@ Il est subordonné au respect par l’employeur des obligations mises à sa char
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: — 268 — -->
 
 <!-- p. 269 -->
-<!-- entete-page: — 269 — -->
 
 <!-- tableau id=p269-t088 pages=269 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission | Propositions de la Commission |
@@ -5926,7 +5668,6 @@ Il est subordonné au respect par l’employeur des obligations mises à sa char
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: — 270 — -->
 
 <!-- tableau id=p270-t088 pages=270 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -5944,7 +5685,6 @@ Il est subordonné au respect par l’employeur des obligations mises à sa char
 III. - Les régimes dérogatoires institués par les I et II du présent article prennent fin le 31 décembre 2008, même en l'absence de conventions ou d'accords collectifs prévus par les articles L. 212-5 et L. 227-1 du code du travail applicables à l'entreprise ou à l'unité économique et sociale. A compter du 1er janvier 2009, les dispositions des articles L. 212-5 et L. 212-6 du même code sont applicables à
 
 <!-- p. 271 -->
-<!-- entete-page: — 271 — -->
 
 <!-- tableau id=p271-t088 pages=271 -->
 | Texte en vigueur › ___ | Texte du projet de loi › ___ | Texte adopté par l’Assemblée nationale › ___ | Propositions | de la Commission › ___ | de la Commission | de la Commission |  |
@@ -5961,7 +5701,6 @@ III. - Les régimes dérogatoires institués par les I et II du présent article
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: — 272 — -->
 
 <!-- tableau id=p272-t088 pages=272-280 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6058,10 +5797,8 @@ III. - Les régimes dérogatoires institués par les I et II du présent article
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: — 280 — -->
 
 <!-- p. 281 -->
-<!-- entete-page: — 281 — -->
 
 <!-- tableau id=p281-t088 pages=281 -->
 | Texte en vigueur › ___ |  | Texte du projet de loi › ___ | Texte adopté par l’Assemblée nationale › ___ | Propositions de la Commission › ___ |
@@ -6090,7 +5827,6 @@ III. - Les régimes dérogatoires institués par les I et II du présent article
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: — 282 — -->
 
 <!-- tableau id=p282-t088 pages=282 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6107,7 +5843,6 @@ III. - Les régimes dérogatoires institués par les I et II du présent article
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: — 283 — -->
 
 <!-- tableau id=p283-t088 pages=283 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission |
@@ -6124,7 +5859,6 @@ III. - Les régimes dérogatoires institués par les I et II du présent article
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: — 284 — -->
 
 <!-- tableau id=p284-t088 pages=284-285 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6144,10 +5878,8 @@ III. - Les régimes dérogatoires institués par les I et II du présent article
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: — 285 — -->
 
 <!-- p. 286 -->
-<!-- entete-page: — 286 — -->
 
 <!-- tableau id=p286-t088 pages=286 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi |  | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6161,7 +5893,6 @@ III. - Les régimes dérogatoires institués par les I et II du présent article
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: — 287 — -->
 
 <!-- tableau id=p287-t088 pages=287-289 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6198,10 +5929,8 @@ III. - Les régimes dérogatoires institués par les I et II du présent article
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: — 289 — -->
 
 <!-- p. 290 -->
-<!-- entete-page: — 290 — -->
 
 <!-- tableau id=p290-t088 pages=290 -->
 | Texte en vigueur |  | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6218,7 +5947,6 @@ III. - Les régimes dérogatoires institués par les I et II du présent article
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: — 291 — -->
 
 <!-- tableau id=p291-t088 pages=291 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6234,7 +5962,6 @@ III. - Les régimes dérogatoires institués par les I et II du présent article
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: — 292 — -->
 
 Texte en vigueur
 
@@ -6265,7 +5992,6 @@ années à compter de la cessation des hostilités, par faits de guerre suivant 
 8º Des sapeurs-pompiers profes-sionnels ou volontaires décédés en opération de secours, cités à l'ordre de la Nation.
 
 <!-- p. 293 -->
-<!-- entete-page: — 293 — -->
 
 <!-- tableau id=p293-t088 pages=293 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6284,7 +6010,6 @@ années à compter de la cessation des hostilités, par faits de guerre suivant 
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: — 294 — -->
 
 Texte en vigueur
 
@@ -6311,7 +6036,6 @@ Article 990 I
 I. - Lorsqu'elles n'entrent pas dans le champ d'application de l'article 757 B, les sommes, rentes ou valeurs quelconques dues directement ou indirectement par un ou plusieurs organismes d'assurance et assimilés, à raison du décès de l'assuré, sont assujetties à un prélèvement de 20 % à concurrence de la part revenant à chaque bénéficiaire de ces sommes, rentes ou valeurs correspondant à la fraction rachetable des contrats et des primes versées au titre de la fraction non rachetable des contrats autres que ceux mentionnés au 1º du I de l'article 199 septies et que ceux mentionnés aux articles 154 bis, 885 J et au 1º de l'article 998 et souscrits dans le cadre d'une activité professionnelle, diminuée d'un abattement de
 
 <!-- p. 295 -->
-<!-- entete-page: — 295 — -->
 
 <!-- tableau id=p295-t088 pages=295 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6328,7 +6052,6 @@ I. - Lorsqu'elles n'entrent pas dans le champ d'application de l'article 757 B, 
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: — 296 — -->
 
 Texte en vigueur
 
@@ -6353,7 +6076,6 @@ I. - 1. Sous réserve des dispositions propres aux bénéfices industriels et co
 Toutefois, en cas d'intervention d'un événement exceptionnel dans la situation personnelle, familiale ou professionnelle des contribuables, le
 
 <!-- p. 297 -->
-<!-- entete-page: — 297 — -->
 
 Texte en vigueur
 
@@ -6378,7 +6100,6 @@ franchissement de la limite précitée est apprécié par référence à la moye
 Le gain retiré de la cession ou de l'apport d'une créance qui trouve son origine dans une clause contractuelle de complément de prix visée au premier alinéa est imposé dans les mêmes conditions au titre de l'année de la cession
 
 <!-- p. 298 -->
-<!-- entete-page: — 298 — -->
 
 Texte en vigueur
 
@@ -6405,7 +6126,6 @@ ou de l'apport.
 II. - Les dispositions du I sont
 
 <!-- p. 299 -->
-<!-- entete-page: — 299 — -->
 
 <!-- tableau id=p299-t088 pages=299 -->
 | Texte en vigueur | Texte du projet de loi |  | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6424,7 +6144,6 @@ II. - Les dispositions du I sont
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: — 300 — -->
 
 Texte en vigueur
 
@@ -6459,7 +6178,6 @@ II. - Le bénéfice de l'abattement prévu au 1 du I est subordonné au respect 
 2º La société dont les actions, parts ou droits sont cédés :
 
 <!-- p. 301 -->
-<!-- entete-page: — 301 — -->
 
 <!-- tableau id=p301-t088 pages=301-305 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6502,10 +6220,8 @@ II. - Le bénéfice de l'abattement prévu au 1 du I est subordonné au respect 
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: — 305 — -->
 
 <!-- p. 306 -->
-<!-- entete-page: — 306 — -->
 
 <!-- tableau id=p306-t088 pages=306 -->
 | Texte en vigueur › ___ |  | Texte du projet de loi › ___ | Texte adopté par l’Assemblée nationale › ___ | Texte adopté par l’Assemblée nationale | Propositions de la Commission › ___ |
@@ -6526,7 +6242,6 @@ II. - Le bénéfice de l'abattement prévu au 1 du I est subordonné au respect 
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: — 307 — -->
 
 <!-- tableau id=p307-t088 pages=307-309 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6552,12 +6267,10 @@ II. - Le bénéfice de l'abattement prévu au 1 du I est subordonné au respect 
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: — 309 — -->
 
 f) De tous revenus qui entrent dans la catégorie des bénéfices industriels et commerciaux, des bénéfices non commerciaux ou des bénéfices agricoles
 
 <!-- p. 310 -->
-<!-- entete-page: — 310 — -->
 
 <!-- tableau id=p310-t088 pages=310 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions | de la Commission |
@@ -6575,7 +6288,6 @@ f) De tous revenus qui entrent dans la catégorie des bénéfices industriels et
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: — 311 — -->
 
 <!-- tableau id=p311-t088 pages=311-319 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6657,10 +6369,8 @@ f) De tous revenus qui entrent dans la catégorie des bénéfices industriels et
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: — 319 — -->
 
 <!-- p. 320 -->
-<!-- entete-page: — 320 — -->
 
 Texte en vigueur
 
@@ -6691,7 +6401,6 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 \7. Les gains retirés des cessions à titre onéreux de valeurs mobilières, droits sociaux et titres assimilés qui n'excèdent pas le seuil fixé par le 1 du I de l'article 150-0 A ne sont pas pris en compte pour la détermination du droit à
 
 <!-- p. 321 -->
-<!-- entete-page: — 321 — -->
 
 <!-- tableau id=p321-t088 pages=321 -->
 | Texte en vigueur | Texte du projet de loi | Texte | adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6712,7 +6421,6 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: — 322 — -->
 
 <!-- tableau id=p322-t088 pages=322-326 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6769,10 +6477,8 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: — 326 — -->
 
 <!-- p. 327 -->
-<!-- entete-page: — 327 — -->
 
 <!-- tableau id=p327-t088 pages=327-328 -->
 |  | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6801,10 +6507,8 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: — 328 — -->
 
 <!-- p. 329 -->
-<!-- entete-page: — 329 — -->
 
 <!-- tableau id=p329-t088 pages=329-330 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6840,10 +6544,8 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: — 330 — -->
 
 <!-- p. 331 -->
-<!-- entete-page: — 331 — -->
 
 <!-- tableau id=p331-t088 pages=331 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |  |
@@ -6862,7 +6564,6 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: — 332 — -->
 
 <!-- tableau id=p332-t088 pages=332-335 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6896,10 +6597,8 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: — 335 — -->
 
 <!-- p. 336 -->
-<!-- entete-page: — 336 — -->
 
 <!-- tableau id=p336-t088 pages=336 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6917,7 +6616,6 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: — 337 — -->
 
 <!-- tableau id=p337-t088 pages=337 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6938,7 +6636,6 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: — 338 — -->
 
 <!-- tableau id=p338-t088 pages=338 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6959,7 +6656,6 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: — 339 — -->
 
 <!-- tableau id=p339-t088 pages=339 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6978,7 +6674,6 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: — 340 — -->
 
 <!-- tableau id=p340-t088 pages=340 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -6994,7 +6689,6 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: — 341 — -->
 
 <!-- tableau id=p341-t088 pages=341-344 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -7024,10 +6718,8 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: — 344 — -->
 
 <!-- p. 345 -->
-<!-- entete-page: — 345 — -->
 
 <!-- tableau id=p345-t088 pages=345 -->
 | Texte en vigueur | Texte du projet de loi | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -7041,7 +6733,6 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: — 346 — -->
 
 <!-- tableau id=p346-t088 pages=346 -->
 | Texte | en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -7057,7 +6748,6 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: — 347 — -->
 
 <!-- tableau id=p347-t088 pages=347-351 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -7113,10 +6803,8 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: — 351 — -->
 
 <!-- p. 352 -->
-<!-- entete-page: — 352 — -->
 
 <!-- tableau id=p352-t088 pages=352 -->
 | Texte en vigueur |  | Texte du projet de loi | Texte du projet de loi |  | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -7134,7 +6822,6 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: — 353 — -->
 
 <!-- tableau id=p353-t088 pages=353-355 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -7177,10 +6864,8 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: — 355 — -->
 
 <!-- p. 356 -->
-<!-- entete-page: — 356 — -->
 
 <!-- tableau id=p356-t088 pages=356 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission |
@@ -7205,7 +6890,6 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: — 357 — -->
 
 <!-- tableau id=p357-t088 pages=357 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission | Propositions de la Commission | Propositions de la Commission |  |
@@ -7229,7 +6913,6 @@ c) Des cotisations ou primes déduites en application de l'article 163 quatervic
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: — 358 — -->
 
 <!-- tableau id=p358-t088 pages=358 -->
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la Commission |

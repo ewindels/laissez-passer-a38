@@ -153,7 +153,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Plan de relance
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -176,7 +175,6 @@ Cette mission est structurée autour de trois programmes, dont la direction du b
 Le programme 362 « Écologie » retrace les crédits qui contribuent à la transition écologique de l’économie pour générer une croissance durable et juste. À ce titre, il porte un grand plan de rénovation énergétique des bâtiments, ciblant tant le bâti public que les logements privés, le logement social ou les locaux de très petites entreprises (TPE) et petites et moyennes entreprises (PME). L’évolution des modes de transport constitue également un enjeu central, qui se traduit par des moyens sans précédent au sein des actions relatives aux infrastructures et mobilités vertes, ainsi qu’aux technologies vertes, avec des mesures d’investissement en infrastructures, de soutien à la transformation des filières ferroviaires, automobile et aéronautique, et à la demande en véhicules propres. Ce programme porte une ambition renouvelée pour limiter l’impact écologique de l’activité humaine, qu’il s’agisse de la mer, de la biodiversité et de l’artificialisation des sols, de la décarbonation de l’industrie, ou de l’accélération de la transition agricole.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 Le programme 363 « Compétitivité » a pour ambition de servir la reconquête de la compétitivité et de la résilience économique et technologique de la France. Cela passe en particulier par le renforcement de la compétitivité des entreprises : au-delà des baisses d’impôt de production, sont déployées des mesures de financement des entreprises et de soutien au développement d’activités industrielles, notamment dans des secteurs stratégiques, sur l’ensemble du territoire français, avec un impact direct attendu sur l’emploi ; le soutien à l’export est par ailleurs amplifié, en particulier auprès des PME et des entreprises de taille intermédiaire (ETI). Cette compétitivité est également renforcée par la préservation d’emplois de recherche et développement, ainsi que par le soutien de secteurs clés tels que le spatial ou la culture. La modernisation de l’État et la mise à niveau numérique de ses services, centraux et déconcentrés, autant que des services des collectivités, constituent un autre axe fort d’intervention. Le programme 364 « Cohésion » a pour objectif de garantir l’équité sociale et territoriale : les Outre-mer, les territoires ruraux, les quartiers prioritaires des villes, les petites, moyennes et grandes villes, les métropoles et les territoires insulaires font l’objet d’un ensemble de mesures dédiés aux besoins propres de chacun tout en bénéficiant également de dispositifs transversaux. Il s’agit d’une solidarité au sens large, qui intègre un objectif de cohésion sociale. De nombreuses mesures sont ainsi mises en place au soutien de l’emploi, de la formation professionnelle et de l’insertion sur l’ensemble du territoire, en particulier en faveur des jeunes : ce soutien prend la forme de mesures généralisées, telles que des dispositifs d’activité partielle ou d’aide à la formation, mais aussi ciblées, avec une attention particulière portée sur les jeunes (à l’instar de la primes d’apprentissage dans le cadre du plan 1 jeune, 1 solution) et sur l’insertion professionnelle des personnes handicapées. Le soutien aux plus précaires fait par ailleurs l’objet d’une action spécifique. Si la responsabilité des trois programmes est centralisée sous l’autorité du ministre de l’Économie, des Finances et de la Relance, la mise en œuvre effective des mesures qu’ils portent relève in fine des services prescripteurs de la dépense. À ce titre, les différents ministères associés à la définition des dispositifs et à leur pilotage ont joué un rôle majeur, tout comme les opérateurs impliqués dans la mise en œuvre du plan ; l’échelon territorial a par ailleurs été mobilisé pour assurer la mise en œuvre d’une part importante des mesures en répondant au mieux aux besoins identifiés localement. Afin de garantir le déploiement rapide des dispositifs de relance, des délégations de gestion ont été établies entre les responsables de programme et les acteurs de la dépense, selon des modalités permettant à la fois d’exécuter les crédits de façon fluide, pour un impact rapide, et de rendre compte de l’utilisation des crédits, pour une traçabilité fine.
 
@@ -189,7 +187,6 @@ Depuis 2023, aucune autorisation d’engagement nouvelle n’est ouverte sur la 
 Au 31 décembre 2023, la mission Plan de relance affiche un taux d’exécution de l’ordre de 98 % de ses engagements et 86 % de ses décaissements depuis son lancement, parfaitement conforme à son objectif initial de célérité de déploiement.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -219,7 +216,6 @@ Le taux d’exécution en AE reflète la dynamique de clôture des engagements i
 En CP, elle s’est caractérisée par une exécution globalement conforme aux crédits ouverts en LFI. Néanmoins, il ressort une sous-consommation des crédits disponibles, y compris crédits ouverts par reports, notamment sur les programmes 362 « Écologie » et 363 « Compétitivité ». Ces sous-exécutions s’expliquent par un étalement dans le temps de la trajectoire de certains dispositifs structurants (décarbonation de l’industrie, mobilité du quotidien, stratégie hydrogène-projets européens, industrie du futur, relocalisations, dotation aux fonds régionaux d’investissement), pour diverses raisons, à commencer par la nature pluriannuelle des décaissements, mais aussi l’intervention de tiers dans le déploiement des dispositifs, notamment des collectivités territoriales, mais aussi des difficultés d’approvisionnement ou des tensions liées au contexte économique et géopolitique qui ont conduit les bénéficiaires à reprioriser leurs projets d’investissement. La mission Plan de relance affiche désormais une exécution de l’ordre de 98 % de ses engagements et 86 % de ses décaissements depuis son lancement, parfaitement conforme à son objectif initial de célérité de déploiement.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 ##### OBJECTIF 2 : Soutenir et transformer l'économie française
 
@@ -264,7 +260,6 @@ Le Comité d’évaluation du plan France Relance, dans son rapport final publi�
 - s’agissant de la décarbonation de l’industrie, le montant de la subvention rapportée à la tonne de carbone évitée a été un critère prépondérant dans la décision d’attribution de l’aide ; une augmentation des investissements et une réduction d’émissions, de l’ordre de 15 000 tonnes par établissement seraient attribuables à l’octroi de l’aide.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -303,7 +298,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -363,10 +357,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -424,7 +416,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 362 : Écologie
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -441,7 +432,6 @@ La rénovation énergétique constitue une première action majeure. Elle passe 
 La relance de l’investissement dans les infrastructures et mobilités vertes constitue un autre axe central de la relance de l’économie et de sa transformation vers une économie moins carbonée. Les infrastructures moins polluantes sont ainsi encouragées, avec une attention particulière portée sur les mobilités du quotidien : aménagements de réseaux cyclables, soutien au secteur ferroviaire et développement de transports collectifs constituent les trois piliers des nouvelles infrastructures financées dans le cadre du plan de relance. Le développement de la part modale des modes alternatifs à la route constitue un objectif en soi qui fait l’objet d’un suivi dédié. En outre, l’achat de véhicules propres est soutenu de façon accrue, grâce au bonus automobile et à la prime à la conversion. L’effort de renouvellement du parc automobile de l’État engagé dès 2020 est également amplifié et poursuivi sur ce programme (police nationale, gendarmerie, pénitentiaire et douanes), afin qu’il soit moins polluant. Il est attendu de l’ensemble de ces mesures une accélération de la réduction des émissions moyennes de CO2 des véhicules neufs. Par ailleurs, pour répondre au besoin du maintien en bon état des écosystèmes terrestres, littoraux, maritimes et aquatiques, de manière à permettre aux territoires de s’adapter aux effets du changement climatique et d’être plus résilients, le programme « Écologie » intervient en faveur de la biodiversité et de la lutte contre l’artificialisation des sols. Cette action a pour objectif de réaliser des opérations de réparation écologique et d’aider les territoires et les filières dans leur transition écologique. Ces projets peuvent comprendre l’adaptation d’infrastructures routières et ferroviaires, des conurbations ou des barrages, des actions de désimperméabilisation et de désartificialisation. Un fonds en particulier finance des opérations de recyclage des friches urbaines et industrielles. L’objectif de cette action est également d’aider les collectivités locales à construire plus dense en versant une prime aux maires accordant des permis de construire permettant de limiter l’artificialisation et l’étalement urbain. Si l’Outre-mer peut bénéficier de l’ensemble des mesures, une partie des moyens de cette action est spécifiquement consacrée à l’Outre-mer, au titre du renforcement des infrastructures antisismiques aux Antilles (en priorité les hôpitaux et bâtiments publics), ou encore de la modernisation des réseaux d’eau.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 Dans un contexte où les enjeux environnementaux et climatiques sont majeurs pour notre agriculture, il importe également d’accélérer la transition de notre modèle agricole vers des systèmes plus résilients : l’importance de notre souveraineté alimentaire, qui se traduit notamment par le plan protéines, ou encore les demandes pour des produits locaux, qui se retrouvent dans le développement d’une alimentation saine, sûre, durable, de qualité et locale dans les cantines scolaires des petites communes, ou encore au travers des projets alimentaires territoriaux (PAT), n’ont fait que confirmer ce besoin. L’effort d’investissement dans le renouvellement des agro-équipements ainsi que sur le secteur forestier vise à contribuer à une modernisation et une transformation durable du secteur ainsi qu’à la réduction de la pollution. Une attention particulière est enfin portée sur l’élevage et le bien-être animal. Le renforcement de la performance environnementale et sociale du secteur agricole s’étend aux activités de pêche et de culture marine, avec des mesures spécifiques intégrées à une action dédiée à la mer. Celle-ci vise également à soutenir le développement de solutions vertueuses dans l’ensemble des dimensions du développement durable, par une action ciblée sur la modernisation d’infrastructures et d’équipements portuaires ainsi que la flotte de navires des affaires maritimes. Enfin, les moyens déployés par ce programme ont pour objectif d’appuyer le développement d’énergies et de technologies vertes : la stratégie hydrogène incarne cet investissement dans les énergies de demain ; cet appui se traduit aussi par le soutien apporté à des filières stratégiques telles que le nucléaire, l’aéronautique et l’automobile. L’accompagnement des entreprises dans la transition écologique passe aussi par la décarbonation de l’industrie, avec un accompagnement dans l’électrification et la transition vers l’utilisation de procédés moins énergivores par le biais d’appels à projets, ou encore le soutien à l’économie circulaire et aux circuits courts.
 
@@ -468,7 +458,6 @@ Dans un contexte où les enjeux environnementaux et climatiques sont majeurs pou
 ##### INDICATEUR 5.1 : Émissions moyennes de CO2 des véhicules neufs
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -496,7 +485,6 @@ Les taux de consommation présentés correspondent au rapport du montant exécut
 En propos liminaire, il est rappelé que l’exécution réelle constatée en 2023 se situe nécessairement en écart à la ressource totale ouverte sur le programme, compte tenu de la spécificité des modalités de gestion de la mission et du choix politique qui a été fait d’ouvrir massivement les crédits de paiement dès 2021-2022 afin de ne pas entraver le bon déploiement du Plan. La programmation initiale en CP était fondée sur les besoins exprimés par les ministères à partir de prévisions qui permettaient alors d’escompter un rythme très soutenu de réalisation des projets de relance. Toutefois, dans un contexte notamment marqué par des tensions sur les approvisionnements, la réalisation par les ministères de certaines mesures ayant été plus longue que prévu, une sous-consommation a été observée en CP.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 #### OBJECTIF 2 – Assurer la transition énergétique des bâtiments publics
 
@@ -528,7 +516,6 @@ La rénovation thermique des bâtiments publics financée par le plan de relance
 \3. installation et changement de dispositifs électriques et d’éclairage, favorisant les baisses de consommations d’énergie. La prévision d’économie d’énergie attendue a été estimée de manière prudente. Fin 2021, l’ensemble des projets a été validé. Elle est maintenue en 2022 et 2023, la réalisation des chantiers ne conduisant pas à réviser à la baisse les objectifs.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 Les cibles 2024 sont également maintenues au même niveau que les prévisions 2023, dans la logique du programme qui repose sur des prévisions correspondant aux résultats attendus une fois l’ensemble des opérations réalisées. Le respect de ces objectifs fait l’objet d’un suivi par la direction de l’immobilier de l’État et les préfets de région au travers de l’outil de suivi, mais également dans le cadre du dispositif du suivi renforcé pour accompagner les projets complexes à enjeux.
 
@@ -561,7 +548,6 @@ En complément de l’achèvement de la transformation du crédit d’impôt tra
 En 2023, la valeur de l’indicateur couvre les bonus « sortie de passoire thermique » validés dans le cadre de la prime forfaitaire MaPrimeRénov’, de l’aide MaPrimeRénov’ « Sérénité » et de l’aide MaPrimeRénov’ « Copropriétés ». Cette valeur sous-estime le nombre de logements sortis de passoire thermique grâce aux aides MaPrimeRénov’ car le bonus « sortie de passoire thermique » n’est pas systématiquement sollicité par les ménages concernés à l’appui d’un audit avant travaux. Depuis 2023, la mise en place d’une collecte des étiquettes DPE avant travaux disponibles dans le cadre des forfaits « MaPrimeRénov’ » permet de renforcer le suivi du parc des passoires thermiques et de l’indicateur 3.1.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 #### OBJECTIF 4 – Développer la part des modes alternatifs à la route
 
@@ -611,7 +597,6 @@ Le transport intérieur de voyageurs, toujours largement dominé par le transpor
 - La reprise du transport collectif urbain est plus forte en Île-de-France (+26,8 %) qu’en province (+14,9 %).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 Le transport terrestre de marchandises s’élève à 338 milliards de tonnes-kilomètres en 2022, soit à peu près autant qu’en 2021 (-0,3 %). L’activité est stable dans le transport routier par poids lourds tandis qu’elle se replie dans les transports ferroviaire et fluvial. Les parts modales sont proches de celles de 2021 : 87,6 % du fret est transporté par poids lourds, 10,4 % par train et 2 % par voie fluviale. Pour l’année 2023, les données sont en attente de la publication du bilan annuel des transports. Les chiffres présentés sont des estimations de la DGITM.
 
@@ -644,7 +629,6 @@ Les chiffres portés dans le tableau s’entendent par rapport à la norme WLPT 
 Ces trois dernières années ont été marquées par une forte baisse des émissions moyennes de CO2 des voitures particulières neuves grâce d’une part, au durcissement du barème du malus, visant à maintenir son effet incitatif (baisse de son seuil de déclenchement de 5 g/km par an et relèvement de son plafond de montant de 10 000 € par an), et, d’autre part, à l’application de l’objectif européen contraignant de réduction des émissions moyennes de CO2 des voitures particulières neuves s’appliquant aux constructeurs automobiles qui ont, combinés aux aides mises en place, entraîné notamment une forte augmentation des ventes de véhicules électrifiés.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 ## Présentation des crédits
 
@@ -711,7 +695,6 @@ Ces trois dernières années ont été marquées par une forte baisse des émiss
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -743,7 +726,6 @@ Ces trois dernières années ont été marquées par une forte baisse des émiss
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 <!-- tableau id=p027-t136 pages=27 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -798,7 +780,6 @@ Ces trois dernières années ont été marquées par une forte baisse des émiss
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -841,7 +822,6 @@ Ces trois dernières années ont été marquées par une forte baisse des émiss
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 ## Justification au premier euro
 
@@ -890,7 +870,6 @@ Ces trois dernières années ont été marquées par une forte baisse des émiss
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p030-t171 pages=30 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -924,7 +903,6 @@ Ces trois dernières années ont été marquées par une forte baisse des émiss
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 ### Justification par action
 
@@ -965,7 +943,6 @@ L’action rénovation énergétique regroupe les dépenses du plan de relance e
 Le dispositif, qui a pris fin en janvier 2023, était opéré par le réseau des Chambres de Commerce et d’Industrie (CCI) et des Chambres des Métiers de l’Artisanat (CMA). Le dispositif a été doté en 2021 de 15 M€ en AE et 12 M€ en CP. Il visait à la réalisation d’actions d’accompagnement des TPE et PME dans l’accélération de leur transition écologique. Au total, ce sont 40 965 actions qui ont été réalisées sur les 45 000 prévues soit 12,82 M€ décaissés sur les 15 M€ affectés pour le dispositif. La consommation constatée en 2023 (0,89 M€ en CP), correspond au solde versé à l’opérateur à la clôture du dispositif.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Rénovation thermique des bâtiments publics (743,5 M€ en CP)
 
@@ -992,7 +969,6 @@ En 2023, le plan de relance a contribué à hauteur de 287,1 M€ en CP au finan
 Le dispositif MPR Copros, ouvert à l’ensemble des syndicats de copropriété, a permis d’accompagner la rénovation de 20 167 logements collectifs en 2023. Depuis son lancement, la dynamique observée concernant le dépôt des dossiers de demande de primes à l’ANAH par les copropriétaires n’a cessé de progresser. Cela s’explique notamment par une appropriation croissante de ce nouveau dispositif par les acteurs, conjuguée à la tenue et au vote des assemblées générales conditionnant le dépôt définitif des dossiers. Ce dispositif mis en œuvre à l’origine dans le cadre du plan de relance a finalement été pérennisé au regard des résultats déjà obtenus et de la dynamique à venir.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 Cette mesure a également permis de renforcer les moyens dédiés aux actions financées par l’ANAH et menées dans le cadre des plans gouvernementaux « Initiative copropriétés », « Action cœur de ville » (ACV) et du programme « Petites villes de demain » (PVD).
 
@@ -1025,7 +1001,6 @@ L’ADEME propose aux entreprises un pack « Écoconception » d’aides pour fi
 - Un partenariat avec BPI a été mis en œuvre afin d’accompagner les entreprises dans la mise en place d’une démarche d’écoconception prévoyant une première évaluation du coût environnemental d’un produit, service ou procédé à travers un diagnostic. L’enveloppe de 1 M€ permet de financer 100 diagnostics à partir de 2023, à destination uniquement des TPE, ETI, PME ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 - « Neopolia » : un projet innovant et structurant pour la filière, émargeant sur la mesure « Entreprises engagées pour la transition écologique » (EETE) porté par Neopolia, consiste à construire un paquebot à propulsion principalement vélique. L’aide a été revue à la baisse, via l’octroi d’une subvention de 900 k€, uniquement pour CNI (sous-traitant des chantiers de l’Atlantique).
 
@@ -1051,7 +1026,6 @@ Au 31 décembre 2023, 141 projets sont terminés sur les 305 projets subventionn
 L’action 2 « Biodiversité, lutte contre l’artificialisation » recouvre les activités en faveur de la reconquête de la biodiversité sur nos territoires et de la lutte contre l’artificialisation des sols. L’objectif est le maintien des écosystèmes terrestres, littoraux, maritimes et aquatiques en bon état, de manière à permettre aux territoires de s’adapter plus facilement aux effets du changement climatique et à divers risques pour ainsi être plus résilients.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t157 pages=35 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1086,7 +1060,6 @@ Les trois éditions du fonds friches, lancées en 2021 et 2022, ont conduit à l
 - La conjoncture économique de 2023 a eu un impact sur ces projets : secteur de la construction en difficulté, cession de charges foncières qui ne se font pas notamment pour des opérations comprenant du logement.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 On constate un « effet ciseaux » avec la hausse des taux d’intérêt qui tarit la demande et la hausse des coûts de construction qui renchérit l’offre ou qui conduit à des consultations infructueuses et donc à des retards. Ce contexte économique défavorable a particulièrement pesé sur les projets financés dans le cadre du plan de relance dont l’équilibre économique n’a pu être trouvé que grâce à la mobilisation de la subvention du fonds friches. Cependant, la dynamique des projets est bien présente et l’ensemble du réseau d’acteurs demeure pleinement engagé afin que les projets respectent le calendrier fixé par le Plan de Relance.
 
@@ -1101,7 +1074,6 @@ Les DDT ont procédé tout au long de l’année au désengagement des AE non mo
 Cet axe contribue directement à la valorisation des territoires, à l’amélioration du cadre de vie des citoyens dans un contexte d’adaptation et de résilience face au changement climatique et à la création d’emplois non délocalisables puisque rattachés à des actions de territoires donnés. Les crédits correspondants sont mis en œuvre essentiellement par les opérateurs et services déconcentrés de l’État dans un but de territorialisation renforcée de l’action.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 Restaurations écologiques : 44 M€ de CP en 2023
 
@@ -1137,7 +1109,6 @@ Restaurations écologiques : 44 M€ de CP en 2023
 - Agences de l’eau : 61 projets ont été financé fin 2023, dont 2 annulés et 59 projets terminés mais pour 43 d’entre eux des paiements sont encore attendus en 2024. Au 31 décembre 2023 les opérations aidées ont été financées à hauteur de 78 % et deux agences de l’eau ont terminé les paiements de l’ensemble de leurs projets. Des retraits d’engagement à hauteur de 0,5 M€ ont été effectués en 2023 dus à des projets annulés ou des projets dont le montant final est inférieur aux prévisions initiales.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 Les projets concernent notamment des travaux d’aménagement ou de rétablissement de la continuité écologique sur des ruisseaux par effacement d’obstacles (effacements de déversoirs de moulins par exemple), ou de seuils, l’équipement de franchissement de centrale hydraulique, l’amélioration de passes à poissons sur des barrages, la création de mini-forêts urbaines à Abbeville, le développement de la nature en ville à Arras, ou encore la restauration de zones humides (marais). Certaines agences de l’eau ont ainsi initié des appels à projets en matière de « continuité écologique ».
 
@@ -1176,7 +1147,6 @@ Projets de restauration écologique sur les milieux littoraux et marins : 24 dos
 Les projets ont été menés dans les aires protégées gérées par l’OFB : Parcs naturels marins, sanctuaire Agoa, réserve naturelle nationale (RNN), réserves de chasse et de faune sauvage (RCFS) et réserves nationales de chasse et de faune sauvage (RNCFS) pour des projets concernant des travaux (ouverture et entretien de milieux et d’habitats, aménagements, etc.) et la mise en œuvre des plans de gestion.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 NB : Certains projets ont été répartis par département pour les besoins de l’outil de suivi interne, ce qui explique le décalage entre le chiffre ci-dessus et le chiffre du tableau ci-dessous, qui représente le nombre total de projets quel que soit sa répartition territoriale :
 
@@ -1225,7 +1195,6 @@ CELRL (Conservatoire de l’Espace Littoral et des Rivages Lacustres) : 75 opér
 - Accueil du public (78 projets, dont 23 portants sur le sentier du littoral)
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 - Restauration du patrimoine bâti (30 projets)
 
@@ -1246,7 +1215,6 @@ Une convention entre l’État et la collectivité de Polynésie française a é
 Depuis 2021, les deux opérations concernant les bâtiments de la préfecture en Guadeloupe ont été engagées pour 13,2 M€ (AE) au total et ont donné lieu à l’utilisation de 6,8 M€ de CP au total. En Martinique, les opérations ont été engagées à hauteur de 6,7 M€ d’AE au total, pour une consommation de 4,6 M€ de CP. Les opérations donnent lieu à une consommation de crédits de paiement au fur et à mesure de l’exécution des actions (études et travaux). A titre d’exemple, les différentes opérations relatives à la gendarmerie de Martinique ont été achevées.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 ##### Réseaux d’eau et modernisation des stations d’assainissement (22,3 M€ de CP en 2023)
 
@@ -1297,7 +1265,6 @@ Fin 2023, sur les 840 projets recensés, 16 projets sont annulés et 641 projets
 - OFB (Office français de la biodiversité) : Ce volet concerne le soutien financier apporté aux investissements des collectivités territoriales pour la réalisation, l’extension ou la réhabilitation des infrastructures d’eau et d’assainissement en outre-mer (hors pays et territoires d’outre-mer). Sur 37 projets recensés fin 2023, 15 sont terminés. Ainsi, 67,57Km de réseaux sont soutenus dans les DOM.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 Une mise en œuvre sous forme de subventions à des projets d’infrastructures d’eau et d’assainissement en outre-mer, s’inscrivent dans le cadre du Plan eau DOM, avec 37 projets soutenus dans les DROM (24 projets d’alimentation en eau potable et 13 projets d’assainissement).
 
@@ -1339,7 +1306,6 @@ Alors que les activités industrielles représentent près de 20 % des émission
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 ##### Soutien à l’efficacité énergétique et à l’adaptation des procédés des entreprises industrielles (117,64 M€ en CP)
 
@@ -1375,7 +1341,6 @@ Dans la continuité de la loi anti-gaspillage pour une économie circulaire, le 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Économie circulaire et circuits courts : aucun décaissement de l’État
 
@@ -1414,7 +1379,6 @@ Le plan de relance a prévu une enveloppe de 274 M€ pour accompagner la modern
 - Soutien au développement de banaliseurs pour le traitement des DASRI : 22 dossiers ont été engagés pour 6 M€.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t161 pages=45 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Transition agricole
@@ -1451,7 +1415,6 @@ L’action Transition agricole du plan de relance vise à accélérer la transfo
 L’action Transition agricole, dont la consommation totale s’élève en 2023 à 98,7 M€ en CP, a été caractérisée en 2023 par une importante sous-consommation par rapport aux crédits prévus en loi de finances initiale. Les dispositifs principalement financés en 2023 par l’action Transition agricole sont le plan « protéines », les investissements forestiers, et le financement de la pêche et de l’alimentation durable.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t167 pages=46 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Mer
@@ -1488,7 +1451,6 @@ Le P362 verse des subventions à l’AFITF pour financer les mesures liées aux 
 Les crédits Relance (25 M€) ont permis l’acquisition d’un baliseur côtier à destination de Brest (5 M€) et d’un baliseur océanique (20 M€ hors cofinancement du programme 205). Ces acquisitions ont été respectivement engagées en 2021 et 2022. En 2023, les dépenses exécutées à ce titre se sont élevées à 0,1 M€ en AE (avenant, actualisation et intérêts moratoires) et à 4,7 M€ en CP (1,1 M€ pour le baliseur côtier et 3,6 M€ pour le baliseur océanique).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 Des paiements à hauteur de 0,2 M€ ont également été imputés sur cette ligne de dépense pour la communication et pour la promotion des métiers de la mer dont les engagements ont été pris lors des exercices précédents (ressource complémentaire en provenance du volet relance « Agriculture et pêche »).
 
@@ -1524,7 +1486,6 @@ L’action Infrastructures et mobilités vertes finance des solutions de mobilit
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Ferroviaire – soutien aux petites lignes, aux trains de nuit et au fret (102,7 M€ en CP)
 
@@ -1565,7 +1526,6 @@ Modernisation des CROSS : 2,6 M€ d’AE et 7,6 M€ de CP Les crédits relance
 À ce titre, les dépenses exécutées en 2023 se sont élevées 1,4 M€ en AE et 6,4 M€ en CP.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 S’agissant de la transformation numérique, les projets phares financés dans le cadre du plan de relance sont l’espace numérique maritime (ENM) et la rénovation des données « Systèmes d’information ». À titre d’information, l’administration de la mer dispose d’une centaine d’applicatifs.
 
@@ -1598,7 +1558,6 @@ Le dispositif de verdissement du parc automobile des douanes a bénéficié d’
 Une enveloppe totale de 115 M€ est consacrée par le plan de relance au verdissement du parc automobile du ministère de l’intérieur. Le dispositif a bénéficié en 2023 de 1,2 M€ en AE et 11,2 M€ en CP issus de reports de l’exercice précédent. Sur ces crédits, 1,2 M€ en AE et 11 M€ en CP ont été effectivement mis à disposition. La consommation 2023 s’établit à 0,5 M€ en AE et 8,3 M€ en CP.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p050-t161 pages=50 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 08 – Énergies et technologies vertes
@@ -1636,7 +1595,6 @@ Les aides portent sur les investissements et les équipements permettant le dép
 L’actuelle programmation pluriannuelle de l’énergie (PPE) maintient la stratégie de traitement-recyclage du combustible jusqu’à l’horizon des années 2040. Dans ce contexte, le Gouvernement a demandé aux industriels d’engager des actions de recherche et développement (R&D) nécessaires à l’approfondissement de la faisabilité industrielle des solutions de multi-recyclage du combustible dans les réacteurs à eau sous pression de troisième génération, en tant que solution transitoire dans l’attente de la fermeture aboutie du cycle à l’aide de réacteurs de quatrième génération. Les différents acteurs de la filière nucléaire (CEA, EDF, FRAMATOME et Orano) ont engagé un projet de multi recyclage en réacteur à eau pressurisé (MRREP) à cet effet.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 Le soutien de l’État au projet MRREP a été inscrit à l’avenant au contrat stratégique de la filière nucléaire signé en avril 2021. Initialement prévu dans le cadre du plan France Relance, il a été transféré du champ du 4e programme d’investissements d’avenir (PIA4) vers celui du plan France 2030. À la fin de l’année 2020, Orano, EDF et Framatome, ont déposé auprès de Bpifrance un dossier de demande d’aide pour le projet MRREP, pour un montant de 19 M€.
 
@@ -1672,7 +1630,6 @@ En 2021, 11,7 M€ en CP ont été consommés, 12,3 M€ en CP en 2022 et 1,48 M
 Le projet important d’intérêt européen commun (PIIEC) hydrogène permet sous régime notifié d’aide d’État de financer la part des dépenses des industriels relatives à des travaux de recherche et de développement, à des premiers déploiements industriels et à des projets d’infrastructures énergétiques. Six projets lauréats sont financés en totalité par le plan de Relance et un projet est co-financé par le plan France 2030. Le dispositif a été doté de 1 275 M€ en AE (engagés en 2021). Il se déploiera jusqu’en 2036. La consommation 2023 s’élève à 162,77 M€ et correspond aux versements intermédiaires des aides aux lauréats (158,97 M€ en CP) ainsi qu’au paiement des frais de gestion à l’opérateur (3,8 M€ en CP).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Soutien à la modernisation industrielle et renforcement des compétences de la filière nucléaire (15,71 M€ en CP)
 
@@ -1702,7 +1659,6 @@ La loi de finances pour 2023 a ouvert 183,3 M€ en crédits de paiement (CP) au
 S’agissant des CP, un report de crédits à hauteur de 80 368 661,78 € a porté le montant total de crédits disponibles à 263 668 661,78 € en CP.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 Cette enveloppe, dédiée aux régions, permet à ces dernières d’engager notamment un plan conséquent de rénovation énergétique des bâtiments publics et d’accélérer le développement des mobilités douces et des transports publics.
 
@@ -1725,7 +1681,6 @@ Le décalage des consommations de CP pour la DRI 2023 résulte de plusieurs fact
 La DRI porte uniquement des dépenses d’intervention. S’agissant des transferts aux entreprises et aux collectivités, leur montant négatif s’explique par des retraits d’engagement correspondant à un recyclage de crédits antérieurs à l’exercice 2023 qui nécessitent un retraitement.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1851,12 +1806,10 @@ La DRI porte uniquement des dépenses d’intervention. S’agissant des transfe
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 ##### Rénovation thermique des bâtiments publics
 
@@ -1899,7 +1852,6 @@ En 2023, 384 M€ de crédits de paiement ont été mis à disposition des opér
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 À partir d’une extraction de l’outil de suivi des projets France relance au 5 janvier 2024, on constate que les opérateurs ont déclaré avoir consommé 84 % des crédits de paiement qui leurs ont été alloués au 31 décembre 2023.
 
@@ -1944,7 +1896,6 @@ En 2023, 384 M€ de crédits de paiement ont été mis à disposition des opér
 # PROGRAMME 363 : Compétitivité
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1977,7 +1928,6 @@ Un objectif spécifique de relocalisation de la production industrielle dans les
 Par ailleurs, un plan de soutien à l’export (action n° 3) est déployé : un accompagnement est apporté aux PME et ETI dans leur stratégie à l’export, dans un contexte de reprise de l’activité sur certains marchés internationaux afin d’améliorer la balance commerciale française. L’intensité et le ciblage de ces mesures additionnelles de soutien à l’export s’illustre en particulier par le nombre de missions de volontariats internationaux débutées dans les PME et
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 ETI grâce à la mise en place du chèque relance V.I.E et par l’impact sur le courant d’affaires du chèque export. En outre, les crédits du plan de relance pour le financement de fonds d’étude et d’aide au secteur privé (FASEP) permettent de renforcer le soutien aux entreprises françaises qui souhaitent se positionner en amont de grands projets d’infrastructures ou de services dans les pays en développement ou les accompagner dans leur transition écologique. La mise à niveau numérique de l’État, des territoires et des entreprises (action n° 4), ainsi que la modernisation des administrations régaliennes, constituent un enjeu central de modernisation au service de l’objectif de compétitivité porté par le programme. Un grand plan d’action pour moderniser les infrastructures numériques de l’État, des territoires et des entreprises est ainsi financé, notamment par le biais d’appels à projets, avec deux objectifs distincts : monter en gamme pour les TPE, PME et ETI, grâce à un accompagnement vers les technologies de l’industrie du futur ou encore les solutions d’intelligence artificielle ; améliorer le service public pour l’État et les collectivités, à la fois par la qualité de vie au travail, par l’efficacité de l’action publique et par l’amélioration de la relation entre les usagers et ces services, par le biais d’un effort sans précédent en faveur des infrastructures et des équipements sur tous les territoires pour le confort des agents et des usagers.
 
@@ -2010,7 +1960,6 @@ Enfin, le secteur culturel (action n° 5) fait l’objet de mesures spécifiques
 ##### INDICATEUR 5.1 : Rang de la France au sein de l’UE en matière d’intégration des technologies dans les entreprises
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2038,7 +1987,6 @@ Les taux de consommation présentés correspondent au rapport du montant exécut
 L’exécution 2023 du programme 363 « Compétitivité » s’établit à 98,9 M€ en AE et 678,1 M€ en CP. Il est rappelé que l’exécution réelle constatée en 2023 se situe nécessairement en écart à la ressource totale ouverte sur le programme, compte tenu de la spécificité des modalités de gestion de la mission et du choix qui a été fait d’ouvrir massivement les crédits de paiement dès 2021-2022 afin de ne pas entraver le bon déploiement du Plan. En 2023, le programme 363 enregistre un taux d’exécution cohérent avec ses ouvertures de crédits en LFI et le caractère par essence pluriannuel de certains dispositifs. Les sous-exécutions ont concerné, pour plus de deux tiers des sous-exécutions enregistrées par rapport à la ressource ouverte, des dispositifs portés par le Ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique, dont les décaissements sont par nature pluriannuels (industrie du futur, relocalisations, dotation aux fonds régionaux d’investissement).
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 #### OBJECTIF 2 – Assurer la contribution des garanties publiques au soutien de la compétitivité
 
@@ -2085,7 +2033,6 @@ La reconstitution de l’échantillon contrefactuel s’appuie sur une méthodol
 Le nouvel indicateur de pérennité proposé est alors obtenu en calculant la moyenne de chaque sous-indicateur, pondérée par le poids de leur périmètre respectif dans le total des bénéficiaires (soit le périmètre Bpifrance des fonds « développement », « transmission », « trésorerie », d’un côté, et le périmètre du fonds « création » de l’autre).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -2135,7 +2082,6 @@ Périmètre : Nombre d’emplois créés ou maintenus par les entreprises béné
 Modalités de calcul : Sondage auprès des entreprises bénéficiaires par BPI Financement.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2186,7 +2132,6 @@ Périmètre : Le périmètre porte uniquement sur les clients de prestations de 
 Modalités de calcul : Nombre d’entreprises ayant bénéficié d’un CRE et déclarant avoir conclu un nouveau courant d’affaires / Nombre d’entreprises totales ayant bénéficié d’un CRE.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 5 – Accompagner les entreprises dans la transition numérique et moderniser l’Etat
 
@@ -2217,7 +2162,6 @@ Depuis 2023, et conformément au programme politique de la décennie numérique 
 L’un des indicateurs du rapport pouvant s’en rapprocher serait l’indicateur relatif aux entreprises de 10 à 249 salariés bénéficiant au moins d’un niveau de base d’intégration numérique. La moyenne française est de 63,5 %, légèrement en-dessous de la moyenne européenne (69,1 %). Néanmoins, il est à noter que ce type d’indicateurs souffre d’un biais comparatif qui positionne la France défavorablement en Europe. En effet, la France compte un nombre très important d’entreprises individuelles PME/TPE dans le secteur du bâtiment qui gonflent artificiellement le nombre total d’entreprises, alors que ces dernières sont peu enclines ou en capacité d’intégrer ces nouvelles technologies.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 ## Présentation des crédits
 
@@ -2272,7 +2216,6 @@ L’un des indicateurs du rapport pouvant s’en rapprocher serait l’indicateu
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2319,7 +2262,6 @@ L’un des indicateurs du rapport pouvant s’en rapprocher serait l’indicateu
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 69 -->
 
 <!-- tableau id=p069-t223 pages=69 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2347,7 +2289,6 @@ L’un des indicateurs du rapport pouvant s’en rapprocher serait l’indicateu
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2387,7 +2328,6 @@ L’un des indicateurs du rapport pouvant s’en rapprocher serait l’indicateu
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 ## Justification au premier euro
 
@@ -2430,7 +2370,6 @@ L’un des indicateurs du rapport pouvant s’en rapprocher serait l’indicateu
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p072-t171 pages=72 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2464,7 +2403,6 @@ L’un des indicateurs du rapport pouvant s’en rapprocher serait l’indicateu
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 ### Justification par action
 
@@ -2502,7 +2440,6 @@ Il a enregistré une consommation de 19 M€ en AE et en CP sur le titre 3 (dép
 Le dispositif initialement doté de 40 M€ en AE et 30 M€ en CP en LFI 2021 a donné lieu à la consommation de 30,29 M€ en AE et 24,75 M€ en CP sur le titre 3 (dépenses de fonctionnement) en 2023. Ces crédits permettent le défraiement des opérateurs et partenaires de l’État, notamment Bpifrance, chargés de la mise en œuvre (par de nouveaux moyens humains et par le développement de systèmes d’information) des outils de soutien aux entreprises déployés depuis le début de la crise de la Covid-19 et dans le cadre du Plan de relance (PGE, prêts participatifs du Fonds de développement économique et social, etc.).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Compensation de l’exonération du forfait social : 27 M€ en AE et en CP
 
@@ -2540,7 +2477,6 @@ En 2023, 3,5 M€ de CP ont été consommés en titre 5 (dépenses d’investiss
 Sur 50 M€ de restes à payer, 15,6 M€ ont été consommés en 2023, conformément aux prévisions de décaissements du CNES. Le reliquat sera décaissé courant 2024, afin d’apurer les restes à payer du dispositif.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 ##### Relocalisation - sécurisation des approvisionnements critiques et soutien aux projets industriels dans les territoires : 138,9 M€ en CP
 
@@ -2576,7 +2512,6 @@ Le dispositif s’est soldé en 2023 avec le versement de la dernière tranche s
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p076-t157 pages=76 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2611,7 +2546,6 @@ La dépense finale sur l’exercice s’est élevée à 40 000 € en AE et 4,28
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 <!-- tableau id=p077-t157 pages=77 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2646,7 +2580,6 @@ Le dispositif « Industrie du futur » constitue une dépense de guichet où l�
 France Num : 1,4 M€ en CP 1,4 M€ ont été versés aux Chambres de Métiers et de l’Artisanat au titre des diagnostics numériques, venant ainsi apurer les restes à payer et clôturer la convention.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 À noter qu’aucune dépense n’a été réalisée au titre de la convention « formations France Num » signée avec Bpifrance. En effet, l’avance versée en 2022 a couvert l’intégralité des actions opérées en 2023, soit 58 286 formations entreprises au 31 décembre 2023.
 
@@ -2687,7 +2620,6 @@ La consommation négative affichée en AE s’explique par des retraits d’enga
 Pour rappel, la mesure a été dotée de 131 M€ en 2021. Deux redéploiements ont abondé l’enveloppe (+9,7 M€ en 2021 et +2,5 M€ en 2022) pour atteindre une enveloppe totale de 143,2 M€.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 La « Continuité pédagogique » vise à financer des équipements informatiques, de services et ressources numériques, d’hybridation des enseignements et des dispositifs d’accompagnement et formation des enseignants pour garantir l’accès au numérique pour les élèves du 1er degré et des lycées et pour leurs professeurs. Cette mesure s’articule autour de 3 volets :
 
@@ -2718,7 +2650,6 @@ Le dispositif « Continuité administrative » a enregistré une consommation de
 Initialement dotée de 35 M€ en AE=CP, la mesure a été amoindrie de 6,4 M€ suite à suite au décret n° 2021-831 du 28 juin 2021 portant transfert de crédits à destination du programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du Gouvernement » et destiné au financement du stock stratégique d’ordinateurs portables du MENJ. Au total, 28,42 M€ en AE et 27,75 M€ en CP ont été consommés depuis 2021, soit 99 % des AE et 97 % des CP. Les projets ont majoritairement été mis en œuvre par le ministère au niveau central ou dans les missions nationales déléguées en académies.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p080-t161 pages=80 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Culture
@@ -2756,7 +2687,6 @@ Le dispositif « Soutien des artistes et créateurs avec le programme de command
 -0,7 M€ de dépenses de titre 6 pour des frais de déplacement. Le dispositif « Fonds de transition écologique – Institutions de la Création en région », financé par des reports de CP à hauteur de 5,5 M€ en CP, a donné lieu à la consommation de 3,3 M€ sur le titre 6 et a bénéficié à plus de 50 structures.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 ###### Direction générale du patrimoine et de l’architecture
 
@@ -2785,7 +2715,6 @@ Les dépenses de titre 6 (dépenses d’intervention) se sont élevées à 8,3 M
 Le dispositif « Équipement numérique de l’éducation socioculturelle » a donné lieu en 2023 à la consommation de 40 k€ en CP sur le titre 6 par les DRAC.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t167 pages=82 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Commandes militaires
@@ -2816,7 +2745,6 @@ Lancé fin 2020, le programme d’acquisition de 10 hélicoptères H-160 pour la
 La consommation 2023 s’établit à 0,4 M€ en AE et 34,9 M€ en CP, dont 0,04 M€ en AE et 32 M€ en CP pour la gendarmerie nationale et 0,3 M€ en AE et 2,9 M€ en CP pour la sécurité civile.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3015,7 +2943,6 @@ La consommation 2023 s’établit à 0,4 M€ en AE et 34,9 M€ en CP, dont 0,0
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
 
@@ -3024,7 +2951,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 # PROGRAMME 364 : Cohésion
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3041,7 +2967,6 @@ Le programme « Cohésion » vise à soutenir la cohésion sociale, l’emploi d
 Des actions supplémentaires de formation professionnelle (action n° 4) visent à renforcer les compétences des demandeurs d’emplois et des salariés. Cela passe notamment par un abondement des comptes personnels de formation (CPF), des moyens supplémentaires dédiés à la reconversion des salariés, et la revalorisation de la rémunération de l’ensemble stagiaires de la formation professionnelle (la première depuis 2001).
 
 <!-- p. 91 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 91 -->
 
 Par ailleurs, le soutien aux personnes précaires est renforcé, par l’intermédiaire d’un soutien exceptionnel aux associations, des centres d’hébergement et du développement de nouvelles solutions de logement. Au-delà de la cohésion sociale, un objectif de cohésion territoriale (action n° 7) est poursuivi. Le développement de tous les territoires constitue une priorité et s’articule autour de plusieurs mesures :
 
@@ -3076,7 +3001,6 @@ Les crédits dédiés au programme 364 « Cohésion » étant consommés à plus
 ##### INDICATEUR 3.1 : Faciliter l'insertion dans l'emploi des jeunes
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3110,7 +3034,6 @@ L’exécution 2023 du programme 364 « Cohésion » s’établit à -79,4 M€ 
 En CP, plus de la moitié de la consommation du programme 364 est portée par le Plan jeunes – aides au recrutement.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
 #### OBJECTIF 2 – Contribuer à la sauvegarde de l'emploi dans les secteurs affectés
 
@@ -3165,7 +3088,6 @@ Il s'agit du nombre d'heures d'activité partielle ayant fait l'objet de demande
 La donnée est produite par la DGEFP.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3208,7 +3130,6 @@ Sous-indicateur 3.1.1 : flux d’apprentissage
 Source des données : Les données sont issues du système de dépôts des contrats d’apprentissage, DECA, alimenté par les Opérateurs de compétences (OPCO) et les Directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS). Pour pallier les délais de remontée de l’information dans Deca, les effectifs des nouveaux contrats d’apprentissage publiés pour les mois les plus récents sont estimés. Ces estimations reposent notamment, pour les contrats privés, sur la Déclaration sociale nominative (DSN).
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 95 -->
 
 Sous-indicateur 3.1.2 : insertion professionnelle des apprentis
 
@@ -3251,7 +3172,6 @@ Ce taux est supérieur à la cible établie ce qui conforte l’impact positif d
 Enfin, l’absence de résultats sur l’année 2023 s’explique par un changement de la méthodologie de calcul de ces indicateurs. Le contrat de professionnalisation demeure un levier privilégié d’insertion des salariés permettant d’accéder aux qualifications ou aux certifications recherchées par les employeurs. La plus-value du contrat de professionnalisation est sa visée professionnalisante (ce dispositif de formation est notamment ouvert aux certificats de qualification professionnelle, aux qualifications reconnues dans les classifications d’une convention collective nationale). Il s’adresse en général à un public plus âgé que le public des apprentis et se traduit par un taux d’insertion dans l’emploi plus important pour les plus de 26 ans.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -3314,7 +3234,6 @@ Enfin, l’absence de résultats sur l’année 2023 s’explique par un changem
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3344,7 +3263,6 @@ Enfin, l’absence de résultats sur l’année 2023 s’explique par un changem
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p098-t164 pages=98 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -3392,7 +3310,6 @@ Enfin, l’absence de résultats sur l’année 2023 s’explique par un changem
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 99 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3425,7 +3342,6 @@ Enfin, l’absence de résultats sur l’année 2023 s’explique par un changem
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -3472,7 +3388,6 @@ Enfin, l’absence de résultats sur l’année 2023 s’explique par un changem
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 101 -->
 
 <!-- tableau id=p101-t171 pages=101 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3506,7 +3421,6 @@ Enfin, l’absence de résultats sur l’année 2023 s’explique par un changem
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -3549,7 +3463,6 @@ Aucune consommation n’a été enregistrée sur cette action en 2023.
 Les dispositifs portés par l’action 02 « Jeunes » concernent de nombreux ministères, dont l’exécution 2023 est retracée pour chacun d’entre eux ci-après.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 103 -->
 
 ##### MINISTÈRE DE L’ÉDUCATION NATIONALE ET DE LA JEUNESSE ET MINISTÈRE DES SPORTS ET DES JEUX OLYMPIQUES ET PARALYMPIQUES : 1,5 M€ EN AE ET 16 M€ EN CP EN 2023
 
@@ -3580,7 +3493,6 @@ La consommation totale pour cette mesure, en cumulé depuis 2021, s’élevait �
 Dans le contexte des difficultés économiques conjoncturelles liées à la crise sanitaire et afin de soutenir la dynamique de l’apprentissage, une prime exceptionnelle a été instaurée par la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020, pour tous les nouveaux contrats d’apprentissage signés entre le 1 er juillet 2020 et le 28 février 2021. Cette aide a depuis fait l’objet de prolongations successives dont, au titre des contrats signés en 2022 :
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLR – RAP – Budget général / Budget annexe -->
 
 - une première prolongation jusqu’au 30 juin 2022 par le décret n° 2021-1468 du 10 novembre 2021 ;
 
@@ -3603,7 +3515,6 @@ Plusieurs fois prolongée, l’aide exceptionnelle aux contrats de professionnal
 Le dispositif de l’aide exceptionnelle aux contrats de professionnalisation, initialement doté de 28,45 M€ en CP, a donné lieu à une consommation Chorus pour l’année 2023 s’établissant à -74,3 M€ en AE et CP. Cette consommation négative correspond à un rétablissement de crédits consécutif à une remontée de la trésorerie affectée à l’Agence de Services et de Paiements (ASP) au titre du dispositif, qui s’est avérée excédentaire compte tenu des besoins réels.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 105 -->
 
 La dépense réelle de l’ASP s’élève à 86,1 M€. Ces dépenses correspondent aux versements effectués par l’État à l’Agence des services et de paiement en charge de la gestion et du paiement du dispositif aux bénéficiaires.
 
@@ -3628,7 +3539,6 @@ Le dispositif Cap’Jeunes repose sur deux volets : (i) le versement d’une pri
 Dans le cadre du plan de relance, il était prévu qu’une prime forfaitaire de 3 000 € soit octroyée à 8 333 jeunes en difficulté souhaitant créer leur entreprise, pour un total de 25 M€.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLR – RAP – Budget général / Budget annexe -->
 
 La consommation 2023 sur ce dispositif s’est élevée à 3,31 M€ en CP, permettant en complément des versements des précédentes années le financement d’un volume total des primes accordées dans le cadre du Plan de relance de près de 21 M€.
 
@@ -3666,7 +3576,6 @@ Aucune consommation n’a été enregistrée sur cette action en 2023.
 Aucune consommation n’a été enregistrée sur cette action en 2023.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 107 -->
 
 <!-- tableau id=p107-t167 pages=107 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Coopération sanitaire
@@ -3710,7 +3619,6 @@ Les crédits prévus sur le programme 364 pour ces mesures ont été entièremen
 Fonds tourisme durable : 11,5 M€ de CP 11,5 M€ en CP ont été attribués à l’ADEME pour financer le programme « Destination France ». Ce dernier a vu son financement complété par 2 M€ au titre du programme 203 « infrastructures et services de transport ».
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLR – RAP – Budget général / Budget annexe -->
 
 Ce plan a pour objet de relancer l’activité touristique en visant à conforter la France comme première destination touristique mondiale, engagée pour un tourisme durable. Certains volets de ce plan ont été confiés à l’ADEME, qui intervient dans plusieurs domaines :
 
@@ -3733,7 +3641,6 @@ En 2023, 40 M€ ont été exécutés par l’ANCT en vue de financer plusieurs 
 - Projet Manche La convention de financement entre l’Autorité gestionnaire et le Syndicat mixte Manche Numérique au titre de son deuxième volet de déploiement a été signée le 19 octobre 2023. Cette convention a permis à l’ANCT de réaliser, au regard de l’avancement des déploiements du projet, un premier décaissement d’environ 1,42 M € au titre de l’année 2023.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 109 -->
 
 ##### Cohésion territoriale - Inclusion numérique : 9,9 M€ de CP
 
@@ -3752,7 +3659,6 @@ Lancé en 2022, le soutien aux manufactures de proximité vise à subventionner 
 L’exécution 2023 s’élève à 0,9 M€ en AE et 10 M€ de CP. Rénovation des commerces de centre-ville (subventions déficit des foncières, aides aux collectivités) : 15,8 M€ de CP.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p110-t161 pages=110 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 08 – Soutien aux personnes précaires
@@ -3786,7 +3692,6 @@ Pour rappel, les actions « construction de centres d’hébergement d’urgence
 Les dispositifs de « Soutien aux personnes précaires » du programme 364 « Cohésion », composés des Plan de soutien aux associations de lutte contre la pauvreté et de l’AMI (appel à manifestation d’intérêt) Alimentation et grande précarité et mis en œuvre par la Direction générale de la cohésion sociale est responsable, ont enregistré une consommation de 13,9 M€ de CP en 2023.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 111 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3837,6 +3742,5 @@ Les dispositifs de « Soutien aux personnes précaires » du programme 364 « Co
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLR – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.

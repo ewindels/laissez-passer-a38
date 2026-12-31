@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -131,7 +130,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLF 2022 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -180,7 +178,6 @@ Trois axes majeurs pour la politique de sécurité routière du quinquennat ont 
 - l’anticipation pour mettre les nouvelles technologies au service de la sécurité routière.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 Contrôle de la circulation et du stationnement routiers PRÉSENTATION DU COMPTE Mission 9 -->
 
 Ces trois axes sont déclinés en 18 mesures dont la baisse de la vitesse maximale sur les routes à double sens sans séparateur central, une plus grande sévérité pour les conduites addictives et l’usage des téléphones mobiles en conduisant, et une protection accrue des piétons.
 
@@ -205,7 +202,6 @@ Dans ce cadre rénové, le parc de radars automatiques se rapprochera du seuil m
 Par ailleurs, le programme 751 porte également le système du permis de conduire à points qui constitue un instrument privilégié du dispositif de prévention et de lutte contre l’insécurité routière, car il induit une évolution des comportements au volant de nos concitoyens. Les crédits du programme permettront, essentiellement en 2021 et 2022, de poursuivre la modernisation du système d’information de l’Éducation routière et du permis de conduire (SI ERPC) engagée en 2020.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLF 2022 -->
 
 Le programme 753 contribue à la modernisation de la chaîne de traitement des infractions par la généralisation du procès-verbal électronique (PVe). Cette modernisation vise à remplacer le carnet à souches par des outils numériques individuels nomades de type tablette ou ordiphone. L’infraction est constatée grâce à cet outil électronique dédié qui transmet directement les données au centre national de traitement (CNT) de Rennes. L’avis de contravention, au stade forfaitaire, est édité et envoyé automatiquement par courrier au domicile du contrevenant et, depuis 2018, aux personnes mises en cause pour des délits pouvant faire l’objet d’une procédure d’amende forfaitaire. Avec l’extension de la procédure de l’amende forfaitaire à certains délits, ce traitement contribue à la transformation de la procédure pénale, à l’allègement des tâches des acteurs de la procédure (agents et officiers de police judiciaire, parquets et juridictions) et au désengorgement des tribunaux. Par ailleurs, l’utilisation d’outils modernes et fiables pour constater l’infraction a permis de réduire les risques d’erreurs par rapport au procès-verbal manuscrit, en limitant au strict minimum les tâches de rédaction et en assurant un archivage électronique sécurisé des procès-verbaux.
 
@@ -222,14 +218,12 @@ Après la généralisation de l’AFD sur l’usage illicite de stupéfiants, l�
 Enfin, le programme 754 contribue à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières et le programme 755 contribue au désendettement de l’État via un versement au budget général.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 Contrôle de la circulation et du stationnement routiers PRÉSENTATION STRATÉGIQUE DE LA MISSION Mission 11 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
 ### PRÉSENTATION STRATÉGIQUE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Contrôle de la circulation et du stationnement routiers Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2022 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -250,7 +244,6 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 (+ : excédent ; - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Contrôle de la circulation et du stationnement routiers Mission 13 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -268,7 +261,6 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Contrôle de la circulation et du stationnement routiers Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -309,7 +301,6 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Contrôle de la circulation et du stationnement routiers Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -331,7 +322,6 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contrôle de la circulation et du stationnement routiers Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -368,7 +358,6 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 ### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Structures et dispositifs de sécurité routière Programme n° 751 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -401,7 +390,6 @@ Au niveau national, concourent à la mise en œuvre du programme :
 Enfin, au niveau départemental, les préfectures, en liaison avec les directions départementales interministérielles, indiquent à la DSR les lieux susceptibles de devoir être équipés de dispositifs de contrôle automatisé. Elles indiquent également les itinéraires à sécuriser via la création de zones de contrôle de la vitesse, toujours signalées par un panneau, au sein desquelles des radars sont susceptibles d’être ou non présents. Elles organisent l’expression de besoin concernant les radars déplaçables, ainsi que les radars mobiles à compter de l’externalisation de leur conduite. Ces services déconcentrés sont également les interlocuteurs de la DSR pour le déploiement et l’entretien des équipements.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Structures et dispositifs de sécurité routière PRÉSENTATION STRATÉGIQUE Programme n° 751 19 -->
 
 La hausse de la mortalité constatée en 2014 et 2015 a conduit le Premier ministre à convoquer un comité interministériel de la sécurité routière (CISR). Ce dernier a décidé, le 2 octobre 2015, d’un plan d’actions ambitieux de 22 mesures fortes comprenant notamment une refonte majeure de la stratégie radar. Cette nouvelle stratégie a pour objectif d’augmenter le nombre de zones sécurisées par des dispositifs de contrôle automatisé, en installant notamment des radars « leurres », mais également en augmentant le nombre de radars autonomes déplaçables et en augmentant l’utilisation des radars embarqués dans des véhicules banalisés en confiant leur conduite à des prestataires.
 
@@ -430,7 +418,6 @@ La trajectoire stratégique poursuivie à moyen terme dans le cadre des nouveaux
 - La poursuite de la sécurisation et la modernisation de la chaîne de traitement pour permettre l’évolution réactive des fonctionnalités et la réduction des anomalies ;
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Structures et dispositifs de sécurité routière Programme n° 751 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 - L’enrichissement de l’offre de services afin d’améliorer les fonctionnalités existantes et d’accompagner les pouvoirs publics dans la mise en œuvre des politiques publiques, tels que l’intégration dans la chaîne de nouveaux délits et contraventions, l’industrialisation d’IA Flash, l’exploitation des outils de lutte contre la fraude, et les traitements multi-infractions ;
 
@@ -451,7 +438,6 @@ Ces crédits ont également permis de faire évoluer l’application « Télép
 Les crédits du programme permettront, essentiellement en 2021 et 2022, de poursuivre la modernisation du système d’information de l’Éducation routière et du permis de conduire (SI ERPC) engagée en 2020. Ce projet, approuvé par la Direction du numérique de l’État en 2019, repose sur un marché public dédié et vise à répondre au développement rapide des usages numériques, au risque d’obsolescence des différentes applications (SNPC, PGA, SPD, RESPER, AURIGE, APEP, RAFAEL, ICER, etc) et à la raréfaction des compétences disponibles pour le maintien en conditions opérationnelles de technologies vieillissantes. L’aboutissement de ce programme est indispensable pour disposer d’un système à l’État de l’art, plus évolutif et apte à répondre aux nouveaux enjeux de sécurité routière.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Structures et dispositifs de sécurité routière PRÉSENTATION STRATÉGIQUE Programme n° 751 21 -->
 
 Enfin, et dans l’attente de l’achèvement de la refonte du SI ERPC, ils permettront également de financer les dépenses de maintenance courante et évolutive du système national du permis de conduire (SNPC) ainsi que les dépenses relatives à l’hébergement et à l’exploitation des plateformes de production du permis de conduire sécurisé (serveurs et logiciels).
 
@@ -470,7 +456,6 @@ Enfin, et dans l’attente de l’achèvement de la refonte du SI ERPC, ils perm
 ### INDICATEUR 2.1 Nombre total de lettres de restitution et de retrait de points
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Structures et dispositifs de sécurité routière Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -499,7 +484,6 @@ Les prévisions et la cible tiennent compte de l’effet sur les comportements d
 L’évolution de l’indicateur depuis 2009 est la suivante :
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Structures et dispositifs de sécurité routière Programme n° 751 23 -->
 
 La nouvelle méthode de recueil des données appliquées en 2020 a entraîné une réévaluation des données de vitesses moyennes sur certains réseaux, notamment en agglomération.
 
@@ -537,7 +521,6 @@ Indicateur 1.2.2. « Pourcentage relatif aux immatriculations étrangères »
 - au dénominateur : nombre de dossiers d’infraction pour des infractions relevées au cours de l’année considérée par les dispositifs de contrôle automatisé des vitesses impliquant un véhicule immatriculé dans l’un des pays partenaires, auquel s’ajoute une estimation des plaques étrangères de pays partenaires parmi les plaques non reconnues et auquel on retire les dossiers d’infraction de non infraction, les dossiers d’infraction réimmatriculés CACIR, les dossiers d’infraction avec règle de non-conformité validée et les dossiers d’infraction avec recatégorisation poids lourds – véhicules légers pour les véhicules reconnus avec une plaque étrangère de pays partenaire et estimés avec une plaque étrangère de pays partenaire parmi les plaques non reconnues.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Structures et dispositifs de sécurité routière Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -596,7 +579,6 @@ Date de mise en place des échanges de données :
 - Pays-Bas : 12 février 2014 (reprise des stocks depuis le 15 septembre 2013)
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Structures et dispositifs de sécurité routière Programme n° 751 25 -->
 
 - Allemagne : 27 février 2014 (reprise des stocks depuis le 7 novembre 2013)
 
@@ -657,7 +639,6 @@ En 2018 et 2019, le taux moyen de disponibilité des radars a été inférieur �
 Pour 2022, la cible de disponibilité des radars est fixée à 93 %.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Structures et dispositifs de sécurité routière Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -699,7 +680,6 @@ En raison de la reprise de l'activité et de la hausse du trafic, le nombre de c
 En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est conditionné à l’absence d’infractions constatées pendant un délai déterminé et intervient donc de manière décalée. Ainsi, l’impact des mesures du confinement devrait produire essentiellement ses effets pour l’année 2021 et 2022.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Structures et dispositifs de sécurité routière Programme n° 751 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -730,7 +710,6 @@ En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Structures et dispositifs de sécurité routière Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -759,7 +738,6 @@ En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Structures et dispositifs de sécurité routière Programme n° 751 29 -->
 
 <!-- tableau id=p029-t226 pages=29 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -779,7 +757,6 @@ En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -814,7 +791,6 @@ En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est 
 Le budget pour 2022 tient compte d'un transfert d'un marché, auparavant passé par l'Agence nationale de traitement automatisé des infractions (ANTAI), à la direction générale des finances publiques d'un montant de 0,5 M€ au profit du programme 156 "Gestion fiscale et financière de l’État et du secteur public local".
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 31 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -852,7 +828,6 @@ Totaux 339 950 000 84 150 000 50 000 000 21 986 072
 Les restes à payer concernent principalement les dépenses de maintenance, de déploiement et de pilotage des dispositifs de contrôle automatisé.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -896,7 +871,6 @@ Par ailleurs, la DSR gérait jusque-là directement un parc de radars pédagogiq
 Courant 2021-2022, la DSR doit préparer une rétrocession de ces équipements aux collectivités, en s'appuyant sur le réseau territorial de l'État. Dans la continuité de ce dispositif, cette action se poursuivra, par un financement et une gestion locale de ces équipements.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 33 -->
 
 La dotation demandée pour 2022 doit permettre de financer les dépenses liées :
 
@@ -952,7 +926,6 @@ Ce poste permet d’assurer :
 Le déploiement des radars tourelle se concentre désormais sur de nouveaux emplacements en configuration leurre. Le nouveau radar urbain remplacera des radars feux rouges, des radars fixes situés en agglomération ou sur les itinéraires sécurisés, pour couvrir ensuite de nouveaux emplacements. Ce dispositif urbain se compose comme pour le radar tourelle d’une partie fixe (la tourelle) et d’un matériel de contrôle déplaçable (radar). Selon le cas la tourelle peut comprendre ou non un matériel de contrôle qui mesure le respect de la signalisation tricolore ou la vitesse de circulation.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 S'agissant du radar urbain, fin 2021, l'expérimentation aura permis de déployer 100 cabines (20 radars opérationnels). La cible est de déployer 500 cabines en 2022 (contenant 100 radars actifs).
 
@@ -999,7 +972,6 @@ Le pilotage du déploiement et du maintien en condition opérationnelle se décl
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 35 -->
 
 ### ACTION 26,4 %
 
@@ -1051,7 +1023,6 @@ La subvention pour charges de service public de 74,8 M€ permettra à l’ANTAI
 La dotation en fonds propres de 15 M€ permettra à l’ANTAI d’assurer la maintenance évolutive de ses applications informatiques afin d’y intégrer de nouvelles fonctions ou d’en améliorer le fonctionnement.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 5,0 %
 
@@ -1101,7 +1072,6 @@ A l’appui de ces axes stratégiques, la DSR publie chaque année un appel à p
 Cet appel à projets rencontre un vif succès auprès des équipes d’études et recherches sur des thèmes et disciplines variés. Ceux-ci mobilisent de nouvelles équipes et laboratoires, mais aussi des associations et des spécialistes en ergonomie et biomécanique.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 37 -->
 
 Parmi les projets soutenus, on compte ceux qui se fondent sur les données issues du Registre du Rhône, essentielles au recueil de données complémentaires en santé publique, nécessaires au croisement avec d’autres bases en épidémiologie. Le recueil et le suivi des blessés graves sont notamment des données indispensables au plan national et européen.
 
@@ -1128,7 +1098,6 @@ La DSR mobilisera en 2022 une enveloppe de 6,96 M€ pour financer des campagnes
 La communication constitue un levier de la lutte contre l’accidentalité routière. Elle agit dans un axe de prévention, d'information et d’Éducation afin de changer les comportements. Elle permet également de faire la pédagogie de la règle et de favoriser l’acceptabilité sociale des mesures.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 5. Frais de fonctionnement de la Trésorerie du contrôle automatisé (4,8 M€ en AE et en CP)
 
@@ -1180,7 +1149,6 @@ En 2022, les crédits de cette action ont pour objet de financer :
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 39 -->
 
 ### 1) Fichier national du permis de conduire (19 M€ en AE et en CP)
 
@@ -1207,7 +1175,6 @@ La modernisation et le fonctionnement de l’écosystème de l’Éducation rout
 - Dépenses de mise en œuvre du projet d’évolution : 12,25 M€ en AE et en CP. Ces dépenses portent sur la modernisation du SI du permis de conduire et notamment le déploiement progressif du dispositif Rdv permis (plateforme de réservation permettant aux écoles de conduite et aux candidats libres de réserver en ligne des places d'examen).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -1266,7 +1233,6 @@ La modernisation et le fonctionnement de l’écosystème de l’Éducation rout
 ### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1293,7 +1259,6 @@ Au total, près de 12,4 millions d’ACO initiaux PVe – hors stationnement pay
 En 2017, l’ANTAI a participé à la modernisation des équipements des forces de l’ordre en finançant 12 722 appareils smartphones/tablettes dans le cadre du projet NEO (Nouvel Équipement Opérationnel) porté par les directions générales de la gendarmerie et de la police nationales. A ce titre, l’ANTAI a signé une première convention pluriannuelle de partenariat 2017-2020 avec les deux directions générales prévoyant le financement par l’Agence de la location des nouveaux terminaux. La nouvelle convention tripartite 2021-2024 relative au financement de la location et du fonctionnement de terminaux NEO au titre du PVe, tient compte de l’augmentation de l’activité Pve (en contraventionnel et en délictuel) entre 2016 et 2020 sur la base du nombre de messages d’infraction intégrés dans le système d'information (SI) de l’ANTAI. Le nombre de terminaux dont le financement de la location et du fonctionnement sera assuré par l’ANTAI passera ainsi à 16 578.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Contrôle et modernisation de la politique de la circulation et du PRÉSENTATION STRATÉGIQUE stationnement routiers Programme n° 753 43 -->
 
 Au 1er janvier 2018, la décentralisation et la dépénalisation du stationnement payant sont entrées en vigueur en application de l’article 63 de la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM). Cette réforme donne aux collectivités la pleine compétence en matière de réglementation du stationnement payant et implique la suppression du procès-verbal (PV) à 17 euros en cas de non-respect des règles de paiement du stationnement. Le stationnement payant sur voirie est dépénalisé et l’usager qui ne règle pas son stationnement doit désormais s’acquitter d’une redevance pour occupation du domaine public appelée «  forfait de post-stationnement » ou FPS. Dans le cadre de cette réforme, l’ANTAI a développé un nouveau système d’information et mis en place un conventionnement avec les collectivités qui se sont engagées dans la décentralisation du stationnement payant.
 
@@ -1318,7 +1283,6 @@ La déléguée interministérielle à la sécurité routière, responsable de pr
 ### INDICATEUR 1.1 Taux de transformation des infractions relevées par les dispositifs de verbalisation électronique de l’État en avis de contravention
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1361,7 +1325,6 @@ Mode de calcul :
 - Une cible de 100 % ne peut être poursuivie dans la mesure où le taux demeure tributaire de la saisie initiale des données effectuées lors de la verbalisation ainsi que des retours d’informations des fichiers d’immatriculation interrogés lorsqu’il n’y a pas d’interception par l’agent de la personne en infraction.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 Contrôle et modernisation de la politique de la circulation et du PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES stationnement routiers Programme n° 753 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1386,7 +1349,6 @@ Mode de calcul :
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1409,7 +1371,6 @@ Mode de calcul :
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 Contrôle et modernisation de la politique de la circulation et du PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES stationnement routiers Programme n° 753 47 -->
 
 <!-- tableau id=p047-t226 pages=47 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1424,7 +1385,6 @@ Mode de calcul :
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1440,7 +1400,6 @@ Mode de calcul :
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 Contrôle et modernisation de la politique de la circulation et du JUSTIFICATION AU PREMIER EURO stationnement routiers Programme n° 753 49 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1476,7 +1435,6 @@ Totaux 26 200 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1524,7 +1482,6 @@ La dotation en fonds propres de 1 M€ permettra de financer la maintenance év
 En 2022, l’ANTAI bénéficiera au total d’un financement de l’État de 116 M€, en tenant compte de la dotation versée par le programme 751 « Structures et dispositifs de sécurité routière » (89,8 M€) et de celle au titre du programme 753 (26,2 M€).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 Contrôle et modernisation de la politique de la circulation et du JUSTIFICATION AU PREMIER EURO stationnement routiers Programme n° 753 51 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -1558,7 +1515,6 @@ En 2022, le programme 753 prévoit d’allouer à l’ANTAI une dotation globale
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p052-t140 pages=52 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -1583,7 +1539,6 @@ En 2022, en ce qui concerne les effectifs sous plafond, le schéma d'emploi est 
 S’agissant des emplois hors plafond financés sur recettes propres, il est prévu de les porter de 10 à 11 ETPT afin de tenir compte de la nouvelle convention de délégation de gestion des notifications d'avis de mise en fourrière liant l'ANTAI à la direction générale de la police nationale (DGPN) et à la direction général de la gendarmerie nationale (DGGN).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 53 -->
 
 ## OPÉRATEURS
 
@@ -1622,7 +1577,6 @@ Au titre du financement du programme 753 , l’ANTAI assure le déploiement du p
 L'achèvement du déploiement des outils de verbalisation électronique auprès des forces de l'ordre est effectif depuis juin 2012. Le déploiement du dispositif auprès des collectivités territoriales et les partenariats de l'agence ne cessent quant à eux de progresser.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLF 2022 -->
 
 Fin juin 2021, on comptabilisait ainsi près de 4 300 communes ayant acquis des terminaux de verbalisation et en phase de production réparties de la façon suivante :
 
@@ -1659,7 +1613,6 @@ Hors du champ routier, l’expérimentation de la forfaitisation du délit de co
 En 2020, 112 000 amendes forfaitaires délictuelles (AFD) ont été envoyées, chiffre en hausse de 134 % par rapport à 2019. Cette hausse est liée à la généralisation de la verbalisation via Pve de l’usage de stupéfiants mais également au rattrapage d’envois d’AFD au premier semestre 2020 pour des dossiers de fin 2019.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 55 -->
 
 Enfin, dans le cadre fixé par la loi n°2019-1428 du 24 décembre 2019 d’Orientation des Mobilités, l’ANTAI sera amenée à traiter les infractions issues des nouveaux dispositifs de contrôle automatisé, destinés à garantir le respect des mesures de régulation de la circulation routière et pour partie le respect des normes antipollution (zones à faibles émissions mobilité, voies réservées, péage à flux libre, surcharge des poids lourds).
 
@@ -1686,7 +1639,6 @@ Une attention particulière sera portée sur les dispositifs de la loi d’Orien
 Parallèlement, l’innovation sera au cœur de l’enrichissement de l’offre de services fournie par l’ANTAI et favorisera la politique de dématérialisation et de simplification des services rendus à l’usager en améliorant les interfaces et plus généralement, l’utilisation des applicatifs afin d’en augmenter la valeur d’usage.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLF 2022 -->
 
 <!-- tableau id=p056-t150 pages=56 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -1743,7 +1695,6 @@ S’agissant des emplois hors plafond financés sur recettes propres, il est pr�
 ### MINISTRE CONCERNÉE : JACQUELINE GOURAULT, MINISTRE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1768,7 +1719,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 (1) Le montant de 71 M€ correspond aux 170 M€ reversés en application du b) du 2° du B du I de l’article 49 de la loi n°2005-1719 du 30 novembre 2005 de finances pour 2006, minorés de 99 M€ représentant la compensation de la perte nette de recettes de l’État constatée en application du VI de l'article 63 de la loi n°2014-58 du 27 janvier 2014 de modernisation de l'action publique territoriale et d'affirmation des métropoles.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 l'amélioration des transports en commun de la sécurité et de la circulation PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution à l'équipement des collectivités territoriales pour Programme n° 754 routières 59 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1793,7 +1743,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1816,7 +1765,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 l'amélioration des transports en commun de la sécurité et de la circulation PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution à l'équipement des collectivités territoriales pour Programme n° 754 routières 61 -->
 
 <!-- tableau id=p061-t226 pages=61 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1829,7 +1777,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1845,7 +1792,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 l'amélioration des transports en commun de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour JUSTIFICATION AU PREMIER EURO Programme n° 754 routières 63 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1881,7 +1827,6 @@ Totaux 600 462 493 0 0 0
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1925,7 +1870,6 @@ Le montant de ces dépenses correspond au niveau estimé des recettes encaissée
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Désendettement de l'État Programme n° 755 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1942,7 +1886,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 Ce versement intègre également une fraction du produit des amendes forfaitaires perçues par la voie de systèmes automatiques de contrôle et de sanction qui compense la perte de recettes pour l’État à la suite de la mise en œuvre de la décentralisation du stationnement payant en application de la loi du 27 janvier 2014 de modernisation de l’action publique territoriales et d’affirmation des métropoles.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État Programme n° 755 67 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1967,7 +1910,6 @@ Ce versement intègre également une fraction du produit des amendes forfaitaire
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Désendettement de l'État Programme n° 755 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1990,7 +1932,6 @@ Ce versement intègre également une fraction du produit des amendes forfaitaire
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État Programme n° 755 69 -->
 
 <!-- tableau id=p069-t226 pages=69 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2003,7 +1944,6 @@ Ce versement intègre également une fraction du produit des amendes forfaitaire
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Désendettement de l'État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2019,7 +1959,6 @@ Ce versement intègre également une fraction du produit des amendes forfaitaire
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Désendettement de l'État Programme n° 755 71 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2055,7 +1994,6 @@ Totaux 568 523 343 0 0 0
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Désendettement de l'État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 

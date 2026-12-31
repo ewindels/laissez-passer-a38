@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -126,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Pensions
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pensions Mission Présentation du compte PLF 2023 -->
 
 ## Présentation du compte
 
@@ -181,7 +179,6 @@ La section n° 1 retrace principalement :
 La section n° 3 retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Pensions Mission 9 -->
 
 ## Présentation stratégique de la mission
 
@@ -202,7 +199,6 @@ Le programme 742, « Ouvriers des établissements industriels de l’État »,
 Le programme 743, « Pensions militaires d’invalidité et des victimes de guerre et autres pensions » retrace les dépenses et recettes consacrées aux pensions militaires d’invalidité et des victimes de guerre et à d’autres allocations viagères. En 2021, la dépense du programme représentait 2,5 % de la dépense totale du CAS « Pensions ». Ce taux est décroissant : en 2016, il était de 3,5 %.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pensions Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### Programme 741
 
@@ -229,7 +225,6 @@ Trois taux de contribution de l’État-employeur sont distingués, en lien avec
 Le programme 741 reçoit également d’autres recettes : cotisations salariales et versements des affiliés pour le rachat d’années d’études, recettes de validations de services, reversement par la CNRACL des cotisations et contributions d’agents transférés aux collectivités locales dans le cadre du dispositif de neutralisation financière susmentionné, compensation démographique.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Pensions Mission 11 -->
 
 ##### Programme 742
 
@@ -256,7 +251,6 @@ Au-delà, l’équilibre du FSPŒIE est assuré par une subvention du budget gé
 Le programme 743 retrace les pensions militaires d’invalidité et d’autres pensions dont l’État est directement redevable, financées par le budget général. Il présente la particularité de retracer des dépenses de pensions et allocations qui ne sont équilibrées par aucune cotisation, dans la mesure où il finance soit des régimes sans actifs (pensions des anciens agents du chemin de fer franco-éthiopien, avantages de pension des anciens agents de l’ORTF), soit des prestations ne donnant pas lieu à cotisation (traitements attachés à la Légion d’honneur et à la médaille militaire, pensions du régime concordataire des cultes d’Alsace-Moselle, pensions et rentes des sapeurs-pompiers volontaires victimes d’accident, allocations de reconnaissance des anciens supplétifs d’Algérie, retraites du combattant, pensions militaires d’invalidité et de victimes de guerre ou d’actes de terrorisme). Le financement de ces pensions et allocations provient exclusivement de versements des programmes du budget général concernés par ces dépenses.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pensions Mission Présentation stratégique de la mission PLF 2023 -->
 
 En 2021, les pensions militaires d’invalidité et les retraites du combattant représentent 96,9  % de la dépense du programme.
 
@@ -279,7 +273,6 @@ Note : L’année 2006 a donné lieu à une dépense exceptionnelle de 3 Md€
 Les dépenses du CAS « Pensions » ont progressé fortement jusqu’en 2013 : en euros courants, elles sont passées de 46 475 M€ en 2007 à 55 602 M€ en 2013 (+3,0 % par an en moyenne). Toutefois, depuis 2014, cette progression est atténuée par les effets des réformes des retraites de 2003 et 2010, par la mesure de décalage de la date de revalorisation des pensions de retraite d’avril à octobre, puis d’octobre à janvier, ainsi que par les mesures de sous-indexation en 2019 et 2020. Les impacts sur les dépenses du CAS « Pensions » des réformes passées et en cours sont présentés en détail dans le Rapport sur les pensions de retraite de la fonction publique (« Jaune Pensions ») annexé au projet de loi de finances (PLF).
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Pensions Mission 13 -->
 
 Concernant le programme 741, les dépenses de pensions des fonctionnaires civils et militaires de l’État augmentent en moyenne au rythme de 3,8 % par an depuis 1990, soutenu principalement par celui de la pension moyenne (+2,2 % par an) et celui des effectifs de pensionnés (+1,6 % par an). Sur le plan démographique, le régime de l’État est dans une situation intermédiaire, avec une population de pensionnés qui continue de croître, mais moins vite que celle du régime général. Cette croissance est irrégulière, avec une accélération entre 1998 et 2008 (+2,1 % par an en moyenne) suivi d’un ralentissement ; depuis 2011, les dépenses se sont nettement ralenties (+0,9 % par an en moyenne), du fait du report des départs en retraite lié au recul de l’âge d’ouverture des droits de la réforme des retraites de 2010. Ainsi, la croissance de la dépense de pension s’est significativement modérée entre 2012 et 2021.
 
@@ -306,7 +299,6 @@ Note  : L’évolution des prix est mesurée à partir de l’indice des prix �
 Concernant le programme 742, l’augmentation des dépenses de pensions des ouvriers d’État est plus lente que celle du régime des PCMR (+1,9 % par an en moyenne depuis 1990), en raison d’une diminution régulière des effectifs de pensionnés (-0,4 % en moyenne par an).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pensions Mission Présentation stratégique de la mission PLF 2023 -->
 
 En revanche, la subvention de l’État au Fonds spécial des pensions des ouvriers des établissements industriels d’État est dynamique. De 2006 à 2021, elle progresse de 3,2 % par an en moyenne, soit une augmentation de 548 M€ sur la période. En 2023, le montant prévu de cette subvention est en hausse par rapport à la LFI 2022 (+6,1 %) et l’exécution 2021 (+7 %). En 2021 et 2022, les versements de la part de subvention d’équilibre portée par le ministère des Armées ont été étalés sur dix mois afin d’optimiser la trésorerie du fonds spécial dans un contexte de taux bas.
 
@@ -341,7 +333,6 @@ Concernant l’équilibre du CAS Pensions, il correspond à un solde cumulé tou
 La loi de finances initiale pour 2006 a doté le CAS Pensions, à sa création, de 1 Md€ de solde cumulé. Le solde cumulé du compte est prévu à 9,3 Md€ à fin 2022, après 9,5 Md€ constaté en fin d’exercice 2021. Le montant correspondant au niveau du solde cumulé ne traduit pas une immobilisation de trésorerie sur un compte de l’État et ne peut pas non plus être utilisé pour financer d’autres types de dépenses, dans la mesure où il n’ouvre pas droit à la consommation de crédits budgétaires supplémentaires mais permet seulement d’assurer à chaque instant que toutes les dépenses du CAS Pensions auront été financées par des recettes préalables en lien direct avec la dépense, comme requis par la LOLF (l’objet du CAS Pensions étant de retracer exclusivement les dépenses et les recettes concourant au financement du régime de retraite de la fonction publique d’État et assimilés).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Pensions Mission 15 -->
 
 ##### Tableau : Solde cumulé du CAS Pensions en fin d’année (en Md€)
 
@@ -350,7 +341,6 @@ Le solde cumulé du CAS Pensions prévu en fin d’année 2021 permet ainsi d’
 Par convention, les prévisions pluriannuelles renseignées dans ce document n’intègrent pas les effets d’une réforme des retraites mais évolueront, le cas échéant, conformément aux dispositions prévues par la loi de programmation des finances publiques 2023-2027 et la loi de financement de la sécurité sociale pour 2023. Elles reposent également sur l’hypothèse d’une stabilité des taux de contribution employeur et de la politique salariale.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pensions Mission Équilibre du compte et évaluation des recettes PLF 2023 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -385,7 +375,6 @@ Par convention, les prévisions pluriannuelles renseignées dans ce document n�
 (+ : excédent ; - : charge)
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Équilibre du compte et évaluation des recettes Pensions Mission 17 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -470,12 +459,10 @@ Par convention, les prévisions pluriannuelles renseignées dans ce document n�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Équilibre du compte et évaluation des recettes Pensions Mission 19 -->
 
 Par convention, les prévisions pluriannuelles renseignées dans ce document n’intègrent pas les effets d’une réforme des retraites mais évolueront, le cas échéant, conformément aux dispositions prévues par la loi de programmation des finances publiques 2023-2027 et la loi de financement de la sécurité sociale pour 2023.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pensions Mission Équilibre du compte et évaluation des recettes PLF 2023 -->
 
 Elles reposent également sur l’hypothèse d’une stabilité des taux de contribution employeur et de la politique salariale.
 
@@ -510,7 +497,6 @@ Ces lignes correspondent aux contributions de l’État (budget général et bud
 L’État employeur doit s’acquitter d’une contribution prévue par l’article L. 61 du code des pensions civiles et militaires de retraite, en application des dispositions de l’article 63 de la loi n° 2003-775 du 21 août 2003 portant réforme des retraites. Pour 2023, cette contribution employeur est établie sur la base d’un taux de contribution fixé pour les personnels civils à 74,28 % du traitement indiciaire brut et des primes ouvrant droit à pension.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Équilibre du compte et évaluation des recettes Pensions Mission 21 -->
 
 Les prévisions de recettes pour 2023 s’établissent à 33 966 M€, contre 32 676 M€ en loi de finances pour 2022 et 32 174 M€ en exécution 2021.
 
@@ -539,7 +525,6 @@ La ligne 12 correspond aux cotisations salariales des fonctionnaires de La Poste
 La ligne 32 correspond à la participation de La Poste aux charges de pension de ses agents fonctionnaires. En vertu de l’article 30 de la loi n° 90-568 du 2 juillet 1990 relative à l’organisation du service public de La Poste et à France Télécom, La Poste verse à l’État une contribution employeur à caractère libératoire. Après 32,50  % en 2018, le taux d’équité concurrentielle (TEC) s’est établi à 26,90 % en 2019, taux qui a été prolongé provisoirement en 2020 le temps d’analyser et instruire les conséquences de la suppression de la part salariale des cotisations chômage en 2018 d’une part, et du désassujetissement des fonctionnaires à la taxe d’apprentissage en 2020 d’autre part. Cette instruction a donné lieu à une révision du périmètre des charges ayant vocation à être couvertes par la contribution employeur libératoire par le décret n° 2021-1210 du 20 septembre 2021 modifiant le décret n° 2007-3 du 1er janvier 2007 portant les modalités de détermination et de versement de la contribution employeur libératoire au titre des fonctionnaires de La Poste. Ces nouvelles dispositions conduisent à diminuer le niveau du TEC, qui s’est établit à 21,83 % en 2021 et 20,20 % en 2022. Ce niveau est également retenu pour l’estimation des recettes 2023, laquelle prend également en compte la régularisation, répartie sur cinq années, des montants trop-versés entre 2018 et 2020.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pensions Mission Équilibre du compte et évaluation des recettes PLF 2023 -->
 
 Le montant global prévu pour 2023 est de 387 M€, contre 388 M€ en loi de finances pour 2022 et 564 M€ en exécution 2021.
 
@@ -572,7 +557,6 @@ Ces lignes correspondent aux recettes reçues au titre de la validation des serv
 La validation des services auxiliaires (VSA) a été supprimée par l’article 53-II de la loi du 9 novembre 2010 portant réforme des retraites pour les fonctionnaires titularisés après le 1 er janvier 2013, mais restait ouverte pour les fonctionnaires titularisés avant cette date, qui devaient déposer leur demande dans les deux années qui suivaient leur date de titularisation. La prévision de recettes pour 2023 s’établit à 15 M€, contre 53 M€ en loi de finances pour 2022 et 49 M€ en exécution 2021. Le montant effectif des recettes dépend en réalité du volume de traitement des dossiers dans les ministères (en particulier aux ministères de l’Éducation nationale, et de l’Enseignement supérieur et de la recherche), susceptible de variation notamment au regard des comportements individuels. Depuis 2020, un fléchissement des recettes est observé avec l’achèvement progressif du traitement des stocks dans les ministères.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Équilibre du compte et évaluation des recettes Pensions Mission 23 -->
 
 ###### Retenues pour pension au titre du rachat des années d’études (lignes 9 + 49)
 
@@ -607,7 +591,6 @@ La prévision de recettes pour 2023 s’établit à 633 M€, contre 470 M€ 
 Ces lignes comprennent les recettes provenant du recouvrement des trop-versés sur pensions civiles et militaires. Elles correspondent, comme dans les autres régimes de retraite, principalement aux indus en cas de décès.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pensions Mission Équilibre du compte et évaluation des recettes PLF 2023 -->
 
 Les recettes attendues en 2023 (23 M€) sont en diminution légère par rapport à la loi de finances pour 2022 (27 M€), et à un niveau proche de celui exécuté en 2021 (21 M€). Cette augmentation est liée à la surmortalité des pensionnés constatée en 2021 et 2022.
 
@@ -646,7 +629,6 @@ La recette attendue pour le régime de retraite des ouvriers d’État est estim
 Cette ligne correspond aux produits financiers, aux produits techniques, ainsi qu’aux produits exceptionnels. La prévision de recettes pour 2023 s’établit à 0,02 M€.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Équilibre du compte et évaluation des recettes Pensions Mission 25 -->
 
 ###### Autres financements (ligne n° 75)
 
@@ -687,7 +669,6 @@ La recette inscrite en ligne 93 correspond à un versement inscrit en dépenses 
 La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses du programme du budget général n°  195 « Régimes de retraite des mines, de la Seita et divers » de la mission « Régimes sociaux et de retraite ». Une recette de 0,08 M€ est attendue pour 2023.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pensions Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -735,7 +716,6 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Pensions Mission 27 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -793,7 +773,6 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pensions Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -829,7 +808,6 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -858,7 +836,6 @@ Pour la même raison, l’augmentation de la durée d’assurance de référence
 Les pensions militaires de droit direct représentent environ 15 % des dépenses du programme. 12 500 nouvelles pensions militaires sont anticipées en 2023, à un niveau comparable à celui de 2021 et 2022.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Pensions civiles et militaires de retraite et allocations temporaires Présentation stratégique Programme n° 741 d'invalidité 31 -->
 
 Contrairement aux civils, les militaires ne sont pas soumis à un âge légal d’ouverture des droits mais doivent effectuer une durée effective de service qui dépend de leur grade. En 2021, dernière année connue, et hors invalidité, les militaires ont fait valoir leurs droits à la retraite en moyenne à 49 ans et 1 mois, avec des différences importantes selon le grade et entre la Gendarmerie et les Armées.
 
@@ -885,7 +862,6 @@ INDICATEUR 2.1 : Dépenses de pensions civiles et militaires de retraites et all
 ##### écart entre la prévision et l'exécution
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -920,7 +896,6 @@ Le résultat correspond au coût moyen complet d’un ressortissant du régime, 
 L’indicateur « coût de gestion des pensions civiles et militaires de retraite pour 100 € de pensions versés » est également décliné en deux sous-indicateurs.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Pensions civiles et militaires de retraite et allocations temporaires Objectifs et indicateurs de performance Programme n° 741 d'invalidité 33 -->
 
 Le sous-indicateur « coût de gestion des pensions civiles et militaires de retraite pour 100 € de pensions versés » rapporte, pour une année considérée, le coût « DGFiP » de gestion du régime des PCMR au montant des PCMR payées. Il consolide les données des services de la DGFiP : celles du SRE (chargé de l’enregistrement des droits, de leur contrôle, de leur liquidation et de la concession) avec celles relatives aux coûts supportés par les centres de gestion des retraites, chargés du paiement. Il est ainsi établi comme suit :
 
@@ -976,7 +951,6 @@ L’amélioration de l’efficience de la gestion oriente l’indicateur dans un
 Les résultats du premier sous-indicateur sont sensibles à la variation des données de coût générales de la DGFiP, influencées par l’évolution de la masse salariale et notamment les effets de revalorisation, de GVT (glissement vieillesse-technicité) et de hausse des cotisations sociales. Ils ont également été impactés par la charge additionnelle représentée par l’affranchissement des correspondances destinées à informer et répondre aux usagers sur la mise en place du prélèvement à la source et les variations du taux de CSG prélevée sur les pensions.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Objectifs et indicateurs de performance PLF 2023 -->
 
 L’action sur les coûts du SRE est étroitement liée à la mise en œuvre de la réforme de la gestion des pensions au travers du compte individuel de retraite, et notamment au rythme auquel les employeurs ont transféré au Service des Retraites de l’État la gestion du processus de départ. La cible actualisée 2022 et les cibles 2023 à 2025 sont ainsi en amélioration par rapport au résultat 2021, en cohérence avec les bénéfices de gestion retirés de la réforme.
 
@@ -1017,7 +991,6 @@ La valorisation de ce coût amont conduit ainsi à majorer le coût DGFiP 2021 d
 Source des données : Direction du budget / DGFiP - Service des retraites de l’État.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Pensions civiles et militaires de retraite et allocations temporaires Objectifs et indicateurs de performance Programme n° 741 d'invalidité 35 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1042,7 +1015,6 @@ Ce contexte implique donc une prévision fine de l’évolution tant des dépens
 L’indicateur rapporte à la dépense prévue, l’écart en valeur absolue entre la dépense constatée et la prévision de dépense de pensions au sens strict, c’est-à-dire hors dépenses de transferts inter-régimes et en particulier hors dépenses de compensations, inscrite au projet de loi de finances. Il est décliné en trois sous-indicateurs  : un sous-indicateur global, un sous-indicateur hors effet de la revalorisation des pensions, qui fait abstraction de l’erreur liée à ce paramètre et un sous-indicateur hors effet de la revalorisation des pensions et des changements de comportements de départs à la retraite par rapport à la prévision. On rappelle que les pensions sont revalorisées selon l’évolution de l’indice des prix à la consommation hors tabac, en application des dispositions des articles L. 341-6 et L. 161-23-1 du code de la sécurité sociale. A partir de 2019, cette revalorisation intervient le 1er janvier, hors les pensions d’invalidité, revalorisées au 1er avril.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1065,7 +1037,6 @@ Cet indicateur porte sur les dépenses de pensions civiles et militaires stricto
 Source des données : direction du budget / DGFiP - Service des retraites de l’État
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Pensions civiles et militaires de retraite et allocations temporaires Présentation des crédits et des dépenses fiscales Programme n° 741 d'invalidité 37 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1102,7 +1073,6 @@ Source des données : direction du budget / DGFiP - Service des retraites de l�
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p038-t226 pages=38 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1153,7 +1123,6 @@ Source des données : direction du budget / DGFiP - Service des retraites de l�
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Pensions civiles et militaires de retraite et allocations temporaires Justification au premier euro Programme n° 741 d'invalidité 39 -->
 
 ## Justification au premier euro
 
@@ -1171,7 +1140,6 @@ Source des données : direction du budget / DGFiP - Service des retraites de l�
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1207,7 +1175,6 @@ Source des données : direction du budget / DGFiP - Service des retraites de l�
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Pensions civiles et militaires de retraite et allocations temporaires Justification au premier euro Programme n° 741 d'invalidité 41 -->
 
 ### Justification par action
 
@@ -1250,7 +1217,6 @@ Cette augmentation s’explique par les éléments suivants :
 - extension en année pleine des dépenses de pensions entrées en paiement dans le courant de l’année 2022 : +884 M€, dont +809 M€ pour les pensions de droit direct et +75 M€ pour les pensions de droit dérivé ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Justification au premier euro PLF 2023 -->
 
 - entrée de nouvelles pensions en 2023 : +973 M€, dont +797 M€ au titre des pensions de droit direct, et +176 M€ au titre des pensions de droit dérivé ;
 
@@ -1294,7 +1260,6 @@ Les dépenses relatives aux affiliations rétroactives (AFR) correspondent aux c
 Enfin, les autres dépenses correspondent, entre autres, aux remboursements aux agents des cotisations salariales acquittées à tort, remboursements aux employeurs des contributions acquittées à tort, frais de justice et intérêts moratoires. Elles sont prévues à 6,20 M€ pour 2023.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Pensions civiles et militaires de retraite et allocations temporaires Justification au premier euro Programme n° 741 d'invalidité 43 -->
 
 <!-- tableau id=p043-t179 pages=43 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1345,7 +1310,6 @@ Les dépenses de pensions militaires sont estimées à 10 104,52 M€ pour 202
 - dépenses non reconduites en 2022 représentant le coût des pensions dont les titulaires sont décédés en 2021 : -169 M€, dont -111 M€ au titre des décès d’ayants droit, et -58 M€ au titre des décès d’ayants cause ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 Justification au premier euro PLF 2023 -->
 
 - extension en année pleine des dépenses de pensions entrées en paiement dans le courant de l’année 2022 : +154 M€, dont +135 M€ pour les pensions de droit direct et +19 M€ pour les pensions de droit dérivé ;
 
@@ -1389,7 +1353,6 @@ Les dépenses relatives aux affiliations rétroactives (AFR) au titre des milita
 Enfin, les autres dépenses sont prévues à 0,20 M€ pour 2023.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Pensions civiles et militaires de retraite et allocations temporaires Justification au premier euro Programme n° 741 d'invalidité 45 -->
 
 <!-- tableau id=p045-t156 pages=45 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1446,7 +1409,6 @@ Les autres dépenses (remboursements, frais de justice et intérêts moratoires)
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Ouvriers des établissements industriels de l'État Programme n° 742 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1489,7 +1451,6 @@ Ce programme est structuré en 4 actions (l’action 2 ayant été supprimée à
 Action n° 5 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Ouvriers des établissements industriels de l'État Présentation stratégique Programme n° 742 49 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1508,7 +1469,6 @@ Action n° 5 : Rentes accidents du travail des ouvriers civils des établissem
 ##### INDICATEUR 3.1 : Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Ouvriers des établissements industriels de l'État Programme n° 742 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1551,7 +1511,6 @@ Les prévisions de coûts du processus de contrôle liquidation sont établies �
 Les cibles pluriannuelles 2023 à 2025 prévoient une augmentation du coût unitaire d’un contrôle de liquidation du fait de l’augmentation du prix standard des ETP et des prévisions d’inflation à la hausse, malgré une diminution des prévisions du nombre de de contrôles de liquidations, justifiée par une baisse des prévisions de départs annuels (1 781 en 2023 et 1 721 en 2025).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Ouvriers des établissements industriels de l'État Programme n° 742 51 -->
 
 #### INDICATEUR
 
@@ -1594,7 +1553,6 @@ Un recouvrement efficace est un objectif de performance et un moyen de bonne ges
 - à long terme, elles peuvent faire l’objet de remises gracieuses ou d’admissions en non-valeur, inscrites comme charges au budget du régime, ce qui, mécaniquement, accroît également le besoin de subvention.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Ouvriers des établissements industriels de l'État Programme n° 742 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -1627,7 +1585,6 @@ Ce contexte implique donc une connaissance fine de l’évolution des dépenses 
 À titre d’information, l’âge moyen à la date de radiation des contrôles, calculé à partir des départs à la retraite au titre de la vieillesse et de l’invalidité sur le périmètre des titres définitifs et des avances, s’est établi sur le flux 2021 à 60,8 ans. Suite aux réformes des retraites passées, il devrait continuer à progresser en raison de l’allongement de la durée de cotisation et du recul des âges d’ouverture des droits à la retraite et d’annulation de la décote (réforme 2010).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Ouvriers des établissements industriels de l'État Programme n° 742 53 -->
 
 #### INDICATEUR
 
@@ -1657,7 +1614,6 @@ L’écart entre la prévision et l’exécution pour 2021 tient principalement 
 Par ailleurs, malgré une baisse régulière des effectifs de pensionnés (-3 619 entre 2022 et 2025), la chronique des dépenses de pension présentée sur la période 2022-2025, est en hausse sous l’effet notamment de l’augmentation pour la même période du niveau de la pension moyenne, pour les pensions de droit direct d’une part (+215  € mensuels) et, pour les pensions de droit dérivé d’autre part (+91 € mensuels).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Ouvriers des établissements industriels de l'État Programme n° 742 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1698,7 +1654,6 @@ Par ailleurs, malgré une baisse régulière des effectifs de pensionnés (-3 6
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Ouvriers des établissements industriels de l'État Programme n° 742 55 -->
 
 <!-- tableau id=p055-t226 pages=55 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1737,7 +1692,6 @@ Par ailleurs, malgré une baisse régulière des effectifs de pensionnés (-3 6
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Ouvriers des établissements industriels de l'État Programme n° 742 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -1756,7 +1710,6 @@ Par ailleurs, malgré une baisse régulière des effectifs de pensionnés (-3 6
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Ouvriers des établissements industriels de l'État Justification au premier euro Programme n° 742 57 -->
 
 ### Dépenses pluriannuelles
 
@@ -1792,7 +1745,6 @@ Totaux 7 451 261 0 0 0
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Ouvriers des établissements industriels de l'État Programme n° 742 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -1843,7 +1795,6 @@ En 2023, les dépenses de pension devraient s’élever à 1 963,1 M€ :
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Ouvriers des établissements industriels de l'État Justification au premier euro Programme n° 742 59 -->
 
 <!-- tableau id=p059-t204 pages=59 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1883,7 +1834,6 @@ Ces dépenses sont retracées dans le compte prévisionnel pour 2023 du FSPŒIE 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Ouvriers des établissements industriels de l'État Programme n° 742 Justification au premier euro PLF 2023 -->
 
 #### ACTION (0,3 %)
 
@@ -1928,7 +1878,6 @@ Cette action retrace les rentes d’accidents du travail des ouvriers civils des
 Pour l’année 2022, la dépense devrait représenter 54 810 188 €, dont 54 297 687 € pour les dépenses de prestations et 512 501 € pour les frais de gestion de ce fonds par la Caisse des dépôts et consignations pour le compte du ministère de la défense.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Ouvriers des établissements industriels de l'État Justification au premier euro Programme n° 742 61 -->
 
 Pour 2023, le montant total de la dépense est prévu à 57 696 193 €, dont 57 087 692 € au titre des dépenses de prestations. Ce montant est susceptible de subir des aléas en raison de la part correspondant aux rentes et de celle correspondant aux capitaux, mais également compte tenu de la part versée au titre de l’amiante qui a un effet, notamment le niveau de la rente moyenne. Ce montant intègre les frais de gestion estimés à 608 501 €.
 
@@ -1963,7 +1912,6 @@ Pour 2023, le montant total de la dépense est prévu à 57 696 193 €, dont
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2000,7 +1948,6 @@ Ce programme fait intervenir plusieurs gestionnaires et comptables :
 - l’Association pour la prévoyance collective (APC), qui assure la gestion, pour le compte de l’État, des allocations sur-complémentaires de retraite versées à certains anciens agents de l’ORTF non-journalistes.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Présentation stratégique Programme n° 743 65 -->
 
 ##### Structuration en actions
 
@@ -2023,7 +1970,6 @@ Ce programme se décline en sept actions, en fonction de la nature des différen
 Chaque action bénéficie d’un financement identifié par le programme support. Cette structuration du programme assure la lisibilité et la transparence des flux budgétaires et financiers. Les deux premières actions représentent 98  % des crédits du programme. La dépense du programme est en diminution tendancielle en raison de la baisse des effectifs des populations bénéficiaires.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2076,7 +2022,6 @@ Chaque action bénéficie d’un financement identifié par le programme support
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Présentation des crédits et des dépenses fiscales Programme n° 743 67 -->
 
 <!-- tableau id=p067-t226 pages=67 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -2123,7 +2068,6 @@ Chaque action bénéficie d’un financement identifié par le programme support
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -2145,7 +2089,6 @@ Chaque action bénéficie d’un financement identifié par le programme support
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Justification au premier euro Programme n° 743 69 -->
 
 ### Dépenses pluriannuelles
 
@@ -2181,7 +2124,6 @@ Totaux 1 315 282 564 0 0 0
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -2217,7 +2159,6 @@ Au 31 décembre 2021, 115 768 légionnaires et médaillés militaires perçoiv
 Le programme n° 129 Coordination du travail gouvernemental, placé sous la responsabilité du Premier ministre, prévoit les crédits nécessaires au financement de ces traitements.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Justification au premier euro Programme n° 743 71 -->
 
 <!-- tableau id=p071-t177 pages=71 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2255,7 +2196,6 @@ Le programme n° 169 Reconnaissance et réparation en faveur du monde combattan
 Le montant inscrit en dépenses de fonctionnement, 0,1 M€, correspond aux intérêts moratoires payés par l’État en cas de condamnation judiciaire et pris en charge directement par le programme 743.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p072-t179 pages=72 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2299,7 +2239,6 @@ Ce régime bénéficie, au 31 décembre 2021, à 849 personnes. Pour 2023, la p
 Le programme n° 216 Conduite et pilotage des politiques intérieures placé sous la responsabilité du ministre de l’Intérieur et inscrit au sein de la mission Administration générale et territoriale de l’État, prévoit les crédits nécessaires au financement de ces pensions.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Justification au premier euro Programme n° 743 73 -->
 
 <!-- tableau id=p073-t156 pages=73 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2343,7 +2282,6 @@ Sur cette base, le montant des dépenses de l’action 04 en 2023 est estimé �
 Le programme n° 169 Reconnaissance et réparation en faveur du monde combattant, placé sous la responsabilité du ministre des armées, intègre les crédits nécessaires au financement de ces dépenses et l’Office national des anciens combattants (ONAC) prend en charge le paiement des allocations, pour le compte de l’État.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p074-t156 pages=74 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2383,7 +2321,6 @@ Afin de financer ces pensions, l’État verse à la CDC une subvention. Le prog
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Justification au premier euro Programme n° 743 75 -->
 
 #### ACTION (0,9 %)
 
@@ -2430,7 +2367,6 @@ Depuis le 1er janvier 2014, le programme n° 161 Sécurité civile relevant de 
 À l’issue de la dissolution de l’ORTF (Office de radiodiffusion télévision française), le 1 er janvier 1975, la gestion des opérations de liquidation de l’office a été confiée au ministère de l’économie et des finances.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 Justification au premier euro PLF 2023 -->
 
 À ce titre, un certain nombre d’avantages de pensions, retracés au programme 743, sont toujours versés à d’anciens agents de l’office. Il s’agit :
 

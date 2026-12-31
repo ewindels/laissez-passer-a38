@@ -96,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Écologie et développement durable 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -134,7 +133,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Écologie et développement durable Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2006 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -165,7 +163,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Écologie et développement durable 9 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -196,7 +193,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions Programme n° 181 11 -->
 
 ## PROGRAMME 181
 
@@ -215,7 +211,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prévention des risques et lutte contre les pollutions Programme n° 181 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -234,7 +229,6 @@ En application de la directive européenne dite « IPPC », environ 7000 install
 Le ministère s’est fortement impliqué dans les négociations préalables à l’adoption de REACH intervenue en décembre 2006. Le MEDD assurera une coordination de l’action des différents départements ministériels pour la mise en œuvre du règlement. Les principes d’organisation de l’expertise ont été fixés. L’AFSSET sera la tête de réseau et le BERPC (bureau d’évaluation des risques des produits et agents chimiques), association constituée par l’INERIS et l’INRS, qui regroupe des compétences de toxicologie, d’écotoxicologie et de physico-chimie, assurera l’expertise de premier niveau. Les effectifs de l’administration centrale du ministère seront renforcés de quatre personnes en 2007 pour se préparer à ces échéances. Une étape importante a été franchie dans la mise en œuvre du dispositif biocides, en application d’une directive européenne. En effet  depuis le 1er septembre 2006, tous les produits contenant des substances pour lesquelles aucune demande explicite de maintien  sur le marché n’avait été préalablement  faite par leur producteur ont été retirés du marché.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 181 Prévention des risques et lutte contre les pollutions 13 -->
 
 ## S’il reste à régler la question des contrôles, des avancées significatives sont à noter en ce qui concerne la mise en œuvre des processus REACH et Biocides qui nécessiteront des moyens renforcés. Déchets
 
@@ -247,7 +241,6 @@ Le décret et les arrêtés d’application de l’ordonnance transposant la dir
 L’élaboration de 120 PPRT a été lancée, en commençant par l’analyse des études de dangers réalisées par les exploitants des installations à hauts risques. 5 PPRT ont été prescrits en 2006 et l’un d’entre eux approuvé en mars 2007. Environ 175 CLIC, comités locaux d’information et concertation, sont maintenant en place autour des sites à hauts risques, permettant ainsi de renforcer la transparence, l’information et le dialogue local. Dans le cadre des actions nationales de l’inspection des installations classées, des actions de contrôle ciblées ont porté notamment sur les établissements Seveso « AS » (à hauts risques) (qui ont tous été visités en 2006), les silos de stockage de céréales et les dépôts d’engrais à base d’ammonitrates. Comme cela pouvait être prévu, l’objectif assigné par le Parlement d’achever les PPRT en 2008 ne sera pas atteint. Ceci s’explique par la grande nouveauté du dispositif, que les divers acteurs (administrations, élus, population intéressée) doivent progressivement s’approprier et par sa difficulté intrinsèque : introduction de l’approche probabiliste dans les études de danger, introduction de mesures de maîtrise de l’urbanisation fortes, qui peuvent aller jusqu’à l’expropriation dans les zones les plus exposées aux risques. Néanmoins, le dispositif est bien engagé et il faut prévoir une importante augmentation des crédits nécessaires pour appuyer la démarche de maîtrise foncière par les communes des zones les plus exposées aux risques et délimitées comme telles dans les PPRT 3 - Prévention des risques naturels L’objectif ministériel de 5 000 communes couvertes par un PPRN approuvé à la fin 2005 a été atteint. Au 31 décembre 2006, 5436 communes étaient dotées d’un PPRN approuvé. Au 28 mars 2007, 5701 PPRN étaient approuvés et 6821 prescrits. La forte mobilisation des préfets et des directions départementales de l’équipement (DDE) en premier lieu, mais aussi des services  régionaux (DIREN) et centraux de l’Etat a été déterminante dans la réalisation de ces objectifs. Le recensement exclut les plans de surfaces submersibles qui visent d’abord à faciliter le libre écoulement des eaux et qui offrent une protection moindre des personnes et des biens. Un nouvel objectif a été défini pour les prochaines années par le ministère de l’écologie et du développement durable, celui d’atteindre 7 000 communes couvertes par un PPRN approuvé d’ici la fin 2011. Un volet spécifique Antilles du plan Séisme a été élaboré en 2006 et présenté en conseil des ministres du 17 janvier 2007. Il s’inscrit dans le cadre du plan national de prévention du risque sismique, lancé en 2005, et a pour priorité le renforcement du bâti existant. Depuis le 1er juin 2006, les propriétaires de biens immobiliers sont tenus de fournir aux acheteurs et aux locataires un « état des risques » reprenant les informations présentes dans les PPR prescrits ou approuvés. Un bilan, globalement satisfaisant, du démarrage de ce dispositif a été réalisé dernièrement pour l’améliorer encore. Le champ d’intervention du fonds de prévention des risques naturels majeurs a été sensiblement élargi par le législateur au bénéfice des actions de prévention en 2005 puis en 2006. De nombreuses acquisitions amiables ont ainsi permis de réduire la vulnérabilité des populations les plus exposées, que ce soit dans le sud de la France ou dans les départements d’outre-mer. Les collectivités territoriales ont pu entreprendre des travaux de prévention prévus de longue date mais bloqués faute de financement. Les trois quarts des dépenses nécessaires aux PPRN et aux actions d’information préventive sur les risques majeurs ont été prises en charge par ce fonds. Des sommes importantes ont aussi été attribuées aux Plans d’action de prévention des inondations (PAPI). C’est donc au prix d’une contribution du fonds de prévention des risques naturels majeurs très supérieure aux ressources annuelles de ce fonds qu’il a été possible  de conduire les actions qui viennent d’être rappelées. Par arrêté du 29 septembre 2006 du ministère de l’écologie et du développement durable, le taux de prélèvement du fonds de prévention des risques naturels majeurs sur le produit des primes ou cotisations additionnelles relatives à la garantie contre le risque de catastrophes naturelles a ainsi été porté de 2 à 4%, après avis favorable du comité consultatif de la législation et de la réglementation financières en date du 19 septembre 2006.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prévention des risques et lutte contre les pollutions Programme n° 181 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 ## POLITIQUE DE L’EAU
 
@@ -256,7 +249,6 @@ La politique de l’eau est portée par deux actions sur chacun des programmes 1
 52 services d’annonces de crues se partageaient la surveillance du territoire en 2000, répartis sur 70 sites. Chaque service réunissait 2 ou 3 ETP en moyenne, mais répartis sur plusieurs agents. La réforme a consisté à créer 22 services de prévision des crues (7 en DIREN, 14 en DDE, 1 à Météo France) dotés aujourd’hui de 190 ETP dont 10 créations au MEDD en LFI 2005. Par ailleurs, un budget opérationnel de programme de bassin a été mis en place avec succès sur les bassins Rhin-Meuse et Rhône Méditerranée et Corse, afin de donner au préfet coordonnateur de bassin les moyens financiers d’adapter la lutte contre les inondations aux réalités du terrain, avec le DIREN de bassin et l’équipe des DIREN du bassin. Cette organisation autorise une meilleure prise en compte des spécificités locales et de leurs effets à l’échelle du bassin hydrographique - seul niveau pertinent pour mener une politique efficace en matière de lutte contre les inondations - et permet, par conséquent, une meilleure définition des priorités d’intervention. Le comité interministériel d’audit des programmes s’est félicité des résultats obtenus par le BOP de bassin Rhône-Méditerranée, s’agissant aussi bien du bon emploi des fonds que de la mobilisation des collectivités locales qui se voient tenues informées de l’exécution des projets.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 181 Prévention des risques et lutte contre les pollutions 15 -->
 
 Une mesure d’automatisation des tâches.
 
@@ -265,7 +257,6 @@ La nécessité de rationaliser et de moderniser l’organisation de la prévisio
 -du pourcentage de la population habitant en zone inondable bénéficiant d’atlas des zones inondables mis en ligne qui s’élève à 88% pour une prévision de 75% dans le PAP 2007 ; - du taux de visites des barrages autorisés au titre de la loi sur l’eau qui s’élève à 70% pour 62% prévus et le nombre de contrôles par ETP qui est de 2,1 lorsque la prévision était de 1,7 dans le PAP 2007 ; - du taux de conformité des barrages qui atteint 98,7%, à comparer au 94% de 2005, soit une progression de près de 4 points. Ce taux est désormais très proche de l’objectif fixé pour 2010, à savoir un taux de 100% de conformité. S’agissant de la prévision des crues, les résultats obtenus en 2006 sont très supérieurs à ceux de 2005. La carte vigilance « crues » devait être mise en place à titre expérimental en 2006. Effectivement mise en ligne le 11 juillet 2006, elle a immédiatement constitué un instrument d’alerte pour les préfets et les maires. Les inondations d’octobre survenues sur la Meuse ont ainsi pu être signalées et le taux global de fiabilité est estimé à 68%, soit un niveau de fiabilité très proche de celui qui avait été prévu pour 2006 (75%). Les crédits mis en place ont permis de poursuivre 42 programmes d’actions de prévention des inondations (PAPI), qui concernent presque tous les bassins sur lesquels des crues importantes ont été enregistrées depuis une quinzaine d’années (Somme, Odet, Saône, Meuse, Maine, Gardons, de l’Ouvèze, Siagne, etc.), ainsi que le plan Rhône. Deux nouveaux plans « grands fleuves » ont également pu être engagés sur la Garonne et la Seine dans le cadre du plan de relance de la lutte contre les inondations annoncé par le Premier ministre, le 12 juillet 2006. Ces résultats n’ont pu être obtenus que grâce à la mobilisation du fonds de prévention des risques naturels majeurs (FPRNM). Celui-ci a en effet contribué au financement de nouvelles opérations à maîtrise d’ouvrage des collectivités locales pour un montant total de 19,2 M€. Cet effort s’est traduit par une amélioration de la performance puisque le résultat obtenu concernant l’indicateur de population résidant en zone inondable ayant connu une baisse significative d’aléas est supérieur de près d’1 point à la prévision (sous-indicateur 4.1). 1.2) En ce qui concerne l’application de la DCE et des autres directives en matière de lutte contre la pollution, le programme est axé sur la lutte contre la pollution qui est mise en œuvre grâce à trois instruments : la police (y compris celle exercée par le CSP), les recettes perçues et les subventions versées par les agences de l’eau et enfin le système d’information sur l’eau. Deux types de mesure ont été appliqués : Trois mesures de rationalisation de l’organisation et des tâches : Dans le cadre de la réforme globale de l'administration départementale de l'Etat dans le domaine de l'eau, une circulaire sur la réorganisation de la police de l'eau et l'évolution des missions interservices de l'eau (MISE) a été signée, le 26 novembre 2004, et prévoit la mise en place d'un service unique de police de l'eau dans chaque département, au lieu des 4 à 8 services qui exerçaient ces missions auparavant et la transformation des missions interservices de l'eau (MISE), en de véritables outils de définition d'une politique de l'eau au niveau du département. Ce service unique de police de l’eau a été désigné par les préfets et est en place le 1er janvier 2007. Dans la plupart des cas, il s’agit de la DDAF. Des accords ont été passés entre le MEDD, le MAP et le MTETM pour geler le nombre d’ETPT affectés à la police de l’eau pour trois ans, favoriser la mobilité des agents des DDE vers les DDAF, notamment en donnant une priorité aux agents DDE pour l’accueil en détachement en DDAF et en favorisant une gestion personnalisée et adaptée de ces agents. Le réseau multithématique de laboratoires des DIREN d’analyse physico chimique est réorienté vers l’hydrobiologie pour caractériser l’état des masses d’eau (cours d’eau, nappes phréatiques, etc.) et le comparer au « bon état écologique » en 2015, conformément à la DCE. La sous-traitance des analyses physico chimiques (ce qui suppose cependant la conservation d’un savoir faire) est maintenant privilégiée, les entreprises proposant des prestations satisfaisantes.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prévention des risques et lutte contre les pollutions Programme n° 181 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 Enfin, la direction de l’eau a engagé des mesures de simplification des règles en matière de police. Une ordonnance portant diverses mesures de simplification en matière de police de l’eau et des milieux aquatiques, de la pêche et de l’immersion des déchets a été ratifiée par la loi sur l’eau et les milieux aquatiques du 30 décembre 2006. Elles unifient, en ce qui concerne le régime des installations, la police de l’eau et la police de la pêche et elle prévoit une possibilité de transaction pénale pour la police de l’eau, comme cela existe déjà pour la police de la pêche. En application de ces dispositions, la nomenclature qui sert de base aux activités de police et les seuils déclenchant les procédures d’autorisation ont fait l’objet d’une simplification générale par décret. Des mesures d’automatisation des tâches : Le SI eau (système d’information sur l’eau) est l’instrument d’application des directives et collecte, bancarise et valorise les données sur l’eau. La directive cadre sur l’eau exige d’ailleurs la mise en place du réseau de surveillance du bon état de l’eau et des milieux aquatiques au 31 décembre 2006, notamment pour ce qui concerne la mesure des pollutions. Conformément aux stratégies de « benchmarking », les divers participants au SI eau (associations, services de l’Etat, établissements publics administratifs ou industriels et commerciaux) conservent leurs applications et leurs bases de données, mais ces systèmes sont rendus interopérables. En ce qui concerne la police, un système informatique de gestion des remontées d’information est par ailleurs en cours de développement : il permettra de vérifier la cohérence générale des contrôles effectués et de piloter plus efficacement leur intervention, autorisant ainsi une future hausse de productivité. L’observation des résultats obtenus par les services révèle un accroissement de la performance, sauf en ce qui concerne l’activité de police de l’eau en matière d’application de la directive « nitrates ». Les résultats obtenus pour les indicateurs sont conformes, voire supérieurs aux prévisions établies dans le PAP 2006 et le PAP 2007. Il s’agit notamment des dépenses de fonctionnement des agences de l’eau sur le montant des aides versées qui est de 8 % conformément aux prévisions. La mise en œuvre de la fongibilité au sein du programme a bénéficié à la lutte contre les pollutions, puisque le montant des crédits consommés est supérieur au montant de la dotation (crédits LFI et crédits fonds de concours). C’est très majoritairement le financement des opérations de mises aux normes des stations et des réseaux d’assainissement dans les DOM et les TOM qui a bénéficié de ces mouvements de fongibilité, compte tenu de l’importance des besoins de financement en la matière.
 
@@ -278,7 +269,6 @@ Du point de vue de l’exécution financière et de la performance du programme,
 Le perfectionnement des outils de gestion et de pilotage interministériels contribuera à améliorer la performance de la politique de l’eau. A ce titre, la mise à disposition imminente du domaine « dépense » d’INDIA-LOLF est particulièrement attendue par les gestionnaires. Par ailleurs, la création d’une correspondance directe entre la nomenclature d’exécution et la nomenclature budgétaire utilisée dans le cadre de la programmation des BOP pourrait contribuer à simplifier de manière significative la gestion des crédits S’agissant des orientations déjà mises en œuvre, en 2007, sur la politique de l’eau, l’expérimentation concernant les deux bassins Rhône-Méditerranée et Rhin-Meuse sera reconduite et élargie à un nouveau bassin, le bassin Seine-Normandie. Ce dernier couvrira tout ou partie des régions Ile-de-France, Haute-Normandie, Champagne-Ardenne, Picardie et Bourgogne. Une mesure de périmètre consistant à basculer sur l’action 3 du programme 181, la sous-action relative à l’hydrométrie, initialement située sur l’action 1 du programme 153, a également été adoptée ; elle permettra le regroupement des dépenses concourant à la prévention des inondations. L’organisation de l’hydrométrie doit permettre une exploitation optimale des données par tous les acteurs concernés. Mais la dispersion actuelle des moyens entre les DIREN et les SPC n’est pas à même de répondre efficacement à ces objectifs. Dans la réflexion en cours, le principe de l’unicité de l’hydrométrie est étudié : sur un territoire donné, un seul service de l’Etat produit toutes les données hydrométriques répondant aux divers besoins liés à la mise en œuvre des missions de l’Etat faisant appel à ce type de données. Le diagnostic en cours sur la mesure de la performance a conduit à adapter les prévisions définis pour les indicateurs.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 181 Prévention des risques et lutte contre les pollutions 17 -->
 
 - La prévision 2007 du pourcentage de la population habitant en zone inondable ayant bénéficié d’une baisse d’aléas du fait de l’engagement d’un projet subventionné sera augmentée pour passer de 8,9% à 13%. (Indicateur181.3.1) - Les prévisions 2007 concernant le taux de réalisation des visites décennales des barrages autorisés par la législation sur l’eau et le nombre de contrôles par ETP seront augmentées pour passer respectivement de 72% à 80% et de 2 à 2,2. %. (Indicateur181.3.2) - La prévision 2007 relative à la fiabilité de la carte de vigilance crues sera repoussée en 2008. La prévision réactualisée pour 2007 sera de 70% à comparer au 75% prévus initialement. %. (Indicateur181.3.3) - La prévision 2007 pour le pourcentage de la population habitant en zone inondable bénéficiant d’un atlas de zones inondables mis en lignes sera portée à 95% au lieu des 90% prévus initialement. (Indicateur181.3.3) - La prévision 2007 du sous indicateur relatif au taux d’équivalent-habitants couverts par des stations dépurations conformes aux normes européennes sera légèrement revue à la baisse en ce qui concerne l’échéance 1998 et passera de 59% pour 62% prévus initialement. (Indicateur181.4.2) - Le sous indicateur relatif aux taux de contrôle des exploitations agricoles sera réajusté pour tenir compte du résultat obtenu en 2006. La prévision 2007 passera de 4% à 3%. (Indicateur 181.4.3) RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -303,7 +293,6 @@ Le perfectionnement des outils de gestion et de pilotage interministériels cont
 - INDICATEUR 5.1 : Taux de recyclage des déchets d’emballages - INDICATEUR 5.2 : Rejets de dioxines des incinérateurs.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention des risques et lutte contre les pollutions Programme n° 181 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 - INDICATEUR 5.3 : Coût moyen des réhabilitations de décharges subventionnées par l’ADEME
 
@@ -316,7 +305,6 @@ Le perfectionnement des outils de gestion et de pilotage interministériels cont
 - INDICATEUR 7.1 : Coût moyen de la tonne de CO2 évitée grâce aux aides à la décision dans les entreprises et grâce au solaire thermique dans les logements collectifs - INDICATEUR 7.2 : (ADEME) : Nombre de contacts approfondis des espaces information énergie (EIE) par ETP concerné
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions CRÉDITS DU PROGRAMME Programme n° 181 19 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -367,7 +355,6 @@ Le perfectionnement des outils de gestion et de pilotage interministériels cont
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention des risques et lutte contre les pollutions Programme n° 181 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -400,7 +387,6 @@ Le perfectionnement des outils de gestion et de pilotage interministériels cont
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions CRÉDITS DU PROGRAMME Programme n° 181 21 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -421,7 +407,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention des risques et lutte contre les pollutions Programme n° 181 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -442,7 +427,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions CRÉDITS DU PROGRAMME Programme n° 181 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -478,7 +462,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention des risques et lutte contre les pollutions Programme n° 181 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -529,7 +512,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions CRÉDITS DU PROGRAMME Programme n° 181 25 -->
 
 <!-- tableau id=p025-t137 pages=25 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -540,7 +522,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention des risques et lutte contre les pollutions Programme n° 181 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -574,7 +555,6 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions CRÉDITS DU PROGRAMME Programme n° 181 27 -->
 
 <!-- tableau id=p027-t131 pages=27 -->
 - **Titre** : DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
@@ -587,7 +567,6 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention des risques et lutte contre les pollutions Programme n° 181 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -620,7 +599,6 @@ Action n°05 (8,49%)
 Action n°06 (5,73%)
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 181 Prévention des risques et lutte contre les pollutions 29 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -641,7 +619,6 @@ ACTION n° 05 : Lutte contre les pollutions de l’eau et des milieux aquatiques
 ACTION n° 06 : Lutte contre le changement climatique
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention des risques et lutte contre les pollutions Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -672,7 +649,6 @@ Commentaires techniques : Les différents types de contrôles réalisés par les
 Commentaires techniques : Le non respect par un exploitant d’une mise en demeure de se mettre en conformité avec la réglementation sur les installations classées peut aboutir à diverses sanctions administratives : arrêté de consignation de somme, arrêté de travaux d’office, arrêté de suspension d’activité, arrêté de suppression ou fermeture et apposition de scellés. Source des données : Pour les DRIRE, le nombre de sanctions administratives et de mises en demeure prononcées est extrait du système de gestion informatisée (GIDIC) qui leur permet de suivre leur activité. Pour les autres services d'inspection, la DPPR réalise chaque année un exercice de collecte de données statistiques de l’activité pour l’année écoulée. Les différents types de sanctions administratives prononcées figurent dans cette enquête, ainsi que les mises en demeure prononcées.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Prévention des risques et lutte contre les pollutions 31 -->
 
 <!-- tableau id=p031-t166 pages=31 -->
 - **Titre** : INDICATEUR 1.3 : Pourcentage de mesures de la qualité de l’air rendu immédiatement disponible pour le public
@@ -697,7 +673,6 @@ Commentaires techniques : Pour l'année 2006 le délai moyen d'intervention calc
 La priorité a été mise en 2006 sur le renforcement des contrôles. Ainsi, après une année de formation et de tutorat, les nouveaux inspecteurs arrivés en renfort dans les DRIRE en 2005 sont devenus pleinement opérationnels en 2006, permettant ainsi de renforcer la présence des inspecteurs sur le terrain et d'augmenter le nombre de contrôles réalisés de 2005 à 2006 au-delà de l'objectif fixé pour 2006 dans le PAP 2007. Ce mouvement ne sera pas poursuivi en 2007 car des priorités en matière d'instruction de dossiers ont été données dans le domaine de la mise en œuvre de la directive européenne dite IPPC. Cette directive relative à la prévention et à la réduction intégrées de la pollution impose aux Etats membres de généraliser le recours aux « meilleures techniques disponibles » dans les installations les plus polluantes au plus tard le 30 octobre 2007. Environ 7 000 établissements sont assujettis à cette directive en France. Pour 4 500 d’entre eux, les prescriptions de l’autorisation seront revues d’ici fin 2007. Ce travail très lourd réduira le temps disponible pour les autres types d’actions. La cible 2007 fixée dans le PAP 2007 a été ramenée à 24. Une baisse progressive du nombre de sanctions administratives sur le nombre de mises en demeure prononcées était attendue, témoignant du caractère dissuasif de l’action de l’inspection des installations classées. En 2006, la baisse de l'indicateur a été plus importante que prévue. En effet, la majorité des arrêtés de mise en demeure ont été suivis d'actions de mise en conformité de la part des exploitants, limitant ainsi le nombre de sanctions administratives à engager. Destiné à l’origine à caractériser la performance de l’inspection dans le suivi de la mise en conformité des installations, l’indicateur traduit en fait en premier lieu la réactivité des exploitants aux sollicitations de l’administration. Cet indicateur a donc été abandonné en 2007.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention des risques et lutte contre les pollutions Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Concernant le % de mesures de la qualité de l’air rendu disponible pour le public, le résultat est conforme aux attentes pour l’année 2006 et marque une nette amélioration de la disponibilité des données par rapport à 2004 après des résultats très médiocres en 2005 (ceci doit amener à revoir la prévision 2007 à la hausse). La très grande diversité des dossiers de dépollution traités par l’ADEME au cours d’une année et d’une année à l’autre explique l’évolution constatée de 2004 à 2005 (Une intervention augmente significativement le délai qui tomberait à 7,5 mois si on ne la prenait pas en compte). Elle rend par ailleurs peu significatif l’indicateur retenu qui a été abandonné en 2007. OBJECTIF n° 2 : Réduire la vulnérabilité des personnes, des biens et de l’environnement aux risques naturels majeurs (du point de vue du contribuable)
 
@@ -724,7 +699,6 @@ Commentaires techniques : L’indicateur est le rapport entre : Au numérateur :
 Commentaires techniques : L’indicateur est le rapport entre : Au numérateur : le montant des travaux subventionnés de prévention des risques majeurs. Au dénominateur : le montant des subventions accordées. L’indicateur n’est pas reconduit pour 2007.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Prévention des risques et lutte contre les pollutions 33 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -744,7 +718,6 @@ Objectif rattaché à l’action n° 03 : Gestion des crues.
 Commentaires techniques : Sous-indicateur n° 1 : Pourcentage de la population habitant en zone inondable bénéficiant d’atlas de zones inondables mis en ligne Les données de cet indicateur ont été obtenues à partir d’une enquête auprès des DIREN. Sous-indicateur n° 2 : Fiabilité de la carte vigilance crues Les résultats de cet indicateur ont été calculés par le SCHAPI (Service central d’hydrométéorologie et d’appui à la prévision des inondations) à partir des données renseignées par les services de prévision des crues (SPC).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention des risques et lutte contre les pollutions Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -773,7 +746,6 @@ Commentaires techniques : Les données de cet indicateur proviennent d’une enq
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Prévention des risques et lutte contre les pollutions 35 -->
 
 <!-- tableau id=p035-t113 pages=35 -->
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2015 Cible PAP 2006 |
@@ -797,7 +769,6 @@ Sous-indicateur n° 1 = Montant des dépenses liées à des projets subventionn�
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention des risques et lutte contre les pollutions Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 5 : Réduire la production de déchets, les recycler davantage et diminuer l’impact de leur gestion sur la santé et l’environnement. (du point de vue du citoyen et du contribuable)
 
@@ -838,7 +809,6 @@ Le coût moyen de réhabilitation des décharges s’établit à 13 euros du mè
 La croissance du taux de recyclage des emballages ménagers est plus forte que prévue, notamment du fait de la hausse des prix de reprise des différents matériaux. L’objectif fixé par les autorités européennes d’un taux de recyclage de 55% en 2008 devrait être atteint. L’arrêté ministériel du 20 septembre 2002 relatif à l’incinération des déchets est entré totalement en application le 28 décembre 2005. Grâce à la forte mobilisation de l’inspection des installations classées, l’application de ce texte s’est faite dans de bonnes conditions puisque la quasi-totalité des installations ont respecté cette échéance. Comme prévu, les émissions de dioxines ont fortement chuté pour s’établir au total à moins de 10 grammes en 2006.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Prévention des risques et lutte contre les pollutions 37 -->
 
 En 2006, le coût moyen des réhabilitations de décharges subventionnées par l’ADEME apparaît comme relativement bas du fait que 60% des décharges réhabilitées avec l’aide de l’ADEME sont d’impact « faible ». Cette proportion peut cependant varier nettement à l’avenir. C’est pourquoi la prévision pour les années futures est maintenue à 15 Euros/m2. OBJECTIF n° 6 : Réduire les pollutions par l’amélioration du taux de conformité aux directives européennes sur la pollution de l’eau (du point de vue du citoyen et du contribuable)
 
@@ -878,7 +848,6 @@ Commentaires techniques : Les résultats du sous-indicateur relatif au taux de n
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention des risques et lutte contre les pollutions Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Commentaires techniques : Les données de cet indicateur sont issues des comptes financiers des agences de l’eau. ANALYSE DES RÉSULTATS
 
@@ -895,7 +864,6 @@ Sous-indicateur n° 1 = Taux de non-conformité des points du réseau nitrates L
 Le résultat 2006 est conforme aux prévisions. Le niveau des dépenses de fonctionnement et des aides versées des agences de l’eau dans le cadre du VIIIème programme des agences était en effet connu et est demeuré stable.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Prévention des risques et lutte contre les pollutions 39 -->
 
 ## OBJECTIF n° 7 : Inciter les acteurs socio-économiques et les pouvoirs publics à l’utilisation rationnelle de l’énergie et au développement des énergies renouvelables (du point de vue du contribuable)
 
@@ -923,7 +891,6 @@ Objectif rattaché à l’action n° 06 : Lutte contre le changement climatique.
 Que ce soit pour l’utilisation rationnelle de l’énergie dans les entreprises ou l’installation d’équipements solaires thermique dans l’habitat, la demande sur ces sujets est en progression, comme en témoigne l’évolution du nombre de diagnostics et études de faisabilité sur le premier sujet (290 en 2006 contre 238 en 2005 et 144 en 2004) et l’augmentation des surfaces installées en solaire thermique. L’élévation du prix des énergies et la prise de conscience sur la question de la lutte contre le changement climatique facilitent les incitations à s’intéresser à ces domaines. En ce qui concerne l’utilisation rationnelle de l’énergie dans les entreprises, l’augmentation du nombre de diagnostics et études de faisabilité s’est accompagnée d’une augmentation des aides allouées sur ces sujets, qui ont cru un peu plus vite que le nombre d’opérations. L’indicateur s’est donc légèrement dégradé, à 17 euros la tep, contre un objectif de 16 euros. Ce sont les montants d’aide sur les opérations groupées qui ont eu tendance à augmenter. Quant au solaire thermique dans les logements collectifs, la réalisation 2006 de l’indicateur montre une performance qui dépasse l’objectif de 245 euros à la tonne de CO2, à 222 euros. Les surfaces installées en 2006 ont été supérieures aux années précédentes (environ 15 000 m2), alors que les aides publiques consacrées à ces projets sont relativement stables. Ceci s’explique en grande partie par la mise en œuvre de projets de taille plus importante que les autres années, en particulier en coopération avec les bailleurs sociaux (HLM de la Ville de Paris par exemple). En ce qui concerne le nombre de contacts approfondis des espaces information énergie (EIE), l'activité du réseau, véritable service d'information et de conseil de proximité sur l'efficacité énergétique et les énergies renouvelables s'est fortement développée.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -954,7 +921,6 @@ Que ce soit pour l’utilisation rationnelle de l’énergie dans les entreprise
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 41 -->
 
 <!-- tableau id=p041-t131 pages=41 -->
 - **Titre** : CONSOMMATION
@@ -976,7 +942,6 @@ Que ce soit pour l’utilisation rationnelle de l’énergie dans les entreprise
 Concernant les actions 1 et 4, la différence importante entre la consommation de crédits de paiement et la prévision résulte de la décision de ne verser à l’ADEME que les crédits de paiement correspondant au montant des autorisations d’engagement ouvertes. Les crédits de paiement excédentaires ont été répartis sur l’ensemble des actions du programme, y compris celles relevant de la Direction de l’eau.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p042-t170 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1007,7 +972,6 @@ Concernant les actions 1 et 4, la différence importante entre la consommation d
 Il convient de signaler que le solde des engagements non couverts par des paiements au 31 décembre 2006 intègre 580 M€ d'engagements au profit de l’ADEME. Cependant, compte tenu de désengagements certains ou probables, liés à l'abandon de projets, le besoin réel en crédits de paiements au titre d'engagements antérieurs est actuellement estimé par l'ADEME à 260 M€.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 43 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1036,7 +1000,6 @@ Il convient de signaler que le solde des engagements non couverts par des paieme
 -publication de documents et mise à disposition sur Internet de données sur l’état de l’environnement et sur l’action de l’inspection ; - organisation de réunions techniques d’information ou de colloques. PPRT (Plans de Prévention des Risques Technologiques) et CLIC (Comités Locaux d’Information et de Concertation) : La loi sur les risques du 30 juillet 2003 a prévu la mise en place, autour des établissements à hauts risques (Seveso hauts), des comités locaux d’information et de concertation (permettant aux élus, riverains, exploitants industriels, salariés et services de l’Etat d’échanger autour de la maîtrise du risque industriel), ainsi que la mise en œuvre de plans de prévention des risques technologiques pour maîtriser l’urbanisation future autour des sites industriels et résorber les situations difficiles héritées du passé. Néanmoins, un retard a été constaté dans la mise en œuvre de ces démarches, du fait de la complexité des études que doivent réaliser les industriels, qui a retardé la remise des éléments techniques nécessaires à l’avancement des projets, des difficultés d’appropriation de ces éléments par les associations et les élus qui nécessitent un travail d’information et d’explication plus long pour engager une réelle concertation. Au 31 décembre 2006, 8 PPRT étaient prescrits et plusieurs PPRT devraient être approuvés en 2007. Les crédits utilisés en 2006 ont permis le fonctionnement des CLIC aujourd’hui en place (175), la réalisation de documents pédagogiques sur les risques et la réalisation de diverses études sur la maîtrise des risques industriels. Les crédits qui y ont été consacrés s’élèvent à 1 100 000 € en AE et 800 000€ en CP. Qualité de l’air, rejets dans l’eau et lutte contre l’effet de serre : Les crédits dépensés, corrigés d’une erreur d’imputation de 470 000 € en AE (subvention à une AASQA) s’élèvent à 800 000 € en AE et 170 000 € en CP. Ils ont permis la réalisation d’études relatives à la qualité de l’air et aux gaz à effet de serre, notamment en appui à la mise en œuvre de la directive établissant un marché de quotas de dioxyde de carbone dans l’Union européenne (élaboration du Plan National d’Affectation des Quotas – PNAQ) ou de celle établissant des plafonds d’émissions de polluants atmosphériques pour chaque Etat membre. Ils ont également permis la maintenance de la base de données relative aux rejets polluants des installations industrielles et agricoles (GEREP), qui est accessible au public sur Internet. Contentieux : Le règlement de trois contentieux s’est traduit par une consommation de 647 000 € en AE et en CP. Dépenses support concourant à l’action : Les éléments analytiques offerts par les outils de restitution ne permettent pas de ventiler de façon précise certaines de ces dépenses, pour un montant de 2 170 912 € en AE et de 1 418 970 € en CP. 2. Subventions pour charges de service public : Remarque : De nombreuses erreurs d’imputation ont été recensées au niveau des catégories, de certaines sous-actions, ainsi que sur les actions de la direction de l’eau. Le montant total de crédits consommés sur la catégorie 3.2, corrigé de ces erreurs d’imputation, s’élève à 51 972 250 € en AE et à 50 087 375 € en CP. La différence importante entre la consommation de crédits de paiement et la prévision résulte de la décision de ne verser à l’ADEME que les crédits de paiement correspondant au montant des autorisations d’engagement ouvertes. Les crédits de paiement excédentaires ont été répartis sur l’ensemble des actions du programme, y compris celles relevant de la direction de l’eau. Opérateurs : Il a été attribué aux opérateurs ADEME, INERIS et AFSSET des subventions pour charges de service public pour un montant de 37 230 000 € en AE et 36 532 000 € en CP. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du rapport annuel de performance. Qualité de l’air : Le Laboratoire Central de Surveillance de la Qualité de l’Air (LCSQA), GIS regroupant l’INERIS, le centre commun de recherche Ecole des Mines de Douai – ARMINES et le LNE, a bénéficié d’un financement de 1 808 250 € en AE et de 1 775 375 € en CP, dont 800 000 € ont été dédiés à ARMINES pour la mise en œuvre d’un programme d’études et de recherche visant à maintenir un bon niveau de surveillance de la qualité de l’air et à assurer, notamment, l’étalonnage des capteurs. Les AASQA (associations agréées de surveillance de la qualité de l’air) ont, quant à elles, été financées par le MEDD via les DRIRE, à hauteur de 10 500 000 € en AE et en CP. Le centre interprofessionnel technique d’études sur la pollution atmosphérique (CITEPA) a été financé à hauteur de 800 000 € en AE et en CP, afin notamment d’assurer la réalisation des inventaires nationaux d’émissions requis par les réglementations internationales ou européennes.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 45 -->
 
 Prévention et gestion des sites et sols pollués : Les travaux liés à l’intégration, dans des bases de données, des informations de surveillance des eaux souterraines réalisée par les exploitants d’installations classées se sont poursuivis, de même que l’élaboration des bases de données BASOL et BASIAS sur les sites potentiellement pollués. La demande d’une étude sur les établissements accueillant des populations sensibles (enfants) à proximité d’anciens sites industriels ou de services potentiellement pollués explique l’augmentation des AE réalisées par rapport aux AE prévues. Dans ce cadre, le BRGM a bénéficié des financements suivants :
 
@@ -1069,7 +1032,6 @@ Les dépenses pour immobilisations corporelles de l’Etat concernent, d’une p
 Le montant des transferts aux ménages prévu concernait la mise en œuvre de moyens destinés à réduire les nuisances sonores (points noirs dus au bruit des réseaux routier et ferroviaire, réhabilitation d’établissements sensibles, acquisition de silencieux d’échappements d’avions légers, etc.). Les insuffisances de financement récurrentes, soulignées tant par les gestionnaires des grandes infrastructures de transport que par les collectivités territoriales ou les groupements en charge des cartes de bruit des agglomérations, ont été source de retards. En 2006, 274 445 € en AE et 142 084 € en CP ont été consacrés à la réduction de ces nuisances.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les dépenses d’intervention en « Transferts de crédits aux entreprises » correspondent, pour 889 074 € en AE et en CP, à la subvention versée au LNE (initialement prévue en catégorie 64) dans le cadre du Laboratoire central de surveillance de la qualité de l’air. 94 168 € de CP ont été consacrés à des études dans le domaine du bruit. Le montant des autorisations d’engagement consommées sur la catégorie « Transferts aux collectivités territoriales » correspond, pour 3 681 010 €, à une mauvaise imputation des BOP de bassin sur cette action. Des opérations dans le domaine de la prévention du bruit (acquisition de matériel sonométrique, notamment) ont été financées à hauteur de 61 270 € en AE et 433 242 € en CP. En ce qui concerne le transfert aux autres collectivités, le retard dans la mise en œuvre des plans de prévention des risques technologiques a entraîné une sous-consommation des AE prévues en LFI. Les montants consommés en AE et en CP intègrent une erreur d’imputation de 1 050 000 €, correspondant à une subvention pour charges de service public à une AASQA. Les plans de prévention des risques technologiques et les différentes actions dans le domaine de la prévention du bruit contribuent aux montants de consommation respectivement à hauteur de 470 000 € et 64 501€ en AE et 602 000 € et 436 884 € en CP. ACTION n° 02 : Prévention des risques naturels
 
@@ -1096,7 +1058,6 @@ Les dépenses d’intervention en « Transferts de crédits aux entreprises » c
 \1. Dépenses de fonctionnement autres que celles de personnel : Le montant de ces dépenses correspond pour 124 000 € en AE et 184 000 € en CP à une mauvaise imputation des BOP de bassin sur cette action. Prévues initialement en dépenses d’investissement, les opérations financées dans le cadre des BOP et relevant des plans de prévention des risques (PPR) et de l’information préventive ont été imputées sur cette catégorie de dépenses, à hauteur de 3 000 000 € en AE et CP. Ces financements ont été complétés à hauteur de 15 700 000 € par des crédits du fonds de prévention des risques naturels majeurs (FPRNM), selon les modalités ouvertes par l’article 136 de la loi de finances pour 2006. En 2006, ont ainsi notamment pu être financés l’approbation de plus de 400 PPR, la cartographie, sur 40 nouveaux départements, de l’aléa retrait-gonflement des argiles, des actions d’information préventive du public avec, en particulier, la réalisation des dossiers départementaux sur les risques majeurs (qui permettent de rassembler les données et de mobiliser les élus et l’ensemble de la population sur les enjeux des risques dans leur département et leur commune) et la mise à disposition du grand public des documents l’informant sur les risques, notamment dans le cadre du dispositif d’information des acquéreurs et des locataires. En outre, 1 673 860 € en AE et 753 085 € en CP ont été consacrés à des opérations nationales dans le domaine de la connaissance, de la surveillance et de l’information préventive sur les risques naturels et dans celui de la réglementation et de la planification des risques naturels. Ces actions engagées par la DPPR ont notamment porté sur l’organisation de manifestations nationales sur la prévention des risques naturels, la réalisation de guides méthodologiques et d’outils informatiques en appui aux services et le financement des actions réalisées dans les TOM. 2. Subventions pour charges de service public : Les subventions pour charges de service public concernent, pour 492 991 € en AE et en CP, le financement du BRGM et d’autres opérateurs non principaux pour leurs actions dans le domaine de la connaissance des risques majeurs (avalanche, risque sismique, etc.). Au titre de la connaissance, il s’agit de subventions aux opérateurs œuvrant dans le domaine des risques majeurs (association nationale pour l’étude de la neige et des avalanches (ANENA), institut français des formateurs risques majeurs et protection de l’environnement (IFFORME), association française du génie parasismique (AFPS), INERIS pour son expertise sur les cavités notamment, etc.). Les crédits de paiement correspondent, à hauteur de 2 186 977 €, au règlement d’engagements antérieurs finalement financés par des crédits budgétaires. La subvention à l’INERIS, fixée à 600 000 € en AE et en CP, prévue initialement sur cette opération, a été par erreur imputée sur les actions 1 et 4.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 47 -->
 
 <!-- tableau id=p047-t462 pages=47 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1110,7 +1071,6 @@ Les dépenses d’intervention en « Transferts de crédits aux entreprises » c
 Le montant des dépenses pour immobilisations corporelles de l’Etat correspond, pour 487 000 € en AE et 480 000 € en CP, à une mauvaise imputation des BOP de bassin sur cette action. Les engagements et mandatements, pour un montant de 895 043 € en AE et 129 027 € en CP, sont liés à des dépenses engagées dans le cadre des plans de prévention des risques naturels. Initialement prévues en dépenses pour immobilisations incorporelles de l’Etat, les opérations relevant des plans de prévention des risques ont été imputées sur la catégorie des dépenses de fonctionnement autres que celles de personnel. Les dépenses réalisées sur cette catégorie concernent principalement l’acquisition de licence IGN dans le domaine de la cartographie (photos et droits Internet) et le développement des systèmes permettant une meilleure diffusion de ces données (CARTORISQUES).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p048-t150 pages=48 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1135,7 +1095,6 @@ Les 48 336 € d’AE de transferts aux ménages correspondent à une erreur d�
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 49 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1175,7 +1134,6 @@ Erreurs d’imputation dans la destination de la dépense  : +123 714 € d’AE
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p050-t113 pages=50 -->
 |  | Prévision LFI 2006 | Prévision LFI 2006 › AE | Prévision LFI 2006 › CP | Consommation corrigée des erreurs d’imputation | Consommation corrigée des erreurs d’imputation › AE | Consommation corrigée des erreurs d’imputation › CP |
@@ -1188,7 +1146,6 @@ Erreurs d’imputation dans la destination de la dépense  : +123 714 € d’AE
 -Dépenses relatives à la cartographie des zones inondables : ces dépenses concernent les dépenses de cartographie, de numérisation et de publication des atlas de zones inondables. Les montants consommés sont plus élevés que ceux prévus dans le PAP 2006. Un effort important a en effet été réalisé dans ce domaine en 2006, comme en témoigne le résultat de l’indicateur relatif au pourcentage de la population habitant en zones inondables bénéficiant d’un atlas mis en ligne (81 % au lieu des 75 % initialement prévus). -Dépenses relatives à l’activité du SCHAPI (Service central d’hydrométéorologie et d’appui à la prévision des inondations) et des services de prévision des crues et dépenses d’entretien des cours d’eau domaniaux non navigables : ces dépenses sont plus importantes que prévu, mais cette augmentation est compensée par des dépenses inférieures aux prévisions sur l’investissement. Cela traduit, dans les deux cas, la nécessité de conduire de nombreuses opérations ponctuelles d’entretien d’ouvrages, de matériel ou de logiciels, alors que des opérations plus lourdes d’investissement étaient envisagées initialement. De plus, la nouvelle définition du titre 5 était difficile à appréhender sans antériorité. -Communication : les crédits consommés correspondent au plan de communication ministériel sur « l'écologie, le changement climatique et la biodiversité » qui n’avait pas été décidé au moment de la rédaction du PAP 2006, les crédits correspondants n’y figuraient donc pas. Compte tenu de l’étendue de cette campagne de communication, tous les programmes du ministère ont participé à son financement. L’action 3 a regroupé la totalité des dépenses du programme 181 par commodité de gestion. -Subvention pour charges de service public à Météo-France : cette subvention était répartie dans le PAP 2006 entre l’action 3 du programme 181 et l’action 1 du programme 153, car Météo-France participe au SIEau. Cet établissement intervenant dans le domaine de la prévision des précipitations, son intervention concerne en fait essentiellement la prévention des inondations. De ce fait, en gestion, il est apparu opportun et plus conforme à la définition des programmes d’imputer cette dépense sur l’action 3 du programme 181. La difficulté pour imputer cette dépense en 2005 au moment de la rédaction du PAP 2006 résulte de la séparation de la politique de l’eau sur deux programmes distincts et de l’impossibilité de prévoir toutes les contraintes que cet éclatement entraînerait en gestion. Afin d’améliorer le pilotage de cet établissement public, une convention pluriannuelle d’objectifs a été engagée avec Météo-France sur la période 2006-2008, mais seule la subvention annuelle a été réglée en 2006, ce qui explique la différence entre les AE et les CP. La subvention à Météo-France se décompose de la manière suivante = 342 500 € en AE/CP de subvention de fonctionnement pour 2006, 3 170 000 € en AE et 317 000 € en CP de subvention d’investissement 2006-2008 et 274 726 € de CP relatifs à une subvention d’investissement pour les années 2003-2005 -Subvention pour charges de service public au BRGM : la subvention pour charges de service public du BRGM est intégralement imputée sur le programme 153 dans le PAP 2006. Une partie de cette subvention étant cependant relative à l’appui du BRGM au SCHAPI, il a été décidé en gestion de l’imputer sur le programme 181.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 51 -->
 
 <!-- tableau id=p051-t150 pages=51 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1213,7 +1170,6 @@ Erreurs d’imputation dans la destination de la dépense  : +123 714 € d’AE
 Erreurs d’imputation dans la destination de la dépense  : +486 527 € d’AE et 479 705 € de CP en titre 5 catégorie 1 imputés par erreur sur d’autres actions du programme par des ordonnateurs concernés uniquement par l’action relative à la gestion des crues -13 050 € d’AE en titre 5 catégorie 1 imputés par erreur sur cette action par des ordonnateurs non concernés par la gestion des crues -21 336 € d’AE en titre 5 catégorie 2 imputés par erreur sur cette action par des ordonnateurs non concernés par la gestion des crues Erreurs d’imputation dans la nature de la dépense  : -601 928 € d’AE relatifs à la cartographie des zones inondables imputés par erreur en « dépenses pour immobilisations corporelles de l’Etat » au lieu de « dépenses de fonctionnement autres que celles de personnels » -38 899 € € d’AE relatifs à la cartographie des zones inondables imputés par erreur en « dépenses pour immobilisations incorporelles de l’Etat » au lieu de « dépenses de fonctionnement autres que celles de personnels » FDC : Les 2 000 000 € en AE et 6 000 000 € en CP de fonds de concours prévus en investissement ne sont pas pris en compte dans la comparaison entre la prévision du PAP 2006 et l’exécution 2006 de cette action. En effet, les crédits de ce fonds de concours sont recouvrés sur le programme 181 mais destinés à l’action « Plan Loire Grandeur Nature » du PITE et donc transférés sur ce programme.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p052-t137 pages=52 -->
 - **Titre** : Explications relatives à la consommation en dépenses d’investissement
@@ -1233,7 +1189,6 @@ Erreurs d’imputation dans la destination de la dépense  : +486 527 € d’AE
 Les dépenses d’investissement sont inférieures à celles prévues au PAP2006. Les dépenses relatives à la prévision des crues effectuées par le SCHAPI et par les services déconcentrés se retrouvent pour partie sur le fonctionnement car elles ont concerné des opérations ponctuelles d’entretien de matériels (stations, matériels informatiques, etc.). Par ailleurs, les difficultés rencontrées dans la mise au point et la conduite des procédures de consultation pour mener à bien les études et les développements de logiciels nécessaires à cette activité expliquent également cette différence. Une partie des dépenses informatiques (1,34 M€ d’AE et 0,25 M€ de CP) fait l’objet d’une immobilisation compte tenu de l’importance des logiciels concernés ce qui n’était pas prévu initialement, les directives en la matière ayant été transmises aux services en cours de gestion. Les CP inscrits au PAP à hauteur de 450 000 € pour les dépenses de cartographie et de 100 000 € pour les dépenses relatives au contrôle des barrages et des digues correspondaient à des paiements sur marchés évalués en milieu d’année 2005, au moment de la rédaction du PAP 2006. L’avancement des opérations correspondantes et les disponibilités de crédits en fin de gestion 2005 ont finalement permis de régler ces factures. Les dépenses d’investissement relatives à la restauration des cours d’eau ont également été moins importantes que prévu. Une partie de ces dépenses se retrouvent en fonctionnement.. Par ailleurs, la volonté de l’Etat de procéder à un déclassement de ce domaine public au bénéfice des collectivités territoriales a conduit dans certains cas à reporter la réalisation des opérations, dans l’attente d’un accord avec les collectivités ou, lorsque le transfert est effectif, à transformer l’investissement en subvention d’une opération d’entretien dont la maîtrise d’ouvrage est assurée par la collectivité. Enfin, les études préalables nécessaires à la définition des opérations de prévention des inondations, de gestion dynamique des cours d’eau et de protection des lieux habités n’ont été menées directement par l’Etat que pour un montant de 178 000 €. Ces études ont en fait été intégrées aux opérations d’ensemble menées sous la maîtrise d’ouvrage des collectivités et qui sont subventionnées par l’Etat dans le cadre des plans d’action et de préventions des inondations (PAPI) et des plans grands fleuves. Les dépenses se retrouvent donc en titre 6.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 53 -->
 
 <!-- tableau id=p053-t150 pages=53 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1262,7 +1217,6 @@ Les dépenses d’investissement sont inférieures à celles prévues au PAP2006
 Erreurs d’imputation dans la destination de la dépense  : +4 182 734 € d’AE et + 12 932 € de CP en titre 6 catégorie 3 imputés par erreur sur d’autres actions du programme par des ordonnateurs concernés uniquement par l’action relative à la gestion des crues -330 000 € d’AE et de CP en titre 6 catégorie 4 imputés par erreur sur cette action par des ordonnateurs non concernés par la gestion des crues Erreurs d’imputation dans la nature de la dépense  : 48 000 € d’AE imputés par erreur en « transferts aux ménages » à la place de « transferts aux autres collectivités » (AE relatifs aux actions d’animation des programmes d’action de prévention des inondations (PAPI)) 911 527 € d’AE et 548 033 € de CP imputés par erreur en « transferts aux autres collectivités » à la place de « transferts aux collectivités territoriales » (crédits relatifs à des actions de gestion dynamique des cours d’eau) +300 000 € d’AE relatifs à une reprise de 300 000 € en cartographie des zones inondables imputés par erreur en « transferts aux autres collectivités » au lieu de « dépenses de fonctionnement autres que celles de personnels » +378 304 € de CP imputés par erreur en subventions pour charges de service public à la place de « transferts aux autres collectivités » (subventions des services déconcentrés à Météo-France pour la mise en place de radars dans le cadre de programmes engagés préalablement à la convention nationale conclue avec cet opérateur) -6 180 € d’AE relatifs à la cartographie des zones inondables imputés par erreur en « transferts aux collectivités territoriales » au lieu de « dépenses de fonctionnement autres que celles de personnels » FDC : Les 2 290 000 € en AE/CP de fonds de concours prévus ne sont que partiellement pris en compte dans la comparaison entre la prévision du PAP 2006 et l’exécution 2006 de cette action. En effet, la programmation réactualisée fin 2005 de ce fonds de concours pour 2006 a réparti une partie des crédits sur l’action 5 de ce programme. Le montant recouvré sur l’action 3 est ainsi de 1 966 080 € en AE et 1 124 883 € en CP.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p054-t137 pages=54 -->
 - **Titre** : Explications relatives à la consommation en dépenses d’intervention
@@ -1293,7 +1247,6 @@ Erreurs d’imputation dans la destination de la dépense  : +4 182 734 € d’
 Les CP consommés en dépenses d’interventions correspondent à 88% aux montants inscrits au PAP 2006 en CP et à 78% en AE. Les contraintes de gestion de l’année 2006 (voir synthèse de l’action), les difficultés techniques dans la définition des opérations et la réalisation des travaux fortement soumis aux aléas expliquent cette différence. Les principaux points à souligner concernant les dépenses sont les suivants : -Projets de prévention des inondations (gestion dynamique des cours d’eau et actions de protection des lieux habités) : presque 100 000 habitants en zone inondable ont pu bénéficier d’une baisse d’aléa significative en 2006 du fait de l’engagement d’opérations relatives à des projets de prévention des inondations. Le coût par habitant en zone inondable protégé par des projets de prévention est ainsi de 224 €. -Subventions pour l’animation des PAPI : il est probable qu’une partie des crédits imputés sur cette ligne ne constituent pas des transferts aux autres collectivités mais des transferts aux collectivités territoriales. Plusieurs erreurs d’imputation de cette sorte ont en effet pu être décelées mais il n’a pas été possible de réexaminer l’ensemble des dépenses effectuées par les services déconcentrés sur cette ligne. Il est ainsi vraisemblable que le montant de l’animation des PAPI soit un peu moins élevé au profit des opérations de prévention des inondations menées par les collectivités territoriales dans le cadre des PAPI. -Subventions des services déconcentrés relatives à la prévision des inondations : ces subventions n’étaient pas initialement prévues dans le PAP 2006. Les subventions aux autres collectivités correspondent en effet principalement à des subventions allouées à Météo-France par les services déconcentrés pour la création de radars météo et ces dépenses avaient été considérées comme de l’investissement dans le PAP 2006. Les subventions aux entreprises concernent une subvention au BRGM en région Picardie dans le cadre du programme européen Interreg FLOOD dont l’objet est la prévision des crues de la nappe souterraine.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 55 -->
 
 ## Eléments synthétiques sur l’action 03 « Gestion des crues »
 
@@ -1312,7 +1265,6 @@ Le montant des crédits ouverts sur l’action 3 est de 57 003 833 € en AE et 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p056-t147 pages=56 -->
 - **Titre** : ACTION n° 04 : Gestion des déchets et évaluation des produits
@@ -1348,7 +1300,6 @@ Les dépenses de fonctionnement autres que celles de personnel résultent, pour 
 Ces dépenses, non prévues initialement, sont consécutives aux mesures de résorption des dépôts de déchets et décharges non autorisées sur l’île de la Réunion prises dans le cadre de la lutte contre l’épidémie de Chikungunya, à hauteur de 3 000 € en AE et de 130 703 € en CP. Une erreur d’imputation commise par une DIREN explique un engagement d’AE à hauteur de 999 829 € en investissement, alors que le mandatement est imputé sur des dépenses de fonctionnement.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 57 -->
 
 <!-- tableau id=p057-t163 pages=57 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1391,7 +1342,6 @@ Ces dépenses concernent, pour 200 000 € en AE et en CP, une subvention versé
 Erreurs d’imputation dans la nature de la dépense  : -283 555 € d’AE et –283 902 € de CP imputés par erreur en subventions pour charges de service public à la place de « transferts aux autres collectivités » (subvention de l’administration centrale à une agence de l’eau et subventions des services déconcentrés hors conventions nationales conclues avec le CEDRE et l’INERIS)
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p058-t147 pages=58 -->
 - **Titre** : Explications relatives à la consommation en dépenses de fonctionnement autres que celles de personnel
@@ -1441,7 +1391,6 @@ Les dépenses de fonctionnement réalisées sur cette action sont très proches 
 Explications relatives à la consommation en dépenses d’investissement
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 59 -->
 
 <!-- tableau id=p059-t113 pages=59 -->
 |  | Prévision LFI 2006 | Prévision LFI 2006 › AE | Prévision LFI 2006 › CP | Consommation corrigée des erreurs d’imputation › AE | Consommation corrigée des erreurs d’imputation › CP |
@@ -1477,7 +1426,6 @@ Concernant les dépenses d’investissement, l’action n°5 supporte les crédi
 Erreurs d’imputation dans la nature de la dépense  : 250 000 € d’AE imputés par erreur en « transferts aux autres collectivités » à la place de « transferts aux collectivités territoriales » +283 555 € d’AE et +283 902 € de CP imputés par erreur en subventions pour charges de service public à la place de « transferts aux autres collectivités » (subvention de l’administration centrale à une agence de l’eau et subventions des services déconcentrés hors conventions nationales conclues avec le CEDRE et l’INERIS) FDC : La programmation réactualisée fin 2005 du fonds de concours relatif au programme ATSR a réparti une partie des crédits prévus pour 2006 sur l’action 5 de ce programme alors qu’aucun fonds de concours n’était initialement prévu sur cette action. Le montant recouvré sur l’action 5 est ainsi de 323 920 € en AE et 1 165 117 € en CP.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p060-t137 pages=60 -->
 - **Titre** : Explications relatives à la consommation en dépenses d’intervention
@@ -1503,7 +1451,6 @@ Erreurs d’imputation dans la nature de la dépense  : 250 000 € d’AE imput
 -Mise en conformité des DOM et des COM avec les dispositions de la directive ERU : les montants consommés sont plus élevés que ceux inscrits dans le PAP 2006 car l’action 5 a bénéficié en gestion d’un mouvement interne de CP provenant des actions relatives à la DPPR dont une partie à été consommée par les départements d’Outre-mer sur de l’assainissement, compte-tenu du caractère prioritaire de ces actions. Le montant plus élevé d’AE s’explique notamment par la fongibilité des crédits entre l’action 3 et l’action 5, toutes relatives à la politique de l’eau. -Programme ATSR (Aménagement du territoire Saône-Rhin) : les dépenses liées à ce programme se décomposent de la manière suivante : -assainissement = 15 000 € en AE et 963 380 € en CP -programme de maîtrise des pollutions liées aux effluents d’élevage = 119 403 € en AE et 23 256 € en CP -Gestion de la transition après décroisement des aides du budget général vers les agences de l’eau : Les crédits consommés sur cette action se décomposent ainsi : -Plan après-mines Lorraine = 1 644 584 € -Dépollution des sédiments des canaux en Nord-Pas-de-Calais = 987 965 € -Alternative Chambonchard = 246 114 € -Lutte contre les pollutions d’origine agricole = 101 572 € -Subventions relatives à la surveillance des pollutions : cette catégorie de dépenses est plus importante que prévue en raison de l’imputation de l’intégralité de la subvention du CEMAGREF sur le programme 181 au lieu du programme 153 pour des raisons de commodité de gestion. De nombreuses dépenses ont également été effectuées par les départements d’outre-mer qui ne bénéficient pas des interventions des agences de l’eau et qui doivent donc compenser par des actions payées avec les crédits du budget général de l’Etat. Le détail de ces subventions est le suivant : -subvention au CEMAGREF = 837 560 € en AE/CP -subventions diverses en administration centrale = 283 555 € en AE et 283 902 € en CP -Outre-mer = 117 500 € en AE et 45 500 € en CP pour la lutte contre les pollutions par les nitrates, 28 826 € en AE et 70 435 € en CP pour la lutte contre la pollution par les pesticides, 90 000 € en AE en Guyane pour la lutte contre la pollution par l’orpaillage, 142 020 € en AE et 28 404 € en CP pour des expertises dans le domaine des pollutions maritimes -lutte contre la pollution par les nitrates en Poitou = opération « Re-source » ou reconquête de la qualité de l’eau potable sur des bassins d’alimentation de captage (144 191 € en AE/CP)
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions JUSTIFICATION AU PREMIER EURO Programme n° 181 61 -->
 
 -Réserve parlementaire = cette réserve parlementaire est relative à la station d’épuration de Château-Gontier. Elle a initialement été votée sur le programme 153 mais son objet correspondant mieux à l’action 5 du programme 181, c’est sur cette action qu’elle a été imputée.
 
@@ -1528,7 +1475,6 @@ Le montant des crédits ouverts sur l’action 5 est de 10 749 269 € en AE et 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prévention des risques et lutte contre les pollutions Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p062-t147 pages=62 -->
 - **Titre** : ACTION n° 06 : Lutte contre le changement climatique
@@ -1573,7 +1519,6 @@ Initialement, il avait été prévu des dépenses d’investissement pour la mis
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions OPÉRATEURS Programme n° 181 63 -->
 
 # OPÉRATEURS
 
@@ -1619,14 +1564,12 @@ Initialement, il avait été prévu des dépenses d’investissement pour la mis
 (*) 856 en comptabilisant les postes « dégelés » après rédaction du PAP 2006. NB : Les données chiffrées de ce tableau constituent des estimations. Elles feront l’objet d’une expertise à fins de validation en 2007
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prévention des risques et lutte contre les pollutions Programme n° 181 OPÉRATEURS PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
 L’exécution 2006 en autorisations d’engagement se traduit par une augmentation sensible par rapport à la prévision qui concerne  principalement les opérateurs  Météo-France, INERIS et BRGM (cf. partie JPE et partie opérateurs). Concernant les crédits de paiement,  la différence importante entre la consommation et la prévision, résulte de la décision de ne verser à l’ADEME que les crédits de paiement correspondant au montant des autorisations d’engagement ouvertes (cf. détail à l’action et partie opérateurs). Pour la justification des écarts éventuels entre la réalisation 2006 et la prévision du PAP 2006, voir la partie « JPE » à l’action de chaque opérateur.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions OPÉRATEURS Programme n° 181 65 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1681,7 +1624,6 @@ L’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) est c
 - le total n’intègre pas les écritures d’ordre non décaissables estimées à 2 847 000 €.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prévention des risques et lutte contre les pollutions Programme n° 181 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p066-t128 pages=66 -->
 - **Titre** : Exécution (En milliers d’euros)
@@ -1736,7 +1678,6 @@ Subventions de l’Etat : ce montant intègre le prélèvement au bilan (interve
 - dépenses de personnel : hors boursiers
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions OPÉRATEURS Programme n° 181 67 -->
 
 - dépenses de fonctionnement autres que personnel (19 212 000 €) et immobilisations du budget de fonctionnement propre de l'ADEME (1 913 000 €), hors charges non décaissables (dotations aux amortissements et aux provisions : 2 959 000 €, valeurs comptables des actifs cédés : 1 389 000 €).
 
@@ -1763,7 +1704,6 @@ Subventions de l’Etat : ce montant intègre le prélèvement au bilan (interve
 Avec 341 500 000 € de crédits reçus et mobilisés, l’exécution des ressources est inférieure de 33 500 000 € à la prévision de l’EPRD 2006 (375 000 000 €) avec des écarts de sens opposés selon la nature des ressources. La sous exécution s’explique majoritairement par le niveau des crédits sur les subventions pour charges de service public de l’Etat qui est resté inférieur de 31 100 000 € par rapport aux prévisions, essentiellement du fait de crédits non délégués sur le programme 181. Par ailleurs, on peut noter des ressources spécifiques inférieures de 10 800 000 €  du fait principalement de la mise en place tardive des conventions de l’ANR et du programme FEDER, mais aussi du fait d’une mobilisation encore faible des crédits CAS VPE, constitués en réserve dans les comptes de l’ADEME suite au versement de ces fonds en 2005.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prévention des risques et lutte contre les pollutions Programme n° 181 OPÉRATEURS PLR 2006 -->
 
 En revanche, les recettes de taxes et de ressources propres sont supérieures aux prévisions, respectivement de + 7 800 000 M €  et de + 600 000 €. Pilotée en fonction de ces recettes disponibles, la réalisation des dépenses est également inférieure à la prévision avec 341 400 000 € contre 375 000 000 € prévus (- 33 600 000 €). Elle correspond à la mobilisation inférieure à la prévision sur les dépenses sur le budget d’intervention de l’Agence, soit 23 000 000 € de moins sur les crédits budgétaires et 10 000 000 € de moins sur les autres ressources. Sur le budget de fonctionnement, les dépenses sont globalement conformes à la prévision, soit 53 800 000 € de charges de personnel et 21 000 000 € de dépenses de fonctionnement (y compris immobilisations).
 
@@ -1780,7 +1720,6 @@ Les actions conduites par l’ADEME concourent à l’objectif n°7 : « Inciter
 L’Institut national de l’environnement industriel et des risques (INERIS) exerce, pour le compte des pouvoirs publics, des entreprises et des collectivités locales des activités d’expertise et de recherche, de certification de matériel et de produits, de valorisation et de formation sur les risques accidentels, les risques chroniques, les risques du sol et du sous-sol.  Il contribue, par ses activités, aux objectifs de prévention des risques et des pollutions. Un contrat d'objectifs fixe pour la période 2006-2010 ses priorités d'actions et ses objectifs de performance.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions OPÉRATEURS Programme n° 181 69 -->
 
 <!-- tableau id=p069-t150 pages=69 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -1837,7 +1776,6 @@ Concernant le programme 181,  sur les 34 134 000 € de CP, 4 668 000 € versé
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Prévention des risques et lutte contre les pollutions Programme n° 181 OPÉRATEURS PLR 2006 -->
 
 Le calcul des charges de personnel entre la prévision (évaluées en coûts complets INERIS) et la réalisation a changé. Les frais de personnel ne sont plus chiffrés en coût complet (comme dans les prévisions 2006) mais correspondent directement aux dépenses de personnel
 
@@ -1873,7 +1811,6 @@ Les crédits reçus et mobilisés au titre du programme 181 sont supérieurs à 
 - la production d’outils (guides méthodologiques, codes de calcul, méthodes…) évalués et diffusés : par exemple, guide d’aide à l’intervention des inspecteurs des installations classées dans des établissements où des atmosphères explosives peuvent se présenter, guide pour l’analyse critique d'études de dangers d'une ICPE, guide pour la détermination des grandeurs caractéristiques du terme source nécessaires à l'utilisation d'un modèle de dispersion atmosphérique des rejets accidentels, guide pour l’estimation des incertitudes liées aux calculs des distances d'effets d’un accident industriel, développement du logiciel SIGALEA®-version 2 permettant de cartographier les aléas technologiques dans le cadre des plans de prévention des risques technologiques, évaluation d’un logiciel développé par SAFER Systems pour son utilisation en situation d'urgence, guide méthodologique pour la mise en sécurité des populations face au risque d'effondrement de cavités souterraines… - la production de valeurs repères de risque telles que des valeurs toxicologiques de référence (VTR) aiguës (SO2, SO3, H2SO4, MDI et TDI) ou reprotoxiques (toluène, éther éthylique de l'éthylène glycol), de normes de qualité pour la surveillance des eaux de surface (PNEC), l’émission de nouvelles fiches de données toxicologiques et écotoxicologiques (butadiène, cyanures et dérivés, nickel) et la réactualisation d’anciennes fiches…
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions OPÉRATEURS Programme n° 181 71 -->
 
 - l’évaluation et la diffusion de dispositions techniques et organisationnelles propres à réduire les risques et les pollutions : par exemple, le développement d’outils logiciels pour hiérarchiser les actions publiques relatives aux pesticides dans l'eau (SIRIS) et dans l'air (S'PHAIR), la comparaison des référentiels relatifs au management de la santé et de la sécurité au travail applicables aux entreprises extérieures, un guide sur la caractérisation des barrières humaines et organisationnelles pour réduire les risques technologiques, l’émission par le LCSQA (animé par l’INERIS) de recommandations aux AASQA pour la surveillance et la stratégie de mesurage des HAP, la prise en compte et le calcul des incertitudes (avec le LNE), la réalisation de cartographies du NO2 (avec l’Ecole des Mines de Douai)… - la diffusion de propositions de stratégies de réduction de rejets ou de risques : par exemple, fiches technico-économiques de substances chimiques (plus d’une vingtaine)… - l’évaluation de substances, matériels et produits : par exemple, essais de fonctionnement de détecteurs de chlore, essais de confinement et de positionnement détecteurs d’ammoniac et, dans le cadre du LCSQA, évaluation, en termes de qualité des mesures de surveillance de la qualité de l’air, des caractéristiques métrologiques des analyseurs automatiques, de leur évolution dans le temps ou en présence de facteurs d’influence ainsi que de leur durée de vie, comparaison des performances de différents systèmes actifs et passifs pour le mesurage du benzène, évaluation de chambres à flux statique pour l'estimation des émissions diffuses surfaciques des sites industriels… - gestion, pour le compte des pouvoirs publics, de systèmes de surveillance et de bases de données : par exemple, PREV’AIR, GREP et BDREP, RSDE, base des appareils certifiés NFIE (Normes Françaises Instrumentation Environnement), BDSPA, « portail Internet » des substances chimiques (base de données toxicologiques avec plus de 911 substances en fin 2006, seuils de toxicité aiguë en situation accidentelle, valeurs toxicologiques de référence, fiches de données toxicologiques et environnementales, base de données environnementales avec 694 substances en juin 2006), AIDA, BADORIS… - appui aux situations d’urgence (11 appuis en 2006) ;
 
@@ -1899,7 +1836,6 @@ L’Agence française de sécurité sanitaire de l’environnement et du travail
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Prévention des risques et lutte contre les pollutions Programme n° 181 OPÉRATEURS PLR 2006 -->
 
 ## RESSOURCES DE L’OPÉRATEUR
 
@@ -1949,7 +1885,6 @@ Les ressources propres de l’opérateur proviennent essentiellement de la proc�
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions OPÉRATEURS Programme n° 181 73 -->
 
 <!-- tableau id=p073-t137 pages=73 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1970,12 +1905,10 @@ Les crédits reçus et mobilisés au titre du programme 181 sont conformes à la
 -1 051 k€ pour le programme 189 au lieu des 1 100 k€ prévus ; - 3 840 k€ pour le programme 228, au lieu des 4 159 k€ prévus ; - 7 710 k€ pour le programme 111, au lieu des 8 610 € prévus. En exécution, les ressources de l’opérateur sont inférieures aux ressources initialement prévues de 3 574 k€ du fait du décalage sur les exercices suivants de recettes de redevances biocides. En 2006, l’AFSSET a engagé des dépenses d’un montant de 13 976 k€, alors que les ressources de l’établissement s’élèvent à 17 296 k€, soit un taux de consommation de 81 % contre 60 % en 2005. Ceci est lié à un gros effort de gestion et à une déconcentration des dotations budgétaires par département. La dotation au fonds de roulement, correspondant à la différence entre recettes et dépenses, est équivalente aux paiements à venir sur les engagements juridiques pluriannuels. Cette amélioration de l’exécution budgétaire est parallèle à la montée en charge des programmes de travail de l’agence et aux recrutements accélérés des scientifiques au titre du plan santé-travail tout au long de l’exercice 2006. Malgré la pénurie de toxicologues et de médecins du travail, l’exercice 2006 a permis des recrutements sur tous les emplois ouverts. Production de l’AFSSET L’établissement comptait 84 ETPT en 2006, dont plus de 60 affectés à des tâches de production. Au titre de ses activités de coordination et d’expertise, il a passé sept conventions-cadres avec les partenaires de son réseau et 90 conventions techniques et scientifiques – hors appel d’offres. L’appel d’offres de recherche a permis de retenir 29 projets parmi les 60 projets qui avaient été présentés, pour un montant global de subventions de 2,5 M €, soit 86 k € par contrat. En 2006, l’AFSSET a conduit quatre expertises de manière coordonnée ou conjointe, six substances chimiques ont été évaluées. Elle a traité dix saisines, vingt autres étant en cours d’instruction à la fin de l’année. Elle a notamment produit un avis sur les effets des nanomatériaux sur la santé de l’homme et sur l’environnement (juin 2006). Les nanotechnologies recouvrent un grand nombre de domaines technologiques ayant pour dénominateur commun la taille nanométrique des structures. Parmi les domaines d’application, on peut citer, par exemple, l’électronique et les technologies de l’information et de la communication. L’utilisation de nanomatériaux (matériaux constitués de nanoparticules de taille inférieure à 0,1 micron) est appelée à s’étendre de façon importante dans les prochaines années, permettant de nombreuses applications, notamment dans les secteurs de l’automobile, de la chimie, des cosmétiques, de la santé ou de l’énergie.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Prévention des risques et lutte contre les pollutions Programme n° 181 OPÉRATEURS PLR 2006 -->
 
 Ces nanomatériaux constituent une nouvelle source d’exposition. L’Agence a été plus particulièrement sollicitée afin de réaliser une synthèse des connaissances scientifiques et techniques disponibles sur cette question. Le 15 novembre 2004, l’AFSSET a été saisie par les ministres chargés de l’environnement, de l’industrie et de la santé, de l’évaluation des risques sanitaires liés aux proliférations de Legionella dans l’eau des tours aéroréfrigérantes des centres nucléaires de production électrique (CNPE) d’EDF. Elle a rendu son avis en juin 2006. Il a été suivi de prescriptions nouvelles des autorités compétentes envers l’opérateur. L’AFSSET a finalisé une méthode d’évaluation qui permet de mesurer les émissions de composés organo-volatils (COV) et de formaldéhyde générées par des échantillons de produits de construction solides (revêtements de sols, murs et plafonds notamment) et de les comparer à des critères sanitaires préalablement établis. L’avis a été formellement validé le 6 octobre 2006. L’AFSSET a contribué à l’évaluation des substances chimiques suite à des saisines des pouvoirs publics ou dans le cadre de la procédure d’autorisation des produits biocides. En 2006, les évaluations réalisées suite à une expertise collective et indépendante ont concerné les substances suivantes : éthers de glycol, Delthamétrine, Fénitrothion, Téméphos, Cuivre, Formaldéhyde. Une évaluation du Chrome a également été transmise aux tutelles. L’AFSSET coordonne l’instruction des dossiers de substances actives biocides rapportés par la France et participe à l’examen des rapports produits par d’autres pays de l’Union Européenne. Par ailleurs, l'agence est notamment saisie de l’évaluation des fibres courtes d’amiante et des fibres céramiques réfractaires. De nombreux travaux d’évaluation conduits en 2006 aboutissent à des avis publiés au premier semestre 2007. L’AFSSET a également émis un avis relatif au risque sanitaire pour l’homme lié à la présence dans divers effluents aqueux de virus influenza aviaire dans le cas d’épizootie et pandémie (juillet 2006). L’établissement a signé deux conventions avec des structures étrangères et s’est engagé dans cinq projets européens ou internationaux. Dans le domaine de l’information et de la communication, l’agence a été pilote ou partenaire de cinq manifestations.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions ANALYSE DES COÛTS Programme n° 181 75 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2120,7 +2053,6 @@ TECHNOLOGIQUES ET DÉVELOPPEMENT INDUSTRIEL
 TECHNOLOGIQUES ET DÉVELOPPEMENT INDUSTRIEL
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Prévention des risques et lutte contre les pollutions Programme n° 181 ANALYSE DES COÛTS PLR 2006 -->
 
 <!-- tableau id=p076-t147 pages=76 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -2159,7 +2091,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Bien que certaines dépenses aient fait l’objet d’une imputation erronée, aucune ventilation interne n’a été réalisée, la maquette des déversements reprise de la LFI 2006 ne le permettant pas. Par contre, ces erreurs ont été corrigées dans les commentaires de la partie JPE et dans le cadre des ventilations externes (voir ci-dessous).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions ANALYSE DES COÛTS Programme n° 181 77 -->
 
 <!-- tableau id=p077-t143 pages=77 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -2203,7 +2134,6 @@ Les déversements externes proviennent :
 Le programme passe de 158 298 563 € en dépenses directes à 337 460 469 € en dépenses complètes, essentiellement du fait de l’intégration des salaires des agents du MEDD et du ministère de l’agriculture et de la pêche œuvrant pour ce programme et de la part des dépenses indivises qui leur revient, soit une augmentation de 113,18%. Il convient par ailleurs de noter que le ministère des transports, de l’équipement, du tourisme et de la mer a évalué dans le programme « aménagement, urbanisme et ingénierie publique » les dépenses complètes sur compte propre pour l’intervention complémentaire d’agents de ses services pour la mise en œuvre de politiques du MEDD, mais que ces sommes n’ont pas été déversées dans le cadre des PAP et RAP 2006. En revanche, ceci a été pris en compte dans les PAP 2007.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2006 Prévention des risques et lutte contre les pollutions ANALYSE DES COÛTS Programme n° 181 79 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2239,12 +2169,10 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Les coûts directs du programme comprennent en très grande part des charges décaissées (fonctionnement, subventions, transferts), corrigées du rattachement de charges aux exercices 2005 et 2006, et dans une moindre mesure des charges non décaissées calculées en fin d’exercice (essentiellement des dotations aux provisions pour charges, nettes de reprises, marginalement des dotations aux amortissements).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Prévention des risques et lutte contre les pollutions Programme n° 181 ANALYSE DES COÛTS PLR 2006 -->
 
 La différence très significative constatée entre les coûts directs et les dépenses directes provient principalement de la reprise de 72,1 M€ de provisions pour litiges (décharge de Saint Laurent du Maroni, dissémination volontaire d’OGM, nitrates en Bretagne et eaux résiduelles urbaines). Les déversements depuis les programmes relevant du ministère de l’agriculture et de la pêche, du ministère des transports, de l’équipement, du tourisme et de la mer et du ministère de l’économie, des finances et de l’industrie, ainsi que du programme « conduite et pilotage des politiques environnementales et développement durable » ont été effectués et répartis selon les mêmes règles que celles retenues pour les dépenses complètes.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2006 Gestion des milieux et biodiversité Programme n° 153 83 -->
 
 ## PROGRAMME 153
 
@@ -2263,7 +2191,6 @@ La différence très significative constatée entre les coûts directs et les d�
 <!-- /sommaire -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Gestion des milieux et biodiversité Programme n° 153 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2288,7 +2215,6 @@ Enfin, la direction de l’eau a engagé des mesures de simplification des règl
 Le système d’information sur l’eau (SI eau) est l’instrument d’application des directives. Il collecte, bancarise et valorise les données sur l’eau. La directive cadre sur l’eau exige d’ailleurs la mise en place du réseau de surveillance du bon état de l’eau et de milieux aquatiques au 31 décembre 2006, notamment pour ce qui concerne la mesure des pollutions.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 153 Gestion des milieux et biodiversité 85 -->
 
 Conformément aux analyses comparatives menées, les divers participants au SI eau (associations, services de l’Etat, établissements publics administratifs ou industriels et commerciaux) conservent leurs applications et leurs bases de données, mais ces systèmes sont rendus interopérables.
 
@@ -2305,7 +2231,6 @@ Sur l’action 2 « Gouvernance dans le domaine de l’eau », l’exécution du
 Pour le pourcentage de suites administratives ou judiciaires données aux contrôles non conformes (indicateur 153.1.2), la prévision 2007 et 2008 ainsi que la valeur cible seront ramenées à 95 % pour tenir compte de l’impossibilité de comptabiliser les suites des contrôles non conformes de l’année n à intervenir sur l’année n+1.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gestion des milieux et biodiversité Programme n° 153 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 La restriction du décompte de l’activité des services de police aux seuls contrôles pouvant donner lieu à des suites administratives ou judiciaires entraîne une réactualisation des prévisions 2007 et 2008 du pourcentage de l’activité consacrée à ces contrôles qui seront ramenées respectivement à 16% et 18% (indicateur 153.1.2).
 
@@ -2318,7 +2243,6 @@ Plusieurs créations ou extensions de réserves sont par ailleurs intervenues en
 Conformément aux exigences communautaires, l’année 2006 a été marquée par des avancées majeures et déterminantes vers l’achèvement du réseau des sites Natura 2000, qui étaient au nombre de 1674 en fin d’année. Le réseau Natura 2000 représente ainsi plus de 6,5 millions d’hectares, soit près de 12% du territoire terrestre métropolitain (hors milieux marins qui couvrent près de 0,7 million d’hectares). La mise en œuvre des nouvelles dispositions de la loi sur le développement des territoires ruraux (dite loi DTR) du 23 février 2005 a par ailleurs réaffirmé le choix d’une gestion contractuelle et volontaire des sites et renforcé la participation des acteurs locaux dans la définition des mesures de gestion des sites. Ces dispositions confortent la démarche concertée de réalisation et d’animation de documents d'objectifs (DOCOB) qui a été engagée sur les deux tiers du réseau actuel, aboutissant à l’élaboration d’un document opérationnel sur près de 500 sites. La poursuite de cette cadence devrait permettre d’atteindre l’objectif fixé par l’Union européenne de doter tous les sites Natura 2000 de DOCOB d’ici 2010.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 153 Gestion des milieux et biodiversité 87 -->
 
 La mise en œuvre de la stratégie nationale pour la biodiversité et l’adoption en septembre 2006 de trois nouveaux plans d’action («forêt», «outre-mer» et «recherche»), portant ainsi à dix le nombre de plans sectoriels existants, s’inscrivent également dans cette démarche. Centrés sur des actions concrètes, mobilisant des partenariats avec le monde de l’entreprise, les collectivités territoriales, les représentants professionnels et le monde associatif, ces plans représentent une étape significative dans la prise en compte de la conservation des écosystèmes et des espèces dans l’ensemble des politiques publiques. A cet égard, des avancées importantes sont plus particulièrement à noter concernant la gestion des grands prédateurs, mais également la gestion cynégétique. Dans le cadre du plan de restauration et de conservation de l’ours brun dans les Pyrénées, cinq ours d’origine slovène ont été lâchés dans le massif entre le printemps et l‘été 2006. Par ailleurs, un nouveau protocole d’effarouchement et de prélèvement de loups pour 2006 a été mis en œuvre. Plusieurs leviers d’actions ont été privilégiés afin de favoriser l’efficience du programme :
 
@@ -2345,7 +2269,6 @@ La mise en œuvre de la stratégie nationale pour la biodiversité et l’adopti
 - INDICATEUR 4.1 : Variation moyenne depuis 10 ans de l’indice d’évolution de la biodiversité avifaunistique - INDICATEUR 4.2 : Coût de l’action pour le MEDD de l’hectare de surface écologique intéressante couverte par l’un des dispositifs partenariaux compris dans cette action - INDICATEUR 4.3 : Coût annuel pour le MEDD de Natura 2000 à l’hectare de site doté de comité de pilotage
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Gestion des milieux et biodiversité Programme n° 153 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2392,7 +2315,6 @@ La mise en œuvre de la stratégie nationale pour la biodiversité et l’adopti
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 153 Gestion des milieux et biodiversité 89 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2421,7 +2343,6 @@ La mise en œuvre de la stratégie nationale pour la biodiversité et l’adopti
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Gestion des milieux et biodiversité Programme n° 153 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2440,7 +2361,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 153 Gestion des milieux et biodiversité 91 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2459,7 +2379,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gestion des milieux et biodiversité Programme n° 153 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p092-t237 pages=92 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2495,7 +2414,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 153 Gestion des milieux et biodiversité 93 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2547,7 +2465,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gestion des milieux et biodiversité Programme n° 153 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p094-t150 pages=94 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -2558,7 +2475,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 153 Gestion des milieux et biodiversité 95 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -2578,7 +2494,6 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Gestion des milieux et biodiversité Programme n° 153 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2605,7 +2520,6 @@ Action n°03 (31,11%)
 Action n°04 (42,50%)
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 153 Gestion des milieux et biodiversité 97 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2624,7 +2538,6 @@ ACTION n° 03 : Développement du réseau des espaces réglementés au titre de 
 ACTION n° 04 : Incitation à la gestion durable du patrimoine naturel
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Gestion des milieux et biodiversité Programme n° 153 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2660,7 +2573,6 @@ Les résultats de cet indicateur ne sont pas disponibles pour 2006 et cet indica
 Sous-indicateur n°1 : Pourcentage de l’activité consacrée aux contrôles ramenée à l’activité totale des ETP des services de police de l’eau La réalisation 2006 est supérieure à la prévision qui avait été faite au titre du PAP 2006 mais elle est inférieure à la prévision réactualisée au titre du PAP 2007. Les chiffres de 2005 et de 2006 ne peuvent être comparés dans la mesure où la définition du contrôle retenue pour le calcul de l’indicateur en 2006 est plus restreinte que celle utilisée en 2005. En effet, à partir de 2006, seuls les contrôles permettant de vérifier la conformité des projets à la réglementation ont été pris en compte. La part du temps consacré aux contrôles par les services de police de l’eau a donc, en fait, augmenté entre 2005 et 2006. Le fait que de nombreux services se soient dotés, en 2006, de plans d’actions ou de plans de contrôles cohérents avec les enjeux identifiés dans l’état des lieux de la DCE devrait permettre de poursuivre l’augmentation du nombre des contrôles effectués. Sous-indicateur n°2 : Nombre de suites administratives ou judiciaires données ramenées au nombre de contrôles non conformes effectués par les services de police de l’eau Le résultat de cet indicateur a augmenté, de 2005 à 2006, pour se rapprocher de l’objectif défini. Il convient cependant de noter que la cible de 100 % fixée pour cet indicateur n’est pas  tout à fait pertinente dans la mesure où les contrôles effectués en fin d’année ne peuvent donner lieu à une suite administrative ou judiciaire que l’année suivante et où ces suites ne peuvent, par conséquent, être prises en compte dans le calcul de l’indicateur. Une redéfinition de l’objectif, qui serait de l’ordre de 95 %, correspondant à un décalage moyen de trois semaines, permettrait de prendre en compte cet effet de glissement d’une année sur l’autre. Le résultat de cet indicateur pour 2006, à savoir un taux de 93 % de suites données aux contrôles, se révèle ainsi très proche de la véritable cible de l’indicateur. OBJECTIF n° 2 : Renforcer l’implication des acteurs dans les programmes nationaux ou locaux améliorant la qualité de l’eau (du point de vue du citoyen)
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 153 Gestion des milieux et biodiversité 99 -->
 
 Objectif rattaché à l’action n° 02 : Gouvernance dans le domaine de l’eau.
 
@@ -2678,7 +2590,6 @@ Commentaires techniques : Les résultats de cet indicateur ont été calculés d
 Sous-indicateur n° 1 : Pourcentage de territoire couvert par les schémas d’aménagement et de gestion des eaux (SAGE) approuvés ramené au territoire pour lequel des SAGE serait nécessaire. Ce sous-indicateur n’a pas été repris dans le PAP 2007, ce qui explique que la réalisation 2005 et la prévision 2006 figurant dans le PAP 2007 ne soient pas renseignées. Il a été remplacé par le sous-indicateur relatif au pourcentage de SAGE approuvés ramené au nombre de SAGE qu’il était prévu d’approuver. Sous-indicateur n° 2 : Délai moyen d’approbation d’un SAGE En 2006, le délai moyen d’approbation d’un SAGE a été évalué à 6,6 ans contre 5 initialement prévus. L’augmentation de la durée moyenne d’approbation des SAGE s’explique par un changement dans la réglementation. La mise en œuvre de l'ordonnance « plans-programmes » pour les SAGE (en application de la DCE) a en effet entraîné un allongement dans les délais d'approbation en imposant qu’une évaluation environnementale soit réalisée pour tous les projets de SAGE approuvés après la fin du mois de juillet 2006. OBJECTIF n° 3 : Améliorer l’efficacité scientifique et l’efficience du réseau des espaces protégés au titre de la nature et des paysages (du point de vue du contribuable)
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Gestion des milieux et biodiversité Programme n° 153 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Objectif rattaché à l’action n° 03 : Développement du réseau des espaces réglementés au titre de la nature et des paysages.
 
@@ -2696,7 +2607,6 @@ Commentaires techniques : S’agissant du sous-indicateur relatif au coût annue
 Sous-indicateur n°1: coût annuel pour le MEDD de l’hectare de réserves naturelles nationales en métropole La valeur de l’indicateur en 2006 illustre les efforts fournis, en terme de gestion budgétaire, par les responsables de BOP, conduisant ces derniers à maîtriser les dépenses de fonctionnement et à réduire l’endettement, notamment en contenant les dépenses d’investissements. Sous-indicateur n°2 : coût annuel pour le MEDD de l’hectare de zone centrale de parcs nationaux L’année 2006 a été marquée par l‘adoption de la loi du 14 avril 2006, qui élargit les missions des parcs nationaux. L’une des priorités budgétaires a consisté à dégager les moyens nécessaires à la préparation de la mise en œuvre de cette réforme, ainsi qu’à la création des parcs nationaux de Guyane et de la Réunion.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 153 Gestion des milieux et biodiversité 101 -->
 
 ## OBJECTIF n° 4 : Inciter par le biais d’actions partenariales à la conservation des espaces naturels et des espèces animales et végétales menacés (du point de vue du citoyen et du contribuable)
 
@@ -2734,7 +2644,6 @@ Commentaires techniques : Les données relatives à cet indicateur ne sont pas d
 Commentaires techniques : L’intitulé de cet indicateur a été modifié dans le PAP 2007 pour devenir le coût annuel pour le MEDD des mesures de gestion des sites Natura 2000. Cette modification traduit une révision du mode de calcul de l’indicateur, désormais construit sur la base du nombre de sites concernés (par l’élaboration ou l’animation d’un DOCOB) et de contrats signés, et non plus sur celle des superficies des sites (hectares). Les coûts mentionnés dans le tableau ci-dessus correspondent à la version modifiée de l’indicateur. La version initiale de l’indicateur n’avait pas pu faire l’objet de calcul dans le PAP 2006, faute d’éléments alors disponibles. Les données relatives au premier sous-indicateur (crédits dépensés annuellement pour l’élaboration et l’animation des DOCOB et nombre de sites pour lesquels un DOCOB est en cours d'élaboration ou achevé ou en animation à la fin de l’année) sont recueillies auprès des responsables des budgets opérationnels de programme. Ce sous-indicateur a fait l’objet d’une modification dans le PAP 2007, devenant le coût annuel moyen par site Natura
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Gestion des milieux et biodiversité Programme n° 153 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 2000 d’élaboration et d’animation des DOCOB, alors que seul le coût d’élaboration des DOCOB intervenait dans le calcul de la valeur présentée dans le PAP 2006. Là encore, les valeurs renseignées ici correspondent à la version modifiée. Les données relatives au deuxième sous-indicateur (montants de la contrepartie MEDD des contrats Natura 2000 signés dans l’année et nombre de contrats Natura 2000 nouveaux signés dans l’année, hors avenant) sont recueillies auprès du Centre national pour l'aménagement des structures des exploitations agricoles (CNASEA), ce qui en garantit la fiabilité. De manière générale, les coûts d’élaboration des documents d’objectifs et d'animation, de même que les coûts moyens des contrats Natura 2000 dépendent autant de la superficie des sites que de la complexité des mesures de conservation à mettre en œuvre. L’évolution des valeurs de l’indicateur devra donc être analysée en tenant compte de ces spécificités. ANALYSE DES RÉSULTATS
 
@@ -2743,7 +2652,6 @@ Indicateur n°1 : Variation moyenne depuis 10 ans de l’indice d’évolution d
 -incitation des collectivités, conformément à la loi relative au développement des territoires ruraux, à prendre progressivement en charge une part de l'animation et à confier l'élaboration ou la mise en œuvre des DOCOB à une même structure (économie d'échelle) ; - conception de documents de cadrage, d'outils méthodologiques, d'appui technique et scientifique favorisant la capitalisation des expériences et la mutualisation des moyens ; - recherche de financements complémentaires, en particulier européens. Plus de 60% des sites étaient pourvus, fin 2006, de DOCOB en cours de rédaction ou achevés ou animés pour un coût annuel moyen de 13 145 €. Sous indicateur n°2 : Coût moyen des contrats (précision de l’intitulé dans le PAP 2007 : coût moyen pour le MEDD des engagements pluriannuels par contrat Natura 2000) La valeur de l’indicateur, supérieure à la prévision, traduit la nature fortement variable du coût d’un contrat Natura 2000. En effet, le montant des actions cofinancées par le MEDD, qui relèvent d’investissements réalisés dans une logique non productive, dépend de la nature des interventions (fauche de roselière, pose d’une grille de protection de grotte, coupes sélectives d’arbres, etc.), de la quantité travaillée (surface) et des milieux concernés (forêt, milieux humides, cours d’eau, milieux ouverts, etc.). Seule l’expérience acquise au cours des premières années de mise en œuvre du dispositif contractuel permettra de préciser les niveaux de coût objectif des contrats Natura 2000 par type de milieux et d’obtenir ainsi une valeur de référence consolidée. L’écart relativement restreint entre la réalisation et la prévision indique que la répartition, en 2006, des types des bénéficiaires comme des milieux contractés, est proche de celle des années précédentes.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 103 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2785,7 +2693,6 @@ Indicateur n°1 : Variation moyenne depuis 10 ans de l’indice d’évolution d
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Gestion des milieux et biodiversité Programme n° 153 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## DÉPENSES HORS PERSONNEL
 
@@ -2816,7 +2723,6 @@ Compte tenu d’erreurs d’imputation comptable, des corrections ont du être e
 L'exécution 2006 a connu des aléas importants liés pour l’essentiel à des annulations d’AE (7 500 000 € sur le programme 153) et à la mise en œuvre de la réserve de précaution (AE= 5 760 903 € et CP= 4 937 408 €). La constitution de celle-ci a en effet impacté prioritairement en début de gestion les masses de crédits importantes, comme Natura 2000. Puis, la réserve de précaution a été levée au bénéfice du Conservatoire du littoral (2 300 000 € en AE=CP) et de l'Office national de la chasse et de la faune sauvage (ONCFS) (2 000 000 € en AE=CP). Par ailleurs, la mise en œuvre en 2006 des politiques « nature et paysages » est apparue comme fortement marquée par la volonté de l'ensemble des responsables de BOP de freiner la croissance de leur endettement, voire de le résorber. En administration centrale, 64 265 355 € de CP ont été mandatés quand 74 296 297 € d’AE ont été engagées. Dans les services déconcentrés, ce sont plus de 46 500 000 € de CP qui ont été mandatés, alors que 42 500 000 € d’AE ont été engagés dans le même temps. Les engagements nouveaux ont donc été contraints en 2006, en particulier s’agissant :
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 105 -->
 
 - des réserves naturelles nationales : un montant global d’environ 12 000 000 € en AE=CP a été mobilisé afin, surtout, d’assurer le fonctionnement des quelques 150 réserves naturelles nationales, l’investissement représentant une part minime ;
 
@@ -2851,7 +2757,6 @@ Les crédits de l’action 4 mis en place dans le cadre de Natura 2000 visaient 
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Gestion des milieux et biodiversité Programme n° 153 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p106-t139 pages=106 -->
 - **Titre** : Répartition par titre des crédits Natura 2000 pour l’action 4:
@@ -2871,7 +2776,6 @@ Les crédits de l’action 4 mis en place dans le cadre de Natura 2000 visaient 
 - recherche de financements complémentaires, en particulier européens et, notamment, identification des dispositifs de gestion des sites Natura 2000 dans le programme de développement rural hexagonal (PDRH) pour bénéficier de cofinancements du FEADER sur la période 2007-2013. Toutefois, malgré la montée en puissance du dispositif, les engagements et les mandatements 2006 ont été inférieurs aux prévisions. Cela s’explique tout d’abord par la constitution de la réserve de précaution, qui a en premier lieu impacté les grandes masses de crédits comme celle destinée à la constitution du réseau Natura 2000. L'application tardive de la loi DTR a aussi contribué à altérer la mise en œuvre du réseau Natura 2000. En effet, elle nécessite un positionnement des collectivités et des élus pour permettre la désignation des présidences des comités de pilotage qui ont en charge l’élaboration des DOCOB et l’animation des sites. Le temps nécessaire à la bonne information, notamment pour achever de désigner les sites terrestres et ainsi classer les deux contentieux communautaires pendants (art. 228), et au positionnement des acteurs locaux a conduit à retarder le lancement de nombreux DOCOB.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 107 -->
 
 ## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -2936,7 +2840,6 @@ sur 2007
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Gestion des milieux et biodiversité Programme n° 153 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2978,7 +2881,6 @@ Erreurs d’imputation dans la nature de la dépense : + 27 159 € d’AE : cr�
 - 70 128 € d’AE et –132 939 € de CP : subventions des services déconcentrés (hors conventions nationales conclues avec les opérateurs), imputées par erreur en « subventions pour charges de service public » à la place de « transferts aux autres collectivités ». Fonds de concours et attributions de produits : Sur les 800 000 € de FDC/ADP prévus, 500 000 € concernaient une attribution de produits relative aux indemnités piscicoles versées par les concessionnaires d’énergie hydraulique. Cette ADP est perçue par le MEDD pour le compte du Conseil supérieur de la pêche. Les crédits recouvrés sont reversés à ce dernier en « transferts aux autres collectivités ». Les montants prévus en LFI 2006 pour cette ADP ont donc été déplacés dans les dépenses d’intervention.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 109 -->
 
 <!-- tableau id=p109-t137 pages=109 -->
 - **Titre** : Explications relatives à la consommation en dépenses de fonctionnement
@@ -3003,7 +2905,6 @@ Erreurs d’imputation dans la nature de la dépense : + 27 159 € d’AE : cr�
 Les dépenses de fonctionnement de l’action 1 sont légèrement inférieures aux prévisions, le montant des AE engagées correspond à 89.7 % du montant inscrit au PAP et le montant des CP à 89 %. Les différences portent en premier lieu sur le fonctionnement de la police de l’eau. Les dépenses sont inférieures de 919 453 € en AE et de 912 417 € en CP par rapport aux montants prévus dans le PAP 2006. En second lieu, pour les études à caractère général, l’exécution à été supérieure à la prévision du PAP 2006 compte tenu de la nécessité de renforcer les outils de traitement et de méthode d'analyse des données sur la qualité physico-chimique et écologique des masses d'eau en vue de rapportage relatif à la mise en oeuvre de la DCE, d'une part, et les outils de suivi de l'activité des services sur le  police de l'eau, d'autre part. En troisième lieu, les crédits de fonctionnement dépensés pour la production et la bancarisation des données sur la qualité de l’eau sont inférieurs de 2 021 750 € en AE et de 2 145 340 € aux montants inscrits au PAP 2006. Cette différence est due à une sous estimation de la part de la maîtrise d’ouvrage des collectivités territoriales sur la gestion des réseaux de surveillance. Les crédits non dépensés en fonctionnement l’ont en fait été en subventions et se retrouvent en partie dans les crédits d’intervention de l’action 1. Le reste de la différence s’explique par une fongibilité des crédits vers la production et la bancarisation des données quantitatives des eaux superficielles et souterraines (réseaux hydrométriques et piézométriques). Tous titres et tous réseaux confondus, les dépenses relatives aux réseaux de surveillance des eaux ont donc été conformes aux prévisions du PAP 2006. La subvention pour charges de service public versée à Météo-France était par ailleurs répartie dans le PAP 2006 entre l’action 3 du programme 181 et l’action 1 du programme 153, car Météo-France participe au SIEau. Cet établissement intervenant dans le domaine de la prévision des précipitations, son intervention concerne, de fait, essentiellement la prévention des inondations. Ainsi, en gestion, il est apparu opportun et plus conforme à la définition des programmes d’imputer cette dépense sur l’action 3 du programme 181. Enfin, il convient de préciser que la subvention du CSP a été augmentée en gestion de 700 000 € en AE et de 325 000 € en CP, en compensation de la baisse de ses recettes traditionnelles constituées par le produit de la taxe piscicole. La subvention du BRGM apparaît inférieure au montant inscrit dans le PAP 2006 car la partie de cette subvention relative à l’appui au SCHAPI (Service central d’hydrométéorologie et d’appui à la prévision des inondations) a été imputée sur le programme 181. La différence entre les AE et les CP s’explique par le retard du BRGM dans la réalisation des actions prévues dans la convention signée avec cet opérateur.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Gestion des milieux et biodiversité Programme n° 153 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p110-t187 pages=110 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3042,7 +2943,6 @@ Les dépenses de fonctionnement de l’action 1 sont légèrement inférieures a
 Les dépenses d’investissement se répartissent entre la police de l’eau (acquisition de matériel utilitaire, camions, matériel fluvial et naval) et les opérations de maintenance et d’extension des réseaux de surveillance (principalement le réseau hydrométrique. Les études du SCHAPI ont participé à la réalisation du système d’information sur l’eau. Elles ont porté sur l’apport méthodologique de ce service en matière de traitement des données et de connaissances sur la surveillance des crues. Ces dépenses ont été imputées en gestion sur l’action 3 du programme 181 car elles sont plus conformes au contenu de cette dernière action (gestion des crues) qui participe également à la mise en œuvre de la politique de l’eau, mais sur un autre programme (voir remarques précédentes sur la nomenclature et la gestion). Enfin, la LFI 2006 prévoyait 400 000 € de CP pour le paiement de dettes qui ont finalement pu être réglées en fin de gestion 2005.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 111 -->
 
 <!-- tableau id=p111-t150 pages=111 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3075,7 +2975,6 @@ Erreurs d’imputation dans la destination de la dépense :
 - 27 159 € d’AE : fonctionnement de la police de l’eau, imputé par erreur en « transferts aux entreprises » au lieu de « dépenses de fonctionnement autres que celles de personnel ».
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Gestion des milieux et biodiversité Programme n° 153 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p112-t132 pages=112 -->
 - **Titre** : Explications relatives à la consommation en dépenses d’intervention
@@ -3112,7 +3011,6 @@ Le montant des dépenses d’intervention est très nettement supérieur aux pr�
 - pôle relais pour les tourbières : 143 500 € en AE et 139 000 € en CP - pôle relais pour les mares et les mouillères : 80 000 € en AE et 92 002 € en CP - pôle relais pour les lagunes méditerranéennes : 75 000 € en AE/CP - pôle relais pour les zones humides intérieures : 75 000 € en AE et 60 000 € en CP - pôle relais pour les marais littoraux de l'Atlantique, de la Manche et de la Mer de Nord : 65 000 € en AE/CP
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 113 -->
 
 Les différences de subvention entre les différents pôles relais proviennent du fait que certaines DIREN ont décidé de prendre une part de leurs crédits de fonctionnement pour subventionner ces organismes. -Les subventions diverses pour la préservation du bon état écologique de l’eau et des milieux aquatiques se décomposent de la manière suivante :
 
@@ -3137,7 +3035,6 @@ Le montant des crédits ouverts sur l’action 1 est de 35 100 909 € en AE et 
 La différence entre la prévision de la LFI 2006 et l’exécution est de 3,6 % en AE et de 1,35 % en CP. Elle s’explique notamment pour les AE par la mise en œuvre d’une fongibilité des crédits au profit de l’action 2. Les dépenses sont moins importantes que prévu pour le système d’information sur l’eau et pour la police. En revanche, 3 462 798 € (contre une prévision de 2 550 383 €) ont été consacrés au paiement d’anciennes opérations de préservation du milieu aquatique, dont le financement est assuré par les agences de l’eau depuis le 1er janvier 2005. ACTION n° 02 : Gouvernance dans le domaine de l’eau
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Gestion des milieux et biodiversité Programme n° 153 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p114-t185 pages=114 -->
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -3176,7 +3073,6 @@ La différence entre la prévision de la LFI 2006 et l’exécution est de 3,6 %
 Les dépenses relatives à la coordination inter-bassin et à la concertation sont supérieures à celles envisagées dans le PAP 2006. Cette différence s’explique par une forte mobilisation en faveur de la sensibilisation du public sur la préservation de la ressource en eau dans le cadre du plan sécheresse. Plusieurs manifestations ont ainsi été réalisées : un colloque sur la consultation du public relatif à la mise en œuvre de la directive cadre sur l’eau, une campagne de communication à destination des agriculteurs pour la sensibilisation aux économies d’eau en février 2006 et une campagne de communication à destination du grand public sur la préservation de la ressource en eau au cours de l’été.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 115 -->
 
 <!-- tableau id=p115-t150 pages=115 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3222,7 +3118,6 @@ Erreurs d’imputation dans la nature de la dépense :
 - 142 497 € d’AE imputés par erreur en « transferts aux autres collectivités » au lieu de « transferts aux collectivités territoriales » (crédits relatifs à la subvention à l’office de l’eau de Guyane) - 80 000 € de CP imputés par erreur en « transferts aux autres collectivités » au lieu de « transferts aux collectivités territoriales » (crédits relatifs à la subvention à l’office de l’eau de Guadeloupe)
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Gestion des milieux et biodiversité Programme n° 153 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p116-t132 pages=116 -->
 - **Titre** : Explications relatives à la consommation en dépenses d’intervention
@@ -3255,7 +3150,6 @@ Le montant des crédits ouverts sur l’action 2 est de 7 010 521 € en AE et 7
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 117 -->
 
 <!-- tableau id=p117-t114 pages=117 -->
 |  |  |  |  |  |
@@ -3300,7 +3194,6 @@ La différence entre le montant indiqué ici et celui provenant de la restitutio
 EXPLICATIONS RELATIVES AUX SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Gestion des milieux et biodiversité Programme n° 153 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p118-t126 pages=118 -->
 |  | Prévision PAP 2006 | Prévision PAP 2006 › AE | Prévision PAP 2006 › CP | Exécution 2006 corrigée des erreurs d’imputation | Exécution 2006 corrigée des erreurs d’imputation › AE | Exécution 2006 corrigée des erreurs d’imputation › CP |
@@ -3324,7 +3217,6 @@ Le montant de la convention pluriannuelle d’objectif avec Réserves naturelles
 Dans la mesure où aucune opération des actions 3 et 4 du programme 153 ne relève de l’investissement (au sens du titre 5), les 500 000 € initialement inscrits en LFI relevant en fait de la dépense pour charges de service public, les montants indiqués ici résultent d’erreurs d’imputation comptable. Ces crédits correspondent : -à des travaux sur sites relevant du titre 6 : AE= 297 097 € et CP= 25 334 € ; -à des transferts aux gestionnaires de réserves naturelles nationales relevant du titre 6 : AE= 41 543 € ; -à des subventions aux parcs nationaux relevant du titre 3 : AE= 52 922 € et CP= 62 210 €.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 119 -->
 
 <!-- tableau id=p119-t150 pages=119 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3365,7 +3257,6 @@ Les montants indiqués ici correspondent à l’exécution réelle du titre 6 de
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Gestion des milieux et biodiversité Programme n° 153 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3416,7 +3307,6 @@ Les écarts sont pour l’essentiel liés au « report » ou au « transfert » 
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 121 -->
 
 Les écarts observés entre prévision et exécution sont liés pour l’essentiel : -au redéploiement des crédits destinés au Conservatoire du littoral (7,4 M€) vers d’autres sous-actions ; -au dégel de la réserve de précaution à hauteur de 2 M€ (AE=CP) pour l’ONCFS : depuis 2005, l'établissement perçoit, outre les crédits traditionnellement destinés au financement de ses prestations (loups, ours, etc.), une subvention d'équilibre. -au dégel de la réserve de précaution à hauteur de 2,3 M€ (AE=CP) pour le Conservatoire du littoral : le conservatoire s’est vu affecter une ressource pérenne issue de la taxe de francisation et de navigation des bateaux, ce qui a conduit le MEDD à supprimer sa contribution. Toutefois, le versement d’une subvention exceptionnelle en fin d’année 2006 a permis de combler le déficit de recettes de la taxe par rapport aux prévisions.
 
@@ -3460,7 +3350,6 @@ Les montants renseignés ici constituent des erreurs d’imputation. Seuls 344 9
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Gestion des milieux et biodiversité Programme n° 153 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les dépenses d’intervention comprises dans la présente action, hormis celles destinées à la constitution du réseau Natura 2000, visent à soutenir le fonctionnement et les investissements des dispositifs de gestion des espaces naturels, de diffusion de la connaissance, de conduites d’inventaires et d’expertises sur les espèces animales et végétales.
 
@@ -3496,7 +3385,6 @@ Le montant indiqué ici correspond à l’exécution réelle de l’action 4 sur
 - les crédits imputés à tort sur le titre 5 : 577 092 €. Le total, 37 159 634 € correspond bien à la somme des crédits de titre 6 (Natura 2000 : 20 165 536 € et hors Natura 2000 : 16 994 098 €).
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 153 Gestion des milieux et biodiversité 123 -->
 
 S’agissant des crédits de paiement, les applications comptables font état d’une consommation à hauteur de 32 895 851 €. Il faut y ajouter :
 
@@ -3507,7 +3395,6 @@ S’agissant des crédits de paiement, les applications comptables font état d�
 - les crédits imputés à tort sur le titre 5 : 25 126 €. Le total, 33 944 798 €, correspond bien à la somme des crédits de titre 6 (Natura 2000 : 14 936 239 € et hors Natura 2000 : 19 008 559 €). Les mandatements ont été particulièrement importants en faveur des politiques partenariales (11,6 M€ CP) : parcs naturels régionaux, opérations grands sites et conservatoires régionaux des espaces naturels. Sur une quarantaine d'espaces, classés entièrement ou pour partie au titre des sites, ces opérations ont eu pour but de restaurer l'équilibre écologique et paysager, d'offrir une visite de qualité au public et d'assurer des retombées économiques locales. La participation du MEDD à ces opérations s’est élevée en moyenne à 10%. Au sein de ces 11,6 M€, plus de 2 M€ ont été destinés à la couverture d’engagements antérieurs à 2006. S’agissant de la préservation des espèces animales, le montant de CP mandatés, 1 281 000 €, inférieur à la prévision, contre 1 800 000 €, illustre la valeur contenue des paiements effectués pour les indemnisations des dégâts occasionnés par les grands prédateurs (loup, ours, lynx). Enfin, la valeur élevée des engagements et paiements pour les mesures de sauvegarde du littoral s’explique par la mise en œuvre d’opérations de restauration du littoral, suite à la tempête de 1999 et au naufrage de l’Erika la même année, ainsi que par le solde d’opérations partenariales menées avec le Conservatoire du littoral.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Gestion des milieux et biodiversité Programme n° 153 OPÉRATEURS PLR 2006 -->
 
 # OPÉRATEURS
 
@@ -3555,14 +3442,12 @@ S’agissant des crédits de paiement, les applications comptables font état d�
 NB : Les données de ce tableau constituent des estimations. Elles feront l’objet d’une expertise en 2007.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2006 Gestion des milieux et biodiversité OPÉRATEURS Programme n° 153 125 -->
 
 ## ANALYSE DES RÉSULTATS
 
 Détail des subventions pour charges de service public par opérateur : analyse de la subvention versée en 2006 au Conseil supérieur de la pêche 11 200 000 € en AE et 10 825 000 € en CP de subvention pour charges de service public et 729 589 € en AE/CP de transferts ont été versés en 2006 au Conseil supérieur de la pêche. Les 729 589 € en AE et CP de transferts correspondent à un reversement au CSP d’une attribution de produits recouvrée par le ministère de l’Ecologie et du développement durable pour le compte du CSP. Le montant des transferts n’apparaît pas dans le tableau de synthèse car à la suite d’une erreur d’imputation, l’ensemble de la subvention a été payée en subvention pour charges de service public.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Gestion des milieux et biodiversité Programme n° 153 OPÉRATEURS PLR 2006 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -3571,7 +3456,6 @@ Détail des subventions pour charges de service public par opérateur : analyse 
 Créées par la loi sur l’eau du 16 décembre 1964, les six agences de l’eau (agences des bassins d’Adour-Garonne, d’Artois-Picardie, de Loire-Bretagne, de Rhin-Meuse, de Rhône-Méditerranée et Corse, et de Seine-Normandie) sont des établissements publics de l’État à caractère administratif. Les agences apportent leurs moyens techniques et financiers aux personnes publiques et privées qui réalisent des opérations d’intérêt commun au bassin, les agences elles-mêmes n’étant dans le cas général ni maître d’ouvrage, ni maître d’œuvre. Pour financer l’application de leur programme d’intervention, les agences de l’eau perçoivent, dans leur circonscription de bassin, des redevances pour pollution et pour prélèvements. Elles sont perçues et acquittées auprès des collectivités territoriales ou des producteurs de pollution domestique, des activités industrielles et agricoles. La loi n°2006-1772 sur l’eau et les milieux aquatiques, promulguée le 30 décembre 2006, modernise et sécurise le système des agences de l’eau. D’une part, elle fixe les règles d’assiette et les modalités de recouvrement des redevances et plafonne les taux. D’autre part, elle donne les grandes orientations des programmes d’intervention 2007-2012 et fixe le plafond des dépenses. Le comité de bassin voit son rôle conforté et fixe les grandes orientations de l’agence, notamment sur le contenu du programme d’intervention pluriannuel et sur les taux des redevances proposés par le conseil d’administration. En application de la directive cadre, les agences hiérarchisent les demandes de subventions aux réseaux et aux stations d’épuration qui luttent contre les pollutions (programme 181) en fonction de l’impact de ces demandes sur les milieux aquatiques (programme 153). Actions auxquelles se rattachent les agences de l’eau Le IXème programme des agences de l’eau (2007-2012) a pour objectif l’application de la directive cadre européenne. Aussi, les subventions d’investissement des agences sont désormais liées à la protection des milieux aquatiques dans le cadre d’une gestion intégrée de la ressource en eau. Cette gestion regroupe la lutte contre la pollution de l’eau et des milieux aquatiques, la préservation des milieux aquatiques et la gouvernance dans le domaine de l’eau. Les agences de l’eau sont donc rattachées au programme 181 « prévention des risques et lutte contre les pollutions » et au programme 153 « gestion des milieux et biodiversité ». Certains domaines d’interventions des agences de l’eau ne sont pas directement rattachés à un programme. Il en va ainsi des interventions relatives à l’alimentation en eau potable. Nature des liens avec les agences de l’eau Les agences de l’eau sont placées sous la tutelle du ministère de l’écologie et du développement durable et doivent soumettre leurs délibérations à portée financière à l’approbation du ministère de l'économie, des finances et de l'industrie. Dans le cadre de cette tutelle, le directeur de l’eau a pour mission de faire évoluer les pratiques et l’organisation des agences conformément aux orientations politiques du ministre par le biais de conseils, de groupes de travail, de contrats de performance et de directives ou d’arbitrages. Les périodes d’élaboration des programmes d’intervention des agences de l’eau sont des moments privilégiés d’exercice de la tutelle, à travers l’approbation du programme qui traduit notamment les priorités du Parlement. Au sein de chaque conseil d’administration, le ministre chargé de l’environnement est représenté par le DIREN de bassin et le ministre des finances par le TPG. La direction de l’eau désigne également pour chaque agence de l’eau un commissaire du Gouvernement, chargé de rappeler en réunion de conseil d’administration ou de comité de bassin les orientations de la politique gouvernementale. Partie « performance » Six contrats de performance (2003-2006) ont été signés par chaque directeur d’agence et le directeur de l’eau en septembre 2004. Ils s’inscrivent dans un contexte communautaire et national où l’action des agences de l’eau, comme toute politique publique, obéit de plus en plus à une logique de résultats. Ces contrats offrent un double intérêt. Ils servent, avec la définition d’objectifs et d’indicateurs, d’outils de pilotage pour la mise en œuvre des politiques communautaires et nationales. Ils constituent également un outil de management interne des changements stratégiques dans les agences. Les contrats de performance sont construits selon la même trame. Elle comprend en première partie les missions des agences et en seconde partie les moyens à mettre en œuvre. La première partie retrace : -les priorités nationales telles que le respect des directives communautaires (eaux résiduaires urbaines, nitrates, directive cadre sur l’eau) ou la déclinaison du système national d’information sur l’eau, -les autres interventions du programme comme la restauration des cours d’eau, les zones humides, -l’information, la participation et la consultation du public prévues par la directive cadre sur l’eau. Les indicateurs communs aux six agences y figurent et ont été renseignés pour la durée totale du VIIIème programme. La seconde partie est consacrée aux moyens et aux mesures à mettre en œuvre. On y trouve un volet d’actions pour améliorer le contrôle de gestion, le pilotage financier, la gestion prévisionnelle des ressources humaines et des compétences professionnelles. L’externalisation de certaines tâches est parfois programmée. Enfin, un volet important est prévu pour le développement des partenariats notamment avec les collectivités locales. Dès 2007, les contrats d’objectifs 2007-2012 vont traduire les évolutions qui découlent des priorités spécifiques du IXème programme. Ainsi sont poursuivis les objectifs du programme 181 en matière de mise en œuvre de la directive ERU et l’objectif n°1 du présent programme, Satisfaire aux obligations communautaires de bon état de l’eau et des milieux aquatiques en conciliant les différents usages de l’eau. Le nouvel indicateur, Pourcentage de zones humides bénéficiant d’une intervention des agences de l’eau, quantifie l’effort des agences. Un travail commun de la direction de l’eau et des agences de l’eau a permis, en préparation de ces contrats, d’actualiser les indicateurs de pilotage et de les faire évoluer en fonction des nouvelles priorités déterminées dans le cadre du IXème programme. Un infocentre rassemblera pour toutes les agences les indicateurs de pilotage et les données relatives au contrôle de gestion.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2006 Gestion des milieux et biodiversité OPÉRATEURS Programme n° 153 127 -->
 
 <!-- tableau id=p127-t462 pages=127 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3604,7 +3488,6 @@ Les ressources et les dépenses de l’opérateur s’équilibrent par un prél�
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Gestion des milieux et biodiversité Programme n° 153 OPÉRATEURS PLR 2006 -->
 
 ## DÉPENSES DE L’OPÉRATEUR
 
@@ -3689,7 +3572,6 @@ M€
 0
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2006 Gestion des milieux et biodiversité OPÉRATEURS Programme n° 153 129 -->
 
 Exécution des dépenses 2006
 
@@ -3775,7 +3657,6 @@ M€
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Gestion des milieux et biodiversité Programme n° 153 OPÉRATEURS PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -3788,7 +3669,6 @@ L’exécution 2006 est globalement satisfaisante par rapport aux prévisions. I
 Lutte contre la pollution des eaux usées issues des collectivités La mise en conformité des stations d’épuration à la directive eaux résiduaires urbaines (ERU) était une priorité de l’année 2006. Les conseils d’administration des agences ont donné la priorité à la programmation de leurs aides dans ce sens. Les six agences de l’eau ont mis en oeuvre un dispositif de dégressivité des aides pour inciter les collectivités dont les stations d’épuration ne sont pas conformes aux échéances 98 ou 2000 de la DERU à finaliser leur demande de subvention avant le 31 décembre 2007. Parallèlement, les agences ont fait face à une demande très forte des collectivités en travaux d’assainissement des eaux usées représentant 503 M€ pour l’épuration proprement dite et 355 M€ pour les réseaux d’assainissement. Pour l’agence Seine-Normandie, ces montants s’élèvent respectivement à 232 M€ et 151 M€. Lutte contre les pollutions diffuses 2006 a été la dernière année d’engagement du programme de maîtrise des pollutions d’origine agricole (PMPOA) qui a enregistré une montée en puissance sur certains bassins. Pour Loire-Bretagne, le niveau d’engagement en 2006 s’est élevé à plus de 80M€. Ces questions seront désormais traitées dans le cadre du plan végétal environnement (PVE) et par l’intermédiaire des mesures agro-environnementales (MAE) auxquels les agences participeront. Les agences ont cofinancé l’enquête sur les pratiques agricoles en zone vulnérable à la pollution par les nitrates réalisée par le centre des études et enquêtes statistiques (SCEES) à hauteur de 400 000€. Cette enquête va permettre de recueillir des données pour l’évaluation des programmes d’actions départementaux destinés à lutter contre la pollution de l’eau par les nitrates, dans le cadre de l’application de la directive « nitrates » (directive relative à la maîtrise de la pollution de l’eau par les nitrates d’origines agricoles). Restaurer et mettre en valeur les milieux aquatiques Les agences se sont attachées à développer les aides en faveurs de la restauration et de la mise en valeur des milieux aquatiques et le constat pour 2006 est encourageant. Ainsi, l’agence Rhône-Méditerranée et Corse a versé près de 22 M€ d’aides pour 115 opérations intéressant 3 100km de berges et a apporté son soutien à quelques 160 postes de techniciens de milieux animant la réflexion locale.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2006 Gestion des milieux et biodiversité OPÉRATEURS Programme n° 153 131 -->
 
 ## Economiser les ressources
 
@@ -3807,7 +3687,6 @@ Communiquer sur la sécheresse En 2006, les agences ont participé à la campagn
 Dans le cadre du dispositif défini par la loi n°2005-32 du 18 janvier 2005 de programmation pour la cohésion sociale, le plan d’urgence pour l’emploi lancé par le gouvernement en juin 2005 a pour objectif de permettre à 220 000 personnes de retrouver un travail, notamment pour les personnes rencontrant des difficultés particulières dans l’accès à l’emploi. Toutes les agences de l'eau ont présenté à l'approbation de leur conseil d'administration de la fin de l'année 2005 des dispositifs opérationnels leur permettant d'apporter leur soutien au plan d'urgence pour l'emploi. Il s'agit globalement d'adapter les modalités d'attribution d'aides afin de pouvoir verser des subventions aux organismes s'engageant à recruter dans le cadre de la loi des personnes en contrat d'accompagnent dans l'emploi ou en contrat d'avenir. Parallèlement, des démarches d'information sur le dispositif mis en place et de sollicitation des recruteurs potentiels ont été engagées, mobilisant dans chaque agence du personnel à temps plein. En 2006, les agences ont contribué à la signature de 1 530 contrats d’embauches pour un montant d’aides engagées de 2,6 M€. CONSEIL SUPÉRIEUR DE LA PÊCHE
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Gestion des milieux et biodiversité Programme n° 153 OPÉRATEURS PLR 2006 -->
 
 Établissement public national à caractère administratif créé en 1957, le Conseil supérieur de la pêche (CSP) est régi par les articles L434-1 et 2 et R434-1 à 24 du Code de l'environnement. Chargé de la mise en valeur et de la surveillance du domaine piscicole national, le CSP est implanté sur l’ensemble du territoire et composé :
 
@@ -3826,7 +3705,6 @@ Le CSP est placé sous la tutelle du ministère de l'écologie et du développem
 Un suivi de l’activité et des indicateurs est assuré au moyen de l’outil OPALE (organisation pour la police appliquée à la législation sur l’eau), déployé en 2005 dans l’ensemble des services. En 2006, l’activité de l’établissement s’organise autour de 5 thèmes : la police, la connaissance, la restauration des milieux, les plans migrateurs et  les pôles relais. En complément, une batterie d’indicateurs d’activité (tous opérationnels), associés à chaque thème, a été mise œuvre en 2006. Ces indicateurs répondent aux besoins propres de l’établissement en matière de gestion. Police : S’agissant de veiller au respect de la réglementation par les contrôles, les autres indicateurs sont les suivants : -Le taux de l’activité globale consacrée à la police et à la police de l’eau, -Le nombre de participations aux réunions des missions inter services de l’eau (MISE), d’avis émis au titre de la police administrative, d’installations, ouvrages, travaux & aménagements (IOTA) contrôlés dans le cadre des plans de contrôles, d’opérations de grand braconnage et de pêcheurs contrôlés. Connaissance : Il s’agit de suivre l’état et l’évolution des peuplements et de fournir des données sur l’état des milieux, notamment dans le cadre de la mise en œuvre de la directive cadre européenne du 23 octobre 2000 (DCE)
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2006 Gestion des milieux et biodiversité OPÉRATEURS Programme n° 153 133 -->
 
 établissant un cadre pour une politique communautaire dans le domaine de l’eau. Les indicateurs d’activité sont les suivants: -Le taux de l’activité globale consacrée à la connaissance, -Le nombre de stations prospectées dans le cadre de réseaux notamment DCE, d’opérations de saisies dans la base de données sur les milieux aquatiques et les poissons (BDMAP), de stations activées dans le cadre du réseau d’observation en crises des assecs (ROCA), de fiches d’observation sur les milieux aquatiques (FOMA), et de déclarations dans le cadre des suivis nationaux de pêches aux engins et à la ligne. Il est précisé que la BDMAP participe au système d’information sur l’eau (SIE) piloté par le MEDD. Restauration des cours d’eau : S’agissant de participer à la protection et à la restauration des habitats et des espèces et de contribuer à la gestion des milieux et des peuplements, les indicateurs d’activité sont les suivants: -le taux de l’activité globale consacrée à la restauration des cours d’eau, -le nombre de plans de gestion piscicole (PDPG) en cours et terminés, de schémas d’aménagement et de gestion de l’eau (SAGE) auxquels le CSP participe, de participations à des réunions pour la mise en œuvre de la directive cadre européenne (DCE) et d’avis émis dans le cadre des documents de planification, notamment pour les schémas directeurs d’aménagement et de gestion des eaux (SDAGE) et de programmes de mesures DCE. Plans migrateurs : S’agissant de favoriser le retour des espèces, les indicateurs d’activité sont les suivants: -Le taux de l’activité consacrée aux plans migrateurs, -Le nombre de déclarations de captures et de pêcheurs de salmonidés migrateurs, d’avis émis dans le cadre des documents de planification pour les comités de gestion de poissons migrateurs (COGEPOMI). Pôles relais : S’agissant de participer à la protection et à la restauration dans le cadre des pôles relais, l’indicateur d’activité est le suivant : -Le taux de l’activité globale consacrée aux pôles relais.
 
@@ -3849,7 +3727,6 @@ Les 730 milliers d’euros en AE et CP de transferts correspondent à un reverse
 ## Les données inscrites dans les tableaux ci-après ne tiennent compte que des charges décaissables et des produits encaissables. Ils s’entendent hors écritures d’ordres (préconisation LOLF).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Gestion des milieux et biodiversité Programme n° 153 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p134-t128 pages=134 -->
 - **Titre** : Prévision (En milliers d’euros)
@@ -3911,7 +3788,6 @@ L’écart en réalisation entre les dépenses et les ressources, correspond à 
 Les valeurs sont données en ETP car les systèmes de paie et de GRH actuels du CSP ne permettent pas de déterminer de façon satisfaisante le nombre d’ETPT. Les données de ce tableau constituent des estimations. Elles feront l’objet d’une expertise à fins de validation en 2007. La différence entre l’exécution et la prévision 2006 est due à un décalage dans le temps des  recrutements des lauréats du concours des agents techniques de l’environnement. Le concours s’est déroulé en 2005 mais la prise de poste des lauréats au CSP n’est intervenue qu’à partir de novembre 2006.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2006 Gestion des milieux et biodiversité OPÉRATEURS Programme n° 153 135 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -3922,7 +3798,6 @@ Le Conseil Supérieur de la Pêche (CSP) est encore régi en 2006 par les articl
 Après reventilation des actions de soutien (formation, RH, finances, management) sur les 5 axes d’activité (police, connaissance, restauration, migrateurs et pôles relais), l’activité globale de l’établissement pour 2006 est comparable à 2005 et  se répartit à raison de :
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Gestion des milieux et biodiversité Programme n° 153 OPÉRATEURS PLR 2006 -->
 
 59,4 % au profit des activités de police, 40,6 % au profit des programmes techniques. Par rapport à la programmation, il se dégage un déficit d’activité sur les programmes techniques (connaissance & restauration), qui se reporte sur la police.
 
@@ -3937,7 +3812,6 @@ La connaissance représente 19,5 % de l’activité globale de l’établissemen
 Le Conservatoire de l’Espace Littoral et des Rivages Lacustres, établissement public à caractère administratif, a été créé par la loi du 10 juillet 1975 pour conduire une politique foncière de sauvegarde des espaces naturels dans les cantons côtiers. Il acquiert et se voit confier les espaces naturels les plus remarquables du littoral, en métropole et dans les territoires d’outre-mer. Il intervient également le long des rives des grands lacs de plus de 1000 hectares. Au 1er janvier 2006, le Conservatoire est devenu propriétaire de 100 000 hectares, représentant environ 400 ensembles et plus de 880 km de rivages. Ses terrains, confiés en gestion aux collectivités locales, aux associations, aux fondations ou à d’autres établissements publics, accueillent chaque année 30 millions de visiteurs. Opérateur principal de l’État, il est rattaché au programme « Gestion des milieux et biodiversité » et, dans ce cadre, contribue à la sauvegarde et à la gestion durable de l’espace littoral et des milieux naturels associés. Les trois orientations de son activité se présentent ainsi : L’intervention foncière L’objectif d’acquisition du « tiers sauvage » ou « tiers naturel » du littoral national remonte à la création de l’établissement. L’acquisition du patrimoine actuel s’est effectuée à un rythme d’environ 2 700 ha par an. Ce dernier s’est doté en 2004 d’une stratégie à long terme qui fixe :
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2006 Gestion des milieux et biodiversité OPÉRATEURS Programme n° 153 137 -->
 
 - des orientations : proximité de la mer, équilibre géographique et écologique des acquisitions, réhabilitation des grands sites nationaux, maintien des paysages agricoles traditionnels.
 
@@ -3975,7 +3849,6 @@ La restauration et l’aménagement Doté aujourd’hui d’un patrimoine consid
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Gestion des milieux et biodiversité Programme n° 153 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p138-t141 pages=138 -->
 - **Titre** : Exécution (En milliers d’euros)
@@ -4016,7 +3889,6 @@ La restauration et l’aménagement Doté aujourd’hui d’un patrimoine consid
 L’année 2006 a représenté un tournant important pour l’établissement. En effet, elle a été marquée par l’affectation au Conservatoire du littoral de 80% du produit du droit annuel de francisation et de navigation (DAFN). Elle a été également celle de la signature du premier contrat d’objectifs (COB 2006-2008) de l’établissement avec l’Etat, contrat ambitieux eu égard aux nouveaux moyens de l’établissement. En ce qui concerne le DAFN, le déficit de recettes par rapport aux prévisions a nécessité le versement par l’Etat, au dernier trimestre 2006, d’une subvention exceptionnelle de 2,3 M€, ce qui explique les écarts entre la prévision et l’exécution des subventions pour charges de service public versées par l’Etat. Le droit de francisation et de navigation des navires a en conséquence fait l’objet d’une revalorisation qui prendra effet en 2007. L’année 2007 sera aussi la première année d’affectation de ce droit à 100% au Conservatoire. En 2006, les réalisations du Conservatoire sont à la hauteur des ambitions affichées dans le contrat d’objectifs : Ainsi, en matière d’intervention foncière, les acquisitions réalisées représentent 1 881 ha, à rapporter à la fourchette « 1500-2000 » inscrite dans le COB. Le nombre de transactions, toujours très élevé, et qui illustre bien le travail de « fourmi » assuré par l’établissement, a été de 254, dont 242 actes d’acquisition. Les acquisitions du Conservatoire sont toujours très majoritairement réalisées à l’amiable : 80 % des cas. Elles ont en outre bénéficié de subventions de la part des partenaires du Conservatoire sur 12 % des montants. A ces acquisitions s’ajoutent 13 135 ha de terrains affectés par l’Etat, au nombre desquels le site prestigieux de l’Etang du Vaccarès, d’une superficie de plus de 13 000 ha, affecté au Conservatoire par le ministère de l’Ecologie, ainsi que 42 ha de terrains remis en gestion. La superficie totale cumulée des terrains relevant de l’établissement atteignait 102 660 ha fin 2006, dont près de 66 000 ha acquis par le Conservatoire.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2006 Gestion des milieux et biodiversité OPÉRATEURS Programme n° 153 139 -->
 
 S’agissant de l’ingénierie de gestion, sur un total de 389 sites opérationnels, 300 bénéficiaient d’un document de planification en 2006, soit 77 %. Le nombre de sites opérationnels délivrant un rapport annuel d’activité a été en outre porté de 100 en 2005 à 183 en 2006. Tous sites confondus, 327 conventions de gestion et 758 conventions d’usage étaient valides fin 2006, ce qui démontre la forte activité du Conservatoire en 2006. Par ailleurs, la mise en place d’un système d’information patrimoniale a progressé, puisque les travaux préparatoires menés en 2006 permettront la mise en service dès 2007 des procédures nouvelles d’enregistrement des transactions foncières et des engagements de travaux. En outre, un nouvel état des lieux de la biodiversité dans les sites du Conservatoire, le précédent ayant été réalisé en 1995, a été commandé en 2006 et s’achèvera en 2007. Ces données seront intégrées dans un outil de suivi de la biodiversité. Les travaux de restauration des terrains ont porté sur plus de 40 000 hectares sur 99 sites. Pour le bâti, le Conservatoire a dépassé les cibles fixées pour 2006, en portant à 55 % le nombre de bâtiments, présents sur les sites, effectivement utilisés (soit 299 sur 537 bâtiments), et en accélérant les démolitions nécessaires (39 démolitions en 2006, à comparer aux 21 réalisées en 2005). Quant aux aménagements pour l’accueil du public, la proportion de sites opérationnels aménagés a été portée à 68 % (13 points de plus qu’en 2005), 70 % bénéficiant de la signalétique spécifique au Conservatoire. Enfin, en matière d’activités d’accompagnement, le Conservatoire a renforcé comme prévu ses activités internationales réalisées pour le compte de l’Etat, ainsi que son implication dans les travaux scientifiques d’intérêt national. L’écart entre ressources perçues et dépenses réalisées fait apparaître une non-consommation de 1 M€. Ces crédits ont fait l’objet d’un apport au fonds de roulement de l’établissement. L’exécution des emplois calculés en équivalents temps plein travaillés (ETPT) correspond à la prévision pour 2006. Ces données constituent cependant des estimations. Elles sont en cours de validation. PARCS NATIONAUX
 
@@ -4025,7 +3897,6 @@ Un parc national est un espace à caractère en grande partie exceptionnel, du f
 Parc national des Cévennes ; Parc national des Écrins ; Parc national de la Guadeloupe ; Parc national du Mercantour ; Parc national de Port-Cros ; Parc national des Pyrénées Occidentales ; Parc national de la Vanoise. Une réforme des parcs nationaux est intervenue par la loi du 14 avril 2006, qui renforce d’une part la protection des cœurs de parc (ex-« zone centrale »), d’autre part l’ancrage des parcs dans leur environnement immédiat, « l’aire d’adhésion » (ex-« zone périphérique »), via une charte. En outre, est créé un nouvel établissement public administratif « Parcs Nationaux de France » dont la mission est d’animer le réseau des parcs nationaux, d’être un centre de ressources scientifiques, techniques et juridiques et de mettre en place des services communs pour le compte des établissements publics des parcs. Cet établissement public a vu le jour début 2007, à l’instar des deux nouveaux parcs nationaux de Guyane et de la Réunion. La loi du 14 avril 2006 innove également dans le domaine de la protection des aires marines en créant l’Agence des aires marines protégées, établissement public administratif qui a vu le jour début 2007. Ses missions sont d’une part de susciter la création d’aires marines protégées, notamment de parcs naturels marins qu’il a vocation à gérer par lui-même et d’autre part d’animer le réseau des aires marines protégées françaises. Par ailleurs, l’année 2006 a vu se concrétiser la rédaction des contrats d’objectifs 2007-2009, de chacun des sept établissements publics, dont la signature est programmée début 2007.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Gestion des milieux et biodiversité Programme n° 153 OPÉRATEURS PLR 2006 -->
 
 <!-- tableau id=p140-t236 pages=140 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -4072,14 +3943,12 @@ Parc national des Cévennes ; Parc national des Écrins ; Parc national de la Gu
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2006 Gestion des milieux et biodiversité OPÉRATEURS Programme n° 153 141 -->
 
 ## ANALYSE DES RÉSULTATS
 
 Concernant les financements de l’Etat aux parcs nationaux, les écarts entre prévision et exécution sont liés, pour les AE, aux engagements d’opérations (d’investissement notamment) nécessaires à la préparation de la mise en œuvre de la loi du 14 avril 2006. Du fait de l’absence de contrats d’objectifs pour 2006, il n’est pas possible de présenter des chiffres communs traduisant l’activité globale des établissements. De ce fait, l’activité des établissements est présentée ci-après, pour chaque grand domaine d’activité retenu dans les contrats d’objectifs, à partir de quelques exemples significatifs. Surveillance du territoire et police de la nature Par une veille régulière, elle permet de connaître l’état des milieux naturels, des espèces et du territoire, et d’être réactif en cas d’atteinte portée à celui-ci. Ainsi, par exemple, dans le massif du Mercantour, 15 000 heures de surveillance ont été réalisées aboutissant à 389 rappels à la réglementation, 62 amendes forfaitaires et 17 procès-verbaux. Connaissance et suivi du patrimoine naturel culturel et paysager Au cours de l’année 2006, des suivis de populations de gypaète barbu et de vautour fauve dans le Mercantour ou du loup en Vanoise ont été menés. A Port-Cros, une importante étude et cartographie du milieu marin de l’Ile de Porquerolles a été finalisée. De même, en Vanoise, le suivi annuel du glacier de Gébroulaz, a permis de mettre en exergue la poursuite du recul de ce glacier, tendant à confirmer l’hypothèse d’un réchauffement climatique. Conseil, études, ingénierie Les établissements publics sont sollicités et attendus par les collectivités territoriales, les acteurs socioprofessionnels et les populations locales notamment pour le soutien technique qu’ils sont susceptibles de leur apporter. Par exemple, dans le Mercantour, plusieurs expertises techniques (pour la gestion et l’équipement d’alpages) ou hydrologiques (concernant l’alimentation en eau de deux alpages) ont été réalisées. Intervention sur le patrimoine naturel, culturel et paysager Les sept établissements publics participent activement au maintien des espaces ouverts, comme dans les Cévennes où 423 ha de terres agricoles ont bénéficié d’une gestion conservatoire, ou comme dans les Pyrénées, où 18 contrats de prairies de fauche ont été signés. Ils participent également à des opérations de restauration de populations d’espèces emblématiques, telles la réintroduction de 12 bouquetins réalisée à des fins de conservation génétique dans le Mercantour ou la relance du projet de réintroduction du lamantin en Guadeloupe. De même, des actions de lutte contre les espèces envahissantes ont été menées : ambroisie dans les Ecrins ou griffes de sorcière (carpobrotus sp.), eucalyptus globulus et caulerpe à Port-Cros. L’implication des établissements dans les questions architecturales, à travers la valorisation des matériaux et des techniques traditionnelles et la résorption de « points noirs » paysagers, comme le traitement du site de la Citerne en Guadeloupe, contribue fortement à préserver la qualité et l’identité des territoires. Création et maintenance d’infrastructure d’accueil Avec plus de six millions de visiteurs par an, les établissements publics de parcs nationaux s’attachent à proposer un accueil de qualité, à travers des infrastructures qui doivent répondre en permanence aux exigences de sécurité des établissements recevant du public. Ces infrastructures d’accueil se déclinent sous différentes formes : réseaux de pistes et sentiers, maisons de parcs, refuges etc. Ce réseau d’infrastructures est essentiel pour la maîtrise des flux de visiteurs et pour prévenir les phénomènes érosifs (travaux hydrauliques, de franchissement ou de soutènement). A Port-Cros, le réaménagement du quai de pierre a été engagé en novembre 2006. Dans les Ecrins, d’importants travaux d’entretiens et de balisage de sentiers ont été menés. Enfin, dans les Pyrénées, une maison de garde a été totalement réhabilitée et mise aux normes. Interventions d’accueil et d’animation Les politiques pédagogiques ont pour objectif de sensibiliser le public, notamment scolaires, au respect des espaces naturels et aux enjeux environnementaux. Ainsi à Port-Cros, 7 400  journées pédagogiques à destination des scolaires ont été organisées en 2006 par l’établissement public ou via des partenariats. Dans le même temps, dans les Cévennes, prêt de 500 animations ayant accueilli 30 000 personnes ont été organisées. OFFICE NATIONAL DE LA CHASSE ET DE LA FAUNE SAUVAGE
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Gestion des milieux et biodiversité Programme n° 153 OPÉRATEURS PLR 2006 -->
 
 Établissement public à caractère administratif créé en 1972, l’Office national de la chasse et de la faune sauvage est régi par les articles L.421-1 et R.*221-8 à 23 du Code de l’environnement. Depuis la loi du 30 juillet 2003, il est placé sous la double tutelle des ministres de l’écologie et du développement durable et de l’agriculture. L’Office national de la chasse et de la faune sauvage (ONCFS) a pour missions fondamentales :
 
@@ -4105,7 +3974,6 @@ Concernant les financements de l’Etat aux parcs nationaux, les écarts entre p
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2006 Gestion des milieux et biodiversité OPÉRATEURS Programme n° 153 143 -->
 
 ## RESSOURCES DE L’OPÉRATEUR
 
@@ -4169,14 +4037,12 @@ En 2006, a été signé, avec l’Etat, le premier contrat d’objectifs (COB) d
 Les agents techniques et techniciens de l’environnement surveillent les territoires ruraux pour informer et sensibiliser les chasseurs et usagers de la nature sur la réglementation. Ils ont constaté, en 2006, près de 16 000 infractions dont les deux tiers relèvent de la police de la chasse. En matière de chasse, la lutte contre le grand braconnage reste une priorité. Seuls ou épaulés d’autres services de police, les agents de l’ONCFS se sont investis, en 2006, dans 44 opérations remarquables répondant à un intérêt national ou régional fort. Pour lutter contre les trafics, qui touchent aussi bien les espèces gibier que les espèces protégées, les agents ont contrôlé plus de 300 établissements qui détiennent, élèvent et commercialisent des animaux d’espèces non domestiques. En matière de protection de la nature, les actions conduites ont visé à lutter contre toutes sortes d’atteintes à l’environnement en participant à la préservation d’espaces remarquables et prévenant les atteintes aux milieux aquatiques et forestiers et autres espaces naturels. Mieux connaître la faune sauvage et ses habitats La recherche effectuée au sein de l’ONCFS est une recherche finalisée, orientée vers la connaissance du statut de conservation des espèces, des mécanismes de développement et de régulation de ces populations, prenant en compte les interactions avec les activités humaines. L’objectif est également de tendre vers le perfectionnement des outils de gestion et de suivi de la faune. Dans le cadre de la mise en œuvre des programmes de recherche en cours, l’établissement a diffusé, en 2006, 180 publications scientifiques et de vulgarisation. Sur le plan de la formation, plus de 1500 heures d’enseignement ont été assurées dont plus d’un tiers à des publics universitaires et scolaires. Enfin, grâce aux 11 réseaux d’observations, 82 espèces sont suivies chaque année, tant pour évaluer les pratiques de gestion que pour connaître leur état de conservation. Une veille sanitaire de la faune sauvage est en place, incluant un volet recherche et un suivi patrimonial via le réseau SAGIR. Ce dernier a été particulièrement sollicité en 2006 pour la surveillance de la grippe aviaire. Organiser le permis de chasser, conseiller et transférer son savoir Les activités de développement conduites par l’ONCFS portent sur deux pôles d’activités :
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Gestion des milieux et biodiversité Programme n° 153 OPÉRATEURS PLR 2006 -->
 
 - une mission de service public : organiser l’examen du permis de chasser et promouvoir la sécurité à la chasse. Ainsi, 1125 épreuves théoriques et 3860 épreuves pratiques du permis de chasser ont été organisées en 2006 pour aboutir à la délivrance de 22 400 permis (chiffre stable). En matière de sécurité à la chasse, l’établissement a traité 36 dossiers d’accidents en 2006 (tendance baissière), et a organisé 41 séances de formation « sécurité » pour les formateurs des fédérations départementales des chasseurs.
 
 - la gestion et la valorisation de territoires faisant référence en matière de gestion de la faune sauvage : la gestion de 35 territoires de réserve s’est poursuivie avec la mise en place d’un plan de rationalisation et de valorisation des territoires considérés. Un programme « agriculture chasse faune sauvage » a été défini en 2006 entre l’ONCFS, la FNC (Fédération nationale des chasseurs), l’APCA (Assemblée permanente des chambres d’agriculture) et la FNSEA (Fédération nationale des syndicats d’exploitants agricoles). Il ambitionne la promotion de pratiques agricoles favorables à la petite faune de plaine et la biodiversité. En 2006, l’activité a consisté en la mise en place de la convention nationale, en la préparation de 20 projets territoriaux ainsi qu’en la préparation d’un réseau national d’expérimentation et de démonstration. Soutenir les activités opérationnelles par une organisation efficace Pour leur mise en œuvre, les activités opérationnelles de l’Office bénéficient du concours de missions de soutien relevant de 3 grands domaines : la gestion des moyens financiers et logistiques, la gestion des ressources humaines, la gestion des systèmes d’information, des relations internes et externes et de l’expertise juridique (qui a notamment permis la publication de 16 brochures et dépliants et répondu à plus de 1200 demandes de conseils juridiques). S’agissant des subventions pour charges de service public versées par l’Etat, la différence entre la prévision et la réalisation s’explique par : -l’application de la réserve de précaution de 5% au montant initial de 14 M€, ce qui a porté à 13,3 M€ le montant de la subvention ; -le versement d’une subvention exceptionnelle de 2 M€ en fin d’année 2006. S’agissant des ETPT, les effectifs mentionnés en réalisation 2005 et prévision 2006 correspondent aux seuls emplois permanents de l’Office. Ces données ne prennent pas en compte un certain nombre d’emplois non permanents, mais néanmoins rémunérés par l’établissement et devant donc à ce titre être pris en compte dans les ETPT de l’ONCFS. Un dispositif de décompte précis des ETPT mis en place en 2007 a permis de déterminer un effectif de 1 737 ETPT au titre de l’année 2006.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Gestion des milieux et biodiversité Programme n° 153 ANALYSE DES COÛTS PLR 2006 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4291,7 +4157,6 @@ POLITIIQUES D’EQUIPEMENT
 POLITIIQUES D’EQUIPEMENT
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 153 Gestion des milieux et biodiversité 147 -->
 
 <!-- tableau id=p147-t147 pages=147 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -4326,7 +4191,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Bien que certaines dépenses aient fait l’objet d’une imputation erronée, aucune ventilation interne n’a été réalisée, la maquette des déversements reprise de la LFI 2006 ne le permettant pas. Par contre, ces erreurs ont été corrigées dans les commentaires de la partie JPE et dans le cadre des ventilations externes (voir ci-dessous).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Gestion des milieux et biodiversité Programme n° 153 ANALYSE DES COÛTS PLR 2006 -->
 
 <!-- tableau id=p148-t143 pages=148 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -4365,7 +4229,6 @@ Les déversements externes proviennent :
 Le programme passe de 153 804 730 € en dépenses directes à 312 740 127 € en dépenses complètes, essentiellement du fait de l’intégration des salaires des agents du MEDD et du MAP œuvrant pour ce programme et de la part des dépenses indivises qui leur revient, soit une augmentation de 103,34%. Il convient par ailleurs de noter que le ministère des transports, de l’équipement, du tourisme et de la mer a évalué dans le programme « aménagement, urbanisme et ingénierie publique » les dépenses complètes sur compte propre pour l’intervention complémentaires d’agents de ses services pour la mise en œuvre de politiques du MEDD, mais que ces sommes n’ont pas été déversées dans le cadre des PAP et RAP 2006. Ceci a été en revanche pris en compte dans les PAP 2007.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 153 Gestion des milieux et biodiversité 149 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -4398,12 +4261,10 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Les coûts directs du programme comprennent en très grande part des charges décaissées (fonctionnement, subventions et transferts), corrigées par le rattachement de charges aux exercices 2005 et 2006, et dans une bien moindre mesure des charges non décaissées calculées en fin d’exercice (essentiellement des dotations aux provisions pour charges nettes de reprises et marginalement des dotations aux amortissements).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Gestion des milieux et biodiversité Programme n° 153 ANALYSE DES COÛTS PLR 2006 -->
 
 Le solde négatif des charges directes de l’exercice 2006, concentré sur l’action « incitation à la gestion durable du patrimoine naturel », résulte de très fortes reprises sur provisions pour litiges (303,1 M€ : dates de chasse, Natura 2000 et classement ZPS). Cette situation très conjoncturelle explique un coût complet du programme de moins de 10 M€. Il est à noter néanmoins que le coût complet des trois premières actions est du même ordre de grandeur que leur dépense complète.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 153 -->
 
 ## PROGRAMME 211
 
@@ -4421,7 +4282,6 @@ Le solde négatif des charges directes de l’exercice 2006, concentré sur l’
 <!-- /sommaire -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4446,7 +4306,6 @@ Le programme 211 est structuré en deux catégories d’actions. Les premières 
 - insertion des clauses environnementales dans les achats publics (le nouveau code des marchés publics a renforcé cette orientation sous l’impulsion du MEDD). Au final, la dépense moyenne de fonctionnement par agent s’élève en 2006 à 9 886 €. L’écart par rapport à la valeur cible (12 655 €) fixé dans le projet annuel de performance est aussi le résultat d’un changement d’assiette dans le calcul de l’indicateur. Le résultat obtenu doit être rapproché de la réalisation 2005 (10 450 €) calculée selon les mêmes modalités qu’en 2006.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable RAPPORT ANNUEL DE PERFORMANCES Programme n° 211 155 -->
 
 Dans ce contexte, l’opportunité offerte par la fongibilité asymétrique (2 714 295 €) a permis de financer le paiement de contentieux et le remboursement de personnels mis à la disposition du MEDD par d’autres employeurs. Les services déconcentrés ont, dans ce cadre, bénéficié d’un abondement de leurs moyens de fonctionnement à hauteur de 244 935 € en raison de la non consommation du total des crédits vacation qui leur étaient alloués. S’agissant des indicateurs relevant des politiques environnementales du programme 211, les valeurs réalisées sont au-delà des objectifs fixés. L’écart, de l’ordre de 7% entre la réalisation et la prévision de l’indicateur relatif aux projets territoriaux de développement durable, s’explique par les délais nécessaires à l’élaboration de ces projets. En effet, et le plus souvent, deux années séparent la décision prise par une collectivité d’élaborer un tel projet et l’adoption par l’organe délibérant du plan d’action correspondant. L’élaboration d’un cadre de référence en juillet 2006, au terme d’un large processus de concertation avec les parties concernées, doit à l’avenir accélérer ce processus. Le niveau de production et de diffusion des données environnementales ainsi que les délais d’élaboration de la réglementation environnementale sont conformes aux prévisions. Les moyens mis à la disposition de la politique de communication ont contribué à une amélioration sensible de la connaissance par le grand public des politiques portés par le MEDD, et donc à sa sensibilisation aux grands enjeux environnementaux. Ainsi, les prévisions initiales (25,2) de l’indicateur n° 6.1 « niveau de connaissance par le public des grandes orientations des politiques environnementales » ont été dépassées (34,6). Pour autant, cet indicateur a été retiré pour 2007 par souci de simplification. La prévision 2006 pour l’évaluation environnementale fut établie à partir de retours d’expérimentation, dans le cadre d’une première année de définition des objectifs. Le manque de recul et de données sur cet indicateur a globalement rendu plus difficile l’atteinte des objectifs. Une année supplémentaire apparaît nécessaire pour apprécier plus finement les cibles à atteindre. Toutefois, en valeur brute, l’objectif 2006 est dépassé. Au final, la performance globale du programme 211 apparaît satisfaisante et tend à souligner que l’architecture budgétaire de ce programme est compatible avec la recherche de la performance. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4467,7 +4326,6 @@ Dans ce contexte, l’opportunité offerte par la fongibilité asymétrique (2 7
 - INDICATEUR 4.1 : Transposition des directives communautaires - INDICATEUR 4.2 : Taux de contentieux communautaires gagnés par grief relevant du MEDD
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 ## OBJECTIF 5 : Optimiser la gestion des personnes et des moyens du service public de l’environnement
 
@@ -4482,7 +4340,6 @@ Dans ce contexte, l’opportunité offerte par la fongibilité asymétrique (2 7
 - INDICATEUR 7.1 : Nombre d’équivalents-études produits par le MEDD en matière d’évaluation économique et environnementale satisfaisant un niveau de qualité défini, dont taux des équivalents-études publiés/diffusés - INDICATEUR 7.2 : Taux des avis émis par le MEDD dans le cadre de l’évaluation environnementale et de l’intégration de l’environnement dans les politiques publiques suivis par leurs destinataires (pouvoirs publics, maîtres d’ouvrage)
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable CRÉDITS DU PROGRAMME Programme n° 211 157 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4513,7 +4370,6 @@ Dans ce contexte, l’opportunité offerte par la fongibilité asymétrique (2 7
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p158-t254 pages=158 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -4540,7 +4396,6 @@ Dans ce contexte, l’opportunité offerte par la fongibilité asymétrique (2 7
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable CRÉDITS DU PROGRAMME Programme n° 211 159 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -4577,7 +4432,6 @@ Dans ce contexte, l’opportunité offerte par la fongibilité asymétrique (2 7
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -4600,7 +4454,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable CRÉDITS DU PROGRAMME Programme n° 211 161 -->
 
 ## 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -4623,7 +4476,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p162-t237 pages=162 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4664,7 +4516,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable CRÉDITS DU PROGRAMME Programme n° 211 163 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4727,7 +4578,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p164-t329 pages=164 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -4738,7 +4588,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable CRÉDITS DU PROGRAMME Programme n° 211 165 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -4765,7 +4614,6 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p166-t131 pages=166 -->
 - **Titre** : DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
@@ -4780,7 +4628,6 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 211 167 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -4819,7 +4666,6 @@ Action n°07 (2,70%)
 Action n°08 (2,10%)
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -4856,7 +4702,6 @@ ACTION n° 07 : Evaluation et expertise
 ACTION n° 08 : Commission nationale du débat public
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 211 169 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4877,7 +4722,6 @@ Commentaires techniques : Cet indicateur est remplacé dans le PAP 2007 par : «
 L’écart constaté entre la réalisation et la prévision de l’indicateur, de l’ordre de 7%, s’explique par les délais nécessaires à l’élaboration des projets territoriaux de développement durable. En effet, il faut environ deux années entre la décision prise par une collectivité d’élaborer un tel projet et l’adoption par l’organe délibérant du plan d’action. Un cadre de référence élaboré en juillet 2006, au terme d’un large processus de concertation avec les différentes parties prenantes, doit à l’avenir faciliter les modalités d’élaboration de ces projets territoriaux. Ce cadre de référence a été diffusé aux préfets en juillet 2006. L’indicateur de cette action a été modifié dans le cadre de la loi de finances pour 2007. Le nouvel indicateur permettra de mieux évaluer, en retenant un critère qualitatif l’action menée par le ministère de l’écologie et du développement durable pour que les porteurs de projets intègrent le niveau d’exigence auquel doivent répondre ces projets territoriaux de développement durable pour qu’ils satisfassent véritablement aux préoccupations formulées lors du sommet de Rio. En 2006 le taux d’acceptation s’est élevé à 63%, à évaluer au regard d’une prévision établie pour cette année à 60%.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 2 : Améliorer la production et la diffusion des données environnementales (du point de vue du citoyen)
 
@@ -4918,7 +4762,6 @@ Objectif rattaché à l’action n° 03 : Action internationale.
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 211 171 -->
 
 Commentaires techniques : L’indicateur n’est pas renseigné au moment de la rédaction du RAP 2006. L’enquête a été lancée en mars 2006 et ses résultats ont été connus courant avril. Il est envisagé d’en modifier la procédure de collecte afin d’être en mesure d’en disposer suffisamment à temps pour élaborer le prochain rapport annuel de performance. OBJECTIF n° 4 : Améliorer au sein du MEDD les délais d’élaboration et la qualité de la réglementation environnementale (du point de vue du citoyen)
 
@@ -4948,7 +4791,6 @@ Commentaires techniques : Aucune affaire dont le Ministère de l’écologie et 
 L’objectif pour 2006 a été atteint en ce qui concerne l’indicateur « nombre de directives restant à transposer et dont la date limite de transposition a été dépassée au 31/12 de l’année ». En revanche, pour l’indicateur « nombre de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition », la réalisation de 2006 a été supérieure de deux points à la prévision. Toutefois, le retard moyen pour les deux directives en cause était, limité, au 31 décembre 2006, à 9 jours. En l'absence de tout jugement de la France par la Cour de justice des Communautés européennes dans une affaire relevant des attributions du MEDD, l’objectif de l’indicateur « taux de contentieux communautaires gagnés par grief relevant du MEDD » fixé pour 2006, à savoir +10 %, n’a pas été réalisé.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 5 : Optimiser la gestion des personnes et des moyens du service public de l’environnement (du point de vue de l’usager et du contribuable)
 
@@ -4987,7 +4829,6 @@ Commentaires techniques : Cet indicateur n’a pas été reconduit dans le PAP 2
 Cet objectif est  décliné dans le PAP 2006 en trois indicateurs, dont un a été abandonné dans le PAP 2007. L’indicateur « nombre de postes pourvus sur nombre de postes ouverts, sur une période de recrutement d’une année » a été supprimé dans le PAP 2007 et est remplacé par le suivant : « taux de mobilisation des ETPT ». Ce nouvel indicateur mesure la performance de la gestion des ressources humaines au MEDD en lien avec les ministères partenaires et rend compte de l’optimisation de l’utilisation des moyens en ETPT mis à disposition du MEDD. Au titre de l’indicateur tel que reformulé dans le PAP 2007, la valeur réalisée en 2006 s’élève à 96,93 % (à mettre en relation avec la prévision 2007 à 98%). Le bon résultat ainsi obtenu compte tenu du contexte spécifique du MEDD conforte le choix fait d’avoir centralisé la gestion des ressources humaines au sein du seul programme 211. S’agissant des dépenses moyennes de fonctionnement par agent, l’écart entre la valeur cible et la valeur réalisée 2006 ressort pour l’essentiel d’un changement d’assiette entre le moment de son élaboration lors du PLF 2006 et les ajustements opérés en cours d’exercice afin d’en rapprocher le périmètre des mesures comparables effectuées par d’autres administrations. En valeur absolue, le montant moyen obtenu est d’ailleurs à rapprocher du niveau atteint en
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 211 173 -->
 
 2005, alors même que les crédits obtenus en LFI 2006 affichaient une diminution d’en moyenne 12%. Ceci traduit le niveau actuel de contrainte de ces dépenses au MEDD. OBJECTIF n° 6 : Améliorer, à coût maîtrisé, la connaissance du public sur les politiques environnementales menées par le gouvernement et son implication (du point de vue du citoyen)
 
@@ -5016,7 +4857,6 @@ Commentaires techniques : Le baromètre de la communication gouvernementale, don
 L’indicateur relatif au niveau d’implication du public en tant qu’acteur des politiques environnementales fait essentiellement apparaître trois catégories de réponse : « très important », « important », « pas important ». Le pourcentage de personnes qui jugent « très important » l'impact de leurs gestes au quotidien sur l'environnement, a beaucoup progressé en 2004-2005 et depuis stagne (autour de 42%). L’ensemble des personnes jugeant « important » ou « très important » cet impact semble plafonner à 84 %.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 7 : Eclairer la décision publique en faveur de la protection de l’environnement par la production d’une expertise économique et technique (du point de vue du citoyen)
 
@@ -5046,7 +4886,6 @@ Commentaires techniques : Il convient de souligner que certaines décisions ne f
 La direction des études économiques et de l’évaluation environnementale (D4E) a concentré ses recherches sur l’un des trois indicateurs présentés dans le PAP 2006 : « Taux des avis émis par le MEDD dans le cadre de l’évaluation environnementale et de l’intégration de l’environnement dans les politiques publiques suivis par leurs destinataires » (les deux autres étant supprimés dans le PAP 2007). Le taux de reprise des avis du MEDD est supérieur à l’estimation initiale (85 % contre 65 %). Ce taux de 85 % s’explique par une forte mobilisation de l’ensemble des services du MEDD afin d’accompagner les maîtres d’ouvrage et les responsables de plans et programmes pendant l’élaboration des projets, plans et programmes. Cet accompagnement visant à intégrer l’environnement pendant la procédure d’élaboration a abouti à des taux de reprise plus élevés. Ceci nécessite des moyens humains conséquents. Cette valeur de 85 % traduit une bonne performance des services du MEDD (D4E ou DIREN) lorsqu’ils sont saisis pour émettre un avis apportant une expertise technique afin d’intégrer l’environnement ou évaluer les incidences environnementales d’un projet, plan ou programme : les décideurs suivent alors largement le contenu des avis. Cela a été rendu possible grâce à la disponibilité d’études, de travaux, d’outils permettant une meilleure connaissance et visant à assurer une meilleure prise en compte de l’environnement.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 175 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -5079,7 +4918,6 @@ La direction des études économiques et de l’évaluation environnementale (D4
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p176-t131 pages=176 -->
 - **Titre** : CONSOMMATION
@@ -5123,7 +4961,6 @@ La direction des études économiques et de l’évaluation environnementale (D4
 Le plafond des autorisations d’emplois en loi de finances initiale 2006 a été fixé à 3 717 équivalents temps plein travaillé (ETPT), répartis en 1 783  ETPT de catégorie A, 965 ETPT de catégorie B et 969 ETPT de catégorie C. La consommation d’emplois a représenté 3 633 ETPT avant transferts de gestion (soit un taux de sous-consommation du plafond d’emplois de 2,3%) et 200 ETPT après transferts. Avant les transferts de gestion, la répartition de ces ETPT par catégorie est la suivante : 1 697,07 A, 975,92 B, 959,76 C. L’analyse des flux, en administration centrale et en DIREN (hors DRIRE), fait apparaître qu’environ 20% de la population ont fait l’objet d’une mobilité, entrante ou sortante, au cours de l’année 2006.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 177 -->
 
 ## SORTIES
 
@@ -5172,7 +5009,6 @@ Le schéma budgétaire retenu par le ministère conduit à un pilotage de la pol
 Les crédits inscrits en loi de finances 2006 sur le titre 2 ont représenté 224 039 650 €. Deux mesures, l’une portant sur 2 600 000 € et l’autre sur 4 900 000 €, ont conduit à l’annulation de 7 500 000 €. 2 714 295 € ont fait l’objet d’un mouvement de crédits dans le cadre de la fongibilité asymétrique. Les crédits ouverts sur le titre 2 ont ainsi été de 213 825 355 €. Ces crédits ont permis :
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 - d’assurer, par la procédure du transfert de crédits, la rémunération, le paiement des charges sociales et le financement de l’action sociale des agents affectés au MEDD (205 341 000 €) ;
 
@@ -5183,7 +5019,6 @@ Les crédits inscrits en loi de finances 2006 sur le titre 2 ont représenté 22
 Le ministère de l’écologie et du développement durable ne disposant pas de corps propres à l’exception des corps de technicien de l’environnement et d’agent technique de l’environnement, il ne peut directement assurer la gestion des emplois et des crédits de personnel votés en loi de finances. Les agents en fonction dans ses services appartiennent donc principalement aux corps de quatre ministères : équipement, agriculture, finances et santé qui assurent en pratique leur gestion et leur paye. Le remboursement des dépenses de personnel est opéré par la procédure du décret de transfert. Son montant est préparé à partir des crédits inscrits en loi de finances et du plafond autorisé d'emplois. Deux transferts ont été opérés en 2006 (décret n° 2006-681 du 9 juin 2006 et n° 2006-1513 du 4 décembre 2006). Le premier transfert, d’un montant de 157 611 926 €, a été calculé sur la base de 75 % des dépenses prévisibles. Le second, d’un montant de 47 729 074 €, a permis d'ajuster au vu des consommations réelles. Les ETPT réellement consommés au cours de l'année au titre des transferts ont représenté 3 432,5 ETPT, selon une répartition quelque peu différente que les ETPT transférés : Au profit du programme 217 "Equipement" = 1551,31 au lieu de 1562 ; Au profit du programme 215 "Agriculture = 648,37 au lieu de 652 ; Au profit du programme 127  "Minéfi" = 1 223,47 au lieu de 1 209 ; Au profit du programme 124 "Santé" = 9,35 au lieu de 10. Les écarts s'observent donc essentiellement sur le programme 217 "Equipement" (11 ETPT non consommés) et sur le programme 127 "Minéfi" (14 ETPT consommés au-delà du transfert). Les nombres d’ETPT retenus au titre du deuxième transfert 2006, en concertation avec les ministères partenaires, ont été établis en juin 2006. Ces chiffres au caractère prévisionnel diffèrent donc des chiffres réalisés. Les transferts sortants vers le ministère de l’Equipement n’ont pas été réalisés à hauteur de ce qui était prévu faute notamment de candidatures en nombre suffisant pour pourvoir les postes concernés. S’agissant des effectifs 'Minéfi", l'estimation des ETPT concourant aux activités du MEDD dépasse le nombre d'emplois transférés. Cette estimation est effectuée a posteriori, sur la base d'en enquête "temps" menée par la DARQSI.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 179 -->
 
 N°
 
@@ -5236,7 +5071,6 @@ Une mesure de fongibilité du titre 2 vers le titre 3 d’un montant de 2 714 29
 Les rémunérations principales versées aux agents ont représenté 105 564 578 €, sur la base d’une valeur du point de la fonction publique fixée à 53,7110 € jusqu’au 30 juin 2006 et 53,9795 € à compter du 1er juillet 2006.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les dépenses indemnitaires ont représenté 45 374 758 €.
 
@@ -5249,7 +5083,6 @@ Une enveloppe de 1 487 115 € avait été réservée pour financer les mesures 
 Les charges sociales se sont élevées à 61 523 859 € (en prenant en compte un taux de cotisation au CAS pensions de 49,9 % et un taux pour l’allocation temporaire d’invalidité de 0,3 %). Les contributions au CAS pensions (au titre des fonctionnaires civils et de l’allocation temporaire d’invalidité) sont estimées, au vu des chiffres communiqués par les ministères partenaires, à 40 597 331 €, ce qui constitue un écart à la baisse de 12 034 011 € par rapport à la prévision de contributions en LFI 2006 (52 631 342 €). Les dépenses de prestations sociales ont représenté 1 289 283 €. Les crédits d’action sociale, d’hygiène et sécurité et de médecine de prévention, inscrits en titre 2 et en titre 3 permettent le paiement des prestations facultatives d’action sociale versées aux agents (allocations aux enfants handicapés, aux parents –aide à la scolarité- les aides matérielles – secours non remboursables et prêts) ainsi que les frais de consultations médicales tant en administration centrale qu’en services déconcentrés. Ces crédits ont représenté 122 994 € sur le titre 2.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 181 -->
 
 ## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -5314,7 +5147,6 @@ sur 2007
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -5351,7 +5183,6 @@ Durant l’exercice 2006 les crédits de l’action 1 ont été mobilisés pour 
 - frais consacrés à la formation au développement durable pour un montant de 280 248 € en AE et de 249 267 € en CP.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 183 -->
 
 <!-- tableau id=p183-t150 pages=183 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5388,7 +5219,6 @@ Les dépenses d’intervention liées à l’animation de la Stratégie national
 - information et participation des citoyens à un débat public ouvert et de qualité notamment dans les domaines de la préservation de la diversité biologique, du réchauffement climatique, de la maîtrise de l’énergie, de l’urbanisme et des transports, de la qualité de l’eau, ainsi que des risques naturels et industriels ;
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 - développement d’une véritable éducation à l’environnement pour un développement durable allant au-delà de l’information ou de la sensibilisation et permettant des actions à impact collectif visant un public en milieu urbain et pouvant entraîner une évolution des comportements. En administration centrale sont concernées les subventions versées aux projets ou aux associations d’envergure nationale (dossiers pour un montant moyen de 35 000 € et un montant médian de 20 000 € par subvention), ainsi que celles identifiées au titre de la réserve parlementaire pour un montant total de 185 000 € en AE et en CP en 2006. Par rapport à la prévision, le résiduel en AE s’élève à 30 683 € et un abondement de 60 179 € a permis de financer la totalité des dépenses. ACTION n° 02 : Connaissance environnementale
 
@@ -5423,7 +5253,6 @@ L’essentiel des dépenses de fonctionnement prévues sur l’action 2 correspo
 Un transfert des crédits d’investissement (titre 5) vers les crédits d’intervention (titre 6) a été opéré en autorisations d’engagement, à hauteur de 400 000 €, en vue d’assurer le financement du Gis sol, dans lequel le MEDD est désormais représenté à titre principal par l’IFEN (convention signée le 16 mai 2006), qui verse une contribution unique, remplaçant plusieurs contributions antérieures provenant notamment de la D4E et de la DE.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 185 -->
 
 Des dépenses en AE-CP pour 11 027 € imputées à tort en investissement concernent en réalité le fonctionnement de l’IFEN.
 
@@ -5461,7 +5290,6 @@ Les dépenses de fonctionnement constatées supérieures à la PBI correspondent
 - l’assistance aux candidats et à l’évaluation et réunions d’informations dans le cadre du programme LIFE (l’Instrument Financier pour l’Environnement) (11 700 € en AE) ;
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Une partie des crédits prévus a permis de financer par redéploiement le cumul des dépenses d’intervention décrites ci-après à hauteur de 511 645 € en AE et 420 395 € en CP.
 
@@ -5495,7 +5323,6 @@ Les dépenses d’intervention sur cette action ont financé les activités suiv
 - appui à divers instituts, ou offices : Institut du développement durable et des relations internationales (IDDRI) (96 000 € en AE-CP), office international de l’eau (100 000 € en AE-CP), INRA, Agropolis (80 000 € en AE-CP) , Fédération des Parcs 15 000€ en AE-CP, autres pour 49 188 € en AE et 39 188 € en CP. Remarque : pour la 2ème année de financement, une enveloppe de 150.000 € était prévue en AE pour la participation au fonds fiduciaire d’assistance au renforcement des capacités de la Banque Mondiale : Carbon Fund assist (Russie, Roumanie). Mais la Banque Mondiale n’a pas finalisé. Au titre du Mécanisme de Développement Propre du protocole de Kyoto, 105.000 € d’AE ont dû être réservés mais n’ont pas connu de suite.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 187 -->
 
 <!-- tableau id=p187-t147 pages=187 -->
 - **Titre** : ACTION n° 04 : Qualité de la réglementation et  efficacité de la police de l’environnement
@@ -5540,7 +5367,6 @@ Les crédits de cette action visent principalement à faire face aux frais de ju
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5562,7 +5388,6 @@ Le fonctionnement des services centraux et déconcentrés s’est élevé à 10 
 Les crédits consacrés aux dépenses d’immobilier représentent 11 621 951 € en AE et 10 521 246 € en CP. La part de ces dépenses en administration centrale, représente 4 590 136 € en AE et 3 551 016 € en CP, qui se répartissent de la manière suivante : baux : 1 738 972 € en AE et 1 667 120 € en CP gardiennage : 1 455 032 € en AE et 779 675 € en CP nettoyage : 615 583 € en AE et 445 037 € en CP fluides : 442 554 € en AE et 442 554 € en CP marchés de maintenance : 337 995 € en AE et 216 630 € en CP La part de ces dépenses en services déconcentrés, représente 7 031 815 € en AE et 6 970 230 € en CP, qui se répartissent de la manière suivante : baux : 4 655 812 € en AE et en CP toutes les dépenses de fonctionnement liées à l’immobilier (charges, contrats en cours pour les fluides et l’énergie) : 2 376 003 € en AE et 2 314 418 € en CP.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 189 -->
 
 ## Informatique
 
@@ -5601,7 +5426,6 @@ Les dépenses de fonctionnement liées aux prestations sociales couvrent le remb
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 1 – Concours : la dépense correspond au marché passé pour la mise en ligne des modalités d’inscription aux concours d’agent technique et de technicien de l’environnement qui se déroulent en 2007. 2 – Formation continue : l’activité de formation, mesurée en nombre de stagiaires est en progression constante. En 2006, cette progression a été de +7,1%, soit + 288 stagiaires par rapport à 2005. Au total, 4 018 stagiaires ont été formés en 2005 et 4 306 en 2006. 3 – Formation initiale : il s’agit de la formation initiale dispensée à 47 agents techniques recrutés en 2005, coûts de fonctionnement compris (hébergement). 4 – Cycle supérieur : le cycle supérieur de management réunit chaque année, deux promotions de hauts fonctionnaires du service public de l’environnement pour un total de 21 journées.
 
@@ -5633,7 +5457,6 @@ Les crédits d’investissement représentent un total de 6 803 311 € en autor
 Cette dépense de 6000 € en AE é été imputée comptablement à tort sur le titre 6 (au lieu du titre 3 – fonctionnement).
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 191 -->
 
 <!-- tableau id=p191-t147 pages=191 -->
 - **Titre** : ACTION n° 06 : Information et communication
@@ -5670,7 +5493,6 @@ Par rapport à la prévision, il faut signaler une augmentation des crédits ouv
 En vertu de la possibilité de fongibilité entre titres, ces crédits ont été utilisés en fonctionnement (titre 3).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p192-t147 pages=192 -->
 - **Titre** : ACTION n° 07 : Evaluation et expertise
@@ -5704,7 +5526,6 @@ La dépense totale est de 1 239 546 € en AE et 1 112 243 € en CP. Cependant 
 - 400 000 euros AE/CP : fonds d'indemnisation des commissaires enquêteurs géré par la Caisse des dépôts et consignations (décret n° 2002-1341 du 5 novembre 2002), - 300 000 € en AE : ajustements de fin de gestion. En outre 248 971 € en AE et 149 259 € en CP ont été redéployés entre actions par les DIREN pour couvrir des besoins qui se sont avérés urgents en cours d’exercice. Au final la part des crédits non consommés s’élève à 643 141 € en AE et 798 366 € en CP.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable JUSTIFICATION AU PREMIER EURO Programme n° 211 193 -->
 
 <!-- tableau id=p193-t150 pages=193 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5747,12 +5568,10 @@ Dans la recherche de partenariats susceptibles de faire progresser le champ de l
 Le budget demandé pour 2006 a servi à couvrir des charges liées aux débats ainsi qu’au fonctionnement courant de la CNDP. Les crédits de fonctionnement devaient couvrir des besoins identiques à ceux de 2005 avec un nombre de saisines et donc de débats menés sensiblement égal à celui de 2005.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 L’écart entre la prévision et la réalisation s’explique en grande partie par une restitution de crédits en titre 3 auprès du service des ressources humaines du MEDD, en contrepartie d’un abondement en titre 2 afin de mandater des indemnités des membres de la commission. Ces dépenses avaient été programmées à tort en titre 3 à hauteur de 475 051 €. La présentation budgétaire de cette action dans le PAP 2007 a pris en compte ces mouvements de crédits.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable ANALYSE DES COÛTS Programme n° 211 195 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5911,7 +5730,6 @@ CONTRÔLE ET PRÉVENTION DES RISQUES TECHNOLOGIQUES ET DÉVELOPPEMENT INDUSTRIEL
 CONTRÔLE ET PRÉVENTION DES RISQUES TECHNOLOGIQUES ET DÉVELOPPEMENT INDUSTRIEL
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 ANALYSE DES COÛTS PLR 2006 -->
 
 <!-- tableau id=p196-t197 pages=196 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -5958,7 +5776,6 @@ Les déversements internes partent :
 - de l’action « information et communication » à destination des deux actions précédentes, pour les dépenses spécialisées de communication les concernant.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable ANALYSE DES COÛTS Programme n° 211 197 -->
 
 Il est à noter que la dépense de personnel ayant été exécutée, après transfert de crédits, par d’autres ministères (finances, transports et agriculture), les déversements correspondants prévus en LFI 2006 n’ont pas été effectués. Ils apparaissent dans le cadre des déversements externes en exécution. ANALYSE DES RÉSULTATS
 
@@ -5999,7 +5816,6 @@ Les déversements externes « entrants » proviennent :
 - de l’action « développement durable » vers les programmes de politique publique de la mission, pour les dépenses spécialisées de partenariat les concernant ;
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 ANALYSE DES COÛTS PLR 2006 -->
 
 - de l’action « information et communication » vers ces mêmes programmes, pour les dépenses spécialisées de communication les concernant ;
 
@@ -6024,7 +5840,6 @@ Les déversements externes « entrants » viennent en retour des transferts de m
 Il convient donc de noter que la véritable exécution du programme, compte tenu de la consommation effective des transferts réalisés, peut être considérée comme s’élevant à 273 233 046 € et que les dépenses complètes propres au programme n’en représentent que 24,72%, le reste concernant les 3 autres programmes relevant du MEDD.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2006 Conduite et pilotage des politiques environnementales et développement durable ANALYSE DES COÛTS Programme n° 211 199 -->
 
 ## COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -6063,7 +5878,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Les coûts directs du programme comprennent pour une très grande part des charges décaissées (personnel, fonctionnement, subventions, transferts), corrigées du rattachement des charges aux exercices 2005 et 2006, et dans une moindre mesure des charges non décaissées calculées en fin d’exercice (dotations aux amortissements et aux dépréciations d’actifs). Le faible niveau de ces dernières explique que les coûts complets soient équivalents aux dépenses complètes. Il convient de noter cependant que le transfert de masse salariale sur le programme « conduite et soutien des politiques sanitaires et sociales », ayant donné lieu à la constatation de 644 195 € de charges de personnel, n’a pas donné lieu à déversement en retour. Si ceci avait été le cas, les véritables coûts complets des actions du programme auraient été les suivants :
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conduite et pilotage des politiques environnementales et développement durable Programme n° 211 ANALYSE DES COÛTS PLR 2006 -->
 
 <!-- tableau id=p200-t230 pages=200 -->
 | Intitulé de l’action | Exécution Coûts complets |

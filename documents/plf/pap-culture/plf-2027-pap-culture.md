@@ -200,7 +200,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # : Culture
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -239,7 +238,6 @@ Le programme 175 « Patrimoines » (1,1 Md€ en CP) finance les politiques de p
 - le soutien à l’archéologie préventive et programmée.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 Le programme 361 « Transmission des savoirs et démocratisations de la Culture » (0,7 Md€ en CP) porte les politiques transversales du ministère de la Culture : éducation artistique et culturelle (EAC), enseignement supérieur Culture (ESC), recherche culturelle et diffusion de la culture scientifique ainsi que la politique pour la langue française et le plurilinguisme. Un an après la création de la Direction générale de la démocratie culturelle, des enseignements et de la recherche (DGDCER), 2027 sera une année de consolidation dont les priorités seront :
 
@@ -270,7 +268,6 @@ Le plafond d’emplois du ministère de la Culture et de ses opérateurs s’ét
 La fréquentation des lieux culturels publics du spectacle vivant et des arts visuels constitue l’une des priorités du ministère, signe de leur attractivité, leur ambition artistique et leur rayonnement local. Le ministère de la Culture entend maintenir un haut niveau de fréquentation des lieux culturels subventionnés et notamment celle de la jeunesse. Les indicateurs retenus mesurent le niveau de fréquentation de ces institutions et la proportion du public scolaire et jeune au sein du public total.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Indicateur 1.1 : Fréquentation des lieux subventionnés
 
@@ -323,7 +320,6 @@ Pour les FRAC et les centres d’art, la fréquentation considérée est la fré
 La diffusion et la transmission du savoir relatif aux œuvres patrimoniales constituent un axe fondamental de la politique patrimoniale de l’État et passent par l’accès des publics aux œuvres qui constituent notre mémoire collective. Le niveau et la diversification de la fréquentation physique des institutions patrimoniales et architecturales en constituent l’un des principaux indicateurs.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ##### Indicateur 2.1 : Fréquentation des institutions patrimoniales et architecturales (P175)
 
@@ -362,7 +358,6 @@ En matière de fréquentation, le ministère poursuit l’objectif de renforcer 
 Le deuxième sous-indicateur mesure la part des moins de 18 ans dans la fréquentation totale des institutions patrimoniales et architecturales. La cible est maintenue à plus de 16 %. Le troisième sous-indicateur mesure la part des 18-25 ans résidents de l’Union européenne dans la fréquentation totale des institutions patrimoniales et architecturales. La cible est fixée à plus de 10 %. Cet indicateur permet notamment d’apprécier les effets des politiques tarifaires ainsi que des actions de communication, de programmation et de médiation visant à favoriser la fréquentation des jeunes adultes.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 3 : Favoriser un accès équitable à la culture notamment grâce au développement de l'éducation artistique et culturelle (P361)
 
@@ -387,12 +382,10 @@ Précisions méthodologiques
 Cet indicateur présente une forte sensibilité car il permet le suivi de la mise en œuvre de la priorité présidentielle « 100 % EAC à l’école », fixant pour objectif que 100 % des enfants bénéficient d’une action EAC en temps scolaire. Il est donc essentiel que l’indicateur et son mode de calcul soient le plus fiable et le plus pertinent possible. Le mode de calcul de cet indicateur s’appuie désormais sur les données de l’application Adage (système d’information du ministère de l’Éducation nationale, de la jeunesse et des Sports), qui recense les actions d’EAC dans les établissements scolaires.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ## Récapitulation des crédits et des emplois
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
@@ -442,7 +435,6 @@ Cet indicateur présente une forte sensibilité car il permet le suivi de la mis
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -528,15 +520,12 @@ Cet indicateur présente une forte sensibilité car il permet le suivi de la mis
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 ##### CONTRIBUTION AU FINANCEMENT DES PENSIONS DE RETRAITE DES FONCTIONNAIRES DE L’ÉTAT
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -576,7 +565,6 @@ Cet indicateur présente une forte sensibilité car il permet le suivi de la mis
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 ## Budget européen
 
@@ -592,7 +580,6 @@ Cet indicateur présente une forte sensibilité car il permet le suivi de la mis
 # PROGRAMME 175 : Patrimoines
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -619,7 +606,6 @@ La participation de l’État à la politique patrimoniale répond à un fort en
 Pour le budget de l’État, le programme « Patrimoines » se décline en six actions, chacune couvrant un périmètre spécifique :
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 ##### Monuments historiques et patrimoine monumental
 
@@ -648,7 +634,6 @@ Pour le budget de l’État, le programme « Patrimoines » se décline en six a
 - L’enrichissement des collections publiques vise à favoriser la connaissance du patrimoine et l’accès du plus large public aux œuvres, tout en participant à la circulation croissante des œuvres d’art entre les institutions françaises, notamment à travers les prêts et les dépôts des musées nationaux vers les musées de France territoriaux et dans le cadre de réseaux internationaux. Cette politique intègre également la question sensible des recherches de provenance et des restitutions internationales, avec l’élaboration récente de plusieurs lois-cadres et la préfiguration d’une politique de recherche de provenance sur les collections.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 - Le budget destiné aux acquisitions et à l’enrichissement des collections atteint 10,1 M€ en AE et en CP en 2027 et permet cette année de renforcer la politique d’aide à la recherche de provenance et de financer l’instruction des demandes de restitutions de biens culturels.
 
@@ -681,7 +666,6 @@ Pour le budget de l’État, le programme « Patrimoines » se décline en six a
 ##### INDICATEUR 3.2 : Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -720,7 +704,6 @@ Suite logique de la protection, la conservation consiste à garantir l’intégr
 L’indicateur 1.1 « Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques » reflète la part des travaux d’entretien réalisés sur les monuments historiques par rapport aux travaux de restauration. Il intègre les efforts fournis en la matière par le Centre des monuments nationaux (CMN) pour l’ensemble des monuments dont il a la charge. Pour tenir compte de l’exécution constatée ces dernières années, la cible de l’indicateur 1.1 a été relevée à 18 % dès 2023. Elle est supérieure au seuil minimum préconisé par le rapport de la mission d’audit de modernisation d’avril 2006 sur « la modernisation et la rationalisation de la maîtrise d’ouvrage et de la maîtrise d’œuvre sur les monuments historiques » (15 %).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -762,7 +745,6 @@ En matière d’archéologie préventive, deux principes guident les activités 
 L’indicateur 1.2 relatif à l’archéologie préventive permet de suivre les résultats de cette politique. Les cibles s’établissent à entre 6 et 8 % pour le premier sous-indicateur, et à entre 1,5 et 2 % pour le second sous-indicateur.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 #### INDICATEUR
 
@@ -812,7 +794,6 @@ La diffusion et la transmission du savoir relatif aux œuvres patrimoniales cons
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -863,7 +844,6 @@ Le ministère de la Culture s’engage à accroître l’accessibilité du patri
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 Précisions méthodologiques
 
@@ -918,7 +898,6 @@ N1 = montant total des crédits mobilisés (en AE) par les partenaires publics o
 N2 = montant total des participations financières apportées par le ministère chargé de la culture (donc hors dépense fiscale) (en AE) sur les MH n’appartenant pas à l’État.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -981,14 +960,12 @@ N 6 = total ressources
 N7 = CAF
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 ##### JUSTIFICATION DES CIBLES
 
 Le ministère s’engage également à encourager le développement des ressources propres dans le financement de ses institutions patrimoniales et architecturales (droits d’entrée, mécénat, recettes domaniales, valorisation de la marque, etc.). Plusieurs leviers d’action pour y parvenir sont identifiés : la politique tarifaire en respectant l’objectif essentiel de démocratisation de l’accès à la culture, la promotion active des actions culturelles entreprises, la recherche de mécénat, le développement de la fréquentation et des activités connexes (concessions, location d’espaces, éditions, diffusions, travail approfondi sur la protection des marques et définition d’éléments de négociation pour le droit et la tarification d’utilisation de celles-ci, etc.).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1037,7 +1014,6 @@ Le ministère s’engage également à encourager le développement des ressourc
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t236 pages=35 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1098,10 +1074,8 @@ Le ministère s’engage également à encourager le développement des ressourc
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t236 pages=37 -->
 - **Titre** : RESSOURCES AFFECTEES NON PLAFONNEES
@@ -1116,7 +1090,6 @@ L’article 90 de la loi n° 2017-1775 du 28 décembre 2017 de finances rectific
 Cette convention détermine le champ des projets éligibles : la restauration d’immeubles protégés ou non au titre des monuments historiques. Il est à noter que l’avenant du 9 janvier 2025 élargit le champ des projets éligibles également aux objets, protégés ou non, dans les territoires ultramarins Elle fixe les modalités de dépôt des candidatures et de pré-sélections des projets entre la Fondation du patrimoine et le ministère de la Culture. Elle détermine également le calendrier des projets lauréats retenus par le comité de sélection.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -1156,10 +1129,8 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1200,7 +1171,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 <!-- tableau id=p041-t136 pages=41 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1226,7 +1196,6 @@ Resoclage des attachés : dans le cadre de l’intégration à la subvention pou
 Dans le cadre de la réouverture du Palais de la Découverte en 2027, un transfert en gestion de 1 035 k€ en AE=CP sera effectué du programme 361 vers le programme 175 dont 900 k€ au titre du fonctionnement du GPRmn et 135 k€ au titre de la masse salariale associée au transfert d’agents entre les établissements (4 ETPT)
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1267,7 +1236,6 @@ Dans le cadre de la réouverture du Palais de la Découverte en 2027, un transfe
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1297,7 +1265,6 @@ Dans le cadre de la réouverture du Palais de la Découverte en 2027, un transfe
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1336,7 +1303,6 @@ Au 1er janvier 2026, 45 446 immeubles et plus de 285 000 objets mobiliers étaie
 L’inscription au titre des monuments historiques est prononcée par arrêté du préfet de région après avis de la commission régionale du patrimoine et de l’architecture ; le classement est prononcé par arrêté du ministre chargé de la culture, après avis de la Commission nationale du patrimoine et de l’architecture, ou par décret en Conseil d’État (classement d’office). Le code du patrimoine contient, depuis la loi du 7 juillet 2016 relative à la liberté de la création, à l’architecture et au patrimoine (loi LCAP), de nouveaux dispositifs en matière de protection des objets mobiliers, avec la possibilité de classer au titre des monuments historiques des groupes ou des collections d’objets mobiliers en tant qu’ensembles historiques mobiliers et de grever d’une servitude de maintien dans les lieux un objet mobilier ou un ensemble historique mobilier classé présentant un lien exceptionnel avec l’immeuble classé dans lequel il est conservé.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 Le code du patrimoine permet aussi depuis cette même loi de protéger en tant que « domaines nationaux » des ensembles immobiliers ayant un lien exceptionnel avec l’histoire de la Nation et appartenant au moins pour partie à l’État. À ce jour, 21 ont été créés et la création de 31 autres domaines est en préparation.
 
@@ -1353,7 +1319,6 @@ Les DRAC assurent les travaux de conservation et de mise en valeur des grands mo
 Les grands opérateurs du ministère de la Culture (Centre des monuments nationaux-CMN, Établissement public du château, du musée et du domaine national de Versailles-EPV, Établissement public du château de Fontainebleau-EPCF, Établissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris-EP RNDP, etc.) assurent la maîtrise d’ouvrage des travaux sur les monuments appartenant à l’État qui leur sont confiés. Ils peuvent déléguer cette responsabilité à l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC). Ce dernier assure, pour le compte du ministère de la Culture, la maîtrise d’ouvrage de grands travaux de restauration de monuments insignes : la Bibliothèque nationale de France, le quadrilatère des Archives, le palais de Chaillot, les châteaux-musées de Compiègne, Saint-Germain-en-Laye, Écouen et Malmaison, etc.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Mettre en valeur, étudier, ouvrir et présenter au public les monuments historiques
 
@@ -1390,7 +1355,6 @@ Une description détaillée des missions et des crédits alloués aux établisse
 - Crédits déconcentrés : 18,1 M€ en AE et CP
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 Les crédits déconcentrés sont destinés à l’entretien des monuments historiques appartenant à l’État répartis sur l’ensemble du territoire, dont 87 cathédrales.
 
@@ -1427,7 +1391,6 @@ La mise en œuvre de la tarification différenciée dans certains monuments du C
 - Crédits déconcentrés : 106,9 M€ en AE et 70,2 M€ en CP Les crédits d’investissement déconcentrés permettent de financer des opérations de restauration de monuments historiques appartenant à l’État pour lesquelles la maîtrise d’ouvrage est exercée par les DRAC. Ces crédits sont notamment destinés au financement des travaux sur les cathédrales, notamment celle de Nantes. Ces crédits permettent par ailleurs la poursuite des travaux de restauration sur l’abbaye de Clairvaux et le château de Gaillon.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 Par ailleurs, l’OPPIC et certaines DRAC assurent la maîtrise d’ouvrage d’opérations de restauration du patrimoine historique affecté au ministère des Armées. La participation du ministère de la Culture à ces opérations s’élève à 3,9 M€ en AE et CP, auxquels s’ajoute la participation du ministère des Armées.
 
@@ -1456,7 +1419,6 @@ Pour les monuments historiques en main privée, les crédits d’intervention de
 Ces dépenses de dotation en fonds propres destinées aux dépenses d’investissement du Domaine de Chambord s’élèvent à 2,6 M€ en AE et en CP.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 #### ACTION (4,0 %)
 
@@ -1491,7 +1453,6 @@ Le ministère de la Culture promeut également l’architecture à l’internati
 Plusieurs actions sont menées afin de consolider une véritable culture architecturale et urbaine de rayonnement national et international : l’organisation des journées nationales de l’architecture (JNA), du grand prix national d’architecture (GPNA), de la session des Albums des jeunes architectes et paysagistes (AJAP), la mise en œuvre du label « Architecture contemporaine remarquable » (portant sur les édifices, aménagements ou ouvrages d’art de moins de 100 ans pour en favoriser la valorisation ou l’évolution qualitative), la déclinaison des actions du projet national d’éducation artistique et culturelle. Les actions d’étude et de valorisation des formes architecturales récentes (comme les grands ensembles ou les lotissements) permettent d’ouvrir des partenariats dans le cadre de la politique de cohésion territoriale ou de renouvellement urbain avec des opérateurs et acteurs tels que l’Agence nationale de la cohésion des territoires (ANCT), l’Agence nationale pour la rénovation urbaine (ANRU) ou l’Union sociale pour l’habitat (USH). La Cité de l’architecture et du patrimoine (CAPA) est l’établissement public référent dans le domaine de la valorisation de l’architecture. Les CAUE, les maisons de l’architecture et le réseau des VPAH complètent ses actions au plus près des usagers.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Protéger, préserver et mettre en valeur le patrimoine architectural, urbain et paysager
 
@@ -1510,7 +1471,6 @@ La politique du ministère de la Culture en matière de protection, de préserva
 La politique de protection, de conservation, et de mise en valeur des sites patrimoniaux est assurée par les directions régionales des affaires culturelles (DRAC) et les directions des affaires culturelles (DAC) en Outre-mer (et, en leur sein, par les unités départementales de l’architecture et du patrimoine (UDAP). L’expertise de l’architecte des bâtiments de France (ABF) est requise sur tous les projets situés aux abords de monuments historiques et dans les sites patrimoniaux remarquables (SPR), ainsi que dans les sites inscrits et classés relevant du code de l’environnement. Cette politique est complétée, d’une part, par des subventions pour les travaux effectués dans les SPR et, d’autre part, par la mise en œuvre du dispositif fiscal « Malraux » qui octroie une réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les SPR. Ce dispositif constitue un levier de revitalisation des centres historiques, de lutte contre l’habitat indigne et de promotion de la mixité sociale en favorisant la réhabilitation des logements.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 La traduction sur les territoires de la politique de l’architecture et du patrimoine comme solution à la transition écologique sera une priorité renforcée en 2027. Elle portera autant sur le soutien à la filière et à l’insertion des jeunes diplômés que sur la qualité architecturale et l’expérimentation de nouveaux modes de faire ou la conciliation entre les enjeux de la transition énergétique et la conservation-restauration du bâti ancien.
 
@@ -1539,7 +1499,6 @@ Ces crédits sont destinés à financer les dépenses de fonctionnement de la Ci
 Les crédits d’investissements s’élèvent à 5,8 M€ en AE et 2,0 M€ en CP et sont destinés à financer la subvention pour charges d’investissement (SCI) allouée à la Cité de l’architecture et du patrimoine (CAPA).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 Pour l’année 2027, cette SCI comprend une dotation de 4,9 M€ en AE et 1,1 M€ en CP qui servira à couvrir les dépenses exceptionnelles de l’établissement dans le cadre de son plan pluriannuel d’investissement (PPI) et, plus spécifiquement, des travaux de sécurité incendie (désenfumage) du bâtiment.
 
@@ -1560,7 +1519,6 @@ Le ministère de la Culture poursuit également son soutien aux collectivités p
 Les crédits d’intervention de l’État sont également complétés par la mise en œuvre du dispositif fiscal dit « Malraux » qui octroie une réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés notamment dans les « sites patrimoniaux remarquables » (SPR) créés par la loi relative à la liberté de la création, à l’architecture et au patrimoine (loi LCAP) ou dans des quartiers d’habitat ancien dégradé faisant l’objet d’une convention avec l’ANRU.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 #### ACTION (37,1 %)
 
@@ -1597,7 +1555,6 @@ L’inventaire et le récolement, obligatoire et décennal, permettent de s’as
 Dans le cadre du lancement du 3e récolement décennal (2026-2035), la recherche de provenance et la sûreté ont été affirmé comme des axes prioritaires pour tous les musées de France. Comme l’indique le Guide du 3e récolement (disponible en ligne sur le site du ministère de la Culture), l’objectif est que les musées aient vu la totalité de leurs collections au terme de 30 ans de mise en œuvre de l’exercice l’objectif que l’ensemble des collections ait bien été récolé d’ici son issue fin 2035. En outre, l’accent a été mis sur la nécessité d’approfondir le statut et la provenance des biens, ainsi que sur l’avancée du post-récolement, en priorisant notamment la mise à jour de l’inventaire réglementaire et les dépôts de plainte pour les biens disparus. Le post-récolement, qui est une opération tout aussi importante que le récolement lui-même, représente en effet l’occasion de mettre en conformité les documents administratifs et l’immatriculation des collections, mais aussi de procéder au marquage des objets si nécessaire, de mettre à niveau les outils documentaires servant à identifier les collections (incluant d’initier une recherche de provenance ou de statut des biens insuffisamment documentés) et de tirer les conséquences scientifiques du récolement sur les collections. Depuis plusieurs années, l’État doit faire face à l’émergence de la problématique des demandes internationales de restitution de biens intégrés aux collections publiques françaises. À la suite du discours prononcé le 28 novembre 2017 à Ouagadougou et de la remise le 23 novembre 2018 du rapport qu’il avait commandé à Bénédicte Savoy et Felwine Sarr, intitulé « Restituer le Patrimoine africain : vers une nouvelle éthique relationnelle », le Président de la République a fixé l’objectif prioritaire de permettre à la jeunesse africaine d’avoir un meilleur accès à son patrimoine. Cette orientation conduit à l’élaboration d’un plan ambitieux de nouvelle coopération culturelle entre la France et le continent africain, dont un des volets se traduit par des restitutions.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 Le ministère de la Culture a lancé en 2023 un important chantier législatif autour de trois textes destinés à faciliter le traitement des demandes de restitution :
 
@@ -1628,7 +1585,6 @@ La politique territoriale des musées vise à irriguer les régions de projets c
 - une politique d’investissement partenariale avec les collectivités territoriales qui se traduit par le soutien apporté aux projets de rénovation des musées de France, notamment dans le cadre des contrats de plan État-régions, soit une centaine d’opérations accompagnées financièrement et/ou sous la forme d’une assistance/conseil scientifique et technique ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 - une politique d’accompagnement de l’excellence des musées de France, tant sur le plan scientifique que sur le plan de la médiation qui s’incarne notamment par le label « exposition d’intérêt national » ;
 
@@ -1667,7 +1623,6 @@ a) Les opérateurs ayant essentiellement une activité muséale : Louvre, Branly
 - l’enrichissement des collections publiques. Les subventions pour charges de service public de ces opérateurs s’élèvent à 181,0 M€ en AE=CP et se répartissent comme suit :
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 La subvention pour charge de service public du musée du Louvre est réduite à la suite de l’extension de la tarification différenciée.
 
@@ -1686,7 +1641,6 @@ Une description détaillée des missions et des crédits alloués aux établisse
 - Crédits centraux : 13,8 M€ en AE et 14,2 M€ en CP
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 ##### Les crédits d’investissements des services à compétence nationale (SCN) représentent 11,7 M€ en AE et 10,9 M€ en CP :
 
@@ -1709,7 +1663,6 @@ Une description détaillée des missions et des crédits alloués aux établisse
 Le schéma directeur du musée du Louvre est co-financé avec l’action 1 (4 M€ en AE de l’action 1 au titre du volet « monuments historiques » du projet).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1745,7 +1698,6 @@ Par ailleurs, ces subventions permettent également de soutenir les musées terr
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 Le patrimoine archivistique est indispensable à la connaissance de l’histoire. L’action du ministère de la Culture poursuit à ce titre plusieurs objectifs :
 
@@ -1770,7 +1722,6 @@ Après avoir dressé un bilan qualitatif et quantitatif des réalisations 2020-2
 - Axe 2 : Constituer le patrimoine numérique de la Nation. La production de documents et données au format numérique progresse irrémédiablement en raison de la transformation des processus administratifs. En parallèle, l’archivage numérique a largement progressé, avec le développement du programme interministériel VITAM, l’augmentation du nombre de services d’archives disposant désormais d’un système d’archivage numérique (69 archives départementales à date), la simplification des dispositifs de mutualisation et l’effet levier des soutiens de l’État. L’ensemble se traduit par une augmentation de la collecte d’archives numériques. Il importe d’accélérer cette collecte en intégrant totalement les archives numériques dans les stratégies de collecte, tout en en poursuivant la simplification des procédures d’archivage.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 - Axe 3 : Mobiliser et préserver pour l’avenir. Depuis quelques années, des problématiques et risques nouveaux s’imposent aux services d’archives, notamment liés au changement climatique qui induit des enjeux de développement durable et de sobriété numérique, mais également à l’instabilité croissante de l’ordre géopolitique mondial (crise énergétique, crise climatique, actes de malveillance). Cette complexité croissante impose davantage de travailler en réseau et de développer de nouvelles compétences.
 
@@ -1801,7 +1752,6 @@ Les crédits de subvention pour charge de service public concernent la prise en 
 ##### DÉPENSES D’INVESTISSEMENT
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 En PLF 2027, 11,7 M€ en AE et 28,4 M€ en CP sont prévus au titre des investissements dans les différents sites des services des archives nationales :
 
@@ -1830,7 +1780,6 @@ Les dépenses d’intervention s’élèvent à 8,2 M€ en AE et CP.
 6,7 M€ en AE et CP sont destinés aux services d’archives départementales (AD) et municipales (AM) afin d’aider à la construction ou à la rénovation des bâtiments.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,9 %)
 
@@ -1862,7 +1811,6 @@ Pour remplir ces objectifs, l’État s’est doté d’un ensemble de moyens d�
 - de la possibilité de mobiliser le concours financier d’entreprises pour l’acquisition de « trésors nationaux » et de biens culturels reconnus d’intérêt patrimonial majeur. À cet effet, l’article 238 bis OA du Code général des impôts prévoit un dispositif fiscal octroyant aux entreprises, imposées à l’impôt sur les sociétés, une réduction d’impôt égale à 90 % des versements effectués en faveur de l’achat de biens culturels présentant le caractère de trésors nationaux. Ce dispositif permet l’entrée dans les collections publiques d’œuvres majeures et est régulièrement mobilisé pour permettre des acquisitions très importantes par des musées de France territoriaux, participant ainsi à une répartition équilibrée des collections sur le territoire ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 - des moyens d’acquérir directement auprès des propriétaires, notamment par voie de dation en paiement de certains droits (tels que les droits de succession), des œuvres ayant une « haute valeur artistique ou historique » ;
 
@@ -1879,7 +1827,6 @@ Enfin, le ministère de la Culture, après la remise en novembre 2022 du rapport
 Les crédits de fonctionnement, s’élevant à 0,05 M€ en AE = CP, correspondent à une subvention pour charges de service public versée au Centre des monuments nationaux (CMN) pour des opérations d’inventaires liées aux acquisitions et aux dépenses de transport d’œuvres d’art et d’archives.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -1916,7 +1863,6 @@ Les dépenses d’intervention s’élèvent à 4,5 M€ en AE et CP et permette
 0,7 M€ en AE et CP sont dédiés à la recherche de provenance dans les musées et d’instruction des demandes de restitutions de biens culturels.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 #### ACTION (15,3 %)
 
@@ -1953,7 +1899,6 @@ Le ministère de la Culture poursuit une double mission en matière de patrimoin
 Ces opérations font l’objet d’une autorisation par l’État et donnent lieu à la remise d’un rapport consignant les résultats. Ceux-ci sont également les matériaux d’une connaissance diffusée et valorisée auprès de différents publics à travers des publications, des journées d’études, des expositions, etc. Le code du patrimoine organise l’archéologie préventive en deux étapes :
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 - Le diagnostic permet, par des études, prospections ou travaux de terrain, de mettre en évidence et de caractériser les éléments du patrimoine archéologique présents sur l’emprise d’un projet d’aménagement et de présenter les résultats dans un rapport ;
 
@@ -1986,7 +1931,6 @@ L’ensemble des informations collectées qui identifie, localise et décrit les
 Ces crédits correspondent aux versements effectués à l’INRAP, qui réalise des opérations de diagnostics d’archéologie préventive, au titre de sa subvention pour charges de service public.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -2007,7 +1951,6 @@ Ces crédits permettent également à la sous-direction de l’archéologie de s
 - Crédits déconcentrés : 30,6 M€ en AE et 29,1 M€ en CP Ces crédits permettent notamment de financer la politique d’accompagnement de l’État aux collectivités territoriales pour la conservation et la valorisation des biens archéologiques. Cela se traduit par le versement de subventions en compensation des travaux engagés par les collectivités habilitées à réaliser des opérations de diagnostic archéologique, mais aussi par le soutien financier apporté à des projets de création de centres de conservations et d’études archéologiques (CCEA) mutualisés État/collectivités afin de poursuivre le déploiement d’une stratégie immobilière pluriannuelle des investissements pour construire un ensemble cohérent et soutenable de CCEA. Enfin une partie de ces crédits est consacrée à la valorisation et à la promotion du patrimoine archéologique.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2077,7 +2020,6 @@ Ces crédits permettent également à la sous-direction de l’archéologie de s
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2108,7 +2050,6 @@ Ces crédits permettent également à la sous-direction de l’archéologie de s
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
@@ -2130,7 +2071,6 @@ Ces crédits permettent également à la sous-direction de l’archéologie de s
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 ## Opérateurs
 
@@ -2165,7 +2105,6 @@ Le président, Julien Bargeton, a été nommé le 2 mai 2024 pour un mandat de t
 L’année 2027 constituera une étape majeure pour la Cité de l’architecture et du patrimoine. Elle marquera le vingtième anniversaire de l’ouverture au public de l’établissement, le cinquantième anniversaire de la loi sur l’architecture du 3 janvier 1977, les 140 ans de l’École de Chaillot et les 90 ans du palais de Chaillot. Cette quadruple célébration offrira l’occasion de mettre en valeur la place de l’architecture dans la société contemporaine, tout en affirmant le rôle de la Cité comme institution de référence au service de la diffusion de la culture architecturale, de la formation, du débat public et de l’innovation.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 Dans ce contexte, la programmation 2027 s’inscrira dans la poursuite du déploiement de la stratégie de l’établissement autour de cinq objectifs principaux : renforcer la notoriété et l’attractivité de la Cité, contribuer au débat public sur les enjeux architecturaux, poursuivre la modernisation de l’image de l’établissement, promouvoir les jeunes générations d’architectes, développer les ressources propres de l’établissement.
 
@@ -2194,7 +2133,6 @@ L’année 2027 devrait par ailleurs être marquée par la mise en œuvre de la 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 Pour le PLF 2027, la subvention pour charges de service public est en reconduction par rapport à la LFI 2026.
 
@@ -2229,7 +2167,6 @@ Le Centre des monuments nationaux (CMN), établissement public national à carac
 Conformément aux missions qui lui sont confiées, il exerce la maîtrise d’ouvrage des travaux réalisés dans les monuments nationaux. Il peut également, par voie de conventions passées avec des personnes publiques et après approbation de la ministre chargée de la Culture, présenter au public des monuments historiques appartenant à ces personnes et offrir tout service s’y rapportant. Ces missions s’exercent notamment dans les cathédrales appartenant à l’État (ministère de la Culture), dont le CMN assure la gestion domaniale, dans le respect des prérogatives de l’affectataire cultuel.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 Enfin, il peut acquérir pour le compte de l’État des objets mobiliers et assure également, pour son compte propre et pour celui du ministère chargé de la Culture, l’édition de publications relatives au patrimoine.
 
@@ -2252,7 +2189,6 @@ Le Premier ministre a en effet annoncé le 17 juin 2026 souhaiter consolider l�
 En 2027, des opérations de grande ampleur vont être poursuivies et lancées, notamment l’opération de restauration de la Conciergerie au sein du palais de la Cité (Paris), le confortement de la tour Saint-Nicolas de La Rochelle, la restauration des couvertures et la sécurité, la sûreté et l’accessibilité du Palais Jacques Cœur à Bourges dans le cadre de Bourges 2028 – capitale européenne de la Culture.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 <!-- tableau id=p075-t151 pages=75 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2300,7 +2236,6 @@ La subvention pour charges d’investissement (SCI) s’élève à 34 159 k€ e
 (1) LFI et LFR le cas échéant
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 Le plafond des emplois rémunéré par l’établissement au PLF 2027 est stable par rapport à la notification 2026, à la suite de deux mesures :
 
@@ -2333,7 +2268,6 @@ Le contrat d’objectifs et de performance (COP) 2025-2029 ainsi que le schéma 
 Le Centre Pompidou a accueilli en 2025 près de 1,9 millions de visiteurs, soit une baisse mécanique de 1,3 millions de visiteurs par rapport à 2024 en raison de la fermeture progressive des espaces du site principal. Les fermetures d’espaces se sont échelonnées tout au long de l’année 2025 : fermeture du musée et de la Bibliothèque publique d’information (Bpi) en mars 2025, fermeture des galeries d’exposition fin juin 2025, fermeture complète à l’issue de la dernière exposition « Wolfgang Tillmans » dans les espaces de la Bpi fin septembre 2025. Les travaux de rénovation et de remise à niveau technique sont lancés depuis 2026.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 Les expositions présentées au Centre avant sa fermeture (17 expositions) ont rencontré un succès de fréquentation, tel « Wolfgang Tillmans », « Paris Noir », « Suzanne Valadon ». Pendant sa fermeture pour travaux, le Centre présente en outre des expositions dans les espaces du Grand Palais rénové, en coproduction avec le Grand Palais-Rmn. Les expositions « Niki de Saint-Phalle, Jean Tinguely, Pontus Hulten », « Art Brut - Dans l’intimité d’une collection. Donation Decharme au Centre Pompidou » ont été présentée au Grand Palais en 2025, puis « Matisse 1941-1954 », « Hilma af Klint les peintures du temple » suivies de « Cézanne et nous » en 2026.
 
@@ -2364,7 +2298,6 @@ Parallèlement, les travaux du projet du nouveau pôle d’accueil des réserves
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 Pour le PLF 2027, la subvention pour charges de service public est en augmentation de 482 k€ en AE et en CP par rapport à la LFI 2026 à la suite d’une mesure de transfert et s’élève désormais à 78 698 k€ en AE et en CP.
 
@@ -2396,7 +2329,6 @@ Créé par le décret n° 2004-1350 du 9 décembre 2004 et inauguré le 20 juin 
 Il a pour mission de conserver et de présenter au public les collections nationales d’œuvres représentatives des arts et des civilisations d’Afrique, d’Asie, d’Océanie et des Amériques, et de développer la recherche fondamentale et appliquée qui s’y rapporte. A ce titre, il expertise, rassemble, enseigne, valorise et diffuse des connaissances relatives à ces arts et aux civilisations qui les ont produits ou qui en sont les héritières, et participe à l’effort national et international de préservation du patrimoine matériel et immatériel de ces sociétés.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 Il constitue un grand département au sens de l’article R422-1 du code du patrimoine, consacré aux arts et civilisations d’Afrique, d’Asie, d’Océanie et des Amériques.
 
@@ -2417,7 +2349,6 @@ En 2027, l’établissement poursuit une programmation riche au sein de ses diff
 Enfin, dans la continuité de la restitution à la République du Bénin fin 2021 de 26 œuvres issues des collections du musée, constituant une partie du trésor d’Abomey, et de la restitution à la Côte d’Ivoire du tambour parleur dit Djidji Ayokwè en fin d’année 2025, l’établissement poursuit un travail actif de recherche de provenances et de documentation des collections dans le cadre de projets pluri-institutionnels menés avec les équipes scientifiques des pays d’origine et les communautés autochtones.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p080-t151 pages=80 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2464,7 +2395,6 @@ La subvention pour charges d’investissement en PLF 207 du P175 est en reconduc
 (1) LFI et LFR le cas échéant Le plafond des emplois rémunérés par l’établissement au PLF 2027 est en diminution de 1 ETPT par rapport à la LFI 2026, à la suite de l’effet d’extension année pleine du schéma d’emploi négatif prévu en LFI 2026. Il s’élève pour le PLF 2027 à 245 ETPT. Le schéma d’emplois en ETP est neutre pour l’année 2027.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 #### OPÉRATEUR EPMSM - Etablissement public du Mont-Saint-Michel
 
@@ -2485,7 +2415,6 @@ L’EP MSM a fait l’objet d’un contrôle de la Cour des comptes sur les exer
 En lien avec une des recommandations de la Cour des Comptes, le Premier ministre a annoncé le 17 juin 2026 souhaiter consolider l’action de l’EPIC du Mont Saint-Michel (EP MSM) avec une gestion unifiée du site et une réforme des relations entre celui-ci et le CMN. Le double principe est d’aboutir à une gestion unifiée du site et de l’abbaye par l’EP MSM en garantissant au CMN des conditions d’exploitations et financières lui permettant de préserver son modèle économique fondé sur la péréquation nationale. Un important travail de stabilisation du plan pluriannuel des investissements (PPI) doit être finalisé. À des opérations lourdes (telles que la réparation des ouvrages d’accès au Mont-Saint-Michel ou le renouvellement du parc de navettes entre parkings et le Mont), s’ajoutent des opérations proposées au cofinancement des collectivités territoriales (refonte de l’éclairage public, remplacement du platelage en bois). Ces opérations sont réparties entre quatre grandes thématiques : mobilité, ouvrages d’accès, mise en lumière du MSM, accueil des visiteurs et développement du site. L’EPMSM est également à la manœuvre pour la mise en place d’une politique de lissage de la fréquentation du site sur l’année afin d’éviter les pics de fréquentation.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t204 pages=82 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2525,7 +2454,6 @@ Une dotation de 1 000 k€ du ministère de la culture et de 1 000 k€ du minis
 (1) LFI et LFR le cas échéant Le plafond des emplois rémunérés par l’établissement au PLF 2027 est en reconduction par rapport à la LFI 2026 et s’élève à 16 ETPT. Le schéma d’emplois en ETP est neutre pour l’année 2027. Les modalités d’intégration de l’abbaye à l’EPIC et conséquemment de ses emplois sont en cours de définition.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 #### OPÉRATEUR EPPD - Etablissement public du palais de la porte Dorée
 
@@ -2554,7 +2482,6 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) de l’établissement a
 La dynamique de fréquentation soutenue de l’établissement s’est poursuivie en 2025. Avec 750 000 visiteurs, l’ensemble de la programmation culturelle proposée par l’établissement a rencontré un succès unanimement reconnu. En 2026, et alors que l’Aquarium continue d’attirer un large public, le succès de l’exposition Banlieues chéries a permis au musée d’atteindre des chiffres inédits de fréquentation (275 000 visiteurs) portée par un public jeune (47 % de visiteurs âgés de 18 à 25 ans). L’EPPPD entend poursuivre cette dynamique en 2027, notamment avec les expositions temporaires transversales « Une nouvelle histoire du cinéma », « Carte blanche à Wajdi Mouawad et Charlotte Farcet » et « Corps des femmes ».
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 Cette nouvelle saison sera aussi l’occasion de redynamiser un agenda d’évènements réguliers tournés tant vers le grand public (le Grand festival contre le racisme et l’antisémitisme, l’Été au Palais ou encore l’Envers du décor par exemple) qu’en direction d’un public plus spécialisé.
 
@@ -2590,7 +2517,6 @@ Pour le PLF 2027, la subvention pour charges de service public est en légère a
 La subvention pour charges d’investissement (SCI) s’élève à 5 333 k€ en AE et 3 114 k€ en CP dont le maintien de la SCI courante à hauteur de 626 k€ en AE et 625 k€ en CP et 4 707 k€ en AE et 2 489 k€ en CP dédiés au financement du schéma directeur de l’établissement, en particulier les travaux d’urgence de l’aquarium.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -2623,7 +2549,6 @@ L’établissement doit, en outre, définir un projet scientifique et culturel a
 Il peut, par ailleurs, se voir confier l’aménagement de l’environnement immédiat de la cathédrale, notamment le parvis, la promenade du flanc sud et le square Jean XXIII, dans le cadre d’une convention conclue avec la Ville de Paris.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -2646,7 +2571,6 @@ L’EP RNDP poursuivra en 2027 les actions de valorisation du chantier de restau
 Enfin, la cathédrale et ses environs fédérant de nombreux acteurs (notamment le clergé affectataire, le Centre des monuments nationaux, la préfecture de région-DRAC, la ville de Paris), il revient à l’EP RNDP de poursuivre, en liaison avec le ministère de la Culture, la concertation avec ces différents partenaires pour assurer le succès des projets qu’il développe.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 <!-- tableau id=p087-t178 pages=87 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2689,7 +2613,6 @@ Pour le PLF 2027, la subvention pour charges de service public est en légère a
 (1) LFI et LFR le cas échéant Le plafond des emplois rémunérés par l’établissement au PLF 2027 est en diminution de 1 ETPT par rapport à la LFI 2026, à la suite de l’effet d’extension année pleine du schéma d’emploi négatif arbitré en LFI 2026. Il s’élève pour le PLF 2027 à 30 ETPT. Le schéma d’emplois en ETP est neutre pour l’année 2027.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR EPV - Etablissement public du musée et du domaine national de Versailles
 
@@ -2722,7 +2645,6 @@ Un contrat d’objectifs et de performance, couvrant la période 2023-2026, a é
 Le prochain schéma pluriannuel de stratégie immobilière (SPSI) pour la période 2025-2031 est en cours d’élaboration : la phase diagnostic a été présentée au conseil d’administration de juin 2025 et la phase stratégie sera soumise à l’approbation du conseil d’administration en 2026.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 ##### Perspectives 2027
 
@@ -2735,7 +2657,6 @@ De nombreuses opérations d’entretien et de restauration patrimoniales sont n�
 Le schéma directeur de rénovation du château de Versailles, entré en novembre 2024 dans une phase stratégique avec le début du chantier des travaux de mise en sécurité-sûreté, de rénovation technique des réseaux et de traitement climatique du corps central nord du château de Versailles, correspondant aux deux-tiers du corps central, se poursuit dans le respect du budget et du calendrier initial, et concerne plus de 80 salles et appartements. Conduits sous la maîtrise d’ouvrage déléguée de l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC), les travaux, cruciaux pour la conservation du monument, la sécurité et la sûreté du public, des collections et du patrimoine, sont décomposés en plusieurs phases sur sept ans afin notamment de limiter les fermetures au public de ces espaces prestigieux (chambre du Roi, galerie des Glaces). Le chantier a démarré à l’automne 2024 par la création de locaux techniques, enterrés dans le domaine ou installés dans les combles par des surélévations de toitures, qui ont été livrés au printemps 2026 et qui seront équipés en gros œuvre en 2027 puis raccordés aux nouvelles galeries techniques. Cette opération fait suite aux travaux de mise en sécurité du corps central sud du château (Appartements de la Reine), achevés en 2019. L’OPPIC a réceptionné en parallèle en septembre 2026 les travaux de mise en sécurité-sûreté, rénovation technique et traitement climatique des appartements donnant sur la cour de Marbre du château.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p090-t151 pages=90 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2777,7 +2698,6 @@ La subvention pour charges d’investissement augmente de 7 675 k€ en AE et de
 (1) LFI et LFR le cas échéant Le plafond des emplois rémunérés par l’établissement au PLF 2027 est en diminution de 3 ETPT par rapport à la LFI 2026, à la suite de l’extension année pleine du schéma d’emplois négatif arbitré en LFI 2026. Il s’élève pour le PLF 2027 à 945 ETPT. Le schéma d’emplois en ETP est neutre pour l’année 2027.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 #### OPÉRATEUR Etablissement public du château de Fontainebleau
 
@@ -2804,7 +2724,6 @@ La fréquentation du château de Fontainebleau constatée en 2025 est de 595 350
 Le château de Fontainebleau déploiera en 2027 une programmation culturelle riche qui s’articulera autour du thème de l’eau. Le château poursuivra par ailleurs l’opération « C’est mon patrimoine » en direction du public du champ social et en situation de handicap, et proposera une nouvelle installation temporaire d’œuvres contemporaines de grande taille au sein des parcs et forêts du domaine. Par ailleurs, la résidence de Thomas Hengelbrock et de son ensemble « Balthasar Neumann » est prolongée pour la cinquième année consécutive, et le château accueillera la 16e édition du Festival de l’histoire de l’art qui sera consacrée au thème de la magie, avec la Pologne comme pays invité.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p092-t151 pages=92 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2849,7 +2768,6 @@ La subvention d’investissement spécifique au schéma directeur s’éteint en
 (1) LFI et LFR le cas échéant Le plafond des emplois rémunérés par l’établissement au PLF 2027 est en reconduction par rapport à la LFI 2026 et s’élève à 8 ETPT. Le schéma d’emplois en ETP est neutre pour l’année 2027.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 #### OPÉRATEUR INRAP - Institut national de recherches archéologiques préventives
 
@@ -2876,7 +2794,6 @@ Les enjeux de l’année 2027 s’articuleront en particulier autour des enjeux 
 - de poursuivre le développement des outils d’une politique de gestion prévisionnelle des emplois, des effectifs et des compétences (GPEEC) au sein de l’établissement.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p094-t151 pages=94 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2921,7 +2838,6 @@ Pour le PLF 2027, les subventions pour charges de service public et pour charges
 (1) LFI et LFR le cas échéant Le plafond des emplois rémunérés par l’établissement au PLF 2027 est en diminution de 6 ETPT par rapport à la LFI 2026, à la suite de l’effet d’extension année pleine du schéma d’emploi négatif arbitré en LFI 2026. Il s’élève pour le PLF 2027 à 1 997 ETPT. Le schéma d’emplois en ETP est neutre pour l’année 2027.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 #### OPÉRATEUR MuCEM - Musée des civilisations de l'Europe et de la Méditerranée
 
@@ -2948,7 +2864,6 @@ Par ailleurs, le conseil des jeunes a été instauré en juin 2026 pour renforce
 En 2025, l’établissement a accueilli près de 1,4 millions de visiteurs (contre 1,2 millions en 2024) et les expositions ont attiré 452 000 visiteurs, soit +18 % par rapport à 2025. Il s’agit du meilleur niveau de fréquentation du site depuis 2016 et des expositions depuis 2018.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 Le musée présentera en 2026-2027 notamment les expositions « Manger les images » et « Paysans », en continuant à programmer de grands évènements récurrents invitant le public à réfléchir et à débattre autour de grands sujets contemporains. Le Mucem poursuivra sa politique d’acquisitions, permettant de compléter les collections nationales notamment dans leur volet méditerranéen.
 
@@ -2995,7 +2910,6 @@ La subvention pour charges d’investissement pour le PLF 2027 est en reconducti
 (1) LFI et LFR le cas échéant Le plafond des emplois rémunérés par l’établissement au PLF 2027 est en reconduction par rapport à la LFI 2026 et s’élève à 63 ETPT. Le schéma d’emplois en ETP est neutre pour l’année 2027.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 #### OPÉRATEUR Musée d'Orsay et musée de l'Orangerie
 
@@ -3020,7 +2934,6 @@ L’établissement poursuit également son activité hors les murs, avec une ann
 L’EPMO-VGE poursuivra en 2027 les travaux d’aménagement du centre de ressources et de recherche-Daniel Marchesseau (dont l’ouverture est prévue dans l’année), les travaux d’accueil du musée d’Orsay ainsi que le réaménagement du parcours permanent du musée. De plus, l’établissement va réaliser en 2026 des travaux dans le cadre de l’aide du fonds de sûreté attribuée en 2026.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 L’EPMO-VGE continuera en outre de se montrer proactif en matière de responsabilité sociétale en poursuivant les efforts entrepris en termes de développement durable et de sobriété énergétique ou pour la promotion de l’égalité, la lutte contre toutes les formes de discrimination, et les actions en faveur de l’inclusion.
 
@@ -3067,7 +2980,6 @@ L’établissement participe aux efforts de maîtrise des dépenses publiques pa
 (1) LFI et LFR le cas échéant
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 Le plafond des emplois rémunérés par l’établissement au PLF 2027 est en hausse de 3 ETPT par rapport à la LFI 2026, à la suite des mesures de transfert des agents auparavant rémunérés directement par le ministère sur Titre 2. Le schéma d’emplois est de +5 ETP en 2027 sans incidence sur le plafond d’emplois.
 
@@ -3094,7 +3006,6 @@ L’association, qui bénéficie de la qualité d’opérateur de l’État, a e
 En 2025, le Musée des Arts Décoratifs (MAD) a accueilli près de 656 000 visiteurs, notamment porté par le succès de l’exposition « 1925-2025, Cent ans d’art déco », et malgré la fermeture du musée Nissim de Camondo pour travaux de mise aux normes. Le développement et la diversification de la fréquentation des musées seront poursuivis au moyen d’une programmation culturelle dynamique, avec notamment la présentation en 2026 de l’exposition « La mode en majesté. Haute couture et tradition à la cour de Thaïlande », puis en 2027 des expositions « Look ! 40 ans de mode au musée » et « Rafael Pavarotti, photographie ».
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 Les travaux réalisés dans le cadre du fonds de sûreté seront en partie menés par le MAD et en partie intégrés au schéma directeur de sûreté du palais du Louvre, sous maîtrise d’ouvrage déléguée de l’EPML. Ils devraient débuter en 2026 et se poursuivre en 2027.
 
@@ -3138,7 +3049,6 @@ Pour le PLF 2027, la subvention pour charges de service public et la subvention 
 (1) LFI et LFR le cas échéant Le plafond des emplois rémunérés par l’établissement au PLF 2027 est en diminution de 1 ETPT par rapport à la LFI 2026, à la suite de l’effet d’extension année pleine du schéma d’emploi négatif arbitré en LFI 2026. Il s’élève pour le PLF 2027 à 261 ETPT. Le schéma d’emplois en ETP est neutre pour l’année 2027.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 #### OPÉRATEUR Musée du Louvre
 
@@ -3163,7 +3073,6 @@ En 2027, le musée se concentrera principalement sur le déploiement du projet �
 Le musée du Louvre poursuivra les actions engagées pour renforcer la sûreté et la sécurité du palais et de ses collections, à la suite du vol dont il a été victime le 19 octobre 2025. A cet égard, l’établissement public a bénéficié en 2026 de l’aide du fonds de sûreté. En 2027 se poursuivront également les travaux engagés pour la conception du nouveau parcours byzantin qui présentera les collections du département dédié aux arts de Byzance et des chrétientés en Orient créé en 2022.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p102-t151 pages=102 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3205,7 +3114,6 @@ La subvention pour charges d’investissement dédiée au schéma directeur de l
 (1) LFI et LFR le cas échéant Le plafond des emplois rémunérés par l’établissement au PLF 2027 est en diminution de 5 ETPT par rapport à la LFI 2026, à la suite de l’extension année pleine du schéma d’emploi négatif arbitré en LFI 2026. Il s’élève pour le PLF 2027 à 1 970 ETPT. Le schéma d’emplois en ETP est neutre pour l’année 2027.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 #### OPÉRATEUR Musée Guimet
 
@@ -3228,7 +3136,6 @@ La programmation artistique et culturelle 2025 a été portée par la présentat
 En termes d’investissement, l’année 2027 sera marquée par la poursuite des réflexions menées autour du réaménagement des sites du musée, en lien avec son programme scientifique et culturel. Les modalités opérationnelles et financières du projet « Guimet 3.0 » seront définies en concertation avec la tutelle, en visant son autofinancement par l’établissement. De plus, dans le cadre du fonds de sûreté attribué au musée en 2026, le MNAAG a engagé en 2026 des travaux relatifs à la sûreté des œuvres, qu’il poursuivra en 2027.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p104-t217 pages=104 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3268,7 +3175,6 @@ La subvention d’investissement spécifique du plan pluriannuel d’investissem
 (1) LFI et LFR le cas échéant Après ajustements internes au programme, il a été notifié en gestion au musée Guimet un plafond d’emplois à 53 ETPT pour le plafond d’emplois avec un schéma d’emplois positif de 6 ETP. Ainsi, le plafond des emplois rémunérés par l’établissement au PLF 2027 est en augmentation de 3 ETPT par rapport à la notification 2026 après prise en compte de l’extension année pleine. Il s’élève pour le PLF 2027 à 56 ETPT. Le schéma d’emplois en ETP est neutre pour l’année 2027.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 #### OPÉRATEUR Musée Henner-Moreau
 
@@ -3309,7 +3215,6 @@ Enfin, le renforcement du pilotage de l’établissement et de ses fonctions sup
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 Pour le PLF 2027, la subvention pour charges de service public est en légère augmentation de 11 k€ en AE et en CP, elle s’établit à 1 050 k€ en AE et en CP, grâce à une mesure nouvelle de 8 k€ en AE et en CP pour le développement informatique de l’établissement et une mesure de transfert de 3 k€.
 
@@ -3340,7 +3245,6 @@ La subvention pour charges d’investissement est en reconduction par rapport à
 ##### Missions
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 Le Musée national Picasso-Paris (MnPP) est un établissement public administratif créé par le décret n° 2010-669 du 18 juin 2010. Il est placé sous la tutelle du ministère chargé de la Culture. Son bâtiment, l’Hôtel Salé, est classé au titre des monuments historiques par arrêté du 29 octobre 1968.
 
@@ -3361,7 +3265,6 @@ L’année 2025 a été marquée par le succès record de l’exposition « L’
 La programmation culturelle envisagée pour 2027 poursuit le travail de réception de la figure de l’artiste à l’aune des questionnements du XXIe siècle. Le MnPP prévoit ainsi deux expositions temporaires à l’Hôtel Salé, mettant respectivement à l’honneur le mouvement de la Harlem Renaissance et l’œuvre d’Umberto Boccioni. Cette nouvelle saison sera aussi l’occasion de poursuivre la mise en valeur de la collection permanente avec la présentation d’une exposition-dossier confrontant Picasso et Bacon autour du thème de la crucifixion, et de la faire rayonner à travers une programmation hors-les-murs, à l’échelle territoriale et internationale. Enfin, l’année 2027 prévoit le déménagement des réserves du Musée national Picasso-Paris, actuellement prises à bail dans le parc privé, dans le nouveau centre de réserves mutualisées situé à Massy et porté par le Centre national d’art contemporain - Georges Pompidou. Cette année marquera également le lancement des premières étapes du projet Picasso 2030 qui entend revaloriser le bâtiment et accompagner l’évolution de l’institution.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p108-t151 pages=108 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3416,7 +3319,6 @@ Le plafond des emplois rémunérés par l’établissement au PLF 2027 est en au
 Ainsi, le plafond des emplois rémunérés par le musée Picasso pour le PLF 2027 est de 54 ETPT.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 Le schéma d’emplois est de +2 ETP pour le PLF 2027.
 
@@ -3451,7 +3353,6 @@ Un comité d’audit et des investissements se réunit plusieurs fois par an. Se
 Par ailleurs, le conseil des jeunes a été instauré en octobre 2025 pour renforcer la participation d’un public adolescent dans la vie culturelle des établissements publics.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Perspectives 2027
 
@@ -3488,7 +3389,6 @@ La subvention d’investissement spécifique pour la restauration du Grand Palai
 Un transfert de crédits en gestion est réalisé d’Universcience (P361) vers GPRmn pour couvrir la masse salariale de 2 ETPT et mettre en œuvre le partage des charges entre les deux établissements en vue de la réouverture du Palais de la Découverte au printemps 2027.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -3522,7 +3422,6 @@ Le de transfert de 4 ETPT (dont 2 assortis de la masse salariale afférente) dep
 # PROGRAMME 131 : Création
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3557,7 +3456,6 @@ En 2027, les orientations stratégiques de l’État en faveur de la création a
 - Le chantier de rénovation du Palais de Tokyo dont les travaux doivent débuter fin 2026 se poursuivra en 2027. Cet établissement nécessite une campagne de réfection et de remise à niveau technique de ses équipements afin de garantir la continuité de son exploitation dans des conditions de sécurité et de fonctionnalité satisfaisantes. Un important programme de travaux sera ainsi engagé à compter de 2026 pour permettre la mise en sécurité de l’ensemble des installations, l’amélioration du confort des usagers et la réduction des consommations énergétiques permettant d’inscrire le bâtiment dans une démarche environnementale vertueuse.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 L’État accompagnera également des projets d’investissements structurants en régions, notamment dans le cadre de la génération 2021-2027 des contrats de plan État-Région (CPER). Une partie de ces crédits sera également investie dans le remplacement des petits équipements énergivores afin de participer à la transition écologique des équipements culturels dans les territoires.
 
@@ -3578,7 +3476,6 @@ Le ministère de la Culture apporte un soutien financier à l’emploi artistiqu
 - un réseau dense de structures de création et de diffusion sur l’ensemble du territoire, financé en partenariat avec les collectivités territoriales (structures labellisées et création indépendante, compagnies, ensembles).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3599,7 +3496,6 @@ Le ministère de la Culture apporte un soutien financier à l’emploi artistiqu
 ##### INDICATEUR 3.2 : Allongement de la diffusion des spectacles
 
 <!-- p. 117 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 117 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3640,7 +3536,6 @@ Pour le calcul de N1 et N3 ne sont considérées que les œuvres produites dans 
 Conformément au plan « Mieux produire, mieux diffuser » (MPMD) lancé par la DGCA à l’automne 2023, et en réponse aux recommandations de la Cour des comptes, les cibles fixées pour 2027-2029 visent à stabiliser la part des créations dans la programmation à un niveau satisfaisant, tout en encourageant une exploitation prolongée des spectacles existants. L’objectif est de garantir la diversité et le renouvellement de l’offre, sans négliger la diffusion et la reprise auprès d’un public élargi. Ainsi, la cible stable de 35 % pour 2027-2029 traduit ce compromis entre renouvellement artistique et diffusion optimisée.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Donner des bases économiques et professionnelles solides à la création
 
@@ -3684,7 +3579,6 @@ N3 = Somme des produits non encaissables issus du tableau de situation patrimoni
 La cible retenue pour la part des fonctions support (<55 %) reste stable pour la période 2027-2029. En revanche, après trois années de hausse, la cible du taux de ressources propres est fixée à 45 %. Cette nouvelle cible reflète le travail des structures pour maintenir un équilibre financier solide malgré la hausse des charges et la réduction des marges disponibles pour financer les activités artistiques, un défi confirmé par les résultats 2024 et 2025. Cette maîtrise est essentielle pour garantir le bon fonctionnement des opérateurs dans un contexte incertain, tout en optimisant leurs ressources.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 #### INDICATEUR
 
@@ -3728,7 +3622,6 @@ On peut indiquer en facteurs conjoncturels, le déménagement du CNAP et l’év
 La France est aujourd’hui bien équipée en lieux de diffusion. En partenariat avec les collectivités territoriales, l’État doit veiller à ce que le public bénéficie d’une offre de spectacles diversifiée, sur l’ensemble du territoire, fidèle à la vitalité de la création. Les indicateurs retenus permettent d’évaluer l’irrigation territoriale des institutions subventionnées ainsi que le niveau de diffusion et de représentation des œuvres produites dans le secteur du spectacle vivant.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3786,7 +3679,6 @@ Pour les FRAC, la réduction de la part « hors les murs » s’explique par l�
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 Précisions méthodologiques
 
@@ -3807,7 +3699,6 @@ Les valeurs chiffrées sont fournies pour une année civile N-1 pour les opérat
 La progression plus modérée mais constante des cibles (de >3,2 à >3,6 représentations par spectacle) traduit une ambition réaliste d’allonger la durée d’exploitation des spectacles dans un même lieu. Cette approche vise à optimiser la diffusion, conformément au plan Mieux produire, mieux diffuser, tout en tenant compte des contraintes opérationnelles des structures.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3844,7 +3735,6 @@ La progression plus modérée mais constante des cibles (de >3,2 à >3,6 représ
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 123 -->
 
 <!-- tableau id=p123-t236 pages=123 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -3899,7 +3789,6 @@ La progression plus modérée mais constante des cibles (de >3,2 à >3,6 représ
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p124-t361 pages=124 -->
 - **Titre** : TAXES AFFECTEES PLAFONNEES
@@ -3912,7 +3801,6 @@ La progression plus modérée mais constante des cibles (de >3,2 à >3,6 représ
 Les opérations conduites par l’association pour le soutien du théâtre privé (ASTP) permettent la rénovation des théâtres privés, en partenariat avec la Ville de Paris et les théâtres eux-mêmes. En outre, l’ASTP dispense des aides à la création et à la diffusion, remboursables dans la limite du déficit constaté.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 125 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -3952,7 +3840,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p126-t673 pages=126-127 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (4)
@@ -3968,10 +3855,8 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 127 -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -4013,7 +3898,6 @@ Le solde des transferts concernant le programme 131 « Création » s’élève 
 - un transfert sortant de -328 282 € en AE et de -188 286 € en CP au titre de la contribution du programme 131 au PITE « Refondation de Mayotte » (programme 162).
 
 <!-- p. 129 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 129 -->
 
 ### Dépenses pluriannuelles
 
@@ -4056,7 +3940,6 @@ Génération 2015-2020 0,8 M€ en CP sont prévus en 2027 pour couvrir une part
 Sur l’action 01 : 12,32 M€ en AE et 9,98 M€ en CP sont prévus pour permettre à l’État de co-financer des projets d’investissements structurants en région en matière de spectacle vivant : la réhabilitation de la Cité des arts de la rue à Marseille, la rénovation du site du centre de développement chorégraphique national de la Manufacture à Bordeaux, ou encore le centre dramatique national du NEST à Thionville en Moselle.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLF – PAP – Budget général / Budget annexe -->
 
 Sur l’action 02 : 1,46 M€ en AE et 0,58 M€ en CP financeront la réhabilitation ou la création de lieux agissant sur le domaine des arts visuels, tels que l’emménagement du FRAC Picardie au sein de la PIC d’Amiens.
 
@@ -4097,7 +3980,6 @@ Les opérations inscrites au CCT 2019-2022 arrivent à terme. Des CP sont ainsi 
 ##### Contrat de convergence et de transformation 2024-2027
 
 <!-- p. 131 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 131 -->
 
 Des CP sont à prévoir pour la Guadeloupe s’agissant des travaux du Centre régional de musique et danse traditionnelle ainsi que pour l’appel à projet concernant les petits équipements.
 
@@ -4133,7 +4015,6 @@ Des CP sont à prévoir pour la Guadeloupe s’agissant des travaux du Centre r�
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -4167,7 +4048,6 @@ Dans le champ du spectacle vivant, l’action de l’État vise à articuler les
 - favoriser la structuration des professions du secteur du spectacle vivant. Le soutien à la création vise à garantir et développer la diversité des propositions artistiques en favorisant l’émergence et le soutien à des artistes plus établis. Il revêt différentes formes d’intervention au premier rang desquelles figurent les aides aux artistes (notamment via une politique de commandes et d’aides à la création dans les secteurs de la musique, de l’art dramatique, de la danse, du cirque et des arts de la rue), aux réseaux institutionnels et à la création indépendante, le développement des résidences ou la structuration des professions et des filières. Institués par la loi LCAP, les labels attribués par le ministère de la Culture visent à reconnaître le rôle structurant de ces établissements, autour d’engagements communs au service de la diversité artistique, de la démocratisation culturelle, des actions de médiation, d’irrigation équitable des territoires, d’éducation artistique et culturelle, ainsi que de professionnalisation des artistes et des auteurs. En termes de diffusion, le maillage du territoire par des réseaux de référence (centres dramatiques nationaux, centres chorégraphiques nationaux, scènes nationales, orchestres et opéras nationaux en région, scènes de musiques actuelles, centres de développement chorégraphiques nationaux, etc.) et des programmes ou dispositifs (scènes conventionnées d’intérêt national, théâtres lyriques d’intérêt national, résidences) doit permettre un accès aisé aux œuvres. Le ministère veille à ce que le public bénéficie d’une offre de spectacles diversifiée en termes d’esthétiques et représentative de la vitalité de la création. Pour ce faire, l’État contractualise ces objectifs avec les collectivités territoriales. Par ailleurs, le soutien à l’office national de la diffusion artistique (ONDA) vise à décloisonner les différents réseaux du spectacle vivant et à favoriser la diffusion des œuvres, en accordant notamment des garanties financières axées sur des critères de diffusion et de rééquilibrage des territoires.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 133 -->
 
 Le ministère intervient également dans le champ du spectacle vivant par l’adaptation du cadre législatif et réglementaire national, le cas échéant en application de normes européennes ou internationales : règles de la propriété littéraire et artistique, transposition de la directive européenne sur l’harmonisation de certains aspects du droit d’auteur et des droits voisins dans la société de l’information, transposition de la directive dite « services », etc.
 
@@ -4207,7 +4087,6 @@ Des nouveaux projets sont envisagés pour 2027. Ils concernent principalement de
 Entretien des autres bâtiments du spectacle vivant 54,19 M€ en AE et 1,79 M€ en CP sont prévus en 2027 pour poursuivre les travaux qui ne sont pas pris en charge directement par les opérateurs sur leur subvention pour charges d’investissement. A titre d’exemple, il est prévu d’aider la Comédie française pour le réaménagement de ses implantations (800 k€).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Subventions pour charges d’investissement
 
@@ -4262,7 +4141,6 @@ Les transferts aux autres collectivités concernent principalement le soutien ap
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 135 -->
 
 Le programme 131 poursuit la déconcentration de ses crédits, 1,45 M€ en AE et en CP d’aides à des équipes artistiques sont ainsi transférés au PLF 2026 des crédits centraux vers les crédits déconcentrés pour l’action 1.
 
@@ -4302,7 +4180,6 @@ Sont accompagnées, dans ce cadre, des structures non labellisées de création 
 Ces crédits portent également la subvention versée à l’association pour le soutien au théâtre privé (ASTP) dont la mission est d’accompagner la prise de risque des théâtres et des producteurs privés, par différents dispositifs revus en 2026, afin de contribuer à la diversité et à la vitalité de la création théâtrale privée et sa meilleure diffusion sur l’ensemble du territoire. Au-delà de cette subvention, l’association perçoit la taxe fiscale sur la billetterie du théâtre privé qu’elle redistribue par les aides qu’elle apporte.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLF – PAP – Budget général / Budget annexe -->
 
 Par ailleurs, l’Office national de diffusion artistique (ONDA) est soutenu au titre de sa mission de diffusion des œuvres théâtrales, musicales et chorégraphiques sur le territoire national et de médiateur entre professionnels français et étrangers, en particulier dans le cadre européen.
 
@@ -4340,7 +4217,6 @@ Enfin, une enveloppe globalisée est prévue pour soutenir les besoins d’équi
 Les crédits déconcentrés d’intervention en fonctionnement concernent le soutien apporté par l’État, en partenariat avec les collectivités territoriales, aux activités artistiques et culturelles mises en œuvre par les structures labellisées ou conventionnées, par les autres lieux de création et de diffusion du spectacle vivant, par les festivals, ou encore par les résidences et les équipes artistiques indépendantes sur l’ensemble du territoire.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 137 -->
 
 ##### Les labels et appellations de création et de diffusion du spectacle vivant
 
@@ -4355,7 +4231,6 @@ Les autres lieux de création et de diffusion non labellisés Les structures lab
 Les équipes indépendantes Les aides aux équipes artistiques indépendantes dans les domaines du théâtre et des arts associés, de la musique et de la danse ont été révisées par le décret n° 2021-1608 du 8 décembre 2021 et l’arrêté du 16 décembre 2021, détaillés dans la circulaire d’application du 1er mars 2022. La publication de ces textes représente une nouvelle étape dans l’accompagnement des artistes tout au long de leur parcours et dans le développement de leurs projets artistiques et culturels. Ils ont été adaptés aux évolutions du secteur, notamment en prenant en compte le temps de recherche, les nouvelles pratiques professionnelles, la mutualisation des équipes artistiques et des collectifs d’artistes, ainsi que l’ouverture à la production déléguée. Ces mesures répondent également aux évolutions de la production et de la présentation des œuvres.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLF – PAP – Budget général / Budget annexe -->
 
 ###### Les festivals
 
@@ -4380,7 +4255,6 @@ Dans le cadre des CPER 2015-2020 0,8 M€ en CP sont demandés en 2027 pour couv
 Dans le cadre des CPER 2021-2027 Sur l’action 01 : 12,32 M€ en AE et 9,98 M€ en CP sont prévus pour permettre à l’État de co-financer des projets d’investissements structurants en région en matière de spectacle vivant : la réhabilitation de la Cité des arts de la rue à Marseille en Provence-Alpes-Côte-d’Azur, la rénovation du site du centre de développement chorégraphique national de la Manufacture à Bordeaux en Nouvelle-Aquitaine ou encore le centre dramatique national le Nest à Thionville en Moselle.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 139 -->
 
 Dans le cadre des CCT 2019-2022 Les opérations inscrites au CCT 2019-2022 arrivent à terme. Des CP sont ainsi à prévoir en Martinique pour clôturer les travaux à la Maison du Bèlè.
 
@@ -4418,7 +4292,6 @@ L’intervention financière de l’État se traduit par un soutien aux artistes
 En matière de soutien aux créateurs, la politique du ministère de la Culture repose sur des dispositifs d’aides directes aux artistes et aux entreprises de la création (aides directes aux projets, soutien à l’installation, résidences) et aux professionnels, mais aussi sur des commandes artistiques conduites par le Centre national des arts plastiques (CNAP) ou par les collectivités territoriales, avec le soutien de l’État.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLF – PAP – Budget général / Budget annexe -->
 
 Afin de favoriser la diffusion de la création sur tout le territoire, le ministère, dans le cadre d’un partenariat essentiel avec les collectivités territoriales, concourt au développement et à la diversité des lieux d’exposition, de production d’œuvres contemporaines et d’acquisition en soutenant en région les centres d’art contemporain d’intérêt national (CACIN), les Fonds régionaux d’arts contemporain (FRAC), des résidences, des ateliers de fabrique artistique (AFA), des lieux de production, etc. La politique de labellisation inscrite dans la loi relative à la liberté de la création, à l’architecture et au patrimoine (LCAP) permet de renforcer la structuration de ces réseaux qui favorisent l’accès du plus large public aux œuvres présentant les formes les plus actuelles des arts visuels.
 
@@ -4439,7 +4312,6 @@ Les dépenses de fonctionnement s’élèvent à 67,47 € en AE et en CP et cor
 Les dépenses d’investissement s’élèvent à 24,4 M€ en AE et 29,9 M€ en CP et se répartissent entre les dépenses pour immobilisations corporelles de l’État et subventions pour charges d’investissement.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 141 -->
 
 ###### Dépenses pour immobilisations corporelles de l’État
 
@@ -4486,7 +4358,6 @@ Transferts aux ménages : 0,26 M€ en AE et en CP Les transferts aux ménages c
 Transferts aux entreprises : 11,96 M€ en AE et 12,21 M€ en CP Les transferts aux entreprises portent sur les crédits consacrés au soutien des artistes-auteurs, aux éditeurs, aux salons, aux associations et réseaux professionnels, à la dotation de la société en charge du Palais de Tokyo et à celle du Jeu de Paume.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLF – PAP – Budget général / Budget annexe -->
 
 ###### Transferts aux collectivités territoriales : 8,10 M€ en AE et 5,52 M€ en CP
 
@@ -4528,7 +4399,6 @@ Soutien aux lieux de création et de diffusion Le Jeu de Paume a pour mission de
 Le Palais de Tokyo est un centre de création contemporaine et un espace d’expositions unique en son genre. Il développe une programmation artistique et culturelle croisant les réflexions sociétales et environnementales accompagnée d’une politique en direction des publics innovante et inclusive. Le ministère renforce également son action et offre une meilleure visibilité aux projets des acteurs de la scène artistique française du secteur des arts visuels en favorisant les coproductions, les coopérations dans une logique d’écoconception et en encourageant les itinérances, prenant pleinement en compte une dynamique de mise en réseau.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 143 -->
 
 ###### Soutien aux métiers d’art, design et mode
 
@@ -4559,7 +4429,6 @@ Fruits de la politique partenariale de l’État avec les régions, les FRAC por
 Les centres d’art sont des acteurs essentiels du secteur des arts visuels. Ils organisent des expositions, produisent ou coproduisent des œuvres d’art, dont nombre d’entre elles rejoignent ensuite des collections publiques. En soutenant l’émergence et la connaissance de nouvelles pratiques artistiques, ils sont des acteurs clés de la promotion des artistes. La recherche et la prospection sont au cœur des projets qu’ils développent, tout comme la sensibilisation des publics à la création contemporaine. Les centres d’art développent leurs actions au niveau territorial, national et international. La participation de l’État s’inscrit dans un financement partagé avec les collectivités territoriales, ajusté selon l’activité du centre d’art.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Les autres dispositifs dédiés à la création et à la diffusion en matière d’arts visuels (12,74 M€ en AE et CP)
 
@@ -4580,7 +4449,6 @@ Les aides aux projets Les aides ponctuelles aux projets concernent principalemen
 Le soutien à la photographie L’action en faveur de la photographie est conduite par les services déconcentrés, avec des moyens spécifiquement dédiés aux lieux consacrés à la photographie ainsi qu’à la mise en œuvre d’un programme expérimental de résidences, intitulé « Capsules ». Ce financement complète les dispositifs généraux également applicables à la photographie, notamment le soutien aux structures labellisées, aux autres lieux d’exposition, aux aides aux projets, aux AIC et AIA, ainsi qu’aux festivals, biennales et résidences.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 145 -->
 
 ###### Les métiers d’art, design, mode
 
@@ -4595,7 +4463,6 @@ Dans le cadre des CPER 2021-2027 : 1,46 M€ en AE et 0,58 M€ en CP financeron
 b) Opérations inscrites hors CPER et hors CCT : 6,66 M€ en AE et 5,59 M€ en CP 2,4 M€ en AE et en CP seront consacrés aux acquisitions d’œuvres pour les 22 FRAC et aux charges des collections afférentes, qui s’inscrivent pleinement dans une logique d’investissement à travers l’enrichissement des collections. Cette politique a pour objectif de poursuivre le développement dans chaque région de France d’une collection d’art contemporain de très haut niveau, dans une perspective de soutien aux artistes et de sensibilisation du public le plus large à la création contemporaine grâce, notamment, à une diffusion en dehors des lieux institutionnels de l’art contemporain. 2,8 M€ en AE et en CP sont prévus au titre de la commande publique déconcentrée. Cette procédure de commande ou d’aide aux projets permet aux commanditaires, majoritairement des collectivités territoriales, de réaliser des projets artistiques novateurs conçus pour l’espace public et qui interviennent dans l’aménagement ou la requalification d’espaces urbains ou de zones rurales. Ces crédits sont délégués en cours de gestion en DRAC en fonction des demandes reçues.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (6,8 %)
 
@@ -4632,7 +4499,6 @@ La montée en charge du plan Artistes-Auteurs ainsi que le déploiement d’une 
 Par ailleurs, le ministère continuera en 2027 à prendre en charge la compensation de la hausse de la contribution sociale généralisée (CSG) pour les artistes-auteurs prévue par le décret n° 2018-356 du 15 mai 2018 instituant une mesure de soutien au pouvoir d’achat des artistes-auteurs pour l’année 2018 et par le décret n° 2019-422 du 7 mai 2019 instituant des mesures de soutien au pouvoir d’achat des artistes-auteurs pour 2019 et les années suivantes.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 147 -->
 
 Ce renforcement de la prise en charge de la hausse de la CSG matérialise l’engagement du ministère dans la durée pour défendre le pouvoir d’achat des artistes-auteurs.
 
@@ -4673,7 +4539,6 @@ Le soutien à l’emploi et l’accompagnement professionnel des artistes et tec
 Le bilan positif de l’accord EDEC (engagement développement et compétence) signé le 30 septembre 2018 et arrivé à échéance à la fin du premier semestre 2023 a conduit les branches professionnelles, le ministère de la Culture et le ministère en charge de l’Emploi à s’engager dans la signature d’un nouvel accord pour les prochaines années. Outre la poursuite des actions de certification des compétences professionnelles, d’accompagnement des petites entreprises dans la structuration de leur fonction de ressources humaines et de sécurisation des parcours professionnels des artistes et techniciens, l’accord permet d’engager des actions de transformation du secteur afin de développer l’attractivité des métiers de la filière actuellement confrontée à des tensions de recrutement, et d’anticiper et d’accompagner les besoins en compétence induits par la transition écologique en cours et par le développement de l’intelligence artificielle.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 1.2 Fonds de professionnalisation : 2,3 M€
 
@@ -4708,7 +4573,6 @@ Le GIP Cafés-Cultures du FONPEPS est un dispositif de soutien dans le secteur d
 L’aide à la garde de jeunes enfants pour les artistes et les techniciens intermittents du spectacle (AGEDATI) permet la prise en charge d’une partie des frais de gardes pour les artistes et techniciens travaillant en-dehors des horaires classiques de garde (travail en soirée et en fin de semaine) et est gérée par Audiens pour un montant de 0,66 M€ en AE et en CP.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 149 -->
 
 ##### 2 Structuration des professions des artistes-auteurs : 2.1 Programme de travail artistes-auteurs : 2,7 M€
 
@@ -4743,7 +4607,6 @@ Les crédits relatifs au soutien des organisations professionnelles d’employeu
 - pour le spectacle vivant : critiques dramatiques, employeurs, fédérations professionnelles spécialisées (diffusion pluridisciplinaire, cirque, arts de la rue, marionnette, écrivains du théâtre, théâtre itinérant, jazz, professionnels des musiques actuelles, orchestres, compositeurs de musique, facture instrumentale, directeurs de théâtres privés, auteurs, fédérations de syndicats de salariés ou d’employeurs, etc.) ainsi que le soutien aux associations des centres chorégraphiques nationaux et des centres de développement chorégraphiques nationaux, ou encore des centres dramatiques nationaux.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLF – PAP – Budget général / Budget annexe -->
 
 - pour les arts visuels : Fédération des réseaux d’artistes auteurs plasticiens, structures associatives « ressources » telles que le congrès interprofessionnel de l’art contemporain (CIPAC), l’association nationale des arts de la mode, les associations PLATFORM pour les FRAC ou DCA (association française de développement des centres d’art).
 
@@ -4754,7 +4617,6 @@ Le ministère de la Culture finance les effets liés à l’augmentation de la C
 Cette prise en charge constitue une réponse pérenne du ministère de la Culture face à l’impact de cette augmentation et à l’engagement gouvernemental de neutralité financière que sous-tendait cette réforme en préservant les artistes-auteurs de toute perte de pouvoir d’achat. La mise en place de cette mesure pérenne est rendue possible par le transfert du recouvrement des cotisations sociales des artistes-auteurs à l’Agence centrale des organismes de sécurité sociale (ACOSS) depuis le 1er janvier 2020.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 151 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4810,7 +4672,6 @@ Cette prise en charge constitue une réponse pérenne du ministère de la Cultur
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -4840,7 +4701,6 @@ Cette prise en charge constitue une réponse pérenne du ministère de la Cultur
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 153 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 153 -->
 
 <!-- tableau id=p153-t151 pages=153 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -4860,7 +4720,6 @@ Cette prise en charge constitue une réponse pérenne du ministère de la Cultur
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -4902,7 +4761,6 @@ Marie-Cécile Zinsou a quant à elle été renouvelée en tant que présidente d
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 155 -->
 
 La subvention pour charges de service public du programme 131 « Création » s’élève à 4 968 k€ hors mise en réserve, soit une évolution de -40 k€ par rapport à la LFI 2026. Ce montant intègre :
 
@@ -4930,7 +4788,6 @@ Sur le programme 175 « Patrimoines », la subvention pour charges d’investiss
 (1) LFI et LFR le cas échéant Les emplois sous plafond rémunérés par l’opérateur sont reconduits à hauteur de 47 ETPT. Le schéma d’emplois prévu au PLF 2027 est neutre.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLF – PAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR Chaillot – Théâtre national de la Danse
 
@@ -4967,7 +4824,6 @@ La subvention pour charges de service public du programme 131 « Création » s�
 La subvention pour charges d’investissement s’établit quant à elle à 658 k€, soit une évolution de -67 k€.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 157 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -5003,7 +4859,6 @@ Par arrêté de la ministre de la Culture en date du 10 décembre 2025, Martin B
 Le conseil d’administration du Cnap a été renouvelé par arrêté du ministre de la Culture du 6 mars 2025, qui a de nouveau confié la présidence de l’établissement à l’artiste plasticien Fabrice Hybert.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p158-t151 pages=158 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5047,7 +4902,6 @@ La subvention pour charges de service public du programme 131 « Création » s�
 Le schéma d’emplois prévu au PLF 2027 est neutre.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 159 -->
 
 #### OPÉRATEUR CND - Centre national de la danse
 
@@ -5094,7 +4948,6 @@ Le montant de la subvention pour charges de service public s’élève à 9 900 
 La subvention pour charges d’investissement s’établit quant à elle à 481 k€, soit une évolution de -49 k€.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -5128,7 +4981,6 @@ Ce dernier est constitué des pièces françaises et étrangères, anciennes et 
 Clément Hervieu-Léger, sociétaire de la Comédie-Française depuis 2018, est devenu administrateur général de l’établissement le 4 août 2025. Sa lettre de mission, en date du 25 novembre 2025, prévoit l’adoption d’un premier contrat d’objectifs et de performance qui a vocation à couvrir la période 2026-2030. Celui-ci coïncide avec l’achèvement d’importants travaux de rénovation scénique et thermique. Il marquera une étape de consolidation du modèle artistique, économique.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 161 -->
 
 <!-- tableau id=p161-t178 pages=161 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5172,7 +5024,6 @@ La subvention pour charges d’investissement s’établit quant à elle à 641 
 Le schéma d’emplois prévu au PLF 2027 est neutre.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLF – PAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR Ensemble intercontemporain
 
@@ -5213,7 +5064,6 @@ Patrick Hahn a été nommé directeur général de l’EIC en mars 2025. Au 31 d
 La subvention pour charges de service public du programme 131 « Création » n’est pas reconduite pour cet opérateur qui n’existe plus en 2027 : elle est transférée à la Cité de la musique – Philharmonie de Paris à la suite de l’intégration de l’Ensemble intercontemporain.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 163 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -5243,7 +5093,6 @@ L’établissement public de la Cité de la musique – Philharmonie de Paris es
 Par décret du président de la République en date du 27 octobre 2021, Olivier Mantei a été nommé directeur général de l’établissement public. Aligné sur une lettre de mission en date du 10 octobre 2023, un contrat d’objectifs et de performance couvrant la période 2023-2026 avait été présenté au conseil d’administration en 2023. Sa mise en œuvre a cependant été suspendue à l’approche de l’intégration de l’EIC survenue au 1er janvier 2026. Un nouveau contrat est en cours d’élaboration dans le cadre de la seconde mandature du dirigeant. Personnalité qualifiée depuis le 8 février 2024, Gwénola Chambon a été désignée présidente de l’établissement par décret du 3 avril 2024.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p164-t151 pages=164 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5291,7 +5140,6 @@ La subvention pour charges de service public du programme 131 « Création » s�
 - De l’extension en année pleine du schéma d’emplois prévu en LFI 2026 (-4 ETP au total, soit -2 ETPT au titre de 2027). Le schéma d’emplois prévu au PLF 2027 est cependant neutre.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 165 -->
 
 #### OPÉRATEUR EPPGHV - Etablissement public du parc et de la grande halle de la Villette
 
@@ -5329,7 +5177,6 @@ Le 20 janvier 2026, le conseil d’administration de l’EPPGHV a désigné Clai
 Sur le programme 131 « Création », l’établissement dispose d’une subvention pour charges de service public de 22 498 k€ hors mise en réserve. Elle affiche une hausse de +300 k€ à la suite de l’inscription en base des crédits dédiés à la « Maison des cultures urbaines - Freestyle Villette » depuis 2025.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLF – PAP – Budget général / Budget annexe -->
 
 Sur ce même programme, la subvention pour charges d’investissement s’établit quant à elle à 4 084 k€, soit une évolution de -416 k€.
 
@@ -5371,7 +5218,6 @@ Institué par le décret n° 2024-1219 du 27 décembre 2024, l’établissement 
 - Assurer la conservation, la restauration, l’inventaire de ses collections, comme des techniques et savoir-faire traditionnels liés à ses métiers. Il assure à ce titre la formation initiale et professionnelle, en particulier en apprentissage, dans le domaine des arts décoratifs.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 167 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -5423,7 +5269,6 @@ La subvention pour charges d’investissement s’établit quant à elle à 3 88
 (1) LFI et LFR le cas échéant
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLF – PAP – Budget général / Budget annexe -->
 
 Le plafond des emplois rémunérés par l’établissement s’établit à 593,5 ETPT. Il progresse de +3 ETPT par rapport à la LFI 2026. Cela s’explique par :
 
@@ -5470,7 +5315,6 @@ Stéphane Richard a, quant à lui, été nommé président de l’établissement
 La subvention pour charges de service public du programme 131 « Création » s’élève à 13 067 k€ hors mise en réserve, soit une évolution de -113 k€.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 169 -->
 
 La subvention pour charges d’investissement s’établit quant à elle à 454 k€, soit une évolution de -46 k€.
 
@@ -5510,7 +5354,6 @@ Par ailleurs, au titre de sa mission de formation et d’enseignement, l’ONP c
 Alexander Neef a été nommé directeur général par décret présidentiel du 1er septembre 2020 et renouvelé dans ces fonctions par décret du 22 juillet 2026. Son action est couverte par un contrat d’objectifs et de moyens 2022-2026.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLF – PAP – Budget général / Budget annexe -->
 
 Le conseil d’administration est présidé par Jean-Pierre Clamadieu depuis 2018.
 
@@ -5554,7 +5397,6 @@ La subvention pour charges d’investissement s’établit quant à elle à 4 53
 (1) LFI et LFR le cas échéant Les emplois sous plafond rémunérés par l’opérateur s’établissent à 1472 ETPT, en baisse de -4 ETPT (-2 ETPT au titre de l’extension en année pleine du schéma d’emplois 2026 (-4 ETP) et -2 ETPT au titre de l’effet du schéma d’emplois 2027 sur le même exercice (-4 ETP)).
 
 <!-- p. 171 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 171 -->
 
 #### OPÉRATEUR TNC - Théâtre national de la Colline
 
@@ -5591,7 +5433,6 @@ Le théâtre dispose d’un contrat d’objectifs et de performance qui couvre l
 La subvention pour charges de service public du programme 131 « Création » s’élève à 10 489 k€ hors mise en réserve, soit une évolution de -91 k€. La subvention pour charges d’investissement s’établit quant à elle à 509 k€, soit une évolution de -51 k€.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -5625,7 +5466,6 @@ Pour assurer ses missions, l’Odéon dispose en permanence de deux lieux : la s
 Par un décret du 27 juin 2024, Julien Gosselin a été nommé directeur du théâtre. Il a pris ses fonctions le 15 juillet 2024 et dispose d’une lettre de mission en date du 5 juillet 2024. Elle s’articule avec un contrat d’objectifs et de performance 2025-2028.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 173 -->
 
 <!-- tableau id=p173-t151 pages=173 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5669,7 +5509,6 @@ La subvention pour charges d’investissement s’établit quant à elle à 495 
 Le schéma d’emplois prévu au PLF 2027 est en revanche neutre.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLF – PAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR TNS - Théâtre national de Strasbourg
 
@@ -5704,7 +5543,6 @@ Caroline Guiela Nguyen est directrice du théâtre depuis le 1er septembre 2023.
 La subvention pour charges de service public du programme 131 « Création » s’élève à 10 816 k€ hors mise en réserve, soit une évolution de -94 k€. La subvention pour charges d’investissement s’établit quant à elle à 454 k€, soit une évolution de -46 k€.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 175 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -5730,7 +5568,6 @@ Le schéma d’emplois prévu au PLF 2027 est neutre.
 # PROGRAMME 361 : Transmission des savoirs et démocratisation de la culture
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5757,7 +5594,6 @@ L’enseignement supérieur culture comprend 97 établissements sous tutelle du 
 La participation de tous les habitants à la vie la culturelle, à tous les âges de la vie, est un objectif prioritaire du ministère. Cette politique se traduit notamment par un ensemble d’actions en faveur de l’éducation artistique et culturelle (EAC) à destination de la jeunesse d’abord dans le cadre scolaire qui concerne la quasi-totalité d’une classe d’âge et permet de viser 100 % des jeunes mais également sur les temps de loisirs et de vacances.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 179 -->
 
 Cette politique repose sur une coopération étroite entre les ministères concernés (Éducation nationale, Agriculture essentiellement) et les collectivités territoriales, afin de garantir à chaque jeune un parcours artistique et culturel cohérent et de qualité.
 
@@ -5784,7 +5620,6 @@ Pour promouvoir la diffusion de la culture scientifique et technique auprès du 
 -Élaborer une feuille de route nationale stratégique pour la CSTI, en lien avec l’ensemble des acteurs portant les différentes initiatives et programmes existants : ministères, des opérateurs nationaux de recherche et de diffusion de la science, établissements d’enseignement supérieur, régions, mais aussi associations et mondes de l’industrie, de la recherche et de l’innovation ;
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLF – PAP – Budget général / Budget annexe -->
 
 -Diffuser largement les connaissances scientifiques et techniques et sensibiliser aux enjeux de société associés, notamment à travers des partenariats éducatifs et l’encouragement aux vocations scientifiques ; -Renforcer le partage de la recherche culturelle avec la société civile, via les sciences participatives et la lutte contre la désinformation ;
 
@@ -5813,7 +5648,6 @@ Pour promouvoir la diffusion de la culture scientifique et technique auprès du 
 ##### INDICATEUR 4.1 : Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- p. 181 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 181 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5849,7 +5683,6 @@ En complément de cette enquête annuelle à 3 ans, une enquête portant sur l�
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -5889,7 +5722,6 @@ Les actions d’EAC soutenues par le ministère bénéficient à un nombre crois
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 183 -->
 
 Précisions méthodologiques
 
@@ -5940,7 +5772,6 @@ L’indicateur résulte donc :
 Source des données : Arpège (logiciel ministériel), OPUS
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -5975,7 +5806,6 @@ Mode de calcul : La fréquentation physique de l’établissement s’entend com
 L’année 2025 a connu une amélioration de la fréquentation par rapport à l’année précédente, en dépit de la fermeture consécutive des espaces de la Cité des enfants et de l’évolution du calendrier d’ouverture et de rénovation du Palais de la découverte. L’année 2027, qui sera marquée par la réouverture du Palais de la découverte à compter du mois de mars, et sera la première année pleine de réouverture de deux espaces de la Cité des enfants, devrait permettre à Universcience de renouer avec des niveaux d’activité importants.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 185 -->
 
 #### INDICATEUR
 
@@ -6022,7 +5852,6 @@ L’indicateur de performance retenu pour Universcience correspond à celui insc
 Sources des données : Universcience
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLF – PAP – Budget général / Budget annexe -->
 
 Mode de calcul :
 
@@ -6035,7 +5864,6 @@ Les subventions liées aux investissements sont exclues du périmètre de calcul
 En 2025, la part des ressources propres est inférieure à l’année précédente, qui avait été marquée par la minoration de la subvention pour charges de service public en cours de gestion. Retraité de cet effet, le taux est similaire à celui de l’année précédente. Malgré l’augmentation tarifaire et les excellentes recettes de mécénat et partenariat obtenues, les années 2024 et 2025 sont des années où la part des ressources propres est plutôt basse, à mettre en relation avec les fermetures phasées des cités des enfants (qui représentent la moitié du public payant de la Cité) et du Palais de la découverte. La réouverture de l’espace 2-6 ans de la Cité des enfants, intervenue en juin 2026, ainsi que celle du Palais de la découverte, prévue en mars 2027 devraient permettre de maintenir un taux supérieur à 20 % pour les années à venir.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 187 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -6076,7 +5904,6 @@ En 2025, la part des ressources propres est inférieure à l’année précéden
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p188-t236 pages=188 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -6135,10 +5962,8 @@ En 2025, la part des ressources propres est inférieure à l’année précéden
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 189 -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -6173,7 +5998,6 @@ En 2025, la part des ressources propres est inférieure à l’année précéden
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 191 -->
 
 <!-- tableau id=p191-t136 pages=191 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -6208,7 +6032,6 @@ Le solde des transferts en ETPT du programme 361 « Transmission des savoirs et 
 - Transferts entrants : 19 ETPT sont transférés depuis le programme 224 « soutien aux politiques du ministère de la Culture » pour le passage d’agents contractuels des écoles de l’ESC du titre 2 vers le titre 3. Par ailleurs, 4 ETP seront transférés en gestion vers le programme 175 au titre de la réouverture du Palais de la Découverte (GP-RMN/US).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -6245,7 +6068,6 @@ Le solde des transferts en ETPT du programme 361 « Transmission des savoirs et 
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 193 -->
 
 ##### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -6273,7 +6095,6 @@ Le solde des transferts en ETPT du programme 361 « Transmission des savoirs et 
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -6303,7 +6124,6 @@ Le solde des transferts en ETPT du programme 361 « Transmission des savoirs et 
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 195 -->
 
 ### Justification par action
 
@@ -6341,7 +6161,6 @@ Le budget 2027 pour l’ESC se caractérise par les priorités suivantes : la co
 La promotion de la diversité sociale et géographique constitue une priorité pour le ministère de la Culture depuis plusieurs années.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLF – PAP – Budget général / Budget annexe -->
 
 L’objectif du ministère consiste à poursuivre ses stratégies de développement de l’information au sein des territoires et des dispositifs d’accompagnement des jeunes en vue de faire connaître les métiers de la culture et de permettre à tous de pouvoir y accéder.
 
@@ -6370,7 +6189,6 @@ Ce dernier axe porte plus précisément sur la gestion des établissements eux-m
 ##### 1 – Soutenir les étudiants de l’enseignement supérieur culturel 2 – Renforcer la capacité d’action des écoles d’art, d’architecture et de paysage 3 – Permettre la mise en œuvre des grands projets d’investissement de ces établissements
 
 <!-- p. 197 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 197 -->
 
 4 – Soutenir le réseau des établissements territoriaux d’enseignement supérieur, en particulier dans le cadre des CPER, en participant au financement des projets d’investissement
 
@@ -6389,7 +6207,6 @@ Les différents types d’aides sont les suivantes :
 - L’aide spécifique allocation annuelle culture (ASAA-C) qui permet de soutenir des étudiants qui ne peuvent prétendre aux bourses sur critères sociaux (reprises d’études, ruptures familiales …) sur décision de la commission sociale des CROUS ;
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLF – PAP – Budget général / Budget annexe -->
 
 - Les bourses complémentaires de mobilité internationale pour les étudiants boursiers ;
 
@@ -6410,7 +6227,6 @@ Dans le domaine des patrimoines, 0,21 M€ en AE=CP sont destinés aux opératio
 En application de la résolution du CNESERAC encourageant l’adhésion des écoles de l’ESC aux regroupements universitaires, le ministère soutient les établissements impliqués dans les politiques de sites, ainsi que leur participation à des laboratoires de recherche à hauteur de 0,8 M€.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 199 -->
 
 ##### II – Financement des écoles nationales de l’enseignement supérieur culture 1 – Financement des écoles de la création
 
@@ -6445,7 +6261,6 @@ Catégorie 32 - Dépenses de fonctionnement : 52,48 M€ en AE et en CP 49,67 M�
 - CNSAD : 5,21 M€
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLF – PAP – Budget général / Budget annexe -->
 
 - CNSMDP : 28,63 M€
 
@@ -6486,7 +6301,6 @@ Catégorie 53 – Dépenses d’investissement : 1,02 M€ en AE et en CP 3,02 M
 En 2027, l’exonération des frais d’inscription pour les étudiants boursiers de l’enseignement supérieur culture sera compensée pour les établissements. Celle-ci doit faire l’objet d’une répartition ultérieure entre l’ensemble des SCSP des écoles de l’ESC.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 201 -->
 
 Le projet Ogesca, transversal à l’ensemble des écoles nationales de l’enseignement supérieur Culture, a pour ambition le déploiement dans toutes les écoles du périmètre de l’ESC d’un outil commun de gestion de scolarité. Ce projet très structurant permettra :
 
@@ -6523,7 +6337,6 @@ En 2027, 1,6 M€ en CP doivent être versés à l’établissement.
 Un schéma directeur a été initié à la suite de problèmes sécuritaires mis en évidence lors d’une commission de sécurité défavorable. Ce SD confi à l’OPPIC entre 2016 et 2017 a permis de définir la nature des travaux nécessaires. Le montant global des travaux a été évalué à 18 M€ en trois phases de cinq ans, soit environ 6 M€ par phase. La mise en conformité du niveau RDC a été réalisée en phase 1. Les phases suivantes concernent les travaux de clos et couvert et d’isolation thermique (couverture et façades) y compris les extractions en toiture depuis les ateliers.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLF – PAP – Budget général / Budget annexe -->
 
 La phase 2 se poursuit en 2027 avec un besoin de 1 M€ en CP. Remise en état de la Villa Arson
 
@@ -6548,7 +6361,6 @@ Par ailleurs, plusieurs opérations, dont certaines sont en cours, nécessiteron
 - Rénovations énergétiques : l’objectif du décret n° 2019-771 du 23 juillet 2019 dit « décret tertiaire » est de Réduire progressivement la consommation énergétique des bâtiments tertiaires de 40 % en 2030 à 50 % en 2040 puis 60 % en 2050 par rapport aux niveaux de 2010. En 2027, le budget dédié sur le programme 361 est de 4,3 M€ en AE et 8,6 M€ en CP qui seront répartis entre les écoles selon le niveau de priorité des travaux à réaliser. Les ENSA-P de Lyon, Paris Val-de-Seine, Strasbourg, et Lille seront notamment concernées.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 203 -->
 
 ##### III – Financement des écoles territoriales de l’enseignement supérieur culture
 
@@ -6573,7 +6385,6 @@ Une partie des crédits est principalement destinée aux formations aux métiers
 - 1 dans le secteur de la marionnette.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLF – PAP – Budget général / Budget annexe -->
 
 1-3 – Conservatoires adossés aux pôles esc : 4,4 M€ en AE et en CP 4,4 M€ en AE et en CP correspondent aux subventions des conservatoires à rayonnement régional (CRR) ou départemental (CRD) adossés à des pôles d’enseignement supérieur du spectacle vivant. 1-4 – Établissements de formation hors esc : 5,4 M€ en AE et en CP
 
@@ -6609,7 +6420,6 @@ Les crédits de l’action 2 du programme 361 s’élèvent en 2026 à 277,81 M�
 - 137,50 M€ en AE et en CP en faveur du Pass Culture (III).
 
 <!-- p. 205 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 205 -->
 
 La baisse des crédits observée sur l’action 2 reflète la diminution tendancielle des besoins du pass Culture, à la suite de la mise en œuvre de la réforme de sa part individuelle en 2025. Toutefois, en 2027, le soutien porté en faveur des politiques de démocratisation et d’éducation artistique et culturelle se poursuit.
 
@@ -6626,7 +6436,6 @@ L’éveil artistique et culturel des tout-petits est une contribution essentiel
 La politique d’éducation artistique et culturelle menée par le ministère de la Culture a pour objectif d’atteindre la généralisation de l’éducation artistique et culturelle pour tous les enfants et les jeunes, sur tous leurs temps de vie et quelle que soit leur situation. Elle permet une évolution des pratiques pédagogiques et éducatives, intégrant des partenariats solides entre enseignants, artistes et acteurs culturels, mais aussi en veillant à une meilleure articulation des arts et de la culture avec l’ensemble du parcours de l’élève et de ses apprentissages, notamment à travers l’apport des pratiques collectives qu’elles soient musicales, théâtrales, chorégraphiques, … Le dispositif « Orchestre à l’école » permet ainsi par exemple aux élèves d’expérimenter une pratique orchestrale. Le ministère de la Culture a engagé avec le ministère de l’Éducation nationale et de la jeunesse un chantier pour favoriser le développement de la danse en milieu scolaire. Les DRAC développent avec les réseaux d’acteurs des territoires des résidences et actions en milieu scolaire s’inscrivant dans le temps long et favorisant la continuité des temps de vie, avec une attention particulière portée, en lien avec les collectivités territoriales, au premier degré. Le ministère de la Culture est également partenaire des enseignements artistiques de la spécialité « Arts » dispensés au lycée en danse, théâtre, arts du cirque, arts de la rue et cinéma.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLF – PAP – Budget général / Budget annexe -->
 
 - Éducation artistique et culturelle hors temps scolaire : 17,49 M€ en AE et en CP
 
@@ -6643,7 +6452,6 @@ Le ministère de la Culture, dans la continuité de la grande cause nationale et
 Pour soutenir l’action des conservatoires en matière de participation à la vie culturelles des enfants et des jeunes, et l’effort de diversification sociale des profils de ses bénéficiaires, les moyens alloués aux établissements classés sur l’action 2 sont maintenus. L’enjeu est notamment de contribuer, en articulation étroite avec les autres acteurs culturels du territoire, à la mise en œuvre de projets d’éducation artistique et culturelle aussi bien dans le cadre scolaire qu’en dehors de ce dernier. L’offre développée par les conservatoires est notamment une excellente alternative pour détourner les jeunes d’une consommation passive des écrans. Cette offre peut également bénéficier à tous les publics, à tous âges de la vie avec le développement de nouvelles disciplines comme de nouvelles propositions en matière de pratiques amateurs, adaptées aux évolutions sociétales.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 207 -->
 
 - Partenariats et contractualisation avec les collectivités territoriales : 10,29 M€ en AE et en CP Le défi de la généralisation de l’EAC implique une mobilisation de l’ensemble des acteurs ministériels, associatifs et des collectivités territoriales et le développement d’actions au plus près des territoires. Les politiques interministérielles conduites avec les ministères chargés de l’Éducation nationale, de la Jeunesse et des Sports, de la Cohésion des territoires, de la Justice, de la Famille, des Solidarités, de l’Agriculture, du Handicap ou de la Santé, du Tourisme intègrent ce même objectif de continuité de l’offre EAC sur tous les temps de la vie. Le ministère de la Culture accompagne dans ce cadre un renforcement du dialogue partenarial avec les associations et fédérations d’élus, notamment par la mise en place des Conseils locaux des territoires pour la culture.
 
@@ -6680,7 +6488,6 @@ Le développement de la politique d’EAC nécessite des ressources humaines pou
 - Le développement de ressources (www.histoiredesarts.fr, #culturecheznous, Lumni, etc.).
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLF – PAP – Budget général / Budget annexe -->
 
 Dépenses de fonctionnement : 3,2 M€ en AE et en CP 3,2 M€ en AE et en CP sont versés aux établissements au titre de la compensation de la gratuité d’accès des enseignants aux établissements culturels patrimoniaux, ce qui contribue également à la formation des acteurs éducatifs dans le cadre de la politique de renforcement de l’éducation artistique et culturelle des jeunes. II. Participation de tous à la vie culturelle : 62,54 M€ en AE et 57,08 M€ en CP
 
@@ -6695,7 +6502,6 @@ Au niveau central, le ministère accompagne les fédérations et les association
 Les conventions de développement culturel avec les collectivités territoriales, en particulier avec les intercommunalités, se poursuivront, ainsi que le déploiement des actions autour du livre. Sur ce point, le déploiement des Contrats départementaux de lecture itinérant (CDLI) renforcera les bibliothèques départementales dans leurs missions d’accompagnement en ingénierie et en formation des bibliothèques rurales.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 209 -->
 
 - Partenariats avec les collectivités territoriales hors EAC et CTL : 7,03 M€ en AE et en CP
 
@@ -6722,7 +6528,6 @@ Mis en place en 2022, ce fonds est reconduit chaque année depuis sa création. 
 Le programme 361 déploie la stratégie ultramarine du ministère de la Culture, validée en 2026, avec pour objectif principal d’accroître la circulation des œuvres et des artistes entre l’outre-mer et l’Hexagone. A ce titre, les territoires d’Outre-mer bénéficient d’un effort particulier, les crédits de fonctionnement et d’intervention consacrés à ces territoires étant préservés prioritairement afin de favoriser leur développement culturel. Le ministère de la Culture finance à parts égales (0,5 M€) avec le ministère chargé des Outre-Mer, le fonds d’aide aux échanges artistiques et culturels pour l’Outre-mer (FEAC). Ce fonds a pour objectif de favoriser la circulation des œuvres et des artistes et de développer les échanges artistiques et culturels ultra-marins. Il apporte également une enveloppe de 0,5 M€ destinée à favoriser les projets de coopération transversale à l’échelle des Outre-mer. Il est partenaire du Pacte de visibilité en faveur des artistes et de la culture ultramarine signé en 2022.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 2 – Politiques en faveur des publics en situation spécifiques : 6,11 M€ en AE et en CP
 
@@ -6747,7 +6552,6 @@ En administration centrale, ces crédits sont destinés :
 - Au fonds de soutien aux arts et traditions populaires dans les Outre-Mer ;
 
 <!-- p. 211 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 211 -->
 
 Au niveau déconcentré, les DRAC/DAC apportent leur soutien aux structures accompagnant les pratiques amateurs à l’instar des théâtres, des associations de proximité, ainsi que des antennes locales des fédérations nationales de pratiques en amateurs et d’éducation populaire.
 
@@ -6772,7 +6576,6 @@ Le ministère de la Culture déploie une stratégie rénovée de numérisation e
 Le ministère s’attache à accompagner les acteurs culturels dans le déploiement d’innovations numériques, en organisant des rencontres et journées de sensibilisation, d’information et de formation, en mutualisant les expertises et les offres de services au besoin. Il développe une vision prospective sur les évolutions des métiers culturels, afin d’accompagner la transition numérique des professionnels des secteurs culturels et de préparer, par ailleurs, la montée en compétence de ses agents. Les DRAC favorisent également l’émergence et le développement de pratiques innovantes et numériques.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 7 – Dépenses d’intervention déconcentrées en investissement, Ateliers Médicis à Clichy-Montfermeil : 14,37 M€ en AE et 8,90 M€ en CP
 
@@ -6793,7 +6596,6 @@ Le programme 361 permet d’assurer le fonctionnement de l’ensemble du disposi
 Depuis sa création, près de 5 millions de jeunes ont bénéficié de la part individuelle, et 4 millions d’élèves ont pu profiter de projets d’éducation artistique et culturelle en temps scolaire sur la seule année 2024-2025 grâce à la part collective.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 213 -->
 
 ##### 2. Subvention pour charges de service public : 26, 38 M€ en AE et en CP
 
@@ -6832,7 +6634,6 @@ S’agissant de la langue française, les actions portées par la DGLFLF visent 
 - Garantir un « droit au français » : recevoir une information et s’exprimer dans sa langue est un droit garanti par la loi, qui vise à protéger la santé et la sécurité des consommateurs, des salariés et des usagers. L’application de ce droit fait l’objet d’une vigilance constante, en lien avec institutions et départements ministériels concernés ;
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLF – PAP – Budget général / Budget annexe -->
 
 - Enrichir et développer la langue française : le dispositif interministériel d’enrichissement de la langue française permet de disposer de termes français pour désigner les réalités scientifiques et techniques contemporaines. Ce faisant, il contribue à maintenir le français comme une grande langue vivante internationale, dans tous les champs du savoir ;
 
@@ -6859,7 +6660,6 @@ S’agissant du plurilinguisme, les actions mises en œuvre par la DGLFLF visent
 - Renforcer chez nos concitoyens le sentiment d’appartenance à la francophonie et nouer de nouvelles solidarités autour d’une langue partagée par plus de 300 millions de locuteurs.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 215 -->
 
 #### ACTION (17,8 %)
 
@@ -6895,7 +6695,6 @@ L’établissement public du Palais de la Découverte et de la Cité des science
 - Offrir à tous les publics les outils de compréhension des enjeux de la recherche scientifique et de l’innovation dans la société et des débats qui y sont liés ;
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLF – PAP – Budget général / Budget annexe -->
 
 - Contribuer à accroître la place de la recherche et de l’innovation dans les médias ; apporter son expertise aux scientifiques et aux chercheurs dans leur activité de diffusion de la recherche en direction du public ;
 
@@ -6916,7 +6715,6 @@ Par ailleurs, le programme 361 verse une subvention pour charges d’investissem
 La recherche culturelle concourt à l’accomplissement des missions fondamentales du ministère de la Culture : connaître, conserver et valoriser les patrimoines pour mieux les transmettre, soutenir et encourager la création, développer et promouvoir l’éducation artistique et culturelle, diffuser la culture au plus grand nombre. Elle est encadrée par une stratégie ministérielle de recherche, pour la période 2023/2027, récemment renouvelée et dont la mise en œuvre opérationnelle a débuté à l’automne 2023. La nouvelle stratégie ministérielle comporte quatre thématiques transversales, qui couvrent les différents champs d’intérêts du ministère : Création, Patrimoines et Innovation ; Transformation numérique et intelligence artificielle ; Développement durable, éco-responsabilité et transition écologique ; Transmissions, territoires, sciences et société. Déclinée en un plan d’actions répondant à des enjeux prioritaires, cette stratégie vise à renforcer la spécificité et la place de la recherche culture parmi les grands domaines de la recherche nationale et a pour objectifs de renforcer la structuration et l’animation de ses réseaux, de mieux accompagner ses acteurs, notamment dans la recherche de financements et de partenariats, et de valoriser ses résultats. Pour sa mise en œuvre, quatre enjeux prioritaires, ont été identifiés : Accompagner et renforcer la structuration de la recherche dans l’enseignement supérieur culture (ESC) ; Promouvoir et valoriser la recherche et l’innovation pour la culture ; Ancrer la recherche culturelle dans l’espace européen et international de la recherche ; Développer le dialogue entre recherche, culture et société.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 217 -->
 
 ##### 1. La recherche en faveur des patrimoines
 
@@ -6931,7 +6729,6 @@ Ces crédits sont attribués en subvention pour charge de service public à l’
 Ces crédits sont attribués en subvention pour charge de service public aux écoles nationales supérieures d’architecture (ENSA) afin de poursuivre le soutien accordé par le ministère de la Culture aux unités de recherche des écoles et de dynamiser la recherche relative à l’amélioration du cadre de vie, au devenir des villes et aux enjeux du développement durable. Le soutien renforcé aux unités de recherche et les chaires partenariales en lien avec le développement du statut d’enseignant chercheur sera poursuivi en 2024. La diffusion de la recherche produite dans les laboratoires de ces écoles sera encouragée à travers un financement augmenté de colloques et de publications de la revue « les cahiers de la recherche architecturale, urbaine et paysagère ».
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Recherche en conservation et restauration : 1,75 M€ en AE et en CP
 
@@ -6946,7 +6743,6 @@ Le CICRP assure des missions de service public contribuant à la connaissance, l
 Ces crédits sont alloués en subvention pour charge de service public à l’Institut national de recherches archéologiques préventives (INRAP) afin de soutenir ses actions et ses projets collectifs de recherche, ses publications ainsi que sa participation aux unités mixtes de recherche du CNRS. Recherche en patrimoine archéologique, ethnographique et inventaire : 0,7 M€ en AE et en CP
 
 <!-- p. 219 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 219 -->
 
 ###### Crédits de fonctionnement :
 
@@ -6971,7 +6767,6 @@ Dépenses d’intervention : 1,49 M€ en AE et en CP Ces crédits se répartiss
 - Les activités de recherche du laboratoire STMS de l’Ircam. Fondé par Pierre Boulez, l’Institut de recherche et coordination acoustique/musique (IRCAM) est l’un des plus grands centres de recherche publique au monde consacré à la création musicale et à la recherche scientifique, à la pointe des innovations scientifiques et technologiques dans les domaines de la musique et du son. L’IRCAM développe ses missions selon trois axes principaux – création, recherche et transmission – autour de résidences de compositeurs, d’une saison parisienne, d’un festival, de tournées en France et à l’étranger. Partenaire de nombreuses universités et entreprises internationales, ses recherches couvrent un spectre très large : acoustique, traitement du signal, informatique (langages, temps réel, bases de données, interfaces homme – machine), musicologie, cognition musicale. Ces travaux trouvent des applications dans d’autres domaines artistiques comme le multimédia, les arts plastiques ou le spectacle vivant, ainsi que des débouchés industriels (industries culturelles, télécommunications, informatique, automobile et transports) ;
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLF – PAP – Budget général / Budget annexe -->
 
 - Des projets de recherche coconstruits entre des laboratoires de recherche et des acteurs issus du milieu professionnel de création artistique ;
 
@@ -6984,7 +6779,6 @@ Dépenses d’intervention : 1,49 M€ en AE et en CP Ces crédits se répartiss
 Les recherches menées et soutenues par le ministère de la Culture et ses opérateurs se caractérisent par une interdisciplinarité affirmée – convoquant les sciences humaines et sociales comme les sciences et technologies – et par une grande variété de sujets, d’objets, de techniques et de méthodes. Elles reposent sur une interaction constante entre les pratiques et recherches professionnelles menées au sein des institutions et la recherche académique et concernent tous les domaines d’intervention du ministère : de la recherche en faveur des patrimoines, matériels et immatériels, à la recherche architecturale, urbaine et paysagère ; de la recherche en création et en design à la recherche sur les médias et en relation avec les industries culturelles et créatives ; de la recherche sur les pratiques linguistiques et sur les technologies de la langue à la recherche sur les nouvelles pratiques culturelles et les sciences participatives. La coordination de ces recherches transversales permet de concrétiser des opérations de valorisation des résultats (Culture et Recherche, participation à la Nuit européenne des chercheurs, participation à la Fête de la Science) et de renforcer les collaborations avec les acteurs de la communauté scientifique nationale, comme les universités et les grands organismes de recherche au premier plan rang desquels le CNRS (accord-cadre existant depuis 1992 et concourant au développement de programmes de recherche), le CEA, le Muséum national d’histoire naturelle (MNHN), l’Institut national de recherche en informatique et en automatique (INRIA) ou encore l’Institut national des études démographiques (INED). Des appels à projets de recherche structurants soutenus par le programme participent au renforcement des réseaux de partenaires, comme les appels à projets « Recherche dans les écoles supérieures d’art et de design », « Recherche en théâtre, cirque, marionnette, arts de la rues, mime, art du geste » ou encore « Recherche dans l’enseignement supérieur musique ». Cette structuration s’appuie également sur les programmes nationaux de l’agence nationale de recherche (ANR) et sur les projets issus du Programme Investissement d’Avenir (PIA) dans le cadre du Plan France 2030 dont notamment le Programme Équipement prioritaire de recherche (PEPR) sur les Industries Culturelles et Créatives. Ces recherches participent à la construction et au soutien de pôles d’excellence répartis sur le territoire national reposant notamment sur une mobilisation d’expertises nationales et internationales. La capacité du ministère à les pérenniser s’est notamment traduite par l’accord-cadre entre le ministère et le CNRS qui a été renouvelé pour une durée de cinq ans à compter du 1er janvier 2026. A ce titre, les collaborations n’ont jamais été aussi nombreuses et les résultats scientifiques aussi importants (chantier Notre-Dame, Synchrotron, cellule Vitrail). Les recherches menées grâce au financement de cette action transversale contribuent fortement à la détermination des politiques publiques, notamment dans les domaines de l’économie, de la sociologie et des dimensions territoriales de la culture. Les recherches transversales permettent aussi d’identifier et d’explorer des questions relatives aux nouvelles pratiques culturelles, aux industries culturelles, aux besoins en statistiques ou de mettre en place des méthodes adaptées aux besoins de nouvelles enquêtes : pratiques culturelles des Français, analyses territoriales, usages numériques, étude des publics des établissements.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 221 -->
 
 ##### Dépenses d’intervention : 3,29 M€ en AE et 2,73 M€ en CP
 
@@ -7017,7 +6811,6 @@ La CSTI fait partie de la culture au sens large. Elle répond à des enjeux soci
 Ces crédits permettront de soutenir, d’une part, des projets transversaux s’inscrivant dans le domaine des programmes de recherche transdisciplinaires, sur la base des enjeux d’intérêt majeur (patrimoine immatériel, IA, transitions écologique et sociétale) portés par le ministère de la Culture. Le lancement de programmes de recherche favorisant la participation de la société civile sera une priorité, en s’appuyant notamment sur le réseau Particip ’Arc ou d’autres réseaux.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7080,7 +6873,6 @@ Ces crédits permettront de soutenir, d’une part, des projets transversaux s�
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 223 -->
 
 La part de SCSP inscrite au programme et non ventilée à ce stade vers des opérateurs correspond à la mesure de compensation de l’exonération des frais de scolarité dans les établissements de l’ESC, dont la ventilation par école sera déterminée en gestion 2027. Elle est également expliquée par des compléments de subvention accordés en gestion, dont les montants peuvent varier (compensation de la gratuit d’accès des enseignants aux établissements culturels patrimoniaux par exemple).
 
@@ -7109,7 +6901,6 @@ La part de SCSP inscrite au programme et non ventilée à ce stade vers des opé
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLF – PAP – Budget général / Budget annexe -->
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
@@ -7131,7 +6922,6 @@ La part de SCSP inscrite au programme et non ventilée à ce stade vers des opé
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 225 -->
 
 ## Opérateurs
 
@@ -7170,7 +6960,6 @@ Après avoir célébré ses 40 ans en 2026, le CNAC travaillera à l’élaborat
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLF – PAP – Budget général / Budget annexe -->
 
 Pour le PLF 2027, la SCSP est en augmentation de 1,65 k€ au titre de la compensation de l’inflation. La SCI est en baisse de -108,61 k€ par rapport à la LFI 2026.
 
@@ -7202,7 +6991,6 @@ Le Conservatoire national supérieur d’art dramatique (CNSAD) est un établiss
 Sandy Ouvrier a été nommée directrice de l’établissement à compter du 1er juillet 2023 par arrêté ministériel pour un premier mandat de trois ans, puis renouvelée pour un deuxième mandat à compter du 1er juillet 2026. Elle dispose d’une lettre de mission depuis le 5 février 2024. Une nouvelle lettre de mission doit être élaborée pour son deuxième mandat. Un contrat d’objectifs et de performance, couvrant la période 2024-2027, a été adopté par le conseil d’administration de l’établissement le 29 novembre 2024. La présidence du conservatoire est assurée par Anne Loiret depuis le 22 août 2021.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 227 -->
 
 ##### Perspectives 2027
 
@@ -7233,7 +7021,6 @@ Pour le PLF 2027, la subvention pour charge de service public est en augmentatio
 - 17 k€ au titre du déploiement de la protection sociale complémentaire. La subvention pour charge d’investissement quant à elle est en baisse de -133 k€.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -7269,7 +7056,6 @@ Un contrat d’objectifs et de performance couvrant la période 2021-2026 a ét�
 Le CNSMDL engagera en septembre 2027 les travaux relatifs à la première phase de son projet immobilier de campus artistique, visant à la construction d’une salle modulable de création et de représentation permettant d’accueillir un orchestre symphonique et de monter opéras et ballets. La livraison de ce nouvel équipement est prévue en septembre 2029.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 229 -->
 
 Par ailleurs, le CNSMDL contribue avec le CNSMDP aux travaux d’élaboration du cadre de gestion du personnel pédagogique des deux conservatoires conduits par la tutelle. Après la parution de l’arrêté du 22 juillet 2025 fixant les fonctions et modes de recrutement du personnel pédagogique, un décret fixant le temps de travail de ce personnel est en cours d’élaboration et viendra compléter ce cadre de gestion.
 
@@ -7317,7 +7103,6 @@ Au PLF 2027, la subvention pour charge de service public est en augmentation de 
 (1) LFI et LFR le cas échéant Au PLF 2027, les emplois sous plafond rémunérés par l’établissement s’établissent à 205 ETPT soit une baisse de -0,5 ETPT due à l’impact en année pleine du schéma d’emplois 2026. Le schéma d’emplois pour 2027 est neutre.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLF – PAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR CNSMD Paris - Conservatoire national supérieur de musique et de danse de Paris
 
@@ -7356,7 +7141,6 @@ Par ailleurs, le CNSMDP contribue avec le CNSMDL aux travaux d’élaboration du
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 231 -->
 
 Au PLF 2027, la subvention pour charge de service public est en augmentation de :
 
@@ -7397,7 +7181,6 @@ Les emplois rémunérés par l’État s’établissent à 92 ETPT. Le schéma d
 L’École du Louvre est un établissement public national à caractère administratif, d’enseignement supérieur, placé sous la tutelle du ministre de la Culture. Elle est l’école nationale de référence en matière d’histoire de l’art et de patrimoine au sens large. Institué dans sa forme juridique actuelle par le décret n° 97-1085 du 25 novembre 1997 relatif à l’École du Louvre, l’établissement existe depuis le décret du 24 janvier 1882 portant sur l’organisation et l’administration des musées, en tant que lieu national de formation des administrateurs et des conservateurs de l’État, dans le cadre de la politique pédagogique défendue par Jules Ferry.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLF – PAP – Budget général / Budget annexe -->
 
 Elle accueille depuis sa création deux publics distincts : des étudiants (2 178 en 2025) et des auditeurs (15 033 en 2025) et démontre depuis toujours une adaptabilité à son temps. Elle propose par exemple, dès 1927, le premier enseignement au monde traitant de muséologie. Elle est présente depuis 1978 en régions et à ce jour dans 22 villes, par le biais de partenariats avec des institutions locales.
 
@@ -7416,7 +7199,6 @@ En 2026, l’UNESCO a lancé une nouvelle chaire « Biens sensibles, recherche d
 L’année 2027 sera l’occasion de poursuivre la politique de recherche particulièrement réamorcée depuis la création, en 2022 dans le cadre du projet « École du Louvre 2021-2022 », d’un centre de recherche (dont les statuts ont été renouvelés en juillet 2026 par les instances concernées). Cela continuera de se traduire notamment par l’accueil de chercheurs au sein de l’entité de recherche mais également l’organisation collective de colloques et journées d’étude notamment en lien avec d’autres partenaires des champs patrimoniaux et culturels.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 233 -->
 
 L’année 2027 sera également consacrée au déploiement d’un nouvel outil informatique interne (le « SI Scolarité » devant permettre l’amélioration des processus et une meilleure efficacité de l’environnement numérique de travail des élèves mais aussi des auditeurs, sur lequel l’École, pilote pour la mise en place de ce dispositif, travaille depuis déjà plusieurs années.
 
@@ -7465,7 +7247,6 @@ La subvention pour charge d’investissement quant à elle est en baisse de -128
 Le schéma d’emplois est neutre.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLF – PAP – Budget général / Budget annexe -->
 
 Les emplois hors plafond sont en reconduction de la LFI 2026.
 
@@ -7490,7 +7271,6 @@ Elles accueillent environ 20 000 étudiants. Leurs missions sont inscrites dans 
 Les ENSA-P participent activement aux politiques de site par leur participation à des programmes innovants lancés par le ministère chargé de l’enseignement supérieur tels que les PIA ou les I-SITE, et pour certaines d’entre elles par leur participation active aux stratégies de regroupement universitaire.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 235 -->
 
 Les écoles d’architecture sont également des acteurs scientifiques et économiques des territoires mettant en œuvre la stratégie nationale pour l’architecture et la stratégie nationale pour le patrimoine, en favorisant les rapprochements formation-recherche-métiers, en adaptant leur formation pour relever les défis sociétaux et en apportant leur expertise aux collectivités territoriales.
 
@@ -7515,7 +7295,6 @@ S’agissant de la politique immobilière, les principaux projets en cours conce
 - Les projets de rénovation énergétique des ENSA de Lyon, Lille, Strasbourg et Paris-Val-de-Seine.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p236-t151 pages=236 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -7556,7 +7335,6 @@ Pour le PLF 2027, les subventions pour charge de service public sont en augmenta
 Les subventions pour charge d’investissement sont quant à elles en baisse de -1,38 M€.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 237 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -7599,7 +7377,6 @@ Les écoles nationales supérieures d’art en région regroupent 7 établisseme
 L’École nationale supérieure de la Photographie d’Arles (ENSP) est placée sous la direction de Véronique Souben depuis le 1er octobre 2023, et sous la présidence de Bruno Patino depuis le 7 juin 2026. La directrice a été reconduite pour un deuxième mandat qui prend effet le 8 septembre 2026.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLF – PAP – Budget général / Budget annexe -->
 
 Florence Gendrier a été nommée directrice de l’École nationale supérieure d’Art de Bourges par arrêté du 15 mars 2024. Cet établissement est présidé par Jérôme Montchal depuis le 19 janvier 2024. Le mandat de la directrice arrive à échéance le 14 mars 2027 et celui du président du CA (ainsi que celui des personnalités qualifiées) le 18 janvier 2027.
 
@@ -7640,7 +7417,6 @@ Les SCSP sont en augmentation de :
 - 9 k€ au titre de la compensation de l’inflation ;
 
 <!-- p. 239 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 239 -->
 
 - 55 k€ au titre du déploiement de la protection sociale complémentaire ;
 
@@ -7683,7 +7459,6 @@ Cet établissement d’enseignement supérieur a pour mission la formation artis
 L’établissement est dirigé par Emmanuel Tibloux depuis le 3 juillet 2018. Son troisième mandat, initié le 12 juin 2024 s’inscrit dans les orientations fixées par une lettre de mission du 10 mars 2025. C’est également dans ce cadre que s’inscrit le COP 2025-2029, adopté en conseil d’administration en octobre 2025.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLF – PAP – Budget général / Budget annexe -->
 
 Le conseil d’administration de l’établissement est placé sous la présidence d’Hervé Digne depuis septembre 2023.
 
@@ -7738,7 +7513,6 @@ La SCI est quant à elle en augmentation de 82 k€ au titre de la mise en œuvr
 (1) LFI et LFR le cas échéant
 
 <!-- p. 241 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 241 -->
 
 Au PLF 2027, les emplois sous plafond rémunérés par l’établissement s’établissent à 151 ETPT soit une baisse de -1 ETPT, relatif à l’effet en année pleine du schéma d’emplois de 2026. Le schéma d’emplois est quant à lui neutre pour 2027.
 
@@ -7781,7 +7555,6 @@ La première phase des travaux dans les cours devrait débuter à l’été 2027
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLF – PAP – Budget général / Budget annexe -->
 
 La SCSP est en augmentation de :
 
@@ -7820,7 +7593,6 @@ Les emplois rémunérés par l’État sont reconduits à hauteur de 97 ETPT.
 L’École nationale supérieure de création industrielle (ENSCI) est un établissement public industriel et commercial en vertu du décret n° 2013-291 du 5 avril 2013. Cet établissement d’enseignement supérieur a pour mission d’assurer, à l’occasion d’activités de production, la formation et la recherche dans les domaines du design, de la création en arts plastiques et de la création industrielle et de dispenser, en liaison avec les milieux professionnels, une formation initiale et continue dans les domaines de la conception de produits et services. Il apporte à ses élèves des savoir-faire et des connaissances scientifiques, techniques, culturelles, humaines et sociales. Il délivre des diplômes qui lui sont propres et peut être autorisé à délivrer des diplômes nationaux de l’enseignement supérieur.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 243 -->
 
 Il contribue aux plans national, européen et international à la promotion et à la diffusion dans l’économie et la société des pratiques de design, en particulier dans les entreprises industrielles et les services. Il fait à ce titre l’objet d’une tutelle conjointe avec le Conseil général de l’économie.
 
@@ -7862,7 +7634,6 @@ La SCSP est en augmentation de 8 k€ au titre de la compensation de l’inflati
 La SCI quant à elle est en baisse de -246 k€.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -7892,7 +7663,6 @@ Elle met en œuvre des actions de formation professionnelle à destination des p
 Elle promeut et diffuse la culture cinématographique et audiovisuelle ainsi que la recherche théorique, artistique et technique dans les domaines de l’image et du son, par la coopération avec des établissements français ou étrangers ayant un objet similaire ou connexe, et par la diffusion des œuvres et documents audiovisuels réalisés dans le cadre de l’activité pédagogique de La Fémis. Les différentes formations proposées à l’École concernent chaque année plus de 450 stagiaires et étudiants, français et internationaux.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 245 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -7913,7 +7683,6 @@ L’école réaffirmera aussi son engagement en faveur de la diversité et de l�
 Enfin, la gouvernance et la gestion poursuivront leur modernisation afin de consolider le modèle économique, développer les ressources propres et doter l’établissement des outils nécessaires à un pilotage renforcé et à un dialogue social de qualité.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p246-t151 pages=246 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -7953,7 +7722,6 @@ L’ENSMIS est financée par le Centre national du cinéma et de l’image anim�
 (1) LFI et LFR le cas échéant En PLF 2027, le plafond des emplois rémunérés par l’établissement s’établit à 69 ETPT, en reconduction par rapport à 2026. Le schéma d’emplois est neutre.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 247 -->
 
 #### OPÉRATEUR INP - Institut national du patrimoine
 
@@ -7976,7 +7744,6 @@ Le grade de master pour le diplôme de restaurateur du patrimoine a été renouv
 Le catalogue de formation continue est actualisé, à la fois dans les modalités de formation (notamment le développement de l’offre numérique et de l’offre sur mesure proposée aux institutions) et dans les thématiques, afin de s’adapter aux besoins des professionnels et des acteurs du patrimoine dans les métiers de la conservation, de la médiation et de la restauration. Par ailleurs, l’Inp mène actuellement un projet de création de session de formation à la sûreté dans les établissements patrimoniaux, en collaboration avec la direction générale des patrimoines et de l’architecture (DGPA). L’année 2027 en verra le déploiement sur l’ensemble du territoire.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLF – PAP – Budget général / Budget annexe -->
 
 Les coopérations internationales se poursuivront dans le cadre de la stratégie internationale de l’établissement : outre les partenariats européens (en particulier Grèce et Italie), la mise en œuvre ou le dépôt de projets à financements européens, les actions de l’Inp en matière de formation et d’expertise se déploieront sur la Chine, le Caucase et le Proche et Moyen-Orient (notamment Arabie Saoudite, Arménie, Jordanie, Liban, Syrie), l’Afrique de l’Ouest, le Nigéria ainsi qu’en Ouzbékistan et en Ukraine. L’ambitieux programme pluriannuel de formation pour les professionnels du patrimoine relevant du département de la culture et du tourisme de l’Émirat d’Abou Dabi, lancé en 2024, se poursuivra avec la deuxième session (MuseoPro 2).
 
@@ -8005,7 +7772,6 @@ Pour le PLF 2027, la subvention pour charge de service public est en augmentatio
 La subvention pour charge d’investissement est en baisse de -51 k€ par rapport à la LFI 2026.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 249 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -8039,7 +7805,6 @@ Le dispositif s’articule aujourd’hui autour de deux volets :
 - une part dite individuelle, accessible à tous les jeunes à partir 17 ans qui se voient attribuer un crédit, pour accéder à toutes leurs envies de culture. Ce volet est financé par le ministère de la Culture ;
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLF – PAP – Budget général / Budget annexe -->
 
 - une part dite collective, qui permet de financer des activités d’éducation artistique et culturelle dans le cadre scolaire par tous les élèves de la 6e à la terminale. Ce volet est financé par le ministère de l’Éducation nationale, de l’Enseignement supérieur et de la Recherche, le ministère de l’Agriculture et de la Souveraineté alimentaire et le ministère des Armées et le Secrétariat à la Mer. Le ministère de la Culture finance par ailleurs l’ensemble des coûts de fonctionnement et de gestion du dispositif, pour ses deux volets.
 
@@ -8077,7 +7842,6 @@ Le pass Culture poursuit ses objectifs de soutien à la découverte et la divers
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 251 -->
 
 Du fait de sa transformation en opérateur, les subventions du programme 361 sont dorénavant scindés en une subvention pour charges de services public, destinée à couvrir les coûts de structure et une subvention permettant de couvrir les besoins en crédit d’intervention. Si la LFI 2026 présente l’ensemble des dotations sur une seule ligne à hauteur de 157 500 000 €, à format constant 2027, ce montant se décomposerait de la sorte :
 
@@ -8111,7 +7875,6 @@ En 2027, la SCSP est en baisse de 224 k€ et les dépenses d’intervention de 
 L’établissement public du Palais de la découverte et de la Cité des sciences et de l’industrie (EPPDCSI), dit Universcience, est un établissement public à caractère industriel et commercial (EPIC) créé le 1er janvier 2010 par décret n° 2009-1491 du 3 décembre 2009. La tutelle principale d’Universcience est assurée par le ministère de la Culture, en lien avec le ministère de l’Enseignement supérieur et de la Recherche (MESR). Universcience est rattaché au programme 361. L’établissement, qui accueillait avant crise sanitaire près de 3 millions de visiteurs par an, est le plus grand établissement national en matière de culture scientifique, technique et industrielle (CSTI), qu’il a pour mission de rendre accessible à tous. Conçue en étroite collaboration avec les chercheurs, enrichie par la médiation humaine, l’offre culturelle déployée à Paris, sur chacun de ses deux sites, mais aussi en région et à l’international, ainsi que via son média numérique le Blob, s’adresse à tous les publics.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -8132,7 +7895,6 @@ Enfin, l’activité hors les murs continuera de contribuer au rayonnement d’U
 Après la contre-expertise rendue par les services du secrétariat général pour l’investissement, les études préalables du projet de rénovation de la Cité des sciences et de l’industrie se poursuivront, avec la recherche d’une rénovation plus frugale en termes économique et écologique. La rénovation de la Cité des Sciences et de l’Industrie se poursuivra grâce à l’accompagnement financier du ministère de la Culture.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 253 -->
 
 <!-- tableau id=p253-t204 pages=253 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -8168,7 +7930,6 @@ La subvention pour charge d’investissement quant à elle est en augmentation d
 Un transfert de 0,9 M€ sera opéré en gestion 2027 au titre de la contribution forfaitaire aux charges du palais de la Découverte vers le programme 175 qui porte les crédits de la Réunion des musées nationaux – Grand Palais ainsi que 135 k€ au titre de la masse salariale de 2 ETP transférés.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -8194,7 +7955,6 @@ Un transfert de +4 ETPT d’Universcience vers GPRmn sera réalisé en gestion 2
 # PROGRAMME 224 : Soutien aux politiques du ministère de la culture
 
 <!-- p. 256 -->
-<!-- entete-page: 256 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -8229,7 +7989,6 @@ Le guide d’orientation et d’inspiration pour la transition écologique de la
 L’engagement du ministère se traduit par les labels Diversité et Égalité professionnelle obtenus dès 2017. Le ministère accompagne aussi les établissements publics sous sa tutelle dans leurs démarches de labellisation. Il dispose d’un Plan triennal d’égalité professionnelle femmes - hommes renouvelé en 2026 qui a formulé de nouvelles mesures déclinées dans 6 axes, dont 2 relatifs à la gouvernance et à la santé.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 257 -->
 
 Depuis 2023, le ministère est à la tête du classement des départements ministériels, avec un score à l’Index égalité de 95/100. Il édite un observatoire annuel de l’égalité entre les femmes et les hommes dans la culture et la communication et mobilise les enjeux d’égalité dans son périmètre d’action.
 
@@ -8260,7 +8019,6 @@ Le ministère agit en faveur de l’inclusion des personnes en situation de hand
 Plus de 73 000 dossiers ont été déposés en ligne en 2025 avec un taux de satisfaction de 84 %, témoignant de l’adhésion des usagers à ce mode de dépôt de dossier. La priorité est désormais donnée à la dématérialisation de l’instruction métier et financière. Une solution d’instruction des subventions centralisant les données et limitant les ruptures de dématérialisation entre les outils existants a été conçue et est progressivement déployée sur l’ensemble du territoire. La mise en place d’une infrastructure de la donnée, du Système d’Information BILletterie (SIBIL) et d’une solution de datavisualisation (VIDOC) permettent de mieux comprendre les comportements et pratiques culturelles et de piloter plus efficacement l’action publique. En matière immobilière, le ministère poursuit une utilisation optimisée de l’occupation de ses locaux et un programme continu de gros entretien. Les opérations en découlant s’inscrivent dans la stratégie définie dans le SPSI ministériel 2024-2028.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLF – PAP – Budget général / Budget annexe -->
 
 ##### La stratégie d’archivage numérique de l’administration centrale se poursuit à des fins de sobriété et de préservation des données stratégiques.
 
@@ -8287,7 +8045,6 @@ Le schéma d’emplois est de +6 ETP, comptant la réinternalisation de 15 emplo
 ##### INDICATEUR 1.3 : Index égalité professionnelle
 
 <!-- p. 259 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 259 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -8328,7 +8085,6 @@ Le calcul de la parité est réalisé en tenant compte du nombre de femmes nomm�
 La loi du 19 juillet 2023 visant à renforcer l’accès des femmes aux responsabilités dans la fonction publique a instauré un index de l’égalité professionnelle. Deux décrets du 5 décembre 2023 précisent les indicateurs à calculer et la pondération de chacun d’entre eux, d’une part, pour les ministères et, d’autre part, pour les établissements publics. La cible de 50 % correspond à une cible de parité que le ministère de la Culture vise dès 2027. Cette cible est réaliste notamment au regard du score obtenu à l’index égalité
 
 <!-- p. 260 -->
-<!-- entete-page: 260 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR transversal *
 
@@ -8392,14 +8148,12 @@ A noter : le score obtenu à l’égalité professionnelle en 2025 est de 95.
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 261 -->
 
 ##### JUSTIFICATION DES CIBLES
 
 Le score obtenu par le ministère de la Culture en 2025 est supérieur au score moyen constaté dans la fonction publique d’État. Il entend poursuivre ses efforts pour atteindre un score maximal de 99/100, notamment en axant sa réflexion sur les rémunérations des femmes en situation d’encadrement
 
 <!-- p. 262 -->
-<!-- entete-page: 262 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -8432,7 +8186,6 @@ Le score obtenu par le ministère de la Culture en 2025 est supérieur au score 
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 263 -->
 
 <!-- tableau id=p263-t236 pages=263 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -8495,10 +8248,8 @@ Le score obtenu par le ministère de la Culture en 2025 est supérieur au score 
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 265 -->
 
 ## Justification au premier euro
 
@@ -8545,7 +8296,6 @@ Le score obtenu par le ministère de la Culture en 2025 est supérieur au score 
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p266-t247 pages=266 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -8587,7 +8337,6 @@ Le solde des transferts concernant le programme 224 « Soutien aux politiques du
 - -2 520 € en AE et en CP transférés au programme 131 « Création » au titre de la revalorisation du socle indemnitaire des attachés ;
 
 <!-- p. 267 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 267 -->
 
 - -83 593 € en AE et en CP transférés au programme 175 « Patrimoines » au titre de la revalorisation du socle indemnitaire des attachés ;
 
@@ -8631,7 +8380,6 @@ Le solde des transferts concernant le programme 224 « Soutien aux politiques du
 La totalité des emplois et crédits de titre 2 du ministère est regroupée sur le seul programme 224 « Soutien aux politiques du ministère de la culture » et sur la seule action 07 « Fonctions de soutien du ministère ».
 
 <!-- p. 268 -->
-<!-- entete-page: 268 PLF – PAP – Budget général / Budget annexe -->
 
 Le plafond d’emploi du ministère s’établit pour 2027 à 8 867 ETPT, en baisse de -59 ETPT par rapport au plafond d’emplois autorisé en loi de finances initiale pour 2026. Cette variation résulte des opérations suivantes :
 
@@ -8677,7 +8425,6 @@ Les prévisions d’entrées sont établies sur la base des entrées constatées
 Le ministère de la culture prévoit une réalisation moyenne des entrées au mois de juin, sauf pour la filière technique et enseignement laquelle est prévue pour le mois de juillet en raison des dates de concours plus tardives. Du point de vue des sorties, celles-ci sont prévues en moyenne début du mois de juin également, sauf pour la filière technique et enseignement, laquelle est prévue pour le mois de juillet.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 269 -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -8729,7 +8476,6 @@ La rubrique « autres » regroupe les services à compétence nationale, les arc
 La méthode de calcul des dépenses (du titre 2 et du hors titre 2) a été révisée afin d’assurer une cohérence avec les données d’exécution.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p270-t151 pages=270 -->
 - **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -8799,7 +8545,6 @@ A périmètre constant, sans tenir compte du solde des transferts, ce montant es
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 271 -->
 
 La ligne « Socle d’exécution 2026 retraitée » correspondant au socle des dépenses de personnel de l’année 2026 est estimée à 544 211 509 €. Il s’agit du montant de la prévision d’exécution de l’année 2026 (556 437 903 €) retraitée :
 
@@ -8831,7 +8576,6 @@ La ligne « Rebasage des dépenses atypiques-hors GIPA » reprend les rubriques 
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p272-t252 pages=272 -->
 - **Titre** : MESURES CATEGORIELLES
@@ -8867,14 +8611,12 @@ Le financement des mesures catégorielles en faveur des agents du ministère de 
 - un plan de repyramidage en faveur des adjoints d’accueil, de surveillance et de magasinage (AASM) et des adjoints administratifs (20 k€).
 
 <!-- p. 273 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 273 -->
 
 ##### ACTION SOCIALE - HORS TITRE 2
 
 Les dépenses hors titre 2 de l’action sociale sont détaillées dans la justification au premier euro du programme 224 hors titre 2.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -8910,7 +8652,6 @@ Les dépenses hors titre 2 de l’action sociale sont détaillées dans la justi
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 275 -->
 
 ### Justification par action
 
@@ -8943,7 +8684,6 @@ A cet effet, il s’appuie sur des structures qui orientent et conseillent les a
 Le ministère poursuit ses actions avec le continent africain, notamment dans le cadre des initiatives d’apaisement des mémoires et de l’agenda transformationnel portés par le Président de la République.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 PLF – PAP – Budget général / Budget annexe -->
 
 Le ministère est membre fondateur du GIP Maison des mondes africains (MansA), projet pluridisciplinaire visant à renforcer et faire vivre les liens culturels et créatifs entre la France, le continent africain et les diasporas.
 
@@ -8982,7 +8722,6 @@ Elle comprend également la masse salariale en titre 2 de l’ensemble du minist
 Les moyens de fonctionnement des DRAC et des DAC (sauf crédits formations métiers et crédits liés aux spécificités des services) sont depuis 2017 pour les DRAC et la DAC Martinique, et depuis 2020 pour les autres DAC, gérés sur le BOP interministériel du programme 354 « Administration territoriale de l’État ».
 
 <!-- p. 277 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 277 -->
 
 Les crédits hors titre 2 de l’action 7 sont des dépenses contraintes et obligatoires car relevant essentiellement d’obligations réglementaires ou contractuelles (baux, impôts et taxes, assurance, marchés de fonctionnement ou d’investissement).
 
@@ -9011,7 +8750,6 @@ En application de la loi n° 2005-102 du 11 février 2005, le ministère effectu
 Les dépenses de l’action sociale subventionnent également les associations du personnel de la culture. Une réflexion est en cours sur la stratégie globale et le rôle des associations, avec des premiers axes d’action en 2027. Le budget de l’action sociale inclut également des actions en vue de faciliter la conciliation vie privée et vie professionnelle notamment la garde d’enfants avec la mise en place d’un dispositif de réservation de places en crèche pleinement opérationnel depuis janvier 2025 et en progression pour les années à venir, ainsi que le déploiement d’une convention de mise à disposition d’assistants sociaux au bénéfice des services et agents situés en région. Par ailleurs, une réflexion est en cours afin de mieux cibler les prestations sociales au regard des besoins et des attentes des agents, avec des premières propositions début d’année 2027.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 PLF – PAP – Budget général / Budget annexe -->
 
 Enfin, les crédits d’action sociale portent le financement d’actions menées en faveur de la sécurité au travail. Outre les dépenses liées à la médecine statutaire et de prévention, le ministère a renforcé les dispositifs d’écoute et de signalement existants pour améliorer la santé et les conditions de travail des agents. Le ministère met également en œuvre un baromètre social afin d’assurer les meilleures conditions pour les agents.
 
@@ -9032,7 +8770,6 @@ Cet objectif stratégique adresse les enjeux de design d’expérience utilisate
 Premier ministère ayant obtenu la labellisation « Numérique responsable » en 2024, le ministère de la Culture continue de décliner son plan d’action de sobriété numérique en intégrant en 2026 le respect du référentiel général d’écoconception de services numériques (RGESN) dans l’élaboration de ses nouveaux produits numériques. Le label a été renouvelé en 2026.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 279 -->
 
 - Des données culturelles valorisées Cet objectif adresse les enjeux de connaissance, de valorisation et de diffusion de la donnée.
 
@@ -9053,7 +8790,6 @@ Ces crédits permettent au Département des études, de la prospective, des stat
 Outre la production de connaissances utiles aux décideurs publics, ces opérations contribuent à la structuration d’un champ académique autour des questions culturelles en alimentant les sciences sociales avec des projets mobilisateurs de recherche. Le ministère de la Culture, via le DEPS, soutient et pilote des projets de recherche dont il est coproducteur. Cette démarche permet d’accompagner le renouvellement des questionnements scientifiques sur les enjeux suivis par le ministère et de renforcer les liens entre recherche académique et action publique. Ces initiatives permettent de renouveler les forces disponibles du côté de la recherche et d’inciter la communauté à travailler sur les sujets qui font l’actualité du ministère.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 PLF – PAP – Budget général / Budget annexe -->
 
 Parallèlement à ces travaux d’études et de recherche, le DEPS pilote plusieurs dispositifs de suivi : un dispositif annuel d’observation des lieux et sites patrimoniaux qui compile des données relatives à la fréquentation des 1 200 musées ayant l’appellation Musées de France collectées via une enquête annuelle, un dispositif mensuel de suivi de la fréquentation d’un échantillon restreint d’établissements patrimoniaux, un système d’information ad hoc (SIBIL) conçu pour l’observation du spectacle vivant, ou encore une enquête annuelle menée auprès des festivals. En complément, il commandite régulièrement des enquêtes auprès de prestataires externes, certaines menées à un rythme annuel (l’enquête « à l’écoute des visiteurs » par exemple ou « le baromètre des sorties culturelles »). D’autres sont menées plus ponctuellement (enquête sur les tarifications différenciées pour les publics étrangers pratiquées par les musées par exemple).
 
@@ -9072,12 +8808,10 @@ Ces crédits sont destinés à l’Opérateur du patrimoine et des projets immob
 La dotation des crédits d’investissement informatique permet de participer à la stratégie décrite supra. Le plan de rénovation du parc des logements du ministère et de ses opérateurs permet, depuis son lancement en 2017, le cofinancement de travaux de rénovation de logements en faveur de la performance énergétique, de la mise aux normes techniques et de la protection de la santé.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 281 -->
 
 En parallèle, un plan de transition écologique initié en 2025 soutient la réalisation d’opérations visant à améliorer la performance environnementale du parc immobilier du ministère et de ses opérateurs en cofinançant des projets en faveur de la sortie des énergies fossiles et de la réduction de la consommation énergétique.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -9122,7 +8856,6 @@ En parallèle, un plan de transition écologique initié en 2025 soutient la ré
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 283 -->
 
 ## Opérateurs
 
@@ -9157,7 +8890,6 @@ Le contrat d’objectifs et de performance (COP) pour les années 2026-2030 a é
 - Améliorer et pérenniser le fonctionnement de l’OPPIC
 
 <!-- p. 284 -->
-<!-- entete-page: 284 PLF – PAP – Budget général / Budget annexe -->
 
 Le schéma pluriannuel de stratégie immobilière (SPSI) de l’opérateur pour la période 2022-2026 a été approuvé par le conseil d’administration de l’établissement lors de la séance du 4 juillet 2023. Le SPSI 2022-2026 se concentre sur le projet d’implantation de l’OPPIC sur le site, anciennement occupé par AgroParisTech, avenue du Maine à Paris. Cette installation est rendue possible par la convention d’utilisation portant sur le futur site, avenue du Maine, approuvée lors du conseil d’administration du 14 mars 2024. Le chantier a été lancé en janvier 2025. L’opération est en cours dans la perspective d’un emménagement des services en octobre 2026.
 
@@ -9190,7 +8922,6 @@ Enfin, l’OPPIC établira son nouveau SPSI intégrant les effets de son install
 En PLF 2027, le niveau de subvention pour charges de service public est inchangé par rapport à la LFI 2026.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 285 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 

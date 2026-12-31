@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -110,7 +109,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Travail et emploi
 
@@ -125,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Travail et emploi Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -166,7 +163,6 @@ La mission porte également une intervention forte de l’État au bénéfice de
 - en déployant l’information, l’orientation et la formation professionnelle tout au long de la vie, afin de faciliter les ajustements des parcours professionnels.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Travail et emploi Mission 9 -->
 
 La mission mobilise des moyens plus ciblés au profit des entreprises et des salariés, ou des territoires :
 
@@ -201,7 +197,6 @@ Le compte personnel de prévention de la pénibilité a été réformé en 2017 
 Sur le plan européen, l’année 2017 a été marquée par l'accord intervenu entre États membres sur la directive de 1996 sur les travailleurs détachés. Un compromis a été trouvé au Conseil européen du 23 octobre 2017, portant notamment sur la limitation de la durée du détachement, la clarification de la rémunération versée au salarié détaché, et l’inclusion de frais liés au détachement.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Travail et emploi Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 Enfin, le programme 155 «Conception, gestion et évaluation des politiques de l’emploi et du travail» a continué d’assurer le soutien des politiques publiques portées par le ministère du Travail, en finançant :
 
@@ -234,7 +229,6 @@ Le pacte social sera aussi rénové en profondeur avec la refonte de l’assuran
 Au-delà de ces réformes de structure, l’enjeu est majeur d’accompagner les personnes qui, sans le soutien de l’État, se trouveront à l’écart de la croissance. A ce titre, la mission confiée par la Ministre du Travail à Jean-Marc Borello sur les moyens de l’inclusion par l’emploi, l’accompagnement et la formation professionnelle conduit à rénover fortement la politique orientée vers les publics les plus éloignés du marché du travail. Dès ce stade, les emplois aidés sont transformés en «Parcours emploi compétences », de façon à constituer des leviers efficaces vers l’emploi, avec une mobilisation renforcée du service public de l’emploi, des engagements effectifs et vérifiés des employeurs, et une articulation forte et systématique avec les enjeux de formation professionnelle. Aussi, l’intégration de plusieurs dispositifs au sein d’un Fonds globalisé d’inclusion dans l’emploi doit permettre de mieux établir leur complémentarité, et d’en renforcer l’efficacité par une mise en œuvre davantage territorialisée.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Travail et emploi Mission 11 -->
 
 En matière de politique du travail, l’année 2017 a vu se prolonger l’action publique dans le champ de la politique de prévention des risques professionnels, notamment dans le cadre du troisième Plan santé au travail 2016-2020 (PST 3) qui met l’accent sur la promotion de la qualité de vie au travail (QVT), le risque routier professionnel (RRP), le risque « chutes de hauteur et de plain-pied », les risques électriques, les risques chimiques et les risques physiques.
 
@@ -268,7 +262,6 @@ Par ailleurs, la lutte contre le travail illégal reste au cœur de l’action d
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -313,7 +306,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Travail et emploi Mission 13 -->
 
 <!-- tableau id=p013-t231 pages=13-14 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -372,10 +364,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2017 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Travail et emploi Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -431,10 +421,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2017 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 ANALYSE DES COÛTS Travail et emploi Mission 17 -->
 
 ## ANALYSE DES COÛTS
 
@@ -451,7 +439,6 @@ Les dépenses complètes sont comparées aux crédits prévisionnels complets de
 ### COMPARAISON PAR PROGRAMME DES DÉPENSES DIRECTES ET DES DÉPENSES COMPLÈTES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Travail et emploi Mission ANALYSE DES COÛTS PLR 2017 -->
 
 ### SYNTHÈSE DES RÉSULTATS
 
@@ -470,7 +457,6 @@ L’importance des crédits indirects déversés sur le programme 111 (531,4 M�
 Enfin, le déversement des crédits indirects permet de valoriser l’action 4 « Lutte contre le travail illégal » du programme 111 qui n’est pas dotée de crédits directs. Les crédits de personnels et de fonctionnement consacrés à cette action du programme 111 s’élèvent à 70,18 M€, en diminution par rapport à l’exercice 2016 (-17 %) et la LFI 2017 (-20 %).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 ANALYSE DES COÛTS Travail et emploi Mission 19 -->
 
 ### COMPARAISON PAR PROGRAMME DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
@@ -493,7 +479,6 @@ La dépense complète pour 2017 (7 256,1 M€) est inférieure de 256,4 M€ à 
 La dépense complète pour 2017 (615,7 M€) est inférieure à 14 M€ à la prévision formalisée en LFI (629,7 M€), alors même que la dépense directe est supérieure de 5,9 M€ à la prévision inscrite en loi de finance. La baisse globale s’explique par une diminution des crédits indirects déversés sur le programme.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Travail et emploi Mission ANALYSE DES COÛTS PLR 2017 -->
 
 ### Programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail »
 
@@ -536,7 +521,6 @@ En proportion, la dépense déversée par le programme 155 vers les programmes d
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2017 ANALYSE DES COÛTS Travail et emploi Mission 21 -->
 
 <!-- tableau id=p021-t123 pages=21 -->
 - **Unité** : (en milliers d’euros)
@@ -582,7 +566,6 @@ L’écart entre les dépenses et les coûts directs sur le programme 102 est pe
 - les écritures d’ajustement des dettes et créances de l’État envers les organismes de sécurité sociale qui ont généré une augmentation des coûts directs de 28 M€ par rapport aux dépenses. Cette augmentation s’explique notamment par l’enregistrement de nouvelles charges à payer relatives à la compensation des exonérations de charges sociales prévues pour plusieurs mesures concourant à l’Insertion par l’Activité Économique (IAE) ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Travail et emploi Mission ANALYSE DES COÛTS PLR 2017 -->
 
 - des dépenses immobilisées relatives à des apports de dotations en fonds propres dans deux entités contrôlées (l’Agence de Services et de Paiement et l’Établissement pour l’insertion dans l’emploi) qui ont généré des dépenses de 5,9 M€ sans impacter le compte de résultat.
 
@@ -617,7 +600,6 @@ L’évolution des actifs immobilisés met également en évidence une réductio
 Enfin les charges à rattacher à l’exercice ont aussi augmenté les coûts par rapport aux dépenses directes de 2 M€ entre 2016 et 2017 ce qui s’explique principalement par une hausse des reports de dépenses d’un exercice sur l’autre.
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 102 -->
 
 # Accès et retour à l'emploi
 
@@ -634,7 +616,6 @@ Enfin les charges à rattacher à l’exercice ont aussi augmenté les coûts pa
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Accès et retour à l'emploi Programme n° 102 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -659,7 +640,6 @@ La garantie de l’efficacité des actions de Pôle Emploi passe par la mise en 
 Ces objectifs, par ailleurs déclinés dans le cadre du plan stratégique « Pôle emploi 2020 », s’accompagnent d’indicateurs de suivi qui quantifient les priorités stratégiques de Pôle emploi sur la période. Les principaux indicateurs de la convention tripartite sont repris dans le présent document. Ils permettent de mesurer l’amélioration de l’efficacité de Pôle emploi en faveur du retour et de l’accès à l’emploi, avec une attention particulière pour le chômage de longue durée et récurrent, l’amélioration de la satisfaction des demandeurs d’emploi et des entreprises, ainsi que les moyens alloués par Pôle emploi au suivi et à l’accompagnement personnalisés.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Accès et retour à l'emploi Programme n° 102 25 -->
 
 L’année 2017 a été marquée par la publication en mars du rapport d’évaluation à mi-parcours de la convention tripartite réalisé par l’IGAS et l’IGF. Le regard général porté par la mission sur la mise en œuvre par l’opérateur des engagements pris dans la convention est globalement positif. La continuité des orientations définies par rapport à la précédente convention 2012-2014 a notamment permis à Pôle emploi d’engager « rapidement les principales réformes prévues et les premiers effets sont déjà perceptibles ». Par exemple, la mise en œuvre du nouveau parcours du demandeur d’emploi (NPDE) a permis d’apporter des réponses aux principales difficultés identifiées dans l'accompagnement des demandeurs d’emploi (redéploiement de moyens vers ceux qui en ont le plus besoin, hausse du temps consacré à l’accompagnement des demandeurs d’emploi, hausse de la satisfaction exprimée, etc.). Par ailleurs, pour accompagner la personnalisation de l’offre de services aux demandeurs d’emploi, la convention tripartite prévoyait d’atteindre, d’ici à fin 2018, un objectif de 2 000 équivalents temps plein travaillés (ETPT) supplémentaires par redéploiement vers à l’accompagnement. A la fin de l’année 2017, cet objectif était atteint et dépassé avec 13 603 ETPT dénombrés (pour un objectif de 12 604). La mission note également que « des améliorations rapides [étaient] à portée de main pour consolider et amplifier les effets des réformes engagées » notamment par le biais de la poursuite de la hausse du nombre des demandeurs d’emploi suivis en accompagnement intensif, une plus forte mobilité entre les différentes modalités d’accompagnement, ou encore l'optimisation de la charge administrative des conseillers entreprises.
 
@@ -678,7 +658,6 @@ Très fortement mobilisée en 2016, la politique des contrats aidés a connu des
 1Ce socle de prestations étant complété par les actions locales, qui sont fonction du projet de territoire.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Accès et retour à l'emploi Programme n° 102 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 De façon plus détaillée :
 
@@ -701,7 +680,6 @@ La réforme du financement de l’insertion par l’activité économique (IAE),
 Dans ce nouveau cadre de financement, un effort de près de 69 700 ETP a été conventionné par l’État, en raison d’un complément de 5 000 ETP supplémentaires décidé en débat parlementaire relatif au PLF 2017. Les conseils départementaux se sont également mobilisés, assurant un cofinancement des aides au poste des ateliers et chantiers d’insertion (ACI) à hauteur de 5 268 ETP d’insertion sur l’année 2017, en légère augmentation par rapport à 2016 (5 048 ETP).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Accès et retour à l'emploi Programme n° 102 27 -->
 
 2017 a également vu la construction d’un nouveau système d’information partagé par le réseau des SIAE et l’État, dont le déploiement est effectif depuis janvier 2018. Il doit permettre d’améliorer globalement le financement et le pilotage de l’activité à la fois par les structures elles-mêmes et par les services de l’État. En effet, si le point d’entrée de la réforme était bien le financement, l’ambition portée par l’ensemble des acteurs publics concerne aussi la gouvernance, la sécurisation et la dynamisation des parcours proposés aux personnes éloignées de l’emploi ainsi que les modalités de suivi et d’évaluation du dispositif. Aussi, dans le cadre du CNIAE, les travaux se poursuivent autour des priorités/thématiques suivantes : la création d’un observatoire de l’IAE, l’activation effective des nouveaux outils de la formation professionnelle, et notamment du CPF, ainsi que l’évolution des pratiques professionnelles des salariés permanents des SIAE.
 
@@ -724,7 +702,6 @@ Le taux de chômage des personnes handicapées (18 % en 2013) est près de deux 
 [^2]: 2 Le PACEA a été créé par l’article 46 de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Accès et retour à l'emploi Programme n° 102 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 En ce qui concerne l’année 2017, plusieurs événements majeurs ont permis de mobiliser l’ensemble des acteurs intervenant dans le champ de la politique de l’emploi des travailleurs handicapés en faveur d’un meilleur accompagnement des parcours professionnels :
 
@@ -761,7 +738,6 @@ En ce qui concerne l’année 2017, plusieurs événements majeurs ont permis de
 ### INDICATEUR 3.3 Taux de retour à l'emploi durable des travailleurs handicapés suivis par le service public de l'emploi
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -812,7 +788,6 @@ L’appréciation de l’évolution de la performance s’appuie sur un modèle 
 Les variables prises en compte dans la modélisation retenue reposent sur la saisonnalité, le niveau de chômage observé au sens du BIT, le taux d’évolution de l’emploi et la part des plus de 50 ans parmi les demandeurs d’emploi en catégories A ou B. L’écart entre l’évolution observée de la reprise d’emploi et cette évolution projetée donne alors une estimation de l’évolution de la performance réelle de Pôle emploi. Pour information, les cibles annuelles s’interprètent par rapport à un niveau de référence 2014 (3 613 870 retours à l’emploi) et à conjoncture constante.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### INDICATEUR 1.2 Taux de retour à l'emploi de tous les publics
 
@@ -854,7 +829,6 @@ Les données pour l’année 2017 ne sont pas disponibles. Le taux de retour à 
 Cette stabilisation sur un an s’observe également pour les publics qui rencontrent des difficultés spécifiques sur le marché du travail : travailleurs handicapés, seniors, bénéficiaires du RSA et de l’ASS, personnes résidant en quartier prioritaire de la politique de la ville. Ce signal positif s’inscrit dans un contexte d’amélioration de la conjoncture économique et d’un ciblage resserré des dispositifs de la politique de l’emploi sur ces publics.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 31 -->
 
 ### OBJECTIF N° 2
 
@@ -900,7 +874,6 @@ Certains accès à l’emploi durable ne sont pas couverts par cet indicateur :
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Commentaires techniques
 
@@ -941,7 +914,6 @@ Source des données :Pôle emploi (SISP, CAPE (Comptabilité Analytique Pôle em
 Mode de calcul :Données annuelles exprimées en équivalents temps plein.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 33 -->
 
 Définitions : les ETPT mesurent la capacité de production dans la durée (et non à un instant donné comme les ETP). Cette capacité de production correspond au temps effectif disponible après retraitement des absences (congés, formation, autres absences) et du temps non directement passé sur des activités opérationnelles (temps passé en réunion ou consacré à des activités de support en agence).
 
@@ -976,7 +948,6 @@ Le taux d’accès à l’emploi durable (emploi d’une durée de 6 mois ou plu
 Le taux de satisfaction des demandeurs d’emploi est en très forte progression depuis la fin 2016-début 2017 (+7 points sur un an). Cette progression s’est maintenue sur l’ensemble de l’année 2017, après une année de transformations importantes en 2016 avec la mise en œuvre du Conseil en Evolution Professionnelle (CEP), le déploiement du « nouveau parcours du demandeur d’emploi », et le développement des actions de formation (via notamment les plans gouvernementaux visant à augmenter l’effort de formation en direction des personnes en recherche d’emploi) Le renforcement de la personnalisation de la relation entre le conseiller référent et le demandeur d’emploi sont les facteurs clés de cette évolution. Concernant les entreprises, leur satisfaction baisse légèrement sur un an (-0,6 point), la bonne progression de l’indicateur observée ces derniers mois s’étant réduite sur le second semestre 2017. Des facteurs divers ont pu avoir un effet négatif sur le résultat : des effets saisonniers plus nombreux en 2017 (durant l’été et à cause d’un nombre important de jours fériés au second trimestre), un afflux d’offres d’emploi à traiter pour les services de Pôle emploi en cohérence avec la croissance économique qui génère des délais de traitement, et une hausse des offres non pourvues. Ces éléments ont conduit à un certain ralentissement des procédures de recrutement et donc une moindre satisfaction des employeurs.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 De plus, l’effet « nouveauté » de la mise en place des 4 300 conseillers dédiés aux entreprises, déployés depuis la mi-2015, s’est également un peu dilué. Ces conseillers permettent toutefois à Pôle emploi d’apporter un appui et un conseil plus personnalisés aux employeurs.
 
@@ -1010,7 +981,6 @@ Commentaires techniques
 Source des données : ASP/DARES (enquête effectuée par voie postale auprès de tous les salariés sortant de contrats aidés au cours de l’année, 6 mois après leur sortie). Pour tenir compte du taux élevé de non-réponse à l’enquête de l’ASP, la DARES procède à un traitement statistique de la non-réponse. La donnée relative à la réalisation 2016 sera disponible au printemps 2018 et sera renseignée dans le cadre du PAP 2019.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 35 -->
 
 Mode de calcul :
 
@@ -1056,7 +1026,6 @@ Commentaires :
 - Les informations sur la situation du salarié en insertion dès la sortie de la structure sont renseignées par les responsables des structures sur l’extranet IAE, mis à disposition par l’ASP. Plus précisément, les fichiers mobilisés sont les suivants : les annexes financières, les fiches « salarié » et les états mensuels.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 - La situation des salariés à la sortie des SIAE est connue via les déclarations des responsables de structures, avec un degré d’incertitude qui varie fortement d’une structure à l’autre. En effet, les responsables de structure ne sont pas toujours en mesure d’obtenir des informations sur le devenir de leurs salariés. En 2016, l’information relative à la situation la situation à la sortie est inconnue pour respectivement 30 % et 25 % des salariés dans les ETTI et les AI, contre environ 5 % dans les ACI et les EI. De même, la sortie est non précisée (« autre situation connue ») pour 0,2 % à 10 % des sortants selon les structures. Ce dernier motif peut correspondre à une reprise d’emploi non caractérisée ou à des situations particulières non spécifiées (congés de maternité, hospitalisation, etc.).
 
@@ -1094,7 +1063,6 @@ Commentaires :
 Compte tenu des modes de collecte de l’information et des délais nécessaires (cf. précisions méthodologiques de l’indicateur), les données pour 2016 et 2017 sur les sortants de contrats aidés de l’année ne sont pas encore disponibles. Dans l’attente des résultats consolidant les cohortes de sortants des années 2016 et 2017, la DARES dispose de données relatives à l’ensemble des bénéficiaires ayant répondu à l’enquête en 2016 (agrégeant ainsi des publics ayant pu sortir en 2016 et sur les années précédentes) montrant une amélioration entre 2015 et 2016 pour les CUI-CAE. En effet, en 2016, 43,5 % des répondants sortant de CUI-CAE étaient insérés dans l’emploi (contre 40,2 % en 2015) dont 28,6 % durablement (contre 25,7 % en 2015) et 23,3 % des travailleurs en situation de handicap étaient en emploi durable (contre 21,8 % en 2015). Concernant les CUI-CIE, 66,1 % des répondants étaient insérés dans l’emploi en 2016 (67,7 % en 2015) dont 54,1 % durablement (contre 57,4 % en 2015) et 51,5 % des travailleurs en situation de handicap étaient en emploi durable soit presque un point de plus qu’en 2015 (50,8 %).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 37 -->
 
 En ce qui concerne les emplois d’avenir, les données disponibles à ce jour portent sur la situation six mois après la fin de leur contrat des sortants d’emploi d’avenir entrés en 2013 (publication DARES de mars 2017). Ainsi, 51 % des jeunes entrés début 2013 en emploi d’avenir non marchand ont un emploi ; 46 % sont en emploi non aidé, 37 % en emploi durable. Par ailleurs, 5 % sont en formation. Le taux d’insertion est plus élevé pour les jeunes restés trois années complètes dans le dispositif : 58 % contre 46 % pour ceux dont le contrat a duré entre douze et trente-six mois et 37 % si le contrat a duré un an ou moins. Un tiers des jeunes restés en emploi d’avenir pendant trois ans sont toujours chez leur employeur après la fin de la subvention. Comparée aux jeunes bénéficiaires d’un CUI-CAE de même niveau de formation, l’insertion en emploi des jeunes sortant d’emploi d’avenir est équivalente mais s’effectue plus souvent vers un emploi non aidé.
 
@@ -1111,7 +1079,6 @@ En 2017, plus de 74 000 ETP ont été conventionnés a sein des SIAE contre envi
 Seul le taux de retour à l’emploi des personnes handicapées accompagné par les Cap Emploi est disponible. Conformément à la prévision, ce taux baisse entre 2016 et 2017. Cette inflexion (-1,5) pourrait être liée à la baisse volumétrique des contrats aidés, qui, s’ils ont été proportionnellement mieux ciblés sur les personnes les plus éloignées de l’emploi (le taux des BOETH s’est amélioré de +1,7 point, s’établissant à 16 % pour l’année 2017), ont connu une baisse significative, entraînant un bien moins fort volume de prescription pour les TH comme pour les autres publics, ce qui a pu conduire à une moindre performance.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1166,7 +1133,6 @@ Seul le taux de retour à l’emploi des personnes handicapées accompagné par 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 39 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1213,7 +1179,6 @@ Seul le taux de retour à l’emploi des personnes handicapées accompagné par 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p040-t237 pages=40 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1248,7 +1213,6 @@ Seul le taux de retour à l’emploi des personnes handicapées accompagné par 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 41 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1293,7 +1257,6 @@ Seul le taux de retour à l’emploi des personnes handicapées accompagné par 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -1319,7 +1282,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1372,7 +1334,6 @@ Les écarts entre le PLF 2017 et la LFI 2017 correspondent au vote des amendemen
 Ces abondements ont été compensés par une réduction des crédits du programme 103 (contrats de génération). A ces écarts attachés aux débats parlementaires, doit être ajoutée l’augmentation de +0,59 M€ en autorisations d'engagement et en crédits de paiement au titre de la réserve parlementaire.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1407,7 +1368,6 @@ Par ailleurs, un gel a été appliqué aux reports de crédits 2016, à hauteur 
 Après le recours à la fongibilité des moyens disponibles au sein de chaque BOP et plus particulièrement pour les dispositifs gérés en administration centrale, la levée totale de la réserve de précaution en AE et en CP et le dégel des reports de crédits ont été nécessaires pour couvrir les besoins de financement de fin de gestion.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 45 -->
 
 <!-- tableau id=p045-t165 pages=45 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -1436,7 +1396,6 @@ Après le recours à la fongibilité des moyens disponibles au sein de chaque BO
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p046-t161 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1472,7 +1431,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 +reports 2016 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 47 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1481,7 +1439,6 @@ La baisse des restes à payer entre fin 2016 et fin 2017 est imputable à la ré
 Les engagements non couverts par des paiements au 31 décembre 2017, en croissance, ne constituent pas un report de charges équivalent en crédits de paiement, les engagements étant réalisés sur la base de la durée totale du contrat. Ils ne prennent donc pas en compte des clôtures d’engagements et donc l’absence de paiement.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1530,7 +1487,6 @@ Le montant des crédits facturés en 2017 a été de 1,91 M€. L’écart avec 
 Ces frais de gestion sont identifiés par ailleurs dans la partie « intervention » de la justification au premier euro, au titre des mesures pour lesquelles Pôle emploi assure le versement des aides de l’État aux bénéficiaires.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 49 -->
 
 ### SUBVENTION POUR CHARGES DE SERVICE PUBLIC
 
@@ -1580,7 +1536,6 @@ Ces crédits couvrent la participation de l’État :
 Le Fonds de Solidarité rassemble les moyens de financement des allocations de solidarité versées aux demandeurs d’emploi qui ne peuvent bénéficier du régime d’assurance chômage. Ces moyens sont constitués de la collecte de la contribution exceptionnelle de solidarité et de la participation de l’État (subvention d’équilibre).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p050-t114 pages=50 -->
 | Total Fonds de Solidarité (en M€) | LFI 2017 | Réalisé 2017 |
@@ -1643,7 +1598,6 @@ En sus de la conjoncture économique qui a eu un impact important sur les effect
 Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 51 -->
 
 En 2017, les bénéficiaires de l’AER ont passé en moyenne 364 jours dans le dispositif. L’AER est un dispositif qui n’enregistre plus d’entrées depuis le 1 er janvier 2009. Le Fonds de Solidarité ne finance que les cohortes antérieures à cette date. En 2017, la dépense réalisée est inférieure de 0,32 M€ au montant inscrit en LFI 2017, du fait d’un nombre de bénéficiaires plus faible que prévu.
 
@@ -1697,7 +1651,6 @@ Les bénéficiaires de l’ASS-ACCRE en 2017 ont passé 344 jours en moyenne dan
 La dépense réalisée en 2017 au titre de l’intéressement ASS est de 70,23 M€, soit 10,34 M€ de dépense supplémentaire par rapport à la LFI 2017.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Cette différence s’explique par un nombre de bénéficiaires plus important que prévu. L’intéressement ASS a été supprimé en flux depuis le 1er septembre 2017 suite aux recommandations du rapport de Christophe Sirugue « Repenser les minima sociaux ». Or la vitesse d’écoulement du stock de bénéficiaires s’est faite plus lentement que prévu. De plus, les paiements de ce dispositif peuvent intervenir avec un décalage important,
 
@@ -1735,7 +1688,6 @@ L’écart entre les montants prévus en LFI 2017 et l’exécution s’explique
 Cette dépense constitue un transfert aux ménages.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 53 -->
 
 ### 2. Rémunération de fin de formation (R2F)
 
@@ -1791,7 +1743,6 @@ Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur 
 Les bénéficiaires de l’AER 2009 en 2017 ont passé 363 jours en moyenne dans le dispositif.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p054-t114 pages=54 -->
 | AER (stock 2010) | LFI 2017 | Réalisé 2017 |
@@ -1854,7 +1805,6 @@ Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’a
 Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 55 -->
 
 Les bénéficiaires de l’ATA en 2017 ont passé 316 jours en moyenne dans le dispositif.
 
@@ -1891,7 +1841,6 @@ L’exécution 2017 est de 13,79 M€ en autorisations d’engagement et de 18,5
 Cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p056-t174 pages=56 -->
 - **Titre** : ACTION N° 02 Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail
@@ -1926,7 +1875,6 @@ Le montant des dépenses pour charges de service public inscrites sur l’action
 - d’autre part, la subvention pour charges de service public versée à l’établissement public d’insertion de la Défense (EPIDe), pour un montant de 50,92 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 57 -->
 
 ### 1- FRAIS DE GESTION DE L’AGENCE DE SERVICES ET DE PAIEMENT (ASP)
 
@@ -1957,7 +1905,6 @@ La subvention de l’État votée en LFI pour 2017 s’élevait pour le programm
 La dotation inscrite en LFI pour 2017 s’établissait à 3 988,76 M€ en autorisations d’engagement et à 4 539,52 M€ en crédits de paiement au titre des crédits d’intervention de cette action du programme 102. La consommation finale au titre des dépenses d’intervention de cette action s’établit à 4 490,96 M€ en autorisations d’engagement et à 4 733,24 M€ en crédits de paiement.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Ces crédits couvrent la participation de l’État :
 
@@ -1998,7 +1945,6 @@ La loi n° 2008-1249 du 1er décembre 2008 généralisant le RSA et réformant l
 L’aide versée à l’employeur correspond à une fraction de la rémunération brute des bénéficiaires de ces contrats. Pour les bénéficiaires du RSA, l’aide versée à l’employeur fait l’objet d’un cofinancement par les conseils départementaux, à hauteur de 88 % du montant forfaitaire du RSA pour une personne isolée sans activité. La gestion du CUI est régionale. Une enveloppe de crédits correspondant aux paramètres moyens retenus en loi de finances est notifiée à chaque préfet de région. Après consultation des instances locales dans le cadre du service public de l'emploi régional (SPER), le préfet encadre par arrêté le niveau des aides attribuées, en fonction du type d’employeurs, des publics accueillis et de l’effort consenti par l’employeur en matière de formation et d’accompagnement, afin de s’adapter au mieux aux réalités locales.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 59 -->
 
 La gestion en AE ≠ CP conduit l’État à engager les crédits correspondant au coût pluriannuel des contrats. Les paiements sont rattachés à un engagement juridique antérieur, celui-ci étant établi par cohorte semestrielle.
 
@@ -2039,7 +1985,6 @@ Les prescriptions réalisées sur l’exercice 2017 se sont inscrites dans un mo
 Au regard des paramètres des contrats 2017, le niveau théorique d’engagement au titre des contrats de 2017 aurait dû s’élever à 1 568,09 M€. L’écart entre ce calcul estimatif et l’engagement effectivement réalisé au titre des CAE (1 538,44 M€) s’explique par la contribution du FIPHFP et de l'AGEFIPH au financement des CAE à hauteur de 46,3 M€, le report en 2017 d’engagements 2016 pour 45 M€ et le décalage de paiement en N+1 des engagements et des paiements du mois de décembre.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### Crédits de paiement
 
@@ -2077,7 +2022,6 @@ En LFI pour 2017, les CIE étaient dotés de 169,41 M€ en autorisations d’en
 Au regard des paramètres des contrats 2017, le niveau théorique d’engagements au titre des contrats de 2017 aurait dû s’élever à 103,51 M€. L’écart entre ce calcul estimatif et l’engagement réalisé au titre des CIE (120,22 M€) s’explique par la contribution du FIPHFP et de l'AGEFIPH au financement des CIE à hauteur de 5,2 M€ ainsi que les modalités d’engagement des contrats aidés par l’ASP. Ainsi le montant des engagements effectués en 2017 au titre des contrats du mois de décembre 2016 a été plus important que celui correspondant aux engagements effectués en 2018 au titre des contrats réalisés en décembre 2017.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 61 -->
 
 ### Crédits de paiement
 
@@ -2115,7 +2059,6 @@ Le dispositif concerne les jeunes de 16 à 25 ans, sans emploi et sans qualifica
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Au regard des paramètres des contrats 2017, le niveau théorique d’engagement au titre des contrats de 2017 aurait dû s’élever à 639,99 M€. L’écart entre ce calcul estimatif et l’engagement réalisé au titre des emplois d’avenir (788,1 M€) s’explique par les modalités d’engagement des contrats aidés qui conduisent à engager les cohortes sur 7 mois avec un décalage en N+1 des engagements du mois de décembre N. Ainsi, la cohorte du second semestre 2016 a conduit à des engagements en 2017 à hauteur de 45,07 M€. Par ailleurs, le montant des engagements correspondant aux contrats du mois de décembre 2016 était plus important que celui correspondant aux engagements effectués en 2018 au titre des contrats réalisés en décembre 2017 (45,07 M€ contre 10,84 M€).
 
@@ -2153,7 +2096,6 @@ L'ordonnance n° 2015-1578 du 3 décembre 2015, prise en application de la loi d
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 63 -->
 
 En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
 
@@ -2170,7 +2112,6 @@ Les crédits d’intervention de cette sous-action couvrent le financement par l
 Dans le cadre de la LFI pour 2017, l’État a mobilisé 816,75 M€ en autorisations d’engagement et 738,31 M€ en crédits de paiement pour assurer un accompagnement renforcé des jeunes pour l’emploi. Ce montant intègre les dépenses liées à l’EPIDe mais pas celles afférentes à l’accompagnement des Emplois d’avenir,
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 L’exécution des dépenses s’établit à 682,68 M€ en autorisations d’engagement et 664,94 M€ en crédits de paiement, après retraitement des erreurs d’imputation.
 
@@ -2203,7 +2144,6 @@ Cette allocation est prévue au nouvel article L. 5131-5 du code du travail. Ell
 Une dotation de 22,90 M€ en autorisations de programme et en crédits de paiement était inscrite en LFI pour 2017 au titre du financement de cette allocation.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 65 -->
 
 La dépense s’établit à 20,29 M€ en autorisations d’engagement et en crédits de paiement. Elle comprend le coût :
 
@@ -2228,7 +2168,6 @@ Aussi, 54,9 M€ en AE et CP étaient prévus en LFI 2017 au titre du fonds de c
 ### Concernant les crédits d’allocation L’exécution des crédits d’allocation se situe à 251,5 M€ en AE / CP contre 258,5 M€ AE/CP inscrits dans la LFI 2017 soit un écart de 7,1 M€ en AE/CP.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 La sous-exécution est due à :
 
@@ -2265,7 +2204,6 @@ En effet, les subventions afférentes aux entrées du 1er janvier 2015 au 30 jui
 - Le versement de 6,1 M€ n’est pas intervenu en 2017 car le Fonds de concours ne disposait plus à la fin de l’année des crédits suffisants pour abonder le programme 102. La perception des fonds aura lieu en 2018.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 67 -->
 
 ### 1.3 Actions de parrainage
 
@@ -2312,7 +2250,6 @@ Les entreprises adaptées comptent au moins 80 % de travailleurs handicapés par
 Au cours de l’année 2017 a été décidé en outre l’abondement en gestion de 250 ETP supplémentaires bénéficiant de l’aide au poste dans les entreprises adaptées par rapport au nombre provisionné dans la LFI. Cet abondement portait le nombre d’ETP bénéficiant de l’aide au poste à 23 286.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 L’exécution des dépenses s’élève à 324,21 M€ en autorisations d’engagement et en crédits de paiement, soit une sous-exécution de 2,15 M€ par rapport aux montants prévus en LFI 2017 (326,36 M€). Cette dépense correspond au paiement des factures émises par l’Agence de Services et de Paiement (ASP) en charge du paiement de l’aide au poste.
 
@@ -2353,7 +2290,6 @@ La dépense d’intervention s’élève à 2,42 M€ en autorisations d’engag
 La dépense de titre 6 constitue un transfert aux ménages et aux autres collectivités
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 69 -->
 
 ### 3 - SOUTIEN DE L’ÉTAT AU SECTEUR DE L’INSERTION PAR L’ACTIVITÉ ÉCONOMIQUE
 
@@ -2396,7 +2332,6 @@ Les crédits prévus en LFI pour 2017 étaient de 23,05 M€ en autorisations d�
 Les ACI ont vocation à accueillir les publics les plus éloignés de l’emploi. Les crédits prévus en LFI pour 2017 étaient de 595,20 M€ en autorisations d’engagement et en crédits de paiement. La dépense relative aux aides au poste en ACI s’établit à 621,78 M€ en autorisations d’engagement et en crédits de paiement permettant le conventionnement de 30 099 ETP. En nomenclature, cette dépense représente un transfert aux autres collectivités.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### 3.3 Entreprises d’insertion (EI) et entreprises de travail temporaire d’insertion (ETTI)
 
@@ -2431,7 +2366,6 @@ La dépense constatée en 2017 au titre de cette exonération est de 12,01 M€ 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 71 -->
 
 ### 5 - L’EXPÉRIMENTATION TERRITORIALE VISANT À RÉSORBER LE CHÔMAGE DE LONGUE DURÉE
 
@@ -2460,7 +2394,6 @@ Par ailleurs, une dotation de 3 M€ en en autorisations d’engagement et en cr
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2017 -->
 
 ## OPÉRATEURS
 
@@ -2512,7 +2445,6 @@ Prévision Réalisation
 Schéma d’emplois 2017 en ETP 96
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2017 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 73 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2546,7 +2478,6 @@ Une enquête réalisée par l’IFOP et publiée en septembre 2017 fait apparaî
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2017 -->
 
 La subvention de l’État votée en LFI pour 2017 s’élevait pour le programme 102 à 54,58 M€ en autorisations d’engagement et en crédits de paiement (2/3 de la contribution de l’État). Il existe également un versement du programme 147 représentant le tiers restant. L’EPIDe dispose également de financements du Fonds social européen (FSE) – 8,1 M€ prévus dans le budget initial de l’opérateur et effectivement perçus en 2017- et de l’affectation d’une partie du produit de la taxe d’apprentissage dans le cadre de la diversification de ses sources de financement – 510 K€ perçus en augmentation de 4 % par rapport à 2016. La consommation des crédits sur ce programme s’est élevée à 50,92 M€ en autorisations d’engagement et en crédits de paiement. L’écart entre la LFI et l’exécution s’explique par le report de l’ouverture du 20 e centre, prévue initialement en 2017. En effet, le niveau de la SCSP prévu par la LFI intégrait le financement de dépenses de fonctionnement et de personnel pour un 20e centre, qui ne devrait cependant accueillir ses premiers jeunes qu’en 2019.
 
@@ -2591,7 +2522,6 @@ L'écart de 3 k€ entre le montant des subventions de l’État figurant dans l
 (1) voté
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2017 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 75 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2656,7 +2586,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 7 440
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p076-t150 pages=76 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2712,7 +2641,6 @@ La consommation des emplois s’établit pour l’exercice 2017 à 1 070 ETPT po
 - la rotation et les difficultés de recrutement sur le siège et les autres centres.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2017 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 77 -->
 
 ### Fonds de solidarité
 
@@ -2745,7 +2673,6 @@ La baisse de la subvention d’équilibre au Fonds de solidarité en 2017 de 196
 En 2017, les dépenses d’intervention s’élèvent à 2 610,7 M€ (voir volet JPE).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2017 -->
 
 À noter que les allocations ne sont pas directement versées par le Fonds de solidarité. En pratique, Pôle emploi prend en charge les demandes des allocataires ainsi que le versement des allocations.
 
@@ -2787,7 +2714,6 @@ Le décret n° 2017-1747 fixant les modalités de liquidation du Fonds de solida
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2017 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 79 -->
 
 <!-- tableau id=p079-t130 pages=79 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2842,7 +2768,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p080-t125 pages=80 -->
 - **Unité** : (en milliers d’euros)
@@ -2899,7 +2824,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 100 346
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2017 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 81 -->
 
 <!-- tableau id=p081-t148 pages=81 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2944,7 +2868,6 @@ Pôle emploi est chargé des principales missions suivantes (art. L.5312-1 du co
 - un accompagnement plus personnalisé des demandeurs d’emploi par un conseiller référent, sur la base d’un diagnostic de situation co-établi entre le demandeur et le conseiller ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2017 -->
 
 - un démarrage plus rapide de l’accompagnement et une ambition forte sur le conseil en évolution professionnelle ;
 
@@ -2981,7 +2904,6 @@ En 2017, le plan 500 000 formations supplémentaires créé dans le cadre du pla
 - le renforcement du développement des compétences des agents et des managers de Pôle emploi pour accompagner la mise en œuvre de l’offre de services.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2017 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 83 -->
 
 <!-- tableau id=p083-t157 pages=83 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3015,7 +2937,6 @@ En 2017, le plan 500 000 formations supplémentaires créé dans le cadre du pla
 - L’État a alloué en 2017 177,4 M€ à Pôle emploi depuis le programme 303 « Immigration et asile » au titre de l’allocation temporaire d’attente (ATA). Ce montant correspond à la dépense de l’année en cours mais aussi et majoritairement au remboursement des montants dus au titre des années antérieures. Ils ne figurent donc pas au compte de résultat de Pôle emploi.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLR 2017 -->
 
 - Le transfert de 72,9 M€ depuis le programme 304 « Inclusion sociale et protection des personnes » correspond au versement de la prime de Noël pour les bénéficiaires de l'Allocation de solidarité spécifique (ASS), allocation versée par Pôle emploi. Cette prime était jusqu'à l'année dernière versée par le FNSA. Suite à sa disparition, cette prime est désormais versée directement à Pôle emploi qui la reverse ensuite aux bénéficiaires. Ces crédits ne figurent donc pas au compte de résultat de Pôle emploi.
 
@@ -3064,7 +2985,6 @@ Les écarts entre le budget initial et le compte de résultat de Pôle emploi po
 - des produits d’intervention en augmentation du fait de la reconduction du compte personnel de formation financé par le FPSPP.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2017 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 85 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3103,7 +3023,6 @@ Avertissement
 (1) La réalisation 2016 reprend la présentation du RAP 2016. (2) La prévision 2017 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2017 ou, le cas échéant, en Loi de finances rectificatives 2017.
 
 <!-- p. 87 -->
-<!-- entete-page: PROGRAMME 103 -->
 
 # Accompagnement des mutations économiques et développement de l'emploi
 
@@ -3120,7 +3039,6 @@ Avertissement
 <!-- /sommaire -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3145,7 +3063,6 @@ L’action 1 est dédiée à l’anticipation et à l’accompagnement des cons�
 Outre la poursuite des dispositifs d’accompagnement généraux (Engagements de développement de l’emploi et des compétences (EDEC) nationaux ou territoriaux, plates-formes d’appui aux mutations économiques), le programme appuie les TPE/PME dans leur processus de recrutement via le développement d’une offre de services de l’État sous l’égide des directions (régionales) des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DI(R)ECCTE), notamment avec le chantier « conseil en ressources humaines des TPE/PME », cofinancé par l’État. Plus largement, l’« offre TPE » est  un vecteur d’innovation dans l’accompagnement des entreprises et vise à faire évoluer les relations entre l’État et les entreprises, y compris pour mieux les mobiliser dans le cadre des outils d’insertion dans l’emploi (favoriser le développement de la relation entre les entreprises et les jeunes, engagement formation des emplois aidés…). Sur le champ de l’accompagnement des secteurs d’activité, un Engagement de développement de l’emploi et des compétences (EDEC) pour les métiers de l’autonomie avait été conclu pour la période 2014-2017. Cette démarche innovante a permis d’expérimenter une vingtaine d’actions pour répondre aux besoins des employeurs et des salariés qui accompagnent au quotidien des personnes âgées dépendantes et des personnes handicapées, sur les volets suivants : l’accompagnement aux fonctions ressources humaines et de management, le soutien aux fonctions intermédiaires et la professionnalisation et l’amélioration de l’attractivité et de la mixité de ces métiers. L’État et les
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de RAPPORT ANNUEL DE PERFORMANCES Programme n° 103 l'emploi 89 -->
 
 OPCA du secteur ont financé conjointement ce projet. Cet EDEC a mis en lien des acteurs du secteur de l’autonomie et développé des effets encourageants pour les salariés et les employeurs qu’il convient de démultiplier. Au total, cet EDEC a permis à 3 412 établissements de bénéficier d’un accompagnement et 1 329 salariés ont participé à une formation innovante. Au-delà de l’EDEC « Autonomie », d’autres EDEC sont arrivés à terme en 2017, notamment un EDEC consacré au spectacle vivant qui a porté une action de bilan de compétences approfondi au bénéfice de 368 salariés. 268 entreprises ont ainsi bénéficié d’un appui conseil RH. Un autre EDEC consacré à la vente à distance a permis l’accompagnement de onze entreprises de 5 à 150 salariés dans un plan d’action dédié à la qualité de vie au travail, sur une période de quatorze mois.
 
@@ -3162,7 +3079,6 @@ La sécurisation des parcours professionnels a été renforcée par la mise en p
 La construction d’une société de compétences, objectif fixé à la mission au titre du Grand Plan d’Investissement évoqué plus haut, s’adressera en particulier aux demandeurs d’emploi peu qualifiés et aux jeunes décrocheurs. Année de transition, 2017 a vu la poursuite du plan « 500 000 formations complémentaires », qui a permis la réalisation, selon des données provisoires arrêtées au 30 novembre 2017, de 720 450 formations pour l’ensemble des personnes en recherche d’emploi, dont 125 626 au titre de l’effort supplémentaire couvert par l’État en sus des engagements propres des autres acteurs, les régions principalement. Concernant l’insertion et le maintien dans l’emploi, le développement de l’alternance est une priorité du Gouvernement. Dans le prolongement de la concertation lancée le 15 novembre 2017, la réforme sera présentée au printemps à la représentation nationale, dans l’objectif de faire encore davantage de l’alternance le cœur de l’enseignement professionnel et la voie d’accès privilégiée aux emplois. Ainsi, le Gouvernement entend développer le recours à l’apprentissage au bénéfice des jeunes, des entreprises, des territoires et du développement économique en préparant la transition du système scolaire vers le monde du travail par une meilleure information des jeunes, une meilleure réactivité et une co-construction de l’offre de formation en lien avec les besoins des entreprises. Il s’agit également de simplifier les circuits financiers et de remettre l’entreprise et ses représentants au cœur du système d’apprentissage. En outre, le système d’aide aux employeurs sera revu, dans un objectif d’unification et de plus forte efficacité, et se substituera aux aides existantes, dont celle financée aujourd’hui sur le programme 103 pour le recrutement d’un jeune apprenti par les très petites entreprises (environ 52 000 bénéficiaires pour l’année 2017, avec une forte représentation de l’industrie manufacturière). Le contrat de professionnalisation constitue lui aussi un levier soutenu par l’État, à travers notamment un dispositif d’exonération spécifique. Au titre de l’action 2 est également inscrite la subvention versée par l’État à l’Agence nationale pour la formation professionnelle des adultes (AFPA), sous statut d’établissement public industriel et commercial (EPIC) depuis le 1er janvier 2017, au titre de ses missions de service public. L’ingénierie de certification professionnelle mise en œuvre pour le compte de l’État par l’AFPA constitue un appui au ministère chargé de l’emploi dans sa politique de certification professionnelle destinée à qualifier des personnes et à favoriser ainsi leur accès, leur maintien ou leur retour dans l’emploi. Au-delà, l’agence peut contribuer à certaines actions portant sur la cohérence globale de l’intervention de l’État en apportant son concours à l’ingénierie d’autres ministères certificateurs, en prenant exemple sur l’appui apporté pour les diplômes du travail social depuis 2016. Au terme d’une période de transition, soit à partir de 2019, cette contribution sera financée par des redevances des ministères certificateurs bénéficiaires de cet appui. Un programme pluriannuel de recherche et développement est en cours de construction afin de proposer une procédure nouvelle de création de titres professionnels à travers l’organisation de sessions expérimentales, spécifiques au périmètre des métiers d’avenir, et concertées avec les représentants des partenaires sociaux en coordination avec l’action des régions. Par ailleurs, dans le cadre de la démarche d’appui aux mutations économiques, la DGEFP et les DIRECCTE s’appuient sur l’expertise de l’AFPA pour construire un diagnostic des secteurs d’activités en termes d’évolution des besoins en compétences. Celui-ci est partagé avec les régions et les branches.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 Enfin, le conseil en évolution professionnelle (CEP) doit pouvoir s’appuyer sur un bouquet de services relevant d’activités spécifiques au bénéfice des personnes les plus éloignées de l’emploi et n’entrant pas dans le champ d’intervention des opérateurs en charge de ce conseil.
 
@@ -3190,7 +3106,6 @@ Cette action vise notamment les dispositifs d’exonérations de cotisations soc
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 91 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3225,7 +3140,6 @@ Depuis le 1er janvier 2015, le système de financement de la participation des e
 Toutefois, les résultats 2017 sont supérieurs à la prévision revue. La valeur de 2,19 % correspond à 1 531 contrôles car des contrôles des contributions des employeurs ont encore été engagés ponctuellement jusqu’au 31 décembre 2017, toutefois en nombre inférieur à ceux de 2016. Le recentrage des activités de contrôle sur les organismes de formation sera pleinement effectif en 2018.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### OBJECTIF N° 2
 
@@ -3276,7 +3190,6 @@ Pour cet indicateur, la seule source disponible était constituée par les donn�
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 93 -->
 
 Commentaires techniques
 
@@ -3309,7 +3222,6 @@ En 2017, 92 % des entreprises qui ont eu recours à l’activité partielle sont
 En matière de catégories socio-professionnelles, la part des employés, techniciens et agents de maîtrise (ETAM) a augmenté de 4 points entre 2016 et 2017 alors que la part des ouvriers a baissé de 4 points sur la même période de référence.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ### OBJECTIF N° 3
 
@@ -3358,7 +3270,6 @@ Mode de calcul : À la différence des autres dispositifs visant à un retour à
 L’indicateur 3.2 s’attache à mesurer le taux de sortie en emploi durable (CDI, CDD et CTT de plus de 6 mois et création / reprise d’entreprise) par cohorte à l’issue du contrat de sécurisation professionnelle (CSP). Ce taux est calculé en faisant le rapport entre le nombre de bénéficiaires ayant retrouvé un emploi durable et les effectifs de la cohorte mensuelle de bénéficiaires à laquelle ils appartiennent. Les résultats au titre d’une année n concernent les cohortes de bénéficiaires entrés en année n-1.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 95 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3396,7 +3307,6 @@ Mode de calcul : Numérateur : nombre de sortants d’une année terminale de fo
 Commentaires : le taux d’insertion dans l’emploi est mesuré sept mois après la fin de l’année scolaire. Il prend en compte les apprentis sortis de CFA en année terminale ayant ou non obtenu le diplôme préparé. Les sortants d’apprentissage sont les personnes qui ont déclaré lors de l’enquête réalisée au 1er février ne plus être inscrites l’année scolaire suivante et ne pas poursuivre d’études (sous statut scolaire ou non).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Pour la « Part des apprentis préparant un diplôme de niveau IV et V » : Source des données : A compter de la réalisation 2015, les indicateurs sont issus du système d'information sur la formation des apprentis (SIFA). Il s'agit du recensement annuel de l'ensemble des apprentis en formation dans un CFA et une SA réalisé par la ) DEPP du ministère en charge de l'Éducation nationale. Les établissements transmettent des informations individuelles pour chaque apprenti en formation dans leur établissement au 31 décembre de l'année, en France et dans les DOM, quel que soit le ministère de tutelle. A compter de 2015, les données provisoires sont disponibles en mai de l'année n+1 et les données définitives en juillet de l'année n+1.
 
@@ -3437,7 +3347,6 @@ Par exemple en 2016 (dernière année complète pour laquelle les données sont 
 La loi du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels a posé le principe d’une publication annuelle des résultats des enquêtes nationales réalisées auprès des sortants de formation en apprentissage et des sortants des formations professionnelles en lycée. Les informations sur les taux d’insertion par filière de formation devront donc être disponibles pour le grand public pour éclairer les choix d’orientation. Cette exigence forte a été rappelée dans le cadre de la réforme annoncée le 9 février 2018. Ainsi chaque CFA devra publier outre ses taux d’insertion dans l'emploi, le taux de succès aux diplômes préparés et le taux de poursuite d'études. Les informations sur les salaires des métiers visés seront également diffusées afin que les familles puissent faire le choix d'orientation en toute connaissance de cause.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 97 -->
 
 ### Indicateur 4.2
 
@@ -3448,7 +3357,6 @@ Cette progression s’explique notamment par l’augmentation du niveau de dipl�
 Cette évolution peut également être liée à la progression de la durée de l’action de formation continue en contrat de professionnalisation : elle était de 588 heures en moyenne en 2015, et est passée à 600 heures en 2016. Le taux d’insertion des personnes de plus de 45 ans montre également une progression, de 1,1 points par rapport à 2015
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3485,7 +3393,6 @@ Cette évolution peut également être liée à la progression de la durée de l
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 99 -->
 
 <!-- tableau id=p099-t256 pages=99 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -3518,7 +3425,6 @@ Cette évolution peut également être liée à la progression de la durée de l
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3552,7 +3458,6 @@ Cette évolution peut également être liée à la progression de la durée de l
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 101 -->
 
 <!-- tableau id=p101-t256 pages=101 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -3584,7 +3489,6 @@ Cette évolution peut également être liée à la progression de la durée de l
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p102-t237 pages=102 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3619,7 +3523,6 @@ Cette évolution peut également être liée à la progression de la durée de l
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 103 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3660,7 +3563,6 @@ Cette évolution peut également être liée à la progression de la durée de l
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p104-t138 pages=104 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -3701,7 +3603,6 @@ Cette évolution peut également être liée à la progression de la durée de l
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 105 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -3732,20 +3633,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 107 -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 105 -->
 
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 107 -->
 
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3792,7 +3689,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 109 -->
 
 Les écarts entre le PLF 2017 et la LFI 2017 correspondent au vote des amendements parlementaires, correspondant notamment à  :
 
@@ -3841,7 +3737,6 @@ Une annulation de crédits de fonds de concours est intervenue à hauteur de 1,6
 Le calcul de la réserve de précaution s’est fait conformément à la circulaire du ministre du Budget relative à la mise en œuvre des mesures visant à assurer le respect en gestion du plafond global de dépenses de la loi de finances initiale pour 2017 du 29 décembre 2016.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Une réserve de droit commun a été appliquée sur l’ensemble du programme et en tenant compte des dépenses de personnel dans les budgets des opérateurs. Le montant de cette réserve s’est élevé à 689,34 M€ en AE et 562,68 M€ en CP.
 
@@ -3870,7 +3765,6 @@ Réalisé dans des conditions de délai exigeantes mais tenues, le SI CPF consti
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 111 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -3912,7 +3806,6 @@ Les coûts du projet retracés dans le tableau supra se limitent, en cohérence 
 De plus, ont été comptabilisés sur la même ligne budgétaire des dépenses extérieures au projet, mais rattachables par leur objet à celui-ci, en particulier des subventions au réseau des centres animation ressources d’information sur la formation / observatoires régionaux emploi formation (CARIF-OREF) et à l’Office national d’information sur les enseignements et les professions (ONISEP) pour la mise à disposition de référentiels de formation. Ces référentiels sont utilisés sur le SI CPF et sur le portail de l’alternance, ainsi que par différents opérateurs (Pôle Emploi, missions locales...) pour la prescription de formations. Le total de ces dépenses s’élève à 3,6 M€ sur 2015-2017 (dont 0,4 M€ en 2017).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Enfin, les coûts présentés dans le tableau supra ne concernent que le projet SI CPF et n’intègrent donc pas les coûts liés au projet SI CPA. À compter de 2018 en revanche, les deux projets fusionnent et ont donc fait l’objet d’une présentation commune dans les documents budgétaires. Une dotation de 8 M€ en autorisations d’engagement et en crédits de paiement a donc été prévue en PLF 2018. Cette dotation n’apparaît pas dans le tableau supra.
 
@@ -3961,7 +3854,6 @@ Le financement de ce SI a été assuré intégralement par l’État. Son coût 
 Les coûts intègrent ensuite une enveloppe de 2,8 M€ pour le développement de services innovants par des acteurs extérieurs, choisis par la voie de la commande publique et une enveloppe de 3 M€ au titre des frais de communication.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 113 -->
 
 Les coûts de développement SI du projet CPA, ainsi que les coûts de développement de services innovants par des acteurs extérieurs, sont financés par le Programme d’investissement d’avenir (PIA), sur le programme « Transition numérique et modernisation de l’État ». Ce financement devait intervenir en 2017 sous la forme d’un fonds de concours d’un montant attendu de 19,6 M€, le programme 103 finançant les 6 M€ restant. C'est le montant net du fonds de concours qui a donc été inscrit en estimation initiale du coût du projet.
 
@@ -3997,7 +3889,6 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p114-t191 pages=114 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -4018,7 +3909,6 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 115 -->
 
 <!-- tableau id=p115-t161 pages=115 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4054,14 +3944,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 +reports 2016 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La croissance des restes à payer entre fin 2016 et fin 2017 est imputable à l’aide en faveur de l’embauche dans les PME créée au début de l’année 2016 dans le cadre du plan d’urgence pour l’emploi et prolongée pour 6 mois en 2017. Le stock d’aides en cours de versement a augmenté entre ces deux dates. Par ailleurs, les engagements non couverts par des paiements au 31 décembre 2017 ne constituent pas un report de charges équivalent en crédits de paiement. En effet, les engagements sont réalisés sur la base de la durée du contrat mentionnée dans la demande d’aide. Ils ne prennent donc pas en compte les ruptures anticipées de contrats mais également l’absence de déclaration de l’état de présence par l’employeur qui conduisent à des clôtures d’engagements et donc des absences de paiement, ces aides étant versées à trimestre échu.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 117 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4112,7 +4000,6 @@ En plus de l’aide au conseil et a la gestion prévisionnelle des emplois et de
 - d’ accompagner les entreprises dans leurs politiques de ressources humaines.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Pour permettre aux services déconcentrés de répondre à ces objectifs, différentes prestations peuvent être mobilisées notamment l’appui individuel aux projets de reconversion, le diagnostic collectif d’employabilité et de transfert de compétences et l’organisation de journées d’appui au SPE.
 
@@ -4146,7 +4033,6 @@ Ainsi, 0,65 million de demandes d’aides au titre d’embauches nouvelles ont �
 Au total, 2 084 474 demandes d’aides ont été adressées à l’ASP au titre du dispositif depuis sa création. L’ASP en avait validé 1 830 386 au 31 décembre 2017. L’écart entre les dossiers reçus et les dossiers validés, de 12,2 % à fin 2017, s’est réduit depuis, certains dossiers ayant été validés par l’ASP début 2018. Les demandes validées concernent en majorité des embauches en CDI (69 %). Pour les CDD, leur durée moyenne est de 10,3 mois. La durée hebdomadaire moyenne des contrats est de 32h.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 119 -->
 
 L’exécution 2017 s’élève à 2 077,18 M€ en autorisations d’engagement et 1 551,57 M€ en crédits de paiement. Cependant, la dépense réelle de l’ASP vers les employeurs est de 1 509,8 M€, l’écart avec la dépense de l’État s’expliquant par les modalités de facturation de l’État vers l’ASP (avance mensuelle) : les versements effectués par l’État en 2017 ont donc couvert des décaissements de l’ASP prévus en janvier 2018.
 
@@ -4181,7 +4067,6 @@ La dépense au titre de l’exercice 2017 s’élève à 14,01 M€ en autorisat
 - 9,46 M€ en autorisations d’engagement et 12,57 M€ en crédits de paiement pour les accords gérés au niveau régional.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 L’écart de consommation constaté par rapport à la LFI s’explique par des redéploiements de crédits opérés par les services déconcentrés au sein de leur enveloppe globale, afin de répondre aux besoins prioritaires de leurs territoires. Cette dépense constitue, en nomenclature, un transfert aux ménages, aux entreprises, aux collectivités territoriales et aux autres collectivités.
 
@@ -4212,7 +4097,6 @@ Les crédits à destination des mesures d’âge permettent le financement des q
 - l’aide à l’embauche des seniors (1.4).
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 121 -->
 
 ### 1.1 Les allocations spéciales du fonds national de l’emploi (ASFNE)
 
@@ -4262,7 +4146,6 @@ La dépense au titre de l’année 2017 s’est établie à 0,94 M€ en autoris
 L’écart par rapport à la LFI s’explique par la diminution du stock de bénéficiaires plus rapide que prévue.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Cette dépense constitue, en nomenclature, un transfert aux ménages.
 
@@ -4297,7 +4180,6 @@ La consommation 2017 s’élève à 3,09 M€ en autorisations d’engagement et
 Les crédits d’intervention prévus en LFI 2017 pour les actions en faveur du reclassement des salariés s’élevaient à 219,03 M€ en autorisations d’engagement et crédits de paiement. Le coût final de ces mesures est de 184,79 M€ en autorisations d’engagement et de 188,8 M€ en crédits de paiement.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 123 -->
 
 Les actions en faveur du reclassement des salariés regroupent :
 
@@ -4326,7 +4208,6 @@ La dotation globale de restructuration finance prioritairement les conventions d
 L’écart constaté par rapport à la LFI s’explique par des redéploiements de crédits opérés par les services déconcentrés, gestionnaires de ces crédits, afin de répondre aux besoins de leurs territoires.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises et aux autres collectivités.
 
@@ -4373,7 +4254,6 @@ Le contrat de sécurisation professionnelle est un dispositif d’accompagnement
 Cette exonération de cotisations sociales, dont le coût pour la Sécurité sociale est compensé par l’État, vise à relancer l’emploi dans des bassins marqués par un fort taux de chômage et une déperdition de population et d’emplois. Deux bassins d’emploi satisfont les critères d’éligibilité : un dans le Grand Est et un en Occitanie. Les crédits prévus en LFI pour 2017 s’élevaient à 22,13 M€ en autorisations d’engagements et en crédits de paiement.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 125 -->
 
 La dépense au titre de l’exercice 2017 s’élève à 20,36 M€ en autorisations d’engagements et en crédits de paiement. Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
@@ -4408,7 +4288,6 @@ Le Fonds européen d’ajustement à la mondialisation a vocation à venir en ai
 Les crédits de fonctionnement prévus en LFI pour 2017 pour cette action s’élevaient à 12,74 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les dépenses de fonctionnement 2017 au titre de cette action se sont élevées à 7,5 M€ en autorisations d’engagement et 8,54 M€ en crédits de paiement.
 
@@ -4439,7 +4318,6 @@ Depuis 2015 et en application de l’article 21 de la loi du 5 mars 2014 relativ
 Une dotation de 0,13 M€en autorisations d’engagement et en crédits de paiement était prévue en LFI 2017 pour financer ces dispositifs à Mayotte. La consommation de crédits en titre 3 s’élève en 2017 à – 0,70 M€ en autorisations d’engagement, correspondant uniquement à des retraits d’engagements, et à 0,20 M€ en crédits de paiement, correspondant aux restes à payer du marché « Compétences-clés » 2016. En 2017, le marché
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 127 -->
 
 « Compétences-clés » a été remplacé par une subvention au groupement d’intérêt public (GIP) portant la plate-forme locale de lutte contre l’illettrisme, dépense qui a été comptabilisée en dépense d’intervention. En intégrant les dépenses comptabilisées en dépenses d’intervention (cf. infra), le total de la dépense s’élève à -0,53 M€ en autorisations d’engagement (0,64 M€ hors retraits d’engagement) et à 0,59 M€ en crédits de paiement.
 
@@ -4482,7 +4360,6 @@ Ces crédits ont été utilisés pour couvrir la participation de l’État dans
 - le financement de l’agence pour la formation professionnelle des adultes (AFPA), à hauteur de 142,88 M€ en autorisations d’engagement et 147,50 M€ en crédits de paiement ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 - la poursuite du financement de l’effort en faveur de la formation des personnes en recherche d’emploi, avec une consommation de 504,56 M€ en autorisations d’engagement et de 690,40 M€ en crédits de paiement ;
 
@@ -4523,7 +4400,6 @@ Les crédits en faveur du développement de l’alternance ont permis le finance
 Les contrats d’apprentissage sont exonérés de cotisations sociales dans les conditions prévues aux articles L. 6243-2 et suivants du code du travail. Ils bénéficientégalement d’un abattement de 11 points (20 points en outre-mer) sur l’ensemble des cotisations légales et conventionnelles. Les crédits prévus en LFI pour 2017, pour compenser à la Sécurité sociale le coût de l’exonération, s’élevaient à 1 254,48 M€ en autorisations d’engagements et en crédits de paiement.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 129 -->
 
 La dépense au titre de l’exercice 2017 s’élève à 1 274,20 M€ en autorisations d’engagements et en crédits de paiement. L’écart entre la LFI et la consommation découle de l’actualisation des prévisions des organismes de sécurité sociale. Cette exonération portant sur des cotisations légales et conventionnelles, une compensation est également nécessaire pour les régimes conventionnels concernés. Ainsi, en plus des versements aux régimes de base de la Sécurité sociale, des versements sont prévus pour les organismes suivants : l’AGIRC-ARRCO, l’UNEDIC, l’IRCANTEC et l’UCF-BTP. La ventilation des versements entre ces différents organismes est, en 2017, la suivante :
 
@@ -4565,7 +4441,6 @@ L’exécution 2017 s’élève à 236,56 M€ en autorisations d’engagement e
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### 1.4. L’aide financière pour les jeunes apprentis
 
@@ -4612,7 +4487,6 @@ Aucune consommation de crédit n’a été effectuée en 2017. La dépense de l�
 Cette dépense constitue, en nomenclature, un transfert aux ménages.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 131 -->
 
 ### 2.2. Subventions aux organismes de formation dans le cadre des CPER
 
@@ -4655,7 +4529,6 @@ Cette dépense constitue, en nomenclature, un transfert aux autres collectivité
 Cette ligne budgétaire porte la subvention du ministère chargé de la formation professionnelle à l’Agence nationale de lutte contre l’illettrisme (ANLCI). Ce groupement d’intérêt public (GIP), créé en 2000, a notamment pour objectifs de fédérer et d’optimiser les moyens affectés par l’État, les collectivités territoriales, les entreprises et la société civile à la lutte contre l’illettrisme, ainsi que de promouvoir, au niveau national et local, toutes les actions de prévention dans ce domaine et de sensibiliser le grand public.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Une dotation de 0,23 M€ en autorisations d’engagement et en crédits de paiement était prévue en LFI 2017 pour assurer son financement. La dépense 2017 à ce titre s’est élevée à 0,21 M€ en autorisations d’engagement et à 0,24 M€ en crédits de paiement. En crédits de paiement, 0,03 M€ correspondent au solde de la subvention 2016.
 
@@ -4701,7 +4574,6 @@ Enfin, des retraits d’engagements ont eu lieu sur des dispositifs éteints, po
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 133 -->
 
 Cette dépense est comptabilisée en 2017 en intervention. L’intégration en 2018 de l’AFPA dans la catégorie des opérateurs de l’État conduira à une comptabilisation en subvention pour charges de service public. Cette dépense constitue, en nomenclature, un transfert aux entreprises et aux autres collectivités.
 
@@ -4736,7 +4608,6 @@ Comme indiqué précédemment, une dotation de 3 M€ en autorisations d’engag
 Ces dépenses constituent, en nomenclature, un transfert aux entreprises et aux collectivités territoriales.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### 6. Compte personnel d’Activité
 
@@ -4781,7 +4652,6 @@ En intégrant les dépenses comptabilisées en dépenses de fonctionnement (cf. 
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 135 -->
 
 En LFI pour 2017, le total des crédits dédiés notamment aux études s’élève à 0,71 M€ en autorisations d’engagement et en crédits de paiement. Ces crédits sont inscrits dans la partie intervention.
 
@@ -4809,7 +4679,6 @@ SOUS ACTION 1 : BAISSE DU COÛT DU TRAVAIL POUR FACILITER LE DÉVELOPPEMENT DE T
 Reconnues comme fragiles, les zones de revitalisation rurale (ZRR) sont constituées de communes ou EPCI situés dans un arrondissement ou un canton à faible densité de population et connaissant soit un déclin de leur population totale ou de leur population active, soit une forte proportion d’emplois agricoles. Les entreprises d’au plus 50 salariés établies dans une ZRR bénéficient notamment d’une exonération partielle de cotisations sociales patronales. Les crédits prévus en LFI pour 2017, pour compenser à la Sécurité sociale le coût de l’exonération, s’élevaient à 17,75 M€ en autorisations d’engagements et en crédits de paiement. La dépense au titre de l’exercice 2017 s’élève à 16,33 M€ en autorisations d’engagements et en crédits de paiement. L’écart entre la LFI et la consommation découle de l’actualisation des prévisions des organismes de sécurité sociale. Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### 3. Les exonérations pour les organismes d’intérêt général et associations en zone de zones de revitalisation rurale (ZRR-OIG)
 
@@ -4830,7 +4699,6 @@ En ce qui concerne la seconde exonération (prestataire), les crédits prévus e
 L’écart entre la LFI et la consommation pour ces deux exonérations découle de l’actualisation des prévisions des organismes de sécurité sociale.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 137 -->
 
 SOUS ACTION 2 : PROMOTION DE L’ACTIVITÉ 1- AIDES À LA CRÉATION ET À LA REPRISE D’ENTREPRISE
 
@@ -4875,7 +4743,6 @@ S'agissant de la garantie dite « classique » :
 - Les dotations au FOGEFI et aux fonds dits « Loi Galland » ont représenté 52 % de la dotation totale du FCS.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 S’agissant du volet microcrédit personnel, les données indiquent que le FCS a permis la garantie d’environ 17 581 prêts en 2017 (+10 % par rapport à 2016) ; en cumulé, ce nombre s’élève à près de 120 000 prêts depuis 2006.
 
@@ -4922,7 +4789,6 @@ D'autres ressources publiques (DGCS, FSE, Caisse des dépôts et consignations) 
 En LFI 2017, ce dispositif était doté de 1,36 M€ en autorisations d'engagement et en crédits de paiement.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 139 -->
 
 La dépense d’intervention 2017 est de 3,61 M€ en autorisations d’engagement et 7,06 M€ en crédits de paiement.
 
@@ -4969,7 +4835,6 @@ Ces crédits permettent le financement d’actions spécifiques auprès d’orga
 En LFI pour 2017, le total des crédits dédiés à ces actions s’élève à 0,71 M€ en autorisations d’engagement et en crédits de paiement. La dépense d’intervention totale 2017 s’élève à 0,21 M€ en autorisations d’engagement et 0,18 M€ en crédits de paiement.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 3 – DISPOSITIFS PROPRES A L’OUTRE-MER
 
@@ -5000,7 +4865,6 @@ Les crédits prévus en LFI pour 2017 s’élevaient à 0,50 M€ en autorisatio
 La dépense au titre de l’exercice 2017 s’élève à 0,07 M€ en autorisations d’engagements et en crédits de paiement. Cette dépense constitue, en nomenclature, un transfert aux entreprises et autres collectivités.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 141 -->
 
 ## OPÉRATEURS
 
@@ -5032,7 +4896,6 @@ Le programme 103 finance l'ASP (rattaché au programme 149), Pôle emploi (ratta
 (1) La réalisation 2016 reprend la présentation du RAP 2016. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2017 fait référence aux plafonds votés en Loi de finances initiale 2017 ou, le cas échéant, en Loi de finances rectificative 2017.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p142-t138 pages=142 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -5055,7 +4918,6 @@ Prévision Réalisation
 Schéma d’emplois 2017 en ETP -2
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 143 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5096,7 +4958,6 @@ Globalement, le résultat comptable de Centre INFFO est légèrement excédentai
 Les universités d’hiver de la formation professionnelle, événement organisé tous les deux ans par Centre INFFO, ont lieu les années paires. En 2017, la part du chiffre d’affaires dans les ressources de l’association est donc logiquement en recul, s’établissant à 33 %, contre 37 % en 2016. Cette part est toutefois en nette hausse par rapport à 2015, précédente année comparable, pour laquelle elle s’élevait à 26 %.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLR 2017 -->
 
 Malgré une réduction importante du nombre d’ETPT en 2017, la masse salariale est en augmentation de 1,9 % par rapport à 2016. Cela s’explique d’une part par une augmentation de 1,2 % de la valeur du point d’indice, qui avait été anticipée dans le budget initial, et d’autre part par une demande importante de monétisation des comptes « épargne temps » de la part des salariés, pour un total de 0,14 M€. Le poids relatif des charges de personnel passe par ailleurs de 63 % à près de 70 %, du fait du caractère bisannuel des universités d’hiver, qui induit une baisse des autres postes de charges.
 
@@ -5148,7 +5009,6 @@ Malgré une réduction importante du nombre d’ETPT en 2017, la masse salariale
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2017 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 145 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -5184,7 +5044,6 @@ Avertissement
 Pour l’exercice 2016, quatre emplois initialement comptabilisés « hors plafond » ont été requalifiés en emplois soumis au plafond. Cette requalification étant intervenue après la rédaction du PAP 2017, la prévision 2017 fait encore apparaître des emplois « hors plafond ». Toutefois, Centre Inffo avait bien intégré, dès son budget initial pour 2017, l’absence d’emplois « hors plafond » au titre de cet exercice.
 
 <!-- p. 147 -->
-<!-- entete-page: PROGRAMME 111 -->
 
 # Amélioration de la qualité de l'emploi et des relations du travail
 
@@ -5201,7 +5060,6 @@ Pour l’exercice 2016, quatre emplois initialement comptabilisés « hors plafo
 <!-- /sommaire -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5226,7 +5084,6 @@ Sur le plan européen, l’année 2017 a été marquée par l'accord intervenu e
 Outre cette activité législative et réglementaire, l’année 2017 a été marquée dans le domaine de la négociation collective par la mise en place du dispositif de publicité des accords d’entreprise, prévu par la loi du 8 août 2016. Sa mise en œuvre s’est appuyée sur une évolution des systèmes d’information et des modalités d’enregistrement des accords par les services déconcentrés. Depuis le mois de novembre 2017, les accords d’entreprises sont ainsi accessibles sur le site de Légifrance.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail RAPPORT ANNUEL DE PERFORMANCES Programme n° 111 149 -->
 
 En matière de démocratie sociale, en 2017 est intervenue la présentation des résultats de la représentativité syndicale et patronale issus du cycle 2013-2016. La Direction générale du travail (DGT) a présenté le 31 mars 2017, en Haut Conseil du dialogue social, les résultats de l’audience syndicale au niveau national interprofessionnel et au niveau des branches professionnelles. Il s’agit de la deuxième mise en œuvre de la loi n° 2008-789 du 20 août 2008, après la présentation des résultats de mars 2013. C’est notamment sur cette base qu’a été établi, le 22 juin 2017, l’arrêté fixant la liste des organisations syndicales reconnues représentatives au niveau national et interprofessionnel. Après examen en Haut Conseil du dialogue social, 408 arrêtés de représentativité syndicale ont été publiés au Journal officiel, fixant la liste des organisations syndicales habilitées à négocier les accords collectifs du travail au niveau des branches professionnelles pendant quatre ans.
 
@@ -5245,7 +5102,6 @@ Ainsi, 2017 aura été l'année de l’achèvement de la déclinaison régionale
 Certaines priorités du PST 3 ont par ailleurs connu des développements significatifs : C’est le cas de l’action portant sur la promotion de la qualité de vie au travail (QVT) avec la tenue d’une série de webinaires sur la négociation QVT pilotée par l’Agence nationale pour l’amélioration des conditions de travail (Anact), en lien avec la DGT ou l’organisation d’un colloque sur le sujet regroupant plus de 300 participants. Par ailleurs, la priorité accordée au maintien en emploi et à la prévention de la désinsertion professionnelle a rencontré un écho important à travers la mission conduite par l’Inspection générale des affaires sociales (IGAS) de décembre 2017 ou le lancement de recommandations de la Haute autorité de santé (HAS) en janvier 2018 sur le sujet.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 En ce qui concerne le risque routier professionnel (RRP), l’action a porté, avec les préventeurs concernés, sur les objectifs d’amélioration de la connaissance du risque, en vue de cibler les actions de prévention et de mobiliser les partenaires sociaux et les organismes de protection complémentaire. Ces objectifs ont été repris dans les mesures annoncées par le Gouvernement à l’occasion du conseil interministériel de la sécurité routière du 9 janvier 2018. Sur le risque « chutes de hauteur et de plain-pied », le ministère a souhaité conforter les actions en s’inscrivant dans la continuité de la campagne nationale menée en 2014 de sensibilisation « Travaux en hauteur, pas droit à l’erreur », avec pour objectif l’élargissement des actions prioritairement vers les PME-TPE.
 
@@ -5266,7 +5122,6 @@ Pour 2017, l’action du système d’inspection du travail visait à mieux lutt
 Il s’agit de mettre en œuvre les leviers d’action offerts par les dispositions législatives et réglementaires récentes (loi n° 2014-790 du 10 juillet 2014 visant à lutter contre la concurrence sociale déloyale, loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques, loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels).
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail RAPPORT ANNUEL DE PERFORMANCES Programme n° 111 151 -->
 
 L’efficacité de la lutte contre la fraude à la prestation de service internationale (PSI) nécessite une activité de contrôle soutenue et permanente des unités de contrôle territoriales ainsi que des unités de contrôle régionales d’appui et de contrôle en matière de travail illégal (URACTI). Les interventions portent sur des manquements et des situations de plus en plus complexes. Les contrôles ont été renforcés par les services en dehors des horaires habituels de travail (en soirée, mais aussi en week-end).
 
@@ -5293,7 +5148,6 @@ Le fort accent mis sur la lutte contre les fraudes à la PSI n’a pas pour auta
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5322,7 +5176,6 @@ Les résultats de l’indicateur 1.1 sont en progression par rapport à l’ann�
 On constate une progression importante de la part de contrôles sur les priorités nationales par rapport au nombre global de contrôles (+5,7 points) qui tend à nous rapprocher de l’objectif fixé des 35 %. Cette progression résulte aussi d’une meilleure appropriation du SI de l’inspection du travail (WIKI’T), qui conduit à un suivi plus performant de l'activité des services déconcentrés.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 153 -->
 
 ### OBJECTIF N° 2
 
@@ -5369,7 +5222,6 @@ Mode de calcul : L’indicateur, calculé via les données fournies par le syst�
 S'agissant de l'indicateur 2.1, le résultat de 74 % de la part du temps opérationnel consacré aux trois thématiques prioritaires est le reflet du contexte de la dernière année du premier contrat d’objectifs et de performance (COP1 2014-2017). Le chiffre, relativement stable entre la réalisation 2016 et la réalisation 2017, s’explique à la fois par une évolution de l’activité du réseau ANACT / ARACT vers des thématiques émergentes comme la transformation numérique ou l’égalité professionnelle qui seront plus fortement présentes dans le prochain contrat d’objectifs et de performance pour la période 2018/2021, et par une activité de veille et de prospective de plus en plus sollicitée par les pouvoirs publics.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 De même, la mise en œuvre des plans régionaux Santé Travail ne s’est pas opérée selon les mêmes rythmes dans toutes les régions, impactant de fait les prévisions d’activité des ARACT.
 
@@ -5406,7 +5258,6 @@ L’indicateur ne mesure que très partiellement l’efficacité des contrôles 
 La réalisation 2017 de l’indicateur 3.1 est conforme aux prévisions et quasi constante, soit un taux d’environ 50 % des constats d’infraction suivis d’une mise en conformité sur les priorités nationales. Elle doit être appréciée au regard du fait que la mise en conformité est ici constatée et mesurée dans le cadre d’une contre-visite retracée comme telle dans WIKI’T. Pour une bonne appréhension de l’efficience du contrôle, il convient de noter que ces mises en conformité peuvent aussi être spontanées ou que la seconde visite n’est pas nécessairement tracée comme une contre visite mais parfois comme une nouvelle visite.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 155 -->
 
 ### OBJECTIF N° 4
 
@@ -5450,7 +5301,6 @@ S'agissant de l'indicateur 4.1, l'année 2016 est marquée par une augmentation 
 Plusieurs lois successives ont pour objet de favoriser et renforcer la négociation collective tant au niveau de l’entreprise que de la branche.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 La loi n° 2015-994 du 17 août 2015 réorganisant la négociation en l’absence de délégué syndical et la loi n° 2016-1088 du 8 août 2016 rénovant le rôle de la branche tout en donnant plus de place à la négociation collective d’entreprise en matière de durée du travail. Les effets de ces lois seront enregistrés à partir de 2018 et 2019. La loi du 17 août 2015 a également introduit plus de souplesse pour les entreprises dans l’organisation des négociations et de leur périodicité. Les thèmes de négociations peuvent être regroupés au sein d’un même accord et la périodicité des négociations peut être modifiée par accord majoritaire. Ces réformes visent à renforcer la qualité et l’étendue de la négociation tant au niveau de la branche que de l’entreprise, plutôt que sa fréquence.
 
@@ -5483,7 +5333,6 @@ Source des données : DGT (base TADEES)
 Mode de calcul : Cet indicateur vise à mesurer le degré d’implication des services d’inspection du travail dans la coopération inter-services et constitue une déclinaison de l’indicateur transversal du plan national d’action « part des procédures issues d’opérations de contrôles conjoints ». Il se calcule en rapportant le nombre de participation de l’inspection du travail au total des opérations de contrôles conjoints ayant donné lieu à PV.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 157 -->
 
 ### INDICATEUR 5.2 Nombre de procès-verbaux et de sanctions administratives de l'inspection du travail dans lesquels le recours à la prestation de service internationale a été constaté
 
@@ -5515,7 +5364,6 @@ Pour affiner le diagnostic et le suivi, mais également permettre un suivi plus 
 S’agissant des procès-verbaux, comme mentionné sur l’indicateur 5.1, les données TADEES n’étant pas pour 2017 consolidées à ce stade, il n’est pas possible de renseigner cette partie de l’indicateur à la date d'établissement du présent document.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5560,7 +5408,6 @@ S’agissant des procès-verbaux, comme mentionné sur l’indicateur 5.1, les d
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 159 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5595,7 +5442,6 @@ S’agissant des procès-verbaux, comme mentionné sur l’indicateur 5.1, les d
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p160-t237 pages=160 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5620,7 +5466,6 @@ S’agissant des procès-verbaux, comme mentionné sur l’indicateur 5.1, les d
 (*) y.c. FDC et ADP
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 161 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5649,7 +5494,6 @@ S’agissant des procès-verbaux, comme mentionné sur l’indicateur 5.1, les d
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES7
 
@@ -5674,20 +5518,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 163 -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 [^7]: 7 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 163 -->
 
 [^8]: 8 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5737,7 +5577,6 @@ L'arrêté du 29 mars 2017 portant report de crédits 2016 sur 2017 a ouvert 5 8
 - « Renouvellement des conseillers prud'hommes » à hauteur de 140 000 € en CP,
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 165 -->
 
 - « Défenseur syndical » à hauteur de 4 582 611 € en AE et en CP,
 
@@ -5782,7 +5621,6 @@ Les audiences syndicale et patronale sont mesurées tous les quatre ans. Les ré
 L’année 2017 a constitué une année charnière en mobilisant des crédits liés aux prestations de la fin du cycle 2013/2016 et celles du cycle suivant 2017/2020. Il en fut de même pour l’année 2013 pour les projets « MARS » et « TPE » (cycles 2009/2012 et 2013/2016). Les données présentées ne concernent que le cycle 2013/2016.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p166-t130 pages=166 -->
 | Année de lancement du projet | 2017 |
@@ -5825,7 +5663,6 @@ Ce report du scrutin a eu pour conséquence un décalage dans l’exécution bud
 Ces projets génèrent des gains métiers. Ils permettent d'améliorer la connaissance de la représentativité des OS et des OP dans les entreprises. En revanche, ils ne génèrent pas de gains quantitatifs (en crédits ou ETPT) pour le ministère.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 167 -->
 
 <!-- tableau id=p167-t166 pages=167 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -5849,7 +5686,6 @@ Ces projets génèrent des gains métiers. Ils permettent d'améliorer la connai
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p168-t161 pages=168 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5885,7 +5721,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 +reports 2016 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 169 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5910,7 +5745,6 @@ Les restes à payer fin 2017 avec des paiements prévus en 2018 s'élèvent à 7
 Les autres restes à payer correspondent essentiellement à des engagements juridiques à clôturer en gestion 2018.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5953,7 +5787,6 @@ Les crédits destinés au FACT, qui correspondent à un « transfert aux entrepr
 Les autres dépenses d'intervention ont permis la passation, soit par l'administration centrale, soit par les services déconcentrés, de conventions d'études et de recherche avec divers organismes compétents en matière de santé et de sécurité au travail.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 171 -->
 
 <!-- tableau id=p171-t162 pages=171 -->
 - **Titre** : ACTION N° 02 Qualité et effectivité du droit
@@ -5995,7 +5828,6 @@ La consommation 2017 présente un écart avec les prévisions LFI sur la ligne �
 De plus, la dépense guichet liée aux « conseillers du salarié » peut également produire des écarts entre les prévisions et l’exécution.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p172-t162 pages=172 -->
 - **Titre** : ACTION N° 03 Dialogue social et démocratie sociale
@@ -6034,7 +5866,6 @@ Compte tenu de l’évolution de ces deux contentieux, des incertitudes sur le f
 Les dépenses d'investissement de cette action sont liées au système d'information mis en place dans le cadre du projet de mesure de l'audience des organisations syndicales.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 173 -->
 
 <!-- tableau id=p173-t150 pages=173 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -6053,7 +5884,6 @@ S'agissant de la ligne « Formation syndicale et paritarisme », l'exécution es
 L'exécution sur la ligne « Aide au développement de la négociation collective » ne présente pas d'écart notable à la prévision (1,7 M€ en CP). Le montant des crédits mobilisés en 2017 pour les subventions aux organisations syndicales dans le cadre de l’élection TPE s’élève à 0,7 M€ en CP.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2017 -->
 
 ## OPÉRATEURS
 
@@ -6095,7 +5925,6 @@ Les crédits de subventions pour charges de service public (SCSP) ont concerné 
 (1) La réalisation 2016 reprend la présentation du RAP 2016. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2017 fait référence aux plafonds votés en Loi de finances initiale 2017 ou, le cas échéant, en Loi de finances rectificative 2017.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 175 -->
 
 <!-- tableau id=p175-t138 pages=175 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -6118,7 +5947,6 @@ Prévision Réalisation
 Schéma d’emplois 2017 en ETP -1 -1
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2017 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -6137,7 +5965,6 @@ En 2017, l’ANACT a principalement concentré son action sur les priorités sui
 Afin d’améliorer le processus de programmation de l’activité des ARACT,  l’ANACT a mis en place avec chacune d’elles un dispositif de contractualisation de son programme d’activité annuel comportant un volet dialogue de gestion pour permettre de mesurer l’atteinte des objectifs et d’apprécier les conditions d’exécution de ce programme. a. Favoriser et accompagner les expérimentations en matière de qualité de vie au travail (QVT). Dans le champ de la QVT, l’action de l’ANACT et du réseau a conduit à démultiplier les interventions expérimentales en entreprise afin de bâtir un modèle descriptif des démarches QVT et une méthode de mise en œuvre facilitant l’appropriation la plus large auprès des acteurs : l’édition d’un ouvrage pratique et d’une série de 4 séminaires en ligne ont notamment permis leur diffusion auprès des cibles prioritaires de l’Agence. La place de la QVT en tant qu’axe structurant dans le PST 3 ainsi que ses déclinaisons régionales, les plans régionaux santé au travail (PRST), marque d’ailleurs l’intérêt des pouvoirs publics et des partenaires sociaux pour cette approche de l’amélioration des conditions de travail. La thématique QVT représente 45 % du temps opérationnel du réseau ANACT-ARACT en 2017.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 177 -->
 
 ### b. Renforcer la prévention des risques professionnels (PRP) et encourager les politiques de promotion de la santé au travail
 
@@ -6174,7 +6001,6 @@ Sur ces trois thématiques, le réseau Anact-Aract a pu développer une offre é
 Les aides financières et l’accompagnement FACT sont attribués à des entreprises retenues au terme de deux appels à projets réalisés dans l’année, portant tous sur les priorités du COP. Ainsi, les deux appels à projet de 2017 ont permis de cibler l’attribution de l’aide financière publique sur des projets innovants portant sur les thèmes de l’innovation organisationnelle et managériale et le dialogue social.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2017 -->
 
 ### LE 3E PLAN SANTÉ AU TRAVAIL
 
@@ -6197,7 +6023,6 @@ Le PST 3 est structuré autour de 2 axes stratégiques principaux et d’1 axe �
 La DGT et la DGEFP ont un intérêt commun à mobiliser le réseau ANACT-ARACT pour optimiser les effets de leurs politiques respectives, les conditions de travail constituant un levier de performance économique et d’attractivité des entreprises et des territoires, ainsi que de bien-être et d’évolution des travailleurs. La cohérence des missions confiées par le ministère au réseau ANACT-ARACT a été ainsi renforcée par l’entrée d’un représentant de la DGEFP au conseil d’administration de l’ANACT. Les actions du réseau ANACT-ARACT, désormais situées à l’interface des politiques du travail et de l’emploi, prennent en compte les politiques de l’emploi portées par la DGEFP, notamment l’accès et le maintien durables en emploi des travailleurs, grâce à la prévention des risques, l’adaptation des postes et de l’organisation du travail ainsi que la gestion des parcours et la formation. L’action du réseau contribue ainsi à l’accès et au maintien en emploi durable et à la performance des entreprises. La démarche qualité de vie au travail fait en effet le lien entre conditions de travail et compétitivité, le maintien en emploi passe par l’amélioration des conditions de travail, en lien avec l’attractivité des territoires, ce que recherchent plus particulièrement, aux côtés de la DGT, la DGEFP et les Conseils régionaux.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 179 -->
 
 Pour l’année 2017, l’action du réseau ANACT-ARACT s’est inscrite dans le cadre des politiques nationales suivantes, relayées par les DIRECCTE, en cohérence avec les stratégies des différents partenaires au plan territorial et en particulier les régions :
 
@@ -6232,7 +6057,6 @@ Lancé le 9 juin 2015 par le Premier ministre, ce plan rassemble une série de m
 Ainsi qu’il a été acté lors de la conférence sociale du 19 octobre 2015, le réseau ANACT - ARACT a fortement vocation à accompagner les entreprises, en particulier les plus petites d’entre elles, pour faire face aux impacts de la transformation numérique sur le travail. L’action des ARACT peut d’une part s’organiser autour des problématiques de prévention des risques liés à l’usage des outils numériques, visées par l’action 1.21 du PST 3, selon des modalités variées : conduite d’expérimentations, accompagnement d’entreprises engagées dans des accords, chartes, plans d’action sur la charge de travail, droit à la déconnexion etc. D’autre part, les DIRECCTE pourront prendre appui sur l’expertise des ARACT en matière d’accompagnement des transformations des organisations de travail dans le cadre d’une offre de proximité s’adressant aux TPE-PME concernées par des programmes de modernisation impliquant les technologies numériques.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p180-t187 pages=180 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -6287,7 +6111,6 @@ La subvention pour charge de service public (SCSP, catégorie 32)de l'ANACT a é
 (1) voté
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 181 -->
 
 Le montant indiqué dans le compte de résultat 2017 au titre des crédits d'intervention (Transfert) ne correspond pas au montant indiqué dans le tableau de financement de l’État. En effet, en plus de la subvention versée par l’État de 1,225 M€ l’ANACT a bénéficié d'un remboursement de 107 000 € en raison d'actions non abouties. Ce remboursement a été sollicité après un « nettoyage » des conventions en cours.
 
@@ -6336,7 +6159,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p182-t125 pages=182 -->
 - **Unité** : (en milliers d’euros)
@@ -6390,7 +6212,6 @@ Le solde budgétaire est déficitaire de 1,7 M€.
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2017 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 183 -->
 
 <!-- tableau id=p183-t126 pages=183 -->
 - **Unité** : (en milliers d’euros)
@@ -6427,7 +6248,6 @@ Les opérations de remboursements d'emprunts - liées au non remboursement d’a
 La consommation des emplois hors plafond s’élève à 6 ETPT en 2017, contre 3 ETPT en 2016. Cette augmentation est liée à des embauches réalisées en cours d’année 2016 pour appuyer de nouveaux partenariats, ayant un impact année pleine sur l’année 2017.
 
 <!-- p. 185 -->
-<!-- entete-page: PROGRAMME 155 -->
 
 # Conception, gestion et évaluation des politiques de l'emploi et du travail
 
@@ -6444,7 +6264,6 @@ La consommation des emplois hors plafond s’élève à 6 ETPT en 2017, contre 3
 <!-- /sommaire -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6475,7 +6294,6 @@ Les objectifs transversaux du programme 155 ont été maintenus autour de trois 
 En matière de pilotage des ressources humaines, une gestion rigoureuse a permis de respecter les enveloppes de crédits allouées ainsi que le plafond d’autorisation d’emplois. Le taux de consommation des crédits de masse salariale est, quant à lui, de 99,9 %.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail RAPPORT ANNUEL DE PERFORMANCES Programme n° 155 187 -->
 
 Hors masse salariale et crédits du Fonds social européen, l’année 2017 a été marquée par un gel des crédits reportés, par une annulation totale de la réserve de précaution hors titre 2 ainsi que par une annulation supplémentaire de crédits de près d’un million d’euros. Le taux de consommation a atteint 99,98 % des crédits ouverts hors titre 2 et hors FSE ouverts, ce qui reflète une gestion rigoureuse et optimisée des crédits disponibles.
 
@@ -6504,7 +6322,6 @@ Hors masse salariale et crédits du Fonds social européen, l’année 2017 a é
 ### INDICATEUR 3.2 Notoriété des travaux d’études, statistiques, recherche et évaluation
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6570,7 +6387,6 @@ Mode de collecte des données de base : le recensement est réalisé par les dir
 L’ensemble est collecté et agrégé par la Mission de la diversité et de l’égalité des chances.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 189 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6611,7 +6427,6 @@ Le numérateur couvre également les coûts internes (titre 2) de support et de 
 Sont exclues les applications de collaboration, ainsi que les dépenses de reprographie.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Le numérateur comprend également les coûts internes de titre 2, calculés sur la base :
 
@@ -6670,7 +6485,6 @@ Le périmètre de cet indicateur comprend les marchés des programmes de la miss
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 191 -->
 
 Commentaires techniques
 
@@ -6695,7 +6509,6 @@ Les économies achats obtenues confirment la montée progressive en compétence 
 2.4 : En matière immobilière, aucun projet immobilier ne dépasse le seuil de 5 M€ retenu pour cet indicateur. S’agissant des systèmes d’information et de communication (SIC), le périmètre est défini par la liste des 50 projets informatiques sensibles pour le gouvernement retenus par la Direction interministérielle du numérique et du système d’information et de communication de l’État (DINSIC) pour le RAP 2017, dont quatre relèvent du périmètre des ministères sociaux. L’année 2017 a porté sur un projet : le déploiement du compte personnel d’activité, conformément à la loi du 17 août 2015 relative au dialogue social et à l’emploi, destiné à renforcer la sécurisation des parcours professionnels.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Les prévisions de gestion actualisées pour l’année 2017 ont ici été restreintes au seul champ du ministère du travail. Cette actualisation avait conduit à prévoir une absence significative d’écarts calendaire et budgétaire sur ce projet. L’exécution budgétaire et les délais sont respectés. De fait, le projet « compte personnel d’activité » n’est plus constitutif du périmètre des projets en dépassement, et le résultat 2017 de l’indicateur devient sans objet.
 
@@ -6740,7 +6553,6 @@ Mode de calcul : l’indicateur mesure la notoriété des travaux d’études, s
 La programmation annuelle des publications récurrentes de la DARES est publiée sur son site Internet. Le nombre important de publications, des retards dans la disponibilité des données mobilisées ou bien le souci de diffuser certaines publications non récurrentes en lien avec l’actualité économique et sociale, peuvent conduire à ajuster les dates de publication par rapport au calendrier prévu. Cependant, la trajectoire d’amélioration de cet objectif, confirmée en 2015, se poursuit à horizon 2018. L’objectif vise l’amélioration de la qualité du service offert par le ministère et les opérateurs. L’axe privilégié est la satisfaction des usagers et des citoyens.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 193 -->
 
 Le choix de cet objectif correspond à la nécessité de développer une politique de mise à disposition d’informations statistiques et d’études afin de répondre à une demande croissante de connaissances et d’évaluations de la part des décideurs publics et acteurs du monde économique et social, demande portée par les évolutions du cadre législatif et réglementaire, par les mutations du marché du travail et par l’attention permanente portée à l’efficacité de la dépense publique. Plus largement, une telle politique de mise à disposition de données statistiques et d’études vise à éclairer le débat public sur les questions du travail, de l’emploi et de la formation professionnelle.
 
@@ -6749,7 +6561,6 @@ Le choix de cet objectif correspond à la nécessité de développer une politiq
 3.2 : Les prévisions s’appuient sur le développement et la valorisation d’actions de communication auprès des médias et des partenaires institutionnels. Elles se fondent également sur l’intérêt croissant suscité par les travaux de la DARES dans le contexte socio-économique actuel et sur le rôle accru d’Internet, devenu le premier relais de médiatisation des travaux de la DARES depuis 2012. Le site Internet de la DARES, représente un levier d’action important pour faire connaître les publications de la DARES, tant au niveau des médias que des citoyens.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6792,7 +6603,6 @@ Le choix de cet objectif correspond à la nécessité de développer une politiq
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 195 -->
 
 <!-- tableau id=p195-t256 pages=195 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -6831,7 +6641,6 @@ Le choix de cet objectif correspond à la nécessité de développer une politiq
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6869,7 +6678,6 @@ Le choix de cet objectif correspond à la nécessité de développer une politiq
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 197 -->
 
 <!-- tableau id=p197-t256 pages=197 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -6905,7 +6713,6 @@ Le choix de cet objectif correspond à la nécessité de développer une politiq
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p198-t237 pages=198 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6945,7 +6752,6 @@ Le choix de cet objectif correspond à la nécessité de développer une politiq
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 199 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6991,7 +6797,6 @@ Le choix de cet objectif correspond à la nécessité de développer une politiq
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p200-t138 pages=200 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -7048,7 +6853,6 @@ Le choix de cet objectif correspond à la nécessité de développer une politiq
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 201 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7101,7 +6905,6 @@ Le choix de cet objectif correspond à la nécessité de développer une politiq
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Titre 2 Aucune modification n’est intervenue entre le PLF et la LFI 2017.
 
@@ -7140,7 +6943,6 @@ Le décret n° 2017-1639 du 30 novembre 2017 a porté annulation de crédits de 
 - Le décret n° 2017-1639 du 30 novembre 2017 a porté annulation de crédits hors titre 2 disponibles à hauteur de 940 149 € en AE et en CP.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 203 -->
 
 ### Taxations
 
@@ -7176,7 +6978,6 @@ En 2017, 4 fonds de concours ont abondé le programme 155.
 En 2017, 2 recettes provenant d’attribution de produits ont abondé le programme 155 : 2-2-00739 – Recettes provenant de la cession de documents, d’espaces publicitaires dans des publications autres que les bulletins officiels : ces ouvertures concernent notamment des ventes d’études de la direction de l'animation de la recherche, des études et des statistiques (DARES) et de supports papier de la délégation à l’information et à la Communication (DICOM)
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 2-2-00772 – Recettes de produits de cessions de biens mobiliers : ces attributions de produits sont principalement constituées des ventes de véhicules par les DIECCTE (directions des entreprises, de la concurrence, de la consommation, du travail et de l’emploi). La répartition des attributions de produits est la suivante :
 
@@ -7223,7 +7024,6 @@ Hors titre 2 La réserve de précaution sur le hors titre 2 s’élevait en déb
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 205 -->
 
 <!-- tableau id=p205-t138 pages=205 -->
 - **Unité** : (en ETPT)
@@ -7258,7 +7058,6 @@ Cet écart, équivalent à 3,2 % du plafond autorisé, s’explique principaleme
 Au total, le solde de -302 ETPT, s’il était corrigé de l’ensemble de ces effets, reviendrait à un niveau relativement similaire à celui de 2016.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p206-t150 pages=206 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -7308,7 +7107,6 @@ Les entrées prévues en 2017 (hors promotions vers la catégorie d’emplois su
 Au terme de l’exercice 2017, les entrées s’élèvent à 559 (60 réintégrations de droit, 179 primo-recrutements et 320 autres entrées).
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 207 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -7350,7 +7148,6 @@ La consommation des emplois en 2017 du programme 155 a pour source les données 
 La ventilation des emplois en ETPT par action présentée ci-dessus résulte de l’application des clés de répartition des effectifs issues de la dernière situation observée par direction pour l’administration centrale et des données de l’enquête « Affectations opérationnelles » pour les services déconcentrés au 31/12/2016. Au delà de l’actualisation des enquêtes ayant servi de base aux résultats, un travail de reventilation des effectifs a été effectué entre les différentes actions, à l’identique de ce qui a été réalisé pour le PLF 2018. La conjonction de ces deux mises à jour explique l’écart entre la prévision et la réalisation constatée.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p208-t138 pages=208 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -7414,7 +7211,6 @@ Les prestations sociales et allocations diverses versées en 2017 s’élèvent 
 Les -3,6 M€ inscrits sur la ligne « Autres » du poste « Débasage de dépenses au profil atypique » correspondent notamment au solde entre le versement du complément indemnitaire annuel (CIA) effectué en fin d’année 2016  au bénéfice des agents du ministère (-3,7 M€) et les rétablissements de crédits intervenus en 2016 (+0,2 M€).
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 209 -->
 
 ### GVT solde
 
@@ -7465,7 +7261,6 @@ Le coût global correspond au coût moyen par agent, hors catégorie 23, constat
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les mesures catégorielles exécutées en 2017, dont le montant s’établit à 7 M€, sont les suivantes :
 
@@ -7518,7 +7313,6 @@ Elles se décomposent de la manière suivante :
 - 0,93 M€ pour la manifestation de Noël, les bons cadeaux, l’aide aux familles par des services d’aide à domicile au moyen de CESU (chèque emploi service universel) ;
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 211 -->
 
 - 1,44 M€ pour la vie associative culturelle, sportive et de loisirs ainsi qu’au titre de la contribution à la mutuelle de référence des ministères sociaux pour la période 2011-2017 à laquelle l’administration apporte une participation employeur ;
 
@@ -7556,7 +7350,6 @@ Les travaux conduits depuis 2013 ont permis de mieux évaluer les besoins nouvea
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -7599,7 +7392,6 @@ Les travaux conduits depuis 2013 ont permis de mieux évaluer les besoins nouvea
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 213 -->
 
 <!-- tableau id=p213-t161 pages=213 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -7635,7 +7427,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 +reports 2016 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7654,7 +7445,6 @@ Les engagements non couverts par des paiements au 31 décembre 2017, d’un mont
 - 11,7 M€ pour les dépenses informatique d’administration centrale relatifs aux projets applicatifs pluriannuels.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 215 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7701,7 +7491,6 @@ Les crédits inscrits sur cette action contribuent au financement d’opération
 En 2017, la poursuite du développement du système d’information et de gestion (Ma-démarche-FSE), l’organisation d’événements symboliques pour le FSE (« 2017, les 60 ans du FSE ») et le déploiement de la stratégie de communication, exigée par la Commission européenne, tendant à promouvoir la visibilité du FSE ont concouru à maintenir un niveau significatif de consommation des crédits d’assistance technique du Fonds Social Européen.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p216-t175 pages=216 -->
 - **Titre** : ACTION N° 08 Fonctionnement des services
@@ -7741,7 +7530,6 @@ Les dépenses des DIRECCTE et de la DIECCTE de la Martinique inscrites à l’ac
 Dépenses de modernisation : aucune dépense n’est comptabilisée en 2017 sur le programme 155. Ces dépenses ne concernent que l’administration centrale et sont comptabilisées en gestion sur le programme 124.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 217 -->
 
 ### Les frais de justice et de contentieux : 1,9 M€ en AE et en CP
 
@@ -7784,7 +7572,6 @@ L’écart entre les crédits inscrits en LFI 2017 et la réalisation provient :
 - des crédits transférés en gestion au profit du programme 124 (tels que mentionnés dans les éléments transversaux) pour 13 831 972 € en AE et 12 616 948 € en CP, correspondant aux crédits dédiés à la bureautique, aux infrastructures ainsi qu’au financement des projets applicatifs portés par les directions support d’administration centrale)
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 - des crédits reçus du décret de virement n° 2017-1649 du 30 novembre 2017 en provenance du programme 102 « Accès et retour à l’emploi » d’un montant de 2 500 000 € en AE et CP afin de financer le portail de l’alternance, le SI des Missions Locales, la refonte du SI de la commission nationale de la certification professionnelle (CNCP) ainsi que la refonte des SI de la formation professionnelle, rendant possible la création d'un point d'accès unique, afin de faciliter l'appropriation et l'utilisation des services.
 
@@ -7824,7 +7611,6 @@ S’agissant des dépenses effectuées par les services déconcentrés, elles se
 Les dépenses d’investissement comptabilisées en 2017 sont liées à la procédure d’immobilisation du portail THESSALIE, qui permet aux DIRECCTE de disposer d’indicateurs de suivi de la mise en œuvre des politiques du travail et de l’emploi ainsi que des données relatives au marché du travail.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 219 -->
 
 <!-- tableau id=p219-t162 pages=219 -->
 - **Titre** : ACTION N° 10 Affaires immobilières
@@ -7863,7 +7649,6 @@ En 2017, ces dépenses concernent uniquement les services déconcentrés de l’
 Cette action couvre les dépenses de communication des champs travail et emploi.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7907,7 +7692,6 @@ S'agissant des dépenses d'administration centrale :
 Les dépenses constatées correspondent au versement d’une subvention à une association partenaire de la DGEFP pour l’organisation d’un concours de réalisation de films portant sur la formation professionnelle des jeunes.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 221 -->
 
 <!-- tableau id=p221-t162 pages=221 -->
 - **Titre** : ACTION N° 12 Etudes, statistiques évaluation et recherche
@@ -7954,7 +7738,6 @@ La DARES a également participé au programme Évaluation des compétences des a
 La DARES a, d’autre part, mobilisé ses crédits pour poursuivre sa mission de production statistique  récurrente avec, en particulier, l’enquête sur l’activité et les conditions d’emploi de la main d’œuvre. Elle a poursuivi activement son action de réception et de traitement des données issues de la Déclaration sociale nominative (DSN), pour reconstituer les mouvements de main-d’œuvre.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Elle a parallèlement contribué au programme de travail du GIS-CREAPT rattaché au centre d’études de l’emploi (CEE) et participé au financement des enquêtes ECMOSS de l'INSEE.
 
@@ -8002,7 +7785,6 @@ Cette action porte l’ensemble des dépenses hors masse salariale visant à la 
 - la subvention pour charge de service public versée à l’INTEFP.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 223 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8038,7 +7820,6 @@ Les dépenses relatives à l’action sociale (titre 3) s’élèvent à 6,7 M�
 En 2017, la subvention pour charges de service public versée à l’INTEFP s’est élevée à 14,4 M€. Opérateur de l’État, l’INTEFP est chargé de la formation initiale et continue des agents de la mission « Travail et emploi », en particulier des inspecteurs et contrôleurs du travail.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p224-t150 pages=224 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -8078,7 +7859,6 @@ Constitués d’une partie des effectifs de la délégation générale à l’em
 Constitués d’une partie des effectifs de la DGEFP et d’une partie des effectifs des services déconcentrés, les effectifs de l’action 15 contribuent aux politiques publiques visant à prévenir et à prévoir l’impact des restructurations économiques. Leur nombre s’élève à 1 270 ETPT annuels, soit 13,8 % des emplois consommés en 2017.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 225 -->
 
 <!-- tableau id=p225-t174 pages=225 -->
 - **Titre** : ACTION N° 16 Personnels mettant en oœuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail
@@ -8107,7 +7887,6 @@ Les effectifs de l’action 16 sont les plus nombreux. Ils participent à l’ac
 Les effectifs de l’action 17 participent, en administration centrale (direction de l’animation de la recherche, des études et des statistiques – DARES) et dans les services en charge des études, des évaluations et des statistiques des services déconcentrés, aux activités de production et de mise à disposition d’informations statistiques sur l’emploi, le travail et la formation professionnelle, à la conduite et à la diffusion de travaux d’évaluation des politiques publiques de la mission et au développement des travaux de recherche et d’études. Leur nombre s’élève à 293 ETPT annuels, soit 3,2 % des emplois consommés en 2017.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p226-t181 pages=226 -->
 - **Titre** : ACTION N° 18 Personnels transversaux et de soutien
@@ -8131,7 +7910,6 @@ Constitués des agents chargés des fonctions d’état-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail OPÉRATEURS Programme n° 155 227 -->
 
 ## OPÉRATEURS
 
@@ -8181,7 +7959,6 @@ Prévision Réalisation
 Schéma d’emplois 2017 en ETP 0
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OPÉRATEURS PLR 2017 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -8215,7 +7992,6 @@ Créé par le décret n° 2005-1555, l’INTEFP est un établissement public de 
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail OPÉRATEURS Programme n° 155 229 -->
 
 L’écart entre le montant des subventions pour charges de services public versées par l’État à l’INTEFP indiqué dans le compte financier de l’opérateur et celui indiqué dans le tableau de financement de l’État provient d’un financement du programme 111 « Amélioration de la qualité de l’emploi et des relations du travail » à hauteur de 0,2 M€ en AE et 0,08 M€ en CP au titre d’une convention portant sur la mise en œuvre des formations communes issues du décret n° 2017-714 du 2 mai 2017, imputée par erreur en catégorie 32.
 
@@ -8258,7 +8034,6 @@ L’écart entre le montant des subventions pour charges de services public vers
 L’écart entre le montant des subventions pour charges de services public versées par l’État à l’INTEFP indiqué dans le compte financier de l’opérateur et celui indiqué dans le tableau de financement de l’État provient d’un financement du programme 111 « Amélioration de la qualité de l’emploi et des relations du travail » à hauteur de 0,2 M€ en AE et 0,08 M€ en CP au titre d’une convention portant sur la mise en œuvre des formations communes issues du décret n°2017-714 du 2 mai 2017, imputée par erreur en catégorie 32.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OPÉRATEURS PLR 2017 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -8317,7 +8092,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 918 896
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2017 Conception, gestion et évaluation des politiques de l'emploi et du travail OPÉRATEURS Programme n° 155 231 -->
 
 <!-- tableau id=p231-t150 pages=231 -->
 - **Titre** : ÉQUILIBRE FINANCIER

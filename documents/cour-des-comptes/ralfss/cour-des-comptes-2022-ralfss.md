@@ -62,7 +62,6 @@ FINANCES ET COMPTES PUBLICS LA SÉCURITÉ
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - II - Avis de la Cour sur la cohérence du tableau patrimonial au 31 décembre 2021 — p. 87
@@ -131,7 +130,6 @@ FINANCES ET COMPTES PUBLICS LA SÉCURITÉ
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - II - Des droits à redéfinir — p. 251
@@ -192,7 +190,6 @@ Il comprend notamment une analyse de l’ensemble des comptes des organismes de 
 La préparation du rapport est assurée, au sein de la Cour, par la chambre chargée du contrôle de la sécurité sociale. Les chambres régionales des comptes y contribuent pour certains sujets relatifs à la gestion hospitalière. En tant que de besoin, il est fait appel au concours d’experts extérieurs ; des consultations et des auditions sont organisées pour bénéficier d’éclairages larges et variés.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Trois principes fondamentaux gouvernent l’organisation et l’activité
 
@@ -273,7 +270,6 @@ Fait à la Cour, le 20 septembre 2022.
 \4. Piloter dans les lois de financement de la sécurité sociale la trajectoire financière des branches universelles (maladie hors prestations en espèces, famille et autonomie), en répartissant entre elles le montant total des recettes prévisionnelles (impôts et taxes et cotisations spécifiquement affectés aux branches, complétés par des fractions de CSG et de TVA modulées par branche) de manière proportionnelle aux objectifs de dépenses qui leur sont fixés (ministères chargés de la sécurité sociale, de l’économie et du budget) ;
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 \5. Définir une stratégie pluriannuelle de négociations conventionnelles, conformément aux objectifs de coordination et de gradation des soins fixés par la stratégie nationale de santé, et ajuster à cet effet le cadre législatif et réglementaire (ministère chargé de la santé et des affaires sociales, Cnam) ;
 
@@ -314,7 +310,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 [^1]: 1 Une telle évolution a été envisagée à plusieurs reprises par le ministère de la santé ou par la Cnam, qui en avait notamment fait la proposition dans son rapport Charges et produits de juillet 2016.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 \20. Publier l’arrêté rendant obligatoire pour les employeurs publics la déclaration des accidents de service et maladies professionnelles à la CNRACL, ainsi qu’à la Cnam afin de faciliter la coordination de la prévention des risques professionnels dans l’ensemble du secteur médico-social (ministère chargé de la santé et des affaires sociales, DGAFP, DGCL, CNRACL) ;
 
@@ -353,7 +348,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 \33. Engager un chantier de simplification ayant pour objectif d’harmoniser les périodes de référence, les périodicités d’actualisation et les bases-ressources des prestations sociales versées sous conditions de ressources ; en priorité, adopter une définition unique des éléments de salaires pris en compte par l’ensemble des bases-ressources des différentes prestations ;
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 \34. Parmi les possibilités d’utilisation des données du DRM, privilégier celle permettant de sécuriser le paiement à bon droit des prestations sociales pour leurs bénéficiaires et les organismes sociaux ; à ce titre, autoriser dans le droit positif l’usage du DRM pour le contrôle a posteriori des prestations versées, que celles-ci aient ou non été liquidées avec son concours (ministère chargé de la sécurité sociale, organismes sociaux) ;
 
@@ -386,7 +380,6 @@ Comme la Cour l’a rappelé à l’occasion de l’analyse de la situation et d
 [^3]: 3 Cour des comptes, La situation et les perspectives des finances publiques, juin 2022. 4 Drees, La protection sociale en France et en Europe en 2020, édition 2021. 5 Cour des comptes, Continuer à adapter le système de retraite pour résorber les déficits et renforcer l’équité, octobre 2021 ; Cour des comptes, Santé : garantir l’accès à des soins de qualité et résorber le déficit de l’assurance maladie, décembre 2021.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### Une situation financière dégradée, un redressement à engager (Partie I)
 
@@ -425,7 +418,6 @@ De 2010 à 2021, hors médicament et dépenses de biologie, la croissance des d�
 À la différence de ceux qui s’appliquent aux dépenses des établissements de santé ou de médicaments, peu d’outils sont à la disposition des partenaires conventionnels ou du Gouvernement pour réguler l’évolution des remboursements d’honoraires des professions libérales de santé. Par ailleurs, même si les conventions sont de plus en plus sollicitées pour orienter les pratiques des professionnels de santé, notamment à travers les modalités de leur rémunération, beaucoup reste à faire pour renforcer la contribution du secteur libéral à l’amélioration de la qualité de la dépense et de l’organisation du système de santé.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Alors que l’assurance maladie engage la renégociation des conventions avec certaines professions, la Cour propose de faire évoluer le cadre et le contenu de cet exercice.
 
@@ -468,7 +460,6 @@ Les établissements et services médico-sociaux qui prennent en charge ou accomp
 L’enquête conduite par la Cour éclaire de manière inédite la gravité de la situation, notamment dans les établissements pour personnes âgées dépendantes ou dans les maisons d’accueil spécialisés et les services médico-sociaux à domicile. La fréquence des accidents de travail et des maladies professionnelles est d’autant plus élevée que le taux d’encadrement, qui rapporte le nombre de soignants à celui des personnes prises en charge, est faible.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La prévention des risques professionnels, pour laquelle la Cour formule plusieurs recommandations, constitue donc un enjeu prioritaire d’amélioration de l’attractivité du secteur médico-social et de la qualité du service rendu aux usagers.
 
@@ -507,7 +498,6 @@ Plus de 100 Md€ de prestations sociales sont versés chaque année en fonction
 La Cour a analysé les apports du dispositif de ressources mensuelles (DRM) à travers sa première utilisation, dans le cadre de la réforme des aides personnelles au logement. Ce système d’information rassemble de manière automatique une grande partie des données relatives aux revenus des bénéficiaires de ces prestations (salaires versés par les employeurs et prestations sociales versées par les organismes de protection sociale). Si plusieurs recommandations sont formulées pour élargir l’utilisation du DRM au calcul et au contrôle d’autres prestations sociales, la simplification des assiettes et des règles de calcul constitue un objectif prioritaire.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Poursuivre la transformation de la sécurité sociale
 
@@ -536,7 +526,6 @@ Cette opération, préparée et mise en œuvre avec méthode, a été menée à 
 # contraintes, mais nécessaire
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -573,7 +562,6 @@ La LFSS 2022, qui prenait en compte les hypothèses de conjoncture de la deuxiè
 [^7]: 7 Dans son avis relatif aux projets de lois de finances et de financement de la sécurité sociale pour l’année 2022, le Haut Conseil a considéré « les prévisions d’emploi et de masse salariale pour 2021, qui ne tiennent pas compte des toutes dernières informations disponibles, trop basses » et relevé qu’« en raison d’une masse salariale qui pourrait être plus élevée que prévu par le Gouvernement, les recettes qui en dépendent pourraient, en conséquence, être également plus élevées que dans la prévision du Gouvernement ». 8 Les prévisions initiales du PLFSS 2022 étaient respectivement de 6,2 % et de 6,0 %.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 À périmètre constant9, le déficit du régime général et du FSV s’est réduit de 14,0 Md€ par rapport à 2020, le report de recettes de prélèvements sociaux des travailleurs indépendants de 2020 à 2021 expliquant toutefois ce progrès à hauteur de 10 Md€10.
 
@@ -620,7 +608,6 @@ Comme le montre le tableau ci-après, la branche maladie porte l’essentiel du 
 À périmètre constant, les produits du régime général et du FSV, nets de charges de recouvrement, ont crû de 41,2 Md€ (+ 10,5 %) en 2021 par rapport à 2020 et de 29,8 Md€ (+ 7,4 %) par rapport à 2019, avant la crise sanitaire. Hors évolutions de périmètre, les produits nets de la branche maladie ont connu en 2021 la progression la plus rapide de l’ensemble des branches (+ 13,7 %).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t191 pages=36 -->
 - **Titre** : Tableau n° 2 : produits nets 2021 du régime général et du FSV par branches (en Md€)
@@ -684,7 +671,6 @@ En dehors d’un effet de périmètre mineur15, la forte progression des recette
 [^12]: 12 Décret n° 2021-674 du 28 mai 2021 notamment. 13 En 2021, les personnes en activité partielle ont représenté en moyenne annuelle 1,5 % des personnes en emploi, contre 4,3 % en 2020. 14 En 2020, elle avait progressé plus fortement (+ 1,8 Md€, soit + 14,4 %) à la suite de son affectation exclusive au régime général. 15 La fraction de TVA affectée à l’assurance maladie a augmenté de 0,3 Md€ en contrepartie du transfert du financement de l’allocation supplémentaire d’invalidité (ASI), auparavant pris en charge par le budget de l’État.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 (- 0,8 %, contre + 14,2 % en 2020) reflète les impacts de sens opposé de l’effet en année pleine 2021 de la dernière augmentation des droits de novembre 2020 et de la reprise des achats transfrontaliers.
 
@@ -736,7 +722,6 @@ En 2021, les dépenses de l’Ondam intègrent désormais la quote-part des dép
 Le ministère chargé de la sécurité sociale a modifié en 2021 l’affectation de la contribution exceptionnelle des organismes complémentaires. À sa création en 2020, cette contribution (1 Md€ de recettes) a été présentée comme une contrepartie aux dépenses de crise. Son montant pour 2021 (0,5 Md€), malgré son caractère exceptionnel, a été pris en compte en déduction des dépenses pérennes. Sans cette imputation, le montant des dépenses hors crise aurait augmenté de 13,5 Md€ (+ 6,5 %).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 La frontière entre les sous-objectifs des établissements de santé et du
 
@@ -786,7 +771,6 @@ Comme en 2020, certaines dépenses de crise ne sont toujours pas considérées c
 [^20]: 20 Outre la contribution exceptionnelle des organismes complémentaires précitée (0,5 Md€), étaient prévues des mesures de régulation : pertinence et qualité des soins en ville (1 Md€), arrêts de travail et transports (0,3 Md€), structuration de l’offre de soins (0,8 Md€), baisse de prix des médicaments et dispositifs médicaux (0,7 Md€).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t195 pages=42 -->
 - **Titre** : Tableau n° 6 : exécution 2021 des dépenses de crise comparée à l’objectif initial de la LFSS 2021 et à l’exécution 2020 (en Md€)
@@ -840,7 +824,6 @@ La transformation et la revalorisation des métiers des soignants (pilier 1) est
 [^22]: 22 Soit 90 € nets par mois à compter du 1er septembre 2020, puis 93 € à compter du 1er mars 2021 dans les établissements de santé et pour personnes âgées non lucratifs (80 € à chaque fois et aux mêmes périodes dans les établissements privés lucratifs). L’estimation 2021 prend en compte l’effet en année pleine des revalorisations 2020.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 S’agissant des investissements dans les établissements et du numérique en santé (pilier 2), près de 1,1 Md€ aurait été engagé (contre 1,2 Md€ prévu en LFSS 2021). Au titre de ce pilier d’un montant de 6 Md€, relevant du plan « France relance » et financé par l’Union européenne, il est prévu de consacrer 2,5 Md€ (sur cinq ans) aux projets hospitaliers prioritaires23, 1,4 Md€ (sur 3 ans) au rattrapage du retard sur le numérique en santé à l’hôpital et en ville et 2,1 Md€ (sur cinq ans) à la modernisation des Ehpad et des résidences autonomie.
 
@@ -891,7 +874,6 @@ LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAI
 Nota : l’exécution 2020 est présentée selon le périmètre des dépenses de 2021. Source : Cour des comptes d’après les informations de la direction de la sécurité sociale
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Hors crise sanitaire, l’activité a renoué avec son dynamisme d’avant-crise : les dépenses d’honoraires de médecins spécialistes et de chirurgiens-dentistes, de soins infirmiers et de masso-kinésithérapie, et de transports de patients ont été particulièrement dynamiques.
 
@@ -928,7 +910,6 @@ La hausse des dépenses a également été soutenue par le maintien en 2021 du d
 [^26]: 26 La liste en sus regroupe les traitements (médicaments et dispositifs coûteux et innovants) financés par l’assurance maladie en sus des séjours hospitaliers. 27 Les montants provisoires estimés au titre d’un exercice N (mars et mai N+1 pour 2021) devraient être connus pour leur montant définitif en N+2 (mars 2023 pour 2021).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 e)  Des dépenses du secteur médico-social soutenues par le Ségur de la santé et des améliorations dans la prise en charge de résidents
 
@@ -963,7 +944,6 @@ En 2021, les charges nettes de la branche vieillesse du régime général ont at
 [^29]: 29 En intégrant à la base de comparaison 2020, les incidences de la création de la branche autonomie et l’affectation de l’État à la branche maladie du financement de l’allocation supplémentaire invalidité (ASI).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t195 pages=50 -->
 - **Titre** : Tableau n° 8 : prestations légales de la branche vieillesse du régime général (en Md€)
@@ -1024,7 +1004,6 @@ Les prestations extra-légales d’action sociale se sont élevées à 5,6 Md€
 [^31]: 31 Entre 2011 et 2019, le nombre des naissances a baissé de 823 000 à 753 000. En 2020, il s’est réduit à 735 000. Il est remonté à 738 000 en 2021. 32 Sur la Paje, voir chapitre VIII du présent rapport : « La prestation d’accueil du jeune enfant (Paje) : des objectifs inégalement atteints, une cohérence à restaurer ».
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ## II - En 2022, une poursuite de la réduction du déficit grâce à la seule dynamique des recettes
 
@@ -1063,7 +1042,6 @@ Dans son avis sur les PLF et PLFSS 2023, le HCFP a estimé « plausible » prév
 L’effet favorable sur les recettes du dynamisme de la masse salariale en 2022 sera atténué par les effets du remplacement de la prime exceptionnelle pour le pouvoir d’achat (Perpa) par la prime de partage de la valeur (PPV) : triplement du montant maximal de la prime exonéré de prélèvements sociaux et renforcement de l’exonération (en 2022 et en 2023, exonération de tout prélèvement fiscal et social pour l’employeur et le salarié jusqu’à trois Smic mensuels et social à partir de ce seuil). Comme celles de la Perpa, les pertes de recettes sociales liées à la PPV, non estimées, ne seront pas compensées par l’État.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 En dehors des droits sur les tabacs (- 5,5 %), les autres recettes que celles assises sur les revenus du travail seraient également très dynamiques : CSG sur les revenus du capital (+ 9,2 %), taxe sur les salaires (+ 7,3 %), TVA (+ 5,1 %) et CSG sur les revenus de remplacement (+ 2,6 % sur l’ensemble de ces revenus et + 4,9 % sur les seules retraites).
 
@@ -1104,7 +1082,6 @@ Malgré le niveau élevé de progression des dépenses hors covid pris en compte
 [^36]: 36 Dont 2,9 Md€ de dotations à SPF pour l’achat de vaccins, 0,9 Md€ à SPF hors vaccination, 4,5 Md€ de tests de dépistage, 0,7 Md€ pour la campagne vaccinale, 1,4 Md€ pour les indemnités journalières liées à la covid et 0,2 Md€ pour le FIR.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Le maintien d’une activité des établissements de santé publics et privés non-lucratifs à un niveau inférieur à celui de l’avant crise sanitaire n’a pas d’effet modérateur sur les dépenses du fait de la reconduction de la garantie de financement37 jusqu’à la fin de l’année 2022. Selon la CCSS de septembre, les dépenses relatives aux établissements de santé publics et privés seraient néanmoins inférieures de 0,4 Md€ à la prévision initiale, malgré les mesures relatives aux urgences et aux soins non programmés, sous l’effet d’une évolution plus modérée des dépenses relatives aux produits de la liste en sus, nettes de remises.
 
@@ -1165,7 +1142,6 @@ LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAI
 Pour importante qu’elle soit, la réduction en 2022 par rapport à 2021 du déficit des régimes de base et du FSV prévue par le PLFSS 2023 (soit 6,5 Md€) est légèrement moindre que la baisse attendue des dépenses liées à la crise sanitaire (soit 6,7 Md€). Hors dépenses liées à la crise sanitaire, le déficit ne diminuerait donc pas en 2022.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Ainsi, la progression des dépenses non liées à la crise sanitaire (+ 28,8 Md€, soit + 5,2 %) absorberait entièrement la forte augmentation des recettes permise par le dynamisme de l’emploi et des salaires.
 
@@ -1198,7 +1174,6 @@ Dans son avis sur les projet de loi de finances (PLF) et PLFSS pour 2023, le Hau
 S’agissant des prévisions de dépenses, le HCFP a en revanche estimé qu’elles pourraient être sous-estimées.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 En particulier, le PLFSS pour 2023 anticipe une quasi-disparition des dépenses d’assurance maladie liées à la crise sanitaire, dont le montant ne s’élèverait plus qu’à 1 Md€38, contre 11,5 Md€ anticipés pour 2022. Grâce à cette évolution, les dépenses de l’Ondam diminueraient légèrement en valeur absolue (- 0,8 %). Le HCFP a estimé que cette estimation, qui suppose notamment une chute massive des dépenses de tests (division par 20 par rapport à 2021), « risque de se révéler très insuffisante ».
 
@@ -1235,7 +1210,6 @@ Le déficit de la branche maladie se réduirait quant à lui à moins de 3 Md€
 [^39]: 39 Cette difficulté ne se pose pas pour les branches famille et autonomie, qui ont un caractère universel et a une incidence mineure pour la branche maladie (sauf exception, les autres régimes sont intégrés au régime général sur le plan financier) et AT-MP (le régime général concentre l’essentiel des recettes et des dépenses).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 L’effort de maîtrise des dépenses nécessaire à la réalisation de cet objectif serait d’autant plus significatif qu’il ferait suite à une hausse de grande ampleur des dépenses hors covid depuis 2019, qui a conduit à augmenter le montant de l’Ondam en valeur absolue de près d’un quart en quatre ans. En effet, en 2023, le montant des dépenses de l’Ondam hors covid atteindrait 243,1 Md€, contre 200,3 Md€ en 2019 (+ 21,4 %, à comparer à une hausse des prix hors tabac de 12,9 % en cumul). Pour près d’un tiers, cette hausse traduit l’incidence des mesures du Ségur de la santé, entendu au sens large (+ 13,4 Md€ de dépenses en cumul en 2023, dont 10,9 Md€ de dépenses pérennes de revalorisations salariales dans les établissements de santé et médico-sociaux).
 
@@ -1278,7 +1252,6 @@ L’accumulation des déficits expose l’Acoss à des risques croissants de ref
 [^41]: 41 Les Negotiable european commercial papers (ou NeuCP, ex-billets de trésorerie et certificats de dépôts) depuis 2007 sur le marché parisien, et les Euro commercial papers (ou ECP) depuis 2010 sur le marché londonien.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Des décrets ont fixé les versements de la Cades à l’Acoss à 20 Md€ en 2020, 40 Md€ en 2021 et 40 Md€ en 2022. Le tableau ci-après donne la répartition par exercice et par nature d’opérations des versements intervenus depuis 2021, ainsi que de ceux pouvant être anticipés pour 2023.
 
@@ -1332,7 +1305,6 @@ Au vu des prévisions du PLFSS 2023, la sécurité sociale recommencerait à se 
 [^43]: 43 Selon le PLFSS 2023, la Cades aurait des résultats excédentaires de 18,6 Md€ en 2022 (consacrés à hauteur de 15 Md€ à l’amortissement des déficits de la sécurité sociale et de 3 Md€ à la dernière tranche de dotations aux hôpitaux) et de 17,7 Md€ en 2023 (entièrement disponibles pour le désendettement de la sécurité sociale).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ##### 3 - Un allongement prévisible de la durée de vie de la Cades à conditionner à une trajectoire de retour à l’équilibre
 
@@ -1371,7 +1343,6 @@ Une part importante des revenus des ménages prend ainsi en France la forme de p
 [^45]: 45 Cour des comptes, Une stratégie de finances publiques pour la sortie de crise, rapport au Premier ministre, juin 2021.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 S’agissant des prestations familiales et, plus généralement, des aides aux familles, les pouvoirs publics avaient décidé d’en moduler plus fortement les règles d’attribution et de calcul en fonction des revenus des ménages et de renforcer ainsi la redistribution verticale qu’elles opèrent entre les différents niveaux de revenus46. À partir de 2023 toutefois, selon l’annexe B du PLFSS 2023, la progression des dépenses de la branche redeviendrait très dynamique47, sous l’effet de l’indexation des prestations sur l’inflation, de l’augmentation de montants ou de l’extension du champ de prestations48 et de transferts de prise en charge au bénéfice de la branche maladie (2 Md€ au titre des indemnités journalières maternité en 2023).
 
@@ -1400,7 +1371,6 @@ La réorganisation du système hospitalier par une réduction des capacités et 
 [^51]: 51 Pour l’optique, la mise en œuvre du 100 % santé a toutefois conduit à une augmentation du reste à charge en raison de la baisse de la prise en charge sur les produits au tarif libre et du faible succès des lunettes remboursées. 52 Drees, « Les dépenses de santé en 2020 », édition 2021. 53 Cour des comptes, « Dix ans d’évolution des systèmes de soins et de prise en charge des dépenses de santé en Europe : de profonds changements, des enseignements pour des réformes du système de soins en France », in Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018. 54 Les effectifs de médecins ont continué à augmenter en France (226 859 en 2019, tous modes d’exercice confondus, soit + 5 % depuis 2008), de même que celui des agents de la fonction publique hospitalière (1,18 million fin 2019, soit + 16 % depuis 2008).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### Le dynamisme des rémunérations des professionnels de santé
 
@@ -1433,7 +1403,6 @@ Pour la famille, et notamment l’accueil du jeune enfant, la France consacre de
 [^57]: 57 Loi organique n° 2022-353 du 14 mars 2022. 58 Chapitre II, « Le financement de la sécurité sociale, des règles à stabiliser et à clarifier ».
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 En matière de retraite, l’âge moyen de départ en France est relativement faible, en raison en particulier de la fréquence des départs anticipés à la retraite : il était estimé en 2019 à 62,3 ans en moyenne pour les hommes et à 62,2 ans pour les femmes, contre 64 ans et 63,5 ans dans l’Union européenne. Le système de retraite continuerait à connaître des déficits pendant au moins dix ans, bien que de moindre ampleur que ceux anticipés il y a trente ans, avant les réformes intervenues depuis lors.
 
@@ -1458,7 +1427,6 @@ Sur un autre plan, enfin, la part des dépenses de santé socialisées par l’a
 [^62]: 62 Chapitre IV du présent rapport, « L’imagerie médicale, des évolutions en cours, des réformes encore nécessaires ». 63 Cour des comptes « Les dépenses de biologie médicale : des efforts d’efficience encore insuffisants », « La télésanté : des outils à mettre au service de la coordination des soins » et « Soins de suite et de réadaptation, soins psychiatriques, accueil des personnes âgées dépendantes et des personnes handicapées : dix ans de réformes inabouties du financement des établissements et services », Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2021. 64 Chapitre III du présent rapport, « La contribution des conventions avec les professionnels de santé de ville à la maîtrise et à la qualité des dépenses d’assurance maladie : des progrès à poursuivre, des évolutions nécessaires ».
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -1477,7 +1445,6 @@ Un retour à l’équilibre financier de la sécurité sociale appelle ainsi la 
 # Avis de la Cour sur la cohérence des tableaux d’équilibre et du tableau patrimonial de la sécurité sociale pour l’exercice 2021
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -1512,7 +1479,6 @@ Le tableau d’équilibre de l’ensemble des régimes obligatoires de base regr
 [^67]: 67 Depuis l’instauration de la protection universelle maladie (Puma) en 2016, le tableau d’équilibre de la branche maladie du régime général de sécurité sociale intègre les charges et produits liés aux droits de base de l’ensemble des régimes obligatoires de base d’assurance maladie, financièrement intégrés au régime général. Ces droits de base correspondent aux prestations servies par le régime général. 68 Depuis 2016, conformément à une recommandation de la Cour, l’article 1er de la loi de financement de la sécurité sociale intègre une rubrique relative au Fonds de solidarité vieillesse (FSV) au sein du tableau d’équilibre du régime général et de celui de l’ensemble des régimes obligatoires de base de sécurité sociale. 69 Le périmètre de ce tableau d’équilibre comprend les 29 régimes mentionnés sur la liste triennale annexée au projet de loi de financement pour 2021 (dernière publication, avec les données relatives à l’exercice 2019) ainsi que les régimes de retraites du Sénat.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Une partie de ces régimes, fermés ou ayant fait l’objet d’un transfert ou d’une fusion, n’a pas enregistré de dépenses ou recettes en 202170..
 
@@ -1563,7 +1529,6 @@ Toutefois, comme la Cour l’a relevé dans le rapport de certification des comp
 [^74]: 74 Voir Cour des comptes, Certification des comptes du régime général de sécurité sociale - exercice 2021, mai 2022. 75 Les soldes ne correspondent pas systématiquement à la différence des montants, en raison de l’application des règles d’arrondis. Les montants totaux de produits et de charges ne correspondent pas à la somme des produits et des charges, compte tenu de l’élimination des produits et charges réciproques liés à des transferts entre branches ou avec le FSV.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ###### Tableau n° 15 : tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale
 
@@ -1622,7 +1587,6 @@ En application des dispositions de l’article LO. 111-3 du code de la sécurit�
 [^78]: 78 Sur cette question, voir C- 2 infra.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 \3. les tableaux d’équilibre sont établis en procédant à des
 
@@ -1661,7 +1625,6 @@ La Cour relève que, pour l’exercice 2021, huit rapports ne lui avaient pas é
 [^80]: 80 Régimes gérés par la Caisse des dépôts et consignations, à l’exception de la CNRACL, ainsi que le régime de retraite de la Banque de France. 81 L’article D. 114-4-5 du code de la sécurité sociale dispose que « les comptes annuels ou les comptes combinés annuels sont transmis, accompagnés du rapport du commissaire aux comptes, aux autorités administratives compétentes et, pour information, à la Cour des comptes. Cette transmission intervient avant le 1er juin qui suit la fin de l'exercice et quarante-cinq jours au plus tôt après leur réception par les commissaires aux comptes ».
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 <!-- tableau id=p084-t222 pages=84 -->
 - **Titre** : Tableau n° 17 : synthèse des opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2021 des régimes obligatoires de base et du FSV
@@ -1691,7 +1654,6 @@ S’agissant des autres régimes, les comptes pour lesquels la Cour a été dest
 [^82]: 82 Voir Cour des comptes, Certification des comptes du régime général de sécurité sociale – exercice 2021, mai 2022. 83 Le recouvrement de ces prélèvements sociaux a été transféré au réseau des Urssaf au 1er janvier 2021.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ##### 3 - Des modalités d’élaboration des tableaux d’équilibre non conformes au cadre normatif en vigueur
 
@@ -1736,7 +1698,6 @@ Le périmètre du tableau patrimonial est moins étendu que celui de la loi de f
 [^84]: 84 Caisses de retraites des députés et du personnel de l’Assemblée nationale.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 En 2021, le périmètre du tableau patrimonial comprend désormais la Caisse nationale de solidarité pour l’autonomie (CNSA), organisme gestionnaire de la cinquième branche autonomie, nouvellement créée. L’incidence sur les soldes du bilan patrimonial est toutefois de faible ampleur (+ 0,4 Md€ sur le total du bilan) dans la mesure où la majeure partie de son activité était auparavant retracée dans les comptes des branches maladie et famille.
 
@@ -1808,7 +1769,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 <!-- p. 89 -->
 
@@ -1846,7 +1806,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Le tableau patrimonial au 31 décembre 2021 traduit la dégradation de la situation patrimoniale de la sécurité sociale, dans le contexte de deux exercices marqués par les conséquences financières de la crise sanitaire. Il est établi à partir des comptes publiés par les organismes nationaux des régimes de base de sécurité sociale, notamment ceux du régime général, affectés par les traitements retenus pour comptabiliser les cotisations et contributions sociales des travailleurs indépendants, qui conduisent à ne pas donner une image fidèle de la répartition du déficit du régime général entre les deux exercices 2020 et 2021 (cf. avis sur les tableaux d’équilibre supra). Cette distorsion affecte le montant total des fonds propres au 31 décembre 2020, mais plus au 31 décembre 2021 ; leur ventilation entre le report à nouveau et le résultat de l’exercice 2021 s’en trouve cependant affectée.
 
@@ -1885,7 +1844,6 @@ L’endettement financier net de la sécurité sociale, qui correspond à la dif
 déficits qui lui ont été transférés, son résultat annuel excédentaire étant affecté à cet amortissement. Créé pour concourir au financement à long terme des régimes de retraite de base, le FRR verse annuellement 2,1 Md€ à la Cades entre 2011 à 2024 en application de la loi de financement de la sécurité sociale pour 2011. La loi du 7 août 2020 prévoit, à partir de 2025, un versement annuel de 1,45 Md€ du FRR à la Cades sans limitation de durée, et donc implicitement jusqu’à l’extinction du fonds. 91 En application de l’article 1 du décret n° 2021-40 du 19 janvier 2021 et du décret n° 2022-23 du 11 janvier 2022. 92 Conformément aux dispositions de l’article 50 de la LFSS pour 2021, ces dotations ont un effet neutre sur le résultat de la branche maladie, qui a enregistré 1,4 Md€ de charges et de produits à ce titre. 93 Pour l’essentiel, l’endettement social est porté par la Cades et par l’Acoss. 94 Les actifs financiers sont principalement détenus par le FRR (26,1 Md€), la Cades (7,4 Md€), le régime de retraites de la Banque de France (12,4 Md€), non doté de la personnalité morale, l’Acoss (10,9 Md€) et la MSA (1,9 Md€).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Cette hausse recouvre notamment :
 
@@ -1928,7 +1886,6 @@ En application des dispositions de l’article LO. 111-3 du code de la sécurit�
 [^31]: 31 décembre 2021 a un caractère variable et présente dans certains cas des insuffisances, comme le soulignent les opinions exprimées par la Cour sur les comptes de l’activité de recouvrement et des branches du régime général de sécurité sociale et celles des commissaires aux comptes de la Mutualité sociale agricole et de la Cades.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Par ailleurs, la Cour appelle l’attention sur les cinq éléments suivants, nécessaires à la compréhension des informations procurées par le tableau patrimonial au regard de celles portées dans les états financiers de plusieurs entités majeures de son périmètre :
 
@@ -1953,7 +1910,6 @@ de financer le paiement des pensions réglementaires non couvertes par les reven
 [^102]: 102 Ces titres, essentiellement détenus par les régimes autres que le régime général, sont principalement portés par la CNAVPL (1,4 Md€), la MSA (1,2 Md€), la CNBF (0,5 Md€), la CRPCEN (0,2 Md€) et la Banque de France (0,2 Md€). 103 . Le plan comptable général (PCG) définit les valeurs de placement comme étant des titres acquis en vue de réaliser un gain à brève échéance, tandis que les titres de participation sont détenus de façon durable et permettent d’exercer une influence sur la société émettrice des titres ou d’en assurer le contrôle. 104 Les dotations sont comptabilisées au compte #103 (biens de pleine propriété). 105 Conformément au décret n° 2021-40 du 19 janvier 2021. 106 L’article 1er de la loi du 7 août 2020 relative à la dette sociale et à l'autonomie prévoit un plafond de versements de la Cades de 13 Md€ dans la limite de 5 Md€ annuels, tandis que la Cnam verse aux hôpitaux sur une durée maximale de dix ans (art. 50 de la LFSS pour 2021). Le niveau de cette majoration des fonds propres pourrait atteindre jusqu’à 9 Md€ à la fin de l’exercice 2023 (soit 13 Md€ de montants perçus de la Cades par la Cnam pour 4 Md€ versés).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 #### C - Motivations détaillées de l’avis de la Cour
 
@@ -1988,7 +1944,6 @@ Les travaux menés par la Cour afin de vérifier la cohérence des tableaux d’
 [^108]: 108 Le projet de loi d’approbation des comptes de la sécurité sociale doit être déposé avant le 1er juin de l’année suivant celle de l’exercice auquel il se rapporte. Cette loi approuve les tableaux d’équilibre du dernier exercice clos des régimes obligatoires de base de sécurité sociale et des organismes concourant à leur financement (le FSV), ainsi que le rapport (prévu
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Ce nouveau calendrier suppose que les éléments nécessaires à ces travaux soient fournis dans des délais permettant leur audit. S’agissant du tableau patrimonial, une avancée importante a été réalisée, la majeure partie des documents ayant été communiquée dès la mi-avril 2022 Concernant toutefois les tableaux d’équilibre relatifs à l’exercice 2021, malgré des efforts significatifs de la direction de la sécurité sociale et de plusieurs régimes, la Cour avait uniquement reçu à la mi-mai 2022 :
 
@@ -2023,7 +1978,6 @@ La Cour formule ainsi les recommandations suivantes :
 \3. (recommandation réitérée) mettre fin aux contractions de produits et de charges dans les tableaux d’équilibre, non conformes au cadre normatif fixé par la loi organique relative aux lois de financement de la sécurité sociale, pour l’établissement des comptes des régimes obligatoires de base de sécurité sociale (ministère chargé de la sécurité sociale).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 <!-- tableau id=p102-t223 pages=102 -->
 - **Titre** : Tableau n° 19 : liste des régimes intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présentés par branche
@@ -2070,7 +2024,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 # des règles à clarifier et à stabiliser
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -2109,7 +2062,6 @@ Toutes branches confondues, la part des cotisations (266,1 Md€ en 2021) dans l
 [^112]: 112 Un rapport de l’inspection générale des finances (« La branche autonomie : périmètre, gouvernance et financement ») de septembre 2020 proposait notamment de transférer à la branche autonomie le financement de deux dépenses du budget de l’État : l’allocation aux adultes handicapés (AAH, 10,6 Md€) et l’« aide au poste » versée par l’État aux établissements et services d’aide par le travail (Esat), au titre de la garantie de rémunération des travailleurs handicapés (1,5 Md€ en 2020).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 Les autres recettes comprennent principalement des impôts (207,6 Md€ en 2021) : la contribution sociale généralisée (CSG) qui représente une part stable des recettes depuis le début des années 2000 (19,7 % en 2021), la TVA (8,2 %) et d’autres impôts et taxes affectés (Itaf, 10,3 %) dont les parts ont, au contraire, beaucoup augmenté. Elles intègrent aussi la contribution d’équilibre de l’État (« contributions publiques ») au régime des pensions des fonctionnaires, assimilée à des cotisations employeur (7,8 %). Le solde (4 %) est constitué de transferts, d’autres produits techniques et de divers autres produits (produits financiers notamment).
 
@@ -2136,7 +2088,6 @@ En outre, à partir de 1993, les politiques de soutien à l’emploi marchand et
 [^113]: 113 Avant la création de la CSG, l’objectif de réduction du coût du travail peu qualifié s’était traduit par un déplafonnement de l’assiette des cotisations, engagé à partir de 1967 et achevé en 1984 pour la maladie et effectué en 1991 pour les AT-MP et la famille. Depuis 1991, une partie des cotisations d’assurance vieillesse de base est déplafonnée, tandis que les prestations restent calculées par référence au plafond. 114 La CSG sur les revenus d’activité (au taux en vigueur de 9,2 %) a remplacé l’essentiel des cotisations salariales maladie (6,05 points) en 1997-1998 et la fraction résiduelle de celles-ci (0,75 point) en 2018. Depuis 2018, elle compense par ailleurs la suppression des cotisations salariales d’assurance chômage (2,4 points). 115 Arrêt de Ruyter n° c-623/13 du 26 février 2015 de la Cour de justice de l’Union européenne, confirmé par l’arrêt Dreyer n° c372/18 du 4 mars 2019 du Conseil d'État, y compris quand la CSG est affectée à une entité de sécurité sociale ne versant pas de prestations – FSV ou Cades.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 Depuis la LFSS pour 2011, les allègements généraux sont, en principe, compensés par des affectations de recettes fiscales de l’État dits « pour solde de tout compte », notamment par une fraction de TVA (44,3 Md€ au total en 2021) et par la totalité du produit de la taxe sur les salaires (15,4 Md€ en 2021). Les exonérations ciblées sont, elles, compensées à l’euro près par des crédits budgétaires, selon le principe posé par l’article L. 131-7 du code de la sécurité sociale (loi « Veil » du 27 juillet 1994117). La loi de financement peut cependant y déroger (ainsi, l’exonération de cotisations salariales sur les heures supplémentaires, soit 1,8 Md€ en 2021, décidée par la LFSS pour 2019, n’est pas compensée). D’autres modalités ont également été appliquées, notamment le transfert à l’État du financement de prestations non contributives118.
 
@@ -2172,7 +2123,6 @@ Les modes de financement de la protection sociale en Europe reflètent encore au
 Les évolutions sont aussi différentes. En France, la part des cotisations sociales dans les recettes de la protection sociale a baissé de 7,7 points entre 2010 et 2019. La Belgique a connu une évolution similaire, quoique moins marquée. En Espagne et en Allemagne au contraire, la part des cotisations a augmenté de 3 % sur la période. En Allemagne, cette croissance s’inscrit dans le contexte d’une politique de strict équilibre des comptes sociaux et d’un financement des prestations contributives par les seules cotisations, dont les taux sont restés stables.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 ##### 2 - Sauf exception, des niveaux de financement par cotisations ou par impôts en cohérence incertaine avec les prestations servies
 
@@ -2199,7 +2149,6 @@ Concernant la branche maladie (77,3 Md€ de cotisations en 2021), la création 
 119 Les personnes (titulaires de minima sociaux) qui n’étaient rattachables à aucun régime, en tant qu’actif, ancien actif ou ayant droit, ont alors été couvertes, à condition toutefois de demander l’attribution chaque année de cette aide. 120 Depuis lors, bénéficient de manière permanente d’une prise en charge de leurs frais de santé les actifs et anciens actifs et, à titre subsidiaire, les personnes qui résident de manière stable et régulière en France (conjoints inactifs, titulaires de minima sociaux). La CMU-B a parallèlement été supprimée. 121 Pour une dizaine de régimes professionnels, sont appliqués des taux de prise en charge plus élevés que ceux du régime général. Compte tenu de l’intégration financière de ces régimes au régime général, ce dernier supporte une charge de transfert à ce titre (0,6 Md€). La fermeture des deux principaux régimes concernés (mines et agents statutaires de la SNCF) entraînera à terme la disparition de l’essentiel de cette charge. 122 Conseil d’analyse économique, Gouverner la protection sociale : transparence et efficacité, janvier 2016. 123 Le modèle Ines-Omar de la Drees indique que la population d’âge actif des 16-65 ans bénéficie de 43 % des prestations en nature de l’assurance-maladie. Rapportées à cette seule tranche d’âge, les cotisations affectées à la branche, une fois retirée la part consacrée au financement des prestations en espèces (indemnités journalières maladie-maternité et pensions d’invalidité), prennent en charge 55 % des frais de santé.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 Le poids des cotisations apparaît en revanche très élevé pour la branche famille124, qui verse exclusivement des prestations non contributives125. Certaines prestations, qui favorisent la conciliation entre vie familiale et vie professionnelle et soutiennent ainsi le taux d’activité des femmes, procurent certes des avantages aux entreprises. En 2021, elles ne comptaient toutefois que pour 33,9 % des charges nettes de la branche (16,5 Md€), à comparer à la part du financement par cotisations, à la seule charge des employeurs et des travailleurs indépendants, qui s’élevait à 61,3 % (32 Md€).
 
@@ -2238,7 +2187,6 @@ L’ensemble des financements que la branche famille prend ainsi en charge au ti
 [^126]: 126 Voir chapitre VII du présent rapport, Les droits familiaux de retraite. 127 L’État finance les majorations de pensions pour enfants des fonctionnaires et certains régimes de professions libérales n’en attribuent pas.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 #### B - Des circuits de financement peu lisibles et instables
 
@@ -2277,7 +2225,6 @@ L’annexe 6 au projet de loi de financement de la sécurité sociale pour 2022 
 [^129]: 129 Voir chapitre VII du présent rapport, Les droits familiaux de retraite.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 Au cours des années récentes, les LFSS ont affecté la plupart des Itaf à une seule branche130. Les flux financiers ont ainsi été simplifiés et rendus plus cohérents. Certains Itaf ont cependant été réaffectés en fonction d’objectifs d’évolution des soldes des branches concernées, dans des conditions opaques131. Le retrait régulier de CSG et d’autres impôts des recettes de la branche famille a renforcé l’inadéquation de sa structure de financement à la nature de ses prestations, en faisant croître la part relative des cotisations.
 
@@ -2306,7 +2253,6 @@ Chaque année, des rééquilibrages de financements sont assurés entre branches
 [^133]: 133 Entre 2017 et 2018, 1 Md€ de cotisations a été ainsi transféré par décret de la branche AT-MP à la branche maladie par réduction des taux AT-MP et hausse des taux maladie.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 Des transferts répétés de recettes ont été opérés au profit de la branche maladie, y compris au détriment de la branche vieillesse et du FSV, pourtant structurellement déficitaires134.
 
@@ -2345,7 +2291,6 @@ L’affectation de certains impôts et taxes à la sécurité sociale se justifi
 [^135]: 135 Cour des comptes, Les lois de financement de la sécurité sociale : un cadre à réformer, Rapport annuel sur l’application des lois de financement de la sécurité sociale, octobre 2021.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 Des impositions affectées exclusivement à la branche maladie concourent directement à la réalisation d’objectifs de maîtrise des dépenses de santé et d’assurance maladie (remises sur les prix publics des médicaments et des dispositifs médicaux versées par les entreprises du secteur pharmaceutique et les producteurs et distributeurs de dispositifs médicaux, taxes et clauses de sauvegarde sur les médicaments, contributions spécifiques sur les entreprises du secteur pharmaceutique et impositions sur les contrats des complémentaires santé).
 
@@ -2378,7 +2323,6 @@ actuellement affectés au FSV et à la branche famille qui financent le minimum 
 [^138]: 138 Catégories actives, retraite anticipée carrière longue, retraite anticipée handicapés, incapacité permanente et amiante, retraite pour inaptitude et invalidité, bonifications de durées, compte professionnel de prévention, majoration de durée d’assurance pour enfants, minimum contributif, minimum garanti… 139 Ce coût serait estimé selon des conventions de calcul suivant des méthodes statistiques définies de manière stable dans le temps. Dès à présent, la Drees et la Cnav procèdent à des estimations périodiques.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 <!-- tableau id=p124-t210 pages=124 -->
 - **Titre** : Tableau n° 22 : le financement des prestations contributives et des droits et prestations non contributifs dans des sections distinctes
@@ -2420,7 +2364,6 @@ Afin de ne pas pénaliser la branche famille, ces pertes de recettes de cotisati
 Pour leur part, les cotisations qui cesseraient d’être affectées à la branche famille pourraient être réattribuées soit à la branche vieillesse, en renforçant ainsi la part des cotisations dans son financement, aujourd’hui faible (voir supra), soit au financement des prestations en espèces de la branche maladie (indemnités journalières maladie et pensions d’invalidité). Le financement de ces dernières prestations est aujourd’hui assuré de manière indistincte par des cotisations patronales, de la CSG et d’autres impôts, alors qu’il s’agit de prestations à caractère contributif dont les dépenses appellent un effort accru de régulation.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 #### B - Redéfinir les conditions du pilotage financier des branches selon la nature de leurs prestations
 
@@ -2459,7 +2402,6 @@ Pour les branches contributives (retraites) ou à vocation assurantielle (pour l
 [^143]: 143 Cour des comptes, « La tarification des accidents du travail et maladies professionnelles : une gestion lourde, un caractère incitatif à renforcer », Rapport annuel sur l’application des lois de financement de la sécurité sociale, octobre 2018. 144 Le projet de loi organique relatif au système universel de retraite, adopté en première lecture par l’Assemblée nationale, proposait de retenir une durée de cinq années.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 En conséquence, ces branches auraient vocation à être étanches par rapport aux autres en recettes comme en dépenses. Pour assurer leur équilibre de moyen-terme, des mécanismes d’ajustement prédéfinis pourraient être introduits dans l’évolution des paramètres des prestations et des cotisations145. Une fois la dette sociale amortie, les éventuels excédents auraient vocation à être mis en réserve afin de lisser les impacts de la conjoncture économique sur les recettes.
 
@@ -2488,7 +2430,6 @@ Afin d’en assurer l’effectivité, les principes suivants pourraient être in
 L’accent ainsi placé sur la norme de dépense pour les branches à caractère universel ne remettrait pas en cause l’objectif général central d’un retour à l’équilibre financier de chacune des branches de la sécurité sociale. Il conduirait, en revanche, à l’organiser de manière plus précise et efficace, dans un cadre adapté à la nature des prestations, à l’évolution spontanée des dépenses qui leur sont liées et aux leviers à privilégier pour garantir le retour à l’équilibre financier des différentes branches.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -2531,7 +2472,6 @@ Enfin, la Cour estime qu’il conviendrait d’envisager le regroupement de l’
 # des dépenses à renforcer
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -2564,7 +2504,6 @@ L’article L. 162-14-1 du code de la sécurité sociale définit le contenu des
 [^147]: 147 Cf. articles L. 162-15, L. 162-14 et L. 162-16-1 du code de la sécurité sociale. 148 Honoraires et rémunérations ; contrats individuels et collectifs portant sur l’évolution de l’activité des professions concernées ; conditions de participation de l’assurance maladie au financement des cotisations sociales ; commissions de hiérarchisation des actes et prestations ; conditions de modulation de la rémunération des professionnels de santé en fonction de leur participation à un exercice coordonné ; à titre facultatif, fonds de modernisation de la profession et dispositifs de régulation démographique des installations.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 ## I - Une prise en compte encore limitée des enjeux de maîtrise des dépenses
 
@@ -2610,7 +2549,6 @@ L’effet des mesures conventionnelles de rémunération sur l’évolution des 
 Cependant, au-delà de l’effet prix, l’effet volume lié notamment au vieillissement de la population, aux aléas sanitaires et à l’augmentation de l’effectif de certaines professions doit être pris en considération. Par exemple, l’installation de 15 000 infirmiers libéraux entre 2015 et 2020 a nourri la dynamique des honoraires paramédicaux. L’établissement de bilans réguliers du coût des conventions pourrait contribuer à l’information du Parlement, notamment dans le cadre des lois d’approbation des comptes de la sécurité sociale, et donner matière à des travaux d’évaluation des dispositifs. Ces bilans permettraient de mieux cerner la part du facteur prix, induit par les mesures conventionnelles, dans l’évolution des dépenses de soins de ville.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 #### B - Des dispositifs conventionnels de régulation des dépenses circonscrits et peu répandus
 
@@ -2647,7 +2585,6 @@ Les discussions conventionnelles n’ont fait l’objet d’un cadrage financier
 [^151]: 151 Cf. le chapitre IV du présent rapport.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 ###### L’absence de cadrage systématique des dépenses
 
@@ -2684,7 +2621,6 @@ Le paiement à l’acte, très majoritaire, est caractéristique du système de 
 [^154]: 154 « La capitation consiste à allouer une somme au médecin qui, en contrepartie, s’engage à prendre en charge un patient pendant une période définie (une année le plus souvent) », Pierre-Louis Bras, Les Tribunes de la santé 2017/4 (n° 57). 155 Stratégie de transformation du système de santé, Rapport final, Modes de financement et de régulation, Jean-Marc Aubert, janvier 2019.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 Or, un paiement principalement à l’acte présente des limites bien connues, tout à fait comparables à celles largement évoquées dans le cas de la tarification à l’activité (T2A) dans le secteur hospitalier. Les professionnels peuvent piloter leurs revenus en définissant le contenu de leurs prestations156, la durée de leurs consultations, leurs horaires ou le nombre d’actes réalisés157, ce qui peut entraîner une dérive inflationniste des dépenses. Par ailleurs, ce mode de rétribution n’est pas propice au déploiement de la prévention158.
 
@@ -2711,7 +2647,6 @@ La convention médicale de 2016 avait prévu une clause de sauvegarde garantissa
 Ainsi, l’objectif de part de la population concernée par un dépistage du cancer colorectal, initialement fixé en 2016 entre 40 et 70 %, a été ramené à une fourchette comprise entre 24 % et 55 %, soit à une valeur inférieure à celles recommandées par l’Union européenne pour espérer faire baisser la mortalité de 10 %. La France, qui enregistrait déjà des résultats très inférieurs à ses voisins européens, a vu son taux de participation à ce dépistage baisser depuis, sans que la rémunération des médecins en soit affectée.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : évolution des rémunérations forfaitaires
 
@@ -2746,7 +2681,6 @@ Le modèle économique de la rémunération des médecins généralistes, fondé
 [^160]: 160 Article 15.4.1 de la convention nationale des médecins signée le 25 août 2016. 161 Le médecin traitant est rémunéré sur la base de 5 € par patient, de 6 € pour les enfants de 0 à 6 ans, de 42 € pour ceux de plus de 80 ans ou inscrit dans une affection de longue durée (ALD), et de 70 € pour ceux de plus de 80 ans et inscrit dans une ALD. Une majoration est prévue si la part des patients du médecin traitant qui bénéficient de la complémentaire santé solidaire est supérieure au taux moyen national. 162 Majorations pour personnes âgées (MPA), forfait médecin traitant (FMT), rémunération médecin traitant (RMT). 163 Données de l’assurance maladie.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 Ce mouvement mériterait d’être amplifié en rendant le revenu des médecins moins sensible à la réalisation d’actes à faible valeur ajoutée médicale. Cette perspective reçoit un assentiment croissant au sein des syndicats de médecins et du Conseil national de l’ordre des médecins (Cnom) qui plaident de plus en plus souvent pour l’accroissement de la forfaitisation de leur rémunération164. Il pourrait en particulier être intéressant, dans le cadre des négociations de la prochaine convention médicale, d’offrir aux praticiens qui le souhaitent la possibilité d’opter pour une rémunération avec une composante forfaitaire plus marquée sous réserve qu’ils s’inscrivent dans un exercice coordonné.
 
@@ -2783,7 +2717,6 @@ L’efficience de ce mode d’organisation des soins doit toutefois être mise e
 [^165]: 165 Les développements qui suivent ne traitent pas des possibilités ouvertes depuis 2016 d’une modulation des clauses conventionnelles pour les adapter aux spécificités territoriales (à l’exception des tarifs des actes et des prestations, ainsi que des forfaits de rémunération). Ils n’analysent pas non plus la portée et l’effet des dispositifs visant à réguler l’installation des professionnels de santé selon les territoires. Ces différents aspects sont en effet pris en compte dans le cadre de travaux de la Cour sur l’offre de soins de premier recours qui donneront lieu à des publications ultérieures. 166 Les MSP qui souhaitent adhérer à l’ACI ou salarier des professionnels de santé sont constituées sous la forme de société interprofessionnelle de soins ambulatoires (SISA) entre des professionnels médicaux, auxiliaires médicaux et pharmaciens, exerçant en libéral à titre principal. Ils partagent un projet de santé, des méthodes de travail et parfois des locaux.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 Afin d’accélérer le développement de l’exercice coordonné, le législateur a confié aux partenaires conventionnels le soin de déterminer « les conditions de modulation de la rémunération des professionnels de santé en fonction de leur participation à un cadre d’exercice coordonné »167. Dans ses orientations relatives à l’avenant n° 7 à la convention médicale, le ministre a précisé que ce sujet serait abordé par profession, au fur et à mesure des cycles de négociation, en commençant par les médecins.
 
@@ -2806,7 +2739,6 @@ LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MAL
 En parallèle, les partenaires conventionnels ont favorisé financièrement les soins non-programmés. Ainsi, deux types de majoration ont été créés par la convention médicale de 2016, afin de favoriser des prises en charge sans délai : une première majoration de 15 € pour les spécialistes recevant en consultation dans les 48 heures un patient adressé par un autre médecin, lui-même rémunéré à hauteur de 5 € ; la seconde, de 15 €, pour le médecin traitant prenant en charge l’un de ses patients après adressage par la structure de régulation départementale. De même, les accords-cadres interprofessionnels (ACI) relatifs aux MSP et aux CPTS ont introduit des rémunérations pour la prise en charge de soins non programmés. Enfin, en 2021, l’avenant n° 9 à la convention des médecins a généralisé le service d’accès aux soins en définissant les rémunérations des professionnels libéraux y participant, selon une logique forfaitaire en partie décorrélée du nombre d’actes réalisés. Ce mécanisme est entré en vigueur le 1er avril 2022. Dispositif conventionnel négocié au niveau national pour l’ensemble du territoire, il constitue également une garantie contre des dérives inflationnistes que des négociations organisées localement pourraient engendrer. Certaines ARS avaient en effet accordé des rémunérations pour la permanence des soins, financées à partir du fonds d’intervention régionale, de 125 € par heure (contre 90 € pour le tarif prévu par l’avenant n° 9) ou forfaitaires de 450 €.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 ##### 3 - Une maîtrise insuffisante des dépassements de tarif
 
@@ -2827,7 +2759,6 @@ LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MAL
 Source : Cnam
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 Cette double évolution positive s’inscrit cependant dans un mouvement plus large d’augmentation de la proportion de médecins pratiquant des dépassements d’honoraires, qui s’élevait à 50 % (hors généralistes) à la fin de 2020 contre environ 45 % en 2016. En outre, le forfait moyen Optam a presque doublé de 2017 à 2020, passant de 3 891 € à 6 912 €, les dépassements d’honoraires continuant cependant à augmenter.
 
@@ -2864,7 +2795,6 @@ Toutefois, certaines questions restent encore imparfaitement prises en compte pa
 [^177]: 177 Au moins 11 avenants spécifiques, hors centres de santé. 178 Au moins 10 avenants, hors centres de santé. 179 Article L. 162-14-5 du code de la sécurité sociale dans sa rédaction issue de la loi n° 2016-41 de modernisation de notre système de santé. 180 Ce concept désigne une transformation des causes de mortalité, passant de causes infectieuses à des causes majoritairement chroniques et dégénératives.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 #### B - Une activité foisonnante, sans stratégie d’ensemble
 
@@ -2899,7 +2829,6 @@ En effet, l’Acip n’est applicable à une profession donnée que s’il est s
 [^184]: 184 Op. cit. « Les relations conventionnelles entre l’assurance maladie et les professions de santé libérales ». 185 Article L. 162-13-1 du code de la sécurité sociale. 186 II de l’article L. 162-14-1 du code de la sécurité sociale.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 ###### Des organisations syndicales fragilisées
 
@@ -2938,7 +2867,6 @@ Ce séquencement souligne le défaut d’articulation et de programmation entre 
 [^188]: 188 Article L. 162-1-13 du code de la sécurité sociale. 189 Préambule de l’Acip, signé le 10 octobre 2018, paru au JO du 7 avril 2019.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 ##### 2 - Un développement limité des accords conventionnels interprofessionnels
 
@@ -2971,7 +2899,6 @@ Cette évolution du cadre conventionnel devrait aussi faciliter le recueil préa
 [^190]: 190 Cet article définit la durée et le contenu des conventions professionnelles et des ACI.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -3014,7 +2941,6 @@ LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MAL
 # en cours, des réformes indispensables
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -3053,7 +2979,6 @@ L’imagerie médicale est marquée par une vague de progrès technologiques don
 [^192]: 192 Le parc d’IRM, majoritairement composé d’appareils à 1,5 teslas, tend à monter en gamme pour faire une plus large part aux appareils à 3 teslas (le tesla est l’unité de mesure de densité du champ magnétique utilisé par l’IRM). 193 Un autre facteur d’évolution, spécifique à la médecine nucléaire, a trait au développement de nouveaux radiotraceurs, destinés à devenir des médicaments radiopharmaceutiques et qui permettront un meilleur diagnostic, voire dans certains cas de traiter certaines maladies. 194 Ce qui contribue à ce qu’une part très importante de ces examens soit effectuée par des médecins non radiologues.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 ###### La question de la pertinence d’un examen de dépistage du cancer du poumon par scanner
 
@@ -3084,7 +3009,6 @@ Les nouveaux usages de l’imagerie se traduisent par un besoin croissant en éq
 197 Dans ces conditions, un décalage temporel peut se produire entre la pratique clinique en matière d’imagerie interventionnelle et le moment où l’acte est évalué par la HAS, avec le risque de dérives dans le codage des actes réalisés. Le Conseil national professionnel de radiologie et d’imagerie médicale cite, à cet égard, mais sans pouvoir le chiffrer, l’utilisation de la radiofréquence (courant électrique produisant de la chaleur et venant détruire les cellules cancéreuses) dans le traitement de lésions pulmonaires, alors que cette pratique ne dispose d’un code et donc d’un tarif que pour le traitement du cancer du foie et des reins. 198 Appréciés par la HAS au regard du degré de nouveauté de l'acte, de sa diffusion en phase précoce et d'une amélioration du service attendu majeure, importante ou modérée. 199 Le scanner utilise la technique d’émission des rayons X et permet de disposer d’images tridimensionnelles obtenues par superposition des coupes, qui permettent d’explorer des volumes. L’imagerie par résonance magnétique (IRM) utilise un champ magnétique délivré par un aimant de grande puissance et fait ainsi réagir les protons de l’hydrogène. Ces derniers ont la particularité d’émettre des ondes radio lorsqu’ils sont exposés à un champ magnétique, ce qui les rend détectables. Les ondes sont émises sur une fréquence qui diffère selon leur position, ce qui permet leur localisation. L’IRM traite ainsi les informations reçues pour construire une image en trois dimensions. La tomographie par émission de positons (TEP) consiste, quant à elle, à administrer au patient un médicament radiopharmaceutique (MRP) dont la diffusion dans l’organisme peut être suivie à l’aide d’un équipement qui capte le rayonnement émis.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 positons (+ 39 % en 2020 et + 54 % d’ici 2023 par rapport à 2015) et, dans une moindre mesure, pour les scanographes à utilisation médicale ou scanners (+ 18 % en 2020 et + 30 % d’ici 2023 par rapport à 2015). L’augmentation du nombre d’appareils est observée, tant dans les secteurs public et privé non lucratif que dans le secteur privé commercial. Ce dernier concentre 64 % du parc d’IRM, 49 % des scanners et 42 % des TEP200.
 
@@ -3115,7 +3039,6 @@ Les échographies constituent le premier poste de dépenses (1,4 Md€202 en 202
 [^202]: 202 Alors que les dépenses d’échographies liées au suivi des grossesses sont en diminution depuis 2017, la progression la plus significative concerne les échographies cardiaques et ostéoarticulaires. 203 En particulier pour les examens effectués sur l’appareil digestif ainsi que sur les membres inférieurs. 204 En particulier les tomographies par émission de positons (+ 29,6 % de dépenses entre 2017 et 2019, soit 184,8 M€ en 2019, puis 207,3 M€ en 2020) qui sont utilisées principalement en oncologie.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 ###### Des dépenses d’origine et de nature multiples
 
@@ -3146,7 +3069,6 @@ Source : Centre national de gestion des praticiens hospitaliers et des personnel
 [^209]: 209 Hors activité mixte. Ce pourcentage tient également compte des radiologues salariés dans les établissements privés. 210 Ce taux est aussi inférieur à celui des médecins nucléaires (36 %). 211 Le taux de vacance est la différence entre le nombre de postes budgétés et le nombre de praticiens les occupant effectivement. 212 Les dépenses pour prestations externalisées d’imagerie médicale ont augmenté de près de 35 % de 2015 (107,7 M€) à 2019 (144,8 M€). Seule l’année 2020 (140,4 M€) est marquée par une légère baisse, difficile à interpréter en raison de la crise sanitaire. 213 La téléradiologie ne fait pas l’objet d’un encadrement spécifique en dehors d’une charte, élaborée par le conseil national professionnel de la radiologie française et de recommandations de bonnes pratiques émises par la HAS (télédiagnostic en imagerie).
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 Parmi les facteurs explicatifs de la désaffection pour l’exercice hospitalier qui touche aussi la profession des manipulateurs en électroradiologie médicale (MEM)214, figure, comme pour d’autres spécialités, l’obligation de permanence des soins (gardes et astreintes), à laquelle les radiologues libéraux ne sont pas soumis, ainsi qu’une charge de travail supérieure liée à la prise en charge de pathologies plus lourdes (polytraumatologie, polypathologie…). À ces éléments, s’ajoute le niveau des revenus qui varie presque du simple au double215 entre les praticiens du secteur public et les radiologues libéraux, nettement mieux rémunérés que la moyenne des spécialistes.
 
@@ -3173,7 +3095,6 @@ Les disparités territoriales demeurent préoccupantes. Elles touchent tout part
 217 À l’inverse, à l’hôpital, le taux de dépassement des praticiens hospitaliers au titre de l’activité libérale se révèle limité et en réduction : pour les professionnels en radiodiagnostic et imagerie médicale, il s’est réduit de 1,2 % en 2015 à 0,7 % en 2020 pour les praticiens temps plein, et de 2,8 % à 1,5 % pour les praticiens à temps partiel. 218 Une caractéristique importante des Pimm est de pouvoir déroger aux conditions de rémunération des praticiens y exerçant (article L. 6122-15 du code de la santé publique). Or, certains projets, ne regroupant que des établissements publics, sont justifiés par cette possibilité plutôt que par l’objectif de la mesure qui est de faire collaborer hôpitaux et professionnels de santé libéraux. 219 Avec un groupe plutôt défavorisé (Lot, Ariège, Vendée, Creuse, Haute-Loire), où la densité est inférieure à 1 pour 100 000 habitants, la Loire-Atlantique étant proche avec 1,17, et un groupe très favorisé (Cher, Seine-Maritime, Rhône, Marne, Vienne, Meurthe-et-Moselle et Territoire de Belfort), bénéficiant d’une densité supérieure à 2 équipements pour 100 000 habitants, qui atteint 3,87 à Paris. Cet écart, constaté pour les IRM, est moins prononcé pour les scanners, seul l’Ain étant inférieur à 1 (0,91), 41 départements étant supérieurs à 2 et deux, Haute-Corse et Paris, supérieurs à 3 (respectivement 3,22 et 3,57) ; 11 régions, incluant le département de Mayotte, sont en-deçà de la moyenne, 7 au-delà. Le niveau départemental n’est toutefois pas toujours le plus adapté selon la configuration des territoires : en petite couronne parisienne en particulier, la mobilité interdépartementale rend ce cadre géographique moins pertinent.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 ###### Carte n° 1 : densité en IRM et en scanner en nombre pour 100 000 habitants (2021)
 
@@ -3202,7 +3123,6 @@ De manière à mieux en répartir la charge au sein des territoires entre hôpit
 [^222]: 222 En l’état actuel de la réglementation, les autorisations d’équipement lourd ne sont en effet pas soumises aux règles dites des « conditions techniques de fonctionnement » (qui définissent notamment des normes en en termes de personnel, de qualité des soins délivrés, de coopération avec d’autres structures, etc.), à la différence de ce qui prévaut pour les activités de soins. 223 Sous certaines limites, l’obtention d’une nouvelle autorisation ne serait ainsi pas nécessaire, si l’exploitant désirait mettre en place un scanner ou un IRM supplémentaire.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 Par ailleurs, compte tenu de l’insuffisance des indicateurs dont disposent les ARS, la réforme portée par le ministère chargé de la santé pourrait conduire, à rebours de l’objectif poursuivi, à fragiliser un peu plus le secteur hospitalier et à accentuer les disparités territoriales, le secteur libéral, mieux pourvu en ressources humaines, étant plus en situation de solliciter de nouvelles installations d’imagerie médicale.
 
@@ -3235,7 +3155,6 @@ Le ministère de la santé (direction générale de l’offre de soins) s’est 
 [^226]: 226 Prévu par l’article L. 182-2-1-1 du code de la sécurité sociale et arrêté conjointement par l’État et l’Uncam, ce document définit, pour deux ans, les objectifs pluriannuels de gestion du risque et les objectifs relatifs à l’efficience du système de soins. 227 Émises sur la base d’études internationales et en accord avec la Société française de radiologie.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 ##### 2 - Des actions à relancer
 
@@ -3270,7 +3189,6 @@ Selon la convention entre l’Uncam et les médecins232, les forfaits techniques
 [^230]: 230 Les actes d’imagerie pris en charge par l’assurance maladie sont ainsi répertoriés au sein de la classification commune des actes médicaux (CCAM). 231 Intervenant au moment de l’inscription d’un nouvel examen dans la CCAM, la hiérarchisation consiste à déterminer le niveau relatif de travail médical d'un acte par rapport aux autres. Dans la procédure organisée par l’article L. 162-1-17 du code de la sécurité sociale, le Haut conseil des nomenclatures (HCN), sur saisine de l’Uncam et après avis de la HAS, doit, en application d’une méthode préalablement validée par la commission de hiérarchisation des actes professionnels (Chap), établir un rapport relatif à la description et à la hiérarchisation de l’acte, en tenant compte des enjeux de pertinence médicale. C’est à la suite de cette procédure qu’intervient la décision d’inscription, par l’Uncam, de l’acte en question sur la liste des prestations remboursables (la CCAM s’agissant des actes d’imagerie médicale). 232 Annexe 1, relative aux conditions tarifaires.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 Pour approcher au mieux ces coûts, l’article 99 de la LFSS pour 2017 a institué, au profit de l’Uncam, une procédure de révision des forfaits techniques qui inclut la possibilité, si nécessaire, de les fixer de manière unilatérale233 : la législation confie à l’Uncam le soin d’étudier l’évolution des charges puis d’ajuster le montant des forfaits techniques, après avis d’une commission des équipements lourds d’imagerie médicale (Cemlim)234. Cependant, l’Uncam n’a pas accès aux données comptables des exploitants d’appareils, ce qui l’empêche de connaître le niveau réel des coûts en question.
 
@@ -3303,7 +3221,6 @@ Faute pour les radiologues d’être parvenus à remplir les objectifs de pertin
 Dans une optique de régulation pluriannuelle des dépenses, un protocole avait été conclu en avril 2018 entre l’Uncam et la Fédération nationale des médecins radiologues (FNMR), couvrant la période allant jusqu’en 2020. Sans aller jusqu’à la détermination d’enveloppes de dépenses à ne pas dépasser, comme cela est prévu par le protocole conclu avec les biologistes médicaux, ce texte a posé le principe de mesures visant une plus grande pertinence des actes, leur degré de mise en œuvre étant censé déterminer des ajustements tarifaires plus ou moins amples.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 Un bilan de l’application de ce protocole a été dressé dans le rapport de la commission des comptes de la sécurité sociale de juin 2021235. Il en ressort que les objectifs relatifs à la pertinence des actes n’ont été que partiellement atteints (60 % en 2018 et 30 % en 2019236). Or, cette insuffisance de résultats n’a pas été compensée par des mesures tarifaires.
 
@@ -3328,7 +3245,6 @@ Son périmètre d’application devra prendre en compte le fait qu’une une par
 Enfin, alors que l’imagerie médicale a un rôle de plus en plus incontournable dans la prise en charge des pathologies, il est regrettable qu’aucune expérimentation de nouvelles modalités de financement sur le fondement de l’article 51 de la LFSS 2018 n’ait été engagée. Des paiements forfaitaires pour l’ensemble des actes pratiqués durant un épisode de soins seraient particulièrement pertinents dans le domaine de l’imagerie. Cela permettrait de concilier la bonne orientation diagnostique, finalité première de l’imagerie, et l’incitation des radiologues à l’usage le plus adéquat possible des équipements, et non à la multiplication des actes.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -3365,7 +3281,6 @@ L’IMAGERIE MÉDICALE : DES ÉVOLUTIONS EN COURS, DES RÉFORMES INDISPENSABLES 
 # à mieux réguler
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -3396,7 +3311,6 @@ L’évolution des pratiques en radiothérapie a toujours eu pour but « d’obt
 [^241]: 241 Le présent chapitre exclut de son périmètre la radiothérapie interne ou curiethérapie, qui consiste à placer un agent radioactif directement dans – ou en contact avec – la zone à traiter car cette activité induit des contraintes et des parcours spécifiques pour les patients, ne nécessite pas d’accélérateurs et ne concerne qu’un nombre limité de patients (5 722 en 2020, soit moins de 3% des patients de radiothérapie). 242 Un accélérateur linéaire est un système qui utilise des ondes électromagnétiques de hautes fréquences pour accélérer des électrons jusqu’à des énergies très élevées à travers un tube linéaire. Le faisceau d’électrons qui en résulte peut être, soit utilisé après passage au travers de diffuseurs en plomb pour traiter des lésions superficielles, soit frapper une cible produisant ainsi des rayons X qui pourront traiter des tumeurs plus profondes. 243 Histoire de l’évolution des techniques de radiothérapie, J-P. Gérard, J. Thariat, P. Giraud, J-M. Cosset, Bulletin du cancer, Société française du cancer, 2010. 244 155 accélérateurs sur 207 ont été installés dans les cabinets libéraux et 202 accélérateurs sur 288 ont été installés par les secteurs public et privé non lucratif.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 ###### L’acquisition des accélérateurs : l’intérêt de grouper les commandes
 
@@ -3434,7 +3348,6 @@ Alors que le rapport Charges et produits de la caisse nationale d’assurance ma
 [^246]: 246 La radiothérapie stéréotaxique ou radiochirurgie est une technique de haute précision basée sur l’utilisation de microfaisceaux convergents permettant d’irradier à haute dose de très petits volumes. La radiothérapie stéréotaxique est destinée à traiter des tumeurs dont la localisation ne permet pas la radiothérapie conformationnelle. 247 La radiothérapie hypofractionnée consiste à intensifier la dose délivrée lors de chaque séance de radiothérapie, réduisant ainsi la durée totale de traitement et le nombre de séances. 248 Le secteur privé prend en charge 42 % des patients traités en RCMI. 249 Le secteur privé prend en charge 14 % des patients traités avec stéréotaxie.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 #### B - Des soins spécialisés et très encadrés
 
@@ -3469,7 +3382,6 @@ Enfin, les visites de certification organisées par la Haute autorité de santé
 [^254]: 254 Le seuil d’activité s’agissant de la radiothérapie est fixé à 600 patients par an (12 patients enfants pour l’autorisation de traitement pédiatrique).
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 ##### 2 - Des exigences évolutives
 
@@ -3506,7 +3418,6 @@ Les dépenses de radiothérapie, entre 2015 et 2020, ont augmenté beaucoup plus
 En effet, le sous-objectif « Établissement de santé » et le sous-objectif « Soins de ville » ont progressé, respectivement, de 1,8 % et de 2,4 % en moyenne par an, alors que les dépenses de radiothérapie du secteur public ou privé non lucratif et celles du secteur libéral ont connu une hausse respective de 4 % et de 8,9 % par an, en moyenne, sur la période. Cette augmentation pour les deux secteurs est plus que proportionnelle à l’augmentation du nombre de patients et s’explique notamment par les règles de tarification et par leur application parfois sujette à caution.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : montants remboursés par l’assurance maladie de 2015 à 2020 en fonction du secteur d’activité
 
@@ -3547,7 +3458,6 @@ En 2005, dans le cadre du premier plan cancer, l’Inca a lancé un appel à pro
 [^260]: 260 De 2015 et 2020, le montant remboursé des actes sur machine dédiée de RCMI est passé de 129 M€ à 258 M€, et le montant remboursé des actes en conditions stéréotaxiques de 34 M€ à 81 M€. 261 Avec un indice de fiabilité correct voire bon (l’indice de fiabilité est une indication statistique issue de l’étude TIC, qui est fonction de la taille de l’échantillon, en nombre de séjours et en nombre d’établissements pris en compte).
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 Cette tarification est avantageuse262. Compensant largement les
 
@@ -3588,7 +3498,6 @@ S’agissant du secteur libéral, la définition des actes prévus par la nomenc
 [^266]: 266 L’hypofractionnement et la « désescalade de doses » s’inscrivent pourtant dans la stratégie décennale de lutte contre le cancer et plus particulièrement dans son axe 2 : limiter les séquelles et améliorer la qualité de vie et dans son axe 4 : s’assurer que les progrès bénéficient à tous. 267 Asservissement à la respiration, fusion d’images, logiciel de dosimétrie permettant un « contourage » de précision, radiothérapie adaptative. 268 D’après la SFRO, 20 % des actes réalisés et remboursés en radiothérapie externe ne seraient pas validés par la HAS.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 L’activité est remboursée en fonction de la dose prescrite, du champ considéré et de la puissance de l’équipement, ce qui ne correspond plus aux pratiques actuelles, qui tendent à minimiser la dose et le champ d’irradiation, et ne permet pas d’analyser les pratiques. La nomenclature, qui, de surcroît, ne permet pas d’identifier la nature de l’acte réalisé, apparaît ainsi obsolète.
 
@@ -3629,7 +3538,6 @@ Les règles de financement des activités de radiothérapie et les instruments d
 [^273]: 273 Circulaire DHOS/F4 n° 2009-319 du 19 octobre 2009 relative aux règles de facturation des soins dispensées dans les établissements de santé, « les frais d’hospitalisation sont calculés et valorisés selon les mêmes modalités [que lors d’une admission dans le secteur public], le praticien encaissant ses honoraires en sus. L’activité libérale donne lieu au versement d’une redevance [à hauteur de 60 %]. » 274 L’activité de radiothérapie est réalisée pour 98 % en ambulatoire. 275 Dans ce cas de figure, le tarif hospitalier et les honoraires visent à couvrir les mêmes dépenses.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 #### A - Une réforme de la tarification à mener à son terme
 
@@ -3666,7 +3574,6 @@ La gestion de la situation de crise après les accidents d’Épinal et de Toulo
 [^279]: 279 Les points de vigilance résultant du recueil à blanc établi fin 2018 portent sur l’impossibilité de réaliser ce recueil pour l’activité libérale du fait de la nomenclature désuète et des incohérences de codage pour les actes de stéréotaxie et de RCMI (10 % à 20 % des actes), sur l’impossibilité de distinguer les actes de radiothérapie conformationnelle 2D ou 3D dans la nomenclature actuelle et sur la pertinence relative de certains modificateurs à confirmer à l’usage. 280 La Cnam n’a, à ce jour, pas accès aux données comptables qui permettraient d’objectiver le niveau des coûts à couvrir. 281 En novembre 2007, 33 mesures nationales ont été définies et réparties entre sept domaines d’actions : la qualité et la sécurité des pratiques (sept mesures), la vigilance en radiothérapie (quatre mesures), les ressources humaines et la formation (sept mesures), la sécurité des installations (cinq mesures), la relation avec les patients et le public (quatre mesures), le renforcement des inspections (une mesure), le suivi et la connaissance de la discipline (quatre mesures).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 Il a été remplacé, après 2013, par le groupe national de suivi de la radiothérapie (GNSR)282, qui n’a pas d’existence règlementaire mais qui se réunit chaque année, sous l’égide de l’Inca, dans le cadre du suivi des actions du plan cancer. Il traite de sujets d’organisation des soins, de formation, de recherche ou encore de sécurité des pratiques.
 
@@ -3701,7 +3608,6 @@ Une évaluation des modalités d’accès à la radiothérapie et des parcours d
 La planification et la régulation territoriale de l’offre de traitement du cancer par radiothérapie relèvent des compétences des ARS, en particulier par la mise en œuvre des schémas régionaux de santé (SRS). Les autorisations d’implantation se réfèrent aux objectifs quantifiés de l’offre de soins des SRS.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 ###### Une graduation des soins de radiothérapie à organiser
 
@@ -3730,7 +3636,6 @@ La HAS, qui se fonde sur des référentiels méthodologiques internationaux, sou
 [^288]: 288 La troisième édition de ce guide Recorad a été diffusée en décembre 2021. Les deux premières éditions parues respectivement en 2007 et en 2016 avaient comme objectif de produire des recommandations visant à optimiser, harmoniser et homogénéiser les pratiques. Cette dernière édition inclut la curiethérapie et tient compte des développements technologiques (radiothérapie conformationnelle avec modulation d’intensité, radiothérapie stéréotaxique, curiethérapie en trois dimensions) et des résultats récents de la littérature. 289 En irradiant de façon plus précise une zone, les professionnels considèrent qu’ils irradient moins les tissus sains et que, même si cela ne peut pas être facilement prouvé, de tels traitements sont préférables, voire même qu’il ne serait pas éthique de ne pas les appliquer. C’est ce qu’ils appellent « l’évidence dosimétrique ».
 
 <!-- p. 210 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 ###### Les difficultés des évaluations des soins de radiothérapie
 
@@ -3761,7 +3666,6 @@ Sous la responsabilité de l’Inca, une première étape pourrait servir à mie
 [^292]: 292 Rapport du groupe de travail issu du groupe permanent d’experts en radioprotection médicale (GPMED) – novembre 2014.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -3806,7 +3710,6 @@ La Cour formule à cet effet les recommandations suivantes :
 # et personnes en situation de handicap
 
 <!-- p. 216 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -3843,7 +3746,6 @@ L’approche globale des risques professionnels dans les ESMS publics et privés
 La seule donnée agrégée donnant une vision globale du risque dans le secteur médico-social – structures publiques et privées confondues – émane de l’Anap et porte sur le nombre de journées d’absence du fait des accidents de travail296 et des maladies professionnelles. Les autres données, détenues par la Caisse nationale de retraite des agents des collectivités locales (CNRACL) et Cnam, ne sont ni complètes, ni suffisamment homogènes pour être agrégées.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 ##### 1 - Une connaissance fragmentaire des risques des ESMS publics
 
@@ -3872,7 +3774,6 @@ La connaissance des accidents de travail et des maladies professionnelles des ES
 Source : Cour des comptes, données Cnam et Drees
 
 <!-- p. 220 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 ##### 2 - Le secteur public médico-social, assureur en propre sans visibilité sur ses risques
 
@@ -3905,7 +3806,6 @@ Elle est notamment nettement supérieure à celle constatée pour la catégorie 
 [^301]: 301 L’indice de fréquence des accidents du travail correspond au nombre des sinistres multiplié par 1 000, rapporté à la moyenne du nombre de salariés présents au dernier jour ouvré de chaque trimestre civil de l'année considérée. 302 Secteur suivi par le comité technique national « Activités de services II », qui est l’instance paritaire employeurs-salariés de la branche AT-MP en charge de la prévention
 
 <!-- p. 222 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 La sévérité des accidents du secteur médico-social est certes moins prononcée que celle du secteur du bâtiment et des travaux publics (BTP), mais elle se situe toutefois à un niveau élevé.
 
@@ -3947,7 +3847,6 @@ En 2019, les risques professionnels expliquent 19 % des journées d’absence da
 [^306]: 306 Enquête portant sur 17 000 ESMS présentant des données validées, et dont le taux de réponse sur les données d’absentéisme est supérieur à 90 % chaque année.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 <!-- tableau id=p224-t210 pages=224 -->
 - **Titre** : Tableau n° 26 : évolution de l’absentéisme des salariés du secteur médico-social (toutes causes, en journées d’absence)
@@ -4016,7 +3915,6 @@ L’exercice auprès de certaines personnes en situation complexe, comme par exe
 [^307]: 307 Les structures du secteur social ne bénéficient pas de financements de l’assurance maladie, notamment pour des postes de soignants. C’est l’existence d’un financement en tout ou partie par l’assurance maladie qui explique l’adjectif « médico-social », même si ce vocable n’emporte pas nécessairement la présence de médecins dans ces structures.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 ###### Graphique n° 15 : comparaison de la sinistralité des différentes catégories d’ESMS
 
@@ -4051,7 +3949,6 @@ Les données de l’Anap permettent d’établir un rapport entre le taux d’en
 [^309]: 309 APE : activité principale exercée (nomenclature Insee des secteurs d’activité).
 
 <!-- p. 228 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 Un meilleur taux d’encadrement permet par exemple aux aides-soignants d’intervenir à deux, là où une intervention seul expose à des risques, notamment lors de transferts de résidents, pour les toilettes ou le passage de la position allongée à la position assise. Le temps consacré aux relations avec chaque résident et ses proches ne peut que s’en trouver amélioré.
 
@@ -4082,7 +3979,6 @@ Les tensions sur les métiers du secteur médico-social vont aussi être aggrav�
 [^312]: 312 Cour des comptes, « Les personnes âgées hébergées dans les Ehpad », Rapport public annuel 2022, page 84. 313 Conseil économique social et environnemental, Les métiers en tension, 12 janvier 2022, page 23. Projections de France Stratégie avec la Dares. 314 Source : discours du Premier ministre pour la conférence des métiers du social et du médico-social du 18 février 2022, page 5. 315 Op. cit. Projections de France Stratégie avec la Dares.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 COUR DES COMPTES -->
 
 ###### Le recours aux contrats à durée déterminée
 
@@ -4113,7 +4009,6 @@ Les contrats pluriannuels d’objectifs et de moyens conclus par les services de
 [^319]: 319 CNRACL, Étude de l’invalidité, 2018, page 34. 320 Questions retraites et solidarités ; « L’emploi dans la fonction publique hospitalière » ; octobre 2019 n° 28, page 8. 321 Académie de médecine : « Après la crise Covid, quelles solutions pour l'Ehpad de demain ? », 18 janvier 2022, pages 9 et 12. 322 Environ. Risques et Santé, « Plan santé au travail 2016-2020 : mieux connaître la poly-exposition », Clémence Fourneau et al. Volume 20, n°4, juillet-août 2021, page 379.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 Des documents de référence pour accentuer la connaissance du risque et sa prévention devraient être élaborés et diffusés.
 
@@ -4150,7 +4045,6 @@ Cependant, pour les ESMS publics, ces évolutions des règles de tarification ne
 [^324]: 324 Direction générale de la cohésion sociale. 325 Cour des comptes, « La tarification des accidents du travail et maladies professionnelles : une gestion lourde, un caractère incitatif à renforcer », Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018. 326 Pour les établissements entre 20 et 149 salariés. 327 Pour les établissements de plus de 149 salariés.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 #### C - Faire de la maîtrise des risques professionnels dans les ESMS une priorité nationale
 
@@ -4181,7 +4075,6 @@ Les CPOM, conclus avec chaque organisme gestionnaire d’ESMS, apparaissent plus
 [^332]: 332 Instruction DGCS/4B/2018/177 du 17 juillet 2018 relative à la mise en œuvre d’une stratégie de promotion de la qualité de vie au travail dans les établissements médico-sociaux.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 ###### Faire du risque professionnel une des priorités des CPOM
 
@@ -4216,7 +4109,6 @@ Les projets régionaux de santé (PRS) peuvent comporter des objectifs quantitat
 [^335]: 335 Décret 2017-1866 du 29 décembre 2017 portant définition de la stratégie nationale de santé pour la période 2018-2022.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4255,7 +4147,6 @@ LES ENJEUX DE LA MAÎTRISE DES RISQUES PROFESSIONNELS DANS LES ÉTABLISSEMENTS E
 # et à harmoniser
 
 <!-- p. 242 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 ###### _____________________ PRÉSENTATION _______________________
 
@@ -4294,7 +4185,6 @@ Dans le régime général, la MDA se compose de deux majorations de quatre trime
 [^337]: 337 CJUE, arrêt du 29 novembre 2001. C-366/99, Griesmar. 338 Cour de cassation, 2ème chambre civile, 19 février 2009.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 Ces trimestres sont attribués automatiquement, même en l’absence de réduction ou d’interruption de l’activité professionnelle. Cependant, aussi bien au titre du congé de maternité ou d’adoption que lorsque l’un ou l’autre parent interrompt ou réduit son activité pour s’occuper de son enfant durant ses trois premières années, des attributions de trimestres supplémentaires compensent, de surcroît, ces périodes effectives de moindre activité.
 
@@ -4337,7 +4227,6 @@ Le taux de la majoration s’élève à 10 % dans la majorité des régimes, mai
 [^342]: 342 Plafond de l’allocation de rentrée scolaire (ARS) : 1 enfant : 25 370 €, 2 enfants : 31 225 €, 3 enfants : 37 080 €, par enfant en plus : 5 855 € ; plafond du CF : 1 enfant : 27 219 €, 2 enfants : 32 663 €, 3 enfants : 39 196 €, par enfant en plus : 6 533 €.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 Les conditions d’éligibilité diffèrent selon les régimes. Au régime général, la MPE est accordée de droit aux parents d’au moins trois enfants lorsque la filiation est directe (parents biologiques ou adoptants pléniers) et, à défaut de filiation directe, sous réserve d’avoir assumé la charge effective de l’enfant au moins neuf ans avant son seizième anniversaire. Dans la fonction publique, la condition de charge effective durant au moins neuf ans s’applique dans tous les cas et jusqu’à l’âge au-delà duquel l’enfant n’ouvre plus droit aux prestations familiales (20 ans) ; mais, contrairement au régime général, la MPE n’est attribuée qu’à partir du seizième anniversaire du plus jeune enfant.
 
@@ -4382,7 +4271,6 @@ Selon les travaux de la Drees344, les droits familiaux représentaient 19,9 Md�
 [^344]: 344 À partir de l’échantillon inter-régimes de retraités de 2016, le plus récent exploité. « Retraite : les dispositifs de solidarité représentent 22 % des pensions versées aux femmes et 12 % pour les hommes », Les dossiers de la Drees N° 49, février 2020.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 Les majorations s’appliquant proportionnellement aux pensions, la masse financière des MPE allouées aux mères (3 Md€) est moins importante que celle qui concerne les pères (5 Md€) dont les pensions sont plus élevées. Les MPE contribuent ainsi à ce qu’à la retraite, les hommes bénéficient de plus du quart des prestations liées aux droits familiaux et les parents de famille nombreuse de plus de 80 % des mêmes prestations.
 
@@ -4419,7 +4307,6 @@ Enfin, les majorations de pension pour enfants sont versées automatiquement, sa
 [^348]: 348 Sauf au titre de la charge d’un adulte handicapé ou d’aidant familial. 349 Le GIP Union retraite réunit les organismes de retraite obligatoire, de base et complémentaire. Il est chargé du pilotage stratégique de tous les projets de coordination, de simplification et de mutualisation visant à rendre plus simple et plus compréhensible le système de retraite pour les usagers. Il met en œuvre le droit individuel à l’information retraite.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 ##### 2 - Des difficultés de gestion pour les organismes
 
@@ -4462,7 +4349,6 @@ Certains trimestres résultant des MDA et de l’AVPF sont sans effet sur le mon
 [^351]: 351 Doit être vérifiée, en particulier, l’effectivité de l’interruption d’activité de deux mois pour l’attribution des MDA pour chaque enfant né avant 2004, opération rendue plus complexe à la suite de l’arrêt Yernaux du Conseil d’État (CE, 27 mai 2011, n° 342238), aux termes duquel toute interruption d’activité d’au moins deux mois au titre d’un enfant peut être prise en compte au titre d’un autre enfant du foyer si elle a duré au moins deux mois supplémentaires. 352 C’est-à-dire avoir assuré financièrement l’entretien de l’enfant (nourriture, logement, habillement) et avoir assumé à son égard la responsabilité affective et éducative. 353 C’est le cas des mères qui partent à la retraite à l’âge de 62 ans en ayant validé au titre de leur activité une durée d’assurance au moins égale à celle requise pour le taux plein dans le régime général. En effet, il n’est pas rare d’avoir déjà validé quatre trimestres, au titre d’une activité réduite, les années où les trimestres d’AVPF sont accordés (le nombre de trimestres validés est écrêté à quatre par année civile et il suffit d’avoir travaillé à temps plein pendant quatre mois, rémunéré au Smic, pour en valider quatre).
 
 <!-- p. 252 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 Selon les projections de la Cnav, sous l’effet du bénéfice de ces trimestres et de leurs carrières plus complètes, les femmes des générations nées à partir de 1978, pourraient partir à la retraite plus tôt que les hommes grâce à une durée d’assurance supérieure.
 
@@ -4497,7 +4383,6 @@ Note de lecture : le gain de pension au régime général lié à la MDA pour un
 [^357]: 357 Cour des comptes, « Les minima de pension de retraite : un système complexe à la logique devenue incertaine », Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2020. Cet effet n’est pas pris en compte dans les estimations de la Drees, qui portent sur les montants de pension hors minima, mais l’est dans les estimations de la Cnav. 358 Cas type d’une mère née en 1957 et partant à la retraite à 62 ans. 359 Dans le premier cas, la MDA n’augmente ni le coefficient de proratisation, ni le taux de liquidation : dans le deuxième cas, elle n’augmente que le coefficient de proratisation et, dans le troisième cas, elle augmente également le taux de liquidation.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 En 2019, selon la Cnav, parmi les nouvelles retraitées ayant des droits à l’AVPF, 13 % ne bénéficient d’aucun effet sur le montant de la pension perçue du régime général360, mais un quart voit ce montant doubler grâce à ces droits.
 
@@ -4540,7 +4425,6 @@ Accordés dans le but de compenser, à la retraite, les effets sur la carrière 
 [^362]: 362 Rapport d’évaluation des politiques de sécurité sociale Famille, PLFSS pour 2022. 363 « Les trajectoires professionnelles des femmes les moins bien rémunérées sont les plus affectées par l’arrivée d’un enfant », Insee Analyses N° 48, octobre 2019. 364 Descamps-Crosnier Françoise, La Force de l’égalité - Les inégalités de rémunération et de parcours professionnels entre femmes et hommes dans la fonction publique, rapport au premier ministre, décembre 2016. 365 Voir le chapitre VIII du présent rapport consacré à la prestation d’accueil du jeune enfant (Paje).
 
 <!-- p. 256 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 ###### D’autres objectifs plus discutés
 
@@ -4573,7 +4457,6 @@ Il importe, par ailleurs, d’assurer que les règles relatives aux droits famil
 [^368]: 368 Virginie Andrieux (Insee), Carole Bonnet (Ined et Drees), Benoît Rapoport (Université Paris 1 et Ined), « Acquisition des droits à pension : quels effets des enfants et des droits familiaux ? », Dossiers Solidarité et santé N° 72 de la Drees, janvier 2016. 369 Voir le chapitre 8 consacré à la prestation d’accueil du jeune enfant (Paje). 370 Cour des comptes, Les pensions de retraite des fonctionnaires : des évolutions à poursuivre, rapport public thématique, octobre 2016.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 COUR DES COMPTES -->
 
 #### C - Des aménagements ou une refonte d’ensemble
 
@@ -4618,7 +4501,6 @@ L’attribution de trimestres au titre de l’éducation devrait être individua
 [^373]: 373 Article L. 381-1 du CSS. Ce principe s’applique aussi aux trimestres de retraite liés aux congés des fonctionnaires pour élever son enfant (article L. 9 du code des pensions civiles et militaires de retraite).
 
 <!-- p. 260 -->
-<!-- entete-page: 260 COUR DES COMPTES -->
 
 Les majorations pour enfants devraient également être harmonisées entre les régimes et étendues aux professions libérales qui n’en bénéficient pas aujourd’hui.
 
@@ -4664,7 +4546,6 @@ La majoration de pension servie à partir du troisième enfant pourrait être au
 [^375]: 375 En référence au dernier salaire, à l’indemnité éventuellement perçue ou, à défaut, au Smic, selon le degré souhaité de compensation et les dépenses affectées au dispositif. 376 Les salaires portés au compte permettraient de valider des trimestres selon les règles de droit commun. Le cas échéant, des cotisations pourraient être apportées par un tiers (FSV ou Cnaf), calculées en fonction de ces salaires et des taux de cotisation en vigueur.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 COUR DES COMPTES -->
 
 En dehors les dispositions en faveur des plus faibles pensions, une telle réforme serait proche de celle qui était envisagée par le législateur dans le cadre du système universel de retraite, et dont l’étude d’impact montrait que les masses financières des droits familiaux auraient été de niveau similaire, voire un peu inférieur au-delà de 2040, à celles sans réforme.
 
@@ -4695,7 +4576,6 @@ Des ajustements techniques sont en tout état de cause indispensables. La Cour f
 \26. afin de simplifier l’accès aux droits, établir par voie réglementaire une liste exhaustive des justificatifs de la condition d’éducation et de charge des enfants, lorsque cette condition est exigée pour bénéficier de la majoration de pension pour parents d’au moins trois enfants ;
 
 <!-- p. 264 -->
-<!-- entete-page: 264 COUR DES COMPTES -->
 
 \27. conduire à son terme le projet de constitution d’une base de données relatives aux enfants dans le répertoire de gestion des carrières unique (RGCU), dès 2022 s’agissant des informations relatives aux enfants nés antérieurement et à compter de 2024 s’agissant de celles relatives aux naissances intervenues à compter de la première de ces deux dates ;
 
@@ -4718,7 +4598,6 @@ Des ajustements techniques sont en tout état de cause indispensables. La Cour f
 # atteints, une cohérence à restaurer
 
 <!-- p. 268 -->
-<!-- entete-page: 268 COUR DES COMPTES -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -4757,7 +4636,6 @@ La Paje regroupe trois prestations soumises à condition de ressources qui compl
 [^378]: 378 « L'instauration de cette prestation répond à la volonté du Gouvernement de simplifier et d'améliorer significativement l'aide apportée aux parents de jeunes enfants pour concilier leur vie familiale et professionnelle. » Loi n° 2003-1199 du 18 décembre 2003 de financement de la sécurité sociale. 379 Ces prestations ont remplacé l’allocation parentale d’éducation (APE), l’allocation pour le jeune enfant (APJE), l’allocation à l’adoption (AAD), l’aide à la famille pour l’emploi d’une assistante maternelle agréée (Afeama) et l’allocation de garde d’enfant à domicile (Aged). Au même moment, le complément de libre choix d’activité (CLCA) était fusionné avec le complément optionnel de libre choix d’activité (Colca), avant d’être remplacé, en 2014, par la Prépare.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 COUR DES COMPTES -->
 
 ###### Les composantes de la Paje : des objectifs et des conditions
 
@@ -4812,7 +4690,6 @@ Deux autres contribuent à réduire, de manière indirecte, le coût de la garde
 [^384]: 384 13 703 entreprises en bénéficiaient en 2020.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 COUR DES COMPTES -->
 
 La coexistence de ces aides fiscales et sociales avec le dispositif de la Paje rend difficile, pour les familles, l’appréciation de leur incidence sur le coût final des solutions de garde.
 
@@ -4851,7 +4728,6 @@ Pour autant, la dématérialisation contribue à simplifier et à sécuriser le 
 [^389]: 389 Article LO. 132-2-1 du code des juridictions financières. 390 10 % environ des montants versés au titre du RSA correspondent à des indus frauduleux, ou 6,2 % pour la prime d’activité. Le taux n’est que de 0,2 % pour la prestation d’accueil du jeune enfant. Cf. Cour des comptes, La lutte contre les fraudes aux prestations sociales, communication à la commission des affaires sociales du Sénat, septembre 2020. 391 Une fraude concertée de 1 200 fausses déclarations de grossesse a été détectée en 2018. Cf. rapport précité : La lutte contre les fraudes aux prestations sociales, 2020. 392 Les familles n’ont plus à faire l’avance des cotisations. Le service propose aussi aux employeurs, au travers de l’option Pajemploi+, d’assurer le versement du salaire, l’édition puis l’envoi au salarié des bulletins de salaire (le service Pajemploi établit le bulletin de salaire et le met à disposition du salarié).
 
 <!-- p. 274 -->
-<!-- entete-page: 274 COUR DES COMPTES -->
 
 #### B - Une baisse continue des montants versés, des effets redistributifs limités
 
@@ -4903,7 +4779,6 @@ La Cour a recensé vingt-six modifications395 des paramètres de la Paje de 2014
 [^395]: 395 Par exemple, les plafonds de base de ressources ont diminué depuis le 1er janvier 2014 : de - 23,3% (AB à taux plein, - 10,5% (AB à taux partiel), - 8,35% (prime à la naissance) et de - 2,97% (CMG – tranche 1 pour 3 enfants à charge). 396 En parallèle, une évolution des plafonds de ressources conditionnant l’accès aux prestations de la Paje et de la base mensuelle des allocations familiales (BMAF) moins rapide que l’inflation hors tabac et que le salaire moyen par tête (SMPT) a contribué à contenir la dépense. De 2014 à 2022, la BMAF a augmenté de 4,6,7 %, l’inflation hors tabac de 7,2 % et le SMPT de 13,5 %.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 COUR DES COMPTES -->
 
 Comme le montre ce récapitulatif, l’effet attendu des modifications des règles d’attribution et de revalorisation des prestations de la Paje était le plus souvent de moindres dépenses397. La réduction des montants de prestations versés au titre de la Paje depuis 2014 a concerné la plupart de ses composantes, sauf pour le CMG, qui a connu une augmentation régulière jusqu’en 2019398.
 
@@ -4938,7 +4813,6 @@ La comparaison de la répartition des dépenses par décile de niveau de vie ent
 [^400]: 400 Cette double redistribution figure parmi les indicateurs d’objectifs (2.1. et 2.-2) du rapport d’évaluation des politiques publiques « Famille » annexé au PLFSS. Elle sous-tend l’ensemble des aides sociales et fiscales concernant les familles 401 En 2019 et au niveau du seuil de pauvreté, deux prestations améliorent le revenu disponible d’un euro chacune (prime de naissance et Prépare) et l’allocation de base l’améliore de six euros (contre, respectivement, deux, trois et six euros en 2013).
 
 <!-- p. 278 -->
-<!-- entete-page: 278 COUR DES COMPTES -->
 
 ###### Graphique n° 19 : répartition des montants d’allocation de base, de CMG et de Prépare par déciles de niveau de vie (2019, en %)
 
@@ -4975,7 +4849,6 @@ La durée du versement varie selon le rang de l’enfant : 6 mois par parent au 
 [^402]: 402 La limite d’âge est de 20 ans pour un enfant adopté. 403 Les parents d’un seul enfant sont seulement 12,9 % des bénéficiaires de la Prépare, alors que 36,2 % des familles ont un seul enfant (cf. Enquête annuelle de recensement de l’Insee de 2020). Les familles gagnant moins de 1 135 € par mois y recourent deux fois moins que la moyenne (2013 ou 2019), selon l’Insee.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 COUR DES COMPTES -->
 
 Des variantes répondent à des situations spécifiques, mais dans des
 
@@ -5020,7 +4893,6 @@ Si le souhait d’une garde413 par l’un des parents reste fort pendant les six
 [^410]: 410 OFCE, Policy brief 88, avril 2021. 411 Cible mentionnée dans la stratégie de coordination des politiques économiques adoptée au Conseil européen du 17 juin 2010 (Stratégie « UE 2020 »). La moyenne européenne est à 66,7 %. 412 Baromètres d’opinion de la Drees, 2000 à 2020. 413 Baromètre d’accueil du jeune enfant 2015 et 2019 (L’e-ssentiel, Cnaf).
 
 <!-- p. 282 -->
-<!-- entete-page: 282 COUR DES COMPTES -->
 
 ###### Tableau n° 30 : nombre des bénéficiaires (milliers) et montants (M€)
 
@@ -5069,7 +4941,6 @@ Plus récemment, la directive 2019/1158 de l’Union européenne du 20 juin 2019
 [^416]: 416 Spécialistes de l’enfant cités, notamment, par la commission « Les 1 000 premiers jours de l’enfant » présidée par M. Boris Cyrulnik. 417 Selon une approche comparable, le rapport Damon-Heydemann d’octobre 2021 recommande de privilégier la présence des parents pendant la première année de l’enfant, la structure d’accueil socialisant l’enfant dans sa deuxième année, tandis que la troisième année préparerait la scolarisation. 418 Sont ainsi évoquée quatre mois par le Haut conseil pour l’enfant, la famille et l’âge (HCEFA) ; six mois (rapport Damon-Heydemann) ; huit mois (Igas) ; neuf mois (commission « Les 1 000 premiers jours de l’enfant »). 419 Sauf la Bulgarie et la Slovaquie.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 COUR DES COMPTES -->
 
 Un tel raccourcissement de la période d’indemnisation éviterait que le parent recourant à la Prépare reste longtemps éloigné de l’emploi et favoriserait le passage à un mode de garde externe contribuant à la socialisation de l’enfant. En parallèle à une durée plus courte, le niveau de la prestation serait rehaussé, le forfait actuel ayant montré ses limites. La question du maintien d’une option longue et moins bien indemnisée, que pourraient souhaiter certains parents, se poserait dans un tel schéma.
 
@@ -5102,7 +4973,6 @@ Les interactions entre la suspension d’activité à l’occasion de la naissan
 [^422]: 422 La loi n° 2021-1774 du 24 décembre 2021 visant à accélérer l'égalité économique et professionnelle facilite l’accès à une formation pendant la période d’indemnisation par la Prépare. Le conseil d’administration de la Cnaf avait adopté un vœu en ce sens le 2 février 2021, dont la DSS avait évalué l’impact budgétaire à 9 M€ en cas de limitation aux familles monoparentales à 32h et aux couples à 16h par mois. Le cumul d’une Prépare à taux plein et d’un accès en crèche PSU est déjà possible.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 COUR DES COMPTES -->
 
 #### B - Le complément de libre choix du mode de garde :
 
@@ -5143,7 +5013,6 @@ La combinaison de trois tranches de revenu et de montants maximaux différents s
 [^429]: 429 Par exemple, un couple percevant 4 000 € par mois et faisant garder son enfant unique pendant 18 heures par semaine payait 720 € à la micro-crèche en 2021, avec un reste à charge, après CMG, de 111,06 €, réduit à 55,53 € après crédit d’impôt. 430 Pour les couples, les revenus maxima de la tranche 1, rapportés aux unités de consommation, se situent en dessous du seuil de pauvreté de 1 012 € par mois et par unité de consommation en 2019 avec des enfants de moins de quatorze ans (entre 771 € pour un enfant et 790 € pour quatre enfants). 431 En retenant le tarif horaire médian. 432 Un minimum de 5 places à Paris, contre 67,1 places en Mayenne. En métropole, la capacité d’accueil pour 100 enfants de moins de trois ans va de 31,3 places en Seine-Saint-Denis à 87,6 places en Haute-Loire, avec une moyenne à 59,8. 433 L’accueil du jeune enfant en 2020, Observatoire national de la petite enfance.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 COUR DES COMPTES -->
 
 D’une manière générale, l’accès à un mode de garde externe est plus faible pour les familles modestes, quel que soit le type de garde considéré. Ce constat vaut également pour les établissements d’accueil financés par la PSU434. En l’absence d’offre locale financièrement accessible, les ménages modestes peuvent être conduits à compléter ou à remplacer une garde externe de courte durée par une solution familiale.
 
@@ -5174,7 +5043,6 @@ Le coût d’un tel alignement des barèmes avoisinerait 300 M€. Une forme de 
 [^435]: 435 10% des gardes à domicile sont employées par les familles des trois premiers déciles, et 60 % par celles des deux derniers déciles. Cf. Rapport de la commission des comptes de la sécurité sociale – sept. 2017. En garde à domicile simple, un seul enfant est gardé. 436 Données de l’Insee pour la Cour des comptes. 437 La garde à domicile partagée concerne plusieurs enfants appartenant le plus souvent à la même famille. 438 Division par 4,5 pour l’assistant maternel, par 7,5 pour la garde à domicile partagée et la micro-crèche et par 7 pour la garde à domicile simple. Source : CCSS, Comptes de la sécurité sociale – septembre 2017 et Rapport 2021 de l’Observatoire national de la petite enfance - – Chiffres 2020. 439 Le barème PSU conduit à un écart d’un tiers entre les taux d’effort d’un foyer percevant un revenu égal à un demi Smic et celui d’une famille gagnant six Smic. 440 Cf. Revue des dépenses socio-fiscales en faveur de la politique familiale (IGF-Igas - juillet 2021). 441 HCFEA, Le complément de libre choix du mode de garde « Assistantes maternelles » -– Constats et pistes de réforme, avril 2021.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 COUR DES COMPTES -->
 
 ##### 3 - Mieux prendre en compte les nouvelles configurations familiales et professionnelles et simplifier le dispositif
 
@@ -5219,7 +5087,6 @@ La Cour formule les recommandations suivantes :
 [^444]: 444 Contribuer à la compensation financière des charges de famille ; aider davantage les familles vulnérables ; favoriser la conciliation entre vie familiale et vie professionnelle ; garantir la pérennité financière de la branche famille. Cf. Repss Famille, PLFSS pour 2022.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 COUR DES COMPTES -->
 
 \31. adapter le CMG aux nouvelles configurations familiales ou professionnelles et permettre le paiement direct du CMG aux structures de garde, ainsi que la perception directe du crédit d’impôt pour garde d’enfant (ministères chargés de la sécurité sociale et des comptes publics, Cnaf, Acoss/Pajemploi) ;
 
@@ -5238,7 +5105,6 @@ La Cour formule les recommandations suivantes :
 # simplifier pour mieux gérer
 
 <!-- p. 294 -->
-<!-- entete-page: 294 COUR DES COMPTES -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -5275,7 +5141,6 @@ Le deuxième type de bases ressources (33 % de la dépense), dans une logique d�
 [^446]: 446 Il existe huit catégories de revenus, chacune soumise à des règles d'imposition particulières : les traitements, salaires, pensions et rentes viagères ; les rémunérations des dirigeants de société ; les bénéfices industriels et commerciaux ; les bénéfices non commerciaux ; les bénéfices agricoles ; les revenus fonciers ; les revenus mobiliers ; les plus-values immobilières, sur valeurs mobilières, sur biens meubles et professionnelles. 447 L’aide sociale recouvre les dépenses résultant d’une obligation mise à la charge des collectivités publiques et destinées à faire face à un état de besoin pour des personnes dans l’impossibilité d’y pourvoir. 448 Depuis novembre 2019, la C2S remplace la couverture maladie universelle complémentaire (CMU-C) et l’aide au paiement d’une complémentaire santé (ACS).
 
 <!-- p. 296 -->
-<!-- entete-page: 296 COUR DES COMPTES -->
 
 Le dernier type de base ressources concerne les prestations destinées aux personnes retraitées ou invalides (12 % de la dépense) : pension de réversion du régime de retraite de base, allocation veuvage, allocation de solidarité aux personnes âgées (Aspa) et allocation supplémentaire d’invalidité (ASI). Pour ces prestations, les ressources prises en compte sont les éventuels revenus professionnels (calculés sur leur montant brut, comme les cotisations sociales), les prestations de retraite (de droit propre ou de droit dérivé) ou d’invalidité, ainsi que les revenus du patrimoine pour l’Aspa et l’ASI.
 
@@ -5304,7 +5169,6 @@ Les revenus du patrimoine sont également appréhendés par la déclaration fisc
 [^449]: 449 Les bourses d'études allouées pour des recherches, les gratifications perçues lors d'un stage, le salaire en contrat d'apprentissage ou dans le cadre d'un contrat de professionnalisation (au-delà d’un plafond) sont ainsi imposables. 450 Part salariale des chèques vacances ou de la complémentaire santé par exemple. 451 Remboursement des frais professionnels. 452 En matière d’aide sociale, la règle générale consiste à retenir 50 % de la valeur locative des immeubles bâtis, 80 % de celle des immeubles non bâtis et 3 % du montant des capitaux. L’Aspa et les prestations alignées ne tiennent pas compte des revenus réels du patrimoine, mais d’un pourcentage (3 %) de sa valeur vénale. Il existe également des seuils de prise en compte du patrimoine (30 000 € pour les aides au logement).
 
 <!-- p. 298 -->
-<!-- entete-page: 298 COUR DES COMPTES -->
 
 La situation n’est pas moins complexe pour les revenus tirés de prestations sociales. Certaines sont imposables et donc comprises dans les bases-ressources, comme les pensions de retraite de droit direct, les pensions de réversion ou l’ASS. À l’inverse, les prestations qui visent à compenser certaines charges particulières, comme les prestations familiales, sont exclues des bases-ressources. Cependant, la plupart des prestations familiales ainsi qu’un forfait représentatif des aides au logement sont inclus dans la base ressource du RSA.
 
@@ -5343,7 +5207,6 @@ Ces prestations intègrent en effet des éléments de revenu qui ne figurent pas
 [^453]: 453 Il s’agissait auparavant des revenus des mois M-1 à M-12. 454 Ces revenus annuels sont divisés par quatre de manière à obtenir un montant trimestriel ou semestriel réparti de manière linéaire sur l’année. 455 Ils peuvent toutefois être révisés à la suite d’un contrôle ou de la déclaration par le bénéficiaire d’une modification de ses ressources ou de la composition de son foyer. 456 Périodes de référence trimestrielles ou semestrielles ou relevant de deux années civiles successives (12 mois glissants), ou revenus qui ne sont pas imposables. 457 Les déclarations peuvent aussi être spontanées, passé un certain délai après l’attribution de la prestation (Aspa, ASI).
 
 <!-- p. 300 -->
-<!-- entete-page: 300 COUR DES COMPTES -->
 
 Par ailleurs, pour toutes les prestations, les personnes démarrant une activité non salariée doivent déclarer leurs revenus tant que ceux-ci ne sont pas encore connus par l’administration fiscale.
 
@@ -5382,7 +5245,6 @@ La détection des anomalies déclaratives peut résulter d’une manifestation d
 Depuis 2018, toutes les CAF envoient des lettres de mise en garde à des allocataires pour lesquels elles détectent des indus importants et/ou répétés du fait d’une mise à jour incomplète, potentiellement frauduleuse, de leur situation. Depuis 2019, les CAF envoient des SMS ou courriels ou appellent les allocataires pour les alerter sur des situations qu’ils oublient souvent de déclarer : une situation conjugale qui évolue, un enfant qui commence à percevoir un salaire tout en continuant à habiter chez ses parents ou des séjours prolongés à l’étranger, alors que les prestations sont conditionnées par une résidence stable en France. Certaines CAF invitent de surcroît les allocataires à régulariser la composition de leur foyer sans encourir de pénalité pour fraude. Ces actions sont utiles, mais ont peu d’effets sur les erreurs déclaratives, involontaires ou intentionnelles, portant sur les revenus d’activité.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 COUR DES COMPTES -->
 
 ##### 2 - Des contrôles à renforcer
 
@@ -5415,7 +5277,6 @@ Malgré la réalisation par les caisses primaires d’assurance maladie (CPAM) d
 Le dispositif ressources mensuelles (DRM) permet aux organismes sociaux d’acquérir en temps réel une grande partie des données de ressources auprès de tiers de confiance aux bénéficiaires de prestations sociales : les employeurs qui versent les salaires et les organismes sociaux qui versent les prestations.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 COUR DES COMPTES -->
 
 ###### Le dispositif ressources mensuelles
 
@@ -5454,7 +5315,6 @@ Contrairement à la MSA, dont le système d’information est moins ancien, la C
 [^463]: 463 Les trois types d’aides au logement (l’allocation de logement à caractère familial, l’allocation de logement à caractère sociale et l’aide personnalisée au logement) sont concernées par la réforme. Pour plus de détail sur ces prestations avant la réforme, voir Cour des comptes, « Les aides personnelles au logement : des évolutions insuffisantes, une réforme à mettre en œuvre », Rapport public annuel 2020.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 COUR DES COMPTES -->
 
 Cette réforme avait pour objectif d’adapter plus rapidement les aides au logement à l’évolution des ressources des bénéficiaires de ces prestations464. Alors que la période de référence prise en compte pour le calcul était auparavant l’année N-2, elle porte désormais sur 12 mois glissants465. Au lieu d’être actualisées chaque année, les aides au logement le sont désormais chaque trimestre.
 
@@ -5487,7 +5347,6 @@ Avant la réforme des aides au logement, les allocataires n’avaient à effectu
 [^470]: 470 Revenus professionnels des travailleurs non-salariés (bénéfices industriels et commerciaux, non commerciaux et agricoles, qui peuvent comporter des déficits) ; chiffre d’affaires des micro-entrepreneurs.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 COUR DES COMPTES -->
 
 Depuis la réforme, 17 % des allocataires doivent désormais effectuer des déclarations annuelles (793 000 allocataires) ou trimestrielles (240 000471) pour continuer à percevoir les aides au logement.
 
@@ -5522,7 +5381,6 @@ Selon les cas, les anomalies sont détectées ou non par les bénéficiaires de 
 [^472]: 472 L’employeur situé à l’étranger déclare les salaires versés selon les règles applicables dans son pays, et non dans la DSN française.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 COUR DES COMPTES -->
 
 En 2019, la Cnaf évaluait le coût ponctuel en personnel de la mise en œuvre de la réforme à venir des aides au logement à 1 723 ETP pour la première année473. En 2022, elle estime que plus de 2 000 ETP ont été mobilisés en 2021 (dont 318 pour rectifier des anomalies).
 
@@ -5555,7 +5413,6 @@ La direction de la sécurité sociale n’a ainsi confié à la Cnav, opérateur
 [^475]: 475 S’agissant des allocations familiales, le ministère des solidarités et de la santé envisage de prendre en compte, au lieu des revenus N-2, les revenus N-1 fiabilisés par les données du DRM et une révision annuelle des allocations, une fois connues les données fiscales de N. Les revenus N étant généralement plus élevés que ceux de N-2, une économie en base annuelle estimée entre 250 M€ et 350 M€ pourrait être réalisée. 476 Leur montant varie en fonction des revenus professionnels de leurs bénéficiaires. 477 Une pension d’invalidité de 2ème ou 3ème catégorie doit être intégralement déduite du montant de l’ARE lorsqu’elle n’a jamais été cumulée avec les revenus de l’activité professionnelle prise en compte pour l’ouverture du droit à l’ARE. Par ailleurs, l’ARE ne peut être cumulée avec des indemnités journalières, le bénéfice de l’ARE supposant d’être physiquement apte à reprendre un emploi. 478 La Cnav est l’opérateur de nombreux dispositifs et référentiels informatiques pour le compte de l’ensemble de la protection sociale, notamment le système national de gestion des identifiants (SNGI – il est le miroir du répertoire national d’identification des personnes physiques de l’Insee), le répertoire de gestion des carrières unique de l’ensemble des régimes de retraite (RGCU) et la base des DSN.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 COUR DES COMPTES -->
 
 De manière générale, la répartition des responsabilités et les niveaux de décisions ne sont pas clairement établis et évoluent en réaction à la survenance de difficultés.
 
@@ -5594,7 +5451,6 @@ La mise à jour du RSA et de la prime d’activité présenterait ainsi des risq
 [^481]: 481 Recul de la date de paiement des prestations (actuellement fixée au 5 de chaque mois M+1) ou alignement sur le 5 du mois M+1 de la date de la DSN des employeurs de moins de 50 salariés (qui déclarent aujourd’hui au 15 du mois M+1).
 
 <!-- p. 314 -->
-<!-- entete-page: 314 COUR DES COMPTES -->
 
 Une option, alternative à une liquidation directe à partir des données du DRM, serait de maintenir des déclarations trimestrielles de ressources qui présenteraient aux bénéficiaires des montants de salaires et de prestations sociales préremplis à partir des données du DRM.
 
@@ -5627,7 +5483,6 @@ L’utilisation des données du DRM à des fins de contrôle des déclarations e
 [^483]: 483 Le montant de la pension de réversion n’est définitif que lorsque le survivant fait valoir ses droits personnels ou, à défaut, à l’âge légal de départ à la retraite. 484 En l’absence de déclaration périodique de ressources, la personne bénéficiaire doit spontanément déclarer tout changement concernant la composition (remise en couple…) et les ressources de son foyer. La caisse de retraite effectue un contrôle de situation un an après le premier paiement et deux ans après ce premier contrôle.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 COUR DES COMPTES -->
 
 #### C - Parallèlement à l’utilisation du DRM, des simplifications nécessaires
 
@@ -5666,7 +5521,6 @@ Tout en permettant de limiter les versements indus et les rappels de prestations
 [^485]: 485 La Cnil s’est prononcée favorablement sur les textes régissant le DRM par ses délibérations n° 2019-072 du 23 mai 2019, n° 2019-155 du 19 décembre 2019 et n° 2020-120 du 3 décembre 2020. 486 Le système national de gestion des identifiants (SNGI) permet déjà d’informer de manière automatisée l’ensemble des organismes de protection sociale des modifications de l’état civil (nom, prénom, date de naissance…) ou de décès, pour les personnes enregistrées dans leurs bases de bénéficiaires.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 COUR DES COMPTES -->
 
 ##### 3 - Simplifier et homogénéiser les réglementations des prestations
 
@@ -5709,7 +5563,6 @@ Quelle que soit la définition des éléments de salaires qui serait finalement 
 [^488]: 488 Salaire brut, montant imposable, net à payer avant impôt et net à payer après impôt.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -5754,7 +5607,6 @@ La Cour formule ainsi les recommandations suivantes :
 # évolutions à envisager
 
 <!-- p. 324 -->
-<!-- entete-page: 324 COUR DES COMPTES -->
 
 ###### ____________________ PRÉSENTATION489 ____________________
 
@@ -5791,7 +5643,6 @@ Enfin, les Urssaf effectuent désormais la totalité des tâches relatives au re
 La réforme a concerné les professions libérales uniquement pour les remboursements de frais de santé et les indemnités journalières maternité, qui relevaient du RSI et ont ainsi été intégrés au régime général. Toutefois, depuis 2018, en application de dispositions de la LFSS pour 2017, la plupart des professionnels libéraux qui débutent une nouvelle activité non réglementée ne sont plus affiliés à la Caisse interprofessionnelle de prévoyance et d’assurance vieillesse (Cipav), mais au régime général. Ils bénéficient à ce titre des retraites de base du régime général et des retraites complémentaires, pensions d’invalidité et capitaux décès relevant du CPSTI. La LFSS pour 2018 a élargi la liste des professions non réglementées transférées au régime général. La MSA reste quant à elle compétente pour la protection sociale des non-salariés agricoles.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 COUR DES COMPTES -->
 
 Conformément à la loi, l’ensemble des salariés des caisses du RSI, ainsi que ceux des organismes conventionnés par le RSI (19 mutuelles et une société d’assurance qui se consacraient à titre principal à la gestion des remboursements de frais de santé et aux indemnités journalières), soit plus de 6 500 salariés au total, ont vu leur contrat de travail transféré au sein d’un organisme du régime général. Les branches du régime général ont aussi reçu le patrimoine immobilier, mobilier et informatique du RSI.
 
@@ -5840,7 +5691,6 @@ Pour la branche vieillesse du régime général, le transfert des activités du 
 [^492]: 492 Au-delà des activités déjà mutualisées (traitement des affiliations et des radiations des cotisants par un service du RSI situé à Auray, dans le Morbihan). 493 Celui des artisans-commerçants était calculé sur une base trimestrielle, plus favorable.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 COUR DES COMPTES -->
 
 L’intégration des activités du RSI dans l’assurance maladie s’est inscrite dans un mouvement plus vaste, d’autres opérations de transfert de gestion concernant 13 mutuelles d’étudiants et de fonctionnaires étant par ailleurs engagées par la Cnam. S’agissant de l’opération relative au RSI, les salariés concernés (2 772 personnes physiques, dont 1 595 pour les organismes conventionnés et 1 177 pour le RSI) représentaient en moyenne 4,5 % de ceux de l’ensemble de l’assurance maladie, mais plus de 10 % pour un quart des CPAM (près de 40 % pour la Mayenne et le Cher). Devaient être transférées la gestion de droits et de remboursements de frais de santé identiques à ceux du régime général, mais aussi celle de prestations monétaires spécifiques (indemnités journalières, pensions d’invalidité et capitaux-décès), requérant des processus de gestion particuliers.
 
@@ -5873,7 +5723,6 @@ Afin d’éviter que ne s’appliquent des dispositions des conventions collecti
 [^494]: 494 L’Ucanss négocie les textes conventionnels qui régissent la situation des salariés des organismes du régime général de sécurité sociale.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 COUR DES COMPTES -->
 
 Dans le cadre de ces dispositions, les conditions de l’affectation des salariés du RSI ont été fixées par un accord de méthode conclu par l’Ucanss avec l’ensemble des organisations représentatives du personnel du RSI (février 2018) et par un cadrage par l’Ucanss (septembre 2018) des décisions unilatérales prises par les organismes du régime général à la suite de l’opposition majoritaire de deux organisations à un second accord dit d’accompagnement.
 
@@ -5906,7 +5755,6 @@ Dès le début de l’année 2018, les organismes nationaux du régime général
 [^496]: 496 Sous la conduite d’un inspecteur général des affaires sociales, M. Dominique Giorgi. 497 Ainsi, la Cnav a déployé huit chantiers nationaux : processus retraite, offre de service, médiation, action sociale, RH et accompagnement du changement, comptabilité, immobilier, informatique (SI), logistique. Hors SI, ils comprenaient 100 projets.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 COUR DES COMPTES -->
 
 Par ailleurs, la transformation des systèmes d’information (292 applications informatiques du RSI) a été confiée jusqu’à la fin 2022 à un groupement d’intérêt économique « Systèmes d'information sécu-indépendants » regroupant la CNDSSTI et les trois organismes nationaux du régime général. Aucun incident critique n’a affecté la continuité du service des prestations ou du recouvrement des prélèvements sociaux. Fin 2021, 207 applications étaient décommissionnées498. Sauf exception, aucun outil du RSI ne sera conservé. Pour certains de ces outils, le décommissionnement interviendra après 2022. C’est notamment le cas de l’outil Asur, utilisé pour liquider certaines des retraites des travailleurs indépendants, dans l’attente de la mise en service d’un nouvel outil retraite du régime général.
 
@@ -5941,7 +5789,6 @@ En dépit de la crise sanitaire, la réforme a amélioré l’accessibilité phy
 Un nombre croissant d’indépendants bénéficie de services numériques enrichis. En septembre 2021, 3,3 millions d’indépendants (soit 65 % d’entre eux) avaient un compte « Ameli » à l’assurance maladie, alors que seuls 1,3 million avaient ouvert « Mon compte » au RSI fin 2017. En outre, l’offre de services en ligne est plus riche qu’auparavant : les remboursements de frais de santé peuvent être consultés sur « Ameli » et « Mon espace personnel » permet de faire une demande de retraite en ligne, de suivre l’avancement de son dossier, de simuler ses droits et de bénéficier d’une estimation indicative globale de la valeur monétaire de ces derniers.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 COUR DES COMPTES -->
 
 Par ailleurs, l’offre de service aux cotisants499 a été enrichie : les artisans-commerçants peuvent désormais régler les prélèvements par carte bancaire, comme c’était déjà le cas pour les professions libérales ; les micro-entrepreneurs peuvent consulter leur compte cotisant depuis un téléphone portable.
 
@@ -5978,7 +5825,6 @@ Organisées par types de cotisants, les activités des Urssaf tiennent compte, p
 [^500]: 500 Pour le paiement à bon droit, voir les rapports de certification des comptes du régime général de sécurité sociale et du CPSTI, exercice 2021. 501 Sachant que, contrairement aux salariées, les indépendantes ne sont pas susceptibles de bénéficier d’une subrogation de l’employeur.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 COUR DES COMPTES -->
 
 dans le prolongement d’une action du RSI (guide des créateurs), l’Acoss a généralisé l’accompagnement pendant un an des indépendants venant de créer leur entreprise502. Selon l’Acoss, près de 295 000 créateurs ont été suivis en 2020 et 2021 (soit 7 % des créations en 2020 et 21 % en 2021). En 2021, selon un sondage, 88 % des bénéficiaires de ce service s’en disaient satisfaits.
 
@@ -6013,7 +5859,6 @@ Dans une enquête effectuée par en décembre 2021 par Key Performance Group aup
 Selon une précédente enquête de 2020 (BVA), les indépendants se renseignent peu sur la retraite (24 % pour les 50-59 ans, 51 % pour les 60 ans et plus). 30 % ne se souviennent pas de l’information ou de l’accompagnement des Urssaf et des caisses de retraite et 34 % de ceux qui s’en souviennent en sont insatisfaits. Dans une autre enquête (223 000 indépendants au premier semestre 2021), 74 % des répondants se disaient satisfaits de l’assurance maladie (+ 5 points par rapport à 2020), contre 86,8 % pour l’ensemble des assurés. Le compte Ameli était le seul canal de contact jouissant d’une satisfaction élevée (80,5 %) et comparable à « Mon compte » du RSI. La satisfaction était moindre qu’au RSI pour les autres canaux. La principale insatisfaction visait les indemnités journalières et l’invalidité-décès (33,4 % de satisfaits).
 
 <!-- p. 338 -->
-<!-- entete-page: 338 COUR DES COMPTES -->
 
 Enfin, les sites gérés par le réseau des Urssaf sont appréciés : 88 %
 
@@ -6046,7 +5891,6 @@ La réduction des missions de la Cipav laisse entrevoir la possibilité d’un �
 [^504]: 504 Soit 367 M€ de coûts bruts supplémentaires selon la direction de la sécurité sociale : 171 M€ pour la transformation des systèmes d’information du RG, 126 M€ pour le budget du GIE, 29 M€ d’indemnisation des coûts immobiliers et informatiques des organismes conventionnés, 23 M€ de dépenses de formation, d’accompagnement au changement et de communication et 18 M€ correspondant à des agents en CDD pour l’accueil téléphonique et l’accompagnement en 2020. 505 Appréciées en fonction de l’hypothèse d’une évolution qui aurait correspondu à celle prévue pour le régime général par la COG : baisse de 2,2 % des dépenses de personnel et de fonctionnement courant, stabilité des dépenses de fonctionnement informatique. 506 171 M€ de remises de gestion ont été versées aux organismes conventionnés en 2019. 507 Contrairement à la gestion des pensions d’invalidité et à celle des recours contre tiers relatifs aux indépendants, chacune confiée à une seule CPAM.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 COUR DES COMPTES -->
 
 ##### 1 - Une réduction des missions de la Cipav à consolider et à étendre à terme aux caisses de professionnels libéraux réglementés
 
@@ -6083,7 +5927,6 @@ Comme la Cour l’a souligné513, l’organisation de la MSA (26,3 Md€ de pres
 [^512]: 512 Cour des comptes, « Le réseau des Urssaf : un élargissement continu des missions, de nombreux chantiers inaboutis », Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2020. 513 Cour des comptes, La Mutualité sociale agricole, rapport public thématique, mai 2020.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 COUR DES COMPTES -->
 
 En outre, en intégrant le RSI au régime général, les pouvoirs publics ont écarté une autre voie d’évolution : un regroupement du RSI avec la Mutualité sociale agricole (MSA) pour constituer un régime des indépendants élargi aux exploitants agricoles. Ce scénario, tourné vers la sauvegarde du réseau de caisses locales de la MSA par le renfort de missions et d’assurés, aurait été moins efficient que les choix arrêtés par la LFSS pour 2018.
 
@@ -6118,7 +5961,6 @@ En 2021, les indépendants (hors micro-entrepreneurs) relevant des secteurs part
 [^514]: 514 Cour des comptes, « Le réseau des Urssaf : un élargissement continu des missions, de nombreux chantiers inaboutis », Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2020.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 COUR DES COMPTES -->
 
 Sur 22 Md€ de prélèvements appelés par les Urssaf en 2020 auprès des indépendants (toutes catégories confondues), 6,7 Md€ n’étaient pas encaissés fin 2020, soit 30,4 % des montants dus (contre 6,8 % des montants appelés en 2019 fin 2019). Sur 31,6 Md€ appelés en 2021, 8,4 Md€ n’étaient pas encaissés fin 2021, soit 26,7 % des montants dus. La hausse considérable des montants appelés en 2021 traduit le contrecoup, à la suite de la déclaration de leurs revenus 2020 par les indépendants, d’une base d’appels provisionnels réduite de moitié en 2020 (voir encadré supra).
 
@@ -6155,7 +5997,6 @@ En 2021, les contrôles partiels d’assiette sur pièces des Urssaf restaient t
 [^517]: 517 Déclarations 2042-C-PRO.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 COUR DES COMPTES -->
 
 Sans remettre en cause l’intérêt d’actions préventives (comme celle à l’égard des créateurs d’entreprise, voir supra), un renforcement des contrôles au-delà de leur niveau d’avant la crise sanitaire apparaît nécessaire. À cet égard, la déclaration fiscale et sociale commune devrait avoir pour corollaire la définition de périmètres concertés de contrôles entre la DGFiP et les Urssaf. Il serait en outre souhaitable que les Urssaf communiquent régulièrement à la DGFiP les informations sur les redressements qu’elles effectuent et que la DGFiP adresse aux Urssaf des informations mieux adaptées à leurs besoins sur ceux qu’elle opère.
 
@@ -6186,7 +6027,6 @@ Les employeurs de salariés autoliquident chaque mois les prélèvements sociaux
 [^518]: 518 71 % pour les ventes de marchandises, objets, fournitures et denrées à emporter ou à consommer sur place ; 50 % pour les prestations de service des artisans-commerçants ; 34 % pour celles des professions libérales non réglementées. 519 La part des dividendes perçue par le gérant ou l’associé, son conjoint ou partenaire pacsé et par ses enfants mineurs est assujettie à cotisations pour la fraction supérieure à 10 % du capital social, des primes d'émission et des sommes versées en compte courant.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 COUR DES COMPTES -->
 
 Plusieurs dispositifs visent à atténuer cet effet. Depuis 2012, les cotisants peuvent demander une fois par an la prise en compte d’un revenu estimé de l’année en cours (un peu plus de 174 000 cotisants en 2021). Depuis 2015, ils peuvent effectuer une déclaration anticipée de leurs revenus, ce qui permet d’anticiper de six mois le remboursement d’excès d’acomptes, qui intervenait auparavant en novembre ou décembre.
 
@@ -6219,7 +6059,6 @@ Les exploitants agricoles sont obligatoirement couverts contre les risques profe
 [^520]: 520 Depuis 2016, les plateformes de services doivent, à l’égard des collaborateurs qui réalisent une fraction minimale de leur chiffre d’affaires par leur intermédiaire, soit proposer et financer des garanties équivalentes à celles de l’assurance volontaire de la branche AT-MP, soit financer dans la limite d’un plafond les cotisations de l’assurance volontaire ou d’une assurance individuelle. Les collaborateurs ont néanmoins le choix de s’assurer ou pas.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 COUR DES COMPTES -->
 
 ##### 2 - Réduire les écarts d’effort contributif par rapport aux salariés
 
@@ -6246,7 +6085,6 @@ Source : Cour des comptes. Légende : AC : artisans commerçants ; PL : professi
 [^523]: 523 Ne sont pas représentées dans le graphique les cotisations minimales (840 € pour les cotisations vieillesse de base, 140 € pour les indemnités journalières maladie et 62 € pour l’invalidité-décès), qui procurent aux indépendants non micro-entrepreneurs un minimum de droits aux prestations contributives en cas de revenus très faibles ou déficitaires. Les micro-entrepreneurs ont la faculté d’en verser pour la retraite de base.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 COUR DES COMPTES -->
 
 En outre, les indépendants ne versent pas la contribution de solidarité pour l’autonomie (0,3 %) et la cotisation du Fonds national des aides au logement (0,1 % sous plafond), qui financent des prestations non contributives auxquelles ils ont droit. S’agissant en revanche de la CSG, les indépendants ne sont pas avantagés par rapport aux salariés : outre que l’assiette de la CSG sur les revenus d’activité est plus large que celle des salariés (elle inclut les cotisations), une part importante de la CSG sur les revenus d’activité (1,47 point sur 9,2) est affectée à l’assurance-chômage, dont les indépendants bénéficient peu.
 
@@ -6281,7 +6119,6 @@ La Cour formule ainsi les recommandations suivantes :
 \38. clarifier les relations des branches du régime général avec le CPSTI, en objectivant les frais de gestion des prestations facturés par ces dernières au CPSTI, en étendant le budget de fonctionnement du CPSTI fixé par arrêté interministériel aux moyens qu’elles lui accordent et en améliorant le reporting qu’elles font au CPSTI sur le service rendu aux indépendants (ministère chargé de la sécurité sociale, CPSTI, Acoss, Cnav, Cnam).
 
 <!-- p. 354 -->
-<!-- entete-page: 354 COUR DES COMPTES -->
 
 Alors qu’est désormais engagée la résorption des dettes massives de prélèvements sociaux accumulées par les travailleurs indépendants au cours de la crise sanitaire, sous l’effet des mesures gouvernementales en leur faveur, les enjeux relatifs au périmètre et au niveau de leurs prestations et prélèvements reviennent au premier plan.
 
@@ -6356,7 +6193,6 @@ ARN ............. Acide ribonucléique
 ARS  ............. Agence régionale de santé
 
 <!-- p. 356 -->
-<!-- entete-page: 356 COUR DES COMPTES -->
 
 ARS .............. Allocation de rentrée scolaire
 
@@ -6501,7 +6337,6 @@ CRDS  .......... Contribution pour le remboursement de la dette sociale
 CROP  .......... Régime de retraite de l’Opéra national de Paris
 
 <!-- p. 358 -->
-<!-- entete-page: 358 COUR DES COMPTES -->
 
 CRPCEN  ..... Caisse de retraite et de prévoyance des clercs
 
@@ -6648,7 +6483,6 @@ LFSS ............ Loi de financement de la sécurité sociale
 LPFP ............ Loi de programmation des finances publiques
 
 <!-- p. 360 -->
-<!-- entete-page: 360 COUR DES COMPTES -->
 
 Lura .............. Liquidation unique des régimes alignés
 
@@ -6795,7 +6629,6 @@ RSI ............... Régime social des indépendants
 SAS .............. Société par actions simplifiée
 
 <!-- p. 362 -->
-<!-- entete-page: 362 COUR DES COMPTES -->
 
 Sasu .............. Société par action simplifiée unipersonnelle
 
@@ -6880,7 +6713,6 @@ sociale et d’allocations familiales
 Destinataires n’ayant pas d’observation Monsieur le directeur du Conseil de la protection sociale des travailleurs indépendants (CPSTI) Monsieur le directeur de la Caisse nationale d’assurance vieillesse (CNAV) Monsieur le président de l’Autorité de sûreté nucléaire (ASN) Monsieur le président de l’Institut national du cancer (Inca) Madame la présidente de l’Agence nationale de sécurité du médicament et des produits de santé (ANSM) Monsieur le président de la Caisse nationale de retraite des agents des collectivités locales (CNRACL)
 
 <!-- p. 366 -->
-<!-- entete-page: 366 COUR DES COMPTES -->
 
 <!-- tableau id=p366-t204 pages=366 -->
 - **Titre** : Destinataires n’ayant pas répondu
@@ -6905,7 +6737,6 @@ Nous partageons avec la Cour la conviction que le redressement de la situation f
 Le rapport de la Cour mentionne ainsi plusieurs chantiers qui sont au cœur des priorités du Gouvernement. Ils trouveront prochainement des traductions concrètes, afin de réaliser les nouveaux progrès nécessaires à la consolidation de notre modèle social.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 COUR DES COMPTES -->
 
 En premier lieu, le retour à l'équilibre financier de la sécurité sociale appelle une amélioration de la gestion du risque maladie pour garantir une plus grande efficacité de la dépense, par rapport aux défis actuels du système de santé. À cet égard, la révision en profondeur du cadrage et des processus de pilotage financier des négociations conventionnelles conduites par l'Assurance maladie que vous appelez de vos vœux doit se combiner à la souplesse permise par ce type d'outils alors que les enjeux à venir sur le champ de la réforme du système de santé sont nombreux. Le cadre conventionnel actuel pourrait ainsi être adapté pour contribuer plus efficacement à la transformation du système de santé et à l'amélioration de l'efficience des dépenses, en particulier à la promotion de l'exercice coordonné ou pluri professionnel et au renforcement de la part des rémunérations forfaitaires en complément des rémunérations à l'acte. Par ailleurs, nous partageons l'avis de la Cour quant à la nécessité d'actualiser et de mieux objectiver les coûts de l'activité de radiothérapie afin de faire évoluer le modèle de financement de cette activité. Des travaux ont été engagés en ce sens. Nous partageons également l'objectif d'une meilleure régulation des dépenses d'imagerie médicale. La conférence des parties prenantes qui s'ouvrira prochainement sera l'occasion de porter dans le débat public les enjeux du système de santé et donc également les questions des moyens engagés pour son fonctionnement.
 
@@ -6928,7 +6759,6 @@ En cinquième lieu, nous avons bien pris note des conclusions très favorables d
 En sixième et dernier lieu, l'architecture financière de la sécurité sociale, à laquelle la Cour consacre un chapitre, reflète les adaptations apportées pour assurer la meilleure adéquation entre les recettes et les dépenses. La « perte de cohérence » regrettée par la Cour nous paraît discutable dans la mesure où, comme la Cour en fait état elle-même, la diversité des recettes affectées a été réduite et leur partage entre branches nettement simplifié. En outre, l'affectation de nouvelles ressources à la sécurité sociale vise avant tout à compenser la diminution des recettes liées aux cotisations et à diversifier le financement afin qu'il ne dépende pas exclusivement des revenus d'activité. Aux côtés de la cohérence propre à chaque branche, dont le souci demeure, l'accès aux droits, la stratégie à suivre en matière de prélèvements obligatoires ou les besoins des régimes sont autant de principes directeurs qui ne peuvent être ignorés et qui expliquent les choix de réaffectation des recettes entre branches ou régimes. Depuis l'origine, les recettes des branches excédentaires ont ainsi pu être réduites au profit de celles dont le dynamisme des dépenses était important. Cette logique équilibrée, qui ne remet pas en cause l'affectation des recettes fiscales à des branches plutôt moins contributives, est indispensable à son pilotage financier, les dépenses pouvant ainsi faire l'objet de mesures de régulation indépendamment des effets conjoncturels affectant les recettes. Si le système de financement de la sécurité sociale apparaît enfin plus complexe et si des modifications sont apportées régulièrement par le législateur, c'est pour l'adapter à de nouveaux besoins (création de la branche autonomie, financement de la prévention, etc).
 
 <!-- p. 370 -->
-<!-- entete-page: 370 COUR DES COMPTES -->
 
 ###### RÉPONSE DU DIRECTEUR GÉNÉRAL DE LA CAISSE NATIONALE D’ASSURANCE MALADIE (CNAM)
 
@@ -6955,7 +6785,6 @@ Incidemment, on peut s’interroger sur la préconisation du rapport consistant 
 S’agissant enfin de l’architecture de financement des différentes branches, la proposition de la Cour concernant la mutualisation du financement des branches famille, maladie et autonomie conduirait de facto à un abandon du pilotage par le solde de l’assurance maladie. Or le redressement des comptes de l’Assurance Maladie, depuis le point bas atteint en 2011, qui a permis à la Cnam de revenir quasiment à l’équilibre juste avant la crise sanitaire, s’est appuyé sur les deux leviers que sont la norme de dépense d’une part (l’Ondam), et le solde de la branche d’autre part. Le durcissement de la trajectoire de l’Ondam (respecté pendant 10 exercices consécutifs malgré un accroissement de la contrainte financière) n’a été rendu possible que parce que le solde de la branche constituait également un objectif politique majeur sur lequel les Gouvernements successifs se sont engagés, ce qui a justifié l’apport de recettes supplémentaires à l’Assurance Maladie en contrepartie des efforts en dépenses. Certes, l’ampleur du déficit actuel ne permet probablement pas d’envisager un retour à l’équilibre avant la fin de la présente décennie, mais cette perspective éloignée ne disqualifie pas pour autant un pilotage financier qui s’appuie, en complément du vote de l’Ondam, sur le solde de la branche maladie en tant que tel et réinterroge le niveau de recettes que l’on choisit d’affecter à l’Assurance Maladie.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 COUR DES COMPTES -->
 
 Toutefois la proposition plus générale de rationalisation et clarification des recettes affectées à la branche maladie m’apparaît bienvenue. Si le pilotage financier dual, norme de dépense et solde, a eu des résultats jusqu’à la crise sanitaire, sa lisibilité et sa transparence s’agissant des affectations de recettes aux différentes branches restent très largement perfectibles. Une simplification de ces mécanismes d’affectation, sans aller jusqu’à une mutualisation inter-branches, me semble constituer un préalable indispensable à un pilotage par le solde clarifié et assaini.
 
@@ -6990,7 +6819,6 @@ S’agissant de l’amortissement des coûts d’exploitation d’un équipement
 Au regard des règles d’associations d’actes et de cumuls de FT, l’Assurance Maladie envisage de faciliter la mise en relation des facturations des actes CCAM facturés par les médecins libéraux et des FT facturés par les structures exploitants les équipements, afin de donner une plus grande efficacité aux contrôles visant au respect des dispositions tarifaires.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 COUR DES COMPTES -->
 
 Si ces évolutions peuvent tendre à améliorer le suivi des activités et la régulation des dépenses, ces contrôles ne s’effectueront dans tous les cas qu’a posteriori de la facturation.
 
@@ -7017,7 +6845,6 @@ L’Assurance Maladie est par ailleurs intéressée par la recommandation de la 
 Enfin, comme pour l’imagerie, les nouvelles données sur le secteur que la Cour recommande de produire (indicateurs nationaux de qualité, outil d’évaluation de l’adéquation de l’offre aux besoins des territoires, etc.) pourraient alimenter utilement les discussions conventionnelles.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 COUR DES COMPTES -->
 
 ###### Chapitre VI relatif aux enjeux de la maîtrise des risques professionnels dans les établissements et services pour personnes âgées et personnes en situation de handicap
 
@@ -7054,7 +6881,6 @@ Caisse Nationale des Allocations Familiales :
 \2. Simplifier le financement des droits non contributifs de retraite, en supprimant le FSV et les transferts de la branche famille et en mettant les dépenses correspondantes à la charge de sections comptables spécifiques des régimes de retraite, financées par des impôts affectés ; alternativement, centraliser leur financement à la Cnav, également par la voie d’impôts affectés ;
 
 <!-- p. 378 -->
-<!-- entete-page: 378 COUR DES COMPTES -->
 
 \3. Délimiter l’objet du financement de la branche famille par cotisations patronales, en ajustant le niveau de celui-ci à hauteur des dépenses visant à concilier vies familiale et professionnelle, transférer l’excédent de cotisations résultant de cet ajustement à la branche vieillesse ou bien au financement des prestations en espèces maladie et réaffecter à due concurrence à la branche famille des impôts finançant ces branches ; regrouper le financement des congés maternité et paternité dans une seule et même branche (famille, ou bien maladie)
 
@@ -7099,7 +6925,6 @@ RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 \34. Parmi les possibilités d’utilisation des données du DRM, privilégier celles permettant de sécuriser le paiement à bon droit des prestations sociales pour leurs bénéficiaires et les organismes sociaux ; à ce titre, autoriser dans le droit positif l’usage du DRM pour le contrôle a posteriori des prestations versées, que celles-ci aient ou non été liquidées avec son concours (ministère chargé de la sécurité sociale, organismes sociaux) : très favorable
 
 <!-- p. 380 -->
-<!-- entete-page: 380 COUR DES COMPTES -->
 
 <!-- tableau id=p380-t154 pages=380 -->
 |  |
@@ -7137,7 +6962,6 @@ La CNSA souscrit par ailleurs à la nécessité d’une meilleure prévention de
 [^526]: 526 DREES, « L’aide et l’action sociales en France. Perte d’autonomie, handicap, protection de l’enfance et insertion », ed. 2020, fiches 17 et 23. 527 Cour de comptes, « Les services de soins à domicile. Une offre à développer dans une stratégie territorialisée de gradation des soins », décembre 2021, p. 17.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 COUR DES COMPTES -->
 
 (EHPAD et établissements accueillant des personnes handicapées).
 
@@ -7170,7 +6994,6 @@ La HAS rappelle que l’absence de technique alternative n’est pas spécifique
 - (note de bas de page) : « En irradiant de façon plus précise une zone, les professionnels considèrent qu’ils irradient moins les tissus sains et que, même si cela ne peut pas être facilement prouvé, de tels traitements sont préférables, voire même qu’il ne serait pas éthique de ne pas les appliquer. C’est ce qu’ils appellent « l’évidence dosimétrique ».
 
 <!-- p. 384 -->
-<!-- entete-page: 384 COUR DES COMPTES -->
 
 La HAS rappelle qu’une évaluation basée uniquement sur la mesure d’un paramètre unique d’irradiation n’est pas méthodologiquement recevable pour évaluer le service attendu/amélioration du service attendu d’un acte professionnel. Comme pour toute technique de traitement du cancer (et même pour d’autres pathologies), il est nécessaire de connaître les conséquences du traitement en termes techniques et également en termes cliniques pour le patient : survie globale, sans progression, sans récidive, qualité de vie, impact transitoire ou permanent sur les fonctions physiologique de l’organe traité (incontinence/impuissance lors du traitement du cancer de la prostate par exemple). La réalisation d’études cliniques comparatives utilisant ces critères de jugement est d’ailleurs fréquemment réalisée aux Etats-Unis en radiothérapie.
 
@@ -7211,7 +7034,6 @@ La HAS propose une la nouvelle version suivante pour cette recommandation :
 « Mettre à disposition des professionnels et des ARS des indicateurs de vigilance afin, notamment de permettre aux ARS d’établir des diagnostics de territoire et de mieux piloter l’offre (ministère chargé de la santé et de la sécurité sociale, Inca, HAS, ATIH) ».
 
 <!-- p. 386 -->
-<!-- entete-page: 386 COUR DES COMPTES -->
 
 ###### RÉPONSE DU DIRECTEUR DE L’AGENCE CENTRALE
 
@@ -7274,7 +7096,6 @@ Le décret du 5 février 2022 pris en application du 5° de l’article L. 225-1
 Les taux ainsi fixés au titre des frais de gestion des attributaires distinguent les cotisations recouvrées auprès d’employeurs (0,5% jusqu’à 20 Md€ de collecte, 0,1% au-delà, et 0,3% pour les cotisations dues principalement par des employeurs publics) et celles recouvrées auprès de travailleurs indépendants (1% pour les régimes TI, 2,5% pour les fonds d’assurance formation et 0,5% pour les URPS).
 
 <!-- p. 388 -->
-<!-- entete-page: 388 COUR DES COMPTES -->
 
 Les textes ne prévoient pas la mise en œuvre d’un suivi analytique des coûts engagés pour chaque attributaire au titre de la gestion du recouvrement, ni de révision périodique du niveau des frais appliqués forfaitairement. Ces dispositions sont identiques à celles appliquées par l’Etat aux attributaires des recettes collectées par les administrations fiscale et douanière (collectivités locales, organismes et régimes de sécurité sociale…).
 

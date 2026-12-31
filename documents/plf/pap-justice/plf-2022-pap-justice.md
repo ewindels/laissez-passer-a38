@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -198,7 +197,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## JUSTICE
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Justice Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -231,7 +229,6 @@ Une enveloppe de 49 M€ de crédits catégoriels permettra notamment la revalo
 L’ensemble de la masse salariale, hors contribution au CAS pensions, progresse au final de 4% ou +155  M€, à 4 248 M€, compte tenu de l’évolution des emplois et de la montée en charge des mesures de revalorisation déjà prises l’an dernier.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Justice Mission 11 -->
 
 Hors masse salariale, transferts et mesures de périmètre inclus, les crédits progressent de 12,2 % par rapport à la LFI 2021, pour atteindre 4 613,5 M€.
 
@@ -270,7 +267,6 @@ La priorité donnée à la justice de proximité sera confirmée en 2022. L’am
 En matière pénale, le recours aux « alternatives aux poursuites » permet de répondre aux infractions en évitant la tenue de procès. Les délégués du procureur, plus nombreux, seront en capacité de se déplacer plus fréquemment et de notifier aux auteurs des infractions les décisions prises par les procureurs. La justice de proximité devrait ainsi constituer une réponse concrète et rapide aux infractions de faible ou moyenne intensité (tapages, nuisances sonores, injures ou dégradations…). De plus, pour tenir compte de la spécificité des territoires, la tenue d’audiences à juge unique sera favorisée, notamment par des audiences dites« foraines » dans les tribunaux de proximité.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Justice Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 En matière civile, l’amélioration des délais de traitement, en particulier des affaires familiales, du contentieux des pôles sociaux et de la protection, constituera également une priorité. L’objectif est de réduire les stocks de dossiers civils pour revenir à la situation antérieure à la crise sanitaire.
 
@@ -299,7 +295,6 @@ Dans ce cadre, la création de nouvelles unités spécifiques et de programmes d
 L’amélioration de la sécurisation des établissements sera poursuivie, notamment par le déploiement des dispositifs anti-projections, de dispositifs anti-drones et par le renouvellement des systèmes de radiocommunication, la remise à niveau de la vidéosurveillance et des portiques de détection. Afin de lutter contre l’utilisation des moyens de communication illicites en détention, le déploiement de dispositifs de neutralisation par brouillage des téléphones portables, engagé en 2018 en ciblant les structures sécuritaires et sensibles, sera poursuivi à la suite de l’élargissement effectif des conditions d’accès des détenus à la téléphonie légale. Par ailleurs, le projet de système d’alertes géo localisées dit « projet SAGEO » sera progressivement déployé afin d’assurer la protection des agents de l’administration pénitentiaire. Il en sera de même avec de nouvelles équipe locales de sécurité pénitentiaire (ELSP) au sein de structures prioritaires, afin d’assurer la sécurité intérieure et périmétrique des établissements pénitentiaires dans le cadre juridique posé par la loi du 28 février 2017 relative à la sécurité publique et la réalisation des missions extérieures de prise en charge des personnes détenues.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Justice Mission 13 -->
 
 L’année 2022 verra également le service national du renseignement pénitentiaire (SNRP) monter en compétence, en particulier s’agissant du suivi des objectifs issus de la criminalité organisée et des mouvances extrêmes violentes.
 
@@ -323,7 +318,6 @@ Enfin, la réforme du statut des travailleurs en milieu pénitentiaire a pour bu
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Justice Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -364,7 +358,6 @@ Enfin, la réforme du statut des travailleurs en milieu pénitentiaire a pour bu
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Justice Mission 15 -->
 
 ### OBJECTIF 3 : Améliorer les conditions de détention des personnes sous main de justice ainsi que les conditions de travail des personnels pénitentiaires (P107)
 
@@ -414,7 +407,6 @@ Enfin, la réforme du statut des travailleurs en milieu pénitentiaire a pour bu
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -460,7 +452,6 @@ Enfin, la réforme du statut des travailleurs en milieu pénitentiaire a pour bu
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Justice Mission 17 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -477,7 +468,6 @@ Enfin, la réforme du statut des travailleurs en milieu pénitentiaire a pour bu
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -519,7 +509,6 @@ Enfin, la réforme du statut des travailleurs en milieu pénitentiaire a pour bu
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Justice Mission 19 -->
 
 <!-- tableau id=p019-t150 pages=19 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -559,7 +548,6 @@ Enfin, la réforme du statut des travailleurs en milieu pénitentiaire a pour bu
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -606,7 +594,6 @@ Enfin, la réforme du statut des travailleurs en milieu pénitentiaire a pour bu
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Justice Mission 21 -->
 
 <!-- tableau id=p021-t150 pages=21 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -661,7 +648,6 @@ Enfin, la réforme du statut des travailleurs en milieu pénitentiaire a pour bu
 ### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Justice judiciaire Programme n° 166 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -692,7 +678,6 @@ Ainsi, l’offre de proximité, assurée par le maintien du maillage judiciaire 
 La poursuite de la réforme déjà engagée a la particularité notable de se fonder sur une méthode, profondément ancrée dans son temps, consistant à conférer un rôle majeur aux responsables territoriaux que sont les chefs de cour soit en tant que force de propositions en matière de spécialisation des tribunaux judiciaires soit en tant qu’instance de décision pour les ajouts de compétences aux chambres de proximité.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Justice judiciaire Programme n° 166 25 -->
 
 ### 1.2. Le renforcement de la justice de proximité
 
@@ -715,7 +700,6 @@ Précisément, la réforme de la justice pénale des mineurs, prévue par l'ordo
 De même, afin à la fois de garantir une justice qui juge mieux, d’assurer une meilleure prise en charge éducative des mineurs et d’apporter une réponse plus rapide aux victimes, il s’agit de disposer d’une procédure souple pouvant répondre aux situations les plus simples comme les plus graves et permettant de raccourcir considérablement les délais de jugement et d’indemnisation des victimes.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Justice judiciaire Programme n° 166 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Aussi, la réforme supprime la procédure d’instruction au profit d’un jugement plus rapide devant le juge des enfants ou le tribunal pour enfants. La nouvelle procédure doit faciliter un jugement à bref délai sur la culpabilité suivi d’une phase de mise à l’épreuve éducative de 6 à 9 mois avant le jugement sur la sanction qui interviendra en 12 mois maximum. Elle permettra alors de confronter le mineur rapidement à la réponse judiciaire pour une meilleure compréhension de la portée de ses actes, de garantir un jugement pour réparer le préjudice subi par la victime, tout en prenant mieux en compte l’évolution du mineur dans le jugement sur la sanction. La décision sur la sanction est prononcée à l’issue de la mise à l’épreuve éducative : elle prend en considération l’évolution du mineur, sa personnalité, les efforts accomplis et/ou les incidents survenus.
 
@@ -740,7 +724,6 @@ En outre, les crédits d’investissement immobiliers hors PPP (186,1 M€) con
 Enfin, les moyens de fonctionnement demeurent à leur niveau de 2021 (+0,8 %) pour permettre de maintenir un niveau de crédits en cohérence avec les besoins des juridictions.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Justice judiciaire Programme n° 166 27 -->
 
 ### 3. LA TRANSFORMATION DES ORGANISATIONS
 
@@ -765,7 +748,6 @@ Ainsi, en matière civile, dans le cadre du programme de transformation de la ju
 En matière pénale, dans le cadre du programme Procédure Pénale Numérique (PPN) qui constitue l’une des priorités du plan de transformation numérique, les ministères de l’intérieur et de la justice poursuivront de concert, en 2022, les travaux de transition numérique de la procédure pénale. L’enjeu majeur de cette démarche consiste à rendre la justice pénale plus efficace en la modernisant grâce à l’abandon du papier et de la signature manuscrite, depuis l’acte d’enquête initial jusqu’à l’exécution de la peine.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Justice judiciaire Programme n° 166 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Le déploiement de PPN connaît une accélération fin 2021. Précisément, toutes les juridictions de métropole et d’outre-mer commenceront leur transition vers le « nativement numérique » avant la fin de l’année 2021. D’ici mars 2022, chaque juridiction devrait pouvoir traiter de manière dématérialisée les procédures dites des « petits X  » et, pour 52 d’entre elles, ce périmètre devrait être étendu aux déferrements et convocations par officier de police judiciaire (COPJ).
 
@@ -796,7 +778,6 @@ Une expérimentation permettant de confronter la pertinence des tables élaboré
 Le renforcement des moyens en frais de justice obtenu depuis 2021 s'accompagnera dans une perspective d'optimisation de la mise en œuvre d'un plan d'actions de maîtrise des dépenses y afférentes. Ainsi, les actions d'ores et déjà engagées s'intensifieront en 2022 dans un cadre établi en lien avec les chefs de cours d'appel, dans le respect de l'indépendance juridictionnelle  et concernant l'ensemble des acteurs de la dépense, des magistrats et officiers de police judiciaire aux services d'exécution de la dépense.  Ce plan est décliné selon trois axes : le pilotage, la formation/sensibilisation et le suivi et contrôle.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Justice judiciaire Programme n° 166 29 -->
 
 A cet égard, des outils de suivi ont été mis en place en 2021 et devraient être enrichis progressivement.
 
@@ -845,7 +826,6 @@ L'objectif réside prioritairement sur une utilisation optimale des moyens au se
 ### INDICATEUR 3.4 Satisfaction sur la qualité de l'accueil dans les tribunaux
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -894,7 +874,6 @@ La mesure de l’indicateur est annuelle. Une mesure évaluative est faite en f�
 En 2020, le délai moyen existant entre la date d’enregistrement du pourvoi et la date de décision mettant fin à l’instance, pour toutes les affaires audiencées par une chambre civile n’ayant pas fait l’objet d’une radiation et terminées par un arrêt dans l’année (ne sont donc pas comptabilisées les affaires terminées par une ordonnance de désistement ou de déchéance), s’est allongé d’un mois pour la seconde année consécutive pour atteindre 17,9 mois (+2,4 mois au regard du réalisé 2018). Il peut être souligné que les effets de la crise sanitaire en 2020 ont eu un effet direct sur la qualité de cet indicateur. En effet, durant le premier confinement (du 17 mars au 11 mai) peu de fonctionnaires étaient équipés d’ordinateurs portables pour leur permettre de travailler à domicile, situation qui s’est très sensiblement améliorée pendant la période du 2ème confinement (du 30 octobre au 15 décembre), durant laquelle une centaine de fonctionnaires disposaient d’ordinateurs portables à domicile. Le maintien de l’activité des chambres civiles a permis de poursuivre l’examen des dossiers de manière quasi-normale à la levée du premier confinement.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 31 -->
 
 À titre indicatif, si l’on étend l'analyse des délais à l’intégralité des pourvois, le délai moyen de traitement est passé de 402 jours en 2018 à 465 jours en 2020, soit environ 15,5 mois à mettre en regard de la réalisation 2019 de 14,3 mois.
 
@@ -919,7 +898,6 @@ Les années 2020 et 2021 ont également été caractérisées par un fort invest
 - la méthodologie des circuits différenciés associée à une automatisation de l’orientation des dossiers, dans un objectif d’amélioration qualitative, qui induit à la fois un temps d’adaptation des magistrats et une nouvelle forme de concertation,
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 - le développement de séances d’instruction dont les effets positifs, liés à un meilleur investissement dans le travail collectif, sont d’ores et déjà perceptibles.
 
@@ -954,7 +932,6 @@ A l’instar des cours d’appel, les tribunaux judiciaires ont subi les effets 
 Ainsi, le stock des affaires civiles a augmenté légèrement en 2020 (+12 000 affaires) et l’âge du stock s’est accru, faisant peser un risque de hausse du délai moyen de traitement des procédures dès lors que les tribunaux vont devoir traiter des affaires majoritairement anciennes dans les prochaines années.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 33 -->
 
 Néanmoins, face à cette situation compliquée, les tribunaux judiciaires disposent de deux leviers principaux :
 
@@ -983,7 +960,6 @@ De la sorte, une amélioration du délai de traitement de la procédure de divor
 Au regard de ces observations, il est préconisé de retenir une trajectoire 2021-2023 prudente dans la baisse du délai attendue.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### Contentieux de la protection :
 
@@ -1018,7 +994,6 @@ Celui-ci est de 9,5 mois, soit une hausse de 0,5 mois par rapport à l’année 
 La cible 2022 reste donc envisageable, même si les tribunaux de commerce n’ont pas encore marqué un infléchissement de leur délai moyen de traitement.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 35 -->
 
 A titre de rappel, outre d’éventuelles réformes de procédure, les leviers dont dispose le programme 166 pour tenter de réduire ce délai restent faibles, les effectifs et l’organisation de ces juridictions ne relevant pas en effet de son domaine de compétences.
 
@@ -1064,7 +1039,6 @@ Parallèlement, la réduction du délai moyen de traitement des tribunaux judici
 L’amélioration sera progressive et modérée en 2021 et début 2022, les cours et tribunaux devant préalablement traiter au niveau du stock les affaires les plus anciennes. Dans le scénario le plus favorable, l’amélioration commencerait à être visible à partir du second semestre 2022.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 1.3 – Délai moyen de traitement des procédures pénales
 
@@ -1111,7 +1085,6 @@ La loi précitée a aussi donné compétence aux premiers présidents de cours d
 En 2020, le délai moyen existant entre la date d’enregistrement du pourvoi et la date de décision mettant fin à l’instance, pour toutes les affaires audiencées devant la chambre criminelle et terminées par un arrêt dans l’année (ne sont donc pas comptabilisées, les affaires terminées par une ordonnance du président de la chambre criminelle) s’allonge de 20 jours par rapport à la réalisation 2019 (251) pour atteindre 271 jours, situation à laquelle la crise sanitaire n’est pas étrangère, malgré les mesures prises dans le cadre du plan de continuité d’activité, pour traiter les urgences. A titre indicatif, si l’on prend en compte l’intégralité des pourvois, le délai moyen de traitement s’élève à un peu plus de 5 mois (175 jours).
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 37 -->
 
 Malgré une forte hausse du nombre d’arrêts de non-admission de forme observée sur le premier semestre 2021 avec 1078 arrêts rendus contre 716 arrêts en 2020 (+50%), les efforts des conseillers affectés à la chambre criminelle ont permis de contenir l’allongement du délai moyen de traitement sur la période sous revue avec une réalisation de 247 jours au 30 juillet 2021 contre 252 jours en 2019 puis 287 jours en 2020.
 
@@ -1142,7 +1115,6 @@ Dès lors, la cible 2023, d’afficher un délai moyen de traitement des COPJ de
 Pour accroître ses effets, la loi n°2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice (LPRJ) a autorisé, via les dispositions de son article 93, le gouvernement à réformer l’ordonnance n°45-174 du 2 février 1945 relative à l’enfance délinquante par ordonnance : ainsi l’ordonnance n° 2019-950 du 11 septembre 2019 portant partie législative du code de la justice pénale des mineurs a-t-elle été ratifiée par la loi du 26 février 2021. Le code de la justice pénale des mineurs (CJPM) entrera en vigueur le 30 septembre 2021.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Pour produire ses pleins effets, cette nouvelle procédure suppose la résorption des stocks d’affaires préalablement à son entrée en vigueur, afin d’éviter que les juges des enfants aient à gérer des procédures obéissant à deux régimes différents.
 
@@ -1186,7 +1158,6 @@ Répertoire Général Civil (RGC) pour cours d’appel, conseils des prud’homm
 Cadres des parquets pour les cours d’assises
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 39 -->
 
 Mode de calcul :
 
@@ -1240,7 +1211,6 @@ Dès lors, la trajectoire 2021-2023 du délai théorique d’écoulement du stoc
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -1283,7 +1253,6 @@ De même, pour la chambre commerciale, une étude sur la nature des contentieux 
 En tenant compte d’une reprise progressive des affaires enregistrées sur le premier semestre de l’année, la prévision 2021 peut être actualisée à 90 dossiers par rapporteur. La prévision 2022 tend à retrouver le niveau de 2019.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 41 -->
 
 ### Cours d’appel :
 
@@ -1314,7 +1283,6 @@ Il a été nécessaire de revoir le calcul des ratios 2019 et 2020 concernant le
 Il a également été possible d’intégrer au calcul les affaires de tutelles majeurs, activité importante, dont les données n’étaient plus disponibles depuis trois années.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 En prenant en compte les activités et les ETPT des tribunaux d’instance fusionnés et des nouveaux tribunaux de proximité dans ce ratio, il en résulte un poids nettement plus important des ETPT dédiés au traitement des affaires civiles, au détriment de l’activité pénale, l’activité de ces juridictions étant presque exclusivement civile.
 
@@ -1361,7 +1329,6 @@ Source : Répertoire général civil, issu des applications métiers des actuel
 Pour les tribunaux judiciaires : Le calcul des ratios par anticipation n’est pas réalisable (années 2017 et 2018). En effet, les outils actuels ne permettent pas de consolider les activités et les ETPT correspondants aux tribunaux de grande instance +Tribunaux d’instance. Auparavant il n’y avait pas de ratio calculé pour les tribunaux d’instance, les activités traitées restant disparates, certaines auraient dû être affectées de coefficients de pondération, qui n’ont pas été déterminés. Une réflexion est en cours pour finaliser le ratio des futurs tribunaux judiciaires, et faire évoluer les outils pour récupérer de façon plus automatique les données d’activité nécessaires.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 43 -->
 
 Mode de calcul :
 
@@ -1406,7 +1373,6 @@ L’année 2021 devrait permettre d’afficher une valeur de ratio proche de 201
 Pour les années 2021-2022, le plan de soutien en matière de justice de proximité pénale (cf. 2.1 Alternatives aux poursuites), devrait produire par ricochet des effets sur l’activité des cours d’appel. Une intensification du traitement des affaires pénales en première instance se répercute, avec une année de différence environ, au niveau de l’appel.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Les ratios du siège et du parquet général devraient augmenter en conséquence, ce que traduit la trajectoire 2021-2023.
 
@@ -1439,7 +1405,6 @@ Pour les années 2021-2022, le plan de soutien en matière de justice de proximi
 Ils seront plus visibles sur l’activité du parquet, notamment dans le cadre de l’augmentation du nombre de vacations des délégués du procureur qui seront amenés à intensifier leur action en termes d’alternatives aux poursuites.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 45 -->
 
 Outre le recours accru aux délégués du procureur, le recrutement de contractuels de catégorie B devrait faciliter le traitement des mesures alternatives dans les tâches dévolues aux fonctionnaires de greffier.
 
@@ -1489,7 +1454,6 @@ Pour les tribunaux judiciaires : le ratio affiché est une agrégation ds donn�
 L’évolution baissière du contentieux porté devant la juridiction depuis 2018 a mécaniquement dégradé la réalisation de l’indicateur 2020 avec une réalisation de 220 affaires traitées par fonctionnaire au civil contre 296 en 2018, et 271 en 2019. Pour mémoire, 17 266 déclarations de pourvois civils en 2018, 16 853 en 2019, 13 642 en 2020, soit une baisse de 21% sur la triennale 2018/2020. Ce fléchissement doit être tempéré pour 2020 par la crise du COVID-19 qui a immobilisé en partie les acteurs judiciaires. En 2021 s’amorce une remontée de déclarations de pourvois avec une hausse prévisionnelle de 8% par rapport à 2020 pouvant ainsi engendrer un traitement par fonctionnaire à hauteur de 236 affaires civiles, chiffre légèrement inférieur à la prévision du PAP 2021 (240).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Pour les données pénales, si la hausse des pourvois en 2019 (7835) avait permis une réalisation de 277 pourvois traités par fonctionnaire, la crise sanitaire en 2020 a impacté le nombre de pourvois (6439) traités en affichant 230 pourvois traités par fonctionnaires.
 
@@ -1520,7 +1484,6 @@ La trajectoire 2021-2022 a été revue en tenant compte des nouvelles valeurs du
 En 2020, l'activité civile des tribunaux judiciaires diminue de - 22% (1 162 842 contre 1 489 376 affaires en 2019), tandis que les ETPT déclarés diminuent de -14% (5 890 contre 6 885 en 2019. L'activité pénale diminue de -14% (584 186 contre 678 527 en 2019) et les ETPT déclarés diminuent de -9% (5 066 contre 5 551 en 2019).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 47 -->
 
 Les observations concernant le plan de recrutement de personnels dédiés à la justice de proximité, tant pénale que civile, s’appliquent également en matière de capacité de traitement des fonctionnaires, qui devrait connaître une augmentation pour les mêmes raisons que celles déjà évoquées pour les magistrats du siège au civil et au pénal.
 
@@ -1570,7 +1533,6 @@ Est observée une totale stabilité des cassations prononcées (partielles ou to
 Comme pour l’activité civile et malgré le contexte de crise sanitaire, le stock des affaires pénales de la Cour de cassation a diminué légèrement (-350 affaires) grâce à un nombre de décisions stables en 2020, alors même que les affaires nouvelles portées devant la Cour ont diminué de façon assez significative (-10%).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -1622,7 +1584,6 @@ L’objectif visé est de recourir plus massivement aux mesures alternatives. El
 Par lettre du 31 juillet 2020, le garde des Sceaux a informé les chefs de cours de la priorité accordée à la promotion et au développement d’une justice de proximité dont l’ambition est de lutter efficacement contre la délinquance du quotidien, au plus près des victimes. La circulaire du 15 décembre 2020 est venue préciser les contours et fixer les objectifs à atteindre, notamment par un rapprochement des lieux d'audience, la promotion des bonnes pratiques, une plus grande célérité et une réponse qualitative des parquets, y compris pour les infractions les moins graves.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 49 -->
 
 Pour ce faire, deux objectifs sont poursuivis : accélérer la réponse pénale concernant la petite et moyenne délinquance et rendre la justice au plus près des territoires.
 
@@ -1663,7 +1624,6 @@ Cet indicateur doit permettre de mesurer l’appropriation par les tribunaux de 
 Outre la volonté d’élargir le recours aux mesures existantes (travail d’intérêt général [TIG], détention à domicile sous surveillance électronique, semi-liberté, placement à l’extérieur), notamment sur les peines les plus courtes (inférieures à 6 mois), un accroissement est également attendu, grâce à l'entrée en vigueur en mars 2020 de la détention à domicile sous surveillance électronique (1 741 mesures en 2020 soit 1% des mesures) grâce à l'extension des enquêtes de personnalité présentencielles et à la création de l'agence du travail d’intérêt général et de l'insertion professionnelle (ATIGIP). La loi interdit également désormais les peines prononcées inférieures à 1 mois.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 La trajectoire 2021-2023 se veut prudente car la crise sanitaire a freiné la montée en puissance des travaux d’intérêt général, peine alternative phare, dont le développement est souhaité (à partir du mois de mars 2020 les services pénitentiaires d’insertion et de probation ainsi que les centres accueillant les condamnés n’ont pas pu fonctionner).
 
@@ -1707,7 +1667,6 @@ Numérateur à 2 ans année N : Nombre de peines devenues exécutoires en N-2, 
 Dénominateur à 2 ans année N : Nombre de peines devenues exécutoires en N-2
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 51 -->
 
 Numérateur à 5 ans année N : Nombre de peines devenues exécutoires en N-5, mises à exécution dans les 60 premiers mois suivant la date à laquelle la peine est devenue exécutoire.
 
@@ -1736,7 +1695,6 @@ En matière de peines d’emprisonnement ferme contradictoire à signifier (ou i
 Si d’une manière générale l’exécution des peines a été ralentie sur le premier semestre 2020, la trajectoire 2020-2023 poursuit l’objectif d’amélioration des taux de mise à exécution des peines.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 2.4 – Délai de mise à exécution des peines d'emprisonnement ferme ou en partie ferme
 
@@ -1780,7 +1738,6 @@ La diminution du nombre de saisine des juges de l'application des peines est de 
 Plusieurs dispositions de la loi de programmation pour la justice du 23 mars 2019 visent par ailleurs à réduire significativement le nombre de saisines des juges de l'application des peines en diversifiant les peines prononcées par le tribunal correctionnel. Ainsi, les peines dont l'aménagement est prononcé ab initio sont devenues la règle, limitant la saisine du juge d'application des peines à la fixation de certaines modalités pratiques, ne nécessite plus de phase préalable d'examen de la situation du condamné pour déterminer la nature de la mesure à prendre. Pour cela, l'information du tribunal correctionnel sur la personnalité et les contraintes du prévenu est renforcée par la multiplication des enquêtes sociale rapide de personnalité présentencielles et doivent ainsi conduire à une réduction des délais d'exécution.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 53 -->
 
 Le retour à un fonctionnement normalisé des tribunaux et des services pénitentiaires d’insertion et de probation doit donc permettre de réduire ce délai, plus spécifiquement sur les peines fermes ou en parties fermes prononcées suite à un jugement contradictoire.
 
@@ -1831,7 +1788,6 @@ L’augmentation prévue sur 2021 et attendue également sur 2022 résulte de di
 - renforcement de la justice de proximité ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 - lutte contre les violences intra familiales ;
 
@@ -1875,7 +1831,6 @@ Taux d’usagers accédant à leur dossier en ligne : Le service ouvert au justi
 - les justiciables n’ayant pas d’identifiants chez l’un des fournisseurs d’identité de France Connect
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Justice judiciaire Programme n° 166 55 -->
 
 - les personnes étrangères
 
@@ -1931,7 +1886,6 @@ Source des données : Enquête annuelle auprès des conciliateurs de justice.
 Mode de calcul :  Nombre d’affaires conciliées rapporté au nombre de saisines des conciliateurs.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1982,7 +1936,6 @@ Cela étant les regroupements SAUJ organisés tous les ans par la DSJ et la lis
 Par ailleurs, le déploiement par la DSJ, au cours de l’année 2021, du programme Services Publics +au sein des juridictions en collaboration avec la direction interministérielle de la transformation publique (DITP) et le service de l’expertise et de la modernisation (SEM) du secrétariat général concourra à améliorer la qualité des accueils en 2022. En effet, ce programme, lancé par le ministère de la transformation et de la fonction publiques, a pour objectifs de repenser le parcours des usagers, simplifier les démarches et s’assurer de la qualité de service.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Justice judiciaire Programme n° 166 57 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2019,7 +1972,6 @@ Par ailleurs, le déploiement par la DSJ, au cours de l’année 2021, du progra
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2054,7 +2006,6 @@ Par ailleurs, le déploiement par la DSJ, au cours de l’année 2021, du progra
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Justice judiciaire Programme n° 166 59 -->
 
 <!-- tableau id=p059-t226 pages=59 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2076,7 +2027,6 @@ Par ailleurs, le déploiement par la DSJ, au cours de l’année 2021, du progra
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2120,7 +2070,6 @@ Les crédits de titre 2 hors CAS pensions s'élèvent à 1 793,4 M€ et progre
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 61 -->
 
 ### Dépenses de fonctionnement (1 132,2 M€ en AE et 1 074,1 M€ en CP)
 
@@ -2163,7 +2112,6 @@ Les crédits de titre 6 programmés ont pour vocation de couvrir la subvention a
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -2196,7 +2144,6 @@ Les mesures de transferts comprennent :
 - Le transfert de 5 ETPT de personnel d'encadrement, ainsi que d'une masse salariale de 289 478 € hors CAS pensions, au profit du programme 310 (conduite et pilotage de la politique de la justice), correspondant à la mise en place d'une nouvelle organisation des fonctions de communication au sein du ministère de la justice, en regroupant les communicants actuels à la délégation à l'information et à la communication (DICOM) du secrétariat général.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 63 -->
 
 - Le transfert de 1 ETPT de personnel d'encadrement, ainsi que d'une masse salariale de 66 000 € hors CAS pensions, au profit du programme 176 "Police nationale", dans le cadre de la poursuite de la mise en place du service technique national de captation judiciaire (STNCJ).
 
@@ -2241,7 +2188,6 @@ La catégorie des "primo recrutements" renvoie notamment aux lauréats des diff�
 Les personnels d'encadrement incluent les juristes assistants et assistants spécialisés.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2296,7 +2242,6 @@ Nombre d'apprentis pour l'année scolaire 2021-2022 :  70,00
 Pour l'année 2021-2022, il est prévu d'employer 70 apprentis au sein des services judiciaires. Ces emplois correspondent à un montant de 0,87 M€.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 65 -->
 
 <!-- tableau id=p065-t164 pages=65 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -2350,7 +2295,6 @@ Le temps de travail consacré à l'organisation de la formation a été retenu �
 En ce qui concerne les effectifs gérants consacrés aux conditions de travail, ils s'établissent à 536. Sont comptabilisés, outre les agents chargés de la mise en œuvre des règles d'hygiène et de sécurité (assistants et conseillers de prévention), les agents permettant le fonctionnement des comités d'hygiène, de sécurité et des conditions de travail départementaux. Cette activité représente moins de 15 % du temps de travail de ces derniers. En effet, la plupart de ces agents mènent cette mission concomitamment à d'autres missions de greffe.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Effectifs gérés
 
@@ -2418,7 +2362,6 @@ Au sein des crédits relatifs aux prestations sociales, la prévision de consomm
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 67 -->
 
 Le socle d'exécution repose sur la prévision d'exécution 2021 retraitée de l'impact des mesures de transferts représentant un montant HCAS de - 0,36 M€.
 
@@ -2457,7 +2400,6 @@ En outre, la ligne "Autres" des rebasages de dépenses au profil atypique (22,2�
 - Les dépenses liées aux apprentis (0,87 M€) ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - La mise en œuvre de la dépense liée à la formation des conseillers de prud'homme (2,2 M€) dont le renouvellement est prévu en 2022 ;
 
@@ -2522,7 +2464,6 @@ Les coûts de sortie pour ces emplois sont les suivants :
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 69 -->
 
 L'enveloppe catégorielle 2022 d'un montant de 14 M€ est destinée principalement au financement :
 
@@ -2569,7 +2510,6 @@ L'enveloppe catégorielle 2022 d'un montant de 14 M€ est destinée principale
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les points suivants renvoient aux repères du tableau précédent :
 
@@ -2596,7 +2536,6 @@ L’augmentation de la SUN globale par rapport à 2020 (+36 041 m²) découle de
 Les prévisions de dépenses relatives à l’entretien lourd traduisent l’effort réalisé afin d’assurer la pérennité du patrimoine. Ces dépenses intègrent, outre le gros entretien renouvellement des bâtiments, des opérations de mise en sécurité et de mise aux normes réglementaires y compris celles liées au Grenelle de l’environnement et à la mise en accessibilité auxquelles est soumis le patrimoine judiciaire. Elles intègrent également le plan de rénovation du câblage des juridictions, nécessaire à la mise en œuvre du plan de transformation numérique du ministère. Elles s’établissent à 64,9 M€ en AE et 69 M€ en CP, en légère augmentation en AE par rapport au PAP 2021 (54,4 M€ en AE et 67,1 M€ en CP).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 71 -->
 
 ### ENTRETIEN COURANT
 
@@ -2605,7 +2544,6 @@ Le périmètre de l'entretien courant regroupe les dépenses de maintenance immo
 Les dépenses propres à l'entretien courant prennent en compte l'exécution 2020 ainsi que les perspectives 2021 pour atteindre une programmation de 55,9 M€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2636,7 +2574,6 @@ S’agissant des coûts de fonctionnement et de financement, les sommes correspo
 Au total, le loyer du contrat de partenariat du palais de justice de Caen s'élèvera en 2022 à 4,2 M€ en CP.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 73 -->
 
 <!-- tableau id=p073-t164 pages=73 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / CONSTRUCTION DU NOUVEAU PALAIS DE JUSTICE DE PARIS
@@ -2665,7 +2602,6 @@ S’agissant des coûts de fonctionnement et de financement, les sommes correspo
 Au total, le loyer du contrat de partenariat du tribunal de Paris s'élèvera en 2022 à 73,9  M€ en CP contre 73,2 M€ en 2021.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2694,7 +2630,6 @@ Au total, le loyer du contrat de partenariat du tribunal de Paris s'élèvera en
 Le montant estimé des engagements juridiques en cours non couverts par des crédits de paiement fin 2021 s'élève à 2 037,3 M€. Le niveau de ces restes à payer est en augmentation de 7% par rapport à celui estimé dans le projet annuel de performance 2021 (1 899,7 M€), principalement du fait de la prévision d'engagement sur la brique "immobilier propriétaire".
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 75 -->
 
 <!-- tableau id=p075-t161 pages=75 -->
 - **Titre** : L'estimation des engagements non soldés au 31 décembre 2021 se répartit comme suit :
@@ -2735,7 +2670,6 @@ Ces engagements s’élevaient initialement à 986,1 M€ en AE pour le tribuna
 Il convient de souligner qu’une partie des engagements restant à couvrir en CP, estimée à 222,5  M€, ne fera a priori pas l’objet d’une couverture effective en CP et n’est, par conséquent, pas incluse dans l’échéancier d’apurement. En effet, en raison des caractéristiques spécifiques des contrats de partenariat, l’engagement initial en AE comprend une indemnité de dédit, qui sera retraitée au fur et à mesure de l’exécution du contrat.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le palais de justice de Caen a été livré le 16 juillet 2015. Le montant des restes à payer au 31 décembre 2021 sur le contrat de Caen est de 34,9 M€.
 
@@ -2784,7 +2718,6 @@ Le montant des crédits de paiement 2022 nécessaires à la couverture des engag
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 77 -->
 
 ### Immobilier occupant et fonctionnement courant
 
@@ -2799,7 +2732,6 @@ S'agisant des opérations d'investissement, elles représentent 189,6 M€ de p
 L'évaluation des CP 2022 sur AE consommées les années antérieures s'élèvent à 16,5  M€. Ce montant correspond à l'estimation des restes à payer au 31 décembre 2021.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2839,7 +2771,6 @@ Les moyens prévus sur l'action civile sont en augmentation de 16% par rapport �
 - la prise en compte des menues dépenses allouées aux concilitateurs de justice dont le niveau a été revalorisé dans la perspective de renforcer l'attractivité de ces fonctions, est ici couverte à hauteur de 1,6 M€. Ces dépenses étaient jusqu'à présent prises en compte au niveau du fonctionnements courant.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 79 -->
 
 ### ACTION 35,9 %
 
@@ -2885,7 +2816,6 @@ Pour l'année 2022, la prévision des dépenses affectées à l'action n°2 repr
 Ainsi, après une hausse très sensible (+30%) des crédits dédiés à l'action pénale entre 2019 et 2020, l'augmentation des moyens se poursuit et s'inscrit dans le prolongement du renforcement de la justice de proximité initié en 2021.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Outre le rythme soutenu de la dépense induit d'année en année par le degré d’exigence probatoire qui augmente et gagne en technicité, le montant prévu dans le cadre du PLF 2022 permettra notamment de couvrir les mesures suivantes :
 
@@ -2933,7 +2863,6 @@ L'action couvre :
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 81 -->
 
 ### ACTION 0,3 %
 
@@ -2986,7 +2915,6 @@ Sont imputés à ce titre les moyens qui ne se rattachent directement à aucune 
 - les dépenses d'intervention, c'est à dire les subventions allouées au conseil national des barreaux (CNB) et à la fédération des conciliateurs de France.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p082-t150 pages=82 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3027,7 +2955,6 @@ Il faut souligner que les menues dépenses effectuées sur cette action au profi
 Il s'agit des dépenses immobilières de l'occupant (fluides, loyers, nettoyage, entretien, etc.) prises en charge par les cours d'appel, l'école nationale des greffes, le casier judiciaire national et la cour de cassation.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 83 -->
 
 La dotation prévue s'élève à 278,5 M€ en AE et 220,3 M€ en CP, en hausse de 23 % en AE et 2 % en CP par rapport à la LFI 2021 (226,3 M€ en AE et 216,3 M€ en CP).
 
@@ -3064,7 +2991,6 @@ S'agissant des opérations déconcentrées (85 M€) :
 - 10 M€ financeront la poursuite des opérations programmées dans le cadre du plan de rénovation du câblage des juridictions, nécessaire à la mise en œuvre du plan de transformation numérique du ministère ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 S'agissant des opérations confiées à l'APIJ (135 M€) :
 
@@ -3107,7 +3033,6 @@ S'agissant des contrats de partenariat (52,9 M€) :
 - 3 M€ sont également prévus en vue du financement des travaux modificatifs dans le cadre du contrat de partenariat du tribunal de Paris.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 85 -->
 
 ### ACTION 4,0 %
 
@@ -3154,7 +3079,6 @@ Un montant de 33,2 M€ en AE et CP est programmé au titre de la subvention po
 Les dépenses de fonctionnement sont programmées à hauteur de 7,9 M€, en baisse de 13 % par rapport à la LFI 2021 (9 M€). Cette inflexion est ici sous-tendue par l'évolution du besoin de l'école nationale des greffes.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 En effet, la programmation doit permettre de supporter :
 
@@ -3190,7 +3114,6 @@ Depuis 2007, les personnels du service de l'accès au droit et à la justice (SA
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 87 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -3221,7 +3144,6 @@ Depuis 2007, les personnels du service de l'accès au droit et à la justice (SA
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p088-t140 pages=88 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -3244,7 +3166,6 @@ Rappel du schéma d’emplois 2022 en ETP
 A l'occasion du PLF 2022, l'Agence de Gestion et de Recouvrement des Avoirs Criminels (AGRASC), créée en tant qu'opérateur en 2021 sur le P166, est désormais rattachée au P310 Conduite et pilotage de la politique de la justice, ainsi que ses effectifs (45 ETPT).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Justice judiciaire Programme n° 166 89 -->
 
 ## OPÉRATEURS
 
@@ -3283,7 +3204,6 @@ La trajectoire que l’ENM se donne pour objectif de prendre dans les années à
 L’ENM travaille également, dans le cadre d’un dialogue nourri et régulier avec sa tutelle, à progresser sur ses modalités de fonctionnement. Efforts sur la sincérité des budgets, amélioration du pilotage budgétaire, définition d’une vision stratégique dans les domaines de l’immobilier et de l’informatique constituent à cet égard les principaux chantiers annoncés lors du dernier conseil d’administration.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Justice judiciaire Programme n° 166 OPÉRATEURS PLF 2022 -->
 
 Ces réflexions et travaux en cours pourraient alimenter, à moyen terme, une révision ou une redéfinition du contrat d’objectifs et de performance, en collaboration étroite avec la direction des services judiciaires et le secrétariat général du ministère de la Justice, afin d’adapter l’établissement aux évolutions constantes que connaît son environnement.
 
@@ -3339,7 +3259,6 @@ La variation importante du nombre d'auditeur entre la LFI 2021 et le PLF 2022 pr
 ### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Administration pénitentiaire Programme n° 107 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3364,7 +3283,6 @@ Ces actions s’accompagnent d’une réflexion sur l’évolution des métiers 
 En PLF 2022, au format courant, la direction de l’administration pénitentiaire bénéficie d’un budget de 3 639 M€ (hors contribution au CAS pensions), en hausse de 308 M€, soit +9 % par rapport à la LFI 2021. Les crédits de rémunération (hors CAS pensions) s'élèvent à 1 879 M€ (+4 %), tandis que les crédits hors masse salariale s'établissent à 1 760 M€ (+16 %). 599 emplois doivent être créés en 2022 : 250 emplois pour le renforcement des services d’insertion et de probation dans le cadre de la mise en œuvre de la loi de programmation et de réforme pour la justice et 419 emplois pour l’ouverture des nouveaux établissements. Par ailleurs, 70 emplois sont restitués au titre des gains générés par le plan de transformation numérique porté par le secrétariat général.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Administration pénitentiaire Programme n° 107 93 -->
 
 L’augmentation des crédits hors masse salariale correspond à titre principal à la montée en puissance du programme immobilier de 15 000 places et l’investissement dans la maintenance du parc existant (+85  M€) ainsi qu’un plan pénitentiaire spécial ayant pour objectif de financer particulièrement la transformation numérique de l’administration pénitentiaire (+55 M€), la sécurisation des domaines pénitentiaires (+43 M€) et l’amélioration des conditions de détention (+14 M€).
 
@@ -3395,7 +3313,6 @@ En milieu ouvert d’autre part, le suivi des radicalisés par les SPIP sera ren
 Face à l’évolution des publics hébergés (violences, radicalisation) et dans le cadre de la lutte contre les évasions, l’administration pénitentiaire poursuivra en 2022 l’amélioration de la sécurisation des établissements notamment par le déploiement des dispositifs anti-projections, le renouvellement des systèmes de radiocommunication, la remise à niveau de la vidéosurveillance et des portiques de détection et le déploiement de dispositifs anti-drones. Quinze dispositifs anti-drone ont déjà été commandés et doivent être déployés d’ici la fin de l’année. Une nouvelle commande d’au moins dix dispositifs, passée dans le cadre d’un nouveau marché dont la procédure est en cours, devrait être lancée fin septembre 2021 pour un déploiement au 1er trimestre 2022. De plus, quinze à vingt dispositifs supplémentaires seront commandés en 2022 afin de permettre à l’administration pénitentiaire d’équiper près de 45 établissements parmi les plus sensibles.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Administration pénitentiaire Programme n° 107 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 En outre, afin de lutter contre l’utilisation des moyens de communication illicites en détention, le déploiement de dispositifs de neutralisation par brouillage des téléphones portables, engagé en 2018 en ciblant les structures sécuritaires et sensibles, sera poursuivi à raison de huit à dix établissements supplémentaires en 2022, portant le total d’établissements équipés à près de 35. Cette mesure accompagne l’élargissement effectif des conditions d’accès des détenus à la téléphonie légale grâce à l’installation de la téléphonie fixe en cellule et de la visiophonie pour les familles dont le déploiement s’achèvera en 2021. Fin juillet 2021, 164 sur 179 établissements, soit 92 %, étaient déjà équipés de la téléphonie fixe en cellule.
 
@@ -3412,7 +3329,6 @@ Les politiques de réinsertion mises en œuvre par l’administration pénitenti
 À cette fin, le renforcement de l’accompagnement des SPIP continuera d’être mené autour de deux axes  : accroître les moyens humains de tous les corps exerçant au sein des SPIP et instaurer des méthodes de travail renouvelées avec les juridictions et les partenaires afin de permettre la mise en œuvre de la réforme des peines. À ce titre, seront consolidés en 2022 les axes de travail initiés en 2021 : création de protocoles en lien avec les juridictions afin de mettre en œuvre de la LPJ de manière efficiente, développement de nouveaux dispositifs de prise en charge visant notamment au développement de la libération sous contrainte, etc.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Administration pénitentiaire Programme n° 107 95 -->
 
 La réinsertion passe également par le développement des activités en détention, et du travail et de l’insertion professionnelle en particulier. La régionalisation des actions de formation professionnelle depuis le 1 er janvier 2015, qui a initialement conduit à une baisse importante de l’offre de formation aux détenus dans certaines régions, doit s’engager dans une dynamique nouvelle, avec le soutien de l’État, afin de proposer des formations adaptées et de concourir ainsi à l’insertion des publics pénitentiaires.
 
@@ -3431,7 +3347,6 @@ Dans un autre registre, afin de favoriser la participation citoyenne des personn
 La première mise en œuvre de ces dispositifs lors des élections départementales et régionales des 20 et 27 juin 2021 a été un succès. En effet, parmi les 48 404 électeurs potentiels en détention, 5 895 personnes détenues ont été inscrites sur une liste électorale et 4 877 personnes détenues ont voté au premier tour puis 4 821 au second, soit 10 % de la population pénale, dont plus de 4 100 personnes par correspondance. Il s’agit des chiffres de participation électorale de la population pénale les plus élevés à ce jour en France. Cette dynamique apparaît encourageante dans la perspective de l’élection présidentielle et des élections législatives de 2022. Par ailleurs, en 2022, le régime des procurations électorales sera également assoupli en permettant de confier une procuration à un électeur, y compris s’il est inscrit sur la liste électorale d’une autre commune.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Administration pénitentiaire Programme n° 107 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Enfin, les enjeux de réinsertion sociale et de prévention de la récidive seront pris en compte tout au long de la mise en œuvre du programme immobilier pénitentiaire grâce à la diversification de sa typologie pour permettre une prise en charge différenciée et adaptée à leur situation pénale, leur profil et leur projet de réinsertion, permettant une meilleure individualisation de la peine et une meilleure préparation à la sortie. Les établissements de nouvelle génération offriront notamment un réel parcours de réinsertion et de prévention de la récidive grâce à l’intégration dans les cahiers des charges d’espaces qualitatifs faisant une plus large place à l’accueil et à l’évaluation du parcours d’exécution de peine, au travail, à l’insertion, aux installations sportives et à la zone sanitaire.
 
@@ -3454,7 +3369,6 @@ Ce programme de construction de 15 000 places, porté par la loi de programmati
 En parallèle, après le lancement de l’expérimentation du portail famille du numérique en détention (NED) en 2020 au sein des centres pénitentiaires de Meaux et de Nantes et de la maison d’arrêt de Dijon, qui a connu un retour positif (près de 50 % des réservations faites depuis le portail fin juin 2020) et dont le déploiement à l’ensemble des établissements sera finalisé en septembre 2021, cette année a également été marquée par le lancement de l’expérimentation des portails détenu et agent. Le premier permet notamment aux détenus d’acheter des produits en cantine, de faire des demandes à l’administration pénitentiaire (requêtes) ou de se former directement depuis leur cellule sur un écran mis à disposition. Le portail agent permet lui de paramétrer le portail détenu. L’expérimentation a commencé le 4 février 2021 à la maison d’arrêt de Dijon, au sein de 9 cellules dans un premier temps avant d’être étendue à l’ensemble de l’établissement à la suite des retours des premiers utilisateurs. L’établissement est entièrement équipé depuis le 9 août 2021. L’expérimentation des portails détenu et agent se poursuivra en octobre prochain au centre de détention de Melun et en novembre à la Maison d’arrêt de Strasbourg. Ainsi, fin 2021, environ 1 000 cellules seront équipées d’une tablette. Si les bilans des expérimentations au sein de ces 2 établissements confirment les retours d’expérience très positifs de Dijon, ce sont environ 20 000 cellules qui seront équipées en 2022 et les 30 000 restantes en 2023.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Administration pénitentiaire Programme n° 107 97 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3495,7 +3409,6 @@ En parallèle, après le lancement de l’expérimentation du portail famille du
 ### INDICATEUR 3.3 Taux de détenus radicalisés ayant suivi un programme de prévention de la radicalisation violente
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3534,7 +3447,6 @@ Enfin, l’action de l’administration pénitentiaire s’inscrit désormais da
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 99 -->
 
 Précisions méthodologiques
 
@@ -3575,7 +3487,6 @@ Les prévisions actualisées pour 2021, prudentes, et les tendances en progressi
 En effet, si les dispositions de la LPJ entrées en vigueur en 2019 ont commencé à produire leurs effets (LSC), les dispositions, entrées en vigueur en mars 2020 et prévoyant que l’aménagement de peine est de principe pour les peines de moins de 6 mois et que son prononcé doit être fait dès l’audience, nécessitent un temps d'adaptation pour les associations et les SPIP (nouveau format d’enquête) ainsi que pour le tribunal correctionnel. Il convient également de noter que l’entrée en vigueur de ces dispositions s’est faite au moment du confinement lié à la crise sanitaire de la
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Covid-19. Cependant, les juridictions, les SPIP et les associations ont travaillé à l’élaboration de protocoles pour fluidifier le circuit des enquêtes sociales rapides (ESR) afin de développer au maximum les dispositions de la LPJ.
 
@@ -3613,7 +3524,6 @@ Le nombre de mesures (TIG et STIG) prises en charge (stock) par les milieux ouve
 Par ailleurs, l’évolution législative consacrant la mesure de TIG comme mesure d’aménagement de la peine d’emprisonnement en sortie de détention et la diminution du délai de mise à exécution de ces mesures associées au travail mené par les référents territoriaux (la troisième vague de recrutement entrera en fonction en septembre 2021, portant leur nombre à 72 agents), à la sensibilisation des magistrats et des avocats, à l’augmentation de l’offre de postes (qualitativement et quantitativement) et à l’animation du réseau des structures d’accueil permettront nécessairement d’augmenter le nombre de mesures prises en charge par les SPIP au cours des prochaines années. Dans ce cadre, les prévisions fixées, à savoir une hausse constante et régulière d'année en année, traduisent les effets raisonnablement escomptés de ces différents leviers d'action.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 101 -->
 
 En revanche, si la crise sanitaire et les mesures de confinement ont eu un effet défavorable sur l’offre de postes en 2020, il convient de neutraliser cet effet sur 2021, la barre des 20 000 postes ayant été franchie. De plus, la simplification de la procédure d’habilitation et d’inscription des postes va permettre de faciliter l’arrivée de nouvelles structures tout comme l’ouverture de TIG360° à celles-ci. La prise en compte de ces facteurs exogènes explique le maintien de la cible à 20% pour cette année et la suivante.
 
@@ -3657,7 +3567,6 @@ Le délai de la convocation ne saurait être supérieur à huit jours à compter
 De manière générale, la procédure issue de l’article 741-1 du CPP est mise en œuvre de façon très satisfaisante par les services, et les taux élevés de présentation s’expliquent principalement par les différentes politiques et actions menées sur un plan organisationnel par les SPIP durant les années passées, telles que la mise en place de réunions de travail entre SPIP et établissements pénitentiaires pour déterminer le rôle et les missions des différents acteurs, l’identification des raisons des non présentations des PPSMJ aux convocations, la rédaction de protocoles entre SPIP et établissements ou encore l’élaboration de procédures de service à destination des personnels des SPIP.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Dans ce cadre, les cibles ont été fixées sur la base des taux et tendances satisfaisants constatés les années précédentes.
 
@@ -3696,7 +3605,6 @@ Plus précisément, les établissements ou les unités locales d’enseignement 
 Fréquence : annuelle
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 103 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3735,7 +3643,6 @@ Fréquence : mensuelle
 Le caractère désormais obligatoire, sauf décision motivée, de l’enquête ARSE lorsqu'elle est sollicitée par la personne prévenue permettra aux SPIP d’envisager et d'objectiver une éventuelle alternative à la détention provisoire, ce qui devrait se traduire par un impact positif sur l'ensemble des indicateurs, en particulier le contrôle judiciaire. Le PJL confiance prévoit une modification des textes relatives à l’ARSE en rendant systématique l’enquête ARSE au bout du 2ème renouvellement de mandat de dépôt et/ou au 8ème mois de détention provisoire. Cette nouvelle disposition devrait permettre de poursuivre le développement des alternatives à la détention provisoire.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 1.6 – Part des prévenus en attente de jugement sur l'ensemble de la population pénale
 
@@ -3781,7 +3688,6 @@ L’ATIGIP est pleinement mobilisée pour dynamiser le travail en détention dan
 Par ailleurs, le projet de loi « confiance dans l’institution judicaire » permettra de donner une place nouvelle aux entreprises implantées en détention valorisable sur le plan de la responsabilité sociale des entreprises favorisant ainsi l’atteinte des cibles pour les exercices 2022 et 2023.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 105 -->
 
 ### INDICATEUR 1.7 – Impact sur la population carcérale du développement des peines courtes alternatives à l'incarcération
 
@@ -3816,7 +3722,6 @@ La démarche de labellisation des établissements pénitentiaires participe éga
 Enfin, le maintien des liens sociaux et familiaux des personnes détenues est essentiel pendant la détention et participe à la préparation à la sortie. Ce lien se concrétise notamment lors des temps de parloirs, qu’ils se déroulent en parloirs classiques, familiaux (PF) ou en unités de vie familiale (UVF). La mesure des taux d’occupation des unités de vie familiale (UVF) et des parloirs familiaux (indicateur 2.4) renseigne non seulement sur le nombre de ces entités mais aussi sur l’appropriation ou non par les personnes détenues de ces dispositifs, très inégale selon les structures.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR mission 2.1 – Taux d'occupation des établissements pénitentiaires
 
@@ -3860,7 +3765,6 @@ S'agissant des établissements de type CD / QCD, la crise sanitaire liée à la 
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 107 -->
 
 Précisions méthodologiques
 
@@ -3903,7 +3807,6 @@ Compte tenu de la crise sanitaire, une partie des audits initialement programmé
 Ainsi, d’ici fin 2021, 127 EP sur les 172 concernés par la démarche devraient être labellisés pour 3 processus au moins, soit 73 %. Sur 2021, 23 établissements supplémentaires devraient être audités pour une extension de label à un 3e processus au moins. Enfin, les établissements s’investissant progressivement dans les processus au-delà de l’accueil, une cible de 90% d'établissements labellisés pour 3 processus au moins a été fixée pour 2023. Cet objectif pourrait être atteint dès 2022.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 2.4 – Taux d'occupation des structures dédiées au maintien des liens familiaux
 
@@ -3953,7 +3856,6 @@ Sources de données : Analyse statistiques de la sous-direction de la sécurité
 Fréquence : Annuelle.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 109 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3990,7 +3892,6 @@ Sources de données : agrégation de données mensuelles de la sous-direction de
 Fréquence : annuelle
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4030,7 +3931,6 @@ Les passages à l’acte violent entre personnes détenues comme envers le perso
 Il est à noter que la crise sanitaire liée à la Covid-19 a eu pour effet de réduire le nombre d’actes de violence en détention, du fait de la diminution des mouvements des personnes détenues en détention en lien avec la fermeture des parloirs et l’arrêt des activités socio-culturelles et scolaires. Cette décrue est donc partiellement conjoncturelle et une remontée progressive des faits de violences en détention a été constatée dès la fin de l’été 2020. Dans ce cadre, les prévisions 2022-2023 ont été fixées à des niveaux permettant de prendre en considération la fin des mesures restrictives en détention et une augmentation significative de la population pénale. Néanmoins, la reprise de la progression devrait être limitée par la dynamisation des plans d’action de lutte contre les violences.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration pénitentiaire Programme n° 107 111 -->
 
 ### INDICATEUR 3.3 – Taux de détenus radicalisés ayant suivi un programme de prévention de la radicalisation violente
 
@@ -4059,7 +3959,6 @@ La crise sanitaire liée à la Covid-19 a contraint à la suspension et à la re
 Les prévisions et cibles à plus long terme sont données dans le cadre d’un fonctionnement normal des établissements pénitentiaires, donc sous réserve de l’absence d'une nouvelle crise sanitaire.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4088,7 +3987,6 @@ Les prévisions et cibles à plus long terme sont données dans le cadre d’un 
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration pénitentiaire Programme n° 107 113 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4115,7 +4013,6 @@ Les prévisions et cibles à plus long terme sont données dans le cadre d’un 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p114-t226 pages=114 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4138,7 +4035,6 @@ Les prévisions et cibles à plus long terme sont données dans le cadre d’un 
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 115 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4182,7 +4078,6 @@ En 2022, les crédits hors titre 2 s'élèvent à 3 721,5 M€ en autorisations
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p116-t249 pages=116 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -4223,7 +4118,6 @@ Les transferts suivants, effectués en gestion en 2021 sont inscrits dans la loi
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 117 -->
 
 Le plafond d’autorisation d’emplois (PAE) 2022 du programme 107 est de 44 083 ETPT.
 
@@ -4266,7 +4160,6 @@ HYPOTHESES D'ENTREES
 Toutes catégories confondues, 2 952 entrées sont prévues, dont 2 110 au titre des primo-recrutements.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4326,7 +4219,6 @@ Nombre d'apprentis pour l'année scolaire 2021-2022 :  150,00
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 119 -->
 
 <!-- tableau id=p119-t349 pages=119 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4386,7 +4278,6 @@ Le montant des prestations sociales et allocations diverses s'élève à 12,5 M
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La rubrique « Débasage de dépenses au profil atypique », d'un montant de -36,7 M€ hors CAS, comprend notamment le versement des jours de CET (-6,3 M€) et le paiement de mesures de restructuration ayant eu lieu en 2021 (-2,3 M€). La ligne « Autres », d’un montant de -26,9 M€ hors CAS Pensions, comprend les rappels 2019 et 2020 des avancements au grade de surveillant brigadier et de conseiller pénitentiaire d’insertion et de probation de classe exceptionnelle (-6,3 M€), le débasage du coût du financement des contrats d’apprentissage (-2,1 M€), le débasage de rappels de rémunération (-0,7 M€) et d’indemnités (-0,6 M€) effectués en début d’année 2021 au titre de l’année 2020, les congés de longue durée (CLD, -6,3 M€), des cotisations employeurs : principalement le versement transport employeur (-13,8 M€) ainsi que le remboursement opéré par la RIEP et les indus de paye (+3,0 M€).
 
@@ -4407,7 +4298,6 @@ A l’inverse, une économie de 0,1 M€ résulte du fait de la mesure de suspe
 La ligne « Prestations sociales et allocations diverses - catégorie 23 » (7,7 M€) correspond principalement au financement de la protection sociale complémentaire (7,8 M€).
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 121 -->
 
 Le GVT positif, ou effet de carrière, est estimé à 1,58 % en 2021, ce qui représente une progression de la masse salariale de 23,2 M€ (soit 1,2 % de la cette dernière). Le GVT négatif, ou effet de noria, est estimé à -14,5 M€ (soit -0,8 % de la masse salariale). Le GVT solde s’élève à 8,8 M€.
 
@@ -4449,7 +4339,6 @@ Au total, les crédits du titre 2 hors CAS Pensions du programme s’élèvent �
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les mesures catégorielles intègrent :
 
@@ -4494,7 +4383,6 @@ En outre, des mesures indemnitaires ministérielles permettent également de rev
 - la revalorisation des psychologues contractuels (0,6 M€) ;
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 123 -->
 
 - la revalorisation du RIFSEEP des personnels administratifs de catégorie B et C (1,9 M€ au titre de l'IFSE et du CIA) ;
 
@@ -4540,7 +4428,6 @@ Explications suivant les repères du tableau ci-dessus :
 7) Les dépenses d’entretien courant et d’entretien lourd ont été estimées sur la base du périmètre du document de politique transversale relatif à la politique immobilière de l’État.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4589,7 +4476,6 @@ Les établissements du NPI ont atteint leur rythme normal de consommation en 201
 La direction de l'administration pénitentiaire (DAP) a engagé une démarche volontariste pour profiter des conditions favorables proposées par les marchés financiers afin de refinancer les emprunts bancaires privés initiaux adossés à deux contrats de partenariat (PPP), dont les maturités sont alignées sur la durée de la phase d’exploitation des sites (25 ans, soit jusqu’en 2040). Le principal enjeu de ces opérations consiste à optimiser les loyers « investissement-financement » payés par l’État, en réduisant les marges bancaires. Le refinancement permet également d’améliorer la structure financière issue de la période de construction. Les négociations menées par la DAP ont permis d’obtenir une réduction de loyer revenant à l’État représentant plus de 30 M€ d’économies cumulées entre 2019 et 2040.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 125 -->
 
 En 2019, ce refinancement opéré sur les lots A et B a fortement impacté la consommation des AE des contrats « NPI ». Les consommations négatives en T3, résultent notamment des désengagements observés sur les centres pénitentiaires de Riom, Valence et Beauvais, puisque les comptables assignataires avaient imposé un engagement pluriannuel au moment de l'engagement initial en 2012.
 
@@ -4641,7 +4527,6 @@ Le lot 2 de construction en AOT-LOA, lancé en octobre 2006, a permis la réalis
 - maison d’arrêt de 400 places au Mans (site de Coulaines), livré en janvier 2010.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le lot 3, réalisé dans le cadre d'un contrat de partenariat conclu en application de l’ordonnance n° 2004-559 du 17 juin 2004 et signé en février 2008, a permis la création de 1 996 places supplémentaires réparties sur les trois établissements suivants :
 
@@ -4674,7 +4559,6 @@ En 2020, la consommation des crédits en AE sur le titre 5, pour les dépenses d
 Pour 2022, une enveloppe de 105 M€ en AE et en CP est prévue pour les loyers de titre 3 (fonctionnement et financement) et de 33,7 M€ en CP pour les loyers de titre 5 (investissement) soit respectivement une progression de 2 M€ (1,9 %) et de 0,7 M€ (2,1 %) par rapport à la LFI 2021.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 127 -->
 
 <!-- tableau id=p127-t141 pages=127 lignes=AE|CP -->
 - **Unité** : (en millions d'euros)
@@ -4717,7 +4601,6 @@ Pour 2022, une enveloppe de 105 M€ en AE et en CP est prévue pour les loyers
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le montant prévisionnel des AE qui restent à couvrir par des CP au 31 décembre 2021 est évalué à 5 479 M€. Les restes à payer augmentent par rapport à la situation au 31 décembre 2020, décrite dans le RAP 2020, de 410 M€ (5 069 M€).
 
@@ -4740,7 +4623,6 @@ S’agissant des PPP, la part investissement et les intérêts intercalaires des
 S'agissant des opérations immobilières, la programmation prévoit d’engager 1 055 M€ à partir des AE ouvertes au PLF 2022. Les dernières AE devraient être couvertes en 2027.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 129 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4778,7 +4660,6 @@ Afin d’assurer sa mission, l’administration pénitentiaire dispose d’un pa
 La décision d’aménagement de peine relève de la seule compétence de l’autorité judiciaire  ; toutefois, l’administration pénitentiaire, chargée d’en assurer la mise en œuvre, travaille au développement des alternatives à l’incarcération, et notamment du placement sous surveillance électronique. Au 1er août 2021, le taux global d’aménagement de peine des personnes condamnées et écrouées s’élevait à 26,1 %, soit une augmentation de 4,2 points par rapport au 1er août 2020. La progression des mesures d’aménagement de peine est accentuée par la crise sanitaire depuis le second trimestre 2020, en réponse à une politique de désengorgement des établissements pénitentiaires.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Globalement, l'étude d'impact de la loi de programmation et de réforme pour la justice prévoit une augmentation du nombre de peines exécutées hors détention (+5 800 par an de manière pérenne).
 
@@ -4827,7 +4708,6 @@ A titre de comparaison, l'enveloppe dédiée aux dépenses relevant de l'action 
 Le nombre total de personnes écrouées en aménagement de peine (semi-liberté, placement extérieur, placement sous surveillance électronique) a progressé de plus de 50 % en dix ans. Il s’élève à 16 802 au 1er août 2021.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 131 -->
 
 Le développement des aménagements de peine et des mesures alternatives à l’incarcération est une priorité de l’administration pénitentiaire, dans l’esprit des orientations définies par la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales.
 
@@ -4858,7 +4738,6 @@ Les crédits consacrés au placement extérieur s’élèvent à 8,3 M€ en 20
 Le plan pénitentiaire prévu en 2022 prévoit un effort d’investissement exceptionnel de 85  M€ pour sécuriser les domaines pénitentiaires (30 M€) face à la recrudescence des atteintes aux personnes et aux biens, moderniser les moyens de communication en dotant les agents de terminaux mobiles (20,33 M€) et en déployant le numérique en détention   (20,55 M€), ou renforcer la capacité technologique des établissements dans le domaine du brouillage (10,5 M€) et de la lutte anti-drones (3,6 M€).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le périmètre de cette dotation inclut l’ensemble des crédits mobilisés par l’administration pénitentiaire pour assurer la sécurisation passive et active des établissements en gestion publique et acquérir des équipements supplémentaires dans les établissements dont la maintenance est assurée via un marché de gestion déléguée.
 
@@ -4883,7 +4762,6 @@ Les loyers imputés sur le titre 3 couvrent l’entretien et la maintenance, la 
 Les dépenses relatives au coût d’investissement et aux intérêts intercalaires font l’objet d’une budgétisation en titre 5 (cf. infra).
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 133 -->
 
 <!-- tableau id=p133-t114 pages=133 -->
 |  |  | AE | CP |
@@ -4924,7 +4802,6 @@ Le budget immobilier pénitentiaire finance deux types d’opérations :
 - les opérations menées par l’Agence publique pour l’immobilier de la justice (APIJ) : il s’agit notamment de la mise en œuvre du programme "15 000" prévoyant, dans un premier temps, la livraison de 7 000 places nettes et le lancement d’ici 2022 de 8 000 places supplémentaires, livrées à horizon 2027. L’APIJ mène également de grands programmes de réhabilitation tels que ceux concernant les établissements de Fleury-Mérogis, Paris-La-Santé ou Marseille-Les Baumettes.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 #### 1 – LES OPÉRATIONS MENÉES PAR LES SERVICES DÉCONCENTRÉS (AE : 137,7 M€ et CP : 138,8 M€)
 
@@ -4953,7 +4830,6 @@ Les travaux sont en cours ou seront lancés d’ici la fin de l’année 2021 po
 Les mises en chantier débuteront au premier semestre 2022 pour les dernières opérations relevant des 7 000 places.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 135 -->
 
 ### Les opérations menées au titre de la seconde vague de 8 000 places livrées à horizon 2027 (AE : 812,1 M€ et CP : 45,9 M€)
 
@@ -4980,7 +4856,6 @@ Enfin, l’État de vétusté générale de l’établissement de Fresnes, étab
 Les crédits de paiement correspondant à la part des loyers relative aux coûts d’investissement et aux intérêts intercalaires s’élèvent, pour les établissements pénitentiaires des lots 1 à 3, à 33,7  M€, pour les établissements pénitentiaires du nouveau programme immobilier (lots A et B) à 13,4 M€ et pour l'établissement de Paris-La Santé à 19 M€, soit un montant total de part investissement de 66,1 M€.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p136-t154 pages=136 -->
 - **Titre** : Les crédits de titre 5 se répartissent entre les différents établissements de la manière suivante :
@@ -5030,7 +4905,6 @@ Les crédits de fonctionnement des établissements en gestion publique et en ges
 Les personnels administratifs et techniques et les personnels de surveillance exercent ces fonctions d’accueil et d’accompagnement pour l’ensemble des missions qu’assure l’administration pénitentiaire auprès des publics qui lui sont confiés.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 137 -->
 
 Son activité d’accueil et d’entretien est transverse à l’ensemble des facettes de son activité et concerne des domaines aussi variés que la restauration, l’hôtellerie, la gestion des dossiers individuels des personnes, qui comprennent le suivi de sa situation pénale, de son compte nominatif, de son parcours de détention, de son orientation au sein des différentes prises en charge assurée par l’administration pénitentiaire ou par des prestataires ou partenaires (santé, éducation nationale, concessionnaires, organismes de formation, etc.).
 
@@ -5057,7 +4931,6 @@ L’éducation nationale constitue l’un des partenaires historiques et essenti
 - favoriser le développement du numérique en détention pour donner à l’enseignement en milieu pénitentiaire les moyens de s’adapter aux évolutions technologiques extérieures, s’inspirer des nouvelles pédagogies mises en place en milieu scolaire et permettre aux personnes détenues scolarisées l’acquisition des compétences numériques élémentaires.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 En application du décret n°2018-1098, l’agence du travail d’intérêt général et de l’insertion professionnelle des personnes placées sous main de justice (ATIGIP) a pour mission de développer le travail d’intérêt général ainsi que la formation professionnelle, le travail et l’insertion professionnelle par l’activité économique pour les PPSMJ.
 
@@ -5092,7 +4965,6 @@ La formation professionnelle des personnes détenues a été transférée aux r�
 S’agissant de l’insertion par l’économique, après une phase expérimentale, un guide d’implantation des structures d’insertion par l’activité économique (SIAE) en milieu pénitentiaire a été élaboré avec la délégation générale à l’emploi et à la formation professionnelle (DGEFP). Un tour de France de l’IAE, en quinze étapes, a permis de mobiliser les têtes de réseaux et partenaires locaux en capacité de favoriser le développement de l’IAE en détention. Dix SIAE sont désormais en production au sein des établissements pénitentiaires et vingt-quatre projets, à des degrés différents de maturité sont en cours.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 139 -->
 
 <!-- tableau id=p139-t133 pages=139 -->
 - **Titre** : La répartition par brique au sein de cette action est la suivante :
@@ -5149,7 +5021,6 @@ Les dépenses de fonctionnement concernent principalement le milieu fermé qui c
 Les fonctions déléguées, dans le cadre de marchés publics « multi-techniques et multi-services », sont les fonctions d’intendance et de logistique telles que la restauration (préparation et distribution des repas, respect de la sécurité alimentaire et de l’application des normes d’hygiène), l’hôtellerie, la cantine (possibilité offerte aux personnes détenues d’acheter des denrées, objets ou prestations de service sur la part disponible de leur compte nominatif), le transport (mise en place, entretien et renouvellement d’un parc de véhicules afin d’assurer des liaisons administratives et le transport des personnes détenues, hors extractions judiciaires), la maintenance (entretien des biens afin d’assurer la continuité du service), le nettoyage, l’accueil des familles (prise de rendez-vous aux parloirs, garde et animation pour les enfants), ainsi que le travail en détention. En revanche, les missions de formation professionnelle, transférées pour partie aux régions, ont été exclues des marchés renouvelés depuis 2015.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Plusieurs générations de contrats se sont succédées depuis 1989. Les marchés publics multi-services se sont progressivement développés depuis 2001.
 
@@ -5198,7 +5069,6 @@ b) Le marché de gestion déléguée dit MGD 2016 (2017-2023)  : 4,4 M€ en 
 Le MGD 2016 couvre l’externalisation des services d’entretien et de maintenance en Outre-Mer pour 4,4 M€ en CP et concerne les établissements de Guadeloupe (CP de Baie-Mahault et MA de Basse-Terre), de Martinique (CP de Ducos) et de Guyane (CP de Remire-Montjoly). Ce marché, qui remplace le MGD 07, a débuté en février 2017 pour une durée de 7 ans.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 141 -->
 
 c) Les marchés de gestion déléguée dits MGD 2017 (2018-2024)  : 100 M€ en CP
 
@@ -5237,7 +5107,6 @@ g) Mesures nouvelles  : 144,9 M€ en AE
 S’agissant des mesures nouvelles, l’intégration à partir de 2022 du service à la personne (SAP) des établissements pénitentiaires du PPP lot 3 aux marchés de gestion déléguée à hauteur de 120  M€ en AE. Cette possibilité est offerte par les contrats de PPP du lot 3 qui permet de bénéficier davantage de souplesse contractuelle et d’une durée d’engagement moins longue. Ainsi que les ouvertures des nouvelles structures intervenant en 2022 pour un montant de 20,3 M€ en AE. Il s’agit de 10 SAS/QSL, le DAC de Baie-Mahault, l’extension de Basse-Terre et les prestations SEM du CJD de Fleury-Mérogis. Ils sont intégrés aux MGD/PPP existants jusqu’au terme de ces contrats. Par ailleurs, la mise en place de la loi Egalim dans les établissements pénitentiaires de gestion déléguée engendre une dépense de 4,6 M€ en AE.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ÉTABLISSEMENTS EN GESTION PUBLIQUE : ACCUEIL ET ENTRETIEN DES PERSONNES DETENUES (183,5 M€ en AE et en CP)
 
@@ -5272,7 +5141,6 @@ Les dépenses de santé concernant les personnes détenues en Nouvelle-Calédoni
 Créée par le décret n°2018-1098 du 7 décembre 2018, l’Agence nationale du travail d’intérêt général et de l’insertion professionnelle des personnes placées sous main de justice (ATIGIP) est un service à compétence nationale dont les missions principales portent sur :
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 143 -->
 
 - le développement du travail d’intérêt général en tant que peine autonome, favorisant l’insertion professionnelle des personnes qui y sont condamnées, dans une perspective affirmée de lutte contre la récidive ;
 
@@ -5301,7 +5169,6 @@ Par ailleurs, la direction de l’administration pénitentiaire maintient son ac
 Au total, environ 8 % des publics confiés au service public de la justice bénéficient d’une action de formation professionnelle. Cela recouvre, en outre, des réalités très hétérogènes selon les territoires. La situation sanitaire ayant fortement réduit le nombre de personnes détenues pouvant accéder à un dispositif de formation professionnelle.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Malgré ce contexte peu favorable au développement de la formation, plusieurs chantiers ont été initiés :
 
@@ -5336,7 +5203,6 @@ L’indigence constitue une situation, temporaire ou durable, liée à l’insuf
 Au-delà de la priorité accordée aux personnes sans ressources suffisantes (PSRS) concernant l’accès aux activités rémunérées, la loi pénitentiaire du 24 novembre 2009, complétée par l’article D.347-1 du code de procédure pénale, consacre le principe d’une aide matérielle et financière. Depuis 2011, l’administration pénitentiaire consacre  une enveloppe budgétaire spécifique pour permettre sa mise en œuvre effective. Le taux de PSRS a augmenté au cours de la dernière décennie, passant de 10 % de la population carcérale en 2010 à plus de 20 % en 2020.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 145 -->
 
 Concernant l'exercice 2022, afin d’atténuer les effets de la très grande pauvreté, la circulaire de lutte contre la pauvreté et la précarité en détention et à la sortie sera actualisée.
 
@@ -5376,7 +5242,6 @@ Les crédits retracés au sein de l’action 4 permettent de financer deux types
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### CONTRIBUTION AU PLAN DE RELANCE
 
@@ -5420,7 +5285,6 @@ Concernant les autres types de dépenses :
 - 2,3 M€ en AE=CP sont budgétés pour les dépenses dédiées aux centres de jour.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 147 -->
 
 Les dépenses des DISP : 30,3 M€ en AE=CP
 
@@ -5441,7 +5305,6 @@ L’ENAP assure la formation initiale de l’ensemble des personnels pénitentia
 L’établissement, opérateur de l’État, reçoit une subvention pour charges de service public afin de couvrir ses dépenses de fonctionnement et de personnel, qui s’élèvent à 33,4 M€ en 2022 en AE et en CP.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -5488,7 +5351,6 @@ L’établissement, opérateur de l’État, reçoit une subvention pour charges
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Administration pénitentiaire Programme n° 107 149 -->
 
 ## OPÉRATEURS
 
@@ -5529,7 +5391,6 @@ La crise sanitaire survenue au printemps 2020, qui s’est traduite par une impo
 Parallèlement, la mise en œuvre du plan de requalification de la filière de surveillance et de la filière technique s’est traduite en 2021 par un accroissement temporaire de l’activité de l’Ecole, qui se poursuivra en 2022, conduisant à l’élaboration de nouvelles formations d’adaptation et à l’accueil d’un volume important d’agents (360 chefs des services pénitentiaires et 700 lieutenants en 2021 ; 90 chefs des services pénitentiaires et 420 lieutenants en 2022).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLF 2022 -->
 
 Enfin, la volonté de valoriser les missions des surveillants, concrétisée par la signature par le garde des Sceaux de la charte du surveillant pénitentiaire, acteur incontournable d’une détention sécurisée, en avril 2021, se manifeste par une attention particulière portée à la formation de ces personnels et a amené l’ENAP à adapter le contenu de la formation initiale en lien avec les principes de cette charte.
 
@@ -5567,7 +5428,6 @@ Le financement de cet investissement est retracé dans l’action 1 de la JPE, i
 La subvention pour charges de service public couvre les dépenses de fonctionnement et de personnel. La dotation prévue à ce titre pour 2022 est de 33,4 M€ en AE et en CP. L’enveloppe budgétaire 2022 est en progression de 0,2 M€ par rapport à la LFI 2021 afin de prendre en compte l’accroissement du nombre d’élèves accueillis au sein de l’école.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Administration pénitentiaire Programme n° 107 151 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5599,7 +5459,6 @@ Concernant le plafond d’emplois, il s'élève, comme en LFI 2021, à 267 ETPT.
 ### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5636,7 +5495,6 @@ L’entrée en vigueur du code de justice pénale des mineurs initialement prév
 Il s’agira également d’accompagner la mise en œuvre des dispositions issues de la LPJ entrées en vigueur le 24 mars 2020 et de renforcer le travail avec les services de l’administration pénitentiaire pour le développement des mesures alternatives à l’incarcération (Travail d'intérêt général (TIG), Assignation à résidence avec surveillance électronique (ARSE)).
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Protection judiciaire de la jeunesse Programme n° 182 155 -->
 
 Enfin, la DPJJ poursuivra son programme de création de 20 centres éducatifs (5 pour le secteur public et 15 pour le secteur associatif habilité) en portant une attention particulière à l’accompagnement des élus et des collectivités concernés.
 
@@ -5671,7 +5529,6 @@ Concernant le placement judiciaire, le projet des États généraux du placement
 ### Concernant la mission d’insertion et d’accueil de jour, la mise en œuvre du module insertion de la mesure judiciaire unique prévue dans le code de justice pénale des mineurs nécessite de structurer l’offre d’accueil de jour de la PJJ en
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 articulation étroite avec les partenaires locaux. Les conclusions de la mission confiée à un directeur interrégional avec l’appui de l’inspection générale de la justice attendues en fin d’année permettront d’affiner la stratégie et l’allocation des ressources dans ce domaine pour les années à venir.
 
@@ -5702,7 +5559,6 @@ Enfin, consciente de la nécessité de valoriser l’action de la PJJ et d’acc
 Ces 6 objectifs stratégiques se regroupent dans 2 objectifs de performance pour 2022 : garantir une aide à la décision efficace et améliorer la qualité des prises en charge éducatives et optimiser l'emploi des moyens humains, financiers et matériels.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Protection judiciaire de la jeunesse Programme n° 182 157 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -5719,7 +5575,6 @@ Ces 6 objectifs stratégiques se regroupent dans 2 objectifs de performance pour
 ### INDICATEUR 2.1 Taux d'occupation et de prescription des établissements
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5742,7 +5597,6 @@ La réactivité des services repose sur des délais courts de prise en charge ai
 La DPJJ a toujours intégré au cœur même de ses priorités l’insertion scolaire et professionnelle des jeunes en tant qu’objectif inhérent à l’action éducative. Ainsi, l’accompagnement proposé aux jeunes faisant l’objet d’une mesure judiciaire vise prioritairement leur réinsertion scolaire et professionnelle et leur inscription dans les dispositifs de droit commun à même de garantir leur insertion sociale. La DPJJ a ainsi rappelé, par une note du 24 février 2016, l’engagement de tous les professionnels dans les parcours d’insertion pour les jeunes. Elle confirme la nécessité d’inscrire les jeunes pris en charge dans une dynamique globale d’insertion en mettant en œuvre notamment les dispositifs d’apprentissages scolaires, d’activité et de socialisation. À défaut, des moyens alternatifs doivent pouvoir être mis en œuvre tels que les unités éducatives d’activité de jour. L’intervention éducative au sein de ces unités s’attache à développer les compétences psychosociales, les acquisitions cognitives et les compétences préprofessionnelles.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 159 -->
 
 La place des activités est également réaffirmée comme outil mobilisable pour favoriser l’individualisation des parcours d’insertion scolaire et professionnelle. Support pédagogique et éducatif à disposition de l’ensemble des professionnels de la PJJ quel que soit leur lieu d’exercice, l’activité est partie constitutive des modalités de l’intervention éducative et s’adresse à l’ensemble du public pris en charge. L’organisation d’activités au sein des établissements et services permet de conjuguer la relation éducative et de favoriser l’assimilation des codes sociaux et l’intégration dans la société.
 
@@ -5759,7 +5613,6 @@ En réformant le droit des peines, notamment par la diversification du panel des
 Le code de justice pénale des mineurs renforce la mission d’aide à la décision judiciaire de la PJJ, en systématisant les MJIE à l’instruction et en développant le recours aux RRSE.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR mission 1.1 – Délais moyens de prise en charge (imputables aux services du secteur public et du secteur associatif habilité)
 
@@ -5797,7 +5650,6 @@ Compte tenu du contexte sanitaire, des renforts en ETP mais aussi des retards de
 - le sous-indicateur 2 est relatif aux MJIE. Il porte sur les délais strictement imputables aux services éducatifs du secteur public et du secteur associatif habilité.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 161 -->
 
 Compte tenu du contexte déjà exposé ci-dessus et des délais moyens observés au premier semestre 2021, la prévision 2021 actualisée est conforme à la précédente. Comme pour le milieu ouvert et pour les mêmes raisons, la prévision 2022 est proche de celle de 2021. Une cible à 9 jours est néanmoins toujours souhaitée pour une plus grande rapidité de prise en charge des mineurs confiés aux services et de soutien à l’aide à la décision des magistrats. Il est en effet souhaitable que le délai entre l’ordonnance de MJIE et sa réalisation soit le plus court possible afin d’éviter toute dégradation de la situation du jeune et de sa famille et d’aider le magistrat dans sa prise de décision dans les meilleurs délais. Dans cette optique, l’un des objectifs du plan stratégique national est de s’adapter aux besoins tant des mineurs que des magistrats, mais aussi des territoires. C’est à ce titre que les services déconcentrés veilleront à garantir la complémentarité entre le secteur public et le SAH pour une mise en œuvre plus rapide des MJIE.
 
@@ -5830,7 +5682,6 @@ La refonte du système d’information de la PJJ, avec l’application PARCOURS,
 La première version mise en service le 26 mai 2021 restant centrée sur l’enregistrement des jeunes confiés, des décisions judiciaires, activités de jour et suivis en détention, ne permet plus de renseigner l’indicateur ni de mettre à jour les prévisions. Il faudra attendre mi-2022 (calendrier prévisionnel) une seconde version du logiciel pour commencer à disposer des éléments de parcours scolaires et professionnels. La perspective décalée de cette seconde version de PARCOURS et le délai nécessaire aux personnels éducatifs pour renseigner ces données, explique que la DPJJ ne sera pas en capacité de renseigner cet indicateur avant début 2023 (avec des données 2022) si les délais de développements informatiques sont respectés. Néanmoins, une cible de 90 % est maintenue pour cet indicateur insertion. Elle reste également étroitement liée à la date de déploiement de l'application dans les établissements et les services, au niveau d’appropriation de l’outil par les personnels éducatifs et au niveau de saisie et de mise à jour attendu des données liées aux parcours scolaires, professionnels et insertion des mineurs pris en charge. Un dispositif soutenu d'accompagnement des professionnels au nouvel outil est prévu.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 La DPJJ fait de l’insertion scolaire et professionnelle un axe majeur de sa politique éducative. Elle a ainsi rappelé, par une note du 24 février 2016, l’engagement de tous les professionnels dans les parcours d’insertion pour les jeunes. Le milieu ouvert est considéré comme pilote du parcours d’insertion du jeune. Dans le cadre des orientations sur « le milieu ouvert-socle », elle réaffirme en outre la place de l’activité comme modalité d’accompagnement en milieu ouvert.
 
@@ -5849,7 +5700,6 @@ Une présence institutionnelle dans les instances de gouvernance régionales en 
 Par ailleurs, le rôle central des missions locales, renforcé en matière d'insertion sociale et professionnelle des jeunes de 16 à 25 ans, avait conduit la DPJJ à s’investir dans l’actualisation de la convention de 1994 entre les ministères du travail et de la justice sur les collaborations avec les missions locales. L'accord-cadre de partenariat du 7 mars 2017 a pour objectif de renforcer les modalités de coopération et de partenariat entre les services de la PJJ, ceux de l'administration pénitentiaire (AP) et les missions locales, à la fois pour le public suivi en milieu ouvert et pour le public incarcéré. Il s’agit de consolider un partenariat opérationnel sur les territoires pour mettre en place au sein des missions locales un accueil et un accompagnement adaptés aux besoins et problématiques d’insertion parfois singulières des publics sous main de justice. La DPJJ participe au comité stratégique en charge du pilotage national de l’accord qui impulse et suit sa déclinaison dans les territoires. La DPJJ œuvre désormais aux côtés des autres partenaires au renouvellement de cet accord, conclu pour une durée de 3 ans pour maintenir la continuité des collaborations. La réalisation d’une évaluation de l’accord-cadre devrait permettre de préparer un nouvel accord.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 163 -->
 
 Elle a également été impliquée dans le déploiement de l’expérimentation "Garantie jeunes", mise en œuvre par les missions locales et coordonnée par la direction générale de l’emploi et de la formation professionnelle. Suite à l’inscription de cette garantie dans le code du travail par la loi du 8 août 2016 et sa généralisation, l’investissement dans les commissions de suivi de parcours pour porter notamment les situations des jeunes sous protection judiciaire est un enjeu important pour les services de la PJJ. La DPJJ a participé aux derniers travaux de la commission insertion du Conseil d’orientation des politiques jeunesse sur l’évolution à venir de la Garantie jeunes vers une Garantie jeunes dite universelle.
 
@@ -5883,7 +5733,6 @@ UEHC : unité éducative d’hébergement collectif
 Sources des données : Infocentre PJJ alimenté avec les données des logiciels métier GAME 2010 pour le secteur public et IMAGES 7 pour le secteur associatif habilité.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5910,7 +5759,6 @@ La note DPJJ du 22 mai 2020 concernant les dispositions transitoires relatives a
 Les UEHC peuvent désormais, à titre expérimental, proposer des modalités d’accueils différenciés (dans la limite de 4 places maximum sur 12) avec du placement éducatif avec présence à domicile (PEPAD), des places en logement autonome, en FJT, en résidences sociales ou bien encore en famille d’accueil. Ces modalités d’accueils doivent permettre d’allonger la durée des placements, en assurant la prévention et la gestion des incidents, en permettant au placement d’évoluer pour s’adapter aux changements dans la situation du jeune, et en garantissant une meilleure préparation de la fin du placement.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection judiciaire de la jeunesse Programme n° 182 165 -->
 
 Les "États généraux du placement" lancés au début de l’année 2020 s'inscrivent dans la poursuite de ces orientations. Cette démarche résolument transversale impliquant les niveaux de pilotage et opérationnels a pour objectif de remédier aux difficultés actuelles en associant l’ensemble des acteurs (secteur public, secteur associatif habilité, magistrats et partenaires) aux évolutions qualitatives attendues. Piloté par un directeur interrégional, elle associe largement les professionnels de terrain, et aborde de manière transversale tous les aspects de cette problématique : recrutement et formation, méthodes éducatives et diversification des modes d’accueil, organisation du temps de travail, management et pilotage, politique de contrôle, aspects immobiliers, critères d’allocation des moyens. Une évaluation de la crise sanitaire viendra compléter la réflexion.
 
@@ -5950,7 +5798,6 @@ Sources des données : Infocentre PJJ alimenté avec les données des logiciels
 Cet indicateur d’efficience décrit l’utilisation des équipements des services de la protection judiciaire de la jeunesse en matière de placement.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Le taux d’occupation en journées réalisées traduit le taux de présence des jeunes (incluses les absences inférieures à 48 h) dans les établissements au regard des capacités opérationnelles. Il n'est pas destiné à atteindre 100 % afin d’une part, de garantir la capacité d’accueil d’urgence, et d’autre part, du fait des contraintes inhérentes à l’accueil d’un public particulièrement difficile (notamment les fugues, les incarcérations…).
 
@@ -5961,7 +5808,6 @@ Le contexte sanitaire 2021, la reprise progressive de l’activité et les retar
 Dans le cadre de ses nouvelles orientations, la DPJJ s’attachera à améliorer la gouvernance de ses établissements, à assurer la cohérence des parcours en amont et en aval du placement et à étendre les bonnes pratiques de prise en charge développées par ses professionnels.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection judiciaire de la jeunesse Programme n° 182 167 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5990,7 +5836,6 @@ Dans le cadre de ses nouvelles orientations, la DPJJ s’attachera à améliorer
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6017,7 +5862,6 @@ Dans le cadre de ses nouvelles orientations, la DPJJ s’attachera à améliorer
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection judiciaire de la jeunesse Programme n° 182 169 -->
 
 <!-- tableau id=p169-t226 pages=169 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6039,7 +5883,6 @@ Dans le cadre de ses nouvelles orientations, la DPJJ s’attachera à améliorer
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6080,7 +5923,6 @@ Les crédits hors titre 2 s'élèvent à 424,7 M€ en AE et 417,3 M€ en CP,
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 171 -->
 
 ### COÛTS DU PLACEMENT ÉDUCATIF PAR TYPE DE STRUCTURE DU SECTEUR PUBLIC
 
@@ -6121,7 +5963,6 @@ La répartition par nature de dépenses du HT2 correspond aux dépenses constat�
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p172-t114 pages=172 -->
 | Prévisions de charges rattachées à 2022 | + | CEF › Estimé 2022* | Part en % |
@@ -6178,7 +6019,6 @@ La répartition par nature de dépenses du HT2 correspond aux dépenses constat�
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 173 -->
 
 ### UNITÉS ÉDUCATIVES D’HÉBERGEMENT COLLECTIF (UEHC)
 
@@ -6229,7 +6069,6 @@ La répartition par nature de dépenses du HT2 correspond aux dépenses constat�
 Le coût budgétaire des places par jour en hébergement est dorénavant intégré à la JPE. Le coût moyen avancé les années précédentes dans le projet annuel de performance est affiné avec la prise en compte du coût budgétaire réel. Le taux d’occupation n’a pas d’impact sur le coût budgétaire puisque la dépense en termes de masse salariale et de fonctionnement reste quasiment inéluctable tout au long de l’année sauf en cas de fermeture provisoire. Par ailleurs, le coût à la journée est dorénavant présenté en distinguant les dépenses du secteur public et du secteur associatif habilité.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Un centre éducatif fermé comporte 12 places soit 216 places au total, un centre éducatif renforcé 6 places soit 24 places au total et une unité éducative d’hébergement collectif 12 places soit 828 places au total. La méthode de calcul consiste à obtenir le prix d’une place par jour en divisant le coût budgétaire total (titre 2 et hors titre 2 en excluant les dépenses d’investissement immobilier) par le nombre total de journées sur une année (nombre de places multiplié par 365 jours).
 
@@ -6279,7 +6118,6 @@ Un centre éducatif fermé comporte 12 places soit 216 places au total, un centr
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 175 -->
 
 4 ETPT sont transférés depuis le plafond d'emplois ministériel du programme 182, dont 3 ETPT (Personnels d'encadrement) vers le plafond d'emplois du programme 310 « Conduite et pilotage de la politique de la justice » dans le cadre de la réforme du service de la communication du ministère et 1 ETPT (Personnel d'encadrement) vers le plafond d’emplois du programme 107 « Administration pénitentiaire » à destination de l’ATIGIP.
 
@@ -6326,7 +6164,6 @@ Il tient compte :
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le schéma d’emplois du programme 182 s’établit à +51 ETP. Ces créations d’emplois correspondent à :
 
@@ -6376,7 +6213,6 @@ Toutes catégories confondues, 1 586 entrées sont prévues, dont 478 au titre d
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 177 -->
 
 Les effectifs régionaux recouvrent les effectifs des sièges des 9 directions interrégionales. Les services départementaux comprennent les sièges des directions territoriales ainsi que les services éducatifs.
 
@@ -6439,7 +6275,6 @@ effectifs hors plafond
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p178-t114 pages=178 -->
 | Catégorie – Ouvriers de l'État (subvention d'équilibre au FSPOEIE) – Autres (Cultes et subvention exceptionnelle au CAS Pensions) Cotisation employeur au FSPOEIE Autres cotisations | LFI 2021 57 756 813 | PLF 2022 60 370 886 |
@@ -6490,7 +6325,6 @@ Il est prévu de verser au titre des allocations d’aide au retour à l’emplo
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » (1,6M€)  comprend les rétablissements de crédits (0,9 M€), ainsi que le débasage des rémunérations des apprentis (-0,8 M€), du coût de 2017 à 2020 du PPCR des professeurs techniques (-0,3 M€), de la rupture conventionnelle (-0,1 M€) et les rappels de l’avancement des éducateurs principaux 2019 et 2020 (-1,3 M€).
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 179 -->
 
 La ligne « Autres » de la rubrique « Rebasage de dépenses au profil atypique » (0,9 M€) intègre :
 
@@ -6570,7 +6404,6 @@ Les coûts d'entrée et de sortie sont issus des restitutions d'India-Rému 2020
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Au titre de 2022, les mesures catégorielles destinées aux corps spécifiques du programme 182 prennent en compte :
 
@@ -6591,7 +6424,6 @@ Au titre de 2022, les mesures catégorielles destinées aux corps spécifiques d
 - La revalorisation quadriennale de l’IFSE des corps spécifiques à hauteur de 1,7 M€.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 181 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -6637,7 +6469,6 @@ La DPJJ consacre une part importante de sa ressource à la mise aux normes, auss
 La mission de la DPJJ nécessite des moyens immobiliers de natures très variées : immeubles de bureau pour les directions déconcentrées ; bureaux et salles utilisés pour recevoir, aider et orienter les mineurs et leurs familles dans les services de milieu ouvert (accueil, attente, entretien) ; ateliers et salles de classe pour les activités de jour et d’insertion ; locaux à sommeil, salles d’activité et de restauration pour les établissements de placement ; salles de cours pour l’École nationale de protection judiciaire de la jeunesse. Hormis pour les directions déconcentrées (Action 3), il s’agit d’établissement recevant du public (ERP) pour lesquels il est peu pertinent d’appliquer les ratios théoriques fixés par la direction de l’immobilier de l’État. Ainsi, le ratio théorique SUN/SUB peut-il difficilement s’appliquer à un établissement de placement dans lequel l’essentiel des surfaces ne sert pas à des bureaux d’agents de l’État mais à accueillir les mineurs placés (chambres, salles à manger, salles d’activités, sanitaires…) ou des personnes extérieures comme les familles. Les unités éducatives comprenant des surfaces dédiées aux mineurs pris en charge ou aux stagiaires, telles que les chambres, ateliers ou salles de cours, n’ont pas vocation à respecter les 20 m²  SUB par poste de travail.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La DPJJ s’inscrit également dans une démarche d’amélioration constante de la connaissance de l’État de son parc immobilier. C’est pourquoi, sur proposition du service de l’immobilier ministériel du Secrétariat général du ministère de la Justice, l’application PATRIMMO, outil d’aide à la gestion du patrimoine immobilier, a commencé à être déployée en 2019.
 
@@ -6648,7 +6479,6 @@ Dans le cadre de son agenda d’accessibilité programmé (Ad’AP), la DPJJ pou
 Enfin, les conditions de santé et de sécurité au travail (SST) restent une préoccupation majeure et leur amélioration continue doit être un objectif permanent. Les directions interrégionales assurent une surveillance constante de l’État bâtimentaire de leurs locaux, notamment ceux accueillants du public (ERP), veillent à la mise à jour des contrôles obligatoires (amiante, radon) et à effectuer les travaux qui s’imposent.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 183 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6684,7 +6514,6 @@ Totaux 417 250 204 55 613 735 37 137 479 61 924 153
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’évaluation des engagements non couverts par des paiements au 31 décembre 2021 s’élève à 147,2 M€ répartis comme suit :
 
@@ -6747,7 +6576,6 @@ Pour l'année 2024, il restera à couvrir 11,6 M€ d'AE par des CP comme suit 
 Au-delà de 2024, il restera 27,6 M€ de restes à payer en matière immobilière pour couvrir des engagements au titre des baux pluriannuels (dépenses de l'occupant) et des opérations immobilières (dépenses du propriétaire), ainsi que les engagements des marchés pluriannuels du secteur public hors immobilier.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 185 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6781,7 +6609,6 @@ La mise en œuvre interdisciplinaire de l’investigation est assurée par des �
 Les crédits rattachés à cette action comprennent les financements d’établissements du secteur public et du secteur associatif habilité. Les établissements du secteur public de la protection judiciaire de la jeunesse peuvent assurer l’ensemble des mesures prescrites par l’autorité judiciaire. Les établissements du secteur associatif réalisent des mesures de placement hors du milieu familial, de réparation ou d’activité de jour.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p186-t213 pages=186 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6835,7 +6662,6 @@ La justification au premier euro est présentée en cinq blocs de dépenses corr
 Concernant le secteur public, les dépenses hors titre 2 de l'action 1 concernent pour 41,1 % les structures d'hébergement et 44,3 % pour le milieu ouvert, les 14,7 % restant correspondent aux actions éducatives et de prises en charge expérimentales conduites par l'administration centrale et les directions interrégionales en partenariat avec les associations.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 187 -->
 
 Par type de structures et pour cette action, les coûts du secteur public, tous titres confondus, se répartissent comme suit :
 
@@ -6854,7 +6680,6 @@ Il s’agit de dépenses de fonctionnement (titre 3) estimées à 29,5 M€ en 
 - les déplacements autres que ceux liés à la formation, incluant les déplacements des éducateurs et des jeunes pris en charge par la PJJ : 3,5 M€ en AE et CP ;
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - les dépenses d’entretien du parc informatique : 1,9 M€ en AE et CP ;
 
@@ -6889,7 +6714,6 @@ Le coût de ces prestations recouvre pour chaque établissement et service l’e
 En matière de prise en charge en milieu ouvert (mesure d’activité de jour, réparation pénale…) ou d’investigation éducative, cette charge financière est sensible à la variation de l’activité. C’est également le cas des placements dans les établissements habilités conjointement avec les conseils départementaux : il s’agit de places mobilisables en fonction des ordonnances de placement des magistrats, donnant lieu à facturation.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 189 -->
 
 En revanche, les structures d’hébergement habilitées et financées exclusivement par l’État présentent une part importante de coûts fixes (masse salariale, dépenses de fonctionnement…), peu sensibles aux variations d’activité. Les rapporter aux journées effectivement réalisées, selon le principe de l’indicateur précédemment utilisé, ne permet dès lors pas d’analyser l’évolution réelle des coûts. Il s’agit en effet d’un prix de revient, qui peut doubler si l’activité est divisée par deux. Par conséquent, il a été choisi de faire évoluer l’indicateur à compter de l’exercice 2018, afin de rendre plus lisibles les évolutions structurelles des dépenses d’hébergement. L’unité devient la place de prise en charge, par jour, qu’elle soit ou non occupée.
 
@@ -6931,7 +6755,6 @@ Les dépenses rattachées à l’exercice sont donc présentées ci-après selon
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le volume programmé correspond au financement des établissements et services suivants en 2022 :
 
@@ -6958,7 +6781,6 @@ Le PLF 2022 fait État d’une enveloppe globale de 268,5 M€ permettant notam
 - Enfin, 2 M€ doivent permettre de développer des places d’accueil spécialisées dans la prise en charge, dans un cadre pénal, de mineurs non accompagnés (MNA). La prise en charge de ces mineurs nécessite la mobilisation de moyens spécifiques, afin de prendre en compte les contraintes liées à la relation éducative (barrières linguistiques et culturelles) et leur permettre de sortir des réseaux de délinquance dans lesquels ils sont souvent inscrits. Dans un contexte d’augmentation importante du nombre de mineurs concernés (doublement du nombre de jeunes reconnus MNA depuis 2016) au titre des dispositions relatives à l’enfance délinquante, les modalités de prise en charge doivent être renforcées, adaptées et diversifiées. Ces moyens supplémentaires, évalués à 2 M€, sont destinés à financer des places d’hébergement spécialisé d’une part, et, d’autre part, des partenaires associatifs travaillant régulièrement autour des problématiques de ces mineurs, dans un cadre pénal et en soutien des interventions déjà existantes du secteur public et du secteur associatif habilité. Ils sont ciblés sur les territoires les plus concernés par l’arrivée de ces jeunes, notamment les grandes métropoles et le territoire de Mayotte pour lequel une politique interministérielle est en cours d’élaboration.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 191 -->
 
 En termes d’augmentation tendancielle de la dépense, la programmation prend en compte une augmentation de 1,2 % des dépenses de groupe 2 (personnel), ainsi qu’un taux d’inflation de 0,77 % pour les dépenses de groupe 1 et 3 (dépenses d’exploitation courante et de structure).
 
@@ -7001,7 +6823,6 @@ Par ailleurs, le parc immobilier est mis à rude épreuve, subissant des dégrad
 Un montant de 6,8 M€ en AE et 6,9 M€ en CP est réservé, en 2022, aux travaux d’entretien courant (TEC) pour répondre à ces dégradations, réaliser les contrôles techniques obligatoires et les travaux de maintenance requis mais aussi pour programmer un entretien préventif des bâtiments et des équipements. En sanctuarisant cette ressource, la PJJ s’efforce d’enrayer la détérioration de son parc et de le maintenir dans un État satisfaisant au regard de la règlementation en vigueur.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le reste des crédits couvre :
 
@@ -7037,7 +6858,6 @@ A ces crédits, s’ajoute une enveloppe complémentaire de 10 M€ en AE et de
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 193 -->
 
 Cette action regroupe les crédits nécessaires à la fonction support de pilotage, de gestion, d'animation et de coordination avec les partenaires. Outre l'administration centrale de la PJJ, cette fonction comprend les deux échelons territoriaux constitués par les 9 directions interrégionales et, au 1er juillet 2021, les 55 directions territoriales (y compris la Polynésie française).
 
@@ -7078,7 +6898,6 @@ Les services déconcentrés jouent un rôle important dans le domaine des politi
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### CRÉDITS DU SECTEUR PUBLIC HORS IMMOBILIER : 12,4 M€ EN AE ET 12,2 M€ EN CP
 
@@ -7125,7 +6944,6 @@ Ces montants tiennent compte des marchés pluriannuels passés les années préc
 Ces crédits de titre 5 financent les opérations immobilières portant sur les locaux des directions interrégionales et des directions territoriales. Il s’agit notamment de prendre en compte les augmentations d’effectifs, ce qui se traduit par des réaménagements, des relogements et des extensions, la plus significative étant l’extension de la DIRPJJ Sud à Toulouse Labège, opération intégrant un volet d’optimisation énergétique.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 195 -->
 
 ### ACTION 3,9 %
 
@@ -7183,7 +7001,6 @@ Par ailleurs, une convention avec l’université Lille 2, mention politique pub
 Ces heures d’enseignement sont complétées par 14 semaines de stage pour les éducateurs PJJ.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 En 2022, l’ENPJJ et l’université de Lille mettront en œuvre une classe « prépa talents du service public », dispositif d’égalité des chances d’accès aux concours publics et dédiée à la préparation des métiers d’encadrement en protection de l’enfance.
 
@@ -7235,7 +7052,6 @@ Ces crédits concernent le financement des dépenses relatives à la formation i
 - des frais relatifs au diplôme universitaire « adolescents difficiles » et des bilans de compétences : 0,1 M€ en AE et CP.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 197 -->
 
 Cette brique intègre également des dépenses d'investissement de titre 5 pour le renouvellement de véhicules automobiles à hauteur 41 042 €.
 
@@ -7268,7 +7084,6 @@ Ces crédits de titre 5 permettront de financer des travaux concernant le bâtim
 ### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Accès au droit et à la justice Programme n° 101 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -7291,7 +7106,6 @@ L’année 2022 sera également la première année complète pendant laquelle s
 La simplification des modalités de contractualisation entre les barreaux et les juridictions, annoncée en 2019, s’est traduite en 2020 par la création d’une nouvelle « convention locale relative à l’aide juridique », fruit d’un travail de concertation approfondi entre les juridictions et les barreaux. Sur les 164 barreaux, le nombre de barreaux signataires est estimé à 130 en 2022 (contre 105 en 2020) alors que les dispositifs précédents ne concernaient qu’une soixantaine de barreaux.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Accès au droit et à la justice Programme n° 101 201 -->
 
 Le déploiement du nouveau système d’information de l’aide juridictionnelle (SIAJ) sera poursuivi en 2022. En permettant de remplir en ligne les demandes d’aide juridictionnelle, SIAJ accélère et homogénéise leur instruction. En limitant la manipulation des dossiers sur papier, il allège le travail de gestion des juridictions. Les progrès attendus sont suivis par trois indicateurs.
 
@@ -7310,7 +7124,6 @@ La mise en œuvre de cette politique publique repose essentiellement sur un rés
 Le programme 101 finance également deux dispositifs nationaux majeurs : le numéro national d’appel «  116 006 », qui délivre une première écoute et une orientation personnalisée aux victimes, et le dispositif de téléprotection des personnes en grave danger dit « TGD » (début août 2021, on dénombrait 2 310 téléphones déployés), auquel peuvent également contribuer des collectivités territoriales par la voie d'un fonds de concours. Il soutient aussi l'accompagnement des personnes dont le conjoint violent se voit imposer un bracelet anti-rapprochement (BAR), le dispositif d’évaluation personnalisée des besoins de protection des victimes (EVVI), ainsi que les mesures de justice restaurative. Enfin, il soutient, aux côtés de cinq autres ministères, les travaux du centre national de ressources et de résilience (CNRR), groupement d'intérêt public ayant pour tâche de recenser, promouvoir et diffuser les travaux de recherche, les savoirs et les pratiques en matière de prise en charge des victimes, notamment celles présentant un psycho-traumatisme.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Accès au droit et à la justice Programme n° 101 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 L'aide aux victimes d’infractions pénales bénéficiera en 2022 d’un budget de 40,3 millions d'euros, en hausse de 8,2 millions d’euros (+26 %) en un an. Grâce à cette ressource budgétaire, le réseau associatif pourra mieux se mobiliser pour apporter son soutien aux victimes dans les situations d’urgence et prendre en charge les victimes dans le cadre d’événements de grande ampleur. Le développement de telles capacités suppose une grande réactivité des associations et l'acquisition de compétences particulières appliquées aux  victimes particulièrement vulnérables ou les plus durement touchées. C'est pourquoi est préconisée la mise en place de dispositifs permettant une disponibilité 7 jours sur 7 et 24 heures sur 24 pour une intervention au plus près de l’événement traumatique. Le procureur de la République peut avoir recours à ce type de dispositif sur réquisition (par exemple en cas d’accident mortel de la circulation, d’homicide, d’abus sexuels, de violences aggravées notamment en matière conjugale, etc.).
 
@@ -7325,7 +7138,6 @@ Le recours à la médiation familiale s'inscrit dans le développement des modes
 En 2022, les crédits atteindront 12,3 millions d‘euros, soit une progression de 2,6 millions en un an (+10,4 %). Dans une large mesure, cette progression tient à l’effort financier de 2 millions d’euros qui est consenti au bénéfice de la médiation familiale et qui ouvre la possibilité d'inclure en 2022 de nouveaux tribunaux dans l'expérimentation mentionnée ci-dessus. Par ailleurs, les subventions versées aux espaces de rencontre continueront de croître avec une augmentation de 0,6 million d’euros sur un an. En effet, alors que 90 % des mesures mises en œuvre par les espaces de rencontre résultent d’une décision judiciaire, l'État entend que le délai entre la décision ordonnant une mesure et la première rencontre entre parent et enfant soit le plus court possible.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Accès au droit et à la justice Programme n° 101 203 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -7348,7 +7160,6 @@ En 2022, les crédits atteindront 12,3 millions d‘euros, soit une progression 
 ### INDICATEUR 3.1 Taux de fréquentation des bureaux d'aide aux victimes (BAV) par les victimes d'infractions pénales
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7388,7 +7199,6 @@ Source des données :
 Ministère de la justice, secrétariat général, sous-direction de la statistique et des études, à partir de l’application AJWIN renseignée par les bureaux d’aide juridictionnelle (BAJ).
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès au droit et à la justice Programme n° 101 205 -->
 
 Mode de calcul :
 
@@ -7431,7 +7241,6 @@ Rapport des demandes dématérialisées au total des demandes
 Le nouveau système d’information pour l’aide juridictionnelle, expérimenté depuis mars 2021, va connaître un déploiement progressif, ressort de cour d’appel par ressort de cour d’appel, à partir du second semestre de 2021. Dans ce contexte, et compte tenu des délais d’appropriation de cette nouvelle modalité de demande d’aide par les justiciables, il paraît raisonnable de penser que 15 % des demandes seront réalisées par voie dématérialisée en 2022. Ce taux devrait être nettement supérieur après 2022.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 1.3 – Part de la population à moins de 30 minutes d'un lieu d'accès au droit (LAD) par voie routière
 
@@ -7490,7 +7299,6 @@ Source des données :
 - pour l’activité des bureaux d’aide juridictionnelle : secrétariat général, sous-direction de la statistique et des études, à partir de l’application AJwin renseignée par les BAJ.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès au droit et à la justice Programme n° 101 207 -->
 
 Mode de calcul :
 
@@ -7539,7 +7347,6 @@ Cet indicateur met en rapport les deux grandeurs suivantes :
 Depuis plusieurs années, le taux de mise en recouvrement tendait à baisser, en particulier du fait de l’évolution des dépenses d’aide juridictionnelle qui, en raison de la revalorisation de l’unité de valeur (UV) servant au calcul de la rétribution des avocats ainsi que du relèvement du plafond d’admission à l’aide juridictionnelle, connaissaient une croissance plus rapide que celle des avances engendrées par des décisions antérieures à la revalorisation de l’UV et au relèvement du plafond. La crise sanitaire liée au covid-19 a accentué en 2020 la baisse de ce taux et entraînera mécaniquement sa remontée en 2021. Par ailleurs, le travail pédagogique accompli depuis 2020 par l’administration centrale du ministère de la justice auprès des juridictions (diffusion de guide, organisation de webinaire) pour améliorer l’efficacité du processus de mise en recouvrement contribuera à une hausse progressive du taux en 2022 afin de tendre vers la cible pour 2023.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -7579,7 +7386,6 @@ Mode de calcul :
 Premier et second sous-indicateurs : rapport des deux nombres.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès au droit et à la justice Programme n° 101 209 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -7588,7 +7394,6 @@ Le premier sous-indicateur, le taux de fréquentation des BAV, a augmenté forte
 Concernant le second sous-indicateur, la valeur observée en 2020 est inférieure à la prévision figurant dans le PAP pour 2020. Toutefois, la mise en place d’un site de bonnes pratiques, qui recense et valorise les modes innovants afin de favoriser leur généralisation, devrait impulser des transformations dans les juridictions et ainsi induire une amélioration de ce second sous-indicateur.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7621,7 +7426,6 @@ Concernant le second sous-indicateur, la valeur observée en 2020 est inférieur
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès au droit et à la justice Programme n° 101 211 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -7650,7 +7454,6 @@ Concernant le second sous-indicateur, la valeur observée en 2020 est inférieur
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p212-t226 pages=212 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -7667,7 +7470,6 @@ Concernant le second sous-indicateur, la valeur observée en 2020 est inférieur
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès au droit et à la justice Programme n° 101 213 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -7697,7 +7499,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p214-t150 pages=214 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -7720,7 +7521,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 215 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7762,7 +7562,6 @@ Le programme 101 ne comporte pas de crédits pour les dépenses de personnel (ti
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -7789,7 +7588,6 @@ Le programme 101 ne comporte pas de crédits pour les dépenses de personnel (ti
 Les CP 2022 et 2023 sur engagements antérieurs à 2022 concernent le numéro d'appel téléphonique « 116 006 » ouvert aux victimes et le dispositif de télé-assistance grave danger (TGD).
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 217 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7815,7 +7613,6 @@ Les sommes revenant aux auxiliaires de justice sont réglées sur production d�
 Le montant de la contribution de l’État à la rétribution des auxiliaires de justice est fixé par le décret n° 2020-1717 du 28 décembre 2020. Pour les avocats des justiciables, la contribution de l’État résulte du produit d’une unité de valeur par un coefficient (nombre d'unités de valeur) qui diffère selon la nature de la procédure. En cas d’aide partielle, la rétribution de l’avocat versée par l’État décroît avec les ressources du bénéficiaire de l’aide ; elle est complétée par des honoraires librement négociés entre l’avocat et le bénéficiaire de l’aide partielle. Pour les aides à l’intervention de l’avocat dans les autres cas prévus par la loi n° 91-647 du 10 juillet 1991 relative à l'aide juridique, la rétribution est fixée forfaitairement par le décret précité. Les sommes revenant aux experts et aux médiateurs sont fixées par ordonnance du magistrat taxateur (sous réserve d'un plafond dans le cas des médiateurs) au vu de la justification de l'exécution de leur mission. Les autres auxiliaires sont rétribués au forfait.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La loi du 10 juillet 1991 a dévolu aux barreaux la gestion des fonds versés par l’État pour rétribuer les avocats effectuant des missions d’aide juridictionnelle ou des missions relatives aux autres types d’intervention. L’État attribue à chaque barreau une dotation annuelle correspondant à la participation de ses membres. Cette dotation est versée à la caisse des règlements pécuniaires des avocats (CARPA) qui est placée près du barreau et qui règle les rétributions dues aux avocats prêtant leur concours aux bénéficiaires de l’aide juridictionnelle. Ce versement est effectué via l'union nationale des CARPA (UNCA) depuis le 1er janvier 2021.
 
@@ -7875,7 +7672,6 @@ Les dépenses d'intervention portent sur : 1 – les rétributions des avocats v
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 219 -->
 
 La prévision relative aux admissions en 2022 correspond à un retour à la tendance longue observée avant la crise sanitaire.
 
@@ -7926,7 +7722,6 @@ L’aide juridique prend en charge l’intervention de l’avocat au cours d’u
 L’État contribue aux autres frais de l’instance, telle la rétribution des autres auxiliaires (avocats au Conseil d’État et à la Cour de cassation, huissiers, experts, médiateurs, enquêteurs sociaux ou de personnalité, traducteurs, experts, autres). L’article 31 de la loi n° 91-647 du 10 juillet 1991 relative à l’aide juridique dispose que « l’avocat au Conseil d’État et à la Cour de cassation, le notaire, l’huissier de justice, le greffier titulaire de charge, le commissaire-priseur qui prêtent leur concours au bénéficiaire de l’aide juridictionnelle perçoivent une rétribution de l’État fixée selon des barèmes établis par décret en Conseil d’État ». Ces rétributions, qui n'ont pas été revalorisées depuis 1991, le seront en 2022. C'est pourquoi la dépense prévisionnelle pour 2022 est supérieure de 1,6 M€ aux crédits ouverts par la loi de finances initiale pour 2021.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 3 – CONTRACTUALISATION LOCALE AVEC LES BARREAUX (13,5 M€)
 
@@ -7960,7 +7755,6 @@ Dans un contexte où les demandes d’accès au droit se développent et concern
 - 101 conseils départementaux de l’accès au droit (CDAD), constitués en groupement d’intérêt public (GIP) : cette forme juridique permet le cofinancement par les autres membres de droit ou des membres associés (collectivités locales, professions juridiques, associations, etc.) ;
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 221 -->
 
 - un réseau judiciaire de proximité animé par les CDAD et constitué par 148 maisons de justice et du droit (MJD) depuis la création de la MJD de Marseille en janvier 2021.
 
@@ -7997,7 +7791,6 @@ Les dépenses d’intervention de l’action n° 02 concernent le soutien :
 3/ des associations nationales d’accès au droit.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 1 – Soutien des conseils départementaux d’accès au droit (CDAD) et des lieux d’accès au droit (10,48 M€ en AE et en CP)
 
@@ -8024,7 +7817,6 @@ Dans la continuité de l’accord cadre national France Services signé le 12 no
 Il est prévu de soutenir des associations spécialisées réalisant des actions d’envergure nationale qui excédent le champ de compétence local des CDAD, notamment en faveur des publics fragilisés (jeunes, personnes incarcérées, personnes handicapées, gens du voyage, étrangers, personnes exclues, etc.).
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 223 -->
 
 ### ACTION 5,9 %
 
@@ -8052,7 +7844,6 @@ Les crédits alloués en 2022 (40,28 M€) progressent de 8,23 M€ (+ 25,7 %
 Conformément à l’article 706-15-4 du code de procédure pénale introduit par l’article 26 de la loi n° 2014-896 du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales, le ministère de la justice a mis en place des bureaux d’aide aux victimes (BAV) qui sont actuellement ouverts au sein de chaque tribunal (TJ) et où des représentants d'une ou plusieurs associations d'aide aux victimes tiennent des permanences, dont certaines peuvent être spécifiques aux victimes mineures ou aux victimes de violences conjugales. Les BAV ont une mission d'information, d'aide et d'orientation de la victime tout au long de la procédure pénale et notamment au moment des audiences. Cependant, l’accompagnement des victimes ne saurait prendre fin une fois que la juridiction du premier degré a rendu sa décision. Pour éviter une rupture de la prise en charge des victimes d’infractions pénales, leur accompagnement lors des instances d’appel s’impose, en s’appuyant sur le BAV des TJ quand la cour d’appel est localisée au même endroit, ou sur d'autres dispositions dans le cas contraire.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Outre le numéro 116 006, service d’assistance téléphonique à destination des victimes, qui offre une première écoute et une orientation personnalisée vers une association d'aide aux victimes sur l'ensemble du territoire, 7 jours sur 7, de 9 à 19 heures, le programme continuera de financer d'autres dispositifs spécialisés comme le téléphone grave danger et l’évaluation des besoins particuliers de protection des victimes (EVVI).
 
@@ -8067,7 +7858,6 @@ S'agissant des victimes d'acte de terrorisme, l'instruction interministérielle 
 Enfin, le programme 101, aux côtés de cinq autres programmes budgétaires, soutient l'action du centre national de ressources et de résilience (CNRR). Mis en place par la DIAV, ce centre est chargé de recenser, de promouvoir et de diffuser les travaux de recherche, les savoirs et les pratiques en matière de prise en charge des victimes, notamment celles présentant un psycho-traumatisme, afin de développer des contenus de formation et des référentiels.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 225 -->
 
 <!-- tableau id=p225-t150 pages=225 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8123,7 +7913,6 @@ Le financement du suivi des victimes par les associations locales, en progressio
 - en développant au sein de chaque cour d'appel un dispositif pluridisciplinaire d'aide aux victimes en urgence, que ce soit sur les lieux des faits, à domicile, en hôpital ou dans les locaux de police (ce type de dépenses concerne aussi bien les victimes d'attentat que celles d'accident collectif, de violence conjugale, d'atteinte à l'intégrité physique ou d'un autre acte traumatisant) ;
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - en consolidant le réseau national de référents départementaux « actes de terrorisme », également mobilisables en cas d'accidents collectifs, et en étendant son champ de compétences (par mise en commun de pratiques, échanges d'expériences, développement de nouveaux partenariats, etc.) ;
 
@@ -8175,7 +7964,6 @@ Cette action tend, d’une part, à développer la résolution amiable des confl
 Les crédits de l’action sont uniquement des crédits d’intervention destinés essentiellement à soutenir un réseau d’associations locales sur lesquelles repose la mise en œuvre de cette politique publique. Fin 2020, ce réseau était composé de 121 associations gérant exclusivement un service de médiation familiale, 79 associations gérant exclusivement un espace de rencontre parent(s)/enfant(s) et 99 associations gérant les deux types d’activité.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 227 -->
 
 Les crédits d’intervention de l'action progressent de 27,2 % (+ 2,63 M€) par rapport à la LFI pour 2021.
 
@@ -8200,7 +7988,6 @@ La convention d’objectifs et de gestion liant l'État et la Caisse nationale d
 Les crédits prévus en 2022 permettront de poursuivre l’effort financier engagé depuis plusieurs années au profit des espaces de rencontre afin de faire face à la complexité croissante des prises en charge et d'enrayer l'allongement progressif des délais d'attente qu'entraîne la saturation des structures spécialisées.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p228-t151 pages=228 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8245,7 +8032,6 @@ Les dépenses ont une double finalité :
 ### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -8276,7 +8062,6 @@ Une part conséquente des financements a été consacrée jusqu’en 2021 au soc
 ### L’axe 2 sera en 2022 le principal destinataire des financements du PTN pour porter les grandes priorités ministérielles. A ce titre, la procédure pénale numérique (PPN) aura pour objectif en 2022 de construire une interconnexion avec les
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice PRÉSENTATION STRATÉGIQUE Programme n° 310 231 -->
 
 huissiers, mettre en place la gestion des scellés numériques et le collaboratif en phase d’enquête ou encore développer la signature qualifiée à distance. Au-delà du développement de ces nouvelles fonctionnalités, le déploiement de la PPN se poursuivra en 2022. Le système d’information de l’aide judiciaire (SIAJ) intégrera de nouvelles macro fonctionnalités à son périmètre tel que le traitement des recours et des retraits, la gestion du recouvrement, l’aide juridictionnelle aux personnes morales mais aussi l’aide à l’intervention de l’avocat et divorce par consentement mutuel. Par ailleurs, le SIAJ sera adapté pour prendre en compte les spécificités ultra-marines.
 
@@ -8297,7 +8082,6 @@ En cohérence avec la circulaire du 5 juin 2019 relative à la transformation de
 Par ailleurs, des évolutions d'organisation conduisent au regroupement des missions de communication au sein du secrétariat général. Le GIP Mission Recherche droit et justice (GIP MRDJ) verra son périmètre et ses missions élargis dans le cadre de la fusion avec l’Institut des hautes études sur la justice (IHEJ). Enfin, l’Agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC) intègrera le périmètre financier du programme en tant que nouvel opérateur de l’État.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -8318,7 +8102,6 @@ Par ailleurs, des évolutions d'organisation conduisent au regroupement des miss
 ### INDICATEUR 1.7 Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 233 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8357,7 +8140,6 @@ S'agissant d'un nouvel indicateur, il n'y a pas eu de prévision au PAP 2021. La
 La cible retenue pour cet indicateur en 2023 est fixée à 147 kWh/m².
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 1.2 – Respect des coûts et des délais des grands projets immobiliers
 
@@ -8450,7 +8232,6 @@ en mois
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 235 -->
 
 <!-- tableau id=p235-t120 pages=235 -->
 |  | Coût prévisionnel € TTC (1) | Coût révisé € TTC (2) | [ (2) - (1) ] / (1) | Durée prévisionnelle en mois (3) | Durée révisée en mois (4) | [ (4) - (3) ] / (3) |
@@ -8528,7 +8309,6 @@ en mois
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 <!-- tableau id=p236-t114 pages=236 -->
 |  | Coût prévisionnel € TTC (1) | Coût révisé € TTC (2) | [ (2) - (1) ] / (1) | Durée prévisionnell e en mois (3) | Durée révisée en mois (4) | [ (4) - (3) ] / (3) |
@@ -8576,7 +8356,6 @@ La prévision passe de 11,41% à 11,82%.
 Les opérations de Bordeaux-Gradignan (ajournement des études PRO visant à garantir une meilleure qualité du projet), CFS/CFC (ajustement des plannings), Lille-Loos (problème lié à l’usine SEVESO), Nîmes (ajustement planning suite aux modifications de la première phase de travaux) et SAS Orléans (blocage du projet par la métropole) accusent des retards calendaires.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 237 -->
 
 Liste des projets concernés pour 2022
 
@@ -8650,7 +8429,6 @@ Le taux d’écart calendaire agrégé évoluera principalement du fait de l’a
 Il sera toutefois compensé de manière mécanique par l’évolution du périmètre de calcul et de la sortie des opérations de Mont-de-Marsan et Aix-Carnot qui accusaient un retard calendaire.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 - Opérations pénitentiaires :
 
@@ -8706,7 +8484,6 @@ Afin de permettre la comparaison avec les valeurs « 2021 Prévision PAP 2021 »
 Les valeurs « 2022 Prévisions » ont, elles, été calculées pour les grands projets informatiques suivants : Astrea, ATIGIP360, SITENJ, Cassiopée V2, NED, Portalis, PPN et SIAJ. Une description détaillée de ces projets est de leur périmètre est incluse dans la partie «  Grands projets informatiques ». Cette modification de la liste des projets retenus a été effectuée notamment afin de correspondre aux priorités définies par le ministre à la fin de l’année 2020 (voir introduction de la partie « Grands projets informatiques »).
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 239 -->
 
 <!-- tableau id=p239-t124 pages=239 -->
 - **Titre** : Par ailleurs, la démarche évolue sur le PAP 2022 en définissant pour chaque grand projet informatique un périmètre limité par des jalons précis :
@@ -8774,7 +8551,6 @@ Afin d’éviter ce biais dans l’analyse, nous définissons ces jalons et leur
 A noter également que la quasi-totalité des jalons devraient être atteints en 2023 (à l’exception de celui retenu pour le projet Portalis).
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR transversal *
 
@@ -8846,7 +8622,6 @@ L’indicateur est basé sur un débit programmé et la qualité de service pré
 Par ailleurs, la cible de cet indicateur suivant les besoins des sites, elle peut être amenée à évoluer (le plus souvent à la hausse) au fil des années.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 241 -->
 
 L’usage de l’informatique (centralisation des applications, dématérialisation croissante, recours à la visioconférence…) va croissant et devrait poursuivre son évolution ascendante et générer des besoins de débits réseaux toujours plus conséquents. Certains besoins ne peuvent pas être intégralement anticipés et une évolution de la cible devra intervenir pour prendre en compte ces besoins.
 
@@ -8903,7 +8678,6 @@ Sur l’ensemble de l’activité support, le taux de résolution des sollicitat
 De même, le taux obtenu en 2020 (40%) est nettement inférieur à la prévision qui avait été faite dans le PAP 2021 (50%).
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 En effet, une dégradation du niveau de service a eu lieu en 2020 et est en cours de correction sur 2021. Elle s’explique par les événements suivants :·
 
@@ -8952,7 +8726,6 @@ Mode de calcul :  le ratio s’obtient par le rapport des effectifs gérants sur
 La poursuite des créations d'emplois au sein du programme 310 et des autres programmes de l'administration centrale conduit à une augmentation nécessaire des effectifs du service des ressources humaines.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage de la politique de la justice Programme n° 310 243 -->
 
 La prévision 2022 de l'efficience de la gestion des ressources humaines à hauteur de 2,55% prend en compte ces éléments et reste dans la perspective de la cible 2023 fixée à 2,5%.
 
@@ -9005,7 +8778,6 @@ Cette baisse du taux d’emploi légal des BOETH s’explique par :
 En parallèle, le ministère de la justice a consolidé son système d’information des ressources humaines afin de fiabiliser ces déclarations. L’objectif pour l’année 2022, est d’atteindre, à nouveau, un taux d’emploi légal de 6% pour le ministère de la justice et pour tous les programmes dès 2023.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9040,7 +8812,6 @@ En parallèle, le ministère de la justice a consolidé son système d’informa
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage de la politique de la justice Programme n° 310 245 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -9073,7 +8844,6 @@ En parallèle, le ministère de la justice a consolidé son système d’informa
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p246-t226 pages=246 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -9096,7 +8866,6 @@ En parallèle, le ministère de la justice a consolidé son système d’informa
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 247 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9137,7 +8906,6 @@ Les crédits hors titre 2 s'élèvent à 419,16 M€ en AE et 438,36 M€ en C
 La mise en place d'une nouvelle organisation des fonctions communication au sein du ministère de la justice vise à renforcer la stratégie de communication ministérielle dans une logique de transversalité entre programmes, de cohérence et de visibilité du ministère. Elle vise à consolider une communication davantage ministérielle en regroupant les communicants actuels à la délégation à l'information et à la communication (DICOM) du secrétariat général, conformément à l'esprit de la réforme engagé en 2017 qui positionne le secrétariat général comme garant de la cohérence d’ensemble des actions supports de l’administration. Cette réorganisation de la fonction communication se traduit par le transfert des moyens dédiés à cette fonction au sein des programmes Administration pénitentiaire (P107), Justice judicaire (P166) et Protection judiciaire de la jeunesse (P182) vers le programme Conduite et pilotage de la politique de la justice (P310).
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### L'intégration de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC)
 
@@ -9176,7 +8944,6 @@ Elle vise à consolider une communication davantage ministérielle en regroupant
 Dans cet objectif, afin de renforcer l'actuelle délégation à l'information et à la communication du secrétariat général, il est prévu le transfert de 17 ETP dès le 1er janvier 2022 en provenance des directions DSJ, DAP et DPJJ (918 562 € en HCAS et 99 251 € en CAS, d'où un total de 1 017 813 €).
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 249 -->
 
 À ce titre :
 
@@ -9228,7 +8995,6 @@ La répartition des 2 616 ETPT s’établit comme suit :
 - 21 % de personnels de catégorie C, administratifs et techniques.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p250-t150 pages=250 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -9277,7 +9043,6 @@ Ainsi, parmi les 250 arrivées dans la catégorie « personnels d’encadrement
 Le chiffrage de l'atterrissage 2022 en ETP prend en compte les 30 créations et le solde des transferts (+16) mais exclut le nombre d'apprentis (60).
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 251 -->
 
 <!-- tableau id=p251-t136 pages=251 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -9321,7 +9086,6 @@ Pilotage de la politique des compétences: Dans le calcul des effectifs consacr
 Effectifs gérés:  Les effectifs sont conformes au plafond d'autorisation d'emplois. 64,92% des agents sont uniquement gérés par le P310 et 33,31% des agents sont partiellement gérés par le P310 d'où un total de 98,23%. 1,77% des agents sont gérés hors plafond d'emplois.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p252-t136 pages=252 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -9381,7 +9145,6 @@ Le montant prévu des allocations de retour à l'emploi (ARE) s'établit à 1 00
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 253 -->
 
 La ligne « Autres » (-1,43 M€) de la rubrique « débasage des dépenses au profil atypique » comprend le débasage des dépenses de l'année 2021 :
 
@@ -9464,7 +9227,6 @@ Le taux de GVT positif est estimé à 1,95 % ce qui représente 1,02 M€, soit
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p254-t402 pages=254 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -9483,7 +9245,6 @@ Le taux de GVT positif est estimé à 1,95 % ce qui représente 1,02 M€, soit
 L'action sociale en faveur du personnel du ministère de la Justice (35,14  M€ en crédits hors-titre 2) est retracée par l'action 10 du programme 310. Depuis 2019, la médecine de prévention est intégrée dans la catégorie "Prévention/secours". Par ailleurs, la catégorie "Autres" intègre les crédits pour l'action en faveur des personnes en situation de handicap (hors participation du fonds pour l'insertion des personnes handicapées dans la fonction publique). Enfin, la catégorie "Famille, vacance" comprend les dépenses liées aux séjours des familles et enfants ainsi que celles liées à la politique en faveur de la petite enfance (CESU et places en crèches).
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 255 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -9530,7 +9291,6 @@ Enfin, l'augmentation du coût de l'entretien courant de 3,5 M€ en 2021 à 4,
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Précisions méthodologiques :
 
@@ -9561,7 +9321,6 @@ Si d’un point de vue structurel 2022 permettra de bénéficier pleinement des 
 Source des données :  secrétariat général, service du numérique (SNUM).
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 257 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -9600,7 +9359,6 @@ L’extension de cette plateforme au Travail Non Rémunéré (TNR) et au placeme
 - IPRO360° pour le volet insertion professionnelle des personnes placées sous-main de justice (formation professionnelle, travail en détention, accompagnement vers l’emploi), qui permettra d’attirer des nouveaux partenaires économiques en détention grâce à une cartographie des activités implantables et des locaux disponibles.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Elle offrira également à la personne détenue et aux professionnels la possibilité de visualiser en temps réel l’offre d’activité professionnelle afin de demander une affectation sur un poste ou un transfert vers un autre établissement pénitentiaire. Enfin, la gestion du dossier professionnel de la personne suivie sera entièrement dématérialisée. Cette dernière disposera d’applications de recherche d’offres d’activité, de formation et d’emploi à la sortie de détention par le biais de cette plateforme.
 
@@ -9657,7 +9415,6 @@ Ces jalons sont ceux retenus pour le calcul des coûts et durée figurant ci-des
 Le projet est en cours de développement. Aucun gain constatable n'est recensé puisque le SI n'est pas encore livré et opérationnel.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 259 -->
 
 ### NUMERIQUE EN DETENTION (NED)
 
@@ -9715,7 +9472,6 @@ Les coûts décrits dans le tableau ci-après n'incluent que les coûts support�
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p260-t130 pages=260 -->
 - **Titre** : Évolution du coût et de la durée
@@ -9771,7 +9527,6 @@ Les gains attendus sont de nature à améliorer le travail des personnels de l�
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 261 -->
 
 ### PORTALIS - PROCEDURE CIVILE NUMERIQUE (PCN)
 
@@ -9835,7 +9590,6 @@ Dans un second temps, Portalis se concentre sur les applications destinées aux 
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p262-t130 pages=262 -->
 - **Titre** : Évolution du coût et de la durée
@@ -9899,7 +9653,6 @@ En 2022, l’objectif est de développer et mettre en service :
 - Une fonctionnalité de signature qualifiée à distance
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 263 -->
 
 <!-- tableau id=p263-t170 pages=263 -->
 - **Titre** : Ces jalons sont ceux retenus pour le calcul des coûts et durée figurant ci-dessous et ceux sur lesquels les indicateurs « Respect des coûts et des délais des grands projets informatiques » sont basés.
@@ -9950,7 +9703,6 @@ Des économies sur le programme 166 découlant de la procédure pénale numériq
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p264-t130 pages=264 -->
 - **Titre** : Évolution du coût et de la durée
@@ -10014,7 +9766,6 @@ Une expérimentation des portails est en cours dans les tribunaux du ressort des
 Ces jalons sont ceux retenus pour le calcul des coûts et durée figurant ci-dessous et ceux sur lesquels les indicateurs « Respect des coûts et des délais des grands projets informatiques » sont basés.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 265 -->
 
 <!-- tableau id=p265-t130 pages=265 -->
 | Année de lancement du projet | 2020 |
@@ -10069,7 +9820,6 @@ D’autre part, le service d’interception adaptée aux particularités de la z
 Enfin, les modifications sur la PNIJ actuelle se poursuivront dans le but d’améliorer son fonctionnement, son ergonomie, sa connectivité, et pour intégrer les nécessaires évolutions technologiques, notamment dans le domaine des télécommunications. L’accès en mobilité à la plateforme sera grandement amélioré par l’ouverture d’une interface optimisée pour l’usage sur les smartphones sécurisés des enquêteurs.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p266-t130 pages=266 -->
 | Année de lancement du projet | 2018 |
@@ -10123,7 +9873,6 @@ En 2022, la nouvelle plateforme d’interception de la zone Pacifique permettra 
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 267 -->
 
 <!-- tableau id=p267-t130 pages=267 -->
 - **Titre** : Évolution du coût et de la durée
@@ -10164,7 +9913,6 @@ Le coût total d'acquisition du bâtiment est de 241,5 M€ et se décompose co
 - 5 M€ correspondant à un complément d'avance preneur.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -10193,7 +9941,6 @@ Le coût total d'acquisition du bâtiment est de 241,5 M€ et se décompose co
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 269 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -10239,7 +9986,6 @@ DEPENSES D'INTERVENTION
 Ce poste de dépense recouvre le soutien financier du garde des sceaux aux associations par l'allocation de subventions pour les actions de portée nationale, en lien avec les activités et politiques publiques portée par le ministère de la justice. Le montant des crédits d’intervention augmente au PLF 2022 (+0,11 M€) pour prendre en compte l’actualisation de la convention de cofinancement de la fondation du Camp des milles.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 4,5 %
 
@@ -10286,7 +10032,6 @@ Cette action regroupe les fonctions d’inspection générale et d’évaluation
 Outre la direction des affaires civiles et du sceau (DACS) et la direction des affaires criminelles et des grâces (DACG), placées directement sous l’autorité du garde des sceaux, deux services concourent à la réalisation de cette action  : l'inspection générale de la justice (IGJ), d’une part, et la sous-direction de la statistique et des études (SDSE) du service de l'expertise et de la modernisation auprès du secrétariat général d’autre part.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 271 -->
 
 L'activité de recherche est menée, en lien avec le Centre national de la recherche scientifique (CNRS), par plusieurs organismes attributaires de subventions dont le groupement d'intérêt public « Mission de recherche droit et justice » (GIP MRDJ) opérateur de l’État à ce titre. En 2022, cet opérateur voit son périmètre et ses missions élargies dans le cadre de la fusion avec l’Institut des hautes études sur la justice (IHEJ)  : cette nouvelle structure devrait permettre de développer l’activité de recherche du ministère en identifiant de nouveaux partenaires afin d’effectuer une recherche innovante de haut niveau scientifique et constater un gain qualitatif.
 
@@ -10326,7 +10071,6 @@ Les dépenses d’intervention regroupent l’essentiel des crédits alloués au
 - des projets européens mis en œuvre par la délégation aux affaires européennes et internationales (DAEI) ainsi que les financements relatifs à l'organisation de la coopération européenne dans le cadre des appels à projets de la Commission européenne. Ces projets ont pour finalité la création d’un espace commun aux États membres, destiné notamment à développer la coopération judiciaire relative à la lutte anti-terroriste ;
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - des cotisations et contributions obligatoires du ministère aux organismes internationaux dont la Conférence de La Haye de droit international privé (CODIP) et l’Institut international pour l’unification du droit privé (UNIDROIT) ;
 
@@ -10371,7 +10115,6 @@ Les personnels de l’action 4 représentent 1136 ETPT.
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 273 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -10414,7 +10157,6 @@ Les opérations programmées pour un montant global de 12,1M€ en AE et 6 M€
 - L’achèvement de la phase 1 des équipements portant sur le site d'archives de Russy-Bémont ;
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - La poursuite des travaux du site Olympe de Gouges notamment concernant la sécurisation.
 
@@ -10466,7 +10208,6 @@ Le nombre d'emplois sur l'action 9 prévu pour 2022 est de 602 ETPT.
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 275 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -10501,7 +10242,6 @@ Le maintien en condition opérationnelle et de sécurité (MCO/MCS) des applicat
 Ainsi, le bon fonctionnement du socle technique est un préalable au maintien des services à l’utilisateur. De plus, le MCO/MCS comprend, outre les services indispensables aux applications (éditique, annuaire…), le bon fonctionnement des services comme la messagerie, le collaboratif (Skype), la téléphonie sécurisée (TMSI/HERMES).
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’hébergement applicatif prend aussi en compte le renouvellement de matériel quand il s’agit de renouvellement de matériel sans évolution de périmètre.  Un ensemble de prestations de services pour faire vivre les composants mutualisés sont aussi inclus dans les montants indiqués.
 
@@ -10540,7 +10280,6 @@ La maintenance applicative est liée à l’activité des projets métiers. L’
 - De l’actualité règlementaire et législative.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 277 -->
 
 Toutefois, la multitude des applications permettent de lisser une activité annuelle constante avec des pics d’activités pour les applications majeures sur les périodes juin/juillet – novembre/décembre.
 
@@ -10579,7 +10318,6 @@ Cette politique des éditeurs doit surtout être vue comme le déclencheur d’u
 Les dépenses d’investissement concernent principalement les dépenses pour immobilisations incorporelles des grands projets informatiques, et des achats de matériels permettant de mettre à niveau technique les infrastructures critiques telles que les centres de production et le réseau. Elles incluent également les opérations de maintenance évolutive sur les « petites » applications, ainsi que les dépenses d’assistance à maîtrise d’ouvrage ou à maîtrise d’œuvre ne se rattachant pas directement à l’un des grands projets.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 1) Services applicatifs
 
@@ -10624,7 +10362,6 @@ L’infocentre Pilotage HARmonisé pour l'Organisation des Services (PHAROS), qu
 Des chantiers portant sur le pilotage de l’instruction, des Cours d’Appel et de la justice des mineurs sont en cours en 2021 et devraient s'achever en 2022.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 279 -->
 
 ### 2) Services mutualisés
 
@@ -10669,7 +10406,6 @@ Description du projet
 Le projet ASTREA (Application de Stockage, de Traitement et de REstitution des Antécédents judiciaires) correspond à la refonte du système d'information du Casier Judiciaire National (applications NCJv2 casier judiciaire des personnes physiques) et du CJPM (casier judiciaire personnes morales) développé aux du début des années 1990. Leur obsolescence est très avancée et porte un risque de rupture sévère du service du Casier Judiciaire National. Il convient également de mettre en œuvre l’interconnexion avec les casiers judiciaires européens (enregistrement des condamnations pénales et de certaines décisions judiciaires, gestion de ces données conformément aux règles légales, délivrance des bulletins de casier judiciaire concernant les personnes physiques et les personnes morales).
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Cette refonte est une opportunité de transformation numérique afin d’offrir aux usagers la possibilité de demander et de recevoir leurs bulletins de manière dématérialisée.
 
@@ -10728,7 +10464,6 @@ Cassiopée est le système informatique permettant aux juridictions la mise en �
 Il permet l’enregistrement d'informations relatives aux plaintes et dénonciations reçues par les magistrats, dans le cadre de procédures judiciaires (gestion des audiences, élaboration des décisions des juridictions de jugement, gestion des voies de recours et des recours en grâce, gestion des requêtes, gestion des scellés et des objets en gardiennage, gestion de l’exécution des peines, gestion des agendas, archivage électronique..), afin d’améliorer le délai de traitement des procédures, et d’assurer l’information des victimes. Système conçu pour être communicant, il permet la réception et l’envoi de données structurées avec de nombreux partenaires internes (Casier Judiciaire National, Portalis) et externes au ministère de la justice (ministère de l’intérieur, ministère des finances).
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 281 -->
 
 Il concerne également les procédures relevant du juge des libertés et de la détention.
 
@@ -10780,7 +10515,6 @@ Les crédits afférents à cette action concernent les crédits d’action socia
 L’augmentation de ces crédits par rapport à 2021 concerne en majeure partie l’action sociale (restauration, logement, petite enfance, …) mais également la médecine de prévention et la formation professionnelle.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p282-t173 pages=282 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10831,7 +10565,6 @@ La politique de la petite enfance constitue un des volets de la stratégie minis
 - une aide à la parentalité sous la forme d’un chèque emploi service universel (CESU) totalement préfinancée. Ces CESU s’articulent autour de deux types de prestations : les CESU horaires atypiques (0-6 ans) et les CESU activités périscolaires (6-12 ans) pour lesquels le montant d’aide a été augmenté de 50€.
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 283 -->
 
 - L’accompagnement des orphelins du ministère de la justice
 
@@ -10870,7 +10603,6 @@ Cette activité est principalement dédiée au financement de conventions passé
 En 2022, les moyens consacrés à la formation s’élèvent à 2 M€ sur le titre 3.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’année 2022 verra le ministère de la justice mettre en place son deuxième schéma directeur pluriannuel de formation. L’enveloppe budgétaire consacrée à la formation du secrétariat général permettra de renforcer les actions de formation notamment dans les domaines suivants :
 
@@ -10887,7 +10619,6 @@ L’année 2022 verra le ministère de la justice mettre en place son deuxième 
 Le budget doit permettre également au ministère de la justice de répondre à de nouveaux besoins comme l’adhésion à la plate-forme de formation à distance Mentor  dès le début d’année 2022, avec notamment la montée en compétences des formateurs de l’ensemble des directions et des écoles dans le domaine de l’ingénierie de formation et de l’ingénierie pédagogique. Il s’agit également de mettre en place des modules de formation hybrides dans les thématiques transverses utiles aux corps communs comme aux corps spécifiques du ministère de la justice. Il largement il sera fait appel à des prestataires extérieurs spécialisés dans la création de modules de formation clefs en mains dans des modalités innovantes comme les serious game et les simulations. La finalité est de préparer le ministère de la justice à développer davantage les formations digitales sous différentes modalités pédagogiques. Ce besoin est devenu d’autant plus aigu avec le contexte de la crise sanitaire, le développement du télétravail et l’augmentation des demandes de formation à distance.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 285 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -10933,7 +10664,6 @@ Les principaux éléments concernant le PLF 2022 sont :
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p286-t168 pages=286 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -10963,7 +10693,6 @@ Le total des ETPT sous plafond évolue en PLF 2022, à hauteur de 187 (+5), de l
 Le schéma d'emplois des opérateurs du programme est nul en 2022.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 287 -->
 
 ## OPÉRATEURS
 
@@ -11010,7 +10739,6 @@ L'AGRASC est devenue en 10 un acteur reconnu et incontournable du dispositif de 
 Le décret du 1er février 2011 relatif à l’Agence de gestion et de recouvrement des avoirs saisis et confisqués pose les principes de gouvernance et de pilotage stratégique de l’agence. Ils peuvent être ainsi résumés :
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLF 2022 -->
 
 S’agissant du conseil d’administration  : Article R.54-3 « Le conseil d’administration règle par ses délibérations les affaires de l’établissement. Il délibère notamment sur :
 
@@ -11057,7 +10785,6 @@ Les perspectives 2022 de l’agence sont les suivantes :
 Sans objet.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 289 -->
 
 <!-- tableau id=p289-t150 pages=289 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -11106,7 +10833,6 @@ L'APIJ a pour mission, pour le compte du ministère de la justice et de ses éta
 - d'assurer la réalisation d'opérations de construction ou de réhabilitation ;
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLF 2022 -->
 
 - de mener à bien toute mission d'assistance dans le domaine de la gestion et de la valorisation du patrimoine immobilier.
 
@@ -11151,7 +10877,6 @@ Dans le domaines judiciaires, 3 nouveaux concours doivent être lancés, 7 proje
 En plus des opérations dont elle a la charge au titre des programmes 107, 166 et 182, l’agence s’est vu confier le pilotage de 3 opérations au titre du plan de relance :
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 291 -->
 
 - des travaux d’isolation thermique et de de désamiantage de l’ex centre des jeunes détenus de Fleury-Mérogis ont été retenus pour 5M€TTC. Ils ont démarré au 1er semestre 2021 pour s’achever fin202.
 
@@ -11196,7 +10921,6 @@ Il est prévu un transfert de +1 ETPT à l'APIJ à partir des effectifs ministé
 Le schéma d'emplois 2022 de l'opérateur est nul (0 ETP).
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLF 2022 -->
 
 ### MISSION DE RECHERCHE "DROIT ET JUSTICE"
 
@@ -11248,7 +10972,6 @@ Pour 2022, il s'agira d'assurer l'opérationnalité de la nouvelle structure et 
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2022 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 293 -->
 
 La SCSP de la Mission de recherche "Droit et Justice" (MRDJ) fait l'objet d'une hausse de 600 k€ dans le cadre de son rapprochement avec l'Institut des hautes études sur la justice (IHEJ) au 1er janvier 2022.
 
@@ -11280,7 +11003,6 @@ Le plafond d'emplois de la MRDJ fait en 2022 l'objet  d'une mesure de périmèt
 ### MINISTRE CONCERNÉ : ERIC DUPOND-MORETTI, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -11313,7 +11035,6 @@ Ces dernières années ont fait apparaître la nécessité d’assurer une plus 
 Depuis la réforme constitutionnelle de 2008, le Conseil peut être directement saisi par un justiciable. L’examen des plaintes est assuré par des commissions d’admission des requêtes internes au Conseil, chargées de se prononcer sur leur recevabilité. Cette mission requiert une mobilisation importante de ressources, 307 requêtes des justiciables ayant été enregistrées en 2020. Une part significative des saisines fait apparaître la méconnaissance du dispositif par les justiciables. Il s'ensuit un fort taux de rejet. Seules 9 plaintes ont ainsi été déclarées recevables durant la période de référence. Aucune plainte n’a donné lieu à renvoi devant l’une des formations disciplinaires du Conseil.
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Conseil supérieur de la magistrature Programme n° 335 297 -->
 
 Ce phénomène démontre la nécessité d’une meilleure information du public, afin de limiter les erreurs manifestes d’orientation. La refonte des outils de communication du Conseil entend répondre à ce besoin.
 
@@ -11340,7 +11061,6 @@ Le Conseil veille enfin à communiquer sur l'exercice de ses missions et donner 
 ### INDICATEUR 1.1 Délai utile d'examen des propositions de nomination du garde des Sceaux
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Conseil supérieur de la magistrature Programme n° 335 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11374,7 +11094,6 @@ Précisions méthodologiques
 L’indicateur retenu traduit la durée moyenne en jours d’examen par le Conseil supérieur de la magistrature des propositions de nomination formulées par le garde des Sceaux. Il tient compte du temps nécessaire à l’instruction des dossiers par les rapporteurs, à leur examen par la formation compétente, à la conduite éventuelle d’auditions et à la restitution des avis au ministre ou à ses services. Il intègre le délai réglementaire de huit jours requis pour la fixation de l’ordre du jour de la séance au cours de laquelle le Conseil rend son avis.
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil supérieur de la magistrature Programme n° 335 299 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -11389,7 +11108,6 @@ Ces valeurs, légèrement supérieures à celles de l’année précédente, son
 Compte tenu de ces éléments plus conjoncturels que structurels, le délai d’examen des propositions de nomination devrait diminuer.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -11414,7 +11132,6 @@ Compte tenu de ces éléments plus conjoncturels que structurels, le délai d’
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil supérieur de la magistrature Programme n° 335 301 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -11437,7 +11154,6 @@ Compte tenu de ces éléments plus conjoncturels que structurels, le délai d’
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p302-t226 pages=302 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -11454,7 +11170,6 @@ Compte tenu de ces éléments plus conjoncturels que structurels, le délai d’
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 303 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -11490,7 +11205,6 @@ Un ajustement est prévu entre les plafonds d’emplois des catégories C « ad
 Cet ajustement permettra d’asseoir, sur un emploi de catégorie C resté vacant, le poste de l’informaticien-webmestre recruté en mai 2021 sous le statut de contractuel de catégorie B.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -11543,7 +11257,6 @@ Cet ajustement permettra d’asseoir, sur un emploi de catégorie C resté vacan
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 305 -->
 
 Les crédits prévus pour 2022 correspondent aux besoins nécessaires à couvrir la rémunération des membres du Conseil supérieur de la magistrature, fixée par le décret n° 2011-2061 du 30 décembre 2011 modifiant le décret n° 95-735 du 10 mai 1995 ainsi que celle des effectifs du secrétariat général.
 
@@ -11585,7 +11298,6 @@ Le différentiel constaté entre le PLF 2022 et la LFI 2021 (- 167 082€) s'exp
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -11612,7 +11324,6 @@ Le différentiel constaté entre le PLF 2022 et la LFI 2021 (- 167 082€) s'exp
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 307 -->
 
 Le montant des engagements non couverts par des paiements au 31 décembre 2021 devrait s’élever à : 531 614 euros. Leur couverture en crédits de paiement s’échelonnera de 2022 à 2024 ainsi qu’il suit :
 
@@ -11665,7 +11376,6 @@ Le montant des engagements non couverts par des paiements au 31 décembre 2021 d
 - CP 2024 : 167 euros, correspondant à la location de la machine à affranchir pour les derniers mois avant renouvellement du marché interministériel (janvier à juillet 2024).
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les engagements nouveaux de l’année 2022, qui ne seront pas couverts par des crédits de paiement au 31 décembre 2022, sont estimés à 9 082 702 euros.
 
@@ -11708,7 +11418,6 @@ En dehors du renouvellement du bail, les engagements pluriannuels nouveaux à r�
 - formation en anglais de Madame la Première présidente et Monsieur le Procureur général : restes à payer 2022 évalués à 3 850€, à couvrir par des crédits de paiement 2023 (engagement à hauteur de 6 050€ pour une période de 11 mois, de septembre 2022 à juillet 2023).
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 309 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -11754,7 +11463,6 @@ Des négociations sont actuellement en cours en vue du renouvellement de ce bail
 Sur consignes de la Direction des Finances Publiques (Service régional de la politique Immobilière de l'État), le nouveau bail sera engagé pour une durée ferme de 9 années, qu’il s’agisse d’un renouvellement ou d’une nouvelle prise à bail.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le montant des crédits nécessaires pour couvrir cet engagement est à ce stade encore estimatif. L’hypothèse d’un coût hors taxe au m² de 600€/m² a été retenue par les différents intervenants. Sur cette base, l’engagement peut être évalué à près de 9 640 000 euros.
 
@@ -11793,7 +11501,6 @@ Les prévisions 2022 s’élèvent à 421 000 euros en autorisations d’engagem
 Il correspond aux dépenses relatives à l’exercice des missions d’information conduites dans les cours d’appel, aux actions de coopération internationale, et au remboursement des frais engagés par les membres pour se rendre chaque semaine aux séances du Conseil.
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 311 -->
 
 Ces dépenses ayant été particulièrement impactées par la crise sanitaire, les prévisions ont été établies sur l’hypothèse d’un retour à une pleine activité en 2022.
 
@@ -11826,7 +11533,6 @@ Elles correspondent aux postes suivants :
 - Entretien et réparation de matériel : 40 000 euros en AE et 11 000 en CP. En 2022 devront être renouvelés les engagements relatifs aux contrats de location maintenance des 7 copieurs du Conseil. Ces engagements s’effectueront dans le cadre du marché interministériel « Solutions Impressions ». Par ailleurs ont été prévus les coûts de dépassement des forfaits copies ainsi que des réparations hors forfaits éventuels.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Location de matériel mobilier : 5 000 euros en AE et CP, correspondant à l’engagement relatif à la location d’une fontaine à eau, ainsi qu’à la location de matériels et mobiliers à l’occasion de manifestations comme la conférence de presse de présentation du rapport d’activité ;
 

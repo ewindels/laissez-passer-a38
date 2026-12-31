@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -35,7 +34,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 3 -->
 
 # Mission
 
@@ -52,7 +50,6 @@ errata: []
 ## Programme 122 – Concours spécifiques et administration
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 5 -->
 
 ## SOMMAIRE
 
@@ -77,7 +74,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 7 -->
 
 # Synthèse
 
@@ -102,7 +98,6 @@ La mission présente un caractère atypique à plusieurs égards. Les dépenses 
 Pour les mêmes raisons, la démarche de performance se trouve d’application limitée. Elle n’a de signification que pour un quart des crédits. Parmi les deux indicateurs choisis comme le plus représentatifs de la mission, un seul se rattache pleinement à celle-ci. Le second, qui est issu des indicateurs présentés en annexe du projet annuel de performance et consacrés aux prélèvements sur recettes, ne mesure pas une performance de gestion mais la mise en œuvre de mécanismes de péréquation définis par la loi.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 #### 3 - Une mise en œuvre insuffisante des recommandations de la Cour
 
@@ -121,7 +116,6 @@ Seule une faible partie des crédits de la mission se trouve couverte par le dis
 Indépendamment des problématiques de performance, l’information budgétaire doit encore être développée notamment en ce qui concerne la ligne « subventions pour travaux divers d’intérêt local » du programme 122 Concours spécifiques et administration.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 9 -->
 
 ##### ___________ PRINCIPALES RECOMMANDATIONS __________
 
@@ -136,7 +130,6 @@ Recommandation 3 : Adapter la régulation budgétaire à l’application du code
 Recommandation 4 : Prendre les dispositions pour payer les dettes exigibles avant la fin de la gestion.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 11 -->
 
 # Introduction
 
@@ -153,7 +146,6 @@ Les crédits de la mission ne représentent qu’une faible part des flux financ
 Les dotations budgétaires de la mission font partie de l’enveloppe des concours de l’Etat en faveur des collectivités locales dont les montants sont stabilisés en valeur et à périmètre constant sur la période 2011-2013, au titre de la contribution à l’effort national de redressement des finances publiques.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## I - LA PROGRAMMATION ET L’EXECUTION
 
@@ -190,7 +182,6 @@ Les données figurant dans les tableaux ci-dessous sont issues du système d’i
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 13 -->
 
 <!-- tableau id=p013-t173 pages=13 -->
 | Programmes communes | LFI | Crédits ouverts (a) | Dépenses nettes (b) |
@@ -222,7 +213,6 @@ Par rapport à l’exécution 2010, les AE consommées ont diminué de 4,1 % pou
 Les crédits de la mission sont des dépenses d’intervention (titre 6) dans leur grande majorité. Ils correspondent de façon prépondérante à des dotations de fonctionnement compte tenu de la part de la DGD (56 % des crédits de la mission). La DETR, la dotation globale d’équipement des départements et la dotation de développement urbain (DDU), qui représentent l’essentiel des dotations d’investissement, correspondent à un tiers des crédits de la mission.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 En ce qui concerne le programme 119, seules la DETR et la DDU sont gérées en « AE≠CP ». Pour le programme 120, la totalité des crédits (DGD et dotation globale d’équipement des départements) est gérée en « AE =CP ». Il en va de même pour le programme 121 dont les crédits ne portent que sur la dotation de décentralisation des régions, de la collectivité territoriale de Corse et du syndicat des transports d’Ile-de-France (STIF).
 
@@ -237,7 +227,6 @@ Par le passé, la détermination statistique des ouvertures de CP avait été d�
 [^1]: 1 Les autres moyens de la DGCL, notamment les crédits de rémunération de ses personnels, sont imputés sur le programme 216 Conduite et pilotage des politiques de l’intérieur de la mission Administration générale et territoriale de l’Etat.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 15 -->
 
 En ce qui concerne la DDU, dotée de 50 M€ en AE et en CP sur toute la durée du triennal 2011-2013, la programmation des ouvertures de CP pour couvrir les engagements est plus incertaine. Créée en 2009, cette dotation, qui permet de subventionner des projets de fonctionnement aussi bien que d’investissement, n’est pas associée à un modèle de prévision des consommations de crédits. A défaut, l’administration applique les taux de consommation observés pour la DETR. Cette solution est sans doute acceptable pour les opérations d’investissement qui sont régies suivant des délais fixés par le code général des collectivités territoriales identiques à ceux de la DETR. Toutefois, la variation de la part du fonctionnement dans les subventions accordées (7 % des projets en 2009 et 30 % en 2010) affecte la pertinence du modèle utilisé. Une vigilance particulière s’impose sur ce point.
 
@@ -250,7 +239,6 @@ En ce qui concerne la ligne « calamités publiques », le modèle de prévision
 S’agissant précisément des subventions pour travaux divers d’intérêt local, gérés dans un BOP particulier par le cabinet du ministre, les tableaux accompagnant les documents prévisionnels de gestion ne mentionnent pas cette ligne. Un échéancier retraçant la couverture prévisionnelle des AE consommés a toutefois été communiqué à la Cour. Pour autant, l’existence de contributions récurrentes d’autres lignes budgétaires pour compenser des insuffisances de crédits en fin de gestion manifeste la nécessité d’intégrer la gestion de ces crédits à la programmation budgétaire d’ensemble du programme.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### C - LES DEPENSES DE L’EXERCICE
 
@@ -273,7 +261,6 @@ Les premières, 853 378 € (hors informatique), assurent le financement du fonc
 Les secondes, d’un montant de 1,78 M€ correspondent à des dépenses informatiques relatives au projet ACTES d’aide au contrôle de légalité dématérialisé complété par un module expert de contrôle budgétaire et au projet COLBERT de collecte et de traitement des données relatives aux dotations de l’Etat versées sous forme de prélèvement sur recettes. Elles ont augmenté de 30,7 % sur la même période.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 17 -->
 
 #### 2 - Les subventions aux travaux divers d’intérêt local (la « réserve parlementaire »)
 
@@ -302,7 +289,6 @@ La répartition des crédits par département est donnée en annexe. Elle montre
 Sur 32 départements bénéficiant en 2011 d’un apport supérieur à 1,5 fois la moyenne (soit plus de 2,89 € par habitant), 23 ont été dans cette situation en moyenne au cours des quatre années 2008 à 2011, sans qu’aucune information ne soit donnée sur la situation financière particulière des communes de ces départements qui pourraient justifier ce traitement durablement avantageux.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 L’absence d’information dans les rapports annuels de performance sur l’emploi des « subventions aux travaux divers d’intérêt local » ne satisfait pas aux obligations d’information du Parlement définies par l’article 54 de la LOLF2.
 
@@ -325,7 +311,6 @@ Dès lors, la pratique en vigueur en ce qui concerne le programme 122, qui éten
 [^2]: 2 En particulier, en application de cet article : « Sont joints au projet de loi de règlement … 4° Les rapports annuels de performances faisant connaître, par programme … les objectifs, les résultats attendus et obtenus, les indicateurs et les coûts associés. »
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 19 -->
 
 18 171 € de crédits potentiellement reportés irrégulièrement de 2011 sur 2012) la question de principe reste néanmoins posée.
 
@@ -344,7 +329,6 @@ Si le caractère partiel de la levée de la réserve met en évidence la possibi
 [^3]: 3 La prévision de consommation des CP (30 M€) au titre de la DDU était inférieure de 20 M€ au montant des crédits disponibles.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ##### Recommandation n°3 : Adapter la régulation budgétaire à l’application du code général des collectivités locales pour la détermination des dépenses imputées sur la mission.
 
@@ -365,7 +349,6 @@ Il y a ainsi séparation entre la gestion des ressources humaines affectées à 
 [^4]: 4 Mais en augmentation sur le programme 119.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 21 -->
 
 ### C - LA DEMARCHE DE PERFORMANCE
 
@@ -384,7 +367,6 @@ Le second indicateur se rapporte à la péréquation. Il est issu des indicateur
 Rapporté à la DGF pour les départements et les régions et à la DGF augmenté de la dotation du fonds de solidarité de la région Ile-de-France pour les communes, cet indicateur était doté de valeurs cibles en
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 2011 de 23,50 % pour les communes, de 11,10 % pour les départements et de 3,50 % pour les régions. Les résultats connus pour 2010 (respectivement 23,17 % pour les communes, 11,02 % pour les départements et 3,25 % pour les régions), proches des valeurs cibles pour cette année-là, ne représentent pas une « performance de gestion » mais la mesure de mécanismes législatifs.
 
@@ -407,7 +389,6 @@ Le second est établi en fonction du nombre, du montant moyen et du volume des r
 [^5]: 5 Les résultats 2011 n’étaient pas connus au moment de la préparation de ce rapport.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 23 -->
 
 Enfin, un quatrième indicateur mesure les délais de réponses au Parlement, à la Cour des comptes, aux préfectures, etc. Si les valeurs cibles (de 75 % pour le taux de réponses dans un délai d’un mois et de 80 % dans celui de trois mois) sont régulièrement approchées voire parfois dépassées, l’absence de caractérisation des différents types de questions ne permet pas de mesurer les performances réelles en la matière.
 
@@ -432,7 +413,6 @@ Un indicateur mesure le délai moyen de traitement des demandes d’indemnisatio
 Les tableaux suivants présentent les écarts cumulés entre l’exécution budgétaire de 2009 à 2011 et la prévision du budget triennal 2009-2011. Ces écarts s’élèvent à 500 M€ en AE et à 450 M€ en CP. Ils résultent notamment des ajustements successifs des montants de DGD, qui compense les transferts de compétence, en 2009 et en 2010 et des ouvertures de crédits au titre des aides exceptionnelles aux collectivités territoriales dont en particulier les subventions aux travaux divers d’intérêt local.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t199 pages=24 -->
 - **Titre** : Ecart avec l'exécution du budget triennal 2009-2011
@@ -471,7 +451,6 @@ Par rapport au budget triennal 2011-2013, l’exécution 2011 est, pour l’ense
 Une seule dépense fiscale, créée en 2008, est rattachée à un des programmes de la mission, le 119. Il s’agit de la dépense « Taux de 5,5 % pour les prestations de déneigement des voies publiques rattachées à un service public de voirie communale ». Cette dépense fiscale était évaluée à 15 M€ en 2010 et en 2011. Le projet de loi de finances (PLF) pour 2012 a réduit cette évaluation à 10 M€ mais cette différence résulte d’un changement de méthode d’évaluation.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 25 -->
 
 Jusqu’au PLF 2011 inclus, le chiffrage était réalisé sur la base du coût moyen au kilomètre de route des opérations de déneigement calculé à partir des coûts de déneigement de deux communautés de référence6. La dépense fiscale était ensuite obtenue en multipliant ce coût moyen au kilomètre par le nombre de kilomètre de voirie communale et par le différentiel de taux de TVA (19,6%-5,5%).
 
@@ -498,7 +477,6 @@ Au titre de 2009, la Cour avait formulé trois recommandations :
 [^6]: 6 La communauté urbaine du Grand Lyon et la communauté rurale de la Valla-en-Gier. 7 La proportion des achats de sel dans les opérations de déneigement est connue pour le Grand Lyon. Elle est extrapolée à l’ensemble des collectivités concernées par les opérations de déneigement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La première et la troisième de ces recommandations n’ont pas été suivies d’effet. La seconde est en cours de mise en œuvre, des ouvertures de crédits supplémentaires ayant été décidées dans le cadre du triennal 2011-2013.
 
@@ -527,7 +505,6 @@ La Cour formule quatre recommandations :
 Recommandation 1 : Pour la dotation de développement urbain, mettre en place dès que possible une  prévision adaptée pour la couverture des AE consommées par des CP.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 27 -->
 
 Recommandation 2 : Mentionner en annexe au projet de loi de règlement des informations sur la ligne « subventions pour travaux divers d’intérêt local » du programme 122 « Concours spécifiques et administration ».
 

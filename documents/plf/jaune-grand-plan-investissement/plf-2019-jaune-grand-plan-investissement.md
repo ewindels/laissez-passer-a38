@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2019
 
@@ -74,26 +73,22 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 Grand plan d’investissement INTRODUCTION GÉNÉRALE PLF 2019 -->
 
 # INTRODUCTION GÉNÉRALE
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2019 Grand plan d’investissement INTRODUCTION GÉNÉRALE 5 -->
 
 La présente annexe budgétaire est prise en application de l’article 31 de la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022. Elle rend donc compte du détail des mesures financées par le Grand plan d’investissement, pour l’ensemble des administrations publiques. Pour mémoire, l’article 31 de la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022 dispose que : « Le Gouvernement présente au Parlement, en annexe au projet de loi de finances de l'année, un rapport relatif au « Grand plan d'investissement », jusqu'à la consommation de l'ensemble des crédits inscrits pour ces inv estissements, et qui comprend :
 
 -la récapitulation des crédits consacrés au plan, par mission, programme et action, au cours des trois précédents exercices, de la prévision d'exécution pour l'exercice en cours et de la prévision pour les trois années à venir, en distinguant les crédits redéployés des crédits nouveaux ainsi que les moyens de financement, suivant qu'il s'agit de crédits budgétaires ou d'instruments financiers ; - un bilan détaillé des mesures financées au titre de ce plan pour l'ensemble des administrations publiques ; - une présentation exhaustive et par année des modifications apportées à la répartition initiale des crédits ; - une présentation, pour les trois exercices précédents, en cours et à venir, des conséquences sur les finances publiques des investissements financés par les crédits relevant du plan, en particulier leurs conséquences sur le montant des dépenses publiques, des recettes publiques, du déficit public et de la dette publique, en précisant les administrations publiques concernées ; - les résultats attendus et obtenus, mesurés au moyen d'indicateurs précis dont le choix est justifié ; - une présentation des dispositifs de sélection des projets et programmes financés dans le cadre de ce plan ainsi que des méthodes d'évaluation retenues pour mesurer les résultats obtenus. Ce rapport est déposé sur le bureau des assemblées parlementaires et distribué au moins cinq jours francs avant l'examen par l'Assemblée nationale, en première lecture, des crédits de la première des missions concernées. »
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Grand plan d’investissement PRINCIPES GÉNÉRAUX ET GOUVERNANCE PLF 2019 -->
 
 # PREMIÈRE PARTIE
 
 ## Principes généraux du Grand plan d’investissement et gouvernance
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2019 PRINCIPES GÉNÉRAUX ET GOUVERNANCE Grand plan d’investissement 7 -->
 
 ## 1. Le Grand plan d’investissement poursuit quatre finalités
 
@@ -126,7 +121,6 @@ Dans le prolongement du programme d’investissement d’avenir, l’accent sera
 La transition numérique est un défi majeur pour la sphère publique. Les nouvelles technologiques génèrent des opportunités à matérialiser, pour réinventer l’action publique, pour inventer un État plus efficient, et pour offrir des services plus personnalisés aux citoyens. L’accent est mis sur l’accompagnement du changement dans la sphère publique et sur le virage numérique du système de santé. Mis en œuvre depuis le mois de janvier 2018, le GPI est aujourd’hui opérationnel, les 26 initiatives sont aujourd’hui lancées, pilotées par un ministère chef de file avec l’appui du SGPI. Chaque comité de pilotage s’est réuni au cours du premier semestre 2018 pour valider les premières lignes d’action et identifier les indicateurs de suivi. Il combine des interventions de nature budgétaire, faisant l’objet de crédits dans le cadre des lois de finances ou des lois de financement de la sécurité sociale, et d’interventions de nature financière mobilisant la Caisse des dépôts et consignati ons (CDC). Les actions du GPI pour les années 2018 et 2019 sont présentées dans le présent document.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Grand plan d’investissement PRINCIPES GÉNÉRAUX ET GOUVERNANCE PLF 2019 -->
 
 ## 2. La Gouvernance du Grand plan d’investissement
 
@@ -137,7 +131,6 @@ Un ministre chef de file est chargé de piloter chaque initiative du GPI. Il est
 Interactions avec les procédures du Programme d’investissements d’avenir (PIA) Composante du GPI, le PIA est régi par les dispositions de l’article 8 de la loi de finances rectificative du 9 mars 2010 et les conventions subséquentes entre l’État et les opérateurs. Le contenu des actions doit être cohérent avec les priorités politiques des ministres, qui définissent les orientations stratégiques, avec le concours du SGPI, sous l’autorité du Premier ministre. Dès lors, pour les actions du PIA, les comités de pilotage institués par les conventions correspondantes, présidés par les ministres chefs de file (ou leurs représentants), remplissent le rôle du COPIL. Dans le cas où l’initiative intègre parmi d’autres une action du PIA, le COPIL de l’initiative peut faire des propositions au comité de pilotage institué par la convention du PIA.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRINCIPES GÉNÉRAUX ET GOUVERNANCE Grand plan d’investissement 9 -->
 
 Interactions avec les organes de gouvernance interministériels déjà en place S’agissant des initiatives concernant les investissements hospitaliers et l’immobilier public, le comité interministériel de performance et de modernisation de l’offre de soins (COPERMO) et la conférence nationale de l’immobilier public (CNIP) remplissent le rôle du COPIL. Le fonctionnement de ces comités est toutefois adapté en conséquence de la présente circulaire. S’agissant de la gestion déconcentrée de la dotation de soutien à l’investissement local (DSIL), pour les actions qui concourent aux finalités du GPI, dans le cadre des orientations définies au niveau national, les préfets assurent ce rôle de pilotage. Dispositions spécifiques pour les initiatives menées à l’aide d’un opérateur L’opérateur assiste aux réunions du COPIL. Le ministère porteur des crédits est chargé de traduire les lignes d’action de l’initiative dans une convention entre l’État et l’opérateur. Cette convention fixe également les obligations de reporting de l’opérateur. L’opérateur prend les décisions d’investissement conformément à la convention. Comité de surveillance Le comité de surveillance des investissements d’avenir élargit le champ de son rapport annuel sur l’exécution du PIA au suivi du GPI.
 
@@ -183,10 +176,8 @@ Conformément aux orientations de la circulaire du 3 janvier 2018 relative à la
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Grand plan d’investissement PRINCIPES GÉNÉRAUX ET GOUVERNANCE PLF 2019 -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 PRINCIPES GÉNÉRAUX ET GOUVERNANCE Grand plan d’investissement 11 -->
 
 ## 3. Le Fonds pour l’innovation et l’industrie
 
@@ -227,7 +218,6 @@ Les interventions du Fonds sont construites dans une approche globale et intermi
 Dans le cadre du fonctionnement du Fonds, chaque action donnera lieu à une convention spécifique, signée entre l’EPIC Bpifrance et l’opérateur en charge de la mise en œuvre. Ainsi, la convention relative au soutien aux entreprises de la deep tech est en cours de finalisation avec l’opérateur Bpifrance, de façon à pouvoir lancer les premiers financements fin 2018.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Grand plan d’investissement PRINCIPES GÉNÉRAUX ET GOUVERNANCE PLF 2019 -->
 
 Au total, la mise en place du FII permet d’apporter de nouveaux financements à l’innovation de rupture, avec de nouvelles modalités d’intervention :
 
@@ -248,14 +238,12 @@ Au total, la mise en place du FII permet d’apporter de nouveaux financements �
 Le placement sur un compte au Trésor permet d’assurer un rendement certain sans risque garantissant une forte prévisibilité des revenus.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2019 PLF 2019 -->
 
 # DEUXIÈME PARTIE
 
 ## Inventaire des crédits du Grand plan d’investissement pour l’année 2019
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 INVENTAIRE DES CRÉDITS 2019 Grand plan d’investissement 15 -->
 
 ## 1. Mission « Action et transformations publiques »
 
@@ -288,7 +276,6 @@ L’ensemble des crédits du Fonds d’Accompagnement interministériel « Resso
 Enfin, en cohérence avec le principe général de ré-allocation des crédits du Grand plan d’investissement, la programmation pluriannuelle pourra être modifiée annuellement notamment dans le cas de ré-allocations vers ou depuis d’autres actions GPI.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2019 PLF 2019 -->
 
 ### 1.1. Programme « Rénovation des cités administratives et autres sites domaniaux multi-occupants » (348)
 
@@ -322,7 +309,6 @@ L'ensemble des crédits de l'action 12 contribue au grand plan d'investissement.
 L'ensemble des crédits de l'action 13 contribue au grand plan d'investissement.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 INVENTAIRE DES CRÉDITS 2019 Grand plan d’investissement 17 -->
 
 ### 1.2. Programme « Fonds pour la transformation de l'action publique » (349)
 
@@ -351,7 +337,6 @@ L’ensemble des crédits du programme « Fonds pour la transformation publique 
 L’ensemble des crédits de l’action Accompagnement interministériel « Ressources humaines » est labellisé au titre du Grand plan d’investissement. Le suivi des crédits année après année et en gestion sera facilité par l’existence d’une action unique dédiée au Grand plan d’investissement. Les dépenses de l’action Accompagnement interministériel « Ressources humaines » s’inscrivent totalement dans la logique du Grand plan d’investissement en accompagnant la réorganisation des services de l’État et de ses opérateurs afin de réduire la dépense publique et ainsi améliorer le potentiel de croissance du pays.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2019 PLF 2019 -->
 
 ## 2. Mission « Agriculture, alimentation, forêt et affaires rurales »
 
@@ -381,7 +366,6 @@ Le Grand Plan d’Investissement (GPI) comporte un volet agricole, qui a vocatio
 - le soutien aux investissements en forêt constitué des subventions aux pistes forestières et d'une nouvelle aide à l'amélioration des peuplements déployée en 2018.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 INVENTAIRE DES CRÉDITS 2019 Grand plan d’investissement 19 -->
 
 ##### L'Axe 2 « Amélioration de la compétitivité de l’aval agricole et forestier » regroupe :
 
@@ -408,7 +392,6 @@ Conformément aux arbitrages du Gouvernement, une partie du reliquat de la provi
 Marque du soutien aux investissements structurants dans les filières que prévoit de financer le volet agricole du Grand plan d'investissement, le fonds avenir bio géré par l'Agence Bio bénéficie d'un doublement dans le cadre du nouveau plan ambition bio 2022.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2019 PLF 2019 -->
 
 <!-- tableau id=p020-t152 pages=20 -->
 - **Titre** : L’action 149-23, « Appui au renouvellement et à la modernisation des exploitations agricoles », du programme 149 porte les crédits suivants au titre du Grand plan d’investissement.
@@ -434,7 +417,6 @@ Marque du soutien aux investissements structurants dans les filières que prévo
 Le volet agricole du Grand plan d'investissement apporte un soutien au changement des pratiques qui repose principalement sur les aides à l'agriculture biologique et les mesures agro-environnementales et climatiques. Le nouveau plan ambition bio ambitionne d'atteindre 15 % de surface agricole utile conduite en agriculture biologique à horizon 2022.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 INVENTAIRE DES CRÉDITS 2019 Grand plan d’investissement 21 -->
 
 <!-- tableau id=p021-t152 pages=21 -->
 - **Titre** : L’action 149-26, « Gestion durable de la forêt et développement de la filière bois », du programme 149 porte les crédits suivants au titre du Grand plan d’investissement.
@@ -448,7 +430,6 @@ Le volet agricole du Grand plan d'investissement apporte un soutien au changemen
 Dans son axe de transformation de l'amont forestier, le volet agricole du Grand plan d'investissement apporte un soutien aux investissements en forêt constitué des subventions aux pistes forestières et d'une nouvelle aide à l'amélioration des peuplements déployée en 2018. Dans son axe de d'amélioration de la compétitivité de l'aval forestier,  le volet agricole du Grand plan d'investissement intègre un soutien à la modernisation de l’aval forestier. Une nouvelle offre de prêt avec différé d'amortissement du capital sans prise de garantie sera déployée au second semestre 2018 et ciblée sur la première transformation du bois, en complément des prêts participatifs pour les investissements innovants.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2019 PLF 2019 -->
 
 ## 3. Mission « Cohésion des territoires »
 
@@ -486,7 +467,6 @@ Au total, ces financements permettront à l’ANAH, via son programme « Habiter
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 INVENTAIRE DES CRÉDITS 2019 Grand plan d’investissement 23 -->
 
 ## 4. Mission « Écologie, développement et mobilité durables »
 
@@ -514,7 +494,6 @@ Au total, ces financements permettront à l’ANAH, via son programme « Habiter
 − le soutien à la production de chaleur renouvelable, l’optimisation des flux matière énergie-déchets-eaux des entreprises et l’amélioration de la qualité de l’air à travers le développement des fonds qualité de l’air et transports financés par l’ADEME (0,7 Md€).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2019 PLF 2019 -->
 
 ### 4.1. Programme « Infrastructures et services de transports » (203)
 
@@ -554,12 +533,10 @@ Ces investissements sont financés par l’ensemble des ressources du gestionnai
 Le grand plan d'investissement viendra en soutien des fonds de l'ADEME, en particulier les fonds chaleur, déploiement du plan hydrogène, augmentation du fonds air et mobilité.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 INVENTAIRE DES CRÉDITS 2019 Grand plan d’investissement 25 -->
 
 À travers le fonds chaleur, le grand plan d’investissement soutiendra notamment le développement de réseaux de chaleur renouvelable, le moyen le plus efficace et le plus efficient de substitution à des combustibles fossiles, dont la capacité de production augmentera de plus de 50 % d’ici 2023. En outre, les déchets issus d’activités économiques représentent annuellement 64 millions de tonnes et les entreprises dépensent 3,9 milliards d’euros par an pour gérer ces déchets. L’optimisation des flux matière énergie-déchets-eaux des entreprises présente un double intérêt : pour l’environnement d’abord, mais pour l’économie ensuite. Pour les PME, la réduction du gaspillage correspond ainsi à un potentiel d’économies de près de 1 milliard d’euros. En application du plan climat et pour notamment accompagner les territoires dans la mise en œuvre de leur plan de protection de l'atmosphère, l’ADEME poursuivre les programmes "air et transport mobilités", et mettra en place une nouvelle dynamique sur l'hydrogène faible en carbone.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2019 PLF 2019 -->
 
 ## 5. Mission « Économie »
 
@@ -593,7 +570,6 @@ Le Grand plan d’investissement (Initiative 19) poursuit le soutien au déploie
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 INVENTAIRE DES CRÉDITS 2019 Grand plan d’investissement 27 -->
 
 ## 6. Mission « Investissements d'avenir »
 
@@ -609,7 +585,6 @@ Le Grand plan d’investissement intègre le PIA 3, doté de 10 milliards d’eu
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2019 PLF 2019 -->
 
 ## 7. Mission « Justice »
 
@@ -644,7 +619,6 @@ Le plan de transformation numérique du ministère de la justice a été initié
 97,3 M€ de crédits d’investissement informatique sont programmés pour 2019, dans le cadre de la mise en œuvre du plan de transformation numérique (2ᵉ année).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 INVENTAIRE DES CRÉDITS 2019 Grand plan d’investissement 29 -->
 
 ## 8. Mission « Recherche et enseignement supérieur »
 
@@ -679,7 +653,6 @@ L’action 14 du Programme 190 « Recherche dans le domaine de l’aéronautique
 1 Réduction de 75 % des émissions de C02 par passager-kilomètre, de 90 % des émissions de NOx et de 65 % des émissions acoustiques.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2019 PLF 2019 -->
 
 ## 9. Mission « Relations avec les collectivités territoriales »
 
@@ -716,7 +689,6 @@ Comme en 2018, 200 M€ de la dotation de soutien à l'investissement local (DSI
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 INVENTAIRE DES CRÉDITS 2019 Grand plan d’investissement 31 -->
 
 ## 10. Mission « Travail et emploi »
 
@@ -744,7 +716,6 @@ La ministre du Travail porte la partie de ce plan qui vise à rehausser le nivea
 − accompagner les personnes les plus fragiles avant, pendant et après leur formation, notamment en mettant l’accent sur l’acquisition des postures professionnelles et des compétences relationnelles attendues par les recruteurs ; − assurer la transformation qualitative et la modernisation de l’offre de formation, notamment en développant l’interopérabilité des systèmes d’information de la formation professionnelle et en finançant des expérimentations innovantes à très fort potentiel. Le PIC est co-financé par l’État et les entreprises (via un financement dédié prévu dans la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel). Une partie importante de sa mise en œuvre est confiée aux conseils régionaux, compétents en matière de formation professionnelle des jeunes et des demandeurs d’emplois. L’année 2018 a constitué la première année de mise en œuvre. Près de 16 programmes auront été engagés au cours de l’exercice, ainsi que 215 000 entrées en formation et 151 000 prestations d’accompagnement financées. L’année 2018 verra également la finalisation des négociations avec les régions pour la contractualisation des Pactes pluriannuels d’investissement dans les compétences.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2019 PLF 2019 -->
 
 Aussi, l’année 2019 doit constituer l’année de la pleine montée en charge des actions, lesquelles se répartissent en cinq axes stratégiques :
 
@@ -768,7 +739,6 @@ Aussi, l’année 2019 doit constituer l’année de la pleine montée en charge
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 INVENTAIRE DES CRÉDITS 2019 Grand plan d’investissement 33 -->
 
 Le Plan d’investissement dans les compétences (PIC), application du Grand plan d’investissement sur le périmètre de la mission « Travail et emploi », comprend depuis 2018 les dépenses liées à la Garantie jeunes, dans ses volets accompagnement et allocation, pour un total de 496,61 M€ en autorisations d’engagement et 489,69 M€ en crédits de paiement. À compter de 2019 s’y ajoutent les dépenses au titre de l’allocation PACEA, pour un montant de 48 M€ en AE et CP, et une partie des dépenses liées à la rémunération de fin de formation (R2F) à hauteur de 41,64 M€ en AE et en CP. Au total, l’enveloppe des crédits du PIC sur le programme est donc de 586,24 M€ en autorisations d’engagement et de 579,33 M€ en crédits de paiement.
 
@@ -797,7 +767,6 @@ Le programme 103 contribue au Grand plan d’investissement par le biais du Plan
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2019 PLF 2019 -->
 
 Le programme 155 accompagne le déploiement du Plan d’investissement des compétences (PIC), déclinaison du Grand plan d’investissement dans le domaine de l’emploi et de la formation professionnelle, en termes de communication et d’évaluation ainsi que par la poursuite de la modernisation des systèmes d’information du ministère. L’effort total du programme en support du PIC est de 11,8 M€ en autorisations d’engagement et en crédits de paiement, dont 10,64 M€ hors titre 2. Ces crédits sont résultent d’un transfert en provenance du programme 103. L’action 8 contribue à hauteur de 250 000 € et autorisations d’engagement et en crédits de paiement pour financer des actions de conseil. L’action 155-11, « Communication », du programme 155 porte les crédits suivants au titre du Grand plan d’investissement.
 
@@ -828,7 +797,6 @@ L’effort total du programme en support du PIC est de 11,8 M€ en autorisation
 L’action 12 contribue à hauteur de 6,39 M€ et autorisations d’engagement et en crédits de paiement pour financer les activités d’évaluation du PIC programmées par la DARES.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 INVENTAIRE DES CRÉDITS 2019 Grand plan d’investissement 35 -->
 
 <!-- tableau id=p035-t152 pages=35 -->
 - **Titre** : L’action 155-15, « Études, statistiques évaluation et recherche », du programme 155 porte les crédits suivants au titre du Grand plan d’investissement.
@@ -842,7 +810,6 @@ L’action 12 contribue à hauteur de 6,39 M€ et autorisations d’engagement 
 Le programme 155 accompagne le déploiement du Plan d’investissement des compétences (PIC, déclinaison du Grand plan d’investissement dans le domaine de l’emploi et de la formation professionnelle, en termes de communication et d’évaluation ainsi que par la poursuite de la modernisation des systèmes d’information du ministère. L’effort total du programme en support du PIC est de 11,8 M€ en autorisations d’engagement et en crédits de paiement, dont 10,64 M€ hors titre 2. Ces crédits sont résultent d’un transfert en provenance du programme 103.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2019 PLF 2019 -->
 
 ## 11. Mission « Aides à l'acquisition de véhicules propres »
 
@@ -864,7 +831,6 @@ Le programme 155 accompagne le déploiement du Plan d’investissement des comp�
 Le secteur des transports est responsable du tiers des émissions de gaz à effet de serre et de polluants atmosphériques (oxydes d'azote, particules…). Le parc automobile français est âgé. Les véhicules les plus anciens, dont les moteurs sont moins performants et qui ne sont pas équipés de dispositifs efficaces de réduction des émissions de particules, sont particulièrement polluants. C'est le cas des 3 millions de véhicules essence datant d'avant 1997 et des 7 millions de véhicules diesel datant d'avant 2006. Au total, ce sont 10 millions de véhicules dont il faut accélérer la mise au rebut. Le renouvellement de ce parc automobile sera un levier essentiel pour améliorer la qualité de l'air et pour réduire les émissions de gaz à effet de serre. Il contribuera aussi à la sécurité routière. Afin d'aider les ménages propriétaires de ce type de véhicule à acheter un véhicule moins polluant, le grand plan d'investissement finance depuis 2018 une prime à la transition. Elle permet de remplacer un véhicule essence d’avant 1997 ou diesel d’avant 2001 (2006 pour les ménages non imposables) par des véhicules plus propres (crit’air électrique, 1 ou 2 émettant moins de 117 gCO2/km) ou un scooter électrique. La prime de base de 1 000 € est doublée pour les ménages non imposables. Au vu de la réalisation 2018 beaucoup plus élevée qu’anticipée avec plus de 250 000 bénéficiaires de la prime à la conversion, les caractéristiques des véhicules éligibles à l’achat seront révisées pour 2019 afin d’orienter les ménages vers des véhicules plus écologiques. En 2018, la prime à la conversion bénéficiera à plus de 250 000 ménages. En 2019, l’amélioration de la performance écologique de la prime permettra de conserver un rythme soutenu de demandes compatible avec l’objectif de 500 000 conversions sur la durée du quinquennat. Ce sont 306 M€ qui seront investis en 2019.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 INVENTAIRE DES CRÉDITS 2019 Grand plan d’investissement 37 -->
 
 ### 11.1. Programme « Contribution au financement de l'attribution d'aides au retrait de véhicules polluants » (792)
 
@@ -880,7 +846,6 @@ Le secteur des transports est responsable du tiers des émissions de gaz à effe
 Le grand plan d’investissement soutient le dispositif de la prime à la conversion destinée aux propriétaires de véhicules essence immatriculés avant le 1er janvier 1997 ou diesel immatriculés avant le 1er janvier 2006 si le ménage est non imposable (1er janvier 2001 dans les autres cas) mis à la casse et qui se portent acquéreurs d’un véhicule Crit’Air 0, 1 ou 2, neuf ou d’occasion, essence ou diesel, émettant moins de 117 gCO2/km. Ce seront, ainsi, 306 M€ qui seront investis en 2019.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2019 PLF 2019 -->
 
 ## 12. Mission « Développement agricole et rural »
 
@@ -916,7 +881,6 @@ Les appels à projets financés par le programme 776 s’inscrivent dans le cadr
 -« Recherche technologique pour la compétitivité et la durabilité des filières de la production à la transformation » - « Innovation et partenariat » - « Semences et sélection végétale » - « Expérimentation » - « Lutte contre le dépérissement du vignoble » - Les réseaux mixtes technologiques (RMT). Les RMT actuels sont agréés pour la période 2014-2018 et pourront bénéficier d’une prorogation de leur agrément sur l’année 2019. Un nouvel appel à projets sera lancé à l’automne 2018 pour l’agrément de RMT sur la période 2020-2024.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 INVENTAIRE DES CRÉDITS 2019 Grand plan d’investissement 39 -->
 
 ## 13. Mission « Gestion du patrimoine immobilier de l'État »
 
@@ -951,7 +915,6 @@ Depuis 2018, le compte contribue à la réalisation du grand plan d'investisseme
 Cette action participera à hauteur de 45 % de son montant dans la mise en œuvre du grand plan d'investissement.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2019 PLF 2019 -->
 
 <!-- tableau id=p040-t152 pages=40 -->
 - **Titre** : L’action 723-12, « Contrôles règlementaires, audits, expertises et diagnostics », du programme 723 porte les crédits suivants au titre du Grand plan d’investissement.
@@ -974,7 +937,6 @@ Cette action participe à hauteur de 2 % de son montant dans la mise en œuvre d
 Cette action participera à hauteur de 18 % de son montant dans la mise en œuvre du grand plan d'investissement.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 INVENTAIRE DES CRÉDITS 2019 Grand plan d’investissement 41 -->
 
 ## 14. Mission « Transition énergétique »
 

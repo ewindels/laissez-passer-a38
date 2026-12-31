@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -111,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Action extérieure de l'État
 
@@ -125,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action extérieure de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -162,7 +159,6 @@ Sous l'autorité du directeur général des affaires politiques et de sécurité
 Trois objectifs sont assignés au programme 105 : « renforcer la sécurité internationale et la sécurité des Français », « promouvoir le multilatéralisme et construire l’Europe » et «assurer un service diplomatique efficient et de qualité ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Action extérieure de l'État Mission 9 -->
 
 En ce sens, les moyens du programme 105 :
 
@@ -203,7 +199,6 @@ Sous l’autorité du directeur général de la mondialisation, de la culture, d
 Il finance les actions permettant de promouvoir l’influence culturelle française, de développer l’usage de la langue française comme langue européenne et internationale, de mettre en œuvre une politique d’attractivité en direction des élites étrangères, d’insérer la recherche française dans les réseaux internationaux de pointe et de faire entendre la position française dans les débats internationaux sur les objectifs du développement durable. Il contribue enfin au développement de la diplomatie économique et du tourisme en liaison avec la diplomatie culturelle d’influence. L'ensemble de ces domaines d’activité s’inscrit dans le cadre de la politique d’influence de la France.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action extérieure de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 Le programme est essentiellement mis en œuvre d'une part par des opérateurs de l’État (72 % des crédits HT2) : l’Agence pour l’enseignement français à l’étranger, l’Institut français, Campus France et Atout France, d'autre part par le réseau culturel et de coopération, qui fait partie intégrante de nos Ambassades.
 
@@ -222,7 +217,6 @@ Doté d’une enveloppe de 36,4 M€ de crédits en Autorisation d’Engagement 
 Une réflexion est actuellement menée au MEAE afin de définir les modalités de développement de la comptabilité analytique. Au cours de l’année 2019, des représentants de la direction des affaires financières ont participé activement aux groupes de travail organisés par la direction du budget pour accompagner les ministères dans leur démarche. Une méthodologie est en cours d’élaboration, en collaboration avec les cellules de contrôle de gestion des programmes de la mission : les axes « activité » et « zone géographique » pourraient être retenus pour servir de base aux calculs. Par ailleurs, un travail est effectué pour collecter les éléments nécessaires (données comptables et indicateurs de gestion notamment) auprès des services concernés et affiner la méthode en fonction de la disponibilité et de la fiabilité des données. A terme, il s’agira d’être en mesure, d’une part, de répondre au besoin de communication sur le sujet dans le cadre des RAP et PAP et, d’autre part, de disposer d’un outil d’analyse des crédits du ministère le plus complet possible.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Action extérieure de l'État Mission 11 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -261,7 +255,6 @@ En 2019, on estime à 55 jours le délai moyen relatif aux activités d’état 
 Le délai moyen de délivrance des copies et extraits d'actes s'établit à 15,5 jours pour les demandes dématérialisées (94 % des demandes). Cet allongement des délais s’explique par l’augmentation du stock de demandes dématérialisées en instance constaté en 2019. Cette situation est liée d'une part à la contribution du SCEC à la mise en place du répertoire électoral unique et d'autre part, à sa relative fragilité en termes d’effectifs en raison de plusieurs postes de travail non pourvus à la rentrée 2018.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action extérieure de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ### Visas
 
@@ -286,7 +279,6 @@ Le délai de délivrance des visas de court séjour ne nécessitant pas de consu
 L’écart à la baisse de 1 million de touristes étrangers par rapport à la prévision actualisée s'explique notamment par les événements sociaux qui ont marqué l'année 2019 (gilets jaunes notamment).
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Action extérieure de l'État Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -330,7 +322,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Action extérieure de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -384,7 +375,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Action extérieure de l'État Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -452,10 +442,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Action extérieure de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 105 -->
 
 # Action de la France en Europe et dans le monde
 
@@ -471,7 +459,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Action de la France en Europe et dans le monde Programme n° 105 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -494,7 +481,6 @@ En Irak, la France a poursuivi ses efforts pour accompagner ce pays dans les dé
 En Libye, elle a continué à appuyer les efforts des Nations Unies pour mettre fin au conflit en cours et parvenir à une solution politique, indispensable pour stabiliser le pays et lutter durablement contre le terrorisme et les trafics de migrants. Elle a œuvré à la mise en place d’une trêve à l’occasion de l’Aid Al-Adha. La France a également activement participé au succès du processus de Berlin en initiant une réunion ministérielle co-présidée avec l’Italie, en marge de l’Assemblée générale des Nations Unies.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde BILAN STRATÉGIQUE Programme n° 105 19 -->
 
 S’agissant du conflit israélo-palestinien, et dans un contexte particulièrement difficile de fragilisation de la solution des deux États, notre action en faveur du processus de paix en 2019 s’est concentrée sur la réaffirmation des paramètres internationaux, y compris au plus haut niveau, et un soutien sur le terrain à la solution des deux États (maintien de notre contribution de 20 M€ et signature d’un projet à hauteur de 21 M€ au profit de l’UNRWA, engagement de plus de 40 M€ de l’AFD au profit de la Palestine dans la continuité du séminaire intergouvernemental franco-palestinien du 7 décembre 2018).
 
@@ -507,7 +493,6 @@ En tant que membre permanent du Conseil de Sécurité et État doté de l’arme
 S’agissant du conflit à l’Est de l’Ukraine, la France est restée pleinement mobilisée pour aboutir à une solution qui permette la stabilisation de l’Ukraine dans le respect de sa souveraineté et de son intégrité territoriale. Elle a ainsi poursuivi ses efforts dans le cadre du format Normandie (France, Allemagne, Ukraine, Russie)  : les nombreuses réunions au niveau des conseillers diplomatiques et des directeurs politiques ont permis d’aboutir à la tenue d’un sommet des chefs d’État et de gouvernement du format Normandie le 9 décembre 2019 à Paris. Ce sommet a permis de rappeler la finalité des accords de Minsk, c’est-à-dire le rétablissement plein et entier de la souveraineté ukrainienne sur le Donbass et adopté des mesures immédiates pour stabiliser la situation en zone de conflit, dont la mise en œuvre sur le terrain a commencé à la fin de l’année 2019.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Action de la France en Europe et dans le monde Programme n° 105 BILAN STRATÉGIQUE PLR 2019 -->
 
 Pour chacune de ces crises, la défense des droits de l’Homme et du droit international humanitaire a été au cœur de notre action diplomatique en 2019. La France est restée pleinement mobilisée pour lutter contre l’impunité des crimes, notamment en Syrie, et pour protéger les défenseurs des droits. Elle a également déployé une aide humanitaire pour alléger les souffrances des populations civiles, directement ou à travers l’Union européenne ou les Nations Unies. Elle a été à l’initiative, dans le cadre de l’Alliance pour le multilatéralisme, de l’Appel à l’action sur le renforcement de la mise en œuvre du droit international humanitaire et du respect des principes humanitaires, endossé par 43 pays. Elle a également veillé à préserver la possibilité pour les citoyens d’accéder à une information libre, plurielle et fiable, en lançant, également dans le cadre de l’Alliance pour le multilatéralisme, le Partenariat pour l’information et la démocratie. Elle s’est mobilisée pour les droits des femmes, y compris les droits et la santé sexuels et reproductifs, y compris en vue du Forum Génération Égalité qu’elle accueillera en juillet 2020.
 
@@ -520,7 +505,6 @@ En 2019 s’est également tenu un Sommet de l’OTAN (3-4 décembre 2019, Londr
 3) Enfin, en 2019, la France a continué à plaider en faveur d’une réforme ambitieuse de la gouvernance mondiale, notamment aux Nations Unies où elle appuie les réformes lancées par le Secrétaire Général des Nations Unies. De manière générale, dans le cadre de la révision de l’architecture et de la gouvernance du système des Nations Unies et des organisations internationales, la France a continué d’œuvrer pour promouvoir de nouveaux modes et normes de gestion plus soutenables, responsables et efficaces (plafonnement des dépenses de personnel et des effectifs, recentrage sur le cœur des mandats et coordination des activités entre organismes, transparence, promotion d’une culture fondée sur les résultats, renforcement des mécanismes de contrôles internes et externes).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde BILAN STRATÉGIQUE Programme n° 105 21 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -547,7 +531,6 @@ En 2019 s’est également tenu un Sommet de l’OTAN (3-4 décembre 2019, Londr
 ### INDICATEUR 3.5 Efficience de la fonction achat
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -599,7 +582,6 @@ Sous-indicateur 1.2.2 « Nombre de consultations de la rubrique ‘Conseils aux 
 Les actions de la DCSD concourant aux thématiques prioritaires retenues dans le cadre des directives gouvernementales sont mises en œuvre géographiquement tant en Afrique que dans le reste du monde. Au regard de ces thématiques et des zones géographiques concernées, l’évaluation conduite est fondée pour chacune de ces zones sur dix pays prioritaires correspondant aux efforts majeurs en termes d’actions et de financements associés.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 23 -->
 
 Ainsi déterminée, la réalisation pour 2019 de l’indicateur de la politique de coopération structurelle de sécurité et de défense s’établit à 73 %.
 
@@ -642,7 +624,6 @@ En 2019 Le MEAE a poursuivi son action en faveur du traitement des principales c
 - Poursuite des efforts pour soutenir la résolution de la crise en Libye dans le cadre international (notamment des Nations unies et de l’Union européenne) et dans le cadre bilatéral (action auprès des parties libyennes)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 - En Amériques et Caraïbes :
 
@@ -677,7 +658,6 @@ En 2019 Le MEAE a poursuivi son action en faveur du traitement des principales c
 - Accompagnement des évolutions en Afrique orientale et dans la Corne de l’Afrique : préparation et suivi de la tournée inédite du Président de la République en Éthiopie , à Djibouti et au Kenya (mars 2019); accompagnement de la transition démocratique ouverte au Soudan en 2019 ;
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 25 -->
 
 - Présence française dans l’Océan indien et enjeux de voisinage :
 
@@ -712,7 +692,6 @@ En 2019 Le MEAE a poursuivi son action en faveur du traitement des principales c
 - Préparation du sommet France Océanie / one planet summit pour le Pacifique, finalement planifié au mois d’avril 2020.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 #### AXE 2 : LES QUESTIONS STRATÉGIQUES ET DE SÉCURITÉ
 
@@ -745,7 +724,6 @@ En 2019, les efforts de la DCSD ont porté sur :
 - Développement de nos actions régionales dans l’ASEAN en vue de la formation de troupes de maintien de la Paix : stage international (17 pays) de déminage au centre d’entraînement aux OMP du Cambodge, NPMEC.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 27 -->
 
 ### OBJECTIF 2
 
@@ -791,7 +769,6 @@ En 2019, le MEAE a porté une attention particulière aux événements suivants�
 - Présidence française du Conseil de l’Europe (mai – novembre 2019) : organisation d’une cinquantaine d’évènements à l’initiative ou avec le parrainage de la présidence française, implication de la présidence française dans la résorption de la crise financière liée à la suspension du versement de la contribution russe, lancement du projet d’Observatoire de l’enseignement de l’histoire en Europe, campagne de promotion de la Convention d’Istanbul sur la lutte contre les violences faites aux femmes.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 - Conférence de suivi de la Conférence sur le maintien de la paix en milieu francophone : prévue au 1er semestre 2019, elle a été reportée à avril 2020 ;
 
@@ -822,7 +799,6 @@ En 2019, la DUE a porté une attention particulière aux évènements suivants 
 - Prochain Cadre financier pluriannuel (CFP) : sur la base de la proposition de la Commission de mai 2018, la négociation du CFP 2021-2027 s’est poursuivie en 2019, tant sur les paramètres budgétaires transversaux que sur les actes sectoriels établissant l’ensemble des programmes de l’Union sur la même période. Au Conseil, les travaux initiés par les présidences roumaine puis finlandaise ont permis de préciser la « boîte de négociation » qui devrait constituer le support pour un accord des Chefs d’État ou de Gouvernement sur le prochain cadre. En parallèle, sur les 44 textes sectoriels négociés en codécision, douze approches communes ont été agréées entre le Parlement européen et le Conseil.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 29 -->
 
 -Volet externe :
 
@@ -837,7 +813,6 @@ En 2019, la DUE a porté une attention particulière aux évènements suivants 
 - De manière transversale, une attention particulière a été portée à la densification des relations bilatérales avec tous les États membres, afin de rechercher plus systématiquement les contours de possibles alliances sur les grands dossiers européens.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 3
 
@@ -893,7 +868,6 @@ Le sous-indicateur 2 « Ratio d’efficience bureautique » représente le coût
 - un numérateur comprenant les dépenses informatiques telles que définies par les axes bureautiques Chorus, les dépenses de télécommunications individuelles en administration centrale et à l’étranger, et les dépenses de personnel ressource en administration centrale et sur l’ensemble du réseau à l’étranger affecté au support bureautique (T2) ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 31 -->
 
 - un dénominateur correspondant aux effectifs physiques, suivant la règle du plus petit dénominateur commun entre les effectifs physiques et la moyenne des postes bureautiques.
 
@@ -953,7 +927,6 @@ En ce qui concerne les projets informatiques, les coûts et durées pris en comp
 La formule de calcul a été revue pour le RAP 2019 et les ratios précédents mis à jour : le calcul est désormais établi sur la base d'une moyenne pondérée, comme le préconise le guide de la performance.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 En ce qui concerne les projets immobiliers, la date d’initialisation d’un projet (c’est-à-dire l’acte déclencheur du calcul des indicateurs sur l’opération, et la date à laquelle sont évaluées le délai et le coût initial d’une opération) est la date de finalisation des études de programmation. Ce choix de date d’initialisation n’est pas neutre en termes de délais pour une opération immobilière dans la mesure où il peut exister, entre la finalisation de la programmation et le lancement des études de conception, des délais de validation (essentiellement budgétaires et politiques). Seuls les projets dont le montant initial est supérieur ou égal à 5 M€ sont considérés.
 
@@ -994,7 +967,6 @@ En 2019, le ratio gérants-gérés s’élève à 2,24 %. Malgré l’applicatio
 Le ratio 2019 s’établit à 1 563 € par poste informatique, en hausse par rapport à la prévision actualisée pour 2019 (1 468 € /poste). Cet écart à la prévision s’explique d’une part par une méthode calcul plus précise sur les dépenses du T2, d’autre part par la mise aux normes des systèmes d’exploitation (Windows 10)demandée par l’ANSI qui a nécessité l’achat de nouvelles licences et la modernisation du parc informatique.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action de la France en Europe et dans le monde Programme n° 105 33 -->
 
 La consommation de l'axe «services bureautiques» s'établit à 11,50 M€ en AE et 11,55 M€ en CP. Elle se détaille en trois activités principales : les postes de travail (7 M€), les solutions d’impression (0,3 M€) et les télécommunications individuelles (4,1 M€). Le déploiement du nouveau marché d’impression a permis de réduire les coûts d’impressions. De plus, en 2019, le MEAE poursuit le déploiement de la visioconférence afin d’alléger le bilan carbone et le budget des déplacements. Quant aux dépenses de personnel dédié à la bureautique, elles sont en hausse à la suite de la fiabilisation de leur mesure.
 
@@ -1031,7 +1003,6 @@ Les projets en cours sont SAPHIR et CROCUS.
 Le projet SAPHIR (Système d’Archivage Pour l’Histoire, l’Information et la Recherche) a pour but de mettre en œuvre un système d’archivage électronique et permet de répondre aux besoins de conservation au format électronique et sur le long terme de la totalité de la production dématérialisée du MEAE. L'écart calendaire s'explique par le nécessaire décalage des livraisons de Vitam, dont la dernière version sera livrée en mars 2020, et leur installation par le projet. L'augmentation du coût du projet résulte, quant à lui, de l'évolution du choix d'infrastructure (initialement Cloud externe, et revu pour un Cloud ministériel), mais surtout de la complexité fonctionnelle et technique de la mise en œuvre du logiciel Vitam et de la prise en compte des chaînes de versement depuis deux applications métiers pilotes.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Le projet CROCUS, successeur de « Corège », concerne le déploiement d’un nouveau logiciel de gestion budgétaire et comptable à l’étranger. Le chantier est interministériel: la DGFiP/DSFiPE et l’AIFE (agence pour l’informatique financière de l’État) sont associées au projet.
 
@@ -1062,7 +1033,6 @@ Le résultat obtenu pour la performance économique est conforme à la cible cal
 Il est également à noter que le changement de méthodologie introduit par la Direction des achats de l'État conduisant à faire porter aux ministères responsables d’instrument interministériels ou à l’UGAP la valorisation des économies achats, réduit de fait le champ des économies à la charge des ministères. Le Département pouvait jusqu’en 2018 prendre en compte les marchés interministériels et les conventions UGAP, ce qui n’est plus le cas aujourd’hui. En valeur absolue, les montants des objectifs et des résultats ont été réduits en conséquence à partir de 2019 et de manière significative, le ministère utilisant largement des supports interministériels.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 35 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1093,7 +1063,6 @@ Il est également à noter que le changement de méthodologie introduit par la D
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p036-t164 pages=36 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -1120,7 +1089,6 @@ Il est également à noter que le changement de méthodologie introduit par la D
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 37 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1167,7 +1135,6 @@ Il est également à noter que le changement de méthodologie introduit par la D
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -1210,7 +1177,6 @@ Il est également à noter que le changement de méthodologie introduit par la D
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 39 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1255,7 +1221,6 @@ Il est également à noter que le changement de méthodologie introduit par la D
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p040-t178 pages=40 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -1294,7 +1259,6 @@ Il est également à noter que le changement de méthodologie introduit par la D
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 41 -->
 
 <!-- tableau id=p041-t164 pages=41 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -1339,7 +1303,6 @@ Il est également à noter que le changement de méthodologie introduit par la D
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1388,7 +1351,6 @@ Il n’y a pas eu d’amendements au PLF 2019 impactant les crédits HT2 et T2 d
 En 2019, le programme 105 n’a pas connu de modification de maquette.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 43 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1429,7 +1391,6 @@ Une loi de finances rectificative (LFR) a ouvert des crédits de personnel à ha
 Post-LFR, la fin de gestion a nécessité un ajustement entre les programmes 151 et 105, de manière à couvrir les besoins identifiés en crédits HCAS sur le programme 105, à hauteur de 0,5 M€, et en CAS à hauteur de 0,75 M€. Cet ajustement est intervenu sous la forme d'un décret de virement.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -1461,7 +1422,6 @@ La réserve de précaution résiduelle du programme 105 a été intégralement a
 L’ensemble des crédits de titre 2 mis en réserve (2,75 M€ de crédits hors CAS Pensions et 0,55 M€ de crédits CAS Pensions) a été dégelé en fin de gestion pour assurer les opérations de paye.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 45 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1509,7 +1469,6 @@ Le plafond d’emplois ministériel était fixé à 13 598 en 2019, contre  15�
 - au transfert des compétences de 5 trésoreries auprès des ambassades de France (TAF) vers les régies diplomatiques, le MEAE recevant en transfert 10 ETPT en 2019, répartis comme suit : 4 ETPT en catégorie G2 et 2 ETPT en G5 (sur le P105), ainsi que 3 ETPT en catégorie G3 et 1 ETPT en G5 à l'étranger (sur le P185).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Une correction technique de faible ampleur (+3) a été appliquée pour la catégorie G2 afin de corriger les imprécisions découlant de l'application de dates moyennes arrondies au dixième. Ces légères corrections permettent de rendre compte in fine, à l'ETPT près, de l’exécution du plafond d'emplois ministériel.
 
@@ -1560,7 +1519,6 @@ La consommation du programme 105 s’établit au total à 8 113,80 ETPT pour une
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 47 -->
 
 REMARQUES SUR LES CRÉDITS DE PERSONNEL DES QUATRE PROGRAMMES DU MINISTÈRE DE L'EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
@@ -1608,7 +1566,6 @@ Dans le cadre de la réforme des réseaux de l’État à l’étranger, le MEAE
 - G5 : le schéma d’emplois est également sur-exécuté. L’effort de rationalisation a été poursuivi, notamment afin d’atteindre l’objectif de réduction du ratio de fonctions soutien assigné au ministère.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - CONSOMMATION DES ETP PAR CORPS
 
@@ -1658,7 +1615,6 @@ A titre indicatif, sur le périmètre ministériel, la consommation de la catég
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 49 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -1693,7 +1649,6 @@ En 2019, le ratio gérants-gérés s’élève à 2,24%. Malgré l’application
 Le montant au titre du versement de l'allocation d'aide au retour à l'emploi (ARE) s'est élevé à 3,35 M€ pour l'ensemble des programmes du MEAE pour un nombre de bénéficiaires de 400. Le montant versé sur le programme 105 s'est élevé à 0,7 M€ au bénéfice de 90 allocataires.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p050-t141 pages=50 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1745,7 +1700,6 @@ Les mesures catégorielles ont représenté un coût de 4,16 M€ pour le minis
 Les mesures générales appliquées en 2019 se sont traduites par des dépenses à hauteur de 0,03 M€ pour le programme 105, comprenant. Le montant versé au titre de l'indemnité dite de garantie individuelle de pouvoir d'achat prévue par le décret n°2008-539 du 6 juin 2008 est de 25 563 €.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 51 -->
 
 En 2019, le GVT positif (ou effet de carrière) s’est traduit par une augmentation de la masse salariale du programme 105 de 3,37 M€ (0,6 % de la dépense HCAS du programme) et le GVT négatif (ou effet de noria) par une diminution de 0,73 M€ (-0,13 %), soit un solde de 2,7 M€ (+0,47 %).
 
@@ -1782,7 +1736,6 @@ Pour les agents expatriés relevant des trois catégories d’emplois G2, G3 et 
 Pour la catégorie G4, les coûts d’entrée sont en augmentation et supérieurs aux coûts de sortie en raison notamment du recrutement de personnels plus avancés dans leurs carrières (profil indiciaire moyen des agents recrutés en 2019 plus élevé que celui des agents sortants).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Pour la catégorie d’emplois G5 des agents de droit local (non soumis au CAS pensions), il convient de préciser que les régimes sur lesquels reposent les charges patronales évoluent sensiblement selon les législations et organismes locaux. Les coûts d'entrée sont en augmentation en raison du recrutement d'agents de droit local sur des postes davantage qualifiés, phénomène lié notamment à la transformation de postes de G2 en postes G5.
 
@@ -1822,7 +1775,6 @@ L’enveloppe de 4,1 M€ dédiée aux mesures catégorielles pour l’ensemble
 Les dépenses de restauration concernent la participation du ministère au coût des repas pris par ses agents dans les restaurants administratifs du ministère à Paris et à Nantes ainsi que dans les restaurants inter-administratifs ou d'entreprise pour les agents travaillant sur des sites extérieurs en région parisienne et à Nantes. Ces dépenses impliquent également le coût d'une assistance à maîtrise d'ouvrage pour le suivi du marché de restauration à Paris ainsi que le renouvellement de matériels de cuisine pour les restaurants du MEAE.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 53 -->
 
 Les dépenses de logement concernent principalement les conventions de réservation pluriannuelles passées avec des bailleurs sociaux dans le but de maintenir le niveau du parc des logements sociaux affectés aux agents, et dans une moindre mesure, le paiement de loyers d’inoccupation, et l’hébergement d’urgence. En 2019, 0,29 M€ d'AE et 0,55 M€ de CP ont ainsi été consacrés à la signature de conventions pour la réservation de 6 logements et à la livraison de 14 logements.
 
@@ -1835,7 +1787,6 @@ Les dépenses de prévention (0,19 M€) concernent la prise en charge des frais
 Les autres types de dépenses concernent notamment l'organisation d'événements comme l'arbre de noël au bénéfice des enfants des agents du ministère, les consultations facturées par divers intervenants sociaux ainsi que le paiement de cotisations.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1879,7 +1830,6 @@ La calendrier de mise en production de CROCUS prévoit que l'application soit d�
 En, 2019, CROCUS "Programmation" et "Minimus" ont été déployés dans 8 postes à présence diplomatique à l'étranger et dans les directions en administration centrale.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 55 -->
 
 ### GAINS DU PROJET
 
@@ -1932,7 +1882,6 @@ Suite à un retraitement des données de 2018 effectué en liaison avec la DINSI
 Le projet s'inscrit dans le «cadre stratégique commun de modernisation des archives» de la circulaire du Premier ministre N° 5815/SG du 7 octobre 2015.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Il est destiné à répondre à l'obligation légale d'archivage et permet se prémunir de pertes.
 
@@ -1941,7 +1890,6 @@ Le calendrier est lié à la livraison du projet Vitam qui est attendue en mars 
 L'augmentation du coût du projet résulte quant à lui de l'évolution du choix d'infrastructure (initialement Cloud externe, et revu pour un Cloud ministériel), mais surtout de la complexité fonctionnelle et technique de la mise en œuvre du logiciel Vitam et de la prise en compte des chaînes de versement depuis deux applications métiers pilotes.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 57 -->
 
 <!-- tableau id=p057-t157 pages=57 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1975,7 +1923,6 @@ L'augmentation du coût du projet résulte quant à lui de l'évolution du choix
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le montant total des restes à payer (engagements non couverts par des paiements) au 31 décembre 2019 s'établit à 134,68 M€.
 
@@ -1984,7 +1931,6 @@ L'essentiel des restes à payer fin 2019 porte sur l'opération de partenariat p
 Les restes à payer concernent également d'autres engagements pluriannuels tels que des baux fermes de location et des contrats de maintenance à l'étranger, le règlement de contrats d'investissement relatifs à des logements sociaux, des opérations informatiques ou d'investissement immobilier, des travaux de sécurisation de postes diplomatiques et consulaires.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 59 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2037,7 +1983,6 @@ Consommation AE : 2,54 M€
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le centre de crise et de soutien (CDCS) veille à la sécurité des Français à l'étranger notamment en éditant les fiches "Conseils aux voyageurs" dont le processus d'élaboration est certifié ISO 9001.
 
@@ -2085,7 +2030,6 @@ La consommation des crédits est en baisse par rapport à 2018 (-16 %). Pour l'a
 Les déplacements sont réalisés à hauteur de 48 % sur le marché voyagiste et de 36 % par recours à l'affrètement public (ETEC), 16 % étant réservés aux autres dépenses.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 61 -->
 
 PROTOCOLE
 
@@ -2139,7 +2083,6 @@ La consommation de CP concerne un engament de 2018 pour lequel le report de CP a
 Le stock de médailles détenu par le service a permis une commande de médailles inférieure aux prévisions.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Frais d’interprétation et de traduction
 
@@ -2188,7 +2131,6 @@ Les dépenses sont stables par rapport à l’année précédente grâce à la p
 Les principaux événements financés sur cette activité au cours de l'année ont été la « Nuit des idées », la « conférence des Ambassadeurs » et les « Journées européennes du patrimoine ».
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 63 -->
 
 La consommation sur cette ligne a été inférieure aux prévisions en raison notamment de l'annulation, dans un contexte d'insécurité, d’événements tournés vers le grand public en marge des journées consulaires, de la journée de la diplomatie, ou du maintien à la baisse du format de la conférence des Ambassadeurs.
 
@@ -2237,7 +2179,6 @@ Consommation AE : 3,28 M€
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Crédits d’intervention destinés au cabinet du ministre
 
@@ -2284,7 +2225,6 @@ Consommation CP : 0,02 M€
 Trois subventions ont été octroyées pour un montant total de 0,02 M€ à l'Association de la presse diplomatique française (APDF) afin de soutenir l'organisation de rencontres entre journalistes et diplomates ainsi qu'à la Maison des journalistes (MDJ) pour ses actions de sensibilisation des publics jeunes et professionnels sur les problématiques relevant de la liberté d'expression, du pluralisme dans les médias, de l'éthique professionnelle ou de l'engagement citoyen à partir de témoignages de journalistes réfugiés en Europe.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 65 -->
 
 Pour la première fois cette année, une subvention a été accordée à l’association UNI-Presse dont l'objectif est de promouvoir la presse française dans le monde. Cette subvention correspond à une contribution au financement d’une campagne de promotion de la presse française auprès des jeunes au Sénégal, en association avec un partenaire local.
 
@@ -2327,7 +2267,6 @@ ACTION EUROPÉENNE HORS CONTRIBUTION
 Ces dépenses sont relatives aux actions d’information et de communication sur l’Europe du cabinet de la secrétaire d’État auprès du ministre de l’Europe et des Affaires étrangères, chargée des affaires européennes. L’écart entre AE et CP résulte de l’absence de paiement de certaines subventions engagées en 2019 qui seront payées début 2020.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -2363,7 +2302,6 @@ Consommation AE : 42,7 M€
 Les dépenses sont très largement conformes à la programmation (99 %).
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 67 -->
 
 ### Action 04
 
@@ -2410,7 +2348,6 @@ Sur les 20 % de CIOMP non couverts par les OAT et payés aux taux de chancelleri
 Par ailleurs, des dépenses pour 2020 relatives aux opérations de maintien de la paix ont pu être anticipées à hauteur de 10 M€. Sur ces 10 M€, 5 M€ ont permis de couvrir une dépense non anticipée en PLF 2020 au titre de la reconduction du mandat de la MINUAD. Les 5 autres M€ ont été versés dans le cadre du biennium 2019-2020 au titre des dépenses prévues pour 2020.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p068-t120 pages=68 -->
 | Opérations de maintien de la paix (M€) | LFI 2019 AE = CP | Exécution 2019 AE = CP |
@@ -2470,7 +2407,6 @@ La consommation est légèrement supérieure aux ressources. Des principaux fait
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 69 -->
 
 ### Contributions internationales payables en devises
 
@@ -2501,7 +2437,6 @@ En outre, l’exécution a bénéficié d’un effet favorable dû à la baisse 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 05
 
@@ -2543,7 +2478,6 @@ Les actions logistiques, de conseil et d'expertise conduites au titre des projet
 Par rapport aux montants 2018, la consommation de crédits de fonctionnement est en baisse (4,47 M€ en AE en 2019 contre 5,02 M€ en 2018). Cette situation s'explique par un nombre plus faible de coopérants en mutation au cours de l’exercice et des efforts de maîtrise des coûts de fonctionnement.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 71 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -2573,7 +2507,6 @@ Les crédits d’intervention sont dédiés à des projets participant au renfor
 - L’aide logistique directe vise à acquérir puis à transférer aux partenaires des équipements permettant de renforcer les capacités de ces derniers dans des domaines présentant également un intérêt pour la sécurité de la France et de ses ressortissants. Ces matériels ont concerné le secteur de la défense, de la sécurité intérieure et de la protection civile. Les montants engagés dans ce domaine ont atteint 6,67 M€ en recul de 32 % par rapport à 2018. Ce recul est la conséquence d’un rééquilibrage après l’important effort consenti en 2018 au profit des États du G5 Sahel (hausse de 33% entre 2017 et 2018).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 06
 
@@ -2616,7 +2549,6 @@ Consommation AE : 15,05 M€
 Consommation CP  : 14,94 M€
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 73 -->
 
 <!-- tableau id=p073-t114 pages=73 -->
 | en M€ | LFI 2019 › AE | LFI 2019 › CP | EXÉCUTION 2019 › AE | EXÉCUTION 2019 › CP |
@@ -2666,7 +2598,6 @@ L’achat de carburant et les frais de péages (0,22 M€ en AE), les marchés d
 Les autres postes de dépenses ont concerné l’approvisionnement courant des services en mobilier, les fournitures de bureau, le papier (photocopies et reprographie), les travaux d’édition, les boites d’archives, les commandes de titres de séjours, de médailles, de tampons officiels, l’habillement professionnel réglementaire, les fontaines à eau et le pavoisement.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Fonctionnement des services nantais
 
@@ -2717,7 +2648,6 @@ Les dépenses se décomposent de la manière suivante :
 L'exécution supérieure à l'enveloppe accordée en LFI s'explique par divers transferts de crédits et redéploiements en cours de gestion, ainsi qu’une attribution de produits d’un montant de 0,29 M€ provenant des frais d’inscription des auditeurs du CHEID (Collège des hautes études de l’Institut diplomatique), couvrant la totalité des dépenses afférentes.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 75 -->
 
 ### Action sociale
 
@@ -2764,7 +2694,6 @@ Les crédits dédiés à l’entretien et la maintenance des bâtiments parisien
 Les autres dépenses sur cette activité visent des travaux de maintenance courante : pour le site du Quai d’Orsay des travaux de peinture, revêtement de sol, pose de stores anti-chaleur, remise en état de fenêtres ou encore la mise en place de portes automatiques pour l’accessibilité des personnes à mobilité réduite et pour le site de Convention, le remplacement de régulateurs de climatisation, le passage à l’éclairage LED (économie d’énergie) dans de nombreux bureaux et dans le parking en sous-sol, l’implantation d’une signalétique plus adaptée dans le bâtiment.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Sur cette activité, la  sur-consommation en AE s’explique par l’engagement fin 2019 des forfaits du marché « maintenance multiservices » pour une grande partie de l’année 2020 afin d’assurer la continuité du service.
 
@@ -2807,7 +2736,6 @@ Les principales dépenses locatives ont concerné les locaux de la valise diplom
 Le loyer du bâtiment des archives de la Courneuve s’inscrit dans le cadre d'une opération de partenariat public / privé (engagement de 141,7 M€ passé fin 2008). Ce loyer est versé conformément à une autorisation d'occupation temporaire du domaine public qui aboutira au bout de 30 ans au transfert de la propriété à l’État. Cet engagement, qui est liquidé à raison de 4,98 M€ de CP chaque année, comporte fin 2019 un reste à payer de 86,18 M€ pour honorer les prochaines échéances.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 77 -->
 
 SÉCURITÉ FRANCE
 
@@ -2850,7 +2778,6 @@ Consommation en AE : 35,16 M€
 Consommation en CP : 35,07 M€
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p078-t114 pages=78 -->
 | en M€ | LFI 2019 › AE | LFI 2019 › CP | EXECUTION 2019 › AE | EXECUTION 2019 › CP |
@@ -2900,7 +2827,6 @@ Consommation en AE : 0,21 M€
 Fin 2019, le parc automobile du ministère en France (réparti entre Paris et Nantes) était constitué de cent quinze véhicules (dont vingt-sept  véhicules électriques) et quatre scooters.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 79 -->
 
 Douze véhicules ont été vendus en janvier 2020 et n’étaient déjà plus en circulation depuis début décembre 2019.
 
@@ -2958,7 +2884,6 @@ Consommation en AE : 3,57 M€
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Voir descriptif supra.
 
@@ -3005,7 +2930,6 @@ Consommation AE : 99,34 M€
 Consommation CP :   99,07 M€
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 81 -->
 
 <!-- tableau id=p081-t114 pages=81 -->
 |  | LFI 2019 › AE | LFI 2019 › CP | EXÉCUTION 2019 › AE | EXÉCUTION 2019 › CP |
@@ -3041,7 +2965,6 @@ Le « budget pays » du fonctionnement courant d’une ambassade concerne l’
 En 2019, le total des dépenses de fonctionnement courant des postes s’est établi à 104,3 M€, contre 87,9 M€ en 2018 (périmètre avec « Entretien et la maintenance à l’étranger » et « Véhicules et gros matériels » et sans « Dépenses des structures à l’étranger hors MEAE », ni « Attachés de coopération ultramarins »). La hausse de 16,4 M€ entre 2018 et 2019 correspond à la mesure de périmètre de la réforme des réseaux de l’État à l’étranger de 17,4 M€ et à la rationalisation des parcs automobiles des services des ambassades désormais regroupés en une seule flotte (baisse immédiate des achats de véhicules de 2,5 M€ en 2018 à 1,5 M€ en 2019). Par ailleurs, la croissance des charges à l’étranger, notamment la perte au change-prix estimée à 1,8 M€ en 2019, a été cette année encore absorbée par les efforts de gestion des postes et par l’ajournement d’opérations du faite de la charge de travail des Secrétaires Généraux d’Ambassade (SGA) liée notamment à la mise en œuvre de la réforme.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 A noter que les autres évolutions de dépenses se compensent entre la baisse des reports (-0,1 M€ en 2019) et le quasi-équilibre des ressources extra-budgétaires des dépenses issus des fonds de concours 240 « dépenses de représentation des postes à l’étranger » pour l’organisation des réceptions de notre fête nationale (+0,7 M€) et 982 pour financer le fonctionnement des attachés de coopération des collectivités d’Outre-Mer et des projets des ambassades (+0,4 M€) et une moindre dépense des produits issus des cessions de véhicules (-0,9  M€). A noter une stabilité des recettes et dépenses liées à l’attribution de produits de valorisation du patrimoine immatériel de l’État (APIE).
 
@@ -3074,7 +2997,6 @@ L'activité de représentation est un outil d’échanges d’informations, de r
 Aux crédits LFI s'ajoutent ainsi les recettes de mécénat sous forme de fonds de concours 01-1-3-240 "contributions au financement des dépenses de représentation des postes à l'étranger" qui représentent un montant total de 6,54 M€. Ce sont 4,52 M€ qui ont été consommés en 2019 au titre du fonds de concours. Le solde des fonds de concours est reporté sur l’année 2020.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 83 -->
 
 ### Voyages et missions statutaires
 
@@ -3123,7 +3045,6 @@ Les besoins des postes pour financer les opérations d'entretien et de maintenan
 Plus de 430 contrats de location à l’étranger (associés à leurs cautions,  charges connexes et taxes) ont été pris en charge par le ministère en 2019 pour un coût variant de 72 € (bail emphytéotique pour le logement de fonction du Premier conseiller à Dar es Salam en Tanzanie) à 1,85 M€ (Représentation permanente auprès de l’ONU à New York).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Dans le cadre de la réforme du réseau de l’État à l’étranger (RREE), le MEAE a reçu en 2019 la gestion de 44 baux supplémentaires pour les besoins d’autres ministères à l’étranger. Une partie de ces baux a été résiliée dès 2019, notamment en vue de la restitution des bâtiments.
 
@@ -3184,7 +3105,6 @@ Il est à noter que le paiement d’une partie des baux à l’étranger (en gra
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 85 -->
 
 Ces dépenses, éléments majeurs du budget du programme, sont soumises à une forte variabilité (évolution du périmètre tout au long de l’année) et sont très sensibles aux fluctuations de change (75 % des baux sont libellés en devises – 61 monnaies différentes - dont 9,26 M€ ont été payés en dollars américains).
 
@@ -3231,7 +3151,6 @@ Cette ligne budgétaire est en constante évolution en raison :
 - un taux imprescriptible d’inflation engendrant une augmentation automatique du coût des services.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - de facteurs contextuels :
 
@@ -3278,7 +3197,6 @@ Consommation AE : 1,50 M€
 Dans le contexte du transfert sur le programme 105 du parc automobile des autres ministères, le remplacement des véhicules est désormais systématiquement questionné dans une optique de rationalisation du parc de chaque ambassade.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 87 -->
 
 DÉPENSES D'IMMOBILIER
 
@@ -3380,7 +3298,6 @@ Rome
 0,11
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Pays Ville Opération Total des AE
 
@@ -3464,7 +3381,6 @@ Consommation en AE:   11,78 M€
 Les dépenses d’investissement concernent la mise à niveau des dispositifs de sûreté en protection périmétrique, équipements et systèmes de sécurité passive. Il convient de souligner qu'en 2019 et 2020, dans le cadre du plan de sécurisation des implantations immobilières à l'étranger, les projets structurants sont financés par le CAS immobilier - programme 723. De ce fait, les investissements en matière de sécurité sur le programme 105 ont été réduits par rapport à 2018. L'écart entre la prévision et l'exécution s'explique par un abondement de la ligne dédiée aux crédits de fonctionnement rendu nécessaire afin de répondre aux besoins des emprises étrangères. De façon plus marginale, cet écart peut s'expliquer également par des retards pris dans le lancement ou la mise en œuvre d’opérations en raison de motifs divers liés au contexte local.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2019 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 89 -->
 
 <!-- tableau id=p089-t166 pages=89 -->
 - **Titre** : Les vingt postes où ont été conduites les principales opérations sur le programme 105 en 2019 sont énumérées ci-dessous :
@@ -3516,7 +3432,6 @@ Ces dépenses ont concerné :
 - l'achat de véhicules neufs auprès de l’UGAP : 6 véhicules ont fait l’objet de commandes en 2019, pour un engagement global de 1,24 M€.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -3544,7 +3459,6 @@ Ces dépenses ont concerné :
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PROGRAMME 185 -->
 
 # Diplomatie culturelle et d'influence
 
@@ -3561,7 +3475,6 @@ Ces dépenses ont concerné :
 <!-- /sommaire -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Diplomatie culturelle et d'influence Programme n° 185 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3584,7 +3497,6 @@ La diffusion, la promotion et l’enseignement du français, et en français, co
 Ainsi, en 2019, notre action en faveur de la langue française s'est articulée avec celle engagée dans le domaine de l'éducation, pour lequel la France a décidé de renforcer considérablement son action. Le réseau de coopération et d’action culturelle s'est mobilisé pour mettre en œuvre une politique active de soutien à la langue française dans les systèmes éducatifs locaux avec des objectifs qualitatifs accrus. La formation initiale et continue des enseignants a constitué un axe majeur de nos actions de coopération éducative. A cet égard, la Fédération internationale des professeurs de français (FIPF), qui regroupe 80 000 membres bénévoles représentant 200 associations d’enseignants dans plus de 120 pays différents sur les cinq continents, a vu sa subvention augmentée à hauteur de 140 000 €.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2019 Diplomatie culturelle et d'influence BILAN STRATÉGIQUE Programme n° 185 93 -->
 
 Dans ce cadre, le réseau des établissements d’enseignement français à l’étranger et de l’enseignement bilingue francophone dans les systèmes éducatifs étrangers se voit assigné un objectif de doublement des effectifs d’élèves d’ici 2030. Un plan ambitieux de développement de l’enseignement français à l’étranger a été élaboré en 2019 conjointement avec le ministère de l’éducation nationale et de la jeunesse et sera mis en œuvre dès 2020. Ses mesures visent à attirer de nouveaux publics, à mobiliser de nouveaux partenaires et à garantir la présence d’enseignants qualifiés dans les établissements. A la demande de sa tutelle, l’Agence pour l'enseignement français à l'étranger (AEFE), dont la subvention pour charges de service public versée par le ministère s'est élevée en 2019 à 385,9 M€, adapte son organisation afin de pouvoir soutenir le développement du réseau en apportant, en particulier, son expertise aux nouveaux partenaires. La double vocation de l’AEFE, d'une part, au service des communautés françaises expatriées en croissance constante et, d'autre part, en direction des générations futures pour leur donner dès le plus jeune âge accès à notre langue et à notre culture, est confirmée. Dès 2019, a été enregistrée une augmentation sensible des dossiers de demandes d’homologation et du nombre d’établissements homologués, passés à 522 à la rentrée de septembre 2019 contre 497 en 2018, totalisant désormais 370 000 élèves.
 
@@ -3605,7 +3517,6 @@ Un travail d’orientation des étudiants et d’évaluation des candidatures a 
 Le renforcement des Espaces Campus France a permis de travailler davantage en direction des pays émergents, de l’Asie, des pays du Golfe, et aussi des pays anglophones, tels que les pays d’Afrique les plus avancés en matière de recherche. Les bourses du gouvernement français, qui bénéficient désormais à 7 000 étudiants, sont des instruments d'attractivité essentiels. A cet égard, les services de coopération et d’action culturelle sont particulièrement attentifs à la recherche d'effet de levier à travers la mobilisation de cofinancements (près d’un tiers des bourses accordées ont fait l’objet de cofinancements en 2019), face à des concurrents (Allemagne, Chine, Turquie, Russie, Arabie saoudite, etc.) disposant d’importants moyens financiers.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Diplomatie culturelle et d'influence Programme n° 185 BILAN STRATÉGIQUE PLR 2019 -->
 
 En parallèle, l’accompagnement de l’internationalisation de nos établissements et laboratoires de recherche par le MEAE consiste à appuyer le développement de partenariats, à mettre en place des programmes d’échange et de mobilité, et enfin à négocier des accords (reconnaissance des diplômes par accord intergouvernemental le cas échéant) avec les partenaires locaux jugés les plus pertinents, De façon croissante, le MEAE est impliqué dans la création d’universités franco-étrangères, principalement en direction des pays d’Afrique qui sont nos proches partenaires et dont la démographie étudiante est dynamique. Il s’agit à la fois d’assurer la « projection » de nos établissements, dans une volonté d’influence, mais aussi d’accompagner l’enseignement supérieur africain dans son développement, alors que ce dernier fait face à de multiples défis liés à sa massification. Le MEAE reste ainsi impliqué dans le soutien à une série d’universités françaises ou franco-étrangères d'envergure, et plus largement de centaines de filières francophones. Il s'appuie plusieurs milliers de partenariats donnant lieu à la délivrance d’un double diplôme, y compris dans des zones qui sont de façon moins traditionnelle des zones d’influence française (Caucase, Asie Centrale) dans le domaine de l'enseignement supérieur et de la recherche. Enfin, les ambassades sont les acteurs essentiels de l’animation des réseaux d’alumni.
 
@@ -3620,7 +3531,6 @@ Le continent africain, pour lequel les ICC représentent un important levier de 
 La demande croissante d’expertise culturelle que rencontre la France – en particulier dans les champs muséal et patrimonial – constitue une opportunité à saisir, avec d’importants enjeux économiques et d’influence. Le succès du Louvre Abou Dhabi, l’ambitieux projet de valorisation du site d’Al‘Ula en Arabie Saoudite, la demande d’expertise des autorités éthiopiennes pour la valorisation et la préservation de leur patrimoine architectural ou encore l’ouverture d’une antenne du Centre Pompidou à Shanghai en novembre 2019 sont autant de signes de reconnaissance de l’excellence des savoir-faire français et de réussites de diffusion à l’international de nos marques et de notre modèle influence. Un Comité conjoint de l’expertise culturelle a été mis en place  en janvier 2019 par les ministères de l’Europe et des affaires étrangères et de la culture avec les opérateurs concernés (Expertise France, AFD, Institut français, Business France, Atout France).
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2019 Diplomatie culturelle et d'influence BILAN STRATÉGIQUE Programme n° 185 95 -->
 
 L’appui au réseau de coopération et d’action culturelle français à l’étranger et le rapprochement entre l’Institut français de Paris (IF) et la Fondation Alliance française (FAF) sont également au cœur de ces actions. Les personnels expatriés dans les services de coopération et d'action culturelle (SCAC) et les IF locaux, rémunérés en partie sur le programme 185, sont pleinement mobilisés pour mettre en œuvre ces priorités. L'IF a continué à apporter son concours à l'organisation des événements à l’étranger engagés par notre réseau culturel – lui-même rattaché aux ambassades – et à la formation de ses agents. En plus de ses activités en matière de promotion et d’échanges artistiques et de dialogue avec les cultures étrangères, l’IF est également l’opérateur de référence chargé de la promotion de la langue française et de son enseignement (et notamment de la mise en œuvre de 16 des 33 mesures du Plan présidentiel pour la langue française et le multilinguisme), du rayonnement des savoirs et des idées (à travers par exemple l’opération « Nuit des idées ») et de la culture scientifique, comme du développement de des industries culturelles et créatives françaises. Dans cette lignée, le contrat d’objectifs et de moyens (COM) 2017-2019 assigne à l’IF 4 grandes priorités que sont la valorisation à l’international de la création artistique et intellectuelle françaises et des ICC ; la promotion de la langue française ; l’animation du dialogue avec les cultures étrangères en France, en Europe et dans le monde ; le renforcement de l’appui au réseau à l’étranger et la consolidation de ses capacités de pilotage.
 
@@ -3639,7 +3549,6 @@ Le renforcement de l'action à l'égard des filières, favorisant les offres fra
 La promotion de l’attractivité de notre territoire, du point de vue économique, des talents et du tourisme, constitue le second objectif de notre action de diplomatie économique. Depuis plusieurs années, de nombreuses études notent que l’attractivité économique de la France s'est redressée : la France est désormais le 2 e pays européen jugé le plus attractif (selon le baromètre Ernst & Young de 2019, la France se place devant l'Allemagne et juste derrière le Royaume-Uni). Le MEAE, Business France, et l'ensemble des pouvoirs publics se sont en effet fortement mobilisés afin d'attirer toujours plus d'investissements étrangers créateurs d'emplois (mise en place des guichets uniques Team France Invest dans l’ensemble des régions, institutionnalisation du Sommet Choose France, etc.) et de talents étrangers (promotion de nos écosystèmes startups et scaleups via des programmes comme le French Tech Visa, Young Enterprise Initiative (YEI) et Start in France).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Diplomatie culturelle et d'influence Programme n° 185 BILAN STRATÉGIQUE PLR 2019 -->
 
 Le renforcement de l’attractivité touristique est également un axe majeur en matière de diplomatie économique. Les objectifs de fréquentation sont quantitatifs (100 millions de visiteurs étrangers en 2022 et 60 Md€ de recettes issues du tourisme international en 2020, 15 Md€ d’investissements touristiques dès 2020) et qualitatifs (allongement de la durée de séjour, recherche des clientèles les plus contributives), et visent à diversifier, améliorer et structurer l’offre française. Le 4e comité interministériel du tourisme (CIT) du 17 mai 2019, présidé par le Premier ministre, a défini plusieurs axes de travail pour lesquels le MEAE assure un pilotage interministériel. Il a en particulier été décidé de créer un comité stratégique de filière rassemblant tous les acteurs du tourisme et portant sur quatre chantiers prioritaires : emploi et formation, tourisme durable, compétitivité et réglementation, numérisation du secteur. Le Comité de filière tourisme, installé et présidé par le secrétaire d’État auprès du ministre de l’Europe et des affaires étrangères, a vocation à aboutir à la signature d’un contrat entre les professionnels, l’État et les collectivités d’ici fin 2020.
 
@@ -3666,7 +3575,6 @@ La France promeut dans le domaine de la régulation du numérique une troisième
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 97 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3715,7 +3623,6 @@ Périmètre : SCAC de l'ambassade, établissements à autonomie financière plur
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Commentaires techniques
 
@@ -3766,7 +3673,6 @@ Commentaires :  la réalisation pour l’année 2019 montre une croissance deux 
 Les réseaux sociaux sont devenus des vecteurs indispensables pour les services culturels et EAF afin d'informer le public, et notamment les plus jeunes qui constituent le cœur de cible de leur action, de l'actualité culturelle française et notamment des événements à venir dans leur territoire de compétence.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 99 -->
 
 Ainsi, certains postes ont mené des actions spécifiques afin d'augmenter le nombre d'abonnés à leurs newsletters ou réseaux sociaux (Facebook, Instagram et Twitter notamment). C'est le cas de l'Institut français de Lettonie qui a organisé un concours photo sur Instagram durant tout le mois de novembre 2019 à l'occasion de «  Novembre numérique ».
 
@@ -3799,7 +3705,6 @@ Différentes actions menées par les postes peuvent aussi expliquer cette augmen
 - une articulation plus satisfaisante, dans certains pays, entre les différents dispositifs francophones (AEFE, filières bilingues, offre de cours IF/AF avec certifications), comme pour l’institut français en Guinée qui enregistre une progression de 85 % des recettes de cours (+33 k€), non seulement imputable à une politique de communication adaptée, mais aussi, à une articulation plus satisfaisante avec l’Espace Campus France à procédure Etudes en France (EEF) et le centre culturel franco-guinéen et à la réalisation d’investissements dans les espaces de cours, certification et médiathèque.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Par ailleurs, un changement de statut de la langue française dans un pays peut aussi engendrer une hausse du nombre d’apprenants dans les IF & AF : exemple de la réintroduction (cas de la Colombie) ou du renforcement (cas du Maroc) du français dans le système éducatif.
 
@@ -3838,7 +3743,6 @@ Sous-indicateur 2.1.1 « Taux de bacheliers étrangers issus de l'enseignement 
 Sources des données: MEAE/Parcoursup
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 101 -->
 
 Les élèves de terminale des lycées français de l’étranger suivent les procédures de préinscription dans l’enseignement supérieur français sur le portail national « Parcoursup » au même titre que les lycéens du territoire national. Ce dispositif repose sur un traitement informatisé des candidatures et permet une analyse fine de l'information et un suivi des candidatures durant toute la campagne (de janvier à septembre).
 
@@ -3895,7 +3799,6 @@ Autres sources : données de l’Organisation mondiale du tourisme (OMT). Les do
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Commentaires techniques
 
@@ -3930,7 +3833,6 @@ Le maintien des crédits à l'opérateur Campus France, chargé de la promotion 
 Au-delà des données quantitatives, il n'en demeure pas moins que l'objectif de doubler le nombre d'étudiants venant des pays émergents d'ici 2027, rappelé dans le PAP 2019, n'est pour l'instant pas atteint, malgré une augmentation continue des étudiants venant de Chine et, surtout, de l'Inde. En outre, l'amélioration des conditions d'accueil dans les universités, également mentionné comme objectif dans le PAP 2019, a pris un tour concret à partir du lancement du plan Bienvenue en France en novembre 2018 pour avancer dans ce sens (financement et labellisation des établissements d'enseignement supérieur ; simplification des procédures de visa) et aura des effets pour les prochaines années.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 103 -->
 
 Enfin, le doublement des partenariats universitaires en Afrique, mentionné comme troisième objectif du PAP 2019, se traduit depuis 2018 par des actions résolues : constitution d'un campus franco-sénégalais, de l'université franco-tunisienne pour l'Afrique et la Méditerranée, du hub franco-ivoirien ; lancement d'appels à projets d'appui au développement de l'enseignement supérieur franco-africain (ADESFA 1 en 2019 et ADESFA 2 en 2020) et, d'un appel AFD pour la constitution de partenariats pour les établissements africains (PEA) au premier trimestre 2020.
 
@@ -3953,7 +3855,6 @@ Commentaires :  Le réalisé 2019 est de 90 millions de touristes étrangers.
 L’écart à la baisse de 1 million de touristes étrangers par rapport à la prévision actualisée s'explique notamment par les événements sociaux qui ont marqué l'année 2019 (gilets jaunes notamment).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### Sous-indicateur 2.3.1 « Nombre de visites d’investisseurs auxquelles les ambassades et Business France ont contribué / nombre d’investisseurs rencontrés »
 
@@ -4005,7 +3906,6 @@ Commentaires :  Les données 2019 ne sont pas disponibles au moment de la rédac
 Les résultats sont obtenus lors d'une enquête annuelle auprès des ambassades dans le cadre des indicateurs de la diplomatie économique faite en avril de l'année N+1. Dès l'année 2020, le calendrier de l'enquête est révisé afin de pouvoir intégrer une analyse consolidée dans le prochain RAP.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 105 -->
 
 ### OBJECTIF 4
 
@@ -4075,7 +3975,6 @@ Il doit être noté que :
 - l’année où le projet est totalement pris en charge par les partenaires c'est-à-dire lorsque le poste ne joue plus un rôle déterminant, le projet n’est plus compté en projet en participation externe. L’indicateur ne mesure donc que les résultats à court terme de l’action du réseau sur une valorisation recensée auprès des postes culturels de manière annuelle au moyen d'une enquête.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Afin de maintenir le même périmètre de comparaison, les valeurs manquantes sont remplacées par la dernière valeur connue.
 
@@ -4114,7 +4013,6 @@ Les projets engagés par le réseau de coopération et d’action culturelle ont
 7 pays représentent 50 % du montant total des participations externes (Brésil, Japon, Mexique, Malaisie, Tunisie, Colombie, et Allemagne) et 22 pays représentent 80 % des participations externes.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 107 -->
 
 La participation externe la plus importante (8,5 M€) a été levée au Brésil pour le programme de bourse BRAFITEC (Brasil-France-Ingénieurs-Tecnologia) pour la formation croisée d’ingénieurs avec 46 projets en cours et en partenariat avec CAPES (Brésil), et des écoles et formations d'ingénieurs dans les deux pays. Le programme existe depuis 2002 et a permis la mobilité d'environ 8 700 étudiants brésiliens et 2800 étudiants français.
 
@@ -4135,7 +4033,6 @@ Ce résultat s’explique en premier lieu par le maintien des partenariats condu
 Il traduit également l’efficacité du dispositif défini lors du 2ème conseil interministériel du tourisme de janvier 2018, qui permet à Atout France de conduire des campagnes nouvelles en mobilisant des moyens publics et privés à l’appui d’une subvention spécifique accordée par l’État (actions dites « CIT » dans les comptes du GIE, qui correspond à la part des recettes visas affectées à Atout France). Cette subvention, de 4,6 M€ en 2019, a permis de générer 9 M€ de partenariats dédiés à des actions spécifiques, souvent de grande envergure, assurant ainsi que pour 1 € de financement public 3 € d’actions soient financées, en associant une ou plusieurs régions ou destinations françaises avec un ou plusieurs grands acteurs privés du secteur.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -4168,7 +4065,6 @@ Il traduit également l’efficacité du dispositif défini lors du 2ème consei
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 109 -->
 
 <!-- tableau id=p109-t164 pages=109 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -4197,7 +4093,6 @@ Il traduit également l’efficacité du dispositif défini lors du 2ème consei
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4248,7 +4143,6 @@ Il traduit également l’efficacité du dispositif défini lors du 2ème consei
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 111 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -4288,7 +4182,6 @@ Il traduit également l’efficacité du dispositif défini lors du 2ème consei
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Diplomatie culturelle et d'influence Programme n° 185 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4337,7 +4230,6 @@ Il traduit également l’efficacité du dispositif défini lors du 2ème consei
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Diplomatie culturelle et d'influence Programme n° 185 113 -->
 
 <!-- tableau id=p113-t136 pages=113 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
@@ -4375,7 +4267,6 @@ Il traduit également l’efficacité du dispositif défini lors du 2ème consei
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4416,7 +4307,6 @@ Les programmes de bourses gouvernementaux mis en œuvre par le ministère visent
 Les programmes de bourses contribuent en outre à drainer des chercheurs vers la France, où les chercheurs étrangers, représentent près de la moitié des ressources humaines des laboratoires de recherche, Le montant total des bourses mises en œuvre grâce à un financement du ministère est de 54,3 M€, en augmentation de 0,5 M€ par rapport à 2018. Ceci témoigne d’une inversion de la tendance à la baisse observée ces dernières années. 2019 a été l’occasion de réaliser un diagnostic précis des raisons de l’attrition dans l’usage des crédits bourses dans les budgets alloués aux postes, à la base d’un plan d’action mis en œuvre afin d’améliorer la consommation de ce budget « bourses » à l’avenir. Cela passera notamment par l’interdiction de la fongibilité des crédits bourses ou encore des objectifs chiffrés et ciblés par poste.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 115 -->
 
 Les bourses du gouvernement français (BGF) attribuées par le réseau de coopération et d’action culturelle dans les ambassades et les services centraux, puis mises en œuvre par l’opérateur Campus France, ont été consommées sur les actions 2, 3 et 4 du programme, pour un montant de 40,1 M€.
 
@@ -4461,7 +4351,6 @@ Aux premiers rangs des bénéficiaires figurent l’Asie-Océanie (38 %), suivie
 Le coût moyen d’une bourse Eiffel se situe à 1 427 € par mois en 2019.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 #### MOPGA, un programme thématique stratégique d'excellence :
 
@@ -4488,7 +4377,6 @@ Ce programme se fonde sur le concours du secteur privé, notamment des grands gr
 L'UFA compte 6 400 étudiants et 400 doctorants répartis au sein d'un vaste réseau d'établissements dans les deux pays (194 établissements en 2019). L'UFA propose des cursus binationaux, parfois tri-nationaux, aux niveaux licence et master, dans des disciplines variées (185 en 2019). Au cours de l'année universitaire 2018-2019, l'UFA a continué de consacrer 9 M€ au financement par des bourses de la mobilité de ses étudiants. L'UFA accompagne également la coopération de recherche et la structuration de cursus d'études intégrés.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 117 -->
 
 ### Priorités géographiques
 
@@ -4535,7 +4423,6 @@ Alors que les étudiants étrangers en France en 2018-2019 étudiaient à 49  %
 L'activité "Frais de représentation et de tournées des services d'action et de coopération culturelle", au sein de l'action 1 du programme, a été supprimée, en raison du transfert vers le programme 105 des crédits de fonctionnement des postes à l'étranger (dans le cadre de la réforme des réseaux de l'État à l'étranger).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4573,7 +4460,6 @@ La réserve de précaution hors titre 2 a été annulée en totalité en loi de 
 L’ensemble des crédits de titre 2 mis en réserve (326 013 € de crédits hors CAS Pensions et 45 163 € de crédits CAS Pensions) a été dégelé en fin de gestion pour assurer les opérations de paye.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 119 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -4620,7 +4506,6 @@ La consommation du programme 185 s’établit au total à 759,23 ETPT pour une d
 La consommation du programme 185 s’établit au total à 759,23 ETPT pour une dotation de 762 ETPT (soit 99,64 % de la dotation). L’approche par catégorie LOLF est présentée plus haut (remarques liminaires concernant l’ensemble des programmes).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4660,7 +4545,6 @@ Les informations relatives à l'emploi d'apprentis au ministère de l'Europe et 
 L’indicateur de gestion des ressources humaines de la Mission est affiché en tant qu’indicateur de performance 3.2 au niveau du programme 105.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 121 -->
 
 <!-- tableau id=p121-t136 pages=121 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4720,7 +4604,6 @@ Le montant au titre du versement de l'allocation d'aide au retour à l'emploi (A
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le socle de l’exécution 2018 hors CAS pensions a fait l’objet des retraitements suivants :
 
@@ -4763,7 +4646,6 @@ La ligne « Autres variations des dépenses de personnel » regroupe les autres 
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 123 -->
 
 Un commentaire d’explication des coûts se trouve dans la partie relative au programme n°105.
 
@@ -4789,7 +4671,6 @@ L’enveloppe de 4,1 M€ dédiée aux mesures catégorielles pour l’ensemble 
 Le budget de l'action sociale relevant du programme 105, les dépenses (hors titre 2) de l'action sociale sont retracées plus haut dans la partie des éléments transversaux relatifs à ce programme.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p124-t157 pages=124 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4823,7 +4704,6 @@ Le budget de l'action sociale relevant du programme 105, les dépenses (hors tit
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 125 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4876,7 +4756,6 @@ La consommation, inférieure à la cible, traduit l’objectif de la direction g
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les dotations de fonctionnement ont été versées à 94 établissements à autonomie financière (EAF). Elles recouvrent une grande diversité de situations (de 20 K€ à l’Institut français du Nigeria à près de 2 M€ à celui du Maroc), qui reflète la large palette des formats, des ressources propres et de la capacité à mobiliser des financements externes, compte tenu des contextes économiques et politiques locaux. Le fonctionnement des EAF est assuré pour 75 % par des ressources propres, hors personnels pris en charge par le ministère.
 
@@ -4910,7 +4789,6 @@ Le montant imputé sur cette catégorie concerne une dépense de communication d
 Les dépenses imputées sur cette catégorie concernent principalement des dotations de fonctionnement aux EAF ou d’appui logistique relevant des dépenses de fonctionnement de l’action 1 (57 K€), et des dépenses d’intervention relevant d’autres actions (dotations pour opération à l’Institut français du Proche-Orient pour 18 K€, subventions à des alliances françaises pour 76 K€).
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 127 -->
 
 ### Action 02
 
@@ -4938,7 +4816,6 @@ Le bilan de la mise en œuvre des mesures du plan pour la langue française est 
 - la plateforme numérique France Éducation a été lancée le 3 octobre 2019 par les deux ministres de l'Europe et des affaires étrangères et de l'éducation nationale et de la jeunesse. Elle va permettre de rendre accessible à l’international les contenus, ressources et services éducatifs francophones produits par les opérateurs publics et les industriels du secteur EdTech. Cette plateforme est au service des professeurs et des formateurs de français qu’elle accompagne dans leurs pratiques professionnelles. Depuis son lancement, plus de 30 000 utilisateurs ont été recensés sur la plateforme. Une campagne de communication (référencement dans quelques pays ciblés) sera initiée dans les prochaines semaines.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Dans le domaine de l'action culturelle, s'agissant de la promotion et du soutien des industries culturelles et créatives (ICC), le MEAE a mobilisé son réseau, les opérateurs dont il a la tutelle et les professionnels du secteur dans le cadre des dispositifs gouvernementaux famille prioritaires à l'export/états-généraux des ICC afin de renforcer les partenariats publics-privés et d'accroître la part de marché du secteur à l'international. Dans ce cadre, une mission prioritaire pour les ICC comprenant la mise en place de plans d'action a été confiée à 37 ambassadeurs par le ministre. S'agissant du rayonnement artistique et intellectuel de la France et notre influence à l’étranger en 2019, les actions mises en œuvre s’inscrivent dans une logique d’ouverture et de partenariats, et notamment :
 
@@ -4964,7 +4841,6 @@ Dans le domaine de l'action culturelle, s'agissant de la promotion et du soutien
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 129 -->
 
 <!-- tableau id=p129-t155 pages=129 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5021,7 +4897,6 @@ Après retraitement des erreurs d’imputation entre titres et activités, la co
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Au sein de ces crédits dédiés aux bourses, 2 458 876 € en AE=CP ont été consommés au titre des bourses dans le domaine du français, et 593 983 € en AE=CP au titre des bourses dans le domaine de la culture.
 
@@ -5070,7 +4945,6 @@ La sur-exécution sur cette activité tient, comme en 2018, au fait que la prise
 Ces établissements contribuent pleinement à la mise en œuvre des priorités de notre politique d’influence  : promotion et diffusion du français et rayonnement artistique et culturel. A titre d’exemple, les EAF ont contribué en 2019 au plan Langue française par des actions telles que le projet « Plan pour l’enseignement français et en français en Algérie » (dotation de 150 K€), ou encore des projets de promotion du français tels ceux déployés par l’Institut français en Inde (dotation pour opération de 144 K€) ou par celui de Bulgarie (51 K€).
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 131 -->
 
 Les EAF sont également des acteurs pivots de notre action en matière de coopération et de promotion culturelle. L’Institut français d’Algérie a par exemple participé à la 24ème édition du Salon international du Livre d’Alger, en contribuant à la conception du Pavillon France et en concevant une programmation « hors les murs » liée à l’événement. L’Institut français du Sénégal a rénové, en 2019, son antenne de Saint-Louis destinée à devenir la villa Saint-Louis Ndar, première villa de recherche et de création artistique d’Afrique subsaharienne, dont la création avait été annoncée par le président de la République lors de sa visite à Saint-Louis le 3 février 2018.
 
@@ -5115,7 +4989,6 @@ Ce montant de 6 M€ inclut aussi les dépenses relatives à la sécurisation de
 Pour mémoire, au cours des deux derniers exercices précédents (2017-2018), le MEAE a déjà mobilisé 2,37 M€ pour la sécurisation des alliances françaises à l’étranger.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Conformément à l’annonce du discours de La Sorbonne, les subventions aux alliances intègrent également 0,32 M€ en faveur de l’accompagnement à la création et au soutien d’alliances récemment labellisées, dans 14 pays (Afrique du Sud, Albanie, Tunisie, Mexique, Argentine, Russie, Ukraine, Inde, Brésil, Pologne, Roumanie, Royaume Uni, Irlande, Botswana).
 
@@ -5149,7 +5022,6 @@ Le MEAE et le MENJ mettent en œuvre le projet « France Education », moteur 
 Le réseau culturel participe pleinement au déploiement des actions en faveur du français. A titre d’exemple, notre poste à Bogota a poursuivi, en 2019, ses projets de promotion de l'enseignement scolaire du français dans les établissements privés et publics partenaires et son action de plaidoyer auprès du ministère de l’Éducation colombien, afin que l’enseignement du français soit introduit dans le « Plan national pour les langues » prévu pour 2020. A cet égard, 33 000 € ont été mobilisés par le poste pour la mise en œuvre des projets suivants : Formation de formateurs ; Cartographie du français ; Nouveaux territoires et développement du français ; Soutien aux établissements ; Formation et projets des assistants de français à l'université ; Soutien au label FrancEducation.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 133 -->
 
 En matière de coopération linguistique et éducative, notre poste à Beyrouth apporte notamment un appui à la francophonie scolaire et universitaire. A ce titre, le poste a dédié 60 000 € en 2019 à la mise en œuvre des projets suivants : mise en œuvre du plan de formation pédagogique des établissements labellisés CELF (certification des établissements en langue française) et LFE (LabelFrancEducation), ainsi que soutien aux universités pour des projets structurants et appui aux projets de valorisation de la francophonie universitaire (associations) - colloques et séminaires.
 
@@ -5172,7 +5044,6 @@ Notre poste au Nigeria, pays stratégique dans le domaine de l’audiovisuel afr
 88 916 € ont été imputés par erreur en bourses et échanges d’expertise en compte 64, alors que ces activités relèvent des transferts aux ménages.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 03
 
@@ -5225,7 +5096,6 @@ Le niveau de consommation est stable par rapport à 2018 et la sous-consommation
 Cf. partie « GRANDS PROJETS TRANSVERSAUX ».
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 135 -->
 
 #### Échanges d’expertise
 
@@ -5275,7 +5145,6 @@ Ces dépenses couvrent des actions de plaidoyer en faveur des ODD et des modalit
 Les services de coopération des ambassades sont les relais de nos universités et laboratoires de recherche à l’international : ils fournissent des analyses et du conseil sur les systèmes locaux, les partenariats et les politiques scientifiques, ils reçoivent et guident les délégations de nos établissements et préparent les visites des délégations étrangères en France, ils promeuvent l’image d’une France puissance de savoir et puissance scientifique (séminaires, colloques, interventions dans les médias), ils veillent à l’insertion de la France dans les réseaux mondiaux de la recherche de pointe en développant des actions de politique scientifique et d’influence et en préparant les commissions mixtes (avec Chine, Japon, Singapour, États-Unis, Russie, Norvège, Suisse, etc.). Ils coordonnent leurs actions avec celle des centres de recherche présents localement (représentations du CNRS, laboratoires IRD ou CIRAD, etc.) et centres de recherche locaux coopérant avec la France (tels que les Instituts Pasteur). Ils évaluent annuellement les fouilles archéologiques et nos coopérations dans ce domaine. Ils appuient la mise en place de filières francophones et de doubles-diplômes (recensements réalisés en 2019 en Italie, Algérie, Kenya, etc.). En 2019, ils ont été la cheville ouvrière de la mise en œuvre de la réforme Bienvenue en France, à travers leur tutelle exercée sur les bureaux « Campus France » (instruction des dossiers de candidature étudiante aboutissant à la délivrance de près de 100 000 visas pour études). Ils construisent et instruisent des programmes de bourses. Ils mettent en place des débats d’idées sur les sciences humaines et sociales et les objectifs de développement durable (cette année en particulier dans le cadre de la Nuit des idées, dont le thème était « Être vivant »). En 2019, ils ont porté la création de nouvelles universités françaises à l’étranger, à Tunis et à Dakar, et d’un hub de près de cent formations dans les domaines techniques et scientifiques à Abidjan. Ils conseillent l’AFD lorsqu’elle conduit des programmes dans l’enseignement supérieur notamment en Afrique et le MEN sur ses centres d’excellence en lien avec des entreprises.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p136-t269 pages=136 -->
 - **Titre** : Le montant corrigé de l’action 4 s’établit comme suit :
@@ -5317,7 +5186,6 @@ Les services de coopération des ambassades sont les relais de nos universités 
 Ces dotations de fonctionnement ont été versées pour un montant total de 4,1 M€ à 24 Instituts français de recherche à l’étranger (IFRE), structures de recherche en d’archéologie et en sciences humaines et sociales gérées sous la tutelle conjointe du MEAE et du CNRS. Ces dotations ont été comprises entre 47 K€ (IFEAC, Bichkek) et 915 K€ (IFPO, Beyrouth).
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 137 -->
 
 #### Dotations pour opérations aux EAF
 
@@ -5370,7 +5238,6 @@ La sous-consommation sur cette ligne s'explique par un taux de chute lié à des
 Cf. partie « GRANDS PROJETS TRANSVERSAUX ».
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p138-t161 pages=138 -->
 - **Titre** : Échanges d’expertise et échanges scientifiques (dont partenariats Hubert Curien)
@@ -5394,7 +5261,6 @@ Autre illustration sur une géographie complémentaire, le CEFIPRA est un organi
 Les postes financent enfin des missions d’experts du HCERES, venant évaluer la qualité des systèmes d’enseignement supérieurs locaux, comme en Amérique latine, ce qui permet de poser le système français d’enseignement supérieur comme une référence mondiale.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 139 -->
 
 #### Autres crédits d’interventions
 
@@ -5443,7 +5309,6 @@ Cette sous-exécution par rapport à la LFI s'explique par des fongibilités eff
 Les autres crédits d'intervention mis en œuvre par les postes et dans certains cas directement par le Département, visent à renforcer l’attractivité universitaire de la France et dans le domaine de la recherche par l’intermédiaire notamment de contribution aux universités franco-étrangères, par le soutien aux formations supérieures délocalisées ou à des partenaires scientifiques dans des domaines stratégiques.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les subventions versées par le Département visant à encourager la mobilité étudiante concernent les organismes suivants : Erasmus + ; les collèges universitaires franco-russes (CUF), programme majeur d’influence en Russie ; mais également le Conseil africain et malgache pour l’enseignement supérieur et le Conseil franco-québécois de coopération universitaire (CFQCU). Par exemple, en 2019, plus de 500 étudiants étaient inscrits dans les programmes franco-russes des CUF, dont les diplômés sont plébiscités. La subvention allouée au CFQCU a quant à elle permis de soutenir le financement de deux projets de mobilité et de recherche franco-québécois.
 
@@ -5462,7 +5327,6 @@ Au sein du réseau, les 131 SCAC et les 5 services pour la science et la technol
 - le soutien à la structuration de filières francophones propres aux universités des pays partenaires. Par exemple en Égypte, à travers des subventions annuelles qui s'élèvent en moyenne de 50 000 à 100 000€, mais aussi de mises à disposition d’experts techniques internationaux ;
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 141 -->
 
 - l’organisation d’événements de grande ampleur ayant permis un saut qualitatif dans la structuration des échanges. Par exemple, les Premières Assises franco-colombiennes de l’enseignement supérieur, de la recherche et de l’innovation, organisées en Colombie en juin dernier, ont mobilisé 1300 participants dont 50 établissements d’enseignement supérieur, 41 organismes de recherche français et une cinquantaine d’entreprises. Elles ont donné lieu au lancement de deux nouveaux projets du CNRS (un IRP sur la biodiversité et un IEA en géothermie). Ont été signés également un nouvel accord de coopération entre le CIRAD et l’Université Technologique de Pereira et un accord de coopération entre l'École nationale supérieure de techniques avancées (ENSTA), NAVAL GROUP, l’Université Technologique de Bolivar (UTB) et l’Université Nationale de Colombie (UNAL) pour la création de 2 masters conjoints en architecture navale et en architecture de systèmes embarqués. Enfin, ces rencontres ont positionné la nouvelle association franco-colombienne de chercheurs COLIFRI (350 chercheurs, 30 universités impliquées) comme le réseau de référence en matière d’ESR entre la France et la Colombie.
 
@@ -5501,7 +5365,6 @@ La nomenclature budgétaire du programme ne prévoit pas de dépense d’interve
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -5541,7 +5404,6 @@ Le montant de 5 031 € en transferts aux entreprises est une erreur d’imputat
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 143 -->
 
 ### Action 07
 
@@ -5598,7 +5460,6 @@ Hors réserve, le montant de la SCSP versée à Atout France s’est élevée à
 0,2 M€ ont été imputés par erreur en titre 3. Il s’agit principalement des dépenses liées au sommet Choose France, réimputées en compte 64.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -5630,7 +5491,6 @@ La consommation de ces crédits provient notamment :
 - du financement du sommet Choose France (0,2 M€).
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 145 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -5713,10 +5573,8 @@ La consommation de ces crédits provient notamment :
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 147 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -5769,7 +5627,6 @@ La consommation de ces crédits provient notamment :
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2019 -->
 
 ## OPÉRATEURS
 
@@ -5790,7 +5647,6 @@ Au cours de l'année 2019, l'AEFE a poursuivi ses efforts pour se mettre en conf
 En 2019, la subvention pour charges de service public s’est établie à près de 381 M€ en diminution de 14,5 M€ en raison de la prise en charge de dépenses de sécurité par le compte d’affectation spéciale « Gestion du patrimoine immobilier de l’État » (programme 723). Dans la continuité de l’exercice 2018, la gestion a été marquée par la poursuite des efforts entrepris pour consolider la situation financière de l’agence, notamment par la maîtrise de sa masse salariale. Le schéma d’emplois triennal engagé en 2018 a été poursuivi et même anticipé à la faveur du calendrier des mouvements des personnels avec des suppressions d’effectifs sous plafond réalisées en avance de phase (fermeture de 179 postes dont 77 postes d’expatriés) compensées par des emplois hors plafond qui correspondent à des agents de droit local. Le recouvrement des créances a fait l’objet d’une attention particulière afin d’optimiser le niveau des recettes et de consolider la trésorerie fragile des services centraux (déblocage partiel des remontées de fonds des établissements en Tunisie). Afin d’assurer l’atterrissage budgétaire 2019, l’agence a eu recours à l’anticipation de la facturation aux établissements sur 2020, pour près de 30 M€ (en diminution par rapport à 2018 de 15 M€).
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2019 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 149 -->
 
 <!-- tableau id=p149-t226 pages=149 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -5821,7 +5677,6 @@ Le montant de la dotation du MEAE à l’Agence s’établit en 2019 :
 - une dotation en fonds propres de 1 016 K€ a été allouée à l’AEFE sur les crédits du programme 723 « Opérations immobilières nationales des administrations centrales les crédits du programme 723 (CAS) » dans le cadre du plan de sécurisation des établissements en gestion directe (EGD).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2019 -->
 
 ### COMPTE FINANCIER 2019
 
@@ -5869,7 +5724,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 En 2019, l’AEFE a présenté pour la troisième année consécutive un budget initial hors doubles flux, c'est à-dire neutralisant les masses budgétaires auparavant retracées par les services centraux et les établissements en gestion directe (EGD) (tels que les crédits dédiés à l’aide à la scolarité ou la participation à la rémunération des résidents). Ce retraitement des doubles flux conduit à une diminution optique du budget de l'Agence, permettant de mieux refléter la réalité économique de l'opérateur. Les montants neutralisés étant équivalents en dépenses et en recettes, cette modification budgétaire et comptable est sans incidence sur l'équilibre global de l'Agence : les différents agrégats restent identiques avec et hors doubles flux (solde budgétaire, fonds de roulement, trésorerie).
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2019 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 151 -->
 
 Cependant, le budget de l'AEFE a été exécuté en tenant compte des doubles flux. Le compte financier 2019 de l'opérateur est donc présenté avec doubles flux. Cela explique notamment la divergence constatée entre les subventions de l’État inscrites en compte financier et les ressources présentées dans le tableau de financement de l’État, le compte financier retraçant, en doubles flux, les bourses affectées dans les EGD.
 
@@ -5900,7 +5754,6 @@ S'agissant des produits, le taux d’exécution est de 100,7 % avec une plus-val
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p152-t130 pages=152 -->
 - **Unité** : (en milliers d'euros)
@@ -5958,7 +5811,6 @@ S'agissant des produits, le taux d’exécution est de 100,7 % avec une plus-val
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2019 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 153 -->
 
 <!-- tableau id=p153-t127 pages=153 -->
 - **Unité** : (en milliers d'euros)
@@ -6004,7 +5856,6 @@ La consommation 2019 s'élève à 10 440 ETPT, dont 5 708 ETPT sous plafond et 4
 Compte tenu des difficultés budgétaires rencontrées depuis 2016, l’Agence a décidé, au moment du vote du budget initial 2019, de rationaliser la gestion de ses emplois en adoptant un schéma d’emplois négatif sur les effectifs payés par les services centraux sous plafond (179 ETP, dont 77 expatriés et 102 résidents) et de les remplacer, à chaque fois que possible, par des emplois recrutés localement par les établissements, ces personnels étant imputés sur l’effectif dit hors plafond car à la charge directe des établissements d’enseignement.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2019 -->
 
 ### ATOUT-FRANCE
 
@@ -6039,7 +5890,6 @@ La subvention pour charges de service public s’élève, en 2019, à hauteur de
 Le montant des autres transferts correspond au reversement spécifique de la part du ministère de l’Europe et des affaires étrangères au titre des recettes liées aux visas. En 2019, conformément au décret n°  2018-693 du 2 août 2018 modifiant le décret n° 2015-1819 du 30 décembre 2015 portant attribution de produits au budget du ministère de l’Europe et des affaires étrangères, la part du produit des recettes additionnelles des droits de visa (ADP visas) à Atout France s’est élevée à hauteur de 4,9 M€ (un avenant à la convention a été signé afin de finaliser 337 K€ d'opérations en 2020 ce qui explique l'écart entre les financements de l'État ci-dessus et les subventions de l'État affichés dans le compte de résultat).
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2019 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 155 -->
 
 Complétée par des financements supplémentaires auprès des collectivités et du secteur privé, pour un montant de 253 k€, cette ressource a contribué à des actions de promotion de la destination France et de ses marques mondiales à l’international, en ciblant particulièrement les pays prioritaires pour le tourisme, définis en fonction du potentiel émetteur du marché.
 
@@ -6088,7 +5938,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2019 -->
 
 L'exécution 2019 a dépassé de 8,8 % le budget initial de l'opérateur grâce à un niveau exceptionnel de partenariats notamment dans le cadre du dispositif "CIT". A l'appui des recettes visas affectées à Atout France à hauteur de 4,6 M€, les partenaires privés et publics ont mobilisé plus de 9 M€, permettant des actions de grande envergure.
 
@@ -6119,7 +5968,6 @@ Ce tableau remplace celui situé ci-dessous. Il est soumis à certification du c
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2019 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 157 -->
 
 <!-- tableau id=p157-t136 pages=157 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS
@@ -6162,7 +6010,6 @@ L'agence a par ailleurs poursuivi ses actions d'accompagnement des postes diplom
 L'opérateur a également renforcé son rôle de catalyseur des initiatives internationales des établissements d'enseignement supérieur et de recherche, à travers le Forum Campus France, qui associe désormais 375 entités (12 de plus qu'en 2018). Il a continué par ailleurs à déployer le réseau France Alumni, qui compte aujourd'hui plus de 300 000 membres dans 122 pays. Il continue à produire des publications institutionnelles sur les grandes tendances de la mobilité internationale universitaire, avec des focus sur certains pays, ainsi que des fiches de promotion de la recherche en France.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2019 -->
 
 Concernant son activité de gestion de la mobilité, l'agence a géré 29 642 mobilités en 2019. Outre les nombreuses bourses sélectionnées par les ambassades , l'opérateur a également géré les programmes portés par la France au niveau central : programme pour les meilleurs étudiants de master et doctorat (EIFFEL), programme pour les meilleurs bacheliers étrangers du réseau des lycées homologués par l'agence pour l'enseignement du français à l'étranger (Excellence Major), programme pour les jeunes chercheurs sur le climat (Make our planet great again). Il gère également 1 400 missions de coopération de sécurité et de défense et près de 4 000 mobilités dans le cadre des partenariats Hubert Curien (PHC). Enfin, l'opérateur a développé ses activités de gestion pour le compte de gouvernements étrangers ou d'entités privées.
 
@@ -6204,7 +6051,6 @@ L’opérateur a poursuivi des efforts d'adaptations internes entamées lors des
 En 2019, le montant total des transferts du MEAE liés aux bourses et échanges d'expertise et scientifiques s'élève à 62,35 M€, soit 55,06 M€ sur le programme 185 et 7,29 M€ sur le programme 209.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2019 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 159 -->
 
 Pour le programme 185, le montant des transferts liés aux bourses s'établit à 40,07 M€, 5,8 M€ pour les missions et invitations et 5,24 M€ pour les Programmes Hubert Curien (PHC). Le montant total des programmes spécifiques financés sur le programme 185 (Chateaubriand, MOPGA, Profas B+, bourses Patrimoine Afrique) s’établit à 3,94 M€.
 
@@ -6241,7 +6087,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p160-t141 pages=160 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -6285,7 +6130,6 @@ Les dépenses d’investissement s’élèvent à 1,98 M€ et sont légèrement
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2019 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 161 -->
 
 <!-- tableau id=p161-t130 pages=161 -->
 - **Unité** : (en milliers d'euros)
@@ -6351,7 +6195,6 @@ Les dépenses d’investissement s’élèvent à 1,98 M€ et sont légèrement
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p162-t237 pages=162 -->
 - **Unité** : (en milliers d'euros)
@@ -6396,7 +6239,6 @@ Cette exécution s’explique principalement :
 - Au titre des autres financements de l’Etat (7,11 M€), par une augmentation par rapport au budget initial (6,85 M€) du fait de recettes liées à la gestion des mobilités du MEAE en augmentation (+0,27 M€) ;
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2019 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 163 -->
 
 - Au titre des subventions pour charge de service public (5,57 M€), par une stabilité par rapport aux prévisions initiales ;
 
@@ -6434,7 +6276,6 @@ En 2019, l'opérateur a poursuivi la mise en œuvre du contrat d’objectifs et 
 En 2019, un avenant à l'accord d'entreprise a opéré une refonte du cadre salarial de l'opérateur. Dans le respect de la maîtrise des dépenses de personnel, cet accord vise à accroître l’attractivité des carrières au sein de l'Institut français en introduisant une logique de performance dans les rémunérations des salariés, davantage de perspectives en termes d'évolution professionnelle ainsi qu'une plus grande souplesse dans l'organisation du temps de travail.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2019 -->
 
 L'établissement a signé un nouveau bail commercial afin de prolonger au 1er février 2020 l'occupation des locaux situés au Carré Suffren. L’Institut français devra toutefois dans les meilleurs délais (minimum de 2 ans et maximum de 3 ans) trouver d’autres locaux en conformité avec les critères de la Direction de l'Immobilier de l’État afin de limiter et maîtriser ses coûts de structure. En outre, le rapprochement de l'Institut français et de la Fondation Alliance française, souhaité par le président de la République, a vocation à se traduire par un rapprochement des deux structures dont les modalités n'ont pas encore été validées.
 
@@ -6471,7 +6312,6 @@ Par ailleurs, le MEAE a procédé à un transfert, depuis le programme 185, pour
 Le MEAE a également contribué depuis le P209 "Solidarité à l'égard des pays en développement" au Fonds de solidarité pour les projets innovants, les sociétés civiles, la francophonie et le développement humain (FSPI) "IF Classe" pour 150K€. Le ministère de l’Education nationale et de la Jeunesse et celui de la Cohésion des territoires ont contribué à hauteur respective de 25 K€ et 50 K€ au financement du Dialogue de Trianon tandis que le ministère de la
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2019 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 165 -->
 
 Culture finance des opérations fléchées depuis le P131, le P224 et le P334 à hauteur de 2 154 K€ (Biennale de Venise, Triennale de Milan, États généraux du livre en français, Résidences, etc).
 
@@ -6523,7 +6363,6 @@ L'exécution 2019 présente un résultat comptable bénéficiaire de +5,5 M€. 
 Par ailleurs, s'agissant des produits, si la subvention pour charges de service public du ministère de l'Europe et des Affaires étrangères demeure inchangée en exécution, de nouvelles subventions ont été intégrées en cours de gestion telles que l’augmentation de celle du ministère de la Culture, la subvention du ministère de l’Éducation Nationale et de la Jeunesse de 25 K€ ou encore celle du ministère de la Cohésion des territoires de 50 K€. Concernant la ligne « autres produits », elle intègre principalement les levées de fonds de mécénat au titre de la Saison Africa 2020 pour un montant de 5,9 M€ d'une part, mais aussi le partenariat avec la fondation Bettencourt Schueller au titre de la Villa Kujoyama.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2019 -->
 
 Pour mémoire, l'Institut français avait terminé l'année 2018 avec un résultat comptable déficitaire de -908 K€.
 
@@ -6584,7 +6423,6 @@ Pour mémoire, l'Institut français avait terminé l'année 2018 avec un résult
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2019 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 167 -->
 
 <!-- tableau id=p167-t162 pages=167 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6630,7 +6468,6 @@ Pour mémoire, l’Institut français avait terminé l’année 2018 avec un sol
 Cette progression du solde budgétaire tient à l’encaissement de recettes complémentaires allouées en cours de gestion (subventions ministérielles : complément du ministère de la Culture, 25 K€ du ministère de l’Éducation Nationale et de la Jeunesse et 50K€ du ministère de la Cohésion des territoires au titre de la participation au financement du Dialogue de Trianon ; projets européens ou encore recettes de mécénats) et à des crédits de paiements sous-consommés au regard de la prévision initiale sur l'ensemble des lignes budgétaires (personnel, fonctionnement, investissement).
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Diplomatie culturelle et d'influence Programme n° 185 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p168-t136 pages=168 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS
@@ -6656,7 +6493,6 @@ Si le plafond d’emplois n’a pas été entièrement consommé, cela tient à 
 Par ailleurs, la LFI 2019 indiquait 2 ETPT hors plafond tandis que le réalisé est de 2,55 ETPT. Un recrutement supplémentaire, temporaire et financé sur fonds européens, a été autorisé par les administrateurs lors du vote du budget initial 2019, portant ainsi l'autorisation de recrutement hors plafond de l'Institut français à 3 ETPT en 2019.
 
 <!-- p. 169 -->
-<!-- entete-page: PROGRAMME 151 -->
 
 # Français à l'étranger et affaires consulaires
 
@@ -6672,7 +6508,6 @@ Par ailleurs, la LFI 2019 indiquait 2 ETPT hors plafond tandis que le réalisé 
 <!-- /sommaire -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Français à l'étranger et affaires consulaires Programme n° 151 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6711,7 +6546,6 @@ Il convient de rappeler qu’en 2019 :
 - le programme 151 a bénéficié d'un transfert en base de 2 M€ du fonds pour le développement de la vie associative du programme 163 "Jeunesse et vie associative" afin de financer le nouveau dispositif compensatoire de soutien au tissu associatif des français à l'étranger (STAFE). Le programme 151 avait bénéficié d'une transfert de ce même montant en gestion 2018 ;
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2019 Français à l'étranger et affaires consulaires BILAN STRATÉGIQUE Programme n° 151 171 -->
 
 - au titre de l'organisation matérielle et logistique des éléctions européennes des français de l'étranger, le ministère a bénéficié d'un transfert du programme 232 "Vie politique, culturelle et associative" du ministère de l'Intérieur à hauteur de 2,5 M€.
 
@@ -6732,7 +6566,6 @@ Ainsi en 2019, la consommation sur les 3 actions du programme 151 s’est établ
 ### INDICATEUR 1.3 Dématérialisation des services consulaires
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6783,7 +6616,6 @@ Visas :
 Le délai moyen de délivrance des visas de court séjour correspond à la moyenne des délais de délivrance des visas de court séjour qui ne nécessitent pas de consultation préalable (administration centrale, ministère de l’intérieur ou partenaires Schengen) établis dans l’ensemble des représentations consulaires françaises dans le monde. Ce délai est mesuré entre la date de dépôt de la demande et la date d’édition de la vignette visa. Les délais de traitement des demandes de visas qui aboutissent à un refus ne sont pas pris en compte dans cette moyenne ; en effet, à ce jour, aucun outil ne permet de mesurer le délai écoulé entre le dépôt d’une demande de visa et la notification de refus au demandeur.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Français à l'étranger et affaires consulaires Programme n° 151 173 -->
 
 ### INDICATEUR 1.2 Nombre de documents délivrés par ETPT
 
@@ -6845,7 +6677,6 @@ Nombre de Français inscrits au Registre en ligne dans l'année / Nombre de Fran
 En 2018, le MEAE s’est donné comme objectif de moderniser les outils de pilotage et de suivi de l'activité destinés aux postes consulaires et à l'administration centrale. La députée Anne GENETET soulignait de son côté dans son rapport sur la mobilité internationale des Français la nécessité de disposer d’une mesure de l’activité consulaire spécialement adaptée à la réalité de nos postes. De cette réflexion est né l’infocentre OSCAR (Outil de Suivi Consulaire par Analyses et Restitutions), mis en service en décembre 2018.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Français à l'étranger et affaires consulaires Programme n° 151 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Alors que l’ancien dispositif de contrôle de gestion ne concernait que 57 postes consulaires qui devaient renseigner manuellement 80 % des indicateurs, l’infocentre OSCAR prend en compte l'activité de la quasi totalité du réseau et est automatiquement alimenté par les applications consulaires (REGISTRE pour la gestion des administrés dans chaque circonscription consulaire, RMV pour les visas, GRECO pour les actes d’état civil, TES pour les titres électroniques sécurisés, etc.). Quelques indicateurs restent renseignés manuellement par les postes consulaires ou sont intégrés directement par le secrétariat du programme 151 (comme le fichier de suivi des ETP dédié à l’activité consulaire à l’étranger).
 
@@ -6874,7 +6705,6 @@ Le délai moyen de délivrance des copies et extraits d'actes s'établit à 15,5
 Le délai de délivrance des visas de court séjour ne nécessitant pas de consultation des services administratifs français ou de nos partenaires Schengen est stable et s’établit à 4,84 jours.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Français à l'étranger et affaires consulaires Programme n° 151 175 -->
 
 ### 1.2 NOMBRE DE DOCUMENTS DÉLIVRÉS PAR ETPT
 
@@ -6903,7 +6733,6 @@ L’externalisation de l’ensemble du processus de délivrance des visas par de
 Grâce aux opérations de communication sur le site France Diplomatie, sur les sites internet des postes consulaires et au travail effectué par les postes consulaires auprès des usagers, le taux de dématérialisation des inscriptions au registre des Français établis hors de France continue d’augmenter. Il est de 44 % en 2019 contre 39 % en 2017.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Français à l'étranger et affaires consulaires Programme n° 151 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -6946,7 +6775,6 @@ Grâce aux opérations de communication sur le site France Diplomatie, sur les s
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Français à l'étranger et affaires consulaires Programme n° 151 177 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6981,7 +6809,6 @@ Grâce aux opérations de communication sur le site France Diplomatie, sur les s
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Français à l'étranger et affaires consulaires Programme n° 151 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -7019,7 +6846,6 @@ Grâce aux opérations de communication sur le site France Diplomatie, sur les s
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Français à l'étranger et affaires consulaires Programme n° 151 179 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7069,7 +6895,6 @@ Grâce aux opérations de communication sur le site France Diplomatie, sur les s
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Français à l'étranger et affaires consulaires Programme n° 151 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p180-t136 pages=180 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -7098,7 +6923,6 @@ Grâce aux opérations de communication sur le site France Diplomatie, sur les s
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 181 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7143,7 +6967,6 @@ Les crédits hors titre 2 du programme 151 inscrits en PLF s’établissent en L
 Aucun dégel de la réserve de précaution n'a été demandé en gestion sur le HT2.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les mouvements réglementaires suivants sont intervenus en cours de gestion :
 
@@ -7189,7 +7012,6 @@ Le programme 151 bénéficie de deux fonds de concours et d’une attribution de
 Aucun dégel de la réserve de précaution n'a été demandé en gestion sur le HT2.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 183 -->
 
 L’ensemble des crédits de titre 2 mis en réserve (1 M€ de crédits hors CAS Pensions et 0,14 M€ de crédits CAS Pensions) a été dégelé en fin de gestion pour assurer les opérations de paye.
 
@@ -7234,7 +7056,6 @@ L’ensemble des crédits de titre 2 mis en réserve (1 M€ de crédits hors CA
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La consommation du programme 151 s’établit au total à 3202,34 ETPT pour une dotation de 3282 ETPT (soit 97,57 % de la dotation). L’approche par catégorie LOLF est présentée plus haut (remarques liminaires concernant l’ensemble des programmes).
 
@@ -7273,7 +7094,6 @@ A titre indicatif, sur le périmètre ministériel, la consommation de la catég
 L’indicateur de gestion des ressources humaines de la Mission est affiché en tant qu’indicateur de performance 3.2 au niveau du programme 105.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 185 -->
 
 <!-- tableau id=p185-t136 pages=185 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -7333,7 +7153,6 @@ Le montant au titre du versement de l'allocation d'aide au retour à l'emploi (A
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le socle de l’exécution 2018 hors CAS pensions a fait l’objet des retraitements suivants :
 
@@ -7376,7 +7195,6 @@ La ligne « Autres variations des dépenses de personnel » regroupe les autres 
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 187 -->
 
 Un commentaire d’explication des coûts se trouve dans la partie relative au programme n°105.
 
@@ -7403,7 +7221,6 @@ L’enveloppe de 4,1 M€ dédiée aux mesures catégorielles pour l’ensemble
 Le budget de l'action sociale relevant du programme 105, les dépenses (hors titre 2) de l'action sociale sont retracées plus haut dans la partie des éléments transversaux relatifs à ce programme.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p188-t157 pages=188 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7439,7 +7256,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Les engagements non couverts par des paiements au 31 décembre 2019 s’établissent à 0,95 M€.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 189 -->
 
 Le montant total des charges à payer est de 548 776 €. Il correspond principalement à des factures liées aux projets de modernisation de l’administration consulaire (409 k€, notamment une facture non parvenue de l’UGAP de 93 k€) et à la mise en place de la solution de vote par internet (79 k€).
 
@@ -7458,7 +7274,6 @@ Hors charges à payer, le montant total des restes à payer s’élève à 404 6
 4/. Diverses dépenses du service central de l’état civil : 6 980 €.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7514,7 +7329,6 @@ Le reste des dépenses correspond aux dépenses de fonctionnement (0,15 M€) :
 - organisation et participation au 70e anniversaire de l’assemblée des Français de l’étranger ;
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 191 -->
 
 - dépenses liées au site internet (maintenance du site internet de l’AFE) et aux boîtes de messagerie des conseillers (hébergement).
 
@@ -7561,7 +7375,6 @@ Consommation CP : 0,17 M€
 L’acheminement depuis l’Imprimerie nationale des passeports biométriques vers les postes consulaires en vue de leur remise aux usagers est effectué, depuis le 1er juillet 2015, par Chronopost dans le cadre de la convention signée entre le MEAE et l’agence nationale des titres sécurisés (ANTS) et du marché conclu à cet effet entre l’ANTS et Chronopost.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les passeports sont acheminés par Chronopost, soit au service de la valise diplomatique en vue de leur transport vers les postes, soit directement aux 34 postes dont les volumes de délivrance sont importants, en vue d’optimiser les délais de livraison et d’améliorer la qualité du service rendu aux usagers, soit au bureau des visas et passeports diplomatiques (CMV) pour les passeports biométriques diplomatiques et de service délivrés par ou pour le compte du MEAE.
 
@@ -7602,7 +7415,6 @@ De nouveaux partenariats ponctuels ont été conclus avec des médias spécialis
 La participation à trois salons dédiés à l’expatriation, dont l’un, Salon « S’expatrier Mode d’emploi », en tant que co-organisateur avec six autres institutions, le Forum Expat organisé par le groupe Le Monde et le Salon du Travail –
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 193 -->
 
 J’ose ont été également financés sur ces crédits ainsi que l'organisation des journées du réseau consulaire et la maintenance du simulateur « Retour en France ».
 
@@ -7643,7 +7455,6 @@ Consommation CP : 0,03 M€
 Les crédits de lutte contre la fraude ont permis à des postes dans 25 pays (Afrique du Sud, Albanie, Bahreïn, Bangladesh, Cameroun, Canada, Chine, Côte d’Ivoire, Égypte, Émirats arabes unis, Espagne, Gabon, Guinée, Inde,
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Irak, Madagascar, Malte, Maroc, Norvège, Pakistan, Philippines, Royaume-Uni, Russie, Togo, Tunisie) d’équiper ou de renouveler leurs équipements de détection de la fraude documentaire. Ces crédits ont également été utilisés pour permettre la vérification d’actes d’état civil étranger, facilitant ainsi la détection d’actes irréguliers ou frauduleux, ainsi que la rédaction d’études juridiques par des avocats conseils auprès des postes diplomatiques et consulaires.
 
@@ -7678,7 +7489,6 @@ Les travaux de conception et de développement de l'application CIRCE pour la ge
 Dans le domaine de l’état civil, en 2019, le MEAE a engagé les travaux nécessaires au chantier de dématérialisation complète de la gestion des actes d’état civil, conformément à la loi n° 2018-727 du 10 août 2018 pour un État au service d'une société de confiance (ESSOC), à travers le projet de registre de l’état civil électronique (RECE). Ce registre dématérialisé permettra également d’assurer un meilleur service à l’usager, qui pourra, par exemple, se voir délivrer un extrait ou une copie d’acte dématérialisé directement sur son compte personnel "service-public".  60 % des dépenses engagées en 2019 en matière d’état-civil ont été destinées au financement des prestations AMOA et AMOE nécessaires au démarrage du projet RECE dont les premiers livrables sont attendus en 2020. La dépense restante (0,25 M€) a concerné la maintenance en condition opérationnelle du système existant.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 195 -->
 
 En matière d'aide au pilotage de l'activité des services consulaires, la DFAE a continué d’enrichir l’infocentre OSCAR, outil permettant de consolider et d'agréger les données de gestion en vue de fournir des restitutions à l'administration centrale ainsi qu'aux postes qui y ont accès depuis décembre 2018.
 
@@ -7717,7 +7527,6 @@ Consommation AE : 0,74 M€
 Consommation CP : 0,74 M€
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 A l’étranger, les crédits ont permis aux postes diplomatiques et consulaires d’organiser les élections européennes, et notamment les tournées consulaires pour le recueil des procurations.
 
@@ -7760,7 +7569,6 @@ Le coût total des dépenses de rapatriement effectuées en 2019 est de 493 386 
 Ce poste de dépense est par nature extrêmement variable. Le nombre de rapatriements effectués en 2019 est supérieur à celui de 2018. Ainsi, 190 personnes ont été rapatriées, contre 177 en 2018. Parmi nos ressortissants rapatriés, 56 l’ont été pour raison médicale (parmi eux 2 évacuations sanitaires urgentes) et 134 compatriotes ont été rapatriés sur critère d’indigence. A ce titre, France Horizon a accueilli 72 personnes. Par ailleurs, 38 compatriotes ont été accueillis en France par leur famille et 3 par une autre association  ; 12 bacheliers français boursiers de l’AEFE ont pu bénéficier d’un rapatriement pour études supérieures en France et 3 mineurs isolés ont été rapatriés en vue de rejoindre leurs parents ou d’être confiés aux services de l’Aide Sociale à l’Enfance. Enfin, 6 personnes ont pu être rapatriées dans le cadre de tentatives de mariages forcés.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 197 -->
 
 Le coût moyen d’un rapatriement est de 2597 € en 2019, soit une baisse de 24 % par rapport à 2018. Cette baisse s’explique par le caractère fluctuant des tarifs aériens, de l’éloignement géographique de nos compatriotes et de l’urgence variable dans laquelle se trouvent nos ressortissants, laissant une marge de manœuvre et une flexibilité plus ou moins importantes dans le choix des dates de vols. Par ailleurs, sur le plan sanitaire, les infrastructures médicales locales ne permettant pas systématiquement la réalisation d’actes hospitaliers complexes dans des conditions sanitaires satisfaisantes, le rapatriement peut demeurer le seul dispositif permettant une prise en charge médicale adaptée. La recherche systématique de financements annexes (familles, solidarité de la communauté française, sociétés d’entraide) permet de limiter ces dépenses, en vue de préserver les deniers publics et de ne les mobiliser que pour des cas d’extrême urgence. Il est également à noter que 70% des rapatriements sanitaires réalisés en 2019 ont eu lieu depuis la zone UE et près de la moitié d’entre eux ont permis l’application des termes de la Convention d’assistance du Conseil de l’Europe de 1953 impliquant donc un impact budgétaire limité pour le Département.
 
@@ -7795,7 +7603,6 @@ Consommation CP : 368 600 €
 La loi de modernisation sociale du 17 janvier 2002 – article L.766-2-3 – a instauré une aide à l’accès à la Caisse des Français de l’étranger (CFE) : la catégorie, dite "aidée", qui a pour objet de permettre à nos compatriotes expatriés les plus démunis de bénéficier de la protection sociale offerte par la CFE tout en s’acquittant d’une cotisation minorée. Ce dispositif est ouvert aux personnes disposant de revenus inférieurs ou égaux à la moitié du taux de base de la Sécurité Sociale.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Conformément à l’article 140 de la LFI pour 2011, l’État prend en charge une partie du coût des cotisations des Français de cette catégorie. En conséquence, le premier alinéa de l’article L.766-9 du code de la sécurité sociale prévoit que le budget de l’action sanitaire et sociale est financé « par la Caisse des Français de l’étranger et par un concours de l’État ».
 
@@ -7834,7 +7641,6 @@ En exécution, 13,1 M€ ont été dépensés durant l’année 2019 (soit un ta
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 199 -->
 
 Quelques points méritent d’être soulignés :
 
@@ -7861,7 +7667,6 @@ Par ailleurs, en ce qui concerne les pays de l’Union européenne (hors nouveau
 Toutefois, il est apparu nécessaire d’instaurer un dispositif capable d'atténuer les effets négatifs de ce transfert (baisse de prestations subie par nos compatriotes suite à ce changement de régime, personnes pénalisées par les éventuels critères de durée de résidence, etc.). Cette prestation spécifique adaptée à l’Union européenne, appelée prestation d’assistance consulaire (PAC), est en tout état de cause plafonnée au niveau des allocations auxquelles les bénéficiaires auraient pu prétendre avant leur suppression.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 En 2019, 334 471 € ont été attribués à nos compatriotes résidant dans ces pays sous forme de PAC, soit une augmentation de 14,4 % par rapport à 2018. Cette hausse importante s’explique probablement par l’installation, dans nos postes du Sud de l’Europe, de personnes âgées, aux revenus modestes, certaines en provenance de pays en crise d’Amérique latine.
 
@@ -7896,7 +7701,6 @@ Partenaires indispensables de l'action de l’État en faveur de nos compatriote
 En 2019,  408 000 € ont été inscrits en loi de finances au titre des OLES, ramenés à 395 760 € après application de la réserve de précaution (3 %). Suite à des redéploiements de crédits non employés « affaires sociales » en centrale et en poste, ce sont finalement 416 685 € qui ont été notifiés puis délégués aux OLES. Il convient de noter que des erreurs d’imputation budgétaire commises en poste font apparaitre une consommation Chorus à 440 235 €.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 201 -->
 
 Le montant délégué aux OLES a été réparti entre 78 organismes. Les principales zones concernées sont l’Afrique du Nord (10 OLES soit 25 % du montant délégué) et l’Union européenne (22 OLES soit 23 %).
 
@@ -7935,7 +7739,6 @@ Les projets transmis par les postes étaient majoritairement de type éducatif (
 Après examen, la commission consultative a jugé recevables 279 projets (soit 75 % des dossiers étudiés) pour un montant de 1 978 782 € qui ont été notifiés et délégués aux postes diplomatiques.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Le reliquat des crédits a été attribué aux autres rubriques de l’action « affaires sociales ».
 
@@ -7981,7 +7784,6 @@ En 2019, 24 138 bourses scolaires ont été attribuées pour 28 640 demandes dé
 En sus de l’évolution du nombre de boursiers, un autre déterminant influe lourdement sur l’évolution de la dépense de bourses : l’augmentation des frais de scolarité par les établissements scolaires dont la grande majorité sont soit homologués, soit conventionnés avec l’AEFE et donc libres de fixer leurs tarifs.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 203 -->
 
 Du fait de l’effet de la baisse du nombre de boursiers, et malgré l’augmentation des frais de scolarité, la dépense de bourses a diminué de 1,48 % par rapport à l’année 2018. Le coût moyen par boursier enregistre également une légère baisse, de 1,6 % dans les pays du rythme sud pour s’inscrire à 5 821 €, et de 0,7 % pour s’établir à 3 959 € dans les pays du rythme nord.
 
@@ -8027,7 +7829,6 @@ La différence entre le montant alloué à l’AEFE (101,6 M€) et le montant v
 Les crédits du fonds de concours « remboursement par le Fonds européen pour les frontières extérieures des dépenses liées à la politique des visas » concernent la mise en œuvre de trois projets FSI (Fonds de Sécurité Intérieure) et un projet FAMI (Fonds Asile et Migration). Ces projets font l’objet d’un conventionnement avec le ministère de l’Intérieur (Direction Générale des Étrangers en France), autorité responsable de ces Fonds.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Français à l'étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les trois projets FSI concernent la formation des agents, la rénovation des locaux et les missions d'audit des services des visas, notamment dans le cadre de l’externalisation de la collecte des demandes de visa. Le projet FAMI concerne les vérifications d’actes d’état civil pour des demandes de visa déposées dans le cadre des procédures de regroupement familial OFII et réunification familiale OFPRA.
 
@@ -8042,7 +7843,6 @@ En 2019, ces crédits ont été utilisés conformément aux prévisions établie
 Les crédits FAMI liés à la vérification des actes d’état civil ont été délégués à nos postes au Bangladesh et au Pakistan.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 205 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -8060,7 +7860,6 @@ Les crédits FAMI liés à la vérification des actes d’état civil ont été 
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PROGRAMME 347 -->
 
 # Présidence française du G7
 
@@ -8075,7 +7874,6 @@ Les crédits FAMI liés à la vérification des actes d’état civil ont été 
 <!-- /sommaire -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Présidence française du G7 Programme n° 347 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8118,7 +7916,6 @@ Les crédits ouverts en LFI 2018 se sont élevés à 14,4 M€  en AE et à 12 
 La consommation au 31/12/2018 s’est élevée à 180 098 € en AE et à 75 069 € en CP sur les deux actions du programme 347.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Présidence française du G7 Programme n° 347 209 -->
 
 22 M€ d’AE et 24,4 M€ en CP ont été ouverts en LFI 2019 auxquels se sont ajoutés les crédits ouverts en 2018 et non consommés , qui ont fait l’objet d’un report en 2019, soit 14,2 M€ en AE et 11,9 M€ en CP. Les crédits disponibles en 2019 après application de la réserve de précaution et prise en compte des reports s’élevaient à 35 559 902 € en AE et 35 592 931 € en CP.
 
@@ -8149,7 +7946,6 @@ Le recours aux moyens de l’État plutôt qu’à des fournisseurs externes a p
 Le poste cybersécurité et renforcement des réseaux de télécommunications, particulièrement sensible et difficile à chiffrer, couvert par un mécénat en nature d’Orange a été multiplié par six en comparaison avec le sommet précédent. Ce montant représente environ 9,4 M€, sans compter le prêt gracieux de véhicules de cortège du fait de la mise à disposition de véhicules par Peugeot.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Présidence française du G7 Programme n° 347 BILAN STRATÉGIQUE PLR 2019 -->
 
 La consommation des crédits par action est précisée ci-dessous :
 
@@ -8186,7 +7982,6 @@ Toutes les dépenses du G7 n’ont pu faire l’objet d’un paiement sur le P. 
 - 7 266 € en CP et de 1 695 € en AE au titre des charges à payer pour couvrir des dépenses pour lesquelles le service fait n’a pu être effectué avant la 31/12/2019, ou lorsque les factures n'ont pas été déposées par les prestataires sur le portail Chorus Pro.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Présidence française du G7 Programme n° 347 211 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -8225,7 +8020,6 @@ Toutes les dépenses du G7 n’ont pu faire l’objet d’un paiement sur le P. 
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Présidence française du G7 Programme n° 347 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8271,7 +8065,6 @@ Toutes les dépenses du G7 n’ont pu faire l’objet d’un paiement sur le P. 
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Présidence française du G7 Programme n° 347 213 -->
 
 <!-- tableau id=p213-t172 pages=213 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -8313,7 +8106,6 @@ Toutes les dépenses du G7 n’ont pu faire l’objet d’un paiement sur le P. 
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Présidence française du G7 Programme n° 347 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p214-t136 pages=214 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -8333,7 +8125,6 @@ Toutes les dépenses du G7 n’ont pu faire l’objet d’un paiement sur le P. 
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Présidence française du G7 Programme n° 347 215 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8374,7 +8165,6 @@ Le budget alloué au programme 347 a donc permis de couvrir l'ensemble des besoi
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Présidence française du G7 Programme n° 347 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -8396,7 +8186,6 @@ Un fonds de concours n° 1-2-00558 « présidence française du G7 » a été 
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Présidence française du G7 Programme n° 347 217 -->
 
 <!-- tableau id=p217-t157 pages=217 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8430,7 +8219,6 @@ Un fonds de concours n° 1-2-00558 « présidence française du G7 » a été 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Présidence française du G7 Programme n° 347 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8482,7 +8270,6 @@ La sous-action 2 concerne :
 - les contributions à des séminaires préparatoires au sommet du G7.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Présidence française du G7 Programme n° 347 219 -->
 
 Les dépenses de la sous-action se sont élevées à plus de 1,6 M€ dont 171 027 € au titre des subventions versées à 5 associations afin d’associer la société civile des pays du G7, mais aussi des pays en développement, investis sur les enjeux et thèmes du G7.
 

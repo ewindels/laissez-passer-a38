@@ -78,7 +78,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ANNEXES ............................................................................................................................................. 51
 
@@ -103,7 +102,6 @@ Les taux d’exécution sont légèrement supérieurs à ceux de 2022 (90 % en A
 L’exécution des crédits de la mission fait apparaître une baisse en AE de 2,9 % (- 133 M€) par rapport à 2022, tandis que les CP ont progressé de 4 % (+ 171 M€).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : exécution 2019-2023 (en Md€)
 
@@ -173,7 +171,6 @@ Les crédits de la mission Relations avec les collectivités territoriales repr�
 L’ensemble des transferts de l’État aux collectivités, fractions de TVA incluses, s’est élevé à 150,2 Md€ en 2023, soit une hausse de 5,6 % par rapport à 2022 (+ 7,5 Md€).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : ensemble des transferts de l’État aux collectivités territoriales entre 2016 et 2023 (CP, en Md€)
 
@@ -278,7 +275,6 @@ En 2023, les dépenses de la mission Relations avec les collectivités territori
 Par rapport à 2022, les dépenses en AE du programme 119 ont diminué (- 43 M€, soit - 1,0 %), tandis qu’elles ont progressé en CP (+ 154 M€, soit + 3,9 %). Les dotations classiques d’investissement ont connu une baisse importante de consommation d’AE (- 279 M€). Cette évolution concerne particulièrement la DSIL, qui avait fait l’objet d’un abondement exceptionnel en 2022. La consommation de CP progresse de manière tendancielle (+ 163 M€). Après le report de la quasi-totalité des AE de 2022 sur 2023, 253 M€ d’AE et 31 M€ de CP ont été consommés au titre du plan « Marseille en grand ».
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 S’agissant du programme 122, les consommations d’AE ont diminué de 28 % (- 90 M€), tandis que les CP ont progressé de 6,3 % (+ 17 M€), d’où une exécution de 232 M€ en AE et de 286 M€ en CP. La baisse des AE concerne principalement les crédits liés à la tempête Alex (- 123 M€). Cette diminution des AE est partiellement compensée par des mesures nouvelles comme le fonds violences urbaines (+ 19 M€).
 
@@ -315,7 +311,6 @@ Dans la loi de finances initiale (LFI) pour 2023, les crédits de la mission Rel
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : construction de la LFI 2023 (CP, en M€)
 
@@ -352,7 +347,6 @@ La LFI 2023 a créé une dotation de compensation des frais de gestion sur la co
 Les mesures nouvelles sur le programme 122 (10,7 M€ en CP) concernaient principalement des subventions exceptionnelles à destination des communes en difficulté financière.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ### II - Une gestion caractérisée par une sous-consommation des crédits relatifs aux dotations exceptionnelles, abondés en fin de gestion
 
@@ -403,7 +397,6 @@ Comme les exercices précédents, l’ensemble de la réserve a été utilisée 
 La mise en réserve initiale a donc de nouveau porté sur des dépenses visant à compenser des transferts de compétences aux collectivités territoriales, alors même que l’article 72-2 de la Constitution impose une compensation intégrale de tout transfert de compétences. Dès le stade de la programmation, le dégel intégral de la réserve initiale des programmes 119 et 122 était prévu. La mise en réserve initiale ne présentait donc pas un caractère « pleinement mobilisable ». Compte tenu du caractère non soutenable de la programmation initiale au regard de la ressource disponible, le positionnement de la réserve ne permettant pas d’assurer les garanties nécessaires, le contrôleur budgétaire et comptable ministériel a émis un avis défavorable sur la programmation initiale, le 14 février 2023.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Depuis 2016, la Cour recommande d’appliquer la réserve de précaution à un périmètre pertinent de crédits au sein de la mission Relations avec les collectivités territoriales afin de ne pas avoir chaque année à décider son dégel sur les dotations juridiquement dues aux collectivités.
 
@@ -467,7 +460,6 @@ Sur le programme 122, 172,3 M€ en AE et 146,2 M€ en CP ont été ouverts par
 [^1]: 1 Loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Ces mesures sont intervenues en application de la première loi de finances de fin de gestion, introduite par la loi organique n° 2021-1836 du 28 décembre 2021. En principe, elle doit permettre des ajustements de crédits indispensables à la gestion de la fin de l’année. Les faibles taux d’exécution et le montant élevé des reports de crédits relatifs à certaines mesures nouvelles conduisent à constater que certains des ajustements ainsi effectués n’avaient pas un tel caractère. Aucun crédit n’a été consommé en AE et en CP pour les centres municipaux de santé (8 M€) et pour le soutien à l’entretien du réseau local (60 M€), les modalités de répartition et de versement n’ayant pas été définies en 2023.
 
@@ -516,7 +508,6 @@ Les crédits de la mission Relations avec les collectivités territoriales ont �
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Source : Cour des comptes, d’après des données de la DGCL
 
@@ -555,7 +546,6 @@ Source : Cour des comptes
 Sur le programme 119, les AE ont diminué de 43 M€ (- 1 %), tandis que les CP ont progressé de 154 M€ par rapport à 2022 (+ 3,9 %). En particulier, les dotations classiques d’investissement ont connu une baisse importante de consommation d’AE (- 279 M€). Cette évolution concerne particulièrement la DSIL qui avait fait l’objet d’un abondement exceptionnel en 2022. La consommation de CP a quant à elle progressé de 163 M€. Après le report de la quasi-totalité des AE de 2022 sur 2023, 253 M€ d’AE et 31 M€ de CP ont été consommés au titre du plan « Marseille en grand ». Les compensations liées aux réformes de la fiscalité locale et des impôts de production ont diminué en 2023, certaines d’entre elles, mises en place en 2022, n’ayant pas un caractère pérenne (- 52 M€ sur la dotation de compensation DCP pour les départements et – 91 M€ sur la compensation des contributions fiscalisées des syndicats intercommunaux). Les compensations versées aux régions ont augmenté de 92 M€ en AE et de 87 M€ en CP, à la suite de la création d’une mesure relative à la compensation des frais de gestion de la CVAE, dans le cadre de la suppression de cette dernière.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 S’agissant du programme 122, les consommations d’AE ont diminué de 28 % (- 90 M€) tandis que les CP ont progressé de 6,3 % (+ 17 M€), soit une exécution de 232 M€ en AE et de 286 M€ en CP. La baisse des AE concerne principalement les crédits liés à la tempête Alex (- 94 M€ sur le fonds de reconstruction pour la tempête Alex et – 30 M€ sur le fonds de solidarité de l’Union européenne). Par contre, les décaissements de CP ont augmenté en 2023 sur le FSUE (+ 24 M€). Cette diminution des AE est partiellement compensée par des mesures nouvelles comme le fonds violences urbaines (+ 19 M€), les centres municipaux de santé (+ 8 M€), la dotation en faveur de la collectivité de Corse (+ 7 M€) et le FARU (+ 1 M€). Les crédits relevant du fonctionnement propre de la DGCL augmentent de 3 M€ en AE et de 0,5 M€ en CP.
 
@@ -620,7 +610,6 @@ Les crédits de la mission Relations avec les collectivités territoriales ont t
 Dans le rapport sur l’impact environnemental du budget de l’État annexé au projet de loi de finances pour 2022, l’action relative à la DSIL exceptionnelle est cotée favorablement sur les six axes de cotation. En effet, les crédits sont fléchés sur la résilience sanitaire des collectivités territoriales, la rénovation du patrimoine public et la transition écologique.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 En 2023, la cotation des dépenses a été appliquée à la DSIL classique. Ainsi, au moins 25 % des dépenses devaient être consacrées à des projets concourant à la transition écologique. La DSIL finance des projets relevant de six grandes priorités d’investissement, dont la transition écologique. En 2022, la dimension environnementale dans la réalisation des projets concerne plus de 41 % de l’enveloppe totale consommée au titre de la DSIL3, soit une proportion bien plus élevée que la cible fixée à 25 %. Celle-ci augmente légèrement en 2024, à 30 %, soit un niveau encore inférieur à celui atteint en 2022.
 
@@ -678,7 +667,6 @@ En CP, la part des dépenses discrétionnaires a progressé du fait de la hausse
 La mission Relations avec les collectivités territoriales a accueilli des mesures de soutien aux collectivités lors de la crise sanitaire, qui ont par la suite été en partie intégrées au plan de relance. En 2023, une seule mesure ayant pour objet d’atténuer les incidences de l’inflation sur les dépenses des collectivités a concerné la mission (une dotation exceptionnelle à la collectivité territoriale de Corse).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t123 pages=30 -->
 - **Titre** : Tableau n° 9 : mesures de soutien, de relance et de résilience de la mission Relations avec les collectivités territoriales
@@ -744,7 +732,6 @@ En 2023, la consommation d’AE relatives à ces dotations a diminué de manièr
 [^4]: 4 Bien que la DPV soutienne des dépenses de fonctionnement et d’investissement, elle figure dans le budget opérationnel de programme « soutien à l’investissement ».
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 À l’inverse, la consommation des crédits de paiement a progressé de 143 M€ en 2023. Toutes les dotations sont en hausse hormis la DSIL exceptionnelle.
 
@@ -831,7 +818,6 @@ En premier lieu, la DGCL procède à une analyse des projets soutenus à partir 
 En second lieu, la performance des dotations d’investissement est mesurée par les indicateurs de performance figurant dans les projets annuels de performance (PAP) et les rapports annuels de performance (RAP) du programme. Le PAP du programme 119 identifie un unique objectif, consistant à « promouvoir les projets de développement local, en assurant un équilibre entre maximisation de l’effet de levier et concentration des fonds sur des projets structurants pour les collectivités ».
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 À partir de 2019, le périmètre des dotations à l’investissement couvertes par des indicateurs de performance a été étendu. Auparavant, seule la DETR était prise en compte dans l’évaluation du programme 119. Depuis 2019, c’est également le cas de la DSIL. En 2020, le périmètre de l’analyse de la performance a été harmonisé pour la DETR, la DSIL et la DPV. Les indicateurs n’ont pas évolué en 2021. En 2022, la DSID a été intégrée à la démarche de performance. Ainsi, toutes les dotations classiques de soutien à l’investissement sont concernées par la démarche de performance.
 
@@ -896,7 +882,6 @@ Depuis 2021, trois réformes de la fiscalité locale ont conduit à la création
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En 2021, plusieurs dotations pérennes ont été créées. Ainsi, une dotation de compensation est versée aux régions en remplacement de la suppression des frais de gestion de la taxe d’habitation, pour un montant de 292,7 M€ (montant identique en 2021, 2022 et 2023) ; depuis 2014, ces derniers étaient restitués aux régions au titre de la politique de formation professionnelle. En outre, une dotation de compensation est versée au titre de la réduction des taxes additionnelles de CFE et de TFPB des établissements industriels6 (19 M€ en 2021). Ces crédits sont gérés pour des montants identiques en AE et en CP. Il s’agit d’une dotation pérenne.
 
@@ -954,7 +939,6 @@ La survenance de la tempête Alex dans les Alpes-Maritimes en octobre 2020 avait
 [^11]: 11 DGF des provinces de Nouvelle-Calédonie (83 M€) et dotation globale de compensation des compétences transférées (55 M€). L’organisation des élections et des consultations est financée par la mission Administration générale et territoriale de l’État, les contrats de développement par la mission Outre-mer.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t171 pages=38 -->
 - **Titre** : Tableau n° 14 : les incidences de la tempête Alex sur les dépenses d’intervention discrétionnaires
@@ -999,7 +983,6 @@ Comme la Cour le relève depuis 2015, il conviendrait de parachever les transfer
 Les dépenses informatiques ont fait l’objet de plusieurs transferts. En 2020, la création de la direction du numérique du ministère de l’intérieur (DNUM) a conduit au regroupement d’une partie des crédits informatiques. Toutefois, dès 2021, des crédits informatiques sont à nouveau inscrits sur le programme 122 de la mission Relations avec les collectivités territoriales, en vue de la refonte des systèmes d’information existants et de nouveaux projets. En 2023, la fonction numérique du ministère a fait l’objet d’une réorganisation, avec notamment la création de la direction de la transformation numérique (DTNum). Les différentes directions métiers se voient réattribuer le portage des crédits dédiés au financement de leurs projets numériques, jusqu’à présent inscrits au sein du programme 216 (rétrocession intervenant au 1er janvier 2024). En 2023, les crédits informatiques consommés s’élèvent à 5 M€ en AE (+ 135,9 %) et 2,3 M€ en CP (+ 45,3 %), sur le programme 122. Sur le programme 216, la consommation s’élève à 3 M€ en AE et 1,6 M€ en CP. En 2023, les crédits concernaient notamment le financement de la modernisation de plusieurs systèmes d’information, dont Colbert, outil de gestion des dotations de l’État aux collectivités territoriales. Une augmentation importante des crédits interviendra en 2024, avec la centralisation sur le programme 122 des crédits.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1038,7 +1021,6 @@ Jusqu’en 2022, ce document prenait la forme d’un « jaune » budgétaire. De
 [^13]: 13 Afin d’assurer la transition entre les deux publications, un « jaune » a également été établi au titre du projet de loi de finances pour 2023. Son contenu est identique à celui du « rapport sur la situation des finances publiques locales » établi en application de la loi organique relative aux lois de finances.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 En suivant la nomenclature du budget de l’État, les transferts aux collectivités relèvent de prélèvements sur recettes, de crédits de missions budgétaires dont la mission Relations avec les collectivités locales, de crédits de comptes spéciaux et de transferts de fiscalité.
 
@@ -1073,7 +1055,6 @@ Le schéma 1 décrit les différentes strates de transferts financiers de l’É
 Source : Cour des comptes, d’après des données de la direction du budget
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 L’ensemble de ces transferts ont pour point commun de rassembler les contributions financières spécifiquement destinées aux collectivités et leurs groupements, d’abonder leurs budgets de façon globale et d’être libres d’emploi16.
 
@@ -1178,7 +1159,6 @@ En 2023, la réforme des impôts de production s’est traduite par une hausse d
 [^17]: 17 Dans aucune commune, la taxe foncière sur les propriétés bâties perçue par le département sur le territoire communal n’était strictement égale à la perte de recettes de taxe d’habitation sur les résidences principales. Le mécanisme du coefficient correcteur a pour objet de compenser l’écart positif ou négatif correspondant.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Concernant les PSR, c’est le cas de la diminution de 50 % des bases des établissements industriels assujetties à la taxe foncière sur les propriétés bâties et à la cotisation foncière des entreprises, qui est désormais compensée par un prélèvement sur recettes, pour un montant de 4,1 Md€ en 2023, en progression de 10 % par rapport à 2022.
 
@@ -1237,7 +1217,6 @@ Des dotations spécifiques ont également été créées pour financer des proje
 [^19]: 19 Les autres recettes de fiscalité transférées n’évoluent pas toutes négativement. Ainsi, les recettes de la taxe spéciale sur les conventions d’assurance ont augmenté de 0,6 Md€ (+ 7,2 %).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 En 2023, a été mis en place un fonds d’accélération de la transition écologique dans les territoires, dit « fonds vert ». Il vise à subventionner des investissements locaux favorisant la performance environnementale, l’adaptation au changement climatique et l’amélioration du cadre de vie. En 2023, il était doté de 2 Md€ en AE et CP ; 2 Md€ en AE et 302 M€ en CP ont été consommés cette même année. Les crédits sont portés par le programme 380 de la mission Écologie, développement et mobilités durables. Les crédits du fonds vert sont cumulables avec les autres dotations de l’État, dans la limite de 80 % des projets aidés.
 
@@ -1266,7 +1245,6 @@ rapport sur la situation des finances publiques locales fournit des informations
 Afin d’avancer dans la voie d’un regroupement des transferts financiers de l’État aux collectivités territoriales dans une mission budgétaire dédiée, la Cour recommande de consolider l’ensemble des transferts financiers de l’État aux collectivités, y compris l’ensemble des fractions de TVA, dans le rapport sur la situation des finances publiques locales qui sera annexé au projet de loi de finances pour 2025.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATION ___________________________
 
@@ -1279,7 +1257,6 @@ La Cour formule la recommandation suivante :
 ## Annexes
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1308,7 +1285,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t086 pages=54 -->
 |  |  |  |  |  |

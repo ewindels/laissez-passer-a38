@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -74,7 +73,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Développement international de l'économie française et commerce extérieur
 
@@ -83,7 +81,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## DÉVELOPPEMENT INTERNATIONAL DE L'ÉCONOMIE FRANÇAISE ET COMMERCE EXTÉRIEUR
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement international de l'économie française et commerce extérieur DPT LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 ## LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -105,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 9 -->
 
 # PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -126,7 +122,6 @@ L’année 2020 est marquée par la crise sanitaire. Les conséquences économiq
 - Un dispositif d’accompagnement des entreprises simplifié et renforcé qui a su répondre à l’urgence de la crise sanitaire et économique.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 La réforme du dispositif de soutien public à l’export a été présentée par le Premier ministre à Roubaix, le 23 février 2018. Elle a pour objectif de rendre l’accompagnement de nos entreprises à l’export plus simple et plus accessible, notamment pour les PME-ETI qui ont vocation à exporter, en intégrant les territoires et les stratégies d’internationalisation définies par chaque région.
 
@@ -149,7 +144,6 @@ En matière de financements, depuis les annonces faites à Roubaix en février 2
 Les entreprises exportatrices bénéficient des mesures du plan de soutien mis en place par le Gouvernement afin de répondre à l’urgence et de les aider  à faire face à leurs charges en période d’inactivité et à leurs problèmes de trésorerie (chômage partiel, prêts garantis par l’Etat, report de charges, etc.).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 11 -->
 
 L’export a été particulièrement touché par la crise actuelle. C’est la raison pour laquelle les ministres de l’Europe et des affaires étrangères et celui de l’économie, des finances et de la relance ont tenus entre mars et avril, trois Conseils Stratégiques de l’Export (CSE). Ces réunions ont permis d’échanger avec les partenaires et professionnels de l’export, de répondre aux principaux besoins et préoccupations, tout en réfléchissant à la sortie de crise et au plan de relance.
 
@@ -180,7 +174,6 @@ Pour répondre à la concurrence internationale, le Premier ministre a ensuite s
 L’Assurance prospection a été modernisée et simplifiée. La nouvelle version de cet outil, qui assurait déjà près de 11 000 bénéficiaires contre le risque d’échec de leurs démarches de prospection à l’international, est distribuée depuis le mois de mai 2018. Cette nouvelle Assurance prospection s’est révélée être plus attractive puisque dès 2018, le nombre de polices distribuées a augmenté de 17 %. En outre, un « Pass Export » a été créé, afin de fluidifier les demandes d’assurance-crédit des exportateurs récurrents. Il prend la forme d’un partenariat de confiance sur-mesure négocié entre l’État et un exportateur pour une durée de trois à cinq ans. Par ailleurs, il introduit un allègement des procédures de demande de garanties, en passant d’un contrôle préalable contrat par contrat du contenu français exporté à une analyse globale de l’intérêt industriel que représente l’exportateur pour l’économie française.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 En parallèle de la modernisation de l’Assurance prospection et de la nouvelle modalité de distribution de l’assurance-crédit export que représente le Pass Export, trois nouvelles garanties ont été créées afin de couvrir certaines catégories d’opérations à l’international de plus en plus fréquentes et pour lesquelles aucune couverture publique n’existait.
 
@@ -209,7 +202,6 @@ A noter que le nombre de projets financés par le FASEP est en nette hausse depu
 Pour résumer, le gouvernement a revu, modernisé, complété tout l’éventail de financements à l’export ces dernières années, avec toujours à l’esprit le souci d’en faciliter l’usage par les exportateurs, notamment les plus petits d’entre eux. Il est aujourd’hui reconnu par les entreprises comme l’un des plus complets au monde et les fédérations professionnelles ont manifesté leur satisfaction sur les dernières réformes annoncées.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 13 -->
 
 ## 1.2 En parallèle de ces réformes d’envergure, et dans le contexte de la crise sanitaire et économique, l’ensemble des services mobilisés poursuivent leurs efforts en matière de soutien aux dossiers de diplomatie économique, contrats et filières.
 
@@ -230,7 +222,6 @@ L’année 2019 a été dans ce domaine la meilleure jamais enregistrée :
 - en termes d’image , les enquêtes d'opinion ont montré un bouleversement sans précédent de l'image de la France auprès des décideurs étrangers depuis l’été 2017. En janvier 2020, une enquête menée par Kantar montrait que près de neuf cadres dirigeants sur dix estimaient que la France était une destination attractive pour les investissements étrangers. La capacité à relever les défis de la crise sera déterminante pour maintenir la confiance retrouvée des investisseurs étrangers : interrogés fin avril 2020 dans le cadre du baromètre EY, 80 % des dirigeants estimaient que la nature et l’envergure des plans de relance – majoritairement nationaux – ainsi que les trajectoires de sortie de crise pèseraient lors des arbitrages concernant la localisation de leurs investissements futurs.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 La France est désormais, pour la première fois selon le baromètre EY publié en juin 2020, le premier pays européen le plus attractif, devant le Royaume-Uni et l’Allemagne.
 
@@ -255,7 +246,6 @@ La stratégie retenue à l’été 2017 concentre les moyens publics sur les pay
 Pour l’année 2019, les réponses transmises par les postes lors de l’enquête de recueil des indicateurs de diplomatie économique nous montrent une forte mobilisation des Ambassadeurs sur cette question[5] : les postes ont rencontré 1 629 investisseurs en 2019 (hors investisseurs reçus uniquement par Business France) et contribué  de façon significative  à 520 visites d’investisseurs en France. Le bon taux de transformation (31,9 %) reflète l’attractivité renouvelé du « site France » et la mobilisation accrue des Ambassadeurs sur les sujets d'attractivité[6] afin que toute manifestation d’une marque d’intérêt se transforme le plus possible en investissement futur en France, permettant de créer ou maintenir des emplois.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 15 -->
 
 ### III. Renforcer le lobbying sur l’image de la France. Pour cela, il conviendra de :
 
@@ -276,7 +266,6 @@ A Paris et dans les réseaux à l’étranger, la coordination des acteurs publi
 Le Gouvernement promeut la vision d’une mondialisation mieux régulée et d’une croissance économique forte, durable, équilibrée et inclusive. Cette vision va de pair avec la défense du multilatéralisme, qui constitue le socle de la gouvernance économique mondiale. La France et l’Union européenne agissent ensemble sur la scène internationale pour porter un agenda ambitieux de régulation économique, financière, commerciale et fiscale adaptée aux défis du 21ème siècle, ainsi qu’une approche visant à inclure les entreprises dans la conception des outils de régulation. Cette approche peut et doit être déclinée dans plusieurs domaines, dont les principaux sont les suivants : la réforme de l’Organisation mondiale du commerce (notamment de son corpus de règles contre les pratiques dites « distorsives ») ; de manière complémentaire, le renforcement de l’arsenal européen d’instruments de lutte contre les pratiques commerciales déloyales, l’amélioration de l’articulation entre nos objectifs de développement durable (notamment le respect de règles environnementales communes définies par l’Accord de Paris sur le climat) et notre politique commerciale, la réforme de la fiscalité internationale en faisant aboutir les travaux dans le cadre de l’OCDE et du G20 et la régulation du secteur numérique (la France a ainsi accueilli en novembre 2018 le forum de la gouvernance de l'Internet lors duquel le président de la République a lancé l'Appel de Paris pour le cyberespace).  Le Gouvernement a également comme priorités la protection des investissements, l’intensification de la lutte contre le blanchiment d’argent et le financement du terrorisme, la promotion de standards élevés en matière de lutte contre la corruption ou encore la lutte contre le dumping sous toutes ses formes.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 Pour construire et développer le corpus réglementaire de cette mondialisation mieux encadrée, la France et l’Union européenne s’appuient autant sur les organisations internationales spécialisées et les banques multilatérales de développement que sur les grandes orientations agréées par les chefs d’État et de gouvernement du G7 et du G20. À cet égard, la présidence française du G7, notamment le sommet de Biarritz organisé fin août 2019, a permis à de nouvelles initiatives de progresser (Partenariat Mondial sur l’intelligence artificielle, PMIA, et Charte pour un Internet libre, ouvert et sûr, par exemple). Le PMIA a ainsi été lancé le 15 juin 2020 par 14 pays et l’Union européenne pour promouvoir le développement responsable et l’utilisation centrée sur l’humain de l’IA. Enfin,  la France est très active au sein des organismes internationaux chargés d’élaborer les normes nécessaires à une mondialisation mieux encadrée, par exemple au sein de l’OCDE et du Groupe d’Action Financière (GAFI).
 
@@ -289,7 +278,6 @@ En matière de commerce et d’investissement, plusieurs axes sont privilégiés
 - La France soutient également une meilleure articulation entre la politique commerciale de l'UE et les enjeux de développement durable (à la fois sur les plans environnemental et social) , enjeu de cohérence majeur dont la crise n’a fait qu’accentuer la nécessité. Conformément au Pacte vert de la Commission européenne, la France soutient donc l’inclusion du respect de l’Accord de Paris parmi les éléments essentiels des accords commerciaux de l’UE, la mise en place d’un mécanisme d’ajustement carbone aux frontières de l’UE (MACF) et une réponse ambitieuse à la problématique de la déforestation importée, notamment via une initiative législative visant à limiter ou éviter la mise sur le marché européen de biens issus de la déforestation ou de la dégradation des forêts. Par ailleurs, la France demande également le renforcement des chapitres relatifs au commerce et au développement durable des accords commerciaux de l’UE, notamment la possibilité de recourir à des sanctions sur le plan commercial en cas de violation de ses dispositions et de litige persistant ou l’inclusion de conditionnalités tarifaires ciblées en lien avec la durabilité des produits. La France demeure également favorable à l’amélioration de l’évaluation des impacts socioéconomiques et environnementaux de ces accords ; ainsi qu’au recours à des mesures miroirs sectorielles visant à appliquer certains standards environnementaux et sanitaires de production dans l’UE à des produits importés en provenance d’États tiers, en conformité avec les règles de l’OMC. La France soutient enfin une meilleure inclusion des enjeux de développement durable dans le cadre des travaux de l’OMC.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 17 -->
 
 - En matière d’investissement, la France soutient le modèle européen de protection des investissements et de règlement des différends entre investisseurs et États (Investment Court System), plus respectueux du droit à réguler, plus transparent et plus équilibré que les modèles type ISDS (Investor-State Dispute Settlement) et promeut une cour permanente et un cadre multilatéraux sur la protection des investissements ;
 
@@ -312,7 +300,6 @@ Afin de mettre en œuvre cette vision de la mondialisation régulée, le Gouvern
 [^6]: [6] La légère baisse de cet indicateur par rapport à 2018 (47,67 % revus à 38,4 % une fois l’enquête finalisée) s'explique notamment par une plus grande rigueur dans le recueil des indicateurs, les postes n'ayant pas comptabilisé cette année les visites d'investisseurs organisées par Business France sans concours direct du poste.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 ## RÉCAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -323,7 +310,6 @@ OBJECTIF DPT-3139 : Soutenir le développement des entreprises à l’internatio
 OBJECTIF DPT-3140 : Améliorer la qualité des services favorisant le développement à l'international des entreprises
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce AMÉLIORER ET SOUTENIR LE DÉVELOPPEMENT DES ENTREPRISES À L’INTERNATIONAL extérieur DPT 19 -->
 
 # AXE 1 : AMÉLIORER ET SOUTENIR LE DÉVELOPPEMENT DES ENTREPRISES À L’INTERNATIONAL
 
@@ -362,7 +348,6 @@ Par ailleurs, les services douaniers délivrent des rescrits fondés sur les dis
 La prévision établie pour l'année 2021 marque une nette amélioration par rapport à la cible définie pour l'année 2020, et traduit l'engagement de la DGDDI en matière de respect des exigences réglementaires et d'amélioration de la qualité du service rendu aux opérateurs.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement international de l'économie française et commerce extérieur DPT AMÉLIORER ET SOUTENIR LE DÉVELOPPEMENT DES ENTREPRISES À L’INTERNATIONAL PLF 2021 -->
 
 ## INDICATEUR P114-295-3690
 
@@ -419,7 +404,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 Cette évolution traduit une volonté de rééquilibrer progressivement le pilotage du risque et de respecter les cibles fixées.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce AMÉLIORER ET SOUTENIR LE DÉVELOPPEMENT DES ENTREPRISES À L’INTERNATIONAL extérieur DPT 21 -->
 
 ## INDICATEUR P134-12187-14174
 
@@ -472,7 +456,6 @@ Explication sur la construction de l’indicateur : la période de deux ans a é
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement international de l'économie française et commerce extérieur DPT AMÉLIORER ET SOUTENIR LE DÉVELOPPEMENT DES ENTREPRISES À L’INTERNATIONAL PLF 2021 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -522,7 +505,6 @@ L'anticipation revue très à la baisse pour 2020 est fondée sur l'impact atten
 Sur un échantillon de partenaires commerciaux représentant 89,5 % de notre commerce extérieur, le taux de résultats obtenu est de 10 %. La baisse de l'indicateur par rapport à 2018 s'explique à la fois par le nombre plus élevé d'entreprises reçues par les postes, dont l'effort en matière de diplomatie économique est croissant, et par l'absence d'indicateurs pour la Russie, qui avait listé 150 changements favorables pour 2018. A périmètre constant (soit hors Russie en 2018), cet indicateur est en hausse.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce AMÉLIORER ET SOUTENIR LE DÉVELOPPEMENT DES ENTREPRISES À L’INTERNATIONAL extérieur DPT 23 -->
 
 ## Sous indicateur 2 : « Nombre de changements favorables aux intérêts français obtenus suite à une démarche de l’ambassade »
 
@@ -561,7 +543,6 @@ Engagée aux côtés des opérateurs afin de faciliter leurs opérations nationa
 L'ensemble des travaux menés par la DGDDI ces dernières années ont permis d'aboutir à un taux de dématérialisation des formalités déclaratives particulièrement élevé. La dématérialisation des déclarations dans les domaines des contributions indirectes et du foncier viti-vinicole s'est notamment poursuivie en 2020, et justifie une prévision particulièrement ambitieuse pour l'année 2021, fixée à 98 %. Au regard des faibles marges d'amélioration de ce taux dans les années à venir, la cible pour 2023 est maintenue à 98 %.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement international de l'économie française et commerce extérieur DPT AMÉLIORER ET SOUTENIR LE DÉVELOPPEMENT DES ENTREPRISES À L’INTERNATIONAL PLF 2021 -->
 
 ## INDICATEUR P302-12089-14834
 
@@ -608,7 +589,6 @@ Le nombre de dépôt de licences reste à un niveau élevé depuis 2018. Au rega
 Un plan de fiabilisation du SI SIGALE, visant à optimiser son fonctionnement, devrait être effectif sur le deuxième semestre 2020. Par ailleurs, des actions portant sur la simplification du processus d’instruction des licences sont en cours de définition sous l’égide du SGDSN. Elles devraient porter leurs fruits à partir de 2021.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 25 -->
 
 # PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -633,7 +613,6 @@ Un plan de fiabilisation du SI SIGALE, visant à optimiser son fonctionnement, d
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -666,7 +645,6 @@ La diplomatie économique vise à intégrer dans l’action diplomatique le sout
 Le réseau diplomatique, quant à lui, se mobilise à travers la mise en place de plans d’action pour les ambassades comportant désormais un volet économique détaillé. Ce dernier est revu annuellement et recouvre les actions de chaque poste dans les domaines de l’appui aux entreprises, de la promotion de l'attractivité de la France et du soutien aux flux touristiques à destination de la France. Des indicateurs de suivi annuel de ces actions ont été mis en place fin 2013 et font l'objet d'adaptations afin de mieux mesurer la performance effective des réseaux de l’État à l’étranger.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 27 -->
 
 Pour la réalisation de ces missions, le MEAE exerce la cotutelle avec le ministère de l’économie, des finances et de la relance et du ministère de la cohésion des territoires et des relations avec les collectivités territoriales sur l'opérateur Business France, auquel quatre missions sont confiées :
 
@@ -697,7 +675,6 @@ En 2020, le budget initial d’Atout France est de 70,2 M€ dont 36,8 M€ de r
 En 2020, conformément au décret n° 2015-1819 du 30 décembre 2015 portant attribution de produits au budget du ministère de l’Europe et des affaires étrangères, modifié par le décret n° 2018-693 du 2 août 2018, la part du produit des recettes additionnelles des droits de visa (ADP visas) affectée au ministère de l’Europe et des affaires étrangères s’élève à hauteur de 4,9 M€. Cette part a été fixée, à 3 % des recettes des droits de visa de l’année n-1  ; répartie de manière pérenne entre le financement des vacataires nécessaires à la délivrance des visas (25 %) et le financement de la promotion d’Atout France (75 %). Il n’est mécaniquement pas possible à ce stade de déterminer le montant des crédits qui seront reversés à l’Agence en 2021. Le montant versé à Atout France en 2021 sera en effet déterminé par rapport aux recettes de droits de visa 2020, constatées en début d’année 2021.  Il devrait certainement être en baisse en raison de la diminution de l’activité touristique liée à la crise de la covid-19.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Business France est l’opérateur de l’État en charge du développement international des entreprises, des investissements internationaux en France et de la promotion économique de la France. Il compte 1 434 ETPT sous plafond en 2019, et 87 bureaux qui couvrent 124 pays.
 
@@ -730,7 +707,6 @@ Une procédure particulière a également été mise en place pour des publics c
 L'action n° 3 « Instruction des demandes de visas » correspond au traitement des demandes de visas dans les postes consulaires et à l’activité de la sous-direction pour la politique des visas de la Direction des Français à l’étranger et de l’administration consulaire. Les crédits consommés concernent uniquement des dépenses de personnel (titre 2) et se sont élevés à 58 M€ en 2019.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 29 -->
 
 ## SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -769,7 +745,6 @@ Au niveau multilatéral, la France intervient via une participation à des insti
 La France assure une part de son effort global pour la réduction de la pauvreté et des inégalités dans les pays en développement via des prises de participation ou des contributions versées aux banques et fonds multilatéraux de développement.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Elle participe également, le plus souvent au moyen de dons, à divers fonds sectoriels (par exemple pour la protection de l'environnement, la lutte contre le réchauffement climatique ou l’aide au commerce).
 
@@ -792,7 +767,6 @@ Le FEXTE intervient en complémentarité du Fonds d’étude et d’aide au sect
 - le Programme français de renforcement des capacités commerciales (PRCC) . Le lancement des négociations de l’Organisation mondiale du commerce (OMC) en 2001, dites « Cycle de Doha pour le développement », s’est accompagné de l’engagement des pays développés à accroître leur aide au renforcement des capacités commerciales des pays en développement. Le Comité interministériel de la coopération internationale et du développement (CICID) a ainsi créé en 2002 le PRCC, cogéré par l’AFD et cofinancé par le ministère de l’Economie, des Finances et de la Relance et par le ministère de l’Europe et des Affaires étrangères. Les projets, identifiés par les agences de l’AFD et les services économiques des ambassades de France, pilotés par la Direction générale du Trésor, en lien avec les pays bénéficiaires, permettent par des dons de renforcer les capacités commerciales de ces pays (par exemple par la création d’indications géographiques ou la mise aux normes sanitaires d’une unité de production).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 31 -->
 
 ## PRÉSENTATION DES CRÉDITS CONCOURANT A LA POLITIQUE TRANSVERSALE
 
@@ -821,7 +795,6 @@ Ce fonds a été créé en 2013 dans un contexte de recentrage et de recherche d
 Pour 2021, le niveau des AE est à 30 M€ et celui des CP est à 11,5 M€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### Programme de renforcement des capacités commerciales (PRCC) :
 
@@ -852,7 +825,6 @@ L’accompagnement à l’international des PME et des ETI se traduit également
 Les activités de Business France s’organisent autour de plusieurs axes, parmi lesquels : i) favoriser le développement international des entreprises implantées en France et leurs exportations ; ii) valoriser et promouvoir l’attractivité de la France, de ses entreprises et de ses territoires ; iii) proposer et mettre en œuvre une stratégie de communication et d’influence visant à développer l’image de la France à l’international.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 33 -->
 
 Bprifrance Assurance Export propose aux entreprises un ensemble de solutions, de garanties publiques couvrant toutes les phases de développement des entreprises à l’exportation.
 
@@ -897,7 +869,6 @@ Business France reçoit annuellement deux autres subventions :
 - une subvention issue du programme 149 « Compétitivité et durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la pêche et de l’aquaculture » mis en œuvre par le ministère de l'agriculture et de l'alimentation (MAA).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## 2 - Rémunération de Bpifrance Assurance Export, au titre de ses prestations réalisées pour le compte de l'État, et de la CFDI (51,65 M€ en AE et CP)
 
@@ -922,7 +893,6 @@ En 2019, Business France a dépassé sensiblement ses principaux objectifs. L’
 Business France est au cœur de la réforme de l’internationalisation de l’économie française annoncée par le Gouvernement au début de l’année 2018, laquelle permettra de rationaliser et simplifier les dispositifs d’accompagnement des entreprises à l’international et de prospection des projets d’investissements étrangers, tout en dégageant des économies. Cette réforme, pilotée par Business France, s’accompagne d’une réorganisation de ses activités à la fois sur le territoire français et à l’étranger, du déploiement de nouveaux outils numériques et d’une collaboration et mutualisation accrues avec les divers acteurs compétents en matière d’internationalisation des entreprises. Dans ce contexte, Business France a signé en 2018 avec l’État un contrat d’objectifs et de moyens pour la période 2018-2022. Ce contrat fixe à l’agence des objectifs dans chacun de ses métiers, reflète les différents axes de la réforme en cours et lui garantit, en contrepartie d’engagements en matière de gestion, la prévisibilité de la trajectoire de ses subventions publiques, facilitant la bonne mise en œuvre de cette réforme.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 35 -->
 
 Suite à la crise sanitaire et économique liée à la covid-19 fortement perturbatrice des échanges mondiaux, plusieurs des objectifs fixés à Business France ne devraient pas pouvoir être atteints (nombre d’entreprises accompagnées ; nombre de missions VIE, nombre de projets détectés). L’agence, en lien avec la Team France export (TFE), a toutefois mobilisé ses équipes afin de proposer de nouvelles formes de prospection et de démarchages internationaux (digitalisés ou avec le relais de ses bureaux sur place) et a développé une veille-information précise et gratuite sur les marchés étrangers au bénéfice des entreprises exportatrices.
 
@@ -959,7 +929,6 @@ La DG Trésor défend les intérêts économiques nationaux en Europe et dans le
 La DG Trésor exerce notamment la tutelle de l’Agence française de développement (AFD), de Bpifrance Assurance Export, de Business France et d’Expertise France.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## PRÉSENTATION DES ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 
@@ -994,7 +963,6 @@ Les crédits maintenus sur l’action 2 du programme 305 couvrent principalement
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 37 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1023,7 +991,6 @@ S’agissant de transactions commerciales, les exportateurs sont en général en
 L’augmentation des crédits au titre de l’export entre 2020 et 2021 s’explique principalement par le fait que depuis 2019, l’assurance prospection était financée en partie par le programme 114 et en partie par un recours aux excédents de l’assurance-crédit. A partir de 2021, l’assurance prospection sera intégralement financée par le programme 114 afin de sécuriser cet outil tout particulièrement important pour les PME.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p038-t184 pages=38 -->
 - **Titre** : P851 PRÊTS DU TRÉSOR À DES ÉTATS ÉTRANGERS EN VUE DE FACILITER LA VENTE DE BIENS ET DE SERVICES CONCOURANT AU DÉVELOPPEMENT DU COMMERCE EXTÉRIEUR DE LA FRANCE
@@ -1056,7 +1023,6 @@ L’utilisation de ces crédits doit respecter les règles de l’OCDE en matiè
 Les pays éligibles aux prêts concessionnels liés sont définis par les règles relatives aux crédits d’aide de l’arrangement de l’OCDE sur les crédits à l’exportation. Les prêts non concessionnels sont disponibles dans des zones géographiques et pour des secteurs d’intervention plus étendus.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 39 -->
 
 ## REPRÉSENTATION DES CRÉDITS CONCOURANT A LA POLITIQUE TRANSVERSALE
 
@@ -1091,7 +1057,6 @@ Ces accords inter-gouvernementaux sont mis en œuvre par la Direction des activi
 Le projet de loi de finances pour 2021 maintient les crédits alloués à l’action 4 « Promotion des échanges internationaux et qualité du dédouanement » pour consolider les travaux de prise en compte de l’impact du retrait du Royaume-Uni de l’Union européenne (Brexit) sur les missions de la douane et améliorer la coordination des contrôles portuaires. Les investissements informatiques resteront en 2021 élevés afin de poursuivre les travaux de développement des applications de dédouanement, notamment les évolutions liées au Code des douanes de l’Union (CDU) qui permettront la complète dématérialisation des échanges de données entre les autorités douanières des États membres et les opérateurs économiques, ainsi qu’entre ces autorités douanières elles-mêmes. Des crédits seront également dédiés au développement du SI Brexit pour l’intégration des déclarations d’exportation et les données ICS (Import control system).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Ce système d’information est la traduction informatique du concept de frontière intelligente élaboré et déployé par la douane pour répondre aux enjeux du Brexit.
 
@@ -1118,7 +1083,6 @@ Par ailleurs, la stratégie d’accompagnement des entreprises à l’internatio
 Dans le cadre de la stratégie du gouvernement en matière de commerce extérieur et du plan de relance de l'économie (et plus particulièrement du plan de relance export, auquel la douane est partie prenante), la DGDDI renforcera sa participation aux structures de Team France export. Associée au niveau central à l’élaboration et la mise en œuvre du guichet unique « plate-forme des solutions », elle jouera un rôle actif au sein de ces structures en région, afin de permettre aux entreprises exportatrices de gagner en rapidité et en fluidité dans leurs opérations douanières et logistiques.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 41 -->
 
 Enfin, la DGDDI continuera de jouer un rôle clé dans le suivi des résultats du commerce extérieur français puisqu’elle est en charge, via son Département des statistiques et des études du commerce extérieur (DSECE), de la production du chiffre du commerce extérieur de la France.
 
@@ -1157,7 +1121,6 @@ La conduite des actions du programme est répartie entre la Direction générale
 Les crédits du programme 144 correspondant au développement international de l’économie française et au commerce extérieur étaient imputés sur l’action 8 « Relations internationales et diplomatie de défense ». Cette action relève directement de la DGRIS au titre de ses responsabilités en matière de coordination de l’action internationale du ministère des armées et de définition de sa stratégie d’influence internationale. L’action 8 couvre notamment le fonctionnement et les activités des missions de défense au sein des ambassades de France (attachés de défense et leurs adjoints).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p042-t172 pages=42 -->
 - **Titre** : P219 SPORT
@@ -1192,7 +1155,6 @@ Au regard de la crise sanitaire que traverse le monde, la politique d’accompag
 Une dotation de 0,2 M€ en AE et en CP en PLF 2021 permettra de financer la réalisation d’études dans le champ du sport, notamment dans le cadre du contrat de filière sport.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 43 -->
 
 <!-- tableau id=p043-t152 pages=43 -->
 - **Titre** : P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
@@ -1225,7 +1187,6 @@ Le programme 112 ne contribue pas spécifiquement au développement de cette act
 L’action 13 « Soutien aux opérateurs » du programme 112 a vocation à regrouper les opérateurs financés par le programme 112, dont Business France, qui se voit à ce titre verser une subvention pour charges de service public.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -1264,7 +1225,6 @@ Les dépenses du programme 146 générées par la promotion des exportations son
 La masse salariale associée aux effectifs DGA en charge de cette activité est supportée par le seul programme 212 « Soutien de la politique de la défense » qui pilote toutes les dépenses de titre 2 du ministère des armées.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 45 -->
 
 ## SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 

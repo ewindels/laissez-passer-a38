@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -160,7 +159,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## CONSEIL ET CONTRÔLE DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Conseil et contrôle de l'État Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -193,7 +191,6 @@ La loi organique du 17 décembre 2012 transpose en droit français les dispositi
 - il identifie ex-post, le cas échéant, les écarts importants que font apparaître les résultats de l’année écoulée avec les objectifs de solde structurel.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Conseil et contrôle de l'État Mission 9 -->
 
 Le programme 340 a été créé et placé sous la responsabilité du président du Haut Conseil des finances publiques, en application de l’article 22 de la loi organique précitée.
 
@@ -224,7 +221,6 @@ Pour faire face à ces défis, le Conseil d’État a mobilisé la plupart de se
 En 2020, la crise sanitaire a bouleversé l’activité des juridictions. En effet, sur les 8 premiers mois de l’année, les tribunaux administratifs ont connu une baisse des entrées et des sorties de, respectivement, 15  % et 17 %. Dans les cours administratives d’appel, la baisse s’est établie à 22 % pour les entrées et à 16 % pour les sorties. La Cour nationale du droit d’asile a été confrontée au même phénomène d’une ampleur encore plus importante, avec une baisse de 33 % de ses entrées et de 54 % de ses sorties
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Conseil et contrôle de l'État Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 Cette crise devrait donc avoir une incidence forte sur le bilan d’activité de la juridiction administrative, en 2020 et probablement les années suivantes, sans qu’il soit possible à ce stade d’en prévoir précisément l’ampleur. Il est toutefois déjà acquis que les principaux indicateurs d’activité, notamment les délais de jugement et les stocks, connaîtront une dégradation en 2020. Si la crise ne connaît pas de rebond, un début d’amélioration des indicateurs de performance devrait pouvoir être observé en 2021 sans pour autant retrouver le niveau 2019.
 
@@ -266,7 +262,6 @@ L'indicateur 2.1 "suites données aux recommandations de la Cour et des chambres
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Conseil et contrôle de l'État Mission 11 -->
 
 ### OBJECTIF 3 : Réduire les délais de jugement (P165)
 
@@ -289,7 +284,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Conseil et contrôle de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -337,7 +331,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Conseil et contrôle de l'État Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -370,7 +363,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Conseil et contrôle de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 <!-- tableau id=p014-t140 pages=14 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -401,7 +393,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Conseil et contrôle de l'État Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -437,7 +428,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Conseil et contrôle de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 <!-- tableau id=p016-t140 pages=16 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -481,7 +471,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -512,7 +501,6 @@ En effet, dans les cours et les tribunaux, la progression des entrées s’est �
 Par ailleurs, le dispositif relatif à la question prioritaire de constitutionnalité continue de représenter une charge significative pour les juridictions administratives et, en particulier, pour le Conseil d’État.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 Conseil d'État et autres juridictions administratives PRÉSENTATION STRATÉGIQUE Programme n° 165 19 -->
 
 La Cour nationale du droit d’asile est également confrontée à une hausse très importante de ses entrées. Cette hausse s’est élevée à 34 % en 2017, à 9,5 % en 2018 et à 0,7 % en 2019.
 
@@ -527,7 +515,6 @@ Au titre de la prévention du contentieux, le Conseil d’État poursuit son act
 Enfin, le Conseil d’État veillera au maintien de la qualité de son activité consultative. Le Conseil d’État est en effet consulté, pour avis, par le Gouvernement sur tous les projets de loi et d’ordonnance, sur les principaux projets de décrets. En outre, depuis la révision constitutionnelle du 23 juillet 2008, à l’initiative du président d'une assemblée parlementaire, les propositions de loi déposées par les membres du Parlement peuvent également être soumises pour avis au Conseil d'État, avant leur examen en commission. Face à un volume de normes qui a doublé en 15 ans, alors que le nombre des membres du Conseil d’État est relativement stable, le Conseil d’État a su réformer ses procédures et ses méthodes de travail. Ainsi, les objectifs de maîtrise des délais d’examen des textes soumis aux sections administratives ont été atteints et largement dépassés ces dernières années, grâce à l’implication particulière de tous les membres et agents affectés à ces sections et à la montée en puissance de la section de l’administration créée en 2008. Des objectifs ambitieux ont été fixés dans ce domaine, avec un objectif maintenu de 95  % des projets ou propositions de loi et d’ordonnance examinés en moins de 2 mois en 2021.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -552,7 +539,6 @@ INDICATEUR 3.1 Nombre d'affaires réglées par membre du Conseil d'État, par ma
 ### INDICATEUR 4.1 Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'État
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -591,7 +577,6 @@ Au Conseil d’État, le délai moyen constaté de jugement des affaires est de 
 Dans les tribunaux administratifs et les cours administratives d’appel les délais de jugement, qui connaîtront, en raison de la crise sanitaire, une dégradation en 2020, devraient se stabiliser en 2021 et commencer à régresser en 2022 pour se rapprocher des cibles fixées pour l’année 2023.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 A la Cour nationale du droit d’asile, les délais moyens constatés par catégorie de procédure vont clairement se dégrader en raison de l’état d’urgence sanitaire et du nombre important d’audiences annulées. Cet épisode lié à la Covid-19 succède lui-même à plusieurs mouvements de grève : mouvement de protestation des avocats contre le déploiement des vidéo-audiences qui s’est déroulé aux mois de mars et avril 2019 ; mouvement de protestation des avocats contre la réforme des retraites fin 2019, début 2020. Ces mouvements ont eu pour conséquence le renvoi d’un grand nombre des audiences à la Cour.
 
@@ -635,7 +620,6 @@ Cet indicateur mesure l’ancienneté du stock.
 Au Conseil d’État, alors que la proportion des dossiers de plus de 2 ans est passée de 2,6  % en 2018 à 1,7 % en 2019, la situation se dégrade sur le premier semestre 2020, cette proportion repassant à 2,3  %. Cette augmentation sensible des dossiers de plus de 2 ans s’explique à la fois par des raisons structurelles liées à la part croissante des dossiers présentant une complexité particulière nécessitant parfois de poser une question préjudicielle ou de transmettre une question prioritaire de constitutionnalité, et à la fois par des raisons conjoncturelles liées à la période de confinement que nous venons de connaître et durant laquelle, hormis pour les référés, le Conseil d’État a suspendu ses séances. Cette proportion devrait pouvoir se stabiliser pour les années à venir à un peu moins de 3 %.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 23 -->
 
 Dans les tribunaux administratifs, la forte diminution des sorties pendant le confinement et l’obligation de juger en priorité le contentieux urgent des élections, aura comme conséquence un retard dans l’apurement des dossiers de plus de 24 mois qui devraient atteindre 10 % du stock. Dans les cours administratives d'appel, la diminution des sorties en 2020 devrait avoir également pour conséquence une hausse de la part des dossiers de plus de 24 mois.
 
@@ -679,7 +663,6 @@ Mode de calcul :
 - le taux d’annulation par le Conseil d’État des arrêts des cours administratives d’appel correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les arrêts et ordonnances des cours administratives d’appel, donnant une satisfaction partielle ou totale au requérant.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 - le taux d’annulation par le Conseil d’État des jugements des tribunaux administratifs correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les jugements et ordonnances des tribunaux administratifs, donnant une satisfaction partielle ou totale au requérant.
 
@@ -731,7 +714,6 @@ Les données brutes désignent l’ensemble des requêtes enregistrées et trait
 Les données nettes désignent l’ensemble des requêtes enregistrées et traitées dans les juridictions au cours d’une période hormis celles référencées comme appartenant aux séries (affaires relatives à une question ayant déjà fait l’objet d’une décision juridictionnelle et n’appelant pas de nouvelle appréciation ou qualification de faits).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 25 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -781,7 +763,6 @@ Pour ce qui concerne les agents de greffe, l’utilisation de données brutes da
 S’agissant du Conseil d’État, le nombre d’affaires réglées par agent de greffe a atteint un niveau de 191 en 2018 et de 198 en 2019 du fait d’un taux de couverture exceptionnel en données brutes lié à un nombre particulièrement important de séries contentieuses traitées et d’ordonnances rendues. En 2020, il est en l’état de 183, le nombre d’affaires réglées ayant baissé en raison du confinement. Pour les années suivantes, la section du contentieux se fixe un objectif de 190 dossiers traités par agent de greffe.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil d'État et autres juridictions administratives Programme n° 165 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Dans les tribunaux administratifs et les cours administratives d’appel, nombre d’agents de greffe sont polyvalents et remplissent plusieurs missions, dont certaines seulement ont un caractère juridictionnel. Compte tenu de l’imbrication des fonctions, le ratio est calculé en prenant en considération l’ensemble des agents de greffe affectés dans ces juridictions, quand bien même ils n’exerceraient pas des tâches de greffe stricto sensu mais des tâches liées au fonctionnement général de la juridiction (accueil, budget, documentation, secrétariat du président).
 
@@ -821,14 +802,12 @@ Mode de calcul :
 Nombre de textes examinés par les sections administratives du Conseil d’État en moins de 2 mois divisé par le nombre total de textes examinés durant l’année. Seuls les textes les plus importants sont examinés par l’Assemblée générale du Conseil d’État (art. R 123-20 du Code de justice administrative).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil d'État et autres juridictions administratives Programme n° 165 27 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 Les bons résultats obtenus les années précédentes, qui se sont traduits par une large réalisation des objectifs fixés, et la difficulté de fixer des objectifs globaux normés dans ce domaine, au regard de la grande hétérogénéité des textes examinés, a conduit à maintenir la prévision en fixant un objectif plancher de 95 % des lois et ordonnances et de 80 % des décrets examinés en moins de deux mois par les sections administratives du Conseil d’État.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -865,7 +844,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil d'État et autres juridictions administratives Programme n° 165 29 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -900,7 +878,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil d'État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p030-t226 pages=30 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -920,7 +897,6 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -950,7 +926,6 @@ Les progressions des crédits de titre 2, au delà de l'évolution tendancielle,
 Les crédits hors titre 2 sont en augmentation (+6,1 M€ par rapport à la LFI 2020) principalement en raison de la hausse des frais de justice et  des dépenses immobilières du programme.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -987,7 +962,6 @@ En 2021, le plafond d’emplois est fixé à 4 253 ETPT. Il tient compte, d’u
 Le schéma d’emplois du programme est de +28 ETP. Ces créations d’emplois sont essentiellement destinées, d'une part, au renforcement des tribunaux administratifs et, d'autre part, à la nouvelle cour administrative d'appel de Toulouse.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 33 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1038,7 +1012,6 @@ Action 3  : Fonction juridictionnelle – Tribunaux administratifs
 1 918 ETPT seront affectés à cette fonction, soit 891 magistrats et 1027 agents de greffe.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Action 4  : Fonction consultative
 
@@ -1088,7 +1061,6 @@ Le recensement correspond au nombre d'apprentis relevant de la juridiction admin
 Les agents de greffe (hors assistants de justice) sont gérés conjointement par le Conseil d'État et le ministère de l'intérieur, et figurent, à ce titre, dans la colonne des effectifs partiellement gérés. Ainsi, une part importante des activités de gestion des ressources humaines est réalisée pour le compte du ministère de l'intérieur.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 35 -->
 
 <!-- tableau id=p035-t136 pages=35 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1148,7 +1120,6 @@ Un montant de 0,95 M€ est prévu en 2021 au titre de l'allocation d'aide au r
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » intègre un montant de 1,31 M€ au titre du remboursement perçu en 2020 pour les personnels mis à disposition par le programme 165.
 
@@ -1197,7 +1168,6 @@ Les mesures catégorielles concernent :
 - la prime de précarité pour 0,32 M€ ;
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 37 -->
 
 <!-- tableau id=p037-t178 pages=37 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -1244,7 +1214,6 @@ Toutefois, le programme « Conseil d’État et autres juridictions administrat
 y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 723
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La direction de l’équipement poursuit ses efforts en matière de recherche d’économies et d’optimisation de l’entretien de son patrimoine, tout en privilégiant les conditions de confort des occupants et d’accueil du public. Les efforts menés les exercices précédents pour poursuivre la mise en accessibilité des bâtiments seront prolongés en 2021, en association avec l’amélioration de la sûreté des juridictions, qu’il s’agisse d’équipements électroniques ou de traitement des flux public/privé.
 
@@ -1264,7 +1233,6 @@ Le renouvellement du cinquième du matériel bureautique est reconduit. Une lég
 L’augmentation du coût des équipements est prévue pour prendre en compte les besoins croissants de poste en télétravail.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 39 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1302,7 +1270,6 @@ Totaux 84 571 178 40 254 055 29 165 763 71 087 611
 Le montant prévisionnel des engagements non soldés au 31/12/2020 est évalué à 122,8 M€. Il est principalement constitué des AE couvrant, après 2020, la durée ferme des baux en cours des juridictions administratives (73,8  M€), les dépenses relatives à l'immobilier (27,3 M€), les opérations lancées en matière de projets informatiques (11,7 M€) et les divers engagements pluriannuels (8 M€).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1332,7 +1299,6 @@ La section du contentieux du Conseil d’État est chargée de mettre en œuvre 
 Le président de la section du contentieux fixe, en liaison avec le vice-président du Conseil d’État, les objectifs à court et moyen terme de l’action juridictionnelle du Conseil d’État. Il contrôle la réalisation de ces objectifs, grâce au suivi d’indicateurs de résultats préalablement définis.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 41 -->
 
 <!-- tableau id=p041-t150 pages=41 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1384,7 +1350,6 @@ Les magistrats sont assistés par des agents de greffe qui assurent notamment la
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 36,2 %
 
@@ -1420,7 +1385,6 @@ Ils sont composés d’un président, de présidents de chambre, de premiers con
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 43 -->
 
 ### ACTION 3,5 %
 
@@ -1460,7 +1424,6 @@ Les cours administratives d’appel et les tribunaux administratifs sont égalem
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 1,8 %
 
@@ -1500,7 +1463,6 @@ Cette action comprend également les tribunaux interrégionaux de la tarificatio
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 45 -->
 
 ### ACTION 30,7 %
 
@@ -1541,7 +1503,6 @@ Les frais de justice, exclusivement imputés sur la sous-action 06-01, sont esse
 Les dépenses de fonctionnement courant (hors frais de justice) sont imputées sur la sous-action 06-02. Elles résultent, d’une part, des frais directement engagés par chaque juridiction pour assurer son propre fonctionnement, et d’autre part, des crédits consommés par les services du secrétariat général du Conseil d’État pour l’ensemble du périmètre de la juridiction administrative (notamment dans les domaines des travaux d’entretien courant, de la documentation, des frais de déplacement, de la formation et de l’action sociale).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Conseil d'État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p046-t159 pages=46 -->
 - **Titre** : Le montant prévisionnel 2021 de ces dépenses s’élève à 79,54 M€ en AE et 54,71 M€ en CP. Les postes les plus importants concernent les activités suivantes :
@@ -1579,7 +1540,6 @@ Le montant prévisionnel 2021 de ces dépenses s’élève à 6,29 M€ en AE e
 - en matière d’équipement et de transports (0,60 M€ d'AE et 0,60 M€ de CP), l’achat de matériels divers et de véhicules.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 Conseil d'État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 47 -->
 
 ### ACTION 9,7 %
 
@@ -1631,7 +1591,6 @@ Les enjeux actuels de la Cour sont doubles :
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Conseil économique social et environnemental Programme n° 126 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1666,7 +1625,6 @@ Dans le contexte d’une réforme annoncée dès 2018 et dans l’attente, déso
 Outre le très fort engagement des équipes, qu’il sera indispensable de renforcer pour faire face aux défis de la réforme, les moyens accordés en 2021 permettront d’organiser une nouvelle Convention citoyenne ou d’associer la parole citoyenne aux travaux du Conseil et d’engager les partenariats mentionnés ci-dessus.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 Conseil économique social et environnemental PRÉSENTATION STRATÉGIQUE Programme n° 126 51 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1687,7 +1645,6 @@ Outre le très fort engagement des équipes, qu’il sera indispensable de renfo
 ### INDICATEUR 2.3 Gestion environnementale de l'institution
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Conseil économique social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1730,7 +1687,6 @@ Précisions méthodologiques
 Source des données  : le CESE et le prestataire régie événementielle du CESE.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil économique social et environnemental Programme n° 126 53 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1781,7 +1737,6 @@ Source des données  : CESE.
 Mode de calcul : les taux de présence en section sont calculés de manière différente depuis 2014 : certains conseillers choisissent d’être membres de deux sections ; leur présence est décomptée sur une seule section car la simultanéité des réunions peut expliquer leur absence à la deuxième section d’où une surestimation des absences les années précédentes.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Conseil économique social et environnemental Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1830,14 +1785,12 @@ Bilan carbone des déplacements des conseillers : 95 % des données sont fourni
 Sources de données : Prestataire et CESE.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conseil économique social et environnemental Programme n° 126 55 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 Le Conseil continue sa politique de développement durable en limitant le bilan carbone des déplacements des conseillers, notamment en favorisant la tenue des réunions par visioconférence, et en réduisant l’ensemble des consommations de fluides. En outre, le parc automobile a été changé en 2017, en diminuant la flotte de véhicules et en abandonnant la motorisation des véhicules diesel au profit des véhicules électriques et hybrides. En 2020 on constate une forte diminution à ce jour des déplacements et des consommations de fluides en raison du confinement et de la crise du COVID 19.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Conseil économique social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1866,7 +1819,6 @@ Le Conseil continue sa politique de développement durable en limitant le bilan 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conseil économique social et environnemental Programme n° 126 57 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1893,7 +1845,6 @@ Le Conseil continue sa politique de développement durable en limitant le bilan 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Conseil économique social et environnemental Programme n° 126 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p058-t226 pages=58 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1912,7 +1863,6 @@ Le Conseil continue sa politique de développement durable en limitant le bilan 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 59 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1954,7 +1904,6 @@ En ce qui concerne les personnalités associées, le montant maximum annuel de l
 Instituée par la loi n° 57-761 du 10 juillet 1957, son maintien a été confirmé par l’article 8 du décret n° 59-601 du 5 mai 1959.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Pour ce qui concerne son financement, l’article 2 de son règlement précise qu’il est assuré :
 
@@ -2001,7 +1950,6 @@ Le CESE a mis en place au 16 novembre 2015 un certain nombre de mesures visant �
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 61 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2056,7 +2004,6 @@ Nombre d'apprentis pour l'année scolaire 2020-2021 :  1
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L’indicateur est calculé sur la base du ratio entre le nombre de personnels gestionnaires ou « effectifs gérants » et les effectifs « gérés » inclus dans le plafond d’emplois autorisé en LFI :
 
@@ -2097,7 +2044,6 @@ Le coût des allocations de retour à l'emploi (ARE) varie en fonction du nombre
 Il est prévu l'indemnisation de 10 agents au titre de l'ARE dont 8 au titre de la Convention citoyenne pour le climat pour un montant de 156 840€ et 2 au titre du CESE.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 63 -->
 
 <!-- tableau id=p063-t141 pages=63 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2143,7 +2089,6 @@ La ligne « Autres » de la rubrique « Autres variations des dépenses de perso
 Le GVT solde représente 1 % de la masse salariale. Celui-ci est fortement lié à l’évolution de la technicité des profils recrutés, par exemple pour la catégorie A et les contractuels.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p064-t136 pages=64 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -2184,7 +2129,6 @@ Les coûts d'entrée supérieurs aux coûts de sorties pour deux catégories d'e
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 65 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2220,7 +2164,6 @@ Totaux 9 725 644 0 0 0
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conseil économique social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2267,7 +2210,6 @@ Les dépenses de cette action sont principalement celles d'indemnisation des mem
 Cette action identifie les moyens nécessaires au bon fonctionnement de l'institution dans tous ses aspects, qu'il s'agisse de ressources humaines où un important effort de polyvalence et de formation est réalisé, de gestion logistique où l'accent est mis sur le respect des normes environnementales, ou encore de l'entretien et de la modernisation d'un bâtiment partiellement classé.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 Conseil économique social et environnemental JUSTIFICATION AU PREMIER EURO Programme n° 126 67 -->
 
 <!-- tableau id=p067-t150 pages=67 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2327,7 +2269,6 @@ Les crédits de fonctionnement nécessaires sont évalués à 707 000 €; ils
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2354,7 +2295,6 @@ Les crédits demandés pour 2021 s'élèvent à 172,1 M€ en CP dont 147,2 M�
 Ces crédits accompagneront la réalisation des missions assignées aux juridictions financières et les transformations exposées précédemment. Ils garantiront ainsi pour 2021 l'effort continu de professionnalisation et d'enrichissement des compétences de la fonction de contrôle, ainsi que le maintien et le développement des outils numériques d'aide au contrôle dans un cadre plus dématérialisé en assurant la sécurité des systèmes d'information et enfin, la poursuite du réaménagement de certains locaux, afin de repenser les espaces de travail et d'assurer leurs mises aux normes énergétiques et de sécurité.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 Cour des comptes et autres juridictions financières PRÉSENTATION STRATÉGIQUE Programme n° 164 71 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2387,7 +2327,6 @@ Ces crédits accompagneront la réalisation des missions assignées aux juridict
 ### INDICATEUR 5.1 Délais de jugement
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2433,7 +2372,6 @@ Mode de calcul : Le taux est constitué par le rapport entre :
 - au dénominateur, le montant total des produits de fonctionnement figurant dans l’ensemble des comptes soumis au contrôle. Pour des raisons de disponibilité des données, le taux d’une année est calculé sur la base de données de l’avant-dernier exercice (n-2).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 73 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2475,7 +2413,6 @@ S’agissant des constats d’audits formulés sur les comptes du régime géné
 S’agissant de la certification des comptes du régime général et dans le contexte né de la crise sanitaire, la prévision pour 2020 est maintenue inchangée (à 94 constats). Il est possible que les mesures prises pour enrayer la pandémie affectent le fonctionnement des organismes et les comptes du régime général au-delà de l’exercice 2020.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 À périmètre constant, la cible retenue pour l’indicateur en 2023 (88 constats) s’inscrit dans le scénario d’une reprise progressive de la trajectoire de levée de réserves à cet horizon. Les évolutions apportées aux dispositifs de contrôle interne mis en œuvre dans les organismes et les branches du régime général, le renforcement des contrôles automatisés et le développement des échanges de données numérisées utilisées pour le recouvrement des prélèvements sociaux et le paiement des prestations pourraient favoriser une réduction du nombre de réserves. Cette dernière dépendra également d’une meilleure anticipation des incidences que les dispositions législatives et réglementaires relatives au financement de la sécurité sociale peuvent avoir sur les comptes du régime général, afin d’éviter que des traitements comptables irréguliers ne conduisent à la formulation de nouvelles réserves par la Cour des comptes.
 
@@ -2518,7 +2455,6 @@ Les données pour 2018 sont renseignées selon le mode de calcul précédent, le
 L’actualisation de la prévision de 2020 traduit le report du suivi annuel des recommandations qui a été décidé, au cours du mois d'avril 2020, par la Cour et les chambres régionales et territoriales des comptes. Cette décision prend acte de la difficulté de réaliser la campagne annuelle de suivi dans de bonnes conditions, en raison de la crise sanitaire qui nécessitait une mobilisation totale des ministères et administrations, tandis que le report des élections municipales a affecté la capacité des exécutifs des collectivités concernées à se conformer aux obligations de suivi des recommandations prévues par la loi n° 2015-991 du 7 août 2015 (dite « NOTRe »).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 75 -->
 
 Par conséquent, il a été décidé d’utiliser la prochaine campagne de suivi des recommandations pour effectuer parallèlement deux synthèses annuelles. Pour la Cour, seront suivies parallèlement en 2021 les recommandations de l’année 2017 et celles de 2018. Pour les chambres régionales et territoriales, cette double campagne de suivi permettra également le basculement en année civile avec deux synthèses, l’une portant sur les recommandations émises entre octobre 2018 et décembre 2019, l’autre sur celles émises en 2020. La première synthèse annuelle de cette campagne, qui couvre une période de 15 mois, impliquera donc une rupture de série.
 
@@ -2552,7 +2488,6 @@ La crise sanitaire a mécaniquement eu des conséquences sur les résultats de l
 Pour la Cour des comptes, les résultats observés en 2019 (connus après la fixation des objectifs initiaux 2020) et sur le premier semestre 2020 permettaient d’envisager une réalisation en deçà de la prévision PAP 2020. Au regard des conséquences de la crise sanitaire, la prévision 2020 (15-17 mois) doit être allongée d’un mois dans sa limite basse. Les cibles fixées pour 2021 et 2023 peuvent être maintenues entre 15 et 17 mois. Ces délais s’inscrivent dans la continuité des engagements permettant de réaliser des travaux d’examen de la gestion dans un délai raisonnable, c’est-à-dire autorisant des investigations de qualité tout en assurant l’actualité des observations formulées et le respect des règles générales de procédure édictées par le code des juridictions financières.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Pour les chambres régionales et territoriales des comptes, la prévision envisagée pour 2020 doit être aussi actualisée. Il convient d'ajouter un mois supplémentaire aux délais estimés initialement. Outre l’indisponibilité des services des organismes contrôlés, la dégradation du délai moyen des procédures d'examen de la gestion en 2020 résulte également du report du second tour des élections municipales au 28 juin 2020. Il a eu pour conséquence un allongement automatique de la période de réserve à laquelle sont soumises les chambres régionales et territoriales des comptes pendant laquelle elles ne peuvent notifier leurs contrôles. Cette période de réserve fut ainsi en vigueur du 1er décembre 2019 jusqu’au 28 juin au soir.
 
@@ -2593,7 +2528,6 @@ La crise sanitaire a eu des conséquences importantes sur les conditions de réa
 Pour la prévision actualisée de 2020 et 2021, il est proposé de la corriger de l'impact direct de la crise sanitaire. En effet, le taux de rapports remis dans les délais en 2020 s'élève à 59 % soit 13 rapports sur 22. Sur les 9 rapports remis avec retard, 7 retards sont directement imputables à la période de crise sanitaire. Ainsi, 20 rapports sur 22 auraient été rendus dans les temps en l’absence de crise (90 %). Ces rapports ont fait l’objet d’un courrier du Premier président au président de l’instance demandeuse imputant explicitement le retard à la crise sanitaire et sollicitant des délais complémentaires précis, acceptés par l'instance demandeuse. Les « rapports obligatoires » ont tous été transmis dans les délais prévus par les textes. Les délais supplémentaires sollicités sont en moyenne légèrement supérieurs à deux mois.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 77 -->
 
 ### INDICATEUR 3.2 – Nombre d'auditions au Parlement
 
@@ -2630,7 +2564,6 @@ Deux indicateurs mesurent la réalisation de cet objectif :
 - l’indicateur 4.2 mesure la fréquentation du site Internet des juridictions financières.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 4.1 – Nombre de retombées presse
 
@@ -2678,7 +2611,6 @@ Source des données  : Cour des comptes (Dir. Communication)
 Mode de calcul : Nombre de visiteurs uniques sur le site Internet des juridictions financières durant l’année civile. Cet indicateur est composé à partir des statistiques disponibles dans le cadre de l’exploitation technique du site Internet.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Cour des comptes et autres juridictions financières Programme n° 164 79 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2715,7 +2647,6 @@ Source des données  : Cour des comptes (greffe), chambres régionales et terri
 Mode de calcul  : Pour la Cour et les chambres régionales et territoriales des comptes, le délai est calculé entre la notification du réquisitoire (acte par lequel la procédure de mise en jeu de la responsabilité est lancée par le Parquet) et la lecture de l’arrêt (Cour des comptes) ou du jugement (chambres régionales et territoriales des comptes). Pour la Cour de discipline budgétaire et financière, le délai est calculé entre la date de saisine par la Cour des comptes, par le Parquet ou par un ministre, et la date de notification de l’arrêt.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2734,7 +2665,6 @@ Pour la Cour de discipline budgétaire et financière, le délai étant calculé
 Les cibles fixées correspondent à des délais permettant un travail de qualité, dans le respect du principe du délai raisonnable de jugement, prévu à l'article 6.1 de la Convention européenne des droits de l'homme, et des règles de procédures édictées par le code des juridictions financières.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 81 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2771,7 +2701,6 @@ Les cibles fixées correspondent à des délais permettant un travail de qualit�
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cour des comptes et autres juridictions financières Programme n° 164 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2806,7 +2735,6 @@ Les cibles fixées correspondent à des délais permettant un travail de qualit�
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Cour des comptes et autres juridictions financières Programme n° 164 83 -->
 
 <!-- tableau id=p083-t226 pages=83 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2828,7 +2756,6 @@ Les cibles fixées correspondent à des délais permettant un travail de qualit�
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2867,7 +2794,6 @@ Les cibles fixées correspondent à des délais permettant un travail de qualit�
 Les corrections techniques ont pour objectif de tenir compte de l'exécution constatée en 2019. Elles se rapportent d'une part, aux promotions internes (changement de catégorie d'emplois) à intervenir dans le cadre des concours et examens professionnels réglementaires organisés, et d'autre part, à la diminution du nombre d'agents en contrat à durée déterminée de moins de 10 mois de catégorie C.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 85 -->
 
 <!-- tableau id=p085-t189 pages=85 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -2923,7 +2849,6 @@ Il est prévu 57 départs à la retraite, qui se décomposent comme suit :
 - 8 agents de catégorie C.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Autres départs définitifs
 
@@ -2968,7 +2893,6 @@ Pour ces 3 dernières catégories, les arrivées s’effectuent par la voie du d
 La prévision intègre également le retour de 35 magistrats (réintégration après détachement ou mise en disponibilité), et de 4 agents de catégorie A et 2 de catégorie B.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 87 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3009,7 +2933,6 @@ Les agents de la Cour des comptes figurent sur la ligne « Administration centra
 Nombre d'apprentis pour l'année scolaire 2020-2021 :  6
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p088-t150 pages=88 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -3066,7 +2989,6 @@ Le numérateur ainsi retraité porte les effectifs « gérants » à 28,6 ETP.
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 89 -->
 
 Le montant de la contribution employeur au compte d'affectation spéciale pensions est de 49,01 M€ dont 48,64 M€ au titre des personnels civils (taux de 74,60 %) et 0,37 M€ au titre des personnels militaires (taux de 126,07 %). Les prestations relatives aux allocations d'aide au retour à l'emploi (ARE) sont estimées 0,23 M€ pour 21 bénéficiaires.
 
@@ -3108,7 +3030,6 @@ Le montant de la contribution employeur au compte d'affectation spéciale pensio
 La ligne « Débasage de dépenses au profil atypique » correspond, au titre de l’exercice 2020, aux dépenses d’indemnisation des jours de congés non pris épargnés sur des comptes épargne temps (CET), aux dépenses liées à la garantie individuelle du pouvoir d'achat (GIPA), aux mesures d’accompagnement des restructurations au titre des réformes de 2012-2013 (décret n° 2012-255 du 23 février 2012 relatif au siège et au ressort des CRC) et de 2015 (loi n°2015-29 du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral). La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » (-0,09) comprend le remboursement, au profit du programme 164, des rémunérations des agents mis à disposition à l’extérieur des juridictions financières (0,6 M€), une marge de -0,5 M€ au titre d’une provision dans le cas de retours de personnels de disponibilité ou de détachement ainsi que les dépenses réalisées sur fonds de concours (-0,19 M€).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La rubrique « Rebasage de dépenses au profil atypique – hors GIPA » réintègre, au titre de l’exercice 2021, les dépenses prévisionnelles d’indemnisation des jours de congé non pris déposés sur les comptes « épargne-temps » (CET) pour 0,56 M€, et les mesures prévisionnelles d’accompagnement des restructurations (0,25 M€). La ligne « Autres » correspond notamment à la prévision de remboursement des rémunérations des agents mis à disposition (-1,32 M€) et comprend 0,5 M€ pour les retours de personnels de disponibilité ou de détachement.
 
@@ -3148,7 +3069,6 @@ Les coûts moyens d'entrée et de sortie peuvent connaître des évolutions sign
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 91 -->
 
 <!-- tableau id=p091-t136 pages=91 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -3211,7 +3131,6 @@ L’action sociale mise en œuvre dans les juridictions financières couvre nota
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Sur les surfaces :
 
@@ -3244,7 +3163,6 @@ Sur le programme 164, les principales opérations structurantes concerneront ess
 Sur le programme 723, les travaux de restructuration et de réhabilitation de la CRC Réunion se poursuivront avec une réception prévue sur l’exercice 2022.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 93 -->
 
 <!-- tableau id=p093-t156 pages=93 -->
 - **Titre** : RATIO D'EFFICIENCE BUREAUTIQUE
@@ -3272,7 +3190,6 @@ Le ratio prévisionnel 2021 devrait subir une légère augmentation. En effet, l
 Quant à l’activité de support aux utilisateurs, son coût ne devrait pas augmenter en 2021.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3305,7 +3222,6 @@ Quant à l’activité de support aux utilisateurs, son coût ne devrait pas aug
 Le montant des engagements sur années antérieures non couverts par des paiements au 31 décembre 2019 s'élève à 25,29 M€ (ce montant retraite un volume de 0,55 M€ d'engagements qui ne seront pas couverts par des CP). Le montant prévisionnel des engagements non couverts par des paiements au 31 décembre 2020 est estimé à 30,39 M€, répartis selon les briques présentées dans le tableau ci-après.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 95 -->
 
 <!-- tableau id=p095-t120 pages=95 -->
 |  | Reste à payer au 31/12/2020 | EJ 2021 (dont FDC et ADP) | CP 2021 (dont FDC et ADP) | Reste à payer au 31/12/2021 |
@@ -3338,7 +3254,6 @@ La couverture des engagements 2021 nécessite un montant de 15,75 M€ en CP d�
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3380,7 +3295,6 @@ Par ailleurs, la Cour des comptes exerce les fonctions de commissaire aux compte
 Le montant des crédits de fonctionnement inscrits sur l’action 21 (0,38 M€ en CP) correspond aux dépenses liées aux marchés d’expertise pour la certification des comptes de l’État et du régime général de la sécurité sociale, et pour l'expérimentation de la certification des comptes locaux.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 97 -->
 
 Les autres crédits de fonctionnement ainsi que les crédits d’investissement du programme sont intégralement affectés à l’action 27.
 
@@ -3416,7 +3330,6 @@ Pour leur part, les chambres régionales et territoriales des comptes rendent de
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 27,9 %
 
@@ -3461,7 +3374,6 @@ Par ailleurs, la Cour peut exercer des contrôles envers certains organismes pri
 La Cour évalue les politiques publiques en en appréciant notamment l’efficience et l’efficacité par la confrontation de leurs résultats aux objectifs poursuivis et aux moyens mis en œuvre. Depuis la loi constitutionnelle du 23 juillet 2008, l’évaluation des politiques publiques participe des missions d’assistance au Parlement et au Gouvernement incombant à la Cour.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 99 -->
 
 <!-- tableau id=p099-t150 pages=99 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3505,7 +3417,6 @@ L’action recouvre aujourd’hui l’activité de publication (pilotée par la 
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 2,2 %
 
@@ -3550,7 +3461,6 @@ Le Premier président est chargé de l’administration de la Cour, des chambres
 Pour les chambres régionales et territoriales des comptes, la même distinction a été opérée, avec, d’une part, les activités de pilotage – président de chambre, procureur financier, président de section – et, d’autre part, les activités de soutien – services administratifs.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 101 -->
 
 <!-- tableau id=p101-t150 pages=101 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3594,7 +3504,6 @@ L’exécution des crédits est estimée à 75 % des AE et 65 % des CP sur les
 Le parc immobilier des juridictions financières est constitué de 18 sièges dont celui de la Cour et de 17 sièges des chambres régionales et territoriales des comptes. Le regroupement des chambres régionales et territoriales des comptes, en accompagnement de la redéfinition de la carte régionale initiée en 2015, a induit une diminution des sièges des chambres régionales et territoriales de 27 à 17 soit une baisse de près d’un tiers des surfaces occupées (97 084 m²). Les emprises sont majoritairement domaniales (68 % de la surface). Pour mémoire, ces dernières ne sont plus valorisées par des loyers budgétaires depuis la loi de finances 2019 conformément aux nouvelles modalités de gestion de la politique immobilière de l’État (instruments non budgétaires). Les baux commerciaux concernent certains sièges de chambres régionales et territoriales ainsi que des locations au titre de locaux d’archives ou de parkings.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les dépenses se déclinent en deux postes :
 
@@ -3644,7 +3553,6 @@ Frais de réception et d’organisation d’événements : 320 000 € en AE et
 Ces crédits correspondent notamment aux dépenses réalisées pour l’organisation des colloques et séminaires destinés à la restitution des travaux des juridictions financières. Ils sont également employés au titre des frais de participations à des colloques.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 103 -->
 
 Frais de déplacements temporaires et indemnités de frais de changement de résidence : 1 950 000 € en AE et CP
 
@@ -3684,7 +3592,6 @@ Les dépenses informatiques s’inscrivent dans un contexte de développement de
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Dépenses liées à la gestion des personnels : 3,05 M€ en AE et 2,99 M€ en CP
 
@@ -3738,7 +3645,6 @@ Les crédits d’intervention inscrits sur l’action 27 s’élèvent pour 2021
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3773,7 +3679,6 @@ Les crédits demandés pour l’année 2021 sont ainsi de 1,5 M€ en CP, dont 
 ### INDICATEUR 1.1 Avis rendus dans les délais
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Haut Conseil des finances publiques Programme n° 340 107 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3812,7 +3717,6 @@ Dans le contexte de la crise sanitaire au printemps 2020, le gouvernement a sais
 Soucieux de contribuer à la qualité de l’élaboration des projets de textes financiers (lois de finances, lois de programmation des finances publiques, programmes de stabilité, etc.), le Haut Conseil s’est néanmoins organisé pour rendre systématiquement ses avis dans les délais prévus par la loi organique du 17 décembre 2012 et en amont de la présentation des projets de texte en conseil des ministres.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Haut Conseil des finances publiques Programme n° 340 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3837,7 +3741,6 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Haut Conseil des finances publiques Programme n° 340 109 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3874,7 +3777,6 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3914,7 +3816,6 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 Le plafond d'emplois du programme 340 est fixé pour l'exercice 2021 à 8 ETPT en raison des 5 entrées prévues dès le premier mois de l'année.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 111 -->
 
 Ces 8 ETPT représentent un coût total toutes charges incluses de 1,45 M€. Il s'agit de magistrats de la Cour des comptes ayant le statut spécifique d'auditeur au sein du Haut Conseil des finances publiques et entourant le rapporteur général.
 
@@ -3951,7 +3852,6 @@ Les effectifs de la ligne "Administration centrale" correspondent aux effectifs 
 L'action unique "Haut Conseil des finances publiques" du programme 340 comprend 8 ETPT de catégorie A+.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p112-t150 pages=112 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4011,7 +3911,6 @@ La masse salariale prévisionnelle, toutes charges incluses, s'établit à 1,45�
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 113 -->
 
 La masse salariale HCAS prévue en 2021 (1,07 M€) connaît une forte augmentation par rapport à la LFI 2020 (0,33) qui s'explique par l'impact du schéma d'emplois 2021, du fait du recrutement de 5 rapporteurs supplémentaires dont les arrivées sont planifiées pour le début de l'année, dès le mois de janvier.
 
@@ -4034,7 +3933,6 @@ L'action sociale du programme 340 est financée par le programme 164 "Cour des c
 Le Haut Conseil des finances publiques est installé au sein des locaux de la Cour des comptes dont les surfaces sont comptabilisées dans les documents budgétaires relatifs au programme 164 « Cour des comptes et autres juridictions financières ». Il utilise notamment une salle de réunion pour accueillir les séances de son collège.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4065,7 +3963,6 @@ Le Haut Conseil des finances publiques est installé au sein des locaux de la Co
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Haut Conseil des finances publiques Programme n° 340 115 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4113,7 +4010,6 @@ Comme le prévoit la loi organique du 17 décembre 2012, le Haut Conseil des fin
 1 139 € sont destinés à couvrir les frais de mission des membres du Haut Conseil ne résidant pas à Paris et des personnes invitées pour être auditionnées.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La bureautique et l’informatique (10 000 €) regroupent les dépenses liées au matériel informatique et à la maintenance du site internet du Haut conseil des finances publiques.
 

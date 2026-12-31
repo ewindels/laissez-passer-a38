@@ -75,7 +75,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - VI - PROGRAMME 192 - RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE — p. 57
@@ -149,7 +148,6 @@ S’agissant des crédits exécutés, la trajectoire de la LPR est également gl
 [^1]: 1 Hors LFR, fonds de concours et attributions de produits. 2 Subventions pour charges de service public. Source : crédits ouverts en LFI – titre 3 – catégorie 32.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Sur l’ensemble de la mission, l’exécution des crédits est proche du niveau de crédits ouverts en LFI (29,43 M€ par rapport à 29,24 M€ en CP), mais l’écart est plus l’important si l’on compare les crédits consommés à l’ensemble des crédits disponibles après les différents mouvements intervenus en gestion (29,98 M€). Cet écart est principalement lié au programme 192 - Recherche et enseignement supérieur en matière économique et industrielle, compte tenu de montants importants rattachés par fonds de concours (167,81 M€) et au programme 190 – Recherche dans les domaines de l’énergie, du développement et de la mobilité durables abondé en cours de gestion par trois décrets de transfert successifs (186 M€ en AE et 335 M€ en CP).
 
@@ -216,7 +214,6 @@ Depuis l’exercice 2022, la direction générale des entreprise (DGE) assure la
 Source : Cour des comptes d’après LFI 2022
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : évolution des CP en LFI (2006-2023) de la MIRES (hors variation de périmètre, en €)
 
@@ -275,7 +272,6 @@ L’évolution des crédits de la LFI 2021 à la LFI 2022 est de + 641,21 M€ e
 [^4]: 4 Les programmes 150 et 142 contribuent directement sur leur titre T2 aux dépenses de pensions civiles pour 198 M€, tandis que les opérateurs passés aux responsabilités et compétences élargies (RCE) contribuent sur leur budget au CAS Pensions. Aucun opérateur du programme 142 n’est passé au RCE. 5 Retraitement 2021 : crédits du P191 rapportés à 0 (- 154 M€), crédits P186 retirés (- 109,8 M€) et retrait des montants transférés au P146 (- 100 M€) et au P425 (- 112,9 M€) (cf. section 1.1.1).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : évolution des crédits de la MIRES entre la LFI 2021 et la LFI 2022 en CP (en % et en volume en M€)
 
@@ -341,7 +337,6 @@ Les mesures de transfert interne du titre 2 (dépenses de personnel, T2) au titr
 [^6]: 6 En prenant en compte les amendements ayant portés sur des mesures de transferts. Voir le détail des mesures en annexe 3. 7 Concours d'innovation i-Lab initié en 1999 par le ministère en charge de la Recherche pour détecter et faire émerger des projets de création d'entreprises s'appuyant sur des technologies innovantes.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### B - L’évolution tendancielle de la dépense
 
@@ -388,7 +383,6 @@ Pour le programme 142 - Enseignement supérieur et recherche agricoles, 10,99 M�
 [^9]: 9 Adoption en séance publique à l’Assemblée nationale le 26 octobre 2021
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les crédits de la mission ont par ailleurs été minorés de 20,4 M€ en AE=CP par un amendement de l’Assemblée nationale lié au plan sur les achats de l’État. La mesure d’économie de près de 1,16 M€ est liée à un ajustement du décaissement des CP aux besoins, en attendant la montée en puissance de la mise en œuvre des CPER 2021-2027, nouvelle génération. Cette baisse par rapport au montant de la LFI 2021 a été estimée au regard du rythme de consommation du précédent CPER.
 
@@ -462,7 +456,6 @@ Pour les programmes 172 - Recherche scientifiques et technologiques pluridiscipl
 Pour le programme 231 - Vie étudiante la réserve de précaution s’élevait à 131,9 M€ en AE et 131,7 M€ en CP. Cette réserve incluait un surgel de 20 M€ dans l’attente de la décision de prorogation de la mesure « ticket de restau U à 1€ » mise en place lors de la crise sanitaire. En fin de gestion, 68,5 M€ de crédits en AE=CP ont été dégelés par la LFR du 1er décembre 2022 pour financer, outre la compensation du repas à 1€ annoncée à l’été 2022 : 20 M€ pour le fonds « énergie »11 destiné au réseau des œuvres universitaires et scolaires (montant demandés en report sur 2023), 12,1 M€ au titre des mesures salariales du réseau des œuvres, 7,2 M€ pour l’accompagnement du handicap, 3 M€ pour les surcouts induits par la loi Egalim12, 2 M€ au titre des aides spécifiques, 2,15 M€ pour financer l’aide financière exceptionnelle d’autres ministères et 2 M€ pour le gel des loyers.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Pour le programme 150 - Formations supérieures et recherche universitaire, la réserve de précaution hors titre 2 s’élevait en 2022 à 60,4 M€ en AE et 62,5 M€ en CP. Un dégel total de la réserve a été accordé par la LFR du 1er décembre 2022 pour financer la prolongation des contrats doctoraux, postdoctoraux et d’ATER (7,2 M€ en AE=CP), le versement de 7 M€ en AE=CP à l’ Université Paris-Est-Créteil pour un projet immobilier décidé en mars 2022 et une partie de la facture énergétique grâce au reliquat qui a été complété par une ouverture nette de 153,9 M€ d’AE et 151,7 M€ de CP13.
 
@@ -491,7 +484,6 @@ La réserve initiale du programme 193 - Recherche spatiale était de 62,21 M€ 
 [^16]: 16 En effet, à titre expérimental, le MEFSIN a présenté au CBCM un document prévisionnel unique commun à tous ses programmes budgétaires. C’est à l’échelle de l’ensemble de ces programmes, dont deux font partie de la MIRES (192, 193), que le respect du taux de gel annuel (4 % HT2) est apprécié par le CBCM. Un tel dispositif est également appliqué au ministère de l’agriculture et de la souveraineté alimentaire, comme l’y autorise la circulaire annuelle de la direction du budget relative à la mise en œuvre de la réserve de précaution. 17 11,7 M€ sur le FUI (Fonds unique interministériel), 18,1 M€ sur le FCE (Fonds de compétitivité des entreprises) et 0,56 M€ sur RAPID (Régime d’appui à l’innovation duale, transféré au ministère des armées en 2021).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 - Le CNES a bénéficié d’un complément de SCSP par le dégel de 4,4 M€ en AE=CP destiné à couvrir la révision à la hausse du cadrage de la rémunération moyenne des personnels pour le 2ème semestre dans le contexte inflationniste, ainsi que les surcoûts issus de la suspension des lancements de Soyouz à Kourou depuis le début de la guerre en Ukraine ;
 
@@ -532,7 +524,6 @@ Les principaux reports concernent le programme 150 - Formations supérieures et 
 [^18]: 18 Ces crédits ont été ouverts sur le programme 142 par la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013 et reportés lors de chacun des exercices suivants. Ils étaient destinés à couvrir d’éventuels aléas du projet de regroupement d’AgroParisTech que le programme 142 a, jusqu’en 2021, toujours su absorber. Ce report d’autorisations d’engagement non engagées à hauteur de 88,5 M€ depuis 10 ans interroge le CBCM du MASA quant à sa pertinence et à son maintien, le projet ayant abouti en avril 2022.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Selon le MASA, l’article 2.4 de la convention tripartite MASA, AgroParisTech et INRAE signée le 14 septembre 2017, visée par le CBCM, précise que la somme de 88,56 M€ inscrite au P142 est « destinée à la sécurisation de l’ensemble du projet et à couvrir le risque de dédit et d’évolution des taux de financement avant leur cristallisation ainsi que le risque d’inflation ». Dans la mesure où une partie du loyer versé au titulaire du contrat est indexée sur des indices dont des paramètres peuvent évoluer du fait de l’inflation, le risque couvert n’a pas disparu. Par ailleurs, les emprunts souscrits par AgroParisTech auprès de la BEI19 et de la Caisse des dépôts et consignations l’ont été sur la base de cette convention tripartite et de la « garantie » offerte par ces 88,56 M€. Sa remise en cause pourrait une interaction sur le devenir de ces emprunts. Enfin, la convention tripartite est conclue « pour la durée du contrat global augmentée d’une année » alors que le contrat global (CREM) a été signé en 2017 pour une durée de 30 ans.
 
@@ -599,7 +590,6 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 Pour l’ensemble de la mission, les crédits de paiements exécutés s’élèvent à 29,43 Md€. À périmètre constant, ils augmentent de 2,14 Md€ entre 2018 et 2022, soit + 7,8 %.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : exécution 2017-2022 (Md€)
 
@@ -626,7 +616,6 @@ L’écart est cependant plus important lorsque l’on regarde l’exécution au
 Les crédits de la mission se caractérisent par la prépondérance des dépenses de fonctionnement (titre 3), qui représentent 76 % des CP consommés en 2022. Elles se rattachent à plus de 99 % à la catégorie 32 - SCSP, ce qui, en quelque sorte, dissimule le fait que ces SCSP sont majoritairement destinées à financer les dépenses de personnel des établissements.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : les dépenses 2018-2022 de la mission par titre (CP, en Md€)
 
@@ -696,7 +685,6 @@ La LPR prévoit une hausse des effectifs sous plafond de l’État et des opéra
 L’année 2021, première annuité de la LPR, était en sous-exécution pour le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires (+ 206 ETPT pour une prévision de + 315 ETPT), ce qui pouvait s’expliquer par le temps nécessaire à la montée en charge des effets de la LPR22. Pour 2022, les données d’exécution en emplois sous plafond n’étaient pas encore disponibles à la date de délibéré du rapport provisoire. Le ministère a cependant indiqué que l’objectif restait de pouvoir atteindre les + 580 ETPT par rapport à 2020, prévus par la LPR.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Pour le programme 150 - Formations supérieures et recherche universitaire, les données d’exécution relatives aux emplois rémunérés par les opérateurs du programme sont issues des données communiquées par la direction générale des finances publiques, à partir des remontées de la « paye à façon ». Ces données n’étant pas fléchées par dispositif, elles ne permettent pas de déterminer le nombre exact de contrats conclus en application de la LPR. Le ministère a cependant indiqué que les données provisoires d’exécution d’emplois pour l’année 2022 font apparaître une augmentation nette de + 421 ETPT par rapport à l’exécution 2021, pour un schéma d’emploi de + 430 ETPT prévu en LFI 2022.
 
@@ -752,7 +740,6 @@ Enfin, pour le programme 142 - Enseignement supérieur et recherche agricoles se
 [^26]: 26 Régime indemnitaire des personnels enseignants et chercheurs. 27 Enseignants du second degré affecté.es dans l’enseignement supérieur. 28 Professeurs des universités-praticiens hospitaliers. 29 Ingénieurs et personnels techniques de recherche et de formation, appellation alternative des personnels « BIATSS » pour bibliothèques, ingénieurs, administratifs, techniques, sociaux et de santé.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### C - Les dépenses d’intervention
 
@@ -810,7 +797,6 @@ Les dépenses d’investissement du titre 5 (39,3 M€ d’AE et 44,3 M€ de CP
 Certaines dépenses d’investissement de la mission relèvent néanmoins du titre 7 (dépenses d’opérations financières). Il s’agit des dépenses réalisées directement par les opérateurs qui les supportent à partir de leur capacité d’autofinancement (CAF) et de leur fonds de roulement. Les éventuelles dotations en titre 7 couvrent notamment le financement d’opérations immobilières dont la maîtrise d’ouvrage est confiée par l’État à un opérateur ou à une collectivité territoriale.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t138 pages=38 -->
 - **Titre** : Tableau n° 10 : montant des AE/CP en exécution 2022 pour le titre 7
@@ -894,7 +880,6 @@ La signature des CPER 2021-2027 est intervenue en 2022 pour neuf régions31et a 
 [^31]: 31 Auvergne-Rhône-Alpes, Bretagne, Bourgogne-Franche-Comté, Centre-Val de Loire, Grand Est, Île-de-France, Occitanie, Pays de Loire et Provence-Alpes-Côte d'Azur. 32 Hauts-de-France, Nouvelle-Aquitaine, Normandie et Corse. 33 Ce montant sera affiné après la signature de l’ensemble des contrats de plan État-régions.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t148 pages=40 -->
 - **Titre** : Tableau n° 13 : crédits mobilisés sur les programmes 150 et 231 au titre de l’exécution des CPER 2021-2027
@@ -963,7 +948,6 @@ Les restes à payer (RAP)35 en fin d'exercice 2022 sur le périmètre des progra
 [^35]: 35 Les restes à payer résultent de la différence entre les engagements juridiques (AE consommées) et les décaissements (CP consommés), sans considération du service fait.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### Tableau n° 15 : évolution des restes à payer (RAP)
 
@@ -1017,7 +1001,6 @@ Le MESR indique que le montant obtenu par cette approche excède les résultats 
 Au sein de la mission, les dépenses liées aux programmes de lanceurs spatiaux du programme 193 - Recherche spatiale ont été comptabilisées comme ayant une incidence négative sur l’environnement pour 0,67 Md€. Les dépenses au titre du soutien aux activités nucléaires du CEA sont pour leur part retenues comme ayant une incidence favorable sur les axes « Atténuation climat » et « Déchets » car les activités de recherche du CEA visent aussi à optimiser le volume de matières et de déchets à conditionner. Les charges nucléaires de long terme des installations du CEA visant à prévoir le démantèlement sont cotées favorables sur les axes « Déchets » et « Pollutions ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Pour 22,08 Md€ de crédits et taxes affectés à la mission (contre 20,95 Md€ en LFI 2022), ces crédits sont considérés comme « neutres » sur l’environnement à l’image des dépenses fiscales pour 8,19 Md€ (8,3 Md€ en LFI 2022). Enfin 0,67 Md€ sont considérés comme « défavorables » à l’environnement (contre 0,62 Md€ en LFI 2022) quand 2,71 Md€ de crédits et taxes ne sont pas côtés.
 
@@ -1088,7 +1071,6 @@ L’année 2022 correspond à la cinquième année de mise en œuvre du dialogue
 [^40]: 40 33,8 M€ en 2021.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 L’année 2022 a été marquée par une révision du calendrier du DSG. L’objectif est de donner aux établissements une plus grande visibilité sur le montant de leur subvention, en allouant dès le début de la gestion les crédits nécessaires à la mise en œuvre de projets des contrats associant l’État aux établissements et de pouvoir s’appuyer sur les données du dernier compte financier pour le financement d’actions visant à optimiser la gestion des établissements.
 
@@ -1137,7 +1119,6 @@ En exécution 2022, les effets de la crise sanitaire sur le programme 172 - Rech
 Les crédits alloués à l’agence nationale de recherche (ANR) en LFI 2022 sur le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires sont de 1 062,21 M€ en AE et 884,45 M€ en CP incluant le budget de fonctionnement de l’agence pour 34,03 M€ en AE=CP. Ces crédits sont ainsi en hausse de + 296 M€ par rapport à la LFI 2020 (dont 261 M€ liée à la mise en œuvre de la LPR, auxquels s’ajoutent 142 M€ de crédits issus du programme 364 - Cohésion de la mission Plan de relance permettant de respecter la trajectoire de + 403 M€ par rapport à la LFI 2020 prévue par la LPR).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t152 pages=50 -->
 - **Titre** : Tableau n° 17 : évolution du niveau d’engagement des financements d’actions de recherche attribués par l’ANR par rapport au montant inscrit en LFI 2020 (en M€)
@@ -1262,7 +1243,6 @@ Il est à noter que depuis l’édition 2021 de la Feuille de route nationale de
 [^43]: 43 Cf. rapport annexé à la LPR : « La hausse du taux de succès est indispensable pour soutenir la recherche et l'innovation de qualité, en particulier les projets les plus risqués et originaux. Le taux de succès "cible" se situe à 30 %, ce qui nécessite une augmentation substantielle des moyens de l'ANR. » 44 Note d’exécution budgétaire MIRES 2018, annexe n° 4.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 La Cour note que sa recommandation a été prise en compte et relève une amélioration de la documentation budgétaire ces dernières années. Le projet annuel de performance (PAP) de la mission pour 2022, comme celui pour 2023, détaille les crédits demandés en faveur des IR* financées via l'action 13 du programme 172 - Recherches scientifiques et technologiques pluridisciplinaires, ainsi que ceux relatifs aux IR* internationales financées en titre 6 via les actions thématiques 15 (sciences de la vie et de la santé), 17 (énergie) et 18 (environnement) de ce même programme. En 2020, le PAP de la mission ne présentait que la contribution des opérateurs pour l’ensemble des TGIR relevant de catégories scientifiques classées par grandes thématiques
 
@@ -1289,7 +1269,6 @@ La programmation 2022, comme les années précédentes, est marquée par l’aug
 [^47]: 47 Le site du Maine a été valorisé à hauteur de 14,4M€ dont 7,2M€ consacrés au site de Saclay. En accord avec la Direction de l’Immobilier de l’État et le préfet de la région IDF, la décision a été prise de ne pas céder le site du Maine et de le valoriser de la manière suivante : 1. Le site d'Agro ParisTech sera conservé par le MASA pour permettre l'abandon total du site de Vaugirard ; 2. La valorisation de la partie occupée aujourd'hui par le MASA par l'accueil d'opérateurs de l'État.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Les SCSP 2022 allouées aux établissements de l’enseignement supérieur agricole intègrent par ailleurs la compensation partielle de mesures générales d’évolution des rémunérations, comme la revalorisation des contrats doctoraux et le remboursement d’une partie des cotisations de protection sociale complémentaire. Mais elles n’incluent pas des augmentations liées à des facteurs extérieurs détaillés dans la partie relative aux opérateurs du programme 142 - Enseignement supérieur et recherche agricoles.
 
@@ -1324,7 +1303,6 @@ Source : MASA-réponse au questionnaire. En 2025 : ingénieurs (écoles privées
 Le 4° du I de l’article 45 de la LPR crée un cadre pour l’agrément d’établissements d’enseignement supérieur privé d’intérêt général pour assurer une formation préparant au diplôme d'État de docteur vétérinaire. Par arrêté du 4 mars 2022, l’Institut polytechnique UniLaSalle (site de Rouen) a été agréé à titre provisoire pour délivrer un certificat d'études fondamentales vétérinaires et organiser une année d'approfondissement réservée aux titulaires de ce certificat dont la validation permet d'accéder au diplôme d'État de docteur vétérinaire. Cet agrément a été sans incidence budgétaire pour le programme 142 - Enseignement supérieur et recherche agricoles en 2022.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ### V - Programme 193 - Recherche spatiale
 
@@ -1375,7 +1353,6 @@ Lancé en 2018 pour une durée d'investissement de cinq années, le plan « Nano
 [^49]: 49 Ce montant était de 76 M€ en 2021 50 Le fonds pour l’innovation et l’industrie est présenté en partie 3.4.2
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 - en outre, les programmes 144 – Environnement et prospective de la politique de défense de la mission Défense et 191 – Recherche duale (civile et militaire) du ministère des Armées contribuent à hauteur de respectivement 49 M€ et 21 M€ sur la durée du plan.
 
@@ -1432,7 +1409,6 @@ Depuis le 1er janvier 2004, les jeunes entreprises innovantes ayant la qualité 
 [^51]: 51 75,9 M€ en AE ouverts en LFR n°2020-935 du 30 juillet 2020, 5 M€ en AE de redéploiements internes et 1,7 M€ provenant d’un dégel ad hoc ; 53 En application de l’avenant n° 1 du 22 décembre 2021 à la convention de mandat relative au soutien du plan Batteries (projet ACC) du 8 octobre 2020 54 AAP « Prématuration-Maturation » pour accélérer le transfert de la recherche publique par l’accroissement de résultats directement valorisables ou la création de start-ups, AMI « Compétences et métiers d’avenir » pour le financement de diagnostic sur l’évolution des besoins en compétences et de dispositifs de formation pour répondre aux besoins de la filière batteries 55 AAP « Diversification des sous-traitants automobiles », AAP « Première usine » par exemple
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Le nombre d’entreprises bénéficiaires est passé de 1 300 en 2004 à 4 500 en 2021 (cf. tableau n°20) et le coût total du dispositif a augmenté d’environ + 6 % par an entre 2018 et 2022. La sous-estimation répétée du dispositif a conduit à financer les surcoûts sur la réserve de précaution du programme jusqu’en 2019, au détriment des autres actions. À partir de 2020, le dispositif JEI avait fait l’objet d'un mécanisme législatif de plafonnement de la contribution à l'Acoss permettant d’éviter que ne se reproduisent les dépassements régulièrement constatés du fait du fort taux de recours au dispositif. Ce mécanisme de plafonnement a conduit à générer une dette de l’État à l’égard de l’Acoss compte tenu d’une prévision systématiquement inférieure à la réalisation.
 
@@ -1483,7 +1459,6 @@ Au regard de la dépense dynamique de ce dispositif, la Cour ne peut qu'encourag
 [^57]: 57 Le dispositif « Jeune entreprise innovante » a dynamisé les jeunes entreprises de services de R & D, Claire Lelarge, Le 4 Pages du SESSI N°245, mai 2008. 58 Évaluation du dispositif JEI, Sébastien Hallépée et Antoine Houlou Garcia, DGCIS, septembre 2012. 59 Jean-Michel Charpin, Vincent Dortet-Bernadet, Benjamin Hadjibeyli, Rapport Régime cadre 40391 d’aide d’État à la RDI, Octobre 2020 et Rapport BPI France : Évaluation des aides à l’innovation de Bpifrance, du dispositif des JEI, des aides aux projets de R&D, des IRT et ITE, des CIFRE. 60 INSEE, Évaluation du dispositif Jeune entreprise innovante (JEI), publication n° 68, 28 octobre 2021.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 #### C - Une simplification de la maquette budgétaire de nature à mettre en cause la cohérence future du programme
 
@@ -1528,7 +1503,6 @@ Les années passées, la Cour rappelait que l’essentiel des enjeux de soutenab
 [^62]: 62 Ce budget annexe finance notamment l’école nationale de l’aviation civile.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Pour appuyer et éclairer ses choix, la DGAC s’appuie depuis juillet 2008 sur le Conseil pour la recherche aéronautique civile (CORAC), instance de concertation publique-privée qui associe les grands intégrateurs de la filière, le Groupement des industries françaises aéronautiques et spatiales (GIFAS), des équipementiers et PME aéronautiques, le monde académique, les opérateurs de transport aérien, les opérateurs aéroportuaires, les services de la navigation aérienne ainsi que l’ensemble des ministères compétents. Il convient de souligner que le CORAC n’a pas de rôle décisionnaire en matière de soutien ni l’exclusivité de la présentation de projets à la DGAC.
 
@@ -1570,7 +1544,6 @@ Sources : DGAC / * Groupe Airbus incluant Airbus Opérations, Airbus Helicopters
 Les deux premiers objectifs et indicateurs de performance sont communs aux différents organismes (à l’exception du CEA et d'ANSES) : objectif 1 « Développer l’excellence des instituts de recherche au niveau européen et international » et objectif 2 « Développer les recherches partenariales entre acteurs publics et entre acteurs publics et privés et valoriser les résultats de la recherche ». Les trois suivants concernent plus particulièrement certains établissements du programme, comme les indicateurs des objectifs 3 « Accroître, par la recherche, la compétitivité et la sécurité nucléaire sur l'ensemble du cycle » (CEA), 4 « Soutenir par la recherche, le développement des nouvelles technologies de l’énergie (NTE) et de l’efficacité énergétique » (CEA et IFPEN) et 5 « Produire les connaissances scientifiques et l'expertise nécessaires au maintien d'un très haut niveau de protection contre les risques nucléaires et radiologiques » (IRSN).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 En 2022, quelques évolutions sont à relever :
 
@@ -1614,7 +1587,6 @@ Le programme a été maintenu en 2022 dans la mission MIRES mais sans crédits d
 [^66]: 66 P363 -Compétitivité, action « 02 – Souveraineté technologique et résilience », sous-action : « Soutien au secteur spatial et financement de la recherche duale ». 67 Cf. NEB Plan de relance 2021.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1645,7 +1617,6 @@ Si le montant total est estimatif, ces dépenses ont pourtant pris une part croi
 [^68]: 68 Voir en annexe n° 5. 69 Montant prévisionnel 2022 selon PLF 2022 : 8,298 Md€ et crédits CP en LFI 2022 : 29,238M€. 70 Selon l’annexe Évaluation des voies et moyens tome II 2022.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### Graphique n° 19 : dépenses fiscales et budgétaires de la mission (Md€)
 
@@ -1682,7 +1653,6 @@ Deux nouvelles dépenses fiscales font cependant leur apparition dans l’annexe
 [^72]: 72 Les données définitives seront disponibles à l’automne 2023 lors de la publication des Voies et moyens tome II annexé au PLF 2024. 73 Voir Annexe n° 7. 74 Les dépenses fiscales n°300207 et n°220105 n’ont plus d’incidence financière depuis 2020 et les dépenses n° 230504 et n°320139 ont été abrogées par la loi de finances pour 2019. Cf. NEB MIRES 2020. Par ailleurs, la dépense fiscale n° 140124 rattachée au programme 192 – Recherche et enseignement supérieur en matière économique et industrielle et relative à l’exonération des dividendes perçus par l'associé unique d’une société unipersonnelle d'investissement à risque, n’a plus d’incidence budgétaire depuis 2019, suite à la fin d'incidence budgétaire en 2019 de l'exonération des sociétés unipersonnelles d'investissement à risque (SUIR, DFI n° 300207), éteinte faute de prorogation.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 #### B - Les principales dépenses fiscales en soutien à la recherche et à l’innovation
 
@@ -1721,7 +1691,6 @@ Les modalités de prise en compte des dépenses relatives à des opérations de 
 *= prévisions Source : Réponse de la direction de la législation fiscale au questionnaire de la Cour- nombre de déclarants 2022 et 2023 non disponible à la date de clôture de l’instruction.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Une dépense emblématique et dynamique
 
@@ -1772,7 +1741,6 @@ La dépense fiscale relative à l’exonération totale ou partielle des bénéf
 [^77]: 77 Adoptée le 31 décembre 2021. 78 Cette suppression répond également selon le MESR à une exigence de la Commission européenne en la matière. 79 Source : MESR-DGRI-Sittar, GECIR juin 2021 (données provisoires) et Insee, répertoire Sirene. 80 Simon Bunel et Benjamin Hadjibeyli, Évaluation du Crédit d’impôt innovation, Document de travail de l’Insee N°G2019/12, 3 décembre 2019. 81 S’applique aux entreprises existantes au 1er janvier 2004 ou créées entre le 1er janvier 2004 et le 31 décembre 2025.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Cette dépense fiscale représente un faible montant de 12,2 M€/an en moyenne depuis dix ans. Le nombre d’entreprises bénéficiaires depuis la création du dispositif est estimé à 4 500 en 2021. En 2022, son montant est estimé à 13 M€ pour 480 entreprises bénéficiaires. L’exonération fiscale ne représente que 4,7 % du coût du dispositif « JEI », l’essentiel concernant des exonérations de charges sociales dont le montant prévisionnel pour 2022 est de 276,4 M€82 et en forte hausse (cf. section 2.6 relative au programme 192 - Recherche et enseignement supérieur en matière économique et industrielle)
 
@@ -1821,7 +1789,6 @@ Chiffrée à 150 M€ dans la loi de finances pour 2023 (Voies et moyens Tome 2)
 [^84]: 84 12 000 € pour une personne seule, 24 000 € pour un couple.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Les dépenses de collaboration facturées en 2022 seront déclarées en 2023 pour faire valoir le crédit d'impôt. Les premières observations sur le nouveau dispositif seront réalisées à partir de 2024.
 
@@ -1866,7 +1833,6 @@ Or, dans sa réponse à la Cour, la direction de la législation fiscale a indiq
 [^88]: 88 Rapport « les droits d’inscription dans l’enseignement public » de novembre 2018.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 La dépense fiscale n° 120132
 
@@ -1907,7 +1873,6 @@ En réponse à la hausse des prix de l’énergie observée en 2022, les opérat
 [^91]: 91 Mesure a été financée en LFR 2 par l’ouverture de crédits sur le programme 150 - Formations supérieures et recherche universitaire (153,9 M€ en AE et 151,7 M€ en CP) et le dégel d’une partie de la réserve (cf. section 1.2.1).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Bien que le surcoût des dépenses énergétiques ait ainsi été majoritairement supporté par les opérateurs et financé par des prélèvements sur leur trésorerie et, partant, sur leur fonds de roulement, les états financiers provisoires des opérateurs du programme 150 - Formations supérieures et recherche universitaire indiquent que leur trésorerie et leur fonds de roulement seraient en hausse en 2022 (cf. section 3.2.3).
 
@@ -1970,7 +1935,6 @@ Source/note : MESR
 [^93]: 93 Conformément à l’annonce de la DGAFP du 8 juillet 2022.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 S’agissant du programme 142 - Enseignement supérieur et recherche agricoles, l’augmentation du point d’indice a pu se faire sous enveloppe en 2022, pour un coût de 2,3 M€ hors CAS, correspondant à 6 mois d’exercice à compter de juillet 2022. L’effet « extension année pleine » de cette mesure sur 2023 est également de 2,3 M€. Il est à noter sur ce programme que tous les contrats des ACB ne sont pas indicés, certains fixent une rémunération brute. La rémunération d’agents soumis à ce type de contrats n’a ainsi pas été automatiquement impactée par la hausse du point d’indice mais devrait l’être à l’avenir pour éviter un « décrochage » salarial de cette population d’agents.
 
@@ -2011,7 +1975,6 @@ Le CNES a bénéficié d’un complément de SCSP par le dégel de 4,4 M€ AE=C
 [^95]: 95 Si les surcoûts énergétiques n’ont pas été compensés aux opérateurs du programme 172 - Recherches scientifiques et technologiques pluridisciplinaires en tant que tels en 2022, des redéploiements en gestion ont néanmoins été effectués par le MESR à partir de l’action 1 « Pilotage et animation de la recherche ».
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 #### F - Les opérateurs du programme 142 – Enseignement supérieur et recherche agricoles
 
@@ -2054,7 +2017,6 @@ Les modalités générales de répartition des dotations aux opérateurs n’ont
 Cependant, sur la partie « recherche » de la dotation, trois indicateurs permettent d’évaluer la performance de la recherche dans les établissements d’enseignement supérieur et déterminent la répartition de 30 % de la subvention totale de recherche. En 2022, les trois indicateurs (publications, encadrement doctoral, valorisation) ont représenté chacun 10 % de la part performance de la subvention.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Ainsi, d’après les données non fiabilisées à la date de clôture de l’instruction, le ministère de l’agriculture et de la souveraineté alimentaire ne signale pas de difficultés financières sur les opérateurs relevant du programme 142 - Enseignement supérieur et recherche agricoles à l’exception de l’Institut Agro en raison des effets de la hausse des coûts de l’énergie tels qu’évoqués supra. Les plus fortes augmentations de SCSP portent sur les quatre écoles nationales vétérinaires à l’exception du réseau ACTIA.
 
@@ -2114,7 +2076,6 @@ De façon générale, la crise sanitaire n’a pas eu d’impact sur la situatio
 L’Institut de radioprotection et de sûreté nucléaire (IRSN), n’a pas rencontré de difficulté financière particulière en 2022. L’établissement a perçu 167,4 M€ de SCSP du programme 190 - Recherche dans les domaines de l'énergie, du développement et de la mobilité durables en 2022 contre 167,2 M€ en 2021. Le niveau du fonds de roulement à fin 2022 est estimé à 21,7 M€ (contre 27,8 M€ en 2021) et le niveau de trésorerie à 32,2 M€ (contre 44,5 M€ fin 2021), ce qui illustre la prise en charge de plusieurs par l’établissement en gestion (+4,3 M€ de dépenses d’énergie estimé et augmentation de la rémunération moyenne des personnels de +5 % pour le 2ème semestre 2022). Par ailleurs, conformément à l’article 45 de la loi de finances pour 2022, le produit de la contribution perçu par l’IRSN est plafonné à 61,1 M€. Le rendement de la contribution en 2022 a été de 61,09 M€, soit l’atteinte du niveau du plafond, et représente environ 23 % des ressources de l’IRSN. Le rendement attendu de la contribution, sans modification des coefficients multiplicateurs, va continuer à décroitre dans les années à venir compte tenu de l’évolution du parc des installations nucléaires de base (60 M€ à horizon 2024). L’IRSN intervient toutefois dans un contexte marqué par une forte demande d’expertise et des rémunération plus attractives chez d’autres acteurs de la filière nucléaire. L’établissement signale ainsi des difficultés croissantes de recrutement qui se traduisent par un sous-effectif depuis fin 2021.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 L’IFPEN a bénéficié de 121,2 M€ de SCSP du programme en 2022 soit +1 M€ par rapport à 2021. La perspective d’atterrissage des ressources propres en 2022 est toujours en retrait par rapport aux années avant crise (-13,2 M€ par rapport à 2019) même si l’impact de la crise économique est moindre qu’en 2020 et 2021. Selon la prévision de clôture 2022 effectuée en octobre, les ressources propres sont prévues en baisse par rapport au budget initial 2022 (-0,2 M€). Cette évolution résulte principalement du retrait des redevances en provenance d’Axens et Beicip-Franlab (-2,6 M€ après - 8,2 M€ en 2021), atténué par la croissance des prestations et recherches collaboratives (+ 3,6 M€ après +2,7 M€ en 2021). À la suite d’une forte dégradation du résultat opérationnel de l’établissement et une perte cumulée en trésorerie de 19 M€ sur 2020-2021 après ces deux années de crise, la dernière prévision de trésorerie pour fin 2022 était de 19,6 M€ (contre 15,5 M€ l’an passé) et 63,8 M€ pour le fonds de roulement (70,4 M€ en 2022).
 
@@ -2157,7 +2118,6 @@ Source : Responsable de programme
 Par ailleurs, les opérateurs du programme ont bénéficié de plusieurs financements de la mission Plan de relance et de la mission Investir pour la France de 2030.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Pour le CEA :
 
@@ -2214,7 +2174,6 @@ Conformément à l’article 45 de la loi de finances pour 2022, le produit de l
 [^99]: 99 Le décret n°2022-1509 du 1er décembre 2022 portant modification des dispositions relatives à la contribution de vie étudiante et de campus supprime la fixation annuelle par le ministre chargé de l’enseignement supérieur des orientations prioritaires des actions financées par la CVEC.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ### IV - Les fonds sans personnalité juridique
 
@@ -2279,7 +2238,6 @@ Le FII a été créé en 2018 pour doter la France de la capacité à assurer sa
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Source : DGE
 
@@ -2338,7 +2296,6 @@ Les publications récentes de la Cour des comptes et des institutions associées
 - Cour des comptes, Université et territoires, février 2023, disponible sur www.ccomptes.fr - Cour des comptes, L’immobilier universitaire, octobre 2022 disponible sur www.ccomptes.fr - Cour des comptes, Rapport sur les crédits du budget de l’État ouverts par décret d’avance, juillet 2022, disponible sur www.ccomptes.fr - Cour des comptes, Communication à la commission des finances du Sénat, La préparation et la mise en œuvre du plan de relance, mars 2022, disponible sur www.ccomptes.fr - Cour des comptes, Note d’exécution budgétaire 2021 MIRES, avril 2022, disponible sur www.ccomptes.fr - Rapport public annuel 2022 : Les dispositifs en soutien à la vie étudiante en temps de crise, disponible sur www.ccomptes.fr - Conseil des prélèvements obligatoires, Redistribution, innovation, lutte contre le changement climatique : trois enjeux fiscaux majeurs en sortie de crise sanitaire , février 2022, disponible sur https://www.ccomptes.fr/fr/publications/redistribution-innovation-lutte-contre-le-changement-climatique-trois-enjeux-fiscaux - Cour des comptes, Les Universités à l’horizon 2030 : plus de libertés, plus de responsabilités, note enjeux structurels, octobre 2021 disponible sur www.ccomptes.fr - Cour des comptes, Les aides publiques à l’innovation des entreprises, avril 2021, disponible sur www.ccomptes.fr - Cour des comptes, Note d’exécution budgétaire 2020 MIRES, avril 2021, disponible sur www.ccomptes.fr - Cour des comptes, Communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, Un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi orientation et réussite des étudiants, février 2020, disponible sur www.ccomptes.fr
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 <!-- tableau id=p100-t156 pages=100 -->
 - **Titre** : Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
@@ -2365,7 +2322,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ##### Annexe n° 3. mesures en budgétisation initiale 2022
 
@@ -2430,7 +2386,6 @@ Après plusieurs amendements portant sur le programme 172 et qui ont eu des effe
 Source : DAF MESR
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 ###### 3. Les points à relever dans l’évolution de la budgétisation des programmes (mesures tendancielles, mesures nouvelles et économies)
 
@@ -2479,7 +2434,6 @@ Cet accroissement de 5,1 Md€ de crédits budgétaires pour la MIRES ne sera pa
 [^102]: 102 Cf. article 2 de la LPR. 103 D’après l’INSEE, le PIB de la France pour 2018 s’élève à 2 353,1 Md€ (https://www.insee.fr/fr/statistiques/4238363). Un point de PIB représente donc 23,5 Md €. Pour 2018, le SIES du MESR a estimé la DIRD à 51,8 Md€, dont 17,9 Md€ pour la DIRDA (cf. note flash n° 15 de septembre 2020). L’écart à la cible fixée par la LPR est donc de l’ordre de 5,6 Md€, un montant en deçà des 5,1 Md€ de CP supplémentaires programmés à l’horizon 2030 par la LPR.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ##### Annexe n° 4. mouvements en cours de gestion 2022
 
@@ -2570,7 +2524,6 @@ Les transferts et virements en 2022 s’établissent de la manière suivante :
 - Transfert entrant ministère de l’enseignement supérieur et de la recherche (MESR) en provenance du programme 150 – Formations supérieures et recherche universitaire au titre de mesures reconventionnelles liées à la LPR (repyramidage104 et revalorisation des jeunes chercheurs), à hauteur de 34 000 € en AE et CP pour les personnels du GMT - Décret n° 2022-1512 du 2 décembre 2022 portant transfert de crédits : transfert entrant du
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 MESR (programme 231 – Vie étudiante) a de 182 200 € en AE et CP pour permettre au GMT et au GENES de rembourser aux CROUS l’aide financière exceptionnelle versée aux étudiants boursiers en raison de l'inflation, en application des conventions de gestion des bourses sur critères sociaux avec les organismes mentionnées à l’article L. 821-1 du code de l’éducation.
 
@@ -2625,7 +2578,6 @@ Le nombre de dépenses fiscales relevant du P192 est passé de neuf à cinq entr
 [^105]: 105 Les dépenses fiscales pour lesquelles la fiabilité n'est pas précisée sont les dépenses non chiffrées. En effet, en l'absence de chiffrage, la fiabilité de celui-ci est sans objet.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 Cinq ont pris fin au cours des trois dernières années. D’autre part, une nouvelle dépense fiscale (n° 310206) « Amortissement exceptionnel sur cinq ans des investissements réalisés dans les petites et moyennes entreprises innovantes » a été rattachée dans le cadre du PAP du PLF 2023 et représente pour 2023 un montant d’1 M€.
 
@@ -2650,7 +2602,6 @@ Source : Voies et Moyens, tome II, PLF 2013 à 2023.
 La méthode de chiffrage utilisée pour les prévisions de la dépense fiscale relative au CIR procède en plusieurs étapes :
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 - la prévision de créance est issue du fichier MVC de la DGFIP jusqu’au millésime 2019 puis, pour les millésimes suivants, en appliquant un taux de croissance égal à celui du PIB sur la dépense intérieure de recherche et développement des entreprises (DIRDE), à laquelle est ensuite appliqué un taux de subvention du CIR (CIR versé rapporté à la DIRDE) ;
 

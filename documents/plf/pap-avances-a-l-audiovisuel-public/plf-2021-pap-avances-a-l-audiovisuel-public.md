@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -161,7 +160,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## AVANCES À L'AUDIOVISUEL PUBLIC
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à l'audiovisuel public Mission PRÉSENTATION DU COMPTE PLF 2021 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -226,7 +224,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 - le programme 847 : « TV5 Monde » retrace les crédits alloués à la société TV5 Monde.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Avances à l'audiovisuel public Mission 9 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -264,7 +261,6 @@ Afin d’accompagner les entreprises du secteur audiovisuel public confrontées 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à l'audiovisuel public Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### OBJECTIF 2 : S'adresser au public le plus large dans un environnement numérique (P843)
 
@@ -287,7 +283,6 @@ Afin d’accompagner les entreprises du secteur audiovisuel public confrontées 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Avances à l'audiovisuel public Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -314,7 +309,6 @@ Afin d’accompagner les entreprises du secteur audiovisuel public confrontées 
 (+ : excédent ; - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à l'audiovisuel public Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2021 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -340,7 +334,6 @@ Pour 2021, compte tenu d'une part de la prévision d'encaissements nets de CAP s
 En vertu du 3 du VI de l'article 46 de la loi de finances pour 2006, cette limite sera toutefois modifiée à due concurrence de la différence entre la prévision d'encaissements nets de CAP (soit 3 231,1 M€ en PLF 2021) et les montants effectifs. Les entités de l'audiovisuel public bénéficient ainsi d'un mécanisme leur garantissant un niveau de ressources identique au niveau des dépenses du compte voté par le Parlement.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Avances à l'audiovisuel public Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -376,7 +369,6 @@ En vertu du 3 du VI de l'article 46 de la loi de finances pour 2006, cette limit
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances à l'audiovisuel public Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -399,7 +391,6 @@ En vertu du 3 du VI de l'article 46 de la loi de finances pour 2006, cette limit
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Avances à l'audiovisuel public Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -433,7 +424,6 @@ En vertu du 3 du VI de l'article 46 de la loi de finances pour 2006, cette limit
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 France Télévisions Programme n° 841 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -456,7 +446,6 @@ Face au risque de manipulation et à la multiplication des sources, l’informat
 S’agissant de la proximité et de la représentation des territoires, il s’agit pour France Télévisions de développer de véritables médias globaux dans les territoires pour répondre aux enjeux de cohésion nationale et de résorption des fractures territoriales. Dans cette perspective, le volume horaire quotidien des programmes régionaux triplera à l’horizon 2022. Les collaborations avec le réseau France Bleu seront amplifiées avec la généralisation des matinales communes à l’ensemble du territoire et la construction d’une ambition numérique partagée. La stratégie de média global sera également confortée dans les territoires ultramarins. Le renforcement de la visibilité des outre-mer dans l’ensemble des offres du groupe de France Télévisions sera poursuivi dans le cadre des engagements du Pacte pour la visibilité des outre-mer, signé en juillet 2019 par les ministères des outre-mer et de la culture et France Télévisions. Enfin, l’offre de la télévision publique s’attachera à être plus inclusive et représentative de tous les citoyens. A ces fins, la parité sera systématiquement recherchée, dans les contenus comme dans les structures, et un plan d’actions pour la diversité et l’inclusion, assorti d’objectifs chiffrés de progression de la représentation de la diversité, sera élaboré par l’entreprise.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE France Télévisions Programme n° 841 19 -->
 
 Outre les économies permises à terme par la reconfiguration du bouquet linéaire autour d’un nombre réduit de chaînes, c’est avant tout une transformation profonde des organisations et structures de l’entreprise qui permettra de recentrer l’allocation des moyens sur les contenus et en particulier de redéployer 100 M€ au profit du rayonnement numérique de l’offre.
 
@@ -481,7 +470,6 @@ Outre les économies permises à terme par la reconfiguration du bouquet linéai
 ### INDICATEUR 3.3 Résultat net
 
 <!-- p. 20 -->
-<!-- entete-page: 20 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -524,7 +512,6 @@ La prévision actualisée 2020 correspond à la révision des hypothèses budgé
 En 2019, les dépenses de programmes représentaient le poste essentiel des charges opérationnelles de l’entreprise, en ligne avec les priorités stratégiques de France Télévisions (81,4%).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 21 -->
 
 Dans un contexte de diminution des concours publics de 60,5 M€ par rapport à 2019 et de mise en œuvre d’un plan d’économie, le budget 2020 de France Télévisions prévoyait de préserver l’offre de programmes, conduisant à une progression de la part des dépenses de programme dans les dépenses totales de 0,3 point (81,7 %).
 
@@ -562,7 +549,6 @@ Mode de calcul :
 - Pour la qualité de l’information, les chiffres sont issus d’une étude annuelle initiée en 2016, réalisée par l’institut IFOP auprès d’un échantillon de 2 000 individus représentatif de la population de 15 ans et plus. Les répondants ont évalué les offres d’information de France Télévisions et de ses principaux concurrents par des notes de satisfaction (note sur 10). France Télévisions mesure au premier trimestre de l’année n+1 les résultats de l’année n. L’étude de perception de la qualité de l’offre d’information pour 2018 a été réalisée du 12 au 19 mars 2019 ; celle pour 2019 a été réalisée du 27 janvier au 7 février 2020 (avant le confinement).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 <!-- tableau id=p022-t141 pages=22 -->
 - **Titre** : Indicateur de suivi 1-2-1 : Volume d’heures de fiction diffusées sur les antennes de France Télévisions
@@ -622,7 +608,6 @@ France Télévisions entend maintenir un niveau élevé de qualité pour les fic
 En effet, la fiction française constitue un enjeu prioritaire pour France Télévisions qui doit continuer d’en améliorer la qualité et la singularité. Dans cette perspective, France Télévisions poursuivra notamment la diversification de sa politique de création, avec un engagement renforcé dans des coproductions européennes ambitieuses (Leonardo, Le tour du monde en 80 jours). Par ailleurs, l’entreprise compte faire évoluer son offre et diversifier les écritures, les thèmes et les supports de diffusion pour conquérir de nouveaux publics tout en conservant la solide assise de ses fictions les plus populaires.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 23 -->
 
 Afin d’objectiver plus encore le niveau d’appréciation des programmes du service public, France Télévisions suivra particulièrement le niveau de satisfaction des téléspectateurs sur les critères d’originalité et d’éducation évalués par le « QualiTV » (cf. notice indicateur 1.2.). France Télévisions s’attachera à classer, chaque mois, au moins 7 de ses programmes parmi les 10 meilleurs sur ces deux dimensions.
 
@@ -656,7 +641,6 @@ Afin de tenir compte de l’évolution des modes d’accès aux programmes, marq
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -712,7 +696,6 @@ Mode de calcul  : Part d’audience consolidée 24h/24 des antennes nationales d
 Afin de mesurer la puissance de son offre et comme l’ont déjà fait la plupart des médias de service public en Europe, France Télévisions se réfère désormais à la couverture hebdomadaire 4 écrans (75% en 2019), qui reflète de façon plus pertinente l’effectivité du contact régulier entre le public et les programmes de France Télévisions, quel que soit l’écran. L’indicateur d’audience cumulée hebdomadaire présente en effet l’inconvénient majeur de ne mesurer ce contact que sur l’écran de télévision, alors même que la durée d’écoute sur le poste de télévision connaît un effritement continu, particulièrement marqué chez les classes d’âge les plus jeunes. France Télévisions pilote désormais le contact hebdomadaire du public avec ses offres (ou reach), à la fois globalement et sur les cibles prioritaires qu’elle s’est assignées. Cette approche permet de vérifier - et le cas échéant rectifier ou rééquilibrer – que le service public s’adresse bien à l’ensemble de la collectivité, en particulier les nouvelles générations et les actifs. Au cours du premier semestre 2020, marqué par le confinement, France Télévisions est parvenue à toucher en moyenne chaque semaine, quel que soit l’écran, 81% des Français (vs. 76% au cours du premier semestre 2020), 64% des enfants âgés de 4 à 14 ans et 59% des adolescents et jeunes adultes de 15 à 24 ans.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 25 -->
 
 ### Audience des offres numériques
 
@@ -739,7 +722,6 @@ Le maintien des ressources propres de France Télévisions permet à la sociét�
 L’équilibre du compte de résultat de France Télévisions traduit la bonne gestion attendue de la société. Il constitue un élément impératif de la trajectoire économique de France Télévisions sur le COM 2016-2020.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 3.1 – Maîtrise des charges
 
@@ -778,7 +760,6 @@ S’agissant de 2021, l’exercice s’inscrira dans la poursuite de la mise en 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 27 -->
 
 Précisions méthodologiques
 
@@ -821,7 +802,6 @@ Les prévisions 2021, dans un contexte de reprise économique et de marché publ
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -840,7 +820,6 @@ Les projections d’atterrissage sont de nouveau susceptibles d’évoluer d’i
 Le budget 2021 de France Télévisions sera présenté au Conseil d’administration lors de sa séance du 17 décembre 2020. La préservation de l’équilibre des comptes restera en toute hypothèse un objectif central de l’entreprise dans la construction budgétaire d’un exercice 2021 toujours marqué par les effets de la crise sanitaire.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Télévisions Programme n° 841 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -865,7 +844,6 @@ Le budget 2021 de France Télévisions sera présenté au Conseil d’administra
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -888,7 +866,6 @@ Le budget 2021 de France Télévisions sera présenté au Conseil d’administra
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Télévisions Programme n° 841 31 -->
 
 <!-- tableau id=p031-t226 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -901,7 +878,6 @@ Le budget 2021 de France Télévisions sera présenté au Conseil d’administra
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -929,7 +905,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -945,7 +920,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -981,7 +955,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1035,7 +1008,6 @@ Le budget 2021 de la société sera présenté à son conseil d’administration
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 ARTE France Programme n° 842 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1074,7 +1046,6 @@ En 2021, la société entend poursuivre la stratégie établie par son COM à tr
 ### INDICATEUR 3.1 Maîtrise des charges
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1119,7 +1090,6 @@ Ainsi, en 2021, les orientations stratégiques seront de :
 - programmer 85% d’œuvres européennes sur le total d’œuvres diffusées.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 1.2 – Volume horaire de programmes inédits engagés par ARTE France
 
@@ -1166,7 +1136,6 @@ Part d’audience France  : part que représente la durée d’écoute d’ARTE
 Audience cumulée hebdomadaire  : nombre d’individus (en millions) ayant eu au moins un contact au seuil de 10 secondes consécutives avec la chaîne sur la semaine, en France et en Allemagne.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 41 -->
 
 Nombre de vidéos vues par mois  : cumul des vidéos vues mesurées par des outils du marché pour les offres gérées directement par ARTE (ex  : eStat’Streaming de Médiamétrie) et des vidéos vues communiquées par les tiers opérateurs (y compris vidéos liées à la consultation du flux ARTE en direct (live streaming), incluant Facebook au moins 10 secondes (hors « sponsorisé »).
 
@@ -1224,7 +1193,6 @@ Précisions méthodologiques
 Sources des données : ARTE France - rapports de gestion (ETP permanents, auxquels s’ajoutent 30 ETP CDD non permanents dont 12 ETP alternants).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1235,7 +1203,6 @@ La démarche d’innovation et de modernisation de la gestion sera poursuivie en
 ARTE France entend également maintenir ses investissements dans la formation, en particulier dans le domaine du numérique, indispensables pour continuer à adapter métiers et compétences aux besoins de la chaîne et de son secteur d’activité, ainsi que sa politique d’accueil de jeunes en alternance (devenue primordiale dans un contexte économique qui leur est encore plus difficile).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1260,7 +1227,6 @@ ARTE France entend également maintenir ses investissements dans la formation, e
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1283,7 +1249,6 @@ ARTE France entend également maintenir ses investissements dans la formation, e
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 45 -->
 
 <!-- tableau id=p045-t226 pages=45 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1296,7 +1261,6 @@ ARTE France entend également maintenir ses investissements dans la formation, e
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1312,7 +1276,6 @@ ARTE France entend également maintenir ses investissements dans la formation, e
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 47 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1348,7 +1311,6 @@ Totaux 279 047 063 0 0 0
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1412,7 +1374,6 @@ L’exercice 2021 devra également tenir compte des conséquences budgétaires n
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Radio France Programme n° 843 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1453,7 +1414,6 @@ La société a par ailleurs bénéficié en 2020 d’une dotation de fonctionnem
 Pour 2021, il est prévu d’allouer à Radio France une dotation publique de 579,3 M€ HT (dont 10 M€ de subvention d’investissement).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Programme n° 843 Radio France 51 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1480,7 +1440,6 @@ Pour 2021, il est prévu d’allouer à Radio France une dotation publique de 57
 ### INDICATEUR 3.3 Evolution du résultat net
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1509,7 +1468,6 @@ En 2021, Radio France poursuivra sa politique de soutien à la création musical
 Radio France souhaite s’affirmer comme un lieu unique de création et d’accès à la culture et faire ainsi de la Maison de la Radio un lieu ouvert à tous. Dans cette perspective, des objectifs ambitieux sont fixés en matière d’offres proposées par la Maison de la Radio, notamment en direction des publics jeunes et scolaires. En raison de l’impact lié à la crise sanitaire et aux restrictions d’accueil du public, conformément aux règles définies par la Gouvernement, le nombre prévisionnel d’évènements réalisés en public à la Maison de la Radio (concerts, émissions en public, ateliers pédagogiques...) a été révisé à la baisse pour 2020, avec une estimation de 520 événements contre 1150 initialement prévus. En 2021, si l’impact de la crise sanitaire sur les conditions d’organisation des évènements en public ne se prolonge pas, Radio France aura pour objectif de retrouver un niveau de fréquentation identique au niveau d’avant crise. Les prévisions tiennent par ailleurs compte de la moindre disponibilité des studios pour l’organisation d’événements en public en raison du chantier de rénovation des studios de création.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 53 -->
 
 ### INDICATEUR 1.1 – Proposer une offre radiophonique et culturelle de service public
 
@@ -1558,7 +1516,6 @@ La révision de la prévision 2020 tient compte de l’impact lié à la crise s
 La prévision 2021 tient compte du nombre d’événements organisés au sein de la Maison de la Radio au cours des années antérieures à la crise. Elle ne prend pas en compte à ce stade un éventuel prolongement des restrictions d’accueil du public en 2021. Cette prévision sera par conséquent réévaluée en cas de mesures impactant les conditions d’organisation des événements en public.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF mission
 
@@ -1599,7 +1556,6 @@ L’indicateur de fréquentation des concerts produits à la Maison de la Radio,
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 55 -->
 
 Précisions méthodologiques
 
@@ -1637,7 +1593,6 @@ Radio France a réalisé au cours des dernières années un travail important de
 Les prévisions 2020 et 2021 fixent un objectif de progression illustrant la stratégie ambitieuse de Radio France sur le numérique. L’objectif de la société est de maintenir la hausse de la consultation de ses contenus sur le numérique tout en maitrisant mieux sa distribution sur les plateformes tierces.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR mission 2.3 – Fréquentation des évènements produits à la Maison de la radio
 
@@ -1680,7 +1635,6 @@ Radio France s’est également fixée pour objectif, dans le cadre de sa trajec
 L’évolution du résultat net permet de suivre l’objectif de l’équilibre des comptes de l’entreprise fixé dans la trajectoire financière 2020-2022 de l’entreprise. L’impact prévisionnel de la crise sanitaire sera précisé dans la prévision financière actualisée qui sera arrêtée en octobre.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 57 -->
 
 ### INDICATEUR 3.1 – Charges de personnel
 
@@ -1739,7 +1693,6 @@ Ressources propres (hors partenariats) – comptes 2019 (en M€) : 72,1 M€
 Ressources propres (hors partenariats) – budget 2020 (en M€) : 77,1 M€
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1768,7 +1721,6 @@ La prévision actualisée 2020 correspond au budget 2020. Les chiffres de repré
 La cible 2021 sera déterminée dans le cadre du prochain COM de Radio France.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 59 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1793,7 +1745,6 @@ La cible 2021 sera déterminée dans le cadre du prochain COM de Radio France.
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1816,7 +1767,6 @@ La cible 2021 sera déterminée dans le cadre du prochain COM de Radio France.
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 61 -->
 
 <!-- tableau id=p061-t226 pages=61 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1829,7 +1779,6 @@ La cible 2021 sera déterminée dans le cadre du prochain COM de Radio France.
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1859,7 +1808,6 @@ Conformément au projet stratégique Radio France 2022 approuvé par le Conseil 
 - continuer l’exécution du programme de réhabilitation et poursuivre la refonte du système d’information ressources humaines (SIRH).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 63 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1895,7 +1843,6 @@ Totaux 591 434 670 0 0 0
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1945,7 +1892,6 @@ rendre la musique et l’excellence des formations musicales de Radio France acc
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 66 -->
-<!-- entete-page: 66 France Médias Monde Programme n° 844 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1984,7 +1930,6 @@ Dans l’attente de la signature d’un nouveau COM, la société prévoit de po
 La société a fondé ses prévisions budgétaires 2021 sur une dotation publique de 254,7 M€ HT.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE France Médias Monde Programme n° 844 67 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2011,7 +1956,6 @@ La société a fondé ses prévisions budgétaires 2021 sur une dotation publiqu
 ### INDICATEUR 3.3 Résultat net
 
 <!-- p. 68 -->
-<!-- entete-page: 68 France Médias Monde Programme n° 844 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2050,7 +1994,6 @@ A horizon 2022, la part des dépenses de programmes dans les charges d’exploit
 Les évolutions décrites ci-dessus ne prennent pas en compte les conséquences prévisibles à date de la crise sanitaire sur les comptes 2020 et 2021. Elles devraient notamment se traduire en 2020 par une baisse contenue de l’activité des antennes de FMM et le décalage de certaines opérations (Jeux Olympiques, Eurofoot) en 2021. Les économies attendues par ailleurs devraient permettre de compenser les pertes de recettes publicitaires et surcoûts de fonctionnement induits par la crise.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE France Médias Monde Programme n° 844 69 -->
 
 ### INDICATEUR 1.2 – Opinions favorables évaluant les valeurs d'expertise, d'objectivité et de référence
 
@@ -2110,7 +2053,6 @@ Pour mémoire, en 2019, ces résultats s’inscrivaient à un niveau globalement
 [^1]: 1Le nombre des pays mesurés est passé de 5 pays en 2018 (Irak, Jordanie, Koweït, Quatar et Bahrein) à 3 pays en 2019 (Egypte, Libye et Oman). Le nombre de pays varie d’une année à l’autre en fonction du renouvellement des études et des orientations stratégiques.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 France Médias Monde Programme n° 844 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -2145,7 +2087,6 @@ L’indicateur vise à mesurer l’audience linéaire réelle des différentes c
 En complément de l’indicateur d’audience linéaire hebdomadaire, un indicateur de suivi permet d’analyser les évolutions de l’audience linéaire dans les zones géographiques stratégiques des différentes antennes.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE France Médias Monde Programme n° 844 71 -->
 
 ### Audiences des offres numériques (2.3)
 
@@ -2197,7 +2138,6 @@ L’empreinte numérique prend en compte : les visiteurs uniques sur les enviro
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 France Médias Monde Programme n° 844 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 <!-- tableau id=p072-t124 pages=72 -->
 | Notoriété totale – Grand public | Unité | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 | 2020 Prévision | 2021 Prévision |
@@ -2242,7 +2182,6 @@ En 2019, les résultats de notoriété de France 24 et de RFI mesurés sur les p
 Compte tenu des niveaux élevés des résultats de ces dernières années, les résultats de notoriété de France 24 et RFI devraient rester stables en 2020 et 2021.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE France Médias Monde Programme n° 844 73 -->
 
 ### INDICATEUR 2.2 – Audience linéaire
 
@@ -2291,7 +2230,6 @@ La mesure des performances de FMM sur les environnements numériques s’appuie 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 France Médias Monde Programme n° 844 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2316,7 +2254,6 @@ En 2019, l’audience hebdomadaire linéaire de RFI, mesurée dans 33 pays, s’
 En Afrique francophone, zone dans laquelle RFI réalise 60% de ses audiences hebdomadaires mesurées, l’audience de la chaîne s’établit à 28,2 millions d’auditeurs en 2019, en retrait de 1,5 million par rapport à 2018. La société anticipe une stabilité de l’audience de RFI dans cette zone en 2020 et une progression en 2021 avec le développement des langues africaines dans cette zone (cf. supra).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE France Médias Monde Programme n° 844 75 -->
 
 AUDIENCES DE MONTE CARLO DOUALIYA
 
@@ -2366,7 +2303,6 @@ Sources Des Données  : At Internet - Analytics D’agrégateurs De Contenus.
 En 2019, la fréquentation des environnements numériques propriétaires des médias de FMM atteint 41,6 millions de visites mensuelles, en hausse de 21% par rapport à 2018. Si la fréquentation des environnements numériques propriétaires de MCD est stable par rapport à 2018, il peut en revanche être noté que :
 
 <!-- p. 76 -->
-<!-- entete-page: 76 France Médias Monde Programme n° 844 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 - la fréquentation des environnements propriétaires de RFI augmente de 27% par rapport à 2018, notamment sur ses sites mobiles. Cette progression s’explique principalement par la hausse de la consommation des contenus en langues étrangères (+ 3,5 millions de visites mensuelles pour une augmentation totale de la fréquentation de 4,5 millions) ;
 
@@ -2401,7 +2337,6 @@ FMM a pour objectif d’accroître le niveau de ses ressources propres. S’agis
 FMM a un objectif d’équilibre de ses résultats sur la longue période afin de préserver de ses capitaux propres. Ce résultat peut néanmoins varier d’une année sur l’autre en fonction de la prise en compte éventuelle de coûts exceptionnels (cas de l’année 2019 avec une perte) dès lors que FMM prévoit de dégager des résultats positifs les années suivantes.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE France Médias Monde Programme n° 844 77 -->
 
 ### INDICATEUR 3.1 – Maîtrise des charges
 
@@ -2460,7 +2395,6 @@ Cette progression est quasiment compensée par :
 - une politique de modération salariale sur l’année 2020 dans le cadre d’un gel des mesures individuelles, sans pour autant remettre en cause les accords signés avec les partenaires sociaux.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 France Médias Monde Programme n° 844 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 S’agissant des effectifs, leur évolution à la baisse prend en compte l’impact de la politique de départs non remplacés conduite par FMM depuis 2018. Cette tendance devrait se poursuivre en 2021 avec la mise en œuvre progressive du plan de départs volontaires.
 
@@ -2499,7 +2433,6 @@ Néanmoins, ces prévisions devraient être affectées par les conséquences de 
 Plus généralement, la progression des recettes commerciales de FMM reste structurellement affectée par le morcellement d’un marché publicitaire international d’ores et déjà dominé par les diffuseurs anglophones, par certaines limitations du champ de commercialisation des espaces publicitaires s’imposant aux médias d’information (à l’instar de l’interdiction de parrainer des journaux ou magazines d’information), par certaines évolutions réglementaires africaines qui affectent les décrochages publicitaires locaux, notamment pour RFI, ainsi que la volatilité des montants de ressources publicitaires numériques dont le niveau dépend du référencement des contenus, lui-même dépendant du paramétrage des algorithmes de recommandation des principaux acteurs du numérique.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE France Médias Monde Programme n° 844 79 -->
 
 ### INDICATEUR 3.3 – Résultat net
 
@@ -2536,7 +2469,6 @@ En 2021, le report de certaines opérations exceptionnelles et projets prévus i
 Ces évolutions ne remettent pas en cause la trajectoire financière prévue à horizon 2022 et la reconstitution des capitaux propres à cette échéance.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 France Médias Monde Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2561,7 +2493,6 @@ Ces évolutions ne remettent pas en cause la trajectoire financière prévue à 
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Médias Monde Programme n° 844 81 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2584,7 +2515,6 @@ Ces évolutions ne remettent pas en cause la trajectoire financière prévue à 
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 France Médias Monde Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p082-t226 pages=82 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2597,7 +2527,6 @@ Ces évolutions ne remettent pas en cause la trajectoire financière prévue à 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 83 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2613,7 +2542,6 @@ Ces évolutions ne remettent pas en cause la trajectoire financière prévue à 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2648,7 +2576,6 @@ Ces évolutions ne remettent pas en cause la trajectoire financière prévue à 
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 85 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2698,7 +2625,6 @@ Ce plan d’action que FMM met en œuvre dans le cadre de sa trajectoire financi
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2749,7 +2675,6 @@ En application des dispositions de l’article 53 de la loi du 30 septembre 1986
 - moderniser sa gestion sociale, financière et immobilière.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Institut national de l'audiovisuel Programme n° 845 89 -->
 
 Enfin, l’Institut participe à franceinfo, projet commun d’offre publique d’information en continu, en fournissant plusieurs modules quotidiens visant à éclairer l’actualité au travers des fonds documentaires dont dispose l’INA.
 
@@ -2774,7 +2699,6 @@ Pour 2021, l’INA a fondé ses prévisions budgétaires sur une dotation publiq
 ### INDICATEUR 3.2 Ressources propres
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2801,7 +2725,6 @@ L’un des objectifs du COM 3 était de restituer au public, dans le respect de
 L’INA s’est adapté aux nouveaux modes d’accès aux contenus audiovisuels en développant la mise à disposition de ses contenus sur différentes plateformes. Aujourd’hui, l’offre de l’INA se décline sur tous les écrans, sur les plateformes vidéo, sur les réseaux sociaux, sur de nombreux sites Internet partenaires et à travers des services proposés par les principaux fournisseurs d’accès.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 91 -->
 
 Cette stratégie a permis à l’INA de toucher de nouveaux publics et de se positionner sur les réseaux sociaux, répondant ainsi à l’un des objectifs majeurs du COM 4 consistant à favoriser un accès facilité et augmenté aux contenus de l’INA, notamment à travers des propositions adaptées aux nouveaux usages numériques. La participation de l’Institut à la chaîne d’information continue franceinfo: depuis 2016, la réalisation en partenariat avec la chaîne LCP de l’émission Rembob’Ina en 2018, le lancement en 2020 de la plateforme de streaming Madelen ainsi que la mise à disposition du nouveau site Médiaclip destiné aux professionnels du secteur, sont d’autres leviers d’accroissement de la visibilité de ses contenus à la télévision, sur les environnements numériques et pour tous les publics qui démontrent la capacité de l’Institut à s’adapter aux nouveaux usages du secteur audiovisuel.
 
@@ -2844,7 +2767,6 @@ Au 31 décembre 2019, le taux de numérisation des archives s’élève à 93,68
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -2879,7 +2801,6 @@ Ina SUP accueille plus de trois cents étudiants par an, dont près de la moiti�
 En septembre 2020, l’INA accueillera donc 100 jeunes pour un programme inclusif d’orientation et d’insertion professionnelle dédié aux métiers de l’audiovisuel et des médias numériques.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 93 -->
 
 Toutes ces activités de formation reposent sur deux centres de formation complémentaires : le site historique de Bry-sur-Marne, destiné aux formations technico-artistiques, et le site d’Issy-les-Moulineaux, au plus près des grands acteurs audiovisuels de l’ouest parisien, destiné aux formations sur la stratégie, la conception et le marketing des contenus.
 
@@ -2916,7 +2837,6 @@ Le mode de calcul décrit ci-dessus permet de prendre en compte les comportement
 En dépit du contexte économique, l’INA prévoit que le taux d’insertion professionnelle des diplômés de ses formations se maintienne à un niveau supérieur à 60 % au cours des prochaines années (conformément aux objectifs chiffrés du COM 4), compte tenu de la qualité et de la notoriété de ses filières d’enseignement initial, et de son travail de développement d’offres innovantes (e-learning) et de renouvellement de ses propositions de formation.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -2979,7 +2899,6 @@ Source des données : INA.
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 95 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3027,14 +2946,12 @@ Source des données : INA, rapports d’exécution du COM 4 et rapports de gest
 [^1]: [1] Le chiffre d’affaires issu de la formation présenté dans le tableau ne correspond pas à l’intégralité du chiffre d’affaires de la Direction déléguée à l’enseignement et la formation continue (DDEFC), qui génère par ailleurs des recettes liées aux missions d’expertise et de conseil qu’elle conduit.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 En ce qui concerne le chiffre d’affaires (CA), l’INA avait anticipé dans son budget initial 2020 un retour à la croissance de ses ressources propres, en tablant sur une reprise de la formation continue (attendue depuis deux ans) et sur le développement de recettes liées au déploiement de plusieurs plateformes numériques (Madelen, Médiaclip, Lumni…), mais l’impact financier de la crise sanitaire du premier semestre 2020 est extrêmement significatif et a conduit l’Institut à revoir sa prévision de CA pour 2020 à 31,5 M€, en recul de plus de 8 M€ par rapport au montant inscrit en budget initial 2020. A date, l’évolution et le rattrapage 2021 ne peuvent être estimés précisément compte tenu des aléas liés à cette crise et des évolutions qu’elle implique, notamment pour la formation professionnelle. Les nouvelles propositions développées par l’établissement et la mise en production de plusieurs offres à destination du grand public et des professionnels devraient toutefois lui permettre de retrouver une trajectoire de recettes à la hauteur des ambitions que porte l’INA à travers son projet d’entreprise.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Institut national de l'audiovisuel Programme n° 845 97 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3059,7 +2976,6 @@ En ce qui concerne le chiffre d’affaires (CA), l’INA avait anticipé dans so
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3082,7 +2998,6 @@ En ce qui concerne le chiffre d’affaires (CA), l’INA avait anticipé dans so
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Institut national de l'audiovisuel Programme n° 845 99 -->
 
 <!-- tableau id=p099-t226 pages=99 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3095,7 +3010,6 @@ En ce qui concerne le chiffre d’affaires (CA), l’INA avait anticipé dans so
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3111,7 +3025,6 @@ En ce qui concerne le chiffre d’affaires (CA), l’INA avait anticipé dans so
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 101 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3147,7 +3060,6 @@ Totaux 89 738 042 0 0 0
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3181,7 +3093,6 @@ L’INA prévoit en 2021 de :
 Les prévisions budgétaires retenues par l'Institut pour 2021 sont susceptibles d’évoluer  : en l’État actuel, il est délicat d’anticiper l’ensemble des impacts financiers de la crise covid-19 sur les comptes de l’INA, fortement liés à une reprise de l’économie du secteur audiovisuel dans les mois à venir en fonction de l’évolution de la situation sanitaire. Une première estimation de ces impacts sur l’exercice 2020 a conduit l’INA à revoir ses prévisions budgétaires au cours de l’été 2020 à travers la réalisation d’un budget rectificatif construit à partir des éléments immédiatement disponibles.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 103 -->
 
 <!-- tableau id=p103-t150 pages=103 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3204,7 +3115,6 @@ Les prévisions budgétaires retenues par l'Institut pour 2021 sont susceptibles
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 106 -->
-<!-- entete-page: 106 TV5 Monde Programme n° 847 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3243,7 +3153,6 @@ La société a fondé ses prévisions budgétaires 2021 sur une dotation publiqu
 ### INDICATEUR 3.2 Maîtrise des charges
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 107 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3282,7 +3191,6 @@ Ce mouvement est lié au plan d’économies mis en œuvre par la société en 2
 La combinaison d’indicateurs relatifs à l’audience des antennes de TV5 Monde, dans leurs zones de diffusion ainsi que sur Internet, doit permettre de mesurer la réussite de leur politique éditoriale, leur notoriété à l’étranger et leur capacité à contribuer au rayonnement de la France et de la francophonie dans le monde. La France et la francophonie disposent avec TV5 Monde de neuf chaînes de télévision généralistes régionales et de deux chaînes thématiques (Tivi5 et TV5MONDE Style HD) bénéficiant de l’un des premiers réseaux de diffusion au monde. Vecteur chargé de diffuser la culture, la langue, les valeurs et les regards français et francophones, TV5 Monde doit maximiser son audience mondiale, en cohérence avec sa stratégie de diffusion.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### AUDIENCE RÉELLE
 
@@ -3322,7 +3230,6 @@ Précisions méthodologiques
 Chaîne mondiale présente sur plus de 200 pays et territoires, TV5 Monde ne peut mesurer ses audiences sur l’ensemble de sa distribution. Par conséquent, elle concentre ses études sur les marchés qui représentent un intérêt stratégique majeur pour la francophonie. Au total vingt-quatre pays sont pris en compte pour le calcul des audiences, dont dix-sept faisant l’objet d’études annuelles. Un roulement est effectué pour les autres pays, de manière à actualiser leurs résultats tous les trois ans. Les données sont établies au niveau national ainsi que les publient les instituts, sauf pour l’Afrique où les résultats des capitales sont projetés aux populations urbaines de chaque pays afin d’obtenir des audiences nationales sur la cible 15 ans et plus, dans ce cas, limitées uniquement aux villes. Depuis 2018 TV5Monde souscrit à l’étude indienne  BARC, en plus des cinq pays européens déjà mesurés, ainsi qu’à Africascope Kids pour sa chaîne jeunesse TiVi5 (les résultats de TV5MONDE et TiVi5 sont agrégés à compter de 2019). Actuellement la chaîne ne dispose pas de mesures d’audience en Amérique latine, aux États-Unis, sur la zone Pacifique, ni en Afrique non francophone. Les résultats pour la dernière période triennale donnent une audience globale mesurée de 42,10 millions de téléspectateurs. Sur un an, et à périmètre égal, 200 000 téléspectateurs ont été gagnés, soit une croissance de +0,5 % sur les vingt-quatre pays étudiés.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 109 -->
 
 Tableau : * sous réserve de la réalisation des études Afrique 2020 dans des conditions satisfaisantes malgré la crise sanitaire.
 
@@ -3365,7 +3272,6 @@ En Afrique du Nord et Moyen-Orient, la chaîne a connu une progression de son au
 En Europe l’audience de la télévision a fortement augmenté dans le contexte du confinement, notamment en France où Médiamétrie a enregistré une hausse de 38% du nombre de téléspectateurs hebdomadaires pour TV5MONDE entre le premier semestre 2019 et le premier semestre 2020. Des tendances positives de moindre ampleur sont aussi observées dans 3 des 4 autres pays européens où la chaîne est mesurée (Pays-Bas +14%, Suisse +5%, Roumanie +5%). La société anticipe ainsi une progression de son audience européenne en 2020 avant un retrait en 2021.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 En Asie, les performances de la chaîne découlent pour une part importante de ses résultats en Inde. Les données locales font État de baisses au cours du premier semestre 2020, qui affectent TV5MONDE ainsi que d’autres chaînes internationales et de reports d’audience sur les chaînes locales, mouvement lié à une demande accrue d’information et de contenus locaux durant la crise sanitaire. A l’échelle régionale l’audience de TV5MONDE Asie a reculé de 19% par rapport au premier semestre 2019. La société anticipe ainsi une baisse de son audience en Asie en 2020 avant une stabilisation en 2021.
 
@@ -3415,7 +3321,6 @@ Ces prévisions tiennent compte :
 Cet objectif vise à s’assurer de la bonne utilisation des dotations reçues de l’État et de la bonne gestion de la société. Deux indicateurs de performance ont été retenus. Ils ont été complétés d’indicateurs de suivi non assortis d’objectifs mais dont le suivi de l’évolution permettra de mieux éclairer le Parlement.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 111 -->
 
 ### Évolution des ressources propres de TV5 Monde
 
@@ -3470,7 +3375,6 @@ L’indicateur de contexte des « ressources propres élargies » ci-dessus a 
 Ce ratio permet de suivre l’évolution des ressources provenant des financements belges, suisses, canadiens et québécois qui sont pris en compte en complément des ressources propres puis rapportés aux ressources totales.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3522,14 +3426,12 @@ Sources des données : TV5 Monde.
 La réorganisation de la rédaction de TV5MONDE fin 2019 ainsi que la réduction des effectifs dans le cadre du plan d’économies décidé fin 2019 impliquant l’arrêt de certaines productions propres ont un impact à la baisse sur les charges de personnel et le nombre d’effectifs. Cette baisse s’opère en parallèle de la finalisation du recrutement de cinq ETP à la direction du numérique afin d’opérer la plateforme TV5MONDEplus. La société anticipe une stabilité de ses charges de personnel et de ses effectifs en 2020 et 2021 par ailleurs, tv5monde a poursuivi la réduction de son taux de précarité avec l’intégration de dix pigistes au dernier trimestre 2019 et continuera à réduire son recours à l’emploi non permanent dans les années à venir.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 113 -->
 
 #### FRAIS GÉNÉRAUX :
 
 En 2021, dans le cadre de la mise en place et de la modernisation de ses outils de gestion (outils finance et RH), à la suite des recommandations de la Cour des  Comptes, la société anticipe une hausse de ses frais généraux au cours de l’exercice 2021 lié au renforcement des équipes pour l’aboutissement de ces projets.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 TV5 Monde Programme n° 847 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3554,7 +3456,6 @@ En 2021, dans le cadre de la mise en place et de la modernisation de ses outils 
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 847 TV5 Monde 115 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3577,7 +3478,6 @@ En 2021, dans le cadre de la mise en place et de la modernisation de ses outils 
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 TV5 Monde Programme n° 847 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p116-t226 pages=116 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3590,7 +3490,6 @@ En 2021, dans le cadre de la mise en place et de la modernisation de ses outils 
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 117 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3606,7 +3505,6 @@ En 2021, dans le cadre de la mise en place et de la modernisation de ses outils 
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3637,7 +3535,6 @@ En 2021, dans le cadre de la mise en place et de la modernisation de ses outils 
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 119 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3671,7 +3568,6 @@ En 2020, TV5MONDE finalise les travaux de conception de son plan stratégique po
 Les prévisions budgétaires pour l’exercice 2021 seront présentées par la société à ses instances de gouvernance d’ici la fin de l’année et tiendront compte de la concrétisation des économies dégagées au cours de l’exercice 2020, de l’effet en année pleine du lancement de TV5MONDEplus, de la traduction des autres axes du plan stratégique 2021-2024 et des conséquences budgétaires de la crise sanitaire.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p120-t150 pages=120 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

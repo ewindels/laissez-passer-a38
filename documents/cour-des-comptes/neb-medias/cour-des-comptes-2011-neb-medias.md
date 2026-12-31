@@ -99,7 +99,6 @@ La gestion des crédits de la mission Médias, livre et industries culturelles n
 Au regard des exigences de soutenabilité, la mission Médias, livre et industries culturelles appelle une appréciation réservée. En effet, les objectifs de réduction de crédits des programmes 115-Audiovisuel extérieur de la France  et 180-Aides à la presse  prévues en 2012 et pour les exercices suivants supposent que l’État soit capable de tirer un bénéfice maximal des réformes en cours, alors même qu’aucun contrat d’objectif et de moyens n’a été signé avec AEF et qu’il est peu probable que le niveau des aides à la presse revienne à son niveau antérieur à la réforme.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Au titre de la régularité, les vérifications menées à bien dans le cadre de la présente analyse de l’exécution budgétaire n’ont pas débouché sur le constat d’irrégularités notables.
 
@@ -114,7 +113,6 @@ Pour l’exercice 2011, la Cour formule deux recommandations principales :
 -formaliser la discussion budgétaire et programmer les crédits alloués à l’Audiovisuel extérieur de la France grâce à un contrat d’objectifs et de moyens et à un plan d’affaires connu qui permettraient de stabiliser une trajectoire de dépenses à court et moyen terme. Sélectionner en conséquence les indicateurs de performance pour mieux rendre compte de la réussite de la réforme et des gains d’efficience permis par la fusion.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 9 -->
 
 # Introduction
 
@@ -143,7 +141,6 @@ L’exécution des crédits de la mission fait apparaître une sous-exécution g
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t173 pages=10 -->
 |  |  |  |  |
@@ -180,7 +177,6 @@ En 2011, le périmètre du programme 180 n’a pas évolué. En 2012, la mise en
 Le nouveau périmètre du programme 313-Contribution à l’audiovisuel et à la diversité radiophonique- résulte de la fusion des programmes 313-Contribution au financement de l’audiovisuel- et
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 11 -->
 
 312-Soutien à l’expression radiophonique locale. Il regroupe trois actions :
 
@@ -193,7 +189,6 @@ La cohérence du nouveau programme 334, et notamment la réunion des crédits al
 [^1]: 1 L’amendement initial du rapporteur spécial de la commission des finances de l’Assemblée nationale prévoyait de rétablir trois programmes dans un souci de clarté et de cohérence.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Ces incohérences de périmètres n’ont pas été corrigées dans le budget triennal 2011-2013.
 
@@ -212,7 +207,6 @@ Enfin, le programme 313 étant un programme d’ajustement, sa programmation ne 
 Sur l’ensemble de la mission, les crédits ouverts (1 421 009 048 €) en autorisations d’engagement (AE) sont inférieurs de 2,1 % aux crédits inscrits en loi de finances initiale pour 2011 (1 450 821 233 €). Les AE consommées (1 361 435 576 €) sont inférieures de 4,2 % aux crédits ouverts. Pour les crédits de paiement (CP), les écarts entre crédits ouverts (1 396 916 158 €) et LFI (1 454 210 069 €), et entre crédits consommés (1 350 386 659 €) et crédits ouverts sont, respectivement de -3,9 % et de -3,3 %. Ces écarts d’exécution relativement faibles masquent des disparités importantes entre les différents programmes.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 13 -->
 
 a) Le programme 180–Presse
 
@@ -229,7 +223,6 @@ La programmation du programme 334, lors de sa création en 2011, a été réalis
 Le CBCM a émis un avis favorable sur le programme 334. Il a notamment observé que le fondement et les modalités du dispositif de la Carte musique ne figuraient pas dans la JPE du PAP 2011.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 La Cour, pour sa part, constate que les éléments relatifs à la Carte musique figurant dans le PAP 2011 sont parcellaires : les crédits affectés à la mise en œuvre du projet de Carte Musique ne figuraient pas dans la JPE du PAP 2011, mais ont été engagés puis reportés en crédits de paiement à hauteur de 4,63 M€. Une autre partie de ces crédits a été transférée au programme 224 pour la réalisation d’une étude de faisabilité informatique. Ces crédits ne font donc l’objet d’aucune inscription en LFI 2012 et ne sont pas décrits dans la JPE 2012.
 
@@ -248,7 +241,6 @@ Si la dotation globale de France Télévision ou d’AEF est modifiée en cours 
 S'agissant de l'action 2 « Passage à la télévision tout numérique », les prévisions de dépenses sont établies au moyen de l’état prévisionnel des recettes et dépenses (EPRD) établi sur la base du calendrier du passage à la télévision tout numérique approuvé par arrêté du Premier ministre2. Ces prévisions consistant à retenir une large part des foyers éligibles aux aides se sont avérées trop prudentes, compte tenu notamment de la très rapide accélération de la numérisation des foyers, qui a engendré une forte baisse de l'assiette de foyers éligibles (cf. infra exécution).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 15 -->
 
 S’agissant de l’action 3 « Soutien à l’expression radiophonique locale », la dotation initiale a dû être complétée par des reports et des crédits de la réserve parlementaire, pour faire face à l’augmentation du nombre des radios associatives ayant sollicité l’aide. En effet, du fait de l’automaticité des aides prévues par le législateur, l’augmentation du nombre de radios associatives autorisées s’est traduite mécaniquement par une augmentation des besoins.
 
@@ -263,7 +255,6 @@ Bien qu’il ait fait l’objet d’un travail suivi entre l’Audiovisuel Exté
 Recommandation n°4 : formaliser la discussion budgétaire et programmer les crédits alloués à l’Audiovisuel extérieur de la France grâce à un contrat d’objectifs et de moyens et à un plan d’affaires 2 Arrêté du 23 juillet 2009 portant approbation de la révision du schéma national d'arrêt de la diffusion analogique et de basculement vers le numérique.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### connu qui permettraient de stabiliser une trajectoire de dépenses à court et moyen terme.
 
@@ -280,7 +271,6 @@ S’agissant du programme 180-Presse, plusieurs mouvements de crédits en gestio
 -les engagements pris en 2011 au titre du fonds d’aide au développement des services de presse en ligne (fonds SPEL) et du fonds d’aide à la modernisation de la presse (FDM) ; - le reliquat de la compensation intégrale par l’État du moratoire sur les tarifs postaux de presse, pour l’aide au transport postal de la presse. Ces reports devraient s’élever à 9,07 M€ en CP pour couvrir les charges liées à l’aide postale, aux services de presse en ligne, au fonds d’aide à la modernisation de la presse, au reliquat de l'aide exceptionnelle aux diffuseurs de presse, à l’aide à la distribution et à la promotion de la presse française à l'étranger.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 17 -->
 
 Par ailleurs, les crédits de la sous-action 3 « Aides à la modernisation » ont été redéployés compte tenu de la sous-exécution des dépenses sur les services de presse en ligne (17,86 M€ en AE et 12,07 M€ en CP non consommés) et réaffectés au financement d’une aide exceptionnelle à la modernisation aux diffuseurs de presse, instituée par le décret n°2011-1086 du 8 septembre 2011.
 
@@ -301,7 +291,6 @@ L’exécution des crédits du programme 334 a en effet été marquée par la d�
 - 2,4 M€ ont été redéployés vers des crédits centraux (1,55 M€ ont été alloués à un complément de subvention de la Bibliothèque publique d'information afin de financer des études relatives au projet d'établissement défini en 2011, projet d'établissement dont la mise en œuvre débutera en 2012). En fin de gestion, le solde de crédits de la Cinémathèque s’élevaient à 5,29 M€ en AE (5,04 M€ en CP) et le solde de la mission, au total, à 10,7 M€ en AE (12,09 M€ en CP) : ce solde a donné lieu à une annulation nette de 4,97 M€ en AE (4,72 M€ en CP), à un transfert de 1,24 M€ en AE et en CP vers le programme 224 pour financer la réalisation d’une étude informatique relative à la carte musique. 500 000 € (AE/CP) ont été ouverts pour le financement du Centre National de la Musique.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t234 pages=18 -->
 - **Titre** : Crédits Cinémathèque et solde de fin de gestion
@@ -335,7 +324,6 @@ Ont été reportés sur l’exercice 2012, 5,01 M€ de crédits en AE et 6,63 M
 - 4,63 M€ en CP sont reportés au titre de la Carte musique (action 2, sous-action 1). Ainsi, la débudgétisation des crédits alloués à la Cinémathèque française et le « bourrage » concomitant du budget du CNC ont permis, par un redéploiement, de remédier à la sous-budgétisation initiale invoquée par l’administration et de faire apparaître une réduction des dépenses.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 19 -->
 
 ##### De tels mouvements budgétaires appellent deux remarques de la Cour :
 
@@ -356,7 +344,6 @@ Les reports de crédits de 2011 sur 2012 devraient s’élever à 30,7 M€. Hor
 [^3]: 3 La DGMIC considère, compte tenu des dernières prévisions du GIP, que ce report ne devrait pas être consommé, hormis 100 000 € dans le cadre d'une opération particulière liée à des mesures de tests d'équipements numériques. 1 M€ doit être réattribué en janvier 2012 à l'action 1 France Télévisions.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 La sous-évaluation des recettes publicitaires de France Télévisions depuis la réforme de 2008 doit être soulignée, car elle conduit in fine à une augmentation de la dotation de France Télévisions par rapport à la prévision figurant dans les COM et surtout par rapport aux équilibres qui avaient servi d’hypothèse à la réforme.
 
@@ -377,7 +364,6 @@ S’agissant du programme 115, les crédits ont d’abord fait l’objet d’une
 [^5]: 5 Amendement 353 après l’article 52, déposé par le rapporteur spécial sur les crédits de la mission Médias et discuté lors de l’examen du projet de loi de finances initiale pour 2012 à l’Assemblée nationale. Le Gouvernement s’en était remis à la sagesse de l’Assemblée.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 21 -->
 
 Les crédits supplémentaires avaient pour objet de financer :
 
@@ -394,7 +380,6 @@ La dérive budgétaire à laquelle a donné lieu la création d’AEF n’est to
 Au total, sur la mission, l’écart d’exécution s’élève à – 89,4 M€ en AE et à – 103,2 M€ en CP entre les crédits inscrits en loi de finances initiale et les crédits consommés, et à – 60 M€ en AE et – 46,5 M€ entre les crédits ouverts et les crédits consommés.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 S’agissant du programme 180, l’écart entre les crédits consommés et les crédits ouverts s’élève à 24,3 M€ en AE et à 9,1 M€ en CP ; s’agissant du programme 334, à 5 M€ en AE et à 6,6 M€ en CP ; s’agissant du programme 313, à 30,8 M€ en AE et 30,8 M€ en CP ; s’agissant du programme 115, l’écart est nul.
 
@@ -430,7 +415,6 @@ D’une façon générale, il apparaît que la mécanique des contrats d’objec
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### 3 - L’évolution des dépenses au cours des cinq dernières années
 
@@ -453,7 +437,6 @@ Concernant le programme 334–Livre et industries culturelles, 9,2 M€ en AE (s
 Concernant le programme 313–Contribution à l’audiovisuel et à la diversité radiophonique, 4,75 % des crédits votés en LFI ont été mis en réserve (24,9 M€). Les crédits mis en réserve de précaution se sont avérés supérieurs aux prévisions d'exécution en raison de la forte sous-consommation des crédits de l’action 2- Passage à la télévision tout numérique. Concernant l’action 3 - Soutien à l’expression radiophonique locale -, le principe du dégel a été accepté par la direction du budget. Toutefois, il n'a pas fait l'objet d'une ouverture de crédits mais a été effectué par le biais d'une fongibilité entre les actions 2 et 3 du programme 313, à hauteur de 1,4 M€.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 25 -->
 
 Concernant le programme 115–Action audiovisuelle extérieure, 4,9 % des crédits votés en LFI ont été mis en réserve (10,2 M€). La levée de la réserve de précaution a été obtenue sur la totalité des crédits en fin de gestion.
 
@@ -480,7 +463,6 @@ Au programme 180, un nouvel indicateur mesurant l’effet de levier des aides di
 En 2012, avec la création du « Fonds stratégique de développement de la presse », il est envisagé de définir conjointement avec les professionnels des indicateurs de performance permettant de mesurer la performance des projets aidés.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La direction du budget fait valoir que les conclusions du groupe de travail consacré à la réforme des aides à la presse ont été mises en œuvre par le décret n°2012-484 du 13 avril 2012 relatif à la réforme des aides à la presse et au fonds stratégique pour le développement de la presse.
 
@@ -497,7 +479,6 @@ Au programme 115, le premier objectif « Proposer une offre reflétant la cultur
 S’agissant du programme 334, le dispositif d’évaluation et de mesure de la performance a peu évolué en 2011, s’appuyant principalement sur les chiffres de fréquentation des bibliothèques et sur le nombre d’œuvres aidées. Les résultats des indicateurs du programme 334 n’étaient que partiellement connus au moment de la rédaction du rapport d’instruction.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 27 -->
 
 ## III - ANALYSES SPECIFIQUES DE QUATRE
 
@@ -520,7 +501,6 @@ La mission a également été affectée par la réforme de l’audiovisuel exté
 Après une année 2011 marquée par l’effort exceptionnel en faveur de la presse et d’AEF et la surévaluation des crédits destinés au GIP Télévision tout numérique, les crédits de la mission Médias, livre et industries culturelles, devraient diminuer à compter de 2012. Les autorisations d’engagement devraient ainsi passer de 1 477 M€ en 2011 à 1 257 M€ en 2012, puis à 1 251 M€ en 2013, soit une baisse de 15 %. Les crédits de paiement baisseraient de 19 %. La dotation inscrite en loi de finances initiale pour 2012 (1,25 Md€) est conforme à ces prévisions.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La maîtrise des dépenses au sein de la mission Médias, livre et industries culturelles dépendra de la capacité de l’Etat à ramener le niveau de la dotation consacrée aux aides à la presse à un niveau comparable à celui de 2008 et à maîtriser l’évolution de la dotation budgétaire consacrée à l’audiovisuel public dans son ensemble et, plus particulièrement, à réduire la dotation affectée à AEF grâce aux gains d’efficience générés par la fusion.
 
@@ -533,7 +513,6 @@ S’agissant des aides à la presse, le soutien exceptionnel apporté pendant tr
 Ainsi, alors que le « plan presse » est arrivé à échéance en 2011, les crédits de l’action « Aides à la presse » passent en AE de 306 M€ à 268,3 M€ et en CP de 304,5 M€ à 272,8 M€, soit une baisse respectivement de 12  et de 10 %. Toutefois, la dotation pour 2012 demeure supérieure de 56 % à la dotation inscrite dans le PLF 2009 (171,3 M€), c’est-à-dire avant les états généraux de la presse.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 29 -->
 
 #### 3 - Appréciation synthétique sur l’usage des documents pluriannuels
 
@@ -556,7 +535,6 @@ Deux autres dépenses fiscales bénéficiant au secteur de la presse ont une por
 [^7]: 7 Aux termes de l’article 298 septies du code général des impôts (CGI) et des articles 72, 73 et 73-0 de l’annexe III du CGI, les recettes de vente de presse bénéficient d’un taux réduit de TVA de 2,10 % (1,05 % dans les DOM-TOM).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Deux dépenses fiscales mineures relatives au calcul de la taxe sur la publicité diffusée par les chaînes de télévision sont rattachées au programme 313 et représentent, d’après les documents budgétaires, un coût très faible. Il convient de souligner que la taxe sur la publicité diffusée par les chaînes de télévision inscrite à l’article 302 bis KG du code général des impôts, bien qu’elle ne soit pas affectée au financement de France Télévisions et à l’action 1 du programme 313, était destinée à contribuer, à la marge, à l’équilibre global de la réforme. Entre 2008 et 2011, son produit a été fortement réduit par une série de réformes du calcul du taux applicable intervenues par amendements parlementaires au motif que le déport des parts de marché publicitaire de la télévision publique vers les chaînes privées n’avait pas eu lieu et que le marché publicitaire était déprimé. Un examen spécifique par la Cour de l’ensemble de la suppression de la publicité sur France Télévisions permettrait d’analyser les conditions de l’équilibre financier de la réforme et notamment le calibrage du soutien budgétaire apporté à France Télévisions et de la taxe sur les recettes de publicité créée à l’occasion de la réforme.
 
@@ -571,7 +549,6 @@ Le maintien de plusieurs dépenses fiscales, dont le coût et le nombre de bén�
 [^9]: 9 Art. 39 du CGI.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 31 -->
 
 Ni le taux réduit de TVA applicable à la vente de livres ni l’application du taux réduit de TVA à une part forfaitaire des abonnements « Triple play » ne figurent dans la liste des dépenses fiscales, car elles constituent des règles d’application du droit fiscal et non une dérogation à celui-ci. Pourtant, ils constituent des dispositifs importants dont la portée est pilotée chaque année par l’Etat10 : à ce titre la question de la définition fiscale de la télévision fondé sur la linéarité de la diffusion, et du traitement fiscal du livre numérique qui s’analyse comme une prestation de service de téléchargement11, devraient constituer des sujets de réflexion et de réforme à l’heure de la convergence de modes de diffusion de contenus homogènes, délinéarisés (i.e. à la demande) sur plusieurs supports distincts (télévision, ordinateur, tablettes, téléphone, etc.).
 
@@ -580,7 +557,6 @@ En ce qui concerne le livre numérique, l’application du taux réduit de 7 % �
 En réponse à cette analyse, la Direction de la législation fiscale fait valoir que la disposition législative en question est conforme au principe communautaire d’unicité de taux (à un produit s’applique un taux) qui a été consacré avec la publication par voie de rescrit d’une définition homothétique du livre numérique. Toutefois, s’agissant du traitement de la presse en ligne au regard de la TVA, l’administration fiscale adopte 10 L’étude d’impact relative à l’article 11 du projet de loi de finances pour 2011 réformant les modalités d’application du taux réduit de TVA aux offres composites de services de télévision et de services électroniques indiquait que « la dépense fiscale induite par (une) application extensive du taux réduit n’a cessé de croître, prenant une nouvelle dimension avec son élargissement depuis 2009 aux services de téléphonie mobile qui, de plus en plus souvent, sont réputés intégrer également un service de télévision. Pour l’exercice 2010, la perte de recettes tenant à l’écart entre le taux normal de TVA et le taux réduit appliqué à ces offres composites devrait atteindre 800 M€. Compte tenu de la dynamique de marché, elle devrait atteindre 1,1 Md€ en 2011 et jusqu’à 1,3 Md€ d’ici 2 à 3 ans. »  En raison du lien mécanique entre le champ d’application du taux réduit et l’assiette de la taxe COSIP, ces dispositifs font l’objet d’un pilotage chaque année. 11 La discussion née autour du lieu de taxation des prestations de téléchargement de musique, de films et de livres, au lieu du prestataire ou au lieu du preneur, est réglée par le changement des règles de taxation le 1er janvier 2015.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 une analyse inverse: s’agissant de la presse, elle fait valoir que la directive 2006-112 exclut du bénéfice d’un taux réduit de TVA les services fournis par voie électronique et se refuse à faire bénéficier la presse en ligne en tant que telle du même taux que la presse sous forme papier. D’après l’administration fiscale, les deux produits doivent être considérés comme différents en raison des éléments spécifiques qu’ils offrent (liens, images, sons, etc.). Pourtant, le livre sous forme numérique présente également des éléments spécifiques qui le distinguent du livre sous forme papier (liens vers d’autres ouvrages, possibilité de sélectionner des citations et de les mémoriser, etc.).
 
@@ -599,7 +575,6 @@ Le chiffrage des dépenses fiscales est assuré par la direction de la législat
 La question de la contribution des dépenses fiscales à la performance de la politique publique ne semble pas clairement posée. S’agissant du taux super-réduit de TVA appliqué aux publications de presse (ou du taux réduit de TVA sur les livres), l’impact du dispositif sur le niveau des prix et des marges des acteurs du secteur semble à la fois manifeste et imprécis : les taux réduits de TVA apparaissent plus comme des acquis que comme des dispositifs dynamiques contribuant à une politique publique.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 33 -->
 
 ### C - LA GESTION DES CREDITS DU TITRE 6 : LES
 
@@ -626,7 +601,6 @@ La réforme devrait également conduire à renforcer l’évaluation de l’effi
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 général ne peut s’analyser indépendamment des crédits du programme 841 de la mission Avances à l’audiovisuel public : tandis que la dotation figurant au programme 313 baisse sensiblement, la dotation totale de France télévision augmente sur la période.
 
@@ -653,7 +627,6 @@ En 2011, les dépenses d’intervention du programme 334 se sont élevées à 69
 -Le programme 115–Action audiovisuelle extérieure
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 35 -->
 
 Les dépenses d’intervention du programme 115 ont fortement crû entre 2007 et 2011 alors qu’il n’existe pas aujourd’hui de document formalisant les perspectives budgétaires d’AEF.
 
@@ -683,7 +656,6 @@ Les crédits alloués aux opérateurs représentent ainsi 15,5 % des crédits de
 Au total, les crédits réservés aux opérateurs de l’Etat s’élevaient à 225,8 M€ en AE et 225,8 M€ en CP en 2011 contre 237,4 M€ en AE et 239,1 M€ en CP en 2010.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ##### Evolution 2010/2011 des subventions pour charge de service
 
@@ -719,7 +691,6 @@ c) La Cinémathèque
 Les crédits de la cinémathèque ont été entièrement débudgétisés en deux exercices : alors que 19 M€ en AE et CP avaient été exécutés en 2009 et que 19,6 M€ avaient été inscrits en LFI 2010, seuls 10 M€ ont été exécutés cette année-là. En 2011, l’inscription initiale a été réduite à
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 37 -->
 
 9,8 M€ et a été totalement transférée en cours d’exercice vers le budget du CNC.
 
@@ -750,7 +721,6 @@ n 2010/ Les crédits inscrits au titre de la subvention pour charge de service p
 opérateur)
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t173 pages=38 -->
 |  | 2009 | 2010 | 2011 (prévisio n) | 2009 |
@@ -781,7 +751,6 @@ Au titre de l’exercice 2010, la Cour avait constaté que :
 La Cour avait en outre émis une recommandation nouvelle :
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 39 -->
 
 -substituer au nouvel indicateur de performance du programme 115 mesurant l’offre de programmes délinéarisés un indicateur de mesure de la consommation de ces programmes. Cette recommandation a été satisfaite dans le PAP 2012 par la création de l’indicateur 2.3 : « consommation de l’offre de programmes délinéarisés ».
 

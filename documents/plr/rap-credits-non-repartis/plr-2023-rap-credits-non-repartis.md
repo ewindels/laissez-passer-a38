@@ -69,7 +69,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Crédits non répartis
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits
 
@@ -108,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -138,14 +136,12 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # PROGRAMME 551 : Provision relative aux rémunérations publiques
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
 La dotation pour mesures générales en matière de rémunérations, correspondant au programme 551 « Provision relative aux rémunérations publiques », permet de programmer des crédits de titre 2 dont la répartition par programme ne peut être déterminée précisément au moment du vote des crédits.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 ## Présentation des crédits
 
@@ -180,7 +176,6 @@ La dotation pour mesures générales en matière de rémunérations, corresponda
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 #### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -221,7 +216,6 @@ La dotation pour mesures générales en matière de rémunérations, corresponda
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -253,7 +247,6 @@ La dotation pour mesures générales en matière de rémunérations, corresponda
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -292,7 +285,6 @@ Le programme 551 ne consomme pas de crédits. Les crédits ouverts sur la dotati
 Le programme 551 n’a fait l’objet d’aucun amendement.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 17 -->
 
 #### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -305,14 +297,12 @@ Le programme a aussi fait l’objet de deux arrêtés de répartition signés re
 # PROGRAMME 552 : Dépenses accidentelles et imprévisibles
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
 Ce programme, créé en application de l’article 7 de la loi organique relative aux lois de finances (LOLF), est une dotation pour dépenses accidentelles, destinée à faire face à des calamités, et pour des dépenses imprévisibles dont la répartition par programme ne peut être déterminée au moment du vote de la loi de finances initiale.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 ## Présentation des crédits
 
@@ -347,7 +337,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 #### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -388,7 +377,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -429,7 +417,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -470,7 +457,6 @@ Le décret n° 2023-883 du 18 septembre 2023 portant annulation de crédits a co
 Conformément à l’article 11 de la LOLF, les crédits inscrits sur la dotation pour dépenses accidentelles et imprévisibles dans la loi de finances initiale sont répartis en cours d’année par décret, sur d’autres programmes du budget de l’État, dans la limite des besoins et des crédits ouverts.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 En gestion 2023, deux opérations de répartition de crédits, pour un montant total de 33 M€ en AE et CP, ont été effectuées à partir de la dotation :
 

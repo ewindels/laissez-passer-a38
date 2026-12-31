@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -105,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances à l'audiovisuel public
 
@@ -114,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AVANCES À L'AUDIOVISUEL PUBLIC
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à l'audiovisuel public Mission PRÉSENTATION DU COMPTE PLF 2018 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -151,7 +148,6 @@ Le ministre chargé du budget est l'ordonnateur principal de ce compte, qui repr
 - le programme 847 : « TV5 Monde » retrace les crédits alloués à la société TV5 Monde.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Avances à l'audiovisuel public Mission 9 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -187,7 +183,6 @@ Le ministre chargé du budget est l'ordonnateur principal de ce compte, qui repr
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à l'audiovisuel public Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2018 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -215,7 +210,6 @@ Le ministre chargé du budget est l'ordonnateur principal de ce compte, qui repr
 (+ : excédent ;   - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Avances à l'audiovisuel public Mission 11 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -249,7 +243,6 @@ S’agissant spécifiquement de France Télévisions, si le plafond de TOCE affe
 Un mécanisme de garantie des ressources issues de la CAP est par ailleurs prévu dans le cadre de la loi de finances, au bénéfice des sociétés audiovisuelles publiques. Ce mécanisme prévoit qu’en cas d’encaissements nets de CAP inférieurs à leur niveau prévisionnel, le niveau de dégrèvements compensés par l’État est majoré à due concurrence
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à l'audiovisuel public Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -273,7 +266,6 @@ Un mécanisme de garantie des ressources issues de la CAP est par ailleurs prév
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 RÉCAPITULATION DES CRÉDITS Avances à l'audiovisuel public Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -295,7 +287,6 @@ Un mécanisme de garantie des ressources issues de la CAP est par ailleurs prév
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 841 -->
 
 # France Télévisions
 
@@ -313,7 +304,6 @@ Un mécanisme de garantie des ressources issues de la CAP est par ailleurs prév
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 France Télévisions Programme n° 841 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -352,7 +342,6 @@ A la suite de la prise de fonction de la nouvelle Présidente-Directrice génér
 Dans le cadre de l’effort général de maîtrise de la dépense publique, la dotation de France Télévisions diminue de 1,2 %, soit de 30,8 M€ par rapport à la loi de finances initiale 2017. Supérieure de 7 M€ à celle de 2016 et de 36 M€ à celle de 2015, cette dotation doit permettre à France Télévisions de maintenir un niveau élevé d’investissement dans la création, par la réalisation d’économies sur d’autres postes de dépenses.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES France Télévisions Programme n° 841 17 -->
 
 Les dotations pour le projet de loi de finances 2018 ayant été arrêtées récemment, les prévisions budgétaires et les cibles des indicateurs pour 2018 ne sont pas pour l’instant définies. Elles seront précisées dans le cadre de l’élaboration du budget 2018 de la société.
 
@@ -377,7 +366,6 @@ Les dotations pour le projet de loi de finances 2018 ayant été arrêtées réc
 ### INDICATEUR 3.3 Résultat net
 
 <!-- p. 18 -->
-<!-- entete-page: 18 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -420,7 +408,6 @@ Mode de calcul : Les dépenses de programmes correspondent au coût de grille. L
 - la mise en évidence du « coût des supports » (antenne et technique), désormais distincte des « autres dépenses », qui comprennent les frais généraux.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 19 -->
 
 En reconstituant ex post la chronique des années passées dans le nouveau format de présentation du compte de résultat métier, la part des dépenses de programmes dans les dépenses totales est de 81,3% en 2015 et de 81,6% en 2016. La prévision actualisée 2017 correspond à la reprévision présentée au Conseil d’administration le 6 juillet 2017.
 
@@ -468,7 +455,6 @@ Précisions méthodologiques Source des données : Rapport d’exécution 2016 d
 Précisions méthodologiques Source des données : Rapport d’exécution 2016 du COM de France Télévisions.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Mode de calcul : Dépenses réglementaires consacrées à la production d’œuvres audiovisuelles patrimoniales françaises et européennes (fiction, documentaire, animation, spectacles vivants), auxquelles s’ajoutent les investissements dans les documentaires régionaux et ultramarins. Indicateur de suivi 1-2-3 : Mesure de la qualité de l’information par type de programme
 
@@ -504,7 +490,6 @@ Ce deuxième objectif décline les différents résultats d'audience, à la fois
 La mesure de l’audience des antennes de France Télévisions permet de s’assurer que la société prend en compte les attentes des téléspectateurs en s’adressant au public le plus large, dans le respect d’une programmation de qualité, axée notamment sur la création française et européenne. Cette mesure se compose d’un indicateur mesurant l’audience linéaire cumulée hebdomadaire des chaînes de France Télévisions. Face aux évolutions des usages, cet indicateur est complété par un indicateur retraçant la couverture des chaînes de France Télévisions sur l’ensemble des écrans (téléviseur, mais aussi ordinateur, tablette et smartphone), développé grâce à la nouvelle mesure « 4 écrans » de Médiamétrie, lancée en juin 2016. Enfin, un indicateur de suivi des audiences par tranche d’âge permet de suivre l’attrait des chaînes du service public auprès des différentes générations.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 21 -->
 
 ### Audience des offres numériques
 
@@ -547,7 +532,6 @@ Précisions méthodologiques Source des données : Médiamétrie et France Tél�
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Précisions méthodologiques Source des données : Médiamétrie et France Télévisions. Mode de calcul : Part d’audience consolidée 24h/24 des antennes nationales de France Télévisions (France 2, France 3, France 4, France 5 et France Ô) auprès de quatre tranches d’âge de référence (4-14 ans, 15-24 ans, 25-59 ans, 60 ans et +).
 
@@ -562,7 +546,6 @@ La relation de France Télévisions avec son audience est marquée par les évol
 En 2016, les résultats obtenus dépassent les objectifs définis dans le cadre du contrat d’objectifs et de moyens. Le nombre de vidéos vues par mois sur tous les supports et toutes les plateformes s’établit à 350 millions en 2016, pour un objectif de 320 millions. Cette hausse de +77% par rapport à 2015 est liée à la progression de la consultation sur les supports mobiles et les plateformes externes. Sur Facebook par exemple, le nombre de vidéos vues a été multiplié par 10 en 1 an, notamment grâce aux efforts d’éditorialisation des extraits de programmes de France Télévisions. La prévision actualisée 2017 montre que cette hausse devrait se poursuivre cette année. Pour atteindre l’objectif fixé à l’horizon 2020 d’un milliard de vidéos vues par mois, deux chantiers majeurs ont été engagés en 2016 : - La mise en ligne, le 9 mai 2017, d’un nouveau service vidéo « france.tv », plateforme qui regroupe désormais l’intégralité des contenus du groupe et donne ainsi accès, sur un seul et même espace dédié (sur tous les écrans, et box Internet), à l’intégralité des contenus de France Télévisions. Plus ergonomique et facile d’accès, il permet aux téléspectateurs d’accéder en direct ou en rattrapage à un programme ou d'acheter un programme à l’acte. Les programmes en rattrapage sont désormais disponibles au maximum 15 minutes après la fin du programme, et les téléspectateurs se voient proposer une liste personnalisée de programmes susceptibles de les intéresser. Le catalogue de vidéo à la demande est quant à lui largement enrichi par rapport à francetvpluzz, avec plus de 150 nouveautés audiovisuelles et cinéma chaque mois. Le service continuera à évoluer pour intégrer de nouvelles fonctionnalités comme la reprise de lecture (qui permet de retrouver ses vidéos là où elles se sont arrêtées, quel que soit l’écran), le contrôle du direct (reprendre un programme au début même s’il est en cours de diffusion) ou la possibilité de s’abonner à des programmes. - Le lancement prévu dans les prochains mois d’une offre audiovisuelle payante par abonnement qui sera adossée à la plateforme france.tv. Son objectif sera triple : permettre au service public de répondre aux attentes des jeunes générations, placer un acteur français sur ce marché face à des plateformes globales qui exploitent des droits à l’échelle mondiale et proposer une offre de qualité en matière de cinéma, de fiction, de documentaire et d’animation valorisant la création française et européenne.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 23 -->
 
 ### OBJECTIF N° 3
 
@@ -609,7 +592,6 @@ En 2016, la masse salariale (hors indemnités de départ en retraite et de licen
 L’objectif de masse salariale prévu au COM devrait également être tenu en 2017. Il est attendu que les efforts soient poursuivis sur l’année 2018.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 3.2 Ressources propres
 
@@ -656,7 +638,6 @@ En 2018, le niveau de ressources propres devra continuer à jouer pleinement son
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 25 -->
 
 Précisions méthodologiques
 
@@ -671,7 +652,6 @@ En 2016, avec un résultat net de 2,4 M€, supérieur de 2,1 M€ au résultat 
 En 2017, le pilotage de la gestion vise à maintenir l’objectif d’un résultat d’exploitation et d’un résultat net à l’équilibre, tout en poursuivant les objectifs stratégiques prioritaires : développement du plan création, nouvelles offres numériques, développement du programme régional. La prévision actualisée 2017 indique que cet objectif devrait être tenu cette année.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -696,7 +676,6 @@ En 2017, le pilotage de la gestion vise à maintenir l’objectif d’un résult
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Télévisions Programme n° 841 27 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -719,7 +698,6 @@ En 2017, le pilotage de la gestion vise à maintenir l’objectif d’un résult
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p028-t237 pages=28 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -732,7 +710,6 @@ En 2017, le pilotage de la gestion vise à maintenir l’objectif d’un résult
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Télévisions Programme n° 841 29 -->
 
 ### DÉPENSES FISCALES1
 
@@ -757,7 +734,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -771,7 +747,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 31 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -830,7 +805,6 @@ Totaux 2 567 907 594
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -878,7 +852,6 @@ Les dotations prévues dans le projet de loi de finances 2018 ayant été arrêt
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 842 -->
 
 # ARTE France
 
@@ -896,7 +869,6 @@ Les dotations prévues dans le projet de loi de finances 2018 ayant été arrêt
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 ARTE France Programme n° 842 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -931,7 +903,6 @@ La progression des audiences d’ARTE France depuis 2011 confirme la stratégie 
 ### INDICATEUR 3.1 Maîtrise des charges
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -974,7 +945,6 @@ Sources des données : ARTE France (COM 2017-2021) et ARTE GEIE.
 La stratégie d’investissement éditorial d’ARTE exposée dans le contrat d’objectifs et de moyens (COM) donne la priorité aux investissements directs dans les programmes et au 1er rang à la production d’œuvres européennes de cinéma, fiction, documentaire et spectacle. Il est prévu qu’ARTE France préserve en 2018, grâce à la mobilisation du solde de son report à nouveau (à hauteur de 2,4 M€), la trajectoire prévue des investissements dans les programmes. Les engagements dans la création, c’est-à-dire dans la production d'œuvres audiovisuelles, cinématographiques et multimédias françaises et européennes devraient ainsi poursuivre leur progression et atteindre au moins 85 M€ en 2018, en augmentation de 10 % par rapport à l’objectif du COM précédent (au moins 77 M€), un tel objectif ne figurant toutefois pas au projet annuel de performances pour 2017.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 1.2 Volume horaire de programmes inédits engagés par ARTE France
 
@@ -1027,7 +997,6 @@ N.B. : le COM 2017-2021 prévoit un doublement du volume de vidéos vues sur la 
 Sources des données : Médiamétrie, GfK, ARTE France, Projet Groupe, certification OJD.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 37 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1079,7 +1048,6 @@ La politique d’appels d’offres et la culture de rigueur de l’entreprise pe
 Cette démarche de bonne gestion sera maintenue sur la durée du contrat d’objectifs et de moyens dans le cadre du plan d’affaires prévu. Les charges de personnel sont conformes aux autorisations budgétaires prévues par le COM 2017-2021 et la trajectoire d’effectifs est stable sur moyenne période. L’évolution des charges de gestion prend en compte la mise en œuvre de la stratégie de responsabilité sociale et environnementale (RSE), en cohérence avec les valeurs des programmes d’ARTE, et les investissements dans la sécurisation des outils-métiers et dans la formation des équipes de la chaîne.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1104,7 +1072,6 @@ Cette démarche de bonne gestion sera maintenue sur la durée du contrat d’obj
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 39 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1127,7 +1094,6 @@ Cette démarche de bonne gestion sera maintenue sur la durée du contrat d’obj
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p040-t237 pages=40 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1140,7 +1106,6 @@ Cette démarche de bonne gestion sera maintenue sur la durée du contrat d’obj
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1154,7 +1119,6 @@ Cette démarche de bonne gestion sera maintenue sur la durée du contrat d’obj
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1180,7 +1144,6 @@ Cette démarche de bonne gestion sera maintenue sur la durée du contrat d’obj
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1208,7 +1171,6 @@ Par ailleurs, la chaîne poursuivra une gestion innovante, responsable et écono
 3Les investissements directs dans les programmes ont représenté in fine en 2016 140,3 M€, à la faveur notamment d’économies sur les charges de diffusion.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 La démarche constante d’optimisation des coûts de gestion (maîtrise de la masse salariale, appels d’offres menés en propre et en commun avec d’autres acheteurs publics, audits et contrôle de gestion) sera poursuivie. La stratégie de responsabilité sociale et environnementale (RSE) sera déployée en cohérence avec les valeurs des programmes d’ARTE qui privilégiera les investissements dans la formation des équipes de la chaîne.
 
@@ -1239,7 +1201,6 @@ La démarche constante d’optimisation des coûts de gestion (maîtrise de la m
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PROGRAMME 843 -->
 
 # Radio France
 
@@ -1257,7 +1218,6 @@ La démarche constante d’optimisation des coûts de gestion (maîtrise de la m
 <!-- /sommaire -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Radio France Programme n° 843 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1280,7 +1240,6 @@ Les arbitrages budgétaires pour 2018 prévoient une participation de Radio Fran
 Les dotations pour le projet de loi de finances 2018 ayant été arrêtées récemment, les prévisions budgétaires ne sont pas pour l’instant définies. Elles s’inscriront dans l’équilibre du COM, tel qu’il était prévu pour l’année 2018. Mais des ajustements pourraient intervenir dans le cadre de l’élaboration du budget 2018 de la société.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Programme n° 843 Radio France 47 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1307,7 +1266,6 @@ Les dotations pour le projet de loi de finances 2018 ayant été arrêtées réc
 ### INDICATEUR 3.3 Evolution du résultat net
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1338,7 +1296,6 @@ Comme sur les antennes, la qualité de l’offre musicale et culturelle programm
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 49 -->
 
 Précisions méthodologiques
 
@@ -1381,7 +1338,6 @@ Radio France poursuivra cette stratégie de média de service public de référe
 2.1. Audience des antennes de Radio France. L’audience cumulée permet de mesurer l’impact de la politique éditoriale auprès du public recevant les programmes de Radio France sur les canaux de diffusion traditionnels (modulation de fréquences). Les différentes identités des antennes et l’environnement concurrentiel dans lequel elles s’inscrivent sont pris en compte par cet indicateur.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 2.2. Audience des offres numériques. Dans la perspective d’une diversification de son audience, Radio France s’est engagée à intégrer au mieux les nouveaux modes d’accès à des émissions radiophoniques dans son offre de service public. Le nombre de podcasts téléchargés permet de mesurer l’audience de cette offre. La visibilité offerte aux podcasts est sans cesse renforcée grâce à l’amélioration permanente des sites internet des chaînes et des applications mobiles.
 
@@ -1426,7 +1382,6 @@ Les prévisions 2017 et 2018 correspondent aux objectifs fixés dans le COM 2015
 Dans un contexte marqué par un recul du média radio dans son ensemble (-1,5 point d’audience cumulée en 3 ans, désormais sous la barre des 80%), les résultats enregistrés en 2015 et 2016 par Radio France sont très satisfaisants, avec 14,3 millions d'auditeurs en moyenne chaque jour à l’écoute d’au moins une station du groupe sur la saison 2016-2017 (soit 700 000 auditeurs de plus en un an et 1,1 million d’auditeurs en trois ans) et une part d’audience de 25,5%. La poursuite du travail sur la complémentarité des sept antennes de Radio France et la stratégie de média global doit permettre leur stabilisation et leur progression.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 51 -->
 
 ### INDICATEUR 2.2 Audience des offres numériques
 
@@ -1476,7 +1431,6 @@ Cet indicateur concerne deux saisons musicales successives (saison n de janvier 
 Il permet d’apprécier le taux de places occupées par rapport aux places proposées (jauge) pour les concerts des quatre formations musicales (Orchestre national de France, Orchestre Philharmonique de Radio France, Chœur de Radio France et Maîtrise de Radio France) produits au sein de la Maison de la radio.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1521,7 +1475,6 @@ Indicateur de suivi : évolution du nombre d’ETP
 Sources des données : Radio France, comptes 2015 et 2016, budget 2017, COM 2015-2019
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 53 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1572,7 +1525,6 @@ La prévision 2017 correspond au budget 2017. Les chiffres de reprévision 2017 
 Conformément aux objectifs du COM 2015-2019, le retour à l’équilibre des comptes de l’entreprise est prévu à l’horizon 2018.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1597,7 +1549,6 @@ Conformément aux objectifs du COM 2015-2019, le retour à l’équilibre des co
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 55 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1620,7 +1571,6 @@ Conformément aux objectifs du COM 2015-2019, le retour à l’équilibre des co
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p056-t237 pages=56 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1633,7 +1583,6 @@ Conformément aux objectifs du COM 2015-2019, le retour à l’équilibre des co
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 57 -->
 
 ### DÉPENSES FISCALES4
 
@@ -1656,7 +1605,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1670,7 +1618,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 59 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1729,7 +1676,6 @@ Totaux 608 791 670
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1778,7 +1724,6 @@ N.B. : le rappel du plan d’affaires du COM 2015-2019 pour l’année 2018, pr�
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 61 -->
 
 <!-- tableau id=p061-t180 pages=61 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1791,7 +1736,6 @@ N.B. : le rappel du plan d’affaires du COM 2015-2019 pour l’année 2018, pr�
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PROGRAMME 844 -->
 
 # France Médias Monde
 
@@ -1809,7 +1753,6 @@ N.B. : le rappel du plan d’affaires du COM 2015-2019 pour l’année 2018, pr�
 <!-- /sommaire -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 France Médias Monde Programme n° 844 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1840,7 +1783,6 @@ La dotation prévue en 2018 pour France Médias Monde s’élève à 257,8 M€ 
 Le montant de la dotation définitive ayant été arrêté récemment, les prévisions budgétaires et les cibles des indicateurs pour 2018 seront précisées ultérieurement, dans le cadre de l’élaboration du budget 2018 de la société.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES France Médias Monde Programme n° 844 65 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1865,7 +1807,6 @@ Le montant de la dotation définitive ayant été arrêté récemment, les prév
 ### INDICATEUR 3.3 Résultat net
 
 <!-- p. 66 -->
-<!-- entete-page: 66 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1905,7 +1846,6 @@ Un des engagements du COM est de conserver une part importante des dépenses de 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 67 -->
 
 Précisions méthodologiques
 
@@ -1926,7 +1866,6 @@ La combinaison d’indicateurs relatifs à l’audience des différents médias 
 - Indicateur 2.2 : Les audiences linéaires et numériques détaillées par média. Cet indicateur est complété d’indicateurs de suivi permettant une analyse plus précise de l’évolution des audiences sur les zones géographiques stratégiques des antennes et sur le numérique. Ces indicateurs de suivi ne sont pas assortis d’objectifs mais permettent de mieux éclairer le Parlement.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### Volume de contacts pour France Médias Monde (2.1)
 
@@ -1955,7 +1894,6 @@ Notoriété de France 24 et RFI(2.2.3) Cet indicateur de contexte rend compte de
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 69 -->
 
 Précisions méthodologiques
 
@@ -2006,7 +1944,6 @@ La mesure des performances de FMM sur les environnements numériques s’appuie 
 - Les nombres d’abonnés aux comptes liés aux médias de la société.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 <!-- tableau id=p070-t134 pages=70 -->
 - **Titre** : Indicateur de suivi 2-2-1 : suivi des audiences par zone stratégique et par média
@@ -2048,7 +1985,6 @@ La mesure des performances de FMM sur les environnements numériques s’appuie 
 - La comptabilisation des volumes de consultation des programmes audio et vidéo sur les environnements propres aux médias de la société ainsi que sur les environnements tiers (sites partenaires, sites d’information, portail, sites hébergeurs de vidéos, blog réseaux sociaux…)
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 71 -->
 
 <!-- tableau id=p071-t138 pages=71 -->
 - **Titre** : Indicateur de suivi 2-2-3 : Evolution de la notoriété de France 24 et RFI
@@ -2094,7 +2030,6 @@ Chaque semaine, dans les pays où l’audience est mesurée (un tiers des pays c
 En 2016, France 24 a vu son audience croître en Afrique francophone et plus encore au Proche et Moyen-Orient, deux zones d’influence importantes pour la chaîne. En 2016, l’audience de France 24 progresse en Afrique francophone. Cette hausse a particulièrement été marquée à Madagascar où la chaîne gagne près de 700 000 téléspectateurs.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Sur l’ensemble du Maghreb, France 24 devient en 2016 la 1ère chaîne d’information internationale la plus regardée quotidiennement par les 15 ans et +, devançant dorénavant Al Jazeera. Le Proche et Moyen-Orient est la région où l’audience de France 24 connaît sa plus forte progression. Ceci est particulièrement vrai en Arabie Saoudite (+ 870 000 téléspectateurs) ou encore en Égypte.
 
@@ -2129,7 +2064,6 @@ Les niveaux de notoriété globale de RFI et de France 24 sont maintenus à des 
 Cet indicateur de notoriété est particulièrement sensible aux évolutions méthodologiques qui ont eu un impact sur les niveaux de notoriété observés pour l'ensemble des acteurs.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 73 -->
 
 Ainsi, pour les radios, en matière de notoriété entre 2015 et 2016, Africa n°1 a perdu 11 points, BBC 13 points et VOA 8 points. Côté TV, CNN international a perdu 12 points de notoriété entre 2015 et 2016, Euronews 11 points et Al Jazeera 9 points.
 
@@ -2170,7 +2104,6 @@ Mode de calcul :
 Conformément à la présentation adoptée dans le COM 2016 – 2020, les charges de personnel correspondent au périmètre des comptes comptables 64 (hors charges à payer sur litiges et départs négociés).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Tout comme pour les effectifs, les charges de personnel prennent en compte l'impact en masse salariale des développements de FMM connus au jour de la signature du COM et dont la pérennité est assurée à travers un financement via la CAP (participation de France 24 à la chaîne Franceinfo, environnements numériques), En revanche, l'impact en masse salariale et en effectifs des développements non financés par la CAP et non nécessairement pérennes (à l'instar du site Mashable France et du portail consacré aux migrants) n'est pas pris en compte.
 
@@ -2213,7 +2146,6 @@ En 2017, les effectifs devraient s’élever à 1856 ETP (hors projets non finan
 Après prise en compte de l’impact en effectifs des projets nouveaux non financés par la CAP (le site Mashable France pour 9 ETP et le portail migrants pour 9 ETP), les effectifs totaux de FMM devraient s’élever à 1874 ETP.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 75 -->
 
 ### INDICATEUR 3.2 Ressources propres
 
@@ -2256,7 +2188,6 @@ Pour 2018, les prévisions de ressources propres seront précisées à l’occas
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Précisions méthodologiques
 
@@ -2267,7 +2198,6 @@ Source des données : comptes sociaux et prévisions budgétaires de FMM
 France Médias Monde a réalisé en 2016, et ceci pour la cinquième année consécutive, un résultat net à l’équilibre. La capacité de la société à présenter un résultat net à l’équilibre en 2018 sera précisée lors de la définition du budget 2018 de la société, qui sera soumis à l’approbation de son conseil d’administration en décembre 2017.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Médias Monde Programme n° 844 77 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2292,7 +2222,6 @@ France Médias Monde a réalisé en 2016, et ceci pour la cinquième année cons
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 France Médias Monde Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2315,7 +2244,6 @@ France Médias Monde a réalisé en 2016, et ceci pour la cinquième année cons
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Médias Monde Programme n° 844 79 -->
 
 <!-- tableau id=p079-t237 pages=79 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2328,7 +2256,6 @@ France Médias Monde a réalisé en 2016, et ceci pour la cinquième année cons
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2342,7 +2269,6 @@ France Médias Monde a réalisé en 2016, et ceci pour la cinquième année cons
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 81 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2401,7 +2327,6 @@ Totaux 263 162 750
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2439,7 +2364,6 @@ N.B. : le rappel du plan d’affaires du COM 2016-2020 pour l’année 2018, pr�
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 83 -->
 
 <!-- tableau id=p083-t182 pages=83 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2452,7 +2376,6 @@ N.B. : le rappel du plan d’affaires du COM 2016-2020 pour l’année 2018, pr�
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PROGRAMME 845 -->
 
 # Institut national de l'audiovisuel
 
@@ -2470,7 +2393,6 @@ N.B. : le rappel du plan d’affaires du COM 2016-2020 pour l’année 2018, pr�
 <!-- /sommaire -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Institut national de l'audiovisuel Programme n° 845 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2511,7 +2433,6 @@ Conformément à l’article 53 de la loi du 30 septembre 1986, un quatrième co
 - réaffirmer la mission patrimoniale de l’établissement : un plan de sauvegarde et de numérisation (PSN), lancé en 1999 pour conserver sous un format durablement exploitable ses fonds audiovisuels. Ce chantier, mené jusqu’à présent avec succès, est en voie d’achèvement. Le COM 2015-2019 prévoit que le PSN sera finalisé à 91 % en 2019 ;
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Institut national de l'audiovisuel Programme n° 845 87 -->
 
 - renforcer son ambition commerciale en diversifiant ses clients : afin de faire face au vieillissement des fonds sur lesquels l’Institut possède des droits et l’atonie du marché national, le COM prévoit que l’INA devra accentuer sa politique de prise de mandats commerciaux sur des fonds qui lui sont confiés afin d’enrichir son offre et développer son outil de commercialisation de ces fonds, la plate-forme INA Médias pro. L’INA vient par ailleurs de lancer sa plate-forme SVOD. Le renforcement de ces offres s’accompagnera de la recherche de nouveaux marchés, en région, auprès d’entreprises « hors médias » ou encore à l’international ;
 
@@ -2540,7 +2461,6 @@ Enfin, l’Institut participe au projet commun d’offre publique d’informatio
 ### INDICATEUR 3.2 Ressources propres
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2555,7 +2475,6 @@ Le présent objectif, qui correspond à la mission que l’INA s’est vu confie
 –Nombre de vidéos vues en ligne par le grand public : L’un des objectifs du COM 3 était de restituer au public, dans le respect des ayants-droits, les images et les sons qui constituent la mémoire collective de ces soixante dernières années. Cet objectif sera poursuivi dans le cadre du COM 4 pour la période 2015-2019. Au-delà de la mission patrimoniale de l’Institut fondée sur sa capacité à mettre à disposition des contenus numériques abondants et pour tenir compte des nouveaux modes d’accès aux contenus audiovisuels sur le numérique, l’INA s’est adapté et a développé la mise à disposition de ses contenus sur différentes plateformes. Aujourd’hui, l’offre de l’INA se décline sur tous les écrans, sur les plateformes vidéo, sur les réseaux sociaux, sur de nombreux sites internet partenaires et sous la forme de services proposés par les principaux fournisseurs d’accès. Cette nouvelle orientation stratégique a permis à l’INA d’atteindre de nouveaux publics et de se positionner sur des réseaux en devenir tels que les réseaux sociaux - l’un des enjeux majeurs du COM 4 est en effet de favoriser un accès facilité et augmenté aux contenus de l’INA, notamment à travers des propositions adaptées aux nouveaux usages numériques. À ce titre, la participation de l’institut à la chaîne d’information continue franceinfo: permet d’accroître la visibilité des contenus à disposition de l’INA, à la fois sur la télévision, mais surtout sur les environnements numériques. Il apparaît donc aujourd’hui pertinent de fonder l’indicateur de performance de valorisation des archives auprès du grand public sur le nombre de vidéos réellement vues sur l’ensemble des plateformes consultées.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 89 -->
 
 ### INDICATEUR 1.1 Part des fonds menacés de dégradation sauvegardée en numérique
 
@@ -2602,7 +2521,6 @@ Source des données : Les différentes sources de données sont :
 - pour les vidéos des plateformes externes : les reporting fournis par chacune de ces plateformes
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2635,7 +2553,6 @@ Ce taux d’insertion professionnelle des diplômés d'Ina sup permet d’appré
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 91 -->
 
 Précisions méthodologiques
 
@@ -2674,7 +2591,6 @@ L’Institut s’est engagé à poursuivre son effort de maîtrise de la masse s
 L’effort de maîtrise engagé dans les trois précédents COM doit être poursuivi et consolidé. Des résultats pérennes ont déjà été obtenus notamment par un recours à des marchés publics performants ou le rattachement à des marchés de la Direction des achats de l’État.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### Ressources propres de l’INA
 
@@ -2727,7 +2643,6 @@ Pour 2018, les prévisions de masse salariale de l’INA s’établissent à 67,
 La baisse des effectifs permanents au 31/12/2016 s’explique par une hausse conjoncturelle des départs en retraite et de départs qui n’ont été remplacés qu’en courant d’année 2017, d’où le retour à un effectif permanent plus important en 2017. La hausse de la valeur des effectifs en fin d’année 2016 en CDD s’explique notamment par un recours temporaire à des formateurs extérieurs, et d’autre part à des renforts pris dans le cadre de surcroît d’activité et d’absences de longue durée, qui se renouvelleront en 2017 d’après les prévisions budgétaires.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 93 -->
 
 L’INA veille sur la période du COM 2015-2019 à maintenir sa masse salariale en deçà de 67,5 M€ et ajuste en conséquence le nombre d’ETP ainsi que les autres facteurs d’évolution de la masse salariale.
 
@@ -2769,7 +2684,6 @@ Ainsi, selon ces hypothèses, l’Institut anticipe une amélioration progressiv
 6Le chiffre d’affaires issu de la formation présenté dans le tableau ne correspond pas à l’intégralité du chiffre d’affaires de la Direction déléguée à l’enseignement et la formation continue (DDEFC) qui est complété par des recettes liées à des missions d’expertise et de conseil portées par cette direction.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2794,7 +2708,6 @@ Ainsi, selon ces hypothèses, l’Institut anticipe une amélioration progressiv
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Institut national de l'audiovisuel Programme n° 845 95 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2817,7 +2730,6 @@ Ainsi, selon ces hypothèses, l’Institut anticipe une amélioration progressiv
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p096-t237 pages=96 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2830,7 +2742,6 @@ Ainsi, selon ces hypothèses, l’Institut anticipe une amélioration progressiv
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Institut national de l'audiovisuel Programme n° 845 97 -->
 
 ### DÉPENSES FISCALES7
 
@@ -2853,7 +2764,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^8]: 8 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2867,7 +2777,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 99 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2926,7 +2835,6 @@ Totaux 90 411 142
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2954,7 +2862,6 @@ Dès lors que le PSN est en voie d’achèvement, l’Institut doit affirmer son
 Ces nouvelles offres seront rendues accessibles de manière renouvelée, augmentée et simplifiée à partir d’un Hub, grand site-carrefour auquel seront arrimées toutes les propositions de l’établissement, pour tous ses publics (professionnels, chercheurs, institutions, en France comme à l’étranger, grand public) et qui sera construit avant la fin du COM4 pour incarner la transformation numérique de l’Institut. Après une année 2016 marquée par une réorganisation de ces structures, l’année 2017 a vu l’accélération de la réalisation de ce projet stratégique avec le recours à une assistance à maîtrise d’ouvrage pour accompagner l’Institut dans la définition des besoins, la rédaction des accords-cadres nécessaires et l’accompagnement du Comité de pilotage et des collaborateurs de l’Ina. Ces accords-cadres déboucheront en 2018 sur la passation des marchés subséquents qui marqueront la réalisation effective du projet et sa concrétisation au travers des différents domaines concernés.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 101 -->
 
 Le mouvement d’adaptation des propositions de l’Institut aux nouveaux usages numériques a déjà commencé : en témoignent le lancement, en octobre 2015, d’Ina PREMIUM, première offre de SVOD de l’audiovisuel public et la contribution de l’Ina dès son lancement en 2016 à la chaîne d’information du service public pour laquelle l’Institut produit quotidiennement 3 modules d’archives ou de data multi-diffusés et disponibles en ligne. Ces programmes - 62’30’’ par semaine - permettent, grâce au recours aux images d’archives, d’éclairer l’événement présent, de le mettre en perspective avec le passé comme avec l’avenir, dans une démarche qui répond pleinement aux objectifs du COM4 : renforcement des missions d’éducation à l’image et aux médias, mise en valeur des collections de l’Ina sous de nouvelles formes, enrichissement de l’offre de contenus audiovisuels et web destinés au grand public, affirmation de la place des archives à l’heure du numérique et des médias sociaux. Le 4 septembre 2017, l’Ina a vu le succès de cette démarche stratégique récompensé par le Prix CB News 2017 de la « Meilleure stratégie social média ».
 
@@ -2977,7 +2884,6 @@ Ce projet, inscrit dans le contrat d’objectifs et de moyens 2015-2019, a débu
 N.B. : le tableau budgétaire ci-dessous présente un historique des comptes de l’INA, le budget 2018 sera adopté ultérieurement par les instances de gouvernance de l’Institut en tenant compte des arbitrages budgétaires pour 2018.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p102-t143 pages=102 -->
 - **Titre** : COMPTES de RESULTATS REALISES ET PREVISIONNELS
@@ -3014,7 +2920,6 @@ L’objectif premier est de maintenir le compte de résultat à l’équilibre e
 Il s’agit aussi d’investir dans les domaines d’activités (productions, formations, outils numériques) qui permettront ensuite d’obtenir des ressources propres supplémentaires, en France et à l’étranger.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 103 -->
 
 #### 1/ Les produits d’exploitation :
 
@@ -3059,7 +2964,6 @@ Le volume des investissements est consolidé à hauteur de 19,35 M€ en 2018, d
 La dotation d’investissement contribue intégralement au financement des investissements nécessaires à la rénovation du système informatique dédié à la numérisation, à la poursuite du plan de sauvegarde numérique des fonds audiovisuels et le développement de son système documentaire. Les autres investissements du domaine informatique représentent 10,8 M€ pour l’année 2018 et concernent essentiellement le renforcement des capacités techniques, la sécurisation des données numériques et la poursuite des grands projets actuels (Inamédiapro, SIRH, Offre grand public, plan de capitalisation juridique,…). Parallèlement l’Ina assurera la mise en œuvre de l’outil « Hub » destiné à porter la nouvelle stratégie digitale de l’établissement telle que définie dans son projet d’entreprise.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 4/ Le projet immobilier
 
@@ -3086,7 +2990,6 @@ Les locaux loués actuellement pour le site de « Bry3 » seront abandonnés dè
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PROGRAMME 847 -->
 
 # TV5 Monde
 
@@ -3104,7 +3007,6 @@ Les locaux loués actuellement pour le site de « Bry3 » seront abandonnés dè
 <!-- /sommaire -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 TV5 Monde Programme n° 847 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3131,7 +3033,6 @@ Le programme 847,créé lors du PLF 2015, a pour objet l’intégralité du fina
 ### INDICATEUR 3.2 Maîtrise des charges
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 107 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3180,7 +3081,6 @@ Parallèlement à la poursuite du développement éditorial en faveur de la cult
 - Après le lancement de la chaîne pour enfants de 4 à 12 ans Tivi5Monde aux Etats-Unis, puis en Afrique en 2016, le lancement de la chaîne consacrée à l’art de vivre à la française, TV5Monde Style HD, sur ces deux régions.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Dans le même temps, TV5 Monde a poursuivi la production de ses émissions culturelles (« 300 Millions de critiques », notamment), de son journal francophone (« 64’, le Monde en Français »), a couvert les élections en France, en Afrique, en Allemagne, diffusé les « Jeux de la Francophonie » , les principaux festivals culturels, contribué aux « Trophées du cinéma francophone », tout en accentuant sa politique de pré-achats d’œuvres françaises et africaines et le sous-titrage de ses programmes en 14 langues. Dès lors, les coûts de grille (incluant dépenses de programmes et dépenses techniques de fabrication) devraient progresser de 2,9 % entre 2016 et la prévision 2017 actualisée, tandis que le total des charges d’exploitation progresse de 1,8 %, faisant ainsi évoluer l’indicateur des dépenses de programmes de 67,7 % en 2016 à 68,4 % en prévision 2017. Les prévisions 2018 ne pourront être qu’indicatives, TV5 Monde n’étant pas en mesure d’anticiper les moyens financiers en provenance de ses différents gouvernements bailleurs de fonds, qui ne seront annoncés, pour l’année 2018, qu’à la réunion des hauts fonctionnaires du 24 novembre 2017. Il est prévu dans le cadre du PLF 2018 une réduction de la dotation allouée par la France à TV5 Monde de 1,0 M€, après une progression en 2017 (la dotation française étant pour 2017 en avance de 1,4 M€ par rapport à la dotation exigée sur la base des modalités de répartition des dotations convenues entre les différents gouvernements bailleurs de fonds). Le départ de Canal France International (CFI) des locaux de TV5 Monde suite au rapprochement avec France Médias Monde générera par ailleurs un surcoût lié à des charges qui étaient auparavant partagées avec CFI. Ces surcoûts sont estimés à 0,5 M€ en 2018, et 0,6 M€ à compter de 2019. Ces éléments expliquent la diminution relative de la part des dépenses de programme dans les charges d’exploitation totales de TV5 Monde en 2018. La cible 2020 pour la part des dépenses de programmes dépendra des capacités budgétaires de TV5 Monde à cet horizon et des priorités qui seront définies dans le cadre de la mise en œuvre de son plan stratégique 2017-2020.
 
@@ -3199,7 +3099,6 @@ Pour compléter les résultats de ces indicateurs très localisés, une synthès
 Cet indicateur de contexte rend compte de la notoriété de TV5 Monde dans certaines de ses zones de diffusion. Les chiffres concernés sont fournis par TNS-Sofres sur la base d’un échantillon représentatif de la population de 15 ans et plus pour Africascope et sur la base d’un échantillon cadres / dirigeants élargi pour Maghreboscope.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 109 -->
 
 ### AUDIENCE DES OFFRES NUMERIQUES
 
@@ -3233,7 +3132,6 @@ S’agissant des chiffres de 2015, la différence avec ceux qui apparaissent dan
 Chaîne mondiale présente sur plus de 200 pays et territoires, TV5 Monde ne peut mesurer ses audiences sur 100 % de sa distribution. En conséquence, elle concentre ses études sur les marchés qui représentent un intérêt stratégique majeur pour la francophonie. Au total 24 pays sont pris en compte pour le calcul des audiences, sur la base d’un historique de 3 années d’études. Les données sont d’échelle nationale, telles que publiées par les instituts, sauf pour l’Afrique où les résultats des capitales sont projetés aux populations urbaines de chaque pays afin d’obtenir des audiences nationales sur la cible 15 ans et +, dans ce cas limitées uniquement aux villes. En  2016 les périodes de mesure des audiences dans Africascope sont passées de 6 à 12 semaines, avec des tailles d’échantillon doublées sur les villes étudiées. La somme des 24 pays couvrant la période 2014-2016 donne une audience globale mesurée de 41,60 millions de téléspectateurs. Sur un an, le volume de téléspectateurs progresse de 1,4M à périmètre égal, soit une croissance de 3,4 %. Actuellement la chaîne ne dispose pas de mesures d’audience en Amérique latine, aux États-Unis, sur la zone Pacifique, ni en Afrique non francophone. Sources des données Europe – Eurodata TV Afrique – Kantar TNS Africascope ; études adhoc Afrique du Nord / PMO – Kantar TNS Maghreboscope ; Ipsos Lebanon Asie – Gallup ; TAM India
 
 <!-- p. 110 -->
-<!-- entete-page: 110 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 <!-- tableau id=p110-t128 pages=110 -->
 - **Titre** : Indicateur de suivi 2-1-1 : notoriété totale
@@ -3269,7 +3167,6 @@ La croissance des audiences pourrait toutefois ralentir en 2017-2018 sous l’ef
 En Côte d’Ivoire notamment, marché fortement câblé et donc ouvert aux nouvelles offres de programmes, le public a immédiatement adopté la nouvelle chaîne de séries latino-américaines Novelas TV, lancée en 2015 et qui figure déjà dans le Top 3 des chaînes satellitaires les plus consommées à Abidjan, avec une part d’audience de 6 % gagnée aux dépens des télévisions locales et d’autres acteurs historiques, dont TV5 Monde. Le lancement de la TNT prévu pour 2018-2020 et qui comprendra une quinzaine de chaînes gratuites, dont plusieurs antennes locales nouvellement créées, risque également d’accentuer la pression sur les audiences de TV5 Monde en Côte d’Ivoire dans un proche avenir.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 111 -->
 
 La chaîne est également confrontée à la concurrence en RDC, où elle dispose pourtant de deux émetteurs hertziens. Si le pays reste encore en retard par rapport aux autres marchés africains pour la réception des chaînes satellitaires, le taux de pénétration des décodeurs amorce un rattrapage passant de 33 % à 37 % entre 2015 et 2016. La prédominance de TV5 Monde dans le paysage audiovisuel local risque donc d’être fragilisée à moyen terme par l’essor des offres de télévision payante via satellite ou TNT, compte tenu du large éventail de chaînes attractives qu’elles permettent de regarder.
 
@@ -3290,7 +3187,6 @@ En France, l’audience cumulée hebdomadaire affiche une baisse annuelle de 5,7
 Les prévisions pour 2017-2018 sur ce bassin d’audience sont prudentes, compte tenu notamment de l’impact des différentes campagnes électorales qui s’y sont déroulées au premier semestre, d’où une prévision de stabilité.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 MAGHREB
 
@@ -3324,7 +3220,6 @@ L’indicateur « consommation de contenus délinéarisés » correspond au nomb
 Source des données : Digital Analytix de ComScore.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 113 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3353,7 +3248,6 @@ TV5 Monde a pour objectif d’accroître le niveau de ses ressources propres pou
 Part des « ressources propres élargies » Les financements belges, suisses, canadiens et québécois ont été intégrés aux ressources propres de TV5 Monde dans cet indicateur de suivi, afin de déterminer la part des ressources ne faisant pas appel à la ressource publique française.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### Maîtrise des charges et des effectifs
 
@@ -3400,7 +3294,6 @@ Les ressources propres développées par TV5 Monde sont généralement constitu�
 Après une progression extrêmement significative des ressources propres entre 2015 et 2016 (+ 7,0 %), dont une partie revêtait un caractère atypique (versement du Sénégal lors du lancement de la chaîne pour enfants en Afrique, pic de recettes publicitaires en Afrique au moment de la diffusion des Jeux Olympiques de Rio), celles-ci devraient, en 2017, retrouver le niveau de 2015, s’agissant des recettes publicitaires, et se stabiliser, s’agissant des recettes de distribution. La prévision d’une stabilité des ressources propres en 2018 est particulièrement ambitieuse au vu du contexte international actuel sur les marchés de la distribution et de la publicité.Les principaux territoires de collecte de recettes publicitaires demeurent la France et l’Afrique. Cependant la concurrence croissante en Afrique, du fait de la multiplication des chaînes locales et internationales, et la propension des annonceurs en France à concentrer leurs investissements sur les chaînes de la TNT rendent les perspectives d’évolution des recettes publicitaires très incertaines.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 115 -->
 
 Dans un contexte économique mondial néanmoins difficile, TV5 Monde mène une stratégie de développement des recettes de distribution, plus résilientes à la conjoncture économique. Toutefois les contrats de distribution payante sont signés pour des périodes de plus en plus courtes et peuvent être remis en cause à tout moment par les opérateurs commerciaux, sollicités par des diffuseurs prêts à payer pour obtenir une place dans les offres, alors que TV5 Monde non seulement ne paye pas pour être distribuée, mais réclame une rémunération dès lors qu’elle est reprise dans des offres « à la carte ». Cette politique de TV5 Monde s’applique également à la distribution dans les hôtels. Cette stratégie est d’autant plus ambitieuse que la chaîne subit la concurrence déloyale d‘offres pirates qui commercialisent, en toute illégalité et sans rémunérer les détenteurs de droits, toute l’offre TNT française gratuite et payante, dans de nombreux pays et notamment aux USA, qui représente encore un des principaux territoires de perception de recettes d’abonnement. Aux États-Unis, TV5 Monde, soutenue par France Télévisions, a lancé des actions judiciaires contre ces pratiques. Une autre cause d’érosion des recettes de distribution est la proportion grandissante des publics qui ne consomment plus les programmes que sur Internet. TV5 Monde essaie de compenser ses pertes d’abonnés traditionnels en négociant sa présence dans les offres OTT des opérateurs, comme Sling aux États-Unis.
 
@@ -3438,7 +3331,6 @@ Source des données : TV5 Monde
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 Précisions complémentaires :
 
@@ -3469,7 +3361,6 @@ Toutefois, si l’impact est réduit en 2017 (environ 0,07 M€), il sera plus c
 Ce surcoût est évalué à un peu plus de 0,5 M€ en 2018 et devrait avoisiner les 0,6 M€ en année pleine 2019.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 847 TV5 Monde 117 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3494,7 +3385,6 @@ Ce surcoût est évalué à un peu plus de 0,5 M€ en 2018 et devrait avoisiner
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 TV5 Monde Programme n° 847 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3517,7 +3407,6 @@ Ce surcoût est évalué à un peu plus de 0,5 M€ en 2018 et devrait avoisiner
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 847 TV5 Monde 119 -->
 
 <!-- tableau id=p119-t237 pages=119 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3530,7 +3419,6 @@ Ce surcoût est évalué à un peu plus de 0,5 M€ en 2018 et devrait avoisiner
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3544,7 +3432,6 @@ Ce surcoût est évalué à un peu plus de 0,5 M€ en 2018 et devrait avoisiner
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 121 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3603,7 +3490,6 @@ Totaux 78 974 350
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3633,7 +3519,6 @@ TV5 Monde doit, en 2018, absorber les glissements et indexations contractuelles,
 - l’achèvement de la refonte du site « Apprendre et Enseigner avec TV5 Monde » et le lancement de la nouvelle application « Apprendre le français» ;
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 123 -->
 
 - l’élargissement des cibles d’études d’audience en Afrique (jeunesse, nouveaux pays) ;
 
@@ -3644,7 +3529,6 @@ TV5 Monde doit, en 2018, absorber les glissements et indexations contractuelles,
 L’équilibre du compte de résultat prévisionnel 2018 repose, à ce stade, sur un maintien des contributions des partenaires francophones (qui ne seront communiquées que lors de la réunion multilatérale des hauts fonctionnaires de TV5 Monde le 24 novembre 2017) et sur une augmentation de 2,4 % des ressources propres, notamment de distribution.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p124-t156 pages=124 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

@@ -36,7 +36,6 @@ Tous les résultats sont arrondis à une décimale (la plus proche) dans le corp
 #### (
 
 <!-- p. 2 -->
-<!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
 
 # Sommaire
 
@@ -60,7 +59,6 @@ Tous les résultats sont arrondis à une décimale (la plus proche) dans le corp
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
 
 # 1. Contexte et rappel des dispositifs
 
@@ -79,7 +77,6 @@ La CRE évalue par la présente délibération les charges de service public de 
 En application de l’article 225 de la loi de finances pour 2024, les pertes de recettes constatées supportées par les fournisseurs d’électricité au titre du mécanisme d’amortisseur électricité pour l’année 2024 seront réestimées en fin d’année 2025. Les fournisseurs d’électricité transmettront à la CRE, avant le 30 septembre 2025, une déclaration mise à jour de pertes de recettes constatées au titre des amortisseurs 2024. La CRE prendra prochainement une délibération de cadrage de ladite déclaration. Ces déclarations feront l’objet d’une réévaluation par la CRE, au plus tard le 15 décembre 2025, du montant des charges à compenser pour l’année 2025. Il s’agira de la dernière mise à jour du montant des charges à compenser à ce titre.
 
 <!-- p. 4 -->
-<!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
 
 # 2. Charges liées au bouclier tarifaire gaz
 
@@ -112,7 +109,6 @@ Les pertes de recettes sur les parts variables sont calculées par application d
 -Les TRV théoriques et gelés d’ENGIE, sauf pour le cas suivant ;
 
 <!-- p. 5 -->
-<!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
 
 -Les TRV théoriques et gelés de chaque ELD concernée, pour les offres aux TRV ELD et indexées sur les TRV ELD.
 
@@ -159,7 +155,6 @@ Les pertes de recettes sur les parts variables sont calculées par application d
 <!-- /tableau -->
 
 <!-- p. 6 -->
-<!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
 
 L’exercice d’évaluation des pertes réalisées au titre de 2023 prend en compte l’application des trois contraintes prévues par la loi de finances pour 2023 pour les boucliers tarifaires :
 
@@ -186,7 +181,6 @@ La déclaration au guichet du 31 mars 2025, de reliquats au titre du bouclier ga
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
 
 # 3. Charges liées aux boucliers tarifaires électricité et amortisseurs électricité
 
@@ -221,7 +215,6 @@ Dans sa délibération n°2024-139 du 11 juillet 2024, la CRE a évalué le mont
 [^1]: 1 Dont 9,9 M€ évalués au titre de la période janvier-avril au sein de la délibération n°2024-60 du 21 mars 2024.
 
 <!-- p. 8 -->
-<!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
 
 -- 930 M€ au titre du montant redevable au titre du bouclier tarifaire 2022.
 
@@ -264,7 +257,6 @@ L’exercice d’évaluation des pertes réalisées au titre du bouclier électr
 -La deuxième contrainte, visant à contrôler que les pertes compensées correspondent à des montants répercutés par les fournisseurs via leurs prix réduits, et n’excèdent pas le montant nécessaire pour ramener l’intégralité des offres du fournisseur au prix de l’énergie des TRV gelés ;
 
 <!-- p. 9 -->
-<!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
 
 -La troisième contrainte, visant à contrôler que les pertes de recettes des fournisseurs sont compensées « dans la limite de la couverture des coûts d'approvisionnement effectivement supportés ».
 
@@ -289,7 +281,6 @@ Au total, les retraitements de la CRE par rapport aux déclarations des fourniss
 La déclaration au guichet du 31 mars 2025, de reliquats bouclier électricité 2023 par 4 fournisseurs implique la réévaluation par la CRE des charges 2023 au titre du bouclier tarifaire électricité à 19 212,5 M€ dont 18 189,4 M€ pour le bouclier tarifaire électricité hors tarif de cession et 1 023,1 M€ pour le tarif de cession, soit -3,4 M€ (-0,02 %) par rapport à la délibération n°2024-216. A noter que l’évaluation seule du tarif de cession n’est pas concernée par l’évolution.
 
 <!-- p. 10 -->
-<!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
 
 ## 3.3. Calcul des montants redevables en 2023 au titre du bouclier tarifaire 2022
 
@@ -329,7 +320,6 @@ La CRE a procédé à un retraitement de 28,8 M€ au titre de la contrainte 3 d
 Le montant des pertes de recettes constatées des fournisseurs au titre des amortisseurs 2023 est évalué dans la présente délibération à 1 994,8 M€, soit +28,0 M€ (+1 %) par rapport à la délibération n°2024-216.
 
 <!-- p. 11 -->
-<!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
 
 ## 3.5. Synthèse des charges constatées au titre des dispositifs électricité 2023 par opérateur
 
@@ -343,12 +333,10 @@ Le montant des pertes de recettes constatées des fournisseurs au titre du boucl
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
 
 Total 20 278 566 812 19 212 538 081 928 775 386 1 994 804 116
 
 <!-- p. 14 -->
-<!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
 
 ## 3.6. Calcul des charges constatées au titre de 2024 – amortisseurs électricité
 
@@ -369,7 +357,6 @@ Liste et détail des charges par opérateur :
 ### Nom opérateur Pertes constatées au titre des amortisseurs 2024 (€)
 
 <!-- p. 15 -->
-<!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
 
 Total 149 216 829,97
 

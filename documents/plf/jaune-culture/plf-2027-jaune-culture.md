@@ -29,7 +29,6 @@ errata: []
 # 2027
 
 <!-- p. 3 -->
-<!-- entete-page: R E P U B L I Q U E F R A N Ç A I S E -->
 
 # Table des matières
 

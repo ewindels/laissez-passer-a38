@@ -50,7 +50,6 @@ Député.
 Voir les numéros : 1906, 1996 (annexe : 46).
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
   - SOMMAIRE ___ Pages AVANT-PROPOS .......................................................................................................... — p. 5
@@ -71,7 +70,6 @@ Voir les numéros : 1906, 1996 (annexe : 46).
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 <!-- sommaire -->
   - II. UNE MONTÉE EN CHARGE PROGRESSIVE DE FRANCE TRAVAIL QUI DOIT DÉSORMAIS ÊTRE CONSOLIDÉE ............................................................... — p. 30
@@ -88,7 +86,6 @@ Voir les numéros : 1906, 1996 (annexe : 46).
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 # AVANT-PROPOS
 
@@ -103,7 +100,6 @@ Le rapporteur pour avis a précisément souhaité dresser, dans la seconde parti
 Bien que le recul manque pour tirer des conclusions générales et définitives, il apparaît que la réforme structurelle du service public de l’emploi connaît de premiers résultats très prometteurs, notamment en termes de retour à l’emploi et de satisfaction des demandeurs d’emploi les plus fragiles et éloignés du marché du travail. Dans ce contexte, la nouvelle gouvernance du service public permet de mieux saisir les besoins au plus près du terrain. L’opérateur France Travail s’est, quant à lui, véritablement mis en ordre de bataille pour assurer les nombreuses missions qui lui ont été confiées ; il serait regrettable que ses moyens humains et financiers ne soient pas maintenus en 2026.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 # PREMIÈRE PARTIE : LA MISSION TRAVAIL, EMPLOI ET ADMINISTRATION DES MINISTÈRES SOCIAUX CONTRIBUE À L’EFFORT DE LA NATION
 
@@ -124,7 +120,6 @@ Enfin, le programme 155 Soutien des ministères sociaux, voit ses autorisations 
 (1) Créé par la loi n° 2023-1196 du 18 décembre 2023 pour le plein emploi.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 <!-- tableau id=p008-t100 pages=8 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS DE LA MISSION TRAVAIL ET EMPLOI PAR PROGRAMME
@@ -152,7 +147,6 @@ Les autorisations d’engagement du programme 102 sont en baisse de 856,6 millio
 - L’action 1 Indemnisation des demandeurs d’emploi, qui a pour objet de financer les allocations versées aux demandeurs d’emploi et intégralement financées par l’État, est en hausse de 14,70 % pour des raisons conjoncturelles. Comme l’ensemble des prestations sociales, ces allocations ne sont pas revalorisées en 2026.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 - L’action 2 Structures de mise en œuvre de la politique de l’emploi est en recule de 14,03 % en autorisations d’engagement et de 7,58 % en crédits de paiement.
 
@@ -167,7 +161,6 @@ Le rapporteur se félicite que la sous-action porte les sommes allouées aux mai
 Enfin, la sous-action comprend les crédits dévolus aux missions locales qui reçoivent, par rapport à la loi de finances initiale pour 2025, un financement à la fois moindre en autorisations d’engagement et accru en crédits de paiement (520,8 millions d’euros contre 598,5 et 535,4 millions d’euros contre 492 respectivement). Cette évolution préoccupe les acteurs, dont l’Union nationale des missions locales confrontée à un recul de son enveloppe de 13 % alors que le nombre de jeunes gens accompagnés a augmenté de 8 % en 2025. Ces moyens sont nécessaires à l’inscription à France Travail de ces jeunes gens en recherche d’emploi qui les sollicitent, depuis le 1er janvier 2025, dans le cadre du nouveau contrat d’engagement. L’accompagnement prend soit la forme d’un Parcours contractualisé d’accompagnement vers l’emploi et l’autonomie, soit celle d’un contrat d’engagement jeune.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 - La sous-action 2 Financement des organismes supports de la politique de l’emploi connaît des autorisations d’engagement et des crédits de paiement en diminution de 34,98 %, notamment en raison de la réduction de la subvention à l’Agence de services et de paiement par rapport à l’exercice 2025 du fait de la mobilisation de trésorerie excédentaire de l’Agence.
 
@@ -180,7 +173,6 @@ Enfin, la sous-action comprend les crédits dévolus aux missions locales qui re
 (1) Le collectif réunit Chantier École, Coorace, Emmaüs France, la Fédération des acteurs de la solidarité, la fédération des entreprises d’insertion, le Mouvement des Régies, Réseau Cocagne, les Restos du Cœur, Tissons la Solidarité et l’Union nationale des associations intermédiaires.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 Il contribuera ainsi au meilleur ciblage vers les personnes les plus éloignées du marché du travail en lien avec France Travail et les prescripteurs habilités, à la qualité accrue de l’accompagnement pendant le parcours, et à la sécurisation de la transition vers le marché du travail « classique » – par la formation à la levée des freins à la reprise d’un emploi, le développement d’activité de médiation à l’entreprise par les structures d’insertion par l’activité économique, la mobilisation de l’action de formation en situation de travail ou encore de la période de mise en situation en milieu professionnel.
 
@@ -211,7 +203,6 @@ Depuis 2022, les résultats de l’insertion par l’activité économique en te
 - La sous-action 4, relative à l’inclusion dans l’emploi des personnes en situation de handicap, est en recul de 159,6 millions d’euros en autorisations d’engagement et 75,6 millions d’euros en crédits de paiement par rapport à la loi de finances initiale pour 2025. La quasi-totalité des crédits ouverts sont destinés au financement de l’aide au poste dans les entreprises adaptées (431,6 millions (1) Réponse au questionnaire budgétaire.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 d’euros en autorisations d’engagement et 427,8 millions d’euros en crédits de paiement). Ces montants sont par ailleurs complétés par une contribution de l’Association de gestion du fonds pour l’insertion des personnes handicapées (Agefiph) de 50 millions d’euros en autorisations d’engagement et en crédits de paiement.
 
@@ -226,7 +217,6 @@ Mis en œuvre par les missions locales et par France Travail, le contrat d’eng
 (1) Rapport d’évaluation de la deuxième phase de l’expérimentation Territoires zéro chômeur de longue durée (TZCLD) : Vers une garantie d’emploi ?, remis par le comité scientifique présidé par M. Yannick L’Horty, 23 septembre 2025. (2) Ibid, p. 7.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 II.  LE PROGRAMME 103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L’EMPLOI
 
@@ -243,7 +233,6 @@ Ce programme connaît, comme l’an passé, une baisse significative de ses cré
 (1) Les entreprises de plus de 250 salariés doivent respecter l’une des deux conditions suivantes pour bénéficier de l’aide : atteindre au moins 5 % de contrats favorisant l’insertion professionnelle dans l’effectif salarié total annuel ou atteindre au moins 3 % d’alternants et avoir connu une progression de 10 % d’alternants au 31 décembre 2024, comparativement à l’effectif salarié annuel.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 Depuis la publication du décret n° 2025-174 du 22 février 2025 relatif à l’aide unique aux employeurs d’apprentis et à l’aide exceptionnelle aux employeurs d’apprentis, les modalités d’aide ont été réformées : 5 000 euros maximum pour les entreprises de moins de 250 salariés ; 2 000 euros maximum pour les entreprises de 250 salariés et plus, respectant un taux minimal de contrats favorisant l’insertion ; 6 000 euros maximum pour les entreprises recrutant un apprenti en situation de handicap quelle que soit leur taille.
 
@@ -254,7 +243,6 @@ Pour l’année 2026, le principe d’une aide financière aux employeurs est ma
 - La sous-action 4 Financement des contrats de professionnalisation dans le cadre d’une formation continue est en hausse de 16,96 % en autorisations d’engagement. Mais elle baisse drastiquement en crédits de paiement (– 83,80 %) après l’extinction au 1er mai 2024 de l’aide financière aux employeurs de salariés en contrat de professionnalisation qui s’élevait à 299 millions d’euros en (1) Voir amendement n° 2045.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 autorisations d’engagement et 269,13 millions d’euros en crédits de paiement en 2024. La dotation est uniquement destinée à l’aide « seniors » pour les contrats de professionnalisation.
 
@@ -273,7 +261,6 @@ Le volet régional du plan, les pactes régionaux d’investissement dans les co
 Toutefois, la sous-action 1 Activité partielle connaît une hausse de 42,03 % portant les crédits à 220 millions d’euros pour financer le nouveau dispositif d’activité partielle de longue durée « Rebond » (APLD-R).
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 Le dispositif d’activité partielle de longue durée « Rebond » (APLD-R)
 
@@ -292,7 +279,6 @@ La sous-action 4 Évaluation et certification des compétences finance les dispo
 En revanche, la sous-action 5 Formation des salariés connaît une baisse drastique de 92,59 % en autorisations d’engagement et 78,32 % en crédits de paiement du fait de l’extinction du Fonds national de l’Emploi – Formation (FNE-Formation). Quant au dispositif Transitions collectives, il sera refondu en 2026 à la suite de l’accord national interprofessionnel du 25 juin 2025 en faveur des transitions et reconversions professionnelles. Une dotation de 8 millions d’euros en autorisations d’engagement et 6,78 millions en crédits de paiement est prévue au titre des restes à payer sur le dispositif.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 - L’action 4 Financement des structures de la formation professionnelle et de l’emploi qui soutient les crédits de France compétences est en baisse de 26,27 % en autorisations d’engagement et 26,23 % en crédits de paiement. Alors que l’opérateur recevait une dotation de 1,35 milliard d’euros en 2024, la contribution de l’État a considérablement diminué en loi de finances initiale pour 2025 passant à 850 millions d’euros. Pour 2026, l’État soutiendra financièrement l’opérateur à hauteur de 613 millions d’euros, soit deux fois moins qu’il y a deux ans.
 
@@ -315,7 +301,6 @@ Cette action supportait également le dispositif des emplois francs supprimé au
 (1) DARES Analyses, « Les emplois francs incitent-ils à embaucher des personnes résidant dans un quartier prioritaire de la politique de la ville ? », Analyses n° 52, septembre 2023.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 III.  LE PROGRAMME 111 AMÉLIORATION DE LA QUALITÉ DE L’EMPLOI ET
 
@@ -338,7 +323,6 @@ Le programme 111 connaît des cycles dans ses besoins de crédits qui correspond
 - L’action 3 Dialogue social et démocratie sociale, qui traduit la contribution de l’État au dispositif de financement des organisations syndicales et patronales, accuse un recul de 18,07 % en autorisations d’engagement pour s’établir à 5 millions d’euros et de 8,83 % en crédits de paiement pour atteindre 41,2 millions d’euros. Cette baisse s’explique : l’année 2026 ne sera marquée par aucun événement majeur au titre de cette mesure des représentativités patronale et syndicale.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 IV.  LE PROGRAMME 155 SOUTIEN DES MINISTÈRES SOCIAUX
 
@@ -357,7 +341,6 @@ S’agissant des mesures de communication en hausse de 3,78 %, le Gouvernement i
 (1) Réponse au questionnaire budgétaire.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 # SECONDE PARTIE : LA LOI POUR LE PLEIN EMPLOI DU 18 DÉCEMBRE 2023, UN BILAN ENCOURAGEANT
 
@@ -380,7 +363,6 @@ Dans le cadre du service public de l’emploi, France Travail s’inscrit désor
 Pour accomplir leurs missions, les différents acteurs du réseau coordonnent l’exercice de leurs compétences et favorisent la complémentarité de leurs actions, afin d’assurer le suivi et la continuité des parcours d’insertion ainsi que la conduite des actions d’accompagnement socio-professionnel des bénéficiaires.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 À ce titre, ils mettent en œuvre :
 
@@ -399,7 +381,6 @@ Pour accomplir leurs missions, les différents acteurs du réseau coordonnent l�
 COMPOSITION DU COMITÉ NATIONAL POUR L’EMPLOI
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 Au niveau territorial, les comités territoriaux sont chargés de piloter, coordonner et adapter la mise en œuvre des orientations stratégiques arrêtées par le comité national et de réunir des conférences de financeurs pour l’insertion sociale et professionnelle. Les comités régionaux (CRPE), départementaux (CDPE) et locaux (CLPE) sont institués depuis le 1er juillet 2024.
 
@@ -420,7 +401,6 @@ Pour rappel, fin 2024, avant l’entrée en vigueur de la loi, seulement 40 % de
 (1) Données fournies par France Travail au rapporteur. (2) France Travail, communiqué de presse, 27 décembre 2024.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 L’intégration de nouveaux types de demandeurs d’emploi a conduit France Travail à la création de deux nouvelles catégories aux côtés de la typologie traditionnelle (A, B, C, D et E) : la catégorie F qui accueille les personnes en accompagnement social ; la catégorie G qui regroupe depuis le 1er janvier 2025 l’ensemble des bénéficiaires du revenu de solidarité active qui n’étaient pas inscrits à cette date. À terme, cette dernière catégorie ne concernera plus que les nouveaux demandeurs en attente d’orientation.
 
@@ -439,7 +419,6 @@ PARCOURS DES PUBLICS CONCERNÉS PAR L’INSCRIPTION SYSTÉMATIQUE À FRANCE TRAV
 - la création d’un « sac à dos numérique » offrant un suivi et une portabilité des aménagements effectués pour les travailleurs handicapés tout au long de leur parcours professionnel.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 - Enfin, la loi pour le plein emploi a instauré un contrat d’engagement s’inspirant des réussites du contrat d’engagement jeune. Son contenu est entièrement personnalisé. Sa préparation et sa signature se déroulent lors du premier entretien d’accompagnement pour les primo-inscrits, et lors d’un entretien de suivi pour les autres demandeurs d’emploi. Il est adapté à la situation et aux besoins de l’usager, et définit les actions à entreprendre. Il prend en compte la situation, les besoins, le projet professionnel et les éventuelles difficultés identifiées lors du diagnostic global. Il précise les démarches attendues de la personne accompagnée, mais aussi les moyens mis en œuvre par l’organisme référent. Y figurent le nom du conseiller dédié, les actions d’accompagnement mobilisables, les solutions possibles en matière de formation ou de levée de freins à l’emploi (mobilité, garde d’enfants, logement), ainsi que les modalités de suivi régulier.
 
@@ -456,7 +435,6 @@ La mise en place de l’accompagnement intensif, tel que défini par le Comité 
 (1) Données fournies par France Travail au rapporteur.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 en 2025. Au 31 août 2025, 70 % des demandeurs d’emploi inscrits pour la première fois en 2025 et suivis par France Travail avaient signé un contrat d’engagement (1).
 
@@ -485,7 +463,6 @@ La délégation générale à l’emploi et à la formation professionnelle a fo
 Seine-Saint-Denis, le Bas-Rhin, la Bretagne, le Val-de-Marne, la Somme, la Martinique, la Loire-Atlantique, la Meurthe-et-Moselle et La Réunion. (3) Données fournies par Départements de France au rapporteur.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 issues des études de la direction de l’animation, de la recherche, des études et des statistiques (Dares), fondées sur le suivi de cohortes :
 
@@ -510,7 +487,6 @@ Au total, 40 % des bénéficiaires ne perçoivent plus le revenu de solidarité 
 - En 2024, le délai entre l’inscription et le premier entretien d’accompagnement après orientation s’élevait à 67,6 jours. Depuis la mise en œuvre de la réforme en 2025, ce délai a été réduit à 39 jours (1). En avril 2025, le délai moyen entre l’orientation et la signature du contrat d’engagement s’établit à 16,4 jours pour une cible fixée à 30 jours. En outre, pour les demandeurs d’emploi déjà suivis par France Travail, le délai moyen entre l’orientation et le premier (1) Données fournies par France Travail au rapporteur.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 entretien d’accompagnement est de 22,9 jours en cumul depuis le début de l’année 2025 (1).
 
@@ -529,7 +505,6 @@ Ainsi, les personnes s’enregistrant en ligne auprès de France Travail sont or
 (1) Ibid. (2) Réponses de France Travail au questionnaire du rapporteur.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 <!-- tableau id=p029-t090 pages=29 -->
 - **Titre** : NOMBRE DE DIAGNOSTICS PAR OPÉRATEUR ENTRE JANVIER ET SEPTEMBRE 2025
@@ -558,7 +533,6 @@ Selon la délégation générale à l’emploi et à la formation professionnell
 (1) Ibid.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 II.  UNE MONTÉE EN CHARGE PROGRESSIVE DE FRANCE TRAVAIL QUI DOIT
 
@@ -585,7 +559,6 @@ L’État s’est fixé comme cible un total d’environ 350 comités locaux pou
 Travail : « Réussir la mise en place des comités locaux pour l’emploi », 15 novembre 2024. (2) Ibid.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 LA FEUILLE DE ROUTE DES COMITÉS LOCAUX POUR L’EMPLOI
 
@@ -602,7 +575,6 @@ Afin de favoriser la remobilisation du demandeur d’emploi et de préserver la 
 (1) Réponses de France Travail au questionnaire du rapporteur. (2) Inspections générales des affaires sociales et des finances, Recommandations pour la France, « Comparaison des services publics de l’emploi de différents pays européens », février 2022.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 SYNTHÈSE DU RÉGIME DE SANCTIONS APPLICABLES
 
@@ -622,7 +594,6 @@ SYNTHÈSE DU RÉGIME DE SANCTIONS APPLICABLES
 Dans le précédent système, une seule absence à un rendez-vous entraînait mécaniquement à une radiation, avec suppression définitive de l’allocation dans certains cas, pour une durée variable selon la nature du manquement. Désormais, une absence à un rendez-vous ne conduit plus systématiquement à un avertissement préalable à une radiation, ni à une sanction directe. Elle déclenche plutôt un contrôle de la recherche d’emploi, diligenté par des plateformes spécialisées. Ce contrôle est lancé après une ou deux absences, en fonction du type de rendez-vous concerné, et permet d’évaluer l’ensemble de la situation du demandeur d’emploi.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 - D’après les données fournies par France Travail, le taux de sanctions est passé de 35,7 % avant l’entrée en vigueur du décret à 47,4 %. Au total, un peu plus de 36 700 sanctions ont été prononcées, avec une durée moyenne en hausse passant de 1,4 à 1,8 mois (1).
 
@@ -649,7 +620,6 @@ Il s’agira, au cours d’une prochaine évaluation, de s’assurer que ces éc
 (1) Réponses de France Travail au questionnaire du rapporteur. (2) Ibid.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 B.  ENGAGÉ DANS UN PLAN D’EFFICIENCE, FRANCE TRAVAIL DOIT
 
@@ -692,7 +662,6 @@ Lors de son audition, le directeur général de France Travail, M. Thibault Guil
 (1) Ibid.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 - Dans un contexte budgétaire contraint pour atteindre les objectifs assignés, France Travail a élaboré un plan d’efficience afin de redéployer 3 700 équivalents temps plein d’ici à 2027 où ils seront le plus utiles, c’est-à-dire auprès du public, demandeurs d’emploi comme entreprises. Les efforts de l’opérateur sont ainsi concentrés sur les activités qui génèrent de la création d’emplois (renforcement de l’accompagnement intensif et prospection des entreprises) tout en réalisant des économies sur l’indemnisation à travers la lutte contre les comportements abusifs et le recouvrement des trop-perçus.
 
@@ -719,7 +688,6 @@ France Travail anticipe une dégradation de ce ratio en cas de baisse de ses eff
 (1) Réponses de France Travail au questionnaire du rapporteur.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 ÉVOLUTION DU RATIO DEMANDEURS D’EMPLOI PAR CONSEILLER ENTRE 2008 ET 2026
 
@@ -734,7 +702,6 @@ Le directeur général de l’Unedic, M. Christophe Valentie, a rappelé lors de
 - Dans ce contexte et au vu des efforts notables entrepris par l’opérateur pour accomplir ses missions tout en participant à l’effort budgétaire national, le rapporteur souhaite que les moyens attribués à France Travail soient maintenus en 2026. La baisse envisagée de 515 équivalents temps plein apparaît économiquement peu efficace et socialement risquée, d’autant plus que l’opérateur estime que la masse salariale étant assurée sur le budget alloué à France Travail, le plan d’efficience mis en œuvre suffit à contenir les dépenses sans réduire les effectifs. Une telle mesure pourrait même être contre-productive si elle conduisait à recourir à l’externalisation alors que l’internalisation permet de diviser les coûts par deux.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -753,7 +720,6 @@ Malgré ces baisses, le budget 2026 du programme 304 reste supérieur à la moye
 (1)  https://assnat.fr/m36GOy
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 Le budget préserve le financement du pacte des solidarités lancé en 2023, pour déployer des dispositifs comme le dédoublement des classes en réseaux d’éducation prioritaire, les cantines à 1 euro pour 200 000 élèves et les petits déjeuners pour 255 000 élèves. L’État honorera ses engagements auprès des départements – 90 millions d’euros – et des métropoles – 12,5 millions d’euros. Le programme « Mieux manger pour tous » conserve 80 millions d’euros, répartis entre l’amélioration de l’aide alimentaire au niveau national – 40 millions d’euros – et les initiatives locales innovantes – 40 millions.
 
@@ -768,7 +734,6 @@ L’apprentissage illustre parfaitement cette approche. Depuis 2017, cette fili�
 Je souhaite progresser rapidement sur trois chantiers prioritaires. Le premier concerne l’allocation sociale unifiée (ASU), projet que nous devons accélérer. Notre système de solidarité, bien que remarquable, manque en effet de lisibilité pour combattre efficacement la pauvreté. Il s’est complexifié par l’accumulation de dispositifs aux règles et objectifs différents, insuffisamment coordonnés. Par ailleurs, le travail doit être systématiquement valorisé, et il doit payer. Nous disposons déjà d’une base solide grâce aux nombreux travaux menés ces dernières années. Le
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 Gouvernement présentera très prochainement une méthodologie pour avancer collectivement sur cette réforme.
 
@@ -785,7 +750,6 @@ Le programme 379, temporaire, reverse à la sécurité sociale les crédits euro
 Les crédits de paiement du programme 204, consacré à la prévention, à la sécurité sanitaire et à l’offre de soins, atteignant près de 214 millions d’euros. Il vise à coordonner nos opérateurs pour renforcer l’efficacité préventive et sanitaire, notamment l’Institut national du cancer (Inca), engagé dans la stratégie 2021-2030, et l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail, porteuse de l’approche « Une seule santé ». Ce programme soutient également la recherche, renforce la gestion des crises sanitaires et porte une attention particulière aux outre-mer, avec notamment la construction de l’hôpital de Wallis et Futuna, symbole d’équité territoriale.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 Le programme 183 Protection maladie finance l’accès aux soins des plus vulnérables avec 1,2 milliard d’euros, couvrant le fonds d’indemnisation des victimes de l’amiante et l’aide médicale de l’État (AME). Cette dernière poursuit trois objectifs : humanitaire en garantissant l’accès aux soins essentiels pour les personnes précaires ; sanitaire en prévenant la propagation de maladies contagieuses ; budgétaire en évitant des hospitalisations tardives plus lourdes pour les patients et plus coûteuses pour la collectivité.
 
@@ -800,7 +764,6 @@ Les moyens du programme des 1000 premiers jours de l’enfant augmenteront de 50
 Mme Charlotte Parmentier-Lecocq, ministre déléguée auprès de la ministre de la santé, des familles, de l’autonomie et des personnes handicapées, chargée de l’autonomie et des personnes handicapées. Ce budget s’inscrit dans un contexte contraignant, avec une dette dépassant 115 % du produit intérieur brut en 2025 et des intérêts considérables. Conçu dans un esprit de responsabilité, il constitue, comme l’a souligné le Premier ministre dans sa déclaration du 14 octobre dernier, une proposition ouverte au débat parlementaire. Le Premier ministre ayant renoncé à user de l’article 49, alinéa 3, de la Constitution, le Parlement a donc pleinement la main sur ce budget.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 La progression du programme 157 Handicap et dépendance résulte principalement de l’augmentation de l’allocation aux adultes handicapés (AAH), qui représente 80 % de cette mission et a connu une hausse de plus de 60 % depuis 2017. Son montant actuel de 1 033 euros mensuels, en augmentation de 220 euros depuis 2017, bénéficie à 1,3 million de personnes. Rappelons que la déconjugalisation de cette allocation, votée il y a deux ans, a été mise en œuvre sans perte de revenus pour les foyers concernés.
 
@@ -819,7 +782,6 @@ La protection des majeurs demeure également prioritaire, avec une attention par
 Au-delà du PLF, le financement des politiques du handicap et de l’autonomie figure substantiellement dans le PLFSS. Ce budget augmentera de 1,5 milliard d’euros, permettant notamment de financer 50 000 solutions d’accompagnement et d’investir 100 millions supplémentaires dans l’habitat intermédiaire.
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 Mme Christine Le Nabour, rapporteure pour avis (Solidarité, insertion et égalité des changes), suppléant M. Didier Le Gac, rapporteur des crédits de la mission Travail, emploi et administration des ministères sociaux. La mission Solidarité, insertion et égalité des changes, dotée de 29,5 milliards d’euros, comprend principalement 14,6 milliards pour l’AAH et 9,3 milliards pour la prime d’activité, représentant plus de 80 % des crédits. Pour la première fois depuis 2017, les crédits de la mission diminuent d’environ 1 milliard d’euros, en raison de la stabilisation de la prime d’activité après plusieurs années de forte croissance. Les crédits de l’AAH continuent néanmoins d’augmenter de 1,7 %, confirmant la priorité accordée aux personnes en situation de handicap.
 
@@ -836,7 +798,6 @@ Je recommande d’agir plus efficacement sur la reconnaissance de la restriction
 Concernant la mission Travail, emploi et administration des ministères sociaux, les crédits, soit 17,4 milliards d’euros, reculent de près de 12 % par rapport à 2025, inquiétant fortement les acteurs du secteur. Les crédits des programmes
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 Accès et retour à l’emploi, en baisse de 11,3 %, et Accompagnement des mutations économiques, en baisse de 21,2 %, sont particulièrement affectés, malgré la priorité affichée du plein emploi. Les acteurs de terrain alertent : leurs missions s’élargissent, l’accompagnement s’intensifie, les situations individuelles se complexifient et les exigences d’efficience augmentent, alors même que leurs moyens diminuent drastiquement.
 
@@ -853,7 +814,6 @@ M. Christophe Bentz, rapporteur pour avis (Santé). Vu le contexte dans lequel l
 Les positions de chaque groupe politique sur l’AME sont connues. Le nôtre soutient l’esprit initial de ce dispositif, incarnant le devoir de protection nationale envers les Français, les étrangers en situation régulière mais aussi irrégulière. Nous estimons néanmoins que l’utilisation du panier de soins proposé, dont le coût est de 1,2 milliard d’euros, connaît des dérives.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 Nous déposerons des amendements, car de nombreux Français jugent certaines dépenses du panier de soins excessives, celui-ci s’étant trop élargi au fil des ans. Ma collègue Anchya Bamana, députée de Mayotte, avait déjà proposé des amendements similaires, malheureusement rejetés par le Gouvernement.
 
@@ -870,7 +830,6 @@ M. Jean-Pierre Farandou, ministre. Notre action s’inscrit dans un cadre contra
 Concernant la suppression de la prise en compte de l’AAH comme revenu professionnel dans le calcul de la prime d’activité, rappelons le système actuel : lorsqu’un bénéficiaire de l’AAH perçoit un revenu d’activité mensuel supérieur à 25 % du salaire minimum interprofessionnel de croissance (Smic), son allocation est intégralement assimilée à un revenu d’activité pour calculer sa prime. Cette dérogation très favorable, que nous souhaitons reconsidérer, traite comme un revenu d’activité ce qui devrait être considéré comme une prestation sociale. Cette assimilation de l’AAH à un revenu d’activité manque de cohérence, les autres prestations sociales étant intégralement comptabilisées dans les ressources. Par souci d’équité, cette exception a déjà été supprimée pour d’autres prestations –pensions d’invalidité, rentes accidents du travail – par la loi de finances pour 2018. De plus, le barème de l’AAH intègre déjà des abattements spécifiques favorisant l’emploi, créant ainsi un double avantage avec la prime d’activité. Notre proposition garantira l’absence de dégressivité des ressources quand les revenus d’activité augmentent. Nous restons néanmoins ouverts au débat parlementaire.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 S’agissant de l’insertion professionnelle, nous poursuivons une politique fortement soutenue, avec un budget 2026 de 1 milliard d’euros, en hausse de 60 % par rapport à 2017, où il s’élevait à 800 millions d’euros. Dans ce contexte d’économies nécessaires, nous procédons à un ajustement tout en maintenant un effort considérable.
 
@@ -887,7 +846,6 @@ Mme Stéphanie Rist, ministre. En tant que ministres, nous accompagnerons les d�
 Le rapport Évin-Stefanini confirme que l’AME constitue un dispositif sanitaire utile et globalement maîtrisé, tout en permettant des adaptations. Nous publierons deux décrets renforçant les exigences relatives aux pièces d’identité pour les demandes d’AME.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 La transparence concernant le panier de soins de l’AME, dont nous devons parler sans tabou, s’impose d’autant plus que celui-ci évolue régulièrement : privilège aux génériques depuis 2008, exclusion des médicaments à faible service médical rendu depuis 2015 et, depuis 2020, délai d’ancienneté de neuf mois pour les prestations non urgentes destinées aux majeurs, y compris pour l’obtention d’un bon de transport pour hospitalisation. Ces informations sont essentielles pour nos concitoyens et démontrent notre engagement envers la transparence.
 
@@ -904,7 +862,6 @@ Je dois néanmoins formuler un bémol. La mission Solidarité, insertion et éga
 Il faut rappeler l’intervention récente du Premier ministre évoquant un possible dégel des prestations sociales. La décision initiale de geler l’ensemble des prestations sociales constitue un marqueur préoccupant du projet gouvernemental, rompant avec le principe d’indexation sur l’inflation qui protégeait minimalement le pouvoir d’achat des plus vulnérables. Le gel de l’AAH, en particulier, franchit une ligne rouge sociale et morale, contredisant vos engagements antérieurs. Si nous saluons le revirement annoncé par le Premier ministre, les arbitrages sont-ils définitivement tranchés ? Quelles économies envisagez-vous pour financer ces dispositions ?
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 Le programme Inclusion sociale et protection des personnes subit les plus fortes réductions de la mission, avec une baisse de 7,3 %, soit un montant de près d’un milliard d’euros. Cette diminution affecte directement la prime d’activité, désormais recentrée et non revalorisée, ainsi que la prime de Noël, limitée aux seuls foyers avec enfants. Ces dispositifs soutiennent pourtant des millions de foyers modestes, alors que l’Institut national de la statistique et des études économiques (Insee) recense déjà 10 millions de personnes en situation de pauvreté. Comment justifiez-vous que ces économies ciblent prioritairement les actifs modestes et les personnes isolées ? Combien de bénéficiaires perdront leur accès à ces deux prestations en 2026 ?
 
@@ -917,7 +874,6 @@ Mme Christine Le Nabour (EPR). Les enveloppes nationales ne reflètent pas les f
 Je plaide depuis longtemps pour une refonte complète du secteur de l’insertion, actuellement fragmenté entre trop d’acteurs et de dispositifs. Chaque structure applique ses propres règles d’entrée et de sortie, ses modalités de financement et ses critères d’évaluation. Ainsi, une sortie jugée positive dans une mission locale ne correspond pas à celle d’une structure d’insertion par l’activité économique. Cette réforme favoriserait la coopération entre structures plutôt que leur mise en concurrence.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 Les acteurs du secteur reconnaissent la nécessité d’efforts collectifs, mais dénoncent le caractère brutal et précipité des restrictions actuelles. Pour cette raison, ils réclament une programmation pluriannuelle qui leur permettrait d’absorber plus efficacement les éventuelles baisses budgétaires.
 
@@ -932,7 +888,6 @@ Cet exemple, loin d’être isolé, illustre l’orientation actuelle du Gouvern
 L’article 80 supprime également l’aide de 500 euros au permis de conduire pour les apprentis, équivalant aux trois quarts du salaire mensuel des plus jeunes. Avec un coût réel d’environ 1 Smic pour vingt heures de conduite, et une rémunération débutant à 775 euros, ces jeunes devront désormais consacrer deux mois de salaire à leur permis. Paradoxalement, le même Gouvernement qui verse 2 000 euros aux employeurs pour l’embauche d’apprentis reprend 500 euros à ces jeunes, les contraignant à financer indirectement les avantages accordés au patronat.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 Quant à l’alternative du compte personnel de formation (CPF), l’article 81 en limite justement l’utilisation pour le financement du permis.
 
@@ -949,7 +904,6 @@ Depuis des décennies, l’emploi est au cœur du discours politique, mais les a
 La qualité des emplois proposés représente un critère fondamental et un pilier du pacte républicain. Le travail structure notre société et notre système social, mais quand il ne garantit plus la sécurité, ne rémunère pas décemment et génère du rejet, c’est que les politiques publiques ont failli. Selon vos propres termes, elles ne sont plus efficaces.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 Le bon fonctionnement du marché de l’emploi se mesure également à la qualité du dialogue social dans les entreprises, les branches et au niveau national. Sur ce plan, la démocratie sociale s’est considérablement dégradée depuis 2017. Il s’évalue également au sentiment de sécurité qu’éprouvent nos concitoyens, qu’ils soient en activité ou au chômage. Or le travail suscite aujourd’hui l’inquiétude, comme l’a dramatiquement illustré la réforme des retraites de 2023.
 
@@ -966,7 +920,6 @@ Ces choix politiques peuvent-ils réellement renforcer l’efficacité des acteu
 Plusieurs mesures s’avèrent particulièrement préoccupantes : suppression de la prise en charge des cotisations salariales des apprentis du secteur public, fin de l’aide au permis de 500 euros pour les apprentis majeurs, plafonnement des dépenses du CPF et disparition des bilans de compétences. Ces restrictions budgétaires compromettront directement la dynamique de l’apprentissage.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 Sur le CPF et le bilan de compétences, nous avons régulièrement critiqué la loi de 2018 censée garantir la liberté de choisir son avenir professionnel. Après renoncement sur renoncement, que subsiste-t-il réellement de cette ambition ?
 
@@ -983,7 +936,6 @@ Madame la ministre déléguée chargée de l’autonomie et des personnes handic
 M. Fabien Di Filippo (DR). L’AME représente 1,2 milliard d’euros de crédits, approchant probablement 1,3 milliard aujourd’hui, sans compter les bénéficiaires passant à la couverture maladie universelle qui n’y reviennent pas après basculement dans la clandestinité. Le nombre de bénéficiaires a augmenté de 40 % en dix ans, tandis que l’enveloppe a presque doublé. Nous y voyons une prime à la clandestinité, car le panier de soins dépasse largement l’urgence. Vos ajustements restent symboliques sans remettre en question le dispositif. Actuellement, après neuf mois de présence irrégulière, sont accessibles gratuitement des prothèses articulaires, des gastroplasties contre l’obésité ou des opérations pour oreilles décollées. La pertinence de ces prises en charge intégrales par le contribuable français mérite d’être questionnée.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 Envisagez-vous de modifier par décret le panier de soins pour transformer l’AME en véritable aide médicale d’urgence ? Comptez-vous instaurer une franchise médicale, même symbolique, pour responsabiliser les bénéficiaires et mettre fin à la gratuité totale ? Les témoignages de nos hôpitaux sont éloquents, au-delà des postures idéologiques. Comment justifier l’augmentation continue de ces coûts alors que notre système de santé doit financer des traitements toujours plus onéreux pour une population vieillissante ? Ces efforts devraient s’imposer à tous, excepté aux plus vulnérables, mais certainement pas favoriser ceux qui séjournent irrégulièrement en France.
 
@@ -996,7 +948,6 @@ Or votre politique menace précisément cette passerelle essentielle. Je vous in
 Je m’inquiète également du manque de mesures pour l’enfance. La légère hausse budgétaire annoncée répond-elle vraiment à l’urgence ? Édouard Philippe lui-même écrivait que « la protection des enfants, leur épanouissement, leur éducation, leur santé psychique et l’accompagnement parental devraient devenir une grande cause nationale ». Nous en sommes loin. L’ASE, départementalisée dans un contexte d’appauvrissement des ressources, fonctionne mal. Une nationalisation s’impose face aux dégâts du système actuel. De même, alors que dix enfants par classe seraient victimes de violences sexuelles, nous manquons d’un plan national efficace pour les repérer au sein de l’éducation nationale.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 Mme Danielle Simonnet (EcoS). Nous concluons ce soir les débats sur le volet recettes du PLF avant d’aborder demain le PLFSS, pendant que l’hôpital traverse une crise majeure. Malgré l’augmentation de 1,6 % des dépenses, la Fédération hospitalière de France dénonce la pire cure d’austérité jamais imposée à l’hôpital public. Notre système de santé se détériore : l’accès aux soins recule, la désertification médicale s’étend et l’inquiétude grandit parmi nos concitoyens. Cette situation s’aggrave avec la montée de la précarité et la concentration des ressources dans de grands pôles hyperspécialisés au détriment des structures de proximité.
 
@@ -1011,7 +962,6 @@ Nous pourrions mettre fin à l’épidémie de VIH, mais les associations alerte
 M. Nicolas Turquois (Dem). Je tiens tout d’abord à dénoncer le show de notre collègue Clouet, dont l’idéologie et la démagogie sont insupportables. Notre sécurité sociale et notre État frôlent l’effondrement financier. Sans approche pragmatique et raisonnable, malgré toutes les figures de style possibles, nous constaterons demain l’effondrement de notre système de protection sociale. La situation est d’une extrême gravité, comme le confirme le rapport de la Cour des comptes qui nous a été communiqué ce matin.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 Je formulerai plusieurs critiques sur le projet qui nous est présenté. Notre économie manque de richesse et pour en avoir davantage, il faut davantage de travail. Pourtant, les crédits diminuent significativement : – 4,2 % pour l’accès à l’emploi au programme 102, – 19,4 % pour l’accompagnement des mutations économiques au programme 103, – 8 % pour le programme 111, tandis que le programme 155 stagne. France Travail perd 515 postes tout en devant assumer l’accompagnement du RSA avec 17,3 millions d’euros en moins. Le dispositif Territoires zéro chômeur, malgré son coût justifié, subit une coupe de 12 millions. Les missions locales voient leurs contrats d’engagement jeune réduits. Comment accompagner efficacement vers l’emploi les personnes qui en sont éloignées alors qu’elles représentent un potentiel de création de richesse et de recettes ? J’attends vos éclaircissements, car nous devons allier rigueur budgétaire et investissement résolu dans l’emploi.
 
@@ -1026,7 +976,6 @@ Enfin, quelle est votre stratégie pour valoriser les données de santé ? Nous 
 M. François Gernigon (HOR). La mission Travail, emploi et administration des ministères sociaux comprend plusieurs dispositifs d’accompagnement : fonds d’inclusion professionnelle, insertion par l’activité économique, entreprises adaptées, programme Territoires zéro chômeur et comités locaux pour l’emploi. Le fonds d’inclusion professionnelle regroupe les ressources pour contrats aidés, insertion par l’activité économique et entreprises adaptées. Ce dispositif privilégie l’amélioration qualitative de l’accompagnement socioprofessionnel et renforce les liens avec les employeurs, incitant les structures d’insertion à professionnaliser leur organisation et mutualiser certaines fonctions.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 Pour les personnes handicapées, le programme vise à sécuriser les transitions entre entreprises adaptées et emploi ordinaire via les plans régionaux d’insertion et l’outil décisionnel relatif à l’obligation d’emploi des travailleurs handicapés. Il devient impératif d’intégrer tous ces dispositifs dans un pilotage territorial unifié, car chaque personne sans emploi présente une situation singulière qui évolue. Elle doit bénéficier d’évaluations régulières et pouvoir changer de dispositif si nécessaire, évitant toute rupture de parcours et favorisant son intégration en milieu ordinaire. L’accès au travail constitue avant tout une nécessité individuelle fondamentale.
 
@@ -1041,7 +990,6 @@ L’apprentissage reste un levier majeur vers le plein emploi. Pourtant, il est 
 La prévention du diabète de type 1 constitue un enjeu de santé publique insuffisamment visible. Cette maladie, parmi les plus fréquentes chez l’enfant, voit son incidence augmenter de 3 à 4 % par an. Pour quatre enfants sur dix, le diagnostic tardif entraîne des passages en réanimation qui peuvent altérer durablement leurs fonctions cognitives. 80 % des patients sont hospitalisés en urgence lors du diagnostic, causant traumatismes familiaux et coûts élevés pour notre système de santé. Des méthodes existent pourtant pour identifier précocement les personnes à risque via le repérage d’auto-anticorps. Plusieurs pays ayant lancé des programmes de dépistage constatent déjà moins de formes graves et une meilleure éducation thérapeutique. Envisagez-vous d’expérimenter ce dépistage nationalement ou sur des territoires pilotes ?
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 M. Stéphane Viry (LIOT). L’examen des documents budgétaires de la mission Travail, emploi et administration des ministères sociaux m’incite à m’interroger sur votre véritable ambition. Je croyais comprendre – et j’y adhérais – que l’objectif visé était le plein emploi. Cela implique de réduire durablement le chômage, de favoriser l’insertion des personnes éloignées de l’emploi et de fournir aux entreprises confrontées à des pénuries les collaborateurs dont elles ont besoin.
 
@@ -1056,7 +1004,6 @@ La lisibilité en matière d’insertion par l’activité économique fait déf
 Concernant France Travail, nous avions collectivement choisi de doter cet opérateur des moyens nécessaires à son action. Cette année, vous le fragilisez au moment même où une réforme l’invite à gagner en performance. Comment comptez- vous améliorer l’accès à l’emploi tout en réduisant la capacité opérationnelle de notre opérateur public ?
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 Plusieurs gouvernements successifs ont développé une véritable culture de l’apprentissage dans notre pays. Pourtant, toutes les mesures actuelles semblent décourager cette voie et marquer un coup d’arrêt à cette dynamique.
 
@@ -1075,7 +1022,6 @@ M. Michel Lauzzana (EPR). Concernant les registres des cancers votés à l’una
 Mme Nicole Dubré-Chirat (EPR). Notre groupe a toujours défendu le travail comme valeur fondamentale, en promouvant l’activité professionnelle de qualité pour tous les âges. Or ce budget néglige la formation continue, nécessaire pour s’adapter aux métiers en mutation et préparer les reconversions, alors même que nous avons instauré un bilan de santé à mi-carrière. Des moyens existent pourtant.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 Nous devrions également rationaliser les multiples bilans de compétences proposés par des organismes à l’efficacité contestable.
 
@@ -1092,7 +1038,6 @@ M. Jean-Pierre Farandou, ministre. Nous assumons pleinement l’ajustement des m
 Concernant la prime d’activité, notre enjeu est d’assurer sa soutenabilité financière. Son budget a pratiquement doublé, passant de 5,4 milliards d’euros en 2018 à 10,2 milliards en prévision pour 2025. Cette progression ne peut continuer indéfiniment. Notre réflexion explore diverses pistes paramétriques tout en préservant les effets positifs de cette prime sur la revalorisation salariale. Ces éléments seront discutés avec les branches professionnelles.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 Nous proposons en effet de recentrer la prime de fin d’année sur les familles avec enfants. Cette orientation nous permet de maintenir cette aide exceptionnelle pour ces foyers malgré un budget réduit. Cette proposition fait actuellement l’objet de discussions.
 
@@ -1111,7 +1056,6 @@ La suppression du financement du permis pour les apprentis vise à préserver le
 Concernant France Travail, une discussion directe et responsable entre son directeur et moi-même, en tant que ministre de tutelle, constitue l’approche la plus efficace, sans besoin d’intermédiaires.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 Nous reconnaissons l’importance des missions locales, financées conjointement par l’État et les collectivités territoriales. Vous avez justement souligné que ces deux sources subissent des tensions budgétaires simultanées. Vos propositions d’ajustement territorialisé sont pertinentes car elles respectent la diversité des réalités locales. Parmi ces nombreux dispositifs, certains excellent tandis que d’autres nécessitent des ajustements et une vérification approfondie de l’utilisation des moyens alloués.
 
@@ -1126,7 +1070,6 @@ L’ASU est fondamentale. Le Premier ministre s’apprête à prendre clairement
 Notre système d’aides démontre son efficacité contre la pauvreté, évitant à 3 à 4 millions de personnes d’y basculer. Pour l’optimiser, nous proposons d’unifier d’abord trois allocations fondamentales : RSA, prime d’activité et aides au logement. Cette démarche exigera un travail substantiel sur les systèmes d’information, les bases de données et l’harmonisation des définitions. Une expérimentation territoriale permettrait de préfigurer ce dispositif. Malgré l’ampleur du chantier informatique, nous devons immédiatement le lancer. Une volonté convergente existe pour lancer ce programme par étapes, dont le Parlement sera régulièrement informé.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 Nous rencontrons parfois des difficultés à gérer efficacement l’ensemble de ces aides. Pour garantir l’équité, il faudra raisonner par foyer en tenant compte de la composition familiale. Proportionner les aides au travail constitue une approche pertinente. Ce nouvel instrument permettra un pilotage impossible actuellement, où nous sommes parfois démunis face aux effets d’aubaine.
 
@@ -1147,7 +1090,6 @@ Concernant l’inspection du travail, nous comblons actuellement la diminution d
 Mme Charlotte Parmentier-Lecocq, ministre déléguée. Pour les Esat, la diminution apparente du budget est compensée par une ponction sur la trésorerie de l’ASP. Le financement des Esat, l’accompagnement des personnes et la rémunération des travailleurs seront intégralement assurés dans la continuité de 2025, incluant la revalorisation du Smic.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 Dans notre contexte de maîtrise des dépenses, le financement des entreprises adaptées diminue de 5 % et non de 13 %. Cette réduction, bien que réelle, reste mesurée. Notre objectif est d’éviter toute réserve ultérieure pour préserver le montant attribué par rapport à 2025. Au regard de la trajectoire de réduction de la dette, les impacts demeurent relativement contenus.
 
@@ -1162,7 +1104,6 @@ Le PLFSS prévoit 300 millions d’euros pour compenser aux départements l’au
 Pour résoudre les difficultés d’accès aux droits et les délais excessifs des MDPH, nous avons mis en œuvre diverses mesures : allongement des durées d’attribution pour éviter les renouvellements inutiles, meilleur séquençage des périodes d’attribution pour limiter les demandes multiples, et application effective de l’attribution définitive des droits lorsque la loi le prévoit. Nous développons également des outils innovants intégrant l’intelligence artificielle, l’ensemble étant structuré dans une feuille de route que je supervise attentivement.
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 Mme Stéphanie Rist, ministre. Les crédits de l’action 17 s’élèvent à 420 millions d’euros et, malgré la diminution du nombre de mineurs non accompagnés, les moyens spécifiquement dédiés à la protection de l’enfance augmenteront de 55 millions d’euros.
 
@@ -1179,7 +1120,6 @@ Avec la haute commissaire à l’enfance, Sarah El Haïry, nous avons intensifi�
 Sur les liens entre cancer et environnement, malgré la complexité qu’il y a à établir des relations directes entre expositions environnementales et pathologies, nous finançons dès maintenant des études et analysons les données disponibles.
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 Concernant l’hôpital, son budget relève du PLFSS et le Premier ministre a annoncé une augmentation de l’objectif national de dépenses d’assurance maladie.
 
@@ -1198,7 +1138,6 @@ Concernant le VRS, la vaccination des nourrissons montre un succès notable avec
 Le décret relatif au registre des cancers est rédigé et actuellement soumis à l’examen de la Commission nationale de l’informatique et des libertés, avant transmission au Conseil d’État. Nous prévoyons son lancement dès janvier 2026. Ce projet est doté de 4,6 millions d’euros dans le PLF actuel, avec une augmentation de 10 millions pour l’Inca.
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 II.  PRÉSENTATION DE L’AVIS, EXAMEN ET VOTE DES CRÉDITS
 
@@ -1213,7 +1152,6 @@ Le programme 102 Accès et retour à l’emploi met en œuvre les dispositions d
 Alors que Pôle emploi avait bénéficié de 300 équivalents temps plein (ETP) supplémentaires en 2024 pour faire face au déploiement du nouvel opérateur, il était prévu de réduire le plafond d’emplois de France Travail de 500 ETP pour 2025. Le Gouvernement avait finalement abandonné cette mesure, mais souhaite, pour 2026, réduire à nouveau ce plafond de 515 ETP. Je ne suis pas favorable à cette réduction des effectifs, l’opérateur s’étant déjà engagé dans un plan d’efficience concernant au moins 3 700 ETP à l’horizon 2027.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 Dans la continuité des années précédentes, le Gouvernement fait le choix, auquel je souscris, de diminuer le nombre d’entrées en contrat aidé afin de recentrer ce dispositif sur les publics les plus vulnérables. Néanmoins, contrairement à la feuille de route que nous suivions depuis plusieurs années, les crédits alloués à l’insertion par l’activité économique (IAE) subissent pour 2026 un repli de près de 30 % qui me préoccupe. En effet, ce recul de près de 800 millions risque d’entraîner la disparition de 20 000 ETP et, par ricochet, la suppression de 60 000 parcours d’insertion par l’activité économique. Ces structures agissent pour remettre en emploi les personnes les plus fragiles ; nous n’envoyons pas un bon signal en réduisant leurs moyens. Je serai donc favorable aux amendements qui proposent de préserver les moyens alloués à l’IAE au niveau voté en loi de finances initiale (LFI) pour 2024 tout en intégrant la revalorisation du Smic.
 
@@ -1228,7 +1166,6 @@ S’agissant des exonérations liées à l’apprentissage, j’ai eu l’occasi
 Les crédits du programme 111 Amélioration de la qualité de l’emploi et des relations du travail financent notamment l’activité de l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail, à hauteur de 7,79 millions d’euros, et de l’Agence nationale pour l’amélioration des conditions de travail, pour 11,25 millions. Ce montant progresse de 180 000 euros par rapport à 2025.
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 Les crédits du programme 155 Soutien aux ministères sociaux issu de la fusion, en 2025, du programme 124 Conduite et soutien des politiques sanitaires et sociales jusqu’alors rattaché à la mission Solidarités, insertion et égalité des chances, et de l’ancien programme 155 Conception, gestion et évaluation des politiques de l’emploi et du travail s’élèvent à près de 2 milliards d’euros. Il s’agit notamment des dépenses de personnel et de communication.
 
@@ -1245,7 +1182,6 @@ Depuis le début de l’année, 1 200 000 personnes ont été automatiquement in
 La mise en place de l’accompagnement intensif, tel que l’a défini le Comité national pour l’emploi, a permis d’augmenter significativement le nombre de demandeurs d’emploi accompagnés, qui est passé de 375 000 entrées en 2024 à 575 000 en 2025. Il existe plusieurs modalités pour intensifier l’accompagnement des bénéficiaires du revenu de solidarité active : le parcours d’accompagnement intensif des quinze heures d’activité proposé par France Travail ou faisant l’objet d’une convention avec les conseils départementaux ; le parcours conventionné avec les conseils départementaux, 90 % d’entre eux ayant signifié en juin 2025 leur intention de conventionner, pour une cible prévisionnelle de 180 000 à 200 000 parcours d’accompagnement intensif ; le recours à des solutions structurantes comme les formations du pacte régional d’investissement dans les compétences, l’IAE ou encore les contrats aidés.
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 Il ressort des données qui m’ont été fournies que les délais d’accompagnement ont été notablement réduits, ce qui était l’un des objectifs de la loi. Ainsi, la durée séparant l’inscription du premier entretien est passée de soixante-sept jours en 2024 à trente-neuf jours en 2025. S’il est difficile de mesurer dès à présent le taux de retour à l’emploi des bénéficiaires du RSA, qui oscille entre 15 % et 40 % selon les départements, les résultats dans les territoires expérimentateurs sont prometteurs : la moitié des bénéficiaires ont accédé à un emploi dans les douze mois suivant leur entrée dans le parcours, dont 22 % en emploi durable. Au total, 80 % des demandeurs d’emploi déclarent être satisfaits de l’accompagnement de France Travail. Ces chiffres montrent que la réforme est sur la bonne voie, même s’il est encore trop tôt pour en tirer des conclusions définitives.
 
@@ -1258,7 +1194,6 @@ Afin de favoriser la remobilisation du demandeur d’emploi et de préserver la 
 Toutefois, l’application du barème de sanctions varie sensiblement selon les territoires et les périodes. En juin 2025, le taux moyen de sanction s’élevait, par exemple, à 33,9 % contre 48,9 % en août. Ce dernier mois, certains départements, comme la Manche, l’Orne ou le Lot, ont dépassé les 65 % ; d’autres, tels que le Cher et la Lozère, affichaient un taux inférieur à 30 %. Il s’agira au cours d’une prochaine évaluation de s’assurer que ces écarts ne se creusent pas, notamment selon les orientations politiques des départements, ce qui induirait une rupture d’égalité entre les demandeurs d’emploi.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 À effectifs constants, France Travail doit respecter de nouveaux objectifs : plus 50 % d’entrées en accompagnement intensif ; quatre fois plus de prospections auprès des employeurs, avec un objectif de 600 000 en 2027 contre 100 000 en 2023 ; près de 1 million de contrôles de recherche d’emploi contre 600 000 en 2024. Lors de son audition, le directeur général de France Travail, M. Thibault Guilluy, a rappelé qu’un audit approfondi des vingt-sept services publics européens de l’emploi mené par la Commission européenne a souligné l’ampleur de la réforme française, présentée comme l’une des plus importantes de l’Union européenne.
 
@@ -1275,7 +1210,6 @@ De même, nous espérons que ces diminutions visent à effacer le mirage statist
 Enfin, en dépit de l’intérêt affiché par le ministère pour l’action publique destinée aux jeunes, nous relevons plusieurs contradictions. Ainsi, le nombre de contrats d’engagement jeune (CEJ) diminue de 16 160, soit une baisse de 4,11 %. De même, les moyens alloués aux employeurs d’apprentis sont en diminution. Nous en avions longuement débattu lors de l’examen du PLFSS, et je répète mon désaccord profond avec la volonté de l’État de revenir sur l’action en faveur de l’apprentissage, car cela pénalisera principalement les jeunes.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 M. Jean-François Rousset (EPR). La mission Travail, emploi et administration des ministères sociaux incarne une transformation profonde de notre politique de l’emploi. Après des années de relance, 2026 devrait marquer une étape de consolidation, celle de la responsabilité budgétaire et de la performance publique.
 
@@ -1292,7 +1226,6 @@ Le groupe Ensemble pour la République soutient l’esprit de réforme et la rec
 M. Hadrien Clouet (LFI-NFP). Nous avons vraiment besoin d’une discussion anthropologique sur le sens que l’on donne au travail. Celui-ci n’est pas une simple marchandise. La question est de savoir si les individus ont la capacité de s’exprimer, de s’émanciper, de transformer le monde par une activité exercée dans un cadre collectif. C’est pour protéger et reproduire la force de travail que l’on a inventé les institutions collectives dont nous nous apprêtons à parler. Elles traduisent le fait que le travail est toujours un acte social, un acte à caractère collectif. Le simple fait que nous puissions travailler ensemble ce matin, dans cette commission, est tributaire de la présence de micros, de tables, de tout un ensemble de produits sociaux qui ont été conçus pour permettre à des personnes qui ne se connaissent pas et ne se rencontreront jamais d’être mises en relation de travail.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 C’est tout l’enjeu de cette discussion budgétaire : assure-t-on une citoyenneté aux travailleuses et aux travailleurs face au capital, ou les réduit-on à n’être que les rouages d’une machine ? Encore le boulon laissé de côté ne souffre-t-il pas, tandis qu’un individu exclu du marché de l’emploi est en souffrance personnelle, d’autant qu’il rejoint ainsi l’armée de réserve des travailleurs qui conduit à tirer les salaires vers le bas.
 
@@ -1307,7 +1240,6 @@ Mme Fanny Dombre Coste (SOC). Cette mission budgétaire est une nouvelle fois ce
 Même logique à l’article 81 : plafonner le CPF, en exclure les bilans de compétences, c’est affaiblir un droit essentiel de reconversion et de sécurisation des parcours. Nous demandons la suppression de cet article et le maintien du bilan de compétences dans le CPF. Cette revendication est elle aussi partagée par tous.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 Enfin, les crédits confirment une trajectoire d’austérité sociale : coupes dans l’insertion par l’activité économique, dans le dispositif Territoires zéro chômeur de longue durée, dans le budget alloué aux missions locales, et suppressions de postes massives à France Travail, qui devra encore une fois faire plus avec moins. Nous défendrons le rétablissement de ces crédits.
 
@@ -1320,7 +1252,6 @@ Toutefois, il ne peut pas se faire au détriment de la politique de l’emploi. 
 Cela concerne notamment les crédits dévolus aux missions locales. Cette évolution est d’autant plus préoccupante que le nombre de jeunes accompagnés a augmenté de 8 % en 2025. J’ai été interpellée par la mission locale du Charolais, dans ma circonscription, qui envisage de supprimer trois postes permanents. Moins de crédits signifie moins de présence dans les territoires, moins de projets et moins d’accompagnement. La fin des aides au permis de conduire engendrera également la fin de l’auto-école gratuite proposée par la mission locale de mon territoire. De plus, l’État versera 60 % du budget de 2026 en avril et les 40 % restants en fin d’année : inutile de vous dire que, pour la gestion de la trésorerie, c’est extrêmement compliqué. Et que dire du budget même des missions locales ? Les missions locales rurales sont beaucoup moins financées que les missions locales urbaines – 0,87 euro par habitant en zone rurale contre 2,50 euros en zone urbaine. C’est injuste.
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 Il en est de même pour le fonds d’inclusion dans l’emploi, qui subit un repli de 789 millions d’euros en autorisations d’engagement. Une telle baisse risque d’entraîner la disparition de 20 000 ETP et, par ricochet, la suppression de l’accompagnement pour 60 000 personnes. L’aide au retour à l’emploi sera donc durement amputée.
 
@@ -1337,7 +1268,6 @@ M. Stéphane Viry (LIOT). Le compte n’y est pas, en effet : 17 % de crédits e
 J’observe – je ne sais pas si mes collègues l’ont remarqué – que l’examen de cette mission n’est pas inscrit à l’ordre du jour de la séance publique ; nous n’aurons donc pas le plaisir d’en débattre dans l’hémicycle. Cela prouve que le Gouvernement a peur de venir devant la représentation nationale pour expliquer son budget. Il n’ose pas assumer ses coupes dans les missions fondamentales que sont l’IAE, les missions locales, les Territoires zéro chômeur de longue durée, etc. Je dénonce et je déplore cette façon d’écarter les dossiers difficiles.
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 France Travail a connu une réforme importante : il fallait un opérateur puissant pour atteindre l’objectif du plein emploi. Cela correspondait à une véritable ambition : le travail pour tous. On coupe les ailes à cette ambition. Comment voulez-vous faire plus avec moins ? Comment proposer un accompagnement de qualité ? Comment être présent dans les territoires ? Comment donner une chance de remettre en emploi ? Comment assurer le contrôle des demandeurs d’emploi, qui est un sujet important ? Vous faites l’éloge de France Travail, je l’entends ; mais, je vous en conjure, battons-nous pour sauvegarder ses moyens !
 
@@ -1358,7 +1288,6 @@ Mme Marie-Charlotte Garin (EcoS). L’amendement II-AS94 va dans le même sens :
 En cette fin d’année, les missions locales sont obligées de freiner les actions qu’elles mènent en faveur de la réussite des jeunes. On tape dans le financement de ces structures qui assurent le premier service public de proximité pour l’accès à l’emploi et à l’autonomie des jeunes, alors même que ces derniers ont plus que jamais besoin de soutien.
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 M. Stéphane Viry (LIOT). Les missions locales, ce sont 430 implantations à l’échelle du pays, un service de proximité qui facilite le contact avec les jeunes et qui offre globalement des prestations de qualité – même si les résultats de certaines mériteraient d’être objectivés, on ne peut pas dire que les missions locales dans leur ensemble ne répondent pas à la commande qui leur est faite par les pouvoirs publics.
 
@@ -1381,7 +1310,6 @@ Mme Sophie Taillé-Polian (EcoS). Mon amendement concerne notamment les CEJ.
 M. le rapporteur pour avis. Je connais bien le réseau des missions locales – j’ai été administrateur de l’une d’entre elles lorsque j’étais élu local. Je mesure l’engagement des équipes, leur mobilisation auprès des jeunes et le travail indispensable qu’elles accomplissent dans les territoires tant ruraux qu’urbains. Du reste, n’opposons pas ces territoires entre eux : contrairement à ce que j’ai pu entendre, je ne suis pas sûr que les uns soient mieux dotés que les autres.
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 Je suis favorable au rétablissement du financement au niveau prévu par la LFI 2025, soit une hausse de 77,8 millions d’euros, ce qui correspond au montant prévu par l’amendement de Mme Le Nabour. Cela permettrait que les missions locales participent tout de même au redressement des comptes publics, puisque leur financement ne serait pas augmenté. Je suis donc défavorable aux autres amendements. Monsieur Viry, le montant proposé dans votre amendement II-AS131 est inférieur à celui nécessaire pour rétablir le financement de ces structures à son niveau de 2025. Le bon chiffre est celui proposé par Mme Le Nabour.
 
@@ -1404,7 +1332,6 @@ Amendement II-AS70 de Mme Christine Le Nabour
 Mme Christine Le Nabour (EPR). L’amendement vise à rétablir le budget d’allocation du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (Pacea) au niveau des crédits votés en LFI 2025, soit 53 millions. Dans ce cadre, une allocation est versée aux jeunes qui ne relèvent pas du contrat d’engagement jeune. Cette aide ponctuelle d’un montant mensuel de 552,29 euros, limitée à six mois – soit un montant maximal de 3 313,74 euros –, est versée à des jeunes qui rencontrent des difficultés en matière de logement, de mobilité ou de santé. Les missions locales ont besoin de ces allocations ponctuelles.
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 M. le rapporteur pour avis. Je suis favorable au maintien des crédits du Pacea au niveau de ceux votés en LFI 2025, soit une hausse de 10,19 millions d’euros, ce qui porterait les crédits à 53 millions.
 
@@ -1427,7 +1354,6 @@ M. Hadrien Clouet (LFI-NFP). Tout à l’heure, nous avons joué petit bras s’
 Mme Josiane Corneloup (DR). Ces contrats aidés sont très importants. Leur nombre a connu une diminution importante, passant de 66 700 en 2024 à 50 000 en 2025. Il est prévu 16 000 entrées en PEC de moins en 2026. Or ces contrats, qui ciblent prioritairement les bénéficiaires du RSA, des jeunes, des seniors ou des personnes en situation de handicap, réduisent considérablement le coût du travail, notamment pour les associations et les collectivités qui, bien souvent, ne peuvent se permettre de recruter sans ces aides.
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 Alors que les associations sont déjà fragilisées par la crise du covid et l’inflation, la diminution du nombre de PEC serait très préjudiciable. En outre, ces contrats sont un tremplin vers l’emploi, les associations et les collectivités étant en mesure d’accompagner les bénéficiaires, de suivre leur parcours. C’est vraiment navrant.
 
@@ -1450,7 +1376,6 @@ Par cet amendement, il s’agit d’envoyer un message au ministère du travail 
 # M. le rapporteur pour avis. Avis défavorable.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 Vous proposez de doubler la dotation de l’État pour financer l’ASS. Or le montant de l’ASS est fixé chaque année par décret. Une hausse de l’enveloppe globale sans modification du montant individuel versé a peu de sens.
 
@@ -1471,7 +1396,6 @@ Mme Christine Le Nabour (EPR). La loi pour le plein emploi a confié à France T
 Une baisse des effectifs compromettrait gravement tous les efforts supplémentaires consentis par France Travail. Cet organisme a engagé, à effectif constant, une démarche de redéploiement d’ici à 2027 de 3 700 emplois vers des missions prioritaires et de réorganisation de ses services, notamment des fonctions support, afin de maintenir la qualité de service.
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 Mme Marie-Charlotte Garin (EcoS). Nous sommes très inquiets de la suppression de 515 ETP. Lors de la réforme de France Travail, nous avions déjà alerté sur le fait qu’on demandait aux travailleurs du service public de l’emploi de faire plus, différemment et sans moyens supplémentaires alors que leur situation était déjà difficile. Aujourd’hui, vous leur retirez des moyens. Par l’amendement II-AS90, il est donc essentiel de les soutenir en compensant largement la baisse de crédits prévue.
 
@@ -1488,7 +1412,6 @@ M. Stéphane Viry (LIOT). Je ne doute pas de la qualité du plan d’efficience 
 Par ailleurs, ses missions doivent être élargies. J’ai échangé la semaine dernière avec le directeur départemental des Vosges : France Travail est en mesure d’assumer davantage de missions pour favoriser le retour à l’emploi. Ne lui coupons pas les ailes, donnons-lui des moyens, refusons la baisse des crédits prévue. Suivant l’avis du rapporteur, je voterai en faveur de l’amendement II-AS72.
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 M. Hadrien Clouet (LFI-NFP). Monsieur le rapporteur pour avis, vous avez, à juste titre, évoqué l’accueil de 1 200 000 personnes supplémentaires. Le montant prévu par notre amendement correspond à l’allocation de 500 euros par nouvelle personne inscrite. Il est nécessaire de recruter 515 ETP, mais également de doter France Travail des équipements et du foncier nécessaires. À Toulouse, des agences France Travail ont fermé au nom d’une logique de regroupement, ce qui a entraîné des évictions, des pertes de droits, des retards dans les rendez-vous, soit toutes les conséquences habituelles de la restructuration d’un service public. Notre amendement vise à tenir également compte de ces dépenses.
 
@@ -1511,7 +1434,6 @@ M. le rapporteur pour avis. En effet, nous avions débattu de ce sujet l’an de
 Avis défavorable.
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 M. Hadrien Clouet (LFI-NFP). En tant que parlementaires, nous avons le droit de nous immiscer dans n’importe quel sujet ; c’est un principe de base.
 
@@ -1534,7 +1456,6 @@ Mme Fanny Dombre Coste (SOC). L’amendement II-AS121 vise à sécuriser le fina
 Lancée en 2016 grâce à une proposition de loi de mon ancien collègue Laurent Grandguillaume que j’avais eu l’honneur de voter, cette expérimentation repose sur un principe simple et profondément humain selon lequel personne n’est inemployable dès lors que le travail est adapté aux capacités de chacun et en lien avec les besoins du territoire.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 Les évaluations récentes de la Cour des comptes et du comité scientifique chargé d’évaluer le dispositif ont confirmé son efficacité et sa pertinence et ont salué sa contribution à la cohésion sociale, à l’emploi et à un développement local économiquement soutenable.
 
@@ -1553,7 +1474,6 @@ Dire que l’on rabote les crédits accordés par l’État à ce dispositif n�
 Le PLF 2026 prévoit la reconduction des crédits de cette année. Il ne s’agit pas de baisser la subvention, mais de ne pas l’augmenter. Pourquoi les territoires concernés n’auraient-ils pas à faire le même effort que les autres acteurs de l’IAE et l’ensemble des Français ?
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 Je ne remets pas en cause l’implication des personnes engagées dans le dispositif ni le travail qu’elles ont accompli. L’action de Laurent Grandguillaume, qui en est devenu le président à titre bénévole, est remarquable, comme celle de toutes les équipes qui remobilisent et accompagnent vers l’emploi les personnes qui en sont le plus éloignées.
 
@@ -1570,7 +1490,6 @@ Nous sommes plusieurs ici à être élus dans une circonscription où des EBE so
 Mme Martine Froger (SOC). Si les financements sont exponentiels, monsieur le rapporteur pour avis, c’est parce qu’un nombre croissant de territoires participent au dispositif. Au bout de huit ans d’existence, ne serait-il d’ailleurs pas temps de le pérenniser ? Son utilité fait consensus et cela rassurerait les acteurs de l’insertion et les acteurs de l’insertion qui travaillent dans les EBE – ils sont en CDI, je le rappelle.
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 Mme Christine Le Nabour (EPR). Stéphane Viry le sait, je n’étais pas très favorable à ce dispositif, mais j’ai nuancé ma position : comme beaucoup d’autres, il fonctionne bien dans certains endroits et moins ailleurs.
 
@@ -1593,7 +1512,6 @@ M. Stéphane Viry (LIOT). J’indique avec amitié à Christine Le Nabour que si
 De la même manière, avec toute la sympathie que j’ai pour vous, monsieur le rapporteur pour avis, il me semble que vous faites preuve de mauvaise foi face à ces amendements. Vous n’êtes pas le seul élu à connaître la politique d’insertion et à vous impliquer localement dans ce domaine : que vous le fassiez ne vous confère aucune supériorité qui vous donnerait raison contre nous.
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 Martine Froger l’a dit, si la dotation de l’État progresse, c’est parce que le nombre de territoires concernés par l’expérimentation augmente ; c’est mathématique. Les résultats sont là, nonobstant ce que vous dites. Le président du comité scientifique a d’ailleurs déclaré, mais je crois que vous étiez là, que le dispositif était une chance pour la France.
 
@@ -1612,7 +1530,6 @@ Monsieur Clouet, je vous remercie pour le cours d’arithmétique, mais la dotat
 Monsieur Viry, vous avez déclaré « les résultats sont là, nonobstant ce que vous dites », mais ce n’est pas moi qui le dis : c’est le rapport de la Dares, commandé par le Gouvernement pour évaluer l’expérimentation. Vous m’accusez de mauvaise foi, mais je pourrais vous retourner la critique.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 Le rapport rappelle aussi que d’autres dispositifs et structures existent dans nos territoires. C’est peut-être si elle intervenait après eux, ou là où ils n’existent pas, que l’expérimentation Territoires zéro chômeur de longue durée serait la plus efficace.
 
@@ -1633,7 +1550,6 @@ La Dares, encore elle, le dit : pour 1 euro investi, l’État en récupère 1,5
 Mme Marie-Charlotte Garin (EcoS). Je défends l’amendement II-AS55. J’y insiste, la diminution des crédits supprimerait non seulement 60 000 parcours d’insertion, mais près de 20 000 équivalents temps plein. Il faut se rendre compte des conséquences qu’aurait une telle politique d’austérité budgétaire.
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 Mme Christine Le Nabour (EPR). Pour les mêmes raisons que celles évoquées par mes collègues, je souhaite la reconduction des crédits alloués à l’IAE.
 
@@ -1652,7 +1568,6 @@ M. le rapporteur pour avis. Je l’ai dit dans mon propos liminaire, je partage 
 Je donnerai un avis favorable aux amendements identiques II-AS69 et II-AS126, qui visent à augmenter les crédits de 237 millions d’euros, et un avis défavorable aux autres amendements.
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 Mme Marie-Charlotte Garin (EcoS). Je vais finir par croire que vous n’aimez pas les écologistes... Les deux que j’ai défendus ont le même objet.
 
@@ -1681,7 +1596,6 @@ M. le rapporteur pour avis. Avis favorable aux deux amendements.
 Les structures de l’IAE accomplissent un travail remarquable et ces 22 millions d’euros supplémentaires permettraient simplement de maintenir le niveau de dotation de cette année. J’en profite pour saluer le taux de sortie vers l’emploi de 60 % des personnes accompagnées par les associations intermédiaires, alors même qu’elles ne bénéficient que d’une part très réduite des financements alloués à l’IAE. Il ne faudrait pas que cette somme diminue.
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 Quant aux territoires ultramarins, nous connaissons en effet leurs difficultés en matière de chômage.
 
@@ -1706,7 +1620,6 @@ M. le rapporteur pour avis. Pour que les choses soient claires, je donne donc un
 La commission rejette l’amendement.
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 Amendements II-AS22 de Mme Christine Le Nabour, II-AS128 de M. Stéphane Viry et II-AS114 de Mme Océane Godard (discussion commune)
 
@@ -1733,7 +1646,6 @@ Avis favorable à l’amendement II-AS22, qui gage le maintien des crédits du F
 La commission adopte l’amendement II-AS22.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 En conséquence, les amendements II-AS128 et II-AS114 tombent.
 
@@ -1760,7 +1672,6 @@ Cet amendement a pour but de mieux cibler les entreprises qui ont vraiment besoi
 M. le rapporteur pour avis. Un tel changement relève davantage du règlement que de la loi. Cependant, vous nous permettez d’avoir un débat sur les politiques d’apprentissage.
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 Je ne partage pas votre point de vue, car c’est une grande fierté d’avoir réussi depuis 2017 à changer l’image des apprentis. Auparavant, l’apprentissage était réservé au travail manuel et aux filières courtes d’enseignement professionnel. Nous avons revalorisé l’apprentissage, nous rapprochant ainsi d’autres pays, comme l’Allemagne, qui étaient souvent pris pour modèle parce que beaucoup d’ingénieurs y sont formés grâce à l’alternance.
 
@@ -1783,7 +1694,6 @@ Mais cela revient d’une certaine manière à traiter les symptômes. Le vérit
 Nous avons formulé plusieurs propositions depuis les discussions budgétaires l’an dernier. Elles visent à recentrer l’action et le soutien publics vers les entreprises de moins de 250 salariés, pour des apprentis jusqu’à bac + 3 au maximum afin d’aider prioritairement les filières technologiques et professionnelles. Nous sommes également favorables à la définition par décret des priorités en faveur des secteurs d’avenir et stratégiques, en particulier pour contribuer à la réindustrialisation du pays.
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 On ne peut pas négliger les effets d’aubaine qui ont été créés par la politique extrêmement généreuse de soutien à l’apprentissage. Si vous aviez encore quelques doutes, je vous invite à lire Le Cube de Claire Marchal, excellent livre qui revient notamment sur les effets d’aubaine pour l’enseignement supérieur privé.
 
@@ -1806,7 +1716,6 @@ Cet amendement reprend l’une des recommandations de ce rapport, visant à cont
 M. le rapporteur pour avis. Cet amendement est curieux. Il prévoit un budget de 5 millions d’euros pour rendre les formations que vous avez décrites obligatoires pour les employeurs. Pourquoi pas ? Mais il faudrait au préalable modifier le code du travail.
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 Les employeurs ont l’obligation légale de prendre les mesures nécessaires pour assurer la sécurité des travailleurs et protéger leur santé physique et mentale. Il va de soi que la plupart d’entre eux ont recours à des organismes comme l’Institut national de recherche et de sécurité pour la prévention des accidents du travail et des maladies professionnelles, les Carsat ou des cabinets spécialisés pour suivre des formations adaptées.
 
@@ -1833,7 +1742,6 @@ De nombreux facteurs expliquent ces mauvais résultats – prévention insuffisa
 L’amendement prévoit des crédits pour ouvrir des postes supplémentaires. Il faut recruter davantage et réduire les vacances de postes. Ces dernières sont si importantes que, dans certaines sections, les salariés n’ont plus accès à un référent de l’inspection du travail pour assurer leur protection et le respect du droit du travail.
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 Remédier à cette situation est également important pour les employeurs, car c’est une garantie que d’autres entreprises ne pratiquent pas le dumping en ne respectant pas le code du travail.
 
@@ -1864,7 +1772,6 @@ Cela étant, je partage votre inquiétude. Sagesse.
 La commission adopte l’amendement II-AS73.
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 En conséquence, l’amendement II-AS74 tombe.
 
@@ -1889,7 +1796,6 @@ Mme Céline Thiébault-Martinez (SOC). Je pense qu’il y a une confusion, monsi
 Une partie des personnels du service est déployée dans les préfectures. Un agent est chargé de l’égalité entre les femmes et les hommes dans chacune d’elles, tout en s’occupant de la lutte contre les discriminations. Les moyens disponibles sont donc très inférieurs à ce qui serait nécessaire pour mener une politique digne de ce nom. Tel est le sens de cet amendement, qui, à mon sens, porte sur la bonne mission.
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 M. le rapporteur pour avis. Au vu de son exposé sommaire, je n’en suis pas certain.
 
@@ -1920,7 +1826,6 @@ Mme Céline Thiébault-Martinez (SOC). Je suis favorable à cet amendement.
 Pour ma part, j’aspire à une réforme de fond de l’ensemble des congés parentaux. Mais, en tout cas, il y a manifestement une volonté d’avancer et de faire évoluer l’approche en matière de rémunération. C’est l’un des éléments-clés pour les femmes et les hommes qui prennent un congé.
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 Il ne me semble pas que l’amendement pose un problème en créant une nouvelle action au sein de cette mission.
 
@@ -1951,7 +1856,6 @@ Dans les faits, ce dispositif demeure peu utilisé et inégalitaire, notamment e
 L’amendement propose de créer une nouvelle action afin, tout d’abord, de financer l’allongement à quatorze jours du congé de deuil parental, en prévoyant son indemnisation à 100 % pour tous. Il s’agit ensuite de supprimer la distinction entre les indemnités journalières dues par l’employeur et celles relevant de la sécurité sociale, pour éviter les démarches médicales ou administratives inutiles. Enfin, le dispositif permettra d’aligner l’indemnisation sur le revenu antérieur net, sans plafond dégressif.
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 La perte d’un enfant est une épreuve et il est normal de soutenir les parents pendant la période de deuil.
 
@@ -1976,7 +1880,6 @@ Il est donc indispensable de maintenir l’aide au permis : ce coup de pouce fai
 M. le rapporteur pour avis. La mesure actuelle est destinée aux jeunes qui sont déjà en apprentissage. Par ailleurs, cette aide forfaitaire, qui existe depuis 2019, induit une rupture d’égalité vis-à-vis des autres étudiants ou des jeunes travailleurs. Qui plus est, elle n’est ni subordonnée à un niveau de ressources ni ajustée en fonction des autres aides perçues. En effet, ce dispositif s’ajoute à de nombreux autres, financés notamment par les collectivités territoriales ou par l’État – permis à 1 euro pour les jeunes, CPF, aides locales. Nous devons rationaliser ces aides et limiter les effets d’aubaine.
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 Avis défavorable.
 
@@ -2001,12 +1904,10 @@ Avis défavorable.
 La commission adopte l’amendement.
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 En conséquence, les amendements II-AS78 de Mme Ségolène Amiot, les amendements identiques II-AS156 de M. Didier Le Gac, II-AS57 de Mme Océane Godard et II-AS77 de M. Jean-Philippe Nilor ainsi que les amendements II-AS43 de M. Didier Le Gac et II-AS75 de M. Stéphane Viry tombent et la commission émet un avis défavorable à l’adoption de l’article 81.
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 # ANNEXE LISTE DES PERSONNES ENTENDUES PAR LE RAPPORTEUR
 
@@ -2033,7 +1934,6 @@ En conséquence, les amendements II-AS78 de Mme Ségolène Amiot, les amendement
 - CFE - CGC – M. Jean-François Foucard, secrétaire national en charge des parcours professionnels, M. Bertrand Mahé, délégué national en charge de l’emploi, et Mme Maylis Rio-Lachaud, conseillère technique en charge de l’emploi
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 - CFTC – M. Fréderic Belouze, chef de file Emploi/chômage
 

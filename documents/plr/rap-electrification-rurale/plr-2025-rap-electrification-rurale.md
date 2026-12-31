@@ -110,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Financement des aides aux collectivités pour l'électrification rurale
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -125,7 +124,6 @@ a) les aides liées au financement d’une partie du coût des travaux de dével
 b) les frais liés à la gestion de ces aides.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -159,7 +157,6 @@ Commentaires techniques
 Données issues de CHORUS pour le montant des restes à payer établis au 31 décembre de l’année N pour les dotations octroyées entre N-1 et N-4, rapportées à la dotation moyenne sur les années N-1 à N-4 tous programmes confondus (P793 et P794).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Le stock est rapporté à la dotation moyenne sur les 4 années antérieures (N-1 à N-4) considérant que l’année N de programmation est réservée à l’engagement des travaux (établissement du programme prévisionnel) et présente peu de consommation de CP.
 
@@ -170,7 +167,6 @@ Le stock de crédits correspond au montant des crédits engagés mais non décai
 La part des départements disposant d’un stock de crédits supérieur à deux années est en très forte régression et n’atteint pas la cible.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ## Équilibre du compte et recettes
 
@@ -201,7 +197,6 @@ Ce sont essentiellement quelques opérations pourtant programmées en début d�
 Les paiements connaissent une augmentation de 5 % par rapport à 2024, en rapport avec la nouvelle règlementation du Facé.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECETTES CONSTATEES ET JUSTIFICATION DES ECARTS
 
@@ -218,7 +213,6 @@ Le mode de financement du Facé a évolué en cours d’année 2025, en applicat
 Jusqu’au 1er août 2025, le CAS Facé est financé par les contributions dues par les gestionnaires des réseaux publics de distribution en application du I bis de l’article L. 2224-31 du code général des collectivités territoriales. Depuis le 1er août 2025, le CAS Facé est financé par une fraction du produit de l’accise sur l’électricité affectée au financement des aides aux collectivités pour l’électrification rurale en application du I bis de l’article L. 2224-31 du code général des collectivités territoriales. La recette obtenue est de 377 M€, en cohérence avec la prévision LFI.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -252,7 +246,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -294,7 +287,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -325,7 +317,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 793 : Électrification rurale
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -350,7 +341,6 @@ Les actions principales du programme 793 font l’objet d’une répartition dé
 ##### INDICATEUR 1.2 : Sécurisation des réseaux basse tension en fils nus
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -399,14 +389,12 @@ Les données en N au titre des exercices N-2 et N-1 sont principalement issues d
 Les données portant sur le stock de fils nus et le nombre de fils nus déposés avec et sans l’aide du Facé en N-1 et N-2 sont renseignées dans l’inventaire de l’année N à partir du SIG des GRD.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ANALYSE DES RESULTATS
 
 En 2025, L’indicateur atteint quasiment la valeur attendue. En l’absence d’aide du Facé, la résorption reste marginale.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 ## Présentation des crédits
 
@@ -473,7 +461,6 @@ En 2025, L’indicateur atteint quasiment la valeur attendue. En l’absence d�
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -505,7 +492,6 @@ En 2025, L’indicateur atteint quasiment la valeur attendue. En l’absence d�
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 <!-- tableau id=p023-t136 pages=23 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -551,7 +537,6 @@ En 2025, L’indicateur atteint quasiment la valeur attendue. En l’absence d�
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -573,7 +558,6 @@ En 2025, L’indicateur atteint quasiment la valeur attendue. En l’absence d�
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ## Justification au premier euro
 
@@ -622,7 +606,6 @@ En 2025, L’indicateur atteint quasiment la valeur attendue. En l’absence d�
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -658,7 +641,6 @@ En 2025, L’indicateur atteint quasiment la valeur attendue. En l’absence d�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 Le montant estimé de 304,52 M€ de CP 2026 qui serviront à couvrir des engagements de 2025 et d’années antérieures, est réparti entre les différentes actions pour les montants suivants :
 
@@ -675,7 +657,6 @@ Le montant estimé de 304,52 M€ de CP 2026 qui serviront à couvrir des engage
 - 0,21 M€ pour les dépenses de fonctionnement.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -713,7 +694,6 @@ En 2025, la consommation réelle en AE est de 189 453 205 €, après traitement
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: ACTION PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 <!-- tableau id=p029-t167 pages=29 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : 04 – Extension des réseaux
@@ -749,7 +729,6 @@ En 2025, la consommation réelle en AE est de 22 851 667 €, après traitement 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: ACTION 30 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p030-t167 pages=30 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : 05 – Enfouissement et pose en façade
@@ -785,7 +764,6 @@ En 2025, la consommation réelle en AE est de 43 427 316 €, après traitement 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: ACTION PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 <!-- tableau id=p031-t167 pages=31 -->
 - **Titre** : 06 – Sécurisation des fils nus (hors faible section)
@@ -821,7 +799,6 @@ La consommation réelle en AE, après traitement des retraits d’engagement, s�
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: ACTION 32 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p032-t167 pages=32 -->
 - **Titre** : 07 – Sécurisation des fils nus de faible section
@@ -857,7 +834,6 @@ La consommation réelle en AE, après traitement des retraits d’engagements, s
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: ACTION PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 <!-- tableau id=p033-t167 pages=33 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : 08 – Fonctionnement
@@ -893,7 +869,6 @@ Ces frais sont en totalité imputés sur le programme 793. En 2025, ils s’él�
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: ACTION 34 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p034-t167 pages=34 -->
 - **Titre** : 09 – Déclaration d'utilité publique (Très haute tension)
@@ -929,7 +904,6 @@ L’avis du gestionnaire de réseaux concerné est requis et le commencement des
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: ACTION PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 <!-- tableau id=p035-t167 pages=35 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : 10 – Intempéries
@@ -965,7 +939,6 @@ En 2025, la consommation en AE est de 37 831 489 €, après traitement des retr
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: ACTION 36 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p036-t167 pages=36 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : 11 – Sécurisation de fils nus
@@ -1005,7 +978,6 @@ En 2025, la consommation réelle en AE est de 80 933 900 €, après traitement 
 # PROGRAMME 794 : Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1026,7 +998,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 Au cours de l’exercice 2025, le programme 794 a connu un engagement complet à l’exception de quelques opérations d’électrification du Cirque de Mafate à la réunion qui ont finalement été retirées. Les paiements sont en augmentation même s’ils restent encore faibles.
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 ## Présentation des crédits
 
@@ -1077,7 +1048,6 @@ Au cours de l’exercice 2025, le programme 794 a connu un engagement complet à
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1120,7 +1090,6 @@ Au cours de l’exercice 2025, le programme 794 a connu un engagement complet à
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 <!-- tableau id=p041-t152 pages=41 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1156,7 +1125,6 @@ Au cours de l’exercice 2025, le programme 794 a connu un engagement complet à
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1197,7 +1165,6 @@ Au cours de l’exercice 2025, le programme 794 a connu un engagement complet à
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 ### Dépenses pluriannuelles
 
@@ -1233,7 +1200,6 @@ Au cours de l’exercice 2025, le programme 794 a connu un engagement complet à
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Le montant estimé de 6,72 M€ de CP 2026 qui serviront à couvrir des engagements de 2025 et d’années antérieures, est réparti entre les différentes actions pour les montants suivants :
 
@@ -1248,7 +1214,6 @@ Le montant estimé de 6,72 M€ de CP 2026 qui serviront à couvrir des engageme
 - et 0,16 Me pour les appels à projets innovants.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 ### Justification par action
 
@@ -1280,7 +1245,6 @@ Ce sous-programme a été sollicité par un nombre de candidatures limité. Les 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p046-t157 pages=46 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1316,7 +1280,6 @@ Les installations concernées ne doivent pas dépasser le seuil de puissance fix
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 <!-- tableau id=p047-t157 pages=47 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1346,7 +1309,6 @@ L’intérêt économique est apprécié opération par opération ou sur l’en
 En 2025, la consommation réelle en AE, après traitement des retraits d’engagement, s’élève à 40 976 € et celle en CP à 17 975 €.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p048-t157 pages=48 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1380,7 +1342,6 @@ En 2025, la consommation réelle en AE, après traitement des retraits d’engag
 Le sous-programme a été créé en 2021. En 2025, la consommation réelle en AE s’élève à 5 080 068 €, après traitement des retraits d’engagements. Toute la ressource en AE, y compris celle issue des reports, est utilisée. La consommation en CP est de 7 575 600 €.
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 <!-- tableau id=p049-t157 pages=49 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1414,7 +1375,6 @@ Le sous-programme a été créé en 2021. En 2025, la consommation réelle en AE
 Le sous-programme a été créé en 2021. Les AE ont été basculées sur le sous-programme de transition énergétique et ont été consommées. En 2025, les CP consommés s’élèvent à 228 325 €.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p050-t157 pages=50 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE

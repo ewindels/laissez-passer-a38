@@ -37,7 +37,6 @@ Sur les 30,6 millions de résidences principales que compte la France au 1er jan
 Cette estimation n’intègre pas la modification des seuils des étiquettes DPE pour les logements de petites surfaces, entrée en vigueur le 1er juillet 2024. Une simulation de l’impact de cette réforme au 1er janvier 2024 conclut à une baisse du nombre de passoires au sein du parc de résidences principales d’environ 120 000 logements supplémentaires. Après la réforme, le nombre de passoires énergétiques de ce parc serait ainsi de 4,1 millions (13,5 % du parc de résidences principales).
 
 <!-- p. 2 -->
-<!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2024 -->
 
 ## 4,2 MILLIONS DE RÉSIDENCES PRINCIPALES SONT DES PASSOIRES ÉNERGÉTIQUES
 
@@ -132,7 +131,6 @@ Ainsi, au 1er janvier 2024, un peu moins d’un million de résidences secondair
 Au total, sur les 37 millions de logements de l’ensemble du parc (résidences principales, rési-dences secondaires, logements vacants), le nombre de passoires énergétiques au 1er  janvier 2024 est estimé à 5,8 millions (15,6 % du parc) contre 6,6 millions (17,8 %) en 2023, soit une baisse d’environ 11 %.
 
 <!-- p. 3 -->
-<!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2024 -->
 
 ## DAVANTAGE DE PASSOIRES DANS LES PETITES SURFACES ET LES LOGEMENTS ANCIENS
 
@@ -197,7 +195,6 @@ par leurs propriétaires, contre respectivement dans ces trois parcs 134 000, 34
 1 Le statut d’occupation n’est connu qu’au 1er janvier 2022, soit avant l’entrée en vigueur du premier seuil énergétique d’indécence des logements très énergivores (450 kWh/m²).
 
 <!-- p. 4 -->
-<!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2024 -->
 
 Encadré 1 - IMPACT DE LA MODIFICATION DES SEUILS DES LOGEMENTS DE PETITES SURFACES (MOINS DE 40 M2)
 
@@ -265,7 +262,6 @@ Graphique 6 : part des étiquettes E, F, G dans les résidences principales par 
 Champs : résidences principales au 1er janvier 2024, France métropolitaine. Sources : Fidéli 2022 ; Ademe, base des DPE octobre 2023-mars 2024. Calculs SDES
 
 <!-- p. 5 -->
-<!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2024 -->
 
 ### Encadré 2 – ZOOM SUR LE PARC LOCATIF PRIVÉ
 
@@ -354,7 +350,6 @@ Champs : résidences principales aux 1er janvier 2023 et 2024, France métropoli
 # >>>
 
 <!-- p. 6 -->
-<!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2024 -->
 
 # >>>
 
@@ -407,7 +402,6 @@ La part des logements énergivores diminue à mesure que le niveau de vie des pr
 Des données complémentaires sur le parc locatif privé sont téléchargeables directement sur le site du SDES.
 
 <!-- p. 7 -->
-<!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2024 -->
 
 ### MÉTHODOLOGIE D’ESTIMATION
 

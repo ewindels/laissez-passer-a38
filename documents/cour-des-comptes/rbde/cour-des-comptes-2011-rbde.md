@@ -64,7 +64,6 @@ EXERCICE EXERCICE EXERCICE EXERCICE 2011 2011 2011 2011
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - TROISIEME PARTIE LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011 — p. 135
@@ -118,7 +117,6 @@ EXERCICE EXERCICE EXERCICE EXERCICE 2011 2011 2011 2011
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - Les vérifications effectuées par la Cour des comptes — p. 277
@@ -211,7 +209,6 @@ M. Gérard Terrien, secrétaire général, assurait le secrétariat de la chambr
 Fait à la Cour, le 23 mai 2012.
 
 <!-- p. 9 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Le projet de rapport soumis à la chambre du conseil avait été préparé par une formation interchambres présidée par M. Babusiaux (jusqu’au 25 mars 2012), puis par M. Briet, présidents de chambre et composée MM. de Mourgues, Mayaud (jusqu’au 9 février 2012), Rémond (à compter du 4 juillet 2011), Monier, Lefas (jusqu’au 17 novembre 2011), Barbé (à compter du 2 mai 2012), Vermeulen, Charpy (depuis le 9 mars 2012), Lefebvre, Mme Trupin, M. Piolé (jusqu’au 9 mars 2012), Mme Briguet (jusqu’au 1er janvier 2012), M. Bourlanges (à compter du 19 septembre 2011), Mmes Bouygard (à compter du 9 mars 2012) et Vergnet et M. Lambert (à compter du 8 juillet 2011), conseillers maîtres. MM. Vallernaud, Feller, avocats généraux, représentaient le procureur général.
 
@@ -244,7 +241,6 @@ Le présent rapport revient sur ces évolutions et sur les premiers effets de la
 L’articulation de ces textes constitue en effet l’une des caractéristiques notables de l’exercice écoulé, qui illustre le renouvellement des conditions de pilotage du budget de l’Etat amorcé depuis plusieurs années : les grands objectifs liés au solde et aux orientations générales ont été fixés par la loi de programmation des finances publiques du 28 décembre 2010, et contrairement à ce qui s’était produit fin 2008 avec la précédente loi de programmation, celle-ci a été effectivement appliquée par les lois de finances de l’année.
 
 <!-- p. 12 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Notamment, les lois de finances rectificatives et le décret d’avance intervenus au cours de la gestion ont eu pour objet et pour effet de maintenir, en dépit des aléas de l’exécution,  le budget de l’Etat dans la trajectoire tracée par la loi de programmation.
 
@@ -303,7 +299,6 @@ Au cours des derniers exercices, ces ajustements ont été opérés plus fréque
 En 2011, le fait que la prévision de croissance figurant dans les deux derniers projets de loi de finances rectificative ait été relativement prudente explique pour partie que les prévisions de recettes fiscales aient été atteintes. De fait, il apparaît plus conforme à l’objectif d’une réduction du déficit et d’une maîtrise accrue des dépenses de l’Etat que la prévision de croissance retenue dans la loi de finances initiale ne s’écarte pas de la moyenne des prévisions internationales. Un tel principe de prudence budgétaire conduirait le gouvernement à programmer le niveau des dépenses au regard d’une prévision de recettes prudente, les éventuelles « bonnes surprises » contribuant alors directement à l’amélioration du solde.
 
 <!-- p. 14 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### - Les mesures fiscales intercalées en cours de gestion
 
@@ -369,7 +364,6 @@ Le résultat en comptabilité générale (chapitre II) atteint quant à lui -88,
 Le troisième résultat à prendre en compte est le résultat en trésorerie (chapitre III), qui correspond au solde du tableau de financement de l’Etat.
 
 <!-- p. 18 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### Trois approches des résultats de l’exercice
 
@@ -402,7 +396,6 @@ La décrue du déficit en 2011 ne doit pas toutefois être analysée à périmè
 [^2]: 2 La charge budgétaire de ces derniers a été supportée en totalité et en une seule fois sur l’exercice 2010 puisque les fonds correspondants ont été versés à la Caisse des dépôts et consignations et à neuf autres opérateurs de l’Etat, mais dans la mesure où
 
 <!-- p. 20 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Si l’on neutralise l’effet sur les déficits 2009 et 2010 des éléments budgétaires exceptionnels (plan de relance, réforme de la taxe professionnelle, investissements d’avenir), le déficit 2011 est en repli de respectivement 15,30 et 14,09 Md€.
 
@@ -429,7 +422,6 @@ Source: Cour des comptes
 [^3]: 3 Cette présentation doit cependant être considérée avec prudence, car elle suppose que la réforme de la taxe professionnelle est entrée en 2011 dans son régime de croisière et que son impact en 2010 peut être rétrospectivement considéré comme transitoire : or, cela n’est pas certain, comme il est indiqué plus avant dans ce rapport (cf. quatrième partie, chapitre II).
 
 <!-- p. 22 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Sur la période 2007-2011, les éléments de l’article d’équilibre se présentent ainsi :
 
@@ -489,7 +481,6 @@ La comparaison d’exercice à exercice entre 2010 et 2011 est rendue difficile 
 La décomposition suivante de l’article d’équilibre des exercices 2010 et 2011, le premier à périmètre courant et corrigé des événements exceptionnels, doit donc être considérée avec précaution, en particulier pour ce qui concerne le solde des comptes spéciaux compte tenu de l’effet exceptionnel évoqué ci-dessus :
 
 <!-- p. 24 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t191 pages=24 -->
 - **Titre** : La formation du solde budgétaire de 2010 à 2011 (en Md€)
@@ -536,7 +527,6 @@ Cet effet ne semble toutefois pas expliquer la totalité du solde 2010.
 En effet, la Cour a procédé, en 2011 et au début de l’année 2012, à un examen d’ensemble du compte d’avances aux collectivités territoriales et des données comptables relatives aux recouvrements de la taxe. 4 Les dégrèvements qui sont imputés par anticipation sur le solde de l’imposition, et par conséquent ne donnent pas lieu à des décaissements et encaissements, se traduisent par des recettes dites « pour ordre » du compte d’avances.
 
 <!-- p. 26 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Il en ressort que les hypothèses avancées en 2011 par l’administration fiscale pour expliquer le solde 2010 ne sont pas confirmées par les données figurant dans les applications des services fiscaux. Celles-ci font apparaître un taux d’auto-imputation de 64 % qui, pour être effectivement supérieur aux estimations initiales, n’atteint pas les 80 % avancés par les services du ministère chargé du budget.
 
@@ -592,7 +582,6 @@ LES RESULTATS DE L’EXERCICE 2011                                              
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Par rapport aux prévisions de la loi de finances initiale, les 0,91 Md€ d’amélioration du déficit résultent de deux effets distincts, l’un relatif au solde des comptes spéciaux, l’autre à la bonne tenue des recettes, auxquels s’ajoutent, pour des montants moins élevés, différents effets de sens contraire sur les grands postes du budget général.
 
@@ -654,7 +643,6 @@ L’écart sur les comptes spéciaux représente également 60 % de l’écart p
 Que ce soit par rapport à la loi de finances initiale ou par rapport à la dernière loi de finances rectificative, ce sont donc les mêmes éléments qui expliquent les écarts constatés dans la formation du solde : le solde des comptes d’affectation spéciale ; le solde des comptes de concours financier ; et le montant des remboursements et dégrèvements, dont l’effet sur le solde est inversé selon que l’on rapporte l’exécution à la loi de finances initiale ou à la dernière loi de finances rectificative, celle-ci ayant surestimé leur coût.
 
 <!-- p. 30 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 #### 2 - Des remboursements et dégrèvements marqués par des inconnues et des risques de reports de charges sur 2012
 
@@ -693,7 +681,6 @@ Les entreprises assujetties à la CET bénéficient d’un dispositif d’écrê
 Sur ce montant, seuls 150 M€ correspondant à l’écrêtement sur la CFE ont été enregistrés, alors que le dispositif doit également s’appliquer à la CVAE. La direction générale des finances publiques n’a pas été en mesure de préciser à la Cour si l’écrêtement des pertes sur la CVAE avait été inappliqué en 2011, ou si, localement, il avait été décompté dans les « autres dégrèvements » du programme 201–Remboursements et dégrèvement d’impôts locaux, ce qui pourrait expliquer que ceux-ci représentent 870 M€ en exécution contre seulement 410 M€ prévus dans la loi de finances initiale.
 
 <!-- p. 32 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Dans la première hypothèse, il y aurait nécessairement un report de charge sur l’exercice 2012, dont l’ordre de grandeur serait de 560 M€ (par différence entre la budgétisation en loi de finances initiale 2011 et l’exécution du seul écrêtement sur la CFE). Dans la seconde, il n’y aurait eu qu’un problème d’imputation de l’écrêtement sur la CVAE en 2011, sans impact sur le solde en 2012.
 
@@ -744,7 +731,6 @@ Le fonctionnement de ce compte et son effet exceptionnel sur le solde budgétair
 Le CAS Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien, créé en 2009, a été utilisé en dépenses pour la première fois en 2011, mais la comptabilisation de 1,3 Md€ de recettes liées à l’attribution de la bande de fréquence 800 MHz a été trop tardive au cours de l’exercice pour que les dépenses programmées sur ce compte soient exécutées ou même engagées. Les recettes enregistrées sur ce compte ont été incluses dans l’équilibre général de la loi de programmation militaire du 29 juillet 2009 pour les années 2009-2014 dans le cadre d’une « interchangeabilité » en pratique entre le budget général et ce compte, en recettes comme en dépenses. Pour l’heure, le solde positif du compte a contribué à améliorer le solde des exercices 2010 et 2011, mais il s’agit d’une situation transitoire si l’on considère que les dépenses programmées devront être finalement engagées sur les exercices 2012 à 2014.
 
 <!-- p. 34 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Au moment où était déposé le dernier projet de loi de finances rectificative de l’année (16 novembre 2011), le profil de l’exécution de ce compte était lui aussi connu, si bien que le maintien d’une prévision à l’équilibre ne correspondait pas à la totalité de l’information dont disposait le gouvernement à cette date.
 
@@ -784,7 +770,6 @@ En fin de gestion, c’est la moindre mobilisation des prêts aux Etats étrange
 La plupart des ajustements aux agrégats de l’article d’équilibre rendus nécessaires par l’évolution de la conjoncture ou le suivi des premières données de l’exécution ont été apportés par les lois de finances rectificatives dans des conditions et pour des montants qui relèvent d’un pilotage réussi, notamment en matière de recettes.
 
 <!-- p. 36 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Ce qui constitue la singularité de l’exercice 2011 en matière d’écart à la prévision, à savoir les 4,62 Md€ de différence entre l’ultime prévision formée mi-novembre 2011 et l’exécution, appelle en revanche une appréciation plus critique. Les principaux postes qui expliquent cet écart peuvent être rangés en quatre catégories :
 
@@ -829,7 +814,6 @@ LES RESULTATS DE L’EXERCICE 2011                                              
 La circulaire du 6 octobre 2011 relative aux dates limites de fin de gestion applicables à l’exercice a rappelé le principe suivant lequel il n’y aurait pas de période complémentaire6, c’est-à-dire qu’aucune opération 6 L’article 28 de la loi organique relative aux lois de finances autorise l’existence d’une période complémentaire mais tend à en restreindre l’usage : « Dans des conditions fixées par décret en Conseil d'Etat, des recettes et des dépenses budgétaires peuvent être comptabilisées au cours d'une période complémentaire à l'année civile, dont la durée ne peut excéder vingt jours. En outre, lorsqu'une loi de finances rectificative est promulguée au cours du dernier mois de l'année civile, les opérations de recettes et de dépenses qu'elle prévoit peuvent être exécutées au cours de cette période complémentaire. (…) »
 
 <!-- p. 38 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 budgétaire ne pourrait plus être réalisée, ni en recettes, ni en dépenses, au-delà du 31 décembre 2011.
 
@@ -866,7 +850,6 @@ Le déficit de l’Etat est inférieur de 0,91 Md€ à ce qui était prévu par
 Les écarts constatés dans la formation du solde s’expliquent principalement par des recettes nettes en hausse significative par rapport aux prévisions et par l’amélioration du solde des comptes spéciaux, passé d’un déficit prévisionnel de -3,42 Md€ en loi de finances initiale et rectificative à seulement -0,63 Md€ à la clôture de la gestion.
 
 <!-- p. 40 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Cette évolution positive du résultat budgétaire doit être toutefois nuancée par le constat que les éléments d’amélioration ne correspondent pas tous à des éléments pérennes. Ainsi, sur les 4,62 Md€ d’écart positif avec la dernière loi de finances rectificative, 2,34 Md€ tiennent à des dépenses non effectuées en 2011 mais qui seront enregistrées en 2012 ou sur les exercices suivants.
 
@@ -885,7 +868,6 @@ Les principes de la comptabilité des opérations budgétaires sont posés à l�
 Conformément à l’article 30 de la LOLF, le compte général de l’ensemble des opérations de l’Etat est établi, pour sa part, sur le fondement de la constatation des droits et des obligations de l’Etat selon les règles comptables applicables aux entreprises, sous réserve des spécificités propres à l’action de l’Etat rassemblées dans le recueil des normes comptables de l’Etat.
 
 <!-- p. 42 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Si la comptabilité des recettes et des dépenses budgétaires est déjà étroitement articulée avec la comptabilité générale, il n’en est pas de même pour la comptabilité des engagements, principalement en raison des limites de l’ancien système d’information financière et comptable de l’Etat, dit « palier LOLF ». La bascule des programmes budgétaires dans Chorus a permis en partie à la comptabilité des engagements de contribuer à la fiabilité des données de la comptabilité générale de l’Etat en apportant des éléments de probation et de confrontation avec les écritures et les opérations d’inventaire qui y sont enregistrées.
 
@@ -934,7 +916,6 @@ Les charges de fonctionnement nettes augmentent de 3,7 Md€. Cette hausse provi
 [^7]: 7 Ces deux derniers résultats ont été retraités conformément à la méthodologie des comptes pro forma pour permettre les comparaisons du fait des changements de méthodes comptables, enrichissements du bilan et corrections d’erreurs intervenus au cours de l’exercice.
 
 <!-- p. 44 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Les charges d’intervention nettes sont en baisse de 26,9 Md€ (soit - 16,1 %). Cette évolution est due à une baisse des charges d’intervention « brutes » (c’est-à-dire avant imputation des produits d’intervention) de 35,9 Md€ et une diminution des produits d’intervention de 9 Md€. Ce phénomène est lié à la réforme de la taxe professionnelle qui avait donné lieu à une compensation pour les collectivités territoriales par voie d’un prélèvement sur les recettes de l’Etat en 2010 (32,2 Md€) comptabilisé en charges et non reconduit en 2011. La baisse des dégrèvements afférents à cette réforme s’élève à 2,7 Md€ et explique également une partie de la baisse des charges d’intervention. La diminution des produits d’intervention est due pour sa part à la baisse des reprises sur provisions pour dépréciation des créances collectées pour le compte de tiers (4,9 Md€ en 2011 contre 12,4 Md€ en 2010, soit une baisse de 7,5 Md€) là aussi du fait de la réforme de la taxe professionnelle. Il y est revenu ci-dessous.
 
@@ -965,7 +946,6 @@ L’impact du transfert des recettes fiscales de ces impôts aux collectivités 
 Le dispositif définitif inclut également l’attribution de ressources complémentaires aux collectivités pour pallier la baisse des cotisations de CET par rapport aux ressources de taxe professionnelle : à ce titre, le transfert des recettes de taxe sur les surfaces commerciales (TASCOM) et de taxe spéciale sur les conventions d’assurances (TSCA) a généré une baisse des produits de l’Etat de -4,6 Md€ sur 2011. De même, l’affectation aux collectivités d’une quote-part des frais d’assiette et de recouvrement sur la taxe d’habitation et des taxes foncières diminue les produits de -1,8 Md€.
 
 <!-- p. 46 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Enfin, le mécanisme transitoire de compensation-relais appliqué en 2010 est définitivement arrêté à compter du 1er janvier 2011, entraînant une diminution des charges de l’Etat de -32,2 Md€. Le coût des nouveaux systèmes de garantie des ressources mis en place sur l’exercice, tels que la dotation de compensation de la réforme de la taxe professionnelle (DCRTP), est évalué à 3,4 Md€, soit une économie globale de -28,8 Md€ pour l’Etat au titre des mécanismes de compensation par rapport à 2010.
 
@@ -1037,7 +1017,6 @@ Passage du solde d’exécution des lois de finances au solde des opérations
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ## II - Les enseignements tirés de l’examen du bilan
 
@@ -1098,7 +1077,6 @@ Le passif augmente de 97,4 Md€ par rapport à 2010 (+5,8 %), dont 84,2 Md€ a
 Les dettes non financières (152,6 Md€ au 31 décembre 2011) diminuent de 2,5 Md€ par rapport à 2010 en raison de la constatation du produits des acomptes de cotisation sur la valeur ajoutée des entreprises (CVAE) dans le cadre de la réforme de la taxe professionnelle (10,4 Md€), partiellement compensée par les crédits de TVA du mois de décembre et les crédits d’impôts sur les sociétés (+4,2 Md€).
 
 <!-- p. 50 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 La trésorerie passive augmente de 13,3 Md€ essentiellement en raison des comptes de dépôts des fonds au Trésor pour 12,1 Md€.
 
@@ -1149,7 +1127,6 @@ Cette augmentation est d’abord imputable, pour environ 3,4 Md€, à la forte 
 Le solde des opérations de trésorerie, négatif depuis l’exercice 2009, continue de se dégrader en raison notamment de la rémunération des fonds non consommables destinés au financement des investissements d’avenir et du plan Campus. La poursuite des opérations de mutualisation des trésoreries publiques sur le compte unique du Trésor 11 La part des emprunts indexés dans la dette négociable s’établit à 12,6 % fin 2011.
 
 <!-- p. 53 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 qui permet de diminuer, toutes choses égales par ailleurs, l’appel au marché ainsi que le montant de la dette brute et, par conséquent, des intérêts payés, s’est accompagnée d’une augmentation des charges de trésorerie, une partie des dépôts étant rémunérée.
 
@@ -1202,7 +1179,6 @@ La Cour avait également souhaité que la charge d’indexation des obligations 
 [^13]: 13 Article 125 de la loi de finances initiale pour 2000. Pour respecter l’équilibre du tableau, une ressource fictive de même montant est inscrite à la ligne « autre ressources de trésorerie ».
 
 <!-- p. 55 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 le besoin de financement de l’Etat ni le volume des ressources à mobiliser pour le couvrir. Seule l’indexation des emprunts arrivant à échéance dans l’année fait l’objet d’un versement aux détenteurs de titres, simultanément au remboursement du principal et à l’indexation au titre des années antérieures. La partie de cette charge qui est comptabilisée dans les lignes relatives aux amortissements de dette à moyen ou long terme apparaît ainsi deux fois dans le besoin de financement de l’année (0,3 Md€ en 2011).
 
@@ -1245,7 +1221,6 @@ Le programme de financement à moyen et long terme net des rachats a été fixé
 [^15]: 15 Par ailleurs, l’impact en trésorerie du déficit budgétaire et, par conséquent, le besoin de financement ont été artificiellement augmentés en 2011 de 2,3 Md€ du fait de la modification de la période complémentaire évoquée au chapitre I.
 
 <!-- p. 57 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Dans son annonce au marché du 21 décembre 2010, l’Agence France Trésor avait indiqué que, compte tenu des dernières opérations de rachats réalisées en toute fin d’année 2010, les tombées d’emprunts à moyen et long terme s’élèveraient en 2011 à 94,8 Md€ au lieu de 96,8 Md€ inscrits dans la loi de finances initiale. En conséquence, les émissions à moyen et long terme nettes des rachats ont été ramenées de 186 Md€ à 184 Md€, sans modification du plafond de variation nette de dette à plus d’un an fixé par la loi de finances initiale.
 
@@ -1295,7 +1270,6 @@ La demande pour les emprunts indexés a été relativement soutenue en début d�
 Les variations du rythme d’inflation induisent une grande volatilité de la charge brute de la dette indexée. Celle-ci a plus que doublé entre 2009 (3,6 Md€) et 2011 (7,5 Md€). En théorie, l’émission de titres indexés sur l’inflation permet de lisser le déficit budgétaire, l’inflation ayant normalement tendance à suivre le rythme de l’activité. En bas de cycle, la dégradation du solde budgétaire serait ainsi en partie compensée par une moindre charge de la dette indexée. L’inverse se produirait en haut de cycle. La récente déconnexion de l’inflation avec le cycle d’activité européen constatée en 2010 et 2011, liée en partie à la hausse des prix pétroliers ainsi qu’au maintien d’une croissance robuste dans les pays émergents, a eu pour effet d’alourdir les charges d’intérêt et de détériorer le solde budgétaire en bas de cycle.
 
 <!-- p. 59 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Cette variabilité est inhérente à l’émission d’emprunts indexés, la provision d’indexation devant être inscrite chaque année en charge budgétaire. L’encours actualisé des titres indexés sur l’inflation française (OATi et BTANi) s’élevant à 76 Md€ fin 2011 et celui des OAT€i à 90 Md€, un choc d’un point sur l’inflation spécifique à la France entraînerait mécaniquement une charge d’indexation supplémentaire de près de 1 Md€17. En cas de choc d’inflation commun à l’ensemble de la zone euro, le supplément d’indexation serait de 1,7 Md€.
 
@@ -1326,7 +1300,6 @@ Dans son rapport de l’an passé, la Cour avait recommandé de « continuer à 
 [^19]: 19 Evalués à 5 Md€ dans la loi de finances initiale, ces décaissement n’ont été en réalité que de 1,5 Md€.
 
 <!-- p. 61 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Trésor de fonds déposés sur des SICAV et de la trésorerie de certaines entités publiques, répond à cette recommandation.
 
@@ -1365,7 +1338,6 @@ Les variations du rythme d’inflation intervenues au cours de l’année 2011, 
 Par ailleurs, l’encours des dépôts des correspondants du Trésor a sensiblement augmenté en 2011 (+12,1 Md€, à 122,6 Md€ en fin d’année). Ces ressources de trésorerie ont contribué à réduire le niveau du besoin de financement de l’Etat, grâce, notamment, à la poursuite de la politique de mutualisation des trésoreries publiques.
 
 <!-- p. 63 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 La Cour réitère deux de ses recommandations antérieures :
 
@@ -1415,7 +1387,6 @@ En reprenant la présentation traditionnelle de l’article d’équilibre des l
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Les exercices 2008 à 2010 ayant été profondément marqués par les mesures fiscales du plan de relance et par la réforme de la taxe professionnelle – qui ont modifié l’ordre de grandeur des remboursements et dégrèvements pour le premier et les prélèvements sur recettes au profit des collectivités territoriales pour la seconde – le dernier exercice présentant un profil d’exécution susceptible d’être comparé à 2011 est l’exercice 2007. Pour autant, la comparaison des montants de recettes disponibles pour couvrir les dépenses du budget général entre ces deux exercices, soit 201,16 Md€ contre 232,44 Md€, montre que l’Etat est loin d’avoir retrouvé le niveau de recettes qui était le sien quatre ans auparavant.
 
@@ -1461,7 +1432,6 @@ L’impact de la réforme de la taxe professionnelle sur les recettes fiscales n
 [^20]: 20 La progression des recettes fiscales en 2010 par rapport à 2009 avait été de +39,3 Md€, mais elle résultait de trois séries de mesures qui ne correspondaient pas à une augmentation réelle des recettes : l’impact de la réforme de la taxe professionnelle qui avait majoré transitoirement les recettes de l’Etat de 14,5 Md€ ; le contrecoup des mesures du plan de relance : +14,5 Md€ ; des mesures de périmètre : +3,3 Md€ ; soit au total 32,3 Md€ sur les 39,3 Md€ d’augmentation globale. Par différence, la progression réelle des recettes fiscales pouvait être estimée à 7,0 Md€.
 
 <!-- p. 69 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ##### Evolution 2003-2011 des recettes fiscales brutes et nettes de l’Etat,
 
@@ -1506,7 +1476,6 @@ Cette croissance est toutefois inégalement répartie selon les impôts, avec +2
 [^22]: 22 La croissance “spontanée” désigne la progression du produit des impôts à législation constante, du fait de la seule conjoncture économique.
 
 <!-- p. 71 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 d) Les mesures de périmètre et de transferts (-1,7 Md€)
 
@@ -1562,7 +1531,6 @@ De surcroît, l’impact sur les recettes des autres mesures fiscales antérieur
 [^23]: 23 L’élasticité se définit comme le rapport entre la progression spontanée du produit d’un impôt donné ou de l’ensemble des recettes fiscales et la progression du PIB. Une élasticité de 1 signifie que le produit de l’impôt progresse dans la même proportion que le PIB (c’est généralement le cas de la TVA). Une élasticité supérieure à 1 signifie que l’impôt augmente plus que proportionnellement au PIB (c’est généralement le cas de l’impôt sur le revenu compte tenu de la progressivité de son barème).
 
 <!-- p. 73 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Mais l’exercice 2011 se distingue des autres exercices affectés par la crise en ceci que le gouvernement a été amené à proposer, au fur et à mesure de la dégradation économique, des mesures de redressement destinées à maintenir le niveau des recettes fiscales fixé initialement pour 2011 et 2012, avec notamment les « plans de redressement » communiqués les 24 août et 7 novembre 2011. Ces mesures, qui produiront l’essentiel de leurs effets en 2012, se sont traduites dès 2011 par un surcroît de recettes de 1,3 Md€, comme il a été indiqué ci-dessus.
 
@@ -1604,7 +1572,6 @@ Les recettes de l’impôt sur le revenu ont augmenté de 4,0 Md€ par rapport 
 Les recettes de la part revenant à l’Etat de la taxe intérieure de consommation des produits énergétiques (TICPE), ex-taxe intérieure sur les produits pétroliers, avec un montant de 14,2 Md€, sont identiques à celles de 2010, ce qui correspond à la fin du déclin enregistré depuis plusieurs années. L’évolution spontanée de ces recettes est redevenue positive (+0,3 Md€), après trois années de baisse.  Des mesures de transfert aux collectivités territoriales ont réduit les recettes de l’Etat de 0,3 Md€. Mais les recettes de TICPE en 2011 ont été artificiellement majorées de 0,2 Md€ par l’imputation de produits qui devaient être rattachés à l’exercice 2010, par suite d’un défaut de paramétrage informatique.
 
 <!-- p. 75 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Les autres recettes fiscales sont passées de 31,8 Md€ en 2010 à 18,3 Md€ en 2011, soit une baisse de 42,4 %. Toutefois, comme il a été indiqué, cette baisse n’est pas significative car les recettes de 2010 incluaient les nouvelles taxes crées à l’occasion de la réforme de la taxe professionnelle. Corrigées de cet effet, les autres recettes fiscales s’élevaient en 2010 à 15,3 Md€, si bien que la progression réelle de 2011 par rapport à 2010 atteint 3,0 Md€, imputable en totalité à la croissance spontanée, après deux années de baisse.
 
@@ -1653,7 +1620,6 @@ L’EXECUTION DU BUDGET 2011                                                    
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 La soustraction du montant des remboursements et dégrèvements à la fois des recettes et des dépenses soulève des questions.
 
@@ -1688,7 +1654,6 @@ Les fonds de concours et attributions de produits représentent quant à eux à 
 A périmètre courant, les recettes non fiscales sont passées de 19,5 Md€ en 2009 à 16,4 Md€ en 2011 (-15,8 %).
 
 <!-- p. 79 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 <!-- tableau id=p079-t192 pages=79 -->
 - **Titre** : Les recettes non fiscales par catégorie (périmètre courant)
@@ -1744,7 +1709,6 @@ Les produits des établissements financiers se sont élevés à 2,8 Md€, en re
 Contrairement à ce qui était prévu en loi de finances initiale, la société de prise de participation de l’Etat (SPPE) n’a versé aucun dividende en 2011. Le remboursement anticipé de ses participations (hors 25 Cette décision a été infirmée par la Cour d’appel de Paris en février 2012.
 
 <!-- p. 81 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 actions DEXIA) est à l’origine de rémunérations inférieures à la prévision effectuée à l’été 2010. S’y ajoutent les effets de la dépréciation des titres DEXIA, achetés en 2008 pour 1 Md€, et qui ont dû faire l’objet de plusieurs provisions depuis dans les comptes de l’Etat (440 M€ en 2008, 237 M€ en 2010, et un montant quasiment identique en 2011).
 
@@ -1799,7 +1763,6 @@ Contrastant avec les résultats des entreprises financières, et à l’exceptio
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 En dehors des dividendes et recettes assimilées (7,8 Md€ en exécution), les autres recettes non fiscales se sont élevées à 8,6 Md€ en 2011, en retrait de 4 % par rapport à la loi de finances initiale (9,0 Md€). Le recul est plus fort par rapport à l’exercice précédent (10,3 Md€). L’absence de recettes exceptionnelles comparables à celles qui avaient été enregistrées en 2010 l’explique en grande partie.
 
@@ -1832,7 +1795,6 @@ La hausse des recettes fiscales nettes résulte pour l’essentiel de la croissa
 Les recettes non fiscales se sont élevées à 16,38 Md€ en 2011 et représentent 8,3 % des recettes nettes de l’Etat. A la différence des recettes fiscales, elles ont enregistré une baisse de 9,8 % par rapport à l’exercice précédent. L’exercice 2011 n’a en effet pas enregistré de recettes exceptionnelles comparables et s’est trouvé confronté à la dégradation de la situation des marchés financiers qui a affecté les prélèvements opérés sur les institutions financières qui se sont élevés à
 
 <!-- p. 85 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 2,8 Md€, en repli de 0,5 Md€ par rapport à la loi de finances initiale 2011 et à l’exécution 2010.
 
@@ -1907,7 +1869,6 @@ La loi de finances initiale 2011 avait programmé 117,12 Md€ de crédits sur l
 Le cas le plus problématique en volume est l’abondement des crédits de rémunérations de la mission Défense hors opérations extérieures (OPEX), qui a été opéré en totalité par le décret d’avance du
 
 <!-- p. 89 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 30 novembre 2011 à hauteur de 158 M€, soit la répétition quasiment à l’identique de l’ouverture de 162 M€ de crédits à laquelle avait procédé, au même moment, le décret d’avance du 30 novembre 2010.
 
@@ -1950,7 +1911,6 @@ En 2011, c’est le coût de l’opération Harmattan en Libye, estimé à 369,5
 Les autres opérations, à l’inverse, étaient prévisibles dans leurs grandes lignes, si bien que le montant des dépenses constatées de 2008 à 2010 aurait dû logiquement conduire à une budgétisation des OPEX de l’ordre de 850 M€.
 
 <!-- p. 91 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 b) Les bourses de l’enseignement supérieur
 
@@ -1985,7 +1945,6 @@ c) L’accueil des demandeurs d’asile
 Le programme 303–Immigration et asile aura bénéficié au cours de la gestion d’abondements à hauteur de 156 M€ en autorisations d’engagement et 147 M€ en crédits de paiement, soit respectivement 31,7 % et 30,1 % des dotations en loi de finances initiale. Ces abondements exceptionnels en proportion ont été justifiés par la progression du nombre de demandeurs d’asile, et par les besoins qui en découlent au titre de l’hébergement et de l’allocation temporaire d’attente (ATA).
 
 <!-- p. 93 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 <!-- tableau id=p093-t191 pages=93 -->
 - **Titre** : Abondements de crédits sur le programme 303-Immigration et asile
@@ -2029,7 +1988,6 @@ La difficulté éprouvée à évaluer avec fiabilité les remboursements et dég
 [^28]: 28 Le PLFR du 11 mai 2011, par exemple, ne mentionnait pas l’abondement des crédits de la mission Remboursements et dégrèvements dans son exposé des motifs et ne lui réservait que trois lignes génériques au titre de la justification des ouvertures de crédits sur les missions du budget général. Le PLFR du 1er août 2011 indique quant à lui que l’abondement de 549,37 M€ de la mission est liée à « la révision à la hausse, au regard des données d'exécution 2011, des remboursements d'impôt sur les sociétés liés à des politiques publiques et à la gestion des produits de l'État », sans plus de précision sur les dispositifs fiscaux à l’origine de cette situation.
 
 <!-- p. 95 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 #### 3 - La garantie apportée par l’Etat dans l’affaire dite des « Frégates de Taïwan »
 
@@ -2060,7 +2018,6 @@ La loi de finances initiale pour 2011 a programmé sur le budget général un mo
 L’année 2011 s’est caractérisée par l’amplification d’un phénomène déjà à l’œuvre depuis 2007 sur le budget général : le montant des autorisations d’engagements disponibles progresse sensiblement plus vite par rapport à la loi de finances initiale que ne le font les crédits de paiements du fait de reports croissants, lesquels se traduisent en bout de chaîne par des taux de consommation qui fléchissent.
 
 <!-- p. 97 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 Hors remboursements et dégrèvements, ce sont ainsi près de 22 Md€ d’autorisations d’engagement qui n’ont pas été consommées en 2011 (contre 15,5 Md€ en 2010, et 11,2 Md€ en 2009). Il s’agit d’un des éléments les plus significatifs de la gestion 2011.
 
@@ -2089,7 +2046,6 @@ Bien que la loi organique ne pose aucune limitation de principe aux reports des 
 [^29]: 29 Circulaire du 9 février 2011 relative aux reports généraux de crédits de 2010 sur 2011 : « En application du principe d’annualité, il ne sera procédé à aucun report systématique d’autorisations d’engagement, excepté lorsqu’elles sont affectées pour servir de support à une opération d’investissement dont il convient de respecter le caractère fonctionnel. »
 
 <!-- p. 99 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 A titre d’exemple, de 2007 à 2010, les lois de finances successives ont mis en place 149,1 M€ d’autorisations d’engagement au bénéfice de la Philharmonie de Paris, mais sur ce montant, 136,10 M€, soit 91 %, ont été redéployés par divers moyens au profit d’autres opérations (34,10 M€ pour les aides à la presse en 2009, 25,00 M€ en 2010 pour la carte musique et l’Institut national de recherche en archéologie préventive…). C’est ce qui explique qu’à la suite de la décision de relancer le chantier de la Philharmonie en novembre 2010, il a été nécessaire d’ouvrir 62,10 M€ d’autorisations d’engagement nouvelles par la loi de finances rectificative du 29 juillet 2011, en contradiction avec les plafonds affichés par la loi de programmation des finances publiques pour la mission Culture.
 
@@ -2118,7 +2074,6 @@ Or, si le progiciel Chorus gère simultanément la comptabilité générale et l
 Cette gestion dérogatoire de la dépense entraîne un risque de sous-évaluation des engagements de l’Etat à la clôture de l’exercice. Ainsi, les demandes de paiement effectuées début 2012 sans engagement juridique préalable et se rapportant à une date d’effet sur 2011 ne sont, par définition, pas prises en compte dans le recensement des engagements de l’année 2011 (132 M€ sont ainsi manquants au 31 décembre 2011). Même si ces opérations correspondent pour partie à des consommations de fluides, les engagements budgétaires de l’Etat au titre de l’année sont sous-évalués. 31 Sur la mission Culture, les investissements liés aux grands chantiers ou aux opérations sur les monuments historiques sont ainsi souvent engagés sur la base d’une tranche financière annuelle et non sur la base de tranches fonctionnelles pluriannuelles. Cette pratique aboutit à sous-estimer le montrant des restes à payer. Le contrôleur budgétaire et comptable ministériel du ministère de la culture et de la communication a ainsi émis un avis défavorable à un marché portant sur le remplacement de centrales de traitement d’air du Centre Georges Pompidou au motif que l’opération globale représentait en réalité 30 M€, alors que le ministère estimait pouvoir engager en 2011 une tranche de 16,35 M€, représentant en fait les autorisations d’engagement disponibles pour cette opération.
 
 <!-- p. 101 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 Ces dérogations devraient cependant être amenées à diminuer à compter de l’exercice 2012.
 
@@ -2167,7 +2122,6 @@ Ces chiffres témoignent de l’usage qui est fait de la réserve de précaution
 [^32]: 32 Circulaire de la direction budget du 6 décembre 2010 relative aux mesures visant à assurer le respect en gestion du plafond de dépenses global de la loi de finances initiale pour 2011.
 
 <!-- p. 103 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 <!-- tableau id=p103-t197 pages=103 -->
 - **Titre** : Evolution de la réserve de précaution sur le budget général en 2011
@@ -2210,7 +2164,6 @@ Depuis plusieurs exercices, la réserve de précaution est utilisée de cette fa
 [^34]: 34 La Cour avait déjà formulé ce constat dans son insertion « Les finances publiques » publiée dans le rapport public annuel 2012.
 
 <!-- p. 105 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 En l’état actuel des pratiques, la réserve de précaution ne peut donc pas être considérée comme un outil effectivement mobilisable pour faire face à une révision significative à la baisse de la prévision de croissance.
 
@@ -2263,7 +2216,6 @@ Le montant total des dépenses brutes exécutées sur le budget général s’é
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 <!-- tableau id=p108-t191 pages=108 -->
 - **Titre** : Evolution des paiements de l’Etat 2010-2011 (en Md€)
@@ -2315,7 +2267,6 @@ Cette double norme est un outil nécessaire de la maîtrise des dépenses de l�
 [^35]: 35 Rapport sur la programmation des finances publiques pour la période 2011 à 2014, annexé à l’article 2.
 
 <!-- p. 110 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 ### A - La norme de dépenses, outil de programmation de
 
@@ -2348,7 +2299,6 @@ En revanche, la Cour a observé dans son rapport du 30 novembre 2011 sur le déc
 [^36]: 36 Par exemple, le ministère de la culture a transféré la responsabilité du financement de la Cinémathèque française au Centre national de la cinématographie (CNC) en deux fois. En loi de finances initiale 2011, il était prévu que le ministère et le CNC prendraient en charge 9,80 M€ chacun. En gestion 2011, il a été décidé que le CNC prendrait en charge la totalité des 19,60 M€ de subvention. La première décision était en principe décomptée à hauteur de 9,80 M€ dans le calcul de l’annuité 2011 de la loi de programmation à périmètre constant par rapport à 2010. La seconde, par définition, ne l’était pas, et a donc contribué, à sa faible échelle, à « tenir » la norme en exécution. En loi de finances initiale 2012, c’est l’équivalent de 10,96 M€ de crédits qui ont fait l’objet d’un transfert de charge entre la mission Médias, livre et industries culturelles en direction du CNC, sans que l’annuité 2012 de la LPFP à périmètre constant ait été corrigée en conséquence.
 
 <!-- p. 112 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 Ces réserves tendent à montrer que la double norme est aujourd’hui stabilisée dans son usage au stade de la programmation de la loi de finances initiale et que son suivi en exécution progresse, mais qu’en tant que véritable plafond de dépenses, elle peut encore faire l’objet d’améliorations.
 
@@ -2394,7 +2344,6 @@ Les paramètres de l’exécution 2011 qui permettent d’apprécier le respect 
 [^37]: 37 Rapport annexé à l’article 2 de la LPFP, page 4 : « En outre, l’inflation rejoindrait un rythme proche de sa progression tendancielle, à 1,5 %, en 2010 et 2011 ».
 
 <!-- p. 114 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 <!-- tableau id=p114-t191 pages=114 -->
 - **Titre** : L’exécution des dépenses 2011 sur les deux périmètres normés
@@ -2450,7 +2399,6 @@ Diverses opérations de débudgétisation38 qui ont vu des opérateurs prendre e
 [^38]: 38 Par exemple, le ministère de l’enseignement supérieur et de la recherche estime qu’il existe un effet de substitution de 68,75 M€ sur le programme 172 – Recherches scientifiques et technologiques pluridisciplinaires, correspondant à une partie de la dotation à l’agence nationale de la recherche qui a « basculé » de fait sur les investissements d’avenir.
 
 <!-- p. 116 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 #### 4 - Le respect des normes de dépenses sur des périmètres élargis
 
@@ -2541,7 +2489,6 @@ L’exercice 2011 se situait à l’intersection de deux budgets triennaux. Il c
 L’exécution 2011 est marquée par un léger dépassement, d’un milliard d’euros, du plafond prévu par la troisième annuité du budget triennal 2009-2011, ce qui constitue une sorte de « retour en ligne » par rapport aux deux exercices précédents qui avaient enregistré des écarts importants à l’annuité (4,75 Md€ en 2009 et 4,22 Md€ en 2010, sans compter les dépenses liées au plan de relance et aux investissements d’avenir).
 
 <!-- p. 120 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 ##### Programmation et exécution des dépenses des missions du budget
 
@@ -2593,7 +2540,6 @@ En exécution, le plafond global des dépenses prévu par le budget triennal 200
 [^40]: 40 Rapport sur l’évolution de l’économie nationale et sur les orientations des finances publiques présenté par le ministre du budget, des comptes publics et de la réforme de l’Etat, juillet 2010.
 
 <!-- p. 122 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 Sur les 18 missions ayant dépassé les plafonds, dix accusent un dépassement supérieur à 5 %, signe de la difficulté qui s’attache, d’une part, à construire des trajectoires fiables à horizon de trois ans et, d’autre part, à maîtriser la dépense en exécution au sein des missions.
 
@@ -2639,7 +2585,6 @@ Au total, 12 missions sur 31 présentent des niveaux d’exécution supérieurs 
 Il s’agit, par ordre décroissant, des missions Immigration, asile et intégration (26,6 %), Ville et logement (4,1 %), Administration générale et territoriale de l’Etat (2,2 %), Culture (1,9 %), Régimes sociaux et de retraite (1,8 %), Engagements financiers de l’Etat (1,7 %), Défense (1,7 %), Travail et emploi (1,1 %) et, dans une moindre mesure, les
 
 <!-- p. 124 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 ##### missions Santé (0,4 %), Recherche et enseignement supérieur (0,2 %), Enseignement scolaire (0,1 %) et Sécurité (0,1 %).
 
@@ -2688,7 +2633,6 @@ Pour plusieurs missions, le niveau de dépenses atteint en 2011 excède les plaf
 La Cour réitère la recommandation suivante :
 
 <!-- p. 126 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 − Recommandation n° 8 - Elargir le périmètre des normes de dépense à ceux des remboursements et dégrèvements qui procèdent de mesures de politiques publiques et à celles des dépenses des comptes spéciaux qui ne présentent pas de différence de nature avec celles du budget général.
 
@@ -2727,7 +2671,6 @@ Cette diminution n’est toutefois qu’apparente car elle résulte du transfert
 [^43]: 43 Ces données intègrent également les dépenses de titre 2 sur fonds de concours.
 
 <!-- p. 130 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 <!-- tableau id=p130-t191 pages=130 -->
 - **Titre** : La masse salariale en valeur (en Md€)
@@ -2791,7 +2734,6 @@ Par ailleurs, il est apparu en cours de gestion que les recettes du CAS Pensions
 Le décret du 19 décembre 2011 portant transfert de crédits a donc organisé un prélèvement sur 22 programmes de crédits de titre 2 destinés aux pensions mais non consommés, pour un montant total de 155,74 M€. Ces crédits ont été transférés au programme 195-Régimes de retraite des mines, de la SEITA et divers, sur son action n° 9 « Contribution exceptionnelle au compte d’affectation spéciale Pension »44. Cet apport de crédits par transfert a été complété par l’ouverture de 70 M€ de crédits sur le même programme par la quatrième loi de finances rectificative. Cette ouverture de crédits, qui a été gagée par des annulations pour en assurer la neutralité dans le périmètre « 0 valeur », compense le recyclage de crédits destinés aux pensions en crédits de rémunérations45 auquel certains ministères avaient procédé.
 
 <!-- p. 132 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 Ce mouvement de transfert apparaît irrégulier au regard de l’article 12-II de la loi organique, dans la mesure où l’emploi des crédits transférés sur le programme 195 ne correspond pas à des actions des programmes d’origine46, comme le prescrit l’article 12-II de la loi organique relatif aux transferts.
 
@@ -2820,7 +2762,6 @@ Sur d’autres missions, l’écart peut être important entre le plafond d’em
 [^47]: 47 Seule la moitié des agents devant être transférés au programme 156-Gestion des finances et des ressources humaines au titre de la contribution à la mise en place des centres de services partagés CHORUS dans les services déconcentrés a rejoint les services concernés.
 
 <!-- p. 134 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 Ainsi, sur la mission Enseignement scolaire, le plafond d’emplois de 983 060 ETPT a été respecté, avec des effectifs de 973 729 ETPT au 31 décembre 2011. En ce qui concerne les programmes du ministère chargé de l’éducation, la réalisation du schéma d’emplois de 2011 a été supérieure à la prévision de 811 ETP. Les départs en retraite ont été supérieurs de 1 149 ETP, en particulier en raison du départ anticipé de nombreuses mères de trois enfants, si bien que le nombre total de sorties, toutes causes confondues, s’est révélé supérieur aux prévisions de 495 ETP. Quant aux entrées, elles sont inférieures de 316 ETP aux prévisions, essentiellement en raison d’un rendement moindre des concours de recrutement d’enseignants du second degré. Le taux de non remplacement d’un départ en retraite sur deux a été respecté pour les cinq programmes du ministère chargé de l’éducation, avec une réduction des effectifs de 16 924 pour 34 199 départs en retraite.
 
@@ -2849,7 +2790,6 @@ Interrogés sur ces perspectives, le ministère chargé du budget a indiqué sou
 [^49]: 49 L’article 3 dispose : « les emplois permanents de l’Etat et des établissements publics de l’Etat énumérés ci-après ne sont pas soumis à la règle énoncée à l’article 3 du titre Ier du statut général [emploi de fonctionnaires titulaires] : (…) 6° Les emplois occupés par les assistants d’éducation, les maîtres d’internat et les surveillants d’externat des établissements d’enseignement. »
 
 <!-- p. 136 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 ## III - La masse salariale
 
@@ -2893,7 +2833,6 @@ Pour des montants certes moins importants, la situation de la mission Agricultur
 Le second facteur qui explique le dépassement des prévisions de la loi de finances initiale est propre à la mission Enseignement scolaire et tient à la croissance importante des heures supplémentaires. Ce phénomène s’explique en partie par les difficultés rencontrées dans certains établissements pour pourvoir la totalité des enseignements par des enseignants rémunérés sur « heures postes » ou sur « blocs de moyens provisoires », modes habituel de rémunération des professeurs. Il s’inscrit également dans un mouvement constaté depuis plusieurs années. Ainsi, l’abrogation des décrets dits « de Robien », qui avaient entraîné des suppressions de postes, n’a pas donné lieu au rétablissement des postes supprimés mais à un abondement équivalent en heures supplémentaires. Le recours aux heures supplémentaires est de surcroît utilisé pour engager de nouveaux dispositifs éducatifs sans créer de postes ou sans modifier les obligations réglementaires de service des enseignants (par exemple l’accompagnement éducatif au collège). Le montant total des heures supplémentaires a représenté 1,3 Md€ en 2011, soit 2,2 % de la masse salariale de la mission.
 
 <!-- p. 138 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 Ces différentes situations qui traduisent les difficultés à contenir la progression de la masse salariale conduisent à s’interroger sur les conditions dans lesquelles la trajectoire prévue par la programmation pluriannuelle pourra être respectée. La loi de programmation des finances publiques a prévu une hausse de 0,6 Md€ de la masse salariale en 2011, suivie d’une diminution de 1 Md€ à l’horizon 2013. La loi de finances initiale pour 2012 prévoit ainsi une diminution de 0,5 Md€ (à périmètre constant et hors pensions), qui constituerait une rupture avec la tendance à l’augmentation de la masse salariale observée traditionnellement. Mais cet objectif ne pourra être tenu que si ces deux facteurs, retour catégoriel et recours aux heures supplémentaires, sont maîtrisés à l’égal de la réduction des effectifs.
 
@@ -2936,7 +2875,6 @@ L’orientation générale consistant à mieux évaluer et à réviser à la bai
 - les dépenses fiscales sont encore mal évaluées, tant en termes en termes de coût (sous forme de pertes de recettes) que d’efficacité ;
 
 <!-- p. 141 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 - la première tentative de limitation du coût des dépenses fiscales engagée en 2008, construite autour d’une règle de gage de toute mesure nouvelle, n’a débouché sur aucun résultat tangible et s’est trouvée interrompue par le volet fiscal du plan de relance dès 2009.
 
@@ -2981,7 +2919,6 @@ Le caractère réducteur de la liste des dépenses fiscales présentée dans l�
 [^52]: 52 Ainsi la Cour a-t-elle considéré, dans son rapport public d’évaluation de la politique en faveur de l’assurance-vie (janvier 2012), que le régime sui generis applicable aux produits d’assurance-vie transmis lors du décès de l’assuré devrait être reclassé en dépense fiscale.
 
 <!-- p. 143 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 ### B - Une diminution du coût des dépenses fiscales à peine
 
@@ -3039,7 +2976,6 @@ De plus, l’évaluation de la dynamique du coût des dépenses fiscale est enco
 [^54]: 54 Dont 1,1 Md€ au titre du taux réduit de TCA, exclu à compter de 2011 de la liste des dépenses fiscales.
 
 <!-- p. 145 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 Ces difficultés d’évaluation soulignent le risque que représente le recours à la dépense fiscale. Non seulement son coût est difficile à réguler, mais il est mal connu des administrations, comme en attestent de surcroît de nombreux exemples de dispositifs instaurés sur la base d’une évaluation qui s’est avérée avec le temps très inférieure à la perte de recettes finalement supportée par les finances publiques.
 
@@ -3082,7 +3018,6 @@ L’ensemble de ces facteurs amène à relativiser le début de réduction du co
 Les dépenses fiscales sont presque toujours conçues et gérées indépendamment des programmes et missions auxquels elles sont le plus souvent artificiellement rattachées. Leur gestion quasi exclusive par le ministère chargé du budget, et plus particulièrement au sein de ce dernier par la direction générale des finances publiques (direction de la législation fiscale), est dominée par les préoccupations juridiques et la portée des effets incitatifs ou redistributifs de la règle fiscale. Elle est ainsi coupée de la programmation budgétaire d'ensemble, isolée de la démarche de performance et peu impliquée dans les efforts de maîtrise de la dépense.
 
 <!-- p. 147 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 ### A - Les dépenses fiscales demeurent encore étrangères à
 
@@ -3123,7 +3058,6 @@ Depuis 2008, l’attention des pouvoirs publics et les travaux conduits par les 
 [^58]: 58 « Il apparaît nécessaire d’établir un cadre plus cohérent pour l’ensemble de la politique fiscale de l’épargne. Les dépenses fiscales poursuivent de multiples objectifs qui sont divergents, sinon concurrents. Leur efficience n’en est que plus limitée. Dans un contexte de rationalisation de la dépense fiscale, les pouvoirs publics devraient prioritairement limiter et hiérarchiser les objectifs dans le domaine de l’épargne. » (rapport précité, p. 123).
 
 <!-- p. 149 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 Cependant, en supposant que ce ratio est avéré, 7 % du coût total des dépenses fiscales résulteraient d’une multitude de dispositifs de très faible ampleur, tout en représentant un total de près de 5 milliards d’euros. L’enjeu d’une rationalisation de ces multiples dispositifs est donc substantiel, et les objectifs de réduction des dépenses fiscales gagneraient à s’appuyer davantage sur les dépenses jugées inefficaces, mêmes si leurs montants unitaires apparaissent faibles.
 
@@ -3166,7 +3100,6 @@ Les dépenses d’intervention imputées sur le titre 6 ont représenté en 2011
 La construction du budget triennal 2011-2013 effectuée dans le cadre de la loi de programmation des finances publiques (LPFP) du 28 décembre 2010 s’est appuyée sur des règles transversales d’économies ambitieuses pour les dépenses d’intervention, autour d’un « réexamen systématique des dispositifs d’intervention, avec pour objectif le même effort de 10 % à horizon 2013 que sur le fonctionnement »59.
 
 <!-- p. 151 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 Bien que l’objectif d’une réduction globale des dépenses de 10 % ait ainsi été explicitement affiché, les efforts déclinés par catégories de dépenses dans le rapport annexé à la loi de programmation des finances publiques 2011-2013 n’ont porté, en réalité, que sur un périmètre restreint aux dépenses classées dans les catégories dites « de guichet » et « discrétionnaires », soit une masse de 58,9 Md€ en loi de finances initiale 2011, avec une cible d’économies à trois ans de 2,4 Md€, soit une réduction de 4 % d’ici 2013 appliquée à ce périmètre.
 
@@ -3221,7 +3154,6 @@ Sans se prononcer sur le caractère réaliste de cette trajectoire, compte tenu 
 Les catégories construites par les services du ministère chargé du budget pour décliner les objectifs de la loi de programmation ne correspondant pas à celles fixées par la LOLF, la traduction dans ce « périmètre » des objectifs triennaux à fin de comparaison avec les dotations inscrites en loi de finances initiale 2011 puis avec l’exécution est nécessairement conventionnelle.
 
 <!-- p. 153 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 Le périmètre construit à partir des catégories de la loi de programmation (guichet, discrétionnaires, dotations normées) différant de celui du titre 6 hors dépenses remboursements et dégrèvements, des ajustements lui ont été appliqués par les services du ministère chargé du budget au titre du suivi de la loi de programmation, à la fois pour en exclure ou y intégrer tel ou tel dispositif.
 
@@ -3267,7 +3199,6 @@ Les principaux écarts constatés sur les dépenses dites « de guichet » porte
 Mais en l’absence de données 2010 pro forma sur le périmètre qui a finalement été considéré en 2011 comme étant soumis aux plafonds de la loi de programmation, la vérification du respect des objectifs – la stabilisation des dépenses dites « de guichet » et la baisse de 0,7 Md€ des dépenses discrétionnaires - est problématique. De surcroît, si la trajectoire dessinée pour 2012 sur le périmètre des dépenses dites « de guichet » et des dépenses discrétionnaires est affichée comme étant conforme à la loi de programmation, les services du ministère chargé du budget ont confirmé à la Cour que les annuités 2011 et 2012 ne pourront pas non plus être comparées l’une à l’autre en toute rigueur du fait des mesures de transfert et de périmètre qui sont à nouveau intervenues dans la loi de finances initiale pour 2012.
 
 <!-- p. 155 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 <!-- tableau id=p155-t316 pages=155 -->
 - **Titre** : La trajectoire des dépenses d’intervention en 2012 (en Md€)
@@ -3311,7 +3242,6 @@ Le caractère obligatoire ou fortement contraint des dépenses d’intervention 
 Au vu des éléments rassemblés par la Cour dans le cadre de ses contrôles sur l’exécution budgétaire mission par mission, il apparaît que peu de ministères se sont mis en situation de procéder à un tel pilotage. Et l’absence de réels leviers d’action a parfois pour substitut des artifices de programmation et de gestion.
 
 <!-- p. 157 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 Les sous-budgétisations dans la loi de finances initiale et les reports de charges en fin de gestion en sont un symptôme. Les exemples des bourses d’enseignement supérieur ou des aides à l’hébergement et l’allocation temporaire d’attente ont déjà été évoqués.
 
@@ -3362,7 +3292,6 @@ Les opérateurs de l’Etat sont les entités dotées de la personnalité morale
 La liste des opérateurs varie beaucoup d’une année sur l’autre et a été très instable depuis 2007. Le champ des opérateurs recouvre par ailleurs des réalités très diverses selon leur taille, l’origine de leurs ressources, leur poids dans les missions auxquelles ils se rattachent, leur forme juridique ou la date de leur création.
 
 <!-- p. 160 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 Deux tendances parallèles peuvent cependant être distinguées : globalement, une réduction du nombre d’opérateurs, puisque ceux-ci sont passés de 798 en 2007 à 584 en 2011 sous l’effet de déclassements et de mesures de recomposition ; et ministère par ministère, une utilisation croissante du mode de gestion par « agences », qui vise à confier à des opérateurs des pans de plus en plus importants des politiques publiques.
 
@@ -3440,7 +3369,6 @@ Cette progression est la plus élevée de la période. Si elle intègre des modi
 Depuis le 1er janvier 2009, les opérateurs sont soumis à un plafond d’emplois fixé chaque année dans la loi de finances en vertu de l’article 64 de la loi de finances initiale pour 2008. Alors que la circulaire de la direction du budget en date du 25 avril 2008 précisait que ce plafond ne devait comporter que les seuls emplois financés sur ressources d’État, excluant les emplois non permanents et financés sur ressources propres, à partir de la loi de finances initiale 2011, le seul critère de la permanence de l’emploi a été retenu, quelle que soit l’origine du financement, élargissant ainsi le champ des emplois sous plafond.
 
 <!-- p. 164 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 A périmètre courant, les plafonds d’emplois des opérateurs ont considérablement augmenté entre 2009 et 2011, avec toutefois des tendances diverses selon les missions.
 
@@ -3490,7 +3418,6 @@ Ces deux objectifs chiffrés ont été rappelés par la circulaire budgétaire d
 La réduction des dépenses de personnel de 1,5 % correspond, de façon globale, au non-remplacement d’un départ à la retraite sur deux, mais intègre à travers cet objectif général des possibilités de différenciation entre opérateurs à l’échelle de chaque ministère. De fait, au niveau de chaque mission, la mise en œuvre de cet objectif s’est faite de façon diversifiée.
 
 <!-- p. 166 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 En premier lieu, les opérateurs de la mission interministérielle Recherche et enseignement supérieur, qui représentent 64 % des emplois sous plafond des opérateurs de l’Etat (233 142 sur 365 928), ont été dispensés de cette norme transversale. Il en a été de même des opérateurs de la mission Immigration et asile.
 
@@ -3523,7 +3450,6 @@ Le montant des subventions pour charge de service public attribuées aux opérat
 De surcroît, d'évolution des subventions est hétérogène entre les opérateurs, sans qu’une orientation claire d’ensemble à la baisse (même modeste) puisse être distinguée.
 
 <!-- p. 168 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 <!-- tableau id=p168-t197 pages=168 -->
 - **Titre** : Opérateurs selon l’évolution 2010 – 2011 des subventions
@@ -3604,7 +3530,6 @@ Au total, concours budgétaires et fiscalité transférée représentent ensembl
 Afin que les collectivités territoriales contribuent à la stratégie de maîtrise des dépenses de l’Etat, l’article 7 de la loi de programmation des finances publiques du 28 décembre 2010 a vu la mise en place d’un périmètre ad hoc soumis à une norme de stabilisation en valeur. Ce périmètre est plus étroit que les concours budgétaires considérés dans leur ensemble puisqu’il comprend les prélèvements sur recettes, hors fonds de compensation pour la TVA (FCTVA) et dotations issues de la réforme de la fiscalité locale61, ainsi que les crédits budgétaires de la mission Relations avec les collectivités territoriales et de la dotation générale de décentralisation de la formation professionnelle inscrite sur la mission Travail et emploi. Il représente 50 % des transferts financiers et 69 % des crédits budgétaires de l’Etat aux collectivités territoriales.
 
 <!-- p. 173 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 Les prélèvements et dépenses constatés sur ce périmètre ont atteint 50,591 Md€ en exécution, pour une prévision de 50,562 Md€. La stabilisation en valeur prévue par la loi de programmation des finances publiques n’a donc pas été strictement respectée.
 
@@ -3654,7 +3579,6 @@ En 2011 ont été versées les nouvelles dotations issues de la réforme de la f
 L’analyse de la variation des prélèvements sur recettes entre 2010 et 2011 nécessite donc de neutraliser ces effets de périmètre. 62 Le montant inscrit dans la loi de finances initiale (2,53 Md€) a été réévalué et abondé de 0,414 Md€ par la loi de finances rectificative du 2 novembre 2011 puis de 0,424 Md€ par la loi de finances rectificative du 28 décembre 2011.
 
 <!-- p. 175 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 Le tableau suivant présente l’exécution 2010 retraitée des effets de la réforme de la taxe professionnelle et de la sortie du produit des amendes de police du périmètre des prélèvements sur recettes.
 
@@ -3708,7 +3632,6 @@ En 2011, le produit des amendes reversé aux collectivités locales n’a plus t
 Hors dégrèvements d’impôts locaux, les dotations du budget général se sont élevées en 2011 à 6,3 Md€ contre 6,8 Md€ en 2010. Les crédits de la mission Relations avec les collectivités territoriales (2,6 Md€ en CP) ont enregistré une diminution de 106 M€ dont l’essentiel
 
 <!-- p. 177 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 (82,5 M€) porte sur le programme 122-Concours spécifiques et administration. En 2010, la loi de finances rectificative de fin d’année avait ouvert sur ce programme des crédits à hauteur de 75 M€ dans le cadre du fonds de soutien aux départements.
 
@@ -3773,7 +3696,6 @@ Enfin, de nouveaux transferts de TICPE (ex-TIPP) sont intervenus dans la loi de 
 [^63]: 63 Montant des dépenses du programme 201-Remboursements et dégrèvements d’impôts directs locaux, proche de la somme des ordonnancements de dégrèvements retracés dans les transferts financiers de l’Etat aux collectivités locales
 
 <!-- p. 179 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 <!-- tableau id=p179-t191 pages=179 -->
 - **Titre** : Fiscalité transférée aux collectivités locales (Exécution 2011 en Md€)
@@ -3818,7 +3740,6 @@ Le volume total des transferts financiers aux collectivités territoriales s’e
 La fiscalité transférée aux collectivités locales enregistre quant à elle une progression de 25 % par rapport à 2010 qui résulte principalement de la réforme de la contribution économique territoriale et reflète également la progression des droits de mutations à titre onéreux transférés aux départements dans le cadre de la décentralisation.
 
 <!-- p. 181 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 Sur le périmètre des dépenses des collectivités territoriales soumis à une norme de stabilisation en valeur, la dépense s’est établie à 50,59 Md€, soit à un niveau légèrement supérieur au plafond fixé (50,56 Md€).
 
@@ -3843,7 +3764,6 @@ en faveur de zones géographiques et de publics particuliers dont la compensatio
 (SNCF, RATP, Mines et Marins).
 
 <!-- p. 183 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 ## I - Un exercice clos sans dettes de l’Etat à l’égard
 
@@ -3900,7 +3820,6 @@ La créance nette de 0,025 Md€ de l’Etat sur la sécurité sociale au 31 dé
 [^65]: 65 Selon la situation nette au 31 décembre 2010 actualisée au 30 juin 2011. 66 En vertu de l'article LO. 111-10-1 du code de la sécurité sociale, le Gouvernement communique au Parlement deux fois par an « un état semestriel des sommes restant dues par l'Etat aux régimes de base de sécurité sociale ».
 
 <!-- p. 185 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 ##### Situation nette des relations Etat – sécurité sociale en fonction des
 
@@ -3978,7 +3897,6 @@ La créance nette de 0,025 Md€ de l’Etat sur la sécurité sociale au 31 dé
 Au 31 décembre 2011, les dispositifs de prestations gérées par les régimes de base de sécurité sociale et financées par le budget de l’Etat présentent une situation quasiment équilibrée, avec une créance de l’Etat de seulement 8,3 M€. Pour autant, cette situation recouvre elle-même des excès et des insuffisances de financement.
 
 <!-- p. 187 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 En effet, le programme 304-Lutte contre la pauvreté, au titre du RSA (activité, contrats aidés et prime de fin d’année), du RSTA et de la prime de retour à l’emploi attribuée dans le cadre de l’expérimentation du RSA, présente un excédent de financement (99,6 M€ soit près de 19 % des ouvertures de crédits budgétaires), sous l’effet d’une montée en charge du dispositif moins rapide que prévu s’agissant du RSA, de délais de traitement longs des demandes de RSTA et d’une créance non mobilisée au 31 décembre 2011 au titre du dispositif de prime de retour à l’emploi.
 
@@ -4013,7 +3931,6 @@ Par ailleurs, des insuffisances de financement peuvent être observées au titre
 [^67]: 67 Aide à domicile, avantages en nature dans les hôtels, cafés, restaurants et abattement en faveur des particuliers employeurs cotisant sur l’assiette réelle. 68 Régime général, régime social des indépendants et régime agricole. 69 S’agissant du régime général, les flux de dépenses au titre de 2010 seront connus en juin 2012.
 
 <!-- p. 189 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 ### C - Les subventions aux régimes spéciaux de retraite
 
@@ -4052,7 +3969,6 @@ Cette année, la Cour a souhaité prolonger cette approche en analysant la parti
 L’organisation des relations entre l’Etat et le budget de l’Union européenne (UE) a beaucoup évolué mais selon une logique constante, quoique celle-ci n’ait pas été appliquée dans tous les domaines avec le même calendrier : n’a été progressivement conservé dans le budget de l’Etat que ce qui le concernait directement (prélèvement sur recettes au profit de l’UE notamment), les sommes ne faisant que transiter par les caisses de l’Etat n’étant retracées que dans sa comptabilité générale (aides reçues pour des tiers et ressources propres dont l’appartenance à l’UE est acquise dès le moment de leur constatation).
 
 <!-- p. 192 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 Les tableaux ci-après résument la situation des flux observés, en 2011, dans chacune de ces deux catégories d’opérations :
 
@@ -4109,7 +4025,6 @@ b) La structure des ressources à mettre à disposition de l’UE a sensiblement
 [^74]: 74 Voir, sur ces points, RRGBE 2010 page 161.
 
 <!-- p. 194 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 Il est à noter, toutefois, surtout dans ce contexte, qu’il y a eu, en 2011, c'est-à-dire avant que les montants à payer au titre des ressources TVA et RNB ne fassent, sur la base de calculs plus affinés, l’objet de corrections au titre des années antérieures, un recul temporaire de la place de la ressource RNB (moins de 71 % du total des ressources à recouvrer au profit de l’UE en 2011 contre plus de 73 % les deux années précédentes) et une augmentation de celle de la ressource TVA (19,1 % du total recouvré de l’année contre 18,2 % en 2009, première année d’application de la DRP en vigueur, et 16,8 % en 2010). Bien que l’on reste loin des niveaux atteints, avant les corrections de 2009, en 2007 (25,9 % de ressources TVA dans le montant total des ressources à collecter pour l’UE au cours de l’exercice) et en 2008 (23,6 %), il y a donc eu, en 2011, un ressaut temporaire de la place de la ressource TVA. Cette situation s’explique par le fait que les appels de fonds de 2011 ont été faits, comme toujours, sur la base de prévisions d’évolutions spontanées des RPT et des ressources TVA, toutes deux dynamiques dans les prévisions économiques du moment, et que, pour financer un budget communautaire 2011 prévu en augmentation de 2,9 %, il n’a pas été nécessaire, compte tenu de ces évolutions projetées, de faire grandement appel, pour équilibrer le budget de l’UE, à la ressource RNB. On s’attend, compte tenu des évolutions observées depuis lors, à ce qu’il y ait lieu à des régularisations, notamment pour la TVA, en 2012 et 2013 ;
 
@@ -4136,7 +4051,6 @@ i) Le seul point à signaler, au titre des opérations de RPT désormais gérée
 La France est engagée dans plusieurs mécanismes d’assistance financière aux Etats membres de la zone euro mais seul le premier plan d’aide à la Grèce, adopté en 2010, a eu un impact budgétaire direct en 2011. Les garanties accordées par la France au titre des instruments financiers émis par le Fonds européen de stabilité financière (FESF) font peser un risque potentiel sur le budget de l’Etat mais n’ont pas eu à ce jour d’impact budgétaire.
 
 <!-- p. 196 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 Les mécanismes d’assistance financière des Etats de la zone euro
 
@@ -4191,7 +4105,6 @@ Le compte de concours financiers n’a pas été sollicité au titre des program
 [^76]: 76 Décidé par le Conseil de l’Union européenne le 13 mars 2012, le deuxième plan d’aide à la Grèce s’élève à 130 Md€ maximum sous forme de prêts versés par le FESF et le FMI jusqu’en 2014.
 
 <!-- p. 198 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 Le programme 854 – Prêts à des Etats de l’Union européenne dont la monnaie est l’euro ne sera donc plus sollicité pour le versement des prêts à la Grèce. Le reliquat d’autorisations d’engagement (5,41 Md€ correspondant à la part française restant à verser au titre du premier programme) devra en conséquence être annulé dans la plus prochaine loi de finances de l’année 2012.
 
@@ -4228,7 +4141,6 @@ A ces flux budgétaires et financiers traditionnels entre la France et l’Union
 [^78]: 78 Le relevé de consommation des garanties au 31 décembre 2011, établi par le FESF, affiche le chiffre de 6,23 Md€, auquel il convient d’ajouter 1,08 Md€ au titre de la garantie apportée à l’émission obligataire du 5 janvier 2012.
 
 <!-- p. 200 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 Au titre du premier plan d’aide à la Grèce décidé en mars 2010, la France s’est engagé à hauteur de 16,8 Md€ sous la forme d’un prêt bilatéral. Si la totalité des autorisations d’engagement a été consommée dès 2010, les versements en crédits de paiements se sont élevés à 4,45 Md€ en 2010, puis à 7,34 Md€ en 2011. En contrepartie, l’Etat a enregistré 409 M€ de recettes liées aux intérêts et aux commissions de tirage attachés aux tranches du prêt déjà versées.
 
@@ -4267,7 +4179,6 @@ Ces perspectives globales relèvent du rapport que la Cour consacre chaque anné
 Les développements ci-dessous évoquent la soutenabilité des missions budgétaires qui composent le budget général et les comptes spéciaux. Elle ne relève donc pas d’une appréciation macroéconomique (sauf éventuellement pour certaines missions très sensibles à la conjoncture) mais repose sur la définition plus restreinte de la « soutenabilité » posée par le décret du 27 janvier 2005 et appliquée par les contrôleurs budgétaires et comptables ministériels (CBCM). Celle-ci consiste en une appréciation de la sincérité de la programmation budgétaire initiale, c’est-à-dire de la correcte évaluation des dépenses obligatoires et des charges qui devront être couvertes dans l’année, ainsi qu’en l’identification des risques éventuels de « dérapage » de la dépense à court terme et moyen terme (cf. encadré ci-dessous).
 
 <!-- p. 204 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 De ce point de vue, les principaux paramètres susceptibles d’affecter la soutenabilité des missions budgétaires sont :
 
@@ -4306,7 +4217,6 @@ La sous-budgétisation dans la loi de finances initiale du programme 231–Vie �
 Troisième exemple, le programme 183–Protection maladie, dont les dépenses ont progressé en euros courants de 71 % entre 2007 et 2011, principalement au titre de l’aide médicale d’Etat (AME). Les réévaluations successives en lois de finance et les redéploiements de crédits intervenus au sein de la mission Santé ont permis de financer cette dynamique, mais ceux-ci rencontrent leurs limites. En, 2011, les dépenses au titre de l’AME se sont révélées supérieures de 45 M€ à la budgétisation de la loi de finances initiale, pour atteindre 584,93 M€.
 
 <!-- p. 206 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 ## II - Une couverture des engagements pluriannuels
 
@@ -4337,7 +4247,6 @@ Depuis plusieurs exercices, la Cour exprime également ses réserves quant à la
 Initialement, l’AFITF devait couvrir une partie de son financement par l’affectation de la taxe poids lourds, mais le report d’année en année de cette dernière s’est traduit jusqu’à l’exercice 2011 par un appel croissant au financement du budget général. En 2011, alors que la subvention d’équilibre allouée à l’AFITF pour lui permettre de couvrir ses paiements avait été budgétée à hauteur de 974 M€, celle-ci a finalement atteint 1,37 Md€, après un abondement extrabudgétaire de 400 M€ via un fonds de concours alimenté par la société concessionnaire de l’autoroute A63 entre Bordeaux et Bayonne. Cette dernière solution correspond à un mode de financement qui évite l’appel direct au budget de l’Etat, mais il ne s’agit pas d’une solution durable : seule l’entrée en vigueur de la taxe poids lourds déterminera si les engagements de l’AFITF peuvent être honorés en stabilisant, voire en modérant la contribution directe du budget de l’Etat après cinq années d’engagements croissants, alors même que les recettes progressent à un rythme beaucoup moins soutenu.
 
 <!-- p. 208 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 ##### Évolution des engagements et des recettes de l’AFITF sur la période
 
@@ -4408,7 +4317,6 @@ Le premier principe qui s’impose au gouvernement dans la construction et l’e
 [^79]: 79 Celui-ci prend la forme d’une circulaire du 22 janvier 2009. Il ne s’agit donc pas d’un texte réglementaire à proprement parler.
 
 <!-- p. 211 -->
-<!-- entete-page: 230 COUR DES COMPTES -->
 
 Celui-ci est rappelé par l’article 32 de la loi organique, et a fait l’objet de diverses précisions par le conseil constitutionnel, qui a notamment jugé que « la sincérité se caractérise par l'absence d'intention de fausser les grandes lignes de l'équilibre déterminé par la loi de finances. »80.
 
@@ -4449,7 +4357,6 @@ Les reports de crédits opérés depuis les programmes associés au plan de rela
 [^82]: 82 Le projet de loi de finances rectificative du 19 décembre 2008 indiquait ainsi à propos du plan de relance : « Cette mission est créée pour une durée de deux ans. L’intégralité des autorisations d’engagement sont ouvertes dans le présent projet de loi. Certains paiements pourront, en matière d’investissement et de logement, être réalisés sur l’année 2010 : les crédits de paiement correspondants seront alors ouverts dans le projet de loi de finances pour 2010. Les crédits non consommés à la fin de l’année 2010 seront annulés. »
 
 <!-- p. 213 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 Par ailleurs, le décret en date du 19 décembre 2011, par lequel 155,744 M€ de crédits de titre 2 ont été transférés de 22 programmes répartis sur 12 missions du budget général en direction du programme 195-Régime de retraite des mines, de la SEITA et divers, afin que celui-ci puisse abonder le CAS Pensions à hauteur de 226,00 M€ (le complément de 70 M€ ayant été mis en place par la dernière loi de finances rectificative), a enfreint la règle posée par l’article 12-II de la loi organique qui réserve les transferts de crédits aux cas où l’emploi de ces derniers sur leurs programmes de destination « correspond à des actions des programmes d’origine ». Tel n’était pas le cas en l’espèce puisqu’aux termes de la loi organique, les actions correspondent à une nomenclature des crédits par destination, et non par nature : dès lors, le fait que ces crédits appartenaient tous au titre 2, mais relevaient de destinations distinctes, empêchait qu’ils fussent transférés en bloc sur le programme 195.
 
@@ -4486,7 +4393,6 @@ C’est le cas du compte Avances aux collectivités territoriales, dont l’obje
 Le compte Avances au fonds d’aide à l’acquisition de véhicules propres s’expose à la même critique. Ses recettes sont constituées par le « malus » que versent les acquéreurs de véhicules neufs polluants, tandis que ses dépenses correspondent aux « avances » accordées à l’Agence de 83 Article 18 : « Des budgets annexes peuvent retracer (…) les seules opérations des services de l’Etat non dotées de la personnalité morale résultant de leur activité de production de biens ou de prestations de services donnant lieu au paiement de redevances (…). »
 
 <!-- p. 215 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 services et de paiement (ASP) pour le paiement du bonus écologique aux particuliers acquéreurs de véhicules non polluants. Or, les dotations versées à l’ASP ne peuvent être considérées comme des avances. Elles ne sont en effet pas consenties pour une durée déterminée et ne sont remboursées ni par les bénéficiaires de l’aide, ni par l’ASP. Quant aux recettes, elles proviennent de particuliers qui, par définition, ne bénéficient pas de ces « avances », puisqu’ils versent au contraire un « malus ». La Cour avait recommandé en conséquence que les crédits positionnés sur ce compte spécial soient inscrits au budget général de l’Etat, comme cela avait été le cas de la prime à la casse.
 
@@ -4511,7 +4417,6 @@ Au regard de cette exigence, la situation du compte Gestion et valorisation des 
 La Cour a également constaté que le CAS Gestion du patrimoine immobilier de l’Etat avait enfreint ses propres règles de fonctionnement, fixées lors de sa création. Ce CAS est en effet supposé ne supporter que des dépenses d’investissement et de fonctionnement « directement liées à des opérations concourant à une gestion performante du budget de l’Etat » aux termes de la loi de finances initiale pour 2010. Pourtant, les ministères de la défense et des affaires étrangères ont dérogé en 2011 à cette prescription sur la base de simples lettres du ministre chargé du budget en date respectivement des 18 septembre et 30 juillet 2008, pour financer à partir du compte des dépenses d’entretien déconnectées de toute logique d’efficience. Ces dépenses devraient en conséquence être portées sur le budget général de l’Etat, de manière à ne pas enfreindre le principe de la spécialité budgétaire. De surcroît, fût-ce pour des montants modestes, ce passage par un CAS permet de sortir des dépenses d’entretien de la double norme de dépenses appliquée au budget général.
 
 <!-- p. 217 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 #### 3 - Les comptes de commerce
 
@@ -4546,7 +4451,6 @@ A cet effet, la Cour recommande depuis plusieurs exercices qu’objectifs et ind
 Or, au regard des constatations établies par la Cour mission budgétaire par mission budgétaire, il apparaît que la mesure de la performance présente encore des faiblesses (I) et qu’elle demeure insuffisamment articulée avec l’allocation des crédits (II).
 
 <!-- p. 220 -->
-<!-- entete-page: 240 COUR DES COMPTES -->
 
 ## I - Des résultats décevants ou indéterminés sur la
 
@@ -4593,7 +4497,6 @@ Malgré le constat d’évolutions positives en 2011, la démarche d’évaluati
 Quelques rares missions présentent des résultats qui s’améliorent régulièrement et peuvent être considérés comme en ligne avec les cibles affichées par les budgets triennaux.
 
 <!-- p. 222 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 C’est notamment le cas de la mission Ecologie. Notamment, l’indicateur « Taux de collecte sélective de déchets d’équipements électriques et électroniques ménagers » s’améliore et atteint sa cible grâce à la mise en place de nombreux points de collecte (80 % de la population couverte par les déchèteries ; 18 000 points de collecte en distribution). Il en va de même des indicateurs « Taux d’acceptation des projets territoriaux de développement durable au regard des critères de reconnaissance des agendas 21 » et « Nombre total pondéré de contrôles des installations classées sur effectifs de l’inspection (en ETPT) ».
 
@@ -4641,7 +4544,6 @@ La mission Justice présente à cet égard une situation critique. Sur les 17 ci
 [^86]: 86 Les analyses de l’exécution budgétaire établies mission par mission et publiées à la suite du présent rapport comportent toutes un volet consacré à la performance.
 
 <!-- p. 224 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 Les résultats de la mission Travail et emploi apparaissent eux aussi sur trajectoire descendante, avec un écart significatif par rapport aux cibles arrêtées en 2009 :
 
@@ -4691,7 +4593,6 @@ Sur la mission Travail et emploi, la tentation demeure de mettre en place un ind
 Enfin, sur la période 2009-2011, environ 13 % des indicateurs de la mission Ecologie, développement et aménagement durable ont été supprimés, 12 % ont été ajoutés et au moins 15 % ont été modifiés.
 
 <!-- p. 226 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 ## II - Une articulation insuffisante entre gestion
 
@@ -4732,7 +4633,6 @@ Si le dialogue de performance ne fait que s’ajouter au dialogue de gestion sur
 Par exemple, s’agissant des résultats de la recherche française suivis par la mission interministérielle Recherche et enseignement supérieur, la part de la production scientifique des organismes de recherche régresse entre 2005 et 2010 au niveau mondial et au niveau européen, tout comme le taux de participation des opérateurs des programmes dans les projets financés par des fonds communautaires. Toutefois, c’est la montée en puissance de nouveaux pays de recherche en Europe en dans le monde qui tend à réduire la part des pays de recherche plus anciens comme la France, arguent tous les ans les responsables de programmes.
 
 <!-- p. 228 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 ### B - Le recours à la contractualisation permet de
 
@@ -4771,7 +4671,6 @@ Malgré le constat en 2011 d’une tendance positive au resserrement du nombre d
 L’analyse des indicateurs des principales missions du budget de l’Etat débouche sur le constat d’une performance inégale, et surtout en retrait des cibles assignées par le budget triennal 2009-2011, notamment pour ce qui concerne les effets socio-économiques des dépenses. L’Etat gagnerait à s’appuyer sur ceux de ces résultats qui mettent en cause l’efficacité elle-même des dispositifs afin de documenter ses cibles de réduction des dépenses d’intervention et des dépenses fiscales.
 
 <!-- p. 230 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 L’analyse de l’exercice 2011 montre que l’utilisation budgétaire des résultats se développe plus efficacement lorsque le dialogue de gestion s’inscrit dans une contractualisation pluriannuelle avec des entités extérieures à l’administration. Ainsi, le financement des opérateurs intègre de plus en plus la logique de performance dans la fixation de leurs priorités et l’allocation de leurs moyens, à travers la mise en œuvre de « contrats de performance ».
 
@@ -4798,7 +4697,6 @@ L’un des éléments qui ont contribué à ce résultat est le ralentissement d
 A périmètre constant, les rémunérations versées aux agents en activité ont progressé de 0,48 % pour atteindre 81,8 Md€, ce qui constitue le taux d’augmentation le plus faible depuis plusieurs exercices. Ce résultat s’explique notamment par la suppression de 32 000 emplois entre 2010 et 2011 et par l’absence de revalorisation du point d’indice. Cependant, le niveau encore élevé du « retour catégoriel » et la croissance des heures supplémentaires ne permet pas encore de stabiliser ces dépenses en valeur, alors que tel est l’objectif affiché par la loi de programmation des finances publiques à l’horizon 2013.
 
 <!-- p. 232 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 Les dépenses de personnel dans leur ensemble, qui incluent les pensions, demeurent en revanche dynamiques puisqu’elles ont progressé de 2 Md€ en 2011 à périmètre constant, soit +1,72 %, et atteignent 117,7 Md€. A cet égard, l’épuisement prochain du solde cumulé du compte d’affectation spéciale Pensions après deux exercices marqués par une exécution en déficit appelle à brève échéance une augmentation du taux des contributions de l’Etat employeur allant au-delà de ce que nécessite le seul financement des pensions afin de reconstituer son fonds de roulement.
 
@@ -4821,7 +4719,6 @@ S’agissant des opérateurs, la souplesse de gestion qui caractérise cette org
 Le deuxième domaine problématique est celui des dépenses d’intervention. Ce champ est considérable puisque même en considérant à part les 84,4 Md€ de remboursements et dégrèvements (dont 10 Md€ seulement peuvent être considérés comme des interventions de l’Etat), les dépenses d’intervention représentent encore près de 67 Md€. Ces dépenses se caractérisent par une extrême diversité, puisqu’elles comportent à la fois des dépenses de transfert dites « de guichet » à hauteur de 37,5 Md€, des dotations « régies par des textes et indexées » pour 10 Md€, et des dépenses « discrétionnaires », correspondant le plus souvent à des subventions, qui se limitent en fait à 19 Md€ environ. Les objectifs ambitieux d’économies fixés par le gouvernement à hauteur de
 
 <!-- p. 234 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 10 % d’ici 2013 et rappelés par la loi de programmation des finances publiques ne pourront pas être atteints sur la totalité du périmètre des dépenses d’intervention. La réduction durable de ces dépenses exigerait une évaluation plus systématique et conclusive de l’efficacité des dispositifs compte tenu du caractère très limité des marges d’action des gestionnaires en l’absence de réformes règlementaires touchant notamment les conditions d’attribution des droits.
 
@@ -4862,7 +4759,6 @@ comptabilité budgétaire sur celle retenue en comptabilité générale et conso
 l’Etat, notamment en utilisant toutes les potentialités de Chorus*.
 
 <!-- p. 236 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 − Recommandation n° 8 - Elargir le périmètre des normes de dépense à
 
@@ -4913,7 +4809,6 @@ comptes spéciaux qui ne se distinguent pas de celles du budget général, ainsi
 Ces deux recommandations n’ont donc pas été suivies. La double norme de dépenses conçue pour l’exercice 2011 ne s’est appliquée que sur le périmètre du budget général.
 
 <!-- p. 238 -->
-<!-- entete-page: 258 COUR DES COMPTES -->
 
 − Présenter en loi de règlement, ou dans l’exposé des motifs qui
 
@@ -4956,7 +4851,6 @@ En termes de procédures et d’instruments de suivi, la recommandation peut êt
 afin d'opérer le rattachement des opérations réelles et d'ordre à l'année d'imposition, pour en assurer la traçabilité. Dans sa réponse au RRGB 2010, le ministre chargé du budget reconnaissait l’enjeu de cette recommandation mais n’y apportait qu’une réponse nuancée, en s’appuyant notamment sur le fait que les systèmes informatiques ne permettent pas de distinguer au sein du programme 201 – Remboursements et dégrèvements d’impôts locaux les différentes catégories de dépenses, ou au sein du programme 833 - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes, les recettes « réelles» et les recettes « pour ordre ». Afin de mieux mesurer l’impact de la réforme de la taxe professionnelle sur le programme 201, la direction générale des finances publiques a indiqué réfléchir à un réaménagement des procédures de suivi.
 
 <!-- p. 240 -->
-<!-- entete-page: 260 COUR DES COMPTES -->
 
 En l’état, la recommandation n’a donc pas été suivie même si elle pourrait à terme déboucher sur des démarches d’amélioration des applications de suivi des recettes.
 
@@ -4993,7 +4887,6 @@ La recommandation doit donc être considérée comme n’ayant pas été suivie.
 budgétaires relatifs à des opérations pour lesquelles le service fait n’est pas intervenu afin que ce tableau permette d’apprécier le caractère suffisant ou non des dotations d’autorisations d’engagement. Selon la direction du budget, le tableau des engagements n'ayant pas fait l'objet d'un service fait qui figure dans l'annexe du compte général de l'État présente correctement les engagements budgétaires tels qu'ils sont retracés dans la comptabilité budgétaire et pour lesquels le service fait n’est pas intervenu. La direction du budget ajoute par ailleurs que l’information complète lui paraît garantie puisque, si une partie seulement des charges à payer est retracée dans ce tableau, la totalité des charges à payer, y compris lorsqu’il y a eu service fait, est détaillée dans le compte de résultat.
 
 <!-- p. 242 -->
-<!-- entete-page: 262 COUR DES COMPTES -->
 
 Ces évolutions ne répondent pas à l’enjeu soulevé par la recommandation de la Cour, laquelle vise à améliorer l’information annexée au compte général sur la soutenabilité des engagements. Elle n’a donc pas été suivie à ce stade.
 
@@ -5036,7 +4929,6 @@ contrôlées par l’Etat sur le compte du Trésor. La centralisation de la tré
 La recommandation de la Cour a ainsi été mise en œuvre dans de bonnes conditions.
 
 <!-- p. 244 -->
-<!-- entete-page: 264 COUR DES COMPTES -->
 
 #### 5 - Les recommandations relatives à la clarté de l’information budgétaire
 
@@ -5081,7 +4973,6 @@ Concernant le CAS Engagements en faveur de la forêt dans le cadre de la lutte c
 Le champ des interventions du CAS Gestion du patrimoine immobilier a été étendu pour les ministères de la défense et celui des affaires étrangères à des dépenses d’entretien qui devraient être supportées par les programmes 309, 212 (Défense) et 105 (Affaires étrangères) du budget général.
 
 <!-- p. 246 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 Des dépenses initialement programmées sur le CAS Gestion et valorisation des ressources tirées du spectre hertzien prévues dans la loi de finances initiales n’ont pas été supportées par le compte mais directement par la mission Défense sur le budget général, alors que le compte disposait déjà de recettes.
 
@@ -5132,7 +5023,6 @@ La recommandation est donc en cours de mise en œuvre.
 précisément les économies résultant de la mutualisation. La direction du budget a indiqué à la Cour que, malgré les travaux de l’inspection générale des finances menés en 2007 sur ce thème, il n’existe pas de définition générale ni de périmètre uniforme des fonctions supports, lesquelles sont organisées de manière variable selon les secteurs d’activité. Dès lors, si les dépenses sur les fonctions supports ne font pas encore l’objet de normes en propre, les réformes de mutualisation entreprises contribuent au respect des 10% de réduction sur le fonctionnement fixés par le budget triennal 2011-2013. Le suivi des économies rencontre toutefois certaines difficultés car certains comptes mêlent parfois des crédits métiers et des crédits supports qu’il est complexe de distinguer en l’absence d’une véritable comptabilité analytique.
 
 <!-- p. 248 -->
-<!-- entete-page: 268 COUR DES COMPTES -->
 
 La recommandation de la Cour ne peut donc pas être considérée comme mise en œuvre.
 
@@ -5264,7 +5154,6 @@ La cohérence de ces chiffres a été vérifiée avec :
 - Les données d’exécution retracées par l’application Chorus ;
 
 <!-- p. 256 -->
-<!-- entete-page: 278 COUR DES COMPTES -->
 
 - Les données d’exécution retracées dans l’infocentre Farandole (utilisé par la direction du budget pour établir les rapports annuels de performance) ;
 
@@ -5305,7 +5194,6 @@ Les observations générales formulées par le présent rapport et par les notes
 Divers contrôles et enquêtes de la juridiction ayant donné lieu à des observations définitives ont été utilisés pour enrichir les explications et analyses du présent rapport et des analyses sur l’exécution budgétaires mission par mission.
 
 <!-- p. 258 -->
-<!-- entete-page: 280 COUR DES COMPTES -->
 
 ## Annexe 2
 
@@ -5358,7 +5246,6 @@ ANNEXES 281
 Source LFR de 2008 à 2012
 
 <!-- p. 260 -->
-<!-- entete-page: 282 COUR DES COMPTES -->
 
 <!-- tableau id=p260-t197 pages=260 -->
 - **Titre** : Calendrier des décrets d’avance et des lois de finances rectificatives
@@ -5547,7 +5434,6 @@ L’exécution 2010 pro forma est déterminée en soustrayant des dépenses cons
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 290 COUR DES COMPTES -->
 
 ## Annexe 7
 
@@ -5599,7 +5485,6 @@ La commune d'Hénin–Beaumont (Pas-de-Calais) a reçu une subvention de 300 000
 Le budget primitif 2011 a cependant été réglé par le préfet en raison, d’une part, du déséquilibre du budget annexe de la régie municipale des pompes funèbres et, d’autre part, de la nécessité d’inscrire des crédits supplémentaires pour couvrir les charges financières liées à deux emprunts dont le taux d’intérêt est indexé sur la parité euro contre franc suisse. Suivant les préconisations de la CRC, le représentant de l’Etat a ajusté le virement de la section de fonctionnement vers la section d'investissement sans que cela remette en cause l'équilibre de la section de fonctionnement. En dépit de l’amélioration de sa situation tant en fonctionnement qu’en investissement, les perspectives financières de la commune demeurent toutefois fragiles. La subvention versée doit permettre à la collectivité de poursuivre l’assainissement de ses finances.
 
 <!-- p. 270 -->
-<!-- entete-page: 292 COUR DES COMPTES -->
 
 Une subvention de 200 000 € a été versée à la commune de Salbris (Loir-et-Cher). En 2010, la collectivité avait, en effet, sollicité une aide exceptionnelle de 600 000 € sur trois ans, afin de rétablir sa situation financière dégradée.
 
@@ -5638,7 +5523,6 @@ Au titre de l’exercice 2011, le montant total des subventions versées en appl
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 294 COUR DES COMPTES -->
 
 ## Annexe 8
 
@@ -5709,7 +5593,6 @@ Ledit office a également reçu compétence, en application du § II de l’arti
 [^89]: 89 Hors compensations et reversements du fait de notes de débit.
 
 <!-- p. 274 -->
-<!-- entete-page: 296 COUR DES COMPTES -->
 
 Evolution du prélèvement sur recettes au profit de l’UE (PSRUE) et du
 
@@ -5773,7 +5656,6 @@ total des ressources propres recouvrées pour l’UE
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 298 COUR DES COMPTES -->
 
 ##### Prélèvement au profit de l’UE : décomposition de l’écart observé
 
@@ -5837,7 +5719,6 @@ total des ressources propres recouvrées pour l’UE
 [^97]: 97 Restent, en fait, en dehors de cette exclusion progressive celles de ces dépenses liées à l’élargissement qui sont aujourd’hui imputées sur le FEAGA.
 
 <!-- p. 278 -->
-<!-- entete-page: 300 COUR DES COMPTES -->
 
 ## Annexe 9
 
@@ -5874,7 +5755,6 @@ Dans le troisième modèle, la reddition des comptes suit une procédure informe
 Parmi ces États, le Royaume-Uni a été le dernier à produire des comptes publics consolidés. La finalité du Whole of Government Accounts  (WGA) dont la première édition porte sur l’exercice 2009-2010, est de donner à voir, fidèlement et avec exhaustivité, la position financière de l’Etat selon une procédure plus formalisée que celle qui prévalait jusqu’alors. Le WGA rassemble les comptes de près de mille cinq cent organismes du secteur public, dont ceux des départements ministériels, des autorités locales, des administrations publiques diverses, des organismes du service public de la santé et des entreprises publiques.
 
 <!-- p. 280 -->
-<!-- entete-page: 302 COUR DES COMPTES -->
 
 ## II - La participation des institutions supérieures de
 
@@ -5944,7 +5824,6 @@ Si les systèmes américains et canadiens semblent davantage évoluer vers un re
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: 306 COUR DES COMPTES -->
 
 <!-- p. 284 -->
 
@@ -5967,7 +5846,6 @@ Plus largement, votre bilan nourrit la réflexion sur l’efficacité des outils
 A la lecture de certains constats de la Cour, j’appelle à poursuivre les échanges entre nos services sur l’interprétation de la LOLF qu’il convient de retenir au regard de certains points de doctrine. Je fais en particulier référence à la procédure de transfert depuis plusieurs programmes du budget général, destinée à abonder en fin de gestion le compte d’affectation spéciale « Pensions » depuis la mission « Régime sociaux de retraite ». Qualifiée d’« irrégulière » par la Cour, cette procédure était pourtant destinée à abonder le compte d’affectation spéciale à hauteur des recettes attendues en LFI et respectait ainsi incontestablement l’intention du législateur et la destination des crédits.
 
 <!-- p. 285 -->
-<!-- entete-page: 308 COUR DES COMPTES -->
 
 La Cour relève enfin plusieurs cas de sous-budgétisations, pour certaines récurrentes au cours des années récentes : masse salariale notamment au ministère de la Défense, provision pour opérations extérieures (OPEX), bourses dans l’enseignement supérieur, aide médicale d’Etat (AME), allocation temporaire d’attente (ATA). Même s’il apparaît qu’une part non négligeable des abondements auxquels il a été procédé en cours de gestion ont pu être couverts par redéploiement au sein des missions ou par la réserve de précaution, l’analyse de l’exécution permettra de déterminer si les montants de crédits inscrits en LFI 2012 ont permis de corriger ces sous-budgétisations. Sur la base de cette analyse, il conviendra de définir les moyens de mettre un terme à ces phénomènes récurrents, soit par des réformes des dispositifs en cause soit par ajustement des crédits à la réalité de l’exécution prévisible.
 

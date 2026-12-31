@@ -91,7 +91,6 @@ Les mesures touchant à la législation fiscale et les mesures de transfert ont 
 L’essentiel est imputable au gel des tarifs de la taxe intérieure sur la consommation finale d’électricité (TICFE) dans le cadre du bouclier tarifaire énergétique, qui induit une baisse des recettes de 4,9 Md€. Par ailleurs, un nouveau transfert de TVA de 3,6 Md€ en 2022 est venu compenser la suppression de la contribution à l’audiovisuel public votée en LFR 1 au profit des sociétés de l’audiovisuel public qui en bénéficiaient.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La plupart des autres mesures sont d’impact plus réduit et se compensent globalement. Les recettes d’IR pâtissent de la transformation du crédit d’impôt services à la personne en dispositif contemporain (-0,3 Md€), ainsi que de la revalorisation du barème kilométrique (-0,4 Md€). Si les recettes d’IS sont encore affectées par la poursuite de la trajectoire de baisse du taux d’imposition (-2,9 Md€), elles bénéficient des effets positifs de la suppression du crédit d’impôt compétitivité et emploi (CICE, impact de +1,7 Md€), de la réforme des impôts de production (+1,3 Md€) ainsi que du contrecoup des assouplissements de 2020 et 2021 des dispositifs de reports en arrière de déficit (+0,5 Md€).
 
@@ -136,7 +135,6 @@ Cette nouvelle hausse des recettes fiscales nettes provient d’une évolution s
 Les écarts entre les prévisions et l’exécution (partie 2) sont particulièrement importants sur l’impôt sur les sociétés et sur l’impôt sur le revenu : ils sont détaillés, comme pour les autres impôts, dans une partie spécifique d’analyse par impôt (partie 3).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Recettes fiscales de l’état
 
@@ -266,7 +264,6 @@ Le produit de la quasi-totalité des lignes de recettes augmente à l’exceptio
 [^1]: 1 Le dispositif du bouclier tarifaire pour l’électricité et le gaz naturel, adopté en LFI 2022, permettait au Gouvernement de réduire les tarifs de la TICFE si les prix de l’électricité dépassaient un seuil de référence : cette possibilité a été utilisée dès le 1er février 2022, et les tarifs de TICFE ont été ramenés par décret aux seuils minimaux prévus par la directive européenne sur l’énergie, engendrant une baisse du rendement de la taxe de 4,9 Md€.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 TICPE qui pâtit de la hausse des prix des carburants et de certains impôts patrimoniaux dont le rendement en 2021 avait été exceptionnel.
 
@@ -324,7 +321,6 @@ L’augmentation de 27,5 Md€ des recettes fiscales entre 2021 et 2022 résulte
 - - les mesures de périmètre et de transfert ont diminué les recettes fiscales de –2,1 Md€ par rapport à 2021.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : évolution des recettes fiscales entre 2021 et 2022 (Md€)
 
@@ -367,7 +363,6 @@ Note de lecture : l’élasticité très élevée en 2009 et en 2020 ne traduit 
 Près de la moitié de la croissance spontanée des recettes fiscales en 2022 résulte du dynamisme des encaissements d’IS (+14,6 Md€ d’évolution spontanée). Un tiers provient de la croissance des recettes d’IR (11,2 Md€ d’évolution spontanée). Le reste de l’évolution est essentiellement imputable à la TVA (+8,7 Md€), la croissance spontanée de la TICPE étant nulle et celle des autres recettes fiscales, contenue (+1,8 Md€).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t147 pages=16 -->
 - **Titre** : Tableau n° 3 : croissance des principaux impôts en 2022 (en Md€ sauf indication contraire)
@@ -439,7 +434,6 @@ Les différentes mesures législatives ont eu en 2022 un impact négatif sur les
 [^3]: 3 Le volume d’investissement des ménages progresse modérément car il pâtit de la hausse des taux d’intérêt et du durcissement des conditions d’octroi de crédit immobilier. De même, la formation brute de capital fixe des sociétés non financières ralentit en volume face à des perspectives de demande peu dynamiques et à un accès moins facile au financement bancaire mais reste très positive. 4 Revalorisation du SMIC et effets de diffusion sur les salaires plus élevés.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### A - La TVA affaiblie par les nombreux transferts votés en 2021 et 2022
 
@@ -486,7 +480,6 @@ En plus de ces mesures de transfert et de périmètre, d’autres mesures nouvel
 La principale correspond au gel des tarifs de TICFE, dont le principe a été posé à l’article 29 de la LFI 2022 via le vote du « bouclier tarifaire » énergétique et dont les modalités ont été précisées dans le cadre du décret n°2022-84 du 28 janvier 2022 : le coût de cette mesure est estimé à 4,9 Md€ en 2022. L’extinction progressive de la TH sur les résidences principales a par ailleurs diminué les recettes du budget général de 2,8 Md€.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Le bouclier tarifaire sur l’énergie
 
@@ -542,7 +535,6 @@ Enfin, s’agissant de l’IR, la transformation du crédit d’impôt services 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le volet fiscal du Plan de résilience
 
@@ -609,7 +601,6 @@ Source : ministère de l’économie, des finances et de la relance
 L’écart entre la LFI et l’exécution s’explique principalement par une exécution 2021 bien meilleure qu’anticipée au moment de la confection de la LFI, en particulier sur le cinquième acompte d’IS : cet écart en prévision a un impact démultiplié en 2022 via le solde et les acomptes versés tout au long de l’année.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t133 pages=24 -->
 - **Titre** : Tableau n° 6 : prévision et exécution des recettes fiscales nettes en 2022 (Md€)
@@ -669,7 +660,6 @@ Le vote de la LFI 2022 a été marqué par l’adoption par voie d’amendement 
 Par ailleurs, les modifications apportées aux prévisions macroéconomiques 2021 au cours des débats parlementaires ont conduit à réviser les prévisions de recettes pour 2022 (« effet base »). En effet, la prévision du PIB 2021 a été révisée en hausse d’un quart de point en fin d’année (+6,25 % contre +6,0 %), au vu des résultats des comptes trimestriels nettement meilleurs qu’attendu. La prévision de croissance pour 2022 avait été maintenue inchangée, à +4,0 % (et +5,5 % en valeur), mais la révision du scénario macroéconomique 2021 avait un impact direct d’effet base sur les recettes 2022, alors estimé à +1,0 Md€. Cet impact se décompose en +0,5 Md€ sur les recettes d’IS, soit une évolution spontanée de +7,2 % (contre +5,5 % en PLF 2022) ; +1,1 Md€ sur les recettes de TVA, soit une évolution spontanée de
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 +7,2 % (contre +2,0 % en PLF 2022) et -0,4 Md€ sur les autres taxes intérieures de consommation car le volume de consommation d’énergie pâtit de la hausse des prix.
 
@@ -732,7 +722,6 @@ Source : Cour des comptes, ministère de l’économie, des finances et de la re
 La plus-value de +7,5 Md€ par rapport à la prévision de la LFR 2 n’est pas liée à un contexte macro-économique meilleur qu’anticipé : la croissance du PIB en valeur s’est révélée très proche des prévisions retenues par le Gouvernement dans la dernière loi de finances rectificative. L’évolution des recettes fiscales par rapport à l’exercice précédent peut être décomposée en trois composantes : (i) l’évolution de la base de l’année précédente c’est-à-dire le montant des recettes finalement perçu qui n’est connue définitivement que dans le courant de l’année suivante, (ii) l’évolution spontanée à législation constante et (iii) l’impact des mesures antérieures, nouvelles et de périmètre et transferts.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### A - Une exécution 2021 meilleure qu’anticipé au moment de la préparation de la LFI 2022
 
@@ -788,7 +777,6 @@ la croissance du bénéfice fiscal en 2021 connue (+41 %). De même, l’évolut
 Jusqu’en 2016, l’élasticité des recettes fiscales nettes au PIB était inférieure à la prévision retenue en PLF. Depuis, l’élasticité a souvent été plus haute que les estimations initiales, avec un écart particulièrement marqué en 2017, 2021 et 2022. 2017 et 2021 sont deux années durant lesquelles la croissance a redémarré. L’écart entre prévision du PLF et exécution en 2022 s’explique surtout par l’IS : la confection du PLF a été réalisée avant le versement du 5ème acompte 2021, bien supérieur aux prévisions et qui implique mécaniquement des versements d’acomptes et de soldes très importants en 2022.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t146 pages=30 -->
 - **Titre** : Tableau n° 9 : croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2022
@@ -866,7 +854,6 @@ L’évolution spontanée de la TICPE perçue par l’État s’élève ainsi à
 [^10]: 10 2,5 Md€ de recettes brutes et 0,3 Md€ de remboursements et dégrèvements en 2022 après 7,4 Md€ de recettes brutes et 0,2 Md€ de remboursements et dégrèvements en 2021. 11 À noter qu’une recette relative à 2021 (+0,2 Md€) a été rattachée à 2022 tandis qu’une recette relative à 2022 (0,15 Md€) a été rattachée budgétairement à 2023. 12 À court terme, les études disponibles suggèrent une élasticité prix de la consommation de carburant comprise entre -0,25 et -0,35 : elle est assez faible car les ménages ont du mal à adapter leur consommation pour encaisser le choc, leurs possibilités (adaptation de la vitesse, moindres déplacements pour les loisirs…) étant limitées. Sur longue période, les effets de hausse des prix sur les comportements sont beaucoup plus importants, de l’ordre de - 0,6% à -0,7 % car les automobilistes peuvent changer de mode de transport ou de véhicule.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### II - Le rendement des autres impôts est dynamique
 
@@ -909,7 +896,6 @@ En revanche, les retenues à la source sur les revenus distribués ainsi que les
 [^15]: 15 Cette répartition pour moitié entre 5ème acompte et solde est observée en moyenne sur le long terme, même si les comportements des entreprises sont très volatils d’une année à l’autre et qu’il est particulièrement délicat de les anticiper. 16 Réduction des acomptes versés par les entreprises anticipant une baisse de leur résultat fiscal en 2022 17 Coût plus faible de 1,2 Md€ entre l’exécution et les prévisions de la LFR II, alors que les estimations sont en général stabilisées à mi-année.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t133 pages=36 -->
 - **Titre** : Tableau n° 10 :  produit des principales autres recettes fiscales nettes
@@ -952,7 +938,6 @@ Il n’en demeure pas moins que, pour qu’un audit systématique et de qualité
 Par ailleurs, la multiplication des mesures sur les taxes énergétiques ainsi que les difficultés à prévoir leur rendement démontrent l’importance d’un suivi fin de ces lignes de recettes au fur et à mesure de l’exécution budgétaire. À ce jour, TICFE et TICGN sont notamment regroupées dans une ligne globale « Autres taxes intérieures » (ligne 1753), qui englobe d’autres recettes fiscales.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -967,7 +952,6 @@ La Cour formule les recommandations suivantes :
 ## Annexes
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Annexe n° 1. l’impôt sur le revenu
 
@@ -1001,7 +985,6 @@ Les prévisions d’impôt sur le revenu ont ensuite été revues en hausse en L
 L’IR net s’établit au final à 89,0 Md€, soit respectivement 6,6 Md€ et 1,6 Md€ de plus que les prévisions de LFI et de LFR 2.
 
 <!-- p. 41 -->
-<!-- entete-page: ANNEXES 41 -->
 
 L’essentiel de l’écart par rapport à la LFR 2 s’explique par un taux de recouvrement du solde d’IR meilleur que les hypothèses retenues, qui s’appuyaient sur les taux de recouvrement constatés les années passées.
 
@@ -1018,7 +1001,6 @@ Globalement cependant, le coût des crédits d’impôt a beaucoup augmenté ent
 [^18]: 18 « Les effectifs salariés et la masse salariale du secteur privé rebondissent fortement en 2021 », Ursaff, décembre 2022. 19 Jusqu’à 12 mois supplémentaires pour les accords déjà signés, et possibilité de négocier des accords jusqu’au 31 décembre 2022 au lieu du 30 juin 2022. 20 En novembre 2022, la masse salariale soumise à cotisations sociales du secteur privé augmente de 6,5 % sur un an d’après le communiqué de presse du 20 janvier 2023 des Ursaff.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Au total, les principales mesures nouvelles sont donc les suivantes :
 
@@ -1054,7 +1036,6 @@ Le solde versé en 2022 au titre des salaires 2021 est calculé sur la base des 
 Cette indexation permet, dans l’hypothèse où les revenus des contribuables croîtraient selon l’inflation, d’appliquer un taux moyen identique à la situation de l’année précédente : les revenus croissent, mais les tranches du barème également, si bien que peu de contribuables « passent » dans des tranches supérieures du barème. Dans ce cas, l’IR à payer est inférieur au PAS versé l’année précédente, ce qui se traduit par un solde négatif d’impôt sur le revenu.
 
 <!-- p. 43 -->
-<!-- entete-page: ANNEXES 43 -->
 
 Si les revenus progressent plus vite que l’inflation, alors la simple indexation du barème ne suffit pas à éviter le passage vers des tranches supérieures et le solde peut être dynamique malgré un bon rendement du PAS l’année précédente.
 
@@ -1063,7 +1044,6 @@ En pratique, historiquement, la dynamique des revenus est systématiquement sup�
 Source : direction du budget
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : recettes budgétaires d’IR depuis 2007 (Md€)
 
@@ -1104,7 +1084,6 @@ Source : direction du budget
 Source : documents budgétaires, synthèse Cour des comptes
 
 <!-- p. 45 -->
-<!-- entete-page: ANNEXES 45 -->
 
 ###### Annexe n° 2. l’impôt sur les sociétés
 
@@ -1137,7 +1116,6 @@ La prévision d’IS 2022 tenait compte également de l’impact positif (+1,0 M
 En exécution, l’IS 2022 bénéficie tout d’abord d’un « effet base » très positif : l’IS 2021 s’est en effet révélé supérieur de 9,9 Md€ à la prévision de la LFR 2 pour 2021, essentiellement sous l’effet d’un cinquième acompte net d’autolimitation bien meilleur qu’anticipé (+10,1 Md€ contre +2,5 Md€). La croissance du bénéfice fiscal 2021 s’est avérée bien plus dynamique que prévue, de +41 % (contre +11,5 % en PLF 2022) ce qui a un effet positif d’environ 20 Md€ sur les acomptes et le solde versés en 2022. Cette révision de la croissance du bénéfice fiscal tient compte d’un effet retour positif sur l’IS de +0,7 Md€ du bouclier tarifaire. En contrepartie, le contrecoup positif des mesures d’assouplissement des reports en arrière de déficit est moins élevé (+0,3 Md€ contre une prévision de +1,1 Md€). Au total, les mesures nouvelles sont donc révisées de +0,2 Md€.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Par ailleurs, alors que les incertitudes pesant sur le contexte économique auraient pu justifier des versements de cinquième acompte très inférieurs à l’autolimitation, ce n’est pas le cas, ce qui suggère un bénéfice fiscal en croissance ou faiblement négatif en 2022. Les restitutions d’excédents d’IS sont beaucoup plus faibles qu’anticipé, y compris par rapport à la LFR 2, notamment du fait d’une meilleure croissance que prévu du bénéfice fiscal des entreprises clôturant en cours d’année.
 
@@ -1161,7 +1139,6 @@ Au total, l’IS 2022 s’établit ainsi à environ 62,1 Md€, soit plus de 22 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: ANNEXES 47 -->
 
 L’impôt sur les sociétés
 
@@ -1180,7 +1157,6 @@ L’administration a communiqué par le passé sur un cinquième acompte net d�
 Sur longue période, l’exécution budgétaire de l’IS fait apparaître son caractère très volatil.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : recettes budgétaires d’IS depuis 2007 (Md€)
 
@@ -1215,7 +1191,6 @@ Sur longue période, l’exécution budgétaire de l’IS fait apparaître son c
 Source : documents budgétaires, synthèse Cour des comptes
 
 <!-- p. 49 -->
-<!-- entete-page: ANNEXES 49 -->
 
 ###### Annexe n° 3. la TICPE
 
@@ -1257,7 +1232,6 @@ Les recettes de TICPE pâtissent toutefois d’un fort ralentissement des consom
 [^21]: 21 Les professionnels agricoles peuvent demander un remboursement partiel de la TICPE sur le GNR.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Ainsi, bien que la LFI 2022 prévoyait une croissance spontanée de l’ordre de 2,0 %, l’évolution spontanée in fine constatée est juste légèrement négative, de -0,2 % pour l’ensemble des administrations publiques, comme pour l’État.
 
@@ -1316,7 +1290,6 @@ Source : documents budgétaires – synthèse Cour des comptes
 [^22]: 22 « Consommation de carburant : effets des prix à court ter à long terme par type de population (F.Marical et L.Calvet, Insee) ; élasticités prix de la consommation de carburants (JC Blain et F. Jiang, OEST).
 
 <!-- p. 51 -->
-<!-- entete-page: ANNEXES 51 -->
 
 ###### Annexe n° 4. la TVA
 
@@ -1351,7 +1324,6 @@ La LFI 2022 prévoyait une hausse des recettes de TVA nette affectée à l’Ét
 Les recettes totales de TVA sont in fine supérieures aux prévisions de LFI (+2,9 Md€ de TVA État), malgré l’affectation d’une fraction de TVA au compte de concours financier « avances à l’audiovisuel public » en compensation de la suppression de la contribution à l’audiovisuel public (-3,6 Md€) et l’impact à la baisse (-0,9 Md€) du bouclier tarifaire de TICFE sur les recettes de TVA sur l’accise.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 L’inflation serait en effet bien supérieure à ce qui était prévu en LFI 2022 : les prix de consommation (+5,3%23) ainsi que les prix d’investissement (+6,0 %24) dynamiques auraient ainsi un impact positif sur les recettes de TVA de plus de 10 Md€ pour l’ensemble des administrations publiques (et de plus de 5 Md€ sur la TVA État). L’indice des prix à la consommation est bien plus dynamique que le déflateur du PIB, qui pâtit d’un coût des matières premières élevé qui renchérit les importations.
 
@@ -1379,7 +1351,6 @@ En comptabilité nationale et pour l’ensemble des administrations publiques, l
 [^23]: 23 Comptes trimestriels de l’Insee du quatrième trimestre 2022. 24 Comptes trimestriels de l’Insee du quatrième trimestre 2022 : les hausses de prix de nombreuses matières premières, les contraintes d’approvisionnement, les perturbations dans les chaînes de valeur, pour partie déjà présentes début 2022 et renforcées par la guerre en Ukraine, sont autant de facteurs inflationnistes pour les prix de l’investissement, dont, d’après l’Insee, plus de 30 % est importé.
 
 <!-- p. 53 -->
-<!-- entete-page: ANNEXES 53 -->
 
 <!-- tableau id=p053-t133 pages=53 -->
 - **Titre** : Tableau n° 23 : sous-jacents à la TVA
@@ -1429,7 +1400,6 @@ En comptabilité nationale et pour l’ensemble des administrations publiques, l
 Source : documents budgétaires, synthèse Cour des comptes
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### Annexe n° 5. les autres recettes fiscales
 
@@ -1460,7 +1430,6 @@ Les autres recettes fiscales devaient s’élever en 2022 à 48,6 Md€ selon la
 Au cours de l’année 2022, le coût du volet fiscal du bouclier tarifaire a été révisé en hausse pour finalement s’établir en-deça des prévisions en budgétaire. Le coût de -5,1 Md€ de baisse de TICFE estimé pendant les débats parlementaires a été revu en hausse à -6,4 Md€ compte-tenu finalement de l’abaissement de la taxe à son niveau plancher.  Au final, le coût budgétaire de la mesure est plus faible qu’anticipé, de -4,9 Md€ sur la TICFE nette, l’écart avec les prévisions s’expliquant notamment par les contrats souscrits à échéances fixes, pour lesquels la TICFE ne peut être minorée qu’à l’échéance : les fournisseurs pouvaient demander des remboursements mais ils ne l’ont fait que marginalement, Par ailleurs, l’article 29 de la LFI 2022 autorisait en effet le Gouvernement à minorer le tarif de la taxe intérieure sur la consommation de gaz naturel (TICGN) lorsqu’il est constaté, pour un mois donné en 2022, un coût des approvisionnements en gaz naturel supérieur à celui constaté en octobre 2021 : cette hausse du taux de la TICGN peut être déclenchée ponctuellement par décret, sans consultation préalable. Le Gouvernement n’a pas usé de cette prérogative dans le cadre du Plan Résilience, préférant des mesures budgétaires ciblées en faveur des ménages les plus modestes.
 
 <!-- p. 55 -->
-<!-- entete-page: ANNEXES 55 -->
 
 Par ailleurs, la suppression de la contribution à l’audiovisuel public a entraîné la disparition du versement, depuis le programme 200 « Remboursements et dégrèvements d’impôts d’État », de la subvention d’équilibre accordée aux organismes audiovisuels (+0,6 Md€).
 
@@ -1475,7 +1444,6 @@ Enfin, deux nouveaux contentieux de série ont été identifiés en 2022, sans q
 [^25]: 25 En 2019, la Cour administrative d’appel de Versailles arendu une décision conduisant à 1,4 Md€ de décaissements en 2020. L’État a contesté cette décision en cassation devant le Conseil d’État qui a saisi la CJUE d’une question préjudicielle. La CJUE a confirmé le traitement de la CAA de Versailles en mai 2022, si bien que les restitutions de 1,4 Md€ sont définitives et ne seront pas remboursées. Aucun décaissement n’a en outre eu lieu en 2022 car l’arrêt de la CJUE a permis aux sociétés requérantes de poursuivre la contestation du précompte par voie de question prioritaire de constitutionnalité. La décision du Conseil constitutionnel rendue en 2022, n’a pas entraîné de décaissement supplémentaire et le Conseil d’État doit désormais se prononcer sur les pourvois dont il a été saisi. 26 Il s’agit du contentieux « CICE/forfait jour » qui conduit l’administration à rejeter les demandes de prise en compte des rémunérations des salariés au forfait jour dans le calcul du CICE dans la mesure où elles ne respectent pas le plafond fixé par la loi et fonction du SMIC ; du contentieux « crédits d’impôts étrangers », qui porte sur la qualification des quotes-parts de frais et charges à retenir pour le calcul du plafond d’imputation du crédit d’impôt correspondant à l’impôt prélevé à l’étranger.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 2021, et tout particulièrement le contentieux TEOM 27(provision de 0,2 Md€ à fin 2022) et le contentieux IFER (provision de 0,2 Md€ à fin 2022)28.
 
@@ -1510,7 +1478,6 @@ A contrario, les droits de succession augmentent spontanément (+4,8 %), tirés 
 [^27]: 27 De nombreux recours individuels et collectifs ont été formulés ces dernières années pour dénoncer les taux « disproportionnés » de TEOM par rapport aux montants des dépenses exposés par les collectivités territoriales pour assurer l’enlèvement et le traitement des déchets : pour les impositions antérieures à 2018, les dégrèvements résultant de décisions de justice favorables aux contribuables sont à la charge de l’État. Après 2019, ils sont à la charge des collectivités locales. 28 Ce contentieux conteste la conformité de l’imposition forfaitaire sur les entreprises de réseaux (IFER) appliquée aux stations radioélectriques, au regard de directives européennes.
 
 <!-- p. 57 -->
-<!-- entete-page: ANNEXES 57 -->
 
 <!-- tableau id=p057-t202 pages=57 -->
 - **Titre** : Tableau n° 27 :  principales autres recettes fiscales (en Md€ sauf indication contraire)
@@ -1537,7 +1504,6 @@ A contrario, les droits de succession augmentent spontanément (+4,8 %), tirés 
 Enfin, les remboursements et dégrèvements d’impôts d’État diminuent sous l’effet de la baisse des remboursements opérés dans le cadre du contentieux de série Précompte et OPCVM.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t133 pages=58 -->
 - **Titre** : Tableau n° 28 :  autres recettes fiscales nettes (en Md€ sauf indication contraire)

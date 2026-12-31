@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2023
 
@@ -75,7 +74,6 @@ errata: []
 # Introduction
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Introduction Voies et Moyens I PLF 2023 -->
 
 #### LA POURSUITE DE L’AMÉLIORATION DE LA PRÉSENTATION
 
@@ -100,7 +98,6 @@ Pour la première fois, les restitutions de prélèvements de solidarité sont i
 # Évaluation des recettes du budget général
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Évaluation des recettes du budget général Voies et Moyens I Prévision des recettes fiscales et non fiscales PLF 2023 -->
 
 ## Prévision des recettes fiscales et non fiscales
 
@@ -142,7 +139,6 @@ Pour chacune des recettes, le document comprend trois éléments : le retour su
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Prévision des recettes fiscales et non fiscales Évaluation des recettes du budget général Voies et Moyens I 9 -->
 
 L’élasticité des recettes fiscales de l’État, qui correspond à leur évolution à législation constante rapportée à la croissance nominale du PIB, serait de 1,9 pour 2022 et proche de zéro en 2023. Les recettes fiscales nettes présenteraient donc spontanément une croissance plus marquée que celle du PIB en 2022, principalement en raison de l’impôt sur les sociétés, tiré par un bénéfice fiscal 2021 très dynamique. En 2023, les recettes fiscales nettes présenteraient une croissance spontanée bien moins dynamique que celle de l’activité, principalement en raison du contrecoup de la très forte hausse du bénéfice fiscal 2021 et d’un bénéfice fiscal en légère baisse en 2022.
 
@@ -171,7 +167,6 @@ Les recettes fiscales pour 2022 s’établiraient à 315,1 Md€, en hausse de 
 - les autres recettes fiscales nettes augmenteraient de +0,6 Md€ par rapport à la LFI en raison notamment de la hausse des retenues à la source (+0,5 Md€), des prélèvements de solidarité (+1,5 Md€), des donations et successions (+0,8 Md€) compensées en partie par la révision à la hausse des remboursements et dégrèvements.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Évaluation des recettes du budget général Voies et Moyens I Prévision des recettes fiscales et non fiscales PLF 2023 -->
 
 Les recettes fiscales pour 2022 ont été révisées à la hausse de 3,6 Md€ par rapport à la prévision de la LFR 1 pour 2022. Cette hausse résulterait de plusieurs mouvements :
 
@@ -204,7 +199,6 @@ Les recettes fiscales nettes pour 2023 s’établiraient à 314,3 Md€, en lé
 - la prévision réalisée au titre des autres recettes fiscales nettes ressort en hausse de +8,7 Md€, principalement en raison des effets de la réforme de la fiscalité locale, avec notamment un accroissement de recette dû à la rebudgétisation de la suppression progressive de la CVAE, en partie compensés par la prolongation du bouclier tarifaire électricité en 2023.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Prévision des recettes fiscales et non fiscales Évaluation des recettes du budget général Voies et Moyens I 11 -->
 
 En 2023, les recettes non fiscales s’établiraient à 30,8 Md€, soit une hausse de +5,8 Md€ par rapport à 2022. Cette augmentation s’explique en majeure partie par le financement par l’Union européenne du plan de relance, dont le versement en 2023 est estimé à 12,7 Md€, soit une hausse de +5,3 Md€ par rapport à 2022.
 
@@ -233,7 +227,6 @@ En 2023, ces mesures concernent notamment :
 # Recettes fiscales
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Recettes fiscales Voies et Moyens I Impôt net sur le revenu PLF 2023 -->
 
 ## Impôt net sur le revenu
 
@@ -280,7 +273,6 @@ Le barème proposé dans le cadre du présent PLF (impôt sur les revenus 2022) 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Impôt net sur le revenu Recettes fiscales Voies et Moyens I 15 -->
 
 1 2. Calcul de l’impôt dû au titre des revenus courants
 
@@ -321,7 +313,6 @@ De ces recettes brutes sont retranchés les remboursements et dégrèvements (R&
 Pour ce qui concerne les remboursements et dégrèvements, trois sous-actions du programme 200 « Remboursements et dégrèvements des impôts d’État » ont été créées au 1er janvier 2019.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Recettes fiscales Voies et Moyens I Impôt net sur le revenu PLF 2023 -->
 
 ##### La sous-action 200-11-05
 
@@ -354,7 +345,6 @@ Par ailleurs, en cours d’année, des remontées comptables - qu’elles concer
 La prévision du montant des émissions effectuées en N au titre des revenus de l’année N -1 s’effectue sur la base des revenus prévus comme décrit précédemment. Cette prévision est effectuée en simulant sur la base des déclarations de l’année précédente les évolutions des revenus catégoriels et des changements de législation.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Impôt net sur le revenu Recettes fiscales Voies et Moyens I 17 -->
 
 Aux émissions ainsi calculées s’ajoute la prévision de celles effectuées en N au titre de revenus antérieurs à N-1 (notamment liée au contrôle fiscal), afin d’obtenir le total des émissions effectuées sur l’exercice courant.
 
@@ -381,7 +371,6 @@ Cette évolution serait due pour 4,2 Md€ au dynamisme du prélèvement à la 
 A compter de 2023, les remboursements et dégrèvements relatifs au prélèvement de solidarité sont isolés dans une nouvelle ligne budgétaire et intégrés aux « autres RFN », au même titre que le prélèvement de solidarité. En revanche, ils sont dilués dans les remboursements et dégrèvements d’impôt sur le revenu net en 2022. Ainsi, en les intégrant également dans l’impôt sur le revenu net en 2023, une baisse de -0,5 Md€ serait observée.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Recettes fiscales Voies et Moyens I Impôt net sur le revenu PLF 2023 -->
 
 <!-- tableau id=p018-t119 pages=18 -->
 | En Md€ | Exécution 2021 | Prévision 2022 | Prévision 2023 |
@@ -402,7 +391,6 @@ A compter de 2023, les remboursements et dégrèvements relatifs au prélèvemen
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Autres impôts directs perçus par voie d'émission de rôles Recettes fiscales Voies et Moyens I 19 -->
 
 ## Autres impôts directs perçus par voie d'émission de rôles
 
@@ -421,7 +409,6 @@ La prévision de ces recettes pour 2022 s’établit à 2 519 M€, soit une l
 La prévision s’établit à 2 638 M€ en 2023, soit une relative stabilité par rapport à la prévision pour 2022.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Recettes fiscales Voies et Moyens I Impôt net sur les sociétés PLF 2023 -->
 
 ## Impôt net sur les sociétés
 
@@ -450,7 +437,6 @@ La liquidation de l’impôt est faite par la société le 15 mai de l’année 
 Si la liquidation de l’impôt faite par l’entreprise fait apparaître un impôt dû inférieur au montant des acomptes versés, les services de la direction générale des finances publiques (DGFiP) restituent cet excédent. La restitution est imputée sur les crédits du programme 200 « Remboursements et dégrèvements d’impôt d’État », au sein de l’action « Remboursements et restitutions liés à la mécanique de l’impôt ».
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Impôt net sur les sociétés Recettes fiscales Voies et Moyens I 21 -->
 
 ##### Versement du « cinquième acompte » et autolimitation
 
@@ -484,7 +470,6 @@ Sont par ailleurs restitués aux entreprises les montants suivants :
 - les dégrèvements et restitutions de sommes indûment perçues.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Recettes fiscales Voies et Moyens I Impôt net sur les sociétés PLF 2023 -->
 
 ##### 2. Méthode de prévision
 
@@ -519,14 +504,12 @@ Les recettes d’impôt sur les sociétés net ont atteint 46,3 Md€ en 2021, 
 Les recettes d’impôt sur les sociétés sont estimées à 59,0 Md€ en 2022, soit une hausse de +19,0 Md€ par rapport à la prévision de la loi de finances initiale et de +2,2 Md€ par rapport à la LFR 1. Ces augmentations s’expliquent principalement par la révision à la hausse des hypothèses d’évolution des bénéfices fiscaux 2021 et 2022, attendus respectivement à +41 % et -3 % (contre +11,5 % et +13 % en LFI 2022 et contre +40 % et -5 % en LFR 1).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Impôt net sur les sociétés Recettes fiscales Voies et Moyens I 23 -->
 
 #### ÉVALUATION PROPOSÉE POUR 2023
 
 En 2023, les recettes d’impôt sur les sociétés baisseraient de -3,7 Md€ par rapport à 2022, en raison notamment de la fin de l’effet double lié à la hausse du bénéfice fiscal 2021 sur les acomptes et le solde d’IS versés en 2022 et, dans une moindre mesure, de la baisse bénéfice fiscal prévue en 2022 (-3 %).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Recettes fiscales Voies et Moyens I Contribution sociale sur les bénéfices des sociétés PLF 2023 -->
 
 ## Contribution sociale sur les bénéfices des sociétés
 
@@ -543,7 +526,6 @@ La prévision de la loi de finances initiale s’établit à 1 385 M€ en 202
 La prévision s’établit à 1 564 M€ en 2023, en baisse de -35 M€ par rapport à la prévision révisée pour 2022. Cette baisse s’explique par le fait que l’assiette est décalée d’un an. Ainsi, les recettes 2022 sont fondées sur le rebond des entreprises en 2021, alors que 2023 est basé sur l’exercice 2022 en léger repli.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Contribution de la Caisse des dépôts et consignations représentative de l'impôt sur les sociétés Recettes fiscales Voies et Moyens I 25 -->
 
 ## Contribution de la Caisse des dépôts et consignations représentative de l'impôt sur les sociétés
 
@@ -562,7 +544,6 @@ La prévision révisée de cette ligne budgétaire pour 2022 s’établit à 453
 La prévision s’établit à 550 M€ pour 2022, soit une hausse de +97 M€ par rapport à la prévision pour 2022 pour prendre en compte la hausse du résultat social anticipé de 2022 qui se retrouvera dans le versement de 2023.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Recettes fiscales Voies et Moyens I Autres impôts directs et taxes assimilées PLF 2023 -->
 
 ## Autres impôts directs et taxes assimilées
 
@@ -595,7 +576,6 @@ La prévision révisée s’établit à 4 700 M€ en 2022, en plus-value de +
 La prévision s’établit à 4 917 M€ en 2023, en légère hausse par rapport à la prévision pour 2022 en cohérence avec le scénario macroéconomique.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Autres impôts directs et taxes assimilées Recettes fiscales Voies et Moyens I 27 -->
 
 ### Précompte dû par les sociétés au titre de certains bénéfices distribués (loi n°65-566 du 12 juillet 1965 art 3) (ligne 1404)
 
@@ -632,7 +612,6 @@ Les recettes seraient nulles en 2023.
 Les recettes se sont élevées à 2 103 M€ en 2021 en moins-value de -43 M€ par rapport à la prévision de la LFI 2021 à 2 146 M€. La tenue du rendement par rapport à 2020 s’explique en raison de la bonne tenue du marché immobilier en 2020 (l’assiette de l’IFI étant évaluée en N-1).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recettes fiscales Voies et Moyens I Autres impôts directs et taxes assimilées PLF 2023 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2022
 
@@ -671,7 +650,6 @@ La prévision révisée s’établit à 131 M€ en 2022, stable par rapport à
 La prévision s’établit à 137 M€, en hausse de +6 M€ par rapport à la prévision pour 2022.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Autres impôts directs et taxes assimilées Recettes fiscales Voies et Moyens I 29 -->
 
 ### Cotisation minimale de taxe professionnelle (ligne 1410)
 
@@ -714,7 +692,6 @@ Les recettes se sont élevées à 26 M€ en 2021, contre une prévision à 39�
 La prévision s’établit à 28 M€ en 2022, en ligne avec la loi de finances initiale.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recettes fiscales Voies et Moyens I Autres impôts directs et taxes assimilées PLF 2023 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2023
 
@@ -757,7 +734,6 @@ La taxe sur les surfaces commerciales (TASCOM) a été transférée aux collecti
 Les recettes se sont élevées à 189 M€ en 2021, soit une légère moins-value de -21 M€ par rapport à la loi de finances initiale.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Autres impôts directs et taxes assimilées Recettes fiscales Voies et Moyens I 31 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2022
 
@@ -794,7 +770,6 @@ Les recettes se sont élevées à 11 814 M€ en 2021, contre une prévision �
 La prévision s’établit à 13 000 M€ en 2022, en hausse de +1 538 M€ par rapport à la prévision de la loi de finances initiale (11 462 M€) et de +334 M€ par rapport à la LFR 1. Cette amélioration s’explique notamment par les remontées déclaratives dynamiques observées sur les dividendes sur les premiers mois de l’année.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recettes fiscales Voies et Moyens I Autres impôts directs et taxes assimilées PLF 2023 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2023
 
@@ -829,7 +804,6 @@ Les recettes se sont élevées à 4 859 M€ en 2021, contre une prévision à
 La prévision s’établit à 2 780 M€ en 2022, en baisse de -284 M€ par rapport à la prévision de la LFI 2022, tirant les conséquences de la moins-value observée sur 2021.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Autres impôts directs et taxes assimilées Recettes fiscales Voies et Moyens I 33 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2023
 
@@ -868,7 +842,6 @@ La prévision s’établit à 1 M€ en 2022, stable par rapport au niveau pré
 La prévision s’établit à 1 M€ en 2023, soit un niveau identique à celui prévu pour 2022.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recettes fiscales Voies et Moyens I Autres impôts directs et taxes assimilées PLF 2023 -->
 
 ### Recettes diverses (ligne 1499)
 
@@ -895,7 +868,6 @@ La prévision révisée s’établit à 804 M€ pour 2022, en hausse de 91 M�
 La prévision s’établit à 819 M€ pour 2023, soit un niveau relativement stable par rapport à la prévision pour 2022.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Taxe intérieure de consommation sur les produits énergétiques nette Recettes fiscales Voies et Moyens I 35 -->
 
 ## Taxe intérieure de consommation sur les produits énergétiques nette
 
@@ -932,7 +904,6 @@ C’est sur la TICPE totale (avant transferts) que s’effectue la prévision de
 Pour la prévision de l’année en cours, il est également tenu compte des recouvrements constatés à la date la plus récente.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recettes fiscales Voies et Moyens I Taxe intérieure de consommation sur les produits énergétiques nette PLF 2023 -->
 
 ###### 2.2. Transferts de TICPE aux collectivités territoriales
 
@@ -959,7 +930,6 @@ La prévision de TICPE État nette s’établit à 18,0 Md€ en 2022, relative
 La prévision de TICPE brute globale pour toutes les administrations publiques s’établit à 31,9  Md€ en 2023, soit une légère baisse de -0,1 Md€ par rapport à la prévision de 2022. L’évolution spontanée de la TICPE budgétaire de l’État resterait en léger retrait (-1,4 %). En revanche, l’augmentation des transferts de TICPE au profit de l’AFITF (Agence de financement des infrastructures de transport de France) pour 0,7 Md€ diminuera d’autant la part revenant à l’État. Le report à 2024 de l’entrée en vigueur de la suppression du taux réduit pour certains usages du gazole non routier (GNR) ayant été acté en première loi de finances rectificative pour 2022, cette mesure nouvelle n’affectera pas les recettes de TICPE en 2023.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Taxe intérieure de consommation sur les produits énergétiques nette Recettes fiscales Voies et Moyens I 37 -->
 
 <!-- tableau id=p037-t170 pages=37 -->
 | En Md€ | Exécution 2021 | Prévision 2022 | Prévision 2023 |
@@ -975,7 +945,6 @@ La prévision de TICPE brute globale pour toutes les administrations publiques s
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recettes fiscales Voies et Moyens I Taxe sur la valeur ajoutée nette PLF 2023 -->
 
 ## Taxe sur la valeur ajoutée nette
 
@@ -1010,7 +979,6 @@ Chaque mois, l’entreprise calcule la TVA encaissée sur les ventes du mois pr�
 Les recettes budgétaires nettes de TVA sont le résultat de la différence entre recettes budgétaires brutes et remboursements et dégrèvements de TVA (dans une très grande majorité remboursements et restitutions liés à la mécanique de l’impôt – il n’existe pas de poste de remboursements et dégrèvements liés à des politiques publiques en matière de TVA).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Taxe sur la valeur ajoutée nette Recettes fiscales Voies et Moyens I 39 -->
 
 Une fraction de la TVA nette budgétaire totale est par ailleurs transférée aux administrations de sécurité sociale. Depuis 2018, une part de TVA nette est également affectée aux régions en remplacement de leur dotation globale de fonctionnement. Depuis 2021, une fraction de TVA est affectée aux départements, à la Ville de Paris et aux établissements publics de coopération intercommunale (EPCI) dans le cadre de la réforme de la fiscalité locale et une fraction de TVA est affectée aux régions dans le cadre de la baisse des impôts de production.
 
@@ -1039,7 +1007,6 @@ Un écart entre comptabilité nationale et comptabilité budgétaire peut ainsi 
 La taxe sur la valeur ajoutée nette de l’État s’établit en 2021 à 95,5 Md€, en plus-value de +10,0 Md€ par rapport à la LFI 2021 en raison d’une évolution spontanée plus élevée que prévue (+14,4 % contre 6,8 % en LFI 2021 au sens de la comptabilité nationale pour l’ensemble des administrations publiques).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recettes fiscales Voies et Moyens I Taxe sur la valeur ajoutée nette PLF 2023 -->
 
 #### RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2022
 
@@ -1064,7 +1031,6 @@ La prévision de TVA nette État budgétaire pour 2023 s’établit à 97,4 Md�
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Enregistrement, timbre, autres contributions et taxes indirectes Recettes fiscales Voies et Moyens I 41 -->
 
 ## Enregistrement, timbre, autres contributions et taxes indirectes
 
@@ -1103,7 +1069,6 @@ Les recettes se sont élevées à 3 877 M€ en 2021, en plus-value de +882 M
 La prévision s’établit à 3 400 M€ pour 2022, en hausse de +264 M€ par rapport à la prévision de la LFI 2022 et stable par rapport à la prévision de la LFR 1. La prévision avait été rehaussée à l’occasion du PLFR 1 en raison du dynamisme des remontées comptables à cette date.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recettes fiscales Voies et Moyens I Enregistrement, timbre, autres contributions et taxes indirectes PLF 2023 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2023
 
@@ -1138,7 +1103,6 @@ La prévision s’établit à 963 M€ pour 2022, en hausse de +109 M€ par r
 La prévision s’établit à 999 M€ en 2023, en hausse de +36 M€ par rapport à la prévision pour 2022, en cohérence avec le scénario macroéconomique d’ensemble.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Enregistrement, timbre, autres contributions et taxes indirectes Recettes fiscales Voies et Moyens I 43 -->
 
 ### Autres conventions et actes civils (ligne 1711)
 
@@ -1179,7 +1143,6 @@ Les recettes se sont élevées à 353 M€ en 2021, contre une prévision à 2
 La prévision s’établit à 373 M€ en 2022, en baisse de -7 M€ par rapport à la prévision de la LFI 2022, au regard des encaissements sur les sept premiers mois de l’année.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recettes fiscales Voies et Moyens I Enregistrement, timbre, autres contributions et taxes indirectes PLF 2023 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2023
 
@@ -1218,7 +1181,6 @@ La prévision s’établit à 415 M€ en 2022, en hausse de +40 M€ par rapp
 Les recettes se sont élevées à 0 M€ en 2021, contre une prévision nulle en loi de finances initiale. Les recettes seraient nulles en 2022 et 2023.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Enregistrement, timbre, autres contributions et taxes indirectes Recettes fiscales Voies et Moyens I 45 -->
 
 ### Produit de la taxe additionnelle à la taxe sur les certifications d'immatriculation des véhicules (ligne 1726)
 
@@ -1253,7 +1215,6 @@ La prévision s’établit à 3 243 M€ en 2022, en moins-value de -1 492 M
 La prévision s’établit à 2 372 M€ en 2023, en baisse de -872 M€ par rapport à la prévision pour 2022, en cohérence avec le prolongement de la mesure bouclier tarifaire et la compensation de la nationalisation des taxes locales sur la consommation finale d’électricité.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Recettes fiscales Voies et Moyens I Enregistrement, timbre, autres contributions et taxes indirectes PLF 2023 -->
 
 <!-- tableau id=p046-t119 pages=46 -->
 | en M€ | Exécution 2021 | Prévision 2022 | Prévision 2023 |
@@ -1295,7 +1256,6 @@ La prévision s’établit à 44 M€ en 2022, soit une légère moins-value de
 La prévision s’établit à 46 M€ en 2023, soit une légère hausse de +2 M€ par rapport à 2022, en cohérence avec le scénario macroéconomique d’ensemble.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Enregistrement, timbre, autres contributions et taxes indirectes Recettes fiscales Voies et Moyens I 47 -->
 
 ### Taxe générale sur les activités polluantes (ligne 1756)
 
@@ -1336,7 +1296,6 @@ Les recettes atteignent 12 M€ en 2021, contre une prévision nulle en loi de 
 La prévision s’établit à 182 M€ en 2022, soit un niveau légèrement supérieur à celui de 2020 après une année 2021 quasiment blanche.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Recettes fiscales Voies et Moyens I Enregistrement, timbre, autres contributions et taxes indirectes PLF 2023 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2023
 
@@ -1377,7 +1336,6 @@ Les recettes se sont élevées à 51 M€ en 2021, en ligne avec la prévision 
 La prévision s’établit à 54 M€ en 2022, soit un niveau quasiment identique à celui prévu dans le cadre de la LFI 2022 (56 M€).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Enregistrement, timbre, autres contributions et taxes indirectes Recettes fiscales Voies et Moyens I 49 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2023
 
@@ -1426,7 +1384,6 @@ La prévision s’établit à 27 M€ en 2022, soit un niveau légèrement inf�
 La prévision s’établit à 27 M€ en 2023, soit un niveau similaire à celui prévu en 2022.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Recettes fiscales Voies et Moyens I Enregistrement, timbre, autres contributions et taxes indirectes PLF 2023 -->
 
 ### Produits des jeux exploités par la Française des jeux (hors paris sportifs) (ligne 1785)
 
@@ -1467,7 +1424,6 @@ Les recettes se sont élevées à 395 M€ en 2021, en légère moins-value par
 La prévision s’établit à 395 M€ en 2022, soit un niveau relativement stable par rapport à celui prévu en LFI 2022 (398 M€).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Enregistrement, timbre, autres contributions et taxes indirectes Recettes fiscales Voies et Moyens I 51 -->
 
 #### L’ÉVALUATION PROPOSÉE POUR 2023
 
@@ -1508,7 +1464,6 @@ La prévision s’établit à 116 M€ en 2023, en hausse de +6 M€ par rappo
 Les recettes se sont élevées à 1 177 M€ en 2021, soit une plus-value de +133 M€ par rapport à la loi de finances initiale due à un volume d’échanges plus fort qu’anticipé initialement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Recettes fiscales Voies et Moyens I Enregistrement, timbre, autres contributions et taxes indirectes PLF 2023 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2022
 
@@ -1541,7 +1496,6 @@ La prévision s’établit à 1 002 M€ en 2023, en hausse de +151 M€ par 
 # Remboursements et dégrèvements
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Remboursements et dégrèvements Voies et Moyens I Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PLF 2023 -->
 
 ## Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs)
 
@@ -1568,7 +1522,6 @@ La partie « Remboursements et dégrèvements » de l’évaluation des voies 
 La présentation du programme, des actions, des objectifs et des indicateurs correspondants est effectuée dans le cadre du projet annuel de performances de la mission « Remboursements et dégrèvements ».
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Remboursements et dégrèvements Voies et Moyens I 55 -->
 
 #### RETOUR SUR 2021
 
@@ -1603,7 +1556,6 @@ Les remboursements et dégrèvements liés à des politiques publiques baisserai
 Les remboursements et dégrèvements liés à la gestion des produits de l’État diminueraient de -3,5 Md€, notamment en raison de la baisse des dégrèvements et restitutions de sommes indûment perçues au titre des autres impôts directs et taxes assimilées (-1,7 Md€) et des autres remboursements et dégrèvements liés à la gestion des produits de l’État (-1,6 Md€).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Remboursements et dégrèvements Voies et Moyens I Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) PLF 2023 -->
 
 ## Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs)
 
@@ -1642,7 +1594,6 @@ Les remboursements et dégrèvements d’impôts locaux sont estimés pour 2023 
 # Recettes non fiscales
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Recettes non fiscales Voies et Moyens I Récapitulation PLF 2023 -->
 
 ##### ÉVALUATION POUR 2022
 
@@ -1684,7 +1635,6 @@ Cette évolution se décompose de la manière suivante :
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Récapitulation Recettes non fiscales Voies et Moyens I 59 -->
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2022
 
@@ -1724,7 +1674,6 @@ En LFI 2022, une prévision de recettes non fiscales de 20,2 Md€ avait été 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Recettes non fiscales Voies et Moyens I Récapitulation PLF 2023 -->
 
 ##### PRÉVISION POUR 2023
 
@@ -1763,7 +1712,6 @@ Cette évolution s’explique par :
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Dividendes et recettes assimilées Recettes non fiscales Voies et Moyens I 61 -->
 
 ## Dividendes et recettes assimilées
 
@@ -1792,7 +1740,6 @@ Le PLF pour 2023 prévoit un montant révisé de 2 817 M€ pour 2022 pour ten
 En 2023, la prévision de la ligne s’établit à 4 958 M€, en hausse de 2 141 M€ par rapport à la prévision 2022 en lien avec les résultats financiers anticipables à date.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Recettes non fiscales Voies et Moyens I Dividendes et recettes assimilées PLF 2023 -->
 
 ### Produits des participations de l'État dans des entreprises non financières et bénéfices des établissements publics non financiers (ligne 2116)
 
@@ -1827,7 +1774,6 @@ La loi de finances initiale pour 2021 prévoyait un montant de 29 M€, révis�
 Finalement, l’exécution 2021 s’établit à 695 M€.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Dividendes et recettes assimilées Recettes non fiscales Voies et Moyens I 63 -->
 
 #### Prévision pour 2022
 
@@ -1840,7 +1786,6 @@ Le PLF pour 2023 révise cette prévision à 1 311 M€ afin de prendre en com
 Le PLF pour 2023 prévoit un montant de 49 M€.En effet, le taux de couverture des engagements de retraite serait inférieur à 100 %, ce qui entraînerait une absence de versement au budget général.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Recettes non fiscales Voies et Moyens I Produits du domaine de l'État PLF 2023 -->
 
 ## Produits du domaine de l'État
 
@@ -1871,7 +1816,6 @@ Le PLF pour 2023 prévoit un rendement de 1 100 M€ pour tenir compte du vers
 Cette ligne intègre des recettes issues notamment des produits des locations et affectations provisoires de biens meubles, des produits des ventes de meubles (objets mobiliers de l’État, épaves, biens vacants), des produits des affectations définitives d’immeubles, des legs et donations sans affectation spéciale, ainsi que d’autres recettes (dont l’argent trouvé sur la voie publique). Elle intègre également les produits des biens dévolus à l’État suite à confiscation, ainsi que les sommes et valeurs attribuées à l’État ou encore les produits des extractions de matériaux sur le domaine public maritime ou non maritime et en mer territoriale.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Produits du domaine de l'État Recettes non fiscales Voies et Moyens I 65 -->
 
 #### Exécution 2021
 
@@ -1908,7 +1852,6 @@ La prévision serait en ligne avec la loi de finances initiale pour 2022 (232 M
 Le PLF pour 2023 prévoit un montant de 255 M€ pour tenir compte du niveau des encaissements constatés sur les derniers exercices.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Recettes non fiscales Voies et Moyens I Produits du domaine de l'État PLF 2023 -->
 
 ### Redevances d'usage des fréquences radioélectriques (ligne 2204)
 
@@ -1945,7 +1888,6 @@ L’exécution 2020 s’établissait à 1 M€.
 L’exécution 2021 s’établit à 1 M€ conformément à la prévision en loi de finances initiale pour 2021.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Produits du domaine de l'État Recettes non fiscales Voies et Moyens I 67 -->
 
 #### Prévision pour 2022
 
@@ -1956,7 +1898,6 @@ La loi de finances pour 2022 prévoyait un rendement de 2 M€, prévision rév
 Le PLF pour 2023 prévoit un rendement de 2 M€.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Recettes non fiscales Voies et Moyens I Produits de la vente de biens et services PLF 2023 -->
 
 ## Produits de la vente de biens et services
 
@@ -1989,7 +1930,6 @@ Cette ligne retrace l’ensemble des frais d’assiette et de recouvrement perç
 La ligne 2303 comprend ainsi les frais d’assiette et de recouvrement de la redevance audiovisuelle (jusqu'en 2022), les prélèvements pour frais de perception de taxes additionnelles à certains droits d’enregistrement perçus au profit des communes et départements et les frais d’assiette et de recouvrement relatifs à des impositions de toutes natures affectées à des personnes morales autres que l’État (pour celles dont le recouvrement est confié à la direction générale des finances publiques).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Produits de la vente de biens et services Recettes non fiscales Voies et Moyens I 69 -->
 
 #### Exécution 2021
 
@@ -2026,7 +1966,6 @@ La loi de finances pour 2022 prévoyait un montant de 37 M€, prévision révi
 Le PLF pour 2023 établit une prévision à 6 M€, soit à un niveau identique à 2022.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Recettes non fiscales Voies et Moyens I Produits de la vente de biens et services PLF 2023 -->
 
 ### Produits de la vente de divers biens (ligne 2305)
 
@@ -2057,7 +1996,6 @@ La loi de finances pour 2022 prévoyait un montant de 3 M€, maintenu en LFR 
 Le PLF pour 2023 prévoit un montant de 3 M€, identique au niveau prévu en 2022.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Produits de la vente de biens et services Recettes non fiscales Voies et Moyens I 71 -->
 
 ### Autres recettes diverses (ligne 2399)
 
@@ -2088,7 +2026,6 @@ Le PLF pour 2023 révise ce montant à 1 419 M€ afin de tenir compte du dyna
 Le PLF pour 2023 prévoit un montant à 1 715 M€. Cette prévision tient compte de l’augmentation des volumes de quotas carbone ainsi que du rehaussement du plafond des recettes affectées à l’ANAH.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Recettes non fiscales Voies et Moyens I Remboursements et intérêts des prêts, avances et autres immobilisations financières PLF 2023 -->
 
 ## Remboursements et intérêts des prêts, avances et autres immobilisations financières
 
@@ -2125,7 +2062,6 @@ Le PLF pour 2023 prévoit un montant de 86 M€.
 Le PLF pour 2023 prévoit un montant de 241 M€. L’écart avec la prévision pour 2022 s’explique majoritairement par le paiement d’intérêts par la Grèce en lien avec le remboursement de son prêt retracé dans le compte de concours financiers « Prêts à des États étrangers ».
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Remboursements et intérêts des prêts, avances et autres immobilisations financières Recettes non fiscales Voies et Moyens I 73 -->
 
 ### Intérêts des prêts du fonds de développement économique et social (ligne 2402)
 
@@ -2164,7 +2100,6 @@ La loi de finances initiale pour 2021 prévoyait un montant de 17 M€, prévis
 La loi de finances initiale pour 2022 prévoyait un montant de 21 M€, révisé à 18 M€ en LFR 1 pour 2022. Le PLF pour 2023 prévoit finalement un rendement de 21 M€.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Recettes non fiscales Voies et Moyens I Remboursements et intérêts des prêts, avances et autres immobilisations financières PLF 2023 -->
 
 #### Prévision pour 2023
 
@@ -2207,7 +2142,6 @@ La loi de finances initiale pour 2021 prévoyait un montant de 92 M€, prévis
 Finalement, l’exécution 2021 s’établit à 117 M€.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Remboursements et intérêts des prêts, avances et autres immobilisations financières Recettes non fiscales Voies et Moyens I 75 -->
 
 #### Prévision pour 2022
 
@@ -2244,7 +2178,6 @@ Le PLF pour 2023 maintient cette prévision.
 Le PLF pour 2023 prévoit un montant de 18 M€.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Recettes non fiscales Voies et Moyens I Remboursements et intérêts des prêts, avances et autres immobilisations financières PLF 2023 -->
 
 ### Autres remboursements d'avances, de prêts et d'autres créances immobilisées (ligne 2499)
 
@@ -2269,7 +2202,6 @@ Le PLF pour 2023 prévoit un montant de 274 M€ afin de prendre en compte l’
 Le PLF pour 2023 prévoit un montant de 201 M€ en raison des retours financiers prévus au titre des programmes d’investissement d’avenir.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Amendes, sanctions, pénalités et frais de poursuites Recettes non fiscales Voies et Moyens I 77 -->
 
 ## Amendes, sanctions, pénalités et frais de poursuites
 
@@ -2308,7 +2240,6 @@ La loi de finances initiale pour 2021 prévoyait un montant de 400 M€, prévi
 Finalement, l’exécution 2021 s’établit à 1 214 M€.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Recettes non fiscales Voies et Moyens I Amendes, sanctions, pénalités et frais de poursuites PLF 2023 -->
 
 #### Prévision pour 2022
 
@@ -2343,7 +2274,6 @@ Le PLF pour 2023 revoit cette prévision à 300 M€.
 Le PLF pour 2023 prévoit un montant de 122 M€, qui correspond à une prévision prudente fondée sur une moyenne des années précédentes, en raison de l’importante fluctuation de cette recette.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Amendes, sanctions, pénalités et frais de poursuites Recettes non fiscales Voies et Moyens I 79 -->
 
 ### Recouvrements poursuivis à l'initiative de l'agence judiciaire de l’État (ligne 2504)
 
@@ -2382,7 +2312,6 @@ Le guichet de régularisation du Service de traitement des déclarations rectifi
 L’exécution 2020 s’établissait à 2,7 Md€ après prise en compte de la convention judiciaire d’intérêt public signée avec une société d’aéronautique.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Recettes non fiscales Voies et Moyens I Amendes, sanctions, pénalités et frais de poursuites PLF 2023 -->
 
 La loi de finances initiale pour 2021 prévoyait un montant de 548 M€, prévision révisée à 652 M€ en LFR 2 pour 2021.
 
@@ -2419,7 +2348,6 @@ La loi de finances initiale pour 2022 prévoyait un montant de 11 M€, prévis
 Le PLF pour 2023 prévoit un montant de 11 M€, soit un niveau identique à la prévision 2022.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Amendes, sanctions, pénalités et frais de poursuites Recettes non fiscales Voies et Moyens I 81 -->
 
 ### Frais de justice et d'instance (ligne 2511)
 
@@ -2460,7 +2388,6 @@ La loi de finances initiale pour 2022 prévoyait un montant de 0 M€, maintenu
 Le PLF pour 2023 prévoit un montant de 0 M€.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Recettes non fiscales Voies et Moyens I Amendes, sanctions, pénalités et frais de poursuites PLF 2023 -->
 
 ### Pénalités (ligne 2513)
 
@@ -2483,7 +2410,6 @@ La loi de finances initiale pour 2022 prévoyait un montant de 2 M€, montant 
 Le PLF pour 2023 prévoit un montant de 2 M€.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Divers Recettes non fiscales Voies et Moyens I 83 -->
 
 ## Divers
 
@@ -2526,7 +2452,6 @@ La loi de finances initiale pour 2022 prévoyait un montant de 75 M€, revu à
 Le PLF pour 2023 prévoit un montant de 563 M€.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Recettes non fiscales Voies et Moyens I Divers PLF 2023 -->
 
 ### Prélèvements sur les fonds d'épargne gérés par la Caisse des Dépôts et Consignations (ligne 2603)
 
@@ -2565,7 +2490,6 @@ La loi de finances initiale pour 2021 prévoyait un montant de 2 846 M€, pr�
 Finalement, l’exécution 20201 s’établit à 1 981 M€.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Divers Recettes non fiscales Voies et Moyens I 85 -->
 
 #### Prévision pour 2022
 
@@ -2600,7 +2524,6 @@ Le PLF pour 2023 prévoit un montant de 203 M€, indiquant la poursuite de la 
 Les sommes enregistrées sur cette ligne correspondent notamment aux taxes, contributions, redevances, versements effectués à raison des frais exposés pour la surveillance, la vérification, l’épreuve, les expertises ou vérifications techniques, l’inspection ou le contrôle, par l’État, ses commissaires du Gouvernement ou les organismes habilités par lui, de certains établissements de crédits et assimilés, des établissements classés pour la protection de l’environnement, des établissements de jeux, hippodromes et cynodromes ; de la production, du transport et de la distribution des énergies électriques, fossiles (gaz) ou des concessions de force hydraulique ; des appareils à pression de vapeur ou de gaz, en matière d’autorisation de mise sur le marché de spécialités pharmaceutiques à usage vétérinaires, en matière d’assurances, des navires et bâtiments de mer (y compris frais d’immobilisation), en ce qui concerne les transports terrestres de personnes y compris au titre de la surveillance de la construction et de l’exploitation de certains ouvrages, comme par exemple ceux de la liaison fixe Trans-Manche ou encore le réseau ferré de France.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Recettes non fiscales Voies et Moyens I Divers PLF 2023 -->
 
 #### Exécution 2021
 
@@ -2639,7 +2562,6 @@ La loi de finances initiale pour 2022 prévoyait un montant de 0 M€, prévisi
 Le PLF pour 2023 prévoit un montant de 0 M€.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Divers Recettes non fiscales Voies et Moyens I 87 -->
 
 ### Commissions et frais de trésorerie perçus par l'État dans le cadre de son activité régalienne (ligne 2615)
 
@@ -2682,7 +2604,6 @@ La loi de finances initiale pour 2022 prévoyait un montant de 9 M€, montant 
 Le PLF pour 2023 prévoit un montant de 9 M€, soit un niveau identique à la prévision 2022.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Recettes non fiscales Voies et Moyens I Divers PLF 2023 -->
 
 ### Recouvrement des indemnisations versées par l'État au titre des expulsions locatives (ligne 2617)
 
@@ -2725,7 +2646,6 @@ Le PLF pour 2023 révise cette prévision à 6 M€ pour tenir compte des encai
 Le PLF pour 2023 prévoit un montant de 5 M€.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Divers Recettes non fiscales Voies et Moyens I 89 -->
 
 ### Récupération d'indus (ligne 2620)
 
@@ -2760,7 +2680,6 @@ Les recettes enregistrées sur cette ligne correspondent aux recouvrements spont
 L’exécution 2020 s’établissait à 112 M€.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Recettes non fiscales Voies et Moyens I Divers PLF 2023 -->
 
 La loi de finances initiale pour 2021 prévoyait un montant de 121 M€, prévision révisée à 139 M€ en LFR 2 pour 2021 afin de tenir compte des encaissements constatés à date.
 
@@ -2799,7 +2718,6 @@ La loi de finances initiale pour 2022 prévoyait un montant de 7 780 M€, mon
 Le PLF pour 2023 prévoit un montant de 7 760 M€ pour tenir compte des moindres reliquats issus des anciennes programmations FEDER.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Divers Recettes non fiscales Voies et Moyens I 91 -->
 
 #### Prévision pour 2023
 
@@ -2840,7 +2758,6 @@ La loi de finances initiale pour 2021 prévoyait un montant de 35 M€.
 Finalement, l’exécution 2021 s’établit à 30 M€.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Recettes non fiscales Voies et Moyens I Divers PLF 2023 -->
 
 #### Prévision pour 2022
 
@@ -2879,7 +2796,6 @@ Cette ligne retrace les remboursements résultant des dégrèvements accordés a
 Les dégrèvements accordés au titre de l’article 109 de la loi de finances pour 1992 (« dégrèvements aux jeunes agriculteurs ») sont retracés au sein du programme 201 « Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs)  ».
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Divers Recettes non fiscales Voies et Moyens I 93 -->
 
 #### Exécution 2021
 
@@ -2920,7 +2836,6 @@ La loi de finances initiale pour 2022 prévoyait un montant de 350 M€, montan
 Le PLF pour 2023 prévoit un montant de 350 M€.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Recettes non fiscales Voies et Moyens I Divers PLF 2023 -->
 
 ### Produits divers (ligne 2698)
 
@@ -2957,7 +2872,6 @@ L’exécution 2020 s’établissait à 238 M€.
 La loi de finances initiale pour 2021 prévoyait un montant de 409 M€, l’exécution 2021 s’établit à 477 M€.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Divers Recettes non fiscales Voies et Moyens I 95 -->
 
 #### Prévision pour 2022
 
@@ -2974,7 +2888,6 @@ Le PLF pour 2023 prévoit un montant de 400 M€.
 # Prélèvements sur les recettes de l'État
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Prélèvements sur les recettes de l'État Voies et Moyens I Prélèvements sur les recettes de l'État au profit des collectivités territoriales PLF 2023 -->
 
 ## Prélèvements sur les recettes de l'État au profit des collectivités territoriales
 
@@ -2994,7 +2907,6 @@ Le PLF pour 2023 prévoit un montant de 400 M€.
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Prélèvements sur les recettes de l'État au profit des collectivités Prélèvements sur les recettes de l'État territoriales Voies et Moyens I (en milliers d'euros) 99 -->
 
 ### Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement (ligne 3101)
 
@@ -3015,7 +2927,6 @@ La DSI est destinée à compenser aux communes les charges qu’elles supportent
 Le montant de la DSI en PLF pour 2023 est évalué à 5,3 M€, soit -0,5 M€ par rapport à la LFI pour 2022, tenant compte de la décroissance de cette dépense liée à la baisse mécanique du nombre de bénéficiaires.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Prélèvements sur les recettes de l'État Voies et Moyens I Prélèvements sur les recettes de l'État au profit des collectivités territoriales PLF 2023 -->
 
 ### Dotation de compensation des pertes de bases de la taxe professionnelle et de redevance des mines des communes et de leurs groupements (ligne 3104)
 
@@ -3038,7 +2949,6 @@ La LFI pour 2020 a intégré à compter du 1er janvier 2020 au périmètre des d
 La prévision 2023 du FCTVA qui s’établit à 6 700 M€, soit une hausse de +200 M€ par rapport à la LFI pour 2022 (6 500 M€), a été calculée sur le fondement des données remontées dans les comptes de gestion des collectivités territoriales en date du 31 août 2022.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Prélèvements sur les recettes de l'État au profit des collectivités Prélèvements sur les recettes de l'État territoriales Voies et Moyens I 101 -->
 
 En effet, compte tenu du nouveau cycle électoral entamé à la suite des élections municipales de 2020, l’investissement local en 2021 est supposé diminuer entraînant une baisse du FCTVA en 2022. Cependant, le fort rebond de l’investissement constaté en 2021 et le soutien massif de l’État dont les effets perdureront en 2022 maintiendront probablement le FCTVA à un niveau très élevé. Par ailleurs, la réforme de l’automatisation qui a débuté à compter du 1er janvier 2021 doit continuer son déploiement en 2022 en faveur des collectivités territoriales.
 
@@ -3061,7 +2971,6 @@ Le PLF pour 2023 prévoit l’incorporation au sein de la dotation élu local de
 Le PLF pour 2023 majore le montant inscrit en LFI pour 2022 de +7,5 M€ (108,5 M€) afin de prendre en compte l’intégration au sein de ce PSR des dotations « protection fonctionnelle » et « frais de garde des élus locaux », majorée de +1 M€ afin de forfaitiser cette dotation et ainsi en faire bénéficier à un plus grand nombre de communes.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Prélèvements sur les recettes de l'État Voies et Moyens I Prélèvements sur les recettes de l'État au profit des collectivités territoriales PLF 2023 -->
 
 ### Prélèvement sur les recettes de l'État au profit de la collectivité de Corse (ligne 3109)
 
@@ -3090,7 +2999,6 @@ La LFR pour 2006 a porté la dotation du fonds à 500 M€ par an en 2006, 2007
 Le PLF pour 2023 diminue ce prélèvement sur recettes de -6,6 M€ par rapport à la LFI pour 2021 afin de tirer les conséquences de l’expérimentation de la recentralisation de la compétence de financement du revenu de solidarité active (RSA) dans les départements de la Seine-Saint-Denis et des Pyrénées-Orientales. Le montant inscrit en 2022 s’établit à 434 M€.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Prélèvements sur les recettes de l'État au profit des collectivités Prélèvements sur les recettes de l'État territoriales Voies et Moyens I 103 -->
 
 ### Dotation départementale d'équipement des collèges (ligne 3112)
 
@@ -3121,7 +3029,6 @@ Dans le PLF pour 2023, la dotation de compensation de la réforme de la taxe pro
 La DCRTP atteint ainsi 2 861 M€ en PLF pour 2023.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Prélèvements sur les recettes de l'État Voies et Moyens I Prélèvements sur les recettes de l'État au profit des collectivités territoriales PLF 2023 -->
 
 ### Dotation pour transferts de compensations d'exonérations de fiscalité directe locale (ligne 3123)
 
@@ -3150,7 +3057,6 @@ L’article 141 de la loi n° 2017-256 du 28 février 2017 de programmation rel
 Le montant prévu en PLF pour 2023 reconduit celui inscrit en LFI pour 2021 et 2022, soit 107 M€.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Prélèvements sur les recettes de l'État au profit des collectivités Prélèvements sur les recettes de l'État territoriales Voies et Moyens I 105 -->
 
 ### Fonds de compensation des nuisances aéroportuaires (ligne 3133)
 
@@ -3177,7 +3083,6 @@ L’article 15 de la LFI 2016, modifié par l’article 2 de la LFR 2016, a pré
 Le montant prévu en PLF pour 2023 est de 48 M€, stable par rapport aux LFI pour 2021 et 2022.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Prélèvements sur les recettes de l'État Voies et Moyens I Prélèvements sur les recettes de l'État au profit des collectivités territoriales PLF 2023 -->
 
 ### Prélèvement sur les recettes de l’État au profit de la collectivité territoriale de Guyane (ligne 3136)
 
@@ -3204,7 +3109,6 @@ Cette dotation est destinée à couvrir les charges liées, pour cette collectiv
 Le PLF 2023 reconduit le montant voté en LFI 2021 et 2022, soit 91 M€.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Prélèvements sur les recettes de l'État au profit des collectivités Prélèvements sur les recettes de l'État territoriales Voies et Moyens I 107 -->
 
 ### Soutien exceptionnel de l’État au profit des collectivités du bloc communal confrontées à des pertes de recettes fiscales et domaniales du fait de la crise sanitaire (ligne 3141)
 
@@ -3231,7 +3135,6 @@ La compensation, via ce PSR, est dynamique et est égale au produit obtenu en mu
 Le montant de ce PSR est évalué à 3 825 M€ en PLF pour 2023, en hausse de 183 M€ par rapport à la LFI pour 2022 du fait du dynamisme des bases de TFPB et de CFE.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Prélèvements sur les recettes de l'État Voies et Moyens I Prélèvements sur les recettes de l'État au profit des collectivités territoriales PLF 2023 -->
 
 ### Prélèvement sur les recettes de l'État au titre de la compensation des communes et EPCI contributeurs au fonds national de garantie individuelle des ressources (FNGIR) subissant une perte de base de cotisation foncière des entreprises (ligne 3146)
 
@@ -3262,7 +3165,6 @@ Est alors versée une compensation dont le montant s’élève à :
 Le versement de la dotation définitive interviendra une fois intervenu le vote du compte administratif de l’année 2022, soit dans le courant de l’année 2023. Pour les situations les plus urgentes, à savoir les collectivités qui anticiperaient dès la fin de l’année 2022 une baisse de leur épargne brute de plus de 25 %, un mécanisme d’acompte est possible en 2022 pour les collectivités en faisant la demande sur le fondement de leur situation financière.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Prélèvements sur les recettes de l'État au profit des collectivités Prélèvements sur les recettes de l'État territoriales Voies et Moyens I 109 -->
 
 Le montant de ce PSR est évalué, par la première loi de finances rectificative pour 2022, à 430  M€. Le montant des acomptes à verser sur ce dispositif en 2022 étant inconnu, l’évaluation est reconduite en PLF pour 2023, exercice durant lequel sera versé le solde de cette dotation.
 
@@ -3271,7 +3173,6 @@ Le montant de ce PSR est évalué, par la première loi de finances rectificativ
 ### Prélèvement sur les recettes de l’État au titre de la compensation exceptionnelle pour la revalorisation des rémunérations versées aux stagiaires de la formation professionnelle (ligne 3157)
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Prélèvements sur les recettes de l'État Voies et Moyens I Prélèvement sur les recettes de l'État au profit de l'Union européenne PLF 2023 -->
 
 ## Prélèvement sur les recettes de l'État au profit de l'Union européenne
 
@@ -3301,7 +3202,6 @@ Sur la base des différents éléments disponibles à date, ainsi que de divers 
 \2. l’augmentation des droits de douane versés au budget européen suite à la reprise du commerce international ;
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Prélèvement sur les recettes de l'État au profit de l'Union européenne Prélèvements sur les recettes de l'État Voies et Moyens I 111 -->
 
 \3. un solde reporté et des recettes diverses (amendes et contribution britannique) plus importants qu’anticipés.
 
@@ -3344,7 +3244,6 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 # Fonds de concours
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Fonds de concours Voies et Moyens I Fonds de concours et attributions de produits PLF 2023 -->
 
 ## Fonds de concours et attributions de produits
 
@@ -3473,14 +3372,12 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Fonds de concours et attributions de produits (en milliers d'euros) Fonds de concours Voies et Moyens I 117 -->
 
 <!-- p. 119 -->
 
 # Produit des impôts affectés à des personnes morales autres que l’État
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I Présentation PLF 2023 -->
 
 ## Présentation
 
@@ -3517,7 +3414,6 @@ L’attention du lecteur est toutefois attirée sur les limites matérielles rel
 Les montants figurant dans les tableaux sont arrondis au million d’euros le plus proche. Par conséquent, un montant de recettes inférieur à 0,5 M€ sera représenté par un zéro. La ligne sera grisée si la taxe n’est pas en vigueur l’année considérée, ou comportera une indication « nd » si le produit de la taxe n’est pas disponible ou ne peut pas être estimé.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Produit des impôts affectés à des personnes morales autres que l’État Présentation Voies et Moyens I 121 -->
 
 Les symboles ou abréviations suivants signifient :
 
@@ -3556,7 +3452,6 @@ Le mécanisme de plafonnement a été étendu et les plafonds révisés chaque a
 En loi de finances initiale pour 2012, le principe du plafonnement a été mis en place à l’article 46 et appliqué à 46 taxes affectées, concernant 31 bénéficiaires ou groupes de bénéficiaires, pour un volume total de 3 Md€.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I Présentation PLF 2023 -->
 
 À l’occasion de la loi de finances initiale pour 2013, le champ du plafonnement a été élargi à 12 nouvelles taxes affectées bénéficiant à 12 nouveaux bénéficiaires ou groupes de bénéficiaires. Cet élargissement a porté principalement sur les ressources affectées aux organismes consulaires (chambres de commerce et d’industrie, chambres de métiers et de l’artisanat, chambres d’agriculture, dont les ressources représentaient près de 84  % du montant global des nouvelles ressources plafonnées) conduisant à faire passer le périmètre des ressources plafonnées de 3,0 Md€ en 2012 à 5,1 Md€ en 2013. Une mesure complémentaire d’extension de périmètre des ressources affectées plafonnées a également été adoptée en loi du 29 décembre 2012 de finances rectificative pour 2012, portant le périmètre 2013 des ressources plafonnées à 5,2 Md€.
 
@@ -3579,7 +3474,6 @@ En loi de finances initiale pour 2021, le principe du plafonnement a été éten
 En loi de finances initiale pour 2022, le principe du plafonnement a été étendu à une taxe. Il s’agit de la taxe sur les exploitants de plateforme de mises en relation par voie électronique en vue de fournir certaines prestations de transport, affectée à l’Autorité des relations sociales des plateformes d’emploi (ARPE).
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Produit des impôts affectés à des personnes morales autres que l’État Présentation Voies et Moyens I 123 -->
 
 Par ailleurs, les règles de gouvernance des finances publiques ont également évolué dans un objectif de rationalisation de la fiscalité affectée.
 
@@ -3626,7 +3520,6 @@ Cette évolution s’explique notamment par :
 - la baisse de cinq plafonds (cf. tableau infra) pour un montant de 28 M€.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I Présentation PLF 2023 -->
 
 <!-- tableau id=p124-t130 pages=124 -->
 - **Titre** : Taxes dont le plafond augmente aux termes du PLF 2023
@@ -3649,7 +3542,6 @@ Cette évolution s’explique notamment par :
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Produit des impôts affectés à des personnes morales autres que l’État Présentation Voies et Moyens I 125 -->
 
 <!-- tableau id=p125-t145 pages=125 -->
 - **Titre** : Taxes dont le plafond diminue aux termes du PLF 2023
@@ -3687,7 +3579,6 @@ Les principaux écrêtements constatés en 2021 concernent :
 - la fraction des produits de la vente de biens confisqués finançant l’Agence de gestion et de recouvrement des avoirs saisis et confisqués (0,1 Md€).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I Répartition par catégorie juridique du bénéficiaire PLF 2023 -->
 
 ## Répartition par catégorie juridique du bénéficiaire
 
@@ -3732,7 +3623,6 @@ Les montants figurant dans les tableaux sont arrondis au millier d’euros le pl
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Produit des impôts affectés à des personnes morales autres que l’État Taxes affectées plafonnées Voies et Moyens I 127 -->
 
 ## Taxes affectées plafonnées
 
@@ -3833,10 +3723,8 @@ Le tableau suivant est un extrait de la "Liste des taxes affectées" dématéria
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 Produit des impôts affectés à des personnes morales autres que l’État Taxes affectées plafonnées Voies et Moyens I (en milliers d'euros) 133 -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I Taxes affectées classées par bénéficiaire PLF 2023 -->
 
 ## Taxes affectées classées par bénéficiaire
 
@@ -3989,10 +3877,8 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I Taxes affectées classées par bénéficiaire PLF 2023 (en milliers d'euros) -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 Produit des impôts affectés à des personnes morales autres que l’État Taxes affectées classées par bénéficiaire Voies et Moyens I 139 -->
 
 <!-- tableau id=p139-t147 pages=139-141 -->
 - **Titre** : Secteur social
@@ -4069,10 +3955,8 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 Produit des impôts affectés à des personnes morales autres que l’État Taxes affectées classées par bénéficiaire Voies et Moyens I (en milliers d'euros) 141 -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I Taxes affectées classées par bénéficiaire PLF 2023 -->
 
 <!-- tableau id=p142-t159 pages=142-146 -->
 - **Titre** : Secteur local
@@ -4177,7 +4061,6 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I Taxes affectées classées par bénéficiaire PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p146-t504 pages=146-151 -->
 - **Titre** : Autres bénéficiaires
@@ -4312,4 +4195,3 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Produit des impôts affectés à des personnes morales autres que l’État Taxes affectées classées par bénéficiaire Voies et Moyens I (en milliers d'euros) 151 -->

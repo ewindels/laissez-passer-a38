@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -108,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Défense
 
@@ -122,7 +120,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Défense Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -149,7 +146,6 @@ Dans la continuité de 2019, le budget 2020 remet également les femmes et les h
 La préparation de l’avenir des forces est aussi une priorité du PLF 2020, avec un accent mis sur les investissements dans les domaines clés pour les conflits de demain : le renseignement, l’espace, le cyberespace et le numérique notamment.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Défense Mission 9 -->
 
 ### ÉVOLUTION DES CRÉDITS
 
@@ -190,7 +186,6 @@ A terme, l’armée prévoit une modernisation de la force opérationnelle terre
 Il s’agit également de consolider la préparation opérationnelle des forces dans le haut du spectre ainsi que dans les nouveaux espaces de confrontation (cyber, espace), et de s’adapter face aux nouveaux modes opératoires environnant.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Défense Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 A compter de l’année 2020, la ministre des armées a décidé d’adapter la nomenclature budgétaire de l’infrastructure de défense. Afin de renforcer la cohérence des périmètres de chaque programme et de favoriser la responsabilisation des gestionnaires, les crédits d’infrastructure jusqu’ici centralisés sur le programme 212 sont désormais répartis entre plusieurs programmes : les crédits relatifs aux programmes d’armement et aux infrastructures à caractère opérationnel seront transférés respectivement aux programmes 146 et 178. Le périmètre du programme 212 se concentre désormais principalement sur le financement des infrastructures liées aux réseaux et bâtiments d’intérêt généraux ainsi qu’aux conditions de vie et de travail des personnels et des familles (logement familial, hébergement en enceinte militaire, ensembles d’alimentation, immeubles d’administration générale, action sociale).
 
@@ -232,7 +227,6 @@ Les directions et services de soutien mettront en œuvre leurs nouveaux plans de
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Défense Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -290,7 +284,6 @@ Les directions et services de soutien mettront en œuvre leurs nouveaux plans de
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Défense Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- tableau id=p012-t620 pages=12-13 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -344,10 +337,8 @@ Les directions et services de soutien mettront en œuvre leurs nouveaux plans de
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Défense Mission 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Défense Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -385,7 +376,6 @@ Les directions et services de soutien mettront en œuvre leurs nouveaux plans de
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Défense Mission 15 -->
 
 <!-- tableau id=p015-t128 pages=15 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -421,7 +411,6 @@ Les directions et services de soutien mettront en œuvre leurs nouveaux plans de
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Défense Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -436,7 +425,6 @@ Les directions et services de soutien mettront en œuvre leurs nouveaux plans de
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 144 -->
 
 # Environnement et prospective de la politique de défense
 
@@ -455,7 +443,6 @@ Les directions et services de soutien mettront en œuvre leurs nouveaux plans de
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -480,7 +467,6 @@ Evoluant dans un environnement technologique en constante mutation, la direction
 Pour répondre au besoin croissant de sécurité des forces et du patrimoine industriel et économique lié à la défense, la direction du renseignement et de la sécurité de la défense (DRSD) poursuit en 2020 sa remontée en puissance capacitaire initiée en 2015 pour devenir un service de renseignement de temps de crise durable, à l’étranger comme sur le territoire national. Elle prévoit notamment de poursuivre la conception et le déploiement d’une base de souveraineté, le plan d’équipement en moyens techniques des échelons déconcentrés et la montée en gamme des outils de sécurité informatique.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense PRÉSENTATION STRATÉGIQUE Programme n° 144 19 -->
 
 ### Élaborer des études et des propositions en matière de prospective et de stratégie de défense
 
@@ -507,7 +493,6 @@ Le PLF pour 2020 prévoit un niveau de ressources en hausse dans la perspective 
 La DGRIS pilote l’action internationale du ministère des armées en y associant l’état-major des armées (EMA), la direction générale de l’armement (DGA) et le secrétariat général pour l’administration (SGA). Au titre de ses responsabilités, elle suit l’ensemble du dispositif des postes permanents à l’étranger (PPE) relevant du ministère des armées. Pour mener ses missions, elle s’appuie sur le réseau de défense français à l’étranger ainsi que l’accueil des délégations et missions de défense étrangères en France et l’entretien des relations avec ces dernières. Les attachés de défense et les représentations du ministère des armées auprès des organisations internationales sont placés sous son autorité. La DGRIS contribue à ce titre à l’optimisation des réseaux de l’État à l’étranger par un effort important de mise en valeur et de meilleure utilisation des moyens humains mobilisés. Par ailleurs, le programme des personnalités d’avenir de la défense (PAD), vise la sensibilisation de futures élites étrangères, civiles et militaires, aux positions françaises en matière de sécurité et de défense, contribuant ainsi à la constitution et à l’entretien d’un réseau d’influence sur le long terme.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 La DGRIS assure le financement de plusieurs engagements internationaux de la France tels que :
 
@@ -538,7 +523,6 @@ La DGRIS assure le financement de plusieurs engagements internationaux de la Fra
 ### INDICATEUR Délai de traitement des dossiers d'exportation de matériels de guerre
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -579,7 +563,6 @@ Il agglomère des procédures d’habilitations très différentes dans leur fon
 Pour mesurer de manière plus précise la tendance, la DRSD tient compte des délais réglementaires effectifs.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Les procédures d’habilitation font l’objet de dispositions réglementaires précises et le renouvellement de l’habilitation du personnel est périodique en fonction du niveau d’habilitation.
 
@@ -630,7 +613,6 @@ Le réajustement opéré sur le taux 2019 prend en compte l'intégration progres
 La montée en puissance des effectifs et l’emploi de réservistes permettent au service d’augmenter ses capacités d’inspection. La DRSD prévoit un taux d’exécution de 90 % en 2020.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 144 23 -->
 
 ### OBJECTIF
 
@@ -675,7 +657,6 @@ En cohérence avec les priorités de la Revue stratégique de défense et de sé
 La prévision fixée pour 2020 (80 %) prend en compte le fait que les études amont ont pour vocation d’explorer des voies technologiques prometteuses, tout en sachant que certaines voies explorées n’aboutiront pas ou nécessiteront un délai supérieur à la prévision initiale. Cette cible résulte dès lors d’un compromis entre une ambition importante et une exploration insuffisante d’innovations risquées mais à fort potentiel.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Environnement et prospective de la politique de défense Programme n° 144 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### OBJECTIF
 
@@ -706,7 +687,6 @@ Mode de calcul  : cet indicateur mesure le délai écoulé entre la date à laq
 Une fois la recevabilité de la demande acquise, le délai de traitement de la demande de licence par le ministère des armées a été fixé à 20 jours. Cette valeur cible est reprise comme prévision et comme cible pour 2020.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Environnement et prospective de la politique de défense Programme n° 144 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -747,7 +727,6 @@ Une fois la recevabilité de la demande acquise, le délai de traitement de la d
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -776,7 +755,6 @@ Une fois la recevabilité de la demande acquise, le délai de traitement de la d
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Environnement et prospective de la politique de défense Programme n° 144 27 -->
 
 <!-- tableau id=p027-t164 pages=27 -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -803,7 +781,6 @@ Une fois la recevabilité de la demande acquise, le délai de traitement de la d
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p028-t226 pages=28 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -825,7 +802,6 @@ Une fois la recevabilité de la demande acquise, le délai de traitement de la d
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -874,7 +850,6 @@ Une fois la recevabilité de la demande acquise, le délai de traitement de la d
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -898,7 +873,6 @@ Une fois la recevabilité de la demande acquise, le délai de traitement de la d
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 31 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -928,7 +902,6 @@ Une fois la recevabilité de la demande acquise, le délai de traitement de la d
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -971,7 +944,6 @@ La direction générale de la sécurité extérieure (DGSE), dont les missions s
 Conformément à la Revue stratégique de défense et de sécurité nationale, fixant le cadre stratégique d’élaboration de la LPM 2019-2025, le Service inscrit son action en 2020 dans la continuité de l’année passée. Evoluant dans un environnement technologique en constante mutation, la DGSE place au premier rang de ses priorités le développement de ses capacités techniques, permettant ainsi de lui garantir son autonomie et un renseignement stratégique à hauteur des enjeux internationaux. Dans ce contexte, le Service axe en 2020 ses efforts sur ses dispositifs techniques mutualisés au bénéfice de l’ensemble de la communauté du renseignement et sur la cyberdéfense.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 33 -->
 
 Pour renforcer la résilience de son soutien et maintenir le développement de son modèle intégré, le Service va poursuivre sa politique d’investissement immobilier sur ses différentes emprises.
 
@@ -1000,7 +972,6 @@ La hausse des crédits de l’OS FAS de 2,9 M€ (soit +9%) permettra d’une pa
 La baisse des crédits de l’OS AOP de 1,1 M€ est liée à un changement de format dans le cadre des projections à caractère opérationnel. En effet, l’allongement des missions est privilégié aux multiples projections d’agents sur zone.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DEPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -1033,7 +1004,6 @@ Parallèlement aux chantiers d’infrastructure, le besoin en AE résulte :
 A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extra budgétaires par opération budgétaire est la suivante :
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 35 -->
 
 ### Sous-action n° 03-32
 
@@ -1074,7 +1044,6 @@ Les ressources de 2020 permettront notamment de financer les projets suivants :
 Les dépenses de fonctionnement des programmes de la mission défense sont réparties entre deux opérations stratégiques : activités opérationnelles (AOP) et fonctionnement et activités spécifiques (FAS), dont le contenu est développé ci-dessous.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 1. Description :
 
@@ -1103,7 +1072,6 @@ La devise de la DRSD est « Renseigner pour protéger ». Cette devise traduit
 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 37 -->
 
 Les crédits de l’agrégat équipement de la DRSD augmentent de 7,6 M€ en AE et 0,6 M€ en CP par rapport au PLF 2019.
 
@@ -1143,7 +1111,6 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Sous-action n° 07-01
 
@@ -1182,7 +1149,6 @@ La réforme implique également la mise en œuvre d’une politique volontariste
 Le programme « Personnalité d’avenir défense » (PAD) est mis en œuvre au ministère des armées depuis 2008. Depuis 2015, il implique trois partenaires : la direction générale des relations internationales et de la stratégie (DGRIS), la direction générale de l’armement (DGA) et l’état-major des armées (EMA). Chaque organisme intervient dans le cadre de ses attributions propres (respectivement en vue d’objectifs politiques et stratégiques, industriels, opérationnels).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 39 -->
 
 Piloté par la DGRIS, le programme a pour ambition de sensibiliser de futures élites étrangères, civiles et militaires, aux positions françaises en matière de sécurité et de défense et de contribuer ainsi à la constitution et l’entretien d’un réseau d’influence sur le long terme.
 
@@ -1211,7 +1177,6 @@ L’objet de la sous-action « Prospective des systèmes de forces » est d�
 La prospective des systèmes de forces identifie les nouvelles menaces, participe à la détermination de l’évolution des modes d’actions adverses et propose des pistes d’adaptation pour les moyens des forces en intégrant notamment l’emploi de nouvelles technologies. Par le financement des études opérationnelles et technico-opérationnelles (EOTO), elle prépare et définit les capacités futures. Les EOTO complètent les travaux d’études amont, viennent en appui de l’élaboration du besoin militaire prévisible (BMP) et participent à la préparation des opérations d’armement. Elles peuvent notamment constituer un outil d’arbitrage en matière de choix capacitaire.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Acteurs et pilotage de la sous-action
 
@@ -1254,7 +1219,6 @@ La part de la sous-action n° 0144-07-02 retracée dans l’opération stratégi
 Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 41 -->
 
 ### OPÉRATION STRATÉGIQUE : PROSPECTIVE ET PRÉPARATION DE L’AVENIR (PPA)
 
@@ -1289,7 +1253,6 @@ Un triple objectif est poursuivi :
 L’année 2020 verra la poursuite de l’effort en termes de captation en cycle court de l’innovation issue du marché civil, d’investissement dans l’innovation de rupture et de réalisation de démonstrateurs, prévue au titre de la loi de programmation militaire 2019-2025, avec une augmentation des montants d’autorisations d’engagement 2020 (+ 88 M€ par rapport à la LFI 2019) et des crédits de paiements 2020 (+ 62 M€ par rapport à la LFI 2019) consacrés aux études amont (dissuasion comprise).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1322,7 +1285,6 @@ Les études du domaine visent à préparer les futurs systèmes de surface de 1e
 Ces études portent en particulier sur les architectures de plateformes navales, les systèmes de combat, les senseurs (radars et sonars en particulier), les moyens de guerre électronique, les contre-mesures et leur intégration.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 43 -->
 
 ### Terrestre, NRBC et Santé
 
@@ -1369,7 +1331,6 @@ En outre, ce domaine a également pour enjeu la préservation des compétences, 
 - les études relatives à l'exercice de l'autorité technique et à l'entretien des compétences d’expertise et d’évaluation nécessaires à la conduite des opérations d’armement (outils et méthodes pour l’ingénierie, évaluation des performances des systèmes, etc.).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 2. Aspects financiers :
 
@@ -1398,7 +1359,6 @@ Dans le domaine spatial, seront poursuivis en 2020 les travaux portant sur la pr
 Les travaux concernant le renforcement des capacités de surveillance de l’espace seront également initiés, avec, en particulier, le lancement des expérimentations du démonstrateur de radar très longue portée.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 45 -->
 
 ### OB - « Naval »
 
@@ -1445,7 +1405,6 @@ Les crédits de l’opération stratégique « dissuasion » couvrent les étu
 Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 3. Commentaires :
 
@@ -1488,7 +1447,6 @@ L’opération stratégique « fonctionnement et activités spécifiques » comp
 Tableau des autorisations d’engagement et des crédits de paiement (en €)
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 47 -->
 
 ### 3. Commentaires
 
@@ -1537,7 +1495,6 @@ L’établissement regroupe :
 Pour mener ces missions, la subvention pour charges de service public au titre de 2020 s’élèvera à 2,4 M€. L’institut polytechnique de Paris bénéficiera également en 2020 d’une dotation en fonds propres de 0,8 M€ en AE et en CP afin de mener des actions d’aménagement du campus et des investissements informatiques.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - Institut franco-allemand de recherches de Saint Louis (ISL)
 
@@ -1568,7 +1525,6 @@ Les crédits de cette opération budgétaire financeront en 2020 :
 - les subventions de soutien des actions en faveur des PME-PMI stratégiques pour la Défense, lancées notamment dans le cadre de partenariats avec les organisations professionnelles, les acteurs locaux du développement économique (telles que les agences de développement régionales ou les chambres consulaires) ou des associations représentatives de PME technologiques.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 49 -->
 
 ### ACTION n° 08 2,3%
 
@@ -1616,7 +1572,6 @@ Les crédits de l’OS FAS couvrent :
 - le financement d’un expert associé français au sein du Bureau de la Représentation spéciale du Secrétaire général des Nations unies sur les violences sexuelles dans les conflits.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 2. Aspects financiers :
 
@@ -1653,7 +1608,6 @@ L’OS « Prospective et préparation de l’avenir » de l’action n° 08 couv
 Initié lors du sommet du G8 de Kananaskis en juin 2002 pour une durée de 10 ans, le partenariat mondial a été prolongé au-delà de 2012 à l’occasion du sommet de Deauville en 2011. Le rôle de lutte contre la prolifération des armes de destruction massive et des matières connexes constitue le pilier de ce programme auquel contribue le ministère des armées.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 51 -->
 
 ### 2. Aspects financiers :
 
@@ -1672,7 +1626,6 @@ COÛTS SYNTHÉTIQUES
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p052-t166 pages=52 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1688,7 +1641,6 @@ COÛTS SYNTHÉTIQUES
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 53 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1724,7 +1676,6 @@ COÛTS SYNTHÉTIQUES
 Les subventions pour charge de service public financent les dépenses de personnel ou de fonctionnement. Les dotations en fonds propres sont dédiées au financement des investissements (travaux de mises aux normes et de sécurisation des emprises pour l’ENSTA Bretagne, Rénovation de bâtiments pour l’ENSTA Paris Tech, amélioration de l’infrastructure de l’ISAE, rénovation immobilière plus large de l’Ecole polytechnique, aménagement du campus pour l’IP Paris).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -1764,7 +1715,6 @@ Les subventions pour charge de service public financent les dépenses de personn
 Les deux principales évolutions expliquant le solde des transferts internes et les mesures de périmètre sont la prise en compte des doctorants par l’école Polytechnique (66 ETPT) et l’ISAE (6 ETPT) ainsi que la création de l’IP Paris (+ 20 ETPT).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 55 -->
 
 ## OPÉRATEURS
 
@@ -1802,7 +1752,6 @@ Les montants de la SCSP et de la dotation en fonds propre (DFP) versés au titre
 La DFP permettra de poursuivre les travaux de mise aux normes de sécurisation de l'emprise.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -1837,7 +1786,6 @@ En tant qu’opérateur, l’ENSTA Paris est rattachée à l’action n°7 « Pr
 Les principaux objectifs et indicateurs de l’opérateur ENSTA Paris sont définis par le contrat d’objectifs et de performance (COP) pluriannuel 2017-2021 qui a été signé 14 décembre 2016. Les objectifs du prochain COP porteront notamment sur l’amélioration de la visibilité de l’ENSTA Paris au niveau national et international, sur la poursuite de l’augmentation du nombre d’étudiants dans les formations de l’école, sur le développement des partenariats avec les entreprises, sur la dynamisation de la vie étudiante de l’école, sur le développement de nouvelles chaires, sur la valorisation des activités de recherche, et sur l’ouverture à l’international.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 57 -->
 
 <!-- tableau id=p057-t150 pages=57 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -1879,7 +1827,6 @@ Le plafond d'emplois de l'ENSTA Paris fait l'objet d'un retrait de 2 ETPT, à la
 Les enveloppes hors plafond correspondent à des emplois techniques attachées à des fonctions fournissant des ressources propres à l'établissement (régisseur des logements par exemple).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLF 2020 -->
 
 ### ISAE - INSTITUT SUPÉRIEUR DE L'AÉRONAUTIQUE ET DE L'ESPACE
 
@@ -1925,7 +1872,6 @@ L’ISAE SUPAERO poursuit donc le renforcement de sa position selon plusieurs di
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 59 -->
 
 Le montant de la subvention prévue pour l’ISAE au titre de 2020 est conforme aux moyens inscrits dans le COP de l’école signé par le ministre de la défense le 14 décembre 2016. Elle augmente d' 1 M€ pour prendre en compte l'augmentation du plafond de l'établissement (+2 ETPT).
 
@@ -1962,7 +1908,6 @@ Ce COP fixe des orientations relatives notamment aux grands axes d’effort de r
 L’ONERA est d’autre part l’opérateur intermédiaire du premier programme d’investissements d’avenir pour la recherche dans le domaine de l’aéronautique.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLF 2020 -->
 
 <!-- tableau id=p060-t150 pages=60 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -2004,7 +1949,6 @@ Les emplois sous plafond correspondent à des postes d’ingénieurs de recherch
 L’École polytechnique, établissement public à caractère scientifique, culturel et professionnel, a pour mission de donner à ses élèves une culture scientifique et générale les rendant aptes à occuper, après formation spécialisée, des emplois de haute qualification ou de responsabilité à caractère scientifique, technique ou économique, dans les corps civils et militaires de l’État et dans les services publics et, de façon plus générale, dans l’ensemble des activités de la Nation.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 61 -->
 
 Pour l’accomplissement de cette mission, à vocation nationale et internationale, l’école dispense des formations de toute nature et organise des activités de recherche. Elle assure une formation de troisième cycle à des étudiants diplômés de l’école ou titulaires d’un diplôme de deuxième cycle ou équivalent. De nouveaux diplômes, les Graduate degree depuis 2016 et le Bachelor depuis la rentrée 2017 viennent compléter les autres programmes offerts à l’École : le cycle ingénieur polytechnicien, les parcours de master de l’Université Paris-Saclay et les doctorats de l’Université Paris-Saclay.
 
@@ -2038,7 +1982,6 @@ L’Ecole polytechnique est également au cœur de la création de l’établiss
 En baisse de 5% par rapport au montant 2019, la SCSP 2020 correspond au montant prévu au COP de l'établissement . En effet, l'Ecole poursuivra cette année sa politique de développement et de conquête de ressources propres.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2073,7 +2016,6 @@ L’IP Paris est chargé :
 L’Institut a pour principal objectif de devenir une institution de science et technologie de rang mondial. En matière d’enseignement, IP Paris assurera pour le compte des écoles-membres la gestion centralisée de l’école doctorale et des masters auparavant assurée par l’Université Paris-Saclay. Pour la recherche, IP Paris a pour ambition d’attirer des enseignants - chercheurs de renommée internationale et de prendre ainsi le relais des fonds IDEX de l’Université Paris-Saclay, et de mettre en place des chaires d’excellence, leur rémunération continuant d’être prise en charge par les établissements composants les employant. Afin de favoriser l’innovation et la création d’entreprises, IP Paris se fixe pour objectif de lancer fin 2019 un appel à projets afin de financer des projets en phase de « prématuration ».
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 63 -->
 
 <!-- tableau id=p063-t150 pages=63 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -2109,7 +2051,6 @@ La SCSP envisagée pour l’Institut Polytechnique de Paris s’élève à 4 M�
 La demande formulée par l’Institut est de disposer de 20 ETPT pour son fonctionnement en 2020. Ceux-ci seront affectés sur des fonctions méters spécifiques à l'Institut.
 
 <!-- p. 65 -->
-<!-- entete-page: PROGRAMME 178 -->
 
 # Préparation et emploi des forces
 
@@ -2128,7 +2069,6 @@ La demande formulée par l’Institut est de disposer de 20 ETPT pour son foncti
 <!-- /sommaire -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Préparation et emploi des forces Programme n° 178 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2161,7 +2101,6 @@ Dans le même temps, elles sont engagées en opération en dehors du territoire 
 - sur la façade occidentale de l’Afrique, la marine nationale assure une présence permanente dans le cadre de l’opération Corymbe ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Préparation et emploi des forces Programme n° 178 67 -->
 
 - sur l’océan Indien, la France poursuit son engagement au sein de la task force 150 (TF150), composante maritime de l’opération Enduring Freedom visant à lutter contre les trafics maritimes qui alimentent les caisses des réseaux terroristes ;
 
@@ -2202,7 +2141,6 @@ Au niveau central, le format et le fonctionnement des états-majors et direction
 Le renforcement des prérogatives des commandants de base de défense et des commandants de formation par la délégation de certains leviers décisionnels et matériels à leur profit permettra d’améliorer la qualité des services et de faciliter le quotidien du militaire.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Préparation et emploi des forces Programme n° 178 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### Des processus simplifiés
 
@@ -2255,7 +2193,6 @@ La proximité du soutien des forces doit se traduire notamment en 2020 par le d�
 ### INDICATEUR Améliorer le soutien du combattant
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 69 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2301,7 +2238,6 @@ L'indicateur comporte deux sous-indicateurs :
 Source des données  : état-major des armées – le centre de planification et de conduite des opérations (CPCO) pour la «  capacité d’anticipation opérationnelle » et la DRM pour la « satisfaction du besoin de renseignement d’intérêt militaire »,
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2339,7 +2275,6 @@ La fonction stratégique prévention a pour objectif d’assurer une veille perm
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 71 -->
 
 Précisions méthodologiques
 
@@ -2394,7 +2329,6 @@ La fonction stratégique protection a pour objectif d’assurer l’intégrité 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -2451,7 +2385,6 @@ Depuis fin 2017, l’armée de terre réalise un effort important pour honorer s
 La prévision actualisée de tenue de la fonction protection pour 2019 s’élève à 75 %. Elle reste contrainte par la disponibilité des aéronefs de l'aéronautique navale (en particulier les flottes NH90 et ATL2) et des anciens patrouilleurs. Le nombre actuel de bâtiments et d’aéronefs en parc ainsi que leurs capacités ne sont pas suffisants pour satisfaire l'ambition du contrat opérationnel.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 73 -->
 
 Sur la période 2019 - 2020, l’indicateur est en légère baisse (de 75 % à 70 %). Les cycles de retrait du service actif (patrouilleurs de haute mer dotés de sonars) et les tensions sur les parcs d'aéronefs (ATL2, NH90) se traduisent par une baisse de performance sur les façades métropolitaines et imposent un effort pour combler le retard.
 
@@ -2484,7 +2417,6 @@ Le réseau de communication nationale SOCRATE est une composante majeure de l’
 L’objectif de la fonction stratégique intervention est d’agir au-delà de nos frontières pour assurer la défense de nos ressortissants et de nos intérêts, et rétablir la stabilité dans un cadre multinational dans le respect d’engagements internationaux.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR mission Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
@@ -2549,7 +2481,6 @@ Les états-majors d'armée et les directions centrales.
 L’aptitude à soutenir l’engagement opérationnel requis par la HEM est contrainte par le niveau de certaines ressources (humaines et matérielles) et la capacité à pouvoir générer et entretenir dans la durée la force opérationnelle (FOT) pour un engagement massif. La remontée opérationnelle de la FOT et l’augmentation des crédits alloués aux opérations stratégiques activités opérationnelles (AOP) et entretien programmé des matériels (EPM) permettront d’améliorer progressivement la capacité de l’armée de terre à répondre au haut du spectre. Toutefois, la capacité de déploiement et de conduite d’une opération dans le cadre d’un engagement majeur reste conditionnée par les capacités de soutien des directions et services interarmées.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 75 -->
 
 #### Marine nationale :
 
@@ -2592,7 +2523,6 @@ Précisions méthodologiques
 Ces indicateurs traduisent la capacité des armées, directions et services à pouvoir être engagés, simultanément et dans la durée, dans plusieurs opérations de gestion de crise et de lutte contre l’instabilité. La construction des indicateurs intègre les notions de délai et d’aptitude à régénérer les forces, primordiales pour la tenue de ce contrat. La difficulté réside dans le nombre et la dispersion des engagements simultanés, ainsi que dans les élongations au sein des théâtres.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Mode de calcul :
 
@@ -2645,7 +2575,6 @@ Elle restera néanmoins plafonnée du fait d’une forte mutualisation, fragilis
 L’armée de l’air participe à toutes les opérations majeures de gestion de crise et est aujourd’hui engagée au niveau requis du contrat opérationnel. Néanmoins, le déficit d’entraînement accumulé entre 2014 et 2017 est en cours de résorption. Les difficultés techniques rencontrées sur certaines flottes (transport tactique en particulier) contraignent la remise à niveau au-delà de ce qui était attendu. La prévision actualisée à 90 % est donc en baisse de 10 points, celle de 2020 s’élève à 95 %, en amélioration, grâce à la remontée attendue de la disponibilité technique (DT).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 77 -->
 
 #### SSA :
 
@@ -2691,7 +2620,6 @@ Le terme « activité » comprend les activités relatives à l’emploi des for
 [^2]: [2] Improvised explosive device
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 L’entraînement constitue la phase finale de la préparation des forces qui met en synergie des matériels disponibles, une doctrine d'emploi étayée et des soutiens suffisants. La qualification opérationnelle qui en résulte garantit un emploi optimum des forces au chef d’état-major des armées.
 
@@ -2732,7 +2660,6 @@ Pour mieux rendre compte de toute la préparation opérationnelle menée au sein
 La reprise de l’entraînement avec matériels majeurs a permis de respecter un taux d’entraînement de 54 % en 2018 et une prévision à 57 % en 2019. L’armée de terre poursuit l’amélioration de l’entraînement des équipages, tant sur le plan quantitatif que qualitatif. L’évolution favorable des budgets d’entretien programmé des matériels terrestres (EPM-T) présage l’atteinte de la cible fixée à 59 %, pour le taux d’entraînement sur matériel majeur en 2020 et 93 % en fin de LPM.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 79 -->
 
 ### Heures de vol par pilote d’hélicoptère terre
 
@@ -2759,7 +2686,6 @@ La trajectoire de remontée de l’activité individuelle des pilotes devrait se
 CYBER : L’ensemble des exercices CYBER prévus dans le cadre de la préparation opérationnelle interarmes de niveau opératif a pu être réalisé. La prévision 2020 est également à 100 %.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Disponibilité des matériels par rapport aux exigences des contrats opérationnels
 
@@ -2810,7 +2736,6 @@ Les leviers d'action sont la diminution du risque industriel par la contractuali
 Le bon fonctionnement des matériels, traduit en taux de disponibilité par rapport à l’hypothèse d’engagement opérationnel la plus importante en matière d’activité (activité opérationnelle, activités de préparation d’entraînement et de soutien associées), conditionne l'efficacité d'armées modernes.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 81 -->
 
 Mode de calcul :
 
@@ -2845,7 +2770,6 @@ L’année 2019 a été pénalisée par des difficultés techniques, des retards
 Hélicoptère de manœuvre : les retards imputables au soutien industriel des flottes COUGAR rénovées et CAÏMAN neufs conduisent à actualiser les prévisions de disponibilité technique (DT) en 2019, malgré l’amélioration attendue sur les PUMA grâce aux mesures prises en faveur du MCO de cette flotte vieillissante. A noter des perspectives d’amélioration dès 2020 (prévision supérieure à la cible). La verticalisation du MCO des hélicoptères COUGAR et CARACAL devrait produire ses premiers effets significatifs à l’horizon 2021.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Hélicoptère d’attaque et reconnaissance : le retard important de livraison industrielle sur les TIGRE neufs et rénovés, ainsi que les problèmes techniques rencontrés sur cette flotte, conduisent à actualiser les prévisions de disponibilité technique opérationnelle (DTO) 2019. Le contrat global support TIGRE, plus exigeant en termes de performances devrait permettre une amélioration significative de la disponibilité à l’horizon 2021 (prévision supérieure à la cible dès 2020).
 
@@ -2876,7 +2800,6 @@ Avions de combat air : des difficultés techniques et logistiques, conjoncturel
 Avions de transport tactique : en l’absence d’amélioration significative sur les flottes A400M (manque de maturité technique) et C130H (manque de pièces, engorgement des capacités industrielles), la prévision actualisée 2019 est réduite à 59 %. En 2020, la DTO de la flotte ATT[1] pourrait progresser à 79 %, sous l’effet des différents plans d'actions en cours (contrat globalisé pour le MCO de l’A400M et pleine efficacité du soutien global des C130 par le SIAé[2]).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 83 -->
 
 Hélicoptères air : la prévision actualisée 2019 (76 %) est proche des objectifs fixés (82 %). La DTO prévue en 2020 (81 %) intègre les cycles d’entretien majeurs de la flotte CARACAL et le respect des durées d’entretien par les industriels. La vétusté et les obsolescences de la flotte PUMA risquent toutefois de peser de façon inopinée sur la DTO.
 
@@ -2925,7 +2848,6 @@ Procédant de l’amélioration du pilotage de la performance, cette évolution 
 - amélioration de l’auditabilité des données utilisées et des règles de calcul mises en œuvre (prise en compte de l’ensemble des charges, conformité des sources et méthodes au schéma directeur de la comptabilité analytique, documentation et traçabilité des données).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Préparation et emploi des forces Programme n° 178 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Mode de calcul :
 
@@ -2982,7 +2904,6 @@ Le sous-indicateur est calculé à partir de trois données sources :
 - nombre de jours de disponibilité technique non pondérés.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Préparation et emploi des forces Programme n° 178 85 -->
 
 MCO aéronautique  :
 
@@ -3037,7 +2958,6 @@ Les livraisons de tenues NRBC programmées en 2020 induiront une augmentation du
 [^1]: [1] Service logistique de la marine.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3088,7 +3008,6 @@ Les livraisons de tenues NRBC programmées en 2020 induiront une augmentation du
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 87 -->
 
 <!-- tableau id=p087-t374 pages=87-88 -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -3135,10 +3054,8 @@ Les livraisons de tenues NRBC programmées en 2020 induiront une augmentation du
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 89 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3194,7 +3111,6 @@ Les livraisons de tenues NRBC programmées en 2020 induiront une augmentation du
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p090-t522 pages=90-91 -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -3248,10 +3164,8 @@ Les livraisons de tenues NRBC programmées en 2020 induiront une augmentation du
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 91 -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p092-t226 pages=92 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3273,7 +3187,6 @@ Les livraisons de tenues NRBC programmées en 2020 induiront une augmentation du
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 93 -->
 
 ### DÉPENSES FISCALES
 
@@ -3301,7 +3214,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3350,17 +3262,14 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 95 -->
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le tableau de synthèse ci-dessus tient compte des attributions de produits du service de santé des armées. En revanche, il n'intègre pas les autorisations d'engagement supplémentaires accordées au service pour lui permettre d'amorcer, dès le début de la gestion, des opérations qui ont vocation à être couvertes ultérieurement par des attributions de produits.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 97 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -3382,7 +3291,6 @@ Le tableau de synthèse ci-dessus tient compte des attributions de produits du s
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p098-t136 pages=98 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -3406,7 +3314,6 @@ Le tableau de synthèse ci-dessus tient compte des attributions de produits du s
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 99 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3438,7 +3345,6 @@ Le tableau de synthèse ci-dessus tient compte des attributions de produits du s
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3496,7 +3402,6 @@ La sous-action 10 « Emploi des forces » rassemble les crédits de l’état-
 - participer aux commandements intégrés de l’OTAN et de l’UE ainsi qu’au financement de leurs exercices interarmées et de leurs investissements capacitaires ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 101 -->
 
 - promouvoir la coopération militaire avec les pays partenaires de la France ;
 
@@ -3573,7 +3478,6 @@ Activités internationales :
 - missions de vérification dans le cadre des accords de maîtrise des armements et des accords de désarmement ;
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - missions permanentes de prévention des crises et intensification des actions de coopération régionale à l’étranger pour les forces de présence et de souveraineté ;
 
@@ -3610,7 +3514,6 @@ Les crédits d’AOP de la sous-action 10 financent principalement les dépenses
 Les crédits de FAS de la sous-action 10 financent les contributions de la France au fonctionnement de l'OTAN (structures de commandement intégré et agences), hors opérations extérieures, certaines subventions versées à l’UE, la communication et les relations publiques des organismes interarmées et des postes opérationnels permanents à l'étranger et les formations réalisées par la DEMS et le PIAM ou effectuées au profit des personnels de l’EMA et des OIA.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 103 -->
 
 ### 2. Aspects financiers :
 
@@ -3647,7 +3550,6 @@ Elle voit sa ressource augmenter de 8 % en AE et 10 % en CP pour le financement 
 L’opération stratégique (OS) « fonctionnement et activités spécifiques » (FAS) représente 95,30 M€ en AE et 93,43 M€ en CP. Elle augmente de 5 % en AE et en CP par rapport à 2019, afin de répondre à l’augmentation des contributions françaises au budget de fonctionnement et des pensions de l’OTAN, en particulier l’évolution de la structure de commandement de l’OTAN (Nato Command Structure).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’OB « relations bilatérales et états-majors interalliés » représente 88,31 M€ en AE et 86,58 M€ en CP, en augmentation de 5 % en AE et 3 % en CP. Elle regroupe les dépenses des militaires insérés dans les états-majors internationaux (2,76 M€ en AE et CP) et les contributions internationales suivantes liées au fonctionnement des institutions :
 
@@ -3678,7 +3580,6 @@ Autorisations d'engagement et crédits de paiement (en €)
 La dotation de l’OS « équipements d’accompagnement et de cohérence », 124,50 M€ en AE et 119,81 M€ en CP, est en diminution par rapport au PLF 2019. Les ressources dédiées au renforcement des capacités africaines de maintien de la paix (RECAMP) et d’acquisition d’équipement en vue de cessions gratuites à nos partenaires ont notamment été diminuées suite à une réévaluation du besoin à la baisse.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 105 -->
 
 Cette OS finance :
 
@@ -3731,7 +3632,6 @@ En 2020, la DRM poursuivra son investissement dans la transformation des SIC pou
 L’effort sera également porté sur les capacités d’exploitation avec le renforcement des moyens permettant de traiter le nombre croissant de données lié à l’arrivée de nouveaux capteurs. Dans le domaine du renseignement d’origine cyber, le développement d’un moteur de recherche spécifique et d’outils pour l’investigation sur supports numériques sera privilégié afin d’augmenter la capacité renseignement.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Dans le domaine du ROHUM, l’objectif est le développement d’applicatifs (biométrie et gestion de sources) pour outiller le CI3RH et équiper des unités spécialisées.
 
@@ -3758,7 +3658,6 @@ Les dépenses de fonctionnement des programmes de la mission défense sont répa
 Les OS AOP et FAS regroupent des dépenses liées directement à la réalisation des missions de la DRM : déplacements dans le cadre de missions opérationnelles et partenariats avec des services de renseignement étrangers, acquisition de documentation, achat et soutien de matériels techniques, formations de spécialité du renseignement, réception de hautes autorités et de partenaires étrangers.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 107 -->
 
 ### 2. Aspects financiers :
 
@@ -3791,7 +3690,6 @@ L’OB « soutien des ressources humaines » regroupe les dépenses liées aux f
 Les crédits de l’opération stratégique « renseignement d’intérêt militaire » sont destinés à financer l’acquisition et l’entretien des matériels spécifiques pour le renseignement d’intérêt militaire.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 2. Aspects financiers :
 
@@ -3836,7 +3734,6 @@ La DIRISI est articulée autour de 4 échelons :
 - un échelon de proximité, constitué de centres interarmées des réseaux d'infrastructure et des systèmes d'information (CIRISI).
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 109 -->
 
 ### c. Activités principales des forces prévues en 2020
 
@@ -3895,7 +3792,6 @@ Les dépenses de fonctionnement des programmes de la mission défense sont répa
 Les crédits de l’OS AOP visent à assurer la disponibilité des SIC du ministère et se composent pour une large part des crédits de déplacement des personnels. Les crédits de l’OS FAS doivent permettre de garantir la disponibilité du matériel informatique des entités du ministère des armées. L’essentiel des crédits de cette OS financent les dépenses de soutien des ressources humaines et de fonctionnement courant.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 2. Aspects financiers :
 
@@ -3924,7 +3820,6 @@ Cette OB couvre des formations d’adaptation « métier » ou des formations g�
 En effet, en complément de la création des 5 pôles cités supra, un effort conséquent est porté sur la formation et l’instruction du personnel pour accroitre la compétence générale de chaque agent, indispensable dans la période actuelle de contrainte RH forte.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 111 -->
 
 ### DEPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -3961,7 +3856,6 @@ L’augmentation constatée cette année sera principalement utilisée dans le c
 Cette OB (25,17 M€ d’AE) finance les études concernant principalement la réalisation d’expertises et de conseils (projets, marchés) au profit des projets ministériels tels que le déploiement des Intranets (Intranet opérationnel, Intranets classifiés, Intranet Défense modernisé et son annuaire). Elle finance également des projets d’aide à la transformation de l’opérateur DIRISI, incluant les projets de systèmes d’information métiers spécifiques à la DIRISI tels que la montée en puissance de la gestion des configurations (projets ASAP et SAM) et l’assistance à la mise en œuvre de la plateforme technique. Cette OB porte aussi la démarche d’homologation du projet SECPRO, ainsi que le projet « plateforme défense » qui, porté par la DGNUM, vise à fournir un panel de services communs au ministère.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’augmentation de 112 % s’explique principalement par la généralisation du STCIA V0.5 (14 M€), induisant en outre la migration des réseaux Intraced (historiques et FrOps) et un appui industriel important destiné à assurer la maîtrise d'œuvre des travaux, eu égard à la complexité du système et du vaste périmètre à couvrir.
 
@@ -4006,7 +3900,6 @@ Par ailleurs, quatre nouveaux projets seront lancés :
 Enfin, 0,44 M€ sont consacrés à la formation des exploitants à l’utilisation des solutions citées supra.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 113 -->
 
 #### OB « Transporter »
 
@@ -4051,7 +3944,6 @@ L’OB « soutenir » (6,26 M€ d’AE), en légère augmentation (5 %), financ
 Cette opération stratégique permet le maintien en condition opérationnelle des systèmes d’information et de communication et de leur environnement, placés sous la responsabilité de la DIRISI.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 2. Aspects financiers :
 
@@ -4098,7 +3990,6 @@ La DIRISI est articulée autour de 4 échelons :
 Après le déploiement sur un site pilote, le système d’information SIPS (système d’information dédié à la protection de sites) sera généralisé en 2020 au sein de 8 entités de la DIRISI afin de présenter au responsable une situation tactique de la sécurité du site.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 115 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -4139,7 +4030,6 @@ La dotation 2020 permettra le déploiement sur 8 nouveaux sites (Bayonne, Avord,
 ### SYNTHESE ACTION 1 DU P178
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 02 15,9%
 
@@ -4169,7 +4059,6 @@ La dotation 2020 permettra le déploiement sur 8 nouveaux sites (Bayonne, Avord,
 Dans un monde particulièrement incertain, où le rapport de force redevient le mode de règlement des différends entre nations, l’armée de terre poursuit sa dynamique de montée en puissance afin de devenir l’armée européenne de référence dans ce milieu, à la fois forte, fière et audacieuse. Portée par le modèle « au contact », elle est reconnue et respectée par nos concitoyens comme par nos alliés. Il s’agit désormais de consolider l’armée de terre tout en lui donnant l’agilité nécessaire pour s'adapter aux nouvelles menaces et contraintes.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 117 -->
 
 Forte et fière tout d’abord des hommes et des femmes qui la servent, l’armée de terre porte une attention appuyée à leur formation comme à leur fidélisation. Il convient en particulier de renforcer la solidité du modèle avec un encadrement plus expérimenté et aguerri. L’esprit guerrier et l’aptitude à intégrer l’innovation sont, à ce titre, les pierres angulaires nécessaires à tout engagement dans un combat de haute intensité.
 
@@ -4202,7 +4091,6 @@ Ce modèle repose sur des forces terrestres aptes à intervenir sur les théâtr
 - trois commandements divisionnaires autonomes (subordonnés à l’état-major de l’armée de terre) pour le territoire national, les forces spéciales terre (FST) et l’aviation légère de l’armée de terre (ALAT), regroupant les capacités de chaque domaine ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - une force interarmes SCORPION composée de deux divisions, l’une à trois brigades interarmes, l’autre comprenant trois brigades interarmes et la brigade franco-allemande ;
 
@@ -4243,7 +4131,6 @@ Les forces terrestres participeront également à des exercices interalliés (OT
 - en interarmes et interarmées : S-Jadex (interministériel), GA1-EOM 2020[1] Baccarat (ALAT), Gorgones (FST), ainsi que les exercices de mise en condition finale avant projection et de préparation opérationnelle interarmes (PO-IA).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 119 -->
 
 S’y ajoutent les activités de préparation opérationnelle réalisées au cours de la mission opérationnelle LYNX au profit de l’OTAN (dispositif eFP, enhanced Forward Presence), en Lituanie, aux côtés de nos deux principaux alliés européens.
 
@@ -4274,7 +4161,6 @@ Sous les ordres du général directeur, la DRHAT compte un service du pilotage d
 - la sous-direction gestion arrête le plan annuel de mutation, déterminant physique de la mobilité du personnel militaire. Elle est articulée selon une logique métier : les bureaux de gestion administrent le personnel au regard de sa spécialité ;
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - la sous-direction des études et de la politique assure les analyses prospectives et le pilotage budgétaire ;
 
@@ -4321,7 +4207,6 @@ La chaine maintenance de l’armée de terre est articulée de la manière suiva
 - pour le milieu aéroterrestre, le service industriel de l’aéronautique (SIAé) est l’unique maitre d’œuvre industriel étatique.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 121 -->
 
 - des maitrises d’œuvre opérationnelles (pour mémoire, ces unités intégrées dans la FOT relèvent organiquement du CFT et du COMALAT) :
 
@@ -4379,7 +4264,6 @@ janvier 2020
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Sous-action n° 02-08
 
@@ -4424,7 +4308,6 @@ Elle recouvre les dépenses pour la construction, la modernisation et le maintie
 Cette politique est mise en œuvre par une chaine immobilière pilotée par l’EMAT s’appuyant au niveau zonal par les divisions terre des Etats-Majors de Zone de Défense qui font remonter les besoins cohérents exprimés par l’ensemble des formations administratives de l’armée de terre. Par ailleurs, la maîtrise d’ouvrage reste déléguée au Service d’infrastructure de la Défense (SID).
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 123 -->
 
 ### c. Activités principales des forces prévues en 2020
 
@@ -4473,7 +4356,6 @@ L’opération stratégique FAS regroupe l’ensemble des crédits liés au fonc
 Elle comprend en outre toutes les dépenses de réception à caractère alimentaire (DRCA) des unités et organismes de formation des forces terrestres.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 2. ASPECTS FINANCIERS :
 
@@ -4500,7 +4382,6 @@ Cette OB représente 65 % de l’OS et affiche une variation de +27 % par rappor
 - à l’entretien courant et l’amélioration des espaces d’entraînement des forces terrestres, notamment des installations de tir ;
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 125 -->
 
 - à l’environnement de la préparation opérationnelle, représentant une grande diversité allant de l’achat de chiens et de leur nourriture, jusqu’à la prise en charge des préparatifs du défilé du 14 juillet à Paris.
 
@@ -4555,7 +4436,6 @@ Ces crédits correspondent au paiement des quotes-parts dues par la France au ti
 Les activités 2020 restent comparables à celles de 2019 et 2018 sur un périmètre identique, ce qui induit une stabilité des contributions.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### OB « communication et relations publiques »
 
@@ -4596,7 +4476,6 @@ Par ailleurs, le besoin en formation suppose de développer des outils nouveaux 
 Les crédits d'entretien programmé du matériel permettent d'acquérir les rechanges et les prestations nécessaires au soutien des forces terrestres. Concernant les matériels tactiques, ils couvrent principalement l'approvisionnement des stocks de rechanges, les réparations ou les prestations de service dans l’industrie privée ou étatique, les opérations de rénovation, l'acquisition des lots techniques (piles, batteries, pneumatiques, peintures) et les marchés d'élimination.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 127 -->
 
 ### 2- ASPECTS FINANCIERS
 
@@ -4623,7 +4502,6 @@ L’OB « EPM flottes aéroterrestres » (y compris l’activité « NH 90 �
 En effet, suite à l’audit stratégique sur le MCO aéronautique qui a vu la création en 2018 de la direction de la maintenance aéronautique (DMAé), celle-ci a lancé une nouvelle politique de contractualisation qui privilégie la globalisation contractuelle des prestations de soutien. Cette politique consiste à remplacer les contrats transverses (multi-flottes, multi-prestations) à tranches conditionnelles annuelles par des contrats globaux de soutien sur une plus longue durée donnant aux industriels une meilleure visibilité et avec des objectifs de performance précis assortis d’obligation de résultat. Cette nouvelle politique contractuelle a déjà été mise en place pour la flotte Fennec et pour la flotte Tigre.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Sur le même périmètre, hors « paquet EPM régénération », l’OB affiche une hausse en CP (+9%), en cohérence avec la trajectoire de la LPM 2019-2025.
 
@@ -4664,7 +4542,6 @@ L’utilisation des AEANE est destinée au financement des plans annuels de rép
 - VI 600 NH90.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 129 -->
 
 ### FdC - AdP
 
@@ -4729,7 +4606,6 @@ Les équipements d’accompagnement et de cohérence regroupent :
 - les investissements au profit de la préparation opérationnelle dans les domaines de la simulation et de la ciblerie des champs de tir.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 2- ASPECTS FINANCIERS
 
@@ -4775,7 +4651,6 @@ Les dépenses d’infrastructure sont réparties entre cinq opérations budgéta
 Ces crédits correspondent aux besoins d’infrastructures de préparation opérationnelle, hors opérations transférées au P146 (notamment SCORPION, Hélicoptère nouvelle génération - HNG).
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 131 -->
 
 ### 2- ASPECTS FINANCIERS
 
@@ -4814,7 +4689,6 @@ Par ailleurs, cet OB regroupe également l’ensemble des opérations d’adapta
 Enfin, l’OB « Maintenir et soutenir les sites » regroupe les opérations de maintenance lourde des infrastructures métier de l’armée de terre, pour un total d’environ 9,00 M€ d’AE en 2020 (13 % des ressources infra). Ces opérations de maintenance participent à la préservation de l’état général des infrastructures du ministère des armées.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHESE ACTION 2
 
@@ -4825,7 +4699,6 @@ Enfin, l’OB « Maintenir et soutenir les sites » regroupe les opérations d
 ### AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES (EN M€)
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 133 -->
 
 ### ACTION n° 03 28,7%
 
@@ -4872,7 +4745,6 @@ Au service de l’ensemble des fonctions stratégiques, la marine met en œuvre 
 - une chaîne spécifique de préparation et de conduite des opérations d’action de l’État en mer, dans un cadre interministériel, mise à la disposition du Premier ministre, des préfets maritimes ou des délégués du gouvernement outre-mer.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les forces navales sont constituées autour :
 
@@ -4917,7 +4789,6 @@ Les unités rattachées à cette sous-action sont les états-majors organiques, 
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 135 -->
 
 Les unités de la force océanique stratégique et des forces sous-marines (FOST) sont principalement les 4 sous-marins nucléaires lanceurs d’engin (SNLE - moyenne d’âge 18 ans au 31/12/2020) et les 4 sous-marins nucléaires d’attaque de type Rubis[1] (SNA - moyenne d’âge 30 ans au 31/12/2020). Le premier SNA de classe Barracuda, le Suffren, doit être pris en charge par la marine fin 2020.
 
@@ -4969,7 +4840,6 @@ Au cours de l’année 2020, les forces aéronavales assureront :
 Cette sous-action couvre les activités nécessaires au recrutement, à la formation et à la gestion du personnel.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### b. Unités concernées
 
@@ -5014,7 +4884,6 @@ Les unités rattachées à cette sous-action sont :
 Les arrêts techniques majeurs des unités de la FAN programmés en 2020 concernent une frégate légère furtive (refonte à mi-vie), deux frégates de surveillance, trois chasseurs de mines tripartites, deux patrouilleurs de haute mer et deux patrouilleurs de service public.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 137 -->
 
 Les arrêts techniques principaux des forces sous-marine concernent les SNA Perle (IPER) et Améthyste (IEP), ainsi qu’un SNLE. Par ailleurs, le Suffren, premier SNA de type Barracuda devrait être pris en charge par la marine.
 
@@ -5065,7 +4934,6 @@ En 2020, les principaux engagements concerneront les opérations suivantes :
 - engagement du marché de modernisation du réseau électrique de la base navale de Toulon alimentant le porteavions ;
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - engagement du marché de conception/réalisation de l’appontement Milhaud 1 destiné aux futurs bâtiments ravitailleur de force et aux affrétés ;
 
@@ -5096,7 +4964,6 @@ Tableau des autorisations d’engagement et des crédits de paiement (en €)
 Les crédits de fonctionnement pour 2020 (491,66 M€ en AE et 316,08 M€ en CP) sont stables en AE mais progressent de 5 % en CP par rapport à 2019, essentiellement au sein de l’OS AOP (voir ci-après).
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 139 -->
 
 ### 3. Commentaires :
 
@@ -5138,7 +5005,6 @@ La ressource affectée aux dépenses de personnel et de fonctionnement relatives
 Deux points particuliers peuvent être signalés pour 2020. Le premier, au sein de l’OB «  soutien des ressources humaines », concerne une dotation destinée à rembourser la location d'heures de vol d'aéronefs civils contractualisée pour 5 ans par l’armée de terre, afin d’assurer les formations et les qualifications au sein de l'école des troupes aéroportées (ETAP) de Pau. Le second correspond à une prévision de financement de l’organisation du Indian Ocean Naval Symposium qui se tiendra en 2020 sur l’ile de la Réunion, et dont le financement interministériel en cours de montage pourrait comprendre une participation du BOP 178-21C.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
@@ -5167,7 +5033,6 @@ Les opérations d’entretien des infrastructures concourant à la dissuasion so
 ### Autorisations d'engagement et crédits de paiement (en €)
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 141 -->
 
 ### Autorisations d’engagement affectées sur tranches fonctionnelles
 
@@ -5190,7 +5055,6 @@ L’opération stratégique « EPM » regroupe les ressources destinées aux op�
 Autorisations d’engagement affectées sur tranches fonctionnelles
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 3- Commentaires
 
@@ -5225,7 +5089,6 @@ Les activités NH90 et RAFALE sont de même nature que l’OB « EPM flottes de
 L’activité NH90 (80 M€ en AE et 51,96 M€ en CP) connaît une augmentation en AE (+ 12,61 M€) et une diminution en CP (-10,22 M€), résultant de deux facteurs. Le premier, d’ordre financier, concerne un recalage du calendrier de paiement sur engagements sur AE 2018 et 2019. Le deuxième, d’ordre contractuel, concerne deux marchés touchant aux turbines et à un développement logiciel important (Software Release 2).
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 143 -->
 
 L’activité RAFALE (100,00 M€ en AE hors TF et 160,22 M€ en CP) présente une ressource en AE inférieure à celle du PLF 2019 (844,18 M€), fruit de la contractualisation en 2019 du contrat verticalisé RAVEL du soutien du RAFALE (hors moteurs) par la DMAé.
 
@@ -5260,7 +5123,6 @@ Cette OS, dotée de 212,82 M€ en AE et 175,30 M€ en CP, affiche une hausse
 Le deuxième poste des EAC, dit hors munitions, voit également sa ressource croître afin d’accompagner des plans d’investissement urgents destinés aux fusiliers marins et commandos (matériels spécifiques dédiés à la mobilité des unités et équipements d’aide à la visée) mais aussi aux équipements SIC déployés dans les forces (modernisation des systèmes marine, raccordement à quai des unités, intégration de CONTACT et de capacités SATCOM sur ATL 2).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### FdC - AdP
 
@@ -5291,7 +5153,6 @@ Au sein de cette OB, les opérations érigées en programmes d’infrastructure 
 - rénovation des « appontements Milhaud » afin de pérenniser les capacités d'accueil et de soutien des grands navires du port de Toulon pour les cinquante prochaines années. Le programme prévoit également la réfection des voies d’accès aux navires, le raccordement aux réseaux de la base navale (électricité, fluides, télécommunications), la mise à niveau des systèmes ou équipements déployés sur les appontements actuels et les opérations requises pour ne pas pénaliser l’activité de la base navale pendant la durée des travaux. Les livraisons des appontements rénovés s’échelonneront entre 2023 et 2032.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 145 -->
 
 Les autres besoins relevant de cette OB sont regroupés au sein d’une activité budgétaire intitulée « réaliser les autres opérations d'adaptation des infrastructures maritimes ». Ils se rapportent principalement aux installations industrialo-portuaires des ports militaires de Brest, Toulon et Cherbourg (quais, jetées, bassins, équipements portuaires …), aux composants de stockage et de maintien en condition opérationnelle des navires, aux composants et installations participant à la préparation opérationnelle sur ces sites, et à leur protection défense.
 
@@ -5318,7 +5179,6 @@ Concernant les programmes d’infrastructures (112,43 M€ en AE et 40,23 M€ e
 - l’engagement des marchés pour la réalisation d’une boucle électrique haute tension dédiée à l’alimentation du porte-avions Charles de Gaulle à Toulon. Le traitement des obsolescences existantes sera également engagé ;
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - l’engagement du marché de conception/réalisation de l’appontement Milhaud 1. Sa livraison en 2023 permettra en particulier l’accueil des futurs bâtiments ravitailleur de force (BRF) du programme FLOTLOG.
 
@@ -5351,7 +5211,6 @@ L’opération budgétaire « maintien et soutien des sites » est dotée de 3
 ### AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT PAR OPERATIONS STRATEGIQUES (EN M€)
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 147 -->
 
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
 
@@ -5381,7 +5240,6 @@ L’opération budgétaire « maintien et soutien des sites » est dotée de 3
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La finalité de l’action est de maintenir l’aptitude de l’armée de l’air à assurer, dans un cadre interarmées, interallié et interministériel, les missions qui lui sont confiées. Celles-ci s’inscrivent dans le cadre des contrats opérationnels élaborés par l’état-major des armées.
 
@@ -5400,7 +5258,6 @@ Dans le domaine de la fonction stratégique connaissance et anticipation, l’ar
 Le chef d’état-major de l’armée de l’air (CEMAA) est responsable de l’aptitude des forces aériennes à la tenue de ses contrats opérationnels, dont ceux afférents à ses missions de service public. Il conduit et organise les actions permettant aux forces aériennes de disposer des ressources humaines dont elles ont besoin, le soutien qu’elles requièrent et l’entraînement nécessaire pour pouvoir être engagées avec efficacité en toute sécurité.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 149 -->
 
 ### Sous-action n° 04-02
 
@@ -5441,7 +5298,6 @@ Le commandement des forces aériennes est chargé de :
 - de protection et de sécurité d’installations ou de forces au sol intégrant la défense sol-air ;
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - de recherche et de sauvetage, notamment au combat.
 
@@ -5482,7 +5338,6 @@ Le CDAOA s’appuie sur :
 - la brigade aérienne connaissance et anticipation (BACA) dont relèvent le centre de renseignement air (CRA), l’escadron électronique sol (EES), l’escadron de formation renseignement (EFR) et l’OVIA-Air centre national de ciblage (CNC).
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 151 -->
 
 c. Activités principales des forces prévues en 2020
 
@@ -5535,7 +5390,6 @@ Pour le CDAOA :
 - piloter la mise en œuvre, dans le cadre de la posture permanente de sûreté (PPS) air, du dispositif de surveillance et de contrôle des approches aériennes et des capacités d'intervention comprenant jusqu'à 6 plots de 2 avions de chasse et 4 plots d’hélicoptères ;
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - mettre en œuvre la mission RETIAIRE visant à renforcer l’interdiction de survol des centrales nucléaires et des sites sensibles pour la Défense ;
 
@@ -5576,7 +5430,6 @@ a. Besoins opérationnels
 Cette sous-action regroupe l'ensemble des unités des forces aériennes stratégiques (FAS) qui constituent, au sein de l’armée de l’air, la composante aéroportée de la dissuasion nucléaire. La mission principale des FAS est de préparer, planifier, programmer et conduire les opérations liées à la tenue de la posture nucléaire. Les unités des FAS participent aussi à la préparation et à l'exécution des missions conventionnelles des forces aériennes (tenue d’alerte dans le cadre de la PPS, ravitaillement en vol, missions d’attaque au sol et de reconnaissance, alerte EVASAN (évacuation sanitaire) « Morphée » et projection de forces).
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 153 -->
 
 b. Unités concernées
 
@@ -5619,7 +5472,6 @@ Les principales activités prévues en 2020, visent à mettre à disposition qua
 - déployer des outils de gestion et développer des parcours professionnels différenciés pour améliorer l’attractivité de l’institution et fidéliser davantage les aviateurs ;
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - ajuster le format des unités de formation pour accompagner la montée en puissance du recrutement et les adapter aux évolutions des processus de formation ;
 
@@ -5670,7 +5522,6 @@ En matière d’appui des forces aériennes, l’organisation de l’armée de l
 - d'assurer la mise en œuvre technique ainsi que le soutien technique, logistique, SIC et infrastructure des forces de l’armée de l’air ;
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 155 -->
 
 - d'optimiser la disponibilité des aéronefs et de l’ensemble des matériels aéronautiques associés (y compris structures C2, SIC, protection-défense, infrastructures de projection) tout en assurant la cohérence des actions de maintien en condition opérationnelle.
 
@@ -5698,7 +5549,6 @@ Concernant la DMAé, ses effectifs sont répartis entre les sites de Paris (pôl
 [^2]: [2] Age moyen de la cellule en années au 31 juillet 2019.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 c. Activités principales des forces prévues en 2020
 
@@ -5745,7 +5595,6 @@ Le SIAé est composé d'une direction centrale et de cinq ateliers industriels d
 - l’AIA de Bretagne réalise la maintenance au deuxième niveau technique des cellules, des équipements et des moteurs des aéronefs de la marine nationale.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 157 -->
 
 ### c. Activités principales des forces prévues en 2020
 
@@ -5790,7 +5639,6 @@ En 2020, les principaux engagements concerneront les opérations suivantes :
 Ces enjeux s’étendent au milieu exo-atmosphérique. L’espace est devenu un lieu où des acteurs de plus en plus nombreux interviennent avec des intentions parfois ambigües. Alors que notre vie quotidienne et notre économie reposent fortement sur les moyens spatiaux, toute menace pouvant peser sur ces derniers constitue potentiellement une atteinte directe à la souveraineté nationale. L’espace est aussi essentiel à notre autonomie stratégique puisqu’il donne aux autorités la capacité d’appréciation de situation, de décision et de transmission de leurs ordres de façon souveraine. L’espace est également indispensable à la planification, au commandement et à la conduite des opérations militaires. Sans les services rendus en renseignement, communication ou positionnement, l’efficacité opérationnelle des armées seraient rapidement diminuée. L’espace devient un lieu de confrontation avec l’apparition de modes d’action malveillants à l’instar de l’emploi de missiles antisatellite ou de rapprochements orbitaux. A l’avenir, tout conflit de haute intensité s’étendra inévitablement au milieu exo-atmosphérique.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Face à cette évolution stratégique, il devient indispensable de disposer de capacités modernisées pour détecter, identifier et caractériser tout événement spatial afin d’établir une situation spatiale précise. Cette démarche doit s’appuyer sur une coopération européenne. Il devient aussi crucial de mieux protéger nos capacités spatiales par des moyens passifs voire, au besoin, par la conduite d’actions militaires dans le cadre de la légitime défense. Enfin, l’élaboration de règles communes promouvant l’emploi responsable et pacifique de l’espace, accompagnée d’une politique déclaratoire robuste constitue un élément clé de prévention.
 
@@ -5817,7 +5665,6 @@ L’opération stratégique « activités opérationnelles » (AOP) regroupe les
 L’opération stratégique « fonctionnement et activités spécifiques » (FAS) regroupe les ressources destinées au soutien spécifique des forces et du commandement, distinct du soutien commun des forces réalisé par les bases de défense et financé par la chaîne interarmées du soutien.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 159 -->
 
 ### 2. Aspects financiers :
 
@@ -5838,7 +5685,6 @@ Le niveau de ressource consacré à cette OB affiche une hausse de 18 % (en CP),
 L’OB « déplacements et transports » (29,70 M€ en AE et 26,46 M€ en CP) porte l’ensemble des dépenses induites par les missions du personnel, hors activités de formation, réalisées principalement dans le cadre des activités de préparation opérationnelle, ainsi que celles générées par les déménagements des unités et le transport opérationnel. Elle est en diminution de 26 % (en CP) par rapport au PLF 2019. Cette baisse est directement liée à la généralisation de la prise en charge directe des déplacements au titre de la formation.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’OB « carburéacteur », avec une ressource de 247,28 M€, affiche une baisse de 19,42 M€ par rapport à 2019, due notamment à un effet prix favorable : le besoin est calculé sur l’hypothèse d’un prix de 628€/m3 contre 645€/m3 en 2019. Le besoin en volume de 395 524 m3 est également en diminution.
 
@@ -5874,7 +5720,6 @@ Les fonds de concours et attributions de produits proviennent du remboursement 
 - de l’accueil d’unités étrangères sur les bases aériennes de l’armée de l’air.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 161 -->
 
 ### DEPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -5903,7 +5748,6 @@ Le montant des autorisations d’engagement est en baisse par rapport à l’ann
 Cette opération stratégique regroupe les crédits consacrés à l’entretien programmé des matériels des forces aériennes non stratégiques.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 2- ASPECTS FINANCIERS
 
@@ -5932,7 +5776,6 @@ Les efforts sur l’OS EPM en 2020 porteront sur :
 - l’effort sur l’aviation de transport tactique, sous tension en métropole comme en opérations extérieures ;
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 163 -->
 
 - le maintien a minima de l’activité en 2020 par rapport au réalisé des dernières années permettant une phase de régénération des matériels, puis une rejointe progressive des normes en fin de LPM (180 HdV par pilote de chasse, 320 HdV par pilote de transport tactique et 200 HdV par pilote d’hélicoptère).
 
@@ -5969,7 +5812,6 @@ Aucune affectation sur tranches fonctionnelles (TF) n’est prévue en 2020. Les
 Les besoins d’engagement du SIAé seront couverts à hauteur de 212,70 M€ par des AEANE des TF existantes. Le reste sera couvert par la ressource en AE du PLF 2020.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### OPÉRATION STRATÉGIQUE : EAC (EQUIPEMENTS D’ACCOMPAGNEMENT)
 
@@ -5996,7 +5838,6 @@ L’opération stratégique « Infrastructure » recouvre les dépenses pour l
 Autorisations d'engagement et crédits de paiement (en €)
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 165 -->
 
 Autorisations d’engagement affectées sur tranches fonctionnelles (en €)
 
@@ -6009,7 +5850,6 @@ Suite aux travaux de 2019 sur la nouvelle architecture budgétaire, une OS « I
 ### AUTORISATIONS D’ENGAGEMENT ET CREDITS DE PAIEMENT PAR OPERATIONS STRATEGIQUES (EN M€)
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
 
@@ -6027,7 +5867,6 @@ Suite aux travaux de 2019 sur la nouvelle architecture budgétaire, une OS « I
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 167 -->
 
 <!-- tableau id=p167-t152 pages=167 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6081,7 +5920,6 @@ A ce titre, les opérations d’infrastructure relatives aux activités énumér
 - maintenance lourde des infrastructures.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DEPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -6114,7 +5952,6 @@ Ainsi, aux termes du programme de restructuration, quatre hôpitaux des ensemble
 Il est prévu que les travaux, qui ont débuté en 2016 ou en 2017, soient achevés en 2024 pour sept des hôpitaux concernés et en 2028 pour celui de Marseille.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 169 -->
 
 Les principales opérations programmées en 2020 concernent l’HIA Clermont-Tonnerre (remplacement du groupe électrogène et mises aux normes techniques), l’HIA Bégin (aménagement de chambres et traitement des huisseries et façades de bâtiments) et l’HIA Percy (sécurisation de l’îlot et protection périmétrique).
 
@@ -6145,7 +5982,6 @@ Conformément à l’arrêté du 11 juillet 2018, les unités rattachées au SSA
 - une direction déconcentrée de la médecine des forces, à laquelle sont subordonnés seize centres médicaux des armées nouvelle génération, formations organiques du SSA assurant le soutien des forces au sein des bases de défense, trois chefferies santé (une chefferie santé forces spéciales, une chefferie de la force d’action navale et une chefferie pour la force opérationnelle stratégique), huit directions interarmées du service de santé des armées localisées hors métropole, avec treize centres médicaux interarmées (CMIA) et deux centres médico-chirurgicaux des armées (CMCIA) et le service de protection radiologique (SPRA) ;
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - une direction déconcentrée des hôpitaux, tutelle des huit hôpitaux d’instruction des armées (HIA) et du service des archives médicales hospitalières des armées (SAMHA) ;
 
@@ -6190,7 +6026,6 @@ Le SSA s’est engagé depuis 2014 dans une démarche de transformation concrét
 Il prévoit notamment une meilleure insertion des établissements du SSA dans le maillage territorial national des organismes de santé afin de devenir un acteur connu et reconnu de l’offre de soins, et garantir ainsi le niveau d’activité permettant au personnel du SSA d’atteindre un niveau optimal de performance.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 171 -->
 
 En 2020, les principales mesures prévues pour chacune des cinq composantes du service de santé des armées sont les suivantes :
 
@@ -6225,7 +6060,6 @@ L’IRBA, tout particulièrement, poursuivra en 2020 :
 - le développement des partenariats civils, notamment au sein des unités mixtes de recherche, et internationaux, particulièrement militaires (Allemagne, États-Unis, Grande Bretagne).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - la composante « formation » s’inscrit dans la transformation numérique du MINARM et poursuivra le déploiement de l’enseignement numérique et par simulation qui concernera tous les organismes de formation du SSA et tous les types de formation (initiale ou continue, de cursus ou d’adaptation à l’emploi).
 
@@ -6248,7 +6082,6 @@ Tableau des autorisations d’engagement et des crédits de paiement (en €) :
 Le tableau ci-dessus comprend des attributions de produits du service de santé des armées. En revanche, il n'intègre pas les autorisations d’engagements supplémentaires accordés au service pour lui permettre d'amorcer, dès le début de la gestion, des opérations qui ont vocation à être couvertes ultérieurement par des attributions de produits.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 173 -->
 
 ### 3. Commentaires :
 
@@ -6275,7 +6108,6 @@ L’OB « prestations intellectuelles », 1,99 M€ et AE et CP, dédiés aux
 L’OB « soutien courant des structures », 52,89 M€ en AE et 27,74 M€ en CP, représente respectivement 72 % en AE et 57 % en CP du poids des FAS. Elle regroupe les crédits alloués à l’entretien et au fonctionnement courant du parc immobilier des établissements du SSA, et est stable en CP. L’augmentation significative en AE (+103 %) s’explique par le positionnement d’AE pluriannuelles servant, essentiellement, à couvrir les marchés de gaz et d’électricité des hôpitaux des armées.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’OB « soutien des ressources humaines », 2,34 M€ en AE et CP, qui regroupe les dépenses relatives aux frais de formation des personnels non médicaux ou paramédicaux du SSA ainsi que les dépenses de recrutement, affiche une augmentation de 41 % en raison du lancement de campagnes consacrées au recrutement de personnels médicaux et paramédicaux.
 
@@ -6296,7 +6128,6 @@ Cette opération stratégique, composée d’une seule opération budgétaire, s
 Autorisations d'engagement et crédits de paiement (en €)
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 175 -->
 
 ### 3. COMMENTAIRES
 
@@ -6329,7 +6160,6 @@ Les efforts visant à simplifier et à améliorer l’accès au soutien du perso
 Par ailleurs, la sous-action 82 porte désormais le soutien non spécifique des organismes de la direction générale pour l’armement (DGA) et reçoit du P146 et du P212 les crédits budgétaires correspondants (respectivement +21,67 M€ AE et CP du P146 et 11,00 M€ du P212).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### b. Evolution des ressources financières
 
@@ -6350,7 +6180,6 @@ Les crédits relevant de l’opération stratégique FAS, destinés à financer 
 ### 2. Aspects financiers :
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 177 -->
 
 ### 3. Commentaires :
 
@@ -6379,7 +6208,6 @@ Une ressource du P146 de 12,46 M€ permettra par ailleurs d'assurer le soutien 
 L’écart entre les AE et les CP (191,18 M€) s’explique principalement par l’engagement en 2020 de nouveaux marchés pluriannuels d’électricité, de gaz et multiservices.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’OB « location de logements familiaux »  recouvrant les dépenses de logement au profit du personnel des forces militaires françaises aux Emirats Arabes Unis (marché GOLFEAU) est en augmentation de 1,06 M€ (+6 %) en AE afin de faire face à un besoin accru en termes de logements au profit des militaires affectés aux EAU et de leurs familles. La ressource en CP 2020 est inférieure de 2,59 M€ (- 12 %) au PLF 2019, année de rattrapage important des restes à payer sur engagements de l’année 2018.
 
@@ -6420,7 +6248,6 @@ Autorisations d'engagement et crédits de paiement (en €)
 Les ressources en AE et CP de cette OS sont en hausse de 69 % par rapport à 2019 (respectivement + 8,17 M€ en CP et + 8,33 M€ en AE).
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 179 -->
 
 Si la ressource dévolue au maintien en condition opérationnelle des bus reste globalement stable, un effort notable est prévu en termes d’achats (+139 %, soit +6,71 M€ en AE).
 
@@ -6461,7 +6288,6 @@ La mise en place des crédits de maintien en condition infrastructure au sein de
 La sous-action « soutiens complémentaires » regroupe l’ensemble des unités et activités interarmées concourant au soutien des forces en métropole et outre-mer, essentiellement dans le domaine de la logistique interarmées.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 En 2020, elle couvre les dépenses relatives :
 
@@ -6506,7 +6332,6 @@ Les dépenses de l’OS AOP permettent de financer les besoins générés dans l
 Les dépenses de l’OS FAS permettent d’honorer les besoins liés au fonctionnement courant des forces et d’organismes interarmées dans des domaines transverses ne relevant pas des chaînes chargées du soutien au sein du ministère des armées. Parmi ces postes de dépenses figurent également des opérations spécifiques et innovantes, telles que les externalisations du CNSD et des services de la poste interarmées.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 181 -->
 
 ### 2. Aspects financiers :
 
@@ -6537,7 +6362,6 @@ Cette évolution s’explique par :
 - la diminution des crédits de « prestations intellectuelles » (1,37 M€ en AE et 1,34 M€ en CP), du fait d’une baisse du recours aux AMOA ;
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - l’augmentation des crédits de « soutien courant des structures » (9,89 M€ en AE et 12,64 M€ en CP) dédiés au partenariat publicprivé (PPP) relatif aux travaux de réhabilitation et à l’exploitation du centre national des sports de la défense (CNSD) est due aux travaux de renforcement de la sécurité du site.
 
@@ -6572,7 +6396,6 @@ Les crédits de cette OS (1,35 M€ en AE et 1,32 M€ en CP) sont en hausse de 
 La tranche fonctionnelle n°011615 dédiée à l’acquisition des véhicules citernes CaRaPACE pour le service des essences des armées (SEA) ne devrait plus avoir d’objet après 2019.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 183 -->
 
 ### Sous-action n° 05-84
 
@@ -6605,7 +6428,6 @@ Cette opération stratégique comprend deux opérations budgétaires (OB) « so
 Si les AE restent globalement stables par rapport au PLF 2019 (- 3 %), les ressources en CP augmentent de 25 %. Cette variation s’explique principalement par la livraison des premières commandes en équipements concourant à la maîtrise du cycle de vie des munitions ainsi que par la mise en production du futur SIL.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### Fdc - AdP
 
@@ -6636,7 +6458,6 @@ Les ressources de cette OS présentent une baisse de 53 % par rapport à 2019. C
 Cette opération stratégique identifiée regroupe l’intégralité des dépenses de la sous-action 84 se rapportant aux opérations d’entretien et de renouvellement du matériel roulant présent dans les dépôts.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 185 -->
 
 ### 2. ASPECTS FINANCIERS
 
@@ -6667,7 +6488,6 @@ L’action du SCA s’inscrit dans une démarche dite de « bout en bout » (c
 En 2020, le SCA poursuivra la phase de déploiement de sa transformation dans le cadre du projet «  SCA 22 » dont l’objectif principal est de renforcer le soutien de proximité délivré aux unités opérationnelles, notamment par la création, au sein de groupements de soutien de nouvelle génération (GS - NG), de pôles commissariats. Ces derniers assureront un soutien de proximité modernisé en s’appuyant sur des espaces d’accueil multiservices (espaces ATLAS). Parallèlement, le service poursuivra sa rationalisation en mutualisant certaines fonctions support, notamment logistiques, dans des GSBdD « socles » et en réorganisant la filière des droits financiers individuels (DFI) de manière concomitante au déploiement du système d’information Source Solde.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Dans ce contexte, l’année 2020 sera marquée par :
 
@@ -6700,7 +6520,6 @@ Dans ce contexte, l’année 2020 sera marquée par :
 Les dépenses de fonctionnement des programmes de la mission défense sont réparties entre deux opérations stratégiques : activités opérationnelles (AOP) et fonctionnement et activités spécifiques (FAS), dont le contenu est développé ci-dessous.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 187 -->
 
 ### 2. ASPECTS FINANCIERS
 
@@ -6723,7 +6542,6 @@ L’OB « déplacements et transports » (58,56 M€ en AE et 57,41 M€ en 
 - les coûts du transport logistique des denrées approvisionnées par l’économat des armées (EdA) au profit des cercles des bases de défense et des centres de production alimentaires (CPA), ainsi que de l’approvisionnement des repas réalisés dans ces mêmes CPA. Ce poste de dépenses (18,65 M€ en AE et 18,28 M€ en CP) reste stable par rapport à l’an dernier.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’OB « alimentation » (139,04 M€ en AE et 136,32 M€ en CP) porte les dépenses relatives aux repas du personnel ayant droit en cercles interarmées, ainsi que l’alimentation externalisée ou conventionnée et les achats de denrées réalisés par les CPA. Cette OB est en diminution par rapport à 2019 (- 12 % en AE et CP). Cette évolution s’explique à titre principal par :
 
@@ -6754,7 +6572,6 @@ L’OB « soutien des ressources humaines » (4,45 M€ en AE et 4,37 M€ e
 L’OB « communication et relations publiques » (1,20 M€ en AE et CP) regroupe les actions de communication tant en interne du service que vers l’extérieur. L’augmentation constatée par rapport au PLF 2019 (+  24 % en AE et + 26 % en CP) s’explique par le transfert, en provenance de l’action 5-82 des dépenses relatives aux actions de communication des groupements de soutiens des bases de défense.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 189 -->
 
 A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
@@ -6783,7 +6600,6 @@ L’OB « Soutien collectif » (45,08 M€ en AE et 40,27 M€ en CP) regrou
 - une augmentation des ressources relatives aux vivres opérationnels afin d’augmenter le droit de tirage annuel des rations de combat destinées au soutien des activités de préparation opérationnelle de l’armée de terre.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’OB « Soutien individuel du combattant - effets et accessoires à caractère opérationnel » affiche une augmentation des ressources en AE (+ 7 %) et une baisse en CP (- 9 %). Cette évolution s’explique :
 
@@ -6810,7 +6626,6 @@ Cette OB apparaît pour la première fois dans le périmètre de la sous-action 
 - à titre principal, par un transfert de responsabilité de l’acquisition et de la maintenance des VLGC du service parisien de l’administration central (SPAC), depuis le P212 vers le SCA. Le montant des crédits transférés s’élève à 23,47 M€ en AE et CP ;
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 191 -->
 
 - de manière complémentaire, par une mesure de périmètre : les crédits relatifs à l’acquisition et à l’entretien des véhicules de levage des ELOCA, anciennement imputés sur l’OB « soutien des matériels communs » de l’OS FAS seront désormais imputés sur cette nouvelle OB (2,01 M€ en AE et 1,97 M€ en CP).
 
@@ -6847,7 +6662,6 @@ Les investissements capacitaires, qu’ils concernent les opérations érigées 
 - et « maintien et valorisation du parc immobilier ».
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 2. Aspects financiers :
 
@@ -6870,7 +6684,6 @@ L’OB « préparation opérationnelle du milieu aéroportuaire » porte le re
 ### SYNTHESE ACTION 5 DU P178
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 193 -->
 
 ### ACTION n° 06 5,2%
 
@@ -6904,7 +6717,6 @@ Pour l’opération CHAMMAL, une réflexion sera menée sur le format à mainten
 ### 1. DESCRIPTION
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’ensemble des crédits de l’action 6 relève de la seule opération stratégique « OPEX ».
 
@@ -6939,7 +6751,6 @@ Les subventions désignent les contributions versées par le ministère des arm�
 Les crédits alloués aux télécommunications permettent notamment de financer la location de bandes passantes hertziennes pour la mise en œuvre des drones et les communications satellitaires sur les théâtres.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 195 -->
 
 #### Transport
 
@@ -6968,7 +6779,6 @@ Les fonds de concours attendus au titre de la gestion proviendront essentielleme
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p196-t152 pages=196 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6994,7 +6804,6 @@ Les fonds de concours attendus au titre de la gestion proviendront essentielleme
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 197 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -7039,7 +6848,6 @@ A compter du 1er janvier 2020, les effectifs civils et militaires seront transf�
 L’évolution du nombre de 5 ETPT du plafond d’emplois de l’opérateur est liée à la création de 3 ETPT dans le cadre de la consolidation des fonctions supports de l’établissement public et au transfert de 2 postes budgétaires d’ouvrier d’Etat en provenance du PMEA (plafond ministériel des emplois autorisés) du ministère des armées.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p198-t139 pages=198 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -7063,7 +6871,6 @@ L’école Navale dispose de 354 ETPT auxquels se rajouteront 3 ETPT demandés p
 Le passage de l’Ecole de l’air au statut d’établissement public en 2020 engendre un flux positif concernant les 270 personnels de l’établissement, intégré au titre des « mesures de périmètre ».
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2020 Préparation et emploi des forces OPÉRATEURS Programme n° 178 199 -->
 
 ## OPÉRATEURS
 
@@ -7105,7 +6912,6 @@ Sa transformation, majeure, n’obère en aucun cas sa mission principale de for
 L’École de l’Air va être dotée d’une SCSP s’élevant à 22,78 M€ afin de lui permettre de couvrir ses dépenses de personnel et de fonctionnement. Par ailleurs, une DFP de 0,4 M€ est programmée afin de financer le projet « Campus Numérique » qui vise à acquérir et déployer les matériels, logiciels et réseaux du futur environnement numérique de travail.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Préparation et emploi des forces Programme n° 178 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -7142,7 +6948,6 @@ Elle exerce ses activités sur les plans national et international.
 Le contrat d’objectifs et de performance 2018-2021, feuille de route pluriannuelle de l’École navale, a été signé par la ministre des armées et le Directeur général de l’École navale le vendredi 7 décembre 2018. Ce document contractuel entre l’établissement public et sa tutelle fixe les orientations stratégiques de l’École navale pour une période de 3 ans et définit les modalités de mise en œuvre de ces orientations et les indicateurs de performance associés.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2020 Préparation et emploi des forces OPÉRATEURS Programme n° 178 201 -->
 
 Après trois ans de fonctionnement sous le statut d'établissement public, l’École navale étudiera et développera en 2020 un mastère spécialisé « maintien en condition opérationnelle du milieu naval » avec une ouverture espérée à la rentrée universitaire 2021 ainsi qu’un mastère « Cyber sécurité et domaine maritime » dont l’ouverture pourrait être officielle à la rentrée universitaire 2020, et qui proposera une formation duale, civile et militaire.
 
@@ -7172,7 +6977,6 @@ La dotation en fonds propres d’un montant de 0,7 M€, stable par rapport à l
 Les principales opérations à financer en 2020 seront les suivantes : acquisition d’un système de tir virtuel (0,29 M€), d’une plateforme dynamique de navire (0,12 M€), d’un dispositif de mesure de champ acoustique (0,10 M€), d’un système de cours d’astronomie en réalité virtuelle (0,05 M€) et de matériel de sport (0,09 M€).
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Préparation et emploi des forces Programme n° 178 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -7193,7 +6997,6 @@ Les principales opérations à financer en 2020 seront les suivantes : acquisit
 L’évolution du nombre de 5 ETPT du plafond d’emplois de l’opérateur est liée à la création de 3 ETPT dans le cadre de la consolidation des fonctions supports de l’établissement public et au transfert de 2 postes budgétaires d’ouvrier d’Etat en provenance du PMEA (plafond ministériel des emplois autorisés) du ministère des armées.
 
 <!-- p. 203 -->
-<!-- entete-page: PROGRAMME 212 -->
 
 # Soutien de la politique de la défense
 
@@ -7212,7 +7015,6 @@ L’évolution du nombre de 5 ETPT du plafond d’emplois de l’opérateur est 
 <!-- /sommaire -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -7247,7 +7049,6 @@ Le budget 2020 soutient la poursuite des projets ministériels structurants, en 
 - la mise en production opérationnelle de la version pilote du SI Archipel dédié à la gestion des archives physiques et électroniques, classifiées et non classifiées, intermédiaires et définitives, en vue de la généralisation du déploiement de la solution complète en 2021 ;
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Soutien de la politique de la défense Programme n° 212 205 -->
 
 - la poursuite du déploiement du SI Source-Solde au profit de l’armée de terre, après sa mise en production (en remplacement du système de solde Louvois) au profit de la marine réalisé en mai 2019 (déploiement au profit de l’armée de l’air et du service de santé des armées prévu en 2021) ;
 
@@ -7272,7 +7073,6 @@ Les crédits du programme 212 concernant la politique immobilière font l’obje
 Le périmètre du programme 212 comprend également les crédits dédiés à la politique environnementale. Celle-ci se structure autour de trois objectifs visant respectivement à mieux prévenir les risques environnementaux, à améliorer la performance énergétique des infrastructures et à développer la protection de la biodiversité. Dans ce cadre, une stratégie ministérielle de performance énergétique a été élaborée pour les années 2019 à 2023. Elle prévoit d’intensifier la réduction des consommations d’énergies fossiles et d’accroître la production d’énergie renouvelable avec, notamment, la cession ou la mise à disposition de 2 000 hectares de parcelles d’ici 2022 pour accueillir des installations photovoltaïques.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### La politique culturelle : un effort soutenu de valorisation des patrimoines culturels
 
@@ -7309,7 +7109,6 @@ Sont ainsi programmés d’importants projets de rénovation du Palais de Chaill
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 207 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7357,7 +7156,6 @@ Mode de calcul :
 1.1.2. Nombre de militaires ayant quitté le ministère l'année A dans le cadre d'un départ "utile" et ayant accédé à l'emploi dans l'année suivant leur départ à la suite d'un accompagnement par l'ARD / Nombre de militaires ayant quitté le ministère au titre de l'année A captés par l'Agence.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -7407,7 +7205,6 @@ Parmi les facteurs incitant les militaires à avoir recours à ses services, l�
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 209 -->
 
 Précisions méthodologiques
 
@@ -7438,7 +7235,6 @@ Armée de terre  : l’armée de terre entamant en 2020 une phase de remontée 
 Marine nationale  : les prévisions pour 2020 sont effectuées pour ce qui concerne les officiers, sur la base du nombre et du type de contrats à renouveler (OSC courts, OSC longs, OSC/officiers de marine (OM), OSC/officiers spécialisés de la marine (OSM)) et des taux d'acceptation constatés, et pour ce qui concerne les SOFF et MDR (officiers-marinier, quartiers-maîtres et matelots) par une appréciation en fonction de l’étude des dossiers des marins en date de fin de lien (DFL).
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Armée de l’air  : pour 2020, les prévisions sont établies sur la base des retours d’expérience constatés lors des années antérieures et des non-renouvellements souhaités par l'institution, en tenant compte de la PLS mise en œuvre en fin d'année 2019 et de la gestion désormais individualisée de ces renouvellements de contrat. Enfin, la direction des ressources humaines de l’armée de l’air établit ses diagnostics à partir d’une analyse fine des flux de départs aux plans quantitatif et qualitatif, en anticipant autant que possible les effets de cohorte générés par les deux dernières lois de programmation militaire.
 
@@ -7488,7 +7284,6 @@ Afin de répondre à l’ambition portée par la loi de programmation militaire 
 Cependant, dans l’attente de la mise en œuvre de ces choix structurants et en raison du caractère adaptatif de la programmation, les prévisions pour l'année 2019 et 2020 sont maintenues en l'état par prudence.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 211 -->
 
 Il est à noter que, conformément à la méthodologie interministérielle de cet indicateur, ces taux ne prennent en compte que les opérations en dépassement : le surcoût budgétaire n’aurait été que de 4 % en 2018 si la moyenne des glissements (positifs et négatifs) était prise en compte
 
@@ -7540,7 +7335,6 @@ L’intégration et le retrait des projets du périmètre de l’indicateur s’
 Les projets ministériels à fort enjeu suivis en interministériel, concernent les opérations SOURCE-SOLDE - le projet de remplacement du système de solde Louvois, SOURCE-WEB - le projet d'interfaçage unique des SIRH d'armée, SI
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ROC - le projet de la relation client entre les référents ministériels et les réservistes opérationnels connectés, et ARCHIPEL - le SI dédié à la mise en œuvre d’une politique d’archivage électronique ministérielle.
 
@@ -7589,7 +7383,6 @@ Cet objectif décline autour de cinq axes l’efficience des fonctions transvers
 - suivre l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 213 -->
 
 ### INDICATEUR Efficience de la gestion des ressources humaines
 
@@ -7622,7 +7415,6 @@ Pour ce qui concerne les effectifs des gérés (dénominateur), le périmètre d
 La maîtrise du nombre de gérants et de gérés constatée contribue à l'amélioration de ce ratio d'efficience, traduisant l'effort de rationalisation poursuivi par le ministère des armées sur le périmètre des gestionnaires RH au profit de recrutements axés sur les spécialités des trois armées, du renseignement et de la cyber défense.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Efficience immobilière
 
@@ -7673,7 +7465,6 @@ De meilleures conditions tarifaires et/ou des volumes réduits permettent aux ge
 Il convient de noter que les mesures strictement quantitatives (prix, quantités achetées) ne rendent pas compte des effets qualitatifs qui accompagnent l’organisation des achats. Ces effets peuvent être aussi bien positifs (amélioration de l’ergonomie grâce au nouveau mobilier) que négatifs (une imprimante en réseau distante implique des déplacements plus longs et une perte potentielle de productivité).
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de la défense Programme n° 212 215 -->
 
 Les cibles sont déterminées par la direction des achats de l’État (DAE).
 
@@ -7725,7 +7516,6 @@ Par convention, le nombre de postes physiques est la moyenne des postes physique
 Les prévisions 2019 sont évaluées en fonction des emménagements / déménagements prévus sur le site de Balard en 2019, ainsi que du plan d'acquisition de nouveaux matériels pour cette année; enfin est prise en compte la remise à jour des montants d'acquisition et d'entretien des matériels.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Soutien de la politique de la défense Programme n° 212 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 L'année 2019 a été marquée par la livraison des derniers bâtiments rénovés sur le site. Les chiffres indiqués correspondent aux derniers mouvements de personnels enregistrés en fin d'année 2019. La jauge maximale du site étant atteinte, les prévisions 2020 sont désormais caractérisées par une hypothèse de stabilité.
 
@@ -7756,7 +7546,6 @@ La politique volontariste du ministère en faveur du recrutement et du maintien 
 Au sein du ministère des Armées, la déléguée nationale handicap (DNH) travaille à augmenter le nombre de BOE civils accueillis dans l'institution et à leur permettre de compenser leur situation de handicap grâce à des aménagements adéquats. Les contacts avec l'agence de reconversion de la défense (ARD) et les cellules d'aides aux blessés des armées sont réguliers et sont appelés à encore s'intensifier. Plus largement, tous les acteurs du ministère participent et se complètent pour la prise en compte des personnels en situation de handicap, quels que soient leur origine et leur métier.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 217 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7845,7 +7634,6 @@ Au sein du ministère des Armées, la déléguée nationale handicap (DNH) trava
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p220-t609 pages=220-224 -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -7930,10 +7718,8 @@ Au sein du ministère des Armées, la déléguée nationale handicap (DNH) trava
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 225 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -8019,7 +7805,6 @@ Au sein du ministère des Armées, la déléguée nationale handicap (DNH) trava
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p228-t504 pages=228-231 -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -8103,10 +7888,8 @@ Au sein du ministère des Armées, la déléguée nationale handicap (DNH) trava
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 231 -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p232-t226 pages=232 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -8136,7 +7919,6 @@ Au sein du ministère des Armées, la déléguée nationale handicap (DNH) trava
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 233 -->
 
 ### DÉPENSES FISCALES
 
@@ -8165,7 +7947,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p234-t150 pages=234 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -8188,7 +7969,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 235 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8275,15 +8055,12 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 237 -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 239 -->
 
 ### SYNTHÈSE - RÉPARTITION DES CRÉDITS PAR OS ET PAR TITRE (en €)
 
@@ -8294,7 +8071,6 @@ TABLEAU DES AUTORISATIONS D'ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN €)
 TABLEAU DES FONDS DE CONCOURS (FDC) ET ATTRIBUTIONS DE PRODUITS (ADP) (EN €)
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -8341,7 +8117,6 @@ TABLEAU DES FONDS DE CONCOURS (FDC) ET ATTRIBUTIONS DE PRODUITS (ADP) (EN €)
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 241 -->
 
 <!-- tableau id=p241-t161 pages=241 -->
 - **Titre** : MESURES DE PÉRIMÈTRE
@@ -8386,7 +8161,6 @@ Le PMEA 2020 intègre les facteurs d'évolutions suivants :
 +416 ETPT recouvrant des corrections techniques sur les populations des apprentis et des volontaires stagiaires du service militaire volontaire (SMV) ;
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 +16 ETPT sur l'EAC 2020 (du fait d'un décalage entre l'EAC évalué à partir de mois moyens arrondis (- 1 371 ETPT) et celui sans arrondis (- 1 355 ETPT)) ;
 
@@ -8443,7 +8217,6 @@ Le PMEA 2020 intègre les facteurs d'évolutions suivants :
 - le personnel civil employé à la direction générale de la sécurité extérieure (DGSE).
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 243 -->
 
 <!-- tableau id=p243-t178 pages=243 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -8485,7 +8258,6 @@ Le schéma d'emplois s'établit en 2020 à 300 ETP. Il répond aux évolutions p
 Les périmètres d'administration centrale (définis par le décret modifié n°2009-1178 du 5 octobre 2009) et de l'étranger (personnel permanent à l'étranger – attachés de défense et unités pré positionnées) du ministère des armées ne correspondent ni à un budget opérationnel de programme (BOP), ni à une action/sous action. Dès lors, la détermination du plafond d’emplois par service ne revêt qu'une valeur indicative. Les effectifs ventilés ci-dessus constituent une estimation du volume des effectifs (en équivalents temps plein travaillé) présents au 1er janvier 2020.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p244-t161 pages=244-245 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -8570,12 +8342,10 @@ Les périmètres d'administration centrale (définis par le décret modifié n°
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 245 -->
 
 La répartition du plafond d'emplois par action et sous-action est donnée à titre indicatif compte tenu du fait que la répartition définitive des effectifs par armée, direction et service n'est arrêtée par gestionnaire de personnel et employeur qu'après la publication du PLF.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -8601,7 +8371,6 @@ L'estimation de dépenses 2020 relatives aux "prestations sociales et allocation
 REFERENTIEL D'OPERATIONS BUDGETAIRES
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 247 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -8644,7 +8413,6 @@ La dépense prévisionnelle relative aux mesures générales s'élève à 0,4 M
 Le GVT solde programmé pour 2020 s’élève à -15 M€, soit +176,7 M€ au titre du GVT positif et -191,7 M€ au titre du GVT négatif.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Ce montant intègre les facteurs suivants :
 
@@ -8756,7 +8524,6 @@ Ces coûts estimés sont réalisés à partir des derniers coûts constatés aux
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 251 -->
 
 Le plan catégoriel programmé pour 2020 représente un montant de 124,32 M€, réparti de la manière suivante :
 
@@ -8777,7 +8544,6 @@ Ces mesures 2020 concernent notamment :
 - 12,7 M€ consacrés à la seconde annuité de la prime de lien au service (PLS), levier emblématique de la manœuvre RH militaire ;
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - 11,5 M€ consacrés à la poursuite de la mise à niveau ministériel du régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel (RIFSEEP), de manière à garantir l’équité avec les autres ministères ;
 
@@ -8806,7 +8572,6 @@ L'agrégat "Mutuelles, association" recense les seuls bénéficiaires de mutuell
 L'agrégat "Autres" recouvre principalement les actions sociales communautaires et culturelles et les allocations pour l'amélioration du cadre de vie en enceinte militaire (9,9 M€), les actions collectives (1,3 M€), les crédits de fonctionnement courant du personnel du réseau social (1 M€), les aménagements de postes de travail au profit des handicapés (0,5 M€), les chèques sociaux (0,5 M€).
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 253 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -8865,7 +8630,6 @@ Le projet ne présente aucune dérive de coût et de durée.
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les gains annuels totaux et le délai de retour sont issus de la dernière mise à jour de l’analyse de la rentabilité du projet Archipel (juin 2019).
 
@@ -8930,7 +8694,6 @@ Le projet intègre le périmètre de suivi des grands projets informatiques du M
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 255 -->
 
 Les gains annuels totaux et le délai de retour sont issus de la dernière mise à jour de l’analyse de la rentabilité du projet au titre des actualisations des projets relevant du Top 50 (juin 2019).
 
@@ -8985,7 +8748,6 @@ Ce coût est complété depuis 2018 d’une enveloppe additionnelle de 27,5 M€
 Lancé en décembre 2013, la durée actualisée du projet est de 6 ans et 8 mois, la date de début, avril 2014, correspondant au lancement de la procédure de dialogue compétitif (envoi du dossier de consultation) et la date de fin, actualisée à décembre 2020, correspondant à la date de la dernière bascule (vague 3 : armée de l’air et service de santé des armées).
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La réévaluation de la durée du projet à 80 mois (+ 20 mois, soit décembre 2020) fait suite à des difficultés pour finaliser les spécifications fonctionnelles, à la mise en place d'une nouvelle stratégie de qualification avant bascule et à des évolutions d'origine réglementaire.
 
@@ -9046,7 +8808,6 @@ Financement 0212-05
 Zone fonctionnelle principale Ressources humaines
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 257 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -9096,7 +8857,6 @@ Le gain moyen annuel T2 correspond à la charge de travail économisée (gain de
 Le gain total (+62,4 M€) correspond à l’ensemble des gains sur une durée de vie prévisionnelle de 13 ans (un peu plus de 7 ans jusqu’à la fin du déploiement et 5 ans en exploitation).
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### MARCHÉS DE PARTENARIAT
 
@@ -9135,7 +8895,6 @@ Ce PPP intègre :
 La durée de ce PPP est fixée à 30 ans incluant la période de conception/construction (3 ans) et la période d'exploitation (27 ans).
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 259 -->
 
 ### Montant et calendrier du PPP
 
@@ -9175,7 +8934,6 @@ Les travaux des deux phases (construction du bâtiment ministère et rénovation
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p260-t127 pages=260 -->
 - **Titre** : Génération CPER 2015-2020
@@ -9217,7 +8975,6 @@ Au global, les CPER 2007-2014 sont désormais programmés à hauteur de 8,82 M�
 Le montant inscrit au titre de la génération de CPER 2015-2020 concerne un contrat en région Champagne Ardennes signé le 28 août 2015. Il porte sur la rénovation du Fort de Charlemont à Givet, laquelle doit être achevée en 2020.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 261 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -9247,7 +9004,6 @@ Le montant inscrit au titre de la génération de CPER 2015-2020 concerne un con
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -9287,7 +9043,6 @@ Les principales mesures de l’année pour le fonctionnement du service sont les
 - poursuivre la digitalisation du service, par la mise en place au sein des établissements de nouvelles solutions de mobilité et la location de logiciel métier à jour des dernières évolutions. Parallèlement, l’optimisation des procédures de travail au sein des différents établissements sera menée. Différentes solutions seront expérimentées, notamment via des recours à des abonnements nouveaux, dans le but d’uniformiser les méthodes de travail et d’accroître la qualité de service rendu aux bénéficiaires en étant plus réactif dans la rédaction par exemple de marché types de travaux ;
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 263 -->
 
 - développer les capacités du service dans le cadre du renouveau impulsé par la LPM en renforçant son efficacité pour absorber, dans de bonnes conditions, l’augmentation des besoins infrastructure liés à la mise en place d’une nouvelle génération de matériels majeurs destinés à équiper les forces. Il s’agit ainsi de poursuivre l’adaptation du plan de formation aux exigences réglementaires et en donnant au service les moyens de disposer d’un personnel à un haut niveau d’expertise et de qualification. En terme RH, un effort particulier sera consenti pour sécuriser les compétences critiques en assurant une large communication des métiers et fiches de poste du SID. Parallèlement, le recours à des solutions d’études et de conseil seront encore plus développées pour permettre notamment le renforcement des savoirs faire des armées en menant différentes expérimentations dans le cadre du mandat donné au centre d'expertise des techniques de l'infrastructure de la Défense (CETID), ou de prendre en compte les enjeux majeurs du management moderne (audit RPS, plan HDVS, organisation du travail, etc.) ainsi que des chantiers sensibles comme le dossier des provisions pour dépollution avec l’appui d’un cabinet d’expertise.
 
@@ -9304,7 +9059,6 @@ La dotation de l’OS FAS (90,9 M€ en AE et 95,6 M€ en CP) est fortement dim
 - la dotation au titre des loyers budgétaires n’est pas reconduite car le dispositif est supprimé ;
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - le budget d’entretien courant des infrastructures est pris en charge par le programme 178 « Préparation et emploi des forces ».
 
@@ -9329,7 +9083,6 @@ Autorisations d'engagement et crédits de paiement (en €)
 La dotation de l’OS « infrastructure de défense » s’élève à 462,31 M€ en AE et 358,53 M€ en CP.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 265 -->
 
 L’opération budgétaire « Réaliser les infrastructures des bases de défense » est dotée de 229,71 M€ en AE et de 122,33 M€ en CP.
 
@@ -9366,7 +9119,6 @@ Au sein de cette dotation, 30,55 M€ en AE et 8,86 M€ en CP sont réservés
 30,59 M€ en AE et 8,27 M€ en CP sont mobilisés, par ailleurs, pour financer des investissements de performance énergétique, tels que le remplacement de chaufferies au charbon ou au fioul lourd vétustes et fortement émissives en gaz à effet de serre. Ce budget finance aussi la passation de contrats de performance énergétique (CPE) qui ont pour objet d’améliorer la performance énergétique d’un ensemble de bâtiments (site) par des investissements d’économies d’énergie et par une exploitation plus optimale des systèmes de production et de distribution d’énergie existants. En 2020, 10,55 M€ seront consacrés notamment à la passation d’un CPE au bénéfice du quartier « Général Guillaume » à Gap (04).
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Au total, 61,14 M€ d’AE et 17,13 M€ de CP seront donc affectés en 2020 à des investissements de transition écologique.
 
@@ -9379,7 +9131,6 @@ Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
 L’affectation sur tranche fonctionnelle sur l’activité « maintien en condition des logements domaniaux » vise à financer le surcoût de l’opération de réhabilitation de la cité Saint-Pierre à Brest, sur laquelle 2,90M€ d’engagements sont prévus en 2020.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 267 -->
 
 Tableau des engagements et des paiements (en M€)
 
@@ -9388,7 +9139,6 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 En raison de l’évolution de l’architecture budgétaire, les seules recettes extrabudgétaires attendues en 2019 viendront financer la maintenance lourde des infrastructures et les réservations de logements familiaux ainsi que la restauration du parc immobilier historique.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHESE ACTION 4
 
@@ -9397,7 +9147,6 @@ En raison de l’évolution de l’architecture budgétaire, les seules recettes
 ### ÉCHEANCIERS DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 269 -->
 
 <!-- tableau id=p269-t152 pages=269 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9447,7 +9196,6 @@ Les principales mesures prévues en 2020 sont :
 - la notification du marché de maîtrise d’œuvre du SI CONTENTIEUX visant à mettre en place un système d'information unique pour la gestion et le pilotage du contentieux au sein du ministère.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p270-t152 pages=270 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9473,7 +9221,6 @@ Le financement de cette action par l’opération stratégique « Équipements d
 L’activité budgétaire « Projet Source Solde » pour le PLF 2019 a été renommée « Solde des armées » pour le PLF 2020.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 271 -->
 
 ### 2- ASPECTS FINANCIERS
 
@@ -9486,7 +9233,6 @@ Les prévisions de crédits relatives aux activités budgétaires indiquées dan
 Les crédits augmentent de 1,13 M€ en AE et 0,43 M€ en CP par rapport à la LFI 2019. Les processus des achats courants sont d’ores et déjà dématérialisés grâce au système ALPHA. Le budget couvre la tierce maintenance applicative qui a été rationalisée à travers un contrat unique.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Archives, bibliothèques, musées, documentation : 6,35 M€ en AE et 6,98 M€ en CP
 
@@ -9525,7 +9271,6 @@ Le budget, en hausse de 3,31 M€ en CP par rapport à 2019, couvre notamment de
 Ces activités regroupent pour l’essentiel des opérations qui sont en phase de maintenance annuelle ou des projets dont le besoin de financement 2020 n’évolue pas de manière significative depuis la LFI 2019.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 273 -->
 
 Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
 
@@ -9536,7 +9281,6 @@ Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
 ### ÉCHEANCIERS DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 06 0,7%
 
@@ -9584,7 +9328,6 @@ Les crédits de cette sous-action sont dédiés :
 - au financement des frais de déplacement des militaires inscrits dans un parcours de reconversion et des civils en démarche de transition professionnelle hors des fonctions publiques ;
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 275 -->
 
 - aux dépenses de soutien de l'activité de reconversion, telles que l'acquisition de documentation technique, les dépenses de marketing opérationnel (« job dating », rencontres entreprises …), les frais de déplacement temporaire des agents affectés au sein de l'ARD et enfin diverses dépenses de fonctionnement courant non prises en charge par les organismes de soutien ;
 
@@ -9613,7 +9356,6 @@ Autorisations d'engagement et crédits de paiement (en €)
 La dotation de l’OS FAS diminue de 5,36 M€ en AE et de 4,36 M€ en CP par rapport au PLF 2019. En effet, la dotation 2020 prend en compte la diminution du nombre de stagiaires en formation professionnelle, les économies réalisées à l’occasion du renouvellement des marchés de reconversion ainsi que l’ajustement à la consommation de la dotation du « volet conjoints » du Plan famille (1 M€ pour 2020).
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La dotation de l’OB « Accompagnement de la reconversion » diminue de 5,68 M€ en AE et de 4,68 M€ en CP par rapport au PLF 2019. Elle est de 28,63 M€ en AE et en CP (- 16,5 % en AE et – 14 % en CP par rapport au PLF 2019). Ces crédits financent principalement les actions de reconversion proposées par l'ARD au personnel militaire quittant les armées (hors mesures de restructuration) : prestations d'orientation et d'accompagnement vers l'emploi, stages de formation professionnelle, remboursement des cycles d'enseignement et de validation des acquis de l'expérience. Ces crédits comprennent également les frais de déplacement des stagiaires.
 
@@ -9660,7 +9402,6 @@ Les dotations des autres OB sont de 2,28 M€ en AE et en CP, en augmentation de
 Il n’est pas prévu de percevoir de ressources extrabudgétaires.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 277 -->
 
 ### Sous-action n° 06-04
 
@@ -9689,7 +9430,6 @@ Les crédits de l'action sociale recouvrent principalement les dépenses suivant
 Les crédits de formation et d'instruction couvrent des actions de formation initiale et continue du personnel civil de la défense.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 2. ASPECTS FINANCIERS
 
@@ -9712,7 +9452,6 @@ Les évolutions majeures en CP sont identifiées sur les lignes suivantes:
 L’OB « Formation et instruction » (13,89 M€ en AE/CP) est en augmentation de 15,1 % (+ 1,82 M€ en AE/CP) par rapport au PLF 2019 (12,06 M€ en AE/CP). Cette opération couvre les actions de formation statutaire initiale et continue du personnel civil du ministère, dont la validation des acquis de l’expérience, le droit individuel à la formation, les périodes de professionnalisation, les bilans de compétences, les formations liées au handicap à charge de l’employeur et hors FIPHFP, les préparations aux concours et examens professionnels et les formations des membres des comités d’hygiène, de sécurité et des conditions de travail. Ces crédits permettent de financer également le dispositif dédié au PACTE ainsi que l’apprentissage.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 279 -->
 
 L’OB « Action sociale – Prestations interministérielles » (5,58 M€ en AE/CP) couvre la prestation-repas (dite "prime ASA"), dont le montant individualisé vient en déduction du prix du repas payé par chaque agent remplissant les conditions d'éligibilité au sein des restaurants administratifs du ministère. La dotation 2020 reste stable par rapport au PLF 2019.
 
@@ -9755,7 +9494,6 @@ Participation à la protection sociale complémentaire (PSC) (10,1 M€) :
 Ces crédits sont dédiés au versement d’une participation à des organismes de référence désignés au terme d’une procédure de mise en concurrence, dans le cadre de la loi du 2 février 2007 de modernisation de la fonction publique. Dans le cadre du nouveau référencement des mutuelles (2018-2024), la dotation 2020 est ajustée à 10,1 M€ (vs 14,06 M€ en PLF 2019) en lien avec la prévision des transferts de solidarité.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Chèques sociaux  (0,50 M€) :
 
@@ -9782,7 +9520,6 @@ A ces crédits budgétaires, devraient s’ajouter des ressources extrabudgétai
 Tableau des FdC-AdP (€)
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 281 -->
 
 A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires (0,7 M€) est la suivante :
 
@@ -9810,7 +9547,6 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 Cette action finance la politique culturelle qui consiste à conserver et à rendre accessible au plus grand nombre un riche patrimoine qui illustre les enjeux passés, présents et à venir de l’institution militaire et dont l’importance place le ministère des Armées au rang de deuxième acteur culturel de l’Etat. Elle contribue ainsi au renforcement du lien armées-nation. Le budget qu’elle mobilise est principalement consacré au soutien des musées d’histoire militaire et du service historique de la défense (SHD). Il finance également des actions récurrentes de promotion du patrimoine culturel militaire à travers différents vecteurs, notamment l'édition d'ouvrages et de revues, la production et la diffusion de documentaires audiovisuels, l’organisation d’expositions et de colloques ou, encore, le soutien à la recherche historique.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p282-t152 pages=282 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9855,7 +9591,6 @@ La politique culturelle est déclinée dans un chantier ministériel dédié «�
 Les dépenses de l’OS FAS comprennent principalement les subventions pour charges de service public (SCSP) et les dotations en fonds propres attribuées aux trois musées nationaux (musée de l’armée, musée national de la marine, musée de l’air et de l’espace).
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 283 -->
 
 ### 2. ASPECTS FINANCIERS
 
@@ -9890,7 +9625,6 @@ Les crédits de l’OB « patrimoine et actions culturelles » (1,28 M€ en AE 
 Cette sous-action recouvre les dépenses du service historique de la défense (SHD) qui a pour mission la collecte, la conservation, la communication au public, l’étude et la valorisation des archives historiques du ministère des armées et la gestion de la symbolique de défense.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -9929,14 +9663,12 @@ Les crédits positionnés sur les autres OB (0,31 M€ en AE et CP) financent l
 A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires est la suivante :
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 285 -->
 
 ### SYNTHESE ACTION 8
 
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 10 0,1%
 
@@ -9972,7 +9704,6 @@ Les dépenses de fonctionnement du programme 212 « Soutien de la politique de 
 L’opération stratégique (OS) FAS comprend les crédits relatifs aux volets social et économique de l’accompagnement des restructurations.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 287 -->
 
 ### 2. ASPECTS FINANCIERS
 
@@ -9997,7 +9728,6 @@ Ces aides sont délivrées par le réseau social et payées par l'IGeSA. L’env
 Les crédits de l’OB « Formation et instruction » (0,30 M€) sont destinés au financement de la réorientation au sein du ministère, vers les fonctions publiques ou vers le secteur privé, du personnel civil dont l’entité d’emploi est touchée par une mesure de restructuration. Cette dotation, en hausse de 0,15 M€ par rapport à 2019 est en lien avec l’augmentation du nombre d’agents concernés par les mesures d’organisation et d’adaptation.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les crédits de l’OB « Frais de gestion pour prestation administrative » (0,1 M€ vs 0,13 M€ en 2019), destinés au remboursement des frais de gestion liés à l’indemnisation du chômage des personnels civils restructurés, confiée depuis le 1er octobre 2011 à Pôle Emploi, sont liés au nombre d’allocataires.
 
@@ -10008,7 +9738,6 @@ Les restructurations pour la période 2014-2019, induites par le Livre blanc de 
 À ces contrats s’ajoute le volet territorial du CPER 2016 de Champagne Ardenne concernant la rénovation du fort de Charlemont à Givet.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 289 -->
 
 ### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -10031,14 +9760,12 @@ L’effort s’intensifie en revanche sur les dépenses préalables à la cessio
 Le montant des crédits de gardiennage des sites libérés à la suite des évolutions du plan de stationnement s’élève à 4 M€ et demeure inchangé par rapport à 2019.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE ACTION 10
 
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 291 -->
 
 <!-- tableau id=p291-t152 pages=291 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10086,7 +9813,6 @@ Le montant des crédits de gardiennage des sites libérés à la suite des évol
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### CONTENU DE L'ACTION
 
@@ -10117,7 +9843,6 @@ La principale mesure de l’année est liée à la réorganisation du soutien en
 Les dépenses de fonctionnement regroupent les crédits liés aux engagements contractuels du ministère, à la condition du personnel et aux frais généraux. Elles sont identifiées au sein de l’opération stratégique (OS) « fonctionnement et activités spécifiques » (FAS).
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 293 -->
 
 ### 2. ASPECTS FINANCIERS
 
@@ -10134,7 +9859,6 @@ Le détail des OB est présenté ci-après :
 L’OB « Déplacements et transports » (6,1 M€), augmente légèrement par rapport au PLF 2019 (+ 0,6 M€ en AE/CP) afin de tenir compte d’une part du déménagement des archives de la sous-direction des pensions de la DRH MD située à La Rochelle, actuellement répartie sur plusieurs sites, dans un bâtiment unique en construction, dont la livraison est prévue à l’été 2020 (+0,5 M€) et d’autre part pour assurer les dépenses liées aux déplacements professionnels des personnels des organismes extérieurs de la DRH-MD, dont les centres ministériels de gestion (CMG), le centre de formation de la défense (CFD) et le centre expert des ressources humaines du personnel civil (CERH-PC) (+0,10 M€).
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’OB « Soutien cœur de métier des organismes extérieurs de la DRH-MD » (0,6 M€ en AE/CP), en hausse de 0,03 M€ par rapport à 2019, regroupe les crédits de soutien des centres ministériels de gestion (CMG), du centre de formation de la défense (CFD) et du centre expert des ressources humaines du personnel civil (CERH-PC), organismes extérieurs de la DRH-MD.
 
@@ -10163,7 +9887,6 @@ La diminution tant en AE (-4,1 M€) qu’en CP (-1,4 M€) par rapport au PLF 2
 L’OB « alimentation » (2,8 M€) comprend les crédits relatifs aux prestations externalisées de restauration dispensées sur les sites d’Arcueil, de Vanves, ainsi que des sites partenaires parisiens accueillant les personnels du ministère travaillant sur le site de l’ISG depuis la fermeture de son restaurant à l’été 2018 en prévision de la cession du site. En outre, depuis 2019, cette OB prend en compte les crédits nécessaires à l’exploitation du restaurant de La Tour-Maubourg repris en régie par le ministère. L’écart constaté par rapport à 2019 s’explique par un réajustement du besoin au titre de cette reprise ainsi que des rétablissements de crédits attendus au titre des avances réalisées en 2019 au profit d’autres administrations bénéficiaires du restaurant de La Tour-Maubourg.
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 295 -->
 
 L’OB « subventions et transferts » (73,9 M€ en AE et en CP). Les subventions versées aux opérateurs augmentent par rapport à l’année 2019 (+ 4,3 M€) en raison principalement des dotations en fonds propres versées à l’ECPAD (cf. partie « Opérateurs »).
 
@@ -10190,7 +9913,6 @@ Les prévisions de l’OB « dépenses de contentieux dont les frais de justice 
 Depuis 2013, cette OB comprend également les remboursements effectués par le ministère, en sa qualité d’employeur, des sommes dues au FIVA, en contrepartie des sommes versées au personnel de la défense en réparation des préjudices patrimoniaux et extra-patrimoniaux subis au titre de l’amiante dans l’exercice de leurs missions. Ces remboursements correspondent au règlement du flux annuel.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 À titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires est la suivante :
 
@@ -10209,7 +9931,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études e
 Autorisations d'engagement et crédits de paiement (en €)
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 297 -->
 
 Subvention IRSN :
 
@@ -10224,7 +9945,6 @@ Au même titre, une dotation de 0,3 M€ en AE et en CP est attribuée au recour
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 50 2,7%
 
@@ -10273,7 +9993,6 @@ Au même titre, une dotation de 0,3 M€ en AE et en CP est attribuée au recour
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 299 -->
 
 ### ACTION n° 52 0,3%
 
@@ -10322,7 +10041,6 @@ Au même titre, une dotation de 0,3 M€ en AE et en CP est attribuée au recour
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 54 6,3%
 
@@ -10371,7 +10089,6 @@ Au même titre, une dotation de 0,3 M€ en AE et en CP est attribuée au recour
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 301 -->
 
 ### ACTION n° 56 11,1%
 
@@ -10420,7 +10137,6 @@ Au même titre, une dotation de 0,3 M€ en AE et en CP est attribuée au recour
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 58 12,9%
 
@@ -10468,7 +10184,6 @@ Au même titre, une dotation de 0,3 M€ en AE et en CP est attribuée au recour
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 303 -->
 
 ### ACTION n° 60 2,1%
 
@@ -10516,7 +10231,6 @@ Au même titre, une dotation de 0,3 M€ en AE et en CP est attribuée au recour
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 62 0,2%
 
@@ -10565,7 +10279,6 @@ Au même titre, une dotation de 0,3 M€ en AE et en CP est attribuée au recour
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 305 -->
 
 ### ACTION n° 64 1,8%
 
@@ -10614,7 +10327,6 @@ Au même titre, une dotation de 0,3 M€ en AE et en CP est attribuée au recour
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 66 0,1%
 
@@ -10663,7 +10375,6 @@ Au même titre, une dotation de 0,3 M€ en AE et en CP est attribuée au recour
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 307 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -10705,7 +10416,6 @@ L’évolution principale des subventions allouées aux opérateurs du P212 trad
 Dans ce cadre, le complément de SCSP prend notamment en compte le financement du surcoût de mise en œuvre du dispositif Sauvadet et de transformation du statut de « décret 49 » en statut « 84-16 » de certains agents.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le SHOM bénéficiera au titre de l’année 2020, d’une SCSP d’un montant de 42,54 M€. L’évolution   de la SCSP du SHOM correspond à une couverture partielle du GVT. L’ECPAD bénéficiera pour sa part d’une dotation en fonds propre, lui permettant de développer certaines fonctions essentielles à sa performance, notamment la plateforme numérique audiovisuelle de la défense (PNAD) qui facilitera la mise à disposition, via internet, des archives des armées vers le public.
 
@@ -10751,7 +10461,6 @@ Le plafond reste stable en l’absence d’évolution de fond des établissement
 L’augmentation de 3 ETPT en 2020 prévue pour le SHOM vise à faire face aux exigences en matière de produits et services d’environnement induites par les besoins opérationnels et le renouvellement des moyens de la marine (augmentation de la couverture géographique dans la zone Pacifique, soutien dans le domaine de la discrétion acoustique, expertise en soutien des opérations littorales). Les emplois sollicités permettront l’affectation d’un ingénieur IETA et de deux officiers mariniers hydrographes.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 309 -->
 
 ## OPÉRATEURS
 
@@ -10793,7 +10502,6 @@ Le SPSI 2015-2018 approuvé en octobre 2014, est actuellement en cours de mise �
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLF 2020 -->
 
 La subvention pour charges de service public (SCSP) couvre les dépenses de personnels permanents de l’établissement et une partie des dépenses de fonctionnement.
 
@@ -10834,7 +10542,6 @@ Doté de l'appellation « Musée de France », il présente une collection de 
 Le contrat d’objectifs et de performance (COP) 2020-2024 du musée a été signé le 17 juin 2019. Il prévoit un ambitieux programme de préservation des collections du musée par la construction d’un centre de conservation et de restauration, d’un planétarium, la création de réserves. Sur plan scientifique, il est également prévu la création d’une médiathèque ouverte au public. Une stratégie de développement des ressources propres a fortement marqué ce COP avec le retour au payant pour la visite du musée. Enfin, l’intégration du tarmac de l’aéroport au parcours muséographique constitue un enjeu majeur pour le musée.
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 311 -->
 
 Le bilan de l’exécution du COP au titre de l'année 2018 a été présenté au conseil d’administration le 23 mai 2019.
 
@@ -10878,7 +10585,6 @@ Le montant de la dotation en fonds propres (4,3 M€) contribue au financement d
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLF 2020 -->
 
 ### MUSÉE DE L'ARMÉE
 
@@ -10912,7 +10618,6 @@ La subvention pour charges de service public (SCSP), versée par l’État pour 
 Pour 2020, le montant de la subvention pour charge de service public du musée de l'armée sera de 7 915 k€ et de 0€ pour la dotation en fonds propres.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 313 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -10941,7 +10646,6 @@ Le musée continue de participer au plan achats en recourant à des marchés du 
 En 2020 le principal enjeu sera la poursuite des travaux de rénovation afin d’assurer la réouverture en 2022.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLF 2020 -->
 
 <!-- tableau id=p314-t150 pages=314 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -10985,7 +10689,6 @@ Le niveau de la dotation en fonds propres - 9 000 k€ en AE et 26 110 k€ en C
 Établissement public de l’État à caractère administratif (EPA) sous tutelle du ministère des armées, le service hydrographique et océanographique de la marine (SHOM) a été créé en 2007. Il a pour mission de connaître et de décrire l'environnement physique marin dans ses relations avec l'atmosphère, les fonds marins et les zones littorales, d'en prévoir l'évolution et d'assurer la diffusion des informations correspondantes.
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2020 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 315 -->
 
 Le SHOM décline cette mission selon trois axes principaux :
 
@@ -11017,7 +10720,6 @@ Le contrat d'objectifs et de performance (COP) 2017-2020 a été signé le 13 oc
 Le SHOM bénéficiera au titre de l’année 2020, d’une SCSP d’un montant de 42,54 M€. L’évolution   de la SCSP du SHOM correspond à une couverture partielle du GVT. L’ECPAD bénéficiera pour sa part d’une dotation en fonds propre, lui permettant de développer certaines fonctions essentielles à sa performance, notamment la plateforme numérique audiovisuelle de la défense (PNAD) qui facilitera la mise à disposition, via internet, des archives des armées vers le public.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -11040,7 +10742,6 @@ L’augmentation de 3 ETPT en 2020 prévue pour le SHOM vise à faire face aux e
 Les 40 emplois hors plafond correspondent à personnels spécialisés dans les secteurs des systèmes d’information et de communication, de l’achat public et de la réglementation maritime. Ces personnels n'ont pas pu être recrutés en 2018.
 
 <!-- p. 317 -->
-<!-- entete-page: PROGRAMME 146 -->
 
 # Équipement des forces
 
@@ -11058,7 +10759,6 @@ Les 40 emplois hors plafond correspondent à personnels spécialisés dans les s
 <!-- /sommaire -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Équipement des forces Programme n° 146 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -11089,7 +10789,6 @@ L’action « Préparation et conduite des opérations d’armement » a pour 
 Les principales livraisons attendues dans le domaine conventionnel se déclinent selon les quatre systèmes de force. Pour le système « Commandement et maîtrise de l’information », elles concernent un satellite d’observation MUSIS (multinational space-based imaging system), deux avions légers de surveillance et de reconnaissance (ALSR) ainsi que les segments sol associés, une station navale de communication haut débit par satellite COMCEPT (besoins complémentaires en communications d’élongation de projection et de théâtre), 1 250 équipements pour les communications numérisées tactiques et de théâtre (CONTACT), l’intégration CONTACT pour les premières intégrations des systèmes d’information et de communication sur les véhicules terrestres en cohérence avec l’arrivée des équipements SCORPION et CONTACT (programme d’intégration contact - PIC), 1000 tablettes sécurisées TEOTAB supplémentaires, la première livraison de la charge ROEM (renseignement d'origine électromagnétique) du systèmes de drones MALE (moyenne altitude longue endurance) REAPER, des équipements ROEM stratégique, 54 postes d’exploitation rénovés du système d'aide à l'interprétation multi-capteurs SAIM, un réseau IP de force aéronavale (réseau intranet des forces aéronavales - RIFAN) déployé sur un bâtiment, 2 centres de contrôle local d’aérodrome (CLA) (système de commandement et de conduite des opérations aérospatiales SCCOA 3), 2 radars « moyenne et basse altitude 3D » (M/BA 3D), un radar rénové « haute et moyenne altitude (HMA) », un radar tactique 3D GM 200 (SCCOA 4), un système de drones tactiques (SDT), 25 modules projetables du système d’information des armées (SIA), et 8 stations de télécommunications par satellite SYRACUSE IV.
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Équipement des forces Programme n° 146 319 -->
 
 Pour le système de forces « Engagement et combat », 1 sous-marin nucléaire d’attaque BARRACUDA ainsi que le premier quai permettant l’accueil des SNA de classe SUFFREN à Toulon, un lot de missiles de croisière navals (MdCN) pour BARRACUDA et un lot de missiles pour FREMM (frégate multi-missions), les 2 premières rénovations de MIRAGE 2000D, 12 000 fusils d’assaut de nouvelle génération (arme individuelle future (AIF)), 19 torpilles lourdes ARTEMIS, la rénovation et le traitement des obsolescences de deux avions ATL2, 50 postes de tir et 300 munitions du missile moyenne portée (MMP), 18 pods de désignation laser de nouvelle génération (PDL NG), 128 véhicules blindés multi-rôles lourds Griffon, 4 premiers engins blindés de reconnaissance et de combat (EBRC) JAGUAR, 103 véhicules blindés légers (VBL) régénérés et la rénovation à mi-vie de 70 missiles de croisière SCALP.
 
@@ -11108,7 +10807,6 @@ Sont prévus d’être lancées en réalisation, les opérations AVSIMAR (avions
 A ce titre, la programmation prévoit pour 2020 de commander le début du renouvellement de la flotte d’avions de surveillance maritime avec 7 avions, 3 avions de guet embarqués E-2D pour renouveler la flotte actuelle E-2C HAWKEYE, la mise au standard 3 de 14 hélicoptères TIGRE et 2 systèmes de drones SLAMF étape 1.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Équipement des forces Programme n° 146 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11127,7 +10825,6 @@ A ce titre, la programmation prévoit pour 2020 de commander le début du renouv
 ### INDICATEUR Evolution annuelle moyenne des devis à terminaison des opérations d'armement principales
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Équipement des forces Programme n° 146 321 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11175,7 +10872,6 @@ Mode de calcul  : les indicateurs de progression dans la réalisation des opér
 Le sous-indicateur de progression dans la réalisation est la moyenne non pondérée des progressions de jalons de chaque système de forces.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Le calcul des sous-indicateurs de progression dans la réalisation prend en compte les avances et retard des opérations  : les jalons prévus en N en PAP N et franchis en N-1 sont déduits des jalons à franchir en N, les jalons prévus en N-1 mais non franchis en N-1 sont ajoutés aux jalons à franchir en N. Le rapport numérateur / dénominateur est par ailleurs écrêté à 1 (le numérateur ne peut pas être supérieur au dénominateur).
 
@@ -11222,7 +10918,6 @@ Les facteurs d’optimisation du programme pour pallier les dérives calendaires
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Équipement des forces Programme n° 146 323 -->
 
 Précisions méthodologiques
 
@@ -11280,7 +10975,6 @@ En cohérence avec les travaux menés sur la performance en 2018, la prévision 
 Pour le programme 146, le montant des intérêts moratoires versés dépend principalement de l’efficacité du processus de paiement et de la disponibilité des ressources allouées au cours de l’exercice précédent.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Équipement des forces Programme n° 146 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Evolution annuelle moyenne des devis à terminaison des opérations d'armement principales
 
@@ -11309,7 +11003,6 @@ Pour maîtriser l’évolution de ses devis, le programme 146 a mis en œuvre un
 Ainsi, une évolution de l’indicateur traduit une variation des coûts induite par des paramètres tels que les problèmes techniques ou industriels, la cadence de livraison ou le périmètre physique.
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 325 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -11405,10 +11098,8 @@ Ainsi, une évolution de l’indicateur traduit une variation des coûts induite
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 327 -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p328-t164 pages=328-330 -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -11500,10 +11191,8 @@ Ainsi, une évolution de l’indicateur traduit une variation des coûts induite
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 331 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -11614,7 +11303,6 @@ Ainsi, une évolution de l’indicateur traduit une variation des coûts induite
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p334-t564 pages=334-337 -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -11723,10 +11411,8 @@ Ainsi, une évolution de l’indicateur traduit une variation des coûts induite
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 337 -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p338-t226 pages=338 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -11743,7 +11429,6 @@ Ainsi, une évolution de l’indicateur traduit une variation des coûts induite
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 339 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -11837,10 +11522,8 @@ Ainsi, une évolution de l’indicateur traduit une variation des coûts induite
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 341 -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -11856,7 +11539,6 @@ Ainsi, une évolution de l’indicateur traduit une variation des coûts induite
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 343 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -11888,7 +11570,6 @@ Ainsi, une évolution de l’indicateur traduit une variation des coûts induite
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -11932,7 +11613,6 @@ Le missile M51 se décline actuellement en deux versions M51.1 et M51.2. Les tra
 ### II - CIBLE
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 345 -->
 
 ### III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -11955,7 +11635,6 @@ Dans sa logique incrémentale, le programme M51 prévoit que les lots livrés fa
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.3 - Tableau des engagements et des paiements (en M€)
 
@@ -11984,7 +11663,6 @@ Le programme « Adaptation M51 des SNLE » consiste à adapter les sous-marins l
 La maîtrise d’œuvre est assurée par Naval Group avec comme principal sous-traitant la société CNIM.
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 347 -->
 
 ### IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -11999,7 +11677,6 @@ La maîtrise d’œuvre est assurée par Naval Group avec comme principal sous-t
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.3 - Tableau des engagements et des paiements (en M€)
 
@@ -12026,7 +11703,6 @@ Le maître d’œuvre industriel est MBDA France.
 Les principaux sous-traitants et coopérants sont Dassault, Roxel, Thales, IN SNEC, ASB et Daher Lhotellier.
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 349 -->
 
 ### IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -12045,7 +11721,6 @@ Les principaux sous-traitants et coopérants sont Dassault, Roxel, Thales, IN SN
 Les principaux engagements et paiements prévus en 2020 couvrent la poursuite de la réalisation du vecteur rénové.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Sous-action n° 06-18
 
@@ -12078,7 +11753,6 @@ Les principaux engagements prévus en 2020 couvrent :
 - l’exploitation des supercalculateurs et la recherche et développement pour la génération suivante ;
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 351 -->
 
 - la poursuite des études scientifiques et technologiques, des modélisations et intégrations dans des codes de calcul et des expérimentations contribuant à améliorer les standards de simulation numérique nécessaires à la garantie de la dissuasion.
 
@@ -12133,7 +11807,6 @@ Pour la composante aéroportée :
 Pour l’ASN4G, successeur de l’ASMPA, la cible sera définie lors du lancement de la phase de réalisation.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -12162,7 +11835,6 @@ Pour l’ASN4G, l’échéancier commandes-livraisons sera défini lors du lance
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 353 -->
 
 La différence entre les affectations présentées dans les tableau 5.1 et 5.2 résulte de la prise en compte des fonds de concours et des attributions de produits attendus, décrits ci-dessous.
 
@@ -12187,7 +11859,6 @@ A titre indicatif, la répartition des fonds de concours et des attributions de 
 Produits probables, issus du démantèlement (acier, ferrailles) des SNLE.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Sous-action n° 06-22
 
@@ -12224,7 +11895,6 @@ Pour les VSRE, les travaux sont réalisés sous maîtrise d’œuvre d’INEO DE
 3.1 - Autorisations d’engagement et crédits de paiement année 2020 (en €)
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 355 -->
 
 3.2 - Tableau des engagements et des paiements (en M€)
 
@@ -12263,7 +11933,6 @@ Pour cela elle recouvre :
 - les dépenses d’infrastructure liées au programme HERMES, concernant les sites dédiés aux transmissions stratégiques. En effet, conformément à la nouvelle architecture budgétaire de la mission Défense, le programme d’infrastructure « INFRA HERMES » est transféré au programme 146 en provenance du programme 212. Il était précédemment présenté dans l’action 4 « Politique immobilière » de ce programme.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Cette sous action contribue également à la modernisation des moyens de télécommunications fixes permettant le fonctionnement des chaînes critiques nécessaires à la permanence du commandement (service de communication résilient du programme DESCARTES), en complément de la sous-action n° 37 de l’action 7  : Communiquer – DESCARTES.
 
@@ -12284,7 +11953,6 @@ Les travaux liés aux infrastructures sont confiés au Service d’Infrastructur
 4.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 357 -->
 
 4.3 - Tableau des engagements et des paiements (en M€)
 
@@ -12311,7 +11979,6 @@ Le programme SNLE 3G vise à remplacer les 4 SNLE type « Le Triomphant » au-de
 ### II - CIBLE
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -12332,7 +11999,6 @@ Le calendrier sera défini lors du lancement de la réalisation.
 Les engagements prévus en 2020 couvrent la poursuite des travaux d’ingénierie du programme SNLE 3G et le lancement de la phase de réalisation.
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 359 -->
 
 ### ACTION n° 07 23,0%
 
@@ -12382,7 +12048,6 @@ SCCOA 4 phase 1 comprend :
 - l’acquisition de radars d'aide à l'atterrissage.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 SCCOA 4 phase 2 comprend, en complément des étapes précédentes :
 
@@ -12425,7 +12090,6 @@ Il combine à la fois des opérations lourdes, selon un mode d’action traditio
 Par ailleurs, au titre des autres opérations, cette sous-action comprend également l’acquisition de premiers moyens de lutte contre le survol de mini drones, fixes (MILAD – moyen mobile de lutte anti-drones) et portatifs (fusils brouilleurs).
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 361 -->
 
 II – CIBLE
 
@@ -12442,7 +12106,6 @@ Maîtrise d’œuvre système SCCOA : Thales (radars, systèmes de surveillance
 La société CS Systèmes d’information est le maître d’œuvre pour les systèmes de lutte contre le survol de mini-drones.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -12459,7 +12122,6 @@ Les échéanciers du programme SCCOA 5 seront établis lors du lancement de sa r
 Au titre des autres opérations, les commandes de dispositifs de lutte contre le survol de mini-drones ont débuté.
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 363 -->
 
 V - ASPECTS FINANCIERS
 
@@ -12470,7 +12132,6 @@ V - ASPECTS FINANCIERS
 La différence entre les affectations présentées dans les tableaux 5.1 et 5.2 résulte de la prise en compte des fonds de concours et des attributions de produits attendus, décrits ci-dessous.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.3 - Tableau des engagements et des paiements (en M€)
 
@@ -12493,7 +12154,6 @@ A titre indicatif, la répartition des fonds de concours et des attributions de 
 [1] Air command and control system
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 365 -->
 
 ### Sous-action n° 07-25
 
@@ -12526,7 +12186,6 @@ Cette sous-action comprend également :
 II – CIBLE
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 III – ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -12547,7 +12206,6 @@ V - ASPECTS FINANCIERS
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 367 -->
 
 5.3 - Tableau des engagements et des paiements (en M€)
 
@@ -12574,7 +12232,6 @@ L’opération GEODE 4D vise à renforcer les capacités d’élaboration des d
 II – CIBLE
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -12595,7 +12252,6 @@ V - ASPECTS FINANCIERS
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 369 -->
 
 5.3 - Tableau des engagements et des paiements (en M€)
 
@@ -12628,7 +12284,6 @@ Cette opération vise à remplacer les systèmes CENTAURE (centre d’entraînem
 Il s’agit des opérations dédiées à des systèmes déjà en service comme le système d’information et de commandement du pôle stratégique de Paris (SIC PSP) pour le commandement interarmées et les systèmes SCIPIO et CENTAURE pour l’entraînement interarmes des forces terrestres.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### Divers PEM
 
@@ -12651,7 +12306,6 @@ V - ASPECTS FINANCIERS
 5.1 - Autorisations d’engagement et crédits de paiement année 2020 (en €)
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 371 -->
 
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
@@ -12674,7 +12328,6 @@ Les principaux engagements prévus en 2020 couvrent notamment :
 [^1]: [1] Centres d’entraînement représentatifs des espaces de bataille et de restitution des engagements
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
@@ -12707,7 +12360,6 @@ Les tâches industrielles de niveau système sont assurées par SOPRA-STERIA, ar
 La réalisation des composants logiciels du SIA fait l’objet de processus compétitifs et d’appel aux maîtres d’œuvre historiques permettant ainsi d’accéder aux meilleures compétences du domaine des systèmes d’information de la défense et du monde civil.
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 373 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -12724,7 +12376,6 @@ V - ASPECTS FINANCIERS
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.3 - Tableau des engagements et des paiements (en M€)
 
@@ -12763,7 +12414,6 @@ L’opération incrémentale CYBER a été complétée des travaux de l’incré
 L’incrément 3, lancé en 2016, contient notamment la préparation de la réalisation des futurs chiffreurs IP de niveau Secret Défense et de nouveaux moyens de lutte informatique défensive.
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 375 -->
 
 L’incrément 4, lancé début 2019, s’inscrit dans une démarche cohérente de lutte informatique défensive. L’incrément suivant est en cours de préparation.
 
@@ -12788,7 +12438,6 @@ Les acquisitions de chiffreurs de nouvelle génération, d’équipements inform
 5.1 - Autorisations d’engagement et crédits de paiement année 2020 (en €)
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
@@ -12813,7 +12462,6 @@ Cette sous-action regroupe l’ensemble des opérations du domaine « communica
 L’opération RDIP vise à fournir une offre de service de réseaux de desserte informatique rénovés, au standard IP, sur les emprises métropolitaines du ministère des armées principalement affectées aux activités de l’armée de l’air. Le réseau fournit une disponibilité contractuelle garantie.
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 377 -->
 
 #### RIFAN (Réseau IP de force aéronavale)
 
@@ -12852,7 +12500,6 @@ L’étape 2 de RIFAN a été attribuée à un groupement constitué d’Airbus 
 Les aspects industriels et commerciaux seront définis au lancement de la réalisation.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -12867,7 +12514,6 @@ Le lancement en réalisation de SELTIC NG a été repoussé d’un an, afin d’
 5.1 - Autorisations d’engagement et crédits de paiement année 2020 (en €)
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 379 -->
 
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
@@ -12884,7 +12530,6 @@ A titre indicatif, la répartition des fonds de concours et des attributions de 
 [^1]: [1] Maintien en condition opérationnelle / maintien en condition de sécurité
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Sous-action n° 07-36
 
@@ -12919,7 +12564,6 @@ La cible de l’opération « Programme intégration CONTACT » sera définie 
 La LPM 2019-2025 indique une cible 2025 de 8400 postes CONTACT toutes étapes confondues.
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 381 -->
 
 ### III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -12938,7 +12582,6 @@ Dans l’attente de son lancement plein en réalisation, un 1er incrément de l�
 L’échéancier commandes/livraisons de l’opération « Programme intégration CONTACT » sera défini au lancement de la réalisation au second semestre 2019.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### V - ASPECTS FINANCIERS
 
@@ -12955,7 +12598,6 @@ Les engagements 2020 couvrent notamment :
 - la poursuite des travaux de développement et de réalisation de l’intégration CONTACT dans les véhicules non SCORPION de l’armée de terre.
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 383 -->
 
 ### Sous-action n° 07-37
 
@@ -13000,7 +12642,6 @@ Thales SIX GTS France est maître d’œuvre de la rénovation du réseau résil
 Un groupement Thales SIX GTS France – NXO France est maître d’œuvre de la réalisation de l’architecture de routage et de sécurité POINCARE.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Airbus Defense & Space est maître d’œuvre de la composante SYMPHONIE.
 
@@ -13019,7 +12660,6 @@ V - ASPECTS FINANCIERS
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 385 -->
 
 5.3 - Tableau des engagements et des paiements (en M€)
 
@@ -13050,7 +12690,6 @@ Le programme CERES (capacité de renseignement électromagnétique spatiale) vie
 Le système CERES est basé sur une constellation de 3 satellites. Il permettra de recueillir régulièrement sur l’ensemble du globe les informations permettant de cartographier et d’analyser le fonctionnement des émetteurs électromagnétiques dans les bandes de fréquences d’intérêt radar et télécom. Son architecture SSI répond aux exigences spécifiques des activités ROEM[1].
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### CERES Successeur
 
@@ -13079,7 +12718,6 @@ Le calendrier de CELESTE sera défini au lancement en réalisation.
 Le commande/livraison de CELESTE sera défini au lancement en réalisation.
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 387 -->
 
 ### V - ASPECTS FINANCIERS
 
@@ -13094,7 +12732,6 @@ Les principaux engagements prévus en 2020 couvrent notamment les travaux néce
 [1] Renseignement d’origine électromagnétique
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Sous-action n° 07-43
 
@@ -13121,7 +12758,6 @@ COMCEPT (besoins complémentaires en communications d’élongation de projectio
 SYRACUSE IV  est le programme successeur de SYRACUSE III. Il vise à renouveler les satellites SYRACUSE 3A et 3B tout en modernisant et complétant les moyens SATCOM existants au sol. Il répond aux besoins des forces en capacités de télécommunications par satellite nécessaires à l’engagement des armées et au commandement des forces déployées, sur le territoire national et dans les zones prioritaires d’intérêt. Il assurera la cohérence avec l’existant et répondra à l’évolution du besoin et de la menace, en particulier en termes de débits, d’utilisations tactiques des stations (encombrement réduit, robustesse, facilité d’emploi, etc.), de capacité à communiquer en mouvement (drones, porteurs terrestres et aéronautiques, etc.) et d’interopérabilité avec l’OTAN. Le segment spatial est en cours de réalisation. Les segments sols seront réalisés selon une démarche incrémentale, le premier incrément du segment sol a été lancé en 2019.
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 389 -->
 
 Le maintien en condition opérationnelle des moyens SATCOM comprend le maintien à poste des satellites en orbite sur lesquels la France a acquis des ressources et le maintien en condition opérationnelle de l’ensemble des systèmes et équipements acquis dans le cadre des opérations décrites ci-dessus.
 
@@ -13150,7 +12786,6 @@ SYRACUSE IV : Le segment spatial est réalisé par Thales Alenia Space et Airbus
 Les segments sols seront réalisés selon une démarche incrémentale. Le premier incrément est réalisé par Thales Six GTS et Airbus Defence and Space. L’organisation industrielle des incréments ultérieurs sera précisée lors de leur lancement.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -13163,7 +12798,6 @@ La livraison des dernières stations COMCEPT a été décalée à cause de retar
 L’échéancier commandes/livraisons de l’opération SYRACUSE IV pour le segment sol sera complété lors du lancement des incréments ultérieurs.
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 391 -->
 
 ### V - ASPECTS FINANCIERS
 
@@ -13174,7 +12808,6 @@ L’échéancier commandes/livraisons de l’opération SYRACUSE IV pour le segm
 5.3 - Tableau des engagements et des paiements (en M€)
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les principaux engagements prévus en 2020 couvrent notamment :
 
@@ -13213,7 +12846,6 @@ La capacité à accéder aux nombreuses sources de données disponibles (patrimo
 Le programme IRIS a été lancé en phase de préparation en 2019.
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 393 -->
 
 #### Autres opérations
 
@@ -13244,7 +12876,6 @@ Le calendrier du programme IRIS sera défini au moment de son lancement en réal
 4.2 - Échéancier commandes-livraisons
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### V - ASPECTS FINANCIERS
 
@@ -13261,7 +12892,6 @@ Les principaux engagements prévus en 2020 couvrent principalement :
 - les activités pour assurer sa compatibilité avec CSO-3.
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 395 -->
 
 A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
@@ -13298,7 +12928,6 @@ L’organisation industrielle du programme sera définie à son lancement en ré
 [1] Grand réseau adapté à la veille spatiale
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Sous-action n° 07-46
 
@@ -13331,7 +12960,6 @@ L’organisation industrielle de l’opération OMEGA repose sur une maîtrise d
 Lancement de la réalisation du 1er incrément : mai 2019
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 397 -->
 
 ### V - ASPECTS FINANCIERS
 
@@ -13346,7 +12974,6 @@ Les principaux engagements prévus en 2020 couvrent notamment les travaux de d�
 [1] Global navigation satellite system
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Sous-action n° 07-50
 
@@ -13381,7 +13008,6 @@ Le programme Radio HF Future vise à poursuivre les travaux dans le domaine des 
 II – CIBLE
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 399 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -13408,7 +13034,6 @@ V - ASPECTS FINANCIERS
 5.1 - Autorisations d’engagement et crédits de paiement année 2020 (en €)
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
@@ -13429,7 +13054,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 L’acquisition de ces aéronefs a pour objectif de disposer d’une capacité complémentaire à celle des drones MALE, permettant d’effectuer des missions de renseignement avec une faible empreinte logistique et une capacité de déploiement réactive.
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 401 -->
 
 La charge utile doit permettre de recueillir du renseignement d’origine électromagnétique (ROEM) ainsi que du renseignement d’origine image (ROIM).
 
@@ -13458,7 +13082,6 @@ V - ASPECTS FINANCIERS
 5.1 - Autorisations d’engagement et crédits de paiement année 2020 (en €)
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
@@ -13487,7 +13110,6 @@ Cette opération vise à remplacer les capacités en renseignement d’origine �
 II – CIBLE
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 403 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -13510,7 +13132,6 @@ V - ASPECTS FINANCIERS
 5.3 - Tableau des engagements et des paiements (en M€)
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Sous-action n° 07-62
 
@@ -13551,7 +13172,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 - SDT : le maître d’œuvre industriel est la société SAFRAN Electronics & Defense.
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 405 -->
 
 #### MALE REAPER :
 
@@ -13572,7 +13192,6 @@ V - ASPECTS FINANCIERS
 5.1 - Autorisations d’engagement et crédits de paiement année 2020 (en €)
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
@@ -13593,7 +13212,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 #### HAWKEYE (avion de guet embarqué) : mise à niveau
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 407 -->
 
 Les avions de guet embarqué (AGE) Hawkeye sont des avions de type E-2C acquis entre 1998 et 2004 et mis en œuvre par la marine nationale. La mise à niveau du Hawkeye permet de conserver l’interopérabilité avec les moyens de l’OTAN et de maintenir l’employabilité des aéronefs.
 
@@ -13624,7 +13242,6 @@ Les échéanciers de l’opération HAWKEYE remplacement E2C par E2D seront éta
 La programmation actuelle prévoit de débuter le renouvellement de la flotte et commander 3 appareils de guet aérien embarqués en 2020.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 V - ASPECTS FINANCIERS
 
@@ -13637,7 +13254,6 @@ V - ASPECTS FINANCIERS
 Les principaux engagements prévus en 2020 la commande de la réalisation pour l’opération « HAWKEYE E2C par E2D ».
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 409 -->
 
 ### Sous-action n° 07-64
 
@@ -13690,7 +13306,6 @@ Le groupement Airbus Defence & Space – INEO Défense est maître d’œuvre de
 Le maître d’œuvre de la première phase de STERNES est Thales Communications & Security.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -13705,7 +13320,6 @@ V - ASPECTS FINANCIERS
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 411 -->
 
 5.3 - Tableau des engagements et des paiements (en M€)
 
@@ -13730,7 +13344,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 #### SDCA RENOVATION
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les avions SDCA sont des avions de type E-3F (AWACS), acquis entre 1987 et 1992 et mis en œuvre par l’armée de l’air.  Les améliorations (radar, communications, etc.) apportées lors de leur rénovation permettent de conserver l’interopérabilité avec les alliés, les centres de commandement interarmées ou alliés et avec les autres aéronefs français.
 
@@ -13771,7 +13384,6 @@ Air France Industries est le maître d’œuvre industriel avec Boeing en sous-t
 Les aspects industriels et commerciaux des opérations SDCA interopérabilité/LDD et SDCA remplacement seront connus au lancement de la réalisation.
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 413 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -13788,7 +13400,6 @@ V - ASPECTS FINANCIERS
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.3 - Tableau des engagements et des paiements (en M€)
 
@@ -13815,7 +13426,6 @@ L’opération MURIN vise à doter les unités de renseignement des forces terre
 Anciennement dénommée SEVI (système d’exploitation et de valorisation des images), l’opération Réno SAIM assure le maintien du système opérationnel SAIM. Elle satisfait également de nouveaux besoins opérationnels en particulier ceux liés à l'exploitation des images MUSIS et des drones.
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 415 -->
 
 #### Autres opérations
 
@@ -13840,7 +13450,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 4.2 - Échéancier commandes-livraisons
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 V - ASPECTS FINANCIERS
 
@@ -13851,7 +13460,6 @@ V - ASPECTS FINANCIERS
 5.3 - Tableau des engagements et des paiements (en M€)
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 417 -->
 
 Les principaux engagements prévus en 2020 couvrent principalement:
 
@@ -13899,7 +13507,6 @@ L’A400M dispose d’une forte vitesse de croisière à haute altitude et d’u
 Les capacités de l’A400M lui permettent de transporter 25 tonnes sur 3 700 km ou 17 tonnes sur 5 550 km. Il a une charge maximale de 32 tonnes. Il peut également transporter 116 passagers.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’opération d’armement comprend le développement et la production des A400M commandés par la France, les prestations de soutien initial de la flotte A400M et certaines prestations liées à la formation des utilisateurs. Les États participant au programme se sont accordés pour demander à l’OCCAr (organisation conjointe de coopération en matière d’armement) de préparer un cœur commun d’activités de soutien.
 
@@ -13928,7 +13535,6 @@ La Malaisie s’est également portée acquéreuse de l’A400M (4 avions).
 La réalisation du programme, selon une approche de type commercial, est confiée à la société Airbus Defence and Space Espagne. Le partage des tâches entre sous-traitants se fait sous la responsabilité d’Airbus Defence and Space Espagne sur une base concurrentielle. Le moteur est réalisé par EPI (Rolls-Royce, Safran Aircraft Engines, MTU [Allemagne], ITP [Espagne]).
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 419 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -13947,7 +13553,6 @@ V - ASPECTS FINANCIERS
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.3 - Tableau des engagements et des paiements (en M€)
 
@@ -13980,7 +13585,6 @@ L’opération C130 Modernisation, relative à la flotte C-130H de l’armée de
 L’opération « C130 Complément capacitaire » doit permettre de renforcer le segment médian de la capacité de transport aérien tactique, avec la fourniture de quatre avions C-130J, dont 2 aptes au ravitaillement en vol d’hélicoptères. L’opération couvre également l’acquisition des moyens et du soutien initial du centre de formation et d’entraînement de l’unité aérienne binationale franco-allemande C130J.
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 421 -->
 
 #### Avions gouvernementaux (AUG)
 
@@ -14023,7 +13627,6 @@ Le maître d’œuvre industriel du C-130J est la société américaine Lockheed
 Le contrat EPC a été notifié à la société Airborne Systems (2009).
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -14040,7 +13643,6 @@ V - ASPECTS FINANCIERS
 5.1 - Autorisations d’engagement et crédits de paiement année 2020 (en €)
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 423 -->
 
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
@@ -14057,7 +13659,6 @@ Les principaux engagements prévus en 2020 couvrent :
 - la commande de 1500 EPC.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Sous-action n° 08-44
 
@@ -14092,7 +13693,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Le titulaire de l’accord cadre « réalisation, fourniture et maintien en condition opérationnelle de véhicules légers tactiques polyvalents non protégés » (VLTP NP) est Arquus.
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 425 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -14111,7 +13711,6 @@ V – ASPECTS FINANCIERS
 Les principaux engagements 2020 couvrent la commande de 1500 véhicules VLTP non protégés, version commandement / liaison.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Sous-action n° 08-45
 
@@ -14150,7 +13749,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Les échéanciers du programme HIL seront établis lors du lancement de sa réalisation.
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 427 -->
 
 V – ASPECTS FINANCIERS
 
@@ -14179,7 +13777,6 @@ La rénovation des COUGAR consiste à :
 - réduire leur vulnérabilité (autoprotection complète : contre-mesures électroniques renforcées pour répondre à la menace sol-air en zone hostile);
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - rehausser leurs capacités opérationnelles de surveillance (caméras thermiques pour la surveillance de nuit) et gérer les obsolescences ;
 
@@ -14206,7 +13803,6 @@ V - ASPECTS FINANCIERS
 5.1 - Autorisations d’engagement et crédits de paiement année 2020 (en €)
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 429 -->
 
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
@@ -14237,7 +13833,6 @@ Il se décline en deux versions principales, le NFH (NATO Frigate Helicopter) et
 Conformément à la nouvelle architecture budgétaire de la mission Défense, le programme d’infrastructure « Infrastructure HNG (Hélicoptères de nouvelle génération) » est transférée au programme 146 en provenance du programme 212. Elle était précédemment présentée dans l’action 4 « Politique immobilière » de ce programme.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’opération « Infrastructure HNG » vise à réaliser l’infrastructure d’accueil des hélicoptères TIGRE et CAÏMAN pour les régiments de l’aviation légère de l’armée de terre qui en sont dotés.
 
@@ -14260,7 +13855,6 @@ V - ASPECTS FINANCIERS
 5.1 - Autorisations d’engagement et crédits de paiement année 2020 (en €)
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 431 -->
 
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
@@ -14293,7 +13887,6 @@ Divers PEM
 - SPRAT (système de pose rapide de travures), clos depuis 2013, dernière description présentée au RAP 2018.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les autres opérations permettent :
 
@@ -14330,7 +13923,6 @@ Les principaux engagements 2020 couvrent au titre des autres opérations d’ar
 - la maîtrise techniques des divers véhicules blindés et logistiques.
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 433 -->
 
 ### Sous-action n° 08-51
 
@@ -14375,7 +13967,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 4.1 - Calendrier
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 4.2 - Échéancier commandes-livraisons
 
@@ -14406,7 +13997,6 @@ L’opération relève d’un double objectif :
 - d’une part, remplacer le système actuel (avions et moyens sol) de formation (phase basique) des équipages des avions de chasse (pilotes et navigateurs officiers systèmes d’armes) par des moyens modernisés, faisant intervenir notamment la simulation embarquée ;
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 435 -->
 
 - d’autre part, permettre le transfert de l’école d’aviation de chasse de Tours à Cognac en générant une optimisation de la formation et une fermeture de la partie militaire de la plateforme aéroportuaire de Tours.
 
@@ -14445,7 +14035,6 @@ La livraison des simulateurs FMS et PTT du programme FOMEDEC a été reportée e
 4.2 - Échéancier commandes-livraisons
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 V - ASPECTS FINANCIERS
 
@@ -14470,7 +14059,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Le MRTT (multi-role transport tanker - avion multi-rôles de ravitaillement en vol et de transport) est destiné à remplacer les composantes actuelles de ravitaillement en vol (C-135FR et KC-135RG) et de transport stratégique de personnel et de fret (flotte d’Airbus de l’armée de l’air) par un parc unique d’avions gros porteurs polyvalents.
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 437 -->
 
 Selon des priorités à définir en fonction du contexte opérationnel, les MRTT doivent permettre :
 
@@ -14503,7 +14091,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 4.2 - Échéancier commandes-livraisons
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 V - ASPECTS FINANCIERS
 
@@ -14516,7 +14103,6 @@ V - ASPECTS FINANCIERS
 Les principaux engagements prévus en 2020 couvrent principalement, la commande du 2e standard du MRTT (fonctions complémentaires).
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 439 -->
 
 ### Sous-action n° 08-56
 
@@ -14551,7 +14137,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 4.2 - Échéancier commandes-livraisons
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 V - ASPECTS FINANCIERS
 
@@ -14581,7 +14166,6 @@ Les principaux engagements prévus en 2020 couvrent la commande :
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 441 -->
 
 <!-- tableau id=p441-t166 pages=441 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14618,7 +14202,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 La société MBDA assure la maîtrise d'œuvre pour le développement et la production du MDCN.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -14639,7 +14222,6 @@ V - ASPECTS FINANCIERS
 5.3 - Tableau des engagements et des paiements (en M€)
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 443 -->
 
 Les principaux engagements prévus en 2020 sont relatifs à l’acquisition des installations de tir sous-marines et au paiement des hausses économiques.
 
@@ -14676,7 +14258,6 @@ Conformément à la nouvelle architecture budgétaire de la mission Défense, le
 L’objectif de ce programme est de réaliser les infrastructures d’accueil de la totalité des avions RAFALE utilisés par l’armée de l’air et la marine nationale. Les infrastructures prévues, techniques (mise en œuvre, exploitation et maintenance des avions) et de commandement, concerneront ainsi, pour l’armée de l’air, quatre escadrons de chasse et un escadron de transformation basés à Saint-Dizier et à Mont-de-Marsan, et, pour la marine nationale, trois flottilles implantées sur la base aéronavale de Landivisiau.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### Divers PEM
 
@@ -14703,7 +14284,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 * La loi de programmation militaire 2019-2025 prévoit une ambition opérationnelle 2030 de 225 Rafale.
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 445 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -14714,7 +14294,6 @@ V - ASPECTS FINANCIERS
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.3 - Tableau des engagements et des paiements (en M€)
 
@@ -14735,7 +14314,6 @@ OPÉRATION :  FRAPPER À DISTANCE – AUTRES OPÉRATIONS
 ### NOM DES PEM : AASM (ARMEMENT AIR-SOL MODULAIRE), PDL NG, RMV SCALP EG, CAESAR, DIVERS PEM (LRU)
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 447 -->
 
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
@@ -14776,7 +14354,6 @@ Le CAESAR est un canon automoteur à roues de 155mm, d’une portée de 40 km.
 - Lanceroquettes unitaire (LRU), clos depuis 2014, dernière description présentée au RAP 2018.
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 II – CIBLE
 
@@ -14801,7 +14378,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 4.1 - Calendrier
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 449 -->
 
 4.2 - Échéancier commandes-livraisons
 
@@ -14814,7 +14390,6 @@ V - ASPECTS FINANCIERS
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.3 - Tableau des engagements et des paiements (en M€)
 
@@ -14841,7 +14416,6 @@ Les principaux engagements prévus en 2020 couvrent :
 ### NOM DU PEM : SCAF AVION NG
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 451 -->
 
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
@@ -14870,7 +14444,6 @@ Le calendrier sera précisé lors du lancement du développement du programme de
 5.1 - Autorisations d’engagement et crédits de paiement année 2020 (en €)
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
@@ -14901,7 +14474,6 @@ Dans le cadre de l’arrêt technique pour entretien majeur du porte-avions, cet
 Les autres opérations comprennent notamment les travaux préparatoires à la revue de sûreté des chaufferies nucléaires K15 du porte-avions Charles De Gaulle ainsi que de l’environnement navire et des infrastructures.
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 453 -->
 
 II – CIBLE
 
@@ -14924,7 +14496,6 @@ V - ASPECTS FINANCIERS
 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.3 – Tableau des engagements et des paiements (en M€)
 
@@ -14961,7 +14532,6 @@ Pour prendre en compte les menaces EEI (engins explosifs improvisés) rencontré
 Le programme est clos depuis 2015.
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 455 -->
 
 #### Infrastructure Accueil du VBCI
 
@@ -14986,7 +14556,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 4.2 - Échéancier commandes-livraisons
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -15009,7 +14578,6 @@ Les principaux engagements 2020 couvrent des traitements d’obsolescence sur VB
 ### NOM DU PEM : TIGRE
 
 <!-- p. 457 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 457 -->
 
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
@@ -15042,7 +14610,6 @@ Le calendrier de commandes et de livraisons du programme TIGRE standard 3 sera d
 La programmation actuelle prévoit de commander la mise au standard 3 de 14 hélicoptères TIGRE en 2020.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -15069,7 +14636,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 La torpille F21 est destinée à détruire ou à neutraliser des bâtiments de surface ou des sous-marins dont la plupart sont dotés de système de détection et de contre-mesure anti-torpille. Intégrée sur tous les sous-marins, elle remplacera la F17 mod 2 en apportant une amélioration des performances face aux nouvelles menaces.
 
 <!-- p. 459 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 459 -->
 
 Le programme ARTEMIS comprend l’acquisition de torpilles de combat F21, le système de soutien associé, les moyens d’essai et l’intégration à bord des SNLE type « Le Triomphant » et des SNA.
 
@@ -15098,7 +14664,6 @@ V - ASPECTS FINANCIERS
 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.3 – Tableau des engagements et des paiements (en M€)
 
@@ -15131,7 +14696,6 @@ Pour cela, elle :
 - couvre les travaux de développement pour traiter les obsolescences techniques des systèmes propulsifs des deux versions AM39 et SM39.
 
 <!-- p. 461 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 461 -->
 
 II – CIBLE
 
@@ -15150,7 +14714,6 @@ La LPM 2019-2025 prévoit une commande complémentaire de 20 munitions MM40 Bloc
 4.2 - Échéancier commandes-livraisons
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -15177,7 +14740,6 @@ Les principaux engagements prévus en 2020 couvrent :
 ### NOM DES OPÉRATIONS D’INVESTISSEMENT : FREMM, INFRA FREMM
 
 <!-- p. 463 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 463 -->
 
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
@@ -15210,7 +14772,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 4.1 – Calendrier
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 4.2 - Échéancier commandes-livraisons
 
@@ -15237,7 +14798,6 @@ Les engagements prévus en 2020 couvrent principalement :
 - des prestations d’expertise et d’essais nécessaires au programme.
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 465 -->
 
 ### Sous-action n° 09-74
 
@@ -15276,7 +14836,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Naval Group et TechnicAtome sont regroupés au sein d’un groupement momentané d’entreprises, dans lequel la maîtrise d’œuvre d’ensemble du navire est confiée à Naval Group. Dans le domaine spécifique de la chaufferie nucléaire, sous responsabilité de la société TechnicAtome, le commissariat à l’énergie atomique et aux énergies alternatives (CEA) assure une maîtrise d’ouvrage déléguée.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### ASB incluant la refonte et l’adaptation de l’INBS - MISSIESSY
 
@@ -15303,7 +14862,6 @@ Le sixième sous-marin Barracuda a été commandé en juin 2019.
 Au titre de la phase 1 des infrastructures ASB, il est également prévu de livrer en 2019 un bassin et un quai permettant l’accueil des SNA de classe Suffren à Toulon. Un 2ème quai sera livré en 2020.
 
 <!-- p. 467 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 467 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -15322,7 +14880,6 @@ Les engagements prévus en 2020 couvrent principalement
 - les travaux sous la maîtrise d’ouvrage déléguée au CEA.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Sous-action n° 09-75
 
@@ -15377,7 +14934,6 @@ Cette sous-action comprend également au titre des autres opérations :
 II - CIBLE
 
 <!-- p. 469 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 469 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -15406,7 +14962,6 @@ V – ASPECTS FINANCIERS
 5.1 - Autorisations d’engagement et crédits de paiement année 2020 (en €)
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
@@ -15435,7 +14990,6 @@ Les principaux engagements prévus en 2020 couvrent :
 - la commande de jumelles de vision nocturnes et de pointeurs-désignateurs-illuminateurs laser.
 
 <!-- p. 471 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 471 -->
 
 ### Sous-action n° 09-77
 
@@ -15476,7 +15030,6 @@ L'objectif de ce programme est, dans cette première étape, de réaliser les in
 La phase de réalisation du programme a été lancée en 2015.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 II - CIBLE
 
@@ -15499,7 +15052,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 4.1 – Calendrier
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 473 -->
 
 4.2 - Échéancier commandes-livraison
 
@@ -15514,7 +15066,6 @@ V – ASPECTS FINANCIERS
 5.3 – Tableau des engagements et des paiements (en M€)
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les principaux engagements prévus en 2020 couvrent principalement :
 
@@ -15549,7 +15100,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Le maître d’œuvre industriel retenu pour la rénovation des M2000D est la société Dassault Aviation en cotraitance avec MBDA France et Thales en sous-traitant. Le SIAé intervient également, notamment sur les chantiers de rénovation des avions.
 
 <!-- p. 475 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 475 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -15566,7 +15116,6 @@ V - ASPECTS FINANCIERS
 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.3 – Tableau des engagements et des paiements (en M€)
 
@@ -15611,7 +15160,6 @@ Ils seront déclinés en 3 versions :
 - véhicule léger pour forces spéciales (VLFS) ;
 
 <!-- p. 477 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 477 -->
 
 - poids lourds pour forces spéciales (PLFS) ;
 
@@ -15660,7 +15208,6 @@ La maîtrise d’œuvre est assurée par la société Panhard General Defense.
 La maîtrise d’œuvre industrielle est assurée par la société Naval Group.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### Démantèlement SNA
 
@@ -15683,7 +15230,6 @@ V – ASPECTS FINANCIERS
 5.1 - Autorisations d’engagement et crédits de paiement année 2020 (en €)
 
 <!-- p. 479 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 479 -->
 
 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
@@ -15706,7 +15252,6 @@ Les principaux engagements prévus en 2020 couvrent :
 - des travaux sous maîtrise d’ouvrage déléguée au CEA.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
@@ -15745,7 +15290,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 L’échéancier de l’opération MAST-F sera établi lors du lancement de la réalisation.
 
 <!-- p. 481 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 481 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -15772,7 +15316,6 @@ Cette sous-action décrit l’opération SLAMF participant à maintenir la capac
 L’opération SLAMF (système de lutte anti-mines marines futur) prépare le renouvellement de la capacité de guerre des mines de la marine nationale. Ce système, mettant en œuvre des systèmes de drones, est destiné à remplacer par étapes les moyens actuels (chasseurs de mines, bâtiments remorqueurs de sonars, bâtiments base de plongeurs démineurs).
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 II - CIBLE
 
@@ -15801,7 +15344,6 @@ V – ASPECTS FINANCIERS
 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 483 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 483 -->
 
 5.3 – Tableau des engagements et des paiements (en M€)
 
@@ -15836,7 +15378,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Les principaux industriels concernés par la rénovation des ATL2 sont Dassault Aviation et THALES. Le SIAé est également un acteur majeur de l’opération.
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -15855,7 +15396,6 @@ V – ASPECTS FINANCIERS
 5.3 – Tableau des engagements et des paiements (en M€)
 
 <!-- p. 485 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 485 -->
 
 Les principaux engagements prévus en 2020 couvrent principalement :
 
@@ -15892,7 +15432,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 * Les 50 premiers missiles ont été livrés en 2017. La livraison des 100 suivants a été effectuée en 2018.
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 4.2 - Échéancier commandes-livraisons
 
@@ -15915,7 +15454,6 @@ Les principaux engagements prévus en 2020 couvrent principalement :
 - le paiement des hausses économiques.
 
 <!-- p. 487 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 487 -->
 
 ### Sous-action n° 09-89
 
@@ -15948,7 +15486,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 4.2 - Échéancier commandes-livraisons
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -15978,7 +15515,6 @@ Les principaux engagements prévus en 2020 couvrent :
 <!-- /tableau -->
 
 <!-- p. 489 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 489 -->
 
 <!-- tableau id=p489-t166 pages=489 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -16021,7 +15557,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Le maître d’œuvre industriel retenu pour la réalisation de l’installation SECOIA est la société ArianeGroup (ex. Airbus Safran Launchers), avec pour sous-traitants majeurs les sociétés KOBE STEEL et TREDI.
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -16040,7 +15575,6 @@ V - ASPECTS FINANCIERS
 Les principaux engagements prévus en 2020 couvrent principalement des hausses économiques.
 
 <!-- p. 491 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 491 -->
 
 ### Sous-action n° 10-75
 
@@ -16073,7 +15607,6 @@ II – CIBLE
 (*) Il a été décidé en 2017 d’acquérir hors de l’opération (sur l’AOA Protection et Sauvegarde) un troisième PAG destiné à équiper Fort de France en remplacement d’un P400.
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -16102,7 +15635,6 @@ V - ASPECTS FINANCIERS
 5.1 - Autorisations d’engagement et crédits de paiement année 2020 (en €)
 
 <!-- p. 493 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 493 -->
 
 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
@@ -16131,7 +15663,6 @@ La rénovation à mi-vie du missile permettra de traiter la nécessaire régén�
 L’opération « Successeur MICA » doit permettre de maintenir la capacité d’interception, de combat rapproché et d’autodéfense des avions de combat de l’armée de l’air et de la marine nationale face aux menaces actuelles et futures. Elle comprend le développement et la production d’un missile de nouvelle génération destiné à équiper les RAFALE à partir du standard F3-R en complément du missile d’interception à domaine élargi METEOR ainsi que la remotorisation d’une partie du parc des MICA actuels pour continuer à équiper les RAFALE et les MIRAGE 2000 (D et - 5).
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### Divers PEM
 
@@ -16156,7 +15687,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 La livraison du dernier missile MIDE en 2023 au lieu de 2022 est la conséquence d’une mesure d’ajustement de la programmation militaire qui décale les livraisons des 60 missiles supplémentaires.
 
 <!-- p. 495 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 495 -->
 
 4.2 - Échéancier commandes-livraisons
 
@@ -16167,7 +15697,6 @@ V - ASPECTS FINANCIERS
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.3 - Tableau des engagements et des paiements (en M€)
 
@@ -16198,7 +15727,6 @@ Elle est structurée en incréments, chacun constituant une opération d’armem
 L’activité AVSIMAR comprend en outre l’opération simplifiée SURMAR, en cours de réalisation, de transformation des Falcon 50 en avions de surveillance maritime.
 
 <!-- p. 497 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 497 -->
 
 II – CIBLE
 
@@ -16219,7 +15747,6 @@ Les échéanciers de commandes livraisons concernant AVSIMAR Incrément 1 seront
 La programmation actuelle prévoit de débuter le renouvellement de la flotte et de commander 7 appareils de surveillance maritime en 2020.
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 V - ASPECTS FINANCIERS
 
@@ -16240,7 +15767,6 @@ Les principaux engagements prévus en 2020 couvrent principalement la commande 
 ### NOM DES PEM : BSAH (BÂTIMENT DE SOUTIEN ET D'ASSISTANCE HAUTURIER), CHOF
 
 <!-- p. 499 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 499 -->
 
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
@@ -16279,7 +15805,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Les calendriers de l’opération CHOF seront définis lors du lancement en réalisation.
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 4.2 - Échéancier commandes-livraisons
 
@@ -16292,7 +15817,6 @@ V - ASPECTS FINANCIERS
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 501 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 501 -->
 
 5.3 - Tableau des engagements et des paiements (en M€)
 
@@ -16325,7 +15849,6 @@ La famille FSAF se compose de missiles ASTER 15, ASTER 30 et ASTER 30 B1 bi-éta
 Le programme FSAF fournit également des missiles ASTER 30 pour le système de défense anti-aérienne des FREMM DA.
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### SAMP-T NG
 
@@ -16354,7 +15877,6 @@ Le programme ASTER 30 Block 1 NT, lancé à l’initiative de la France et inté
 Les aspects industriels de l’opération SAMP/T NG seront précisés à son lancement.
 
 <!-- p. 503 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 503 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -16371,7 +15893,6 @@ V - ASPECTS FINANCIERS
 5.1 - Autorisations d’engagement et crédits de paiement année 2020 (en €)
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
@@ -16390,7 +15911,6 @@ Les principaux engagements prévus en 2020 couvrent principalement le développe
 ### NOM DES PEM : MISTRAL RÉNOVATION À MI-VIE, CICB, DIVERS PEM (DETECBIO, FAA HORIZON)
 
 <!-- p. 505 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 505 -->
 
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
@@ -16433,7 +15953,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 La maîtrise d’œuvre industrielle est confiée à la société MBDA.
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -16448,7 +15967,6 @@ V - ASPECTS FINANCIERS
 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 <!-- p. 507 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 507 -->
 
 5.3 - Tableau des engagements et des paiements (en M€)
 
@@ -16477,7 +15995,6 @@ Cette sous-action regroupe des opérations destinées à optimiser le soutien sa
 L’opération e-SAN a pour finalité de disposer d’un système global d’information permettant d’améliorer la cohérence de la chaîne santé et d’optimiser la prise en charge des militaires blessés ou malades, en opération ou en situation d’isolement.
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Autre opération :
 
@@ -16508,7 +16025,6 @@ V - ASPECTS FINANCIERS
 5.1 - Autorisations d’engagement et crédits de paiement année 2020 (en €)
 
 <!-- p. 509 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 509 -->
 
 5.2 - Tableau des engagements et des paiements (en M€)
 
@@ -16546,7 +16062,6 @@ V - ASPECTS FINANCIERS
 Cette sous-action regroupe les activités de fonctionnement de la direction générale de l’armement (DGA) et des services qui lui sont rattachés, en complément du soutien assuré par le programme 212 «  Soutien de la politique de défense » avec le service parisien de soutien de l’administration centrale (SPAC).
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Elle regroupe les activités réparties sur trois opérations stratégiques : l’OS « activités opérationnelles » (AOP), l’OS « fonctionnement et activités spécifiques » (FAS) et l’OS « dépenses hors dotation budgétaire » (DHDB).
 
@@ -16575,7 +16090,6 @@ L’OS FAS recouvre les dépenses de fonctionnement courant de la DGA, de dépla
 L’OS « dépenses hors dotation budgétaire » (DHDB) recouvre les dépenses réalisées pour fournir à un client public ou privé externe au ministère une prestation d’expertise ou d’essais. Elle est entièrement financée par des fonds de concours et attributions de produits.
 
 <!-- p. 511 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 511 -->
 
 ### TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN €)
 
@@ -16600,7 +16114,6 @@ L’OB « Fonctionnement courant » est en hausse de +37,3% (+3,56 M€) en AE
 L’OB « Mobilité personnels » est en hausse de +33,1% (0,21 M€) en AE et de +32,8% (+0,20 M€) en CP en lien avec la transformation de la DGA. Cette hausse permet de tenir compte de la mobilité géographique des personnels tels que le mouvement des personnesl de la région parisienne vers la province.
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’OB « soutien courant des structures » est baisse en AE de -58,4 % (-15,48 M€) et en CP de -61,8 % (-15,76 M€). Cette baisse résulte du transfert vers le P178 et de l’augmentation du niveau de fonds de concours attribué à cette OB.
 
@@ -16617,7 +16130,6 @@ L’OS DHDB est stable par rapport au PLF 2019 et permet de garantir le maintien
 A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
 <!-- p. 513 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 513 -->
 
 ### TABLEAU DES ENGAGEMENTS ET DES PAIEMENTS (EN M€)
 
@@ -16644,7 +16156,6 @@ La sous-action est composée de huit activités principales :
 - l’évolution et l’entretien des réseaux techniques : ces investissements ont pour objet d’assurer l’alimentation des moyens techniques et informatiques en fluides et énergies ;
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - l’architecture des SIAG (systèmes informatiques d’administration et de gestion) de la DGA : les investissements assurent la mise à disposition de réseaux informatiques et de serveurs efficients tout en respectant les règles de confidentialité du domaine ;
 
@@ -16683,7 +16194,6 @@ En 2020, DGA Essais en vol réalisera des prestations techniques liées aux prog
 En 2020, DGA Maîtrise de l’information réalisera des prestations techniques liées aux programmes d’armement, notamment des essais et expertises des systèmes d’information, de commandement, de communication et de renseignement, des travaux de développement et d’homologation SSI, des analyses de la menace « cyber », des expertises sur les systèmes (capteurs, missiles, préparation de mission, etc.), des essais et simulations de guerre électronique.
 
 <!-- p. 515 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 515 -->
 
 #### DGA Maîtrise NRBC
 
@@ -16716,14 +16226,12 @@ La réalisation des opérations est assurée :
 Les travaux d’entretien et de mises aux normes, qui représentent des opérations à flux, font généralement l’objet de marchés pluriannuels passés sur appels d’offres. Le maintien en condition opérationnelle des aéronefs d’essais fait l’objet de marchés industriels ou de contrats avec le SIAé sous maîtrise d’ouvrage déléguée de la DMAé.
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### III - ASPECTS FINANCIERS
 
 3.1 - Autorisations d’engagement et crédits de paiement année 2020 (en €)
 
 <!-- p. 517 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 517 -->
 
 3.2 - Tableau des engagements et des paiements (en M€)
 
@@ -16754,7 +16262,6 @@ Les principaux engagements prévus en 2020 couvrent :
 - les plates-formes de simulation des systèmes d’armes notamment pour DGA Maîtrise de l’information, DGA Techniques navales, DGA Techniques terrestres et DGA Essais en vol et le référentiel d’interopérabilité à DGA Maîtrise de l’information.
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 12 0,0%
 

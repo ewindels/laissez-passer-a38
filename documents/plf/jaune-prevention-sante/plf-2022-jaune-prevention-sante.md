@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2022
 
@@ -7467,7 +7466,8 @@ tions œuvrent notamment au développement d’une offre de services en ligne à
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 8.5. Thématique-Santé « DETERMINANT DE SANTE / ENVIRONNEMENT » -->
+
+## 8.5. Thématique-Santé « DETERMINANT DE SANTE / ENVIRONNEMENT »
 
 <!-- tableau id=p264-t060 pages=264 -->
 | DAC ou OP dépendant de l'AC suivante › MENJS - Ministre de l’Education nationale, | Nom de l'entité (DAC ou OP) › SG / MENJS - Secré-tariat général du mi-nistre de l'Éducation | Intitulé des actions concourant à la politique transversale en PREVENTION SANTE › Actions éducatives complé- | Thématique Santé › DETERMINANT DE | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
@@ -7704,7 +7704,8 @@ tions œuvrent notamment au développement d’une offre de services en ligne à
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 8.7. Thématique-Santé « RISQUE, VEILLE ET SECURITE SANITAIRE » -->
+
+## 8.7. Thématique-Santé « RISQUE, VEILLE ET SECURITE SANITAIRE »
 
 <!-- tableau id=p276-t060 pages=276-282 -->
 | Nom de l'entité (DAC ou OP) | Intitulé des actions concourant à la politique trans-versale en PREVENTION SANTE | Thématique Santé | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |

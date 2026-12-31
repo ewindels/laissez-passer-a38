@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -89,7 +88,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 Administration générale et territoriale de l’État Mission 7 -->
 
 ### MISSION
 
@@ -100,7 +98,6 @@ Bilan de la première année de la programmation pluriannuelle 8
 Récapitulation des crédits et des emplois 11
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Administration générale et territoriale de l’État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -123,7 +120,6 @@ A travers cette mission, le ministère de l’intérieur, de l’outre-mer, des 
 - l’effort des préfectures en matière de maîtrise des dépenses publiques ne s’est pas relâché, permettant ainsi d’atteindre les objectifs fixés en matière de contrôle de légalité, de sécurité, de modernisation de la délivrance de titres et d’action interministérielle. Le programme « Vie politique, cultuelle et associative » a poursuivi en 2011 ses objectifs de maîtrise de la dépense publique et de réduction des délais. L’organisation des élections cantonales et sénatoriales fait apparaître des coûts moyens par électeur inférieurs aux prévisions : 3,75 € au lieu de 4,38 € prévus pour les élections cantonales et 0,10 € contre 0,13 € attendus pour les élections sénatoriales.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Administration générale et territoriale de l’État 9 -->
 
 De la même manière, la qualité de service continue de s’améliorer en 2011 en matière de réduction des délais d’instruction des demandes de reconnaissance d’utilité publique des associations et fondations dont le taux des dossiers traités en moins de 6 mois atteint 96,5  contre une prévision à 90 %. Le programme « Conduite et pilotage des politiques de l’intérieur » s’est inscrit en 2011 dans la poursuite de la mise en œuvre des orientations stratégiques définies pour la mission « Administration générale et territoriale de l’État » au titre de ses attributions d’animation et de pilotage des politiques transversales :
 
@@ -150,7 +146,6 @@ ministériel des achats, et portant sur les copieurs de proximité, les consomma
 l’efficience et la sécurisation des conditions de délivrance des titres a permis d’atteindre des résultats supérieurs à la prévision tant en matière de lutte contre la fraude qu’en termes d’amélioration des délais de délivrance.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Administration générale et territoriale de l’État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -176,7 +171,6 @@ l’efficience et la sécurisation des conditions de délivrance des titres a pe
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Administration générale et territoriale de l’État 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -216,7 +210,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Administration générale et territoriale de l’État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -264,7 +257,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Administration générale et territoriale de l’État 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -327,14 +319,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Administration générale et territoriale de l’État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2011 -->
 
 <!-- p. 16 -->
 
 # PROGRAMME 307
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 Administration territoriale Programme n° 307 17 -->
 
 ### PROGRAMME 307
 
@@ -355,7 +345,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Administration territoriale Programme n° 307 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -378,7 +367,6 @@ Le programme 307 « Administration territoriale » qui porte les moyens des pré
 - développer les actions de modernisation et de qualité. En matière de sécurité tout d’abord, les objectifs déterminés sont globalement atteints. Beaucoup reste encore à faire, notamment en matière d’établissements recevant du public, en lien avec les services départementaux d’incendie et de secours, qui fournissent les officiers préventionnistes, mais aussi avec les directions départementales interministérielles, les collectivités locales et opérateurs concernés. Les priorités sont clairement affichées et suivies. Priorité est donnée également à la préparation aux crises.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 307 Administration territoriale 19 -->
 
 La profonde refonte engagée en 2009 et 2010 en matière de délivrance des titres a porté ses premiers résultats en 2011 qu’il s’agisse des passeports biométriques ou des certificats d’immatriculation. Pour ces derniers, la mobilisation des professionnels agréés doit encore se poursuivre pour que le processus produise pleinement ses effets. Les efforts de productivité ainsi obtenus n’ont pas été réalisés au détriment de la lutte contre la fraude : au contraire, le ministère s’est organisé pour mieux détecter ces pratiques et davantage d’agents de préfecture ont été formés en conséquence. L’amélioration des délais de délivrance ne doit cependant pas fragiliser la fiabilité du processus de délivrance des titres. La sensibilisation et le contrôle des professionnels constituent un enjeu majeur de l’année à venir. Les marges de manœuvre dégagées par les réorganisations et l’amélioration de l’efficience doivent être réaffectées à ces tâches primordiales. L’exercice de la mission constitutionnelle du contrôle de légalité a été marqué par les réorganisations induites par la directive nationale d’orientation (DNO), qui centralise cette compétence au chef-lieu de département. Le déploiement de l’application ACTES permettant la dématérialisation de l’exercice du contrôle de légalité se poursuit et dépasse même l’objectif annuel. Une expérimentation concluante sur les actes budgétaires en 2011 permettra un déploiement généralisé en 2012 de cette application. De même, l’indicateur portant sur l’efficience de l’action interministérielle (délai d’instruction des dossiers ICPE et loi sur l’eau) s’est très fortement amélioré grâce à l’effort conjoint des préfectures et des services instructeurs. Enfin, la modernisation et le renforcement des démarches qualité ont connu une impulsion forte en 2011, conformément aux priorités gouvernementales établies dans le cadre de la RGPP, mais compte tenu aussi de la ferme volonté du ministère de mieux satisfaire les usagers des préfectures et d’améliorer les conditions d’exercice des missions des personnels. La totalité des préfectures s’est ainsi engagée dans ces démarches, qui résument l’ambition du ministère : améliorer le standard de qualité des prestations des préfectures, dans la durée et non uniquement à court terme, sur l’ensemble du territoire national et non uniquement dans quelques sites emblématiques, en matière d’accueil comme de processus métiers, en s’adaptant aux situations locales. Cette priorité, intégratrice de toutes les autres, continuera d’être le chantier majeur de l’année 2012. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -403,7 +391,6 @@ La profonde refonte engagée en 2009 et 2010 en matière de délivrance des titr
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Administration territoriale Programme n° 307 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -454,7 +441,6 @@ La profonde refonte engagée en 2009 et 2010 en matière de délivrance des titr
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 307 Administration territoriale 21 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -499,7 +485,6 @@ Consommations sur le titre 1 : -69 016
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Administration territoriale Programme n° 307 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -519,7 +504,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 307 Administration territoriale 23 -->
 
 <!-- tableau id=p023-t236 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -561,7 +545,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Administration territoriale Programme n° 307 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -604,7 +587,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 307 Administration territoriale 25 -->
 
 <!-- tableau id=p025-t137 pages=25 -->
 - **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -709,7 +691,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Administration territoriale Programme n° 307 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p026-t733 pages=26-27 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -722,7 +703,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 307 Administration territoriale 27 -->
 
 <!-- tableau id=p027-t218 pages=27 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -733,7 +713,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Administration territoriale Programme n° 307 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -763,7 +742,6 @@ Action n°04 (27,10 %)
 Action n°05 (7,27 %)
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 307 Administration territoriale 29 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -780,7 +758,6 @@ ACTION n° 04 : Pilotage territorial des politiques gouvernementales
 ACTION n° 05 : Animation du réseau, soutien au service des préfectures et gestion des Hauts-Commissariats et représentations de l’Etat à l’Outre-mer
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -823,7 +800,6 @@ Sont comptabilisés au numérateur les établissements recevant du public (ERP) 
 Seules les visites périodiques de la commission de sécurité définies à l’article GE 4 de l’arrêté du 25 juin 1980 modifié relatif au règlement de sécurité contre les risques d’incendie et de panique dans les ERP sont prises en compte. Cet indicateur est renseigné annuellement. * Les chiffres communiqués ne prennent pas en compte Paris et les collectivités d’outre-mer. A Paris, la sécurité préventive contre les risques d’incendie et de panique dans les établissements recevant du public relève de la compétence du préfet de police ;or les crédits de la préfecture de police ne sont pas dans le périmètre du programme Administration territoriale Dans les collectivités d’outre-mer, la sécurité préventive ne relève pas de la compétence de l’État mais des instances locales.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 307 Administration territoriale 31 -->
 
 ### INDICATEUR 1.3 : Taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI
 
@@ -866,7 +842,6 @@ L’objectif étant ici très ambitieux, le résultat global est impacté par le
 Enfin, le résultat atteint en matière d’exercices de sécurité civile réalisés dans les délais réglementaires pour les sites soumis à PPI (84,2 % contre 80 % attendus dans le PAP 2011) démontre le déploiement avancé des mesures de sécurité et de leur mise à l’épreuve.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### OBJECTIF n° 2 : Améliorer les conditions de délivrance de titres fiables et l’efficience des services de délivrance de titres
 
@@ -918,7 +893,6 @@ S’agissant de la lutte contre la fraude, les résultats obtenus sont supérieu
 L’indicateur n°2.1 ne souligne plus seulement le nombre élevé de contrôles effectués sur les demandes de titres susceptibles d’être frauduleuses, mais également l’efficacité de ceux-ci à les contrer.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 307 Administration territoriale 33 -->
 
 Les titres les plus récemment sécurisés (passeports biométriques et certificats d’immatriculation) sont toujours ceux qui font l’objet de moins de détections. A l’inverse, le permis de conduire, en cours de sécurisation, fait l’objet de nombreuses tentatives de fraudes. La sécurisation réduit les tentatives frauduleuses : l’extension de la sécurisation à de nouveaux titres réduit en conséquence les probables effets reports de fraudes entre les titres et entre les modes opératoires des fraudeurs.
 
@@ -957,7 +931,6 @@ Mode de calcul : sont comptabilisés les actes relevant des domaines de l’inte
 Seuls les actes contrôlés sur le fond et sur la forme sont pris en compte. Cet indicateur, renseigné annuellement jusqu’en 2006 puis trimestriellement à partir de 2007, ne concerne que le contrôle de légalité « stricto sensu » exercé par le préfet (non le contrôle budgétaire).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### INDICATEUR 3.2 : Taux d’actes retirés ou réformés après une intervention de la préfecture
 
@@ -1000,12 +973,10 @@ Cet indicateur mesure la part des actes des collectivités territoriales reçus 
 Ce sont 5 330 610 actes qui ont été adressés en 2011 aux services des préfectures, soit 125 000 environ de plus qu’en 2010 (+2 %). Ils ont donné lieu à 74 080 lettres d’observations qui ont abouti à ce que 39 865 actes soient retirés ou réformés. Sont compris dans ces lettres d’observations 32 226 recours gracieux représentant 0,6 % des actes reçus. Enfin, 549 déférés ont reçu une suite favorable de la part des juridictions (avec une forte amplitude de la répartition par département). Indicateur 3.1 Sur les 5 330 610 actes reçus, 1 323 835 ont fait l’objet d’un contrôle, soit 24,83 %. 92 % des actes prioritaires ont été, en moyenne, contrôlés en 2011 par les préfectures. Le résultat obtenu démontre une légère hausse par rapport à 2010 (près de 91 %). L’objectif reste d’atteindre un contrôle de la totalité des actes prioritaires. Indicateur 3.2 Le taux d’actes retirés ou réformés après une intervention de la préfecture s’établit à 59,5 % pour un objectif  actualisé en 2011 à 58 %, et une réalisation en 2010 à 53,66 %. Près de 70 % des préfectures obtiennent un taux de retrait supérieur à 50 % et 45 % ont déjà un taux supérieur à l’objectif fixé de 58 % s’agissant du contrôle de légalité.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 307 Administration territoriale 35 -->
 
 L'évolution de ce taux dépend du niveau d’exigence de la préfecture dans le cadre de son contrôle, de la méthodologie de décompte de ses observations et de l’importance qu’accordent à ces observations les collectivités concernées. En outre, la mise en place de cet indicateur a trouvé sa justification dans la recherche d’évaluation de la fonction conseil assurée par les préfectures. Or, comme indiqué précédemment, le caractère divers de l’interprétation, par les préfectures, des interventions entrant dans le champ de l’indicateur « actes retirés ou réformés… » fragilise sa fiabilité et sa pertinence. C’est pourquoi, un nouvel indicateur relatif au conseil a été élaboré dans les indicateurs de performance des préfectures. Celui-ci entrera en application dès 2012 et cernera avec plus de précision la notion de conseil attendu des préfectures. S’agissant des actes budgétaires, les services préfectoraux ont reçu 448 171 documents budgétaires relevant du contrôle budgétaire prévu par les articles L. 1612-1 à L. 1612-20 du CGCT. La proportion des budgets votés en déséquilibre diminue en 2011 de 4 %, après l’augmentation de 8,4 % constatée en 2010. En revanche, les comptes administratifs présentant un déficit réel progressent de 29 %, après une hausse de 3,5 % entre 2009 et 2010. Cette augmentation est concentrée sur une quinzaine de départements plus exposés à la conjoncture économique et dans lesquels les collectivités ont enregistré des recettes moins importantes et des dépenses parfois plus élevées du fait de la crise économique et financière ou dans lesquels certaines collectivités connaissent des difficultés financières structurelles. Ces résultats doivent être mis en regard avec le nombre de saisines des chambres régionales des comptes pour non-respect des règles d’équilibre réel des budgets. En effet, celui-ci est sur longue période en diminution (-7 % entre 1998 et 2011). Ainsi, le nombre de saisines de chambres régionales des comptes en 2011 se situe à un niveau semblable à celui de la proportion des budgets votés en déséquilibre (-6 %), après une forte augmentation en 2010 (+44 %) qui a également été constatée au niveau des comptes administratifs. Ainsi, s’agissant du nombre de saisines des chambres régionales des comptes pour un compte administratif en déficit, en diminution constante depuis 2001 (-35 % entre 2001 et 2011), on note une progression des saisines de +1 % en 2011, après une hausse de 19,5 % entre 2009 et 2010, qui restent toutefois limitées au regard du nombre de collectivités et établissements publics locaux (115). S’agissant de l’inscription des dépenses obligatoires, leur nombre a été en diminution constante entre 2004 et 2010, puisqu’elles ont été divisées par 2,4 sur cette période. Toutefois, comme ce fut le cas en 2007 avec la crise financière, le nombre d’inscription d’office a augmenté en 2011 (+22 %), après avoir fortement reculé entre 2009 et 2010 (-63,5 %). Cette évolution témoigne là encore des difficultés auxquelles sont confrontées certaines collectivités suite à la crise. Le nombre de saisine des chambres régionales des comptes a ainsi progressé en 2011, même s’il est 5 fois moins important qu’en 1998 (50 saisines contre 248). En outre, le nombre de budgets et de comptes administratifs non adoptés avant le terme légal est respectivement en diminution de 20 % et de 19 % par rapport à 2010. Enfin, le nombre d’actes budgétaires non conformes au regard du contrôle de légalité poursuit sa baisse : -2 % par rapport à 2009 et -40 % par rapport à 2007. On comptabilise 31 déférés préfectoraux aux tribunaux administratifs pour des documents budgétaires non conformes. Ces résultats attestent d’une part de la meilleure appropriation par les collectivités territoriales et les établissements publics locaux des normes budgétaires et comptables et d’autre part de la plus grande efficacité des services de l’État, notamment préfectoraux, en matière de conseil en amont de la transmission des documents budgétaires. Ainsi, le nombre d'actes budgétaires reformés en 2011 après une intervention des services préfectoraux (sous forme de lettres d'observations ayant ou non valeur de recours gracieux, d'entretiens téléphoniques ou autres) s’est élevé à 15 103, en baisse de 6 % par rapport à 2010. Indicateur 3.3 La dématérialisation des procédures de contrôle de légalité constitue un facteur de modernisation dans l’exercice de la mission de conseil et de contrôle que les préfectures exercent sur les collectivités locales. La poursuite du déploiement du programme ACTES, conduit par la direction générale des collectivités locales, est un levier majeur de ce processus.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Le résultat obtenu en 2011 pour cet indicateur (22 %) est supérieur à l’objectif fixé et actualisé (20 %). On constate globalement une progression sensible à la fois du nombre de collectivités raccordées et du nombre d’actes télétransmis. Le nombre de collectivités utilisant l’application ACTES à fin 2011 s’établit à 12 100. Pour mémoire, il était de 7 084 à fin 2009 et 10 580 en 2010. Parallèlement, le nombre d’actes télétransmis est passé de 598 163 en 2009 à 815 393 en 2010 pour atteindre 1 161 543 en 2011. Enfin, le projet Actes budgétaires de transmission dématérialisée et d’automatisation du contrôle des actes budgétaires des collectivités territoriales et des établissements publics locaux a été expérimenté dans 5 préfectures entre mars et juin 2011 avec la participation de 16 collectivités et établissements publics. Fort de la réussite de l’expérimentation, le projet Actes budgétaires est déployé au niveau national depuis le 1er janvier 2012 et l’indicateur du « taux d’actes télétransmis par ACTES » sera adapté pour le PAP 2013 pour prendre en compte les actes budgétaires télétransmis. OBJECTIF n° 4 : Améliorer la coordination des actions interministérielles
 
@@ -1032,7 +1003,6 @@ Le préfet, garant de la cohérence de l’action territoriale de l’État, ass
 - la réorganisation des services de l’État dans le département commence à produire ses effets : si les services de préfecture n’ont pas la compétence de l’instruction des dossiers, ils travaillent étroitement avec les directions départementales et autres services en charge de l’instruction afin de mieux mettre sous contrôle la totalité de la procédure;
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 307 Administration territoriale 37 -->
 
 - de nombreux dossiers loi sur l’eau ont été traités pour lesquels les délais sont beaucoup plus courts que pour les autres catégories d’installations classées ;
 
@@ -1061,7 +1031,6 @@ Cet indicateur mesure le nombre total de sites certifiés ou labellisés, quelle
 Trente neuf sites sont certifiés Qualipréf ou ISO ou labellisés Marianne fin 2011, contre trente sept en 2010. Si deux sites ont perdu leur label ou certificat, quatre préfectures ont été nouvellement certifiées Qualipref ou labellisées Marianne. La totalité des préfectures est désormais engagée dans une démarche qualité. L’année 2011 a été marquée par la très forte mobilisation des préfectures dans ce domaine : 50 départements se sont engagés sur le référentiel Marianne à travers l’accélérateur « amélioration de l’accueil des usagers » et plus de 70 préfectures sur le référentiel Qualipréf en parallèle de Marianne ou directement. Les premiers effets se sont déjà fait ressentir avec 3 préfectures (Lozère, Charente et la Direction des transports et de la protection des publics de la préfecture de police) certifiées en 2011. La préfecture des Vosges a été labellisée Marianne. La mise en œuvre effective de ces démarches demande toutefois un long travail participatif avec les équipes en charge de l’accueil et un suivi des indicateurs de qualité. Par conséquent, les résultats des engagements dans ces démarches ne sont pas immédiats. L’année 2012 devrait être plus significative car près d’une trentaine de préfectures attendent une certification ou labellisation avant la fin du 1er semestre 2012.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Le référentiel Qualipref, dont la dernière mise à jour date de 2008, a été adapté en 2011 et sera mis en œuvre au deuxième semestre 2012. Il intègre à présent les évolutions fixées par la directive nationale d’orientation, les démarches d’amélioration des processus engagées dans les préfectures, et assure une parfaite convergence avec les engagements en matière d’accueil du référentiel interministériel« Marianne » :
 
@@ -1074,7 +1043,6 @@ Le référentiel Qualipref, dont la dernière mise à jour date de 2008, a été
 - le passage d’une certification à une labellisation sur le modèle de « Marianne » afin de disposer de la pleine propriété du référentiel et de son contenu. L’amélioration de la qualité de service au sein du réseau préfectoral est soulignée au niveau interministériel et mise en valeur par les baromètres publics de la qualité de l’accueil des usagers réalisés par la DGME tous les semestres. L’amélioration continue de la qualité de l’accueil de ce réseau a été constatée depuis plusieurs éditions, et demeure une priorité forte pour le ministère.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1119,7 +1087,6 @@ Titre 2 : Par rapport au PLF (PAP 2011), la LFI intègre les amendements votés 
 - transfert de 3 ETP (amendement Sénat n° II-571) au titre de l’ajustement des transferts aux départements et aux régions des services et d’agents ayant opté pour l’intégration dans la fonction publique territoriale. Le montant total de ces transferts se monte à -276 761 €. S’agissant des ETPT, le plafond d’emplois a été minoré de 3 ETPT (amendement n° II-571 adopté au Sénat).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Hors titre 2 : Par rapport au PLF, la LFI intègre les amendements votés suivants :
 
@@ -1168,7 +1135,6 @@ SII) de certaines missions des ex-DDASS (gestion de l'hébergement des demandeur
 - 8,7 M€ en AE d’annulation (décret d’avance n° 2011-1695 du 30 novembre 2011).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 41 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -1215,7 +1181,6 @@ Titre 2 : La réserve de précaution s’est initialement montée en 2011 à 7,1
 - 5,65 M€ pour financer les besoins liés à la production de la carte nationale d’identité.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Hors titre 2 : La réserve de précaution initiale s’élevait à 15,24 M€ en AE et 13,94 M€ en CP (5 % des crédits votés + gel « fonds État exemplaire »). En gestion, elle a été affectée des mouvements suivants :
 
@@ -1255,7 +1220,6 @@ Le programme était doté en LFI 2011 d’un plafond d’emplois de 28 262 ETPT,
 - du transfert de certaines missions des ex-DDASS (gestion de l'hébergement des demandeurs d'asile, intégration des étrangers…) aux services de l'immigration et de l'intégration (SII) mis en place en préfectures (+20 ETPT). Il est à noter que l’ensemble de ces transferts en gestion concerne quasi exclusivement des postes de la catégorie d’emploi « Personnels administratifs ». La vacance annuelle constatée s’élève à 587 ETPT (dont 23 ETPT correspondant à des transferts tardifs). Cette vacance frictionnelle, résultant du calendrier de gestion des ressources humaines dans le cadre de l’organisation largement déconcentrée du programme (34 BOP en titre 2), a été accentuée en fin de gestion par les incertitudes sur l’octroi de ressources attendues (rattachements de fonds de concours et décrets de transfert précités).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 43 -->
 
 <!-- tableau id=p043-t113 pages=43 -->
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
@@ -1300,7 +1264,6 @@ La diminution des emplois observée en 2011 sur le programme est globalement con
 L’intégralité des emplois du programme « Administration territoriale » est rattachée aux services déconcentrés : préfectures, sous-préfectures, hauts-commissariats et représentations de l’État dans les COM. Les 908 ETPT recensés à la ligne « Services régionaux » correspondent aux effectifs, affectés, au sein des préfectures chefs-lieux de région (y compris l’Île-de-France), dans les secrétariats généraux pour les affaires régionales (SGAR) et dans les services zonaux de défense. Les autres agents des préfectures chefs-lieux de région, ainsi que les agents des préfectures de département autres que le chef-lieu de région et les agents des sous-préfectures sont inscrits sur la ligne « Services départementaux ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p044-t135 pages=44 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -1346,7 +1309,6 @@ La ventilation par action des ETPT inscrits au programme « Administration terri
 La catégorie « Autres » correspond aux crédits consommés en 2011 et retraités de l’exécution 2010 (fonds de concours, délégués du préfet, …).
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 45 -->
 
 <!-- tableau id=p045-t113 pages=45 -->
 | Catégorie d’emplois | Coûts d’entrée (1) Prévision | Réalisation | Coûts de sortie (1) Prévision | Réalisation |
@@ -1396,7 +1358,6 @@ Les mesures catégorielles 2011 se sont élevées à 13,58 M€ (coût chargé h
 - poursuivre la politique de revalorisation des régimes indemnitaires afin de garantir l’attractivité du ministère (avec notamment une enveloppe de 0,71 M€ pour les hauts-fonctionnaires).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### MESURES INDIVIDUELLES
 
@@ -1439,7 +1400,6 @@ En 2011, les dépenses de prestations sociales, majoritairement déterminées pa
 Les crédits d’action sociale (hors titre 2) au profit des agents relevant de l’administration territoriale sont portés par le programme 216 « Conduite et pilotage des politiques de l’intérieur ».
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 47 -->
 
 <!-- tableau id=p047-t170 pages=47 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1475,7 +1435,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1490,7 +1449,6 @@ Le montant des CP hors titre 2 consommés en 2011 est de 270,87 M€, dont 45,21
 - des opérations immobilières (24,2 M€) - la carte nationale d’identité (11,6 M€), - le programme national informatique (2 M€), - diverses opérations gérées par les BOP déconcentrés (7,7 M€) - le marché « Lean » (0,7 M€).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 49 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1523,7 +1481,6 @@ Les dépenses totales de l’action 1 (titres 3, 5 et 6) sont de 22,08 M€ en A
 - vers le programme 333 (total de 8,91 M€), - vers le programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » au titre des dépenses de fonctionnement de la DRIHL Île-de-France (direction régionale et interdépartementale de l’hébergement et du logement) (total 0,32 M€ - décret n° 2011-1205 du 29 septembre 2011). Sur les actions 1 à 4, la ventilation des transferts s’est faite en application des clés ANAPREF, les motifs de transferts portant sur des dépenses courantes de fonctionnement.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -1565,7 +1522,6 @@ Les mouvements de crédits de titre 6 sur l’action 1 sont principalement const
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 51 -->
 
 ### EFFECTIFS
 
@@ -1588,7 +1544,6 @@ Les dépenses totales de l’action 2 (titres 3, 5 et 6) sont de 93,26 M€ en A
 - vers le programme 333 (total de 8,91 M€), - vers le programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » au titre des dépenses de fonctionnement de la DRIHL Île-de-France (direction régionale et interdépartementale de l’hébergement et du logement) (total 0,32 M€ - décret n° 2011-1205 du 29 septembre 2011). Sur les actions 1 à 4, la ventilation des transferts s’est faite en application des clés ANAPREF, les motifs de transferts portant sur des dépenses courantes de fonctionnement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -1628,7 +1583,6 @@ Les mouvements de crédits de titre 6 sur l’action 2 sont principalement const
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 53 -->
 
 ### EFFECTIFS
 
@@ -1660,7 +1614,6 @@ Les dépenses de titre 3 de l’action 3 s’élèvent à 13,90 M€ en AE et en
 - 11,59 M€ en AE et 11,60 M€ en CP de dépenses indirectes : dépenses de fournitures, formation, action sociale, frais liés aux locaux (nettoyage, gardiennage…), etc.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p054-t150 pages=54 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1698,7 +1651,6 @@ Les mouvements de crédits de titre 6 sur l’action 3 sont principalement const
 L’action n° 4 « Pilotage territorial des politiques gouvernementales » concerne les activités de coordination exercées par les préfectures et les sous-préfectures. La ventilation opérée à partir de l’outil ANAPREF conduit à rattacher 7 432 ETPT à cette action, pour une prévision inscrite au PAP de 8 208 ETPT (et de 8 205 ETPT en LFI, compte tenu d’un amendement lié au transfert de compétences au profit des collectivités territoriales). La baisse des effectifs s’explique principalement par les effets de la réforme de l’administration territoriale de l’État (RéATE), ainsi que, plus marginalement, par des effets de reventilation des fonctions supports dans le modèle d’ANAPREF.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 55 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1731,7 +1683,6 @@ Les dépenses de titre 3 de l’action 4 s’élèvent à 49,41 M€ en AE et 48
 - 18,81 M€ en AE et 18,87 M€ en CP de dépenses indirectes : dépenses de fournitures, formation, action sociale, frais liés aux locaux (nettoyage, gardiennage…), etc.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p056-t150 pages=56 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1769,7 +1720,6 @@ Les mouvements de crédits de titre 6 sur l’action 4 sont principalement const
 L’action n° 5 « Animation du réseau, soutien au service des préfectures et gestion des hauts-commissariats et représentations de l’État à l’outre-mer » correspond au rattachement au programme 307 d’effectifs provenant de l’ex-ministère de l’outre-mer. La réalisation 2011 s’élève à 797 ETPT pour 816 ETPT prévus dans le PAP.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 57 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1809,7 +1759,6 @@ Les dépenses de titre 3 de l’action 5 s’élèvent à 44,26 M€ en AE et 44
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Les dépenses de titre 5 de l’action 5 s’élèvent à 22,22 M€ en AE et 39,30 M€ en CP.
 
@@ -1864,7 +1813,6 @@ La dépense de la catégorie 64 (transferts aux autres collectivités) correspon
 Les dépenses en titre 7 exécutées sur l’action 5 correspondent à des erreurs d’imputation.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 307 Administration territoriale 59 -->
 
 ## OPÉRATEURS
 
@@ -1895,7 +1843,6 @@ Les montants de la subvention pour charge de service public figurant dans le tab
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2011 fait référence aux plafonds votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificative 2011.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Administration territoriale Programme n° 307 OPÉRATEURS PLR 2011 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1916,7 +1863,6 @@ L'ANTS a achevé son déploiement le 29 juin 2009, conformément au règlement e
 Il repose sur l'immatriculation à vie des véhicules, une série numérologique nationale, la centralisation de la production (à l'Imprimerie nationale) et sur l'expédition des certificats d'immatriculation directement au domicile de l'usager, ainsi que sur le partenariat avec les professions automobiles, dont les constructeurs français et étrangers. Il vise à simplifier les démarches des usagers et des professionnels par le développement des télétransmissions tout en sécurisant la production des titres et apporte une contribution significative à la sécurité routière par une meilleure traçabilité des véhicules. Entré en vigueur le 15 avril 2009 à l'égard des véhicules neufs, il a été étendu six mois plus tard, le 15 octobre 2009, aux véhicules d'occasion. Fin 2011, 22,3 millions de véhicules ont été immatriculés dans le SIV et 10 millions d’opérations d’immatriculations sont réalisées chaque année. 22 000 professionnels de l'automobile sont aujourd'hui habilités à immatriculer les véhicules, ce qui rend compte du niveau de confiance dont le système fait l'objet. Ainsi, depuis le début de l'année 2011, ce sont en moyenne près de 32 % des véhicules d'occasion et 92 % des véhicules neufs qui ont été immatriculés par les professionnels du commerce de l'automobile (constructeurs, garagistes…). Près de 50 % des immatriculations sont désormais effectuées par les professionnels.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 307 Administration territoriale 61 -->
 
 À l'instar des préfectures, les professionnels disposent d'une assistance de la part de l'ANTS, grâce à un centre d'appel accessible six jours sur sept (y compris le samedi), avec une large amplitude horaire, de 5h00 à 23h00. Son organisation a été revue pour améliorer sa disponibilité et son efficacité. Le nombre d’appels de professionnels est de 400 à 700 selon les jours, celui émanant des préfectures s’est stabilisé entre 200 et 300, et celui des particuliers se situe entre 1 000 et 1 500 par jour. Le portail Internet de l'Agence enregistre plus de 16 000 connexions par jour, dont plus de 1 000 émanant de professionnels. Il permet notamment aux usagers de s'informer du suivi de leurs demandes de certificat d'immatriculation. Le délai pour l'obtention du certificat définitif d'immatriculation est de trois jours en moyenne à partir de sa demande et jusqu'à sa mise à disposition au domicile de l'usager.
 
@@ -1941,7 +1887,6 @@ Card), la chaîne de confiance de l'application de saisie des cartes d'agent pub
 L’année 2011 a permis la mise en place complète des outils de pilotage opérationnels de l’ANTS en donnant une dimension stratégique à l’exercice de tutelle, conformément à la circulaire du premier ministre du 26 mars 2010 relative au pilotage stratégique des opérateurs de l’État. Ainsi le contrat de performance de l’établissement présenté au conseil d’administration en 2010 a été signé avec le ministère de l’intérieur le 19 juillet 2011, et une lettre de mission a été transmise au nouveau directeur de l’ANTS le 6 décembre 2011. Par ailleurs, la dimension stratégique de la tutelle est assurée par les rendez-vous stratégiques entre le ministère et l’opérateur organisés semestriellement. Ils permettent, au regard du contrat de performance et du contrat d’établissement, de mesurer les engagements financiers et les modalités de gouvernance. L'opérateur met en place des tableaux de bord annuels de suivi d'activité et des résultats. Cette approche sous forme de modèle économique a pour ambition de permettre la mise en place d’une comptabilité analytique destinée à établir le coût unitaire de production pour l’ANTS de chaque catégorie de titre sécurisé produit.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Administration territoriale Programme n° 307 OPÉRATEURS PLR 2011 -->
 
 Enfin, l’ANTS a débuté en 2011 la mise en œuvre des instructions interministérielles relatives à la rationalisation du fonctionnement des opérateurs :
 
@@ -1988,7 +1933,6 @@ mise en œuvre de la démarche de contrôle interne comptable et financier (CICF
 (1) voté
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 307 Administration territoriale 63 -->
 
 <!-- tableau id=p063-t131 pages=63 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2038,7 +1982,6 @@ mise en œuvre de la démarche de contrôle interne comptable et financier (CICF
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. Commentaires : Des vacances d’emplois sont constatées en fin d’année.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Administration territoriale Programme n° 307 ANALYSE DES COÛTS PLR 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2211,7 +2154,6 @@ MOYENS MUTUALISES DES ADMINISTRATIONS DECONCENTREES
 MOYENS MUTUALISES DES ADMINISTRATIONS DECONCENTREES
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 307 Administration territoriale 65 -->
 
 <!-- tableau id=p065-t147 pages=65 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -2248,7 +2190,6 @@ Modalités de déversement
 D’un point de vue méthodologique, les règles et conventions adoptées lors de la préparation du PAP 2011 ont été conservées. Le programme « Administration territoriale » bénéficie d’un déversement « interne » de crédits, depuis les crédits inscrits à l’action 5 « Animation du réseau, soutien au service des préfectures et gestion des Hauts-commissariats et représentations de l’État à l’Outre-mer » du présent programme vers les quatre autres actions de celui-ci. Ce déversement est réparti au prorata du nombre d’ETPT par action.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Administration territoriale Programme n° 307 ANALYSE DES COÛTS PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2291,7 +2232,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 - le reliquat des crédits de personnel de l’action 4 « Pilotage des ressources humaines » du programme « Conduite et pilotage des politiques de l’Intérieur » ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 307 Administration territoriale 67 -->
 
 - des crédits immobiliers et de fonctionnement inscrits à l’action 5 « Affaires financières et immobilières » répartis au prorata du nombre d’ETPT par action ;
 
@@ -2310,7 +2250,6 @@ Les résultats obtenus après déversements externes sont, pour l’ensemble du 
 - le transfert de crédits à hauteur de 1 M€ du programme 124 « Conduite et pilotage des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » vers le programme 307 au titre des moyens relatifs aux missions de gestion des demandeurs d’asile confiées aux préfectures suite à la création des services de l’immigration et de l’intégration (décret de transfert n° 2011-1343 du 24/10/2011). Il convient de préciser que le montant du déversement de crédits du programme 333 « Moyens mutualisés des administrations déconcentrées » est censé tenir compte d’un transfert de crédits du programme 307 vers le programme 333 à hauteur de 8,9 M€ au titre de la révision du calibrage des dotations du programme (décret de transfert n° 2011-1435 du 3/11/2011), résultant d’une sous-évaluation du transfert en LFI (68,7 M€). In fine, la participation financière du programme 307 s’élève à 77,6 M€. En outre, en cours de gestion 2011, le programme « Administration territoriale » a été à l’origine d’un transfert de crédits de 0,3 M€ vers le programme « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » (décret de transfert n° 2011-1205 du 27/09/2011). Il a été bénéficiaire d’un transfert de crédits de 0,1 M€ en provenance du programme 124 « Conduite et pilotage des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » (décret de transfert n° 2011-1884 du 14/12/2011). En accord avec les programmes concernés, ces transferts en cours de gestion n’ont pas fait l’objet de déversements en comptabilité d’analyse des coûts. Le montant du programme « Administration territoriale » en dépenses complètes s’établit à 2 048,1 M€ après prise en compte de l’ensemble des déversements et des transferts en cours de gestion 2011.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Administration territoriale Programme n° 307 ANALYSE DES COÛTS PLR 2011 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2345,7 +2284,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 307 Administration territoriale 69 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 
@@ -2356,7 +2294,6 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 # PROGRAMME 232
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2011 Vie politique, cultuelle et associative Programme n° 232 71 -->
 
 ### PROGRAMME 232
 
@@ -2376,7 +2313,6 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 <!-- /sommaire -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Vie politique, cultuelle et associative Programme n° 232 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2420,7 +2356,6 @@ Ainsi, avec ses particularités, le programme « Vie politique, cultuelle et ass
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 232 Vie politique, cultuelle et associative 73 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2471,7 +2406,6 @@ Ainsi, avec ses particularités, le programme « Vie politique, cultuelle et ass
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Vie politique, cultuelle et associative Programme n° 232 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2514,7 +2448,6 @@ Ainsi, avec ses particularités, le programme « Vie politique, cultuelle et ass
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 232 Vie politique, cultuelle et associative 75 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2534,7 +2467,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Vie politique, cultuelle et associative Programme n° 232 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p076-t236 pages=76 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2565,7 +2497,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 232 Vie politique, cultuelle et associative 77 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2612,7 +2543,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Vie politique, cultuelle et associative Programme n° 232 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2642,7 +2572,6 @@ Action n°04 (1,32 %)
 Action n°05 (0,09 %)
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 232 Vie politique, cultuelle et associative 79 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2673,7 +2602,6 @@ ACTION n° 04 : Cultes
 ACTION n° 05 : Vie associative et soutien
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Vie politique, cultuelle et associative Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2713,7 +2641,6 @@ Précautions d’interprétation : * La réalisation des indicateurs relatifs au
 Le coût des élections cantonales de 2011 ramené au nombre d’électeurs est moins élevé que la prévision effectuée au moment de l’élaboration du projet annuel de performances pour 2011. Ce bon résultat est en partie imputable au fait que le nombre de candidats présents au premier tour de scrutin (5 candidats en moyenne par canton) s’est révélé moins important que prévu (6 candidats par canton). Néanmoins, en termes de performance, il convient de souligner les efforts de maîtrise des coûts réalisés par les préfectures dans le cadre de l’organisation des travaux de mise sous pli de la propagande électorale. Ainsi, en dépit de l’augmentation du nombre d’électeurs entre 2004 et 2011, le coût total des opérations de mise sous pli a diminué de 0,3 M€ entre ces deux dates (en passant de 12,4 M€ en 2004 à 12,1 M€ en 2011).
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 232 Vie politique, cultuelle et associative 81 -->
 
 Le coût des élections sénatoriales de 2011 ramené au nombre d’électeurs est conforme aux prévisions effectuées au moment de l’élaboration du projet annuel de performances pour 2011. OBJECTIF n° 2 : Réduire les délais de publication au Journal Officiel des comptes des partis et groupements politiques
 
@@ -2750,14 +2677,12 @@ Source des données : ministère de l’intérieur, de l’outre-mer, des collec
 Commentaires : Les demandes d’approbation ministérielle de modifications apportées aux statuts d’établissements reconnus d’utilité publique, numériquement supérieures aux demandes de reconnaissance d’utilité publique, n’entrent pas dans le champ de l’indicateur de performance.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Vie politique, cultuelle et associative Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La reconnaissance d’utilité publique est accordée, par décret en Conseil d’État, à des associations qui satisfont à des critères définis par la loi de 1901 et à la doctrine administrative s’appuyant sur les avis du Conseil d’État. Le régime juridique des fondations reconnues d’utilité publique est précisé par la loi du 23 juillet 1987 modifiée relative au mécénat, ainsi que par la pratique administrative, qui s’inspire essentiellement des principes fixés par le Conseil d’État. Cette reconnaissance constitue, pour les organismes concernés, outre l’octroi d’un label, une reconnaissance de la capacité à bénéficier de libéralités et de dispositions fiscales avantageuses. Toute demande est soumise, à l’initiative du ministère de l’intérieur, à une phase d’instruction interministérielle puis à l’avis du Conseil d’État, avant signature du décret portant reconnaissance d’utilité publique et publication au Journal Officiel. L’importance de cet agrément et des décisions prises pour l’accorder suppose que soit maintenu un niveau élevé d’exigence en termes de qualité des organismes concernés. Cependant, la procédure ne doit pas apparaître dissuasive. C’est pourquoi il convient de l’accélérer en fixant à six mois maximum le délai d’instruction des demandes, comprenant la phase d’instruction propre au ministère de l’intérieur, la consultation interministérielle et celle du Conseil d’État. Ce délai est de nature à concilier l’exigence de qualité et le souci d’amélioration du service rendu par l’administration aux usagers. En 2011, la cible à atteindre par le bureau des associations consistait à traiter 90 % des dossiers de demande de reconnaissance d'utilité publique dans un délai inférieur à 6 mois. 46 dossiers, soit 96,5% des demandes, ont été traités dans les délais impartis. Malgré un nombre de demandes de reconnaissance d’utilité publique toujours croissant, le bureau des associations et fondations réussit ainsi à maintenir un taux de traitement des dossiers très satisfaisant.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 83 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2800,7 +2725,6 @@ Deux amendements votés dans le cadre des discussions de la loi de finances pour
 Un transfert de crédits de 1 M€ en AE et en CP a été effectué le 5 septembre 2011 vers le programme 151 « Français à l’étranger et affaires consulaires » du ministère des affaires étrangères et européennes afin de participer au financement de la plateforme de vote par Internet développée au profit des Français établis hors de France pour les élections législatives de 2012 (décret n° 2011-1052 du 5 septembre 2011).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### Décret d’avance
 
@@ -2843,7 +2767,6 @@ Les crédits mis en réserve en hors titre 2 sur le programme, pour un montant d
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 85 -->
 
 Précisions méthodologiques
 
@@ -2902,7 +2825,6 @@ En 2011, le programme 232 « Vie politique, cultuelle et associative » comporta
 Tous les ETPT du programme sont rattachés à l’activité de la Commission nationale des comptes de campagne et des financements politiques. En 2011, en complément de son activité de contrôle des comptes des partis et groupements politiques, cette autorité administrative indépendante a plus particulièrement été chargée de contrôler les comptes des candidats aux élections cantonales dans les cantons de plus de 9 000 habitants.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p086-t150 pages=86 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2943,7 +2865,6 @@ Le montant des crédits de titre 2 consommés sur le programme 232 dépend princ
 La méthode d’estimation du CAS pensions utilisée dans le cadre de la préparation de la loi de finances pour 2011 n’a pas permis d’estimer de façon fiable le CAS pensions du programme. C’est ce qui explique la différence constatée entre le montant du CAS estimé dans le PAP 2011 et la réalisation constatée. Une nouvelle méthode de calcul du CAS a donc été mise en place dans le cadre de la préparation du projet de loi de finances pour 2012.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 87 -->
 
 <!-- tableau id=p087-t150 pages=87 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -2963,7 +2884,6 @@ La méthode d’estimation du CAS pensions utilisée dans le cadre de la prépar
 Les données relatives au remboursement « domicile-travail » ne concernent que les agents permanents de la Commission nationale des comptes de campagne et des financements politiques. Les données relatives aux allocations pour perte d’emploi concernent les agents qui ont été recrutés sous contrat dans le cadre du contrôle des comptes de campagne des candidats aux élections cantonales.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3084,7 +3004,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^6]: 6 605 591
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 89 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3103,7 +3022,6 @@ Les restes à payer au 31 décembre 2011 (10,12 M€) correspondent :
 - pour 0,1 M€ aux AE engagées sur des opérations d’entretien et de sécurisation des bâtiments cultuels d’Alsace et de Moselle.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3138,7 +3056,6 @@ Le financement des partis politiques s’inscrit dans le cadre de la mise en œu
 Cette action ne compte pas d’effectifs, la masse salariale des agents concourant à l’organisation des élections en administration centrale et dans les préfectures étant regroupée sur le programme 216 « Conduite et pilotage des politiques de l’intérieur » et sur le programme 307 « Administration territoriale ». En 2011, 5,8 M€ de crédits de personnel ont été consommés sur cette action, soit 9,3 M€ de moins que ce qui avait été prévu dans le cadre de la loi de finances pour 2011. Cet écart important est principalement imputable à l’externalisation de plus en plus poussée des travaux de mise sous pli de la propagande électorale. Jusqu’au milieu des années 2000, les travaux de mise sous pli étaient principalement effectués en régie par des agents de préfecture, éventuellement assistés de personnels extérieurs à l’administration (dépenses de titre 2). Pour rationaliser les procédures et décharger en partie les bureaux des élections de l’organisation logistique de la mise sous pli, de plus en plus de préfets décident désormais d’externaliser ces travaux (dépenses hors titre 2). Cette tendance s’est confirmée à l’occasion des élections cantonales, puisque 44 préfectures ont décidé d’externaliser leur mise sous pli à des sociétés de routage ou à des communes.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 91 -->
 
 Ces choix de gestion ayant eu pour conséquence de diminuer les besoins des préfectures en crédits de titre 2, 8,8 M€ de crédits ont été annulés dans le cadre du décret d’avance n° 2011-1695 du 30 novembre 2011.
 
@@ -3181,7 +3098,6 @@ Les crédits de fonctionnement consommés en 2011 dans le cadre de l’organisat
 - les élections sénatoriales (1,4 M€ dépensés, contre 1,3 M€ prévus).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Ainsi les dépenses de fonctionnement relatives à l’organisation des élections en 2011, qui s’élèvent à 70,1 M€ en AE et 68,2 M€ en CP, se décomposent de la façon suivante : 1- Élections cantonales de 2011 = 62,3 M€ en AE et CP, dont :
 
@@ -3213,7 +3129,6 @@ La consommation de crédits d’investissement en matière d’organisation des 
 - 0,4 M€ en AE et 0,8 M€ en CP étaient prévus pour refondre l’application « Élections » dans la perspective de l’organisation des élections territoriales : cette refonte avait semblé nécessaire lorsqu’il était prévu d’élire les conseillers territoriaux au scrutin mixte (proportionnel et majoritaire). La décision d’élire les conseillers territoriaux au scrutin majoritaire à deux tours n’a finalement pas nécessité de nouveaux développements de cette application ;
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 93 -->
 
 - 2,6 M€ en AE et 0,1 M€ en CP, initialement destinés au développement d’une plateforme Internet de recueil des soutiens dans le cadre du référendum d’initiative partagée (RIP), n’ont pas été consommés. En effet, le projet de loi organique portant application de l’article 11 de la Constitution n’a été adopté en première lecture à l’Assemblée nationale qu’en janvier 2012 et ne devrait être approuvé définitivement qu’au cours du second semestre 2012.
 
@@ -3256,7 +3171,6 @@ Les crédits d’intervention consommés en 2011 pour l’organisation des élec
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Les crédits inscrits au profit de la Commission nationale des comptes de campagne et des financements politiques dans le projet de loi de finances initiale pour l’année 2011 sur le titre 3 s’élevaient à 1,9 M€ en AE et en CP. Après application de la mise en réserve de 5 % de la dotation initiale, 1,85 M€ en AE et en CP ont été mis à disposition de la commission en début de gestion. Conformément aux recommandations du ministre du budget, la CNCCFP a, en cours de gestion, trouvé de nouveaux locaux. Pour être en mesure de signer son nouveau bail, la CNCCFP a présenté une demande de crédits complémentaires destinée à couvrir en AE la tranche fixe de six ans de loyer et financer le coût des opérations de transfert de ses bureaux. Une dotation complémentaire de 7,35 M€ en AE et 0,6 M€ en CP a ainsi été accordée en cours de gestion à la commission. La dotation définitive 2011 sur le titre 3 s’est donc établie à 9,2 M€ en AE et 2,5 M€ en CP. La consommation des autorisations d’engagement a représenté 98,71 % de la dotation définitive de 2011, la CNCCFP n’ayant pu réaliser la totalité des travaux programmés avant le 31 décembre 2011. La consommation des crédits de paiement de 2,2 M€ représente 88,14 %. ACTION n° 04 : Cultes
 
@@ -3294,7 +3208,6 @@ En 2011, 0,6 M€ d’AE et 0,5 M€ de CP ont été consommés sur des opérati
 - 0,3 M€ en AE et 0,1 M€ en CP pour le Grand séminaire et l’Évêché de Metz.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 95 -->
 
 Comme les années passées, ces crédits ont été utilisés à plus de 80 % dans le cadre de travaux de mise en conformité et de sécurité des bâtiments, les crédits restants ayant permis de réaliser les travaux urgents rendus nécessaires par l’état vieillissant du patrimoine.
 
@@ -3333,7 +3246,6 @@ Les crédits d’intervention consommés en 2011 sur l’action « Cultes » cor
 Les dépenses de fonctionnement de l’action 5 ont été réalisées dans le cadre de la maintenance du répertoire national des associations (RNA), système d’information national contenant les données relatives à l’ensemble des associations déclarées dans les départements où s’appliquent les dispositions de la loi du 1er juillet 1901 et de son décret d’application. En outre, le développement de l’application « e-création », qui permet de déclarer la création d’une association en ligne, a nécessité des adaptations techniques du RNA. Ces développements, qui ont été réalisés pour la plupart en interne par la direction des systèmes d’information et de communication (DSIC), n’ont pas nécessité de dépenses d’investissement.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p096-t150 pages=96 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3357,7 +3269,6 @@ L’année 2011 a été marquée par le développement de l’application « e-c
 Les dépenses d’intervention effectuées en 2011 sur l’action « Vie associative et soutien » correspondent à des subventions versées dans le cadre de la réserve parlementaire.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 232 Vie politique, cultuelle et associative 97 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3426,7 +3337,6 @@ L’INTÉRIEUR
 L’INTÉRIEUR
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Vie politique, cultuelle et associative Programme n° 232 ANALYSE DES COÛTS PLR 2011 -->
 
 <!-- tableau id=p098-t171 pages=98 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3465,7 +3375,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 Sur le total du programme, les écarts observés entre les dépenses directes exécutées et la prévision, et les écarts observés après ventilation interne, reflètent l’évolution des ressources budgétaires disponibles (mises en réserve effectuées, tant en titre 2 qu’en hors titre 2, mouvements de crédits ayant affecté les dotations des programmes en cours d’année). L’exécution globale du programme s’élève à 165,4 M€ en 2011 et affiche un écart de 10,5 % par rapport à la LFI, qui résulte notamment de moindres dépenses afférentes aux élections.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 232 Vie politique, cultuelle et associative 99 -->
 
 <!-- tableau id=p099-t156 pages=99 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -3508,7 +3417,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 Les résultats obtenus après déversements externes sont, pour l’ensemble du programme, conformes en proportion aux prévisions et reflètent globalement, comme indiqué dans les résultats après ventilation interne, l’évolution des ressources disponibles par rapport aux prévisions. Un transfert de crédits d’un montant significatif intervenu en cours de gestion 2011 a fait l’objet d’un traitement en comptabilité d’analyse des coûts : le transfert de crédits à hauteur de 1 M€ du programme « Vie politique, cultuelle et associative » vers le programme « Français à l’étranger et affaires consulaires » au titre de la participation au financement de l’application pour l’élection des députés des Français de l’étranger. Le montant du programme « Vie politique, cultuelle et associative » en dépenses complètes s’établit à 224,9 M€ après prise en compte de l’ensemble des déversements et du transfert en cours de gestion 2011.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Vie politique, cultuelle et associative Programme n° 232 ANALYSE DES COÛTS PLR 2011 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -3557,7 +3465,6 @@ Le coût complet du programme « Vie politique, cultuelle et associative » apr�
 # PROGRAMME 216
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2011 Conduite et pilotage des politiques de l’intérieur Programme n° 216 103 -->
 
 ### PROGRAMME 216
 
@@ -3577,7 +3484,6 @@ Le coût complet du programme « Vie politique, cultuelle et associative » apr�
 <!-- /sommaire -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques de l’intérieur Programme n° 216 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3616,7 +3522,6 @@ S’agissant de l’immobilier de l’administration centrale, les actions se so
 12e arrondissement parisien, qui doit accueillir divers services d’administration centrale actuellement localisés sur le secteur Nélaton / Grenelle (Paris 15e).
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 216 Conduite et pilotage des politiques de l’intérieur 105 -->
 
 ### La sécurisation et la continuité des systèmes d’information et de communication
 
@@ -3631,7 +3536,6 @@ Cette mission constitue le cœur de l’équilibre du programme CPPI, compte ten
 Dans le cadre de la politique d’optimisation de la fonction achat et de maîtrise des dépenses, et conformément aux objectifs de la réforme des achats de l’État, le responsable ministériel des achats (RMA) a élaboré son deuxième plan d’action achat en 2011, concernant des segments d’achats variés (copieurs de proximité, consommables informatiques, matériels informatiques, mobiliers). Le gain total pour l’année 2011, calculé selon la méthodologie du service des achats de l'État, est estimé à près de 49 M€ pour un objectif d’économie initial de 40 M€, tous programmes du ministère confondus. S’agissant de l’impératif d’efficience de la gestion des moyens de fonctionnement courant, le programme CPPI a poursuivi ses efforts de rationalisation, notamment dans le cadre du plan « État exemplaire ». A cet égard, les crédits mis en réserve en début d’année au titre de la mise en œuvre du « Fonds État exemplaire » ont été restitués intégralement et augmentés d’un bonus, compte tenu des bonnes performances du ministère en matière environnementale.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques de l’intérieur Programme n° 216 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3652,7 +3556,6 @@ Dans le cadre de la politique d’optimisation de la fonction achat et de maîtr
 ### INDICATEUR 3.3 Efficience immobilière
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2011 Conduite et pilotage des politiques de l’intérieur CRÉDITS DU PROGRAMME Programme n° 216 107 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3707,7 +3610,6 @@ Dans le cadre de la politique d’optimisation de la fonction achat et de maîtr
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques de l’intérieur Programme n° 216 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3754,7 +3656,6 @@ Dans le cadre de la politique d’optimisation de la fonction achat et de maîtr
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2011 Conduite et pilotage des politiques de l’intérieur CRÉDITS DU PROGRAMME Programme n° 216 109 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3775,7 +3676,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques de l’intérieur Programme n° 216 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p110-t236 pages=110 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3818,7 +3718,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2011 Conduite et pilotage des politiques de l’intérieur CRÉDITS DU PROGRAMME Programme n° 216 111 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3886,7 +3785,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques de l’intérieur Programme n° 216 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p112-t446 pages=112 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -3907,7 +3805,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 216 Conduite et pilotage des politiques de l’intérieur 113 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3940,7 +3837,6 @@ Action n°05 (39,30 %)
 Action n°06 (15,87 %)
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques de l’intérieur Programme n° 216 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3959,7 +3855,6 @@ ACTION n° 05 : Affaires financières et immobilières
 ACTION n° 06 : Conseil juridique et traitement du contentieux
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 216 Conduite et pilotage des politiques de l’intérieur 115 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4002,7 +3897,6 @@ Source des données : MIOMCTI / DRH / SDRF / Bureau des formations (SG, PN, GN, 
 Mode de calcul : (nombre de personnes ayant été affectées sur un nouveau poste dans l’année et ayant participé au moins à une action de formation au titre de la prise de poste / nombre total de personnes ayant été affectées sur un nouveau poste dans l’année)*100
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4043,7 +3937,6 @@ Complété des unités déductibles liées aux dépenses faites dans l’année 
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 216 Conduite et pilotage des politiques de l’intérieur 117 -->
 
 Commentaires techniques
 
@@ -4074,7 +3967,6 @@ Source des données : MIOMCTI / DSIC / SDES / BCPG Mode de calcul : l’indispon
 Commentaires techniques
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 3.3.3 : Taux de livraisons ne dépassant pas le budget prévu (en montant) Source des données : MIOMCTI / DEPAFI /SDAI (BAIAT, BAIPN, BAIAC, BAIGN). Mode de calcul : montant des livraisons respectant le budget initialement prévu / montant total des livraisons effectuées dans l’année. Ratios d’occupation et du coût du parc Les indicateurs et ratios immobiliers retenus au niveau interministériel sont répartis en 3 catégories : indicateurs de surface, d’occupation et d’entretien. La distinction entre crédits d’entretien courant (responsabilité de l’occupant) et crédits d’entretien lourd (responsabilité du propriétaire) est opérée sur la base de la convention d’occupation, ou à défaut, de l’annexe 1 de la charte de gestion du programme 309. Le périmètre immobilier couvert par ces ratios inclut les services de l’administration centrale et des services déconcentrés (gendarmerie nationale incluse et hors secrétariat général à l’immigration et à l’intégration). Certaines remarques incluses dans le rapport du CIAP de janvier 2011, concernant les surfaces hors œuvre nette (SHON) et surfaces utiles brutes (SUB) inscrites dans le périmètre de calcul des indicateurs interministériels immobiliers pour la gendarmerie nationale du PAP 2011, ont été prises en compte. En effet, les surfaces intégrées dans le calcul du ratio SUB/SHON pour le programme 152 « gendarmerie nationale », correspondent désormais au périmètre des locaux de services et techniques (activités/bureaux) et n’intègrent plus les logements de la gendarmerie nationale, ces données étant homogènes avec celles des autres programmes. Les données d’ETPT résultent de l’agrégation des effectifs-résidents communiqués par chaque bureau de la sous–direction des affaires immobilières (SDAI) de la direction de l’évaluation de la performance, et des affaires financières et immobilières (DEPAFI) et du service immobilier de la sécurité civile. Les surfaces prises en compte proviennent des bases de données ministérielles spécifiques. Les données financières sont issues des applications comptables et retraitées afin d’exclure les périmètres non concernés par le ratio. 3.3.4 Ratio SUB / SHON Source des données : MIOMCTI / DEPAFI / SDAI (BAIAT, BAIPN, BAIAC), DGGN / MPP et le service immobilier de la sécurité civile. Mode de calcul : somme des SUB (programmes 216, 307, 176, 152, 128 et 161) / somme des SHON (mêmes programmes) * 100 Dans les exercices précédents (PAP 2011 et RAP 2010), la SUB du programme  152 « gendarmerie nationale » correspondait à la SUB des locaux de service et techniques hors logement. La SHON du programme 152 incluait en revanche les logements, particularité propre à l’activité de la gendarmerie nationale. Pour le PAP 2012, le ratio SUB/SHON exclut les logements au numérateur et au dénominateur. La SHON des locaux de service et techniques (LST) est obtenue à partir d’une clé de répartition basée sur la part que représente la surface habitable (logements) dans la surface totale du parc immobilier de la gendarmerie nationale (LST et logements). 3.3.5 Effectif ETPT Source des données : MIOMCTI / DEPAFI / SDAI (BAIAT, BAIPN, BAIAC), DGGN / MPP et le service immobilier de la sécurité civile. Mode de calcul : somme des effectifs comptés en ETPT des programmes 216, 307, 176, 152 et 161 (à noter : le programme 128 ne comporte aucun ETPT). 3.3.6 Ratio SUN / Poste de travail Source des données : MIOMCTI / DEPAFI / SDAI (BAIAT, BAIPN, BAIAC), DGGN / MPP et le service immobilier de la sécurité civile. Mode de calcul : somme des SUN (programmes 216, 307, 176, 152, 128 et 161) / ETPT (mêmes programmes). Les restitutions disponibles ne permettent pas de réaliser une sélection fine des données à analyser en ce qui concerne :
 
@@ -4083,7 +3975,6 @@ Commentaires techniques
 - les postes de travail, notamment ceux relevant de l’opérationnel, une forte proportion des agents du ministère ayant une activité de voie publique. La valeur utilisée pour le calcul du ratio est donc celle de la somme des ETPT des programmes concernés. Le niveau de l’indicateur, mentionné à titre documentaire, est donc à considérer au regard de ces remarques de méthode. 3.3.7 Ratio Entretien lourd / SUB Source des données : MIOMCTI / DEPAFI / SDAI (BAIAT, BAIPN, BAIAC), DGGN / MPP et le service immobilier de la sécurité civile. Mode de calcul : somme des coûts de l’entretien lourd (programmes 216, 307, 176, 152, 128 et 161) / somme des SUB (mêmes programmes hormis le 152, programme pour lequel la SUB prise en compte est la SUB domaniale).
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 216 Conduite et pilotage des politiques de l’intérieur 119 -->
 
 #### 3.3.8 Ratio Entretien courant / SUB
 
@@ -4098,7 +3989,6 @@ L’évolution à la hausse du ratio d’efficience de la gestion des ressources
 La baisse du nombre d’heures d’indisponibilité du réseau général de transport (RGT) en 2011 (12h51 contre 14h17 en 2010) provient de la convergence vertueuse de différents éléments : le changement de l’opérateur pour l’Outre mer, les évolutions visant à consolider les accès au RGT des préfectures et hôtels de police (projet Colibri) et l’augmentation du nombre de sites dégroupés qui a permis une diminution de la durée de dépannage. Le résultat en 2011 du nombre d’heures d’indisponibilité des applications (30h46) est positif puisqu’il est largement inférieur à la prévision initiale (44h). En effet, l’année 2011 a été soumise au basculement de plusieurs applications sur de nouvelles architectures (AGDREF, NSYS, RAMSES) ce qui laissait craindre une hausse d’heures d’indisponibilité plus importante que ce qu’elle n’a été en réalité.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Efficience immobilière 50% des opérations immobilières livrées en 2011 ont respecté les délais, soit 10 opérations sur 20. Parmi les 10 opérations livrées dans les délais, les 2 projets réalisés en utilisant les autorisations d'occupation temporaire (AOT) (la construction de la caserne de gendarmerie de Caen et la construction du siège de la DGGN à Issy–les-Moulineaux) ont été respectivement livrés 7 mois et 1 mois avant l'échéance initialement prévue. Concernant les 10 opérations livrées au-delà des 3 mois suivants la date de livraison initiale, le délai moyen de retard par opération s'élève à 10 mois. Ces retards s'expliquent essentiellement par :
 
@@ -4199,7 +4089,6 @@ Travaux de désamiantage Travaux en site occupé
 70 % des opérations livrées en 2011 respectent leur budget initial, soit 14 opérations sur 20. Le résultat est légèrement inférieur (-6 points) à la prévision actualisée qui figure dans le PAP 2012 (76 %) mais supérieur à la réalisation 2010 (62 %). Parmi les 14 opérations livrées en respectant le budget, l'AOT d'Issy-les-Moulineaux a représenté un enjeu financier majeur (158,1 M€). Cette opération représente à elle seule 42 % du coût total des opérations livrées en 2011. 6 opérations ont été livrées en dépassant le budget initial, ce qui a engendré un surcoût total de 7,2 M€. Pour plus d'un tiers d'entre elles, l'origine des surcoûts est liée à des modifications de programme en cours de travaux. Ces modifications représentent un surcoût de 1,07 M€ soit 15 % du surcoût global des livraisons 2011.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 216 Conduite et pilotage des politiques de l’intérieur 121 -->
 
 Les dépassements de budget des 4 autres opérations sont dus à des travaux de désamiantage, aux intempéries, à des révisions de prix et à la prise en charge tardive du mobilier (Graphique 3).
 
@@ -4300,12 +4189,10 @@ Travaux de désamiantage
 [^10]: 10 %
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Dans le PAP 2011, la surface hors œuvre nette (SHON) de la gendarmerie nationale incluait les surfaces relatives aux logements et la surface utile brute (SUB) était limitée à la surface domaniale (les locations étaient hors périmètre). Pour le PAP 2012 et dans le RAP 2011, la surface utile brute (SUB) est augmentée du périmètre des surfaces louées (complémentaire au périmètre des surfaces domaniales) et la surface hors œuvre nette (SHON) de la gendarmerie nationale est déterminée hors logement. Ces évolutions expliquent l’augmentation de 20 points du ratio SUB/SHON en 2011 (73 %) par rapport à la prévision initiale du PAP 2011 (53 %). Le ratio m² SUN par ETPT reste stable entre 2010 et 2011 (8,47 agents/m² contre 8,60 en 2010) et est conforme à la prévision du PAP 2011 (8,48 agents /m²). En 2011, les ratios du coût de l’entretien lourd / SUB (7,53 €/m²) et du coût de l’entretien courant / SUB (14,36 €/m²) sont respectivement en baisse de 42 % et de 32 % par rapport à la prévision du PAP 2011 et en baisse de 27 % et de 0,8 % par rapport à la prévision actualisée du PAP 2012. Ces écarts s’expliquent par une contrainte budgétaire accrue sur la période 2011-2013 et par la prise en compte d’un nouveau périmètre de définition de l’entretien courant (périmètre redéfini au vu des nouveaux référentiels budgétaires et comptables issus de Chorus et au regard de l’annexe 1 de la charte de gestion du programme 309). Enfin, le coût des travaux structurants en 2011 à hauteur de 25,8 M€ est supérieur aux prévisions 2011. La lecture de cet indicateur doit toutefois être nuancée du fait de l’indisponibilité de données relatives à la gendarmerie nationale pour 2011.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 123 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4352,7 +4239,6 @@ Les arrêtés de reports de crédits de 2010 sur 2011 ont ouvert 39,77 M€ en A
 Le décret n° 2011-1736 du 2 décembre 2011 a transféré 0,42 M€ en AE et en CP de crédits HT2 vers le programme 165 « Conseil d’État et autres juridictions administratives » au titre de la participation du ministère de l’intérieur, de l’outre-mer, des collectivités territoriales et de l’immigration à l’augmentation des moyens de fonctionnement de la Cour nationale du droit d’asile, supportés par le Conseil d’État, pour lui permettre d’atteindre les objectifs de réduction de délai de jugement que lui a assignés le Gouvernement.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Décret d’avance 11,5 M€ en AE/CP de crédits HT2 ont été ouverts par le décret d’avance n° 2011-1695 du 30 novembre 2011 au profit de l’action 6 pour le financement des dépenses de contentieux.
 
@@ -4383,7 +4269,6 @@ Les fonds de concours et attributions de produits perçus sur le programme 216 c
 Les crédits mis en réserve ont été entièrement dégelés au cours de la gestion 2011 (pour le titre 2 : 1,64 M€ ; pour le hors titre 2 : 18,24 M€ en AE et 13,87 M€ en CP). 15,83 M€ en AE et 13,42 M€ en CP de crédits HT2 ont été mis à disposition de l’action 6 du programme 216, qui a également bénéficié de crédits provenant d’autres actions du programme à hauteur de 4 M€.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 125 -->
 
 <!-- tableau id=p125-t143 pages=125 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -4422,7 +4307,6 @@ Depuis 2010, la contribution versée au titre de la subvention d’équilibre au
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p126-t137 pages=126 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4462,7 +4346,6 @@ Le programme 216 a mené un effort de productivité plus fort que celui prévu e
 Les effectifs mentionnés dans la rubrique « services régionaux » correspondent aux agents affectés dans les services zonaux des systèmes d’information et de communication (SZSIC) et dans les secrétariats généraux pour l’administration de la police (SGAP) pour l’assistance immobilière. Les personnels des cultes sont positionnés sur la ligne « autres ».
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 127 -->
 
 <!-- tableau id=p127-t135 pages=127 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -4519,7 +4402,6 @@ Dans le tableau ci-dessus, la ligne « autres » comprend notamment les dépense
 (1) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### MESURES GÉNÉRALES
 
@@ -4554,7 +4436,6 @@ Les mesures catégorielles 2011 se sont élevées à 2,1 M€ (coût chargé hor
 - poursuivre la politique de revalorisation des régimes indemnitaires afin de garantir l’attractivité du ministère.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 129 -->
 
 ### MESURES INDIVIDUELLES
 
@@ -4605,7 +4486,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 L’écart entre le montant prévu et celui réalisé résulte de la comptabilisation de la subvention au CAS cultes sur un compte de catégorie 23 en réalisation pour un montant de 15,1 M€, alors que la prévision a été effectuée en catégorie 22 à hauteur de 15,8 M€. Ces dépenses ont été imputées sur la ligne « Autres ».
 
@@ -4626,7 +4506,6 @@ L’écart entre le montant prévu et celui réalisé résulte de la comptabilis
 L’action sociale, collective ou individuelle, vise à améliorer les conditions de vie des agents et de leurs familles, notamment dans les domaines de la restauration, du logement, de l’enfance et des loisirs, ainsi qu’à les aider à faire face à des situations difficiles. Concernant le programme 216, les crédits relevant du titre 3 sont consacrés à la restauration collective, aux séjours et aux actions locales au profit des agents et de leurs familles, au fonctionnement des réseaux des professionnels de soutien (médecine de prévention, service social et inspection santé, sécurité au travail), à l’insertion des personnes handicapées et aux actions d'information et de prévention. Des subventions sont également accordées aux opérateurs sociaux (associations et fondations) œuvrant pour le compte du ministère dans les différents domaines de l’action sociale. Les crédits de titre 5 sont essentiellement destinés à la mise aux normes d’hygiène et de sécurité des centres de vacances du ministère et aux divers travaux de rénovation concernant des espaces de restauration ou des crèches. Les effectifs concernés restent peu significatifs dans la mesure où ils intègrent des effectifs qui sont rémunérés sur d’autres programmes (comme par exemple le programme 176 « Police nationale »), des agents retraités, voire des enfants d’agents. Par ailleurs, pour certains types de dépenses, la notion d’effectif concerné reste difficile à évaluer. Ainsi, à titre d’exemple, les actions d’information et de prévention ainsi que celles conduites par les réseaux d’accompagnement du personnel (MDP, ISST, service social) bénéficient à tous les personnels du ministère quel que soit leur programme de rattachement. La mise en place de ratios à partir de ces effectifs s’avère donc délicate et ne peut raisonnablement s’envisager sans rapprochement de l’ensemble des acteurs de l’action sociale (tous programmes confondus). Les crédits relevant de la rubrique « Famille, vacances » reprennent les actions locales menées à l’initiative des commissions locales d’action sociale. Les effectifs indiqués sont le nombre de bénéficiaires, qu’il s’agisse d’agents en activité, de leurs enfants ou de retraités. Les crédits identifiés pour le type de dépense « Prévention/secours » concernent les frais de fonctionnement des réseaux des professionnels de soutien. Les effectifs indiqués correspondent au nombre de personnes rencontrées par les professionnels de la médecine de prévention et du service social. La rubrique « Autres » reprend les crédits consacrés à l’insertion des personnes handicapées et aux actions d'information et de prévention qui concernent l’ensemble des agents du ministère et parfois les retraités (missions transversales).
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 131 -->
 
 ### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -4647,7 +4526,6 @@ L’action sociale, collective ou individuelle, vise à améliorer les condition
 Afin de mettre en œuvre le schéma pluriannuel de stratégie immobilière du ministère, la direction centrale du renseignement intérieur a été installé dans un immeuble situé sur la commune de Levallois-Perret dans les Hauts-de-Seine où avaient été préalablement regroupés plusieurs directions et services spécialisés. Cet immeuble a fait l’objet d’une procédure d’AOT-LOA engagée en 2006. Les crédits consacrés au financement de l’opération sont compris dans les crédits de fonctionnement.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -4768,7 +4646,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^426]: 426 632 523
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 133 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4795,7 +4672,6 @@ Levallois-Perret ;
 - 17,8 M€ au titre d’opérations relevant des systèmes d’information et de communication (SIC).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4846,7 +4722,6 @@ L’action 1 « État-major » comporte 432 ETPT : 3 ministres, 345 personnels a
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 135 -->
 
 Les dépenses de fonctionnement hors titre 2 de l’action 1 « État-major » couvrent les postes suivants :
 
@@ -4884,7 +4759,6 @@ L’action 2 « Expertise, audit, prévision, études » comprend les effectifs 
 En 2011, les dépenses hors titre 2 de l’action 2 « Expertise, audit, prévision, études » se sont élevées à 0,2 M€ en AE et 0,5 M€ en CP, soit 6,5 % de la dotation en AE ouverte en LFI et 18,3 % de la dotation en CP. Il est à noter que la consommation en AE a été minorée de 0,2 M€ suite à des retraits d’AE antérieures au cours de la gestion.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Ces dépenses ont couvert les postes suivants :
 
@@ -4912,7 +4786,6 @@ L’action 3 « Système d’information et de communication » regroupe l’ens
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 137 -->
 
 <!-- tableau id=p137-t150 pages=137 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4954,7 +4827,6 @@ Les dépenses ont concerné essentiellement la maintenance et le renouvellement 
 La part du maintien en condition opérationnelle des datacenters reste à un niveau élevé (17,7 M€ en AE et 19,2 M€ en CP) en raison de la montée en puissance de nouvelles applications et des exigences accrues de disponibilité et de secours des données.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Un plan de rationalisation des plateformes destiné à réduire ces coûts récurrents a été élaboré dans le cadre du nouveau schéma directeur des SIC et a commencé à être mis en œuvre en 2011 pour des investissements à hauteur de 2 M€ en AE/CP.
 
@@ -4993,7 +4865,6 @@ L’action 4 « Pilotage des ressources humaines » comporte 2 920 ETPT. Ces per
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 139 -->
 
 <!-- tableau id=p139-t150 pages=139 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5035,7 +4906,6 @@ Les dépenses de l’action 4 « Pilotage des ressources humaines » s’élève
 La consommation des crédits de formation, concours et promotion professionnelle apparaît en fin d’exercice légèrement inférieure à celle qui était envisagée initialement (5,6 M€ ouverts en LFI 2011). Toutefois, les volumes de formation prévus, aussi bien en formation que pour les actions de promotion professionnelle, ont été réalisés. En ce qui concerne les actions de formation, une redistribution des actions s’est faite au profit des formations déconcentrées conduites au niveau régional et départemental. L’accent a en effet été mis sur l’accompagnement de la réorganisation des préfectures avec notamment le déploiement du parcours individualisé de formation (PARIF) puis, en fin d’année, le lancement du plan national de formation (PNF). Dans le domaine de la promotion professionnelle, la mise en œuvre de la filière administrative unifiée a entraîné une augmentation des effectifs à préparer aux différents concours et examens professionnels. Cet effet a été amplifié par l’entrée en vigueur du nouvel espace statutaire (NES) pour le corps de catégorie B administratif qui a créé des examens professionnels nouveaux. Ces deux mesures conjuguées ont entraîné un afflux de candidats qui a dépassé les prévisions.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 A l’inverse, les inscriptions aux concours ont été inférieures aux attentes. Il faut sans doute y voir l’addition de plusieurs facteurs :
 
@@ -5075,7 +4945,6 @@ L'augmentation par rapport à 2010 confirme l'effort en matière de subvention d
 - 6,5 M€ en AE/CP au bénéfice des réseaux de professionnels de soutien, au titre des politiques médicales (5,4 M€ en AE/CP), sociale (0,9 M€ en AE/CP) et relative à la santé et la sécurité au travail (0,2 M€ en AE/CP). En matière de médecine de prévention, la hausse de la consommation des crédits reste fortement corrélée aux tarifs croissants des services de santé au travail (difficulté de recrutement de médecins de prévention). Il convient de souligner, par ailleurs, la prise en charge plus complète des risques par les professionnels de soutien du ministère qui explique la progression du nombre de visites médicales et examens complémentaires. En ce qui concerne le fonctionnement des réseaux, la réforme santé et sécurité au travail ainsi que la mise en œuvre des préconisations du plan « État exemplaire » et de la circulaire interministérielle du 2 juillet 2010 ont conduit au renouvellement d’une partie du parc de véhicules dédié à l'activité des ISST et du service social (dépenses imputées en titre 5) ;
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 141 -->
 
 - 0,3 M€ en AE/CP (1,4 M€ avec le FIPHFP) pour l’insertion des personnes handicapées. L'exécuté 2011 est conforme aux prévisions et en progression par rapport à 2010 (+0,4 M€) ;
 
@@ -5107,7 +4976,6 @@ Les effectifs de l’action 5 « Affaires financières et immobilières » sont 
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p142-t150 pages=142 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5136,7 +5004,6 @@ Les dépenses de l’action 5 « Affaires financières et immobilières » s’�
 - les charges de fonctionnement (fluides, entretien, aménagement, maintenance) : 17,7 M€ en AE et 14,7 M€ en CP, dont 14,5 M€ en AE et 12,1 M€ en CP pour les dépenses afférentes aux contrats de maintenance, fluides et nettoyage des locaux de l’administration centrale (un montant de 2,4 M€ d’AE a notamment été engagé fin 2011 auprès du prestataire du déménagement de l’ensemble des services occupant l’immeuble Nélaton vers l’immeuble Lumière). Les dépenses des petits travaux d'aménagement et d'entretien de titre 3 se sont élevées, en 2011, à 3,2 M€ en AE et 2,6 M€ en CP. S’agissant des investissements, les crédits ont permis la réalisation de travaux de mise en conformité (électrique, incendie, sécurité informatique) sur différents sites d’administration centrale. En matière de sécurité des biens et des personnes, les dépenses ont en particulier porté sur la création d’un poste de contrôle avancé au sein de l’immeuble de Levallois. Les travaux sont en voie d’achèvement. Au total, les dépenses d’investissement s’établissent pour 2011 à 1,4 M€ en AE et 0,5 M€ en CP (imputés sur les titres 3 et 5 en gestion). A ces montants, s’ajoutent les dépenses relatives aux remboursements des loyers (13,9 M€ en AE/CP) et du capital (3,1 M€ en CP) de la LOA de Villiers. Les dépenses d’intervention sont le résultat d’une erreur d’imputation comptable.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 143 -->
 
 <!-- tableau id=p143-t147 pages=143 -->
 - **Titre** : ACTION n° 06 : Conseil juridique et traitement du contentieux
@@ -5185,7 +5052,6 @@ Les dépenses de contentieux et de protection juridique imputées sur l’action
 Si l’on considère les dépenses hors du dispositif introduit par la LFR de 2011 et hors dotation CNI/passeports, on observe une hausse de 4,8 % par rapport à 2010.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Les principaux postes de dépenses sont les suivants :
 
@@ -5208,7 +5074,6 @@ Les principaux postes de dépenses sont les suivants :
 - les dépenses liées aux attroupements et rassemblements qui restent limitées, à 2,7 M€ : de nombreuses demandes sont encore en cours d’instruction suite aux derniers événements dans les départements d’outre-mer. L’évaluation de leur charge reste encore imprécise, la responsabilité de l’État ne pouvant être appréciée qu’au cas d’espèce, après instruction du dossier.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2011 Conduite et pilotage des politiques de l’intérieur ANALYSE DES COÛTS Programme n° 216 145 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5437,7 +5302,6 @@ EMPLOI OUTRE-MER
 EMPLOI OUTRE-MER
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et pilotage des politiques de l’intérieur Programme n° 216 ANALYSE DES COÛTS PLR 2011 -->
 
 <!-- tableau id=p146-t171 pages=146 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -5480,7 +5344,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 - et un provient des crédits immobiliers inscrits à l’action 5 « Affaires financières et immobilières » ventilés au prorata du nombre d’ETPT par action.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2011 Conduite et pilotage des politiques de l’intérieur ANALYSE DES COÛTS Programme n° 216 147 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5525,7 +5388,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 - et un déversement « externe » vers l’action 5 « Affaires financières et immobilières » de crédits inscrits au programme « Entretien des bâtiments de l’État » sans pondération.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et pilotage des politiques de l’intérieur Programme n° 216 ANALYSE DES COÛTS PLR 2011 -->
 
 Le programme « Conduite et pilotage des politiques de l’intérieur » est à l’origine de six déversements de crédits ventilés au prorata des ETPT par action vers plusieurs programmes : 1. un déversement de crédits relatifs aux systèmes d’information et de communication (SIC) inscrits à l’action 3 « Système d’information et de communication » et répartis :
 
@@ -5592,7 +5454,6 @@ Le programme « Conduite et pilotage des politiques de l’intérieur » est à 
 Les résultats obtenus après déversements externes sont, pour l’ensemble du programme, conformes en proportion aux prévisions et reflètent globalement, comme indiqué dans les résultats après ventilation interne, l’évolution des ressources disponibles par rapport aux prévisions.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2011 Conduite et pilotage des politiques de l’intérieur ANALYSE DES COÛTS Programme n° 216 149 -->
 
 Il convient d’indiquer qu’en cours de gestion 2011, le programme « Conduite et pilotage des politiques de l’intérieur » a été à l’origine d’un transfert de crédits de 0,4 M€ vers le programme 165 « Conseil d’État et autres juridictions administratives » (décret de transfert n° 2011-1736 du 2/12/2011). En accord avec le programme 165, ce transfert n’a pas fait l’objet d’un déversement en comptabilité d’analyse des coûts. Le montant du programme « Conduite et pilotage des politiques de l’intérieur » en dépenses complètes au titre de 2011 s’établit à 62,6 M€ après prise en compte de l’ensemble des déversements. COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -5633,7 +5494,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et pilotage des politiques de l’intérieur Programme n° 216 ANALYSE DES COÛTS PLR 2011 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 

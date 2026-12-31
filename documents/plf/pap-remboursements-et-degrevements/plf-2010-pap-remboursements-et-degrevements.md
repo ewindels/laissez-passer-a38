@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -72,7 +71,6 @@ Le projet annuel de performances qui regroupe : La présentation stratégique du
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements Mission 7 -->
 
 ### MISSION
 
@@ -81,7 +79,6 @@ Le projet annuel de performances qui regroupe : La présentation stratégique du
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Remboursements et dégrèvements Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -102,7 +99,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2010 RÉCAPITULATION DES CRÉDITS Mission Remboursements et dégrèvements 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -125,7 +121,6 @@ Récapitulation des crédits 8
 # PROGRAMME 200
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 11 -->
 
 ### PROGRAMME 200
 
@@ -142,7 +137,6 @@ Récapitulation des crédits 8
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -163,7 +157,6 @@ La stratégie du programme est de permettre aux usagers de bénéficier de leurs
 ### INDICATEUR 1.3 Taux de réclamations contentieuses en matière d’IR traitées dans le délai d’un mois
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) 13 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -196,7 +189,6 @@ La stratégie du programme est de permettre aux usagers de bénéficier de leurs
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -227,7 +219,6 @@ La stratégie du programme est de permettre aux usagers de bénéficier de leurs
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) 15 -->
 
 <!-- tableau id=p015-t237 pages=15 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -244,7 +235,6 @@ La stratégie du programme est de permettre aux usagers de bénéficier de leurs
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -268,7 +258,6 @@ Action n°12 (13,38%)
 Action n°13 (11,18%)
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 200 17 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -287,7 +276,6 @@ Le programme a pour finalité générale d’identifier spécifiquement les dép
 - les versements opérés en application de conventions fiscales particulières. Les intérêts moratoires versés à titre accessoire de ces opérations figurent également dans ce programme. Les dépenses énumérées ci-dessus peuvent dans un certain nombre de cas être des dépenses d’ordre (c’est-à-dire sans opération de décaissement réelle) ayant pour contrepartie des recettes pour ordre (remises, annulations, admissions en non valeur, dégrèvements n’ayant pas donné lieu à paiement préalable). Les objectifs de ce programme ne sont pas modifiés par la mise en place de la nouvelle nomenclature. Les administrations se donnent, dans le cadre de ce programme, des objectifs cohérents avec ceux figurant dans leur programme de rattachement principal, et tout particulièrement la recherche d’une plus grande efficience et une meilleure qualité de service. Cette démarche est axée sur la recherche de simplifications, la réorganisation des processus mais aussi sur le recours aux nouvelles technologies, vecteur privilégié d’une meilleure qualité de service au meilleur coût. Cette démarche générale se traduit ici par le choix d’objectifs visant à assurer que les demandes de remboursements sont instruites et les paiements effectués dans les meilleures conditions de délais. L’identification précise et complète des dégrèvements et remboursements constitue un objectif majeur du programme. La restructuration de l’architecture et la mise en œuvre planifiée des systèmes d’information futurs (Copernic et Chorus) devraient permettre à terme de renforcer encore la connaissance de l’origine des opérations comptabilisées.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -298,7 +286,6 @@ ACTION n° 12 : Remboursements et dégrèvements liées à des politiques publiq
 ACTION n° 13 : Remboursements et dégrèvements liés à la gestion des produits de l’Etat
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 200 19 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -309,7 +296,6 @@ ACTION n° 13 : Remboursements et dégrèvements liés à la gestion des produit
 Cette action regroupe les dépenses relevant de la mécanique de l’impôt, telles que les restitutions d’excédents de versement compte tenu de l’impôt dû. Il s’agit pour l’essentiel des excédents de versements d’Impôt sur les sociétés (IS) ou de remboursements de crédits de TVA. Ces remboursements représentent les trois quarts des dépenses exécutées en 2008. Remboursements de crédits de TVA Une entreprise redevable de la TVA collecte la TVA qu'elle facture auprès de ses clients, et peut déduire, sauf exception, la TVA supportée sur les achats nécessaires à son activité (par différence, c'est bien la valeur ajoutée produite par l'entreprise qui se trouve taxée). Une entreprise se trouve en situation de crédit pour une période d'affaires donnée lorsque sa TVA déductible excède sa TVA collectée. Celle-ci a alors la possibilité d'imputer ce crédit sur sa prochaine déclaration mensuelle de chiffre d'affaires, en l'incorporant à sa TVA déductible, ou d'en demander le remboursement immédiat. Sous cette dernière hypothèse, un crédit peut faire l'objet de remboursements selon une procédure dite «générale» (ouverte à toutes les entreprises) ou une procédure dite «spéciale exportateur» (réservée aux entreprises qui réalisent des exportations ou des livraisons intracommunautaires). À partir de 2009, avec la mise en place de la mesure de mensualisation, l'une comme l'autre procédure peuvent être employées à fréquence mensuelle (cette fréquence était trimestrielle, voire annuelle, jusqu'à fin 2008 pour la procédure générale). Les crédits de TVA représentent usuellement plus de 99 % des remboursements de TVA ordonnancés par la direction générale des finances publiques. Restitutions d’excédents de versement d’IS Conformément aux dispositions de l’article 1668 du CGI, les entreprises soumises à l’impôt sur les sociétés doivent verser des acomptes trimestriels d’impôt sur les sociétés. Le calendrier de versement des acomptes est fonction des dates de clôture de l’exercice. Le montant total des acomptes est égal à l’impôt sur les sociétés dû au titre de dernier exercice clos. Lorsqu’une entreprise estime que le montant des acomptes déjà versés au titre d’un exercice est égal ou supérieur à la cotisation totale d’IS due, elle peut se dispenser du versement de nouveaux acomptes ou moduler à la baisse le versement d’un acompte. Lorsque la liquidation de l’impôt sur les sociétés fait apparaître que les acomptes versés sont supérieurs à l’impôt dû, l’excédent est restitué (déduction faite des autres impôts directs dus par l’entreprise). Les entreprises peuvent demander la restitution par simple dépôt d’un relevé de solde. Cette demande peut intervenir dès le lendemain de la clôture de l’exercice. Le montant restitué des acomptes ne peut plus être imputé sur l’impôt sur les sociétés. La part d’IS restituée vient en diminution des recettes brutes collectées. La répartition entre l’impôt brut et les restitutions est fonction de la volatilité des résultats de l’entreprise et de ses choix de gestion (autolimitation…). Dans le cadre du plan de relance de l’économie, les entreprises bénéficient d’un remboursement accéléré de leurs excédents de versement qui pèsent sur les recettes nettes d’IS. Enfin, l’action retrace le coût du plafonnement des impositions directes (« bouclier fiscal ») dans la mesure où celui-ci correspond à un mode de détermination de la contribution totale maximale pouvant être mise à la charge d’un contribuable.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### ACTION n° 12 Remboursements et dégrèvements liées à des politiques publiques
 
@@ -326,7 +312,6 @@ Cette action concentre les remboursements et dégrèvements liés à des politiq
 - la loi n° 2008-1249 du 1er décembre 2008 généralisant le revenu de solidarité active et réformant les politiques d’insertion La deuxième sous-action porte sur les obligations fiscales restituées en matière d’IR et de contributions sociales (hors PPE) : il s’agit pour l’essentiel de crédits d’impôts alloués aux particuliers. Parmi les plus représentatifs figurent les dépenses en faveur du développement durable (article 200 quater du CGI), les dépenses d’équipements pour personnes âgées ou handicapées (article 200 quater A du CGI), les dépenses d’assurance contre les loyers impayés (article 200 nonies du CGI), les dépenses pour la garde des jeunes enfants (article 200 quater B), les dépenses supportées au titre des intérêts des prêts contractés pour l’acquisition de l’habitation principale (article 200 quaterdecies), les dépenses pour l’emploi d’un salarié à domicile (article 199 sexdecies), les crédits d’impôts accordés aux jeunes exerçant une activité salariée dans un métier connaissant des difficultés de recrutement (article 200 decies du CGI), les crédits d’impôts associés aux dividendes (articles 199 ter, 199 ter A et 200 septies du CGI) et également l’ensemble des crédits d’impôts bénéficiant aux entreprises (articles 244 quater B à 244 quater K du CGI) lorsque leur activité est imposée sous le régime des bénéfices industriels ou commerciaux ou sous le régime des bénéfices non-commerciaux et, à compter de 2008, les restitutions et remboursements afférents à la retenue à la source sur les revenus de capitaux mobiliers. En 2009, cette sous-action est marquée par la mesure du plan de relance d’allégement exceptionnel des 2/3 de l’impôt sur le revenu. A compter de 2010, le crédit d’impôt de remboursement de la taxe carbone aux ménages vient accroître les remboursements de près de 1,4 Md€, pour un coût total de 2,65 Md€. La troisième sous-action est consacrée aux obligations fiscales restituées au titre de l’impôt sur les sociétés (IS). Les dépenses retracées correspondent aux seuls remboursements effectués au titre de l’IS et correspondent à divers crédits d’impôts (crédit d’impôt recherche, crédit pour investissement en Corse, crédit d’impôt formation… cf. articles 220 sexies, 220 septies et 244 quater B à 244 quater K du CGI) ou au remboursement anticipé de créances nées du report en arrière de déficits (article 220 quinquies du CGI). La quatrième sous-action regroupe les restitutions effectuées au titre de la TIPP et autres produits recouvrés par la DGDDI ; s’agissant de la taxe intérieure sur les produits pétroliers (TIPP), les restitutions opérées par catégorie de bénéficiaires (taxis, commerçants, transporteurs, exploitants agricoles) et type de carburants. Les sous-actions 5, 6 et 7 correspondent respectivement aux remboursements effectués aux exploitants agricoles non assujettis à la TVA, aux produits des droits d’enregistrement, timbres et autres contributions indirectes et aux dégrèvements de la redevance audiovisuelle des particuliers et des exonérations induites par la création de la taxe carbone en faveur des transporteurs de marchandises, des transporteurs de marchandises et des agriculteurs. Les remboursements et dégrèvements liés à des politiques publiques correspondent à la partie restituée des dépenses fiscales. Il est impossible de rattacher, à proprement parler, un remboursement et dégrèvement à une dépense fiscale dans la mesure où il existe un ordre d’imputation des crédits d’impôts. La notion la plus pertinente pour évaluer le coût d’un dispositif est ainsi la notion de dépenses fiscales détaillée dans l’annexe « Dépenses fiscales » du Tome II du Voies et Moyens. Seule la notion de dépense fiscale permet de prendre en compte la totalité du coût d’une mesure relevant d’une politique publique, rendant compte à la fois de la partie imputée et restituée.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 200 21 -->
 
 Pour 2010 le coût total des dépenses fiscales est estimé à 74 788 millions d’euros. Hors plan de relance, ce montant s’élève à 72 199 millions d’euros. On dénombre 468 dépenses fiscales ayant un impact budgétaire en 2010 (à noter toutefois que ce montant comprend dix dépenses fiscales qui ont été supprimées par le législateur ou qu’il est proposé de supprimer dans le présent PLF, mais qui constituent toujours un coût pour les finances publiques sur l’année 2010). Le tableau ci-dessous présente les dépenses fiscales par impôt. (En millions d’euros)
 
@@ -411,7 +396,6 @@ Pour 2010 le coût total des dépenses fiscales est estimé à 74 788 millions d
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 <!-- tableau id=p022-t393 pages=22 -->
 | Ordre | Numéro de la mesure | Mesure | Chiffrage pour 2010 |
@@ -444,7 +428,6 @@ Cette action retrace désormais principalement les dégrèvements liés à la ge
 - en sous-action 1, les dégrèvements et annulations prononcés après le calcul de l’IR, afin de rétablir la réalité de l’impôt dû par les contribuables, sur initiative de l’administration ou à la suite de réclamations des contribuables. Ces opérations donnent lieu, selon les cas, à dépenses et recettes d’ordre ou à remboursements lorsque les contribuables ont déjà acquitté leur impôt.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 200 23 -->
 
 Ces opérations concernent également, le cas échéant, les dégrèvements de rôles émis au titre de la contribution sur les revenus locatifs ou des contributions sociales dans la mesure où les bases de ces prélèvements sont déclarées en même temps que l’impôt sur le revenu. Sont également retracés les versements au titre de l’accord frontalier avec la confédération helvétique du 11 avril 1986 et de l’avenant à la convention fiscale franco-marocaine signé le 18 août 1989.
 
@@ -459,7 +442,6 @@ Ces opérations concernent également, le cas échéant, les dégrèvements de r
 - la sous-action 6 regroupe les opérations de gestion diverses, telles que les dégrèvements prononcés au titre de la taxe sur les logements vacants, les restitutions au titre de l’écotaxe, tous les remboursements et rectifications de produits d’Etat encaissés les années antérieures au titre des administrations financières. Cette sous-action retrace également les opérations d’ordre : remises, annulations, admissions en non-valeur sur impôts d’Etat (non individualisées comptablement par impôt), et les opérations de même nature effectuées sur les produits divers (amendes, produits divers du budget général) ; remises de débets qui recouvrent les remises accordées par le ministre aux comptables des différentes administrations financières suite au non-recouvrement de recettes fiscales initialement attendues et pour lesquelles les comptables ne disposent plus d’aucune possibilité juridique de recouvrement ; d’autre part, les décharges de responsabilité et remises gracieuses accordées aux comptables du fait des opérations comptables pour lesquelles leur responsabilité a été engagée par le Ministre compétent ou par les juridictions financières.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -482,7 +464,6 @@ Précisions méthodologiques
 (1) un nouveau contrat de performance est en cours de définition pour la période 2009-2011. Les cibles seront actualisées sur la base de ce contrat. Précisions méthodologiques : Exprimé en jours, cet indicateur mesure l’ancienneté moyenne des demandes de remboursements de crédits de TVA ayant fait l’objet d’un remboursement (total ou partiel) dans un délai strictement supérieur à 30 jours. L’ancienneté s’entend ici comme le délai entre le dépôt de la demande par le contribuable et la date de mise en paiement de la décision initiale, augmenté d’un jour correspondant au délai d’envoi des fichiers vers la Banque de France. Sources des données : Les résultats de l’indicateur sont collectés à partir des applications informatiques de la DGFiP. Les sources sont les mêmes que celles servant au calcul de l’indicateur n°1 du présent programme.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 25 -->
 
 ### INDICATEUR 1.2 : Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours
 
@@ -513,7 +494,6 @@ Précisions méthodologiques
 (1)  un nouveau contrat de performance est en cours de définition pour la période 2009-2011. Les cibles seront actualisées sur la base de ce contrat. Précisions méthodologiques : Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contentieuses traitées dans le délai d’un mois. Il comprend au numérateur le nombre de réclamations contentieuses traitées dans le délai d’un mois et au dénominateur le nombre de réclamations traitées sur l’année. Sources des données : Les résultats de l’indicateur sont collectés à partir des applications informatiques de la DGFiP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -544,7 +524,6 @@ Précisions méthodologiques
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 27 -->
 
 <!-- tableau id=p027-t173 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -567,7 +546,6 @@ Précisions méthodologiques
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -594,7 +572,6 @@ Précisions méthodologiques
 Sous-Action n° 11-01: Impôt sur les sociétés A compter de 2010, les restitutions d’excédents d’IS sont comptabilisés dans l’action 11-01 au titre des remboursements liés à la mécanique de l’impôt. Les remboursements et restitutions au titre de l’impôt sur les sociétés correspondent à des transferts aux entreprises. Pour l’essentiel, cette action enregistre les restitutions d’excédents d’acomptes liés à la mécanique de l’impôt. Ainsi, si la liquidation de l’impôt fait apparaître un impôt dû inférieur au montant des acomptes déjà versés, cet excédent est restitué à l’entreprise. En effet, malgré la possibilité offerte aux entreprises de moduler à la baisse le versement de leurs acomptes lorsqu’elles estiment que les sommes déjà acquittées dépassent l’impôt final calculé sur la base estimée de leur résultat (autolimitation), des situations d’excédent apparaissent fréquemment, notamment en période de baisse des résultats fiscaux. Ainsi, du fait du mécanisme d’acomptes et de soldes, ces restitutions augmentent fortement en cas de baisse des bénéfices taxés ou en cas d’évolution non uniforme des bénéfices fiscaux, certaines sociétés versant un solde important en avril, et d’autres se trouvant en situation d’excédent de versement. De 2001 à 2003, les restitutions en matière d’IS ont été majorées du fait de la comptabilisation de dépenses pour ordre liées au transfert d’acomptes versés par les entreprises nouvellement gérées par la direction des grandes entreprises (DGE). En 2009, la consommation de crédits de cette action serait proche de 18,2 Md€, alors qu’elle était de 11,1 Md€ en 2008. Cette forte progression s’explique par la forte baisse du bénéfice fiscal constatée au titre de l’exercice 2008 (baisse estimée à –25%) à mettre en relation avec les premiers effets de la crise financière et économique. En 2010, les crédits de la présente action s’élèveraient à 13,4 Md€ ; ce repli étant à mettre en relation avec une prévision d’évolution du bénéfice fiscal moins défavorable (-3%).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 29 -->
 
 Sous action 11-02 : TVA A compter de 2010, les remboursements et dégrèvements de TVA sont retracés principalement dans l’action 11-02. La quasi totalité des restitutions de crédits de TVA est liée à la mécanique de l’impôt. Les remboursements de taxe sur la valeur ajoutée correspondent à des transferts aux entreprises. L’évolution des demandes de remboursement de taxe déposées par les entreprises au sein des services de la DGFiP est liée à celle de certains agrégats macroéconomiques : par exemple, l’accroissement des investissements et/ou des exportations conduit les entreprises à être davantage en situation de crédit. Des facteurs d’ordre comportemental viennent en outre moduler sensiblement le niveau de demandes déposées. Les contribuables peuvent en effet avoir un recours plus ou moins soutenu à la procédure d’achats en franchise de taxe ou une propension plus ou moins importante à demander le remboursement de leur crédit plutôt que de l’imputer sur leur débit futur. Le traitement par les services des demandes déposées se fait dans un souci d’efficacité, ce qui se traduit par un raccourcissement continu du délai moyen de remboursement. La progression du nombre annuel de demandes déposées témoigne d’ailleurs de la part croissante des entreprises qui demandent préférentiellement le remboursement de leurs crédits de TVA plutôt que de l’imputer sur la taxe collectée ultérieure : entre 2003 et 2008, ce nombre est passé de l’ordre de 860 000 à 1 050 000 de demandes déposées.
 
@@ -621,7 +598,6 @@ La mise en œuvre du plan de relance depuis le début 2009 s’est traduite par 
 [^2]: 2 003 2 004 2 005 2 006 2 007 2 008
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Cependant, les dépenses liées aux remboursements de crédits de TVA devraient être en retrait en 2010. Elles s’élèveraient à 45,1 Md€, soit un recul de 13,3% par rapport à la prévision pour 2009. Cette baisse est essentiellement due au reflux du coût du plan de relance (la mesure de mensualisation n’ayant qu’un coût budgétaire transitoire lors de sa mise en place) malgré une reprise modérée de l’activité en 2010.
 
@@ -652,12 +628,10 @@ Les années 2009 et 2010 devraient connaître une montée en charge du dispositi
 La prime pour l’emploi (PPE) correspond à des transferts aux ménages. En 2009, le nombre de bénéficiaires de la prime pour l’emploi est en baisse par rapport à 2008. Il devrait se situer aux alentours de 8,2 millions de foyers. La prime est versée dans près de 70% des cas à des personnes travaillant à temps plein. Le montant moyen de la prime, en augmentation depuis la création de la PPE, devrait subir un léger fléchissement et passer de plus de 500 € en 2008 à 480 € environ en 2009. Le montant global de la prime pour l’emploi sur le titre courant devrait atteindre 3,9 Md€ en 2009 et 3,2 Md€ en 2010. Le moindre coût de ce dispositif sur le titre courant est imputable à la non indexation des seuils prévus en 2009 et 2010 suite à la mise en place du RSA. Pour une partie, ce crédit d’impôt vient en déduction de l’impôt à payer par les redevables. Seule la part donnant lieu à un remboursement est comptabilisée budgétairement dans cette sous-action. Elle devrait s’élever au final à 3,4 Md€ en 2009 et 2,4 Md€ en 2010.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 31 -->
 
 (1) Résultats partiels du fait du décalage de la campagne impôt sur le revenu
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### Sous-action n° 12-02 : Impôt sur le revenu
 
@@ -678,7 +652,6 @@ Sont présentées dans cette sous-action les remboursements de créances au titr
 Cette sous-action regroupe les consommations de crédits liées à la TIPP (obligations fiscales restituées aux artisans taxis, commerçants, transporteurs, exploitants agricoles), dont la taxe sur les biocarburants. En 2009, le montant attendu des remboursements est de 1,1 Md€.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 33 -->
 
 En 2010, un dégrèvement supplémentaire de TIPP en faveur des transporteurs routiers de marchandises et de voyageurs en compensation de l'instauration de la contribution climat énergie (taxe carbone) porte le montant des remboursements à 1,4 Md€.
 
@@ -716,7 +689,6 @@ L’instauration de la contribution climat énergie génère des remboursements 
 Cette sous-action est évaluée à 2,2 Md€ en 2009 et 2,3 Md€ en 2010. Les admissions en non-valeur en constituent la majeure partie, bien que leur niveau ait reflué au cours des années précédentes pour se stabiliser autour de 1,1 Md€. Les remises et annulations de majorations sont également stables à 0,5 Md€. Pour 2010, le niveau des intérêts moratoires est évalué à 0,4 Md€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Les remboursements et rectifications de produits d’État encaissés par les administrations financières sont chiffrés en 2009 comme en 2010 à 0,3 Md€.
 
@@ -747,7 +719,6 @@ Cette sous-action regroupe des dégrèvements à destination des particuliers et
 Cette sous-action comptabilise, outre les dégrèvements de TVA, les versements effectués au titre de la convention bilatérale franco-monégasque du 18 mai 1963 (pour 0,2 Md€). Les dégrèvements liés à la TVA, quel que soit le réseau (DGFIP ou DGDDI) sont évalués à 0,4 Md€ en 2009 et 2010 (niveau stable au fil des années).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 35 -->
 
 ### Sous-action 13-05 Enregistrements, timbres et autres contributions
 
@@ -758,7 +729,6 @@ Les dégrèvements, remboursements et rectifications suite à erreur d’imputat
 # PROGRAMME 201
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 37 -->
 
 ### PROGRAMME 201
 
@@ -775,7 +745,6 @@ Les dégrèvements, remboursements et rectifications suite à erreur d’imputat
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -792,7 +761,6 @@ La stratégie du  programme est de permettre aux usagers de bénéficier de leur
 ### INDICATEUR 1.1 Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 201 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -811,7 +779,6 @@ La stratégie du  programme est de permettre aux usagers de bénéficier de leur
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -828,7 +795,6 @@ La stratégie du  programme est de permettre aux usagers de bénéficier de leur
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 201 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) 41 -->
 
 <!-- tableau id=p041-t237 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -841,7 +807,6 @@ La stratégie du  programme est de permettre aux usagers de bénéficier de leur
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -868,7 +833,6 @@ Action n°03 (19,90%)
 Action n°04 (3,17%)
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 201 43 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -887,7 +851,6 @@ Le programme vise à retracer les dépenses résultant de l’application des r�
 - sur la taxe d’habitation (action 3). La quatrième action retrace les dépenses liées aux admissions en non-valeur (ANV) prononcées sur l’ensemble de ces trois taxes, le mode actuel de comptabilisation ne permettant pas en effet de distinguer les ANV par impôt, tout en permettant en revanche d’établir une distinction comptable entre les ANV sur impôts d’État (identifiées au sein de l’action 3 du programme « remboursements et dégrèvements d’impôts d’État ») et les ANV sur impôts locaux. Le premier objectif de ce programme consiste à permettre progressivement l’identification précise et complète des dégrèvements concernés (avec en particulier la séparation des dégrèvements associés aux différentes mesures législatives particulières ou des opérations de dépenses pour ordre), grâce à la mise en œuvre des systèmes d’information futurs (programmes COPERNIC et CHORUS). Au-delà de cet objectif premier, les administrations concernées se donnent, dans le cadre de ce programme, des objectifs cohérents avec ceux figurant dans leur programme de rattachement principal, et tout particulièrement la recherche d’une plus grande efficience et d’une meilleure qualité de service. Cette démarche, déjà largement engagée, notamment avec la mise en œuvre des premiers contrats de performance dès 2000, se poursuivra durant les prochaines années. Elle est axée sur la recherche de simplifications, la réorganisation des processus mais aussi sur le recours aux nouvelles technologies, vecteur privilégié d’une meilleure qualité de service au meilleur coût. Cette démarche générale se traduit ici par le choix d’objectifs visant à assurer que les demandes de remboursements sont instruites et les paiements effectués dans les meilleures conditions de délais.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -900,7 +863,6 @@ ACTION n° 03 : Taxe d’habitation
 ACTION n° 04 : Admission en non valeur d’impôts locaux
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 201 45 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -925,7 +887,6 @@ L'action retrace les dégrèvements et crédits d'impôts effectués sur la taxe
 - le dégrèvement pour investissements nouveaux (article 1647 C quinquies du CGI - dégrèvement calculé sur rôle), Les entreprises qui disposent pour les besoins de leur activité professionnelle d'immobilisations éligibles à l'amortissement dégressif au moment de leur création ou de leur première acquisition, lorsque celle-ci est intervenue entre le 1er janvier 2004 et le 31 décembre 2005, sont dégrevées de la part de taxe professionnelle correspondant à la valeur locative des biens concernés. Le dégrèvement au titre des investissements nouveaux dans sa nouvelle forme s'applique aux immobilisations acquises à compter du 1er janvier 2006 ainsi qu'à celles créées ou acquises pendant l'année 2005 lorsqu'elles se rapportent à un établissement créé avant le 1er janvier 2005. A partir de 2007, le dégrèvement pour investissements nouveaux devient un dégrèvement dégressif sur 3 ans pour les seules immobilisations neuves. - le dégrèvement pour les investissements réalisés entre le 23 octobre 2008 et le 31 décembre 2009 (article 1647 C quinquies A du CGI)
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Afin de soutenir l'investissement, la cotisation de taxe professionnelle fait l'objet d'un dégrèvement pour la part relative aux équipements et biens mobiliers (EBM) ou aux biens assimilés acquis neufs ou créés entre le 23 octobre 2008 et le 31 décembre 2009. Le dégrèvement s'applique dès lors que la création ou l'acquisition à l'état neuf est intervenue entre ces dates, que les biens aient été créés ou acquis neufs par le redevable de la taxe professionnelle, quel que soit son sort ultérieur (location, crédit-bail, revente, etc). Ces nouvelles dispositions s'appliquent à compter de 2009. - le dégrèvement complémentaire pour les entreprises bénéficiant du plafonnement de leur cotisation de taxe professionnelle en fonction de leur valeur ajoutée (article 1647 B nonies du CGI) A compter des impositions établies au titre de 2009 et sur demande des contribuables, sont concernées les entreprises bénéficiant à la fois du plafonnement en fonction de la valeur ajoutée (article 1647 B sexies du CDG) et du dégrèvement permanent prévu à l'article 1647 C quinquies A du CGI. Les entreprises bénéficient de ce dégrèvement complémentaire chaque année, tant que les biens demeureront dans leur bases d'imposition, feront l'objet d'un amortissement ou d'un loyer et tant que leur taxe professionnelle sera plafonnée en fonction de la valeur ajoutée.
 
@@ -942,7 +903,6 @@ Cette action retrace les dégrèvements de taxes foncières. Pour le foncier bâ
 - Dégrèvements pour les jeunes agriculteurs (article 1647-00 bis du CGI) Tout jeune agriculteur installé depuis moins de six ans et bénéficiaire de la Dotation Jeune Agriculteur (DJA) ou des prêts Moyen Terme Spéciaux Jeunes Agriculteurs (MTS JA) bénéficie d’un dégrèvement sur les terres agricoles exploitées.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 201 47 -->
 
 Les jeunes agriculteurs installés depuis le 1er janvier 2001 qui ont souscrit un CTE (Contrat Territorial d’Exploitation) en bénéficient aussi. Le dégrèvement est accordé pendant les cinq années suivant celle de l’installation du jeune agriculteur, qu’il soit installé comme exploitant individuel ou en société. Le dégrèvement plafonné à 50 % peut être complété par décision des collectivités territoriales.
 
@@ -965,7 +925,6 @@ Cette action retrace les dégrèvements de taxe d’habitation (TH).
 - Le plafonnement de la taxe d’habitation en fonction du revenu (article 1414 A du CGI) Les contribuables autres que ceux mentionnés à l’article 1414 du CGI, dont les personnes percevant le RMI pour la dernière année en 2009 et celles bénéficiant du RSA en 2009, bénéficient d’un dégrèvement total de la fraction de leur cotisation au titre de leur habitation principale qui excède 3,44 % de leur revenu fiscal de référence, diminué d’un abattement dont le montant varie selon le nombre de parts de quotient familial. Les contribuables ayant un RFR compris entre 0 et les limites fixées au I de l’article 1414 A du CGI bénéficient d’un plafonnement total de taxe d’habitation. Celui-ci peut être réduit en application du mécanisme de gel des taux et/ou de gel des abattements. Afin de limiter les effets de seuil, il est institué à compter de 2009 un mécanisme complémentaire pour que la réduction du dégrèvement soit fonction du montant du revenu fiscal de référence. Il s’agit donc de minorer la réduction du dégrèvement afin de majorer le dégrèvement accordé in fine. Sont concernés les contribuables non soumis à l’ISF l’année précédant celle d’imposition, dont le revenu fiscal de référence de 2008, pour les impositions à la taxe d’habitation 2009, n’excède pas 23 133 € pour la première part de quotient familial, majoré de 5 405 € pour la première demi-part, et 4 253 € à compter de la deuxième demi-part supplémentaire.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Figurent également dans cette action les dégrèvements en matière de taxe d’habitation destinés à rectifier une erreur ou suite à une procédure contentieuse non directement liée à un des dispositifs énumérés ci-dessus. ACTION n° 04 Admission en non valeur d’impôts locaux
 
@@ -978,7 +937,6 @@ L’action retrace les dépenses consécutives aux constats d’irrecouvrabilit�
 - l’absence de gage du Trésor réalisable Le patrimoine constitue le gage que le Trésor public peut réaliser de manière forcée lorsque le redevable ne paie pas l’impôt. Ce patrimoine du redevable peut être constitué de biens immobiliers ou mobiliers et d’avoirs (comptes courants bancaires, valeurs mobilières). L’action de recouvrement forcé comporte donc une procédure d’identification des éléments patrimoniaux que le comptable saisit et fait vendre. Toutefois, le comptable peut être conduit à constater l’absence de biens réalisables (biens insaisissables par le fait de la loi, bien dont le produit de la vente ne couvrira pas, ou faiblement, le montant de l’impôt). Dans les deux cas, les comptables du Trésor enregistrent une opération dite « d’ordre » par laquelle ils constatent un apurement sans recouvrement de la créance fiscale et, en contrepartie, une dépense réelle du budget général venant compenser la recette fiscale préalablement comptabilisée. Cette action concerne les trois taxes locales (TP, TH, et TF), le mode actuel de comptabilisation ne permettant pas d’établir une distinction comptable, par impôt, au titre des admissions en non valeur prononcées sur les impôts locaux.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 201 49 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1001,7 +959,6 @@ Précisions méthodologiques
 Un nouveau contrat de performances est en cours de définition pour la période 2009-2011. Les cibles seront actualisées sur la base de ce contrat. Précisions méthodologiques : Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contentieuses, en matière de taxe d’habitation, traitées dans le délai d’un mois. Il comprend au numérateur le nombre de réclamations contentieuses traitées dans le délai d’un mois et au dénominateur le nombre de réclamations traitées sur l’année. Cet indicateur est hors effet du contentieux de la redevance audiovisuelle collectée sur les avis de taxe d’habitation à partir de 2005. Les résultats de l’indicateur sont collectés à partir des applications informatiques des services concernés.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1018,7 +975,6 @@ Un nouveau contrat de performances est en cours de définition pour la période 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 51 -->
 
 <!-- tableau id=p051-t173 pages=51 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1041,7 +997,6 @@ Un nouveau contrat de performances est en cours de définition pour la période 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1074,7 +1029,6 @@ Les dégrèvements de taxe professionnelle correspondent à des transferts aux c
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2010 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 53 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1108,7 +1062,6 @@ Les dégrèvements en matière de taxe foncière correspondent à des transferts
 Les dégrèvements au titre de la taxe d’habitation correspondent à des transferts aux collectivités locales. Avec la mise en place du RSA, la part des dégrèvements effectués pour les allocataires du RMI ne représente plus que 100 M€ environ en 2009 alors que pour 2010 il ne subsistera que les bénéficiaires des DOM (27M€ environ). Les dégrèvements liés au plafonnement de la taxe d’habitation par rapport au revenu constituent la part prépondérante, le coût devant atteindre 2 810 M€ en 2010. Le reste des dégrèvements (453 M€) correspond à des rectifications d’impositions effectuées postérieurement à l’émission initiale. Au total, les crédits de cette action sont évalués à 3,2 Md€ en 2009 et 3,3 Md€ en 2010.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p054-t147 pages=54 -->
 - **Titre** : ACTION n° 04 : Admission en non valeur d’impôts locaux

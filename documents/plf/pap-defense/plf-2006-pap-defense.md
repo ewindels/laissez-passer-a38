@@ -148,7 +148,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNDA.doc 30/09/05 08:56 -->
 
 # Projet de loi de finances
 
@@ -238,12 +237,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Défense -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Défense -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Récapitulation des crédits et des emplois par programme
@@ -258,7 +255,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Défense -->
 
 <!-- tableau id=p007-t153 pages=7 -->
 - **Titre** : Récapitulation des crédits par programme et action
@@ -298,7 +294,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Défense -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par programme et titre
@@ -341,14 +336,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 # Programme 144 :
 
 # Environnement et prospective de la politique de défense
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -395,7 +388,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -428,7 +420,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 <!-- tableau id=p012-t131 pages=12 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -455,7 +446,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -488,7 +478,6 @@ Action n°05 (0,78%)
 Action n°06 (6,58%)
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 ### Présentation du programme
 
@@ -527,7 +516,6 @@ Fonctionnellement le programme comporte cinq budgets opérationnels de programme
 Le programme 144 comprend des entités très diverses. Le choix des objectifs pour chacune d'entre elles s'est appuyé sur les textes réglementaires qui définissent leurs attributions. Les objectifs retenus sont ceux qui peuvent avoir un intérêt pour les citoyens et qui participent à l'effort prioritaire de défense du ministère.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 ### Présentation des actions
 
@@ -576,7 +564,6 @@ Il s’agit d’éclairer les choix nationaux qui vont permettre de définir l�
 La prospective des systèmes de forces regroupe les activités destinées à identifier les besoins opérationnels, à orienter et exploiter les études de défense pour proposer les choix ultérieurs en vue de disposer des capacités opérationnelles voulues. Elle constitue un instrument essentiel de la préparation du futur et fait partie du processus conduisant à la planification et à la programmation.
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 L’évolution des différents moyens humains et techniques qui concourent à produire un effet opérationnel est examinée au sein d’ensembles fédérateurs et cohérents de capacités : les systèmes de forces. Cette approche, soucieuse d’efficacité et d’optimisation, privilégie l’aptitude des forces à opérer ensemble. Elle a pour objectif de rationaliser les efforts en matière d’équipements.
 
@@ -617,7 +604,6 @@ Une telle démarche prospective n’est aujourd’hui développée que par quelq
 L’adhésion de nos partenaires à la démarche que la France entend promouvoir avec eux peut s’apprécier par leur implication dans les études à caractère opérationnel et technico-opérationnel (EOTO) du ministère.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 <!-- tableau id=p017-t097 pages=17 -->
 - **Titre** : Indicateur n° 1 : Taux de coopération européenne en matière de prospective
@@ -666,7 +652,6 @@ Finalité de la sous-action : il s’agit d’optimiser les procédures d'action
 Acteur et pilotage de la sous-action : la DPSD est le service dont dispose le ministre de la défense pour assumer ses responsabilités en matière de sécurité du personnel, des informations, des matériels et des installations sensibles. Elle est présente et active sur l'ensemble du territoire national, les DOM/TOM et dans les pays étrangers où les forces françaises sont engagées ou pré-positionnées.
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 Son champ de compétences englobe, au-delà des forces armées et des établissements relevant du ministère de la défense, les entreprises titulaires de marchés intéressant la défense et les points et réseaux sensibles civils, placés sous l'autorité du ministère de la défense.
 
@@ -703,7 +688,6 @@ Cet objectif rend compte du rôle préventif de la DPSD dans sa mission de conco
 Les voies d'amélioration des performances de la DPSD passent par une optimisation de la chaîne d'acquisition et d'exploitation du renseignement de sécurité et des actions de prévention toujours plus complètes. Ainsi, les indicateurs retenus mettent bien en évidence les efforts de la DPSD dans le domaine de la prévention à la fois pour la sécurité des personnes, au travers de l'émission des avis de sécurité pertinents et dans les délais, et pour la sécurité des sites militaires sensibles et industriels liés à la défense.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 <!-- tableau id=p019-t097 pages=19 -->
 - **Titre** : Indicateur n° 1 : Taux d’avis émis dans les délais prescrits
@@ -754,7 +738,6 @@ Cet indicateur qui est en cours de développement permettra ainsi de mesurer l�
 ###### Service responsable de la synthèse des données : DPSD
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 ##### Action n° 04 : Maintien des capacités technologiques et industrielles
 
@@ -791,7 +774,6 @@ L’autonomie stratégique est un objectif majeur de notre politique de défense
 L'indicateur est destiné à mesurer l'impact sur les capacités technologiques des efforts financiers effectués auprès de l'industrie et des organismes sous tutelle.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 <!-- tableau id=p021-t097 pages=21 -->
 - **Titre** : Indicateur n° 1 : Taux de progression des capacités technologiques
@@ -838,7 +820,6 @@ Les dossiers d'investissements étrangers sont transmis à la DGA par le minist�
 En cas de non réponse dans les délais, il y a donc un risque que les intérêts de la défense ne soient pas correctement pris en compte.
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 L’indicateur est calculé comme le ratio entre le nombre de dossiers traités dans les délais fixés et le nombre de dossiers instruits. Il est présenté comme un pourcentage.
 
@@ -885,7 +866,6 @@ Les exportations d’armement constituent à la fois l’un des leviers d’acti
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 L’indicateur permet au décideur de prendre en compte de façon non univoque, d’un côté, l’effet de levier des activités de soutien (pouvant justifier un résultat au dessus de la cible), et de l’autre, le souci d’économiser les moyens de l’État (tendant à un résultat en dessous de la cible).
 
@@ -936,7 +916,6 @@ L'objectif retenu est lié à l'apport direct du contrôle des transferts de bie
 Le contrôle des transferts des biens et des technologies est un enjeu essentiel pour prévenir la prolifération des armes et des technologies duales pouvant mettre en jeu la sécurité de l'Europe et de nos forces déployées. Un contrôle national défaillant pourrait de plus priver les entreprises françaises de la possibilité de concourir aux marchés d'armement dans certains pays.
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 ##### Objectifs et indicateurs de l’action
 
@@ -965,7 +944,6 @@ Numérateur: nombre de jours ouvrés nécessaires pour formuler l'avis pour chac
 Dénominateur: nombre de dossiers dont l'avis a été formulé dans le mois.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 ## Projet annuel de performances :
 
@@ -996,7 +974,6 @@ Dénominateur: nombre de dossiers dont l'avis a été formulé dans le mois.
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 <!-- tableau id=p026-t125 pages=26 -->
 - **Titre** : Emplois exprimés en ETPT et répartis par catégorie
@@ -1039,7 +1016,6 @@ Les coûts moyens sont les suivants :
 - militaires du rang : 38.004 €
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 - volontaires : 21.804 €
 
@@ -1082,7 +1058,6 @@ Le PACM permet la poursuite au titre II de la revalorisation de l'indemnité pou
 Le fonds de consolidation de la professionnalisation est doté d'une enveloppe de 22,57 M€ regroupant plusieurs mesures en faveur de la valorisation des hauts potentiels et des sous-officiers les plus expérimentés, des évolutions du service de santé des armées (dernière annuité du plan médecins et statut des infirmiers des forces armées), de l'effet sur les armées du plan d'adaptation des grades aux responsabilités exercées de la gendarmerie (revalorisation des parcours indiciaires des majors, de certains sous-officiers et des caporaux-chefs), de la revalorisation de la majoration de l'indemnité pour charges militaires afin d'améliorer l'aide au logement accordée aux militaires ayant charge d'enfant et de la mise en place d'une indemnité forfaitaire de voyage de congé.
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 Les crédits consacrés en 2006 au plan de reconnaissance professionnelle du personnel civil s’élèvent à 14,5 M€ auquel il convient d’ajouter 1 M€ au profit de la DGSE. Le montant arrêté s’inscrit dans la logique des plans obtenus aux budgets 2003, 2004 et 2005 pour des montants respectifs de 13 M€  (11 + 2 M€), 13,5 M€  (11,5 + 2 M€) et 12 M€  (11,3 + 0,7 M€). Les mesures prévues peuvent être détaillées en trois grandes catégories :
 
@@ -1133,7 +1108,6 @@ TMD : Technicien du ministère de la défense
 TSEF : Technicien supérieur d'études et de fabrications
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 ###### Répartition des emplois par catégorie
 
@@ -1180,7 +1154,6 @@ Volontaires
 Pour ce programme, les flux d'entrées civils et militaires sont évalués à 517 (116 pour les civils et 401 pour les militaires) pour des flux de sorties de 470 (62 pour les civils et 408 pour les militaires), soit un solde de + 46 pour le programme. Ces flux constituent les entrées et sorties prévisionnelles réalisées entre le 1er janvier et le 31 décembre 2006 : afin de les exprimer en ETPT, il convient de les réduire de moitié comme explicité supra, soit 258 entrées et 235 sorties pour un solde de 23 ETPT.
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 ##### Éléments salariaux
 
@@ -1219,7 +1192,6 @@ Pour ce programme, les flux d'entrées civils et militaires sont évalués à 51
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 - Les mesures indemnitaires
 
@@ -1256,7 +1228,6 @@ L'action n° 1 comprend les personnels de la délégation aux affaires stratégi
 La DAS est composée de personnels civils et militaires mis à disposition par les armées et services du ministère de la défense, dont la gestion reste rattachée à ces derniers sur les programmes 146 "Equipement des forces", 178 "Emploi et préparation des forces" et 212 "Soutien de la politique de défense". En effet, la DAS ne dispose pas de structure de gestion adaptée, c'est pourquoi les effectifs (159 ETPT) comme les crédits (7,2 M€) ne sont pas comptabilisés sur cette action mais apparaissent sur les sous-actions "Soutien autres programmes" des programmes précités. Ces dépenses sont prises en compte dans l'analyse des coûts ex ante et ex post de l'action considérée.
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 L'action n° 2 a pour but d'éclairer les choix nationaux qui vont permettre de définir l'outil de défense futur en contribuant à la construction européenne.
 
@@ -1287,7 +1258,6 @@ Du fait de la mise en place d'une cotisation allocations familiales assise sur l
 L'action sociale du ministère, répartie entre les titres II et III en fonction de la nature de la prestation, est portée pour l'ensemble du ministère par le programme 212, action 6.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 ##### Coûts synthétiques transversaux
 
@@ -1336,7 +1306,6 @@ Les crédits de fonctionnement courant comprennent notamment les dépenses de t�
 Les études politico-militaire, économiques et sociales (EPMES) permettent d'analyser les situations géopolitiques susceptibles de concerner les intérêts de la France ou de ses partenaires. Il incombe au Comité de Coordination des études prospectives (CCEP), de définir les sujets prioritaires des EPMES qu'il convient de traiter. Sont retenues en moyenne 160 à 165 études par an.
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 Le programme 2005 des EPMES compte 162 études, auxquelles s’ajoutent des besoins en études ponctuelles, en fonction de la conjoncture géopolitique. Le besoin en crédits pour conduire cet objectif d'études est de 4,4 M€. En effet, le coût moyen d’une étude est d’environ 27 000 €. Ce montant est appelé à se maintenir pour 2006.
 
@@ -1375,7 +1344,6 @@ La ventilation des effectifs figure dans la présentation des éléments transve
 Les crédits de fonctionnement de cette action couvrent les besoins des organismes chargés du pilotage des systèmes de force, tels que les services des architectes de systèmes de force ou le centre d'analyse de défense qui dépendent de la DGA. Ces crédits de fonctionnement se décomposent, notamment, en moyens consacrés aux études opérationnelles et technico-opérationnelles et aux déplacements des personnels (18,2 M€), et au fonctionnement courant directement imputables à ces organismes (0,54 M€). La prospective des systèmes de forces comporte l'élaboration d'un plan prospectif et la réalisation d'études à caractère opérationnel et technico-opérationnel (EOTO). Cette activité s'appuie également sur les résultats des études amont qui sont traitées dans le cadre de l'action 4 ; Les EOTO éclairent, aux plans opérationnel et technique, les choix en matière d'équipement ou d'emploi. Elles permettent de dégager sous forme de concepts, les orientations techniques et opérationnelles qui paraissent les mieux adaptées aux besoins de défense à moyen et long terme, ou d'aider à la recherche du meilleur compromis entre les caractéristiques opérationnelles, les spécifications techniques et les coûts associés dans les systèmes futurs ou les évolutions des systèmes existants, ou encore d'optimiser l'emploi des nouveaux systèmes d’armes. L’essentiel des études est réalisé par des organismes extérieurs, les compétences internes, principalement du Centre d’analyse de défense, ne couvrant pas tous les domaines requis. Le contenu de ces travaux contractualisés sont orientés par systèmes de forces. Un système de forces est un ensemble fédérateur et cohérent de capacités opérationnelles.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 Ces systèmes de forces sont au nombre de cinq :
 
@@ -1407,7 +1375,6 @@ Les crédits d'intervention de cette action couvrent les transferts opérés au 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 Le financement de la part française du budget administratif de l'AED est déterminé par l'accord entre les gouvernements partenaires européens. Le budget administratif de l'AED est destiné à couvrir ses dépenses de fonctionnement dans le cadre des missions de prospection assurées par cet organisme.
 
@@ -1458,7 +1425,6 @@ La DGSE dispose d'un siège central et des centres et postes en métropole et à
 Ce poste de dépense connaît en 2006 une progression de 2,3 % par rapport à la LFI 2005 en raison de la prise à bail de locaux supplémentaires à usage de bureaux et techniques en métropole et dans les DOM/TOM (soit 7 849 m2).
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 Les crédits liés à l'activité comprennent les dépenses d'informatique et de télécommunication, de déplacement, de formation des personnels, de relations publiques et d'acquisition de petits matériels spécifiques au métier du renseignement.
 
@@ -1507,7 +1473,6 @@ Ces crédits se décomposent en moyens consacrés aux équipements techniques de
 Les crédits d'équipement couvrent l'acquisition de matériels opérationnels dédiés au traitement, à l'exploitation du renseignement obtenu, ainsi qu'au soutien, au support et à la logistique des opérations. Ces dépenses représentent en moyenne 80% des dépenses d'investissement de la DGSE. Elles répondent à 4 objectifs qui recouvrent le spectre des modes de recueil du renseignement : origine humaine et opérationnelle, origine électromagnétique, origine informatique et origine image.
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 ###### Sous-action n° 3.2 : Renseignement de sécurité de défense
 
@@ -1554,7 +1519,6 @@ Dans le cadre de son activité, la DPSD a besoin de moderniser chaque année des
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 <!-- tableau id=p039-t107 pages=39 -->
 - **Titre** : Sous-action n° 3.2 : Renseignement de sécurité de défense
@@ -1597,7 +1561,6 @@ Ces crédits de fonctionnement se décomposent en moyens consacrés, au fonction
 La D4S est une entité relevant de la Délégation générale pour l'armement (DGA). Les dépenses indivises de fonctionnement de la direction (entretien des locaux, matériels bureautique et informatique …) sont rattachées au programme 146 "équipement des forces". Sont  imputés à l'action 4 du présent programme, les frais de fonctionnement directs de la D4S (documentation technique et scientifique, frais de communication, de déplacement –essentiellement en métropole …).
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 Les études amont du ministère de la défense sont des recherches et études, qui contribuent à constituer ou à garantir la base technologique et industrielle nécessaire à la réalisation des programmes d’armement.
 
@@ -1632,7 +1595,6 @@ Les études amont "classiques" à conduire en 2006 concernent notamment les thè
 Un effort particulier est fait en liaison avec le Secrétariat général de la défense nationale (SGDN), sur les études concernant la lutte nucléaire, radiologique, biologique et chimique (NRBC). Un démonstrateur de système global de défense NRBC doit démarrer dès 2006. Les autres aspects soutenus (l'analyse de la menace et des risques, le renseignement, la protection et la gestion de crise) se retrouvent dans plusieurs autres capacités technologiques.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 - les recherches et innovations scientifiques : en vue d’accroître les synergies avec la recherche civile, le volume de travaux correspondant à des études en liaison avec des laboratoires civils ainsi qu’à des thèses, augmentera en 2006, sous le pilotage d’une nouvelle structure créée à la DGA, la Mission pour la recherche et l’innovation scientifique (MRIS).
 
@@ -1677,7 +1639,6 @@ Les écoles d'ingénieurs (l'École polytechnique, l'École supérieure de l'aé
 La ventilation des effectifs figure dans la présentation des éléments transversaux du programme.
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1726,7 +1687,6 @@ Les frais de changement de résidence des personnels découlant des mutations de
 Les frais de déplacement des PPE représentent 0,45 M €.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 Les frais de location et d'entretien des locaux des postes à l'étranger représentent 1,45 M€.
 
@@ -1761,7 +1721,6 @@ Ces crédits correspondent à l'aide versée au gouvernement de la République d
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 ## Projet annuel de performances :
 
@@ -1798,7 +1757,6 @@ L’ONERA a fait l’objet à partir de 1998 d’un plan d’adaptation à l’e
 Sur la période 2004-2006, la diminution du nombre de personnels « mis à disposition » par la DGA au profit des écoles d’ingénieurs est corrélée à une augmentation du nombre d’emplois rémunérés directement par les écoles d’ingénieurs pour aboutir à un total sensiblement stable. Ces mesures sont liées aux transfert budgétaires de postes. Avec le principe d’un maintien constant les moyens des écoles, chaque départ (retraite, démission, …) d’un agent rémunéré par la DGA auprès de l’établissement public s’accompagne, en construction budgétaire d’une mesure compensatoire budgétaire au profit de l’établissement : cela se traduit par la suppression de postes budgétaires au sein des effectifs de la DGA et par un abondement à la subvention d’un montant équivalent à la nature du poste vacant ou du poste ouvert au sein de l’établissement. Néanmoins, la très légère diminution constatée sur l’effectif total entre 2004 et 2006 correspond à de réelles réductions d’effectifs (École Polytechnique) et aussi à des redéploiements de postes internes aux écoles.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 <!-- tableau id=p045-t099 pages=45 -->
 - **Titre** : Tableau des emplois des opérateurs – année 2004
@@ -1815,7 +1773,6 @@ Sur la période 2004-2006, la diminution du nombre de personnels « mis à dispo
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1878,7 +1835,6 @@ Diplomatie de défense
 Diplomatie de défense
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2006 Programme 144 : Environnement et prospective de la politique de défense -->
 
 <!-- tableau id=p047-t136 pages=47 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -1932,14 +1888,12 @@ Le soutien apporté est calculé au prorata des crédits ouverts sur ces trois a
 La contribution de ce programme est calculée selon les modalités précisées dans l'analyse des coûts de ce programme.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 # Programme 178 :
 
 # Préparation et emploi des forces
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -2007,7 +1961,6 @@ La contribution de ce programme est calculée selon les modalités précisées d
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p051-t598 pages=51-53 -->
 - **Titre** : Crédits de paiement
@@ -2071,10 +2024,8 @@ La contribution de ce programme est calculée selon les modalités précisées d
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -2109,7 +2060,6 @@ La contribution de ce programme est calculée selon les modalités précisées d
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p055-t131 pages=55 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -2137,7 +2087,6 @@ La contribution de ce programme est calculée selon les modalités précisées d
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 #### Évaluation des dépenses fiscales2
 
@@ -2154,7 +2103,6 @@ La contribution de ce programme est calculée selon les modalités précisées d
 [^2]: 2 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -2190,7 +2138,6 @@ Action n°06 (1,16%)
 Action n°07 (0,00%)
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ### Présentation du programme
 
@@ -2243,7 +2190,6 @@ En outre, la structuration en BOP d'armée offre, dans le domaine technique, des
 - cohérence avec le décret du 21 mai 2005 définissant les responsabilités des chefs d'état-major ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 -limitation du nombre d'interlocuteurs du CEMA, permettant d'optimiser le pilotage du programme ;
 
@@ -2294,7 +2240,6 @@ Cette action se décline en six sous actions :
 - « Commandement- interarmées ». Directement liée à la conduite des opérations militaires, cette sous-action recouvre les moyens de commandement interarmées liés à la conduite des opérations, la participation du ministère aux états-majors multinationaux ainsi que certains organismes interarmées à vocation opérationnelle.
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 -« Système d'information et de communication ». Cette sous-action concerne la DIRISI. Elle participe au traitement et à l'acheminement des informations nécessaires au fonctionnement de l'ensemble du ministère et, en toutes circonstances, au commandement et au soutien des opérations, conjointement et en cohérence avec les moyens projetables mis en œuvre par les armées. Cette direction est chargée de fournir des services communs au meilleur rapport coût/efficacité. Pour cela, la DIRISI assure la direction, l'exploitation et le soutien des systèmes qui lui sont confiés, en métropole et outre-mer, tout en contribuant par ailleurs à leurs évolutions qui sont en partie traitées comme opérations d'armement (programme 146). Créé en 2004, ce service interarmées participe à la stratégie ministérielle de réforme et rassemblera, d'ici à 2008, les organismes
 
@@ -2341,7 +2286,6 @@ La fonction « activités » regroupe cinq sous-actions décrivant les forces op
 Ces sous-actions comprennent les moyens permettant à chaque groupe de forces d’atteindre les niveaux de préparation opérationnelle correspondant aux objectifs fixés par le CEMA et dont les grands principes ont été traduits dans la loi de programmation militaire 2003-2008. Elles intègrent l’organisation et la planification des activités permettant d’atteindre ces objectifs. Situées au cœur de l’armée de terre, ces forces vivent selon un cycle qui alterne périodes de préparation opérationnelle et périodes d’alerte ou de projection. L’objectif annuel de 100 jours d’activité par an (dont la moitié avec l’ensemble des matériels de chacune des unités) est nécessaire pour préparer et évaluer au mieux les forces projetables.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 La fonction « ressources humaines » vise à la satisfaction quantitative et qualitative des besoins en personnel. Elle correspond à deux sous-actions « Formation du personnel - forces terrestres» et « Gestion, recrutement, fidélisation et reconversion des ressources humaines-forces terrestres» qui constituent les deux piliers de la politique des ressources humaines. Premier recruteur des armées en volume (14 500 militaires en 2004) pour des niveaux de qualification initiale allant du CAP à Bac+5, l’armée de terre est aussi un manager de carrières qui forme son personnel sur 400 métiers différents, les gère, les apprécie et les réinsère à la fin de leurs contrats d’engagement.
 
@@ -2382,7 +2326,6 @@ Face à toutes les menaces susceptibles de venir de la mer, en particulier celle
 Dans ce but, la marine met en œuvre un dispositif de surveillance et d’intervention, dense sur nos côtes et étendu au large, et s’appuie sur des coopérations inter-administrations et internationales.
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 Ce dispositif s’articule autour de trois axes :
 
@@ -2425,7 +2368,6 @@ La finalité de l’action quatre est de maintenir et renforcer l’aptitude de 
 Cette action regroupe la majeure partie des forces de l’armée de l’air ainsi que les moyens permettant leur mise en œuvre opérationnelle (moyens de supériorité aérienne, de frappe dans la profondeur, de projection de forces, de sûreté aérienne, de renseignement et de surveillance). Outre les unités de combat, elle rassemble les systèmes de commandement et de conduite des opérations, les éléments concourant au soutien des forces ainsi que le dispositif de recrutement, de formation et d’entraînement. La cohérence des moyens employés et la qualité de la préparation des forces aériennes conditionnent la performance recherchée dans les opérations aériennes. Elles confèrent aujourd'hui à la France une place particulière parmi les forces aériennes occidentales.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 Le chef d’état-major de l’armée de l’air est responsable, devant le chef d’état-major des armées, de l’aptitude des forces aériennes à la réalisation des contrats opérationnels assignés y compris l'accomplissement des missions de service public qui lui incombent. Il conduit et organise les actions permettant de procurer aux forces aériennes les ressources humaines dont elles ont besoin, le soutien qu’elles requièrent et l’entraînement nécessaire pour pouvoir être engagées.
 
@@ -2468,7 +2410,6 @@ La sous-action "Traitement du personnel du service de la maintenance aéronautiq
 Le service de santé des armées (SSA) bénéficie, au titre de son activité hospitalière, d’une dotation globale de fonctionnement déterminée par la loi de financement de la sécurité sociale. Le montant de cette dotation est rattaché par fonds de concours sur le budget du Service de santé des armées.
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### Présentation des sous-actions
 
@@ -2521,7 +2462,6 @@ A partir des dépenses des années les plus récentes mais aussi d’une analyse
 L’objectif est de parvenir à une budgétisation achevée en 2007. D’ici là et en tant que de besoin, le solde complémentaire est apporté en gestion aux crédits de la mission. Par ailleurs, le responsable de programme devra justifier le besoin exprimé et ne pas utiliser cette réserve pour le financement d’activités non liées aux opérations extérieures ; il sera rendu compte de son « bon emploi » dans le rapport annuel de performance annexé à la loi de règlement.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ##### Action n° 07 : Surcoûts liés aux opérations intérieures
 
@@ -2562,7 +2502,6 @@ Le programme comprend huit objectifs et dix-huit indicateurs non protégés.
 Il s'agit de satisfaire, dans une dimension politique et stratégique, aux obligations prises par la France dans le cadre de l’Union européenne et de l’OTAN. Cet objectif et les indicateurs associés sont amenés à évoluer compte tenu de leur atteinte envisagée en 2007.
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p066-t107 pages=66 -->
 - **Titre** : Indicateur n° 1 : Niveau de certification selon les critères de l’Union Européenne d’un poste de commandement interalliés et interarmées, et capacités de ce dernier
@@ -2607,7 +2546,6 @@ Les trois armées définissent leurs infrastructures respectives et les dotent e
 Le niveau de certification se mesure par le ratio: "critères satisfaits/somme des critères à satisfaire ».
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### Précisions méthodologiques :
 
@@ -2648,7 +2586,6 @@ La France participe à de nombreuses opérations extérieures au cours desquelle
 La performance recherchée par l’armée de terre consiste, tout en assurant la participation au dispositif de prévention, à garantir une capacité de réaction immédiate (2000 hommes en alerte à 72 h au sein du dispositif Guépard) et à développer une capacité de réaction appelée « à temps » ,dans des délais de mise sur pied de 30 jours.
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 L’indicateur traduit les taux de satisfaction du contrat opérationnel de l’armée de terre. La mesure porte sur le volume des forces jugées disponibles, c’est-à-dire des forces disposant des hommes, des compétences et des équipements nécessaires, et ayant fait l’objet d’un entraînement et d’une évaluation. Cet indicateur est en particulier fortement dépendant du niveau d’entraînement des unités et de la disponibilité technique des matériels.
 
@@ -2696,7 +2633,6 @@ Un contrat est jugé non satisfait dès lors qu’il manque une unité pour le r
 Pour le groupe aéronaval, ce résultat est pondéré par le taux de disponibilité moyenne du groupe aérien embarqué par rapport à la norme.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p069-t097 pages=69 -->
 - **Titre** : Indicateur n° 3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière d’intervention extérieure
@@ -2744,7 +2680,6 @@ Cet indicateur lié aux contrats opérationnels, permet de mesurer l’effort en
 L’indicateur donne l’état des possibilités de projection du SSA en évaluant respectivement ses capacités dans les domaines clefs des équipes médico-chirurgicales et des formations sanitaires de campagne.
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### Précisions méthodologiques :
 
@@ -2786,7 +2721,6 @@ L’indicateur traduit la capacité de l’armée de terre à satisfaire les dem
 Pour rendre plus lisible la réalité recouverte par ces indicateurs, les taux de satisfaction seront complétés, ex-post, par les chiffres du volume des forces engagées au titre de ces missions pour l’année considérée. A titre d’exemple, le volume 2004 pour la seule protection du territoire se monte à 19 960 hommes avec un « pic » particulier pour les commémorations du Débarquement de juin 1944.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p071-t107 pages=71 -->
 - **Titre** : Indicateur n° 2 : Niveau de réalisation par la marine de son contrat opérationnel en matière de protection et d’action de l’Etat en mer
@@ -2840,7 +2774,6 @@ Les délais d’intervention sont liés au stade de vigilance. L’armée de l�
 Près de 70 % des effectifs du ministère sont au sein du programme « Préparation et emploi des forces » et les composantes recrutement, formation, gestion et reconversion de la fonction ressources humaines du personnel militaire y sont assurées.
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 L’objectif est d’améliorer la performance des chaînes ressources humaines du programme et de vérifier que les efforts entrepris ne pénalisent pas les unités opérationnelles.
 
@@ -2878,7 +2811,6 @@ Le premier indicateur mesure l’effort entrepris par les armées pour reconvert
 Le coût global de la reconversion a diminué en 2004, essentiellement afin de limiter au strict besoin le coût des RCS des militaires en congés de reconversion. Aucune économie ne semble dorénavant possible dans ce domaine sans impact immédiat sur l'efficacité du dispositif.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 Le taux de reclassement des militaires à l’issue de leur parcours de reconversion se maintient.
 
@@ -2924,7 +2856,6 @@ Cet indicateur, déjà disponible dans le tableau de bord RH du ministre, permet
 - Explications sur la construction de l’indicateur : L’indicateur est le ratio de la somme des coûts de la chaîne de recrutement et des prestations versées aux recrutés sur le nombre de recrutés militaires dans l’année.
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p074-t097 pages=74 -->
 - **Titre** : Indicateur n° 3 : Taux de fidélisation du personnel militaire
@@ -2972,7 +2903,6 @@ Terre : Jours d’activité par homme (dont jours avec matériels organiques) Te
 La diminution du nombre d’heures de vol est la conséquence de contraintes liée à la disponibilité technique.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### Précisions méthodologiques :
 
@@ -3023,7 +2953,6 @@ Le taux global de disponibilité technique est une notion qui a été créée po
 Même si le taux global est calculé selon des modalités différentes pour chaque armée compte tenu de l’hétérogénéité des équipements, l’intérêt de cet indicateur est l’évolution dans le temps de l’écart entre les cibles fixées et l'objectif réalisé.
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p076-t097 pages=76 -->
 - **Titre** : Indicateur n° 2 : Coût de la fonction maintien en condition opérationnelle
@@ -3071,7 +3000,6 @@ Pour assurer les prestations nécessaires aux forces armées en opérations le S
 ###### 1.Taux de satisfaction en OPEX
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 Évaluation du soutien pétrolier par les autorités du théâtre d’opérations, sur la base d’une grille d’évaluation comportant une vingtaine de questions notées sur 20. La note moyenne caractérise l’OPEX considérée. Le taux présenté est la moyenne des notes obtenues par les différentes OPEX de l’année exprimée en %.
 
@@ -3100,7 +3028,6 @@ A court et moyen terme, il est recherché un maintien de la performance actuelle
 Cet indicateur est élaboré à partir des informations remontées par les unités chargées de la mise en œuvre des systèmes.
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ## Projet annuel de performances :
 
@@ -3145,7 +3072,6 @@ Cet indicateur est élaboré à partir des informations remontées par les unit�
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p079-t078 pages=79 -->
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
@@ -3190,7 +3116,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p080-t078 pages=80 -->
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales)** |
@@ -3242,7 +3167,6 @@ Les coûts moyens sont les suivants :
 Le plafond ministériel d'emplois autorisé (PMEA) prend en compte les objectifs de format énoncés par la loi de programmation militaire 2003-2008. Il est supérieur aux effectifs financés en 2006. En outre, certains effectifs compris dans le PMEA font l'objet d'une avance de rémunération et sont remboursés, comme ceux du service de maintenance aéronautique : aucun crédit de titre II n'est donc inscrit pour leur rémunération.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 Au titre du présent programme le transfert de 23 ETPT est réalisé au profit des services du Premier ministre (- 1 M€), correspondant à des personnels mis à disposition des services du Premier ministre.
 
@@ -3279,7 +3203,6 @@ Les crédits consacrés en 2006 au plan de reconnaissance professionnelle du per
 Une enveloppe  de 4,6 M€ a été prévue à ce titre. Pour l'essentiel, elles permettent la reconnaissance des compétences et des responsabilités dans les filières administrative (avec notamment le statut d'emploi des corps administratifs de catégorie A), technique (création de postes d'avancement pour les ouvriers de l'État, abattement de zone et transformation de postes de TSEF en IEF) et paramédicale.
 
 <!-- p. 82 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### Fusion des corps et déconcentration de la gestion
 
@@ -3324,7 +3247,6 @@ TMD : Technicien du ministère de la défense
 TSEF : Technicien supérieur d'études et de fabrications
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### Répartition des emplois par catégorie
 
@@ -3373,7 +3295,6 @@ catégorie B
 Pour ce programme, les flux d'entrées civils et militaires sont évalués à 26 283 (2 496 pour les civils et 23 787 pour les militaires) pour des flux de sorties de 27 488 (3 100 pour les civils et 24 388 pour les militaires), soit un solde de - 1 205 pour le programme. Ces flux constituent les entrées et sorties prévisionnelles réalisées entre le 1er janvier et le 31 décembre 2006 : afin de les exprimer en ETPT, il convient de les réduire de moitié comme explicité supra, soit 13 142 entrées et 13 744 sorties pour un solde de - 602 ETPT.
 
 <!-- p. 84 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ##### Éléments salariaux
 
@@ -3413,7 +3334,6 @@ Pour ce programme, les flux d'entrées civils et militaires sont évalués à 26
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### - Les mesures indemnitaires
 
@@ -3428,7 +3348,6 @@ Pour ce programme, les flux d'entrées civils et militaires sont évalués à 26
 Total général 48 262
 
 <!-- p. 86 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p086-t122 pages=86 -->
 - **Titre** : Effectifs et activité des services
@@ -3444,7 +3363,6 @@ Total général 48 262
 Le programme 178 constitue le cœur de l'activité et la raison d'être de la mission "Défense". Il regroupe l'essentiel des effectifs et de la masse salariale de l'armée de terre, de la marine et de l'armée de l'air (actions 2, 3 et 4) avec leurs soutiens interarmées (action 5) sous la direction du chef d'état-major des armées dont les services propres constituent l'action 1. De manière générale, les dotations en effectifs et en crédits des sous-actions, à l'exception de celles de l'action 5, doivent être regardées avec précaution : il s'agit en effet de périmètre d'analyse novateurs pour lesquels la ventilation des effectifs et des crédits comportera de manière inévitable des approximations qui seront corrigées en fonction de l'exécution du budget.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 L'action 1 est composée de l'état-major des armées, de la direction du renseignement militaire, des systèmes d'information et de communication à vocation opérationnelle ainsi que de la composante internationale du ministère en lien avec l'OTAN et l'Union européenne. Par ailleurs, la sous-action 15 "Soutien autres programmes" porte les personnels militaires hors DGA de l'action 1 du programme 144 pour les raisons évoquées dans ce programme. L'analyse de cette action doit prendre en compte le positionnement à la sous-action 13 "Commandement – interarmées" d'un montant de crédits de 29,7 M€ destiné à faire face à l'impact, d'une part du GVT sur l'ensemble des programmes et d'autre part des retours GIAT et DCN, dont l'imputation sur chacune des actions ne peut être déterminée à ce stade avec précision.
 
@@ -3484,7 +3402,6 @@ Mise en œuvre de la loi de programmation militaire
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ### Justification par action
 
@@ -3538,7 +3455,6 @@ La forte dimension internationale de la sous-action se retrouve dans le coût un
 Les effectifs mentionnés prennent en compte, au-delà des ETPT de la sous-action, les effectifs concernés par les activités des organismes de la sous-action.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p089-t091 pages=89 -->
 | Type de prestation | Prévisions crédits 2006 | Effectifs | Coût unitaire |
@@ -3587,7 +3503,6 @@ La direction du renseignement militaire (DRM) et ses organismes extérieurs sont
 En 2006, la DRM et ses organismes extérieurs continueront à être directement impliqués dans la conduite des opérations militaires en recueillant des renseignements d'intérêt militaire. Ils contribueront aux travaux de planification opérationnelle et à ceux liés à l'anticipation des crises dans le cadre du programme 178 "préparation et emploi des forces", en liaison avec les activités menées dans le cadre du programme 144 "environnement et prospective de la politique de défense".
 
 <!-- p. 90 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### IV - Aspects financiers
 
@@ -3640,7 +3555,6 @@ La finalité de cette sous-action est le commandement opérationnel des forces n
 S'y ajoute une participation, à l'élaboration des programmes concernant l'utilisation et la surveillance de l'espace, aux études et à l'élaboration des textes relatifs à la sécurité nucléaire, ainsi qu'au suivi du niveau de sécurité nucléaire des forces, élaboration de la réglementation concernant les transports sensibles, organisation et contrôle de l'exécution de ces transports, et expertise technique et opérationnelle dans le domaine de la maîtrise des armements nucléaires.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### II - Unités concernées
 
@@ -3679,7 +3593,6 @@ IV - Aspects financiers Enveloppe globale : en titre 3 : 18,34 M€, en titre 5 
 Les crédits activité (titre 3 et titre 5) : destinés aux dépenses directement liées au volume d'activité des organismes. Les principaux postes de dépenses sont la bureautique, le fonctionnement courant et les déplacements des états-majors concernés (EMIA FE pour la préparation des exercices interarmées et états-majors outre mer) et du COS. Les crédits RECAMP (renforcement des capacités africaines de maintien de la paix) sont destinés à l'achat et à la remise en état de matériel pour les armées africaines.
 
 <!-- p. 92 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p092-t078 pages=92 -->
 | Type de prestation | Prévisions crédits 2006 | Effectifs | Coût unitaire |
@@ -3724,7 +3637,6 @@ Les crédits destinés à l'UE et au budget militaire de l'OTAN correspondent à
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### Sous-action : 14 - Systèmes d'informations et de communications
 
@@ -3778,7 +3690,6 @@ Cette sous-action comprend les organismes qui ont pour finalité la conception e
 Cette sous action regroupe l'état-major de l'armée de terre, l'état-major de la force d'action terrestre et celui de la force d'action logistique, le commandement de la doctrine, l'inspection de l'armée de Terre, les états-majors des cinq régions terre et leurs détachements de soutien. Le personnel militaire représente les deux tiers des effectifs de la sous-action.
 
 <!-- p. 94 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### III - Activités principales des forces incluses dans la sous action prévues en 2006
 
@@ -3831,7 +3742,6 @@ Cette sous action regroupe, outre la brigade franco-allemande, neuf brigades int
 . Interarmées - Exercices avec la Marine nationale et l'armée de l'Air : Exenau BPC, OAPEX
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### IV - Aspects financiers
 
@@ -3878,7 +3788,6 @@ Cette sous action regroupe les quatre brigades d'appui spécialisées (artilleri
 . Internationales : Exercices interalliés (OTAN et multilatéraux) et dans le cadre de la coopération de défense en Afrique: Rodage, Thuringen Lowe, Steadfast Jaguar, Brillant Ledger (NRF 7), Amitié, RECAMP CFX
 
 <!-- p. 96 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 . Nationales : Exercices de la Force d'action terrestre, des brigades et des régiments: FATSIC, EEB, Guibert, prestation IHEDN, Aurige, Antares
 
@@ -3932,7 +3841,6 @@ Cette sous action regroupe les deux brigades logistiques qui assurent l'achemine
 . Interarmées : Exercices avec la Marine nationale et l'armée de l'Air: Exenau BPC, OAPEX
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p097-t108 pages=97 -->
 - **Titre** : . Les crédits activité (titre 3)
@@ -3978,7 +3886,6 @@ Cette sous action regroupe les régiments et bataillons prépositionnés (Séné
 . Interarmées : Exercices interarmées annuels des commandants supérieurs
 
 <!-- p. 98 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### IV - Aspects financiers
 
@@ -4028,7 +3935,6 @@ Cette sous-action regroupe le corps de réaction rapide type OTAN (PC CRR), le c
 . Interarmées : Exercices avec la Marine nationale et l'armée de l'Air: Exenau BPC, OAPEX
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### IV - Aspects financiers
 
@@ -4073,7 +3979,6 @@ Cette sous-action regroupe un centre d'enseignement supérieur, une école d'ét
 . Nationales : Exercice division Guibert, Camps des divisions d'application, Stages de spécialisation OME
 
 <!-- p. 100 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### IV - Aspects financiers
 
@@ -4126,7 +4031,6 @@ Cette sous-action regroupe une direction centrale, un centre militaire de format
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p101-t107 pages=101 -->
 - **Titre** : . Les crédits liés aux installations (titre 3) : crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
@@ -4173,7 +4077,6 @@ Cette sous-action regroupe les organismes et unités du matériel : une directio
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### IV - Aspects financiers
 
@@ -4224,7 +4127,6 @@ Cette sous-action regroupe la composante Terre de la SIMMAD.
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### IV - Aspects financiers
 
@@ -4270,7 +4172,6 @@ Ils regroupent en particulier les ressources consacrées à l'indemnité compens
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p104-t108 pages=104 -->
 - **Titre** : . Les crédits liés aux installations (titre 3) : crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
@@ -4313,7 +4214,6 @@ Cette sous-action comprend cinq directions régionales des télécommunications 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p105-t107 pages=105 -->
 - **Titre** : . Les crédits liés aux installations (titre 3) : crédits de chauffage, d'eau, de location, d'entretien locatif et de télématique
@@ -4369,7 +4269,6 @@ Sont rattachés à cette sous-action :
 - les commandements de la marine outre-mer (Antilles, Guyane, La Réunion, Djibouti, Cap vert, Nouvelle Calédonie, Polynésie Française) ;
 
 <!-- p. 106 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 - les préfectures maritimes (Manche - Mer du Nord, Atlantique, Méditerranée) ;
 
@@ -4421,7 +4320,6 @@ Cette sous-action regroupe les crédits nécessaires au fonctionnement de l'EMM,
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### Sous-action 41 : Activités de la force d'action navale
 
@@ -4472,7 +4370,6 @@ Bâtiments de combat :  52 Bâtiments de souveraineté : 21 Bâtiments de soutie
 . Les crédits d'activité (titre 3) regroupent les crédits nécessaires à la fois aux activités en mer des bâtiments, en dehors des opérations extérieures et des grands exercices internationaux, dont le financement relève d'autres sous-actions, et au fonctionnement des bâtiments à quai et des état-majors de la force d'action navale. Pour l'ensemble des bâtiments, l'objectif intermédiaire est fixé à 91 jours de mer en moyenne en 2006. Cependant, l'évolution des coûts du combustible pourrait conduire à reconsidérer le niveau d'activité.  La comptabilité analytique des coûts permettra ultérieurement de connaître avec plus d'exactitude la répartition des dépenses d'entraînement par grandes catégories de bâtiments.
 
 <!-- p. 108 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p108-t078 pages=108 -->
 | Type de prestation | Prévisions crédits 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
@@ -4527,7 +4424,6 @@ SNA :
 - participation d'un SNA au déploiement du groupe aéronaval en océan Indien - déploiements en Atlantique - patrouilles dans nos approches dans le cadre de la sûreté de la FOST - patrouilles dans les zones d'intérêt de la France - stages de mise en condition opérationnelle
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### IV - Aspects financiers
 
@@ -4587,7 +4483,6 @@ Aéronefs affectés dans les formations
 - aéronefs de patrouille maritime : 15 - aéronefs de surveillance maritime et de service public : 20 - aéronefs de soutien : 23
 
 <!-- p. 110 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 - aéronefs de formation : 26
 
@@ -4646,7 +4541,6 @@ Ils regroupent les crédits d'entraînement et d'activités opérationnelles aé
 Les activités de la force des fusiliers marins et commandos (FORFUSCO), dont les missions s’inscrivent dans les quatre fonctions stratégiques, comprennent trois volets :
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 - Les activités opérationnelles (opérations spéciales dans le cadre des opérations extérieures, protection des bases navales et des zones sensibles de la marine et notamment les implantations de la force océanique stratégique - FOST-, sauvegarde maritime et notamment lutte contre le narco-trafic et contre le terrorisme) ;
 
@@ -4692,7 +4586,6 @@ Ils regroupent les crédits destinés à l'entraînement et aux activités opér
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### Sous-action 46 : Formation - forces navales.
 
@@ -4736,7 +4629,6 @@ Au cours de l'année 2006, les écoles formeront  830 officiers, 2 010 officiers
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### . Les crédits liés aux personnes (titre 3)
 
@@ -4778,7 +4670,6 @@ Ils regroupent les ressources de la fonction RH, et la quote part financée par 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### . Les crédits liés aux installations (titre 3)
 
@@ -4830,7 +4721,6 @@ La force d'action navale, constituée de l'ensemble des bâtiments de surface, p
 24 interventions majeures et 72 opérations d'entretien intermédiaire sont prévues au cours de l'année 2006.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### IV - Aspects financiers
 
@@ -4886,7 +4776,6 @@ ATM = arrêt technique majeur (IPER,  …)
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### . Les crédits liés aux personnes (titre 3)
 
@@ -4937,7 +4826,6 @@ Les forces sous-marines sont constituées de deux escadrilles de sous-marins. L'
 ATM = arrêt technique majeur (IPER, ...) ;  EC = entretien courant
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p117-t078 pages=117 -->
 | Matériels majeurs soutenus (hors navires) | Prévisions crédits 2006 (CP en M€) |
@@ -4991,7 +4879,6 @@ Sont rattachés à cette sous-action les établissements, ateliers et entrepôts
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 Le soutien des aéronefs Falcon 200 (Gardian), Falcon 50 SURMAR, Falcon 10, Dauphin de service public est externalisé, pour un montant d'environ 29 M€
 
@@ -5037,7 +4924,6 @@ Ils regroupent les crédits de fonctionnement des établissements, ateliers et e
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### Sous-action 51 : soutien de la force des fusiliers marins et commandos
 
@@ -5088,7 +4974,6 @@ Type de soutiens fournis :
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### Sous-action 54 : soutiens transverses
 
@@ -5136,7 +5021,6 @@ Ils regroupent divers crédits de fonctionnement tels que ceux des services, ain
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p121-t078 pages=121 -->
 | Type de prestation | Prévisions crédits › 2006 (€) | Volume | Unité de référence | Coût unitaire (€) |
@@ -5189,7 +5073,6 @@ Ils regroupent divers crédits de fonctionnement tels que ceux des services, ain
 Cette sous-action intègre le haut commandement de l'armée de l'air ainsi que l'ensemble des unités ayant en charge la sûreté et la défense aérienne, la conduite des opérations aériennes et la coordination des activités air. En outre, ces dernières règlementent et organisent la circulation aérienne militaire, conduisent et coordonnent les opérations de recherche et de sauvetage en cas d'accident aérien civil ou militaire. Elles se caractérisent par l'absence de moyens aériens propres.
 
 <!-- p. 122 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### II - Unités concernées
 
@@ -5240,7 +5123,6 @@ Cette sous-action regroupe l'ensemble des unités dont la finalité opérationne
 Cette sous-action regroupe le commandement de la force aérienne de combat (CFAC) et ses 16 escadrons de chasse ou de reconnaissance.  Les équipements majeurs de ces unités sont composés d'environ 300 avions de combat des flottes F1 CR/CT, M2000C/D/-5.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### III - Activités principales des forces incluses dans la sous-action prévues en 2006
 
@@ -5286,7 +5168,6 @@ Cette sous-action regroupe l'ensemble des unités dont la finalité opérationne
 . Cette sous-action regroupe le commandement des forces aériennes stratégiques (CFAS) et ses 3 escadrons de chasse, 1 escadron de ravitaillement en vol (ERV) et 1 centre d'instruction tactique (CITac).  Les emprises immobilières représentent 155 000 m². Les équipements majeurs de ces unités sont composés de 60 Mirage 2000 N et 14 avions C 135 FR.
 
 <!-- p. 124 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### III - Activités principales des forces incluses dans la sous-action prévues en 2006
 
@@ -5333,7 +5214,6 @@ Cette sous-action regroupe l'ensemble des unités dont la finalité opérationne
 . Cette sous-action regroupe le commandement de la force aérienne de projection (CFAP) et ses 18 escadrons de transport (France métropolitaine et outremer), 4 escadrons d'hélicoptères (EH), 2 centres d'instruction des équipages de transport (CIET) ainsi que 7 détachements extérieurs et les escales aériennes militaires d'outremer. Les emprises immobilières représentent 206 000 m². Les équipements majeurs de ces unités sont : 91 avions de transport tactiques des flottes C160, C130, CN235, des avions de soutien des flottes A310, Falcon... et 82 hélicoptères.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### III - Activités principales des forces incluses dans la sous-action prévues en 2006
 
@@ -5380,7 +5260,6 @@ Cette sous-action regroupe l'ensemble des unités dont la finalité opérationne
 Cette sous-action regroupe le commandement des forces de protection et de sécurité de l'armée de l'air (CFPSAA) et de ses unités, à savoir : 34 unités de protection (24 EP + 10 SP), 3 commandos parachutistes d'intervention, 33 sections sécurité incendie sauvetage (SSIS) et 4 unités de formation spécialisées.  Les emprises immobilières représentent 85 000 M2. Les équipements majeurs de ces unités sont composés de 365 véhicules tout terrain, 200 véhicules de sécurité incendie et de 83 véhicules de sécurité des installations.
 
 <!-- p. 126 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### III - Activités principales des forces incluses dans la sous-action prévues en 2006
 
@@ -5425,7 +5304,6 @@ Cette sous-action regroupe l'ensemble des unités dont la finalité opérationne
 Cette sous-action regroupe le commandement air des systèmes de surveillance, d'information et de communications (CASSIC) et de ses unités, à savoir 23 escadrons des services de la circulation aérienne (ESCA), 44 escadrons des systèmes d'information et de communications (ESIC), 10 escadrons de défense sol-air (EDSA), 7 centres de détection et de contrôle (CDC), 1 centre de détection et de contrôle mobile (CDCM), 1 escadron de détection et de contrôle aéroportés (36ème EDCA), 3 groupes de télécommunications (GT), 4 escadrons de soutien technique spécialisés (ESTS), 1 réseau de stations hertziennes (SH), 2 unités spéciales (ERGE et EOS), le centre d'instruction du contrôle et de la défense aérienne (CICDA), les équipes techniques et l'ensemble équipes techniques et instruction spécialisée (ET et EETIS). Les équipements majeurs de ces unités sont constitués de radars fixes ou mobiles (dont 4 avions E 3 F).
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 III -  Activités principales des forces incluses dans la sous-action prévues en 2006 . Internationales : 41 activités programmées (exercices, échanges). . Nationales : participer à la mise en œuvre de la posture permanente de sûreté. Fournir les moyens issus du contrat opérationnel d'alerte de la posture permanente de sûreté et d'entraînement des forces. Fournir les moyens issus du contrat opérationnel de défense sol-air sur le territoire national. Mettre à disposition les capacités modulaires de projection. 2 exercices nationaux Air programmés.
 
@@ -5467,7 +5345,6 @@ Cette sous-action regroupe l'ensemble des unités dont la finalité opérationne
 Cette sous-action regroupe les crédits destinés à financer l'activité du commandement des écoles de l'armée de l'air (CEAA), de ses 6 écoles du personnel navigant (PNN) et ses 4 écoles du personnel non navigant (PNN). Elle finance également l'activité du centre d'enseignement supérieur aérien (CESA) et des participations à des écoles des autres armées.
 
 <!-- p. 128 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### III - Activités principales des forces incluses dans la sous-action prévues en 2006
 
@@ -5515,7 +5392,6 @@ Cette sous-action a pour but de fournir, en fonction des moyens disponibles, le 
 2 centres informatiques (CIPAA), 1 bureau des archives et des réserves (BARAA), 1 centre de sélection air (CSAA), 4 bureaux de préorientation air (BPA), 33 bureaux air informations (BAI) et l'école des pupilles de l'air (EPA). Cette sous-action finance également le centre d'enseignement technique de l'armée de l'air (CETAA) et les personnels en positions spéciales.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### III - Activités principales des forces incluses dans la sous-action prévues en 2006
 
@@ -5565,7 +5441,6 @@ Cette sous-action regroupe l'ensemble des moyens dont la finalité est d'optimis
 . Interarmées : optimiser la disponibilité des flottes d'aéronefs de l'armée de terre, de la marine et de la gendarmerie en respectant les contrats fixés par les EM.
 
 <!-- p. 130 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### IV - Aspects financiers
 
@@ -5610,7 +5485,6 @@ Cette sous-action regroupe l'ensemble des unités dont la finalité opérationne
 . les crédits activité regroupent principalement les crédits de transport, de télécommunications, de déplacement, d'achats et de locations de petits matériels et d'énergie liés à la conduite des activités, d'habillement , d'ameublement, d'armement de petit calibre, de matériels sol (véhicules spécialisés,...), de matériels NRBC (nucléaire radiologique bactériologique et chimique) et de matériels informatiques.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p131-t078 pages=131 -->
 | Type de prestation | Volume | Unité de référence | Coût unitaire | Prévisions crédits › 2006 |
@@ -5656,7 +5530,6 @@ Cette sous-action regroupe les unités des 2 régions aériennes, les 35 bases a
 . Nationales : soutien des unités opérationnelles.
 
 <!-- p. 132 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 . Interarmées : soutien des aéronefs des autres armées de passage.
 
@@ -5699,7 +5572,6 @@ Cette sous-action regroupe les unités des 2 régions aériennes, les 35 bases a
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### CEAM
 
@@ -5751,7 +5623,6 @@ Les unités du CEAM sont : 1 escadron d'expérimentation drône, 1 escadron de s
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -5799,7 +5670,6 @@ Les ressources prises en compte dans cette partie concernent les crédits budgé
 . Les crédits activités (titre 3 et titre 5)  correspondent aux dépenses nécessaires pour réaliser l'activité médicale hospitalière et pour assurer le soutien sanitaire des forces au travers des SMU, des soins en milieu civil, de la médecine de prévention, de la formation initiale des personnels médicaux et paramédicaux  et des projets de recherche. L'unité de référence comprend le nombre d'hospitalisés prévus dans les hôpitaux d'instruction des armées ainsi que les effectifs militaires soutenus dans les SMU et les effectifs civils soutenus dans le cadre de la médecine de prévention.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p135-t155 pages=135 -->
 - **Titre** : Les investissements liés à l'activité concernent l'achat de petits matériels médicaux et d'exploitation d'un montant supérieur à 600 €.
@@ -5843,7 +5713,6 @@ Cette sous-action regroupe l'ensemble des organismes du SEA dont la finalité op
 Cette sous-action regroupe 66 établissements pétroliers de stockage et de ravitaillement dont les caractéristiques principales sont un faible effectif militaire et civil par établissement pétrolier (5 à 30 personnels), une infrastructure pétrolière importante et de nombreux vecteurs routiers. Dans cette sous-action se trouvent également 8 unités de support (Directions centrale et régionales, laboratoire, établissement administratif et technique, Base pétrolière interarmées...)
 
 <!-- p. 136 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p136-t107 pages=136 -->
 - **Titre** : III -  Activités principales des forces incluses dans la sous-action prévues en 2006
@@ -5890,7 +5759,6 @@ Cette sous-action regroupe l'ensemble des unités interarmées concourant au sou
 Cette sous-action regroupe des unités de soutien diverses telles que l'école interarmées des sports (EIS), la base de transit interarmées (BTI), le centre d'identification des matériels de la défense (CIMD), la poste interarmées (PIA), le commissariat général au transport (COMIGETRA), l'établissement de production de données géographiques (EPDG), le commissariat aux sports militaires (CSM).
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ###### III - Activités principales des forces incluses dans la sous-action prévues en 2006
 
@@ -5936,7 +5804,6 @@ IV - Aspects financiers  Enveloppe globale (en titre 3) : 8 290 716 € (hors tr
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ##### Action n° 07 : Surcoûts liés aux opérations intérieures
 
@@ -5963,7 +5830,6 @@ IV - Aspects financiers  Enveloppe globale (en titre 3) : 8 290 716 € (hors tr
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ## Projet annuel de performances :
 
@@ -6006,7 +5872,6 @@ IV - Aspects financiers  Enveloppe globale (en titre 3) : 8 290 716 € (hors tr
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -6041,7 +5906,6 @@ POLITIQUE DE DEFENSE
 Surcoûts liés aux opérations intérieures
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 <!-- tableau id=p141-t136 pages=141 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -6097,7 +5961,6 @@ z fournies à un autre programme.
 Le programme « Préparation et emploi des forces » contribue au programme « Environnement et prospective de la politique de défense » par la mise à disposition de personnels des armées à la Délégation aux affaires stratégiques. Les crédits correspondant, qui s’élèvent globalement à 4.456.248 €, sont répartis sur les actions « Analyse stratégique » et « Diplomatie de défense » au prorata des effectifs de la Direction aux Affaires Stratégiques travaillant sur chacune des deux actions, soit respectivement 66% et 34%.
 
 <!-- p. 142 -->
-<!-- entete-page: PLF 2006 Programme 178 : Préparation et emploi des forces -->
 
 z reçues d’autres programmes.
 
@@ -6108,14 +5971,12 @@ Ce programme constitue le programme support du ministère de la défense. Il reg
 Les crédits du programme « Soutien de la politique de défense » reversés sur le programme « Préparation et emploi des forces » s' élèvent à 1.838.544.438 €. Ce soutien est calculé selon les modalités précisées dans l'analyse des coûts du programme d’origine.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 # Programme 212 :
 
 # Soutien de la politique de la défense
 
 <!-- p. 144 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -6158,7 +6019,6 @@ Les crédits du programme « Soutien de la politique de défense » reversés su
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -6191,7 +6051,6 @@ Les crédits du programme « Soutien de la politique de défense » reversés su
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 <!-- tableau id=p146-t131 pages=146 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -6219,7 +6078,6 @@ Les crédits du programme « Soutien de la politique de défense » reversés su
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -6252,7 +6110,6 @@ Action n°05 (3,05%)
 Action n°06 (5,43%)
 
 <!-- p. 148 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 ### Présentation du programme
 
@@ -6311,7 +6168,6 @@ Le décret n° 64-726 du 16 juillet 1964 modifié relatif aux attributions, à l
 - une mission générale d’assistance du ministre pour la direction de la gestion du ministère (art 1er) ;
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 -des attributions particulières en matière de réglementation et de contrôle des matériels de guerre (art 10), d’inspection du travail et des installations classées (art 13), de propriété intellectuelle et de
 
@@ -6355,7 +6211,6 @@ Cet objectif vise à optimiser le coût des directions et services du SGA.
 - Sources des données : Application ACCORD pour les données du numérateur et données globales du ministère transmises par la direction des affaires financières pour le dénominateur.
 
 <!-- p. 150 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 ###### Objectif n° 2 (du point de vue du citoyen) : Respecter les échéances juridiques ou légales.
 
@@ -6397,7 +6252,6 @@ La mise en œuvre de ce dispositif repose sur une organisation adaptée, en cour
 - une structure de prise de décisions réunissant l'ensemble des acteurs sous la présidence du SGA.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 <!-- tableau id=p151-t078 pages=151 -->
 |  |
@@ -6461,7 +6315,6 @@ Un indicateur, intitulé taux de vacance moyen des logements par armée et pour 
 - Sources des données : Cet indicateur qui devait être produit par le service d’infrastructure de la défense (SID) en cours de constitution, ne sera pas disponible avant 2007.
 
 <!-- p. 152 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 <!-- tableau id=p152-t097 pages=152 -->
 - **Titre** : Indicateur n° 4 : Coût d’intervention du service d’infrastructure
@@ -6536,7 +6389,6 @@ Déclinaison de l’indicateur par type de locaux (distinguer locaux banalisés,
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 ###### Précisions méthodologiques :
 
@@ -6584,7 +6436,6 @@ Cet objectif vise à rationaliser le développement des projets informatiques. L
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 ###### Précisions méthodologiques :
 
@@ -6627,7 +6478,6 @@ Le respect de cet objectif est mesuré au moyen de deux indicateurs. Ces indicat
 - Cet indicateur mesure la qualité du service rendu en appréciant la réactivité du réseau social ministériel pour la délivrance des secours et prêts sociaux aux ressortissants. Le délai apprécié est celui écoulé entre la date de la demande et la date de paiement. La collecte des données de base est assurée par les 18 directions locales de l'action sociale (en métropole) et les 9 districts sociaux (outre-mer).
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 - Sources des données : Synthèse annuelle de "Meryon directeur local" (application informatique de suivi des prestations traitées par les directions locales de l'action sociale). Validation définitive des données de l'année n au printemps de l'année n+1 par la sous-direction des actions sociales de la DFP.
 
@@ -6654,7 +6504,6 @@ Le respect de cet objectif est mesuré au moyen de deux indicateurs. Ces indicat
 - Mode de calcul : Cet indicateur porte sur les données relevant de l'ensemble du budget de l'action n°6 du programme 212, en isolant les dépenses dites de fonctionnement (soutien et RCS) au sein de l'ensemble des dépenses d'action sociale. L'indicateur est calculé à partir du coût prévu en construction budgétaire et non du coût réel constaté.
 
 <!-- p. 156 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 ## Projet annuel de performances :
 
@@ -6683,7 +6532,6 @@ Le respect de cet objectif est mesuré au moyen de deux indicateurs. Ces indicat
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 <!-- tableau id=p157-t125 pages=157 -->
 - **Titre** : Emplois exprimés en ETPT et répartis par catégorie
@@ -6726,7 +6574,6 @@ Les coûts moyens sont les suivants :
 - militaires du rang : 37.620 €
 
 <!-- p. 158 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 - volontaires : 26.895 €
 
@@ -6775,7 +6622,6 @@ L'impact du GVT en 2006 pour l'ensemble du ministère ne peut être précisémen
 Pour le personnel militaire, le budget 2006 permet de poursuivre l'effort d'amélioration de la condition militaire au titre du plan d'amélioration de la condition militaire (PACM), du fonds de consolidation de la professionnalisation (FCP) et de la loi d'orientation et de programmation sur la sécurité intérieure (LOPSI).
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 Le PACM permet la poursuite au titre II de la revalorisation de l'indemnité pour charges militaires (ICM), à hauteur de 25,96 M€.
 
@@ -6824,7 +6670,6 @@ MITHA : Militaire infirmier technicien des hôpitaux des armées
 PAGRE : Plan d'adaptation des grades aux responsabilités exercées
 
 <!-- p. 160 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 TCT (ou Technicien ICT) : Technicien ingénieur cadre technico-commercial
 
@@ -6875,7 +6720,6 @@ Volontaires
 Pour ce programme, les flux d'entrées civils et militaires sont évalués à 663 (455 pour les civils et 208 pour les militaires) pour des flux de sorties de 603 (389 pour les civils et 214 pour les militaires), soit un solde de + 60 pour le programme. Ces flux constituent les entrées et sorties prévisionnelles réalisées entre le 1er janvier et le 31 décembre 2006 : afin de les exprimer en ETPT, il convient de les réduire de moitié comme explicité supra, soit 332 entrées et 302 sorties pour un solde de + 30 ETPT.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 ##### Éléments salariaux
 
@@ -6907,7 +6751,6 @@ Pour ce programme, les flux d'entrées civils et militaires sont évalués à 66
 Le solde positif de +193 en faveur de ce programme tient quasi exclusivement aux mesures de transferts internes au ministère de la défense. En effet, le périmètre de certaines actions n'avait pas été stabilisé dans la ventilation 2005 des effectifs, ce qui est corrigé dans la ventilation 2006. Il s'agit essentiellement des effectifs de l'action 6 (action sociale) transférés par les autres programmes du ministère au programme 212 ainsi que des effectifs de l'action 4 "Politique immobilière" en provenance des programmes 178 "Préparation et emploi des forces" et 152 "Gendarmerie nationale".
 
 <!-- p. 162 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 ###### Principales mesures catégorielles
 
@@ -6936,7 +6779,6 @@ Le solde positif de +193 en faveur de ce programme tient quasi exclusivement aux
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 <!-- tableau id=p163-t122 pages=163 -->
 - **Titre** : Effectifs et activité des services
@@ -6971,7 +6813,6 @@ L'action 5 ne comporte ni masse salariale, ni effectifs. Elle doit cependant en 
 L'action 6 regroupe la masse salariale et les effectifs de l'ensemble de la fonction action sociale du ministère ainsi que la part des crédits d'action sociale demeurant au titre II en LOLF (cf. détails infra).
 
 <!-- p. 164 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 ##### Autres éléments
 
@@ -7016,7 +6857,6 @@ Sur les 6 370 000 € de crédits prévus au titre II de l'action 6 du programme
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -7063,7 +6903,6 @@ Les crédits de transferts aux autres collectivités de cette action sont consac
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 ##### Ventilation des effectifs
 
@@ -7112,7 +6951,6 @@ Les frais engagés au titre des formations permettent d'assurer aux contrôleurs
 Cette action regroupe les effectifs du secrétariat général pour l'administration et des organismes qui lui sont rattachés, à l'exception de la direction du service national (DSN) et la direction des statuts, des pensions et de la réinsertion sociale (DSPRS) relevant respectivement des programmes "Liens entre la nation et son armée" et "Mémoire, reconnaissance et réparation en faveur du monde combattant" du service historique de la défense (SHD) et d'éléments de la DMPA.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -7163,7 +7001,6 @@ Les crédits consacrés aux mesures d'aides au départ et à la politique de rec
 89-IV de la loi 24 mars 2005), elle représente un montant de 1,5 M€ ;
 
 <!-- p. 168 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 Le recrutement des personnels de qualité passe par une offre globale, compétitive et attrayante où l'existence d'une organisation de reconversion efficace joue un rôle essentiel.
 
@@ -7206,7 +7043,6 @@ Les projets se répartissent en trois types :
 - développement d'un grand projet structurant, parfois en application d'une décision du Comité interministériel à l'aménagement et au développement du territoire (CIADT).
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 <!-- tableau id=p169-t105 pages=169 -->
 - **Titre** : Coûts synthétiques
@@ -7259,7 +7095,6 @@ Ce sont les crédits alloués au fonctionnement du nouveau Service d'infrastruct
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 <!-- tableau id=p170-t091 pages=170 -->
 - **Titre** : Ventilation par système de force
@@ -7321,7 +7156,6 @@ centre opérationnel des forces nucléaires (COFN) ; direction du renseignement 
 - renforcer la sécurité de l'îlot Saint Germain (ISG) : sécuriser le PSP face aux catastrophes naturelles et le protéger face aux menaces et aux agressions ;
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 - réinstaller, provisoirement ou définitivement des organismes de l'ISG impactés par le PSP et notamment l'EMAT : la réinstallation sur l'ISG et l'Ecole militaire de divers organismes (EMA, OED, DAR, CF, DPSD) et en particulier de l'EMAT dans un bâtiment à reconstruire à l'Ecole militaire dans des conditions de sécurité et de fonctionnement optimisées ; extension du centre d'alimentation de l'Ecole militaire pour répondre à l'augmentation des effectifs.
 
@@ -7379,7 +7213,6 @@ C'est dans ce contexte qu'au terme d'une réflexion approfondie menée avec le s
 Dans le cadre de sa mission de soutien des forces, cette reconstruction permet au SSA de conserver une capacité hospitalière importante sur l’axe préférentiel retenu pour l’accueil des blessés provenant des théâtres d’opération (Région Sud, Région
 
 <!-- p. 172 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 Lyonnaise, Région parisienne) (10 à 15% de sa capacité). Elle contribue au soutien de la zone sud et du risque spécifique de la façade méditerranéenne. L’HIA Sainte Anne présente l’avantage d’avoir un accès facile par voies aérienne et maritime. L'hôpital dispose, entre autres d’un centre de traitement des blessés radio contaminés (civils ou militaires) pour la Région Maritime Méditerranée dans l’hypothèse d’accidents nucléaires sur des bâtiments de la marine nationale.
 
@@ -7447,7 +7280,6 @@ Soutien du matériel :
 - l’approvisionnement des pièces détachées.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 Simulation :
 
@@ -7512,7 +7344,6 @@ Les travaux prévus comportent principalement la construction de :
 - 1 bâtiment pour l'information ;
 
 <!-- p. 174 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 - 4 bâtiments destinés à recevoir les simulateurs ;
 
@@ -7574,7 +7405,6 @@ Le but du programme est de réaliser les infrastructures nécessaires :
 - à la formation des équipages (simulateurs).
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 Les travaux prévus comportent principalement les constructions suivantes :
 
@@ -7641,7 +7471,6 @@ Le second volet présente la répartition des autres crédits d'investissement. 
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 a. Les opérations structurantes pour l'accomplissement des missions (458 M€)
 
@@ -7696,7 +7525,6 @@ Fondée sur les schémas directeurs interarmées, la ressource 2006 permettra à
 -l'adaptation de l’infrastructure aux besoins fonctionnels et opérationnels des organismes interarmées (OIA);
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 -l'amélioration des conditions de travail et de vie des personnels de la défense ;
 
@@ -7749,7 +7577,6 @@ c. Les opérations consistant à maintenir voire remettre en état le patrimoine
 Les ressources consacrées à la maintenance lourde des immeubles sont employées essentiellement à la remise à niveau de bâtiments dont la dégradation menace la sécurité des personnes, mais également à la réalisation d'entretiens programmés permettant une exploitation sûre des installations techniques (nucléaires entre autres).
 
 <!-- p. 178 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 Ces opérations d'entretien lourd sont souvent réalisées en régie mais pour certaines installations, comme les installations nucléaires, ou pyrotechniques, ces prestations sont externalisées du fait de leur caractère industriel.
 
@@ -7816,7 +7643,6 @@ Les investissements relatifs au logement familial à Djibouti, au Gabon et au S�
 Il s'agit de subventions pour la construction de casernes et de subventions d'investissement accordées par l'État (équipements civils).
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 ##### Coûts synthétiques
 
@@ -7865,7 +7691,6 @@ PREP : Préparation et maintien de la capacité opérationnelle
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 ##### Action n° 05 : Systèmes d’information, d’administration et de gestion
 
@@ -7921,7 +7746,6 @@ Les dépenses sont relatives à la réalisation et au maintien d'applications po
 Les crédits consacrés aux programmes relatifs au secteur "soutien du personnel" correspondent à 5,01 M€ d'autorisations d'engagement et à 6 M€ de crédits de paiement.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 Outre le maintien des applications existantes, les dépenses sont relatives à la poursuite du déploiement de l'application de gestion des cercles et mess de l'armée de terre, ainsi que le début de la réalisation du système d'information relatif à l'habillement.
 
@@ -7971,7 +7795,6 @@ Le fonctionnement courant (2,01 M€) comprend essentiellement les dépenses d'e
 Les crédits prévus pour les secours (4,13 M€) comprennent les chèques sociaux, secours financiers (notamment urgents ou exceptionnels) et prêts sociaux octroyés aux ressortissants dans une situation accidentelle critique, source de difficultés personnelles, familiales et professionnelles. Le montant maximal d'un secours est de 1 300 €, il peut être dépassé dans des cas exceptionnels.
 
 <!-- p. 182 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 La défense a lancé une action particulièrement significative dans le domaine de la petite enfance qui prend la forme notamment de réservation de places dans les établissements de garde au profit des ressortissants de la défense et s’est traduite également par la création d'une prestation pour la garde d'enfants en horaires atypiques des parents.
 
@@ -8006,7 +7829,6 @@ Les crédits consacrés aux mutuelles correspondent à 8,5 M€ d'autorisations 
 Les associations bénéficiaires de subventions sont les associations qui jouent un rôle soit à caractère social (assistance morale et matérielle aux personnels civils et militaires en difficultés, assistance des familles dans la résolution des problèmes liés à la mobilité…), soit à caractère culturel et de loisirs. Ces subventions de fonctionnement leur sont accordées pour les soutenir dans leurs actions.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 <!-- tableau id=p183-t105 pages=183 -->
 - **Titre** : Coûts synthétiques
@@ -8042,7 +7864,6 @@ Les associations bénéficiaires de subventions sont les associations qui jouent
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 ## Projet annuel de performances :
 
@@ -8067,7 +7888,6 @@ Exerçant des missions dans les domaines relevant de la défense, l'IRSN est op�
 Cet opérateur est présenté de manière détaillée dans le programme "recherche et enseignement supérieur : recherche dans le domaine des risques et des pollutions".
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -8114,7 +7934,6 @@ PRÉPARATION ET EMPLOI DES FORCES
 ÉQUIPEMENT DES FORCES
 
 <!-- p. 186 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 <!-- tableau id=p186-t136 pages=186 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -8165,7 +7984,6 @@ Action « Gestion centrale ».
 Elle regroupe les directions (Direction des affaires financières, Direction des affaires juridiques, Direction de la fonction militaire et du personnel civil et Service des moyens généraux) du Secrétariat général pour l’administration dont l’activité dominante concerne la réglementation, le statut des organisations et des effectifs, la préparation et l'exécution du budget et le suivi du règlement de toutes les questions économiques, financières, budgétaires, comptables, fiscales et statistiques.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2006 Programme 212 : Soutien de la politique de la défense -->
 
 Les crédits de cette action sont ventilés au prorata des effectifs des actions de politique publique des programmes relevant du périmètre de gestion du ministère de la Défense.
 
@@ -8198,14 +8016,12 @@ Action « Action sociale ».
 Les crédits de cette action sont ventilés au prorata des effectifs des actions de politique publique des programmes relevant du périmètre de gestion du ministère de la Défense.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 # Programme 146 :
 
 # Équipement des forces
 
 <!-- p. 190 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -8305,7 +8121,6 @@ Les crédits de cette action sont ventilés au prorata des effectifs des actions
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p192-t442 pages=192-194 -->
 - **Titre** : Crédits de paiement
@@ -8401,10 +8216,8 @@ Les crédits de cette action sont ventilés au prorata des effectifs des actions
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -8435,7 +8248,6 @@ Les crédits de cette action sont ventilés au prorata des effectifs des actions
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p196-t131 pages=196 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -8461,7 +8273,6 @@ Les crédits de cette action sont ventilés au prorata des effectifs des actions
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -8491,7 +8302,6 @@ Action n°04 (12,69%)
 Action n°05 (19,79%)
 
 <!-- p. 198 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ### Présentation du programme
 
@@ -8548,7 +8358,6 @@ De plus, cette articulation en actions permet, dans une lecture directe, d’ide
 La cinquième action et les cinq dernières sous-actions correspondantes regroupent les activités de la DGA en matière de préparation et de conduite des opérations d’armement, d’expertise technique, d’essai, de soutien y compris dans le domaine  nucléaire (simulation, sécurité et matière). Elle a pour finalité d’assurer la maîtrise d’ouvrage des programmes et des opérations d’armement, dans un souci de cohérence entre performances techniques, contraintes financières, respect des délais et capacités industrielles.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 Fonctions opérationnelles de la composante terrestre : aéromobilité, combat embarqué, combat débarqué antichar, défense sol-air, frappes dans la profondeur, guerre électronique, simulation, systèmes d’information et de communication (SIC), renseignement, mobilité logistique, agencement de l’espace terrestre, autres opérations d’armement des forces terrestres.
 
@@ -8581,7 +8390,6 @@ cette fonction opérationnelle, composée de cinq sous-actions, concerne les op�
 3 Command Control Communication Computer Intelligence Surveillance Reconnaissance
 
 <!-- p. 200 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ##### Action n° 02 : Équipement des forces terrestres
 
@@ -8620,7 +8428,6 @@ mettent en œuvre, notamment, les réseaux nécessaires au traitement de l’inf
 - mobilité logistique : vise à donner aux forces terrestres les moyens de transport et de déplacement nécessaires à leur action ;
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 - agencement de l’espace terrestre : ensemble des activités permettant de rendre le terrain conforme aux besoins de l’action. Il s’agit d’aider au déploiement des forces amies ou de réduire les possibilités de mouvement de l’adversaire en entravant sa progression par la mise en œuvre d’obstacles. Il s’agit, également, de permettre l’installation des forces amies.
 
@@ -8669,7 +8476,6 @@ SCALP-EG, AASM) : réaliser ou moderniser  les moyens de la composante navale n�
 - "C4ISR" : réaliser ou moderniser les systèmes d'information, de surveillance, de reconnaissance, de communication et de commandement de la composante nava.
 
 <!-- p. 202 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ##### Action n° 04 : Équipement des forces aériennes
 
@@ -8716,7 +8522,6 @@ FASF) a pour finalité la fourniture des équipements nécessaires à l’exerci
 - « Renseignement » a pour finalité la réalisation ou la modernisation des moyens de surveillance et de recueil de l’information.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ##### Action n° 05 : Préparation et conduite des opérations d’armement
 
@@ -8777,7 +8582,6 @@ L’ensemble des crédits du BOP DGA afférents aux rémunérations et charges s
 4 Hors soutien aux exportations d’armement qui relèvent du programme « environnement et prospective de la politique de défense ».
 
 <!-- p. 204 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### Nucléaire
 
@@ -8816,7 +8620,6 @@ Le périmètre des quatre premiers indicateurs ("taux de réalisation des équip
 Afin de disposer d’une vue complète sur la réalisation des équipements de chacune des composantes sont mis en regard les trois axes de la qualité pour la conduite de projets d’équipements : la maîtrise des coûts, des délais et des performances techniques.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p205-t097 pages=205 -->
 - **Titre** : Indicateur n° 1 : Taux de réalisation des équipements principaux de la composante interarmées
@@ -8874,7 +8677,6 @@ En 2006, il s’agit de mesurer l’atteinte des affaires suivantes :
 En 2006, les programmes d’armement suivis par l’EMA vont ainsi contribuer, d’une part, à la fonction opérationnelle dissuasion et, d’autre part, à la fonction opérationnelle dédiée aux systèmes d’information, de commandement et de renseignement.
 
 <!-- p. 206 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### Sous-indicateur 1.2 : Evolution annuelle moyenne des devis à terminaison de la composante interarmées
 
@@ -8918,7 +8720,6 @@ Les principaux programmes d’armement terrestres concernés sont l’hélicopt�
 ###### Précisions méthodologiques :
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 - Sources des données : Cet indicateur est établi par l’EMAT à partir d’éléments fournis par la DGA. Il s’agit d’un indicateur nouveau, construit à partir de 2005.
 
@@ -8968,7 +8769,6 @@ Les principaux programmes d'armement navals concernés sont :
 - SNLE nouvelle génération (NG), et adaptation M51 des SNLE,
 
 <!-- p. 208 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 - adaptation ASMP A sur le Rafale,
 
@@ -9049,7 +8849,6 @@ Sources des données : Cet indicateur est établi par l'EMM à partir d'élémen
 Explications sur la construction de l'indicateur : L'indicateur s'appuie sur les données suivies par la DGA et l'EMM, à savoir l'état des commandes et des livraisons prévues et réalisées en d'année pour chacune des opérations d'armement choisies, ou à défaut le franchissement d'autres affaires significatives marquant l'avancée des opérations d'armement.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 L’affaire est une commande, une livraison, un jalon technique ou une étape importante du programme à franchir dans l’année considérée.
 
@@ -9095,7 +8894,6 @@ Explications : A partir de 2007, ce sous-indicateur  traduira l'évolution des p
 Les principaux programmes d’armement aérien concernés sont le Rafale, le Mirage 2000 N-K3, l’avion de transport futur, l'avion de Transport à long rayon d’action (TLRA), l’armement air-sol modulaire (AASM), le système de missile de croisière à longue portée d’emploi général (SCALP-EG), le missile d’interception de combat et d’autodéfense (MICA), la famille de systèmes sol-air futurs (FSAF), le système de commandement et de conduite des opérations aériennes (SCCOA), et la rénovation du système de détection et de contrôle aéroporté (SDCA)
 
 <!-- p. 210 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### Sous-indicateur 4.1 : progression dans la réalisation des opérations d’armement de l’armée de l’air
 
@@ -9145,7 +8943,6 @@ Explications : à partir de 2007, ce sous-indicateur  traduira l'évolution des 
 La finalité de cet indicateur est de contrôler le montant des intérêts moratoires payés et d’analyser leurs causes pour tenter d’en réduire le montant.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### Sous-indicateur 5.1 : Montants des intérêts moratoires versés.
 
@@ -9200,7 +8997,6 @@ Une cible de 90 % permet de garantir la réalisation de ces autres opérations d
 ###### Précisions méthodologiques:
 
 <!-- p. 212 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 - Sources des données : Cet indicateur est établi par l’EMAT. Il s’agit d’un indicateur nouveau, construit à partir de 2005.
 
@@ -9247,7 +9043,6 @@ Rapport entre le volume d'autorisation d'engagement (AE) au profit de ces autres
 Une cible de 90 % permet de garantir la réalisation de ces autres opérations d'armement en ne faisant pas porter les aléas de gestion sur les seules petites opérations d'armement, mais aussi sur les grands programmes.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ## Projet annuel de performances :
 
@@ -9347,7 +9142,6 @@ Une cible de 90 % permet de garantir la réalisation de ces autres opérations d
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ##### Dépenses de personnel (titre 2)
 
@@ -9372,7 +9166,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ##### Éléments sur les effets de structure
 
@@ -9415,7 +9208,6 @@ Les prévisions de flux d'entrées et de sorties sont réparties de manière ind
 De manière globale au niveau du ministère, les prévisions de sorties, comprenant à la fois les départs définitifs (retraite, démission, non renouvellement de contrats, décès) et d'autres sorties (service détaché, personnels hors budget en vertu du décret 62-925 du 3 août 1962, en position de non-activité) sont estimées à 37.400 dont plus de 30.000 départs définitifs. Ces sorties se décomposent en environ 32.500 pour les militaires et 4.500 pour les civils. L'évolution du plafond d'emploi du ministère (+190 ETPT après transferts) se traduira par des flux d'emplois du même ordre, compte tenu des incertitudes affectant les entrées autres que les recrutements (réintégration, retour de personnels hors budget, retour des personnels mis à la disposition de GIAT Industries et de DCN).
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### 3. Glissement vieillesse technicité (GVT)
 
@@ -9460,7 +9252,6 @@ ATE : Agent technique de l'électronique
 CER : Contrôleur civil de la circulation aérienne "essais-réceptions"
 
 <!-- p. 218 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 IAT : Indemnité d'administration et de technicité
 
@@ -9533,7 +9324,6 @@ Volontaires
 - Hypothèses de sorties / d'entrées Pour ce programme, les flux d'entrées civils et militaires sont évalués à 1 042 (732 pour les civils et 310 pour les militaires) pour des flux de sorties de 1 071 (772 pour les civils et 299 pour les militaires), soit un solde de - 29 pour le programme. Ces flux constituent les entrées et sorties prévisionnelles réalisées entre le 1er janvier et le 31 décembre
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 2006 : afin de les exprimer en ETPT, il convient de les réduire de moitié comme explicité supra, soit 521 entrées et 536 sorties pour un solde de - 15 ETPT.
 
@@ -9579,7 +9369,6 @@ Volontaires
 Les principales mesures catégorielles relatives au régime indemnitaire qui affectent le programme se décomposent comme suit :
 
 <!-- p. 220 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p220-t091 pages=220 -->
 | Mesures catégorielles relatives au régime indemnitaire | Montant (en milliers d'euros ) |  |
@@ -9590,7 +9379,6 @@ Les principales mesures catégorielles relatives au régime indemnitaire qui aff
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p221-t122 pages=221 -->
 - **Titre** : Effectifs et activité des services
@@ -9604,7 +9392,6 @@ Les principales mesures catégorielles relatives au régime indemnitaire qui aff
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p222-t078 pages=222 -->
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |  |
@@ -9633,7 +9420,6 @@ Les effectifs concernés par la sous-action 89 sont de 14 865. Ils sont constitu
 La sous-action 91 "Soutien autres programmes" de l'action 5 porte les militaires et les civils de la DGA affectés à l'action 1 du programme 1 pour les raisons présentées dans ce programme.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ##### Autres éléments
 
@@ -9686,7 +9472,6 @@ Sigle ou acronyme : ASMPA
 ###### Nom du PRG : missile Air Sol Moyenne Portée Améliorée
 
 <!-- p. 224 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### I - BESOINS OPERATIONNELS
 
@@ -9750,7 +9535,6 @@ Charge utile TNA : CEA/DAM.
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### V - Aspects financiers
 
@@ -9810,7 +9594,6 @@ La sous-action "dissuasion - M51" correspond au programme M51 (développement et
 Le programme correspond à la conception et à la réalisation du vecteur M51. Il ne comprend pas la réalisation des têtes nucléaires emportées par le vecteur ni les travaux d'adaptation des SNLE au missile. Le missile M51 existera en deux versions : le M51.1, mis en service en 2010, sera équipé des têtes nucléaires TN75 actuelles ; le M51.2, à partir de 2015, emportera les têtes nucléaires
 
 <!-- p. 226 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 TNO, dont le concept a été validé lors de la dernière campagne d'essais et dont la garantie de fonctionnement sera assurée par la simulation, ainsi que de nouvelles aides à la pénétration plus performantes.
 
@@ -9854,7 +9637,6 @@ Charge utile TNO : CEA/DAM ;
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### V - Aspects financiers
 
@@ -9914,7 +9696,6 @@ ASMP : maintien en condition opérationnelle du missile air sol moyenne portée 
 ###### Charges ASMP.
 
 <!-- p. 228 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p228-t091 pages=228 -->
 - **Titre** : 1.3 - Description technique
@@ -9972,7 +9753,6 @@ Charges : CEA/DAM
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p229-t078 pages=229 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -10037,7 +9817,6 @@ Elles sont exprimées en terme de capacité de traitement, de production et d'ex
 - durée de vie du satellite: 4 à 5 ans.
 
 <!-- p. 230 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### 3.2 - Aspects industriels et commerciaux
 
@@ -10096,7 +9875,6 @@ Programme mené en coopération européenne (comité directeur France-Espagne, B
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p231-t078 pages=231 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -10156,7 +9934,6 @@ La sûreté et la sécurité des télécommunications contre les agressions éle
 - une reconfiguration automatique des cheminements des communications ;
 
 <!-- p. 232 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 - le chiffrement des artères et le contrôle d'accès ;
 
@@ -10207,7 +9984,6 @@ De nombreux sous- traitants, dont les opérateurs France Télécom et Télécom 
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p233-t078 pages=233 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -10268,7 +10044,6 @@ Le système SYRACUSE III est constitué :
 - de modems assurant la protection des communications contre le brouillage.
 
 <!-- p. 234 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### III - DESCRIPTION TECHNIQUE
 
@@ -10328,7 +10103,6 @@ L'offre européenne a été choisie dans le cadre du projet SATCOM OTAN post 200
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### V - Aspects financiers
 
@@ -10390,7 +10164,6 @@ Le MIDS est un terminal multi-applications de transmissions de données numéris
 Le programme est limité aux phases de développement et de fabrication. La production des terminaux MIDS et leur intégration sur les porteurs est hors du programme.
 
 <!-- p. 236 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 Selon la cible initiale prévue,  643 terminaux devraient équiper le Rafale de la Marine et de l'armée de l'air (361), les stations- sols de l'armée de l'air (106), des navires (20), et les plates -formes de l'armée de terre (156).  Au titre de la coopération internationale, 3563 terminaux seront produits (Etats-Unis : 1967, France : 643, Italie : 454, Espagne : 233, Allemagne : 266).
 
@@ -10437,7 +10210,6 @@ Un contrat a été passé pour assurer la continuité du soutien des terminaux p
 (**) : L'échéancier de livraison du lot 2 dépend de la commande
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### V - Aspects financiers
 
@@ -10485,7 +10257,6 @@ Systèmes d'information contribuant à l'anticipation, au pilotage des crises et
 La sous-action comprend notamment les programmes SSO étape 1 (production et exploitation d'images optique et radar à des fins de renseignement d'origine image), SYRACUSE II (système de télécommunication par satellite actuel), SICA (système d'information et de commandement des armées), SELTIC (système d'élaboration, de transport et de gestion de clés de chiffrement), MATILDE (stations de transmission HF d'infrastructure des armées). La sous-action comprend aussi une multitude de petites opérations SIC.
 
 <!-- p. 238 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p238-t107 pages=238 -->
 - **Titre** : 1.2 - Contenu physique
@@ -10546,7 +10317,6 @@ La sous-action comprend notamment les programmes SSO étape 1 (production et exp
 *achèvement des déploiements SICA étape 4 avec déploiement du système d'information de la DRM. L’ensemble des postes de travail ont été livrés, les logiciels et réseaux seront déployés en 2006 et 2007.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### III - ASPECTS FINANCIERS
 
@@ -10605,7 +10375,6 @@ La sous-action comprend notamment les programmes DETECBIO (détection au plus t�
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p240-t091 pages=240 -->
 - **Titre** : 1.3 - Description technique
@@ -10656,7 +10425,6 @@ La sous-action comprend notamment les programmes DETECBIO (détection au plus t�
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### III - ASPECTS FINANCIERS
 
@@ -10715,7 +10483,6 @@ Sigle ou acronyme : NH 90             Nom du PRG : Hélicoptère NH 90
 Le NH-90 est un hélicoptère de la classe des 9 - 10 tonnes réalisé en coopération européenne et destiné au renouvellement des flottes de transport tactique et de lutte anti sous marine pour la France, l'Allemagne, L'Italie, les Pays-Bas et le Portugal. Il se décline en deux versions principales, le TTH (Tactical Transport Helicopter) et le NFH (NATO Frigate Helicopter). Le TTH remplacera les Puma de l'armée de Terre. Ses missions principales seront le transport tactique de véhicules de combat, l'héliportage de 14 à 20 commandos et l'hélitransport dans la version Terre. Les missions secondaires seront l'appui feu, le parachutage, l'évacuation de blessés ou l'utilisation dans le rôle de poste de commandement volant dans l'armée de Terre.
 
 <!-- p. 242 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p242-t160 pages=242 -->
 - **Titre** : 1.2 - Cible
@@ -10766,7 +10533,6 @@ Le programme est conduit par l'OTAN avec la NAHEMO (NATO Helicopter Management O
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### V - ASPECTS FINANCIERS
 
@@ -10832,7 +10598,6 @@ HAP : 4 missiles air-air Mistral + canon de 30 mm + roquettes non guidées.
 HAD : 4 missiles air-air Mistral + canon de 30 mm + roquettes guidées et non guidées + missiles de destruction d'objectifs au sol.
 
 <!-- p. 244 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### 3.2 - Aspects industriels et commerciaux et coopération internationale
 
@@ -10896,7 +10661,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### Sous-action 23 Aéromobilité
 
@@ -10957,7 +10721,6 @@ Industriels divers du domaine de l'aéronautique.
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 246 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p246-t078 pages=246 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -11017,7 +10780,6 @@ Le maître d’œuvre principal est GIAT INDUSTRIES. Les principaux coopérants 
 Les 390 chars Leclerc commandés par les Emirats Arabes Unis (EAU) ont été livrés.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -11073,7 +10835,6 @@ Les 390 chars Leclerc commandés par les Emirats Arabes Unis (EAU) ont été liv
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 248 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p248-t078 pages=248 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -11131,7 +10892,6 @@ AMX 10RC : Maîtrise d'œuvre assurée par la société GIAT Industries.
 VBL : Maîtrise d'œuvre assurée par la société Panhard.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -11186,7 +10946,6 @@ VBL : Maîtrise d'œuvre assurée par la société Panhard.
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 250 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p250-t078 pages=250 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -11239,7 +10998,6 @@ Des équipements spécifiques complètent la dotation des chefs (groupes et sect
 Maîtrise d'œuvre assurée par la société SAGEM, à l'issue d'une mise en concurrence sous forme de marchés de définition.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -11308,7 +11066,6 @@ Véhicule de Combat de l'Infanterie : assurer le transport, la protection et le 
 Véhicule Poste de Commandement : assurer l'accueil, le transport et la protection des moyens de commandement de ces mêmes unités d'infanterie mais également des unités dotées de chars Leclerc.
 
 <!-- p. 252 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p252-t107 pages=252 -->
 - **Titre** : 1.2 - Cible
@@ -11369,7 +11126,6 @@ Maîtrise d'ouvrage industriel (MOI) assurée par un groupement d'entreprises co
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### V - ASPECTS FINANCIERS
 
@@ -11433,7 +11189,6 @@ Valo VAB : système d’armes principal de l’infanterie des brigades légères
 ERYX : système antichar courte portée dotant la totalité des sections d’infanterie d’une capacité de destruction entre 50 et 600 mètres de la plupart des chars actuellement en service.
 
 <!-- p. 254 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 AMX10P/Rénovation : Vise à améliorer la protection, et garantir la disponibilité technique jusqu'à leur retrait du service des véhicules de combat principaux de l’infanterie des brigades blindées et mécanisées qui composent, avec l’emploi des chars LECLERC, le noyau de coercition de l’armée de terre.
 
@@ -11491,7 +11246,6 @@ ERYX: maîtrise d'œuvre assurée par la société MBDA
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p255-t092 pages=255 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -11547,7 +11301,6 @@ Les performances du missile sont classifiées.
 Programme en coopération franco-italienne, intégré à l'OCCAR depuis 1999, et confié au GIE Eurosam formé par THALES, MBDA France et MBDA Italia. Financement paritaire des travaux communs (développement, industrialisation, logistique).
 
 <!-- p. 256 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -11618,7 +11371,6 @@ Fonction opérationnelle Défense sol-air
 Protéger les forces terrestres et les installations contre les attaques aériennes.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p257-t107 pages=257 -->
 - **Titre** : 1.2 - Cible
@@ -11670,7 +11422,6 @@ RMV Mistral : lancement de la réalisation en 2005, premières livraisons en 201
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### V - ASPECTS FINANCIERS
 
@@ -11729,7 +11480,6 @@ Localisation des batteries adverses composées de canons, mortiers ou de lance-r
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### II - CONTENU PHYSIQUE
 
@@ -11790,7 +11540,6 @@ Programme mené en coopération internationale (FR, GE, UK). Le programme est g�
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 260 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p260-t078 pages=260 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -11847,7 +11596,6 @@ LRM NG : Maîtrise d'œuvre assurée par Lockheed Martin avec participation de M
 Canon CAESAR : Maîtrise d'œuvre assurée par GIAT Industries avec participation de Renault et EADS System.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### III - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -11897,7 +11645,6 @@ Canon CAESAR : Maîtrise d'œuvre assurée par GIAT Industries avec participatio
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 262 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p262-t078 pages=262 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -11960,7 +11707,6 @@ Sans objet.
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 version V1+ et fabrication du prototype
 
@@ -12022,7 +11768,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 Fonction opérationnelle : Simulation
 
 <!-- p. 264 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### I – CARACTERISTIQUES
 
@@ -12087,7 +11832,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### Sous-action 35 - Systèmes d’information et de communication - PR4G
 
@@ -12153,7 +11897,6 @@ Maître d'œuvre : THALES COMMUNICATIONS.
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### V ASPECTS FINANCIERS
 
@@ -12209,7 +11952,6 @@ Mettre en œuvre les réseaux nécessaires au traitement de l'information et à 
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### II- CONTENU PHYSIQUE
 
@@ -12252,7 +11994,6 @@ Valorisation RITA et ATLAS Canon : Maîtrise d'œuvre assurée par la société 
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p268-t091 pages=268 -->
 - **Titre** : 4.2 - Echéancier commandes-Livraisons
@@ -12290,7 +12031,6 @@ Valorisation RITA et ATLAS Canon : Maîtrise d'œuvre assurée par la société 
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p269-t078 pages=269 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -12346,7 +12086,6 @@ RAPSODIE : radar terrestre, offrant d'une part une capacité de surveillance d'u
 DRAC: la maîtrise d'œuvre est confiée à la société EADS.
 
 <!-- p. 270 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### III - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -12395,7 +12134,6 @@ DRAC: la maîtrise d'œuvre est confiée à la société EADS.
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p271-t078 pages=271 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -12464,7 +12202,6 @@ PPT: Porteur Polyvalent Terrestre, porteur logistique adapté, disposant d'une b
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### V - ASPECTS FINANCIERS
 
@@ -12523,7 +12260,6 @@ Rendre le terrain conforme aux besoins de l'action. Aider au déploiement des fo
 Outre les programmes cités ci-dessus, la sous-action contient l'opération EGACOD, les matériels de franchissement, d'aide au déploiement (grues, bouteurs, engins du génie), de production d'énergie, de déminage et de contre-mobilité (disperseurs de mines).
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### III - DESCRIPTION TECHNIQUE
 
@@ -12578,7 +12314,6 @@ SPRAT : Maîtrise d'œuvre assurée par la société CNIM
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 274 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p274-t078 pages=274 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -12633,7 +12368,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p275-t091 pages=275 -->
 - **Titre** : 2.2 - Echéancier commandes-livraisons (s'il y a lieu)
@@ -12689,7 +12423,6 @@ Nationales : Programmes Leclerc, Caesar, FSAF, Félin, VBCI.
 Interarmées.
 
 <!-- p. 276 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### IV - ASPECTS FINANCIERS
 
@@ -12740,7 +12473,6 @@ Les crédits liés aux personnes (titre III) de ces organismes et destinés à l
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ##### Grands projets
 
@@ -12794,7 +12526,6 @@ SNLE NG :
 - partie navire : DCN ;- partie propulsion : Technicatome et DCN ; - système d'exploitation tactique : Thales et DCN.Adaptation au M51 : Maîtrise d'œuvre DCN, sous-traitance à la société CNIM.
 
 <!-- p. 278 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -12846,7 +12577,6 @@ SNLE NG :
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### V - Aspects financiers
 
@@ -12906,7 +12636,6 @@ le maintien en condition opérationnelle des missiles MSBS et les opérations d'
 l'adaptation à l'ASMP-A du Rafale standard F3 Marine, qui opère à partir du Charles de Gaulle (indissociable des sous-actions 3-46, 4-69 et 4-65) ;
 
 <!-- p. 280 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 le démantèlement des SNLE type Le Redoutable ;
 
@@ -12962,7 +12691,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 Sous-action  44 – sauvegarde Sigle ou acronyme :  44 - Sauvegarde
 
@@ -13015,7 +12743,6 @@ SPATIONAV : SOFRELOG.
 Financement par la défense (part marine 19 M€) et par le ministère de l'équipement (à hauteur de 2,6 M€).
 
 <!-- p. 282 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -13074,7 +12801,6 @@ Sigle ou acronyme : PA2 Nom du PRG  : Deuxième Porte-Avions
 Le deuxième porte-avions a pour mission de garantir à la France la disponibilité permanente de son groupe aéronaval, ceci à l'horizon de la seconde IPER (interruption programmée pour entretien et réparation) du porte-avions Charles de Gaulle, soit mi-2014. Ses missions sont destinés à couvrir, dans le cadre plus général de l'action contre la terre depuis la mer, la mise en oeuvre de la composante nucléaire embarquée, la projection de puissance et la maîtrise des espaces aéromaritimes.
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p283-t107 pages=283 -->
 - **Titre** : 1.2 - Cible
@@ -13125,7 +12851,6 @@ La coopération avec le Royaume-Uni conduira vraisemblablement à une optimisati
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### V - ASPECTS FINANCIERS
 
@@ -13179,7 +12904,6 @@ Outre le programme Rafale, la sous-action comprend l'opération "Rafale post-F3"
 Les opérations décrites sont indissociables des sous-actions 4-69, 3-43 et 4-65.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### III - DESCRIPTION TECHNIQUE
 
@@ -13228,7 +12952,6 @@ Le Rafale est en concurrence au plan international avec le Typhoon (EADS), le F-
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### V - ASPECTS FINANCIERS
 
@@ -13286,7 +13009,6 @@ Au sein de la famille de missiles air-sol tirés à distance de sécurité, le m
 Réalisation des missiles et intégration au RAFALE Marine sur porte-avions Charles de Gaulle.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### III - DESCRITION TECHNIQUE
 
@@ -13337,7 +13059,6 @@ Le programme fait l'objet d'une coopération industrielle avec le Royaume-Uni (M
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 288 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p288-t078 pages=288 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -13390,7 +13111,6 @@ Il existe deux kits de guidage offrant chacun un type de précision : décamétr
 Maître d'œuvre industriel : SAFRAN pour le développement et la production des kits.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER - COMMANDES-LIVRAISONS
 
@@ -13449,7 +13169,6 @@ Les montants  d’AE 2006 ne tiennent pas compte des reports qui interviendront 
 Missile de croisière naval (MDCN) : Conduite d'opérations vers la terre en disposant d'une capacité de frappe dans la profondeur sur les frégates multi-missions et sur les sous-marins Barracuda.
 
 <!-- p. 290 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 SEM STD 5 : Attaque de précision métrique et attaque de jour et de nuit d’objectifs terrestres à partir de bases terrestres et du groupe aéronaval. Reconnaissance tactique de jour et de nuit d’objectifs maritimes et terrestres à partir de bases terrestres et du groupe aéronaval.
 
@@ -13502,7 +13221,6 @@ Les systèmes de préparation de missions sont classés dans la catégorie des S
 SEM STD 5 : compatibilité avec l’environnement électromagnétique du porte-avions Charles de Gaulle pour tous les nouveaux équipements du standard 5.
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 POD DAMOCLES : ce pod est utilisable sur tous les standards de SEM existants. Pour le STD 5 : activation de toutes les fonctions résidentes du pod.
 
@@ -13552,7 +13270,6 @@ SLPRM : Les maîtres d'œuvre de ces opérations d'armement sont SAFRAN (branche
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p292-t091 pages=292 -->
 - **Titre** : Post modernisation SEM
@@ -13607,7 +13324,6 @@ SLPRM : Les maîtres d'œuvre de ces opérations d'armement sont SAFRAN (branche
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p293-t091 pages=293 -->
 - **Titre** : Post modernisation SEM
@@ -13659,7 +13375,6 @@ SLPRM : Les maîtres d'œuvre de ces opérations d'armement sont SAFRAN (branche
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 294 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p294-t078 pages=294 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -13714,7 +13429,6 @@ En version NFH, la vitesse sera de l'ordre de 260 km/h avec une distance franchi
 La puissance maximale continue de la motorisation est de 2 x 1500 kW.
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### 3.2 - Aspects industriels et commerciaux
 
@@ -13769,7 +13483,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 ###### Sigle ou acronyme : 51 - Lutte sur mer contre menaces aérienne, maritime et sous-marine - MU 90
 
 <!-- p. 296 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### I - BESOINS OPERATIONNELS
 
@@ -13827,7 +13540,6 @@ Exportations : l'Allemagne a commandé 285 torpilles ; le Danemark  30 torpilles
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### V - ASPECTS FINANCIERS
 
@@ -13885,7 +13597,6 @@ Le MICA est un missile air air à ailes longues, d'une longueur de 3,1m, d'une m
 Le MICA confère au porteur une capacité multicibles "tire et oublie". La portée est très supérieure à 50 km en haute altitude et le missile peut opérer dans une ambiance sévère de contre-mesures.
 
 <!-- p. 298 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### 3.2 - Aspects industriel et commerciaux
 
@@ -13935,7 +13646,6 @@ Le maître d'œuvre industriel est MBDA France. Export vers Taïwan, le Qatar, l
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p299-t078 pages=299 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -13986,7 +13696,6 @@ Capacité de stockage des armes : >18 armes
 La maîtrise d'œuvre d'ensemble du navire est confiée à la société DCN. Dans le domaine spécifique de la chaufferie nucléaire, le commissariat à l'énergie atomique (CEA) assure la maîtrise d'ouvrage par délégation, la société TECHNICATOME étant maître d'œuvre. Pour le stade de réalisation, DCN et Technicatome travailleront en cotraitance dans le cadre d'un GME.
 
 <!-- p. 300 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### IV- CALENDRIER - DATES CLES - ECHEANCIER - COMMANDES-LIVRAISONS
 
@@ -14048,7 +13757,6 @@ Les frégates :
 garantissent la sûreté de la FOST et participent au dispositif permanent de prévention et de réaction immédiate ;
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 assurent la maîtrise du milieu aéromaritime au large et dans les zones littorales, dans un cadre interarmées de participation active tant au soutien du groupe aéronaval qu'aux opérations amphibies : frappe dans la profondeur (au moyen de missiles de croisière navals), lutte au-dessus de la surface(*), pré-positionnement, surveillance, service public (toutes FREMM), action vers la terre (FREMM AVT) et action anti sous-marine (FREMM ASM) ;
 
@@ -14094,7 +13802,6 @@ Maîtrise du coût global de possession : équipage réduit (108, détachement h
 Ce programme est conduit en coopération avec l'Italie. Le marché de réalisation est porté par le groupement industriel franco-italien Armaris - Orrizonte. La coopération permettra à l'industrie française dont DCN actionnaire d'Armaris de s'inscrire sur un marché global de 27 frégates, lui assurant ainsi un plan de charge cohérent avec le contrat d'entreprise sur la période 2003-2008. Il lui permettra d'autre part de nouer des alliances industrielles en Europe.
 
 <!-- p. 302 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER - COMMANDES-LIVRAISONS
 
@@ -14151,7 +13858,6 @@ Le cas échéant, les crédits supplémentaires nécessaires aux besoins à couv
 ###### (Principal anti-air missile system).
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### I - BESOINS OPERATIONNELS
 
@@ -14207,7 +13913,6 @@ Données classifiées
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### IV - ASPECTS FINANCIERS
 
@@ -14269,7 +13974,6 @@ La frégate, d'un déplacement d'environ 6700 tonnes (7000 tonnes en fin de vie)
 Equipage : 193 personnes, Propulsion type CODOG ( turbines et diesels ).
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 Vitesse maximale de 29 nœuds, Distance franchissable : 7000 Nq à 18 nœuds, Durée de vie : 25 ans.
 
@@ -14330,7 +14034,6 @@ La production et les essais sont réalisés par DCN Lorient côté français, et
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 306 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p306-t078 pages=306 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -14377,7 +14080,6 @@ Les performances du missile sont classifiées.
 Programme en coopération franco-italienne dont le gestion est confiée à l'OCCAR. La maîtrise d'œuvre industrielle est confié au GIE Eurosam formé par THALES, MBDA France et MBDA Italia. Financement paritaire des travaux communs (développement, industrialisation, logistique).
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### III- CALENDRIER - DATES CLES - ECHEANCIER - COMMANDES-LIVRAISONS
 
@@ -14441,7 +14143,6 @@ L'objectif est de maintenir la capacité des unités à lutter sur mer contre le
 Les unités concernées sont notamment :
 
 <!-- p. 308 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 les ATL2 pour pérenniser leurs capacités de détection et de lutte contre les sous marins, de recherche et sauvetage, de recueil de renseignement ;
 
@@ -14503,7 +14204,6 @@ L'opération prend par ailleurs en compte la rénovation pyrotechnique du parc d
 Le développement du missile MIDE ;
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 Le développement et la production des missiles Mistral rénovés.
 
@@ -14548,7 +14248,6 @@ Intégration sur les bâtiments de surface : DCN, Thales ;
 Systèmes acoustiques et de guerre des mines : Thales, DCN.
 
 <!-- p. 310 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER - COMMANDES-LIVRAISONS
 
@@ -14590,7 +14289,6 @@ Systèmes acoustiques et de guerre des mines : Thales, DCN.
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p311-t078 pages=311 -->
 | Années | + | >2005 | 2005 | 2006 | 2007 | 2008 | Ap 2008 | Cible totale |
@@ -14645,7 +14343,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### Sous-action 59, lutte contre les mines
 
@@ -14712,7 +14409,6 @@ Modernisation des CMT : DCN, Thalès.
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p313-t078 pages=313 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -14763,7 +14459,6 @@ Le BPC d'un déplacement d'environ 21500 tonnes à pleine charge est doté d'ins
 Maîtrise d'œuvre industrielle DCN
 
 <!-- p. 314 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### IV- CALENDRIER - DATES CLES - ECHEANCIER - COMMANDES-LIVRAISONS
 
@@ -14816,7 +14511,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### Sous-action 62 C4ISR des forces navales
 
@@ -14870,7 +14564,6 @@ II - CONTENU PHYSIQUE : Le contenu des opérations est le suivant :
 - TELECOMARSAT : opération ayant pour but de fournir aux forces déployées dans le monde une connexion permanente haut débit longue distance essentielle pour le raccordement de 37 bâtiments à la plupart des réseaux de communications Marine et applications informatiques Marine. L'opération consiste principalement à doter les bâtiments non équipés de SYRACUSE d'antennes asservies de télécommunications par satellites commerciaux en SHF.
 
 <!-- p. 316 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### III - DESCRIPTION TECHNIQUE
 
@@ -14911,7 +14604,6 @@ Les principaux industriels concernés sont les sociétés Thalès et DCN. Les av
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p317-t195 pages=317 -->
 | Années | Avant 2005 | 2005 | 2006 | Ult. | Cible totale |
@@ -14951,7 +14643,6 @@ Les principaux industriels concernés sont les sociétés Thalès et DCN. Les av
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 318 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p318-t078 pages=318 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -14996,7 +14687,6 @@ Aspects industriels et commerciaux : Systèmes de combat : DCN, Thalès.
 Sans objet s'agissant d'actions diverses destinées à assurer la cohérence d'ensemble des systèmes et équipements
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### V - ASPECTS FINANCIERS
 
@@ -15048,7 +14738,6 @@ En tant qu'organisme mixte (DGA et Marine), la CPPE rend des avis au délégué 
 Par ailleurs, la CPPE est l'organisme habilité à délivrer les autorisations  de naviguer aux bâtiments militaires sur la base du constat de leur conformité aux exigences de sécurité maritime. C'est une spécificité des bâtiments militaires, les bâtiments de la marine marchande obtenant ces autorisations du ministère des transports.
 
 <!-- p. 320 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### II - Unités concernées
 
@@ -15101,7 +14790,6 @@ Les crédits liés aux installations (titre 3 et titre 5) : la CPPE ne dispose p
 Les crédits liés aux personnes (titre 3 et titre 5) : les crédits de ce type (mutation, alimentation, etc…) ont été positionnés par convention dans l'action "Préparation des forces navales" du programme "Préparation et emploi des forces".
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ##### Action n° 04 : Équipement des forces aériennes
 
@@ -15161,7 +14849,6 @@ C 135 : Les travaux seront réalisés par Air France Industries (maître d'œuvr
 M2000N-K3 : Le marché principal est passé en co-traitance à Dassault Aviation, MBDA-F et Thales Optronique. Dassault Aviation assure la coordination technique.
 
 <!-- p. 322 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### II- CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -15216,7 +14903,6 @@ M2000N-K3 : Le marché principal est passé en co-traitance à Dassault Aviation
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p323-t078 pages=323 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -15281,7 +14967,6 @@ Le TLRA est un quadriréacteur de type A340-200.
 Les aéronefs seront capables d'acheminer sans escale technique :
 
 <!-- p. 324 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 26 tonnes (160 passagers avec fret et bagages) sur 5500 NM ;
 
@@ -15335,7 +15020,6 @@ Les appareils pourront être mis à la disposition de "l'European Airlift Center
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p325-t078 pages=325 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -15386,7 +15070,6 @@ La réalisation du programme s'est faite selon une approche de type commercial p
 Le programme est réalisé en coopération à 6 pays : Allemagne, France, Espagne, Royaume-Uni, Turquie et Belgique (qui achète un avion pour le Luxembourg). La gestion du programme est confiée à l'OCCAR (organisme conjoint de coopération en matière d'armement).
 
 <!-- p. 326 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -15442,7 +15125,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### Sous-action 68 - Projection de forces
 
@@ -15497,7 +15179,6 @@ Réno C130 : Garantir le maintien de la navigabilité des C130 par mise à nivea
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### III ASPECTS FINANCIERS
 
@@ -15547,7 +15228,6 @@ L'avion Rafale est un appareil polyvalent susceptible d'effectuer les missions s
 Le programme Rafale ne peut être dissocié d'autres opérations figurant dans d'autres sous-actions : SA 46 (action contre la terre depuis la mer : Rafale Marine); SA 43 et 65 pour les adaptations ASMPA (respectivement marine et air)
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p329-t091 pages=329 -->
 - **Titre** : 1.2-  Cible
@@ -15591,7 +15271,6 @@ L'architecture industrielle du programme est confiée à Dassault Aviation (DA),
 Le Rafale est en concurrence au plan international avec le Typhoon (EADS), le F-15 (Boeing) et le JSF (Lockeed-Boeing).
 
 <!-- p. 330 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -15637,7 +15316,6 @@ Le Rafale est en concurrence au plan international avec le Typhoon (EADS), le F-
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p331-t078 pages=331 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -15696,7 +15374,6 @@ Temps maximal de vol (avec ravitaillement en vol) : 10 heures.
 Cellule et coordination industrielle : Dassault-Aviation
 
 <!-- p. 332 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 Moteur : SNECMA (groupe SAFRAN)
 
@@ -15750,7 +15427,6 @@ Contre-mesures : Thales, Matra
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p333-t078 pages=333 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -15810,7 +15486,6 @@ La maîtrise d'œuvre industrielle est confiée à SAFRAN.
 L'AASM est proposé à l'exportation.
 
 <!-- p. 334 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -15864,7 +15539,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### Sous action 73 - Frappe dans la profondeur - SCALP-EG
 
@@ -15925,7 +15599,6 @@ Le programme fait l'objet d'une coopération industrielle avec le Royaume-Uni (M
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### V - ASPECTS FINANCIERS
 
@@ -15985,7 +15658,6 @@ PDL : Pod permettant l'illumination laser d'objectifs (de jour comme de nuit sui
 Bombes et munitions : Equipements spécialisés pour appareils en service.
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### 1.4 - Aspects industriels et internationaux
 
@@ -16045,7 +15717,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### Sous-action 75 - RESCO
 
@@ -16110,7 +15781,6 @@ Parmi les 6 EC 725 commandés avant 2003, 2 sont issus d'un programme (programme
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
@@ -16169,7 +15839,6 @@ moteur M53 P2 de 9500 dans de poussée ;
 configuration: 4 MICA EM + 2 MAGIC + 2 x 2000 litres + 1 x 1300 litres.
 
 <!-- p. 340 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### 3.2 - Aspects industriels et commerciaux
 
@@ -16229,7 +15898,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### Sous-action 77 - Sûreté du domaine aérien et spatial – SCCOA
 
@@ -16293,7 +15961,6 @@ Maîtrise d'œuvre système : MOSS SAS.
 Consultation internationale pour les opérations réalisées dans le cadre de l'OTAN.
 
 <!-- p. 342 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### 3.3 Coopération et export
 
@@ -16338,7 +16005,6 @@ Exportation: possibilité d'exporter principalement des radars, des systèmes de
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p343-t078 pages=343 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -16398,7 +16064,6 @@ Le maître d'œuvre industriel est MBDA-France.
 Export vers Taïwan, le Qatar, les EAU et la Grèce.
 
 <!-- p. 344 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
@@ -16450,7 +16115,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### Sous-action 79 - Sûreté du domaine aérien et spatial - FSAF
 
@@ -16506,7 +16170,6 @@ Coopération franco-italienne.
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p346-t091 pages=346 -->
 - **Titre** : 4.2 - Echéancier commandes-livraisons
@@ -16568,7 +16231,6 @@ Fournir aux forces les armements adaptés à la mission de protection de l'espac
 L'adaptation au remplacement du MAGIC 2 est inclus dans la sous-action.
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 Les programmes MIRAGE 2000-5, SCCOA, MICA, FSAF bien que participant à la fonction opérationnelle "Sûreté du domaine aérien et spatial" font l'objet d'un suivi particulier au sein d'une autre sous-action.
 
@@ -16621,7 +16283,6 @@ II - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 348 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p348-t078 pages=348 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -16665,7 +16326,6 @@ Satisfaire les besoins en communication des unités projetées sur les théâtre
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### II - CONTENU PHYSIQUE
 
@@ -16722,7 +16382,6 @@ Sous-traitants : Alcatel ABS, Alcatel CIT, Alcatel ATA, Sagem (groupe SAFRAN), C
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### V - ASPECTS FINANCIERS
 
@@ -16780,7 +16439,6 @@ MAT. TELECOM. : Entretien et mise à niveau de divers matériels de télécommun
 RESEAUX : Suivi et extension du réseau intranet. Externalisation du contrat de maintenance (RDIP).
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### III - DESCRIPTION TECHNIQUE
 
@@ -16832,7 +16490,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### Sous-action 83 - Renseignement des forces aériennes
 
@@ -16886,7 +16543,6 @@ RECO NG : Maître d'œuvre industriel : THALES; Export envisageable, lié au pro
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### III - ASPECTS FINANCIERS
 
@@ -16940,7 +16596,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 Soutien des avions en service.
 
 <!-- p. 354 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p354-t091 pages=354 -->
 - **Titre** : 1.2 Contenu physique
@@ -16965,7 +16620,6 @@ Mirage 2000D Post R2 : Développement et intégration d'équipements futurs dont
 Sans objet s'agissant d'actions diverses destinées à assurer la cohérence d'ensemble des systèmes et équipements.
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### III ASPECTS FINANCIERS
 
@@ -17005,7 +16659,6 @@ Sans objet s'agissant d'actions diverses destinées à assurer la cohérence d'e
 Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
 <!-- p. 356 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p356-t078 pages=356 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -17044,7 +16697,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### Action 4 - Equipement des forces aériennes
 
@@ -17094,7 +16746,6 @@ Les crédits activité permettant aux unités de s'entraîner.
 Les crédits de structure destinés à l'entretien des structures regroupent principalement des crédits dévolus à l'entretien immobilier
 
 <!-- p. 358 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p358-t078 pages=358 -->
 | Type de prestation | prévisions crédits 2006 | Volume | Unité de référence | Coût unitaire |
@@ -17161,7 +16812,6 @@ Ce budget de fonctionnement mutualise un ensemble de dépenses de la Délégatio
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p359-t230 pages=359 -->
 - **Titre** : Dépenses liées à l'homme
@@ -17200,7 +16850,6 @@ Ce budget de fonctionnement mutualise un ensemble de dépenses de la Délégatio
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ##### Grands projets
 
@@ -17256,7 +16905,6 @@ Sans objet : opérations à flux.
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p361-t108 pages=361 -->
 |  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
@@ -17311,7 +16959,6 @@ Aéronefs et investissements techniques de la DGA : Il s'agit d'un grand nombre 
 Aéronefs et investissements techniques de la DGA : sans objet : opérations à flux
 
 <!-- p. 362 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### 2.2 - Echéancier commandes-livraisons (s'il y a lieu)
 
@@ -17371,7 +17018,6 @@ Contribuer au plan national, dans le respect de nos engagements internationaux, 
 Ces actions sont principalement mises en œuvre par le CEA/Direction des Applications Militaires, vers lequel les crédits sont transférés.
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### II - Calendrier – dates clés – échéancier commandes – livraisons
 
@@ -17422,7 +17068,6 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ## Projet annuel de performances :
 
@@ -17467,7 +17112,6 @@ Il a assuré jusqu’en 2004, le démantèlement des anciennes installations de 
 Enfin, il intervient (en tant qu'expert technique) dans les instances nationales et internationales où il contribue à la surveillance du respect des traités internationaux tels que le Traité d’interdiction complète des essais nucléaires (TICE). Il participe à la lutte contre la prolifération des armes nucléaires. Cette expérience nucléaire est aussi employée pour la sécurisation des manifestations internationales en France ; en outre, le CEA/DAM participe à des exercices annuels, au niveau national ou en collaboration avec d’autres pays afin de contrer la menace terroriste nucléaire.
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ###### Action de rattachement
 
@@ -17488,7 +17132,6 @@ Les contraintes de confidentialité ne permettent pas de développer les jalons 
 Les budgets et emplois du CEA sont présentés de manière détaillée dans le programme 195 « recherches scientifiques et technologiques pluridisciplinaires.
 
 <!-- p. 366 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -17543,7 +17186,6 @@ SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p367-t136 pages=367 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -17595,7 +17237,6 @@ Les crédits relatifs aux investissements du SPN particuliers au domaine nucléa
 3- La sous-action « Soutien DGA »  recouvre les crédits de personnel de l'ensemble de la DGA, à l'exclusion de ceux intervenant au profit  des actions « Analyse stratégique » et « Diplomatie de défense »  du programme « Environnement et prospective de la politique de défense ». Elle finance également les dépenses de fonctionnement et les investissements propres de la DGA hors investissements techniques et essais, et hors informatique générale.
 
 <!-- p. 368 -->
-<!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 Le contenu budgétaire de cette sous-action ne permet pas d'élaborer une clé de répartition représentative reposant sur des agrégats autres que financiers. Les crédits sont répartis sur les actions soutenues au prorata de leurs crédits respectifs.
 

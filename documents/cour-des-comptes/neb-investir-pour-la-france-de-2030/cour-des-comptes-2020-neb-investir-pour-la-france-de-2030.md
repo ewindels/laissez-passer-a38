@@ -44,7 +44,6 @@ errata: []
 Source : données Chorus
 
 <!-- p. 3 -->
-<!-- entete-page: 3 -->
 
 ### Synthèse
 
@@ -70,7 +69,6 @@ La mission Investissements d’avenir, créée en loi de finances initiale1 (LFI
 [^1]: 1 Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, notamment ses articles 51 et 134. 2 Cf. Projet annuel de performance de la mission pour 2017, page 10.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 -->
 
 En 2020, le montant des CP ouverts en LFI a en revanche doublé et dépassé la trajectoire initiale de 2 000 M€ annuels, réajustée en 2019 à la lumière des redéploiements et des besoins intervenus depuis 2017 pour la période 2020-2022 avec la construction d’un nouveau budget triennal.
 
@@ -83,7 +81,6 @@ Or, si les conventions entre l’État et les opérateurs prévoient des mécani
 L’année 2020 est marquée par la mise en place, dans le PIA 3, de nombreuses mesures prises dans le cadre de la crise sanitaire. Elles sont destinées à aider les entreprises en difficulté et certains secteurs très impactés, à soutenir des projets de recherche en lien avec la Covid-19 tout en garantissant la souveraineté technologique de ces projets. Le soutien aux entreprises en difficulté se traduit notamment par la création d’un fond relais « French Tech bridge », d’un fonds « French Tech Souveraineté », le renforcement du fonds de renforcement des PME (FRPME) et parallèlement par un abondement des financements des plans de soutien aux secteurs automobile et aéronautique. Des projets de recherches spécifiques ont également été lancés pour développer des essais cliniques et la production de médicaments sur le sol français ainsi que des solutions innovantes, tels que des tests rapides, pour les services d’urgence. La plupart de ces dispositifs relèvent du programme 423 – Accélération de la modernisation des entreprises.
 
 <!-- p. 5 -->
-<!-- entete-page: 5 -->
 
 ###### Une gestion budgétaire dérogatoire, une information financière perfectible
 
@@ -100,7 +97,6 @@ Cette gestion est effectuée par les opérateurs sur instruction et pour le comp
 [^3]: 3 Cf. notamment Cour des comptes, Le programme des investissements d’avenir, une démarche exceptionnelle, des dérives à corriger, rapport public thématique, décembre 2015, p. 98, Les outils du programme d’investissements d’avenir consacrés à la valorisation de la recherche publique, rapport public thématique mars 2018, page 33, note 34. 4 Circulaire du 19 décembre 2018 de la direction du budget, ainsi qu’à la circulaire du Premier ministre du 3 janvier 2018 relative à la mise en œuvre du Grand plan d’investissements (GPI). 5 Chiffres communiqués par le SGPI.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 -->
 
 ###### Une gestion budgétaire professionnalisée mais des dispositifs de contrôle interne inachevés
 
@@ -115,7 +111,6 @@ L’évolution des missions d’évaluation et de contrôle du SGPI suppose une 
 Cette démarche est d’autant plus essentielle qu’elle a vocation à concourir directement à la performance de la gestion du PIA. La qualité des prévisions et du suivi des retours financiers en constitue un exemple. Leur mesure est un élément déterminant d’appréciation des choix d’investissements opérés conformément à la nouvelle doctrine d’investissements prévue dans l’article 233 de la LFI 2021. La revue à la baisse des retours prévisionnels au titre de l’année 2021 entre les deux derniers PAP (de 399 M€ à 213,4 M€) illustre la volatilité de ces prévisions, au moment même où ces retours sont supposés devenir significatifs.
 
 <!-- p. 7 -->
-<!-- entete-page: 7 -->
 
 ###### Des questions subsistantes, relatives à la conformité de certains financements au regard des objectifs du PIA
 
@@ -130,7 +125,6 @@ Enfin, le choix largement entériné d’apporter un soutien du PIA 3 au chantie
 [^6]: 6 « Opérations en capital intéressant les participations financières de l’Etat » du compte d’affectation spéciale Participations financières de l’Etat. 7 Voir sur ce sujet les développements de la NEB MIRES 2020. 8 Par le biais d’un fonds de concours sur le programme 192. Voir sur ce sujet les développements contenus dans la NEB 2020 de la MIRES.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 -->
 
 ###### Une démarche de performance qui doit mieux contribuer à la qualité de l’information financière de la mission
 
@@ -175,7 +169,6 @@ Un chantier de fiabilisation du niveau d’exécution des retours constatés sur
 Mise en œuvre en cours
 
 <!-- p. 13 -->
-<!-- entete-page: 13 -->
 
 # Recommandations
 
@@ -188,7 +181,6 @@ Recommandation n° 3 : (2017, SGPI en liaison avec la direction du budget) refor
 Recommandation n° 4 : (2021, SGPI en liaison avec la direction du budget) : Produire une documentation relative aux retours financiers qui permette de comparer les prévisions du gestionnaire aux retours constatés par les opérateurs et effectivement recouvrés par l’Etat.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 -->
 
 <!-- tableau id=p014-t215 pages=14 -->
 - **Titre** : Sommaire
@@ -213,7 +205,6 @@ Recommandation n° 4 : (2021, SGPI en liaison avec la direction du budget) : Pro
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: 15 -->
 
 ### Introduction
 
@@ -224,7 +215,6 @@ Dans le contexte de la crise sanitaire, le plan France Relance, annoncé par le 
 Le PIA 3 a succédé ainsi au PIA 1, lancé en 2010 et doté de 35 Md€ et au PIA 2, lancé en 2014 et doté de 12 Md€. Les deux premiers PIA ont été construits autour de priorités stratégiques (industrie, numérique, transport, énergie, santé), le PIA 3 n’est pas structuré par secteur mais répond à une logique « d’amont (l’enseignement supérieur et la recherche) vers l’aval (l’innovation et le développement des entreprises autour de deux vecteurs de transformation de notre économie et de notre société : la transition vers le monde numérique et l’impératif du développement durable) », décliné dans les trois programmes de la mission.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 -->
 
 Ce troisième programme d’investissements d’avenir (PIA) entendait ainsi « faire la place la plus large à l’enseignement, à la recherche et à la valorisation de la recherche, avec un total de crédits de 6,3 Md€ sur les 10 Md9 ».
 
@@ -237,7 +227,6 @@ Après une première année de gestion 2017 principalement consacrée à la nég
 [^9]: 9 RAP 2020, p. 9.
 
 <!-- p. 17 -->
-<!-- entete-page: 17 -->
 
 L’année 2017 ne s’était ainsi traduite que par l’affectation d’environ la moitié des AE votées (5,08 Md€ d’AE). Le solde a fait l’objet de reports en vue de leur consommation en 2018, la totalité de l’enveloppe n’était toutefois pas consommée au terme de cette deuxième année. Un report de 950 M€ a été effectué en début de gestion 2019. La non publication de l’avenant à la convention « territoires d’innovation pédagogique » fin 2019 a entraîné un report d’AE de 232 M€ en 202010. Au 31 décembre 2020, la consommation des AE représentait 9,75 Md€, soit un taux d’exécution de 97,5 % des AE ouvertes en 2017.
 
@@ -252,7 +241,6 @@ Ces crédits continueront de faire l’objet d’un suivi dans le cadre de la do
 [^10]: 10 Reports obtenus par arrêté de report de crédits du 7 février 2020. 11 La loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques LPFP) a fixé les plafonds de crédits de paiement de la mission Investissements d’avenir pour la période 2018-2020, respectivement comme suit : 1,08 Md€, 1,05 Md€ et 1,88 Md€. L’écart de + 295 M€ en 2020 par rapport au plafond défini dans la LPFP correspond à une réévaluation du besoin en fonds propres de 300 M€ (dont principalement par le versement de 250 M€ en 2020 en CP sur l’action 09 du programme 423 « Grands défis » afin de permettre d'amorcer la mise en œuvre de l'action conformément aux annonces du Président de la République, et aux recommandations de Philippe Tibi dans son rapport sur le financement des entreprises technologiques françaises) et une légère réduction du besoin en dotations « maastrichtiennes » de – 5 M€. 12 424 - Financement des investissements stratégiques et le programme 425 - Financement des écosystèmes structurels d’innovation.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 -->
 
 S’agissant de ses modalités de budgétisation, le PIA 4 reprend en grande partie celles PIA 3, toutes les AE du PIA 4 seront ouvertes dès l’année 2021 et un montant de 2,1 Md€ de CP a été ouvert par la loi de finances initiale pour 2021.
 
@@ -267,7 +255,6 @@ Chaque volet disposera de sa gouvernance propre, qualifiée de « haut niveau »
 [^13]: 13 Rapport du comité de surveillance des investissements d’avenir sous la présidence de Mme Patricia BARBIZET, Novembre 2019. 14 Jaune budgétaire « Investissements d’avenir » 2021 P. 12.
 
 <!-- p. 19 -->
-<!-- entete-page: 19 -->
 
 ## 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -290,7 +277,6 @@ Ces différentes modalités ne relèvent ni des dépenses obligatoires ni des d�
 [^15]: 15 Une évaluation à mi-parcours du PIA avait été confiée en 2016 à l’ancien ministre fédéral des finances belge Philippe Maystadt, en vue de formuler des recommandations pour le futur PIA 3. 16 Ces prises de participation ou dotations en fonds propres constituent un apport en capital ou en quasi-fonds propres à une société. Celles-ci interviennent à un stade avancé de maturation des projets, dont la décision de financement par l’Etat relève d’une logique d’investisseur avisé. 17 Elles constituent une aide financière directe apportée sans-contrepartie. 18 Ce sont des sommes transférées directement aux opérateurs donnant lieu à des versements annuels sur dix ans ne pouvant dépasser 10 % de la dotation initiale. 19 Elles constituent une aide financière à un projet devant être remboursée en cas de succès de celui-ci.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 -->
 
 On relève l’importance des prises de participation, instruments réputés « non maastrichtiens ». Le PIA 3 fait ainsi le choix explicite d’opérer, pour près de la moitié (40 % des AE ouvertes en LFI 2017) des moyens budgétaires, par le biais de prises de participation, dans une logique de partage des risques entre fonds publics et privés, et de valorisation économique des investissements consentis dans le cadre des PIA 1 et 2.
 
@@ -337,7 +323,6 @@ Source : Cour des comptes d’après les lois de finances 2017 à 2021. La répa
 [^20]: 20 Critères d’endettement public et de déficit public, permettant d’apprécier, par rapport à des valeurs de référence, le caractère soutenable de la situation des finances publiques.
 
 <!-- p. 21 -->
-<!-- entete-page: 21 -->
 
 Le mécanisme budgétaire des prises de participation soulève des questions. Il se traduit pour la mission par des dépenses de fonctionnement, tandis que les dépenses d’opérations financières sont déléguées au CAS PFE, dont l’exécution budgétaire fait l’objet d’une analyse distincte dans une NEB particulière à laquelle il est ici renvoyé. Au demeurant, le transit requis par le programme 731 (CAS PFE) avant versement sur les comptes de dépôts de fonds au Trésor des opérateurs, induit un deuxième « écran », après le choix d’une mission spécifique, à une vue d’ensemble de la politique publique conduite en faveur de la recherche et de l’innovation.
 
@@ -348,7 +333,6 @@ Le programme 421 - Soutien des progrès de l’enseignement et de la recherche v
 Trois objectifs sont fixés au programme : « développer l'innovation pédagogique » ; « intégrer et soutenir l'excellence de la recherche et enseignement supérieur » ; « ouvrir les établissements à de nouveaux modes de gestion ». Ces objectifs se traduisent d’un point de vue opérationnel par le lancement de sept actions présentées synthétiquement en annexe 5.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 -->
 
 Le programme 422 – Valorisation de la recherche vise notamment à prolonger les actions des PIA 1 et 2 en faveur de nouvelles structures d’innovation et de transfert de technologie, chargées de jeter des ponts entre recherche académique, recherche industrielle, développement expérimental et industrie.
 
@@ -365,7 +349,6 @@ Doté de 4,1 Md€ (AE) en LFI pour 2017 et structuré autour de neuf actions, i
 [^21]: 21 Sociétés d’accélération des transferts de technologie. 22 Instituts de recherche technologique. 23 Instituts pour la transition énergétique. 24 Instituts hospitalo-universitaires. 25 Projet annuel de performance 2019, présentation stratégique page 34. 26 LFI 2017. 27 Projet annuel de performances 2017 de la mission Investissements d’avenir.
 
 <!-- p. 23 -->
-<!-- entete-page: 23 -->
 
 La programmation initiale comporte une part majoritaire de crédits destinés à des prises de participations via le CAS PFE (56 % des crédits ouverts en LFI 2017 sur le programme), qui présentent la particularité de ne pas avoir d’impact sur le déficit public en comptabilité nationale.
 
@@ -386,7 +369,6 @@ Il résulte également de l’article 9-I de la loi n° 2018-32 du 22 janvier 20
 [^28]: 28 A compter de 2021, conformément à la circulaire 1BE-20-3927 du 10 novembre 2020 relative au lancement de la gestion budgétaire 2021 et à la mise en place de la réserve de précaution, les crédits de la mission « Investissements d’avenir » sont exclus de l’assiette initiale de mise en réserve.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 -->
 
 « objectif de dépenses totales de l'État » (ODETE, 438,7 Md € en 2020) au titre du II du même article.
 
@@ -405,7 +387,6 @@ Or, bien plus synthétique, le projet annuel de performance ne présente pas une
 Une série de graphiques en annexe présente la répartition détaillée des crédits de la mission en 2020. On relève en particulier le poids relativement important, en budgétisation 2020, des dépenses d’intervention correspondant aux subventions et dotations décennales (plus de 53 % des CP 2020)29.
 
 <!-- p. 25 -->
-<!-- entete-page: 25 -->
 
 ###### 1.1.2.3 Appréciation de la soutenabilité des crédits votés en 2020
 
@@ -428,7 +409,6 @@ L’expérience des deux premiers PIA tend à accréditer l’idée qu’un déc
 [^29]: 29 CF. Annexe 5. 30 Programme 421 : 2 050 M€, programme 422 : 1 954,675 M€, programme 423 : 1 591 M€.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 -->
 
 Les conventions signées pour chaque action entre État et opérateur prévoient d’ailleurs une durée supérieure à dix ans31 ce qui, combiné à l’existence de crédits sous forme de dotations décennales, suggère que ce PIA, comme les précédents, aura une durée de l’ordre d’au moins une décennie.
 
@@ -449,7 +429,6 @@ Dans ces conditions, un report des crédits non engagés avait été obtenu en d
 [^31]: 31 Par exemple 12 ans pour les conventions relatives aux actions « équipements structurants de recherche », « nouveaux cursus à l’université » ou « écoles universitaires de recherche », 15 ans pour l’action « fonds national post-maturation « Frontier venture ».
 
 <!-- p. 27 -->
-<!-- entete-page: 27 -->
 
 Contrairement à ce qu’anticipait le Rprog, la consommation de ces AE reportées n’a pas été complète à fin 2018 et de nouveaux reports ont été demandés en gestion 2019 à hauteur de 950 M€32, et obtenus par arrêté du 13 mars 2019. De nouveau fin 2019, la totalité des AE reportées n’a pas été consommée33, ce qui a induit un report sur l’exercice 2020 de 232 M€34 exclusivement sur le programme 421.
 
@@ -466,7 +445,6 @@ Parallèlement, un redéploiement de 100 M€ de CP uniquement en fonds propres 
 [^32]: 32 Dont 250 M€ sur le programme 421 au titre de l’action « Territoires d’innovation pédagogique » et 700 M€ sur le programme 423 au titre de l’action « Grands défis ». 33 700 M€ ont été consommés sur le programme 423 (décision du Premier ministre du 20 novembre 2019 n° 2019-CMCB-01 et publication de la convention « Grands Défis »). 18 M€ ont été annulés en LFR 2019 sur le programme 421. 34 Ces reports ont en effet été actés dans l’arrêté du 7 février 2020.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 -->
 
 <!-- tableau id=p028-t183 pages=28 -->
 - **Titre** : Tableau n° 2 : Redéploiements nets en LFR 2020 au titre du PIA 3
@@ -492,7 +470,6 @@ Ces éléments, qui n’ont pas fait l’objet d’une expertise par la Cour, so
 [^35]: 35 Du fait de la décision prise en 2019 de suspendre le projet de surgénérateur expérimental (Advanced Sodium Technological Reactor for Industrial Demonstration).
 
 <!-- p. 29 -->
-<!-- entete-page: 29 -->
 
 ###### Moyens mobilisés dans le cadre de la crise sanitaire
 
@@ -515,7 +492,6 @@ Dès le début de la crise sanitaire, le SGPI s’est mobilisé pour prendre des
 [^36]: 36 Ou financements relais.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 -->
 
 ###### Les mesures pour soutenir l’innovation et accompagner la reprise (le « rebond »)
 
@@ -530,7 +506,6 @@ Une première série de mesures vise à développer des solutions innovantes fac
 - Le concours d’innovation i-Nov, dispositif phare du PIA, s’est adapté pour se mettre au service du monde médical. Dans le cadre du concours i-Nov 2020, une thématique « Santé – Situations d’urgences » a recueilli les solutions innovantes porteuses d’efficience pour les services de régulation médicale, les services d’urgences ainsi que les services de réanimation. Les projets qui ont été présentés portent sur le développement de tests de diagnostics ultra rapides, d’outils d’aide à la décision médicale ou encore de technologies innovantes permettant la réduction des délais d’attente aux urgences etc…).
 
 <!-- p. 31 -->
-<!-- entete-page: 31 -->
 
 - Un appel à projets intitulé « Hybridation des formations de l’enseignement supérieur » : clôturé début juillet, il a permis de sélectionner 15 lauréats devant bénéficier au total de 21,7 M€. Il s'est inscrit en réponse aux difficultés occasionnées par la prolongation des mesures sanitaires liées à la lutte contre la Covid-19 et ce, afin de développer de nouveaux modes d'enseignement à la fois en présentiel et en distanciel. La rapidité d’exécution de cet appel à projets a été essentielle pour déployer les premiers projets dès la rentrée universitaire de 2020.
 
@@ -549,7 +524,6 @@ Une seconde série de mesures visait à accompagner les acteurs de l’innovatio
 - Plan aéronautique : près de 135 M€ issus des investissements d'avenir ont été mobilisés et notamment 70 M€ destinés à soutenir les premiers travaux visant le lancement d'une nouvelle gamme d'avions commerciaux à propulsion hydrogène d’ici 2035.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 -->
 
 - Plan Tech : création d’une enveloppe « French Tech Souveraineté » de 150 M€ pour soutenir les entreprises développant des technologies d’avenir à caractère souverain Ce nouveau volet de l’action « Grands défis » sera introduit par avenant à la convention du 26 décembre 2019, en cours de finalisation.
 
@@ -560,7 +534,6 @@ Ainsi, par exemple, la mobilisation de 550 M€ pour la transformation de l'appa
 Recommandation n°1 : Insérer dans la documentation budgétaire une synthèse des ajustements liés à la crise sanitaire en lien avec les redéploiements effectués en gestion au regard des priorités des PIA 3 et 4 compte tenu de l’importance des dispositifs mobilisés
 
 <!-- p. 33 -->
-<!-- entete-page: 33 -->
 
 ##### 1.2.2 Vue d’ensemble de l’exécution
 
@@ -575,7 +548,6 @@ Source : Cour des comptes d’après la LFI, des données issues de Chorus et du
 [^37]: 37 Décret de transfert n° 2020-1448 du 24 novembre 2020.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 -->
 
 <!-- tableau id=p034-t182 pages=34 -->
 - **Titre** : Tableau n° 3 : Des crédits ouverts à l’exécution en 2020 en AE (en M€)
@@ -595,7 +567,6 @@ Source : Cour des comptes d’après la LFI, des données issues de Chorus et du
 Au 31 décembre 2020, les crédits ouverts en AE en LFI 2017 pour 10Md€ ont été consommés à hauteur de 9,753Md€ (soit un taux de consommation de 97,53 %). 202 M€ d’AE, résultant d’un report de 232 M€ minorés du transfert de 30 M€ évoqué supra ont été consommés au titre de la mission au termes d’importants mouvements entre les programmes comme l’illustre le tableau ci-avant.
 
 <!-- p. 35 -->
-<!-- entete-page: 35 -->
 
 <!-- tableau id=p035-t194 pages=35 -->
 - **Titre** : Tableau n° 4 : Des crédits ouverts à l’exécution en 2020 en CP (en M€)
@@ -619,7 +590,6 @@ Au 31 décembre 2020, les crédits ouverts en AE en LFI 2017 pour 10Md€ ont é
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 -->
 
 ###### 1.2.2.2 Une enveloppe de crédits PIA 3 supérieure aux 10 Md€ initialement votés
 
@@ -640,7 +610,6 @@ La gestion budgétaire des crédits des investissements d’avenir fait principa
 Une convention de délégation de gestion encadre les relations et la répartition des compétences avec la DSAF, notamment avec le CSPF. Les échanges entre ces deux services sont, en cours d’exercice, continus.
 
 <!-- p. 37 -->
-<!-- entete-page: 37 -->
 
 La convention de délégation ayant une vocation générale, le principe de l’élaboration d’un guide de procédure partagé entre les deux services est apparu davantage pertinent qu’un avenant à cette convention pour formaliser les aspects pratiques du dispositif.
 
@@ -653,7 +622,6 @@ La Cour prend acte des actions entreprises par le SGPI au cours de cette exécut
 La Cour relève, par ailleurs, la démarche engagée par le SGPI pour améliorer le recouvrement des retours financiers avec le lancement d’un chantier de fiabilisation qui s’appuie, d’une part, sur la clarification des rôles et responsabilités de chaque acteur dans le processus de remontée des fonds et, d’autre part, par le renforcement par le SGPI, du contrôle des données déclaratives remontées dans le système d’information par les opérateurs. Le SGPI continue par ailleurs d’assurer le contrôle et la cohérence des prévisions des retours financiers déclarés par les opérateurs du PIA pour chacune des actions concernées.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 -->
 
 La Cour prend note des difficultés rencontrée par le SGPI, pour finaliser ce document compte tenu de l’actualité chargée de ce service au cours de l’année 2020. Elle s’attachera à vérifier, lors de la prochaine analyse, la finalisation de la démarche dans le cadre de la mise en place du PIA 4. Une attention particulière sera notamment portée à la formalisation du recouvrement et des prévisions de retours financiers qui n’a pu aboutir au cours de cette année.
 
@@ -668,7 +636,6 @@ Les trois graphiques suivants présentent l’évolution de la dépense pour la 
 - Un léger écart (30 M€) entre budgétisation et exécution des CP 2020, du fait des redéploiements intervenus en LFR compte tenu du transfert des crédits liés à la rénovation du château de Villers-Cotterêts.
 
 <!-- p. 39 -->
-<!-- entete-page: 39 -->
 
 ###### Graphique n° 4 : Exécution 2017 à 2020 (en M€)
 
@@ -679,7 +646,6 @@ Source : Cour des comptes d’après données de Chorus
 Source : Cour des comptes d’après données Chorus.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 -->
 
 ###### Graphique n° 6 : LFI et exécution 2017 à 2020 (CP, Mds €)
 
@@ -688,7 +654,6 @@ Source : Cour des comptes d’après données de Chorus
 La représentation des dépenses de la mission par titre figure ci-après, étant rappelé que les dépenses de fonctionnement correspondent à des prises de participation via le CAS PFE les dépenses d’intervention à des subventions et les dépenses d’opérations financières à des avances remboursables.
 
 <!-- p. 41 -->
-<!-- entete-page: 41 -->
 
 ###### Graphique n° 7 : Les dépenses 2018 à 2020 de la mission par titre (CP, en M€)
 
@@ -701,7 +666,6 @@ Source : Cour des comptes d’après données de Chorus.
 Les dépenses effectuées en 2020 ont été conformes à la budgétisation initiale. L’évolution entre 2019 et 2020 dans les composantes de la dépense s’explique principalement par la montée en charge du PIA et les besoins des « opérateurs » selon les dispositifs mis en œuvre et décrits dans les conventions et les appels à projets.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 -->
 
 #### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -739,7 +703,6 @@ Source : Cour des comptes d’après les PLF 2019, 2020 et 2021. Le total des CP
 La Cour, prenant note de ce choix de présentation, estime que la spécificité de la mission Investissements d’avenir, dont le suivi reste largement extrabudgétaire et qui vise le financement décennal de projets d’investissements anticipant un retour socio-économique sous diverses formes, aurait pu justifier un niveau d’information encore plus détaillé sur la répartition de l’effort financier envisagé pour le budget de l’État au-delà de la période dont le cadre de rédaction des PAP prévoit la restitution.
 
 <!-- p. 43 -->
-<!-- entete-page: 43 -->
 
 Par ailleurs, la répartition des échéanciers entre crédits de type « maastrichtien » ou non (voir graphique ci-après) est une information complémentaire utile afin d’apprécier l’effet potentiel des dépenses de la mission sur les niveaux de déficit et d’endettement publics.
 
@@ -774,7 +737,6 @@ Dépenses prises en compte au titre des critères de Maastricht
 Source : chronique prévisionnelle des CP du PIA 3 transmise par le SGPI ; Note : la répartition se lit sur l’échelle de gauche, les montants en M€ sont indiqués directement sur l’histogramme en étiquettes de données.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 -->
 
 ## 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -793,7 +755,6 @@ S’agissant des 250 M€ d’AE non consommées en fin de gestion 2019 du fait 
 [^38]: 38 Cf. arrêté du 7 février 2020 portant report de crédits. 39 L’article 1er de la convention du 23 avril 2020 prévoit le financement de « projets pour l'innovation pédagogique culturelle et artistique ainsi que des projets de développement du capital et des actifs culturels ». 40 Voir Note d’exécution budgétaire de la mission MIRES au titre de la gestion 2019 sur le sujet.
 
 <!-- p. 45 -->
-<!-- entete-page: 45 -->
 
 Une minoration de 18 M€ en CP sur le programme 421 gageait l’ouverture en loi de finances rectificative pour 2019 de 18 M€ en AE = CP sur le programme 193- Recherche spatiale de la mission Recherche et enseignement supérieur est également à souligner, en conformité avec l’amendement II-1360 déposé par le Gouvernement, et adopté par l’Assemblée nationale en première lecture.
 
@@ -808,7 +769,6 @@ L’action 1 « Nouveaux cursus à l'université », dont l’objet est de soute
 Dans le cadre de la crise sanitaire, un appel à projets intitulé « Hybridation des formations de l’enseignement supérieur » à hauteur de 30 M€ en AE, a été lancé le 12 juin 2020. Il vise à répondre aux difficultés occasionnées par la prolongation des mesures sanitaires liées à la lutte contre la Covid-19 et ce, par le développement de nouveaux modes d'enseignement à la fois en présentiel et en distanciel. Afin de garantir la rapidité une mise en œuvre de cet AAP dès la rentrée universitaire 2020, un redéploiement par fongibilité de 20 M€ de CP non consommés de l’action « Equipements structurants de recherche (ESR) », dont l’exécution a été freinée par la crise sanitaire, a été décidé sur cette action. Le montant des CP versés (45 M€) est donc supérieur aux CP ouverts en LFI qui s’élevait à 25 M€.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 -->
 
 L’action 02 « Programmes prioritaires de recherche »41 était dotée de 400 M€ en AE  (50 M€ de subventions et 350 M€ de dotations décennales). Un montant de 20 M€ en subventions a été versé en 2018 à l’ANR, notamment pour financer les deux vagues d’appels à projets sur la thématique « Make our planet great again » déjà mentionnés et menés en 2017 et 2018. En effet, 44 dossiers ont été sélectionnés pour les 2 vagues pour un total de 26 M€ Un nouveau versement de 20 M€ en subvention à l’ANR est intervenu en 2020 pour les nouveaux appels à projets.
 
@@ -825,7 +785,6 @@ Toutefois, comme l’indiquait déjà la Cour dans sa précédente analyse budg�
 [^42]: 42 Dans le cadre des programmes prioritaires de recherche, un appel à projet publié le 30 août 2019, prévoit dans le cadre des PPR une thématique consacré au « Sport de très haute performance » qui vise à faire émerger des projets de recherche translationnelle dans le domaine de la performance sportive, prenant en compte l’observation de l’environnement et des besoins de l’athlète, pour enrichir les travaux scientifiques et permettre in fine de tester des applications innovantes directement avec les athlètes. Ces projets devront donc s’inscrire dans un calendrier compatible avec la préparation des athlètes olympiques et paralympiques pour les JOP de Paris 2024. 43 La recherche translationnelle se situe entre la recherche fondamentale et la recherche clinique qui vise à évaluer l’efficacité et la tolérance de nouveaux traitements sur les patients.
 
 <!-- p. 47 -->
-<!-- entete-page: 47 -->
 
 La continuité des PPR sera assurée, dans le PIA 4 par l’action « Programme et équipements prioritaires de recherche » prévue dans le nouveau programme 421. Doté de 3 Md€ en AE pour une période de 5 ans et de 300 M€ dès 2021 en CP, il s’inscrit dans la logique du volet dit « dirigé » du PIA 4 qui vise à soutenir des priorités d’investissements en ciblant quelques secteurs, marchés ou technologies prioritaires, tels que la santé, les énergies décarbonées, l’agriculture responsable, les transports et mobilités ou l’enseignement numérique.
 
@@ -836,7 +795,6 @@ Enfin, l’action 07 « Territoires d’innovation pédagogique » était dotée
 Un montant de 52 M€ était initialement prévu en LFI 2020 afin de couvrir les décaissements liés à la mise en œuvre des projets sélectionnés dans le cadre des AAP des années 2018-2019. Il a été intégralement consommé. 30 M€ destinés à la rénovation du château de Villers-Cotterêts ont finalement été transférés à la mission Culture par décret de transfert du 24 novembre 2020 et 15 M€ en AE = CP en subventions ont été redéployés depuis l’action « Investissements dans la formation en alternance » du PIA 1 en faveur du Centre national d’enseignement à distance (CNED) pour développer les outils d’enseignement numérique. Les crédits ont été rétablis au niveau du programme 423, puis annulés et rouverts sur le programme 421 en LFR 4.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 -->
 
 La Cour avait observé lors de la précédente exécution, la relative faiblesse du nombre et des montants des appels à projets visant spécifiquement l’enseignement scolaire au sein de l’action 07 (« Territoires d’innovation pédagogique »). Certains des appels à projets lancés semblent en effet cibler davantage les acteurs de l’enseignement supérieur, alors que cette action du programme, d’après sa description figurant en partie justification au premier euro (JPE) du PAP, porte les crédits du PIA 3 spécifiquement destinés à soutenir l’enseignement scolaire. En février 2020, le SGPI a indiqué à la Cour que si en 2017 l’action était orientée vers l’enseignement scolaire lors de la signature de la convention, son objectif avait depuis évolué pour assurer un continuum entre l’enseignement scolaire et l’enseignement supérieur.
 
@@ -849,7 +807,6 @@ o Le lancement de l’appel à projets « Hybridation des formations de l’ense
 Enfin, la Cour avait lors de la précédente exécution, dénoncé fermement la prise en charge de la rénovation du Grand-Palais, par une contribution du PIA 3 à hauteur de 160 M€ via l’action « Territoires d’innovation pédagogique ». L’objet de la dépense ne semble pas relever du PIA et encore moins aux règles visant la non-substitution de crédits budgétaires. Une réflexion est en cours pour transférer ces crédits à la mission Culture à l’image de ce qui a été décidé pour le château de Villers
 
 <!-- p. 49 -->
-<!-- entete-page: 49 -->
 
 Cotterêts. La Cour vérifiera dans sa prochaine analyse d’exécution budgétaire la décision retenue et ses modalités de mise en œuvre.
 
@@ -870,7 +827,6 @@ En ce qui concerne l’action 04 « Nouveaux écosystèmes d’innovation » qui
 [^44]: 44 Appel à projet « Programmes d’accompagnement dédiés aux startups Deep Tech » publié le 5 juillet 2019 (9 lauréats sélectionnés).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 -->
 
 L’action 05 « Accélération du développement des écosystèmes d’innovation performants », comprends 4 volets : accélération des SATT, recherche hospitalo-universitaire, un volet consacré à la thématique numérique et un volet transports et mobilité durables. Ces programmes sont respectivement dotés de 200 M€ pour le volet « Accélération des SATT », 147 M€ pour le volet « Recherche hospitalo-universitaire 2 », de 390 M€ dont 368 M€ consacrés au financement du plan « Nano 2022 » sur la thématique numérique et 125 M€ pour le « Transports et mobilité durables ». L’augmentation des CP en 2020 est destinée à financer les 15 projets « RHU » retenus lors du 4ème appel à projet de cette action. Pour mémoire, en exécution 2019, un retrait d’engagement sur AE 78,32 M€ avait été autorisé au profit de l’action « technologie numérique ».
 
@@ -885,7 +841,6 @@ Contrairement à l’exécution 2019 qui avait donné lieu à de nombreux redép
 [^45]: 45 Cet échéancier prévoyait 1 M€ pour 2020.
 
 <!-- p. 51 -->
-<!-- entete-page: 51 -->
 
 En effet, en 2019, le financement du plan « Batteries » avait donné lieu à de nombreux redéploiements au sein de ce programme vers le programme 423. Des crédits spécifiques sont désormais prévus sur le programme 423, le FII, et le programme 192 de la MIRES.
 
@@ -904,7 +859,6 @@ Parmi les faits marquants de l’exercice 2020, on relève :
 [^46]: 46 Décision n°2020-R-ASTRID-01.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 -->
 
 - Le financement du plan « Nano 2022 » évoqué infra ;
 
@@ -925,7 +879,6 @@ Il est à noter que le financement du programme « Nano » à partir des crédit
 [^47]: 47 Le réacteur Jules Horowitz (RJH) est aussi financé par le programme 190 pour un montant de 63 M€ cf. NEB MIRES 2020. 48 Depuis les actions « Équipements structurants de la recherche » (10 M€) et « Accélération du développement des écosystèmes d'innovation performants (RHU) » (78,317 M€). La contribution totale du PIA s’élèvera à 368 M€. 49 PAP 2020 de la mission Investissements d’avenir, p. 51.
 
 <!-- p. 53 -->
-<!-- entete-page: 53 -->
 
 Bien que la direction du budget interrogée oralement sur le sujet indique qu’elle ne considère pas que le financement de ce plan, par le PIA, s’apparente à une forme de débudgétisation, il apparait que le PIA continue à se substituer au FII soutenu par le programme 192 - Recherche et enseignement supérieur en matière économique et industrielle qui, jusque-là, cofinançait avec lui les projets de recherche des pôles de compétitivité. L’effet de substitution s’est amplifié, le programme Fonds unique interministériel (FUI) porté par le programme 192 étant placé en extinction depuis 2019, les nouveaux projets de recherche et développement des pôles de compétitivité sélectionnés par le FUI sont désormais financés par le PIA.
 
@@ -936,7 +889,6 @@ Le Rprog avait indiqué en 2019 à la Cour que le plan de reconversion économiq
 La Cour examinera ces éléments lors du contrôle de l’exécution budgétaire de 2021 afin de mesurer l’impact de la doctrine d’investissement, inscrite dans l’article 233 de la LFI pour 2021 de la mission Investissement d’avenir, dans le choix d’investissement réalisés, dont le caractère innovant, constitue la pierre angulaire.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 -->
 
 #### 2.3 Programme 423 - Accélération de la modernisation des entreprises
 
@@ -953,7 +905,6 @@ Comme en 2019, les CP de l’action 01 « Soutien à l’innovation collaborativ
 Dans le cadre de la crise sanitaire, un appel à projet « PSPC-Covid-19 » a été publié 25 mars 2020 afin d’aider les entreprises et leurs partenaires publics à financer des solutions thérapeutiques contre la Covid-19 en réalisant les essais cliniques sur le sol français. 7 projets ont été sélectionnés pour un montant de 84 M€, six d’entre eux ont été engagés en juin 2020 à hauteur de 78 M€, couvrant diverses stratégies thérapeutiques (vaccinales, antivirales, etc.) ainsi que diverses approches technologiques (chimie, biotechnologies, etc.), ils sont tous contractualisés et ont été décaissés à hauteur de 12,5 M€ à ce stade.
 
 <!-- p. 55 -->
-<!-- entete-page: 55 -->
 
 L’action 02 « Accompagnement et transformation des filières » finance des projets de mutualisation d’outils communs au sein de filières (volet régionalisé du PIA), des programmes d’accompagnement des PME/TPE, et enfin une intervention en fonds propres abondant la Société de Projets industriels (fonds SPI créé par la convention du 27 novembre 2014 entre l’État et Bpifrance,) dotée en 2019 de 40 M€ en subventions et en avances remboursables ainsi que de 200 M€ en fonds propres pour abonder le fonds SPI qui a vu en ses crédits diminuer en 2020 avec une dotation de 100 M € en fonds propres, 10 M€ en subventions et 40 M€ en avances remboursables.
 
@@ -966,7 +917,6 @@ Cette action a également bénéficié d’un redéploiement de 100 M€ d’AE 
 Pour 2021, un volet relatif au développement de capacités industrielles de production a été introduit par avenant n° 2 du 3 août du 2020 à la convention. Ce volet permettra de financer le plan « Batteries » à hauteur de 335 M€ en subventions.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 -->
 
 Les crédits de l’action 03 « Industrie du futur » encadrée par la convention du 29 décembre 2017 entre l’État et Bpifrance relative au volet « Développement de l'offre », était initialement dotée de 150 M€ (75 M€ en subventions et 75 M€ en avances remboursables).
 
@@ -989,7 +939,6 @@ Dans le cadre de la crise sanitaire, une thématique « Santé – Situations d�
 Les projets qui ont été présentés portent sur le développement de tests de diagnostics ultra rapides, d’outils d’aide à la décision médicale ou encore de technologies innovantes permettant la réduction des délais d’attente aux urgences, etc.). Les résultats sont en cours d’instruction.
 
 <!-- p. 57 -->
-<!-- entete-page: 57 -->
 
 L’année 2020 est marquée par la forte accélération des versements, de près de 250 M€, de l’ensemble des aides à l’innovation du PIA dans le cadre de la crise sanitaire. Les opérateurs (Bpifrance et l’ADEME) ont pu ainsi verser par anticipation les tranches non encore distribuées pour les dossiers déjà validés, jusqu’à 80 % de l’aide totale. Cela s’est traduit pour l’action « concours d’innovation » par un décaissement accéléré des premiers projets financés lors des premières vagues et les premiers décaissements des projets récemment décidés. En effet, 50 % des crédits engagés depuis le lancement de l’action avaient été décaissés au dernier trimestre 2020.
 
@@ -1004,7 +953,6 @@ En raison de sa signature en fin d’année, aucun CP n’avait été consommé 
 [^50]: 50 Philippe Tibi, Financer la quatrième révolution industrielle, rapport au ministre de l’économie et des finances, juillet 2019.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 -->
 
 En 2020, la mise en œuvre de ce fonds est toujours en cours. Le Rprog indique qu’un comité s’est réuni à plusieurs reprises pour labelliser des projets permettant aux lauréats de se prévaloir de ce label dans les levées de fonds futures auprès des institutionnels mais que cette sélection a été ralentie par a crise sanitaire.
 
@@ -1025,7 +973,6 @@ En ce qui concerne les perspectives 2021, on peut mentionner :
 -Le suivi des mesures prises dans le cadre de la crise sanitaire (appel à manifestation d’intérêt « capacity building », Fond « French Tech souveraineté », appel à projet « PSPC – Covid-19 », la thématique « Santé – Situations d’urgences » a été introduite dans le concours « i-Nov 2020 ».
 
 <!-- p. 60 -->
-<!-- entete-page: 60 -->
 
 ## 3 AUTRES ELEMENTS EN VUE DE L’EVALUATION BUDGETAIRE D’ENSEMBLE
 
@@ -1040,7 +987,6 @@ Les tableaux ci-après rappellent le nombre d’actions et les moyens dévolus �
 [^51]: 51 Voir en annexe les moyens attribués aux opérateurs. 52 Ainsi, les actions « Fonds national post maturation – Frontier Venture » du programme 422, dotée de 500 M€, et « Adaptation et qualification de la main d'œuvre -French Tech tickets et diversité » du programme 423, dotée de 15 M€, sont finalement été confiées à Bpifrance et non à la Caisse des dépôts et consignations, comme il avait été initialement envisagé. Cf. annexe 15.
 
 <!-- p. 61 -->
-<!-- entete-page: 61 -->
 
 <!-- tableau id=p061-t196 pages=61 -->
 - **Titre** : Tableau n° 5 : Répartition des enveloppes de crédits (AE en M€) par programmes et opérateurs du PIA 3 en 2021
@@ -1071,7 +1017,6 @@ Les tableaux ci-après rappellent le nombre d’actions et les moyens dévolus �
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 -->
 
 #### 3.2 Les fonds sans personnalité juridique
 
@@ -1088,7 +1033,6 @@ Au sein du programme 422 :
 [^53]: 53 Les FSPJ sont des véhicules financiers contrôlés par l’État dont la gestion est confiée à des tiers de natures diverses. Ces fonds recouvrent des situations également diverses, mais ont en commun que tout ou partie de leurs recettes ou de leurs dépenses, qui pourraient ou devraient s’exécuter au sein du budget de l’État, ne sont plus retracées entièrement ou fidèlement dans la comptabilité budgétaire.
 
 <!-- p. 63 -->
-<!-- entete-page: 63 -->
 
 Au sein du programme 423 :
 
@@ -1097,7 +1041,6 @@ Au sein du programme 423 :
 Le Fonds « fonds national d'amorçage n° 2 » (FNA2), créé en juin 2018 est géré par Bpifrance Investissement. L’engagement global est de 500 M€. Ce fonds de fonds a pour objet d’investir dans des fonds de capital-amorçage ayant pour objet d'investir dans des entreprises non cotées à fort potentiel de croissance et innovantes, notamment celles qui se créent dans les secteurs de la santé, du numérique et des écotechnologies. Au cours de l’année 2019, le secteur du digital a représenté 44 % des montants investis, celui de la santé 38 % et les technologies propres, 18 %. Au 30 juin 2020, le FNA 2 a souscrit 138 M€ (contre 59 M€ en 2019) dans 7 fonds (Agrinnovation, PSL Innovation Fund, Frst 2, Technocom 3, Pertinence Invest 2, KURMA DIAGNOSTICS 2, ELAIA ALPHA II FUND). Le FNA a fait l’objet d’une nouvelle souscription pour un montant de 100 M€ en 2020.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 -->
 
 - Le fonds « accompagnement et transformation des filières – SPI » : ce fonds a vocation à s’inscrire dans la continuité de l’action du PIA « Projets industriels d'avenir - Fonds SPI » destinée à soutenir des projets d’industrialisation de technologies innovantes et visant ainsi à favoriser l’émergence de nouvelles activités industrielles et la valorisation des efforts de R&D portés par les entreprises. Ce fond est doté de 400 M€ après le redéploiement de 100 M€ en AE au sein du programme 423 de l’action 07 « Fonds à l’internationalisation des PME » vers l’action 02 « Accompagnement et transformation des filières – fonds SPI » en LFR 4 afin d’éviter une rupture de financement générée par l’épuisement prochain des capacités du fonds SPI 1.
 
@@ -1108,7 +1051,6 @@ Dans le cadre de la crise sanitaire, des mesures exceptionnelles de soutien ont 
 Au sein de l’action 02 « Fonds national post-maturation-Frontier Venture » du programme 422, un nouveau volet a été introduit pour créer le fonds « French Tech Bridge » doté d'une enveloppe maximale de 160 M€. Ce dispositif d'investissement relais vise à assurer un relais de quelques mois aux start-ups à fort potentiel qui rencontrent des difficultés de levées de fonds pendant la période de ralentissement économique. Il mobilise des instruments de marché (fonds propres et quasi fonds propres) et a vocation à être provisoire. La convention du 28 décembre 2017 a ainsi été modifiée au printemps 2020 pour permettre la mise en place rapide de ce nouveau fonds. A ce stade, 34 dossiers ont déjà été sélectionnés pour un montant de 62 M€, 7 contrats sont signés pour un montant de 16,7 M€. L'objectif d'engagement du volet « French Tech Bridge » est de 80 M€ en 2020.
 
 <!-- p. 65 -->
-<!-- entete-page: 65 -->
 
 Par ailleurs, une enveloppe d’investissement dédiée à la souveraineté technologique dénommée « French Tech souveraineté » a été lancée au sein de l’action « Grands défis » du programme 423 par l’introduction d’un avenant à la convention du 26 décembre 2019. Elle vise à garantir la souveraineté technologique, en tirant les enseignements de la crise sanitaire liée à la Covid-19 afin de :
 
@@ -1125,7 +1067,6 @@ La Cour veillera lors de sa prochaine analyse de l’exécution budgétaire à v
 Dans ses rapports sur le budget de l’État en 2017, 2018 et 2019, la Cour a analysé les problématiques soulevées par l’existence de fonds sans personnalité juridique, dont un grand nombre ont été créés pour exécuter les dépenses des programmes d’investissements d’avenir. Critiquant les entorses que de tels fonds induisent au regard des principes budgétaires d’universalité, de spécialité des crédits et d’annualité, la Cour relevait que les fonds sont affranchis de la plupart des contraintes inhérentes à la gestion budgétaire, par exemple les mesures de régulation infra-annuelles (réserve de précaution) ou bien l’encadrement des reports. De surcroît, ces ressources et ces dépenses ne sont pas, ou seulement en partie, comptabilisées par le tiers gestionnaire, ni retracées dans le budget de l’État ou dans celui de l’organisme gestionnaire, ni présentées au Parlement. Ainsi, la représentation dans le budget de l’État des recettes et dépenses, tant en prévision qu’en exécution, cesse d’être exhaustive. Ces FSJP font donc échapper des recettes et des dépenses à l’appréciation du Parlement. Ainsi, ce mode de gestion soustrait du champ des arbitrages globaux qui se réalisent lors de l’élaboration et du vote du budget des montants significatifs.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 -->
 
 De façon générale, la Cour estimait nécessaire une remise en ordre des FSPJ et de réinterroger les objectifs qui ont motivé leur création et donc de se poser la question de la suppression d’un certain nombre d’entre eux. En vue d’un retour éventuel vers le budget de l’État, la Cour indiquait en particulier que les conventions relatives aux FSPJ créés pour les PIA et le plan très haut débit devraient désormais s’inscrire dans le cadre créé par le III de l’article 40 de la loi n° 2014-1545 du 20 décembre 2014 relative à la simplification de la vie des entreprises. Celle-ci a considérablement élargi la possibilité de confier, par des conventions, à un organisme tiers, public ou privé, l'encaissement de recettes ou le paiement de dépenses. Conclues après avis conforme du comptable public, ces conventions doivent prévoir la réintégration dans sa comptabilité des opérations effectuées sous mandat.
 
@@ -1136,7 +1077,6 @@ De façon générale, une revue d’ensemble des FSPJ doit être menée pour cla
 Cette réflexion est d’autant plus nécessaire que le prolongement de certains fonds arrivant à échéance est envisagée dans le cadre du PIA 4. C’est le cas de l’amorçage qui pourrait aboutir à la création d’un fonds national d’amorçage 3 (FN3) et de la croissance, fonds de capital-risque, qui pourrait donner lieu à un fonds Multicap Croissance (MC4) dans le prolongement des fonds Multicap Croissance n° 2 (MC3).
 
 <!-- p. 67 -->
-<!-- entete-page: 67 -->
 
 Le SGPI rappelle toutefois que les FSPJ du PIA, constituent des outils d’intervention de marché lorsqu’une défaillance ou une insuffisance de marché le justifie et ne s’apparentent pas de ce fait, à une débudgétisation.
 
@@ -1151,7 +1091,6 @@ Il ressort des données transmises par le SGPI ( en attente du compte rendu trim
 [^54]: 54 Aux termes de la dernière phrase du premier alinéa du III de l’article 8 de la loi du 9 mars 2010 précitée, « Les commissions chargées des finances de l'Assemblée nationale et du Sénat sont informées trimestriellement de la situation et des mouvements des comptes des organismes gestionnaires sur lesquels sont déposés les fonds ». 55 Il s’agit des montants attribués par décision du Premier ministre ou par décision de l’opérateur selon le processus de sélection de l’action. S’agissant des fonds, les engagements correspondent aux fonds souscrits par l’opérateur. 56 Soit les montants conventionnés entre l’opérateur et les bénéficiaires. Pour les fonds, tels que le Fonds national d’amorçage n° 2 et le fonds Multicap Croissance, les montants contractualisés correspondent aux participations des fonds souscrits par l’opérateur.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 -->
 
 48,3 Md€ ont été engagés, 45,6 Md€ contractualisés et 26,9 Md€ décaissés dont 4 Md€ d’intérêts.
 
@@ -1212,7 +1151,6 @@ Source : Cour, d’après les données du SGPI (compte rendu trimestriel au Parl
 Les programmes d’investissement d’avenir (PIA) ont été conçus dans une logique de recherche systématique de retours envers l’État. Ces retours prennent des formes diverses répondant aux spécificités des actions et secteurs soutenus : retombées d’ordre socio-économique dans le domaine de l’enseignement supérieur et la recherche, valorisation de la propriété intellectuelle ou retours strictement financiers pour le secteur aval (redevances sur chiffre d’affaires, avances remboursables avec intéressement, produits de cession d’actifs, dividendes, etc.).
 
 <!-- p. 69 -->
-<!-- entete-page: 69 -->
 
 En 2020, comme les trois années précédentes, la documentation budgétaire associée au PIA ne comporte pas d’élément de synthèse sur la nature et la ventilation des prévisions de retours financiers associés aux prises de participation et avances remboursables portées par la mission. Il apparait d’autant plus nécessaire de répondre aux observations récurrentes de la Cour sur ce sujet que la doctrine d’investissement du PIA 4 inscrite dans l'article 233 de la LFI 2021, prévoit que les projets sélectionnés doivent présenter un retour sur investissement, « financier ou non ». De manière générale, la question des retours financiers illustre les difficultés auxquelles un schéma de débudgétisation mis en œuvre sur les PIA peut conduire.
 
@@ -1221,7 +1159,6 @@ Ces difficultés se traduisent non seulement par un défaut d’information de l
 [^57]: 57 Ce document a été enrichi pour le PLF 2020 de données sur le PIA 3, conformément aux demandes de la Cour. 58 Au titre de 2020, la prévision établie au 30 juin 2020 sur la base de la déclaration des opérateurs était estimée au total à 821,1 M€, comprenant le remboursement d’une première tranche du prêt de 500 M€ attendue en décembre 2020 au titre de l’action « Refinancement OSEO » lancée en 2010. A ce stade, plusieurs notifications des opérateurs ont été transmises au SGPI, la DB, la DGFiP et les CBCM concernés attestant notamment du reversement de : • 97,5 M€ par l’ADEME ; • 61,5 M€ par la CDC ; • 2 M€ par l’ANRU ; • 10,3 M€ au titre de l’aide à la réindustrialisation par Bpifrance.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 -->
 
 <!-- tableau id=p070-t240 pages=70 -->
 - **Titre** : Tableau n° 7 : Retours financiers par nature : réalisation et prévision
@@ -1247,7 +1184,6 @@ Le jaune budgétaire établit quant à lui une prévision globale de 6,3 Md€ d
 L’écart (presque du simple au double) qui sépare les retours financiers estimés pour 2019 entre deux jaunes successifs peut conduire à douter de la fiabilité de l’estimation des retours financiers cumulés, dont les montants sont suffisamment significatifs pour engager la sincérité de la prévision budgétaire.
 
 <!-- p. 71 -->
-<!-- entete-page: 71 -->
 
 Cette situation, au même titre que les limites liées à des instruments échappant pour une large part aux règles d’encadrement de la gestion budgétaire de l’Etat, plaide pour le renforcement de la documentation budgétaire des retours financiers des PIA appelée de ses vœux par la Cour au titre des précédents exercices.
 
@@ -1262,7 +1198,6 @@ Dans cette hypothèse, une attention particulière devra être portée à la pr�
 La Cour veillera à ce que cette démarche soit poursuivie, notamment dans le cadre de la mise en place du PIA 4, et formalisée afin que la documentation relative aux retours financiers, par nature variables et aléatoires, fournie au Parlement ne fasse état que de crédits effectivement recouvrés. A cet égard, il pourrait être envisagé que le jaune PIA précise les montants réellement encaissés par rapport aux retours prévisionnels en expliquant les écarts constatés, et indique si les retours identifiés s’effectuent au profit du budget général de l’Etat, à celui du CAS PFE (ou le cas échéant en direction d’un autre vecteur).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 -->
 
 ##### 3.4.2 Une démarche de performance en progrès
 
@@ -1277,7 +1212,6 @@ En premier lieu, la création d’indicateurs transverses destinée à mieux ref
 Le premier indicateur transverse « Contribution du PIA 3 à l'effort de R&D national » répond, pour une large part, aux remarques formulées par la Cour dans l’analyse de sa précédente exécution qui rappelait, qu’en dépit de la complexité inhérente à la construction de tels instruments de mesure, des indicateurs d’impact de ces outils du PIA sur le tissu économique et social, capables d’appréhender les externalités positives qu’induirait l’investissement public, auraient été mieux à même de mesurer l’efficacité de la politique publique qui justifie l’existence même de la mission, au regard du principe de spécialité budgétaire : l’augmentation de la croissance potentielle de l’économie française.
 
 <!-- p. 73 -->
-<!-- entete-page: 73 -->
 
 A lecture du PAP, il apparait que cet indicateur sera calculé sur la base d’estimations fondées sur des données passées lorsque celles-ci sont disponibles ou lorsqu’une action de même nature était présente dans les PIA 1 ou 2 ou encore sur les conditions décrites dans les conventions passées entre l’État et l’opérateur de l’action. La Cour sera attentive lors de l’analyse des prochaines exécutions budgétaires à la capacité du SGPI à obtenir des données fiables pour le calcul de cet indicateur.
 
@@ -1294,7 +1228,6 @@ De nombreuses modifications ont été opérées au sein des indicateurs du progr
 En premier lieu, les indicateurs « Part de brevets déposés par les SATT, les IRT et les ITE » et « Capacités des Sociétés d'accélération du transfert de technologies (SATT) à générer leurs ressources propres » sont fusionnés en un seul indicateur couvrant le périmètre unique des SATT financées dans le cadre des PIA 1 à 3. Le nouvel indicateur « Capacité des Sociétés d’accélération du transfert de technologies (SATT) à générer leurs ressources propres et de la propriété intellectuelle » permettra de mesurer à la fois la moyenne des taux de couverture des dépenses totales des SATT par leurs recettes propres mais également la part des brevets déposés par les SATT dans l’ensemble des brevets déposés en France.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 -->
 
 Cette fusion vise à répondre aux remarques formulées par la Cour qui indiquait lors de sa précédente note d’exécution que le choix de l’indicateur 1.1 du programme 422 dont l’objectif était de mesurer la part des brevets déposés par certains outils du PIA consacrés à la valorisation de la recherche, dans le total des brevets déposés en France n’était pas révélateur d’une efficacité réelle des activités, par ailleurs très différentes, des entités concernées (SATT, IRT et ITE), qui vont de la maturation à la recherche partenariale en passant par la valorisation de portefeuille d’actifs immatériels.
 
@@ -1309,7 +1242,6 @@ En second lieu, un nouvel indicateur, « Capacité à faire travailler les acteu
 Cet indicateur par la simplicité de son mode de calcul pourra aisément fournir une indication sur l’évaluation de la performance du programme 422 telle que la préconise la Cour. Bien que ces données soient, selon le SGPI, disponibles, on peut tout de même regretter que la description de cet indicateur dans le projet annuel de performance ou Bleu budgétaire, ne précise pas la nature des coopérations envisagées notamment sur l’origine des partenaires engagés (public / privé) ou la thématique des projets soutenus (santé, transition écologique, numérique etc.).
 
 <!-- p. 75 -->
-<!-- entete-page: 75 -->
 
 En troisième lieu, le périmètre de l’indicateur « Taux de réussite commerciale des actions concourant à la performance environnementale » qui portait jusqu’à lors sur les seuls démonstrateurs est élargi au volet « Transports et mobilité durable » de l'action « Accélération du développement des écosystèmes d'innovation performants ».
 
@@ -1328,7 +1260,6 @@ La Cour prend bonne note des actions engagées par le SGPI pour améliorer cet a
 Toutefois, certaines améliorations pourraient encore être apportées à l’appareil d’indicateurs pour mieux mesurer l’atteinte des objectifs et une meilleure fiabilité des données. La Cour s’attachera à vérifier lors des prochaines exécutions, les modalités de leur mise en œuvre.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 -->
 
 Il s’agirait ainsi de consolider progressivement l’évaluation de la performance du PIA 4, qui comprend à ce stade un nombre restreint d’indicateurs. En effet, seuls deux indicateurs sont intégrés au nouveau programme 424 - Financement des investissements stratégiques. Le premier a pour objet de mesurer la « Croissance du chiffre d’affaires des entreprises soutenues par le PIA 4 », le second les « effets de levier du PIA 4 sur des cofinancements publics et privés ».
 
@@ -1343,7 +1274,6 @@ Le nouveau programme 425 - Financement structurel des écosystèmes d'innovation
 La démarche de performance doit également se poursuivre pour améliorer l’information du Parlement dont le pouvoir de décision sur les CP souffre d’une dispersion d’information déjà signalée par la Cour. La mise en place, par la circulaire du 11 janvier 202159, d’un reporting trimestriel prévu dans le cadre du Plan de relance, dans lequel s’inscrit le PIA 4, pourrait contribuer à accroitre ce phénomène. La Cour prend toutefois bonne note de la volonté du SGPI de favoriser une convergence entre les indicateurs de ces deux reportings dont la temporalité est identique et vérifiera lors des prochaines exécutions leur articulation.
 
 <!-- p. 77 -->
-<!-- entete-page: 77 -->
 
 Enfin, la performance doit également permettre mesurer l’impact des financements du PIA sur des priorités stratégiques telles que la santé qui ne sont actuellement pas couvertes par des indicateurs spécifiques et ne sont pas ciblées par les dernières modifications apportées aux indicateurs du programme 422 et 423.
 
@@ -1354,7 +1284,6 @@ La Cour estime ainsi que la perspective du déploiement du PIA 4 renforce le deg
 [^59]: 59 Circulaire de gestion budgétaire du Plan de relance du 11 janvier 2021 – Nor CCPB2100712C
 
 <!-- p. 78 -->
-<!-- entete-page: 78 -->
 
 Cette priorité s’attache notamment à la performance économique de la dépense publique dans le cadre du PIA, afin notamment de compenser l’effet d’écran résultant du double étage des conventions État – opérateurs et opérateurs - bénéficiaires. L’analyse de la performance de la mission ne saurait uniquement se baser sur des indicateurs macro-économiques. Il convient de mesurer la performance de l’usage des deniers publics par les bénéficiaires finaux des fonds en intégrant les données issues des indicateurs dits « infra-lolfiques » figurant dans les conventions entre l’Etat et les opérateurs et entre les opérateurs et les bénéficiaires finaux.60 La Cour veillera donc à ce qu’une évolution substantielle de la maquette de performance soit réalisée en ce sens.
 
@@ -1368,12 +1297,10 @@ Cette priorité s’attache notamment à la performance économique de la dépen
 [^60]: 60 Ce point avait déjà été relevé dans la précédente note d’exécution budgétaire mais également dans le rapport de la Cour des comptes cité en annexe 1
 
 <!-- p. 79 -->
-<!-- entete-page: 79 -->
 
 # ANNEXES
 
 <!-- p. 80 -->
-<!-- entete-page: 80 -->
 
 ##### Annexe n° 1 : Publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1398,14 +1325,12 @@ Cour des comptes, Le budget de l’État en 2017, rapport annuel prévu par le 4
 - les notes d’exécution budgétaire 2017 (NEB) relatives aux Investissements d’avenir, aux Recettes non fiscales ainsi qu’aux Participations financières de l’État (CAS PFE).
 
 <!-- p. 81 -->
-<!-- entete-page: 81 -->
 
 ###### Analyse de l’exécution budgétaire 2019
 
 Cour des comptes, Le budget de l’État en 2019, rapport annuel prévu par le 4 ° de l’article 58 de la LOLF, publié en mai 2019 ainsi que les notes d’exécution budgétaire 2018 (NEB) relatives aux Investissements d’avenir, aux Recettes non fiscales ainsi qu’aux Participations financières de l’État (CAS PFE).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 -->
 
 ##### Annexe n° 2 : Impact sur les finances publiques (source :
 
@@ -1432,7 +1357,6 @@ Cour des comptes, Le budget de l’État en 2019, rapport annuel prévu par le 4
 Source : SGPI
 
 <!-- p. 84 -->
-<!-- entete-page: 84 -->
 
 <!-- tableau id=p084-t205 pages=84 -->
 - **Titre** : Annexe n° 4 : Evolution des enveloppes des actions PIA 3 au 31 décembre 2020
@@ -1484,7 +1408,6 @@ Source : SGPI
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: 85 -->
 
 ##### Annexe n° 5 : Présentation de la budgétisation 2020
 
@@ -1511,7 +1434,6 @@ Source : Réponse SGPI, retraitement Cour des comptes
 Source : LFI pour 2020
 
 <!-- p. 86 -->
-<!-- entete-page: 86 -->
 
 <!-- tableau id=p086-t205 pages=86-87 -->
 - **Titre** : Annexe n° 6 : Ecart budgétisation/consommation 2020 par programme et action (CP en M€)
@@ -1547,12 +1469,10 @@ Source : LFI pour 2020
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: 87 -->
 
 Sources : PAP 2021 et données Chorus.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 -->
 
 ##### Annexe n° 7 : Contenu des actions composant les programmes de la mission Investissements d’avenir
 
@@ -1568,7 +1488,6 @@ Le contenu et les modalités de financement retenues pour les différentes actio
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: 89 -->
 
 <!-- tableau id=p089-t166 pages=89-90 -->
 | Action | Contenu | Modalités de financement |
@@ -1583,10 +1502,8 @@ Le contenu et les modalités de financement retenues pour les différentes actio
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 -->
 
 <!-- p. 91 -->
-<!-- entete-page: 91 -->
 
 <!-- tableau id=p091-t166 pages=91 -->
 |  |
@@ -1617,10 +1534,8 @@ Source : Cour des comptes d’après les projets annuels de performance (PAP) du
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 -->
 
 <!-- p. 95 -->
-<!-- entete-page: 95 -->
 
 Source : Cour des comptes d’après les projets annuels de performance (PAP) du programme 422.
 
@@ -1642,12 +1557,10 @@ Source : Cour des comptes d’après les projets annuels de performance (PAP) du
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 -->
 
 Source : Cour des comptes d’après le projet annuel de performance (PAP 2021) de la mission investissements d’avenir.
 
 <!-- p. 99 -->
-<!-- entete-page: 99 -->
 
 ##### Annexe n° 8 : Illustration des circuits de dépenses des crédits de la mission Investissements d’avenir
 
@@ -1664,7 +1577,6 @@ Notes : (1) CAS PFE = Programme 731 du compte d'affectation spéciale « Opérat
 (2) les conventions entre État et opérateurs chargés de mettre en œuvre les actions dotées en fonds propres pour prises de participation, précisent les modalités budgétaires et comptables de versement des fonds et d’enregistrement des opérations. Ainsi, deux exemples peuvent être considérés.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 -->
 
 En premier lieu, l’action 6 du programme 421 destinée à la création et au financement de « sociétés universitaires de recherche », pour laquelle la convention avec la Caisse des dépôts et consignations précise que les crédits ouverts sur le programme sont destinés à être versés au CAS PFE pour être employés en fonds propres ou quasi fonds propres. Pour la réalisation des opérations, l'opérateur dispose d'un compte de correspondant ouvert à son nom dans les écritures du CBCM auprès des ministères économique et financier. Le versement des crédits de paiement ouverts en loi de finances sur le compte de l'opérateur doit intervenir dans les meilleurs délais selon l'échéancier prévu par la convention. Le secrétaire général pour l'investissement, responsable du programme, organise le versement des crédits ouverts en loi de finances vers le programme 731 (CAS PFE). Le Commissaire aux participations de l'État, responsable du programme 731, ainsi que le comptable ministériel prennent ensuite toutes les mesures nécessaires pour un versement dans les meilleurs délais des crédits de paiement sur le compte de l'opérateur. Au fur et à mesure des versements des dotations de crédits de paiement du programme 421 au crédit du compte au Trésor précité, l'État est titulaire à l'encontre de l'opérateur d'une créance de restitution globale d'un montant équivalent, résultant de la mise à disposition desdites sommes (la « créance de restitution »), étant précisé que (i) la valeur de la créance de restitution est ajustée chaque année, et (ii) la créance de restitution devient exigible au terme de la convention concomitamment au transfert des actifs à l'État.
 
@@ -1675,7 +1587,6 @@ Le schéma ci-après illustre le mécanisme de versement des crédits de titres 
 La mission porte des crédits de titre 7 couvrant des dépenses d’opérations financières qui correspondent en pratique à des avances remboursables. Ces crédits sont principalement positionnés sur le programme 423 (700 M€ d’AE sur un total de 950 M€).
 
 <!-- p. 101 -->
-<!-- entete-page: 101 -->
 
 Le schéma ci-après illustre le mécanisme de versement des crédits de titres 6 et 7 aux organismes chargés de la mise en œuvre des actions.
 
@@ -1690,7 +1601,6 @@ Source : Cour des comptes d’après SGPI. Note : s’agissant des subventions e
 Pour la réalisation des opérations visées par la convention, est utilisé le compte ouvert au nom de l'ADEME dans les écritures du directeur départemental des finances publiques du Maine-et-Loire intitulé « ADEME - investissements d'avenir ». Le Financement PIA, dont la gestion est confiée à l’opérateur, ayant vocation à être redistribués dans le cadre d'appels à projets sous forme de subventions sont comptabilisés en comptes de tiers et de trésorerie, dans les comptes de l'opérateur lors de la notification de leur versement par l'État. Lorsque l'opérateur redistribue ces fonds aux bénéficiaires finaux, il solde les comptes de tiers et de trésorerie initialement mouvementés. L'opérateur prend toutes les dispositions nécessaires pour suivre individuellement la gestion du Financement PIA qui lui est confié dans le cadre de la convention, notamment en créant les subdivisions dans les comptes de classe 5 nécessaires pour suivre les mouvements de trésorerie et en organisant un suivi analytique dédié. En particulier, il crée les subdivisions afférentes aux crédits dont la gestion lui est confiée par l'État, afin d'assurer le respect des obligations d'information relatives au PIA, fixées par les dispositions modifiées de l’article 8 de la LFR du 9 mars 2010 ayant lancé le PIA 1. L'opérateur communique à la DGFiP, avant le 15 janvier de chaque exercice, les informations nécessaires à l'inscription dans les comptes de l'État des opérations qu'il a réalisées pour son compte. Ces informations comportent notamment l'intégralité des conventions signées et l'indication des montants reversés aux bénéficiaires finaux au cours de chaque exercice.
 
 <!-- p. 103 -->
-<!-- entete-page: 103 -->
 
 ##### Annexe n° 9 : Présentation du PIA 4
 
@@ -1711,7 +1621,6 @@ Le programme a été construit à la lumière des recommandations du rapport d�
 [^61]: 61 Ce fonds, créé en 2018 et placé hors du champ du PIA, est doté de 10 Md€ à partir des cessions d’actifs d’Engie et de Renault (1,6 Md€) et d’apports en titres d’EDF et de Thalès (environ 8,4 Md€).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 -->
 
 Ainsi, le PIA4 s’articule autour de trois objectifs qui guideront les choix d’investissements de l’ensemble du programme, quel que soit le secteur concerné : la compétitivité de notre économie ; la transition écologique ; la résilience et la souveraineté de nos modèles d’organisation socio-économiques. Le PIA 4 sera composé de deux volets :
 
@@ -1728,7 +1637,6 @@ Un second volet, dit « structurel », a pour objectif de garantir un financemen
 [^62]: 62 Rapport du comité de surveillance des investissements d’avenir sous la présidence de Mme Patricia BARBIZET, Novembre 2019.
 
 <!-- p. 105 -->
-<!-- entete-page: 105 -->
 
 Chaque volet disposera de sa gouvernance propre, de haut niveau, garantissant l’alignement stratégique et la cohérence des investissements, sous l’autorité d’une nouvelle instance interministérielle, présidé par le Premier ministre, qui décide des orientations et des priorités de la politique de l’innovation.
 
@@ -1737,7 +1645,6 @@ S’agissant de ses modalités de budgétisation, le PIA 4 reprend en grande par
 [^63]: 63 Jaune budgétaire « Investissements d’avenir « 2021 P. 12
 
 <!-- p. 106 -->
-<!-- entete-page: 106 -->
 
 ##### Annexe n° 10 : Liste des conventions signées entre l’État et les « opérateurs » au titre du PIA 3 (2017-2020)
 
@@ -1768,7 +1675,6 @@ Cette annexe retrace les conventions entre l’État et les opérateurs relative
 - 28 décembre 2017, État/Bpifrance, Multicap croissance n°2 [MC3]
 
 <!-- p. 107 -->
-<!-- entete-page: 107 -->
 
 - 22 décembre 2017, État/ANR, Grandes universités de recherche ; avenant n°1 du 4 juillet 2019
 
@@ -1803,7 +1709,6 @@ Cette annexe retrace les conventions entre l’État et les opérateurs relative
 2019
 
 <!-- p. 108 -->
-<!-- entete-page: 108 -->
 
 - 3 avril 2019 (convention portant avenant n°2 à la convention du 13 octobre 2010 modifiée), État/ Bpifrance, « Renforcement des pôles de compétitivité » / volet « Projets de recherche et développement structurants des pôles de compétitivité » (PSPC)
 
@@ -1816,7 +1721,6 @@ Cette annexe retrace les conventions entre l’État et les opérateurs relative
 - 11 décembre 2020, Etat/ Bpifrance, action « Grands défis » - volet « French Tech Souveraineté ».
 
 <!-- p. 109 -->
-<!-- entete-page: 109 -->
 
 ##### Annexe n° 11 : Etat d’avancement du PIA au 4ème trimestre 2020
 
@@ -1839,14 +1743,12 @@ S’agissant du PIA 3, les données sont les suivantes :
 Source SGPI
 
 <!-- p. 110 -->
-<!-- entete-page: 110 -->
 
 ##### Annexe n° 12 : Consommation des AE et des CP du PIA 3 sur la période 2017-2020
 
 Source : Cour des comptes d’après données Chorus
 
 <!-- p. 111 -->
-<!-- entete-page: 111 -->
 
 <!-- tableau id=p111-t205 pages=111-115 -->
 - **Titre** : Annexe n° 13 : État d’avancement des appels à projets du PIA 3 sur la période 2017-2020 (source : SGPI)
@@ -1882,10 +1784,8 @@ Source : Cour des comptes d’après données Chorus
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: 115 -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 -->
 
 <!-- tableau id=p116-t165 pages=116 -->
 | STATUT | ACTION › Soutien à l'innovation | TYPE | PROCEDURE | OBJET développement et la mise sur le marché de solutions et technologies innovantes. › Dans le cadre du lancement d’une nouvelle phase de la politique des pôles de compétitivité (2019 – 2022), l’Etat souhaite poursuivre une politique active de cofinancement des projets de recherche et développement collaboratifs, en association étroite avec les Collectivités Territoriales, qui cofinancent les projets retenus. |  | Date publication JO | Date fin procédure |  | Nombre dossiers soumis | Nombre dossiers sélectionnés |
@@ -1895,7 +1795,6 @@ Source : Cour des comptes d’après données Chorus
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: 117 -->
 
 <!-- tableau id=p117-t165 pages=117 -->
 | STATUT | ACTION › Concours | TYPE | PROCEDURE › Concours | OBJET › Le « Concours d’innovation i-Nov » vise à soutenir des projets innovants portés par des start-ups et des PME (selon le droit européen), et à favoriser l’émergence accélérée d’entreprises leaders dans leur domaine, pouvant prétendre à une envergure mondiale. Il sélectionne, dans le cadre d’une procédure favorisant la |  | Date publication JO | Date fin procédure |  | Nombre dossiers soumis | Nombre dossiers sélectionnés |
@@ -1906,7 +1805,6 @@ Source : Cour des comptes d’après données Chorus
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 -->
 
 <!-- tableau id=p118-t165 pages=118 -->
 | STATUT | ACTION › Programmes | TYPE | PROCEDURE › Cultiver et | OBJET › L’objectif est de financer des projets de recherche collaborative ambitieux et de longue durée sur des fronts de science insuffisamment explorés jusqu’ici et qui doivent permettre des avancées significatives en matière de développement de nouvelles pratiques et de nouveaux systèmes agricoles n’utilisant |  | Date publication JO | Date fin procédure |  | Nombre dossiers soumis | Nombre dossiers sélectionnés |
@@ -1917,7 +1815,6 @@ Source : Cour des comptes d’après données Chorus
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: 119 -->
 
 <!-- tableau id=p119-t166 pages=119 -->
 | STATUT | ACTION | TYPE | PROCEDURE | OBJET | Date publication JO | Date fin procédure | Nombre Nombre dossiers dossiers soumis sélectionnés |
@@ -1928,7 +1825,6 @@ Source : Cour des comptes d’après données Chorus
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 -->
 
 <!-- tableau id=p120-t165 pages=120 -->
 | STATUT › CLOS | ACTION › Accompagnement et transformation des filières (aides d'Etat) › Adaptation et qualification de la | TYPE › AAP | PROCEDURE › Mutualisation de moyens au service des filières et plateformes numériques de filières › Ingénierie de formations | OBJET innovante ; Répondre à la demande d’un marché (Le niveau de maturité de la Solution doit permettre sa commercialisation ou son industrialisation à l’issue du projet) ; être réplicable, être prioritairement localisée sur le territoire national, Enfin, dans la logique de développement de l’économie circulaire, la priorité est donnée aux projets intégrant une démarche d’éco-conception des systèmes, procédés ou produits proposés. › L’action « Accompagnement et transformation des filières » a vocation à renforcer la compétitivité des filières stratégiques françaises par l’innovation, en permettant le recours à des moyens de production ou des infrastructures de tests, d’essais ou de recherche-développement partagés, ou des outils numériques de partage de données, en encourageant la diffusion, au sein des filières ou vers l’aval, des meilleurs savoir-faire et des technologies qui leur sont propres, ou encore en favorisant la conquête de nouveaux marchés par des démarches collectives. Cet appel à projets comporte en outre un volet destiné à soutenir la mise en place de plateformes numériques dans les filières du Conseil national de l’industrie (CNI). › Le dispositif « Ingénierie de formations professionnelles et d’offres d’accompagnement innovantes » du PIA vise à accompagner les entreprises et leurs dirigeants dans l’anticipation des mutations économiques et | 19/11/2018 | Date publication JO › 19/11/2018 | 19/11/2018 | Date fin procédure › 29/01/20 | 4 relevés | Nombre dossiers soumis › 4 relevés › En cours | 4 relevés | Nombre dossiers sélectionnés › 4 relevés |
@@ -1937,7 +1833,6 @@ Source : Cour des comptes d’après données Chorus
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: 121 -->
 
 <!-- tableau id=p121-t166 pages=121 -->
 | STATUT | ACTION | TYPE | PROCEDURE | OBJET | Date publication JO | Date fin procédure | Nombre dossiers soumis | Nombre dossiers sélectionnés |
@@ -1947,7 +1842,6 @@ Source : Cour des comptes d’après données Chorus
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 -->
 
 <!-- tableau id=p122-t166 pages=122 -->
 | STATUT | ACTION | TYPE | PROCEDURE | OBJET |  | Date | Date fin procédure |  | Nombre | Nombre |
@@ -1961,7 +1855,6 @@ Source : Cour des comptes d’après données Chorus
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: 123 -->
 
 <!-- tableau id=p123-t165 pages=123 -->
 | STATUT › CLOS | ACTION › Equipements structurants pour la recherche › Véhicules du futur › Programme de soutien à | TYPE › AMI | PROCEDURE › Equipements structurants pour la recherche / EQUIPEX+ › Aide à l’émergence de la mobilité hydrogène dans le secteur ferroviaire › « Concours | OBJET › Le premier axe de l’appel à manifestations d’intérêt de cette action vise à identifier des projets d’équipements qui s’inscriront prioritairement dans une dimension « services et infrastructures numériques pour la recherche et l’innovation ». Cet axe intègre également les infrastructures virtuelles ainsi que les équipements de recherche en sciences du numérique qui participent à l’émergence de nouveaux concepts partagés et/ou de solutions numériques innovantes. Les sciences humaines et sociales ainsi que les sciences pour l’éducation sont concernées. Les projets de systèmes d’information à vocation administrative des établissements d’enseignement supérieur et/ou de recherche n’entrent pas dans le champ de cet appel. Le second axe de l’appel à manifestation d’intérêt concerne des équipements destinés à l’ensemble des domaines scientifiques, y compris les sciences humaines et sociales ainsi que les sciences pour l’éducation, à l’exception toutefois des sciences du numérique. Ces projets devront être parmi les plus nécessaires et les plus structurants pour les communautés scientifiques. › Le présent AMI vise à soutenir l’émergence de la mobilité ferroviaire hydrogène portée par des autorités organisatrices du transport ferroviaire régional, et à mettre en œuvre des solutions répondant aux objectifs · De décarbonation des transports et de qualité de l’air ; · De développement des filières industrielles contributrices. › Au terme de la phase 1 du Concours mondial d'innovation (phase d’amorçage), 182 projets d’entreprises à fort potentiel ont été sélectionnés en 2014 et 2016. La | 28/12/2019 › 21/01/2020 | Date publication JO › 28/12/2019 › 21/01/2020 | 28/12/2019 › 21/01/2020 | Date fin procédure › 18/06/20 › 23/03/20 | En cours d'instruction › 4 dossiers sélectionnés | Nombre dossiers soumis › En cours d'instruction › 4 dossiers sélectionnés | En cours d'instruction › 4 dossiers sélectionnés | Nombre dossiers sélectionnés › En cours d'instruction › 4 dossiers sélectionnés |
@@ -1970,7 +1863,6 @@ Source : Cour des comptes d’après données Chorus
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 -->
 
 <!-- tableau id=p124-t166 pages=124-125 -->
 | STATUT | ACTION | TYPE | PROCEDURE | OBJET | Date publication JO | Date fin procédure | Nombre Nombre dossiers dossiers soumis sélectionnés |
@@ -1982,10 +1874,8 @@ Source : Cour des comptes d’après données Chorus
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: 125 -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 -->
 
 <!-- tableau id=p126-t166 pages=126 -->
 | STATUT › CLOS | ACTION › INEE | TYPE › AAP | PROCEDURE › Label Ecoles numériques 2020 | OBJET › L’appel à projets "Écoles numériques innovantes et ruralité" (ENIR) lancé en 2017 (phase de préfiguration) puis en 2018, a permis à plus de 3 800 écoles dans plus de 3 500 communes rurales (communes de moins de 2 000 habitants) de bénéficier d'équipements numériques destinés à favoriser les apprentissages, à enrichir le lien avec les familles et à conforter l'attractivité de l'école et des territoires ruraux. Le nouvel AAP « Label Écoles numériques 2020 » consiste à faire évoluer le cahier des charges d’ENIR en introduisant l’idée de pouvoir solliciter une labellisation à partir « d’un socle numérique de base » tout en redéfinissant les critères en particulier sur le nombre d’habitants (maximum 3 500 habitants). Ce label pourrait évoluer sur les années 2021 et 2022. Lancé en janvier 2020, les dossiers de candidatures sont attendus pour le 15 juin 2020 avec une publication des résultats prévue pour la rentrée 2020. | Date publication JO › 22/02/2020 | Date fin procédure › 15/09/20 | Nombre dossiers soumis › En cours d'instruction | Nombre dossiers sélectionnés › En cours d'instruction |
@@ -1995,7 +1885,6 @@ Source : Cour des comptes d’après données Chorus
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: 127 -->
 
 <!-- tableau id=p127-t166 pages=127 -->
 | STATUT | ACTION | TYPE | PROCEDURE | OBJET | Date publication JO | Date fin procédure | Nombre Nombre dossiers dossiers soumis sélectionnés |
@@ -2006,7 +1895,6 @@ Source : Cour des comptes d’après données Chorus
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 -->
 
 <!-- tableau id=p128-t166 pages=128 -->
 | STATUT › CLOS | ACTION › Projets de recherche et développement structurants pour la compétitivité la compétitivité (PSPC) › Nouveaux cursus à | TYPE › AAP | PROCEDURE › PSPC - COVID 19 › Hybridation des | OBJET › Dans ce contexte d’urgence, le Gouvernement a décidé d’aider les entreprises, et leurs partenaires publics, proposant des solutions thérapeutiques à travers le financement de projets de Recherche et Développement. Ils concerneront le traitement de l’épidémie actuelle de COVID-19 mais pourront également permettre de lutter, à l’avenir, contre les pandémies apparentées. Les projets attendus doivent viser le développement de solutions thérapeutiques à visée préventive ou curative et comprendre des essais cliniques sur le sol français. L’Etat soutiendra financièrement des travaux de R&D, associant des industriels et leurs partenaires publics, d’un montant significatif supérieur à 4 millions d’euros et pouvant atteindre, voire dépasser, 50 millions d’euros. La réalisation de ces projets peut comporter des phases de recherche industrielle ainsi que des phases de développement expérimental, préalables à la mise sur le marché. Des retombées économiques et technologiques directes des projets, sous forme de nouveaux produits, services et technologies, sont attendues. › Il a vocation à accompagner les établissements dans leurs besoins propres et à leur permettre de développer leur capacité à mettre en place cette nouvelle « révolution pédagogique », dans des temps contraints et avec des équipes pédagogiques déjà très fortement mobilisées ces derniers mois. Cet accompagnement est d’autant plus | Date publication JO › 25/03/2020 | Date fin procédure › 01/12/20 | Nombre dossiers soumis › / | Nombre dossiers sélectionnés › 8 projets sélectionné s |
@@ -2015,7 +1903,6 @@ Source : Cour des comptes d’après données Chorus
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: 129 -->
 
 <!-- tableau id=p129-t166 pages=129-133 -->
 | STATUT | ACTION | TYPE | PROCEDURE | OBJET | Date publication JO | Date fin procédure | Nombre Nombre dossiers dossiers soumis sélectionnés |
@@ -2034,7 +1921,6 @@ Source : Cour des comptes d’après données Chorus
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: 133 -->
 
 <!-- p. 135 -->
 
@@ -2143,7 +2029,6 @@ d'année
 Source : Cour des comptes d’après données SGPI.
 
 <!-- p. 137 -->
-<!-- entete-page: 137 -->
 
 ##### Annexe n° 15 : Les moyens attribués, en 2020, aux organismes (« opérateurs ») gestionnaires des actions relevant des programmes 421, 422 et 423 pour la gestion des projets
 
@@ -2166,7 +2051,6 @@ Ces conventions financières ont été révisées pour tenir compte des nouvelle
 - Convention financière du 21 décembre 2018 entre l’État et l’ANRU (portant avenant à la convention du 14 janvier 2015).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 -->
 
 - La convention du 12 juillet 2016 entre l’État et l’ANR sera révisée dans le cadre global de la mise en œuvre du PIA 4.
 
@@ -2179,7 +2063,6 @@ De manière générale, les frais de gestion réalisés pour 2020 seront transmi
 Les dispositions relatives aux frais de gestion des fonds d’investissement directs et des fonds de fonds figurent dans les règlements des fonds et ne sont pas retracés dans le document.
 
 <!-- p. 139 -->
-<!-- entete-page: 139 -->
 
 ##### Annexe n° 16 : La maquette de performance des programmes 421, 422 et 423
 
@@ -2198,7 +2081,6 @@ Les dispositions relatives aux frais de gestion des fonds d’investissement dir
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 -->
 
 ##### Annexe n° 17 : Récapitulatif des crédits mobilisés dans le cadre de la crise sanitaire (source SGPI)
 

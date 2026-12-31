@@ -98,7 +98,6 @@ La mission est marquée par l’importance des dépenses d’intervention (titre
 Les crédits inscrits en LFI au titre de cette mission s’élevaient en 2011 à 12,350 Md€ en AE et 11,575 Md€ en CP. Ces montants sont en forte baisse (-15 % en AE et -19 % en CP) par rapport aux crédits ouverts en 2010. Ils sont également en baisse par rapport à la période antérieure à la crise : 2007 et 2008. Cette baisse correspond à une inflexion de la politique de l’emploi vers une plus grande économie de moyens, commune à la plupart des politiques de l’OCDE. La programmation pluriannuelle prévoit une poursuite dans les années à venir de la réduction 1 Le plafond d’emploi des opérateurs ne peut à cette date être donné en exécution pour 2011.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 de ces dépenses. Il convient de noter que l’affectation en LFI de 300 M€ prélevés sur la trésorerie du FPSPP2 à plusieurs opérateurs de la mission constitue une débudgétisation permettant de réduire à due concurrence les crédits de cette dernière.
 
@@ -115,7 +114,6 @@ Concernant le pilotage par la performance, celui-ci reste largement perfectible.
 [^2]: 2 Fonds paritaire de sécurisation des parcours professionnels.
 
 <!-- p. 9 -->
-<!-- entete-page: 9 -->
 
 #### 3 - Analyse de quatre aspects spécifiques de la mission
 
@@ -128,7 +126,6 @@ Les opérateurs placés sous la tutelle de la mission sont de tailles et d’obj
 Les dépenses d’intervention de la mission sont apparues mieux maîtrisées en 2011. Des faiblesses demeurent concernant la budgétisation : la gestion en AE≠CP n’est pas généralisée pour l’ensemble des dispositifs pluriannuels ; l’évolution de certains dispositifs n’est pas bien anticipée (notamment l’ASS).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ##### Appréciation de la Cour sur la gestion de la mission en 2011
 
@@ -145,7 +142,6 @@ Concernant l’évaluation de la performance, les résultats apparaissent très 
 Quatre recommandations principales résultent de la NEB 2011 au titre de la mission Travail et emploi :
 
 <!-- p. 11 -->
-<!-- entete-page: 11 -->
 
 -Poursuivre la mise en œuvre d’une comptabilité d’engagement pour l’ensemble des dispositifs pluriannuels de la mission ; - Améliorer la pertinence et stabiliser les indicateurs de performance afin de mettre en œuvre, conformément aux objectifs de la LOLF, un véritable pilotage des crédits par la performance ; - Améliorer les conditions de budgétisation des dispositifs de type « guichet », notamment l’allocation de solidarité spécifique dont les fluctuations sont aujourd’hui mal anticipées ; - Intégrer les dépenses fiscales à la démarche de performance de manière à créer les conditions de leur pilotage par les responsables de la mission et tirer les enseignements des différents travaux d’évaluation réalisés. ___________________________________________________________
 
@@ -172,7 +168,6 @@ La répartition entre les programmes au sein de la mission est très inégale, l
 Par ailleurs, un examen par nature des crédits fait apparaître une forte spécialisation des programmes. Les programmes 102 et 103 comportent quasi exclusivement des crédits d’intervention (ou des crédits destinés à financer les subventions pour charges de service public des opérateurs) tandis que le programme 155, qui est le programme support de la mission, est composé très majoritairement de crédits de rémunérations et de fonctionnement.
 
 <!-- p. 13 -->
-<!-- entete-page: 13 -->
 
 La mission est également marquée par une très forte concentration de la gestion au niveau central sur tous les programmes pour plus de 90 % des crédits.
 
@@ -183,7 +178,6 @@ Il n’est prévu de faire évoluer ni le périmètre, ni la maquette de la miss
 Partagée quelques années entre deux ministres, la gouvernance du programme a pu donner l’impression d’un manque d’unité, notamment dans sa présentation stratégique qui n’est que la juxtaposition de stratégies distinctes pour la partie « Emploi » d’une part et pour la partie « Travail » d’autre part. L’animation de la mission, maintenant placée sous la responsabilité du seul ministre du travail, devrait permettre de lui redonner une cohérence d’ensemble.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ## I - LA PROGRAMMATION ET L’EXECUTION
 
@@ -223,7 +217,6 @@ Partagée quelques années entre deux ministres, la gouvernance du programme a p
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: 15 -->
 
 Les écarts entre les crédits de la LFI et les crédits ouverts résultent essentiellement, d’une part des reports de crédits (259,3 M€ en AE et 139,5 M€ en CP) ; d’autre part des lois de finances rectificatives (LFR) qui ont ouvert des crédits nouveaux à hauteur de 350 M€ pour les programmes 102 et 103 et ont réduit ceux des programmes 111 et 155 de 6,6 M€ (en CP).
 
@@ -248,7 +241,6 @@ On notera que la sous-exécution des crédits de la mission est proche en CP du 
 Ces évolutions doivent être corrigées des changements de périmètre intervenus en 2011, qui concernent essentiellement l’intégration à la mission Travail et emploi  de crédits de la mission Plan de relance de l’économie, disparue en 2011. Ces crédits nécessaires au financement des actions engagées en 2009 et 2010 au titre de la relance ont été inscrits en LFI 2011 sur les programmes 102 et 103 pour un montant total de 556,2 M€ en CP. En sens contraire, des transferts de crédits vers d’autres missions ont été opérés à hauteur de 63 M€.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La mission est donc allée très au-delà de la norme de dépense du budget général. Toutefois, s’agissant d’une mission composée à 84% de crédits d’intervention très sensibles à la conjoncture, cette baisse des dépenses est liée, en partie au moins, à l’évolution favorable du contexte économique, au moment de la construction du PLF, avant de connaître une nouvelle dégradation à partir de l’été 2011.
 
@@ -277,7 +269,6 @@ Par ailleurs, l’article 207 de la LFI a opéré un prélèvement de 300 M€ s
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: 17 -->
 
 Corrigés des changements de périmètre mentionnés supra, les crédits de la LFI 2011 font apparaître une tendance à la baisse : les crédits du programme 102 baissent de 117 M€ et ceux du programme 103 augmente de 142 M€. Les crédits du programme 155 font apparaître une légère réduction par rapport à la LFI 2010, traduisant notamment les réductions d’effectifs (-168 ETPTP) et les efforts faits en vue de maîtriser l’augmentation de la masse salariale.
 
@@ -298,7 +289,6 @@ crédits d’intervention des programmes 102 et 103
 [^3]: 3 Mesure de l’audience de la représentativité syndicale dans les très petites entreprises.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La Cour a souligné à plusieurs reprises au cours des années précédentes la non conformité à la LOLF de la budgétisation en AE=CP des programmes 102 et 103, qui traduisait une logique de décaissement permettant simplement le versement des crédits du titre 6 aux opérateurs chargés de la gestion des dispositifs.
 
@@ -315,7 +305,6 @@ Si une LFR a ouvert des crédits nouveaux en cours d’année à hauteur de 350 
 Contrairement aux années précédentes, aucun crédit nouveau n’a été ouvert dans le périmètre de la mission à l’occasion de la LFR de fin d’année, ce qui témoigne ex post de la sincérité de la programmation budgétaire.
 
 <!-- p. 19 -->
-<!-- entete-page: 19 -->
 
 ### C - LES DEPENSES DE L’EXERCICE
 
@@ -354,7 +343,6 @@ Les crédits ouverts en LFI ont fait l’objet d’adaptations limitées résult
 Aussi, les crédits exécutés diffèrent moins que les années précédentes de ceux ouverts en LFI : ils représentent 102 % des crédits de la LFI pour le programme 102, 101 % pour le programme 103, 77 % pour le programme 111 et légèrement plus de 100% pour le programme 155. De manière cohérente avec ces résultats d’exécution, l’ensemble des acteurs s’accorde à considérer que la gestion des crédits de la mission
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Travail et emploi pour 2011 a été nettement moins heurtée que celle des années précédentes.
 
@@ -387,7 +375,6 @@ La dégradation de la conjoncture à partir du printemps 2011 a suscité l’ouv
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: 21 -->
 
 Source : direction du Budget
 
@@ -422,7 +409,6 @@ Certains crédits ouverts en LFR n’ont pas été totalement consommés. Il s�
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t146 pages=22 -->
 | CP en € | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution 2010 | Exécution 2011 |
@@ -462,7 +448,6 @@ connaissent pour la première fois un recul en valeur absolue en 2011, en baisse
 charges de service public à Pôle emploi, qui représente près des trois quarts du total de ces dépenses en 2011) restent globalement stables sur l’ensemble de la période.
 
 <!-- p. 23 -->
-<!-- entete-page: 23 -->
 
 ## II - LE PILOTAGE DES MOYENS ALLOUES A
 
@@ -505,7 +490,6 @@ la baisse en LFI a été atténuée par une exonération de gel. Sur les program
 Sur le programme 111, des annulations sont intervenues en LFR en juillet et septembre pour un montant total de 1,62 M€ en AE et CP. La réserve résiduelle a été levée en novembre (4,76 M€ en AE et 2,18 M€ en CP). La loi de finances rectificative du mois de décembre a, quant à elle, annulé 1,19 M€ de crédits en AE et en CP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Sur le programme 155, deux levées de réserve sont intervenues : en juillet (0,66 M€), puis en novembre (2,99 M€ en AE et CP), cette dernière ayant permis de compenser pour partie le transfert complémentaire de 3,99 M€ pour le financement des dépenses immobilières du programme 333 - Moyens mutualisés des administrations déconcentrés. Après deux annulations intervenues dans le cadre des LFR de juillet et de septembre pour un montant total de 0,93 M€, la quasi-totalité de la réserve a été annulée par la LFR du 28 décembre 2011   (8,47 M€ en AE et 3,10 M€ en CP), un solde résiduel de 11 686 € étant alors dégelé.
 
@@ -532,7 +516,6 @@ mobilisation pour l’emploi du fait de la signature en fin de gestion des conve
 compensation des exonérations de cotisations sociales de 140,2 M€ à titre d’ajustement aux prévisions de dépenses de l’année et de 28,4 M€ d’apurement de dettes des années antérieures. Selon la DGEFP, ces opérations de fin de gestion ne résultent pas, comme cela avait été le cas en 2010, de déblocages tardifs de crédits mais correspondent dans chacun des cas aux échéances fixées par les conventions.
 
 <!-- p. 25 -->
-<!-- entete-page: 25 -->
 
 Enfin, la prime dite « de Noël » aux allocataires du Fonds de solidarité, comme toujours non budgétée, a également donné lieu à un versement de 64,8 M€, à la suite de la parution du décret n° 2011-1839 du 8 décembre 2011.
 
@@ -551,7 +534,6 @@ Sur le programme 102, la fongibilité s’est faite à partir de certains dispos
 Sur le programme 103, les redéploiements ont pu être opérés également de l’action 01 (en particulier, les dispositifs GPEC-EDEC) 4 Il s’agit d’un solde net, tous dispositifs et tous organismes confondus. Il recouvre des situations très différentes. On relève notamment l’existence sur les contrats d’apprentissage, d’une dette de 180 M€ à l’égard de l’ARRCO.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 vers l’action 02 (dispositifs d’exonération liés à l’alternance), ce qui a permis d’effectuer les versements complémentaires déjà mentionnés, à l’ACOSS et à la CCMSA.
 
@@ -607,7 +589,6 @@ suppression de 168 ETPT (85 ETPT au titre de l’incidence en année pleine des 
 CHORUS et INDIA ont nécessité une correction technique aboutissant à la suppression de 59 ETPT.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 S’est également ajouté à ces mesures le transfert des crédits inscrits en titre 2 (7,6 M€) destinés à compenser les postes vacants non pourvus dans les maisons départementales des personnes handicapées (MDPH) vers le programme 157 de la mission Solidarité, insertion et égalité des chances, qui a conduit à un « débasage » de 253 ETPT en LFI 2011.
 
@@ -637,7 +618,6 @@ Ces tensions ont pu être progressivement résorbées sous l’effet conjugué d
 Sur l’ensemble du budget triennal 2009-2011, le plafond d’emplois en LFI de la mission Travail et emploi a diminué de 7%. Une part importante de cette diminution (461 sur 792 ETPT) est la conséquence de changements de périmètre et de corrections techniques, la réduction due à l’application de la règle du non remplacement d’un départ à la retraite sur deux entre 2009 et 2011 ne représentant qu’une baisse de 3 % du plafond d’emplois.
 
 <!-- p. 29 -->
-<!-- entete-page: 29 -->
 
 Le budget pluriannuel 2011-2013 a programmé une nouvelle diminution de 343 ETPT du plafond d’emplois autorisé. Ces baisses d’effectifs sont rendues soutenables grâce à différentes mesures décidées dans le cadre de de la RGPP : le regroupement et la professionnalisation des fonctions support ; le transfert aux opérateurs d’un certain nombre de tâches  pour un gain représentant au total 150 ETP ; l’allègement des contrôles et/ou la simplification des procédures pour certains dispositifs.
 
@@ -660,7 +640,6 @@ En revanche, plusieurs facteurs ont contribué à l’augmentation de la dépens
 Les crédits disponibles sur le titre 2 en fin de gestion (5,5 M€ composés de 3 M€ de réserve de précaution et de 2,5 M€ de crédits non consommés pour le CAS Pensions) ont permis de contribuer aux insuffisances de crédits du programme 124-Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative pour un montant de 3,5 M€ et du programme 195-Régime de retraite des mines, de la SEITA et divers pour un montant de 2 M€.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les changements répétés de périmètre qui ont affecté la mission au cours des dernières années ainsi que l’obligation faite par la loi de compenser les emplois laissés vacants après le départ des agents de la mission dans les MDPH, sont à l’origine de difficultés de gestion du schéma d’emploi, dans un contexte déjà très contraint d’économies d’emplois. Compte tenu des faibles marges d’emplois vacants, les transferts d’ETPT liés aux réformes et réorganisations successives, lorsqu’ils ne sont pas assortis des transferts effectifs des agents eux-mêmes, conduisent à des situations de dépassement du plafond d’emplois et à des difficultés de gestion des ressources humaines, dont l’année 2011 a été une illustration.
 
@@ -683,7 +662,6 @@ Les principales difficultés dans la mise en œuvre des indicateurs tiennent à 
 d’indicateurs de performance. La difficulté consiste donc pour la mission Travail et emploi à mesurer sur une période au minimum de deux ou trois ans la performance de dispositifs qui peuvent évoluer rapidement en fonction de la conjoncture. A défaut de pouvoir appréhender l’ensemble de la politique conduite dans le cadre de la mission, le volet « Performance » doit se concentrer sur des mesures plus structurelles, observables sur un temps suffisamment long.
 
 <!-- p. 31 -->
-<!-- entete-page: 31 -->
 
 #### 2 - Analyse globale des résultats
 
@@ -700,7 +678,6 @@ Enfin, même lorsqu’il est assuré, le renseignement de certains indicateurs r
 [^5]: 5 Ainsi d’un indice de satisfaction des demandeurs d’emploi et des employeurs résultant d’une enquête téléphonique, réalisée par un prestataire à la demande de Pôle emploi, et dont les caractéristiques de l’échantillon ne sont pas connues (indicateurs 2.4 et 2.5 du programme 102).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### 3 - Articulation entre budgétisation et performance
 
@@ -721,7 +698,6 @@ La priorité doit être donnée :
 encore lacunaire. Seuls doivent être gardés les indicateurs qui peuvent être renseignés, à partir des systèmes d’information existants et sans délai excessif de traitement statistique. La stabilité des indicateurs est une condition nécessaire pour suivre les effets d’une politique dans le temps ; − à la mise en place d’une réflexion sur des indicateurs qui
 
 <!-- p. 33 -->
-<!-- entete-page: 33 -->
 
 permettraient de mieux distinguer les résultats imputables à l’action des services et ceux qui résultent de la conjoncture économique. La mise en œuvre de ce type d’indicateurs est indispensable au pilotage par la performance.
 
@@ -755,7 +731,6 @@ La mise en œuvre des mesures du plan de relance de l’économie par la mission
 Arrêtée en février 2009 après le début de la crise, la programmation pluriannuelle a pourtant bien pris en compte la dégradation de la conjoncture économique mais à travers la mission Plan de relance de l’économie dont une partie des crédits a ensuite été mise en œuvre sur les programmes 102 et 103. Dans ces conditions, le bilan du budget triennal 2009-2011 est difficile à établir.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 #### 2 - Situation de l’exercice 2011 au regard du budget triennal 2011-2013
 
@@ -788,7 +763,6 @@ sécurisation des parcours professionnels à hauteur de 300 M€ en 2011 puis de
 Fonds de solidarité, la subvention de l’Etat devant passer de 1 515,8 M€ en 2011 à 787,9 M€ en 2013.
 
 <!-- p. 35 -->
-<!-- entete-page: 35 -->
 
 Deux incertitudes pèsent principalement sur la soutenabilité de ce budget triennal :
 
@@ -822,7 +796,6 @@ A ce stade, les mesures supplémentaires annoncées lors du dernier sommet socia
 En montant, les dépenses fiscales rattachées à la mission Travail et emploi sont d’un niveau quasi équivalent aux crédits budgétaires. Mais à la différence de ces derniers, les dépenses fiscales ne font pas l’objet d’une programmation pluriannuelle. Ni le fascicule de présentation des voies et moyens, ni le PAP de la mission Remboursement et dégrèvement ne fait de prévision d’évolution des dépenses fiscales. Il n’en est fait non plus aucune mention dans la partie consacrée au travail et à l’emploi de la loi de finances pluriannuelle, celle-ci indiquant simplement au chapitre des recettes que « le coût des dépenses fiscales est stabilisé en valeur à périmètre constant ».
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Parmi les 17 dépenses fiscales les plus coûteuses pour l’Etat, 4 sont rattachées à la mission Travail et emploi et retracées dans le tableau ci-dessous :
 
@@ -845,7 +818,6 @@ des dépenses fiscales de l’Etat.
 Après avoir augmenté sous l’effet de l’introduction de l’exonération des heures supplémentaires, l’évolution des dépenses fiscales s’infléchit à la baisse, non pas du fait de la suppression de certaines d’entre elles (trois dispositifs ont été supprimés depuis 2009 et remplacés par d’autres) mais en raison de la baisse notable de la prime pour l’emploi. Cette évolution s’explique de deux façons : la non indexation du barème de la PPE depuis 2009  - l’économie avait été estimée à 400 M€ par an - ; le non cumul de la PPE avec le RSA activité, le montant de la PPE étant diminué du montant perçu au titre du RSA. Cette articulation aurait été à l’origine d’une économie de 350 M€ en 2010 et de 700 M€ en 2011.
 
 <!-- p. 37 -->
-<!-- entete-page: 37 -->
 
 D’un coût élevé, les dispositifs fiscaux de la mission Travail et emploi ont fait l’objet dans l’ensemble d’une appréciation très médiocre par le comité d’évaluation des dépenses fiscales et des niches sociales en juin 2011, la moitié des mesures s’étant vu attribuer un score de 0.
 
@@ -862,7 +834,6 @@ Par ailleurs, il n’est pas fait mention des dépenses sociales qui sont associ
 Certaines dépenses fiscales et sociales ne sont pas référencées et n’apparaissent pas dans les documents budgétaires (PAP de la mission, fascicule « Voies et moyens » ou PLFSS). C’est le cas de l’exonération de charges sociales et d’IR des indemnités de départ à la retraite anticipées versées dans le cadre d’un plan de sauvegarde de l’emploi. Le coût de ces départs serait de l’ordre de 180 M€, selon le rapport du comité d’évaluation des dépenses fiscales et niches sociales.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Les dépenses fiscales ne pourront être intégrées à la démarche de performance tant qu’elles apparaîtront, à commencer dans la présentation du PAP, comme un élément rapporté sans lien avec les dispositifs financés sur crédits budgétaires. L’appropriation de cet élément de la dépense publique par les responsables de programme passe donc également par une amélioration de la qualité de l’information qui est donnée dans les PAP.
 
@@ -879,7 +850,6 @@ La mission comprend 62 dispositifs différents d’intervention : 35 pour le pro
 Les dispositifs les plus représentatifs sont regroupés dans le tableau ci-dessous et caractérisés selon un « indicateur de rigidité » qui reflète le degré de maîtrise de l’administration dans le déclenchement des paiements correspondants :
 
 <!-- p. 39 -->
-<!-- entete-page: 39 -->
 
 ##### Les dépenses d’intervention les plus représentatives de la mission
 
@@ -914,7 +884,6 @@ Cette sensibilité à la conjoncture des dépenses de la mission Travail et empl
 [^6]: 6 L’indicateur de rigidité permet d’évaluer la marge d’appréciation de l’administration dans le déclenchement d’une dépense ; 1 = guichet ; 2 = dotation indexée ; 3 = discrétionnaire.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 L’évolution sur la période 2007-2011 des principaux dispositifs  de la mission est retracée dans le tableau ci-dessous :
 
@@ -943,7 +912,6 @@ L’évolution sur la période 2007-2011 des principaux dispositifs  de la missi
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: 41 -->
 
 ###### La programmation des dépenses d’intervention
 
@@ -956,7 +924,6 @@ Dans ce contexte général, la sincérité de la programmation des dépenses d�
 globale en raison des hypothèses macroéconomiques qui prévalaient au moment de son élaboration ; ce mouvement de baisse s’explique également par l’évolution de long terme des dépenses de la politique de l’emploi qui tendent à s’aligner sur le mouvement de baisse observé en moyenne dans les pays de l’OCDE. Le dispositif français reste toutefois marqué par l’importance, atypique au regard des principaux pays européens, du recours aux contrats aidés ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 − quelques cas de sous-consommation reflètent des difficultés de
 
@@ -987,7 +954,6 @@ b) Au titre des programmes 111 et 155 : − l’Agence nationale pour l’améli
 (ANACT) ;
 
 <!-- p. 43 -->
-<!-- entete-page: 43 -->
 
 − l’Agence nationale de sécurité sanitaire, de l’alimentation, de
 
@@ -1014,7 +980,6 @@ résultant du Plan rebond pour l’emploi de 2010 et du Plan emploi voté en loi
 de disparition en 2011 : c’est le cas des mesures issues du plan de relance de l’économie de 2009, de l’allocation équivalent retraite qui ne compte plus d’entrée nouvelle depuis le 1er janvier 2009, de l’allocation de fin de formation, également mise en extinction au 1er janvier 2009, et de la prime de retour à l’emploi supprimée depuis le 1er janvier 2011. Il est à noter, enfin, que le transfert du recouvrement des cotisations d’assurance-chômage de Pôle emploi aux URSSAF est effectif depuis le 1er janvier 2011, soit un an avant le délai limite fixé par la loi. Les 1000 ETP concernés par cette fonction ont été conservés au sein de Pôle emploi et sont en cours de réaffectation dans de nouvelles fonctions.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 #### 2 - Impact sur les opérateurs des dispositifs de maîtrise de la dépense publique et de réduction des effectifs
 
@@ -1033,7 +998,6 @@ Cette relative hétérogénéité se retrouve s’agissant des objectifs de réd
 [^7]: 7 Cette circulaire impose aux opérateurs de l’Etat de diminuer leurs dépenses de fonctionnement de 10% sur la période 2011-2013 dont 5% en 2011.
 
 <!-- p. 45 -->
-<!-- entete-page: 45 -->
 
 Les économies réalisées peuvent être évaluées à 3,3 M€ pour les opérateurs des programmes 111 et 155. Il est plus difficile en revanche d’estimer les économies réalisées par les opérateurs des programmes 102 et 103 dans la mesure où les plus importants d’entre eux (Pôle emploi, l’ASP et le Fonds de solidarité) échappent en raison de la nature de leur activité et/ou de leur organisation aux objectifs de réduction de la dépense publique. Seules les économies de gestion de l’EPIDe et de Centre-Inffo peuvent être précisément évaluées ; elles s’élèvent à 1,941 M€.
 
@@ -1050,7 +1014,6 @@ Au cours des dernières années,  des instruments contractuels ont été mis en 
 Enfin, la mise en place d’un dispositif de contrôle interne est susceptible d’apporter à la tutelle des informations facilitant l’accomplissement de sa mission ; si cette fonction est présente dans certains établissements (ASP, Fonds de solidarité, Centre Inffo, CEE), elle est encore en cours de développement chez les autres opérateurs de la mission.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ## IV - LES RECOMMANDATIONS DE LA COUR
 
@@ -1073,7 +1036,6 @@ L’année 2011 a été marquée par une exécution des crédits moins heurtée 
 Des facteurs de risque demeurent cependant, du fait de la sensibilité des dépenses des programmes 102 et 103 à la conjoncture économique. Les difficultés de prévision des dépenses sur des dispositifs comme l’allocation de solidarité spécifique doivent être mieux analysées. A cette fin, la Cour recommande que la DGEFP et la direction du Budget, en liaison avec la DARES, se rapprochent de l’Unédic et de Pôle emploi afin d’avoir une meilleure compréhension des délais et des processus au terme desquels des demandeurs d’emploi arrivés au terme de leurs droits à l’assurance chômage sont susceptibles de demander l’allocation de solidarité spécifique.
 
 <!-- p. 47 -->
-<!-- entete-page: 47 -->
 
 La Cour réitère, par ailleurs, sa recommandation tendant à associer les responsables de programme de la mission Travail et emploi aux conférences budgétaires au sein desquelles est examinée l’évolution des dépenses fiscales liées à l’emploi, à laquelle il n’a pas été donné suite en 2011.
 

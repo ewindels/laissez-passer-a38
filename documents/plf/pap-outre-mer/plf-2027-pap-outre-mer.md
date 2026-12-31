@@ -131,7 +131,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Outre-mer
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -160,17 +159,14 @@ Il convient par ailleurs de rappeler que les moyens dédiés à la mission outre
 - Une augmentation du niveau des CP sur plusieurs actions : LBU, CCT, FEI, constructions scolaires, qui permettra une réduction substantielle des restes à payer du programme 123.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 - La poursuite de la mise en œuvre de la stratégie quinquennale pour Mayotte qui se traduit par une dotation à hauteur des engagements de la loi n° 2025-797 du 11 août 2025 de programmation pour la refondation de Mayotte.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ## Récapitulation des crédits et des emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
@@ -227,7 +223,6 @@ Il convient par ailleurs de rappeler que les moyens dédiés à la mission outre
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -290,12 +285,10 @@ Il convient par ailleurs de rappeler que les moyens dédiés à la mission outre
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONTRIBUTION AU FINANCEMENT DES PENSIONS DE RETRAITE DES FONCTIONNAIRES DE L’ÉTAT
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -330,7 +323,6 @@ Il convient par ailleurs de rappeler que les moyens dédiés à la mission outre
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ## Budget européen
 
@@ -347,7 +339,6 @@ Il convient par ailleurs de rappeler que les moyens dédiés à la mission outre
 # PROGRAMME 138 : Emploi outre-mer
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -386,7 +377,6 @@ Les crédits du programme 138 augmentent de 5 % en AE et de 6 % en CP, soit +110
 ##### INDICATEUR 2.2 : Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -427,7 +417,6 @@ Période de référence : les données prises en compte pour le calcul de cet in
 Si l’indicateur est > 0 : le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année est supérieur au taux de croissance global de l’emploi salarié outre-mer ou au taux de croissance de l’emploi salarié des entreprises analogues de l’hexagone.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -467,7 +456,6 @@ Sous-indicateur 2.1.1 « Taux d’insertion des volontaires stagiaires du SMA en
 Ce sous-indicateur mesure le taux de volontaires stagiaires du SMA qui bénéficient d’un emploi rémunéré (CDD/CDI) ou d’un dispositif qualifiant de formation professionnelle dans les six mois suivant la sortie du SMA (fin de contrat).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 Mode de calcul
 
@@ -490,7 +478,6 @@ Les taux d’insertion du SMA sont logiquement et directement corrélés à la c
 La cible pour 2027 et les années suivantes est maintenue au niveau atteint en 2024 et 2025. L’atteindre constituerait en effet une performance, car le territoire le plus en difficulté pour l’insertion (Nouvelle-Calédonie, dont le taux d’insertion a perdu presque 10 points en 2024 à la suite de la crise sociale et de nouveau près de 10 points en 2025, pour s’établir à 60,75 %, faute de relance de l’activité économique) est également le régiment du SMA de loin le plus féminisé (taux de féminisation 2025 à 46,55 % contre un taux de féminisation moyen du SMA de 35,8 %).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -528,7 +515,6 @@ Les taux d’insertion observés en 2025 sont en baisse avec un taux global d’
 Les cibles pour 2027, 2028 et 2029 sont ainsi revues à la baisse et fixées à 70 %. Il est rappelé qu’en déclinaison de l’accord-cadre national LADOM / France Travail, la prescription des formations pour les demandeurs d’emploi ultramarins relève désormais de France Travail – l’action de LADOM étant recentrée depuis 2024 sur l’accompagnement des mobilités ainsi prescrites. La mise en œuvre d’un partenariat aussi structurant pour les deux opérateurs s’inscrit dans un temps long. Les effets positifs attendus en matière d’insertion professionnelle des demandeurs d’emploi accompagnés conjointement s’inscrivent dans cette même temporalité et dépendent également de facteurs exogènes, parmi lesquels l’évolution de la réglementation applicable à LADOM au titre du dispositif de passeport pour la mobilité en formation professionnelle (PMFP) qui doit permettre notamment d’accompagner des formations préalables à l’embauche. Cette extension attendue du périmètre d’intervention au-delà des formations certifiantes doit avoir un effet positif sur l’insertion professionnelle des demandeurs d’emploi ainsi accompagnés.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -569,7 +555,6 @@ Les cibles pour 2027, 2028 et 2029 sont ainsi revues à la baisse et fixées à 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 <!-- tableau id=p025-t236 pages=25 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -599,7 +584,6 @@ Les cibles pour 2027, 2028 et 2029 sont ainsi revues à la baisse et fixées à 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p026-t152 pages=26 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -639,7 +623,6 @@ Les cibles pour 2027, 2028 et 2029 sont ainsi revues à la baisse et fixées à 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -675,7 +658,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 Dans un objectif de soutien économique à des entreprises implantées dans certaines zones de natures très diverses, le code général des impôts (CGI) a instauré depuis 1996 plusieurs dispositifs d’allègements fiscaux consistant essentiellement en des exonérations d’impôt sur les bénéfices de ces entreprises ou d’abattements sur les bénéfices que ces dernières peuvent réaliser.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 L’article 4 de la loi n° 2009-594 du 27 mai 2009 pour le développement économique des outre-mer a instauré un mécanisme d’abattement sur les bénéfices, codifié à l’article 44 quaterdecies du CGI et octroyé aux petites et moyennes entreprises (PME) établies dans les départements et régions d’outre-mer (DROM). Ce dispositif a concouru à améliorer la rentabilité des entreprises des DROM. Toutefois, ce dispositif était jugé trop complexe, insuffisamment ciblé et tendait à perdre en efficacité du fait de la réduction progressive des taux d’exonération qui étaient octroyés.
 
@@ -694,14 +676,12 @@ Les produits concernés par ces exonérations sont les matériels d’équipemen
 L’absence d’application de la TVA sur le territoire de la collectivité territoriale de Guyane trouve son origine dans l’article 2 du décret n° 48-543 du 30 mars 1948 portant introduction dans le département de la Guyane de la législation et de la réglementation relatives aux taxes sur le chiffre d’affaires et aux contributions indirectes qui disposait qu’était provisoirement différée l’application des taxes sur le chiffre d’affaires. À ce jour, la TVA demeure non applicable dans la collectivité. S’agissant du Département de Mayotte, l’article 13 de l’ordonnance n° 2013-837 du 19 septembre 2013 relative à l’adaptation du code des douanes, du CGI, du livre des procédures fiscales et d’autres dispositions législatives fiscales et douanières applicables à Mayotte a introduit un dispositif identique d’absence provisoire d’application de la TVA sur le territoire de cette collectivité.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 Ces deux collectivités sont marquées par un taux de chômage supérieur à celui constaté en France hexagonale, voire très élevé, et un taux d’emploi plus faible. En 2025, le taux de chômage était de 17 % en Guyane où seules 42 % des personnes âgées de 15 à 64 ans ont un emploi, et de 25 % à Mayotte avec un taux d’emploi de seulement 32 %, contre respectivement 7,7 % de chômage et 69 % de taux d’emploi dans l’hexagone (Sources : Insee – statistiques).
 
 Le niveau de vie médian des habitants de Mayotte est sept fois plus faible qu’au niveau national. Une grande partie de la population vit avec très peu de ressources : 77 % des habitants vivent sous le seuil de pauvreté, soit cinq fois plus qu’au niveau national. En Guyane, une personne sur deux vit sous le seuil de pauvreté.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -740,7 +720,6 @@ Les cadres militaires et civils ainsi que les volontaires du SMA sont affectés 
 La correction technique de -0,5 ETPT appliquée à la catégorie des militaires permet de compenser l’écart avec le schéma d’emplois par service en ETP (où seuls les nombres entiers sont possibles).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 <!-- tableau id=p031-t166 pages=31 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -790,7 +769,6 @@ Les emplois de l’administration centrale correspondent aux postes de l’état
 - -10 ETP, n’affectant pas le volume de jeunes accueillis en régiment.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 Les emplois classés dans la catégorie « Autres » correspondent aux volontaires du SMA, dont le plafond d’emplois est fixé à 4248 ETPT en 2027, en augmentation de 2 ETPT par rapport à 2026. Cette augmentation correspond au schéma d’emplois de +2 volontaires techniciens pour la nouvelle compagnie du Grand Nouméa.
 
@@ -821,7 +799,6 @@ Il n’est pas prévu de recrutement d’apprentis pour l’année 2026-2027.
 ##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 En 2027, le ratio est stable par rapport à 2026, en raison de la très faible variation à la fois du plafond d’emplois et de l’organisation interne des formations du SMA.
 
@@ -860,7 +837,6 @@ La masse salariale globale du SMA diminue de -1,36 % entre 2026 et 2027. Cette d
 - l’absence de toute mesure nouvelle en 2027.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 S’agissant de la catégorie « cotisations et contributions sociales », le montant de la contribution employeur au compte d’affectation spéciale (CAS) « Pensions » est estimé à 63,50 M€, stable par rapport à 2026.
 
@@ -912,7 +888,6 @@ Les principaux facteurs d’évolution de la masse salariale en 2027 sont les su
 - le glissement vieillesse technicité (GVT) positif, estimé à 1,06 M€, après une neutralisation de la surévaluation de 1 M€ en raison de la spécificité de la population du SMA (courte durée de présence des militaires et volontaires au sein des formations du SMA ne permettant pas de progression significative de leur rémunération) ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 - d’autres variations correspondant principalement à la sincérisation de la prévision du socle d’exécution 2026 pour un montant de -2,06 M€.
 
@@ -939,7 +914,6 @@ L’année 2027 ne présente ni de mesure nouvelle 2027 ni d’extension année 
 Aucun crédit destiné à l’action sociale n’est prévu sur ce programme. L’action sociale du SMA est portée par le programme 212 « Soutien de la politique de la défense » de la mission « Défense ».
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -967,7 +941,6 @@ Aucun crédit destiné à l’action sociale n’est prévu sur ce programme. L�
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1001,7 +974,6 @@ La prévision des engagements non couverts par des paiements au 31 décembre 202
 Les restes à payer attendus portent pour l’essentiel sur les opérations d’infrastructures engagées par le Service militaire adapté (SMA). Il convient d’y ajouter le montant de la dette vis à vis des organismes sociaux, exigible sur le P138, qui était de 443 M€ au 31 décembre 2025 et dont le montant au 31 décembre 2026 ne sera connu que début 2027.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1032,7 +1004,6 @@ Modifié par les lois de financement de la sécurité sociale (LFSS) pour 2019 e
 Ainsi, le taux d’exonération se maintient à 40 % [1] environ au niveau des rémunérations équivalentes au salaire minimum de croissance (SMIC).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 De ce fait, c’est un niveau de zéro cotisations sociales patronales qui est atteint au niveau du SMIC et qui est modulé ensuite selon les trois régimes d’exonérations définis pour les entreprises implantées en Guadeloupe, Martinique, Guyane, La Réunion, et Mayotte (depuis le 1er juillet 2026, dans le cadre d’une accélération de la convergence sociale) :
 
@@ -1051,7 +1022,6 @@ La loi du 30 décembre 2025 de financement de la sécurité sociale pour 2026 a 
 Les collectivités de Saint-Martin et Saint-Barthélemy, qui ne bénéficiaient pas du CICE du fait de leur autonomie fiscale, ne pouvaient être affectées par sa suppression. Aussi, et afin de ne pas contrarier les opérations de reconstructions en cours de réalisation à la suite du passage de l’ouragan Irma, le dispositif préexistant a été maintenu sur ces deux territoires avec la création en LFSS pour 2019 de l’article L. 752-3-3 du code de la sécurité sociale. Enfin, Saint-Pierre-et-Miquelon bénéficie également d’un dispositif visant à soutenir l’emploi, dit LOPOM. Trois barèmes sont ainsi fixés conformément au niveau de rémunération, disposant pour chacun de conditions d’éligibilité relatives à l’effectif et aux secteurs d’activité. Le dispositif d’exonérations de cotisations sociales qui s’applique aux travailleurs indépendants ultramarins (les travailleurs indépendants non agricoles, les exploitants agricoles disposant d’exploitations de moins de 40 hectares pondérés, les marins propriétaires embarqués et les marins pêcheurs ainsi que les marins devenant propriétaires embarqués d’un navire immatriculé en Guadeloupe, en Guyane, à la Martinique, à La Réunion, à Saint-Martin, à Saint-Barthélemy ou à Saint-Pierre-et-Miquelon créateurs ou repreneurs d’entreprises), a été réformé dans le cadre de la loi de financement de la sécurité sociale pour 2017. À cet effet, il a été introduit, à partir de seuils de revenus définis par référence au plafond annuel de sécurité sociale (PASS), une dégressivité et une sortie du dispositif, tout en maintenant son équilibre général. Il a ainsi été défini une limitation du bénéfice de l’exonération totale des cotisations des vingt-quatre premiers mois ainsi que l’abattement de 50 % de l’assiette des revenus, aux revenus inférieurs ou égaux à 2,5 PASS. L’exonération et l’abattement d’assiette deviennent dégressifs de 1,1 jusqu’à 2,5 PASS. Ce plafonnement a été accompagné de l’introduction d’un mécanisme de lissage dans le temps de la diminution des exonérations, en mettant en place en troisième année civile un abattement de 75 % de l’assiette des cotisations et contributions soumise aux mêmes règles de plafonnement. Pour les revenus inférieurs à 1,1 PASS, cette mesure permet de renforcer la progressivité des prélèvements sociaux applicables aux travailleurs indépendants en outre-mer lors de leurs premières années d’activité. Cette réforme a produit ses premiers effets en 2019.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 Enfin, et en vue de regrouper au sein de la mission « Outre-mer » l’ensemble des dispositifs d’exonérations spécifiques aux outre-mer, le financement de la compensation des exonérations forfaitaires accordées aux particuliers employeurs de personnel de maison en Guadeloupe, en Guyane, en Martinique, à Mayotte, à La Réunion, Saint-Barthélemy, Saint-Martin et à Saint-Pierre-et-Miquelon a été transféré en loi de finances pour 2017 du programme 103 « Accompagnement des mutations économiques et développement de l’emploi » de la mission « Travail et emploi » vers le programme 138. Ce dispositif vise à favoriser la régularisation du travail non déclaré en diminuant le coût des services à la personne en outre-mer.
 
@@ -1062,7 +1032,6 @@ Les montants alloués pour 2027 aux compensations des exonérations de charges s
 [^2]: [2] Décret n° 2026-82 du 11 février 2026 portant application de l’article 23 de la loi n° 2023-1403 du 30 décembre 2025 de financement de la sécurité sociale pour 2026.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 #### ACTION (14,4 %)
 
@@ -1098,7 +1067,6 @@ Dans le cadre de l’action 02 qui vise à favoriser l’insertion et la qualifi
 - un investissement individuel et renforcé, afin de former des jeunes peu qualifiés pour les insérer durablement dans l’emploi et leur ouvrir des perspectives citoyennes et professionnelles ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 - une inclusion numérique par la formation et l’éducation aux services et outils digitaux des jeunes et des publics en difficulté ;
 
@@ -1135,7 +1103,6 @@ Enfin, le ministère des outre-mer pilote également :
 Près de 5 800 volontaires et le fonctionnement courant des huit formations administratives du SMA dont sept présentes en outre-mer (La Réunion, Guadeloupe, Martinique, Guyane, Polynésie française, Nouvelle-Calédonie, Mayotte) et une à Périgueux bénéficient de ces crédits de fonctionnement. Ils permettent en outre de financer les dépenses afférentes au rééquilibrage du taux d’encadrement du SMA. La politique globale de maîtrise des coûts mise en œuvre par le SMA et, notamment, les efforts de rationalisation des dépenses de soutien (locations immobilières, changements de résidence, transport, ameublement), permet de poursuivre l’optimisation des dépenses de fonctionnement du dispositif SMA.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 En cours de gestion, le SMA percevra des fonds de concours et des attributions de produits. Il s’agit essentiellement de subventions issues du fonds social européen (FSE +). Les rattachements attendus sur les crédits de titre 3 sont évalués à 42 M€ en AE=CP.
 
@@ -1168,7 +1135,6 @@ Elles permettent de financer les prestations d’alimentation au profit des volo
 ##### Dépenses de fonctionnement courant et de soutien général :
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 Pour 2027, elles représentent 14,65 M€ en AE et 14,5 M€ en CP, soit près de 31,4 % des dépenses de fonctionnement. C’est principalement la poursuite des mesures nouvelles qui impacte ce coût. Elles comprennent :
 
@@ -1205,7 +1171,6 @@ Les dépenses d’infrastructures se répartissent de la façon suivante :
 Les tranches optionnelles des marchés pour la construction d’une compagnie à Hao en Polynésie seront engagées en fonction des montants des ouvertures des offres (non connues à l’heure de la rédaction). Le RSMA-Guyane entamera la construction de nouveaux locaux pour la compagnie de formation initiale. De même, le RSMA de
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 Mayotte poursuivra sa montée en puissance avec la création d’une compagnie supplémentaire en 2030. En Nouvelle-Calédonie, l’acquisition du terrain pour la création d’une nouvelle compagnie à DUMBEA sera engagée et une nouvelle infirmerie sera réalisée à Koné. Enfin à La Réunion, l’aménagement de l’entrée du quartier Suacot et la construction d’un complexe sportif débuteront en 2027.
 
@@ -1232,7 +1197,6 @@ En ce qui concerne le niveau de qualification, les taux constatés outre-mer s�
 Ces actions de formation en mobilité, au profit des résidents des collectivités d’outre-mer, s’inscrivent principalement dans le cadre du passeport pour la mobilité de la formation professionnelle (PMFP). Ce dispositif, dont la mise en œuvre est confiée, en lien avec France Travail, à LADOM ou aux services de l’État dans les collectivités du Pacifique et Saint-Pierre-et-Miquelon, permet aux demandeurs d’emploi ultramarins de bénéficier d’un parcours de formation professionnelle. Le PMFP recouvre notamment une aide à l’installation, le cas échéant une allocation complémentaire de mobilité (ACM) consistant en l’attribution d’une indemnité mensuelle de formation, ainsi qu’un accompagnement post-mobilité (APM) permettant au stagiaire d’assurer les dépenses liées à sa recherche d’emploi pendant une période de deux mois suivant sa sortie de formation. Les formations professionnelles en mobilité peuvent se décliner en plusieurs catégories :
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 - les formations qualifiantes, dispensées par des organismes agréés, qui font l’objet d’une programmation en concertation avec les partenaires de la formation professionnelle ;
 
@@ -1267,7 +1231,6 @@ Ce dispositif spécifique, mis en place sur les mêmes principes que les CDL, fa
 ##### Les bourses d’enseignement supérieur de la Province des îles Loyauté (1,11 M€ en AE et en CP)
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 Les bourses d’enseignement supérieur de la Province des îles Loyauté (territoires des communes de Maré, Lifou et Ouvéa) constituent une aide spécifique inscrite dans le cadre du contrat de développement 2024-2027 « État-Province des Îles Loyauté » à laquelle l’État contribue à hauteur de 80 %.
 
@@ -1294,7 +1257,6 @@ Les bénéficiaires du programme disposent d’un accompagnement pédagogique ai
 - Le programme « Cadres Avenir Nouvelle-Calédonie » Mis en place par les Accords de Matignon-Oudinot de 1988, puis pérennisé par l’Accord de Nouméa de 1998, le programme assure la formation, en France hexagonale, de personnes ayant une expérience professionnelle de plus de deux ans, titulaires d’un baccalauréat ou équivalent ou de public étudiant, dont certains sont d’origine mélanésienne, afin de leur permettre d’intégrer, à l’issue de la formation, des postes à responsabilités en Nouvelle-Calédonie et ainsi participer activement au développement du territoire.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 Leur projet professionnel doit répondre aux besoins identifiés en Nouvelle-Calédonie. Dans le cadre de la sélection, l’objectif de parité entre les femmes et les hommes est mis en œuvre et la cible de 70 % de stagiaires mélanésiens est recherchée afin de favoriser un rééquilibrage entre les provinces.
 
@@ -1321,7 +1283,6 @@ Mis en place en 2014 conformément aux orientations du XIe Comité des signatair
 LADOM, établissement public administratif, est l’unique opérateur du ministère des outre-mer. Il participe à la mise en œuvre la politique nationale de continuité territoriale à destination des personnes établies dans les territoires ultramarins en vue d’atténuer les contraintes de l’insularité et de l’éloignement. Il participe, par la prise en charge de la mobilité lorsqu’elle est nécessaire, à la mise en œuvre de la politique d’accès à l’emploi ainsi qu’à la qualification professionnelle adaptée des jeunes ultramarins. LADOM est chargée de la gestion du fonds de continuité territoriale, relevant du programme 123 « conditions de vie outre-mer », depuis l’entrée en vigueur de la loi du 27 mai 2009 pour le développement économique des outre-mer (LODEOM) dans les DROM. Cette gestion représente la majeure partie de son activité. Une présentation détaillée des interventions de l’agence figure dans la partie « Opérateurs » du projet annuel de performances.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 LADOM reçoit du ministère des outre-mer une subvention pour charges de service public, afin de lui permettre de mener à bien ses missions. L’augmentation de cette subvention correspond à la sincérisation du budget de la mission outre-mer.
 
@@ -1357,7 +1318,6 @@ Le ministère met en œuvre des évaluations spécifiques sur certains de ses di
 Cette dotation de fonctionnement des services est inscrite au budget de la mission « outre-mer ».
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 ##### FONCTIONNEMENT GÉNÉRAL DES SERVICES (4,13 M€ EN AE ET 3,89 M€ EN CP)
 
@@ -1394,7 +1354,6 @@ L’article 24 de la loi n° 2009-594 du 27 mai 2009 pour le développement éco
 En permettant la compensation des surcoûts liés à l’éloignement géographique des territoires ultramarins, l’aide au fret vise à encourager le développement endogène des collectivités concernées, favoriser la production locale et faire baisser les prix pour les consommateurs. Ce dispositif vise donc à lutter contre la vie chère dans les outre- mer. La base éligible de l’aide est égale au coût prévisionnel annuel hors taxes le plus économique des dépenses de transport, maritime ou aérien. Le dispositif a été réformé en 2017 dans le but d’étendre l’éligibilité de l’aide au fret à l’import ou l’export de déchets entre les territoires ultramarins et l’Union européenne, ainsi qu’à l’import avec les pays tiers et à l’export des produits transformés aux départements et collectivités d’outre-mer, pour une meilleure inscription des territoires ultramarins dans leur environnement économique régional.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 ##### AUTRES MESURES DE SOUTIEN AUX ENTREPRISES (15,60 M€ EN AE ET 15,55 M€ EN CP)
 
@@ -1415,7 +1374,6 @@ Le soutien des institutions de microfinance (IMF) par le ministère des outre-me
 Le ministère des outre-mer finance aussi « Initiative outre-mer », avec pour objectif de soutenir la mise en place de la coordination régionale du réseau « Initiative France » dans les territoires ultramarins. Les bénéfices attendus sont les suivants : développement de fonctions supports partagées, représentation et négociation pour le compte de tous les territoires ultramarins, construction de partenariats sur des programmes européens ou avec des partenaires privés, échanges de bonnes pratiques.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 Enfin, le ministère soutient le réseau France Active, en vue d’accompagner son action en faveur de l’entrepreneuriat à impact sur les territoires ultramarins, laquelle promeut l’accès à l’emploi par l’entrepreneuriat et le développement de l’économie durable sur les territoires. Le partenariat avec le réseau ultramarin de l’association s’articule autour de trois priorités : le développement dans la structuration des associations territoriales existantes, l’extension de leur activité sur de nouveaux territoires d’Outre-mer, et la construction de parcours de financement des projets ESS avec les autres acteurs du domaine.
 
@@ -1434,7 +1392,6 @@ Le plan d’action établi dans la convention de partenariat aura pour objectif 
 Le ministère des outre-mer accompagne le développement de l’innovation dans les outre-mer en finançant des événements qui valorisent les jeunes entreprises innovantes ultramarines et leur créent des opportunités financières et commerciales. Il appuie les initiatives des French Tech des outre-mer, qui fédèrent et animent l’écosystème d’innovation local. Le ministère des outre-mer finance également des programmes de renforcement des compétences des incubateurs et des jeunes entreprises innovantes ultramarines, afin que ces dernières soient mieux formées aux attentes des investisseurs et partenaires commerciaux, en particulier sur les aspects juridiques et financiers. 0,59 M€ seront consacrés au financement de ces politiques d’innovation en 2026.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1482,7 +1439,6 @@ Le ministère des outre-mer accompagne le développement de l’innovation dans 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -1537,7 +1493,6 @@ L’Agence est placée sous la tutelle conjointe du ministère des outre-mer et 
 Ce conseil comprend 15 membres :
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 - 5 représentants de l’État (ministères du Budget, de l’Éducation nationale, de l’Emploi et de la formation professionnelle, des Transports et des Outremer),
 
@@ -1560,7 +1515,6 @@ En parallèle, LADOM poursuit sa rationalisation des coûts avec la poursuite de
 Non concerné.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t151 pages=58 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -1610,7 +1564,6 @@ Non concerné.
 # PROGRAMME 123 : Conditions de vie outre-mer
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1645,7 +1598,6 @@ Le programme 123 est doté, après transferts, de 1 008 M€ d’AE et 1 192 M�
 - La fin des nouveaux engagements au titre du fonds de reconstruction de Mayotte, qui poursuivra ses décaissements au profit des collectivités territoriales mahoraises, contribue largement à la baisse limitée des AE du programme.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1664,7 +1616,6 @@ INDICATEUR 3.1 : Maintenir la capacité et la trajectoire financière des collec
 ##### notamment des communes des DROM ayant signé un COROM
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1706,7 +1657,6 @@ Sous-indicateur 1.1.2 « Pression de la demande sur le logement social » : l’
 Le sous-indicateur se calcule de la manière suivante : N1/N2
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 N1 = Nombre de demandeurs de logement social à la fin de l’année n (hors demandes de mutations internes et dont la demande est active, non radiée).
 
@@ -1744,7 +1694,6 @@ Cet objectif est transversal à plusieurs actions du programme, ayant pour objec
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -1797,7 +1746,6 @@ La cible 2027 du taux d’avancement des projets financés par les contrats de c
 - l’augmentation des CP destinés aux contrats en 2026 par rapport à 2025. Les cibles pour 2027, 2028 et 2029 sont revues à la hausse.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 #### OBJECTIF 3 – Maintenir la capacité et la trajectoire financière des collectivités territoriales d'outre-mer, notamment des communes des DROM ayant signé un COROM
 
@@ -1844,7 +1792,6 @@ La progression des cibles fixées pour les années 2026 à 2028 correspond à un
 En l’état, aucun contrat ne court jusqu’à l’exercice 2029. La cible 2029 est donc renseignée comme « Non connue ».
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1901,7 +1848,6 @@ En l’état, aucun contrat ne court jusqu’à l’exercice 2029. La cible 2029
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 <!-- tableau id=p067-t236 pages=67 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1926,7 +1872,6 @@ En l’état, aucun contrat ne court jusqu’à l’exercice 2029. La cible 2029
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p068-t152 pages=68 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -1956,7 +1901,6 @@ En l’état, aucun contrat ne court jusqu’à l’exercice 2029. La cible 2029
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2003,7 +1947,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 <!-- tableau id=p071-t481 pages=71-72 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
@@ -2020,7 +1963,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p072-t271 pages=72 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
@@ -2043,7 +1985,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 L’accise sur les énergies, divisée en cinq fractions, est entrée en vigueur le 1er janvier 2022. Désormais codifiée aux articles L. 312-1 et suivants du code des impositions sur les biens et services, elle remplace les anciennes taxes intérieures de consommation auparavant prévues par le code des douanes.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 Une fraction de cette taxe est perçue en outre-mer sur les produits énergétiques, autres que les gaz naturels et les charbons (celle-ci remplace la taxe spéciale de consommation ou « TSC ») au bénéfice des collectivités locales, en lieu et place de la fraction d’accise applicable en hexagone (qui remplace la taxe intérieure de consommation sur les produits énergétiques ou « TICPE »).
 
@@ -2062,7 +2003,6 @@ Après avoir créé des mécanismes d’exonération d’impôt sur les sociét�
 Parallèlement, une réduction d’impôt sur le revenu des personnes physiques au titre des investissements productifs réalisés dans les départements, collectivités d’outre-mer et en Nouvelle-Calédonie a été instaurée dans le cadre de la loi de finances pour l’année 2001 (régime dit de « défiscalisation »), ce dispositif pouvant s’accompagner d’un mécanisme de rétrocession d’une partie de l’avantage fiscal octroyé à l’investisseur. Les montages financiers effectués dans le cadre de ce dispositif sont traditionnellement réalisés par l’intermédiaire de « cabinets de montage en défiscalisation ». Ce régime a fait l’objet de plusieurs réformes successives. Partant du constat qu’une partie de l’avantage fiscal était capté par les cabinets de montage en défiscalisation, le législateur a instauré, dans le cadre de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014, un crédit d’impôt sur les bénéfices octroyés aux entreprises qui réalisent des investissements productifs neufs dans les départements d’outre-mer (le régime de défiscalisation restant seul applicable dans les collectivités d’outre-mer et en Nouvelle-Calédonie). D’une part, le mécanisme du crédit d’impôt est plus avantageux financièrement pour l’entreprise qui réalise l’investissement dans la mesure où l’excédent éventuel du montant du crédit d’impôt sur le montant de l’impôt dû est remboursé à l’entreprise.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 D’autre part, une partie de l’avantage fiscal octroyé dans le cadre du régime de défiscalisation était capté par le cabinet de montage en défiscalisation. Ce phénomène est évité avec le dispositif de crédit d’impôt dans la mesure où l’investissement est effectué sans recours à un cabinet de montage.
 
@@ -2079,7 +2019,6 @@ En premier lieu, les opérations portant sur le logement social bénéficient en
 Enfin, le dispositif de réduction d’impôt prévu à l’article 244 quater Y du CGI, instauré par la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022, s’applique aux investissements réalisés dans le secteur du logement social réalisés dans les COM et en Nouvelle-Calédonie par des entreprises soumises à l’impôt sur les sociétés à compter du 1er janvier 2022.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 L’ensemble de ces outils constitue un important levier pour le financement des opérations portant notamment sur le logement social en outre-mer et ont permis la réalisation d’importants programmes de construction (à titre d’exemple, le soutien financier de l’État au secteur immobilier par l’attribution d’aides notamment fiscales a permis de financer la construction et la réhabilitation de près de 40 000 logements sociaux sur les cinq dernières années, soit une moyenne de 8 000 logements par an).
 
@@ -2098,7 +2037,6 @@ Dans les trois départements où la TVA s’applique, les transports maritimes d
 Si ce dispositif s’applique à un nombre limité d’assujettis redevables de la taxe, il constitue en revanche un régime important dans la mesure où il bénéficie en définitive aux populations ultramarines effectuant des trajets quotidiens et acquittant, à cet égard, des prix inférieurs pour de tels trajets. Il demeure donc un outil indispensable pour préserver le pouvoir d’achat des habitants des trois départements concernés.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Réduction d’impôt au titre du logement (110210)
 
@@ -2119,7 +2057,6 @@ Conformément aux dispositions de l’article 197 du CGI, les foyers fiscaux qui
 Il contribue à assurer davantage d’équité en réduisant les inégalités de revenus pouvant exister entre les foyers domiciliés en hexagone et dans les départements d’outre-mer, en permettant à la fois de maîtriser la dépense publique. Les plafonds de réfaction à compter des revenus perçus en 2019, sont fixés à 2 450 € dans les départements de la Martinique, de la Guadeloupe et de La Réunion et à 4 050 € dans ceux de la Guyane et de Mayotte.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 ##### Niveau des taux de TVA en Guadeloupe, en Martinique et à La Réunion (710103)
 
@@ -2134,7 +2071,6 @@ Ces taux réduits permettent de compenser les handicaps structurels que ces troi
 Le régime des zones franches d’activité nouvelle génération (ZFANG) dont l’historique est détaillé dans les développements du programme 138 bénéficie d’un volet en matière de fiscalité directe locale. À l’instar de l’abattement opéré sur le montant des bénéfices imposables, il peut être appliqué un abattement en matière de taxe foncière sur les propriétés bâties (TFPB), de cotisation foncière des entreprises (CFE) ainsi que de cotisation sur la valeur ajoutée des entreprises (CVAE) due par les exploitations situées dans les départements d’outre-mer. Ce régime a été pérennisé et les taux applicables à compter des impositions dues au titre de l’année 2019 sont plus importants que les taux au titre de la dernière année avant l’entrée en vigueur de la réforme. Ces divers dispositifs sont destinés à ne pas faire peser une charge trop importante sur l’outil de production ultramarin.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2167,7 +2103,6 @@ Dans le cadre du PLF 2027, des transferts de crédits ont été réalisés à pa
 - 0,58 M€ en AE et en CP vers le programme 216 « Conduite et pilotage des politiques de l’intérieur », destinés à la mise en place d’intervenants sociaux en commissariat et gendarmerie outre-mer.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 <!-- tableau id=p079-t136 pages=79 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -2181,7 +2116,6 @@ Dans le cadre du PLF 2027, des transferts de crédits ont été réalisés à pa
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2226,7 +2160,6 @@ Dans le cadre du PLF 2027, des transferts de crédits ont été réalisés à pa
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2262,7 +2195,6 @@ En effet, ainsi que cela a pu être constaté au cours des exercices antérieurs
 Les restes à payer inscrits au programme 123 « Conditions de vie outre-mer » au 31 décembre 2025 se répartissent comme suit :
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t113 pages=82 -->
 | Action | Restes à payer à fin 2025 | % des restes à payer |
@@ -2291,7 +2223,6 @@ Les actions qui comptent le plus de restes à payer sont celles qui financent le
 - Action 09 : les bonifications de prêts aux collectivités (prêts à 25 ans ou plus).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 ### Justification par action
 
@@ -2335,7 +2266,6 @@ Cette action couvre six activités principales :
 ##### Logement locatif social et logements locatifs spécifiques dans les DROM (hors Mayotte) (84,01 M€ en AE et 103,91 M€ en CP)
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 La situation des DROM en matière de logement se caractérise par une offre insuffisante au regard de la demande, estimée à partir du nombre de demandeurs de logements inscrits au numéro unique et des besoins potentiels, en progression constante.
 
@@ -2362,7 +2292,6 @@ En accompagnement des projets de construction ou de réhabilitation de logements
 Les DROM se caractérisent par un double phénomène de prévalence de l’habitat insalubre, près de 147 500 logements étant concernés sur un parc total de 900 000 logements (soit 16 %), et de développement de l’habitat illégal et spontané, en particulier en Guyane. L’État est par conséquent particulièrement engagé dans la lutte contre l’habitat insalubre, dans le cadre des politiques d’accession à la propriété ou d’amélioration de l’habitat privé et la résorption des poches d’habitat illégal, notamment à travers des emprises foncières nécessaires à la réalisation de programmes d’infrastructures publiques et de logements.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 ##### Études et autres interventions en ingénierie (1,86 M€ en AE et 2,03 M€ en CP)
 
@@ -2396,7 +2325,6 @@ Les aides à l’amélioration de l’habitat (AAH) en outre-mer versées annuel
 Cette action vise à contribuer au développement économique, social ainsi qu’à la transition écologique et énergétique des territoires ultramarins en cofinançant les projets d’investissements structurants portés par les collectivités territoriales d’outre-mer, au moyen, principalement, des contrats de convergence et de transformation (CCT) ou des contrats de développement dans les COM.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OPÉRATIONS CONTRACTUALISÉES (93,41 M€ EN AE ET 127,70 M€ EN CP)
 
@@ -2419,7 +2347,6 @@ L’ensemble de ces nouveaux contrats CCT et CDEV signés entre décembre 2023 e
 Le ministère des outre-mer déploie des actions visant à une meilleure mobilisation des fonds européens structurels et d’investissement (FESI) dans les régions ultrapériphériques. Ces actions viennent notamment appuyer les autorités de gestion des programmes opérationnels FEDER, FSE+ et INTERREG dans la gestion des fonds européens : actions de formation, communication, organisation de séminaires, prestations d’appui technique, etc.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 Pour financer ces actions, le ministère des outre-mer fait essentiellement appel au dispositif d’assistance technique nationale, dit « Europ’Act ». Pour la programmation 2021-2027, Europ’Act est une enveloppe alimentée par une partie de l’assistance technique perçue par les programmes FEDER, FSE+ et INTERREG en France.
 
@@ -2452,7 +2379,6 @@ Pour mettre en œuvre certaines de ces actions, le ministère des outre-mer et A
 ##### Recherche, études et évaluation (0,40 M€ en AE et 1,49 M€ en CP)
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 La réalisation d’évaluations des politiques publiques outre-mer, d’études prospectives, de réflexions et d’analyses stratégiques permet une meilleure compréhension des contraintes pesant sur le développement des systèmes économiques et sociaux ultramarins, et de pouvoir proposer des pistes d’amélioration et des outils d’aide à la décision pour l’élaboration et la conduite des politiques publiques outre-mer. Résolument tournée vers une démarche de professionnalisation et de développement interne de ses capacités et compétences, la direction générale des outre-mer (DGOM) entend ainsi répondre à l’exigence de suivi et d’évaluation des politiques publiques, tant au niveau national qu’à l’échelle communautaire pour les aides d’État.
 
@@ -2473,7 +2399,6 @@ Actions dans le domaine de l’environnement (3,42 M€ en AE et 5,22 M€ en CP
 Portés progressivement à neuf depuis leur création en 2007 dans les cinq départements et régions d’outre-mer, auxquels se sont ajoutés en 2012 les observatoires de Saint-Pierre-et-Miquelon et des îles Wallis et Futuna et, en 2015, ceux de Saint-Martin et Saint-Barthélemy, les OPMR sont présidés par un magistrat de la chambre régionale des comptes compétente et composés d’élus locaux, de représentants des principaux services de l’État et de la société civile, en particulier les associations de consommateurs.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 Renforcée et étendue par la loi n° 2012-1270 relative à la régulation économique outre-mer du 20 novembre 2012, l’action de ces observatoires est d’analyser et d’améliorer la transparence du niveau et de la structure des prix, des revenus et des marges, ainsi que leur évolution, afin de fournir une information régulière aux pouvoirs publics et aux consommateurs. Leurs travaux consistent donc en la réalisation d’études économiques, mais aussi en l’appui technique, que ce soit aux parties prenantes à la conclusion des accords de modération des prix de produits de grande consommation dits « Bouclier Qualité-Prix », ou aux services de l’État dans le cadre de la revalorisation des marges des opérateurs commercialisant des produits pétroliers, les prix de certains carburants étant encadrés par la loi dans les DROM.
 
@@ -2498,7 +2423,6 @@ Les atolls de Polynésie française sont régulièrement exposés à des cyclone
 Dans la continuité des travaux initiés en 2016, le Premier ministre, le ministre des outre-mer et le Président de la Polynésie française ont signé une convention quinquennale en mars 2021, pour un montant de 50,6 M€. Cette convention prévoit un financement paritaire État – Polynésie française, à hauteur de 25,3 M€ chacun, pour la construction ou la réhabilitation de dix-sept abris de survie d’ici fin 2025. La part « État » a été portée par trois programmes sur la période 2021-2025 : le programme 362 « Écologie » du plan de relance en 2021 et 2022, le programme 181 « Prévention des risques » et le programme 123 « Conditions de vie outre-mer ».
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 En 2022, le nombre d’abris à construire a été porté à vingt-trois, à enveloppe constante. En 2025, le ministère des Outre-mer s’est engagé à poursuivre la convention jusqu’en 2027 afin de répondre aux besoins de mise à l’abri des populations de l’archipel des Tuamotu.
 
@@ -2537,7 +2461,6 @@ Le ministère des outre-mer a ainsi défini plusieurs axes prioritaires pour la 
 - renforcer les actions de coopération.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 Au sein de cette ligne budgétaire, une enveloppe spécifique de 0,5 M€ est réservée pour mener des projets inter-DROM et favoriser l’émergence de projets structurants de portée nationale.
 
@@ -2582,7 +2505,6 @@ La continuité territoriale est un principe relevant de l’aménagement du terr
 - atténuer les contraintes de l’insularité dans les politiques publiques.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 C’est dans ce cadre que s’inscrit la politique nationale de continuité territoriale, définie à l’article L. 1803-1 du code des transports comme tendant « à atténuer les contraintes de l’insularité et de l’éloignement, notamment en matière d’installation professionnelle, et à rapprocher les conditions d’accès de la population aux services publics de transport, de formation, de santé et de communication de celles de la métropole, en tenant compte de la situation géographique, économique et sociale particulière de chaque collectivité territoriale d’outre-mer ». De fait, en raison de leur isolement, de leur éloignement et de leur dimension réduite, les collectivités d’outre-mer représentent une réalité géographique et économique différente de celle des régions de la France hexagonale. Ces caractéristiques rendent nécessaire la mise en œuvre d’une politique de continuité territoriale portée par l’État au profit essentiellement des résidents ultramarins, et notamment de ceux qui suivent à l’extérieur de leur collectivité de résidence habituelle une formation professionnelle ou des études supérieures.
 
@@ -2599,7 +2521,6 @@ L’aide à la continuité territoriale (ACT) concourt au financement d’une pa
 L’aide au transport de corps permet la contribution au financement du transport aérien du corps, que ce transport ait lieu vers la métropole ou vers l’outre-mer, et dans certains cas entre outre-mer. Le passeport pour la mobilité des études (PME) finance le coût du déplacement aérien des étudiants de l’enseignement supérieur inscrits en dehors de leur collectivité de résidence, lorsque l’inscription dans cet établissement est justifiée par l’impossibilité de suivre localement un cursus universitaire dans la filière d’études choisie. Les lycéens de Saint-Pierre-et-Miquelon, de Saint-Barthélemy et de Mayotte ont également accès à cette aide. Le passeport pour la mobilité de la formation professionnelle (PMFP) est attribué aux demandeurs d’emploi inscrits à une formation professionnelle prescrite dans le cadre de la politique de l’emploi, en dehors de leur collectivité de résidence faute de disposer dans celle-ci de la filière de formation correspondant à leur projet professionnel. Dans ce contexte, l’aide comporte jusqu’à quatre composantes :
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 - une aide financière au déplacement ;
 
@@ -2626,7 +2547,6 @@ L’année 2026 a été marquée par la mise en place d’une réquisition de l�
 ##### DESSERTE AÉRIENNE DES ÎLES WALLIS ET FUTUNA (2,86 M€ EN AE ET 2,85 M€ EN CP)
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 Le transport de passagers entre les îles de Wallis et de Futuna, distantes de 240 km, est uniquement assuré par voie aérienne dans le cadre d’une délégation de service public (DSP) attribuée à la compagnie Air Loyauté sur la période 2024-2028.
 
@@ -2659,7 +2579,6 @@ Cette action regroupe plusieurs interventions, d’une part dans le domaine sani
 Les collectivités d’outre-mer présentent des fragilités en santé publique, exacerbées par rapport à celles de France hexagonale. Dans l’ensemble, les indicateurs de santé y sont moins bons voire se dégradent. Ils démontrent une forte prévalence des maladies chroniques et d’importants enjeux en matière de périnatalité et/ou vieillissement.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 Les collectivités d’outre-mer sont par ailleurs exposées à des maladies et pathologies spécifiques ainsi qu’à des risques environnementaux qui nécessitent des solutions adaptées, principalement liés :
 
@@ -2694,7 +2613,6 @@ Dans les collectivités territoriales d’outre-mer, où les jeunes représenten
 Le Pacte social signé entre le ministère des outre-mer et l’Assemblée territoriale de Wallis et Futuna a pour objet d’apporter une aide aux personnes âgées et aux personnes handicapées. Ce pacte, qui a été revalorisé en 2023, prévoit un financement annuel pour la part État à hauteur de 4,2 M€ par an pour l’État et 1,4 M€ pour le Territoire. Le champ du contrat social est élargi à la mise en place d’un pôle professionnalisé d’intervenants à domicile.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 ##### SOUTIEN DE L’ÉTAT À LA POLITIQUE DE SANTÉ EN POLYNÉSIE FRANÇAISE (4 M€ EN AE ET EN CP)
 
@@ -2723,7 +2641,6 @@ Le ministère des outre-mer poursuit le soutien aux opérations culturelles au r
 - financement d’un programme de soutien à la production audiovisuelle par l’attribution de subventions aux sociétés de productions ; Enfin, le ministère soutient, via des conventions ad hoc, les actions de diverses structures en faveur des ultramarins tels que la Comédie française. Elle contribue également aux actions relatives à la mémoire de l’esclavage avec le versement d’une contribution annuelle à la Fondation pour la mémoire de l’esclavage et à l’EPCC Mémorial ACTe de Pointe-à Pitre.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 - Actions sportives et jeunesse
 
@@ -2769,7 +2686,6 @@ L’action recouvre donc trois types de crédits concernant :
 - les actions de défense et de sécurité civile.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 ##### DOTATIONS DE RATTRAPAGE ET D’AIDE AU DÉVELOPPEMENT (106,37 M€ EN AE ET 166,42 M€ EN CP)
 
@@ -2794,7 +2710,6 @@ Cette dotation contribue également à construire de nouveaux établissements ai
 Entre 2018 et 2025, 16 projets de collèges et lycées ont été financés sur le territoire.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 Le niveau de CP sur cette action doit permettre de réduire les restes à payer observés et mettre à disposition de la CTG de nouveaux établissements.
 
@@ -2821,7 +2736,6 @@ Créé en 1971, le fonds intercommunal de péréquation (FIP) en Polynésie fran
 ##### Soutien du syndicat « Les eaux de Mayotte » (LEMA) (1 M€ en CP)
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 Le contrat d’accompagnement renforcé du syndicat « Les eaux de Mayotte », signé le 6 septembre 2024, vise à assurer une situation financière équilibrée et pérenne de LEMA et un retour du service public de l’eau et de l’assainissement pour la période 2024-2027.
 
@@ -2848,7 +2762,6 @@ Le 3ème instrument financier, au même titre que la dotation territoriale pour 
 À la suite de la réunion présidée par le Premier ministre avec la délégation trans-partisane calédonienne, qui s’est tenue le 2 septembre 2026, la ministre des Outre-mer et le ministre de l’Action et des comptés publics ont annoncé l’ouverture de négociations en vue de conclure, d’ici la fin de l’année, un contrat financier pluriannuel entre l’État et la Nouvelle-Calédonie.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 L’enjeu est désormais de sortir d’une logique de soutien dans l’urgence pour construire un cadre financier stable, pluriannuel et responsable.
 
@@ -2879,7 +2792,6 @@ Une dotation est versée en section de fonctionnement des budgets des îles Wall
 - Agence de développement économique de Nouvelle-Calédonie (ADECAL)
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 L’Agence de développement économique de la Nouvelle-Calédonie a été fondée le 20 janvier 1995 par les pouvoirs publics (l’État, le Gouvernement de la Nouvelle-Calédonie et les trois provinces – Nord, Sud et Îles Loyautés) et bénéficie du soutien des milieux d’affaires qui sont aussi représentés à son conseil d’administration. Elle joue un rôle de plate-forme administrative et financière pour promouvoir le potentiel économique de la Nouvelle-Calédonie, mener à bien des actions telles que le suivi du programme ZoNéCo (pour l’identification et l’évaluation des ressources marines de la zone économique exclusive de la Nouvelle-Calédonie), la gestion de conventions pour la mise en œuvre de la politique d’insertion de la Nouvelle-Calédonie dans la région ainsi que l’aide au développement des relations économiques extérieures. L’article 9 des statuts de l’ADECAL prévoit que son fonctionnement soit alimenté par une subvention de l’État. Contrats de Redressement Outre-mer (COROM) (5,68 M€ en CP)
 
@@ -2900,7 +2812,6 @@ Le ministère des Outre-mer finance par ailleurs les campagnes océanographiques
 Dans le cadre de la mission de lutte contre l’exploitation illégale des ressources du sol guyanais, cette dotation permet à la préfecture de Guyane de faire fonctionner l’entité de coordination interministérielle spécifique, l’EMOPI (État-major de lutte contre l’orpaillage illégal), qui conseille le préfet et le procureur de la République de Guyane, anime la gouvernance pour assurer la coordination des actions entre les différents acteurs dans les différents volets d’intervention et enfin assure la mutualisation des connaissances au sein d’un observatoire de l’activité minière (OAM). Elle permet également de financer des actions de sensibilisation des populations, de communication.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 Par ailleurs, des partenariats avec l’université de Guyane sont établis. À ce titre, une convention a été signée en 2025 entre la Préfecture et l’Université de Guyane pour financer l’ouverture d’une chaire en géologie permettant l’ancrage des connaissances sur le territoire (mutualisation et coordination des recherches menées en Guyane), l’ouverture d’un laboratoire de recherche en géologie, la mise en œuvre d’un module de formation en géologie et l’organisation d’évènement de communication auprès du grand public.
 
@@ -2931,7 +2842,6 @@ Total 969 500 969 500 0 0
 Les fonds de coopération régionale (FCR) contribuent à l’insertion des départements, régions et collectivités des outre-mer, dans leur environnement géographique et concourent aux actions de coopération économique, sociale et culturelle avec les pays de la région. Ces fonds sont mis en œuvre en liaison avec les différents postes diplomatiques des pays de l’océan Indien ou de la zone Atlantique avec l’appui des ambassadeurs délégués à la coopération régionale dans l’océan Atlantique et dans l’océan Indien. Ils constituent l’un des principaux instruments de la coopération régionale de l’État et des collectivités territoriales pour les actions de coopération menées avec les États des Caraïbes, les pays de la zone sud océan Indien, ou les Provinces atlantiques du Canada.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 Les fonds de coopération régionale cofinancent, en complément de contributions extérieures (fonds européens, subventions allouées par les collectivités…) des actions de coopération régionale pour permettre aux territoires ultramarins de s’engager pleinement et concrètement dans une dynamique d’intégration régionale.
 
@@ -2957,7 +2867,6 @@ Les appels à projets conduits durant les exercices 2013 à 2026 ont confirmé l
 Enfin, les crédits du FEI contribuent également au cofinancement, avec l’Agence nationale du sport, des infrastructures sportives par abondement des CCT.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 #### ACTION (7,0 %)
 
@@ -2990,7 +2899,6 @@ Depuis 2012, l’AFD a reçu mandat d’axer ses interventions en crédits à ta
 La bonification des prêts aux collectivités territoriales est entièrement modulable dans la limite de 170 points de base. Les plus fortes bonifications sont destinées à financer les projets liés au traitement des déchets, à l’eau et à l’assainissement et/ou les projets à impact social, climat, biodiversité ou résilience dans les collectivités territoriales ultramarines. Les projets à impact climat, biodiversité ou résilience concernent notamment les investissements visant :
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 - l’adaptation aux changements climatiques ;
 
@@ -3027,7 +2935,6 @@ La gouvernance du Fonds est assurée par un comité de pilotage, composé de res
 Le FOM correspond ainsi à une demande des collectivités et répond aux recommandations des institutions de contrôle de renforcer et soutenir l’ingénierie des collectivités ultramarines.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 ##### BONIFICATION DE PRÊTS OCTROYÉS AUX ENTREPRISES PAR L’AGENCE FRANÇAISE DE DÉVELOPPEMENT (23 M€ EN AE ET EN CP)
 
@@ -3040,7 +2947,6 @@ Il s’agit de l’unique instrument étatique de garantie du crédit aux TPE/PM
 Depuis les émeutes de 2024 en Nouvelle Calédonie, la SOGEFOM a renforcé son offre sur le territoire, notamment pour répondre aux besoins de trésorerie des TPE et des PME. Ce dispositif exceptionnel a permis de produire 2 544 garanties pour un encours de 200 M€ au profit de 1 480 entreprises entre août 2024 et février 2026. Afin de constituer les ressources nécessaires à la couverture du risque de ce nouvel encours, la SOGEFOM a été dotée par l’État de 40 M€ en AE et en CP en 2024, de 9 M€ en AE et en CP en 2025 et de 20 M€ en AE et en CP en 2026.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3078,7 +2984,6 @@ Depuis les émeutes de 2024 en Nouvelle Calédonie, la SOGEFOM a renforcé son o
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 <!-- tableau id=p109-t151 pages=109 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -3101,7 +3006,6 @@ Depuis les émeutes de 2024 en Nouvelle Calédonie, la SOGEFOM a renforcé son o
 # PROGRAMME 162 : Interventions territoriales de l'État
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3120,7 +3024,6 @@ L’action 13 « Plan sargasses ». Cette action matérialise depuis 2023 l’en
 L’action 14 « Refondation de Mayotte ». Cette action est la traduction de la loi de programmation relative à la refondation de Mayotte du 11 août 2025. Elle accueille les crédits des différents ministères contributeurs à la refondation de Mayotte et au contrat de convergence et de transformation de Mayotte. Elle est le support de la mise en œuvre de la stratégie quinquennale pour Mayotte. Cette action ne regroupe cependant pas tous les crédits dédiés à la refondation de Mayotte et prévus dans le cadre de la loi de programmation du 11 août 2025, puisque de nombreux crédits ministériels ou d’opérateurs ne sont pas inclus dans cette action 14 du programme 162.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
 Le programme 162 est doté au titre du PLF 2027 de 330,7 M€ d’AE et de 283,4 M€ de CP. Cette dotation correspond à la reconduite de la LFI pour les actions 8,10,12 et 13 pour 23,5 M€ d’AE et 22,2 M€ de CP et à la tenue des engagements de la loi de programmation relative à la refondation de Mayotte pour l’action 14 pour 307 M€ d’AE et 261 M€ de CP.
 
@@ -3135,7 +3038,6 @@ Le programme 162 est doté au titre du PLF 2027 de 330,7 M€ d’AE et de 283,4
 ##### INDICATEUR 2.1 : Nombre de personnes bénéficiant de l'amélioration du niveau d'équipement
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3174,7 +3076,6 @@ L’augmentation du taux de non-conformité dans le cadre des plans de contrôle
 À l’inverse, les plans de surveillance, pris en compte ici, concernent l’ensemble des denrées alimentaires produites ou mises sur le marché. Ils peuvent cependant être orientés sur une région susceptible de produire des aliments contaminés, les plans de surveillance ayant aussi pour objectif d’identifier les facteurs de risque de contamination et les mesures de prévention adaptées. Une baisse du taux de non-conformité traduira donc a priori une diminution du risque de mise sur le marché d’aliments fortement contributeurs de l’exposition des populations, ce qui correspond à l’objectif de l’action.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3213,7 +3114,6 @@ Depuis la mise en place du PITE Guyane en 2020, 18 opérations ont été engagé
 À ce jour, 7 opérations ont été achevées, contribuant à l’amélioration des conditions d’accueil et de scolarisation de 5 023 élèves. L’achèvement des travaux de l’internat de Matiti a, quant à lui, été reporté à 2027, afin de tenir compte du retard occasionné par des aléas liés aux ressources humaines. La capacité d’accueil supplémentaire pour cet établissement est de 186 élèves.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 117 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3270,7 +3170,6 @@ Depuis la mise en place du PITE Guyane en 2020, 18 opérations ont été engagé
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p118-t236 pages=118 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -3296,7 +3195,6 @@ Depuis la mise en place du PITE Guyane en 2020, 18 opérations ont été engagé
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 <!-- tableau id=p119-t152 pages=119 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -3326,7 +3224,6 @@ Depuis la mise en place du PITE Guyane en 2020, 18 opérations ont été engagé
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -3354,7 +3251,6 @@ Depuis la mise en place du PITE Guyane en 2020, 18 opérations ont été engagé
 Par ailleurs, le programme 162 a fait l’objet de transferts entrants à hauteur de 307 M€ en AE et 261 M€ en CP, afin d’abonder l’action 14 « Refondation de Mayotte », créée au cours de l’année 2026.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 <!-- tableau id=p121-t136 pages=121 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -3380,7 +3276,6 @@ Par ailleurs, le programme 162 a fait l’objet de transferts entrants à hauteu
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3409,7 +3304,6 @@ Par ailleurs, le programme 162 a fait l’objet de transferts entrants à hauteu
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 123 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -3443,7 +3337,6 @@ La prévision des engagements non couverts par des paiements au 31 décembre 202
 Les restes à payer attendus sont pour l’essentiel relatifs à l’action 14 « Refondation de Mayotte », créée en gestion 2026.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -3487,7 +3380,6 @@ L’objectif de cette stratégie est d’informer la population et les acteurs s
 Des campagnes de communication ciblées définies par le comité de pilotage ad hoc seront programmées tout au long de l’année avec l’appui de trois agences de communication.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 125 -->
 
 ##### Recherche (0,55 M€ en AE et 0,57 M€ en CP)
 
@@ -3508,7 +3400,6 @@ L’objectif du volet « environnement » est de connaître les expositions et l
 - Afin de garantir le respect des limites maximales de résidus et suivre l’évolution des taux de contamination, les services de l’État contrôlent les denrées importées, produites et commercialisées, avec une pression de contrôle renforcée, au travers des plans de surveillance et de contrôle. L’objectif annuel de 5 000 prélèvements est maintenu. Depuis plusieurs années, près de 98 % des produits contrôlés étaient conformes. Dans le cadre de comités départementaux anti-fraude (CODAF) mobilisant de nombreux services, les préfets pilotent des plans de contrôles orientés vers les circuits informels commerciaux (approvisionnements par autoproduction, les dons et achats auprès de marchands ambulants, les « bords de route » ou les « petits marchés ») visant, selon une approche graduée, à accompagner l’intégration des contrevenants au sein des circuits formels. Le PITE permet de contribuer à certains investissements indispensables pour la bonne conduite de ces contrôles par l’État. En lien avec les actions d’accompagnement des agriculteurs prévus à la stratégie « socio-économique », le dispositif d’analyses gratuites des sols, qui alimente également la cartographie évoquée au volet « environnement », sera poursuivi.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Santé - Travail (0,12 M€ en AE et en CP)
 
@@ -3523,7 +3414,6 @@ L’objectif de cette stratégie est d’accompagner les professionnels de la p�
 Les actions mises en œuvre permettent l’accompagnement individuel et collectif des éleveurs et agriculteurs en zone contaminée. Elles soutiennent l’acquisition de matériels nécessaires à la décontamination des animaux et la prime à l’engagement qui a été revalorisée en 2025, a été augmentée pour atteindre un montant compris entre 210 et 250 € par bête abattue décontaminée, et un plafond de 64 bêtes par éleveur. Ainsi que des dispositifs de diagnostics/conseils des producteurs de végétaux afin qu’ils réorientent leurs productions vers des cultures non sensibles ou adaptent leurs pratiques au niveau de pollution constaté. Afin de favoriser la professionnalisation des entreprises du secteur de la pêche et leur meilleure structuration, les dispositifs initiés en 2021 et 2022 sont poursuivis, qu’il s’agisse d’initiatives d’accompagnement administratif et de conseil ou de mesures d’aides exceptionnelles permettant le retour à l’équilibre des cotisations sociales.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 127 -->
 
 #### ACTION (3,2 %)
 
@@ -3557,7 +3447,6 @@ L’action 10 « fonds interministériel pour la transformation de la Guyane » 
 ##### AXE 1 : cohésion des territoires
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 6 654 723 € en AE et 6 174 134 € en CP de crédits hors fonds de concours.
 
@@ -3586,7 +3475,6 @@ Enfin, des actions sont également prévues en matière de reconquête de la bio
 ##### AXE 4 : territoires d’innovation et de rayonnement
 
 <!-- p. 129 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 129 -->
 
 ##### 2 610 278 € en AE et 1 988 180 € en CP de crédits hors fonds de concours
 
@@ -3623,7 +3511,6 @@ L’action du PITE porte depuis 2021 les crédits permettant à l’Établisseme
 Une convention de délégation provisoire de compétence en matière d’Incendie et de Secours entre l’État et l’Établissement public a été signée lors de la délibération du Conseil d’administration du 20 janvier 2021. Arrivant à échéance le 31 décembre 2023, la convention a fait l’objet d’un avenant signé le 2 novembre 2023.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLF – PAP – Budget général / Budget annexe -->
 
 Le Service d’Incendie et de Secours est composé de deux centres de secours totalisant 29 sapeurs-pompiers professionnels, 10 sapeurs-pompiers volontaires et de 2 agents chargés de la gestion administrative et financière du service.
 
@@ -3665,7 +3552,6 @@ La problématique de l’échouement des sargasses aux Antilles a changé de dim
 Le plan Sargasses II (2022-2025) a permis, dans les territoires de la Guadeloupe, de la Martinique et de Saint-Martin, de structurer les dispositifs opérationnels déployés au plan local afin de faire face aux échouements de ces algues.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 131 -->
 
 Toutefois, les dotations allouées au titre du PITE restent limitées au regard des enjeux et d’autres programmes, notamment le BOP 123, ont été mobilisés pour mettre en œuvre des mesures de collecte et de stockage.
 
@@ -3682,7 +3568,6 @@ La collecte et le stockage représentent l’essentiel des dépenses engagées. 
 Les stratégies évoluent (développement de la collecte en mer souhaité dans le prochain plan) et la gouvernance locale se structure autour de GIP et de syndicats mixtes permettant de coordonner et de mutualiser les moyens mis en œuvre par l’État et les collectivités (fonctionnement et investissement). L’engagement de l’État dans ces structures opérationnelles est conditionné à l’engagement réciproque des collectivités territoriales notamment en tant qu’autorité de gestion des fonds européens.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (92,9 %)
 
@@ -3715,7 +3600,6 @@ Cet engagement de l’État confirme le haut niveau d’investissements souhaita
 ##### Environnement (3,4 M€ en AE et 1,7 M€ en CP)
 
 <!-- p. 133 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 133 -->
 
 Ces crédits permettront de financer les investissements prévus au titre du contrat de convergence et de transformation. Certaines actions ont d’ores et déjà été ciblées comme l’appui des collectivités pour la gestion des eaux pluviales.
 
@@ -3752,7 +3636,6 @@ L’État souhaite accompagner les pratiques sportives, notamment des jeunes Mah
 3 restaurations attendues (résidence des gouverneurs, mosquée de Tsingoni et musée de Mayotte) pourront être lancées en 2027.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLF – PAP – Budget général / Budget annexe -->
 
 ##### LOGEMENT (45,1 M€ EN AE ET 12,6 M€ EN CP)
 
@@ -3781,7 +3664,6 @@ En plus des moyens annoncés par le Premier Ministre en faveur de la lutte contr
 Les actions prévues en 2027 sur ces crédits sont la poursuite des acquisitions foncières nécessaires à la réalisation du nouvel aéroport sur Grande-Terre et le début des travaux de l’opération (travaux préliminaires du passage inférieur sous la RD2).
 
 <!-- p. 135 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 135 -->
 
 ##### Transports terrestres (7,7 M€ en AE et 3,4 M€ en CP)
 

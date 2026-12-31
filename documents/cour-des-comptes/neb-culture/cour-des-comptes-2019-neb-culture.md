@@ -30,7 +30,6 @@ errata: []
 # 2019
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Avant-propos
 
@@ -39,7 +38,6 @@ En application des dispositions des articles L. 143-1 et L. 143-4 du code des ju
 La divulgation prématurée, par quelque personne que ce soit, des présentes observations provisoires, qui conservent un caractère confidentiel jusqu’à l’achèvement de la procédure contradictoire, porterait atteinte à la bonne information des citoyens par la Cour. Elle exposerait en outre à des suites judiciaires l’auteur de toute divulgation dont la teneur mettrait en cause des personnes morales ou physiques ou porterait atteinte à un secret protégé par la loi.
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CULTURE 3 -->
 
 ## Mission Culture
 
@@ -54,7 +52,6 @@ La divulgation prématurée, par quelque personne que ce soit, des présentes ob
 Source : Cour des comptes
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CULTURE 5 -->
 
 ## Synthèse
 
@@ -71,7 +68,6 @@ Le ministère de la Culture a répondu à l’objectif de maîtrise de la dépen
 [^1]: 1 Les travaux sont financés par la souscription nationale « Rebâtir Notre-Dame » qui reçoit les dons des trois Fondations du Patrimoine, de France et Notre-Dame et du Centre des Monuments Nationaux. Début 2020, selon le secrétariat général du ministère « le montant de la collecte s’élève à 910 M€ (107 M€ encaissés et 803 M€ de promesses de dons). Pour l’instant, seuls les travaux de sécurisation et de consolidation ont été évalués et s’élèvent à 85 M€ ». Les données chiffrées documentées par la Formation Inter Chambre « Notre-Dame » de la Cour des comptes font état au 31/12/2019 de 176,9M€ collectés auprès des trois Fondations précitées, du CMN et du Trésor Public et de 454,657 M€ de promesses de dons, ces promesses n’intégrant pas la contribution prévue par la Ville de Paris et ce qui sera apporté par la Fondation Bettencourt.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le gel de dépenses de guichet du programme 224 Transmission des savoirs et démocratisation de la Culture (Bourses sur Critères Sociaux) s’est révélé compatible avec leur niveau d’exécution. De plus, une annulation de crédits a pu avoir lieu sur le P. 224 en fin d’exercice lors du vote de la LFR.
 
@@ -88,7 +84,6 @@ Cette modalité de répartition ne respecte pas le principe d’une annulation p
 Les réserves de précaution des P-131 et P-175 ont aussi été dégelées en totalité en fin d’exercice. Seuls les crédits HT2 du programme 224 Transmission des savoirs et démocratisation de la culture, placés en réserve de précaution ont été annulés en fin d’exercice (à hauteur de 14,52 M€ en AE et 13,67 M€ en CP) et 10 M€ ont fait l’objet d’un surgel combiné à un report en fin d’exercice pour faire face à la montée en puissance du Pass Culture en 2020.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CULTURE 7 -->
 
 ###### La qualité du contrôle interne est perfectible
 
@@ -109,7 +104,6 @@ Le Programme 175 Patrimoines apparaît sous tension en raison de l’engouement 
 [^2]: 2 Article 90 de la loi n° 2017-1775 du 28 décembre 2017
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 -le Fonds Incitatif Partenarial3, associant les Régions, qui a permis d’abonder de 15 M€ en 2019 les crédits mobilisés par les DRAC, pour la restauration de 156 immeubles protégés dans des communes de petite taille.
 
@@ -128,7 +122,6 @@ La troisième mesure emblématique créée en 2018 portée par le P.224, le Pass
 [^5]: 5 Fonds national Pour l’Emploi Pérenne dans le Spectacle
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CULTURE 9 -->
 
 ###### Une politique d’incitation fiscale faiblement articulée à la mission Culture.
 
@@ -139,7 +132,6 @@ En revanche, les 21 dépenses fiscales rattachées à titre principal à la miss
 Il convient enfin de noter que la Direction du Budget, dans sa réponse au relevé d’observations provisoires de la NEB 2019, souscrit à l’ensemble des analyses et des recommandations de la Cour.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # RECOMMANDATIONS
 
@@ -158,7 +150,6 @@ Recommandation n°5 (ministère de l’Economie et des Finances et ministère de
 [^7]: 7 Les recommandations 2 et 3(*) font partie des 50 recommandations du référé du Premier président n°2017-2207 du 19 juillet relatif aux notes d’exécution budgétaire.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CULTURE 11 -->
 
 ## Sommaire
 
@@ -173,7 +164,6 @@ Recommandation n°5 (ministère de l’Economie et des Finances et ministère de
 3 MOYENS GLOBAUX CONSACRES A LA MISSION CULTURE ................................................................................. 88 3.1 Les dépenses fiscales ............................................................ 88 3.2 Les taxes affectées concernent marginalement la Mission Culture .................................................................................. 96 3.3 Le rôle des opérateurs .......................................................... 97 3.4 Les fonds sans personnalité juridique ................................ 102 3.5 Les programmes d’investissements d’avenir ...................... 102 3.6 L’évolution de la dépense totale sur moyenne période ...... 102
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CULTURE 13 -->
 
 ## Introduction
 
@@ -190,7 +180,6 @@ Les crédits de la mission Culture en LFI 2019 représentent 3,1 Md€ d’autor
 [^8]: 8 En LFI 2019, les crédits (CP) destinés au ministère de la culture et de la Communication s’élèvent à 3,62 Md€ (3,61Md€ en 2018), dont 2,93 Mds pour la Mission Culture, 579,45 M€ pour la mission Médias, livre et industries culturelles et 109,98 M€ pour le programme 186 – Recherche culturelle et culture scientifique. En 2015 la mission Culture ne représentait que 76% des crédits destinés au ministère.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 2011, il regroupe l’ensemble des crédits de personnel du ministère, soit les dépenses de titre 2 de la mission Culture et du programme 186 Recherche culturelle et culture scientifique, soit 703,90 M€ en LFI 2019 (contre 711,39 M€ en LFI 2018).
 
@@ -207,7 +196,6 @@ En 2019, la mission Culture comptait en début d’exercice 69 opérateurs11, qu
 [^11]: 11 PAP 2019 et PAP 2020. Outre le CNV rattaché désormais au programme 334, l’Orchestre de Paris devient un service de la Philharmonie de Paris. L’École nationale supérieure des métiers de l’image et du son (FEMIS), opérateur financé par le CNC est nouvellement rattachée à la mission 224 Transmission des savoirs et démocratisation de la culture à partir de 2020.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CULTURE 15 -->
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -220,7 +208,6 @@ Source :RAP/Chorus - Cour des comptes
 La programmation initiale a été marquée par la préparation d’un important mouvement de délégation de gestion de crédits de personnel et d’emplois ministériels vers le Centre de Monuments Nationaux, porté par voie d’amendement parlementaire, qui devrait se poursuivre en 2020 et concerner 1500 ETPT.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### 1.1.1 Les hypothèses de la budgétisation
 
@@ -239,7 +226,6 @@ La lettre-plafond adressée à Mme Nyssen le 26 juillet 2018 fixait les grandes 
 [^12]: 12 Conférence technique en février, immobilière en mars, de budgétisation en juin puis phase d’arbitrages politiques en juillet avant la lettre plafond et conférence de répartition par programmes en août
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION CULTURE 17 -->
 
 ##### 1.1.1.2 Les principales orientations, changements de périmètres et mesures de transfert inscrits au PLF 2019
 
@@ -257,7 +243,6 @@ Les crédits dédiés au soutien à la création, la production et la diffusion 
 -Sous-action 01 : « Arts visuels (CPER) » ; - Sous-action 02 : « Acquisitions et commandes publiques dans le secteur des arts visuels » ; - Sous-action 04 : « Structuration des professions et de l’économie du secteur des arts visuels » ; - Sous-action 06 : « Aide à la création et la diffusion en matière d’arts visuels » ; - Sous-action 08 : « Institutions et lieux de création et de diffusion en matière d’arts visuels ».
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - Le P-131 fait l’objet de 2,1M€ de transferts internes en AE=CP provenant des deux autres programmes qui relèvent d’ajustements techniques.
 
@@ -272,7 +257,6 @@ Les crédits consacrés aux monuments historiques et au patrimoine monumental (a
 - Transferts externes à la mission : - - 2,4 M€ en AE=CP correspond à un transfert vers le P.167 « Lien entre la Nation et son armée » pour l’organisation des célébrations de la fête nationale du 14 juillet.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION CULTURE 19 -->
 
 Soit un total de – 5,61 M€ de mesures de transfert.
 
@@ -291,7 +275,6 @@ La suppression du dispositif des loyers budgétaires conduisant à un « débasa
 -Création d’une sous-action 03 « Indemnité compensatrice CSG artistes-auteurs » au sein de l’action 08 « Développement et professionnalisation de l’emploi dans le spectacle » afin de prendre en compte l’extension de cette action à l’indemnité compensatrice de la CSG aux artistes-auteurs ;
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 -Création d’une action 09 « Langue française et langues de France » afin de tenir compte du transfert des crédits relatifs au patrimoine linguistique du programme 175 vers le programme 224. Une sous-action 01 « Politique linguistique » a été créée.
 
@@ -316,7 +299,6 @@ Les débats parlementaires se sont traduits par :
 - Une minoration de 17,4 M€ des crédits de titre 2 du programme 224 ainsi qu’une majoration du même montant des crédits du programme 175 dans le cadre de la mise en œuvre de la délégation de gestion des emplois et de la masse salariale au sein de l’établissement public du
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION CULTURE 21 -->
 
 Centre des monuments nationaux (CMN) : ce transfert prévu de longue date a été porté par un amendement parlementaire13. L’amendement précisait que « s’agissant du CMN, la délégation de gestion sera effective au 1er avril 2019 entraînant un relèvement du plafond d’autorisations d’emplois de 350 ETPT et un abondement de la subvention pour charges de service public à hauteur de 17,4 M€, incluant les moyens correspondant à la gestion de ces effectifs ».
 
@@ -339,7 +321,6 @@ Aucune modification n’est intervenue en 2019 dans l’imputation des dépenses
 [^13]: 13 AN N° II-624 du 29 octobre 2018 (LFI 2019)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### 1.1.2 Les transferts entre programmes ou changement d’imputation intervenus en gestion 2019
 
@@ -358,7 +339,6 @@ Les dépenses relatives au Pass Culture étaient assumées par le budget central
 D’une année sur l’autre les préconisations et réserves du CBCM sont restées très similaires et portent sur le pilotage fin des emplois et de la programmation des travaux principalement.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION CULTURE 23 -->
 
 ##### 1.1.3.1 Les documents de répartition initiale des crédits et des emplois (DRICE) ont reçu le visa du CBCM le 7 janvier 2019.
 
@@ -373,7 +353,6 @@ Le CBCM a pu vérifier le respect des points suivants :
 [^16]: 16 « Les travaux d’élaboration et de suivi budgétaires s’organisent autour de la nomenclature des briques de budgétisation. La brique de budgétisation permet de disposer d’agrégats significatifs pour le dialogue budgétaire entre la direction du budget et le ministère concerné, lors de l’élaboration du budget puis lors du suivi de sa prévision d’exécution. Elle correspond à un niveau de regroupement de la nomenclature par activité ». Source : recueil des règles de comptabilité budgétaire de l’État - Direction du Budget.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 -L’exhaustivité et la sincérité des prévisions de crédits disponibles pour la gestion.
 
@@ -386,7 +365,6 @@ Le CBCM encourage le ministère à mettre en place un dispositif interne d’aut
 Cette recommandation apparaît plus satisfaisante que le procédé consistant à tenir compte de marges budgétaires, comme ce fut le cas sur le Fonds national pour l’emploi pérenne dans le spectacle FONPEPS (voté à hauteur de 90 M€ en AE et 25M€ en CP en LFI 2018 pour une exécution de 18,62 M€ de CP en 2018 de l’action n°8 du P-224) afin d’anticiper sur des annulations et des surgels.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION CULTURE 25 -->
 
 Le visa du CBCM s’accompagne ainsi de la recommandation d’identification de marges de manœuvre, « au besoin grâce à un document de répartition actualisé ».
 
@@ -409,7 +387,6 @@ S’agissant du programme 131 Création, les réserves émises par le CBCM tienn
 [^17]: 17 Conformément à l’arrêté du 26 décembre 2013 modifié relatif au cadre de la gestion budgétaire et au contrôle budgétaire du ministère de la culture.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Dans la continuité de cette méthode de gestion, les crédits non répartis aux BOP du programme 131 Création au stade de la programmation diminuent très sensiblement par rapport à 2018, passant de 11,25 M€ en AE et 2,5M€ en CP en 2018 à 1,841 M€ en AE et en CP, ce qui ne fait pas de doute pour le CBCM sur la future levée de la réserve initiale de précaution.
 
@@ -426,7 +403,6 @@ Le CBCM « tient à saluer » la transmission de documents détaillés sur les t
 [^18]: 18 Le CBCM note que « plus de 8 M€ d’impasses avaient été financées en fonctionnement en 2018 »
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION CULTURE 27 -->
 
 Il relève que la programmation n’a pas pris en compte l’éventuel surcoût lié à l’entrée au Panthéon de Maurice Genevoix, ni le risque représenté par les besoins de trésorerie du projet de rénovation de Villers-Cotterêts (futur musée de la francophonie et ancien château de François 1er), dès lors qu’il est prévu qu’un versement intégral du financement de 30 M€ au titre du PIA intervienne dès 2020.
 
@@ -443,7 +419,6 @@ Recommandation n°1  (ministère de la Culture) : Assurer les documents prévisi
 [^19]: 19 Recommandation reformulée, déjà présente dans les NEB précédentes.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### 1.2 La gestion des crédits et sa régularité
 
@@ -460,7 +435,6 @@ Chorus – Cour des comptes
 En effet, les crédits votés en LFI 2019 se sont avérés supérieurs aux besoins constatés en cours de gestion pour le dispositif récent du Pass Culture. Inscrits en PLF à hauteur de 34 M€, et malgré une minoration de crédits par amendement du PLF de 5,2 M€ imputée sur le dispositif, l’exécution 2019 s’est achevée en CP à 12,6 M€ dont 0,66 M€ de titre 2 et
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION CULTURE 29 -->
 
 1,71 M€ au titre du remboursement par l’État des prestations culturelles payantes offertes aux jeunes inscrits et consommées sur leurs droits ouverts.
 
@@ -481,7 +455,6 @@ En vertu de l’article 51 de la LOLF, une réserve de précaution a été const
 [^20]: 20 Le DRASSM est le Département des Recherches Archéologiques Subaquatiques et Sous-Marines de Marseille
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Pour les organismes et opérateurs de l’État, la circulaire du ministre chargé du budget DF-2B2O-18-3117 du 9 juillet 2018 est venue préciser la réserve de précaution qui leur était applicable : 0,5 % pour la part de la SCSP assimilée à la couverture des dépenses de personnel, 3 % pour le reste de la subvention.
 
@@ -507,7 +480,6 @@ Pour le programme 131 Création, la ventilation de la réserve de précaution, d
 Selon le ministère de la Culture, « compte tenu de la priorité gouvernementale accordée au financement de la création, le P131 a fait l’objet d’un dégel intégral de la réserve de précaution, soit une mise à disposition de 19 253 915 € en AE et 19 206 451 € en CP (tamponnés du 03 juillet 2019 et du 19 novembre 2019) afin de consolider le soutien aux artistes, aux institutions, aux réseaux labellisés, aux festivals et aux lieux d’art contemporain. Par voie de conséquence, la réserve résiduelle du programme 131 était de 0 € en fin de gestion ».
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION CULTURE 31 -->
 
 Ce dégel a également permis de « consolider la situation financière des opérateurs de la création ainsi que du Mobilier National en leur versant des compléments de subvention pour charges de service public. Ce dégel a enfin permis de financer le déplacement du Mur de la Paix ».
 
@@ -526,7 +498,6 @@ En 2019, la réserve de précaution initiale du programme 224 Transmission de sa
 ###### relative aux opérateurs du programme 224 o 11 884 150 € en AE et 11 030 086 € en CP constituant la réserve
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 de précaution hors crédits opérateurs ; le taux de mise en réserve appliqué de manière homogène étant le taux réglementaire de 3%.
 
@@ -551,7 +522,6 @@ Les reports de crédit de 2018 sur la gestion 2019 s’établissent à 90,89 M�
 -21,08 M€ en AE et 4,72 M€ en CP (contre respectivement 3,28 M€ en AE et 1,85 M€ en CP en 2018) de reports de droit commun (ou généraux), arbitrés et fléchés sur des opérations spécifiques (futur GIP de la Cité du Théâtre, Centre Dramatique National de Nanterre pour le programme 131 par exemple). - 15,34 M€ en AE et 18,56 M€ en CP (contre respectivement 9,54 M€ AE et 13,18 M€ en CP en 2018) de fonds de concours reportables de droit. - 54,47 M€ de reports de tranches fonctionnelles de travaux (AE affectées mais non engagées AENE) contre 57,03 M€ d’AE en 2018. Pour l’essentiel, ces reports ont concerné le programme 175 Patrimoines (52,27 M€) comme dans les années précédentes.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION CULTURE 33 -->
 
 L’année 2019 est marquée par une augmentation des reports (+21,04 M€ en AE), les reports de 2018 étaient en effet en net recul au regard des années qui avaient précédé. Les reports de crédits de paiement restent à des niveaux bien inférieurs conformément aux orientations de la direction du Budget.
 
@@ -566,7 +536,6 @@ L’arrêté de répartition de crédits de 2019 porte sur un crédit de personn
 [^21]: 21 Les décrets d’annulation sont des actes réglementaires par lesquels le gouvernement procède à des annulations de crédits, dans la limite d’un plafond de 1,5 % des crédits ouverts par les lois de finances de l’année en cours. Les décrets d’annulation peuvent être pris si les crédits sont devenus sans objet ou pour prévenir une détérioration de l’équilibre budgétaire (article 14-I de la LOLF).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Comme en 2018, aucune annulation n’est intervenue en cours de gestion sur la réserve de précaution.
 
@@ -585,7 +554,6 @@ Ces ouvertures de crédit ont concerné également des transferts de paie à l�
 Le transfert d’emplois lié à la délégation de gestion du Centre des Musées Nationaux, du programme 224 T2 vers le programme 175, devait prendre effet au premier avril 2019. Il s’agissait donc d’un transfert de
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION CULTURE 35 -->
 
 9/12e des 464 ETPT restant sur T2 du CMN, soit 348 ETPT, auxquels se sont ajoutés 2 ETPT supplémentaires au titre du renfort RH nécessaires au transfert de gestion. Cependant la délégation de gestion a été retardée de deux mois, et il a fallu apporter un correctif en gestion pour 2/12e des 464 ETPT soit 77,3 ETPT. Un rétro-transfert de crédits et d’emplois a été nécessaire dans la mesure où le P224 T2 a rémunéré les agents et conservé les supports d’emploi deux mois supplémentaires.
 
@@ -607,7 +575,6 @@ L’accélération du calendrier d’examen et d’adoption de la LFR n’a pas 
 Source LFR2019 retraitement Cour des comptes
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### 1.2.2 La conformité aux principes et règles du droit budgétaire
 
@@ -628,7 +595,6 @@ Le montant global des attributions de produits (ADP) progresse depuis 2017 (1,78
 [^23]: 23 La création d’une attribution de produits s’effectue sur la base de deux textes réglementaires : - un décret en Conseil d’État autorisant la perception d’une rémunération pour services rendus au titre des prestations fournies par un service de l’État ; - un décret simple du ministère du budget autorisant l’attribution du produit des recettes au ministère de la Culture.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION CULTURE 37 -->
 
 <!-- tableau id=p037-t198 pages=37 -->
 - **Titre** : Tableau n° 3 : Attributions de produits 2019 intervenus en gestion
@@ -654,7 +620,6 @@ Cette situation est directement liée à la qualité du dialogue de gestion perm
 En 2019, comme lors des exercices précédents, l’essentiel des observations formulées par le CBCM à l’adresse des gestionnaires ministériels a porté sur les projets d’acte de personnel (contrat de travail d’agent non titulaire, détachement de fonctionnaire …) dans le but de faire corriger les anomalies en termes de soutenabilité ou de régularité avant leur visa par le contrôle.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Les évolutions du contrôle budgétaire
 
@@ -669,7 +634,6 @@ Le contrôle budgétaire connaît une évolution en fin d’année 2019 sous le 
 [^24]: 24 L’article 106 du décret GBCP modifié prévoit en effet la possibilité d’expérimenter, pour une durée déterminée, une modulation du contrôle budgétaire effectué en application de l’article 105, selon des modalités définies par arrêté du ministre chargé du budget.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION CULTURE 39 -->
 
 La perception ministérielle de la qualité de ce dialogue (détaillée par les services ministériels en annexe n°3) est sensiblement différente de celle du CBCM qui regrette ne pas être associé à deux instances : le Comité des responsables financiers (COREFI) qui valide la cartographie des risques et le plan d’action de contrôle interne et le Collège des Responsables de Programme (COPROG) auquel sont soumis ces mêmes documents.
 
@@ -688,7 +652,6 @@ Vue d’ensemble
 Source : RAP 2018 et Chorus – Cour des comptes
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : LFI et exécution 2015-2019 (CP, M€)
 
@@ -701,7 +664,6 @@ En 2019, les crédits disponibles sont d’un montant sensiblement supérieurs a
 Pour l’essentiel cette différence tient au programme 175 (+ 151,7M€ en AE, + 98M€ en CP) en raison de l’importance des fonds de concours liés en particulier à l’incendie de Notre-Dame de Paris. Le faible taux de gel explique également ces niveaux très élevés de crédits disponibles. Ces soldes positifs constituent un renversement de tendance par rapport aux années 2016 et 2017 où les taux de gel élevés (8%) avaient pesé sur les crédits disponibles.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION CULTURE 41 -->
 
 <!-- tableau id=p041-t211 pages=41 -->
 - **Titre** : Tableau n° 4 : Des crédits disponibles supérieurs aux crédits votés en LFI (en M€)
@@ -733,7 +695,6 @@ Source : restitution Chorus INF/BUD 45 « suivi des rétablissements de crédits
 Parmi les montants les plus élevés des rétablissements de crédit pour le programme 224, on relève en 2019 une annulation de dépenses de personnel à hauteur de - 4,6 M€, et un remboursement d’une subvention pour des établissements d’enseignement supérieur du spectacle vivant à hauteur -2,28 M€ dans le cadre de crédits CPER.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t146 pages=42 -->
 |  |
@@ -781,7 +742,6 @@ Source : RAP 2018 et Chorus – Cour des comptes
 Les crédits consommés en 2019 sont inférieurs aux crédits disponibles à hauteur de -159,86 M€ en AE et de -85,18 M€ en CP (contre respectivement – 95 M€ et – 24,1 M€ en 2018). En revanche ils sont supérieurs de 23,84 M€ en AE et de 17,18 M€ en CP aux crédits votés en LFI (contre -126,57 M€ en AE et -24,1 M€ en CP en 2018), en raison de l’importance des fonds de concours.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION CULTURE 43 -->
 
 <!-- tableau id=p043-t198 pages=43 -->
 - **Titre** : Tableau n° 5 : L’exécution des crédits en 2018 et 2019 (AE, M€)
@@ -814,7 +774,6 @@ Les crédits consommés en 2019 sont inférieurs aux crédits disponibles à hau
 L’année 2018 avait déjà été marquée par une augmentation sensible des crédits consommés tant en AE qu’en CP. L’exécution de 2019 confirme l’évolution à la hausse des crédits consommés en AE (+ 145,14M€) et en CP (+ 34,27M€) qui sont pour la première fois supérieurs aux crédits votés en LFI. On peut noter en effet une tendance
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### ininterrompue depuis 2015 à la hausse des crédits consommés en AE et CP, qui a fait suite à un mouvement inverse entre 2012 et 2014.
 
@@ -846,7 +805,6 @@ L’année 2018 avait déjà été marquée par une augmentation sensible des cr
 « Ce niveau de consommation proche de 100 % après un dégel de plus de 70 % de la réserve de précaution de la mission culture témoigne du bon calibrage des crédits de la mission » estime le ministère de la Culture. « La consommation quasi-totale des crédits ne laisse subsister que des reports marginaux (tous intégralement fléchés) ».
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION CULTURE 45 -->
 
 Ces taux de consommation très élevés sont également liés à la structure assez rigide des programmes de la mission marquée par l’importance des subventions pour charges de service public et des dotations en fonds propres, des dépenses d’intervention reconduites chaque année, et d’une gestion de plus en plus fine de la programmation sur le titre 2 du programme 224, estime le ministère.
 
@@ -877,7 +835,6 @@ Titre 7 - dépenses d'opérations financières
 Source : ministère de la Culture –retraitement Cour des comptes
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t211 pages=46 -->
 - **Titre** : Tableau n° 8 : Exécution des crédits de la mission Culture depuis 2014 en AE (y compris fonds de concours)
@@ -911,7 +868,6 @@ Source : ministère de la Culture –retraitement Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION CULTURE 47 -->
 
 ###### Graphique n° 8 : Les dépenses 2015-2019 de la mission par titre (CP, en M€) y compris Fonds de concours
 
@@ -924,7 +880,6 @@ Les dépenses de fonctionnement (titre 3) progressent très légèrement en 2019
 Après une année de recul les dépenses d’investissement (titre 5) repartent à la hausse très nettement (+14,2% en CP par rapport à 2018).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Leur progression élevée depuis 2014 (+21%) constitue un point de vigilance au regard de la programmation pluriannuelle des travaux à venir.
 
@@ -939,7 +894,6 @@ Enfin les dotations en fonds propres des opérateurs (titre 7- dépenses d’op�
 L’exercice 2019 n’a été marqué par aucune mesure significative d’externalisation d’emplois. Le plafond d’emplois ministériels de 11 089 ETPT en PLF 2019 a été revu à la baisse à hauteur de 10 670 ETPT par amendement lors du débat parlementaire, en raison des mesures de transfert prévues dans le cadre de délégations de gestion à intervenir au cours de l’exercice 2019 en faveur du Centre des monuments nationaux  - l’Établissement Public du château, du musée et du domaine national de Versailles (EPV) et de l’Établissement public du musée d’Orsay et du musée de l’Orangerie seront concernés par ces transferts en 2020 -.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION CULTURE 49 -->
 
 ###### Graphique n° 9 : Plafond d’emplois et exécution (en ETPT)
 
@@ -994,7 +948,6 @@ Source : ministère de la Culture – retraitement Cour des comptes 25
 [^25]: 25 Le plafond des emplois des opérateurs en 2019 exécuté est une donnée issue du projet de RAP 2019, le ministère étant dans l’impossibilité de communiquer ce plafond pendant la phase d’instruction en début d’année.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t211 pages=50 -->
 - **Titre** : Tableau n° 10 : Les plafonds d’emplois ministériels et des opérateurs de la mission Culture entre 2015 et 2019 (en ETPT)
@@ -1018,7 +971,6 @@ Le plafond d’emplois ministériels autorisé par la LFI était de 10 670 ETPT,
 La surconsommation de crédits liée à la prise en charge sur titre 2 des agents lauréats en 2018 des concours « Sauvadet » (équivalents à 76 ETPT titularisés en 2019, dont la nomination est intervenue trop tardivement pour pouvoir être prévue par la LFI 2019) « a été compensée par des mouvements initiés depuis les programmes qui rémunéraient initialement les agents concernés » précise le ministère.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION CULTURE 51 -->
 
 En 2019 comme en 2017 et 2018, les effectifs ministériels sur le titre T2 sont en diminution, qu’il s’agisse des plafonds autorisés ou des plafonds exécutés et apparaissent ainsi maîtrisés.
 
@@ -1033,7 +985,6 @@ Il convient de noter cependant, comme le souligne le ministère dans sa réponse
 [^26]: 26 A la lecture du projet de RAP 2019 transmis à la Cour fin avril 2020, il apparait que le schéma d’emplois est respecté pour les emplois ministériels (-69 ETP) mais ne l’est pas pour les opérateurs culturels (-50 ETP).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Le ministère précise les efforts de suivi consolidé des titres T2-T3 : « intégration des éléments RH dans la commande dite « triennale » de la préparation des PLF ; (…) chantier d’uniformisation des bilans sociaux des différents opérateurs et d’intégration de tout ou partie des données recueillies dans le bilan social du ministère ». Il ajoute cependant que « la consolidation automatique de ces différentes données apparaît difficile ».
 
@@ -1050,7 +1001,6 @@ La méthode de pilotage utilisée jusqu’à 2019, estime le ministère, a cepen
 [^28]: 28 Le schéma d’emplois permet de suivre l’évolution des ETP tandis que le plafond d’emplois porte sur les ETPT
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION CULTURE 53 -->
 
 Les sorties ont été plus importantes en 2019 que prévues, 884 au lieu des 813 ETP programmés. Les mouvements dans les écoles d’architecture en particulier n’ont été connus que tardivement en novembre, des recrutements supplémentaires ont été freinés, ce qui explique la sur-exécution du plafond.
 
@@ -1076,7 +1026,6 @@ En 2019, le nombre de sorties selon le projet de RAP 2019 excède ainsi de 69 ET
 [^29]: 29 Le projet de RAP 2019 communiqué à la Cour fin avril 2020 fait apparaitre un solde négatif du schéma d’emplois de – 69 ETP.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Ce constat rejoint le précédent d’une exécution du plafond et du schéma d’emplois perfectible. Beaucoup des emplois contractuels étant concentrés sur la filière administrative, cette répartition traduit un effet retard pris sur les autres filières à recruter de nouveaux titulaires et une compensation au contraire de fin d’année par le recrutement de contractuels sur des emplois administratifs.
 
@@ -1093,7 +1042,6 @@ On peut noter un écart élevé entre la prévision et l’exécution sur le T2 
 [^30]: 30 Ces données proviennent du projet de RAP 2019 et ont été sensiblement modifiées par rapport aux informations transmises par le ministère en début d’année 2020 (-69 ETP au lieu de -63,2 ETP).
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION CULTURE 55 -->
 
 -Partiellement compensées cependant par l’effet réducteur du schéma d’emplois 2019 supérieur à la prévision (-4,68 M€ au lieu de -3,87 M€) - Un CET plus coûteux (+ 2,11M€ au lieu de 1,4M€) - Un GVT plus élevé que prévu (5,02 M€ au lieu de 4,2 M€), mais des prestations sociales et autres allocations diverses moins élevées ( - 0,18 M€ au lieu de 0,52 M€)31.
 
@@ -1122,7 +1070,6 @@ Les dépenses de catégories 31 correspondent à toutes les dépenses de fonctio
 [^31]: 31 Données projet de RAP 2019 avril 2020
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Les crédits de fonctionnement du ministère observent une baisse de leur consommation, cependant supérieure de 27,5 M€ à la prévision en LFI. La différence entre la prévision et l’exécution était également importante en 2018 et s’élevait à plus de 24 M€. Pour mémoire, l’écart entre exécution et prévision était de + 9,6 M€ en 2015, + 14,4 M€ en 2016 et + 25,4M€ en 2017, ce qui confirme le constat déjà posé lors des précédentes NEB d’une sous-budgétisation.
 
@@ -1141,7 +1088,6 @@ Les dépenses d’intervention ont progressé de 4,5% de 2018 à 2019. Cette aug
 [^33]: 33 DAE : Direction des Achats de l’État
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION CULTURE 57 -->
 
 Sur la période 2014/2019, les dépenses d’intervention augmentent de 11% : en effet après une période de baisse en 2013-2015 afin de respecter la trajectoire de réduction des dépenses publiques, ces dépenses augmentent à nouveau de près de 150 Millions entre 2015 et 2019. Pour le programme 224, la progression est de +62,1% et provient pour l’essentiel de l’action 2 « Soutien à la démocratisation artistique et culturelle » dont les crédits alloués ont augmenté de 103,54 M€ entre la LFI 2015 et la LFI 2019 (pour plus de détails cf. annexe n°8).
 
@@ -1161,7 +1107,6 @@ Sur la période 2014/2019, les dépenses d’intervention augmentent de 11% : en
 Selon le ministère « ces dépenses sont primordiales et apparaissent particulièrement contraintes : elles ont vocation à assurer un maillage culturel optimal du territoire, pour garantir l’accès de tous à la culture et soutenir la diversité de la création et le renouvellement des talents. Les dépenses d’intervention du ministère jouent également un rôle économique déterminant, en soutenant des acteurs diversifiés au sein de secteurs à la structure économique particulière (faibles économies d’échelle, coûts fixes prépondérants, économie dite « prototypique ») mais qui sont pour autant facteurs de croissance et d’emploi. C’est pour l’ensemble de ces raisons qu’il n’a pas été envisagé de réaliser des économies sur ces dépenses ».
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t198 pages=58 -->
 - **Titre** : Tableau n° 14 : Composantes des dépenses d’intervention (CP en M€)
@@ -1188,7 +1133,6 @@ En 2018, l’exécution des opérations d’investissement (titres 5 et 7 confon
 [^34]: 34 Contre 351,46 M€ en AE et 337,49 M€ en CP en 2018.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION CULTURE 59 -->
 
 <!-- tableau id=p059-t198 pages=59 -->
 - **Titre** : Tableau n° 15 : Exécution 2019 des opérations d’investissement
@@ -1217,7 +1161,6 @@ Comme en 2018, et dans des proportions encore plus élevées, la répartition en
 [^35]: 35 RAP 2018
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Le Rapport annuel de performance 2018 estime que la sous-consommation du titre 5 « s’explique par l’exécution en titre 7 (dotations en fonds propres) de la quasi-totalité des crédits budgétés en titre 5 (…). En début d’année, les opérations immobilières sont budgétées en titre 5 avant de savoir si la maîtrise d’œuvre sera assurée par les opérateurs, ou par l’État/OPPIC. »
 
@@ -1238,7 +1181,6 @@ Le tableau ci-dessous recense en détail les opérations d’investissement des 
 Parmi les 13 opérations d’investissement de plus de 20 M€ débutées entre 2011 et 2018, seule la construction d’un nouveau bâtiment pour l’École Nationale de la Photographie d’Arles connaît une exécution achevée en 2019. Le projet de traitement des façades du Centre National de la Danse a été décalé dans le temps. Sept de ces opérations devraient pourtant voir leur exécution achevée avant 2023. Ce calendrier est porteur d’un risque de soutenabilité élevé dans les prochaines années. Les crédits de paiement restant à mobiliser représentent en effet près de la moitié des montants prévus par le Ministère de la Culture au moment des programmations (365,5 M€ sur 723 M€) qui se sont échelonnés de 2003, pour le schéma directeur immobilier de Versailles à 2018, pour le projet de Villers-Cotterêts. Il est probable que ce calendrier ne puisse être tenu dans le cadre pluriannuel avancé.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION CULTURE 61 -->
 
 Plusieurs grandes opérations n’ont pas à ce jour de plan de financement arrêté : c’est le cas par exemple du schéma directeur du CNAC-Georges Pompidou (non figuré dans le tableau car seule la rénovation de la chenille a été exécutée en AE=CP à hauteur de 19 M€) qui vient s’ajouter à la liste programmée des grands travaux. C’est également le cas des travaux de sécurisation et de rénovation de la Cathédrale Notre-Dame de Paris, plus logiquement.
 
@@ -1251,7 +1193,6 @@ Il n’apparaît pas réaliste que les différents chantiers puissent être ache
 36L’opération comprend l’aménagement de la salle modulable de l’Opéra Bastille et construction d’un bâtiment dédié aux fonctions logistiques sur le terrain des délaissés. Voir annexe n°10 pour une description plus complète.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t199 pages=62 -->
 - **Titre** : Tableau n° 16 : Programmation des grands travaux (>20M€) (HT)
@@ -1294,7 +1235,6 @@ Il n’apparaît pas réaliste que les différents chantiers puissent être ache
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION CULTURE 63 -->
 
 La construction d’un nouveau bâtiment pour l’École nationale supérieure de la photographie était estimée à 15 M€37 à l’automne 2013 ou à « 11M€ HT cofinancés par l’État et les collectivités territoriales » en juin 201438. Il a été achevé au coût global de 21,75 M€ dont 16 M€ pour le ministère de la Culture.
 
@@ -1311,7 +1251,6 @@ L’exécution 2019 fait apparaître un net recul des intérêts moratoires ; ce
 [^38]: 38 Communiqué de presse du Ministère de la Culture et de la Communication du 20 Juin 2014.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -1336,7 +1275,6 @@ Les charges à payer (CAP)39 de la mission Culture correspondent aux futures dé
 [^39]: 39 Le ministère précise que « les CAP automatiques sont les charges à payer correspondant à des « services faits » mais non payés, tels qu’ils apparaissent et sont recensés automatiquement dans Chorus au 31/12/2019. Au début du mois de janvier, l’AIFE diffuse une restitution de l’ensemble de ces charges à payer, auxquelles s’ajoutent également les montants facturés, soit les demandes de paiement validées en 2019, mais dont le paiement sera assuré par des CP de l’année 2020. La somme de ces CAP automatiques et montants facturés donne un montant « brut », restitué automatiquement, de dépenses obligatoires pour l’année 2020. Cependant, à ce total doit être soustrait un certain nombre d’opérations comptabilisées à tort comme
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION CULTURE 65 -->
 
 <!-- tableau id=p065-t279 pages=65 -->
 - **Titre** : Tableau n° 17 : Les charges à payer en fin d’exercice de 2012 à 2018 (en M€)
@@ -1356,7 +1294,6 @@ Les charges à payer (CAP)39 de la mission Culture correspondent aux futures dé
 des dépenses obligatoires par l’Agence pour l'Informatique Financière de l'État (AIFE) car, si elles ont bien été enregistrées en 2019, elles ne seront pas nécessairement payées en totalité ou même en partie en 2020. C’est le cas notamment des dotations en fonds propre des opérateurs, comptabilisées, à la demande de la DGFIP comme des charges à payer automatiques, alors qu’il s’agit en réalité de restes à payer.  Ce travail de retraitement est mené chaque année dans le cadre de la programmation initiale en lien avec les services du contrôleur ministériel ainsi que ceux des directions générales du ministère afin de garantir une estimation la plus fine possible des dépenses qui seront réellement obligatoires lors de l’année 2020 ».
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Depuis 2014, la gestion de l’administration centrale tend à faire diminuer nettement les charges à payer qui grèvent les crédits disponibles de l’exercice suivant (le montant a été divisé par 5 entre 2014 et 2019). Cette même tendance de bonne gestion peut être observée pour les crédits déconcentrés, toutefois dans une moindre mesure (-20% entre 2014 et 2019).
 
@@ -1382,7 +1319,6 @@ Depuis 2017, après une phase de baisse de 2011 à 2016, on observe une hausse d
 [^40]: 40 « Les restes à payer correspondent à la différence entre, d’une part, les engagements juridiques réalisés et matérialisés par une consommation d’autorisations d’engagement et, d’autre part, les paiements opérés qui se sont traduits par une consommation de crédits de paiement » (circulaire Direction du Budget pour la préparation du PLF 2021)
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION CULTURE 67 -->
 
 Pour le P-175, le Projet de Loi de finances 2020 propose une prévision identique à celle de 2019 de la part des CP demandés au titre d’autorisations d’engagement antérieures sur le total des CP 2020, soit 23%, ce qui représente cependant une progression de 207,3 M€ à 224,7 M€.
 
@@ -1403,7 +1339,6 @@ Dans sa réponse, « le ministère de la Culture souscrit à la recommandation d
 [^41]: 41 Le PLF 2020 reporte plus de 45% de la consommation des RAP de crédits de paiement votés avant 2020 à au-delà de 2022.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 -Suivi des AE et des Restes à payer à un niveau infra-annuel en lien avec les services du CBCM et suivi annuel dans le cadre de l’élaboration du Rapport annuel de performance. - Suivi des dépenses d’investissement par les Commissions ministérielles des projets immobiliers (CMPI) : échéanciers, projections pluriannuelles actualisées. - Suivi perfectionné chaque année des tranches fonctionnelles des grands travaux et des échéanciers qui sont examinées systématiquement dans le cadre des reports d’autorisation d’engagement affectées non engagées (AENE), soumis à l’accord du CBCM et de la Direction du Budget.
 
@@ -1414,7 +1349,6 @@ Recommandation n° 4 (ministère de la Culture) : Procéder à une revue systém
 Les RAP du programme 131 Création se sont stabilisés à un niveau élevé depuis 2018 après une phase de recul pendant les années 2014 à 2017. Ils s’élèvent à 117,75 M€ soit 12% du total du total des RAP de la mission (au lieu de 13,8% en 2018). Ce montant est imputable à la reprise des travaux d’investissement.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION CULTURE 69 -->
 
 Pour ce P-131, le PLF 2020 demande une part des CP 2020 au titre d’autorisations d’engagement antérieures de 5,27% au lieu de 5,57%, en légère diminution de 44,3 M€ à 43,1 M€ par rapport au PAP 2019.
 
@@ -1433,7 +1367,6 @@ Pour le P-224, le PLF 2020 prévoit une consommation de CP au titre d’engageme
 [^42]: 42 Au titre du solde du CPER 2007-2014, l’année 2019 a permis de financer la poursuite de la rénovation du théâtre de Beauvais et du projet de Scène de Musique ACtuelle La Vapeur à Dijon (2 opérations qui devraient être soldées en 2020) et dans le domaine des arts visuels d’achever les travaux de la friche Transpalette à Bourges.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Là encore, en parallèle, la part des CP demandées sur des autorisations d’engagement nouvelles est élevée (92,6%) au regard du montant des Restes à Payer des années antérieures qui représentent en fin d’année 2019 21,4% des AE nouvelles. Mais cette clé d’ouverture élevée se comprend davantage au regard de la nature des dépenses exposées par le P-224.
 
@@ -1452,7 +1385,6 @@ Les reports de 2019 vers 2020 s’élèvent à 7 717 938 € en AE et 6 268 743 
 - 6 268 743 € en AE=CP au titre de reports frictionnels ; o 6 150 000 € en AE et en CP correspondant aux crédits destiné au GIP Berthier et qui n’ont pu être versés en 2019 en raison du retard pris dans la notification du marché de maîtrise d’œuvre ; o 118 743 € en AE et en CP correspondant aux attributions de produits du Mobilier National.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION CULTURE 71 -->
 
 - Aucun report de crédit n’est prévu au titre des fonds de concours ;
 - 1 449 195 € en AE au titre des reports d’AENE.
@@ -1482,7 +1414,6 @@ Les reports 2019 vers 2020 s’élèveraient à 12 313 116 € en AE et 17 269 0
 Les écarts entre les crédits ouverts en LFI 2019 et les montants prévus dans la trajectoire pluriannuelle 2018-2022 s’expliquent d’une part par les transferts enregistrés par les PLF 2018 et 2019, intervenus en gestion en 2018 et 2019 actant des modifications de programmes, d’autre part, par les amendements adoptés lors des débats parlementaires précédant le vote de la LFI 2018 et 2019 (cf. supra 1.1.1). Seuls sont présentés par programme, les décalages intervenus en 2019 en début d’exercice dans le tableau 18:
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t253 pages=72 -->
 - **Titre** : Tableau n° 19 : Différence constatée entre la LPFP et l’exécution 2019
@@ -1513,7 +1444,6 @@ Les décisions d’évolution de périmètre de l’année 2019 sont confirmées
 Transmission des savoirs et démocratisation de la Culture vers le programme 175 Patrimoines au titre du transfert de la masse salariale de 116 ETPT du Centre des Monuments Nationaux, de 439 ETPT de l'Établissement public du Musée d'Orsay et de l'Orangerie et de 613 ETPT de l'Établissement Public du château, du musée et du domaine national de Versailles.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION CULTURE 73 -->
 
 ###### 1.4.2.2 Modifications à intervenir en 2020 dans la déclinaison des programmes en actions :
 
@@ -1530,7 +1460,6 @@ En 2020, le périmètre du programme 175 reste inchangé.
 En 2020, l’action 08 « Développement et professionnalisation de l'emploi dans le spectacle » est supprimée, afin de tenir compte du transfert des crédits du FONPEPS, du fond de professionnalisation, et de l’indemnité de compensation de la hausse de la CSG du programme 224 vers le programme 131. Toutes les sous-actions ont de facto été supprimées.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1549,7 +1478,6 @@ Ce dégel traduit une tension budgétaire née de la concomitance de :
 [^43]: 43 Le Loto représentait 21,5 M€ de recettes en 2018 pour la Fondation du patrimoine 44 En 2018, 44 198 immeubles et 290 000 objets mobiliers étaient classés ou inscrits au titre des monuments historiques
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION CULTURE 75 -->
 
 - La situation toujours préoccupante de l’INRAP, seconde subvention pour charge de service public versée aux opérateurs du programme P175 (81,1 M€ en AE=CP en LFI 2019 et PLF 2020) derrière Le Louvre (85,6 M€). L’équilibre financier de l’Établissement est rendu possible grâce à la budgétisation du soutien apporté au Fonds National d’Archéologie Préventive géré par l’INRAP, après la reprise par l’État en 2016 de l’administration de la redevance et grâce à la perception du crédit d’impôt recherche sur les activités marchandes (11,7 M€ en 2017 et 11,8 M€ en 2018). Cf. annexe n°11.
 
@@ -1558,7 +1486,6 @@ Des incertitudes relatives à plusieurs grands travaux affectent également la s
 Les travaux de sécurisation de Notre-Dame sont d’ores et déjà financés par fonds de concours. Un budget prévisionnel de 85 M€ de sécurisation de l’édifice a été retenu au titre des avenants financiers pris avec les organismes collecteurs (Centre des monuments nationaux, Fondation du Patrimoine, Fondation Notre-Dame, Fondation de France) en vertu des conventions cadres signées entre ces derniers et l’État. L’écart entre ce montant et celui des fonds de concours rattachés sur le P175 en 2019 (75 M€) s’explique d’une part par les restes à recouvrer sur ce périmètre financier de la sécurisation (12 M€) et d’autre part par des rattachements complémentaires d’autres donateurs hors périmètre des conventions cadres (particuliers, entreprises). « Le budget lié à la phase de sécurisation est toutefois prévisionnel et pourrait être réévalué au cours de la phase de sécurisation qui devrait durer jusqu’au début de l’été prochain » précise le ministère. S’agissant de la phase de reconstruction proprement dite, ajoute le ministère, « le choix des grands donateurs de passer par les fondations explique que ces dernières disposent à ce stade d’une lisibilité sur la matérialisation des promesses de dons. Il convient de préciser par ailleurs que celle-ci deviendra effective au fur et à mesure des besoins du chantier, ce qui rend difficile, pour le moment la tenue de projections certaines sur le total des fonds attendus. Les échanges nourris entre les organismes collecteurs, le ministère de la Culture et
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ###### l’établissement public permettent toutefois d’envisager sereinement la suite du chantier sur le plan de la soutenabilité financière. »
 
@@ -1579,7 +1506,6 @@ Ainsi on relève une fréquentation de 46,2 millions de visiteurs physiques paya
 [^45]: 45 La publication du RAP 2019 intervenant au printemps, la NEB 2019 analyse les résultats des derniers exercices connus.
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION CULTURE 77 -->
 
 Malgré une valeur cible encore non atteinte de respect de la programmation des opérations sous conventions de mandat de maîtrise d’ouvrage avec l’OPPIC (un dépassement inférieur à 10% du coût de réalisation par rapport au coût de programmation), on peut noter une révision à la baisse de l’indicateur, qui suit une évolution favorable, le dépassement tendant à passer de plus de 14% en 2013 à 11,25% en 2018.
 
@@ -1592,7 +1518,6 @@ On peut regretter qu’au titre de la démarche de performance, ne soient pas in
 Un seul indicateur 2.3 mesure le résultat sur les usagers : il s’agit d’une enquête de satisfaction dont les résultats étaient assez variables dans les derniers rapports annuels de performance et qui a été modifié dans le PLF 2020. (Le sous-indicateur : taux de visiteurs pour lesquels la visite a dépassé leurs attentes ne dépasse pas 25,3% pour les musées nationaux et
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 26,7% pour les monuments entre 2011 et 2018 et le score de recommandation ne dépasse pas 49,7 % pour les musées nationaux et 51,3% pour les monuments en 2016, l’année des résultats les plus élevés).
 
@@ -1609,7 +1534,6 @@ Comme le notait la NEB 2018, la démarche de performance n’apparaît pas l’�
 Le rapport « L’auteur et l’acte de création » de janvier 2020 (mission Bruno Racine) rappelle les circonstances de la mise en place de cette indemnité : « une hausse de 7,5% à 9,2% de la CSG perçue sur les revenus d’activité est intervenue au 1er janvier 2018 en application de l’article 8 de la loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018. Elle avait pour objet de compenser la suppression de cotisations sociales intervenue par ailleurs. Néanmoins, contrairement aux salariés, les artistes-auteurs ne payaient pas les cotisations supprimées. Autrement dit, pour les artistes-auteurs la hausse de la CSG a entraîné une augmentation sèche de leurs prélèvements obligatoires, sans contrepartie.
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION CULTURE 79 -->
 
 Pour rééquilibrer la situation, le gouvernement a créé, par des décrets n°2018-356 du 15 mai 2018 et n° 2019-422 du 7 mai 2019 instituant des mesures de soutien au pouvoir d'achat des artistes-auteurs, un dispositif ad hoc de compensation de la hausse de la CSG pour les artistes-auteurs qui instaure une aide financière à leur seul bénéfice. Près de 45 000 artistes-auteurs ont déjà bénéficié de cette aide (…) Toutefois, même si une réponse a finalement été apportée, le choc provoqué par l’effet particulier défavorable d’une mesure générale pensée comme indolore a contribué à susciter une forme de défiance des artistes-auteurs et à conforter leur crainte de constituer une minorité invisible à l’occasion de futures réformes » analysent les auteurs de la mission.
 
@@ -1622,7 +1546,6 @@ Mise en place à partir de 2017, le Fonds national pour l’emploi pérenne dans
 En 2017, à la suite de la sous-consommation des crédits FONPEPS, (10 M€ en CP pour une budgétisation à hauteur de 55 M€), des annulations de crédits en cours de gestion ont eu lieu (80 M€ en AE et 36,19 M€ en CP). En 2018, un décalage à nouveau important entre les AE et les CP en LFI et une relative sous-consommation a été observée (une exécution de18,7 M€ de CP sur 25,88 M€ de CP votés en LFI) pour la totalité de l’action 8 du Programme 224 Développement et professionnalisation de l’emploi dans le spectacle.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Pour 2019, la LFI a inscrit à nouveau des AE (43 M€) sensiblement supérieurs aux CP (30 M€) relatifs à l’action 8 du programme 224 (dont 12 M€ de CP au titre du FONPEPS, du fonds de professionnalisation et du financement du GIP Café Culture) justifiée par l’anticipation d’une montée en puissance du dispositif. Les crédits exécutés sur le FONPEPS se sont finalement élevés à 14,33 M€ en AE=CP, soit à un niveau supérieur aux CP votés.
 
@@ -1642,7 +1565,6 @@ En l’espace de deux ans, les crédits de soutien à la professionnalisation de
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION CULTURE 81 -->
 
 « Par souci de cohérence, le pilotage politique et budgétaire de ce fonds, qui vient d'être rénové pour gagner en lisibilité et en simplicité tout en tenant mieux compte des besoins du secteur et des moyens susceptibles d’être mobilisés, est désormais confié à la DGCA et ainsi rattaché au programme 131 Création » écrit le ministère.
 
@@ -1659,7 +1581,6 @@ L’indicateur 1.1. de mesure de l’innovation et de diversité de la création
 [^46]: 46 2012 : 49% ; 2013 : 49% ; 2015 : 46% ; 2016 : 56% ; 2017 : 60% ; 2018 : 54% (sources RAP 2012 à 2018).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ### 2.3 Programme 224
 
@@ -1683,7 +1604,6 @@ Les travaux financés par le ministère sur titre 5 et sur 7 dans les établisse
 [^47]: 47 Les données chiffrées portent sur les années 2015 à 2018, faute de disposer de données détaillées par école sur l’exécution 2019
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION CULTURE 83 -->
 
 ###### Graphique n° 11 : Dépenses d’investissements et dotations pour travaux des établissements d’enseignement supérieur (AE et M€)
 
@@ -1756,7 +1676,6 @@ Exéc. Titre 7 Opérations Financières
 Source : RAP 2015 à 2018 - retraitement Cour des comptes
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 - Le défaut de pilotage peut également être constaté par le lancement en fin d’année 2019, de l’opération de relocalisation de l’École nationale supérieure d’art de Cergy budgété à hauteur de 0,5M€ d’AE=CP en LFI 2019 et finalement exécuté à hauteur de 12M€ en AE et de 1,25 M€ en CP.
 - Plusieurs écoles nécessitent des travaux sans délai en raison de leur état de vétusté (ENSA de Bourges notamment), de la présence d’amiante ou de plomb et du non-respect des normes, engageant la sécurité des étudiants. L’accessibilité est également un enjeu. Le ministère estime ainsi dans une note consacrée aux seuls écoles d’Art (hors les écoles d’architecture et du spectacle vivant) les besoins de court terme et moyen terme :
@@ -1773,7 +1692,6 @@ Source : RAP 2015 à 2018 - retraitement Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION CULTURE 85 -->
 
 Un « soutien constant et régulier en investissement » semble faire défaut à ces écoles, conduites à devoir réaliser des travaux très lourds, faute d’entretien, financés parfois en avance de phase par le ministère, dans des circonstances d’extrême urgence. Une programmation de qualité des travaux (et respectueuse de la sincérité budgétaire) est rendue nécessaire pour maintenir le niveau d’attractivité de ces écoles supérieures d’art, dont les locaux doivent être modulables et évolutifs afin de s’adapter à « l’ouverture du champ des pratiques artistiques ».
 
@@ -1790,7 +1708,6 @@ La montée en puissance est relativement lente, 35 000 jeunes se sont inscrits e
 [^49]: 49 Données du site Pass Culture (non confirmées par le Ministère) qui conduisent à une évaluation par jeune d’un crédit de 48,90€. Le rapport de Mme D. David, député LREM évoque un crédit par jeune de 94€, car certains jeunes se sont inscrits sans consommer de crédits.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Cette mesure nouvelle a représenté en 2019 des coûts de mise en œuvre élevés par rapport aux premiers résultats. Dans la dotation de la SAS et pour l’ingénierie UO du Pass, ne rentrent pas en effet les sommes dédiées au remboursement des offreurs.
 
@@ -1815,7 +1732,6 @@ Cette mesure nouvelle a représenté en 2019 des coûts de mise en œuvre élev�
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION CULTURE 87 -->
 
 En réponse à la demande de la Cour de préciser les dépenses auxquelles correspondent les 9,44 M€ de CP versés par le ministère à l’UO Pass et la SAS « Pass Culture », le ministère a transmis un tableau rectifié en légère baisse des dépenses (voir tableau n° 22 ci-dessus).
 
@@ -1832,7 +1748,6 @@ La Cour relève en premier lieu une anomalie budgétaire compte tenu de la créa
 Elle constate en second lieu que les informations fournies n’apportent pas la totalité des éclaircissements attendus. Le montage du dispositif (partagé entre une UO interministérielle, le programme 224 et la SAS Pass Culture) paraît très complexe. Des interrogations subsistent quant à l’usage fait des sommes reçues par l’UO Pass Culture et la société Pass Culture tant pour le développement que pour le fonctionnement du dispositif.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 # 3 MOYENS GLOBAUX CONSACRES A LA MISSION CULTURE
 
@@ -1853,7 +1768,6 @@ Elles sont évaluées par le PLF 202051 à 331 M€ en 2019 contre 338 M€ en 2
 [^51]: 51 Evaluation des voies et moyens T2 - liste des dépenses fiscales 2020
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION CULTURE 89 -->
 
 ###### Graphique n° 14 : Dépenses budgétaires et fiscales par programme (M €)
 
@@ -1868,7 +1782,6 @@ L’administration des impôts ne publie d’estimation chiffrée de la dépense
 Il est particulièrement dommage que les deux administrations ne puissent pas rapprocher l’information dont elles disposent afin de mieux connaître les effets de plusieurs dépenses fiscales telles que: « l’imputation sur le revenu global de déficits fonciers supportés par les propriétaires d’immeubles bâtis classés ou inscrits au titre des monuments historiques ou labellisés Fondation du Patrimoine » estimée à 62 M€ ou « la suppression du prélèvement de 20 % sur les capitaux décès lorsque le bénéficiaire est exonéré de droit de mutation à titre gratuit » estimée à 50M€ et dont les nombres de bénéficiaires ne sont pas publiés.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 #### 3.1.2 Évaluation de trois dépenses fiscales en 2018 et 2019
 
@@ -1887,7 +1800,6 @@ L’évaluation conjointe de l’IGF, de l’IGAC et du CGEDD54 estime que ce di
 [^54]: 54 Evaluation et adaptation du dispositif « Malraux » aux enjeux des petites villes et des villes moyennes – décembre 2018. IGF/CGEDD/IGAC
 
 <!-- p. 91 -->
-<!-- entete-page: MISSION CULTURE 91 -->
 
 ##### 3.1.2.2 Le crédit d’impôt en faveur des métiers d’art (programme 131 Création)
 
@@ -1898,7 +1810,6 @@ Plafonné à 30 000€ par entreprise, le CIMA concernait 1411 entreprises en 20
 55Selon la DGFIP, le portrait-type du bénéficiaire du CIMA est une entreprise dont le chiffre d’affaires moyen est de 7 M€ et le nombre moyen d’employés de 27.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Il est reconduit jusqu’au 31 décembre 2022 en application de l’article 139 de la loi de finances pour 2020 après des échanges ministériels contradictoires.
 
@@ -1915,7 +1826,6 @@ En réponse à la Cour, le ministère précise que « des ajustements ont été 
 Enfin, pour corriger un possible fort niveau d’aide publique à quelques structures (cumul de subventions et de crédit d’impôt), est déduite des bases de calcul du crédit d’impôt une fraction des subventions publiques non remboursables reçues par les entreprises56..
 
 <!-- p. 93 -->
-<!-- entete-page: MISSION CULTURE 93 -->
 
 Ces dispositions s’appliquent aux demandes d’agréments provisoires déposées à compter du 1er janvier 2019.
 
@@ -1930,7 +1840,6 @@ Le Rapporteur général de la commission des finances de l’Assemblée national
 [^57]: 57 Rapport d’information n°2169 du 17 juillet 2019 sur l’application des mesures fiscales
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ###### Graphique n° 15 : Modification du périmètre des dépenses fiscales de la Mission Culture à partir de 2020 (en M€)
 
@@ -1973,7 +1882,6 @@ Les quatre dépenses fiscales créées sont :
 -La dépense n°730228 relevant du programme 175 Patrimoines : taux de 5,5 % applicable aux importations d’œuvres d’art, d’objets de collection, y compris en provenance d’autres État-membres de l’Union européenne et pour les livraisons d’œuvres d’art effectuées par leur auteur ou ses ayants droits – taux de 10 % applicable aux livraisons d’œuvres d’art effectuées à titre occasionnel par les personnes qui les ont utilisées pour les besoins de leurs exploitations et chez qui elles ont ouvert droit à déduction de la TVA ;
 
 <!-- p. 95 -->
-<!-- entete-page: MISSION CULTURE 95 -->
 
 -La dépense n°730229 relevant du programme 175 Patrimoines : taux de 10 % sur les droits d’entrée pour la visite des parcs botaniques, musées, monuments, grottes, sites et expositions culturelles ;
 
@@ -1996,7 +1904,6 @@ Par ailleurs, plusieurs dépenses fiscales principales de la mission « Culture 
 [^59]: 59 Cette suppression intervient en application du 8° du III de l’article 29 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 -Le crédit d’impôt en faveur des métiers d’art est reconduit (cf. supra)
 
@@ -2017,7 +1924,6 @@ En raison du caractère dynamique de cette taxe, celle-ci a été plafonnée à 
 [^60]: 60 Article 238 bis AB du CG, dépense fiscale n°210203 61 9° du III de l’article 29 de la loi de finances pour 2020.
 
 <!-- p. 97 -->
-<!-- entete-page: MISSION CULTURE 97 -->
 
 Au final, les sept taxes affectées entrant dans le champ de la Mission Culture qui représentaient 812 M€ en 201462 avant le transfert du CNC vers la mission MLIC Mission Media, Livre et Industries culturelles et la budgétisation en 2016 de la Redevance pour l’Archéologie Préventive finançant l’INRAP ne la concernent donc plus au 1er janvier 2020.
 
@@ -2040,7 +1946,6 @@ Le nombre d’opérateurs de la Mission est passé de 71 en 2018 à 69 fin 2019 
 [^63]: 63 Référence juridique : art. 77 de la LFR 2003
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Le financement des opérateurs n’est pas affecté en revanche par la disparition au 1er janvier 2020 du Centre national de la chanson, des variétés et du jazz (CNV) absorbé par le Centre National de la Musique (financé par le programme 334 Livres et industries culturelles), car le CNV était financé par le produit de la taxe sur les variétés.
 
@@ -2065,7 +1970,6 @@ Le financement des opérateurs n’est pas affecté en revanche par la dispariti
 Les moyens alloués aux opérateurs représentent 34,4% des crédits consommés de la Mission Culture en 2019. Ces moyens alloués connaissent une progression légèrement plus rapide que l’ensemble de la mission : +17,6% de crédits budgétaires alloués entre 2015 et 2019 contre +13,3% pour la Mission, sauf entre 2018 et 2019 où la progression des moyens alloués, à périmètre constant, marque le pas (-1,7%). La progression des dotations en fonds propres est particulièrement dynamique qui vient soutenir les travaux des opérateurs.
 
 <!-- p. 99 -->
-<!-- entete-page: MISSION CULTURE 99 -->
 
 Les opérateurs participent également aux efforts de maîtrise de la dépense. En 2019, la mise en réserve est appliquée à l’ensemble des opérateurs sous tutelle du ministère de la culture, y compris l’Opéra national de Paris qui y échappait jusqu’à 2017.
 
@@ -2082,7 +1986,6 @@ Le perfectionnement du modèle économique des opérateurs emprunte plusieurs di
 [^64]: 64 L’indicateur jusqu’à 2016 était le taux de couverture des charges des structures subventionnées.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 -Les activités classiques des espaces muséaux et monumentaux : un plan de développement des librairies boutiques de la RMN est mis en œuvre depuis 201665par exemple. - Le mécénat (voir rapport 58-2 dépenses fiscales du mécénat des entreprises, Cour des comptes) - Le partenariat : à titre d’exemple, l’installation d’un espace de coworking66 dans l’Hôtel de la Marine. Pour financer en effet majoritairement le chantier le CMN a fait appel à un emprunt bancaire de 80 millions d'euros qui doit être remboursé par la location d'espaces de bureaux de prestige dans l’édifice classé. Le projet comprendra espaces d’exposition et de restauration... Autre exemple, le marché de partenariat onéreux réglé par le CNAC-G. Pompidou pour l’installation des réserves du Centre Pompidou à Massy (91). Une partie visitable permettrait de valoriser les collections. L’estimation du marché (travaux et exploitation) sur 25 ans est de 136 M€ TTC TDC, dont 45 M€ HT de travaux initiaux. Le CNAC-GP a choisi cette modalité faute de crédits budgétaires et prévoit de s’appuyer sur des cofinancements des collectivités territoriales à hauteur de 42 M€ (voir annexe 10).
 
@@ -2093,7 +1996,6 @@ Ces stratégies de recherche de nouveaux modèles économiques sont souvent favo
 [^66]: 66 « Morning Coworking annonce la signature d’un nouvel espace au cœur du 8ème arrondissement : 6,076m² soit l’intégralité des bureaux disponibles au sein de l’Hôtel de la Marine » (site croissanceinvestissement.com) »
 
 <!-- p. 101 -->
-<!-- entete-page: MISSION CULTURE 101 -->
 
 ##### 3.3.1.3 L’association des opérateurs à la démarche de performance.
 
@@ -2116,7 +2018,6 @@ Les données de 2019 sont encourageantes quoique contrastées. Les contrats de p
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ### 3.4 Les fonds sans personnalité juridique
 
@@ -2133,7 +2034,6 @@ On remarque cependant l’apparition à partir de 2020 de crédits extrabudgéta
 Sur moyenne période, les dépenses fiscales représentent un enjeu d’envergure afin de mieux piloter la dépense totale de l’État en faveur des politiques de la Mission Culture.
 
 <!-- p. 103 -->
-<!-- entete-page: MISSION CULTURE 103 -->
 
 #### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -2312,7 +2212,6 @@ Enfin, certains opérateurs ne disposent pas de la taille critique et des effect
 Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet recommandations faisant partie du référé n°2017-2207 du 19 juillet 2017
 
 <!-- p. 117 -->
-<!-- entete-page: MISSION CULTURE 117 -->
 
 #### Annexe n° 3 : Les conditions de dialogue avec le CBCM dans le cadre du contrôle interne budgétaire en 2019
 
@@ -2333,7 +2232,6 @@ Deux réunions69 ont été organisées à l’issue des échanges bilatéraux en
 [^69]: 69 Réunions des 19 et 27 mars 2019
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 interne ministériel (CI métier et financier) et d’échanger plus généralement sur le dispositif ministériel de maîtrise des risques.
 
@@ -2348,7 +2246,6 @@ Au-delà de la participation du CBCM à l’identification des risques et des pr
 [^70]: 70 Présidé par le secrétaire général en sa qualité de responsable de la fonction financière ministérielle, le COPROG réunit les directeurs généraux et le centre national du cinéma et de l’image animée. Il constituait jusqu’alors l’instance de pilotage stratégique du dispositif ministériel du CI financier, en se prononçant une fois par an sur la stratégie ministérielle de contrôle interne (validation à cet effet de la cartographie stratégique des risques ministériels et le plan d’action associé). 71 Dans le cadre de l’exercice des prérogatives prévues à l’article L. 111-3 du code du cinéma et de l’image animée, dont son président dispose en propre, au nom de l’État, le CNC participe également aux instances de gouvernance ministérielle des CI métier et financier et contribue à ce titre aux travaux de contrôle interne ministériel.
 
 <!-- p. 119 -->
-<!-- entete-page: MISSION CULTURE 119 -->
 
 ###### Parmi les actions communes marquantes 2019, qui témoignent du bon niveau de collaboration opérationnelle en la matière, on citera à titre d’exemples :
 
@@ -2367,7 +2264,6 @@ Au-delà de la participation du CBCM à l’identification des risques et des pr
 [^73]: 73 Organismes choisis sur la base du volontariat
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 -les premiers échanges sur la mise en place d’un contrôle partenarial, a posteriori, en matière budgétaire (réflexions sur les sujets budgétaires, modalités de contrôle, notamment) ;
 
@@ -2382,14 +2278,12 @@ Ces réflexions ont abouti au renforcement du niveau de pilotage stratégique du
 [^74]: 74 Il s’agit de choisir avec le CBCM les mois de versement de la subvention aux organismes en prenant en compte la situation infra-annuelle de la trésorerie du budget initial rectifiée du solde réel au 1er janvier de l’année de gestion.
 
 <!-- p. 121 -->
-<!-- entete-page: MISSION CULTURE 121 -->
 
 Le CBCM informe la Cour des Comptes que « ce comité de maîtrise des risques est une initiative attendue ».
 
 Ce comité doit a minima réunir une fois par an, les membres du COPROG et le CBCM. Y assisteront également le service des ressources humaines (SRH) et le service des affaires financières et générales (SAFIG), et, notamment, la mission du contrôle interne pour la maîtrise des risques, en sa qualité de référent ministériel des CI métier et financier.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 <!-- tableau id=p122-t205 pages=122 -->
 - **Titre** : Annexe n° 4 : Programmation et exécution des crédits en 2019
@@ -2418,7 +2312,6 @@ Ce comité doit a minima réunir une fois par an, les membres du COPROG et le CB
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: MISSION CULTURE 123 -->
 
 #### Annexe n° 5 : Précisions sur la loi de finances rectificative (LFR) n°2019-1270 du 2 décembre 2019
 
@@ -2431,7 +2324,6 @@ Seul le programme 224 « Transmission des savoirs et démocratisation de la cult
 Ce « rétro-transfert » s’est matérialisé par l’ouverture de crédits sur le titre 2 du programme 224 en LFR, gagée, à due concurrence, par une annulation de crédits sur le programme 175.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 #### Annexe n° 6 : Mouvements de crédit du titre 2
 
@@ -2455,7 +2347,6 @@ Ce « rétro-transfert » s’est matérialisé par l’ouverture de crédits su
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: MISSION CULTURE 125 -->
 
 <!-- tableau id=p125-t177 pages=125 -->
 |  |  |  |  |  |  |
@@ -2478,7 +2369,6 @@ Ce « rétro-transfert » s’est matérialisé par l’ouverture de crédits su
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 #### Annexe n° 7 : Exécution des mesures catégorielles 2019
 
@@ -2503,7 +2393,6 @@ Note transmise par le ministère de la Culture
 A l’instar de 2018, l’enveloppe catégorielle 2019 n’a pas été impactée par un effet d’extension en année pleine et n’en engendrera pas. En raison du report de la réforme spécifique des grilles des corps des enseignants des écoles nationales supérieures d'architecture et d'arts, les crédits initialement prévus à ce titre (1,1 M€) ont été redéployés sur le plan de rattrapage indemnitaire, d’un commun accord avec le contrôle budgétaire et la direction du budget, du fait du retard pris dans la parution du décret relatif à la revalorisation des personnels enseignants des écoles supérieures Culture. 1 M€ sera redéployé en sens inverse en 2020 pour financer le retard pris en 2019.
 
 <!-- p. 127 -->
-<!-- entete-page: MISSION CULTURE 127 -->
 
 #### Annexe n° 8 : Ventilation des dépenses d’intervention entre les programmes 131,175 et 224
 
@@ -2516,14 +2405,12 @@ Sur le programme 131, en 2019, les dépenses d’intervention sont en légère a
 Sur le programme 175, en 2019, les dépenses d’intervention sont en très légère diminution à hauteur de 0,2 % en AE et enregistrent une augmentation en CP par rapport à 2018, à hauteur de 2,4 %. Cette évolution s’explique notamment par l’augmentation des crédits alloués au fonds incitatif et partenarial réservé aux collectivités à faibles ressources (5 M€ en CP), mais également par l’allocation de crédits destinés à la poursuite des projets de Centres de conservation et d’études (+4 M€ en AE et en CP). La diminution en AE s’explique par la légère baisse des subventions d’investissements allouées aux archives départementales.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 Sur le programme 224, les dépenses d’intervention progressent de 9,6 % en 2019 par rapport à 2018. Cette évolution s’explique par une progression des moyens consacrés au soutien à la démocratisation artistique et culturelle via l’éducation artistique et culturelle et l’accès à la culture (+26,17 M€), évolution qui fait suite à l’augmentation de l’année précédente (+ 42 M€ en LFI 2018 pour l’éducation artistique et culturelle par rapport à la LFI 2017). Les crédits dédiés aux bourses pour les étudiants de l’enseignement supérieur culture sont en diminution de 3 M€, pour mettre en cohérence les montants budgétés avec les montants versés aux élèves, cette baisse n’aura pas d’incidence sur les montants des bourses versés aux élèves. Des crédits ont été attribués au programme 224 au titre de la compensation des effets liés à l’augmentation de la CSG pour les artistes auteurs, à hauteur de 18 M€. Enfin, afin de tenir compte d’une montée en puissance du dispositif plus lente que prévue, les moyens alloués au FONPEPS ont connu une diminution de 13 M€ en CP pour atteindre un budget de 12 M€ en 2019.
 
 Source Ministère de la Culture
 
 <!-- p. 129 -->
-<!-- entete-page: MISSION CULTURE 129 -->
 
 #### Annexe n° 9 : Dépenses d’intervention 2019 par catégories
 
@@ -2550,7 +2437,6 @@ Source Ministère de la Culture
 Source Ministère de la Culture
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 #### Annexe n° 10 : Bilan détaillé et commenté de plusieurs grandes opérations d’investissement
 
@@ -2577,7 +2463,6 @@ Le coût total des travaux s’élève à 466 M€ HT TDC. La répartition du fi
 - subvention du Plan d’investissement d’avenir 3 : 160 M€ ;
 
 <!-- p. 131 -->
-<!-- entete-page: MISSION CULTURE 131 -->
 
 - emprunt bancaire (RMN-GP) : 150 M€ ;
 
@@ -2598,7 +2483,6 @@ La soutenabilité financière du SDRA-GP a été évaluée par plusieurs experti
 Le scénario de rénovation aujourd’hui privilégié repose sur un plan d’affaires destiné à refonder le modèle économique du Grand Palais en développant l’activité de location et de concession actuellement limitée par la configuration et l’état du bâtiment. Les dernières hypothèses retenues, soit une hausse des recettes commerciales de 45% en 2025 par rapport à 2016 dans un contexte d’accroissement de 30% des surfaces disponibles à la location, ont été jugées réalistes et prudentes par une mission d’audit IGAC-IGF.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 État d’avancement des travaux
 
@@ -2619,7 +2503,6 @@ La CMPI du 5 juillet 2016 a retenu le scénario « privilégié CM Etudes » sur
 Les travaux sur la chenille ont été considérés comme une opération prioritaire en termes de calendrier et ont fait l’objet d’une convention de mandat spécifique avec l’OPPIC en date du 12 février 2016, en anticipation du schéma directeur. Les travaux sont programmés entre janvier et décembre 2020 pour un montant de 19 M€ TTC TDC.
 
 <!-- p. 133 -->
-<!-- entete-page: MISSION CULTURE 133 -->
 
 Le scénario privilégié a donné lieu à la signature entre le CNAC-GP et l’OPPIC d’une convention de mandat d’études de conception du schéma directeur le 21 février 2017, pour un montant de 12,7 M€ TTC TDC, afin d’engager le dialogue compétitif en 2017.
 
@@ -2636,7 +2519,6 @@ L’évaluation socio-économique (ESE) du projet
 La comparaison du mode de réalisation des travaux sera effectuée dans le cadre d’une ESE qui étudiera les coûts et bénéfices des deux scénarios et permettra d’en évaluer la rentabilité. L’ESE fera l’objet en 2020 d’une contre-expertise indépendante pilotée par le secrétariat général pour l’investissement.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 ###### Projet de création d’un centre de réserves visitables du CNAC-GP à Massy
 
@@ -2659,7 +2541,6 @@ Estimation des besoins et du budget :
 Après un programme initial d’une surface totale SDP de 37 500 m², le programme a été revu à la baisse afin d’être soutenable sans contrevenir aux capacités des futures réserves. La nouvelle surface totale a ainsi été estimée à 27 713 m² SDP soit 22 170 m² de surface utile. L’estimation du coût travaux a été ramenée à 45,4 M€ HT portant le coût d’investissement initial à 60 M€ HT TDC (toutes dépenses confondues).
 
 <!-- p. 135 -->
-<!-- entete-page: MISSION CULTURE 135 -->
 
 Au regard de la trajectoire financière ministérielle pour 2018-2022, l’objectif d’autofinancement intégral du projet de réserves par le CNAC-GP a été consensuel entre l’établissement et le ministère. En l’absence de financement par crédits budgétaires, le marché de partenariat s’est avéré être le seul montage envisageable pour la construction d’un nouvel équipement dédié en incluant une participation financière des collectivités partenaires aujourd’hui fixée à 42 M€.
 
@@ -2676,7 +2557,6 @@ L’évaluation socio-économique (ESE) du projet
 Pour ce projet, l’EPMR et l’ESB ont valu ESE. Ce projet a par ailleurs obtenu les avis favorables des ministres de l’Économie et des Finances le 14/10/2019 et de l’Action et des Comptes Publics le 22/11/2019.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 ###### Projet de création de la Cité du Théâtre sur le site des Ateliers Berthier
 
@@ -2701,7 +2581,6 @@ Le financement du projet est assuré par le programme 131 « Création ».
 La procédure de dialogue compétitif est terminée, le choix du lauréat s’est porté sur le projet de l’agence espagnole Nieto Sobejano. Le groupement d’intérêt public (GIP) a été créé par arrêté publié au JO le 14 novembre 2019, il est en charge de la maîtrise d’ouvrage de l’opération et par la suite de l’exploitation du site.
 
 <!-- p. 137 -->
-<!-- entete-page: MISSION CULTURE 137 -->
 
 Par ailleurs, l’État négocie une participation de la ville de Paris afin de neutraliser les coûts d’acquisition de parcelles ainsi que de ceux liés à la participation à la ZAC Batignolles.
 
@@ -2723,7 +2602,6 @@ Le projet Bastille comportera ainsi deux volets :
 - L’aménagement de la salle modulable : cette salle, d’abord destinée aux répétitions, pourra aussi accueillir environ 800 spectateurs dans une très grande modularité. Les artistes vont répéter dans de meilleures conditions qu’à Berthier et libérer le plateau du Palais Garnier pour permettre d’y donner davantage de spectacles. L’Académie de l’Opéra National de Paris (jeune public ; jeunes artistes) pourra également y proposer ses spectacles. Par ailleurs, cette salle permettra de présenter une nouvelle offre culturelle à des prix accessibles au public : musique contemporaine ou baroque; danse contemporaine ; concerts de musique de chambre, etc. Enfin, cet espace permettra à l’Opéra de développer ses ressources propres, enjeu majeur pour l’établissement (location d’espaces, bar, billetterie, restaurant, etc.).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 Le projet est estimé à ce stade à 59 M€ HT TDC.
 
@@ -2746,7 +2624,6 @@ Le CNAP enrichit et gère pour le compte de l’État un ensemble d’œuvres re
 Le CNAP dispose actuellement d'un parc immobilier de 16 000 m² réparti en 4 sites entre la Défense et Saint Ouen l'Aumône. Il exprime un besoin de 25 600 m² avec un accroissement de ses collections annuel de 350 à 500 m². En 2017, le ministère a acquis un bâtiment à Pantin de plus de 25 577 m² pour 13 M€ nets de charges, bénéficiant d'une structure porteuse en béton et de volumes adéquats. Cette acquisition a été financée par des crédits du programme 131 ainsi que par un prélèvement sur trésorerie de 5,7 M€. L’objectif est d’y regrouper la totalité du CNAP (réserves et administration) en un unique site et de permettre l'accueil d'une partie des réserves du Mobilier National dans une tranche optionnelle.
 
 <!-- p. 139 -->
-<!-- entete-page: MISSION CULTURE 139 -->
 
 L'OPPIC assure la maîtrise d'ouvrage déléguée par convention de mandat.
 
@@ -2775,7 +2652,6 @@ Ce projet a fait l’objet d’une ESE présentée en CMPI le 7 mars 2018.
 Afin de donner au Château de Fontainebleau les moyens de poursuivre son développement culturel, touristique et économique, le schéma directeur vise à :
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 -Assurer la sécurité des personnes et des biens, tout en veillant au respect et à l’intégrité du monument ; - Engager les chantiers de conservation, restauration et restructuration indispensables pour les années à venir ; - Améliorer l'accueil et les services offerts aux public ; - Améliorer les conditions de travail des personnels.
 
@@ -2794,7 +2670,6 @@ Une phase 3, dont les contours doivent encore être précisés, mais qui portera
 Afin de garantir la soutenabilité financière du projet tout au long du déroulement du schéma directeur, un comité de pilotage se réunit à intervalles réguliers. Une présentation en CMPI d’une version actualisée du schéma directeur, et en particulier de sa phase 2, est prévue en 2020.
 
 <!-- p. 141 -->
-<!-- entete-page: MISSION CULTURE 141 -->
 
 L’évaluation socio-économique (ESE) du projet
 
@@ -2819,7 +2694,6 @@ L’EPV a délégué à l’OPPIC la maîtrise d’ouvrage d'une partie des opé
 Les opérations de la deuxième phase (initialement estimée à 192 M€), lancée fin 2011, sont en cours. Ces travaux concernent notamment la mise en sécurité du corps central du château (fermeture partielle : aile Sud puis aile centrale et aile Nord) et la réhabilitation de l’ancien grand château d’eau pour y installer un ensemble de production de froid destiné à la gestion thermique du château (sous la maîtrise d’ouvrage déléguée de l’OPPIC), ainsi que la restauration par mécénat des décors des grands appartements (sous la maîtrise d’ouvrage directe de l’EPV).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 À la suite de leur livraison à l’automne 2018, les grands appartements sud (appartements de la Reine) ont rouvert au public en avril 2019. L’opération de restauration du château d’eau a connu un retard important en raison de la présence importante de plomb (livraison prévue fin 2020), qui a contraint l’EPV à revoir le programme et à y inclure la restauration du pavillon des Eaux voisin pour y réinstaller les agents du service des fontaines (travaux en 2021).
 
@@ -2838,7 +2712,6 @@ Ce schéma directeur n’épuise pas les besoins de l’EPV en travaux de restau
 L’évaluation socio-économique (ESE) du projet
 
 <!-- p. 143 -->
-<!-- entete-page: MISSION CULTURE 143 -->
 
 Le secrétariat général pour l’investissement a confirmé que ce projet n’entrait pas dans le périmètre des investissements nécessitant une ESE s’agissant d’un schéma directeur pluriannuel.
 
@@ -2861,7 +2734,6 @@ Son financement est réparti de la façon suivante :
 -42,66 M€ en phase 1 ont été financés par le ministère de l’Enseignement supérieur, de la recherche et de l’innovation au titre de la tutelle qu'il exerce sur l'École nationale des Chartes et de celle qu'il partage avec le MC sur l'Institut national d’histoire de l’art ;
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 -202,244 M€ de participation du ministère de la Culture au total, dont 154,789 M€ sur le programme 334 « Livre et industries culturelles », 38,97 M€ sur le programme 175 « Patrimoines » et 8,485 M€ par mécénat.
 
@@ -2884,7 +2756,6 @@ Soutenabilité du projet
 Les travaux sont financés par la souscription nationale qui a été lancée le 16 avril 2019. Aujourd’hui le montant de la collecte s’élève à 910 M€ (107 M€ encaissés et 803 M€ de promesses de dons). Pour l’instant, seuls les travaux de sécurisation et de consolidation ont été évalués et s’élèvent à 85 M€75.
 
 <!-- p. 145 -->
-<!-- entete-page: MISSION CULTURE 145 -->
 
 ###### Déménagement des réserves du Louvre dans le Pas-de-Calais
 
@@ -2905,7 +2776,6 @@ Les apports des financeurs au projet se répartissent comme suit :
 [^75]: 75 Les données chiffrées documentées par la Formation Inter Chambres « Notre-Dame » de la Cour des comptes font état au 31/12/2019 de 176,9 M€ collectés auprès des trois Fondations précitées, du CMN et du Trésor Public et de 454,657 M€ de promesses de dons, ces promesses n’intégrant pas la contribution prévue par la Ville de Paris et ce qui sera apporté par la Fondation Bettencourt.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 Soutenabilité du projet
 
@@ -2916,7 +2786,6 @@ L’évaluation socio-économique (ESE) du projet
 Une évaluation qualitative des impacts sociaux, économiques et environnementaux a été diligentée par le musée du Louvre en décembre 2016.
 
 <!-- p. 147 -->
-<!-- entete-page: MISSION CULTURE 147 -->
 
 ###### Annexe n° 11 : Conditions de financement de l’INRAP et réformes structurelles en cours
 
@@ -2941,7 +2810,6 @@ La nature de recette « Autres financement publics » de 1,52 M€ est légèrem
 La nature de recette « Recettes propres » de 66,88 M€ en 2019 est quasiment égale à celle du BR1 2018 (66,94 M€). Elle intègre essentiellement les recettes de fouilles de 64,41 M€, stables par rapport à 2018. Les ressources propres représentent 44 % des recettes totales, soit un niveau similaire à celui du BR1 2018 et en augmentation par rapport au réalisé 2017.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 L’INRAP a également bénéficié d’un transfert annuel de 22,6 M€ au titre du financement du Fonds national d’archéologie préventive, dont il assure la gestion pour le compte de l’État. Ce montant est en baisse par rapport aux 29,72 M€ anticipés aux BI 2019 et BR1 2019.
 
@@ -2954,7 +2822,6 @@ L’établissement fait toujours face à des enjeux significatifs en matière de
 Dans le cadre de son plan de formation triennal et du COP 2019-2022, l’établissement poursuit une réflexion coordonnée sur l’évolution des compétences et des métiers afin de préparer le remplacement des agents devant prochainement partir en retraite, particulièrement en ce qui concerne la répartition des postes d’archéologues sur le territoire.
 
 <!-- p. 149 -->
-<!-- entete-page: MISSION CULTURE 149 -->
 
 <!-- tableau id=p149-t219 pages=149 -->
 - **Titre** : Annexe n° 12 : Dépenses fiscales 2019 relevant à titre principal de la Mission Culture
@@ -2979,7 +2846,6 @@ Dans le cadre de son plan de formation triennal et du COP 2019-2022, l’établi
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 <!-- tableau id=p150-t178 pages=150 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |

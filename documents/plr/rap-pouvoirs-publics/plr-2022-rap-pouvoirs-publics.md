@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -75,7 +74,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ### Cour de justice de la République
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits Pouvoirs publics Mission 7 -->
 
 # Récapitulation des crédits
 
@@ -119,7 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission Présidence de la République PLR 2022 -->
 
 # Présidence de la République
 
@@ -152,7 +149,6 @@ Ces dépenses ont été financées par la dotation inscrite en loi de finances (
 Ce résultat tient compte de plusieurs facteurs, notamment la hausse des dépenses liées aux déplacements et l’inflation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Présidence de la République Pouvoirs publics Mission 9 -->
 
 Les dépenses sont détaillées ci-après par nature de dépenses et par destination :
 
@@ -171,7 +167,6 @@ En 2022, 105 déplacements ont été effectués : 66 en France et 39 déplaceme
 Les dépenses de fonctionnement évoluent à la hausse en exécution comparé à 2021 (+11,6  % en AE) et à 2019 (+30,3 % en AE et +19,7 % en CP). Cette tendance s’explique d’une part par l’inflation forte impactant les dépenses de fonctionnement telles que les fluides, les denrées alimentaires, les coûts des matériaux de construction, etc. D’autre part, la présidence a engagé davantage de crédits pour la maintenance, les travaux dans les emprises, le matériel de sécurité ainsi que les outils numériques (accroissement du nombre des licences, opérations de maintenance préventive plus nombreuses et plus coûteuses, recours plus régulier aux services support des développeurs). Malgré ces facteurs conjoncturels, les directions ont pérennisé les actions de maîtrise des coûts : rationalisation de certains postes de dépenses (parc automobile, téléphonie…), renforcement de la mise en concurrence et extension de la couverture par des marchés, définition d’une stratégie achats, mise en œuvre des recommandations du contrôleur de gestion.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pouvoirs publics Mission Présidence de la République PLR 2022 -->
 
 ### D - Les dépenses d’investissement (6,16 M€ en AE et 8,44 M€ en CP)
 
@@ -196,7 +191,6 @@ Les recettes propres encaissées s’élèvent à 2,91 M€ en 2022 contre 1,56
 Le volume des crédits de paiement 2022 (113 365 930 €) est financé pour partie par la dotation et les produits propres à hauteur de 108 209 577 €. Il en résulte un déficit budgétaire de 5 156 353 €.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Assemblée nationale Pouvoirs publics Mission 11 -->
 
 # Assemblées parlementaires
 
@@ -214,7 +208,6 @@ L’utilisation de la dotation de l’Assemblée nationale et les résultats de 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pouvoirs publics Mission Sénat PLR 2022 -->
 
 ## Sénat
 
@@ -231,7 +224,6 @@ L’utilisation de la dotation du Sénat et les résultats de son exécution bud
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 La Chaîne parlementaire Pouvoirs publics Mission 13 -->
 
 ## La Chaîne parlementaire
 
@@ -248,7 +240,6 @@ L’utilisation de la dotation de la chaîne parlementaire et les résultats des
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pouvoirs publics Mission Conseil constitutionnel PLR 2022 -->
 
 # Conseil constitutionnel
 
@@ -287,7 +278,6 @@ Parallèlement, les dépenses d’investissement sont inférieures à la prévis
 Les dépenses relatives aux élections ont un coût global de 2 258 302,63 €. L’indemnisation des magistrats sera totalement liquidée en 2023.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Cour de justice de la République Pouvoirs publics Mission 15 -->
 
 # Cour de justice de la République
 

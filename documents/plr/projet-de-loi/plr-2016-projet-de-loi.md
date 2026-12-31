@@ -78,14 +78,12 @@ par M. Gérald DARMANIN Ministre de l’Action et des Comptes publics
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: 5 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 # EXPOSÉ GÉNÉRAL DES MOTIFS
 
 Tous les pourcentages du document sont calculés à partir de données à l’euro.
 
 <!-- p. 7 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 7 -->
 
 Note : les données commentées ci-dessous ont été actualisées à la suite de la publication des Comptes nationaux 2016 par l’INSEE et des instituts statistiques nationaux et internationaux (le 16 mai 2017 pour l’INSEE). I. LA SITUATION ÉCONOMIQUE
 
@@ -106,7 +104,6 @@ Le commerce mondial a nettement ralenti en 2016, atteignant un plus bas depuis 2
 [^1]: 1 L’accélération en 2015 tient en grande partie à la très forte hausse du PIB irlandais, hausse exceptionnelle due majoritairement à des opérations financières (+ 26,3 %, soit environ 0,3 pt de contribution à la croissance du PIB de la zone euro).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 2. LA SITUATION EN FRANCE
 
@@ -117,7 +114,6 @@ La croissance en 2016 s’est principalement appuyée sur le dynamisme de la con
 L’investissement a également fortement progressé (+ 2,8 % après + 1,0 % en 2015) sous l’effet de l’accélération de l’investissement des entreprises (+ 3,6 % après + 3,1 %), qui a bénéficié de l’amélioration des marges et de la mesure fiscale de suramortissement. En outre, l’investissement des ménages se redresse sensiblement (+ 2,4 % après - 2,1 %), s’inscrivant en hausse pour la première fois depuis 2011 à la faveur du rebond des dépenses de logement. En 2016, les exportations françaises marquent le pas (+ 1,8 % après + 4,3 % en 2015) sous l’effet conjugué du ralentissement de la demande mondiale, des conditions climatiques défavorables à la production agricole et du repli de la fréquentation touristique consécutive aux attentats. Les importations ont également ralenti (+ 4,2 % après + 5,7 %) tout en demeurant dynamiques, tirées par une demande intérieure vigoureuse. Au total sur l’ensemble de l’année 2016, la contribution de la balance commerciale à la croissance du PIB a été fortement négative (- 0,8 point, après - 0,5 point en 2015). Après quatre années consécutives de baisse, l’inflation s’est légèrement redressée en 2016 (+ 0,2 % après + 0,0 % en 2015), sous l’effet notamment d’un moindre recul des prix de l’énergie lié à la remontée des cours du pétrole en début d’année 2016 et à une baisse plus modérée des prix des produits manufacturés.
 
 <!-- p. 9 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 9 -->
 
 ### 3. ÉLÉMENTS DE SYNTHÈSE SUR LES FINANCES PUBLIQUES
 
@@ -181,7 +177,6 @@ L’investissement a également fortement progressé (+ 2,8 % après + 1,0 % en 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## II. LA SITUATION BUDGÉTAIRE
 
@@ -216,7 +211,6 @@ L’amélioration de 0,2 point du déficit public résulte principalement d’un
 (3) Le solde nominal (ou solde effectif) correspond au solde public au sens du traité de Maastricht, non corrigé des fluctuations liées à la conjoncture économique.
 
 <!-- p. 11 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 11 -->
 
 ### 2. SITUATION DU BUDGET DE L’ETAT EN 2016
 
@@ -244,7 +238,6 @@ En 2016, le déficit budgétaire de l’État s’établit en comptabilité budg
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
  enfin, les comptes de commerce et les comptes d’opérations monétaires (hors FMI) présentent un solde conforme aux prévisions (+ 0,1 milliard €).
 
@@ -280,7 +273,6 @@ En 2016, le déficit budgétaire de l’État s’établit en comptabilité budg
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 13 -->
 
 <!-- tableau id=p013-t094 pages=13 -->
 | III. ÉLÉMENTS D’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE |
@@ -297,7 +289,6 @@ La loi de finances rectificative du 29 décembre 2016 a réajusté à la hausse 
  une hausse des recettes non fiscales : + 0,9 milliard € ;  une diminution des prélèvements sur recettes de l’État : - 2,0 milliards €. Enfin, la prévision des recettes des comptes spéciaux est ajustée à la hausse de 2,3 milliards € au titre des comptes d’affectation spéciale et 2,4 milliards € pour les comptes de concours financiers dans le cadre de l’opération de recapitalisation de l’Agence française de développement (AFD).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p014-t100 pages=14 -->
 - **Titre** : Au total, les prévisions de recettes rectifiées au 31 décembre 2016 ont évolué comme suit :
@@ -343,7 +334,6 @@ La loi de finances rectificative du 29 décembre 2016 a réajusté à la hausse 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 15 -->
 
 <!-- tableau id=p015-t106 pages=15 -->
 - **Titre** : 2. ÉVOLUTION DES CRÉDITS
@@ -390,14 +380,12 @@ La loi de finances rectificative n° 2016-1918 du 29 décembre 2016 a procédé 
 S’agissant du budget général, les modifications de crédits, nettes des remboursements et dégrèvements et hors fonds de concours s’établissent à + 6,1 milliards € en autorisations d’engagement (AE) et + 2,4 milliards  € en crédits de paiement (CP). Les ouvertures de crédits supplémentaires, nettes des ouvertures de remboursements et dégrèvements (4,6 milliards € en AE et en CP) ont porté sur un montant total de 9,3 milliards € en AE et 5,6 milliards € en CP. Une ouverture de crédits de 2,4 milliards € en AE et en CP est effectuée sur la  mission « Aide publique au développement », dans le cadre de l’opération de recapitalisation de l’Agence française de développement (AFD). Des ouvertures de crédits concernent également les missions liées à la Défense, l’Agriculture, l’Écologie, la Solidarité et le Travail et l’emploi. En dehors de l’opération de recapitalisation de l’AFD, les ouvertures de crédits sont gagées par des annulations de crédits sur les autres programmes du budget général à hauteur de 3,2 milliards € en AE et en CP, principalement au titre de la charge de la dette. Ces annulations portent essentiellement sur des crédits mis en réserve en 2016. Au titre des comptes spéciaux, la loi de finances rectificative a également procédé à des ouvertures de crédits supplémentaires à hauteur de 5,0 milliards € en AE et 3,5 milliards € en CP, ainsi qu’à des annulations de crédits à hauteur de 3,0 milliards € au titre des AE et 3,2 milliards € au titre des CP, essentiellement sur le compte d’affectation spéciale « Participations financières de l’État ».
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 2.2 Les décrets d’avance
 
 Le décret n° 2016-732 du 2 juin 2016 a ouvert 1 450 millions € en AE et 988 millions € en CP essentiellement sur le programme 103 « Accompagnement des mutations économiques et développement de l’emploi » de la mission « Travail et emploi » pour financer la mise en œuvre du plan d’urgence pour l’emploi. Ce plan a eu pour objectif un effort de 500 000 formations supplémentaires en 2016 au bénéfice des personnes en recherche d’emploi et crée une prime pour l’embauche d’un nouveau salarié dans les petites et moyennes entreprises (PME). Ont été annulés à cette fin, des crédits d’un montant de 982 millions € en AE et 988 millions € en CP portant sur divers programmes du budget général. Sont également annulés des crédits à hauteur de 468 millions € en AE au titre du compte d’affectation spéciale « Participations financières de l’État ». Le décret n° 2016-1300 du 3 octobre 2016 a ouvert 1 532 millions € en AE et 699 millions € en CP pour la quasi-totalité sur la  mission « Travail et emploi », au titre du programme 102 « Accès et retour à l’emploi ». Ces ouvertures sont destinées à financer la programmation finale des contrats aidés en 2016 qui s’établissent à 445 000 contre 295 000 contrats prévus en loi de finances initiale, soit un niveau égal à la programmation de 2015. Ont été annulés à cette fin des crédits d’un montant de 639 millions € en AE et 699 millions € en CP applicables à divers programmes, sur plusieurs missions du budget général. Sont également annulés des crédits à hauteur de 894 millions € en AE applicables au compte d’affectation spéciale « Participations financières de l’État ». Le décret n° 2016-1652 du 2 décembre 2016  a ouvert 1 749 millions € en AE et 1 735 millions € en CP. Ces ouvertures sont essentiellement destinées à financer des opérations extérieures et intérieures du ministère de la Défense (831 millions € en AE et CP), ainsi que des dépenses de personnel et d’intervention du ministère de l’Éducation nationale, de l’Enseignement supérieur et de la Recherche (698 millions € en AE et 685  millions  € en CP). Ont été annulés à cette fin des crédits d’un montant de 1 749 millions € en AE et 1 735 millions € en CP applicables à divers programmes, sur diverses missions du budget général.
 
 <!-- p. 17 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 17 -->
 
 <!-- tableau id=p017-t121 pages=17 -->
 - **Titre** : 3. ÉVOLUTION DES SOLDES
@@ -426,7 +414,6 @@ Le décret n° 2016-732 du 2 juin 2016 a ouvert 1 450 millions € en AE et 988 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p018-t092 pages=18 -->
 | B - LES MESURES RÉGLEMENTAIRES |
@@ -443,12 +430,10 @@ Le projet de loi de règlement comporte des ouvertures et des annulations de cr�
 * *   *
 
 <!-- p. 19 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 19 -->
 
 Le tableau qui suit récapitule les modifications apportées aux lois de finances initiale et rectificative par les mesures réglementaires et la loi de règlement. Le détail de ces mouvements ventilé entre le titre 2 (« Dépenses de personnel ») et les autres titres (« Autres dépenses ») est développé dans les annexes jointes à la loi de règlement conformément au 2° de l’article 54 de la LOLF.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET RECTIFICATIVE PAR LES
 
@@ -488,7 +473,6 @@ MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET RECTIFICATIVE PAR LES
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 21 -->
 
 <!-- tableau id=p021-t167 pages=21 -->
 - **Titre** : MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET RECTIFICATIVE PAR LES MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT (2)
@@ -513,7 +497,6 @@ MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET RECTIFICATIVE PAR LES
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 2. ANALYSE DE L’EXÉCUTION
 
@@ -542,7 +525,6 @@ En 2016, le déficit budgétaire de l’État s’établit à 69,1 milliards €
 Les recettes du budget général (nettes des remboursements et dégrèvements et hors fonds de concours) s’établissent à 300,3 milliards € et sont inférieures de 3,2 milliards € au niveau prévu en loi de finances initiale. Les encaissements de recettes fiscales nettes sont également en dessous du niveau de la loi de finances initiale de 3,8 milliards € et de 1,2 milliard € par rapport aux prévisions de la loi de finances rectificative de décembre 2016. L’exécution constatée en 2016 est globalement en ligne avec la prévision initiale sur l’impôt sur le revenu, la TVA et la TICPE. L’impôt sur les sociétés supporte l’essentiel de la diminution, liée notamment à la révision à la baisse du bénéfice fiscal 2015, qui s’est révélé moins dynamique que ce qu’aurait laissé penser le 5ème acompte perçu en décembre 2015. Les autres recettes fiscales sont en moins-value de 1,2 milliard € par rapport à la prévision inscrite en loi de finances rectificative, en raison notamment de l’absence de recouvrement du précompte dû par les sociétés au titre de certains bénéfices distribués. Les recettes non fiscales s’établissent au 31 décembre 2016, à 16,2 milliards € contre 14,4 milliards € en 2015 et sont supérieures de 0,6 milliard € au niveau inscrit dans la loi de finances initiale.
 
 <!-- p. 23 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 23 -->
 
 #### 1.2 Une meilleure dynamique des recettes en 2016 par rapport à l’année 2015
 
@@ -568,7 +550,6 @@ Les recettes nettes du budget général (nettes des R&D et des prélèvements su
 (3) Hors CSB L'impôt sur le revenu net est en augmentation de 2,4 milliards € à fin décembre 2016 (71,8 milliards € contre 69,3 milliards € en 2015). Cette hausse résulte essentiellement de la diminution des remboursements et dégrèvements (4,8 milliards € au lieu de 6,6 milliards € en 2015), suite à la suppression de la prime pour l’emploi, remplacée par la prime d’activité. Les recettes nettes d'impôt sur les sociétés, hors contribution sociale sur les bénéfices, s’établissent à 30,0 milliards € au lieu de 33,5 milliards € en 2015, en baisse de 10,6 % en raison principalement de l’impact des mesures nouvelles de soutien en faveur des entreprises, en particulier la suppression de la contribution exceptionnelle à l’impôt sur les sociétés. La taxe sur la valeur ajoutée nette passe de 141,8 milliards € en 2015 à 144,4 milliards € en 2016, soit une hausse de 2,6 milliards € (+ 1,9 %). La taxe intérieure de consommation sur les produits énergétiques s'élève à 15,9 milliards € contre 13,8 milliards € en 2015, soit une augmentation de 15,3 % sous l’effet de la montée en charge de la composante-carbone dans la fiscalité des énergies fossiles, introduite en loi de finances initiale 2014. Le montant des autres recettes fiscales nettes augmente légèrement en 2016 de 0,3 milliard € (22,0  milliards € contre 21,7 milliards € en 2015).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 1.3 Les recettes non fiscales s’élèvent à 16,2 milliards € en augmentation par rapport à 2015. Les recettes non fiscales s’élèvent à 16,2 milliards €, supérieures de 1,8 milliard € (+ 12,7 %) à celles de 2015 (14,4 milliards €). Cette hausse s’explique essentiellement par les évolutions suivantes :
 
@@ -595,7 +576,6 @@ Les dépenses de personnel (titre 2) s’élèvent en 2016 à 123,2 milliards �
  la revalorisation du point d'indice de la fonction publique de 0,6 % au 1er juillet 2016 qui contribue à hauteur de 218 millions € à l’augmentation de la masse salariale 2016 ;  les mesures catégorielles ont représenté un coût 2016 de 376 millions € contre 221 millions € en 2015.
 
 <!-- p. 25 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 25 -->
 
 Les dépenses de personnel se répartissent de la manière suivante :
 
@@ -622,7 +602,6 @@ Le solde des comptes spéciaux hors FMI, s’établit à + 6,8 milliards €, po
  pour + 2,1 milliards €, les comptes d’affectation spéciale qui présentent un solde d’exécution de +  2,9 milliards € ;  pour + 3,2 milliards €, les comptes de concours financiers qui présentent un solde de 3,6 milliards € ;  enfin, les comptes de commerce et les comptes d’opérations monétaires (hors FMI) présentent un solde conforme aux prévisions (+ 0,1 milliard €).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 1.2 Analyse des comptes spéciaux par rapport à l’année 2015
 
@@ -637,7 +616,6 @@ Le solde des comptes spéciaux hors FMI s’établit à + 6,8 milliards € cont
 En 2016, le budget de l’État compte deux budgets annexes : « Contrôle et exploitation aériens » (BACEA) et « Publications officielles et information administrative » (BAPOIA). Le montant des recettes courantes du BAPOIA s’élève à 191,5 millions € pour une dépense de 151,9 millions € (hors opérations en capital), soit un excédent d’exploitation de 39,6 millions € constaté en fin de gestion au lieu de 33,7 millions € en 2015. S’agissant de la mission « Contrôle et exploitation aériens », l’exercice 2016 s’achève sur un excédent d’exploitation de 189,0 millions € contre 124,1 millions € en 2015.
 
 <!-- p. 27 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 27 -->
 
 <!-- tableau id=p027-t116 pages=27 -->
 - **Titre** : E - LES EFFECTIFS
@@ -677,7 +655,6 @@ Le plafond des autorisations d’emplois en loi de finances initiale pour 2016 s
 En ETP, l’évolution des effectifs entre le 31 décembre 2015 et le 31 décembre 2016 s’élève à + 13 856 ETP à périmètre constant. Cette évolution résulte principalement des mesures prises en faveur du ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche (+ 7 803 ETP) et des ministères de la défense, de l’intérieur et de la justice (+ 9 384 ETP), dans le cadre notamment du plan de lutte contre le terrorisme. En dehors de ces mesures exceptionnelles, le nombre d’emplois dans la fonction publique est en baisse de 3 395 ETP, ce qui est en ligne avec l’objectif qui avait été fixé au moment de l’établissement du budget 2016. L’écart entre la consommation des emplois et le plafond d’emplois autorisé par le Parlement est analysé de façon détaillée, programme par programme, dans les rapports annuels de performances.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ## IV. LES COMPTES DE L’ÉTAT
 
@@ -708,7 +685,6 @@ En 2010 et 2014, deux programmes d’investissements d’avenir (PIA) ont été 
 L’utilisation des fonds alloués aux investissements d’avenir a entraîné des décaissements en trésorerie pour 3 milliards € en 2016, en contrepartie d’une diminution des autres passifs (dotations consommables). Budgétairement, les crédits du PIA 1 et du PIA 2 ont été intégralement consommés en 2010 et en 2014 lors de l’affectation des fonds aux opérateurs en charge de leur gestion. Pour l’exercice 2016, seule la rémunération des dotations non consommables a donné lieu à de nouvelles dépenses budgétaires, à hauteur de 0,8 milliard €. La loi de finances rectificative du 29 décembre 2015 a introduit la réforme de la fiscalité énergétique mettant en œuvre une distinction par nature des charges financées par la contribution au service public de l’électricité (CSPE réformée et intégrée au sein de la taxe intérieure sur la consommation finale d’électricité – TICFE). Dans ce cadre, les produits issus de la fiscalité énergétique et les dépenses de soutien aux énergies renouvelables sont désormais retracés dans le compte d’affectation spécial (CAS) « Transition énergétique ». Les charges rattachées au principe de service public de l’électricité et aux obligations de service public du gaz (dont le mécanisme de péréquation tarifaire permettant d’assurer les mêmes tarifs de l’électricité sur l’ensemble du territoire national) sont regroupées dans le programme intitulé « Service public de l’énergie ». Dans les comptes de l’État, les charges enregistrées au titre de la transition énergétique s’élèvent à 4,5 milliards € avec principalement le soutien aux énergies électriques renouvelables pour 4,4 milliards €. Le produit du CAS, constitué par une fraction de taxe intérieure sur la consommation de gaz naturel et de taxe intérieure de consommation finale d’électricité, s’élève à 4,2 milliards €. Par ailleurs, les charges relatives au Service public de l’énergie pour l’année 2016 s’élèvent à 2,5 milliards € (dont la moitié correspond au mécanisme de péréquation tarifaire de l’électricité).
 
 <!-- p. 29 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 29 -->
 
 La loi du 17 août 2015 relative au dialogue social et à l’emploi a mis en place la prime d’activité destinée à soutenir l’activité et le pouvoir d’achat des travailleurs modestes.
 
@@ -717,7 +693,6 @@ Financée intégralement par le budget général, la prime d’activité est le 
 Le financement de la prime d’activité par le budget général et l’augmentation du nombre de bénéficiaires ont eu pour effet d’augmenter les charges d’intervention à destination des ménages à hauteur de 2,5 milliards €. A l’inverse, la suppression de la PPE, constituée sous la forme d’un crédit d’impôt, a entraîné une augmentation du produit net d’impôt sur le revenu de 1,9 milliard €. Par ailleurs, l’engagement hors bilan au titre de la prime d’activité s’élève à 4,9 milliards € contre 2,3 milliards € au 31 décembre 2015.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ### 2. ÉVOLUTION DE LA STRUCTURE DE L’ACTIF ET DU PASSIF DE L’ÉTAT
 
@@ -749,7 +724,6 @@ Le bilan présente le patrimoine de l’État. Son actif net s’élève à 978 
 L’actif de l’État est en augmentation de 4,9 milliards € sur l’exercice 2016. Cette évolution résulte essentiellement de la hausse des immobilisations financières (+ 16,1 milliards €) qui s’explique principalement par l’augmentation de la quote-part de la France dans le Fonds monétaire international (+ 9 milliards €), dans le cadre de la réforme du financement de cette institution et par la recapitalisation de l’Agence française de développement (AFD) à hauteur de 2,4 milliards €. Cette hausse est partiellement compensée par la baisse des créances (-3,2 milliards €) et de la trésorerie active (- 5,4 milliards €). Le passif de l’État est majoritairement constitué des dettes financières qui s’établissent à 1 646,8 milliards € contre 1 601,6 milliards € en 2015 (+ 45,2 milliards €), avec un net ralentissement de leur progression par rapport aux précédentes années. La fin programmée des bons du Trésor à intérêts annuels (BTAN) se traduit mécaniquement par une forte diminution de leur encours et de leur poids dans les dettes financières. Les dettes non financières sont en augmentation de 22,4 milliards € par rapport à l’exercice 2015. Cette augmentation s’explique notamment par l’accroissement des charges à payer résultant du dispositif du Crédit d’impôt compétitivité emploi (CICE) (+ 5,6 milliards €). Elle est accentuée par un accroissement des produits constatés d’avance lié en particulier à un supplément de primes à l’émissions d’OAT et de BTAN en 2016 (+ 13,6 milliards €). Par ailleurs, les provisions pour risques et charges augmentent de 6,9 milliards € en 2016, notamment en raison de l’augmentation des provisions pour litiges liés à l’impôt (+ 3 milliards € par rapport à 2015). La hausse de la trésorerie passive de 1,6 milliard € provient de la hausse des fonds déposés par les correspondants du Trésor et assimilés, notamment ceux des Collectivités et Établissements publics locaux (CEPL).
 
 <!-- p. 31 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 31 -->
 
 ### 3. ÉVOLUTION DE LA STRUCTURE DU COMPTE DE RÉSULTAT
 
@@ -772,7 +746,6 @@ Le compte de résultat rend compte de l’activité de l’État au cours de l�
 Cette évolution du résultat patrimonial s’explique notamment par la hausse des charges d’intervention nettes (+18,1 milliards €). Cette progression provient d’une part, de l’augmentation des charges relatives aux transferts aux ménages (+ 7,2 milliards €) et d’autre part, de la hausse des transferts aux entreprises (+ 2,6 milliards €). Cette variation est accompagnée d’une diminution des charges financières nettes au cours de l’exercice 2016 (- 14,4 milliards €), sous l’effet conjugué d’un repli des charges financières (notamment en raison de dépréciations exceptionnelles comptabilisées en 2015 et non reconduites en 2016) et de l’augmentation des produits financiers. Par ailleurs, le résultat patrimonial bénéficie de la progression des produits régaliens nets (+ 10,1 milliards  €). En effet, la mise en œuvre de la réforme de la taxe intérieure sur la consommation finale d’électricité (TICFE) a contribué à la hausse des produits fiscaux issus de l’enregistrement, timbre et autres contributions et taxes indirectes qui augmentent de + 7,8 milliards €. Cette tendance est accentuée par une hausse des produits nets de taxe sur la valeur ajoutée (+2,9 milliards €) et par celle de l’impôt sur le revenu (+ 2,3 milliards €) en raison du dynamisme des revenus déclarés en 2015 et de la mise en application de mesures fiscales favorables. Les charges nettes se composent de charges de fonctionnement nettes (188,2 milliards €), de charges d’interventions nettes (155,4 milliards €) et de charges financières nettes (24,1 milliards €). Les charges de fonctionnement nettes (charges de fonctionnement diminuées des produits de fonctionnement) s’élèvent à 188,2 milliards € en 2016. Hors opérations sur provisions et dépréciations, elles sont constituées des charges de personnel à hauteur de 139,7 milliards € et des subventions pour charges de service public pour 28,4 milliards €. Les charges d’intervention nettes (charges d’intervention diminuées des produits d’intervention) s’élèvent à 155,4 milliards € et sont essentiellement composées des charges de transferts. Ces dernières sont en augmentation de 8,6 milliards € par rapport à l’exercice 2015 en raison du financement de dispositifs de soutien aux ménages et aux entreprises. Les charges financières nettes (charges financières diminuées des produits financiers) s’élèvent à 24,1 milliards € en 2016. Elles sont notamment constituées des charges d’intérêts qui sont en léger recul par rapport à 2015 et sont constituées presque en totalité d’intérêts sur la dette négociable. Les intérêts financiers constituent une charge annuelle correspondant à 2,5 % de la dette (contre 2,6 % en 2015).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le montant total des produits régaliens nets s’établit à 292,1 milliards € et sont en augmentation de 10,1 milliards € par rapport à l’exercice 2015. Les produits régaliens sont composés essentiellement des produits fiscaux qui s’élèvent à 304,6 milliards € et représentent 97,5 % des produits régaliens avant déduction des ressources propres du budget de l’Union européenne. Les produits fiscaux, présentés nets des remboursements et dégrèvements, enregistrent une hausse de 12,9 milliards €. Parmi les évolutions les plus importantes, on note :  la forte augmentation des produits de l’enregistrement, timbre, autres contributions et taxes indirectes qui atteint 25,6 milliards € contre 17,8 milliards € en 2015 soit une hausse de 7,8 milliards €. Cette hausse résulte de la constatation d’un supplément du produit de la taxe intérieure sur la consommation finale d’électricité (TICFE), composante du nouveau compte spécial « Transition énergétique » ;  la hausse des produits de TVA (+ 2,9 milliards €) qui atteignent 145,2 milliards € en 2016, en raison de la diminution entre les deux exercices de la TVA déductible sur les immobilisations et les autres biens et services ;  la hausse des produits d’impôt sur le revenu (+ 2,3 milliards €, soit une augmentation de + 3,3 % par rapport à 2015) qui bénéficient du dynamisme des revenus déclarés en 2015 et de la mise en application de diverses mesures fiscales ;  la hausse des produits de taxe intérieure de consommation sur les produits énergétiques (+ 1,9 milliard €, soit + 14,2 %) en raison notamment de l’ajout de la composante carbone dans la taxe intérieure de consommation, entrée en vigueur le 1er avril 2015 et à la hausse de son montant en 2016. Les amendes, prélèvements et autres pénalités s’élèvent à 7,9 milliards € et sont en baisse de 0,9 milliard  € par rapport à 2015. Le montant des produits régaliens nets est toutefois atténué par les reversements effectués au profit de l’Union européenne qui s’élèvent à 20,4 milliards € en 2016. 4. DU SOLDE BUDGÉTAIRE AU RÉSULTAT PATRIMONIAL
 
@@ -781,7 +754,6 @@ Intégrant les apports de la comptabilité en droits constatés (notamment le ra
  des opérations comptables sans impact en comptabilité budgétaire (- 23,8 milliards €), telles que les opérations d’inventaire (provisions pour risques et charges, dépréciations, amortissements, charges à payer, charges constatées d’avance, produits à recevoir, par exemple) ;  des dépenses et recettes budgétaires se traduisant par une inscription au bilan de l’État (+ 11,6 milliards €), sans impact sur le résultat patrimonial (acquisitions d’immobilisations corporelles et incorporelles, par exemple) ;  des opérations prises en compte dans les deux résultats avec un décalage de fait générateur (+ 5,7 milliards €).
 
 <!-- p. 33 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 33 -->
 
 ### 5. LES ENGAGEMENTS HORS BILAN
 
@@ -806,7 +778,6 @@ PRINCIPAUX ENGAGEMENTS HORS BILAN 2016
 Les engagements de retraite et assimilés de l’État sont composés, en majeure partie, des engagements à l’égard des fonctionnaires civils de l’État et des militaires (2 139 milliards €). Les engagements de retraite ont augmenté de 291 milliards € sur l’année 2016 par rapport à 2015 retraité (1 848 milliards €). Cette variation est liée à l’évolution du taux d’actualisation retenu (- 0,49 % en 2016 contre 0,18 % en 2015). Elle ne tient pas compte du changement de méthode de calcul. Les garanties de protection des épargnants apportées par l’État concernent l’ensemble des dépôts effectués par ces derniers sur des livrets réglementés (livret A, livret bleu, livret de développement durable, livret d’épargne populaire). La variation de ces garanties (+ 2,7 milliards €) résulte principalement de la hausse des dépôts sur les livrets A, bleus et de développement durable (+ 3,7 milliards €). La hausse des engagements au titre des subventions aux régimes sociaux et de retraite pour + 76 milliards € est liée principalement au changement du taux d’actualisation ainsi qu’au nouveau modèle d’actualisation de l’engagement retenus (de la même manière que les engagements de retraite). L’augmentation des engagements au titre de la dette garantie par l’État (+ 10 milliards €) résulte principalement de l’actualisation des encours de garanties accordés aux établissements suivants : DEXIA (+ 4,6 milliards €), l’UNEDIC (+ 3,5 milliards €), la Société de gestion du Fonds de garantie de l’accession sociale à la propriété (SGFGAS) (+ 2,9 milliards €) et le Fonds européen de stabilité financière (FESF) (+ 0,6 milliard €). Enfin, la hausse des engagements au titre de l’aide à l’accès au logement pour + 12 milliards € s’explique essentiellement par l’évolution des taux d’actualisation de référence entre 2015 et 2016.
 
 <!-- p. 35 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES 35 -->
 
 ## DISPOSITIONS DE LA LOI ORGANIQUE RELATIVE AUX LOIS DE
 
@@ -815,12 +786,10 @@ Les engagements de retraite et assimilés de l’État sont composés, en majeur
 La loi organique 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques et la loi organique 2013-906 du 11 octobre 2013 relative à la transparence de la vie publique ont modifié les dispositions de la loi organique relative aux lois de finances du 1er août 2001 en ce qu’elles concernent la loi de règlement dans ses articles 37 et 54. Articles du projet de loi : Conformément à l’article 37 modifié de la loi organique relative aux lois de finances du 1er août 2001, la loi de règlement : I A. – comprend l’article liminaire mentionné à l’article 8 de la loi organique 2012-1403 du 17 décembre 2012 précitée. I – […] arrête le montant définitif des recettes et des dépenses du budget auquel elle se rapporte, ainsi que le résultat budgétaire qui en découle : article 1er. II – […] arrête le montant définitif des ressources et des charges de trésorerie ayant concouru à la réalisation de l’équilibre financier de l’année correspondante, présenté dans un tableau de financement : article 2. III – […] approuve le compte de résultat de l’exercice, établi à partir des ressources et des charges constatées dans les conditions prévues par l’article 30. Elle affecte au bilan le résultat comptable de l’exercice et approuve le bilan après affectation ainsi que ses annexes : article 3. IV – Le cas échéant, la loi de règlement : 1° Ratifie les modifications apportées par décret d ’avance aux crédits ouverts par la dernière loi de finances afférente à cette année : sans objet cette année ; 2° Ouvre, pour chaque programme ou dotation concern é, les crédits nécessaires pour régulariser les dépassements constatés résultant de circonstances de force majeure dûment justifiées et procède à l’annulation des crédits n’ayant été ni consommés ni reportés : articles 4 (budget général), 5 (budgets annexes), 6 (comptes spéciaux - comptes à crédits) ; 3° Majore, pour chaque compte spécial concerné, le montant du découvert autorisé au niveau du découvert constaté : article 6 (comptes spéciaux non dotés de crédits – comptes à découverts) ; 4° Arrête les soldes des comptes spéciaux non repor tés sur l’exercice suivant : sans objet cette année ; 5° Apure les profits et pertes survenus sur chaque compte spécial : cf. article 6 – IV ; V – […] peut également comporter toutes dispositions relatives à l’information et au contrôle du Parlement sur la gestion des finances publiques, ainsi qu’à la comptabilité de l’État et au régime de la responsabilité pécuniaire des agents des services publics : sans objet cette année. Annexes au projet de loi : L’article 54 de la LOLF modifié établit la liste des annexes au projet de loi de règlement : 1er – Le développement des recettes du budget général et le montant des dépenses fiscales ; 2 – Des annexes explicatives, développant, par programme ou par dotation, le montant définitif des crédits ouverts et des dépenses constatées, en indiquant les écarts avec la présentation par titre des crédits ouverts, et les modifications de crédits demandées. Elles présentent également l’écart entre les estimations et les réalisations au titre des fonds de concours : développement des crédits ouverts et des dépenses constatées au budget général ; 3 – Une annexe explicative présentant les recettes et les dépenses effectives du budget de l’État selon les conventions prévues au 3° de l’article 51 et compor tant pour chaque programme, les justifications des circonstances ayant conduit à ne pas engager les dépenses correspondant aux crédits destinés à financer les dépenses visées au 5° du I de l’article 5 : recettes et dépenses du budget de l’État par section ; 4 – Les rapports annuels de performances, faisant connaître, par programme, en mettant en évidence les écarts avec les prévisions des lois de finances de l’année considérée, ainsi qu’avec les réalisations constatées dans la dernière loi de règlement : a) les objectifs, les résultats attendus et obtenus, les indicateurs et les coûts associés ; b) la justification, pour chaque titre, des mouvements de crédits et des dépenses constatées, en précisant, le cas échéant, l’origine des dépassements de crédits exceptionnellement constatés pour cause de force majeure ; c) la gestion des autorisations d’emplois, en précisant, d’une part, la répartition des emplois effectifs selon les modalités prévues au e du 5° de l’article 51, a insi que les coûts correspondants et, d’autre part, les mesures justifiant la variation du nombre des emplois présentés selon les mêmes modalités ainsi que les coûts associés à ces mesures ; d) La présentation des emplois effectivement rémunérés par les organismes bénéficiaires d'une subvention pour charges de service public prévue au II de l'article 5 ; e) Le montant des dépenses fiscales ; 5 – Des annexes explicatives développant, par programme ou par dotation, pour chaque budget annexe et chaque compte spécial, le montant définitif des recettes et des dépenses constatées, des crédits ouverts ou du découvert autorisé, ainsi que les modifications de crédits ou de découvert demandées. Ces annexes sont accompagnées du rapport annuel de performances de chacun d’entre eux, dans les conditions prévues au 4° comptes des recettes et dépenses des budgets annexes ; développement des opérations constatées aux comptes spéciaux ; 6 – Des annexes explicatives présentant les résultats de la comptabilité selon les dispositions prévues au deuxième alinéa de l’article 27 : rapports annuels de performances ; 7 – Le compte général de l’État, qui comprend la balance générale des comptes, le compte de résultat, le bilan et ses annexes, parmi lesquelles la présentation du traitement comptable des opérations mentionnées au deuxième alinéa de l’article 8, une évaluation des engagements hors bilan de l’État ainsi que la liste des contrats de partenariat et des baux emphytéotiques avec leurs montants et leurs dates d’échéance. Il est accompagné d’un rapport de présentation, qui indique notamment les changements des méthodes et des règles comptables appliqués au cours de l’exercice ; 8 – L'avis du Haut Conseil des finances publiques mentionné au I de l'article 23 de la loi organique 2012-1403 du 17 décembre 2012 précitée ; 9 – La liste des subventions versées sur proposition du Parlement au moyen de crédits ouverts dans les lois de finances afférentes à l’année concernée. Conformément à l'article 11 de la loi organique 2013-906 du 11 octobre 2013 précitée relative à la transparence de la vie publique, cette liste présente, pour chaque département, collectivité d’outre-mer et pour la Nouvelle-Calédonie : a) l’ensemble des subventions pour travaux divers d’intérêt local versées à partir de programmes relevant du ministère de l’Intérieur ; b) l’ensemble des subventions versées à des associations. Elle indique, pour chaque subvention, le nom du bénéficiaire, le montant versé, la nature du projet financé, le programme concerné et le nom du membre du Parlement, du groupe politique ou de la présidence de l’assemblée qui a proposé la subvention.
 
 <!-- p. 37 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES 37 -->
 
 # ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE
 
 <!-- p. 39 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES 39 -->
 
 ## PROJET DE LOI
 
@@ -833,7 +802,6 @@ La loi organique 2012-1403 du 17 décembre 2012 relative à la programmation et 
 Le Premier Ministre, SUR le rapport du ministre de l’action et des comptes publics, VU l’article 39 de la Constitution ; VU la loi organique n° 2001-692 du 1er août 2001 re lative aux lois de finances ; Décrète : Le présent projet de loi de règlement du budget et d’approbation des comptes de l’année 2016, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre de l’action et des comptes publics qui sera chargé d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 41 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES 41 -->
 
 ### Article liminaire Solde structurel et solde effectif de l’ensemble des administrations publiques de l’année 2016
 
@@ -856,12 +824,10 @@ Le solde structurel et le solde effectif de l’ensemble des administrations pub
 Exposé des motifs : L’article 8 de la loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques dispose que « la loi de règlement comprend un article liminaire présentant un tableau de synthèse retraçant le solde structurel et le solde effectif de l'ensemble des administrations publiques résultant de l'exécution de l'année à laquelle elle se rapporte. Le cas échéant, l'écart aux soldes prévus par la loi de finances de l'année et par la loi de programmation des finances publiques est indiqué. Il est également indiqué, dans l'exposé des motifs du projet de loi de règlement, si les hypothèses ayant permis le calcul du solde structurel sont les mêmes que celles ayant permis de le calculer pour cette même année dans le cadre de la loi de finances de l'année et dans le cadre de la loi de programmation des finances publiques. » Le présent article met en œuvre cette disposition, en comparant les soldes publics effectif, conjoncturel et structurel réalisés en 2016 au sens de la comptabilité nationale à ceux prévus par la loi n° 2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019 (ci-après « LPFP »). Le solde structurel réalisé pour 2016 est présenté sur la base de deux hypothèses de calcul permettant les comparaisons requises par la loi organique. Il est calculé d’une part sur la base de la croissance potentielle de 1,5 % retenue dans la loi de finances initiale pour 2016 (ci-après « LFI ») ; d’autre part en référence à la croissance potentielle de 1,3 % retenue dans la LPFP. Les écarts de l’exécution à la LFI et à la LPFP sont présentés en utilisant les hypothèses de croissance potentielle pour 2016 de ces deux lois respectives. En 2016, le déficit public s’est réduit de 0,2 point de PIB pour atteindre 3,4 %, après 3,6 % en 2015 (voir tableau page 10 dans l’exposé général des motifs). Cette évolution est le résultat d’un effort structurel de 0,3 point de PIB (mesuré avec la croissance potentielle de la LFI), porté essentiellement par l’évolution de la dépense publique, dont la croissance s’est établie à 1,2 % en valeur hors crédits d’impôt (0,9 % en 2015), soit moins que la progression nominale du PIB potentiel. Les mesures de réduction des prélèvements obligatoires, notamment la baisse de l’impôt sur le revenu en faveur des ménages et celles du Pacte de responsabilité et de solidarité en faveur des entreprises ont représenté 0,1 point de PIB. La diminution des dépenses de 0,4 point de PIB a compensé l’effet de ces mesures en recettes. Par ailleurs, les effets non discrétionnaires viennent améliorer l’ajustement structurel de 0,1 point de PIB : les recettes hors prélèvements obligatoires (les recettes de production, les revenus de la propriété et les autres transferts des administrations publiques), dont le poids dans le PIB décroît légèrement, pèsent sur l’ajustement structurel (0,1 point), tandis que l’élasticité élevée des recettes fiscales à l’activité contribue à l’inverse positivement pour 0,2 point. Enfin, les effets du retraitement des crédits d’impôt en comptabilité nationale contribuent à améliorer le solde structurel de 0,1 point de PIB.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Au total, l’ajustement structurel s’est établi à 0,4 point de PIB en 2016. Le solde structurel, à - 1,6 % du PIB (- 1,7 % lorsqu’il est mesuré avec l’hypothèse de croissance potentielle retenue dans la LPFP), est en ligne avec la trajectoire de la LPFP de décembre 2014. Dans le même temps, le solde conjoncturel est en légère dégradation par rapport à 2015 (- 0,2 point) car la croissance de l’activité (1,2 % en volume) a été inférieure à la croissance potentielle (1,5 % en 2016). Enfin, les mesures exceptionnelles et temporaires (one-off) ont dégradé l’ajustement nominal de 0,1 point de PIB, en raison de l’enregistrement dans cette catégorie du coût des contentieux fiscaux de masse ainsi que du changement de temporalité d’enregistrement du sixième budget rectificatif de l’Union européenne suite à une décision d’Eurostat intervenue début 2015.
 
 <!-- p. 43 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES 43 -->
 
 ### Article 1er Résultats du budget de l’année 2016
 
@@ -910,12 +876,10 @@ I – Le résultat budgétaire de l’État en 2016, hors opérations avec le Fo
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Exposé des motifs : Le I de l’article 37 de la loi organique n° 2001-69 2 du 1er août 2001 relative aux lois de finances dispose que « la loi de règlement arrête le montant définitif des recettes et des dépenses du budget auquel elle se rapporte, ainsi que le résultat budgétaire qui en découle ». Les résultats définitifs de l’exécution de la loi de finances de l’année 2016 présentés dans le présent article sont à rapprocher de l’article 57 de la loi de finances initiale « Dispositions relatives à l’équilibre des ressources et des charges ».
 
 <!-- p. 45 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES 45 -->
 
 ### Article 2 Tableau de financement de l’année 2016
 
@@ -955,7 +919,6 @@ Le tableau de financement évalue le besoin de financement de l’État et les r
 Le besoin de financement de l’État s’établit in fine à 194,1 milliards € en 2016. Il est inférieur de 4,4 milliards € à celui projeté en loi de finances initiale pour 2016 (LFI), en raison notamment d’un déficit budgétaire moins élevé que prévu. Ainsi, le déficit à financer a atteint 69,1 milliards €, soit une amélioration de 3,2 milliards € par rapport à la LFI. Les amortissements de titres d’État à moyen et long terme s’établissent à 124,9 milliards €, en baisse de 0,1 milliard € par rapport à la prévision de la LFI, en raison de l’impact de la baisse de l’inflation sur les suppléments d’indexation versés à l’échéance. Les autres besoins de financement sont de 0,1 milliard €, contre 1,2 milliard € en LFI.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Les ressources de financement comprennent en premier lieu 187,0 milliards € d’émissions de titres à moyen et long terme, nettes des rachats, dans le respect du programme d’émission prévu en LFI.
 
@@ -964,7 +927,6 @@ La poursuite de la baisse des taux à moyen-long terme, qui a entraîné en 2016
 La variation nette de l’encours de dette négociable de l’État d’une durée supérieure à un an s’établit à 62,5 milliards € sur l’année 2016, soit un niveau conforme au plafond fixé par la loi de finances initiale et maintenu inchangé dans la loi de finances rectificative du 29 décembre 2016.
 
 <!-- p. 47 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES 47 -->
 
 ### Article 3 Résultat de l’exercice 2016 Affectation au bilan et approbation du bilan et de l’annexe
 
@@ -1007,7 +969,6 @@ I. – Le compte de résultat de l’exercice 2016 est approuvé tel que présen
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p048-t133 pages=48 -->
 - **Titre** : Tableau des produits régaliens nets
@@ -1050,7 +1011,6 @@ II. – Le résultat comptable de l’exercice 2016 est affecté au bilan à la 
 3
 
 <!-- p. 49 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES 49 -->
 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
@@ -1115,7 +1075,6 @@ IV – L’annexe du compte général de l’État de l’exercice 2016 est appr
 6
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Exposé des motifs : Conformément au III de l’article 37 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, la loi de règlement approuve le compte de résultat de l’exercice établi à partir des ressources et des charges constatées dans les conditions prévues à l’article 30. Elle affecte au bilan le résultat comptable de l’exercice et approuve le bilan après affectation ainsi que l’annexe. La présentation du compte de résultat qui regroupe la totalité des charges et des produits d’un exercice comptable est scindée en trois tableaux :
 
@@ -1130,7 +1089,6 @@ Exposé des motifs : Conformément au III de l’article 37 de la loi organique 
 - le passif constitué des obligations à l’égard des tiers qui existent à la date de clôture : dettes financières, dettes non financières, provisions pour risques et charges, trésorerie passive. En outre, le tableau de la situation nette présente deux particularités. Il isole le poste « trésorerie » à l’actif et au passif et il comporte un poste « situation nette » qui ne peut pas être rapproché des capitaux propres d’une entreprise puisqu’il ne comporte ni capital initial ni équivalent de ce dernier. Le compte de résultat et le bilan font l’objet d’analyses détaillées dans le compte général de l’État annexé à la présente loi, et dans le rapport de présentation qui l’accompagne. Le compte général de l’État, défini au 7° de l’arti cle 54 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, comprend des états financiers dont les données antérieures sont retraitées des changements de méthodes comptables et de corrections d’erreurs intervenus pendant l’exercice afin d’assurer leur comparabilité. Il est soumis à une procédure de certification par la Cour des comptes.
 
 <!-- p. 51 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES 51 -->
 
 ### Article 4 Budget général – Dispositions relatives aux autorisations d’engagement et aux crédits de paiement
 
@@ -1175,7 +1133,6 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p052-t089 pages=52 -->
 | D ésignatio n des m issio ns et des pro gram m es › C ult ure | A uto risatio ns d'engagement co nso m m ées (en euro s) › 2 7 2 9 9 0 1 19 3 ,4 5 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures d'auto risatio ns d'engagem ent co m plémentaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns d'auto risatio ns d'engagem ent no n co nso m m ées et no n repo rtées › 16 9 3 5 4 12 ,8 6 |
@@ -1224,7 +1181,6 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES 53 -->
 
 <!-- tableau id=p053-t092 pages=53 -->
 | D ésignatio n des m issio ns et des pro gram m es › E ns e igne m e nt s c o la ire | A uto risatio ns d'engagement co nso m m ées (en euro s) › 6 7 7 14 8 3 1 6 6 8 ,8 8 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures d'auto risatio ns d'engagem ent co m plémentaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns d'auto risatio ns d'engagem ent no n co nso m m ées et no n repo rtées › 3 9 5 5 2 4 0 4 ,2 8 |
@@ -1273,7 +1229,6 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p054-t089 pages=54 -->
 | D ésignatio n des m issio ns et des pro gram m es › R e c he rc he e t e ns e igne m e nt s upé rie ur | A uto risatio ns d'engagement co nso m m ées (en euro s) › 2 6 3 12 6 15 4 4 9 ,0 8 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures d'auto risatio ns d'engagem ent co m plémentaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns d'auto risatio ns d'engagem ent no n co nso m m ées et no n repo rtées › 2 9 8 3 8 2 8 0 4 ,3 2 |
@@ -1324,7 +1279,6 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES 55 -->
 
 II. Le montant des dépenses relatives au budget général au titre de l’année 2016 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les crédits de paiement ouverts sont modifiés comme indiqué dans ce tableau.
 
@@ -1375,7 +1329,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 4
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p056-t089 pages=56 -->
 | Désignatio n des m issio ns et des pro gram mes › D ire c t io n de l'a c t io n du G o uv e rne m e nt | Dépenses (en euro s) › 1 2 5 5 3 3 1 9 5 1,4 7 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures de crédits co m plém entaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns de crédits no n co nso m més et no n repo rtés › 13 6 15 4 6 4 ,7 0 |
@@ -1428,7 +1381,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES 57 -->
 
 <!-- tableau id=p057-t078 pages=57 -->
 | Désignatio n des m issio ns et des pro gram m es › Im m igra t io n, a s ile e t int é gra t io n | Dépenses (en euro s) › 1 0 0 0 3 7 6 0 0 3 ,2 4 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures de crédits co m plémentaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns de crédits no n co nso m m és et no n repo rtés › 5 2 5 0 5 ,8 7 |
@@ -1480,7 +1432,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p058-t089 pages=58 -->
 | D ésignatio n des m issio ns et des pro gram mes › R e m bo urs e m e nt s e t dé grè v e m e nt s | D épenses (en euro s) › 10 3 3 2 5 6 0 2 6 6 3 ,2 1 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures de crédits co m plém entaires › 4 5 1 9 15 6 3 7 ,0 3 | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns de crédits no n co nso m més et no n repo rtés › 1 8 8 2 9 4 9 9 7 3 ,8 2 |
@@ -1516,7 +1467,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 Exposé des motifs : Les mouvements de crédits afférents à la fongibilité asymétrique sont désormais intégrés dans les mouvements de crédits de l’année (le détail de ces mouvements, ventilés entre les dépenses de personnel et les autres dépenses budgétaires de l’État, est développé dans l’annexe « Développement des crédits ouverts et des dépenses constatées au budget général » jointe à la présente loi, conformément au 2° de l’article 54 de loi organique n° 2001-692 du 1er ao ût 2001 relative aux lois de finances). Dès lors, les montants d’ouvertures et d’annulations complémentaires présentés en loi de règlement sont présentés nets des mouvements liés à la fongibilité asymétrique. Il est rappelé que ces mouvements consistent en une annulation sur le titre 2 (dépenses de personnel) et une ouverture sur les autres titres (autres dépenses). Des ouvertures de crédits complémentaires sont constatées, sur le programme « Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) », à hauteur de 451 926 185,03 € en autorisations d’engagement et de 451 915 637,03 € en crédits de paiement ainsi que sur le programme « Charge de la dette et trésorerie de l’État (crédits évaluatifs)» de la mission « Engagements financiers de l’État » pour 17 109,68 € en autorisations d’engagement et en crédits de paiement. La présente loi contient des données relatives aux autorisations d'engagement et aux crédits de paiement consommés durant l'année qui peuvent différer à la marge avec celles contenues dans les rapports annuels de performances. Ces derniers, en raison du temps nécessaire à leur confection, se basent en effet sur des données d’exécution qui peuvent encore varier très faiblement en raison des derniers travaux techniques de bascule des engagements.
 
 <!-- p. 59 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES 59 -->
 
 ### Article 5 Budgets annexes – Dispositions relatives aux autorisations d’engagement et aux crédits de paiement
 
@@ -1557,7 +1507,6 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2016 sont
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 Exposé des motifs : L’origine des ouvertures complémentaires par programme est détaillée ci-dessous. En ce qui concerne les budgets annexes et conformément au 5° de l’article 54 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de f inances, « le montant définitif des recettes et des dépenses constatées, des crédits ouverts, ainsi que les modifications de crédits demandés » font l’objet de l’annexe explicative jointe à la présente loi.
 
@@ -1574,7 +1523,6 @@ Exposé des motifs : L’origine des ouvertures complémentaires par programme e
 Les ouvertures et annulations de crédits complémentaires liées à la fongibilité entre titres ne sont pas présentées dans le présent article. Ces mouvements apparaissent dans les comptes des budgets annexes développés dans l’annexe « Comptes des recettes et des dépenses des budgets annexes ».
 
 <!-- p. 61 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES 61 -->
 
 ### Article 6 Comptes spéciaux – Dispositions relatives aux autorisations d’engagement, aux crédits de paiement et aux découverts autorisés.
 
@@ -1620,7 +1568,6 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 2
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p062-t089 pages=62 -->
 | D ésignatio n des co m ptes spéciaux › P e ns io ns | A uto risatio ns d'engagem ent co nso m m ées (en euro s) › 5 7 0 2 6 7 6 0 4 5 5 ,2 8 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures d'auto risatio ns d'engagem ent co m plém entaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns d'auto risatio ns d'engagem ent no n co nso m m ées et no n repo rtées › 15 4 7 7 5 3 7 ,7 2 |
@@ -1665,7 +1612,6 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES 63 -->
 
 II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2016, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
@@ -1705,7 +1651,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2016, p
 4
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p064-t089 pages=64 -->
 | D ésignatio n des co m ptes spéciaux › P e ns io ns | Opératio ns de l'année (en euro s) › D épenses › 5 7 0 2 6 7 6 0 4 5 5 ,2 8 | Opératio ns de l'année (en euro s) › R ecettes › 5 7 7 8 9 2 3 3 7 5 6 ,4 2 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures de crédits co m plém entaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns de crédits no n co nso m més et no n repo rtés › 15 4 7 7 5 3 7 ,7 2 |
@@ -1740,7 +1685,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2016, p
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES 65 -->
 
 <!-- tableau id=p065-t088 pages=65 -->
 | D ésignatio n des co m ptes spéciaux › P rê t s à de s Ét a ts é t ra nge rs › - P rêts à des États étrangers en vue de faciliter la vente de biens et de services co nco urant au dévelo ppem ent du co m m erce extérieur de la France - P rêts à des États étrangers po ur co nso lidatio n de dettes envers la France - P rêts à l'A gence française de dévelo ppem ent en vue de favo riser le dévelo ppem ent éco no m ique et so cial dans des États étrangers - P rêts aux Etats m em bres de l'Unio n euro péenne do nt la m o nnaie est l'euro › P rê t s e t a v a nc e s à de s pa rt ic ulie rs o u à de s o rga nis m e s priv é s | Opératio ns de l'année (en euro s) › D épenses › 7 4 4 7 8 3 0 3 9 ,9 1 › 191 067 330,99 553 715 708,92 › 2 7 1 0 3 2 4 16 ,0 0 | Opératio ns de l'année (en euro s) › R ecettes › 3 0 5 7 5 0 1 8 3 4 ,5 4 › 4 1 7 8 4 19 0 ,9 0 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures de crédits co m plém entaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns de crédits no n co nso m m és et no n repo rtés › 4 6 7 2 6 9 6 0 ,0 9 › 45 212 669,01 1 514 291,08 › 4 0 6 7 5 8 4 ,0 0 |
@@ -1774,7 +1718,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2016, p
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 -->
 
 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2017 sont arrêtés, à la date du 31 décembre 2016, aux sommes ci-après :
 
@@ -1799,7 +1742,6 @@ IV. Les soldes arrêtés au III sont reportés à la gestion 2017 à l’excepti
 - d’un solde créditeur global de 2 954 900 635,82 € concernant les comptes d’opérations monétaires suivants : « Émission des monnaies métalliques » (2 954 020 328,19 €) et « Pertes et bénéfices de change » (880 307,63 €).
 
 <!-- p. 67 -->
-<!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 67 -->
 
 <!-- tableau id=p067-t150 pages=67 -->
 - **Titre** : ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES Exposé des motifs : Le découvert complémentaire demandé est détaillé comme suit :
@@ -1824,7 +1766,6 @@ Pour la première fois, le solde créditeur de 2 954 020 328,19 € concernant l
 Le solde créditeur de 880 307,63 € concernant le compte d’opérations monétaires « Pertes et bénéfices de change » n’est pas repris en balance d’entrée 2017. Il est soldé au 31 décembre de chaque année en application de l’article 20 de la loi n° 49-310 du 8 mars 1949 relative aux comptes spéciaux du Trésor. Par ailleurs, en ce qui concerne les comptes spéciaux et conformément au 5° de l’article 54 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, « le montant définitif des recettes et des dépenses constatées, des crédits ouverts, ainsi que les modifications de crédits demandés » font l’objet de l’annexe explicative jointe à la présente loi.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 -->
 
 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES
 

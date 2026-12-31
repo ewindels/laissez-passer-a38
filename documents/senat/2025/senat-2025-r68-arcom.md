@@ -45,7 +45,6 @@ Sénateur
 (1) Cette commission est composée de : M. Claude Raynal, président ; M. Jean-François Husson, rapporteur général ; MM. Bruno Belin, Christian Bilhac, Jean-Baptiste Blanc, Michel Canévet, Emmanuel Capus, Thierry Cozic, Thomas Dossus, Albéric de Montgolfier, Didier Rambaud, Stéphane Sautarel, Pascal Savoldelli, vice-présidents ; Mmes Marie-Carole Ciuntu, Frédérique Espagnac, MM. Marc Laménie, Hervé Maurey, secrétaires ; MM. Pierre Barros, Arnaud Bazin, Grégory Blanc, Mmes Florence Blatrix Contat, Isabelle Briquet, M. Vincent Capo-Canellas, Mme Marie-Claire Carrère-Gée, MM. Raphaël Daubet, Vincent Delahaye, Bernard Delcros, Vincent Éblé, Rémi Féraud, Stéphane Fouassin, Mme Nathalie Goulet, MM. Jean-Raymond Hugonet, Éric Jeansannetas, Christian Klinger, Mme Christine Lavarde, MM. Antoine Lefèvre, Dominique de Legge, Victorin Lurel, Jean-Marie Mizzon, Claude Nougein, Olivier Paccaud, Mme Vanina Paoli-Gagin, MM. Georges Patient, Jean-François Rapin, Mme Ghislaine Senée, MM. Laurent Somon, Christopher Szczurek, Mme Sylvie Vermeillet, M. Jean Pierre Vogel.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -72,7 +71,6 @@ Sénateur
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - III. UN EXERCICE DES MISSIONS QUI DOIT ÉVOLUER POUR MIEUX ACCOMPAGNER LES ACTEURS FACE AUX BOULEVERSEMENTS ÉCONOMIQUES ET TECHNOLOGIQUES — p. 70
@@ -92,7 +90,6 @@ Sénateur
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # L’ESSENTIEL
 
@@ -111,7 +108,6 @@ Afin de remplir de manière efficace ces nouvelles missions, l’Arcom s’est a
 Par ailleurs, la loi du 25 octobre 2021 a mis en place deux nouveaux dispositifs pour permettre à l’Arcom de lutter directement contre les services qui organisent le piratage d’œuvres culturelles et de contenus sportifs. L’Arcom peut désormais intervenir, à l’issue d’une première décision du juge, pour empêcher l’accès aux services qui la contournent, quelle que soit la technologie utilisée.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 B. UNE RATIONALISATION DE LA GESTION BUDGÉTAIRE ET HUMAINE À POURSUIVRE, DANS UN CONTEXTE DE CROISSANCE DE L’ACTIVITÉ QUI SOULÈVE UN RISQUE DE DISPERSION ET DE TENSION SUR LES MOYENS
 
@@ -126,7 +122,6 @@ Hors opérations exceptionnelles, sur la période 2022-2024, les recettes de l�
 Le classement des dépenses par destination fait apparaître une part importante des dépenses consacrées aux fonctions de pilotage et de support, représentant un tiers du budget (16,5 millions d’euros en 2025) et un sixième des effectifs de l’Autorité (64,0 ETPT en 2024). Première en effectifs (103,8 ETPT en 2024), la destination relative à l’autorisation et au conventionnement des opérateurs audiovisuels constitue la deuxième plus importante en montant (14,4 millions d’euros en 2025).
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 ## Décomposition des dépenses de l’Arcom par destination budgétaire
 
@@ -155,7 +150,6 @@ Le classement des dépenses par destination fait apparaître une part importante
 Le résultat patrimonial affiche un déficit pour les exercices 2022, 2023 et 2024, respectivement de 1,7 million d’euros, 0,8 million d’euros et 2,5 millions d’euros. Sur la période 2022-2024, le déficit cumulé atteint ainsi 5 millions d’euros. Ces montants s’expliquent notamment par les opérations immobilières exceptionnelles réalisées en 2022 et en 2024. En excluant les opérations n’ayant pas d’impact sur la trésorerie ainsi que les opérations exceptionnelles, le résultat budgétaire de l’Autorité affiche un déficit de - 55 000 euros en 2022, mais un excédent de + 263 000 euros en 2023 et de + 461 000 euros en 2024, soit un solde cumulé positif de + 0,7 million d’euros.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 ## 2. Une gestion des ressources humaines marquée par une croissance soutenue et une rotation élevée des effectifs, majoritairement composés d’agents contractuels
 
@@ -174,7 +168,6 @@ L’Arcom a vu ses missions substantiellement étoffées ces dernières années,
 Ainsi, l’Arcom a continué d’exercer les attributions historiques de l’Hadopi et du CSA, dont l’ampleur et la sensibilité n’ont pas diminué. Cependant, l’Autorité s’est également engagée dans la mise en œuvre de ses
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 ## nouvelles missions relatives à la régulation de la communication numérique.
 
@@ -193,7 +186,6 @@ La création de l’Arcom s’est notamment traduite par une compétence unifié
 Par ailleurs, les relations avec les autres autorités et administrations intervenant dans des domaines connexes, telles que l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (Arcep), l’Autorité de la concurrence, la Commission nationale de l’informatique et des libertés (CNIL) ou encore la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF), se distinguent par une coopération fluide.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 ## 2. La multiplication des missions exercées par l’autorité crée un risque de dispersion de ses moyens, au détriment de sa mission centrale de lutte contre le piratage
 
@@ -210,7 +202,6 @@ Selon le bilan 2024 de l’Arcom sur la lutte contre le piratage, le manque à g
 Source : Arcom, bilan 2024 sur la lutte contre le piratage. Données de l’Arcom et du Centre national du cinéma, analyse et estimations du cabinet PMP Strategy
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 ## III. UN EXERCICE DES MISSIONS QUI DOIT ÉVOLUER POUR MIEUX ACCOMPAGNER LES ACTEURS FACE AUX BOULEVERSEMENTS ÉCONOMIQUES ET TECHNOLOGIQUES
 
@@ -227,7 +218,6 @@ Les nouvelles modalités de saisine par voie électronique ont entraîné une au
 Par une décision du 13 février 2024, le Conseil d’État a retenu une interprétation renouvelée et élargie du pluralisme, exigeant de prendre en compte, pour les éditeurs de services, l’ensemble de leur programmation et l’ensemble des participants aux programmes diffusés. À la suite de cette décision, l’Autorité a retenu trois critères pour contrôler l’absence de déséquilibre manifeste et durable : la variété des sujets ou thématiques abordés à l’antenne ; la diversité des intervenants dans les programmes ; l’expression d’une pluralité de points de vue dans l’évocation des sujets abordés à l’antenne. Le rapporteur considère que ces nouvelles modalités de contrôle présentent une complexité certaine en matière d’application. De fait, le risque existe d’une augmentation supplémentaire du nombre de saisines, impliquant une mobilisation accrue pour les services de l’Arcom comme pour les éditeurs audiovisuels, avec un intérêt limité pour le public qui peut aujourd’hui librement choisir parmi une large gamme de chaînes selon ses affinités.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 ## « La France se trouve (…) placée dans une position singulière, avec une réglementation particulièrement contraignante et sans équivalent dans le monde » (Roch-Olivier Maistre)1
 
@@ -242,7 +232,6 @@ Face à la concurrence des offres délinéarisées et des plateformes internatio
 [^1]: 1 Roch-Olivier Maistre, « Médias audiovisuels et numérique : pour une nouvelle donne », octobre 2025, Haut-commissariat à la Stratégie et au Plan, La Collection du Plan, n° 7.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 # LISTE DES RECOMMANDATIONS
 
@@ -265,7 +254,6 @@ Recommandation n° 7. Assurer la publication exhaustive, dans le rapport annuel 
 Recommandation n° 8. Positionner davantage l’Arcom comme accompagnateur et conseil des acteurs régulés, notamment au regard des enjeux associés à leur niveau d’activité et d’emplois (Arcom).
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 ## I. UNE FUSION RÉUSSIE DU POINT DE VUE DE LA CONTINUITÉ DES
 
@@ -294,7 +282,6 @@ Selon les termes de Roch-Olivier Maistre, alors président du CSA, « il s’agi
 [^1]: 1 Rapport n° 4245 de Mmes Aurore Bergé et Sophie Mette au nom de la commission des affaires culturelles et de l’éducation de l’Assemblée nationale, juin 2021. 2 Audition du 13 avril 2021 devant la commission de la culture, de l’éducation et de la communication du Sénat.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Un paysage audiovisuel et numérique en transformation profonde
 
@@ -315,7 +302,6 @@ Le 5 décembre 2019, le ministre de la Culture, Franck Riester, présente en Con
 [^1]: 1 Selon l’expression de Giuliano da Empoli, Les Ingénieurs du chaos, 2019.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 ## de la Culture, une convention instaurant une mission de préfiguration de la fusion des deux autorités.
 
@@ -334,7 +320,6 @@ Afin de remplir de manière efficace ces nouvelles missions, l’Arcom s’est a
 [^1]: 1 Par 49 voix « pour » et 4 « contre ». 2 Réponses de l’Arcom au questionnaire général du rapporteur. 3 Notamment les réseaux sociaux et des plateformes de partage de vidéo comme YouTube. 4 Tels que Netflix, Amazon Prime Video ou encore Disney+.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 En parallèle, l’organigramme a été refondu, en créant une direction des plateformes en ligne pour gérer les nouvelles compétences liées en particulier au règlement européen sur les services numériques (RSN)1 et une direction de la création pour, d’une part, contrôler le respect des obligations des acteurs audiovisuels (en particulier les services de vidéo à la demande par abonnement) en matière de financement de la production et, d’autre part, exercer l’ensemble des missions de lutte contre le piratage. Le champ d’action des seize délégations territoriales de l’autorité a par ailleurs été élargi à l’éducation aux médias et à l’information.
 
@@ -353,7 +338,6 @@ Les directions métiers couvrent à la fois les différents types d’acteurs so
 [^1]: 1 Digital Services Act (DSA) en anglais.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 ## diffusion des chansons et de l’exposition de la musique par les services de radio publics et privés ;
 
@@ -368,14 +352,12 @@ En plus d’une direction administrative, financière et des systèmes d’infor
 - la direction des affaires européennes et internationales a pour missions de proposer et de mettre en œuvre les actions européennes et internationales de l’Arcom. Elle assure notamment la participation de l’Arcom aux réseaux de régulateurs dont elle est membre, définit les positions et la stratégie d’influence de l’Arcom auprès de l’Union européenne, pilote les dossiers relatifs aux chaînes extra-européennes et au suivi de l'audiovisuel extérieur de la France.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Organigramme de l’Arcom
 
 Source : Arcom, rapport d’activité 2024
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Depuis 2022, les missions de l’Arcom ont connu de nombreuses évolutions, résultant d’une succession accélérée d’initiatives aux niveaux national et européen.
 
@@ -392,7 +374,6 @@ Enfin, les procédures de contrôle des obligations ont été renforcées en fac
 [^1]: 1 Réponses de l’Arcom au questionnaire général du rapporteur.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Un autre développement majeur des missions de l’Arcom par rapport à celles, préexistantes, du CSA, résulte de la révision en 2018 de la directive Services de médias audiovisuels (SMA)1, dont la transposition a permis d’étendre aux plateformes Netflix, Amazon Prime Vidéo et autres Disney + les obligations de financement et d’exposition de la création européenne et francophone, sous le contrôle de l’Arcom, réduisant ainsi les asymétries réglementaires dont pouvaient souffrir les acteurs nationaux, tout en assurant au tissu productif français un volume de commande croissant.
 
@@ -403,7 +384,6 @@ La loi du 21 mai 2024 visant à sécuriser et à réguler l’espace numérique 
 [^1]: 1 Directive (UE) 2018/1808 du Parlement européen et du Conseil du 14 novembre 2018 modifiant la directive 2010/13/UE visant à la coordination de certaines dispositions législatives, réglementaires et administratives des États membres relatives à la fourniture de services de médias audiovisuels (directive « Services de médias audiovisuels »), compte tenu de l'évolution des réalités du marché. 2 Par exemple BeReal, Doctolib, Deezer, Meetic ou Leboncoin. 3 e-Enfance (protection des mineurs), ALPA (prévention et lutte contre la piraterie audiovisuelle), IFAW (préservation des espèces sauvages et lutte contre la cybercriminalité liée à ces espèces), INDECOSA-CGT (information et défense des consommateurs salariés), Point de contact (lutte contre les cyberviolences et protection des victimes dans l'espace numérique), Addictions France (prévention, formation, soin et réduction des risques des addictions et leurs conséquences), Crif et LICRA (lutte contre l'antisémitisme et le racisme).
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 En dernier lieu, s’agissant de la prise en compte de l’évolution des pratiques de piratage, la loi relative à la régulation et à la protection de l’accès aux œuvres culturelles à l’ère numérique qui a porté création de l’Arcom a par ailleurs significativement renforcé les compétences de l’autorité publique en matière de lutte contre le piratage. Deux nouveaux dispositifs ont été mis en place pour permettre à l’Autorité de lutter directement contre les services qui organisent le piratage d’œuvres culturelles et de contenus sportifs1. L’Arcom peut désormais intervenir, à l’issue d’une première décision du juge en matière de lutte contre le piratage culturel ou sportif, pour empêcher l’accès aux services qui la contournent, quelle que soit la technologie utilisée.
 
@@ -428,7 +408,6 @@ Selon l’expression de l’un des principaux acteurs audiovisuels français, au
 [^1]: 1 Article L. 331-27 du code de la propriété intellectuelle et article L. 333-10 du code du sport.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 B. UNE RATIONALISATION DE LA GESTION BUDGÉTAIRE ET HUMAINE
 
@@ -449,7 +428,6 @@ Le résultat patrimonial (différence entre les produits et les charges) de l’
 [^1]: 1 Projet annuel de performances 2025 de la mission « Direction de l’action du Gouvernement ». 2 Article 147 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025. 3 Lesquelles disposent respectivement, pour 2025, d’un plafond d’emplois de 545 ETPT et de 452 ETPT. 4 Réponses de l’Arcom au questionnaire général du rapporteur.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 a) Des produits constitués pour la quasi intégralité par la subvention
 
@@ -474,7 +452,6 @@ Postérieurement à l’adoption de la LFI 2023, la subvention de l’Arcom a fa
 En LFI 2024, la subvention était en hausse de plus de 4 % par rapport à la subvention attribuée en LFI 2023, soit un montant de 50,9 millions d’euros. L’augmentation était notamment liée à une nouvelle progression du plafond d’emplois de 10 ETP accordée dans la continuité des 15 ETP obtenus en 2023. La hausse de la subvention devait aussi permettre de compenser partiellement l’impact sur la masse salariale de l’augmentation du point d’indice de la fonction publique intervenue au 1er juillet 2022 et au 1er juillet 2023.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Toutefois, une annulation de crédits de 1,6 million d’euros a ensuite été appliquée sur la subvention de l’Arcom1. Enfin, une subvention exceptionnelle de 2 millions d’euros a été accordée pour faire face à une partie de coûts de l’opération de déménagement de son siège dans le 12ème arrondissement de Paris.
 
@@ -495,7 +472,6 @@ C’est dans ce contexte que le Parlement a accordé à l’Arcom, en LFI 2023, 
 [^1]: 1 Conséquence directe du décret n° 2024-124 du 21 février 2024 portant annulation de 10 milliards d’euros sur le budget de l’État. 2 Réponses de l’Arcom au questionnaire général du rapporteur.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 D’après l’Arcom, les recrutements de « profils experts (en matière de traitement de la donnée de masse, de connaissance des algorithmes et des modalités de fonctionnement techniques des plateformes, notamment) »1 expliquent l’augmentation des dépenses de personnel (salaires et charges, taxe sur les salaires, dépenses d’action sociale).
 
@@ -510,7 +486,6 @@ Enfin, l’Arcom indique « veille[r] à l’optimisation de son organisation et
 [^2]: 2 Ibid.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Détail des dépenses de l’Arcom en prévision et en exécution sur la période 2022-2025
 
@@ -519,7 +494,6 @@ Détail des dépenses de l’Arcom en prévision et en exécution sur la périod
 Source : réponses de l’Arcom au questionnaire général du rapporteur
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Décomposition des dépenses de fonctionnement de l’Arcom en exécution
 
@@ -538,7 +512,6 @@ En outre, les dépenses de maintenance informatique se maintiennent à un niveau
 S’agissant des dépenses d’études, elles sont en progression, de 2,33 millions d’euros en 2022 à 2,75 millions d’euros en 2024, en lien avec les nouvelles missions confiées à l’Arcom, notamment pour intervenir auprès des plateformes, réseaux sociaux et sites de partages de vidéos ou auprès de nouveaux ayants droit.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Enfin, les dépenses relatives aux ressources humaines, composées essentiellement des dépenses de formation et des prestations extérieures1, diminuent facialement de 680 000 euros entre 2022 et 2024. En effet, depuis 2023, les dépenses relatives au remboursement des rémunérations des personnels mis à la disposition des Arcom locales (assistants) par le ministère de l’intérieur fait l’objet d’une provision (dépenses non décaissables) et non plus d’une charge. Si on déduit cette dépense des charges 2022, les dépenses liées aux ressources humaines progressent de plus de 6 %.
 
@@ -557,7 +530,6 @@ Dès sa création, l’Arcom s’est dotée d’un cadre de présentation de ses
 [^1]: 1 Telles que les abonnements aux plateformes de recrutement ou les indemnités des stagiaires. 2 Arcom, rapport annuel 2024.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Décomposition des dépenses de l’Arcom par destination budgétaire
 
@@ -584,7 +556,6 @@ Décomposition des dépenses de l’Arcom par destination budgétaire
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Décomposition des effectifs de l’Arcom par destination budgétaire en 2024
 
@@ -599,7 +570,6 @@ Les dépenses rattachées à la direction de la télévision et de la vidéo à 
 En 2023, la hausse observée pour cette destination provient principalement des dépenses de personnel, affectées par les mesures dites de fonction publique, en faveur de la rémunération des agents, notamment la hausse de la valeur du point de la fonction publique. En 2024, la baisse provient principalement des dépenses de fonctionnement et d’investissement, les dépenses de personnel étant proches du niveau atteint en 2023. La baisse constatée sur les dépenses de fonctionnement concerne principalement les travaux de planification des fréquences notamment dans le cadre des opérations de lancement du DAB+ pour la DRAN.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 La destination « Protéger les publics, le pluralisme et la cohésion sociale » (6,65 millions d’euros en 2025 et 69,48 ETPT en 2024) rassemble les missions de contrôle des obligations qualitatives des éditeurs1 et les missions relatives à la lutte contre les contenus illicites ou préjudiciables sur les plateformes en ligne2.
 
@@ -614,7 +584,6 @@ Cette destination est constituée à titre principal par les dépenses rattaché
 [^1]: 1 Pluralisme, déontologie, obligations sociétales, protection des publics, éducation aux médias et sensibilisation, notamment. 2 Manipulation de l’information, les contenus haineux, accès des mineurs aux sites pornographiques.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 internationale ainsi que les activités d’information et de communication, en particulier vers le grand public. Les dépenses qui lui sont rattachées sont celles de la direction des affaires européennes et internationales (DAEI), de la direction des études, de l’économie et de la prospective (DEEP) et de la direction de la communication (DIRCOM).
 
@@ -629,7 +598,6 @@ Le niveau de dépenses de fonctionnement atteint en 2024 est lié à l’opérat
 [^1]: 1 La présidence et le collège, la direction générale et la direction juridique étant amenés à travailler sur des dossiers relevant des cinq destinations budgétaires précitées, les dépenses qui leur sont rattachées, consistant essentiellement en de la masse salariale, sont ventilées sur chacune des destinations.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 S’agissant des conséquences budgétaires du rapprochement entre le CSA et l’Hadopi, l’Arcom indique que la fusion « a avant tout permis de générer des synergies entre les équipes en mutualisant des expertises (par exemple sur les technologies et les protocoles réseaux), en particulier au regard des nouvelles missions assignées par la loi à l’Arcom (régulation des plateformes en ligne, nouvelles modalités de lutte contre le piratage) »1.
 
@@ -656,7 +624,6 @@ Pour 2024, l’opération de déménagement du siège de l’Arcom dans un nouve
 [^4]: 4 Ibid.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 ## complémentaire de l’État de 2 millions d’euros, permettant de compléter les prélèvements de réserves.
 
@@ -704,7 +671,6 @@ Par ailleurs, l’analyse de la gestion budgétaire et comptable de l’Arcom pe
 En excluant les opérations n’ayant pas d’impact sur la trésorerie ainsi que les opérations exceptionnelles, le résultat budgétaire de l’Autorité affiche un déficit de - 55 000 euros en 2022, mais un excédent de + 263 000 euros en 2023 et de + 461 000 euros en 2024, soit un solde cumulé positif de + 0,7 million d’euros.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Décomposition du budget de l’Arcom en exécution, hors opérations n’ayant pas d’impact sur la trésorerie et opérations exceptionnelles, sur la période 2022-2024
 
@@ -734,7 +700,6 @@ Recommandation n° 1. Définir une trajectoire de retour à l’équilibre du bu
 [^1]: 1 Réponses de l’Arcom au questionnaire complémentaire du rapporteur. 2 Par ailleurs, l’Arcom s’est vu notifier le 13 août 2025 le niveau de subvention prévisionnelle inscrit au projet de loi de finances pour 2026 et pour les exercices 2027 et 2028, en baisse d’environ 2 millions d’euros par an par rapport à la trajectoire initiale.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 Évolution du budget de l’Arcom en prévision et en exécution sur la période 2022-2025
 
@@ -743,7 +708,6 @@ Recommandation n° 1. Définir une trajectoire de retour à l’équilibre du bu
 Source : réponses de l’Arcom au questionnaire général du rapporteur
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 ## 2. Une gestion des ressources humaines marquée par une croissance soutenue et une rotation élevée des effectifs, majoritairement composés d’agents contractuels
 
@@ -762,7 +726,6 @@ Comme le précisent les services de l’Arcom, l’Autorité ne dispose pas de c
 De fait, la possibilité d’employer des personnels non titulaires permet de recruter des profils aux compétences diverses et parfois spécifiques, rares sur le marché du travail et a fortiori dans la fonction publique, comme certains domaines de l’ingénierie (fréquenciers, data scientists). Au plan pratique, cette faculté peut favoriser le recrutement d’apprentis au terme de leur alternance, sans que ceux-ci aient à passer de concours.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Par ailleurs, le fait que les services de l’Arcom soient constitués d’agents contractuels facilite la mobilité du personnel, notamment vers le secteur privé. D’après l’Autorité, « les collaborateurs ayant un projet d’évolution professionnelle ne se limitant pas à la sphère publique bénéficient d’une certaine latitude pour poursuivre leur carrière à l’extérieur »1. Sans la possibilité de recruter des agents contractuels, l’Arcom considère qu’elle se « priverait de ces profils précieux »2.
 
@@ -779,7 +742,6 @@ Pour répondre à ces difficultés, l’Arcom a harmonisé ses cadres de gestion
 [^2]: 2 Ibid. 3 Loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique. 4 Réponses de l’Arcom au questionnaire complémentaire du rapporteur. 5 Réponses de la CFDT-Arcom au questionnaire du rapporteur. 6 Réponses de la CFDT-Arcom au questionnaire du rapporteur.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 ## 3. Un développement continu des missions de l’Arcom, générateur de tensions sur les ressources budgétaires et humaines
 
@@ -798,7 +760,6 @@ En 2023, l’Arcom a obtenu un relèvement de son plafond d’emploi de 15 ETPT,
 L’Autorité souligne que « l’augmentation totale du plafond d’emplois obtenue par l’Arcom depuis 2022, soit 28 ETPT, peut être rapprochée de l’enveloppe de 70 emplois octroyée au régulateur allemand, la
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Bundesnetzagentur (bNetzA), pour l’exercice de ses nouvelles missions relatives au RSN »1.
 
@@ -819,7 +780,6 @@ En dehors de son implantation parisienne, l’Arcom ne réalise pas ou ne progra
 [^1]: 1 Réponses de l’Arcom au questionnaire général du rapporteur. 2 Réponses de la CFDT-Arcom au questionnaire du rapporteur.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 Les équipes de l’Arcom ont intégré les nouveaux locaux du bâtiment DAUM’N en janvier 2025. Alors que ses effectifs ont cru de respectivement 15 et 10 ETP en 2023 et en 2024, l’Arcom a souhaité modifier l’organisation interne de ses espaces de travail en réduisant drastiquement le nombre de bureaux individuels, en limitant le cloisonnement et en proposant des espaces de travail plus ouverts avec des positions de travail plus nombreuses pour tenir compte de l’impact du télétravail.
 
@@ -832,7 +792,6 @@ Concernant le DAUM’N, le bail prévoit une franchise de loyer de 23 mois sur l
 La franchise de la première période triennale, soit 9 mois de loyer, sera intégralement appliquée sur la seule année 2025, les négociations avec le bailleur n’ayant pas permis un lissage sur les trois premières années avec trois mois par an. Si la franchise de la première période triennale avait été lissée sur les 3 ans du bail, le loyer économique annuel avec application de la franchise de 9,8 mois en 2025 serait de 105 euros hors taxe par mètre carré (contre 425 euros hors taxe par mètre carré hors application de la franchise).
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 <!-- tableau id=p044-t150 pages=44 -->
 - **Titre** : Analyse comparée des loyers dus au titre de la Tour Mirabeau et au titre du bâtiment DAUM’N concernant les surfaces de bureaux
@@ -854,7 +813,6 @@ En termes de comparaison entre le loyer de bureaux de la tour Mirabeau et loyer 
 Quant aux charges pour l’année 2025, elles sont évaluées à hauteur de 800 000 euros hors taxes pour la première année d’exploitation de l’immeuble, au vu des éléments fournis par le propriétaire. La provision pour charges relative à la tour Mirabeau s’élevait à environ 1 000 000 euros hors taxe en 2024. Ainsi, l’économie de charges associée au site DAUM’N
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 ## représente un gain annuel prévisionnel de 200 000 euros hors taxe, et 240 000 euros toutes taxes comprises.
 
@@ -873,7 +831,6 @@ Enfin, compte tenu des enjeux financiers et fiscaux associés à la lutte contre
 [^1]: 1 Réponses de la CFDT-Arcom au questionnaire du rapporteur. 2 Arcom, L’essentiel – Bilan de la lutte contre le piratage, novembre 2024.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 12 % du marché audiovisuel légal, évalué à 11,8 milliards d’euros. Ce manque à gagner dû au piratage se décompose entre :
 
@@ -896,7 +853,6 @@ De fait, les consommations et transactions légales qui n’ont pas eu cours gé
 Au regard des enjeux économiques associés, le rapporteur appelle l’Arcom à redoubler d’efforts sur cette problématique, en cohérence avec la récente proposition de loi portée par le président de la commission de la culture, de l’éducation, de la communication et du sport du Sénat,
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 M. Laurent Lafon, et adoptée en première lecture par le Sénat le 10 juin 20251, qui devrait permettre une automatisation du traitement sur le modèle italien.
 
@@ -929,7 +885,6 @@ Source : commission des finances, d’après les réponses de l’Arcom aux ques
 [^1]: 1 Proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, relative à l’organisation, à la gestion et au financement du sport professionnel, n° 1560, déposée à l’Assemblée nationale le mercredi 11 juin 2025.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 ## II. UNE AUTORITÉ DOTÉE DE POUVOIRS TRÈS IMPORTANTS, DONT
 
@@ -952,7 +907,6 @@ depuis 2018 : un cas d’école d’inflation législative
 - La loi n° 2020-766 du 24 juin 2020 visant à lutter contre les contenus haineux crée un observatoire de la haine en ligne, placé auprès du CSA et chargé du suivi et de l’analyse de l’évolution des contenus haineux, en lien avec les opérateurs, associations et chercheurs.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 - La loi n° 2020-936 du 30 juillet 2020 visant à protéger les victimes de violences conjugales a confié au président du CSA la compétence pour intervenir à l’égard des éditeurs de services de communication au public en ligne permettant à des mineurs d’avoir accès à un contenu pornographique en violation de l’article 227-24 du code pénal. Selon l’article 23 de cette loi, l’intervention du président du CSA à l’égard de l’éditeur consiste en une mise en demeure lui enjoignant de prendre toute mesure de nature à empêcher l'accès des mineurs au contenu incriminé. L’éditeur dispose alors de quinze jours pour présenter ses observations. À l'expiration de ce délai, si le contenu de ces sites reste accessible aux mineurs, le président du CSA peut, selon la procédure accélérée au fond, saisir le président du tribunal judiciaire de Paris aux fins d'ordonner, d’une part, que les fournisseurs d’accès à internet mettent fin à l'accès de ces sites et, d’autre part, que toute mesure soit prise afin de faire cesser leur référencement par les moteurs de recherche et annuaires.
 
@@ -967,7 +921,6 @@ depuis 2018 : un cas d’école d’inflation législative
 - La loi n° 2021-1109 du 24 août 2021 confortant le respect des principes de la République a confié au CSA la supervision des mesures mises en place par les principaux opérateurs de plateformes en ligne pour contribuer à la lutte contre la diffusion de contenus haineux sur leurs services. Elle a par ailleurs prévu que la personnalité qualifiée pour recevoir transmission de toutes les injonctions de blocage soit choisie au sein du Collège de l’Arcom.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 - La loi n° 2021-1382 du 25 octobre 2021 relative à la régulation et à la protection de l'accès aux œuvres culturelles à l'ère numérique a consacré notamment le rapprochement entre le CSA et l’Hadopi pour donner naissance le 1er janvier 2022 à l’Arcom.
 
@@ -982,7 +935,6 @@ depuis 2018 : un cas d’école d’inflation législative
 - Le règlement (UE) 2024/1083 du Parlement et du Conseil du 11 avril 2024 établissant un cadre commun pour les services de médias dans le marché intérieur et modifiant la directive 2010/13/UE (règlement européen sur la liberté des médias) a introduit des dispositions et principes généraux sur la responsabilité éditoriale, les mesures règlementaires, les concentrations, la mesure d’audience ainsi que sur le traitement des médias qui doit être assuré par les plateformes en ligne.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 - La loi n° 2024-449 du 21 mai 2024 visant à sécuriser et à réguler l'espace numérique a adapté en droit national le règlement européen sur les services numériques (RSN) et désigné l’Arcom en qualité d’autorité chargée de coordonner pour la France la régulation des plateformes en ligne, notamment en matière de lutte contre les contenus illicites et préjudiciables. La loi a également renforcé les compétences du régulateur en matière de protection des mineurs en lui confiant le soin d'établir un référentiel fixant les exigences techniques minimales auxquelles devront se conformer les systèmes de vérification d’âge des sites pornographiques, sous peine de sanction pécuniaire. L’Arcom pourra, après mise en demeure, ordonner le blocage et le déréférencement des sites pornographiques qui ne contrôlent pas l'âge de leurs utilisateurs. La loi a de même renforcé les prérogatives de l’Autorité pour veiller à l’application effective des sanctions prises par l’Union européenne sur le fondement de l’article 215 du Traité sur le fonctionnement de l’Union européenne portant sur l’interdiction de diffusion de contenus de services de communication audiovisuelle. Le texte a enfin donné compétence à l’Arcom pour intervenir à l’encontre de services de télévision ou de SMAD diffusés sur le territoire français qui méconnaissent les articles 1er et 15 de la loi de 1986 et qui ne relèvent pas de la compétence d’un autre État membre de l’Union européenne, d’un autre État partie à l’accord sur l’Espace économique européen ou d’un autre État partie à la convention européenne sur la télévision transfrontière du 5 mai 1989.
 
@@ -999,7 +951,6 @@ Cependant, l’Autorité s’est également engagée dans la mise en œuvre de s
 - le financement de la création, avec la poursuite de l’intégration des services de vidéo à la demande, y compris étrangers (Netflix, Amazon, Disney), dans l’écosystème de financement de la création audiovisuelle et cinématographique, et le renforcement de la lutte contre le piratage (près de 8 000 sites bloqués à ce jour) ;
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 - la progression de l’accessibilité des services audiovisuels et numériques aux personnes handicapées, avec une exigence accrue à l’égard des services audiovisuels et les nouvelles prérogatives qui lui ont été confiées pour vérifier la conformité des sites web publics.
 
@@ -1016,7 +967,6 @@ Cependant, l’Autorité s’est également engagée dans la mise en œuvre de s
 - le contrôle de la transparence de la publicité à caractère politique dans le cadre d’une prochaine loi portant diverses dispositions d’adaptation au droit européen.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 ## 2. Le rééquilibrage nécessaire d’une gouvernance qui accorde, en pratique, une place prépondérante aux personnalités issues du secteur public
 
@@ -1047,7 +997,6 @@ Par ailleurs, l’Autorité elle-même a fixé des règles déontologiques inter
 [^1]: 1 Article 4 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, modifié par la loi n° 2021-1382 du 25 octobre 2021 relative à la régulation et à la protection de l'accès aux œuvres culturelles à l'ère numérique. 2 Après avis des commissions permanentes compétentes de l'Assemblée nationale et du Sénat, dans les conditions prévues par la loi organique n° 2010-837 du 23 juillet 2010 relative à l'application du cinquième alinéa de l'article 13 de la Constitution.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 ## S’agissant des procédures de sanction à l’égard des éditeurs, celles-ci sont totalement encadrées par la loi et soumises au contrôle du juge :
 
@@ -1072,7 +1021,6 @@ Leur recrutement ainsi que leur mobilité vers le privé, ou le cumul de leurs f
 [^1]: 1 Réponses de l’Arcom au questionnaire général du rapporteur. 2 À l’image des auditions récentes de M. Martin Ajdari par la commission de la culture, de l’éducation, de la communication et du sport du Sénat et par la commission des affaires culturelles et de l’éducation de l’Assemblée nationale, respectivement le 1er octobre et le 8 octobre 2025. 3 Réponses de Radio France au questionnaire du rapporteur.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 À cet égard, l’Arcom souligne la transparence du son processus de recrutement1 :
 
@@ -1097,7 +1045,6 @@ Suivant les données présentées ci-avant, plus de la moitié des collaborateur
 [^1]: 1 Réponses de l’Arcom au questionnaire général du rapporteur. 2 Sur un effectif total de 293 agents hors personnes ayant connu uniquement comme employeur l’Arcom, l’Hadopi ou le CSA (hors stages). Ces données se fondent uniquement sur la dernière expérience professionnelle des agents présents au mois de septembre 2025 avant leur recrutement à l’Arcom, à l’Hadopi ou au Conseil supérieur de l’audiovisuel.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 A contrario, la très grande majorité des 130 collaborateurs provenant de la sphère publique (76 %, soit 99 agents) ne sont pas issus du secteur audiovisuel ou numérique. 18 % d’entre eux occupaient un poste en ministère avant d’intégrer l’Autorité. D’autres collaborateurs poursuivaient leur carrière d’agent public dans la fonction publique territoriale, dans d’autres autorités administratives ou publiques indépendantes ou encore au sein d’établissements publics industriels et commerciaux.
 
@@ -1124,7 +1071,6 @@ Selon l’Arcom, ces éléments font état d’« une répartition harmonieuse (
 [^1]: 1 Réponses de l’Arcom au questionnaire complémentaire du rapporteur.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 ## du secteur privé afin de se doter d’expertises spécifiques et les actions visant à favoriser la mobilité au sein de la fonction publique »1.
 
@@ -1147,7 +1093,6 @@ Comme présenté plus haut, l’action de l’Arcom se déploie aujourd’hui da
 [^1]: 1 Ibid. 2 Réponses de Radio France au questionnaire du rapporteur.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 En particulier, la création de l’Arcom par la loi du 25 octobre 2021 s’est traduite par :
 
@@ -1172,7 +1117,6 @@ a) Les relations avec l’Autorité de régulation des communications
 Auditionné par la commission d’enquête du Sénat sur les missions des agences, opérateurs et organismes consultatifs de l’État, en avril dernier, M. Roch-Olivier Maistre a indiqué que la piste d’un rapprochement ou d’une fusion entre l’Arcom et l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (Arcep) avait été envisagée, avant d’être écartée au profit de la signature d’une convention entre les deux autorités.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 De fait, la fusion des deux autorités de régulation sectorielle, sur le modèle de régulation globale regroupant l’audiovisuel et les télécommunications, prévalant au Royaume-Uni, en Italie ou en Espagne, n’est pas apparu opportune pour plusieurs motifs :
 
@@ -1197,7 +1141,6 @@ La question de la coopération a été résolue avec l'Arcep de manière adapté
 [^1]: 1 Réponses de l’Arcom au questionnaire général du rapporteur.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 - la création d’un service commun, le Pôle numérique, dont la direction est affectée, chaque semestre, en alternance, à l'Arcep ou à l'Arcom, notamment pour conduire des études en commun, par exemple sur les enjeux liés à la distribution des services audiovisuels ou à l’empreinte environnementale des usages audiovisuels.
 
@@ -1214,7 +1157,6 @@ De même, Radio France relève qu’un tel rapprochement soulèverait des diffic
 [^1]: 1 Ibid. 2 Réponses de l’Arcep au questionnaire du rapporteur. 3 Règlement sur les services numériques, règlement sur la liberté des médias, règlement sur la publicité politique, règlement sur l’intelligence artificielle.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 ## immobiliers, de personnel), au moment même où des sujets de fond demandent toute l’attention de l’Arcom »1.
 
@@ -1231,7 +1173,6 @@ Comme le relève le rapport de la commission d’enquête du Sénat sur la conce
 [^1]: 1 Réponses de Radio France au questionnaire du rapporteur. 2 Réponses d’Iliad-Free au questionnaire du rapporteur. 3 Réponses de Bouygues Telecom au questionnaire du rapporteur. 4 Rapport n° 593 (2021-2022) de M. David Assouline, au nom de la commission d’enquête afin de mettre en lumière les processus ayant permis ou pouvant aboutir à une concentration dans les médias en France et d’évaluer l’impact de cette concentration dans une démocratie, mars 2022.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 Cadre applicable au contrôle des concentrations
 
@@ -1254,7 +1195,6 @@ La coopération entre les deux autorités est prévue à l’article 41-4 de la 
 [^1]: 1 Réponses de l’Autorité de la concurrence au questionnaire du rapporteur.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 En matière de contrôle des concentrations1, la saisine de l’Arcom par le régulateur concurrentiel est :
 
@@ -1279,7 +1219,6 @@ Dans le cadre de la prise de contrôle exclusif des sociétés OCS et Orange Stu
 [^1]: 1 Article 41-4, alinéa 1, de la loi du 30 septembre 1986. 2 Article 41-4, alinéa 4, de la loi du 30 septembre 1986. 3 Réponses de l’Autorité de la concurrence au questionnaire du rapporteur.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 La prise de contrôle d’Altice Média par le groupe CMA CGM (2024)
 
@@ -1296,7 +1235,6 @@ En matière de lutte contre les pratiques anticoncurrentielles dans le secteur a
 Symétriquement, l’Arcom peut solliciter l’avis de l’Autorité de la concurrence sur le fondement de l’article 41-4, alinéas 3 et 4, de la loi du 30 septembre 1986.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 Exemples de coopérations récentes entre l’Arcom (ex-CSA) et l’Autorité de la
 
@@ -1323,7 +1261,6 @@ libertés et la Direction générale de la concurrence, de la consommation et de
 La loi visant à sécuriser et réguler l’espace numérique (SREN), adaptant le droit français au règlement européen sur les services numériques (RSN), a confié la mise en œuvre de nouvelles missions de régulation à l’Arcom, à la Commission nationale de l’informatique et des libertés (CNIL)
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 ## et à la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF).
 
@@ -1354,7 +1291,6 @@ La DGCCRF intervient pour s’assurer du respect, par les fournisseurs de places
 Source : commission des finances, d’après les réponses de la CNIL et de la DGCCRF aux questionnaires du rapporteur
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 L’application du nouveau cadre de régulation des services numériques nécessitant une articulation efficace entre les trois autorités compétentes, prévue par l'article 7-2 de la loi pour la confiance dans l'économie numérique, une convention de coopération tripartite a été signée le 27 juin 2024. Cette convention :
 
@@ -1379,7 +1315,6 @@ D’après le retour d’expérience de la DGCCRF, le partage d’informations e
 [^1]: 1 Réponses de la DGCCRF au questionnaire du rapporteur.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 ## 2. Alors que la multiplication des missions exercées par l’autorité crée un risque de dispersion de ses moyens, celle-ci doit pouvoir mieux s’appuyer sur les autres administrations
 
@@ -1398,7 +1333,6 @@ D’après l’ancien président de l’Arcom, « rien ne semble plus justifier 
 [^1]: 1 Ibid. 2 Roch-Olivier Maistre, « Médias audiovisuels et numérique : pour une nouvelle donne », octobre 2025, Haut-commissariat à la Stratégie et au Plan, La Collection du Plan, n° 7. 3 Obligation de mise en demeure préalable avant toute sanction, réitération du manquement ayant fait l’objet d’une mise en demeure avant tout engagement d’une procédure de sanction, opportunité des poursuites et instruction confiée à un rapporteur indépendant.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 En revanche, l’Arcom, en tant qu’autorité de régulation sectorielle, devrait conserver « certaines de ses prérogatives propres liées au régime d’autorisation des éditeurs à émettre sur des fréquences appartenant à l’État : sauvegarde de l’ordre public, protection de la jeunesse, lutte contre les discriminations, honnêteté et indépendance de l’information, respect du droit à la vie privée et de la dignité de la personne humaine »1.
 
@@ -1409,7 +1343,6 @@ Si cette question dépasse assurément le champ du présent rapport de contrôle
 [^1]: 1 Roch-Olivier Maistre, « Médias audiovisuels et numérique : pour une nouvelle donne », octobre 2025, Haut-commissariat à la Stratégie et au Plan, La Collection du Plan, n° 7.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 ## III. UN EXERCICE DES MISSIONS QUI DOIT ÉVOLUER POUR MIEUX
 
@@ -1438,7 +1371,6 @@ L’examen de l’alerte par les services de l'Arcom
 L’instruction du programme signalé débute par une observation ou une écoute attentive de la séquence litigieuse. Il s’agit, dans un premier temps, d’en prendre connaissance. L’agent doit ensuite produire une fiche d’observation qui servira de document de référence pour l’examen ultérieur du dossier par les conseillers lors du collège plénier.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 Cette fiche d’observation comprend au minimum cinq sections :
 
@@ -1471,7 +1403,6 @@ Afin de faire face à la forte croissance du nombre de saisines, trois actions p
 ## - le recrutement de deux ETP supplémentaires en 2024, dédiés au traitement des signalements (les effectifs correspondants augmentant de 7 ETPT en 2022 à 8,5 ETPT en 2024) ;
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 - l’amélioration des fonctionnalités du logiciel de traitement des saisines, permettant, d’une part, la simplification et l’harmonisation du traitement des saisines, et, d’autre part, l’optimisation des circuits de validation, le logiciel étant désormais commun à l’ensemble des intervenants dans le suivi des signalements, quelle que soit la direction ;
 
@@ -1500,7 +1431,6 @@ Selon l’Arcom, « de nouvelles réflexions sont en cours actuellement s’agis
 [^3]: 3 Ibid. 4 2 lettres simples, 3 lettres fermes, 2 mises en garde, 1 mise en demeure, 8 sanctions. 5 1 lettre ferme. 6 11 lettres simples, 1 mise en garde.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 - sur 15 dossiers de la station France Inter, 1 a donné lieu à une intervention (soit 6,6 %) ;
 
@@ -1533,7 +1463,6 @@ Par ailleurs, cette publicité permettrait au régulateur d’argumenter et rép
 [^5]: 5 Ibid.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 ## permettrait à chacun d’apprécier que le service public ne bénéficie pas d’un traitement particulièrement favorable par rapport au secteur privé.
 
@@ -1558,7 +1487,6 @@ En premier lieu, le Conseil constitutionnel a jugé que constituaient des object
 [^1]: 1 Rapport n° 593 (2021-2022) de M. David Assouline, au nom de la commission d’enquête afin de mettre en lumière les processus ayant permis ou pouvant aboutir à une concentration dans les médias en France et d’évaluer l’impact de cette concentration dans une démocratie, enregistré le 29 mars 2022. 2 Conseil constitutionnel, décision n° 84-181 DC du 11 octobre 1984, Loi visant à limiter la concentration et à assurer la transparence financière et le pluralisme des entreprises de presse. 3 Conseil constitutionnel, décision n° 86-217 DC du 18 septembre 1986, Loi relative à la liberté de communication. 4 Conseil constitutionnel, décision n° 2004-497 DC du 1er juillet 2004, Loi relative aux communications électroniques et aux services de communication audiovisuelle.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 ## - le pluralisme des médias1.
 
@@ -1579,7 +1507,6 @@ L’appréciation de l’Autorité portera sur une période qui ne saurait, sauf
 [^1]: 1 Conseil constitutionnel, décision n° 2009-577 DC du 3 mars 2009, Loi relative à la communication audiovisuelle et au nouveau service public de la télévision. 2 Cette révision constitutionnelle a également prévu à l’article 34 de la Constitution que la loi fixe les règles concernant « la liberté, le pluralisme et l’indépendance des médias ». 3 Conseil constitutionnel, décision n° 2017-651 QPC du 31 mai 2017, Association En marche ! [Durée des émissions de la campagne électorale en vue des élections législatives]. 4 Conseil d’État, 5ème et 6ème chambres réunies, 13 février 2024, n° 463162, Association Reporters Sans Frontières.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Suivant l’Arcom, « ce nouveau cadre ne saurait conduire à la qualification ou au classement de l’ensemble des intervenants à l’antenne au regard des courants de pensée ou des différentes sensibilités »1. Garante de la liberté de communication, l’Autorité rappelle que les éditeurs demeurent seuls responsables du choix des thèmes abordés et des intervenants invités sur leurs antennes, dans le respect des dispositions législatives, réglementaires et conventionnelles applicables.
 
@@ -1594,7 +1521,6 @@ Dans sa contribution récente3, M. Roch-Olivier Maistre appelle à une évolutio
 [^1]: 1 Sous réserve de l’application des dispositions de la délibération de l’Arcom du 22 novembre 2017 relative au principe de pluralisme politique dans les services de radio et de télévision. 2 Réponses de l’Arcom au questionnaire général du rapporteur. 3 Roch-Olivier Maistre, « Médias audiovisuels et numérique : pour une nouvelle donne », octobre 2025, Haut-commissariat à la Stratégie et au Plan, La Collection du Plan, n° 7.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 - d’une part, un renforcement des règles destinées à préserver le pluralisme « externe », relatif à la pluralité d’opérateurs ;
 
@@ -1619,7 +1545,6 @@ PLATEFORMES INTERNATIONALES
 [^4]: 4 Ibid.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 Dans une tribune publiée le 24 août1, M. Martin Ajdari rappelle que, en matière de régulation des plateformes numériques, « aux côtés de ses homologues européens, le rôle de l’Arcom (…) est de s’assurer que les plateformes respectent [leurs] obligations de moyens et d’engager, le cas échéant, des procédures de sanction à l’encontre de celles qui sont installées en France. La loi ne lui demande ni d’apprécier la légalité des contenus mis en ligne par des particuliers (ce qui relève du juge) ni d’en solliciter le retrait ».
 
@@ -1640,7 +1565,6 @@ Selon l’Autorité, si ces remontées sont rares, les enseignements des premier
 [^3]: 3 Ibid. 4 Réponses de l’Arcom au questionnaire complémentaire du rapporteur. 5 Réponses de l’Arcom au questionnaire complémentaire du rapporteur.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 Par ailleurs, l’observatoire de la haine en ligne, dont le législateur a confié l’organisation à l’Arcom en 2020, semble un espace pertinent pour renforcer, de façon multilatérale, le partage et la coordination entre tous les acteurs de la lutte contre la haine en ligne. L’Arcom entend le relancer très prochainement, « en lui donnant comme objectif d’être cet espace de partage, de coordination et de réflexion sur la haine en ligne »1.
 
@@ -1657,7 +1581,6 @@ En tant que règlement d’harmonisation maximale, le RSN s’applique ainsi de 
 [^1]: 1 Ibid. 2 Assistance mutuelle (article 57(2) et (3)) ; coopération transfrontière (article 58) ; enquêtes conjointe (article 60). 3 Réponses de l’Arcom au questionnaire complémentaire du rapporteur. 4 Réponses de l’Arcom au questionnaire complémentaire du rapporteur. 5 Voir les considérants 7 et 8 du RSN.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 ## lui permet pas de contourner la régulation et de bénéficier de règles plus favorables (forum shopping)1.
 
@@ -1680,7 +1603,6 @@ En premier lieu, l’action de l’Arcom à l’égard des réseaux hertziens (T
 [^1]: 1 Par ailleurs, l’absence d’établissement ou de représentant légal dans l’Union européenne n’implique pas un contournement de la régulation puisque, dans cette situation, le RSN prévoit que tous les États membres et, pour ce qui concerne les fournisseurs de très grandes plateformes en ligne ou de très grands moteurs de recherche en ligne, la Commission, disposent de pouvoirs de surveillance et d’exécution prévus par le RSN. 2 Réponses de l’Arcom au questionnaire complémentaire du rapporteur.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 Comme le relève l’Arcom, « les offres délinéarisées et des plateformes internationales viennent concurrencer directement les acteurs nationaux, sans être soumis aux mêmes exigences et aux mêmes règles que ces derniers »1. L’exercice de la souveraineté implique ainsi, d’une part, de préserver l’attractivité des réseaux hertziens (récente décision de ne pas relancer un appel à candidature, travaux pour la valorisation des services d’intérêt général) et, d’autre part, de limiter les asymétries réglementaires qui pèsent sur les acteurs nationaux (en rapprochant les obligations des différents acteurs en matière de financement de la création et de règlementation de la publicité).
 
@@ -1701,7 +1623,6 @@ Dans le domaine de la communication numérique, le rôle de l’Arcom en matièr
 [^1]: 1 Réponses de l’Arcom au questionnaire complémentaire du rapporteur.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 Depuis mai 2024, en application du RSN, l’Arcom est compétente pour faire appliquer, par les fournisseurs de services intermédiaires (FSI), les obligations de moyens qui sont attachées au régime de responsabilité limitée qui est le leur au titre du droit européen. Il s’agit d’obligations de moyens et de diligence, telles que la mise en place d’un formulaire de signalement des contenus illicites facile d’accès et d’utilisation, la mise à disposition du public et des autorités d’un point de contact, ou encore la coopération avec les autorités judiciaires et administratives et les signaleurs de confiance. Cette compétence s’exerce de façon directe à l’égard des acteurs établis en France, et ce pour leur activité dans l’ensemble de l’Union.
 
@@ -1718,7 +1639,6 @@ Ainsi, l’Autorité s’est employée à mettre en place le dispositif facultat
 [^1]: 1 Directive (UE) 2018/1808 du Parlement européen et du Conseil du 14 novembre 2018 modifiant la directive 2010/13/UE visant à la coordination de certaines dispositions législatives, réglementaires et administratives des États membres relatives à la fourniture de services de médias audiovisuels (directive « Services de médias audiovisuels »), compte tenu de l'évolution des réalités du marché.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 De même, l’Arcom apporte son concours aux réflexions en cours s’agissant de la révision éventuelle de la directive SMA. Si sa révision n’est pas actée, la directive elle-même (en son article 33) prévoit que « au plus tard le 19 décembre 2026, la Commission soumet au Parlement européen et au Conseil une évaluation ex post de l'impact de la présente directive et de sa valeur ajoutée, accompagnée, le cas échéant, de propositions en vue de sa révision ».
 
@@ -1743,7 +1663,6 @@ L’Arcom, aux côtés de ses homologues, « entend préparer le cadre de régul
 [^5]: 5 Ibid.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 ## En second lieu, au niveau national, l’Arcom indique veiller à la préservation et à l’attractivité des réseaux hertziens (TNT, FM, DAB +) :
 
@@ -1754,7 +1673,6 @@ L’Arcom, aux côtés de ses homologues, « entend préparer le cadre de régul
 Recommandation n° 8. Positionner davantage l’Arcom comme accompagnateur et conseil des acteurs régulés, notamment au regard des enjeux associés à leur niveau d’activité et d’emplois (Arcom).
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -1775,7 +1693,6 @@ Portée par la loi du 25 octobre 2021 relative à la régulation et à la protec
 Ainsi, l’Arcom a hérité de l’ensemble des missions des deux autorités fusionnées, mais s’est également vu confier de nouvelles missions substantielles, portant en particulier sur la régulation des plateformes en ligne et des services étrangers de vidéo à la demande, ainsi que sur de nouvelles modalités de lutte contre le piratage des contenus sportifs et culturels en ligne. Dans ce contexte, l’Arcom s’est appuyée sur les personnels du CSA et de la Hadopi, dont les champs d’intervention étaient distincts et dont seules certaines fonctions supports se recouvraient. En parallèle, l’organigramme a été refondu, avec la création de deux nouvelles directions : la direction des plateformes en ligne, pour assumer les nouvelles compétences liées en particulier au règlement européen sur les services numériques (RSN), entré en pleine application en février 2024 ; la direction de la création pour, d’une part, contrôler le respect des obligations de financement de la production et, d’autre part, exercer l’ensemble des missions de lutte contre le piratage.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 Préparée très en amont, la fusion du CSA et de la Hadopi au sein de l’Arcom s’est déroulée dans des conditions relativement fluides, sans affecter la continuité des missions.
 
@@ -1790,7 +1707,6 @@ Concernant les dépenses de fonctionnement, celles-ci restent maîtrisées avec 
 Le classement des dépenses par destination fait apparaître une part importante des dépenses consacrées aux fonctions de pilotage et de support, représentant un tiers du budget – 16,5 millions d’euros en 2025 – et un sixième des effectifs de l’Autorité – 64 ETPT en 2024. Première en effectifs – 103,8 ETPT en 2024 –, la destination relative à l’autorisation et au conventionnement des opérateurs audiovisuels constitue la deuxième plus importante en montant – 14,4 millions d’euros en 2025 –, équivalent à la somme des destinations relatives à la protection de la création à l’ère numérique et à la protection des publics, du pluralisme et de la cohésion sociale.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 Le résultat patrimonial affiche un déficit pour les exercices 2022, 2023 et 2024, respectivement de 1,7 million d’euros, 0,8 million d’euros et 2,5 millions d’euros. Sur la période 2022-2024, le déficit cumulé atteint ainsi 5 millions d’euros. Ces montants s’expliquent notamment par les opérations immobilières exceptionnelles réalisées en 2022 et en 2024.
 
@@ -1809,7 +1725,6 @@ Je relève néanmoins un possible risque de déséquilibre au niveau de la compo
 Un grand nombre des acteurs entendus nous ont fait part de leurs très bons rapports avec l’Autorité, déplorant toutefois une bureaucratie excessive, coûteuse en temps et en ressources humaines, qu’ils nous disent ne connaître qu’en France.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 Je me dois d’ajouter que les acteurs privés ont le sentiment d’une exigence accrue à l’égard du secteur privé par rapport au secteur audiovisuel public, qui leur paraît moins sujet aux critiques et aux sanctions. Ce sentiment n’est évidemment pas quantifiable, mais souligne l’importance d’une gouvernance également rompue aux usages et à la culture du secteur privé.
 
@@ -1826,7 +1741,6 @@ En troisième lieu, la multiplication du nombre de saisines s’est traduite par
 En quatrième lieu, et enfin, le contrôle du respect du pluralisme dans les médias soulève des difficultés spécifiques. Par une décision du 13 février 2024, le Conseil d’État a retenu une interprétation renouvelée et élargie du pluralisme, exigeant de prendre en compte l’ensemble des programmes et l’ensemble des intervenants.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 De fait, les nouvelles modalités de contrôle présentent une complexité certaine en matière d’application, avec un risque d’augmentation supplémentaire du nombre de saisines, pour un intérêt limité pour le public, qui peut aujourd’hui librement choisir parmi une large gamme de chaînes.
 
@@ -1847,7 +1761,6 @@ Le rapporteur a-t-il échangé à ce sujet avec nos collègues de ladite commiss
 M. Jean-Raymond Hugonet. – Je remercie notre collègue pour sa position équilibrée. Nous avons tendance à trop en demander à l’Arcom. Les règles sont de plus en plus nombreuses, alors que le nombre de personnels demeure inchangé, voire diminue. Roch-Olivier Maistre avait d’ailleurs souligné ce problème, les personnels de l’Arcom ne peuvent pas remplir toutes les missions.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 La recommandation n° 1 me semble esquisser une sorte de parallélisme des formes avec l’audiovisuel public, comme s’il revenait à la régulation budgétaire de définir la politique de l’Arcom. Or il faut préciser, une fois pour toutes, le périmètre de l’Arcom, et cesser de l’agrandir continuellement. De la sorte, nous pourrons définir les moyens nécessaires à l’atteinte de chaque objectif. Si cela n’est pas fait, nous courons le risque de voir le même problème se présenter chaque année. Qu’en pensez-vous ?
 
@@ -1868,7 +1781,6 @@ Mme Nathalie Goulet. – La fusion entre la Hadopi et le CSA qui a donné naissa
 M. Christopher Szczurek, rapporteur spécial. – Comme je n’avais pas le sentiment de sortir du cadre du périmètre de la commission des finances, je ne me suis pas entretenu avec la commission de la culture. Néanmoins, des échanges pourront avoir lieu sur la base du rapport, notamment concernant la gouvernance de l’Arcom.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Le cadre législatif et réglementaire a provoqué une explosion du nombre des missions de l’Arcom et des statistiques du travail réalisé.
 
@@ -1885,7 +1797,6 @@ Le piratage représente effectivement un manque à gagner de 1,5 milliard d’eu
 Cependant, depuis l’apparition des VPN (Virtual Private Networks) et de plusieurs services qui contournent l’offre légale pour donner accès gratuitement à certains contenus – sport, séries, ou films –, nous assistons de nouveau à une explosion du piratage. C’est particulièrement le cas depuis trois ou quatre ans, notamment avec l’utilisation des IPTV (Internet Protocol Televisions). Lutter contre cette tendance est essentiel pour la protection des consommateurs, la protection de la création et l’équilibre financier des médias retransmetteurs. L’Arcom s’efforce de mener ce travail, avec les effectifs de l’ancienne Hadopi, mais des manques subsistent. Et l’instance ne présente pas une réactivité suffisante pour empêcher la multiplication des sites miroirs lorsque l’un d’eux est interdit ou pour bloquer en direct les retransmissions en ligne.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 C’est pourquoi la volonté de transposer le modèle italien, plus réactif, reposant sur l’automatisation du traitement, a émergé.
 
@@ -1902,7 +1813,6 @@ L’articulation entre l’Arcom et la Hadopi a rendu possible une véritable sy
 La commission a adopté les recommandations du rapporteur spécial et a autorisé la publication de sa communication sous la forme d’un rapport d’information.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -1943,7 +1853,6 @@ M. Roch-Olivier MAISTRE, président du Conseil supérieur de l’audiovisuel (CS
 - M. Barthelemy ROSE, rédacteur au bureau du droit de la consommation.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 ## Autorité de la concurrence (au titre de la coopération dans le cadre du contrôle des concentrations dans le secteur des médias)
 
@@ -1992,7 +1901,6 @@ SFR
 - Mme Amélie MEYNARD, directrice des affaires institutionnelles.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 ## Groupe TF1
 
@@ -2037,7 +1945,6 @@ SFR
 - M. Arnaud VERGNES, responsable des relations institutionnelles de Google.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 ## Meta
 
@@ -2080,7 +1987,6 @@ Commission européenne, Direction générale des réseaux de communication, du c
 ## Tik Tok
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 # TABLEAU DE MISE EN OEUVRE ET DE SUIVI (TEMIS)
 
@@ -2098,4 +2004,3 @@ Commission européenne, Direction générale des réseaux de communication, du c
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->

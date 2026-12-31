@@ -4346,7 +4346,6 @@ Il convient de noter que, pour chaque scénario, seul un raisonnement en variati
 3
 
 <!-- p. 149 -->
-<!-- entete-page: 4 -->
 
 <!-- tableau id=p149-t115 pages=149 -->
 - **Titre** : Tableau 3 : Impact budgétaire des différents scénarios (calcul niveau des unités légales, en M€)
@@ -4377,7 +4376,6 @@ Il convient de noter que, pour chaque scénario, seul un raisonnement en variati
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 5 -->
 
 <!-- tableau id=p150-t103 pages=150 -->
 - **Titre** : Tableau 4 : Impact budgétaire des différents scénarios (calcul niveau groupe économique, en M€)
@@ -4614,7 +4612,6 @@ Table 1: Provincial and territorial tax credits
 7
 
 <!-- p. 161 -->
-<!-- entete-page: 8 -->
 
 - Question 3 : Quelles ont été les évolutions significatives des aides fiscales en faveur de la R&D et de l’innovation sur les cinq dernières années ?
 
@@ -4643,7 +4640,6 @@ Le gouvernement fédéral n’offre pas ce type d’incitatifs fiscaux, contrair
 8
 
 <!-- p. 162 -->
-<!-- entete-page: 9 -->
 
 - Documents, références et sites internet utiles :
 - Scientific Research and Experimental Development Tax Incentive (SR&ED) [lien]
@@ -4660,7 +4656,6 @@ Le gouvernement fédéral n’offre pas ce type d’incitatifs fiscaux, contrair
 9
 
 <!-- p. 163 -->
-<!-- entete-page: 10 -->
 
 ### 3. Corée du Sud
 
@@ -4691,7 +4686,6 @@ Source : OCDE, mars 2021.
 [^303]: 303 R&D Tax Incentives: Korea, 2020, publié en juillet 2021.
 
 <!-- p. 164 -->
-<!-- entete-page: 11 -->
 
 - Question 2 : Quels sont les aides fiscales existantes en faveur de la R&D et l’innovation ?
 
@@ -4729,7 +4723,6 @@ Article 10 (Tax Credits for Research and Human Resources Development Expenses)
 11
 
 <!-- p. 165 -->
-<!-- entete-page: 12 -->
 
 <!-- tableau id=p165-t089 pages=165 -->
 - **Titre** : Tableau 3 : Taux applicable (en pourcentage de la dépense)
@@ -4779,7 +4772,6 @@ La catégorie des « technologies stratégiques nationales », qui a été cré�
 12
 
 <!-- p. 166 -->
-<!-- entete-page: 13 -->
 
 - « Integrated investment tax credit »304 : mis en place en 2021, par la fusion de plusieurs dispositifs remontant à 1993, dans le cadre de la politique de promotion de l’attractivité et de l’innovation selon l’article 24 du « Restriction of Special Taxation Act ». Selon le ministère coréen des finances, ce dispositif a représenté un montant total de 529 M$ (622,6 Md wons) en 2020, montant qui devrait doubler à 1,1 Md$ (1,3Tr wons) en 2021. Les dépenses éligibles comprennent tous les actifs matériels et immatériels à usage de R&D, mais également des usages ne rentrant pas dans la R&D : la formation professionnelle, la conservation d’énergie, et la protection de l’environnement (hormis certains actifs tels que les terrains et véhicules). Les taux des incitations fiscales dépendent également de la taille de l’entreprise et du type de technologie concernée. Tout comme pour le dispositif « Tax Credits for Research and Human Resources Development Expenses », dans le cas où le montant déduit dépasse l’impôt sur les sociétés qui est dû par l’entreprise sur une année donnée, le différentiel est déductible de l’imposition au titre de l’année suivante, et ce dans une limite de cinq ans.
 
@@ -4806,7 +4798,6 @@ La catégorie des « technologies stratégiques nationales », qui a été cré�
 [^304]: 304 Ce dispositif a changé de nom en juillet 2021, mais le nom anglais officiel n’a pas été publié. Il s’agit donc ici d’une traduction libre. 305 Écart entre le montant d’investissement fait pendant l’année et le montant moyen investi pendant les trois dernières années.
 
 <!-- p. 167 -->
-<!-- entete-page: 14 -->
 
 <!-- tableau id=p167-t109 pages=167 -->
 - **Titre** : Tableau 6 : Liste des dispositifs fiscaux en faveur de la R&D
@@ -4831,7 +4822,6 @@ La catégorie des « technologies stratégiques nationales », qui a été cré�
 [^306]: 306 Ce dispositif a changé de nom en juillet 2021, mais le nom anglais officiel n’a pas été publié. Il s’agit donc ici d’une traduction libre.
 
 <!-- p. 168 -->
-<!-- entete-page: 15 -->
 
 - Question 3 : Quelles ont été les évolutions significatives des aides fiscales en faveur de la R&D et de l’innovation sur les cinq dernières années ?
 
@@ -4856,7 +4846,6 @@ Tableau 7 : Technologies en nouvelle croissance ou originale éligibles à l’�
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: 16 -->
 
 - Question 4 : Les aides fiscales en faveur de la R&D et l’innovation ciblent-elles les petites et moyennes entreprises ?
 
@@ -4875,7 +4864,6 @@ Si les évaluations menées au cours des dernières années soulignent la pertin
 [^307]: 307 OCDE, « R&D Tax Incentives: Korea, 2020 ». 308 Korea Technology Innovation Society, 2018, “Effectiveness of R&D Tax Credit for SMEs”.
 
 <!-- p. 170 -->
-<!-- entete-page: 17 -->
 
 - nombre trop important d’aides fiscales en faveur de la R&D dont les détails sont difficiles à distinguer de l’un à l’autre (notamment les dispositifs aujourd’hui intégrés à l’« Integrated investment tax credit ») ;
 
@@ -4900,7 +4888,6 @@ Les évaluations ont amené les pouvoirs publics coréens à intervenir, notamme
 Aucune aide fiscale n’est exclusivement conditionnée à la collaboration entre la R&D publique et l’innovation privée, celle-ci étant plutôt encouragée via des financements directs. La collaboration entre la R&D publique et l’innovation privée est encouragée par des projets de R&D initiés par le gouvernement, les « National research and development projects » en vertu de la « Regulations on the Management, etc. of National Research and Development Projets ». Ces projets sont soutenus en général par une aide financière directe sous forme de contribution (transfert des ressources nationales aux institutions publiques et aux entreprises privées), et non pas par des soutiens fiscaux. Chaque année les autorités coréennes prévoient un budget annuel uniquement dédié aux « National research and development projects », et le budget public investi pour les projets R&D gouvernementaux a continuellement augmenté jusqu’à 20,7 Md$ en 2020.
 
 <!-- p. 171 -->
-<!-- entete-page: 18 -->
 
 Tableau 8 : Budget investi pour les « National research and development projects » (en Md de
 
@@ -4915,7 +4902,6 @@ Tableau 8 : Budget investi pour les « National research and development project
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 19 -->
 
 ### 4. États-Unis
 
@@ -4946,7 +4932,6 @@ Tout contribuable peut cumuler ces trois crédits d’impôt (le crédit d’imp
 [^309]: 309 Ce poste n’a pas trouvé d’estimation de la seule dépense publique de soutien à l’innovation privée.
 
 <!-- p. 173 -->
-<!-- entete-page: 20 -->
 
 - le crédit d’impôt recherche et développement ordinaire :
 - bénéficiaires : l’ensemble des contribuables quel que soit leur secteur d’activité peuvent bénéficier du CI-R&D à conditions d’engager des dépenses éligibles. Toutefois, pour la détermination de son montant les règles varient en fonction de l’ancienneté de l’entreprise (cf. ci-dessous) ;
@@ -4961,7 +4946,6 @@ Il existe une règle spécifique d’imputation ouverte aux PME depuis 2016 déc
 [^310]: 310 L’équivalant du code général des impôts français. 311 Il s’agissait à l’origine d’une règle transitoire ; elle n’a jamais été actualisée.
 
 <!-- p. 174 -->
-<!-- entete-page: 21 -->
 
 Selon le Joint Committee on Taxation (JCT), la dépense fiscale afférente au crédit d’impôt serait de 81,1 Md$ au titre des années 2020 à 2024 dont 14,7 pour 2021 et 15,6 Md$ pour 2022. Les dépenses de R&D sont, par ailleurs, déductibles depuis 1954312. La déduction et le crédit d’impôt sont cumulatifs mais le contribuable doit opérer un choix lors de ce cumul. Il doit faire un choix entre soit réduire la déduction à hauteur du crédit d’impôt soit réduire son crédit d’impôt à proportion du taux d’impôt fédéral sur les sociétés313. En pratique, plus de 90 % des contribuables optent pour cette seconde méthode.
 
@@ -4979,7 +4963,6 @@ Elle consiste à appliquer, sur les mêmes natures de dépenses que le crédit o
 [^312]: 312 Notamment les dépenses de R&D engagées avant le commencement de l’activité. C’est un régime plus favorable que pour les autres dépenses engagées avec le début de l’activité qui doivent être amorties (régime d’amortissement dit de startup cost – le JCT l’évalue à 200 M$ par an). 313 Le taux applicable est réduit à proportion de 1-taux de l’impôt sur les sociétés fédéral soit 1-21%. Le taux du crédit d’impôt ordinaire est donc réduit à 20% x (1-0,21) soit 15,8% ou pour le crédit d’impôt alternatif simplifié de 14 à 11,06%. Le tax cut and jobs act de 2017 a favorisé ce choix en abaissant le taux de l’IS de 35 à 21%. 314 Exemple : une société a opté pour la méthode simplifiée et a dépensé les montants suivants en R&D 73M$ en 2018, 82 M$ en 2019, 90 M$ en 2020 et 110 M$ en 2021. Pour 2021, elle peut prétendre à un crédit d’impôt de 0.14 x [110 -(73+82+90)/3 x 0,5] soit 9,66 M$.
 
 <!-- p. 175 -->
-<!-- entete-page: 22 -->
 
 ##### 2) Les États fédérés offrent aussi, pour la plupart, un crédit d’impôt R&D qui se superpose au dispositif fédéral
 
@@ -5004,7 +4987,6 @@ La loi Tax Cut and Jobs Act de 2017 a remanié la taxation des revenus et produi
 [^315]: 315 Aux revenus provenant de l’étranger sont retranchés 10 % de la valeur des actifs corporels nécessaires à la génération des revenus. L’entreprise déduit ensuite 37,5 % de cette somme qui est taxée à 21 %. 316 Le programme fiscal de Joe Biden prévoit la suppression de cette mesure et son remplacement par un dispositif d’encouragement aux dépenses de R&D. Le projet de la Commission des Finances du Sénat propose un dispositif revu sur la base d’un revenu intérieur d’innovation basé notamment sur un pourcentage des dépenses de R&D. 317 Taxation aux taux de 0 %, 15 % et 20 % selon des seuils de montants. 318 Cession par l’inventeur lui-même de l’ensemble des droits à une personne qui ne lui est pas liée.
 
 <!-- p. 176 -->
-<!-- entete-page: 23 -->
 
 Cette même loi, à compter du 1er janvier 2022, prévoit que les dépenses relatives aux travaux de recherche devront être déduites sur une période de cinq ans et ne pourront donc plus être intégralement déduites leur année de réalisation. Cette nouvelle règle, qui va engendrer un gain budgétaire sur la période 2022-2031 selon Tax Foundation, va défavoriser l’investissement en R&D ce qui va se répercuter sur la croissance, les salaires et l’emploi selon la même étude [lien].
 
@@ -5025,7 +5007,6 @@ Ce poste a trouvé les deux rapports officiels suivants :
 Il existe une composante du crédit d’impôt R&D dont l’objectif est d’inciter à des coopérations entre les universités et les entreprises à savoir le crédit d’impôt pour recherche fondamentale (basic research credit). Il a été créé en 1986 lors de la première prorogation du CI-R&D. Il correspond à 20 % des dépenses au-delà d’un certain seuil, qui représente la dépense anticipée sans aide publique, effectuées au profit des universités ou d’organismes scientifiques à but non lucratif pour des recherches originales faisant avancer la connaissance scientifique sans avoir d’objectif commercial. La détermination de ce seuil n’est pas identique au montant de base susanalysé concernant le crédit d’impôt ordinaire.
 
 <!-- p. 177 -->
-<!-- entete-page: 24 -->
 
 Encadré 2 : Assiette du crédit d’impôt ordinaire
 
@@ -5079,7 +5060,6 @@ Plusieurs règles ont été mises en place à cet effet pour déterminer ce mont
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 25 -->
 
 <!-- tableau id=p178-t071 pages=178 -->
 - **Titre** : Soit une société startup avec les agrégats suivants
@@ -5121,7 +5101,6 @@ Plusieurs règles ont été mises en place à cet effet pour déterminer ce mont
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: 26 -->
 
 <!-- tableau id=p179-t071 pages=179-180 -->
 | État | Différences avec le CI fédéral |
@@ -5199,10 +5178,8 @@ Plusieurs règles ont été mises en place à cet effet pour déterminer ce mont
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 27 -->
 
 <!-- p. 181 -->
-<!-- entete-page: 28 -->
 
 ### 5. Israël
 
@@ -5221,7 +5198,6 @@ Israël consacre 4,94 % de son PIB à la R&D civile, soit le pourcentage le plus
 [^319]: 319 Loi de 1959 sur les « encouragements d’investissement en capital » (ajustant les conditions fiscales aux instructions de l’OCDE sur la juste concurrence fiscale). 320 Source : Israel Innovation Authority. 321 969 M de NIS selon le bureau des statistiques en 2019 (environ 300 M$) ce qui représente le solde entre ce qui est déboursé par l’État et ce qui est remboursé par les entreprises en cas de succès (total de subventions octroyés estimé à 1,5 Md de NIS). 322 Source OCDE.
 
 <!-- p. 182 -->
-<!-- entete-page: 29 -->
 
 - Question 2 : Quelles sont les aides fiscales existantes en faveur de la R&D et l’innovation ?
 
@@ -5248,7 +5224,6 @@ Dans le deuxième cas, les dépenses en R&D seront généralement déduites sur 
 - Prefered Technological Enterprise (PTE) : ce statut peut être octroyé à des sociétés industrielles (y compris les entreprises de logiciels) qui exportent plus de 25 % de leur chiffre d’affaires à destination d’un marché de plus de 15 M de personnes. Le taux préférentiel d’impôt sur ces sociétés est de 7,5 % si elles sont situées dans une zone prioritaire dite A (le long des frontières en général) et de 12 % dans le reste du pays. L’impôt sur les plus-values réalisées lors de la vente de biens immatériels à une société étrangère est réduit à 12 % dès lors que l’acquisition par l’entité étrangère est supérieure à 200 M de NIS ;
 
 <!-- p. 183 -->
-<!-- entete-page: 30 -->
 
 - Special Prefered Technological Enterprise (SPTE) : ce statut est prévu pour les sociétés multinationales dont le chiffre d’affaires dépasse 10 Md de NIS (2,5 Md€ environ) et dont les exportations constituent plus de 25 % de leurs revenus. Ces sociétés peuvent bénéficier d’un taux d’imposition de 6 % (impôt sur les sociétés ou impôt sur les profits réalisés consécutivement à la vente de leurs biens immatériels acquis à l’étranger ou développés en interne). Par ailleurs, les dividendes distribués par une SPTE bénéficient d’un régime fiscal préférentiel ; leur taux est limité à 20 % pour les ressortissants israéliens et à 4 % pour les non israéliens non-résidents (taux également appliqué aux entreprises détenues à plus de 90 % par des non-résidents) ;
 - Angel’s Law : cette loi adoptée en 2010 a été revue en 2016. La loi sur les arrangements économiques qui est à l’examen de la Knesset en conjonction avec le budget national 2021 2022, dispose d’un important volet d’encouragement fiscal et de facilitation pour les « Angel Investments », sa mise en œuvre n’est pas attendue avant 2022. S’agissant des dispositifs en place, la loi accorde des avantages fiscaux à des investisseurs individuels (single investors) qui investissent dans des entreprises israéliennes orientées essentiellement sur la R&D dès leur création (seed companies) ou bien dans les premiers stades de leur activité (early stage companies). Elle permet à ces investissements d’être considérés comme des dépenses courantes déductibles des impôts ou des charges patronales dues par le contribuable. Cet avantage fiscal est limité à une période de trois ans et à hauteur de 5 M de NIS par société (1,3 M€). La société israélienne doit consacrer au moins 70 % de ses dépenses à la R&D sur l’année considérée. Elle doit aussi recevoir l’aval de la NATI.
@@ -5264,7 +5239,6 @@ Les critères de sélection de l’IIA sont les suivants :
 - avoir augmenté ses effectifs d’au moins 25 % dans les trois années précédentes avec au moins 50 employés supplémentaires pendant cette période ;
 
 <!-- p. 184 -->
-<!-- entete-page: 31 -->
 
 - être bénéficiaire d’un investissement d’au moins 8 M de NIS (environ 2 M€) provenant d’un fonds de capital-risque ;
 - avoir augmenté ses revenus de 25 % en moyenne sur les trois exercices précédents avec au moins 10 M de NIS (environ 2,5 M€) de revenus par exercice.
@@ -5288,7 +5262,6 @@ Deux nouveaux dispositifs ont été introduits en 2020 :
 [^323]: 323 Base Erosion and Profit Shifting (érosion de la base d'imposition et le transfert de bénéfices).
 
 <!-- p. 185 -->
-<!-- entete-page: 32 -->
 
 - Question 4 : Les aides fiscales en faveur de la R&D et l’innovation ciblent-elles les petites et moyennes entreprises ?
 
@@ -5311,7 +5284,6 @@ Aucune aide fiscale n’est conditionnée à une collaboration avec une institut
 Les relations entre les entreprises privées israéliennes et les institutions publiques (au premier rang desquelles l’armée) sont nombreuses et « naturelles » dans le domaine de la R&D.
 
 <!-- p. 186 -->
-<!-- entete-page: 33 -->
 
 ### 6. Royaume-Uni
 
@@ -5336,7 +5308,6 @@ Il est à noter que le projet inclut toutes les activités contribuant à la ré
 Contrairement à d’autres pays, les aides fiscales en faveur de la R&D ne sont pas soumises à des restrictions géographiques. Les entreprises britanniques peuvent donc obtenir des allègements sur toute dépense éligible, même si elle n’a pas été effectuée sur le territoire britannique. Les entreprises étrangères implantées au Royaume-Uni peuvent également bénéficier de ces allègements.
 
 <!-- p. 187 -->
-<!-- entete-page: 34 -->
 
 - Le Corporate Tax Credit for Research & Development à destination des PME
 
@@ -5387,7 +5358,6 @@ Tableau 10 : Répartition des aides fiscales aux PME, 2018-2019
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 35 -->
 
 - Le Research Development Expenditure Credit à destination des grandes entreprises
 
@@ -5436,7 +5406,6 @@ Tableau 11 : Répartition du RDEC en 2018-2019
 Par ailleurs, pour les dépenses effectuées avant le 1er avril 2017, les grandes entreprises pouvaient bénéficier du Vaccine Research Relief [lien], un soutien à la recherche sur les vaccins sous la forme d’une déduction renforcée (140 % des dépenses admissibles) appliquée à la base imposable à l’impôt sur les sociétés.
 
 <!-- p. 189 -->
-<!-- entete-page: 36 -->
 
 Graphique 6 : Évolution des aides fiscales en faveur de la R&D
 
@@ -5493,7 +5462,6 @@ Les évolutions significatives sont :
 Sur les prochaines années, le gouvernement a pour ambition d’augmenter progressivement l’investissement public annuel en R&D, afin d’atteindre l’objectif de 22 Md£ en 2024/2025. La R&D Roadmap [lien] fixe également l’objectif de dépense nationale (publique et privée) en R&D à 2,4 % du PIB d’ici à 2027.
 
 <!-- p. 190 -->
-<!-- entete-page: 37 -->
 
 Tableau 12 : Évolutions récentes des incitations fiscales à la R&D (en anglais)
 
@@ -5512,7 +5480,6 @@ Les PME bénéficient des aides fiscales en faveur de la R&D suivantes :
 Une PME peut obtenir un allégement au titre du RDEC dans les conditions suivantes [lien] :
 
 <!-- p. 191 -->
-<!-- entete-page: 38 -->
 
 - si elle effectue des activités de R&D en tant que sous-traitant d’une grande entreprise [lien] ;
 
@@ -5538,7 +5505,6 @@ Une évaluation [lien] du RDEC réalisée par le HMRC en 2020 estime que le disp
 Le gouvernement a conclu en 2020 une consultation sur les coûts de R&D qualifiables aux demandes de crédits d’impôt [lien], et notamment sur les coûts d’accès aux données (data) et de services de cloud computing. Les réponses à la consultation révèlent que l’intégration, envisagée par le Gouvernement, des dépenses d’accès aux données et de cloud computing dans les coûts qualifiables au crédit d’impôt serait bien perçue par les parties prenantes. Ces conclusions seront intégrées à la revue extensive des allègements fiscaux liés aux activités de R&D, qui s’est tenue de mars à juin 2021 mais dont les conclusions n’ont pas encore été publiées.
 
 <!-- p. 192 -->
-<!-- entete-page: 39 -->
 
 - Résumé des études menées sur les dispositifs d’allègements fiscaux liés aux dépenses de R&D :
 

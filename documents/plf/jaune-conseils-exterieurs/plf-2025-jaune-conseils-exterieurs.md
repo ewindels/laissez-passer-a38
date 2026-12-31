@@ -108,7 +108,6 @@ La fiabilité des informations dépend du niveau de qualité comptable des écri
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 7 -->
 
 # 1. Orientations stratégiques
 
@@ -143,7 +142,6 @@ La circulaire précitée définit un dispositif de contrôle interne à mettre e
 Ce dispositif a pour objectif de s’assurer que le recours à un prestataire externe est bien justifié (en raison de l’absence de disponibilités, de compétences ou de ressources internes permettant de répondre au besoin). Il vérifie la qualité de la transcription des besoins dans le bon de commande et l’adéquation du prix à la prestation demandée. Il s’assure du respect des règles, notamment d’exclusivité, des marchés concernés par le besoin identifié.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Recours aux conseils extérieurs PLF -->
 
 Des objectifs d’économies ont été assignés aux secrétaires généraux des ministères. Ainsi en 2022, les prestations intellectuelles engagées devaient être réduites de 15 % par rapport aux dépenses constatées en 2021. Pour 2023, l’objectif assigné était de réduire de 35 % les engagements annuels de l’Etat par rapport aux autorisations d’engagement consommées en 2021. Finalement une baisse de 73 % a été enregistrée, dépassant largement les objectifs fixés.
 
@@ -162,7 +160,6 @@ Le recours par la DITP à des prestations intellectuelles bénéficie pour l’e
 Depuis 2022, des moyens supplémentaires ont été affectés à la DITP pour internaliser les expertises nécessaires à ses missions et renforcer le service de conseil interne. Ainsi, depuis 2023, les seules missions pour lesquelles il a été fait appel à des consultants externes concernent l’accompagnement de plusieurs académies du ministère de l’Education nationale pour améliorer l’efficacité de leurs services RH, un programme d’amélioration de la qualité des services rendus aux étudiants dans les universités et la formation d’un réseau de formateurs au sein des services déconcentrés du ministère de l’éducation nationale et de la jeunesse. En effet, compte tenu de la nécessité d’accompagner plusieurs sites, un renfort capacitaire de consultants externes était nécessaire. Toutes les autres missions lancées depuis 2023 ont été menées avec des équipes composées intégralement d’agents du service « conseil interne » de la DITP.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 9 -->
 
 En 2024, la loi de finances initiale (LFI) a ouvert 20 ETP complémentaires pour créer l’Agence de conseil interne de l’Etat, rattachée au délégué interministériel à la transformation publique avec un effectif de 55 ETPT. Au-delà des missions conduites avec ses ressources pour d’autres administrations, l’Agence développe des activités de formation, de partage des connaissances et d’animation de communautés à destination des agents de l’Etat impliqués dans des activités de transformation publique.
 
@@ -183,7 +180,6 @@ Depuis sa création en janvier 2022 et à fin juin 2024, le PIAPI a fait l’obj
 Le PIAPI a ainsi participé à 36 comités d’engagement ministériels ayant examiné 53 dossiers requérant un avis DITP en application de la circulaire Premier ministre du 19 janvier 2022. Sur ces 53 dossiers, ont été rendus 30 avis favorables et 6 avis défavorables, 4 ont été renvoyés dans la perspective d’une internalisation totale ou partielle, et 13 n’ont au final pas requis d’avis DITP. Les autres sollicitations ont consisté pour 97 d’entre elles à du conseil métier (demande d’expertise et de méthode sur des expressions de besoin, demande d’orientation sur le support contractuel adapté au besoin, conseil sur les bonnes pratiques de contractualisation avec un prestataire de conseil, … ) ; pour 42 d’entre elles sur des précisions relatives à l’application de la circulaire Premier ministre du 19 janvier 2022 ; pour 75 d’entre elles sur des questions relatives à l’utilisation des marchés de prestations intellectuelles de conseil.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Recours aux conseils extérieurs PLF -->
 
 #### Nouvel accord-cadre DITP
 
@@ -216,7 +212,6 @@ De plus, le droit de suite est limité pour les premier et deuxième lots. L’a
 Il reprend le principe de rotation entre prestataires dans l’attribution des commandes (règle dite du « tourniquet » : le titulaire ayant eu le montant de commande le plus faible doit réaliser la prochaine mission). L’attribution des commandes se fait donc selon des règles d’attribution transparentes définies dans l’accord-cadre. Il détaille également les pénalités applicables au regard de ces nouvelles exigences.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 11 -->
 
 #### 2. Déontologie et prévention des conflits d’intérêt
 
@@ -239,7 +234,6 @@ En sus des réunions semestrielles organisées par la DITP, l’accord-cadre pr�
 Désormais, tout livrable réalisé entièrement par le prestataire doit être rédigé selon sa charte graphique. Pour les livrables coréalisés, le livrable est présenté au format de la charte graphique de l’administration commanditaire avec mention du nom du prestataire contributeur et une information sur les travaux qu’il a réalisés.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Recours aux conseils extérieurs PLF -->
 
 Conformément aux clauses de confidentialité et de secret des affaires, les prestataires ne peuvent se prévaloir des missions menées auprès de l’administration dans le cadre de leurs démarches commerciales – seule la mention de l’administration dans un portefeuille « client » est autorisée.
 
@@ -284,7 +278,6 @@ MC MENJ MTE DITP ADEME MS MEF CNSA MI ARS NA ASP MASA SPM MJ MAE
 #### Lot 1 Lot 2 Lot 3
 
 <!-- p. 13 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 13 -->
 
 # Evolution des montants commandés (TTC)
 
@@ -367,7 +360,6 @@ Exemples de missions lancées en 2024 par la DITP totalement internalisées :
 -Amélioration de la qualité de service de la fonction RH à l'APHM
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Recours aux conseils extérieurs PLF -->
 
 -Amélioration de la politique d’évaluation de la protection du secret
 
@@ -402,7 +394,6 @@ Dans ses processus internes, la DITP est dotée d’un comité d’engagement po
 Le montant des engagements 2023 a diminué de 47 % par rapport à 2022 et de 73 % par rapport à 2021. L’objectif de réduire de 35 % les engagements de l’Etat par rapport aux autorisations d’engagement consommées en 2021 a donc été dépassé.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 15 -->
 
 ### Répartition des engagements par ministère
 
@@ -438,7 +429,6 @@ Le montant des engagements 2023 a diminué de 47 % par rapport à 2022 et de 73 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p016-t160 pages=16-17 -->
 - **Titre** : Répartition des engagements par mission du budget de l’État
@@ -482,7 +472,6 @@ Le montant des engagements 2023 a diminué de 47 % par rapport à 2022 et de 73 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 17 -->
 
 En 2023, la mission Défense représente la première mission en montant d’engagements, avec 25 % des dépenses constatées.
 
@@ -544,7 +533,6 @@ En 2023, la mission Défense représente la première mission en montant d’eng
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p020-t322 pages=20 -->
 - **Titre** : Part des dépenses dans le total des crédits alloués au programme
@@ -566,7 +554,6 @@ En 2023, la mission Défense représente la première mission en montant d’eng
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 21 -->
 
 <!-- tableau id=p021-t116 pages=21 -->
 | Programmes P.178 – Préparation et emploi des forces | AE consommées 2022 6 759 919 € | AE ouvertes en LFI 2022 14 892 868 961 € | Part 2022 0,045% | AE consommées 2023 4 384 261 € | AE ouvertes en LFI 2023 12 559 533 323 € | Part 2023 0,035% |
@@ -593,7 +580,6 @@ En 2023, la mission Défense représente la première mission en montant d’eng
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p022-t116 pages=22 -->
 | Programmes | AE consommées 2022 | AE ouvertes en LFI 2022 | Part 2022 | AE consommées 2023 | AE ouvertes en LFI 2023 | Part 2023 |
@@ -624,7 +610,6 @@ En 2023, la mission Défense représente la première mission en montant d’eng
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 23 -->
 
 <!-- tableau id=p023-t116 pages=23 -->
 | Programmes P.731 – Opérations en capital intéressant les participations financières de l'État | AE consommées 2022 / | AE ouvertes en LFI 2022 7 707 000 000 € | Part 2022 / | AE consommées 2023 / | AE ouvertes en LFI 2023 10 531 000 000 € | Part 2023 / |
@@ -649,7 +634,6 @@ En 2023, la mission Défense représente la première mission en montant d’eng
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p024-t116 pages=24-26 -->
 | Programmes | AE consommées 2022 | AE ouvertes en LFI 2022 | Part 2022 | AE consommées 2023 | AE ouvertes en LFI 2023 | Part 2023 |
@@ -716,10 +700,8 @@ En 2023, la mission Défense représente la première mission en montant d’eng
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Recours aux conseils extérieurs PLF -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 27 -->
 
 <!-- tableau id=p027-t116 pages=27 -->
 | Programmes P.359 – Présidence française du Conseil de l’UE en 2022 | AE consommées 2022 791 414 € | AE ouvertes en LFI 2022 23 400 951 € | Part 2022 3,382% | AE consommées 2023 / | AE ouvertes en LFI 2023 / | Part 2023 / |
@@ -743,7 +725,6 @@ En 2023, la mission Défense représente la première mission en montant d’eng
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p028-t116 pages=28 -->
 | Programmes | AE consommées 2022 | AE ouvertes en LFI 2022 | Part 2022 | AE consommées 2023 | AE ouvertes en LFI 2023 | Part 2023 |
@@ -769,7 +750,6 @@ En 2023, la mission Défense représente la première mission en montant d’eng
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 29 -->
 
 <!-- tableau id=p029-t116 pages=29 -->
 | Programmes P.794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables … | AE consommées 2022 / Ministère du | AE ouvertes en LFI 2022 6 500 000 € travail, du plein emploi | Part 2022 / et de l’insertion | AE consommées 2023 / l’insertion | AE ouvertes en LFI 2023 8 500 000 € | Part 2023 / |
@@ -787,7 +767,6 @@ En 2023, la mission Défense représente la première mission en montant d’eng
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recours aux conseils extérieurs PLF -->
 
 ### Répartition des commandes de conseils extérieurs par titulaire
 
@@ -853,7 +832,6 @@ Entre le 1er janvier 2022 et le 31 décembre 2023, l’État a passé commande d
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p032-t436 pages=32-33 -->
 - **Titre** : Le tableau ci-dessous apporte des précisions sur les prestataires les commandes passées auprès de l’UGAP en 2023, supérieures à 100 000 € :
@@ -881,7 +859,6 @@ Entre le 1er janvier 2022 et le 31 décembre 2023, l’État a passé commande d
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 33 -->
 
 <!-- tableau id=p033-t556 pages=33 -->
 - **Titre** : 2) CAPGEMINI CONSULTING
@@ -910,7 +887,6 @@ Entre le 1er janvier 2022 et le 31 décembre 2023, l’État a passé commande d
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p034-t339 pages=34 -->
 - **Titre** : Le montant de ces commandes représente 50 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 3) INOP'S
@@ -939,7 +915,6 @@ Entre le 1er janvier 2022 et le 31 décembre 2023, l’État a passé commande d
 Le montant de ces commandes représente 60 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 35 -->
 
 <!-- tableau id=p035-t132 pages=35 -->
 - **Titre** : 4) ERNST ET YOUNG ADVISORY
@@ -978,7 +953,6 @@ Le montant de ces commandes représente 60 % du total des engagements réalisés
 Le montant de ces commandes représente 27 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p036-t132 pages=36 -->
 - **Titre** : 5) EUROGROUP CONSULTING FRANCE
@@ -1016,7 +990,6 @@ Le montant de ces commandes représente 27 % du total des engagements réalisés
 Le montant de ces commandes représente 22 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 37 -->
 
 <!-- tableau id=p037-t145 pages=37 -->
 - **Titre** : 6) RESEAU DES ACHETEURS HOSPITALIERS (RESAH)
@@ -1063,7 +1036,6 @@ Le ministère des armées a fait valoir que le détail de ces informations néce
 Le montant de ces commandes représente 90 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p038-t132 pages=38 -->
 - **Titre** : 9) CLIFFORD CHANCE EUROPE LLP
@@ -1110,7 +1082,6 @@ Le montant de ces commandes représente 90 % du total des engagements réalisés
 Le montant de ces commandes représente 91 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 39 -->
 
 <!-- tableau id=p039-t132 pages=39 -->
 - **Titre** : 11) ORRICK HERRINGTON ET SUTCLIFFE (EUROPE)
@@ -1161,7 +1132,6 @@ Le montant de ces commandes représente 91 % du total des engagements réalisés
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p040-t197 pages=40 -->
 - **Titre** : Le montant de ces commandes représente 21 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 13) PARTIES PRENANTES
@@ -1211,7 +1181,6 @@ Le montant de ces commandes représente 91 % du total des engagements réalisés
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 41 -->
 
 <!-- tableau id=p041-t285 pages=41 -->
 - **Titre** : Le montant de ces commandes représente 25 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général. 15) THE BOSTON CONSULTING GROUP ET CIE
@@ -1243,7 +1212,6 @@ Le montant de ces commandes représente 91 % du total des engagements réalisés
 Le montant de ces commandes représente 87 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p042-t132 pages=42 -->
 - **Titre** : 16) DE GAULLE FLEURANCE & ASSOCIES
@@ -1287,7 +1255,6 @@ Le montant de ces commandes représente 87 % du total des engagements réalisés
 Le montant de ces commandes représente 100 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 43 -->
 
 <!-- tableau id=p043-t132 pages=43 -->
 - **Titre** : 18) BEARINGPOINT FRANCE SAS
@@ -1338,7 +1305,6 @@ Le montant de ces commandes représente 100 % du total des engagements réalisé
 Le montant de ces commandes représente 69 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p044-t145 pages=44 -->
 - **Titre** : 20) ALGOE
@@ -1370,14 +1336,12 @@ Le montant de ces commandes représente 69 % du total des engagements réalisés
 Le montant de ces commandes représente 24 % du total des engagements réalisés en 2022 et 2023 auprès de ce fournisseur sur le budget général.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 45 -->
 
 ### Répartition des commandes de conseils extérieurs par nature d’achat
 
 #### Graphique de répartition par nature d’achat
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Recours aux conseils extérieurs PLF -->
 
 # 2. Politiques ministérielles de recours aux conseils extérieurs
 
@@ -1396,7 +1360,6 @@ La mise en place d’un comité ministériel permet un contrôle a priori pour l
 La représentation du Conseil Général de l'Alimentation, de l'Agriculture et des Espaces ruraux au comité d’engagement ministériel permet d’identifier les projets pouvant être inscrits dans le plan de charge de l’inspection générale. Par ailleurs, lors de la présentation des dossiers est examinée la possibilité d’internaliser le processus. Le choix de recourir à des conseils extérieurs prend en compte la plus-value d’une telle prestation par rapport à une expertise interne. Cette analyse s’appuie sur le contenu de la prestation, la technicité et/ou la complexité des problématiques, les délais impartis et à l'évaluation des compétences disponibles en interne.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 47 -->
 
 ### 2.1.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
@@ -1450,7 +1413,6 @@ Le montant des engagements en 2023 a diminué de 58 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Recours aux conseils extérieurs PLF -->
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2023
 
@@ -1490,7 +1452,6 @@ Le montant des engagements en 2023 a diminué de 58 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 49 -->
 
 <!-- tableau id=p049-t127 pages=49 -->
 | B.R.L. INGENIERIE SIREN n° 391484862 Numéro de commande 1512192563 | B.R.L. INGENIERIE SIREN n° 391484862 Numéro de commande 1512192563 |
@@ -1526,7 +1487,6 @@ Le montant des engagements en 2023 a diminué de 58 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p050-t114 pages=50 -->
 | DEBARD PAVLIC ASSOCIES SIREN n° 882556236 Numéro de commande 1512008546 | DEBARD PAVLIC ASSOCIES SIREN n° 882556236 Numéro de commande 1512008546 |
@@ -1573,7 +1533,6 @@ Le montant des engagements en 2023 a diminué de 58 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 51 -->
 
 ### 2.1.5) Analyse du ministère sur les données de consommation présentées
 
@@ -1604,7 +1563,6 @@ La création de l’Agence ministérielle de conseil (AMC) au sein de la DTPM co
 -les besoins de conseil sont recensés par l’AMC bien en amont de tout processus d’achat en mobilisant un réseau de correspondants au sein de chaque grand subordonné ; - un comité d’orientation stratégique (COS) est installé pour, d’une part, définir les priorités d’intervention de l’Agence et, d’autre part, valider tout besoin de prestations externes supérieur à 500 k€. Il tient lieu de comité d’engagement (une comitologie ad hoc étant par ailleurs mise en place pour les besoins d’un montant inférieur, par subsidiarité du COS) ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Recours aux conseils extérieurs PLF -->
 
 -l’arbitrage quant au recours à un prestataire externe est réalisé par l’AMC en fonction de sa capacité à faire (plan de charge, compétences) et de la nature du besoin en veillant notamment à ce qu’elle se positionne prioritairement sur les chantiers de transformation stratégiques. Cet arbitrage peut conduire à différents cas de figures :
 
@@ -1627,7 +1585,6 @@ Des dispositions de contrôle interne sont mises en œuvre tout au long du proce
 -pour la capitalisation et le transfert de compétences : l’ensemble des livrables est transmis à l’AMC pour capitalisation et les dispositifs de transfert de compétences font partie des critères de sélection intégrés dès la réalisation du cahier des charges et utilisés lors de l’analyse des offres.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 53 -->
 
 ### 2.2.3) Développement et valorisation des compétences de conseil en interne
 
@@ -1665,7 +1622,6 @@ Les missions de l’AMC sont articulées avec le Contrôle général des Armées
 - 18 % au titre des prestations réalisées par des personnes publiques.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p054-t139 pages=54 -->
 - **Titre** : Détail des AE consommées par programme budgétaire
@@ -1722,7 +1678,6 @@ Le montant des engagements en 2023 a augmenté de 26 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 55 -->
 
 <!-- tableau id=p055-t257 pages=55 -->
 |  | PRICEWATERHOUSECOOPERS ADVISORY SIREN n° 338112733 |
@@ -1762,7 +1717,6 @@ Le montant des engagements en 2023 a augmenté de 26 % par rapport à 2022.
 Depuis 2022, une application dédiée de datavisualisation (QlikSense) a été mise à la disposition des responsables de programme. Cette application, en recensant automatiquement des données de consommation à flux tendu, permet aux responsables de programme de disposer d’une vision précise, en temps réel, de leur taux de consommation du plafond autorisé en cours d’année. Cet outil a également permis d’éviter toute erreur de périmètre et de contrôler d’éventuelles erreurs d’imputation.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Recours aux conseils extérieurs PLF -->
 
 ## 2.3. Ministère de la Culture
 
@@ -1789,7 +1743,6 @@ Le ministère de la Culture constate que la mise en place d’un dispositif mini
 Le ministère de la Culture tente depuis 2024 de solliciter autant que faire se peut l’Inspection générale des affaires culturelles (IGAC) en amont de toute demande de conseil externe en stratégie ou organisation de la part des directions ou services en vue de questionner a priori la pertinence et la capacité à internaliser la réalisation du besoin, quel que soit le montant estimé.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 57 -->
 
 ### 2.3.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
@@ -1841,7 +1794,6 @@ Le montant des engagements en 2023 a diminué de 14 % par rapport à 2022.
 ### Les 10 commandes suivantes représentent 39 % des prestations de conseil engagées par le ministère en 2023 sur le périmètre de suivi.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p058-t114 pages=58 -->
 | SIA PARTNERS SIREN n°423507730 Numéro de commande 1406160369 | SIA PARTNERS SIREN n°423507730 Numéro de commande 1406160369 |
@@ -1888,7 +1840,6 @@ Le montant des engagements en 2023 a diminué de 14 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 59 -->
 
 <!-- tableau id=p059-t114 pages=59 -->
 | THE BOSTON CONSULTING GROUP ET CIE SIREN n°722055738 Numéro de commande 1406246520 | THE BOSTON CONSULTING GROUP ET CIE SIREN n°722055738 Numéro de commande 1406246520 |
@@ -1935,7 +1886,6 @@ Le montant des engagements en 2023 a diminué de 14 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p060-t124 pages=60 -->
 | UNION DES GROUPEMENTS D'ACHATS | SIREN n°776056467 |  |
@@ -1963,7 +1913,6 @@ L’effort du ministère de la Culture a notamment porté sur les prestations in
 Le ministère de la Culture constate parallèlement que la mise en place d’un dispositif ministériel d’engagement est l’occasion pour les directions et services de s’interroger plus avant sur l’opportunité de recourir à des prestations intellectuelles réalisées par des consultants extérieurs, sur la perspective d’une mutualisation des supports, ou sur les possibilités d’internaliser la prestation. Il présente en ce sens en 2023 une nette diminution des autorisations d’engagement (-13,6%) par rapport à 2022 sur le périmètre de suivi.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 61 -->
 
 ## 2.4. Ministère de l’Économie, des Finances et de la Souveraineté Industrielle et Numérique et Ministère de la Transformation et de la Fonction publiques
 
@@ -1994,7 +1943,6 @@ Ce dispositif, associant les inspections et conseils généraux ministériels, r
 Un dispositif de contrôle interne a priori a été institué pour toutes commandes de prestations intellectuelles, quel que soit le montant. Il repose sur (i) une programmation annuelle des engagements à venir de prestations intellectuelles et (ii) une procédure de validation préalable du recours à un prestataire extérieur. Le dispositif d’encadrement couvre actuellement 15 groupes de marchandises, déterminés en fonction des enjeux des MEF.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Recours aux conseils extérieurs PLF -->
 
 La mise en œuvre de ce dispositif repose sur une mobilisation forte des différents acteurs ministériels impliqués :
 
@@ -2030,7 +1978,6 @@ Par ailleurs, plusieurs marchés de conseil prévoient la constitution d’équi
 (1) La répartition des retraitements opérés en 2023 est la suivante :
 
 <!-- p. 63 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 63 -->
 
 - 96 % au titre de prestations pour lesquelles le ministère n’a pas de marge de manœuvre ou rendues indispensables à l’exercice d’activités spécifiques,
 
@@ -2082,7 +2029,6 @@ Le montant des engagements en 2023 a diminué de 74 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p064-t114 pages=64 -->
 | MTFP : natures d’achat | + | AE 2022 | AE 2023 |
@@ -2125,7 +2071,6 @@ Le montant des engagements en 2023 a diminué de 74 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 65 -->
 
 <!-- tableau id=p065-t114 pages=65 -->
 | THE BOSTON CONSULTING GROUP ET CIE SIREN n° 722055738 Numéro de commande 1406342259 | THE BOSTON CONSULTING GROUP ET CIE SIREN n° 722055738 Numéro de commande 1406342259 |
@@ -2172,7 +2117,6 @@ Le montant des engagements en 2023 a diminué de 74 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p066-t126 pages=66 -->
 | DARROIS VILLEY BROCHIER SIREN n° 330940412 Numéro de commande 1406227284 | DARROIS VILLEY BROCHIER SIREN n° 330940412 Numéro de commande 1406227284 |
@@ -2215,7 +2159,6 @@ Le montant des engagements en 2023 a diminué de 74 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 67 -->
 
 <!-- tableau id=p067-t149 pages=67 -->
 - **Titre** : Les 10 commandes suivantes représentent 68 % des prestations de conseil engagées par le ministère de la transformation et de la fonction publiques en 2023 sur le périmètre de suivi.
@@ -2264,7 +2207,6 @@ Le montant des engagements en 2023 a diminué de 74 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p068-t124 pages=68 -->
 | THOMAS LEGRAND CONSULTANTS | SIREN n° 507565117 |  |
@@ -2308,7 +2250,6 @@ Le montant des engagements en 2023 a diminué de 74 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 69 -->
 
 <!-- tableau id=p069-t127 pages=69 -->
 | ALPHA ET OMEGA SIREN n° 392145504 Numéro de commande 1511816055 | ALPHA ET OMEGA SIREN n° 392145504 Numéro de commande 1511816055 |
@@ -2345,7 +2286,6 @@ Les effets du dispositif d’encadrement se sont renforcés sur le premier semes
 Au sein de ces ministères, plusieurs dispositifs sont prévus pour encadrer le recours aux prestations intellectuelles.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Recours aux conseils extérieurs PLF -->
 
 Au niveau ministériel, pour les marchés les plus sollicités ou les prestations courantes, les procédures de recours aux prestations intellectuelles sont centralisées au sein des directions « métier ». La Direction des Affaires Juridiques (DAJ) constitue par exemple le guichet unique pour le recours à des prestations juridiques pour l’ensemble des directions : la DAJ centralise les demandes et vérifie qu’elle ne dispose pas des ressources en interne pour répondre au besoin exprimé. Elle est également responsable de suivi de la prestation et de l’archivage des livrables. Par ailleurs, un comité ministériel d’engagement est saisi pour l’ensemble des besoins supérieurs à 150 000 € TTC pour les prestations de conseil en stratégie et organisation.
 
@@ -2366,7 +2306,6 @@ Par ailleurs, concernant les ressources internes permettant de limiter le recour
 Cette structure ancienne permet d’internaliser au bénéfice des trois ministères des prestations de conseil en stratégie et organisation notamment. Comme le souligne la Cour des comptes, les missions réalisées par les 4 experts de la CCI annuellement totalisent environ 800 jours-hommes, représentant un coût estimé en cas d’externalisation d’environ 960 000 € HT.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 71 -->
 
 ### 2.5.4) Détail des dépenses de conseil extérieur réalisées par le ministère :
 
@@ -2422,7 +2361,6 @@ Cette structure ancienne permet d’internaliser au bénéfice des trois minist�
 Le montant des engagements en 2023 a diminué de 72 % par rapport à 2022.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p072-t142 pages=72 -->
 - **Titre** : Détail des AE consommées par nature d’achat
@@ -2467,7 +2405,6 @@ Le montant des engagements en 2023 a diminué de 72 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 73 -->
 
 <!-- tableau id=p073-t114 pages=73 -->
 | DOMOSCIO SIREN n° 794412122 Numéro de commande 1406346513 | DOMOSCIO SIREN n° 794412122 Numéro de commande 1406346513 |
@@ -2514,7 +2451,6 @@ Le montant des engagements en 2023 a diminué de 72 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p074-t129 pages=74 -->
 | ACCENTURE SIREN n° 732075312 Numéro de commande 1406370114 | ACCENTURE SIREN n° 732075312 Numéro de commande 1406370114 |
@@ -2561,7 +2497,6 @@ Le montant des engagements en 2023 a diminué de 72 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 75 -->
 
 <!-- tableau id=p075-t152 pages=75 -->
 - **Titre** : Les 10 commandes suivantes représentent l’intégralité des prestations de conseil engagées par le ministère des sports et des Jeux olympiques et paralympiques en 2023 sur le périmètre de suivi.
@@ -2610,7 +2545,6 @@ Le montant des engagements en 2023 a diminué de 72 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p076-t129 pages=76 -->
 | C.G. CONSEIL SIREN n°437614555 Numéro de commande 1511792720 | C.G. CONSEIL SIREN n°437614555 Numéro de commande 1511792720 |
@@ -2657,7 +2591,6 @@ Le montant des engagements en 2023 a diminué de 72 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 77 -->
 
 <!-- tableau id=p077-t114 pages=77 -->
 | MADAME BOVARY SIREN n° 801225996 Numéro de commande 1406058030 | MADAME BOVARY SIREN n° 801225996 Numéro de commande 1406058030 |
@@ -2706,7 +2639,6 @@ Le montant des engagements en 2023 a diminué de 72 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p078-t129 pages=78 -->
 | MADAME BOVARY SIREN n°801225996 Numéro de commande 1406075918 | MADAME BOVARY SIREN n°801225996 Numéro de commande 1406075918 |
@@ -2753,7 +2685,6 @@ Le montant des engagements en 2023 a diminué de 72 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 79 -->
 
 <!-- tableau id=p079-t129 pages=79 -->
 | MADAME BOVARY SIREN n°801225996 Numéro de commande 1406075914 | MADAME BOVARY SIREN n°801225996 Numéro de commande 1406075914 |
@@ -2800,7 +2731,6 @@ Le montant des engagements en 2023 a diminué de 72 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Recours aux conseils extérieurs PLF -->
 
 ### 2.5.5) Analyse du ministère sur les données de consommation présentées
 
@@ -2823,7 +2753,6 @@ La responsable ministérielle des achats est saisie de toute demande d’achats 
 Le recours par le MEAE aux cabinets de conseil est strictement limité aux prestations pour lesquelles il ne dispose pas des compétences techniques nécessaires. Dans le cadre de son agenda de la transformation adopté en 2024, le MEAE a piloté plusieurs projets de réorganisation en faisant exclusivement appel à ses propres ressources humaines en matière d’expertise. A noter que le dispositif mis en place depuis le 20/04/2022 a eu pour conséquence d’améliorer la qualité d’imputation comptable et de renforcer dans les marchés des clauses spécifiques dédiées au suivi et au pilotage des prestations externalisées.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 81 -->
 
 ### 2.6.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
@@ -2876,7 +2805,6 @@ Le montant des engagements en 2023 a augmenté de 271 % par rapport à 2022.
 ### Les 10 commandes suivantes représentent 99 % des prestations de conseil engagées par le ministère en 2023 sur le périmètre de suivi.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p082-t114 pages=82 -->
 | TECHNOPOLIS FRANCE SIREN n° 419706635 Numéro de commande 1000174144 | TECHNOPOLIS FRANCE SIREN n° 419706635 Numéro de commande 1000174144 |
@@ -2920,7 +2848,6 @@ Le montant des engagements en 2023 a augmenté de 271 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 83 -->
 
 <!-- tableau id=p083-t114 pages=83 -->
 | VRAIMENT VRAIMENT SIREN n° 750741456 Numéro de commande 1512298507 | VRAIMENT VRAIMENT SIREN n° 750741456 Numéro de commande 1512298507 |
@@ -2967,7 +2894,6 @@ Le montant des engagements en 2023 a augmenté de 271 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p084-t114 pages=84 -->
 | Cabinet individuel d’avocat SIREN n° 382586352 Numéro de commande 2201394840 | Cabinet individuel d’avocat SIREN n° 382586352 Numéro de commande 2201394840 |
@@ -3002,7 +2928,6 @@ Le marché Ernst & Young a été notifié le 2 novembre 2023 (pour une période 
 Le marché Premium Consulting a été notifié le 20 avril 2022 pour une durée de 48 mois et pour un montant de 140 000 € HT. Ce marché a été passé en application de l’article 29 du décret n° 2022-633 du 22 avril 2022 relatif à la protection sociale complémentaire en matière de couverture des frais occasionnés par une maternité, une maladie ou un accident dans la fonction publique de l'Etat qui dispose :
 
 <!-- p. 85 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 85 -->
 
 « La commission paritaire de pilotage et de suivi est présidée par l’employeur et composée : 1) D’un représentant titulaire et de deux représentants suppléants désignés par chacune des organisations syndicales représentatives mentionnées au 2 de l’article L. 221-3 du code général de la fonction publique ; 2) De représentants de l’employeur public de l’Etat désignés par l’autorité administrative compétente. Les voix de chacun des représentants mentionnés au 1 sont proportionnelles au nombre de suffrages recueillis par l’organisation syndicale pour la composition du comité social d’administration. Les représentants de l’employeur public disposent d’un nombre de voix égal à celui du collège des organisations syndicales. La commission paritaire de pilotage et de suivi adopte un règlement intérieur. Elle est assistée par un expert indépendant, compétent en matière d’actuariat ».
 
@@ -3029,7 +2954,6 @@ Enfin, le ministère a renforcé le respect des bonnes pratiques dans l’exécu
 Certains points du dispositif adapté sont en cours de validation.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Recours aux conseils extérieurs PLF -->
 
 ### 2.7.2) Mesures de contrôle interne déployées par le ministère
 
@@ -3092,7 +3016,6 @@ A titre d’exemple, lors de la saisine du comité d’engagement ministériel p
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 87 -->
 
 ### Le montant des engagements en 2023 a diminué de 25 % par rapport à 2022.
 
@@ -3136,7 +3059,6 @@ A titre d’exemple, lors de la saisine du comité d’engagement ministériel p
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p088-t274 pages=88 -->
 |  | CHAPSVISION SIREN n°851035329 |
@@ -3173,7 +3095,6 @@ A titre d’exemple, lors de la saisine du comité d’engagement ministériel p
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 89 -->
 
 <!-- tableau id=p089-t114 pages=89 -->
 | ACESTE SIREN n°352594857 Numéro de commande 1000157271 | ACESTE SIREN n°352594857 Numéro de commande 1000157271 |
@@ -3221,7 +3142,6 @@ A titre d’exemple, lors de la saisine du comité d’engagement ministériel p
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p090-t114 pages=90 -->
 | UNION DES GROUPEMENTS D'ACHATS SIREN n°776056467 Numéro de commande 1511713426 | UNION DES GROUPEMENTS D'ACHATS SIREN n°776056467 Numéro de commande 1511713426 |
@@ -3257,7 +3177,6 @@ Une nouvelle note relative à l’encadrement du recours aux prestations intelle
 -d’un examen a priori des prestations relatives aux audits et conseils en stratégie des systèmes d’information (GM 33.04.01) ;
 
 <!-- p. 91 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 91 -->
 
 -et d’un contrôle a priori pour les prestations relatives aux conseils en urbanisation, aux méthodes relatives au système d’information, aux expertises techniques et aux projets applicatifs (GM 33.04.02, 33.04.03, 33.04.04, 33.04.05).
 
@@ -3288,7 +3207,6 @@ Cependant, pour l’essentiel, les besoins exprimés de commandes de prestations
 - les compétences sont très spécifiques, techniques et le besoin est souvent ponctuel : il n’y a pas dans ce contexte nécessité de pérenniser les compétences au sein des programmes ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Recours aux conseils extérieurs PLF -->
 
 - les recrutements des profils liés à cette typologie de prestation sont difficiles : jusqu’à 18 mois parfois pour cibler le besoin et procéder au recrutement. Les rémunérations sont peu attractives en compa-raison des structures privées, voire d’autres personnes publiques.
 
@@ -3337,7 +3255,6 @@ Le montant des engagements en 2023 a diminué de 49 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 93 -->
 
 ### Liste des 10 plus importantes commandes engagées par le ministère en 2023
 
@@ -3377,7 +3294,6 @@ Le montant des engagements en 2023 a diminué de 49 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p094-t114 pages=94 -->
 | ITINERE CONSEIL SIREN n°532521242 Numéro de commande 1511725731 | ITINERE CONSEIL SIREN n°532521242 Numéro de commande 1511725731 |
@@ -3424,7 +3340,6 @@ Le montant des engagements en 2023 a diminué de 49 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 95 -->
 
 <!-- tableau id=p095-t124 pages=95 -->
 | DE GAULLE FLEURANCE & ASSOCIES | SIREN n°439534835 |  |
@@ -3466,7 +3381,6 @@ Un suivi centralisé a été mis en place au sein du secrétariat général (ser
 De plus, organisé dans le cadre du contrôle interne financier, au travers d’une cartographie des risques et d’un plan d’action ministériel (PAM) depuis 2023, un pilotage centralisé des prestations intellectuelles permet une maîtrise satisfaisante des dépenses.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Recours aux conseils extérieurs PLF -->
 
 ## 2.9. Services du Premier ministre
 
@@ -3509,7 +3423,6 @@ La direction des services administratifs et financiers (DSAF) du Premier ministr
 - Soutien dans les travaux de conception, de formulation, d’animation de séminaires/ateliers, de restitu-tion et de synthèses.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 97 -->
 
 Cette équipe de consultants internes est actuellement mobilisée pour accompagner les services dans la conception de certains projets structurants, notamment :
 
@@ -3572,7 +3485,6 @@ Cette équipe de consultants internes est actuellement mobilisée pour accompagn
 Le montant des engagements en 2023 a diminué de 21 % par rapport à 2022.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p098-t142 pages=98 -->
 - **Titre** : Détail des AE consommées par nature d’achat
@@ -3617,7 +3529,6 @@ Le montant des engagements en 2023 a diminué de 21 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 99 -->
 
 <!-- tableau id=p099-t114 pages=99 -->
 | EUROGROUP CONSULTING FRANCE SIREN n° 323912998 Numéro de commande 1406194199 | EUROGROUP CONSULTING FRANCE SIREN n° 323912998 Numéro de commande 1406194199 |
@@ -3664,7 +3575,6 @@ Le montant des engagements en 2023 a diminué de 21 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p100-t137 pages=100 -->
 | USIDE | SIREN n° 378989461 |  |
@@ -3704,7 +3614,6 @@ Le montant des engagements en 2023 a diminué de 21 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 101 -->
 
 ### 2.9.5) Analyse du ministère sur les données de consommation présentées
 
@@ -3731,7 +3640,6 @@ La circulaire du Premier ministre du 19 janvier 2022 a conduit, au sein des mini
 -Note du secrétaire général en date du 14 juin 2023 définissant les plafonds 2023 par programme et renforçant ainsi le dispositif de suivi des dépenses engagées en matière de prestations intellectuelles.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Recours aux conseils extérieurs PLF -->
 
 -Instruction N°SGMCAS/Pôle Santé-ARS/Pôle Modernisation/2024/98 du 27 juin 2024 visant à améliorer l’encadrement et le suivi du recours aux prestations intellectuelles et aux prestations intellectuelles informatiques dans les agences régionales de santé (ARS).
 
@@ -3748,7 +3656,6 @@ En lien avec les différents dispositifs internes cités précédemment, certain
 - Renforcement du suivi des dépenses au-delà des comptes rendus de gestion (CRG) avec des actions plus ciblées menées par le contrôle de gestion de la DFAS/SDADD. Un contrôle renforcé de la correcte imputation est exercé par le bureau de l’exécution de la dépense de la sous-direction des affaires financières (DFAS/SDAF). Par ailleurs, pour disposer d’une vision globale du recours aux prestations intellectuelles, le tableau de bord de pilotage du Secrétaire Général a intégré dès janvier 2023 un indicateur de suivi des dépenses de prestations intellectuelles mensuel qui concerne tout le périmètre ministériel sur différents axes d’analyse : programme budgétaire, mission, groupe de marchandises. La DFAS envoie mensuellement l’état des consommations aux RPA/ RPROG et/ou RBOP et en informe les cabinets ministériels. Elle adresse également ce bilan au CBCM. Cet état fait apparaître des alertes sur les niveaux de consommation rapportés à la cible d’économies préalablement définie. Spécifiquement sur le secteur travail/emploi, les achats des services territoriaux sont intégrés à la programmation établie par la DGT et la DGEFP. Il est demandé aux directeurs des DREETS de mettre en place localement un dispositif de contrôle interne en amont du visa de l’engagement de ces dépenses. Le recours aux centrales d’achat doit faire l’objet d’une sollicitation préalable de la DFAS de même que sur le choix du groupe de marchandise.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 103 -->
 
 - Simplification de la « fiche d’instruction achat PI » à la suite de la mise en œuvre du nouveau marché de prestations de conseil de la DITP, notifié en janvier 2023 permettant un meilleur accompagnement des directions dans le cadre de leur achat de prestations intellectuelles.
 
@@ -3773,7 +3680,6 @@ L’inspection générale des affaires sociales (IGAS) constitue également une 
 Plus spécifiquement, pour les projets relevant du périmètre du comité ministériel d’engagement, l’IGAS est interrogée par le secrétariat général pour tout projet supérieur à 500 000 € TTC, qui s’assure, dans un premier temps, que la prestation envisagée dans l’expression de besoin ne correspond pas à une mission récemment réalisée ou en cours. Dans un second temps, elle se prononce sur l’opportunité que la mission puisse lui être confiée, en cohérence avec ses missions, ses compétences techniques et les autres sollicitations de ses ressources humaines. Sa position est transmise au secrétariat général qui en assure la diffusion auprès de l’entité qui demande la prestation.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Recours aux conseils extérieurs PLF -->
 
 ### 2.10.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
@@ -3830,7 +3736,6 @@ Plus spécifiquement, pour les projets relevant du périmètre du comité minist
 Le montant des engagements en 2023 a diminué de 64 % par rapport à 2022.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 105 -->
 
 <!-- tableau id=p105-t142 pages=105 -->
 - **Titre** : Détail des AE consommées par nature d’achat
@@ -3875,7 +3780,6 @@ Le montant des engagements en 2023 a diminué de 64 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p106-t157 pages=106 -->
 - **Titre** : Les 10 commandes suivantes représentent 78 % des prestations de conseil engagées par le ministère des solidarités, de l’autonomie et des personnes handicapées en 2023 sur le périmètre de suivi.
@@ -3924,7 +3828,6 @@ Le montant des engagements en 2023 a diminué de 64 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 107 -->
 
 <!-- tableau id=p107-t129 pages=107 -->
 | CAPGEMINI CONSULTING SIREN n° 479766800 Numéro de commande 1406324787 | CAPGEMINI CONSULTING SIREN n° 479766800 Numéro de commande 1406324787 |
@@ -3971,7 +3874,6 @@ Le montant des engagements en 2023 a diminué de 64 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p108-t114 pages=108 -->
 | KPMG SIREN n°775726417 Numéro de commande 1406175816 | KPMG SIREN n°775726417 Numéro de commande 1406175816 |
@@ -4020,7 +3922,6 @@ Le montant des engagements en 2023 a diminué de 64 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 109 -->
 
 <!-- tableau id=p109-t129 pages=109 -->
 | PILOTE PREVENTION SIREN n° 890711351 Numéro de commande 1512073368 | PILOTE PREVENTION SIREN n° 890711351 Numéro de commande 1512073368 |
@@ -4056,7 +3957,6 @@ Le montant des engagements en 2023 a diminué de 64 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p110-t114 pages=110 -->
 | UNION DES GROUPEMENTS D'ACHATS SIREN n° 776056467 Numéro de commande 1511958769 | UNION DES GROUPEMENTS D'ACHATS SIREN n° 776056467 Numéro de commande 1511958769 |
@@ -4092,7 +3992,6 @@ Le montant des engagements en 2023 a diminué de 64 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 111 -->
 
 <!-- tableau id=p111-t114 pages=111 -->
 | Entrepreneur individuel spécialisé dans le secteur d’activité de la recherche-développement en sciences humaines et sociales SIREN n° 790944128 Numéro de commande 1600073500 | Entrepreneur individuel spécialisé dans le secteur d’activité de la recherche-développement en sciences humaines et sociales SIREN n° 790944128 Numéro de commande 1600073500 |
@@ -4127,7 +4026,6 @@ Sur la mission « Solidarités, Autonomie et Personnes Handicapées », l’esse
 Pour piloter le recours aux prestations intellectuelles en vérifiant la justification du recours à un prestataire externe, la qualité de la transcription des besoins et l’adéquation du prix à la prestation demandée, un dispositif ministériel d’encadrement du recours aux prestations intellectuelles a été mis en place par note du secrétaire général en date du 9 mai 2022 et conforté par note en date du 25 mai 2023.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Recours aux conseils extérieurs PLF -->
 
 Il repose sur l’établissement, par chacun des responsables de programme, d’une programmation annuelle du recours aux prestations intellectuelles, actualisée à chaque compte-rendu de gestion, l’instauration dans chaque direction, de comités d’engagement autorisant le lancement des projets d'achat pour 12 groupes de marchandises faisant l'objet d'un contrôle a priori avec saisine préalable du secrétariat général, au premier euro pour tous les marchés de « conseil et expertise juridique » ou pour les bons de commande ou marchés du segment « conseil en stratégie et organisation », et au-delà d’un montant de 140 000 € HT pour les prestations portant sur les autres segments. Pour l’examen des prestations d’un montant supérieur à 500 000 €, un comité d’engagement ministériel, présidé par le secrétaire général, et réunissant le secrétariat général, la direction demandeuse, l’Inspection générale de l'environnement et du développement durable (IGEDD) et la DITP le cas échéant (pour toute prestation relevant de son champ de compétences) a été mis en place.
 
@@ -4150,7 +4048,6 @@ Le dispositif mis en place contribue au développement et à la valorisation des
 -par la présence systématique de l’IGEDD au comité ministériel des engagements depuis juin 2022 ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 113 -->
 
 -par le recrutement fin 2022, dans le champ du conseil en stratégie et organisation, de deux consultants expérimentés au sein du STMAR. Leurs interventions ont depuis bénéficié à plusieurs directions centrales et territoriales du pôle ministériel : DGITM, DGALN, DGAMPA, secrétariat général, IGEDD, DREAL, DIR, DIRM. Leur offre de conseil se déploie sur deux volets : l’appui en propre auprès de directions deman-deuses d’un accompagnement et l’aide au cadrage de demandes d’appui extérieur (achats de prestations de conseil) ;
 
@@ -4201,7 +4098,6 @@ Les directions générales doivent également mettre en place une capitalisation
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Recours aux conseils extérieurs PLF -->
 
 Le montant des engagements en 2023 a diminué de 27 % par rapport à 2022.
 
@@ -4237,7 +4133,6 @@ Le montant des engagements en 2023 a diminué de 27 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 115 -->
 
 <!-- tableau id=p115-t114 pages=115 -->
 | CLIFFORD CHANCE EUROPE LLP SIREN n°483773131 Numéro de commande 1406099288 | CLIFFORD CHANCE EUROPE LLP SIREN n°483773131 Numéro de commande 1406099288 |
@@ -4284,7 +4179,6 @@ Le montant des engagements en 2023 a diminué de 27 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p116-t127 pages=116 -->
 | CLIFFORD CHANCE EUROPE LLP SIREN n°483773131 Numéro de commande 1406098786 | CLIFFORD CHANCE EUROPE LLP SIREN n°483773131 Numéro de commande 1406098786 |
@@ -4320,7 +4214,6 @@ Le montant des engagements en 2023 a diminué de 27 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 117 -->
 
 <!-- tableau id=p117-t124 pages=117 -->
 | KPMG SIREN n°775726417 Numéro de commande 1406207342 | KPMG SIREN n°775726417 Numéro de commande 1406207342 |
@@ -4358,7 +4251,6 @@ Le montant des engagements en 2023 a diminué de 27 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p118-t114 pages=118 -->
 | ORRICK HERRINGTON ET SUTCLIFFE SIREN n°808676316 Numéro de commande 1406275768 | ORRICK HERRINGTON ET SUTCLIFFE SIREN n°808676316 Numéro de commande 1406275768 |
@@ -4394,7 +4286,6 @@ Le montant des engagements en 2023 a diminué de 27 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF Recours aux conseils extérieurs 119 -->
 
 <!-- tableau id=p119-t114 pages=119 -->
 | ECLECTIC EXPERIENCE SIREN n°509452660 Numéro de commande 1406318589 | ECLECTIC EXPERIENCE SIREN n°509452660 Numéro de commande 1406318589 |
@@ -4441,7 +4332,6 @@ Le montant des engagements en 2023 a diminué de 27 % par rapport à 2022.
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Recours aux conseils extérieurs PLF -->
 
 <!-- tableau id=p120-t127 pages=120 -->
 | ECLECTIC EXPERIENCE SIREN n°509452660 Numéro de commande 1406352068 | ECLECTIC EXPERIENCE SIREN n°509452660 Numéro de commande 1406352068 |

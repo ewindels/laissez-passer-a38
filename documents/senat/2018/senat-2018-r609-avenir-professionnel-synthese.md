@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 N O T E D E S Y N T H È S E
 
@@ -37,7 +36,6 @@ N° DLC–126  (2017–2018) 2 JUILLET 2018 missions et à devenir des opérateu
 Quant à l’assurance chômage, le texte étend son bénéfice aux démissionnaires et aux indépendants sous de strictes conditions.
 
 <!-- p. 2 -->
-<!-- entete-page: Avenir professionnel 2 -->
 
 Le Gouvernement pourra par décret instaurer un bonus-malus et modifier les règles du cumul allocation-salaire pour lutter contre le recours excessif aux contrats courts. Les contributions salariales à l’assurance chômage seront remplacées par des ressources fiscales dont le montant sera fixé par les lois financières. La négociation de la convention d’assurance chômage par les partenaires sociaux devra respecter le document de cadrage du Premier ministre. Les règles du contrôle des obligations des demandeurs d’emploi sont revues. Plusieurs volets se sont greffés à ce noyau dur :
 
@@ -84,7 +82,6 @@ Chaque conseil régional organisera annuellement un débat sur les politiques me
 La commission a également renforcé les moyens d’action des régions en matière d’information sur les professions et les formations. Elles disposeront à ce titre d’au moins vingt heures par an prises sur le temps scolaire pour réaliser cette action d’information dans chaque classe de quatrième et de troisième. Concernant l’orientation, la commission a précisé que les enseignants pourront être formés aux professions, aux métiers et au monde économique dans le cadre de leur formation initiale et continue. À l’initiative des rapporteurs, la commission a complété les mesures du texte visant à moderniser le statut de l’apprenti. Elle a supprimé le critère d’âge pour déterminer la rémunération de l’apprenti et a prévu l’intervention du médiateur consulaire en cas de rupture du contrat par l’employeur. Attachée à la valorisation de la fonction de maître d’apprentissage, la commission a prévu qu’ils soient associés au jury d’examen des apprentis.
 
 <!-- p. 3 -->
-<!-- entete-page: Avenir professionnel 3 -->
 
 # Formation professionnelle : préserver le rôle des partenaires sociaux et des régions et prévenir les effets délétères de la monétisation du CPF
 
@@ -121,7 +118,6 @@ La commission s’est opposée à la suppression des cotisations salariales à l
 En troisième lieu, elle s’est opposée au dispositif du bonus-malus proposé par le Gouvernement.
 
 <!-- p. 4 -->
-<!-- entete-page: Avenir professionnel 4 -->
 
 Elle a considéré que le critère des fins de contrat pour moduler la contribution des employeurs à l’assurance chômage était peu opérationnel et pénalisant pour de très nombreux secteurs d’activités. En conséquence, elle a supprimé la possibilité offerte au Gouvernement de fixer par décret en Conseil d’État les règles relatives au bonus-malus et celles portant sur le cumul allocation salaire si les négociations de branche n’aboutissent pas. En quatrième lieu, la commission a souhaité renforcer la place du Parlement dans le pilotage de l’assurance chômage.
 

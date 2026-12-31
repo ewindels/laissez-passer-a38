@@ -66,7 +66,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - III - PROGRAMME N° 358 – RENFORCEMENT EXCEPTIONNEL DES PARTICIPATIONS FINANCIÈRES DE L’ÉTAT DANS LE CADRE DE LA CRISE SANITAIRE — p. 39
@@ -121,7 +120,6 @@ L’ampleur des reports de crédits 2021 (près de 8 Md€) a cependant transfor
 Le changement d’affectation de crédits de la mission a conduit, en cours de gestion, à des situations de non-soutenabilité pour les deux programmes les plus dépensiers : le programme 357 a connu un risque de non‑soutenabilité de l’ordre de 653 M€ en avril 2022 ; le programme 360, dont les crédits ont été annulés en totalité, ne pouvait plus honorer aucun paiement à l’Acoss. Si la situation de non-soutenabilité du programme 357 peut s’expliquer par une révision à la hausse des dépenses du fait d’une modification de son périmètre, celle du programme 360 n’aurait pas dû se produire, la créance de l’Acoss de 554 M€ sur l’État ayant été constatée en fin d’année 2021. Les dépenses du programme 357 ont finalement été prises en charge par le programme 134 de la mission Économie, et le programme 360 a bénéficié d’une ouverture de crédits de 1,25 Md€ dans la LFR2 pour 2022.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 À l’exception des programmes 356 et 366, les crédits de la mission ont été consommés en totalité en 2022.
 
@@ -166,7 +164,6 @@ La DGFiP a prolongé les contrôles a posteriori sur le volet 1 du fonds de soli
 [^2]: 2 Postérieurement au 13 juillet 2022, les chiffres sont non significatifs, la date-limite d’attribution des aides par l’administration étant fixée au 30 juin 2022. Seules des aides faisant suite à des décisions de justice ou des dossiers bloqués pour des raisons techniques ont fait l’objet d’un versement (213 dossiers comptabilisés à compter du 13 juillet sur l’exercice 2022).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### Programme 358 - Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire : en 2022, une annulation de 81,9 % des crédits initiaux, des prises de participation exceptionnelles résiduelles.
 
@@ -235,7 +232,6 @@ Cette mission a été supprimée par la LFI 2023.
 [^3]: 3 Les dispositifs de garantie, tels que le dispositif de prêts garantis par l’État, ne figurent pas dans cette mission. 4 Programme 356 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire et programme 357 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire. 5 Programme 358 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire. 6 Programme 360 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire. 7 Programme 366 Matériels sanitaires pour faire face à la crise de la covid-19. 8 Programme 356 Pise en charge du chômage partiel et financement des aides d’urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire. 9 Une fraction des congés payés des salariés de certains établissements particulièrement touchés par la crise et une aide exceptionnelle aux actifs permittents, saisonniers ou extras.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 La Cour inscrit cette note d’analyse de l’exécution budgétaire 2022 :
 
@@ -312,7 +308,6 @@ La loi n°2021-1900 du 30 décembre 2021 de finances initiale pour 2022 n’a pr
 Le programme 366 – Matériels sanitaires constitue l’exception, avec 200 M€ d’AE et de CP ouverts en LFI 2022. Les crédits ont été prévus sur le fondement d’un flux d’achats en 2022 identique à celui de 2021, soit une prévision de 132 millions de masques, pour un montant valorisé à 162 M€ et majoré à 200 M€ en AE et en CP afin de disposer d’une provision de sécurité.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : LFI et exécution 2020-2022 (AE, en M€)
 
@@ -379,7 +374,6 @@ Sans méconnaître l’imprévisibilité du contexte sanitaire, les besoins évo
 [^16]: 16 Programme 367 - Financement des opérations patrimoniales envisagées en 2021 et en 2022 sur le compte d’affectation spéciale Participations financières de l’État. 17 Il y a notamment un report de 113 M€ en AE, 111 M€ en CP sur le programme 134 de la mission Économie pour financer le plan Destination France en faveur du secteur du tourisme. 18 Les reports sur la mission Plan de relance sont du même ordre de grandeur : 7,19 Md€ en AE, 6,25 Md€ en CP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : de la LFI à l'exécution (CP, en M€)
 
@@ -408,7 +402,6 @@ Les dépenses de la mission en 2022 se sont élevées à 3,24 Md€ en AE et 3,2
 19Décret n° 2022-512 du 7 avril 2022 portant ouverture et annulation de crédits à titre d'avance. 20 Arrêté de report du 25 mars 2022. 21 Cour des comptes, Rapport sur les crédits du budget de l’état ouverts par décret d’avance, juillet 2022 22 Cour des comptes, Note d’exécution budgétaire de la mission plan d’urgence face à la crise sanitaire, avril 2022
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : évolution des dépenses (CP, en M€)
 
@@ -524,7 +517,6 @@ Dépenses cumulées
 Les dépenses d’intervention constituent 95 % des dépenses, avec 3 090,76 M€. Les dépenses de fonctionnement concernent les dépenses opérées par le programme 366 pour l’achat de masques, pour 183,48 M€. La répartition entre les dépenses d’intervention et de fonctionnement de 2022 est similaire à celle de 2021 (respectivement 97 % et 3 %).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : les dépenses 2020-2022 de la mission par titre (CP, en M€)
 
@@ -610,7 +602,6 @@ En crédits de paiement, le taux de consommation des crédits disponibles est de
 En 2021, la mission avait consommé 34,4 Md€ de CP sur un total de 42,2 Md€ de crédits disponibles, soit un taux de consommation de 81,5 %. En 2020, la mission avait consommé 41,8 Md€ de CP sur un total de 70,5 Md€ de crédits disponibles, soit un taux de consommation de 59,2 %.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : crédits disponibles et exécution 2020-2022 (CP, en M€)
 
@@ -669,7 +660,6 @@ Le programme 356 a pour objet exclusif de porter les crédits budgétaires corre
 [^23]: 23 L’aide exceptionnelle aux actifs dits « permittents », travaillant comme saisonniers ou comme extras, visait à garantir des ressources de 900 € par mois jusqu’en février 2021 à tous ceux ayant travaillé au moins 210 jours et plus en 2019 mais insuffisamment en 2020 pour recharger leurs droits à l’allocation-chômage. Le dispositif d’indemnisation des congés payés consistait à faire prendre en charge par l’État une fraction des congés payés des salariés des établissements dont l’activité avait été interrompue totalement ou partiellement durant au moins 140 jours en 2020 ou dont l’activité a été réduite de plus de 90 % pendant les périodes où l’état d’urgence était en vigueur, en 2020.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t152 pages=28 -->
 - **Titre** : Tableau n° 1 :  supports budgétaires des dispositifs de financement de l’activité partielle en 2022
@@ -699,7 +689,6 @@ Le périmètre d’intervention du programme 356 n’est donc plus, en 2022, que
 Source : Cour des comptes d’après les données ASP arrêtés au 6 février 2022. Lecture : nombre d’heures indemnisées selon le mois auquel elles se rattachent. NB : les employeurs disposent d’un délai de six mois pour transmettre leurs demandes d’indemnisation. Un décalage peut donc exister sur les données à partir d’octobre.
 
 <!-- p. 29 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 29 -->
 
 #### B - Un financement 2022 intégralement assuré par les reports de crédits non consommés en 2021, dont près de 45 % ont été annulés aussitôt
 
@@ -718,7 +707,6 @@ Ce constat est corroboré par les conditions de la gestion du programme, en 2022
 [^24]: 24 https://www.legifrance.gouv.fr/jorf/texte_jo/JORFTEXT000045410861 25 Cour des comptes, note d’analyse sur l’exécution budgétaire 2021 de la mission Plan d’urgence face à la crise sanitaire, 2022.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### C - Une gestion marquée par d’importantes annulations qui ont diminué le niveau des crédits disponibles
 
@@ -737,7 +725,6 @@ Le suivi mensuel d’exécution montre que le versement des crédits à l’ASP 
 Les crédits exécutés sont bien inférieurs aux crédits disponibles en fin de gestion : ils s’élèvent à 95,42 M€ en AE et 100,90 M€ en CP, soit un taux de consommation de 38,71 % en AE et 40,94 % en CP. Les crédits consommés représentent ainsi à peine 8,4 % des crédits disponibles en début de gestion.
 
 <!-- p. 31 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 31 -->
 
 <!-- tableau id=p031-t138 pages=31 -->
 - **Titre** : Tableau n° 2 :  niveau de consommation des crédits du programme 356 en 2022 (M€)
@@ -776,7 +763,6 @@ L’effort total de l’État au titre de l’activité partielle de crise s’�
 En tenant compte de la contribution de l’Unédic sur la même période 2020-2022 (environ 10,8 Md€), le coût total de l’activité partielle de crise s’établit à environ 32,8 Md€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### F - La performance du programme
 
@@ -807,7 +793,6 @@ Le programme disparait en LFI 2023, avec la suppression de la mission. Aucun res
 En cours d’extinction, le programme 357 a financé en 2022 huit dispositifs de solidarité mobilisables par les entreprises particulièrement touchées par la crise sanitaire. Ces dispositifs répondent à des difficultés sectorielles, territoriales ou de trésorerie spécifiques subies par un nombre restreint d’entreprises. Il s’agit du dispositif dit « Fonds de solidarité Volet 1 », des dispositifs Coûts fixes, reprise, stock, dotations SPIC-SPA (secteur public), Aide complémentaire Outre-Mer, Loyers et Fermeture.
 
 <!-- p. 33 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 33 -->
 
 Une présentation détaillée de ces dispositifs figure en Annexe n° 2.
 
@@ -828,7 +813,6 @@ La loi de finances rectificative pour 2022 du 1er décembre 2022 a ensuite annul
 [^26]: 26 Arrêtés du 6 janvier 2022 portant reports de crédits généraux pour un montant de de 1 Md€ en AE et en CP, du 11 mars 2022 portant reports de crédits généraux pour un montant de 300 M€ en AE et en CP, du 25 mars 2022 portant reports de crédits généraux pour un montant de 979 M€ en AE et 1,01 Md€ en CP. 27 Arrêté du 28 mars 2022 portant reports de crédits sur fonds de concours pour un montant de global de 68 789 € en AE et en CP. 28Décret n° 2022-512 du 7 avril 2022 portant ouverture et annulation de crédits à titre d'avance. 29 Arrêté de report du 25 mars 2022.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 #### C - Des dépenses résiduelles par rapport à 2021, 99,9 % des crédits consommés
 
@@ -861,15 +845,12 @@ Le nombre de dossiers payés en 2022 ne constitue plus que 0,9 % des dossiers pa
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 35 -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 [^30]: 30 Note d’analyse de l’exécution budgétaire (NEB) de la mission « Plan d’urgence face à la crise sanitaire », Cour des comptes, avril 2021. 31 Selon la direction du Budget, les aides financées aux entreprises ont été financées par le programme 357 en 2022 selon les montants suivants: Fonds de solidarité Volet 1: 152,92 M€ ; Couts fixes: 1 071,37 M€ ; Reprise :3 M€ ; Stock : 0,9 M€ ; dotations SPIC et SPA : 10,04 M€ ; Aide complémentaire Outre-Mer : 1,93 M€ ; Loyers : 294,08 M€ ; Fermeture : 206,26 M€.
 
 <!-- p. 35 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 35 -->
 
 Source : DGFiP, traitement Cour des comptes
 
@@ -895,7 +876,6 @@ Les contrôles a posteriori conduits par la DGFiP en 2022 ont donné lieu à l�
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 La baisse du montant des titres émis entre 2021 et 2022 est due à l’intervention, en 2021, d’une mesure de contrôle a posteriori de grande ampleur, basée sur la cohérence des chiffres d’affaires déclarés par les entreprises, et ayant alors abouti à l’émission de près de 5 000 titres représentant environ 100 M€.
 
@@ -916,7 +896,6 @@ L’unité opérationnelle32 dédiée à la reprise du fonds sur le programme 13
 32UO- 0134-CTRA-C006 « Fonds de solidarité pour les entreprises » .
 
 <!-- p. 37 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 37 -->
 
 #### F - Plus de deux millions d’entreprises soutenues depuis 202033
 
@@ -931,7 +910,6 @@ Source : DGFiP, données au 13/07/2022 traitement Cour des comptes
 [^33]: 33 Données au 17 juillet 2022. Auxquels il convient d’ajouter 0,4 Md€ de crédits transférés ou virés sur d’autres programmes budgétaires en charge de la gestion et de la mise en paiement de certaines aides (aides multi-activités gérée par le réseau des CCI sous la tutelle de la DGE et aides sectorielles gérées par les ministères du Sport, de la Culture et de l’Agriculture). 34 Postérieurement au 13 juillet 2022, les chiffres sont non significatifs, la date-limite d’attribution des aides par l’administration étant fixée au 30 juin 2022. Seules des aides faisant suite à des décisions de justice ou des dossiers bloqués pour des raisons techniques ont fait l’objet d’un versement (213 dossiers comptabilisés à compter du 13 juillet sur l’exercice 2022).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : ventilation des montants versés au titre du programme 357 – Fonds de solidarité par type d’entreprise
 
@@ -964,7 +942,6 @@ Si le montant total moyen d’aides versées aux entreprises s’établit à 20 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 39 -->
 
 ### III - Programme n° 358 – Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire
 
@@ -983,7 +960,6 @@ Le programme 358 a été prorogé en LFI 2022, à nouveau sans crédits nouveaux
 [^35]: 35 État B de la loi du 25 avril 2020 relativement à l’article 9 de cette même loi. 36 Arrêté du 21 décembre portant reports de crédits 37 Décret n° 2021-620 du 19 mai 2021 portant ouverture et annulation de crédits à titre d'avance. Les crédits annulés ont conduit à l’ouverture en parallèle de l’équivalent sur deux autres programmes de la mission Plan d’Urgence : 6,7 Md€ sur le programme 357 « Fonds de solidarité pour les entreprises à la suite de la crise sanitaire » et 500 M€ sur le programme « Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire ». 38 Loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021. 39 Arrêté du 21 décembre portant reports de crédits 40 Arrêté de report du 25 mars 2022
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 En cours d’année 2022, 2 221 M€ ont été annulés, soit plus de 94,5 % des crédits disponibles : le décret d’avance n°2022-512 du 7 avril 2022 a annulé 1 924 M€, et la  loi  n°2022- 1499 du 1er décembre 2022 de finances rectificative a annulé 296,9 M€ compte-tenu d'une forte sous-consommation anticipée, laissant 0,13 Md€ disponible.
 
@@ -1002,7 +978,6 @@ La prévision de dépense du CAS PFE au titre des opérations nécessitant des a
 [^41]: 41 Audition de M. Martin Vial, au Sénat, le 6 avril 2021
 
 <!-- p. 41 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 41 -->
 
 - 1,5 Md€ pour des opérations confidentielles ayant pour finalité de renforcer les ressources des entreprises stratégiques jugées vulnérables en raison des conséquences économiques résultant de la crise sanitaire liée à la covid 19.
 
@@ -1031,7 +1006,6 @@ Comme l’avait indiqué la Cour des comptes dans la note d’exécution budgét
 Le programme 358 n’a pas été reconduit en loi de finances initiale pour 2023.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Les dépenses susceptibles d’intervenir à compter de 2023 et au-delà, qui étaient couvertes initialement en recettes par les abondements du programme, concernent les Fonds France Nucléaire, Ace Aero Partenaires, d’Avenir Automobile n°2.
 
@@ -1064,7 +1038,6 @@ Le programme 360 a été créé par la loi de finances rectificative du 30 juill
 [^42]: 42 Dès le mois de mars 2020, a été en mise en place une possibilité de report du paiement des prélèvements sociaux dus au titre de février, puis de mars et avril 2020, notamment pour les PME, TPE et travailleurs indépendants des
 
 <!-- p. 43 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 43 -->
 
 Un premier dispositif
 
@@ -1087,7 +1060,6 @@ Toutefois, la reprise de l’épidémie a conduit à réactiver le deuxième dis
 secteurs de l’hôtellerie, de la restauration, du tourisme, de la culture, du sport et de l’évènementiel, et pour ceux dont l’activité dépend de ces secteurs. Devant l’ampleur des montants de prélèvement sociaux reportés, qui risquaient de peser ultérieurement sur la trésorerie d’entreprises déjà fragilisées par la crise sanitaire, quatre dispositifs distincts et successifs de soutien ont été mis en place et intégralement compensés par le budget de l’État à la sécurité sociale et à l’Unédic. 43 Le décret d’application n° 2020-1103 date du 1er septembre 2020 et l’instruction de mise en œuvre DSS/5B/SAFSL/2020/160 du 22 septembre 2020. 44 Respectivement par les décrets n° 2021-430 du 12 avril 2021 et n° 2021-709 du 3 juin 2021.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 les départements et collectivités d’outre-mer dans lesquels l’état d’urgence sanitaire a été prorogé45.
 
@@ -1108,7 +1080,6 @@ Le périmètre des entreprises concernées était identique à celui des bénéf
 [^45]: 45 Décret n° 2021-1410 du 29 octobre 2021. 46 Dénomination du décret n° 2021-1585 du 7 décembre 2021 pour les discothèques (type P), les bars et restaurants dansants (type N). 47 Décret n° 2021-1956 du 31 décembre 2021. 48 Périmètre défini par le décret n° 2020-371 du 30 mars 2020 relatif au fonds de solidarité à destination des entreprises particulièrement touchées par les conséquences économiques, financières et sociales de la propagation de l'épidémie de covid-19 et des mesures prises pour limiter cette propagation. 49 Ces catégories d’entreprises sont listées en annexe 1 du décret : hôtellerie, tourisme, restauration, transports aériens, voyages, culture, évènementiel, sport. 50 Ces catégories d’entreprises sont listées en annexe 2 du décret : production et commerce alimentaire, biens et services produits ou commercialisés pour les secteurs ci-dessus.
 
 <!-- p. 45 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 45 -->
 
 2) Le dispositif « vague 2 » (appliqué aussi aux vagues 3 et 4) a repris le dispositif « vague 1 »
 
@@ -1127,7 +1098,6 @@ Les travailleurs indépendants ont également bénéficié des quatre dispositif
 [^51]: 51 Communication de la Commission européenne du 20 mars 2020 Encadrement temporaire des mesures d’aide d’État visant à soutenir l’économie dans le contexte actuel de la flambée de COVID-19 (2020/C 91 I/01). Le plafond a été fixé à 0,8 M€, 120 k€ pour les employeurs du secteur de la pêche et de l’aquaculture et 100 k€ pour ceux du secteur de la production agricole primaire. Ces plafonds ont été relevés respectivement à 1,8 M€, 270 k€ et 225 k€ par une communication de la Commission du 28 janvier 2021, puis à 2,3 M€ le 1er décembre 2021. Par décision SA.62999 du 27 juillet 2021, la Commission a précisé le champ couvert par ces plafonds.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t147 pages=46 -->
 - **Titre** : Tableau n° 8 :  montants des réductions de prélèvements sociaux exigibles appliquées aux travailleurs indépendants
@@ -1155,7 +1125,6 @@ Dans le contexte de la cinquième vague de l’épidémie, la loi du 22 janvier 
 Pour les artistes-auteurs, une troisième mesure de réduction des cotisations et contributions de sécurité sociale dues a été prise en 2022 pour les revenus perçus en 2021, par décret du 22 juillet 2022. La réduction forfaitaire annuelle s’échelonne par pallier de 40 € à
 
 <!-- p. 47 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 47 -->
 
 2000 € en fonction de deux critères : le niveau de revenu artistique perçu en 2019 (selon quatre tranches de 1000 €52 à plus de 2000 fois le SMIC horaire) et de la baisse de ce revenu constaté entre 2019 et 2021 (selon quatre tranches de 20% à plus de 60%). L’attribution a été réalisée de manière automatique, sur la base des revenus artistiques déclarés par les artistes-auteurs aux Urssaf auxquelles ils sont rattachés.
 
@@ -1172,7 +1141,6 @@ Ce n’est donc qu’à la suite de l’adoption de la LFR 2 de fin de gestion d
 [^52]: 52 Alors que les réductions de 2021 ne portaient que sur les revenus 2019 supérieurs à 3000 €. 53 En effet, à la différence de la comptabilité en droits constatés qui s’applique aux organismes de sécurité sociale, laquelle exige de rattacher les dettes et les créances à l’exercice qui les a vu naître (voir à ce titre les anomalies constatées dans le rapport de certification des comptes du régime général pour 2021), la compensation des moindres recettes sociales par le budget de l’État prend place dans le cadre des règles budgétaires, qui nécessitent qu’un engagement juridique de l’État, fondé en l’espèce sur un état de moindres recettes constatées par l’Acoss, précède l’imputation sur des crédits budgétaires.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### C - Une exécution 2022 limitée à deux versements
 
@@ -1189,7 +1157,6 @@ Le montant total des crédits budgétaires versés à l’Acoss et à la CCMSA p
 Les montants totaux déclarés pour ces trois années par les employeurs du secteur privé, les cotisants des régimes agricoles, les travailleurs indépendants et les artistes-auteurs s’élèvent, au 31 décembre 2022, à 9,04 Md€.
 
 <!-- p. 49 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 49 -->
 
 <!-- tableau id=p049-t133 pages=49 -->
 - **Titre** : Tableau n° 9 :  Total des allègements de prélèvements sociaux Covid déclarés (en M€)
@@ -1219,7 +1186,6 @@ La régularisation du trop-versé de compensation doit en conséquence interveni
 [^54]: 54 Ainsi, en 2022, ils ont déclaré 30 M€ d’exonérations et 114 M€ d’aides au paiement relatives à des périodes d’emploi de 2020.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Il convient par ailleurs de prévoir les modalités permettant de compenser chaque année, le solde qui résultera en 2023, 2024 et 2025 des déclarations rectificatives des entreprises, qu’il s’agisse de versements complémentaires à la sécurité sociale en cas de rectification des déclarations à la hausse ou de rétablissements de crédits en cas de rectification des déclarations à la baisse.
 
@@ -1254,15 +1220,12 @@ Le tableau ci-après donne la répartition des crédits versés selon cette clé
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 51 -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 [^55]: 55 L’établissement national des invalides de la marine (Enim), la caisse d’amortissement de la dette sociale (Cades), le fonds national d’aide au logement (Fnal), la caisse nationale de solidarité pour l’autonomie (Cnsa) et l’Unédic.
 
 <!-- p. 51 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 51 -->
 
 Source : Acoss
 
@@ -1279,7 +1242,6 @@ Selon le code APE utilisé dans les DSN, plus de 237 secteurs professionnels son
 [^56]: 56 En 2021, un peu plus de 450 000 entreprises, employant 1,2 million de salariés (proratisés en fonction du temps de travail) ont bénéficié du dispositif d’allègement des prélèvements sociaux. Les entreprises bénéficiaires relevaient à 33 % du secteur de l’hébergement et de la restauration, à 19 % de celui du commerce et de la réparation des véhicules et à 12 % de celui des arts, spectacles et activités récréatives.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : répartition par secteur APE des montants d’allègements déclarés en 2022
 
@@ -1292,7 +1254,6 @@ Sur les 627 M€ déclarés par les employeurs de salariés en 2022, 144 M€ l�
 Source : Cour des comptes d’après Acoss
 
 <!-- p. 53 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 53 -->
 
 #### E - Des exonérations et aides auto-déclarées peu contrôlées a priori, des actions de fiabilisation et de contrôle a posteriori encore parcellaires
 
@@ -1317,7 +1278,6 @@ Des exclusions de déclarations sont réalisées sur les critères suivants : em
 Jusqu’à décembre 2021, étaient exclus les employeurs ayant déclaré un montant cumulé d’aide et d’exonération supérieur au plafond européen. Compte tenu de l’assouplissement de la réglementation (voir supra), ce contrôle a été remplacé en janvier 2022 par une information du cotisant en cas de dépassement du plafond. En revanche, aucun contrôle n’était réalisé sur l’application du plafond de 50 salariés pour les cotisants relevant du secteur S2. Aucun contrôle n’a davantage été réalisé sur les secteurs d’activité éligibles aux exonérations, ni sur les périodes prévues par les textes.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### 3 - Des campagnes de fiabilisation des données dont les résultats découlent principalement de la détection d’un seul type d’erreur
 
@@ -1336,7 +1296,6 @@ La condition de baisse du chiffre d’affaires n’a quant à elle fait l’obje
 [^57]: 57 Bien que transmettant des données emportant de fortes conséquences juridiques et financières pour les administrations, les entreprises et les salariés, les logiciels de paie ne font pas l’objet d’une homologation. 58 L’Acoss n’exploite pas les données, a priori plus pertinentes et fiables, relatives au numéro d'identifiant de la convention collective applicable (IDCC), pourtant déclarées dans la DSN.
 
 <!-- p. 55 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 55 -->
 
 ###### 4 - L’intégration des allègements covid dans les contrôles Urssaf sur place et sur pièces
 
@@ -1357,7 +1316,6 @@ S’agissant enfin des artistes-auteurs, l’éligibilité à la réduction covi
 Le programme 366 - Matériels sanitaires pour faire face à la crise de la Covid-19 a été créé par amendement gouvernemental au PLF 2021. Il avait pour objet de prendre en charge les dépenses d’achat et de stockage de masques textiles grand public à « usage non sanitaire » (UNS1), ainsi que de tests antigéniques, « supportées par l’État au titre de ses missions d’employeur et de protecteur de certaines catégories de la population ».
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 La distribution de masques par l’État au titre de sa mission d’employeur vise à délivrer des masques textiles à tous les agents de la fonction publique d’État (FPE)59 pour assurer l’exercice de leurs missions. Au-delà, l’État a également pris en charge la distribution gratuite de masques de même nature à des personnes vulnérables ou susceptible d’éprouver des difficultés à acheter des masques, notamment les bénéficiaires de la complémentaire santé solidaire (CSS) ou de l’aide médicale de l’État (AME), les élèves et étudiants boursiers, les pensionnaires d’Ehpad ou, selon les besoins, les associations œuvrant dans le domaine de l’aide aux plus démunis.
 
@@ -1374,7 +1332,6 @@ Le programme 366 a été doté en LFI 2022 de 200 M€ en AE et en CP, s’analy
 [^59]: 59 Les employeurs de la fonction publique hospitalière (FPH) et de la fonction publique territoriale (FPT) assument sur leurs crédits la protection de leurs propres agents. 60 En 2021, le montant moyen observé s’était élevé à 1,27 € TTC en prévision pour 1,16 € TTC en exécution.
 
 <!-- p. 57 -->
-<!-- entete-page: POINTS D’ATTENTION PAR PROGRAMME 57 -->
 
 La LFR du 1er décembre 2022 a annulé 315,5 M€ en AE et en CP sur le programme, ne maintenant que 63,2 M€ en AE et 84,8 M€ en CP. Par ailleurs, un transfert de crédits du 2 décembre 2022 d'un montant de 3,5 M€ en AE et en CP a été réalisé à partir du programme 366 à destination du programme 214 - Soutien de la politique de l'éducation nationale. Ce transfert avait pour objet de prendre en charge des achats du ministère de l'éducation nationale de masques grand public et de masques dits « inclusifs » pour les personnes malentendantes.
 
@@ -1391,7 +1348,6 @@ Des sorties de stocks à hauteur de 42 millions de masques sont intervenues à d
 [^61]: 61 Les masques doivent être conformes à l’annexe 1 du décret n° 2021-699 du 1er juin 2021 prescrivant les mesures générales nécessaires à la gestion de la sortie de crise sanitaire.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 #### C - Une organisation budgétaire insatisfaisante, qui doit changer en 2023 en faveur d’une organisation plus en rapport avec les finalités du programme
 
@@ -1441,7 +1397,6 @@ Au total, sur les exercices budgétaires de 2020, 2021 et 2022, 79 Md€ ont ét
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Le déploiement du plan d’urgence s’est accompagné de la création d’un comité ad hoc d’évaluation62. Dans son rapport publié en juillet 202163, celui-ci considère que les mesures de soutien aux entreprises ont été rapidement et fortement mobilisées et que leur composition s’est adaptée à l’évolution de la crise. Il déplore une complexification des aides proposées aux entreprises au fur et à mesure de l’évolution de la situation sanitaire, en particulier pour ce qui concerne l’accès au fonds de solidarité et à ses aides « satellites ». Il estime également que les effets d’aubaine ont été moindres que ce qui était anticipé mais qu’ils ne sont pas pour autant inexistants. En effet, le comité met en avant des situations d’entreprises avec un chiffre d’affaires en hausse mais ayant tout de même bénéficié d’une ou plusieurs aides, ce qui a pu aboutir, dans certains cas, à la surcompensation de leur baisse d’excédent brut d’exploitation.
 
@@ -1488,7 +1443,6 @@ Durant deux ans, la gestion des crédits de la mission Plan d’urgence face à 
 [^64]: 64 Note d’exécution budgétaire 2021, Mission plan d’urgence.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 La note d’exécution budgétaire 2020 signalait déjà l’importance des reports de crédits de 2020 sur 2021 (28,8 Md€) questionnant le principe d’annualité budgétaire65. Ces reports massifs résultaient notamment de nouvelles ouvertures de crédits en LFR 4 pour 202066 (+17,2 Md€ de CP ouverts) portant le total des crédits disponibles à 70,6 Md€, alors les CP disponibles sur la mission s’élevaient à cette date à 53,4 Md€, soit un montant qui apparaissait suffisant pour faire face aux besoins anticipés pour la fin de l’année 202067 . Finalement, seuls 41,8 Md€ allaient être consommés au 31 décembre 2020, montrant que de simples redéploiements entre programmes de la mission auraient été suffisants pour couvrir les besoins. La note d’exécution budgétaire 2021 et la présente note relèvent la reconduction de reports de grande ampleur de 2021 vers 2022 (7,8 Md€).
 
@@ -1505,7 +1459,6 @@ Comme la Cour l’a déjà indiqué, et sans méconnaître les incertitudes lié
 ## Annexes
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### Annexe n° 1. liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1564,7 +1517,6 @@ Elle concerne les entreprises très affectées par la crise sanitaire et qui ont
 [^69]: 69 Source : Aides aux entreprises : le fonds de solidarité | economie.gouv.fr 70 Décret n°2021-594 du 14 mai 2021 instituant une aide relative aux stocks de certains commerces. 71 Quatre secteurs étaient concernés : l’habillement, la chaussure, le sport et la maroquinerie. 72 Décret n°2021-624 du 20 mai 2021. 73 Loi n°2021-953 du 19 juillet 2021 de finances rectificative pour 2021. 74 Décret n°2021-1495 du 17 novembre 2021. 75 Décret n°2021-943 du 16 juillet 2021 instituant une aide visant à compenser les coûts fixes non couverts des entreprises dont l’activité est particulièrement affectée par l’épidémie de covid-19 et qui ont été créées après le 1er janvier 2019. 76 Décret n°2021-1431du 3 novembre 2021 instituant une aide « nouvelle entreprise rebond » visant à compenser les coûts fixes non couverts des entreprises créées après le 1er janvier 2019 dont l’activité est particulièrement affectée par l’épidémie de covid-19. 77 Le décret n° 2021-1664 du 16 décembre 2021 institue l'aide "fermeture".
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### 6. L’aide « loyers et charges locatives » prolongée en 2022
 
@@ -1599,7 +1551,6 @@ Elle concerne les commerces multi-activités en zone rurale et est gérée par l
 [^80]: 80 Elle vise à soutenir les entreprises multi-activités qui n'ont pu que partiellement ouvrir entre novembre 2020 et mai 2021. Elle concerne les entreprises multi-activités qui ont subi une interdiction d'accueil du public au titre d'au moins une de leurs activités et qui ne sont pas éligibles au fonds de solidarité. Les demandes d'aide relevant du dispositif "multi-activités" ont été instruites par le réseau des Chambres de Commerce et d'Industrie (CCI). L'aide est égale à 80% de la perte de chiffre d'affaires constatée entre janvier 2021 et juin 2021 et la période de référence, dans la limite de 8 000 €.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- tableau id=p068-t156 pages=68 -->
 - **Titre** : Annexe n° 3. reports de crédits de la mission Plan d’urgence face à la crise sanitaire

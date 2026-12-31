@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -129,7 +128,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Écologie, développement et mobilité durables
 
@@ -144,7 +142,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Écologie, développement et mobilité durables Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -171,7 +168,6 @@ La troisième période de mise en œuvre du dispositif des certificats d’écon
 La politique de mobilité vise à répondre aux besoins des entreprises et de nos concitoyens et participe à la transition écologique et énergétique, notamment par le développement des transports propres dans un cadre intermodal. Ses enjeux sont la préservation de l’environnement et du cadre de vie des Français et l’amélioration de la compétitivité de l’économie française, pour laquelle les infrastructures de transport constituent un atout important.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Écologie, développement et mobilité durables Mission 9 -->
 
 Elle vise pour l’essentiel à optimiser le système de transport en préservant le patrimoine existant, en créant les nouvelles infrastructures nécessaires et en visant l’excellence environnementale, ainsi qu’à améliorer les performances énergétiques du système de transport et la desserte des territoires. Conformément aux préconisations de la Commission Mobilité 21, les investissements en infrastructures seront donc surtout orientés vers le maintien de la qualité et de l’efficacité du réseau existant. Dans ce cadre, la politique de rééquilibrage sera poursuivie avec le redéploiement des ressources routières vers des infrastructures majoritairement ferroviaires, portuaires et fluviales, et en faveur des transports collectifs à travers le financement des appels à projets pour les transports collectifs en site propres (TCSP) et la mobilité durable.
 
@@ -198,7 +194,6 @@ Afin de préparer nos territoires et notre société à faire face aux aléas na
 L’année 2016 sera également marquée par la poursuite de l’opération de regroupement immobilier des services centraux des deux ministères sur le site de La Défense. Après l’installation de plus de la moitié des agents des services centraux dans la Tour Séquoia en 2014 et son acquisition par crédit-bail en 2015, les travaux de rénovation et de modernisation de la Paroi Sud et du toit de la Grande Arche se poursuivront en 2016 avant sa réoccupation par l’autre moitié des agents en 2017.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Écologie, développement et mobilité durables Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 Pour atteindre l’ensemble de ces objectifs, le ministère de l’écologie peut compter sur l’engagement et l’implication des femmes et des hommes du service public de la transition écologique et énergétique. Pour l’accomplissement de leurs missions, le ministère de l’écologie accorde une grande importance à la qualité des prestations de soutien délivrées à ses agents. Cela se traduira de nouveau en 2016, notamment par l'accompagnement des services déconcentrés dans la mise en œuvre de la réforme territoriale, et la mise en œuvre du nouveau plan d’actions « administration exemplaire » 2015-2020.
 
@@ -251,7 +246,6 @@ La dotation inscrite en LFI 2015 sur le programme 217 prenait en compte un monta
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Écologie, développement et mobilité durables Mission 11 -->
 
 ### OBJECTIF MTA.3 (P181.1) :
 
@@ -268,7 +262,6 @@ La dotation inscrite en LFI 2015 sur le programme 217 prenait en compte un monta
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Écologie, développement et mobilité durables Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -336,10 +329,8 @@ La dotation inscrite en LFI 2015 sur le programme 217 prenait en compte un monta
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Écologie, développement et mobilité durables Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2016 Écologie, développement et mobilité durables RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -389,10 +380,8 @@ La dotation inscrite en LFI 2015 sur le programme 217 prenait en compte un monta
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Écologie, développement et mobilité durables Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2016 Écologie, développement et mobilité durables RÉCAPITULATION DES CRÉDITS Mission 17 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -411,7 +400,6 @@ La dotation inscrite en LFI 2015 sur le programme 217 prenait en compte un monta
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Écologie, développement et mobilité durables Mission ANALYSE DES COÛTS PLF 2016 -->
 
 ## ANALYSE DES COÛTS
 
@@ -422,7 +410,6 @@ La dotation inscrite en LFI 2015 sur le programme 217 prenait en compte un monta
 La comptabilité d’analyse des coûts pour la mission « Ecologie, développement et mobilité durables » a des impacts différenciés selon le ratio des déversements de crédits rapportés aux crédits directs de chaque programme et de chaque action. Le programme 113 recevant des déversements extérieurs et externes d’un montant nettement plus élevé (453,7 M€) que ses crédits directs (296,8 M€) et leur répartition entre les actions étant fonction des effectifs, la comptabilité d’analyse des coûts modifie, sans pour autant la bouleverser, la répartition des moyens entre les actions du programme. La part de l’action 07 passe ainsi de 96 % dans les crédits directs à 84 % dans les crédits complets. Inversement, celle de l’action 02 passe de 2 % à 10 %. Quant au programme 174, l’action 04 portant à la fois 93 % de la dotation du programme (subvention pour charges de service public et la subvention d’équilibre de l’ANGDM), d’une part, un effectif d’agents de l’État très réduit, d’autre part, la comptabilité d’analyse des coûts n’a quasiment aucun impact sur elle.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2016 Écologie, développement et mobilité durables ANALYSE DES COÛTS Mission 19 -->
 
 En revanche, les actions 01 et 05 sont dotées de relativement peu de crédits directs (politiques de régulation) et reçoivent des déversements d’un montant nettement plus élevé (respectivement l’octuple et plus du double de leurs crédits directs). Leur poids global dans le programme passe ainsi de 6 % dans les crédits directs à 22 % dans les crédits complets. Les déversements reçus par le programme 181 représentent 192 % de ses crédits directs. Les modalités de répartition de ces déversements, basées sur les effectifs, expliquent notamment que la part de l’action 01 (risques technologiques) passe de 38 % dans les crédits directs à 53 % dans les crédits complets, et celle de l’action 10 (risques naturels) de 17 % à 29 %. Les rémunérations et charges sociales du personnel affecté à la politique des transports (action 08 du programme 217) constituent 57 % des déversements extérieurs et externes reçus par le programme 203. Ces déversements, y compris les crédits de soutien, étant répartis en fonction des effectifs de chaque action, la comptabilité d’analyse des coûts affecte principalement les actions 01 et 12, concernant notamment les DIR. Ces deux actions concentrent 83 % du total des déversements. Sous un autre angle, l’impact de la CAC sur les actions 12, 13 et 14, dotées d’un montant relativement peu élevé de crédits directs ou portant des effectifs significatifs, est le plus élevé : entre 103 % et 149 % de crédits de rémunérations et de soutien abondent les crédits directs. Enfin, les déversements reçus par le programme 205 représentent 149 % de ses crédits directs. Les modalités de répartition de ces déversements, basées sur les effectifs, expliquent notamment que la part de l’action 01 « Sécurité et sûreté maritimes » passe de 15 % dans les crédits directs à 31 % dans les crédits complets et celle de l’action 02 « Gens de mer et enseignement maritime » de 14 % à 30 %. A l’inverse, portant les politiques d’intervention du programme et dotées de moins d’effectifs, les actions 03 « Flotte de commerce » et 06 « Gestion durable des Pêches et de  l’Aquaculture » passent respectivement de 33 % à 14 % et de 28 % à 18 %.
 
@@ -493,7 +480,6 @@ En revanche, les actions 01 et 05 sont dotées de relativement peu de crédits d
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2016 Écologie, développement et mobilité durables ANALYSE DES COÛTS Mission 21 -->
 
 <!-- tableau id=p021-t208 pages=21 -->
 - **Unité** : (en milliers d’euros)
@@ -522,7 +508,6 @@ La comptabilité d’analyse des coûts du MEDDE retient les effectifs comme pri
 - actions 01 (hors subvention au CEREMA), 02, 03 (part des services déconcentrés), 04, 05 (hors FSPOEIE), 06 et 07 : effectifs totaux rattachés au MEDDE pour la sécurité routière, effectifs des DDT affectés à la politique de la ville.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Écologie, développement et mobilité durables Mission ANALYSE DES COÛTS PLF 2016 -->
 
 Phase 2 : déversement des crédits des actions 01 à 07 du programme 217 vers les programmes de politique publique du MEDDE et du MLETR. Etape 1 : déversement de la subvention au FSPOEIE (action 05) La part de l'action 05 relative à la subvention FSPOEIE est ventilée au prorata des ETPT ouvriers et en particulier des actions miroirs comportant ces derniers y compris l’action 22. Etape 2 : répartition des crédits des actions 01 (part CEREMA), 03 et 07. Action 01 (part CEREMA) : la subvention pour charges de service public est répartie entre les programmes de politique publique auxquels le nouvel établissement contribue, au prorata des effectifs qui lui ont été transférés, exception faite des effectifs provenant de l’action 07 (fonctions de soutien). Action 03 : une distinction est faite entre les crédits destinés aux sites parisiens de l’administration centrale (action 03B) et les crédits destinés aux services déconcentrés (action 03A) ; cette séparation s’explique par le fait que les crédits affectés aux sites parisiens sont proportionnellement beaucoup plus importants qu’aux autres services. Les crédits de l’action 03A sont répartis en fonction des ETPT des services déconcentrés, à l’exception des effectifs des directions interrégionales des routes (DIR) pour le programme 203 « Infrastructures et services de transport », des effectifs de l’ensemble « services déconcentrés maritimes » pour le programme 205 « Sécurité et affaires maritimes, pêche et aquaculture » et de 25 % des effectifs de l’Autorité de sûreté nucléaire (ASN) pour le programme 181 « Prévention des risques ». Les crédits de l’action 03B sont répartis en fonction des effectifs de l’administration centrale. Action 07 : ces crédits, de titre 2 exclusivement, sont traités en deux temps. 1. Les ETPT sont ventilés entre les fonctions de soutien correspondant aux actions 01 à 06, selon les clés indiquées dans la justification au premier euro de l’action 07, en distinguant l’administration centrale des services déconcentrés. Les coefficients de ventilation sont obtenus, pour chaque fonction de soutien, avec la formule de pondération suivante : pourcentage « administration centrale » de la fonction (indiqué dans la JPE) X part globale de l’administration centrale dans l’action 07 (30 % en 2016) + pourcentage « services déconcentrés » de la fonction X part globale des services déconcentrés (70 %). 2. Les coefficients par fonction ainsi obtenus sont appliqués au montant total de l’action 07. Les montants par fonction sont regroupés et déversés ainsi :
 
@@ -537,7 +522,6 @@ Phase 2 : déversement des crédits des actions 01 à 07 du programme 217 vers l
 En sus des déversements provenant du programme 217 décrits supra, les programmes de politique publique du MEDDE reçoivent des déversements de crédits d’entretien des infrastructures immobilières, pilotés par France Domaine dans le cadre du programme 309 « Entretien des bâtiments de l'Etat » et de crédits de fonctionnement des directions départementales interministérielles, gérés dans le cadre du programme 333 « Moyens mutualisés des administrations déconcentrées ».
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2016 Écologie, développement et mobilité durables ANALYSE DES COÛTS Mission 23 -->
 
 Sauf mention particulière ci-dessous, les déversements des programmes 217, 309 et 333 sont répartis dans les programmes (règle générale) au prorata :
 
@@ -568,7 +552,6 @@ Sauf mention particulière ci-dessous, les déversements des programmes 217, 309
 - programme 309 : des effectifs totaux, hormis ceux des SD maritimes.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 203 -->
 
 # Infrastructures et services de transports
 
@@ -587,7 +570,6 @@ Sauf mention particulière ci-dessous, les déversements des programmes 217, 309
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Infrastructures et services de transports Programme n° 203 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -626,7 +608,6 @@ L’action du programme repose sur quatre axes principaux :
 La mise en œuvre du programme est assurée par les agents du ministère répartis entre :
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Infrastructures et services de transports Programme n° 203 27 -->
 
 - l’administration centrale, notamment la direction générale des infrastructures, des transports et de la mer (DGITM) ;
 
@@ -649,7 +630,6 @@ La mise en œuvre du programme est assurée par les agents du ministère répart
 - l’utilisation optimale des infrastructures existantes pour desservir le territoire, notamment grâce à une exploitation plus efficace, un meilleur entretien et un choix plus sélectif des projets, dans un souci d’amélioration de la sécurité, de protection de l’environnement et de réduction des inégalités territoriales. L’AFITF joue un rôle déterminant dans cette politique de rééquilibrage des modes de transport, en organisant, au travers de sa mission de financement des grands projets d’infrastructures, le redéploiement de ressources essentiellement routières vers le financement d’infrastructures majoritairement ferroviaires, portuaires et fluviales. En 2016 comme en 2015, les ressources de l’Agence seront complétées par l’affectation d’une fraction du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) qui permettra d’assurer l’équilibre de son budget.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Infrastructures et services de transports Programme n° 203 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 Par ailleurs, le volet « Mobilité multimodale » des contrats de plan État-Régions (CPER) 2015-2020 s’inscrit dans une approche résolument multimodale, conformément aux préconisations de la commission Mobilité 21. Les opérations ferroviaires donnent la priorité à la modernisation du réseau structurant et des nœuds ferroviaires les plus contraints, ainsi qu’aux projets régionaux visant à améliorer la qualité de service pour le plus grand nombre d’usagers. Dans le domaine routier, réintégré au sein des CPER 2015-2020, la priorité est accordée aux opérations comportant des enjeux de sécurité, de réduction de la congestion chronique, de désenclavement et d’amélioration de la desserte des territoires et de la qualité de l’environnement. S’agissant du réseau autoroutier concédé, de nombreux chantiers sont toujours en cours et devraient entrer en service d’ici 2017 : dédoublement de l’autoroute A9 au droit de Montpellier, liaison A89-A6, réaménagement du nœud de Chambéry, élargissements de chaussées, création de diffuseurs et travaux environnementaux.
 
@@ -660,12 +640,10 @@ Enfin, une nouvelle régulation du secteur va être mise en place. En applicatio
 1er janvier 2015 autour d’un établissement public dit « de tête » (la nouvelle SNCF) et de deux établissements publics opérationnels, le gestionnaire de l’infrastructure (SNCF Réseau) et l’opérateur de mobilité (SNCF Mobilités), qui favorise l’émergence des synergies industrielles nécessaires et garantit une organisation sociale intégrée. Le Gouvernement réaffirme dans ce cadre le rôle stratégique de l’État, tout en consolidant les prérogatives des régions qui sont les autorités organisatrices de transport dans les territoires. Cette réforme doit permettre d’apporter une réponse aux enjeux auxquels le système ferroviaire français est aujourd’hui confronté, notamment en matière de production industrielle, de qualité du service public, de coût ou encore de soutenabilité financière, dans l’intérêt des usagers et des territoires. Concernant les grands projets d’infrastructures ferroviaires, la mise en service de la seconde phase de la LGV Est est prévue au printemps 2016, les travaux des trois autres grands projets de lignes à grande vitesse (LGV) se poursuivront : section Tours-Bordeaux de la ligne Sud-Europe Atlantique, ligne Bretagne-Pays-de-la-Loire et contournement de Nîmes et de Montpellier, ainsi que les travaux préparatoires de la section transfrontalière du projet Lyon-Turin. Dans le domaine fluvial, les actions de régénération et de modernisation menées par VNF se poursuivront, et porteront en priorité sur le réseau à grand gabarit, dans l’objectif d’améliorer l’offre de service de l’infrastructure aux professionnels, permettant ainsi d’accroître la compétitivité du transport fluvial. Pour le projet de canal Seine-Nord Europe, consistant à relier les bassins de la Seine et de l’Oise au réseau européen à grand gabarit, l’année 2016 sera celle de la création et de la mise en place de la société de projet qui aura pour mission la réalisation du canal sous maîtrise d’ouvrage publique. Cette société associera l’État et les collectivités territoriales qui cofinanceront les travaux avec une participation de l’Union européenne. Par ailleurs, l’État continuera en 2016 d’apporter son soutien aux projets de développement des ports fluviaux situés le long ou à l’extrémité des voies à grand gabarit du réseau navigable, avec une priorité donnée aux actions ayant un caractère multimodal renforcé. Dans le domaine portuaire, les CPER 2015-2020 donnent la priorité aux opérations s’inscrivant dans le cadre des orientations de la stratégie nationale portuaire et aux opérations relevant des projets stratégiques des grands ports maritimes qui, pour la plupart, ont déjà été approuvés par leur conseil de surveillance. L’un des principaux enjeux pour l’année 2016 concerne l’achèvement de la première phase de modernisation des infrastructures portuaires des grands ports maritimes de Guadeloupe et de Martinique, dans la perspective de l’ouverture du 3ème jeu d’écluses du canal de Panama. Plus globalement, pour l’ensemble des grands ports maritimes, la poursuite des opérations d’investissement, en tenant compte des contraintes opérationnelles et financières, permettra de renforcer leur développement. Les priorités restent les infrastructures multimodales, au travers de la montée en puissance du chantier multimodal du port du Havre, la préparation à l’installation d’activités logistiques et industrielles et l’amélioration des dessertes ferroviaires et fluviales de l’hinterland. S’agissant du fret ferroviaire, la démarche mise en place en 2013 visant à impulser une dynamique de développement et une meilleure adéquation des offres de services aux besoins des chargeurs, et entretenue par la tenue d’une conférence ministérielle périodique réunissant l’ensemble des acteurs du secteur, sera poursuivie en 2016. Il s’agira notamment d’accompagner la mise en œuvre concrète des actions proposées en 2014 et 2015, dont celles relatives aux lignes capillaires fret pertinentes sur le plan économique. Parallèlement au développement des modes non routiers, la mise en œuvre de solutions de report modal alternatif au transport routier de longue distance, s’appuyant sur des solutions de transport combiné, d’autoroutes ferroviaires et d’autoroutes de la mer, sera poursuivie. Concernant les transports urbains, le développement des transports collectifs en site propre (TCSP) demeure, comme les années précédentes, un des axes majeurs de la politique de mobilité durable mise en œuvre par l’État en partenariat avec les collectivités territoriales. Les deux premiers appels à projets ont représenté un engagement de l’État de 1,3 milliard d’euros, et ont permis la construction ou la mise en chantier de plus de 1 000 km de lignes à fin 2014. Un troisième appel à projets pour les TCSP a été lancé au mois de mai 2013, également ouvert aux projets de mobilité durable (par exemple ceux visant l’amélioration de la performance et de l’information multimodale pour les usagers des transports collectifs ou favorisant le report modal). Un ensemble de 99 projets a été retenu, représentant un total d’aides de l’État de 450 M€, sous forme de subventions directes de l’AFITF aux maîtres d’ouvrages.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Infrastructures et services de transports Programme n° 203 29 -->
 
 En Île-de-France, les enjeux concernent plus spécifiquement le rayonnement international et le désengorgement du réseau existant. Le 6 mars 2013, le Premier ministre a présenté le Nouveau Grand Paris, feuille de route de la future rocade de métro automatique du « Grand Paris Express », en complément des opérations du plan de mobilisation de la région Île-de-France. Ces dernières seront financées dans le cadre du CPER 2015-2020 signé le 9 juillet 2015, dont elles constituent l’essentiel du volet mobilité. Le 9 juillet 2014, le Gouvernement avait préalablement réitéré ses engagements annonçant l’accélération de la desserte de l’aéroport d’Orly et de l’accessibilité du plateau de Saclay et des zones d’activités économique entre Pleyel et Roissy. Afin de renforcer le suivi des projets de transports du Grand Paris, la Société du Grand Paris (SGP) est désormais rattachée, depuis 2015, au programme 203, et la DGITM s’est vu confier la tutelle technique de cet opérateur.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Infrastructures et services de transports Programme n° 203 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 La loi n° 2014-1104 du 1er octobre 2014 relative aux taxis et aux voitures de transport avec chauffeur (VTC) et son volet réglementaire ont, notamment :
 
@@ -676,7 +654,6 @@ La loi n° 2014-1104 du 1er octobre 2014 relative aux taxis et aux voitures de t
 La sécurité des transports, en particulier par rail, constitue également une priorité stratégique du programme 203. Celle-ci se concrétise non seulement à travers les dotations à SNCF Réseau pour la maintenance des infrastructures, à travers la taxe affectée à l'EPSF pour l’exercice de ses missions, à travers les crédits de l’AFITF consacrés à la sécurité des passages à niveau et des tunnels ferroviaires, mais aussi à travers de nombreuses autres actions de mobilisation, de formation et de management qui, si elles n’ont pas d’impact budgétaire significatif, permettent toutefois de donner leur pleine efficacité à l’ensemble de ces investissements de sécurité. Concernant le réseau routier national, la préservation du patrimoine constitue une priorité. Les crédits d’entretien seront donc sanctuarisés en 2016 et l’effort financier en faveur de la rénovation du réseau routier national sera poursuivi grâce à l’AFITF. Une deuxième priorité est la viabilité du réseau, qui se traduit par les actions d’exploitation des DIR, organisées selon un modèle industriel et en voie de certification, et par l’amélioration des aménagements de sécurité, notamment dans les tunnels routiers et tout particulièrement en Île-de-France. Enfin, la troisième priorité est l’optimisation de l’usage du réseau par la mise en œuvre de mesures de régulation du trafic, de partage de la voirie dans les grandes zones urbaines et d'information des usagers. En complément des systèmes de transport intelligents liés à l’infrastructure et utilisés pour la gestion du trafic, le projet SCOOP@F explore l’échange d’information entre véhicules et infrastructure. Le soutien aux activités et le respect des règles économiques et sociales La libéralisation des transports, achevée pour les secteurs routier, fluvial, maritime (à l’exception du cabotage national, limité aux pavillons communautaires) ainsi que pour le fret ferroviaire et le transport ferroviaire international de passagers, nécessite une régulation importante au regard des enjeux économiques, sociaux et environnementaux. Cette régulation est assurée par l’État à travers la réglementation et le contrôle de son application. Cette action qui s’inscrit dans le temps restera une priorité pour l’année 2016. En effet, l’activité du transport met en jeu autant les conditions de travail, de sécurité et d’emploi des salariés que la sécurité des usagers. En liaison avec les professionnels, il s’agit donc d’assurer une concurrence loyale et un dialogue social constructif, gages d’un fonctionnement efficace, et de contribuer à la compétitivité de la France aux niveaux européen et international.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Infrastructures et services de transports Programme n° 203 31 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -701,7 +678,6 @@ La sécurité des transports, en particulier par rail, constitue également une 
 ### INDICATEUR 3.3 Contrôle des transports routiers
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -732,7 +708,6 @@ Deux sous-indicateurs permettent de mesurer l’intérêt socio-économique des 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 33 -->
 
 Précisions méthodologiques
 
@@ -797,7 +772,6 @@ Suite à la fusion des deux précédents sous-indicateurs, la valeur corresponda
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 La réalisation 2013 a évolué : elle est passée de -3,3 % (RAP) à -2,7 % avec le changement d’année de la mise en service du Sillon alpin sud phase 2 (opération ferroviaire). La réalisation 2014 s'est substituée à la prévision actualisée. L’opération qui a entraîné la hausse de l’indicateur est le tunnel de Toulon (opération routière) en raison des contraintes techniques pesant sur le chantier (sous-sol hétérogène, creusement sous des immeubles, proximité de la mer).
 
@@ -808,7 +782,6 @@ L’actualisation des prévisions 2015 porte sur des ajustements de calendrier e
 - l’augmentation du coût de l’échangeur de Cormontreuil entre l’A4 et l’A34 (+46 %) est due à la différence entre le projet initial (DUP en 1996) et la réalisation, même si les fonctionnalités restent identiques.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 35 -->
 
 Les opérations sont soumises à des aléas de réalisations (intempéries, problèmes techniques, voire de financement). La raréfaction des opérations rend l'indicateur sensible à la présence de chaque mise en service : la cible (exigence de coût moindre vu la conjoncture) est une cible raisonnable dont les écarts éventuels seront expliqués.
 
@@ -848,7 +821,6 @@ Le calcul de ce sous-indicateur repose sur le montant de l’investissement et s
 (1) Tel que défini dans l’instruction n° 98-99 du 20 octobre 1998 relative aux méthodes d’évaluation économique des investissements routiers en rase campagne, modifiée par l’instruction cadre du 16 juin 2014 relative à l’évaluation des projets de transports. À partir du 1 er octobre 2014, le calcul se conformera à la nouvelle instruction-cadre du 16 juin 2014 relative à l’évaluation des projets de transports, en s’appuyant sur la notion de bénéfice socio-économique actualisé qui se calcule comme la différence entre les avantages et les coûts de toute nature qui sont induits par l’opération et calculés par rapport à la situation de référence (le calcul est fait en monnaie constante mais les flux positifs et négatifs sont actualisés). (2) Il peut en effet s’écouler un laps de temps non négligeable entre la DUP, correspondant au premier calcul du bénéfice socio-économique, et la décision de faire, matérialisée par l’affectation des crédits pour les premiers travaux de réalisation.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -882,7 +854,6 @@ En 2014, aucune AE n’avait pu être affectée aux CPER dans le cadre du budget
 Les prévisions 2015 et 2016 ont été établies à partir des affectations d’AE en 2014 et en 2015 : les opérations prises en compte sont celles ayant fait l’objet d’engagements dans l’objectif de réalisation des travaux qui seront lancés respectivement en 2015 et en 2016. Ci-dessous, la médiane est l’indicateur en gras, la moyenne pondérée apparaît à la suite des opérations.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 37 -->
 
 <!-- tableau id=p037-t140 pages=37 -->
 | Année | Dpt | Voie | Libellé opération | Bénéfice actualisé (en M€) | Investissement (en M€) | Bénéfice actualisé par euro investi (en €) |
@@ -924,7 +895,6 @@ La modernisation des réseaux et des infrastructures de transports terrestres et
 - état des réseaux routier, ferroviaire et fluvial.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### 2.1 Coût des opérations de régénération et d’entretien du réseau ferré
 
@@ -952,7 +922,6 @@ Source des données : SNCF Réseau (Réseau ferré de France jusqu’au 31 déce
 2.1.1 Coût kilométrique moyen des opérations de régénération Cet indicateur est calculé en rapportant le coût total des opérations de régénération des voies au nombre de kilomètres de voies régénérées. Il n’intègre pas à ce stade les renouvellements de voies sur les lignes à grande vitesse, ni ceux des appareils de voies (aiguillages) qui ne sont pas comparables à la moyenne des travaux de renouvellement des voies. La régénération des voies ferrées représente environ la moitié des dépenses totales de renouvellement et de mise aux normes de sécurité de SNCF Réseau. Les principales autres dépenses concernent celles de la régénération des ouvrages d’art et celles de la signalisation.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 39 -->
 
 2.1.2 Coût kilométrique moyen des opérations d’entretien Jusqu’en 2014, cet indicateur est calculé en rapportant au kilométrage de voies du réseau ferré national le montant facturé à RFF par la SNCF en tant que gestionnaire d’infrastructure délégué pour l’entretien du réseau. La rémunération de cette mission était fixée dans la convention de gestion de l’infrastructure passée entre RFF et la SNCF. Dorénavant, RFF et SNCF Infra sont rassemblés au sein de SNCF Réseau, ces coûts vont devenir des coûts internes. L’indicateur devra donc être redéfini dans ce nouveau contexte.
 
@@ -984,7 +953,6 @@ Précisions méthodologiques
 2.2.1 État des structures de chaussées sur le réseau routier non concédé Champ : réseau routier national non concédé. Sources des données : système d’information image qualité du réseau national (IQRN) géré par le Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA) pour le réseau non concédé. Ce sous-indicateur reflète l’état structurel des chaussées sur le réseau routier national non concédé. La démarche « image qualité des chaussées du réseau routier national (IQRN) », mise en œuvre depuis 1992, permet d’évaluer tous les ans l’état de dégradation d’environ un tiers du réseau routier national et une évaluation complète du réseau sur trois ans. Cette démarche permet notamment, concernant spécifiquement la structure de la chaussée, de calculer, à partir d’un relevé visuel des dégradations et de catalogues de désordres, une note d’état du patrimoine s’échelonnant de zéro à 20 (20 pour  une chaussée parfaite et zéro pour les chaussées les plus dégradées à reconstruire intégralement).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 Le sous-indicateur rend compte de l’état moyen (en surface) de l’ensemble des chaussées. Seule la portion de réseau inspectée au cours de l’année N est prise en compte dans le calcul des sous-indicateurs.
 
@@ -1001,7 +969,6 @@ Le sous-indicateur rend compte de l’état moyen (en surface) de l’ensemble d
 En 2015 et 2016, l’état des chaussées (moyenne des notes) devrait se maintenir compte tenu des moyens financiers prévus dans les années à venir. L’objectif pour 2016 serait d’avoir un pourcentage de chaussées ayant une note globale supérieure ou égale à douze qui remonte au-dessus de 85 %, ce pourcentage s’élevant en 2014 à 83,8 % 2.2.2 État des ouvrages d’art sur le réseau routier non concédé
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 41 -->
 
 L’état des ouvrages d’art du réseau routier non concédé se dégrade légèrement en 2014. Cette dégradation est probablement due à l’augmentation en cours depuis plusieurs années du nombre d’ouvrages qui risquent de présenter à court terme des désordres structurels, au sein des ouvrages considérés en bon état. Cependant, les budgets consacrés aux ouvrages depuis 2014 devraient permettre d’assurer une stabilité de l’état des ouvrages d’art dans les années à venir.
 
@@ -1038,7 +1005,6 @@ Le respect des règles nationales et européennes applicables au secteur du tran
 - l’intensité des contrôles des entreprises de transports routiers de marchandises ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 - le nombre de véhicules contrôlés en infraction rapporté au nombre de véhicules contrôlés.
 
@@ -1073,7 +1039,6 @@ Sources des données :Rapport annuel 2014 (provisoire à la date de la rédactio
 Le transport intérieur de voyageurs (hors aérien) exprimé en voyageurs-kilomètres s’accroît de 1,1 % en 2014. La part modale des transports collectifs de voyageurs se tasse légèrement en 2014 (15,9 %) par rapport à 2013 (16,0 %). Ceci s’explique par une baisse du prix des carburants non négligeable (de l’ordre de 17 %) durant le second semestre 2014, relançant l’usage de l’automobile. Le niveau de la part modale des transports collectifs ne devrait pas se modifier en 2015, ni sans doute en 2016. Certes, le prix à la pompe des carburants devrait connaître une hausse modérée due à l’effet conjugué de l’augmentation des taxes et du taux de change dollar-euro ; cependant, l’évolution tendancielle des cours du prix du pétrole devrait rester faible et les prix à la pompe ne devraient pas retrouver rapidement leur niveau de juillet 2014. En outre, il est probable que le développement du covoiturage, difficilement mesurable, ne constituera pas un facteur favorable à l’accroissement du niveau actuel de la part modale des transports collectifs. La cible 2017 de la part modale des transports collectifs, basée notamment sur l’hypothèse d’une relative stabilité du coût des carburants de 2014, ne sera vraisemblablement pas atteinte. 3.1.2 et 3.1.3 Parts modales du transport ferroviaire et du transport fluvial dans le transport intérieur terrestre de marchandises Le rapport de la commission des comptes de transport de la nation sur l’année 2014 fait apparaître un tassement du transport intérieur de fret hors oléoduc (-1,1 % exprimé en tonnes-kilomètres). Ce tassement concerne essentiellement le transport routier. Les parts modales des modes non routiers se maintiennent. Si le fret ferroviaire reste globalement stable à 9,8 % de part modale, l’activité « wagons isolés » décroît au bénéfice de celle des trains complets.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Infrastructures et services de transports Programme n° 203 43 -->
 
 En 2015, la tendance à la reprise économique pourrait permettre une reprise d’activité du transport intérieur de marchandises sans apporter de bouleversement dans la répartition des parts modales qui resteront à peu près stables par rapport à 2014. Il devrait en être de même en 2016.
 
@@ -1114,7 +1079,6 @@ Précisions méthodologiques
 Source des données : Bases de données GRECO (gérées par la DGITM) sur la base des informations remplies par les directions régionales de l’environnement, de l’aménagement et du logement (DREAL).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ##### 3.3.1 Intensité des contrôles des entreprises de transport routier de marchandise
 
@@ -1133,7 +1097,6 @@ La cible à terme est de contrôler 20 % des entreprises par an, considérant qu
 L’objectif est de maintenir une pression de contrôle en bord de route et de la rendre la plus efficiente possible pour répondre en particulier aux obligations communautaires (notamment sur le contrôle du respect de la réglementation sociale européenne), aux enjeux de sécurité routière et aux contraintes économiques du secteur. Des dispositifs de « pré-ciblage » des véhicules à contrôler, liés notamment au nouveau chronotachygraphe numérique (en application du règlement n° 165/2014 du 4 février 2014 relatif aux tachygraphes dans les transports routiers), devraient permettre de contrôler les véhicules susceptibles d’être en infraction, sans retarder les transporteurs en règle.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1170,7 +1133,6 @@ L’objectif est de maintenir une pression de contrôle en bord de route et de l
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1205,7 +1167,6 @@ L’objectif est de maintenir une pression de contrôle en bord de route et de l
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 47 -->
 
 <!-- tableau id=p047-t237 pages=47 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1227,7 +1188,6 @@ L’objectif est de maintenir une pression de contrôle en bord de route et de l
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### DÉPENSES FISCALES1
 
@@ -1254,15 +1214,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 49 -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Infrastructures et services de transports Programme n° 203 49 -->
 
 <!-- tableau id=p049-t506 pages=49 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -1277,7 +1234,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1319,7 +1275,6 @@ Les principaux enjeux du projet :
 - Permettre le paiement en ligne au premier semestre 2016.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 51 -->
 
 - Assurer une dématérialisation complète en 2018.
 
@@ -1370,7 +1325,6 @@ Outre le programme fonctionnel, et en cohérence avec la procédure « haute qua
 L’atteinte des performances par le futur titulaire s’apprécie par rapport au nombre d’anomalies recensées au regard des exigences détaillées fixées contractuellement pour chacun des différents thèmes.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p052-t142 pages=52 lignes="Autorisations d’engagement|Crédits de paiement" -->
 - **Unité** : (en millions d’euros)
@@ -1416,7 +1370,6 @@ L’État a confié au titulaire la réalisation d’une mission globale compren
 - la constatation des manquements détectés au moyen des appareils homologués de contrôle automatique et la notification aux redevables concernés, ou le cas échéant à leur société habilitée de télépéage, de la taxation forfaitaire, des éventuels frais de dossier ainsi que le recouvrement des sommes dues, à l’exception du recouvrement forcé ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 53 -->
 
 - l’information et l’assistance aux redevables (abonnés et non-abonnés) et aux agents de l’État.
 
@@ -1453,7 +1406,6 @@ Ce groupement a constitué la « Société de la Rocade L2 de Marseille » pour 
 La mise à disposition de la rocade L2 se fera en deux temps : la section Est sera mise à disposition à l’été 2016 et la section Nord sera mise à disposition avant la fin 2017. La durée du contrat est de 30 ans.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Des premiers travaux ont débuté sur la section Est de l’itinéraire. Ils concernent les tranchées couvertes de la Parette, de la Fourragère, de Montolivet et de Saint-Barnabé, la construction du nouveau CEI de Clérissy, la mise sous circulation de la trémie A50.
 
@@ -1493,7 +1445,6 @@ Outre le programme fonctionnel, les objectifs principaux de performance assigné
 La redevance annuelle moyenne hors révision est d’environ 22,6 M€ HT, à compter de la date de mise à disposition de l’ensemble des sections. L’échéancier ci-dessus a été mis à jour en tenant compte de l’évolution des indices entre 2013 et 2015. Les versements réellement versés sont inférieurs aux prévisions. Par ailleurs, cette baisse des indices pourrait également réduire les prochains versements, si elle se maintient. Les prévisions concernant la valeur des indices en période de construction ont été mises à jour pour tenir compte de cette baisse. La prise en compte de l’évolution réelle des indices avant 2015 et ses conséquences sur les indices après 2016 expliquent la différence entre les AE pour l’investissement, définies en 2013, et les CP pour l’investissement calculés chaque année.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 55 -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -1523,7 +1474,6 @@ Le financement de ces contrats, de même que les moyens de paiement couvrant les
 - l’AFITF étant un opérateur du programme 203, une présentation détaillée de son financement figure dans le volet « opérateurs » du projet annuel de performances.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Concernant l’exécution financière des contrats de plan 2007-2013, prolongés en 2014, à fin 2014, le taux final global de mise en place des ressources État des CPER atteint prés de 86 %, les AE mises en place au titre de la programmation 2014, n’ayant été que des reports de ressources 2013 des crédits CPER de l’AFITF au programme 203. Le taux de mise en place des crédits (en AE) est compris entre 57 % et 93 % pour les régions métropolitaines. En termes de CP, le montant total, national restant à payer au titre des engagements de l’État  d’un montant total national de 2 787,2 M€ effectivement réalisés au titre des CPER 2007-2013, jusqu’à fin 2014, s’élevait à 987 M€ au 1 er janvier 2015 (soit environ 35 % des montants engagés au titre des crédits transports). Contrats de plan État-régions 2015-2020 – Volet « mobilité multimodale » – programme 203
 
@@ -1552,7 +1502,6 @@ Au regard des montants inscrits aux contrats de plan déjà signés et des prév
 Dans le cadre du budget 2015 de l’AFITF, un montant total de 750 M€ de crédits État, en AE est prévu d’être mobilisé pour la première année des CPER 2015-2020 dont 350 M€ au titre des routes, 199 M€ pour le fer, 160 M€ pour les transports collectifs d’Île-de-France, 40 M€ pour les ports et 1 M€ pour les aménagements fluviaux en Guyane.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 57 -->
 
 <!-- tableau id=p057-t168 pages=57 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -1569,7 +1518,6 @@ Dans le cadre du budget 2015 de l’AFITF, un montant total de 750 M€ de créd
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1609,7 +1557,6 @@ Les restes à payer fin 2015 se composent essentiellement de crédits de fonds d
 Les restes à payer constatés sur le programme seront donc pour une partie importante couverts par des crédits de fonds de concours, et ils n’impliquent pas nécessairement des ouvertures de crédits budgétaires dans les années à venir.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 59 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1639,7 +1586,6 @@ L’action « Développement des infrastructures routières » a pour objet la m
 - l’amélioration de la qualité de l’environnement, au titre notamment du cadre de vie des riverains et de la protection contre les nuisances sonores.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1716,7 +1662,6 @@ Il n’est prévu aucun crédit budgétaire en 2015 pour cette action : les ress
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 61 -->
 
 ACTION N° 10 77,2 %
 
@@ -1734,7 +1679,6 @@ L’action « Infrastructures de transports collectifs et ferroviaires » consis
 La modernisation des infrastructures ferroviaires et les investissements de développement du réseau, réalisés à la demande de l’État et des collectivités territoriales, le sont pour l’essentiel sous la maîtrise d’ouvrage de SNCF-Réseau. S’agissant des transports collectifs en Île-de-France, la modernisation et le développement du réseau sont principalement financés par l’État, les collectivités et le Syndicat des transports d’Île-de-France (STIF, au travers de ses contributions aux établissements publics), sous maîtrise d’ouvrage de la RATP et de SNCF-Réseau. Le réseau de transport du Grand Paris est, pour sa part, financé par la Société du Grand Paris. Hors Île-de-France, l’État participe au financement du développement du réseau de transports collectifs, sous la responsabilité des collectivités territoriales, dans le cadre d’appels à projets dont le financement est apporté par l’Agence de financement des infrastructures de transport de France (AFITF).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Le maintien et l’amélioration du niveau de sécurité des transports ferroviaires nécessite à la fois des travaux de sécurisation – suppression de passages à niveau, nouveaux systèmes de sécurité en tunnel… – et une mobilisation de l’ensemble des acteurs, en particulier l’Établissement public de sécurité ferroviaire (EPSF), qui augmente d’année en année le nombre des contrôles réalisés.
 
@@ -1763,7 +1707,6 @@ Concernant le transport urbain de voyageurs, le développement des transports co
 Hors Île-de-France, au terme des deux premiers appels à projets en faveur des TCSP, 1,3 milliard d’euros a été engagé par l’État et plus de 1 000 km de lignes ont été construites ou mises en chantier. Un troisième appel à projets a été lancé au mois de mai 2013. Toujours dédié aux TCSP, il a néanmoins été élargi aux projets de mobilité durable, par exemple les projets visant l’amélioration de la performance et de l’information multimodale pour les usagers des transports collectifs ou favorisant le report modal. Ses résultats ont été annoncés le 18 décembre 2014 : 99 projets bénéficieront d’un montant total d’aides de l’État de 450 M€. Les subventions des trois appels à projets sont apportées par l’AFITF.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 63 -->
 
 En Île-de-France, les enjeux concernent plus spécifiquement le rayonnement international et le désengorgement du réseau existant. Lors de la conférence de presse du 6 mars 2013, le Premier ministre a proposé une nouvelle organisation de l’Île-de-France en transport collectif avec la réalisation du Nouveau Grand Paris. Ce programme prévoit, d’une part, la réalisation du Grand Paris Express, et d’autre part, la réalisation du plan de mobilisation pour les transports collectifs qui regroupe l’ensemble des projets de modernisation et de développement du réseau existant. L’État et la région Île-de-France se sont engagés dans le cadre du protocole signé le 19 juillet 2013 relatif à la mise en œuvre du plan de mobilisation pour les transports sur la période 2013-2017. La déclinaison opérationnelle du plan de mobilisation des transports à partir de 2015 s’est notamment traduite par la signature le 9 juillet 2015 du CPER 2015-2020, dont les actions du plan de mobilisation constituent l’essentiel du volet mobilité. L’AFITF pourrait contribuer à hauteur de 100 M€ en AE et 165 M€ en CP au titre de 2016 (le budget initial de l’AFITF n’est pas élaboré à la date de rédaction du présent projet annuel de performances).
 
@@ -1799,7 +1742,6 @@ Au total, 2 477 M€ en AE et en CP sont prévus en 2016 pour concourir à l’�
 - le produit de cessions immobilières ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - le financement apporté par l’AFITF pour les investissements de mise aux normes du réseau (mise en sécurité des passages à niveau et des tunnels, accessibilité, remplacement du système de radio sol-train actuel par le GSM-R…). Le tableau ci-après décrit l’évolution des principaux flux financiers hors taxes entre SNCF Réseau, l’État et les entreprises ferroviaires (essentiellement la Mobilité aujourd’hui), telle qu’elle est traduite dans les comptes de SNCF Réseau.
 
@@ -1831,7 +1773,6 @@ Il est précisé que les montants de fonds de concours attendus de l’AFITF con
 La prévision de fonds de concours venant abonder les moyens de l’action « Infrastructures de transports collectifs et ferroviaires » s’élève à 415 M€ en AE et 339,1 M€ en CP. Ces fonds de concours proviennent de l’AFITF. Ces montants correspondent pour la plus grande partie à la part de l’État au financement des opérations contractualisées dans les contrats de plan État-régions 2015-2020 et les contrats de projets 2007-2013, pour les volets ferroviaire, transport combiné et transports collectifs. Ils intègrent également les contributions de l’AFITF au financement des infrastructures de transport ferroviaire, combiné ou collectif hors CPER pour des opérations gérées par les services déconcentrés du ministère au titre des opérations de mise en accessibilité sur le périmètre de SNCF-Réseau, de l’engagement national pour le fret ferroviaire (ENFF) ou des acquisitions foncières du projet Lyon-Turin.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 65 -->
 
 ACTION N° 11 9,9 %
 
@@ -1847,7 +1788,6 @@ ACTION N° 11 9,9 %
 L’action « Infrastructures fluviales, portuaires et aéroportuaires » s’inscrit pleinement dans la politique de développement durable dans le cadre de la transition énergétique et environnementale de la France. Le transport intra-européen maritime de marchandises doit se développer à partir des trois façades maritimes pour constituer une offre de transport massifié alternative au transport routier, en privilégiant en outre la desserte des ports par les modes ferroviaire et fluvial. L’objectif consiste donc à développer l’attractivité des ports français par lesquels transite une part significative du commerce extérieur français. Le développement de la compétitivité des ports suppose principalement un accroissement de leur productivité et, dans certains cas, une remise à niveau de leurs équipements aussi bien pour le transport transocéanique que pour le cabotage intracommunautaire. C’est précisément l’objectif que met en œuvre le gouvernement au travers de la relance portuaire qu’il a engagée et qui porte notamment sur la redéfinition du rôle des grands ports maritimes autour de leurs missions régaliennes et de leur rôle d’aménageur, la mise en place d’une nouvelle gouvernance plus opérationnelle, la rationalisation de la gestion de la manutention, le développement de la responsabilité des entreprises sur les activités industrielles et commerciales, le plan de relance de l’investissement portuaire. La part modale globale du transport fluvial demeure quant à elle encore faible, en raison notamment de la part limitée du territoire desservie par les voies navigables, mais le trafic de marchandises conteneurisées par voie navigable après avoir doublé entre 2000 et 2006 continue à progresser. Même si la crise économique et son impact sur les échanges mondiaux freine cette croissance, il continue à se développer, en raison notamment de sa fiabilité et des possibilités d’accès direct du trafic de fret aux ports maritimes ou aux zones urbaines saturées. Le transport fluvial ou fluviomaritime présente un intérêt certain pour décongestionner la route et améliorer la sécurité du transport de marchandises dangereuses. Il présente également un bilan énergétique particulièrement favorable. Dans ce contexte, les finalités de l’action « Infrastructures fluviales, portuaires et aéroportuaires » sont multiples. Assurer la compétitivité des grands ports français à l’échelle européenne et améliorer leur qualité de service Pour améliorer l’accueil du trafic maritime transocéanique et des liaisons maritimes à courte distance, des investissements considérables ont été entrepris comme Port 2000 au Havre ou FOS 2XL à Marseille. Le projet stratégique de chaque grand port maritime (GPM) comporte un programme d’investissement détaillé. Au total, les actions engagées doivent permettre aux principaux ports français de retrouver une part de marché significative au niveau mondial dans le trafic de conteneurs au cours des dix prochaines années. Ces réalisations devraient s’accompagner d’un dispositif d’acheminement terrestre de qualité. Ces investissements s’inscrivent dans la continuité de la loi du 4 juillet 2008 portant réforme portuaire, réforme entreprise en 2009 et désormais achevée. La crise économique en a d’ailleurs confirmé la nécessité pour préserver la confiance des investisseurs et pouvoir anticiper le redémarrage de l’économie. L’exploitation des ports maritimes évolue fortement suite à cette réforme. Depuis le transfert des outillages de manutention aux opérateurs privés, effectif depuis mai 2011, cette mission poursuit cet objectif d’amélioration de la compétitivité du transit portuaire et de renforcement du rôle d’aménageur des ports. Depuis la loi n° 2012-260 du 22 février 2012 portant réforme des ports d’outre-mer relevant de l’État et diverses dispositions d’adaptation de la législation au droit de l’Union européenne dans le domaine des transports, les quatre grands ports maritimes d’outre-mer en Guadeloupe, Guyane, Martinique et La Réunion investissent également afin d’assurer au mieux la desserte locale et développer de nouveaux trafics.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Contribuer au développement du transport fluvial, par l’amélioration de la qualité de service offerte par le réseau existant et le remplacement d’infrastructures obsolètes L’établissement public Voies navigables de France (VNF) gère un réseau de 6 700 km voies navigables. Dans le cadre de son contrat d’objectifs et de performance, VNF mène une politique de modernisation qui vise à améliorer la fiabilité et la sécurité du réseau. Les travaux portent notamment sur l’automatisation des écluses ou le renouvellement des barrages manuels obsolètes, pénibles et dangereux à manœuvrer.
 
@@ -1879,7 +1819,6 @@ Dépenses d’entretien et de fonctionnement relatives aux ports maritimes d’i
 Informatique portuaire
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 67 -->
 
 0,15 M€ en AE et en CP sont prévus au titre de l’informatique portuaire. Ces dépenses correspondent à des mesures de continuité informatique pour l’application de directives européennes (statistiques communautaires, suivi des navires à risques, suivi des déchets des navires et contrôles du port par l’État). Il s’agit de maintenir, d’adapter et renouveler les applications correspondantes.
 
@@ -1900,7 +1839,6 @@ DÉPENSES D’INVESTISSEMENT Infrastructures aéroportuaires
 Aéroports en régie 0,8 M€ en AE et 1,3 M€ en CP sont destinés aux investissements sur les aérodromes dont l’État assure la régie directe. Il s’agit principalement de dépenses liées à la sécurité incendie et à la sûreté. En plus de ces investissements récurrents, 10 M€ en AE et 5 M€ en CP sont prévus pour le renforcement de l’aire de stationnement et la réfection des enrobés de piste pour l’aérodrome de Saint Pierre Pointe Blanche.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 #### Remboursement d’emprunts de la « Société d’Équipement de Tahiti et de ses Îles » (SETIL)
 
@@ -1935,7 +1873,6 @@ Il est précisé que les montants de fonds de concours attendus de l’AFITF con
 - la participation de l’État aux opérations portuaires non contractualisées dans des contrats de projet ou de développement et relevant de l’État ou de ses établissements publics.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 69 -->
 
 ACTION N° 12 9,9 %
 
@@ -1981,7 +1918,6 @@ Ces activités comprennent :
 - la surveillance automatisée du réseau, dont l’objectif est de réduire les délais d’intervention. Compte tenu de l’impact de ces mesures sur le bon fonctionnement et la lisibilité du réseau ainsi que sur le comportement de l’usager en faveur d’une conduite plus apaisée, ces actions contribuent sensiblement à l’amélioration de la sécurité routière.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Elles jouent également un rôle économique et environnemental sensible en favorisant notamment la réduction de la congestion du réseau routier, participant ainsi directement à l’atteinte des objectifs de réduction des émissions de gaz à effet de serre. Les opérations d’investissement relatives aux équipements dynamiques sont désormais assurées par l’Agence de financement des infrastructures de transports de France (AFITF), tandis que la maintenance des dispositifs relève des crédits budgétaires du programme.
 
@@ -2018,7 +1954,6 @@ Les AE s’élèvent à 318,1 M€, répartis comme suit :
 2016 AE – Titre 3 AE – Titre 5 AE – Titre 6
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 71 -->
 
 <!-- tableau id=p071-t114 pages=71 -->
 |  |  |  |  |  |
@@ -2051,7 +1986,6 @@ Entretien préventif
 Il s’agit de l’ensemble des interventions réalisées avant que les dégradations n’atteignent une gravité pouvant mettre en cause la conservation de la chaussée, la sécurité et le confort des usagers, et l’intégrité de la couche de surface. Ces travaux sont mis en œuvre sur des chaussées ne présentant pas d’importants défauts structurels et consistent en un renouvellement de la couche de surface. Ces travaux doivent permettre d’éviter d’avoir à mettre en œuvre ultérieurement des opérations de grosses réparations très onéreuses. Les couches de surface ont une durée de vie optimale de 8 à 15 ans en fonction du trafic. Ces dernières années, le taux de renouvellement annuel des couches de surface a été de l’ordre de 4 à 5 % de la surface totale des chaussées, soit un renouvellement tous les 20 à 25 ans en moyenne. Depuis 2013, les moyens alloués chaque année permettent d’assurer un taux de renouvellement de 4 %. Ce même taux devrait être maintenu  en 2016 malgré la baisse des crédits alloués à l’entretien préventif qui pourrait être compensé par l’application de la nouvelle politique d’entretien des chaussées .
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Grosses réparations
 
@@ -2096,7 +2030,6 @@ Il s’agit des dépenses nécessaires :
 Ce poste de dépenses correspond à l’entretien spécialisé et aux réparations d’ouvrages d’art. Les dotations successivement allouées ces dernières années ont permis de stabiliser le taux d’ouvrages dont la structure est gravement altérée (ouvrages classés 3U). Parallèlement on déplore une augmentation du nombre d’ouvrages en bon état apparent mais dont les désordres qui les affectent peuvent évoluer à court terme vers des pathologies structurelles (ouvrages classés 2E). En conséquence, les résultats mitigés de la campagne d’évaluation 2014 font état d’une diminution du taux de ces ouvrages nécessitant un entretien spécialisé urgent, malheureusement en partie au détriment d’une augmentation du taux d’ouvrages dont la structure est altérée (ouvrages classés 3).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 73 -->
 
 La dotation prévue vise à endiguer la progression du nombre d’ouvrages classés 2E et à prévenir leur dégradation, tout en réduisant le nombre d’ouvrages classés 3U.
 
@@ -2133,7 +2066,6 @@ Il est précisé que les montants de fonds de concours attendus de l’AFITF con
 - l’A13 viaduc de Saint-Cloud – Île-de-France ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - la RN4 – Lorraine ;
 
@@ -2206,7 +2138,6 @@ Il est précisé que les montants de fonds de concours attendus de l’AFITF con
 - la régulation dynamique des vitesses et le contrôle d’accès sur les voies rapides de l’agglomération grenobloise. Aires poids lourds Les aires suivantes pourront être aménagées en 2016 :
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 75 -->
 
 - aires des Gargails A63 et de Bédenac RN10 (Gironde) ;
 
@@ -2240,7 +2171,6 @@ L’action « Soutien, régulation, contrôle, sécurité des services de transp
 Le secteur des transports terrestres, qui génère directement plus de 900 000 emplois, est composé pour près de la moitié d’entreprises de moins de 50 salariés. Les professionnels concernés, en particulier les PME, doivent être en mesure de s’adapter aux mutations importantes de l’activité : réglementations européennes et internationales, droit de la concurrence, professionnalisation et évolution des métiers. L’État joue un rôle de soutien pour les professionnels dans cette démarche d’adaptation. Dans le domaine ferroviaire, SNCF-Réseau doit renforcer son rôle dans les missions qui lui ont été confiées par la loi n° 97-135 du 13 février 1997 pour la gestion du réseau ferré et permettre à tout opérateur autorisé d’accéder aux équipements et prestations nécessaires pour circuler. L’État doit organiser les conditions d’un accès équitable au réseau pour les opérateurs ferroviaires : c’est le sens de la création de l’Autorité indépendante de régulation des activités ferroviaires (ARAF) qui est opérationnelle depuis 2010. L’État doit aussi s’attacher à favoriser le développement des modes de transport alternatifs à la route, de telle sorte qu’ils soient en situation de répondre, là où ils sont pertinents, aux exigences du développement de l’économie dans le respect de l’environnement. C’est une des clés du développement durable du système de transport. Les concours financiers franco-italiens à l’autoroute ferroviaire alpine (AFA) ont ainsi permis d’assurer depuis 2003 le report modal du transport de marchandises de la route vers le rail, sur des wagons spécifiques. La pertinence de ce service dans l’environnement particulièrement sensible des Alpes a été confirmée par la récente décision de la Commission européenne sur les aides au service prévues par les États jusqu’à mi-2018. Ceux-ci préparent en outre une mise en concurrence internationale pour sa pérennisation au-delà de ce terme. D’autres services sont opérationnels, comme l’autoroute ferroviaire Perpignan/Luxembourg, dont les trafics sont en croissance, ou en cours de mise au point, comme l’autoroute ferroviaire Perpignan/Calais. Le contrat de concession relatif au service d’autoroute ferroviaire atlantique signé en mars 2014 a été résilié fin avril 2015. Une réorientation de ce projet est en cours. Enfin, l’État a renouvelé en 2013 son régime d’aides au transport combiné, instauré en 2003, consistant à accorder une aide financière aux transports par la route utilisant sur une partie de leur parcours un mode alternatif (ferroviaire, fluvial ou portuaire). Le soutien au transport combiné constitue ainsi l’outil principal d’intervention en faveur de l’intermodalité pour le fret.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Par ailleurs, avec la décentralisation complète de l’organisation des transports publics locaux, l’État a pour rôle d’assurer une cohérence d’ensemble des services de transports publics, ferroviaires et collectifs, et plus généralement, dans le cadre de la transition énergétique et environnementale de la France, des politiques locales de déplacements. À ce titre, il doit mettre en place les outils destinés à renforcer le rôle des autorités organisatrices de transports et leur coordination dans les bassins communs de mobilité et à favoriser l’intermodalité dans les déplacements. Il veille à la fois à pérenniser le cadre permettant la mise en place des ressources financières nécessaires au fonctionnement et au développement des services de transport décidés par les autorités organisatrices et à renforcer leurs compétences pour la mise en place de politiques locales des déplacements et de la mobilité organisant au mieux la complémentarité entre les modes de transport. L’État doit enfin veiller à la prise en compte des objectifs des autres politiques publiques (cohésion sociale, aménagement du territoire, accessibilité des personnes handicapées) dans les politiques de déplacements. En particulier, il compense à la SNCF un certain nombre de tarifs sociaux, notamment en faveur des familles nombreuses et des apprentis, qu’il lui demande d’appliquer.
 
@@ -2249,7 +2179,6 @@ Par ailleurs, avec la décentralisation complète de l’organisation des transp
 La réglementation des transports est largement d’origine communautaire et s’inscrit dans le cadre d’une libéralisation des trafics et d’un marché unique communautaire. L’État contribue, au sein des instances européennes, à l’évolution de cette réglementation, fait évoluer le cadre législatif et réglementaire, notamment via les transpositions de textes communautaires, et a en charge le contrôle de son respect sur le territoire national par les entreprises résidentes et non-résidentes. La directive 2003/88 du 4 novembre 2003 concernant certains aspects de l’aménagement du temps de travail a ainsi conduit, lors de sa transposition aujourd’hui accomplie, à compléter et modifier la législation et la réglementation applicables à l’ensemble du secteur des transports. L’État exerce un rôle de contrôle sur les opérateurs publics de transport. Il veille notamment à ce que les services publics soient assurés par ces entreprises dans les meilleures conditions de coûts et de qualité de service. Il est également le garant de la pérennité et du développement de ces entreprises. Conformément aux dispositions prévues à cet effet dans le code des transports, le transport de marchandises et de voyageurs doit être organisé au moindre coût pour la collectivité, dans le cadre d’une concurrence loyale entre les différents modes de transport et entre les entreprises. L’État a la responsabilité du contrôle du respect de la réglementation et l’exerce par ses différents corps de contrôle, dont, pour ce qui concerne le ministère en charge des transports, les contrôleurs des transports terrestres dans les directions régionales de l’environnement, de l’aménagement et du logement (DREAL), la direction régionale et interdépartementale de l’équipement et de l’aménagement en Île-de-France (DRIEAIF) et les directions de l’environnement, de l’aménagement et du logement des départements d’outre-mer. L’État doit ainsi veiller aux conditions d’emploi, de formation et de travail des salariés, ainsi qu’au développement du dialogue social, à la sécurité et au respect des règles de concurrence. Il doit par ailleurs veiller à la mise en œuvre des sanctions prises à l’encontre des entreprises qui contreviendraient aux réglementations en vigueur. De même, il veille à ce que les usagers des transports terrestres de voyageurs bénéficient de la continuité du service public que leur garantit une application complète des dispositions de la loi n° 2007-1224 du 21 août 2007 sur le dialogue social et la continuité du service public dans les transports terrestres réguliers de voyageurs. Enfin, la directive sur les contrôles routiers (directive 2006/22 du 15 mars 2006) a accru successivement en 2008 et en 2010 les exigences minimales imposées aux États : transposée en 2007, elle détermine désormais le niveau de cette activité. Le contexte réglementaire ferroviaire européen a été principalement marqué par la transposition par les États membres de la directive 91/440/CEE relative au développement des chemins de fer communautaires ainsi que des premiers « paquets ferroviaires » dans l’objectif d’accroître l’efficacité du secteur ferroviaire par la libéralisation de ce mode de transport.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 77 -->
 
 La directive 91/440/CEE a posé un principe de séparation entre la gestion de l’infrastructure ferroviaire et l’exploitation des services ferroviaires, qui a conduit en 1997 à la création en France du gestionnaire d’infrastructure, Réseau ferré de France (devenu SNCF Réseau en 2014). Ce gestionnaire a notamment la responsabilité de répartir les capacités d’infrastructures du réseau ferré national et de veiller à assurer la meilleure utilisation de ces infrastructures. Le premier « paquet ferroviaire » publié le 15 mars 2001 et transposé par le décret n° 2003-194 du 7 mars 2003 relatif à l’utilisation du réseau ferré national a poursuivi l’ouverture du transport de fret à la concurrence, en étendant les droits d’accès des opérateurs à la partie nationale du réseau de transport européen de fret ferroviaire. Il a exigé la mise en place d’un organisme de contrôle afin de garantir un accès équitable et non discriminatoire au réseau ferré ainsi qu’un égal niveau de prestation aux entreprises ferroviaires. En France, cette mission dévolue au ministre chargé des transports a été exercée dans un premier temps par la Mission de contrôle des activités ferroviaires. Elle est désormais confiée à l’Autorité de régulation des activités ferroviaires (ARAF), autorité publique indépendante créée par la loi n°2009-1503 du 8 décembre 2009 relative à l’organisation et à la régulation des transports ferroviaires et portant diverses dispositions relatives aux transports. Le second « paquet ferroviaire » adopté en 2004 par le Conseil et le Parlement européen et transposé par la loi n° 2006-10 du 5 janvier 2006 relative à la sécurité et au développement des transports et le décret n° 2006-368 du 28 mars 2006 modifiant le décret n° 2003-194 précité a achevé la libéralisation du transport ferroviaire de marchandises. Celle-ci est effective sur le réseau ferré national depuis le 31 mars 2006. Ce « paquet ferroviaire » est aussi à l’origine de la création d’une agence ferroviaire européenne, chargée de piloter les travaux techniques en matière de sécurité et d’interopérabilité, installée à Valenciennes et de la création, dans chaque État membre, d’une autorité de sécurité chargée de veiller au respect des règles relatives à la sécurité et à l’interopérabilité des transports ferroviaires. En France, il s’agit de l’Établissement public de sécurité ferroviaire. Cet opérateur du programme « Infrastructures et services de transports » est présenté dans la partie « Opérateurs ». Un troisième « paquet ferroviaire » adopté par le Conseil et le Parlement européen en 2007 prévoit l’ouverture à la concurrence des services de transport ferroviaire international de voyageurs avec un cabotage encadré. Il harmonise également les réglementations nationales en matière de certification des conducteurs de trains et celles concernant les droits et les obligations des usagers des services de transport. La loi n°2009-1503 du 8 décembre 2009 précité assure la transposition des mesures législatives de ce paquet et prévoit l’ouverture mentionnée à compter du 13 décembre 2009.
 
@@ -2266,7 +2195,6 @@ Les accidents survenus ces dernières années ont montré la nécessité de renf
 - proscrire toute nouvelle création de passage à niveau sur des lignes ferroviaires ouvertes aux voyageurs.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Plus spécifiquement, concernant le traitement des passages à niveau, la réalisation des aménagements identifiés lors des inspections sur le réseau routier national non concédé a commencé en 2009. Pour les passages à niveau situés hors du réseau routier national, une charte « Pour une politique de sécurité sur les passages à niveau » signée le 24 juin 2009 entre l’État, RFF et l’Association des départements de France prévoit la mise en œuvre d’inspections de sécurité, favorise les diagnostics communs entre les gestionnaires routiers et ferroviaires et établit un financement conjoint des investissements nécessaires à l’amélioration de la sécurité de ces passages. Plus généralement, s’agissant de la sécurité des transports ferroviaires, l’adoption des directives communautaires du second paquet ferroviaire (cf. ci-dessus) a entraîné d’importants changements du cadre législatif et réglementaire afin de permettre aux différents acteurs du secteur ferroviaire, notamment les entreprises ferroviaires assurant le transport de fret, d’exercer valablement leur droit. L’entrée en vigueur des dispositions communautaires précitées a ainsi conduit à la création à compter de janvier 2006 de l’Établissement public de sécurité ferroviaire (EPSF) chargé de veiller au respect des règles relatives à la sécurité et à l’interopérabilité des transports ferroviaires et, en particulier, de la délivrance et du contrôle des autorisations d’exercice d’activité ferroviaire, notamment du certificat de sécurité. L’EPSF fait l’objet d’une présentation spécifique dans le volet « opérateurs ». Le dispositif est complété par des mesures réglementaires sur la sécurité des circulations ferroviaires et sur l’interopérabilité du système ferroviaire.
 
@@ -2293,7 +2221,6 @@ Gestion du registre des entreprises de voiture de transport avec chauffeur (VTC)
 DÉPENSES D’INVESTISSEMENT
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 79 -->
 
 Équipement du transport routier 2,1 M€ en AE=CP sont prévus au titre des investissements destinés à l’équipement des services de  contrôle routier. Ces crédits sont destinés à l’équipement des unités de contrôle, nécessaires à l’exercice des missions de contrôle des transports terrestres. Les dépenses concernent :
 
@@ -2312,7 +2239,6 @@ Les crédits destinés au soutien du transport combiné sont ventilés sur deux 
 - le soutien au transport combiné : le dispositif, prorogé pour la période 2013-2017, a pour objectif de permettre de contribuer à la reconquête des parts de marché de cette activité qui a été très négativement impactée par la crise. Compensations sociales en faveur de la politique de mobilité 25,9 M€ en AE=CP sont prévus au titre de la compensation à SNCF Mobilités des tarifications sociales nationales mises en œuvre à la demande de l’État sur les services d’intérêt national, dans le but de favoriser l’accès de certaines populations au transport ferroviaire. Cette contribution vise à compenser à SNCF Mobilités le manque à gagner généré lorsque les usagers voyagent avec un tarif social. Ces tarifs, au nombre de huit, ont été créés par la loi ou par décision ministérielle. Ils offrent des réductions plus ou moins importantes (jusqu’à la gratuité) à des catégories spécifiques de voyageurs dont les conditions d’éligibilité reposent sur des critères physiques (handicap, âge), économiques (situation professionnelle) ou sociaux (nombre d’enfants). Sur ces huit tarifications, trois d’entre elles génèrent chacune plus de 10 % des trafics liés aux tarifs sociaux nationaux sur les services d’intérêt national et représentent à elles trois presque 90 % de ce trafic. Il s’agit, par ordre décroissant d’utilisation, des billets familles nombreuses, des billets d’allers-retours populaires et des abonnements élèves, étudiants et apprentis. L’utilisation des cinq autres dispositifs (abonnement de travail, tarif réformés et pensionnés de guerre, tarif accompagnateur de personnes handicapées civiles, tarif promenade d’enfants et permis de visite aux tombes) est plus limitée. Promotion de la politique des transports
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 1,8 M€ en AE et en CP sont prévus au titre de la contribution de l’État au financement des Enquêtes-Ménages-Déplacements (EMD) et d’autres actions relatives à la mobilité. Les EMD constituent une source essentielle de connaissance de la mobilité urbaine et de son évolution sur une longue période. Leur fiabilité est largement reconnue. La relance du soutien aux transports collectifs dans le cadre des appels à projets lancés (appel à projets en faveur des transports urbains) a confirmé la nécessité d’un accompagnement de l’État en la matière. Par ailleurs, ces crédits concourent à la réalisation d’études relatives à la mobilité des personnes, d’outils de modélisation (modèles informatiques) et d’expériences innovantes dans le cadre de la relance des transports collectifs, du développement des modes actifs et des nouvelles pratiques de déplacements (covoiturage, auto partage…). 0,4 M€ en AE et en CP sont prévus pour favoriser le développement de l’usage du vélo et notamment la complémentarité de ce mode de déplacement avec les transports collectifs, en appui des propositions et des actions du coordonnateur interministériel nommé à cet effet. Soutien économique et social au transport routier 1,7 M€ en AE=CP sont prévus à ce titre :
 
@@ -2329,7 +2255,6 @@ Il est prévu 33 M€ en AE et 27,7 M€ en CP en 2016.
 En 2014, 63 passages à niveau ont été supprimés (15 par ouvrages d’art, 8 par déviation routière, 34 par suppression pure et simple et 6 pour régularisation suite à des fermetures de lignes des années passées). Cet effort s’inscrit dans une politique de long terme qui a permis d’investir en moyenne chaque année, entre les participations de l’État, de SNCF Réseau et des collectivités, 49,6 M€ répartis entre les suppressions de passages à niveau pour 37,6 M€ et des automatisations ou équipements divers pour 12,0 M€. En milieu d’année 2015, 158 passages à niveau restent inscrits au programme national de sécurisation et font l’objet d’un projet d’investissement, alors qu’ils étaient 216 début 2010 et 364 en 2005. 8 passages à niveau inscrits au programme de sécurisation national seront supprimés en 2015 (dont celui d’Allinges en décembre). L’effort sera poursuivi en 2016 avec la suppression de 6 passages à niveau inscrits, l’amélioration de 687 passages à niveau et 14 suppressions de passages à niveau non inscrits. De plus, le programme d’automatisation des passages à niveau actuellement équipés de seules croix de Saint-André sera poursuivi avec 39 mises en service prévue fin 2015/début 2016. En parallèle, le programme de remplacement des lampes actuelles par des feux à diodes sera poursuivi sur les passages à niveau automatiques afin d’améliorer leur visibilité. Parallèlement, des innovations seront expérimentées (détecteurs d’obstacles, feux sur barrières…). Les crédits prévus permettront également de contribuer au programme de sécurisation des tunnels, avec le lancement de la création d’issues de secours dans le tunnel du RER C à Meudon et la poursuite de la mise en place des relais de communication radio des pompiers (système Antarès/INPT) dans les autres tunnels ferroviaires. Aire de contrôle des poids lourds
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 81 -->
 
 4 M€ en AE et 5 M€ en CP de fonds de concours seront versés par l’AFITF pour le financement de la création et de l’aménagement d’aires destinées aux contrôles des véhicules de transport routier de marchandises et de personnes.
 
@@ -2359,7 +2284,6 @@ Secteur de libre concurrence, hormis le cabotage national limité aux pavillons 
 Le développement du transport fluvial, du transport maritime à courte distance (cabotage maritime) et des autoroutes de la mer répond à une volonté de report modal. Les autoroutes de la mer entre la France et l’Espagne ont ainsi fait l’objet d’un accord international en 2009 visant au soutien, à parité des États, de deux services sélectionnés après consultation internationale. Le service exploité entre Nantes et Gijón par la compagnie Louis-Dreyfus Armateurs à la suite de cet appel à projet a rencontré un vrai succès commercial entre septembre 2010 et septembre 2014. Face à la concurrence tarifaire du transport routier longue distance, il a cependant été interrompu faute d’avoir pu atteindre l’équilibre à l’issue des aides au démarrage. La France reste toutefois engagée, aux côtés de l’Espagne, dans la recherche de solutions pour sa relance. Elle a ainsi mobilisé l’ensemble des acteurs concernés dans le cadre d’une table-ronde, qui a produit des avancées significatives sur la réduction spécifique des coûts des passages portuaires, et conduit au lancement d’un appel à manifestation d’intérêt pour la relance du service. Le second projet de renforcement de la ligne Nantes-Vigo a obtenu le soutien financier de la Commission européenne, qui examine désormais le projet d’aides des États en vue d’un démarrage officiel en 2015. Concernant le transport combiné fluvial, le régime d’aides a été reconduit en 2013, après accord de la Commission européenne, au vu des résultats obtenus. Ce dispositif est commun avec celui mentionné à l’action « Soutien, régulation, contrôle et sécurité des services de transports terrestres ». Le financement de certaines liaisons aériennes considérées comme indispensables à l’aménagement du territoire
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Au 1er juillet 2015, l’État finance l’exploitation de onze liaisons aériennes métropolitaines de service public, ainsi que la desserte aérienne internationale de l’archipel de Saint-Pierre-et-Miquelon et le dispositif d’aides à caractère social mis en place par la région Guyane à destination de certains passagers de la desserte aérienne intérieure à la Guyane. L’État continue par ailleurs à soutenir l’accessibilité aérienne internationale de Strasbourg dans le cadre du contrat triennal « Strasbourg Capitale européenne ».
 
@@ -2385,7 +2309,6 @@ DÉPENSES D’INTERVENTION
 Ces crédits sont destinés à la mise en œuvre de la part maritime courte distance et fluviale des aides au transport combiné. Ces aides sont gérées sur le même principe et dans les mêmes conditions que celles accordées aux opérateurs ferroviaires, présentées sous l’action « Régulation, contrôle, sécurité et sûreté des services de transports terrestres » ci-dessus.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 83 -->
 
 Soutien du transport maritime ou fluvial 0,6 M€ en AE=CP sont prévus en 2016 pour le soutien économique aux transporteurs fluviaux et maritimes. Cette enveloppe a pour principal objet d’assurer la participation de l’État, au côté de VNF, au plan d’aide à la modernisation et à l’innovation 2013-2017, validé par la Commission européenne le 5 juin 2013. Ce plan d’un montant maximal de 22,5 M€, qui comporte des aides à la modernisation de la flotte et à l’innovation, bénéficie également et principalement des moyens mis en place par Voies navigables de France qui gère les aides ainsi que le cas échéant des abondements des collectivités territoriales intéressées au développement du transport fluvial. Il contribue au développement d’un mode de transport qui a renoué avec la croissance depuis une dizaine d’années et qui est encouragé par la Commission européenne (programme NAÏADE et NAIADES II). Une partie de la dotation doit également pouvoir financer la participation de la France à la commission du Danube (15 k€/an) et la convention des déchets de navigation intérieure (40 k€/an). Elle permet également l’acquisition du papier sécurisé nécessaire à l’édition des permis de navigation, titres et immatriculations nécessaires aux bateaux, instruits et délivrés par les services de l’État (six services instructeurs). Enfin, cette enveloppe peut permettre le soutien à des associations de promotion et de développement du transport fluvial, par la voie de subvention. Régulation et contrôle dans le domaine du transport maritime 0,1 M€ en AE=CP sont prévus au titre du versement de subventions à des associations ou autres organismes contribuant à l'animation ou à la réflexion sur les évolutions portuaires, ainsi qu’à la promotion du transport maritime courte distance et des ports. Dispositifs de prise en compte de la pénibilité spécifique aux métiers portuaires et de cessation anticipée d’activité
 
@@ -2406,7 +2329,6 @@ S’agissant de la Guyane, l’État, dans le cadre d’une convention conclue a
 Afin de contribuer à une meilleure accessibilité aux institutions européennes, trois liaisons aériennes reliant Strasbourg à Amsterdam, Madrid et Prague sont financées par l’État, les collectivités locales alsaciennes et la CCI de Strasbourg et du Bas-Rhin dans le cadre de conventions de délégation de service public. Le renouvellement de ces conventions est prévu pour trois ans en 2016 conformément à l’engagement de l’État inscrit au contrat triennal 2015-2017 « Strasbourg capitale européenne ».
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 #### FONDS DE CONCOURS
 
@@ -2451,7 +2373,6 @@ Les dépenses d’études générales et de prospectives contribuent à facilite
 Ces études générales contribuent à améliorer la connaissance de la demande de transport, et à mettre à disposition des données actualisées et fiabilisées.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 85 -->
 
 <!-- tableau id=p085-t151 pages=85 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2512,7 +2433,6 @@ Certains crédits correspondent à des actions du Cerema (Centre d’études et 
 Enfin, une enveloppe d’environ 1 M€en AE=CP est consacrée à des études transport plus locales portées par les directions régionales de l’environnement, de l’aménagement et du logement, notamment celles qui présentent un caractère novateur affirmé au niveau de leur approche ou de leur méthodologie, en cohérence avec les orientations ministérielles et portant sur des problématiques communes à plusieurs régions.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### Fonctionnement de l’administration et des services
 
@@ -2529,7 +2449,6 @@ Afin d’honorer les bons de commande qui seront émis début 2016 pour la péri
 FONDS DE CONCOURS La prévision d’attributions de produits venant abonder les moyens de l’action s’élève à 1,9 M€ en AE et en CP. Ces recettes correspondent au remboursement par des tiers des dépenses réalisées par les services techniques centraux principalement des prestations d’études et de contrôles de travaux, à la mise à disposition de ponts de secours et à la fourniture de documentation technique.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2016 Infrastructures et services de transports OPÉRATEURS Programme n° 203 87 -->
 
 ## OPÉRATEURS
 
@@ -2581,7 +2500,6 @@ Le transfert de 450 k€ en 2015 correspond à la contribution de l’État au p
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2016 -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La LFI 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
@@ -2604,7 +2522,6 @@ Le transfert de 450 k€ en 2015 correspond à la contribution de l’État au p
 Rappel du schéma d’emplois 2016 en ETP (10) -42
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2016 Infrastructures et services de transports OPÉRATEURS Programme n° 203 89 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2629,7 +2546,6 @@ Les ressources de l’AFITF proviennent exclusivement du secteur routier :
 En remplacement de l’écotaxe poids lourds puis du péage de transit qui n’ont finalement pas été mis en place, le Gouvernement a fait adopter en LFI 2015 une augmentation de la taxe intérieure de consommation sur les produits énergétiques (TICPE) sur le gazole pour les véhicules légers (2 c€/L) et le déremboursement d’une partie de l’exonération sur le gazole des poids lourds (4cts/l) ainsi que l’affectation à l’AFITF de ce produit à hauteur de 1139M€. De plus à partir de 2015, l’AFITF bénéficie du versement d’une contribution volontaire exceptionnelle des sociétés concessionnaires d’autoroutes pour un montant total de 1,2 Md€ courants sur la durée des concessions autoroutières répartis en fonction du trafic de chaque concession. Ainsi, 100M€ seront versés chaque année à l’AFITF de 2015 à 2017 puis le reliquat sera versé progressivement jusqu’en 2030.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2016 -->
 
 En 2016, il est prévu que l’État affecte à l’AFITF une fraction du rehaussement de la TICPE à hauteur de 715 M€ (contre 1139 M€ en 2015). Les engagements pour 2016 ne sont pas encore connus. Le montant cumulé de restes à payer qui était de 15,2 Md€ à fin 2014 doit diminuer en 2015 (environ 11,9 Md€, du fait de la réduction de l’engagement au titre de la convention sur l’écotaxe poids lourds et du montant d’AE inférieur au montant de CP), Concernant les paiements, les budgets successifs de l’Agence devraient permettre, sous réserve de ressources suffisantes et en fonction des engagements nouveaux qui seront pris à partir de 2016, d’assurer le financement des grandes opérations d’infrastructures lancées depuis 2005, notamment les lignes à grande vitesse en cours de construction, et le lancement des prochains contrats de plan État-régions 2015-2020, ainsi que la poursuite d’un certain nombre d’investissements de développement ou de sécurité dans les domaines routier, ferroviaire, portuaire, fluvial, multimodal et des transports collectifs d’agglomération. En 2016, les ressources prévisionnelles de l’AFITF ont vocation à financer :
 
@@ -2661,7 +2577,6 @@ En 2016, il est prévu que l’État affecte à l’AFITF une fraction du rehaus
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2016 Infrastructures et services de transports OPÉRATEURS Programme n° 203 91 -->
 
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
@@ -2723,7 +2638,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2016 -->
 
 L’utilisation du budget de l’AFITF est orientée vers le financement des grands projets d’infrastructures. Les fonctions de membre du conseil d’administration ne sont pas rémunérées et les dépenses courantes de l’Agence sont limitées au minimum (rémunération des personnels, locaux et mobiliers, immobilisations informatiques), conduisant à un niveau de dépenses de fonctionnement courant (dépenses de personnel et dépenses de fonctionnement, hors dotations aux amortissements) particulièrement faible, s’élevant à 730 000 € en 2014.
 
@@ -2773,7 +2687,6 @@ La forte augmentation au budget initial pour 2015 du montant prévisionnel des i
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2016 Infrastructures et services de transports OPÉRATEURS Programme n° 203 93 -->
 
 L’AFITF bénéficie depuis sa création d’une convention d’assistance en matière d’expertise, de logistique et de personnel avec le ministère en charge des transports. Celle-ci a été renouvelée en avril 2010 puis à nouveau en 2015 (avec date d’effet au 26 avril 2015, pour une durée d’un an reconductible cinq fois). Elle prévoit la mise à disposition de 4 ETPT et la possibilité de compléter cet effectif par 1 ETPT optionnel supplémentaire. La convention de mise à disposition définit notamment les modalités de remboursement par l’Agence des coûts correspondants.
 
@@ -2823,7 +2736,6 @@ Pour mémoire, l’établissement a adopté, lors de son conseil d’administrat
 (1) voté
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2016 -->
 
 Le plafond de taxe affectée est fixé à 10,2 M€ en 2016, après 10,5 M€ en 2015 (pour une recette réelle, collectée par l’établissement, d’environ 19 M€).
 
@@ -2867,7 +2779,6 @@ Au cours du premier semestre de l’année 2015, la SGP s’est mobilisée princ
 Ligne 14 sud : Olympiades – Aéroport d’Orly
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2016 Infrastructures et services de transports OPÉRATEURS Programme n° 203 95 -->
 
 La ligne 14 sud concerne la desserte de sept nouvelles gares d’Olympiades à Aéroport d’Orly, avec comme objectif majeur la liaison du centre de la métropole à la plateforme aéroportuaire.
 
@@ -2912,7 +2823,6 @@ Ligne 14 nord, 16 et 17 sud : Noisy-Champs – Le Bourget RER – Saint-Denis Pl
 - La réalisation en juin 2015 de la concertation renforcée préalable à l’enquête publique. Matériel roulant des lignes 15, 16 et 17
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2016 -->
 
 - La publication des appels d’offre en juin 2015. Au cours du second semestre 2015, la SGP prévoit notamment : Ligne 15 sud : Pont de Sèvres – Noisy-Champs
 
@@ -2959,7 +2869,6 @@ Ligne 14 nord, 16 et 17 sud : Noisy-Champs – Le Bourget RER – Saint-Denis Pl
 Ligne 14 sud : Olympiades – Aéroport d’Orly
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2016 Infrastructures et services de transports OPÉRATEURS Programme n° 203 97 -->
 
 - Poursuite des travaux préparatoires.
 
@@ -3021,7 +2930,6 @@ Ligne 15 est : Saint-Denis Pleyel – Champigny-Centre
 (1) voté
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2016 -->
 
 ### Produits de l’exercice 2015
 
@@ -3060,7 +2968,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2016 Infrastructures et services de transports OPÉRATEURS Programme n° 203 99 -->
 
 <!-- tableau id=p099-t314 pages=99 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3093,7 +3000,6 @@ La loi n° 2012-77 du 24 janvier 2012 relative à Voies navigables de France a r
 Le projet stratégique 2015-2020, actuellement soumis à une large concertation, s’articule autour de quatre grandes orientations :
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2016 -->
 
 - organiser le réseau en fonction d’une offre de service raisonnée qui réponse aux enjeux économiques et environnementaux,
 
@@ -3141,7 +3047,6 @@ Le transfert de 0,5 M€ en 2015 correspond à la contribution de l’État au P
 (1) voté
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2016 Infrastructures et services de transports OPÉRATEURS Programme n° 203 101 -->
 
 <!-- tableau id=p101-t130 pages=101 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3187,7 +3092,6 @@ Les montants indiqués sont ceux du budget initial de l’établissement corrig�
 - Les dépenses d’investissement du budget initial comprennent des immobilisations au titre du projet Seine Nord Europe (6M€) ainsi que des apports en terrain pour certaines opérations immobilières dans la région lyonnaise (0,5 M€).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2016 -->
 
 <!-- tableau id=p102-t138 pages=102 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3207,7 +3111,6 @@ Les montants indiqués sont ceux du budget initial de l’établissement corrig�
 Le plafond d’emplois 2016 est fixé à 4 542 ETPT et le schéma d’emplois à -84 ETP.
 
 <!-- p. 103 -->
-<!-- entete-page: PROGRAMME 205 -->
 
 # Sécurité et affaires maritimes, pêche et aquaculture
 
@@ -3226,7 +3129,6 @@ Le plafond d’emplois 2016 est fixé à 4 542 ETPT et le schéma d’emplois à
 <!-- /sommaire -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3255,12 +3157,10 @@ Avec plus de 5 000 kilomètres de côtes et ses 10 millions de kilomètres carr�
 - une exploitation durable des ressources maritimes et aquacoles. L’action du programme s’inscrit bien dans une perspective de développement durable. Les grandes priorités des volets « affaires maritimes » et « pêche et aquaculture » du programme demeurent la sécurité maritime, l’emploi maritime mais aussi la capacité à mettre en œuvre sur le littoral les politiques du ministère, notamment en termes de développement durable maritime et littoral. Pour le volet « Affaires maritimes », les principaux efforts portent sur trois axes : 1) La sécurité maritime est, dans toutes ses composantes, une priorité. Pour mener à bien chaque année les missions qui leur sont confiées, en particulier pour faire face à plus de 20 000 demandes d’interventions de secours en mer, les centres régionaux opérationnels de surveillance et de sauvetage (CROSS) ont bénéficié d’un plan de modernisation qui a permis l’acquisition de nouveaux systèmes d’information dans les domaines du sauvetage en mer, de la surveillance de la navigation et des télécommunications. Depuis 2014, les CROSS bénéficient d’un numéro d’appel abrégé – le « 196 » – considéré comme numéro d’appel d’urgence au même titre que les numéros 18, 15 et
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2016 Sécurité et affaires maritimes, pêche et aquaculture PROJET ANNUEL DE PERFORMANCES Programme n° 205 105 -->
 
 \112. Les CROSS deviennent ainsi réglementairement des centres d’appel d’urgence : ils bénéficient à ce titre du démasquage du numéro et de la localisation du téléphone portable de l’appelant. S’agissant de la mission de secours en mer, pour les opérations de sauvetage, le déploiement de la deuxième version du système SPATIONAV, développée conjointement avec la Marine Nationale se poursuit sur l’ensemble des CROSS. Le déploiement du système de gestion des opérations de sauvetage MARYLIN, opérationnel pour les CROSS de métropole, est, depuis 2015, en cours de déploiement pour ceux d’outre-mer (Antilles et Réunion). Ce volet du programme de modernisation devrait se clore en fin d’année 2016 ; la modernisation des CROSS devant se poursuivre au-delà. Enfin pour les radiocommunications des CROSS, le système de gestion des voies de transmission (SGVT) évolue progressivement pour passer à la technologie numérique. Dans le domaine de la signalisation maritime, la priorité est le maintien en condition opérationnelle des établissements de signalisation maritime (ESM), de la flottille de l’armement des phares et balises (APB). Un programme d’investissement minimal est mené, destiné à générer les économies de demain. Le patrimoine des phares est maintenu en état afin de permettre leur transfert lorsque cela est pertinent. 2) Une formation maritime de qualité est au centre des préoccupations dans un secteur où les résultats en matière d’insertion professionnelle sont encore très bons. La consolidation d’un enseignement maritime au niveau secondaire et la recherche de l’amélioration du niveau de qualification se justifient pleinement au regard des priorités fixées par le gouvernement en matière de formation, d’emploi et de promotion sociale. L’ouverture de classes de BTS maritimes en septembre 2014 participe à cette évolution en diversifiant la palette des formations dispensées, et en constituant un tremplin pour les titulaires de Bac pro maritimes vers l’enseignement supérieur, conformément au processus de Bologne. Le programme accompagne également l’évolution de l’enseignement supérieur par l’intermédiaire de l’opérateur ENSM (École nationale supérieure maritime) avec notamment la mise en œuvre du projet d’établissement. Si la Commission des titres d’ingénieur a accordé l’habilitation à délivrer le titre d’ingénieur à l’école, elle reste vigilante sur le développement de la recherche associée aux formations. L’école est aujourd’hui sollicitée sur plusieurs projets qui couvrent les futurs défis de l’industrie française dans le secteur maritime. 3) S’agissant d’environnement, un effort particulier est fait pour accompagner les armateurs qui équipent leurs flottes en vue de réduire les émissions de soufre sur les fonds communautaires (RTE-T) pour se conformer aux dispositions de la directive « Soufre » 2012/33/UE du 21 novembre 2012. Cela passe par une présence (participation au forum européen de transport maritime, réunions à Bruxelles) pour mener les négociations communautaires. En matière de lutte contre les pollutions marines accidentelles (marées noires), le programme finance la préparation à la lutte, notamment au travers, d'une part, de l'acquisition et de l'entretien du matériel de lutte contre les pollutions des centres de stockage POLMAR répartis sur le littoral et, d'autre part, des exercices organisés périodiquement dans les départements littoraux. Pour la surveillance des pollutions, le module SURPOL de suivi et d’identification des pollutions devrait prochainement être intégré aux systèmes des CROSS afin d’identifier les navires pollueurs responsables. Plus largement, au titre des deux volets « affaires maritimes » et « pêche et aquaculture » du programme, le dispositif de contrôle et de surveillance (DCS) des affaires maritimes participe à la mise en œuvre de 40 des 45 missions de l'action de l’État en mer et dispose pour cela d’unités littorales, de vedettes régionales et de patrouilleurs hauturiers. Dans ce cadre il est particulièrement impliqué dans la police de l'environnement marin, notamment pour la recherche et la constatation des pollutions marines et la surveillance des espaces protégés en mer, mais aussi dans la police des pêches maritimes. Il réalise ainsi la majorité des contrôles des pêches maritimes effectués dans les eaux françaises et au débarquement ; par son action le DCS participe de manière déterminante à une gestion durable des stocks halieutiques aussi bien qu'au développement durable du secteur de la pêche. Le programme 205 investit à cet effet chaque année dans le maintien et le renouvellement des moyens nautiques, dans le développement d'outils technologiques permettant une meilleure qualité de contrôle notamment au profit de son centre national de surveillance des pêches (CNSP) mais aussi dans l'acquisition d'images satellitaires aux fins de surveillance des pêches de la zone économique exclusive des eaux australes de l'océan indien (archipel des Kerguelen et Crozet). En matière de surveillance des espaces protégés, le DCS est au cœur du dispositif ministériel de contrôle des aires marines protégées mis en place par l'instruction du gouvernement du 13 mars 2015. Concernant plus spécifiquement le volet « pêche et aquaculture », le programme s’inscrit dans le cadre des objectifs généraux de la politique commune de la pêche (PCP), qui a fait l’objet d’une réforme ambitieuse en 2013, notamment dans le sens d’une gestion durable de la ressource. Cette réforme a concerné tous les volets de la PCP, et son ampleur va nécessiter un accompagnement renforcé des secteurs de la pêche et de l’aquaculture. Sa mise en œuvre est soutenue par un outil financier en émergence, le Fonds européen des affaires maritimes et de la pêche (FEAMP), dont le ministère est autorité de gestion. Les crédits du programme assurent la majeure partie des contreparties financières nationales. Au-delà de l’accompagnement économique à la mise en œuvre de la PCP, le programme finance également l’acquisition de connaissances et des moyens spécifiques au contrôle des pêches.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 Le programme contribue à la politique maritime intégrée (PMI). Les services locaux, directions interrégionales de la mer (DIRM) et directions de la mer (DM), seront largement impliqués dans la démarche, notamment dans le cadre de la stratégie nationale de la mer et du littoral, et de l’exercice de planification spatiale maritime.
 
@@ -3287,7 +3187,6 @@ INDICATEUR 2.1 Taux des actifs maritimes (employés dans les domaines maritime e
 ### INDICATEUR 3.2 Contrôles menés dans le cadre de la politique commune des pêches
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 107 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3321,7 +3220,6 @@ Aux actions préventives des accidents maritimes s’ajoutent les actions de sau
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 Précisions méthodologiques
 
@@ -3362,7 +3260,6 @@ Cet indicateur relatif aux taux d’identification des sources à l’origine de
 La prévision du taux d’identification des sources est ramenée à 10% pour 2016. En effet, la réalisation de cet objectif dépend à la fois de la coordination stricte des administrations compétentes dans le domaine de la pollution et de la performance des outils des CROSS dans la gestion des dossiers de pollutions. À cet égard, les CROSS ne constituent qu’un maillon de la chaîne opérationnelle et ils ne sont pas en mesure de traiter efficacement les pollutions dites « orphelines » avant la mise en œuvre complète du module SURPOL de MARYLIN.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 109 -->
 
 ### INDICATEUR 1.3 Taux de contrôle des navires étrangers faisant escale dans les ports français
 
@@ -3406,7 +3303,6 @@ Les contrôles au titre de l’État du port sont réalisés par les centres de 
 La situation de l’emploi des marins se caractérise par un déficit de marins à la pêche qualifiés et d’officiers au commerce, un taux de chômage inférieur à la moyenne nationale, des carrières plus courtes et des reconversions réussies, notamment pour les mécaniciens et les officiers. Cette situation apparaît comme un enjeu majeur du secteur dans un contexte économique difficile.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 La promotion d’une formation maritime de qualité est ainsi au cœur de la dynamique en faveur de l’emploi maritime mais aussi des efforts en faveur de la sécurité maritime. Il s’agit :
 
@@ -3455,7 +3351,6 @@ Mode de calcul : pourcentage d’anciens élèves en activité ou en poursuite d
 Les taux d’actifs mesurés chaque année résultent d’une enquête annuelle sur l’insertion professionnelle dans le secteur maritime ou para-maritime des anciens élèves, 5 années après leur sortie des lycées professionnels maritimes (LPM) ou de l’École nationale supérieure maritime (ENSM). Depuis
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 111 -->
 
 2014, une nouvelle méthode de travail a été mise en place concernant le périmètre de l’indicateur afin de fiabiliser et de faciliter le traitement de l’indicateur en informatisant le traitement des données. Le périmètre de l’indicateur concerne uniquement les élèves diplômés de la formation initiale. Cet indicateur est renommé en 2016 afin de prendre en compte l’informatisation du traitement des données.
 
@@ -3496,7 +3391,6 @@ L’activité de la flotte de commerce sous pavillon français a dû faire face 
 L’objectif retenu porte sur le contrôle des pêches et s’inscrit dans le cadre européen de la politique commune de la pêche (PCP). Il s’agit de mieux concilier le principe d’une gestion équilibrée des ressources halieutiques avec les impératifs sociaux-économiques, écologiques et territoriaux des activités de la pêche.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 L’indicateur sur le « taux d’infractions constatées à la pêche », concerne le dispositif de contrôle et de surveillance des affaires maritimes (plus de 270 agents) qui constitue l’outil opérationnel de contrôle des affaires maritimes. Ce dispositif se compose de 21 unités littorales des affaires maritimes (ULAM ou services de contrôle assimilés) en métropole et de 2 en outre-mer, ainsi que de 3 vedettes régionales (plus de 30 mètres) et 2 patrouilleurs des affaires maritimes (de 46 à 52 mètres). Les ULAM réalisent tant en mer qu’à terre des contrôles sur la réglementation des pêches et de la plaisance ainsi que des visites de sécurité de navires de moins de 24 mètres. Les patrouilleurs et les vedettes régionales des affaires maritimes sont quasi-exclusivement consacrés aux contrôles des pêches en mer. L’indicateur sur les « contrôles menés dans le cadre de la politique commune des pêches » rend compte du nombre de contrôles effectués en mer, au débarquement ou à terre, comparé au nombre de contrôles prévus dans le plan national de contrôle (PNC) pour chaque type de contrôle.
 
@@ -3540,7 +3434,6 @@ La recherche constante d’un meilleur ciblage des contrôles est de nature à m
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 113 -->
 
 Précisions méthodologiques
 
@@ -3559,7 +3452,6 @@ En outre, est comptabilisé le nombre d’infractions, au sens de la réglementa
 La mise en œuvre du plan national de contrôle revêt un caractère impératif. L’objectif est donc que le taux de contrôle atteigne au moins 100 % du niveau fixé par le plan national de contrôle (PNC). Un taux supérieur à 100 % témoigne du bon fonctionnement du système et de la prise en compte de l’apparition de besoins de contrôles spécifiques et imprévisibles.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3594,7 +3486,6 @@ La mise en œuvre du plan national de contrôle revêt un caractère impératif.
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 115 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3627,7 +3518,6 @@ La mise en œuvre du plan national de contrôle revêt un caractère impératif.
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p116-t237 pages=116 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3651,7 +3541,6 @@ La mise en œuvre du plan national de contrôle revêt un caractère impératif.
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 117 -->
 
 ### DÉPENSES FISCALES3
 
@@ -3676,7 +3565,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p118-t173 pages=118 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -3691,7 +3579,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2016 Sécurité et affaires maritimes, pêche et aquaculture JUSTIFICATION AU PREMIER EURO Programme n° 205 119 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3736,7 +3623,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3776,12 +3662,10 @@ Explication des chiffres :
 - L’évaluation des engagements non couverts par des paiements au 31/12/2015 est issue d’une moyenne des restes à payer (restitution CHORUS) de 2011, de 2012, de 2013 et de 2014.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2016 Sécurité et affaires maritimes, pêche et aquaculture JUSTIFICATION AU PREMIER EURO Programme n° 205 121 -->
 
 - L’estimation des CP sur AE antérieures à 2016 est calculée en appliquant un taux dégressif de 83 % en 2016, 10 % en 2017, 5 % en 2018 et 2% au-delà.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3817,7 +3701,6 @@ La délivrance et le renouvellement de certains certificats internationaux pour 
 Le Memorandum d’entente de Paris et la directive européenne 2009/16/CE sur le contrôle des navires au titre de l’État du port prévoient l’obligation pour chaque État membre d’effectuer un nombre déterminé d’inspection des navires battant pavillon étranger faisant escale dans les ports de cet État. Un système européen d’information sur les navires et d’enregistrement des inspections, le système THETIS, procède à un ciblage en temps réel des navires à inspecter selon des critères prédéfinis.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2016 Sécurité et affaires maritimes, pêche et aquaculture JUSTIFICATION AU PREMIER EURO Programme n° 205 123 -->
 
 Il en résulte pour les États membres une seconde obligation d’inspection de tous les navires classés prioritaires (à risque élevé) faisant escale dans leurs ports. Le respect de la réalisation de ces obligations est vérifié annuellement par l’Agence européenne de sécurité maritime (AESM) qui rend compte des résultats chiffrés à la Commission européenne.
 
@@ -3838,7 +3721,6 @@ Les crédits relatifs aux fonds de concours proviennent de participation des tie
 Enfin, le bureau enquête accident (BEA–mer) rattaché au ministre en charge de la mer, réalise les enquêtes techniques sur les événements de mer. En conclusion de ses enquêtes il préconise des recommandations afin de renforcer la sécurité maritime.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p124-t151 pages=124 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3878,7 +3760,6 @@ Fonctionnement et entretien courant (3,64 M€ en AE, 3,78 M€ en CP) Une grand
 - les développements relatifs aux systèmes d’information permettant la planification et la conduite des missions des CROSS (2 M€ en AE, 0,15M€ en CP) ; Enfin, sont prévus des crédits pour les dépenses relatives aux télécommunications, ainsi qu’à des opérations d’assistance à maîtrise d’ouvrage (0,27M€ en AE, 0,35 M€ en CP).
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2016 Sécurité et affaires maritimes, pêche et aquaculture JUSTIFICATION AU PREMIER EURO Programme n° 205 125 -->
 
 Maintien en condition opérationnelle, rénovation, mise en sécurité des infrastructures (0,50 M€ en AE, 1,28 M€ en CP) Les crédits sont alloués à la rénovation de bâtiments comme la Tour du Stiff à Ouessant, de locaux techniques ou opérationnels mais aussi au renouvellement des onduleurs des CROSS.
 
@@ -3913,7 +3794,6 @@ Fonctionnement et entretien courant (11,06 M€ en AE et 11,36 M€ en CP) Les c
 - du renouvellement d’un baliseur ; Prospective et modernisation (0,25 M€ en AE et 0,25 M€ en CP) Les crédits sont dédiés aux études, documentations et veilles relatives au contrôle de gestion, aux systèmes d’information, au patrimoine, et à l’amélioration des matériels (efficience, moindre coût environnemental, …) et de la gestion du parc des ESM. Société nationale de sauvetage en mer (SNSM) (2,3 M€ en AE, 2,3 M€ en CP)
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Une subvention de fonctionnement de 2,3 M€ en AE et en CP est prévue en 2016 pour la SNSM, association qui participe au sauvetage en mer grâce à la mise en œuvre de moyens matériels et humains déployés sur 230 stations de sauvetage le long des côtes métropolitaines françaises. Les ministères de l’écologie, du développement durable et de l’énergie, de la défense et de l’intérieur contribuent au financement de la SNSM. Bureau enquêtes accidents (BEA) (0,10 M€ en AE, 0,10 M€ en CP)
 
@@ -3941,7 +3821,6 @@ Plusieurs actions sont, de plus, menées par la direction des affaires maritimes
 - veiller à la modernisation du droit social maritime et à la prise en compte du volet social au niveau du droit international et européen, notamment au sein de l’organisation maritime internationale (OMI), de l’organisation internationale du travail (OIT) ou à l’occasion des conseils des ministres des transports européens pour lutter contre le « dumping social » dans un contexte de mondialisation très forte ;
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2016 Sécurité et affaires maritimes, pêche et aquaculture JUSTIFICATION AU PREMIER EURO Programme n° 205 127 -->
 
 - mettre en œuvre les politiques du travail et de l’emploi, gérer et accompagner les adaptations du secteur ;
 
@@ -3982,7 +3861,6 @@ Des subventions sont également versées aux douze lycées professionnels mariti
 En complément, la dotation consacrée à la formation des personnels des LPM (0,08 M€ en AE et CP) permet des mises à jour des connaissances des enseignants dans les domaines techniques et de suivre les évolutions de la réglementation. Celle-ci finance, entre autres, la formation de formateurs internes au sein des LPM afin d’encourager le travail en réseau dans le cadre des stages obligatoires prévus au référentiel des baccalauréats professionnels maritimes
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Des crédits sont également transférés (0,67 M€ en AE et CP) pour subventionner, soit les établissements offrant une formation maritime secondaire agréée en l’absence de LPM (notamment en outre–mer où cinq établissements accueillent environ 600 élèves chaque rentrée) mais également pour certains établissements privés agréés en métropole, ou aux organismes qui participent à l’organisation des examens maritimes.
 
@@ -4007,7 +3885,6 @@ Subventions aux associations de gens de mer (0,13 M€ en AE et 0,13 M€ en CP)
 Cessations anticipées d’activité (CAA) et allocations compensatrices de revenus (ACR) (0,05 M€ en AE et  en CP) Des crédits sont servis aux marins à la pêche qui cessent leur activité à l’issue de plans de réduction de flottille dits « plan de sortie de flotte » (PSF) au titre des allocations compensatrices de revenus (ACR) versée au maximum 2 ans dans l’attente d’un nouvel emploi embarqué, et des cessations anticipées d’activité (CAA) au maximum sur 5 ans pour les marins de plus de 50 ans et cessant leur emploi. Les aides provenant de ces deux dispositifs sont versées via l'ASP.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2016 Sécurité et affaires maritimes, pêche et aquaculture JUSTIFICATION AU PREMIER EURO Programme n° 205 129 -->
 
 ACTION N° 03 34,7 %
 
@@ -4056,7 +3933,6 @@ Les crédits de l’action incluent également le remboursement par l’État à
 La subvention à la Compagnie Générale Maritime et Financière (CGMF) (10,87 M€ en AE, 10,87 M€ en CP) a pour objet de compenser les surcharges spécifiques supportées au titre des retraites du personnel sédentaire de l'ancienne CGM (Compagnie générale maritime, privatisée en 1996) qui continue à relever des anciens statuts et des accidents du travail survenus avant que les agents de la CGM n'aient été soumis au régime général, conformément aux protocoles n°1 du 24 avril 1979 et n°2 du 16 mai 1979 conclus entre l’État et la CGMF. Une baisse des effectifs de pensionnés d’une centaine de personnes est constatée annuellement. Cependant, aucune estimation fiable du nombre de pensionnés n’est possible au vu de la faible population et de son vieillissement.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### Soutien aux dispositifs d’aides à la flotte de commerce (ENIM, ACOSS, UNEDIC)
 
@@ -4084,7 +3960,6 @@ Dans ce cadre, les services relevant de la direction des affaires maritimes mett
 Dans ce contexte, les personnels et les unités du dispositif de contrôle et de surveillance des affaires maritimes (DCS) dépendant des DIRM et DDTM jouissent aujourd’hui d'un statut d'acteurs incontournables du contrôle des pêches en mer comme à terre, en particulier dans le cadre des plans de contrôles conjoints communautaires (cabillaud, thon rouge) mis en œuvre sous l’égide de l’AECP et impliquant les différents États membres concernés par ces pêcheries sensibles.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2016 Sécurité et affaires maritimes, pêche et aquaculture JUSTIFICATION AU PREMIER EURO Programme n° 205 131 -->
 
 Par ailleurs, la réglementation Polmar (lutte contre les pollutions marines accidentelles), relative au dispositif opérationnel de lutte contre la pollution marine et de préparation à la lutte, a été renforcée depuis les accidents de l’Erika et du Prestige afin de mieux lutter contre la pollution et renforcer la coordination.Les services du MEDDE assurent, en tant que représentants du préfet maritime et du préfet terrestre, l’interface terre / mer de l’organisation de la lutte.
 
@@ -4101,7 +3976,6 @@ La DAM poursuit son objectif d’amélioration de la sécurité des usagers (env
 Fonds de concours : les crédits relatifs aux fonds de concours proviennent de remboursements par les organismes ou personnes publics ou privés métropolitains des dépenses consécutives à l’utilisation du matériel de lutte contre les pollutions marine (stock national Polmar).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p132-t151 pages=132 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4131,7 +4005,6 @@ Des crédits sont également employés (0,62 M€ en AE et en CP) pour l’ensem
 Enfin, des crédits (0,08 M€ en AE et en CP) sont aussi utilisés pour le fonctionnement du patrouilleur OSIRIS. Différentes solutions sont actuellement à l’étude, aussi bien concernant l’évolution du dispositif de surveillance satellitaire que du renouvellement du patrouilleur OSIRIS. Il a été programmé 2,5M€ en AE et en CP à cet effet. Amélioration et modernisation des moyens nautiques (1,08 M€ en AE et CP)
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2016 Sécurité et affaires maritimes, pêche et aquaculture JUSTIFICATION AU PREMIER EURO Programme n° 205 133 -->
 
 Des moyens sont consacrés aux acquisitions et aux opérations d’entretien lourd sur les moyens nautiques (0,95 M€ en AE et en CP) et au développement des systèmes d’information pêches (0,13 M€ en AE et en CP).
 
@@ -4161,7 +4034,6 @@ ACTION N° 05 3,6 %
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Cette action regroupe des crédits qui contribuent au développement de politiques transversales des services des affaires maritimes : fonctionnement courant et immobilier des services déconcentrés des affaires maritimes, formation, communication, etc. Elle assure également le soutien logistique aux services déconcentrés. L’utilisation croissante par les services des nouvelles technologies de l’information au travers notamment des télédéclarations permet également d’assurer à l’usager un service plus performant. Les crédits de fonds de concours proviennent de produits de cessions de biens mobiliers ainsi que de recettes issues de la rémunération de prestations intellectuelles et d’études informatiques.
 
@@ -4181,7 +4053,6 @@ Cette action regroupe des crédits qui contribuent au développement de politiqu
 Fonctionnement et entretien courant (4,16 M€ en AE et en CP) Ces crédits concernent le fonctionnement courant des services déconcentrés inter-régionaux (2.22 M€ en AE et en CP), dépenses courantes correspondant aux frais de déplacement, achats de matériel, informatique courant, mobilier, fourniture, fluide, communication. Ils concernent également les services centraux (0,96 M€ en AE et en CP), le fonctionnement centralisé pour le compte des services déconcentrés (frais de changement de résidence, congés bonifiés et frais liés au dialogue social) (0,50 M€ en AE, 0,50 M€ en CP) ainsi que l’informatique (0.42 M€ en AE et en CP) Enfin, ces crédits financent le fonctionnement du guichet unique du registre international français (RIF) basé à Marseille (0,06 M€ en AE et en CP). Mise à niveau et maintien des compétences (0,75 M€ en AE et en CP) Ces crédits permettent le fonctionnement et l’organisation de formations initiales et continues délivrées par l’École nationale de la sécurité et de l’administration de la mer (ENSAM) et à destination des officiers et agents des affaires maritimes. Immobilier (1,49 M€ en AE, 1,55 M€ en CP) Ces crédits concernent  les loyers budgétaires des DIRM et des directions de la mer en outre-mer (1,33 M€ en AE et 1,38 M€ en CP) ainsi que le loyer budgétaire du site des systèmes d’informations maritimes à Saint-Malo (0,16 M€ en AE, 0,16 M€ en CP). Amélioration et modernisation du SI (0,30 M€ en AE et en CP) Ces crédits concernent les achats centralisés de serveurs et logiciels, l’amélioration et la modernisation des applications informatiques réalisés par la sous-direction des systèmes d’information maritimes.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2016 Sécurité et affaires maritimes, pêche et aquaculture JUSTIFICATION AU PREMIER EURO Programme n° 205 135 -->
 
 ACTION N° 06 25,2 %
 
@@ -4225,7 +4096,6 @@ L’action 6 du programme 205 rassemble les crédits mobilisés pour l’amélio
 Ces crédits sont mobilisés sur trois missions : l’acquisition des connaissances scientifiques et la collecte des données de pêche, le contrôle des pêches, et le financement du système de gestion des fonds européens et de son fonctionnement. La PCP, d’application directe, sauf certaines règles qui ont été renforcées, n’a pas évolué de manière significative en 2015. Les actions financées sont la reconduction d’actions annuelles ou pluriannuelles. Le suivi scientifique et statistique (6,8 M€ en AE et en CP) Il consiste à assurer le suivi des ressources halieutiques dans les conditions exigées par la réglementation communautaire : collecte de données et expertises scientifiques. Les financements prévus sur cette sous-action sont indispensables aux évaluations et aux études nécessaires à la conduite de la politique des pêches, et à la définition des positions de la France dans les négociations européennes et internationales. L’ensemble de ces actions répond à des obligations de l’UE fortes et contraignantes en termes de mise en œuvre pour les États membres (risques de contentieux pour manquement) :
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - collecte de données en appui aux avis scientifiques : règlement « Data Collection Framework » (CE) n° 199/2008, sa mise en œuvre reposant notamment sur les observations à la mer;
 
@@ -4236,7 +4106,6 @@ Ces crédits sont mobilisés sur trois missions : l’acquisition des connaissan
 Ces crédits financent les actions d’accompagnement des secteurs de la pêche et l’aquaculture, mobilisés essentiellement sur des dispositifs d’aides économiques et socio-économiques. Ils sont répartis en trois sous-actions :
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2016 Sécurité et affaires maritimes, pêche et aquaculture JUSTIFICATION AU PREMIER EURO Programme n° 205 137 -->
 
 - les interventions socio-économiques (CNPMEM) - les interventions économiques cofinancées par l’UE - les interventions économiques non cofinancées par l’UE Les interventions socio-économiques (CNPMEM) (6,5M€ en AE et en CP) Elles couvrent la participation de l’État au financement des caisses chômage intempéries (article 49 du décret n° 92-335 du 30 mars 1992). Les caisses de chômage intempéries sont des systèmes de garantie financière auxquels peuvent adhérer tous les marins actifs embarqués à bord d’un navire de pêche. L’État verse une subvention d’un montant équivalent à l’épargne du pêcheur, ce qui est potentiellement une contrainte lourde pour l’État. Ce système permet de diminuer la prise de risque des marins (moins de sorties par gros temps), ce métier restant l’un des plus accidentogènes en France. Le nombre de marins cotisants est relativement stable depuis plusieurs années. Une réflexion est en cours pour substituer à ce dispositif un système assurantiel dans le cadre du FEAMP. Néanmoins cette démarche qui devra se faire en concertation avec la profession ne pourra pas aboutir avant 2018, au mieux. Les interventions économiques cofinancées par l’UE (20,72M€ en AE et en CP) Elles portent principalement les contreparties nationales (CPN) des fonds européens pour la pêche. Leur versement est délégué à l’ASP à l’exception des dépenses en maîtrise d’ouvrage, réalisées par la DPMA :
 
@@ -4255,7 +4124,6 @@ Ces crédits financent les actions d’accompagnement des secteurs de la pêche 
 Les interventions économiques non cofinancées par l’UE (3,1M€ en AE et en CP) Elles concernent le financement du repeuplement de civelles, les mesures réglementaires obligatoires dans le cadre du plan de gestion anguilles, à hauteur de 2,1 M€/an. Elles contribuent également au plan interministériel de lutte contre la pollution au chlordécone en Martinique et Guadeloupe, à hauteur de 1 M€ en 2016.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 OPÉRATEURS PLF 2016 -->
 
 ## OPÉRATEURS
 
@@ -4304,7 +4172,6 @@ Total IRD 0,10 0,10
 Les 1,85 M€ d’assistance technique sont versés à destination de l’ASP par l’action 6 au titre des actions pêche, pour financer une partie du système de gestion et contrôle du fonds européen pour les affaires maritimes et la pêche et notamment le rôle d’autorité de certification de l’ASP, les travaux liés à la délégation de gestion partielle aux collectivités régionales du fonds, ainsi que la mise en place de la gestion du fonds. Ces crédits portent sur des dossiers cofinancés par la mesure d’assistance technique à l’initiative des États membres.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2016 Sécurité et affaires maritimes, pêche et aquaculture OPÉRATEURS Programme n° 205 139 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -4342,7 +4209,6 @@ Les 1,85 M€ d’assistance technique sont versés à destination de l’ASP pa
 Rappel du schéma d’emplois 2016 en ETP (10) -3
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 OPÉRATEURS PLF 2016 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4375,7 +4241,6 @@ Désormais, les enjeux et efforts doivent porter sur :
 - la stabilité et la lisibilité des cursus de formation. Il s’agit là de tirer toutes les leçons des difficultés rencontrées dans la mise en œuvre des réformes récentes pour rendre visibilité et confiance en l’école ;
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2016 Sécurité et affaires maritimes, pêche et aquaculture OPÉRATEURS Programme n° 205 141 -->
 
 - la promotion des filières de formation proposées par l’ENSM en lien avec l’ensemble des acteurs et notamment les futurs employeurs, qui doivent prendre tout leur part dans cette promotion des carrières maritimes et sans l’engagement desquels il ne sera pas possible d’attirer les meilleurs candidats.
 
@@ -4426,7 +4291,6 @@ Désormais, les enjeux et efforts doivent porter sur :
 (1) voté
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Sécurité et affaires maritimes, pêche et aquaculture Programme n° 205 OPÉRATEURS PLF 2016 -->
 
 ### DÉPENSES 2015 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -4458,7 +4322,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 143 -->
-<!-- entete-page: PROGRAMME 170 -->
 
 # Météorologie
 
@@ -4477,7 +4340,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 <!-- /sommaire -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Météorologie Programme n° 170 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4490,7 +4352,6 @@ Le programme météorologie représente le financement des attributions de l’�
 - la connaissance des climats passés et futurs est devenue centrale pour les politiques publiques en particulier dans une logique de développement durable et dans un souci d’adaptation au changement climatique. Là encore, Météo-France est un acteur majeur au service de l’État. Il s’agit de concevoir, développer et promouvoir des services climatiques adaptés au besoin, dans un cadre tant national qu’international. Ces deux champs d’action sont complémentaires, dans la mesure où les observations nécessaires pour la prévision météorologique alimentent la connaissance climatologique : il existe un continuum entre les modèles numériques mis en œuvre pour les prévisions météorologiques et ceux utilisés pour les projections climatiques. Le programme couvre également le financement par l’État du soutien opérationnel de Météo-France aux forces armées et plus généralement aux autres administrations de l’État en cas de crise. Enfin, la météorologie joue un rôle de premier plan dans le domaine aéronautique. Ce domaine constitue un champ d’activité important pour Météo-France qui rend une assistance météorologique à la navigation aérienne conforme aux exigences réglementaires applicables. Le processus engagé avec le Ciel Unique Européen induit une transformation profonde des modes de travail et des attentes techniques afin de préparer une gestion renouvelée du trafic aérien prenant en compte les contraintes de trafic et les attentes environnementales. Plus largement, de nombreuses activités économiques et sociales sont de plus en plus dépendantes de connaissances météorologiques et climatiques (agriculture, transports, énergies renouvelables…). Les produits et services apportés en la matière par l’établissement public Météo-France à ses clients, en concurrence avec d’autres acteurs du marché, constituent des éléments clés pour optimiser la gestion des risques et leurs coûts. L’État entend par ailleurs que Météo-France conduise ses missions avec autant d’efficacité que possible. Cela suppose un souci permanent d’optimisation de l’utilisation des moyens, des modes de production, de diffusion ou de gestion de l’établissement public. Il importe en effet qu’une information météorologique de qualité exemplaire soit produite de manière toujours plus efficace et avec des dépenses maîtrisées. À ce titre, Météo-France met en œuvre, dans le cadre de la poursuite des efforts de rationalisation et de maîtrise des dépenses engagés dès 2008 par l’établissement, une réforme du réseau territorial qui se traduit par la fermeture de 53 centres locaux : cette opération de resserrement du réseau territorial, qui correspond à un changement majeur tant dans l’organisation des modes de travail que sur le plan social en interne, s’achèvera à la fin de l’année 2016.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Programme n° 170 Météorologie 145 -->
 
 L’année 2016 correspond aussi à la dernière année du contrat d’objectifs et de performance conclu par Météo-France avec l’État pour la période 2012-2016. Les bilans intermédiaires établis en 2013, 2014 et 2015 montrent le respect global du plan de marche fixé par le contrat et ont confirmé la pertinence des orientations stratégiques que l’État avait assignées à l’opérateur :
 
@@ -4519,7 +4380,6 @@ L’année 2016 correspond aussi à la dernière année du contrat d’objectifs
 - poursuivre les travaux de recherche, d’une part pour améliorer les capacités de prévision et donc d’avertissement, et d’autre part pour mieux apprécier le changement climatique et ses impacts. L’un des objectifs majeurs du programme est de faire constamment progresser la culture de management du risque, en élargissant lorsque c’est nécessaire le champ des phénomènes couverts (par exemple, avec la vigilance vagues submersion), en renforçant la qualité des avertissements et des outils permettant de les mettre à disposition, en assurant des retours d’expérience réguliers et en poursuivant le travail d’information et de formation des autorités publiques et opérateurs et de sensibilisation du public. Météo-France intervient également, dans un cadre conventionnel et institutionnel, en faveur des services de l’État en charge des transports (maritimes, terrestres et aériens), de la sécurité civile, de la prévention des risques naturels, de la défense nationale et de la sécurité nucléaire.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Météorologie Programme n° 170 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 L’établissement reçoit par ailleurs une subvention du programme « Recherche spatiale » de la mission interministérielle « Recherche et enseignement supérieur », pour la contribution française aux programmes de satellites opérationnels développés et exploités par l’organisation intergouvernementale EUMETSAT, chargée des systèmes de satellites météorologiques opérationnels européens, au sein de laquelle la France est représentée par Météo-France. Météo-France est aussi désigné par l’État comme prestataire de service météorologique à la navigation aérienne dans l’espace aérien français, au sens des règlements du Ciel Unique Européen. Ces prestations aéronautiques sont majoritairement financées par le budget annexe « Contrôle et exploitation aériens » (au niveau du coût du service rendu). Enfin, dans un marché des services météorologiques en constante évolution, avec une concurrence accrue et une transformation des modes de consommation (recul de certains produits traditionnels), Météo-France assure une activité commerciale, tant au service du grand public que d’acteurs professionnels issus d’une grande diversité de secteurs économiques. L’établissement public doit s’attacher à consolider sa position en accroissant le niveau de satisfaction des clients, favorisant le développement de l’offre en ligne et promouvant le développement de nouveaux marchés.
 
@@ -4538,7 +4398,6 @@ L’établissement reçoit par ailleurs une subvention du programme « Recherche
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 170 Météorologie 147 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4563,7 +4422,6 @@ Les trois indicateurs retenus traduisent directement la performance atteinte en 
 - la qualité intrinsèque de la prévision numérique (indicateur 1.1), déterminante pour l’ensemble des prestations de prévision, quels que soient les utilisateurs visés, – la pertinence des productions d’avertissement et de sécurité destinées à la fois aux pouvoirs publics et au public (indicateur 1.2), – la fiabilité des prévisions expertisées à différentes échéances, destinées au grand public et diffusées sous forme de bulletins (indicateur 1.3). L’analyse des performances passées montre que l’exploitation des résultats de la recherche et la mobilisation de moyens d’observation et de calcul de plus en plus modernes permettent en moyenne de gagner un jour de fiabilité tous les dix ans pour les prévisions aux échéances de 3 à 10 jours, alors que les progrès se mesurent en heures pour la prévision aux échéances plus courtes. Au-delà de variations inter annuelles parfois importantes, l’évolution récente des indicateurs traduit cette progression : le niveau de fiabilité des prévisions évolue tendanciellement conformément aux objectifs. Toutefois, les variations de la prévisibilité de l’atmosphère interdisent d’extrapoler directement les résultats d’une année particulière. Les objectifs pour 2015-2017 sont donc fixés en poursuivant dans la voie de l’amélioration tendancielle de la performance.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Météorologie Programme n° 170 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### INDICATEUR 1.1 Performances du modèle numérique Arpège de Météo-France à l'échéance de 48 heures comparées à celles des autres modèles de prévision numérique du temps
 
@@ -4601,7 +4459,6 @@ Ce nouvel indicateur exprimé en %, mesure la concordance entre les mesures réa
 La prévisibilité des mouvements atmosphériques et donc du temps est très variable et constitue un objet de recherche scientifique au niveau mondial. Cette variabilité naturelle s’exerce jusqu’à des échelles de temps de plusieurs mois et se traduit par des niveaux de performance de la prévision numérique qui, à qualité de modèle constant, peut varier fortement d’une saison à l’autre, voire d’une année à l’autre. À ce titre, plus que la valeur absolue atteinte, c’est la comparaison aux autres modèles et la tendance d’évolution sur le long terme qui permettent d’apprécier les progrès atteints. Sous-indicateur 1.1.1 (modèle Arpège) : En 2014, Arpège est le modèle le plus performant des services météorologiques nationaux, et très proche du niveau de performance du modèle du CEPMMT qui produit ses résultats à des fins de prévision à moyenne échéance avec un retard de plusieurs heures par rapport à Arpège. Sous-indicateur 1.1.2 (modèle Arôme) : La performance du modèle à échelle fine Arôme est également de très haut niveau et surpasse celle du modèle global Arpège, mais également celle du CEPMMT. L’année 2014 constitue cependant probablement une année exceptionnelle en matière de performance mesurée par cet indicateur : la plupart des modèles numériques ont cette année un niveau de performance nettement supérieur aux années précédentes même pour ceux qui n’ont pas opéré de changement significatif. Il est donc proposé de ne pas revoir à la hausse la tendance de long terme qui est de +0,5 % par an en moyenne. Au-delà de la variabilité naturelle de ces indicateurs, la tendance de fond est le reflet des travaux de recherche qui nourrissent l’amélioration des modèles numériques, l’amélioration des observations atmosphériques et leur assimilation dans les modèles ; l’augmentation des capacités de calcul numérique disponibles, prévues au long des prochaines années, permettra par ailleurs d’augmenter la résolution des modèles mis en œuvre et donc de soutenir cette amélioration continue de performance sur le long terme.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 170 Météorologie 149 -->
 
 ### INDICATEUR 1.2 Taux de pertinence de la procédure de vigilance météorologique et des bulletins marine de sécurité
 
@@ -4630,7 +4487,6 @@ Mode de calcul : La pertinence d’une mise en vigilance ou la défaillance de l
 Les résultats 2014 sont particulièrement satisfaisants eu égard au nombre record de phénomènes signalés (58 épisodes de vigilance orange en 2014 pour une moyenne inter-annuelle de 48, et 5 épisodes de vigilance rouge en Languedoc-Roussillon cet automne). Le taux de fausses alarmes (10 %) est maintenu à son plus bas niveau jamais observé (à égalité avec 2012), tout en maintenant un très bon taux d’anticipation à l’échelle départementale (91 % à plus de 3 heures). De façon générale il convient d’analyser avec prudence les variations inter-annuelles pouvant être observées, une éventuelle dégradation ponctuelle des indicateurs pouvant être liée à la nature des phénomènes rencontrés durant l’année, ou au nombre de phénomènes qui peut réduire le caractère significatif d’un point de vue statistique. Les résultats de cet indicateur dépendent beaucoup de la configuration climatique de l’année, mais la tendance globale illustre les progrès continus réalisés ces dernières années. L’objectif est de faire progresser le taux d’événements détectés avec une anticipation supérieure à 3 heures, tout en maintenant le taux de fausses alarmes à un niveau acceptable. Les leviers d’amélioration font essentiellement appel à ceux de l’amélioration de la prévision, notamment pour ce qui relève de la prévision de certains phénomènes dont la prévisibilité reste aujourd’hui limitée (orages, fortes précipitations) : amélioration des modèles numériques, des observations, expertise humaine…
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Météorologie Programme n° 170 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### INDICATEUR 1.3 Qualité des prévisions météorologiques de Météo-France
 
@@ -4668,7 +4524,6 @@ D’une part, l’activité de recherche vient en support à l’ensemble des m�
 D’autre part, Météo-France valorise ses capacités opérationnelles, ses compétences et les acquis de la recherche auprès de l’ensemble de ses utilisateurs (tant institutionnels que commerciaux), dans les domaines de la météorologie et du climat. En effet, cette valorisation s’exerce en partie dans le champ concurrentiel, au titre de l’activité commerciale de Météo-France, où elle vise à répondre aux besoins de développement des secteurs économiques
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 170 Météorologie 151 -->
 
 « météo-sensibles » (maîtrise du risque, optimisation opérationnelle de la gestion des ressources et des impacts sur l’environnement). La valorisation des informations météorologiques et des résultats de la recherche s’effectue également en direction de la sphère publique, qui exprime des besoins nouveaux de recherche sur le changement climatique et ses impacts, dans le cadre des politiques d’atténuation et d’adaptation de ces impacts. Dans le champ concurrentiel, les exigences de développement durable des grands secteurs « météo-sensibles » de l’économie (énergie, agriculture, transports, etc.) stimulent une demande croissante de prestations de plus en plus innovantes, pour des objectifs par exemple d’exploitation raisonnée de ressources, de gestion de l’équilibre entre demande et production électrique, l’optimisation de l’exploitation des capacités de transport, de gestion du risque météo-climatique... Pour autant, le marché de l’information et des services météorologiques a évolué avec d’une part un accroissement de la concurrence vis-à-vis d’acteurs privés, et d’autre part une banalisation croissante de l’information météorologique. Dans ce paysage, Météo-France entend rester un acteur majeur du domaine en fidélisant ses clients, en développant la vente en ligne, en assurant l’évolution de ses dispositifs de production et en cherchant à promouvoir de nouveaux marchés.
 
@@ -4699,7 +4554,6 @@ Mode de calcul : Le résultat de l’indicateur est obtenu à partir du compte f
 Cet indicateur reflète la tendance d’ensemble des prestations de l’établissement à l’égard du secteur des professionnels, et donc des principaux acteurs économiques du marché. En 2015, il est prévu une hausse de +1,1 M€ des recettes par rapport à l’année précédente, qui s’explique par une stratégie de développement des services (grands comptes, études, off-shore, etc.) et une volonté affichée de répondre à des enjeux primordiaux en termes de visibilité dans les secteurs des médias ou de l’assistance haut de gamme. Pour les années 2016-2017, une logique de croissance stabilisée, de l’ordre de 2 % par an, est retenue.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Météorologie Programme n° 170 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### INDICATEUR 2.2 Développement de l'activité de recherche au sein de l'établissement
 
@@ -4725,7 +4579,6 @@ Source des données : Observatoire des Sciences et des Techniques (sous-indicate
 De façon générale, les publications et les contrats ne sont pas les seules productions des services de recherche : l’amélioration régulière des outils de la prévision numérique du temps, la réponse aux demandes institutionnelles sur l’évolution du climat, la qualification de nouveaux systèmes de mesures pour des objectifs finalisés, font partie intégrante des missions de ces services, et ne sont pas comptabilisés ici. Par ailleurs, au-delà de ces aspects quantitatifs, on peut rappeler que la qualité de la recherche réalisée fait l’objet d’une évaluation régulière par le Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES, anciennement AERES).
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 170 Météorologie 153 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4752,7 +4605,6 @@ De façon générale, les publications et les contrats ne sont pas les seules pr
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Météorologie Programme n° 170 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4777,7 +4629,6 @@ De façon générale, les publications et les contrats ne sont pas les seules pr
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 170 Météorologie 155 -->
 
 <!-- tableau id=p155-t237 pages=155 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4790,7 +4641,6 @@ De façon générale, les publications et les contrats ne sont pas les seules pr
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Météorologie Programme n° 170 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4823,7 +4673,6 @@ Environ 70% du montant de la subvention de l’État est consacré aux dépenses
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Programme n° 170 Météorologie 157 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -4859,7 +4708,6 @@ Totaux 199 758 760 0 0 0
 Les crédits du programme 170 sont destinés au paiement de la subvention pour charges de services public de Météo-France. Cette subvention annuelle est versée en AE=CP.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Météorologie Programme n° 170 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4887,7 +4735,6 @@ Cette action correspond à la mission principale de l’opérateur Météo-Franc
 - la formation des personnels civils et militaires spécialistes en météorologie qui couvre la définition, la réalisation et le contrôle de la formation de ces personnels ;
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Programme n° 170 Météorologie 159 -->
 
 - les fonctions de direction et soutien qui incluent les fonctions classiques de direction et de gestion administrative et financière de Météo-France ainsi que la représentation de la France dans les instances internationales et européennes traitant de météorologie et la coopération technique et institutionnelle dans ce secteur.
 
@@ -4923,7 +4770,6 @@ Cette action comprend toutes les activités de Météo-France destinées à l’
 - la progression dans la qualité et la fiabilité des modèles de prévision déterministes à maille de plus en plus fine, - le développement d’une prévision probabiliste à même de mieux caractériser les incertitudes des phénomènes. Actuellement, les principaux axes de recherche menés par Météo-France sont les suivants :
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Météorologie Programme n° 170 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - le développement et l’amélioration continue de différents types de modèles numériques de prévision (modèles global co-développé, modèles régionaux, modèles à très haute résolution). Les principaux objectifs sont la compréhension et la modélisation de la physique et de la dynamique de l’atmosphère ;
 
@@ -4952,14 +4798,12 @@ Les crédits de l'action 2 « Recherche dans le domaine météorologique », soi
 - Faire progresser la modélisation de la ville : Météo-France poursuit, avec des partenaires du Réseau Scientifique et Technique du ministère chargé du développement durable et d’autres laboratoires, ses études pionnières sur la modélisation de la ville et de ses interactions avec l’atmosphère.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Programme n° 170 Météorologie 161 -->
 
 - Mener des campagnes expérimentales de terrain comme « HYMEX » (Hydrological cycle in the Mediterranean Experiment), qui vise à mieux comprendre et représenter les phénomènes météorologiques et hydrologiques. Au sein de Météo-France, le Centre national de recherche météorologique (CNRM) est fortement impliqué dans la définition du programme Hymex. Météo-France participe également activement à la mise en œuvre d’autres campagnes expérimentales (telles que CHARMEX, pour Chemistry Aerosol in the Mediterranean Experiment, consacrée à la chimie atmosphérique), ainsi qu’à la valorisation des résultats de campagnes passées (telles que AMMA, pour analyse multidisciplinaire de la mousson africaine).
 
 - Maintenir la recherche au meilleur niveau mondial : l’excellence des recherches menées par le centre national de la recherche météorologique (CNRM) est reconnue en France comme à l’étranger.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Météorologie Programme n° 170 OPÉRATEURS PLF 2016 -->
 
 ## OPÉRATEURS
 
@@ -5000,7 +4844,6 @@ Ponctuellement, des retours provenant du Compte d’affectation spéciale « Imm
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Programme n° 170 Météorologie 163 -->
 
 <!-- tableau id=p163-t150 pages=163 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -5021,7 +4864,6 @@ Ponctuellement, des retours provenant du Compte d’affectation spéciale « Imm
 Rappel du schéma d’emplois 2016 en ETP (10) -78
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Météorologie Programme n° 170 OPÉRATEURS PLF 2016 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5050,7 +4892,6 @@ La mission d’observation et de prévision météorologiques est la mission pri
 La mission de recherche dans le domaine météorologique est également une composante primordiale de l'activité de Météo-France. En effet, elle nourrit tous les progrès opérationnels tant en matière de météorologie (progression dans la qualité et la fiabilité des modèles de prévision déterministes à maille de plus en plus fine et développement d'une prévision probabiliste à même de mieux caractériser les incertitudes autour des phénomènes météorologiques) que de climat. Sur ce dernier plan, il convient de rappeler le rôle essentiel joué par l'établissement dans la compréhension du réchauffement climatique et dans la lutte contre l’effet de serre. Météo-France contribue par ailleurs à affirmer la présence de la France sur ces questions au niveau international, notamment par sa participation aux travaux du Groupe d'experts Intergouvernemental sur l'Évolution du Climat (GIEC).
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Programme n° 170 Météorologie 165 -->
 
 Pour assurer l’ensemble de ses missions, l’établissement dispose d’un réseau d’implantations : il s’agit de centres à vocation nationale (en premier lieu la Météopole de Toulouse qui abrite l’essentiel des directions techniques centrales, et notamment le Centre National de Prévision), ainsi que d’un réseau territorial organisé autour de 11 Directions Interrégionales (7 en métropole, 4 en outre-mer). La réorganisation du réseau territorial métropolitain, décidée en 2008 et intégrée dans un schéma pluriannuel de stratégie immobilière (SPSI), doit s'achever en 2016 : il s'agit ainsi de passer, sur la période 2012-2016, de 108 à 55 implantations locales (les 7 centres interrégionaux, et 48 centres météorologiques et stations spécialisés). D’ici fin 2015, 45 implantations locales auront été fermées. En 2016, il est prévu de procéder à la fermeture de 8 centres supplémentaires.
 
@@ -5079,7 +4920,6 @@ Un suivi annuel de l'ensemble des actions présentes dans le contrat avec un bil
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Météorologie Programme n° 170 OPÉRATEURS PLF 2016 -->
 
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
@@ -5131,7 +4971,6 @@ En complément des financements de l’État décrits précédemment, les princi
 Par ailleurs, l’augmentation de la capacité d’autofinancement (CAF) s’explique par un résultat prévisionnel en budget initial 2015 plus élevé qu’en compte financier 2014, même si toujours négatif.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Programme n° 170 Météorologie 167 -->
 
 ### DÉPENSES 2015 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -5186,7 +5025,6 @@ Les dépenses de fonctionnement mentionnées ici intègrent :
 La prévision 2016 des emplois sous plafond tient compte de la diminution du plafond de -78 ETP par rapport à 2015.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Météorologie Programme n° 170 OPÉRATEURS PLF 2016 -->
 
 Les emplois hors plafond correspondent à des postes financés sur contrats de recherche, la majorité des financements provenant de l’Union européenne.
 
@@ -5207,7 +5045,6 @@ Les emplois hors plafond correspondent à des postes financés sur contrats de r
 Le projet "ArClim" de Météo-France a été retenu dans le cadre du PIA relatif à l'action "Transition numérique de l'Etat et modernisation de l'action publique". L'objectif de ce projet est de recenser, organiser et mettre à disposition l'ensemble des archives du climat depuis 1850.
 
 <!-- p. 169 -->
-<!-- entete-page: PROGRAMME 113 -->
 
 # Paysages, eau et biodiversité
 
@@ -5226,7 +5063,6 @@ Le projet "ArClim" de Météo-France a été retenu dans le cadre du PIA relatif
 <!-- /sommaire -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Paysages, eau et biodiversité Programme n° 113 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5259,7 +5095,6 @@ La France compte également, au 1er juin 2015, 167 réserves naturelles national
 Autre réseau majeur de protection des espaces, le réseau Natura 2000 poursuit la mise en place de l’animation des sites en intensifiant la gestion contractuelle. Le réseau regroupe 1 755 sites, s’étendant sur 6,95 millions d’hectares terrestres et 4,14 millions d’hectares marins, ce qui représente 12,7 % du territoire national métropolitain. La progression de l’approbation des documents d'objectifs (DOCOB) se poursuit et 1 486 sites terrestres en sont aujourd’hui dotés (soit environ 84,5 % des sites). L’extension du réseau en mer doit se poursuivre au large et les services de l’État accompagnent l’élaboration et la mise en œuvre des documents d’objectifs avec l’appui de l’Agence des aires marines protégées (AAMP), qui s'est vue confier en 2012 le rôle d’opérateur et d’animateur prioritaire, pour le compte de l’État et sous l’autorité des préfets.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Paysages, eau et biodiversité Programme n° 113 171 -->
 
 La France dispose également d’un réseau de parcs naturels marins, espaces protégés spécifiquement dédiés aux milieux marins et dont l’objectif est d’allier préservation des écosystèmes et développement durable des activités (dont certaines dépendent justement de la qualité des écosystèmes). Ce réseau est encore en construction, l’outil juridique étant récent (loi du 14 avril 2006). Il comporte 7 parcs au 1er janvier 2016 dont le dernier « Estuaire de la Gironde et mer des Pertuis » a été créé en 2015.
 
@@ -5286,7 +5121,6 @@ En matière de protection des ressources minérales non énergétiques, le renou
 ### Dans le but de préserver, restaurer, renforcer et valoriser la biodiversité (ambition de la Stratégie nationale pour la biodiversité), la politique repose sur le partage des connaissances et l’engagement des acteurs
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Paysages, eau et biodiversité Programme n° 113 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 La biodiversité est un domaine complexe à appréhender et requiert le développement d'une connaissance scientifique et technique acquise par l’observation du patrimoine naturel et notamment le fonctionnement des écosystèmes et des services qu’ils rendent.
 
@@ -5301,7 +5135,6 @@ La politique de protection de la biodiversité repose également sur la lutte co
 ### * * * * *
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Paysages, eau et biodiversité Programme n° 113 173 -->
 
 Le pilotage du programme est assuré par le directeur général de l’aménagement, du logement et de la nature (DGALN) du ministère de l’Écologie, du Développement Durable et de l’Énergie. La gestion du programme est assurée par deux budgets opérationnels de programme (BOP) d’administration centrale et 28 BOP déconcentrés.
 
@@ -5335,7 +5168,6 @@ En matière d’acteurs partenaires du programme, le projet de loi pour la recon
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Paysages, eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5358,7 +5190,6 @@ Pour maintenir ou restaurer le bon état des eaux, atteindre les objectifs des d
 [^5]: 5 Ces chiffres sont issus du bilan de l’année 2013
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Paysages, eau et biodiversité Programme n° 113 175 -->
 
 Au-delà des actions d’information, de sensibilisation et d’incitation, l’activité de contrôle permet l’application du droit de l’environnement par les particuliers, les collectivités territoriales et les acteurs socio-économiques. Les contrôles réalisés par les services de l’État et les établissements publics sont organisés par le moyen d’un plan de contrôle inter-services validé annuellement par le Préfet et présenté au procureur de la République. Ce plan de contrôle vise notamment à adapter les contrôles aux enjeux de chaque territoire.
 
@@ -5394,7 +5225,6 @@ Sous-indicateur « Bon état sur le paramètre biologique invertébré »
 Source des données : les données de surveillance sont collectées par les agences de l’eau dans le cadre de la mise en œuvre de la surveillance imposée par la directive-cadre sur l’eau (DCE) Mode de calcul : l’indicateur calculé pour une année N correspond au ratio suivant :
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Paysages, eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 Numérateur : nombre de sites du contrôle de surveillance des cours d’eau classée en état bon ou très bon pour le paramètre « invertébrés » (IBGN) calculé sur la base des données des années N-1 et N-2 et des règles de l’arrêté du 25 janvier 2010 relatif aux méthodes et critères d'évaluation de l'état écologique ; Dénominateur : nombre de sites du contrôle de surveillance des cours d’eau échantillonné, i.e. faisant l’objet d’un suivi pour le paramètre « invertébré » (IBGN). L’indice IBGN (indice biologique général normalisé) est l’indice normalisé définit dans l’arrêté du 25 janvier 2010 relatif à l’évaluation de l’état écologique des eaux pour évaluer le paramètre « macro-invertébré dans les cours d’eau ».
 
@@ -5413,7 +5243,6 @@ Les schémas directeurs d’aménagement et de gestion des eaux (SDAGE) adoptés
 L’élaboration d’un schéma d'aménagement et de gestion des eaux (SAGE) est une procédure longue de concertation et d’appropriation des enjeux de préservation du territoire par les acteurs locaux. La phase de validation et de consultation de divers organismes (dont le comité de bassin, les collectivités territoriales), ainsi que celle d’une enquête publique, a une durée moyenne d’une année. Les SAGE, outils de planification de la gestion de l’eau au niveau des sous-bassins, créés par la loi sur l’eau du 3 janvier 1992, ont connu un réel développement depuis une dizaine d’années. L’objectif n’est pas actuellement de couvrir l’intégralité des bassins versants, car il importe que les SAGE soient de vrais outils de mise en œuvre de la DCE afin d’atteindre le bon état des eaux et qu’ils soient réalisés là où ils font défaut. A cette fin, la loi sur l'eau et les milieux aquatiques (LEMA) du 30 décembre 2006 et le décret du 10 août 2007 ont renforcé leur contenu et leur portée juridique, notamment en créant un règlement. La LEMA a également prévu que les schémas directeurs d’aménagement et de gestion des eaux (SDAGE) identifient les sous-bassins sur lesquels la mise en place d’un SAGE est nécessaire pour atteindre le bon état des eaux. En 2015, le périmètre des 180 SAGE couvrela moitié du territoire national. Ces SAGE ne sont toutefois pas tous identifiés comme étant prioritaires pour la DCE. Environ 20 SAGE sont considérés comme « absolument prioritaires » et 60 sont identifiés comme nécessaires. Les SAGE complémentaires ne sont toutefois pas à négliger car ils témoignent de démarches territoriales et illustrent l'importance de la politique de l'eau dans le cadre de l'objectif Grenelle/DCE du deux-tiers des masses d'eau en bon état (et donc d’un tiers de dérogations).
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Paysages, eau et biodiversité Programme n° 113 177 -->
 
 ### INDICATEUR 1.2 Préservation de la ressource en eau
 
@@ -5454,7 +5283,6 @@ La stratégie nationale pour la biodiversité (SNB) sur la période 2011 – 202
 La mise en place de cette infrastructure en métropole et en outre-mer s’appuie sur l’application des directives communautaires « habitats-faune-flore » et « oiseaux » (en particulier à travers le réseau Natura 2000 en métropole), la mise en œuvre de la loi sur les parcs nationaux, les parcs naturels régionaux et les parcs naturels marins, la restauration des populations d’espèces menacées, la mise en place d’une trame verte et bleue et sur la recherche de cohérence et de représentativité du réseau des aires protégées, contribuant ainsi à la préservation du patrimoine naturel.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Paysages, eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### INDICATEUR 2.1 Préservation de la biodiversité ordinaire
 
@@ -5498,7 +5326,6 @@ L’indicateur d'évolution des oiseaux communs est un indice agrégé qui refl�
 S’agissant de l’indicateur de sites Natura 2000 en phase d’animation , le nombre de sites Natura 2000 en phase d’animation augmente progressivement d’année en année avec la finalisation des documents d’objectifs (DOCOB) des sites et cette progression tend à s’accélérer avec la finalisation des derniers DOCOB en cours. 80 % des sites Natura 2000 étaient dotés d’un DOCOB au 1er janvier 2014 et 84,5 % au 1er janvier 2015. On peut ainsi estimer que le nombre de sites en animation va augmenter d’au moins 5% chaque année, soit un objectif cible d’environ 1600 sites Natura 2000 en animation en 2017.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Paysages, eau et biodiversité Programme n° 113 179 -->
 
 ### INDICATEUR 2.2 Effort de protection des espaces naturels terrestres et maritimes
 
@@ -5544,12 +5371,10 @@ Concernant le pourcentage du territoire métropolitain sous protection forte, le
 Concernant le pourcentage des eaux françaises sous protection, l’augmentation qui apparaît dans le réalisé 2014 est principalement due à la création du parc naturel de la mer de Corail par le gouvernement de Nouvelle-Calédonie, qui comprend la quasi-totalité de la zone économique exclusive (si l’on fait abstraction de cette création, le réalisé s’élève à 3,83%). La prévision 2015 a été ajustée en tenant compte de la création du parc naturel marin de l’Estuaire de la Gironde et de la mer des Pertuis (métropole), mais également du report dans le temps de la création des parcs du Golfe Normand-Breton et de Martinique. Cette valeur est légèrement augmentée en 2016, compte tenu des parcs naturels marins mis à l’étude sous la responsabilité du gouvernement (Golfe Normand-Breton, Martinique et Corse). Pour 2017, la cible proposée tient compte d’une part de l’augmentation des surfaces au titre de Natura 2000 en mer en retenant une approximation d’un tiers des grands secteurs proposés à ce jour dans le cadre du projet « extension Natura 2000 au large » et d’autre part de l’hypothèse de création d’une grande aire marine protégée autour de l'archipel des Marquises (Polynésie française).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Paysages, eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 La France possède le deuxième espace maritime au monde, l’essentiel de cet espace se trouvant en outre-mer et particulièrement dans le Pacifique. Les collectivités du Pacifique (Polynésie française, Nouvelle-Calédonie et Wallis et Futuna) ont la compétence environnementale, donc la possibilité de créer des aires marines protégées qui permettent à la France de respecter les engagements pris au niveau international (notamment Convention pour la diversité biologique). Ces collectivités peuvent par ailleurs bénéficier de l’appui de l’Agence des aires marines protégées (AAMP) pour la définition et la mise en œuvre de leur politique de création et de gestion d’AMP. L’intégration des AMP créées par décision de ces collectivités du Pacifique dans l’indicateur est donc justifiée.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Paysages, eau et biodiversité Programme n° 113 181 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5578,7 +5403,6 @@ La France possède le deuxième espace maritime au monde, l’essentiel de cet e
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Paysages, eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5605,7 +5429,6 @@ La France possède le deuxième espace maritime au monde, l’essentiel de cet e
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Paysages, eau et biodiversité Programme n° 113 183 -->
 
 <!-- tableau id=p183-t237 pages=183 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5629,7 +5452,6 @@ La France possède le deuxième espace maritime au monde, l’essentiel de cet e
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Paysages, eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### DÉPENSES FISCALES6
 
@@ -5654,7 +5476,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^7]: 7 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Paysages, eau et biodiversité Programme n° 113 185 -->
 
 <!-- tableau id=p185-t147 pages=185 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -5668,7 +5489,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5713,7 +5533,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 Dans le prolongement de la circulaire du Premier ministre en date du 2 août 2013 relative aux orientations prises par le gouvernement pour conduire le plan « Investir pour la France », la nouvelle génération de contrats de projets État-régions (CPER) 2015-2020 s’inscrit dans le cadre de la politique d’égalité des territoires. Elle se veut innovante et résolument axée sur la transition écologique qui représente l’un des cinq axes majeurs retenus.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 187 -->
 
 Son objectif est de renforcer les stratégies de préservation et de valorisation de la biodiversité tant terrestre que marine et des ressources naturelles.
 
@@ -5781,12 +5600,10 @@ Ces crédits sont destinés à engager des projets visant notamment à :
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Depuis quelques années, le programme inscrit son partenariat avec ses opérateurs dans une logique de rationalisation des dépenses. En effet une attention soutenue est portée sur les besoins financiers réels des opérateurs et les marges susceptibles d’être dégagées. Ainsi, les demandes budgétaires relatives au présent PLF représentent un montant, hors subventions d’investissement, de 134,79 M€ alors que dans le PLF 2015, l’enveloppe consacrée aux subventions pour charges de service public s’élevait à 138,16 M€.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 189 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -5828,12 +5645,10 @@ Le montant des engagements antérieurs non couverts par des paiements au 31/12/2
 - des mesures territoriales dans le domaine de l’eau et des espaces marins (20 % du total). Il s’agit principalement des opérations d’investissement entreprises dans le cadre de la politique de gestion du trait de côte, de défense contre la mer et de protection du littoral, d’une part, de la restauration de la continuité écologique des cours d’eau (domaine public fluvial non navigable) d’autre part. Ces dépenses sont couvertes par les concours financiers de l’Agence de financement des infrastructures de transport de France (AFITF)pour les premières, des agences de l’eau pour les secondes, selon un échéancier pluriannuel ;
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - des autres dispositifs du programme (26 % du total) : la connaissance et la préservation de la biodiversité (15 %), la politique de gestion des sites et des paysages (7 %), le solde des projets financés sur le fonds d’investissement pour la biodiversité (FIBRE) et la restauration écologique et enfin les dépenses de fonctionnement courant : logistique, missions et déplacements, formation des agents (4 %).
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 191 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5877,7 +5692,6 @@ La cible à terme de classement de 2 % du territoire national suppose de classer
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 L’action 1 « Sites, paysages et publicité », dont la dotation pour 2016 est de 6,77 M€ (AE=CP), s’articule autour des trois dispositifs suivants :
 
@@ -5911,7 +5725,6 @@ La politique des paysages accompagne également le développement des compétenc
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 193 -->
 
 Total 3 336 184 3 336 184
 
@@ -5938,7 +5751,6 @@ La politique des sites et des OGS est conduite grâce au soutien financier de l�
 - la Société pour la protection des paysages et de l’esthétique de la France (SEPPF), principale association française œuvrant pour la protection des paysages, est représentée à la Commission supérieure des sites, perspectives et paysages. Le soutien financier que lui apporte l’État depuis plusieurs années sera maintenu en 2016 ;
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - l’Association des inspecteurs des sites (AIS), est un organisme réunissant les inspecteurs des sites chargés de développer l’échange d’expériences et diffuser leurs compétences. Cette association souhaite renforcer ses activités, notamment dans le cadre de la mise en œuvre des dispositions prévues dans le projet de loi pour la reconquête de la biodiversité, de la nature et des paysages.
 
@@ -5978,7 +5790,6 @@ Enfin, le ministère apporte également son soutien au Conseil international des
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 195 -->
 
 ACTION N° 02 2,0 %
 
@@ -6034,7 +5845,6 @@ Ces dépenses couvrent également, à hauteur de 21 250 € en CP, la dernière 
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Ces crédits concernent les contentieux du programme (ingénierie publique concurrentielle, sites, publicité, eau et biodiversité), provisionnés dès lors que la probabilité de condamnation de l’État est supérieure à 50 %.
 
@@ -6070,7 +5880,6 @@ Trois leviers d’actions sont privilégiés :
 Les politiques de l’eau et de la biodiversité disposent d’un outil commun avec la mise en place d’un pilotage unifié des polices de l’eau et de la nature, sous l’autorité des préfets de département, grâce au rapprochement des services de l’État et des établissements publics dont les missions comprennent la recherche et la constatation des infractions (Office National de la Chasse et de la Faune Sauvage - ONCFS, Office National de l’Eau et des Milieux Aquatiques - ONEMA, Parcs nationaux, Office National des Forêts - ONF, etc.).
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 197 -->
 
 Au titre de la politique de l’eau, l’action vise à assurer le « bon état » écologique des milieux aquatiques en liant préservation des milieux et satisfaction des divers usages de l’eau. Les usages de l’eau sont encadrés par la surveillance de l’équilibre quantitatif des ressources en eau et par la police de l’eau, adossée à la simplification de la nomenclature des activités et ouvrages et des procédures d’autorisations. L’outil réglementaire constitue un des volets des plans de gestion, en complément de l’action des agences de l’eau (interventions financières, système de redevances rénové). La rédaction des textes communautaires, le pilotage de la mise en œuvre des directives, le rapportage à la Commission européenne sont imputés sur cette action. Enfin, l’État pilote via l’ONEMA le système d’information sur l’eau, instrument du rapportage précité.
 
@@ -6122,7 +5931,6 @@ Les actions conduites renvoient en grande partie :
 - aux obligations internationales de la France aux termes des conventions internationales de protection d’espèces marines ;
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - à la réglementation communautaire (directive cadre sur l’eau – DCE, directive cadre stratégie milieu marin – DCSMM, directive habitat-faune-flore – DHFF) ;
 - à la convention relative à la lutte contre les pollutions marines accidentelles.
@@ -6164,7 +5972,6 @@ Enfin, une dotation est prévue dans le cadre de l’animation et la communicati
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 199 -->
 
 Le réseau des sites Natura 2000 en mer se met en place depuis 2009, dans le cadre de la DHFF, et couvre 4,14 millions d’hectares marins répartis sur environ 2010 sites. L’État accompagne l’élaboration et la mise en œuvre des documents d’objectifs (DOCOB) avec un appui renforcé de l’Agence des aires marines protégées (AAMP). Celle-ci s’est vue confier à partir de 2012 le rôle d’opérateur et d’animateur prioritaire pour l’élaboration et la mise en œuvre des DOCOB, pour le compte de l’État, et sous l’autorité des préfets.
 
@@ -6199,7 +6006,6 @@ En effet, environ un quart du littoral français (France continentale et outre-m
 Par ailleurs, l’État apportera également son soutien aux partenaires associatifs suivants :
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - Rivages de France, qui regroupe les gestionnaires de terrains du Conservatoire de l’espace littoral et des rivages lacustres (CELRL) ;
 - l’Association nationale des élus du littoral (ANEL), acteur majeur de la stratégie nationale pour la mer et le littoral ;
@@ -6243,7 +6049,6 @@ Par ailleurs, le MEDDE assume l’indemnisation des frais engagés par les opér
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 201 -->
 
 La gestion des ressources minérales est au cœur des enjeux de compétitivité, d’emploi et de protection de l’environnement. Elle se décline par des études et des actions de veille, de connaissances des ressources nationales liées aux métaux, notamment stratégiques. Elle s’appuie en particulier sur le Bureau de recherches géologiques et minières (BRGM).
 
@@ -6276,7 +6081,6 @@ Enfin, un contentieux est initié par la Commission au titre des autres directiv
 Par ailleurs, l’enveloppe de 4,75 M€ permettra d’assurer, pour un total d’1 M€ (AE=CP), le développement et la maintenance des applications informatiques sur la police de l’eau et de la nature, à savoir le portail LANCELEAU qui comporte CASCADE (instruction, contrôle et suivi des activités de police de l’eau), ROSEAU (suivi technique des stations d’épuration), PROPLUVIA (formalisation cartographique des arrêtés sécheresse – ouvert au public), SILLAGE (épandages des boues des stations d’épuration), OASIS (pour les prélèvements en eau – à venir), LICORNE (programmation et suivi des contrôles administratifs – à venir), OPALE Convergence (aide à la rédaction de PV) et un outil de suivi du commissionnement, désormais ministériel.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p202-t155 pages=202 -->
 - **Titre** : b) Le bon état des eaux souterraines et superficielles
@@ -6318,7 +6122,6 @@ Enfin, cette action sert aussi à la duplication et l’envoi de documents de co
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 203 -->
 
 Cette mesure est constituée :
 
@@ -6350,7 +6153,6 @@ La réalisation de ce programme de restauration, amorcée en 2012, conduira à o
 - l’effacement des barrages de Vézins et de la Roche qui boit sur le cours de la rivière Sélune dans la Manche. Le financement prévu pour 2016, provenant de l’Agence de l’eau Seine-Normandie (AESN) est de 12 M€ en CP ;
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - la restauration écologique du DPF non navigable Eure Aval entre Martot et Louviers dans le département de l’Eure (27). Pour ce chantier la participation financière de l’AESN est de 5 M€ en AE et 3,30 M€ en CP ;
 - d’autres opérations, prévues pour un montant total de 1,30 M€ (AE=CP), financées par les agences de l’eau Adour-Garonne, Loire-Bretagne et Rhône-Méditérranée-Corse.
@@ -6388,7 +6190,6 @@ L’article 23 de la loi Grenelle I fixait la constitution, d’ici à 2012, d�
 - Au niveau national, le socle réglementaire de la TVB a été finalisé avec la publication des orientations nationales pour la préservation et la remise en bon état des continuités écologiques en association avec le comité national TVB (par décret du 20 janvier 2014). Le CNTVB, mis en place fin 2011, a pleinement joué son rôle consultatif en émettant un avis sur les projets de textes portant sur les continuités écologiques ou susceptibles d’avoir un effet sur celles-ci. Par ailleurs, le centre de ressources TVB, créé lui aussi fin 2011, a développé ses activités d’appui technique, d’expertise, de soutien d’études et de prospective, d’animation et de mutualisation de bonnes pratiques, de formation et de communication, pour appuyer mais aussi valoriser la mise en œuvre concrète de la politique à toutes les échelles. Piloté par le ministère et mobilisant des établissements publics et une association, il est en phase de déploiement et une partie de ses missions devrait à terme être intégrée au sein de l’Agence française pour la biodiversité (AFB).
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 205 -->
 
 - Au niveau régional, le programme finance également l’élaboration et le suivi des schémas régionaux de cohérence écologique (SRCE)élaborés conjointement entre l’Etat et les régions (PADDUC Corse, Schémas d’aménagement régionaux – SAR – de Guyane, de Mayotte et de Martinique) ainsi que la constitution de comités régionaux TVB. Les montants couvrent notamment l’accompagnement des démarches spécifiques à l’outre-mer (dont le Réseau écologique DOM).
 
@@ -6428,7 +6229,6 @@ La France compte 167 réserves naturelles nationales (RNN) - 151 en métropole e
 En outre, une vingtaine de projets de création, d’extension ou de révision ont été identifiés dans le cadre de la stratégie de création des aires protégées (SCAP) et de la stratégie de création et de gestion des aires marines protégées (SCGAMP). Certains sont en cours d’instruction, après un avis favorable de la commission des aires protégées du
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Conseil national de la protection de la nature. L’objectif de la SCAP, repris dans la feuille de route pour la transition écologique, est de placer, d’ici 2019, 2% au moins du territoire terrestre métropolitain sous protection forte au moyen d’outils réglementaires.
 
@@ -6457,7 +6257,6 @@ Dans le cadre du deuxième plan national d’action en faveur des zones humides 
 L’enveloppe allouée à ce dispositif sera en 2016 de 0,43 M€ (AE=CP).
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 207 -->
 
 <!-- tableau id=p207-t145 pages=207 -->
 - **Titre** : 4. Natura 2000
@@ -6490,7 +6289,6 @@ Cette action concerne également le financement du Centre thématique européen 
 Par ailleurs, une subvention à hauteur de 1 M€ (AE=CP) est également prévue dans le cadre de la participation de la France à la démarche Life N2000. Le programme LIFE+, géré par l’Union européenne, finance sous forme d’appel à projets des actions de conservation et de restauration, en faveur d’habitats ou espèces d’intérêt communautaire.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p208-t145 pages=208 -->
 - **Titre** : 5. Connaissance et préservation de la biodiversité
@@ -6521,7 +6319,6 @@ Certains plans ont déjà été achevés une fois leurs objectifs remplis, d’a
 Pour les PNA espèces marines identifiées (Tortues marines – Antilles, Guyane, Océan Indien –, Dugong, Esturgeon d’Europe – protégé par la loi depuis 1982 –, Albatros d’Amsterdam), les programmes d’observation et d’atténuation sont privilégiés autour des thèmes concernant la pêche, la navigation commerciale, ainsi que des actions de sensibilisation et de formation des acteurs du monde marin. À cet effet, la mise en œuvre est déconcentrée dans les directions régionales (DREAL/DEAL d’outre-mer), où il est attendu le développement de l’ensemble des actions : programmation des opérations de préservation des espèces, financement de l’animation des PNA pilotés par la région, développement des actions de déclinaisons des autres PNA, développement des partenariats financiers (notamment avec les collectivités locales). La dotation pour les plans d’action des espèces marines est fixée à 1,20 M€ (AE=CP).
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Paysages, eau et biodiversité Programme n° 113 209 -->
 
 Outre les plans d’action des espèces terrestres et marines, les moyens budgétaires serviront, à hauteur de 0,80 M€ (AE=CP), au financement d’un important programme d’actions exemplaires et innovantes visant à la préservation et à la gestion durable des récifs coralliens placés sous la juridiction de la France dans tous les océans.
 
@@ -6540,7 +6337,6 @@ Ces subventions tiennent compte de la mise en œuvre, prévue courant 2016, des 
 La présentation des actions des opérateurs, de leur budget, de leurs effectifs et de leurs investissements fait l’objet du chapitre qui leur est consacré.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2016 -->
 
 ## OPÉRATEURS
 
@@ -6588,7 +6384,6 @@ Le montant brut, hors mise en réserve, des subventions pour charges de service 
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2016 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 211 -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
@@ -6628,7 +6423,6 @@ Le schéma d’emploi des opérateurs du programme 113 pour l’année 2016 s’
 Rappel du schéma d’emplois 2016 en ETP (10) -76
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2016 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -6645,7 +6439,6 @@ L’Agence des aires marines protégées (AAMP) est un établissement public nat
 - renforcer l’assistance apportée à l’Etat dans la phase de désignation de sites Natura 2000 au large, au-delà des 12 milles, en particulier par un travail préparatoire des concertations en matière d’usages des ressources marines et de valeur patrimoniale des sites ; Ces axes de travail s’inscriront prioritairement dans la perspective de création de l’Agence française pour la biodiversité (AFB), dont l’AAMP constituera avec l’ONEMA le « noyau dur ». Plus largement, le rôle de l’AAMP est également de mutualiser les éléments de méthodes et de créer des référentiels pour l'élaboration de plans de gestion des aires marines protégées, d’assurer une diffusion de l'information auprès des services de l’État, des établissements publics, des usagers, des comités consultatifs régionaux de pêche etc., d’assurer l’assistance à maîtrise d'ouvrage du MEDDE pour la mise à disposition des bases de données scientifiques dans le cadre du SINP en lien étroit avec les organismes de recherche scientifique. La compétence environnementale dont bénéficient les collectivités du Pacifique (Polynésie française, Nouvelle Calédonie et Wallis-et-Futuna) leur donne la possibilité de créer des aires marines protégées. Elles peuvent bénéficier de l’appui de l’AAMP pour la définition et la mise en œuvre de leur politique de création et de gestion d’AMP. Opérateur de l’État rattaché à l’action 7 « Gestion des milieux et biodiversité » du programme 113 « Paysages, eau et biodiversité », placé sous la tutelle du Ministre chargé de la protection de la nature, l’agence est administrée par un conseil d’administration composé de deux collèges : le premier constitué de représentants de l’État (pour 2/5èmes au moins) ; le second constitué d’élus, de représentants d’organisations socioprofessionnelles (pêche, exploitation de ressources minérales, transport maritime), de gestionnaires d’espaces protégés, d’associations de protection de l’environnement, d’établissements publics compétents pour la recherche en mer, d’organisations d’usagers et de personnalités qualifiées.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2016 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 213 -->
 
 <!-- tableau id=p213-t158 pages=213 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -6698,7 +6491,6 @@ L’Agence des aires marines protégées (AAMP) est un établissement public nat
 L’écart entre le montant du BI et celui de la LFI provient du calcul de la réserve nette de précaution sur la base de taux différenciés (0,5% sur les crédits de titre 2 « dépenses de personnel » et 8% sur les autres titres), soit un montant de 1 069 K€. Le montant de la subvention au BI est donc de 22 021 K€. Le montant de 22 003 € provient d’une erreur matérielle de saisie, corrigée dans le BR1 de l’agence.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2016 -->
 
 ### DÉPENSES 2015 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -6743,7 +6535,6 @@ Créées par la loi sur l’eau du 16 décembre 1964 et réformées par la loi s
 Les agences de l'eau jouent un rôle déterminant dans la mise en œuvre de la politique de l'eau. Elles organisent la planification et le financement des politiques de l'eau au niveau d'un ou plusieurs bassins hydrographiques, avec l'objectif de contribuer à l’atteinte du bon état des eaux en réduisant l’impact des activités humaines par la préservation des ressources et à la satisfaction des besoins des usagers par la recherche de l’équilibre entre les ressources et les utilisations rationnelles de l’eau. Elles assurent le secrétariat du comité de bassin. Leur cadre d'intervention est leur programme pluriannuel. Le programme actuellement en cours est le Xème programme qui a débuté le 1 er janvier 2013. Le plafond de recettes que les agences pourront percevoir sur cette période a été encadré dans la loi de finances initiale pour 2012 à 13,8 Md€ (hors la part de redevances pour pollutions diffuses reversée à l’ONEMA dans le cadre du plan Ecophyto, hors contribution au budget général de l’ONEMA et hors primes pour épuration) et les grandes orientations nationales ont fait l’objet d’une lettre de cadrage adressée par le Ministre aux présidents des conseils d’administration. La répartition du plafond de dépenses par grand domaine d’intervention est fixée par un arrêté conjoint des Ministres de l’écologie et du budget (arrêté interministériel du 26 février 2013 encadrant le montant pluriannuel des dépenses du programme d'intervention des agences de l'eau).
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2016 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 215 -->
 
 La priorité des agences de l'eau est la mise en œuvre des directives communautaires dans le domaine de l'eau, structurées par la directive cadre sur l'eau (DCE). A ce titre, les agences de l'eau ont élaboré, en lien avec les services de l'État, les schémas directeurs d'aménagement et de gestion des eaux (SDAGE) 2010-2015 adoptés par les comités de bassin fin 2009. Ces documents fixent pour chaque bassin un objectif de bon état des masses d'eau superficielles à atteindre fin 2015.Les travaux d'élaboration du SDAGE 2016-2021 sont en cours dans chaque bassin. Les futures SDAGE devront être adoptés par les comités de bassins en fin d’année 2015.
 
@@ -6772,7 +6563,6 @@ Dans le cadre de la participation des opérateurs de l’Etat à la poursuite de
 Le PLF pour 2016 prévoit en outre que le montant des taxes et redevances perçues par les agences de l'eau  soit plafonné globalement à 2,3 milliards d'euros.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2016 -->
 
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
@@ -6828,7 +6618,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2016 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 217 -->
 
 Les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les provisions d’un montant de 25 271 K€ et les dépréciations d’actifs d’un montant de 152 K€ de la masse fonctionnement, ni les provisions pour charges de la masse intervention d’un montant de 20 000 K€.
 
@@ -6868,7 +6657,6 @@ Son action passe principalement par l’intervention foncière avec une réparti
 Responsable du bon état de son patrimoine, le Conservatoire du littoral travaille d'une part à la restauration des sites et à leur valorisation et d'autre part à l’amélioration constante de la gestion de ses sites en relation étroite avec les collectivités territoriales partenaires et les gardes du littoral. L’établissement a achevé fin 2014  une révision substantielle de la méthodologie des plans de gestion pour intégrer davantage la notion de réseau et de continuité écologique. Un document de référence a été édité. L’établissement a apuré sa dette auprès de la Compagnie des Salins du Midi concernant l’acquisition de terrains, liquidé en juin 2014  pour un montant de 7 360 001 €.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2016 -->
 
 En 2014 les sites de Corse du Sud, de Guadeloupe, de Loire-Atlantique et de Vendée ont été évalués, portant le nombre total de sites évalués à 350. Ils présentent un état excellent ou satisfaisant pour 73% d'entre eux au plan de la biodiversité, 85% au plan du patrimoine paysager et culturel, 74% au plan de l'accueil du public.
 
@@ -6909,7 +6697,6 @@ Le conservatoire du littoral bénéficie d’une partie du produit du droit de f
 (1) voté
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2016 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 219 -->
 
 <!-- tableau id=p219-t130 pages=219 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -6962,7 +6749,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 Le schéma d’emplois du CELRL s’établit à 0 ETP en 2016. 3 ETPT mis à disposition du Conservatoire par le programme 215 (Conduite et pilotage des politiques de l’agriculture) depuis les années 2004 et 2005 sont transférés sur le plafond d’emplois en ETPT du CELRL en 2016. Le CELRL bénéficie également d’une correction technique de + 2 ETPT.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2016 -->
 
 ### Etablissement public du domaine de Chambord
 
@@ -7007,7 +6793,6 @@ Le Domaine national de Chambord, créé par l’article 230 de la loi du 23 fév
 Conformément à l’article 158 de la loi du 12 juillet 2010 portant engagement national pour l’environnement, un établissement public pour le Marais poitevin a été créé par le décret n° 2011-912 du 29 juillet 2011. Cet établissement, opérateur de l’Etat rattaché principalement au programme 113, a deux objectifs principaux :
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2016 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 221 -->
 
 - la gestion de l’eau, à l’exception de l’eau potable et de la prévention des inondations. La régulation optimale des niveaux d’eau au sein de la zone humide est une préoccupation majeure. L’établissement public anime notamment deux commissions consultatives regroupant l’ensemble des parties prenantes, l’une pour le suivi de la gestion opérationnelle des niveaux d’eau et l’autre chargée de proposer la répartition des prélèvements d’eau dans les nappes et les cours d’eau du bassin versant ;
 
@@ -7062,7 +6847,6 @@ Conformément à l’article 158 de la loi du 12 juillet 2010 portant engagement
 (1) voté
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2016 -->
 
 L’EPMP bénéficiait auparavant d’une subvention globale versée par le programme 162 « Interventions territoriales de l’Etat » (PITE) lui permettant d’assurer les missions relevant de la mise en œuvre du plan gouvernemental pour le Marais poitevin destiné à préserver la biodiversité de ce territoire.  Le niveau satisfaisant du fonds de roulement de l’établissement lui permettra de mener à bien ses missions en dépit de l’absence de subventions du programme 162 pour 2016. Le budget initial 2015 de l’établissement ne tient pas compte de ces derniers éléments.
 
@@ -7108,7 +6892,6 @@ Tête de réseau pour les gestionnaires d’espaces protégés depuis 1997, le g
 - diffuser les savoir-faire et favoriser les échanges professionnels à l’échelle internationale. Le GIP a consolidé sa composition du fait de l’adhésion de nouveaux établissements publics (Parcs Nationaux de France, Agence des Aires marines protégées, Office National des Forêts, Office National de la Chasse et de la Faune Sauvage), de collectivités locales et de partenaires associatifs (Ligue pour la protection des oiseaux, Rivages de France). Il a élargi son champ d’action à des thématiques étroitement associées aux espaces naturels (paysages, aménagement du territoire, Outre-mer, milieu marin). Le GIP participe activement aux programmes de formation du personnel du MEDDE sous la coordination du Secrétariat général et en complément de l’IFORE. Il appuie également plusieurs politiques pilotées par le MEDDE : amélioration de la lisibilité du dispositif d’aires protégées, représentation internationale, soutien aux acteurs ultramarin (programme TEMEUM) notamment. L’intégration de l’établissement à la future agence française pour la biodiversité permettra au GIP ATEN de poursuivre la dynamique de coopération et de mutualisation du GIP en matière de formation dans le domaine de la biodiversité.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2016 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 223 -->
 
 <!-- tableau id=p223-t172 pages=223 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -7160,7 +6943,6 @@ Tête de réseau pour les gestionnaires d’espaces protégés depuis 1997, le g
 Le montant des subventions de l’Etat prévu au budget initial 2015 se compose de 2316 K€ de SCSP et de 100 K€ au titre du programme TeMeUm.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2016 -->
 
 ### DÉPENSES 2015 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -7204,7 +6986,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 - les conseils et l’appui aux pouvoirs publics, aux propriétaires, aux aménageurs et aux gestionnaires. Ses missions s’inscrivent dans l’action 7 « Gestion des milieux et biodiversité » du programme 113 pour la poursuite des objectifs relatifs aux espèces animales, à la mise en œuvre des politiques publiques de développement durable et de conservation de la biodiversité, à la recherche finalisée sur la gestion des espèces et des habitats et au suivi national de populations d’espèces animales (ours et loup en particulier). L’Office est sollicité dans le cadre des « plans espèces » pour l’étude et la surveillance de la faune sauvage, ainsi que pour le développement de la police de la nature en Outre-Mer. L'ONCFS est administré par un Conseil d'Administration composé de 22 membres : 4 représentants de l'État (Écologie, Budget, Agriculture, ONF), 9 personnalités issues du monde cynégétique (présidents de fédérations départementales de chasse et d'associations spécialisées), 2 représentants d'associations de protection de la nature, 3 personnalités issues du monde agricole, 2 personnes qualifiées dans le domaine de la faune sauvage et de la protection de la nature et 2 représentants du personnel.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2016 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 225 -->
 
 Le contrat d’objectifs pour la période 2012-2014, prorogé par avenant jusqu’en 2016, intègre des préoccupations fortes du MEDDE, dans une approche cynégétique renouvelée, et lie les missions de connaissance et de police de l’environnement. Le contrat est organisé en quatre grands axes stratégiques, regroupant 14 enjeux et 43 objectifs opérationnels : 1° - contribuer à la sauvegarde de la biodiversité, dans le cadre de la stratégie nationale 2011-2020, grâce à l’amélioration des connaissances, la production de données et la communication qui accorde une priorité marquée aux espèces et aux territoires remarquables à haute valeur patrimoniale et à ceux qui font débat ; 2° - améliorer les  connaissances en matière de  faune sauvage  en renforçant l’expertise sur les milieux ordinaires agricoles et forestiers, en produisant des références techniques favorables à la faune et en promouvantles démarches exemplaires contribuant à l’équilibre forêt gibier, par une meilleure valorisation et diffusion ; 3° - moderniser l’ONCFS dans un souci d’efficacité : les missions de police de l’ONCFS sont désormais conduites, au niveau départemental, dans le cadre d’un plan de contrôle commun aux domaines de l’eau et de la nature, élaboré sous l’égide du préfet, conduisant à un rapprochement des services de police de l’environnement de l’ONCFS avec ceux de l'ONEMA et ceux du MEDDE et à une meilleure connexion entre police administrative et police pénale. 4° - conforter  la chasse comme élément essentiel de gestion durable de la nature et des territoires : l’ONCFS favorise le dialogue, la conciliation et la collaboration entre chasseurs, défenseurs de la nature, agriculteurs et forestiers. A la demande des ministères de tutelle, un accord de partenariat entre l’ONCFS et la fédération nationale des chasseurs sera établi et formalisera les principes d’un travail plus collaboratif entre eux, s’inscrivant pleinement dans une politique d’ouverture. Par ailleurs, 38 indicateurs "d'objectifs de pilotage" reprenant les axes stratégiques du Contrat ont été définis par domaine d'activité et mesurent la mise en œuvre du Grenelle de l'Environnement dans ses volets biodiversité, État exemplaire et Outre-mer, et application de la RGPP. Ils permettent d'analyser :
 
@@ -7232,7 +7013,6 @@ Le contrat d’objectifs pour la période 2012-2014, prorogé par avenant jusqu�
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2016 -->
 
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
@@ -7289,7 +7069,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2016 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 227 -->
 
 <!-- tableau id=p227-t231 pages=227 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7317,7 +7096,6 @@ L’Office national de l’eau et des milieux aquatiques (ONEMA), créé le 25 m
 - Appui technique aux politiques de l’eau (14,6% de son budget 2015) : l’ONEMA soutient techniquement la conception des politiques de l’eau répondant aux directives et règlements européens, ainsi que leur mise en œuvre aux niveaux international, européen, national ou de bassin. Cette action se traduit par une valorisation des résultats opérationnels à travers une offre de formation adaptée et coordonnée entre l’ONEMA et les agences de l’eau. L’ONEMA participe également à la mise en œuvre de plans nationaux (repeuplement anguilles, plan micropolluants, campagnes de communication….).
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2016 -->
 
 - Expertise, études et recherches (13,1% de son budget 2015) : l’ONEMA a un rôle important pour la recherche dans le domaine de l’eau et des milieux aquatiques. Il vise notamment à réaliser un système d’audit de l’hydro-morphologie des cours d’eau, un système d’évaluation de l’état biologique des cours d’eau et de l’impact des activités humaines, et enfin une évaluation économique des politiques de l’eau. Il doit assurer l’émergence de pôles opérationnels d’études et de recherche nationaux, et mobiliser la communauté scientifique pour la recherche sur l’eau. Il a un rôle d’expert auprès de l’État au niveau européen.
 
@@ -7347,7 +7125,6 @@ L’Office national de l’eau et des milieux aquatiques (ONEMA), créé le 25 m
 (1) voté
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2016 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 229 -->
 
 <!-- tableau id=p229-t130 pages=229 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -7404,7 +7181,6 @@ Les dépenses 2015 présentées par destination n’incluent pas les charges non
 (1) Voté
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2016 -->
 
 ### DÉPENSES 2015 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -7449,7 +7225,6 @@ Le schéma d’emplois de l’ONEMA s’établit à –7 ETP en 2016.
 Un parc national est un espace exceptionnel combinant géologie, diversité biologique, activités humaines et paysages, ou nature et culture. La réforme des parcs nationaux intervenue en 2006 (loi du 14 avril 2006 relative aux parcs nationaux, aux parcs naturels régionaux et aux parcs naturels marins) renforce la protection des cœurs de parcs nationaux ainsi que l’ancrage des parcs dans leur environnement immédiat, grâce à la rédaction d’une charte proposée à l’adhésion volontaire des communes concernées. La France compte 10 parcs nationaux : Cévennes, Écrins, Guadeloupe, Mercantour, Port-Cros, Pyrénées, Vanoise, Réunion, Guyane et Calanques. Établissements publics à caractère administratif, ils sont chargés d'assurer la gestion d'un territoire qui présente un intérêt spécial et qu'il importe de préserver contre tout effet de dégradation naturelle et de soustraire à toutes interventions artificielles susceptibles de l'altérer. Opérateurs de l’État, ils sont rattachés à l’action 7 « Gestion des milieux et biodiversité » du programme 113. Placés sous la tutelle du ministère de l’écologie, du développement durable et de l’énergie, ils sont administrés par un conseil d’administration, dont l’effectif varie de 33 à 80 membres, composé de représentants des collectivités territoriales, de représentants de l’État ainsi que de partenaires socioprofessionnels et de personnalités qualifiées. L’année 2016 verra la poursuite de la mise en œuvre, pour la totalité des établissements publics de parcs nationaux, de leurs contrats d’objectifs avec l’Etat couvrant la période 2015-2017. Ces contrats définissent les objectifs, indicateurs et valeurs cibles à atteindre sur cette période dans les domaines d’activités qui constituent le champ de spécialité de l’établissement. Ces domaines d’activité ont été revus à l’occasion du changement de période des contrats d’objectifs et optimisés afin de répondre aux objectifs de gestion des établissements : produire et diffuser les connaissances sur le patrimoine des territoires classés en parc national, protéger et restaurer un patrimoine naturel, culturel et paysager exceptionnel, accompagner les acteurs du territoire dans une logique de développement durable, faire connaître les patrimoines et accueillir les visiteurs, piloter la politique des parcs nationaux, gérer l’établissement public. L’établissement public à caractère administratif «Parcs Nationaux de France (PNF)», créé dans le cadre de la réforme de 2006, fait partie intégrante du réseau des établissements publics des parcs nationaux. Régi par l’article L. 331-29 du Code de l’environnement, il a vocation à créer des liens entre les établissements publics des parcs nationaux et renforcer leur culture commune, à favoriser et soutenir leur rayonnement aux niveaux national et international et à contribuer à la qualité de leur gestion. Dans ce cadre, il a pour mission de créer des services communs afin de faciliter le fonctionnement des 10 parcs nationaux, de leur apporter un appui technique et administratif et de coordonner leurs actions. PNF est sous la tutelle du ministère de l’écologie et administré par un conseil d’administration composé du président du conseil d’administration et du directeur de chaque parc national ; de deux représentants désignés par l’Association des régions de France et l’Assemblée des départements de France ; d’un député et d’un sénateur désignés par leur assemblée respective ; de deux personnalités qualifiées et d’un représentant des organisations syndicales du personnel. Le contrat d’objectifs de PNF définit trois grandes priorités stratégiques :
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2016 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 231 -->
 
 - l’instauration et la consolidation des services communs (agence comptable commune, gestion complète de la paye), - la mise en œuvre de la stratégie de communication et de rayonnement des parcs nationaux français aux échelles nationale, européenne et internationale, - l’accompagnement spécifique du parc national des Calanques en phase d’installation et du GIP de préfiguration d’un parc national en forêt de plaine. Les parcs nationaux contribuent directement à l’évolution de l’indicateur retenu pour l’objectif visant à améliorer l’efficacité biologique et l’efficience du réseau des espaces protégés au titre de la nature et des paysages.
 
@@ -7467,7 +7242,6 @@ Un parc national est un espace exceptionnel combinant géologie, diversité biol
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2016 -->
 
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
@@ -7530,7 +7304,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2016 Paysages, eau et biodiversité OPÉRATEURS Programme n° 113 233 -->
 
 En 2015, la trame des contrats d'objectifs des établissements publics de parcs nationaux a été modifiée et simplifiée, passant de 9 domaines d'activités à 6. La répartition du budget au niveau du BI 2015 suit de fait cette nouvelle répartition. La répartition du budget par domaine d'activités de l’établissement public Parcs Nationaux de France suit une autre logique, du fait des activités spécifiques de cet établissement.
 
@@ -7552,7 +7325,6 @@ En 2015, la trame des contrats d'objectifs des établissements publics de parcs 
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 235 -->
-<!-- entete-page: PROGRAMME 159 -->
 
 # Information géographique et cartographique
 
@@ -7571,7 +7343,6 @@ En 2015, la trame des contrats d'objectifs des établissements publics de parcs 
 <!-- /sommaire -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Information géographique et cartographique Programme n° 159 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -7604,7 +7375,6 @@ d’études et donc la conception, le suivi et l’évaluation des politiques en
 En pratique, les services de l’État sont appelés à produire et à utiliser une quantité croissante de données géographiques concernant leurs missions spécifiques (« données métiers ») et à partager ces données entre eux et avec d’autres autorités publiques, notamment les collectivités territoriales, tandis que les référentiels géographiques de base sont fournis par des établissements publics tels que l’IGN ou le Bureau de recherches géologiques et minières (BRGM).
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Information géographique et cartographique Programme n° 159 237 -->
 
 Dans ce cadre, des dispositions sont prises pour que les services centraux et déconcentrés de l’État utilisent les mêmes méthodes et logiciels pour produire, agréger et interroger les données géographiques spécifiques et pour que ces données soient standardisées afin d’être plus faciles à diffuser et à réutiliser pour tous les acteurs intéressés.
 
@@ -7633,7 +7403,6 @@ De 2012 à 2013, le nouvel établissement a exécuté deux contrats d'objectifs 
 ### positionnement plus large de fournisseur de services de référence, différenciés suivant les besoins et les usages, et
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Information géographique et cartographique Programme n° 159 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 facilitant une exploitation avancée des données. Cela induit pour l’IGN de renforcer ses relations partenariales et de développer un accompagnement d’acteurs privés.
 
@@ -7658,7 +7427,6 @@ facilitant une exploitation avancée des données. Cela induit pour l’IGN de r
 ### INDICATEUR 3.2 Reconnaissance scientifique de la recherche
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Information géographique et cartographique Programme n° 159 239 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7693,7 +7461,6 @@ L’ancienneté N des ortho-images pour un département est la durée séparant 
 Cet indicateur correspond à l’objectif 3.2.2.7 du COP de l’IGN.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Information géographique et cartographique Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -7736,7 +7503,6 @@ Cet indicateur correspond à l’objectif 3.2.2.7 du COP de l’IGN.
 Après des productions expérimentales à l’IGN et à la direction générale des finances publiques (DGFiP) en 2012, une proposition commune de production et de diffusion d’une représentation cadastrale parcellaire unique (RPCU) a été établie. Une convention a été signée le 22 mai 2014 entre l’État et l’IGN, pour définir les modalités d’élaboration de la RPCU, qui deviendra ainsi le référentiel parcellaire national et remplacera progressivement le plan cadastral informatisé (PCI) de la DGFiP et la composante parcellaire du RGE (BD Parcellaire).
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Information géographique et cartographique Programme n° 159 241 -->
 
 Le délai d’élaboration de la RPCU a été estimé à sept ans. Le démarrage de la production, initialement prévu fin 2014, va démarrer au deuxième trimestre 2015. La date de signature de la convention ayant été décalée et le choix des premiers départements qui seront couverts par ce nouveau référentiel ayant été plus long que prévu (liste des six premiers départements arrêtée fin 2014), le calendrier de production a dû être ajusté. Le planning de production prévoit de terminer la couverture de quatre des six premiers départements en 2015, les deux autres couvertures début 2016, puis la couverture de 15 départements en 2016 et en 2017. Les principaux leviers d’action pour assurer cet objectif sont :
 
@@ -7781,7 +7547,6 @@ Les principaux leviers d’action pour assurer cet objectif sont :
 - le renforcement des compétences statistiques et informatiques pour le traitement des données collectées.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Information géographique et cartographique Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 En parallèle des campagnes de mesures annuelles, une évolution technique est en cours de définition. Elle utilisera les résultats récents des activités de recherche-développement pour intégrer de l’information auxiliaire provenant d’autres sources d’information (BD FORET version 2, autres couches cartographiques, données issues d’acquisitions LIDAR aériennes et terrestres, images satellitaires…). Elle devrait permettre d’augmenter la précision des résultats à nombre de points constants dans les prochaines années.
 
@@ -7823,7 +7588,6 @@ Ce sous-indicateur correspond à l’objectif 3.4.3.3 du COP de l’IGN.
 Ce sous-indicateur correspond à l’objectif 3.3.1.3 du COP de l’IGN.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Information géographique et cartographique Programme n° 159 243 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -7842,7 +7606,6 @@ En confortant la position centrale de l’IGN dans la formation en géomatique, 
 Parallèlement, l’IGN se doit de conduire un projet scientifique visant à dynamiser la recherche française dans le domaine de compétence de l’institut. Soumis à l’Agence d’évaluation de la recherche et de l’enseignement supérieur (AERES), le projet 2014-2018 vise à faire progresser la connaissance et les technologies dans le domaine des infrastructures de localisation spatio-temporelle au sens large, autrement dit de satisfaire le besoin de localiser dans l’espace et dans le temps pour permettre de comprendre les corrélations et les dynamiques des éléments du territoire. Ce projet se décline en différentes actions de recherche tournées vers les besoins de l’IGN, mais aussi, plus largement, vers les besoins de la société. Elles font l’objet d’une ouverture accrue à la communauté scientifique. Un projet de création d’une Formation de recherche en évolution (FRE), débouchant à terme sur une Unité mixte de recherche (UMR), a été déposé auprès des instances du CNRS. Par ailleurs, l’intégration de l’IGN, en particulier de sa composante recherche – formation au sein de la COMUE Université Paris-Est, renforce le positionnement de l’Institut comme acteur majeur des technologies de l’information géographique au service de la société.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Information géographique et cartographique Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 Au-delà, l’IGN a déjà démontré son aptitude à valoriser ses compétences et ses connaissances pour développer des solutions opérationnelles mettant en œuvre des technologies nouvelles, permettant d’obtenir des gains de productivité ou de proposer des données ou des services de qualité accrue. Cependant, le contexte actuel, marqué par la diversification des acteurs, des offres et des usages de l’information géographique et forestière ainsi que la complexification des besoins à satisfaire, renforce à la fois le besoin d’innovation et la nécessité de raccourcir les délais de recherche appliquée. Dans ce cadre, l’IGN développe des partenariats avec des acteurs publics ou privés. À ce titre, il participe, dans son domaine de compétence, à la politique de développement économique et d’aide aux entreprises.
 
@@ -7899,7 +7662,6 @@ Ce sous-indicateur correspond à l’objectif 3.1.2.3 du COP de l’IGN.
 L’indice de citation à trois ans des publications peut comporter de fortes variations inter-annuelles non significatives. La cible de 1,1 est dans la norme des établissements comparables en activité et en nombre de chercheurs. Les principaux leviers d’action pour la réalisation de cet objectif consistent à demander aux équipes de recherche de privilégier des supports de publication répertoriés dans la base de données Thomson Scientific International.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Information géographique et cartographique Programme n° 159 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7928,7 +7690,6 @@ L’indice de citation à trois ans des publications peut comporter de fortes va
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Information géographique et cartographique Programme n° 159 247 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -7955,7 +7716,6 @@ L’indice de citation à trois ans des publications peut comporter de fortes va
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Information géographique et cartographique Programme n° 159 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p248-t237 pages=248 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -7971,7 +7731,6 @@ L’indice de citation à trois ans des publications peut comporter de fortes va
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2016 Information géographique et cartographique JUSTIFICATION AU PREMIER EURO Programme n° 159 249 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8003,7 +7762,6 @@ L’indice de citation à trois ans des publications peut comporter de fortes va
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Information géographique et cartographique Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -8039,7 +7797,6 @@ L’indice de citation à trois ans des publications peut comporter de fortes va
 L’essentiel des crédits du programme 159 est destiné au paiement de la subvention pour charges de service public de l’IGN, Cette subvention est versée en AE = CP.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2016 Information géographique et cartographique JUSTIFICATION AU PREMIER EURO Programme n° 159 251 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8071,7 +7828,6 @@ Au total, la subvention pour charges de service public de l’IGN s’élève po
 La part de la subvention dédiée à l’action 01 « Production de l’information géographique » (85 % pour un montant de 81 M€) recouvre les activités exercées par l’IGN dans le cadre de sa mission de service public en matière de production (maintien des réseaux géodésiques et de nivellement, prises de vues aériennes, entretien et mise à jour du référentiel à grande échelle – RGE - et des fonds cartographiques…), de diffusion de l’information géographique et cartographique en France (impression, Géoportail 3…) et de formation dispensée par l’École nationale des sciences géographiques dans le domaine de la géomatique. Ces crédits sont également destinés à couvrir le coût de la mission de service public correspondant à l’élaboration et la mise à jour, sur le territoire métropolitain, de l’inventaire permanent des ressources forestières, à l’observation et la surveillance des écosystèmes forestiers, à la diffusion des données d’inventaire sur les milieux forestiers, et à la fourniture à l’État des éléments nécessaires à la définition, à la mise en œuvre et à l’évaluation des orientations de la politique forestière nationale.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Information géographique et cartographique Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 L’évolution rapide du contexte en matière de données géolocalisées et son incidence à la baisse sur les ressources propres de l’Institut, les contraintes budgétaires de l’État ainsi que l’évolution des technologies conduisent aujourd’hui l’IGN à repenser les conditions d’exercice de ses missions. Une profonde réflexion stratégique a été engagée. Elle s’est traduite par la signature, le 26 mai 2014, d’un nouveau contrat d’objectifs et de performance (COP) avec l’État. L’orientation validée par le conseil d’administration de l’Institut s’articule autour de trois axes : - l’IGN est une composante de la souveraineté et de l’indépendance nationales ; - l’IGN est l’opérateur de référence auprès des différents acteurs publics ; - l’IGN est producteur de données et de services définis en fonction des besoins et des usages en matière d’information géographique et forestière.
 
@@ -8093,7 +7849,6 @@ ACTION N° 02 14,9 %
 L’action 02 « Recherche dans le domaine de l’information géographique » retrace la part de la subvention pour charges de service public de l’IGN consacrée au financement des activités de recherche et développement.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2016 Information géographique et cartographique JUSTIFICATION AU PREMIER EURO Programme n° 159 253 -->
 
 Les sujets de recherche et développement que conduit l’IGN sont motivés par des questions liées à la définition, la constitution et la mise à disposition d’infrastructures d’information géographique et forestière en vue de l’accroissement de connaissances et de l’aide à la prise de décision. Les travaux menés s’intéressent ainsi aux verrous scientifiques et technologiques liés à la conception, à la constitution et à la diffusion de référentiels et à leur interopérabilité. Cela comprend la métrologie, l’observation, l’interprétation de signaux en données exploitables décrivant des objets, leurs natures, leurs propriétés de formes, leurs relations, ainsi que les évolutions de ces aspects. Cela comprend également l’intégration de nouvelles sources dans ces référentiels, avec des enjeux de mise en cohérence et d’interconnexion des systèmes d’information, ainsi que les services d’accès aux référentiels. Enfin, les questions d’emploi et de qualification de ces informations sont abordées en coopération avec des équipes thématiques qui se situent plus en aval dans la chaîne de valeur.
 
@@ -8130,7 +7885,6 @@ Les objectifs de recherche énoncés viseront ainsi à :
 - l’insertion et la mise en cohérence d’informations dans une infrastructure de référence (intégration ou mise à jour de jeux de données, etc.) en tenant en particulier compte des aspects liés à la qualification des données et du développement de systèmes collaboratifs (y compris pour l’information tridimensionnelle) ;
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Information géographique et cartographique Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - à contribuer aux services qui facilitent l’emploi de ces référentiels (visualisation, comparaison et fusion de schémas de données, saisie d’information, etc.).
 
@@ -8166,7 +7920,6 @@ Cette action correspond à l’activité d’animation et de coordination interm
 Il s’agit donc de financer la composante de catalogage et de recherche (Géocatalogue) du Géoportail national, de faciliter la mise en œuvre de plateformes régionales de partage et de mutualisation de l’information géographique conformes aux prescriptions de la directive européenne Inspire et de mettre en œuvre les adaptations des systèmes d’information géographique nécessitées par cette directive.
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2016 Information géographique et cartographique JUSTIFICATION AU PREMIER EURO Programme n° 159 255 -->
 
 Cette action concerne également le fonctionnement du secrétariat permanent du Conseil national de l’information géographique (CNIG). Le conseil a été réorganisé par le décret n° 2011-127 du 31 janvier 2011 et est ainsi devenu la structure de coordination nationale exigée par la directive Inspire.
 
@@ -8202,7 +7955,6 @@ Ces crédits sont consacrés au développement des usages de l’information gé
 L’État soutient les activités d’animation de l’Association française pour l'information géographique (AFIGÉO) en faveur de la communauté des acteurs du domaine de l’information géographique et du développement de ce secteur. Le montant de la subvention à cette association pour 2016 est de 15 000 €.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Information géographique et cartographique Programme n° 159 OPÉRATEURS PLF 2016 -->
 
 ## OPÉRATEURS
 
@@ -8256,12 +8008,10 @@ En PLF 2016, la subvention pour charges de service public destinée à l’Insti
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2016 Information géographique et cartographique OPÉRATEURS Programme n° 159 257 -->
 
 Rappel du schéma d’emplois 2016 en ETP (10) -32
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Information géographique et cartographique Programme n° 159 OPÉRATEURS PLF 2016 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -8292,7 +8042,6 @@ L’IGN est un établissement public de l’État à caractère administratif, p
 La subvention pour charges de service public versée par le programme 159 pour 2015 (95,5 M€) se répartit à 85 % dans l’action 01 « Production de l’information géographique » (81,2 M€) et à 15 % dans l’action 02 « Recherche dans le domaine de l’information géographique » (14,3 M€).
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2016 Information géographique et cartographique OPÉRATEURS Programme n° 159 259 -->
 
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
@@ -8344,7 +8093,6 @@ La subvention pour charges de service public a été prévue au budget initial 2
 Les ressources propres et autres (90,43 M€) comprennent principalement les recettes liées à l’activité commerciale de l’établissement (64,10 M€), à la production immobilisée (6,47 M€) et à la participation au marché « Topobase V2 » passé par le ministère de la défense, à hauteur de 14,5 M€ suivi dans le cadre d’un dispositif de ressources affectées. L’augmentation des ressources propres tient compte de deux contrats importants conclus avec les ministères en charge de l’agriculture et de la défense. Le premier (17,5 M€) a pour objet la refonte du registre parcellaire graphique (RPG) qui sert de support pour les déclarations annuelles des exploitants agricoles et pour l’instruction et les contrôles des aides de la politique agricole commune (PAC). Le second avec le ministère de la défense (Géosocle, Géomaps) vise à prendre le relais des deux anciens contrats (GéobaseV2 et Topobase V2) arrivant prochainement à leur terme. Les charges de personnel inscrites au budget initial 2015 (114,71 M€) ont été légèrement revues à la baisse au premier budget rectificatif. Les dépenses de fonctionnement décaissables, hors dépenses gérées en ressources affectées (14,50 M€) et amortissements et provisions (12,8 M€), s’élèvent à 49,5 M€. En augmentation par rapport au compte financier 2014 de 23,80 M€, cette hausse s’explique par les charges de sous-traitance liée à la refonte du RPG ainsi qu’aux nouveaux contrats signés avec le ministère de la défense. Les charges non décaissables (12,8 M€) se composent quant à elle de dotations aux amortissements et provisions. Le budget initial 2015 se traduit ainsi par un déficit de 0,21 M€.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Information géographique et cartographique Programme n° 159 OPÉRATEURS PLF 2016 -->
 
 ### Analyse du tableau de financement
 
@@ -8375,7 +8123,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 La différence entre le tableau dépenses par destination et le compte de résultat, concernant les dépenses de fonctionnement, provient des dotations aux amortissements et aux provisions ainsi que des dépenses gérées en ressources affectées liées aux marchés Topobase (14,50 M€). Les dépenses d’investissement n’intègrent pas les immobilisations de bases de données (6,47 M€).
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2016 Information géographique et cartographique OPÉRATEURS Programme n° 159 261 -->
 
 <!-- tableau id=p261-t138 pages=261 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -8411,7 +8158,6 @@ La prévision d’ETPT hors plafond reste en 2016 à son niveau de 2015 de 63. C
 (1)  Reprise des données figurant au RAP 2014. (2)  Prévision du montant des crédits engagés / consommés par l’opérateur en 2015 (entre le 01/01/2015 et le 31/12/2015). (3)  Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- p. 263 -->
-<!-- entete-page: PROGRAMME 181 -->
 
 # Prévention des risques
 
@@ -8430,7 +8176,6 @@ La prévision d’ETPT hors plafond reste en 2016 à son niveau de 2015 de 63. C
 <!-- /sommaire -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Prévention des risques Programme n° 181 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -8463,7 +8208,6 @@ Elle intègre la lutte contre les pollutions générées par les installations i
 ### canalisations de transport de fluides dangereux, aux installations classées pour la protection de l’environnement, aux
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Prévention des risques Programme n° 181 265 -->
 
 explosifs, au transport de matières dangereuses, aux appareils à pression, aux canalisations de distribution de gaz et à l’utilisation domestique du gaz, mais également aux industries extractives ;
 
@@ -8494,7 +8238,6 @@ Dans le cadre de la réduction des risques technologiques, un enjeu majeur pour 
 Dans le domaine des risques chroniques et notamment dans le cadre de la pollution des sols, l’année 2016 sera marquée par la poursuite des actions initiées en 2013, notamment pour la mise en œuvre de l’action du plan national santé environnement visant à investiguer les sols des écoles en France, en particulier, la deuxième vague de diagnostic. L’action des DREAL au titre du programme 181 portera également sur la mise en œuvre des dispositions de la loi ALUR (article 173 sur la mise en place de secteurs d’information des sols) pour participer à l’action des préventions des risques de pollution des sols lors des opérations de réaménagement des friches. Cette action s’inscrit dans le cadre de la stratégie européenne de gestion des ressources (COM  (2011) 21) qui prône le découplage entre la croissance économique et la consommation de ressources naturelles. Pour ce qui concerne les ICPE élevages et les risques de pollutions diffuses, l’année 2016 sera marquée par la révision de certaines règles européennes qui concerneront les techniques mises en œuvre par les plus gros élevages intensifs de porcs et volailles. Par ailleurs, une adaptation des seuils pour les élevages de volailles de moindre importance permettra à ces derniers de bénéficier de mesures de simplification dans le traitement de leurs dossiers de demandes d’exploiter. Ce domaine inclut également une politique de réduction de la production de déchets et de développement de leur valorisation (réutilisation, recyclage, valorisation énergétique) qui est en cours de mise à jour à la suite des travaux du Conseil national des déchets et de la conférence environnementale 2013 pour partie consacrée au thème « économie circulaire et déchets », sujets qui trouvent maintenant un écho dans la loi de transition énergétique pour la croissance verte. La DGPR prépare par ailleurs la centralisation, en 2016, de l’instruction des « transferts transfrontaliers de déchets », actuellement de la compétence des DREAL, dans un pôle à compétence nationale afin de mieux lutter contre les trafics internationaux de déchets. Ce domaine concerne aussi la mise en œuvre de la réglementation des produits chimiques, avec un accent particulier sur la question des perturbateurs endocriniens (mise en œuvre de la stratégie nationale validée en 2014), des nanomatériaux et plus généralement de la mise en œuvre des réglementations « REACH » et « biocides », ainsi que celles relatives aux gaz fluorés qui s’inscrivent dans les négociations climatiques internationales et celles du Protocole de Montréal. Dans le domaine santé-environnement, les actions relevant du PNSE permettront, en s’appuyant sur les opérateurs du ministère (ANSES, INERIS…), d’améliorer les connaissances en termes d’évaluation des risques (air intérieur, pesticides, nanoparticules, pollution au chlordécone, ondes et champs électromagnétiques, programme de bio-surveillance, cohorte « Elfe » de suivi de 20 000 enfants…). L’élaboration des troisièmes plans régionaux santé environnement (PRSE), qui devront décliner de manière opérationnelle les actions du PNSE3 tout en veillant à prendre en compte les problématiques locales et à promouvoir des actions propres aux territoires, sera poursuivie. Dans les régions constituées par regroupement de régions, il est proposé que les Plans régionaux Santé Environnement soient élaborés en cohérence avec le nouveau découpage administratif.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Prévention des risques Programme n° 181 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ### La sûreté nucléaire et la radioprotection (action n° 09)
 
@@ -8519,7 +8262,6 @@ humaines et en développer la prévision ;
 - consolider la sécurité des ouvrages hydrauliques. Cette stratégie se décline à l’ensemble des risques naturels susceptibles de survenir sur le territoire : inondations, submersion marine, mouvements de terrain, avalanches, feux de forêt, séismes, éruptions volcaniques, cyclones et tempêtes. Un certain nombre d’évolutions importantes se sont produites ces dernières années, conduisant à un cadre national renouvelé pour ce qui concerne la gestion du risque d’inondation. La Commission mixte inondation (CMi), instance collégiale réunissant des représentants des collectivités territoriales, de la société civile et d’experts de la prévention, de membres désignés par le COPRNM, de membres désignés par le CNE et de représentants de l’État, a été installée en juillet 2011 pour assurer le pilotage national de la politique de gestion des risques d’inondations. Elle contribue à la définition des grandes orientations de la politique de gestion des risques d’inondations en France (la stratégie nationale de gestion du risque inondation -- SNGRI), à la mise en œuvre des différentes composantes de cette politique dans une démarche concertée, à la communication sur sa mise en œuvre, à son évaluation et à son suivi. Elle labellise les programmes d’action de prévention des inondations (PAPI) et les opérations d’endiguements « Plan Submersion Rapide (PSR) ». La mise en œuvre de la directive 2007/60/CE du Parlement Européen et du Conseil du 23 octobre 2007 relative à l'évaluation et la gestion des risques d'inondations, dite « directive inondation », a conduit à la mise en place de cycles de gestion de six ans, initiés par l’adoption d’une évaluation préliminaire des risques d’inondation (EPRI) par grands bassins hydrographiques, et d’une EPRI nationale, adoptées en 2011 et par l’identification de 122 territoires à risque important d’inondation (TRI), pour lesquels une cartographie des risques a été réalisée, permettant de mieux connaître la vulnérabilité du territoire afin de savoir quels sont les outils de gestion à privilégier. Issue d’une consultation nationale auprès du grand public, la stratégie nationale de gestion des risques d’inondation (SNGRI), arrêtée par les ministres de l’Écologie, de l’Intérieur, de l’Agriculture et du Logement le 7 octobre 2014, vise, par ailleurs, à assurer la cohérence des actions menées sur le territoire. Cette stratégie répond ainsi à une attente forte de tous les partenaires, notamment des collectivités territoriales, d’un cadre partagé orientant la politique nationale de gestion des risques d’inondation. En déclinaison de la SNGRI, un plan de gestion des risques d’inondation (PGRI) doit être élaboré, d’ici le 22 décembre 2015, pour chaque grand bassin hydrographique sous l’autorité du préfet coordonnateur de bassin en lien avec les parties prenantes. Ces plans de gestion ont fait l’objet d’une consultation du public du 19 décembre 2014 au 18 juin 2015. Ils doivent ensuite être déclinés, sur chaque TRI, par une stratégie locale qui définit plus précisément les objectifs et dispositions que se fixent les parties prenantes en matière de gestion des risques d’inondations sur leur territoire. Les programmes d’action de prévention des inondations (PAPI) et les opérations d’endiguements labellisées « Plan Submersion Rapide (PSR) », constituent le cadre de la déclinaison opérationnelle des choix stratégiques locaux de gestion du risque d’inondation. Ces projets, portés par les collectivités territoriales ou leurs groupements, sont labellisés par la commission mixte inondation (CMi) ou par les instances de bassin. La loi du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles attribue au bloc communal une compétence exclusive et obligatoire relative à la gestion des milieux aquatiques et la prévention des inondations (GEMAPI). La création et l’attribution de la compétence GEMAPI aux communes clarifient les responsabilités que les maires assument déjà partiellement en la matière et fournissent les outils juridiques et financiers nécessaires pour leur exercice. En application de cette loi, le décret n° 2015-526 du 12 mai 2015 réglemente les ouvrages construits ou aménagés en vue de prévenir les inondations, pour garantir leur efficacité et leur sûreté. Il organise le transfert de la compétence GEMAPI aux communes et groupements de collectivités. Par ailleurs, l’État a progressivement fortement modernisé et renforcé, depuis le début des années 2000, ses actions de vigilance et d’alerte, avec notamment la mise en place de la vigilance "crues" en juillet 2006 (www.vigicrues.gouv.fr). Le réseau de la prévision des crues et de l’hydrométrie (21 700 km surveillés, 450 agents) investit fortement pour moderniser les outils de surveillance et de prévision. L’effort de modernisation et de rationalisation porte également sur l’hydrométrie, avec notamment la refonte engagée de la base nationale des données de niveau d’eau et de débit des cours d'eau (la « Banque Hydro »). Il est essentiel que les habitants soient mieux informés sur les risques pour mieux anticiper et mieux réagir lorsque l’événement arrive. C’est l’objet même de l’information préventive des populations, inscrite dans la loi du 22 juillet 1987 puis dans le code de l’environnement à l’article L. 125-2. L’information préventive est fondée sur les documents d’information communaux sur les risques majeurs, sur l’affichage du risque avec par exemple les repères de crues, sur les outils de connaissance des risques affectant les habitations (information acquéreurs-locataires, géorisques.fr), sur la préparation face à une inondation avec les plans communaux de sauvegarde, les exercices préventifs, les kits de survie, sur la formation des enfants dans le cadre scolaire… Un Observatoire national des risques naturels (ONRN) a été mis en place par l’État en 2012, en partenariat avec la Caisse centrale de réassurance (CCR) et la Mission des sociétés d'assurances pour la connaissance et la prévention des risques naturels (MRN, association entre la FFSA et le GEMA), permettant un partage et une diffusion des données et d’indicateurs sur les risques naturels. Des Assises nationales des risques naturels (ANRN) ont été organisées en 2012 et 2013 et le seront par la suite en 2016, permettant de rassembler de nombreux acteurs de la prévention des risques naturels (élus, services techniques des collectivités et de l’État, représentants de la société civile, acteurs économiques, scientifiques). Ces événements doivent permettre de débattre collectivement des sujets les plus prégnants et transversaux (culture du risque, approche coûts/bénéfices, risques et aménagements du territoire, gouvernance...), de faire émerger des propositions concrètes pour résoudre certaines questions récurrentes et de chercher à aboutir à une vision partagée. Les Antilles sont les régions de France où l’aléa sismique est le plus fort. Compte tenu de la vulnérabilité générale actuelle du bâti, un séisme majeur tel que ceux qui se sont déjà produits il y a plus de 150 ans pourrait provoquer la mort de plusieurs milliers de personnes. Le plan séisme Antilles, créé en 2007, a pour objet de programmer des travaux de renforcement parasismique ou de reconstruction des bâtiments vulnérables et de préparer la population à faire face à un séisme important. Ce plan, d’un montant de 6 milliards d’euros pour le bâti public sur une durée de 30 ans, permettra de mettre à niveau les établissements d’enseignement, les établissements de gestion de crise, les établissements de santé, les bâtiments de l’État et les résidences de logements sociaux. La deuxième phase du plan, 2015-2020, prévoit près d’un milliard d’euros de travaux sur ces bâtiments publics.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Prévention des risques Programme n° 181 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 De par sa nature géologique, le territoire français est concerné par de nombreux risques naturels liés au sol. Ainsi, la mise en place d’une politique active, passant notamment par l’établissement des plans de prévention des risques, est nécessaire dans les différentes régions selon la nature des aléas présents. C’est le cas pour le risque d’effondrements de cavités souterraines où un plan national de prévention de ce risque est en place depuis 2013 ainsi que pour le risque de mouvements de terrain (glissements, chutes de blocs) où de grands déplacements dans les Alpes sont surveillés et des opérations d’expropriation de biens exposés sont menées. La problématique des dommages consécutifs au retrait et au gonflement des sols argileux est également suivie. D’autres risques, très spécifiques à certaines régions, font également l’objet d’une politique de prévention, comme les avalanches, les incendies de forêts, les séismes ou le volcanisme.
 
@@ -8554,7 +8296,6 @@ et l’Institut national de l’environnement industriel et des risques (INERIS)
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 269 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8585,7 +8326,6 @@ Cet indicateur permet de suivre les résultats d’une action prioritaire du pro
 Dans le cadre plus général de la surveillance des installations, des visites d’inspection seront menées avec les fréquences suivantes : - au moins une fois par an dans les établissements qui présentent le plus de risques pour les personnes, leur santé et l’environnement ; - au moins une fois tous les 3 ans dans les établissements qui présentent des enjeux importants en termes de protection des personnes, de leur santé et de l‘environnement, en incluant en particulier tous les établissements soumis à la directive IED relative aux émissions industrielles ; tous les autres établissements autorisés ou enregistrés auront été visités depuis moins de 7 ans ; - des inspections seront également organisées dans des sites non connus de l’inspection, ces sites étant susceptibles de générer des distorsions de concurrence par rapport aux sites qui mettent en œuvre les dispositions réglementaires. Ces contrôles se feront par redéploiement de moyens précédemment mobilisés sur les sites les plus inspectés mais qui ont fait preuve de leur capacité à respecter la réglementation ; - sur les installations soumises à déclaration, en plus des contrôles périodiques par des organismes agréés, et des contrôles réalisés suite à des plaintes, l'inspection organisera des opérations inopinées ciblées sur certains secteurs notamment dans le cadre des actions nationales ; des contrôles inopinés (notamment des rejets) seront réalisés ou diligentés par l’inspection sur 10 % des établissements industriels soumis à autorisation chaque année.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 La définition de l’indicateur a été revue à partir de 2007 pour tenir compte du retour d’expérience de 2005 (différenciation des élevages, prise en compte des suites d’inspection, du délai d’habilitation des nouveaux inspecteurs). Les différents types de contrôles réalisés par les inspecteurs des installations classées, tous justifiés mais avec des objectifs différents, représentent une quantité de travail variable. Pour le calcul de l'indicateur, une pondération est donc réalisée de la manière suivante : Pour les installations industrielles : – visite d'inspection approfondie : établissement Seveso AS = coefficient 3, autre établissement = coefficient 2 ; – visite d'inspection courante = coefficient 1 ; – visite d’inspection rapide = coefficient 0,5. Pour les élevages : – visite d’inspection approfondie = coefficient 1 ; – visite d’inspection courante = coefficient 0,5 ; – visite d’inspection rapide = coefficient 0,25.
 
@@ -8618,7 +8358,6 @@ Au-delà des principes exposés ci-dessus qui demeurent, des dispositions introd
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 271 -->
 
 Précisions méthodologiques
 
@@ -8654,7 +8393,6 @@ Outre les moyens d’actions déjà évoqués plus haut s’agissant des install
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 Précisions méthodologiques
 
@@ -8691,7 +8429,6 @@ Le sous-indicateur 3.1 traduit la capacité des services à mettre en œuvre le 
 Source des données : les préfectures saisissent les dates d’approbation des PPRN grâce au logiciel GASPAR, consultable depuis l’administration centrale. Une base de données mise à jour en permanence est accessible à tous en temps réel sur le site www.prim.net.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 273 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -8721,7 +8458,6 @@ Sous-indicateur n° 2 : fiabilité de la carte vigilance « crues ». Depuis 200
 Mode de calcul de l’indice de succès critique de la vigilance « crues » : - numérateur = nombre de tronçons publiés avec une couleur orange ou rouge pertinente (N1) ; - dénominateur = nombre total de tronçons publiés avec une couleur orange ou rouge, ou qui auraient dû être publiés avec de telles couleurs (N2 = N1+ N3 + N4, où N3 est le nombre de tronçons publiés avec une couleur orange ou rouge non pertinente, correspondant aux fausses alertes et N4 le nombre de tronçons qui auraient dû être publiés en orange ou en rouge, soit les non détections). Source des données : données publiées par les 19 services de prévision des crues et le SCHAPI.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -8743,7 +8479,6 @@ Ces inspections peuvent prendre différentes formes :
 - les inspections renforcées, sur des thèmes présentant des difficultés techniques particulières et normalement pilotées par des inspecteurs confirmés ;
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 275 -->
 
 - les inspections avec prélèvements et mesures, qui permettent d’assurer, sur les rejets, un contrôle par échantillonnage indépendant de l’exploitant ;
 - les inspections réactives, menées à la suite d’un incident ou d’un événement particulièrement significatif.
@@ -8791,7 +8526,6 @@ Pour assurer ses missions dans le domaine du contrôle de la sûreté nucléaire
 Ainsi, en complément des décisions individuelles prises par le Gouvernement (décret d’autorisation de création d’une installation nucléaire de base, etc.), l’ASN précise les modalités d’application des textes législatifs pris en matière de sûreté nucléaire ou de radioprotection, à l’exception de ceux ayant trait à la médecine du travail. L’ASN prend également des décisions réglementaires et individuelles dans le domaine des transports de substances radioactives (agréments de colis), dans le domaine des équipements sous pression nucléaire et dans le domaine du « nucléaire de proximité » (autorisation d’activité nucléaire et prescriptions).
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 L’indicateur de suivi des délais de signature des décisions de l’ASN recouvre tout le champ de son intervention en matière de décisions individuelles relevant de sa compétence exclusive.
 
@@ -8818,7 +8552,6 @@ L’ASN prévoit en 2015 de :
 - finaliser l’instruction des dossiers de réexamens de sûreté de diverses installations et de se positionner sur les conditions de leur éventuelle poursuite d’exploitation ;
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 277 -->
 
 - continuer à porter une attention particulière aux projets en cours de réalisation, par exemple ITER, et aux déclarations de modification des installations pour répondre aux prescriptions attachées au noyau dur (retour d’expérience de Fukushima) ;
 
@@ -8853,7 +8586,6 @@ Le taux de notoriété de l’ASN auprès du grand public évoluant notamment en
 Les actions de communication nationales et régionales de l’ASN devraient contribuer à maintenir ce taux de notoriété élevé ; l’objectif de l’ASN étant d’informer et rendre plus accessibles, compréhensibles et clairs les sujets techniques. À cet effet, l’ASN développe des actions d’information nombreuses et diverses. D’une manière générale, l’ASN s’efforce de développer la culture du risque en associant les citoyens. Elle déploie pour cela de nombreux moyens, notamment son centre d’information du public, à son siège à Montrouge. Par ailleurs, l’ASN développe et met en œuvre divers types d’actions :
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 - réalisation d’expositions pédagogiques itinérantes destinées à informer le grand public sur les risques liés aux rayonnements ionisants qui ont vocation à être déployées notamment dans les communes des zones PPI, les régions concernées par le risque radon, dans les établissements scolaires, les établissements médicaux, etc ;
 
@@ -8885,7 +8617,6 @@ Anticiper, c’est principalement faire réaliser par GEODERIS une cartographie 
 La prévention des risques repose sur la mise en sécurité des sites par l’État lorsque l’exploitant a disparu ou que la concession a fait l’objet d’une renonciation acceptée. Pour faciliter son intervention, l’État a demandé au bureau de la recherche géologique et minière de créer en son sein un département spécialisé : le département prévention et sécurité minière (DPSM) pour, d’une part, gérer pour le compte de l’État l’ensemble des installations de sécurité mises en place par les exploitants (principalement Charbonnage de France) et non reprises par les collectivités locales et, d’autre part, assurer les fonctions de maître d’ouvrage délégué pour la commande et le suivi des travaux de mise en sécurité.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention des risques Programme n° 181 279 -->
 
 La performance du DPSM dans le domaine de la gestion des installations de sécurité est mesurée par l’indicateur 5.1.
 
@@ -8914,7 +8645,6 @@ Modalités d’interprétation : mesure de la performance du DPSM en termes de p
 L’indicateur 5.1 est en œuvre depuis mai 2006 sur 36 installations. Il couvre désormais 57 installations. Les objectifs visés en 2006 (ne pas dépasser 40 indisponibilités supérieures à 2 heures) et en 2013 (ne pas dépasser 20 indisponibilités supérieures à 2 heures) ont jusqu’à présent été atteints. Il est proposé un objectif plus ambitieux à partir de 2016 en baissant le nombre maximal d’indisponibilités à 12 par an. Par rapport aux résultats des années précédentes, cet objectif de 12 par an est à considérer comme seuil maximal d’alerte vis-à-vis d’une dégradation des conditions de surveillance de ces installations (cet indicateur n’a pas vocation à tendre vers zéro, car les coûts induits se révéleraient disproportionnés).
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Prévention des risques Programme n° 181 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8945,7 +8675,6 @@ L’indicateur 5.1 est en œuvre depuis mai 2006 sur 36 installations. Il couvre
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention des risques Programme n° 181 281 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -8974,7 +8703,6 @@ L’indicateur 5.1 est en œuvre depuis mai 2006 sur 36 installations. Il couvre
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Prévention des risques Programme n° 181 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p282-t237 pages=282 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -9002,7 +8730,6 @@ L’indicateur 5.1 est en œuvre depuis mai 2006 sur 36 installations. Il couvre
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention des risques Programme n° 181 283 -->
 
 ### DÉPENSES FISCALES8
 
@@ -9035,7 +8762,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^9]: 9 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9090,7 +8816,6 @@ S’agissant des emplois sous plafond, la structure des emplois de l’ASN (392 
 - 11 % d’agents de catégorie C.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 285 -->
 
 L’essentiel des effectifs de l’ASN est constitué de fonctionnaires et de contractuels qui représentent près de 81 % de l’ensemble de ses personnels. Qu’ils soient techniques ou administratifs, de corps d’ingénieurs ou de corps de santé, leur présence, historiquement importante, est complétée par des agents d’autres origines.
 
@@ -9146,7 +8871,6 @@ Le schéma d’emplois se traduit, hors effet des mesures de transfert, par un s
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p286-t114 pages=286 -->
 |  |
@@ -9227,7 +8951,6 @@ L’ASN contribue, en lien avec les établissements concernés, à la gestion de
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 287 -->
 
 La rubrique « Autres variations des dépenses de personnel » concerne notamment le montant prévisionnel de fongibilité asymétrique prévu pour le remboursement des personnels mis à disposition (7,9 M€). Le mouvement de fongibilité asymétrique réalisé en gestion 2014 fait par ailleurs l’objet d’un débasage du socle d’exécution.
 
@@ -9269,7 +8992,6 @@ La contribution employeur au compte d’affectation spéciale « pensions » est
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires et celui relatif à la cotisation employeur au Fonds national d’aide au logement (FNAL) s’élèvent à environ 0,75 M€.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p288-t150 pages=288 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -9317,7 +9039,6 @@ Par ailleurs, l’ASN a également conclu avec les associations chargées de la 
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 289 -->
 
 <!-- tableau id=p289-t224 pages=289 -->
 - **Titre** : Génération CPER 2015-2020
@@ -9372,10 +9093,8 @@ Les montants inscrits au titre de la génération de CPER 2015-2020 sont présen
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 291 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -9411,7 +9130,6 @@ Totaux 184 729 105 90 204 291 61 094 520 91 424 951
 Les engagements non couverts par les crédits de paiement fin 2015 intègrent un solde d'engagement de l'ADEME antérieurs à 2006 de 4,247M€. À titre indicatif et provisoire, ils figurent dans les crédits de paiement 2016 sur engagements antérieurs à 2015.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -9441,7 +9159,6 @@ La présente action a pour finalité principale d’assurer la prévention des r
 La mise en œuvre de cette action mobilise la direction générale de la prévention des risques et les services déconcentrés : DREAL/DRIEE/DEAL, DD(CS)PP, DDT(M) et les préfectures. Les établissements publics sous tutelle ou cotutelle du MEDDE qui interviennent dans le cadre de cette action sont l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME), l’Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail (Anses), le Bureau de recherches géologiques et minières (BRGM), l’Institut français de recherche pour l’exploitation de la mer (IFREMER), l’Institut National de l'environnement industriel et des risques (INERIS), l’Institut de la radioprotection et de la sûreté nucléaire (IRSN), le Centre scientifique et technique du bâtiment (CSTB).
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 293 -->
 
 La mise en œuvre de cette action implique également le Laboratoire national d’essais (LNE) ainsi que des associations loi 1901 comme le Centre d’information et de documentation sur le bruit (CIDB), le Centre de documentation de recherche et d’expérimentations (CEDRE), l’Institut français des formateurs risques majeurs et protection de l’environnement (IFFORME), ARMINES et les associations agréées de surveillance de la qualité de l’air (AASQA). Elle repose également sur la contribution de contractants comme l’Association française de normalisation (AFNOR), l’Assemblée des chambres françaises de commerce et d’industrie (ACFCI).
 
@@ -9488,7 +9205,6 @@ La mise en œuvre de cette action implique également le Laboratoire national d�
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Amélioration de la qualité de l’environnement sonore – prévention des risques liés aux agents physiques (ondes électromagnétiques, pollution lumineuse (2,2 M€ en AE et CP) – soutien de l’action d’expertise, de proposition et de communication du CNB, instance de conseil et de concertation placée auprès du MEDDE (30 000 € en AE et CP) ;
 
@@ -9529,7 +9245,6 @@ Le budget global de l’animation et du suivi de l’inspection des installation
 Prévention des risques technologiques et des pollutions (1,28 M€ en AE et CP) Le budget global de la prévention des risques technologiques et des pollutions représente 1 280 000 € en AE et CP, décomposé comme suit. L’encadrement européen et l’entrée en vigueur en janvier 2014 des premières obligations découlant de la directive sur les émissions industrielles, qui encadre les sujets risques chroniques des installations industrielles, rendent plus que jamais nécessaires les actions de reporting sur la surveillance de l’environnement, et notamment 220 K€ pour le logiciel de gestion électronique du registre des émissions polluantes (GEREP), obligation au titre du règlement européen E-PRTR. Le développement des systèmes d’information réglementaire sur les pollutions de sol (BASOL, base de données des secteurs d’information sur les sols prévus par la loi « Accès au logement et urbanisme rénové ») mobilisera un montant de 300 k€. Il s’agira également de permettre l’intervention d’organismes spécialisés, tels que le CSTB dans le cadre d’opérations de mise en sécurité d’installations classées à responsables défaillants lorsque celles-ci ont provoqué des pollutions de sol au-delà du périmètre de leur site.
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 295 -->
 
 Les attentes sociétales sur les sujets de pollution des sols et l’évolution des préoccupations environnementales nécessitent souvent des études régionales sur la pollution des sols ou sur les eaux souterraines pour conforter la position de l’État sur le sujet. L’accompagnement des initiatives locales sur la présentation d’informations relatives à la pollution des sols, dans un contexte où l’ensemble des informations à disposition de l’État en la matière sera rassemblé et mis à disposition du public via une plate-forme unique, pourra également nécessiter des financements locaux. À ce titre, il est prévu de déléguer 760 K€ aux régions en 2016.
 
@@ -9562,7 +9277,6 @@ Surveillance de marché des produits à risque Le ministère est en charge de la
 Haut Comité pour la Transparence et l’Information sur la Sécurité Nucléaire (HCTISN) Le fonctionnement de ce comité prévu par l’article L. 125-34 du code de l’environnement nécessite 150 000 € en AE et CP.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Équipements sous pression, gaz et canalisations Le budget dédié à la mise en sécurité des équipements industriels représente environ 70 000 € en AE et 250 000 € en CP. Il recouvre :
 
@@ -9601,7 +9315,6 @@ De manière plus spécifique, l'action vise aussi à réduire les risques sanita
 #### Prévention recyclage déchets (0,45 M€ en AE et CP)
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 297 -->
 
 Les principaux enjeux dans ce domaine s’inscrivent désormais dans le cadre plus général de la politique d’économie circulaire mise en avant par la Conférence environnementale de septembre 2013. Un «plan déchets 2025» est actuellement en cours de finalisation, et confirmera les priorités dressées par la loi de transition énergétique pour une croissance verte : prévention de la production de déchets des ménages et des entreprises, augmentation du recyclage et de la valorisation organique, réduction de moitié à l’horizon 2025 des quantités orientées vers le stockage. Les priorités de contrôle, dans la continuité des instructions ministérielles, sont à conduire sur les établissements de traitement des déchets, en mettant un accent particulier –conformément au Programme Stratégique de l’Inspection- sur la lutte contre les sites et filières illégaux de gestion des déchets, conformément à la circulaire conjointe de la direction générale de la gendarmerie nationale, de la direction générale de la police nationale et le ministère de l’outre-mer.
 
@@ -9633,7 +9346,6 @@ Le BRGM intervient également dans différents domaines «santé environnement»
 Catégorie Autorisations Crédits
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p298-t114 pages=298 -->
 |  | d’engagement | de paiement |
@@ -9680,7 +9392,6 @@ La loi du 30 juillet 2003 prévoit la mise en œuvre (sur le site industriel au-
 * Plan National Santé Environnement 3 (PNSE 3) : 0,5 M€ Le troisième PNSE a été adopté en novembre 2014 pour la période 2015-2019. Ce troisième PNSE devra être doté d’un budget, en particulier sur la question des risques émergents pour lesquels il faut améliorer les connaissances et la gestion (air intérieur, nanoparticules, ondes et champs électromagnétiques). Il faut également poursuivre les programmes sur la connaissance de l’exposition de la population aux facteurs de risques environnementaux (programme de bio-surveillance, et cohorte Elfe...). Il s’agira de poursuivre le financement des actions prévues par la feuille de route pour la transition écologique qui fait suite à la conférence environnementale de 2014. *  Perturbateurs endocriniens : 0,5 M€ Mise en œuvre de la stratégie « perturbateurs endocriniens » et notamment de son volet « recherche ». Il s’agit d’animer la communauté scientifique sur le thème des perturbateurs endocriniens pour favoriser les échanges interdisciplinaires et soutenir des appels à projets thématiques et les échanges orientés vers la recherche appliquée. D’autre part, il s’agit de soutenir une plate-forme associant public et privé pour la pré-validation de méthodes de tests des substances chimiques. * Air intérieur : 0,75 M€ Programme d’actions de l’Observatoire de la Qualité de l’Air Intérieur (OQAI) et à l’appui technique du Centre Scientifique et Technique du Bâtiment (CSTB) dans le cadre de la surveillance obligatoire de la qualité de l’air intérieur dans les ERP, du plan « qualité de l’air intérieur, de la poursuite du PNSE 3.
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 299 -->
 
 <!-- tableau id=p299-t250 pages=299 -->
 - **Titre** : TRANSFERT AUX COLLECTIVITES TERRITORIALES
@@ -9718,7 +9429,6 @@ Des subventions aux organismes tels que l’OCDE, l’IMPEL (Implementation and 
 Sur le budget 2016 des risques chroniques, 90 000 € seront également consacrés à l’action en matière de prévention des risques pour la pollution des sols, qui constitue un fort enjeu de société. Les associations de protection de l’environnement ou les associations de parties prenantes de ces sujets (milieu de l’éducation pour l’opération de diagnostic des sols dans les écoles à proximité d’anciens sites industriels) sont des partenaires obligés, sauf à se heurter à l’incompréhension des parties prenantes et à un risque de contentieux par la suite.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Une subvention de 150 000 € en AE et CP devrait être allouée au Centre interprofessionnel technique d’études de la pollution atmosphérique (CITEPA), pour contribuer au rapportage au titre de la gestion électronique du registre des émissions polluantes (GEREP).
 
@@ -9752,7 +9462,6 @@ La présente action a pour finalité principale d’assurer qu’un haut niveau 
 Elle prend en compte les points de vue des “parties prenantes” (citoyens, exploitants) :
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 301 -->
 
 - en offrant à chacun la possibilité de se faire une opinion sur les risques nucléaires et radiologiques et de participer aux processus de décision ;
 
@@ -9787,7 +9496,6 @@ L’ASN s’est dotée d’un 3ème plan stratégique pluriannuel, « Relever le
 - axe 5 : susciter et nourrir des échanges et des débats autour de la sûreté nucléaire et de la radioprotection. Ce plan précise et organise les orientations fixées à l’ASN par son président. Par ailleurs, grâce à son nouveau statut, l’ASN dispose au plan international d’une légitimité renforcée pour développer des échanges bilatéraux avec ses homologues et pour intervenir dans le cadre multilatéral. Sa taille, ses responsabilités et sa compétence lui permettent de prendre des initiatives en faveur de l’harmonisation des pratiques internationales en matière de sûreté nucléaire et de radioprotection.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Au plan fiscal, le code de l’environnement prévoit dans son article L. 592-14 que le président de l’ASN est chargé de l’ordonnancement et de la liquidation de la taxe sur les installations nucléaires de base (INB) et des taxes additionnelles sur les déchets radioactifs.
 
@@ -9829,7 +9537,6 @@ La prévision de recettes est de 500 000 € et concerne:
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 303 -->
 
 Les effectifs de l’ASN qui sont directement budgétés sur le programme 181 sont détaillés dans la partie Dépenses de personnel.
 
@@ -9867,7 +9574,6 @@ Cette politique d’optimisation concerne tous les postes du fonctionnement et t
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### Information du public
 
@@ -9898,7 +9604,6 @@ En 2015, l’ASN a renforcé son interaction avec le public, notamment par :
 Par ailleurs, l’ASN considère que son indépendance a comme corollaire sa capacité à rendre compte. Elle développe des relations suivies avec les élus nationaux et locaux. Elle est régulièrement auditionnée par les commissions parlementaires de l’Assemblée nationale et du Sénat. Elle est attentive aux demandes d’information de l’ensemble des parlementaires. L’ASN remplit une mission d’information du public et des médias en cas de situation d’urgence. Le code de l’environnement prévoit en effet dans son article L. 592-32 que l’ASN est associée à la gestion des situations d’urgence radiologique résultant d’événements de nature à porter atteinte à la santé des personnes et à l’environnement par exposition aux rayonnements ionisants et survenant en France ou susceptibles d’affecter le territoire français.
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 305 -->
 
 Les crédits de communication s'élèvent à 1 800 000 € en AE et CP. Ils permettront l'organisation de manifestations impliquant les parties prenantes (élus, professionnels, associations, administrations…), conférences de presse, la conception, l’impression et la diffusion des différentes publications de l’ASN, la constitution d'une nouvelle vague du baromètre d'opinion et d'image de l'ASN, le fonctionnement du centre de documentation et d'information du public, la mise en place des actions de formation à la communication des agents de l’ASN.
 
@@ -9931,7 +9636,6 @@ Les crédits de fonctionnement des divisions territoriales de l’ASN qui corres
 Ils permettent aux 11 divisions territoriales de l’ASN, hébergées dans les locaux des directions régionales de l’aménagement et du logement (DREAL) et de la direction régionale et interdépartementale de l’environnement et de l’énergie (DRIEE) d’Ile-de-France, de disposer de moyens propres pour exercer leurs missions.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 La gestion de ces moyens est fixée par une convention nationale entre la direction générale de la prévention et des risques, l’ASN et les 11 DREAL et DRIEE concernées. Elle fixe le mode de gestion des crédits concernés, le dialogue de gestion qui préside à leur répartition et le périmètre des dépenses prises en charge, qui s’établit pour 2016 à 1 500 000 € en AE et CP.
 
@@ -9960,7 +9664,6 @@ Ces prestations sont assurées dans le cadre d’une convention de prestation de
 Depuis la LFI 2012, l’ASN bénéficie d’une mesure exceptionnelle de recrutement de personnels mis à disposition par l’IRSN. La dépense afférente à ce contingent, initialement fixé à 22 mais dont l’effectif a été ramené depuis lors (cf. les dépenses de personnel ci-dessus) à 13 personnels MAD, est financée sur les crédits hors titre 2 du programme 181. Elle permet de compléter la prise en charge financière afférente au remboursement des personnels mis à disposition dont l’essentiel est assuré à partir des crédits inscrits sur le titre 2 par des mouvements de fongibilité asymétrique technique du titre 2 vers le hors titre 2 du programme 181.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 307 -->
 
 La dépense assurée hors fongibilité s’établit pour 2016 à 902 984 € en AE et en CP.
 
@@ -10003,7 +9706,6 @@ Pour 2016, les crédits prévus pour le fonctionnement des CLI au titre de l’e
 De plus, ce poste de dépense prend en compte les dépenses que l’ASN consacre, en application du titre 1 er du décret n° 2006-21 du 6 janvier 2006 à l’organisation de l’action sociale au profit de ses agents. Celle-ci vise à améliorer les conditions de vie de ses agents et notamment, les conditions de restauration au travail. Cette action a été rendue indispensable à la suite du déménagement du siège de l’ASN à Montrouge, soit sur un site situé hors du ressort de l’action sociale des ministères économique et financier.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Dans ce nouveau contexte, l’ASN a, par une décision du 19 mars 2013, confié dans le cadre d’une convention d’une durée d’un an, reconductible pour deux années supplémentaires, à « l’association des utilisateurs du restaurant inter entreprise Le Palatis » (AURIEP), la gestion des prestations de restauration collective de ses agents.
 
@@ -10047,7 +9749,6 @@ Outre les engagements internationaux et communautaires qu’elle décline, notam
 La mise en œuvre de l’action mobilise la direction générale de la prévention des risques (DGPR) du MEDDE, au niveau régional les DREAL/DEAL, et les DDT(M) au niveau départemental.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 309 -->
 
 Les établissements publics sous tutelle ou cotutelle du MEDDE comme l’IRSTEA, le BRGM, l’INERIS, l’ONF, l’IFSTTAR et Météo France interviennent également dans la mise en œuvre de la politique ainsi que des contractants tels que l’AFPCN, l’AFPS, l’ANENA, les Eco-Maires, la FNAU.
 
@@ -10070,7 +9771,6 @@ La mise en œuvre effective de la politique de prévention des risques repose su
 Prévision de recettes fonds de concours et attribution de produit relative à cette action Pour cette action, la prévision de recette pour 2016 est de 600 000 € en AE et 1 050 000 € en CP. Elle concerne :
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - le fonds de concours PLGN : 23-1-2-824 – Participations aux études, acquisitions et travaux relatifs à la protection de la nature et de l'environnement, à la prévention et à la lutte contre les pollutions (AE préalables) avec une prévision de rattachements de 450 000 € en CP. Un grand nombre d’opérations de travaux sur les levées et le lit de la Loire programmées au Plan Loire III 2007-2013 se terminant en 2015, la prévision pour 2016 n’est que d’environ 450 000 euros en CP. Elle correspond aux CP nécessaires à l’achèvement des opérations programmées en 2014 et 2015 dans le cadre de la fin de l’actuel Plan Loire. À l’avenir, dans le cadre du Plan Loire IV 2014-2020, les opérations de travaux sur les levées et le lit de la Loire seront financées principalement par le FPRNM (selon des taux de 60 % à 80 %) et par des concours financiers provenant des collectivités territoriales (selon des taux de 20 % à 40 %). Le CPIER Loire 2014-2020 n’est pas signé, et nous ne disposons pas à l’heure actuelle d’une prévision concernant les opérations qui pourraient être programmées à partir de 2016. C’est pourquoi aucun rattachement d’AE n’est aujourd’hui prévu.
 
@@ -10108,7 +9808,6 @@ Prévision de recettes fonds de concours et attribution de produit relative à c
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 311 -->
 
 ### RISQUES NATURELS
 
@@ -10160,7 +9859,6 @@ Connaissance et surveillance sur les risques naturels - Subventions opérateurs 
 [^400]: 400 000 400 000
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p312-t114 pages=312 -->
 |  |  |  |
@@ -10197,7 +9895,6 @@ Outil de suivi PAPI/PSR : Les crédits prévus (200 000 € en AE et CP) sont de
 AE 2016 CP 2016
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 313 -->
 
 <!-- tableau id=p313-t114 pages=313 -->
 |  |  |  |
@@ -10241,7 +9938,6 @@ Prévision des phénomènes – subvention Météo-France : la convention-cadre 
 Modernisation réseau mesures prévision des inondations (hydrométrie) : Ces crédits (2 000 000 € en AE et CP) concernent en grande majorité les équipements et moyens techniques des 19 services de prévision des crues et des unités d’hydrométrie du territoire national (1,8 M€) ainsi que le développement logiciels du SCHAPI (0,2 M€). Les dépenses sont essentiellement consacrées à la mise à niveau ou au remplacement des matériels de mesures vétustes ou détruits lors de crues sur le réseau hydrographique, au remplacement de véhicules ou équipements spéciaux répondant aux normes de sécurité pour effectuer les jaugeages, au développement de modèles de prévisions calés sur les caractéristiques propres des cours d’eau et à leur maintenance pour assurer la vigilance/alerte au quotidien. Elles permettent également de contribuer à la réalisation des travaux de réfection des seuils de mesure hydrométrique pour garantir la continuité écologique (externalité positive pour la politique de la biodiversité).
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Équipements pour la surveillance des niveaux marins (volet submersion marine) : Les crédits prévus (400 000 € en AE et CP) servent aux investissements pour améliorer la connaissance et la surveillance du littoral dans le cadre du PSR. Ces équipements (holographes ou autres dispositifs) complètent le dispositif existant et renforcent le système de surveillance utile en cas de crise et pour une connaissance plus fine des phénomènes.
 
@@ -10282,7 +9978,6 @@ Sécurité des ouvrages hydrauliques :les dépenses prévues (300 000 € en AE 
 Travaux urgents de prévention/protection des risques naturels : Cette enveloppe est programmée (1 000 000 € en AE et CP) pour financer les travaux de prévention ou de protection urgents contre les risques naturels des collectivités territoriales qui ne peuvent bénéficier du FPRNM. Les crédits sont principalement utilisés pour des travaux de restauration des ouvrages de protection (confortement, reprise de digues, enrochements…), de remise en état des lieux (déblaiement, restauration du lit des cours d’eau…), de sécurisation liée à des mouvements de terrain.
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 315 -->
 
 <!-- tableau id=p315-t136 pages=315 -->
 - **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITÉS
@@ -10316,7 +10011,6 @@ Programmes d’action de prévention des inondations (PAPI) : La participation g
 Mission d’appui aux collectivités territoriales (compétence GEMAPI) : Les crédits prévus (1 200 000 € en AE et CP) sont consacrés à des missions d’appui aux collectivités pour réaliser les études hydrauliques et les diagnostics de digues en cofinancement avec les collectivités territoriales concernées, dans le cadre de l’application de la loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles créant la compétence gestion des milieux aquatiques et prévention des inondations (articles 55 à 58), Ces études et diagnostics ont commencé en 2015 et se poursuivent en 2016. Une trentaine d’études sont prévues sur la base d’un coût unitaire de 50 000 € en moyenne.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p316-t136 pages=316 -->
 - **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITÉS
@@ -10357,7 +10051,6 @@ Développement de l’alerte aux tsunamis :conformément à un accord passé ent
 Le détail des prévisions du FPRNM est décrit dans l’annexe « jaune » relative au fonds de prévention des risques naturels majeurs.
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 317 -->
 
 ACTION N° 11 13,5 %
 
@@ -10381,7 +10074,6 @@ Le territoire français a été couvert par environ 5 000 concessions minières,
 Les travaux de mise en sécurité par l’État concernent notamment les concessions dites « orphelines ». Il s’agit de concessions pour lesquelles l’exploitant a disparu sans que les mesures de sécurisation des ouvrages, qui lui incombent, n’aient été réalisées. Ces mesures peuvent porter aussi sur la sécurité ou la stabilité des digues, des verses ou des terrils, sur la dépollution des carreaux, la maîtrise des émissions de gaz toxiques ou explosibles. L’État prend également en charge, par la procédure de travaux d’office, les mesures imposées aux exploitants défaillants. En matière d’indemnisation des sinistres miniers, l’État est garant de la réparation des dommages en cas de défaillance du responsable. En outre, les sociétés minières pouvaient légalement introduire jusqu’en 1994, dans les actes de vente de leurs biens, une clause les exonérant de leur responsabilité en cas de dommages. Depuis la loi « après-mine » de 1999, l’État indemnise le propriétaire d’un bien qui était grevé par cette clause en cas de sinistre, à condition qu’il soit une collectivité locale ou une personne physique non professionnelle. En cas de risques élevés pour la sécurité publique, les biens exposés aux risques peuvent être expropriés lorsque les moyens de sauvegarde et de protection des populations s’avèrent plus coûteux que l’expropriation.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### Organisation et mise en place
 
@@ -10426,7 +10118,6 @@ L’État s’est donné comme objectif d’établir un « état des lieux » sy
 Sur les zones à aléas, selon l’évaluation des enjeux c'est-à-dire de la présence d’infrastructures ou personnes susceptibles d’être soumis à ces aléas, il peut être proposé aux préfets de prescrire un plan de prévention des risques miniers (PPRM). Lorsque des mesures techniques de mise en sécurité ne seront pas raisonnablement envisageables ou suffisantes, un PPRM peut prescrire des mesures d’urbanisme sur les zones d’aléas. Il est prévu de financer sur les crédits du programme 181 les frais d’études, de cartographie et de reproduction nécessaires à l’élaboration des PPRM. Il y a actuellement une vingtaine de PPRM prescrits non approuvés. D’autres pourraient aussi être prescrits à l’avenir, notamment dans la région Nord-Pas-de-Calais. Le coût de réalisation d’un PPRM étant évalué à 30 000 € et la réalisation de 6 PPRM par an étant un objectif raisonnable, la dépense annuelle prévisible est de 180 000 €.
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 319 -->
 
 <!-- tableau id=p319-t136 pages=319 -->
 - **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
@@ -10475,7 +10166,6 @@ Ces évolutions se traduisent par une lente décroissance des effectifs sur la p
 - des transferts, comme des interventions et tâches nouvelles esquissées ci-dessus ;
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - du besoin d’assurer, avec le renouvellement des effectifs, un certain recouvrement (périodes de formation, de compagnonnage, etc.) ; il est indispensable dans ce cadre que le savoir-faire des anciens agents de CdF puisse être transféré à des agents du BRGM.
 
@@ -10525,7 +10215,6 @@ Il est néanmoins difficile de prévoir l’évolution dans les années à venir
 Sans limite de durée, l’exploitant reste civilement responsable des dommages causés par son activité. Si l’exploitant est défaillant ou a disparu, l’État est garant de la réparation de ces dommages (article 75-1 du code minier ancien, L155-3 du nouveau code minier). En cas de « clause minière » validée dans un contrat de vente d’un bâtiment par l’exploitant, antérieurement à la loi du 15 juillet 1994, l’État doit également indemniser les dommages matériels qui ont pour cause un sinistre minier (article 75-1 du code minier ancien, L155-5 du nouveau code minier).
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Prévention des risques Programme n° 181 321 -->
 
 Par ailleurs, l’art L.421-17 du code des assurances prévoit l’indemnisation, depuis le 1 erseptembre 1998, des victimes des dommages résultant d’une activité minière sur une habitation principale par le fonds de garantie assurances obligatoires de dommages (FGAO).
 
@@ -10564,7 +10253,6 @@ Enfin, des travaux devront être poursuivis concernant :
 Pour ces travaux de mise en sécurité, 7 M€ sont nécessaires et ont été planifiés sur la période.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2016 -->
 
 ## OPÉRATEURS
 
@@ -10613,7 +10301,6 @@ Les subventions pour charges de service public sont destinées à 6 opérateurs 
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Prévention des risques Programme n° 181 323 -->
 
 (1)  La réalisation 2014 reprend la présentation du RAP 2014. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La LFI 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
@@ -10636,7 +10323,6 @@ Les subventions pour charges de service public sont destinées à 6 opérateurs 
 Rappel du schéma d’emplois 2016 en ETP (10) -30
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2016 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -10682,7 +10368,6 @@ En 2016, l’ADEME apporte sa contribution au redressement des comptes publics v
 (1) Compte financier 2014
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Prévention des risques Programme n° 181 325 -->
 
 Les objectifs de l’ADEME sont détaillés dans un contrat d’objectifs (COB), prolongé jusqu’en 2015, année de promulgation de la loi relative à la transition énergétique pour la croissance verte (LTECV) fixant le cadre d’action de l’ADEME. Les travaux de préparation du nouveau contrat d’objectif ont démarré au premier semestre 2015, pour viser une signature début 2016. Pour mettre en œuvre ce contrat d’objectifs, l’ADEME structure ses projets et actions en « programmes budgétaires » regroupant les moyens financiers au service des grandes politiques nationales portées par le Gouvernement. Les montants alloués en 2016 n’étant pas encore fixés, seuls les chiffres 2015 sont présentés. Six programmes budgétaires concentrent près de 85 % du budget incitatif en AE de l’agence financé par l’État :
 
@@ -10697,7 +10382,6 @@ Les objectifs de l’ADEME sont détaillés dans un contrat d’objectifs (COB),
 - Programme « Sites pollués et friches urbaines » (24 M€ en 2015) : depuis de nombreuses années, l’ADEME est chargée, pour le compte de l’État, d’assurer la maîtrise d’ouvrage des travaux de mise en sécurité des sites pollués lorsque le responsable est reconnu économiquement défaillant. Elle gère à ce titre environ 170 arrêtés préfectoraux de travaux d’office par an. Par ailleurs, depuis 2009, l’Agence a également engagé un programme de soutien à la reconversion de friches urbaines polluées. 135 projets ont été aidés sur la période 2009-2014 ;
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2016 -->
 
 - Programme « Communication » (14 M€ en 2015) : la communication vers le grand public et les professionnels reste un enjeu majeur pour faire évoluer les comportements et les choix vertueux et accélérer la mutation environnementale de l’ensemble de la société française. Par ailleurs, l’ADEME déploie un programme de colloques professionnels à destination des décideurs, conjugué à des journées et des éditions techniques et scientifiques pour diffuser les connaissances et les bonnes pratiques.
 
@@ -10749,7 +10433,6 @@ Le compte de résultat de l’ADEME (compte financier 2014 et budget prévisionn
 - des produits calculés (dont des reprises sur provisions pour charges) dans les ressources propres, de 292,8 M€ en 2014 et 394,7 M€ en 2015.
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Prévention des risques Programme n° 181 327 -->
 
 ### DÉPENSES 2015 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -10791,7 +10474,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2016 -->
 
 ### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2014 (PIA II)
 
@@ -10837,7 +10519,6 @@ Les 2 programmes Investissements d’Avenir, qui ont été confiés en 2010 et 2
 En 2016, aucune subvention du programme 181 n’est programmée pour l’ANDRA. La présentation générale de l’établissement se trouve dans le programme chef de file P174 « Énergie, climat et après-mines ».
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Prévention des risques Programme n° 181 329 -->
 
 <!-- tableau id=p329-t141 pages=329 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -10877,7 +10558,6 @@ Acteur-clé du volet santé dans le cadre de l’élaboration du troisième plan
 Dans le cadre de la poursuite de ses activités d’expertise et d’appui aux pouvoirs publics, il est proposé d’allouer au BRGM en 2016 une subvention pour charges de service public dans les domaines de la prévention de la pollution des sols (1,28 M€), de la santé environnement (140 K€), des risques naturels (1,18 M€) et de la surveillance des anciens sites miniers, dont la mission est confiée à son département de prévention et de sécurité minière (DPSM) pour un montant de 25,9 M€, soit 28,5 M€ au total. Deux transferts sont également programmés pour 2016 sur le programme 181 : un transfert de 3,6 M€ au titre de la prévention des pollutions (diagnostic des sols des établissements scolaires situés à proximité d’anciens sites industriels) ainsi qu’un transfert de 7 M€ au titre des travaux de mise en sécurité dans les mines.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2016 -->
 
 Le programme 181 ne contribue que pour partie au financement du BRGM. La présentation générale de l’établissement ainsi qu’un état détaillé du financement État sont présentés dans le volet opérateur du programme 172 « Recherches scientifiques et technologiques pluridisciplinaires »  (programme chef de file).
 
@@ -10921,7 +10601,6 @@ Le GIP GEODERIS est un groupement d'intérêt public régi par la convention con
 - recueil et gestion de l’information sur les sites miniers (base de données des titres et des sites miniers (BDTSM) avec les résultats des diverses identifications des risques miniers (IRM) ainsi que ceux des études d’aléas et de risques ;
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Prévention des risques Programme n° 181 331 -->
 
 - appui à la DGPR et aux DREAL/DEAL/DRIEE pour l’élaboration des PPRM et pour porter à connaissance des cartes d’aléas, ainsi que pour l’expertise en cas d’incidents ou de dégâts, pour l’examen des déclarations d’arrêt définitif de travaux (DADT) et des dossiers de renonciation ou pour la définition des travaux de mise en sécurité ;
 
@@ -10980,7 +10659,6 @@ Le GIP GEODERIS est un groupement d'intérêt public régi par la convention con
 Les chiffres des tableaux précédents constituent les budgets votés par le CA de GEODERIS, qui sont inscrits hors taxes, ce qui explique la différence avec les subventions versées par le P181 et inscrites comme subventions de l’État dans le compte de résultat de l’établissement.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2016 -->
 
 <!-- tableau id=p332-t138 pages=332 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -11040,7 +10718,6 @@ Les modalités de pilotage de l'INERIS se fondent sur :
 - des réunions de programmation, de suivi et d’évaluation des activités d’appui technique (comités de pilotage), d’une part, et de recherche (comité de la recherche), d’autre part ;
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Prévention des risques Programme n° 181 333 -->
 
 - une évaluation de la stratégie scientifique, des programmes de recherche et des équipes par un conseil scientifique assisté de trois commissions scientifiques spécialisées par secteurs d’activité. On notera également dans ce domaine la récente évaluation de l’établissement par le HCERES ;
 
@@ -11077,7 +10754,6 @@ L’accompagnement de l’innovation technologique (nanomatériaux, nouvelles te
 - « substances et produits chimiques » :
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2016 -->
 
 - appui scientifique et technique à la détection et à la gestion des risques émergents (perturbateurs endocriniens, radiofréquences, nanotechnologies…) ; appui à la reconnaissance de méthodes sur ces risques émergents, et de méthodes alternatives en expérimentation animale ;
 
@@ -11125,7 +10801,6 @@ Le contrat d’objectifs 2011-2015 de l’INERIS décline l’activité de reche
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Prévention des risques Programme n° 181 335 -->
 
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
@@ -11165,7 +10840,6 @@ Le contrat d’objectifs 2011-2015 de l’INERIS décline l’activité de reche
 La différence des montants relatifs aux financements de l’État dans le compte de résultat et dans le tableau de financement de l’État s’expliquepar la prise en compte, dans le budget initial de l’INERIS, d’un prélèvement de 6 M€ sur le fonds de roulement de l’établissement et de la correction du taux de mise en réserve des subventions pour charges de service public prévues.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2016 -->
 
 ### DÉPENSES 2015 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -11218,7 +10892,6 @@ En 2016, aucune subvention du programme 181 n’est programmée pour l’INVS. L
 ** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (204 Prévention, sécurité sanitaire et offre de soins).
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2016 OPÉRATEURS Prévention des risques Programme n° 181 337 -->
 
 ### Météo-France
 
@@ -11258,7 +10931,6 @@ La subvention pour charges de service public attribuée pour l'exercice 2016à l
 ** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (149 Forêt).
 
 <!-- p. 339 -->
-<!-- entete-page: PROGRAMME 174 -->
 
 # Énergie, climat et après-mines
 
@@ -11277,7 +10949,6 @@ La subvention pour charges de service public attribuée pour l'exercice 2016à l
 <!-- /sommaire -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Énergie, climat et après-mines Programme n° 174 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -11296,7 +10967,6 @@ Conformément à la loi relative à la transition énergétique pour la croissan
 Parallèlement, le système d’information et de surveillance de la qualité de l’air poursuivra sa transformation en permettant une plus grande efficacité dans l’établissement des rapportages ainsi que dans l’information du public (développement de l’inventaire national spatialisé et des outils de mise à disposition d’informations ; conventions de partenariats notamment pour le réseau de surveillance aérobiologique, etc.). 3 – En matière de lutte contre l’effet de serre, les actions seront centrées sur l’atteinte des objectifs définis par la loi sur la transition énergétique pour la croissance verte. Les objectifs et la mise en œuvre de la loi seront notamment déclinés dans la première stratégie nationale bas-carbone, la future stratégie nationale de mobilisation de la biomasse et la programmation pluriannuelle de l’énergie (PPE). Les travaux de rapportage liés aux obligations communautaires et internationales de la France (CCNUCC, Protocole de Kyoto, Commission européenne) ainsi que les études d’évaluation des politiques de lutte contre le changement climatique se poursuivront également pour appuyer et consolider la position française dans le cadre des négociations internationales et pour la mise en œuvre du cadre énergie climat 2030 au niveau européen.
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Énergie, climat et après-mines Programme n° 174 341 -->
 
 4 - L’arrêt de l’exploitation minière a été décidé à la fin du siècle dernier par les pouvoirs publics en raison des lourdes pertes d'exploitation subies depuis plusieurs années par le groupe Charbonnages de France et les Mines de potasse d’Alsace. Le dispositif d’accompagnement des fermetures de mines est centré, pour ce programme, sur la gestion des garanties sociales et la reconversion économique des bassins miniers. Pour assurer la pérennité des garanties sociales et des dispositifs sociaux protecteurs des mineurs et de leurs familles assurés auparavant, et de longue date, par les exploitants miniers, l’État a décidé de créer par la loi n° 2004-105 du 3 février 2004 un établissement public administratif dédié : l’Agence nationale pour la garantie des droits des mineurs (ANGDM). L’ANGDM a ainsi pour mission de garantir au nom de l’État, en cas de cessation définitive d’activité d’une entreprise minière ou ardoisière, l’application des droits sociaux des anciens agents de ces entreprises et d’assumer les obligations de l’employeur en lieu et place des entreprises minières et ardoisières ayant définitivement cessé leur activité. En outre, elle peut également gérer les mêmes prestations sociales pour le compte d’entreprises minières et ardoisières en activité. L’ANGDM verse des prestations à 131 816 personnes en moyenne annuelle (données 2014). Les crédits de l'après-mines inscrits au programme 174 contribuent également au financement des travaux programmés sur la période 2013-2024 qui seront engagés pour la fermeture du site de stockage de déchets ultimes exploité par la société Stocamine, filiale des MDPA. 5 - Le réseau des directions régionales de l’environnement, de l’aménagement et du logement (DREAL) participe au renforcement de la politique de l’énergie par l’information et l’accompagnement de l’ensemble des acteurs concernés (économies d’énergie, développement des énergies renouvelables, etc.). Les DREAL participent également à la politique d’atténuation et d’adaptation au changement climatique (élaboration et mise en œuvre des schémas régionaux du climat, de l’air et de l’énergie, contribution aux cellules biomasse régionales) et à la lutte contre la pollution atmosphérique (élaboration des plans de protection de l’atmosphère notamment), aux contrôles des véhicules et aux installations classées (installations de combustion). 6 - Les opérateurs suivants interviennent dans la mise en œuvre du programme :
 
@@ -11319,7 +10989,6 @@ Parallèlement, le système d’information et de surveillance de la qualité de
 ### INDICATEUR 2.1 Emissions de gaz à effet de serre par habitant
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Énergie, climat et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11361,7 +11030,6 @@ Cet indicateur est issu du contrat d’objectifs entre l’État et l’ADEME do
 Les aides sont calibrées pour porter la chaleur produite à partir de sources renouvelables à un coût inférieur de 5 % à la chaleur produite dans la solution de référence (gaz ou fioul). La volatilité des prix des énergies fossiles a ainsi un impact sur le montant des aides versées, et donc sur la valeur de l'indicateur.
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Énergie, climat et après-mines Programme n° 174 343 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -11384,7 +11052,6 @@ Objectifs de moyen terme : dans la perspective de la conférence de Paris de fin
 Objectifs de court terme  : la France contribue à l’objectif de réduction de 20 % des émissions de gaz à effet de serre de l’Union européenne à l’horizon 2020 par rapport à 1990. Dans ce cadre, les installations les plus émettrices de gaz à effet de serre (essentiellement des installations industrielles et des unités de production d’électricité) sont regroupées au sein d’un système d’échange de quotas d’émissions (ETS) dont les allocations de quotas diminuent de 21 % entre 2005 et 2020. L’aviation domestique est également incluse dans cet ensemble. Les autres secteurs (notamment le résidentiel-tertiaire, l’agriculture et le reste des transports) relèvent d’une décision communautaire de partage de l’effort entre les Etats membres (ESD). La réduction assignée à la France pour ces secteurs est de 14 % à l’horizon 2020 par rapport à 2005. Dans le cadre de la deuxième période d’engagement du protocole de Kyoto, 2013-2020, les engagements pris (qui doivent encore être soumis à ratification) tiennent également compte des émissions associées à l’usage des terres (solde des émissions pour les changements d’usage des terres, et écart à une référence pour la foresterie).
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Énergie, climat et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 Ces engagements sont exprimés en émissions, mais la considération des émissions par habitant facilite les comparaisons internationales.
 
@@ -11428,14 +11095,12 @@ Les prévisions en 2015 et 2016 sont obtenues à partir des projections d’émi
 Les émissions par habitant anticipées pour 2015 et 2016 sont plus élevées que celle constatées en 2014 (tout en étant inférieures à celles constatées sur toute la période 1990-2013). Cela s’explique par le fait que 2014 a été une année caractérisée par un hiver particulièrement doux (conduisant à une demande moindre d’énergie, en particulier d’origine fossile).
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Énergie, climat et après-mines Programme n° 174 345 -->
 
 La cible 2017 a été définie à partir de la somme des allocations de quotas d’émissions pour l’année 2017 utilisées pour vérifier le respect par la France de ses engagements communautaires pour les émissions des secteurs relevant de la décision de partage de l’effort (ESD), des quotas délivrés gratuitement aux installations françaises sous ETS et des enchères de quotas qui seront levées par la France. L’hypothèse de puits forestier utilisée est celle qui correspond au niveau de référence validé au niveau international en application de l’article 3.4 du protocole de Kyoto. L’ensemble est divisé par la projection de population INSEE à l’horizon 2017.
 
 La cible 2017 ayant été définie antérieurement, elle ne prend pas en compte des évolutions récentes de la comptabilisation des émissions de gaz à effet de serre (suivi d’un gaz supplémentaire (NF3), évolution des règles de comptabilisation des différents émissions de gaz à effet de serre (lignes directrices du GIEC de 2006), avec notamment une évolution de la pondération des différents gaz et une révision du niveau de référence pour le puits forestier). Si on devait tenir compte de ces modifications, la cible serait de 6,96 tCO2eq/hab. Toutefois, en pratique, même la cible non ajustée (6,36) devrait être respectée.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Énergie, climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -11466,7 +11131,6 @@ La cible 2017 ayant été définie antérieurement, elle ne prend pas en compte 
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie, climat et après-mines Programme n° 174 347 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -11495,7 +11159,6 @@ La cible 2017 ayant été définie antérieurement, elle ne prend pas en compte 
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Énergie, climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p348-t237 pages=348 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -11513,7 +11176,6 @@ La cible 2017 ayant été définie antérieurement, elle ne prend pas en compte 
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie, climat et après-mines Programme n° 174 349 -->
 
 ### DÉPENSES FISCALES10
 
@@ -11546,15 +11208,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie, climat et après-mines Programme n° 174 351 -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie, climat et après-mines Programme n° 174 349 -->
 
 [^10]: 10 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie, climat et après-mines Programme n° 174 351 -->
 
 <!-- tableau id=p351-t381 pages=351 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -11578,15 +11237,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Énergie, climat et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Énergie, climat et après-mines Programme n° 174 351 -->
 
 [^11]: 11 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 353 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -11647,12 +11303,10 @@ Les montants inscrits au titre de la génération de CPER 2015-2020 sont présen
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Les opérateurs subventionnés par le programme 174 reflètent les priorités du ministère dans le domaine de l'énergie et du climat (politique de l'énergie, gestion économique et sociale de « l'après-mines », lutte contre le changement climatique et la pollution atmosphérique). Le poids des subventions qui leur sont attribuées représente à lui-seul plus de 85 % du montant total du programme, dont une part prépondérante liée aux crédits de l'Agence nationale pour la garantie des droits des mineurs. La baisse de ces derniers due à la diminution naturelle des ayants droits de « l'après-mines » (environ - 9 % entre 2015 et la LFI 2014) oriente mécaniquement l’évolution de la dépense.
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 355 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -11686,7 +11340,6 @@ Totaux 512 934 051 4 239 460 1 118 855 117 199
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -11729,7 +11382,6 @@ Cette action recouvre l’ensemble des activités de l’État concourant à sat
 Les dépenses de fonctionnement de l’action « Politique de l’énergie » regroupent 3 actions relevant de dépenses de fonctionnement autres que celles de personnel (contrôle de la qualité des carburants ; études ; programme EXTRAPLAC) et une subvention pour charges de service public (ANDRA). Les dépenses d’intervention correspondent quant à elles essentiellement à des transferts aux autres collectivités (CLIS de Bure, coopération internationale ; Conseil supérieur de l’énergie).
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 357 -->
 
 ### Le contrôle de la qualité des carburants (AE = 697 400 € ; CP = 697 400 €)
 
@@ -11758,7 +11410,6 @@ Extraplac est le programme national de délimitation du plateau continental init
 L’Agence nationale pour la gestion des déchets radioactifs (ANDRA) fait l’objet d’un descriptif détaillé à la rubrique « opérateurs ». Il est programmé pour 2016 un montant de subvention pour charges de service public de 2 950 000 € finançant deux missions d’intérêt général :
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - la réalisation de l’inventaire triennal des déchets radioactifs ;
 
@@ -11792,7 +11443,6 @@ ACTION N° 04 93,4 %
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 359 -->
 
 Cette action assure en particulier le financement et le versement de prestations diverses aux retraités ou retraités anticipés des mines fermées et de certaines mines et ardoisières en activité. Sont notamment prises en charge les prestations de chauffage et de logement, les pensions de retraites anticipées, les allocations de raccordement et de pré-raccordement et les indemnités conventionnelles de cessation anticipée d’activité. A ce titre, cette action comporte l’exercice de la tutelle sur l’Agence nationale pour la garantie des droits des mineurs (ANGDM). Elle permet de garantir les droits sociaux des mineurs en cas de fermeture d’entreprises minières et ardoisières. Elle accompagne par un soutien financier la mise en place de plans sociaux. L’action finance enfin les retraites de certains retraités des industries électriques et gazières. Il s’agit des anciens agents français des établissements publics, offices et sociétés concessionnaires de services publics d’Algérie, du Maroc, de Tunisie et d’Outre-mer.
 
@@ -11824,7 +11474,6 @@ Concernant les dépenses d’intervention, l’Agence a deux missions principale
 - elle assume les obligations de l’employeur en lieu et place des exploitants qui cessent définitivement leur activité, envers les salariés encore détenteurs d’un contrat de travail. Au 31 décembre 2014, l’ANGDM gère les droits de 128 687 personnes. Il s’agit d’anciens personnels ou de leurs conjoints tous régis par le statut du mineur (les mineurs du charbon représentent plus des trois quarts de cette population). L’âge moyen des bénéficiaires est de 73,3 ans pour les ayants droit et de 83,1 ans pour les veuves. Un même bénéficiaire peut recevoir plusieurs prestations (par exemple, chauffage et logement). L’Agence gère plus d’une centaine de prestations différentes, dont la diversité peut porter sur la nature, le champ et les conditions d’application. Les facteurs d’évolution des dépenses sont différents selon la nature même des prestations et les conventions en usage. De même, la nature des prestations dont bénéficient les ayants droit peut varier au fil du temps, en fonction de l’évolution de carrière ou des choix des intéressés. Les principaux postes de dépenses sont :
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - les avantages en nature (chauffage et logement) prévus par le statut du mineur (358,3 M€ pour 2015 et 340,5 M€ pour 2016) ;
 
@@ -11847,12 +11496,10 @@ Chaque année, la CNIEG règle pour le compte de l'État, les pensions fondées 
 En application du décret n° 2004-1286 du 26 novembre 2004 autorisant le transfert à l’État par l'Entreprise minière et chimique de sa participation dans la société Mines de potasse d'Alsace,les MDPA ont été directement rattachées à l’État, à compter du 1er janvier 2005. Jusqu’à fin 2008, les fonds alloués aux MDPA ont permis de financer les différents aspects (notamment environnementaux) de la gestion de l’après mines dans le bassin potassique. Par décision du 9 décembre 2008, l’assemblée générale extraordinaire des actionnaires des MDPA a décidé de procéder, sur demande des administrations, à la dissolution de la société anonyme. La société MDPA est entrée en liquidation amiable à compter du 1er janvier 2009. Depuis cette date, les fonds alloués aux MDPA permettent de couvrir le coût de la structure de liquidation (charges de personnels et autres dépenses de fonctionnement), ainsi que le coût des travaux d’entretien des installations et bâtiments de surface d'une part, des installations souterraines d'autre part. Depuis 2013, le montant de ces fonds prend également en compte les dépenses supplémentaires liées à la réalisation programmée des travaux de fermeture définitive du site de stockage de Stocamine. Les opérations de liquidation (cession de biens immobiliers, apurement des contentieux) se sont poursuivies normalement en 2014. Dans le domaine environnemental, les travaux de réhabilitation (en particulier traitement des terrils dissous) sont terminés, hors Stocamine. Les opérations de cession immobilière ont été achevées en 2014. Pour l'exploitant MDPA, l'objet principal de son activité est désormais la préparation du processus de fermeture du site de stockage souterrain de déchets Stocamine, site qui n'accueille plus de nouveaux déchets depuis un incendie survenu au fond en septembre 2002. Comme les années précédentes, une partie de la subvention accordée aux MDPA en 2014 a été consacrée à l’entretien des installations souterraines de stockage. Il est à noter que la filiale Stocamine a été intégrée à compter du 1er janvier 2014 au sein des MDPA dans le cadre d’une transmission universelle de patrimoine (TUP).
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 361 -->
 
 L’exercice 2014 a été principalement marqué par la préparation et la mise en œuvre des premières opérations de déstockage partiel de déchets présents sur le site (déchets mercuriels et arséniés). L’aménagement du site a fait l'objet de plusieurs expertises, confiées respectivement au Conseil général de l'industrie, de l'énergie et des technologies et au Conseil général de l'environnement et du développement durable (en août 2008) et à l'INERIS (fin 2009). Il a également donné lieu, à la demande de l'État, à une concertation avec les différentes parties prenantes au niveau local, en particulier dans le cadre de la commission locale d'information et de surveillance (CLIS) du site et du comité de pilotage mis en place en 2010 par le préfet du Haut-Rhin. À la fin de 2012, des mesures ont été prises pour initier le processus de fermeture selon les recommandations de la majorité des experts du comité de pilotage, sur la base d’un scénario prévoyant le confinement des déchets après retrait préalable de plus de la moitié de la masse de mercure contenu dans les déchets mercuriels et arséniés (soit environ 4 700 t de déchets sur 44 000 t). L’exploitant a déposé en préfecture, en juin 2013, un dossier de demande d’autorisation de fermeture. Cette décision a permis d’engager concrètement les travaux en vue du retrait de ces déchets. Au vu des inquiétudes exprimées au niveau régional et local, la ministre de l’écologie a souhaité début 2013 qu’une nouvelle concertation soit menée, dans le cadre défini par l’article L.121-16 du code de l’environnement, dans la période comprise entre le dépôt par l’exploitant du dossier de fermeture auprès du préfet et la tenue de l’enquête publique, et que cette concertation soit menée sous le contrôle d’un garant indépendant désigné par la commission nationale du débat public (CNDP). La concertation s’est déroulée entre la mi-novembre 2013 et la mi-février 2014 et a permis à l’ensemble des acteurs locaux de s’exprimer. Au vu du bilan de cette nouvelle concertation, et pour tenir compte des attentes exprimées par les élus et la population, la ministre de l’écologie, du développement durable et de l’énergie a décidé, conjointement avec le ministre de l’économie, de retenir un scénario de fermeture prévoyant un retrait plus important des déchets mercuriels et arséniés, jusqu’à 93 % du mercure contenu. Il a également été demandé à l’exploitant, compte tenu des incertitudes et des aléas techniques, d’inclure dans son dossier de fermeture un scénario de repli, en envisageant l’hypothèse d’un retrait moindre (mais d’au moins 56 % du mercure contenu) des déchets. Un nouveau dossier de fermeture a été déposédébut 2015 par l’exploitant pour l’application de cette décision. Ildoit être soumis au processus d’instruction prévu par le code de l’environnement, comportant une tierce expertise et une enquête publique. Parallèlement, les opérations de retrait des déchets ont débuté courant 2014 et se poursuivent, malgré les difficultés rencontrées en raison de l’état des déchets et, surtout, de la dégradation de la tenue minière des installations souterraines.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### Fonds d’industrialisation des bassins miniers (dépenses de fonctionnement AE = CP 60 000 € et dépenses d’intervention AE = 0 € ; CP 2 340 000 €)
 
@@ -11876,7 +11523,6 @@ ACTION N° 05 5,6 %
 Les objectifs de l’action sont organisés autour de cinq axes stratégiques afin d’appréhender le défi du changement climatique et la lutte contre la pollution atmosphérique dans sa globalité : - diminuer les émissions de gaz à effet de serre et de polluants atmosphériques à l’aide des différents leviers disponibles (réglementation et instruments économiques visant à inciter l’utilisation des énergies non fossiles, au développement de méthodes de production et de consommation  faiblement émettrices en gaz à effets de serre et de polluants atmosphériques, aux systèmes de dépollution, à la gestion optimale des puits de carbone) ; - préparer le passage à une société décarbonée, au moyen de technologies de pointe se substituant progressivement aux anciennes technologies fortement émettrices en gaz à effet de serre. Le défi du changement climatique invite en effet à une transformation des systèmes de production, permettant à la France de stimuler sa compétitivité et de devenir un pionnier à l’échelle mondiale ; - comprendre de manière approfondie les mécanismes et les effets du réchauffement climatique et de la pollution atmosphérique. Diffuser et exploiter l’ensemble des connaissances portant sur le sujet, en favorisant les co-bénéfices et mobiliser les citoyens sur les enjeux du problème et préparer les populations aux risques nouveaux liés au changement climatique et à la pollution atmosphérique, que la science aura éclairés ; - mobiliser l’ensemble de la société internationale sur les enjeux, les solutions et les attitudes à adopter face au changement climatique et à la pollution atmosphérique. L’action contribue à soutenir techniquement le rôle d’impulsion et de mobilisation qu’a la France au niveau européen et sur la scène internationale, en encourageant les réponses innovantes et communes à ces problèmes nouveaux, incluant une approche globale de l’atmosphère, avec en perspective la conférence des Parties sur le changement climatique – COP21 – à Paris ;
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 363 -->
 
 -mobiliser l’ensemble des outils réglementaires et incitatifs afin de réduire les émissions de polluants atmosphériques, notamment les particules et les oxydes d’azote pour lesquels les normes réglementaires dans l’air ne sont pas respectées. Les politiques nationales, régionales et locales sont à renforcer. Concernant la sécurité et l’émission des véhicules, l’action recouvre l’élaboration des textes réglementaires relatifs aux véhicules et à leur immatriculation, l’encadrement des opérateurs du contrôle technique périodique et la fonction d’autorité compétente pour la délivrance des réceptions communautaires ou nationales des véhicules et de leurs équipements. La mise en œuvre de l’action mobilise la direction générale de l’énergie et du climat, et en particulier le service Climat et efficacité énergétique, les DREAL, le centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (Cerema) et les préfectures. A travers l’ensemble de leurs missions, les directions départementales des territoires contribuent aussi à l’action. La mise en œuvre de l’action implique en outre le laboratoire central de surveillance de la qualité de l’air (LCSQA) qui comprend le laboratoire national de métrologie et d’essais (LNE), l’École des Mines de Douai – ARMINES et l’INERIS, le centre interprofessionnel technique de pollution atmosphérique (CITEPA), l'Union technique de l'automobile, du motocycle et du cycle (UTAC) et les associations agréées pour la surveillance et la qualité de l’air (AASQA). L’ADEME intervient aussi sur cette action.
 
@@ -11903,7 +11549,6 @@ Pour la lutte contre le changement climatique, il s'agit de réaliser les invent
 - les négociations portant sur le futur cadre énergie climat à horizon 2030 et ses modalités de mise en œuvre, notamment au travers de travaux de modélisation et d’évaluation des impacts économiques.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - sur la mise en œuvre des directives communautaires relatives à l’efficacité énergétique. Par ailleurs, cette ligne subventionne l’Association technique énergie environnement (ATEE) pour sa contribution au dispositif des certificats d’économie d’énergie et l’Agence française de normalisation (AFNOR) pour ses actions dans le domaine de la maîtrise de l’énergie. Pour l'adaptation aux effets du réchauffement climatique, il s'agit en premier lieu de renforcer les connaissances sur les effets du changement climatique et d'en assurer la diffusion. Ces actions se font par l’intermédiaire de l’observatoire national sur les effets du réchauffement climatique (ONERC). Il s'agit également de mettre en œuvre l'ensemble des actions inscrites au plan national d’adaptation au changement climatique (PNACC). Ce plan a mis en avant un besoin important en matière de recherche sur les impacts du changement climatique mais aussi en termes de liens entre le monde de la recherche et la sphère des décideurs, ainsi que la nécessité de renforcer la communication vers les décideurs et le grand public. Réduction des polluants atmosphériques et renforcement de la qualité de l’air (AE = CP = 512 813 €)
 
@@ -11916,7 +11561,6 @@ Pour améliorer la surveillance de la qualité de l’air, le ministère de l'é
 Le ministère de l'écologie, du développement durable et de l'énergie soutient l’animation non technique des AASQA à travers l’action de la fédération ATMO, la mise en œuvre de recommandations du rapport de la Cour des comptes de juillet 2012 sur la surveillance de la qualité de l’air en France, notamment la réalisation d’audits financiers, ainsi que la mise en œuvre des recommandations du Conseil national de l’air, notamment en matière de sensibilisation du public aux enjeux de la qualité de l’air. Plans de protection de l’atmosphère (PPA) et déclinaison locale du plan d’urgence pour la qualité de l’air (AE = CP = 1 360 000 €)
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 365 -->
 
 Aujourd'hui, 36 PPA sont en cours d'élaboration, sur des zones couvrant près de 46% de la population française. Les années précédentes, les crédits servaient principalement aux études préalables et à l’élaboration des PPA. L’enveloppe de 2015 (AE=CP=1 184 116€) a été sensiblement diminuée par rapport à celle de celle de 2014 (AE=CP=1 933 000€). L’enveloppe de 2015 a servi à mener des études préalables à l’élaboration de PPA dans de nouvelles zones concernées par des dépassements et à mettre en œuvre et assurer le suivi des mesures des PPA. L’enveloppe de 2016 permettra d’assurer la révision, l’adoption et le suivi des PPA actuels, tout en accompagnant la mise en œuvre des PPA, particulièrement dans les zones concernées par les contentieux sur les particules fines (PM 10) et sur le dioxyde d’azote (NO2).
 
@@ -11943,7 +11587,6 @@ A ce titre, les compétences du LCSQA portent sur l’ensemble des domaines d’
 - les aspects informatiques liés à la surveillance et notamment la transmission fiabilisée des données de surveillance. D'une manière générale, la mission principale du LCSQA dans ce cadre est de participer à la définition et à la déclinaison locale des référentiels nationaux mis en œuvre.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Cela comprend une aide au déploiement des stratégies de surveillance, le transfert des référentiels techniques (dans les domaines de la métrologie, de la modélisation et des traitements numériques des données). Par la diffusion d'informations sur ses travaux ou des sujets spécifiques, le LCSQA assure également un lien plus fort de l'activité et des réflexions propres des AASQA avec les travaux européens en cours et les discussions sur la mise en œuvre et la révision des directives européennes. Enfin, afin d'assurer la cohérence globale du dispositif national de surveillance de la qualité de l'air et permettre aux AASQA de mener à bien leurs missions malgré les disparités de moyens, le LCSQA peut intervenir en soutien auprès d'une ou plusieurs d'entre elles, que ce soit pour conduire une étude d'intérêt général, en collaboration dans le cadre de sa mission d'évaluation des méthodes et d'élaboration de méthodologies, ou pour des travaux prospectifs, ou encore pour répondre à un besoin d'assistance technique. b/ La coordination technique de la surveillance de la qualité de l’air, et ce depuis le 1er janvier 2011.
 
@@ -11968,7 +11611,6 @@ Le LCSQA veille à la qualité et à la fiabilité du dispositif national de sur
 La surveillance de la qualité de l’air est assurée par 27 associations régionales agréées par le ministère chargé de l’environnement. Les activités de surveillance sont réalisées conformément au code de l’environnement et à la feuille de route stratégique rédigée, chaque année, par le ministère. Les AASQA agissent principalement selon trois axes : la collecte de données sur la qualité de l’air ambiant, l’information du public et le soutien aux pouvoirs publics. La collecte de données est indispensable. Réglementairement, elle permet en effet de vérifier le respect de certains engagements internationaux de la France, tels que ceux issus de la directive 2008/50/CE – « qualité de l’air en Europe ». Les AASQA sont tenues de collecter des données de concentration en polluants et des données d’émission de polluants, afin de constituer des inventaires régionaux. Les AASQA sont tenues d’informer la population sur la qualité de l'air constatée et prévisible dans leur zone de compétence, notamment en cas d’épisodes de pollution. Le soutien aux pouvoirs publics revêt différents aspects. Les AASQA participent à l’élaboration de certains rapportages réglementaires. Elles sont chargées d’expertiser les mesures locales pouvant avoir un impact sur la qualité de l’air, dans le cadre par exemple des plans de protection de l’atmosphère. Elles sont enfin les experts locaux au service des pouvoirs publics dont le rôle est important en cas d’épisode de pollution. Le fonctionnement du réseau des AASQA impose le maintien, et souvent l’extension pour des raisons réglementaires ou démographiques (augmentation de la population qui nécessite un plus grand nombre de stations de mesure) ou par l’accroissement des missions (comme le suivi technique des politiques locales en faveur de la qualité de l’air), d’un parc instrumental conséquent, dont les critères de qualité fort exigeants sont fixés par la réglementation européenne. La poursuite du renouvellement de ce parc,  l’amélioration des activités de prévision, de modélisation, et de caractérisation des particules, en appui aux politiques publiques  sont les grands enjeux actuels du réseau des AASQA. Par ailleurs, la refonte du système national d’information de la qualité de l’air, à laquelle participent les AASQA, doit être complétée par une refonte (pour cause d’obsolescence des équipements et des nouvelles contraintes du rapportage) des systèmes locaux d’information de la qualité de l’air. Suite à la réforme territoriale, les AASQA devront fusionner avant la fin de l’année 2016. Enfin, quatre collèges participent aux AASQA, mais seuls trois participent à leur financement : l’État (qui ne peut subventionner en totalité une AASQA donnée, en vertu des règles en vigueur), les collectivités locales et les industriels dont des sites sont implantés sur le territoire de compétence de l’AASQA. Le quatrième collège correspond aux associations agréées de protection de l'environnement, aux associations agréées de consommateurs, aux représentants des professions de santé et, éventuellement, à d'autres personnalités qualifiées.
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Énergie, climat et après-mines Programme n° 174 367 -->
 
 ### Études, expertises et expérimentations liées aux véhicules (AE = CP = 220 000 €)
 
@@ -12006,7 +11648,6 @@ L’action « Soutien » regroupe des dépenses de fonctionnement autres que de 
 Ce montant correspond au financement de prestations externes (location d'espaces, création de site Internet événementiel, élaboration d'infographies, de modules d'animation pédagogique, d'études, de sondage, conception de stands, etc.).
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Énergie, climat et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### Frais de mission et de représentation (AE = CP = 182 000 €)
 
@@ -12025,7 +11666,6 @@ La DGEC a besoin de compétences dans des domaines sectoriels très spécifiques
 Ce montant couvre notamment : - la maintenance des applications informatiques existantes dédiées aux activités de réception des véhicules des DREAL, hors évolutions de projets ; - le développement partiel d’un nouveau système d’information relatif aux opérations de réceptions de véhicules ; - la mise en place d’une plate-forme en ligne pour la gestion de la durabilité des biocarburants et l’analyse statistique des données ; - la maintenance de l’application S3P relative au suivi des prix pétroliers et la réalisation d’une étude en amont afin de faire un point approfondi sur la base.
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2016 Énergie, climat et après-mines OPÉRATEURS Programme n° 174 369 -->
 
 ## OPÉRATEURS
 
@@ -12065,7 +11705,6 @@ Ce montant couvre notamment : - la maintenance des applications informatiques ex
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Énergie, climat et après-mines Programme n° 174 OPÉRATEURS PLF 2016 -->
 
 <!-- tableau id=p370-t150 pages=370 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -12086,7 +11725,6 @@ Ce montant couvre notamment : - la maintenance des applications informatiques ex
 Rappel du schéma d’emplois 2016 en ETP (10) -11
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2016 Énergie, climat et après-mines OPÉRATEURS Programme n° 174 371 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -12123,7 +11761,6 @@ Les orientations du contrat sont déclinées en quatre missions de l’Agence :
 La cinquième partie, « soutien et management », porte sur la gestion de l’Agence.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Énergie, climat et après-mines Programme n° 174 OPÉRATEURS PLF 2016 -->
 
 <!-- tableau id=p372-t158 pages=372 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -12180,7 +11817,6 @@ Dans le tableau du compte de résultat, l’évolution de la masse salariale est
 Les ressources fiscales correspondent uniquement au versement de la taxe recherche et contribution conception. La baisse de 26 M€ provient pour 17 M€ de la taxe recherche et 11 M€ de la contribution conception. A contrario, la hausse des « ressources propres et autres » provient principalement des produits calculés dont 66 M€ liés aux reports des fonds conception et recherche.
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2016 Énergie, climat et après-mines OPÉRATEURS Programme n° 174 373 -->
 
 Le tableau de financement abrégé intègre les financements relatifs aux investissements d’avenir. L’augmentation des charges de fonctionnement s’explique par l’avancement du projet CIGEO. Le montant inscrit en « Autres subventions de l’Etat » (19,3 M€) correspond aux investissements de Cigeo financés par la taxe recherche et la contribution conception.
 
@@ -12221,7 +11857,6 @@ L’écart entre les dépenses par destination et le compte de résultat corresp
 Les emplois de l’ANDRA évoluent dans le temps pour tenir compte à la fois de l’évolution de ses activités commerciales (exploitation des centres de stockage notamment) et l’évolution de ses projets. Les emplois plafonnés de l’ANDRA correspondent aux activités d’intérêt général subventionnées (inventaire national, assainissement de sites pollués) ainsi qu’à la partie « Recherche » du projet de centre de stockage en couche géologique profonde CIGEO dont le calendrier est fixé par l’article 3 (non codifié) de la loi n° 2006-739 du 28 juin 2006.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Énergie, climat et après-mines Programme n° 174 OPÉRATEURS PLF 2016 -->
 
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
@@ -12248,7 +11883,6 @@ Dans le cadre du programme « nucléaire de demain », il a été attribué à l
 L’Agence Nationale pour la Garantie des Droits des Mineurs (ANGDM), établissement public administratif créé par la loi n° 2004-105 du 3 février 2004, a pour mission de prendre la suite des exploitants miniers au fur et à mesure de leur disparition, notamment des Charbonnages de France qui ont été mis en liquidation au 1 er janvier 2008. Elle assure ainsi, pour les mineurs encore actifs, les obligations de l’employeur ayant disparu afin de garantir les engagements sociaux pris envers ses salariés. Elle peut, en outre, gérer les mêmes droits pour le compte d’entreprises minières et ardoisières en activité. A ce titre, l’ANGDM verse aux anciens mineurs ou à leurs conjoints survivants les prestations prévues par le statut du mineur et les différents protocoles et règlements applicables dans les entreprises disparues. Dans ce cadre, l’Agence gérait en moyenne en 2014 quelque 131 816 ayants droit. Ils devraient être environ 123 500 en 2015. Les ayants droit reçoivent des indemnités de logement ou de chauffage, des prestations de préretraite ou des indemnités de cessation d’activité. Par ailleurs, l’ANGDM permet à 30 500 personnes d’être logées gratuitement (en 2014) et mène à cet effet une politique importante d’adaptation de ces logements aux populations de grand âge. Enfin, l’ANGDM assume les obligations de l’employeur pour les 212 anciens salariés des Charbonnages de France qui ont encore un contrat de travail (effectif au 31/12/2014), qu’ils soient mis à disposition d’une autre entreprise ou en dispense d’activité. L’âge moyen des ayants droit directs est de 73,3 ans et celui des ayants droit indirects (les conjoints survivants) est de 83,1 ans. L'Agence est placée sous la double tutelle du Ministre chargé des mines et du Ministre chargé du budget. Son conseil d'administration comprend, outre son Président, un représentant du Ministre chargé des mines, un représentant du Ministre chargé du budget, un représentant du Ministre chargé de la sécurité sociale, un représentant du Ministre chargé du logement, ainsi qu’un représentant de chacune des cinq fédérations syndicales des anciens mineurs et ardoisiers et cinq personnes désignées en raison de leur compétence en matière économique et sociale. La Direction de l’énergie dispose d’un siège de commissaire du Gouvernement. L’Agence assure également, depuis le 1er avril 2012, la gestion de l’action sanitaire et sociale (ASS) du régime minier de sécurité sociale. Le financement des dépenses correspondantes (prestations, masse salariale et fonctionnement) est assuré principalement par un transfert du régime minier de sécurité sociale (46,515 M€ en 2015). Les dépenses et les recettes afférentes à la gestion de l’ASS, qui relèvent au sein de l’Agence d’un service à comptabilité distincte, ne sont pas retracées dans les tableaux ci-après. Les effectifs correspondants (186 ETP au 31 décembre 2014) ne figurent pas non plus dans le tableau des emplois de l’opérateur.
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2016 Énergie, climat et après-mines OPÉRATEURS Programme n° 174 375 -->
 
 <!-- tableau id=p375-t196 pages=375 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -12303,7 +11937,6 @@ La décroissance régulière des dépenses d’intervention est liée à la bais
 Quant aux ressources propres, qui proviennent des refacturations d’actifs mis à disposition et des conventions avec des tiers pour le versement des avantages liés au statut du mineur, elles diminuent fortement du fait que les personnels concernés sont de moins en moins nombreux.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Énergie, climat et après-mines Programme n° 174 OPÉRATEURS PLF 2016 -->
 
 ### DÉPENSES 2015 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -12344,7 +11977,6 @@ En ce qui concerne les investissements, le montant de 1,4 M€ correspond aux in
 Le CITEPA, créé en 1961, est un centre interprofessionnel technique au statut d'association prévu par la loi de 1901. Aujourd'hui, il regroupe une centaine d’adhérents (industriels, fédérations et syndicats professionnels, producteurs d'énergie, constructeurs automobiles, éco-industries, bureaux d'études et laboratoires de mesures) et constitue un véritable réseau interprofessionnel où circule une information pertinente et d'actualité sur les évolutions réglementaires et technologiques en matière de pollution atmosphérique. Le CITEPA assure une mission générale d'information, de conseil et d'étude technique en matière de pollution de l'air, notamment d'origine industrielle. Il dispose d'un centre de documentation très complet sur ces questions. Le CITEPA remplit, à la demande du ministère chargé de l’environnement, la fonction de centre national de référence des émissions dans l'air en application de l'arrêté du 24 août 2011 relatif au système national d'inventaires d'émissions et de bilans dans l'atmosphère  (SNIEBA) pour mettre en œuvre certaines dispositions issues du « Grenelle de l'Environnement » notamment codifiées au chapitre IX Effet de serre du titre II Air et atmosphère du livre II Milieux physiques de la partie législative du Code de l’environnement. À ce titre, le CITEPA détermine régulièrement les quantités de polluants et de gaz à effet de serre rejetées dans l'atmosphère provenant de différentes sources prolongeant et confirmant ainsi une compétence et une expérience acquises depuis le milieu des années 60. Cette activité revêt un intérêt particulièrement important dans la mesure où elle constitue l'un des éléments indispensables au regard des engagements souscrits par la France (Kyoto, Göteborg, directives européennes sur les plafonds d’émissions de polluants, grandes installations de combustion, etc.).
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2016 Énergie, climat et après-mines OPÉRATEURS Programme n° 174 377 -->
 
 La production des inventaires d'émissions, la réalisation d’activités associées (audits des Nations Unies, audits des Parties tierces, cohérence avec les autres instruments de la politique environnementale telles que projections, mécanismes de marché -quotas CO2, projets domestiques, etc.) comme plus récemment la mise en œuvre des dispositions nationales issues du Grenelle de l'Environnement, sont des activités essentielles pour que la France respecte ces diverses obligations.
 
@@ -12400,7 +12032,6 @@ La production des inventaires d'émissions, la réalisation d’activités assoc
 (1) voté
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Énergie, climat et après-mines Programme n° 174 OPÉRATEURS PLF 2016 -->
 
 ### DÉPENSES 2015 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -12439,7 +12070,6 @@ Le montant global de 3 297 k€ tient compte des amortissements et des investiss
 (2) LFI ou LFR le cas échéant.
 
 <!-- p. 379 -->
-<!-- entete-page: PROGRAMME 217 -->
 
 # Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables
 
@@ -12458,7 +12088,6 @@ Le montant global de 3 297 k€ tient compte des amortissements et des investiss
 <!-- /sommaire -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -12475,7 +12104,6 @@ A ce titre, le programme poursuit les priorités suivantes :
 - fournir un appui de qualité aux agents en adéquation avec leurs missions, tout en recherchant une utilisation plus efficiente et mutualisée des moyens.
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la PROJET ANNUEL DE PERFORMANCES mobilité durables Programme n° 217 381 -->
 
 - être exemplaire en termes d’éco et socio-responsabilité. À cette fin, l’accent est mis sur la mise en œuvre du nouveau plan d’action « administration exemplaire » et sur l’insertion des clauses environnementales et sociales dans les contrats d’achats publics.
 
@@ -12508,7 +12136,6 @@ services (action 3) ;
 - la politique et la gestion des systèmes d’information et des réseaux informatiques (action 4) ;
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 - la politique des ressources humaines, de l’action sociale, de la médecine de prévention et de la formation (action 5) ;
 
@@ -12539,7 +12166,6 @@ services (action 3) ;
 ### INDICATEUR 3.3 Taux d'emploi des travailleurs handicapés au sein des deux ministères
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 217 383 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -12556,7 +12182,6 @@ Afin de répondre aux enjeux écologiques, l’évolution de l’économie et de
 - l’adaptation au changement climatique : il s’agit de réduire la vulnérabilité du territoire puisqu’il est désormais établi que les impacts du changement climatique ne pourront plus être intégralement évités. Un PCET se caractérise également par des ambitions chiffrées de réduction des émissions de GES et par la définition d’une stratégie d’adaptation du territoire (basée sur des orientations fortes en termes de réduction de la vulnérabilité et de créations d’opportunités), dans des conditions contraintes de temps. Afin d’encourager les pouvoirs locaux, un cadre de référence pour les projets territoriaux de développement durable et les Agendas 21 locaux a été adopté par l’Etat sur la base d’un travail collaboratif avec des collectivités, les principales associations d’élus et des partenaires des collectivités. La nouvelle stratégie nationale de transition écologique vers un développement durable 2015-2020 reconnait les Agendas 21 comme des projets stratégiques et politiques, intégrant de nouveaux enjeux (résilience territoriale, transition énergétique des territoires pour une croissance verte, écologie industrielle territoriale...) La mobilisation des acteurs publics et civils nécessite également d’évaluer l’impact de la croissance verte en matière d’emplois. Concrètement, si l’Etat soutient les filières vertes stratégiques, les initiatives locales et la formation, il en assure également un suivi statistique à travers l’évaluation des activités qui produisent des biens ou services ayant pour finalité la protection de l’environnement ou la gestion des ressources naturelles dans l’emploi total.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### INDICATEUR 1.1 Mobiliser les acteurs en faveur de la transition écologique et soutenir le développement des emplois de l'économie verte
 
@@ -12598,7 +12223,6 @@ Le résultat 2013 a été revu à 470 projets effectivement reconnus, (au lieu d
 Compte tenu de l’objectif de création d’emplois liés à la croissance verte, il a été proposé de retenir un taux de croissance pour 2015 par rapport à 2014 de +3 %, très volontariste par rapport au dernier taux annuel constaté entre 2011 et 2012 (+0,3 %). Cette proposition étant toujours en vigueur, la prévision actualisée 2015 de 469 200 emplois, la prévision initiale 2016 de 483 200 emplois et la valeur cible finale 2017 de 497 800 emplois sont maintenues.
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 217 385 -->
 
 ### OBJECTIF N° 2 Etre une administration exemplaire, au regard du développement durable, dans la maîtrise des moyens de fonctionnement
 
@@ -12647,7 +12271,6 @@ Nota :
 - Sont inclus : les frais de mission et de transport, si le déplacement concerne le support bureautique.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 - Au dénominateur : valeur minimale entre le nombre d’effectifs physiques comptabilisé (EPC) et le nombre de postes de travail pour le périmètre concerné (AC, SD ou AC+SD) :
 
@@ -12685,7 +12308,6 @@ Il est proposé de maintenir la prévision actualisée 2015 à 858 €/poste, qu
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 217 387 -->
 
 Précisions méthodologiques
 
@@ -12728,7 +12350,6 @@ La prévision 2015 a été revue à 12,30 m² SUN par poste contre une prévisio
 L’installation définitive des services dans les deux immeubles, l’économie des surfaces qui en est attendue et la réduction des effectifs permettent de prévoir une valeur cible finale 2017 du ratio de 11,46 m² SUN par poste.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### INDICATEUR 2.3 Taux moyen des émissions de CO2 (en g/km) des voitures particulières
 
@@ -12776,7 +12397,6 @@ La valeur cible finale 2017 est de 113  g CO2/km.
 ### 2. Sous-indicateur 2.3.2 : taux moyen des émissions de CO2 (en g/km) des voitures particulières achetées ou louées dans l’année :
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 217 389 -->
 
 Pour toutes les raisons exposées sur le « taux moyen des émissions de CO2 (en g/km) du stock annuel de voitures particulières de services utilisées, un tassement du taux moyen d’émission de CO 2/km pour l’année 2015 est escompté avec une prévision actualisée qui serait limitée à 92 g CO2/km.
 
@@ -12815,7 +12435,6 @@ La prévision actualisée 2015 est portée à 20 M€. Le montant de la prévisi
 Les réorganisations que connaissent les MEDDE et MLETR, nécessitent de confier à certains agents de nouvelles missions et de leur permettre d’acquérir de nouvelles compétences. Afin d’atteindre au mieux leurs objectifs spécifiques, les responsables de programmes de politiques publiques doivent contractualiser avec le programme 217 le nombre de postes à pourvoir en précisant les compétences attendues. Le programme est jugé sur sa capacité à pourvoir des postes  via  différents moyens dont il dispose : recrutement (parmi lesquels les recrutements spécifiques tels que les travailleurs handicapés), formation statutaire et professionnelle, promotions. L’objectif assigné est, par voie de conséquence, de répondre à la demande en termes de compétences, de délai d’affectation et de qualité de recrutement. Pour 2016, le sous-indicateur 3.1.1 « nombre moyen de jours de formation suivis par agent » est maintenu dans le dispositif de performance, marquant ainsi l’importance de la formation continue dans la gestion des ressources humaines (GRH).
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### INDICATEUR 3.1 Effort en matière de formation
 
@@ -12862,7 +12481,6 @@ La prévision initiale 2016 et la valeur cible finale 2017 sont portées respect
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 217 391 -->
 
 Précisions méthodologiques
 
@@ -12903,7 +12521,6 @@ Mode de calcul :
 - au dénominateur : effectif total du MEDDE et du MLETR correspondant à la moyenne de consommation des ETP sur l’année considérée.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 Source des données :
 
@@ -12916,7 +12533,6 @@ Pour 2015, il est proposé de retenir une prévision 2015 actualisée à 7,50 %,
 Il est prévu de maintenir la cible finale 2017 à 7 % en raison notamment de la moyenne d’âge des personnels en situation de handicap (plus élevée par rapport à celle des autres agents) qui laisse présager une accentuation des départs en retraite.
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 393 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -12950,7 +12566,6 @@ Il est prévu de maintenir la cible finale 2017 à 7 % en raison notamment de la
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p394-t168 pages=394 -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -12980,7 +12595,6 @@ Il est prévu de maintenir la cible finale 2017 à 7 % en raison notamment de la
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 395 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -13012,7 +12626,6 @@ Il est prévu de maintenir la cible finale 2017 à 7 % en raison notamment de la
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p396-t256 pages=396 -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -13042,7 +12655,6 @@ Il est prévu de maintenir la cible finale 2017 à 7 % en raison notamment de la
 <!-- /tableau -->
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 217 397 -->
 
 <!-- tableau id=p397-t237 pages=397 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -13070,7 +12682,6 @@ Il est prévu de maintenir la cible finale 2017 à 7 % en raison notamment de la
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### DÉPENSES FISCALES12
 
@@ -13103,7 +12714,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^13]: 13 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 399 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -13135,7 +12745,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p400-t158 pages=400 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -13198,7 +12807,6 @@ Dans le détail, le plafond d’emplois du programme 217 est construit comme sui
 - le transfert de 9 ETPT, au bénéfice de l’action-miroir 11 (Sécurité et affaires maritimes), en provenance du programme 141 « Enseignement scolaire public du second degré » du ministère chargé de l’éducation nationale, correspondant à la création de classes de BTS en lycées maritimes ;
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 401 -->
 
 3-2 Transferts sortants :
 
@@ -13247,7 +12855,6 @@ Ainsi, le solde entrées/sorties par catégorie d'emplois correspond strictement
 Pour les ouvriers des parcs et ateliers hors action 22, les flux sont ventilés sur les catégories d'emplois A, B et C en fonction de leur niveau global de rémunération.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### HYPOTHÈSES DE SORTIES
 
@@ -13290,7 +12897,6 @@ Les services à l’étranger comprennent : les agents mis à disposition des st
 Les autres services ou entités comprennent : les effectifs de certaines écoles, soit les élèves et personnels supportés par le budget général pour l'ENTE et uniquement les élèves pour l'ENPC et l'ENTPE ; la Commission nationale de débat public (CNDP) ; l'Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA) ; les effectifs ministériels des services de l’Etat en collectivités d'outre-mer, les services techniques centraux et services particuliers (Armement phares et balises, ENSAM, etc.) ainsi que les services à compétence nationale (CPII, CMVRH, etc.) ; les effectifs mis à disposition des collectivités territoriales (action 22).
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 403 -->
 
 <!-- tableau id=p403-t136 pages=403 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -13359,7 +12965,6 @@ Les autres services ou entités comprennent : les effectifs de certaines écoles
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 La rubrique « rebasage de dépenses au profil atypique – hors GIPA » comprend notamment les mesures d’accompagnement des réformes (4,0 M€), les rachats des jours CET (2,4 M€), l’effet induit par la mise en œuvre de la loi n°2012-347 relative à l’accès à l’emploi titulaire et à l’amélioration des conditions d’emploi des agents contractuels dans la fonction publique, à la lutte contre les discriminations et portant diverses dispositions relatives à la fonction publique (- 0,3 M€), la moitié des dépenses résultant du recrutement des apprentis (0,8 M€), les dépenses liées à l’indemnité différentielle temporaire pour 2015 (0,8 M€), ainsi que le débasage technique du solde du remboursement de la dette des indemnités spécifiques de service dues aux ingénieurs des ponts, des eaux et des forêts affectés au CEREMA à sa création (-0,3 M€).
 
@@ -13386,7 +12991,6 @@ En gestion 2016, le programme 217 recevra en début d'année, par transfert en g
 Les dépenses liées à la GIPA sont évaluées pour 2016 à 0,7 M€. Le coût des mesures destinées au relèvement des bas salaires est estimé à 0,2 M€ HCAS sur 2016.
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 405 -->
 
 <!-- tableau id=p405-t136 pages=405 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -13423,7 +13027,6 @@ Enfin, une enveloppe de crédits relatifs à l’accompagnement de la mise en œ
 Le GVT positif indiciaire est évalué à 1,84 % des rémunérations principales de l'ensemble des agents du programme, y compris ceux mis à disposition des collectivités locales dans le cadre de la loi Libertés et Responsabilités Locales du 13 août 2004, ce qui représente une progression de la masse salariale de 17,7 M€ hors CAS. Le GVT négatif pour les agents du périmètre non transféré aux collectivités locales représente une réduction de la masse salariale du programme évaluée à 11,8 M€ hors CAS.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p406-t150 pages=406 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -13473,7 +13076,6 @@ La rubrique « Autres » du tableau ci-dessus comprend notamment les aides vers�
 Il est à noter que les dépenses d’action sociale mentionnées ci-dessus sont relatives aux emplois relevant du ministère de l’Ecologie, du Développement Durable et de l’Energie (MEDDE) et du ministère du Logement, de l’Egalité des Territoires et de la Ruralité (MLETR).
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 407 -->
 
 Les dépenses d’action sociale du hors titre 2, en matière de restauration, sont prévues à hauteur de 8,5 M€ pour 2016, marquées notamment par la poursuite de l’harmonisation des restes à charge en matière de restauration collective.
 
@@ -13508,7 +13110,6 @@ Le poste « Autres » comprend, d’une part, les crédits d’initiative locale
 L’élaboration des Agendas 21 locaux et plus largement les projets territoriaux de développement durable font l'objet de contractualisation dans le cadre des CPER 2007-2014. Une nouvelle génération couvre désormais la période 2015-2020. Il est prévu de mobiliser une partie des crédits pour les CPER afin de soutenir les agendas 21 et autres projets territoriaux de développement durable (études, concertations locales, choix d'actions, etc.), ainsi que les actions en matière d’éducation à l’environnement et au développement durable (EEDD). Environ 150 opérations sont soutenues par an sur ces deux thèmes. Un retard dans la mobilisation des crédits a été constaté en 2007 et 2008. Il est en partie lié aux délais inévitables entre la signature des CPER et la mise en œuvre des actions. Depuis 2009, sauf exception, les crédits sont mobilisés de manière satisfaisante par les services régionaux.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Depuis 2008, le nombre de projets proposés au dispositif de reconnaissance a plus que doublé, marquant une dynamique forte dans les territoires. Les travaux menés sur les futurs agendas 21, ont conduit à l’organisation d’un colloque national en fin d’année 2014, et ont permis de mobiliser au niveau national, régional et local un nombre important de collectivités ainsi que les DREAL et les DDT, ce qui devrait encore renforcer la dynamique de construction d’agendas 21 dans les futurs CPER. Les projets en matière d’éducation à l’environnement et au développement durable (EEDD) permettent le déploiement renforcé depuis 2013 d’actions éducatives, de formation et de sensibilisation soit vers des publics adultes, habitants ou professionnels, soit vers la jeunesse en favorisant leur implication active dans la mise en œuvre des projets territoriaux, plans et schémas régionaux de transition écologique et énergétique.
 
@@ -13535,7 +13136,6 @@ Ces crédits sont inscrits sous réserve d’éventuelles modifications suscepti
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 409 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -13573,7 +13173,6 @@ Le montant des engagements non couverts au 31 décembre 2014 était de 978 M€.
 L’échéancier ci-dessus précise le rythme de mobilisation des CP nécessaires à la couverture de ces engagements.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -13607,7 +13206,6 @@ Le CGDD coordonne les travaux relatifs à la préparation et à la mise en œuvr
 ### 3 - Observation, statistique, information et fonctionnement
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 411 -->
 
 La sous-action couvre deux domaines différents :
 
@@ -13630,7 +13228,6 @@ Le conseil d’administration du CEREMA a approuvé, fin avril, le projet strat�
 Le RST est composé d’une trentaine d’organismes à statut divers (établissements publics, services à compétence nationale, services techniques centraux) à finalité scientifique et technique. Le CGDD anime ce réseau, notamment en définissant ses orientations stratégiques, en organisant le partage de connaissances sur le contexte national et européen dans les thématiques du ministère. Il élabore et porte une vision stratégique du RST, qu’il décline en particulier dans l’élaboration des contrats d’objectifs des organismes dont il a la tutelle et en s’assurant du suivi de leur mise en œuvre.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p412-t151 pages=412 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -13672,7 +13269,6 @@ Le RST est composé d’une trentaine d’organismes à statut divers (établiss
 Ces crédits sont consacrés au financement d’études et d’actions destinées à l’accompagnement des acteurs privés et publics dans leurs démarches de développement durable, ainsi qu’à la mise en œuvre de cadres stratégiques pour la transition écologique (conférence environnementale, feuille de route, stratégie nationale 2014-2020). Ils financeront également les études prospectiveset les actions en faveur de la normalisation (soutien à l’Association française de normalisation AFNOR). Une partie de ces crédits est mobilisée par les DREAL :
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 413 -->
 
 - pour la promotion du développement durable au niveau local (études et manifestations dans le cadre de la territorialisation des enjeux et des objectifs du développement durable) ;
 
@@ -13697,7 +13293,6 @@ La dotation permet le financement des études et enquêtes réalisées par le se
 Pour le fonctionnement des services centraux du CGDD, y compris son service délocalisé à Orléans, la dotation est destinée au financement des frais de déplacement, de dépenses de formation, du remboursement de mises à disposition, de l'assistance à maîtrise d'ouvrage informatique, des prestations de service diverses et des dépenses de documentation (achat d'ouvrages, abonnements, enregistrements des fonds documentaires, système d'information documentaire de l'environnement), ainsi que le financement du fonctionnement du portail «www.toutsurlenvironnement.fr».
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### 6. Prévisions de rattachement de crédits par voie de fonds de concours ou d’attribution de produits
 
@@ -13732,7 +13327,6 @@ Les dépenses d’investissement correspondent principalement au financement du 
 - les études et actions menées en région dans le cadre du Pacte de solidarité écologique, notamment pour le Plan national de mobilisation pour les emplois et les métiers dans une économie verte, visant à mobiliser les filières professionnelles, le service public de l’emploi et de la formation, les partenaires sociaux, les ONG, les collectivités locales et les administrations sur les mutations en cours et prévisibles.
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 415 -->
 
 ### 3. Interventions pour la promotion du développement durable (HCPER) (690 000 € en AE et en CP)
 
@@ -13780,7 +13374,6 @@ Les modes d’actions de la fonction juridique sont :
 - la défense des intérêts de l’État et l’instruction des litiges ou le règlement amiable des différends ;
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - l’exécution des décisions de justice et le règlement financier des missions et contentieux relevant du programme ;
 
@@ -13835,7 +13428,6 @@ En moyenne, le coût d’un dossier de protection fonctionnelle est de 10 000 �
 Le coût moyen d'un accident est estimé à 35 582 € pour un dossier contentieux et à 4 805 € pour un dossier traité à l’amiable ( coût moyen 2013-2014).
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 417 -->
 
 A titre d’information, en 2014, s'agissant de dossiers « assureur » (où la responsabilité de l'État est engagée) ayant donné lieu à une indemnisation, 68% ont été réglés à l'amiable et 32% l’ont été par voie contentieuse, ce qui confirme la tendance pour les victimes et leurs avocats à assigner de plus en plus fréquemment l’État devant les tribunaux en cas de désaccord pour obtenir une indemnisation. L'enveloppe est répartie entre les services déconcentrés – DREAL (créances des tiers payeurs, honoraires de médecins et préjudices matériels) et l’administration centrale (dossiers pour les véhicules de l'administration centrale, et le règlement des préjudices corporels à l'amiable et l'exécution des décisions de justice). En 2014, le coût des accidents matériels et corporels traités en administration centrale (paiement des décisions de justice, transactions amiables, honoraires des médecins pour expertise d'une victime suite à un accident avec un véhicule de l’administration centrale, créances des tiers payeurs, accidents matériels des véhicules en administration centrale) s'élève à 352 422 €.
 
@@ -13863,7 +13455,6 @@ ACTION N° 03 4,7 %
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 La politique et la programmation des moyens transversaux de fonctionnement et de l’immobilier sont élaborées pour l’ensemble des services du MEDDE et du MLETR (hormis ceux qui relèvent du programme 333) par le responsable du programme 217. Une offre de qualité est recherchée, visant à fournir aux agents un service adapté à l’exercice de leurs missions dans un contexte de réduction des dépenses.
 
@@ -13906,7 +13497,6 @@ Le montant de la dotation qu’il était initialement prévu d’inscrire en pro
 - transfert de 3 816 € en AE et en CP au bénéfice du programme 216 « Conduite et pilotage des politiques de l'Intérieur » au titre des dépenses relatives à la plateforme chorus en lien avec le transfert du personnel de la DSCR au ministère de l’Intérieur ;
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 419 -->
 
 Le solde net de l’ensemble de ces transferts sortants s’élève à 1 869 055 € en AE et en CP pour le programme 217.
 
@@ -13953,7 +13543,6 @@ L’enveloppe dont le vote est demandé pour 2016 servira au financement des act
 - Autres dépenses de fonctionnement courant (2 172 808 € en AE et 2 022 808 € en CP)
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Il s'agit d'achats particuliers et spécifiques non couverts par les marchés de l'administration.
 
@@ -13992,7 +13581,6 @@ Ces crédits permettent de régler les loyers, charges locatives et charges fisc
 Ces crédits permettent de régler les redevances dues à France Domaine au titre de l'occupation de biens domaniaux par les services d'administration centrale (pôle Saint-Germain, Le Play et certains services en région). Jusqu'en 2017, l'Arche paroi Sud connaît une phase de travaux de rénovation et de réhabilitation dans le cadre d'un bail emphytéotique administratif (BEA), ce qui suspend pendant 2 ans le paiement de loyers budgétaires. En revanche, les charges de copropriété restent dûes. Ils permettent également le règlement des loyers budgétaires de la DTAM de Saint-Pierre-et-Miquelon. En effet, comme ce service n'exécute pas ses dépenses dans le cadre d'un BOP de gestion déconcentrée, il émarge sur la dotation de l'administration centrale. Enfin, sont inclus dans ce périmètre les loyers budgétaires qui seront dus au titre de l’occupation des locaux des ex-CETE par les services opérationnels du CPII (centre de prestations d’ingénierie informatique).
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 421 -->
 
 \3. Autres dépenses immobilières (26 272 892 € en AE et 21 585 692 € en CP) - Gardiennage (4 466 131 € en AE et en CP) Ces crédits sont destinés au financement des dépenses afférentes à la surveillance des locaux.
 
@@ -14033,7 +13621,6 @@ La dotation demandée doit permettre d’assurer le fonctionnement courant de l�
 - Congés bonifiés et frais de changement de résidence (2 894 571 € en AE et en CP)
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Ces frais intègrent les dépenses liées aux congés bonifiés et aux frais de changement de résidence (titres de transport, indemnités). Les dépenses prises en charge par le service concernent l’agent et sa famille.
 
@@ -14064,7 +13651,6 @@ L’enveloppe dont le vote est demandé pour 2016 sera consacrée au financement
 - Investissement immobilier des services déconcentrés (1 209 019 € en AE et 228 214 € en CP) Ces crédits permettent l’achèvement d'opérations immobilières engagées depuis plusieurs années.
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 423 -->
 
 ACTION N° 04 1,0 %
 
@@ -14106,7 +13692,6 @@ Pour ce qui concerne le SIRH, les objectifs correspondent à la déclinaison min
 - simplifier et rationaliser les procédures de gestion des ressources humaines ;
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - garantir la qualité des données de la gestion des ressources humaines et de la paye ;
 
@@ -14161,7 +13746,6 @@ Le montant de la dotation qu’il était initialement prévu d’inscrire en pro
 \2. L’accompagnement des opérations d’informatisation (7 116 697 € en AE et 6 831 697 € en CP) Cette sous-action permet le financement :
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 425 -->
 
 - du développement et du maintien du système de messagerie, d’annuaire et d’agenda, les systèmes de publication WEB (Intranet et Internet), la mise à disposition des outils collaboratifs, et enquêtes en ligne, le développement des plateformes de publication géomatiques et l’accès aux référentiels cartographiques ;
 
@@ -14218,7 +13802,6 @@ b- En titre 5, à hauteur de 3 352 923 € en AE et en CP, les activités suivan
 - autres évolutions du SIRH.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### 5. Système d’information « Finances » (1 064 034 € en AE et en CP)
 
@@ -14262,7 +13845,6 @@ Les crédits de personnel inscrits à l’action 5 couvrent trois types de dépe
 - les dépenses de prévention et indemnisation des risques professionnels liées aux accidents du travail pour les fonctionnaires pour un montant de 7,1 M€ qui se décomposent comme suit :
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 427 -->
 
 o pour les personnels non titulaires et les ouvriers des parcs et ateliers, 3,5 M€ qui sont destinés aux rentes et 0,9 M€ aux prestations en nature ; o pour les accidents de service des fonctionnaires, les dépenses 2015 sont estimées à 2,7 M€.
 
@@ -14308,7 +13890,6 @@ En plus des prestations individuelles interministérielles, le ministère consac
 Cette dotation revêt un caractère prioritaire dans le cadre de la politique d’action sociale conduite par le MEDDE et le MLETR et est consacrée au financement de la restauration collective des agents des MEDDE/MLETR. Depuis quelques années, la DGAFP et le Secrétariat général du Gouvernement ont entamé un chantier visant à harmoniser les restes à charge payés par  les agents utilisant les dispositifs de restauration collective. La dotation de 8,5 M€ prévue en PLF 2016 s'inscrit dans cette politique d'action sociale.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### 4. Crédits d’initiative locale (340 520 € en AE et en CP)
 
@@ -14351,7 +13932,6 @@ Les crédits demandés doivent permettre :
 Les dépenses afférentes à l’organisation des concours et des examens professionnels (environ 82 concours nationaux annuels) couvrent essentiellement les frais de locations de salles, de reprographie des sujets, de professionnalisation des membres de jurys d’examens ou de concours, de leurs frais de déplacement, et divers frais de logistique (frais postaux, etc.).
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 429 -->
 
 ### 3. Centres de valorisation des ressources humaines (5 332 053 € en AE et en CP)
 
@@ -14396,7 +13976,6 @@ Le programme 217 concourt au financement de trois écoles du ministère :
 L’ENPC est un établissement public à caractère scientifique, culturel et professionnel (EPSCP) de type Grand établissement, qualifié d’opérateur de l’État. C’est une école de niveau « Bac+5 », membre de la COMUE Université Paris-Est, qui forme ses élèves dans les cursus d’ingénieurs civils et élèves fonctionnaires, de masters, de mastères spécialisés et de formations doctorantes. Elle assure également la formation post-concours des recrutements professionnels des ingénieurs des ponts et chaussées fonctionnaires et des architectes et urbanistes de l’Etat.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### 2. L’école nationale des travaux publics de l’Etat (ENTPE) (19 262 508 € en AE et en CP)
 
@@ -14432,7 +14011,6 @@ ACTION N° 06 0,4 %
 Les questions relatives au développement durable, et en premier lieu au climat et à l'environnement, demandent une gouvernance internationale, une action au seul niveau national ne pouvant suffire. L’amorce de cette gouvernance a été lancée avec la négociation des trois conventions issues de la conférence de Rio (juin 1992) et notamment celle sur le climat. La France plaide pour une gouvernance mondiale de l'environnement en général, et du climat en particulier. Le MEDDE et le MLETR sont, avec le ministère des affaires étrangères et du développement international (MAEDI), en première ligne sur ces sujets et porteurs d'une diplomatie environnementale française, voire d'une diplomatie au service du développement durable s'appuyant sur quelques thématiques prioritaires. Le contexte international est en évolution constante, tant dans la forme avec la mise en place d’une Agence des Nations unies pour l’Environnement qui s’est réunie pour la première fois en 2014, que sur des questions de fond avec en 2015 les négociations internationales destinées à définir de nouveaux objectifs de développement durable, ou la recherche circonstanciée d’un nouvel accord mondial sur le climat qui fait l’objet de la conférence des Parties Paris-Climat-2015 et qui continuera d’occuper la France chargée d’assurer, pendant l’année 2016, la présidence de la convention cadre des Nations unies sur les changements climatiques. En outre, le MEDDE et le MLETR doivent être en mesure d'expliquer à leurs partenaires étrangers les orientations du Gouvernement en matière d'urbanisme, d'aménagement du territoire, de logement, d'écologie, de développement durable, d'énergie et de transports.
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 431 -->
 
 Pour faire valoir leurs positions, le MEDDE et le MLETR s'appuient en premier lieu sur l'échelon européen, ce qui rend indispensable une imbrication étroite entre le suivi des questions communautaires et multilatérales. Le secrétariat général (direction des affaires européennes et internationales - DAEI) pilote l’activité des ministères en la matière et développe une expertise propre en particulier dans le domaine des négociations internationales sur le changement climatique.
 
@@ -14469,7 +14047,6 @@ Dans le domaine des relations multilatérales, les crédits de fonctionnement se
 - les relations avec les acteurs extérieurs à l’administration et la société civile.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### 2. Participation à l'élaboration des normes et de la législation dans le cadre communautaire (153 000 € en AE et en CP)
 
@@ -14525,7 +14102,6 @@ ACTION N° 07 20,1 %
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 433 -->
 
 L’action 7 « Personnels œuvrant pour les politiques du programme CPPEDMD » du programme 217 regroupe 7 352 ETPT.
 
@@ -14580,7 +14156,6 @@ ACTION N° 08 25,2 %
 Le responsable du programme « Infrastructures et services de transports » effectue la répartition de ces moyens entre les différents services centraux et déconcentrés qui concourent à sa politique, dans le cadre du dialogue de gestion avec les responsables des « budgets opérationnels de programme » (BOP). Une application ministérielle spécifique a été développée et déployée, afin de suivre et de rendre compte précisément des moyens effectivement consacrés par les services aux différents programmes, dont «Infrastructures et services de transports ». Ils comprennent les effectifs en charge des transports dans :
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 - les services déconcentrés : directions régionales de l’environnement, de l’aménagement et du logement (DREAL), directions de l’environnement, de l’aménagement et du logement (DEAL) en outre-mer, direction départementales des territoires (DDT), directions interdépartementales des routes (DIR) , – le réseau scientifique et technique du ministère (centre d’études des tunnels, service technique des remontées mécaniques et des transports guidés, centre national des ponts de secours) ;
 
@@ -14615,7 +14190,6 @@ Ils représentent 71 % du total des ETPT. L’entretien et l’exploitation du r
 - l'amélioration du service à l’usager dans le cadre des activités de gestion de trafic et d’information routière.
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 435 -->
 
 Sur le réseau routier national métropolitain, les effectifs correspondant à l’entretien et l’exploitation sont ceux des 11 directions interdépartementales des routes. Il subsiste par ailleurs environ 400 ETPT en DEAL pour gérer le réseau routier national conservé par l’État en Outre-mer (Guyane, Mayotte et Saint-Pierre et Miquelon).
 
@@ -14653,7 +14227,6 @@ En 2016, les effectifs exerçant des missions de sécurité routière relevant d
 Ainsi, en 2016, 26 ETPT budgétés sur le programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » vont participer aux missions de sécurité routière relevant du MEDDE et notamment la rédaction des avis sur les projets d’aménagement routiers des collectivités locales ou de l’Etat et sur l’implantation des radars sur le réseau national, ainsi que des avis concernant la définition et la gestion du réseau des routes à grande circulation.
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ACTION N° 11 7,6 %
 
@@ -14708,7 +14281,6 @@ ACTION N° 13 9,7 %
 RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 437 -->
 
 Les personnels œuvrant pour le programme 113 « Paysages, eau et biodiversité » (PEB), ainsi que la masse salariale correspondante, sont comptabilisés dans l’action 13 du programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables ». Cette action, intitulée « Personnels œuvrant pour les politiques du programme paysages, eau et biodiversité », regroupe les effectifs de la direction de l’eau et de la biodiversité, d’une partie de la sous-direction de la qualité du cadre de vie de la direction de l’habitat, de l’urbanisme et des paysages, ainsi que les effectifs des services déconcentrés (DREAL et DDT(M)) agissant dans les domaines des sites, des paysages, de la publicité, de l'évaluation environnementale et des ressources naturelles (eau, biodiversité et ressources minérales non énergétiques).
 
@@ -14744,7 +14316,6 @@ ACTION N° 16 9,7 %
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Cette action « en miroir » identifie les personnels affectés tant en administration centrale qu’en services déconcentrés (DREAL, DEAL, DRIEE et DDT(M)) œuvrant pour le programme 181 « Prévention des risques » dont les principales politiques menées sont les suivantes :
 
@@ -14771,7 +14342,6 @@ Les activités qui sont développées s’organisent selon les champs principaux
 Gestion de l’après-mine. L’action vise à limiter le plus possible l’effet des séquelles éventuelles des exploitations minières sur la sécurité des personnes et des biens en supprimant les risques miniers résiduels par des travaux de mise en sécurité (comblement de cavités, création d’exutoires empêchant la remontée de nappes d’eau, dépollution des sols, captage de gaz de mine par exemple) et en gérant les installations hydrauliques et de sécurité transférées à l’État par les anciens exploitants à la fin des concessions minières.
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 439 -->
 
 ACTION N° 22 0,4 %
 
@@ -14816,7 +14386,6 @@ Cette action « en miroir » identifie les personnels œuvrant pour les politiqu
 <!-- /tableau -->
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Autres 0
 
@@ -14835,7 +14404,6 @@ La direction générale est aussi coordinatrice des politiques d’adaptation au
 - territorialisation des politiques énergie-climat, en particulier la mise en œuvre de la transition énergétique dans les territoires ainsi que les outils de planification, dont les schémas régionaux air-énergie-climat, - qualité de l’air (surveillance, planification (plans de protection de l’atmosphère)), - énergies renouvelables : schémas éoliens régionaux, schémas de raccordement des énergies renouvelables aux réseaux, projets éolien offshore, - transport et distribution d’électricité et gaz (dont instruction des projets d’infrastructure), - exploration et production d’hydrocarbures, - suivi et contrôle des concessions hydroélectriques. L’activité véhicules a vu ses effectifs décroître depuis le milieu des années 2000 (externalisation du contrôle des poids lourds, simplification de certaines procédures), tandis que les autres activités connaissent une forte montée en puissance.
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 441 -->
 
 ACTION N° 24 0,1 %
 
@@ -14882,7 +14450,6 @@ Son plafond autorisé d’emplois pour 2016 s’élève à 7 ETPT (6 A et 1 B).
 Les crédits de fonctionnement de la CNDP sont destinés à couvrir diverses dépenses qui varient en fonction du nombre de débats publics réalisés dans l’année (frais de déplacement et expertises). Les débats représentent une part majeure du budget de la CNDP. Le solde de la dotation permet de financer des actions de publication, de pédagogie et de méthodologie de la Commission, ainsi que le fonctionnement courant de l'organisation.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 Des évolutions législatives visant à la démocratisation du dialogue environnemental devraient intervenir fin 2015 avec effet dès 2016. Elles prévoient un renforcement des missions dévolues à la CNDP, ce qui justifie le maintien des crédits au niveau de ceux attribués dans le cadre du PLF 2015.
 
@@ -14920,7 +14487,6 @@ Le nombre d’ETPT rattachés à cette action est maintenu à 12 en 2016, compre
 <!-- /tableau -->
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 217 443 -->
 
 Les crédits de l’ACNUSA de titre 3 sont destinés à couvrir ses dépenses dans les trois domaines suivants : fonctionnement général, études, communication et documentation.
 
@@ -14931,7 +14497,6 @@ Les études, évaluées à 160 000€ pour 2016, dans le domaine du bruit et de 
 La communication et la documentation est un poste important, programmé à hauteur de 130 000 €) qui permet à l’ACNUSA de remplir le rôle qui lui a été confié par la loi d’information du public (conception et édition du rapport annuel d’activités et de brochures diverses, diffusion d’études, enrichissement de son site internet), et de contribuer au débat en matière d’environnement aéroportuaire (rencontres avec des élus français et européens, professionnels, associations de riverains, etc.).
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLF 2016 -->
 
 ## OPÉRATEURS
 
@@ -14971,7 +14536,6 @@ La communication et la documentation est un poste important, programmé à haute
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la OPÉRATEURS mobilité durables Programme n° 217 445 -->
 
 <!-- tableau id=p445-t150 pages=445 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -14992,7 +14556,6 @@ La communication et la documentation est un poste important, programmé à haute
 Rappel du schéma d’emplois 2016 en ETP (10) -114
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLF 2016 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -15025,7 +14588,6 @@ La subvention pour charges de service public pour 2016 doit permettre au CEREMA 
 La baisse du montant de la subvention par rapport à celui de 2015 provient en premier des décisions prises dans le cadre de la programmation triennale 2015-2017, qui a prévu une diminution de 4 M€ par rapport à 2015.
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la OPÉRATEURS mobilité durables Programme n° 217 447 -->
 
 Cette diminution a en outre été appliquée sur la base de la subvention effectivement disponible de 2015 avant mise en réserve, et en tenant compte des mesures gouvernementales d’économies transversales au budget de l’Étatqui s’appliquent à l’ensemble des établissements publics (décret 2015-402 du 09 avril 2015 et décret 2015-639 du 09 juin 2015). Elle s’appuie également sur la valorisation de la diminution du plafond d’emplois de l’établissement.
 
@@ -15075,7 +14637,6 @@ Le compte financier 2014 du CEREMA a été voté le 29 avril 2015.
 Lors de sa création au 1er janvier 2014, le CEREMA a démarré son fonctionnement sans fonds de roulement. Le premier Budget initial a été voté en juin 2014 : à cette période le CEREMA a évalué son  fonds de roulement à 11 K€ et sa trésorerie à 724 K€.
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLF 2016 -->
 
 ### DÉPENSES 2015 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -15126,7 +14687,6 @@ La réalisation 2014 est issue du document prévisionnel de gestion des emplois 
 L’École nationale des ponts et chaussées (École des Ponts ParisTech) est un grand établissement au sens de l’article L717-1 du code de l’éducation (décret n°93-1289 du 8 décembre 1993) dont l’origine remonte à 1747 ce qui en fait une des plus anciennes écoles d’ingénieurs. Le ministre chargé du développement durable assure la tutelle de l’établissement. Ceci conduit tout naturellement l'École des Ponts ParisTech à placer le développement durable au cœur de sa stratégie tant au niveau de la formation (former les futurs décideurs à la durabilité) que de la recherche (construire une expertise sur le développement durable), intégrant les problématiques sociétales, le développement économique et les problématiques sociales, environnementales et énergétiques, promouvant un principe de précaution raisonné. Au terme de l’article 2 de son statut «l’École nationale des ponts et chaussées a pour mission principale la formation initiale et continue d’ingénieurs possédant des compétences scientifiques, techniques et générales de haut niveau, les rendant aptes à exercer des fonctions de responsabilité dans les domaines de l’équipement, de la construction, des transports, de l’industrie et de l’environnement. Dans les domaines de sa compétence, l’école mène des actions de recherche et participe à la diffusion des connaissances. Elle exerce ses activités sur le plan national et international.»
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la OPÉRATEURS mobilité durables Programme n° 217 449 -->
 
 L’École des Ponts ParisTech dispense les formations suivantes à plus de 2 000 élèves dont 1/4 de femmes (données année académique 2014-2015) :
 
@@ -15147,7 +14707,6 @@ L’alternance est un élément essentiel de la formation d’ingénieur à l'É
 L’École des Ponts ParisTech dispose de 11 laboratoires et centres d’enseignement et de recherche, pour la plupart communs ou associés à d'autres organismes d'enseignement supérieur et de recherche (École polytechnique, École normale supérieure, École des hautes études en sciences sociales (EHESS), Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR), AgroParisTech, Université Paris-Est Marne-la-Vallée (UPEM), Université Paris-Est Créteil (UPEC)), dont les thèmes sont très diversifiés : mécanique des fluides, géotechnique, mathématiques appliquées, informatique et calcul scientifique, analyse des matériaux, eau et environnement, analyse socio-économique, techniques, territoires et société, météorologie. Six de ces unités de recherche sont associées au CNRS.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLF 2016 -->
 
 L’École des Ponts ParisTech a été très active dans la démarche des investissements d'avenir et a d'ailleurs confirmé son excellence académique en étant partie prenante dans 6 Labex (Futurs urbains, SITES, Bézout, L-IPSL, OSE et MMCD). Plusieurs chaires d'enseignement et de recherche mettent en œuvre sur le long terme une relation autour d'une thématique que l'entreprise partenaire souhaite soutenir via son action de mécénat. Ainsi, 15 chaires sont en place avec des partenaires comme la Société Générale, EdF, GdF, la Fondation européenne pour les énergies de demain, Vinci, Total, Renault, Schneider Electric, Air Liquide, Lafarge, STIF, Véolia, Bouygues construction, Saint-Gobain, Suez Environnement, la SNCF, Eurotunnel, etc. L'École des Ponts ParisTech travaille quotidiennement avec le réseau scientifique et technique du ministère de l’écologie, du développement durable et de l'énergie (MEDDE), au sein duquel les échanges sont très nombreux.
 
@@ -15175,7 +14734,6 @@ Le prochain contrat d’objectifs qui couvrira la période 2015-2019 est en cour
 <!-- /tableau -->
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la OPÉRATEURS mobilité durables Programme n° 217 451 -->
 
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
@@ -15232,7 +14790,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLF 2016 -->
 
 Une nouvelle catégorie est ajoutée au tableau afin de faire apparaître la politique de l’école de mise en valeur de son patrimoine et de son fonds documentaire historique mis à disposition des chercheurs à travers une numérisation des documents. 44 % des dépenses sont destinés à la recherche, 31 % aux fonctions support et 21,5 % à l’enseignement. Les 3,5 % restant sont destinés à la diffusion des connaissances (acquisition de documentation, numérisation de la documentation et diffusion sur le site de l’école). On constate que la part « personnel » représente 68 % des dépenses et la part « fonctionnement » 24 % des dépenses, alors que l’investissement ne représente que 8 %.
 
@@ -15264,7 +14821,6 @@ L’École nationale des travaux publics de l'État (ENTPE) est un établissemen
 Au terme de l’article 3 du décret de création en tant qu’établissement public, «l’école a pour missions principales le recrutement et la formation initiale et continue d’ingénieurs possédant des compétences scientifiques, techniques et générales les rendant aptes à exercer des fonctions de direction, d’encadrement, d’expertise, d’étude, d’administration, de recherche ou d’enseignement, dans les domaines de l’équipement, de l’urbanisme, de l’aménagement, de la construction, des transports, de l’industrie et de l’environnement. L’école contribue à la formation initiale et continue des cadres du ministère de l’écologie, du développement durable et de l’énergie et du ministère du logement, de l’égalité des territoires et de la ruralité, notamment celles des ingénieurs des travaux publics de l’État.
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la OPÉRATEURS mobilité durables Programme n° 217 453 -->
 
 L’école peut participer aux formations initiale et continue des fonctionnaires territoriaux. Dans les domaines de sa compétence, l’école mène des actions de recherche et participe à la diffusion des connaissances. L’école délivre soit les titres d’ingénieur, soit les diplômes nationaux pour lesquels elle a été habilitée par l’autorité compétente. Elle peut également délivrer des diplômes qui lui sont propres. Elle conduit des actions internationales dans les domaines relevant de sa compétence.»
 
@@ -15301,7 +14857,6 @@ Depuis la rentrée universitaire 2011-2012, en complément du mastère spéciali
 - «Tunnels et ouvrages souterrains : de la conception à l’exploitation». Ces quatre mastères spécialisés ont accueilli un effectif total de 69 étudiants pour l’année 2014-2015.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLF 2016 -->
 
 ### Recherche et diffusion des connaissances
 
@@ -15327,7 +14882,6 @@ L’école compte aujourd’hui 41 accords avec 35 institutions étrangères. Un
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2016 Conduite et pilotage des politiques de l'écologie, du développement et de la OPÉRATEURS mobilité durables Programme n° 217 455 -->
 
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
@@ -15387,7 +14941,6 @@ Avertissement : les dépenses 2015 présentées par destination n’incluent pas
 <!-- /tableau -->
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 OPÉRATEURS PLF 2016 -->
 
 39% des dépenses sont destinés aux fonctions support et au management, 33,3% à l’enseignement et 27,4% à la recherche. Le personnel est le premier poste de dépense à 62%, suivi du fonctionnement (25%) et de l’investissement (13%).
 

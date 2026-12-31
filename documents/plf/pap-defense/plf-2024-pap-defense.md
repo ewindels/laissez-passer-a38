@@ -206,7 +206,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Défense
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Défense Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -243,7 +242,6 @@ Le budget 2024 prévoit des crédits de masse salariale supplémentaires pour r�
 - 184 M€ de mesures entrant en vigueur en 2024, dont 108 M€ au titre des mesures adoptées lors du rendez-vous salarial de juin 2023 et 76 M€ au titre de mesures catégorielles spécifiques au ministère (dont 65 M€ de mesures nouvelles). Cet effort, orienté vers la fidélisation et l’attractivité, va de pair avec un ajustement des créations d’emplois par rapport à la cible fixée en LPM. Le budget 2024 constitue ainsi une première mobilisation des possibilités offertes par le dernier alinéa de l’article 7 de la LPM : constatant le dynamisme du marché du travail en 2023, le ministère a choisi d’adapter sa cible d’effectifs pour renforcer les mesures d’attractivité et de fidélisation.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Défense Mission 11 -->
 
 L’année 2024 sera ainsi marquée par un effort significatif sur la part indiciaire des rémunérations des militaires. Tout d’abord, elle verra la concrétisation des mesures annoncées lors du rendez-vous salarial de juin 2023. La revalorisation de la valeur du point d’indice de la fonction publique de 1,5 % dès juillet 2023 – un an après la revalorisation historique du point d’indice de 3,5 % –, l’attribution de 5 points d’indice majoré à compter de janvier 2024, le relèvement des « bas de grilles » des agents de catégories B et C, la revalorisation des indemnités forfaitaires des jours du compte épargne temps ou le relèvement de la prise en charge des frais de transports, sont autant de mesures interministérielles qui contribueront à mieux rémunérer, et à protéger la rémunération des agents du ministère de l’inflation. Enfin, ces transpositions de mesures interministérielles seront complétées par des mesures catégorielles et non catégorielles spécifiques visant à renforcer l’attractivité, la fidélisation et l’expertise des militaires du rang et des sous-officiers.
 
@@ -262,7 +260,6 @@ Elle poursuivra le renforcement des forces morales et de la cohésion nationale,
 Les directions et services de soutien poursuivront et accentueront leur transformation, qui sera adossée à la révolution numérique. Un important effort de subsidiarité sera notamment engagé.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Défense Mission Présentation stratégique de la mission PLF 2024 -->
 
 <!-- tableau id=p012-t164 pages=12 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -296,7 +293,6 @@ Les directions et services de soutien poursuivront et accentueront leur transfor
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Défense Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -702,10 +698,8 @@ Les directions et services de soutien poursuivront et accentueront leur transfor
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Défense Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Défense Mission 21 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -787,10 +781,8 @@ Les directions et services de soutien poursuivront et accentueront leur transfor
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Défense Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Défense Mission 23 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -838,7 +830,6 @@ Les directions et services de soutien poursuivront et accentueront leur transfor
 ##### MINISTRE CONCERNÉ : SÉBASTIEN LECORNU, MINISTRE DES ARMÉES
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Environnement et prospective de la politique de défense Programme n° 144 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -867,7 +858,6 @@ L’année 2024 s’inscrit dans le cadre de la nouvelle loi de programmation mi
 La direction du renseignement et de la sécurité de la défense (DRSD) a bénéficié d’un cadrage en LPM en cohérence avec ses besoins. Face à une menace toujours évolutive et permanente, elle s’organise pour répondre aux défis du monde actuel. Le terrorisme apparaît comme une menace durable sur le territoire national et appelle donc une poursuite de la modernisation des dispositifs de protection de la sphère de défense. L’intensification de la compétition des États-puissances et l’hypothèse d’un engagement majeur impliquent également un effort supplémentaire en matière de contre-espionnage et de contre-ingérence économique. Enfin, les attaques cyber sont en forte croissance et deviennent plus complexes tandis que les opérations d’influence visant la sphère défense se généralisent. La DRSD poursuivra le développement d’un outil lié à la cyberdéfense, notamment destiné à protéger les entreprises de la BITD, non couvertes par l’ANSSI. Les nouvelles menaces hybrides exigent de la DRSD un niveau d’activité particulièrement soutenu et une adaptation permanente face à l’évolution de la menace. Le Service poursuit la modernisation de ses outils pour être plus efficient et traiter de plus grandes quantités d’informations tout en maîtrisant la croissance de ses effectifs. En 2024, l’évolution de la DRSD se traduira par la livraison du bâtiment de 646 places de la direction centrale, la poursuite du développement de SIRCID et des équipements du Service en matériels techniques ainsi que l’amélioration de la capacité cyber.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Présentation stratégique Programme n° 144 27 -->
 
 ##### Soutenir la recherche stratégique au profit des études de prospective et de stratégie de défense
 
@@ -880,7 +870,6 @@ La prospective des systèmes de forces cherche à évaluer les nouvelles menaces
 S’agissant des études amont, la programmation 2024 permettra de mettre en œuvre la première année de la nouvelle LPM 2024-2030, qui propose un nouvel équilibre entre la préparation des programmes, l’accélération du passage à l’échelle et la prospection des technologies de rupture. Quatre modes d’action complémentaires, déclinés dans le document de référence de l’orientation de l’innovation de défense, seront mis en œuvre : un appui sur des démonstrateurs d’envergure (pour accélérer le développement en boucle courte) ; l’exploration des technologies de rupture très amont ; le soutien des filières critiques et le renforcement de la souveraineté ; l’ouverture à de nouveaux modes de captation (afin d’accélérer les passages à l’échelle opérationnels). Les principaux engagements de 2024 porteront sur la préparation du renouvellement des capacités de renseignement et de télécommunications spatiales, les études des capacités majeures du combat terrestre du futur, les technologies qui concourent au programme SCAF (Système de combat aérien du futur) et aux évolutions du programme Rafale, la poursuite des travaux de coopération franco-britannique sur le futur missile de croisière et des études sur les thématiques d’innovation telles que les armes à énergie dirigée, l’hypervélocité, l’intelligence artificielle et systèmes autonomes, la maîtrise du spectre électromagnétique et la guerre électronique étendue, les nouvelles technologies de communication, les capteurs à l’ère des technologies quantiques, les nouvelles technologies de l’énergie, la discrétion et la furtivité, et enfin le calcul quantique. Le fonds d’investissement en capital-risque Fonds Innovation Défense poursuivra ses investissements dans les entreprises développant des technologies d’intérêt défense, duales et transversales aux différents systèmes de défense. Le fonds d’investissement DEFINVEST poursuivra son action, consistant à sauvegarder des PME d’intérêt stratégique pour la sphère défense par des dotations en capital. Enfin, l’effort financier en faveur des organismes de recherche
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Environnement et prospective de la politique de défense Programme n° 144 Présentation stratégique PLF 2024 -->
 
 (ONERA, institut franco-allemand de Saint-Louis) et des écoles d’ingénieurs sous tutelle du ministère des Armées sera accentué, en cohérence avec les contrats d’objectifs et de performances.
 
@@ -911,7 +900,6 @@ La DGRIS pilote l’action internationale du ministère des Armées, en y associ
 ##### INDICATEUR 4.2 : Taux de progression des études
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Objectifs et indicateurs de performance Programme n° 144 29 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -950,7 +938,6 @@ L’indicateur, représentatif de la fonction « habilitation », agglomère d
 Pour mesurer de manière plus précise la tendance, la DRSD tient compte des délais réglementaires effectifs.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Environnement et prospective de la politique de défense Programme n° 144 Objectifs et indicateurs de performance PLF 2024 -->
 
 Le niveau d’habilitation nécessaire pour occuper chaque poste de travail est défini précisément et le renouvellement de l’habilitation du personnel est périodique en fonction du niveau d’habilitation.
 
@@ -1005,7 +992,6 @@ Dénominateur : nombre total de sites et de sociétés titulaires de marchés c
 La DRSD a fait évoluer cet indicateur, conformément aux recommandations de la Cour des comptes.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Objectifs et indicateurs de performance Programme n° 144 31 -->
 
 La DRSD a été amenée à revoir la cible de son indicateur 1.2 dans la mesure où le périmètre de référence des sites à inspecter a augmenté de 15 % par rapport à l’an passé. Cette augmentation est due à l’instruction ministérielle n° 1 du 1er juillet 2021 qui retire à l’inspection des armées (IdA) les inspections des sites nucléaires mais également à l’augmentation du nombre de sites détenant des informations et supports classifiés.
 
@@ -1046,7 +1032,6 @@ L’indicateur mesure la performance annuelle dans la maturation de ces technolo
 Cette méthodologie (TRL) est reconnue au niveau international dans le domaine des sciences et des technologies (S&T), utilisée par des organismes dont l’Agence Européenne de Défense, la Commission Européenne, le Commissariat à l’Énergie Atomique et aux énergies alternatives, sur des domaines analogues aux études amont notamment dans les domaines de la recherche, de l’innovation, mais aussi ceux de l’industrie spatiale, de l’aéronautique de défense…
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Environnement et prospective de la politique de défense Programme n° 144 Objectifs et indicateurs de performance PLF 2024 -->
 
 Source des données : DGA / AID.
 
@@ -1085,7 +1070,6 @@ L’indicateur est calculé à partir de données extraites du système d’info
 Mode de calcul : cet indicateur mesure le délai écoulé entre la date à laquelle une demande de licence est déclarée « recevable » et la date d’achèvement de l’instruction de cette demande par le ministère des Armées.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Objectifs et indicateurs de performance Programme n° 144 33 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1128,7 +1112,6 @@ L’indicateur taux de réalisation est le rapport entre AE consommées et AE pr
 En cohérence avec les priorités de la loi de programmation militaire 2024-2030 et sous la coordination de l’Agence de l’Innovation de Défense, les crédits accordés à l’innovation doivent consolider la supériorité technologique et garantir la maîtrise des nouveaux champs de conflictualité comme le domaine spatial.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Environnement et prospective de la politique de défense Programme n° 144 Objectifs et indicateurs de performance PLF 2024 -->
 
 La prévision fixée pour 2024 (100 %) prend en compte le fait que les études amont ont pour vocation d’explorer des voies technologiques prometteuses et de se fixer un objectif ambitieux dans ce nouveau champ de conflictualité.
 
@@ -1163,7 +1146,6 @@ L’indicateur taux de progression est le rapport entre SP réalisée et SP pré
 Le taux de 100 %, correspond à un avancement nominal des études ainsi que des développements des démonstrateurs.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Environnement et prospective de la politique de défense Programme n° 144 35 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1224,7 +1206,6 @@ Le taux de 100 %, correspond à un avancement nominal des études ainsi que des
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Environnement et prospective de la politique de défense Programme n° 144 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p036-t227 pages=36 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1250,7 +1231,6 @@ Le taux de 100 %, correspond à un avancement nominal des études ainsi que des
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Environnement et prospective de la politique de défense Programme n° 144 37 -->
 
 <!-- tableau id=p037-t225 pages=37 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -1283,7 +1263,6 @@ Le taux de 100 %, correspond à un avancement nominal des études ainsi que des
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -1307,7 +1286,6 @@ Le taux de 100 %, correspond à un avancement nominal des études ainsi que des
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 39 -->
 
 <!-- tableau id=p039-t439 pages=39 -->
 - **Titre** : SYNTHÈSE PAR OS ET PAR TITRE
@@ -1347,7 +1325,6 @@ Le taux de 100 %, correspond à un avancement nominal des études ainsi que des
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p040-t302 pages=40 -->
 - **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TF (EN M€)
@@ -1385,7 +1362,6 @@ Le taux de 100 %, correspond à un avancement nominal des études ainsi que des
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 41 -->
 
 ### Dépenses pluriannuelles
 
@@ -1424,7 +1400,6 @@ Le taux de 100 %, correspond à un avancement nominal des études ainsi que des
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2024 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1453,7 +1428,6 @@ Le taux de 100 %, correspond à un avancement nominal des études ainsi que des
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 43 -->
 
 ### Justification par action
 
@@ -1494,7 +1468,6 @@ La direction générale de la sécurité extérieure (DGSE), dont les missions s
 L’année 2024 s’inscrit dans le cadre de la nouvelle loi de programmation militaire 2024-2030 qui permet à la DGSE de faire face aux défis techniques et capacitaires auxquels elle est confrontée et de préserver son autonomie stratégique.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2024 -->
 
 À cet effet, la DGSE poursuit ses efforts dans les domaines majeurs de la cyberdéfense ou l’exploitation massive des données avec des objectifs renouvelés en matière d’adaptation et de résilience. Corrélativement à ces axes de travail, la DGSE intensifie ses actions de développement des dispositifs techniques mutualisés dont les ressources financières qui y sont consacrées poursuivent leur croissance, et bénéficient à l’ensemble de la communauté nationale du renseignement.
 
@@ -1531,7 +1504,6 @@ L’OS FAS supporte les dépenses de fonctionnement courant liées aux soutiens 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 45 -->
 
 ##### OS AOP
 
@@ -1589,7 +1561,6 @@ La ressource en AE intègre :
 [^265]: 265 787 629 184 800 000 450 587 629 366 860 000
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2024 -->
 
 - les besoins relatifs aux différents modes de recueil du renseignement (origines humaine, opérationnelle, électromagnétique, informatique et image), incluant l’acquisition de matériels techniques opérationnels, ainsi que le soutien-support et la logistique technique inhérents aux opérations ;
 
@@ -1631,7 +1602,6 @@ En 2024, une affectation complémentaire de 184,8 M€ est prévue dont 183,8 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 47 -->
 
 #### SOUS-ACTION
 
@@ -1664,7 +1634,6 @@ Les dépenses de fonctionnement des programmes de la mission défense sont répa
 L’OS AOP comprend les crédits de fonctionnement liés aux déplacements des personnels de la DRSD par voie aérienne ainsi qu’une partie des missions en métropole.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2024 -->
 
 L’OS FAS supporte les dépenses de fonctionnement courant directement liées à l’activité spécifique de la DRSD. Elle rassemble les crédits de formation, les crédits de communication et les dépenses de fonctionnement du site de la direction centrale.
 
@@ -1710,7 +1679,6 @@ La devise de la DRSD est « renseigner pour protéger ». Cette devise traduit
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 49 -->
 
 Les dépenses de l’OS RENS augmentent de 17 % en AE (+4 M€) et diminuent de 16 % en CP (-9,1 M€) en raison d’évolutions principalement liées aux OB suivantes :
 
@@ -1755,7 +1723,6 @@ L’évolution des crédits dédiés à cette OB (+3,6 M€ en AE soit +40,2 %
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p050-t174 pages=50 -->
 - **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN M€)
@@ -1807,7 +1774,6 @@ L’évolution des crédits dédiés à cette OB (+3,6 M€ en AE soit +40,2 %
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 51 -->
 
 <!-- tableau id=p051-t157 pages=51 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1845,7 +1811,6 @@ La ressource présentée au titre du PLF 2024 s’élève à 9,8 M€ en autori
 En 2024, le soutien à la recherche stratégique et l’innovation, le développement des mesures de soutien direct à la recherche universitaire, la consolidation du modèle économique des think tanks, l’internationalisation et la mobilisation des acteurs français de la recherche seront renforcés.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2024 -->
 
 ##### DÉPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -1885,7 +1850,6 @@ Dans le cadre du soutien apporté par le ministère des Armées à la recherche 
 Les crédits de l’OB « EPS » augmentent de 27 % en AE et de 11 % en CP par rapport à la LFI 2023 afin de poursuivre le renforcement des actions de soutien à la recherche stratégique par le financement d’observatoires, d’études de prospective stratégique et de consultances en 2024.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 53 -->
 
 ##### OB - Programmes personnalités d’avenir et post-doctorat
 
@@ -1924,7 +1888,6 @@ Les EOTO éclairent, dans les domaines opérationnels et techniques, les réflex
 - élaborer les environnements de mise en situation et les outils spécifiques à l’études des architectures capacitaires futures.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2024 -->
 
 Une valorisation fiabilisée des EOTO est effectuée à l’occasion de l’élaboration du plan annuel des études à caractère opérationnel et technico-opérationnel (PETO), soumis à la validation du CETO en décembre N-1.
 
@@ -1964,7 +1927,6 @@ La part de la sous-action n° 0144-07-02 retracée dans l’opération stratég
 Les crédits de l’OS « Dissuasion » augmentent de 53,7 % en AE et en CP par rapport à la LFI 2023.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 55 -->
 
 ##### OPÉRATION STRATÉGIQUE : PROSPECTIVE ET PRÉPARATION DE L’AVENIR (PPA)
 
@@ -2002,7 +1964,6 @@ Un triple objectif est poursuivi :
 - disposer des compétences industrielles et étatiques permettant de réaliser les programmes futurs, dans un cadre national ou en coopération ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2024 -->
 
 - susciter et accompagner l’innovation dans les domaines intéressant la défense, au travers de dispositifs de recherche coordonnés avec l’agence nationale pour la recherche (ANR), ou en favorisant la compétitivité et l’accès au marché de la défense aux PME/PMI et aux entreprises de taille intermédiaire (ETI).
 
@@ -2027,7 +1988,6 @@ L’évolution du renseignement d’intérêt militaire vers plus de précision 
 Les études du domaine de l’information et du renseignement portent ainsi en particulier sur les technologies de recueil et de traitement des images, de guerre électronique (détection, interception, localisation des émissions électromagnétiques), d’exploitation et de traitement des données de renseignement, ainsi que sur les technologies relatives aux moyens de communications. Elles incluent les travaux visant à améliorer la protection des systèmes d’information, des systèmes d’armes mais aussi des systèmes industriels critiques.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 57 -->
 
 ##### Espace
 
@@ -2058,7 +2018,6 @@ Les études sur la santé du militaire concernent quant à elles le maintien de 
 Ce domaine a pour enjeu la préservation des compétences, la maturation de technologies transverses à plusieurs domaines ou pour lesquelles un potentiel de rupture est détecté. Ceci concerne en particulier :
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2024 -->
 
 - les matériaux et composants : des études sont conduites pour couvrir les besoins spécifiquement militaires, mais aussi en termes de méthodologies de gestion des risques liés à l’utilisation de matériaux et composants civils dans des conditions militaires ;
 
@@ -2108,7 +2067,6 @@ L’année 2024 verra la poursuite de l’effort en termes de captation en cycle
 Dans le domaine du combat aérien, les études de maturation des briques technologiques utilisables par les aéronefs du système de combat aérien futur, se poursuivront. Les études contribuant à la préparation des évolutions du Rafale donneront lieu à des études complémentaires, principalement dans les domaines de la localisation et la guerre électronique. Les principaux résultats attendus en 2024 concernent technologies des futurs armements guidés et les effecteurs de guerre électronique.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 59 -->
 
 Dans le domaine de l’aéromobilité, les travaux d’études sur différentes technologies afin de garantir l’accès dans les espaces aériens contestés se poursuivront avec des évaluations attendues en 2024. En adéquation avec la démarche de développement durable du ministère, les essais de fonctionnement sur les turbomachines d’hélicoptères avec des carburant d’aviation durable se poursuivront.
 
@@ -2137,7 +2095,6 @@ Dans le domaine du combat terrestre, les engagements continueront de porter prin
 Les études sur la robotique terrestre et l’hybridation de blindés se poursuivront.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2024 -->
 
 Les travaux conduits dans le domaine de la défense NRBC et de la santé du militaire en opérations seront poursuivis en 2024.
 
@@ -2191,7 +2148,6 @@ Les principales études portent, en 2024, sur :
 - la pérennité de l’invulnérabilité des sous-marins nucléaires lanceurs d’engins ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 61 -->
 
 - la maturité des technologies pour les évolutions du missile M51 ;
 
@@ -2233,7 +2189,6 @@ ONERA
 L’Office national d’études et de recherches aérospatiales (ONERA) a pour mission de développer, d’orienter, de coordonner et de promouvoir les recherches dans le domaine aérospatial. La subvention pour charges de service public versée à l’office financera la partie la plus amont (à risque) du programme annuel d’études de l’ONERA, tel que présenté au conseil d’administration, pour entretenir et faire évoluer les compétences nécessaires sur le moyen terme à ses donneurs d’ordre (DGA, autres institutions publiques, industries, etc.). La partie la plus aval du programme annuel est financée par des ressources propres issues de contrats avec divers donneurs d’ordre, valorisant les compétences développées grâce à la subvention.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2024 -->
 
 Sa subvention pour charges de service public s’élève à 117 M€, en hausse de 3 M€ par rapport à la LFI 2023. Elle est notamment due aux effets de l’inflation et des surcoûts liés au prix de l’énergie.
 
@@ -2268,7 +2223,6 @@ Institut franco-allemand de recherches de Saint-Louis (ISL)
 L’Institut franco-allemand de recherches de Saint-Louis a été créé par une convention franco-allemande en 1958 (ayant acquise valeur de traité en 1959) dans le but de mettre en œuvre une coopération étroite entre les deux États en ce qui concerne les recherches et études, tant scientifiques que techniques, dans le domaine de l’armement, et de renforcer ainsi une défense commune.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 63 -->
 
 Au titre de ses missions, l’ISL réalise des recherches fondamentales et appliquées, des études techniques et des démonstrateurs de faisabilité technologique, ainsi que des travaux d’expertise. Une grande partie des activités de l’ISL concerne le domaine des armements terrestres, armes, munitions et protections contre leurs effets. L’activité de l’Institut se diversifie et peut aborder tout sujet d’intérêt défense en lien avec ses domaines de compétences (optronique, génie électrique, détonique, etc.).
 
@@ -2308,7 +2262,6 @@ La convention de 1958 prévoit notamment que les gouvernements français et alle
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2024 -->
 
 #### ACTION (2,0 %)
 
@@ -2356,7 +2309,6 @@ Les crédits de l’OS FAS couvrent :
 - la participation du ministère des Armées au Forum de Paris pour la paix.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 65 -->
 
 <!-- tableau id=p065-t142 pages=65 -->
 - **Titre** : Tableau des autorisations d’engagement et des crédits de paiement (en €)
@@ -2402,7 +2354,6 @@ L’OS « Prospective et préparation de l’avenir » couvre la contribution 
 Initié lors du sommet du G8 de Kananaskis en juin 2002 pour une durée de dix ans, le partenariat mondial a été prolongé au-delà de 2012 à l’occasion du sommet de Deauville en 2011. Le rôle de lutte contre la prolifération des armes de destruction massive et des matières connexes constitue le pilier de ce programme auquel contribue le ministère des Armées.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p066-t142 pages=66 -->
 - **Titre** : Tableau des autorisations d’engagement et des crédits de paiement (en €)
@@ -2452,7 +2403,6 @@ La gestion 2024 se caractérisera par la poursuite des projets menés dans la lu
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 67 -->
 
 <!-- tableau id=p067-t157 pages=67 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2468,7 +2418,6 @@ La gestion 2024 se caractérisera par la poursuite des projets menés dans la lu
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Environnement et prospective de la politique de défense Programme n° 144 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2518,7 +2467,6 @@ La gestion 2024 se caractérisera par la poursuite des projets menés dans la lu
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Justification au premier euro Programme n° 144 69 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
@@ -2540,7 +2488,6 @@ La gestion 2024 se caractérisera par la poursuite des projets menés dans la lu
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLF 2024 -->
 
 ## Opérateurs
 
@@ -2573,7 +2520,6 @@ Le COP fixe des ambitions se déclinant en objectifs opérationnels qui conduiro
 En 2024, ENSTA Bretagne poursuivra la mise en œuvre du nouveau contrat d’objectifs et de performance pour la période 2022-2026. Les orientations stratégiques qui sont définies dans ce COP permettent de poursuivre le développement de l’école dans les domaines de la formation, de la recherche et de l’innovation.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 71 -->
 
 En matière immobilière, deux programmes du COP portant sur la construction d’un bassin d’essais en robotique et rénovation de la résidence des élèves seront poursuivis, grâce au financement obtenu dans le cadre du contrat de plan État-Région.
 
@@ -2620,7 +2566,6 @@ ENSTA Bretagne participe à plusieurs cordées de la réussite impliquant quatre
 Les effectifs sous-plafond et hors plafond sont stables en 2024, les recrutements étant compensés par les départs.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLF 2024 -->
 
 #### OPÉRATEUR ENSTA Paris - Ecole nationale supérieure de techniques avancées
 
@@ -2649,7 +2594,6 @@ En termes de pilotage et de gouvernance, l’année 2024 correspondra à la troi
 ENSTA Paris s’est positionnée de manière très active sur différents appels à projets régionaux et nationaux. Elle a également obtenu des fonds dans le cadre du plan de relance pour différents projets (par exemple pour la rénovation énergétique de la batterie de l’Yvette).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 73 -->
 
 <!-- tableau id=p073-t151 pages=73 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2694,7 +2638,6 @@ A la demande du Président de la République, l’École polytechnique, l’ENST
 - recruter et former des étudiants français et internationaux au meilleur niveau mondial dans le domaine des sciences et des techniques, de leurs applications et du management, utilisant une pédagogie associant enseignement et recherche, avec un accent fort mis sur l’entreprenariat et la formation humaine. IP Paris assure pour le compte de ses écoles-membres la gestion centralisée des étudiants en masters IP Paris et des doctorants dans le cadre de l’école doctorale pluridisciplinaire IP Paris, coaccréditée avec HEC Paris, et de l’école doctorale de Mathématiques Hadamard (EDMH), co-accréditée avec l’Université Paris-Saclay.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLF 2024 -->
 
 - conduire, en propre ou en coopération avec des organismes nationaux de recherche, des universités, des écoles partenaires ou des partenaires industriels, une recherche au meilleur niveau mondial et assurer son rayonnement et sa valorisation ;
 
@@ -2731,7 +2674,6 @@ En matière d’enseignement, le nombre de doctorants inscrit auprès d’IP Par
 Pour ce qui concerne la recherche, l’institut a été lauréat en 2022 d’un appel à projets Excellence sous toutes ses formes (ExcellencES ; 28 M€ sur 7 ans), et, en 2023, de l’appel à projets Europe et Mécénat d’Entreprise pour des Ressources AUgmentées DurablEment (ASDESR ; 5,7 M€ sur 10 ans) ainsi que pour la première fois de financements dédiés à la recherche attribués par l’Union Européenne. En outre, il bénéficie de financements privés conséquents via notamment ses centres interdisciplinaires. Par ailleurs, IP Paris très actif dans le domaine de l’innovation et de l’entrepreneuriat, est devenu actionnaire de la SATT Paris Saclay. L’Institut a été lauréat en 2023 du PUI Innovation (5,7 M€ sur 5 ans).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 75 -->
 
 Enfin, suite à la réalisation d’actions de court terme d’aménagement du campus (signalétique, parcours sportif reliant les écoles), des études de faisabilité sont menées dans le cadre du schéma directeur du campus d’IP Paris approuvé par son conseil d’administration.
 
@@ -2766,7 +2708,6 @@ IP Paris participe au plan de relance à travers ses écoles membres.
 Pour réaliser ses missions, l’établissement public IP Paris bénéficie d’une SCSP de ses deux ministères de tutelle, via les programmes 144 (ministère des Armées ; 4,4 M€) et 192 (ministère de l’économie et des finances et de la souveraineté industrielle et numérique ; 4,9 M€ et 0,5 M€ transitant par le GENES) et de financements de MESRI fléchés vers des contrats doctoraux et des chaires de professeurs juniors.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2804,7 +2745,6 @@ L’Institut supérieur de l’aéronautique et de l’espace est un établissem
 L’Institut est administré par un conseil d’administration et dirigé par un directeur général, assisté d’un conseil de la formation et d’un conseil de la recherche
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 77 -->
 
 ##### Perspectives 2024
 
@@ -2838,7 +2778,6 @@ La SCSP enregistre une augmentation par rapport au budget initial 2023 prenant n
 La SCI finance principalement les opérations du CPER 2021 - 2027 pour la part État et des investissements scientifiques différenciants permettant de rester à la pointe des technologies et de la recherche.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2885,7 +2824,6 @@ La forte implication de l’ONERA dans le plan de relance de l’aéronautique, 
 L’ONERA participe pleinement au plan de relance de l’aéronautique civile qui alloue d’importants moyens financiers pour préparer la prochaine rupture technologique.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 79 -->
 
 <!-- tableau id=p079-t151 pages=79 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2929,7 +2867,6 @@ L’École polytechnique (l’X), établissement public à caractère scientifiq
 Dans le cadre de sa mission définie par la loi, l’École polytechnique assure traditionnellement la formation des d’ingénieurs du cycle polytechnicien et plus récemment celle d’étudiants de Bachelor of science (premier cycle) et de masters of science and technology - MSc&T (deuxième cycle). Elle met également en œuvre des activités de formation continue.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLF 2024 -->
 
 Par ailleurs, l’École polytechnique est membre fondateur de l’Institut Polytechnique de Paris (IP Paris), établissement public à caractère scientifique, culturel et professionnel expérimental, créé en application du décret n° 2019-549 du 31 mai 2019, qui délivre désormais les diplômes de master et de doctorat de ses écoles membres.
 
@@ -2962,7 +2899,6 @@ Sur le plan du programme pluriannuel d’investissement immobilier, le Bâtiment
 La modernisation de la fonction financière va se poursuivre en 2024 avec la consolidation de la démarche analytique et le développement de tableaux de bord permettant de mettre en place un pilotage de la performance par piliers. En complément du SI Finances, l’École va poursuivre sa modernisation financière avec le lancement d’un nouveau SI Missions dont l’objet est de fluidifier le traitement des dossiers au profit des agents et des enseignants chercheurs.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Environnement et prospective de la politique de défense Opérateurs Programme n° 144 81 -->
 
 En 2024 sera déployé le nouveau SI RH qui viendra consolider la transformation des fonctions support de l’École engagée depuis 2020.
 
@@ -3002,7 +2938,6 @@ L’écart entre le montant de 14,2 M€ du tableau de financement État et le 
 La diminution de trésorerie au 31/12 entre le compte financier 2022 et le BI 2023 s’explique par le solde budgétaire ainsi que les reports de décaissements notamment sur les opérations du plan pluriannuel d’investissements, la levée de la réserve de précaution, de moindres charges sur la fin de l’exercice et les opérations non budgétaires liées à la trésorerie.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Environnement et prospective de la politique de défense Programme n° 144 Opérateurs PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3032,7 +2967,6 @@ L’augmentation des emplois sous plafond est liée à l’augmentation du plafo
 ##### MINISTRE CONCERNÉ : SÉBASTIEN LECORNU, MINISTRE DES ARMÉES
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Préparation et emploi des forces Programme n° 178 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3053,7 +2987,6 @@ Face à de fortes incertitudes et à la montée des menaces, la LPM 2024-2030 po
 Les armées contribueront davantage à la cohésion et à la résilience de la Nation en s’appuyant sur un lien Nation-armée rénové et plus visible (service militaire adapté, service militaire volontaire, modification de la doctrine d’emploi des réserves dont le volume global va doubler sur la période, etc.). Pour l’emporter dans une conflictualité qui est avant tout une confrontation des volontés, la vigueur des forces morales, c’est-à-dire la capacité individuelle et collective à prendre l’ascendant sur les évènements, est décisive. Les armées doivent donc cultiver leurs forces morales, combinaison de paramètres divers comme le sens de la mission, l’adhésion au projet collectif, la discipline, les conditions de vie et de travail ou encore le soutien apporté à la Nation. Une attention particulière sera prêtée au renforcement du lien entre la jeunesse et les armées qui constitue un enjeu essentiel pour la cohésion nationale. Par ailleurs, au quotidien, les efforts seront poursuivis pour améliorer les conditions de vie sur les emprises militaires notamment par l’entretien de l’infrastructure. De manière générale, le suivi de nos blessés comme la prise en compte des familles s’accentuent : le « plan famille II » y contribue notamment en 2024 au titre de l’accompagnement des mutations des militaires et de leur famille.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Préparation et emploi des forces Programme n° 178 85 -->
 
 ##### 2. Renforcer la cohérence et la réactivité d’une armée d’emploi
 
@@ -3078,7 +3011,6 @@ Il ne peut y avoir de modèle capacitaire crédible, équilibré et cohérent, n
 ##### INDICATEUR 1.5 : Signalements stratégiques
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Préparation et emploi des forces Programme n° 178 Présentation stratégique PLF 2024 -->
 
 ##### OBJECTIF 2 : Entraîner les forces
 
@@ -3107,7 +3039,6 @@ Il ne peut y avoir de modèle capacitaire crédible, équilibré et cohérent, n
 ##### INDICATEUR 4.1 : Réserve opérationnelle
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 87 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3132,7 +3063,6 @@ L’efficacité de nos réponses militaires dépend de la qualité de la chaîne
 La multiplication des domaines de confrontation est propice aux stratégies hybrides et de contournement. Notre capacité à déceler, à anticiper, à coordonner est ainsi essentielle. Il est alors essentiel de gagner la supériorité influencielle, contribuer à la stratégie de puissance de la France, de cultiver la solidarité stratégique avec nos partenaires et alliés et de renforcer notre capacité de « nation cadre » de coalition.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -3181,7 +3111,6 @@ Dans un contexte de retour de la conflictualité en Europe, les états-majors (E
 Les deux divisions (EM tactiques de niveau 2) sont aptes à assumer jusqu’au commandement d’une opération interarmées de théâtre à dominante terre (avec renforcement des autres composantes).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 89 -->
 
 Composante maritime :
 
@@ -3231,7 +3160,6 @@ Source des données :
 Les six brigades de l’armée de Terre (AdT) et la brigade franco-allemande poursuivront leur entraînement à la haute intensité lors d’exercices évalués qui sont intégrés dans le cycle opérationnel des Forces terrestres. Ces exercices sont l’occasion de déploiements de l’État-Major des brigades et de leurs subordonnés sur le terrain ou en simulation.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLF 2024 -->
 
 ###### Niveau force maritime :
 
@@ -3272,7 +3200,6 @@ Source des données :
 Les chiffres fournis sont suivis mensuellement par le CPCO/J1 qui consolide les données fournies par les états-majors opérationnels des armées, directions et services EMOs pour leurs périmètres respectifs (OPEX/MCD).
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 91 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3309,7 +3236,6 @@ Le contexte sécuritaire conditionne aussi beaucoup les aptitudes de nos forces.
 A la suite de la décision du Président de la République, le 11 janvier, de réduire notre empreinte en Afrique de l’Ouest et en Afrique Centrale (AFCO), l’état-major des armées estime que la diminution de nos capacités de formation dans ces deux zones sera d’au moins 30 %. Les objectifs de formation assignés ont été adaptés à ce nouveau format.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -3353,7 +3279,6 @@ La comptabilisation d’une projection de force ne rendra pas compte de la multi
 Si un nombre devait être donné à ce stade, il représenterait les déploiements principaux dont il est question, sans valoriser l’ensemble de leurs interactions délivrant un message stratégique. Ainsi le déploiement du GAN ou la mission Jeanne d’Arc, par exemple, ne représenteraient chacun qu’une unité alors qu’il interagit dans plusieurs mers ou océans du globe et vis-à-vis de nombreux pays ou organisations.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 93 -->
 
 Nombre d’exercices démonstratifs
 
@@ -3392,7 +3317,6 @@ Précisions méthodologiques
 Ces données sensibles font l’objet d’une mention de protection « Diffusion Restreinte – Spécial France ». Elles ne sont donc pas accessibles sur les documents disponibles en source ouverte. Elles sont uniquement communiquées aux commissions de Défense du Parlement.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3435,7 +3359,6 @@ Pour atteindre cette cible, le Commandement de l’espace adoptera une double ap
 - en tant qu’expert de milieu en appui des niveaux tactique, opératif et stratégique, dans un cadre national ou international.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 95 -->
 
 #### INDICATEUR
 
@@ -3474,7 +3397,6 @@ En termes de projection triennale, l’exercice ORION, dont la première éditio
 L’utilisation à pleine capacité technique et opérationnelle des forces et des effectifs nécessite une activité permanente, régulière et de qualité, pour assurer dans les meilleures conditions de préparation et d’efficacité les engagements opérationnels présents ou à venir. Cela nécessite une technicité et des savoir-faire acquis par la combinaison de périodes d’entraînement et d’activité, lesquelles sont fortement dépendantes de la disponibilité technique.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLF 2024 -->
 
 Menée avec nos partenaires, la préparation opérationnelle des forces conditionne notre capacité à gagner dans la compétition, la contestation ou l’affrontement. Il s’agit pour cela de :
 
@@ -3529,7 +3451,6 @@ Le sous-indicateur est calculé à partir de trois données sources :
 - nombre de jours de disponibilité technique non pondérés.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 97 -->
 
 MCO aéronautique :
 
@@ -3568,7 +3489,6 @@ La maîtrise du coût à l’heure de vol dans la durée sur le périmètre du M
 [^2]: [2] Frégate de Défense Aérienne
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -3620,7 +3540,6 @@ Ces données sensibles font l’objet d’une mention de protection « Diffusio
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 99 -->
 
 Précisions méthodologiques
 
@@ -3677,7 +3596,6 @@ Les données de base sont collectées dans les formations opérationnelles (Dire
 L’indicateur mesure le taux de satisfaction des demandes de soutien des activités à risques au profit des armées. Cela exige des forces qualifiées et suffisantes, à la fois pour tenir des alertes permanentes et intervenir dans le cadre de la défense du territoire et des missions de service public (recherche et sauvetage, évacuation sanitaire, lutte contre les trafics, entraînement...).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLF 2024 -->
 
 La cible est fixée à 100 % dans la continuité des années précédentes.
 
@@ -3733,7 +3651,6 @@ Le second indicateur, taux de réalisation des stocks opérationnels, illustre s
 Cet indicateur permet de mesurer l’efficacité opérationnelle du soutien des opérations par la DIRISI. Il permet de visualiser sa performance au travers de la disponibilité du réseau opérationnel et de suivre les stocks conformément aux priorités opérationnelles afin de maintenir un stock supérieur au niveau de sécurité opérationnel défini, pour conserver la capacité à approvisionner les théâtres d’opérations en matériels SIC dans le cadre de primo déploiement de matériels ou de remplacement.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Préparation et emploi des forces Programme n° 178 101 -->
 
 Mode de calcul :
 
@@ -3766,7 +3683,6 @@ La bataille des compétences, en les renforçant, en les adaptant aux nouveaux b
 Si la réserve a longtemps permis de renforcer les forces d’active sur un large spectre de missions, un emploi rénové, à la hauteur des nouveaux enjeux et des nouvelles menaces, doit permettre de mieux contribuer à la défense et à la résilience de la Nation. Afin de mieux préparer l’avenir, le modèle actuel sera donc revu pour s’adapter aux besoins des armées et aux évolutions de notre société. Ainsi, le doublement des réserves est visé en 2030 pour atteindre l’objectif d’un réserviste pour deux militaires d’active en 2035. Leur emploi sera accru au quotidien et renouvelé dans ses missions (réserve territoriale, réserve stratégique, réserve de compétences).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Préparation et emploi des forces Programme n° 178 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -3795,7 +3711,6 @@ Les SIRH des armées, directions et services.
 Les différentes mesures arrêtées en LPM (augmentation de la limite d’âge à 72 ans, possibilité pour les militaires d’active de faire de la réserve pendant un congé de disponibilité, un congé pour convenances personnelles ou un congé parental, différenciation de l’aptitude requise pour les réservistes, augmentation du nombre de jours ne nécessitant pas l’autorisation de l’employeur, etc.) et la mise en œuvre du plan « Réserve 2035 » (fluidification du parcours de recrutement, élaboration d’un plan de communication, etc.) faciliteront l’atteinte des cibles.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Préparation et emploi des forces Programme n° 178 103 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3881,7 +3796,6 @@ Les différentes mesures arrêtées en LPM (augmentation de la limite d’âge �
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Préparation et emploi des forces Programme n° 178 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p104-t486 pages=104-105 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -3963,10 +3877,8 @@ Les différentes mesures arrêtées en LPM (augmentation de la limite d’âge �
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Préparation et emploi des forces Programme n° 178 105 -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Préparation et emploi des forces Programme n° 178 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p106-t227 pages=106 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -3992,7 +3904,6 @@ Les différentes mesures arrêtées en LPM (augmentation de la limite d’âge �
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Préparation et emploi des forces Programme n° 178 107 -->
 
 <!-- tableau id=p107-t225 pages=107 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -4024,7 +3935,6 @@ Les différentes mesures arrêtées en LPM (augmentation de la limite d’âge �
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Préparation et emploi des forces Programme n° 178 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4052,7 +3962,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 109 -->
 
 ## Justification au premier euro
 
@@ -4103,7 +4012,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -4132,7 +4040,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 111 -->
 
 <!-- tableau id=p111-t140 pages=111 -->
 - **Titre** : MESURES DE PÉRIMÈTRE
@@ -4152,7 +4059,6 @@ Depuis 2019, le ministère externalise progressivement l’exploitation, la mode
 La TVA acquittée par le ministère en raison de cette externalisation est compensée par une mesure de périmètre. Cette dernière s’élève à 1,2 M€ pour 2024.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -4190,7 +4096,6 @@ réalisés au 31/12/2023
 Les négociations relatives au CPER 2021-2027 de l’École navale sont en cours. La répartition par annuité n’est pas connue à ce stade.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 113 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4215,7 +4120,6 @@ Les négociations relatives au CPER 2021-2027 de l’École navale sont en cours
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -4266,7 +4170,6 @@ La sous-action 01-10 « Emploi des forces » rassemble les crédits de l’ét
 - programmer les exercices à l’échelon central au profit des forces armées, organiser et financer des exercices interarmées de niveau opératif et multinational ;
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 115 -->
 
 - préparer et conduire les opérations militaires au niveau déconcentré, dans un cadre national ou multinational ;
 
@@ -4329,7 +4232,6 @@ Activités nationales :
 - enseignement militaire supérieur de deuxième degré (école de guerre) et de troisième degré (centre des hautes études militaires).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -4372,7 +4274,6 @@ La ressource prévue en AE au PLF 2024 est en légère baisse par rapport à la 
 Les crédits d’équipements d’accompagnement et de cohérence de la sous-action 01-10 comprennent les contributions au budget d’investissement de l’OTAN, les dépenses d’équipement de l’EMA (dont la cyberdéfense) et de ses OIA, ainsi que les acquisitions d’équipements réalisées dans le cadre de la coopération opérationnelle (programme RECAMP et politique des cessions liée aux plans d’actions de renforcement de la coopération militaire en contre-terrorisme).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 117 -->
 
 <!-- tableau id=p117-t168 pages=117 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -4410,7 +4311,6 @@ La pleine montée en puissance de la capacité des plateaux nécessite aussi un 
 La trajectoire des capacités du renseignement d’intérêt militaire dès 2024 sera principalement marquée par la montée en puissance d’ARTEMIS. Avec ARTEMIS, en 2030, la DRM disposera d’un domaine de travail commun et protégé, répondant au besoin d’une exploitation par croisement des données hétérogènes, permettant d’échanger le RIM au sein des armées.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 L’interopérabilité des systèmes d’information et la convergence des réseaux classifiés sont des conditions afin que le renseignement produit soit pertinent et puisse être actionné par les forces en opération et dans un contexte interallié. La pleine réalisation des premières étapes de convergence/interconnexion des systèmes d’information sont des étapes clés désormais pleinement intégrées dans une manœuvre numérique globale, pilotée par l’EMA.
 
@@ -4452,7 +4352,6 @@ La ressource dédiée à l’OS AOP connait une hausse par rapport à la LFI 202
 Outre les dépenses liées aux coûts de télécommunication de la DRM, à la documentation et à l’entretien des installations spécialisées (DAT et CFIAR) et les études, la prévision de crédits inscrite permet également de consolider les moyens financiers nécessaires en matière d’étude et de soutien technique des centres experts. L’OS AOP permet également de financer le soutien des officiers de liaisons de la direction déployés sur les différents territoires. Ces détachements, pérennes ou temporaires, sont amenés à se multiplier dans l’année à venir, notamment en raison de l’obligation de renforcer la coopération en Europe, à la demande de partenaires locaux, tout en maintenant le niveau de coopération dans les zones d’intérêt traditionnelles de la France. Ces activités partenariales, dont le retour sur investissement est analysé, concourent directement au recueil et à l’analyse du renseignement.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 119 -->
 
 L’OB « Déplacements et transports » recouvre les dépenses liées aux frais de missions vers l’étranger et vers la métropole ainsi que le transport des matériels spécifiques de la DRM à destination des détachements hors métropole.
 
@@ -4488,7 +4387,6 @@ L’accroissement des crédits budgétaires en 2024 permettra également à la D
 Par ailleurs, la transformation numérique de la fonction interarmées du renseignement (FIR), indispensable pour assurer la convergence vers ARTEMIS, impose des investissements portés par la DRM dès 2024.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -4551,7 +4449,6 @@ La DIRISI assure auprès des organismes en métropole, en outre-mer, à l’étr
 - la mise à niveau des réseaux sécurisés du ministère.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 121 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -4602,7 +4499,6 @@ Les crédits de fonctionnements, à 11 M€ en AE et 10,8 M€ en CP, sont en 
 Les crédits de l’opération stratégique AOP enregistrent une diminution de près de 17 % en AE et 14 % en CP. Cette évolution est essentiellement portée par l’OB « Déplacements et transports » impactée en baisse de 14 % en AE.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 ##### OS FAS
 
@@ -4653,7 +4549,6 @@ Cette opération stratégique contribue principalement à assurer le MCO des sys
 - les systèmes de mobilité, principalement SMOBI (4,9 M€),
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 123 -->
 
 - l’ensemble du programme DESCARTES : ISR (21,9 M€), SCR (33,1 M€), SYMPHONIE (6,7 M€) et TRANSITION (5,8 M€).
 
@@ -4698,7 +4593,6 @@ Au titre de l’exercice budgétaire 2024, l’action de la DIRISI sera consacr�
 - la maintenance (audit résilience énergétique, MLO, MCO/MCS SECPRO) des infrastructures d’accueil SIC.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 ##### DÉPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -4737,7 +4631,6 @@ La hausse en CP résulte principalement de l’effort poursuivi sur la maintenan
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 125 -->
 
 <!-- tableau id=p125-t136 pages=125 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
@@ -4796,7 +4689,6 @@ La hausse en CP résulte principalement de l’effort poursuivi sur la maintenan
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 ##### CONTENU DE L’ACTION 2
 
@@ -4839,7 +4731,6 @@ Les dépenses de fonctionnement des programmes de la mission « Défense » so
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 127 -->
 
 Prévisions de crédits 2024
 
@@ -4892,7 +4783,6 @@ Les dépenses d’équipement sont réparties entre trois opérations stratégiq
 Les dépenses d’EPM sont différenciées en fonction des milieux d’emploi des matériels considérés : le terrestre, l’aéroterrestre et le nautique. Sont intégrés à chacun de ces domaines les matériels et les équipements d’environnement permettant d’atteindre les objectifs garantissant leur disponibilité pour les forces terrestres.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p128-t127 pages=128 -->
 | Niveau | Description | Prévision de crédits 2024 › AE HTF | Prévision de crédits 2024 › AE affectées sur TF | Prévision de crédits 2024 › Total AE | Prévision de crédits 2024 › CP |
@@ -4952,7 +4842,6 @@ L’OS EPM affiche une hausse de +70 % en AE par rapport à la LFI 2023 du fait
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 129 -->
 
 ##### OPÉRATION STRATÉGIQUE : EAC (ÉQUIPEMENTS D’ACCOMPAGNEMENT)
 
@@ -5004,7 +4893,6 @@ Les crédits d’équipement connaissent une hausse de 59 % en AE par rapport �
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 Niveau Description AEANE fin
 
@@ -5067,7 +4955,6 @@ Enfin, d’autres opérations majeures pour l’armée de Terre sont programmée
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 131 -->
 
 <!-- tableau id=p131-t206 pages=131 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
@@ -5117,7 +5004,6 @@ Enfin, d’autres opérations majeures pour l’armée de Terre sont programmée
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p132-t157 pages=132 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5159,7 +5045,6 @@ Avec ses dispositifs pré-positionnés, permanents ou conjoncturels, en métropo
 Elle contribue également, par ses capacités multi-milieux et multi-champs, à la stratégie d’influence visant à promouvoir et à défendre les intérêts et les valeurs de la France.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 133 -->
 
 Au service de l’ensemble des fonctions stratégiques, la marine met en œuvre un dispositif de surveillance et d’intervention qui s’appuie sur les moyens suivants :
 
@@ -5206,7 +5091,6 @@ L’OS AOP regroupe les ressources destinées à la préparation opérationnelle
 L’OS FAS regroupe les ressources nécessaires à la gestion et à la formation du personnel de la marine ainsi qu’au fonctionnement courant des unités.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p134-t142 pages=134 -->
 - **Titre** : Tableau des autorisations d’engagement et des crédits de paiement (en €).
@@ -5264,7 +5148,6 @@ Les dotations en carburants opérationnels pour les aéronefs de l’aéronautiq
 * Les volumes et tarifs de cession indiqués sont arrondis.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 135 -->
 
 ##### OS FAS
 
@@ -5311,7 +5194,6 @@ Les opérations d’entretien des infrastructures concourant à la dissuasion so
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p136-t146 pages=136 -->
 - **Titre** : Autorisations d’engagement affectées sur tranches fonctionnelles
@@ -5365,7 +5247,6 @@ En cohérence avec les objectifs de la LPM 2024-2030 en matière d’activité, 
 La forte progression de la ressource en AE (+77 % par rapport à la LFI 2023) s’explique essentiellement par le renouvellement en 2024 de marchés pluriannuels majeurs de MCO naval (SNA, PHA, et frégates de surveillance pour les principaux).
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 137 -->
 
 ##### FdC – AdP
 
@@ -5413,7 +5294,6 @@ En progression de 9 %, la ressource en CP permet de poursuivre le renouvellemen
 Les crédits de l’OS sont destinés à la construction, à l’adaptation, et à la maintenance lourde des infrastructures dites « technico-opérationnelles » de la Marine nationale en métropole, hors dissuasion nucléaire (ces dernières étant intégrées dans l’OS DIS).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p138-t142 pages=138 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -5463,7 +5343,6 @@ Par ailleurs, les travaux suivants seront conduits :
 - Brest : refonte du Centre de formation pratique et d’enseignement sécurité (CFPES) : livraison d’un nouveau simulateur d’entraînement à la sécurité.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 139 -->
 
 ##### SYNTHESE ACTION 3
 
@@ -5519,7 +5398,6 @@ Par ailleurs, les travaux suivants seront conduits :
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p140-t128 pages=140 -->
 - **Titre** : TABLEAU DES FdC-AdP (EN €)
@@ -5573,7 +5451,6 @@ Elle couvre le cabinet du CEMAAE[1], de l’EMAAE[2], du BEA-É[3], du CEAM[4] e
 SIRPAAE[5], de la participation Air à la DSAé[6], de l’IAAE[7], de la gendarmerie de l’air, ainsi que du personnel de l’AAE employé au sein d’organismes à vocation interarmées et à participation défense.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 141 -->
 
 En outre, le CESA[8], en charge notamment du lien Armée-Nation et de l’animation des réseaux de rayonnement et d’influence en soutien des enjeux stratégiques de l’AAE, coordonne le pilotage stratégique des actions en faveur de la jeunesse et de l’égalité des chances (dont le service militaire volontaire) et les escadrilles air jeunesse.
 
@@ -5612,7 +5489,6 @@ Les activités principales du CDAOA en 2024 visent à :
 - planifier et conduire les opérations aériennes en Afrique centrale et occidentale ;
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 - participer au rayonnement de l’armée de l’air et de l’espace en programmant la participation de ses ambassadeurs (Patrouille de France, Rafale solo display, etc) aux manifestations aériennes.
 
@@ -5669,7 +5545,6 @@ Les activités principales des forces aériennes stratégiques prévues en 2024 
 - en poursuivant la montée en puissance de la flotte A330 MRTT ;
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 143 -->
 
 - en préparant les transitions vers de nouveaux systèmes contribuant à la dissuasion nucléaire : moyens de transmission, missile ASMPA-R(énové) et standards Rafale.
 
@@ -5722,7 +5597,6 @@ Cette sous-action regroupe l’ensemble des moyens dont la finalité est :
 - d’optimiser la disponibilité des aéronefs et de l’ensemble des matériels aéronautiques associés[23] tout en assurant la cohérence des actions de maintien en condition opérationnelle ;
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 - de gérer les équipements en service à travers une vision pluriannuelle et une gestion logistique des biens.
 
@@ -5779,7 +5653,6 @@ Concernant les activités principales des forces prévues en 2024, elles visent 
 - poursuivre les travaux de fiabilisation des installations concourant à la PPS AIR
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 145 -->
 
 - mettre aux normes les chenils des escadrons de protection (BA 115 d’Orange, BA 120 de Cazaux, BA 942 de LyonMont-Verdun) ;
 
@@ -5822,7 +5695,6 @@ La sous-action 11 recouvre les dépenses pour la construction, la modernisation 
 b. Activités principales des forces prévues en 2024
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 En 2024, les principaux engagements concerneront les opérations suivantes :
 
@@ -5867,7 +5739,6 @@ Les activités principales du CDE prévues en 2024 visent à :
 - réaliser AsterX24, quatrième édition d’un exercice spatial unique en Europe qui permet, entre autres, d’entraîner les unités aux opérations spatiales dans un environnement totalement simulé mais réaliste, en coopération avec nos différents partenaires (agences, commerciaux et surtout alliés) ;
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 147 -->
 
 - accompagner nationalement l’arrivée de la capacité du service gouvernemental PRS de Galileo améliorant la robustesse au brouillage du système.
 
@@ -5958,7 +5829,6 @@ Les activités principales du CDE prévues en 2024 visent à :
 [^43]: [43] Équipe de marque des programmes spatiaux
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 ##### DÉPENSES DE L’AGREGAT FONCTIONNEMENT
 
@@ -6010,7 +5880,6 @@ Carburants opérationnels :
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 149 -->
 
 * Cette rubrique inclut un volume de 1 200 m³ de carburant F-18 au tarif de cession de 1 206 €/m³ ainsi qu’une partie des « divers (huiles, graisses et autres) ».
 
@@ -6056,7 +5925,6 @@ L’OB « Soutien des ressources humaines » couvre les dépenses de formation
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 Cette OS affiche au PLF 2024 une baisse du niveau des AE (-12 %) et une hausse du niveau des CP (+15 %) par rapport à la LFI 2023, illustrant notamment les engagements importants pris en 2023 lors de la mise en place du contrat de maintien en condition opérationnelle du MRTT ainsi que la montée en puissance de cette flotte, mais également le soutien de la flotte RAFALE.
 
@@ -6109,7 +5977,6 @@ La hausse des CP accompagne principalement la montée en puissance des flottes A
 L’OB « Démantèlement milieu aérien » est dédiée au démantèlement des aéronefs, avec la poursuite des opérations de démantèlement et la mise en œuvre des marchés subséquents, en particulier sur les flottes
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 151 -->
 
 TRANSALL, M2000, XINGU et PUMA. Des changements d’ordonnancement des aéronefs et des travaux supplémentaires, entre autres, engendrent une augmentation des CP en 2024 (+86 % soit 2,9 M€). Les AE connaissent une baisse de 18 %.
 
@@ -6141,7 +6008,6 @@ La hausse de 33 % des engagements et de 14 % des paiements pour l’OB « Ent
 [^1]: [1] Budget opérationnel de programme.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 L’OB « Matériels terrestres » soutient l’acquisition de matériel terrestre de compétence SIMMT nécessaire à l’AAE, comme certains matériels de levage, des équipements pour l’armement petit calibre, des équipements d’appui au combat, des engins de génie mais également pour les transmissions. Les hausses d’engagement (+68 %) et de paiement (+45 %) permettent le renouvellement progressif de ces parcs.
 
@@ -6208,7 +6074,6 @@ En 2024, les principaux engagements concerneront les opérations suivantes :
 [^8]: 8 490 090
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 153 -->
 
 ##### SYNTHESE ACTION 4
 
@@ -6263,7 +6128,6 @@ En 2024, les principaux engagements concerneront les opérations suivantes :
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p154-t141 pages=154 -->
 - **Titre** : FDC - ADP
@@ -6318,7 +6182,6 @@ En 2024, les principaux engagements concerneront les opérations suivantes :
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 155 -->
 
 #### SOUS-ACTION
 
@@ -6362,7 +6225,6 @@ La ressource en CP est en augmentation (+1,4 M€) par rapport à la LFI 2023.
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -6389,7 +6251,6 @@ Le montant total des ADP pour 2024 est évalué à 441 M€ dont 178 M€ sont
 - remboursements des organismes de protection complémentaire ou de particuliers au titre de la part des soins non pris en charge par l’assurance maladie ;
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 157 -->
 
 - remboursements du fonds d’intervention régional (FIR) ;
 
@@ -6414,7 +6275,6 @@ En 2024, les principales mesures prévues pour chacune des chaînes métier du s
 - la chaîne transverse « système d’information et numérique » assurera en 2024 le maintien en condition opérationnelle et de sécurité des SI de santé. Elle mènera la réalisation des évolutions réglementaires, fonctionnelles mineures et majeures portées par les chaînes métiers. Elle opèrera les premières étapes de la refonte du Dossier patient Informatisé (DPI) et les travaux préliminaires à la modernisation du SINAPS. Elle continuera à mettre en œuvre les deux axes prioritaires du volet numérique de l’ambition stratégique
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 2030 du SSA : la « sécurisation », pour garantir des SI de santé maîtrisés, protégés et résilients et l’« unification » pour réaliser des SI de santé opérationnels.
 
@@ -6458,7 +6318,6 @@ L’OB « Soutien courant structures » rassemble les principales variations e
 La ressource en CP sur cette OS augmente de 9 % (ADP incluses) par rapport à 2023.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 159 -->
 
 <!-- tableau id=p159-t142 pages=159 -->
 - **Titre** : À titre indicatif, la répartition des attributions de produits attendus par opération budgétaire est la suivante :
@@ -6506,7 +6365,6 @@ L’année 2024 sera ainsi marquée par :
 - la poursuite du plan de sécurisation des systèmes d’information et de commandement spécifiques santé, en permettant notamment les évolutions logicielles nécessaires au maintien de ces systèmes d’information.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -6557,7 +6415,6 @@ Les crédits relevant de l’OS FAS sont destinés à financer les dépenses d�
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 161 -->
 
 ##### OS AOP
 
@@ -6607,7 +6464,6 @@ Il s’agit principalement d’attributions de produits relatives au recouvremen
 - des prestations d’administration générale et de soutien commun préfinancées au profit du compte de commerce du service industriel de l’aéronautique (SIAé) pour les ateliers industriels de l’aéronautique (AIA) ;
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 - des prestations diverses effectuées par les BdD au profit des armées ou organismes extérieurs.
 
@@ -6654,7 +6510,6 @@ En 2024, elle couvre les dépenses relatives :
 - à l’assistance à la maîtrise d’ouvrage (AMOA) relative au projet de cartographie des plots logistiques des armées, directions et services ;
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 163 -->
 
 - aux opérations de codification OTAN des matériels militaires, réalisées par le centre d’identification des matériels de la défense (CIMD) et en particulier, le projet SACRAL NG qui vise à renouveler le logiciel de gestion de la codification des articles de ravitaillement OTAN ;
 
@@ -6711,7 +6566,6 @@ Les dépenses de l’OS FAS permettent d’honorer les besoins liés au fonction
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 ##### OS AOP
 
@@ -6748,7 +6602,6 @@ En 2024, les ressources de cette OS diminuent de 7 % en AE et de 8 % en CP par
 Le service interarmées des munitions (SIMu) dispose d’un socle de moyens propres destinés à fournir aux armées une capacité permanente d’opérateur de soutien dans son domaine de compétence.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 165 -->
 
 Il est composé d’une direction centrale, de quatre établissements principaux regroupant treize dépôts pyrotechniques en métropole et de dix dépôts de munitions stationnés en outre-mer et à l’étranger (hors opérations extérieures).
 
@@ -6797,7 +6650,6 @@ Au PLF 2024, les ressources en AE et CP de cette OS augmentent de 3 % par rappo
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 ##### DÉPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -6841,7 +6693,6 @@ Les ressources dédiées à cette OS au PLF 2024 présentent une augmentation de
 Le service du commissariat des armées (SCA) est un organisme militaire en charge du soutien et de l’administration générale pour le ministère et les armées en particulier, en métropole, outre-mer, à l’étranger et en opérations extérieures (OPEX). Son action s’inscrit dans une démarche de « bout en bout », de la définition d’une politique de soutien avec l’expertise nécessaire jusqu’à la production et la délivrance, dans chacune des onze fonctions dédiées. Il met en œuvre à ce titre l’ensemble des politiques ministérielles qui relèvent de ses domaines de compétence.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 167 -->
 
 Responsable des achats pour la vie courante, du transport des forces ainsi que de l’exécution des dépenses relevant du soutien commun au profit des armées, le SCA est également compétent dans les différents domaines du soutien de l’homme tels que les équipements individuels (habillement) et collectifs (matériels de vie en campagne), vivres opérationnels (rations de combat), du transport de personnel et de la gestion des véhicules de la gamme commerciale du ministère. Il est aussi en charge de la fonction restauration ainsi que de la gestion base vie comprenant entre autre l’hébergement et l’hôtellerie.
 
@@ -6888,7 +6739,6 @@ Dans ce contexte, le SCA portera une attention particulière en 2024 sur les enj
 - dans le cadre du plan familles 2, le renouvellement du marché de wifi gratuit en métropole ;
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 - un effort continu sur le déploiement du wifi gratuit au profit des bâtiments de la Marine nationale stationnés à quai dans leur port base ;
 
@@ -6942,7 +6792,6 @@ Cette OS finance l’ensemble des dépenses « métier » des organismes du SC
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 169 -->
 
 ##### DÉPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -6987,7 +6836,6 @@ L’OS EAC recouvre à titre principal les dépenses relatives à l’acquisitio
 À la différence de 2023, l’OS EAC comporte également les dépenses liées aux systèmes d’informations métier du SCA et au wifi gratuit du plan familles 2.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p170-t127 pages=170 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -7029,7 +6877,6 @@ La sous-action 05-89 est destinée à financer les travaux d’infrastructure (c
 L’action 5 « Logistique et soutien interarmées » reçoit une partie des crédits dédiés à la maintenance lourde et l’adaptation capacitaire des infrastructures des soutiens.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 171 -->
 
 ##### DÉPENSES DE L’AGRÉGAT ÉQUIPEMENT
 
@@ -7077,7 +6924,6 @@ En 2024, les opérations principales seront réalisées pour :
 - la construction d’un bâtiment à usage tertiaire au profit du centre de recherche et d’analyse du cyber espace (CRAC) et du centre de formation d’exploitation des émissions électromagnétiques (CFEEE) à Creil.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 ##### SYNTHÈSE ACTION 5
 
@@ -7132,7 +6978,6 @@ En 2024, les opérations principales seront réalisées pour :
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 173 -->
 
 <!-- tableau id=p173-t156 pages=173 -->
 - **Titre** : TABLEAU DES FDC-ADP (EN M€)
@@ -7184,7 +7029,6 @@ Ces dépenses recouvrent les différentes prestations de soutien des forces conf
 Les crédits de cette opération budgétaire soutiennent les dépenses d’alimentation, de condition du personnel en opération, de fonctionnement et de travaux (protection des forces…).
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 ###### Influence militaire en opération
 
@@ -7235,7 +7079,6 @@ Le transport stratégique maritime est presque intégralement mis en œuvre par 
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 175 -->
 
 <!-- tableau id=p175-t136 pages=175 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
@@ -7288,7 +7131,6 @@ Les crédits de cette action sont destinés à financer les dépenses supplémen
 Ces dépenses sont composées de contrats d’externalisation et de surcoûts de fonctionnement liés directement au déploiement de la mission.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -7343,7 +7185,6 @@ Les crédits alloués aux télécommunications permettent de financer le systèm
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 177 -->
 
 <!-- tableau id=p177-t202 pages=177 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7356,7 +7197,6 @@ Les crédits alloués aux télécommunications permettent de financer le systèm
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7393,7 +7233,6 @@ Les crédits alloués aux télécommunications permettent de financer le systèm
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Préparation et emploi des forces Programme n° 178 179 -->
 
 <!-- tableau id=p179-t140 pages=179 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -7416,7 +7255,6 @@ Rappel du schéma d’emplois 2024 en ETP
 Le transfert d’un ETPT s’effectue au profit de l’École navale. Il s’explique par le départ en retraite d’un agent mis à disposition de cet opérateur, qui nécessite le transfert d’un poste de niveau équivalent depuis le périmètre ministériel.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Préparation et emploi des forces Programme n° 178 Opérateurs PLF 2024 -->
 
 ## Opérateurs
 
@@ -7449,7 +7287,6 @@ Le pilotage stratégique est fixé par le contrat d’objectifs et de performanc
 L’EAE a atteint un niveau de maturité et de compétence qui lui permettent de poursuivre et de mener à bien les objectifs fixés dans le COP 2022-2026.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2024 Préparation et emploi des forces Opérateurs Programme n° 178 181 -->
 
 L’établissement dispose des compétences et moyens nécessaires pour la passation de ces propres contrats, d’assurer son plan de recrutement et de dispenser l’ensemble de l’enseignement validé. L’effort et l’enjeu principal seront de ce fait d’attirer et de fidéliser les compétences des enseignants et des personnels administratifs, ainsi que le recrutement des doctorants, post-doctorats et ingénieurs de recherche tels que prévus dans les contrats de recherches financés essentiellement par l’agence de l’innovation de défense (AID) et l’agence nationale de la recherche (ANR).
 
@@ -7496,7 +7333,6 @@ La subvention pour charge d’investissement est en baisse de 70 000 €. Cett
 (1) LFI et LFR le cas échéant
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Préparation et emploi des forces Programme n° 178 Opérateurs PLF 2024 -->
 
 #### OPÉRATEUR Ecole navale
 
@@ -7533,7 +7369,6 @@ Pas d’opérations en 2024.
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2024 Préparation et emploi des forces Opérateurs Programme n° 178 183 -->
 
 La subvention pour charges de service public (SCSP), versée par l’État, finance les dépenses de personnel et de fonctionnement courant de l’opérateur. La subvention pour charges d’investissement (SCI) permet à l’opérateur de procéder à des dépenses d’investissements au titre de la formation et de la recherche, mais aussi de réaliser des travaux de rénovation du réseau informatique.
 
@@ -7568,7 +7403,6 @@ Un poste est transféré depuis le périmètre ministériel vers l’École nava
 ##### MINISTRE CONCERNÉ : SÉBASTIEN LECORNU, MINISTRE DES ARMÉES
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Soutien de la politique de la défense Programme n° 212 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -7599,7 +7433,6 @@ Pour le ministère, les mesures du rendez-vous salarial représentent un effort 
 Par ailleurs, les agents du ministère bénéficieront à compter du 1er janvier 2024 de la revalorisation de 10 % des forfaits de monétisation du CET pour 1 M€ (CP) en année pleine, intégralement en 2024. Le PLF 2024 prévoit la création de 456 ETP, dont 26 au profit du service industriel de l’aéronautique et 30 au titre de la réinternalisation des compétences du numérique. Ce schéma d’emplois s’inscrit en écart par rapport à la LPM 2024-2030 par souci de réalisme au regard des difficultés de recrutement et de fidélisation que rencontre actuellement le Ministère. Cet ajustement de schéma d’emplois aura aussi permis de mobiliser les dispositions de l’article 7 de la LPM et ainsi d’ajuster le volume de mesures catégorielles.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Soutien de la politique de la défense Programme n° 212 187 -->
 
 En termes d’accompagnement RH, l’année 2024 sera marquée par un accroissement des efforts en faveur des familles. Le P212 contribuera au plan Familles 2 à hauteur de 33 M€ (CP) et 40 M€ (AE), qui financeront notamment l’augmentation de l’offre de garde de jeunes enfants et la construction de crèches, en partenariat avec les collectivités, l’amélioration des prestations des centres de vacances, l’extension de la prestation de soutien en cas d’absence prolongée du domicile ainsi que diverses actions destinées à renforcer l’accueil et l’intégration des familles.
 
@@ -7628,7 +7461,6 @@ La politique d’aide au logement est en premier lieu une contrepartie aux oblig
 L’année 2024 sera la seconde année de mise en œuvre du contrat « Ambition Logement » signé début 2022. Le contrat prévoit notamment la rénovation complète de ce parc ainsi que la construction de près de 2 800 logements neufs d’ici à 2030. Cette politique contribue aux politiques nationales en limitant en zone tendue la concurrence avec les publics prioritaires du parc social par le développement d’une offre propre, ainsi qu’en contribuant aux actions de transition écologique en fixant des objectifs ambitieux en matière de performance énergétique.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Soutien de la politique de la défense Programme n° 212 Présentation stratégique PLF 2024 -->
 
 ##### La politique immobilière : améliorer les conditions de vie et de travail
 
@@ -7653,7 +7485,6 @@ Sont ainsi programmés d’importants projets de réhabilitation des sites du mu
 La modernisation du SHD, consistant à déployer d’ambitieuses solutions d’archivage numérique sera également poursuivie.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Soutien de la politique de la défense Programme n° 212 189 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -7678,7 +7509,6 @@ La modernisation du SHD, consistant à déployer d’ambitieuses solutions d’a
 ##### INDICATEUR 4.2 : Efficience de la fonction achat
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Soutien de la politique de la défense Programme n° 212 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7722,7 +7552,6 @@ Mode de calcul :
 1.1.2. Militaires ayant quitté le ministère l’année A dans le cadre d’un départ « utile » et ayant accédé à l’emploi dans les 12 mois (à compter des restitutions de 2023) suivant leur départ à la suite d’un accompagnement par Défense mobilité / Militaires ayant quitté le ministère l’année A dans le cadre d’un départ « utile » et ayant bénéficié d’un accompagnement par Défense mobilité avant leur départ.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Soutien de la politique de la défense Programme n° 212 191 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -7768,7 +7597,6 @@ Par ailleurs, Défense mobilité prévoit que 53 % de la population des militai
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Soutien de la politique de la défense Programme n° 212 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -7809,7 +7637,6 @@ Pour le personnel officier, deux populations d’officiers sous contrat (OSC) so
 Ainsi, les cibles 2024-2025 ont été légèrement révisées à la baisse par rapport au PAP 2023 (-1 point) bien que les volumes attendus augmentent à compter de 2025. Les projections 2025 à 2026 sont calculées sur la base de l’actuel vivier d’OSC primo contractant dont la fin de lien est calée en 2025 ou 2026.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Soutien de la politique de la défense Programme n° 212 193 -->
 
 Pour le personnel non officier : les cibles ont été maintenues en 2024 et ajustées à la hausse à compter de 2025 s’agissant des officiers mariniers (OM) et, augmentées sensiblement dès 2024 s’agissant des quartiers-maîtres et matelots de la flotte (QMF). Ces révisions résultent de la prise compte des effets attendus de la politique renforcée de planification des flux de départ (mesures de fidélisation, parcours professionnel en meilleure adéquation avec les attentes des marins, révision de normes de sélection) pour répondre au mieux aux prochains besoins RH liées au renouvellement capacitaire, à la montée en puissance de domaines nouveaux, à la constitution de l’équipage du porte-avions de nouvelle génération (PA-NG).
 
@@ -7849,7 +7676,6 @@ Précisions méthodologiques
 L’indicateur est construit à partir des opérations d’infrastructure réalisées et livrées dans l’année considérée et dont le montant estimé au stade programme est supérieur à 5 M€. Pour chaque opération, les données initiales, de durée des travaux et de coût de l’opération, actées au stade programme sont confrontées aux données finales de durée et coût obtenues lors de la livraison.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Soutien de la politique de la défense Programme n° 212 Objectifs et indicateurs de performance PLF 2024 -->
 
 Source des données : service infrastructure de la défense
 
@@ -7899,7 +7725,6 @@ Cet indicateur transversal interministériel a été progressivement mis en plac
 Les projets intègrent ainsi le périmètre de l’indicateur à l’entrée en phase de réalisation du projet au regard de l’instruction ministérielle 2019-04-12 portant sur la conduite des projets SIC au sein du ministère des Armées et portée par la note n° 002476/ARM/CC6/NP du 29 avril 2019. Le retrait des projets s’opère à l’entrée en phase d’exploitation du projet selon l’instruction de référence susmentionnée.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Soutien de la politique de la défense Programme n° 212 195 -->
 
 N.B : SOURCE SOLDE incrément 2 (système de calcul de la solde des militaires avec intégration de la Nouvelle Politique de Rémunération des Militaires-NPRM) et SOURCE WEB (interface de saisie RH) sont retirés au titre du PAP 2024 du périmètre des grands projets informatiques de l’État (la date de fin de déploiement de ces deux SI sont prévues fin 2023).
 
@@ -7948,7 +7773,6 @@ Cet objectif décline autour de deux axes l’efficience des fonctions transvers
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Soutien de la politique de la défense Programme n° 212 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -7999,7 +7823,6 @@ Le type d’achat détermine trois hypothèses :
 - pour les achats « hors projets bien identifiés », la comparaison des montants conduit à constater des économies, ramenées à une « base 12 mois », puis à les ventiler selon la règle énoncée au 1 ;
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Soutien de la politique de la défense Programme n° 212 197 -->
 
 - pour les achats « bien identifiés » comme des opérations de travaux ou des projets informatiques, sont retenues les économies totales sur la durée du marché, leur ventilation s’effectuant selon la règle énoncée au 1 ;
 
@@ -8018,7 +7841,6 @@ Les différentes crises auxquelles il a fallu faire face ces dernières années,
 Dans ce contexte, si parmi les différents critères de performance pilotés par le ministère, la recherche d’économie reste un objectif, il ne doit pas remettre en cause les enjeux de résilience ni freiner les ambitions en matière d’achat responsable. Pour autant le ministère maintient la cible de 120 M€, montant ambitieux mais a priori accessible, sous réserve des risques inflationnistes qui peuvent minorer les gains achat.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Soutien de la politique de la défense Programme n° 212 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -8177,7 +7999,6 @@ Dans ce contexte, si parmi les différents critères de performance pilotés par
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Soutien de la politique de la défense Programme n° 212 201 -->
 
 <!-- tableau id=p201-t218 pages=201-203 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -8331,10 +8152,8 @@ Dans ce contexte, si parmi les différents critères de performance pilotés par
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Soutien de la politique de la défense Programme n° 212 203 -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Soutien de la politique de la défense Programme n° 212 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p204-t227 pages=204 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -8364,7 +8183,6 @@ Dans ce contexte, si parmi les différents critères de performance pilotés par
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Soutien de la politique de la défense Programme n° 212 205 -->
 
 <!-- tableau id=p205-t225 pages=205 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -8408,7 +8226,6 @@ Dans ce contexte, si parmi les différents critères de performance pilotés par
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Soutien de la politique de la défense Programme n° 212 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -8437,7 +8254,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 207 -->
 
 ## Justification au premier euro
 
@@ -8528,10 +8344,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 209 -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p210-t625 pages=210-211 -->
 - **Titre** : SYNTHESE - REPARTITION DES CREDITS PAR OS ET PAR TITRE (EN M€)
@@ -8552,7 +8366,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 211 -->
 
 ##### ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE (EN M€)
 
@@ -8607,7 +8420,6 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE (EN�
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p212-t141 pages=212 -->
 - **Titre** : TABLEAU DES FDC-ADP (EN M€)
@@ -8646,7 +8458,6 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE (EN�
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 213 -->
 
 <!-- tableau id=p213-t136 pages=213 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -8690,7 +8501,6 @@ Il intègre les facteurs d’évolutions suivants :
 - un impact des schémas d’emplois de -1 031 ETPT, qui se décompose en l’extension année pleine (EAP) 2023 sur 2024 de +1 096 ETPT (qui découle de la différence entre le schéma d’emplois 2023 en ETP et l’impact du schéma d’emplois 2023 sur 2023 calculé à partir de mois moyens arrondis) et un effet année courante (EAC) 2024 de -2 127 ETPT (calculé à partir des mois moyens arrondis des flux d’entrées et de sorties prévus en 2024) ;
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 - des corrections techniques à hauteur de +326 ETPT :
 
@@ -8743,7 +8553,6 @@ Il intègre les facteurs d’évolutions suivants :
 (1) Hors personnels civils paramédicaux rattachés au Service de santé des Armées (SSA), hors ingénieurs, cadres et techniciens (ICT/TCT) rattachés à la Direction générale de l’armement (DGA), hors aumôniers rattachés au Service du commissariat des Armées (SCA) et hors personnel civil de la Direction générale de la sécurité extérieure (DGSE)
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 215 -->
 
 <!-- tableau id=p215-t151 pages=215 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -8783,7 +8592,6 @@ Hors SIAé et réinternalisation, le schéma d’emplois de 400 ETP répond aux
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p216-t128 pages=216 -->
 - **Unité** : (en ETP)
@@ -8889,7 +8697,6 @@ Les emplois T2 mis à disposition (MàD) des opérateurs de l’État, qui couvr
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p218-t494 pages=218 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -8928,7 +8735,6 @@ Les éléments présentés ci-dessus concernent uniquement les apprentis civils 
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 219 -->
 
 L’estimation de dépenses 2024 relatives aux « prestations sociales et allocations diverses » comprend notamment la prévision de dépenses relatives à l’allocation de retour à l’emploi (134,92 M€) pour un effectif prévisionnel de 12 487 allocataires.
 
@@ -8998,7 +8804,6 @@ L’estimation de dépenses 2024 relatives aux « prestations sociales et alloc
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 Le solde d’exécution 2023 retraitée inclut notamment, dans la ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique », les dépenses d’OPEX (-205,9 M€) et MISSINT (-74,7 M€), ainsi que les attributions de produits (-264,4 M€).
 
@@ -9021,7 +8826,6 @@ Enfin, s’agissant des mesures générales non liées au rendez-vous salarial, 
 Le GVT solde programmé pour 2024 est valorisé à -1,1 M€, soit +194 M€ au titre du GVT positif (1,4 % de la masse salariale) et -195 M€ au titre du GVT négatif (1,4 % de la masse salariale). Le GVT solde n’intègre qu’une partie de la revalorisation des agents civils sous contrat, à savoir celle qui correspond à une évolution normale de la rémunération de ces personnels (en l’absence d’échelle indiciaire comparable à celle des fonctionnaires), différente de celle visant à porter des besoins d’attractivité et de fidélisation spécifiques.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 221 -->
 
 Le rebasage de dépenses au profil atypique (hors GIPA) s’effectue pour 2024 en miroir des retraitements effectués sur l’exécution prévisionnelle 2023, actualisé des prévisions 2024, soit +10,0 M€ au titre de l’abondement des comptes épargne-temps (CET), dont +0,9 M€ au titre de la revalorisation du barème de monétisation prévu dans le cadre du RDV salarial, et +48,6 M€ de mesures d’accompagnement des restructurations.
 
@@ -9107,7 +8911,6 @@ Les coûts moyens d’entrée et de sortie présentés ci-dessus retracent les c
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 223 -->
 
 Les mesures présentées dans le tableau ci-dessus, dont l’impact total s’élève à 474 M€ en 2024, peuvent être regroupées ainsi qu’il suit :
 
@@ -9132,7 +8935,6 @@ Les mesures présentées dans le tableau ci-dessus, dont l’impact total s’é
 - 65 M€ des mesures catégorielles nouvelles mises en œuvre à partir de 2024 dans le cadre de la politique de rémunération renouvelée du ministère, visant à renforcer la fidélisation et l’attractivité face à un marché du travail particulièrement tendu.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 À ce dernier montant de 65 M€ de mesures salariales nouvelles s’ajoute, dans le cadre de la politique d’adaptation et d’accompagnement renforcés des agents du ministère, une hausse de 2 M€ des dispositifs d’aides au départ et d’allocations de formation (cf. « mesures de restructuration » et « autres dépenses de personnel » infra).
 
@@ -9171,7 +8973,6 @@ Les données sont en CP. La prévision relative aux mutuelles qui diminue de 5,7
 L’agrégat « Autres » recouvre principalement les actions sociales communautaires et culturelles (8,7 M€), l’allocation pour l’amélioration du cadre de vie en enceinte militaire (0,8 M€), les crédits de fonctionnement courant du personnel du réseau social (3,4 M€), les aménagements de postes de travail au profit des handicapés (0,9 M€), les actions collectives (0,6 M€), les chèques sociaux (0,4 M€)...
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 225 -->
 
 ### Dépenses pluriannuelles
 
@@ -9205,7 +9006,6 @@ Le projet ARCHIPEL s’inscrit dans la mise en œuvre d’une politique d’arch
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -9259,7 +9059,6 @@ Le gain moyen annuel T2 (7 ETPT) correspond à la charge de travail économisé
 Le gain total (+48,5 M€) correspond à l’ensemble des gains envisagés sur une durée de vie prévisionnelle de 20 ans.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 227 -->
 
 ##### EURÊKA
 
@@ -9316,7 +9115,6 @@ Comme cité précédemment, la réalisation d’incréments complémentaires a e
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 Les gains annuels totaux et le délai de retour sont issus de la dernière mise à jour de l’analyse de la rentabilité du projet EUREKA au titre de l’actualisation des projets relevant du Top 50.
 
@@ -9367,7 +9165,6 @@ L’objectif est tout d’abord de simplifier et moderniser la gestion, mais ég
 Le projet a été lancé en mars 2016. La fin du projet correspond à la dernière livraison du module de la solution. Elle est estimée à mars 2024, intégrant un nouveau retard de 4 mois dû à la réalisation de 2 nouveaux blocs (au lieu de 3 autres prévus initialement), soit une durée de référence de 8 ans et 1 mois. Ces besoins nouveaux et ce changement d’environnement seront faits en dehors du périmètre ROC initial mais dans le cadre normal du fonctionnement de ROC.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 229 -->
 
 Le coût total du projet, revenu à son niveau de 2020 (15,6 M€), ne présente pas de nouvelle évolution.
 
@@ -9411,7 +9208,6 @@ La Nouvelle Politique de Rémunération des Militaires (NPRM) induit une nouvell
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -9466,7 +9262,6 @@ Le projet SOURCE-WEB vise à réaliser une interface simplifiée et sécurisée 
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 231 -->
 
 <!-- tableau id=p231-t130 pages=231 -->
 - **Titre** : Évolution du coût et de la durée
@@ -9517,7 +9312,6 @@ Le projet SPARTA s’inscrit dans le projet de transformation numérique du mini
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -9571,7 +9365,6 @@ L’estimation du gain moyen annuel HT2 (4,4 M€) sur la durée de vie du proj
 Le gain moyen annuel T2 (38 ETP) correspond à la charge de travail économisée (gain de 2,5 M€ par an) dans l’hypothèse du déploiement de la solution cible (moindre charge de travail due à la numérisation et pas d’augmentation de nombre de gestionnaires).
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 233 -->
 
 Le gain total (+108,9 M€) correspond à l’ensemble des gains envisagés sur une durée de vie prévisionnelle de 15 ans.
 
@@ -9634,7 +9427,6 @@ Le projet de regroupement des états-majors et des services centraux du ministè
 (Paris XVe) est désigné sous le terme « projet Balard ».
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 Ce projet se décompose en deux parties :
 
@@ -9689,7 +9481,6 @@ Les ressources nécessaires au financement de la redevance dans la durée devrai
 En phase de pleine exploitation, le PPP permet d’accueillir sur le site rénové de Balard 9 300 personnes environ.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 235 -->
 
 Parallèlement, le PPP apporte certaines facilités aux personnels civils et militaires affectés sur le site du fait de la présence de centres de restauration, de salles de sport, d’un centre de communication, et d’une piscine (destinée en priorité à l’entraînement des personnels militaires), d’un dispensaire médical et de trois crèches.
 
@@ -9714,7 +9505,6 @@ Les principaux ouvrages ont été mis à la disposition du ministère le 28 fév
 Le fonctionnement des prestations est satisfaisant et fait l’objet d’une activité de contrôle régulière dans le cadre d’une comitologie ad hoc instaurée par le contrat au sein du ministère et de dialogues avec le titulaire du contrat. Sur le plan financier, afin d’assurer le contrôle du capital de l’opérateur du PPP dans la durée, la Caisse des dépôts et consignations dispose d’une minorité de blocage (34 %) dans le capital de la société de projet.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -9743,7 +9533,6 @@ Le fonctionnement des prestations est satisfaisant et fait l’objet d’une act
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 237 -->
 
 ### Justification par action
 
@@ -9796,7 +9585,6 @@ L’OS FAS comprend les opérations budgétaires (OB) consacrées aux crédits m
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 ##### OS FAS
 
@@ -9823,7 +9611,6 @@ L’opération stratégique « Infrastructures de défense » comprend les cr�
 Les crédits prévus à ce titre sur l’action 4 du programme 212 « Soutien de la politique de la défense » servent à financer les infrastructures d’intérêt général des bases de défense (ensembles d’hébergement et d’alimentation, locaux d’administration générale), les investissements liés au logement familial et à l’action sociale, les opérations liées à la transition écologique et les dépenses de maintenance du périmètre.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 239 -->
 
 <!-- tableau id=p239-t142 pages=239 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en M€) :
@@ -9854,7 +9641,6 @@ L’OB « Location d’infrastructure » s’établit à 15,0 M€ en AE et r
 L’OB « Logement familial », finance les dépenses liées à la mobilité des militaires et au logement des agents civils et militaires du ministère à faibles revenus, ainsi qu’à celles relatives au logement des ressortissants défense affectés en outre-mer ou à l’étranger. Le montant de l’OB baisse de 13 M€ en AE en lien avec la baisse des besoins d’entretien courant des logements domaniaux liée à la mise en œuvre du contrat Ambition logement (-12 M€).
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p240-t146 pages=240 -->
 - **Titre** : Tableau des autorisations d’engagement sur tranches fonctionnelles (en M€) :
@@ -9902,7 +9688,6 @@ Tableau des engagements et des paiements (en M€) :
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 241 -->
 
 <!-- tableau id=p241-t157 pages=241 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9956,7 +9741,6 @@ Les principales mesures prévues en 2024 sont :
 - la poursuite de la réalisation d’un nouveau projet de gestion électronique du courrier pour l’ensemble du ministère (soit notification de l’incrément 2).
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 ##### DÉPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -9993,7 +9777,6 @@ L’opération stratégique « Équipements d’accompagnement et de cohérence
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 243 -->
 
 Les crédits de l’OS EAC augmentent de 25 M€ en AE et restent stables en CP par rapport à la LFI 2023, du fait de l’engagement d’un marché de maintenance au profit de Source Solde.
 
@@ -10032,7 +9815,6 @@ Les crédits couvrent le déploiement de la carte CIMS (carte d’identité mult
 Ces activités regroupent pour l’essentiel des opérations qui sont en phase de maintenance annuelle ET des projets dont le besoin de financement 2024 n’évolue pas de manière significative depuis la LFI 2023. Elles n’appellent pas de commentaires particuliers.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 ##### SYNTHESE ACTION 5
 
@@ -10080,7 +9862,6 @@ Ces activités regroupent pour l’essentiel des opérations qui sont en phase d
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 245 -->
 
 #### ACTION (0,8 %)
 
@@ -10123,7 +9904,6 @@ L’effort financier augmente en 2024 pour les politiques en faveur :
 - de l’accompagnement de la vie militaire avec la mise en œuvre à partir de l’année 2024 du plan Famille 2.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -10167,7 +9947,6 @@ La dotation allouée à Défense Mobilité au titre du PLF 2024 concerne la mise
 Le PLF 2024 prévoit une ressource globale de 39,15 € M€ en AE et 37,35 M€ en CP. Elle connaît une nette progression : 4,17 millions d’euros en AE (+12 %) et 2,37 millions d’euros en CP (+7 %) par rapport à la LFI 2023 (34,98 M€ en AE et en CP). Cette hausse s’explique en partie par l’accroissement du nombre de candidats qui font appel au dispositif de reconversion. Cette hausse tient également compte du déploiement du plan Famille 2 et des effets des mesures à destination des conjoints.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 247 -->
 
 ###### OB « Accompagnement de la reconversion » (35,36 M€ en AE et 33,57 M€ en CP, soit 90 % de la dotation en CP)
 
@@ -10208,7 +9987,6 @@ La dotation augmente de 75 % (0,92 M€) par rapport à la LFI 2023. Ces créd
 La dotation globale des deux autres OB de la sous-action 06-03 augmente de 0,44 M€ par rapport à la LFI 2023 (1,74 M€). Elle concerne le fonctionnement courant (1,03 M€) et le soutien des matériels communs (1,15 M€) qui porte essentiellement sur le soutien au Centre militaire de formation professionnelle (CMFP) pour permettre l’adaptation de l’offre de service et des ateliers de formation au marché du travail.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -10256,7 +10034,6 @@ Les crédits de cette sous-action se répartissent entre d’une part l’action
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 249 -->
 
 La prévision de ressource pour la sous-action 06-04 augmente de 32,1 % en AE et de 35,9 % en CP par rapport à la LFI 2023 (101,92 M€ en AE et 99,27 M€ en CP). Les principaux facteurs d’évolution concernent l’OB Prestations interministérielles et l’OB Prestations ministérielles qui supporte la subvention IGESA dont la hausse (+30,38 M€ en AE et +29,28 M€ en CP) sert au financement du plan Famille 2 notamment les mesures suivantes :
 
@@ -10299,7 +10076,6 @@ Les crédits de cette sous-action recouvrent principalement le financement des a
 - coûts de formation des apprentis accueillis par les armées, directions et services du ministère, hors SIAé et DGSE (23,56 M€ en AE et 16,1 M€ en CP). L’écart entre AE et CP s’explique par la durée variable des contrats d’apprentissage (de 1 à 3 ans).
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p250-t142 pages=250 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -10344,7 +10120,6 @@ Depuis 2017, le recrutement de personnel civil connaît une forte augmentation e
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 251 -->
 
 #### ACTION (0,3 %)
 
@@ -10388,7 +10163,6 @@ Le budget qu’elle mobilise est principalement consacré au soutien et à l’i
 Cette sous-action finance les moyens consacrés à la valorisation de la culture de défense auprès du grand public.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -10431,7 +10205,6 @@ Dans le détail, l’OB « subventions et transferts » d’un montant de 64,5
 Les crédits de l’OB « patrimoine et actions culturelles » (2,7 M€ en AE-CP) financent les actions culturelles telles que des expositions, des colloques, des concerts, le soutien à des œuvres artistiques, à des ouvrages historiques et des journées d’études. Cette année, seront également financées des campagnes de numérisation et de rétro- catalogage des bibliothèques ainsi que des programmes de numérisation des fonds patrimoniaux dans le cadre du développement et de l’ouverture des archives.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 253 -->
 
 #### SOUS-ACTION
 
@@ -10479,7 +10252,6 @@ Les dépenses de l’OS FAS comprennent :
 La dotation diminue légèrement en AE (5 M€ en 2024 contre 5,2 en 2023) et augmente en CP (5,6 M€ en 2024 contre 5,2 en 2023) par rapport à la LFI 2023. L’écart entre les AE et les CP est lié au paiement des prestations lancées précédemment (apurement du reste à payer).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p254-t136 pages=254 -->
 - **Titre** : SYNTHESE ACTION 8
@@ -10532,7 +10304,6 @@ L’action 10 concerne les mesures d’accompagnement (hors titre 2) des restruc
 Cette partie regroupe les crédits hors titre 2 relatifs à la politique d’accompagnement des ressources humaines liés aux restructurations. Ces derniers comportent les crédits d’action sociale en faveur du personnel civil et militaire, les aides à la mobilité dans le cadre des restructurations, les crédits de formation destinées à la reconversion du personnel civil de la défense en situation de réorientation professionnelle et de reconversion du personnel militaire.
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 255 -->
 
 ##### Accompagnement économique des restructurations
 
@@ -10572,7 +10343,6 @@ L’opération stratégique (OS) « Fonctionnement et activités spécifiques 
 Les crédits liés à cette OS diminue de 44 % en AE (-4,9 M€) et de 45 % en CP (-4,8 M€) principalement sur l’OB « Accompagnement des restructurations ».
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 L’OB « Accompagnement des restructurations » comprend les crédits relatifs à l’accompagnement économique correspondant aux subventions du FRED, piloté par la délégation à l’accompagnement régional (DAR). Elle diminue de 5,3 M€ en AE et 5,2 M€ en CP par rapport à la LFI 2023. La diminution du nombre de contrats vivants et leur échéancier expliquent la baisse des demandes d’engagement et de paiement.
 
@@ -10608,7 +10378,6 @@ Les crédits sont destinés à la réalisation du plan de stationnement des forc
 L’opération budgétaire « Restructuration des sites » est dotée de 4,7 M€ en AE et de 4,8 M€ en CP.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 257 -->
 
 Les AE prévues financeront des dépenses de sécurisation des sites (1,9 M€), des études de reconversion (1 M€) ainsi que diverses prestations intellectuelles (estimations, conseil juridique, 1 M€) liées à l’accompagnement des cessions immobilières.
 
@@ -10656,7 +10425,6 @@ Les AE prévues financeront des dépenses de sécurisation des sites (1,9 M€)
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 #### ACTION (1,5 %)
 
@@ -10707,7 +10475,6 @@ Les dépenses de fonctionnement regroupent les crédits liés aux engagements co
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 259 -->
 
 ##### OS FAS
 
@@ -10736,7 +10503,6 @@ Les crédits de l’OB « Déplacements et transport » augmentent en AE de 8�
 L’ACT « Prestations intellectuelles » diminue de 78 % en AE (-1,9 M€) et de 87 % en CP (-2,1 M€) par rapport à la LFI 2023 en raison d’un changement de périmètre. En effet, les dépenses relatives aux prestations de conseil (activité « Prestations de conseil ») sont isolées et sont désormais retracées dans l’activité « Prestations de conseils » afin de faciliter leur suivi (3,8 M€ en AE et 3,3 M€ en CP). L’augmentation des crédits sur le périmètre équivalent à celui de la LFI 2023 (+1,9 M€ en AE et +1,2 M€ en CP) s’explique en particulier par le financement de prestations de conseils en vue de la mise en place d’un power purchase agreement (contrats de livraison d’électricité à long terme), ainsi que de prestations de conseils juridique et financier dans le cadre du contrat Ambition Logement.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 DÉPENSES DE L’AGREGAT EQUIPEMENT
 
@@ -10781,7 +10547,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 261 -->
 
 <!-- tableau id=p261-t157 pages=261 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10823,7 +10588,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 #### ACTION (0,1 %)
 
@@ -10872,7 +10636,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 263 -->
 
 #### ACTION (9,8 %)
 
@@ -10921,7 +10684,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 #### ACTION (32,7 %)
 
@@ -10970,7 +10732,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 265 -->
 
 #### ACTION (11,7 %)
 
@@ -11019,7 +10780,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 #### ACTION (0,8 %)
 
@@ -11067,7 +10827,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 267 -->
 
 #### ACTION (1,1 %)
 
@@ -11115,7 +10874,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 #### ACTION (0,2 %)
 
@@ -11164,7 +10922,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 269 -->
 
 #### ACTION (0,5 %)
 
@@ -11213,7 +10970,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 #### ACTION (0,3 %)
 
@@ -11239,7 +10995,6 @@ L’opération stratégique « Dissuasion » comprend les crédits des études
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Soutien de la politique de la défense Programme n° 212 271 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -11279,7 +11034,6 @@ Le programme 212 verse une subvention au Commissariat à l’énergie atomique e
 Par ailleurs, le programme 212 verse une subvention à l’Institut de radioprotection et de sûreté nucléaire (IRSN) au titre des études qu’il mène au profit du DSND, et pour des études menées par des experts indépendants, toujours au profit du DSND.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien de la politique de la défense Programme n° 212 Justification au premier euro PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -11318,7 +11072,6 @@ Par ailleurs, le programme 212 verse une subvention à l’Institut de radioprot
 Le schéma d’emplois de 13 ETP concerne le musée de l’armée (+5 ETP), le musée national de la marine (+4 ETP) et le musée de l’air et de l’espace (+4 ETP).
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2024 Soutien de la politique de la défense Opérateurs Programme n° 212 273 -->
 
 ## Opérateurs
 
@@ -11357,7 +11110,6 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) 2021-2025 a été appro
 L’année 2024 sera marquée par le début du récolement des collections et le suivi des travaux de rénovation du bâtiment vie dont le lancement est prévu au cours du dernier trimestre 2023. En cohérence avec le SPSI, l’établissement engagera des travaux d’infrastructure liés à la sécurité et au contrôle d’accès, à l’isolation thermique et à l’accessibilité des bâtiments.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien de la politique de la défense Programme n° 212 Opérateurs PLF 2024 -->
 
 <!-- tableau id=p274-t179 pages=274 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -11397,7 +11149,6 @@ Pour 2024, la subvention pour charges de service public s’élève à 21 252 
 Au titre de 2024, l’établissement prévoit de conserver un plafond d’emplois de 257 ETPT et 6 apprentis rémunérés hors plafond.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2024 Soutien de la politique de la défense Opérateurs Programme n° 212 275 -->
 
 #### OPÉRATEUR Musée de l'air et de l'espace
 
@@ -11430,7 +11181,6 @@ L’année 2024 permettra la poursuite du programme d’investissement prévu pa
 Le montant de la subvention pour charges de service public (SCSP), versée par l’État, finance les dépenses de personnel et de fonctionnement courant. Elle est en hausse de 48 % (+3,7 M€) par rapport à 2023. Cette évolution s’explique par la consolidation du socle RH du musée à travers la hausse du plafond d’emplois autorisés (+4 ETPT) et la mise en œuvre d’une politique de revalorisation salariale. L’augmentation de la subvention vise également à permettre la réalisation des dépenses de fonctionnement inhérentes à l’importance de la superficie des espaces occupés par le musée.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien de la politique de la défense Programme n° 212 Opérateurs PLF 2024 -->
 
 En 2024, la subvention pour charges d’investissement (SCI) devra permettre au MAE de maintenir à niveau l’entretien du parc immobilier et de poursuivre sa modernisation, débutée en 2019 par la rénovation de l’aérogare historique et prolongée par la création d’espaces d’exposition permanente, temporaire et d’animation.
 
@@ -11464,7 +11214,6 @@ Centré sur l’histoire de l’armée terrestre française et européenne, il p
 Doté de l’appellation « musée de France », il est le plus grand musée d’histoire militaire en France et le deuxième musée militaire du monde par les collections dont il a la garde. Afin de toujours mieux répondre aux attentes des publics français et étrangers, le musée de l’armée a lancé, en 2021, un projet d’extension, dénommé « MINERVE », dans le but d’améliorer ses conditions d’accueil, d’élargir et de moderniser son offre muséographique et d’optimiser son fonctionnement.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2024 Soutien de la politique de la défense Opérateurs Programme n° 212 277 -->
 
 La valorisation de ses prestigieuses collections contribue à la compréhension de l’histoire militaire de la France à l’échelle nationale et internationale et au développement de l’esprit de défense.
 
@@ -11497,7 +11246,6 @@ La subvention pour charges de service public (SCSP), versée par l’État, vise
 La subvention pour charges d’investissement (SCI), également en hausse, contribuera à financer le projet d’extension du musée, ainsi que les dépenses liées à l’investissement courant et à la gestion des collections. L’année 2024 sera marquée par un effort de 5,5 M€ dédiés à la première phase du projet « MINERVE ».
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien de la politique de la défense Programme n° 212 Opérateurs PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -11536,7 +11284,6 @@ Le contrat d’objectifs et de performance (COP) 2016-2021 du musée a lancé un
 Rédigé en 2016, le précédent projet scientifique et culturel (PSC) fixait les orientations du musée durant le chantier et la fermeture du site de Chaillot. Adopté en 2023, le nouveau PSC confirme l’ambition du musée rénové et son articulation avec les sites portuaires. Ces documents stratégiques prévoient notamment que le musée s’attachera à contribuer au maintien du lien armée-Nation, à conforter l’esprit de défense, à concourir à l’affirmation du sentiment d’appartenance à la communauté nationale et à aider à l’éveil des vocations pour la Marine nationale et pour d’autres administrations et organismes au service de la Nation.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2024 Soutien de la politique de la défense Opérateurs Programme n° 212 279 -->
 
 ##### Perspectives 2024
 
@@ -11580,7 +11327,6 @@ Le montant du financement de l’actif par l’État correspond à la subvention
 (1) LFI et LFR le cas échéant
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien de la politique de la défense Programme n° 212 Opérateurs PLF 2024 -->
 
 Le plafond d’emplois autorisé sera porté à 120 ETPT en raison d’un schéma d’emplois de +4 ETP, conforme à la trajectoire définie dans le contrat d’objectifs et de performance 2022 - 2026.
 
@@ -11613,7 +11359,6 @@ Fin 2023, le SHOM s’installera dans son nouveau bâtiment de direction à Bres
 En 2024, le SHOM continuera d’apporter son assistance à la Direction Générale de l’Armement (DGA) et à l’État-Major des Armées dans la conduite du programme d’armement GEODE4D qui développe le nouveau système d’information en environnement géophysique (SIEG) des armées ainsi que pour la conduite de la phase de préparation du programme d’armement CHOF (Capacité Hydrographique et Océanographique Future). L’établissement soutiendra également l’extension à l’ensemble des Outre-mer de la plate-forme nationale de l’information nautique (PING), déployée en métropole au deuxième semestre 2023.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2024 Soutien de la politique de la défense Opérateurs Programme n° 212 281 -->
 
 Au terme d’un audit qui se déroulera à compter d’octobre 2023, le SHOM doit se qualifier pour le renouvellement de sa certification ISO 9001 en 2024.
 
@@ -11647,7 +11392,6 @@ En 2024, la subvention pour charges de service public (SCSP) s’élève à 46 
 En 2024, la subvention pour charges d’investissement (SCI) s’élève à 5 971 000 en AE et 2 354 736 € en CP. Son augmentation doit permettre notamment le financement de projets d’infrastructures immobilières (mises aux normes, destructions, constructions).
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien de la politique de la défense Programme n° 212 Opérateurs PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -11679,7 +11423,6 @@ L’augmentation du nombre d’apprentis fait suite à l’évolution des direct
 ##### MINISTRE CONCERNÉ : SÉBASTIEN LECORNU, MINISTRE DES ARMÉES
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Équipement des forces Programme n° 146 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -11712,7 +11455,6 @@ Elle se caractérise par un effort d’équipement particulier dans les domaines
 ##### Pour le système de forces « Commandement et Maîtrise de l’Information », les principales commandes concernent le développement de la première capacité opérationnelle d’action dans l’espace EGIDE (engin géo-
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Équipement des forces Programme n° 146 285 -->
 
 dérivant d’intervention et de découragement), la réalisation du successeur du radar GRAVES (grand réseau adapté à la veille spatiale), le CYBER avec la poursuite de développement de moyens de lutte informatique défensive et de chiffrement, les développements des capacités de traitement de l’information adaptées à l’ère du Big Data et de l’intelligence artificielle d’ARTEMIS IA (architecture de traitement et d’exploitation massive de l’information multi-sources et d’intelligence artificielle), la poursuite des acquisitions de stations de communication satellitaires SYRACUSE IV et l’intégration des postes radio CONTACT dans les véhicules terrestres. Les livraisons attendues concernent le troisième satellite d’observation CSO (composante spatiale optique), des stations de communication satellitaires SYRACUSE IV, la poursuite de la mise à niveau du système RIFAN sur les bâtiments de la Marine, des postes CONTACT et leur intégration dans les véhicules terrestres, les premiers récepteurs de positionnement par satellites P3TS (plug and play positioning and timing system), des vecteurs aériens du SDT, des moyens de chiffrement et de lutte informatique défensive et la modernisation continue du SCCOA (système de commandement et de conduite des opérations aériennes).
 
@@ -11739,7 +11481,6 @@ Pour le système de forces « Protection Sauvegarde », les principales comman
 ##### INDICATEUR 2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d'armement principales
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Équipement des forces Programme n° 146 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -11783,7 +11524,6 @@ Précisions méthodologiques
 Source des données : l’indicateur est constitué à partir des informations fournies par le contrôle de gestion de la DGA (tableau de bord de décembre de l’année). Les jalons sont ceux décrits dans les fiches JPE. Ils correspondent à des commandes, des livraisons, des jalons techniques ou des étapes importantes du programme à franchir dans l’année considérée.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Équipement des forces Programme n° 146 287 -->
 
 Mode de calcul : les indicateurs de progression dans la réalisation des opérations d’armement principales s’appuient sur les données concernant l’état des commandes et des livraisons prévues et réalisées en cours d’année pour chacune des opérations d’armement entrant dans le périmètre, ou le franchissement d’autres jalons significatifs marquant l’avancée des opérations d’armement de l’ensemble des systèmes de forces.
 
@@ -11826,7 +11566,6 @@ Mode de calcul : sur la gestion considérée, l’indicateur donne les évoluti
 Le programme 146 conserve l’objectif relatif à l’évolution des délais de 2 mois maximum d’évolution annuelle moyenne des délais. La maîtrise des délais repose sur une démarche qualité certifiée et reconnue. Les facteurs d’optimisation pour limiter les risques de dérives calendaires des opérations d’armement sont les suivants : analyse systématique du besoin et des solutions techniques disponibles lors des phases amont afin d’éviter les sur- spécifications, meilleure appréhension des enjeux de production, optimisation des processus de contractualisation.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Équipement des forces Programme n° 146 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -11873,7 +11612,6 @@ Pour atteindre cet objectif, le ministère des armées porte principalement ses 
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Équipement des forces Programme n° 146 289 -->
 
 Précisions méthodologiques
 
@@ -11910,7 +11648,6 @@ Mode de calcul : l’indicateur permet d’identifier les variations des devis 
 Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maximum d’évolution moyenne annuelle des devis. La maîtrise de l’évolution des devis repose sur une démarche qualité certifiée et reconnue. Les devis des principales opérations d’armement sont suivis individuellement chaque année, définis pour chacune des phases d’avancement et représentatifs des données physiques et calendaires. Les évolutions de devis traduisent des variations de coûts induites par des problèmes techniques ou industriels, ou des variations de périmètre du besoin opérationnel à satisfaire (nature, performances, quantités, délais).
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Équipement des forces Programme n° 146 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -12090,10 +11827,8 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxi
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Équipement des forces Programme n° 146 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Équipement des forces Programme n° 146 293 -->
 
 <!-- tableau id=p293-t164 pages=293-295 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -12269,10 +12004,8 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxi
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Équipement des forces Programme n° 146 295 -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Équipement des forces Programme n° 146 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p296-t227 pages=296 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -12319,7 +12052,6 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxi
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 297 -->
 
 ## Justification au premier euro
 
@@ -12422,10 +12154,8 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxi
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 301 -->
 
 <!-- tableau id=p301-t127 pages=301 -->
 - **Titre** : SYNTHÉSE PAR OS ET PAR TITRE (en M€)
@@ -12488,7 +12218,6 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxi
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p302-t276 pages=302 -->
 - **Titre** : TABLEAU DES FdC-AdP (EN €)
@@ -12505,7 +12234,6 @@ Le programme 146 conserve pour les années à venir l’objectif d’1,5 % maxi
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 303 -->
 
 ### Dépenses pluriannuelles
 
@@ -12541,7 +12269,6 @@ Totaux 17 145 854 918 15 427 451 415 11 696 400 966 39 849 893 048
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -12599,7 +12326,6 @@ Totaux 17 145 854 918 15 427 451 415 11 696 400 966 39 849 893 048
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 305 -->
 
 #### SOUS-ACTION
 
@@ -12649,7 +12375,6 @@ Opérations
 M51
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p306-t142 pages=306 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -12713,7 +12438,6 @@ Les principaux engagements prévus en 2024 couvrent :
 OPÉRATION : SNLE NG : ADAPTATION M51 DES SNLE NG
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 307 -->
 
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
@@ -12773,7 +12497,6 @@ s
 Adaptation M51
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 V – ASPECTS FINANCIERS
 
@@ -12827,7 +12550,6 @@ Cette sous-action concerne :
 - la rénovation à mivie du missile ASMPA, dont la réalisation a été lancée en 2016.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 309 -->
 
 <!-- tableau id=p309-t156 pages=309 -->
 - **Titre** : II – CIBLE
@@ -12899,7 +12621,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p310-t142 pages=310 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -12943,7 +12664,6 @@ III – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 311 -->
 
 <!-- tableau id=p311-t142 pages=311 -->
 - **Titre** : 3.2 – Tableau des engagements et des paiements (en M€)
@@ -12998,7 +12718,6 @@ Pour la composante océanique :
 - l’entretien et l’adaptation des moyens d’essai à terre de la propulsion nucléaire navale.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 Pour la composante aéroportée :
 
@@ -13057,7 +12776,6 @@ Janvier
 Pour le programme ASN4G, l’échéancier commandes-livraisons sera défini lors du lancement de la phase de réalisation.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 313 -->
 
 V – ASPECTS FINANCIERS
 
@@ -13117,7 +12835,6 @@ Les principaux engagements prévus en 2024 couvrent :
 - les études scientifiques et technologiques dans le domaine de la propulsion nucléaire ;
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 - l’exploitation et la modernisation de l’outil industriel du CEA/DAM, pour répondre notamment aux besoins futurs de production et de recyclage des matières nucléaires.
 
@@ -13173,7 +12890,6 @@ III – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 315 -->
 
 <!-- tableau id=p315-t142 pages=315 -->
 - **Titre** : 3.3 – Tableau des engagements et des paiements (en M€)
@@ -13221,7 +12937,6 @@ Pour cela elle recouvre :
 Cette sous-action contribue également à la modernisation des moyens de télécommunications fixes permettant le fonctionnement des chaînes critiques nécessaires à la permanence du commandement (service de communication résilient du programme DESCARTES), en complément de la sous-action n° 37 de l’action 7 : Communiquer – DESCARTES.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 II - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -13266,7 +12981,6 @@ IV – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 317 -->
 
 <!-- tableau id=p317-t142 pages=317 -->
 - **Titre** : 4.3 – Tableau des engagements et des paiements (en M€)
@@ -13316,7 +13030,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Les principaux industriels concernés sont Naval Group et TechnicAtome.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 IV - CALENDRIER - DATES CLÉS
 
@@ -13370,7 +13083,6 @@ V – ASPECTS FINANCIERS
 Les engagements prévus en 2024 couvrent la poursuite des travaux de réalisation du SNLE 3G.
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 319 -->
 
 #### ACTION (18,9 %)
 
@@ -13424,7 +13136,6 @@ Les engagements prévus en 2024 couvrent la poursuite des travaux de réalisatio
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p320-t152 pages=320 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -13468,7 +13179,6 @@ Afin de conférer aux armées, directions et services, tout le bénéfice des av
 Dans sa deuxième étape, le PEM « Cloud Projetable » porte la définition et l’approvisionnement de clouds de combat dont l’objectif est de porter la numérisation au plus près des capteurs et effecteurs.
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 321 -->
 
 II – CIBLE
 
@@ -13525,7 +13235,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 Les principaux engagements prévus en 2024 couvrent notamment la commande de travaux permettant de préparer le lancement de la réalisation de l’incrément 1 en 2025.
 
@@ -13559,7 +13268,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 La maîtrise d’œuvre des marchés de réalisation et de soutien des configurations ARTEMIS.IA et des applications métier d’ARTEMIS.IA du premier incrément est confiée à la joint-venture ATHEA (Thales, Atos).
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 323 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -13623,7 +13331,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 Les principaux engagements prévus en 2024 couvrent :
 
@@ -13660,7 +13367,6 @@ La phase 2 de SCCOA 4 vise à pérenniser et à faire évoluer les capacités du
 Des travaux complémentaires à SCCOA 4 phase 2 ont été lancés en 2020 et en 2021. Ils ont pour objectif de permettre le maintien dans le temps des performances de la composante déployable du SCCOA (systèmes MARTHA et GIRAFFE), et des moyens C2 (commandement et contrôle) en traitant les principales obsolescences majeures et en conservant leur opérabilité interarmées et interalliés, ainsi que de la composante spatiale du
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 325 -->
 
 SCCOA, en traitant les obsolescences majeures des radars SATAM. Des travaux d’adaptation aux réseaux ont également été lancés.
 
@@ -13719,7 +13425,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Maîtrise d’œuvre système SCCOA : Thales (radars, systèmes de surveillance, composante mobile, systèmes d’information), CS-SI (contrôle d’aérodromes, systèmes de télécommunication sol - air), MOSS SAS (société filiale à parité Airbus DS-Thales, réalisant des travaux d’architecture et de systèmes d’information), avec quelques autres industriels comme Raytheon, Saab ou Airbus.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -13786,7 +13491,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 327 -->
 
 <!-- tableau id=p327-t142 pages=327 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -13838,7 +13542,6 @@ Les principaux engagements pour 2024 couvrent notamment les commandes :
 [^1]: [1] PPS-AIR : posture permanente de sûreté AIR
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -13889,7 +13592,6 @@ Opérations
 SI TERRE
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 329 -->
 
 <!-- tableau id=p329-t142 pages=329 -->
 - **Titre** : 4.2 – Échéancier commandes-livraisons
@@ -13942,7 +13644,6 @@ V – ASPECTS FINANCIERS
 Les principaux engagements prévus en 2024 sur le PEM SI TERRE concernent le soutien de CALP V2 (calculateurs équipant les CAESAR).
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -14003,7 +13704,6 @@ GEODE 4D (SI environnement
 géophysique)
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 331 -->
 
 Le développement du SI GEODE 4D a été scindé en deux étapes. L’étape 1, commandée en 2016, est en cours de réalisation.
 
@@ -14062,7 +13762,6 @@ CERBERE (centres d’entraînement représentatifs des espaces de bataille et de
 Cette opération vise à remplacer les systèmes CENTAURE (centre d’entraînement au combat et de restitution des engagements) et SYMULZUB (système pilote pour la simulation instrumentée du CENZUB). Elle offre la possibilité d’entraîner sur des terrains ouverts, boisés et urbanisés les unités lors des rotations au CENTAC (centre d’entraînement au combat) et au CENZUB (centre d’entraînement en zone urbaine), notamment les unités
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 SCORPION avec leurs nouveaux modes d’action, aux côtés des intervenants de la 3e dimension. Elle permet également de mener une analyse après action et de contrôler le niveau opérationnel des unités avant leur projection.
 
@@ -14128,7 +13827,6 @@ Opérations
 CERBERE
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 333 -->
 
 L’échéancier des commandes et livraisons des nouveaux programmes Simulation Massive et Drones de contact sera consolidé lors du lancement en réalisation.
 
@@ -14185,7 +13883,6 @@ Les principaux engagements prévus en 2024 couvrent notamment :
 - Pour le PEM Drones de contact : le lancement en réalisation ;
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 - Pour CERBERE : divers engagements (prestations d’expertise et d’essais, poursuite du soutien des capacités déployées…) ainsi que les hausses économiques.
 
@@ -14230,7 +13927,6 @@ Les activités environnement SIA (pour les travaux hors socle métropole) et soc
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 335 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -14300,7 +13996,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 Les principaux engagements prévus en 2024 sur l’activité SIA couvrent la commande :
 
@@ -14341,7 +14036,6 @@ L’incrément 5 a été lancé fin 2020 et s’attelle, notamment, à la réali
 L’incrément 6 a été lancé en 2023 et il cible notamment le déploiement de moyens techniques de lutte informatique défensive et la commande de chiffreurs radio OTAN de la gamme KY.
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 337 -->
 
 <!-- tableau id=p337-t146 pages=337 -->
 - **Titre** : II – CIBLE
@@ -14397,7 +14091,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p338-t142 pages=338 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -14450,7 +14143,6 @@ Cette sous-action regroupe l’ensemble des opérations du domaine « communica
 L’opération RDIP vise à fournir une offre de service de réseaux de desserte informatique rénovés, au standard IP, sur les emprises métropolitaines du ministère des armées principalement affectées aux activités de l’armée de l’air. Le réseau fournit une disponibilité contractuelle garantie.
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 339 -->
 
 ###### RIFAN (Réseau IP de force aéronavale)
 
@@ -14485,7 +14177,6 @@ La cible de l’étape 3 de l’opération RIFAN sera définie au lancement en r
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 ###### RDIP :
 
@@ -14531,7 +14222,6 @@ L’échéancier commandes-livraisons de l’étape 3 de l’opération RIFAN se
 V – ASPECTS FINANCIERS
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 341 -->
 
 <!-- tableau id=p341-t142 pages=341 -->
 - **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2024 (en €)
@@ -14590,7 +14280,6 @@ Les principaux engagements prévus en 2024 couvrent, outre le maintien en condit
 - Pour RIFAN, les premières commandes de l’étape 3 ;
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 - Pour AGORA, la commande des premiers moyens et prestations de validation de bouten-bout, les études préparatoires aux futurs incréments de la connectivité multi milieux (dont compléments pour la connectivité aéronautique) ;
 
@@ -14621,7 +14310,6 @@ L’incrément 2 de l’étape 2, lancé en réalisation en décembre 2021, augm
 L’opération « Programme intégration CONTACT » (PIC) a pour enjeu l’intégration des équipements du programme CONTACT sur des véhicules non SCORPION de l’armée de terre de deux brigades interarmes. L’enjeu est de permettre aux unités terrestres, agissant au sein des groupements tactiques interarmes SCORPION équipés nativement de CONTACT, de bénéficier des capacités de communication sans rupture d’interopérabilité.
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 343 -->
 
 <!-- tableau id=p343-t142 pages=343 -->
 - **Titre** : II – CIBLE
@@ -14659,7 +14347,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p344-t142 pages=344 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -14723,7 +14410,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 345 -->
 
 Les principaux engagements 2024 couvrent notamment :
 
@@ -14762,7 +14448,6 @@ Le programme DESCARTES Étape 1 comprend plusieurs composantes formant un ensemb
 - la réalisation d’un système de téléphonie inter-sites spécifique au contrôle aérien, ICARE (interfaçage des communications des opérations aériennes aux réseaux).
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 Le premier incrément de l’étape 2 du programme DESCARTES comprend :
 
@@ -14815,7 +14500,6 @@ Airbus Defense & Space est maître d’œuvre de la composante SYMPHONIE.
 Un groupement Airbus Defense & Space – INEO Defense est maître d’œuvre de la réalisation de la téléphonie inter-sites du contrôle aérien de la composante ICARE.
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 347 -->
 
 Les contrats de réalisation du programme d’infrastructures sont notifiés après mise en concurrence.
 
@@ -14864,7 +14548,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 * pour ces items : le jalon de commande indiqué correspond aux premières commandes significatives et le jalon de livraison à la dernière livraison de sites.
 
@@ -14924,7 +14607,6 @@ Les principaux engagements du programme « Infrastructure DESCARTES » prévus
 - La poursuite des travaux de sécurisation des sites relais isolés.
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 349 -->
 
 #### SOUS-ACTION
 
@@ -14967,7 +14649,6 @@ Le programme CELESTE a été lancé en phase de préparation en 2019.
 La cible du programme CELESTE sera définie au moment de son lancement en réalisation.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -15025,7 +14706,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 351 -->
 
 <!-- tableau id=p351-t156 pages=351 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -15073,7 +14753,6 @@ Le besoin militaire en liaisons satellitaires se caractérise par une nécessair
 - les liaisons non-durcies (télégestion, télémédecine, correspondances numériques, etc.) n’ayant pas les mêmes niveaux d’exigence en matière de disponibilité, de confidentialité et d’intégrité.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 SYRACUSE IV est le programme successeur de SYRACUSE III. Il vise à renouveler les satellites SYRACUSE 3A et 3B tout en modernisant et complétant les moyens SATCOM existants au sol. Il répond aux besoins des forces en capacités de télécommunications par satellite nécessaires à l’engagement des armées et au commandement des forces déployées, sur le territoire national et dans les zones prioritaires d’intérêt. Il assurera la cohérence avec l’existant et répondra à l’évolution du besoin et de la menace, en particulier en matière de débits, d’utilisations tactiques des stations (encombrement réduit, robustesse, facilité d’emploi, etc.), de capacité à communiquer en mouvement (drones, porteurs terrestres et aéronautiques, etc.) et d’interopérabilité avec l’OTAN. Le premier satellite SYRACUSE 4A a été lancé en octobre 2021 et le second SYRACUSE 4B en juillet 2023. Les segments sols sont réalisés selon une démarche incrémentale, le premier incrément du segment sol a été lancé en 2019, le deuxième fin 2020.
 
@@ -15116,7 +14795,6 @@ Opérations
 SYRACUSE IV
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 353 -->
 
 <!-- tableau id=p353-t142 pages=353 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -15179,7 +14857,6 @@ Les principaux engagements prévus en 2024 couvrent notamment :
 - Le maintien en condition opérationnelle des segments sol et spatial SYRACUSE IV.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p354-t154 pages=354 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
@@ -15221,7 +14898,6 @@ La capacité à accéder aux nombreuses sources de données disponibles (patrimo
 Le programme IRIS a été lancé en phase de préparation en 2019.
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 355 -->
 
 ###### Autres opérations
 
@@ -15283,7 +14959,6 @@ Opérations
 MUSIS – Satellites optiques
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 V – ASPECTS FINANCIERS
 
@@ -15329,7 +15004,6 @@ V – ASPECTS FINANCIERS
 Les principaux engagements prévus en 2024 couvrent les travaux de phase B et la poursuite des études technologiques de la phase de préparation d’IRIS.
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 357 -->
 
 #### SOUS-ACTION
 
@@ -15370,7 +15044,6 @@ La cible des incréments ultérieurs du programme sera définie à leur lancemen
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 L’incrément 0 du programme ARES fait appel aux sociétés MOSS, CS Défense, THALES ALENIA SPACE (TAS) et ATOS pour SIS Next.
 
@@ -15430,7 +15103,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 359 -->
 
 <!-- tableau id=p359-t142 pages=359 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -15473,7 +15145,6 @@ Le second incrément inclut la production de récepteurs P3TS (Plug and Play Pos
 La production en série des équipements utilisant les services sécurisés GPS et Galileo ne fait pas partie du périmètre OMEGA, elle relève des programmes intégrateurs.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -15539,7 +15210,6 @@ L’affectation prévue en 2024 permettra le lancement en réalisation du 3e inc
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 361 -->
 
 Les engagements prévus en 2024 couvrent principalement la commande de développements complémentaires et d’évolutions des systèmes actuellement réalisés ainsi que les premiers engagements du 3e incrément.
 
@@ -15580,7 +15250,6 @@ Contient notamment les activités PR4G et MELCHIOR.
 La cible de l’opération RADIO HF FUTURE sera définie au lancement de la réalisation.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -15639,7 +15308,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 363 -->
 
 <!-- tableau id=p363-t142 pages=363 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -15692,7 +15360,6 @@ Chaque système ALSR est composé d’un vecteur aérien et d’un segment sol.
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -15752,7 +15419,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 365 -->
 
 <!-- tableau id=p365-t142 pages=365 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -15803,7 +15469,6 @@ Le marché de réalisation a été confié à un groupement industriel constitu�
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p366-t142 pages=366 -->
 - **Titre** : 4.1 - Calendrier
@@ -15868,7 +15533,6 @@ V – ASPECTS FINANCIERS
 Les principaux engagements prévus en 2024 couvrent principalement la commande du troisième système, de matériels de rechange et des lots de déploiement ainsi que des prestations d’expertise et d’essais.
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 367 -->
 
 #### SOUS-ACTION
 
@@ -15911,7 +15575,6 @@ Cette opération est menée en coopération avec l’Allemagne, l’Italie et l�
 La cible SDAM sera définie au lancement en réalisation du programme.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -15965,7 +15628,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 L’échéancier de l’opération SDAM sera établi lors du lancement de la réalisation.
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 369 -->
 
 V – ASPECTS FINANCIERS
 
@@ -16019,7 +15681,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 Les principaux engagements prévus en 2024 couvrent :
 
@@ -16061,7 +15722,6 @@ L’opération de mise à niveau comprend essentiellement l’intégration de l�
 L’opération vise à remplacer la flotte actuelle des avions de guet aérien embarqué (AGE) E-2C Hawkeye par l’E-2D Advanced Hawkeye afin de conserver pour la période 2030-2060 la capacité de guet aérien embarqué sur porte-avions en lui apportant les modifications nécessaires pour s’adapter aux missions et aux menaces prévisibles à cet horizon tout en garantissant l’interopérabilité avec les moyens de l’OTAN et ceux de la marine américaine. Cette capacité sera réalisée par le développement et la livraison de trois aéronefs par l’U.S. Navy dans une configuration ’baseline’ et par le développement et la réalisation d’un premier standard de francisation leur permettant d’assurer l’ensemble des missions.
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 371 -->
 
 ###### Infrastructure HAWKEYE :
 
@@ -16108,7 +15768,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p372-t142 pages=372 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -16168,7 +15827,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 373 -->
 
 Les principaux engagements prévus en 2024 couvrent notamment :
 
@@ -16224,7 +15882,6 @@ La cible de l’opération ROEM stratégique est confidentielle.
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 Concernant les cellules ROEM tactiques, l’Armée de Terre a ajusté son besoin en demandant l’acquisition d’une cellule renforcée au lieu de trois cellules simples.
 
@@ -16270,7 +15927,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 375 -->
 
 V – ASPECTS FINANCIERS
 
@@ -16328,7 +15984,6 @@ OPÉRATION : RENSEIGNER, SURVEILLER, ACQUÉRIR ET RECONNAÎTRE - SDCA
 NOM DES PEM : SDCA RÉNOVATION, SDCA INTEROPÉRABILITÉ/LDD, SDCA REMPLACEMENT
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
@@ -16378,7 +16033,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Air France Industries est le maître d’œuvre industriel avec Bœing en sous-traitant principal pour la rénovation avionique.
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 377 -->
 
 ###### SDCA INTEROPÉRABILITÉ /LDD :
 
@@ -16433,7 +16087,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p378-t142 pages=378 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -16486,7 +16139,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Anciennement dénommée SEVI (système d’exploitation et de valorisation des images), l’opération Réno SAIM assure le maintien du système opérationnel SAIM. Elle satisfait également de nouveaux besoins opérationnels en particulier ceux liés à l’exploitation des images MUSIS et des drones.
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 379 -->
 
 <!-- tableau id=p379-t156 pages=379 -->
 - **Titre** : II – CIBLE
@@ -16551,7 +16203,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p380-t142 pages=380 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -16607,7 +16258,6 @@ Concernant Réno SAIM, les principaux engagements prévus en 2024 couvrent, outr
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 381 -->
 
 <!-- tableau id=p381-t136 pages=381 -->
 - **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN M€)
@@ -16653,7 +16303,6 @@ Ces crédits de paiement correspondent à l’écoulement de restes à payer li�
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -16698,7 +16347,6 @@ L’étape 2 vise à couvrir le complément d’infrastructures nécessaire à l
 - la sous –opération 10 (en phase de préparation) : surface de maintenance NSO et entretien des matériels de ravitaillement en vol.
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 383 -->
 
 <!-- tableau id=p383-t146 pages=383 -->
 - **Titre** : II – CIBLE
@@ -16750,7 +16398,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 Les échéanciers de commandes et de livraisons des autres sous-opérations de l’étape 2 du programme d’infrastructure A400M seront établis lors du lancement de sa réalisation.
 
@@ -16800,7 +16447,6 @@ Les principaux engagements prévus en 2024 couvrent :
 - Pour l’opération d’infrastructure d’accueil A400M, la réhabilitation des bâtiments de stockage pour les équipements de configuration (HM14) et d’entretien des servitudes aéronautiques (HM17) et la construction d’un hangar de maintenance supplémentaire (HM20), sous réserve du lancement en réalisation des sous-opérations 9 et 10 de l’étape 2.
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 385 -->
 
 <!-- tableau id=p385-t154 pages=385 -->
 - **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
@@ -16840,7 +16486,6 @@ L’opération C130 Modernisation, relative à la flotte C-130H de l’armée de
 L’objectif de cette opération vise à poursuivre la modernisation des capacités d’évacuation sanitaire en rationnalisant au mieux les moyens et en renforçant la capacité d’évacuation stratégique des patients stabilisés vers la métropole.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 ###### Avion de transport d’assaut du segment médian (ATASM)
 
@@ -16895,7 +16540,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Les calendriers des opérations ATASM et MEDEVAC seront définis au lancement de la réalisation.
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 387 -->
 
 <!-- tableau id=p387-t142 pages=387 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -16977,7 +16621,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 Les principaux engagements prévus en 2024 couvrent :
 
@@ -17006,7 +16649,6 @@ Deux gammes de véhicules sont prévues :
 - une gamme légère (< 3,5 T) de véhicules non protégés (VLTP NP) destinés à l’emploi sur le territoire national et sur les théâtres d’opérations extérieures stabilisés ;
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 389 -->
 
 - une gamme plus lourde (> 5,5 T) de véhicules protégés (VLTP P) destinés à l’entraînement et à l’engagement sur les théâtres d’opérations extérieures non stabilisés. Cette gamme comprend un segment de VLTP protégé haut, identique au véhicule blindé multirôle léger (VBMR léger) pour équiper les unités de combat et d’appui au contact de l’environnement de SCORPION, et un segment VLTP protégé bas pour équiper les unités des armées actuellement sur des véhicules non protégés.
 
@@ -17063,7 +16705,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p390-t142 pages=390 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -17111,7 +16752,6 @@ L’activité budgétaire comprend également la fourniture en location-vente d�
 Le programme d’infrastructure Accueil HIL vise à mettre à disposition les infrastructures nécessaires à l’exploitation des hélicoptères interarmées légers GUEPARD, déployés au profit des trois armées. Le programme est actuellement en phase de réalisation en ce qui concerne l’acquisition des infrastructures liées à l’accueil des quatre premiers simulateurs HIL et en phase de préparation en ce qui concerne les autres infrastructures.
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 391 -->
 
 <!-- tableau id=p391-t188 pages=391 -->
 - **Titre** : II - CIBLE
@@ -17163,7 +16803,6 @@ L’échéancier commandes-livraisons des incréments ultérieurs de l’opérat
 V – ASPECTS FINANCIERS
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p392-t142 pages=392 -->
 - **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2024 (en €)
@@ -17213,7 +16852,6 @@ Pour le programme d’armement, les engagements 2024 couvrent principalement :
 Pour le programme d’infrastructure, les engagements 2024 couvrent les études préalables et la réalisation des infrastructures de l’incrément 1.
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 393 -->
 
 #### SOUS-ACTION
 
@@ -17255,7 +16893,6 @@ Sans objet
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -17298,7 +16935,6 @@ Le programme NH 90 est réalisé sous l’égide de l’organisation OTAN NAHEM
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 395 -->
 
 <!-- tableau id=p395-t142 pages=395 -->
 - **Titre** : 4.1 - Calendrier
@@ -17368,7 +17004,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 Pour l’opération NH90, les principaux engagements 2024 couvrent :
 
@@ -17412,7 +17047,6 @@ Les autres opérations permettent :
 - d’acquérir des équipements de servitude spécifiquement militaires (groupes électrogènes projetables, stations de traitement de l’eau pour les unités déployées en opérations).
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 397 -->
 
 II – Cible
 
@@ -17478,7 +17112,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 Les principaux engagements 2024 couvrent :
 
@@ -17528,7 +17161,6 @@ Opérations
 HMNG
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 399 -->
 
 La commande des huit CARACAL a été décidée dans le cadre du plan de soutien à l’aéronautique.
 
@@ -17580,7 +17212,6 @@ V – ASPECTS FINANCIERS
 Les principaux engagements 2024 couvrent des travaux d’expertises et d’essais et des hausses économiques.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -17623,7 +17254,6 @@ Le calendrier de chaque incrément du programme FTLT sera défini lors de leur l
 L’échéancier des commandes-livraisons sera défini lors du lancement en réalisation de chaque incrément.
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 401 -->
 
 V – ASPECTS FINANCIERS
 
@@ -17671,7 +17301,6 @@ Nom du PEM : FoMEDEC, MENTOR
 I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 ###### FoMEDEC (formation modernisée et entraînement différencié des équipages de chasse)
 
@@ -17720,7 +17349,6 @@ Ce contrat bénéficie également à la gendarmerie et aux forces belges.
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 403 -->
 
 La cible de MENTOR étape 2 sera définie lors de son lancement en réalisation.
 
@@ -17751,7 +17379,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Le calendrier de MENTOR étape 2 sera déterminé lors de son lancement en réalisation.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p404-t142 pages=404 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -17813,7 +17440,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 405 -->
 
 Les principaux engagements prévus en 2024 couvrent notamment :
 
@@ -17856,7 +17482,6 @@ Le programme d’infrastructure est actuellement découpé en 3 ensembles :
 Un ensemble n° 3 est en préparation pour couvrir les besoins liés à l’accueil des 3 derniers MRTT.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p406-t142 pages=406 -->
 - **Titre** : II –CIBLE
@@ -17907,7 +17532,6 @@ Les échéanciers de commandes et de livraisons du standard 2 du MRTT seront dé
 V – ASPECTS FINANCIERS
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 407 -->
 
 <!-- tableau id=p407-t142 pages=407 -->
 - **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2024 (en €)
@@ -17960,7 +17584,6 @@ Les principaux engagements prévus en 2024 couvrent notamment :
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -18009,7 +17632,6 @@ Opérations
 Flotte Logistique
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 409 -->
 
 <!-- tableau id=p409-t156 pages=409 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -18073,7 +17695,6 @@ Les principaux engagements prévus en 2024 couvrent la commande :
 - le budget administratif du programme à l’OCCAR.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 #### ACTION (37,6 %)
 
@@ -18127,7 +17748,6 @@ Les principaux engagements prévus en 2024 couvrent la commande :
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 411 -->
 
 <!-- tableau id=p411-t157 pages=411 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -18172,7 +17792,6 @@ La société MBDA assure la maîtrise d’œuvre pour le développement et la pr
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p412-t142 pages=412 -->
 - **Titre** : 4.1 - Calendrier
@@ -18235,7 +17854,6 @@ V – ASPECTS FINANCIERS
 Les principaux engagements prévus en 2024 sont relatifs au paiement des hausses économiques.
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 413 -->
 
 #### SOUS-ACTION
 
@@ -18278,7 +17896,6 @@ L’objectif de ce programme est de réaliser les infrastructures d’accueil de
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 III - Aspects industriels et commerciaux
 
@@ -18334,7 +17951,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 415 -->
 
 <!-- tableau id=p415-t142 pages=415 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -18391,7 +18007,6 @@ Les principaux engagements 2024 concernent :
 - pour les infrastructures d’accueil du Rafale : des compléments aux travaux en cours et des hausses économiques ;
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 - pour les AOA : la poursuite des travaux d’évolution des moyens de préparation de mission, le maintien en condition opérationnelle des avions en service (maîtrise technique, …) et des hausses économiques.
 
@@ -18434,7 +18049,6 @@ Le missile SCALP EG est un missile de croisière air-sol tiré à distance de s�
 L’opération de rénovation à mi-vie consiste à rénover les missiles SCALP EG afin de garantir leur disponibilité et leur efficacité opérationnelle jusqu’en 2030 au moins.
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 417 -->
 
 ###### Futur missile de croisière (FMC)
 
@@ -18493,7 +18107,6 @@ Le maître d’œuvre industriel de l’opération AASM est la société SAFRAN 
 L’organisation industrielle sera définie lors du lancement en réalisation de l’opération
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 ###### PDL NG
 
@@ -18541,7 +18154,6 @@ Le calendrier du programme AASF sera défini lors du lancement en réalisation d
 Le calendrier du programme FLP-T sera défini lors du lancement en réalisation de l’opération.
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 419 -->
 
 <!-- tableau id=p419-t142 pages=419 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -18626,7 +18238,6 @@ ACT 12,31
 ACT 56,00
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p420-t114 pages=420 -->
 |  |  |  |  |  |  |  |
@@ -18690,7 +18301,6 @@ Les principaux engagements prévus en 2024 couvrent :
 - pour PDL NG : des études de fiabilisation de la durée de vie des pods et de caractérisation de leur domaine de vol ainsi que des hausses économiques ;
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 421 -->
 
 - pour CAESAR NG : soutien initial des premier CAESAR NG et acquisition des stocks de fonctionnement
 
@@ -18719,7 +18329,6 @@ Les dispositions inter-États relatives aux activités de démonstration dites P
 Les travaux en cours portent sur le développement d’un programme de démonstrations technologiques visant à apporter des ruptures capacitaires dans le domaine de l’aviation de combat et qui se décline selon sept piliers couvrant l’ensemble des invariants technologiques nécessaires au SCAF (avion de nouvelle génération (NGF), moteur, « Remote Carriers », Cloud de combat, démonstrations des architectures en laboratoire, capteurs et très haute furtivité). Ce projet est piloté à ce stade par la France et les coûts de pilotage conjoints devront être partagés entre les nations participantes conformément aux accords en vigueur.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 II –Cible
 
@@ -18774,7 +18383,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 423 -->
 
 Les principaux engagements prévus en 2024 concernent les investissements des centres de la direction technique de la DGA et des travaux nationaux d’accompagnement du programme de démonstration.
 
@@ -18815,7 +18423,6 @@ II –Cible
 Les études en cours vont permettre de quantifier et d’échelonner les besoins pour garantir une première capacité opérationnelle en 2040.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p424-t127 pages=424 -->
 | Matériel s | Initiale | Actuelle | Raison de la modification |
@@ -18873,7 +18480,6 @@ Pour les opérations PA NG et Infra PA NG, les échéanciers de commandes-livrai
 V – ASPECTS FINANCIERS
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 425 -->
 
 <!-- tableau id=p425-t142 pages=425 -->
 - **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2024 (en €)
@@ -18928,7 +18534,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 Pour l’opération de maintien des capacités du PA CDG, les principaux engagements prévus en 2024 concernent la poursuite de la phase de préparation et des besoins liés au paiement de hausses économiques de la phase de réalisation du maintien des capacités du PA CDG en vue de son ATM3.
 
@@ -18969,7 +18574,6 @@ L’objectif de ce programme est de réaliser les infrastructures d’accueil n�
 Le programme d’infrastructure « Accueil du VBCI » a été clos en 2018.
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 427 -->
 
 <!-- tableau id=p427-t142 pages=427 -->
 - **Titre** : II - CIBLE
@@ -19024,7 +18628,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p428-t142 pages=428 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -19061,7 +18664,6 @@ La LPM 2024-2030 s’appuie sur l’hypothèse d’une décision concertée avec
 La sous-action voit également au PLF 2024 la création d’une activité « Hélicoptère de combat du futur » visant au renouvellement des capacités d’hélicoptères d’attaque, successeur du Tigre à l’horizon 2040+. Elle prévoit en particulier d’analyser le besoin futur de capacités d’attaque pour l’aérocombat à cet horizon et d’en définir les concepts d’architectures capacitaires
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 429 -->
 
 <!-- tableau id=p429-t142 pages=429 -->
 - **Titre** : II – Cible
@@ -19113,7 +18715,6 @@ TIGRE : Rétrofit HAP->HAD
 Le calendrier de commandes et de livraisons de la rénovation à mi-vie du TIGRE sera mis à jour à l’issue des échanges avec l’Espagne et avec l’industrie sur la réorientation du programme décidée par la LPM 2024-2030.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 V – ASPECTS FINANCIERS
 
@@ -19164,7 +18765,6 @@ Les principaux engagements 2024 couvrent principalement, pour le Tigre, les beso
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 431 -->
 
 #### SOUS-ACTION
 
@@ -19215,7 +18815,6 @@ s
 ARTEMIS
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p432-t142 pages=432 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -19267,7 +18866,6 @@ V – ASPECTS FINANCIERS
 Les principaux engagements prévus en 2024 couvrent la commande de 4 lots de torpilles et les hausses économiques.
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 433 -->
 
 #### SOUS-ACTION
 
@@ -19315,7 +18913,6 @@ La phase de montée en maturité menée conjointement avec le Royaume-Uni, doit 
 La cible du programme FMAN sera définie lors du lancement en réalisation.
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -19362,7 +18959,6 @@ Les calendriers des opérations FMAN et Exocet Évolutions seront définis lors 
 L’échéancier commandes/livraisons des opérations FMAN et Exocet Évolutions sera défini lors du lancement en réalisation.
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 435 -->
 
 V – ASPECTS FINANCIERS
 
@@ -19419,7 +19015,6 @@ Les engagements prévus en 2024 couvrent principalement le développement des Ki
 Les engagements prévus en 2024 couvrent le lancement de la phase de réalisation et la réalisation de prestations d’essais.
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -19460,7 +19055,6 @@ Sur la période 2024-2030, le reste à faire est constitué par l’ensemble 4 �
 La dernière FREMM a été livrée en novembre 2022.
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 437 -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 
@@ -19520,7 +19114,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p438-t142 pages=438 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -19566,7 +19159,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Le Barracuda est un sous-marin nucléaire d’attaque destiné à la maîtrise des espaces maritimes. Il peut agir isolément ou venir en appui à la force océanique stratégique (FOST) ou à une force aéronavale. Il participe en outre aux opérations de projection de puissance avec une capacité de frappe dans la profondeur (missile de croisière naval) et aux opérations spéciales (mise en œuvre discrète de commandos).
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 439 -->
 
 Le Barracuda est équipé d’une propulsion nucléaire. Il est capable de mettre en œuvre la torpille F21, le missile antinavire EXOCET SM39 modernisé, le missile de croisière naval (MdCN) et des nageurs de combat avec leur matériel. Le sous-marin est doté de moyens de communication permettant son intégration au sein d’une force navale.
 
@@ -19607,7 +19199,6 @@ Une organisation étatique spécifique à chaque ensemble a été établie avec�
 - une maîtrise d’œuvre d’ensemble de réalisation assurée par le SID avec le CEA assurant la maîtrise d’œuvre déléguée pour l’INBS, le SID pour le bassin 3 et les installations de soutien à terre avec Naval Group en assistance à maîtrise d’œuvre.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -19670,7 +19261,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 441 -->
 
 <!-- tableau id=p441-t142 pages=441 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -19726,7 +19316,6 @@ Pour l’opération Accueil et Soutien Barracuda, les engagements prévus en 202
 <!-- /tableau -->
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -19778,7 +19367,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 La maîtrise d’œuvre du marché d’acquisition de l’AIF est assurée par le groupement Heckler & Koch France SAS et Heckler & Koch GmbH. L’AIF retenue est le fusil d’assaut HK 416 F et le lance grenades HK 269 F.
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 443 -->
 
 ###### ANL
 
@@ -19847,7 +19435,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p444-t248 pages=444 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -19901,7 +19488,6 @@ Les principaux engagements prévus en 2024 couvrent :
 - pour les autres opérations, la commande de roquettes AT4, la commande d’approvisionnements longs pour la roquette guidée laser pour le Tigre, et la commande d’optroniques du combattant.
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 445 -->
 
 #### SOUS-ACTION
 
@@ -19944,7 +19530,6 @@ Ce programme est constitué de la rénovation du char lancée en réalisation en
 L’objectif de ce programme est, dans cette première étape, de réaliser les infrastructures nécessaires à l’accueil des véhicules Griffon et Jaguar au sein de 40 formations de l’armée de terre réparties sur 37 sites. Les travaux consistent en la rénovation ou la création de hangars de remisage et dédiés à la simulation au combat, de travées d’entretien courant et de maintenance, de postes de lavage, de postes de ravitaillement en carburant, d’ateliers et de magasins multi techniques. Ils consistent également à adapter les infrastructures de formation dans les écoles de formation du soutien de Bourges et de formation à l’emploi d’Angers, Draguignan et Saumur. La réalisation des infrastructures de la force d’expertise du combat SCORPION (FECS) est également prévue.
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 Les 3 premiers ensembles de cette première étape ont été lancés en réalisation respectivement en 2015, 2018 et
 
@@ -19990,7 +19575,6 @@ La maîtrise d’œuvre du marché d’acquisition du premier standard de roboti
 La maîtrise d’œuvre pour les cabines d’entraînement SERKET est confiée à Thales Simulation & Training SAS (ex-Ruag Defence France) et Agueris.
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 447 -->
 
 La maîtrise d’œuvre des opérations d’infrastructure est majoritairement externalisée. La part d’opération réalisée en maîtrise d’œuvre interne (SID) est de 20 % et concerne les travaux préalables (démolitions, dépollution,) ainsi que des opérations présentant des exigences calendaires fortes. Pour la réalisation des travaux, plusieurs centaines d’entreprises du secteur du BTP, essentiellement des PME/TPE, réparties sur l’ensemble du territoire, sont mobilisées.
 
@@ -20046,7 +19630,6 @@ La version initiale de SICS a été livrée en 2020. Les prochains développemen
 Les échéanciers commandes-livraisons de VBAE et EGC seront définis au lancement de la réalisation.
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 V – ASPECTS FINANCIERS
 
@@ -20105,7 +19688,6 @@ Les engagements prévus en 2024 couvrent principalement :
 - pour l’opération RMV Leclerc, la commande de la rénovation de 100 chars Leclerc.
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 449 -->
 
 #### SOUS-ACTION
 
@@ -20151,7 +19733,6 @@ Opérations
 M2000D Rénovation à mi-vie
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p450-t142 pages=450 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -20205,7 +19786,6 @@ V – ASPECTS FINANCIERS
 En plus des travaux SIAé liés aux chantiers de rénovation des Mirage 2000D, les engagements prévus en 2024 couvrent principalement des travaux liés au maintien de l’interopérabilité, à la maîtrise technique et au traitement d’obsolescences
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 451 -->
 
 #### SOUS-ACTION
 
@@ -20254,7 +19834,6 @@ L’incrément 0 de l’opération, lancé en réalisation en 2016, comprend la 
 Ce PEM décidé par la LPM 2024-2030 couvre des évolutions nécessaires aux sous-marins nucléaires d’attaque de classe Suffren et Rubis pour leur permettre de tenir compte du RETEX opérationnel et de faire face aux menaces les plus récentes. Le PEM prévoit l’acquisition et l’intégration d’équipements dans des domaines variés : communications, détection acoustique, plateforme de formation et d’entraînement, etc. Plusieurs incréments sont prévus pour couvrir l’acquisition de ces capacités et leur intégration progressive sur les sous-marins : incrément 0 lancé en 2022, incrément 1 lancé en 2023, incrément 2 prévu en 2024 et incréments ultérieurs.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 ###### Divers PEM
 
@@ -20302,7 +19881,6 @@ La maîtrise d’œuvre industrielle est principalement assurée par la sociét�
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 453 -->
 
 <!-- tableau id=p453-t142 pages=453 -->
 - **Titre** : 4.1 - Calendrier
@@ -20349,7 +19927,6 @@ L’échéancier de l’incrément 1 de l’opération SNA Démantèlement a ét
 L’échéancier de l’opération SNA : évolutions est confidentiel.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 V – ASPECTS FINANCIERS
 
@@ -20409,7 +19986,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 455 -->
 
 Les principaux engagements prévus en 2024 couvrent :
 
@@ -20464,7 +20040,6 @@ III - Aspects industriels et commerciaux
 Les études de concepts nationaux, lancés en 2015, ont été réalisés pour la France par l’industrie (Nexter Systems, MBDA, Sera Ingénierie dans le cadre d’un contrat confié à l’institut franco-allemand de Saint-Louis) et pour l’Allemagne par la société IABG.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 Suite à la signature le 3 avril 2020 de l’arrangement cadre de coopération MGCS Demonstrator Phase (MGCS DP)
 
@@ -20510,7 +20085,6 @@ Sans objet
 Les engagements en 2024 couvrent le lancement d’un premier sous-ensemble d’études de démonstration technologiques (Main Technology Demonstrators, MTD).
 
 <!-- p. 457 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 457 -->
 
 #### SOUS-ACTION
 
@@ -20562,7 +20136,6 @@ La LPM 2024-2030 s’appuie sur l’hypothèse d’une décision concertée avec
 L’échéancier du programme MAST-F sera mis à jour en cohérence avec cette hypothèse.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 V – ASPECTS FINANCIERS
 
@@ -20617,7 +20190,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 L’opération SLAMF (Système de Lutte Anti-Mines du Futur) prépare le renouvellement de la capacité de guerre des mines de la marine nationale. Ce système, mettant en œuvre des bâtiments et des systèmes de drones, est destiné à remplacer par étapes les moyens actuels (chasseurs de mines, bâtiments remorqueurs de sonars, bâtiments base de plongeurs démineurs).
 
 <!-- p. 459 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 459 -->
 
 Le périmètre de l’étape 1 comprend principalement l’acquisition de quatre modules de lutte contre les mines constitués de drones (MLCM), dont la mise à hauteur d’un prototype issu de la phase de préparation dans le cadre d’une coopération franco-britannique conduite au sein de l’OCCAR, ainsi que l’acquisition d’un système d’exploitation des données de guerre des mines (SEDGM).
 
@@ -20664,7 +20236,6 @@ IV - CALENDRIER - DATES CLéS - éCHéANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p460-t142 pages=460 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -20725,7 +20296,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 461 -->
 
 Les principaux engagements prévus en 2024 couvrent notamment les futurs marchés de l’étape 2 du programme d’armement SLAMF :
 
@@ -20770,7 +20340,6 @@ III - ASPECTS INDUSTRIELS ET COMMERCIAUX
 Les principaux industriels concernés par la rénovation des ATL2 sont Dassault Aviation et THALES. Le SIAé est également un acteur majeur de l’opération.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -20839,7 +20408,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 463 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 463 -->
 
 Les principaux engagements prévus en 2024 couvrent principalement, pour l’opération « ATL2 rénovation », des contrats internes avec le SIAé (chantiers série, moyens sols et soutien initial).
 
@@ -20897,7 +20465,6 @@ Opérations
 MMP – postes de tirs
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 Les munitions MMP sont livrées en lots chaque année. À la suite de la décision d’anticipation de commandes en 2023, s’inscrivant dans une démarche d’économie de guerre, les quantités de munitions MMP livrées lors de chaque lot annuel à partir de 2023 ont été augmentées.
 
@@ -20952,7 +20519,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Le programme FTI (frégates de taille intermédiaire) vise à acquérir 5 frégates de défense et d’intervention (FDI), en complément des 2 frégates de défense aérienne de type Horizon (FDA) et des 8 FREMM, pour atteindre le format des 15 frégates de premier rang.
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 465 -->
 
 Les FDI sont des frégates de combat polyvalentes, capables de contribuer à l’ensemble des fonctions stratégiques de la défense. Elles disposent des attributs fondamentaux des frégates de premier rang : aptitude à durer et combattre en haute mer, autodéfense dans tous les milieux et niveaux de survivabilité et d’interopérabilité suffisants pour participer aux missions de coercition.
 
@@ -21015,7 +20581,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p466-t142 pages=466 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -21078,7 +20643,6 @@ Les principaux engagements prévus en 2024 couvrent :
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 467 -->
 
 <!-- tableau id=p467-t136 pages=467 -->
 - **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN M€)
@@ -21121,7 +20685,6 @@ Les principaux engagements prévus en 2024 couvrent :
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -21174,7 +20737,6 @@ Opérations
 SECOIA
 
 <!-- p. 469 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 469 -->
 
 <!-- tableau id=p469-t142 pages=469 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -21226,7 +20788,6 @@ Les engagements prévus en 2024 couvrent principalement :
 - la commande de camions de transport de munitions chimiques
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -21262,7 +20823,6 @@ L’activité « patrouilleur futur » prévoit le remplacement de la composan
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 471 -->
 
 (*) Il a été décidé en 2017 d’acquérir hors de l’opération (sur l’AOA Protection et Sauvegarde) un troisième PAG destiné à équiper Fort de France en remplacement d’un P400.
 
@@ -21300,7 +20860,6 @@ La livraison du premier POM a été réalisée en mai 2023.
 Le calendrier des futures étapes du programme Patrouilleur hauturier pour atteindre la cible de 10 navires sera défini lors de leur lancement en réalisation.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p472-t142 pages=472 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -21362,7 +20921,6 @@ Les principaux engagements prévus en 2024 couvrent principalement :
 - Pour le Patrouilleur Hauturier (PH), l’acquisition des matériels mobiles d’armement et des équipements et les hausses économiques.
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 473 -->
 
 #### SOUS-ACTION
 
@@ -21404,7 +20962,6 @@ MIDE :
 Le programme est mené en coopération avec l’Allemagne, l’Italie, la Suède, l’Espagne et le Royaume-Uni (pilote). La maîtrise d’œuvre industrielle est assurée par MBDA UK en liaison avec MBDA France, MBDA Italie, Inmize (Espagne) et SAAB (Suède).
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -21451,7 +21008,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 475 -->
 
 <!-- tableau id=p475-t156 pages=475 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -21504,7 +21060,6 @@ Les principaux engagements prévus en 2024 couvrent :
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -21550,7 +21105,6 @@ Pour AVSIMAR incrément 1, Dassault Aviation est en charge du marché de réalis
 Pour l’opération d’infrastructure, les aspects industriels et commerciaux seront définis à son lancement en phase de réalisation.
 
 <!-- p. 477 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 477 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -21594,7 +21148,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p478-t142 pages=478 -->
 - **Titre** : 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
@@ -21640,7 +21193,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Le programme CHOF prévoit le renouvellement des capacités hydrographiques et océanographiques en service. Il contribue à la fois aux fonctions stratégiques de la défense, à l’hydro-océanographie générale et à l’action de l’État en mer.
 
 <!-- p. 479 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 479 -->
 
 ###### Maîtrise des fonds marins (MFM)
 
@@ -21685,7 +21237,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 Les calendriers de l’opération CHOF seront définis lors du lancement en réalisation.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 4.2 - Échéancier commandes-livraisons
 
@@ -21753,7 +21304,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 481 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 481 -->
 
 Les principaux engagements prévus en 2024 couvrent principalement :
 
@@ -21796,7 +21346,6 @@ L’activité budgétaire SAMP-T NG comprend :
 - L’objectif de ce programme lancé en 2011 et dont les travaux sont achevés était de réaliser les infrastructures d’accueil des escadrons de défense sol-air des bases aériennes pour l’accueil du SAMP-T.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p482-t133 pages=482 -->
 - **Titre** : II – Cible
@@ -21835,7 +21384,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 483 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 483 -->
 
 <!-- tableau id=p483-t142 pages=483 -->
 - **Titre** : 4.2 - Échéancier commandes-livraisons
@@ -21876,7 +21424,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p484-t142 pages=484 -->
 - **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
@@ -21925,7 +21472,6 @@ Son premier incrément vise à renforcer la réactivité des armées face à une
 L’opération consiste à la rénovation des deux Frégates de Défense Aérienne réceptionnées en 2008 et 2009. L’enjeu de l’opération de RMV est de pérenniser la protection de notre groupe aéronaval à l’horizon 2040, alors que les FDA vont connaître dans les années à venir des obsolescences impactant leurs performances. En outre, elles vont devoir faire face au contexte de la menace aérienne en forte évolution, marqué par l’augmentation du nombre et l’accroissement des performances des missiles anti-navires et la prolifération des drones, en particulier chez nos compétiteurs.
 
 <!-- p. 485 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 485 -->
 
 ###### Défense surface-air basse couche (DSABC)
 
@@ -21969,7 +21515,6 @@ L’opération RMV FDA se déroulera concomitamment de l’exécution du contrat
 La maîtrise d’œuvre industrielle de la munition Mistral et des deux systèmes d’arme VL MICA acquis au titre de l’incrément 0 est confiée à la société MBDA FR.
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 
@@ -22016,7 +21561,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 L’échéancier des commandes – livraisons de l’incrément 1 de DSABC sera défini lors de son lancement en réalisation.
 
 <!-- p. 487 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 487 -->
 
 V – ASPECTS FINANCIERS
 
@@ -22070,7 +21614,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 Les principaux engagements prévus en 2024 couvrent :
 
@@ -22117,7 +21660,6 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 4.1 - Calendrier
 
 <!-- p. 489 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 489 -->
 
 <!-- tableau id=p489-t131 pages=489 -->
 - **Titre** : Le calendrier du programme sera consolidé lors de son lancement en réalisation.
@@ -22178,7 +21720,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 Les principaux engagements prévus en 2024 couvrent :
 
@@ -22232,7 +21773,6 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 491 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 491 -->
 
 5.2 – Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
@@ -22273,7 +21813,6 @@ L’incrément 1 renforce substantiellement les moyens de lutte anti-drones dans
 Les futurs incréments permettront d’augmenter les capacités de protection et mettront l’accent sur la LAD en mobilité et la montée en puissance de nouveaux effecteurs, en particulier à énergie dirigée.
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p492-t146 pages=492 -->
 - **Titre** : II – CIBLE
@@ -22329,7 +21868,6 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- p. 493 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 493 -->
 
 V – ASPECTS FINANCIERS
 
@@ -22389,7 +21927,6 @@ Les principaux engagements 2024 correspondent à la commande de fusils brouilleu
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p494-t136 pages=494 -->
 - **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATEGIQUE (EN M€)
@@ -22430,7 +21967,6 @@ Les principaux engagements 2024 correspondent à la commande de fusils brouilleu
 <!-- /tableau -->
 
 <!-- p. 495 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 495 -->
 
 #### SOUS-ACTION
 
@@ -22480,7 +22016,6 @@ L’OS AOP augmente de 5 % en AE (+0,8 M€) par rapport à la LFI 2023, essen
 L’OS FAS marque une diminution de 11 % en AE (-9 M€) par rapport à la LFI 2023.
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 La baisse est due principalement à un moindre engagement prévu sur l’énergie en 2024 en raison de l’engagement antérieur à 2024 de contrats pluriannuels.
 
@@ -22530,7 +22065,6 @@ I - BESOINS OPÉRATIONNELS ET DESCRIPTION TECHNIQUE
 Cette sous-action regroupe les activités visant à assurer la disponibilité des moyens d’expertise technique, d’évaluation et d’essais de la direction générale de l’armement (DGA) et leur juste adéquation aux besoins des opérations d’armement. Elle permet également d’acquérir des infrastructures et moyens génériques d’expertise et d’essais nécessaires à leur conduite.
 
 <!-- p. 497 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 497 -->
 
 Les opérations d’armement contribuent à l’acquisition des nouveaux moyens et à l’évolution des moyens pour ce qui leur est spécifique.
 
@@ -22575,7 +22109,6 @@ Les travaux d’entretien et de mises aux normes, qui représentent des opérati
 III – ASPECTS FINANCIERS
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p498-t142 pages=498 -->
 - **Titre** : 3.1 - Autorisations d’engagement et crédits de paiement année 2024 (en €)
@@ -22647,7 +22180,6 @@ III – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 499 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 499 -->
 
 Les principaux engagements prévus en 2024 couvrent :
 
@@ -22684,7 +22216,6 @@ Les principaux engagements prévus en 2024 couvrent :
 - la poursuite des approvisionnements d’équipements réseaux et d’hébergement nécessaire à la mise sous supervision des différents sites ainsi que des VRD et liaisons inter-bâtiments de 3 sites principaux (EMPIRE PROTINUM) ;
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 - les plates-formes de simulation des systèmes d’armes notamment pour DGA maîtrise de l’information, DGA techniques navales et DGA techniques terrestres et le référentiel d’interopérabilité à DGA maîtrise de l’information.
 
@@ -22724,7 +22255,6 @@ Cette sous-action regroupe principalement les dépenses au profit de la directio
 Les besoins du SGDSN portent sur l’acquisition de produits de sécurité de haut niveau, dont les téléphones chiffrant nouvelle génération, les chiffreurs, les produits de sécurité et les MCO (maintien en condition opérationnelle) associés.
 
 <!-- p. 501 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 501 -->
 
 L’ANSSI (Agence Nationale de Sécurité des Systèmes d’Information) intervient dans le co-pilotage des projets et désigne un officier de programme pour l’interministériel.
 
@@ -22781,7 +22311,6 @@ Sans objet
 <!-- /tableau -->
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Équipement des forces Programme n° 146 Justification au premier euro PLF 2024 -->
 
 100 millions d’euros d’AE ont fait l’objet d’un engagement fin 2022 au titre de l’accord intergouvernemental (AIG) signé par les ministres de la défense le 13 octobre 2022 et entré en vigueur le 4 janvier 2023, avec une durée de validité de 1 an. Un amendement à l’AIG portant ce plafond à 170 M€ a été signé le 11 juillet 2023 et entrera en vigueur après information mutuelle des Gouvernements de la complétude des procédures nationales.
 
@@ -22796,7 +22325,6 @@ Les contrats signés et déclarés éligibles au remboursement au titre du fonds
 Les acquisitions réalisées par la France portent sur la mise en configuration ou en état de matériels avant cession, leur acheminement, des formations, la traduction de documentation technique, et plus ponctuellement l’acquisition d’équipement en vue de cession.
 
 <!-- p. 503 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Équipement des forces Programme n° 146 503 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

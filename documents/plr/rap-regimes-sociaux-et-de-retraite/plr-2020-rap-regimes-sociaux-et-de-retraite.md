@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -145,7 +144,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ## RÉGIMES SOCIAUX ET DE RETRAITE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Régimes sociaux et de retraite Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -172,7 +170,6 @@ Dans ce contexte, la mission s’est exécutée quasiment au niveau de la loi de
 Au-delà du coût de l’activité partiel pris en charge par la mission, l’exécution du programme 198 quasi-conforme à la LFI résulte également de moindres besoins de financement des régimes SNCF et RATP, du fait de dépenses de pensions inférieures à la prévision initiale sous-jacente à la LFI.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Régimes sociaux et de retraite Mission 9 -->
 
 Concernant enfin le dispositif de congé de fin d’activité des routiers (CFA - pré-retraites des conducteurs routiers camions/autocars entre 57 et 62 ans) : l’exécution a été légèrement inférieure (-3 M€) à la LFI, notamment en raison de l’instauration par les partenaires sociaux, en cours d’année, d’un mécanisme de décote / surcote qui a pu retarder un certain nombre d’entrées dans le dispositif.
 
@@ -201,7 +198,6 @@ Le coût unitaire moyen d’une primo-liquidation s’établit à 427 € en 202
 S’agissant d’un indicateur rapportant les moyens consacrés au processus de primo-liquidation, au nombre de ces dernières, il est directement corrélé au nombre de départs annuels et à l’ajustement des moyens afférents, par nature relativement incompressibles. Compte tenu de la démographie des régimes (nombre de primo-liquidations en baisse), une tendance légèrement haussière de cet indicateur est attendue à l’avenir.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Régimes sociaux et de retraite Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -239,7 +235,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Régimes sociaux et de retraite Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -273,7 +268,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Régimes sociaux et de retraite Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -311,7 +305,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -348,7 +341,6 @@ L'obligation susmentionnée s’illustre également par la réforme de 2008 de p
 De même, la loi n° 2010-1330 du 9 novembre 2010 a été appliquée, par des décrets spécifiques, à ces mêmes régimes. La mesure d’augmentation de l’âge de départ prévue par cette réforme a pris à ce titre effet à partir du 1er janvier 2017 afin de respecter le rythme de montée en charge prévu par la réforme de 2008.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2020 Régimes sociaux et de retraite des transports terrestres BILAN STRATÉGIQUE Programme n° 198 15 -->
 
 Cette même loi de novembre 2010 a eu un effet immédiat sur les conducteurs routiers, salariés qui relèvent des régimes de retraite de droit commun, en particulier pour ce qui concerne le report progressif de l'âge légal de départ à la retraite de 60 à 62 ans (report accéléré par l'article 88 de loi n° 2011-1906 du 21 décembre 2011 de financement de la sécurité sociale). Ceci a conduit les partenaires sociaux à conclure l’accord du 30 mai 2011 portant adaptation des dispositions relatives aux congés de fin d’activité.
 
@@ -381,7 +373,6 @@ Les rapports d’activité des deux caisses de retraite retracent de manière d�
 ### INDICATEUR 3.3 Taux de récupération des "indus"
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -422,7 +413,6 @@ Par ailleurs, de manière plus technique, le bureau en charge de la gestion des 
 En revanche, il faut noter que Klésia a reçu en début d’année plus de 3000 dossiers de contrepartie d’embauche, leur traitement va donc être effectué sur l’exercice 2021.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 Régimes sociaux et de retraite des transports terrestres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 17 -->
 
 ### OBJECTIF
 
@@ -480,7 +470,6 @@ Source des données : CPRPSNCF
 Mode de calcul du taux de récupération des indus  : nombre d’indus récupérés / nombre d’indus générés
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -525,7 +514,6 @@ Le niveau de résultat de l’année 2020 (92 %) est relativement proche des tau
 Il est important de noter que la cause principale des indus ne résulte pas d’erreurs de liquidation, mais des décès dont la CPRP-SNCF n'avait pas connaissance au moment du paiement d’avance des pensions.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 Régimes sociaux et de retraite des transports terrestres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 19 -->
 
 ### OBJECTIF
 
@@ -583,7 +571,6 @@ Source des données  : CRPRATP
 Mode de calcul du taux de récupération des indus  : nombre d’indus récupérés / nombre d’indus générés
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -622,7 +609,6 @@ En tout État de cause, un taux d’atteinte de 100 % pour cet indicateur n’e
 - la caisse est parfois dans l’impossibilité de recouvrer la créance (insolvabilité, décès ou disparition du débiteur…) et doit donc l’abandonner.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes sociaux et de retraite des transports terrestres Programme n° 198 21 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -665,7 +651,6 @@ En tout État de cause, un taux d’atteinte de 100 % pour cet indicateur n’e
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -715,7 +700,6 @@ En tout État de cause, un taux d’atteinte de 100 % pour cet indicateur n’e
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes sociaux et de retraite des transports terrestres Programme n° 198 23 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -746,7 +730,6 @@ En tout État de cause, un taux d’atteinte de 100 % pour cet indicateur n’e
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -789,7 +772,6 @@ Les ressources de la LFI 2020 ont été complétées par un report de 22 M€ en
 La loi n° 2020-1473 de finances rectificative pour 2020 a annulé 577 881 € de crédits (AE/CP) initialement ouverts sur le programme.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 25 -->
 
 <!-- tableau id=p025-t136 pages=25 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -807,7 +789,6 @@ Levée de la réserve de précaution d'un montant de 219 551 750 € en date du 
 Levée de la réserve de précaution d'un montant de 577 881 € suite à la LFR du 30 novembre 2020.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -844,7 +825,6 @@ Levée de la réserve de précaution d'un montant de 577 881 € suite à la LFR
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -884,7 +864,6 @@ Il convient de noter qu’à la clôture de l’exercice, il a été constaté q
 Le montant de la dotation d’équilibre versée par l’État est calculé sur la base du compte de résultat prévisionnel de la caisse figurant ci-dessous. Les charges de pensions et les produits de cotisations sont les éléments principaux de ce compte de résultat.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p028-t114 pages=28 -->
 | Charges en M€ | LFI 2020 | Exécution | Ecart | Produits en M€ | LFI 2020 | Exécution | Ecart |
@@ -927,7 +906,6 @@ Par ailleurs, une hausse du produit de compensation généralisée vieillesse es
 La Caisse de retraite du personnel de la Régie autonome des transports parisiens (CRP-RATP) porte tous les flux financiers relatifs au régime de retraite du personnel du cadre permanent de la RATP.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 29 -->
 
 La contribution de l’État, qui permet d’assurer l’équilibre du régime de retraite, est versée directement à la CRP-RATP par le biais de l’action 04 du programme 198.
 
@@ -973,7 +951,6 @@ Malgré une majoration du besoin d’équilibre de 18,8 M€ pour compenser la p
 Les données actuarielles sont en cours de consolidation par la caisse. Néanmoins, la réévaluation des hypothèses démographiques semble être le principal facteur explicatif. Ainsi, lors de la LFI il était estimé un stock de pensionnés de droit direct de 40 476 individus pour 2020, contre un stock constaté de 39 414 individus en décembre 2020 (-2,7%).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -1026,7 +1003,6 @@ Concernant le congé de fin d’activité (CFA) des conducteurs routiers, on con
 ## RÉGIMES DE RETRAITE ET DE SÉCURITÉ SOCIALE DES MARINS
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Régimes de retraite et de sécurité sociale des marins Programme n° 197 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1056,7 +1032,6 @@ L’ENIM a disposé en 2020, en tant qu’établissement public, d’un budget d
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Régimes de retraite et de sécurité sociale des marins Programme n° 197 33 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1108,7 +1083,6 @@ Mode de calcul : cet indicateur représente la totalité des coûts de soutien d
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Commentaires techniques
 
@@ -1133,7 +1107,6 @@ Les deux premiers indicateurs de cet objectif sont donc déclinés autour de la 
 Le taux de recouvrement à 3 mois n’est plus suivi. L’échéance à 1 mois fait en revanche l’objet d’un suivi  : Cet indicateur qui concerne la France métropolitaine uniquement permet de mesurer l'évolution du niveau de paiement spontané des cotisations et charges sociales. Le taux de recouvrement atteint 90 %, en baisse par rapport à 2019. Ce taux permet de mesurer le niveau de paiement spontanée des redevables. Cette baisse est liée aux nombreux délais accordés dans le cadre de la crise sanitaire.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite et de sécurité sociale des marins Programme n° 197 35 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1166,7 +1139,6 @@ Le taux de recouvrement à 3 mois n’est plus suivi. L’échéance à 1 mois f
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1209,7 +1181,6 @@ Le taux de recouvrement à 3 mois n’est plus suivi. L’échéance à 1 mois f
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1254,7 +1225,6 @@ Pas de décret sur l'exercice budgétaire 2020 portant virement de crédits en a
 Le total de la réserve de précaution a été dégelé sur le programme 197, soit 32 684 493 € en AE et en CP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p038-t161 pages=38 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1270,7 +1240,6 @@ Le total de la réserve de précaution a été dégelé sur le programme 197, so
 La mise en réserve initiale, de 3% sur les crédits ouverts du programme, s'est élevée à 32  684 493 €. Elle a entièrement été mobilisée à la fin de l'année pour permettre le paiement des pensions de retraite.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 39 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1307,7 +1276,6 @@ La mise en réserve initiale, de 3% sur les crédits ouverts du programme, s'est
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1344,7 +1312,6 @@ En 2020, les versements de l’ENIM ont concerné 107 938 pensions de retraite (
 La subvention pour charges de service public (SCSP) versée par le programme pour l’ENIM a été en 2020 de 10,2 M€ (10,7 M€ en 2019), et n’a pas permis de couvrir l’intégralité des dépenses de gestion de la branche vieillesse, (10,8 M€). Cet écart est imputable, d’une part, au fonctionnement informatique dont certaines dépenses qui devaient initialement être réalisées en investissement sont dorénavant réalisées en fonctionnement afin d’adapter la stratégie d’achat sur les segments informatiques au regard du niveau de maturité des projets et des offres du marché et, d’autre part, à l’évolution de la clé de répartition des charges de gestion de l’établissement entre la branche vieillesse et la branche maladie. Les charges de personnel sont en revanche globalement en diminution avec 18,9 M€ contre 19,4 M€ en 2019, conformément aux orientations de la COG.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 41 -->
 
 Ainsi, la tendance des dépenses de gestion de l’ENIM s’inscrit pleinement dans les objectifs de la nouvelle COG qui prévoyait de contraindre les dépenses de fonctionnement dès 2017 :
 
@@ -1379,7 +1346,6 @@ En regard, comme en 2019, le résultat de la branche a été excédentaire de 11
 (2) : directes et réversions
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -1430,7 +1396,6 @@ En regard, comme en 2019, le résultat de la branche a été excédentaire de 11
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2020 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 43 -->
 
 La loi de finances initiale pour 2020 prévoyait 294 ETPT sous plafond. Le plafond d’emploi a été respecté puisque l’exécution présente une consommation de 288 ETPT. Pour 2021, un objectif de 293 ETPT a été défini.
 
@@ -1444,7 +1409,6 @@ La loi de finances initiale pour 2020 prévoyait 294 ETPT sous plafond. Le plafo
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -1483,7 +1447,6 @@ La subvention pour charges de service public versée par le programme 197 a voca
 Par ailleurs, la subvention d'équilibre versée par le programme 197 n'a vocation à équilibrer que la branche vieillesse.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 45 -->
 
 En 2020, le programme 197 a versé à l’ENIM 812 994 873 € (contre 814 923 574 € en 2019) au titre des pensions, et 10 195 065 € (10 675 146 € en 2019) au titre de la subvention pour charges de service public de l’établissement. Le programme 205 a compensé 36 010 703,77 € de contributions sociales patronales à l’Enim au titre de l’année 2020 et 41 374 522 € au titre du solde de l’année 2019.
 
@@ -1516,7 +1479,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p046-t142 pages=46 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -1567,7 +1529,6 @@ Ces charges et produits calculés pour l’Enim sont les suivants en 2020 :
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 47 -->
 
 <!-- tableau id=p047-t144 pages=47 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -1632,7 +1593,6 @@ Ces charges et produits calculés pour l’Enim sont les suivants en 2020 :
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p048-t142 pages=48 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -1699,7 +1659,6 @@ La comptabilité budgétaire retrace le financement des dépenses administrative
 ## RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Régimes de retraite des mines de la SEITA et divers Programme n° 195 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1733,7 +1692,6 @@ Afin de mesurer et comparer les progrès réalisés, la méthodologie de la plup
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Régimes de retraite des mines de la SEITA et divers Programme n° 195 51 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1781,7 +1739,6 @@ Mode de calcul : Cet indicateur rapporte le montant de la rémunération de la C
 Ce ratio ne prend pas en compte les prestations légales versées par la Caisse des dépôts aux agents statutaires de la CANSSM, qui font l’objet d’une rémunération forfaitaire.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Régimes de retraite des mines de la SEITA et divers Programme n° 195 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### INDICATEUR 1.3 – Dépenses de gestion pour 1€ de prestations servies (régime SEITA)
 
@@ -1829,7 +1786,6 @@ Source des données  : Caisse des dépôts, APC
 Mode de calcul : Pour la Retraite des mines, les trop versés correspondent dans la majorité des cas, à des prestations servies postérieurement au décès du titulaire.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Régimes de retraite des mines de la SEITA et divers Programme n° 195 53 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1856,7 +1812,6 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2019 s�
 C'est particulièrement le cas en 2020 : deux indus importants constatés en fin d'année (connaissance tardive du décès) ont une incidence sérieuse sur le taux de recouvrement global de l'exercice.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Régimes de retraite des mines de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1907,7 +1862,6 @@ C'est particulièrement le cas en 2020 : deux indus importants constatés en fin
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite des mines de la SEITA et divers Programme n° 195 55 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1950,7 +1904,6 @@ C'est particulièrement le cas en 2020 : deux indus importants constatés en fin
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Régimes de retraite des mines de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 <!-- tableau id=p056-t226 pages=56 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1987,7 +1940,6 @@ C'est particulièrement le cas en 2020 : deux indus importants constatés en fin
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 Régimes de retraite des mines de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 57 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2028,7 +1980,6 @@ C'est particulièrement le cas en 2020 : deux indus importants constatés en fin
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Régimes de retraite des mines de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p058-t136 pages=58 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2042,7 +1993,6 @@ C'est particulièrement le cas en 2020 : deux indus importants constatés en fin
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 Régimes de retraite des mines de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 59 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2079,7 +2029,6 @@ C'est particulièrement le cas en 2020 : deux indus importants constatés en fin
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Régimes de retraite des mines de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2118,7 +2067,6 @@ La subvention versée en 2020 à la CANSSM pour le financement du régime d'assu
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 Régimes de retraite des mines de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 61 -->
 
 <!-- tableau id=p061-t145 pages=61 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2160,7 +2108,6 @@ La subvention de l'État en 2020 versée au régime de retraite des régies ferr
 Compte tenu du nombre d'affiliés en décroissance continue, la précision de la prévision (rapportée aux masses de pensions servies) est appelée à se dégrader à l'avenir.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Régimes de retraite des mines de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 

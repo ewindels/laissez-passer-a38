@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -129,7 +128,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Immigration, asile et intégration
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Immigration, asile et intégration Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -156,7 +154,6 @@ Dans ce contexte de forte croissance de la demande d’asile et de sollicitation
 Après plusieurs années de forte croissance, le parc d’hébergement des demandeurs d’asile a été stabilisé en 2022. La crise ukrainienne a généré une forte croissance de la dépense ADA. La mise en œuvre des actions du schéma national 2021-2023 visant à mieux héberger les demandeurs s’est néanmoins poursuivie, grâce en particulier à la montée en charge du dispositif d’orientation régionale des demandeurs d’asile depuis l’Île-de-France vers les autres régions métropolitaines, hormis les Hauts-de-France. 19 400 orientations ont ainsi été réalisées 2022 (16 000 en 2021).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Immigration, asile et intégration Mission 9 -->
 
 L’intégration des réfugiés est également un axe important du plan gouvernemental « Garantir le droit d’asile, mieux maîtriser les flux migratoires », avec des traductions en matière d’hébergement et d’accompagnement des publics. Cet axe a été développé dans le cadre de la stratégie interministérielle d’accueil et d’intégration des réfugiés présentée lors du Comité interministériel à l’intégration (C2I) du 5 juin 2018.
 
@@ -177,7 +174,6 @@ En particulier, une réforme d’ampleur a été menée en matière d’immigrat
 ##### Dans le cadre de la création de la direction du Numérique du ministère de l’Intérieur (DNum) au 1 er janvier 2020, les crédits dédiés aux grands programmes numériques portés par la DGEF : l’ANEF et France-Visas, mais aussi la part SI
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Immigration, asile et intégration Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 du PFSF, ont été transférés sur le programme 216 (CPPI). Cependant les crédits de la mission IAI (programme 303) continuent de financer les autres programmes numériques développés par la DGEF et leur maintien en conditions opérationnelles (MCO), les travaux d’harmonisation des systèmes d’information biométriques et des outils déployés en préfecture et dans les services opérationnels, ainsi que l’acquisition des matériels opérationnels nécessaires.
 
@@ -190,7 +186,6 @@ Afin de faire connaître au grand public les progrès réalisés en matière d�
 Dans le domaine de l’accès à la nationalité française, l’année 2022 a été marquée par la poursuite de l’expérimentation du système d’information NATALI dans 8 plateformes d’accès à la nationalité française (Nanterre, Créteil, Clermont-Ferrand, Rennes, Nantes, Toulouse, Lyon et Grenoble). La publication du décret n°  2023-64 du 3 février 2023 portant création du traitement de données « NATALI » et n° 2023-65 du même jour modifiant le décret n° 93-1362 du 30 décembre 1993 a permis la généralisation de ce télé-service, dans un premier temps pour les seules procédures d’accès à la nationalité française par décision de l’autorité publique (naturalisation et réintégration). Le renforcement du pilotage et de l’animation du réseau des 41 plateformes ainsi que le renouvellement de l’appel à projets innovants pour l’organisation des cérémonies d’accueil dans la citoyenneté doivent également être soulignés. Ainsi, dans le prolongement des actions mises en place en 2021, les modalités de contractualisation avec les plateformes pour le pilotage territorial ont été confortées afin d’améliorer les processus internes et les délais de traitement des demandes des usagers (audits sur sites suivis d’évaluations régulières). De même, la conclusion de conventions de délégation de gestion entre les préfectures siège de plateforme d’accès à la nationalité française et les préfets de département a permis de fluidifier le circuit des décisions. L’animation du réseau s’est poursuivie avec l’organisation de trois séminaires sur les thèmes de l’assimilation des candidats à la nationalité française, du déploiement de NATALI et de la lutte contre la fraude. Sur cette dernière thématique, une cartographie des risques et un plan d’actions triennal ont été élaborés afin de répondre efficacement aux enjeux qu’elle soulève.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Immigration, asile et intégration Mission 11 -->
 
 Par ailleurs, le dispositif exceptionnel de reconnaissance des travailleurs COVID, mis en place le 15 septembre 2020, bien qu’en voie d’extinction, a encore permis en 2022 à 10 279 personnes (effets collectifs inclus) d’acquérir la nationalité française (15 961 en 2021).
 
@@ -217,7 +212,6 @@ En parallèle, la dématérialisation des demandes de titre de séjour passeport
 Dans le contexte de la crise sanitaire qui a perduré en 2021, une attention permanente a été portée sur le public étudiant afin de poursuivre les objectifs du plan Bienvenue en France.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Immigration, asile et intégration Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Concernant la politique d’intégration, les nouveaux marchés des prestations de formation civique, de positionnement et de formation linguistiques du CIR pour la période 2022-2024 sont entrés en vigueur. Le taux d’atteinte du niveau A1 du cadre européen commun de référence pour les langues (CECRL) à l’issue des formations linguistiques du CIR s’établit à 67,2 %, en retrait d’un peu plus de 9 points par rapport à 2021, où il atteignait 76,4 % (chiffres OFII provisoires au 31 décembre 2022). Ce résultat doit être analysé avec prudence compte-tenu du développement progressif des nouveaux marchés de l’OFII et de l’effet différé des prescriptions de volumes horaires plus importants lié à la refonte du positionnement linguistique.
 
@@ -246,7 +240,6 @@ Concernant la lutte contre l’immigration irrégulière, le dispositif expérim
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Immigration, asile et intégration Mission 13 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -296,7 +289,6 @@ L’indicateur « taux d’atteinte du niveau A1 » rend compte du pourcentage
 L’indicateur « taux de conformité » pourrait évoluer en fonction du nombre de prestataires audités.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Immigration, asile et intégration Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ##### OBJECTIF 3 : Améliorer l'efficacité de la lutte contre l'immigration irrégulière (P303)
 
@@ -323,7 +315,6 @@ Ministère de l’Intérieur – Direction centrale de la police aux frontières
 Mode de calcul  : L’indicateur 3.1 comptabilise les retours forcés exécutés et exclut les retours volontaires. Les retours forcés comptabilisent, parmi les éloignements non aidés, les étrangers effectivement éloignés du territoire national (hors outre-mer) en application d’une mesure d’éloignement administrative (arrêté préfectoral de reconduite à la frontière, obligation de quitter le territoire français, expulsion, réadmission), ou judiciaire (interdiction temporaire ou définitive du territoire) hors toute forme de retours aidés, qui sont financés par l’OFII, et hors retours spontanés. Les éloignements forcés comprennent les renvois des ressortissants de pays de l’Union européenne et les renvois des ressortissants des pays tiers hors Union européenne, ainsi que les remises Schengen et Dublin. La part des retours forcés de ressortissants de pays tiers correspond au pourcentage des retours forcés en dehors de l’Union européenne des ressortissants des pays tiers dans les éloignements non aidés, hors retours spontanés et renvois volontaires.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Immigration, asile et intégration Mission 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -357,7 +348,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Immigration, asile et intégration Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -389,7 +379,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Immigration, asile et intégration Mission 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -429,7 +418,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 303 : Immigration et asile
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Immigration et asile Programme n° 303 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -472,7 +460,6 @@ Le dispositif d’accueil et d’hébergement, coordonné par le préfet de dép
 - un accès au logement pérenne, en privilégiant l’intermédiation locative.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Immigration et asile Programme n° 303 21 -->
 
 Le ministère de l’Intérieur et des Outre-mer a assuré le financement de l’hébergement de premier niveau, correspondant aux sas d’urgence, aux lieux d’hébergement collectifs et, marginalement, à des places d’hôtel. Cette prise en charge a conduit le ministère, au plus fort de la crise à mobiliser près de 30 000 places d’hébergement.
 
@@ -489,7 +476,6 @@ La Cour nationale du droit d’asile (CNDA) a enregistré 61 552 recours en 202
 En matière d’hébergement des demandeurs d’asile, la loi de finances pour 2022 prévoyait l’ouverture au 1 er juillet 2022, de 1 500 places de CAES, de 2 500 places de CADA et de 900 places d’HUDA en outre-mer, si la prévision d’ADA ne laissait pas entrevoir de dépassement au milieu de l’année. Cette condition n’a pas été satisfaite en raison des dépenses liées à la crise ukrainienne. La mise en œuvre des actions du schéma national 2021-2023 visant à mieux héberger les demandeurs d’asile au sein du dispositif national d’accueil (DNA) s’est néanmoins poursuivie. Le mécanisme d’orientation directive, qui permet de mieux répartir sur le territoire métropolitain les demandeurs d’asile enregistrés en Île-de-France, est monté en puissance. En 2022, près de 19 400 personnes ont été orientées de l’Île-de-France vers les autres régions, hormis les Hauts-de-France.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Immigration et asile Programme n° 303 Bilan stratégique PLR 2022 -->
 
 Enfin, la revalorisation salariale de 183 euros nets mensuels de certains travailleurs sociaux annoncées par le Premier ministre lors de la conférence des métiers de l’accompagnement social et du médico-social le 18 février 2022 a été prise en charge à partir du 1er avril 2022. Environ 5 500 salariés ont bénéficié de la mesure au sein des dispositifs d’hébergement pour demandeurs d’asile.
 
@@ -518,7 +504,6 @@ La France a délivré 1 743 430 visas en 2022 (pour 2 342 331 demandes), soi
 La délivrance des visas étudiants connaît une nette hausse avec près de 120000 visas délivrés contre 98  600 visas en 2021, soit une hausse de la délivrance de 22 %. La délivrance de visas étudiants a donc dépassé l’année 2019 qui constituait l’année de référence pré-pandémie de COVID. De façon générale, la délivrance de visa s’accroît pour tous les publics relevant de la politique d’attractivité, à l’exemple des « passeports talents » (13.600 à motif économique soit
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Immigration et asile Programme n° 303 23 -->
 
 +25 % par rapport à 2021), les principaux postes concernés étant Tunis, Beyrouth, Casablanca, Moscou et Washington.
 
@@ -541,7 +526,6 @@ Depuis la création de la direction du numérique au sein du ministère de l’I
 De même, les dépenses d’investissement en vue de l’harmonisation des systèmes d’informations biométriques de la DGEF sont financées sur le programme 303.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Immigration et asile Programme n° 303 Bilan stratégique PLR 2022 -->
 
 Enfin, les crédits liés au « sac-à-dos numérique » ont également été conservés sur le P. 303. Il s’agit notamment de nouveaux capteurs pour les systèmes biométriques déployés. Ces dépenses ont vocation à faciliter le travail des agents de terrain afin de diminuer les tâches répétitives et de renforcer leur montée en compétence. Les dépenses introduites au profit des usagers, notamment dans le cadre de l’accessibilité ou de l’existence d’un compte usager unique, visent pour leur part à favoriser la logique de positionnement de l’usager étranger au cœur de ces systèmes.
 
@@ -566,7 +550,6 @@ Enfin, les crédits liés au « sac-à-dos numérique » ont également été 
 ##### INDICATEUR 3.2 : Nombre d'éloignements et de départs aidés exécutés
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Immigration et asile Programme n° 303 25 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -619,7 +602,6 @@ Cet indicateur est sensible à l’évolution des flux de demande d’asile qui 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Immigration et asile Programme n° 303 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commentaires techniques
 
@@ -664,7 +646,6 @@ Le taux d’occupation par des demandeurs d’asile et les autres personnes auto
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Immigration et asile Programme n° 303 27 -->
 
 #### INDICATEUR
 
@@ -703,7 +684,6 @@ L’OFPRA a rendu 134 454 décisions en 2022 (donnée non stabilisée à date e
 L’activité décisionnelle a néanmoins été maintenue à un haut niveau, ce qui a permis de maîtriser le stock de dossiers alors que les flux de demandes d’asile repartaient à la hausse (+27 %). Le stock s’est ainsi établi à près de 47 300 dossiers en décembre, enregistrant une diminution de 4 % par rapport à l’année précédente (49 207 dossiers en décembre 2021). L’ancienneté du stock a été réduite grâce à une priorisation du traitement des dossiers les plus anciens. La part des dossiers de plus d’un an est ainsi passée de 17 % en décembre 2021 à seulement 3 % en décembre 2022. Dans le même temps, la part des dossiers de moins de deux mois est devenue majoritaire au sein du stock (38 % en décembre 2021 et 52 % en décembre 2022). L’âge moyen du stock a donc continué de diminuer, de 176 jours (5,8 mois) en décembre 2021 à 94 jours en décembre 2022 (3,1 mois). Le délai de traitement a ainsi été réduit de plus de trois mois ; il a atteint 159 jours en moyenne en 2022 (5,2 mois) contre 261 jours en 2021 (8,6 mois). En décembre, il a atteint son plus bas niveau de l’année avec 121 jours (4 mois) dont 137 jours en procédure normale (4,5 mois) et 98 jours en procédure accélérée (3,2 mois). Il s’agit du meilleur résultat depuis une douzaine d’années. Ce délai reste toutefois inférieur à la cible de 100 jours actualisée en PAP 2023.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Immigration et asile Programme n° 303 Objectifs et indicateurs de performance PLR 2022 -->
 
 Le taux de transfert des demandeurs d’asile sous procédure Dublin s’élève à 14 % en 2022. Le nombre de transferts est en légère augmentation par rapport à 2021 (3 391 transferts réalisés en 2022 contre 3 305 en 2021) mais le taux de transfert diminue légèrement par rapport à 2021, de 16 % à 14 %, en raison de l’augmentation du nombre d’accords dont la progression a été supérieure à celle des transferts.
 
@@ -756,7 +736,6 @@ Mode de calcul :
 Cet indicateur comptabilise les retours aidés et les départs volontaires aidés de ressortissants de pays tiers (RPT) et de l’Union européenne (RUE).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Immigration et asile Programme n° 303 29 -->
 
 Mode de calcul :
 
@@ -777,7 +756,6 @@ Toutefois, la réalisation 2022 reste inférieure à la prévision 2021 car l’
 Les dispositifs de retours aidés participent également à la politique de lutte contre l’immigration irrégulière. Ils ont connu une hausse de 12,7 % entre 2021 et 2022. Les aides au départ versées, qui incluent l’ensemble des personnes concernées, sont passées de 4 674 en 2021 à 4 979 en 2022, soit une hausse de 6,5 % (source : OFII).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Immigration et asile Programme n° 303 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -824,7 +802,6 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Immigration et asile Programme n° 303 31 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -863,7 +840,6 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Immigration et asile Programme n° 303 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p032-t222 pages=32 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -899,7 +875,6 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Immigration et asile Programme n° 303 33 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -945,7 +920,6 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Immigration et asile Programme n° 303 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p034-t136 pages=34 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -995,7 +969,6 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Immigration et asile Programme n° 303 35 -->
 
 <!-- tableau id=p035-t136 pages=35 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1006,7 +979,6 @@ Les dispositifs de retours aidés participent également à la politique de lutt
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Immigration et asile Programme n° 303 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -1057,7 +1029,6 @@ Les crédits de la LFI ont été modifiés au cours de la gestion 2022 par les m
 - une ouverture de crédits en date du 22 février 2022 à hauteur de 35,82 M€ en AE et 7,37 M€ au titre des crédits nationaux non consommés ;
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Immigration et asile Programme n° 303 37 -->
 
 - une ouverture de crédits en date du 9 avril 2022, à hauteur de 300 M€ au titre d’un décret d’avance ;
 
@@ -1110,7 +1081,6 @@ Le programme 303 porte également les crédits du Réseau européen des migratio
 Par ailleurs, depuis le 1er janvier 2021, une nouvelle programmation de fonds européens pour la période 2021-2027 a débuté. Cependant, elle n’est pas effective en 2022, les programmes FAMI, FSI et IGVF n’ayant été adoptés que le 21 septembre 2022.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Immigration et asile Programme n° 303 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p038-t164 pages=38 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1124,7 +1094,6 @@ Par ailleurs, depuis le 1er janvier 2021, une nouvelle programmation de fonds eu
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Immigration et asile Programme n° 303 39 -->
 
 <!-- tableau id=p039-t164 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1158,7 +1127,6 @@ Par ailleurs, depuis le 1er janvier 2021, une nouvelle programmation de fonds eu
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Immigration et asile Programme n° 303 Justification au premier euro PLR 2022 -->
 
 Le montant des restes à payer (RAP) s’élève à 356,38 M€ dont 106,6 M€ de CP 2022 sur les engagements non couverts au 31 décembre 2022 et 249,77 M€ de crédits nécessaires après 2023.
 
@@ -1179,7 +1147,6 @@ Le montant des restes à payer (RAP) s’élève à 356,38 M€ dont 106,6 M�
 - Les restes à payer de l’action 04 s’élèvent à 20,54 M€. Ils concernent notamment les systèmes d’information pour 16,67 M€ (projets informatiques et soutien informatique aux services DGEF). Par ailleurs, la bascule, en 2023, des EJ gérés auparavant sur le P216, entraîne un montant de reste à payer s’élevant à 3,07 M€.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Immigration et asile Programme n° 303 41 -->
 
 ### Justification par action
 
@@ -1218,7 +1185,6 @@ L’exécution de l’année 2022 s’est élevée à 318 078 € en AE et 364
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Immigration et asile Programme n° 303 Justification au premier euro PLR 2022 -->
 
 La dotation de l’asile inscrite en LFI 2022 (hors fonds européens) s’élevait à 1 394,2 M€ en AE et 1 309,5 M€ en CP.
 
@@ -1245,7 +1211,6 @@ Les dépenses de l’asile (hors fonds européens) ont augmenté de 364,9 M€ 
 Ce redéploiement de 166,9 M€ a été affecté à hauteur de 98,5 M€ au financement de l’allocation pour demandeurs d’asile versée aux bénéficiaires de la protection temporaire (BPT) et à hauteur de 68,4  M€ au financement des accueils de jour et des hébergements mobilisés pour ce public. Au total, l’écart s’est élevé à 269,7 M€ (en CP) par rapport aux crédits ouverts en début d’année (LFI 2022 + reports de 2021 sur 2022).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Immigration et asile Programme n° 303 43 -->
 
 <!-- tableau id=p043-t152 pages=43 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1280,7 +1245,6 @@ Après une première phase expérimentale en Nouvelle-  Aquitaine et en Bretagne
 La présentation de la gestion de l’OFPRA est détaillée dans la partie « Opérateurs ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Immigration et asile Programme n° 303 Justification au premier euro PLR 2022 -->
 
 ##### 2 – Allocation pour demandeurs d’asile (ADA)
 
@@ -1309,7 +1273,6 @@ Ainsi, la reprise de la demande a été forte (+27 % à l’OFPRA par rapport �
 L’ADA a été versée par l’OFII aux bénéficiaires de la protection temporaire (BPT) qui disposaient d’une autorisation provisoire de séjour (APS) au titre de la protection temporaire. L’allocation a été versée dans les mêmes conditions que celles prévues pour les demandeurs d’asile à l’article L. 581-9 du code de l’entrée et du séjour des étrangers et du droit d’asile (CESEDA). Le montant a été déterminé par l’OFII selon le barème prévu pour les demandeurs d’asile. Ce barème tient compte de la composition familiale et des ressources du ménage. Comme pour les demandeurs d’asile, l’allocation a été versée mensuellement sur une carte de paiement délivrée au chef de famille détenteur d’une autorisation provisoire de séjour (APS) au titre de la protection temporaire.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Immigration et asile Programme n° 303 45 -->
 
 Les BPT ont bénéficié à titre exceptionnel pendant un temps limité du montant additionnel de l’ADA dit « pécule ». Dans le contexte de l’urgence, l’OFII s’est trouvé dans l’impossibilité matérielle de recenser de façon fiable le caractère gratuit ou non de l’hébergement ou du logement des BPT qui n’étaient pas encore, pour la plupart d’entre eux, stabilisé. Or, le CESEDA prévoit que ce montant additionnel ne soit versé qu’aux personnes qui n’ont pas accès gratuitement à un hébergement ou un logement à quelque titre que ce soit. Ce montant n’a plus été attribué aux BPT hébergés ou logés à titre gratuit à partir du 1er octobre.
 
@@ -1328,7 +1291,6 @@ Dans le cadre de la convention du 15 septembre 2009, la gestion de l’ATA a ét
 Le nombre de bénéficiaires de l’ATA a poursuivi sa décrue en 2022. Selon Pôle emploi, le nombre d’allocataires était inférieur à 350 en décembre 2022. En 2022, 1,5 M€ ont été versés à Pôle emploi pour la prise en charge de ces allocataires.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Immigration et asile Programme n° 303 Justification au premier euro PLR 2022 -->
 
 ##### 3 – Accueil et hébergement des demandeurs d’asile
 
@@ -1369,7 +1331,6 @@ En outre, les crédits ouverts en loi de finances rectificative du 16 août 2022
 L’exécution 2022, qui s’élève à 340,3 M€ en AE et en CP, a permis le financement des 46 632 places autorisées, dont 75 places spécialisées pour les femmes victimes de violence et de la traite des êtres humains qui bénéficient d’un coût journalier majoré.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Immigration et asile Programme n° 303 47 -->
 
 Les crédits ouverts en loi de finances rectificative du 16 août 2022 (12,3 M€ en AE et CP pour les CADA) ont également permis de financer la revalorisation salariale de certains travailleurs sociaux des CADA qui y étaient éligibles dans le cadre du « Ségur ».
 
@@ -1398,7 +1359,6 @@ L’exécution de l’hébergement d’urgence des personnes déplacées d’Ukr
 Le traitement de ces dépenses a été rendu possible par la mobilisation exceptionnelle des services déconcentrés (SGAR, préfectures, DREETS, DDETS, plateformes Chorus et services des contrôleurs budgétaires régionaux) qui ont traité des volumes de dépenses inédits sur le programme 303, notamment en fin d’année, afin d’assurer le versement des subventions aux opérateurs mobilisés aux côtés des services de l’État dans le cadre de cette crise.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Immigration et asile Programme n° 303 Justification au premier euro PLR 2022 -->
 
 À ces dépenses d’hébergement s’ajoutent 2,9 M€ en AE et en CP pour poursuivre de l’accueil de près de 1 450 ressortissants afghans évacués dans le cadre de l’opération « APAGAN » qui a débuté à la suite de la prise de Kaboul par les talibans en août 2021.
 
@@ -1435,7 +1395,6 @@ L’exécution 2022 correspond à :
 Un décret de transfert en date du 24 mars 2022 a abondé le programme de 10 M€ en AE et de 6,14 M€ en CP. Ces crédits ont permis de financer le plan d’externalisation des CRA, concernant les CRA de Marseille, Nîmes et Toulouse pour la Zone Sud et de Lyon pour la Zone Sud-Est. Les consommations 2022 ne concernent toutefois que les CRA de Marseille et de Lyon.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Immigration et asile Programme n° 303 49 -->
 
 <!-- tableau id=p049-t152 pages=49 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1471,7 +1430,6 @@ L’exécution prévue concernant les dispositifs de préparation au retour a é
 Enfin, cette année est marquée par la mise en œuvre progressive de l’externalisation au sein de quatre CRA qui consiste à confier des missions non régaliennes à un prestataire extérieur afin de libérer des postes occupés initialement par des fonctionnaires de police. A ce titre, un transfert de crédits de 10  M€ en AE et 6,1 M€ en CP a été effectué (depuis le programme 363 « Compétitivité » de la mission « Plan de relance ») à destination du programme 303.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Immigration et asile Programme n° 303 Justification au premier euro PLR 2022 -->
 
 ##### 2 - Frais d’éloignement des étrangers en situation irrégulière
 
@@ -1516,7 +1474,6 @@ Le montant de la prise en charge des dispositifs sanitaires à Calais et Dunkerq
 Les crédits ont permis le paiement de la convention passée avec la Croix-Rouge française pour l’assistance humanitaire dans la zone d’attente de Roissy ainsi que des marchés d’assistance juridique dans les CRA.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Immigration et asile Programme n° 303 51 -->
 
 ##### 3 - Autres dépenses
 
@@ -1554,7 +1511,6 @@ Les dépenses liées au fonctionnement du réseau européen des migrations (REM)
 Depuis la création de la direction du numérique (DNUM) au 1er janvier 2020, les dépenses des grands programmes numériques de la direction générale des étrangers en France ont été transférées au programme 216 « Conduite et pilotage des politiques de l’intérieur ». Ce transfert concerne les programmes France-Visas, pour l’administration numérique des étrangers en France (ANEF) et pour des frontières sécurisées et fluides (PFSF).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Immigration et asile Programme n° 303 Justification au premier euro PLR 2022 -->
 
 En revanche, le programme 303 continue de finance les dépenses dites de « sac à dos numérique », de développement et de fonctionnement des applications métiers (Solon, Logiamat, etc.) ainsi que l’adaptation des applications « étrangers » encore en service, dans l’attente de leur décommissionnement au profit du SI en développement au sein des trois grands programmes.
 
@@ -1596,7 +1552,6 @@ Les dépenses de fonctionnement du Réseau Européen des Migrations (REM) atteig
 Enfin, les dépenses de fonctionnement de l’autorité responsable au titre de la gestion du fonds asile, migration et intégration (FAMI) et du fonds sécurité intérieure (FSI) sont de 0,8 M€ en AE et 1,5 M€ en CP, dont 0,1 M€ en AE et 0,3 M€ en CP de fonds de concours.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Immigration et asile Programme n° 303 53 -->
 
 ##### 2 – Systèmes d’information
 
@@ -1643,7 +1598,6 @@ Les dépenses d’investissement visent à renforcer l’efficience des système
 Cette dépense concerne une subvention attribuée à l’association « Gym Nat », association sportive, culturelle et de loisirs de la sous-direction de l’accès à la nationalité française.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Immigration et asile Programme n° 303 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1679,7 +1633,6 @@ En 2022, le programme 303 a principalement financé les opérateurs suivants :
 - L’AFPA qui a bénéficié de 2,6 M€ au titre des places de CAES situées dans des locaux de l’AFPA en Loire Atlantique.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Immigration et asile Programme n° 303 55 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -1719,7 +1672,6 @@ En 2022, le plafond d’emploi de l’opérateur été exécuté à hauteur de 
 En 2022, le plafond d’emploi de l’opérateur été exécuté à hauteur de 989,8 ETPT, soit -5,2 ETPT par rapport à l’exécution du plafond d’emploi en 2021 (995 ETPT). Le schéma d’emploi réalisé 2022 est quant à lui de 0 ETP. La moindre réalisation du plafond d’emplois s’explique essentiellement par un taux de rotation des effectifs importants (20 % pour l’ensemble des agents, hors renforts d’été) et qui a connu une accélération au dernier quadrimestre, principalement chez les contractuels de catégorie A ainsi que chez les contractuels de catégorie C.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Immigration et asile Programme n° 303 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -1744,7 +1696,6 @@ L’OFPRA a réalisé 72 missions de protection hors les murs tout au long de l�
 Près de 43 550 actes d’état-civil ont été reconstitués en 2022 par les agents du pôle protection, en progression de près de 25 % par rapport à 2021 (34 985). Le délai moyen pour l’établissement des premiers actes d’état civil s’établit toutefois sur l’année 2022 à 309 jours (10 mois), contre 240 jours (8 mois) pour l’année 2021. Cet allongement du délai est consécutif à une forte augmentation du nombre d’admissions au statut en 2021, puis en 2022 (54 384 décisions d’admission rendues par l’OFPRA et la CNDA en 2021 et 56 278 en 2022). Les demandes de copies d’acte ont également progressé par rapport à 2021 (148 600 documents demandés en 2021). Ce sont ainsi près de 155 600 documents d’état-civil qui ont été demandés en 2022.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Opérateurs Immigration et asile Programme n° 303 57 -->
 
 Entre septembre et novembre 2022, 24 officiers de protection, normalement affectés à l’instruction de la demande d’asile, ont été déployés en renfort au sein du pôle protection. Le renfort de ces agents a permis à l’activité de fixation d’état-civil de progresser significativement en octobre et novembre, dans l’attente de la formation des 15 rédacteurs recrutés en septembre 2022, auxquels viendront s’ajouter les nouvelles recrues attendues en 2023 (8 ETP supplémentaires autorisés par la LFI 2023).
 
@@ -1769,7 +1720,6 @@ L’année 2022 a été principalement marquée par la conduite des chantiers su
 - la généralisation, à partir du mois de mai 2022 et à l’issue d’une phase d’expérimentation, du dispositif de dématérialisation des convocations à l’entretien de demande d’asile et des décisions de l’OFPRA relatives à la demande d’asile conformément aux dispositions prévues par l’article 6 de loi n° 2018-778 du 10 septembre 2018. Le bilan du dispositif s’avère largement positif en termes d’accessibilité et de sécurisation des documents tout au long de la procédure, de possibilité de suivi par les associations, et in fine de réduction globale des délais, notamment grâce à la notification électronique des décisions.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Immigration et asile Programme n° 303 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p058-t149 pages=58 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -1814,7 +1764,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Opérateurs Immigration et asile Programme n° 303 59 -->
 
 <!-- tableau id=p059-t141 pages=59 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -1862,7 +1811,6 @@ Le niveau de la trésorerie de l’établissement s’élève à 19,33 M€ et 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Immigration et asile Programme n° 303 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p060-t130 pages=60 -->
 - **Unité** : (en milliers d'euros)
@@ -1924,7 +1872,6 @@ Le niveau de la trésorerie de l’établissement s’élève à 19,33 M€ et 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Opérateurs Immigration et asile Programme n° 303 61 -->
 
 <!-- tableau id=p061-t127 pages=61 -->
 - **Unité** : (en milliers d'euros)
@@ -1978,7 +1925,6 @@ La vacance de postes des agents du ministère des Affaires européennes et étra
 # PROGRAMME 104 : Intégration et accès à la nationalité française
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Intégration et accès à la nationalité française Programme n° 104 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2005,7 +1951,6 @@ La signature du CIR implique le suivi d’une formation civique pour s’appropr
 Au-delà du CIR, l’étranger qui le souhaite peut poursuivre son parcours d’apprentissage du français en suivant les formations linguistiques (100 heures) proposées par l’OFII pour atteindre le niveau A2 du CECRL Ce niveau est l’une des conditions de délivrance de la carte de résident et permet à la France de se rapprocher des standards européens et de favoriser l’autonomie des étrangers, notamment par l’accès à l’emploi et à la formation professionnelle. L’étranger peut ensuite bénéficier gratuitement d’une formation linguistique de niveau B1 de 100 heures organisée également par l’OFII.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Intégration et accès à la nationalité française Bilan stratégique Programme n° 104 65 -->
 
 Dans la continuité des mesures décidées le 5 juin 2018 par le C2I, de nouvelles mesures ont conforté l’ambition de cette politique de l’intégration :
 
@@ -2022,7 +1967,6 @@ Le programme 104 soutient également les dépenses de fonctionnement de la sous-
 Enfin, les crédits du programme 104 participent à la mise en œuvre du plan de transformation des foyers de travailleurs migrants (FTM) en résidences sociales piloté par le délégué interministériel pour l’hébergement et l’accès au logement (DIHAL). Cette participation se traduit, sur la base d’un appel à projets national, par une contribution au financement de surcoûts liés à la réalisation de travaux de rénovation de foyers et à leur transformation en résidences sociales, de l’ingénierie sociale d’accompagnement de résidents immigrés, notamment de résidents âgés, de l’équipement en mobilier et de versement de l’aide transitoire au logement (ATL).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Intégration et accès à la nationalité française Programme n° 104 Bilan stratégique PLR 2022 -->
 
 ##### ACCOMPAGNEMENT ET INTÉGRATION DES RÉFUGIÉS
 
@@ -2051,7 +1995,6 @@ Cette politique, concertée et travaillée en étroite collaboration avec le dé
 - le développement des liens entre les réfugiés et la France à travers la mobilisation des jeunes, le développement du service civique pour les réfugiés, l’accès au sport et à la culture et la mise en place d’une plate-forme numérique d’échange entre le monde académique, les acteurs de terrain et les réfugiés.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Intégration et accès à la nationalité française Bilan stratégique Programme n° 104 67 -->
 
 Par ailleurs, la DIAIR porte le volet national de l’initiative Marianne, initiative présidentielle en faveur des défenseurs des droits humains. Elle gère ainsi l’accueil en France pour une durée de 6 mois des lauréats et leur propose, en lien avec des opérateurs, un hébergement et un programme de formation pour enrichir leur combat.
 
@@ -2072,7 +2015,6 @@ Dans le cadre de la crise ukrainienne, la DIAIR a également développé le port
 ##### INDICATEUR 2.1 : Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Intégration et accès à la nationalité française Programme n° 104 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2122,7 +2064,6 @@ L’indicateur « taux de conformité » pourrait évoluer en fonction du nomb
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Intégration et accès à la nationalité française Programme n° 104 69 -->
 
 Commentaires techniques
 
@@ -2161,7 +2102,6 @@ Concernant le taux de conformité aux exigences de la grille d’évaluation des
 Concernant la part des personnes ayant bénéficié d’une orientation vers le service public de l’emploi qui s’y sont inscrites pendant la durée du CIR, qui a baissé y compris par rapport à l’an dernier et se situe toujours largement en deçà de la cible, les travaux relatifs aux échanges de données automatisées entre l’OFII et Pôle emploi se sont poursuivis en 2022, avec comme objectif l’amélioration de l’effectivité de l’orientation vers le service public de l’emploi (SPE).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Intégration et accès à la nationalité française Programme n° 104 Objectifs et indicateurs de performance PLR 2022 -->
 
 Néanmoins, l’inscription du signataire du CIR auprès du SPE relève avant tout d’une décision individuelle de celui-ci.
 
@@ -2211,14 +2151,12 @@ Ces indicateurs rendent compte du niveau de performance de la chaîne de traitem
 Le système d’information de gestion des naturalisations intitulé PRENAT, permet d’évaluer la performance de cette procédure au travers d’indicateurs tel que le délai de traitement des dossiers de naturalisation.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Intégration et accès à la nationalité française Programme n° 104 71 -->
 
 S’agissant des décisions favorables, le délai moyen d’instruction (324 jours) est inférieur à la prévision initiale (350), soit une réduction de 7 %, permise notamment par les efforts de productivité engagés sur l’ensemble de la chaîne d’instruction.
 
 Pour les décisions défavorables, le délai a été ramené à 127 jours (149 en 2021), pour une cible fixée à 175 jours. Ces décisions sont prises directement par les plateformes, ce qui permet d’atteindre un délai de traitement inférieur à celui des décisions favorables dont la chaîne de traitement implique également l’administration centrale, le service central de l’état civil puis la publication du décret au Journal Officiel.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Intégration et accès à la nationalité française Programme n° 104 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -2269,7 +2207,6 @@ Pour les décisions défavorables, le délai a été ramené à 127 jours (149 e
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Intégration et accès à la nationalité française Programme n° 104 73 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2312,7 +2249,6 @@ Pour les décisions défavorables, le délai a été ramené à 127 jours (149 e
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Intégration et accès à la nationalité française Programme n° 104 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p074-t222 pages=74 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2347,7 +2283,6 @@ Pour les décisions défavorables, le délai a été ramené à 127 jours (149 e
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Intégration et accès à la nationalité française Programme n° 104 75 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2389,7 +2324,6 @@ Pour les décisions défavorables, le délai a été ramené à 127 jours (149 e
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Intégration et accès à la nationalité française Programme n° 104 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p076-t136 pages=76 -->
 - **Titre** : DÉCRETS D'AVANCE
@@ -2430,7 +2364,6 @@ Pour les décisions défavorables, le délai a été ramené à 127 jours (149 e
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 77 -->
 
 ## Justification au premier euro
 
@@ -2477,7 +2410,6 @@ L’amendement n° II-907 adopté par l’Assemblée nationale a entraîné une
 La circulaire du Premier ministre en date du 10 mars 2021 vise à renforcer la capacité d’action de l’État dans les territoires par l’accélération de la déconcentration de la gestion budgétaire et des ressources humaines. A cette fin, une simplification de la maquette budgétaire de la mission Immigration, asile et intégration (IAI), à mettre en œuvre dès le PLF 2022, a été proposée.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLR 2022 -->
 
 La consultation lancée auprès des préfets et des DRFIP a permis de faire apparaître que les acteurs territoriaux souhaitent bénéficier d’un système de délégations de crédits allégé, afin de permettre une gestion locale simplifiée de l’intégration des étrangers en France.
 
@@ -2516,7 +2448,6 @@ Les crédits de la LFI ont été modifiés au cours de la gestion 2022 par les m
 Le programme 104 bénéficie des ressources du fonds européen FAMI au titre de dépenses d’intervention en faveur de l’accueil des étrangers primo arrivants, des actions d’accompagnement des étrangers en situation régulière, de l’accompagnement des réfugiés et des actions de réinstallations.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 79 -->
 
 La direction générale des étrangers en France est autorité responsable de ce fonds.
 
@@ -2543,7 +2474,6 @@ Par ailleurs, depuis le 1er janvier 2021, une nouvelle programmation de fonds eu
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p080-t164 pages=80 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2577,7 +2507,6 @@ Par ailleurs, depuis le 1er janvier 2021, une nouvelle programmation de fonds eu
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 81 -->
 
 Le montant des restes à payer au 31 décembre 2022 s’élève à 6,7 M€. Il correspond à des charges à payer :
 
@@ -2590,7 +2519,6 @@ Le montant des restes à payer au 31 décembre 2022 s’élève à 6,7 M€. Il
 Enfin, une partie des restes à payer (0,4 M€) correspond à des engagements antérieurs à 2022.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -2636,7 +2564,6 @@ En outre, 9,01 M€ de fonds européen ont été rattachés à cette action et 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 83 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -2682,7 +2609,6 @@ Suite à une erreur d’imputation de compte budgétaire lors de leurs versement
 Les crédits de l’action 12 permettent le financement d’actions d’accompagnement à visée sociale, professionnelle ou linguistique facilitant, en complément des prestations dispensées dans le cadre du CIR, la poursuite du parcours d’intégration républicaine durant les cinq années suivant l’obtention d’un titre de séjour délivré à l’étranger venant d’un pays hors Union européenne qu’ils soient ou non bénéficiaires de la protection internationale. Les projets spécifiques d’intégration des réfugiés sont à compter de 2022 rattachés à l’action 12. Les projets mis en œuvre principalement au niveau local par le réseau associatif s’inscrivent dans les priorités ministérielles annuelles d’action de la politique d’intégration des étrangers primo-arrivants.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLR 2022 -->
 
 L’action 12 porte aussi le déploiement du programme d’accompagnement global et individualisé des réfugiés (AGIR) dont le déploiement a démarré en 2022 dans 26 départements.
 
@@ -2720,7 +2646,6 @@ Un décret de transfert en date du 23 mars 2022 a abondé le programme de 9,9 M
 Ces crédits avaient pour objet de financer les avances prévues au titre du programme, pour tous les bons de commande supérieurs à 50 000 €, soit 60 % des dossiers. La gestion locale a été renforcée à cet effet depuis le 1 er septembre 2022. L’intégralité des crédits a été engagée.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 85 -->
 
 <!-- tableau id=p085-t172 pages=85 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2757,7 +2682,6 @@ Les dépenses inscrites pour 8,54 M€ en AE et CP en transferts aux ménages c
 Les dépenses inscrites pour 7,63 M€ en AE et CP correspondent principalement à une partie des projets «  Territoires d’intégration » portés par les collectivités territoriales (métropoles régionales, villes moyennes, départements ou conseils régionaux, au dispositif Ouvrir l’école aux parents pour la réussite des enfants (1,69  M€), des actions d’intégration menées par des centres communaux d’action sociale.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLR 2022 -->
 
 Le développement du partenariat avec les collectivités locales s’est poursuivi : 10,5 M€ y ont été consacrés.
 
@@ -2793,7 +2717,6 @@ La consommation des crédits au-delà du niveau prévisionnel s’explique par n
 Ces dépenses ont été couvertes par un abondement en cours de gestion de crédits en provenance de l’action 12 pour un montant de 0,43 M€.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 87 -->
 
 <!-- tableau id=p087-t152 pages=87 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2833,7 +2756,6 @@ Au 31 décembre 2022, les crédits ouverts (hors fonds européens) s’élevaien
 L’exécution au 31 décembre 2022 s’est élevée à 96,6 M€ en AE et à 96,8 M€ en CP (hors fonds européens), soit 99,7 % en AE et en CP des crédits ouverts. Avec les fonds européens, l’exécution a atteint 139 M€ en AE et 138,9 M€ en CP
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p088-t152 pages=88 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2874,7 +2796,6 @@ L’exécution s’élève à 85,5 M€ en AE et 85,6 M€ en CP. Elle corresp
 En outre, les crédits ouverts en loi de finances rectificative du 16 août 2022 (2,6  M€ en AE et CP pour les CPH) ont permis de financer la revalorisation salariale de 183 € nets mois des travailleurs sociaux des CPH qui y étaient éligibles dans le cadre du « Ségur ».
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 89 -->
 
 ##### 2 – Les actions d’accompagnement en faveur des réfugiés
 
@@ -2917,7 +2838,6 @@ En 2022, l’exécution correspond à :
 - 0,9 M€ en AE et en CP au titre du FAMI « Intégration des bénéficiaires d’une protection internationale » pour des actions d’accompagnement global des bénéficiaires d’une protection internationale, mise en œuvre dans le cadre de l’appel à projet permanent du FAMI (dépenses couvrant l’intégration des réfugiés et leur accompagnement vers le logement autonome, l’emploi ou la formation).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p090-t161 pages=90 -->
 - **Titre** : ACTION 16 – Accompagnement des foyers de travailleurs migrants
@@ -2954,7 +2874,6 @@ Concernant les dépenses d’intervention, les crédits ont permis de soutenir 
 - la prise en charge de l’aide transitoire au logement pour 0,54 M€.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Intégration et accès à la nationalité française Justification au premier euro Programme n° 104 91 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2993,7 +2912,6 @@ En 2022, le programme 104 a principalement financé les opérateurs suivants :
 - l’OFPRA qui a bénéficié de 0,23 M€ au titre du FAMI pour le financement des missions de réinstallation et de relocalisation en 2020 et 2021.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Intégration et accès à la nationalité française Programme n° 104 Justification au premier euro PLR 2022 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -3042,7 +2960,6 @@ En termes d’effectifs, l’évolution principale concerne l’affectation de m
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Intégration et accès à la nationalité française Opérateurs Programme n° 104 93 -->
 
 ## Opérateurs
 
@@ -3069,7 +2986,6 @@ Les politiques d’accueil et d’intégration constituent en volume de dépense
 La prévision initiale était de 105 000 CIR signés pour 2022. Cet objectif n’a pas été réévalué lors de l’adoption d’un budget rectificatif. Au 31 décembre 2022, 110 080 CIR ont été signés, soit une augmentation de 1,10 % par rapport à 2021 (108 909 CIR) et de 40 % par rapport à 2020 (78 877). Le nombre de CIR signés constitue l’un des indicateurs clefs de l’OFII.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Intégration et accès à la nationalité française Programme n° 104 Opérateurs PLR 2022 -->
 
 ##### 2 – Premier accueil des demandeurs d’asile
 
@@ -3106,7 +3022,6 @@ La tutelle de l’OFII est assuré par la direction générale des étrangers en
 Outre la tenue de CA, organisés 3 fois par an et au-delà en tant que de besoin, les orientations et missions de l’OFII sont encadrées par un contrat d’objectif et de performance (COP). L’année 2022 a permis de finaliser un nouveau COP pour la période 2021-2023. Ce COP permet de suivre de façon régulière l’ensemble des activités dévolues à l’établissement. Les indicateurs de performance sont transmis à la tutelle et donnent lieu à des échanges réguliers entre la DGEF et l’OFII. D’autres réunions bilatérales permettent de conforter les relations entre l’opérateur et sa tutelle.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Intégration et accès à la nationalité française Opérateurs Programme n° 104 95 -->
 
 Par ailleurs, au niveau du RFFIM, le club des tutelles et des opérateurs du ministère de l’Intérieur permet à l’OFII de présenter ses avancées et résultats, notamment dans les domaines budgétaire et immobilier.
 
@@ -3147,7 +3062,6 @@ L’OFII a bénéficié des financements suivants :
 - 0,47 M€ au titre des transports des demandeurs d’asile.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Intégration et accès à la nationalité française Programme n° 104 Opérateurs PLR 2022 -->
 
 Les 488,66 M€ versés au titre de l’ADA ne sont pas retracés dans les recettes et produits du compte financier, dans la mesure où il s’agit d’un dispositif non budgétaire géré en compte de tiers.
 
@@ -3201,7 +3115,6 @@ Les financements effectivement perçus par l’OFII en 2022 en provenance de cr�
 - au titre de l’action 12 du programme 104 : 8,33 M€ versés par l’action 12 du programme 104 dont 6,66 M€ comptabilisés dans le CF de l’OFII au titre de la mise en œuvre du marché A2/B1 de formation linguistique. Le dernier versement effectué depuis cette action à hauteur de 1,66 M€ a été versé courant décembre 2022, il a été titré mais non émargé par les services comptables de l’OFII et n’apparaît donc pas dans le CF de l’OFII ;
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Intégration et accès à la nationalité française Opérateurs Programme n° 104 97 -->
 
 - au titre de l’action 2 du programme 303 : 6,27 M€ de frais de gestion ADA.
 
@@ -3255,7 +3168,6 @@ Au 31 décembre 2022, la trésorerie nette s’élevait à 32,8 M€ (pour une 
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Intégration et accès à la nationalité française Programme n° 104 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p098-t162 pages=98 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3317,7 +3229,6 @@ Au 31 décembre 2022, la trésorerie nette s’élevait à 32,8 M€ (pour une 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Intégration et accès à la nationalité française Opérateurs Programme n° 104 99 -->
 
 L’exécution budgétaire 2022 s’établit à 346,83 M€ en AE (contre 232,44 M€ au compte financier 2021, soit une hausse de +49,2 %) et 274,19 M€ en CP (contre 249,36 M€ au compte financier 2021 soit une hausse de +9,9 %). L’exécution est inférieure de 15,07 M€ en AE et de 21,07 M€ en CP à la prévision inscrite au budget initial (BI).
 

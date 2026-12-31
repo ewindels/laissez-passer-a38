@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -104,7 +103,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 Prêts et avances à des particuliers ou à des organismes privés PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -133,7 +131,6 @@ La première section comporte quatre subdivisions qui retracent respectivement :
 - aux « Prêts et avances au Fonds de prévention des risques naturels majeurs » (ligne de recette n° 08 et programme n° 865).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -178,7 +175,6 @@ La première section comporte quatre subdivisions qui retracent respectivement :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 Prêts et avances à des particuliers ou à des organismes privés PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -198,7 +194,6 @@ La première section comporte quatre subdivisions qui retracent respectivement :
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -228,7 +223,6 @@ La première section comporte quatre subdivisions qui retracent respectivement :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 Prêts et avances à des particuliers ou à des organismes privés PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -252,7 +246,6 @@ La première section comporte quatre subdivisions qui retracent respectivement :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -276,7 +269,6 @@ La première section comporte quatre subdivisions qui retracent respectivement :
 # PROGRAMME 861
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 Prêts et avances à des particuliers ou à des associations Programme n° 861 15 -->
 
 ### PROGRAMME 861
 
@@ -293,7 +285,6 @@ La première section comporte quatre subdivisions qui retracent respectivement :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances à des particuliers ou à des associations Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -314,7 +305,6 @@ A compter de 2012, le programme est recentré sur les avances aux agents de l’
 ### INDICATEUR 1.1 Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 Prêts et avances à des particuliers ou à des associations CRÉDITS DU PROGRAMME Programme n° 861 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -357,7 +347,6 @@ A compter de 2012, le programme est recentré sur les avances aux agents de l’
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances à des particuliers ou à des associations Programme n° 861 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -390,7 +379,6 @@ A compter de 2012, le programme est recentré sur les avances aux agents de l’
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 Prêts et avances à des particuliers ou à des associations CRÉDITS DU PROGRAMME Programme n° 861 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -408,7 +396,6 @@ A compter de 2012, le programme est recentré sur les avances aux agents de l’
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances à des particuliers ou à des associations Programme n° 861 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -423,7 +410,6 @@ A compter de 2012, le programme est recentré sur les avances aux agents de l’
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 861 Prêts et avances à des particuliers ou à des associations 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -450,7 +436,6 @@ Action n°03 (0,00 %)
 Action n°04 (95,70 %)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts et avances à des particuliers ou à des associations Programme n° 861 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -469,7 +454,6 @@ ACTION n° 03 : Avances aux associations participant à des tâches d’intérê
 ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 861 Prêts et avances à des particuliers ou à des associations 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -496,7 +480,6 @@ Afin de permettre aux agents de l’État affectés à l’étranger de prendre 
 Pour l’année 2011, le délai de traitement s’élève à 7,15 jours contre 1,25 jour en 2010. Cette détérioration du délai s’explique principalement par la mise en place d’un nouveau circuit de gestion. Depuis 2011, les demandes d’avances sont prises en charge par le centre de services partagés de la DRESG (Direction des résidents à l’étranger et des services généraux). L’introduction d’un nouvel acteur dans la chaîne de la dépense explique l’essentiel de la dégradation constatée.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -522,7 +505,6 @@ Pour l’année 2011, le délai de traitement s’élève à 7,15 jours contre 1
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 25 -->
 
 <!-- tableau id=p025-t170 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -558,7 +540,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -601,7 +582,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 27 -->
 
 <!-- tableau id=p027-t173 pages=27 -->
 - **Titre** : ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
@@ -625,7 +605,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 # PROGRAMME 862
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 Prêts pour le développement économique et social Programme n° 862 29 -->
 
 ### PROGRAMME 862
 
@@ -642,7 +621,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -667,7 +645,6 @@ Ils s’intègrent dans un plan de financement comprenant, pour l’essentiel, d
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 Prêts pour le développement économique et social CRÉDITS DU PROGRAMME Programme n° 862 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -702,7 +679,6 @@ Ils s’intègrent dans un plan de financement comprenant, pour l’essentiel, d
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -729,7 +705,6 @@ Ils s’intègrent dans un plan de financement comprenant, pour l’essentiel, d
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 Prêts pour le développement économique et social CRÉDITS DU PROGRAMME Programme n° 862 33 -->
 
 <!-- tableau id=p033-t236 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -746,7 +721,6 @@ Ils s’intègrent dans un plan de financement comprenant, pour l’essentiel, d
 (*) y.c. FDC et ADP
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts pour le développement économique et social Programme n° 862 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -767,7 +741,6 @@ Ils s’intègrent dans un plan de financement comprenant, pour l’essentiel, d
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 862 Prêts pour le développement économique et social 35 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -781,7 +754,6 @@ Ils s’intègrent dans un plan de financement comprenant, pour l’essentiel, d
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts pour le développement économique et social Programme n° 862 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -792,7 +764,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 ACTION n° 01 : Prêts pour le développement économique et social
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 862 Prêts pour le développement économique et social 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -841,7 +812,6 @@ Dans un contexte économique dégradé, les prêts du FDES octroyés en 2011 gé
 La sinistralité des prêts accordés en 2008 est supérieure au niveau initialement ciblé. Le taux de remboursement s’élève à 57 %. Ce niveau s’explique dans le contexte de crise économique et financière qui n’a pas permis la réalisation des plans d’affaires sur lesquels s’était appuyée la décision d’octroi d’un prêt FDES. Toutefois, la sinistralité reste limitée puisque plus de la moitié des prêts accordés n’a subi aucun incident de paiement.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -862,7 +832,6 @@ La sinistralité des prêts accordés en 2008 est supérieure au niveau initiale
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 39 -->
 
 <!-- tableau id=p039-t170 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -898,7 +867,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -932,7 +900,6 @@ Le montant des AE des prêts engagés en 2011 s’élève à 10 M€ et 5 M€ o
 # PROGRAMME 863
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2011 Prêts à la filière automobile Programme n° 863 43 -->
 
 ### PROGRAMME 863
 
@@ -949,7 +916,6 @@ Le montant des AE des prêts engagés en 2011 s’élève à 10 M€ et 5 M€ o
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à la filière automobile Programme n° 863 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -976,7 +942,6 @@ L’instruction des demandes de financement est assurée dans un cadre intermini
 INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pour le soutien à l’innovation de la filière automobile.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 863 Prêts à la filière automobile 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1011,7 +976,6 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à la filière automobile Programme n° 863 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1040,7 +1004,6 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 863 Prêts à la filière automobile 47 -->
 
 <!-- tableau id=p047-t236 pages=47 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1057,7 +1020,6 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 (*) y.c. FDC et ADP
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts à la filière automobile Programme n° 863 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1080,7 +1042,6 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 863 Prêts à la filière automobile 49 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1094,7 +1055,6 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts à la filière automobile Programme n° 863 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1107,7 +1067,6 @@ Dans le cadre du Pacte automobile, une enveloppe de 250 M€ a été ouverte en 
 ACTION n° 02 : Prêts pour le soutien à l’innovation de la filière automobile
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 863 Prêts à la filière automobile 51 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1136,7 +1095,6 @@ En 2011, cinq prêts ont été engagés pour quatre sociétés (quatre prêts av
 Au global, en intégrant l’ensemble des prêts accordés depuis le lancement de l’appel à projets « prêt véhicules décarbonés », le montant global prêté s’établit à 176,85 M€ et correspond à un montant total d’investissement de 526,57 M€. Les financements privés et publics (prêts) représentent respectivement 66 % et 34 % des financements. Le ratio « autres apports/prêt » (effet levier) est très proche de la cible (1,98 pour une cible à 2).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1157,7 +1115,6 @@ Au global, en intégrant l’ensemble des prêts accordés depuis le lancement d
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 863 Prêts à la filière automobile 53 -->
 
 <!-- tableau id=p053-t170 pages=53 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1193,14 +1150,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le solde des engagements non couverts par des paiements au 31 décembre 2011 s’élève à 111,15 M€. Il correspond à des prêts engagés en 2010 et 2011, et dont le versement sera effectif en 2012. Un prêt d’un montant de 100 M€ a été engagé en 2010 et n’a pas encore fait l’objet de versement, compte tenu d’échanges préliminaires avec la Commission européenne. S’agissant des trois autres prêts engagés en 2010 à hauteur de 61 M€, 3 M€ ont été payés en 2010, les 58 M€ restants ont été versés en 2011. Sur les cinq prêts engagés en 2011 (dont un avenant), pour un montant de 13,55 M€, des versements ont été effectués à hauteur de 2,4 M€ en 2011, et 11,15 M€ seront versés en 2012.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 863 Prêts à la filière automobile 55 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1240,7 +1195,6 @@ Deux autres prêts ont été instruits et actés avant le 31 décembre 2011, mai
 # PROGRAMME 865
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2011 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 57 -->
 
 ### PROGRAMME 865
 
@@ -1256,7 +1210,6 @@ Deux autres prêts ont été instruits et actés avant le 31 décembre 2011, mai
 <!-- /sommaire -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1279,7 +1232,6 @@ Ainsi, dans chaque contrat d’assurance multirisque habitation, multirisque ent
 Cependant, la dynamique de ces ressources ne saurait parvenir à répondre à des besoins ponctuels importants de trésorerie du FPRNM, notamment en matière de programmes d’ampleur d’expropriations et d’acquisitions amiables, comme cela a été prévu suite à la tempête Xynthia. C’est pourquoi, la mise en place d’un dispositif de prêts et avances, prévu à l’article L. 561-3 du code de l’environnement, est apparu indispensable.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2011 Prêts et avances au Fonds de prévention des risques naturels majeurs CRÉDITS DU PROGRAMME Programme n° 865 59 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1312,7 +1264,6 @@ Cependant, la dynamique de ces ressources ne saurait parvenir à répondre à de
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p060-t236 pages=60 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1330,7 +1281,6 @@ Cependant, la dynamique de ces ressources ne saurait parvenir à répondre à de
 (*) y.c. FDC et ADP
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2011 Prêts et avances au Fonds de prévention des risques naturels majeurs CRÉDITS DU PROGRAMME Programme n° 865 61 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1345,7 +1295,6 @@ Cependant, la dynamique de ces ressources ne saurait parvenir à répondre à de
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1359,7 +1308,6 @@ Cependant, la dynamique de ces ressources ne saurait parvenir à répondre à de
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2011 Prêts et avances au Fonds de prévention des risques naturels majeurs RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 865 63 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1372,7 +1320,6 @@ Le programme comporte une action unique.
 ACTION n° 01 : Prêts et avances au Fonds de prévention des risques naturels majeurs
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1393,7 +1340,6 @@ ACTION n° 01 : Prêts et avances au Fonds de prévention des risques naturels m
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2011 Prêts et avances au Fonds de prévention des risques naturels majeurs JUSTIFICATION AU PREMIER EURO Programme n° 865 65 -->
 
 <!-- tableau id=p065-t170 pages=65 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1429,14 +1375,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prêts et avances au Fonds de prévention des risques naturels majeurs Programme n° 865 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Au 31 décembre 2011, le solde des engagements non couverts par des crédits de paiement s’élève à 35 M€.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2011 Prêts et avances au Fonds de prévention des risques naturels majeurs JUSTIFICATION AU PREMIER EURO Programme n° 865 67 -->
 
 ### JUSTIFICATION PAR ACTION
 

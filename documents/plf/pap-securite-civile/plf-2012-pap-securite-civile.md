@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -81,7 +80,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2012 Mission Sécurité civile 7 -->
 
 ### MISSION
 
@@ -92,7 +90,6 @@ Présentation de la programmation pluriannuelle 8
 Récapitulation des crédits 12
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurité civile Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -111,7 +108,6 @@ La mission « Sécurité civile » est dédiée à la protection des populations
 - dans le cadre de la réforme des forces de sécurité outre-mer (FSOM), la création d'une base héliportée de la sécurité civile en Martinique et la reprise de la zone aéroportuaire militaire (ZAM) du Raizet en Guadeloupe pour y regrouper, sur une emprise réaménagée, la base hélicoptère et les démineurs de la sécurité civile. Le programme « Coordination des moyens de secours » concourt à la politique interministérielle de sécurité civile conformément à la loi du 13 août 2004 relative à la modernisation de la sécurité civile, qui dispose que « l’État est garant de la cohérence de la sécurité civile au plan national ; il en définit la doctrine et les moyens ». Ce programme est structuré en deux actions visant à la coordination des acteurs nationaux et locaux de sécurité civile susceptibles de contribuer à la mise en œuvre des moyens nécessaires à la préparation et à la gestion des crises. En ce qui concerne les programmes d’investissement, plusieurs grands projets seront poursuivis en 2012 tels que le développement de la formation en matière de gestion de crises nucléaires, notamment avec la montée en puissance du centre de formation commun civilo-militaire en matière NRBC-E, l’acquisition d’un deuxième véhicule d’identification et de prélèvement pour le risque biologique, l’équipement d’un premier département en système d’alerte et d’information de la population (SAIP), le renforcement du centre opérationnel de gestion interministérielle des crises en capacités d’analyse et de synthèse, ou encore la rénovation des liens de la direction de la sécurité civile avec les services départementaux d’incendie et de secours. Par ailleurs, la transposition dans la fonction publique territoriale de la réforme de la catégorie B a été engagée en partenariat avec les élus locaux et les organisations représentatives de la profession. Elle permettra, s'agissant des sapeurs-pompiers professionnels, de fournir un point d'appui à une refonte de l'ensemble de la filière, dont l'objectif sera notamment de valoriser les parcours professionnels dynamiques. En outre, une réforme des emplois supérieurs est envisagée afin de mettre en cohérence le statut des officiers supérieurs de sapeurs-pompiers avec les besoins d'un management moderne des emplois de direction. Enfin, la direction de la sécurité civile devient, à compter du 7 septembre 2011, la direction générale de la sécurité civile et de la gestion des crises (DGSCGC). Cette réorganisation permet de mettre un terme au découplage de l’organisation actuelle qui fait dépendre la planification et l’intervention opérationnelle de deux directions, la direction de la prospective et de la planification de la sécurité nationale d’une part, la direction de la sécurité civile d’autre part.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Sécurité civile 9 -->
 
 Ainsi, la réorganisation de la direction de la sécurité civile en direction générale prévoit notamment :
 
@@ -151,7 +147,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 Dans le cadre de la première phase de la révision générale des politiques publiques (RGPP), l’optimisation de la maintenance et la rationalisation des bases hélicoptères de la direction de la sécurité civile et de la direction générale de la gendarmerie nationale se poursuit par l’exécution du marché de travaux d’extension du centre de maintenance de Nîmes lancé en 2011. Par ailleurs, conformément à la deuxième phase de la RGPP, une nouvelle répartition territoriale des centres de déminage sera lancée dès 2012.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurité civile Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -190,7 +185,6 @@ L’indicateur 2.2 permet de suivre la progression de l’arrivée des SDIS sur 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Sécurité civile 11 -->
 
 ### OBJECTIF : Obtenir une capacité opérationnelle maximale des moyens nationaux
 
@@ -228,7 +222,6 @@ L’indicateur 2.2 permet de suivre la progression de l’arrivée des SDIS sur 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurité civile Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -250,7 +243,6 @@ L’indicateur 2.2 permet de suivre la progression de l’arrivée des SDIS sur 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2012 RÉCAPITULATION DES CRÉDITS Mission Sécurité civile 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -284,7 +276,6 @@ L’indicateur 2.2 permet de suivre la progression de l’arrivée des SDIS sur 
 # PROGRAMME 161
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 Intervention des services opérationnels Programme n° 161 15 -->
 
 ### PROGRAMME 161
 
@@ -304,7 +295,6 @@ L’indicateur 2.2 permet de suivre la progression de l’arrivée des SDIS sur 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Intervention des services opérationnels Programme n° 161 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -325,7 +315,6 @@ Les moyens nationaux de la sécurité civile ont vocation à intervenir en métr
 Cette carte doit conduire progressivement à une nouvelle répartition territoriale des centres de déminage adaptée aux besoins d’aujourd’hui, au-delà des champs de bataille des première et seconde guerres mondiales. Il s’agit de conduire une distribution optimale des ressources sur le territoire, afin de permettre au service de répondre à trois missions qu’il s’agit de concilier : la destruction des engins des derniers conflits, la protection des voyages officiels et la protection des populations face à la menace nucléaire, radiologique, biologique, chimique et explosive (NRBCE), en application du Livre blanc de la défense nationale. 2012 sera également l’année de la mise en fonctionnement de l’unité mobile de démantèlement des munitions chimiques à Suippes (Marne), qui permettra de traiter les munitions toxiques stockées (coût global : 5,8 M€).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2012 PROJET ANNUEL DE PERFORMANCES Programme n° 161 Intervention des services opérationnels 17 -->
 
 ### Le développement des partenariats
 
@@ -351,7 +340,6 @@ Les partenariats doivent permettre d’accroître les relations avec l’ensembl
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Intervention des services opérationnels Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -388,7 +376,6 @@ Les partenariats doivent permettre d’accroître les relations avec l’ensembl
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Intervention des services opérationnels 19 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -419,7 +406,6 @@ Les partenariats doivent permettre d’accroître les relations avec l’ensembl
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Intervention des services opérationnels Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -440,7 +426,6 @@ Les partenariats doivent permettre d’accroître les relations avec l’ensembl
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Intervention des services opérationnels 21 -->
 
 ### DÉPENSES FISCALES1
 
@@ -465,7 +450,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Intervention des services opérationnels Programme n° 161 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -495,7 +479,6 @@ Action n° 04 (16,38 %)
 Action n° 05 (6,79 %)
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 161 Intervention des services opérationnels 23 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -512,7 +495,6 @@ ACTION n° 04 : Neutralisation des engins explosifs
 ACTION n° 05 : Pilotage de la politique de sécurité civile
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Intervention des services opérationnels Programme n° 161 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -533,7 +515,6 @@ Investies à titre permanent des missions de sécurité civile, les trois unité
 - après la catastrophe, des modules spécifiques contribuent aux phases de consolidation et de stabilisation de la situation. Les formations militaires de la sécurité civile (ForMiSC) participent ainsi à la résilience de la Nation à l’échelle humaine, écologique et économique (tempête Xynthia).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 161 Intervention des services opérationnels 25 -->
 
 ### ACTION n° 03 Secours à personne par hélicoptère en milieux difficiles
 
@@ -566,7 +547,6 @@ Cette action regroupe l’ensemble des personnels non opérationnels de la direc
 - l’administration et la logistique de l’ensemble des services de la DGSCGC. Il s’agit de préparer et exécuter le budget de la mission « Sécurité civile », d’assurer le soutien logistique, immobilier et informatique des moyens nationaux ainsi que du centre Interministériel des crises et d’assurer le suivi des personnels affectés à la DGSCGC. Il s’agit également de l’élaboration et de la supervision des programmes de coopération bilatérale et multilatérale ainsi que des missions d’inspection des SDIS.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Intervention des services opérationnels Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -608,7 +588,6 @@ L’objectif est atteint lorsque la valeur de l’indicateur se situe dans les i
 - 5%à 10% pour la flotte « Beech ».
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Intervention des services opérationnels 27 -->
 
 ### OBJECTIF n° 2 : Obtenir un potentiel d’activités et d’engagement opérationnels maximal des Unités d’Instruction et d’Intervention de la Sécurité Civile (UIISC)
 
@@ -657,7 +636,6 @@ L’effectif en astreinte représente la somme des hommes-jours en astreinte.
 Le recensement s’effectue par les trois unités opérationnelles : UIISC n°1 de Nogent le Rotrou, UIISC n°5 de Corte et UIISC n°7 de Brignoles.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Intervention des services opérationnels Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Mode de calcul :
 
@@ -702,7 +680,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Intervention des services opérationnels 29 -->
 
 Précisions méthodologiques
 
@@ -743,7 +720,6 @@ stock initial détenu - stock initial détenu (recensement de la masse de muniti
 - variation de stock (ajustement comptable de fin d’année). L’objectif de l’indicateur montre la volonté du service à remplir sa mission de collecte tout en réduisant les stocks afin de garantir la sécurité des populations et du personnel du service de déminage. La destruction est cependant aussi fonction de la disponibilité des sites de destruction du ministère de la défense.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Intervention des services opérationnels Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### OBJECTIF n° 5 : Faire évoluer la cartographie des centres en fonction de la capacité opérationnelle du service du déminage pour faire face à la menace terroriste
 
@@ -791,7 +767,6 @@ Nombre total d’interventions des équipes non prépostionnées
 L’objectif n° 6 permet, avec l’indicateur « Capacité opérationnelle des moyens nationaux », d’illustrer l’essence même de l’existence de ces moyens. L’indicateur composite est construit à partir de la moyenne de quatre sous-indicateurs mesurant respectivement les capacités opérationnelles des différents acteurs de la sécurité civile : flottes d’avions, flotte d’hélicoptères, unités d’instructions et d’intervention de la sécurité civile et service du déminage.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Intervention des services opérationnels 31 -->
 
 ### INDICATEUR 6.1 : Capacité opérationnelle des moyens nationaux
 
@@ -838,7 +813,6 @@ Spécifiques : note de 1 à 5 permettant de mesurer un critère spécifique à c
 - taux de sécurisation de l’infrastructure des centres de déminage.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -874,7 +848,6 @@ Précisions méthodologiques Le programme « Intervention des services opératio
 -1 439 militaires représentant 48,80  % des dépenses de personnel ; - 414 personnels techniques (22,66 % des dépenses de personnel) ; - 133 personnels administratifs (4,87 % des dépenses de personnel) ; - 119 ouvriers d'État (3,67 % des dépenses de personnel) ; - 359 fonctionnaires actifs de la police nationale (20 % des dépenses de personnel), dont 100 personnels appartenant aux corps des hauts fonctionnaires, corps de conception et de direction et corps de commandement, et 259 personnels relevant du corps d’encadrement et d’application.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 33 -->
 
 <!-- tableau id=p033-t113 pages=33 -->
 | Catégorie | AE = CP |
@@ -915,7 +888,6 @@ Au total, le schéma d’emploi de la mission s’établit à - 23 ETP à périm
 - + 8 ETPT en provenance du programme 216 « Conduite et pilotage des politiques de l’intérieur » dans le cadre de la création de la direction générale de la sécurité civile et de la gestion des crises. Parmi les personnels administratifs et techniques, on recense 351 agents de catégorie A (53 %), 127 de catégorie B (19 %) et 188 de catégorie C (28 %) dont 119 ouvriers d’État. Parmi les militaires, on recense 132 officiers (9 %), 304 sous-officiers (21 %) et 1 003 militaires du rang (70 %). Parmi les personnels de la police nationale, on recense 100 hauts fonctionnaires des corps de conception et de direction et de commandement de la police nationale (28 %) et 259 agents du corps d’encadrement et d’application (72 %). Les hypothèses d’entrées et de sorties détaillées ci-dessous s’entendent hors transferts.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 HYPOTHÈSES DE SORTIES 276 sorties (agents quittant le programme) sont prévues en 2012, qui se décomposent de la manière suivante :
 
@@ -965,7 +937,6 @@ Sont comptabilisés dans la rubrique « Autres » les personnels des services d�
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 35 -->
 
 Le programme « Intervention des services opérationnels » comprend 2 464 ETPT, répartis entre actions comme indiqué dans le tableau ci-dessus. Au sein de chaque action, la répartition par catégorie d’emplois est la suivante :
 
@@ -1011,7 +982,6 @@ Le programme « Intervention des services opérationnels » comprend 2 464 ETPT,
 La ligne « Autres » comprend notamment les transferts de crédits en provenance d’autres programmes et détaillés ci-dessus (1,2 M€) ainsi que l’indemnisation de jours CET (0,2 M€).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p036-t135 pages=36 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1052,7 +1022,6 @@ Un montant de 0,14 M€ est prévu au titre de l’indemnité dite de garantie i
 Le GVT positif (ou effet de carrière) est estimé à 1,99 % en 2012, ce qui représente une progression de la masse salariale, hors CAS pensions, de 1,1 M€. Le GVT positif correspond au différentiel de la masse indiciaire des effectifs présents sur deux années consécutives. Le GVT négatif (ou effet de noria) est estimé à 1,4 M€. Le GVT solde est donc estimé à - 0,3 M€.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 37 -->
 
 <!-- tableau id=p037-t135 pages=37 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1091,7 +1060,6 @@ Une enveloppe de 0,51 M€ hors CAS est prévue pour les personnels affectés su
 Le montant de la contribution employeur au compte d'affectation spéciale des pensions est de 11,8 M€ au titre des personnels civils (taux de 68,92 %) et de 32,34 M€ au titre des personnels militaires (taux de 121,55 %).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 La contribution versée au titre de la subvention d’équilibre au fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) est positionnée pour l’ensemble du ministère sur le programme 216 « Conduite et pilotage des politiques de l’intérieur ».
 
@@ -1133,7 +1101,6 @@ Le programme « Intervention des services opérationnels » regroupe les dépens
 - les acquisitions et travaux immobiliers nécessaires aux services opérationnels. Les dépenses des unités d'instruction et d'intervention de la sécurité civile (UIISC) ayant été regroupées sur une même action (action 02 « Interventions spécialisées des moyens nationaux terrestres »), elles ne présentent plus de caractère transversal et sont détaillées dans la partie consacrée à l’action 02.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 39 -->
 
 Les travaux immobiliers et les taxes aéronautiques, qui concernent respectivement quatre et deux des cinq actions du programme, sont présentés ci-dessous.
 
@@ -1175,7 +1142,6 @@ Par ailleurs, il acquitte des taxes d'atterrissage et de parking chaque fois qu�
 Le coût de ces taxes aéronautiques est estimé à 0,23 M€, dont 0,16 M€ sur l’action 1 et 0,07 M€ sur l’action 3.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p040-t173 pages=40 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1211,7 +1177,6 @@ Le coût de ces taxes aéronautiques est estimé à 0,23 M€, dont 0,16 M€ su
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 41 -->
 
 <!-- tableau id=p041-t140 pages=41 -->
 - **Titre** : Les CP demandés sur les AE antérieures à 2012 se répartissent de la manière suivante :
@@ -1245,7 +1210,6 @@ Plus de la moitié des AE non consommées du programme 161 au 31 décembre 2012 
 Le reste des AE non soldées correspond à des opérations d’investissement pluriannuelles.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1285,7 +1249,6 @@ Le prix de la tonne de produit retardant (aérien et terrestre confondus) fixé 
 Le ministère de l’intérieur recourt chaque année, pour la saison feux, au renforcement de ses moyens de lutte contre les feux de forêts en Corse, traditionnellement par la location d’un hélicoptère bombardier d’eau (HBE). Depuis la saison feux 2009, la DGSCGC répond régulièrement à un appel à proposition émis par la Commission européenne visant à permettre la location d’un module aérien de lutte contre les feux de forêts et destiné à réaliser des interventions sur l’ensemble des pays membres de l’UE. Ce projet pilote a pour objet la mise en place d’une réserve tactique grâce à la location de deux avions bombardiers d’eau (ABE) et permet à la DGSCGC de compléter son dispositif de lutte contre les feux de forêts en Corse.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 43 -->
 
 Cofinancé par la Commission européenne, le montant total de la location pour les trois mois de la saison feux est de 4 M€ environ. Il comprend la mise à disposition d’un équipage et d’une équipe de maintenance pour 240 heures de vol minimum entre le 1er juin et le 30 septembre.
 
@@ -1327,7 +1290,6 @@ Sont rattachés à cette action 1439 ETPT de militaires en poste dans les unité
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Les crédits de fonctionnement de l'action 2 couvrent le fonctionnement courant et l'habillement des unités d'instruction et d'intervention de la sécurité civile (UIISC) ainsi que les loyers budgétaires pour un montant total de 7,68 M€.
 
@@ -1366,7 +1328,6 @@ Ces dépenses concernent notamment l'acquisition de deux poids lourds (0,23 M€
 Les 0,06 M€ inscrits financeront la poursuite du renouvellement des matériels des ordinaires des UIISC et leur remise aux normes. Matériels spécialisés pour le secours à personne (0,84 M€ en AE=CP) 0,5 M€ seront consacrés au renouvellement des matériels de santé et 0,2 M€ permettront la modernisation et le rachat de matériels de sauvetage-déblaiement mis en œuvre pour le sauvetage des personnes à la suite d’une catastrophe naturelle (inondation, tremblement de terre, etc.). 0,1 M€ financeront la mise aux normes de l’outillage des ateliers et 0,04 M€ seront destinés au moyen de traitement de l’eau.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 45 -->
 
 ### Matériels spécifiques feux de forêts (0,15 M€ en AE = CP)
 
@@ -1402,7 +1363,6 @@ Hors taxes aéronautiques (0,07 M€), présentées dans la partie relative aux 
 Les dépenses de fonctionnement courant s’élèvent, pour 2012, à 3,37 M€. Ce montant représente une valorisation du coût par agent à 10 987 € sur la base des 307 ETPT, dont 120 pilotes, du groupement d’hélicoptères de Nîmes et des 22 bases d’hélicoptères, y compris 9 sapeurs-pompiers mis à disposition par la brigade de sapeurs-pompiers de Paris. Si l’on rapporte le coût de fonctionnement au nombre d’heures de vol prévues en 2012 (18 200), le coût à l’heure de vol est de 185 €.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### Maintenance des hélicoptères (24,16 M€ en AE et en CP)
 
@@ -1434,7 +1394,6 @@ Outre le renouvellement du parc de véhicules du groupement et des bases d’hé
 Sont compris dans cette action les personnels des vingt centres et six antennes de déminage, soit 312 ETPT. Ces effectifs se composent de 13 personnels techniques, 2 ouvriers d’État, 75 personnels relevant de la catégorie des hauts fonctionnaires, corps de conception et de direction et corps de commandement de la police nationale, 221 personnels du corps d’encadrement et d’application de la police nationale et 1 personnel administratif.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 47 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1471,7 +1430,6 @@ Le programme de renouvellement et de modernisation des équipements (matériels 
 - 0,1 M€ couvrent les dépenses annuelles en consommables nécessaires à la destruction des obus (explosifs, exploseurs, détonateurs...) et les tenues jetables d'interventions.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### Parc de véhicules (0,62 M€ en AE et en CP)
 
@@ -1501,7 +1459,6 @@ Cette action comprend 291 personnels civils, dont 130 personnels administratifs,
 - 6 agents relèvent de l'inspection et de la mission des relations internationales.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2012 Intervention des services opérationnels ANALYSE DES COÛTS Programme n° 161 49 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1572,7 +1529,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 ENTRETIEN DES BATIMENTS DE L’ETAT
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Intervention des services opérationnels Programme n° 161 ANALYSE DES COÛTS PLF 2012 -->
 
 <!-- tableau id=p050-t171 pages=50 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1616,7 +1572,6 @@ b) quatre déversements « externes » provenant du programme 216 « Conduite et
 - des crédits inscrits à l’action 5 « Affaires financières et immobilières », répartis au prorata du nombre d’ETPT par action ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2012 Intervention des services opérationnels ANALYSE DES COÛTS Programme n° 161 51 -->
 
 c) six déversements « externes » provenant de l’action 3 « Soutien à la politique de sécurité civile » du programme
 
@@ -1649,7 +1604,6 @@ Le montant total des crédits du programme « Intervention des services opérati
 # PROGRAMME 128
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2012 Coordination des moyens de secours Programme n° 128 53 -->
 
 ### PROGRAMME 128
 
@@ -1669,7 +1623,6 @@ Le montant total des crédits du programme « Intervention des services opérati
 <!-- /sommaire -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination des moyens de secours Programme n° 128 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1692,7 +1645,6 @@ Dans l’architecture interministérielle de la sécurité civile, la préparati
 - en troisième lieu, le nouveau système d’alerte et d’information de la population (SAIP) qui commencera à prendre le relais du réseau national d’alerte en 2012. L’originalité de ce système multi-réseaux consistera à alerter la population, toujours par des sirènes, mais aussi à coupler ces dernières avec des messages sur téléphones portables et ayant vocation à être retransmis sur tous les systèmes d’information du public (panneaux à message variables, etc.). Un premier « pilote SAIP » de ce système devrait équiper un premier département en 2012. Le SAIP sera centré sur les risques à cinétique rapide (industriels, inondations, etc.). Par ailleurs, la veille sur les causes d’accident de la vie courante est toujours présente et la direction générale de la sécurité civile et de la gestion des crises (DGSCGC) multipliera les actions en la matière : recherche des causes et circonstances d’incendie, études statistiques sur les causes d’accidents de la vie courante, etc.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2012 PROJET ANNUEL DE PERFORMANCES Programme n° 128 Coordination des moyens de secours 55 -->
 
 - 2. le maintien d’une forte capacité d’engagement sur des crises polymorphes doublé du renforcement des capacités de gestion des informations Au cœur des systèmes permettant d’adresser une alerte généralisée ou localisée, en mesure de capter des sources d’information de plus en plus nombreuses (drones, satellites, centres opérationnels d’alerte, etc.), le centre opérationnel de gestion interministérielle des crises (COGIC) devra renforcer ses capacités d’analyse et de synthèse : traitement de l’information en relation avec des bases de données (associée avec des fonctions d’infogérance), portail collaboratif avec les centres opérationnels de zone. Ces nouvelles capacités permettront de mieux gérer les opérations de secours, en disposant d’un meilleur retour d’expérience des événements passés. Ceci sera utile dans l’engagement des moyens nationaux et des colonnes de renfort, notamment dans le cadre de l’optimisation des moyens de lutte contre les feux de forêt. Les opérations de secours peuvent intervenir aussi à l’étranger et de fait, le ministère pourra encore engager avec réactivité des moyens conséquents pour secourir et soutenir des populations sinistrées en 2012, comme en 2011 (Libye, Japon) et en 2010 (Haïti). Plus qu’une politique de solidarité ou de rayonnement international, ces opérations sont aussi riches d’enseignement. Au Japon, elles ont permis d’appréhender en vraie grandeur la gestion des risques nucléaires, et de valider les choix de planification et d’entraînement réalisés en France. En particulier, elles ont justifié plusieurs concepts à l’œuvre dans la préparation d’une crise nucléaire en France : la gestion du post-accidentel, la définition systématique de mesures de restriction alimentaire dès le premier jour, l’usage de moyens aéroportés pour délimiter rapidement les zones contaminées, l’emploi de robots et de drones dans les endroits inaccessibles à l’homme. Enfin, l’opération au Japon a permis de mesurer l’utilité de la première phase de modernisation du COGIC : visualisation des masses d’air contaminé, géolocalisation en temps réel du détachement d’appui, etc.
 
@@ -1701,7 +1653,6 @@ Dans l’architecture interministérielle de la sécurité civile, la préparati
 L’emploi opérationnel ne saurait épuiser les nécessités de la formation des acteurs aux crises, qui est une part essentielle du programme budgétaire. La DGSCGC participera encore en 2012 à la formation des responsables publics à la gestion des crises. Cette formation est assurée au ministère de l’intérieur et dans plusieurs instituts publics ou associatifs : Institut des hautes études de défense nationale, Institut national des hautes études de la sécurité et de la justice, Haut comité français de défense civile, etc. En matière de gestion de crises nucléaires, les crédits dédiés enregistrent une progression, notamment pour simuler la pression médiatique. Parallèlement, 2012 verra la montée en puissance du centre de formation commun civilo-militaire en matière NRBC-E. Enfin, la compétence des décideurs ne serait rien sans l’acquis d’une population avertie. Les actions de sensibilisation et d’éducation aux risques des écoliers et collégiens se poursuivront en partenariat avec le ministère de l’éducation nationale. De même, les actions de sensibilisation aux risques de la vie courante, à l’origine de 19 000 morts chaque année, feront l’objet de campagnes spécifiques. Par ailleurs, les liens entre la DGSCGC et les services départementaux d’incendie et de secours (SDIS) feront l’objet d’une rénovation. En effet, un allègement des normes et le développement d’axes de travail permettront de concourir à une meilleure efficience des SDIS. C’est le sens de la consultation obligatoire de la conférence nationale des services d’incendie et de secours (CNSIS) avant toute nouvelle norme applicable aux SDIS. Par ailleurs, les politiques mises en œuvre pour renforcer la pérennisation du volontariat des sapeurs-pompiers, pour réformer les emplois supérieurs de directions et pour rationaliser la formation et les matériels, contribuent à améliorer cette efficience. Enfin, les indicateurs nationaux de performance des services d’incendie et de secours permettent la mise en œuvre d’une véritable évaluation de la performance des SDIS.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination des moyens de secours Programme n° 128 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 <!-- tableau id=p056-t189 pages=56 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -1717,7 +1668,6 @@ L’emploi opérationnel ne saurait épuiser les nécessités de la formation de
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 128 Coordination des moyens de secours 57 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1746,7 +1696,6 @@ L’emploi opérationnel ne saurait épuiser les nécessités de la formation de
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination des moyens de secours Programme n° 128 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1773,7 +1722,6 @@ L’emploi opérationnel ne saurait épuiser les nécessités de la formation de
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 128 Coordination des moyens de secours 59 -->
 
 <!-- tableau id=p059-t237 pages=59 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1797,7 +1745,6 @@ L’emploi opérationnel ne saurait épuiser les nécessités de la formation de
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination des moyens de secours Programme n° 128 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### DÉPENSES FISCALES3
 
@@ -1822,7 +1769,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 128 Coordination des moyens de secours 61 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1846,7 +1792,6 @@ Action n° 02 (85,35 %)
 Action n° 03 (9,17 %)
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination des moyens de secours Programme n° 128 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1859,7 +1804,6 @@ ACTION n° 02 : Coordination des acteurs de la sécurité civile
 ACTION n° 03 : Soutien à la politique de sécurité civile
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 128 Coordination des moyens de secours 63 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -1898,7 +1842,6 @@ La coordination des acteurs de la sécurité civile comporte :
 - la participation de l’État aux dépenses des services d’incendie de la ville de Paris (BSPP). Pour le financement de l’École nationale supérieure des officiers de sapeurs-pompiers, le ministère apporte sa participation aux côtés du centre national de la fonction publique territoriale (CNFPT) et des SDIS.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination des moyens de secours Programme n° 128 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### ACTION n° 03 Soutien à la politique de sécurité civile
 
@@ -1907,7 +1850,6 @@ La coordination des acteurs de la sécurité civile comporte :
 L’action de soutien de la politique de sécurité civile regroupe les crédits de fonctionnement courant des services centraux et des établissements de soutien opérationnel et logistique (ESOL). Elle comprend l’ensemble des crédits liés aux fonctions d’état-major et de gestion de la direction générale de la sécurité civile et de la gestion des crises (DGSCGC), notamment les mises à disposition de sapeurs-pompiers par la brigade de sapeurs-pompiers de Paris (BSPP) et les services départementaux d’incendie et de secours (SDIS).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 128 Coordination des moyens de secours 65 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1939,7 +1881,6 @@ Les résultats du calcul donnent l’indice des colonnes mobilisées en fonction
 [^3]: 3 jours = 6 colonnes – jours), en distinguant pour chaque opération les conditions de mobilisation des colonnes (mobilisation pour un feu en cours – colonnes curatives ou mobilisation a priori en fonction du danger annoncé – colonnes prévisionnelles), figurera au numérateur de l’indice. - le danger météorologique de l’été apprécié en fonction du cumul des secteurs classés durant l’été en risques très sévères.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination des moyens de secours Programme n° 128 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Compte tenu de l’importance du paramètre « anticipation » dans le cadre de la doctrine appliquée en matière de lutte contre les feux de forêts, le ratio colonnes prévisionnelles/risques très sévère (TS), sauf saison d’intensité faible, doit être supérieur au ratio des colonnes curatives/risques TS. En effet, l’absence de constitution de colonne prévisionnelle en cas de danger élevé, qui témoigne d’une mauvaise appréciation de la situation, peut conduire à une forte mobilisation de moyens curatifs pour faire face aux développements opérationnels résultant de la sous-évaluation de la situation. Les problèmes recensés à l’occasion de la campagne feux de forêts de 2003 avaient conduit à réformer le dispositif de mobilisation des colonnes, ce qui justifie un suivi particulier de cette action. Par ailleurs, un ratio colonnes de renfort prévisionnelles/risques TS trop élevé peut indiquer qu’un effort de rationalisation doit être engagé afin de mieux tenir compte du niveau réel des risques avant de mobiliser des colonnes prévisionnelles puis pour assurer leur désengagement.
 
@@ -2001,7 +1942,6 @@ Vaucluse, - pour le Languedoc – Roussillon : l’Aude, le Gard, l’Hérault, 
 Cet indicateur permet de vérifier l’efficacité des actions entreprises dans le cadre de la prévention opérationnelle et de l’anticipation afin d’appliquer la stratégie d’attaque des feux naissants (guet aérien armé, quadrillage préventif du terrain …).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 128 Coordination des moyens de secours 67 -->
 
 ### OBJECTIF n° 2 : Harmoniser les moyens des services départementaux d’incendie et de secours
 
@@ -2041,7 +1981,6 @@ Dénominateur : nombre d’heures totales en FI et FAE.
 L’indicateur relatif à l’ENSOSP a été redéfini, pour faire suite à un audit du Comité interministériel d’audit des programmes, qui a rendu ses conclusions en juin 2010. Il s’agit désormais de suivre, d’une part, la concentration de l’institution sur ses missions premières que sont les formations initiales et d’adaptation à l’emploi, et d’autre part, de suivre la part de la formation FI et FAE dédiée au volontariat.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination des moyens de secours Programme n° 128 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### INDICATEUR 2.2 : Taux d’adhésion des SDIS à l’infrastructure complémentaire Acropol - Antares
 
@@ -2066,7 +2005,6 @@ Mode de calcul : Numérateur : nombre de sapeurs-pompiers exploitant l’infrast
 Dénominateur : nombre total de sapeurs-pompiers (SDIS, BSPP, BMPM, Moyens nationaux) soit 250 000 (dont 200 0000 volontaires).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 69 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2100,7 +2038,6 @@ Ces marchés ont été notifiés par le ministère de l’intérieur à la fin d
 En 2012, 9,98 M€ en AE et en CP sont inscrits au titre du coût de fonctionnement de l’INPT et 2,63 M€ de CP au titre du financement du marché de crédit bail. 9,53 M€ en CP sont consacrés au paiement du marché industriel classique.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Par ailleurs, l’année 2012 verra la poursuite de la migration de la brigade des sapeurs-pompiers de Paris (BSPP) vers l’infrastructure nationale partagée de télécommunications ANTARES. Cette migration, entamée fin 2009 pour une durée de trois ans, permettra le remplacement du réseau radio analogique utilisé actuellement par la BSPP. Elle facilitera également l’interopérabilité de cette unité, chargée de couvrir Paris et la petite couronne, avec les services départementaux d’incendie et de secours de la grande couronne. 1,07 M€ en CP sont inscrits en 2012 pour cette opération. Projet de modernisation de l’alerte aux populations (9,85 M€ en CP en investissement).
 
@@ -2127,7 +2064,6 @@ Le système d’alerte et d’information des populations a vocation à couvrir 
 - confirmer ou infirmer l’occurrence éventuelle d’un tsunami dans les vingt minutes suivantes.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 71 -->
 
 La gouvernance du projet est assurée par le ministre de l’intérieur et le ministre chargé de l’écologie dans le cadre d’un comité de pilotage. Le CEA assure la coordination technique du projet, de sa création à son exploitation. En 2012, 7,95 M€ en CP sont inscrits afin de poursuivre la réalisation du SAIP et débuter son déploiement. 1,9 M€ en CP sont destinés à la création du CRATANEM. COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -2142,7 +2078,6 @@ Le programme « Coordination des moyens de secours » regroupe les dépenses de 
 - activité de l'état-major et des services centraux. Aucune de ces dépenses ne présente un caractère transversal. Elles seront donc traitées dans chacune des trois actions du programme.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p072-t173 pages=72 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2178,7 +2113,6 @@ Le programme « Coordination des moyens de secours » regroupe les dépenses de 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 73 -->
 
 <!-- tableau id=p073-t144 pages=73 -->
 - **Titre** : Les CP demandés sur les AE antérieures à 2012 se répartissent de la manière suivante :
@@ -2209,7 +2143,6 @@ Le programme « Coordination des moyens de secours » regroupe les dépenses de 
 La prévision du solde des engagements non couverts par des CP au 31 décembre 2012 (case 8) repose sur une prévision de consommation d’AE 2011 inférieure aux crédits de la LFI 2011 et des reports (case 1). L’essentiel des engagements non couverts au 31 décembre 2012 concerne d’une part le déploiement d’ANTARES, dont l’échéancier des paiements court jusqu’en 2016, et d’autre part le projet SAIP pour lesquels les paiements sont prévus au-delà de 2013.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2251,7 +2184,6 @@ Le programme d'études et d'exercices liés à la préparation et gestion des cr
 En 2012, 0,08 M€ sont dédiés au renouvellement et à l’acquisition de petits matériels pour la réserve nationale (tentes, couvertures, matériels de déblaiement, bâches, etc.). Soutien logistique (0,27 M€ en AE = CP) 0,27 M€ sont inscrits en AE et en CP pour couvrir des dépenses de soutien logistique aux services qui interviennent dans le cadre de cette action. Ces crédits comprennent notamment 0,19 M€ destinés aux dépenses de téléphonie opérationnelle. Le solde, soit 0,08 M€, correspond aux crédits de logistique opérationnelle du COGIC (notamment les traductions, la cartographie et les crédits d’alimentation des personnels mobilisés en temps de crise).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 75 -->
 
 <!-- tableau id=p075-t154 pages=75 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2268,7 +2200,6 @@ Les crédits de titre 5 de l'action 1 relative à la préparation et à la gesti
 La réserve nationale est constituée de matériels destinés au secours et à la protection des populations. Il s'agit de matériels livrables à tout instant en tous points du territoire. Les trois établissements de soutien opérationnel et logistique disposent à cette fin de 17 000 m3 de capacité de stockage. Les crédits 2012 sont destinés à l’acquisition de différents matériels de soutien de l’homme ainsi qu’à la poursuite du programme d’amélioration des capacités de traitement d’eau entamé l’an dernier.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p076-t154 pages=76 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2305,7 +2236,6 @@ L’État participe par la voie de transferts à diverses actions de prévention
 - un concours aux départements dotés d’unités de forestiers-sapeurs. Ces unités (24 agents chacune) sont constituées par des départements méditerranéens pour participer à l’aménagement des massifs forestiers (réalisation de voies d’accès, de zones pare-feu, de réserves d’eau, etc.) et au dispositif de surveillance et de première intervention en période estivale en application de conventions conclues entre les préfets et les présidents de conseils généraux. Les départements de l’Ardèche, des Bouches-du-Rhône, de Haute-Corse, de Corse-du-Sud, de l’Hérault – qui ont constitué au total une vingtaine d’unités – bénéficient de ce concours (0,27 M€) ;
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 77 -->
 
 - une subvention au SDIS des Bouches-du-Rhône pour son soutien à l’état-major de la zone Sud. Cette subvention (0,13 M€) rembourse les vacations des sapeurs-pompiers volontaires que le SDIS met à disposition de l’état-major de zone pour effectuer les permanences opérationnelles ;
 
@@ -2335,7 +2265,6 @@ L’État participe par la voie de transferts à diverses actions de prévention
 Les crédits de fonctionnement de l'action 2 relative à la coordination des acteurs de la sécurité civile représentent, pour 2012, 10,12 M€ en AE et 12,75 M€ en CP. Outre le projet ANTARES présenté dans la partie relative aux grands projets (9,98 M€ en AE et CP au titre du coût de fonctionnement et 2,63 M€ en CP pour le marché de crédit-bail), ces crédits couvrent une dotation de 0,13 M€ en AE et en CP destinée au financement de la logistique des concours de sapeurs-pompiers professionnels (frais de convocation et de réservations de salles, notamment).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p078-t150 pages=78 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2378,7 +2307,6 @@ Enfin, l’article 131 de la loi n° 2002-276 du 27 février 2002 accorde une ma
 Les prévisions estimatives de dépenses pour 2012 comprennent les pensions (1,75 %), les allocations (27,40 %), les rentes (66,25 %), les capitaux-décès (1,60 %), les cotisations de sécurité sociale (0,25 %), les frais de gestion (2,60 %) et les autres charges (0,15 %).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 79 -->
 
 ### Fonds d’aide à l’investissement zonal des SDIS (18,36 M€ en AE = CP)
 
@@ -2409,7 +2337,6 @@ Des subventions sont versées notamment à l’œuvre des pupilles des sapeurs-p
 Le montant des crédits inscrits en dotation en fonds propres, soit 5,17 M€ en AE et en CP, est destiné à l’École nationale supérieure des officiers de sapeurs-pompiers (ENSOSP), afin qu’elle puisse rembourser son emprunt immobilier (cf. supra).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p080-t147 pages=80 -->
 - **Titre** : ACTION n° 03 : Soutien à la politique de sécurité civile
@@ -2441,7 +2368,6 @@ La distorsion entre le coût de fonctionnement par agent affecté en administrat
 Les dépenses de soutien logistique, d’un montant de 2,83 M€ en AE et en CP, comprennent l’achat du carburant et le coût des péages de l’ensemble de la flotte de véhicules de la sécurité civile. Elles incluent aussi les coûts de maintenance du parc automobile des ESOL et de l’administration centrale, les dépenses informatiques (entretien de matériels, achat de logiciels, formation) de l’ensemble des services de la sécurité civile et la maintenance de matériels spécifiques réalisée par les ESOL à titre de prestation de service.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 81 -->
 
 ### Remboursement de mises à disposition (9,23 M€ en AE et en CP)
 
@@ -2488,7 +2414,6 @@ Les crédits d’investissement de l’action 3, relative au soutien à la polit
 0,02 M€ en AE et en CP seront versés sous forme de subventions traduisant la reconnaissance de la Nation envers les sapeurs-pompiers professionnels et volontaires (amicales de sapeurs-pompiers) et les services opérationnels de la DGSCGC (amicale des démineurs de France).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination des moyens de secours Programme n° 128 ANALYSE DES COÛTS PLF 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2567,7 +2492,6 @@ INTERVENTION DES SERVICES OPERATIONNELS
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2012 Coordination des moyens de secours ANALYSE DES COÛTS Programme n° 128 83 -->
 
 ### OBSERVATIONS
 

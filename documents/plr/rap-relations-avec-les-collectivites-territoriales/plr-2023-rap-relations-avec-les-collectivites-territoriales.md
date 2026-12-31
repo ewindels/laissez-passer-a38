@@ -120,7 +120,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Relations avec les collectivités territoriales
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -157,7 +156,6 @@ Source des données : préfectures
 Explications sur la construction de l’indicateur  : il s’agit du pourcentage que représente le volume des subventions accordées à des projets concourant à la transition écologique sur le volume total des engagements notifiés au titre de la dotation de soutien à l’investissement local (DSIL), de la dotation d’équilibre des territoires ruraux (DETR) et de la dotation de soutien à l’investissement des départements (DSID). L’indicateur a été calculé sur la base de 21 021 projets.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -181,7 +179,6 @@ En 2023, plus d’un euro sur trois accordé par l’État au titre de la DETR, 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -237,7 +234,6 @@ Cet indicateur vise à adopter une approche dépassant le simple constat des cho
 S’agissant des communes, on constate une stabilité de l’indicateur en 2023, en raison notamment du choix de cibler la majorité de la hausse de la péréquation communale (108 M€ sur 182 M€ de hausse de la dotation de solidarité rurale répartie en métropole) vers la fraction péréquation de la dotation de solidarité rurale (DSR). Outil de péréquation verticale aux critères d’éligibilité relativement larges, cette fraction de la DSR bénéficie en effet à la quasi-totalité des communes de moins de 10 000 habitants : plus de 33 000 d’entre elles y étaient éligibles en 2023. Ainsi, si cette répartition a permis de garantir une augmentation de la péréquation pour 90 % de communes en France en 2023, il s’est aussi traduit par une efficacité péréquatrice légèrement plus faible à l’échelle de chaque commune.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 S’agissant des indicateurs départementaux, une progression est constatée, en raison notamment, du choix du CFL, en 2023, de ne pas mettre en réserve les sommes prélevées au titre du fonds DMTO, qui a ainsi redistribué un montant supérieur en 2023 (1,9 Md€) par rapport à 2022 (1,7 Md€).
 
@@ -268,14 +264,12 @@ L’introduction d’un sous-indicateur relatif à la péréquation horizontale 
 S’agissant des volumes financiers consacrés à la péréquation horizontale, l’indicateur 2.3 correspond, au niveau communal, au rapport entre le montant du fonds de solidarité des communes de la région Île-de-France (FSRIF) et du fonds national de péréquation des ressources communales et intercommunales (FPIC) et celui de la somme des potentiels financiers agrégés. Cet indicateur tend à baisser depuis 2018 : le FPIC a en effet été stabilisé alors que le potentiel financier agrégé des collectivités continue de croître. Au niveau départemental, le volume relatif consacré à la péréquation horizontale correspond au rapport entre le montant versé au titre du fonds de péréquation des droits de mutation à titre onéreux (DMTO) et du FSDRIF et la somme des potentiels financiers des départements. La hausse de cet indicateur est expliquée par la hausse des attributions au titre du FNP DMTO.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 Au niveau régional, les modalités de la péréquation ont été revues à compter de 2022 : le FPRR a été remplacé par un nouveau fonds de solidarité dont le montant est assis sur la dynamique de la fiscalité régionale. Ce fonds, dirigé vers les régions dont les ressources issues de la réforme de la taxe professionnelle sont les plus faibles, complète la fraction de TVA attribuée à chaque région en compensation de la suppression de la CVAE et dont le montant intègre les montants attribués précédemment au titre du FPRR et du fonds national de garantie individuelle des ressources (FNGIR).
 
 Après un montant initial prélevé au titre de ce nouveau fonds en 2022, égal à 0,1 % de la fraction de TVA attribuée aux régions en 2021 (soit 9,7 M€), le montant du fonds augmente chaque année de 1,5 % de la dynamique de la fraction de TVA attribuée aux régions. En 2023, le montant du fonds a donc été de 23,8 M€.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -309,7 +303,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -343,7 +336,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -379,7 +371,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 119 : Concours financiers aux collectivités territoriales et à leurs groupements
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -410,7 +401,6 @@ La loi de fin de gestion pour 2023 a ouvert une enveloppe exceptionnelle, au sei
 La réserve de précaution a été mobilisée en fin de gestion pour porter la dotation titres sécurisés (DTS) à 100 M€ et pour financer le fonds « violences urbaines » créé en cours de gestion sur le programme 122 et destiné à soutenir les collectivités touchées par les dégradations survenues entre le 27 juin et le 5 juillet 2023.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 ##### Enfin, le périmètre du programme a connu plusieurs évolutions en 2023 :
 
@@ -437,7 +427,6 @@ La réserve de précaution a été mobilisée en fin de gestion pour porter la d
 ##### INDICATEUR 1.6 : Effet de levier de la DSID
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -468,7 +457,6 @@ Les indicateurs 1.1 à 1.6 ont été calculés sur la base des bilans annuels 20
 En 2023, l’indicateur se maintient à 89 %, soit un niveau au-delà de la cible de 85 %. Ces résultats traduisent la volonté des préfets de département d’accompagner de nombreux projets (en moyenne 185 projets par département), sans pour autant disséminer les crédits (seuls 5,7 % des projets ont un taux de subvention inférieur à 20 %), et en conservant un effet de levier conséquent (seuls 4,6 % des projets ont un taux de subvention qui dépasse les 50 %).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 #### INDICATEUR
 
@@ -515,7 +503,6 @@ Source des données : préfectures
 Explications sur la construction de l’indicateur : Les données de l’indicateur sont établies à partir d’une comptabilisation du montant annuel de l’investissement total des projets subventionnés au titre de la dotation de soutien à l’investissement local (DSIL), par l’ensemble des préfets de région, et du montant annuel total des subventions accordées par ceux-ci. Le premier chiffre est divisé par le second pour obtenir l’effet de levier annuel de la dotation. L’indicateur a été calculé à partir de l’ensemble des bilans des projets complétés par les préfectures de région et fiabilisés.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -558,7 +545,6 @@ Source des données : préfectures
 Explications sur la construction de l’indicateur : Les données de l’indicateur sont établies à partir d’une comptabilisation du montant annuel de l’investissement total des projets subventionnés au titre de la dotation d’équipement des territoires ruraux (DETR), par l’ensemble des préfets, et du montant annuel total des subventions accordées par ceux-ci. Le premier chiffre est divisé par le second pour obtenir l’effet de levier annuel de la dotation. L’indicateur a été calculé à partir de 94 bilans des projets complétés par les préfectures de département et fiabilisés.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 #### INDICATEUR
 
@@ -579,7 +565,6 @@ Source des données : préfectures
 Explications sur la construction de l’indicateur : Les données de l’indicateur sont établies à partir d’une comptabilisation du montant annuel de l’investissement total des projets subventionnés au titre de la dotation de soutien à l’investissements des départements (DSID), par l’ensemble des préfets, et du montant annuel total des subventions accordées par ceux-ci. Le premier chiffre est divisé par le second pour obtenir l’effet de levier annuel de la dotation. L’indicateur a été calculé à partir des bilans des projets complétés par l’intégralité des préfectures de région et fiabilisés.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -642,7 +627,6 @@ Explications sur la construction de l’indicateur : Les données de l’indicat
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -672,7 +656,6 @@ Explications sur la construction de l’indicateur : Les données de l’indicat
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p026-t177 pages=26 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -719,7 +702,6 @@ Explications sur la construction de l’indicateur : Les données de l’indicat
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -759,7 +741,6 @@ Explications sur la construction de l’indicateur : Les données de l’indicat
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -810,7 +791,6 @@ L’amendement n° II-3281, adopté en première lecture à l’Assemblée natio
 L’amendement n° II-2881, adopté en première lecture à l’Assemblée nationale, a opéré plusieurs ajustements sur les compensations financières versées aux collectivités au titre des dotations générales de décentralisation (DGD), pour un montant total de +259 177 € en AE=CP.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 L’amendement n° II-98 rect. bis, adopté en première lecture au Sénat, a apporté une nouvelle majoration de la dotation pour la protection de la biodiversité et la valorisation des aménités rurales, pour +7,3 M€ en AE=CP.
 
@@ -844,7 +824,6 @@ La réserve de précaution a été relevée en mai 2023. La DGD « SCHS » a por
 - 27,6 M€ ont été ouverts au titre de la part exceptionnelle de la dotation titres sécurisés, suite aux annonces de la Première ministre lors d’un déplacement dans la Nièvre le 21 avril 2023 concernant le renforcement du dispositif visant à délivrer les titres d’identités ; l’application des dispositions de l’article 11 de la LFFG a finalement conduit à engager 15 161 000 € au titre de la DTS exceptionnelle et à affecter le reliquat (12 504 040 €) aux dotations d’investissement pour compléter la programmation des préfets ayant identifié des projets prioritaires ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 - Une enveloppe de 364 658 € a été mise à disposition de la dotation de compensation de la taxe GEMAPI aux communes et EPCI à fiscalité propre, ces crédits correspondant à l’actualisation du droit à compensation calculé par la direction générale des finances publiques en cours de gestion ;
 
@@ -861,7 +840,6 @@ En CP, le schéma de fin de gestion a libéré partiellement la réserve de pré
 - Enfin, 61,6 M€ de CP ont été annulés sur le BOP 1 du programme 119, dont 38,2 M€ ont été transférés sur le programme 122 afin de financer le fonds violences urbaines et 23 M€ ont été annulés sans redéploiements.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 <!-- tableau id=p031-t171 pages=31 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -895,7 +873,6 @@ En CP, le schéma de fin de gestion a libéré partiellement la réserve de pré
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 Les engagements non couverts par des paiements à la fin de l’année 2022 s’élèvent à 5 773 M€. Les dispositifs concernés par les restes à payer au 31 décembre 2023 sont pour l’essentiel les dotations de soutien à l’investissement des collectivités territoriales, dont les AE peuvent génèrent des CP jusqu’à neuf années après l’engagement juridique initial :
 
@@ -924,7 +901,6 @@ Les engagements non couverts par des paiements à la fin de l’année 2022 s’
 En outre, l’intégralité des AE au titre du volet « écoles » du plan Marseille en grand ouvertes en LFI 2022 ont été engagées au 31 décembre 2023, tandis que 31,5 M€ de CP ont été consommés en 2022 et 2023. Le stock de restes à payer s’élève donc à 222,5 M€ au 31 décembre 2023. Il a vocation à diminuer au fur et à mesure de l’avancée des opérations de rénovation du bâti scolaire, qui doivent s’échelonner sur plusieurs années.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 ### Justification par action
 
@@ -958,7 +934,6 @@ En 2023, les crédits disponibles s’élevaient à 1 008 M€ en AE et 922 M€
 En AE, la LFI a ouvert 1 046 M€, sur lesquels 46 M€ ont été placés en réserve de précaution. Par ailleurs, 244 233 € ont été obtenus en report sur 2023. Les AE mises en réserve ont été dégelé, puis annulé à hauteur de 44,6 M€ par la loi de finances de fin de gestion pour 2023 afin de couvrir les besoins du fonds « violences urbaines » sur le programme 122. Seuls 1,61 M€ de crédits dégelés ont été mis à la disposition des préfets pour financer des projets prioritaires identifiés dans quelques départements. Un mouvement de fongibilité interne de 6,3 M€ a permis, en fin de gestion, d’utiliser des reliquats de crédits sur d’autres lignes (notamment DTS) pour financer quelques projets prioritaires. En CP, la LFI 2023 a ouvert 906,4 M€, dont 47,5 M€ ont été mis en réserve. En fin d’année, ces CP ont été intégralement dégelés puis annulés à hauteur de 32,2 M€ par la loi de fin de gestion pour 2023 pour couvrir les besoins du fonds « violences urbaines » créé sur le programme 122. Seuls 15,3 M€ ont été libérés et ont ainsi pu être mobilisés pour les dotations d’investissement. 47,8 M€ ont été fongibilisés depuis les autres lignes du programme, et notamment la DSIL exceptionnelle, afin de liquider leur stock de demandes de paiement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 Au 31 décembre 2023, 99,9 % des AE disponibles et 99,6 % des CP ont été consommés. L’exécution 2023 des CP de la DETR est en hausse de +39 M€ par rapport à 2022.
 
@@ -985,7 +960,6 @@ Quatre dotations font partie des « dotations particulières » (brique 837). Af
 - et ce malgré la suppression de la dotation « protection fonctionnelle », dont les crédits ont été transformés par la LFI 2023 en majoration de la dotation particulière relative aux conditions d’exercice des mandats locaux (DPEL), et sont donc sortis du périmètre du programme 119.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 Dans le détail, la répartition des ouvertures entre les différentes dotations en AE=CP du BOP n° 1 est la suivante :
 
@@ -1006,7 +980,6 @@ Dans le détail, la répartition des ouvertures entre les différentes dotations
 - 248 M€ en AE et 26,7 M€ en CP correspondant à la signature de la convention de gestion des crédits du plan écoles et au démarrage des travaux pour les opérations de rénovation du bâti scolaire figurant dans le premier marché subséquent.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p036-t167 pages=36 -->
 - **Titre** : ACTION 02 – Dotation générale de décentralisation des communes
@@ -1045,7 +1018,6 @@ L’action n° 2 regroupe les crédits de la DGD versée au bloc communal. Elle 
 Le gel de début d’année incluant le BOP n° 2 des DGD dans son périmètre, le concours « SCHS » a été gelé à hauteur de 6 M€ en AE. Le surgel intervenu en mai 2023, a également été porté par ce concours, faisant porter la réserve de précaution à 47,5 M€ en AE et 41,9 M€ en CP. Le dégel, intervenu après l’adoption de la loi de fin de gestion 2023 du 30 novembre 2023, a permis de verser 90,3 M€ en AE=CP. La préfecture de l’Aisne n’ayant pas pu verser la somme de 334 756 € à la commune de Saint-Quentin avant la date de fin de gestion budgétaire, ces crédits ont été demandés en report sur 2024. S’agissant des autres sous actions de l’action n° 2, la quasi-totalité des crédits ouverts en 2023 a été consommée au 31 décembre 2023. Seuls 86 728,46 € en AE et 411 148,46 € en CP du concours « documents d’urbanisme » n’ont pu être consommés et sont donc demandés en report sur 2024. Pour rappel, ce concours fait l’objet d’une répartition progressive avant d’être alloué au niveau déconcentré entre les collectivités justifiant d’une procédure de renouvellement de leurs documents d’urbanisme. Ces modalités de gestion impliquent une consommation de crédits concentrée sur le dernier trimestre, de telle sorte qu’en cas de difficultés locales, la mise en paiement voire l’engagement peuvent occasionnellement ne pas avoir été opérés avant la date de fin de gestion budgétaire. En 2023, 637 849 € en AE et 662 849 € en CP n’avaient pas pu être consommés pour ce même motif.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t161 pages=37 -->
 - **Titre** : ACTION 03 – Soutien aux projets des départements et des régions
@@ -1080,7 +1052,6 @@ La LFI 2023 a ouvert 211,9 M€ en AE et 153,3 M€ en CP. La hausse de +9,8 M�
 En AE, au 31 décembre 2023, 201,8 M€ d’AE ont été engagées, soit 100,11 % des crédits disponibles. En effet, comme pour les autres dotations d’investissement, la fongibilité interne depuis les autres lignes du programme (notamment le reliquat des mesures d’urgence de la DTS) a permis de compléter la programmation de quelques SGAR, pour un total de 223 823,39 €. Le rythme d’engagement de la DSID a été particulièrement soutenu dès le premier semestre, à la fois en raison de l’obligation nouvelle faite aux gestionnaires locaux de notifier au moins 80 % de leur enveloppe à la fin du premier semestre de l’année civile (article L. 3334-10 du CGCT), mais aussi du fait d’un important vivier de projets portés par les Conseils départementaux.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 En CP, 132,7 M€ ont été consommés au 31 décembre 2023, soit 99,7 % des crédits disponibles après fongibilité de 12,2 M€ au profit de la DSIL classique et la DSIL exceptionnelle. Cela représente une hausse de 29 M€ par rapport à l’exécution 2022, et un niveau de consommation proche de la prévision d’exécution (138,3 M€). Le reliquat (moins de 0,4 M€) concerne deux SGAR (Bourgogne-Franche-Comté et Martinique) dont les collectivités ont reporté une partie de leurs demandes de paiement sur 2024.
 
@@ -1114,7 +1085,6 @@ L’action n° 4 du programme 119 regroupe les crédits affectés en 2023 à la 
 En 2023, l’intégralité des crédits ouverts en AE=CP ont été consommés.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t167 pages=39 -->
 - **Titre** : ACTION 05 – Dotation générale de décentralisation des régions
@@ -1154,7 +1124,6 @@ La LFI 2023 a ainsi ouvert 1,4 Md € en AE=CP. La DGD « SCHS » n’étant pas
 Au 31 décembre 2023, la consommation des crédits de la DGD des régions a été quasi-intégrale en AE=CP. Seuls 4,8 M€ en CP correspondant à la dotation de compensation de la baisse des frais de gestion de la CVAE/CFE et 1,1 M€ en CP correspondant aux crédits « FEADER », délégués en toute fin de gestion en raison d’une mise à disposition tardive des crédits dans Chorus, n’ont pas pu être consommés à temps par les SGAR. Enfin, 9 578 € d’AE ont été fongibilisées en fin de gestion au profit de la DSIL.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p040-t167 pages=40 -->
 - **Titre** : ACTION 06 – Dotation générale de décentralisation concours particuliers
@@ -1198,7 +1167,6 @@ Si la dotation exceptionnelle de 97 M€ n’a pas été reconduite en 2023, 6 0
 49 798 € d’AE provenant de la DGD dédiée aux ports maritimes et restées sans emploi ont été transférées en fin de gestion au profit des dotations d’investissement (DPV, DSIL et DSIL exceptionnelle).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 Les quatre dotations de compensation du « pacte productif », créées en LFI 2021 et LFR (I) 2022, ont quant à elles été exécutées en intégralité, soit 28,9 M€ consommés en AE=CP.
 
@@ -1238,7 +1206,6 @@ L’action 8 « concours exceptionnel masques » été créée en 2020 afin d’
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 En 2020, 1 milliard d’euros en AE de DSIL ont, à titre exceptionnel, été ouverts en LFR III afin d’accompagner un effort de relance rapide et massif des projets des communes et de leurs groupements sur les exercices 2020-2021. Cette enveloppe a été ramenée à 950 M€ par le décret n° 2021-84 du 28 janvier 2021 portant transfert de crédits, qui a annulé 50 M€ d’AE et transféré ces crédits sur le programme 123 « Conditions de vie en outre-mer ». La totalité des AE a été engagée au 31 décembre 2021, nonobstant un dernier reliquat de 111 918,75 € obtenu en report sur 2022 et engagé cette année.
 
@@ -1247,7 +1214,6 @@ La LFI 2023 a ouvert 215,4 M€ de CP, dont 11,3 M€ ont été mis en réserve 
 L’écart entre le suivi DGCL et les données Chorus sur les AE est de 9,8 M€, et s’explique par les minorations d’engagements juridiques des exercices antérieurs opérées en cours de gestion 2023, qui résultent de l’abandon ou la diminution du coût final de certains projets.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1285,7 +1251,6 @@ L’écart entre le suivi DGCL et les données Chorus sur les AE est de 9,8 M€
 # PROGRAMME 122 : Concours spécifiques et administration
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1310,7 +1275,6 @@ Le programme 122 « Concours spécifiques et administration » est doté d’un 
 ##### INDICATEUR 1.1 : Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1341,12 +1305,10 @@ Depuis 2019, plusieurs mesures de simplification destinées à accélérer le ve
 En 2023, le délai moyen entre la date de l’évènement et la date de versement de la DSEC s’est établi à 14,87 mois, au-dessus de la cible de 6 mois fixée par le PAP. Six demandes de subvention ont été transmises et instruites par la DGCL, dont cinq concernaient des évènements ayant généré des dégâts compris entre 150 000 € et 1 M€ et une demande qui concernait un évènement ayant généré des dégâts compris entre 1 M€ et 6 M€, et qui a donc nécessité une instruction de second niveau réalisée par l’IGEDD. La dégradation de l’indicateur est principalement liée à deux évènements intervenus dans des départements peu familiers de la DSEC, et pour lesquels la constitution des dossiers a été longue (près de deux ans). Il convient toutefois de noter que les quatre autres dossiers ont pu être traités dans des délais plus courts (deux dossiers traités en moins de 18 mois et deux dossiers traités en moins de six mois).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 De nouvelles mesures sont à l’étude pour poursuivre la simplification et l’accélération de l’instruction des dossiers de DSEC. Il convient toutefois de souligner que les délais d’instruction n’empêchent pas le versement d’avances en amont de la décision d’attribution, lorsque la situation des collectivités concernées le justifie.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 ## Présentation des crédits
 
@@ -1393,7 +1355,6 @@ De nouvelles mesures sont à l’étude pour poursuivre la simplification et l�
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1432,7 +1393,6 @@ De nouvelles mesures sont à l’étude pour poursuivre la simplification et l�
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t152 pages=51 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1475,7 +1435,6 @@ De nouvelles mesures sont à l’étude pour poursuivre la simplification et l�
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p052-t136 pages=52 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -1522,7 +1481,6 @@ De nouvelles mesures sont à l’étude pour poursuivre la simplification et l�
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 ## Justification au premier euro
 
@@ -1561,7 +1519,6 @@ Au 31 décembre 2023, la consommation réelle d’AE s’est établie à 242,4 M
 - Le reliquat des aides aux communes en difficultés financière qui s’élève à 9,4 M€, compte-tenu notamment des arrêtés d’attribution de fin d’année qui n’ont pu être signés avant la fin de gestion.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 - Enfin, 172,3 M€ en AE et 146,2 M€ en CP qui ont été ouverts dans le cadre de la loi du 30 novembre 2023 de finances de fin de gestion sur le programme 122, dont seulement 59,4 M€ en AE et 41,3 M€ en CP ont pu être consommés en 2023. Les crédits ouverts correspondent respectivement :
 
@@ -1600,7 +1557,6 @@ Au titre de la gestion 2023, les crédits prévus en LFI sur le programme 122 on
 2) L’arrêté du 10 mars 2023 portant report de crédits de l’année 2022 sur l’année 2023 pour un montant total de 26 235 185 € en AE et 50 268 513 € en CP.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 Les crédits reportés se décomposent de la manière suivante :
 
@@ -1633,7 +1589,6 @@ Les crédits reportés se décomposent de la manière suivante :
 3) Le décret de transfert du 27 juin 2023 correspondant à un transfert de crédits entrant à hauteur de 7 440 000 € en AE et en CP, en provenance du programme 174 « Énergie, climat et après-mines », afin de soutenir les communes corses de Bastia et Ajaccio non interconnectées au réseau métropolitain continental, avec une prise en charge partielle par l’État des coûts associés à la conversion des usages des réseaux de gaz de pétrole liquéfié à l’électricité ou aux énergies renouvelables.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 4) L’arrêté du 5 juin 2023 portant ouverture de crédits d’attributions de produits à hauteur de 227 229 € en AE et en CP pour le fonctionnement du CFL, du CNEN et de l’OFGPL.
 
@@ -1667,7 +1622,6 @@ Ces crédits ont dans un premier temps fait l’objet d’un surgel en mai 2023,
 - Les dotations globales de compensation (DGC) de la Polynésie française et de la collectivité de Saint-Martin, afin de financer les montants dus aux collectivités territoriales bénéficiaires au titre des évolutions tendancielles au titre de l’année 2023, à hauteur de 80 304 € en AE et en CP. En outre, le dégel de la réserve de précaution de plusieurs autres dispositifs du programme (aides exceptionnelles aux communes en difficulté financières, aides aux communes pour la restructuration des sites de défense (FSCT), TDIL et les dispositifs de l’action n° 02 « Administration des relations avec les collectivités territoriales ») a été mobilisé pour abonder le fonds « violences urbaines », à hauteur de 0,5 M€ en AE et 0,7 M€ en CP.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 <!-- tableau id=p057-t166 pages=57 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1701,14 +1655,12 @@ Ces crédits ont dans un premier temps fait l’objet d’un surgel en mai 2023,
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 Les dispositifs comportant des restes à payer au 31 décembre 2023 sur le programme sont : la dotation « catastrophes naturelle » (DSEC), les reliquats des travaux divers d’intérêt local (TDIL - ancienne réserve parlementaire dont les engagements passés sont en cours d’extinction), le fonds de concours du FSUE, le fonds de reconstruction exceptionnel à la suite de la tempête Alex, le fonds « violences urbaines », les projets informatiques structurants de la DGCL assurés par la DNUM, le dispositif de carte des maires. Les restes à payer des TDIL sont établis par le bureau des cabinets du ministère de l’intérieur, qui gère l’extinction progressive du dispositif. Les restes à payer découlant des autres dispositifs sont suivis par la DGCL.
 
 Un important travail de fiabilisation des restes à payer de la DSEC a été réalisé en 2019 et poursuivi depuis. Un recensement exhaustif de l’ensemble des événements pour lesquels des engagements non couverts subsistent a été réalisé auprès des préfectures, qui a donné lieu à la réalisation d’un échéancier plus robuste.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 ### Justification par action
 
@@ -1744,7 +1696,6 @@ En CP, 391 738 655 € au total ont été ouverts dont :
 Par ailleurs, des mouvements de fongibilité ont été opérés de l’action 1 vers l’action 4 du programme, à hauteur 80 304 € en AE et en CP ainsi que de l’action 2 vers l’action 1 à hauteur de 34 647 € en AE et 39 108 € en CP et détaillés infra. La consommation effective des crédits s’est élevée à 88 996 701 € en AE, soit un écart de +10 408 145 € par rapport aux montants constatés dans Chorus. Cet écart correspond à la prise en compte des minorations d’AE au titre des exercices antérieurs qui viennent, dans Chorus, réduire artificiellement la consommation en AE de l’année. En CP, la consommation effective est égale à la consommation figurant dans Chorus.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t157 pages=60 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1778,7 +1729,6 @@ Un montant de 8 171 790 € correspondant à 45 subventions a fait l’objet d�
 - a donc permis de déployer le dispositif en gestion 2023 sur 6 communes de métropole : Ajaccio en Corse-du-Sud, Bastia, Furiani, San Martino di Lota et Ville-Di-Pietrabugno en Haute-Corse et Valdoie en Territoire-de-Belfort pour des montants respectifs de 4 425 215,08 €, 1 593 812 €, 86 344 €, 61 258 €, 76 346 € et 300 000 € ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 - sous réserve d’obtention des reports, elle sera déployée en gestion 2024 pour :
 
@@ -1827,7 +1777,6 @@ En 2023, les 71 576 797 € de crédits ouverts sur la ligne « dotation de soli
 45 810 169 € ont été délégués aux préfectures et 21 947 976 € ont été mandatés en faveur des bénéficiaires. L’écart s’explique par la priorisation des paiements sur la ligne FSUE, qui devaient intervenir avant la fin de l’année 2023.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 Le reliquat entre les crédits disponibles et les crédits consommés en AE et en CP a fait l’objet d’une demande de report sur l’exercice 2024 à hauteur de 4,8 M€ en AE et 49,6 M€ en CP, réparti comme suit :
 
@@ -1854,7 +1803,6 @@ Au 31 décembre, la consommation de CP s’élevait à 1 717 590 €. Une partie
 Au regard de la situation exceptionnelle à la suite du passage de la tempête Alex d’octobre 2020, un fonds de concours permettant de rattacher la contribution financière du FSUE sur le programme 122 a été créé en 2021 et abondé à hauteur de 59,325 M€ en AE et en CP. En application de l’article 15-III de la loi organique relative aux lois de finances d’août 2001, le reliquat non consommé fin 2022 avait été demandé en report de droit en 2023 à hauteur de 11,76 M€ en AE et 45,23 M€ en CP. Sur ces crédits disponibles, 11,76 M€ en AE et 36,74 M€ en CP ont été consommés en 2023. Le solde a été demandé en report de droit en 2024 afin de permettre à l’État français d’effectuer les diligences nécessaires sur un dossier de subvention litigieux et, le cas échéant, de verser le solde de la subvention courant 2024.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 ##### FONDS DE RECONSTRUCTION – TEMPETE ALEX
 
@@ -1883,7 +1831,6 @@ La seconde loi de finances rectificative pour 2022 votée en décembre 2022 est 
 La loi de finances de fin de gestion pour 2023, votée le 30 novembre 2023, a renouvelé ce dispositif en ouvrant de nouveau 8 M€ en AE et en CP. Pour les mêmes raisons que citées précédemment, ces crédits n’ont pas pu être engagés et consommés en 2023, avant la fin de gestion, et ont été intégralement demandés en report sur l’exercice 2024.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 ##### FONDS D’AIDE AU RELOGEMENT D’URGENCE (FARU)
 
@@ -1917,7 +1864,6 @@ Les crédits ont été consommés en 2023 à hauteur de 19,4 M€ en AE et 1,3 M
 Les crédits inscrits en LFI 2023 pour l’action n° 02 « administration des relations avec les collectivités territoriales » s’élevaient à 4 692 951 € en AE et 4 182 170 € en CP. En outre, bien que les montants initialement estimés dans le projet annuel de performance 2023 au titre des fonds de concours et des attributions de produits s’élevaient à hauteur de 76 936 € en AE et en CP, le montant versé au titre des fonds de concours et des attributions de produits en 2023 était de 227 229 € en AE et en CP.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 Les crédits de l’action n° 02 ont été exécutés en 2023 à hauteur de 5 791 591 € en AE et 3 070 426 € en CP. La différence entre les crédits initialement prévus en LFI, mis à disposition en cours de gestion et consommés en fin d’année s’explique notamment par les reports obtenus afin de financer des opérations qui n’avaient pas pu l’être en gestion 2022 et par des crédits non-exécutés en gestion 2023 mais qui ont font l’objet de demandes de report en 2024, en raison d’opérations n’ayant pu se réaliser en gestion 2023 mais qui le seront en 2024 ou d’une programmation plus importante que prévue en 2024 pour certains dispositifs. Les crédits dégelés en loi de finances de fin de gestion pour 2023 de cette action ont par ailleurs fait l’objet d’un mouvement de fongibilité pour financer le fonds « violences urbaines » émargeant sur l’action n° 01. En fin de gestion 2023, 234 827 € d’AE et 2 572 875 € de CP étaient ainsi disponibles pour l’action n° 2 du programme 122 et se décomposent comme suit :
 
@@ -1946,7 +1892,6 @@ Les crédits du BOP « Administration des relations avec les collectivités terr
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -1975,7 +1920,6 @@ Comme chaque année, un versement a été effectué au profit de la mission opé
 - 4 934 557 € en AE et 2 261 313 € en CP ont été exécutés afin d’assurer le financement des refontes des systèmes d’information existants et celui de nouveaux outils informatiques structurants et nécessaires à l’administration, à l’amélioration et à la simplification des relations avec les collectivités, en lien avec la direction de la transformation numérique (DTNUM) du ministère de l’intérieur.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 <!-- tableau id=p067-t167 pages=67 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Dotations Outre-Mer
@@ -2016,7 +1960,6 @@ La loi du 30 novembre 2023 de finances de fin de gestion pour 2023 a ouvert 60 M
 # ANNEXES
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de résultats des prélèvements sur recettes
 
@@ -2037,12 +1980,10 @@ Concernant la péréquation au niveau régional, la loi de finances pour 2022, d
 Enfin, au-delà de la péréquation verticale assurée par l’État via les différentes composantes de la DGF et par les collectivités territoriales entre elles (péréquation horizontale), la péréquation en faveur des départements a récemment été renforcée via le versement d’une fraction du produit de la taxe sur la valeur ajoutée (TVA), institué par la loi de finances pour 2020. Ce versement s’inscrit dans le cadre de la réforme de la fiscalité locale et a pour objectif d’assurer un soutien aux départements les plus fragiles. Il s’apparente ainsi à une compensation complémentaire du transfert de la taxe foncière sur les propriétés bâties aux communes par l’affectation aux départements d’une part supplémentaire de la TVA à compter de 2021. Cette fraction de TVA, d’un montant de 250 M€, est ainsi répartie entre les départements qui cumulent fragilité sociale et insuffisance de ressources, en fonction de critères de ressources et de charges. En ce sens, cette fraction de TVA peut s’apparenter à une forme de péréquation verticale, sans être formellement une dotation de l’État, mais une fraction d’imposition nationale, répartie aux collectivités dans une logique péréquatrice au sens de l’article 72-2 de la Constitution.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 La loi organique relative aux lois de finances ne prévoit pas l’obligation de fixer aux prélèvements sur recettes au profit des collectivités locales des objectifs et des indicateurs dans des conditions identiques à celles qui s’appliquent aux crédits budgétaires. Ils se voient néanmoins appliquer un dispositif de mesure de la performance adapté à leur spécificité, reflétant la manière dont ils sont mis en œuvre par l’administration centrale ou leur capacité à atteindre les objectifs généraux assignés par le législateur. Le dispositif de mesure de la performance de ces concours a d’ailleurs été enrichi à partir du projet annuel de performance pour 2021.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 ## Concours financiers de l'État aux collectivités territoriales
 
@@ -2086,7 +2027,6 @@ Le nombre de rectifications opérées en 2023 sur la DGF et les fonds de péréq
 S’agissant de la date de mise en ligne, celle de l’année 2023 est plus précoce que la date habituelle de diffusion des montants de la DGF. En cas de mise en ligne plus tardive des montants de DGF, les collectivités disposent d’un délai complémentaire pour l’adoption de leur budget.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 ##### OBJECTIF 2 : ASSURER LA PÉRÉQUATION DES RESSOURCES ENTRE COLLECTIVITÉS
 
@@ -2115,7 +2055,6 @@ Au sein de la DGF des départements, la péréquation verticale est assurée par
 Des dispositifs de péréquation horizontale, comme le fonds de péréquation des droits de mutation à titre onéreux des départements (réformé en 2020 et qui regroupe l’ancien fonds DMTO, le fonds de solidarité des départements et le fonds de soutien interdépartemental, pour un montant total en 2023 de 1,91 Md€) et le fonds de solidarité des départements de la région d’Île-de-France (pour un montant de 60 M€) sont destinés à répartir les ressources de manière plus équitable.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 ##### La péréquation entre les régions
 
@@ -2152,7 +2091,6 @@ Mode de calcul :
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 Précisions méthodologiques
 
@@ -2193,7 +2131,6 @@ L’introduction d’un sous-indicateur relatif à la péréquation horizontale 
 L’indicateur 2.1 relatif à la péréquation verticale traduit l’effort spécifique fourni en faveur de la redistribution pour chaque niveau de collectivités. Les dotations de péréquation étant les plus efficaces pour réduire les inégalités, l’augmentation de leur poids relatif se traduit par un renforcement structurel de la portée péréquatrice de la DGF.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 Par exemple, le sous-indicateur correspondant au poids de la péréquation verticale dans la DGF du bloc communal traduit l’effort spécifique fourni en faveur de la redistribution au niveau des communes et intercommunalités. Ces dotations se révèlent particulièrement efficaces en termes d’intensité péréquatrice : un euro de dotations péréquatrices réduit trois fois plus les inégalités qu’un euro de dotation forfaitaire. La capacité correctrice de cette dernière décroît au fil des années en raison de l’intégration de certaines compensations fiscales (et notamment de la compensation de la suppression de la part salaires de la taxe professionnelle). Il s’agit donc de mesurer, par le biais de ce sous-indicateur, le renforcement structurel, au sein de l’ensemble de la dotation globale de fonctionnement (DGF), des leviers les plus efficaces pour répondre à l’objectif constitutionnel de développement de la péréquation.
 
@@ -2210,7 +2147,6 @@ Au niveau départemental, le volume relatif consacré à la péréquation horizo
 Au niveau régional, les modalités de la péréquation ont été revues à compter de 2022 : le FPRR a été remplacé par un nouveau fonds de solidarité dont le montant est assis sur la dynamique de la fiscalité régionale. Ce fonds, dirigé vers les régions dont les ressources issues de la réforme de la taxe professionnelle sont les plus faibles, complète la fraction de TVA attribuée à chaque région en compensation de la suppression de la CVAE et dont le montant intègre les montants attribués précédemment au titre du FPRR et du fonds national de garantie individuelle des ressources (FNGIR).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 Après un montant initial prélevé au titre de ce nouveau fonds en 2022, égal à 0,1 % de la fraction de TVA attribuée aux régions en 2021 (soit 9,7 M€), le montant du fonds augmente chaque année de 1,5 % de la dynamique de la fraction de TVA attribuée aux régions. En 2023, le montant du fonds a donc été de 23,8 M€.
 

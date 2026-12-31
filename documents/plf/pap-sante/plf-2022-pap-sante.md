@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -125,7 +124,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## SANTÉ
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Santé Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -148,7 +146,6 @@ La stratégie nationale de santé devra aussi être adaptée afin d’intégrer 
 Le programme 204 « Prévention, sécurité sanitaire et offre de soins » vise à améliorer l’État de santé général de la population dans un souci de réduction des inégalités sociales et territoriales de santé, avec la mise en place de plans et de programmes de santé pilotés au niveau national par la direction générale de la santé (DGS) et la direction générale de l’offre de soins (DGOS).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Mission Santé 9 -->
 
 La sécurité sanitaire est également un champ important du programme afin de garantir la protection de la population face à des évènements sanitaires graves, menaçant la santé de la population, comme ce fut le cas avec l’arrivée de la Covid-19 en 2020.
 
@@ -171,7 +168,6 @@ Les dispositifs relevant de la mission « Santé » seront maintenus en 2022. Un
 Par ailleurs, la mission santé continuera vraisemblablement d’être mobilisée, au moins jusqu’au premier semestre 2022, par la gestion de la crise sanitaire et de ses impacts.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Santé Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### S’agissant de la prévention, de la sécurité sanitaire et de l’offre de soins (P204)
 
@@ -198,7 +194,6 @@ Par ailleurs, des mesures exceptionnelles ont été prises dans le cadre de la c
 L’année 2022 sera consacrée, sous réserve des conditions sanitaires, à la pleine mise en œuvre et au suivi des mesures de renforcement des contrôles décidées fin 2019.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Mission Santé 11 -->
 
 <!-- tableau id=p011-t150 pages=11 -->
 - **Titre** : TAXES AFFECTÉES PLAFONNÉES
@@ -242,7 +237,6 @@ L’EVSI correspond au nombre moyen d’années vécues sans incapacité dans le
 Cet indicateur est basé sur des données auto-déclarées et est donc, dans une certaine mesure, affecté par la perception subjective des répondants, ainsi que par leur origine sociale et culturelle. L’enquête EU-SILC/SRCV ne couvre pas les personnes placées dans des institutions, par exemple, les personnes résidant dans des établissements de soins de santé et de services sociaux qui sont plus susceptibles d’être limitées dans leur activité que les personnes vivant dans des ménages privés. Il est donc probable que, dans une certaine mesure, cette source de données sous-estime le pourcentage de la population limitée dans ses activités.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Santé Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### Indicateur 1.2 : Espérance de vie en bonne santé
 
@@ -282,7 +276,6 @@ Cet indicateur est basé sur des données auto-déclarées et est donc, dans une
 Selon l’INSEE, en 2020, 658 000 personnes sont décédées en France, soit 7,3 % de plus qu’en 2019. La pandémie de Covid-19 a particulièrement affecté les décès au printemps et en fin d’année. L’espérance de vie à la naissance s’établit à 85,2 ans pour les femmes et à 79,2 ans pour les hommes. Elle diminue nettement par rapport à 2019 (–0,4 an pour les femmes et –0,5 an pour les hommes). La baisse est bien plus forte qu’en 2015, année marquée par une forte grippe hivernale (–0,3 an et –0,2 an). On peut donc anticiper un recul quasi-équivalent en termes d’espérance de vie en bonne santé à la naissance.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Santé 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -314,7 +307,6 @@ Selon l’INSEE, en 2020, 658 000 personnes sont décédées en France, soit 7
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Santé Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -337,7 +329,6 @@ Selon l’INSEE, en 2020, 658 000 personnes sont décédées en France, soit 7
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Santé 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -369,7 +360,6 @@ Selon l’INSEE, en 2020, 658 000 personnes sont décédées en France, soit 7
 ### MINISTRE CONCERNÉ : OLIVIER VERAN, MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -402,7 +392,6 @@ Le prochain PNSP 2020 reporté en raison de l’impact de la gestion de la Covid
 La SNS, comme les plans et programmes nationaux, donnent lieu à un suivi annuel ainsi qu’à des évaluations pluriannuelles permettant d’apprécier les résultats sanitaires obtenus et leur impact sanitaire et socio-économique au regard des ressources mobilisées ; ces suivis ont vocation à identifier les enseignements nécessaires à l’adaptation des politiques publiques. Les résultats du suivi annuel et des évaluations sont soumis pour avis à la Conférence nationale de santé et au Haut Conseil de santé publique, avant d’être rendus publics. Ces travaux ont désormais vocation à être impulsés dès 2022.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Prévention sécurité sanitaire et offre de soins PRÉSENTATION STRATÉGIQUE Programme n° 204 19 -->
 
 Ces priorités recouvrent largement les axes principaux du programme 204 demeurés à ce stade identiques :
 
@@ -433,7 +422,6 @@ Celle-ci a en effet démontré la nécessité de disposer d’outils efficaces e
 Dans un contexte de menaces plurielles, le travail de définition des doctrines sanitaires de préparation et d’intervention adaptées aux différentes menaces (par arme de guerre, nucléaires, radiologiques, biologiques, chimiques (NRBC), épidémiques, etc.) sera activé et renforcé, en lien avec les travaux interministériels. Cet axe sera accompagné par la mise en place de moyens adaptés, tant en termes de ressources humaines que budgétaires, et par le renforcement du dispositif de formation à l’attention de l’ensemble des acteurs de crise sanitaire.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 2022 doit conduire à travailler sur les enseignements tirés de la mise en œuvre et du pilotage de SI spécifiques élaborés depuis 22 mois pour la gestion de crise, tant sur les aspects logistiques, que sanitaires, ou opérationnels pour le suivi de l'épidémie. Leur pérennisation potentielle doit être réfléchie en termes de gestion et de maintien en conditions opérationnelles, au regard des besoins en veille et sécurité sanitaire. Pour ce faire, une cartographie prospective de moyen et long terme, intégrant certains de ces SI dans le cadre de la stratégie numérique en santé devra être réalisée.
 
@@ -452,7 +440,6 @@ Ces évolutions devront s’appuyer sur l’expertise développée par l’admin
 Une attention particulière sera également prêtée aux Outre-mer, notamment en matière d’amélioration de la performance de l’offre de soins, en conséquence également des évènements de l’été 2021, afin que les outils de modernisation de l’offre soient adaptés et mis en œuvre au bénéfice des besoins des populations ultra-marines.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Prévention sécurité sanitaire et offre de soins PRÉSENTATION STRATÉGIQUE Programme n° 204 21 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -471,7 +458,6 @@ Une attention particulière sera également prêtée aux Outre-mer, notamment en
 ### INDICATEUR 2.2 Pourcentage de signalements traités en 1h
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prévention sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -512,7 +498,6 @@ Cette couverture est estimée chaque saison par l'ANSP-Santé publique France à
 L’indicateur est constitué par le rapport entre le nombre de personnes âgées de 65 ans ou plus pour lesquelles il y a eu délivrance d’un vaccin antigrippal pendant la campagne annuelle de vaccination sur le nombre d’assurés sociaux ou d’ayant droits âgés de 65 ans ou plus  (données individuelles DCIR, 98 % des assurés sociaux).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention sécurité sanitaire et offre de soins Programme n° 204 23 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -551,7 +536,6 @@ Le taux de participation est le rapport entre le nombre de personnes de 50 à 74
 Le changement du test utilisé dans le dépistage organisé en 2015 pour un test plus simple d’utilisation pour les personnes devait contribuer à une hausse du taux de participation au programme national de dépistage organisé du cancer colo rectal. Cette augmentation attendue n’est pas encore effective. Un arrêté en date du 19 mars 2018 autorise des modalités supplémentaires de remise des tests de dépistage dans l’objectif de favoriser la participation de la population au programme, notamment des envois en seconde relance pour lesquels un financement complémentaire a été apporté en 2019. A côté des médecins généralistes, les gynécologues les hépato-gastroentérologues et les centres d’examen de santé de l’assurance maladie peuvent maintenant remettre le kit de dépistage du cancer colorectal aux femmes et hommes âgés de 50 à 74 ans, invités à se faire dépister.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prévention sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -594,7 +578,6 @@ Pour 2020, la réalisation de l’enquête a été faite en 2 étapes en raison 
 Les données sont anonymisées et conservées par Santé publique France.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention sécurité sanitaire et offre de soins Programme n° 204 25 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -627,7 +610,6 @@ Dans la continuité du PNLT actuel, s'achevant en 2022, un travail de réflexion
 L’impact sur la santé humaine des dégradations de l’environnement fait partie intégrante de la santé publique. L’eau du milieu naturel étant la matrice de l’environnement susceptible de recevoir toutes les pollutions, la qualité de l’eau potable est la première préoccupation des Français en matière d’environnement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prévention sécurité sanitaire et offre de soins Programme n° 204 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Le déploiement de la politique de sécurité sanitaire vise à réduire au maximum la vulnérabilité de la population face à des événements sanitaires graves menaçant la santé collective. Dans cette perspective, la direction générale de la santé assure le recueil, l’analyse et l’enregistrement des signalements d’événements nationaux et internationaux susceptibles d’appeler en urgence l’intervention du ministère chargé de la santé et constitue le point focal national pour les alertes internationales.
 
@@ -668,7 +650,6 @@ La poursuite de l’amélioration (diminution) de l'indicateur constitue un obje
 Les leviers d’action permettant d’obtenir cette amélioration reposent principalement sur la sensibilisation et la mobilisation des collectivités et des distributeurs d’eau par les agences régionales de santé. Cette mobilisation doit se traduire par une meilleure gestion des installations, notamment une meilleure gestion préventive de l’étape de désinfection dans les unités de production d’eau potable, par la mise en œuvre de mesures de prévention (plan de gestion de la sécurité sanitaire de l’eau par exemple pour les responsables de la production/distribution d’eau potable) et de mesures de gestion de type renforcement du contrôle de la qualité de l’eau et injonction en cas de non-conformités.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prévention sécurité sanitaire et offre de soins Programme n° 204 27 -->
 
 ### INDICATEUR 2.2 – Pourcentage de signalements traités en 1h
 
@@ -705,7 +686,6 @@ La prévision actualisée pour cet indicateur est établie pour l’année 2021 
 Ce maintien de la cible respecte le cadre de la politique de qualité mise en œuvre au sein du CORRUSS et prend en compte l’analyse de l’impact des situations sanitaires exceptionnelles sur le fonctionnement du bureau En effet, lorsque le centre de crise sanitaire du CORRUSS est activé, le calcul de l’indicateur doit être écarté. Cette cible garantit la poursuite de la démarche de sécurisation des processus de réception et d’analyse des signalements. Le CORRUSS poursuit par ailleurs la démarche d’évaluation de l’efficacité des actions d’amélioration mises en œuvre reposant sur des indicateurs et un contrôle interne.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -744,7 +724,6 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention sécurité sanitaire et offre de soins Programme n° 204 29 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -779,7 +758,6 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p030-t226 pages=30 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -800,7 +778,6 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prévention sécurité sanitaire et offre de soins Programme n° 204 31 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -832,10 +809,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -870,7 +845,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -897,7 +871,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -938,7 +911,6 @@ Enfin, l’action 11 supporte l’ensemble des frais liés aux actions juridique
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Actions de pilotage, de soutien et de partenariats pour relayer la politique de santé publique (4,07 M€ en AE et 6,07 M€ CP)
 
@@ -971,7 +943,6 @@ Organisme consultatif placé auprès du ministre chargé de la santé, la Confé
 Les territoires ultramarins présentent des difficultés spécifiques liées à leur éloignement ou leur isolement, et dont l’ampleur est très souvent majorée par les conditions de vie, la précarité et les difficultés d’accès aux soins auxquelles est soumise une part importante de la population. L’effort de rattrapage engagé à leur bénéfice doit être poursuivi et amplifié afin de fournir un niveau de santé et de prise en charge comparable à ceux dont bénéficient les métropolitains.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 37 -->
 
 En complément de l’ensemble des financements dont bénéficient également les outre-mer sur chacune des thématiques de prévention, des crédits seront ainsi alloués pour des actions de prévention et de promotion de la santé portées par le volet outre-mer de la stratégie nationale de santé et par le Plan national de santé publique «  Priorité Prévention ». Elles concerneront principalement l’amélioration des dispositifs d’observation et de connaissance de l’État de santé des populations ultramarines, ainsi que des déterminants comportementaux ou socio-environnementaux, notamment en matière de lutte contre le surpoids et l'obésité.
 
@@ -992,7 +963,6 @@ A noter également, au plan international, le financement pluriannuel apporté �
 L’information et la communication constituent des leviers de la mise en œuvre des politiques de santé publique, notamment en termes de prévention et de promotion de la santé et de sécurité sanitaire. Les crédits consacrés aux actions d’information et de communication en santé publique permettront notamment de poursuivre la mise en œuvre des actions portées par le Plan national de santé publique « Priorité prévention » dans le cadre de la stratégie nationale de santé et des actions du Plan national santé environnement 4 dont l’axe 1 est dédié à l’information des citoyens et des professionnels. Il s’agit également de poursuivre l’information du public et des professionnels sur la lutte contre l’antibiorésistance, de poursuivre également les actions en faveur de la promotion de la vaccination, de la promotion de l’activité physique et de renforcer l’information des patients et des professionnels sur les médicaments et dispositifs médicaux. Pour ce faire, des publications (guides, plaquettes, affiches, etc.), des campagnes d’information ou des évènements pourront être mis en œuvre.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Dans le cadre des situations sanitaires exceptionnelles (alerte climatique, épidémie/pandémie, alerte alimentaire, etc.), les crédits permettent de mettre en œuvre en urgence des supports d’information et de communication adaptés à la situation pour informer et protéger la population.
 
@@ -1017,7 +987,6 @@ Ces crédits mis en œuvre en administration centrale permettent de financer :
 Le Haut Conseil de la santé publique (HCSP) peut être consulté par les ministres intéressés et par les présidents des commissions compétentes du Parlement sur toute question relative à la prévention, à la sécurité sanitaire ou à la performance du système de santé. Le HCSP contribue notamment à l‘élaboration, au suivi annuel et à l’évaluation pluriannuelle de la Stratégie nationale de santé (SNS). Il apporte, en lien avec les agences sanitaires, une expertise à la gestion des risques sanitaires ainsi qu’à la conception et à l’évaluation des politiques et stratégies de prévention et de sécurité sanitaire.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 39 -->
 
 Au titre de l’activité Covid-19, depuis janvier 2020 le HCSP a déjà rendu aux autorités compétentes 135  avis ainsi que 42 lettres complétant ou précisant certains points desdits avis (données arrêtées au 10 août 2021).
 
@@ -1056,7 +1025,6 @@ Les autres projets de refontes ou d’évolutions majeures en 2022, assurés par
 - à 0,2 M€ pour des actions relatives aux analyses de risques pour une dizaine de systèmes d’information de santé dans la perspective du prolongement d’homologations et de nouvelles homologations (0,2 M€).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Enfin, 5,15 M€ seront spécifiquement alloués en 2022 aux priorités suivantes :
 
@@ -1085,7 +1053,6 @@ En outre, l'État verse une dotation à l'office national d'indemnisation des ac
 - l'indemnisation, pour le compte de l’État ou en substitution d’autres responsables (exploitants et professionnels de santé) des victimes du valproate de sodium et de ses dérivés (Dépakine, 35,24 M€). Les frais de fonctionnement de ce dispositif d’indemnisation et de celui relatif à l’indemnisation des victimes du benfluorex (Médiator), adossés à l’ONIAM, sont également pris en charge par cette dotation.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 41 -->
 
 ### ACTION 0,6 %
 
@@ -1125,7 +1092,6 @@ Des crédits sont mobilisés également pour soutenir l’établissement public 
 Enfin, ils contribueront au financement d’une étude nationale sur l’État de santé des jeunes pris en charge par la protection judiciaire de la jeunesse.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Santé de la mère et de l’enfant (0,17 M€ en AE et CP)
 
@@ -1150,7 +1116,6 @@ Un effort important sera poursuivi notamment pour sensibiliser, mobiliser, infor
 Des crédits sont prévus pour soutenir des associations nationales œuvrant à l’information du public et des professionnels pour favoriser le repérage des situations de violence, améliorer la prise en charge et le suivi des cas et organiser la prévention.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 43 -->
 
 ### ACTION 24,2 %
 
@@ -1189,7 +1154,6 @@ Les orientations des différents plans mis en œuvre dans ce cadre (stratégie n
 En France, plus d’1,1 million de personnes sont atteintes de la maladie d’Alzheimer ou d’une maladie apparentée selon les dernières estimations de l’Agence nationale de santé publique (données 2016), et il existe plus de 2 millions d’aidants, soit un total de plus de 3 millions de personnes concernées. L’évolution démographique dans les années prochaines va de plus entraîner une augmentation du nombre des malades. Plus de 200 000 personnes souffrent de la maladie de Parkinson et plus de 115 000 de sclérose en plaques. Ces maladies causent pour les malades et leur entourage des bouleversements majeurs et la crise de la Covid-19 les a fragilisés particulièrement. C’est pourquoi, à la suite du plan « Maladies neurodégénératives » 2014-2019, le ministère des Solidarités et de la Santé a fait le choix de lancer une feuille de route maladies neurodégénératives pour répondre aux problèmes qui restent non résolus. Cette feuille de route sera élaborée en deux temps, une première version de transition couvrant la période 2021-2022 et une version enrichie la complétera sur 2023-2024. Les orientations de cette feuille de route s’inscrivent dans la SNS et la stratégie nationale de recherche, ainsi que dans un contexte européen et mondial.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Dans ce cadre, des crédits permettront la poursuite des mesures de prévention et d’accompagnement issues de cette feuille de route 2021-2022. Il s’agira aussi de soutenir les associations de personnes atteintes de maladies neurodégénératives et de professionnels pour la contribution aux actions du plan destinées à améliorer le repérage et la prise en charge des personnes concernées, dont le développement de l’éducation thérapeutique, ainsi que l’accompagnement de leurs proches.
 
@@ -1220,7 +1184,6 @@ La présentation détaillée de l'INCa figure dans la partie « Opérateurs » d
 Des crédits seront destinés au soutien des mesures de prévention et d’accompagnement issues du plan «  Priorité prévention », du plan national de mobilisation contre les addictions 2018-2022 et du programme national de lutte contre le tabac 2018-2022 (PNLT).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 45 -->
 
 - Tabac
 
@@ -1251,7 +1214,6 @@ La mise en œuvre de cette politique s’inscrit dans le cadre du programme nati
 Dans ce contexte, des crédits permettront de soutenir des associations du champ des addictions (tabac, alcool, autres pratiques à risque), dont la mobilisation a été renforcée par ces documents stratégiques. Ces associations œuvreront dans le champ de la prévention des usages nocifs, principalement auprès des jeunes, de la prise en charge, ainsi que dans la réduction des risques.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Des crédits permettront également de financer l’appui à la mise sur le marché des trousses de prévention pour usagers de drogues conformément au décret du 7 juin 1996 instituant une aide de l’État à la mise sur le marché de matériels destinés à la prévention de la contamination par les virus du sida et des hépatites. Une évolution du contenu de ces trousses est prévue pour 2022, afin de répondre à l’évolution des pratiques et ainsi mieux réduire les risques infectieux associés aux consommations par voie injectable.
 
@@ -1282,7 +1244,6 @@ Des crédits seront consacrés au soutien :
 Des crédits seront également consacrés au soutien de projets concernant l’accompagnement à l’autonomie en santé des personnes atteintes de maladies chroniques et de leurs proches.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 47 -->
 
 Santé sexuelle (prévention des IST-VIH, IVG-contraception), hépatites virales et la tuberculose (4,84 M€ en AE et CP)
 
@@ -1303,7 +1264,6 @@ Les données de prévalence des hépatites B en population générale en 2016 (e
 L’arrivée de nouveaux outils de prévention, de dépistage et la possibilité de guérir de l’hépatite C grâce à de nouveaux traitements plus efficaces ont conduit le ministère chargé de la santé à l’élaboration d’une stratégie d’élimination de l’hépatite C d’ici 2025 et l’inscrire dans le plan « Priorité prévention ». Il s’agit de renforcer la prévention par des actions innovantes « d’aller-vers » pour toucher les publics prioritaires et éloignés du système de santé ; le renforcement du dépistage de proximité par l’utilisation du test rapide d’orientation diagnostique (TROD), dans une approche utilement combinée du VIH, VHC et VHB (l’arrêté du 16 juin 2021 fixant les conditions de réalisation des TROD permet désormais cette approche combinée en autorisant les TROD VHB en plus des TROD déjà autorisés VIH et VHC) ; le renforcement de l’accessibilité aux traitements de l’hépatite C, par l’ouverture à de nouveaux prescripteurs : l’ensemble des médecins, notamment les médecins généralistes, dans le cadre d’un parcours simplifié.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - En matière de lutte contre la tuberculose
 
@@ -1349,7 +1309,6 @@ Ces crédits regroupent principalement des dépenses d’intervention sous forme
 Ils sont constitués, dans une moindre mesure, de dépenses de fonctionnement destinées essentiellement au développement de normes et de référentiels techniques et à la réalisation de mesures ou d’études prévues par certains plans et réglementations (plan national santé environnement, plan radon, plan d’action interministériel amiante).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 49 -->
 
 <!-- tableau id=p049-t160 pages=49 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1384,7 +1343,6 @@ Ainsi, l’EAT 3 portera sur des questions d’importance pour les tutelles comm
 Pour prévenir la dénutrition, une semaine nationale de la dénutrition est mise en place chaque année (0,2  M€) pour sensibiliser le grand public et les professionnels de santé et du secteur social à cette problématique.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Enfin, un bilan des dispositifs et des actions dans le champ de l'activité physique et de l'activité physique adaptée mis en place par les collectivités sera réalisé et les informations et les travaux de la SNSS seront diffusés par l’intermédiaire du réseau des élus en charge du sport. De même, une évaluation des capacités physiques des enfants sera lancée et l’évaluation des maisons sport-santé sera poursuivie par l’Observatoire national des activités physiques et de la sédentarité (ONAPS) en lien avec les collectivités locales (0,1 M€).
 
@@ -1437,7 +1395,6 @@ Ces crédits serviront à financer des actions :
 - la campagne de communication sur les bons gestes en matière de téléphonie mobile ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 51 -->
 
 - Dans le domaine de la qualité des eaux (de consommation, thermales, de loisirs, etc.) :
 
@@ -1484,7 +1441,6 @@ Une attention particulière est également apportée à la démarche qualité du
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Organisation de la veille et des vigilances sanitaires (0,71 M€ en AE et CP)
 
@@ -1513,7 +1469,6 @@ Ces crédits serviront d’abord à financer plusieurs numéros verts gérés pa
 Enfin, la DGS a été certifiée ISO9001 en 2015 sur ses activités de réception et de traitement des alertes sanitaires et de gestion des situations sanitaires exceptionnelles. L’action 16 participe au financement non seulement du maintien de cette accréditation, mais aussi de la poursuite du déploiement de cette démarche et des outils associés.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 53 -->
 
 ### ACTION 2,0 %
 
@@ -1555,7 +1510,6 @@ Cette action rassemble les crédits dédiés à l’amélioration de la qualité
 Ce financement prend également en compte la nécessité de renforcer le nombre de personnels permanents des CPP, pour porter à 1,5 ETP les effectifs des secrétariats par CPP.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 0,01 M€ seront alloués pour le soutien à la Conférence nationale des comités de protection, Cette subvention a pour objet l’animation du réseau de la CNCP, colloque annuel ayant pour objectif la formation des membres des CPP.
 
@@ -1598,7 +1552,6 @@ La présente action concourt à l’adéquation de l’offre de soins aux besoin
 Pour ce faire, l’État doit veiller à ce que l’offre de soins soit accessible et dispensée dans des conditions optimales.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 55 -->
 
 Il se doit donc de porter son attention sur l’amélioration constante des performances de soins ainsi que sur la sécurité, la qualité et l’adaptation de la prise en charge sanitaire. Il doit, par ailleurs, anticiper et aider à la diffusion des innovations diagnostiques et thérapeutiques et favoriser le progrès médical (bonnes pratiques, techniques, etc.). Ces objectifs doivent être poursuivis dans le souci d’une allocation optimisée des moyens et dans la recherche constante d’une amélioration de l’efficience des établissements et services de santé, des professionnels de santé et des opérateurs.
 
@@ -1629,7 +1582,6 @@ Parmi les actions financées en 2022, figurent la préparation de l’organisati
 Le financement du programme PHARE de performance des achats hospitaliers destiné à accompagner les groupements hospitaliers de territoire (GHT) est inscrit également sur le programme 204 pour un montant de 2,3 M€. Le programme PHARE appuie méthodologiquement la montée en puissance de la fonction achat des GHT.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Agence de santé du territoire des îles Wallis-et-Futuna (48,10 M€ en AE et 49,40 M€ en CP)
 
@@ -1660,7 +1612,6 @@ Ils prennent également en charge l’information au public relative à la valid
 Il est précisé que 1 M€ en AE et CP relevant de ce dispositif est imputé en dépenses de personnel (titre 2).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 57 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -1694,7 +1645,6 @@ Il est précisé que 1 M€ en AE et CP relevant de ce dispositif est imputé en
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p058-t140 pages=58 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -1713,7 +1663,6 @@ Il est précisé que 1 M€ en AE et CP relevant de ce dispositif est imputé en
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 Prévention sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 59 -->
 
 ## OPÉRATEURS
 
@@ -1750,7 +1699,6 @@ L’ambition de cette stratégie 2021-2030 présentée le 4 février 2021 par le
 Parallèlement, à la mise en œuvre de cette stratégie, l’Institut assure l’entièreté des missions qui lui ont été confiées dans une logique d’amélioration continue des dispositifs particulièrement structurants qui ont été mis en place notamment dans le cadre des précédents plans cancer.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prévention sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2022 -->
 
 Le contrat d’objectifs et de performance (COP) de l’Institut National du Cancer est arrivé à échéance en 2020. Il sera renouvelé à compter de 2022. Durant l'attente, le précédent a été prorogé plusieurs fois pour rester applicable. Son contenu s’appuiera sur le bilan du précédent COP, sur les conclusions de la mission conjointe IGAS/IGESR d’évaluation du plan cancer 3 et sur les orientations stratégiques de la stratégie décennale. Le COP visera notamment à améliorer la qualité des organisations et dispositifs dits « socle » de l’Institut, tant sur les « métiers » que sur les « supports » pour gagner en efficience.
 
@@ -1790,7 +1738,6 @@ En 2022, le montant de la SCSP est de 40,82 M€, les montants de transferts n'�
 Ce décalage entre l'élaboration du PLF et l'adoption du budget initial de l'établissement explique également les écarts en matière de transferts au titre de 2021 entre le tableau de financement de l’État et les tableaux de BI 2021.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 Prévention sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 61 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -1822,7 +1769,6 @@ Le schéma d'emplois de l'INCA est nul en 2022, le plafond d'emplois restant sta
 ### MINISTRE CONCERNÉ : OLIVIER VERAN, MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Protection maladie Programme n° 183 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1857,7 +1803,6 @@ Pour mesurer les efforts accomplis, les indicateurs de performance sont axés au
 ### INDICATEUR 2.2 Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection maladie Programme n° 183 65 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1898,7 +1843,6 @@ S’agissant de l’instruction des demandes en Outre-Mer, pour la CGSS de Guyan
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Précisions méthodologiques
 
@@ -1923,7 +1867,6 @@ Afin de fiabiliser et conforter les résultats obtenus en 2020, et prendre en co
 Cet objectif vise à assurer et garantir le traitement des demandes d’indemnisation des victimes de l’amiante dans le respect du délai légal de présentation des offres d’indemnisation (6 mois) et du délai réglementaire de paiement des offres acceptées (2 mois). L’indicateur 2.1 se concentre sur les victimes de pathologies graves (cancers broncho-pulmonaires, mésothéliomes et pathologies conduisant fréquemment au décès), prioritaires dans le cadre de la politique d’indemnisation du Fonds, alors que la structure de la demande fait apparaître une proportion de plus en plus importante de pathologies graves par rapport aux pathologies bénignes. Dans un objectif d’harmonisation avec l’indicateur de délai de présentation des offres 2.1, l’indicateur 2.2 se concentre désormais sur les délais de paiement des offres acceptées par les victimes des seules pathologies graves, le sous-indicateur relatif au délai de paiement des offres pour les pathologies bénignes étant supprimé. Par ailleurs, les délais de paiement sont assez peu sensibles au type de pathologies et les chiffres des deux anciens sous-indicateurs révélaient des résultats extrêmement proches.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Protection maladie Programme n° 183 67 -->
 
 ### INDICATEUR 2.1 – Pourcentage des décisions présentées aux victimes de pathologies graves dans le délai légal de six mois
 
@@ -1958,7 +1901,6 @@ Toutefois, plusieurs facteurs exogènes contribuent à limiter l’amélioration
 - les délais inhérents à la reconnaissance en maladie professionnelle des victimes par les organismes de sécurité sociale (OSS). En effet, lorsque cela est nécessaire, le FIVA réalise d’abord une offre partielle pour les préjudices extrapatrimoniaux, l’incapacité fonctionnelle étant indemnisée dans un second temps, par une offre complémentaire, après réception de la reconnaissance en maladie professionnelle de l’OSS et de la notification d’attribution de rente. Hors offres complémentaires, la proportion des décisions présentées dans le délai légal a atteint 87 % au cours du premier semestre 2021. Ainsi, sans ce facteur exogène, la cible aurait été atteinte.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Protection maladie Programme n° 183 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 2.2 – Pourcentage des offres payées dans le délai réglementaire de deux mois
 
@@ -1987,7 +1929,6 @@ En 2021, le délai réglementaire continue d’être respecté avec un délai mo
 Au-delà, il demeure toujours un aléa correspondant aux cas où l’absence de pièces nécessaires au paiement par l’agence comptable requiert des relances pouvant entraîner le non-respect du délai réglementaire.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 69 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2014,7 +1955,6 @@ Au-delà, il demeure toujours un aléa correspondant aux cas où l’absence de 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2039,7 +1979,6 @@ Au-delà, il demeure toujours un aléa correspondant aux cas où l’absence de 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 71 -->
 
 <!-- tableau id=p071-t226 pages=71 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2052,7 +1991,6 @@ Au-delà, il demeure toujours un aléa correspondant aux cas où l’absence de 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2081,7 +2019,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 73 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2114,7 +2051,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Le ministère des solidarités et de la santé (MSS) déléguait jusqu'à présent au ministère des affaires étrangères et de l’Europe (MEAE) les crédits selon le montant demandé pour le paiement des soins des personnes évacuées du Vanuatu vers un hôpital de Nouvelle-Calédonie. Dans la mesure où le MSS ne se prononce à aucun moment sur l’opportunité des transferts et n’est pas consulté quant à leur faisabilité financière, ce dispositif a été transféré au MEAE qui gérera désormais directement l’enveloppe financière associée.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2145,7 +2081,6 @@ Le ministère des solidarités et de la santé (MSS) déléguait jusqu'à prése
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 75 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2173,7 +2108,6 @@ L’action recouvre plusieurs dispositifs :
 - l’aide médicale pour les personnes gardées à vue (5ème alinéa de l’article L. 251-1 du CASF) : l’aide ne finance que la prise en charge des médicaments (dans le cas où la personne gardée à vue n’a pas à sa disposition l’argent nécessaire à leur achat) et les actes infirmiers prescrits (décret n°2009-1026 du 25 août 2009 relatif à la pris en charge par l'AME des frais pharmaceutiques et de soins infirmiers nécessaires aux personnes placées en garde à vue). Les honoraires de médecins appelés dans le cadre des gardes à vue sont financés quant à eux par le budget du ministère de la justice au titre de la médecine légale. Est également financée l’aide médicale fournie aux personnes placées en rétention administrative, pour les soins prodigués à l’extérieur des lieux de rétention (les autres soins donnant lieu à des conventions entre les préfectures et les établissements de santé).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Ces deux derniers dispositifs donnent lieu à des délégations de crédits aux directions départementales chargées de la cohésion sociale, pour paiement des dépenses de soins directement aux professionnels et établissements de santé.
 
@@ -2210,7 +2144,6 @@ Les bénéficiaires de l'AME de droit commun s’élèvent à 382 899 au 31 déc
 La consommation de soins des bénéficiaires de l’AME a été affectée par la crise sanitaire  : le nombre de consommants a diminué de 16 % au deuxième trimestre 2020 par rapport à la même période en 2019. La dépense trimestrielle moyenne par bénéficiaire a diminué de 15 % en 2020 en raison de la hausse des effectifs de bénéficiaires (+12 % en 2020) et de la baisse des dépenses (-5,5 % en 2020). Cependant, il n’est pas possible d’attribuer ces évolutions à la crise sanitaire seule car de nombreuses mesures ont également affecté les dépenses d’AME en 2020 (maintien de droit, etc.).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 77 -->
 
 L’AME permet la prise en charge en tiers payant des frais de santé de ces personnes démunies et vulnérables, en vertu du devoir de solidarité nationale de l’État envers les personnes les plus précaires et dans l’intérêt de la santé publique en évitant la propagation des pathologies. Sont ainsi soignées à l’hôpital des pathologies relevant de l’hépato-gastro entérologie, pneumologie, neurologie médicale, diabète, maladie métaboliques, endocrinologie, ainsi que des affections cardio-vasculaires pour près de la moitié des séjours en médecine. En 2018, l’obstétrique représentait 27 % des séjours hospitaliers et la chirurgie 18 %. Quant aux consultations, 54 % concernent la dialyse, 28 % la chimiothérapie et 16 % la radiothérapie.
 
@@ -2250,7 +2183,6 @@ En poursuivant les mêmes objectifs de solidarité nationale et de santé publiq
 Ces dépenses n’étant pas rattachées à des individus puisque ceux-ci, par définition, ne sont pas affiliés à un dispositif de prise en charge des frais de santé, il n’est pas possible de dénombrer précisément le nombre de personnes bénéficiant de ces soins. Toutefois, cette donnée peut être approchée par le biais du nombre d’hospitalisations au titre des « soins urgents » sur le champ de la médecine-chirurgie-obstétrique : 7 711 séjours et 2 621 séances étaient prises en charge en 2018 dans 258 établissements publics de santé (hors Mayotte). Près des deux tiers des personnes hospitalisées avaient moins de 40 ans. Plus de la moitié de ces séjours concerne le champ de la médecine (dont 28 % en pneumologie et hépato-gastro-entérologie) et près du tiers sont des séjours obstétricaux. Les séjours sévères représentent 43 % des séjours et trois quarts du volume économique (valorisation des séjours selon les tarifs nationaux des GHS depuis mars 2018).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Actions conduites pour améliorer le pilotage et la mise en œuvre des dispositifs AME et soins urgents
 
@@ -2276,7 +2208,6 @@ En 2019 et 2020, parallèlement aux actions menées en matière de lutte contre 
 Ainsi les projets de centralisation permettent de renforcer l’efficience des dispositifs en dégageant des gains financiers résultant d’une gestion plus efficace. La centralisation de l’instruction des dossiers de demandes d’AME en métropole a été mise en œuvre progressivement au cours du dernier trimestre de l’année 2019, au sein des trois caisses d’assurance maladie de Paris, Bobigny et Marseille, puis finalisée au début de l'année 2021 avec la mobilisation de la caisse de Poitiers. Par ailleurs, la fabrication des cartes AME a été centralisée au niveau du pôle de Cergy.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 79 -->
 
 Le traitement des factures de « soins urgents » a également fait l'objet d’une centralisation progressive depuis le 11 juin 2018. La caisse de Paris gère ainsi les factures des 8 caisses d’Île-de-France, tandis que la caisse de Calais a pris en charge le traitement des factures des autres caisses de métropole et depuis 2021, des caisses des DOM.
 
@@ -2307,7 +2238,6 @@ Un programme national de contrôle rénové est mis en œuvre depuis juin 2019 a
 Dans ce contexte, en 2020, les contrôles sur la légitimité du droit ont permis de détecter des fraudes dont le préjudice s’élève à 0.5 M€ contre 3.2 M€ en 2019 (le résultat de 2019 s’expliquait principalement par un dossier de fraude ayant concerné 208 assurés pour un montant de plus de 2,4 M€).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 3. Un renforcement de la lutte contre les abus et les détournements, pour mieux garantir l’accès aux droits pour ceux qui en ont besoin
 
@@ -2334,7 +2264,6 @@ Pour éviter les ruptures de droits et de prise en charge, les personnes dont l
 Les modalités de dépôt des primo-demandes d'AME ont été aménagées compte tenu de la fermeture des accueils des CPAM et des mesures de limitation des déplacements prises pour endiguer la propagation de la Covid-19. L'obligation de dépôt physique des primo-demandes en CPAM a été suspendue lors du premier État d'urgence sanitaire par l'article 1er de l'ordonnance n°2020-312 du 25 mars 2020 relative à la prolongation des droits sociaux. Cette suspension a été reconduite et prolongée jusqu'au 1er juin 2021. En Guyane, cette dérogation a pu être appliquée jusqu'au 30 septembre 2021 compte tenu de la prorogation de l'État d'urgence sanitaire dans ce territoire.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 81 -->
 
 La mesure de prolongation des titres de séjour pendant 180 jours, prise par le ministère de l'Intérieur (ordonnances n°2020-328 du 25 mars 2020 portant prolongation de la durée de validité des documents de séjour et n°2020-460 du 22 avril 2020) pour tous les titres expirant entre le 16 mars et le 15 juin 2020, a permis de maintenir les droits à la protection universelle maladie des étrangers sur le point de se retrouver en situation irrégulière et d'éviter qu'ils ne basculent vers les soins urgents et l'AME en l'absence de titre de séjour valide.
 
@@ -2365,7 +2294,6 @@ La dotation dédiée aux soins urgents est ajustée à hauteur de 70 M€ en 20
 Cette dotation représente le deuxième poste de dépenses de l’action. Pour rappel, avant l’introduction de ces nouvelles mesures, cette participation forfaitaire de l’État couvrait 60 % de la dépense de soins à la charge de la CNAM en 2019 (66,4 M€), contre 57 % en 2018 (65,1 M€). Des effets sur la dépense sont attendus des actions mises en œuvre en termes de contrôles, décrites ci-dessus, ainsi que de la baisse prévue du nombre de personnes en situation irrégulière sur le territoire.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 3. Autres dispositifs AME : 1 M€
 
@@ -2403,7 +2331,6 @@ Ce Fonds est chargé d’assurer la réparation des préjudices subis par les vi
 Les indemnisations sont versées par le FIVA. Le dispositif d’indemnisation des victimes de l’amiante mis en place par le FIVA a adressé, depuis sa création, 248 653 offres d’indemnisation. Les dépenses d’indemnisation cumulées depuis 2002 atteignent un total de 6,2 Md€ (chiffres arrêtés au 31 décembre 2019).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 83 -->
 
 ### Ressources du FIVA
 
@@ -2451,7 +2378,6 @@ Le conseil d’administration a notamment pour rôle de définir la politique d�
 [^1]: [1] Les montants versés par l’État à ce titre varient en fonction du nombre de dossiers et du nombre d’actions subrogatoires, qui aboutissent en général au stade de la phase amiable, engagées par le FIVA envers les ministères concernés. En 2019, ces recettes ont représenté 5,9 M€ (dont 61% versés par la fonction publique d’État).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Protection maladie Programme n° 183 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les dépenses totales du FIVA ont enregistré, en 2020, une importante contraction, de l’ordre de 12 %, conséquence d’un exercice comptable durablement marqué par les effets de la crise sanitaire née de la propagation du virus de la COVID-19. Les charges du FIVA pour 2020 s’établissent ainsi à 310 M€ à la clôture, dont 233,9 M€ au titre des dépenses d’indemnisation. Le résultat comptable 2020 est excédentaire de 40,7 M€.
 
@@ -2478,7 +2404,6 @@ Sur le premier semestre 2021, le FIVA a enregistré 10 087 demandes. Pour l’an
 Pour 2022, il est prévu un rythme de 1 700 demandes enregistrées en moyenne par mois, soit une demande globale estimée à 20 400 unités, répartie entre 7 200 demandes émanant de victimes et 13 200 émanant des ayants droit. Cette répartition entre victimes et ayants droit tient compte de la diminution tendancielle de la part des demandes de victimes, observée depuis plusieurs années. L’atteinte d’un tel niveau de la demande globale enregistrée (supérieur à 20 000 unités), sera conditionnée par un retour à la normal sur le front de la pandémie. Il sera aussi le fruit de la mise en œuvre des axes du COP en matière d’accès au droit, en particulier l’élargissement puis la généralisation prévus dans le cadre de l’expérimentation CPAM RED.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection maladie Programme n° 183 85 -->
 
 - Une évolution différentiée entre les coûts moyens de chacune des deux sous-populations :
 

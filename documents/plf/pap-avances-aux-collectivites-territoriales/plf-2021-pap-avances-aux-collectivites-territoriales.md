@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -123,7 +122,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## AVANCES AUX COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission PRÉSENTATION DU COMPTE PLF 2021 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -174,7 +172,6 @@ Avances aux collectivités territoriales et à leurs établissements publics dé
 - Loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020, article 25.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DU COMPTE Avances aux collectivités territoriales Mission 9 -->
 
 ### OBJET
 
@@ -187,7 +184,6 @@ Ce compte de concours financiers est composé de trois sections :
 - la troisième section retrace, en dépenses et en recettes, les versements et les remboursements d’avances remboursables au titre des droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités territoriales ; l’ordonnateur principal en est le ministre chargé du budget.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -202,7 +198,6 @@ La mission "Avances aux collectivités territoriales" retrace :
 - les avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de Covid-19 (programme 834).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Avances aux collectivités territoriales Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -225,7 +220,6 @@ La mission "Avances aux collectivités territoriales" retrace :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2021 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -258,7 +252,6 @@ A compter de 2021, la nomenclature des recettes du programme 833 est modifiée. 
 A compter de 2021, la ligne 05 ne regroupe plus notamment que certaines recettes telles que la TASCOM, la TICPE relative à la compensation des dépenses de RMI/RSA et les frais de gestion de la fiscalité locale.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Avances aux collectivités territoriales Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -284,7 +277,6 @@ A compter de 2021, la ligne 05 ne regroupe plus notamment que certaines recettes
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances aux collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -307,7 +299,6 @@ A compter de 2021, la ligne 05 ne regroupe plus notamment que certaines recettes
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Avances aux collectivités territoriales Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -335,7 +326,6 @@ A compter de 2021, la ligne 05 ne regroupe plus notamment que certaines recettes
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -348,7 +338,6 @@ Responsable du programme n° 832 : Avances aux collectivités et établissement
 Ce programme permet à l'État d'aider diverses collectivités qui connaissent des difficultés momentanées de trésorerie. Le programme retrace l’ensemble des opérations entrant dans le cadre des avances aux collectivités territoriales et établissements publics locaux.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 Avances aux collectivités et établissements publics et à la Nouvelle-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 Calédonie 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -379,7 +368,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -402,7 +390,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Avances aux collectivités et établissements publics et à la Nouvelle-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 Calédonie 21 -->
 
 <!-- tableau id=p021-t226 pages=21 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -415,7 +402,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -434,7 +420,6 @@ Ce programme permet à l'État d'aider diverses collectivités qui connaissent d
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 Avances aux collectivités et établissements publics et à la Nouvelle-JUSTIFICATION AU PREMIER EURO Programme n° 832 Calédonie 23 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -470,7 +455,6 @@ Totaux 6 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -510,7 +494,6 @@ La durée de ces avances ne peut pas excéder deux ans, renouvelable une fois, s
 Le taux d'intérêt des avances est généralement le taux moyen des emprunts d’État (TME) publié par la Caisse des dépôts et consignations pour les prêts à court terme, majoré de deux points en cas de renouvellement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 Avances aux collectivités et établissements publics et à la Nouvelle-JUSTIFICATION AU PREMIER EURO Programme n° 832 Calédonie 25 -->
 
 ### ACTION 0,0 %
 
@@ -560,7 +543,6 @@ Aucun crédit n’est ouvert en 2021 au titre de cette action.
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances aux collectivités et établissements publics et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L'État s'était engagé en 1975 à garantir la Nouvelle-Calédonie contre le risque de diminution de ses recettes budgétaires liée à la mise en œuvre de la réforme fiscale applicable aux entreprises exerçant leurs activités dans la métallurgie du nickel. Cette garantie avait pris la forme d'avances du Trésor dans le cadre d’un protocole signé le 22 juillet 1975 et prorogé le 29 juin 1984 jusqu’à fin 1994. Son apurement est intervenu dans la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013 (article 91). Aucune avance n’est accordée au titre de cette action.
 
@@ -579,7 +561,6 @@ Aucun crédit n’est ouvert en 2021 au titre de cette action.
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -614,7 +595,6 @@ Enfin, ce programme, sous la responsabilité du directeur général des finances
 ### INDICATEUR 2.1 Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 Avances sur le montant des impositions revenant aux régions départements OBJECTIFS ET INDICATEURS DE PERFORMANCE communes établissements et divers organismes Programme n° 833 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -659,7 +639,6 @@ Le dernier taux observé était supérieur à 94% pour 2019, l'objectif pour 202
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -684,7 +663,6 @@ Depuis 2019, ces avances sont versées selon les mêmes modalités techniques qu
 L'objectif de 100 % pour cet indicateur est harmonisé sur celui des avances de fiscalité directe locale.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 Avances sur le montant des impositions revenant aux régions départements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES communes établissements et divers organismes Programme n° 833 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -715,7 +693,6 @@ L'objectif de 100 % pour cet indicateur est harmonisé sur celui des avances de 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -744,7 +721,6 @@ L'objectif de 100 % pour cet indicateur est harmonisé sur celui des avances de 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Avances sur le montant des impositions revenant aux régions départements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES communes établissements et divers organismes Programme n° 833 33 -->
 
 <!-- tableau id=p033-t226 pages=33 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -757,7 +733,6 @@ L'objectif de 100 % pour cet indicateur est harmonisé sur celui des avances de 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -776,7 +751,6 @@ L'objectif de 100 % pour cet indicateur est harmonisé sur celui des avances de 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes JUSTIFICATION AU PREMIER EURO Programme n° 833 35 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -812,7 +786,6 @@ Totaux 111 513 358 752 0 0 0
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -860,7 +833,6 @@ Une description des principaux prélèvements sur fiscalité est présentée au 
 L’article 16 de la LFI pour 2020 prévoit la suppression totale de la taxe d’habitation (TH) sur les résidences principales à compter de 2021.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes JUSTIFICATION AU PREMIER EURO Programme n° 833 37 -->
 
 La disparition de la TH sur les résidences principales sera compensée dès 2021 aux communes (15 Md€ environ) par le transfert de la part départementale de taxe foncière sur les propriétés bâties (TFPB). Afin de neutraliser les écarts de compensation entre les communes (divergence entre le montant de TH perdu et le produit de TFPB départementale affecté), est instauré un mécanisme de coefficient correcteur : prélèvement des communes « surcompensées » et reversement aux communes « sous compensées » avec un abondement de l’État afin d’équilibrer le dispositif. Par ailleurs, les petites communes dont la « surcompensation » sera inférieure à 10 000 euros ne seront pas prélevées, l’État se substituant à leurs contributions.
 
@@ -904,7 +876,6 @@ Elle finance en outre la compensation au profit du département de Mayotte des c
 \1. Le droit à compensation pérenne des départements au titre du RSA, hors le département de Mayotte, s’établit à 5 861 M€, dont 4 942 M€ au titre du RSA socle (ancien RMI) et 919 M€ au titre du RSA socle majoré (ancien API).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 \2. Par ailleurs, une compensation est versée au département de Mayotte en compensation des charges nouvelles résultant pour cette collectivité du processus de départementalisation la concernant (RSA, financement des formations sociales initiales, des aides aux étudiants inscrits dans ces formations, des aides aux personnes âgées et handicapées ainsi qu’à la gestion et financement du fonds de solidarité pour le logement et de la protection juridique des majeurs).
 
@@ -951,7 +922,6 @@ Ces nouvelles ressources sont réparties entre départements en fonction de crit
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 Avances sur le montant des impositions revenant aux régions départements communes établissements et divers organismes JUSTIFICATION AU PREMIER EURO Programme n° 833 39 -->
 
 <!-- tableau id=p039-t150 pages=39 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -988,7 +958,6 @@ Ces nouvelles ressources sont réparties entre les régions au prorata de ce que
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de covid-19 Programme n° 834 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1017,7 +986,6 @@ La stratégie de performance s'articule autour de la rapidité de mise en œuvre
 ### INDICATEUR 1.2 Taux de remboursement des crédits par les collectivités bénéficiaires au 31/12/2021 et au 31/12/2022
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de covid-19 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 834 43 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1062,7 +1030,6 @@ Les avances remboursables font l'objet d'un versement prévisionnel en 2020 sur 
 Cet objectif vise à mettre à disposition des départements les fonds des avances remboursables de DMTO leur revenant à une date certaine.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de covid-19 Programme n° 834 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 1.2 – Taux de remboursement des crédits par les collectivités bénéficiaires au 31/12/2021 et au 31/12/2022
 
@@ -1087,7 +1054,6 @@ Au vu de ces éléments, le taux de remboursement est estimé à 0% en 2021.
 Cet objectif a pour but de suivre le calendrier de remboursement, par les départements, des avances remboursables de DMTO.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES conséquences économiques de l’épidémie de covid-19 Programme n° 834 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1130,7 +1096,6 @@ Cet objectif a pour but de suivre le calendrier de remboursement, par les dépar
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de covid-19 Programme n° 834 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p046-t226 pages=46 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1143,7 +1108,6 @@ Cet objectif a pour but de suivre le calendrier de remboursement, par les dépar
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de covid-19 JUSTIFICATION AU PREMIER EURO Programme n° 834 47 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1159,7 +1123,6 @@ Cet objectif a pour but de suivre le calendrier de remboursement, par les dépar
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de covid-19 Programme n° 834 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1186,7 +1149,6 @@ Cet objectif a pour but de suivre le calendrier de remboursement, par les dépar
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de covid-19 JUSTIFICATION AU PREMIER EURO Programme n° 834 49 -->
 
 ### JUSTIFICATION PAR ACTION
 

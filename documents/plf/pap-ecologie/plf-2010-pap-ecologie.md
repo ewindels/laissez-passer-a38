@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -143,7 +142,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2010 Écologie, développement et aménagement durables Mission 9 -->
 
 ###### MISSION
 
@@ -156,7 +154,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Écologie, développement et aménagement durables Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -167,7 +164,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 La mission « Écologie, développement et aménagement durables » rassemble une part importante des activités du ministère de l'écologie, de l'énergie, du développement durable et de la mer, en charge des technologies vertes et des négociations sur le climat (MEEDDM). Elle voit l'ensemble de ses programmes mobilisés autour de l'objectif majeur de la mise en œuvre du « Grenelle de l'environnement » de 2007, correspondant à 268 engagements et 800 actions (dont plus d'une centaine sont d'ores et déjà achevées). Lancée par le Président de la République, cette concertation organisée selon un principe de parité entre les collectivités territoriales, l'État, les ONG environnementales, les employeurs et les salariés a permis d'arrêter les bases d'une politique concertée de développement durable, dont la mise en œuvre doit faire l'objet d'un rapport annuel au Parlement. Les principaux acquis législatifs de cette politique consistent à ce jour en la promulgation, le 3 août 2009, de la loi de programmation de la mise en œuvre du Grenelle de l'environnement, et en la préparation du projet de loi portant engagement national pour l'environnement qui sera déposé devant le Parlement à l’automne 2009. Ces textes concernent le bâtiment et l'urbanisme, les transports, l'énergie et le climat, la biodiversité, les risques, la santé et les déchets, ainsi que la gouvernance du Grenelle. Il faut y ajouter 44 dispositions fiscales déjà issues de la loi de finances rectificative pour 2008 et de la loi de finances pour 2009, auxquelles viennent s’ajouter les propositions du présent projet de loi de finances pour 2010. Le commissariat général au développement durable, qui est dirigé par le délégué interministériel au développement durable, impulse et coordonne l'intégration des dimensions environnementales, économiques et sociales de cette politique globale dans l'ensemble des politiques publiques, au-delà même du périmètre ministériel. A cet égard, la circulaire du Premier ministre du 3 décembre 2008 met en place un ambitieux programme « État exemplaire », qui permettra aux administrations d'adopter des pratiques de gestion et d'achats durables, accompagné par la mise en œuvre d’un bonus/malus dédié aux ministères. Plus généralement, l’ensemble des politiques publiques devra intégrer les questions de la croissance verte, de la responsabilité sociétale, de la solidarité écologique. La politique de développement durable trouve une expression périodique dans la « stratégie nationale de développement durable » dont une nouvelle rédaction, encore en projet, a donné lieu à une large consultation publique et à une concertation institutionnelle au niveau des services. Sa mise en œuvre s'appuiera sur des projets territorialisés de développement durable à l'initiative des collectivités territoriales qui prolongeront et amplifieront les projets dits « Agendas 21 ». La circulaire du 23 mars 2009 relative à la « territorialité » du Grenelle fixe le cadre d'action des préfets et sera complétée autant que nécessaire. Enfin, cette politique s'inscrit dans les plans de travail des établissements publics de l'État qui ont conclu des avenants à leurs contrats d'objectifs, lorsque leur renouvellement était trop éloigné, et dans les relations avec les fédérations professionnelles, qui ont été nombreuses à conclure des chartes ou conventions avec l’État. Cinq prolongements stratégiques du Grenelle de l'environnement sont en cours : la mise au point de la taxe carbone, le débat public sur les nanotechnologies, l’achèvement du Grenelle de la mer - concertation engagée en 2009 à l'initiative du ministre d’État qui a marqué un nouvel engagement de l'État en faveur de la mer et qui permettra la rédaction d’un « Livre bleu », définissant la stratégie maritime française, pouvant être validé par un comité interministériel de la mer d’ici la fin de l’année, une concertation approfondie sur la dimension sociale du développement durable et enfin l’engagement national pour le fret ferroviaire. Les grandes orientations de la mission sont par ailleurs confirmées :
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Écologie, développement et aménagement durables 11 -->
 
 - la réalisation de l’important programme de réalisation des infrastructures de transport nécessaires à l’aménagement et au développement des territoires, tel que l’a décidé la loi, avec le souci de développer une offre plurimodale répondant aux critères du développement durable ;
 
@@ -190,7 +186,6 @@ visant à concrétiser les conclusions du Grenelle de l'environnement en matièr
 - mise en œuvre du plan climat, politique d'efficacité énergétique et réduction des émissions néfastes pour le climat et l'atmosphère. En ce qui concerne l’insécurité routière, l’effort doit être poursuivi notamment sur la lutte contre l’alcool au volant et l’accidentalité des jeunes. Pour mener à bien ce défi et s'inscrire dans le cadre d'un pilotage resserré des politiques publiques qu'il conduit, comme le préconise la révision générale des politiques publiques, le MEEDDM s'est réorganisé en 2008, par la fusion de directions et services appartenant à plusieurs ministères. Les structures chargées de politiques publiques sont désormais la direction générale des infrastructures, des transports et de la mer, la direction générale de l'aménagement, du logement et de la nature, la direction générale de l'énergie et du climat, la direction générale de la prévention des risques, la délégation à la sécurité et à la circulation routières, la direction générale de l’aviation civile et le commissariat général au développement durable, chargé en sus d’assurer la convergence vers le développement durable de l’ensemble des politiques du ministère. Le secrétariat général assume les fonctions de soutien liées au pilotage des services et à la gestion des ressources humaines, aux affaires financières, juridiques, internationales et de défense et à la communication du ministère. Parallèlement à la nouvelle organisation de l’échelon central, les services territoriaux du ministère sont profondément restructurés pour améliorer l’efficacité, la cohérence et la lisibilité de l’action de l’État dans les territoires. Au niveau régional, 21 directions régionales de l'environnement, de l'aménagement et du logement (DREAL) ont vocation à être créées, regroupant en métropole les anciennes DRE, DIREN et DRIRE hors missions de développement industriel et de métrologie. Elles auront en charge toutes les compétences de ces anciens services déconcentrés. Les 9 premières DREAL ont été créées début et mi-2009. Début 2010, 12 autres DREAL seront créées, les travaux de préfiguration de ces futures directions régionales ayant démarré début 2009.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Écologie, développement et aménagement durables Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2010 -->
 
 L'axe central de la mission est de mobiliser les pouvoirs publics et la société civile en faveur du développement durable, en contribuant à mettre en œuvre le Grenelle de l'environnement et en mettant en œuvre la stratégie nationale de développement durable. Les indicateurs de la mission correspondent à la volonté d'efficacité de cette politique :
 
@@ -213,7 +208,6 @@ L'axe central de la mission est de mobiliser les pouvoirs publics et la sociét�
 ###### - 95 M€.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Écologie, développement et aménagement durables 13 -->
 
 ###### 2009-2011 / RAPPEL DES MONTANTS VOTÉS DANS LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
 
@@ -244,7 +238,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 (1) Ce montant correspond au plafond 2010 du budget triennal actualisé pour le PLF 2010 qui figure dans le rapport préparatoire au débat d'orientation des finances publiques. (2) Ce montant tient compte des modifications de périmètre impactant la mission : transferts de crédits entre missions du budget général et budgétisation ou débudgétisation de crédits (comme par exemple les loyers budgétaires ou la décentralisation).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Écologie, développement et aménagement durables Mission INDICATEURS PRINCIPAUX DE LA MISSION PLF 2010 -->
 
 ## INDICATEURS PRINCIPAUX DE LA MISSION
 
@@ -280,7 +273,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2010 Écologie, développement et aménagement durables RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -350,10 +342,8 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2010 Écologie, développement et aménagement durables RÉCAPITULATION DES CRÉDITS Mission 17 -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Écologie, développement et aménagement durables Mission RÉCAPITULATION DES CRÉDITS PLF 2010 -->
 
 ###### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -408,14 +398,12 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2010 Écologie, développement et aménagement durables RÉCAPITULATION DES CRÉDITS Mission 19 -->
 
 <!-- p. 20 -->
 
 # PROGRAMME 203
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2010 Infrastructures et services de transports Programme n° 203 21 -->
 
 ###### PROGRAMME 203
 
@@ -436,7 +424,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Infrastructures et services de transports Programme n° 203 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -449,7 +436,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 La politique nationale des transports s'inscrit plus que jamais dans une perspective du développement durable ; elle doit contribuer à répondre aux enjeux majeurs auxquels notre pays doit faire face : l’impérieuse nécessité de préserver son environnement et le cadre de vie de ses habitants et l’obligation de rétablir et asseoir une compétitivité durable de son économie. Pour traduire une telle volonté, les services de l'État dans le domaine des transports sont désormais organisés pour favoriser une approche unifiée. Au niveau central du Ministère de l'écologie, de l'énergie, du développement durable et de la mer, une direction générale unique, la direction générale des infrastructures, des transports et de la mer (DGITM), a en charge la totalité des champs relatifs aux transports terrestres et maritimes, à l'exclusion du transport aérien, ce qui permet de lui confier la gestion du cadre dans lequel les services sont appelés à mettre en œuvre les objectifs fixés par le « Grenelle de l'environnement », notamment le développement de l'intermodalité. Au niveau local, l'intégration progressive des directions régionales de l'équipement dans des directions régionales de l'environnement, de l'aménagement et du logement concourt à cette approche d'intégration de l'ensemble des actions menées dans une démarche de développement durable. Le programme « Infrastructures et services de transport » (IST) regroupe, dans le même esprit, l'ensemble des moyens de l'État concourant à cette politique. Les enjeux auxquels l'État entend répondre par la mise en œuvre de ce programme découlent principalement des perspectives tracées par le Grenelle de l’environnement, mais aussi, pour leur volet transports, des grandes perspectives d'aménagement, comme celles de la région capitale. Parmi ces perspectives, il s’agit tout d’abord de réaliser les infrastructures de transport nécessaires à l’aménagement et au développement des territoires, avec le souci de développer une offre multimodale répondant aux critères énoncés dans la loi relative à la mise en œuvre du grenelle de l’environnement, qui a arrêté un important programme de constructions, notamment ferroviaires. Le domaine des transports est marqué, sur le plan économique, par l’ouverture croissante des marchés, dans le contexte communautaire désormais élargi : de vastes secteurs relèvent déjà du domaine concurrentiel. Il faut maintenant préparer les acteurs économiques aux ouvertures prévues à la concurrence en matière de transport international de voyageurs dans le secteur ferroviaire et accompagner les entreprises du secteur dans le contexte économique difficile actuel, leur permettant non de subir mais de tirer profit du paysage communautaire élargi. Sur le plan institutionnel, le rôle de l'État s'intègre dans une répartition des compétences entre de multiples collectivités publiques auxquelles ont été transférées ou déléguées un nombre grandissant de compétences : décentralisation des routes et des ports maritimes, des services régionaux de voyageurs (TER) et du Syndicat des transports d’Île-de-France (STIF), privatisation des sociétés concessionnaires d'autoroutes, séparation dans le secteur ferroviaire entre la gestion de l'infrastructure et les services de transport, redéfinition des missions des grands gestionnaires d'infrastructures : contractualisation avec Réseau Ferré de France (RFF) et Voies Navigables de France (VNF), adoption de plans stratégiques par les grands ports maritimes. Aujourd'hui, les enjeux principaux découlent directement du Grenelle de l’environnement : le domaine des transports fait l'objet d'un chapitre important (le chapitre III) de la loi de programmation relative à la mise en œuvre du Grenelle de l'environnement du 3 août 2009.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 203 Infrastructures et services de transports 23 -->
 
 La mise en œuvre de cette politique repose ainsi sur une stratégie axée sur :
 
@@ -462,7 +448,6 @@ La mise en œuvre de cette politique repose ainsi sur une stratégie axée sur :
 - la priorité donnée, chaque fois que cela est réaliste au plan économique, aux modes de transports alternatifs à la route qui présentent de meilleures performances environnementales : cette priorité se traduit notamment, lors des décisions de financement des infrastructures, par une priorité forte pour le ferroviaire, le fluvial et le portuaire, et par le soutien aux transports collectifs de personnes, ainsi qu'au transport combiné de marchandises ou aux projets de services d'autoroutes ferroviaires ou de la mer. Cela se traduit par une dimension résolument intermodale de l’ensemble de la politique des transports. Ce secteur représente aujourd’hui 26,5% des émissions nationales de gaz à effet de serre, dont l'essentiel provient du mode routier : le transfert modal depuis la route est donc un enjeu de première importance, justifiant une intervention volontariste des pouvoirs publics, respectueuse néanmoins des contraintes économiques et budgétaires. Le nouvel équilibre sera défini, en terme de planification, dans le schéma national des infrastructures de transport prévu par la loi, ainsi que par la mise en œuvre à la fois des contrats de projets volontairement non routiers et des plans de modernisation des itinéraires. Au service de cette stratégie, l'État mobilise l’ensemble des leviers disponibles, ses propres services et ceux de ses établissements publics ou délégataires de service public, les moyens financiers inscrits dans le programme « Infrastructures et services de transport » et ceux apportés par son opérateur l'Agence de financement des infrastructures de transport de France (AFITF), qui joue un rôle déterminant dans cette stratégie, en organisant le redéploiement de ressources propres essentiellement routières vers le financement d'infrastructures majoritairement ferroviaires, portuaires ou fluviales. Le développement durable renvoie enfin à une dimension économique et sociale, au côté de sa dimension environnementale. Le programme, outre la réalisation d'infrastructures, l'amélioration de la qualité de service et le développement des modes alternatifs au routier, vise également à une régulation économique et sociale du secteur : il s'agit, en liaison avec les professionnels, d'assurer une concurrence loyale et un dialogue social constructif, gages d'un fonctionnement efficace, et de contribuer à la compétitivité des pavillons français dans le contexte de la concurrence européenne et internationale, pour tous les modes, y compris par l’amélioration de l’efficacité du contrôle du respect des réglementations, qui concourent également à l’amélioration de la sécurité et à la réduction des nuisances. Ces orientations sont traduites dans les différents objectifs du volet « performance » du programme, accompagnés d'indicateurs visant non seulement à évaluer l'efficience des interventions de l'État ou l'évolution de la qualité de service, mais aussi à mesurer les effets attendus en matière de report modal. La direction générale des infrastructures, de transports et de la mer, au travers de la mise en œuvre du programme « Infrastructures et services de transport », entend donc bien, en couvrant l'ensemble des modes de transport terrestres et maritimes, faire contribuer pleinement ce secteur à la prise en compte des enjeux du développement durable.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Infrastructures et services de transports Programme n° 203 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ###### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -497,7 +482,6 @@ La mise en œuvre de cette politique repose ainsi sur une stratégie axée sur :
 ###### INDICATEUR 4.3 Part de marché des grands ports maritimes sur leurs façades respectives
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 203 Infrastructures et services de transports 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -534,7 +518,6 @@ La mise en œuvre de cette politique repose ainsi sur une stratégie axée sur :
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ###### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -569,7 +552,6 @@ La mise en œuvre de cette politique repose ainsi sur une stratégie axée sur :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 203 Infrastructures et services de transports 27 -->
 
 <!-- tableau id=p027-t237 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -592,7 +574,6 @@ La mise en œuvre de cette politique repose ainsi sur une stratégie axée sur :
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ###### DÉPENSES FISCALES1
 
@@ -637,7 +618,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 203 Infrastructures et services de transports 29 -->
 
 <!-- tableau id=p029-t124 pages=29 -->
 - **Unité** : (En millions d’euros)
@@ -676,7 +656,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -709,7 +688,6 @@ Action n°14 (0,81%)
 Action n°15 (0,64%)
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 203 Infrastructures et services de transports 31 -->
 
 ###### PRÉSENTATION DU PROGRAMME
 
@@ -726,7 +704,6 @@ Le report des trafics vers les modes de transports alternatifs à la route est u
 Le « Grenelle de l'environnement » a défini les grandes lignes d'une desserte des territoires plus respectueuse du développement durable. Prenant le relais de la planification décidée lors du comité interministériel de l'aménagement et du développement du territoire (CIADT) du 18 décembre 2003, la loi de programmation relative à la mise en œuvre du Grenelle de l’environnement du 3 août 2009 précise et hiérarchise dorénavant les investissements à réaliser : développement d'un important réseau de lignes à grande vitesse, libération de sillons pour le fret et amélioration de leur qualité pour ce qui concerne le ferroviaire, revue des projets routiers (les augmentations de capacité étant limitées au traitement des points de congestion, des problèmes de sécurité ou des besoins d'intérêt local), modernisation et développement du réseau fluvial, modernisation des plateformes des grands ports maritimes et développement des transports collectifs. L'ensemble sera traduit dans un schéma national des infrastructures de transport.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Cette politique de développement dynamique des infrastructures est cruciale pour améliorer la desserte des territoires par une offre plurimodale. Elle est rendue possible par les moyens accordés à l’Agence de financement des infrastructures de transport de France (AFITF), dont la mission consiste à concourir, aux côtés des autres co-financeurs et dans un objectif de développement durable, au financement des grands projets d’infrastructures ferroviaires, routières, fluviales ou portuaires, ainsi qu’aux autoroutes de la mer et ferroviaires et à la réalisation des projets inscrits aux contrats de projets État-Région. Concrètement, les ressources propres de l’Agence proviennent exclusivement du mode routier et sont redistribuées entre les modes, avec une priorité aux modes alternatifs à la route. En 2010, comme en 2009, ces ressources propres sont complétées par une dotation budgétaire, afin d'assurer le financement de l'ambitieux programme défini dans le cadre du Grenelle de l'environnement, dans l'attente des nouvelles ressources définies pour l'avenir, comme l'éco-taxe sur les poids lourds empruntant le réseau non concédé.
 
@@ -739,7 +716,6 @@ La qualité de la desserte nécessite des actions en matière de maintenance et 
 L’action de l’État consiste à soutenir les professionnels du secteur dans leurs démarches de modernisation et d’adaptation permanente aux évolutions du droit européen : droit de la concurrence et services d’intérêt général, réseaux transeuropéens, sécurité et sûreté, environnement. Le programme s’inscrit dans une concurrence croissante entre modes et à l’intérieur des modes à l’échelle de l’Europe élargie puisque la situation territoriale de la France la conduit naturellement à être sensible à la concurrence des pavillons étrangers, notamment en ce qui concerne le cabotage. La libéralisation du secteur routier est achevée. Dans le secteur fluvial, le chargeur peut contracter avec le transporteur de son choix. Hormis le cabotage national limité aux pavillons communautaires, le transport maritime est un secteur de libre concurrence. Le fret ferroviaire est désormais lui aussi ouvert à la concurrence ; l'ouverture du trafic international de voyageurs interviendra quant à elle en 2010. Dans ce contexte, une régulation est impérative pour assurer une concurrence loyale entre les opérateurs. Dans le secteur ferroviaire, la mise en place de la nouvelle autorité indépendante de régulation en 2010 viendra compléter la création de l'Établissement public de sécurité ferroviaire (EPSF) et la transposition des différents « paquets ferroviaires ». Plus généralement, cette régulation s’impose d’autant plus que l’activité du transport met en jeu autant les conditions de travail, de sécurité et d’emploi des salariés que la sécurité des usagers. Elle nécessite l’intervention de l’État en matière de réglementation et de contrôle de son respect ; l'État veille également à ce que les usagers des transports terrestres de voyageurs bénéficient de la continuité du service public que leur garantit la loi. L’action de régulation est particulièrement importante dans le secteur des transports routiers de marchandise, caractérisé par le nombre important des petites entreprises qui interviennent souvent en sous-traitance. Il convient d’encadrer les pratiques des professionnels en matière de circulation sur le territoire, qu'elle soit nationale, internationale ou de transit. Enfin, pour protéger les biens et les personnes, la qualité de service implique un très haut niveau de sécurité et l’action des pouvoirs publics en matière de sûreté, ce qui implique aussi bien les services de l'État que la responsabilité des opérateurs ou l'intervention des organismes spécialisés.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 203 Infrastructures et services de transports 33 -->
 
 ###### Les acteurs
 
@@ -758,7 +734,6 @@ Le programme « Infrastructures et services de transport » est mis en œuvre pa
 - les partenaires sociaux : organisations professionnelles et syndicats ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 - les collectivités territoriales, responsables de leurs propres réseaux et associées à l’élaboration et au financement des projets nationaux, ainsi que les autorités organisatrices de transport. RÉCAPITULATION DES ACTIONS
 
@@ -777,7 +752,6 @@ ACTION n° 14 : Soutien, régulation et contrôle dans les domaines des transpor
 ACTION n° 15 : Stratégie et soutien
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 203 Infrastructures et services de transports 35 -->
 
 ###### PRÉSENTATION DES ACTIONS
 
@@ -798,7 +772,6 @@ Il s’agit d’investissements prenant place sur les grands axes de transit nor
 Même lorsqu’ils appartiennent à une grande liaison, ils relèvent d’une problématique spécifique dans la mesure où ils contribuent au fonctionnement du système de transport des agglomérations. Font partie de ce groupe des projets très importants tels le tunnel de Toulon et l’essentiel des aménagements en Île-de-France.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 - Les aménagements qualitatifs :
 
@@ -827,7 +800,6 @@ d). participer à l’effort de réduction des émissions de gaz à effet de ser
 cela est nécessaire, les modes de transport alternatifs à la route. Le développement et la modernisation des infrastructures, sous la responsabilité de l’État et des collectivités territoriales, sont confiés à des établissements publics : Réseau ferré de France (RFF) pour la maîtrise d’ouvrage des opérations nouvelles, la SNCF-Infra pour sa mission de gestionnaire d’infrastructures délégué pour le compte et selon les objectifs et principes définis par le gestionnaire d’infrastructure RFF. La RATP, quant à elle, intervient pour le développement des infrastructures de transports collectifs en Île-de-France dans le cadre désormais décentralisé du Syndicat des transports d’Île-de-France (STIF). L'Agence de financement des infrastructures de transport de France (AFITF) apporte la part de l’État dans les financements nécessaires au développement des infrastructures. Les collectivités territoriales, maîtres d’ouvrage ou partenaires selon les projets, sont étroitement associées au développement des infrastructures auxquelles l’État participe financièrement. L’action de l’État consiste à piloter les procédures de concertation, à prendre les décisions de son ressort (notamment celles d'approbation des principales caractéristiques des projets), à assurer la programmation et, par le biais de l'AFITF, le financement des projets, à veiller au respect des calendriers et à la réalisation des travaux de maintenance, et notamment de régénération ferroviaire, à travers la tutelle des établissements publics. Le rôle de l’État consiste également à obtenir la meilleure efficacité des financements publics par le contrôle de ses établissements et le développement de montages associant le secteur privé au secteur public.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 203 Infrastructures et services de transports 37 -->
 
 ###### 1. L’amélioration de la performance du réseau.
 
@@ -844,7 +816,6 @@ Pour atteindre ses objectifs de développement durable, la politique des transpo
 En fonction de leur rentabilité socio-économique, les investissements de transport ont, à long terme, des effets positifs sur la croissance et sur l'emploi. La construction d’infrastructures nouvelles contribue à répondre à la demande croissante de transport et à réduire la saturation des différents réseaux. Elle a des impacts sur les activités du secteur « bâtiment et travaux publics », des fabricants de matériaux et sur les métiers d’ingénierie. Elle est par ailleurs indispensable au développement du marché intérieur et à la cohésion économique, territoriale et sociale. Le Grenelle de l’environnement a défini un objectif ambitieux de développement du réseau des lignes ferroviaires à grande vitesse afin d'offrir plus d'alternatives aux transports aérien et routier. L’article 12 de la loi de programmation du 3 août 2009 relative à sa mise en œuvre prévoit la poursuite du maillage du territoire par des lignes ferrées à grande vitesse et, à cet effet, de « lancer la réalisation de 2 000 kilomètres de lignes ferroviaires nouvelles à grande vitesse d'ici à 2020 » et qu'« un programme supplémentaire de 2 500 kilomètres sera en outre défini ». Au-delà des nouvelles lignes à grande vitesse, l’amélioration et le développement du réseau ferré font l’objet d’une intervention prioritaire dans les contrats de projet, puisque leur volet ferroviaire est de loin le principal axe des volets transports de ces contrats signés, dont il représente plus de 50% des engagements. Cet effort a été nettement accru en 2009, et continuera de l’être en 2010, avec le plan de relance de l’économie, dont un volet porte sur l’accélération des contrats de projets.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 En matière de transports collectifs urbains, l’État contribue déjà financièrement au développement des infrastructures dans la région Île-de-France et à des projets de transport collectifs des agglomérations de province dans le cadre des contrats de projets. Là aussi, le Grenelle de l’environnement a redéfini une ambition pour les années à venir, dont la première étape est constituée par le volet transport urbain du plan « Espoir banlieues » qui concerne principalement l'Île-de-France et la seconde par le lancement d’un appel à projets destiné à concourir aux projets de développement des infrastructures de développement collectif en site propre des principales agglomérations de province. Les projets retenus à l'issue de cet appel à projets bénéficieront de 800 M€ de participation de l'État. Enfin, pour mieux répartir la prise en charge des risques, l'État comme ses établissements publics recourent aux partenariats public-privé, qu'ils prennent la forme de concessions (à l'instar des projets CDG Express ou de la section Tours-Bordeaux de la ligne à grande vitesse Sud-Europe-Atlantique) ou de contrats de partenariat (comme pour le contournement ferroviaire de Nîmes et Montpellier ou la ligne à grande vitesse Bretagne-Pays de la Loire). ACTION n° 11 Infrastructures fluviales, portuaires et aéroportuaires
 
@@ -855,14 +826,12 @@ L’action « Infrastructures fluviales, portuaires et aéroportuaires » s’in
 - d'assurer la compétitivité des grands ports français à l’échelle européenne et améliorer leur qualité de service. Pour améliorer l’accueil du trafic maritime transocéanique et des liaisons maritimes à courte distance, des investissements considérables ont été entrepris : Port 2000 au Havre, FOS 2XL à Marseille... Le projet stratégique de chaque grand port maritime (GPM) comporte un programme d’investissement détaillé, auquel l’État participera. Au total, les actions engagées doivent permettre aux ports français de retrouver une part de marché significative au niveau mondial dans le trafic de conteneurs au cours des dix prochaines années. Ces réalisations doivent s’accompagner d’un dispositif complet d’acheminement terrestre de qualité. En parallèle, l’exploitation des ports maritimes évolue fortement dans le cadre de la réforme en cours poursuivant le même objectif d’améliorer la compétitivité du transit portuaire. Cette évolution s’appuie, dans le cadre de la loi du 4 juillet 2008, sur la clarification résolument engagée des nouvelles missions dévolues aux établissements publics portuaires et sur le transfert des outillages de manutention aux opérateurs privés.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 203 Infrastructures et services de transports 39 -->
 
 - de contribuer au développement du transport fluvial par l’amélioration de la qualité de service offerte par le réseau existant et la réalisation d’infrastructures nouvelles. L’opérateur public Voies navigables de France (VNF), qui gère un domaine public fluvial de 6 700 km de voies d’eau, rivières et canaux, mène cette politique de modernisation dans la continuité des objectifs fixés par le précédent contrat d'objectifs et de moyens (2005-2008) et de son avenant « CAP 2009 » qui préfigure le contrat de performance 2010-2013 en préparation. Ces travaux de modernisation, accélérés par le plan de relance de l'économie, visent à améliorer la fiabilité et la sécurité du réseau et portent notamment sur l'automatisation des écluses ou le renouvellement des barrages manuels obsolètes, pénibles et dangereux à manœuvrer (sur les 144 barrages manuels existants en 2005, les travaux de reconstruction de 18 barrages sont terminés ou en cours de réalisation au 30 juin 2009 et quinze autres opérations sont en phase de lancement pour achever la réalisation de la partie la plus urgente de ce programme). Par ailleurs, les procédures relatives aux grands projets inscrits dans les contrats de projets ou dans la loi de programmation relative au Grenelle de l’environnement sont conduites sous le pilotage de l'État, qui assure la tutelle de l'établissement. Ainsi, à la suite de la déclaration d’utilité publique du projet de canal à grand gabarit Seine–Nord-Europe le 11 septembre 2008, les procédures relatives à sa réalisation dans le cadre d'un contrat de partenariat se poursuivent : l'avis d'appel public à la concurrence a été lancé le 3 avril 2009, avec un objectif d’engagement des travaux en 2011 et d’une mise en service à l'horizon 2015.
 
 - de soutenir le développement des infrastructures aéroportuaires. Les aéroports constituent en effet des maillons essentiels de la chaîne du transport aérien et remplissent un rôle important dans l’aménagement du territoire national et la desserte de l’outre-mer. Après le transfert de 150 aérodromes de l’État aux collectivités territoriales et à leurs groupements achevé en 2007, un certain nombre d’actions en matière d’aménagement du territoire continuent à relever de l’État. Il se doit tout d’abord d’assumer ses responsabilités dans le cadre des conventions internationales tant pour la gestion de l’aérodrome de Bâle-Mulhouse que pour celui de Genève. Il doit également honorer les engagements nationaux pris pour la réalisation du nouvel aéroport de Notre-Dame des Landes ou l’extension foncière des plates-formes lui appartenant comme à Lyon-Saint-Exupéry. Enfin, une partie notable des interventions concernent l’outre-mer : soutien à certains exploitants d’aérodromes d’État (Cayenne, Nouméa), préparation du transfert d’aérodromes de Polynésie française, exploitation d’aéroports en régie. Dans ce cadre, le rôle de l’État est essentiel pour l’impulsion d’une politique des transports intermodale et soucieuse à la fois de l’environnement et de l’aménagement du territoire. À la suite des décentralisations intervenues ou en cours, il n’est responsable progressivement que des seuls équipements majeurs (grands ports maritimes et ports autonomes, ports d’intérêt national outre-mer, réseau fluvial magistral, quelques aéroports d’État), il lui revient d’orienter résolument son action en faveur du développement des modes de transport alternatifs à la route et donc des préoccupations de développement durable. Comme pour les infrastructures de transports ferroviaires et collectifs, l’AFITF apporte les financements nécessaires aux projets d’infrastructures fluviales et portuaires, soit sous forme de cofinancement auprès du maître d’ouvrage, soit à l’État sous forme de fonds de concours au présent programme, notamment pour la réalisation des contrats de projet.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ###### ACTION n° 12 Entretien et exploitation du réseau routier national
 
@@ -879,7 +848,6 @@ L’action « Entretien et exploitation du réseau routier national » regroupe 
 - d’autre part, en période de crise, à contribuer à la coordination de l’action des services publics et à remettre le réseau en état d’être circulé dans les meilleures conditions de sécurité et de délai. Le centre national des ponts de secours participe à cette mission : cet organisme peut en effet, dans les situations de crise, mettre en place des ponts de secours sur le réseau routier national ou celui des collectivités territoriales. L’amélioration de la sécurité des infrastructures a pour objet de traiter les défauts de sécurité de l’infrastructure en service. Elle regroupe des opérations de correction définies à la suite de l'analyse détaillée des accidents (programmes d'aménagements de sécurité et opérations issues de la démarche SURE – Sécurité des usagers sur les routes existantes) ainsi que des programmes spécifiques, tels que la lutte contre la dangerosité des obstacles latéraux. Depuis 2008, ces opérations sont financées par l’Agence de financement des infrastructures de transports de France.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 203 Infrastructures et services de transports 41 -->
 
 ###### 2). Sur le réseau concédé
 
@@ -910,14 +878,12 @@ L’action « Soutien, régulation, contrôle, sécurité des services de transp
 Le secteur des transports terrestres, qui génère directement plus de 900 000 emplois, est composé pour près de la moitié d’entreprises de moins de 50 salariés. Les professionnels concernés, en particulier les PME, doivent être en mesure de s’adapter aux mutations importantes de l’activité : réglementations européennes et internationales, droit de la concurrence, professionnalisation et évolution des métiers. L’État joue un rôle de soutien pour les professionnels dans cette  démarche d'adaptation. Dans le domaine ferroviaire, Réseau ferré de France doit se développer pour renforcer son rôle dans les missions qui lui ont été confiées par la loi du 13 février 1997 pour la gestion du réseau ferré et permettre à tout opérateur autorisé d’accéder aux équipements et prestations nécessaires pour circuler. L’État doit organiser les conditions d’un accès équitable au réseau pour les opérateurs ferroviaires ; c’est le sens de la création de l’autorité de régulation indépendante qui doit être opérationnelle en 2010.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 L’État doit aussi s’attacher à favoriser le développement des modes de transport alternatifs à la route, de telle sorte qu’ils soient en situation de répondre, là où ils sont pertinents, aux exigences de l’économie et de la protection de l’environnement. C’est une des clés du développement durable du système de transport. Les concours financiers franco-italiens à l’autoroute ferroviaire alpine (AFA) ont ainsi permis d’assurer un transport sur des wagons spécifiques dont le succès s'est confirmé, ce qui permet d'envisager le remplacement du service expérimental actuel par un véritable service commercial, pérenne financièrement et économiquement, plus fréquent et exploité sur un plus long itinéraire jusqu'à la région lyonnaise. D’autres projets sont en place, comme l’autoroute ferroviaire Perpignan/Luxembourg dont le service doit être conforté, ou en cours de montage, comme le projet d’autoroute ferroviaire atlantique. Enfin, l’État a renouvelé en 2008 son régime d’aides au transport combiné, en place depuis 2003, consistant à accorder une aide financière aux transports par la route utilisant sur une partie de leur parcours un mode alternatif. Il constitue l’outil principal d’intervention en faveur de l’intermodalité en matière de fret, ce qui justifie la progression des moyens qui lui sont consacrés. Par ailleurs, avec la décentralisation complète de l'organisation des transports publics locaux, l’État a pour rôle d'assurer une cohérence d’ensemble des services de transports publics, ferroviaires et collectifs, et plus généralement, dans la suite des conclusions du Grenelle de l'environnement, des politiques locales de déplacements. À ce titre, il doit mettre en place les outils destinés à renforcer le rôle des autorités organisatrices de transports et leur coordination dans les bassins communs de mobilité et à favoriser l'intermodalité dans les déplacements. Il veille à la fois à pérenniser le cadre permettant la mise en place des ressources financières nécessaires au fonctionnement et au développement des services de transport décidés par les autorités organisatrices et à renforcer leurs compétences pour la mise en place de politiques locales des déplacements et de la mobilité organisant au mieux la complémentarité entre les modes de transport. L’État doit enfin veiller à la prise en compte des objectifs des autres politiques publiques (cohésion sociale, aménagement du territoire, accessibilité des personnes handicapées) dans les politiques de déplacements. En particulier, il compense à la SNCF un certain nombre de tarifs sociaux, notamment en faveur des familles nombreuses et des apprentis, qu’il lui demande d’appliquer. 2. La définition des règles économiques et sociales et le contrôle de leur respect
 
 La réglementation des transports est largement d’origine communautaire et s’inscrit dans le cadre d’une libéralisation des trafics et d’un marché unique communautaire. L’État contribue, au sein des instances européennes, à l’évolution de cette réglementation, fait évoluer le cadre législatif et réglementaire, notamment via les transpositions de textes communautaires, et a en charge le contrôle de son respect sur le territoire national par les entreprises résidentes et non-résidentes. La directive 2003/88 relative à l’aménagement du temps de travail a ainsi conduit, lors de sa transposition aujourd’hui accomplie, à compléter et modifier la législation et la réglementation applicables à l’ensemble du secteur des transports. L’État exerce un rôle de contrôle sur les opérateurs publics de transport. Il veille notamment à ce que les services publics soient assurés par ces entreprises dans les meilleures conditions de coûts et de qualité de service. Il est également le garant de la pérennité et du développement de ces entreprises. Conformément à la loi n° 82-1153 du 30 décembre 1982 modifiée d’orientation des transports intérieurs (LOTI), le transport de marchandises et de voyageurs doit être organisé au moindre coût pour la collectivité, dans le cadre d’une concurrence loyale entre les différents modes de transport et entre les entreprises. L’État a la responsabilité du contrôle du respect de la réglementation et l’exerce par ses différents corps de contrôle, dont, pour ce qui concerne le ministère en charge des transports, les contrôleurs des transports terrestres dans les DRE ou DREAL. L’État doit ainsi d’une part, veiller aux conditions d’emploi, de formation et de travail des salariés, au développement du dialogue social, à la sécurité et au respect des règles de concurrence et, d’autre part, veiller à la mise en œuvre des sanctions prises à l’encontre des entreprises qui contreviendraient aux réglementations en vigueur. De même, il veille à ce que les usagers des transports terrestres de voyageurs bénéficient de la continuité du service public que leur garantit une application complète des dispositions de la loi du 21 août 2007. Enfin, la directive sur les contrôles routiers (directive 2006/22 du 15 mars 2006) augmente les exigences minimales imposées aux États : transposée en 2007, elle détermine désormais le niveau de cette activité. Le contexte réglementaire ferroviaire européen a été principalement marqué par la transposition par les États membres de la directive 91/440/CEE ainsi que des premiers « paquets ferroviaires » dans l'objectif d'accroître l'efficacité du secteur ferroviaire par la libéralisation de ce mode de transport.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 203 Infrastructures et services de transports 43 -->
 
 La directive 91/440/CEE a posé un principe de séparation entre la gestion de l'infrastructure ferroviaire et l'exploitation des services ferroviaires, qui a conduit en 1997 à la création en France du gestionnaire d'infrastructure, Réseau ferré de France. Ce gestionnaire a notamment la responsabilité de répartir les capacités d’infrastructures du réseau ferré national et de veiller à assurer la meilleure utilisation de ces infrastructures. Le premier « paquet ferroviaire » publié le 15  mars 2001 et transposé par le décret n° 2003-194 du 7 mars 2003 relatif à l'utilisation du réseau ferré national a poursuivi l'ouverture du transport de fret à la concurrence, en étendant les droits d'accès des opérateurs à la partie nationale du réseau de transport européen de fret ferroviaire. Il a exigé la mise en place d'un organisme de contrôle afin de garantir un accès équitable et non discriminatoire au réseau ferré ainsi qu'un égal niveau de prestation aux entreprises ferroviaires. En France, cette mission a été dévolue dans un premier temps au ministre chargé des transports appuyé par la Mission de contrôle des activités ferroviaires. La régulation des activités ferroviaires sera prochainement confiée à une autorité indépendante dotée de la personnalité morale et de pouvoirs. Il s'agit d'une mesure essentielle du projet de loi relatif à l'organisation et à la régulation des transports ferroviaires et portant diverses mesures relatives aux transports, en cours d'adoption par le Parlement. Le second « paquet ferroviaire » adopté en 2004 par le Conseil et le Parlement européen et transposé par la loi n° 2006-10 du 5 janvier 2006 relative au développement et à la sécurité des transports et le décret n° 2006-368 du 28 mars 2006 modifiant le décret n° 2003-194 précité a achevé la libéralisation du transport ferroviaire de marchandises. Celle-ci est effective sur le réseau ferré national depuis le 31 mars 2006. Ce « paquet ferroviaire » est aussi à l'origine de la création d'une agence ferroviaire européenne, chargée de piloter les travaux techniques en matière de sécurité et d’interopérabilité, installée à Valenciennes et de la création, dans chaque État membre, d'une autorité de sécurité chargée de veiller au respect des règles relatives à la sécurité et à l'interopérabilité des transports ferroviaires. En France, il s'agit de l'Établissement public de sécurité ferroviaire. Un troisième « paquet ferroviaire » adopté par le Conseil et le Parlement européen en 2007 prévoit l'ouverture à la concurrence des services de transport ferroviaire international de voyageurs avec un cabotage encadré. Il harmonise également les réglementations nationales en matière de certification des conducteurs de trains et celles concernant les droits et les obligations des usagers des services de transport. Le projet de loi précité assure la transposition des mesures législatives de ce paquet et prévoit l'ouverture mentionnée à compter du 13 décembre 2009. 3. La sécurité des services de transports terrestres
 
@@ -936,7 +902,6 @@ France (RFF), des inspections de sécurité sur chaque franchissement pour déte
 L’objectif de ce programme est de diviser par 2 le nombre d’accidents aux passages à niveau en 10 ans. Plus spécifiquement, sur le traitement des passages à niveau, la réalisation des aménagements identifiés lors des inspections sur le réseau routier national non concédé a commencé en 2009. Pour les passages à niveau situés hors du réseau routier national, une charte « Pour une politique de sécurité sur les passages à niveau » signée le
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 24 juin 2009 entre l’État, RFF et l’Association des départements de France prévoit la mise en œuvre d’inspections de sécurité, favorise les diagnostics communs entre les gestionnaires routiers et ferroviaires et établit un financement conjoint des investissements nécessaires au traitement de la sécurité de ces passages. S’agissant de la sécurité des transports ferroviaires, l’adoption des directives communautaires du second paquet ferroviaire (cf. ci-dessus) a entraîné d’importants changements du cadre législatif et réglementaire pour permettre aux différents acteurs du secteur ferroviaire, notamment les entreprises ferroviaires assurant le transport de fret, d’exercer valablement leur droit. L’entrée en vigueur des dispositions communautaires précitées a ainsi conduit à la création à compter du 1er janvier 2006 de l’Établissement public de sécurité ferroviaire (EPSF) chargé de veiller au respect des règles relatives à la sécurité et à l’interopérabilité des transports ferroviaires et, en particulier, de la délivrance et du contrôle des autorisations d’exercice d’activité ferroviaire, notamment du certificat de sécurité. L’EPSF fait l’objet d’une présentation spécifique dans le volet « opérateurs ». Le dispositif est complété par des mesures réglementaires sur la sécurité des circulations ferroviaires et sur l’interopérabilité du système ferroviaire. ACTION n° 14 Soutien, régulation et contrôle dans les domaines des transports fluviaux, maritimes et aériens
 
@@ -955,7 +920,6 @@ concurrence loyale. Secteur de libre concurrence, hormis le cabotage national li
 Le développement du transport fluvial, du transport maritime à courte distance (cabotage maritime) et des autoroutes de la mer répond à cette volonté de report modal. Ainsi, l’appel à projets commun d’autoroute de la mer sur la façade Atlantique-Manche-Mer du Nord a-t-il été lancé et l'exploitation des premières lignes devrait être effective fin 2009/début 2010. Parallèlement, le dispositif d’aide au démarrage de nouvelles lignes maritimes à courte distance continue d’apporter ponctuellement son soutien.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 203 Infrastructures et services de transports 45 -->
 
 Concernant le transport combiné fluvial, le régime d’aides a été reconduit en 2008, après accord de la Commission européenne, au vu des résultats obtenus. Ce dispositif est commun avec celui mentionné à l’action « Soutien, régulation, contrôle et sécurité des services de transports terrestres ».
 
@@ -974,7 +938,6 @@ L’action « Stratégie et Soutien » a été mise en place pour faciliter et r
 - des organismes consultatifs autonomes relevant du champ du programme : une réorganisation du dispositif existant jusqu'alors est en cours, suite au décret n° 2009-620 du 6 juin 2009 qui n'a pas reconduit certains d'entre eux ; le remplacement du Conseil national des transports et du Conseil supérieur du service public ferroviaire par une nouvelle instance plus légère est prévue. En matière d’études et prospective, la direction générale conduit son action dans le cadre des priorités exprimées dans les conclusions du Grenelle de l’environnement. Elle s'appuie sur la composante nationale du réseau scientifique et technique (services techniques centraux dépendant de la direction générale et établissements publics à vocation économique, scientifique ou technique) et met en œuvre le volet transport du plan d'évolution des Centres d’étude techniques de l’Équipement (CETE), afin d'investir dans les nouveaux enjeux de transports durables et d'accompagner l’externalisation des compétences en matière d'ingénierie routière.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Les principaux axes d'action sont les suivants :
 
@@ -993,7 +956,6 @@ Les principaux axes d'action sont les suivants :
 - promotion du développement des techniques nouvelles au niveau national, contribution au rayonnement international et repérage des bonnes pratiques au niveau communautaire, de l’OCDE ou au niveau mondial. La direction générale conduit également un ensemble d’études générales pour éclairer les choix politiques nationaux, le plus souvent en partenariat avec d’autres acteurs publics ou professionnels : connaissance du secteur et de son évolution, déterminants de l'intermodalité et du report modal, sécurité et sûreté dans les transports, impacts environnementaux en termes, notamment, d'émissions de gaz à effet de serre et d’externalités et accessibilité aux services de transport sont parmi les thèmes majeurs retenus. Elle concourt également au développement d’un axe de recherche et innovation en prolongement du programme de recherche dans les transports terrestres PREDIT pour la mise en œuvre de projets innovants.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 203 Infrastructures et services de transports 47 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1023,7 +985,6 @@ Cet indicateur permet d’apprécier le coût kilométrique de construction cons
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Précisions méthodologiques
 
@@ -1077,7 +1038,6 @@ Précisions méthodologiques
 Il est rappelé que le dépassement moyen élevé de 2007 était lié au dépassement concernant la LGV Est européenne, mise en service en juin 2007. Ce dépassement avait fait l’objet en 2004 d’une mission du Conseil général des ponts et chaussées en expliquant les raisons et précisant  celles qui dépendaient du maître d’ouvrage et celles qui lui étaient extérieures. L’avancement des opérations a permis de consolider les montants de la liste 2008 ainsi que les prévisions 2009. Les prévisions pour les années 2009 et 2010 devront être confirmées. L’augmentation du coût de l’opération de mise au gabarit GB1 de la ligne entre Modane et Culoz et du tunnel du Fréjus/Mont-Cenis est liée d’une part au renforcement des mesures de sécurité du chantier réalisé dans le tunnel sous circulation, d’autre part à des difficultés techniques imprévisibles à l’origine (présence d ‘amiante dans le ballast) et enfin au décalage dans le temps de la réalisation du chantier dû en partie au retard des travaux côté italien. Les effets du plan de relance se font sentir sur ces deux années avec un nombre accru de prévisions de mises en service (St Gilles-Pornic, bouchon ferroviaire de Bordeaux, tram-train de Mulhouse, Antibes-Cagnes…). S’agissant des opérations portuaires, l’augmentation des coûts du projet d’extension du Port Est de la Réunion résulte, d’une part, des révisions de prix à la suite notamment de l’augmentation importante des coûts des matériaux et, d’autre part, d’aléas techniques et d’évènements extérieurs (dragages complémentaires, retard des travaux lié aux contraintes techniques particulières). Source des données : RFF, GPM Marseille, DDE, VNF 1.1.2 Evolution des coûts de construction des opérations routières mises en service Précisions méthodologiques : Ce sous-indicateur mesure, pour l’ensemble des opérations de développement du réseau routier national mises en service au cours de l’année, le taux moyen d’évolution du coût de construction entre le coût fixé au moment de la déclaration d’utilité publique (DUP) et le coût final constaté à la mise en service, ramené aux mêmes conditions économiques par application de l’index général des travaux publics TP01 sur les mandatements annuels des opérations. Analyse et commentaires sur les prévisions : La quasi absence de dérive du coût des opérations routières mises en service entre 2006 et 2008 ne peut être extrapolée comme représentative de la tendance moyenne sur une longue période de l’évolution prévisionnelle des coûts. Ce résultat d’ensemble s’accompagne d’ailleurs de disparités significatives entre les opérations, certaines dégageant des économies, d’autres subissant des augmentations. Une certaine volatilité annuelle existe donc compte tenu des opérations particulières mises en service. Compte tenu des résultats prévisionnels en 2009 et 2010, l’objectif cible à l’horizon 2011 est fixé à 5%. Cette ambition d’une maîtrise encore plus fine des coûts s’accompagne de la mise en œuvre d’outils et de procédures complémentaires aux fins d’une amélioration de la maîtrise des coûts et des délais dans le cadre de la circulaire du 7 janvier 2008 relative aux opérations d’investissement routier. L’effet conjoncturel des conditions économiques de l’année 2009 et des prévisions 2010 ne remettent pas en cause cette analyse sur la tendance de fond, même si les résultats des appels d’offre de travaux sur ces deux années peuvent conduire à des réductions de coûts. Champs : Opérations de développement du réseau routier national non concédé Sources des données : Système d’informations financières DGITM (Direction générale des Infrastructures, des Transports et de la Mer).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 203 Infrastructures et services de transports 49 -->
 
 ###### INDICATEUR 1.2 : Intérêt socio-économique des projets mis en service
 
@@ -1096,7 +1056,6 @@ Précisions méthodologiques
 1.2.1 Somme des bénéfices actualisés des opérations ferroviaires, fluviales, maritimes et portuaires par euro public investi Précisions méthodologiques : Cet indicateur concerne les opérations devant faire l'objet d'une évaluation économique, environnementale et sociale en application de l'article 14 de la loi n°82-1153 du 30 décembre 1982 d'orientation des transports intérieurs (opérations d'un montant supérieur à 83,1 M€). Pour le domaine ferroviaire, les opérations prises en compte au titre de l'année n sont celles qui ont donné lieu à la signature d'une convention de réalisation cette même année. Ces opérations feront en outre l'objet d'une évaluation socio-économique complète au plus tard cinq ans après leur mise en service (« bilan LOTI »). La méthode d'évaluation des grands projets d'infrastructures a été modifiée par l'instruction cadre ministérielle du 25 mars 2004 et sa mise à jour du 27 mai 2005 qui prend en compte les conclusions du rapport du Commissariat au plan du 21 janvier 2005. L'une des principales modifications apportées est de substituer au taux d'actualisation de 8% utilisé jusqu'à présent un taux d'actualisation de 4%, de procéder désormais à une analyse détaillée des risques qui pèsent sur les projets, et de prendre en compte la contrainte de financement public (prise en compte du coût d'opportunité des fonds publics). L'indicateur agrégé intègre donc des chiffres issus des deux méthodes, car l'application rigoureuse de ces dernières devrait aboutir à des chiffres sensiblement identiques (l'analyse et la valorisation détaillées des risques pris en compte dans la nouvelle méthode venant se substituer à la prime de risque forfaitaire qui ressortait, implicitement, de l'application d'un taux de 8 %).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 La cible fixée pour 2011 (> 0,3) correspond à la valeur retenue pour le coût d'opportunité des fonds publics. Informations complémentaires : Les données détaillées ayant servi au calcul de l'indicateur sont données à titre d'information dans le tableau ci-dessous. L’avancement des études a permis de lever les incertitudes sur les dates de signature des conventions de réalisation des opérations mentionnées dans les prévisions 2009, permettant ainsi de calculer l’indicateur correspondant.
 
@@ -1133,7 +1092,6 @@ Précisions méthodologiques
 Compte tenu des fortes disparités des caractéristiques des opérations routières, un coût kilométrique théorique est reconstitué sur la base d’une route neuve à 2x2 voies de 10 kilomètres de longueur aux caractéristiques normalisées représentatives d’une moyenne nationale en termes d’éléments fonctionnels (échangeurs, rétablissements routiers …). Les opérations d’investissement sur le réseau non concédé prises en compte sont celles qui sont mises en service sur une période glissante de deux ans entre juillet de l’année n-2 et juin de l’année n d’établissement du projet annuel de performances (soit de juillet 2007 à juin 2009 au titre du projet annuel de performances pour 2010) permettant ainsi de tenir compte du délai d’établissement des bilans financiers des opérations et de disposer d’un nombre plus important d’opérations prises en compte afin de constituer un échantillon statistiquement plus représentatif.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 203 Infrastructures et services de transports 51 -->
 
 Les coûts sont actualisés à l’aide de l’index TP01 (index général des travaux publics) et ramenés à la même base de référence, en valeur janvier 2006, aux fins de comparaison possible des valeurs annuelles successives de l’indicateur. Les coûts internes à l’administration au titre notamment du suivi et de la maîtrise d’œuvre des opérations ne sont pas pris en compte dans le coût réel des opérations. La nature des marchés passés par les sociétés concessionnaires ne permettant pas d'obtenir les données analytiques nécessaires au calcul de l’indicateur sur le réseau concédé, cet indicateur porte exclusivement sur les opérations de développement du réseau routier national non concédé. Analyse et commentaires sur les prévisions : L’évolution de cet indicateur qui a connu régulièrement des révisions de ses prévisions s’inscrit dans un contexte global d’exigences sociales croissantes en faveur de la protection de l’environnement des grandes infrastructures de transports. En cela, l’objectif 2011 d’une quasi stabilisation du coût kilométrique de construction des infrastructures routières à 2x2 voies est très ambitieux et suppose des gains de productivité. Champs : Opérations de développement du réseau routier national non concédé Sources des données : Système d’information du SETRA (service d’études sur les transports, les routes et leurs aménagements) sur le coût des opérations. OBJECTIF n° 2 : Améliorer l’entretien et la qualité des infrastructures de transports
 
@@ -1150,7 +1108,6 @@ Deux sous-indicateurs mesurent les opérations de régénération et les opérat
 Cet indicateur comprend cinq sous-indicateurs concernant, d'une part, l’état des structures de chaussées et des ouvrages d’art du réseau routier national et, d'autre part, l'état des voies du réseau ferré national. 2.2.1 et 2.2.2. État des structures de chaussées sur RRN sur le réseau non concédé et le réseau concédé : Ces sous-indicateurs mesurent l’état structurel des chaussées sur le réseau routier national concédé et non concédé. L’objectif du gestionnaire du réseau est de préserver la valeur d’usage de la route et d’ajuster sa politique d’entretien pour éviter la dépréciation de ce patrimoine dont il a la responsabilité.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 2.2.3 et 2.2.4. État des ouvrages d’art sur RRN : Ces sous-indicateurs caractérisent l’état des ouvrages d’art du réseau routier national concédé et non concédé en prenant en compte à la fois la pérennité de la structure (génie civil) et celle des équipements de sécurité pour les usagers et les riverains. 2.2.5. État des voies du réseau ferré national : Ce sous-indicateur caractérise l’état moyen des voies du réseau ferré national, pour la partie (voies de catégorie UIC 1 à 6) qui supporte l'essentiel du trafic. Il ne donne pas d’indication sur l’état des autres sous-systèmes de l’infrastructure ferroviaire tels que la signalisation, les ouvrages d’art ou la caténaire.
 
@@ -1180,7 +1137,6 @@ Précisions méthodologiques et commentaires : La hausse constatée en 2008 est 
 Précisions méthodologiques et commentaires : Les calculs prennent en compte, conformément aux dispositions de la convention de gestion de l'infrastructure (CGI) 2007-2010 entre RFF et la SNCF, les évolutions des indices de références. La baisse de l'inflation générale, qui est l'un des index d'actualisation du montant de la CGI, a un effet positif sur le coût des opérations d’entretien. Toutefois, les valeurs indiquées pour les années 2009 et suivantes ne prennent pas en compte l'impact potentiel de la réforme des retraites sur les coûts de la SNCF. Source des données : Réseau Ferré de France.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 203 Infrastructures et services de transports 53 -->
 
 ###### INDICATEUR 2.2 : Etat des ouvrages routiers et ferroviaires
 
@@ -1207,7 +1163,6 @@ Précisions méthodologiques : La démarche « Image qualité des chaussées du 
 Précisions méthodologiques : Cet indicateur relatif à l’état structurel des ouvrages d’art se limite aujourd’hui aux ponts, son extension aux ouvrages de soutènement étant envisagée pour l’avenir. La démarche « Image qualité des ouvrages d’art du réseau routier national (IQOA) », mise en œuvre depuis 10 ans environ, permet d’évaluer l’état des ouvrages d’art du réseau routier national à partir de catalogues de désordres permettant de les classer suivant leur état et d’identifier ceux susceptibles de poser des problèmes structurels. Un tiers des ouvrages est inspecté chaque année. L’ensemble des données recueillies par la démarche lQOA est traduit par un classement de l’état des ouvrages d’art allant de 1 (ouvrages en bon état apparent) à 3 (ouvrages dont la structure est altérée et nécessite des travaux de réparation, sans caractère d’urgence). Un classement en catégorie 3U est attribué aux ouvrages dont la structure est gravement altérée et qui nécessite des travaux de réparation urgents liés à l’insuffisance de capacité portante de l’ouvrage ou à la rapidité d’évolution des désordres. L'indicateur de l'état des ouvrages d'art du réseau routier national représente la proportion de la surface totale des ouvrages d’art dont la structure peut-être considérée en « bon » état (c’est à dire classés en catégorie 1 et 2) , par opposition aux ouvrages dont la structure est qualifiée d’altérée ou de gravement altérée et qui sont classés en catégories 3 ou 3U. Seuls les ouvrages d’art inspectés sont pris en compte dans le calcul de l’indicateur. Concernant le réseau concédé, la prise en compte à partir de 2007 de certains ouvrages de faible portée, notamment hydrauliques, a conduit à un ajustement de la valeur de l‘indicateur par rapport aux données 2005 et 2006 inhérente à la seule modification du périmètre considéré. Analyse et commentaires sur les prévisions : La stabilisation de l'état des ouvrages d'art du réseau national non concédé se confirme. Pour le réseau concédé, les dispositions contractuelles affinées dans les contrats d’entreprises permettent d’attendre encore une amélioration par rapport au très haut niveau de qualité actuel. Champs : Réseau routier national non concédé et concédé. Sources des données : Système d’Information Image Qualité des Ouvrages d’Art (IQOA) géré par le SETRA et données des sociétés concessionnaires d’autoroutes.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ###### 2.2.5 État des voies du réseau ferré national
 
@@ -1236,7 +1191,6 @@ Précisions méthodologiques
 Précisions méthodologiques : Cet indicateur est établi annuellement à l’aide d’une enquête réalisée par le CREDOC auprès d’un échantillon représentatif d’usagers. Cette enquête a notamment pour objet de mesurer la satisfaction des usagers sur le niveau de service offert en distinguant les autoroutes concédées et celles non concédées. Compte tenu de l’hétérogénéité des caractéristiques des différentes catégories de voies du réseau routier national non concédé, seule la comparaison des autoroutes des réseaux concédé et non concédé apparaît représentative. Analyse et commentaires sur les prévisions : Les résultats de l’enquête pour 2008 ont montré une dégradation du sentiment de satisfaction difficile à expliquer puisque les gestionnaires (Directions interdépartementales des routes et sociétés concessionnaires) n'ont pas diminué les moyens mis en œuvre. L'hypothèse avancée dans le RAP 2008 évoque la dégradation de l'environnement économique. Dans un contexte de même nature, il a été décidé de maintenir la prévision 2009 sur le réseau routier national mais de diminuer celle du réseau autoroutier concédé car cet indicateur avait connu une chute plus forte. Champs : Réseau autoroutier concédé et non concédé Sources des données : Enquête annuelle réalisée par le CREDOC
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 203 Infrastructures et services de transports 55 -->
 
 ###### 2.3.3 et 2.3.4 Taux de disponibilité du réseau ferroviaire
 
@@ -1263,7 +1217,6 @@ Le taux de contrôle des transports routiers de matières dangereuses correspond
 Cet indicateur, exprimé en pourcentage, rend compte du nombre d’infractions à la réglementation européenne sur le temps de conduite et le temps de repos constatées lors des contrôles sur route ou en entreprise par rapport au nombre de journées contrôlées (données relevées sur les disques des appareils de contrôle analogiques ou sur les appareils de contrôle numériques à bord des véhicules ou bien en entreprise).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ###### INDICATEUR 3.1 : Taux de contrôle des transports routiers de matières dangereuses
 
@@ -1298,7 +1251,6 @@ Dans le cadre de la politique de réduction des gaz à effet de serre conformém
 - Part modale des transports non routiers (voyageurs et marchandises) - Volume de transport combiné par fer, voie fluviale et cabotage maritime rapporté aux aides en transport combiné,
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 203 Infrastructures et services de transports 57 -->
 
 - Part de marché des grands ports maritimes sur leurs façades respectives.
 
@@ -1337,7 +1289,6 @@ Analyses et commentaires sur les prévisions :
 Les prévisions 2008, 2009 et la cible 2011 avaient été établies en partant de l’hypothèse que la croissance du trafic des véhicules particuliers est de 0,6% par an (constat réalisé en 2007) et que celle des transports collectifs (fer et route) progresse en moyenne de 3,5% par an (prévision moyenne). La prévision 2009 a été recalée pour tenir compte des changements de mobilité intervenus en 2008 en raison du contexte de crise économique. En effet, il a été observé en 2008 un recul de l’usage des véhicules particuliers (-1,1%) et un accroissement de l’utilisation des modes de transport collectif (+5% en moyenne). Il en résulte les nouvelles prévisions suivantes pour l’année 2009 : pas d’augmentation de l’usage des voitures particulières et poursuite de l’augmentation de la fréquentation moyenne des transports collectifs (+3,5%). Il n’est pas exclu que la crise ait un effet de tassement de la mobilité. Ainsi pour l’année 2010, l’hypothèse émise est une quasi-stabilité de la mobilité globale avec un léger tassement de l’usage de l’automobile (-1%) et une poursuite de l’accroissement de l’utilisation des transports collectifs urbains et ferroviaires au même niveau qu’en 2009 (+3,5%).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Infrastructures et services de transports Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 4.1.2 et 4.1.3 Part modale du transport ferroviaire dans le transport intérieur terrestre de marchandises et part modale du transport fluvial dans le transport intérieur terrestre de marchandises :
 
@@ -1378,14 +1329,12 @@ UTI = unité de transport intermodal type conteneur ou semi-remorque. Analyses e
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 203 Infrastructures et services de transports 59 -->
 
 Précisions méthodologiques
 
 Analyses et commentaires : 2008 : les résultats pour 2008 sont pratiquement au même niveau que ceux de 2007. Les conflits sociaux qui ont accompagné la mise en place de la réforme portuaire ont joué à la baisse s’agissant du trafic de conteneurs. L’actualisation des prévisions pour l’année 2009 tient compte des effets de la crise qui pèse sur les résultats du début d’année. L’année 2010 devrait voir la part des ports français augmenter avec les effets de la réforme de la gouvernance des terminaux et la politique volontariste des investissements contractualisés et du plan de relance portuaire. Sources des données : les données proviennent de 33 ports européens et des grands ports maritimes métropolitains. La fréquence d’obtention des résultats est annuelle.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1409,7 +1358,6 @@ Analyses et commentaires : 2008 : les résultats pour 2008 sont pratiquement au 
 Les personnels travaillant pour le programme « Infrastructures et services de transport » figurent dans le programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » sont identifiés dans l'action miroir n°8 « Personnels œuvrant pour les politiques du programme Infrastructures et services de transport » de ce programme. Le responsable du programme «Infrastructures et services de transport » effectuera la répartition de ces moyens entre les différents services centraux et déconcentrés qui concourent à sa politique, dans le cadre du dialogue de gestion avec les responsables des « budgets opérationnels de programme » (BOP). Une application ministérielle spécifique a été développée et déployée, afin de suivre et de rendre compte précisément des moyens effectivement consacrés par les services aux différents programmes, dont «Infrastructures et services de transport ». Ils comprennent les effectifs en charge des transports des services déconcentrés (services transports et services de maîtrise d’ouvrage dans le domaine routier dans les directions régionales de l’environnement, de l’aménagement et du logement (DREAL), parcs de l’équipement dans les directions départementales de l’équipement et de l’agriculture (DDEA), bientôt directions départementales des territoires (DDT), services de navigation, directions interdépartementales des routes et du réseau technique de l’équipement - principalement service d’études sur les transports, les routes et leurs aménagements, centre d’études des tunnels, centre d’études des transports maritimes et fluviaux, service technique des remontées mécaniques et des transports guidés - ainsi que les effectifs de la direction générale des infrastructures, des transports et de la mer, hormis ceux de la direction des affaires maritimes œuvrant pour le programme « Sécurité et Affaires Maritimes ». Pour 2010, ils représentent un total de 22 808 ETPT.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 61 -->
 
 Les principales évolutions apportées en 2010  portent sur :
 
@@ -1434,7 +1382,6 @@ Ce secteur dispose d'environ 21% effectifs prévus en 2010, dont plus de 80% son
 - l’entretien des ports qui relèvent de l’État (DOM) se traduisant par des opérations de dragage des accès et d’entretien des ouvrages portuaires ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### Entretien et exploitation du réseau routier national (action 12 du programme 203)
 
@@ -1471,7 +1418,6 @@ Les effectifs affectés à ces missions représentent près de 6% des ETPT. Ces 
 - contrôle de la mise en œuvre de la réglementation applicable aux transports routiers tant au niveau de la bonne application du code du travail que des normes techniques.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 63 -->
 
 Soutien, régulation et contrôle dans les domaines des transports fluviaux, maritimes et aériens (action 14 du programme 203)
 
@@ -1507,12 +1453,10 @@ Les contrats de plan État-Régions pour 2000-2006 ont été remplacés par les 
 - l’AFITF étant un opérateur principal de ce programme, une présentation détaillée de son financement figure dans le volet « opérateurs » en fin du projet annuel de performances. La programmation 2009 (prévue dans le budget primitif de l’Agence) s’est élevée à 791,8 M€ en AE (dont 172 M€ pour les CPER routiers et 619,8 M€ pour les contrats de projet non routiers) et 1 052 M€ en CP (dont 410,8 M€ pour le routier et 641,2 M€ pour le non routier). Cette année, comme en 2009, ces montants incluent une part de crédits correspondant au plan de relance de l’économie. En effet, le volet « infrastructures » de ce plan prévoit notamment une accélération de l’exécution du volet ferroviaire des contrats de projet, à hauteur de 218,9 M€ d’AE. Au terme de cet exercice, le taux de réalisation du volet transports des contrats de projets sera globalement de 41,8 % (hors matériel roulant), ce qui est très proche du taux théorique d’avancement (la participation de 400 M€ pour le matériel roulant Île-de-France a été intégralement engagée dès 2007). Les prévisions budgétaires pour 2010 de l’AFITF prévoient une tranche équivalente d’engagements pour les contrats de projet (hors plan de relance) et en diminution normale concernant le financement de la fin des CPER routiers. Cet effort est complété par les opérations fluviales sur le réseau à grand gabarit financées par Voies navigables de France en utilisant une partie de la subvention que lui verse le programme « Infrastructures et services de transport » dans le cadre de la contractualisation en cours de négociation. La contractualisation en matière de transport dépasse en fait le cas des CPER proprement dit et des contrats de projets, puisque sont développés, d’une part en matière routière les plans de modernisation des itinéraires (PDMI) prenant le relais des CPER anciens, d’autre part en matière ferroviaire, les plans « rail » signés par certaines régions, inclus globalement dans les enveloppes CPER. La contractualisation outre-mer :
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Les contrats de projet signés entre l’État et les régions d’outre-mer (Guadeloupe, Guyane, Martinique et Réunion) comportent également un volet transport, notamment portuaire. Ils représentent, pour la période 2007-2013 un engagement de l’État de 27 M€, dont 20,5 M€ pour le portuaire. La mise en place des crédits ne saurait être linéaire, car souvent le contrat retient un ou deux grands projets, le financement est alors mis en place lorsque ce projet est prêt. Au terme des engagements effectués de 2007 à 2009, les contrats de la Guyane et de la Martinique affichent un taux de réalisation supérieur à la moyenne, alors que les projets de la Réunion n’ont pas encore vraiment fait l’objet d’engagements. Compte tenu des aléas de la programmation locale, il n’est pas possible de déterminer à l’avance quels engagements seront nécessaires en 2010.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 65 -->
 
 <!-- tableau id=p065-t173 pages=65 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1539,7 +1483,6 @@ Pour des raisons informatiques, le montant de 1 920 745 571 € (case 3) ne corr
 La prévision du solde des engagements non couverts par des CP au 31/12/2010 (case 8) correspond au nouveau périmètre du programme 203 « Infrastructures et services de transports » datant de 2009.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### JUSTIFICATION PAR ACTION
 
@@ -1572,7 +1515,6 @@ Aucun crédit n’est prévu en 2010 pour l’action : ses ressources sont const
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 67 -->
 
 ###### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1597,7 +1539,6 @@ Les infrastructures de transport terrestres et maritimes sont désormais financ�
 - 60 000 000 € en AE et CP correspondent aux avances sur marchés décidées en 2009 dans le cadre du plan de relance et dont a bénéficié le programme IST, qui n'aura donc pas à les appeler auprès de l'AFITF en 2010. Cette subvention sert à couvrir globalement le programme d’intervention de l’AFITF qui est précisé dans le chapitre « opérateurs ». Elle est localisée dans la présente action du programme « Infrastructures et services de transport » en raison, d’une part, de la vocation multimodale de l’AFITF, qui répartit des ressources essentiellement d’origine routière vers l’ensemble des modes de transport et, d’autre part, du caractère dominant des projets ferroviaires (lignes à grande vitesse et aménagement pour le fret notamment) dans son programme.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p068-t202 pages=68 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1634,7 +1575,6 @@ La prévision de fonds de concours venant abonder les moyens de l’action « In
 - le financement apporté par l’AFITF pour les investissements de mise aux normes du réseau (mise en sécurité des passages à niveau et des tunnels, accessibilité, remplacement du système de radio sol-train actuel par le GSM-R...) qui ne génèrent pas de ressources supplémentaires et ne peuvent donc être financés dans le cadre de « l'article 4 ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 69 -->
 
 Le tableau ci-après décrit l’évolution des principaux flux financiers HT entre RFF, l'État et les entreprises ferroviaires (essentiellement la SNCF, aujourd'hui), telle qu’elle est traduite dans les comptes de Réseau ferré de France.
 
@@ -1667,7 +1607,6 @@ Depuis leur restructuration en 2004 et jusqu'en 2008, les subventions budgétair
 - la maîtrise des coûts de maintenance du réseau dans le cadre des objectifs fixés par le contrat de performance pluriannuel (2008-2012), qui donne à RFF et à la SNCF (en tant que gestionnaire d’infrastructure délégué) la visibilité nécessaire pour mieux organiser la réalisation des programmes d'entretien et de renouvellement, faire évoluer les méthodes de travail pour gagner en productivité et optimiser ainsi les dépenses. En cohérence avec les dispositions du contrat de performance État-RFF, les concours de l'État sont, depuis la LFI 2009, attachés non plus à l'utilisation qu'en fait RFF (régénération, entretien, désendettement) mais à l'équilibre économique, pour le gestionnaire d'infrastructure, de l'utilisation du réseau par les différents types de services ferroviaires. Ils se répartissent donc ainsi en 2010 :
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - 1 489,3 M€ pour le financement de l'utilisation du réseau ferré national par les trains régionaux de voyageurs (« TER ») ; ce montant correspond au montant de la redevance d'accès instituée dans le cadre de la réforme de la tarification qui, selon le décret n°97-446 du 5 mai 1997 modifié relatif aux redevances d'utilisation du réseau ferré national, est facturé par RFF à l'État, sauf en Île-de-France (en effet, la tarification de l'infrastructure avait été établie dès l'origine au coût complet pour les services « Transiliens ») ;
 
@@ -1702,7 +1641,6 @@ Les crédits de fonctionnement inscrits sur cette action sont d’abord destiné
 Quatre aérodromes sont des régies directes de l’État : ceux de Mayotte-Dzaoudzi-Pamandzi, de Saint-Pierre-Pointe-Blanche à Saint-Pierre-et-Miquelon et de Wallis-Hihifo à Wallis et Futuna pour l’Outre-mer et l’aérodrome d’Aix-les-Milles en métropole. Les crédits de fonctionnement courant de ces plateformes sont inscrits dans ce cadre et sont nécessaires pour y assurer les missions qui incombent à l’État, notamment celles relevant de la sécurité et de la sûreté dont les coûts évoluent avec la réglementation.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 71 -->
 
 1,7 M€ en AE et CP sont prévus à ce titre, évalués à partir des dépenses effectivement constatées lors des derniers exercices.
 
@@ -1727,7 +1665,6 @@ Les fonds de concours venant abonder les moyens de l’action sont évalués à 
 Les crédits d'investissement sur le réseau fluvial non confié à VNF et sur les infrastructures portuaires sont intégralement portés par l'AFITF, qui fait l'objet d'un développement spécifique dans la partie « opérateurs ». Ainsi, hormis les crédits versés directement par l’AFITF à VNF ou aux grands ports maritimes pour les grands projets (Seine-Nord-Europe, Fos 2XL…), l’essentiel des interventions fait l’objet de fonds de concours en provenance de l'AFITF (80,5 M€ en AE et 51,3 M€ en CP). Ces montants correspondent en partie à la part de l’État dans les contrats de plan État-régions (en CP uniquement) et surtout dans les contrats de projets (en AE et CP) pour les volets portuaire et fluvial (hors VNF) ; ils sont complétés par les tranches annuelles du plan de relance portuaire décidé par le Gouvernement dans le cadre de la réforme des grands ports maritimes mise en œuvre en application de la loi du 4 juillet 2008 et dont le montant - 174 M€ sur 5 ans - complète l’enveloppe inscrite pour les ports dans les contrats de projets pour 2009-2013. Depuis le transfert effectif des ports d'intérêt national de métropole aux collectivités territoriales, seuls les ports des DOM perçoivent des fonds de concours en provenance de collectivités territoriales et de chambres de commerce et d'industrie pour le financement de leurs infrastructures portuaires. Les prévisions de financements FEDER rattachés, également pour les infrastructures portuaires, ont également diminué du fait de la décentralisation. Infrastructures aéroportuaires
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 10 400 000€ en AE et 8 327 000 € en CP sont prévus pour les dépenses d’investissements concernant des infrastructures aéroportuaires appartenant à l’État et exploitées en régie et celles relatives à des interventions foncières sur des aéroports concédés. A - Opérations d’investissements en cours : 0 € en AE et 872 000 € en CP Les financements permettent d’achever des opérations d’investissement engagées qui mettent en jeu la sécurité de certains aérodromes concédés et la poursuite des études d’ingénierie (aérogare et piste longue de Mayotte). B - Opérations nouvelles d’investissements : 10 400 000 en AE et 7 455 000 en CP Les opérations retenues concernent des aérodromes d’État exploités en régie et la poursuite des acquisitions foncières de l’aéroport Notre-Dame des Landes.
 
@@ -1757,7 +1694,6 @@ L’État français doit procéder à l’acquisition de terrains dans les limit
 57,2 M€ en AE et en CP sont prévus pour l'entretien des infrastructures et l'exploitation des ouvrages des grands ports maritimes. Ces crédits correspondent à la contribution de l’État au titre des dépenses effectuées par ces établissements publics, notamment pour l’entretien des ouvrages extérieurs et des accès (dragage) désormais budgétisés hors taxe, compte tenu de la modification de la réglementation fiscale en matière de subvention aux établissements publics. Ces crédits sont en augmentation de près de 6 M€ par rapport à 2009 dans le cadre de l'effort financier mis en œuvre par l'État pour accompagner le plan de relance portuaire et la loi du 4 juillet 2008 portant réforme portuaire. Ils couvriront au terme de cinq ans les dépenses effectives à hauteur de 75 M€. A titre d'indication sur l'utilisation de ces crédits, la répartition entre ces ports métropolitains est en 2009 (arrondis) : 14,7 % de l'enveloppe totale pour Dunkerque, 15,3 % pour Le Havre, 22 % pour Rouen, 22,8 % pour Nantes-Saint-Nazaire, 2,6 % pour La Rochelle, 20,2 % pour Bordeaux et 2,4 % pour Marseille. Les travaux de dragage conduits dans les ports relevant de la compétence de l’État sont réalisés au travers des moyens du  groupement d’intérêt économique (GIE) Dragages-Ports. Le schéma directeur de ce groupement contribue à une rationalisation et une modernisation du parc de dragues permettant d'améliorer la productivité du dragage. Celle-ci reste toutefois dépendante :
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 73 -->
 
 - du coût du carburant (414, 63 €/m3 en 2007, 539,16 €/m3 en 2008), qui représente près du quart du montant global des coûts d’exploitation ;
 
@@ -1782,7 +1718,6 @@ b-  55 000 000 € en AE  sont prévus pour l’aéroport Notre Dame des Landes.
 La construction du nouvel aéroport du Grand Ouest à Nantes Notre Dame des Landes a été déclarée d’utilité publique par décret du 9 février 2008. La réalisation est prévue dans le cadre d’une concession couvrant les aéroports existants de Nantes Atlantique et Saint-Nazaire Montoir, l’aéroport de Nantes Atlantique ayant vocation à être à usage restreint au bénéfice du pôle industriel aéronautique de Nantes dès l’ouverture du nouvel aéroport. Afin de permettre la signature du contrat de concession au second semestre 2010, un montant de 55 M€ d’AE est inscrit en PLF 2010 au titre de la participation de l’État à ce projet.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p074-t151 pages=74 -->
 - **Titre** : ACTION n° 12 : Entretien et exploitation du réseau routier national
@@ -1831,7 +1766,6 @@ L’action « Entretien et exploitation » comprend à la fois des crédits de f
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 75 -->
 
 ###### 2 - Les crédits de paiement s’élèvent à 399,1 M€.
 
@@ -1867,7 +1801,6 @@ Ce poste regroupe d’une part l’entretien préventif et d’autre part les gr
 Il s'agit de l'ensemble des activités programmées avant que les dégradations n'atteignent une gravité pouvant mettre en cause la conservation de la chaussée, la sécurité, le confort des usagers et l'intégrité de la couche de surface. Ces travaux sont réalisés sur des chaussées ne présentant pas d'importants défauts structurels et consistent en un renouvellement de la couche de surface. Ces activités doivent permettre d’éviter d’avoir à mettre en œuvre ultérieurement des opérations de grosses réparations très onéreuses. Ces dernières années, le taux de renouvellement annuel des couches de surface a été de l'ordre de 4 à 5 % de la surface totale des chaussées, soit un renouvellement tous les 20 ans en moyenne. Ce rythme est insuffisant pour des itinéraires dont le trafic lourd a fortement augmenté par rapport aux prévisions (cas des autoroutes non concédées, de la RN4, de la RN10, etc…) alors que les couches de surface ont une durée de vie optimale de 8 à 15 ans en fonction du trafic. Ceci explique en grande partie la diminution du pourcentage de chaussées en bon état structurel constatée depuis 2005. En 2008, l’augmentation significative des moyens consacrés à l’entretien préventif des chaussées a permis de porter le taux de renouvellement des surfaces de chaussées à 6 %. Le maintien dans la durée d’un tel taux, et donc de moyens budgétaires équivalents, permettrait leur renouvellement tous les 15 ans environ en moyenne. En 2009, grâce aux 70 millions d’euros supplémentaires ouverts en gestion au titre du plan de relance, le taux de renouvellement sera porté pour cette année là à 8 %. En 2010, le taux et la fréquence de renouvellement devraient revenir au niveau de référence de 2008.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### Les grosses réparations
 
@@ -1904,7 +1837,6 @@ Il s’agit des dépenses nécessaires :
 Les dotations successivement allouées ces dernières années ont permis d’éviter l’augmentation du taux d’ouvrages dont la structure est gravement altérée. Une dotation de 46 M€ est prévue en titre 5 pour le renforcement des ponts et murs pour 2010. Elle vise à réduire le nombre d’ouvrages classés 3U (ouvrage dont la structure est gravement altérée, et qui nécessite des travaux de réparation urgents liés à l’insuffisance de capacité portante de l’ouvrage) et à traiter l’apparition de pathologies nouvelles. A ce titre, cette dotation devrait permettre notamment d'effectuer des travaux sur le Pont du Dancourt (A34) à Donchery dans les Ardennes, sur le Pont de la Mulatière (A7) à Lyon dans le Rhône ou encore sur le pont des 4 Cèdres (A13) à Marne la Coquette dans les Yvelines.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 77 -->
 
 ###### D) Immobilier, radio et matériels techniques
 
@@ -1946,7 +1878,6 @@ Il s’agit de la maintenance des équipements des centres d’ingénierie et de
 700 700€ en AE et CP sont prévus pour permettre aux contrôleurs des transports terrestres d’assurer leurs missions. Ils couvrent leurs besoins en équipement (notamment pour leur sécurité) et la maintenance de leurs matériels de contrôle, notamment les dispositifs de pesée utilisés lors des contrôles routiers. Elle est calculée pour 2010 en reconduction des crédits consacrés en 2009, sur les bases suivantes :
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p078-t153 pages=78 -->
 | Objet de la dépense | Coût unitaire | Coût moyen | Nombre | Coût total (arrondi) |
@@ -2003,7 +1934,6 @@ Cette politique d’investissement traduit deux priorités :
 - la poursuite de la mise en place d’équipements permettant d’assurer l’efficacité et la sécurité des opérations de contrôle sur routes : mise en place de stations de mesure des charges (pesage des véhicules) et achat d’équipements dynamiques (signalisation), ainsi qu’achat et aménagement de véhicules adaptés au contrôle du transport routier. Chaque contrôleur des transports terrestres doit en effet être équipé d’un ordinateur portable, d’une carte numérique de contrôle lui donnant accès à des applications informatiques sécurisées, d’un moyen de liaison par GSM, d’un équipement vestimentaire de sécurité et d’une documentation accessible à distance. Chaque équipe de contrôle (2 ou 3 contrôleurs des transports) est dotée d’un véhicule spécifiquement aménagé et équipé d’une imprimante informatique, d’un système de signalisation routière, d’un système de pesage mobile, d’un terminal de paiement bancaire électronique. Ces équipements sont pour la plus grande partie payés dans l’année. Par ailleurs, 4 M€ en AE et 3 M€ en CP sont attendus sous forme de fonds de concours en provenance de l’AFITF pour l’aménagement des aires de contrôle.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 79 -->
 
 <!-- tableau id=p079-t243 pages=79 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2035,7 +1965,6 @@ Les crédits destinés au soutien du transport combiné sont ventilés sur deux 
 Les tarifs sociaux sont des tarifs préférentiels imposés par l’État dans le but de favoriser l’accès de certaines populations au transport ferroviaire. Ces tarifs sont nombreux (plus de 25) et s’appuient sur des textes souvent anciens et de natures juridiques très diverses. Ces tarifs concernent à la fois des abonnements et des billets. Les principaux tarifs sociaux portent, au titre des abonnements, sur les élèves, étudiants et apprentis et les trajets domicile-travail ; au titre des billets, sur les familles nombreuses et billets populaires de congés annuels. Parmi les tarifs sociaux mis en œuvre à la demande de l’État sur l’ensemble du réseau (hors Transilien), les familles nombreuses représentent en voyageurs kilomètres 37%, l’abonnement élève-apprenti 32%, le billet de congés annuels 21% alors que chacun des autres tarifs représente entre 0 et 3%. La part des tarifs sociaux dans le trafic total de la SNCF s’est érodée notamment du fait de la multiplication des tarifs commerciaux proposés par l’entreprise. Le manque à gagner pour la SNCF est compensé par l’État, au titre des circulations nationales, et par les conseils régionaux, autorités organisatrices de transport, au titre des circulations régionales, selon un mécanisme mis en place au moment du transfert de compétences en 2002. La SNCF pratiquant, du fait de sa politique commerciale, des tarifs moyens inférieurs à ceux homologués par l’État, ce dernier ne lui verse, à titre de compensation, que la différence entre un prix dit de « référence » tenant compte de la politique commerciale, et le prix moyen octroyé au titre de la tarification sociale. L'annonce d'une réforme possible du financement de ces tarifs a révélé au printemps 2008 la grande sensibilité à cette question. Le Président de la République a confirmé, le 11 avril 2008, le maintien des tarifs sociaux et de leur prise en charge par l'État. C'est pourquoi, le Gouvernement propose de reconduire en 2010 le niveau des crédits consacrés à cette subvention en 2009, soit 73,13 M€ en AE et CP. Promotion de la politique des transports
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p080-t317 pages=80 -->
 | Promotion de la politique des transports | Titre 6 – catégorie 3 |
@@ -2059,7 +1988,6 @@ Il est prévu une dotation de 1,543 M€ en AE et CP pour la contribution de l�
 - d'une part d'aménagements de sécurité des tunnels pour les rendre conformes aux nouvelles normes exigibles depuis l'accident du tunnel du Mont-Blanc - d'autre part de la part État du financement du traitement des passages à niveau préoccupants. Les incidents de ces dernières années, dont celui d’Allinges (74), ont montré l'actualité du danger que représentent les passages à niveau, notamment en circulation dense. Le Gouvernement a décidé de renforcer et accélérer la résorption (suppression) et le traitement (réaménagement, signalisation) de ces passages à niveau, notamment les nombreux passages croisant des voiries départementales : la charte « Pour une politique de sécurité sur les passages à niveau » signée le 24 juin 2009 entre l’État, RFF et l’Association des départements de France prévoit la participation de l’État, sur plusieurs années, au financement des investissements nécessaires au traitement de la sécurité de ces passages. ACTION n° 14 : Soutien, régulation et contrôle dans les domaines des transports fluviaux, maritimes et aériens
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 81 -->
 
 <!-- tableau id=p081-t238 pages=81 -->
 |  | Titre 2 | Hors titre 2 | Total |
@@ -2107,7 +2035,6 @@ Il est prévu une dotation de 1,543 M€ en AE et CP pour la contribution de l�
 Ces crédits sont destinés à la mise en œuvre de la part maritime et fluviale des aides au transport combiné. Sur ce secteur, le transport fluvial a connu une progression forte et dynamique notamment sur le trafic de conteneurs. Le trafic fluvial de marchandises a ainsi doublé en cinq ans avant que la crise économique ne vienne freiner cette progression.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Ces aides, reconduites en 2009 sont gérées sur le même principe et dans les mêmes conditions que celles accordées aux opérateurs ferroviaires, présentées sous l’action « régulation, contrôle, sécurité et sûreté des services de transports terrestres » ci-dessus. Elles bénéficient donc depuis 2009 du même effort dans le cadre du Grenelle de l'Environnement, et en 2010 de l’enveloppe supplémentaire allouée au titre de l’engagement national pour le fret ferroviaire. Soutien économique et social au transport fluvial
 
@@ -2127,7 +2054,6 @@ Ces aides, reconduites en 2009 sont gérées sur le même principe et dans les m
 L’État participe, en métropole ou outre-mer, au financement de l’exploitation de certaines liaisons aériennes déficitaires mais considérées comme indispensables à l’aménagement du territoire dans le cadre du dispositif des obligations de service public prévu par la réglementation communautaire applicable au secteur du transport aérien. En métropole et à Saint-Pierre et Miquelon, l’État intervient dans le cadre de conventions pluriannuelles (3 ou 4 ans sauf cas particulier) de délégation de service public (DSP) qui ont pour objectif de compenser le déficit d’exploitation des liaisons concernées. Pour chaque période annuelle d’exploitation, sont versés des acomptes et un solde, déterminé ex post en fonction des recettes et dépenses réellement enregistrées pendant la période considérée par le transporteur aérien délégataire. À l’exception de la desserte internationale de Saint-Pierre-et-Miquelon que l’État subventionne seul, la charge de la compensation versée au transporteur est partagée entre l’État et les personnes publiques locales concernées, le taux d’intervention de l’État étant fixé dans la limite d’un pourcentage déterminé en fonction de l’enclavement de la collectivité. La compensation à la charge de l’État est plafonnée à la moitié des recettes commerciales, sauf dans le cas des enclavements les plus forts où elle peut atteindre 80 %. Compte tenu de ces modalités de financement, les montants de subvention sur la durée de chaque convention sont prévisibles, ainsi que leur calendrier de versement. En Guyane, le financement de la desserte aérienne intérieure qui, pour l’État, repose largement sur les mêmes principes, intervient selon des modalités différentes depuis le début de l’année 2007, le Conseil régional de la Guyane ayant fait le choix de mettre en place un régime d’aides sociales en substitution à une délégation de service public. De ce fait, la contribution financière de l’État est directement versée à la collectivité. Ce dispositif d’aides sociales a été renouvelé à compter du 1er juillet 2009 par une délibération du Conseil régional de la Guyane. Au 1er juillet 2009, l’État finance l’exploitation de douze liaisons aériennes en métropole, de deux en Guyane et de quatre entre Saint-Pierre-et-Miquelon et le Canada. Des obligations de service public imposent sur ces liaisons une desserte minimale, généralement de deux allers-retours quotidiens en métropole pour des gains de temps sur l’ensemble du trajet allant de 30 minutes à 2 heures. Cette politique, qui a permis le transport de 381 000 passagers en 2008, pour un coût moyen de 40 € par passager pour l’État, sera poursuivie en assurant le renouvellement des conventions arrivant à échéance en 2010.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 83 -->
 
 Les autorisations d’engagement en 2010 prévues pour le renouvellement de conventions représentent 24,7 M€ toutes taxes comprises dont 1 M€ pour la desserte intra-guyanaise, Les besoins en crédits de paiement sont évalués à 17,53 M€ toutes taxes comprises, répartis selon le tableau ci-dessous.
 
@@ -2165,7 +2091,6 @@ Fonds de concours : La prévision de fonds de concours et attributions de produi
 Les crédits de cette action recouvrent les moyens transversaux du programme, à savoir les crédits d'étude et de prospective d'une part, les crédits de fonctionnement de la direction générale des infrastructures, des transports et de la mer et des services et organismes rattachés au programme d'autre part.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### Études générales et prospective.
 
@@ -2188,7 +2113,6 @@ Sont regroupés à ce titre 21,56 M€ en AE et CP qui correspondent à des dép
 - le fonctionnement d'abord de la direction générale des infrastructures, des transports et de la mer elle-même et de ses services spécifiques (11,27 M€) : frais de déplacement des agents, formation continue, remboursement des mises à disposition, informatique spécifique (applications « métiers »), provision pour les contentieux... Certaines interventions s'étendent à l'ensemble du réseau des services déconcentrés œuvrant dans le champ du programme, comme les actions de formation continue « métiers » ou le contentieux lié à l'activité des services, d'autres correspondent au fonctionnement de services spécifiques comme les Directions interdépartementales des routes.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 85 -->
 
 - le fonctionnement et les moyens d'étude des services techniques centraux qui sont rattachés à la direction générale (8,77 M€) : le Service d’études sur les transports, les routes et leurs aménagements (SETRA), le Centre d'études techniques maritimes et fluviales (CETMEF), le Service technique des remontées mécaniques et des transports guidés (STRMTG), le Centre d’études des tunnels (CETU), le Centre national des ponts de secours (CNPS). C'est cette partie des crédits qui est abondée en cours d'année par des fonds de concours ou des attributions de produits, en rémunération de certaines prestations de ces services (publications...).
 
@@ -2197,7 +2121,6 @@ Sont regroupés à ce titre 21,56 M€ en AE et CP qui correspondent à des dép
 Ces crédits correspondant à des besoins permanents sont en stricte reconduction en euros courants.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2010 -->
 
 ## OPÉRATEURS
 
@@ -2232,7 +2155,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2010 Infrastructures et services de transports OPÉRATEURS Programme n° 203 87 -->
 
 ###### EMPLOIS DES OPÉRATEURS
 
@@ -2252,7 +2174,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2010 -->
 
 ###### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2273,7 +2194,6 @@ Les ressources de l’AFITF proviennent principalement du secteur autoroutier :
 - une partie du produit des amendes du dispositif de contrôle et de sanction automatisés des infractions au code de la route, (200 M€ au BP 2009). Après consommation de la dotation de 4 milliards d’euros, les recettes pérennes sont insuffisantes pour assurer le financement du programme d’infrastructures nécessaire, notamment à la suite de la loi de programmation du Grenelle de l’environnement. Des recettes nouvelles sont prévues, dont la principale est l’éco-taxe sur le poids lourds circulant sur le réseau routier non concédé, instituée par l’article 153 de la loi de finances pour 2009, qui devrait rapporter pour l’AFITF, en année pleine, 880 M€, déduction faite des frais de collecte et des reversements aux collectivités territoriales. Mais ces recettes nouvelles n'étant pas immédiatement disponibles, le complément de recettes est apporté par une subvention d'équilibre du budget général figurant depuis 2009 au programme « Infrastructures et services de transports ». Pour 2010, son montant prévu s’établit à 980,3 M€ ; sa détermination est explicitée dans la partie « justification au premier euro » du présent projet annuel de performances. Les perspectives pour 2010
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2010 Infrastructures et services de transports OPÉRATEURS Programme n° 203 89 -->
 
 Pour 2010, le budget prévisionnel de l’AFITF devrait être de 2 673 M€ comprenant 331 M€ de CP au titre du plan de relance, pour honorer les engagements pris en 2009. Il n’est pas encore possible de détailler, à l’époque où est rédigé le présent document, le montant définitif et la ventilation précise du budget primitif que sera amené à voter le conseil d’administration. Ce budget permettra en tout état de cause de poursuivre le financement de grandes opérations d'infrastructures lancées depuis 2005, notamment des LGV en cours de construction, des contrats de plan État-Région (2000-2006) et des contrats de projet (2007-2013) signés en 2007, des plans de développement et de modernisation des itinéraires, ainsi que d’un certain nombre d’investissements de développement ou de sécurité dans les domaines routier, ferroviaire, portuaire, fluvial et multimodal, les transports collectifs et l’aménagement et la protection du littoral. Ces crédits permettront notamment de couvrir, en 2010 :
 
@@ -2310,7 +2230,6 @@ Turin ;
 - le financement des investissements prévus dans le cadre de l’engagement national sur le fret ferroviaire. L’objectif est de consacrer plus de 62 % des crédits de paiement de l’AFITF aux modes ferroviaire, fluvial et maritime, et moins de 38 % aux infrastructures routières. Tous ces moyens traduisent à la fois l’orientation du Gouvernement en faveur d’une poursuite des grands projets d’infrastructures pour un meilleur aménagement du territoire et sa volonté de rééquilibrage effectif entre les modes de transport, dans la perspective d'un bilan écologique amélioré de l’ensemble du secteur et d’une plus grande contribution au développement durable, conformément à la loi de programmation relative à la mise en œuvre du Grenelle de l'environnement.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p090-t170 pages=90 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2350,7 +2269,6 @@ Loire, LGV-est – 2ème phase, LGV Sud-Europe-Atlantique/Bouchon ferroviaire de
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2010 Infrastructures et services de transports OPÉRATEURS Programme n° 203 91 -->
 
 <!-- tableau id=p091-t144 pages=91 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2383,7 +2301,6 @@ La comparaison du compte financier 2008 et du budget primitif 2009 fait bien app
 Le budget de l'AFITF est orienté vers le financement des grands projets d'infrastructure : ses dépenses courantes sont limitées au minimum (rémunération des personnels, locaux et mobiliers, immobilisations informatiques). Les fonctions de membre du conseil d’administration ne sont pas rémunérées. Les dépenses d’intervention prévues initialement en 2009 ont été augmentées avec l’intervention du plan de relance de l’économie, dont plusieurs sous-actions sont mises en œuvre par l’intermédiaire de l’AFITF, les crédits du plan de relance venant compléter les crédits déjà prévus. Le tableau ci-après illustre les grandes catégories d’interventions de l’AFITF dans le cadre de son budget primitif 2009, en identifiant la contribution mise en œuvre au titre du plan de relance de l’économie.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p092-t113 pages=92 -->
 | Interventions AFITF (CP 2009) | BP 2009 | Dont PRE |
@@ -2420,7 +2337,6 @@ Au total, 61 % des crédits dont le versement est prévu au budget primitif sont
 (1) La réalisation 2008 reprend la présentation du RAP 2008. L'AFITF bénéficie depuis l’origine d'une convention de mise à disposition du ministère prévoyant jusqu'à 3,5 ETP : 3 devraient être effectivement pourvus en 2009. Cette convention règle les modalités de remboursement des coûts correspondants. Depuis fin 2008, l’AFITF a recruté directement 1,3 ETP, dont un agent auparavant mis à disposition par La Poste.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2010 Infrastructures et services de transports OPÉRATEURS Programme n° 203 93 -->
 
 ###### EPSF - ETABLISSEMENT PUBLIC DE SÉCURITÉ FERROVIAIRE
 
@@ -2448,7 +2364,6 @@ Il n'y a pas de financement budgétaire direct de l’État à l’EPSF, les res
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p094-t131 pages=94 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2490,7 +2405,6 @@ La masse salariale (salaires bruts + charges + taxes liées aux rémunérations)
 (1) La réalisation 2008 reprend la présentation du RAP 2008. La progression des effectifs de l'EPSF correspond à une montée en régime progressive depuis sa création, par des recrutements de personnels expérimentés en provenance de la fonction publique, de la SNCF, de la RATP ou du secteur privé (tous sous contrat de droit privé). Les chiffres indiqués correspondent à un effectif prévu au 31 décembre de l’année et non aux ETP présent en moyenne dans l’année. Compte tenu de la montée en charge des effectifs de cet établissement de création récente, le plafond d’emplois fixé à l’EPSF se traduit en pratique par un effectif maximum autorisé en fin d’année. La cible initialement prévue de 110 ETP devrait ainsi être atteinte en 2009 ; elle correspond aux missions actuelles de l’établissement.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2010 Infrastructures et services de transports OPÉRATEURS Programme n° 203 95 -->
 
 ###### VNF - VOIES NAVIGABLES DE FRANCE
 
@@ -2526,7 +2440,6 @@ La contribution de l'État prévue pour 2010 est constituée :
 - d’une subvention de 4,9 M€ pour le fonctionnement des services de l'État mis à disposition. L’ensemble constitue la subvention pour charges de service public du programme « infrastructures et services de transports », susceptible d’être affectée par la réserve de précaution prévue lors du projet de loi de finances pour 2009.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Infrastructures et services de transports Programme n° 203 OPÉRATEURS PLF 2010 -->
 
 Pour 2010, la contribution de l’État est par ailleurs abondée au titre du plan de relance de l’économie (2009-2010) retracé au sein du programme n° 315, à hauteur de 50 M€ en crédits de paiement. Il est rappelé que VNF bénéficie, en 2009, de 100 M€ d’AE au titre du plan de relance de l’économie et de 50 M€ de CP. Enfin, le plan de relance de l’économie retient également un financement de 20 M€ assuré par l’AFITF au profit du projet Seine-Nord Europe, dont 13 M€ de crédits de paiement en 2010. Les transferts à hauteur 0,8 M€ du programme « Infrastructures et services de transports » correspondent à la mise en œuvre par VNF du plan d’aide 2008-2012 de l'État aux transporteurs fluviaux de marchandises, dont la reconduction a été décidée par la loi de programmation relative au Grenelle de l’environnement du 3 août 2009.
 
@@ -2563,7 +2476,6 @@ Pour 2010, la contribution de l’État est par ailleurs abondée au titre du pl
 Le budget de l’établissement s’exécute en droit constaté. Les subventions de l’État sont précisées dans les comptes de résultat et tableau de financement prévisionnels plus haut. En 2009 et 2010, il fait apparaître l’intervention au titre du plan de relance de l’économie, auquel VNF apporte sa contribution en accélérant des travaux de mise aux normes, notamment sur les barrages. Les « autres subventions et dotations » sont versées par les financeurs autres que l'État : collectivités territoriales, Union Européenne et autres organismes, notamment au titre de leur contribution relative aux contrats de projets État - Régions ou au projet de canal Seine-Nord Europe. L’augmentation de ces ressources est essentiellement due à la montée en charge du projet Seine-Nord Europe. Les « ressources fiscales » correspondent au produit de la taxe hydraulique. Les « ressources propres et autres » sont notamment constituées des redevances domaniales pour 24,5 M€, des péages pour 13,0 M€ et d'autres ressources pour 19,3 M€ (dont produits financiers, produits exceptionnels et autres).
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2010 Infrastructures et services de transports OPÉRATEURS Programme n° 203 97 -->
 
 ###### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2597,7 +2509,6 @@ La structure des dépenses de l’opérateur fait apparaître des dépenses de p
 (1) La réalisation 2008 reprend la présentation du RAP 2008. Les personnels des services de navigation mis à disposition de VNF ne sont pas rémunérés par le programme « Infrastructures et services de transport », mais par le programme « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » qui constitue le programme support de la mission « Écologie, développement et aménagement durables ». Ces emplois relèvent au sein de ce programme de l’action 8 : « Personnels œuvrant pour le programme "Infrastructures et services de transport ». Leur évolution est conforme à l'objectif de rationalisation de l’exploitation décidée dans le cadre de la révision générale des politiques publiques et aux objectifs des contrats d’objectifs passée entre l’État et VNF.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Infrastructures et services de transports Programme n° 203 ANALYSE DES COÛTS PLF 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2656,7 +2567,6 @@ Stratégie et soutien
 Stratégie et soutien
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2010 Infrastructures et services de transports ANALYSE DES COÛTS Programme n° 203 99 -->
 
 <!-- tableau id=p099-t168 pages=99 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2695,7 +2605,6 @@ Ce programme regroupe la masse salariale et les crédits des fonctions soutien t
 Il mène des actions mutualisées pour le compte des programmes de la mission. Il dispose à cet effet des crédits de fonctionnement transversaux à l’administration centrale, des crédits de fonctionnement des services déconcentrés non spécialisés, ainsi que de la masse salariale des agents relevant de la mission ; il contribue, à ce titre, à la mise en œuvre du programme « Infrastructures et services de transports ».
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Infrastructures et services de transports Programme n° 203 ANALYSE DES COÛTS PLF 2010 -->
 
 ###### MODALITÉS DE VENTILATION DES CRÉDITS DE SOUTIEN
 
@@ -2728,7 +2637,6 @@ Le programme « Infrastructures et services de transports », créé en 2009 par
 # PROGRAMME 207
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2010 Sécurité et circulation routières Programme n° 207 103 -->
 
 ###### PROGRAMME 207
 
@@ -2748,7 +2656,6 @@ Le programme « Infrastructures et services de transports », créé en 2009 par
 <!-- /sommaire -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Sécurité et circulation routières Programme n° 207 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2791,7 +2698,6 @@ Les jeunes sont également concernés par les accidents des deux roues motorisé
 Enfin, dans nos villes, il est nécessaire de renforcer le respect mutuel des usagers et mieux organiser le partage de la route en renforçant la sécurité des usagers vulnérables (démarche du code de la rue).
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 207 Sécurité et circulation routières 105 -->
 
 ###### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2810,7 +2716,6 @@ Enfin, dans nos villes, il est nécessaire de renforcer le respect mutuel des us
 ###### INDICATEUR 2.3 Taux des jeunes conducteurs impliqués dans un accident corporel
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Sécurité et circulation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2839,7 +2744,6 @@ Enfin, dans nos villes, il est nécessaire de renforcer le respect mutuel des us
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 207 Sécurité et circulation routières 107 -->
 
 ###### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2866,7 +2770,6 @@ Enfin, dans nos villes, il est nécessaire de renforcer le respect mutuel des us
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Sécurité et circulation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p108-t237 pages=108 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2888,7 +2791,6 @@ Enfin, dans nos villes, il est nécessaire de renforcer le respect mutuel des us
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 207 Sécurité et circulation routières 109 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2912,7 +2814,6 @@ Action n°02 (47,45%)
 Action n°03 (43,30%)
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Sécurité et circulation routières Programme n° 207 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ###### PRÉSENTATION DU PROGRAMME
 
@@ -2951,7 +2852,6 @@ ACTION n° 02 : Démarches interministérielles et communication
 ACTION n° 03 : Éducation routière
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 207 Sécurité et circulation routières 111 -->
 
 ###### PRÉSENTATION DES ACTIONS
 
@@ -2984,7 +2884,6 @@ On appelle conduite guidée l’utilisation de systèmes d’assistance à la co
 L’aspect réglementaire concerne les trois composantes de la sécurité routière. Pour les véhicules, les études portent sur leur réglementation technique. Ces travaux de recherche pré-réglementaires et réglementaires s’inscrivent dans le cadre de l’évolution des directives de l’Union européenne. Pour le conducteur, la réglementation traite toute la partie du code de la route ayant trait à la conduite automobile. Quant à la réglementation pour la partie circulation routière, il s’agit essentiellement de celle liée à la signalisation routière et des travaux récemment engagés sur les déplacements en ville autour de la notion du code de la rue. L’action comprend enfin l’activité support des autres actions du programme qui regroupe en particulier la gestion financière des crédits, la gestion des ressources humaines de la DSCR en liaison avec la direction des ressources humaines (DRH), et les activités de soutien de la DISR et DSCR.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Sécurité et circulation routières Programme n° 207 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ###### ACTION n° 02 Démarches interministérielles et communication
 
@@ -3023,7 +2922,6 @@ L’action est menée dans le cadre de directives communautaires applicables à 
 Un effort particulier est fait pour rendre solvables les jeunes de 16 à 25 ans de manière à leur permettre de préparer l’examen au permis de conduire avec le dispositif du permis à un euro par jour mis en place en partenariat avec les banques et les écoles de conduite.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité et circulation routières 113 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3058,7 +2956,6 @@ Le niveau de réalisation atteint en 2008 a été actualisé sur la base du bila
 L’année cible correspond aux objectifs énoncés par le Président de la République lors du comité restreint à la sécurité routière du 21 décembre 2007 de moins de 3 000 morts en métropole en 2012. Les mêmes objectifs de décroissance du nombre de morts ont été fixés pour les départements d’outre-mer. Source des données : ONISR.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Sécurité et circulation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ###### INDICATEUR 1.2 : Nombre annuel de blessés hospitalisés à plus de 24 heures (France métropolitaine et départements d’outre-mer)
 
@@ -3101,7 +2998,6 @@ Suite à la fusion des objectifs 1 et 2 figurant dans les précédents documents
 La directive européenne 2006-216 CE donne le cadre juridique de l’action engagée.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité et circulation routières 115 -->
 
 Les indicateurs retenus sont :
 
@@ -3147,7 +3043,6 @@ Précisions méthodologiques
 Cout unitaire = Coût total / Nombre de permis Le numérateur (coût total) intègre la masse salariale correspondant aux activités d’examen (avec CAS Pension) ainsi que les frais de déplacement, de fonctionnement et de formation initiale et continue. Le dénominateur (nombre de permis) correspond aux permis moto, lourd et permis B délivrés suite aux examens pratiques. Observations : L'un des objectifs de la réforme du permis de conduire est d'augmenter le taux de réussite en première présentation. Cela doit se traduire par la délivrance d'un nombre de permis plus important sans pour autant augmenter sensiblement le nombre des examens pratiques.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Sécurité et circulation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 L’indicateur de coût qui figurait dans les précédents documents budgétaires concernait l’examen pratique du permis conduire (épreuves plateau + conduite). Il a été remplacé dans le PAP 2010 par le coût unitaire d’obtention du permis de conduire qui doit permettre une meilleure évaluation de l’efficience du système et, à terme, de la réforme du permis de conduire.
 
@@ -3203,7 +3098,6 @@ Sources des données : DSCR et DDE.
 [^50]: 50 €
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité et circulation routières 117 -->
 
 Précisions méthodologiques
 
@@ -3214,7 +3108,6 @@ Le niveau de réalisation atteint en 2008 a été actualisé sur la base du bila
 Le suivi de cet indicateur est désormais réalisé à un an, deux ans et trois ans pour un meilleur suivi de l’accidentalité des jeunes dont la diminution est une priorité en matière de sécurité routière.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Sécurité et circulation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3248,7 +3141,6 @@ Action 2
 11%
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité et circulation routières 119 -->
 
 <!-- tableau id=p119-t173 pages=119 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3275,7 +3167,6 @@ Action 2
 Cependant, lors de cette bascule, des opérations sont restées dans le giron du programme 207 alors qu'elles auraient dû migrer vers le programme 203. Le montant des AE sur années antérieures non couvertes par des paiements au 31/12/2008 concernant ces opérations s'élève à 3 264 985 €. Cette situation fera l’objet d’une régularisation lors de la prochaine bascule au début de l’exercice 2010.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Sécurité et circulation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Aussi, le montant des engagements sur années antérieures non couvertes par des paiements au 31/12/2008 concernant réellement le programme 207 s’établit en réalité à 11 909 396 € (opérations sur centres d'examens du PC et dettes sur études et fonctionnement courant) et non à 64 610 971 €.
 
@@ -3298,7 +3189,6 @@ Le montant des CP 2009 et 2010 permettant de couvrir ces engagements s’élève
 Au regard de ces éléments, la prévision du solde des engagements non couverts par des CP au 31/12/2010 est estimée à 12 876 320 €.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité et circulation routières 121 -->
 
 ###### JUSTIFICATION PAR ACTION
 
@@ -3347,7 +3237,6 @@ Ce montant se décompose de la manière suivante :
 - les frais liés à l’impression, au routage et au stockage de l’ensemble des documents d’information et de communication sur l’ensemble des champs de la sécurité routière = 0,60 M€ ;
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Sécurité et circulation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - les dépenses relatives à la formation des agents du programme « sécurité et circulation routières » et à la formation spécifique des agents du ministère à la sécurité routière = 0,04 M€ ;
 
@@ -3402,7 +3291,6 @@ Une partie importante des études générales et de la recherche est pilotée pa
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité et circulation routières 123 -->
 
 ###### Études, expertises et expérimentations liées aux véhicules : 1,00 M€ en AE = CP
 
@@ -3443,7 +3331,6 @@ Concernant les services techniques centraux, sont comptabilisés les agents du C
 Ces crédits de fonctionnement se décomposent en moyens consacrés à la communication du grand public ainsi qu’à l’animation et au fonctionnement des actions locales.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Sécurité et circulation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### 1). Communication grand public : 15,07 M€ en AE=CP
 
@@ -3482,7 +3369,6 @@ Les 10% restant seront utilisés au niveau national pour le financement notammen
 Par ailleurs, un montant de 0,50 M€ est consacré à l’animation et au fonctionnement du réseau local des acteurs interministériels contribuant à la mise en œuvre de ces PDASR (Préfets, chefs de projet, coordinateurs, chargés de mission). Cela permet, notamment, d’assurer l’évolution et la maintenance du site Internet de l’action locale, par le biais duquel les acteurs locaux rendent compte de la mise en œuvre de leurs actions et peuvent échanger leurs expériences.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité et circulation routières 125 -->
 
 <!-- tableau id=p125-t167 pages=125 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3531,7 +3417,6 @@ Concernant les services techniques centraux, sont comptabilisés les agents du C
 En 2010, le nombre d’inspecteurs et délégués du permis de conduire et de la sécurité routière affectés dans les services « éducation routière » des services départementaux de l’État (DDT) sera de 1 386 agents.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Sécurité et circulation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3584,7 +3469,6 @@ Il s’agit des dépenses se rapportant au fonctionnement des réseaux des dél�
 - les frais de déplacement des IPCSR et des DPCSR liés à leurs formations initiales et continues ainsi qu’à la participation à des réunions, colloques et de congrès dans le cadre de réunions européennes (ex : CIECA – Commission Internationale des Examens de Conduite Automobile) ;
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité et circulation routières 127 -->
 
 - l’acquisition des carnets d’examens du permis de conduire ;
 
@@ -3646,7 +3530,6 @@ Le dispositif « Permis à un euro par jour » permet aux jeunes de 16 à 25 ans
 Depuis 2006 et la mise en place du dispositif, environ 80 000 jeunes par an bénéficient d’un prêt « Permis à un euro par jour ». Une caution doit être apportée par les parents ou un tiers.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Sécurité et circulation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Actuellement, le « Permis à un euro par jour » bénéficie davantage aux jeunes des classes moyennes dont l’entourage familial peut se porter caution, qu’aux jeunes issus de milieux défavorisés.
 
@@ -3684,7 +3567,6 @@ Les conventions signées avec les établissements bancaires précisant que le pa
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 207 Sécurité et circulation routières 129 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3745,7 +3627,6 @@ Démarches interministérielles et communication
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Sécurité et circulation routières Programme n° 207 ANALYSE DES COÛTS PLF 2010 -->
 
 ###### OBSERVATIONS
 
@@ -3784,7 +3665,6 @@ Le programme « Conduite et pilotage des politiques de l’écologie, de l’én
 - l’action « Politique et gestion des systèmes d'information et des réseaux informatiques », qui regroupe les crédits concernant l’informatique transverse (systèmes d’information des ressources humaines, maintenance et maîtrise d’ouvrage informatiques...), l’informatique de type métier étant prise en compte par les programmes sectoriels ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 207 Sécurité et circulation routières 131 -->
 
 - l’action « Politique des ressources humaines et formation », qui correspond aux crédits portant sur la gestion des agents à tous niveaux et aux crédits de formation transverses aux programmes ;
 
@@ -3819,7 +3699,6 @@ Le ministère a souhaité simplifier les principes de déversement de son progra
 # PROGRAMME 205
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2010 Sécurité et affaires maritimes Programme n° 205 133 -->
 
 ###### PROGRAMME 205
 
@@ -3839,7 +3718,6 @@ Le ministère a souhaité simplifier les principes de déversement de son progra
 <!-- /sommaire -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Sécurité et affaires maritimes Programme n° 205 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3866,7 +3744,6 @@ La sécurité maritime reste au cœur des priorités du programme « Sécurité 
 - l’objectif 3 « Mieux contrôler les activités maritimes et en particulier la pêche » consacre le rôle des affaires maritimes en matière de police administrative sur le littoral (environnement, plaisance, etc.) tout en mettant l’accent sur l’importance accrue de ses missions en matière de police des pêches (contrôle, coordination des services, etc.).
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 205 Sécurité et affaires maritimes 135 -->
 
 Ces objectifs stratégiques seront poursuivis par une administration des affaires maritimes réformée sur le littoral métropolitain, avec l'intégration au niveau départemental des services des affaires maritimes au sein de 21 directions départementales des territoires et de la mer (DDTM), et l'affirmation d'une politique maritime par façade au sein des quatre Directions interrégionales de la Mer (DIRM). Cette nouvelle organisation, qui devrait être effective au 1er janvier 2010, favorisera la synergie entre les services déconcentrés du MEEDDM, dans une perspective d'efficience et de maintien de la qualité de service rendu à l'usager. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3891,7 +3768,6 @@ INDICATEUR 2.3 Nombre de navires de commerce sous pavillon français armés par 
 ###### INDICATEUR 3.1 Taux d’infractions constatées à la pêche
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Sécurité et affaires maritimes Programme n° 205 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3924,7 +3800,6 @@ INDICATEUR 2.3 Nombre de navires de commerce sous pavillon français armés par 
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 205 Sécurité et affaires maritimes 137 -->
 
 ###### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3955,7 +3830,6 @@ INDICATEUR 2.3 Nombre de navires de commerce sous pavillon français armés par 
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Sécurité et affaires maritimes Programme n° 205 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p138-t237 pages=138 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3977,7 +3851,6 @@ INDICATEUR 2.3 Nombre de navires de commerce sous pavillon français armés par 
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 205 Sécurité et affaires maritimes 139 -->
 
 ###### DÉPENSES FISCALES3
 
@@ -4014,7 +3887,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Sécurité et affaires maritimes Programme n° 205 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -4044,7 +3916,6 @@ Action n°04 (7,34%)
 Action n°05 (7,03%)
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 205 Sécurité et affaires maritimes 141 -->
 
 ###### PRÉSENTATION DU PROGRAMME
 
@@ -4081,7 +3952,6 @@ La mer est un milieu spécifique, écologiquement sensible, emblématique de la 
 5). Soutien au programme commun à l’ensemble des services.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Sécurité et affaires maritimes Programme n° 205 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ###### MODIFICATIONS DE PÉRIMÈTRE DU PROGRAMME
 
@@ -4098,7 +3968,6 @@ ACTION n° 04 : Action interministérielle de la mer
 ACTION n° 05 : Soutien au programme
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 205 Sécurité et affaires maritimes 143 -->
 
 ###### PRÉSENTATION DES ACTIONS
 
@@ -4119,7 +3988,6 @@ Les aides à la navigation (plus de 6 500 en métropole) et la surveillance de l
 Sur le plan opérationnel, en application de la convention internationale COLREG (convention sur le règlement international pour prévenir les abordages en mer), des dispositifs de séparation de trafic (DST) ont été institués dans les zones où la circulation maritime est dense et dans les détroits, nationaux ou internationaux. Tel est le cas pour la France des zones d’Ouessant et de la pointe du Cotentin, et du détroit du Pas-de-Calais. Ce dernier DST enregistre annuellement le passage d’environ 250 navires par 24 heures en moyenne pour le trafic longitudinal (voie montante et descendante). À cela s’ajoutent les passages de navires traversiers de tous types et de toutes tailles (dont transbordeurs pouvant embarquer jusqu’à 2 000 passagers ou 20 millions de passagers par an, nombreux navires de pêche et navires de plaisance), ce qui porte le volume total du trafic à quelques 600 navires par jour.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Sécurité et affaires maritimes Programme n° 205 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Cette action globale en faveur de la sécurité et de la sûreté maritimes est déclinée par des services spécialisés :
 
@@ -4140,7 +4008,6 @@ L’élément humain est une composante essentielle et structurante du programme
 - veiller à la modernisation du droit social maritime par application du droit international et européen et une action exemplaire pour lutter contre le « dumping social » dans le cadre de la mondialisation, notamment au sein de l’Organisation maritime internationale (OMI), du bureau international du travail (BIT) ou à l’occasion des Conseils des ministres des transports européens ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 205 Sécurité et affaires maritimes 145 -->
 
 - mettre en œuvre les politiques du travail et de l’emploi, gérer et accompagner les adaptations du secteur ;
 
@@ -4171,7 +4038,6 @@ Le transport maritime est une activité confrontée à une concurrence internati
 - la possibilité d'opter pour un régime de taxation d'un bénéfice forfaitaire au tonnage en substitution du mode de calcul de droit commun de l’impôt sur les sociétés. À ces dispositifs budgétaires s’ajoute une action volontariste des pouvoirs publics pour la promotion du registre international français. Pour simplifier et faciliter les démarches des armateurs, un guichet unique a été créé avec l’administration des douanes en février 2006 et installé à Marseille. Ce service recueille et gère l’ensemble des demandes d’immatriculation et de francisation des navires du Registre international français (RIF), ainsi que les autres demandes relatives aux mouvements de la flotte, telles que les changements de registre d’immatriculation et les mutations de propriété. Le guichet unique est également chargé de l’information des armateurs et professionnels du « shipping » sur toutes questions liées au RIF. C’est un vecteur de promotion du pavillon français permettant de mieux informer les professionnels du secteur sur les dispositifs mis en place. ACTION n° 04 Action interministérielle de la mer
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Sécurité et affaires maritimes Programme n° 205 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 7,3 %
 
@@ -4190,7 +4056,6 @@ L’État exerce la souveraineté nationale, en cohérence avec les conventions 
 Les moyens mis à disposition du préfet maritime pour Polmar-mer sont principalement ceux de la Marine nationale (ministère de la défense).
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 205 Sécurité et affaires maritimes 147 -->
 
 Les moyens matériels mis à disposition des préfets de département pour la lutte à terre et sur le littoral relèvent principalement des 13 centres de stockage des services de l’équipement (centres prochainement rattachés aux futures Direction Interrégionales de la Mer). Le stock de matériel est constitué notamment de barrages flottants. Le linéaire de barrages pouvant être déployé à mi-2009 est de 46 400 mètres dont 39 200 en métropole. Une attention accrue aux moyens humains est à noter ces dernières années : préparation des personnels lors d'exercices programmés régulièrement, organisation de formations par la Direction des affaires maritimes au niveau central et, au niveau local, par les services maritimes des directions départementales de l’équipement et de l’agriculture (DDEA). Ces services contribuent à la mise en œuvre du dispositif Polmar-Terre, notamment au niveau départemental : mise en place des barrages flottants, participation à l'organisation du nettoyage du littoral, stockage et transport des déchets. Les services des affaires maritimes assurent, en tant que représentants du préfet maritime et du préfet terrestre, l’interface terre / mer de l’organisation de la lutte. Le dispositif se fonde également sur l’expertise du CEDRE (Centre de documentation, recherche et d’expérimentations sur les pollutions accidentelles des eaux) et du CETMEF/GPO (Centre d’études techniques maritimes et fluviales/ Groupe pollutions marines).
 
@@ -4201,7 +4066,6 @@ Les moyens matériels mis à disposition des préfets de département pour la lu
 L’action « Soutien au programme » regroupe des crédits qui contribuent au développement de politiques transversales des affaires maritimes (fonctionnement courant et immobilier des services déconcentrés des affaires maritimes, formation, communication, etc.). Elle assure également le soutien logistique aux services des affaires maritimes dont l’organisation doit évoluer en s’inscrivant dans une logique de mutualisation des services au sein du ministère. L’utilisation progressive par les services des nouvelles technologies de l’information au travers notamment des télé-déclarations et de la médecine à distance a également permis d’assurer un service à l’usager plus performant.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4226,7 +4090,6 @@ Précisions méthodologiques
 L’engagement du responsable de programme sur l’objectif à atteindre porte sur le ratio entre le nombre de personnes saines et sauves et le nombre des personnes impliquées. Les personnes mises hors de danger sont les personnes retrouvées et secourues (catégories statistiques SECMAR - secours maritime). Les personnes prises en compte par le dispositif sont les personnes retrouvées, secourues, disparues, décédées. Ne sont pas prises en compte les personnes tirées d'affaire par elles-mêmes. Leviers d’action pour améliorer la proportion de personnes sauvées par rapport aux personnes impliquées : les CROSS sont reconnus de plein droit au niveau international (convention de Hambourg) comme des centres de coordination de sauvetage maritime (CCSM). Leurs moyens d’actions font l’objet d’une adaptation constante à l’accroissement de leurs missions et à l’évolution de leur environnement à travers l’accomplissement de programmes de modernisation, d’actions de formation et d'amélioration constante de la communication avec les usagers. Ils coordonnent les opérations de recherche et de sauvetage des personnes en détresse en mer, en mobilisant l’ensemble des moyens disponibles : société nationale de sauvetage en mer (SNSM), marine nationale et gendarmerie maritime, moyens de la sécurité civile, moyens nautiques des affaires maritimes, des douanes ou moyens privés. Le taux de personnes sauvées est élevé et l’objectif est de le maintenir au-dessus de 98%, en dehors d’événements exceptionnels, ponctuels et imprévisibles (tempête exceptionnelle, action terroriste, etc.). Le niveau de la cible n’a pas été réévalué en raison de son caractère asymptotique. Source des données : Direction des affaires maritimes (DAM) à partir des statistiques des centres régionaux opérationnels de surveillance et de sauvetage (CROSS).
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 205 Sécurité et affaires maritimes 149 -->
 
 ###### INDICATEUR 1.2 : Taux d’identification des navires à l’origine de rejets illicites et polluants en mer
 
@@ -4261,7 +4124,6 @@ Précisions méthodologiques
 L’indicateur 1.3 est complété par deux sous-indicateurs reprenant les données de base utilisées pour le calcul, à savoir le nombre de contrôles de navires distincts au titre de l’État du port et le nombre de navires étrangers faisant escale dans les ports français, afin de rendre compte de l’évolution exogène du nombre de navires faisant escale et de mesurer en valeur absolue l’effort réalisé sur le nombre de contrôles. Le nombre d’inspections effectuées par la France est connu, en temps réel, en interrogeant la base SIRENAC où sont enregistrés les rapports d’inspections de tous les États membres du MOU de Paris. Le nombre de navires distincts qui font escale dans les ports français au cours d’une année est obtenu en compilant les différentes sources d’informations portuaires. Ce taux de contrôle est déterminé chaque année à partir des inspections réalisées par les 16 centres de sécurités des navires (CSN) métropolitains. L’ensemble des CSN effectue chaque année un nombre total d’inspections des navires correspondant au moins à 25% du nombre moyens de navires distincts entrés dans les ports français calculés sur la base de trois années civiles (conformément à la directive 95/21/CE modifiée et à l’arrêté du 23 novembre 1987 modifié, relatif à la sécurité des navires). Les prévisions de réalisation ainsi que les cibles sur cet indicateur sont déterminées par ces obligations communautaires, et seront revues en cas d’évolution des réglementations en matière de sécurité des navires. Les inspections menées dans le cadre du contrôle par l’État du port revêtent plusieurs formes : contrôle documentaire, visite détaillée du navire incluant des essais opérationnels ainsi que la vérification de la familiarisation de l’équipage aux procédures de sécurité et d’exploitation du navire.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Leviers d’actions pour améliorer le pourcentage d’inspections des navires étrangers faisant escale dans les ports français. Les contrôles au titre de l’État du port sont réalisés par les centres de sécurité des navires en sus de leur mission fondamentale de contrôle de l’État du pavillon. Le taux d’inspection des navires étrangers est un indicateur de l’efficacité des services qui peut être considéré comme un indicateur de résultat intermédiaire en matière de prévention des grandes catastrophes et pollutions. Cependant, la réalisation de cet objectif impose de maintenir un effectif suffisant dans les centres de sécurité car les inspecteurs effectuent ces contrôles en sus de leurs obligations nationales et internationales au titre de l’État du pavillon français et des nouvelles attributions conférées par la réglementation internationale (code ISPS sur la sécurité des navires et des installations portuaires) et nationale (délivrance d’un document unique de prévention à tous les navires français). Dans le cadre de l’application de la directive Erika III, le calcul des obligations de contrôle au titre de l’État du port seront modifiées. L’indicateur sera adapté au PAP 2011, pour refléter les nouvelles obligations de la France en la matière. * SIRENAC : Système d’Information Relatif aux Navires Contrôlés. Source des données : direction des affaires maritimes (DAM) à partir des données des centres de sécurité des navires (CSN) enregistrées dans SIRENAC* et des données portuaires. OBJECTIF n° 2 : Promouvoir la flotte de commerce et l’emploi maritime
 
@@ -4280,7 +4142,6 @@ La situation de l'emploi des marins se caractérise par un déficit de marins à
 95). Les marins du commerce, de la plaisance professionnelle, de la pêche et des cultures marines sont formés dans le cadre de la formation initiale ou continue par les établissements d’enseignement professionnel maritime, à savoir les quatre écoles de la marine marchande (EMM) pour les officiers du commerce et les douze lycées professionnels maritimes (LPM), notamment pour la pêche, et quelques centres publics et privés agréés. L'enseignement professionnel maritime dispense une formation qualifiante reconnue : les personnes formées ont, cinq ans après leur entrée sur le marché du travail, un taux d’activité élevé (en mer ou à terre), principalement dans les domaines maritimes (pêche, commerce, plaisance professionnelle) et para-maritimes (marine nationale, tourisme littoral, cultures marines, transformation du poisson, industrie nautique, écoles maritimes, constructions navales, travaux publics maritimes…). Les débouchés sont nombreux et malgré la crise qui affecte le secteur maritime comme les autres pans de l’activité économique, les emplois restent nombreux compte tenu d’un déficit récurrent de marins qualifiés. Le transport maritime est une activité totalement mondialisée. La flotte européenne est confrontée depuis les années 1970 à la concurrence de navires enregistrés dans des pays tiers peu soucieux du respect de l'environnement, des normes sociales et de sécurité en vigueur au plan international. Les navires battant pavillon français ou des pays de l'Union européenne sont ainsi confrontés à une concurrence internationale particulièrement vive, notamment de la part de navires exploités sous des pavillons à bas coût ou sous des pavillons de complaisance.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 205 Sécurité et affaires maritimes 151 -->
 
 Le dispositif de soutien de la flotte de commerce comporte un ensemble de mesures sociales et fiscales en faveur des entreprises de transport maritime, notamment exonération ou remboursement de charges sociales patronales, option pour la taxation d'un bénéfice forfaitaire selon le tonnage des navires exploités. Ces mesures  visent à :
 
@@ -4322,7 +4183,6 @@ Précisions méthodologiques
 Le recensement des marins (titulaire d’un titre professionnel maritime) naviguant sur des navires battant pavillon français est issu des statistiques du système d'informations maritimes produites par la Direction des affaires maritimes. En l’état actuel des connaissances sur les entrées de flotte sous pavillon français, et l’effet du retournement de conjoncture sur l’activité des armements, on peut supposer une stabilisation aux alentours du chiffre observé en 2008. Le recensement des emplois directs dans le secteur du transport maritime est issu des données DADS (Déclaration Automatisée des Données Sociales) exploitées par l'INSEE. Le panel « emplois directs dans les transports maritimes » est basé sur une sélection d'activités relatives au secteur du transport maritime dans la nomenclature NAF 700*. À titre de comparaison, le cluster maritime français évalue, pour un périmètre plus large, incluant notamment la pêche et l’industrie nautique, le nombre d’emplois directs à 311 800 en 2007. * NAF : Nomenclature d’activités françaises. Sources des données : Direction des affaires maritimes, INSEE.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ###### INDICATEUR 2.3 : Nombre de navires de commerce sous pavillon français armés par des compagnies ayant opté pour la taxe au tonnage comparé au nombre total de navires de commerce sous pavillon français
 
@@ -4350,7 +4210,6 @@ Cet indicateur s’appuie, en ce qui concerne la flotte de commerce, sur le déc
 Le dispositif de contrôle et de surveillance des affaires maritimes (300 agents) constitue l’outil opérationnel de contrôle des affaires maritimes. Par ailleurs, un système de surveillance des pêches par satellite radar (Radarsat 2) est opérationnel sur la zone économique exclusive (ZEE) des Kerguelen (Terres australes et antarctiques françaises : TAAF) et vise, en interaction avec le dispositif naval de surveillance, à lutter contre la pêche illicite dans la ZEE des TAAF. Il est supervisé à partir du CROSS de la Réunion. L’objectif retenu porte sur le contrôle des pêches, en raison des forts enjeux environnementaux et communautaires présents dans ce secteur. Le dispositif de contrôle et de surveillance se compose de 19 unités littorales des affaires maritimes (ULAM) en métropole et de 3 outre-mer, ainsi que de 3 vedettes régionales (plus de 30 mètres) et 3 patrouilleurs des affaires maritimes (de 46 à 52 mètres). Les ULAM réalisent tant en mer qu’à terre des contrôles sur la réglementation des pêches et de la plaisance ainsi que des visites de sécurité de navires de moins de 24 mètres. Les patrouilleurs (PAM) et les vedettes régionales (VR) des affaires maritimes réalisent essentiellement des contrôles des pêches à la mer. L’indicateur retenu permet ainsi d’évaluer l’effort des services des affaires maritimes dans le domaine du contrôle des pêches. La priorité donnée aux contrôles approfondis et le meilleur ciblage des contrôles en 2007 ont conduit à l’augmentation du ratio au cours de l’année 2007 par rapport à 2006. Cette tendance ne s’est pas reproduite en 2008, en raison des obligations de procéder, dans certains cas, à des contrôles exhaustifs sur l’ensemble des prises sur une espèce. L’effet du ciblage sur le résultat est ainsi moins visible. Cependant, l’effet d’un meilleur ciblage devrait, par sa portée dissuasive à terme se traduire par une diminution du nombre d’infractions, et c’est pourquoi la cible 2011 du ratio nombre d’infractions relevées/nombre de contrôles s’établit à 8%.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 205 Sécurité et affaires maritimes 153 -->
 
 ###### INDICATEUR 3.1 : Taux d’infractions constatées à la pêche
 
@@ -4369,7 +4228,6 @@ Précisions méthodologiques
 La mise en service opérationnel de l’application ALIDADE (application de gestion des unités du DCS) constitue un levier important dans l’atteinte des objectifs fixés. Initialement prévue en 2009, elle ne sera effective qu’à compter de 2010, et  permettra de disposer d’une information plus complète sur l’ensemble des contrôles. Le pilotage de la politique de contrôle des pêches et le suivi de la mise en œuvre des préconisations de l’ACCP s’en trouvera facilité. L’efficacité du dispositif de contrôle et de surveillance se verra donc confortée. Source des données : Direction des Affaires maritimes, d’après les données des rapports des unités du dispositif de contrôle et de surveillance (DCS) et du système automatique de traitement des rapports d’inspections (SATI) mis en  place par le ministère de l’Agriculture et de la Pêche au sein de la direction des Pêches maritimes et de l’Aquaculture.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4391,7 +4249,6 @@ La mise en service opérationnel de l’application ALIDADE (application de gest
 Les personnels d’administration centrale et des services déconcentrés travaillant pour le programme 205 « Sécurité et affaires maritimes » figurent dans le programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer ». Ces personnels ont été identifiés dans l’action 11 « personnels œuvrant pour les politiques du programme sécurité et affaires maritimes » de ce programme et représenteront en 2010 3228 ETPT et 174,78 € de masse salariale. Le responsable de programme « Sécurité et affaires maritimes » effectuera la répartition de ces moyens entre les différents services centraux et déconcentrés qui concourent à sa politique, dans le cadre du dialogue de gestion. Une application ministérielle spécifique a été développée et déployée, afin de suivre et de rendre compte précisément des moyens effectivement consacrés par les services au programme « Sécurité et affaires maritimes ».
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 155 -->
 
 <!-- tableau id=p155-t173 pages=155 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4416,7 +4273,6 @@ Les personnels d’administration centrale et des services déconcentrés travai
 - 38 424 319 € d'AE de 2009 et antérieures à 2009 à la date de réalisation du PAP, - 5 636 485 € d'AE pluriannuelles qui pourraient être engagées d'ici la fin 2009, - 7 851 173 € correspondant à la prévision d'AE 2010 non couvertes par des CP au 31/12/2010, à laquelle on retranche 9 645 000€ de CP qui seront consommés d'ici fin 2009 sur les AE 2009 et antérieures. Ces grandeurs sont indicatives à ce stade de la gestion 2009.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 157 -->
 
 ###### JUSTIFICATION PAR ACTION
 
@@ -4446,7 +4302,6 @@ Fin 2008, près de 43% des ETP positionnés sur l’action 11 du programme « Co
 La surveillance opérationnelle du trafic maritime est assurée par 7 CROSS (centres régionaux opérationnels de surveillance et de sauvetage) sur les façades maritimes de métropole et d'outre-mer (Antilles-Guyane et océan indien). En outre, le dispositif comporte 2 MRCC (maritime rescue coordination center), à Papeete et Nouméa, dont la mission principale est le sauvetage en mer. Dans les CROSS, le budget de fonctionnement technique est alloué au financement des différents systèmes de télécommunications, à la mise en œuvre des moyens nécessaires à l'activité de suivi du trafic maritime et à l'entretien du capital technique, y compris les programmes d'entretien immobilier décrits ci-après. Outre ce fonctionnement récurrent, la dotation finance la passation de conventions et partenariats internationaux, la prise en charge de l'exploitation des données d'alerte satellitaires mondiales – renouvelée pour quatre ans fin 2008 - ainsi que le maintien des certifications qualité. Par ailleurs, des conventions passées avec les offices des postes et télécommunications de Nouvelle-Calédonie et Polynésie française permettent aux deux MRCC d'assurer une veille radiomaritime. Le renouvellement des conventions est prévu pour 2010, en privilégiant les durées annuelles. Le renforcement du dispositif en Polynésie française, dans une vaste zone sous responsabilité française, figure parmi les actions engagées.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Les moyens de fonctionnement dédiés à la surveillance du trafic maritime : 4,75 M€ en AE et 4,87 M€ en CP (hors maintien du capital immobilier comptabilisé comme dépense d’investissement) se répartissent comme suit :
 
@@ -4493,7 +4348,6 @@ La mise en œuvre de la politique de signalisation maritime au titre de l'État 
 - les dépenses en énergie pour les feux, les phares et les ateliers ;
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 159 -->
 
 - le petit entretien des véhicules de liaison et techniques. Les principaux postes de dépenses sont détaillés ci-après.
 
@@ -4512,7 +4366,6 @@ Le maintien en conditions opérationnelles de la signalisation maritime (1,115 M
 0,25 M€ en AE et en CP financeront les expertises (une vingtaine d’enquêtes techniques avec publications de rapports complets et une cinquantaine d’investigations préliminaires avec rapports réduits sont réalisées en moyenne chaque année), d’acheter le matériel à cette fin, de réaliser des études et de payer des honoraires et frais de déplacement. Les frais de fonctionnement courant du BEA-Mer sont retracés sur le programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer ».
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p160-t150 pages=160 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4551,7 +4404,6 @@ Le maintien en conditions opérationnelles de la signalisation maritime (1,115 M
 CP).
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 161 -->
 
 <!-- tableau id=p161-t143 pages=161 -->
 - **Titre** : Les besoins sont récapitulés dans le tableau ci-dessous :
@@ -4589,7 +4441,6 @@ Général du Finistère (AE 2009 de 0,7 M€), - 0,20 M€ est destiné aux trav
 2,3 M€ en AE et en CP sont prévus en 2010 pour la société nationale de sauvetage en mer (SNSM), association qui participe au sauvetage en mer grâce à la mise en œuvre de moyens matériels et humains déployés en 230 stations de sauvetage le long des côtes métropolitaines françaises. Les ministères de l’écologie, de l’énergie, du développement durable et de la mer, de la défense et de l’intérieur contribuent au financement de la SNSM. La subvention basée sur la convention du 24 avril 2006 signée pour une période de 4 ans versée par le programme « Sécurité et affaires maritimes » représente la majeure partie de la contribution de l’État (81% en 2009).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p162-t151 pages=162 -->
 - **Titre** : ACTION n° 02 : Gens de mer et enseignement maritime
@@ -4639,7 +4490,6 @@ Toulouse pour le Centre de Consultation Médicale Maritime.
 Formation initiale 0,69 M€ en AE et CP sont prévus pour effectuer des travaux de mise en sécurité dans les Écoles de la Marine Marchande et relancer des acquisitions de matériel pédagogique dans le cadre de la modernisation de ces établissements.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 163 -->
 
 <!-- tableau id=p163-t167 pages=163 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4673,7 +4523,6 @@ Formation initiale 0,69 M€ en AE et CP sont prévus pour effectuer des travaux
 2,75 M€ en AE et en CP sont prévus au titre de la subvention de fonctionnement versée aux écoles de la marine marchande (EMM), celles-ci accueillent un nombre croissant d’élèves (880 à la rentrée scolaire 2006/2007, 923 en 2007/2008 et 1011 en 2008/2009). Cette subvention permet d’assurer les obligations du face-à-face pédagogique, le financement des stages obligatoires des élèves et l’entretien des équipements pédagogiques, les dépenses de personnel associées au développement de nouvelles formations et au recours à des intervenants extérieurs dans des disciplines non spécifiquement maritimes. Une réforme d’ampleur des EMM a été engagée et se concrétisera progressivement à partir de 2011.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 0,30 M€ en AE et en CP sont prévus pour la participation de l’État aux embarquements interscolaires des élèves officiers sur des navires des adhérents d’Armateurs de France. Tous les élèves scolarisés en filière 1, Officier Chef de Quart Passerelle (OCQP) et Officier Chef de Quart Machine (OCQM), c’est-à-dire environ un millier, sont concernés en vertu de l’application de la convention signée entre Armateurs de France et la Direction des Affaires Maritimes. 0,43 M€ en AE et en CP sont prévus pour le versement des aides aux élèves des EMM pour un taux d’élèves boursiers dans l’enseignement supérieur maritime de 25%.
 
@@ -4704,7 +4553,6 @@ Les dépenses d’intervention sont réalisées au titre de 2 types de dispositi
 Pour 2010, une évaluation du nombre de bénéficiaires potentiels a été effectuée en tenant compte d'une part, du nombre de navires concernés par le plan de sortie de flotte 2009, et d'autre part, par la proportion d'adhésions constatée lors du précédent plan. Le financement du dispositif a été mis en place en 2009 par délégation à l’ASP. Dans ce contexte, il n’est pas nécessaire de prévoir de financement au titre de 2010 pour la pêche compte tenu de ce mode de gestion. Cependant, pour quelques marins entrés dans le dispositif avant le 1er janvier 2008 et gérés par le GARP, un financement de 0,046M€ en AE et CP est à prévoir.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 165 -->
 
 1,47 M€ en AE et en CP est prévu pour le financement des CAA et des ACR qui sera notamment complété par les crédits du fonds de concours relatif à la participation des armateurs à la mise en place des plans de sortie de flotte à la pêche (0,3 M€ en AE et CP).
 
@@ -4743,7 +4591,6 @@ Les ETP positionnés sur cette action représentent moins de 1% des ETP du progr
 Les crédits de cette action correspondent au soutien aux entreprises qui emploient des équipages embarqués à bord des navires de commerce battant pavillon français affectés à des activités de transports maritimes soumises à titre principal à une concurrence internationale effective. Un montant de 78,579 M€ est prévu en AE et en CP pour les dispositifs de soutien à la flotte de commerce. Le dispositif de remboursement des charges ENIM (approuvé par la Commission européenne par décision du 4 juin 2008) et celui des charges dites non ENIM ne connaissent ainsi aucune évolution ni dans leurs objectifs ni dans leurs modalités de mise en œuvre. Il en est de même des subventions versées par l'État à la compagnie générale maritime et financière (CGMF) en compensation des charges spécifiques de retraite et d’accident du travail suite à la privatisation de la Compagnie générale maritime (CGM) en 1996. Un dispositif remplaçant le GIE fiscal (article 39C du CGI), mis en place par la loi de finances rectificative pour 2006 et pleinement opérationnel depuis le 4 avril 2008 peut être utilisé par les armateurs pour poursuivre la modernisation de leur flotte et son développement. Compte tenu des délais entre la commande et la livraison des navires (en moyenne 18 mois), l’effet de cette mesure sur le nombre des entrées en flotte de navires de plus de 100 UMS n’est pas encore pleinement observable.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### Flotte sous pavillon français
 
@@ -4758,7 +4605,6 @@ Le nombre de personnes employées dans le secteur du transport maritime est issu
 La subvention à la CGMF pour 13,82 M€ en AE et en CP a pour objet de compenser les surcharges spécifiques supportées au titre des retraites du personnel sédentaire de l'ancienne CGM (Compagnie générale maritime privatisée en 1996) qui continue à relever des anciens statuts et des accidents du travail survenus avant que les agents de la CGM n'aient été soumis au régime général, conformément aux protocoles n°1 du 24 avril 1979 et n°2 du 16 mai 1979 conclus entre l’État et la CGMF. Cette subvention est en baisse compte tenu de la pyramide des âges (prévision de 2477 pensionnés en 2008 contre 2674 en 2006 et 2636 en 2007).
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 167 -->
 
 <!-- tableau id=p167-t113 pages=167 -->
 | Subvention estimée CGMF 2010 | Nombre de pensionnés estimé | Coût moyen annuel par pensionné |
@@ -4798,7 +4644,6 @@ Fin 2008, 16% des ETP de l’action 11 du programme « Conduite et pilotage des 
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### Dispositif de contrôle et de surveillance (DCS)
 
@@ -4850,7 +4695,6 @@ Fin 2008, 16% des ETP de l’action 11 du programme « Conduite et pilotage des 
 De la même manière que pour l’action 5, il est attribué un ratio moyen pour le fonctionnement permettant de couvrir les indemnités de sortie en mer, déplacement et fonctionnement administratif sur la base de 3 800 euros pour 259 agents.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 169 -->
 
 ###### Plaisance
 
@@ -4901,7 +4745,6 @@ Des études sont conduites annuellement pour améliorer les techniques de lutte 
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### Dispositif de contrôle et de surveillance
 
@@ -4959,7 +4802,6 @@ Dans le souci de respecter les engagements pris par l’État après la marée n
 0,494 M€ en AE et 0,655 M€ en CP sont alloués à ces dépenses pour des achats isolés ou immobilisés localement et ne nécessitant donc pas de procédure centralisée.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 171 -->
 
 <!-- tableau id=p171-t154 pages=171 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5001,7 +4843,6 @@ Pour le soutien au programme 9,1 M€ en AE et en CP sont prévus, ils comprenne
 - formation continue en matière de navigation de sécurité et modernisation pour 0,21 M€. 3. Le fonctionnement des services centraux (frais de déplacement, communication, vivres des CROSS, mise à disposition entrantes, études nationales et contentieux) pour un montant de 1,41 M€ en AE et en CP.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 \4. Le fonctionnement centralisé pour le compte des services déconcentrés (changement de résidence, congés bonifiés et frais liés au dialogue social) pour un montant de 0,70 M€ en AE et en CP. 5. Le fonctionnement courant des services déconcentrés pour un total de 4,93 M€ en AE et en CP :
 
@@ -5026,7 +4867,6 @@ Pour le soutien au programme 9,1 M€ en AE et en CP sont prévus, ils comprenne
 - 0,20 M€ pour le parc immobilier dans le cadre de la réforme territoriale des services déconcentrés des affaires maritimes.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 205 Sécurité et affaires maritimes 173 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5106,7 +4946,6 @@ Soutien au programme
 ###### ECONOMIE ET DÉVELOPPEMENT DURABLE DE L’AGRICULTURE, DE LA PECHE ET DES TERRITOIRES
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité et affaires maritimes Programme n° 205 ANALYSE DES COÛTS PLF 2010 -->
 
 <!-- tableau id=p174-t168 pages=174 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -5149,7 +4988,6 @@ La répartition des crédits inscrits sur l’action « Soutien au programme » 
 - les dépenses de développement informatique pour les services maritimes qui sont réparties entre les actions en fonction du coût réel prévisionnel.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 205 Sécurité et affaires maritimes 175 -->
 
 ###### Ventilation externe
 
@@ -5176,7 +5014,6 @@ Les crédits de fonctionnement des services des affaires maritimes inscrits sur 
 Les crédits de fonctionnement des services des affaires maritimes inscrits au programme « Sécurité et affaires maritimes » (et plus particulièrement les crédits de formation, informatique courant et entretien) et les crédits inscrits sur le programme « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire », après déversements internes, se déversent également pour partie vers le programme « Économie et développement durable de l’agriculture, de la pêche et des territoires » pour la part des ETPT travaillant pour le compte de ce programme. Par ailleurs, des crédits spécifiques inscrits initialement sur l’ « Action interministérielle de la mer » liés au contrôle des pêches font également l’objet d’un déversement vers ce programme et concernent des crédits de fonctionnement et d’investissement du dispositif de contrôle et de surveillance (DCS) (patrouilleurs, vedettes régionales, réseau des unités littorales des affaires maritimes (ULAM), services des affaires économiques).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité et affaires maritimes Programme n° 205 ANALYSE DES COÛTS PLF 2010 -->
 
 ###### ÉLÉMENTS DE COMPARAISON DES DÉVERSEMENTS 2009 ET 2010
 
@@ -5187,7 +5024,6 @@ Le déversement en provenance de l’action « Soutien au programme » du progra
 # PROGRAMME 170
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2010 Programme n° 170 Météorologie 179 -->
 
 ###### PROGRAMME 170
 
@@ -5207,7 +5043,6 @@ Le déversement en provenance de l’action « Soutien au programme » du progra
 <!-- /sommaire -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Météorologie Programme n° 170 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5224,14 +5059,12 @@ Le déversement en provenance de l’action « Soutien au programme » du progra
 - à la recherche d'autre part pour répondre aux demandes nouvelles sur le changement climatique, et ses impacts pour les territoires et les secteurs économiques et poursuivre les travaux sur la pertinence et la précision des prévisions météorologiques contribuant notamment à enrichir le dispositif interministériel de vigilance météorologique et sa capacité d’anticipation de l'aléa comme le montre le haut niveau de l’objectif 1 du présent programme « disposer d’un système performant de prévision météorologique et de prévention des risques météorologiques ». L'État est attentif à la performance des prestations opérationnelles de l'Établissement dans ses autres activités génératrices de ressources propres notamment celles concernant le domaine aéronautique. En ce qui concerne le service à la navigation aérienne, sur la base des orientations de la DGAC, Météo-France s'adaptera aux règlements du ciel unique européen et participera au programme SESAR de recherche et développement. Par ailleurs, il accélérera, dans un souci de compétitivité et de qualité, la réorganisation de la fonction de centre de veille météorologique à partir d’un centre unique à Toulouse (au lieu de 5) et adaptera les services d’aérodrome de façon proportionnée aux enjeux. Cette démarche progressive comportera des expérimentations à Roissy et à Nice, sur des problématiques de vents, d’orages, de conditions hivernales notamment. En matière de services aux particuliers, aux entreprises et aux collectivités, l’adaptation aux supports de communication dématérialisés qui transforment radicalement les conditions du marché permet de disposer d’une offre de référence en position de leadership : il est souhaitable que l’établissement recherche également de nouveaux marchés dans le cadre de partenariats. L’objectif 2 du programme « valoriser les informations météorologiques au profit de l’économie » associé à l’indicateur d’évolution des recettes commerciales exprime cette attente de l'État. Pour réaliser les objectifs ambitieux qui lui sont assignés, Météo-France doit maintenir et améliorer son excellence scientifique et technique. La reconnaissance au niveau européen et international du centre de recherches est bien un critère de performance du présent programme mesuré par les indicateurs classiques de publimétrie. L'enjeu essentiel est l'amélioration constante de la simulation numérique à la source des progrès de la recherche sur les scénarii climatiques, la compréhension des processus complexes du changement climatique ou encore la modélisation de la ville.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 170 Météorologie 181 -->
 
 L’observation, la prévision, la climatologie, qui sont au cœur des métiers de Météo-France, doivent poursuivre ou amorcer des inflexions fortes. Ainsi, l’approche intégrée des systèmes et services d’observation devrait contribuer à des applications de prévision nouvelles, opérationnelles et à moindre coût tandis que la télédétection prendra une place accrue, nécessitant toutefois le renouvellement de radars ou des extensions du réseau de pluviomètres. Plusieurs projets d’importance sur les risques hydrométéorologiques, les territoires de montagne et méditerranéens (avec la DGPR, le CEMAGREF, la région PACA, le concours du FEDER), sur la détection de la foudre, l’observation en altitude par radiosondage, ou encore les mesures d’humidité par la densification du réseau de stations GPS, permettront de renouveler les méthodes de travail. Par ailleurs, la rationalisation des réseaux de surface de capteurs de vents ou de précipitation et la création progressive de capteurs nouveaux pour les rayonnements, l’état du sol ou la neige seront poursuivies. L’amélioration de la prévision à toutes les échéances et à toutes les échelles de temps et d’espace est un objectif central qui s’appuie entre autres sur l’existence d’une chaîne de modèles déterministes à courte échéance : ARPEGE (15 km), ALADIN (9,5km), AROME (2,5km). Cet objectif fait partie de ceux qui sont suivis dans la performance de ce programme avec des indicateurs de comparaison internationale de la performance du nouveau modèle numérique ARPEGE et de fiabilité des prévisions. Il revient à l’établissement de mieux caractériser le climat et son évolution à l’échelle des territoires par la collecte et la numérisation des données anciennes pour l’ensemble du territoire afin de permettre la production de séries de données plus fiables et complètes (précipitations, phénomènes extrêmes) en vue de faciliter la validation des modèles de simulations et de savoir qualifier rapidement les événements ou les conditions climatiques. La coopération européenne et mondiale en météorologie est ancienne. Sa poursuite permettra des capacités mutualisées en matière de satellites d’observation (Eumetsat), de modèles de prévision au sein du CEPMMT, du consortium Aladin. Cette stratégie convenue entre l’État et Météo-France implique une mobilisation des ressources de l'établissement reposant sur :
 
 \1. une adaptation de son organisation territoriale validée par le comité de modernisation des politiques publiques ; permise par les progrès des techniques d'observation et de prévision, elle fera passer de 108 à 55 le nombre des implantations entre 2012 et 2017 ; 2. une adaptation des systèmes de production, d’échange et de diffusion des données météorologiques en vue d'anticiper la réorganisation ; 3. le renforcement d'une gestion des compétences des personnels et leur accompagnement dans les modifications prévues ; 4. la préparation du renouvellement du supercalculateur dans un cadre mutualisé avec les collectivités locales par la construction d'une infrastructure d'accueil à Toulouse ; 5. la poursuite de la stratégie immobilière assurant au mieux la réorganisation territoriale arrêtée et incluant le transfert du siège de Paris à St Mandé et la deuxième phase du transfert de la DSO de Trappes à Toulouse ; 6. un pilotage financier renforcé par des fonctions de contrôle et d’audit.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Météorologie Programme n° 170 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 <!-- tableau id=p182-t150 pages=182 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -5249,7 +5082,6 @@ L’observation, la prévision, la climatologie, qui sont au cœur des métiers 
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 170 Météorologie 183 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5276,7 +5108,6 @@ L’observation, la prévision, la climatologie, qui sont au cœur des métiers 
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Météorologie Programme n° 170 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ###### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5301,7 +5132,6 @@ L’observation, la prévision, la climatologie, qui sont au cœur des métiers 
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 170 Météorologie 185 -->
 
 <!-- tableau id=p185-t237 pages=185 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5314,7 +5144,6 @@ L’observation, la prévision, la climatologie, qui sont au cœur des métiers 
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Météorologie Programme n° 170 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -5335,7 +5164,6 @@ Action n°01 (89,00%)
 Action n°02 (11,00%)
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 170 Météorologie 187 -->
 
 ###### PRÉSENTATION DU PROGRAMME
 
@@ -5352,7 +5180,6 @@ Les principales finalités du programme, en cohérence avec les objectifs énonc
 Les crédits inscrits sur le programme assurent le financement des attributions de l’État en matière de sécurité météorologique des personnes et des biens, confiées à l’établissement public à caractère administratif Météo-France. L’établissement reçoit par ailleurs une subvention du programme « recherche spatiale » de la mission interministérielle « recherche et enseignement supérieur », pour la contribution française aux programmes de satellites opérationnels développés et exploités par l’organisation intergouvernementale EUMETSAT, chargée des systèmes de satellites météorologiques opérationnels européens, au sein de laquelle la France est représentée par Météo-France.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Météorologie Programme n° 170 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Météo-France intervient également, dans un cadre conventionnel, en faveur des services de l’État en charge des transports (maritimes, terrestres et aériens), de la sécurité civile, de la prévention des risques naturels, de la défense nationale et de la sécurité nucléaire. Il est notamment le prestataire désigné par l’État comme prestataire de service météorologique à la navigation aérienne dans l’espace aérien français, au sens des règlements du Ciel Unique Européen. Ces prestations aéronautiques (un peu moins d’un quart du budget de l’établissement) sont notamment financées par le budget annexe « Contrôle et exploitation aériens », au niveau du coût du service rendu. Il exerce enfin une activité commerciale auprès des professionnels et du grand public qui représente un peu moins de 15% de ses ressources. Le programme est structuré en deux actions :
 
@@ -5365,7 +5192,6 @@ ACTION n° 01 : Observation et prévision météorologiques
 ACTION n° 02 : Recherche dans le domaine météorologique
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 170 Météorologie 189 -->
 
 ###### PRÉSENTATION DES ACTIONS
 
@@ -5388,7 +5214,6 @@ Cette action correspond à la mission principale de l’opérateur Météo-Franc
 - les fonctions de direction et soutien qui incluent les fonctions classiques de direction et de gestion administrative et financière de Météo-France ainsi que la représentation de la France dans les instances internationales et européennes traitant de météorologie et la coopération technique et institutionnelle dans ce secteur.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Météorologie Programme n° 170 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ###### ACTION n° 02 Recherche dans le domaine météorologique
 
@@ -5409,14 +5234,12 @@ Cet axe concentre les recherches sur la prévision saisonnière et interannuelle
 - La recherche expérimentale et instrumentale (avion de recherche, bouées, capteurs innovants) et les grandes campagnes internationales. L’enjeu majeur, après la campagne AMMA (Analyse Multidisciplinaire de la Mousson Africaine), est la définition, l’organisation puis la réalisation et l’exploitation scientifique d’une grande campagne HYMEX en Méditerranée, dont les objectifs sont au carrefour de la prévention des risques et des études d’impacts du changement climatique, puisqu’il s’agit à la fois de mieux prévoir les risques hydrométéorologiques et de contribuer à évaluer les risques d’évolution majeure du régime des courants en mer Méditerranée et du climat méditerranéen. La campagne mobilisera de nombreux moyens d’observation, notamment l’avion instrumenté ATR42 de Météo-France, mis en œuvre avec le Centre National de la Recherche Scientifique
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 170 Météorologie 191 -->
 
 (CNRS) et le Centre National d’Études Spatiales (CNES), ainsi que des partenariats sur les deux rives de la Méditerranée. Plus généralement, elle permettra de bâtir et d’évaluer une gamme d’outils d’observation innovants et de définir leur potentiel opérationnel en matière de prévision et de surveillance du climat.
 
 - Les recherches dans les domaines étroitement liés avec la météorologie (qualité de l’air et impact de la météorologie sur les pollutions accidentelles, hydrologie et prévision des crues, océanographie hauturière et côtière, gestion des zones côtières). Ces actions sont réalisées en partenariat avec les organismes, laboratoires et groupements spécialisés (Centre national de la recherche scientifique/Institut national des sciences de l'univers (CNRS/INSU), Institut Français de Recherche pour l'Exploitation de la Mer (IFREMER), Centre National d'Études Spatiales (CNES), Service hydrographique et océanographique de la marine (SHOM), Institut de recherche pour le développement (IRD), Centre de Documentation, de Recherche et d'Expérimentations sur les pollutions accidentelles des eaux (CEDRE), Mercator-Océan pour l’océanographie, Institut National de l'environnement industriel et des risques (INERIS), Agence de l'Environnement et de la Maîtrise de l'Énergie (ADEME) et Institut de radioprotection et de sûreté nucléaire (IRSN) pour la qualité de l’air et les pollutions accidentelles, Service Central d'Hydrométéorologie et d'Appui à la Prévision des Inondations (SCHAPI) et Centre National de Machinisme Agricole, du Génie Rural et des Eaux et Forêts (CEMAGREF) pour l’hydrologie), dans le cadre de programmes de recherche nationaux (ANR) ou des programmes de l’Union européenne (programme cadre de recherche et développement (PCRD) et Global Monitoring for Environment and Security (GMES)). La contribution de Météo-France repose notamment sur la simulation numérique couplant l’atmosphère à d’autres milieux en interaction (dérives de pollutions marines, prévision de crues, etc…) ou la chimie et la dynamique atmosphérique (prévision de la qualité de l’air, dispersion de pollutions accidentelles) et la mise à disposition des projets des données, produits et logiciels pertinents dont il dispose. En particulier, Météo-France pourra apporter à l’Alliance des sciences de la mer recommandée par le Grenelle de la mer, les capacités de développement de systèmes d’observation en mer (Centre de Météorologie Marine de Brest), de produits dérivés des observations satellitaires (Centre de Météorologie Spatiale de Lannion) et de modèles de prévision d’état de mer, de dérive d’objets et de nappes d’hydrocarbure, ou des interactions océan-atmosphère-surfaces continentales.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Météorologie Programme n° 170 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5438,7 +5261,6 @@ Ce premier objectif concerne la performance du service public de la météorolog
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 170 Météorologie 193 -->
 
 Précisions méthodologiques
 
@@ -5472,7 +5294,6 @@ Ces éléments sont analysés conjointement par Météo-France et par ses parten
 - une mise en vigilance est considérée comme une fausse alarme au niveau départemental si aucun phénomène d’intensité relevant de la vigilance orange ne se produit dans le département concerné pendant la période annoncée ;
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Météorologie Programme n° 170 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 - une non détection est un événement météorologique relevant de la vigilance orange se produisant sur un département qui n’a pas été placé en vigilance orange ;
 
@@ -5502,7 +5323,6 @@ Le taux de fiabilité à 3 jours de la prévision sur la France est la proportio
 Pour 2009, les prévisions actualisées sont en recul par rapport aux cibles du PAP 2009 : la mauvaise prévisibilité de l’atmosphère depuis l’automne 2008, constatée au niveau des performances des différents modèles (voir indicateur 1.1) se traduit par une baisse de la fiabilité des bulletins de prévision à 24 heures, 3 jours et 7 jours.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 170 Météorologie 195 -->
 
 ###### OBJECTIF n° 2 : Valoriser les informations météorologiques au profit de l’économie et les résultats de la recherche pour le développement durable.
 
@@ -5521,7 +5341,6 @@ Cet objectif vise la capacité de Météo-France à valoriser ses capacités op�
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Météorologie Programme n° 170 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Précisions méthodologiques
 
@@ -5561,7 +5380,6 @@ Le troisième indicateur évalue l’évolution de la productivité des produits
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 170 Météorologie 197 -->
 
 Précisions méthodologiques
 
@@ -5570,7 +5388,6 @@ Les données concernant le nombre de publications scientifiques réalisées par 
 Le nombre de contrats correspond au nombre de contrats de recherche en cours pendant l’année et non uniquement les contrats nouveaux. Une large part de ces contrats provient de l’Union européenne. Sources : OST (sous-indicateurs 2.3.1 et 2.3.2) Météo-France (sous-indicateurs 2.3.3 et 2.3.4)
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Météorologie Programme n° 170 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5585,7 +5402,6 @@ Le nombre de contrats correspond au nombre de contrats de recherche en cours pen
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 170 Météorologie 199 -->
 
 <!-- tableau id=p199-t173 pages=199 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -5608,7 +5424,6 @@ Le nombre de contrats correspond au nombre de contrats de recherche en cours pen
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Météorologie Programme n° 170 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### JUSTIFICATION PAR ACTION
 
@@ -5653,7 +5468,6 @@ Le nombre de contrats correspond au nombre de contrats de recherche en cours pen
 Il est prévu au titre des deux actions du programme une subvention pour charges de service public à Météo-France de 189 300 000 € en AE = CP. Elle est répartie à raison de 89% pour l’action 1 et de 11% pour l’action 2. Cette subvention est en augmentation de 2,71% par rapport à 2009. Elle assure le financement des activités de service public de Météo-France (cf. « présentation du programme et des actions »). En 2009, un nouveau contrat d’objectifs et de performance a été signé entre l’État et Météo-France, pour la période 2009-2011. Ce contrat fixe le cadre général des dépenses et recettes pour la période. Dans le cadre de la préparation du budget 2010, il a été retenu la suppression de 37 emplois. Ceci constitue la tranche 2010 des suppressions d’emplois prévues sur la période 2009-2011, qui correspondent, sur les 3 années, au non-remplacement de la moitié des prévisions de départ en retraite telles qu’estimées en 2008. Le volet social du contrat d’objectif prévoit 2 M€ de mesures intéressant la situation des personnels. Ces mesures concernent notamment des mesures statutaires et indemnitaires en faveur des corps techniques et des mesures catégorielles en faveur des corps administratifs et ouvriers de l’État. Enfin, le volet masse salariale est notamment basé sur une évolution du point fonction publique en 2010 de 0,73 % (impact pondéré de la revalorisation du point sur l’année 2010). Les autres hypothèses retenues pour construire le volet dépenses du budget courant de l’établissement sont une légère baisse par rapport à 2008 des dépenses de fonctionnement et d’investissement à 72,5 M€ et une contribution de 35,61 M€ à l’organisation internationale EUMETSAT pour les satellites météorologiques. Deux opérations exceptionnelles s’y rajoutent : la construction d’un nouveau bâtiment dans le cadre de la délocalisation de la direction des systèmes d’observation à Toulouse et l’engagement du renouvellement de l’infrastructure immobilière d’accueil des moyens de calcul intensif de l’établissement. Du côté des recettes, ont été prévues une subvention de 33,21 M€ en provenance du programme « recherche spatiale » pour la contribution à EUMETSAT et un montant de 139,63 M€ pour les autres recettes de l’établissement (redevances de navigation aérienne, recettes commerciales et autres subventions). L’évolution des autres recettes représente une progression de 2,2% par rapport au budget prévisionnel 2009 (+3 M€). L’hypothèse proposée pour l’évolution de la subvention de l’État correspond à une diminution en euros constants d’une subvention qui finance pour l’essentiel des dépenses de personnel. Des éléments complémentaires relatifs au budget de Météo-France figurent dans la partie « Opérateurs » du projet annuel de performances.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Météorologie Programme n° 170 OPÉRATEURS PLF 2010 -->
 
 ## OPÉRATEURS
 
@@ -5688,7 +5502,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. Les emplois hors plafond d’emplois opérateurs correspondent pour l’essentiel à des postes financés sur contrats de recherche.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 170 Météorologie 203 -->
 
 ###### EMPLOIS DES OPÉRATEURS
 
@@ -5706,7 +5519,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Météorologie Programme n° 170 OPÉRATEURS PLF 2010 -->
 
 ###### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5745,7 +5557,6 @@ Météo-France, établissement public à caractère administratif, est chargé, 
 Après avoir fortement diminué au cours des dernières années (son niveau s’établissait à 36,588 M€ en 2005), la subvention de l’État correspondant à la contribution française à l’organisation internationale EUMETSAT connaît à nouveau une phase de croissance en raison du lancement du développement de nouvelles générations de satellites d’observation météorologiques (Météosat de Troisième Génération) et du renouvellement des satellites opérationnels d’altimétrie (programme Jason 3).
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 170 Météorologie 205 -->
 
 ###### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
@@ -5780,7 +5591,6 @@ Après avoir fortement diminué au cours des dernières années (son niveau s’
 Le poste subvention de l’État comprend à la fois la subvention pour charges de service public et la subvention en provenance du programme « Recherche spatiale » correspondant à la contribution à l’organisation internationale EUMETSAT. Les autres sources de recettes sont principalement constituées des recettes commerciales de l’établissement (45,3 M€ HT en 2009) et des redevances de navigation aérienne (83,2 M€ en 2009). Le budget prévisionnel de l’établissement est équilibré par prélèvement sur le fonds de roulement. Comme le montre le tableau de financement des investissements, la capacité d’autofinancement de l’exercice assure le financement d’une large partie des investissements. Le complément correspond aux subventions reçues pour le financement d’opérations particulières (État, collectivités locales et Union européenne). La diminution en 2009 de la capacité d’autofinancement résulte de la progression des contributions au profit du CAS Pensions et nécessite d’assurer le financement d’une partie des investissements par prélèvement sur le fonds de roulement. Le déficit enregistré en exécution 2008 résulte d’opérations comptables exceptionnelles (à hauteur de 3 M€) réalisées dans la perspective de la certification des comptes. Si on neutralise ces opérations, l’exercice 2008 se traduit par un bénéfice de 1,8 M€.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Météorologie Programme n° 170 OPÉRATEURS PLF 2010 -->
 
 ###### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -5821,7 +5631,6 @@ La décomposition par destination du budget de l’établissement reprend les pr
 # PROGRAMME 113
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2010 Urbanisme, paysages, eau et biodiversité Programme n° 113 209 -->
 
 ###### PROGRAMME 113
 
@@ -5842,7 +5651,6 @@ La décomposition par destination du budget de l’établissement reprend les pr
 <!-- /sommaire -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Urbanisme, paysages, eau et biodiversité Programme n° 113 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5863,7 +5671,6 @@ Le programme «urbanisme, paysages, eau et biodiversité» a pour objectifs la p
 - pour chacune de ces trois premières priorités, la prise en compte des problématiques particulières de la gestion du littoral en privilégiant l’interface terre / mer.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 113 Urbanisme, paysages, eau et biodiversité 211 -->
 
 ###### Urbanisme, aménagement et sites
 
@@ -5898,7 +5705,6 @@ Fonciers, les collectivités et l'État local et central, en jouant un rôle de 
 L’appauvrissement de la diversité biologique mondiale s’accélère au point de constituer une menace  aussi pressante que le changement climatique : 60% des écosystèmes sont aujourd’hui dégradés alors que la diversité biologique et les ressources naturelles contribuent directement à plus de 40% de l’économie mondiale. Le coût de ces dégradations sera bien supérieur à terme à celui de la mise en œuvre de dispositifs de gestion de l’eau et de protection de la nature. L’engagement de la France d’appliquer les directives européennes sur la nature et les conventions internationales (Natura 2000, Natura 2000 en mer, Oiseaux, Habitats, Convention Ramsar, etc.) guide l’action de pouvoirs publics. Par ailleurs, sous l’égide de la directive cadre sur l’eau (DCE) du 23 octobre 2000 et de la loi sur l’eau et les milieux aquatiques du 30 décembre 2006 (loi LEMA) qui instaure un impératif de bon état des masses d’eau, la gestion intégrée de la ressource en eau fédère la réflexion sur la planification, la gouvernance et l’évaluation dans le domaine de l’eau, la mise en œuvre de mesures nationales généralisées sur tout le territoire et, enfin, les opérations correspondant à une approche écosystémique de la gestion des eaux basée sur les bassins hydrographiques.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Urbanisme, paysages, eau et biodiversité Programme n° 113 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 La réponse à ces défis est inscrite dans le Grenelle de l’environnement, le Grenelle de la mer et la liste des 13 chantiers prioritaires définis dans la feuille de route 2009-2010 signée par le ministre d’État le 5 mars 2009. Les objectifs poursuivis s’articuleront autour des priorités suivantes :
 
@@ -5927,7 +5733,6 @@ La réponse à ces défis est inscrite dans le Grenelle de l’environnement, le
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 113 Urbanisme, paysages, eau et biodiversité 213 -->
 
 ###### OBJECTIF 3 Assurer la gestion intégrée de la ressource en eau
 
@@ -5954,7 +5759,6 @@ La réponse à ces défis est inscrite dans le Grenelle de l’environnement, le
 ###### INDICATEUR 6.1 Coût annuel pour le ministère chargé de l’écologie des mesures de gestion des sites Natura 2000
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Urbanisme, paysages, eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5983,7 +5787,6 @@ La réponse à ces défis est inscrite dans le Grenelle de l’environnement, le
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 113 Urbanisme, paysages, eau et biodiversité 215 -->
 
 ###### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6010,7 +5813,6 @@ La réponse à ces défis est inscrite dans le Grenelle de l’environnement, le
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Urbanisme, paysages, eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p216-t237 pages=216 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6036,7 +5838,6 @@ La réponse à ces défis est inscrite dans le Grenelle de l’environnement, le
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 113 Urbanisme, paysages, eau et biodiversité 217 -->
 
 ###### DÉPENSES FISCALES5
 
@@ -6084,15 +5885,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Urbanisme, paysages, eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 113 Urbanisme, paysages, eau et biodiversité 217 -->
 
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Urbanisme, paysages, eau et biodiversité Programme n° 113 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p218-t270 pages=218 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (3)
@@ -6127,7 +5925,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 113 Urbanisme, paysages, eau et biodiversité 219 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -6148,7 +5945,6 @@ Action n°01 (21,74%)
 Action n°07 (78,26%)
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Urbanisme, paysages, eau et biodiversité Programme n° 113 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ###### PRÉSENTATION DU PROGRAMME
 
@@ -6183,7 +5979,6 @@ Le programme Urbanisme, paysages, eau et biodiversité a pour objectif la prése
 - le réseau scientifique et technique (CETE, CERTU, CETMEF, etc.). La mise en œuvre du programme s’appuie également sur l’ensemble des directions d’administration centrale du MEEDDM et les autres services déconcentrés de l’État (SDAP, DDAF, DDASS, DDSV, préfectures).
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 113 Urbanisme, paysages, eau et biodiversité 221 -->
 
 Les contributions attendues des services déconcentrés en matière d’eau et de biodiversité pour la période 2009-2010 ont été explicitées dans une feuille de route signée du ministre d’État et adressée aux Préfets de région et de département le 5 mars 2009. La gestion du programme est assurée par 3 BOP d’administration centrale et 27 BOP déconcentrés. De nombreux établissements publics sous tutelle ou cotutelle du MEEDDM interviennent pour la mise en œuvre du programme: les Établissements Publics Nationaux d'Aménagement (EPA), les Établissements Publics Nationaux Fonciers (EPF), les 6 Agences de l’eau, l’Office National de l’Eau et des Milieux Aquatiques (ONEMA), les 9 Parcs nationaux et « Parc National de France » (PNF), le Conservatoire de l’Espace Littoral et des Rivages Lacustres (CELRL), l’Agence des Aires Marines Protégées (AAMP), le Muséum National d’Histoire Naturelle (MNHN), l’Office National de la Chasse et de la Faune Sauvage (ONCFS), l’Office National des Forêts (ONF), le Domaine National de Chambord, les centres techniques « matériaux de construction » (le Centre d’Études et de Recherches de l’Industrie du Béton – CERIB – et le Centre Technique de Matériaux Naturels de Construction – CTMNC), le Centre d’Études Supérieures des Matières Premières (CESMAT), le Bureau de Recherches Géologiques et Minières (BRGM), l’Institut Français de Recherche pour l’Exploitation de la Mer (IFREMER), l’Institut National de l’Environnement Industriel et des Risques (INERIS). Des contrats d’objectifs lient l’État et ses principaux opérateurs. Dans le cadre de ce programme, interviennent également des associations dont le Centre de documentation, de recherche et d’expérimentations sur les pollutions accidentelles des eaux, l’Office international de l’eau et Réserves naturelles de France, des groupements d’intérêt public (tel le GIP ATEN- Atelier technique des espaces naturels, etc.) et l’Agence de financement des infrastructures de transport de France (AFITF). RÉCAPITULATION DES ACTIONS
 
@@ -6194,7 +5989,6 @@ ACTION n° 02 : Appui technique
 ACTION n° 07 : Gestion des milieux et biodiversité
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Urbanisme, paysages, eau et biodiversité Programme n° 113 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ###### PRÉSENTATION DES ACTIONS
 
@@ -6207,7 +6001,6 @@ Cette action recouvre les activités régaliennes de l’État dans le champ de 
 - agences d’urbanisme (54 agences en 2009), - réseaux professionnels intervenant dans les secteurs de l’urbanisme, de l’aménagement, - architectes-conseils et paysagistes-conseils missionnés pour apporter conseil et expertise sur les projets d’architecture d’urbanisme les plus importants et les plus complexes. L’action recouvre également l’intervention directe de l’État à travers les grandes opérations d’urbanisme en cours (villes nouvelles de Sénart et Marne-la-Vallée, La Défense, Euroméditerranée, Seine-Arche et Plaine de France), ainsi que les opérations d’intérêt national engagées plus récemment à Saint-Étienne, Orly-Rungis-Seine-Amont, Nice-Plaine du Var créée en 2008 et Saclay créée en 2009. Ces interventions sont intégrées dans les contrats de projets État-Région 2007-2013, pour les opérations existant déjà en 2007, et seront rattachées ultérieurement à ces contrats, pour les plus récentes. Elle porte par ailleurs les crédits relatifs aux contentieux de l’urbanisme, de l’ingénierie d’appui territorial, de l’eau et de la biodiversité (les provisions pour contentieux sont regroupées dans cette action mais leur destination sera précisée) ainsi que les crédits de communication, d’études nationales et locales, de formation nationale et interrégionale, de développement et de maintenance d’applications informatiques nationales et de déplacement des agents de l’administration centrale en matière d’aménagement et d’urbanisme. Enfin, l’action rend compte de l’activité de l’État et des services déconcentrés en matière de protection et de gestion des sites classés ou inscrits et des paysages. Cette action est réalisée en partenariat avec les collectivités territoriales (communes, établissements publics de coopération intercommunale – EPCI – conseils généraux et régions, selon la dimension des opérations) et les agences d’urbanisme. Par ailleurs, certaines activités font l’objet de fonds de concours de collectivités territoriales.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 113 Urbanisme, paysages, eau et biodiversité 223 -->
 
 ###### ACTION n° 02 Appui technique
 
@@ -6224,7 +6017,6 @@ Cette action a pour objectif d’apporter un appui technique aux collectivités 
 - les missions s’exerçant dans le champ concurrentiel, dont l’État se désengage en trois ans à compter de 2009 en application des décisions de rationalisation prises dans le cadre de la révision générale des politiques publiques (RGPP). Cette action a également pour finalité d’apporter un appui technique (prestations d’ingénierie en matière de conduite d’opérations de constructions publiques et de gestion de patrimoine immobilier) aux autres ministères pour leur permettre de conduire leurs programmes immobiliers, en cohérence avec les orientations contenues dans les principes de l’État exemplaire et la nouvelle organisation de l’État en matière de gestion immobilière, les services du MEEDDM ayant un rôle de co-pilotage technique avec France Domaine. L’action concerne également l’activité exercée en appui au ministère de l’outre-mer pour ce qui concerne le domaine de l’habitat dans les départements d’outre-mer et les collectivités territoriales de Mayotte et de Saint-Pierre et Miquelon. Des protocoles interministériels précisent les missions qui peuvent être remplies par les services déconcentrés et définissent les conditions d’intervention. Le décret n°51-196 du 21 février 1951 régit, en particulier, les relations avec le ministère de la défense. Cette action est menée en partenariat avec les responsables des politiques immobilières des autres ministères.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Urbanisme, paysages, eau et biodiversité Programme n° 113 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ###### ACTION n° 07 Gestion des milieux et biodiversité
 
@@ -6243,7 +6035,6 @@ L’action « gestion des milieux et biodiversité » a pour finalités de lutte
 - le perfectionnement des processus partenariaux aptes à produire des consensus et à intégrer la préservation de la biodiversité dans les politiques publiques. De tels processus assurent la mise en œuvre de la stratégie nationale pour la biodiversité et de ses plans d’action et permettent de mobiliser davantage les partenaires, y compris les entreprises privées. Les politiques de l’eau et de la biodiversité vont disposer d’un outil commun avec la mise en place d’un pilotage unifié des polices de l’eau et de la nature, sous l’autorité des préfets de département, grâce au rapprochement des services de l’État et des établissements publics dont les missions comprennent la recherche et la constatation des infractions (ONCFS, ONEMA, Parcs nationaux, ONF, etc.). Ces activités s’inscrivent dans le respect du Grenelle de l’environnement. Au titre de la politique de l’eau, l’action vise à assurer le « bon état » écologique des milieux aquatiques en liant préservation des milieux et satisfaction des divers usages de l’eau. Les usages de l’eau sont encadrés par la surveillance de l’équilibre quantitatif des ressources en eau et la police de l’eau, adossée à la simplification de la nomenclature des activités et ouvrages et des procédures d’autorisations. L'outil réglementaire constitue un des volets des plans de gestion en complément de l'action des agences de l'eau (interventions financières, système de redevances rénové). La rédaction des textes européens, le pilotage de la mise en œuvre des directives, le rapportage à Bruxelles sont imputés sur cette action. Enfin, l’État pilote via l’ONEMA le système d’information sur l’eau, instrument du rapportage à Bruxelles. La gouvernance dans le domaine de l’eau s’appuie sur l’organisation par bassin validée par la directive cadre et complétée par la loi sur l’eau et les milieux aquatiques du 30 décembre 2006. Les schémas directeurs d’aménagement et de gestion des eaux (SDAGE) fixent par bassin hydrographique les orientations fondamentales d’une gestion équilibrée. Les schémas d’aménagement et de gestion des eaux (SAGE) fixent au niveau des unités hydrographiques les objectifs généraux d’utilisation, de mise en valeur et de protection des ressources en eau et des milieux associés. Au titre de la politique d’approvisionnement en matières premières, l’action vise à élaborer la politique et les mesures en matière de sécurité d'approvisionnement, notamment pour ce qui concerne les minerais, métaux, minéraux industriels et combustibles minéraux solides. À ce titre, elle prévoit le financement de programmes d’études, la coordination des groupes de travail sur des problématiques d’approvisionnement, le suivi et la participation à l’évolution de la politique européenne. Ces activités sont conduites par la DGALN, dans le respect des objectifs du Grenelle, notamment en ce qui concerne les précautions en matière d’extraction.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Urbanisme, paysages, eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6264,7 +6055,6 @@ Ainsi, l’élaboration d’un schéma de cohérence territoriale (SCoT) à la b
 La constitution de pôles de développement urbain sur des sites stratégiques (grandes opérations d’urbanisme) est un enjeu économique et social pour le rayonnement national et européen ou la constitution des grandes métropoles. Grâce à la mobilisation d’établissements publics d’aménagement de caractère national, l’intervention de l’État, dans un cadre partenarial établi avec les collectivités territoriales concernées, a un effet de levier important sur les investisseurs privés.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 113 Urbanisme, paysages, eau et biodiversité 227 -->
 
 En particulier, cet effet de levier doit se traduire par la création d’emplois et la production significative de logements, facteurs clefs de développement des territoires concernés. Les critères d’évaluation de la performance de la dépense publique sont déclinés, en termes d’objectifs, sur chacun des sites, en les modulant selon les enjeux qui s’y attachent.
 
@@ -6305,14 +6095,12 @@ Sous-indicateurs 1 et 2 :
 Mode de calcul : Cet indicateur mesure le taux de couverture des zones urbaines, notamment littorales, par les documents d’urbanisme (SCoT et schémas directeurs en vigueur) auxquels les services déconcentrés de l’État sont systématiquement associés. Ces territoires sont considérés comme des territoires « à enjeux » au sens de la loi relative à la solidarité et au renouvellement urbains (SRU) du 13 décembre 2000 qui incite très fortement à couvrir ces zones par des documents de planification. Il convient de préciser que, pour les DOM, où il n’y a pas d’aire urbaine, ce sont directement les unités urbaines de plus de 50 000 habitants qui sont prises en compte. Une modification du mode de calcul pourrait intervenir dès 2010, la loi SRU prévoyant que les schémas directeurs non révisés et remplacés à la date du 14 décembre 2010 seront caducs. Néanmoins, des incertitudes persistent concernant la date de caducité, qui pourrait être reportée à 2012. Il apparaît par ailleurs difficile à ce stade d'estimer le nombre de schémas directeurs qui seront concernés. Compte-tenu de ces éléments, le mode de calcul jusqu’à présent en vigueur a été conservé. Source : statistiques du recensement général de la population de l’Institut national de la statistique et des études économiques (INSEE) et documents de planification produits par les collectivités territoriales et pour lesquels l’État joue le rôle d’incitateur. La cible de l’indicateur 1-2-1 initialement fixée pour 2011 (58) sera atteinte dès 2010, ce qui conduit à revoir à la hausse la cible 2011.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Urbanisme, paysages, eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Sous-indicateur 3 :
 
 Ce nouvel indicateur mesure l’avancement de la mise en œuvre de la gestion intégrée de la ressource en eau à l’échelle de chaque bassin : il présente l’état d’avancement des SAGE par le pourcentage du nombre de SAGE approuvés par rapport au nombre de SAGE actuellement en cours d’élaboration (au nombre de 140). La loi sur l’eau et les milieux aquatiques du 30 décembre 2006 et le décret du 10 août 2007 ont renforcé le contenu et la portée juridique des SAGE. Les décisions dans le domaine de l'eau doivent désormais être compatibles ou rendues compatibles avec le plan d’aménagement et de gestion durable de la ressource en eau inclus dans le SAGE, qui comprend également un règlement opposable aux tiers. Par ailleurs, les modifications introduites concernant la procédure, notamment l’obligation d’élaborer un règlement et de soumettre le projet de SAGE à enquête publique, ont rallongé les délais d’élaboration, ce qui conduit à adapter les prévisions pour 2009 et 2011. Numérateur = nombre de SAGE approuvés Dénominateur = nombre de SAGE en émergence (140) Source : www.gesteau.eaufrance.fr Organisme en charge de la collecte des données : OIeau La carte ci-après donne un état des lieux de l’avancement des 140 SAGE au 5 janvier 2009 :
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 113 Urbanisme, paysages, eau et biodiversité 229 -->
 
 ###### INDICATEUR 1.3 : Capacité d’accueil salariés et habitants sur les pôles de développement urbain d’intérêt national
 
@@ -6338,7 +6126,6 @@ Source des données : base de données SITADEL. Mode de calcul : nombre de logem
 Conformément aux dispositions des articles L. 422-1 et L. 422-2 du code de l'urbanisme, l'État demeure compétent pour instruire et délivrer une partie des autorisations d'urbanisme, notamment dans les communes dépourvues de document d'urbanisme. En revanche, les communes qui sont dotées d’un plan local d’urbanisme (PLU) ou, lorsque le conseil municipal a délibéré en ce sens, d’une carte communale, sont compétentes en matière d’application du droit des sols (ADS). Les directions départementales de l’équipement et de l’agriculture (DDEA) peuvent être mises gratuitement à la disposition des communes qui le souhaitent pour instruire ces autorisations, sauf pour les communes de plus de 10 000 habitants et les établissements publics de coopération intercommunale (EPCI) compétents de plus de 20 000 habitants. Néanmoins, lorsque les demandes de permis de construire sont instruites par une commune ou par un établissement public, l’État demeure compétent pour apporter gratuitement une assistance juridique et technique ponctuelle.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Urbanisme, paysages, eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ###### INDICATEUR 2.1 : Qualité du travail des services de l’Etat dans la mise en oeuvre du droit des sols
 
@@ -6367,7 +6154,6 @@ Sous-indicateur 3 :
 Cet indicateur est en progression constante depuis 2006. Pour les années 2009 et suivantes, l’objectif est de maintenir un taux de satisfaction supérieur ou égal à 85%. Mode de calcul : Cet indicateur nécessite la réalisation d’une enquête annuelle auprès des élus locaux concernés par les prestations des services de l’État. Ceux-ci sont interrogés sur la base d’une grille d’appréciation qui identifie des critères spécifiques à l’instruction des actes pour l’ADS. L’enquête porte, en matière d’ADS, sur les actes instruits pour le compte de communes dans le cadre de la mise à disposition des DDEA. Il s’agit de communes ne disposant pas de document d’urbanisme ou de communes de moins de 10 000 habitants disposant d’un document d’urbanisme. L’enquête porte sur un échantillon de 300 communes. Source : enquête annuelle auprès d’élus locaux.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 113 Urbanisme, paysages, eau et biodiversité 231 -->
 
 ###### INDICATEUR 2.2 : Part de l’ingénierie de solidarité dans les interventions pour le compte de tiers
 
@@ -6404,7 +6190,6 @@ L’approche écosystémique de la gestion des eaux basée sur les bassins hydro
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Urbanisme, paysages, eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Précisions méthodologiques
 
@@ -6430,7 +6215,6 @@ Trois échéances sont fixées par la directive du 21 mai 1991 relative aux eaux
 - 1998 : rejets des stations d'épuration en agglomérations de + 10.000 EH en zones sensibles (EH = équivalent-habitant), - 2000 : rejets des stations d'épuration en agglomérations de + 15.000 EH en zones normales, - 2005 : toutes les autres agglomérations. Bien que l’assainissement collectif soit une compétence obligatoire des collectivités territoriales (communes et groupements), le ministère a été conduit à agir dans ce domaine afin d’assurer dans les meilleurs délais la résorption des retards constatés et le suivi strict de l’avancement des procédures de mise en conformité dont la France doit rendre régulièrement compte à la Commission européenne. Il a ainsi donné les instructions nécessaires à la mobilisation des acteurs de l’assainissement des eaux usées urbaines. Les contrôles relatifs à la conformité des stations effectués par les services de police de l’eau, d’une part, et les interventions des agences de l’eau, par le biais d’actions de sensibilisation des élus des collectivités locales, d’apport d’expertise sur les questions d’assainissement et d’aides financières à la mise en conformité des stations, d’autre part, ont permis d’augmenter significativement le taux de conformité des stations aux normes européennes. Cet indicateur mesure également l’implication des agences de l’eau dans la mise en œuvre de la directive « ERU ». Les agences sont, dans ce domaine, les principaux partenaires des collectivités en finançant de manière importante leurs projets. En 2007, un plan d’action sur l’assainissement visant à assurer la mise en conformité de la France à l’horizon 2012 a été lancé par le ministre d’État. Ce plan donne notamment aux préfets des pouvoirs étendus en termes de mise en demeure des collectivités. Il prévoit également pour les collectivités retardataires la contractualisation avec les agences de l’eau sur un échéancier de mise en conformité et des mesures de dégressivité des aides. La mise en œuvre de ce plan conduit à maintenir les prévisions 2009 à 84%. Des mesures sont en cours d'application pour que la plupart des stations métropolitaines soit conforme fin 2009, sauf quelques retards ultimes. Les installations des DOM devraient être conformes en 2011, grâce au soutien de l’office national de l’eau et des milieux aquatiques (ONEMA) que la loi sur l’eau et les milieux aquatiques a chargé de la solidarité inter bassin.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 113 Urbanisme, paysages, eau et biodiversité 233 -->
 
 Sous-indicateur 1 à 3 :
 
@@ -6477,7 +6261,6 @@ Les missions de police de l’eau consistent à :
 - concilier les différents usages économiques, récréatifs et écologiques de l’eau.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Urbanisme, paysages, eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 L’indicateur mesure la qualité de l’organisation administrative. Les services de police de l’eau travaillent sur dossiers (autorisations, déclarations, interprétations d’analyses et de documents d’incidence, etc.) et sur l’élaboration de programmes de lutte contre les altérations portées aux milieux aquatiques (pollutions diffuses, prélèvements excessifs, rupture des continuités écologiques) mais ils doivent aussi dégager des moyens pour intensifier les contrôles sur place. Les suites données aux contrôles mesurent la capacité des services à intervenir pour faire appliquer la réglementation. Le service unique de police de l’eau a été mis en place dans chaque département. La simplification réglementaire intervenue en 2006 et la possibilité de transaction pénale allègent les formalités administratives et abrègent les procédures contentieuses. Les DIREN (DREAL) et les missions inter-services de l’eau (MISE), ont été destinataires en mars 2009 d’une feuille de route signée par le Ministre d’État, pour la période 2009-2010, et qui tient compte des conclusions du Grenelle de l’environnement. Elle  comprend la finalisation des schémas directeurs d’aménagement et de gestion des eaux (SDAGE) et des programmes de mesures, le rattrapage d’ici 2012 du retard dans la mise en œuvre de la directive relative au traitement des eaux urbaines résiduaires (DERU) et la mise en conformité d’ici 2015 de l’ensemble des assainissements non collectifs, la protection des aires d’alimentation des captages les plus menacés d’ici 2012, le passage de la gestion de crises répétées à la réduction durable des déficits  et enfin la réduction de 50% du nombre de masses d’eau déclassées par l’hydromorphologie, notamment par le biais d’un meilleur entretien des cours d’eau et le rétablissement de leur continuité écologique. Ce sous-indicateur est calculé sur la base de 205 jours de travail annuels par ETP et d’une ½ journée par contrôle. OBJECTIF n° 4 : Agir pour le maintien et la restauration de la biodiversité
 
@@ -6504,7 +6287,6 @@ On somme par espèce les résultats obtenus, puis on somme les espèces (en sous
 Source : MNHN-programme STOC
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 113 Urbanisme, paysages, eau et biodiversité 235 -->
 
 ###### INDICATEUR 4.2 : Surface en aires protégées métropolitaines
 
@@ -6546,7 +6328,6 @@ L’objectif poursuivi par le ministère de l’Écologie, de l’Énergie, du D
 - garantir la qualité de la conservation des espèces au sein des espaces protégés grâce à une gestion efficace (notamment à travers l’élaboration de contrats d’objectifs avec les établissements publics de parcs nationaux et via la désignation d’un gestionnaire, la création d’un comité consultatif de gestion et l’élaboration d’un plan de gestion) ;
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Urbanisme, paysages, eau et biodiversité Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 - maîtriser les coûts pour l’État des espaces protégés.
 
@@ -6581,7 +6362,6 @@ Plusieurs évolutions des modalités de calcul de l’indicateur relatif au coû
 - la prise en compte dans le calcul de l’indicateur de l’intégralité de la superficie des parcs (cœur et zone d’adhésion), à partir de 2011, au terme de la conclusion des chartes d’adhésion, ce qui contribuera à faire baisser mécaniquement la valeur de l’indicateur. Seuls les parcs des Cévennes, des Écrins, de la Guadeloupe, du Mercantour, des Pyrénées et de la Vanoise, ainsi que le nouveau parc des Calanques (crée fin 2010), seront néanmoins concernés dès cette date, les décrets d’approbation de leurs chartes devant entrer en vigueur en avril 2011. Les superficies exactes des aires d’adhésion n’étant pas connues à ce jour, il n’est pas possible de proposer une valeur cible plus précise. Source : données collectées par le MEEDDM auprès des gestionnaires des réserves naturelles et des parcs nationaux. Les données de surfaces des espaces protégés sont issues des textes législatifs ou réglementaires qui fixent les superficies cadastrales des réserves et celles des zones de parcs nationaux.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 113 Urbanisme, paysages, eau et biodiversité 237 -->
 
 ###### OBJECTIF n° 6 : Inciter par le biais d’actions partenariales à la conservation des espaces naturels et des espèces animales et végétales menacés
 
@@ -6611,7 +6391,6 @@ Précisions méthodologiques
 L’indicateur intègre les données relatives aux seuls sites terrestres, le coût des mesures de gestion mises en œuvre sur les sites marins s’avérant nettement plus élevé (a minima deux fois plus cher que pour les sites terrestres) et encore difficile à évaluer à ce stade de la constitution du réseau Natura 2000 en mer. Le coût annuel des mesures de gestion des sites Natura 2000 à la charge du MEEDDM devrait s’accroître dans les prochaines années, en particulier pour ce qui concerne les contrats, du fait de la baisse des cofinancements européens consécutive aux arbitrages rendus dans le cadre du nouveau Projet de développement rural hexagonal (PDRH) 2007-2013. Le sous-indicateur 1 est concentré sur les coûts de définition et d’animation des documents d’objectifs (DOCOB). Ceux-ci devraient se stabiliser, voire diminuer à l’horizon 2012, une fois la totalité des DOCOB achevée. Le sous-indicateur 2 vise à mesurer l’efficience des mesures contractuelles Natura 2000. Compte tenu du caractère récent du dispositif (nombre limité de contrats signés) et de la forte variabilité du coût d’un contrat Natura 2000 (en fonction de la nature des interventions pratiquées, du milieu et de la superficie concernés, etc.), il n’a jusqu’à présent pas été possible d’obtenir une valeur de référence stabilisée. Les contrats signés depuis 2006 se sont avérés dans l’ensemble plus coûteux que prévu. En effet, la complexité du montage des dossiers et de l’ensemble des justificatifs à exciper conduit les animateurs des DOCOB à concentrer leurs efforts vers de « gros » opérateurs et, en corollaire, sur de « gros » contrats. À ceci s’ajoute  la baisse des cofinancements européens, qui n’ont contribué qu’à hauteur de 40% aux contrats engagés en 2008. Ces éléments conduisent à revoir à la hausse les prévisions 2009 et 2010. Source : données collectées par le MEEDDM auprès des responsables de BOP et de l’Agence de service et de paiement (ASP).
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Urbanisme, paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6655,7 +6434,6 @@ Les personnels d’administration centrale et des services déconcentrés œuvra
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 113 Urbanisme, paysages, eau et biodiversité 239 -->
 
 <!-- tableau id=p239-t128 pages=239 -->
 - **Titre** : Total des crédits de paiement pour ce programme
@@ -6682,7 +6460,6 @@ Les engagements pris par l’État au titre du programme « Urbanisme, paysages,
 - ensemble de Marne-la-Vallée à Meaux, où la dynamique de développement multipolaire de la ville nouvelle pourra s’étendre aux intercommunalités périphériques et à l’agglomération meldoise ;
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Urbanisme, paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - pôle d’Orly, Rungis, Seine Amont, constitué du périmètre de l’OIN Seine Amont, ainsi que celui de la communauté de communes des Portes de l’Essonne ;
 
@@ -6715,7 +6492,6 @@ Les contrats de projet État-Région sont des leviers opérationnels pour mettre
 - au recours à l’ingénierie territoriale des parcs naturels régionaux.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 113 Urbanisme, paysages, eau et biodiversité 241 -->
 
 ###### AUTRES GRANDS PROJETS
 
@@ -6735,7 +6511,6 @@ Conformément aux dispositions de la loi du 3 août 2009 n°2009-967 de programm
 Cette modification des montants de crédits par rapport aux prévisions pluriannuelles appelle quatre commentaires : l’augmentation nette de 2 M€ est financée par redéploiement à partir des crédits « urbanisme « (à partir des crédits consacrés aux établissements publics d’aménagement et des opérations d’intérêt national, qui conservent cependant 27 M€ d’AE, montant suffisant) ; la hausse constatée sur l’urbanisme permet de financer le besoin de crédits supplémentaires de 2 M€ nécessité par le succès de l’appel à projets « éco-cités », où une douzaine de territoires ont été retenus ; les crédits « eau » baissent de 1 M€ afin de prendre en compte une appropriation rapide par les établissements publics sous tutelle des mesures d’adaptation au changement climatique ; les crédits « biodiversité » augmentent de 1 M€ pour financer les premières mesures du Grenelle de la mer.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Urbanisme, paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p242-t173 pages=242 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -6758,7 +6533,6 @@ Cette modification des montants de crédits par rapport aux prévisions pluriann
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 113 Urbanisme, paysages, eau et biodiversité 243 -->
 
 ###### JUSTIFICATION PAR ACTION
 
@@ -6788,14 +6562,12 @@ Cette modification des montants de crédits par rapport aux prévisions pluriann
 La dotation inscrite au PLF 2010 (900 000 € en AE=CP) doit permettre le remboursement des frais de déplacement engagés par les architectes-conseils et paysagistes-conseils (au nombre de 202) mandatés pour apporter un jugement autorisé sur les projets d’architecture ou d’urbanisme les plus importants et les plus complexes et sur la prise en compte du paysage dans les projets d’aménagement. Ces professionnels exerçant à titre libéral sont placés sous l’autorité des préfets, auprès des directeurs départementaux de l’équipement, ou sous celle des directeurs d’administration centrale. Le montant moyen de la dépense est d’environ 3 800 € par architecte-conseil ou paysagiste-conseil (soit 770 000 € au total). La dotation inclut, en outre, les indemnités (environ 100 000 €) versées aux architectes et paysagistes-conseils participant à des jurys de concours, notamment dans le cadre d’une convention conclue entre le ministère de la culture, le ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire et la mission interministérielle pour la qualité des constructions publiques (MIQCP). Enfin, elle permet, à hauteur de 30 000 €, le versement d’indemnités à des experts extérieurs pour leur participation aux jurys de recrutement des architectes et paysagistes-conseils ou pour le règlement de litiges entre l’administration et les architectes et paysagistes. À noter que la contribution de l’agence nationale pour la rénovation urbaine (ANRU) devant être rattachée au programme par voie de fonds de concours (100 000 €) est versée à titre de remboursement de frais engagés dans le cadre de missions spécifiques au programme national de rénovation urbaine ; elles ne se confondent pas avec les missions précitées et ne permettent que très peu d’économies d’échelle, d’autant plus que le nombre croissant de projets de rénovation urbaine à instruire et la hausse annuelle des prix du transport estimée à 4% entraînent une augmentation sensible des frais de déplacement devant être remboursés aux architectes-conseils et paysagistes-conseils missionnés par l’État. Par ailleurs, la mise en œuvre des mesures nouvelles issues du Grenelle de l’environnement nécessite un renforcement des capacités d’expertise. Pour cette raison, une mesure nouvelle de 500 000 € en AE=CP est inscrite en 2010 pour permettre l’accompagnement des services dans leurs démarches de qualification à l’éco-construction et dans la définition des projets de traitement des éco-quartiers et des centres anciens.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Urbanisme, paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### Prospective et gestion de l’information
 
 Études centrales et locales L'administration doit disposer aux niveaux central et local des moyens financiers nécessaires à la définition, à la mise en œuvre et à l’évaluation, dans une approche prospective, des politiques  d’aménagement durable et des paysages, au moyen d’études, d’outils méthodologiques et d’une alimentation en continu d'un système d'information performant. C'est pourquoi elle engage chaque année des études et travaux qui peuvent faire appel à des prestataires extérieurs. Les demandes incluent notamment l'acquisition de données et d'outils techniques tels les diagnostics territoriaux permettant d'améliorer la connaissance des territoires et de leur dynamique d'évolution en vue de leur aménagement durable. La dotation demandée pour l'année 2010 est de 3 M€ pour les études et travaux relevant des services centraux, et de 4,68 M€ pour les études locales à laquelle pourraient s'ajouter 50 000 € rattachés par voie de fonds de concours. Les études et travaux prospectifs centraux (3 M€) portent notamment sur la démarche « éco-cités », les études relatives aux éco-quartiers et plus largement les études relatives à la réalisation de la ville durable, la prise en compte des mesures issues du Grenelle dans les  documents d'urbanisme, l'expertise des grandes opérations d'urbanisme, les études méthodologiques et l'acquisition de données ou d'outils techniques de nature à améliorer la connaissance des territoires et leurs dynamiques d'évolution dans le cadre de la politique d’aménagement durable et des paysages. Les études menées par les services déconcentrés nécessitent des moyens plus importants car les besoins à satisfaire varient en fonction des régions et de la complexité des situations. Ils sont estimés en moyenne à 18 M€ (soit en moyenne 54 000 € par région) pour les études pilotées par les DREAL et à 2,3 M€ (soit en JPE 23 000 € par département) pour les études des Directions Départementales des Territoires visant à répondre aux enjeux définis au niveau local et à 1,2 M€ pour les études visant à répondre aux enjeux nationaux. Dans le cadre des dialogues de gestion, la DGALN demande aux DREAL les priorités d’études à l'échelle régionale définies dans le cadre des comités de pilotage des études relevant du domaine de la DGALN et leur demande également d’assurer un contrôle étroit de l'opportunité de chaque étude lancée tant au niveau régional qu'à l'échelon départemental. En vue d'aider à la conception ou à l'évaluation des politiques dans les domaines de l'urbanisme et de l'aménagement mais également d'en faciliter la mise en œuvre sur le terrain, l'État engage chaque année des études qui nécessitent de faire appel à des prestataires extérieurs. Ces études peuvent exceptionnellement être menées en partenariat avec des collectivités locales ou des organismes de recherche ; dans ce cas, les dépenses prennent la forme de subventions imputées sur des crédits de titre 6. Formations nationales et interrégionales Les compétences des agents du ministère doivent être adaptées aux modifications institutionnelles et réglementaires intervenant dans le domaine de l'urbanisme, de l'aménagement et de l'ingénierie d'appui territorial. Par ailleurs, la prise en compte des enjeux du développement durable dans l'aménagement et la construction, notamment l'écoconstruction et le bâtiment durable (réduction des consommations d'énergie et des émissions de gaz à effet de serre), le renforcement des capacités d'expertise  permettant la production d'éléments statistiques et prospectifs, nécessitent également la professionnalisation des services déconcentrés. Aussi, le programme regroupe les moyens consacrés à la formation des agents du MEEDDM dans les domaines de l'urbanisme et de l'aménagement, à maîtrise d'ouvrage centrale ou interrégionale à l'exclusion de celles organisées en maîtrise d'ouvrage locale et des formations relatives à l'eau et la biodiversité financées sur le programme 217 CPPEEDDM. Le coût d'une journée de formation est estimé en moyenne à 47 € pour un agent. La dotation 2010 (900 000 € en AE=CP) devrait permettre de proposer un volume de 19 150 journées de formation aux 15 000 agents potentiellement concernés par le programme 113, soit une moyenne de 1,3 jour de formation/agent.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 113 Urbanisme, paysages, eau et biodiversité 245 -->
 
 Communication Une dotation annuelle de 0,454 M€ en AE =CP est demandée en 2010 pour le financement du plan de communication du ministère sur la thématique du développement durable (éditions, publications, expositions et manifestations, campagnes interministérielles telles « vivre les villes, à la découverte de l’architecture et de l’urbanisme de votre ville », maintenance et développement du site intranet de la DGALN et du site internet du ministère, coordination des relations avec la presse, remise du « grand prix de l’urbanisme »). Dépenses d’informatique
 
@@ -6816,7 +6588,6 @@ Frais de déplacement des agents DHUP Les frais de déplacement des agents de la
 Les crédits liés à la prise en charge des contentieux relevant de l’action 1 sont estimés pour 2010 à 6 M€ en AE=CP. Leur montant a été calculé par référence à la moyenne des dépenses constatées les années antérieures et après estimation des risques encourus par l’État en 2010, dont certains portent sur des volumes importants. A titre indicatif, ces crédits se répartissent de la façon suivante : 4 M€ pour le contentieux de l'urbanisme et 2 M€ pour le contentieux de l'ingénierie d’appui territorial. À ces crédits s’ajoute une provision de 3,1 M€ pour le contentieux de la DEB (dont un contentieux de 1,2 M€ sur les « algues vertes »), ce qui porte l’enveloppe globale du contentieux à 9,1 M€ en AE=CP.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Urbanisme, paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### Sites et paysages
 
@@ -6857,7 +6628,6 @@ Afin de soutenir le développement des villes nouvelles de Marne-la-Vallée et d
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 113 Urbanisme, paysages, eau et biodiversité 247 -->
 
 ###### DÉPENSES POUR IMMOBILISATIONS INCORPORELLES
 
@@ -6901,7 +6671,6 @@ La mise en œuvre de la politique des sites dépend étroitement de subventions 
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Urbanisme, paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### TRANSFERTS AUX ENTREPRISES
 
@@ -6937,7 +6706,6 @@ L’État intervient sur un nombre restreint de territoires stratégiques dont d
 Afin d'aider les collectivités locales dans la mise en œuvre de leurs politiques d’intervention foncière et de planification, ainsi que pour équilibrer les opérations d’aménagement pénalisées par des coûts élevés de mobilisation du foncier (sols pollués, démolitions…), des subventions ont été accordées dans le cadre des contrats de plan 2000-2006. Les crédits demandés pour 2010 sont destinés au paiement d’engagements antérieurs pris par l’État dans les conventions foncières État – régions, soit 4,2 M€ concernant en majorité l’Île-de-France. Lors du retour au droit commun des anciennes villes nouvelles, l’État et les collectivités ont conclu des contrats de développement engageant les collectivités à poursuivre une urbanisation rapide, en contrepartie de subventions d’équipement de l’État. Les contrats en vigueur concernent Saint-Quentin-en-Yvelines, Cergy-Pontoise, Évry et Val-de-Reuil. La dotation de 1,816 M€ en 2010, en CP uniquement, couvre des AE antérieures à 2007. Depuis lors, en application de la LFR 2006, le financement de ces contrats de développement (en AE et CP) est assuré par les produits de liquidation des EPA de Saint-Quentin-en-Yvelines et Cergy-Pontoise.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 113 Urbanisme, paysages, eau et biodiversité 249 -->
 
 ###### Ville durable
 
@@ -6956,7 +6724,6 @@ L’État a décidé de soutenir les collectivités s’engageant dans l’élab
 La démarche EcoCités animée par le MEEDDM prévoit la mise en réseau d’une douzaine de territoires identifiés suite à un appel à projets conclu début 2009, afin d’y développer une approche opérationnelle de l’aménagement durable, à vocation expérimentale et démonstrative. Le succès de l’appel à projets et l’ambition élevée de la plupart des projets présentés par les candidats ont conduit le MEEDDM à prévoir de redéployer, sous le plafond de la loi de programmation 2009-2011, 2 M€ d’AE/CP vers cette action, portant les crédits demandés à 5 M€ d’AE=CP. L’allocation précise de l’enveloppe dépendra du nombre de projets sélectionnés. À ce stade, il est réaliste de considérer que 7 à 8 projets, jugés suffisamment mûrs pour être mis en œuvre rapidement, bénéficieront d’une subvention de 0,5 à 0,8 M€ chacun afin de financer les études et missions de préfiguration préalables à la réalisation des opérations d’aménagement et de développement durable. 0,5 à 1 M€ pourraient être prélevés sur l’enveloppe de 5 M€ pour compléter le financement de la phase préalable d’études dite de « dialogue itératif » lancée en 2009 sous la maîtrise d’ouvrage du MEEDDM, si la complexité et les résultats intermédiaires de ces études justifient que leur périmètre ou leur durée soient augmentés. Sites et paysages. La mise en œuvre de la politique des sites classés et inscrits se traduit également par l’octroi de subventions pour travaux aux fins de restauration au bénéfice des collectivités territoriales (500 000 € en AE=CP). Par ailleurs, des crédits sont prévus dans le cadre de la gestion du réseau des opérations « grands sites » (OGS), afin de limiter la dégradation des sites subissant, à cause de leur notoriété, des contraintes de fréquentation particulièrement fortes. Près de 30 millions de personnes visitent chaque année ces sites emblématiques (Pont du Gard, Rocamadour, Dune du Pyla, Falaises d’Étretat,…) qui couvrent près de 540 000 hectares répartis sur 42 départements. Chaque OGS donne lieu à la signature d’une convention entre l’État et les collectivités territoriales, convention pluriannuelle qui définit la nature des actions à mettre en œuvre et le montant des crédits à mobiliser. En 2010, 2,05 M€ sont prévus pour permettre la participation de l’État aux études de diagnostics paysagers, de fréquentation ou encore de définition de travaux. Enfin, 1 M€ en AE=CP sera délégué aux services déconcentrés (pour transferts aux collectivités territoriales) afin de permettre la finalisation de la couverture nationale des atlas du paysage dans le cadre du système d’information sur la nature et les paysages.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Urbanisme, paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p250-t229 pages=250 -->
 | transferts aux collectivités territoriales | Titre 6 – catégorie 63 |
@@ -6987,7 +6754,6 @@ Le MEEDDM soutient les associations œuvrant dans le domaine des sites et paysag
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 113 Urbanisme, paysages, eau et biodiversité 251 -->
 
 <!-- tableau id=p251-t149 pages=251 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -7024,7 +6790,6 @@ L’État a décidé de soutenir les collectivités s’engageant dans l’élab
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Urbanisme, paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### COÛTS SYNTHÉTIQUES
 
@@ -7071,7 +6836,6 @@ L’État a décidé de soutenir les collectivités s’engageant dans l’élab
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 113 Urbanisme, paysages, eau et biodiversité 253 -->
 
 ###### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7114,7 +6878,6 @@ La production et la bancarisation des données relatives aux eaux superficielles
 - les études générales sur l’évolution des masses d’eau (portant notamment sur l’état des milieux locaux et sur leur réactivité aux programmes de mesure pilotés par les Préfets), ne laissent à financer que 0,22M€ de CP sur AE antérieures.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Urbanisme, paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 S’agissant de la lutte contre la pollution, la mise en œuvre du « plan PCB », prévu en application des articles 27, 28 et 30 de la loi du 3 août 2009 n° 2009-967 de programmation relative à la mise en œuvre du Grenelle de l’environnement (Grenelle I) et présenté le 6 février 2008, se poursuit (2,5 M€ en AE=CP). Le plan national d’échantillonnage des poissons en milieux aquatiques est sous maîtrise d’ouvrage de l’ONEMA. Proposé par l’AFSSA dans l’avis 2008-SA-0019 du 5 février 2008, il mesure la contamination du milieu et a pour objectif d’établir une photographie nationale de la situation indispensable pour élaborer une stratégie de gestion. En 2009, un réseau de 107 points a fait l’objet de financements, dans les bassins Seine-Normandie (31 points), Rhône-Méditerranée (31) et Artois-Picardie (28) qui sont les plus concernés. Les bassins Loire-Bretagne (11) et Rhin-Meuse (5) sont moins touchés, tout comme Adour-Garonne (1). En 2010, des échantillons seront prélevés dans 100 nouveaux points et le réseau comprendra 300 points en 2011. Le financement du programme est assuré pour moitié sur le budget général de l’État, pour moitié par l’ONEMA et les agences de l’eau, et atteint 7,5 M€ sur trois ans, soit un coût de 25.000€ par point de prélèvement. Une première représentation graphique montre l’effort accompli en 2008 et 2009 avec la carte des points de prélèvement.
 
@@ -7125,7 +6888,6 @@ S’agissant de la lutte contre la pollution, la mise en œuvre du « plan PCB �
 Par ailleurs, 1,5 M€ (en AE=CP) sont prévus, toujours en application des mêmes articles de la loi du 3 août 2009, pour réduire les rejets des substances les plus préoccupantes dans l'environnement. En application du second Plan National Santé Environnement (PNSE) 2009-2013, qui reprend les préconisations du Grenelle, un programme sur les résidus médicamenteux dans les cours d’eau va déterminer les conditions du stockage dans le milieu de ces substances, le rôle des stations d’épuration et les conséquences sur les organismes vivants dans le milieu aquatique. La contribution du MEEDDM s’élève à 0,5 M€ par an en AE=CP à partir de 2010 (cofinancement MAAP, MSS et ONEMA). Une mesure concernant l’indemnisation des pêcheurs, cofinancée avec le MAAP, est également prévue. Son coût total est de 24.000 € par pêcheur, soit 2,4 M€ en AE=CP, dont 1 M€ à la charge du MEEDDM. Enfin, la base de données ERU, qui regroupe l’ensemble des données relatives aux stations d’épuration et permet le suivi de leur mise aux normes à la directive européenne, va faire l’objet d’une évolution intégrant notamment un accès par Internet (0,06 M€ en AE=CP).
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 113 Urbanisme, paysages, eau et biodiversité 255 -->
 
 ###### Activité des services de police de l’eau
 
@@ -7160,7 +6922,6 @@ Les dépenses concernent notamment :
 - l’application des directives (0,1 M€ en AE = CP): concertation nationale, synthèse nationale SDAGE et programmes de mesure; amélioration du suivi DCE, etc.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Urbanisme, paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Deux mesures nouvelles sont également inscrites au budget 2010 :
 
@@ -7189,7 +6950,6 @@ En ce qui concerne les eaux marines et les réseaux eaux littorales (réseaux de
 - la surveillance accrue de la qualité des cours d’eau se jetant dans la mer avec le suivi d’un indice biologique global ou IBG, des algues (diatomées) et des macrophytes (0,8 M€ en 2010 en AE = CP). Un surcoût de 193,7€/station pour les 4130 stations des réseaux de référence, de contrôle de surveillance et de contrôle opérationnel est financé.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 113 Urbanisme, paysages, eau et biodiversité 257 -->
 
 ###### Biodiversité
 
@@ -7210,7 +6970,6 @@ La loi Grenelle I (articles 23, 24 et 29) prévoit la mise en place d’une tram
 Comme en 2009, 0,3 M€ sont prévus pour garantir la sécurité de l’approvisionnement des matières premières, notamment par la réalisation de programmes d’études (étude de cadrage économique, conditions d'approvisionnement de l'industrie, impact sur le secteur métallurgique des évolutions, granulats Marins Phase IV, traçabilité dans le secteur de l'économie minière, etc.) permettant une meilleure connaissance de la situation des marchés des matières premières et débouchant sur la mise en place en amont de mesures et dispositifs de prévention.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Urbanisme, paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### SUBVENTIONS POUR CHARGE DE SERVICE PUBLIC
 
@@ -7259,7 +7018,6 @@ et de logements d’agents - missions de création de 3 parcs nationaux (PN méd
 - définition d’un réseau d’habitats remarquables dans les DOM - gestion des domaines présidentiels de Marly et Rambouillet - gestion des dépendances naturelles des cinquante pas géométriques affectées ou remises en gestion au Conservatoire du littoral outre-mer (10) Gestion du domaine présidentiel (11) Subvention dans le cadre de la convention pluriannuelle d’objectifs 2010-2012 Des éléments de justification complémentaires, relatifs aux opérateurs principaux, figurent dans la partie « Opérateurs » du projet annuel de performance.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 113 Urbanisme, paysages, eau et biodiversité 259 -->
 
 <!-- tableau id=p259-t154 pages=259 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -7304,7 +7062,6 @@ POLMAR : ces crédits sont ouverts (par décision du CIADT post-Erika de févrie
 Logiciels police de l’eau : ces dépenses portent sur le développement du logiciel de pilotage de l’activité des services de police de l’eau, CASCADE (Conception, Assistance, Suivi et Contrôle des Autorisations et Déclarations dans le domaine de l’Eau) et sa maintenance. Cet outil de gestion intégré, interministériel (avec le MAAP), a pour objet l’automatisation partielle des procédures, le conseil aux agents et le recueil de statistiques. Il permet de s’appuyer sur des indicateurs calculés à partir de données informatiques. Il est devenu essentiel pour le secteur piscicole, le régime de déclaration risquant d’être rendu plus complexe dans ce domaine. Développement de l’application Sillage, permettant d'assurer la traçabilité des épandages de boues.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Urbanisme, paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### DÉPENSES D’INTERVENTION
 
@@ -7359,7 +7116,6 @@ Catégorie Autorisations d’engagement
 Au titre de la loi Grenelle I (article 27), 0,78 M€ en AE=CP sont destinés à soutenir les investissements dans les économies via le financement de dispositifs expérimentaux de gestion de la ressource évaluable afin de favoriser le recyclage des eaux usées non traitées.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 113 Urbanisme, paysages, eau et biodiversité 261 -->
 
 ###### Bon état des eaux et système d’information sur l’eau
 
@@ -7396,7 +7152,6 @@ Les dépenses se répartissent comme suit :
 Participation au fonctionnement de l’association Rivages de France (0,12 M€ en AE=CP) : l’association regroupe les gestionnaires de terrains du Conservatoire de l’espace littoral et des rivages lacustres et organise des échanges techniques et des formations pour les gardes du littoral employés par les gestionnaires, le plus souvent des collectivités locales. Elle a également pour mission de promouvoir une gestion adaptée des espaces littoraux, en liaison avec le Conservatoire. Par le soutien à cette association, le MEEDDM accompagne des actions d’animation technique et de protection du littoral, qui sont nécessaires, au-delà de la seule maîtrise foncière assurée par le Conservatoire, dans le cadre de la gestion des terrains. Il est prévu de reconduire en 2010 le montant de la subvention versée en 2009.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Urbanisme, paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### Biodiversité
 
@@ -7425,7 +7180,6 @@ Ces crédits visent à soutenir les structures ou associations nationales ou int
 L’élaboration et la mise en œuvre des plans de restauration est confiée à des prestataires (voir supra : catégorie 31) et à des partenaires, essentiellement des associations, dont l’activité est spécialisée dans la protection de certaines espèces de faune et de flore (1 M€ en AE=CP). Par ailleurs, 1,78 M€ en AE et 1,88 M€ en CP sont destinés à soutenir les associations pour leur action en faveur de la préservation des espèces et 1 M€ sont prévus pour indemniser les éleveurs et bergers des dégâts des grands prédateurs.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 113 Urbanisme, paysages, eau et biodiversité 263 -->
 
 Par ailleurs, le MEEDDM apporte son soutien à l’Initiative française pour les récifs coralliens (IFRECOR), plate-forme de concertation des actions de gestion et de protection des récifs, qui contribue à la gestion de 10% des récifs coralliens mondiaux, répartis au sein des huit collectivités d’outre-mer tropicales, dans les trois océans de la planète : 0,24 M€ en AE=CP sont prévus à ce titre pour l’animation des 8 comités locaux, soit 0,03 M€ par comité local. La France s’est, en outre, engagée à reprendre le secrétariat de l’initiative internationale pour les récifs coralliens (ICRI), plate-forme informelle internationale de concertation sur la gestion des récifs (0,16 M€ en AE=CP). Les engagements pris dans le cadre de la loi Grenelle I (article 23) sont venus renforcer l’ensemble de ces actions :
 
@@ -7452,7 +7206,6 @@ Les 1,65 M€ en AE=CP mobilisés en 2010 en faveur de la sécurité d'approvisi
 Guyane, conformément à l’engagement n°178 du Grenelle de l’environnement qui prévoit notamment la création, au sein de la chambre de commerce et d’industrie de Guyane, d'une structure de conseil aux opérateurs miniers, dans des domaines variés (procédés miniers, métallurgie, environnement, gestion de projet, etc.), afin de leur permettre d’exercer leur activité dans de meilleures conditions.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Urbanisme, paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### COÛTS SYNTHÉTIQUES
 
@@ -7479,7 +7232,6 @@ Le réseau Natura 2000 est le levier principal de la politique communautaire pou
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 113 Urbanisme, paysages, eau et biodiversité 265 -->
 
 <!-- tableau id=p265-t292 pages=265 -->
 - **Titre** : Répartition par titre des crédits Natura 2000 pour l’action 7 :
@@ -7519,7 +7271,6 @@ Le réseau Natura 2000 est le levier principal de la politique communautaire pou
 (1) le "hors titre 2" ne comprend que le programme 113 (2) agents du MAP et des DIREN exclusivement affectés à la police de l'eau, hors MISE, animation, … (3) hors DOM et uniquement agent DDE et SM (4) mais coût global budget général + MAP =2,4M€
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Urbanisme, paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2010 -->
 
 ## OPÉRATEURS
 
@@ -7576,7 +7327,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2010 Urbanisme, paysages, eau et biodiversité OPÉRATEURS Programme n° 113 267 -->
 
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
@@ -7597,7 +7347,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (3) Selon les informations fournies dans le PAP du programme chef de file. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Urbanisme, paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2010 -->
 
 ###### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -7620,7 +7369,6 @@ L’Agence des aires marines protégées est un établissement public national �
 Plus largement, son rôle est également de mutualiser les éléments de méthodes et de créer des référentiels pour l'élaboration de plans de gestion des aires marines protégées (dont le document d'objectifs Natura 2000), d’assurer une diffusion de l'information auprès des comités consultatifs régionaux de pêche, de piloter l'étude visant à constituer un référentiel technique sur la pêche, les cultures marines et activités de loisir et sportives ; d’acquérir les données scientifiques nécessaires à l'élaboration des documents d'objectifs, avec les DREAL concernées, sous la responsabilité scientifique du MNHN ; d’assurer l’assistance à maîtrise d'ouvrage du MEEDDM pour la mise à disposition des bases de données scientifiques dans le cadre du SINP et ce en liaison étroite avec les organismes de recherche scientifique.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2010 Urbanisme, paysages, eau et biodiversité OPÉRATEURS Programme n° 113 269 -->
 
 Outre-mer, l’Agence apporte aussi son appui aux collectivités (analyse éco-régionale de Polynésie Française, projets de conventions avec le gouvernement de Nouvelle Calédonie….). Nature des liens entre l’Agence des aires marines protégées et le ministère de l’écologie, de l’énergie, du développement durable et de la mer, chargé des technologies vertes et des négociations sur le climat
 
@@ -7663,7 +7411,6 @@ Les objectifs fixés à l’Agence, les indicateurs correspondants et les cibles
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Urbanisme, paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p270-t131 pages=270 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -7709,7 +7456,6 @@ Les dépenses d’investissement 2009 concernent les travaux de réhabilitation 
 (1) La réalisation 2008 reprend la présentation du RAP 2008. Le chiffre indiqué pour 2010 est issu du contrat d’objectifs 2009-2011 de l’Agence, qui a été conclu avant la parution de la loi du 3 août 2009 de programmation relative à la mise en œuvre du Grenelle de l’environnement. Par ailleurs, les conclusions du Grenelle de la mer pourront apporter des éléments nouveaux.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2010 Urbanisme, paysages, eau et biodiversité OPÉRATEURS Programme n° 113 271 -->
 
 ###### AGENCES DE L’EAU
 
@@ -7728,7 +7474,6 @@ Le MEEDDM assure la tutelle des agences. Le ministre adresse des lettres de cadr
 - le collège des représentants de l’État (20% des membres). Il y a au total 7 comités de bassin, correspondant aux 6 bassins du continent auxquels s’ajoute le bassin de Corse. Le comité de bassin adopte le programme d’intervention. Il élabore et adopte le schéma directeur d’aménagement et de gestion des eaux, avant sa transmission au préfet coordonnateur de bassin pour approbation. Le pilotage de la performance s’exerce par des contrats d’objectifs qui s’étendent sur la durée du programme d’intervention des agences 2007-2012.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Urbanisme, paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2010 -->
 
 Des objectifs de performance ont été fixés dans chacun des domaines d’intervention des agences de l’eau et également dans leur fonctionnement, par exemple : mettre en conformité aux normes communautaires la totalité des stations d’épuration de grande taille avant 2012, restaurer les milieux aquatiques, économiser la ressource, maîtriser les effectifs. Le Grenelle de l’environnement et la Révision générale des politiques publiques conduiront à réévaluer plusieurs de ces cibles pour la deuxième moitié du programme. L’atteinte des cibles fixées pour chacun des 15 objectifs conditionne le niveau de la prime de performance collective des personnels des agences de l’eau.
 
@@ -7780,7 +7525,6 @@ Les agences de l’eau ne reçoivent pas de crédits de l’État, elles bénéf
 Il convient de noter un léger déséquilibre dans les chiffres présentés, résultant du choix de l’une des agences de l’eau de comptabiliser ses recettes en droits constatés, qui conduit à prendre en compte dans les recettes de l’année 2009 337,8 M€ de produits de redevances qui ne seront encaissés qu’en 2010. Une expertise est en cours pour déterminer si ce choix doit être généralisé ou s’il est préférable que les agences de l’eau conservent une comptabilité de leurs recettes en encaissements. L’intérêt de cette expérimentation est lié à la mise en place des nouvelles redevances de la LEMA. La réforme de ces redevances a substitué au système de l’impôt de répartition celui de l’impôt de quotité, qui est plus volatile : l’expérimentation doit déterminer si le passage à une comptabilité en droits constatés a un effet sur l’incertitude des prévisions. Les prévisions de recettes pour 2009 anticipent une évolution à la hausse des encaissements, liée à deux phénomènes :
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2010 Urbanisme, paysages, eau et biodiversité OPÉRATEURS Programme n° 113 273 -->
 
 - une légère diminution des encaissements de redevances (-70 M€) : cette diminution ne s’explique pas par l’évolution des taux, la plupart des agences de l’eau ayant décidé en début de programme une progression modérée des taux en 2009 par rapport à 2008. Seule l’agence de l’eau Artois-Picardie a décidé, au vu des recettes des redevances LEMA en 2008, de geler ou d’annuler les hausses de taux prévues dès 2006. Pour les autres agences, l’exercice 2008, le premier dans le système issu de la LEMA, a conduit à une certaine prudence dans les prévisions de recettes. En effet, les redevances étant désormais assises sur les volumes d’eau effectivement consommés, leur produit est sensible à la diminution des consommations, parfois plus forte qu’anticipé ;
 
@@ -7805,7 +7549,6 @@ Il convient de noter un léger déséquilibre dans les chiffres présentés, ré
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Urbanisme, paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2010 -->
 
 Les dépenses de fonctionnement des agences de l’eau se stabilisent en 2009, le déploiement des réseaux de surveillance, générateur de nouveaux coûts, étant quasiment achevé. Les dépenses de personnel continuent de progresser, pour l’essentiel parce que les agences ayant achevé leur réorganisation (Adour-Garonne, Loire-Bretagne et Seine-Normandie principalement) vont renforcer leurs effectifs de terrain après avoir nettement réduit leurs effectifs de siège, et aussi en raison de la mise en place du nouveau statut des personnels publié en 2007. Les dépenses d’intervention et les prêts des agences devraient progresser légèrement en 2009, après la diminution observée en 2008.
 
@@ -7856,7 +7599,6 @@ Le Conservatoire de l’Espace Littoral et des Rivages Lacustres, établissement
 [^139]: 139 855 000 295 262 000 CELRL - CONSERVATOIRE DE L’ESPACE LITTORAL ET DES RIVAGES LACUSTRES
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2010 Urbanisme, paysages, eau et biodiversité OPÉRATEURS Programme n° 113 275 -->
 
 Les trois orientations de son activité se présentent ainsi : L’intervention foncière L’objectif d’acquisition du « tiers sauvage » ou « tiers naturel » du littoral national remonte à la création de l’établissement. L’acquisition du patrimoine actuel s’est effectuée à un rythme moyen d’achat d’environ 2 200 ha/an, auxquels il convient d’ajouter des affectations ou remises en gestion de terrains de l’État pour 1 500 ha en moyenne par an. Le Conservatoire est doté depuis 2005 d’une stratégie à long terme qui fixe :
 
@@ -7879,7 +7621,6 @@ Le Conservatoire est administré par un conseil d'administration de 30 membres, 
 - restauration et aménagement : renforcement des travaux de restauration afin de promouvoir la qualité environnementale de sites et du bâti et poursuite des aménagements nécessaire à la mise en sécurité des sites et à l'accueil du public.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Urbanisme, paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2010 -->
 
 ###### Performance
 
@@ -7926,7 +7667,6 @@ En 2008 : zones humides 34%, ZNIEFF (catégorie 1) 85%, sites classés 31%.
 - Efficience : coût moyen de l'hectare de terrain restauré et aménagé. En 2008 : 210 €/ha.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2010 Urbanisme, paysages, eau et biodiversité OPÉRATEURS Programme n° 113 277 -->
 
 <!-- tableau id=p277-t144 pages=277 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -7976,7 +7716,6 @@ Les financements de l’État inscrits en LFI 2009 correspondent à des subventi
 Les recettes issues des droits de francisation ont été enregistrées en totalité sur les recettes de fonctionnement conformément aux directives de la Direction générale des finances publiques. Les chiffres inscrits en fonctionnement intègrent la dotation des amortissements de l’année.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Urbanisme, paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2010 -->
 
 ###### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -8020,7 +7759,6 @@ L’Office national de la chasse et de la faune sauvage (ONCFS) a pour missions 
 - les conseils et l’appui aux pouvoirs publics, aux propriétaires, aux aménageurs et aux gestionnaires. Ses missions s’inscrivent pleinement dans l’action 7 « Gestion des milieux et biodiversité » du programme 113 « Urbanisme, paysages, eau et biodiversité », notamment pour la poursuite des objectifs relatifs aux espèces animales, en particulier la contribution à la sauvegarde du patrimoine naturel, à la mise en œuvre des politiques publiques de développement durable et de conservation de la biodiversité, à la recherche finalisée sur la gestion des espèces et des habitats et au suivi national de populations d’espèces (ours et loup en particulier).
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2010 Urbanisme, paysages, eau et biodiversité OPÉRATEURS Programme n° 113 279 -->
 
 ###### Nature des liens avec l’opérateur et modalités de tutelle
 
@@ -8045,7 +7783,6 @@ l'ONCFS aux côtés des chasseurs, agriculteurs forestiers, associations de prot
 Le dernier axe stratégique "Contribuer à la modernisation du service public de l'environnement" décline les modalités selon lesquelles l'Établissement appliquera les engagements de l'État en terme de RGPP et de performance environnementale, notamment  par une gestion adaptée de ses effectifs et une modernisation de ses moyens et de son organisation. Description des principaux objectifs et indicateurs de l’opérateur qui concourent à la réalisation des objectifs du programme.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Urbanisme, paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2010 -->
 
 Des indicateurs "d'objectif de pilotage" selon ces 5 axes stratégiques ont été négociés par domaine d'activité. Ils évalueront en particulier la participation de l'ONCFS pour la mise en œuvre du Grenelle de l'Environnement dans ses volets biodiversité, État exemplaire et Outre-mer et l'application de la RGPP. Ils permettront d'analyser :
 
@@ -8088,7 +7825,6 @@ Des indicateurs "d'objectif de pilotage" selon ces 5 axes stratégiques ont ét�
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2010 Urbanisme, paysages, eau et biodiversité OPÉRATEURS Programme n° 113 281 -->
 
 <!-- tableau id=p281-t144 pages=281 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -8135,7 +7871,6 @@ Les charges de fonctionnement réparties  sont égales à la différence entre l
 (1) La réalisation 2008 reprend la présentation du RAP 2008.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Urbanisme, paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2010 -->
 
 ###### ONEMA - OFFICE NATIONAL DE L’EAU ET DES MILIEUX AQUATIQUES
 
@@ -8156,7 +7891,6 @@ L’ONEMA est concerné par deux mesures de Révision générale des politiques 
 - Police de l’eau et des milieux aquatiques (21% de son budget) : l’ONEMA accorde une priorité à la lutte contre le braconnage organisé et à la protection des grands migrateurs. Il apporte des avis techniques sur les milieux aux services de police de l’eau et contribue notamment à la définition de plans de contrôle ciblés. Dans ce domaine, la RGPP prévoit une mutualisation des fonctions de gestion avec l’Office national de la chasse et de la faune sauvage (ONCFS) sous la conduite des préfets.
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2010 Urbanisme, paysages, eau et biodiversité OPÉRATEURS Programme n° 113 283 -->
 
 - Enfin, l’ONEMA assure une mission de solidarité avec les DOM-COM et la Corse. Il cofinance à ce titre des travaux principalement en matière d’assainissement, ainsi que des études. Les interventions au bénéfice des DOM-COM représentent 14 M€ par an et sont pour la plupart (80%) contractualisées dans le cadre des contrats de projet État-région. Dans le cadre du plan exceptionnel d’investissements en Corse, il complètera les subventions de l’agence de l’eau à hauteur de 30 M€. L’ONEMA intervient également en appui technique des collectivités concernées par des opérations de restauration des milieux.
 
@@ -8207,7 +7941,6 @@ L’ONEMA ne reçoit pas de financement du budget de l’État, ses ressources p
 L’exécution des premiers budgets de l’ONEMA a été rendue difficile par la montée en puissance progressive des compétences nouvelles de l’établissement. Dans deux domaines importants, la solidarité avec l’outre-mer et les partenariats avec les organismes de recherches, compétences nouvelles générant des paiements sur plusieurs exercices, des sommes engagées n’ont pas été suivies de paiements, ce qui a conduit à un abondement du fonds de roulement en 2008 et à un abondement moindre en 2009. Les exercices suivants devraient permettre la mobilisation des crédits de paiement non encore décaissés. La gestion en autorisations d’engagement a néanmoins conduit l’établissement à engager chaque année l’intégralité de son budget.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Urbanisme, paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2010 -->
 
 La dépense de personnel devrait augmenter en raison de l’organisation de concours de recrutement des fonctionnaires employés par les services déconcentrés de l’ONEMA pour leurs missions de police de l’environnement.
 
@@ -8246,7 +7979,6 @@ La montée en puissance de l’établissement devrait se traduire par la progres
 (1) La réalisation 2008 reprend la présentation du RAP 2008. * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2010 Urbanisme, paysages, eau et biodiversité OPÉRATEURS Programme n° 113 285 -->
 
 Fin 2008, l’ONEMA avait quasiment atteint son organisation cible pour les nouvelles fonctions qui lui ont été confiées par la loi du 30 décembre 2006 sur l’eau et les milieux aquatiques (LEMA). La part des agents de catégorie A dans l’effectif total atteint maintenant 20%. L’organisation en 2009 et 2010 des concours de recrutement des corps techniques de l’environnement, dont les agents, de catégorie B et C, assurent les missions de police de la pêche, devrait rééquilibrer ce chiffre. L’objectif de non-remplacement d’un départ à la retraite sur 2 sera atteint.
 
@@ -8285,7 +8017,6 @@ pour 2010
 Un parc national est un espace à caractère en grande partie exceptionnel, du fait d’une combinaison unique au niveau national ou international entre géologie, diversité biologique, activités humaines et paysages, soit entre nature et culture. Sur cet espace, l’État met en place une organisation visant à l’excellence dans la préservation et la gestion, en créant notamment un établissement public chargé du parc. Au même titre que les grands équipements culturels les plus prestigieux, ces espaces, et les modes de gestion peu artificialisants qu’ils ont suscités participent à l’identité culturelle de la nation et incarnent une part du génie national. Depuis la création début 2007 du parc amazonien de Guyane et du parc national de la Réunion, la France compte neuf parcs nationaux : Cévennes, Écrins, Guadeloupe, Mercantour, Port-Cros, Pyrénées, Vanoise, Réunion et Guyane. Établissements publics à caractère administratif, ils sont régis par le titre III du livre III du Code de l'environnement (Chapitre 1er : art. L. 331-1 et suivants et R. 331-1 et suivants). Ils sont chargés d'assurer la protection d'un territoire qui présente un intérêt spécial et qu'il importe de préserver contre tout effet de dégradation naturelle et de soustraire à toutes interventions artificielles susceptibles de l'altérer. La réforme des parcs nationaux intervenue en 2006 (loi du 14 avril 2006 relative aux parcs nationaux, aux parcs naturels régionaux et aux parcs naturels marins) renforce la protection des cœurs de parcs nationaux ainsi que l’ancrage des parcs dans leur environnement immédiat, via une charte. L’année 2009 a vu la révision des décrets de création des 7 parcs nationaux pré-existants à la réforme et le démarrage des travaux préparatoires à l’élaboration de la charte. Dans le cadre de la réforme un nouvel établissement public à caractère administratif a en outre été créé : « Parcs Nationaux de France », partie intégrante du réseau des établissements publics des parcs nationaux. Régi par l’article L. 331-29 du code l’environnement, il a vocation à créer du lien entre les établissements publics des parcs nationaux et renforcer leur culture commune, à favoriser et soutenir leur rayonnement aux niveaux national et international et à contribuer à la qualité de leur gestion. Dans ce cadre, il a pour mission de créer des services communs afin de faciliter le fonctionnement des 9 parcs nationaux, de leur apporter un appui technique et administratif et de coordonner leurs actions.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Urbanisme, paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2010 -->
 
 Enfin, dans le cadre des engagements du Grenelle de l’environnement, trois projets de parcs nationaux sont en cours :
 
@@ -8316,7 +8047,6 @@ GIP de préfiguration). 10 contrats d’objectifs seront donc opérationnels en 
 Les parcs nationaux contribuent directement à l’évolution de l’indicateur retenu pour l’objectif visant à améliorer l’efficience du réseau des espaces protégés au titre de la nature.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2010 Urbanisme, paysages, eau et biodiversité OPÉRATEURS Programme n° 113 287 -->
 
 <!-- tableau id=p287-t144 pages=287 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -8382,7 +8112,6 @@ Les parcs nationaux contribuent directement à l’évolution de l’indicateur 
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Urbanisme, paysages, eau et biodiversité Programme n° 113 OPÉRATEURS PLF 2010 -->
 
 2009 est la première année de mise en œuvre d’une comptabilité analytique harmonisée entre les 10 établissements. Les données concernant l’établissement Parcs nationaux de France, qui fonctionne selon une grille de domaines d’activité propre à son contrat d’objectifs, sont retraitées afin d’être agrégées à celles des établissements publics de parcs nationaux.
 
@@ -8403,7 +8132,6 @@ Les parcs nationaux contribuent directement à l’évolution de l’indicateur 
 - par la poursuite de la mise en place des nouveaux établissements publics des parcs nationaux de la Guyane et de la Réunion.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2010 Urbanisme, paysages, eau et biodiversité ANALYSE DES COÛTS Programme n° 113 289 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -8478,7 +8206,6 @@ DE L’AGRICULTURE
 DE L’AGRICULTURE
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Urbanisme, paysages, eau et biodiversité Programme n° 113 ANALYSE DES COÛTS PLF 2010 -->
 
 <!-- tableau id=p290-t168 pages=290 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -8523,7 +8250,6 @@ Ceux-ci sont identifiés dans l’action miroir 7 du programme 217 ;
 - la répartition des coûts de l’immobilier, selon la distinction administration centrale et services déconcentrés et leur affectation au prorata des agents AC/SD par programme.
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2010 Urbanisme, paysages, eau et biodiversité ANALYSE DES COÛTS Programme n° 113 291 -->
 
 ###### Crédits reçus de ministères partenaires
 
@@ -8538,7 +8264,6 @@ La mise en œuvre des politiques du programme « Urbanisme, paysages, eau et bio
 # PROGRAMME 159
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2010 Information géographique et cartographique Programme n° 159 293 -->
 
 ###### PROGRAMME 159
 
@@ -8558,7 +8283,6 @@ La mise en œuvre des politiques du programme « Urbanisme, paysages, eau et bio
 <!-- /sommaire -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Information géographique et cartographique Programme n° 159 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -8571,7 +8295,6 @@ La mise en œuvre des politiques du programme « Urbanisme, paysages, eau et bio
 Le programme « information géographique et cartographique » comprend les moyens consacrés à l'organisation de la production de l'information géographique de référence pour le territoire national. Le contexte fortement évolutif sur les plans européen et technologique a conduit le MEEDDM, chargé de la tutelle de l'institut Géographique National (IGN), à demander à celui-ci de conduire une réflexion stratégique avant de conclure un nouveau contrat d'objectifs. Entreprise en 2009, cette réflexion a permis de cerner les grandes orientations qui feront l'objet, avant la fin de l'année en cours, de choix structurants pour l'avenir. En conséquence, le présent programme pour 2010 se présente encore comme celui d'une période de transition destinée à ce que l'IGN, principal opérateur du programme, réponde à ses missions essentielles de service public, dans un souci d'efficacité de gestion. En effet, l'IGN a, par la qualité de ses productions, structurées progressivement par le Référentiel à grande échelle (RGE), contribué à l'élargissement de l'utilisation de l'information géolocalisée, que cette utilisation soit publique ou privée, professionnelle ou grand public, alors même que la numérisation et les services WEB soutenaient voire entraînaient ce développement. À cet égard, l'État, en tenant compte des besoins des pouvoirs publics, nationaux et locaux, en données géographiques de référence et des acteurs professionnels de la géomatique, doit conforter la mission d'intérêt général de l'établissement. Des efforts de rationalisation de la gestion (immobilier, moyens supports, créances, mesures d’économies, etc..) doivent permettre de limiter les conséquences sur l'IGN de la baisse sensible du marché commencée fin 2008 et qui se prolonge en 2009. La directive INSPIRE impose la mise en place d'une infrastructure d'information géographique. La transposition en France de cette directive devrait intervenir en 2010 et constitue l'un des points qui influeront la nouvelle définition des missions d'intérêt général de l'établissement. Elle sera aussi l'occasion d’adapter l'instance de concertation placée aux cotés du ministre en matière d'information géographique, le Conseil national de l'information géographique (CNIG) au rôle croissant des collectivités territoriales dans la production et dans l'usage des données géolocalisées. Des études préalables et une concertation approfondie seront nécessaires. Dans le contexte de la réorganisation des services territoriaux de l'État, le Commissariat général au développement durable (CGDD) exerce une fonction de coordination et d'impulsion en matière d'utilisation de l'information géographique et des systèmes d'information géographique (SIG), qui passe par l'animation de réseaux de correspondants des services de l'État ; cette fonction correspond au transfert, en 2008, de missions de la DGME vers le MEEDDM.
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 159 Information géographique et cartographique 295 -->
 
 <!-- tableau id=p295-t189 pages=295 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -8590,7 +8313,6 @@ Le programme « information géographique et cartographique » comprend les moye
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Information géographique et cartographique Programme n° 159 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8617,7 +8339,6 @@ Le programme « information géographique et cartographique » comprend les moye
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 159 Information géographique et cartographique 297 -->
 
 ###### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -8642,7 +8363,6 @@ Le programme « information géographique et cartographique » comprend les moye
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Information géographique et cartographique Programme n° 159 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p298-t237 pages=298 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -8658,7 +8378,6 @@ Le programme « information géographique et cartographique » comprend les moye
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 159 Information géographique et cartographique 299 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -8679,7 +8398,6 @@ Action n°01 (80,18%)
 Action n°02 (19,82%)
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Information géographique et cartographique Programme n° 159 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ###### PRÉSENTATION DU PROGRAMME
 
@@ -8710,7 +8428,6 @@ ACTION n° 01 : Production de l’information géographique
 ACTION n° 02 : Recherche dans le domaine de l’information géographique
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 159 Information géographique et cartographique 301 -->
 
 ###### PRÉSENTATION DES ACTIONS
 
@@ -8725,12 +8442,10 @@ Cette action recouvre la subvention pour charges de service public versée à l�
 Les enjeux scientifiques et technologiques du domaine de l’information géographique sont liés autant à une production de qualité croissante qu'à la multiplicité des usages. Une double mission est assignée à la recherche : la production de connaissance, d’une part, la préparation des outils futurs de gestion et de collecte de l’information géographique, d’autre part. Le schéma directeur de la recherche et des développements de l’IGN couvre la période 2006-2011 et s'inscrit dans le cadre du 7ème plan de recherche et développement européen comme dans celui des pôles de compétitivité en France. La recherche conduite à l’IGN dans le domaine de l’information géographique couvre quatre grands secteurs : les systèmes d’information géographique et la cartographie, la géodésie, les capteurs et les instruments de mesure, et enfin la photogrammétrie et l’analyse d’image.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Information géographique et cartographique Programme n° 159 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Les connaissances développées visent à l’amélioration des processus de la productivité de l’IGN (pour conforter l’action 1 de ce programme), au développement de nouveaux types de données géographiques, de nouvelles applications, du développement de modèles 3D, des échanges de données et de la modélisation des risques naturels et industriels. Une action de recherche dont les résultats sont arrivés à maturité donne lieu à des développements organisés sous forme de projets et conduisant à de nouveaux produits ou processus tels que la production semi-automatique de cartes, la production largement automatisée de modèles tridimensionnels de villes, de nouvelles capacités d’exploitation des images satellitaires. L’activité de recherche est orientée par un Comité Scientifique et Technique à l’instar de tout établissement public de recherche.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 159 Information géographique et cartographique 303 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8762,7 +8477,6 @@ Précisions méthodologiques
 L’âge d’une carte est l’âge de la prise de vues aériennes exploitée pour éditer cette carte. S’il y a plusieurs prises de vues, une moyenne par pondération à la surface est utilisée. L’âge au taux de 90% est l’âge maximum des 90% du territoire où les fonds sont les plus récents ; il s’agit de l’âge tel que 90% des cartes ont un âge inférieur. Source des données : IGN. Commentaires : L’objectif de l’âge moyen sera atteint sans difficulté à échéance, celui de l’âge des 90% des cartes les plus récentes est d’ores et déjà atteint. La distribution des âges des cartes se rapproche d’une distribution uniforme entre l’âge minimal d’un an, délai minimum pour sortir une carte à partir de la prise de vue, et l’âge maximum de onze ans, permettant ainsi le maintien de l’âge moyen à six ans une fois l’uniformité atteinte. Les valeurs cibles de 6 et 11 ans se justifient par le fait qu’un objectif d’âge moyen inférieur à 6 ans entraînerait une croissance importante des coûts avec un gain en valeur d’usage non significatif ; il se produit en effet assez peu d’événements pertinents à cartographier en 11 ans.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Information géographique et cartographique Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ###### INDICATEUR 1.2 : Réalisation de la BD parcellaire sous forme vecteur
 
@@ -8797,7 +8511,6 @@ Précisions méthodologiques
 La diffusion du RGE est réalisée sous forme de vente de licences qui peuvent être monoposte ou multiposte, sur des zonages différents et pour des utilisations de composantes spécifiques du RGE. L’indicateur du nombre de licences RGE vendues est exprimé en termes d’équivalent licence (exploitation et utilisation) RGE départementale monoposte pour l’ensemble du RGE. Il s’agit des nouvelles acquisitions. Les renouvellements de licences ne sont pas comptabilisés. Le chiffre d’affaires annuel concerne l’ensemble des licences RGE (exploitation et utilisation). Le RGE est destiné à une large diffusion aux administrations publiques, mais également à des clients ou des organismes privés. Le troisième sous-indicateur évalue la part des administrations publiques dans les utilisateurs de licences du RGE. Sources: IGN
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 159 Information géographique et cartographique 305 -->
 
 Commentaires : L'augmentation forte de la diffusion du RGE permettra aux quatre composantes du RGE de jouer pleinement leur rôle « de référentiels ». Elle s'inscrit également dans la mise en œuvre de la directive INSPIRE qui vise notamment à une plus grande accessibilité et à un meilleur partage des données géographiques. D'ores et déjà, l'IGN s'est engagé à rechercher des partenariats avec le ministère de l'éducation nationale et le ministère de la recherche intégrant des conditions préférentielles d'accès à ses bases de données. La valeur des cibles pour 2011 a été revue à la baisse par rapport au PLF 2009 en raison de la dégradation de la conjoncture économique. OBJECTIF n° 3 : Adapter le dispositif de la recherche et de la formation aux besoins du secteur
 
@@ -8834,7 +8547,6 @@ Précisions méthodologiques
 Toutes les publications signées ou co-signées par l’IGN sont comptabilisées (compte de présence). Il s’agit de publications de niveau international. Cet indicateur permet d’évaluer la production scientifique de l’établissement. Sources des données : Observatoire des sciences et des techniques (OST). Commentaires : Cet indicateur est nouveau et n’a par conséquent pas été pris en compte pour 2008 et 2009 dans le pilotage des laboratoires, lesquels se sont fondés jusqu’ici sur les indicateurs précédemment convenus et repris dans le schéma directeur de la recherche en cours. Les responsables de recherches seront incités à infléchir leur activité en fonction de ce nouvel indicateur.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Information géographique et cartographique Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ###### INDICATEUR 3.3 : Indice de citation des publications scientifiques de l’IGN
 
@@ -8851,7 +8563,6 @@ Précisions méthodologiques
 Il s’agit d’un indice de citation à deux ans. Il permet d’évaluer la reconnaissance scientifique de l’établissement. Source des données : Observatoire des sciences et des techniques (OST) Commentaires : Cet indicateur est nouveau et n’a par conséquent pas été pris en compte pour 2008 et 2009 dans le pilotage des laboratoires. Cet indicateur a une forte variabilité pour de petites unités de recherche, ce qui est le cas de la recherche de l’IGN comme le montrent les valeurs prises en 2007 et 2008 après les 1,65 pour 2005 et 0,81 pour 2006 ; néanmoins, la valeur cible de 0,8 est caractéristique des unités de recherche finalisée ou des organismes de recherche à mission.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 159 Information géographique et cartographique 307 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8866,7 +8577,6 @@ Il s’agit d’un indice de citation à deux ans. Il permet d’évaluer la rec
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Information géographique et cartographique Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p308-t173 pages=308 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -8889,7 +8599,6 @@ Il s’agit d’un indice de citation à deux ans. Il permet d’évaluer la rec
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 159 Information géographique et cartographique 309 -->
 
 ###### JUSTIFICATION PAR ACTION
 
@@ -8926,7 +8635,6 @@ Les crédits de fonctionnement du programme sont consacrés à la promotion et a
 La subvention pour charges de service public de l’IGN qui s’élève au total à 73 000 000 €, est financée à hauteur de 58 400 000 € dans l’action 1. Celle-ci finance à 100%, à hauteur de 27 M€, les activités de formation initiale de l’École nationale des sciences géographiques (12 M€) ainsi que les de maintien des réseaux géodésiques et de nivellement, de prises de vues aériennes du territoire national, et de documentation (15 M€). Ces activités sont reconduites à l’identique par rapport à 2009. Le reste de la subvention, soit 31,4 M€, finance partiellement (à hauteur de 60%) les activités d’entretien, de mise à jour et de diffusion du Référentiel à grande échelle (RGE), des autres bases de données et fonds cartographiques. Ces activités sont exercées dans le cadre de la mission de service public de l’établissement.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Information géographique et cartographique Programme n° 159 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p310-t192 pages=310 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -8960,7 +8668,6 @@ Une subvention de 25 000 € sera versée en 2010 à l’AFIGEO « Association F
 Les crédits de l’action « recherche dans le domaine de l'information géographique » (14 600 000 €) financent uniquement la subvention pour charges de service public de l’IGN. Ils couvrent la quasi-totalité des charges, incluant les frais généraux, liées aux activités de recherche et de développement, effectuées au sein du service de la recherche ou dans le cadre de projet ou d’équipes produits. Le montant de 14,6 M€ se décompose en 11,7 M€ de dépenses de personnel, correspondant à 185 ETP, dont 70 au sein du service de la recherche (effectif stable par rapport à 2009), 2,3 M€ de dépenses de fonctionnement et 0,6 M€ de dépenses d’investissement, ces deux montants étant en baisse par rapport à 2009.
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2010 Information géographique et cartographique OPÉRATEURS Programme n° 159 311 -->
 
 ## OPÉRATEURS
 
@@ -9010,7 +8717,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Information géographique et cartographique Programme n° 159 OPÉRATEURS PLF 2010 -->
 
 ###### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -9037,7 +8743,6 @@ Opérateur de l’État en matière d’information géographique de référence
 Les travaux sur le contrat d’objectifs, en lien avec la programmation financière, sont en cours depuis la nomination du directeur général en mars 2008. Ce contrat détaillera les modalités de la poursuite des grands projets en cours (mise en place d’un Géoportail de service public en anticipation de la mise en œuvre de la directive INSPIRE) ainsi que les évolutions stratégiques prévues.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2010 Information géographique et cartographique OPÉRATEURS Programme n° 159 313 -->
 
 ###### Justification des financements
 
@@ -9057,7 +8762,6 @@ Le montant de la subvention pour charges de service public de l’IGN pour 2010 
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Information géographique et cartographique Programme n° 159 OPÉRATEURS PLF 2010 -->
 
 ###### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
@@ -9108,7 +8812,6 @@ L’exercice 2008 s’est traduit par un apport au fonds de roulement d’un mon
 Les dépenses d’investissement ne reprennent pas les montants d’immobilisation des bases de données. Les activités propres correspondent aux prestations de service effectuées par l’IGN (conseil, expertise, métrologie, etc.), dont les prestations effectuées pour le compte du ministère de la Défense, et la conception, la diffusion et la vente de produits commerciaux.
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2010 Information géographique et cartographique OPÉRATEURS Programme n° 159 315 -->
 
 <!-- tableau id=p315-t137 pages=315 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -9128,7 +8831,6 @@ Les dépenses d’investissement ne reprennent pas les montants d’immobilisati
 # PROGRAMME 181
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2010 Prévention des risques Programme n° 181 317 -->
 
 ###### PROGRAMME 181
 
@@ -9149,7 +8851,6 @@ Les dépenses d’investissement ne reprennent pas les montants d’immobilisati
 <!-- /sommaire -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Prévention des risques Programme n° 181 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -9184,7 +8885,6 @@ La politique de prévention des risques naturels et hydrauliques repose sur les 
 - déterminer des principes d’aménagement intégrant les risques et les faire appliquer dans le cadre des plans de prévention des risques naturels (PPRN).
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 181 Prévention des risques 319 -->
 
 Cette stratégie se décline à l’ensemble des risques naturels prévisibles sur le territoire : inondations, mouvements de terrain, avalanches, feux de forêt, séismes, éruptions volcaniques, cyclones et tempêtes. Elle s’appuie sur la réalisation d’une série de plans d’actions gouvernementaux dont les plus récents sont :
 
@@ -9211,7 +8911,6 @@ En cas de dangers graves pour les personnes, l’État a la possibilité de  rec
 Assurer la protection des travailleurs, des patients, du public et de l’environnement contre les risques liés aux activités nucléaires nécessite un contrôle performant, impartial, légitime et crédible des installations et activités mettant en œuvre ou utilisant des rayonnements ionisants (installations nucléaires de base, transports des matières radioactives, gestion des déchets radioactifs, installations médicales, installations de recherche, …). Dans cette optique, l’Autorité de sûreté nucléaire (ASN), autorité administrative indépendante créée par la loi du 13 juin 2006 relative à la transparence et à la sécurité en matière nucléaire, assure, au nom de l’État, le contrôle de la sûreté nucléaire et de la radioprotection ; elle contribue à l’information des citoyens. Elle propose au gouvernement ou précise la réglementation, et l’assiste en cas de situation d’urgence radiologique.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Prévention des risques Programme n° 181 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 <!-- tableau id=p320-t150 pages=320 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -9238,7 +8937,6 @@ Assurer la protection des travailleurs, des patients, du public et de l’enviro
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 181 Prévention des risques 321 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9269,7 +8967,6 @@ Assurer la protection des travailleurs, des patients, du public et de l’enviro
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Prévention des risques Programme n° 181 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ###### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -9298,7 +8995,6 @@ Assurer la protection des travailleurs, des patients, du public et de l’enviro
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 181 Prévention des risques 323 -->
 
 <!-- tableau id=p323-t237 pages=323 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -9325,7 +9021,6 @@ Assurer la protection des travailleurs, des patients, du public et de l’enviro
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Prévention des risques Programme n° 181 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ###### DÉPENSES FISCALES7
 
@@ -9368,7 +9063,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^7]: 7 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 8 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 181 Prévention des risques 325 -->
 
 <!-- tableau id=p325-t150 pages=325 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -9385,7 +9079,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Prévention des risques Programme n° 181 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -9412,7 +9105,6 @@ Action n°10 (15,89%)
 Action n°11 (13,62%)
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 181 Prévention des risques 327 -->
 
 ###### PRÉSENTATION DU PROGRAMME
 
@@ -9435,7 +9127,6 @@ Seveso pour les risques technologiques majeurs, de la directive biocides et du r
 - de la loi du 13 juin 2006 relative à la transparence et à la sécurité en matière nucléaire. Une des spécificités de ce programme réside dans l’accroissement des exigences communautaires et la multiplicité des conventions internationales. Cette spécificité se traduit par la nécessité d’honorer des engagements, tant qualitatifs que quantitatifs, afin d’atteindre un niveau élevé de protection des milieux et des populations. Une seconde particularité réside dans le caractère transversal de ce programme qui vise notamment à améliorer la conciliation des différents usages. La prévention des risques se trouvant à l’interface d’enjeux divers, ce programme requiert la participation d’autres missions (« agriculture, pêche, forêt et affaires rurales », et « outre-mer ») et l’intervention de partenaires variés afin de répondre à l’attente forte des citoyens en ce domaine. Le pilotage du programme est assuré par le directeur général de la prévention des risques. Les principaux acteurs du programme sont la direction générale de la prévention des risques, l’autorité de sûreté nucléaire (ASN), les services déconcentrés du MEEDDM (Directions régionales de l’environnement, de l’aménagement et du logement (DREAL), Directions régionales de l’environnement (DIREN), Directions régionales de l’industrie, de la recherche et de l’environnement (DRIRE), Directions départementales de l’équipement et de l’agriculture (DDEA) et Services de navigation (SN)) et les autres services déconcentrés de l’État (SDAP, DDASS, DDSV, préfectures). Les établissements publics, du ministère (INERIS, IRSN, Météo France, ADEME…) mais aussi relevant de la tutelle principale d’autres ministères (BRGM, CEMAGREF, ONF, AFSSET…) apportent un appui important dans la mise en œuvre du programme. La gestion du programme est assurée par 1 BOP d’administration centrale et 29 BOP déconcentrés (dont 3 BOP de bassin), en cohérence avec les contrats d’objectifs qui lient l’État et ses principaux opérateurs. Le programme sera doté d’une convention de gestion qui, pour la prévention des inondations, précisera les articulations entre le responsable de programme, les chefs de BOP régionaux et les préfets de bassin. Les crédits de l’ASN, ne seront pas concernés.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Prévention des risques Programme n° 181 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ###### RÉCAPITULATION DES ACTIONS
 
@@ -9448,7 +9139,6 @@ ACTION n° 10 : Prévention des risques naturels et hydrauliques
 ACTION n° 11 : Gestion de l’après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 181 Prévention des risques 329 -->
 
 ###### PRÉSENTATION DES ACTIONS
 
@@ -9465,7 +9155,6 @@ La prévention des risques technologiques et des pollutions ainsi que la maîtri
 - le programme stratégique 2008-2012 de l’inspection des installations classées. La mise en œuvre de l’action mobilise la direction générale de la prévention des risques, les services déconcentrés : les DRIRE, les DIREN, ou les DREAL les DDSV, les DDAF, les DDASS, les DDEA, les services de navigation et les préfectures. Les établissements publics sous tutelle ou cotutelle du MEEDDM qui interviennent dans le cadre de cette action sont l’ADEME, l’Agence française de sécurité sanitaire de l’environnement et du travail (AFSSET), le BRGM, l’Institut français de recherche pour l’exploitation de la mer (IFREMER), l'Institut National de l'environnement industriel et des risques (INERIS), l’Institut de la radioprotection et de la sûreté nucléaire (IRSN), le Centre scientifique et technique du bâtiment (CSTB). La mise en œuvre de l’action implique le Laboratoire national d’essais (LNE) et des associations loi 1901 comme le Centre d’information et de documentation sur le bruit (CIDB), le Centre de documentation de recherche et d’expérimentations (CEDRE), l’Institut français des formateurs risques majeurs et protection de l’environnement (IFFORME), ARMINES et les associations agréées de surveillance de la qualité de l’air (AASQA). Elle repose également sur la contribution de contractants comme l’association française de normalisation (AFNOR), l’assemblée des chambres françaises de commerce et d’industrie (ACFCI).
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Prévention des risques Programme n° 181 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ###### ACTION n° 09 Contrôle de la sûreté nucléaire et de la radioprotection
 
@@ -9482,7 +9171,6 @@ L’ASN est une autorité administrative indépendante créée par la loi du 13 
 Au plan fiscal, la loi TSN prévoit que le président de l’ASN est chargé de l’ordonnancement et de la liquidation de la taxe sur les installations nucléaires de base (INB) et des taxes additionnelles sur les déchets radioactifs.
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 181 Prévention des risques 331 -->
 
 ###### ACTION n° 10 Prévention des risques naturels et hydrauliques
 
@@ -9495,7 +9183,6 @@ La prévention des risques naturels et hydrauliques vise à réduire les conséq
 - La mise en œuvre de programmes d’actions de prévention des risques liés aux inondations (PAPI) et des plans grands fleuves (Rhône, Loire, Seine, Garonne et Meuse) : ces programmes regroupent toutes les opérations constituant la prévention des inondations, de l’information préventive à la protection des lieux habités en passant par les opérations de réduction de la vulnérabilité ou de ralentissement dynamique des crues. Les plans grands fleuves et certains PAPI, qui peuvent faire partie des plans grands fleuves, sont contractualisés dans les CPER ou CPEIR associés. Il s’agit ainsi de soutenir la mobilisation des collectivités territoriales exposées dans leurs actions de prévention. La mise en œuvre de la directive 2007/60/EC amènera à poursuivre le développement de ce type de programmes d’action.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Prévention des risques Programme n° 181 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 - Les actions visant à améliorer la sécurité des ouvrages par une action renforcée des services de l’État chargés du contrôle des ouvrages hydrauliques de l’État (DDE, DDEA, et services de la navigation, DRIRE) : ces services sont en charge de faire respecter les obligations des propriétaires des ouvrages en matière d’entretien et d’application des normes de construction. Par ailleurs le regroupement au sein du ministère de l’ensemble des services chargés du contrôle des barrages et des ouvrages hydrauliques, qu’ils soient hydroélectriques concédés ou qu’ils relèvent de la police de l’eau, permet de renforcer les compétences et l’organisation des services de contrôle, dans un contexte de renforcement des exigences réglementaires en matière de sécurité, introduites par la loi sur l’eau de décembre 2006 (réalisation d’études de dangers, obligations de contrôles….). La politique de prévention du risque « sismique » se décline selon trois axes principaux :
 
@@ -9510,7 +9197,6 @@ La prévention des risques naturels et hydrauliques vise à réduire les conséq
 L’action vise à limiter le plus possible l’effet des séquelles éventuelles des exploitations minières sur la sécurité des personnes et des biens en supprimant les risques miniers résiduels par des travaux de mise en sécurité (comblement de cavités, création d’exutoires empêchant la remontée de nappes d’eau, dépollution des sols, captage de gaz de mine par exemple) et en gérant les installations hydrauliques et de sécurité transférées à l’État par les anciens exploitants à la fin des concessions minières. Lorsque la suppression des risques n’est pas possible ou trop coûteuse, des mesures de nature à prévenir les conséquences dommageables pour les personnes ou les biens  de l’apparition de désordres d’origine minière peuvent être mises en œuvre comme, par exemple, l’expropriation d’immeubles d’habitation dans le cas où l’aléa minier menace gravement la sécurité des personnes ou encore l’installation de dispositifs de surveillance ou l’interdiction d’accès à certains sites. L’État procède aussi aux indemnisations nécessaires en cas de survenance de sinistres miniers en cas de défaillance ou disparition de l’ancien exploitant minier et répond ainsi à une demande forte des sinistrés d’être indemnisés justement des dommages subis après sinistre. L’État assume également directement certaines des obligations de Charbonnages de France conformément aux dispositions du décret  n° 2007-1806 du 21 décembre 2007 prononçant la liquidation de cet établissement public.
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 181 Prévention des risques 333 -->
 
 Par ailleurs l’État s’attache à ce que les documents d’urbanisme soient compatibles avec l’existence d’anciens sites miniers et avec les risques afférents. Services rendus par l’action
 
@@ -9521,7 +9207,6 @@ Les travaux de mise en sécurité par l’État concernent notamment les concess
 L’action est coordonnée au niveau central par le service des risques technologiques de la Direction générale de la prévention des risques. Celle-ci s’appuie sur les services déconcentrés (DRIRE ou DREAL) qui suivent les travaux de sécurité. Le groupement d’intérêt public GEODERIS (qui regroupe des compétences du Bureau de recherche géologique et minière (BRGM) et de l’Institut national de l’environnement industriel et des risques (INERIS)) apporte un appui à l’administration pour l’étude du comportement des ouvrages miniers et de leur impact en surface. Depuis 2006 le BRGM est chargé, au travers d’un département dédié, le Département prévention et sécurité minière (DPSM), d’assurer pour le compte de l’État la maîtrise d’ouvrage déléguée pour la réalisation de travaux de mise en sécurité et la gestion d’installations de sécurité. Depuis 2008, il est organisé autour de trois unités territoriales.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9566,7 +9251,6 @@ Cet indicateur permet de suivre les résultats d’une action prioritaire du pro
 - des contrôles inopinés (notamment des rejets) seront réalisés ou diligentés par l’inspection sur 10% des établissements industriels soumis à autorisation chaque année. La définition de l’indicateur a été revue à partir de 2007 pour tenir compte du retour d’expérience de 2005 (différenciation des élevages, prise en compte des suites d’inspection, du délai d’habilitation des nouveaux inspecteurs). Les différents types de contrôles réalisés par les inspecteurs des installations classées, tous justifiés mais avec des objectifs différents, représentent une quantité de travail variable. Pour le calcul de l'indicateur une pondération est donc réalisée de la manière suivante :
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Prévention des risques 335 -->
 
 Pour les installations industrielles :
 
@@ -9609,7 +9293,6 @@ Précisions méthodologiques
 Les facteurs d’accidents sont multiples. Ils peuvent aussi bien provenir de travaux effectués par des tiers, d’un enchaînement de circonstances, d’événements non prévisibles (météorologiques par exemple) ou d’une défaillance technique. L’expérience montre que ce genre d’accidents est peu fréquent : pour que l’indicateur ait un sens, il est donc nécessaire de suivre l’évolution des accidents avec un pas de temps suffisamment long. Une période de trois ans paraît convenir. L’indicateur a été construit début 2006 ; le recensement des accidents au titre des années 2003, 2004 et 2005 a donc été effectué de manière rétroactive. Sources des données : Les données (nombres d'accidents) sont collectées auprès des DRIRE et des DREAL et/ou de la base ARIA du Bureau d’analyse des risques et pollutions industrielles (BARPI) et/ou fournies par les exploitants, dont GDF Suez, et certains organismes professionnels, dont le comité français du butane et du propane (CFBP). L’analyse de la presse et ainsi que du bulletin d’information quotidien de la sécurité civile et de celui du Centre ministériel de veille opérationnelle et d’alerte (CMVOA) du ministre du développement durable permettent également de compléter le recensement.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Le nombre d’accidents recensés tend à augmenter « mécaniquement », sous l’influence des deux facteurs conjugués :
 
@@ -9645,7 +9328,6 @@ Précisions méthodologiques
 * chiffre provisoire Le sous-indicateur 1 concerne l’aspect amont : développement du recyclage qui permet d’économiser des matières premières. Cet indicateur est restreint aux déchets d’emballages ménagers à partir de 2010. Le sous-indicateur 2 est le rapport de la quantité de déchets d’équipements électriques et électroniques (DEEE) ménagers collectés sélectivement sur la quantité de DEEE ménagers produits. La quantité de DEEE produits est estimée par la quantité d’EEE ménagers mis sur le marché. La collecte sélective permet le recyclage et (ou) le traitement adapté des substances dangereuses contenues dans ce type de déchet. Source : Sous-indicateur 1 : enquête réalisée annuellement par l’ADEME en liaison avec les sociétés agréées Eco-emballages et Adelphe. Résultats disponibles en juillet de l’année n+1. Sous-indicateur 2 : déclaration, au registre tenu par l’ADEME, des producteurs (metteurs sur le marché d’EEE ménagers) responsables de l’enlèvement et du traitement des DEEE ménagers collectés sélectivement. La généralisation de la collecte sélective des DEEE ménagers a commencé à compter du 15 novembre 2006. Résultats disponibles en juillet de l’année n+1.
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Prévention des risques 337 -->
 
 ###### INDICATEUR 2.2 : Coût moyen des réhabilitations de décharges subventionnées par l’ADEME
 
@@ -9683,7 +9365,6 @@ Commission européenne sur un dossier ;
 - les arrêts d’horloge, c’est-à-dire les périodes au cours desquelles de nouvelles informations sont demandées aux industriels et l’instruction du dossier est suspendue. Source des données : Dossiers instruits, en partie, par l’administration centrale. Le sous-indicateur 2 permet de mesurer l’évolution de la pression de contrôle dans le domaine des produits chimiques, dans un but de protection de l’environnement et de la santé mais aussi de prévention des distorsions de concurrence. Source : La DGPR réalise chaque année, avec l’aide des DRIRE/DREAL, un exercice de collecte de données statistiques de l’activité de l’ensemble des services d’inspection des installations classées pour l’année écoulée. Les différents types de contrôles et de suites formelles figurent dans cette enquête. Les données concernant les DRIRE sont directement extraites de leur système de gestion informatisé des données des installations classées (GIDIC). L'année 2008 a été centrée sur des contrôles de produits biocides. Lors d'une inspection, plusieurs produits biocides (3 en moyenne) ont été contrôlés. Les données pour 2007 et 2008 en ce qui concerne les produits contrôlés sont donc de 240 et 600 pour 80 et 200 inspections. Ces contrôles simplifiés ont consisté à vérifier que le produit contenait une substance active dans une liste mise à disposition de l'inspection des installations classées. De plus, des inspections ont également été menées dans le domaine du contrôle des substances appauvrissant la couche d'ozone dans les installations frigorifiques. Le contrôle des pré-enregistrements des substances au titre du règlement REACH s’est traduit par une nouvelle action prioritaire en 2009. Même si ces contrôles sont encore de nature documentaire, ils sont beaucoup plus longs que les contrôles de produits biocides. Ceci explique donc un objectif moindre. L'année 2010 sera une année charnière dans le sens où nombre de substances seront enregistrés en novembre 2010. Les contrôles deviendront de facto plus techniques et pointus et nécessiteront de vérifier sur le terrain que les mesures de gestion du risque sont correctement mises en œuvre.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ###### OBJECTIF n° 3 : Réduire la vulnérabilité des personnes, des biens et de l’environnement aux risques naturels majeurs et hydrauliques
 
@@ -9706,7 +9387,6 @@ Précisions méthodologiques
 Ces sous-indicateurs rendent compte à la fois de l’avancement du programme national d’élaboration des PPRN et de l’efficience des politiques et des services dans l’atteinte de leurs objectifs annuels. Mode de calcul : Le processus d’élaboration d’un PPRN dure en moyenne trois ans, mais les prévisions en termes d’approbation sont débattues chaque année lors du dialogue de gestion, et la programmation budgétaire en découle. Il est prévu de réaliser 12 500 PPRN sur l’ensemble du territoire, dont 800 sur des communes de plus de 10 000 habitants. Le coût moyen d’un PPRN correspond au coût total des PPRN approuvés rapporté au nombre total des PPRN approuvés. Source : Les préfectures saisissent les dates d’approbation des PPRN grâce au logiciel GASPAR, consultable depuis l’administration centrale. Une base de données mise à jour en permanence est accessible à tous en temps réel sur le site www.prim.net. Le sous-indicateur 1 traduit la capacité des services à mettre en œuvre le programme national d’élaboration des PPRN
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Prévention des risques 339 -->
 
 Le sous-indicateur 2 traduit la capacité des services à mener le programme national d’élaboration des PPRN sur les secteurs à forts enjeux. Le nombre d’habitants est utilisé pour cet indicateur bien que celui-ci soit simplificateur des bénéfices économiques et environnementaux d’un PPRN. La valeur de cet indicateur doit être interprétée avec prudence. Le sous-indicateur 3 traduit les moyens mobilisés par les services, notamment au titre de l’expertise, de la concertation et de la communication, pour réaliser des PPRN. Sa valeur doit être interprétée avec prudence. La valeur moyenne de référence de ce sous-indicateur résulte d’une enquête menée entre 2001 et 2003. L’enquête a montré que les valeurs du sous-indicateur sont très variables selon les territoires (rural / urbain par exemple), les risques étudiés (chute de bloc / multirisques), le partenariat noué avec les collectivités. Le  « coût moyen d’un PPRN », à approuver en 2008  avait été  estimé à 35 k€, mais  a été en  fait de 25 k€  valeur voisine de celle constatée en 2007 .Ceci ne remet pas en cause l’estimation du coût moyen des PPRN à approuver en 2010 et en 2012. En effet la surestimation  s’explique  par le fait que les PPRN menés à leur terme en 2008 concernaient pour un pourcentage élevé des communes rurales et portaient par ailleurs pour un nombre important d’entre eux sur la prévention du seul risque lié au retrait-gonflement des argiles : le coût de réalisation de ces plans, plus simples à élaborer et dont les enjeux sont moindres, est inférieur à la moyenne. Il est rappelé  que les crédits affectés aux PPRN couvrent à la fois les dépenses consacrées aux PPRN en voie d’achèvement, et ceux en cours d’élaboration, et qui seront approuvés les années suivantes. Le coût porte principalement sur les études d'aléa et d'enjeux qui peuvent s'étaler sur plusieurs années. Le coût moyen des PPRN approuvés doit donc être apprécié sur plusieurs années.
 
@@ -9733,7 +9413,6 @@ Précisions méthodologiques : Le nombre de barrages classe A placés sous la re
 - Numérateur = Nombre de barrages non concédés de classe A ayant fait l’objet d’une revue de sûreté de moins de 10 ans - Dénominateur = Nombre de barrages non concédés de classe A. Source : enquête auprès des missions inter-service de l’eau et logiciels de suivi BARDIGUES
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Sous-indicateur n°3 : Fiabilité de la carte vigilance crues En 2006, le service central d’hydrométéorologie et d’appui à la prévision des inondations (SCHAPI) a mis en œuvre une carte nationale de vigilance crues, disponible sur Internet depuis le 11 juillet 2006, à l’image de la vigilance météorologique. Elle a été intégrée au dispositif interministériel de vigilance intégrée en 2007. Cette carte nationale de vigilance crues permet au public et aux décideurs (maires, préfets etc.) d’accéder à toutes les données relatives aux crues prévues ou observées sur les cours d’eau inscrits dans les schémas directeurs de la prévision des crues. Afin d’en améliorer la fiabilité, la carte vigilance-crues fait l’objet d’une  évaluation réalisée par le comité de suivi, après l’événement.
 
@@ -9754,7 +9433,6 @@ La sûreté nucléaire s'attache à prévenir les accidents et à en minimiser l
 - d’inspections de chantier, qui permettent d’assurer une présence importante de l’ASN sur les sites à l’occasion des arrêts de tranche des réacteurs à eau sous pression (REP), voire d’autres travaux, notamment en phase de démantèlement. Par ses actions de réglementation, d'autorisation et d'inspection, l'ASN contribue à prévenir et limiter les risques et les nuisances dus aux activités nucléaires. La plupart des demandes d’autorisations déposées par les exploitants nécessitent un examen technique préalable à la décision de l’ASN. Cet examen, fondé pour partie sur des critères objectifs, pour partie sur des jugements d’experts, peut durer de quelques heures à plusieurs années selon la complexité des sujets, les incertitudes et les débats qu’ils soulèvent. L’ASN se doit de rendre les décisions prévisibles pour les exploitants, notamment en termes de délais.
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Prévention des risques 341 -->
 
 ###### INDICATEUR 4.1 : Maîtrise des délais de publication des décisions de l’Autorité de sûreté nucléaire
 
@@ -9811,7 +9489,6 @@ Précisions méthodologiques
 La loi du 13 juin 2006 (article 1) définit la transparence en matière nucléaire comme l’ensemble des dispositions prises pour garantir le droit du public à une information fiable et accessible. Par son article 4, elle stipule que l’ASN participe à l’information du public dans les domaines de sa compétence. Pour permettre à chacun de se faire une opinion sur les risques liés aux activités nucléaires et de participer aux processus de décision, l’ASN conduit une politique importante d’information du public. Ainsi, l’ensemble des lettres adressées aux exploitants d’installations nucléaires de base (INB) à la suite des inspections réalisées par l’ASN est publié sur son site Internet www.asn.fr ; il en va de même du “ Rapport sur l’état de la sûreté nucléaire et la radioprotection en France ”, prévu par la loi du 13 juin 2006, qu’élabore chaque année l’ASN et qui est présenté à l’Office parlementaire d’évaluation des choix scientifiques et technologiques (OPECST). L’ASN, autorité indépendante, a notamment pour objectif d’installer sa nouvelle image institutionnelle en tant qu’organisme de contrôle performant, impartial, légitime et crédible, reconnu par les citoyens et qui constitue une référence internationale. L’indicateur choisi permet d’apprécier l’impact de cette politique auprès des différentes cibles. L’ASN a mis en place, en 2005, un baromètre destiné à mesurer sa notoriété et la performance de ses actions d’information des publics. Dans le contexte spécifique du nucléaire en France, marqué par une présence forte de l’État (ministères, exploitants nucléaires, opérateurs publics divers, etc.), il est en effet nécessaire de mesurer la perception que les Français ont de l’existence d’une instance spécifique et autonome de contrôle du nucléaire civil. Le baromètre de l’ASN prévoit également de mesurer la satisfaction du public averti concernant la communication de l’ASN ; la mission d’informer les publics faisant partie, avec le réglementaire et le contrôle, de ses trois missions essentielles. Sources des données : baromètre qualitatif et quantitatif qui est commandité annuellement par l’ASN. OBJECTIF n° 5 : Mettre en sécurité l’ensemble du territoire minier en maîtrisant les coûts et les délais de réalisation
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Le programme vise à assurer l’arrêt de l’exploitation minière dans les meilleures conditions possibles au regard notamment de deux critères :
 
@@ -9832,7 +9509,6 @@ Concernant les travaux, il s’agit d’améliorer la qualité de l’action de 
 La prévention amène aussi parfois l’État à exproprier les biens lorsque ceux-ci présentent un grave danger pour les personnes et que le coût de leur mise en sécurité est trop élevé. Dans ce cadre, le programme vise à concilier les intérêts de la collectivité, représentée par l’État, et ceux des usagers concernés par les expropriations. Il s’agit en effet de leur offrir une réponse satisfaisante  tout en restant dans des limites raisonnables de montants d’indemnisations. La satisfaction des usagers est liée tant au délai dans lequel ils sont indemnisés de la perte de leurs biens qu’aux conditions financières dans lesquelles intervient cette indemnisation.
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Prévention des risques 343 -->
 
 Dans les faits, les propositions financières de l’administration sont quasi systématiquement acceptées par les expropriés. En effet, 100% en 2005 (sur 19) et 96% en 2006 (sur 86) des expropriations ont été réglées à l’amiable. Pour autant, satisfaire l’usager à n’importe quel coût ne traduit pas une performance, d’où la nécessité de veiller à rester dans une fourchette de coûts jugés acceptables au vu de l’évaluation menée par France Domaines.
 
@@ -9868,7 +9544,6 @@ Précisions méthodologiques
 Source des données : DRIRE. La cible de cet indicateur est fixée à 5% pour 2012 au vu des bons résultats 2006 et 2007. Il faut néanmoins éviter qu’une cible trop basse incite l’opérateur à augmenter le dimensionnement prévisible des travaux. Mode de calcul : Indicateur = 100 x (Σ coûts – Σ devis) / (Σ devis). Le symbole Σ désigne la somme totale sur tous les chantiers.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9916,7 +9591,6 @@ AE = CP
 [^96]: 96 677
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 181 Prévention des risques 345 -->
 
 <!-- tableau id=p345-t147 pages=345 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -9959,7 +9633,6 @@ Le plafond autorisé d’emplois de l’Autorité de Sûreté Nucléaire (ASN) s
 - 13% d’agents de catégorie C. Les personnels de l’ASN sont principalement issus des corps techniques de l’État dépendant essentiellement du ministère de l’économie et du ministère chargé de la santé. La structure d’emplois de l’ASN se caractérise par une prédominance des personnels techniques (70 %) par rapport aux personnels administratifs (30%), le corps des ingénieurs de l’industrie et des mines représentant une part importante des effectifs. Les coûts moyens des agents s’élèvent (y compris les cotisations au compte d’affectation spéciale « pensions » et les prestations sociales) à 85 413 € pour un agent de catégorie A, 50 877 € pour un agent de catégorie B, et 49 351 € pour un agent de catégorie C. Pour l’année 2010, l’évolution prévisionnelle des flux d’effectifs (sorties et entrées) est présentée dans les tableaux ci-après. Ces valeurs sont exprimées en équivalent temps plein (ETP).
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### HYPOTHÈSES DE SORTIES
 
@@ -10022,7 +9695,6 @@ Les emplois inscrits sur le programme 181 figurent à l’action 9 « Contrôle 
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 181 Prévention des risques 347 -->
 
 L’enveloppe de 10,72 M€ figurant dans la rubrique « autres » correspond aux crédits destinés au remboursement des conventions de mises à disposition par le CEA, l’IRSN, l’AP-HP et l’ANDRA. Le nombre d’agents mis à disposition de l’ASN représente environ 22% de ses effectifs. Les emplois correspondant à ces agents figurent dans les établissements d’origine. L’ASN procède au remboursement au coût complet de la masse salariale correspondante.
 
@@ -10062,7 +9734,6 @@ La contribution employeur au compte d’affectation spéciale « pensions » est
 Les crédits du titre 2 permettent la mise en œuvre de prestations interministérielles à réglementation commune telles que les aides aux familles (prestations pour la garde de jeunes enfants et aides aux mères) et les allocations aux parents d’enfants handicapés (pour enfants handicapés de moins de 20 ans et pour enfants infirmes poursuivant des études). L’action sociale
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Dans le cadre d’une convention de prestations de services passée avec la Direction des personnels et de l’adaptation de l’environnement professionnel, les agents de l’ASN bénéficient de l’action sociale mise en œuvre par le ministère de l’économie, de l’industrie et de l’emploi et le ministère du budget, des comptes publics et de la fonction publique. Ces crédits sont destinés au paiement de prestations sociales telles que les aides pécuniaires (secours d’urgence non remboursables) attribuées aux agents confrontés à un ou des évènements ayant pour conséquence de déstabiliser gravement leur budget et les subventions interministérielles pour séjours d’enfants. GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -10096,7 +9767,6 @@ Dans le cadre d’une convention de prestations de services passée avec la Dire
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 181 Prévention des risques 349 -->
 
 <!-- tableau id=p349-t173 pages=349 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -10129,7 +9799,6 @@ Fin 2010 le solde des engagements restant à couvrir par des CP est estimé à 2
 Les engagements non couverts par des paiements au 31/12/2008 feront l'objet d'une analyse fine en vue du RAP 2009 afin de clôturer les AE qui ne seront pas couvertes par des CP.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### JUSTIFICATION PAR ACTION
 
@@ -10181,7 +9850,6 @@ A ce stade, la répartition selon les actions du P 181 est fournie à titre indi
 - études diverses : multi exposition, effets du bruit sur la santé, vibrations, etc. (700 000 € en AE et CP).
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 181 Prévention des risques 351 -->
 
 ###### Actions et animation de l’inspection des installations classées
 
@@ -10222,7 +9890,6 @@ AE et  en CP ;
 - campagne de surveillance de la qualité de l’air intérieur dans les écoles 1 000 000 € en AE et 1 500 000 € en CP (au titre du Grenelle de l’environnement). Cette campagne a pour objectif de mesurer la qualité de l’air dans 150 écoles. Cette campagne permettra de tester les dispositifs de mesure de la qualité de l’air intérieur, afin de respecter l’engagement du Grenelle de l’environnement visant à rendre obligatoire cette surveillance d’ici deux ou trois ans. Le MEEDDM participe au fonctionnement du Haut Conseil des biotechnologies à hauteur de 500 000 € en AE et CP.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### Plans de prévention des risques technologiques (PPRT)
 
@@ -10269,7 +9936,6 @@ Il est prévu de consacrer 3 200 000 € en AE et en CP pour la mise en œuvre d
 - 1.500.000 € en AE=CP pour la déclinaison régionale du PNSE 2 (élaboration des Plans régionaux santé environnement 2) et le financement d’études sanitaires à l’échelle de zones industrielles, ou de zones géographiques présentant des expositions multiples (appelés « points noirs environnementaux ») ;
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 181 Prévention des risques 353 -->
 
 - 200 000 € en AE=CP pour des mesures de gestion de l’amiante environnemental. Prévention des risques liés aux agents physiques (ondes électromagnétiques...) 1000 000 € en AE et en CP seront consacrés à la mise en œuvre des décisions de la table ronde radiofréquences de mai 2009 : lancement d’une étude relative à la simulation d’une baisse du niveau d’émission des antennes relais, expérimentation sur le terrain et développement de la concertation relative à l’implantation d’antennes nouvelles. Mise en œuvre du plan chlordécone au titre du Grenelle de l’environnement 2 690 000 € en AE et en CP seront affectés au plan chlordécone, en particulier pour la réalisation de plusieurs études sur les techniques de dépollution des sols et des transferts de pollution entre l’eau et les sols. Le plan d’action chlordécone 2008-2010 en Martinique et en Guadeloupe a été annoncé par le Premier ministre lors de son déplacement aux Antilles en janvier 2008 afin de renforcer les actions et mesures concernant la contamination des sols, des eaux et des aliments à cet insecticide.
 
@@ -10306,7 +9972,6 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 - conduire des actions méthodologiques sur les modalités de gestion des terres excavées dans le cadre des chantiers de dépollution, participer aux travaux d'élaboration d'un dispositif de certification des métiers de la dépollution. Ces opérations représentent un montant de 0,5 M€ d’AE. 0,5 M€ de CP seraient nécessaires en 2010 ;
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - finir le croisement des établissements accueillant des populations sensibles avec l'inventaire des anciens sites industriels et d'activités susceptibles d'avoir pollué les sols et, sur les sites le nécessitant, conduire les opérations de diagnostic. Ces opérations représentent un montant de 6,5 M€ d’AE et correspondent à la montée en puissance des actions de diagnostic. Le montant total des diagnostics est évalué à 20 M€ pour 1200 sites. 3 M€ de CP seraient nécessaires en 2010 ;
 
@@ -10353,7 +10018,6 @@ La DGPR poursuit le développement et le déploiement du système d’informatio
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 181 Prévention des risques 355 -->
 
 <!-- tableau id=p355-t135 pages=355 -->
 - **Titre** : TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
@@ -10383,7 +10047,6 @@ Amélioration de la qualité de l’environnement sonore : campagne de réhabili
 Une contribution est affectée à l’association française de normalisation (AFNOR) pour la poursuite de ses travaux de normalisation dans le domaine des pollutions d’origine industrielle. Des subventions aux organismes tels que l’OCDE, IMPEL (Implementation and Enforcement of Environmental Law), l’AFNOR permettra de contribuer à leurs travaux notamment dans le domaine de la normalisation en matière d’installations classées. Le centre d’information et de documentation sur le bruit (CIDB) intervient dans la diffusion de l’information relative au bruit et accompagne les initiatives en vue de l’amélioration de la qualité de l’environnement sonore (organisation de colloques, accès à l’information, maintien du site web). Des subventions aux associations dans le domaine du Bruit et Agents Physiques permettront d’aider à l’organisation, à la sensibilisation des différents partenaires dans ces domaines. Les subventions aux associations dans le domaine des déchets permettront de développer des actions de sensibilisation des différents partenaires, notamment par l'organisation d'assises nationales.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Programme de biosurveillance au titre du Grenelle de l’environnement 1 300 000 € en AE et en CP sont prévus pour la réalisation de l’étude ELFE. L’Etude Longitudinale Française depuis L’Enfance (ELFE) est une cohorte qui permettra de disposer d’informations sur l’évolution de la contamination des nouveaux nés, et d’observer l’apparition de certaines pathologies chez les enfants. Cette cohorte est portée par une unité mixte INSERM/INED. Elle permettra de développer les liens entre contamination des personnes et apparition de pathologies, et complète l’étude de biosurveillance piloté par l’InVS.
 
@@ -10435,7 +10098,6 @@ Programme de biosurveillance au titre du Grenelle de l’environnement 1 300 000
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 181 Prévention des risques 357 -->
 
 Pour mémoire, il est rappelé que le budget de l’ASN est réparti sur quatre programmes distincts :
 
@@ -10452,7 +10114,6 @@ au titre des dépenses de personnel, de fonctionnement et d’intervention ;
 La mission d’information du public sur la sûreté nucléaire et la radioprotection constitue un enjeu majeur pour l’ASN. La loi du 13 juin 2006 relative à la transparence et à la sécurité dans le domaine nucléaire (dite loi « TSN ») prévoit notamment, dans son article 4, que l’ASN participe à l’information du public dans les domaines de sa compétence. Pour permettre à chacun de se faire une opinion sur les activités nucléaires et leur contrôle, l’ASN conduit une politique active d’information du public. A titre d’exemple de ses actions dans ce domaine, l’ensemble des lettres adressées aux exploitants d’installations nucléaires de base (INB) à la suite des inspections qu’elle effectue et les lettres de suite d’inspection de radiothérapie sont publiées sur son site Internet www.asn.fr. Parmi ses actions d’information, l’ASN élabore et présente à la presse la revue Contrôle dont les dossiers permettent de traiter, de manière régulière tout au long de l’année, de sujets d’actualité, de société ou présentant un intérêt particulier (risque, protection des personnes en cas de situation d’urgence, radioprotection des patients…). L’ASN organise et participe annuellement à plusieurs colloques et manifestations, notamment avec les professionnels dont elle contrôle les activités, ou les sociétés savantes, en particulier dans le domaine médical (Société française de radioprotection, Société française de radiologie, Société française de médecine nucléaire et d’imagerie moléculaire, Société française de physique médicale, Association internationale de radioprotection, Journées françaises de radiologie). Par ailleurs, l’ASN élabore et diffuse chaque année son rapport sur l’état de la sûreté nucléaire et la radioprotection en France. Ce rapport, qui fait le point sur l’état de sûreté nucléaire et de radioprotection des installations et activités contrôlées, permet à l’ASN de rendre compte de ses actions et de présenter les grands dossiers et enjeux à venir. En 2009, conformément à loi « TSN », l’ASN a présenté son rapport 2008 à l’Office parlementaire d’évaluation des choix scientifiques et technologiques (OPECST) et à la Commission des affaires économiques du Sénat. L’ASN doit également remplir une mission d’information du public et des médias en cas de situation d’urgence. La loi « TSN » prévoit en effet que l’ASN est associée à la gestion des situations d’urgence radiologique résultant d’évènements de nature à porter atteinte à la santé des personnes et à l’environnement par exposition aux rayonnements ionisants et survenant en France ou susceptibles d’affecter le territoire français. Les crédits de fonctionnement demandés au titre des actions d’information prévues dans le cadre du PLF 2010 s'élèvent à 1 850 373 € en AE et CP, soit la reconduction de la LFI 2009. Ils permettront l'organisation de colloques et événements, conférences de presse, la conception, l’impression et la diffusion de diverses publications (plaquettes institutionnelles, plaquettes d'information, guides…), la constitution une nouvelle vague du baromètre d'opinion et d'image de l'ASN, le fonctionnement du centre de documentation et d'information du public, la mise en place les actions de formation à la communication des agents de l’ASN. Dépenses informatiques
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 La gestion et le partage de la connaissance et de l’information constituent un fondement de la réussite des missions de l’ASN. L’ASN a ainsi mis en place courant 2009, dans le cadre d’une prestation externalisée, la deuxième version de son système d’information (SI ASN) partagé par l’ensemble de ses entités et comportant un ensemble d’applications professionnelles. Par ailleurs, l’ASN, toujours dans le cadre de prestations externalisées, assure l’exploitation, la gestion et le développement de son site Internet et de sa messagerie. Le montant total des crédits demandés pour 2010 s’élève à 2 185 364 € en AE et en CP, soit la reconduction de la LFI 2009. Ils permettront de financer principalement l'hébergement, l'exploitation et la maintenance du site Internet, de la messagerie et des applications professionnelles existantes de l’ASN ainsi que le développement de nouvelles applications. Expertises de sûreté et de radioprotection
 
@@ -10463,7 +10124,6 @@ La formation des ingénieurs dans un domaine très spécifique comme celui du nu
 La demande budgétaire effectuée par l’ASN au titre de son fonctionnement opérationnel s’élève à 5 923 326 € soit une augmentation d’environ 500 000 € par rapport à la LFI 2009. Ce montant intègre un transfert effectué en base de 6 644 € en AE et CP au profit du programme 309 « entretien des bâtiments de l’État ».
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 181 Prévention des risques 359 -->
 
 En gestion, environ 5,2 M€, font l’objet d’un transfert de crédits vers le programme 218 « Conduite et pilotage des politiques économique et financière » des ministères économique et financier. En effet, la Direction des personnels et de l’adaptation de l’environnement professionnel (DPAEP) des ministères économique et financier assure certaines prestations pour le compte de l’ASN. Il s’agit notamment du paiement et du suivi des prestations en matière d’immobilier (loyer, charges locatives, taxes, fluides, maintenance et petits travaux) de logistique (gardiennage, nettoyage et entretien), de fonctionnement (affranchissements, documentation, frais de missions et de représentation, prestations linguistiques, reprographie, téléphonie), sociales et de formation. L’augmentation de ce poste de dépenses en 2010 s’explique également par les travaux de remise à niveau du centre de crise de l’ASN qui seront effectués en 2010. En effet, l’ASN dispose pour mener à bien ses missions (contrôle des actions de l’exploitant, conseil au gouvernement, diffusion de l’information) d’un centre de crise permettant d’alerter les agents de l’ASN et d’échanger des informations fiables avec les multiples interlocuteurs. Pour mémoire, les crédits relatifs au fonctionnement des 11 divisions territoriales de l'ASN hébergées dans les locaux des DREAL sont inscrits au sein du  programme 217 « Conduite et pilotage des politiques du MEEDDM ». Ces crédits concernent les dépenses d’immobilier (loyers, charges, nettoyage et entretien, fluides), de fonctionnement courant (mobilier, fournitures, informatique, abonnements) et de fonctionnement lié aux missions (formation, déplacement, achat et entretien des véhicules). Loyer budgétaire
 
@@ -10480,7 +10140,6 @@ L’ASN dispose pour l’hébergement de ses services centraux de deux immeubles
 Les crédits d'intervention de l’ASN permettent de financer les actions d’information du public conduites par l’ANCLI (Association nationale des commissions locales d’information), certaines actions conduites par des associations de protection de l’environnement mais aussi pour subventionner les commissions locales d’information (CLI). En effet, l’article 22 de la loi « TSN » prévoit la création de CLI auprès des INB. Ces commissions sont chargées d'une mission générale de suivi, d'information et de concertation en matière de sûreté nucléaire, de radioprotection et d'impact des installations qui les concernent sur les personnes et l'environnement. Elles sont amenées à effectuer des études et expertises. L'obligation légale, induite par le décret n° 2008-251 du 12 mars 2008, de créer et faire fonctionner les commissions va conduire à les généraliser (une trentaine actuellement, une quarantaine à terme) et à développer l'activité de certaines d'entre elles qui, jusqu'à présent, avaient un fonctionnement très limité en l'absence de toute obligation. La demande de crédits dans le cadre du PLF 2010 s’élève à 636 000 €, soit la reconduction des crédits votés dans le cadre de la LFI.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p360-t151 pages=360 -->
 - **Titre** : ACTION n° 10 : Prévention des risques naturels et hydrauliques
@@ -10521,7 +10180,6 @@ A ce stade, la répartition selon les actions du P 181 est fournie à titre indi
 Gouvernance de la politique de prévention, évaluation et amélioration des procédures : les crédits prévus (350 000 € en AE et 350 000 € CP) seront consacrés à l’animation du réseau des acteurs de la prévention des risques ainsi qu’à l’évaluation des actions menées telle que le programme de réalisation de plans de prévention des risques naturels (PPRN). Cette action contribue à l’amélioration de la concertation dans les PPRN pour la mise en œuvre de stratégies locales de prévention concertées et partagées avec les collectivités. Connaissance et surveillance sur les risques naturels : les crédits prévus (200 000 € en AE et CP) sont destinés à l’acquisition de connaissance dans les domaines des inondations, des avalanches, des incendies de forêts, des cavités souterraines, des mouvements de terrains, de la subsidence (sécheresse géotechnique) et du volcanisme. L’évaluation de l’influence du changement climatique fera l’objet d’études exploratoires. Un effort tout particulier sera fait outre mer dans le cadre des engagements du Grenelle de l’environnement. Maîtrise de l’aménagement, élaboration des Plans de Prévention des Risques Naturels (PPRN) : les crédits prévus en 2010 (3 007 820 € en AE et en CP) seront employés à poursuivre le programme de réalisation de PPRN engagé depuis 1995. Le nombre de 8 000 PPRN approuvés devrait être atteint en 2010, 4 000 autres PPRN prescrits sont en chantier. Les PPRN réalisés sont prioritairement ceux à forts enjeux. Les services déconcentrés sont également invités à renforcer la concertation et l’association des collectivités locales lors de l’élaboration des PPRN.
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 181 Prévention des risques 361 -->
 
 Le coût des PPRN est d'environ 35 000 euros par commune, dont en moyenne 25% à la charge de l'État (crédits budgétaires), et 75% pris en charge par le fonds de prévention des risques naturels majeurs (FPRNM). Les AE correspondent à 350 PPRN, dont l'élaboration sera lancée en 2010 et les CP financent pour partie les 500 PPRN qui devraient être approuvés en 2009 Information sur les risques majeurs
 
@@ -10554,7 +10212,6 @@ AE et CP)
 - inondations, incendies de forêts et avalanches (Subvention CEMAGREF, 1 750 000 € en AE et CP) L’évaluation de l’influence du changement climatique fera l’objet d’études exploratoires. Un effort tout particulier sera fait Outre Mer dans le cadre des engagements du Grenelle de l’environnement.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### RISQUES HYDRAULIQUES
 
@@ -10585,7 +10242,6 @@ Mise en œuvre de la directive 2007/60/CE du 23 octobre 2007 relative à l’év
 La subvention à Météo-France correspond à la poursuite du partenariat avec l’établissement. Elle couvre des besoins en systèmes et services d’observation, en outils et supports à la prévision des crues, à l’appui au suivi de la ressource en eau (voir prog 113) et en actions communes en matière de R&D et au changement climatique. Pour 2010, 3,484 M€ en AE et 2,720 M€ en CP seront nécessaires. La subvention à l’INERIS correspond à l’appui technique apporté aux services de prévisions des crues et unités d’hydrométries pour le développement du réseau de stations hydrométriques.
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 181 Prévention des risques 363 -->
 
 <!-- tableau id=p363-t167 pages=363 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -10622,7 +10278,6 @@ Hydrométrie (investissement sur réseau) : Il s’agit de dépenses (1 800 000 
 Ces dépenses visent à la poursuite du développement des modèles de prévision et d’outils de gestion, de traitement et de rapportage de données. Elles feront l’objet de marchés pluriannuels, passés par le SCHAPI en 2010. Ces développements, très majoritairement informatiques, sont ensuite mis à disposition du réseau de la prévision des crues et de l’hydrométrie.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p364-t167 pages=364 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -10660,7 +10315,6 @@ Ces dépenses visent à la poursuite du développement des modèles de prévisio
 Subventions aux associations dans les domaines des risques naturels : Il s’agit de subventions (1 100 000 € en AE et CP) aux associations, organismes scientifiques et établissements scolaires qui œuvrent dans le domaine des risques majeurs afin de démultiplier l’action de l’État pour la sensibilisation des populations (écoles d’architecture, UNALCI, IFFOR-ME, Irma, CME, ECOMAIRES, AFPCN, …). Connaissance, surveillance et information sur les risques naturels : Ces dépenses (1 000 000 € en AE et en CP) permettent à la DGPR de s’appuyer sur des réseaux scientifiques variés pour développer la connaissance des risques naturels majeurs et permettre la surveillance de sites à risque (réseau scientifique et technique du ministère, réseaux universitaires, Pôle grenoblois, université J. FOURNIER, AFPS….).
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 181 Prévention des risques 365 -->
 
 ###### RISQUES HYDRAULIQUES
 
@@ -10691,7 +10345,6 @@ Programmes d’action de prévention des risques liés aux inondations et plans 
 Appui technique (subvention au CEMAGREF) : cette dépense (250 000 € en AE et CP) sera employée pour l’assistance à l’exploitation d’une base de données relative aux ouvrages hydrauliques (BARDIGUES), la participation du CEMAGREF au Pôle d’appui technique pour les ouvrages hydrauliques (assistance aux services de contrôle de la sécurité des ouvrages hydrauliques) et pour le développement de méthodes et d’outils d’évaluation du risque engendré par ces ouvrages Subventions recherche prévision des crues : dépenses prévues pour diverses études et modélisations dans le domaine de la prévision des crues confiées à des laboratoires de recherche ou assimilés. Système d’alerte tsunami (CRATANEM et autres bassins) : cette dépense (36 000 € en AE et 1 206 500 € en CP) initie en 2010 la participation de la France à la mise en place d’un système d’alerte aux tsunamis en atlantique nord-est et méditerranée par la création d’un centre régional sur le territoire national et initie l’instrumentation nécessaire pour le système dans les Caraïbes. Les CP 2010 viennent couvrir les AE engagées pour la première fois en 2009. Cette action est un engagement du Grenelle de l’environnement. Soutien études diverses : cette dépense recouvre des besoins d’amélioration de la connaissance en matière de risques côtiers en particulier, d’analyse socio-économiques des opérations de prévention des inondations. C’est au total 251 k€ en AE et  en CP dont il faut disposer.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### SYNTHÈSE FONDS DE PRÉVENTION DES RISQUES MAJEURS (FPRNM)
 
@@ -10744,7 +10397,6 @@ A ce stade, la répartition selon les actions du P 181 est fournie à titre indi
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 181 Prévention des risques 367 -->
 
 L’État s’est donné comme objectif d’établir un « état des lieux » systématique de l’après-mine technique en France en identifiant méthodiquement les aléas miniers sur tout le territoire afin de prendre, pour les risques qui restent à caractériser, les mesures de sauvegarde éventuelles qui s’imposent. Un premier inventaire des zones minières du territoire a été entrepris, confié à GEODERIS, pour localiser les zones à aléas « instabilité des terrains » pouvant affecter la sécurité des biens ou des personnes. Sur les zones à aléas, il est proposé aux préfets de prescrire un plan de prévention des risques miniers (PPRM). Après étude plus approfondie des aléas, les PPRM déboucheront, lorsque des mesures techniques de mise en sécurité ne seront pas raisonnablement envisageables, sur des restrictions d’urbanisme sur les zones où subsisteront des risques miniers significatifs. Il est prévu de financer sur les crédits du programme 181 les frais d’études, de cartographie et de reproduction nécessaires à l’élaboration des PPRM. Il y a actuellement une vingtaine de PPRM prescrits non approuvés. On peut raisonnablement envisager que ces PPRM soient mis en œuvre dans un délai de 3 ans, soit 6 par an. Le coût de réalisation d’un PPRM étant évalué à 30 k€, la dépense annuelle prévisible est de 180 k€.
 
@@ -10766,7 +10418,6 @@ Il s’agit d’assurer le financement des travaux réalisés par le GIP GEODERI
 Le Département prévention et sécurité minière (DPSM), créé en 2006 au sein du BRGM, assure pour le compte de l’État les missions d’après-mine technique, notamment à travers les activités de surveillance, de prévention et de sécurité des sites miniers. La subvention allouée finance les activités de gestion des installations hydrauliques de sécurité, du système d’information après-mine, des archives minières, la fourniture du renseignement minier et la fonction d’appui à l’après-mine (personnels, moyens logistiques et techniques). En 2009, ces activités ont concerné les installations de Charbonnages de France (CdF) situées dans les bassins miniers du Nord-Pas-de-Calais, du Centre-Midi et du Centre-Ouest, ainsi que les installations du site de Salsigne. Elles ont été étendues au bassin lorrain, toutes substances confondues auxquelles s’ajoute l’exploitation des installations d’extraction de grisou (pour le méthane dont il est composé en grande partie). Du fait de la décroissance progressive du gisement, cette dernière activité est limitée à 4 ans et devrait générer un bénéfice net pour l’État d’environ 10 M€ sur la période 2008-2011. A compter de 2009, ces activités ont été étendues à l’Alsace. La dissolution des Mines de potasse d’Alsace (MDPA) ayant été prononcée au 1er janvier 2009, la gestion de toutes les anciennes installations minières de cet établissement sera à la charge de l’État. Le DPSM emploiera en 2010 108 personnes, dont 22 personnes pour l’exploitation du grisou en Lorraine (agents issus de CdF). 86 agents auront en charge la gestion des missions d’après-mine au sein de la Direction technique après-mine (DTAM) et des Unités territoriales après-mine (UTAM) du DPSM. Le DPSM compte parmi ses effectifs 83 agents issus de CdF et mis à sa disposition par l’agence nationale de garantie des droits des mineurs (ANGDM).
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Les hypothèses d’évolution de l’activité après-mine pour la période 2009-2011 sont fondées sur les éléments caractéristiques du périmètre actuel d’intervention (2008) et sur le bilan des charges en moins et des charges nouvelles prévisibles compte tenu :
 
@@ -10804,7 +10455,6 @@ Les exploitants miniers ont l’obligation de réaliser, après l’arrêt de le
 - si l’exploitant n’exécute pas les travaux prescrits, l’État fait exécuter les travaux d’office à ses frais, et se fait rembourser, s’il le peut, par l’exploitant défaillant (article 91 du code minier), - si l’exploitant a disparu (concession dite orpheline), l’État fait exécuter les travaux d’office à ses frais, mais ne peut se faire rembourser, par définition. Le DPSM assure les fonctions de maître d’ouvrage délégué de l’État, pour les travaux de mise en sécurité demandés par les DRIRE/DREAL et validés par la DGPR.
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 181 Prévention des risques 369 -->
 
 L’estimation des dépenses relatives aux travaux est difficile, car certains événements subits comme l’apparition d’un fontis dans une zone habitée entraînent la définition et la mise en œuvre de travaux de mise en sécurité d’un coût parfois très élevé  ; par ailleurs,  d’autres travaux prévus peuvent être différés pour des raisons techniques (obligation de créer des voies d’accès pour faire passer les engins de chantiers, nécessité d’attendre la fin de certaines périodes de nidification ou de reproduction d’espèces protégées). Au vu des dossiers en cours, les dépenses annuelles pour travaux peuvent être estimées à 7 M€ et devraient rester constantes sur les 3 prochaines années.
 
@@ -10843,7 +10493,6 @@ Expropriations (en k€)
 Sur les concessions valides ou ayant fait l’objet d’une renonciation, l’exploitant reste civilement responsable des dommages causés par son activité mais s’il est défaillant ou a disparu, l’État est garant de la réparation de ces dommages (article 75-1 du code minier).
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Sur ces mêmes concessions, en cas de « clause minière » validée dans un contrat de vente d’un bâtiment par l’exploitant, antérieurement à la loi du 15 juillet 1994, l’État doit indemniser les dommages matériels directs et substantiels qui ont pour cause un sinistre minier (article 75-2 II du code minier). Par ailleurs, l’art L.421-17 du code des assurances prévoit l’indemnisation, à compter du 1er septembre 1998, des victimes des dommages résultant d’une activité minière sur une habitation principale par le fonds de garantie assurances obligatoires de dommages (FGAOD). A ce titre, le FGAOD est subrogé dans les droits des victimes pour entamer toute action récursoire envers l’État ou l’exploitant, dans la limite de la prescription décennale, et se retournera vers l’État pour obtenir le remboursement des indemnisations qu’il a versées. Les crédits nécessaires à ces indemnisations sont par nature estimatifs puisqu’ils dépendent de la survenue d’un dommage minier. Ils ne sont mobilisés que dans la limite de l’éligibilité des demandes. Cependant, les modalités de dissolution de CdF au 31 décembre 2007 font que l’État a pris à sa charge depuis le 1er janvier 2008 l’indemnisation des dégâts miniers créés par cet exploitant et traitée jusque là directement par ses soins. Connaissant l’historique du coût de ces indemnisations faites par CdF, en France et en Allemagne (exploitation en Sarre sous contrat d’amodiation) pour 2005, 2006 et 2007 et de celles réalisées par l’État en 2008 et 2009 : il est possible d’en tirer une estimation des besoins futurs en prenant en compte la décroissance des indemnisations en Sarre due à la stabilisation des anciens travaux miniers  :
 
@@ -10856,7 +10505,6 @@ Sur ces mêmes concessions, en cas de « clause minière » validée dans un con
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 181 Prévention des risques 371 -->
 
 ## OPÉRATEURS
 
@@ -10908,7 +10556,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2010 -->
 
 En 2010, 12 ETP ont été transférés de l’INERIS à l’AFSSET (ministère du travail et de l’emploi), suite à la fusion du BERPC et de l’AFSSET.
 
@@ -10934,7 +10581,6 @@ En 2010, 12 ETP ont été transférés de l’INERIS à l’AFSSET (ministère d
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (3) Selon les informations fournies dans le PAP du programme chef de file. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 181 Prévention des risques 373 -->
 
 ###### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -10959,7 +10605,6 @@ L’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) a ét
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2010 -->
 
 PM : ressources fiscales Sans objet 308 328 Sans objet 428 000 Sans objet 511 000
 
@@ -10988,7 +10633,6 @@ Stabilisée sur la base des montants alloués depuis 2006 (31,4 M€ en AE et CP
 La subvention au titre du programme 190 sera en 2010 de 34 M€ en AE et CP. Il est prévu 5,3 M€ (AE=CP) en matière de nouvelles technologies de l’énergie destinés à soutenir des actions de recherche sur les énergies renouvelables (ENR) et l’utilisation rationnelle de l’énergie (URE). Ces actions ont pour vocation, par le développement technologique, d’amener ces filières à court ou moyen terme à un niveau où elles commenceront à être compétitives par rapport aux autres filières énergétiques plus matures. L’ADEME finance également des actions exploratoires pour faire émerger de nouveaux concepts qui auront des applications à plus long terme. Il est prévu 28,7 M€ (AE=CP) destinés à accompagner des travaux de recherche et développement technologique et à renforcer l’innovation au sein des entreprises centrées sur les écotechnologies, notamment les petites et moyennes industries du secteur environnement. Il s’agit de participer à l'amélioration de la compétitivité des entreprises au regard des enjeux du développement durable : gestion de l’énergie et des émissions de gaz à effet de serre, gestion des ressources matière et recyclage, maîtrise des émissions polluantes et des effets sur la santé et les écosystèmes. La subvention pour charges de service public couvre des besoins d’intervention et des crédits de fonctionnement pour des montants respectifs, en 2010 de 13,4 M€ et de 15,3 M€. Pour le fonctionnement, il s’agit d’une contribution au budget global de l’ADEME qui va bien au-delà de la mise en œuvre des crédits d’intervention de ce programme.
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 181 Prévention des risques 375 -->
 
 ###### RESSOURCES FISCALES ET CONTRIBUTION AU GRENELLE
 
@@ -11005,7 +10649,6 @@ L’ADEME est chargée, pour le compte des pouvoirs publics, d’assurer la maî
 L’ADEME a été chargée, dans le cadre du Grenelle, de mettre en place un plan pour la résorption des points noirs du bruit (PNB) des infrastructures de transports terrestres, en articulation avec les actions existantes de la DGITM et de la DGPR du MEEDDM. Le plan bruit est en priorité axé sur les points noirs du réseau routier départemental et des agglomérations, sur le réseau ferroviaire, ainsi que sur les réseaux nationaux en articulation avec les actions du MEEDDM.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2010 -->
 
 Ces actions consistent en la réalisation d’opérations de traitement à la source sur les infrastructures, complétées, le cas échéant, par des traitements acoustiques des façades des bâtiments exposés. Elles font l’objet d’une contractualisation de l’ADEME avec les maîtres d’ouvrages de ces opérations. La résorption des points noirs bruit s'accompagne également de la création d'observatoires du bruit, en synergie avec des observatoires existants pour d’autres thématiques. L’ADEME concourt par ailleurs à l’accélération de l’action de l’État visant à résorber les PNB du réseau routier national non délégué et sous maîtrise d’ouvrage de l’État. Elle abonde ainsi deux fonds de concours du MEEDDM : au titre du programme 181 pour le soutien au traitement de façades et au titre du programme 203 pour les travaux sur les infrastructures routières. Communication : 33 M€ en CP
 
@@ -11026,7 +10669,6 @@ La réalisation des engagements du Grenelle dans le domaine des déchets suppose
 L’ADEME assure le pilotage technique, administratif et financier du fonds "démonstrateurs de recherche". L’objet de ce fonds est de valider en grandeur réelle les technologies émergentes en amont de la phase de déploiement industriel et commercial. Doté de 375 M€ sur la période 2009-2012, il vise plus spécifiquement les domaines suivants : le captage et le stockage de CO2, l’énergie solaire, les biocarburants de 2ème génération, le stockage et la gestion de l’énergie, les véhicules hybrides et électriques, les énergies marines et les bâtiments à énergie positive.
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 181 Prévention des risques 377 -->
 
 L'ADEME est chargée de rédiger, pour chacune des filières, des « feuilles de route » stratégiques, scientifiques et techniques, de préparer et de lancer auprès des industriels des appels à manifestation d’intérêt (AMI), de sélectionner enfin des projets qu’elle accompagnera financièrement. Depuis juillet 2008, l’ADEME a publié 5 AMI sur les thématiques suivantes : véhicules, biocarburants de deuxième génération, captage et stockage du carbone, intégration des énergies renouvelables aux réseaux énergétiques et réseaux intelligents et énergies marines. Par ailleurs, les feuilles de route en préparation (bâtiments faiblement carbonés, conversion photovoltaïque et  thermodynamique de l’énergie solaire et procédé et mobilité urbaine) donneront lieu à des publications d’AMI au premier semestre 2010.
 
@@ -11078,7 +10720,6 @@ L'ADEME est chargée de rédiger, pour chacune des filières, des « feuilles de
 Dépenses de personnel en coût moyens par ETPT, y compris les doctorants boursiers sous contrat ADEME : 69,403 M€. Dépenses directes (achats fonctionnement et intervention) autres que personnel : 122,251 M€,  dont sont déduites les charges non décaissables  (dotations aux amortissements et aux provisions : 3,146 M€)  = 119,105 M€.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2010 -->
 
 Les dépenses dites d’interventions correspondent à des dépenses de transferts c’est-à-dire aux subventions et crédits incitatifs redistribués par l'ADEME (compte 657 : Concours financiers versés à des tiers). Les dépenses réalisées pour le compte de l’ANR en tant qu’unité support sont détaillées séparément des dépenses propres au budget de l’opérateur.
 
@@ -11129,7 +10770,6 @@ pour 2010
 [^83]: 83 700 000 452 400 000 Estimation en l’absence d’un accord cadre Ile de France mais comptabilisant la dotation de l’ADEME affectée annuellement à la contractualisation francilienne. Le montant des CP demandés en 2010 inclut 19,4 millions d’euros de CP sur AE antérieures à 2010. Le volet principal des CPER porte sur la lutte contre le changement climatique avec la mise en œuvre des plans climat régionaux. Les actions contractualisées permettront ainsi d’atteindre des objectifs notamment en termes d’émissions évitées, de maîtrise de la demande d’énergie, d’énergie renouvelable produite, de performance énergétique et environnementale de patrimoines (neufs et rénovés) et de projets structurants (notamment de déplacement et transport), ainsi qu’en termes de taux de couverture régionale de plans climat territoriaux. Ce volet s’inscrit dans un objectif plus général de neutralité carbone pour les CPER par la mise en place « d’un dispositif de suivi permettant de veiller au respect de la neutralité carbone du contrat en apportant si nécessaire des mesures correctives lors de leur révision à mi-parcours ».
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 181 Prévention des risques 379 -->
 
 Le grand projet Plan Climat Régional peut être amplifié en vue d’intensifier la réduction de l’impact des activités humaines sur l’environnement. Certaines contractualisations sont par conséquent dotées d’un volet complémentaire, ayant pour objectifs :
 
@@ -11138,7 +10778,6 @@ Le grand projet Plan Climat Régional peut être amplifié en vue d’intensifie
 Pour la présentation détaillée de l'AFSSET, se reporter au programme 111 « amélioration de la qualité de l'emploi et des relations du travail ». Au titre du programme « prévention des risques», l’Agence contribue à la réalisation de l’action 1 « prévention des risques technologiques et des pollutions », d’une part en procédant à l’évaluation des risques sanitaires liés aux nuisances sonores et aux émissions polluantes de sources fixes ou mobiles, d’autre part en assurant l’évaluation des substances et produits chimiques (notamment biocides). Hors Grenelle, l'AFSSET apporte son concours au MEEDDM chargé, en tant qu’autorité compétente, de la mise en œuvre de la directive 98/8/CE relative aux produits biocides (autorisations de mise sur le marché des produits biocides). L’AFSSET est notamment chargée d’élaborer pour chaque dossier soumis, un rapport d’évaluation qui comprend l’évaluation des dangers, l’évaluation des risques et l’évaluation de l’efficacité, en s’appuyant sur divers organismes d’expertise français. Pour la mise en œuvre du règlement REACH entré en vigueur le 1er juin 2007, l'agence exerce une mission de tête de réseau en matière d'évaluation des risques sanitaires liés aux produits chimiques et assiste les ministères responsables dans la définition des priorités en matière d'autorisation ou de restriction. Afin d'assurer ces missions, 2,4 millions d'euros (AE=CP) sont attribués à l'agence. Suite au transfert à l'AFSSET en 2009 des activités du Bureau d'évaluation des risques des produits et agents chimiques, la subvention pour charge de service public de l'Agence est augmentée d'1 million d'euros à compter de 2010. En tant qu'expert, l'AFSSET répond également aux saisines qui lui sont adressées. Elle assure également la publication des informations techniques relevant de ses domaines d'expertises. Les  besoins de l'agence dans ce domaine ont été évalués à 1,6 millions d'euros (AE=CP). Dans le cadre du Grenelle, l'AFSSET est appelée à conduire une partie des actions du deuxième Plan National Santé Environnement (PNSE 2), lequel intensifie son action dans le domaine de l'air intérieur et renforce l'objectif de veille sanitaire et environnementale. Par conséquent, ses activités de coordination d'expertises physico-chimiques, toxicologiques et écotoxicologiques et de coordination de la recherche sur les thématiques du PNSE 2 seront développées, ainsi que l’information des publics. A cet effet, 1,5 million d'euros (AE=CP) ont été attribués à l'agence pour l'année 2010.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p380-t144 pages=380 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -11192,7 +10831,6 @@ Créé par le décret n°90-1089 du 7 décembre 1990, l’Institut national de l
 - prévision des inondations.
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 181 Prévention des risques 381 -->
 
 Au titre du programme 190 « recherche dans les domaines de l’énergie, du développement et de l’aménagement durables », l'INERIS contribue à la réalisation de l'action  1 « recherche sur l’évaluation et la prévention des risques technologiques et des pollutions » :
 
@@ -11239,7 +10877,6 @@ Hors Grenelle, l’établissement apporte son concours aux actions suivantes : A
 - « Installations classées » et « risques chroniques » (19,2 M€) : surveillance et métrologie des polluants dans les environnements ouverts et intérieurs ; modélisation des transferts dans les milieux ; biodisponibilité pour l’homme et biomonitoring des espèces ; prévision d’épisodes de pollution atmosphérique (Prev’air) ; connaissance des émissions de polluants et des modes de réduction (Meilleures Technologies Disponibles) ; évaluation des impacts sanitaires des points noirs environnementaux, des filières de valorisation et de traitement des déchets ; connaissance et évaluation des risques accidentels liés aux atmosphères explosives, matériaux énergétiques et autres produits dangereux, aux procédés et installations fixes et mobiles (i.e. transports de matières dangereuses) ; modélisation et quantification des phénomènes accidentels ; dispositions techniques et organisationnelles de prévention des risques ; analyse du vieillissement des installations ; transmission des savoirs (Aida) ; cellule d’aide aux situations d’urgence (CASU) ; poursuite de l’adaptation et de la mise en œuvre de la politique de prévention des risques technologiques ; hiérarchisation des substances et PNSE, expérimentations pilotes, notamment pour la mise en œuvre des directives ; accélération du développement de méthodes et appui technique opérationnel pour la gestion de situations post-accidentelles locales ;
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2010 -->
 
 - « Sécurité industrielle » (3,05 M€) : études pour l'amélioration de l'hygiène et de la sécurité au travail dans les industries extractives ; analyse et gestion des risques liés à la présence d'anciennes exploitations minières ; études de sécurité industrielle sur les stockages souterrains (hydrocarbures, CO2) en phase d'exploitation et après abandon, les canalisations de transport de produits dangereux et la sécurité du gaz (transport, distribution et utilisation) ; appui à la mise en œuvre des réglementations Explosifs, Pyrotechnie et ATEX, incluant l'aide à la surveillance du marché ;
 
@@ -11256,7 +10893,6 @@ Les activités du LCSQA sur la qualité de l’air extérieur (2,3 M€ en LFI 2
 Hors Grenelle, l’INERIS poursuit ses activités de recherche sur les effets biologiques des substances chimiques sur le système endocrinien, les processus de transfert des contaminants dans tous les milieux (air, eau, sol), les  approches pluridisciplinaires de recherche sur les nanoparticules, la mise au point de méthodes prédictives permettant de quantifier les propriétés d’explosivité et d’inflammabilité des substances chimiques, la connaissance des phénomènes dangereux (explosion, dispersion de toxiques), le développement de la maîtrise des risques associés aux nouvelles technologies de l’énergie (hydrogène, biomasse,…), la résilience des organisations (fiabilité et adaptation des organisations dans le temps) et l’identification d’indicateurs de risque pour une meilleure prise des décisions, la phénoménologie des instabilités géologiques par des approches pluridisciplinaires couplées . Il développe des méthodologies d’évaluation des risques adaptées au captage, transport et stockage à long terme du CO2 et les applique sur des sites pilotes. Au titre du Grenelle « recherche » (cf. P190), l'INERIS coordonne le pôle national applicatif en toxicologie et écotoxicologie et recevra, à ce titre, pour l’exercice 2010, une dotation de 2,5 M€ en AE et en CP.
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 181 Prévention des risques 383 -->
 
 ###### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
@@ -11319,7 +10955,6 @@ Les dépenses de fonctionnement correspondent aux charges d’exploitation - hor
 (1) La réalisation 2008 reprend la présentation du RAP 2008.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Prévention des risques Programme n° 181 OPÉRATEURS PLF 2010 -->
 
 En 2010, 12 ETP ont été transférés à l’AFSSET, du fait de la fusion du BERPC et de l’AFSSET. IRSN - INSTITUT DE RADIOPROTECTION ET DE SÛRETÉ NUCLÉAIRE
 
@@ -11339,7 +10974,6 @@ La présentation détaillée de l’IRSN est publiée dans la partie opérateurs
 <!-- /tableau -->
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 181 Prévention des risques 385 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -11430,7 +11064,6 @@ DURABLE ET DE LA MER
 DURABLE ET DE LA MER
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Prévention des risques Programme n° 181 ANALYSE DES COÛTS PLF 2010 -->
 
 <!-- tableau id=p386-t168 pages=386 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -11469,7 +11102,6 @@ Les moyens de gestion de chaque politique du programme « Prévention des risque
 A noter, toutefois, que les taxes affectées, directement perçues par certains des opérateurs du programme , notamment l’ADEME,  et non retracées par l’analyse des coûts, contribuent aux moyens complets investis par le ministère de l’écologie, de l’énergie, du développement durable et de la mer (MEEDDM) et ses ministères partenaires sur les politiques du présent programme.
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 181 Prévention des risques 387 -->
 
 ###### LES FONCTIONS DE SOUTIEN
 
@@ -11502,7 +11134,6 @@ multiplié par le coût moyen. Après déversements, le coût de la politique du
 # PROGRAMME 174
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2010 Énergie et après-mines Programme n° 174 389 -->
 
 ###### PROGRAMME 174
 
@@ -11523,7 +11154,6 @@ multiplié par le coût moyen. Après déversements, le coût de la politique du
 <!-- /sommaire -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Énergie et après-mines Programme n° 174 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -11542,7 +11172,6 @@ Le programme « Énergie et après-mines » s’articule autour de deux finalit�
 - la réduction de 20% des émissions de gaz à effet de serre, - une baisse de 20% de la consommation d'énergie, - l'élévation de 9% à 23% de la part des énergies renouvelables dans la consommation finale d’énergie. Enfin, l’ouverture dans le contexte de l'Union Européenne des marchés énergétiques à la concurrence constitue aussi un élément nouveau auquel doivent s'adapter les dispositifs d'intervention et les mécanismes de régulation mis en œuvre par la puissance publique concernant les usages et les ressources énergétiques.
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 174 Énergie et après-mines 391 -->
 
 \2. L’arrêt de l’exploitation minière a été décidé par les pouvoirs publics en raison des lourdes pertes d'exploitation subies depuis plusieurs années par le groupe Charbonnages de France (CdF) et les Mines de Potasse d’Alsace (MDPA). Charbonnage de France a été dissous le 1er janvier 2008 et mis en liquidation à la même date par décret n° 2007-1806 du 21 décembre 2007. Le dispositif d’accompagnement de ces fermetures de mines est centré, pour ce qui relève du présent programme, sur la gestion des garanties sociales et la reconversion économique des bassins miniers. En ce qui concerne les garanties sociales, des dispositifs sociaux protecteurs des mineurs et de leurs familles, pris en charge par les exploitants miniers, ont  été mis en place de longue date. En cas de cessation définitive d’activité d’un exploitant minier, l’État s’est engagé à garantir l’ensemble des droits des mineurs au moyen de l’Agence nationale pour la garantie des droits des mineurs (ANGDM), créée par la loi du 3 février 2004. Cette réforme majeure couvre les droits de près de deux cent mille personnes et se traduit par un engagement financier de l’État de près de 695  millions d’euros en  2010. En ce qui concerne la reconversion économique, pour compenser les pertes d’emplois résultant de la fermeture progressive des mines, l’État a organisé la reconversion des sites en favorisant l’émergence de nouvelles activités. Le fonds d’industrialisation des bassins miniers (FIBM), financé par des concours budgétaires annuels, vise à accompagner la ré-industrialisation des bassins par des actions sur l’environnement des entreprises (financement d’infrastructures et mise en place de formations). RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11563,7 +11192,6 @@ Le programme « Énergie et après-mines » s’articule autour de deux finalit�
 ###### INDICATEUR 3.1 Qualité de l’air
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Énergie et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -11592,7 +11220,6 @@ Le programme « Énergie et après-mines » s’articule autour de deux finalit�
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 174 Énergie et après-mines 393 -->
 
 ###### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -11619,7 +11246,6 @@ Le programme « Énergie et après-mines » s’articule autour de deux finalit�
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Énergie et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p394-t237 pages=394 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -11637,7 +11263,6 @@ Le programme « Énergie et après-mines » s’articule autour de deux finalit�
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 174 Énergie et après-mines 395 -->
 
 ###### DÉPENSES FISCALES9
 
@@ -11751,15 +11376,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 174 Énergie et après-mines 397 -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 174 Énergie et après-mines 395 -->
 
 [^9]: 9 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 174 Énergie et après-mines 397 -->
 
 <!-- tableau id=p397-t620 pages=397 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
@@ -11778,7 +11400,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^10]: 10 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Énergie et après-mines Programme n° 174 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- tableau id=p398-t162 pages=398 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
@@ -11799,7 +11420,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 174 Énergie et après-mines 399 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -11823,7 +11443,6 @@ Action n°04 (91,91%)
 Action n°05 (3,16%)
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Énergie et après-mines Programme n° 174 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ###### PRÉSENTATION DU PROGRAMME
 
@@ -11840,7 +11459,6 @@ Le responsable du programme est le directeur général de l’énergie et du cli
 L’agence de l’environnement et de la maîtrise de l’énergie (ADEME) ; L’agence nationale pour la gestion des déchets radioactifs (ANDRA) ; L’agence nationale pour la garantie des droits des mineurs (ANGDM) ; Le centre interprofessionnel technique d’étude de la pollution atmosphérique (CITEPA) ; Les associations agréées pour la surveillance de la qualité de l’air (AASQA).
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 174 Énergie et après-mines 401 -->
 
 ###### Modalités de gestion
 
@@ -11865,7 +11483,6 @@ ACTION n° 04 : Gestion économique et sociale de l’après-mines
 ACTION n° 05 : Lutte contre le changement climatique
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Énergie et après-mines Programme n° 174 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ###### PRÉSENTATION DES ACTIONS
 
@@ -11904,7 +11521,6 @@ Elle veille à l’articulation entre la politique de l'énergie et les politiqu
 Les moyens de la politique de l’énergie sont complétés par le réseau des directions régionales de l’environnement, de l’aménagement et du logement (DREAL), chargé de la mise en œuvre, au plan local, de la politique énergétique et dont les moyens de fonctionnement figurent dans le programme 217 « conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer ».
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 174 Énergie et après-mines 403 -->
 
 Par ailleurs, la recherche, objet de l’action 1 du programme 190 « recherche dans le domaine de l’énergie » au sein de la mission interministérielle « recherche et enseignement supérieur », est une composante essentielle de la politique énergétique. À ce titre, la DGEC assure la tutelle du Commissariat à l’énergie atomique (CEA) et de l’Institut français du pétrole (IFP) et participe à celle de l’ADEME. Opérateurs et acteurs de l’action
 
@@ -11945,7 +11561,6 @@ L’action de l’État consiste à établir la réglementation, à la mettre à
 L’Agence nationale pour la garantie des droits des mineurs (ANGDM) est présentée dans la partie opérateurs du présent projet annuel de performances. Elle vise à garantir, au nom de l’État, l’application de certains droits sociaux des anciens mineurs des mines fermées.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Énergie et après-mines Programme n° 174 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 La Caisse autonome nationale de la sécurité sociale dans les mines (CANSSM) gère les prestations prévues par le régime spécial de la sécurité sociale dans les mines et celles prévues conventionnellement qui peuvent leur être assimilées.
 
@@ -11972,7 +11587,6 @@ Les objectifs de l’action sont organisés autour de quatre axes stratégiques 
 2011, - les schémas régionaux climat air énergie.
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 174 Énergie et après-mines 405 -->
 
 ###### Les services rendus par l’action
 
@@ -12005,7 +11619,6 @@ L’action de l’État consiste à élaborer les stratégies et plans d’actio
 La mise en œuvre de l’action mobilise la direction générale de l’énergie et du climat, et en particulier le service Climat et efficacité énergétique, les DREAL, les CETE et les préfectures. L’ADEME intervient également sur cette action. La mise en œuvre de l’action implique en outre le laboratoire national de métrologie et d’essais (LNE), ARMINES, l’INERIS (notamment à travers le laboratoire central de surveillance et de qualité de l’air), le centre interprofessionnel technique de pollution atmosphérique (CITEPA), l'Union technique de l'automobile, du motocycle et du cycle (UTAC) et les associations agréées pour la surveillance et la qualité de l’air (AASQA).
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Énergie et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -12014,7 +11627,6 @@ La mise en œuvre de l’action mobilise la direction générale de l’énergie
 La maîtrise de la consommation d’énergie constitue la première des quatre priorités de la loi de programme du 13 juillet 2005 fixant les orientations de la politique énergétique. Cette priorité a été réaffirmée dans la loi de programmation de mise en œuvre du Grenelle de l’environnement. La cible est une réduction de l’intensité énergétique finale de 2% par an d’ici 2015 et de 2,5% par an d’ici 2030. En 2008, la baisse n’a été que de 0,2%, alors qu’elle avait été de près de 2,3% en 2006 et 2005. La baisse des intensités énergétiques a été fortement freinée par la crise, alors que le PIB augmentait, selon les estimations, de 0,4%. La moyenne depuis 2005 est sur trois ans de moins 1,6% en énergie finale. Par habitant, la tendance est à une diminution de la consommation unitaire d’énergie, avec un ralentissement en 2008. Le gain est de -0,6% en énergie primaire (-0,8% sur 2005-2008) et -0,4% en énergie finale (-0,6% sur 2005-2008). En moyenne, chaque habitant a ainsi consommé, en 2008, 4,39 tonnes équivalent pétrole (tep) d’énergie primaire et 2,59 tep d’énergie finale, les usages non énergétiques étant exclus. Concernant le développement des énergies renouvelables, l’objectif est de doubler la production à l’horizon 2020 et de porter la part des énergies renouvelables à 23% de la consommation finale d’énergie. La production primaire totale d’énergies renouvelables (thermiques et électriques) a atteint 19,0 Mtep en 2008, en progression de 12,7%, soit une forte progression après la hausse déjà sensible de 2007 pour 5,2%. Cette évolution est due à l’accroissement conjugué de la production primaire électrique (+0,5 Mtep pour la production hydraulique, qui retrouve un niveau normal, et +0,14 Mtep pour la production éolienne) et de la production primaire thermique, qui augmente pour sa part principalement grâce aux biocarburants (+1 Mtep) et au bois-énergie. Les principaux leviers d’action du programme en ce domaine sont le crédit d’impôt pour dépense d’équipement de l’habitation principale, les certificats d’économie d’énergie et les programmes incitatifs de l’ADEME sur lesquels portent les indicateurs de performance de l’objectif. Le dispositif des certificats d’économie d’énergie (C.E.E.) vise à encourager l’investissement dans le domaine des économies d’énergie. Il impose aux fournisseurs d’électricité, de carburants, de gaz et de fioul domestique ainsi qu’aux producteurs de chaleur ou de froid à inciter leurs clients consommateurs finaux à réaliser des opérations d’économies d’énergie en vue d’atteindre un objectif national. Les fournisseurs d’énergie s’acquittent de leur obligation en obtenant des certificats d’économie d’énergie (C.E.E.) correspondants aux travaux réalisés par leurs clients et délivrés par les pouvoirs publics. La valeur des certificats est fonction de l’offre (le nombre de certificats délivrés) et de la demande émanant des fournisseurs d’énergie. En cas de non-respect des objectifs assignés, les fournisseurs d’énergie sont tenus d’acquitter au Trésor un versement libératoire. L’objectif d’économies d’énergie fixé pour la première période d’obligation, période expérimentale allant du 1er juillet 2006 au 30 juin 2009, était de 54 milliards de kWh. Il a été pleinement atteint. L’objectif d’économie d’énergie du nouveau dispositif, pour la seconde période d’obligation devrait être porté à un minimum de 100 TWh annuel (sous réserve de confirmation de cet objectif). Il sera mesuré par le ratio : économies d’énergie résultant de la mise en œuvre des certificats / économie annuelle attendue. L’indicateur 1.1 mesure l’effet des certificats d’économie d’énergie : sa valeur est d’autant plus élevée que les économies réalisées sont importantes et doit dépasser 100%. L’insuffisance des ressources énergétiques fossiles dont dispose la France conduit l’État à favoriser le développement des énergies renouvelables, tout en maintenant la part du nucléaire et en veillant à la diversification des sources d’approvisionnement. Celle-ci constitue la seconde des quatre priorités inscrites dans la loi de programme fixant les orientations de la politique énergétique du pays.
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 174 Énergie et après-mines 407 -->
 
 L’État a fixé comme mission à l’ADEME de financer des opérations permettant de réaliser des économies d’énergie et d’aider au développement des énergies renouvelables, notamment sous forme de chaleur. Le fonds chaleur a pour objet de financer des projets de production de chaleur essentiellement à partir de la biomasse, de la géothermie et du solaire, tout en garantissant un prix inférieur à celui de la chaleur produite à partir d’énergies conventionnelles. Il a aussi pour objet de soutenir la création ou l’extension de réseaux de chaleur alimentés majoritairement à partir de sources renouvelables ou de récupération.
 
@@ -12060,7 +11672,6 @@ Cet indicateur est issu du nouveau contrat d’objectifs entre l’État et l’
 Le montant des aides prévues par le dispositif est naturellement dépendant du prix de l’énergie et les valeurs cibles définies par l’ADEME, à partir du prix du gaz en 2007, sont susceptibles d’être réévaluées en conséquence. Source des données : ADEME
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Énergie et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ###### OBJECTIF n° 2 : Améliorer l’efficience de la gestion en maintenant la qualité de service, dans le versement aux mineurs des droits et prestations qui leur sont dus
 
@@ -12091,7 +11702,6 @@ Prévisions 2009 et 2010 : Sur les deux exercices, le ratio de gestion se dégra
 Perspective 2011 : À cette date, les modifications prévisibles de la structure des prestations seront suffisamment significatives pour justifier le changement du mode de calcul de cet indicateur de l’activité de l’Agence au seul paiement des prestations, alors même que celles-ci iront en diminuant. Un indicateur prenant en compte l’ensemble des missions de l’Agence pourrait donc être proposé.
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 174 Énergie et après-mines 409 -->
 
 \1. En ce qui concerne l’encours de prestations (dénominateur du ratio de gestion) :
 
@@ -12128,7 +11738,6 @@ Les objectifs de taux portés ci-dessus sont définis dans un contexte de politi
 Source des données : Système d’information de l’agence nationale pour la garantie des droits des mineurs.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Énergie et après-mines Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 ###### OBJECTIF n° 3 : Améliorer la qualité de l’air
 
@@ -12163,7 +11772,6 @@ Pour 2007 et 2008, il s’agit de la somme du nombre des sites ou un dépassemen
 La prévision 2010 est fixée selon les mêmes modalités. Source des données : Base de données BDQA de l’ADEME
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et après-mines 411 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -12181,7 +11789,6 @@ La prévision 2010 est fixée selon les mêmes modalités. Source des données :
 Les agents œuvrant aux actions du programme 174 « Énergie et après mines », dans les services d’administration centrale et les services déconcentrés, sont représentés dans le programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » et portés par l’action miroir 23 « Personnel œuvrant pour les programmes "Énergie et après-mines" et dans le secteur de la recherche dans le domaine de l'énergie ».
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Énergie et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p412-t173 pages=412 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -12212,7 +11819,6 @@ Les agents œuvrant aux actions du programme 174 « Énergie et après mines »,
 - faire l’objet d’un retrait d’AE.
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et après-mines 413 -->
 
 ###### JUSTIFICATION PAR ACTION
 
@@ -12253,7 +11859,6 @@ Le contrôle de la qualité des carburants : Il s’exerce sous deux formes :
 1) la réalisation de contrôles de la qualité des carburants en application de la directive européenne 98/70, qui prévoit que la mise en œuvre de nouvelles normes sur les carburants doit s’accompagner d’une mise en place par les États membres d’un contrôle de la qualité de ses carburants, suivant une procédure normalisée s’appliquant de façon systématique sur l’ensemble du territoire national, au niveau de la distribution en station-service. Cette procédure est basée sur un système d’échantillonnage qui tient compte de la situation géographique des stations et de leur part relative sur le marché de la distribution. 2) la réalisation de contrôles de la qualité des combustibles liquides en application de la directive 99/32/CE modifiée. Les États membres doivent obligatoirement remettre un rapport à la Commission chaque année afin de présenter les résultats de ces contrôles. La mise en conformité exige que la France fasse au moins 400 prélèvements de SP95, 400 prélèvements de Gazole 50 ppm de soufre, 400 prélèvements de SP98. Ces prélèvements doivent être effectués pour moitié en hiver et pour moitié en été. Ils correspondent à 400 stations services contrôlées annuellement. Un marché à bons de commandes pour le contrôle de la qualité des carburants est entré en vigueur le 16/11/2006 pour une durée de 4 ans et pour un montant de 2,2 M€. Les prestations sont réalisées annuellement pour un montant variant de 0,45 M€ à 0,55 M€. Le 16 novembre 2010, le marché arrive à son terme. Afin de pouvoir réaliser les prestations de l’année 2010, un crédit de 740 241 euros de CP est nécessaire. Le nouveau marché qui devra être passé en fin d’année 2010 va être élargi afin de mieux répondre aux exigences communautaires. L'introduction du carburant SP95-E10 sur le marché français au 1er avril 2010 va imposer de procéder à des contrôles sur ce produit. Ce carburant qui pourrait, dès 2010, représenter 10% du volume des ventes d'essence, devra être contrôlé par au moins 400 prélèvements comme l’impose la directive. De plus, afin de respecter aux mieux les exigences de la directive 1999/32/CE qui concerne le contrôle de la teneur en soufre de certains combustibles liquides, il est nécessaire d’augmenter le volume de prélèvements des carburants marins. L'ensemble de ces éléments plaide pour un montant du futur marché proche de 3 M€ en AE. Les études : Les crédits pour les études de la DGEC portant sur l’énergie et le climat :
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Énergie et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Études énergie AE 2010 CP 2009 Besoin CP
 
@@ -12292,7 +11897,6 @@ L’Agence nationale pour la gestion des déchets radioactifs (ANDRA) fait l’o
 - l’intervention dans le cadre d’activités d’assainissement de sites ou de reprises de déchets orphelins lorsque le principe « pollueur payeur » ne peut être appliqué, soit parce qu’il ne peut y avoir de responsable identifié, soit parce que celui-ci est insolvable, pour 4 146 000 euros. Ces missions s’inscrivent dans le cadre défini par la loi du 28 juin 2006 relative à la gestion durable des matières et déchets radioactifs et figurent de manière explicite parmi les objectifs fixés par le contrat quadriennal 2009-2012 signé récemment par l’Agence avec l'ensemble des ministères de tutelle et le ministre chargé du budget. 1. L’inventaire : La nouvelle édition de l’inventaire national sera publiée avant la fin du premier semestre 2009. Elle présentera les stocks de déchets existants à la fin 2007, ainsi que les volumes prévisionnels aux échéances 2020 et 2030. Son périmètre sera élargi par rapport à l’édition 2006 au travers, d’une part, de la présentation des capacités d’entreposage des déchets ne disposant pas encore de solutions de gestion définitives, et d’autre part, de la présentation plus précise de la localisation des matières radioactives et du recensement global des matières du nucléaire diffus. L’année 2009 est donc consacrée à la finalisation de la rédaction de cette édition de l’inventaire national et à sa publication ; les dépenses prévues pour cet exercice, évaluées à 749 000 €, correspondent à la conception graphique, l’impression des documents et aux actions de communication accompagnant la parution, ainsi qu’à l’interrogation des producteurs en vue de disposer annuellement de données d’inventaire sur les déchets existants. Pour 2010, le besoin est de 354 000 € pour des dépenses correspondant, d’une part, à l’interrogation annuelle des producteurs sur leurs stocks de matières et de déchets radioactifs, d’autre part aux activités de veille et à l’amélioration de l’outil de télé-déclaration. 2. Le nucléaire diffus et les sites radio-contaminés : Les activités regroupées sous cette rubrique concernent des volumes de déchets relativement faibles mais susceptibles d’occasionner des risques pour leurs détenteurs et pour l’environnement. Elles correspondent à deux types de situations :
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et après-mines 415 -->
 
 - Le nucléaire diffus, encore appelé « nucléaire familial » ou « de proximité » correspond à l’ensemble des particuliers et des établissements d’enseignement détenteurs d’objets et de substances radioactives dont ils n’ont plus l’usage : aiguilles de radium, sels d’uranium ou de thorium, paratonnerres radioactifs, fontaines de radium. Les coûts de prise en charge de ces déchets sont élevés, du fait des contraintes et précautions inhérentes à leur collecte et à leur entreposage, et peuvent s’avérer dissuasifs pour leurs détenteurs, faisant ainsi obstacle à l’application du principe « pollueur-payeur ».
 
@@ -12305,7 +11909,6 @@ a). Prise en charge aidée des objets du nucléaire familial : Le besoin pour 20
 - la 2ème phase d’assainissement du site Isotopchim à Ganagobie (Alpes de haute Provence) : le calendrier de réalisation de cette opération a été fortement perturbé par l’incident de rejet de carbone) 14 survenu en août 2008 sur le site de Socatri et lié à l’évacuation de certains déchets provenant d’Isotopchim. Ce calendrier, initialement programmé sur 2008 et 2009, est reporté pour l’essentiel sur 2010 et 2011 ;
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Énergie et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - l’opération de reconditionnement des terres contaminées provenant du site Bayard (industrie horlogère, Seine
 
@@ -12328,7 +11931,6 @@ L’ADEME, opérateur rattaché au programme “ Prévention des risques ”, fa
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et après-mines 417 -->
 
 TRANSFERTS AUX AUTRES COLLECTIVITÉS (CAT. 64) :   AE/CP = 1 298 200 €
 
@@ -12364,7 +11966,6 @@ a). Le programme de délimitation du plateau continental – EXTRAPLAC (AE/CP = 
 Ce programme, dont la maîtrise d’ouvrage est confiée à l’Institut français de recherche pour l’exploitation de la mer (IFREMER), devait être achevé avant mai 2009. Cependant, l’ONU a confirmé la possibilité pour les différents États de déposer des dossiers complets au-delà de l’échéance de mai 2009 dans la mesure où une première demande indiquant clairement les superficies revendiquées lui aura été transmise avant cette échéance. Cette prise de position de l’ONU donne à la France un délai supplémentaire pour finaliser certains dossiers de revendication. Il est important de noter que les objectifs fixés initialement dans le cadre du programme EXTRAPLAC ont été atteints à la date du 13 mai 2009 tout en restant dans l’enveloppe budgétaire qui lui avait été alors attribuée (18 350 000€). À cette date, l’ensemble des dossiers de revendications programmés à l’origine ont été déposés.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Énergie et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Compte tenu des revendications de certains pays dans des contextes géologiques et géographiques comparables et en l’absence de décision de la commission des limites du plateau continental de l’ONU (CLPC) sur ce sujet, il est apparu opportun de préserver les droits de la France. Le délai supplémentaire octroyé par l’ONU a donc conduit la France à déposer trois dossiers préliminaires concernant la Polynésie, Wallis et Futuna ainsi que St Pierre et Miquelon. Cette décision a été prise à l’occasion de la réunion interministérielle du 23 mars 2009. La surface totale de l’extension revendiquée est aujourd’hui estimée à 2,5 M km², au lieu des 1 M km² initialement envisagés. Au-delà des trois nouvelles zones pour lesquelles il est nécessaire d’acquérir des données et donc de prévoir la réalisation de nouvelles campagnes en mer (en 2011 pour St Pierre et Miquelon et en 2012 pour la Polynésie et Wallis et Futuna), il apparaît que le suivi et la défense des dossiers devant la CLPC impliquent de nombreuses réunions de travail et qu’elles sont susceptibles de se dérouler sur une période beaucoup plus longue que prévue. En effet, compte tenu du nombre de dossiers que doit traiter la CLPC, le calendrier s’étale jusqu’en 2030. Pour la France, sans prendre en compte les dossiers qui n’ont fait l’objet que d’une demande préliminaire, le calendrier prévisionnel indique que notre dernier dossier serait traité en 2024. Si des propositions sont en cours d’études au sein de l’ONU pour permettre un traitement plus rapide des dossiers, un nouveau calendrier est aujourd’hui loin d’être établi. L’année 2009 a été principalement consacrée à la finalisation et au dépôt des derniers dossiers ainsi qu’au suivi des dossiers déjà déposés. En 2010, le programme comprendra la préparation du dossier pour la Terre Adélie (zone pour laquelle, une simple déclaration d’intention a été déposée compte tenu de son statut particulier) ainsi que le suivi et la défense auprès de la CLPC des dossiers de Guyane et de Nouvelle Calédonie (partie ouest), soit un besoin de 600 000 € en AE/CP. b). La Fondation énergie pour le monde – FONDEM (AE/CP = 150 000 €)
 
@@ -12375,7 +11976,6 @@ Le secrétariat permanent du Forum international de l’énergie a pour fonction
 Cette dotation permet d’accéder aux publications de l’Observ’ER, qui mesure le développement des énergies renouvelables en Europe et dans le monde. Elle permet aussi de poursuivre une expérimentation conduite par l’Observ’ER pour le compte de la France, sur la base d’une initiative européenne harmonisée, consistant à émettre des certificats verts pour le compte du RECS (Renewable Energy Certificate System). Cette opération permet à la France d’acquérir une expérience sur un mécanisme pratiqué dans d’autres États de l’Union européenne (AE/CP = 8 200 €).
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et après-mines 419 -->
 
 ###### 3°) Le fonctionnement du conseil supérieur de l’énergie : (AE/CP = 290 000 €)
 
@@ -12408,7 +12008,6 @@ SUBVENTION POUR CHARGES DE SERVICE PUBLIC (CAT.32) :  AE/CP = 13.858.000 €
 Fonctionnement de l’ANGDM : AE/CP = 13 858 000 € L’Agence nationale pour la garantie des droits des mineurs (ANGDM) fait l’objet d’un descriptif détaillé à la rubrique opérateurs de ce projet annuel de performance. La subvention versée couvrira une partie des dépenses de fonctionnement, en particulier les charges de personnel.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Énergie et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p420-t154 pages=420 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -12494,7 +12093,6 @@ Fonctionnement de l’ANGDM : AE/CP = 13 858 000 € L’Agence nationale pour l
 <!-- /tableau -->
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et après-mines 421 -->
 
 \2. Prestations servies par la Caisse autonome nationale de Sécurité sociale dans les mines (CANSSM) :
 
@@ -12503,7 +12101,6 @@ Fonctionnement de l’ANGDM : AE/CP = 13 858 000 € L’Agence nationale pour l
 Les droits des mineurs qui relèvent du régime spécial de sécurité sociale sont gérés par la Caisse autonome nationale de la sécurité sociale dans les mines (CANSSM). L’État rembourse à cet organisme les dépenses de pensions anticipées découlant de plans sociaux mis en place dans les exploitations minières suivantes : CDF : Afin d’accompagner l’arrêt de l’exploitation charbonnière, des retraites anticipées ont été mises en place à CDF. L’État rembourse à la CANSSM les dépenses de pensions anticipées de base dues aux retraités anticipés, les autres prestations étant gérées par l’ANGDM (chauffage, logement, pré-raccordement, indemnités pour mise à la retraite d’office et indemnités spécifiques), et les allocations anticipées de retraite pour travail au fond servies au personnel converti de CDF. MDPA : La fermeture programmée des MDPA a conduit cette entreprise à mettre en place un plan social le 22 mai 1997. Ce plan prévoit un certain nombre de dispositifs de reconversions et de mesures d’âge. Dans ce dernier cas, des retraites anticipées et des cessations anticipées d’activité sont prévues. L’État rembourse à la CANSSM les dépenses de pensions anticipées de base et les indemnités conventionnelles de cessation anticipée d’activité, les autres prestations étant prises en charge par l’ANGDM.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Énergie et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Mines de fer : L’État participe aux dépenses des mines de fer au titre des pensions anticipées de base, des prestations de chauffage et de logement et des indemnités de raccordement versées aux retraités normaux et anticipés. Le remboursement à la CANSSM concerne les pensions anticipées de base. Mines de Salsigne : Un plan social a été mis en œuvre à compter du 1er juillet 2004. Les mesures d’âge prises en charge par l’État et servies par la CANSSM concernent des pensions de retraite anticipée, des indemnités conventionnelles de  cessation anticipée d’activité et des compléments temporaires de carrière mixte. Mine de Métaleurop à Noailhac-Saint-Salvy : Les dépenses de pensions anticipées dans le cadre du plan social sont prises en charge par l’État. Ardoisières d’Angers : Les dépenses des plans sociaux de 1993 et 1998 sont prises en charge par l’État. S’agissant des pensions de retraite anticipée liées au plan social de 1993, l’État prend en charge 75 % du coût des prestations, le reste étant supporté par l’entreprise. Les coûts des prestations servies par la CANSSM en 2010 sont les suivants :
 
@@ -12544,7 +12141,6 @@ Chaque année, la CNIEG règle pour le compte de l'État, des pensions fondées 
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et après-mines 423 -->
 
 ###### 1). Les mines de potasse d’Alsace (MDPA) : AE/CP = 4 300 000 €
 
@@ -12576,7 +12172,6 @@ Pour favoriser la reconversion économique des bassins miniers suite à la réce
 <!-- /tableau -->
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Énergie et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p424-t151 pages=424 -->
 - **Titre** : ACTION n° 05 : Lutte contre le changement climatique
@@ -12616,7 +12211,6 @@ Ces dépenses concernent d’une part les mesures décidées dans le cadre du Gr
 La mise en œuvre des mesures décidées dans le cadre du Grenelle Environnement, dans le domaine de la qualité de l’air et de la réduction des émissions de polluants atmosphériques et de gaz à effet de serre, mobilisera un financement de 1,7 M€ en AE et en CP en 2010. Dans ce cadre, le deuxième plan national santé environnement, établi suite au Grenelle de l’environnement, a défini des actions de nature à garantir un environnement respectueux de la santé humaine. A cette fin, différents plans ou actions sont en cours d’élaboration ou seront élaborés, dont en particulier le plan « particules ». Le 24 juin 2009, le conseil des ministres a validé le champ de mesures proposé pour le plan particules prévu par la loi de programmation relative à la mise en œuvre du Grenelle du 3 août 2009. Il devrait être officiellement publié à l’automne 2009 et les travaux de mise en œuvre seront lancés dans la foulée. La lutte contre la pollution par les particules est un enjeu sanitaire majeur. D’autres actions de réduction des émissions des polluants atmosphériques devront être menées dans le cadre d’un renforcement de la lutte contre la pollution de l’air extérieur.
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et après-mines 425 -->
 
 <!-- tableau id=p425-t117 pages=425 -->
 | Mise en œuvre du Grenelle environnement dans le domaine de la qualité de l’air et de la lutte contre les pollutions atmosphériques | AE | CP |
@@ -12649,7 +12243,6 @@ Les dépenses sont liées :
 1°) à l'amélioration du “reporting“ des émissions, à la préparation des scénarios énergie, climat air, et à l'étude des modèles aux niveaux international et communautaire ; 2°) à la mise en œuvre de l'évaluation et de l’intégration du développement durable dans les politiques énergétiques ; 3°) à l'appui de la mise en œuvre du volet atténuation de la politique climat, déclinée nationalement et localement ; 4°) à l'observation du changement climatique et la mise en œuvre du volet adaptation de la politique climat ; 5°) à l'élaboration de la stratégie des actifs carbone de l'État ; 6°) aux conventions passées avec l’AFNOR.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Énergie et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p426-t117 pages=426 -->
 | Effet de serre | AE | CP |
@@ -12668,7 +12261,6 @@ Les dépenses sont liées :
 Les financements doivent également permettre de lancer ou de participer à des études en appui de la politique climatique. Ces études porteront notamment sur des thématiques transversales (emploi, prise en compte des aspects socio-économiques, étalement urbain ou tourisme par exemple) ou permettront d’approfondir certaines thématiques en fonction de besoins spécifiques liés à des enjeux particuliers pour l’année 2010, notamment en ce qui concerne la préparation de la mise en œuvre du paquet énergie climat. 3°-4 : Observatoire et adaptation au changement climatique (AE/CP = 722 000 €) Les financements doivent notamment permettre l’organisation de la concertation visant à la préparation du plan national d’adaptation. Lors de la communication en conseil des ministres du 13 février 2009, il a été annoncé par le ministre d’État que la préparation du plan national d’adaptation prévu pour 2011 par la loi de programmation relative à la mise en œuvre du Grenelle du 3 août 2009 fera l’objet d’une concertation approfondie sur le modèle du Grenelle de l’environnement, cette concertation devant débuter fin 2009. Plusieurs groupes de travail sont prévus à cet effet, avec plusieurs cycles de réunions pour assurer une bonne concertation. Les besoins financiers pour ces travaux d’élaboration du plan national d’adaptation sont évalués à 300 000€. Les financements doivent également permettre l’activité du bureau d’études en charge de faire fonctionner le réseau de correspondants de l’ONERC, de manière à mettre en place un flux systématique d’information vers l’Observatoire et, en retour, vers les correspondants. Ceci inclut la définition et le suivi d’indicateurs et de projections du climat futur, et leur conservation dans une base de données informatique, constamment mise à jour et enrichie de nouvelles données. Ces informations sont mises à la disposition du public sur le site Internet de l’Observatoire http://onerc.gouv.fr L’animation du réseau de correspondants comprend également l’organisation de séminaires scientifiques.
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et après-mines 427 -->
 
 Les financements incluent également la préparation du rapport de l’ONERC 2010, la contribution au club VITeCC pour « Villes, territoires, Changement climatique » suite à une convention avec la Caisse des dépôts et consignations, l’action d’information de l’ONERC auprès des communes via la lettre aux élus, la contribution au GIEC, et des études relatives aux impacts du changement climatique. 3°-5 : Suivi de la gestion des actifs carbone de la France et des marchés de carbone (AE/CP = 600 000 €) Depuis 2008, avec l’entrée en vigueur du protocole de Kyoto, l’État est redevable, d’une part, des frais de tenue de registre envers la CDC pour ses propres comptes et d’autre part d’une participation au financement du registre international ITL. Il s’agit de dépenses de fonctionnement obligatoires découlant des engagements internationaux de la France. Le financement doit également permettre aux services de l’État de développer et d’entretenir leur expertise sur les marchés carbone, à travers la réalisation d’études, la collecte d’information, l’élaboration de documents de référence et une veille internationale. Le financement doit aussi permettre d’assurer les activités de soutien au développement de place financière carbone de Paris. Le financement doit enfin permettre la réalisation des activités d’Autorité Nationale Désignée dans le cadre des mécanismes de flexibilité prévus par le protocole de Kyoto (MDP et MOC) dont notamment les activités de traduction à destination des entités francophones des documents d’information publiés en anglais. L’ensemble de ces activités contribuera à l’élaboration et la mise en œuvre de la stratégie de la France en matière d’actifs carbone.
 
@@ -12693,7 +12285,6 @@ Le centre interprofessionnel technique d’étude de la pollution atmosphérique
 L’augmentation du financement vise à répondre aux besoins croissants concernant les inventaires d’émission. En effet les exigences concernant la communication des données se renforcent au fil du temps dans le cadre des conventions internationales (convention cadre sur le changement climatique, convention sur la pollution atmosphérique transfrontière) ainsi que dans le cadre de la réglementation européenne (directive fixant des plafonds nationaux d’émission). L’objectif est d’avoir des inventaires de plus en plus précis : il s’agit d’améliorer l’exhaustivité des sources de pollution et de réduire l’incertitude sur la quantification des rejets de polluants par chaque source. Par ailleurs, afin de vérifier la qualité des inventaires réalisés, des audits sont organisés par les Nations Unies ; les Pays doivent y contribuer, d’une part en accueillant des équipes d’experts qui viennent examiner les procédures d’élaboration des inventaires et d’autre part en envoyant des experts pour participer à ces audits. Le CITEPA devra bien entendu contribuer à ces audits ; compte tenu des unités d’œuvre  nécessaires à chaque audit, des moyens financiers supplémentaires sont nécessaires. Au-delà de ces exigences internationales, l’amélioration de la qualité des inventaires donne une base plus solide à l’établissement des politiques publiques (plan climat, plan de lutte contre la pollution atmosphérique, etc.).
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Énergie et après-mines Programme n° 174 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Le CITEPA fait l’objet d’une présentation détaillée dans la partie opérateurs. 2 : les associations agréées de surveillance de la qualité de l’air (AASQA) :   AE/CP = 14 000 000 €
 
@@ -12710,7 +12301,6 @@ Chaque État membre de l’Union européenne a un devoir d’information permane
 La subvention correspond ainsi à la poursuite des dotations de fonctionnement allouées en 2009 (14 M€) ; elle devra permettre la mise en œuvre des besoins nouveaux de surveillance, impliquant notamment des mesures supplémentaires pour les particules fines.
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 174 Énergie et après-mines 429 -->
 
 ## OPÉRATEURS
 
@@ -12762,7 +12352,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Énergie et après-mines Programme n° 174 OPÉRATEURS PLF 2010 -->
 
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
@@ -12780,7 +12369,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (3) Selon les informations fournies dans le PAP du programme chef de file. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 174 Énergie et après-mines 431 -->
 
 ###### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -12818,7 +12406,6 @@ L’ANDRA, créée par la loi 91-1381 du 30 décembre 1991, est chargée des op�
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Énergie et après-mines Programme n° 174 OPÉRATEURS PLF 2010 -->
 
 ###### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
@@ -12863,7 +12450,6 @@ Le montant de 5 544 000 euros indiqué sur la ligne « subventions de l’État 
 En 2008, les cessions d’immobilisations et les remboursements de prêts accordés aux tiers ont rapporté respectivement 265 K€ et 2 K€ à l’ANDRA.
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 174 Énergie et après-mines 433 -->
 
 ###### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -12908,7 +12494,6 @@ L’activité de l’ANGDM s’inscrit directement dans l’objectif 2 du progra
 La performance de l’ANGDM est mesurée par 2 indicateurs. Ces indicateurs ont été construits afin de mesurer l’efficience de la gestion (indicateur 2.1 « coût de gestion/coût des prestations » et 2.2 « taux de recouvrement des créances ») de l’agence.
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Énergie et après-mines Programme n° 174 OPÉRATEURS PLF 2010 -->
 
 Il convient de rappeler qu’à la suite de la dissolution de Charbonnages de France le 31 décembre 2007, l’ANGDM a repris en gestion les droits sociaux des anciens salariés ainsi que les obligations sociales de l’employeur au profit des actifs qui étaient encore inscrits à l’effectif de cette entreprise (~4500 agents).
 
@@ -12957,7 +12542,6 @@ Le financement de l’État comprend les crédits nécessaires au versement des 
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 174 Énergie et après-mines 435 -->
 
 <!-- tableau id=p435-t162 pages=435 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12995,7 +12579,6 @@ Le CITEPA a une mission générale d'information, de conseil et d'étude techniq
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Énergie et après-mines Programme n° 174 OPÉRATEURS PLF 2010 -->
 
 Dans le compte de résultat, la subvention de l’État pour 2009 est composée :
 
@@ -13057,7 +12640,6 @@ Les subventions de l’État se décomposent comme suit :
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 174 Énergie et après-mines 437 -->
 
 <!-- tableau id=p437-t262 pages=437 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13072,7 +12654,6 @@ Les subventions de l’État se décomposent comme suit :
 (1) La réalisation 2008 reprend la présentation du RAP 2008.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Énergie et après-mines Programme n° 174 ANALYSE DES COÛTS PLF 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -13129,7 +12710,6 @@ Lutte contre le changement climatique
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 174 Énergie et après-mines 439 -->
 
 ###### OBSERVATIONS
 
@@ -13165,7 +12745,6 @@ Le montant en comptabilité d’analyse des coûts du programme « Énergie et a
 # PROGRAMME 217
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 441 -->
 
 ###### PROGRAMME 217
 
@@ -13188,7 +12767,6 @@ Le montant en comptabilité d’analyse des coûts du programme « Énergie et a
 <!-- /sommaire -->
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -13201,7 +12779,6 @@ Le montant en comptabilité d’analyse des coûts du programme « Énergie et a
 La création du ministère en charge de l'écologie, de l’énergie, du développement durable et de la mer (MEEDDM) a traduit une des priorités fondamentales de l’action gouvernementale : assurer concrètement la prise en compte du développement durable dans la mise en œuvre de l’ensemble des politiques publiques de l’État. Lors de la restitution des conclusions du Grenelle de l’environnement, le Président de la République a notamment insisté sur le rôle exemplaire que l’État doit jouer pour assurer le développement durable de notre économie. À cet égard, l’action du ministère est double : il s’agit d’abord de mettre en œuvre cette priorité au niveau interministériel et également d’intégrer le développement durable dans les politiques publiques dont le ministère a la charge. Dans ce contexte, l'exemplarité de l’État dans le déploiement de ses fonctions support est l’un des axes majeurs de la performance du programme adossé au concept de développement durable déjà pris en compte dans la performance de 2009. Responsable de la promotion du développement durable dans les différentes politiques publiques, le ministère de l'écologie, de l'énergie, du développement durable et de la mer doit être particulièrement exemplaire dans son fonctionnement interne. Sa crédibilité repose sur son engagement à faire respecter par ses propres services les règles ou comportements qu'il doit faire prévaloir auprès de l’ensemble des acteurs concernés, collectivités locales, entreprises et ménages. Ainsi, la circulaire du Premier ministre du 3 décembre 2008 relative à l'exemplarité de l’État au regard du développement durable a demandé à chaque ministre d'élaborer et de mettre en œuvre un plan administration exemplaire. Dans ce cadre, le programme support du MEEDDM intègre cette obligation, à laquelle répondent les objectifs et indicateurs associés, notamment pour mesurer les consommations d'énergie et l'évolution du parc automobile. En terme d'environnement, la performance affichée dans le programme 217 s’inscrit dans le projet stratégique du MEEDDM, par les apports conceptuels du développement durable au renouvellement des politiques et par les moyens support de mise en œuvre que le programme 217 apporte à l’ensemble des programmes de politiques publiques. C'est à ce même titre que sont déployés les moyens indispensables à la réorganisation des services de ce ministère, à la transformation profonde de leurs modes d'interventions et à leur évolution pour prendre en charge les nouvelles missions. Ainsi, l’évolution radicale du mode d'ingénierie vers une intelligence des territoires, une réelle capacité de conseil, d'expertise ou d'évaluation environnementale s'inscrivent pleinement dans la mesure RGPP d'abandon de l'ingénierie publique concurrentielle et de réorientation des agents y œuvrant actuellement. Cette reconversion nécessite un accompagnement des personnels, des plans ambitieux de formation portés par le programme 217 de soutien au bénéfice de l'ensemble des programmes de la mission "écologie, énergie, développement durable et mer". La réorganisation administrative, avec la création des DREAL et la création des directions départementales interministérielles, a induit un mouvement de mutualisation ou d'intégration des fonctions support qui constitue également un levier important dans la réorganisation du MEEDDM. Corrélativement, la rationalisation des implantations immobilières et de leur gestion (en partie supportée par le programme CPPEEDDM) en synergie avec France Domaine est également un élément-clé de la réussite de la mise en place de cette nouvelle organisation, et un facteur de progrès notable.
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer PROJET ANNUEL DE PERFORMANCES Programme n° 217 443 -->
 
 Mis en œuvre par le secrétariat général du MEEDDM, le programme support 217 porte les axes stratégiques suivants :
 
@@ -13234,7 +12811,6 @@ Mis en œuvre par le secrétariat général du MEEDDM, le programme support 217 
 - être exemplaire en terme d'éco-responsabilité et de socio-responsabilité. À cette fin, l’accent est mis sur le déploiement et le suivi du plan Administration Exemplaire et sur l'insertion de clauses environnementales dans les achats publics.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
 ###### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -13261,7 +12837,6 @@ Mis en œuvre par le secrétariat général du MEEDDM, le programme support 217 
 ###### INDICATEUR 3.3 Taux d’emploi des travailleurs handicapés au sein du MEEDDM
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 217 445 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -13301,10 +12876,8 @@ Mis en œuvre par le secrétariat général du MEEDDM, le programme support 217 
 <!-- /tableau -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 217 447 -->
 
 <!-- tableau id=p447-t254 pages=447-448 -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -13340,10 +12913,8 @@ Mis en œuvre par le secrétariat général du MEEDDM, le programme support 217 
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 217 449 -->
 
 ###### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -13381,10 +12952,8 @@ Mis en œuvre par le secrétariat général du MEEDDM, le programme support 217 
 <!-- /tableau -->
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 217 451 -->
 
 <!-- tableau id=p451-t254 pages=451-452 -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -13420,10 +12989,8 @@ Mis en œuvre par le secrétariat général du MEEDDM, le programme support 217 
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 217 453 -->
 
 <!-- tableau id=p453-t237 pages=453 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -13451,7 +13018,6 @@ Mis en œuvre par le secrétariat général du MEEDDM, le programme support 217 
 <!-- /tableau -->
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
 ###### DÉPENSES FISCALES11
 
@@ -13489,7 +13055,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^11]: 11 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 12 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 217 455 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -13521,7 +13086,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Répartition par action des autorisations d'engagement demandées pour 2010
 
@@ -13564,7 +13128,6 @@ Action n°25 (0,05%)
 Action n°26 (0,03%)
 
 <!-- p. 457 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 217 457 -->
 
 ###### PRÉSENTATION DU PROGRAMME
 
@@ -13591,7 +13154,6 @@ Le programme n° 217 « Conduite et pilotage des politiques de l’écologie, de
 - l’action européenne et internationale (action 6). Les emplois et crédits de personnel correspondant aux personnels affectés dans les services du MEEDDM sont répartis en 14 actions distinctes. Ces actions dites « miroirs » permettent d’identifier et de répartir les moyens en personnel comme s’ils étaient inscrits directement dans les programmes correspondants de la mission, tout en offrant une gestion plus souple et optimisée du plafond d’emploi ministériel et des crédits de personnel. Le programme est piloté par le secrétariat général du ministère. Il comporte des BOP d’administration centrale et des BOP de services déconcentrés s’appuyant principalement sur l’échelon régional. Compte tenu de l’accroissement des responsabilités des gestionnaires de programmes, il convient de développer un nouveau mode de relations entre les programmes du ministère qui privilégie le dialogue de gestion fondé sur la connaissance, la transparence et la maîtrise des coûts des fonctions support. Enfin, les emplois et crédits de deux autorités administratives indépendantes, la Commission nationale du débat public (CNDP) et l’Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA), relèvent pour chacune d’une action, d’un BOP et d’une UO spécifique, marquant ainsi le principe d’autonomie de ces structures.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Dans le récapitulatif ci-dessous, par rapport à la structure du programme antérieure, les actions 10, 12, 17, 19, 20 et 21 ont été supprimées mais les autres actions n’ont pas été renumérotées afin de permettre un suivi pluriannuel de celles-ci. RÉCAPITULATION DES ACTIONS
 
@@ -13636,7 +13198,6 @@ ACTION n° 25 : Commission nationale du débat public
 ACTION n° 26 : Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA)
 
 <!-- p. 459 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 217 459 -->
 
 ###### PRÉSENTATION DES ACTIONS
 
@@ -13653,7 +13214,6 @@ L'action n°1 "Stratégie, études et expertise en matière de développement du
 - la production d'analyses nécessaires à la définition stratégique des politiques nationales dans les domaines d'intervention du ministère, les transports, la construction, les travaux publics, l'habitat, l'aménagement du territoire, l'énergie, en veillant à leur articulation avec les politiques européennes et locales. 2. Les dispositifs et outils de l'intégration du développement durable : Dans tous les domaines du développement durable, un niveau d'expertise soutenu permet au ministère d'émettre, conformément aux dispositions du code de l’environnement, des avis sur les projets et décisions publiques susceptibles de présenter un impact environnemental, notamment dans le cadre de la mise en œuvre de la directive " plans et programmes ". Le commissariat contribue activement à la territorialisation du développement durable, c'est à dire à la prise en compte des enjeux et des objectifs correspondants, aux niveaux territoriaux. Les Agendas 21 locaux, qui couvrent notamment les plans climat territoriaux, en sont les instruments privilégiés. Ils permettent aux collectivités territoriales de prendre en compte le développement durable dans l’ensemble de leurs politiques, en y associant les citoyens et les acteurs organisés, dans un processus de progrès appuyé sur les résultats d’évaluations successives. Un dispositif de reconnaissance, sous forme d’un appel permanent aux collectivités, a été mis en place depuis juillet 2006. Au terme d’une expertise approfondie sur la base d’un dossier de candidature, un projet de territoire peut ainsi être reconnu en référence à un cadre national. Les opérations menées dans le domaine de la production et de la consommation s'inscrivent dans les trois axes définissant la responsabilité publique en matière de développement durable, conformément aux mesures arrêtées dans le cadre du Grenelle de l’environnement :
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 - développer les écotechnologies ;
 
@@ -13666,14 +13226,12 @@ Les connaissances statistiques sur la consommation des différentes formes d'én
 Dans les domaines des transports et de la construction, des études, enquêtes statistiques et bases de données permettent la définition des politiques stratégiques. Les comptes logement et transport sont régulièrement produits, au titre des comptes de la Nation. Certaines études et enquêtes seront rénovées selon les nécessités des mesures issues du Grenelle de l'environnement ou l'évolution des dispositifs interministériels. 2. Les moyens de fonctionnement. La sous-action met en œuvre les prestations logistiques des entités constitutives du commissariat, ainsi que les dépenses de fonctionnement du comité de la prévention et de la précaution (CPP) et du conseil scientifique du patrimoine naturel et de la biodiversité (CSPNB). Le CPP, créé par arrêté du 30 juillet 1996, est chargé d'une fonction de veille et d'alerte sur des questions d'environnement susceptibles d'avoir des incidences sur la santé humaine. Le CSPNB, créé par arrêté du 26 mars 2004, est chargé d'une fonction de veille, de conseil, d'alerte et de réflexion prospective sur l'ensemble des questions scientifiques concernant le patrimoine naturel, terrestre et aquatique. III. Sous-action centres techniques de l'équipement (CETE) : La budgétisation des moyens de fonctionnement des CETE permet la mise en œuvre de la stratégie d'évolution de ces organismes qui, à l'avenir, se positionneront davantage sur les thèmes prioritaires mis en évidence par le Grenelle de l'environnement et privilégieront les tâches d'assistance à maîtrise d'ouvrage et de synthèse des connaissances scientifiques et techniques dans les champs de compétence du ministère. IV. Sous-action partenariat associatif : Pour ce qui concerne le domaine d’intervention au profit des associations, une part des crédits concerne le financement du partenariat associatif, mis en œuvre par le bureau des associations directement rattaché au secrétaire général. Ces crédits contribuent à la réalisation de projets associatifs entrant en synergie avec les orientations du MEEDDM. Ils permettent de mobiliser nombres d’acteurs institutionnels du monde associatif dans le prolongement du Grenelle de l’environnement et de répondre aux demandes croissantes dans les deux domaines prioritaires que sont le changement climatique et la biodiversité. ACTION n° 02 Fonction juridique
 
 <!-- p. 461 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 217 461 -->
 
 0,2 %
 
 La fonction juridique contribue globalement au renforcement de la sécurité juridique des actions menées. Elle recouvre une double action préventive de veille et d’information juridique, d’une part, de conseil et d’assistance aux services et aux responsables, d’autre part. Elle permet aussi une action de résolution des conflits pouvant survenir dans l’exercice des missions du ministère (traitement des litiges par voie amiable ou contentieuse). Elle est l’instrument du droit et de la production réglementaire sur lesquels s’appuie l’action des polices administrative et judiciaire qui sont des leviers majeurs en vue de faire respecter la protection de l’environnement et les conditions d’un développement durable. L’effort porte aussi sur la coordination, l’animation et le soutien aux services chargés des diverses polices spéciales regroupées sous le vocable de polices de l’environnement, qui concourent à des objectifs communs : préservation de la santé et de la sécurité publiques des milieux, des ressources, des espaces, des espèces, et réglementation de leur exploitation. La fonction juridique participe à la démarche de transposition des directives européennes dans notre droit positif. Elle procure également une assistance aux agents dans le cadre de la protection prévue par le statut de la fonction publique. Elle traite les conséquences matérielles et corporelles des accidents de la circulation impliquant un véhicule de service du ministère (État-assureur et État tiers-payeur). Elle traite les conséquences financières liées au règlement des contentieux des personnels non titulaires. La fonction juridique est assurée par un service juridique central et s’appuie sur des services spécialisés relevant d’autres programmes, dans des liens de complémentarité et de cohésion étroits.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Les modes d’actions de la fonction juridique sont :
 
@@ -13710,7 +13268,6 @@ Les modes d’actions de la fonction juridique sont :
 La politique et la programmation des moyens transversaux de fonctionnement et de l’immobilier sont élaborées pour l’ensemble du ministère par le programme « conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » (CPPEEDDM). Cette politique définie et mise en œuvre par le secrétariat général du MEEDDM vise à rechercher en permanence une offre de qualité pour fournir un service adapté dans les meilleures conditions de coût et de délai. Elle a vocation à s’appliquer à l’ensemble des activités de soutien exercées tant au bénéfice des services centraux que des services déconcentrés. Cette action s’inscrit intégralement dans l’objectif d’exemplarité et de fonctionnement durable des services de l’État en recherchant un moindre impact des activités sur l’environnement, une efficience accrue de la dépense et une efficacité sociale renforcée de la commande publique. Elle revêt une triple finalité : 1. Élaborer et piloter la politique foncière et immobilière du ministère et, à ce titre : a) piloter et coordonner les actions foncières mises en œuvre par le ministère ou par les établissements publics qui lui sont rattachés afin d'accroître l'offre foncière d'origine publique destinée à des projets d'aménagement en vue principalement de la production de logements, notamment sociaux ; b) assurer la maîtrise d'ouvrage des projets immobiliers de l'administration centrale du ministère ; c) piloter la politique patrimoniale et immobilière du ministère. 2. Fournir aux services des conditions de travail satisfaisantes dans des implantations immobilières rationalisées, en les faisant bénéficier de l’ensemble des services d’utilité collective nécessaires à leur activité dans un environnement de travail conforme aux niveaux de service attendus.
 
 <!-- p. 463 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 217 463 -->
 
 \3. Mettre en œuvre, en administration centrale, les prestations logistiques pour les directions générales et les cabinets ministériels. L’objectif constant des services de soutien est de garantir l’efficience des dépenses engagées, par la centralisation du processus de commande publique et la professionnalisation des acheteurs, dans le respect des engagements pris avec les services. Les crédits de cette action du programme concernent de très larges champs de compétences et de métiers :
 
@@ -13765,7 +13322,6 @@ Cette action se compose de deux grands domaines complémentaires : I. Élaborati
 - élaboration des principes de la gestion prévisionnelle des emplois et des compétences dans ce domaine.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 \2. Mise en œuvre pour l’ensemble du ministère des infrastructures et services communs aux systèmes d’informations. Le périmètre est le suivant :
 
@@ -13802,14 +13358,12 @@ II. Gestion des systèmes d’informations de l’administration centrale du min
 Cette action comprend la formation initiale diplômante et professionnelle, le recrutement, les politiques sociales et d’action sociale, la politique de prévention et la gestion des ressources humaines. Elle concourt à la performance du ministère en produisant des actes de gestion en grand nombre, en fournissant la compétence nécessaire par le recrutement et la formation, en mettant en œuvre les politiques de formation, d’action sociale, d’accompagnement social des agents, de prévention et de sécurité au sein du ministère et en y pilotant le dialogue social. Elle contribue aux objectifs fixés en matière de responsabilité sociale du ministère et notamment dans l’emploi des travailleurs handicapés. Le pilotage des services et des personnels d’encadrement du ministère constitue un volet important de la stratégie du ministère. Il permet, en effet, non seulement d’assurer une cohérence inter-programmes mais aussi d’assurer la meilleure adéquation de la ressource humaine aux objectifs fixés. Les finalités de l’action : Il s’agit d’assurer la gestion des ressources humaines du ministère sur l’ensemble de ses champs : budget de personnel, gestion des effectifs, recrutement et affectation des agents, gestion des cadres dirigeants, gestion des carrières, formation, gestion des filières, politiques sociales et action sociale, prévention des risques professionnels et dialogue social. Sont également concernés la tutelle ou le pilotage des écoles du ministère assurant la formation initiale diplômante : l’École nationale des ponts et chaussées (ENPC), l’École nationale des travaux publics de l’État (ENTPE) et l’École nationale des techniciens de l’équipement (ENTE). Partenaires de l’action : Constituent les contributeurs principaux de cette action, d’une part, le secrétariat général du ministère déterminant les critères de décision et de pilotage des services du ministère, d’autre part, l’ensemble des directions de programme, les services déconcentrés, les écoles et les établissements publics sous tutelle du ministère, les partenaires sociaux du ministère, ainsi que les autres ministères, en particulier le ministère en charge de la fonction publique. Les employeurs des élèves des écoles sont également les partenaires de cette action. L’Institut de formation de l’environnement (IFORE) coordonne et renforce les formations pour accroître les compétences de l’ensemble des agents du service public de l’écologie, de l’énergie, du développement durable et de la mer. Présentation des activités détaillées au sein de l’action : Rattachée au secrétariat général, la direction des ressources humaines assure la préparation et la mise en œuvre du schéma des effectifs et des recrutements du ministère, la gestion des effectifs en relation avec les responsables de programme, la gestion administrative des personnels, le pilotage de la formation, des politiques sociales, de prévention et de santé. Cette action comprend l’ensemble des moyens destinés à la gestion prévisionnelle des emplois, des effectifs et des compétences (GPEEC), la gestion des actes de ressources humaines, la coordination des politiques sociales et des prestations d’actions sociales du ministère et des actions de formation. ACTION n° 06 Action européenne et internationale
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 217 465 -->
 
 0,3 %
 
 Les questions relatives au développement durable, et en premier lieu à l'environnement, demandent une gouvernance internationale. L’amorce de cette gouvernance a été lancée avec la mise en place des conventions issues de la conférence de Rio (juin 1992) et notamment celle sur le climat. La France plaide pour une gouvernance mondiale de l'environnement. Le MEEDDM doit être, avec le ministère des affaires étrangères et européennes (MAEE), en première ligne sur ces sujets et être porteur d'une diplomatie environnementale française, voire d'une diplomatie au service du développement durable, s'appuyant sur quelques thématiques prioritaires. En outre, le MEEDDM doit être en mesure d'expliquer à ses partenaires étrangers les résultats du Grenelle de l'environnement et du Grenelle de la mer et entre autres, de faire vivre sa méthode et son approche à l'international. Pour faire valoir ses positions, le MEEDDM doit s'appuyer en premier lieu sur l'échelon européen avec une imbrication étroite entre le suivi des questions communautaires et multilatérales. La direction des affaires européennes et internationales (DAEI) pilote l’activité du ministère en la matière et développe une expertise spécifique en particulier dans le domaine des négociations internationales sur le changement climatique. Le MEEDDM doit inscrire son action au niveau national dans le contexte européen. Les politiques communautaires sont fortement imbriquées avec les politiques nationales dans les domaines de compétence du ministère. Le ministère est, par ailleurs, pilote sur les fonds structurels qui vont devenir un poste important du budget communautaire. D’autres politiques relevant du ministère mobilisent des financements communautaires substantiels (réseaux transeuropéens, recherche, Galileo). Il est donc indispensable que le MEEDDM développe une politique active d'anticipation, de veille et d'influence. La DAEI assure à cet égard le pilotage général de l'action communautaire, en lien étroit avec les directions métiers et le commissariat général au développement durable. Enfin, le suivi des relations bilatérales par le MEEDDM doit répondre à un objectif de solidarité et de promotion à l'étranger des valeurs portées par le ministère. Le champ d'activité du ministère couvre une part considérable des secteurs industriels (automobile, aviation, BTP, énergie, etc.) et des services (services de transports, services énergétiques, services environnementaux, etc.). Son rôle est donc également, en lien avec le ministère de l’économie, de l’industrie et de l’emploi (MEIE), de soutenir à l'exportation les industries et les services, par la promotion des modes d’organisation français et par une stratégie d'influence auprès des grands bailleurs internationaux et des producteurs de normes. La DAEI joue à cet égard le rôle de facilitateur en soutenant et en encourageant l’ensemble des actions à l'international du ministère.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 <!-- tableau id=p466-t307 pages=466 -->
 |  |  |  |
@@ -13831,7 +13385,6 @@ Cette action « en miroir » identifie les personnels, affectés tant en adminis
 - la politique technique. Il s’agit, pour ces 3 thèmes, d’agents affectés principalement en direction interdépartementale des routes (DIR), en direction départementale des territoires (DDT), direction départementale des territoires et de la mer (DDTM) ou direction départementales de l’équipement (DDE), en direction régionale de l'environnement, de l'aménagement et du logement (DREAL) ou en direction régionale de l’équipement (DRE), dans les services centraux du réseau scientifique et technique et à la direction générale des infrastructures, des transports et de la mer (DGITM).
 
 <!-- p. 467 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 217 467 -->
 
 Ces personnels sont répartis entre les BOP par le responsable du programme «Infrastructures et services de transports». ACTION n° 09 Personnels oeuvrant pour les politiques du programme "Sécurité et circulation routières"
 
@@ -13860,7 +13413,6 @@ Cette action « en miroir » identifie les personnels, affectés tant en adminis
 - l’action interministérielle de la mer (réglementation et contrôle des pêches maritimes, développement économique des activités liées aux transports maritimes, à la pêche, aux cultures marines et à la navigation de plaisance, protection de l’environnement marin). Il s’agit d’agents en métropole et en outre-mer, principalement au sein de la délégation à la mer et au littoral (DML), de la direction départementale des territoires et de la mer (DDTM), en direction interrégionale de la mer (DIRM) ou en direction régionale des affaires maritimes (DRAM), dans les structures de l’enseignement maritime secondaire et supérieur ainsi qu’en administration centrale. Ces personnels sont répartis entre les BOP par le responsable du programme « sécurité et affaires maritimes ».
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 ###### ACTION n° 13 Personnels oeuvrant pour les politiques du programme "Urbanisme, paysages, eau et biodiversité"
 
@@ -13895,7 +13447,6 @@ Cette action « en miroir » identifie les personnels, affectés tant en adminis
 - l’accompagnement des personnes en difficulté (mise en œuvre de la loi DALO notamment).
 
 <!-- p. 469 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 217 469 -->
 
 Par ailleurs, sont également identifiés dans cette action les personnels affectés dans les services du ministère œuvrant à la politique de rénovation urbaine. Ces personnels sont répartis entre les BOP par le responsable du programme « développement et amélioration de l’offre de logement ». ACTION n° 16 Personnels oeuvrant pour les politiques du programme "Prévention des risques"
 
@@ -13914,7 +13465,6 @@ Cette action permet d’identifier les personnels titulaires mis à disposition 
 Cette action « en miroir » identifie les personnels œuvrant pour les politiques du programme « Énergie et après-mines » de la mission « Écologie, développement et aménagement durables » ainsi que ceux de l’action « Recherche dans le domaine de l’énergie » du programme « Recherche dans les domaines de l' énergie, du développement et de l'aménagement durables », au sein de la mission « Recherche et enseignement supérieur ».
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
 
 Ces personnels sont répartis entre les BOP par le responsable des programmes « énergie et après-mines ». ACTION n° 24 Personnels oeuvrant dans le domaine des transports aériens
 
@@ -13931,7 +13481,6 @@ La commission nationale du débat public (CNDP) est une autorité administrative
 L’ACNUSA a été créée par la loi n°99-588 du 12 juillet 1999. Première autorité administrative indépendante dans le domaine de l'environnement, ses objectifs sont de restaurer le dialogue, rétablir la confiance, faire que le développement du transport aérien ne pénalise pas les populations riveraines. L’autorité est dotée d’un pouvoir de sanction à l’encontre des compagnies ne respectant pas les règles de protection sonore des aéroports (montant maximum 20 000 €). De façon générale, l’ACNUSA a pour mission de définir les indicateurs et les normes applicables aux réseaux de mesure de bruit et de suivi des trajectoires autour des aéroports ainsi que les programmes de diffusion de ces informations auprès du public. Elle est une instance de recours en cas de désaccord sur les engagements pris localement entre les gestionnaires, les compagnies, les élus, les associations de riverains et les représentants de l’État. Sur les dix principales plateformes, elle doit être consultée sur les projets de plan d’exposition au bruit et de plan de gêne sonore ainsi que sur les projets de textes réglementaires les concernant (valeur de bruit à ne pas dépasser, procédure de décollage ou d’atterrissage, etc.). L’autorité comprend un président et 7 membres. Leur mandat est de six ans, non révocable, non renouvelable et incompatible avec tout mandat électif, toute activité professionnelle ou associative en rapport avec l'activité des aéroports, ainsi que toute détention d'intérêts dans une entreprise des secteurs aéronautique ou aéroportuaire. Son président est ordonnateur des dépenses. Son rapport annuel d'activité au Gouvernement et au Parlement est rendu public.
 
 <!-- p. 471 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 217 471 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -13966,7 +13515,6 @@ Cet indicateur permet d’apprécier l’efficacité socio-économique d’une m
 <!-- /tableau -->
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Précisions méthodologiques
 
@@ -14013,7 +13561,6 @@ Le ratio d’efficience bureautique est calculé ainsi :
 <!-- /tableau -->
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 217 473 -->
 
 Précisions méthodologiques
 
@@ -14058,7 +13605,6 @@ La mise en œuvre des mesure de la RGPP nécessite de repositionner un certains 
 <!-- /tableau -->
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2010 -->
 
 Précisions méthodologiques
 
@@ -14097,12 +13643,10 @@ Précisions méthodologiques
 Cet indicateur doit permettre de mesurer le respect de l'obligation légale d'emploi de travailleurs handicapés au sein des effectifs du ministère de l'Écologie, de l'Énergie, du Développement durable et de la Mer (MEEDDM). Cette obligation d'emploi de 6% de travailleurs handicapés relève de l'article L 323-2 du code du travail. Le numérateur comptabilise le nombre d'agents employés au sein du MEEDDM et appartenant à l'une des catégories de bénéficiaires de l'obligation légale d'emploi de travailleurs handicapés (catégories définies aux articles L 5212-13 et L 323-5 du code du travail). Le dénominateur comptabilise l'effectif total des agents employés par les services du MEEDDM. Les bénéficiaires de l'obligation d'emploi de travailleurs handicapés pris en compte doivent disposer de documents en cours de validité attestant de leur situation de handicap. Doivent être comptabilisés l’ensemble des agents rémunérés par les services du ministère, tous statuts confondus (titulaires, non titulaires). Chaque agent compte pour une unité, une seule fois, même s’il appartient à plusieurs des catégories de bénéficiaires de l'obligation d'emploi. Les prévisions sur les années 2009-2012 nécessiteront d'être réactualisées. L'évolution du périmètre du MEEDDM, la réorganisation des services du ministère ainsi que l’évolution du nombre des effectifs influent sur le niveau de l'indicateur.
 
 <!-- p. 475 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 217 475 -->
 
 La mise en place des directions départementales interministérielles en 2010 ainsi que la poursuite des réorganisations des structures du ministère (mutualisation des fonctions supports notamment) impliquent des difficultés prévisibles dans la remontée des données nécessaires à la tenue de l'indicateur 2-4. Source des données : Les données nécessaires à la tenue de l'indicateur sont collectées dans le cadre d'une enquête annuelle de recensement diligentée auprès des responsables de BOP du programme « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer ». À compter de 2010, les données nécessaires à la tenue de l'indicateur seront fournies par le système d'information ressources humaines du ministère en cours de refonte.
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -14135,7 +13679,6 @@ La mise en place des directions départementales interministérielles en 2010 ai
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 477 -->
 
 <!-- tableau id=p477-t280 pages=477 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -14174,7 +13717,6 @@ Le retraitement de la LFI 2009 du programme 217 CPPEEDDM au périmètre 2010 con
 Les sorties et entrées sont exprimées en ETP (hors action 22). Si on intègre les OPA du compte de commerce, les sorties exprimées en ETP s’établissent à 3 631 ETP dont 2 289 ETP au titre des départs à la retraite et les entrées à 2 327 ETP. Le programme 217 CPPEEDDM présente la particularité de regrouper l'essentiel (99,4%) des emplois du ministère de l’Écologie, de l’Énergie, du Développement Durable et de la Mer (MEEDDM) à l’exception des emplois de l’Autorité de sûreté nucléaire (ASN) inscrits sur le programme 181 « Prévention des Risques ». La simplicité apportée par ce regroupement des effectifs dans un programme support, qui garantit à la fois la maîtrise des moyens et une souplesse de gestion, n’empêche pas une véritable gestion déconcentrée des effectifs, fondée sur la responsabilisation des acteurs. L’imputation des effectifs du ministère sur ce programme induit une identification précise a priori et a posteriori des moyens inscrits sur le programme 217 mais concourant à chaque programme de politique publique. Ainsi, à chacune des politiques publiques relevant de la compétence du MEEDDM, correspond une action « miroir » du programme 217 qui permet d'identifier la part des emplois œuvrant pour cette politique. Ces emplois sont répartis dans les budgets opérationnels de programme (BOP) par le responsable du programme de politique correspondant. Par ce mécanisme, les responsables de programme ont la totale maîtrise sur les emplois concourant à la politique publique dont ils ont la charge, conformément aux principes de la LOLF. La justification des emplois et des crédits de personnel est présentée ci-dessous au périmètre du programme 217. Par rapport aux exercices précédents, le périmètre de gestion du programme sera sensiblement le même que le périmètre budgétaire détaillé ici : en effet, les effectifs du programme 135 « Développement et amélioration de l’offre de logements » (DAOL) de la mission « Ville et Logement », jusqu’alors transférés en gestion vers le programme 217 CPPEEDDM, font l’objet d’un transfert en base par le présent projet de loi de finances.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### Volume et structure des emplois
 
@@ -14227,7 +13769,6 @@ pour la prise en charge des agents du MEEDDM actuellement mis à disposition des
 - le transfert de -1 ETPT vers les services du Premier Ministre (SPM) pour la participation aux moyens dédiés au commissariat à la diversité ;
 
 <!-- p. 479 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 479 -->
 
 - le transfert de -1 ETPT vers les services du Premier Ministre (SPM) pour la participation aux moyens dédiés à la mise en place de l’Agence nationale de sécurité des services informatiques (ANSSI) ;
 
@@ -14268,7 +13809,6 @@ En 2010, il est prévu 3 631 départs dont 2 289 départs à la retraite, 197 au
 - 230 départs d’ouvriers des parcs et ateliers (OPA) employés dans les parcs de l’équipement sont prévus à la date moyenne du 4 août, dont 182 départs définitifs et 48 départs provisoires. Ces OPA présentent la particularité d’être des emplois comptabilisés sous plafond ETPT du MEEDDM alors que leurs crédits de rémunération sont supportés par le compte de commerce des opérations industrielles et commerciales des DDEA.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### Hypothèses d’entrées
 
@@ -14311,7 +13851,6 @@ La loi du 11 juillet 2001 portant loi statutaire de Mayotte et la loi pour l’o
 L’administration centrale comprend : les effectifs de l’action 7 (Secrétariat général, Commissariat général du développement durable y compris CNDD et agents INSEE, hors chercheurs ; CGEDD y compris inspecteurs des MIGT, hors IGAC ; agents rattachés en gestion ; cabinets) ; de l’action 8 (DGITM hors DAM, ARAF) ; de l’action 9 (DSCR) ; de l’action 11 (DGITM - DAM) ; de l’action 13 (DGALN) ; de l’action 14 (chercheurs du CGDD) ; de l’action 15 (DGALN partie logement, MIILOS) ; de l’action 16 (DGPR hors DDSV) ; de l’action 23 (DGEC) et de l’action 24 (section du CGEDD portant sur l'aviation civile, ex-IGAC). Les services déconcentrés : parmi les effectifs, on dénombre 599 ETPT (568 ETP) dans les services mis à disposition des collectivités territoriales (action 22).
 
 <!-- p. 481 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 481 -->
 
 Les services à l'étranger : les agents mis à disposition de structures l'internationales. Les autres services : les effectifs des écoles (élèves et personnels) supportés par le budget général (ENTE, ENTPE, ENPC) ; la CNDP ; l'ACNUSA ; les Collectivités d'outre-mer, services techniques centraux et services particuliers (Marine de Toulon, CEDIP, Armement phare et balises, GE-CFDAM, etc.).
 
@@ -14362,7 +13901,6 @@ Les services à l'étranger : les agents mis à disposition de structures l'inte
 <!-- /tableau -->
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 La rubrique « Autres » du tableau comprend, dans le cadre de l'extension, sous certaines conditions d'emploi, du dispositif des heures supplémentaires aux personnels qui n'y étaient pas éligibles prévue par le décret n°2007-1630 du 19 novembre 2007 et dans le cadre d'une redéfinition du montant et du mode de calcul de l'Indemnité de Sujétion Horaire (ISH) pour favoriser la programmation des travaux comparativement aux heures supplémentaires dont la rémunération a été améliorée par la loi TEPA, une enveloppe de 6 M€ et 10 M€ au titre des mesures d’accompagnement de la RGPP.
 
@@ -14403,7 +13941,6 @@ Les agents du ministère bénéficieront en 2010 de mesures catégorielles au ti
 Les mesures prévues en 2010 concernent notamment la mise en œuvre de la réforme interministérielle de la catégorie B dans le cadre du troisième volet du relevé de conclusion du 21 février 2008 relatif aux carrières et aux politiques indemnitaires dans la Fonction publique afin d'accompagner les différentes fusions de corps qui seront initiées dès 2010 au MEEDDM et l'accompagnement statutaire de la fusion, initiée dans le cadre de la RGPP, du corps des ingénieurs des ponts et chaussées (IPC) et de celui des ingénieurs du génie rural et des eaux et forêts (IGREF).
 
 <!-- p. 483 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 483 -->
 
 ###### Mesures ministérielles d’ordre indemnitaire
 
@@ -14429,7 +13966,6 @@ Le GVT positif est estimé à 1,34% des rémunérations principales de l'ensembl
 Le montant de la contribution employeur au compte d'affectation spéciale « Pensions » inscrit au programme est de 902,27 M€  dont 879,24 M€ au titre des personnels civils (taux de 62,14%), y compris subvention au Fonds spécial des pensions des ouvriers des établissements industriels, 18,87 M€ au titre des personnels militaires (taux de 108,63%) et 4,16 M€ au titre des allocations temporaires d'invalidité (taux de 0,33%).
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 La contribution versée par le ministère (budget général) au titre de la subvention d'équilibre au Fonds spécial des pensions des ouvriers des établissements industriels de l'État (FSPOEIE) s'élève à 95,75 M€. Le montant de la cotisation employeur au Fonds national d'aide au Logement est de 6,46 M€. PRESTATIONS SOCIALES
 
@@ -14457,7 +13993,6 @@ Les prestations d’action sociale relevant du titre 2 participent à la sous-ac
 Les Agendas 21 et plus largement les projets de développement durable territorialisés font l'objet de contractualisation dans le cadre des CPER. L'actuelle génération couvre la période 2007-2013. La demande de 1,440 M€ en 2010 a pour objet de soutenir ces démarches locales (études, concertation locale, choix d'action,...), avec un nombre de 150 opérations par an environ. On a constaté en 2007 et 2008 un retard dans la mobilisation des crédits, en partie lié aux délais inévitables entre la signature des CPER et la mise en œuvre des actions. On observe dorénavant, sauf exception, une mobilisation croissante des crédits par les services régionaux, d'autant qu'il s'agit d'opérations s'inscrivant dans l'un des axes retenus par la « territorialisation du Grenelle de l'environnement ».
 
 <!-- p. 485 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 485 -->
 
 <!-- tableau id=p485-t173 pages=485 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -14480,7 +14015,6 @@ Les Agendas 21 et plus largement les projets de développement durable territori
 <!-- /tableau -->
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### JUSTIFICATION PAR ACTION
 
@@ -14524,7 +14058,6 @@ données statistiques, les comptes et les indicateurs environnementaux, la mise 
 Les études menées au plan régional dans le cadre du guichet unique des études transport, pour répondre aux priorités définies au niveau local, totalisent 1 425 000 € en AE et 950 000 € en CP.
 
 <!-- p. 487 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 487 -->
 
 La mobilisation de l'analyse économique, la proposition d'instruments économiques efficaces, d'analyses approfondies et de données précises sur la comptabilité environnementale, la fiscalité écologique, les énergies renouvelables et la maîtrise de l'énergie sont des éléments indispensables pour étayer les orientations des politiques publiques. Les études menées dans ces matières s'élèvent à 327 000 € (AE=CP). L'intégration des principes du développement durable et des préoccupations environnementales dans les politiques sectorielles (transports, agriculture, énergie, industrie, etc.), aux échelles européenne et nationale, ainsi que l'obligation pour le ministère de formuler des avis sur les plans, programmes et projets impliquent le lancement d'études visant à fournir un appui technique et méthodologique sur des projets d'infrastructures et d'exploitation de ressources naturelles. Ces études totalisent 372 000 € (AE=CP). Des mesures sont prises sur l’éco-responsabilité, correspondant au soutien à la mise en œuvre de démarches éco-responsables au sein des administrations et établissements publics de l’État. Des actions sont menées en faveur :
 
@@ -14535,7 +14068,6 @@ La mobilisation de l'analyse économique, la proposition d'instruments économiq
 - du soutien à la mise en œuvre du plan national pour l’achat public durable et le soutien et l’animation du réseau européen des SNDD. L'ensemble de ces opérations mobilise 615 000 € (AE=CP). Des crédits sont délégués aux services déconcentrés pour leur donner les moyens d'assurer pleinement leur fonction d'autorité environnementale, en veillant à la prise en compte des principes du développement durable dans les divers secteurs clé (agriculture, énergie, littoral, montagne, etc.) et en réduisant ainsi au maximum les risques de contentieux européens. Ces crédits s'élèvent à 1 200 000 € (AE=CP) et incluent le développement de la formation des commissaires enquêteurs, en liaison avec la réforme des enquêtes publiques. La gestion du fonds d'indemnisation des commissaires enquêteurs (décret n° 2002-1341 du 5 novembre 2002) est assurée par la Caisse des dépôts et consignations. Une convention entre le ministère et la Caisse prévoit le versement à celle-ci de 900 000 € (AE=CP) en rémunération de cette activité. En appui aux opérations menées par la communauté éducative, des actions d’éducation à l’environnement sont conduites. Les pôles « environnement et développement durable » facilitent une meilleure prise en compte des enjeux environnementaux et de développement durable dans ces actions d’éducation et de formation initiale et continue. Les crédits mobilisés, délégués aux services déconcentrés, s'élèvent à 215 000 € (AE=CP). La mise en œuvre du dispositif de reconnaissance et d’évaluation des projets territoriaux de développement durable (en particulier les agendas 21 locaux), mobilise un montant total de 700 000 € (AE=CP), pour l'examen des dossiers et l'aide à la constitution, au niveau régional, des capacités d’expertise. Le suivi de la réalisation de la nouvelle stratégie nationale de développement durable (SNDD) aux niveaux national et régional et le suivi des appels à projets en matière de projets territoriaux de développement durable, nécessitent des études pour un montant de 100 000 € (AE=CP). La prise en compte des exigences du développement durable dans les politiques sectorielles implique la constitution de dossiers stratégiques. Ces opérations requièrent un montant de 200 000 € (AE=CP). Les études pour la mise en œuvre de la stratégie du réseau des organismes scientifiques et techniques, constitué des services techniques centraux, des centres d'études techniques de l'équipement (CETE) et des établissements publics ayant une activité de recherche, totalisent 400 000 € (AE=CP). Les dépenses relevant de diverses instances (le Comité de la prévention et de la précaution (CPP), le Conseil scientifique du patrimoine naturel et de la biodiversité (CSPNB), le comité d'évaluation statutaire des chercheurs, le comité CESAAR et les comité de domaine), totalisent 263 842 € (AE=CP), répartis entre frais de réunion, organisation de conférences, rapports d'analyses et publications.
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### 3. Fonctionnement et moyens généraux :
 
@@ -14556,7 +14088,6 @@ La circulaire du Premier ministre du 3 décembre 2008 sur l’exemplarité de l�
 concernant des achats non stockés (électricité, fuels, chauffage urbain et réseaux de climatisation, autres produits énergétiques, gaz).
 
 <!-- p. 489 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 489 -->
 
 Le retour pour chaque ministère dépendra de sa performance. Il sera d’autant plus important que celui-ci aura atteint un nombre élevé d’objectifs. L’exemplarité de l’État en matière de développement durable est un enjeu de tout premier plan de la mutation environnementale en cours de notre société. Il serait en effet inconcevable que l’État prétende imposer aux acteurs privés des comportements vertueux dont il se serait lui-même affranchi. Au-delà, un « État pionnier » dans le domaine de la responsabilité écologique exercera une puissante incitation sur les établissements publics, les collectivités locales, les entreprises et les ménages à suivre un chemin qu’il aura été le premier à défricher.
 
@@ -14601,7 +14132,6 @@ Les crédits délégués aux services déconcentrés pour les observatoires rég
 - des interventions en appui aux associations et groupements d’intérêt public pour la prise en compte du développement durable dans les aménagements, l'agriculture, le tourisme durable.
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Des crédits sont délégués aux services déconcentrés pour des actions d’animation et des études préalables à la mise en œuvre d’actions environnementales ou de mesures touchant à la gouvernance dans les projets territoriaux de développement durable, dont les agendas 21 locaux. Ces crédits, qui permettent d’aider à la réalisation d’une centaine de projets territoriaux, totalisent 2 700 000 € (AE=CP). La promotion de la prise en compte du développement durable dans le domaine de la production et de la consommation se traduit par un soutien à divers organismes, pour un montant de 200 000 € (AE=CP). La Convention GIS Sol, menée en partenariat avec le ministère chargé de l'agriculture et l'Institut national de la recherche agronomique (INRA), mobilise en 2010 un montant de 190 000 € (AE=CP).
 
@@ -14631,7 +14161,6 @@ Les crédits (6 023 419 € en AE et en CP) inscrits sur cette action sont desti
 1). Les dépenses liées à l’assistance des agents dans le cadre de la protection statutaire des fonctionnaires du MEEDDM prévue par le statut de la fonction publique pour un montant estimé à 450 000 € (en AE=CP). Des statistiques effectuées, il ressort qu’en moyenne, un dossier de protection fonctionnelle représente un coût de 10 000 € lorsqu’il s’agit d’assurer la défense d’un agent poursuivi en recherche de responsabilité dans le cadre d’une procédure pénale. Le coût moyen, en revanche, d’un dossier de protection d’un agent victime est nettement plus faible et avoisine les 2 900 € par dossier.
 
 <!-- p. 491 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 491 -->
 
 Aucun dossier de protection fonctionnelle en cours ne paraît susceptible de générer un coût exorbitant au regard des coûts moyens mentionnés. Cependant, la réorganisation du MEEDDM implique de prendre en charge la protection fonctionnelle d'un nombre plus important d'agents (agents émanant des DRIRE, des DIREN, etc.). En considération de la consommation des crédits de protection au cours des années 2008 et 2009 et de l’extension du champ d'action du ministère, il est raisonnable de ne pas sous évaluer ce poste et de prévoir une enveloppe de 450 000 € pour l'exercice 2009 - 2010.
 
@@ -14661,7 +14190,6 @@ Aucun dossier de protection fonctionnelle en cours ne paraît susceptible de gé
 Les dépenses de fonctionnement courant et d'immobilier de l’administration centrale et des services déconcentrés s'élèvent à 380 119 713 € en AE et 376 620 764 € en CP. Les loyers budgétaires sont indexés à hauteur de 2,7% et financés par redéploiement.
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### DÉPENSES DE FONCTIONNEMENT COURANT ET D'IMMOBILIER DE L’ADMINISTRATION CENTRALE : 114 822 781 € EN AE ET 114 916 735 € EN CP
 
@@ -14710,7 +14238,6 @@ Les valeurs 2008 sont issues du retraitement de données comptables qui permette
 <!-- /tableau -->
 
 <!-- p. 493 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 493 -->
 
 <!-- tableau id=p493-t157 pages=493 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT ET D'IMMOBILIER DES SERVICES DÉCONCENTRÉS : 265 296 932 € EN AE ET 261 704 029 € EN CP
@@ -14744,7 +14271,6 @@ Le principe de répartition de ces crédits repose sur la base de l'allocation d
 - les personnels mis à disposition de la direction de l'équipement de Mayotte par la collectivité de Mayotte. Les agents de la collectivité doivent en principe intégrer la fonction publique d'État avant le 31/12/2010 (loi de programme pour l'outre-mer du 21 juillet 2003) mais dans l'intervalle les personnels en question sont mis à disposition et les dépenses de personnels sont imputées en titre 3. Chaque année, les dépenses prévues ont été majorées de 3% pour tenir compte des effets GVT et des évolutions diverses des salaires et charges.
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### 2. Dépenses d'immobilier des services déconcentrés : 147 168 007 € en AE et 143 647 528 € en CP
 
@@ -14777,7 +14303,6 @@ Ces dépenses se répartissent comme suit : 1) Travaux d’aménagement et gros 
 - travaux d’aménagement et gros entretien tous sites.
 
 <!-- p. 495 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 495 -->
 
 2) Dépenses d'investissement mobilier :
 
@@ -14809,7 +14334,6 @@ Les crédits ouverts sur l’action 4, concernant les dépenses informatiques de
 - de mettre en œuvre les grands projets de refonte des SIRH et du système d’information financier, en cohérence avec les grands projets interministériels (ONP et noyau SIRH interministériel, évolution du traitement des droits à pension, CHORUS, ACA,...), - de développer des SI stratégiques pour le pilotage de la performance des activités support et pour la gestion des connaissances.
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### PRÉSENTATION DÉTAILLÉE DES MESURES PROPOSÉES
 
@@ -14850,7 +14374,6 @@ Les mesures relevant des systèmes d'information pour les activités support (SI
 2010). Elle couvre en 2010, d’une part, l’expérimentation en sites pilotes et le déploiement de la version 2 du projet de refonte du SIRH « REHUCIT ». Elle comprend, d’autre part, la première phase de réalisation du projet de raccordement à l’opérateur national de paye, pour lequel le MEEDDM a fait le choix d’être pilote pour un raccordement en 2013.
 
 <!-- p. 497 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 497 -->
 
 À l’issue des études préalables conduites en 2009, le montant total de ce projet a été estimé à 9 000 000 €, répartis sur 4 ans, avec un montant de 2 200 000 € à financer sur 2010. À l’issue des études complémentaires menées avec l’ONP, une analyse de projet, selon la méthode MAREVA, sera réalisée.
 
@@ -14898,7 +14421,6 @@ Les crédits de personnel inscrits à l’action 5 couvrent trois types de dépe
 - pour les personnels non titulaires et les ouvriers des parcs et ateliers, 4,9 M€ sont destinés aux rentes et 1,1 M€ aux prestations en nature ;
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - pour les accidents de service des fonctionnaires, les dépenses 2010 sont estimées à 3,1 M€. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -14930,7 +14452,6 @@ Sont poursuivies les actions de remise aux normes des restaurants administratifs
 - autres politiques d'action sociale collective : Elles regroupent différents domaines d'intervention de l'action sociale dont les subventions versées au secteur associatif. Des conventions mieux formalisées avec les partenaires associatifs ont contribué à accroître la sécurité juridique des activités de ces structures. Une dotation de 3 639 332 € maintient l’effort financier vis-à -vis de ces partenaires.
 
 <!-- p. 499 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 499 -->
 
 - le logement en faveur des agents (loyers d'inoccupation dans le cadre des réservations de logements vacants). La dotation s’élève à 30 000 €.
 
@@ -14965,7 +14486,6 @@ Ces crédits sont affectés aux structures de formation suivantes :
 Dès 2008, un vaste plan de formation des agents de ces centres de valorisation des ressources humaines a été conduit, qui a été poursuivi en 2009, compte tenu des évolutions de périmètre du ministère et des missions des services qui le composent. Les crédits consacrés à ce plan de formation sont à présent redéployés en lien avec la montée en puissance et le soutien de toutes les activités nouvelles confiées aux futurs centres de valorisation des ressources humaines (350 000 € en AE et 410 000 € en CP).
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 2). Bureaux de formation du secrétariat général (SG), de la direction générale de l’Énergie et du Climat (DGEC) et du réseau des DRIRE : 4 556 864 € en AE et 4 456 864 € en CP.
 
@@ -14996,7 +14516,6 @@ L’IFORE est un service à compétence nationale créé en 2001 qui a pour miss
 - poursuite des formations sur les énergies renouvelables ;
 
 <!-- p. 501 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 501 -->
 
 - sensibilisation et professionnalisation sur l‘aménagement durable et les nouveaux modes de gouvernance ;
 
@@ -15029,7 +14548,6 @@ les moyens nécessaires à la mise en œuvre par les deux établissements de l'E
 supérieurs de l’équipement et secrétaires administratifs, des formations qui accompagnent l’entrée en fonction des agents ayant réussi un concours, un examen professionnel ou promus par liste d’aptitude pour un montant global de 434 000 €.
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p502-t163 pages=502 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -15075,7 +14593,6 @@ Les dépenses de fonctionnement de l’action 6 s'élèvent à 1 354 532 € en 
 - la participation aux frais de fonctionnement des représentants du ministère, notamment à notre Représentation permanente à Bruxelles.
 
 <!-- p. 503 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 503 -->
 
 Enfin, pour ce qui est des relations bilatérales, les financements sont destinés à gérer les relations bilatérales avec tous les pays hors Union européenne et améliorer la connaissance de l'environnement international du ministère.
 
@@ -15114,7 +14631,6 @@ Ainsi, l'action européenne et internationale du ministère assure désormais la
 - animation du débat national sur les dossiers européens et internationaux relevant de la compétence du ministère. 4). Le dispositif relatif à une contribution française à l'initiative France/Afrique sera financé à partir de mesures de gestion.
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p504-t159 pages=504 -->
 - **Titre** : ACTION n° 07 : Personnels oeuvrant pour les politiques du programme "Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer "
@@ -15169,7 +14685,6 @@ Les effectifs des services déconcentrés regroupent principalement les agents d
 - les effectifs du MEEDDM œuvrant au sein du service d’infrastructure de défense (SID) ;
 
 <!-- p. 505 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 505 -->
 
 - les agents mis à disposition d’administrations, organismes ou associations extérieures au ministère, ou d'organisations internationales. Les effectifs des autres services regroupent principalement les personnels suivants :
 
@@ -15209,7 +14724,6 @@ Il représente environ 10% des ETPT, principalement affectés en administration 
 L’activité liée au développement du réseau routier national porte principalement sur le réseau non concédé : réalisation des aménagements de capacité du réseau existant sous forme d’aménagements sur place, de sections nouvelles en tracé neuf ou de contournements d’agglomération.
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Les effectifs affectés au développement du réseau travaillent en amont dans un positionnement de représentant du maître de l’ouvrage participant à la définition des besoins, au montage financier des opérations, à la passation de la commande sur toutes les phases de définition du programme jusqu’à la prise en compte des observations suite à l’enquête publique et procédant aux acquisitions foncières puis en aval dans un positionnement de conducteur d’opération assurant la conduite des études de conception des projets routiers ou de maître d’œuvre assurant la conduite de la réalisation des travaux.
 
@@ -15258,7 +14772,6 @@ S'ajoutent à ces effectifs les moyens des parcs départementaux de l’équipem
 Enfin, plusieurs services techniques centraux contribuent à cette action : le service d’études sur les transports, les routes et leurs aménagements, le centre d’études des tunnels, le centre national des ponts de secours, le centre d'études sur les réseaux, les transports, l'urbanisme et les constructions publiques et le centre d'études maritimes et fluviales, qui contribuent à :
 
 <!-- p. 507 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 507 -->
 
 - définir la doctrine routière française ;
 
@@ -15313,7 +14826,6 @@ En 2010, 2 334 ETPT vont œuvrer à la mise en œuvre du programme 207 « Sécur
 <!-- /tableau -->
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 Les personnels œuvrant pour le programme 207 sont répartis de la manière suivante :
 
@@ -15353,7 +14865,6 @@ Cette action « en miroir » identifie les personnels affectés tant en administ
 - le soutien au programme représentant 17% du programme. Il s'agit d'agents en métropole et en outre-mer principalement en directions interrégionales de façade maritime, en directions départementales des territoires et de la mer, en directions départementales des affaires maritimes, directions régionales des affaires maritimes, en directions départementales de l'équipement dans les services maritimes, dans les établissements d'enseignement secondaire et supérieur maritime, les centres spécialisés (CROSS, CSN) et en administration centrale. Ces personnels sont répartis entre les différents BOP par le responsable du programme « Sécurité et Affaires Maritimes ». ACTION n° 13 : Personnels oeuvrant pour les politiques du programme "Urbanisme, paysages, eau et biodiversité"
 
 <!-- p. 509 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 509 -->
 
 <!-- tableau id=p509-t248 pages=509 -->
 |  | Titre 2 | Hors titre 2 | Total |
@@ -15393,7 +14904,6 @@ Il s’agit  à titre principal de :
 - la politique des paysages et des sites. Les préconisations d'action du MEEDDM en la matière, qui doivent permettre aux conclusions du Grenelle de l'environnement de trouver une traduction opérationnelle généralisée dès 2010, ont été signifiées aux services déconcentrés. Les agents concernés seront mobilisés en priorité sur la promotion de documents de planification volontaristes sur des périmètres adaptés aux enjeux urbains et environnementaux, sur l'accompagnement et le suivi des initiatives exemplaires des appels à projets du ministère (Ecoquartiers, Ecocités), sur la mise en réseau des collectivités s'engageant dans ces démarches, ainsi que sur l'animation des grandes opérations d'urbanisme conduites par les établissements publics d'aménagement de l'État.
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 ###### 2. Prestations techniques apportées aux collectivités locales
 
@@ -15423,7 +14933,6 @@ Les directions régionales des l’environnement, de l’aménagement et du loge
 <!-- /tableau -->
 
 <!-- p. 511 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 511 -->
 
 ###### EFFECTIFS
 
@@ -15443,7 +14952,6 @@ L’action 15 « Personnels œuvrant pour les politiques développement et amél
 - le pilotage général, l’animation et l’évaluation des politiques du logement et de la construction tant au plan central (DGALN) qu’au plan local (DREAL, DDI, DDE) ;
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 - la définition et la mise en œuvre de la politique sociale du logement et l’accompagnement des publics en difficulté (mise en œuvre du droit au logement opposable, aides personnelles au logement, logement des personnes défavorisées, accueil des gens du voyage, …) ;
 
@@ -15471,7 +14979,6 @@ L’action 15 « Personnels œuvrant pour les politiques développement et amél
 <!-- /tableau -->
 
 <!-- p. 513 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 513 -->
 
 ###### EFFECTIFS
 
@@ -15510,7 +15017,6 @@ Les 3 073 ETPT se répartissent comme suit :
 - 2 825 ETPT dans les services déconcentrés de l’État pour la mise en œuvre des politiques du ministère, dans le domaine de la prévention des risques.
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p514-t149 pages=514 -->
 - **Titre** : À ce stade, la répartition selon les actions du programme 181 est fournie à titre indicatif, en l’absence d’outil de mesure de l’activité adapté.
@@ -15554,7 +15060,6 @@ Par rapport au plafond d'emploi 2009 de l'action 22 fixé en LFI, les évolution
 - Effet 2010 des prévisions de départs définitifs d'agents mis à disposition en 2010 : -23 ETPT ;
 
 <!-- p. 515 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 515 -->
 
 - Ajustement du nombre d’agents réellement mis à disposition par rapport aux hypothèses retenues lors des LFI antérieures (correction technique) :-13 ETPT ;
 
@@ -15590,7 +15095,6 @@ Au total, les évolutions sur l’action 22 s’élèvent à -2 416 ETPT, soit +
 <!-- /tableau -->
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p516-t156 pages=516 -->
 - **Titre** : EFFECTIFS
@@ -15625,7 +15129,6 @@ Les agents œuvrant aux actions du programme 174 « Énergie et après mines »,
 D’autre part, l’effectif des DREAL ou DRIRE affectés aux activités « énergie », auxquels sont adjoints les effectifs chargés du contrôle des véhicules. L’ensemble de ces effectifs représentent 623 ETPT en 2010.
 
 <!-- p. 517 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 517 -->
 
 <!-- tableau id=p517-t173 pages=517 -->
 - **Titre** : ACTION n° 24 : Personnels oeuvrant dans le domaine des transports aériens
@@ -15658,7 +15161,6 @@ intervenant spécifiquement sur les questions d’aviation civile (anciennement 
 La commission nationale du débat public (CNDP) est une autorité administrative indépendante. Elle est chargée de veiller au respect de la participation du public au processus d'élaboration des projets d'aménagement ou d'équipement d'intérêt national, dès lors qu'ils présentent de forts enjeux socio-économiques ou ont des impacts significatifs sur l'environnement ou l'aménagement du territoire. Elle organise des débats publics et mène une activité de conseil auprès des maîtres d'ouvrage et des autorités publiques. Elle veille en outre au respect des bonnes conditions d'information du public durant la phase de réalisation des projets dont elle a été saisie jusqu'à la réception des équipement et travaux. Aucun objectif n'est mentionné au sein du programme car, la CNDP ne pouvant s'autosaisir, son activité dépend entièrement de l'initiative des maîtres d'ouvrage ou des autres autorités qui peuvent la saisir. Au regard du statut de la commission, le responsable de programme ne peut, en aucune façon, s'engager en lieu et place du président de la CNDP. La présente action a donc pour vocation de permettre d'identifier le budget attribué à la CNDP et de tenir ce budget propre à l’écart des mouvements de fongibilité entre actions pouvant intervenir au sein d’un programme. Les crédits de personnel et de fonctionnement sont imputés sur une action spécifique du programme CPPEEDDM.
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 L’action 25 « Commission nationale du débat public » comporte 7 ETPT dont le président, deux vice-présidents, le secrétaire général et 4 agents. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -15686,7 +15188,6 @@ L’action 26 « Autorité de contrôle des nuisances sonores aéroportuaires »
 - l’élaboration de recommandations sur toute question relative à la mesure du bruit (indicateurs, évaluation de la nuisance, etc.), à la maîtrise des nuisances sonores du transport aérien et de l’activité aéroportuaire, à la limitation de leur impact sur l’environnement (procédure à moindre bruit, restriction d’exploitation de certains aéronefs, restriction d’usage d’aéroport, etc.), - la rédaction et la diffusion du rapport public d’activité, - la mise en œuvre du pouvoir de sanction à l’encontre des compagnies ne respectant pas les règles de protection sonore des aéroports. Concernant les dix principaux aéroports, les effectifs agissent dans l’élaboration d’avis et dans les actions de médiation en cas de désaccord sur les engagements locaux. Le nombre d’ETPT rattachés à cette action était de 12 en 2009, incluant un transfert de 2 postes en provenance de l’ancien programme 225 « transports aériens » afin de permettre l’accompagnement en moyens humains de l’évolution des missions de l'Autorité (reprise des activités de la commission nationale de prévention des nuisances). Cette réforme ne devrait être effective qu’en 2010. Les compétences de l’Autorité devraient également, dans le cadre du Grenelle de l’environnement, être élargies à la pollution atmosphérique sur et autour des aéroports. Pour 2010, le plafond d'emplois de l'ACNUSA est maintenu à 12 ETPT.
 
 <!-- p. 519 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer JUSTIFICATION AU PREMIER EURO Programme n° 217 519 -->
 
 La dotation titre 2 a également pour objet le versement d’indemnités aux membres de l’Autorité pour leur participation aux réunions plénières. Le nombre de ces membres et des réunions augmentera avec l’élargissement des compétences, les crédits nécessaires à l’indemnisation seront donc plus élevés. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -15701,7 +15202,6 @@ La dotation titre 2 a également pour objet le versement d’indemnités aux mem
 Les crédits de fonctionnement de l'ACNUSA sont destinés à couvrir ses dépenses dans les trois domaines suivants (397 260 € en AE et en CP) : 1). le fonctionnement courant (matériel et fournitures de bureau, frais de déplacement, reprographie, télécommunications, frais de correspondance, informatique, formation, frais de représentation, assistance juridique, etc.) est évalué à 180 000 € pour 10 agents et 7 membres ; 2). la communication et la documentation (130 000 €) qui permet à l’ACNUSA de conserver la plus grande indépendance, en particulier dans sa mission d’information du public (conception et édition du rapport annuel d’activités et de brochures diverses, enrichissement de son site internet, rencontres avec des élus, professionnels, associations de riverains) ; 3). les études permettant d’enrichir les données, de poursuivre les réflexions menées par l’ACNUSA et d’appuyer ses décisions (87 260 €).
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 OPÉRATEURS PLF 2010 -->
 
 ## OPÉRATEURS
 
@@ -15752,7 +15252,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 521 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer OPÉRATEURS Programme n° 217 521 -->
 
 ###### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -15777,7 +15276,6 @@ Dans les domaines de sa compétence, l’école mène des actions de recherche e
 - la formation continue, au travers de la filiale « Ponts Formation Edition ». Une réforme des trois années d’enseignement a été mise en place en 2000 et 2001.Le cursus de première année comprend, au-delà des disciplines traditionnelles de l’école, des formations en environnement et en sciences humaines. En 2ème et 3ème années, les élèves ont le choix entre 6 départements d’enseignement : « génie civil et construction », « ville-environnement-transport », « génie mécanique et matériaux », « management industriel », « ingénierie mathématiques et informatique » et « sciences humaines-économie-gestion-finance ». En 5 ans (2001-2005), les effectifs des diplômés de la formation d’ingénieurs sont passés de 185 à 265, puis à 212 en 2006, suite à la diminution des élèves en cursus long, issus de l’école polytechnique. Cette croissance est en partie due à l’augmentation des élèves étrangers dont le recrutement s’appuie pour l’essentiel sur 20 accords de double diplôme, levier du développement à l’international et de la reconnaissance à l’étranger du diplôme d’ingénieur de l’ENPC. Ces accords ont été conclus avec de grandes universités étrangères en Europe mais aussi en Asie et en Amérique du Sud. Le nombre de diplômés se situe actuellement entre 230 et 260. Dans le cadre d’un processus de rapprochement avec l’ENSTA (École nationale supérieure des techniques avancées), à la rentrée scolaire 2005, l’ENPC et l’ENSTA ont harmonisé le cursus et les cours de 1ère année pour permettre aux élèves des deux écoles d’accéder avec plus de souplesse à l’ensemble du cycle master de la formation d’ingénieur proposé par les deux écoles. Un cycle conjoint de formation ingénieur-architecte a également été mis en place avec l’École d’architecture de Marne-la-Vallée.
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 OPÉRATEURS PLF 2010 -->
 
 En 2002-2003, la formation d'ingénieur de l'ENPC a été impactée par la fusion des corps d'ingénieurs du Ministère, chargé de l'équipement, recrutant à la sortie de l'école polytechnique. De nouveaux enseignements couvrant les domaines de l'aviation civile, de l'information géographique et de la météorologie ont été introduits dans l'enseignement en partenariat avec l'École nationale de l'aviation civile (ENAC), l'École nationale des sciences géographiques (ENSG) et l'École nationale de la météorologie (ENM). L’alternance est un élément essentiel de la formation à l’ENPC. De nombreux stages sont proposés aux élèves, à diverses étapes de la scolarité. Le stage long d’un an situé entre la 2ème et la 3ème année, qui permet aux élèves compte tenu de sa durée d’être en situation réelle d’ingénieur débutant, est choisi par 85% des élèves d’une promotion. L’ENPC dispose de 11 laboratoires et centres d’enseignement et de recherche, pour la plupart communs ou associés à d'autres organisme d'enseignement supérieur et de recherche (École polytechnique, École normale supérieure, EHESS, LCPC, AgroParisTech, Université de Marne-la-Vallée, Université Paris XII, INRETS), dont les thèmes sont très diversifiés : mécanique des fluides, géotechnique, mathématiques appliquées, informatique et calcul scientifique, analyse des matériaux, eau et environnement, analyse socio-économique, techniques, territoires et société, météorologie. Six de ces unités de recherche sont associées au CNRS. L’ENPC travaille quotidiennement avec le réseau scientifique et technique du MEEDDM, au sein duquel les échanges sont très nombreux. Il faut enfin souligner l’implication active de l’ENPC, au sein du réseau des dix grandes écoles d’ingénieurs parisiennes dénommé « ParisTech », labellisé pôle de recherche et d’enseignement supérieur (PRES) sous la forme d’un établissement public de coopération scientifique par le décret n°2007-378 du 21 mars 2007 ainsi que dans le Polytechnicum de Marne-la-Vallée, groupement d’intérêt public réunissant les établissements d’enseignement et de recherche présents sur la cité Descartes. Les coopérations sont multiples et étroites avec l’Université de Marne-la-Vallée (UMLV), notamment dans le domaine de la recherche. Ainsi, les 4 écoles doctorales créées sur le site l’ont été conjointement, l’ENPC étant établissement pilote sur l’une d’elle (« ville et environnement »). Sur la formation doctorale et la recherche, l’ENPC et l’UMLV se sont rapprochées pour construire un pôle de recherche et d’enseignement supérieur (PRES), constitué sous la forme d’un établissement public de coopération scientifique « Université Paris-Est » (décret n° 2007-382 du 21 mars 2007). Ce pôle accueille de nouveaux membres fondateurs (l’Université Paris-XII, le LCPC, l’école supérieure d’ingénieurs en électronique et électrotechnique) et s’élargit à de nouveaux membres associés : le pôle de compétitivité « ville et mobilité durables », le Centre scientifique et technique du bâtiment, l’école d’architecture de Marne-la-Vallée, l’Institut national de l’audiovisuel, l’École nationale vétérinaire de Maisons-Alfort. À l’horizon 2012, le MEEDDM a pour projet l’implantation d’un pôle scientifique et technique à Marne-la-Vallée, regroupant le LCPC, des équipes de l’INRETS et du CSTB ainsi que l’Institut francilien d’urbanisme et l’Institut d’urbanisme de Paris. L’ENPC est membre de la conférence des grandes écoles (CGE). B. L’École Nationale des Ponts et Chaussées est rattachée à l’action n°5 « Politique des ressources humaines et formation » du programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer ». C. Le MEEDDM assure, au travers de son secrétaire général, la tutelle de l’établissement. Il exerce les attributions normalement dévolues au ministre chargé de l’enseignement supérieur ou au recteur d’académie. Un contrat d’objectifs (2007–2010) a été signé, le 20 mars 2007, entre l’État et l’ENPC, modifié en mai 2009 par un avenant intégrant les orientations issues du Grenelle de l’environnement.
 
@@ -15788,7 +15286,6 @@ Il est structuré autour de quatre axes, qui correspondent aux attentes de l’�
 - amélioration de la reconnaissance en France et à l’étranger des diplômes délivrés, en particulier du diplôme de docteur ;
 
 <!-- p. 523 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer OPÉRATEURS Programme n° 217 523 -->
 
 - renforcement des synergies avec le réseau scientifique et technique (RST) ;
 
@@ -15836,7 +15333,6 @@ Il est structuré autour de quatre axes, qui correspondent aux attentes de l’�
 <!-- /tableau -->
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 OPÉRATEURS PLF 2010 -->
 
 Concernant le budget prévisionnel 2009, ce dernier relève d’une décision modificative N°2 (DM2)
 
@@ -15862,7 +15358,6 @@ L’école nationale des travaux publics de l’État (ENTPE) est un établissem
 - La deuxième année accorde une place importante au projet et au stage. Ses objectifs sont de parachever le corpus général des sciences de l'ingénieur, d'appréhender la complexité et de mettre en œuvre les acquis en situation professionnelle à travers le Projet d'Aménagement d'un Territoire par une Infrastructure (PATI). Le stage de mise en situation professionnelle d'une durée de cinq mois permet une mise en œuvre concrète de certains acquis et complète la formation déjà acquise.
 
 <!-- p. 525 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer OPÉRATEURS Programme n° 217 525 -->
 
 Les étudiants suivent aussi, pour un quart de leurs cours de 2ème année environ, une voie d'approfondissement et choisissent leur stage dans le même domaine de l’aménagement des territoires :
 
@@ -15875,7 +15370,6 @@ Un double cursus ingénieur/architecte est possible, facilité par la présence 
 - les bâtiments et l’habitat, - la ville, les territoires et l’environnement, - les transports et les déplacements, - les ouvrages et les infrastructures. Grâce à ses activités de recherche, l’ENTPE a noué des relations fortes avec quatre écoles doctorales et les universités lyonnaises et grenobloises. Des accords de partenariat permettent aux élèves de suivre des doubles cursus avec l’université (l’ENTPE est co-habilitée dans 11 masters). Depuis l’année 2007, l’ENTPE est habilitée à délivrer le doctorat en tant qu’établissement associé à l’école doctorale MEGA (mécanique, énergétique, génie civil et acoustique). Elle est membre actif des réseaux de recherche de la région Rhône-Alpes. Enfin l’ENTPE est membre du PRES de Lyon (établissement public de coopération scientifique « Université de Lyon ») depuis sa création (décret n°2007-386 du 21 mars 2007). La dimension internationale fait partie intégrante de la recherche. Tous les élèves doivent utiliser l'anglais dès la première année au cours d'un séminaire sur la négociation au niveau européen. Un autre séminaire sur l'Europe se déroule en 3ème année. Plus de la moitié des élèves réalisent leur stage de mise en situation professionnelle de 5 mois à l'étranger. Plusieurs élèves font leur troisième année dans un établissement étranger dont la formation est reconnue par l'ENTPE pour l'obtention du diplôme. Certains de ces élèves obtiennent aussi un diplôme de l'établissement étranger. L'école accueille des étudiants étrangers dans toutes ses formations : formation d'ingénieur, certificat d'études supérieures, master et doctorat. Au total les étudiants étrangers représentent 10% des effectifs. La convention cadre entre le CNFPT et le MEEDDAT, destinée notamment à la formation des agents territoriaux intervenant dans la filière technique, signée le 1er avril 2009, marque la volonté de la construction d’une culture commune. En application de cette convention cadre, l’école est en train de conclure une convention spécifique avec le CNFPT. À travers ses activités de formation continue, l’ENTPE participe à la formation des cadres du MEEDDM. Elle intervient également, depuis 2009, dans la formation au développement durable des ingénieurs territoriaux. B. L’ENTPE est rattachée à l’action n°5 « Politique des ressources humaines et formation » du programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer ».
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 OPÉRATEURS PLF 2010 -->
 
 C. Le ministre d’État, ministre de l’écologie, de l’énergie, du développement durable et de la mer assure au travers de son secrétaire général la tutelle de l’établissement. En tant qu’EPSCP de type école extérieure aux universités, le ministre exerce les attributions normalement dévolues au ministre chargé de l’enseignement supérieur et de la recherche ou au recteur d’académie. Dans le cadre de l’installation du conseil d’administration le 7 décembre 2007, un comité stratégique a été mis en place pour la réalisation d’un contrat d’objectifs et de moyens pluriannuel. D. En 2010, les emplois rémunérés par le budget de l’opérateur sont de 17 ETP, en majorité des allocataires de recherche. À compter du PLF 2010, la masse salariale du personnel permanent (176 ETP) et des vacations d’enseignement est transférée dans la subvention pour charges de service public. Les élèves fonctionnaires sont maintenus dans le budget général de l’État.
 
@@ -15923,7 +15417,6 @@ C. Le ministre d’État, ministre de l’écologie, de l’énergie, du dévelo
 <!-- /tableau -->
 
 <!-- p. 527 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer OPÉRATEURS Programme n° 217 527 -->
 
 Concernant le budget prévisionnel de 2009, ce dernier relève d’une décision modificative N°1 (DM1)
 
@@ -15942,7 +15435,6 @@ Concernant le budget prévisionnel de 2009, ce dernier relève d’une décision
 (1) La réalisation 2008 reprend la présentation du RAP 2008.
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 ANALYSE DES COÛTS PLF 2010 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -16091,7 +15583,6 @@ Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA)
 - Actions non concernées par les déversements du présent schéma - Les actions non dotées de crédits en PLF ne sont pas mentionnées dans le schéma
 
 <!-- p. 529 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer ANALYSE DES COÛTS Programme n° 217 529 -->
 
 ###### 2. Déversements internes hors de la mission « Écologie, développement et aménagement durables » :
 
@@ -16232,7 +15723,6 @@ Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA)
 - Actions non concernées par les déversements du présent schéma - Les actions non dotées de crédits en PLF ne sont pas mentionnées dans le schéma
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 ANALYSE DES COÛTS PLF 2010 -->
 
 <!-- tableau id=p530-t168 pages=530 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -16277,7 +15767,6 @@ Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA)
 <!-- /tableau -->
 
 <!-- p. 531 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer ANALYSE DES COÛTS Programme n° 217 531 -->
 
 ###### OBSERVATIONS
 
@@ -16298,7 +15787,6 @@ Au regard des fortes modifications de la cartographie des programmes, le choix d
 - la répartition des crédits des loyers dont le poids relatif par agent est plus élevé en administration centrale que dans les services déconcentrés.
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 ANALYSE DES COÛTS PLF 2010 -->
 
 L’analyse des coûts s’appuie sur l’identification des ETP des programmes des actions dites « miroir » du programme de soutien dont le montant est calculé en prévision sur la base du plafond autorisé d’emplois par service, valorisé par le coût moyen par agent selon les macro-grades. Sont exclus les ouvriers des parcs et ateliers rémunérés sur prestations au moyen des crédits routiers. Les coûts des fonctions support du programme de soutien, au delà des actions miroirs, sont répartis ainsi :
 
@@ -16327,7 +15815,6 @@ Les sept premières actions sont entièrement déversées. Elles sont structuré
 Les déversements du programme de soutien sont faits en direction des programmes de politique publique. Chacun d’entre eux décide des critères de répartition entre actions selon ses particularités.
 
 <!-- p. 533 -->
-<!-- entete-page: PLF 2010 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer ANALYSE DES COÛTS Programme n° 217 533 -->
 
 ###### 4. Certaines actions du programme de soutien sont exclues de ces déversements :
 

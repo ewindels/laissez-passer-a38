@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -130,7 +129,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLF 2021 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -181,7 +179,6 @@ Trois axes majeurs pour la politique de sécurité routière du quinquennat ont 
 - l’anticipation pour mettre les nouvelles technologies au service de la sécurité routière.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 Contrôle de la circulation et du stationnement routiers PRÉSENTATION DU COMPTE Mission 9 -->
 
 Ces trois axes sont dictés à travers 18 mesures dont la baisse de la vitesse maximale sur les routes à double sens sans séparateur central, une plus grande sévérité pour les conduites addictives et l’usage des téléphones mobiles en conduisant, et une protection accrue des piétons.
 
@@ -208,14 +205,12 @@ Le déploiement du dispositif PVe s’effectue également auprès des collectivi
 Dans le cadre de la loi n°2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle, l’ANTAI a également pour mission de traiter les contraventions pour non désignation des conducteurs par les personnes morales ainsi que les nouvelles infractions issues de la forfaitisation de trois délits routiers (conduite sans assurance, conduite sans permis ou sans permis correspondant à la catégorie du véhicule). Par ailleurs, à partir des résultats obtenus dans le cadre de l’expérimentation relative à la forfaitisation de l’usage de stupéfiants, l’Agence poursuivra la forfaitisation de nouveaux délits en fonction des priorités arrêtées par le ministère de l’Intérieur en coordination avec celui de la Justice.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLF 2021 -->
 
 Enfin, dans le cadre fixé par la loi n°1428 d’orientation des mobilités du 24 décembre 2019, l’ANTAI sera amenée à traiter les nouvelles infractions issues des nouveaux dispositifs de contrôle automatisé, destinés à garantir le respect des mesures de régulation de la circulation routière et pour partie le respect des normes anti-pollution (zones à faibles émissions, voies réservées, péage à flux libre (free-flow).
 
 Enfin, le programme 754 contribue à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières et le programme 755 contribue au désendettement de l’État.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Contrôle de la circulation et du stationnement routiers Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -240,7 +235,6 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 (+ : excédent ; - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Contrôle de la circulation et du stationnement routiers Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2021 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -256,7 +250,6 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Contrôle de la circulation et du stationnement routiers Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -297,7 +290,6 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Contrôle de la circulation et du stationnement routiers Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -319,7 +311,6 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Contrôle de la circulation et du stationnement routiers Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -356,7 +347,6 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 ### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Structures et dispositifs de sécurité routière Programme n° 751 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -391,7 +381,6 @@ La hausse de la mortalité constatée en 2014 et 2015 a conduit le Premier minis
 Dans ce cadre rénové, le parc de radars automatiques sera porté à 4 700 équipements fin 2021. Fin 2020, 74 itinéraires de contrôle par panneaux leurres ont été réalisés. A la suite des mesures, jugées prioritaires, de remplacement des radars détruits, l’objectif initial de développement des itinéraires, fixé à 500, a dû être revu à la baisse au motif que les titulaires des marchés de maintenances et de déploiement des radars étaient déjà fortement mobilisés. Néanmoins, au 1er juillet 2020, 114 itinéraires sont d’ores et déjà en service sur l’ensemble du territoire et comptabilisent 497 emplacements et 1 110 panneaux de signalisation de contrôles aléatoires.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 Structures et dispositifs de sécurité routière PRÉSENTATION STRATÉGIQUE Programme n° 751 19 -->
 
 Le parc de radars autonomes sera porté à 250 équipements fin 2021.
 
@@ -424,7 +413,6 @@ La trajectoire stratégique poursuivie à moyen terme dans le cadre des nouveaux
 Une directive permet la poursuite transfrontalière des conducteurs ressortissants de l’Union européenne en infraction sur le territoire français. Dans ce cadre, une procédure d’échange d’informations automatisé est opérationnelle avec 18 pays de l’Union européenne (Belgique, Pays-Bas, Luxembourg, Allemagne, Espagne, Italie, Pologne, Roumanie,
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Structures et dispositifs de sécurité routière Programme n° 751 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Autriche, Hongrie, Slovaquie, République tchèque, Portugal, Estonie, Lettonie, Lituanie, Irlande et Suède) et le Royaume-Uni. Ces échanges permettent d’identifier les auteurs d’infractions routières commises au volant de véhicules immatriculés dans les pays connectés et d’assurer ainsi l’égalité de traitement entre les contrevenants français et étrangers. Ce dispositif a vocation à être étendu à l’ensemble des pays de l’Union. Au deuxième semestre 2020, un raccordement avec le Danemark est planifié. La France a par ailleurs un accord bilatéral avec la Suisse depuis 2009.
 
@@ -445,7 +433,6 @@ Outre ces mesures, les crédits du programme permettront de poursuivre la modern
 Enfin, et dans l’attente de l’achèvement de la refonte des SI ERPC, ils permettront également de financer les dépenses de maintenance courante et évolutive du système national du permis de conduire (SNPC) ainsi que les dépenses relatives à l’hébergement et à l’exploitation des plateformes de production du permis de conduire sécurisé (serveurs et logiciels).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Structures et dispositifs de sécurité routière PRÉSENTATION STRATÉGIQUE Programme n° 751 21 -->
 
 Le programme 751 se décline ainsi en quatre actions :
 
@@ -472,7 +459,6 @@ Le programme 751 se décline ainsi en quatre actions :
 ### INDICATEUR 2.1 Nombre total de lettres de restitution et de retrait de points
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Structures et dispositifs de sécurité routière Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -501,7 +487,6 @@ Les prévisions et la cible tiennent compte de l’effet sur les comportements d
 L’évolution de l’indicateur depuis 2009 est la suivante :
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Structures et dispositifs de sécurité routière Programme n° 751 23 -->
 
 Les observations des vitesses pratiquées en 2019 indiquent une légère baisse de la vitesse moyenne des véhicules de tourisme sur l’ensemble des réseaux hors agglomération. En agglomération, la tendance est à la stagnation voire à la hausse, 1 km/h de plus pour les véhicules de tourisme en traversée de petites agglomérations et pour les véhicules utilitaires dans les grandes agglomérations.
 
@@ -547,7 +532,6 @@ En 2019, l’activité du centre national de traitement (CNT) en matière de con
 Le ratio ACO/DIF vitesse pour les immatriculations françaises s’est établi à 65,1 % en 2019, soit une baisse de 1,4 point par rapport à 2018 (66,5 %).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Structures et dispositifs de sécurité routière Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Ce recul s’explique par la progression des photos noires liée aux dégradations sur les radars en début d’année 2019. En effet, les DIF comprenant une photo noire font partie du nombre total de DIF utilisé pour le ratio alors qu’ils ne peuvent pas donner lieu à un ACO puisque les photos sont inexploitables. Cette baisse du ratio est liée à un facteur exogène au fonctionnement de la chaîne de traitement.
 
@@ -622,7 +606,6 @@ Date de mise en place des échanges de données :
 - Royaume-Uni : 31 janvier 2019 (reprise des stocks depuis le 31 août 2018)
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Structures et dispositifs de sécurité routière Programme n° 751 25 -->
 
 - Irlande : 24 juin 2019 (reprise des stocks depuis le 24 décembre 2018)
 
@@ -676,7 +659,6 @@ Mode de calcul : les lettres d’information sont éditées et adressées aux ti
 Les valeurs « lettres 46 » portent à la fois sur les lettres 46 et 46D :
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Structures et dispositifs de sécurité routière Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 - les lettres de restitution portent la référence « lettre 46 » et signalent aux conducteurs la reconstitution du capital maximum de 12 points de leur permis de conduire à l’issue d’un délai de 2 ou 3 ans sans infraction et au vu de la nature des infractions déjà enregistrées dans leur dossier ;
 
@@ -693,7 +675,6 @@ Pour l’année 2020, les mesures de confinement mises en place dans le cadre de
 En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est conditionné à l’absence d’infractions constatées pendant un délai déterminé et intervient donc de manière décalée. Ainsi, l’impact des mesures du confinement devrait produire ses effets pour l’année 2021.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Structures et dispositifs de sécurité routière Programme n° 751 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -724,7 +705,6 @@ En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Structures et dispositifs de sécurité routière Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -753,7 +733,6 @@ En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Structures et dispositifs de sécurité routière Programme n° 751 29 -->
 
 <!-- tableau id=p029-t226 pages=29 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -773,7 +752,6 @@ En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -792,7 +770,6 @@ En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 31 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -830,7 +807,6 @@ Totaux 335 398 208 89 250 000 61 000 000 24 391 622
 Les restes à payer concernent principalement les dépenses de maintenance, de déploiement et de pilotage des dispositifs.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -880,7 +856,6 @@ La dotation demandée pour 2021 doit permettre de financer les dépenses liées�
 - à leur maintien en condition opérationnelle : opérations de maintenance préventive et curative et traitement du vandalisme ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 33 -->
 
 - au pilotage des dispositifs de contrôle : suivi du bon déroulement des déploiements et de la maintenance des dispositifs de contrôle.
 
@@ -939,7 +914,6 @@ La cible est d'en déployer 500 en 2021.
 Le parc de radars autonomes sera porté à 250 équipements fin 2021.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le déploiement de l’externalisation de la conduite des voitures radars, lancée dans 4 régions entre le printemps  2018 et 2020, se poursuivra dans 4 autres régions début 2021 (Hauts de France, Grand Est, Nouvelle Aquitaine et Bourgogne Franche Comté). Il sera alors possible de multiplier le temps de contrôle réalisé avec cet équipement, en particulier sur les itinéraires de contrôle par panneau leurre. La mesure sera généralisée en 2021 à la quasi totalité des régions métropolitaines.
 
@@ -984,7 +958,6 @@ Le pilotage du déploiement et du maintien en condition opérationnelle se décl
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 35 -->
 
 ### ACTION 27,4 %
 
@@ -1030,7 +1003,6 @@ La subvention pour charges de service public de 77 M€ permettra à l’ANTAI 
 La dotation en fonds propres de 15 M€ permettra à l’ANTAI d’assurer la maintenance évolutive de ses applications informatiques afin d’y intégrer de nouvelles fonctions ou d’en améliorer le fonctionnement.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 5,4 %
 
@@ -1082,7 +1054,6 @@ Cet appel à projets rencontre un vif succès auprès des équipes d’études e
 Parmi les projets soutenus, on compte celles qui se fondent sur les données issues du Registre du Rhône, essentielles au recueil de données complémentaires en santé publique, nécessaires au croisement avec d’autres bases en épidémiologie. Le recueil et le suivi des blessés graves sont notamment des données indispensables au plan national et européen.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 37 -->
 
 Ce budget permet également l’acquisition de données grâce à l’observation par sondage des paramètres de la circulation routière et du comportement des conducteurs en France (vitesses moyennes pratiquées, port de la ceinture de sécurité, port du casque par les usagers des deux-roues motorisés (2RM), utilisation du téléphone au volant, taux d’occupation des véhicules). L’accès aux données de déplacements (vitesses maximales autorisées (VMA), vitesses) a été renforcé par un marché d’acquisition de données auprès de fournisseurs tiers. Leur exploitation contribue à une meilleure mesure de l’exposition aux risques et alimente des études statistiques et des analyses au regard des caractéristiques des déplacements, afin d’expertiser l’adéquation des VMA aux contraintes du réseau routier et aux comportements des usagers de la route. Les informations collectées permettent de mesurer une partie des indicateurs du programme et d’alimenter le nouveau système d’information de l’ONISR ainsi que les analyses de l’observatoire des vitesses et des comportements des usagers.
 
@@ -1117,7 +1088,6 @@ Depuis la LFI 2013, le programme 751 participe aux frais de fonctionnement que
 - les frais d’huissiers (1,32 M€ en AE et en CP).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 11,5 %
 
@@ -1165,7 +1135,6 @@ Ces courriers sont édités à partir des données traitées par l’application
 Le montant des dépenses destinées à l’éditique (matérielle ou numérique) et à l’affranchissement des lettres de retrait et de restitution de points est évalué à 18,9 M€ pour 2021.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 39 -->
 
 Les besoins pour 2021 se fondent sur la nécessité d’éditer et d’expédier par voies postale ou dématérialisée   24,5 millions de lettres, en prenant en compte la remise en service de l’intégralité du parc de radars et l’installation de nouveaux types de radar sur le nombre d’infractions constatées (soit 13 millions de lettres de retrait de points et 11,5 millions de lettres de restitution de points). Ces prévisions intègrent la communication par voie dématérialisée des lettres à hauteur de 10 %.
 
@@ -1188,7 +1157,6 @@ Le fonctionnement et la modernisation de l’écosystème de l’éducation rout
 - Dépenses de mise en œuvre du projet d’évolution : 9,3 M€ en AE et en CP. Ces dépenses portent sur la modernisation du SI du permis de conduire.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1218,7 +1186,6 @@ Le fonctionnement et la modernisation de l’écosystème de l’éducation rout
 ### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1245,7 +1212,6 @@ En 2017, l’ANTAI a participé à la modernisation des équipements des forces 
 Au 1er janvier 2018, la décentralisation et la dépénalisation du stationnement payant sont entrées en vigueur en application de l’article 63 de la loi de modernisation de l’action publique et d’affirmation des métropoles (MAPTAM). Cette réforme donne aux collectivités la pleine compétence en matière de réglementation du stationnement et implique la suppression du procès-verbal (PV) à 17 euros en cas de non-respect des règles de paiement du stationnement. Le stationnement payant sur voirie devient une question domaniale et l’usager qui ne règle pas son stationnement doit désormais s’acquitter d’une redevance d’utilisation du domaine public appelée « forfait de post-stationnement » ou FPS. Dans le cadre de cette réforme, l’ANTAI a développé un nouveau système d’information et mis en place un conventionnement avec les collectivités qui se sont engagées dans la décentralisation du stationnement payant. A fin juin 2020, 580 collectivités avaient passé convention avec l’ANTAI. Près de 96 % des collectivités ont choisi de recourir à la prestation de l’ANTAI pour l’édition et l’envoi des avis de paiement de FPS. En 2019, l’ANTAI a ainsi émis 8,1 millions d’avis de paiement de FPS.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 Contrôle et modernisation de la politique de la circulation et du PRÉSENTATION STRATÉGIQUE stationnement routiers Programme n° 753 43 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1254,7 +1220,6 @@ Au 1er janvier 2018, la décentralisation et la dépénalisation du stationnemen
 ### INDICATEUR 1.1 Taux de transformation des infractions relevées par les dispositifs de verbalisation électronique de l’Etat en avis de contravention
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1299,7 +1264,6 @@ La prévision 2020 a été actualisée au regard de la crise sanitaire. Il est p
 Une cible de 100 % ne peut être poursuivie dans la mesure où le taux demeure tributaire de la saisie initiale des données effectuées lors de la verbalisation ainsi que des retours d’informations des fichiers d’immatriculation interrogés.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 Contrôle et modernisation de la politique de la circulation et du PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES stationnement routiers Programme n° 753 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1324,7 +1288,6 @@ Une cible de 100 % ne peut être poursuivie dans la mesure où le taux demeure 
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1359,7 +1322,6 @@ Une cible de 100 % ne peut être poursuivie dans la mesure où le taux demeure 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 Contrôle et modernisation de la politique de la circulation et du JUSTIFICATION AU PREMIER EURO stationnement routiers Programme n° 753 47 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1375,7 +1337,6 @@ Une cible de 100 % ne peut être poursuivie dans la mesure où le taux demeure 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1402,7 +1363,6 @@ Une cible de 100 % ne peut être poursuivie dans la mesure où le taux demeure 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 Contrôle et modernisation de la politique de la circulation et du JUSTIFICATION AU PREMIER EURO stationnement routiers Programme n° 753 49 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1450,7 +1410,6 @@ La dotation en fonds propres de 1 M€ permettra de financer les évolutions lo
 En 2021, l’ANTAI bénéficiera au total d’un financement de l’État de 118,2  M€, en tenant compte de la dotation versée par le programme 751 « Structures et dispositifs de sécurité routière » (92  M€) et de celle au titre du programme 753 (26,2 M€).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1485,7 +1444,6 @@ En 2021, le programme 753 prévoit d’allouer à l’ANTAI une dotation global
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 Contrôle et modernisation de la politique de la circulation et du JUSTIFICATION AU PREMIER EURO stationnement routiers Programme n° 753 51 -->
 
 <!-- tableau id=p051-t140 pages=51 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -1516,7 +1474,6 @@ Le PLF 2021 maintient le plafond d’emplois de l’ANTAI à 47 ETPT.
 S’agissant des emplois hors plafond financés sur recettes propres, il est prévu de les porter de 8 à 10 ETPT afin de tenir compte du renouvellement et de l’extension du périmètre des conventions avec les transporteurs (SNCF et TRANSDEV) et de celles avec les collectivités pour le FPS.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLF 2021 -->
 
 ## OPÉRATEURS
 
@@ -1557,7 +1514,6 @@ L'achèvement du déploiement des outils de verbalisation électronique auprès 
 - la totalité des 42 villes de plus de 100 000 habitants (dont Paris) ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 53 -->
 
 - la totalité des 88 villes de 50 000 à 100 000 habitants ;
 
@@ -1592,7 +1548,6 @@ En application de la circulaire du Premier ministre du 23 juin 2015 relative au 
 Conformément aux règles applicables aux opérateurs de l’État en matière de gouvernance, l’ANTAI poursuit plusieurs objectifs stratégiques décrits dans le nouveau contrat d’objectifs et de performance (COP) 2020-2023 adopté par son conseil d’administration le 18 juin 2020.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLF 2021 -->
 
 Le nouveau schéma pluriannuel de stratégie immobilière (SPSI) de l’Agence a été voté par le conseil d’administration du 13 mars 2020. Les grandes orientations de ce nouveau SPSI portent sur le maintien des services de direction et de pilotage à Paris intra-muros, la refonte des conditions d’occupation du CNT et le renforcement de la politique environnementale.
 
@@ -1628,7 +1583,6 @@ Parallèlement, l’innovation sera au cœur de l’enrichissement de l’offre 
 Le PLF 2021 prévoit le maintien des subventions des programmes 751 (92 M€) et 753 (26,2 M€).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 55 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -1672,7 +1626,6 @@ S’agissant des emplois hors plafond financés sur recettes propres, il est pr�
 ### MINISTRE CONCERNÉE : JACQUELINE GOURAULT, MINISTRE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1697,7 +1650,6 @@ Le comité des finances locales répartit le produit des amendes entre les colle
 La mise en place d’une politique efficiente en matière de sécurité routière est ainsi obtenue grâce aux projets innovants liés aux infrastructures routières et aux modes de transport financés par un grand nombre de collectivités territoriales. Les communes, EPCI et départements sont libres de choisir les opérations d’amélioration des transports en commun et de la circulation routière finançables par le produit des amendes de police en fonction des besoins prioritaires qu’ils identifient au plan local.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 l'amélioration des transports en commun de la sécurité et de la circulation PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution à l'équipement des collectivités territoriales pour Programme n° 754 routières 59 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1722,7 +1674,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1755,7 +1706,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 l'amélioration des transports en commun de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour JUSTIFICATION AU PREMIER EURO Programme n° 754 routières 61 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1771,7 +1721,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1798,7 +1747,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 l'amélioration des transports en commun de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour JUSTIFICATION AU PREMIER EURO Programme n° 754 routières 63 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1844,7 +1792,6 @@ Le montant de ces dépenses correspond au niveau estimé des recettes encaissée
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Désendettement de l'État Programme n° 755 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1861,7 +1808,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 Ce versement intègre également une fraction du produit des amendes forfaitaires perçues par la voie de systèmes automatiques de contrôle et de sanction qui compense la perte de recettes pour l’État à la suite de la mise en œuvre de la décentralisation du stationnement payant en application de la loi du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État Programme n° 755 67 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1886,7 +1832,6 @@ Ce versement intègre également une fraction du produit des amendes forfaitaire
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Désendettement de l'État Programme n° 755 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1919,7 +1864,6 @@ Ce versement intègre également une fraction du produit des amendes forfaitaire
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Désendettement de l'État Programme n° 755 69 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1935,7 +1879,6 @@ Ce versement intègre également une fraction du produit des amendes forfaitaire
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Désendettement de l'État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1967,7 +1910,6 @@ Ce versement intègre également une fraction du produit des amendes forfaitaire
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Désendettement de l'État Programme n° 755 71 -->
 
 ### JUSTIFICATION PAR ACTION
 

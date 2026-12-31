@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -143,7 +142,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Recherche et enseignement supérieur
 
@@ -157,7 +155,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Recherche et enseignement supérieur Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -190,7 +187,6 @@ Les priorités qui orientent l’action gouvernementale sont :
 - la conduite d’une politique spatiale nationale ambitieuse dans un cadre partenarial européen.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 9 -->
 
 ### La réussite des étudiants au cœur des priorités du gouvernement
 
@@ -209,7 +205,6 @@ Au-delà du premier cycle, le développement de l’offre du deuxième cycle et 
 Pour lutter contre la précarité étudiante, le ministère a poursuivi deux objectifs complémentaires : réduire le coût de la rentrée universitaire et améliorer leurs conditions de vie. Les droits d’inscription dans les trois cycles de l’enseignement supérieur ont été gelés. Parmi les mesures d’action sociale du Plan Etudiants, la cotisation de 217 euros au titre de l’affiliation à la sécurité sociale étudiante a été supprimée à la rentrée 2018. La rentrée 2019 a marqué la disparition définitive du régime étudiant de sécurité sociale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Recherche et enseignement supérieur Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 Le gouvernement a également fait inscrire dans la loi « orientation et réussite des étudiants » l’instauration de la « contribution de vie étudiante et de campus ». Cette contribution d’un montant de 91 euros dont sont exonérés les étudiants boursiers a permis de financer pour la rentrée 2019 un meilleur accueil des étudiants, avec des activités de découverte des campus et de l'environnement universitaire ; un accompagnement social et sanitaire renforcé permettant d'accéder plus facilement aux services médicaux et sociaux ; des événements culturels plus nombreux ; des activités sportives plus diversifiées ; et davantage de projets portés par des étudiants.
 
@@ -226,7 +221,6 @@ Ce nouvel écosystème pour l’enseignement supérieur repose sur l’émergenc
 Cette autonomie sera enfin accompagnée par le ministère, que ce soit via les recteurs de région académique, avec la mise en œuvre du dispositif ministériel « de suivi, d’alerte et d’accompagnement » ou par la direction générale de l’enseignement supérieur et de l’insertion professionnelle qui développe une véritable «  offre de services » à destination des établissements (compétences, outils, savoir-faire, etc. directement mobilisables par les équipes de direction). Le ministère a été  également conduit à revoir son organisation au niveau déconcentré afin d’améliorer son efficacité et la relation avec les établissements.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 11 -->
 
 ### L’innovation : une priorité gouvernementale pour la recherche et l’enseignement supérieur
 
@@ -255,7 +249,6 @@ De manière subséquente, le ministère s’attache ainsi :
 Enfin, cette forte ambition politique de relance de l’économie par l’innovation a été déclinée dans les orientations de politique étrangère à l’Europe et l’international. Le travail conjoint avec les autres État-membres et la Commission, a permis la définition des grandes orientations du 9ème programme cadre européen de recherche et d’innovation (PCRI) (Horizon Europe) qui succédera, pour la période 2021-2027, à Horizon 2020 notamment par la création d’un 3 ème pilier sur l’innovation ouverte, avec le projet d’un Conseil Européen de l’innovation et par l’augmentation du budget du programme-cadre européen de recherche et d’innovation à près de 100 Md€.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Recherche et enseignement supérieur Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ### L’enseignement supérieur et la recherche français ouverts sur l’Europe et l’international
 
@@ -276,7 +269,6 @@ En parallèle, des moyens sont mobilisés pour accompagner le déploiement hors 
 Les stratégies françaises en matière de recherche sont également articulées avec celles définies à l’échelon européen, en particulier dans le cadre de la préparation du 9ème programme-cadre « Horizon Europe ». Depuis 2018, un Plan d’action national d’Amélioration de la Participation Française aux dispositifs Européens de financement de la recherche et de l’innovation (PAPFE) vise ainsi à renforcer les coopérations et participations des acteurs français aux programmes européens, notamment en tant que coordinateur de projet. Ce PAPFE favorise de la sorte l’ancrage de la France dans l’Espace européen de la recherche.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 13 -->
 
 ### En matière de recherche, l’action des services ministériels et des différents opérateurs de l’État permet de construire l’avenir:
 
@@ -319,7 +311,6 @@ La politique de recherche s’appuie également sur des documents stratégiques.
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Recherche et enseignement supérieur Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 <!-- tableau id=p014-t190 pages=14 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -372,7 +363,6 @@ Mode de calcul :
 L’indicateur 1.1 «Pourcentage d’une classe d’âge obtenant un diplôme de l’enseignement supérieur en formation initiale» est un indicateur «synthétique» dont la valeur est la probabilité d'accès totale (exprimée en %) qu'aurait une personne successivement âgée de 17 à 33 ans d’accéder à un diplôme de l'enseignement supérieur. Cette probabilité totale est obtenue en sommant les 17 probabilités d’accès au diplôme à chaque âge entre 17 à 33 ans. Chaque probabilité par âge est estimée à partir des données les plus récentes disponibles en rapportant le nombre de diplômés observés à la population totale de cet âge.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 15 -->
 
 Les diplômes retenus sont les premiers diplômes de l'université (DUT, DEUST, licence), les BTS et les diplômes suivants  : diplômes des formations paramédicales et sociales, des écoles supérieures d’enseignement artistique et culturel, écoles d’ingénieurs, diplômes des établissements couverts par l’enquête 26 sur les écoles d’enseignement supérieur non rattachées aux universités (commerce, administratives, de journalisme, juridiques, vétérinaires…), ces derniers diplômes au prorata des entrants issus des CPGE ou titulaires du baccalauréat seul, pour ne pas compter deux fois   dans les diplômés les étudiants entrant sur titre.
 
@@ -429,7 +419,6 @@ Sources de données
 - Source diplômés de master : enquête sur l’insertion professionnelle des diplômés 2015 de l’université (universités de France métropolitaine et des DOM) – MESRI – Sous-direction des systèmes d'information et des études statistiques (SD-SIES).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Recherche et enseignement supérieur Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 - Source docteurs : l’enquête IPDOC 2017 du SIES/MESRI interroge tous les docteurs diplômés d’une école doctorale française en 2014 (établissements d’enseignement supérieur de France métropolitaine + DOM + TOM).
 
@@ -458,7 +447,6 @@ Les contrats d’objectifs et de performance (COP) des opérateurs de recherche 
 L’indicateur proposé permet d’observer la place de la recherche française et son évolution dans les productions scientifiques européenne et mondiale, à partir du suivi de la production scientifique des opérateurs de la MIRES, tous domaines scientifiques confondus.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 17 -->
 
 ### Indicateur : Production scientifique des opérateurs de la mission
 
@@ -490,7 +478,6 @@ L’espace européen est un espace de référence pour la recherche française, 
 Les cibles proposées prennent en compte ce contexte âprement concurrentiel marqué par l’irruption des pays émergents. Il est demandé aux opérateurs d’inciter les équipes de recherche à publier leurs résultats au meilleur niveau international et, si possible, dans le cadre de l’espace européen.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Recherche et enseignement supérieur Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ### Indicateur : Performances bibliométriques des périmètres scientifiques portant les défis de la stratégie nationale de recherche (SNR)
 
@@ -531,7 +518,6 @@ L’observation de l’évolution de la position de la France par défi n’est 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 19 -->
 
 <!-- tableau id=p019-t114 pages=19 -->
 | Part européenne (UE 28) | Unité | 2002 Réalisation | 2007 réalisation | 2012 réalisation | 2016 réalisation | 2017 réalisation provisoire | 2018 Prévision Réactualisée | 2019 Prévision | 2020 Prévision |
@@ -557,7 +543,6 @@ L’observation de l’évolution de la position de la France par défi n’est 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Recherche et enseignement supérieur Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 <!-- tableau id=p020-t114 pages=20 -->
 | Part dans l’espace France-Allemagne-Royaume-Uni intégrantes et adaptatives | Unité | 2002 réalisation | 2007 Réalisation | 2012 réalisation | 2016 réalisation | 2017 réalisation provisoire | 2018 Prévision Réactualisée (valeur provisoire) | 2019 Prévision | 2020 Prévision |
@@ -589,7 +574,6 @@ L'espace mondial est l'espace naturel de déploiement des communautés scientifi
 Cet espace de référence constitue une priorité pour le développement de la recherche française dans les prochaines années, qu’il s’agisse de recherche d’excellence, de recherche en réponse aux grands défis de société ou de soutien à l’innovation. En 2017, la France représente selon les domaines entre 7,3 et 13,1 % de la production scientifique de l'Union européenne. Dans cet espace géographique qui comprend des pays en rattrapage scientifique rapide
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 21 -->
 
 (Espagne, Portugal, Pologne, etc.), la part de la France a légèrement diminué au cours des dix dernières années, avec cependant un ralentissement du rythme de cette diminution ces dernières années.
 
@@ -639,7 +623,6 @@ Mode de calcul
 Taux de participation : participations d’équipes françaises dans les projets sélectionnés et financés par le PCRD. Le taux de participation est calculé en divisant le nombre d’équipes affiliées aux opérateurs qui participent aux projets sélectionnés par le nombre total d’équipes de tous pays participant à ces projets. Le décompte est fait sur les projets sélectionnés des appels à propositions clos lors de l’année considérée. L’année 2017 est incomplète (données disponibles sur les projets correspondant à 80% du budget alloué). Cet indicateur agrégé porte sur les opérateurs de la mission.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Recherche et enseignement supérieur Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 Taux de coordination : nombre de projets sélectionnés et financés par le PCRD coordonnés par une équipe française affiliée à l’un des opérateurs du programme. Le taux de coordination est calculé en divisant le nombre de projets retenus coordonnés par une équipe affiliée aux opérateurs du programme par le nombre total de projets retenus. Le décompte est fait sur les projets sélectionnés des appels à propositions clos lors de l’année considérée.
 
@@ -662,7 +645,6 @@ La stratégie Europe 2020 a succédé à la stratégie de Lisbonne dont l’obje
 Les instruments d’une politique incitative à la R&D et à l’innovation, qu’ils soient directs comme le crédit d’impôt recherche (CIR) ou indirects, à l'exemple des mesures de renforcement des liens entre recherche et industrie, contribuent à renforcer la productivité, la capacité d’innover et à accroître la compétitivité des entreprises. Les programmes d’investissements d’avenir, qui ont retenu la R&D comme axe stratégique, viennent conforter les actions mises en œuvre au travers des moyens budgétaires de la mission. Ce sera aussi un enjeu central de la future loi de programmation pluriannuelle pour la recherche (LPPR)
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 23 -->
 
 L’indicateur proposé pour une mesure de l’impact des politiques de soutien à la R&D des entreprises françaises renseigne sur la part du secteur privé dans l’effort total de recherche et dans la dépense intérieure de R&D.
 
@@ -706,7 +688,6 @@ La prise en compte de l’évolution moyenne de la dépense intérieure de R&D (
 La cible de 66,5 % de la DIRDE sur la DIRD reste atteignable à l’horizon 2022, compte tenu des évolutions constatées jusqu’à présent.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Recherche et enseignement supérieur Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -777,10 +758,8 @@ La cible de 66,5 % de la DIRDE sur la DIRD reste atteignable à l’horizon 2022
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Recherche et enseignement supérieur Mission 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Recherche et enseignement supérieur Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- tableau id=p026-t114 pages=26-27 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -847,10 +826,8 @@ La cible de 66,5 % de la DIRDE sur la DIRD reste atteignable à l’horizon 2022
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Recherche et enseignement supérieur Mission 27 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recherche et enseignement supérieur Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -910,7 +887,6 @@ La cible de 66,5 % de la DIRDE sur la DIRD reste atteignable à l’horizon 2022
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Recherche et enseignement supérieur Mission 29 -->
 
 <!-- tableau id=p029-t441 pages=29-30 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -968,10 +944,8 @@ La cible de 66,5 % de la DIRDE sur la DIRD reste atteignable à l’horizon 2022
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recherche et enseignement supérieur Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Recherche et enseignement supérieur Mission 31 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -991,7 +965,6 @@ La cible de 66,5 % de la DIRDE sur la DIRD reste atteignable à l’horizon 2022
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 150 -->
 
 # Formations supérieures et recherche universitaire
 
@@ -1010,7 +983,6 @@ La cible de 66,5 % de la DIRDE sur la DIRD reste atteignable à l’horizon 2022
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1039,7 +1011,6 @@ Le Plan Étudiant, mis en place en octobre 2017, et la loi du 8 mars 2018 relati
 Pierre angulaire du « Plan Étudiant », la plateforme d’affectation dans les formations du premier cycle de l’enseignement supérieur, Parcoursup, a ouvert le 20 décembre 2018 afin de permettre aux   candidats de  s’informer via Parcoursup sur les contenus des formations qui les intéressent, les attendus, les débouchés professionnels puis, au cours du printemps et de l’été 2019, pour émettre leurs vœux d’orientation et accepter ou non les propositions d’intégration des formations d’enseignement supérieur. Parcoursup a évolué en 2019 par rapport à 2018 pour répondre aux recommandations des usagers sollicités par le ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation au cours de l’année 2018. Il est désormais plus simple d’utilisation pour les candidats et la présentation de certaines formations a été simplifiée grâce à la mise en place d’ateliers d’écoute usagers tout au long de la procédure d’admission.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire PRÉSENTATION STRATÉGIQUE Programme n° 150 35 -->
 
 En 2019, les lycéens en situation de handicap ont pu contacter un référent handicap au sein des formations d’enseignement supérieur, afin d’obtenir des compléments d’information avant la formulation de leurs vœux d’orientation. Ils ont pu également, s’ils le souhaitaient, remplir une fiche de liaison pour faire part de leurs besoins spécifiques. Cette fiche s’inscrit dans le cadre d’un dialogue avec les associations représentatives des personnes en situation de handicap.
 
@@ -1062,7 +1033,6 @@ Le projet de « Portail national DECODES : DEvelopper vos COmpétences Dans l'E
 Par ailleurs, plusieurs chantiers sont menés en parallèle, avec les établissements d’enseignement supérieur et notamment la trentaine d’établissements issus des appels à manifestation lancés sur la base du rapport Germinet, afin d'accompagner les établissements dans les changements d'organisation, d'offre de formation et d'offre de service : élaboration d’un référentiel de coûts complets, publication au RNCP de fiches "nationales", développement de procédures dématérialisées pour la VAE, étude des différents statuts d'organisation envisageables pour accompagner le développement de la formation tout au long de la vie, rédaction de différents guides...
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### NUMERIQUE ET PEDAGOGIE
 
@@ -1085,7 +1055,6 @@ Les objectifs stratégiques ne peuvent par conséquent être atteints que par l�
 La responsabilisation accrue des opérateurs conditionne la bonne mise en œuvre de la stratégie définie au niveau du programme. Elle s’appuie, pour les opérateurs publics, sur la globalisation de leur subvention pour charges de service public, de façon à ce qu’au plus près des réalités du terrain, les établissements disposent librement des moyens alloués pour déployer leur stratégie : ainsi peuvent-ils optimiser leurs performances et contribuer de ce fait à l’amélioration de la performance nationale. Le passage aux responsabilités et compétences élargies (RCE), ouvert par le législateur en 2007, amplifie considérablement l’effet attendu de cette globalisation, en l’étendant à la masse salariale des personnels titulaires de l’établissement. Ce transfert s’est assorti de la mise en place d’un dispositif de suivi et d’accompagnement par le ministère. Le régime des RCE est devenu le droit commun de toutes les universités. Ce régime concerne également d’autres types d’établissements, des écoles d’ingénieurs, des grands établissements et des établissements publics administratifs. 107 établissements bénéficient désormais de ce régime. Tous disposent d’un budget incluant la masse salariale financée par l’État et une complète maîtrise des moyens pour conduire une politique d’établissement qui s’articule avec la stratégie nationale, dans le cadre du contrat pluriannuel de site passé avec l’État.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire PRÉSENTATION STRATÉGIQUE Programme n° 150 37 -->
 
 ### UNE ACCREDITATION DES ETABLISSEMENTS EN VUE DE LA DELIVRANCE DE DIPLOMES NATIONAUX
 
@@ -1106,7 +1075,6 @@ Les opérateurs bénéficient d’un suivi par les conseillers de sites et d’�
 Plus largement, la DGESIP a identifié et formalisé une « offre de services » à destination des établissements, offre qui réunit des compétences, savoir-faire, expertises, ainsi que des ressources de la direction générale et, de certains de ses partenaires, qui peuvent être directement mobilisés par les équipes de direction des établissements.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### III) PAYSAGE INSTITUTIONNEL
 
@@ -1139,7 +1107,6 @@ La création d’établissements expérimentaux sur le fondement de l’ordonnan
 L’instrument privilégié de la relation entre l’Etat et ces regroupements est le contrat quinquennal de site. Ce contrat favorise le dialogue avec les organismes de recherche mais également avec les régions selon des modalités opérationnelles qui restent encore à préciser. Cette étape décisive de structuration de l’enseignement supérieur est renforcée par la dynamique engagée autour des Initiatives d’Excellence (IDEX) et Initiatives Science–Innovation– Territoires–Économie (I-SITE) du programme d’investissements d’avenir (PIA), dont l’objectif est de favoriser la constitution de pôles d’enseignement supérieur et de recherche d’excellence et de renforcer la qualité des partenariats avec le monde économique ; elle s’inscrit en cohérence avec les objectifs des contrats quinquennaux de site qui s’attachent à renforcer la cohérence entre les engagements des regroupements et ceux pris dans le cadre du PIA.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire PRÉSENTATION STRATÉGIQUE Programme n° 150 39 -->
 
 La vague D (2019-2023) ouvre une nouvelle phase de dialogue avec l’Etat, au cours de laquelle les évolutions majeures souhaitées par la ministre ont été introduites afin de donner une impulsion nouvelle à la politique contractuelle. Les contrats de la vague D intègrent des indicateurs spécifiques propres à chaque établissement ou site liés aux axes stratégiques et aux objectifs développés dans le contrat. Par ailleurs, deux ou trois indicateurs d’un site seront communs au contrat d’objectifs et de performance des organismes de recherche présents sur le site. La définition d’une trajectoire stratégique pluriannuelle pour chacun des établissements et leurs regroupements a vocation désormais à être conjuguée, à titre expérimental dès 2019 puis de façon généralisée en 2020 pour quelques quatre-vingts établissements, avec l’instauration d’un dialogue stratégique et de gestion annuel permettant de discuter, avec chaque établissement concerné, des engagements et moyens réciproques associés.
 
@@ -1158,7 +1125,6 @@ Le dialogue stratégique et de performance avec les opérateurs, qui s’ouvre p
 Le processus conduit à l’élaboration d’un projet commun dessinant une trajectoire pour les établissements du site sur la durée du contrat et précisant les différentes étapes jalonnant la réalisation de ce projet. Il permet donc l’instauration d’un suivi (sur la base des jalons identifiés) au cours des cinq années de sa mise en œuvre. De plus, des indicateurs de performance, aux cibles négociées à la fois avec l’établissement chef de file du regroupement (volet commun) et les établissements en relevant (volets spécifiques), sont associés à ce contrat. Ce dernier formalise précisément les résultats attendus (cibles) sur un petit nombre d’objectifs prioritaires à travers des indicateurs qui, en partie communs à tous les regroupements et établissements, s’articulent avec ceux du programme 150 lui-même.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Depuis la vague contractuelle 2019-2023 (vague D comprenant les sites parisiens HéSam, Sorbonne université (SU), Université Sorbonne Paris Cité (USPC), Paris Sciences Lettres (PSL), Sorbonne Alliance, et l’établissement Paris 2 Panthéon Assas)  le contenu  et la forme des contrats pluriannuels ont évolué. Il comporte toujours un volet commun partagé entre les établissements membres du regroupement et des volets spécifiques produits par chacun des établissements membres.
 
@@ -1181,7 +1147,6 @@ Fort de ce bilan prometteur et des préconisations de l’IGAENR, le ministère 
 À travers sa double vocation d’enseignement supérieur et de recherche, le programme 150 « Formations supérieures et recherche universitaire » contribue à l’action extérieure de la France en soutenant les actions nécessaires à la mise en œuvre des objectifs présidentiels et gouvernementaux en matière d’enseignement supérieur à l’international et en Europe. Ces objectifs concernent à la fois la "mobilité entrante" (stratégie d’attractivité «  Bienvenue en France » définie par le Premier ministre le 19 novembre 2018 ; objectif de doublement du nombre d'étudiants en provenance des pays émergents, doublement des partenariats ou programmes d'échange avec les établissements d'enseignement supérieur africains, implantation de l'enseignement supérieur français à l'étranger, développement d'universités européennes) et la "mobilité sortante" (volonté de moitié d’une classe d’âge en mobilité européenne en 2024). Ces politiques nationales sont en cohérence avec l'insertion de la France dans l’Europe de l’enseignement supérieur et de la recherche et le développement de sa dimension extérieure (en particulier vis-à-vis de l’Afrique).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire PRÉSENTATION STRATÉGIQUE Programme n° 150 41 -->
 
 Le développement de l’attractivité de l’enseignement supérieur est mesurable par le nombre d’étudiants étrangers (non titulaires du baccalauréat en France) se formant en France aux niveaux master et doctorat niveaux retenus pour s’assurer d’une véritable attractivité de l’offre. Il est également encouragé par le déploiement de la stratégie « Bienvenue en France » qui vise à la mise en œuvre de politiques d’accueil, de préparation linguistique et de suivi des étudiants étrangers tant au niveau du premier cycle universitaire que des niveaux master et doctorat. Cette stratégie comporte un volet favorisant la projection à l’international des établissements d’enseignement supérieur français, notamment à travers l’accroissement des partenariats et le développement de formation co-construites permettant la délivrance de double-diplômes entre établissements français et étrangers. Le développement des campus ou universités franco-étrangers (évolution des structures existantes comme les Collèges Universitaires Français – CUF – de Russie, l’Université Française d’Egypte, l’Université Sorbonne Abu Dhabi, l’Université des Sciences et Technologies de Hanoi, le Programme de Formation d’Ingénieurs d’Elite du Vietnam – PFIEV, les nombreux instituts franco-chinois, et la création de nouveaux établissements, comme le hub franco-ivoirien, l’Université franco-tunisienne pour l’Afrique et la Méditerranée ou le campus franco-sénégalais) participent de cette politique.
 
@@ -1217,7 +1182,6 @@ Dans le but d’améliorer les capacités d’accueil des étudiants internation
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1232,7 +1196,6 @@ Les principales mesures devant contribuer à la réalisation de cet objectif s�
 L’insertion professionnelle est également au cœur des enjeux de l’enseignement supérieur. L’efficacité de notre appareil de formation supérieur doit s’apprécier de ce point de vue : certaines formations débouchent prioritairement sur l’insertion professionnelle immédiate (BTS, licences professionnelles) tandis que d’autres ouvrent à la fois à la poursuite d’études et à l’entrée sur le marché de l’emploi (DUT, licences générales, masters). La mission d’insertion professionnelle appelle le développement de l’orientation et de l’information des étudiants sur les débouchés associés à chaque formation, la participation des acteurs du monde professionnel à la conception, au fonctionnement et à l’évaluation des cursus. Elle suppose aussi le développement des stages grâce à l’activité des bureaux d’aide à l’insertion professionnelle (BAIP) et la constitution d’observatoires permettant de mesurer les taux d’insertion à chaque niveau et dans chaque filière. L’arrêté fixant le cadre national des formations conduisant à la délivrance des diplômes nationaux de licence, de licence professionnelle et de master indique l’importance d’une expérience en milieu professionnel et en particulier les stages comme modalité particulière d’acquisition de connaissances et de compétences nécessaires au sein de ces formations. La loi du 10 juillet 2014 tendant au développement, à l’encadrement des stages et à l’amélioration du statut des stagiaires précise les modalités d’intégration des périodes de formation et des stages en milieu professionnel dans un cursus pédagogique. La définition de référentiels de compétences pour chacune des mentions de licence témoigne du souci d’établir le lien entre le monde académique et le monde professionnel.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 43 -->
 
 La rapidité des évolutions scientifiques et technologiques, la fréquence des mutations professionnelles, les nécessités de l’adaptation à l’emploi et les enjeux de la promotion sociale conduisent désormais à concevoir la formation tout au long de la vie (FTLV) dans un continuum intégrant formation initiale et formation continue. La loi « liberté pour choisir son avenir professionnel » du 5 septembre 2018 a apporté à cet égard des outils importants autour de la définition d’une certification professionnelle et la définition des blocs de compétences constitutifs de toute certification. L’approche « FTLV » a renouvelé les problématiques de la formation continue.
 
@@ -1275,7 +1238,6 @@ La répartition par âge des DUT, BTS et licence est connue mais la répartition
 Le passage au LMD induit une suppression progressive des DEUG, ce qui conduit à une rupture de série à partir de 2012. Les DEUG intermédiaires validant une L2 ne sont désormais plus pris en compte : avec la mise en œuvre désormais achevée du LMD, leur consistance en tant que diplôme du supérieur n’est plus avérée et leur prise en compte dans les systèmes d’information très hétérogène d’un établissement à l’autre, ce qui rendait l’indicateur fragile. Depuis 2012, la méthodologie a été revue en conséquence. La nouvelle série présente comme l’ancienne un profil en croissance, mais la valeur absolue de l’indicateur est plus faible.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 <!-- tableau id=p044-t167 pages=44 -->
 - **Titre** : Le résultat dépend étroitement de la pyramide des âges pour la tranche 17-33 ans, la révision de la série vient de la prise en compte des pyramides des âges publiées par l’Insee.
@@ -1324,7 +1286,6 @@ Source des données :
 - Source diplômés de BTS : synthèse des enquêtes d’insertion dans la vie active des jeunes sortants de lycée (IVA) et d’insertion professionnelle des apprentis (IPA) – MENESR – Département de l'évaluation, de la prospective et de la performance (DEPP).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 45 -->
 
 - Source diplômés de DUT, licence professionnelle et master : enquête sur l’insertion professionnelle des diplômés 2015 de l’université (universités de France métropolitaine et des DOM) – MESRI – Sous direction des systèmes d'information et des études statistiques (SD-SIES).
 
@@ -1377,7 +1338,6 @@ Limites et biais connus :
 -L’indicateur du taux d’insertion apporte une mesure à un instant t de la situation vis-à-vis du marché du travail. Il n’apporte d’éléments ni sur le processus d’insertion (temps de recherche d’emploi) ni sur le type d'emploi occupé (type de contrat, statut, niveau de l’emploi).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Commentaires :
 
@@ -1414,7 +1374,6 @@ L’adoption du nouveau cadre national des nomenclatures des formations donne un
 En s’appuyant sur le supplément au diplôme dont le rôle est réaffirmé et sur la mise en place progressive de la description en blocs de compétences, les employeurs disposeront des informations nécessaires pour analyser les compétences d’un candidat. A cet égard, la description des acquis des formations en compétences se généralise et permet de mieux informer les employeurs. Conformément aux dispositions des lois sur la formation professionnelle du 5 mars 2014 puis du 5 septembre 2018, le ministère chargé de l’enseignement supérieur pour les diplômes nationaux et les établissements pour les diplômes propres sont incités à établir les fiches des formations présentant notamment les compétences acquises et certifiées des diplômés en vue d’une inscription au répertoire national des certifications professionnelles (RNCP) voire au répertoire spécifique des certifications et habilitations (CSCH) tenus par la Commission de la certification professionnelle (CNCP) au sein de France compétences. S’agissant des diplômes nationaux, les référentiels des compétences des licences, licences professionnelles et du doctorat sont ainsi établis, le travail étant en cours d’achèvement pour les diplômes nationaux de master. S’ajoutent à cela le développement de l’alternance dans l’enseignement supérieur et la mise en place d’un comité stratégique éducation économie pour associer le monde professionnel aux stratégies de formations.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 47 -->
 
 ### INDICATEUR Formation continue
 
@@ -1467,7 +1426,6 @@ Les valeurs des trois sous-indicateurs pour l’année n sont disponibles au RAP
 Les prévisions 2019 sont fixées en cohérence avec la tendance observée les années précédentes et en regard de l’importance particulière accordée au développement de la formation continue dans le dialogue contractuel avec les établissements.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 La loi liberté pour choisir son avenir professionnel du 5 septembre 2018 favorise l’accès à la formation professionnelle par le salarié lui-même et devrait donc avoir un impact positif sur les chiffres ci-dessus. Il donne à ce dernier le pouvoir de définir son projet de formation dans le cadre d’un compte personnel de formation rénové, défini désormais en unité monétaire. Il continue à être conservé tout au long de la vie professionnelle, pouvant s’accompagner d’un conseil en évolution professionnelle pour assurer l’information, le conseil et l’accompagnement des personnes qui envisagent de mobiliser leur compte personnel de formation.
 
@@ -1498,7 +1456,6 @@ Avec la réforme de l'orientation et de l'accès des étudiants à l'enseignemen
 - la création de plus de 37 000 places dans les formations de 1er cycle hors BTS ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 49 -->
 
 - la diversification et le décloisonnement des parcours au sein du premier cycle des études supérieures. Il s’agit à la fois de développer des approches pédagogiques nouvelles, notamment pluridisciplinaires, et de construire grâce à une spécialisation et à une professionnalisation progressives, à une architecture modulaire et à un accompagnement des étudiants tout au long de leur cursus, des parcours plus flexibles et plus individualisés, débouchant sur une insertion professionnelle ou sur une poursuite d’études dans le nouveau cadre du master.
 
@@ -1535,7 +1492,6 @@ Mode de calcul :
 Les données sont tirées d’une enquête INSEE auprès des ménages, l'enquête «  emploi en continu » : la donnée annuelle est la moyenne des résultats obtenus en continu au cours des quatre trimestres de l’année. La valeur de l’indicateur est un ratio obtenu en divisant le nombre de sortants de formation initiale ayant déclaré avoir suivi des études dans l’enseignement supérieur et ne pas avoir obtenu de diplôme supérieur au baccalauréat (diplôme national ou diplôme d’établissement) par le nombre total de sortants de formation initiale ayant déclaré avoir suivi des études dans l'enseignement supérieur.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Dans l’enquête emploi, l’échantillon de sortants ayant interrompu leurs études dans l’enseignement supérieur étant de faible dimension, il est nécessaire de regrouper trois années d’observation afin d’obtenir suffisamment d’individus. Les sortants de formation initiale sont définis comme les jeunes qui déclarent avoir interrompu pour la première fois leurs études l’année précédant celle de l’enquête. En conséquence, les sortants de l’année n ne sont disponibles qu’en mars n+1.
 
@@ -1591,7 +1547,6 @@ Source des données :
 Pour le BTS, données recueillies via le logiciel de gestion de l’ensemble des examens et concours organisés par le MEN – Sous direction des systèmes d’information et des études statistiques – SD - SIES.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 51 -->
 
 Concernant la réussite au DUT en deux ans, données administratives recueillies via le Système d’information sur le suivi de l’Étudiant (SISE) rempli par les universités et établissements assimilés – Sous direction des systèmes d’information et des études statistiques – SD – SIES.
 
@@ -1643,7 +1598,6 @@ Limites et biais connus :
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Les diplômes à Bac+2 professionnalisés ont un poids important dans le nombre total de diplômés en France. Le taux de réussite dans ces filières doit donc augmenter afin de participer pleinement à la réalisation de l'objectif de 60% d'une classe d'âge diplômée de l'enseignement supérieur, ainsi que le fixe la Stratégie nationale pour l’enseignement supérieur (STRANES). Si les taux de réussite sont variables selon le type de baccalauréat obtenu, les STS sont, par la pédagogie mise en œuvre, les plus à même de faire réussir les bacheliers des filières professionnelles pour lesquelles une politique volontariste est mise en œuvre depuis la loi sur l’enseignement supérieur et la recherche du 22 juillet 2013  : des quotas d’accueil préférentiel des bacheliers professionnels dans les filières de techniciens supérieurs sont arrêtés par les recteurs, de façon à permettre la réussite des bacheliers professionnels qui souhaitent poursuivre des études supérieures.
 
@@ -1683,7 +1637,6 @@ La réussite en Master en 2 ans a progressé régulièrement entre les années 2
 Hommes et femmes ont des taux de réussite très proches en Master. La réussite dans les disciplines relevant des Lettres, Langues, Arts et des Sciences humaines et sociales est nettement inférieure à celle des autres disciplines et notamment des sciences (44  % contre 62,3 %). La réussite reste fortement corrélée au parcours scolaire antérieur mais les différences liées au type de baccalauréat obtenu sont nettement moindres que pour la Licence : la réussite des bacheliers professionnels, qui représentent 1% des inscrits en Master, est de 48  % et celle des bacheliers technologiques (9% des effectifs) de 50 % contre 56 % pour les bacheliers généraux.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 53 -->
 
 <!-- tableau id=p053-t134 pages=53 -->
 - **Titre** : Durées des thèses soutenues
@@ -1723,7 +1676,6 @@ Au niveau du master, confirmant l’évolution tendancielle observée sur les an
 Quant au doctorat, il s’agit de traduire l’ambition d’une amélioration des délais de soutenance des étudiants en doctorat et au regard de la tendance calculée sur les années précédentes.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### OBJECTIF
 
@@ -1755,7 +1707,6 @@ Les trois premiers sous-indicateurs mesurent la part des publications de référ
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 55 -->
 
 Précisions méthodologiques
 
@@ -1798,7 +1749,6 @@ Pour interpréter les résultats, il convient de souligner la spécificité fran
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 la production de l’espace France/Allemagn e/Grande-Bretagne
 
@@ -1835,7 +1785,6 @@ Les regroupements d'établissements (COMUEs, fusions, associations) promus par l
 Dans le cadre des contrats passés entre les établissements et le ministère, les complémentarités et les partenariats entre les différents établissements (universités, écoles publiques ou privées mais aussi grands organismes de recherche, CHU, etc.) sont maintenant examinés dans une logique de site. De plus, la valorisation de la recherche est accompagnée depuis plusieurs années par la mise en place des SATT (sociétés d’accélération du transfert de technologie) dont la mission est d’accélérer le transfert des résultats de la recherche vers leurs applications.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 57 -->
 
 Deux indicateurs permettent de mesurer cet objectif. Le premier indicateur mesure le développement de cette culture de la valorisation chez les opérateurs du programme : il permet une appréciation qualitative de la pertinence des brevets déposés en fonction des redevances qu’ils génèrent. Le second complète cette approche en mesurant financièrement l’intensité du transfert des laboratoires de recherche vers les entreprises.
 
@@ -1885,7 +1834,6 @@ Pour certains organismes, les redevances sur brevets et logiciels ne sont pas af
 La cible 2020 avait été fixée par rapport aux derniers résultats antérieurs disponibles (2014), en cohérence avec l’incitation politique forte à la valorisation des résultats de la recherche mais avec prudence également, compte-tenu de l’aléa sur le basculement dans le domaine public des résultats brevetés.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Pour ce faire, deux leviers d’action sont principalement mis en œuvre :
 
@@ -1935,7 +1883,6 @@ De même, la valeur 2012 a été révisée à la baisse par rapport au PAP 2015 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 59 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1960,7 +1907,6 @@ C’est désormais à l’échelle de l’Europe que la science française devra
 Pour la période 2014-2020 le programme cadre de recherche et d’innovation de l’Union européenne , « Horizon 2020 », est doté d’un budget de 77 milliards d’euros auxquels s’ajoutent 2 milliards d’euros pour le programme « EURATOM » de recherche nucléaire. « Horizon 2020 » constitue un changement plus orienté vers une approche partenariale de l’effort européen de recherche, dans la mesure où il soutient le rapprochement et la coordination de programmes nationaux ou privés de financement de la recherche et de l’innovation au sein de partenariats européens de grande envergure sur des enjeux sociétaux majeurs.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Un indicateur permet de mesurer l’intensité de l’engagement dans la coopération internationale par le biais de deux sous-indicateurs. Au niveau doctoral, les partenariats institutionnels doivent être encouragés à travers les diplômes conjoints entre établissements français et étrangers. Quant aux publications écrites en collaboration avec des pays membres de l’UE, elles traduisent notre capacité à construire des synergies scientifiques de qualité au niveau européen. L’engagement des laboratoires français dans la construction de l’espace européen de la recherche est mesuré, d’une part, par la participation aux projets sélectionnés par le programme-cadre européen pour la recherche et le développement, qui traduit simplement l’existence de collaborations européennes pour la réalisation de projets de recherche de qualité, et, d’autre part, par la coordination de ces projets sélectionnés qui marque une implication des équipes dans la conception et la conduite du projet.
 
@@ -2005,7 +1951,6 @@ Pour approcher la population des étudiants étrangers venus en France spécifiq
 De nombreuses dispositions législatives et réglementaires ont contribué au renforcement de l’attractivité des établissements d’enseignement supérieur français, dont la loi du 7 mars 2016 relative au droit des étrangers en France qui assouplit les formalités de délivrance des titres de séjour des étudiants, doctorants et chercheurs étrangers en créant notamment le passeport talent (cf. mesure 32 du plan de simplification de l’ESR  : "Faciliter et améliorer l’accueil des chercheurs étrangers"). En 2018-2019, une concertation interministérielle, principalement entre le MESRI, le MEAE et le Ministère de l’Intérieur, a permis de  proposer des simplifications sur l’ensemble de la chaine allant des demandes de visa d’études à l’attribution des permis de séjour.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 61 -->
 
 ### INDICATEUR Proportion d'étrangers dans les recrutements d'enseignants-chercheurs
 
@@ -2064,7 +2009,6 @@ La cible 2020 est fixée pour traduire par des recrutements statutaires permanen
 Des mesures en faveur de l'attractivité sont inscrites dans la loi n°2016-274 du 7 mars 2016 relative au droit des étrangers en France qui crée notamment la carte pluriannuelle « passeport talent ». D’une durée maximum de 4 ans, cette carte pluriannuelle est proposée dès la première année de séjour du chercheur étranger sur le territoire national (art. L. 313-20 du Code de l’entrée et du séjour des étrangers et du droit d’asile). Les décrets d’application sont entrés en vigueur au 1er novembre 2016. Cette évolution réglementaire, confortée par les messages d’ouverture portés par les autorités, devraient avoir des conséquences favorables à terme sur les recrutements de chercheurs étrangers.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Toutefois, la valeur fixée pour la cible 2020 est trop ambitieuse. C’est pourquoi la prévision 2020 s’inscrit dans une augmentation modérée du taux d’enseignants chercheurs recrutés.
 
@@ -2120,7 +2064,6 @@ Historique des valeurs de l'indicateur :
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 63 -->
 
 Au cours de l’année universitaire 2018/2019, 924 inscriptions en 1ère année de doctorat ont fait l’objet d’une co-tutelle internationale, soit 5,8 % des inscriptions en première année (données provisoires). 35 % de ces co-tutelles sont conclues avec un pays européen, 30 % avec un pays africain, 19 % avec un pays américain, 16 % avec un pays asiatique et 1 % avec un pays d’Océanie (données provisoires 2018/2019).
 
@@ -2166,7 +2109,6 @@ Taux de coordination :on observe ici le nombre de projets sélectionnés et fin
 Les principaux opérateurs sont les établissements publics à caractère scientifique, culturel et professionnel (EPSCP) et certains établissements publics (établissements universitaires, écoles d’ingénieurs indépendantes sous tutelle du MESRI, les IEP, les ENS, les EFE, les observatoires de Paris et Nice).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Jusqu’au PAP 2018 cet indicateur était calculé à partir de données cumulatives. A partir du PAP 2019, il est calculé en données annualisées et une reconstitution des années précédentes (depuis 2014) est réalisée.
 
@@ -2200,7 +2142,6 @@ Une étude confiée par le Premier ministre à l’Inspection générale des fin
 La cible 2020 s'inscrit en hausse par rapport aux prévisions pour 2019, la faiblesse de la réponse française aux appels de l'instrument PME, dont le budget augmente, étant compensée par l'impact du plan d'action sur la mobilisation des opérateurs
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 65 -->
 
 ### OBJECTIF
 
@@ -2242,7 +2183,6 @@ Source des données :
 Données administratives recueillies via le Système d'information sur le suivi de l'étudiant (SISE) rempli par les universités et établissements assimilés – MESRI / DGESIP – DGRI / – SD – SIES.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Mode de calcul :
 
@@ -2287,7 +2227,6 @@ Les cibles 2020 sont fixées dans le cadre des nomenclatures de formation en vig
 Au regard de ces leviers, la cible 2020 du sous-indicateur « Part des mentions à faibles effectifs en licence » à 30 % est un choix politique volontariste de valorisation des efforts réalisés et à accentuer dans le cadre de la rationalisation de l’offre de formation opérée par les établissements. Pour ce qui concerne la « part des mentions à faibles effectifs en master », la cible fixée (22% à atteindre en 2020) procède également d’une forte volonté de diminuer les mentions de master à faibles effectifs dont la part était de 32.9 % en 2006. Après avoir régulièrement diminué de 2006 à 2013, les valeurs de ce sous-indicateur ont cependant, à partir de 2014 (avec la suppression progressive des spécialités de master et l’adoption de la nouvelle nomenclature nationale), augmenté annuellement de façon quasi automatique avec l’accroissement du nombre global de mentions de master. Si l’objectif de diminution des formations de master à très petits effectifs reste pleinement d’actualité, la cible de ce sous-indicateur sera susceptible d’être réexaminée une fois que tous les établissements auront adopté la nouvelle nomenclature et que la nouvelle offre de formation en master sera ainsi complètement stabilisée au niveau national.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 67 -->
 
 ### INDICATEUR Accès aux services et ressources documentaires de l'ESR
 
@@ -2340,7 +2279,6 @@ Historique des valeurs de l'indicateur :
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2390,7 +2328,6 @@ Certains étudiants des sites secondaires sont comptabilisés au titre d’une u
 Commentaires :
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 69 -->
 
 - Concernant le premier sous-indicateur, les établissements présentent de nombreuses disparités qui résultent de leurs spécificités géographiques (implantations multiples), pédagogiques (utilisation de salles spécialisées pour les disciplines scientifiques) ou organisationnelles (stages conduisant à une présence non linéaire des étudiants au cours de l’année universitaire) et qui influent sur le taux d’occupation de leurs locaux.
 
@@ -2409,7 +2346,6 @@ L’optimisation de la gestion immobilière des établissements est également e
 Concernant le sous-indicateur relatif au taux d'occupation des locaux, une certaine prudence reste de mise. En effet, jusqu’à 2015 les taux d’occupation des amphithéâtres et des salles banalisées étaient globaux alors qu’avec le déploiement du référentiel technique ESR ceux-ci seront à l’échelle bâtimentaire. Cette précision nouvelle risque d’avoir pour conséquence une évolution de la base de référence par rapport aux prévisions qui ont pu être élaborées jusqu’à présent. Toutefois il en sortira un indicateur plus fiable et plus précis, qui permettra de définir et de suivre des objectifs plus proches de la réalité.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2450,7 +2386,6 @@ Concernant le sous-indicateur relatif au taux d'occupation des locaux, une certa
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 71 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2489,7 +2424,6 @@ Concernant le sous-indicateur relatif au taux d'occupation des locaux, une certa
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p072-t226 pages=72 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2513,7 +2447,6 @@ Concernant le sous-indicateur relatif au taux d'occupation des locaux, une certa
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 73 -->
 
 ### DÉPENSES FISCALES
 
@@ -2543,7 +2476,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2575,7 +2507,6 @@ Le projet de loi de finances propose l’ouverture de crédits, sur le titre 3 d
 Les montants inscrits au projet de loi de finances prennent en compte deux ensembles de mesures : des moyens nouveaux à hauteur de 159,6 M€ et le solde de divers transferts (+ 22,0 M€).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 75 -->
 
 ### Moyens nouveaux : + 159,6 M€
 
@@ -2612,7 +2543,6 @@ Est intégré sur le périmètre des subventions l’impact des transferts suiva
 - 874 ETPT en provenance du programme 190 (sur le titre 3) du programme dans le cadre de la fusion du l’IFSTTAR et de l’Université Paris-Est-Marne-la-Vallée en vue de la création de l’Université Gustave Eiffel (0 M€).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### Transferts sortants :
 
@@ -2674,7 +2604,6 @@ Les autres transferts impactant le programme sont les suivants (-1,7 M€) :
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 77 -->
 
 <!-- tableau id=p077-t371 pages=77 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -2703,7 +2632,6 @@ Les autres transferts impactant le programme sont les suivants (-1,7 M€) :
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -2746,7 +2674,6 @@ Il se décompose en:
 + 1 ETPT depuis le programme 186 «Recherche culturelle et culture scientifique» vers le programme 150 T2 pour le transfert d’un emploi d’Universcience vers le MNHN le 1er janvier 2020.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 79 -->
 
 <!-- tableau id=p079-t150 pages=79 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -2794,7 +2721,6 @@ La variation observée du plafond d’emplois ( -306 ETPT) résulte de la consol
 La rubrique Autres regroupe des structures rattachées à l’administration centrale n’ayant pas la qualité ≪ ≫ d’opérateurs : HCERES, Bureau des longitudes, Académie de médecine et Institut de France.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p080-t161 pages=80 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -2835,7 +2761,6 @@ Ces apprentis correspondent à ceux rémunérés à l'administration centrale. L
 Les prestations sociales et allocations diverses intègrent notamment l'aide au retour à l'emploi (ARE) pour un montant de 1,5 M€ pour 77 bénéficiaires.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 81 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -2878,7 +2803,6 @@ Les transferts concernant l'ENSAIT de Roubaix et l'IEP de Bordeaux n'ont porté 
 Seuls les montants des transferts d'emplois de l'IAE de Paris, des personnels de l'Inspection Générale des Bibliothèques et du MNHN du 1er janvier 2020 viennent retraiter l'exécution 2019 soit -0.47M€.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Mesures catégorielles
 
@@ -2918,7 +2842,6 @@ Le montant de la GIPA (garantie individuelle de pouvoir d’achat) devrait conce
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 83 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2965,7 +2888,6 @@ Le coût global de l’investissement s’élève à 43,3 M€ HT financé par l
 La mise à disposition des locaux, après des travaux réalisés en trois phases, est prévue en 2019, année où seront versés les premières redevances, après un 1er versement anticipé en 2018.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p084-t127 pages=84 lignes="Autorisations d'engagement|Crédits de paiement" -->
 - **Unité** : (en millions d'euros)
@@ -3011,7 +2933,6 @@ Ce projet, qui vise à parachever l’implantation de l’université dans la ZA
 Les redevances sont financées par crédits budgétaires depuis les mises à disposition du premier bâtiment, intervenue en novembre 2011, du second bâtiment en mai 2012 et des deux derniers en septembre 2012.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 85 -->
 
 <!-- tableau id=p085-t127 pages=85 lignes="Autorisations d'engagement|Crédits de paiement" -->
 - **Unité** : (en millions d'euros)
@@ -3063,7 +2984,6 @@ Le montant global de l’investissement s’élève à 16 M€ HT dont 13 M€ 
 Le paiement des redevances a débuté en 2016, les locaux ayant été mis à disposition des locaux au 1er trimestre 2016.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p086-t127 pages=86 lignes="Autorisations d'engagement|Crédits de paiement" -->
 - **Unité** : (en millions d'euros)
@@ -3115,7 +3035,6 @@ Le contrat concernant Sorbonne université a été signé le 29 juillet 2009 ave
 Le projet comprend la démolition des bâtiments existants et la construction en deux phases d’un nouveau bâtiment de 21 000 m² qui abrite 8 amphithéâtres (dont un de 500 places), une bibliothèque de 4 500 m², un ensemble sportif de 1 500 m², un important pôle de musicologie et une cafétéria. Il présente un coût d’investissement de 72 M€ (y compris
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 87 -->
 
 12 M€ de crédits CPER), comprenant un surcoût de 3,2 M€ pour la dépollution des sols et le premier équipement pour 4,4 M€.
 
@@ -3168,7 +3087,6 @@ Le contrat de partenariat de l’Université de Versailles-Saint-Quentin, d’un
 Le projet a consisté en la construction d’un bâtiment de 14 000 m² destiné à accueillir les locaux d’enseignement et de recherche de l’UFR de médecine sur un terrain cédé gratuitement par la communauté d’agglomération de Saint-Quentin-en-Yvelines. Compte-tenu des cofinancements (6 M€ de la communauté d’agglomération de Saint-Quentin et
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 7 M€ du conseil général des Yvelines) et des crédits Etat inscrits au CPER 2007-2014 (10  M€), le montant d’investissement à financer par l’Etat a été limité à 29 M€.
 
@@ -3221,7 +3139,6 @@ Ce projet permet la création sur le campus Brabois d’un pôle d’enseignemen
 Le coût global de l’investissement s’élève à 43,67 M€ HT dont 43,15 M€ HT financé par l’Etat. Ce montant augmenté du dédit a été couvert par une AE de 53 M€ sur le programme 150 en 2016.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 89 -->
 
 <!-- tableau id=p089-t152 pages=89 lignes="Autorisations d'engagement|Crédits de paiement" -->
 - **Titre** : La mise à disposition des locaux est intervenue en mai 2018, impliquant le versement des redevances à partir de cette date.
@@ -3276,7 +3193,6 @@ Dans le domaine de compétence du ministère chargé de l’enseignement supéri
 - quatre en 2013 : Campus innovant de Dijon (université de Bourgogne), Campus prometteur de Clermont-Ferrand (Laboratoire Magma Volcan), campus numérique de l’université européenne de Bretagne et Campus Grand Lille (formation et innovation),
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - un en 2015 pour le Campus Lorrain (construction de l’UFR « Mathématiques – informatique – Mécanique » à Metz),
 
@@ -3360,7 +3276,6 @@ Dans les contrats de projets État-région 2007-2013, prolongés en 2014, le ren
 [^193]: 193 200 000 363 560 000
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 91 -->
 
 - volet immobilier universitaire
 
@@ -3409,7 +3324,6 @@ En 2019, les crédits mis en place au titre des CPER 2015-2020 et des CCT Outre-
 - programme 231 : 13,96 M€ en AE et 16,0 M€ en CP.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Ainsi, de 2015 à 2019, 765,6 M€ en autorisations d’engagement (AE) et 386,0 M€ de crédits de paiement (CP) auront été mis en place au titre du volet enseignement supérieur des CPER 2015-2020 (y compris CCT pour 2019) comme suit :
 
@@ -3422,7 +3336,6 @@ Le taux d’exécution du CPER 2015-2020 en autorisations d’engagement sur la 
 L’enveloppe inscrite en 2020 sur le P150 pour les CPER 2015-2020 et les CCT 2019-2022 est de 172,9 M€ en AE et de 193,2 M€ en CP. Cette enveloppe prend en compte le transfert de la participation du MESRI, au titre du CCT Guyane, prévue initialement sur le P150, sur le Programme des interventions territoriales de l’Etat - PITE (P162)   pour un montant de 2,1 M€ en AE et 0,6 M€ en CP en 2020. Ce transfert fait suite à une décision gouvernementale d’intégrer les crédits qui figurent dans le CCT Guyane à partir de 2020 dans l’action Guyane du  PITE.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 93 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -3464,7 +3377,6 @@ Ainsi, le montant théorique des engagements non couverts au 31/12/2019, intégr
 Le montant total des engagements au 31/12/2018 est de 710,9 M€. Pour 2019, au regard de l’avancement des projets réalisés en loi MOP et des redevances à régler les marchés de partenariat,  les prévisions d’engagement sont de 46,85 M€ et celles des paiements de 71,77 M€. Ainsi, le montant prévisionnel des AE engagées non couvertes au 31/12/2019 s’élève à 685,98 M€.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### EPAURIF :
 
@@ -3475,7 +3387,6 @@ Le besoin de couverture en crédits de paiement des autorisations d’engagement
 Le montant du besoin en CP pour couvrir les engagements relatifs à ces opérations immobilières hors CPER (hors PPP et Campus), qui intègre l'opération « Centre Hospitalier Universitaire Nord Grand Paris - CHUNGP) est de 9,07 M€.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 95 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3527,7 +3438,6 @@ Au titre de l'année universitaire 2018-2019, 1 035 700 étudiants étaient insc
 Les crédits prévus au titre des subventions pour charges de service public pour cette action s’élèvent à  3 363,2 M€ en autorisations d’engagement et en crédits de paiement. Ils se décomposent en :
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - crédits de masse salariale (3 152,8 M€) mobilisés pour le financement de la totalité de la masse salariale destinée aux personnels en charge de la formation initiale et continue, du baccalauréat à la licence, des établissements ayant accédé ou non aux responsabilités et compétences élargies. Les moyens nouveaux seront pour l’essentiel consacrés au plan étudiants (créations de places en premier cycle, dispositifs et parcours de réussite notamment), à la réforme des études de santé ou encore à la poursuite du protocole « parcours professionnels, carrières et rémunérations » (PPCR) ;
 
@@ -3571,7 +3481,6 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 Au titre de l'année universitaire 2018-2019, près de 744 000 étudiants étaient inscrits dans un cursus Master à l'université ou en école d'ingénieurs, dont 579 800 à l'université.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 97 -->
 
 Les crédits prévus au titre des subventions pour charges de service public de cette action s’élèvent à 2 435,2 M€ en autorisations d’engagement et en crédits de paiement. Ils se décomposent en :
 
@@ -3609,7 +3518,6 @@ Un grand nombre de doctorants bénéficient d’un contrat doctoral qui constitu
 La qualité scientifique de l’offre de formation est garantie par un processus d’accréditation qui vérifie, après évaluation du Haut conseil de l’évaluation de la recherche et de l’enseignement (HCERES) et dans le cadre du contrat pluriannuel de site, la qualité des équipes et de l’encadrement des doctorants.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p098-t152 pages=98 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3656,7 +3564,6 @@ Cet institut est financé depuis 2010 par le ministère chargé de l’enseignem
 Ces crédits sont destinés notamment à l’association Bernard Gregory (ABG Intelli’agence) pour la prise en charge de l’opération « Valorisation des compétences – un nouveau chapitre de la thèse » et d’autres actions de professionnalisation à destination des jeunes docteurs.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 99 -->
 
 ### ACTION n° 04 0,6%
 
@@ -3698,7 +3605,6 @@ En outre, les EESPIG, au même titre que les établissements publics et les éco
 Les transferts aux autres collectivités correspondent aux subventions versées aux établissements d’enseignement supérieur privés en soutien à la contribution de ces établissements au service public de l’enseignement supérieur. Ils s’élèvent à 84,9M€ en autorisations d’engagement et en crédits de paiement pour 2020.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Ces crédits seront répartis de la façon suivante :
 
@@ -3744,7 +3650,6 @@ Ces conventions ont été signées en 2014, le montant de la subvention étant f
 Les politiques documentaires font partie des stratégies de formation et de recherche des établissements et prennent place dans le processus de contractualisation. Parallèlement, le Ministère de l’enseignement supérieur, de la recherche et de l'innovation (MESRI) accompagne les actions qui visent à améliorer les conditions d’accueil des étudiants dans les bibliothèques, par exemple au travers d’horaires d’ouverture élargis. Il pilote et anime le réseau de bibliothèques de référence dans un cadre national de coordination nommé CollEx-Persée (« Collections d’excellences »), en concertation avec l’Alliance nationale des sciences humaines et sociales (Alliance Athéna), dont l’offre documentaire est destinée aux chercheurs. Il organise la formation initiale des cadres des bibliothèques à travers l’école nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB), et, en lien avec cette école, les réseaux de la formation continue des professionnels des bibliothèques et de l’information scientifique et technique (CRFCB et URFIST). Il soutient le développement des services et des outils mutualisés en s’appuyant sur des opérateurs nationaux comme le Centre technique du livre de l’enseignement supérieur (CTLES) en matière de conservation, ou sur l’Agence bibliographique de l’enseignement supérieur (ABES), pour le signalement des collections et, dans le domaine des ressources électroniques, le portage des groupements de commande et la négociation des licences nationales. Le MESRI continue la politique amorcée en 2012 dans le cadre de la bibliothèque scientifique numérique (BSN), en la faisant évoluer en un Comité pour la Science Ouverte, dont les missions sont de coordonner, d’impulser et d’accompagner les mutations vers et pour une Science Ouverte, sur la base d’une stratégie définie : favoriser l’Open Science (et notamment l’Open Access et l’Open Data) en liaison avec le contexte européen et international.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 101 -->
 
 <!-- tableau id=p101-t336 pages=101 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3776,7 +3681,6 @@ Les crédits prévus au titre des subventions pour charges de service public pou
 Parmi ces crédits de fonctionnement récurrent, sont intégrés les crédits relatifs à l’acquisition d’une licence nationale pour l’abonnement courant à une ressource scientifique majeure. Cette action, en permettant des économies d’échelle conséquentes pour l’ensemble des communautés de recherche, s'inscrit dans la démarche plus globale de constitution de collections documentaires accessibles par tous les chercheurs de tous les établissements.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### - crédits d’accompagnement (10,3 M€)
 
@@ -3809,7 +3713,6 @@ L’ENSSIB est l’opérateur soutien à la formation initiale et continue des p
 Toutes ces structures, qui fonctionnent en réseaux parallèles, sont engagées dans une démarche de coopération renforcée y compris avec les organismes de recherche, tant sur les programmes de formation que sur les actions de veille scientifique.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 103 -->
 
 DEPENSES D’INTERVENTION
 
@@ -3861,7 +3764,6 @@ Cette action comprend essentiellement des moyens consacrés :
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 DEPENSES DE FONCTIONNEMENT
 
@@ -3896,7 +3798,6 @@ L'OCIM, service général de l’université de Bourgogne, est un centre de ress
 Ces crédits sont destinés à financer, sur projet, des opérations d’informatisation et de mise en réseau des collections des muséums d’histoire naturelle en région et de diffusion de la culture scientifique et technique.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 105 -->
 
 ### DEPENSES D’INTERVENTION
 
@@ -3938,7 +3839,6 @@ Les crédits de l’action 14 (hors titre 2 et masse salariale versée aux étab
 - le financement de dotations de dévolution pour les universités ayant bénéficié d’un transfert de propriété du patrimoine de l’État en 2011.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p106-t152 pages=106 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3992,7 +3892,6 @@ La dépense globale hors titre 2 de l’action s’élève à 1 159,0 M€ en a
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 107 -->
 
 ### I - CONSTRUCTIONS ET RESTRUCTURATIONS (256,39 M€ en AE et 287,28 M€ en CP)
 
@@ -4023,7 +3922,6 @@ Le site d’Arcueil dans le Val-de-Marne est l’ancien laboratoire que Marie Cu
 L’IFAO (institut français d’archéologie orientale) est une des cinq écoles françaises à l’étranger (EFE). L’institut est installé dans le palais Mounira construit en 1860, situé au Caire en Egypte. Ce bâtiment présente un état de vétusté qui ne permet pas de garantir la sécurité des biens (un patrimoine unique au monde) et des personnes. Les travaux lourds de sa rénovation font l’objet d’un financement de 4,4 M€ par le MESRI en complément de fonds propres mobilisés par l’établissement. La subvention à verser en 2020 est de 1,7 M€ en CP.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - Contrat d’avenir Pays de la Loire
 
@@ -4056,7 +3954,6 @@ Les dépenses liées à l’exécution de ces marchés en 2020 représentent un 
 Par ailleurs, une enveloppe de 25,13 M€ en AE et 18,62 M€ en CP est prévue en 2020 pour assurer le financement des opérations immobilières qui, suite aux conclusions de la mission Peylet fin 2012 et aux arbitrages du Premier ministre de 2013, ont basculé sous le régime prévu dans le code des marchés publics (loi MOP) et qui n’ont pas encore été livrées. Il s’agit du campus innovant de Cergy-Pontoise, du Campus Lorrain (opération «  gestion management » à Nancy) et du campus prometteur de Nice.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 109 -->
 
 La totalité des dépenses d’opérations financières, évaluée en fonction de l’avancement des projets, s’élève à 61,75 M€ en AE et 76,62 M€ en CP.
 
@@ -4089,7 +3986,6 @@ La mise en sécurité des locaux universitaires fait l’objet d’un effort fin
 En 2020, l’enveloppe de 25 M€ en AE et CP, imputée en dépenses de fonctionnement sera répartie entre les établissements publics d’enseignement supérieur en fonction des besoins les plus prioritaires, identifiés dans le cadre d’une enquête menée par le MESRI, et de leur capacité à mobiliser des fonds propres pour financer des travaux de mise en sécurité et de sûreté.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DEVOLUTION DU PATRIMOINE IMMOBILIER : 21,93 M€ en AE et en CP
 
@@ -4139,7 +4035,6 @@ Cette action comprend essentiellement les moyens consacrés :
 - au développement des technologies de l’information et de la communication au service des établissements.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 111 -->
 
 <!-- tableau id=p111-t152 pages=111 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4183,7 +4078,6 @@ Il s’agit principalement du financement de diverses instances, parmi lesquelle
 - Développer les technologies de l’information et de la communication : 7,8 M€.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Il s’agit du développement des réseaux et matériels, en particulier le réseau RENATER ou encore d’actions spécifiques destinées au développement des technologies informatiques liées à la recherche et plus généralement des usages des TIC.
 
@@ -4222,7 +4116,6 @@ Ces crédits couvrent la compensation versée par l'Etat à l'agence centrale de
 - financer le fonctionnement de l’Ecole des hautes études en santé publique (EHESP) : 0,5 M€ (par ailleurs 1,7 M€ sont identifiés sur l’action 02).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 113 -->
 
 ### ACTION n° 17 28,8%
 
@@ -4275,7 +4168,6 @@ DEPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL
 Les crédits ouverts au PLF au titre des dépenses de fonctionnement autres que celles de personnel, d'un montant de 0,2M€, sont destinés à financer le fonctionnement de l'Institut universitaire de France, hors indemnisation de ses membres.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -4308,7 +4200,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 Les dépenses d’intervention sur cette action s’élèvent à 0,5 M€ destinés à financer l’École supérieure de physique et de chimie industrielles de la ville de Paris (ESPCI Paris).
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 115 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -4376,7 +4267,6 @@ Les dépenses d’intervention sur cette action s’élèvent à 0,5 M€ destin
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 #### Budget 2019 des opérateurs de l’Etat (budgets initiaux 2019)
 
@@ -4391,12 +4281,10 @@ Selon les résultats de l’enquête, les budgets initiaux de l’ensemble des o
 - un montant global des dépenses de 18 437 M€ en AE et 18 516 M€ en CP, dont 12 781 M€ en AE et CP de dépenses de personnel, 3 733 M€ en AE et 3 640 M€ en CP de dépenses de fonctionnement et 1 923 € en AE et 2 095 M€ en CP de dépenses d’investissement.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 117 -->
 
 Ces différents résultats sont synthétisés dans les trois graphiques ci-dessous :
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -4443,7 +4331,6 @@ La prévision 2019 de 165 940 ETPT intègre les transferts décrit infra. Elle 
 #### Transferts au sein du programme 150
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 119 -->
 
 - 309 ETPT issus du titre 2 du programme en conséquence de l’accession aux RCE de l’Observatoire de Paris au 1er janvier 2019, non prévue en LFI 2019 et donc régularisée dans le cadre du PLF 2020 ;
 
@@ -4502,7 +4389,6 @@ Le solde des transferts internes (803) correspond aux opérations décrites supr
 - à la création du Haut Conseil pour le Climat (HCC) (-1).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2020 -->
 
 ## OPÉRATEURS
 
@@ -4543,7 +4429,6 @@ L’Institut national universitaire Jean-François Champollion, créé en 2002, 
 Le centre universitaire de formation et de recherche de Mayotte, créé en 2011 sous la forme d’un établissement public d’enseignement supérieur à caractère administratif, structure l’offre de formation post-baccalauréat de l’île mahoraise.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 121 -->
 
 ### Des liens renouvelés avec la tutelle ministérielle dans le cadre de la loi relative à l’enseignement supérieur et la recherche du 22 juillet 2013
 
@@ -4564,7 +4449,6 @@ Afin de leur permettre d’assurer l’ensemble de leurs missions, compétences 
 En parallèle, l’État développe son rôle d’accompagnement auprès d’établissements aujourd’hui majoritairement autonomes. Le recteur d’académie, en qualité de chancelier des universités, représente le ministre chargé de l’enseignement supérieur auprès de ces établissements. A ce titre, il assiste ou se fait représenter au conseil d’administration et, dans le cadre de l’exercice de sa tutelle, il assure le contrôle budgétaire et de légalité. Par ailleurs, pour l’exercice de ses compétences financières et budgétaires, le code de l’éducation prévoit qu’il sollicite l’analyse du directeur régional des finances publiques. Enfin, il convient de mentionner que les deux universités des collectivités d’outre-mer sont sous la tutelle directe du ministre.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2020 -->
 
 ### Les établissements expérimentaux
 
@@ -4638,7 +4522,6 @@ A compter du 1er janvier 2020, leurs groupements pourront se substituer à cert
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 123 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -4661,7 +4544,6 @@ A compter du 1er janvier 2020, leurs groupements pourront se substituer à cert
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2020 -->
 
 Les emplois sous plafond et hors plafond évoluent en raison des transferts décrits supra, notamment la création de l’Université Gustave Eiffel (+874). L’évolution prévisionnelle des emplois « hors plafond » se fonde également sur l’augmentation du nombre de contrats doctorants et post-doctorants observée sur le premier semestre 2019 qui découle notamment des financements octroyés dans le cadre des Programmes d’investissement d’avenir (PIA).
 
@@ -4706,7 +4588,6 @@ Le pilotage ministériel de ce écoles relève principalement de la politique co
 En termes de stratégie, le rapprochement et les collaboration entre universités et écoles existent depuis de nombreuses années, notamment dans le cadre de l’harmonisation européenne des diplômes (LMD) qui a permis l’émergence d’une politique de sites fondée sur le développement de la co-diplômation et de la recherche partagée (offre commune de masters, reconnaissance de laboratoires communs, co-accréditation d’écoles doctorales) et sur un rapprochement pragmatique entre les institutions, notamment grâce à la politique de contractualisation.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 125 -->
 
 Cette coopération s’est ensuite poursuivie, notamment dans le cadre des pôles de recherche et d’enseignement supérieur (PRES) qui ont renforcé et accéléré le rapprochement entre les différents acteurs, quels que soient le statut ou la tutelle des établissements. La loi sur l’enseignement supérieur et la recherche du 22 juillet 2013 a transformé les PRES, constitués sous la forme d’un établissement public de coopération scientifique (EPCS), en EPSCP constitués en communauté d’universités et établissements (Comue) qui ont élaboré de nouveaux statuts.
 
@@ -4746,7 +4627,6 @@ Les écoles d’ingénieurs sous statut d'EPSCP peuvent demander à bénéficier
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -4801,7 +4681,6 @@ Cette catégorie comprend 36 établissements assurant des missions d’enseignem
 - l'établissement public Campus Condorcet
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 127 -->
 
 - 2 fondations reconnues d’utilité publique :
 
@@ -4885,10 +4764,8 @@ Tous ces opérateurs disposent de l’autonomie pédagogique, administrative et 
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2020 -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 129 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -4929,7 +4806,6 @@ En 2018, cette catégorie regroupe les 30 chancelleries (soit une par académie)
 - L’Académie des sciences d’outre-mer (ASOM) qui, dans son champ de compétence et en toute indépendance, examine les questions qui lui sont soumises, pour avis, par le Gouvernement et correspond directement avec les institutions et associations nationales ou étrangères qui s’occupent de problèmes analogues. Placée sous la présidence d’honneur du ministre de l’éducation nationale, l'académie est composée de cent membres titulaires, de vingt-cinq « membres libres », de cinquante membres associés et de cent correspondants. Elle comprend cinq sections qui correspondent à ses principaux domaines d’études.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2020 -->
 
 ### 6 groupements d’intérêt public (GIP) qui interviennent dans des domaines variés:
 
@@ -4964,7 +4840,6 @@ La BULAC rassemble 23 entités documentaires, réparties sur quinze sites à Pa
 - L’Agence Erasmus+France/ Education Formation (anciennement « Socrates/Leonardo da Vinci ») a été créée en 2000 pour assurer la gestion coordonnée de la mise en œuvre des actions du programme communautaire intégré pour l’éducation et la formation tout au long de la vie dès le 1er janvier 2007, ainsi que des programmes « Erasmus Mundus » et « Tempus » et des dispositifs « Europass » et « Euroguidance ». Elle devrait être prorogée jusqu’en 2020 et devenir à cette occasion l’Agence Erasmus France formation. Ce GIP, qui regroupe l’État, le Centre national des œuvres universitaires et scolaires (CNOUS), le Centre international d’études pédagogiques (CIEP), l’université Paris IV (désormais fusionnée avec l'université Paris VI au sein de l'université Sorbonne Université), l’université Bordeaux et la Conférence des présidents d’universités (CPU), a comme mission première de promouvoir et de mettre en œuvre des programmes et dispositifs communautaires relatifs à l’éducation et à la formation professionnelle initiale et continue sur l’ensemble du territoire national et de rapprocher les dispositifs nationaux d’éducation et de formation susceptibles de bénéficier des programmes communautaires.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 131 -->
 
 L’agence est prestataire pour l’Union européenne au titre des programmes d’échange (ERASMUS, Léonardo, etc.) : ces crédits d’interventions transitent par le GIP et constituent une partie importante des recettes.
 
@@ -5006,7 +4881,6 @@ Le GIP est soumis aux règles de la comptabilité publique et dispose d'un agent
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -5048,7 +4922,6 @@ L’établissement est responsable de la sécurité dans les enceintes et locaux
 L’établissement assure, en liaison avec les établissements d’enseignement supérieur et de recherche, l’information du public, des personnels et des étudiants sur le déroulement des travaux.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 133 -->
 
 En 2020, l’EPAURIF n’intervient plus dans le cadre du chantier de Jussieu. Les opérations en cours d’achèvement ont été transférées à Sorbonne Université . L’EPAURIF assurera essentiellement des « opérations  gérées en compte de tiers ». Il s’agit notamment de la réhabilitation de l’université Paris-Dauphine (notification du marché de travaux envisagée en juin 2020) ; du relogement de l’université Paris 3 sur le site de Nation-Picpus ou de la livraison de la nouvelle bibliothèque de documentation internationale contemporaine construite sur le site de l’université Paris Nanterre. Il convient d’indiquer que certaines opérations d’envergure (relogement de l’université Paris 3, réhabilitation de l’université Paris Dauphine), pilotées par l’EPAURIF, sont prises en charge sur l’enveloppe «  Campus » gérée par la chancellerie de l’académie de Paris.
 
@@ -5086,7 +4959,6 @@ Le ministère alloue à l’EPAURIF les crédits de fonctionnement et d’invest
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2020 -->
 
 ### COMMUNAUTÉS D'UNIVERSITÉS ET D'ÉTABLISSEMENTS
 
@@ -5115,7 +4987,6 @@ Les COMUE regroupent des établissements d’enseignement très variés, tant pu
 La tutelle, au travers du contrôle budgétaire et de légalité, est assurée par le recteur chancelier du siège de la COMUE.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2020 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 135 -->
 
 <!-- tableau id=p135-t178 pages=135 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -5160,7 +5031,6 @@ La tutelle, au travers du contrôle budgétaire et de légalité, est assurée p
 Les emplois sous plafond et hors plafond évoluent en raison des transferts décrits supra. L’évolution prévisionnelle des emplois « hors plafond » se fonde également sur l’augmentation du nombre de contrats doctorants et post-doctorants observée sur le premier semestre 2019 qui découle notamment des financements octroyés dans le cadre des Programmes d’investissement d’avenir (PIA).
 
 <!-- p. 137 -->
-<!-- entete-page: PROGRAMME 231 -->
 
 # Vie étudiante
 
@@ -5179,7 +5049,6 @@ Les emplois sous plafond et hors plafond évoluent en raison des transferts déc
 <!-- /sommaire -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Vie étudiante Programme n° 231 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5206,7 +5075,6 @@ La Loi ORE du 8 mars 2018  a renforcé ou modifié quelques dispositions relati
 - Le dispositif dit « des meilleurs bacheliers », dont le périmètre est étendu par l’article 3 de la loi ORE L.612-3-1 du code de l'éducation, prévoit la fixation d’un pourcentage de meilleurs élèves par série et spécialité de chaque lycée qui, au vu de leurs résultats au baccalauréat, pourront bénéficier d’un accès prioritaire dans les formations sélectives et non sélectives du premier cycle de l’enseignement supérieur public.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Programme n° 231 Vie étudiante 139 -->
 
 - Afin d’orienter davantage de bacheliers professionnels vers les Sections de Technicien Supérieur, le décret du 10 avril 2017 modifié a mis en place une expérimentation sur trois ans. Trois arrêtés ont étendu chaque année le périmètre géographique de l’expérimentation. L’élargissement en 2018 de l’expérimentation à 18 académies s’est accompagné d’une hausse générale des candidatures en STS par les bacheliers professionnels et par une augmentation des acceptations de candidatures en STS.
 
@@ -5231,7 +5099,6 @@ L’attestation de niveau en anglais est rendue obligatoire pour les étudiants 
 La vie de campus, dans son acception large, inclut l’ensemble des services proposés aux étudiants afin d’améliorer leur accompagnement social, de leur proposer des activités culturelles et sportives, de favoriser leurs initiatives et de soutenir les projets associatifs, de mettre en place des actions de prévention et de promotion en matière de santé. Ils sont essentiels pour l’accompagnement de la démocratisation de l’enseignement supérieur, pour l’intégration dans la vie de l’établissement, pour la socialisation des étudiants et pour leur réussite. La qualité des services rendus aux étudiants répond non seulement aux attentes diverses des étudiants mais constitue également un facteur d’attractivité pour les établissements d’enseignement supérieur.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Vie étudiante Programme n° 231 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Aussi, pour amplifier le développement de toutes ces politiques dans le domaine de la vie de campus, la loi du 8 mars 2018 relative à l’orientation et à la réussite des étudiants a créée « une contribution destinée à favoriser l’accueil et l’accompagnement social, sanitaire, culturel et sportif des étudiants et à conforter les actions de prévention et d’éducation à la santé réalisée à leur intention».
 
@@ -5256,7 +5123,6 @@ Afin de répondre à la demande croissante du logement étudiant ainsi que des d
 Pour respecter la logique de développement et de cohésion des territoires, la création de ces logements est en cohérence avec les observatoires territoriaux du logement des étudiants.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Programme n° 231 Vie étudiante 141 -->
 
 La base nationale en ligne « Centre de Logement Etudiant en France » (CLEF), opérationnelle depuis mars 2019, permet désormais le suivi et l’analyse de l’offre de logements sociaux ou en résidences privées, mais également les logements accessibles aux personnes atteintes d’un handicap. Elle constitue la première brique d’un futur Observatoire national du logement étudiant. Les référents académiques et régionaux complètent et consolident les données disponibles pour une plateforme fiable, accessible aux acteurs du logement étudiant et à terme aux usagers eux-mêmes.
 
@@ -5283,7 +5149,6 @@ Les SUAPS (Services universitaires des activités physiques et sportives) jouent
 ### La préparation des Jeux Olympiques et Paralympiques de Paris au conduit au développement du label « génération 2024 » pour soutenir le développement de la pratique sportive dans l’enseignement supérieur et renforcer ses objectifs
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Vie étudiante Programme n° 231 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 d’inclusion, de santé, de respect et d’engagement citoyen. Le label « Génération 2024 » vise notamment à développer des liens entre l’établissement d'enseignement supérieur et son environnement associatif sportif , à accompagner ou accueillir les sportifs de haut niveau et ouvrir les équipements sportifs implantés au sein des établissements aux clubs et entreprises locales. 54 établissements d’enseignement supérieur ont été labellisés « Génération 2024 » en 2019, dont près de la moitié des universités et des CREPS.
 
@@ -5316,7 +5181,6 @@ Le MESRI s’est engagé activement dans les politiques interministérielles pou
 Le ministère met en place un plan d’action pour accompagner les établissements dans la mise en œuvre de cette politique inclusive :
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Programme n° 231 Vie étudiante 143 -->
 
 - Délégations annuelles de crédits spécifiques pour la mise en place des aides directes auprès des étudiants (7.5 M€) : 79% d’entre eux bénéficient aujourd’hui d'un plan d’accompagnement formalisé pour le suivi des études défini et mis en œuvre par le dispositif handicap de l’établissement et près de 82% bénéficient d’un aménagement des modalités de passation des examens.
 
@@ -5339,7 +5203,6 @@ Parallèlement, le réseau des œuvres universitaires développe ses partenariat
 Le prochain contrat d’objectifs de l’opérateur (2021-2025) fixera les orientations stratégiques du réseau, en s’appuyant sur les nouveaux outils qui sont désormais à disposition.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Vie étudiante Programme n° 231 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5366,7 +5229,6 @@ Le prochain contrat d’objectifs de l’opérateur (2021-2025) fixera les orien
 ### INDICATEUR Pourcentage des étudiants de(s) l'université(s) vus au S(I)UMPPS à titre individuel
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 145 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5411,7 +5273,6 @@ Le Plan Étudiants d'octobre 2017 et la Loi ORE du 8 mars 2018 visent à mieux a
 Ainsi, l’orientation au lycée a été renforcée a ciblé les objectifs suivants :
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 - mieux accompagner les élèves dans la construction de leur projet d’orientation scolaire et professionnelle grâce à la nomination d’un second professeur principal en classe terminale, au rôle renforcé du conseil de classe dans l’orientation du lycéen et à la mobilisation de tous les acteurs de l’enseignement scolaire et supérieur pour apporter un soutien accru aux lycéens ;
 
@@ -5450,7 +5311,6 @@ Précisions méthodologiques
 Source des données  : sous-direction des systèmes d’information et des études statistiques. DGESIP/DGRI.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 147 -->
 
 Mode de calcul  : Le calcul s’effectue sur la France entière, incluant les collectivités d’outre-mer. Les résultats de l’année n sont ceux de l’année universitaire dont 2 trimestres sur 3 correspondent à l’année n. Le pourcentage correspond au nombre d’étudiants dont les parents appartiennent à une CSP suivant un certain type de formation rapporté au nombre   total d'étudiants suivant le même  type de formation.
 
@@ -5485,7 +5345,6 @@ Les aides directes permettent également de réduire la proportion d’étudiant
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -5534,7 +5393,6 @@ Afin d’atteindre cet objectif, le MESRI a demandé aux recteurs d’académie 
 La loi du 18 mars 2018 relative à l’orientation et à la réussite des étudiants prévoit que, lorsque le nombre de candidatures excède les capacités d’accueil d’une formation, que la formation soit sélective ou pas, le recteur fixe un pourcentage minimal de bacheliers retenus bénéficiaires d’une bourse nationale de lycée. En 2017-2018, 28,9% des étudiants de CPGE étaient boursiers sur critères sociaux. Ce taux est relativement faible au regard de celui des universités (39,5%) et des STS (55%).
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 149 -->
 
 ### OBJECTIF
 
@@ -5567,7 +5425,6 @@ L’objectif de la contribution pour la vie étudiante et de campus (CVEC) est d
 En juillet 2019, au titre de l’année universitaire 2018-2019, 131 millions d’euros ont été collectés. 112 millions sont affectés aux établissements d’enseignement supérieur prévus dans la loi (universités ; établissements publics d’enseignement supérieur, établissements d’enseignement supérieur privés d’intérêt général) pour qu’ils mettent en place des actions en matière de vie étudiante. Par ailleurs 19 millions d’euros sont alloués au réseau des œuvres universitaires, pour qu’il finance des actions au profit des étudiants inscrits dans des établissements ne recevant pas la ressource CVEC.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Couverture des besoins en logements pour les étudiants boursiers
 
@@ -5619,7 +5476,6 @@ Il est proposé à ce stade de retenir la seule note d’ensemble.
 L’enquête « Conditions de vie des étudiants » de l’Observatoire de la vie étudiante est en principe triennale. La dernière enquête a été réalisée au printemps 2016. La prochaine a été décalée de 2019 à 2020. Compte tenu de la périodicité de l'enquête conduite par l'OVE, un nouvel indicateur reflètant plus fidèlement l'activité du réseau des oeuvres sera élaboré pour le PAP 2021. Cet indicateur mesurera chaque année le taux de satisfaction des étudiants en matière notamment de restauration et de logement universitaires.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 151 -->
 
 ### INDICATEUR Taux de couverture des dépenses d'hébergement et de restauration par des ressources propres
 
@@ -5679,7 +5535,6 @@ Ce poste de dépenses représente 36,5% des dépenses de fonctionnement 2018 des
 Les dépenses d’énergie et de fluides, qui représentent 14,6% des dépenses globales en 2018 sont en hausse de 5,9% par rapport à 2017. Une augmentation importante et continue du coût de l’énergie et des fluides est anticipée.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### Entretien et équipement
 
@@ -5738,7 +5593,6 @@ Charges de gestion courante : hausse de 0,5% par an sur la période.
 Autres dépenses : hausse de 1% par an sur la période.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 153 -->
 
 ### OBJECTIF
 
@@ -5781,7 +5635,6 @@ Ces services qui offrent des prestations alliant le volet préventif au volet cu
 La loi « orientation et réussite des étudiants » du 8 mars 2018 créée la conférence de prévention étudiante qui fédère les acteurs, financeurs et bénéficiaires de la prévention et de la santé étudiante. Cette conférence a pour objectif d'assurer, en lien avec la stratégie nationale de santé, les plans nationaux de santé publique et le plan étudiants, le développement d'actions promouvant des comportements favorables à la santé de l'ensemble des étudiants.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Installée le 21 mai 2019, elle a rassemblé les ministères certificateurs, les services de santé universitaires, les associations intervenant sur le champ de la prévention, les étudiants, les conférences d’établissements, recteurs, mutuelles, des chercheurs et des personnalités qualifiées. Par les échanges d’expériences et de pratiques, elle réunit et favorise les collaborations entre les acteurs, les territoires, les bénéficiaires. Par sa spécificité, elle contribue à la définition et à l‘évolution des politiques publiques propres aux étudiants en matière de prévention, au regard des besoins et de l’évolution de leurs pratiques.
 
@@ -5822,7 +5675,6 @@ Les effectifs inscrits à l’université augmentent de manière significative t
 Les universités continuent d’être confrontées à de sérieuses difficultés pour recruter des médecins de santé publique (pas de candidats, rémunération pas assez attractive, concurrence avec les autres organismes publics). De plus, certains services voient leur effectif médical diminuer en raison du non remplacement des départs à la retraite.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 155 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5853,7 +5705,6 @@ Les universités continuent d’être confrontées à de sérieuses difficultés
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Vie étudiante Programme n° 231 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5882,7 +5733,6 @@ Les universités continuent d’être confrontées à de sérieuses difficultés
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 157 -->
 
 <!-- tableau id=p157-t226 pages=157 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5905,7 +5755,6 @@ Les universités continuent d’être confrontées à de sérieuses difficultés
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Vie étudiante Programme n° 231 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -5934,7 +5783,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 159 -->
 
 <!-- tableau id=p159-t150 pages=159 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
@@ -5948,7 +5796,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5988,7 +5835,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 161 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6038,7 +5884,6 @@ Après la procédure de revoyure initiée par le Premier Ministre en 2016, l’e
 Les CPER 2015-2020 des territoires d’Outre-mer (Guadeloupe, Guyane, Martinique, Mayotte et La Réunion) ont été clôturés de façon anticipée fin 2018 et s’y sont substitués des contrats de convergence et de transformation (CCT) pour la période 2019-2022. Le volet enseignement supérieur des CCT représente un montant total de 29,1 M€
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 (27,7 M€ sur le P150 et 1,4 M€ sur le P231). Sur ce montant de 29,1 M€, une somme de 8,9 M€ correspond au solde des CPER 2015-2020.
 
@@ -6059,7 +5904,6 @@ Le taux d’exécution du CPER 2015-2020 en autorisations d’engagement sur la 
 L’enveloppe inscrite en 2020 sur le P231 pour les CPER 2015-2020 et les CCT 2019-2022 est de 15 M€ en AE et de 16,45 M€ en CP.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 163 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -6093,7 +5937,6 @@ Ces besoins de crédits de paiement (CP) 2021 et 2022 correspondent au financeme
 S’agissant de la couverture des engagements sur les années 2021 et 2022, les besoins sont de 12,6M€ au titre des CPER et de 25M€ pour le réseau des œuvres.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6127,7 +5970,6 @@ L’action 01 comporte l’ensemble des crédits relatifs aux aides directes aux
 - de la prise en charge du coût de la certification en langue anglaise : une attestation de niveau en anglais est rendue obligatoire pour les étudiants inscrits dans un cursus à dimension internationale et conduisant à un diplôme national. Cette attestation fera l’objet d’une reconnaissance internationale et donnera un niveau internationalement reconnu. La certification sera proposée de manière progressive à compter de l’année universitaire 2019, en commençant par les mentions des diplômes nationaux de licence et de licence professionnelle et par les spécialités du diplôme universitaire de technologie (DUT) qui requièrent tout particulièrement la maîtrise de la langue anglaise (par exemple, pour la licence professionnelle, les mentions logistique et transports internationaux, management des activités commerciales, métiers du commerce international, métiers du tourisme et des loisirs, commercialisation des produits touristiques, communication et valorisation des territoires, etc.).
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 165 -->
 
 - de l'aide pour les personnes inscrites dans les formations labellisées de la Grande École du Numérique : la Grande École du numérique (GEN) labellise des formations courtes et qualifiantes qui préparent aux métiers du numérique et permettent d’acquérir un socle professionnalisant de compétences numériques susceptibles d’offrir des débouchés aux apprenants. Elles s’adressent à des personnes diplômées en situation de recherche d’emploi ou dépourvues de qualification professionnelle ou de diplôme. Des aides peuvent être accordées aux apprenants de la GEN ne disposant pas par ailleurs d’aides au titre de la formation et de l’insertion professionnelles, selon les mêmes modalités d’attribution que pour les bourses sur critères sociaux. Le réseau des œuvres universitaires est chargé de l’instruction des demandes et du paiement de l’aide.
 
@@ -6167,7 +6009,6 @@ Cet effectif prévisionnel est ventilé selon la répartition constatée en mai 
 - échelon 0bis = 231 986 boursiers (31,76%)
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - échelon 1 = 105 964 boursiers (14,51%)
 
@@ -6226,7 +6067,6 @@ Ces moyens, gérés par le réseau des œuvres universitaires, permettent de fin
 - l’aide ponctuelle en faveur des étudiants, qu’ils soient boursiers ou non. Elle est versée en une seule fois et son montant maximal correspond au montant annuel de l’échelon 1 des bourses de l’enseignement supérieur sur critères sociaux. Dans le cas où plusieurs aides ponctuelles sont accordées au titre de la même année universitaire, le montant cumulé des aides ne peut excéder deux fois le montant annuel de l’échelon 1.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 167 -->
 
 - l’allocation annuelle accordée aux étudiants rencontrant des difficultés pérennes et qui ne remplissent pas les conditions d’attribution d’une bourse sur critères sociaux. Elle est versée pendant toute l’année universitaire en 10 mensualités. Ce nombre peut être réduit si la situation de l’étudiant le justifie, mais ne peut être inférieur à 6 mensualités. Elle peut donner lieu à un versement pendant les grandes vacances universitaires. Le montant de l’allocation annuelle correspond à l’un des échelons des bourses sur critères sociaux. L’allocation annuelle équivaut à un droit à bourse. Elle donne droit à l’exonération des droits de scolarité à l’université et de la contribution de vie étudiante et de campus (CVEC) créée en 2018 par la loi relative à l’Orientation et à la Réussite des étudiants du 8 mars 2018. Au titre de l’année universitaire 2018-2019, 5 636 allocations annuelles ont été accordées.
 
@@ -6255,7 +6095,6 @@ TRANSFERT AUX ENTREPRISES
 Un système de prêts bancaires garantis par l’État est ouvert à tous les étudiants qui le souhaitent, lesquels sont ainsi dispensés de caution bancaire ou familiale. Ce prêt permet de diversifier les sources de financement des étudiants et contribue à renforcer l’égalité des chances entre les étudiants devant l’emprunt. D’un montant maximal de 15  000 €, ce prêt est ouvert à l’ensemble des étudiants sans condition de ressources et sans caution parentale ou d’un tiers. La possibilité de rembourser l’emprunt de manière différée est prévue. Le risque de défaillance est garanti par l’État à hauteur de 70%.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les réseaux bancaires qui offrent ce type de prêts sont les Caisses d’épargne et Banque Populaire du groupe BPCE, le Crédit mutuel, le Crédit industriel et commercial, et la Société générale. Le fonds de garantie mis en place est géré par BPI France. À fin décembre 2018, 61 856 prêts ont été accordés pour un montant total de près de 540 M€ (soit un montant moyen de 8 700 €) et une durée moyenne légèrement supérieure à 6 ans (comprenant un différé de 2 ans). Les étudiants bénéficiaires de la garantie sont issus de toutes les filières et de tous les niveaux d’études.
 
@@ -6285,7 +6124,6 @@ Le Gouvernement a décidé de lancer un nouveau plan quinquennal de 60 000 loge
 La stratégie immobilière, mise en œuvre par le Centre national des œuvres universitaires et scolaires (CNOUS) est déclinée au niveau des CROUS, notamment dans leurs schémas directeurs immobiliers. Elle vise à mettre à disposition de l’ensemble de la population étudiante une offre de logement et de restauration rénovée et performante. L’action du réseau s'inscrit dans le cadre de ces plans de construction ainsi que dans la modernisation et la réhabilitation des structures de restauration et de logements via des financements divers (CPER, bailleurs sociaux, collectivités territoriales).
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 169 -->
 
 <!-- tableau id=p169-t166 pages=169 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6344,7 +6182,6 @@ Le MESRI a défini les priorités du volet enseignement supérieur des contrats 
 - Soutenir un financement national équilibré de l’ESR en matière immobilière ;
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - Soutenir des projets économiquement soutenables sur le long terme.
 
@@ -6383,7 +6220,6 @@ Les crédits prévus au titre des transferts aux autres collectivités s’élè
 Le réseau des œuvres universitaires est l’un des principaux acteurs en matière de politique de logement étudiant et participe au financement de réhabilitations en assurant le premier équipement des nouveaux logements. Il poursuit ses actions de réhabilitation, de modernisation et de mise aux normes d’hygiène et de sécurité des restaurants universitaires.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 171 -->
 
 Une description de la politique menée par le réseau des œuvres universitaires en termes de logement étudiant et de restaurant universitaire est décrit dans le volet opérateur.
 
@@ -6415,7 +6251,6 @@ Par ailleurs, le temps des études doit être aussi celui du développement pers
 Une période de césure au cours des formations relevant de l’enseignement supérieur, permet aux étudiants de conserver leur statut d’étudiant, pendant une période pouvant aller de 6 mois à un an afin de vivre une expérience personnelle, professionnelle ou d’engagement, en France ou à l’étranger. Elle contribue à la maturation des choix d’orientation, au développement personnel et à l’acquisition de compétences nouvelles.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Enfin, les établissements d’enseignement supérieur sont dotés de services d’activités physiques et sportives ainsi que d’associations sportives qui offrent de nombreuses activités collectives ou individuelles et encouragent les étudiants à la pratique sportive de loisir ou de compétition.
 
@@ -6461,7 +6296,6 @@ Elles se décomposent de la manière suivante :
 - au fonctionnement des services universitaires et inter-universitaires de médecine préventive et de protection de la santé (SUMPPS) mis en place par les établissements dans le cadre de leurs obligations de protection médicale des étudiants.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 173 -->
 
 - au fonctionnement des services universitaires et inter-universitaires d’activités physiques et sportives (SUAPS), Toutes les universités en sont dotées, ainsi que les grandes écoles (bureau des sports). Ces services sont chargés de coordonner et d’organiser la pratique sportive des étudiants et des personnels.
 
@@ -6500,7 +6334,6 @@ Un montant de 5,25 M€ est alloué à la Fédération Française du Sport Unive
 Un transfert de crédits à hauteur de 0,15 M€ est effectué vers le programme 150 «  Formations supérieures et recherche universitaires » pour la prise en charge des dépenses occasionnées par l'utilisation du numéro vert dans le cadre de la procédure nationale de pré-inscription « Parcoursup ».
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 04 3,7%
 
@@ -6548,7 +6381,6 @@ Un transfert de crédits à hauteur de 0,32 M€ est effectué vers le programme
 Cette enveloppe de 2,63 M€ inscrite en dotations en fonds propres pour le CNOUS regroupe les dépenses liées à l’informatique ainsi que des dépenses liées à la sécurité des locaux.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 175 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -6590,7 +6422,6 @@ Cette enveloppe de 2,63 M€ inscrite en dotations en fonds propres pour le CNO
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p176-t139 pages=176 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -6610,7 +6441,6 @@ Cette enveloppe de 2,63 M€ inscrite en dotations en fonds propres pour le CNO
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 231 Vie étudiante 177 -->
 
 ## OPÉRATEURS
 
@@ -6655,7 +6485,6 @@ Le réseau des œuvres universitaires est le principal opérateur de la mise en 
 En parallèle du développement de son parc, le réseau vise à améliorer le taux d’occupation physique et financier du parc existant. A cette fin, il poursuit activement la réhabilitation des résidences universitaires traditionnelles pour les rendre plus attractives ainsi que la restitution du logement HLM diffus, lorsque l’implantation des sites universitaires n’est plus adaptée aux besoins. Le réseau est mobilisé afin d’améliorer l’équilibre économique de l’activité, en s’adaptant à l’évolution des rythmes universitaires, en diversifiant les publics accueillis (apprentis et alternants, étudiants en stage, chercheurs, doctorants) et en proposant une offre d’hébergement à la nuitée pendant les périodes où les étudiants sont peu présents.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Vie étudiante Programme n° 231 OPÉRATEURS PLF 2020 -->
 
 <!-- tableau id=p178-t202 pages=178 -->
 - **Titre** : Le fonctionnement de l’activité hébergement est financé par les ressources propres des CROUS.
@@ -6692,7 +6521,6 @@ Malgré les différents blocages de campus du premier semestre 2018 (perte estim
 Le réseau s’attache à développer une politique d’innovation (diversification de l'offre), de rationalisation des coûts (mutualisation des achats, économies d’énergie) et de restructuration des unités de restauration, afin de mieux répondre aux attentes des étudiants tout en améliorant la performance économique de l’activité. La régulation des flux, l'adéquation entre les heures d’ouverture des restaurants et les emplois du temps des étudiants et le développement de lieux de vie incluant une offre de restauration et contribuant ainsi à l’animation des campus sont également au cœur des efforts engagés.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Programme n° 231 Vie étudiante 179 -->
 
 <!-- tableau id=p179-t178 pages=179 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -6738,7 +6566,6 @@ La différence de SCSP entre le tableau de financement et le compte de résultat
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 181 -->
-<!-- entete-page: PROGRAMME 172 -->
 
 # Recherches scientifiques et technologiques pluridisciplinaires
 
@@ -6757,7 +6584,6 @@ La différence de SCSP entre le tableau de financement et le compte de résultat
 <!-- /sommaire -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6780,7 +6606,6 @@ Pour l’heure, le programme 172 s’appuie sur six éléments essentiels :
 - l’Agence nationale de la recherche (ANR), joue un rôle essentiel dans la mise en œuvre des priorités programmatiques nationales de recherche et d’innovation, accompagnant les priorités stratégiques de l’Etat et les plans gouvernementaux : Intelligence artificielle, sciences humaines et sociales, technologies quantiques, antibiorésistance, autisme, recherche translationnelle en santé. Depuis 2018, la programmation de l’agence est fondée sur un plan d’action simplifié, qui s’inscrit dans la logique du programme-cadre européen Horizon 2020 et permet tout à la fois de soutenir des recherches fondamentales et finalisées, au niveau national ou dans un contexte bilatéral ou européen, ainsi que des recherches très appliquées en lien avec les entreprises. Ainsi, des comités de pilotage de la programmation (CPP) ont été mis en place pour les 5 grands champs disciplinaires qui coïncident avec les 5 Alliances de recherche ; 2 autres CPP sont consacrés aux disciplines hors Alliances nationales (mathématiques, physique au sens large). Les Alliances de recherche et les grands organismes de recherche du domaine sont représentés dans les CPP, avec l’ANR et la DGRI ainsi que les directions générales des ministères partenaires. Les axes de programmation de l’appel à projets générique correspondent ainsi à des recherches disciplinaires et interdisciplinaires, au service de l’avancée des connaissances, des innovations technologiques et des grands défis de société. À chaque axe correspond un comité d’évaluation scientifique. L’agence est par ailleurs opérateur de l’État pour le volet recherche et innovation du programme d’Investissements d’avenir ;
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION STRATÉGIQUE Programme n° 172 183 -->
 
 - le crédit d’impôt recherche (CIR), instrument incitatif essentiel dont dispose le Gouvernement pour soutenir l’effort de recherche-développement et d’innovation des entreprises. Le CIR est rattaché au programme 172 au titre des dépenses fiscales ;
 
@@ -6803,7 +6628,6 @@ Le second objectif fondamental du programme est d’accroître la valorisation e
 2020 verra la création d’un nouvel opérateur de recherche : l’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) issu de la fusion de l’INRA et de l’IRSTEA. L’enjeu autour de la création de cet établissement est de construire un projet scientifique partagé entre l’INRA et l’IRSTEA, qui s’inscrive pleinement dans le nouveau contexte auquel doivent faire face les sciences de l’environnement. Les défis à relever liés à la sécurité alimentaire, au changement climatique, ainsi qu’aux transitions écologique, agro-écologique et énergétique sont inédits dans leur ampleur et leur simultanéité. La mission confiée aux deux présidents pour la mise en place du futur EPST prend en compte les compétences et les missions actuellement exercées dans les deux instituts, afin d’affirmer une ambition renouvelée de recherche dans les domaines qu’ils couvrent, dont les enjeux sociétaux sont majeurs, et de développer de nouvelles synergies entre leurs communautés scientifiques.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Enfin, pour l’avenir et afin d’engager dans la durée les évolutions et transformations dont le système français de recherche et d’innovation a besoin, a été mise en chantier, depuis le 1er semestre 2019 et à la demande du Premier ministre, l’élaboration d’une loi de programmation pluriannuelle pour la recherche (LPPR). Elle sera rédigée d’ici fin 2019 et soumise au Parlement courant 2020 en vue d’une application en 2021. Cette loi de programmation qui vise à poursuivre la modernisation du système français de recherche en pilotant finement les moyens humains et financiers pour rester à l’avant-garde de la recherche internationale, s’articulera autour de trois axes principaux : le financement des projets, programmes et structures de recherche avec notamment la question des nouveaux modèles de financements compétitifs, l’attractivité des emplois et des carrières avec en particulier l’amélioration des modes de recrutement et enfin la consolidation de la recherche partenariale et du modèle d’innovation français.
 
@@ -6834,7 +6658,6 @@ Enfin, pour l’avenir et afin d’engager dans la durée les évolutions et tra
 ### INDICATEUR Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 185 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6872,7 +6695,6 @@ Le dernier sous-indicateur bibliométrique est qualitatif : il exprime l’influ
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -6917,7 +6739,6 @@ Sous-indicateurs « Part des publications… »
 Les opérateurs de recherche financés par le programme 172 évoluent dans un espace international partenarial mais également extrêmement concurrentiel, marqué par le poids croissant des nouvelles nations en fort rattrapage scientifique. Les publications scientifiques de la Chine sont toujours en plein essor. L’Inde, le Brésil ainsi que d’autres pays émergents enregistrent une progression significative. Dans ce contexte, l’érosion de la part mondiale de production scientifique française est lente traduit l’effort de la France pour maintenir un potentiel scientifique fort. Au niveau européen, il faut également compter avec la dynamique de rattrapage entrepris par les pays ayant intégré l’Union européenne depuis 2004.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 187 -->
 
 C’est donc notamment l’évolution de la place relative de la France par rapport à ses partenaires les plus immédiatement comparables, à savoir l’Allemagne et le Royaume-Uni, qui permet d’apprécier le niveau de performance des opérateurs du programme. La tendance baissière observée régulièrement depuis 2010 devrait être notamment atténuée par la dynamique du programme d’Investissements d’avenir (PIA), qui permettra à terme aux opérateurs français de développer leur activité à un niveau comparable à celui de ses deux voisins. L’apport de la future loi de programmation pluriannuelle pour la recherche sera également décisif.
 
@@ -6942,7 +6763,6 @@ L’indicateur 2.1 mesure :
 - l’impact des politiques publiques en matière de valorisation de la propriété intellectuelle en suivant l’évolution des retours financiers des contrats de licences des organismes de recherche du programme 172. Il permet une appréciation qualitative de la pertinence des brevets déposés en fonction des redevances qu’ils génèrent ;
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 - l’impact des politiques publiques en matière de valorisation en mesurant financièrement l’intensité de la recherche contractuelle entre les organismes et les entreprises.
 
@@ -6990,7 +6810,6 @@ Limites et biais connus :
 A titre d’information, les montants des redevances sur titre de propriété intellectuelle et des contrats de recherche passés avec des entreprises sont rappelés ci-dessous :
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 189 -->
 
 <!-- tableau id=p189-t120 pages=189 -->
 | M€ | 2017 Réalisation | 2018 Réalisation | 2019 Prévision actualisée | 2020 Prévision |
@@ -7029,7 +6848,6 @@ L’appel à projets « Carnot 4 » publié en juin 2019 ainsi que l’accrois
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -7082,7 +6900,6 @@ Sous-indicateur « Indice de rotation des entreprises déclarant du CIR »
 Cet indicateur est calculé pour la première fois et n’a pas encore fait l’objet d’un objectif quantifié. L’indicateur peut être interprété comme un indicateur de la stabilité des structures de recherche privées. Il s’élèvait à 18 % en 2015.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 191 -->
 
 ### OBJECTIF
 
@@ -7115,7 +6932,6 @@ Le deuxième indicateur (3.2) élargit l’observation au-delà des opérateurs 
 Les publications écrites en collaboration (indicateur 3.3) marquent la capacité à construire des synergies scientifiques de qualité.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Présence des opérateurs du programme dans les projets financés par le PCRD de l'Union européenne
 
@@ -7161,7 +6977,6 @@ Source des données : Base eCORDA des projets (Grants) et des réponses aux appe
 Observations méthodologiques  : les données fournies par les services de la Commission sont validées, enrichies, structurées et agrégées sans double compte par l’OST. Depuis 2015, les indicateurs de taux de participation et de coordination sont calculés avec la base des contrats de H2020, Des indicateurs complémentaires (nombre de candidatures, taux de sélection) sont fournis à partir de la base des propositions.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 193 -->
 
 Certains opérateurs du programme 172 peuvent être impliqués dans un projet sans avoir été repérés car ils n’apparaissent pas dans la table des participants de la base. Le repérage à la maille des laboratoires pourrait permettre de calculer des indicateurs plus précis, mais n’a pas pu être fait pour cet exercice. Une analyse détaillée des données reçues est nécessaire pour s’assurer de la qualité des informations.
 
@@ -7190,7 +7005,6 @@ Sous-indicateur « Taux de sélection des projets des équipes françaises »
 Le sous-indicateur montre des taux supérieurs à la moyenne communautaire (12,8%), témoignant de la qualité des propositions à participation françaises. En termes d’objectifs, il conviendra de maintenir cette moyenne tout en augmentant le nombre de dépôts de propositions. Par ailleurs, il importe de noter que le programme Horizon 2020 connaît une très forte souscription qui a fait chuter le taux de succès moyen de 21,8% lors du 7 ème PCRD à 12,8%. Si la France reste l’État membre présentant le meilleur taux de succès moyen, ses équipes pâtissent de cette concurrence exacerbée ce qui explique la cible inchangée.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Part du PCRD attribuée à des équipes françaises
 
@@ -7240,7 +7054,6 @@ Dans le cadre du plan d’action national de renforcement de la participation fr
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 195 -->
 
 Précisions méthodologiques
 
@@ -7273,7 +7086,6 @@ C’est pourquoi l’agenda stratégique « France Europe 2020 » propose :
 Les cinq grands programmes d’actions prioritaires définis par la stratégie nationale de recherche (SNR) s’inscrivent également dans cette perspective.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Une attention toute particulière sera portée aux coopérations euro-méditerranéennes et aux pays émergents, qui fondent leur développement sur l’élévation du niveau de qualification et de recherche. L’un des enjeux nationaux est d’encourager les partenariats et les échanges entre établissements de recherche français et étrangers pour offrir aux chercheurs étrangers des opportunités d’insertion professionnelle temporaire ou définitive au sein de notre dispositif de recherche. L’indicateur 4.1 est particulièrement pertinent pour évaluer l’évolution de l’attractivité de la recherche française.
 
@@ -7316,7 +7128,6 @@ Le critère de la nationalité de la personne recrutée, seul critère observabl
 Des mesures en faveur de l'attractivité sont inscrites dans la loi n°2016-274 du 7 mars 2016 relative au droit des étrangers en France qui crée notamment la carte pluriannuelle « passeport talent ». D’une durée maximale de quatre ans, cette carte pluriannuelle est proposée dès la première année de séjour du chercheur étranger sur le territoire national (art. L. 313-20 du Code de l’entrée et du séjour des étrangers et du droit d’asile). Les décrets d’application sont entrés en vigueur au 1er novembre 2016. Ce dispositif doit progressivement monter en puissance et permettre d’accroître la valeur de cet indicateur.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 197 -->
 
 Ce sous-indicateur étant la résultante de l’attractivité internationale, du filtre des jurys indépendants et de l’évolution de la part des étrangers parmi les docteurs nouvellement diplômés en France (stable depuis 2010), il est proposé une tendance « stable ». L’attractivité de la recherche française devrait également être un enjeu important de la future loi de programmation pluriannuelle pour la recherche (LPPR).
 
@@ -7349,7 +7160,6 @@ La liste des pays retenus est la liste des bénéficiaires de l’aide publique 
 La politique volontariste de partenariat avec les pays du Sud se traduit par un ensemble d'actions résolues de la part de la France qui répondent aux attentes de ses partenaires du Sud en vue de générer, dans ces pays, une dynamique propre et une plus grande autonomie pour évoluer vers des « sociétés de la connaissance ». La mise en place de nouveaux programmes de mobilité de chercheurs de type Programme Hubert Curien (PHC) avec des pays du Sud, en particulier africains, l’attractivité croissante et la montée en qualité constatée de programmes existants (par exemple le PHC « Maghreb »), doivent logiquement induire une augmentation des flux de co-publications.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7375,7 +7185,6 @@ La politique volontariste de partenariat avec les pays du Sud se traduit par un 
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 199 -->
 
 <!-- tableau id=p199-t164 pages=199 -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -7397,7 +7206,6 @@ La politique volontariste de partenariat avec les pays du Sud se traduit par un 
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -7421,7 +7229,6 @@ La politique volontariste de partenariat avec les pays du Sud se traduit par un 
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 201 -->
 
 <!-- tableau id=p201-t164 pages=201 -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -7443,7 +7250,6 @@ La politique volontariste de partenariat avec les pays du Sud se traduit par un 
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p202-t226 pages=202 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -7463,7 +7269,6 @@ La politique volontariste de partenariat avec les pays du Sud se traduit par un 
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 203 -->
 
 ### DÉPENSES FISCALES
 
@@ -7491,7 +7296,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7523,7 +7327,6 @@ Les principales mesures financées au moyen de ces augmentations concernent les 
 Enfin, en 2018, l’abaissement des taux de la réserve de précaution avait permis au ministère de financer en gestion des mesures nouvelles sans réduire les autres postes de dépenses. Ce financement en gestion a été reconduit en 2019 et fait l’objet d’une consolidation en PLF 2020. Cette mesure technique qui permet de présenter dès le PLF les montants qui seront versés aux opérateurs après application du taux de mise en réserve améliore la lecture du programme, mais n’a pas d'impact sur les montants nets qu'il est prévu de verser aux opérateurs ou au titre d'un dispositif.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 205 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -7559,7 +7362,6 @@ Le P172 est concerné par 3 transferts en PLF 2020 pour un montant net de +86k�
 - Un transfert à destination du P129 (-0,1 M€) correspond à la participation du programme à la création du Haut Conseil pour le Climat (financement d'un ETPT).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -7595,7 +7397,6 @@ Le P172 est concerné par 3 transferts en PLF 2020 pour un montant net de +86k�
 Les enveloppes de crédits sont ouvertes en AE=CP même pour des opérations qui s’articulent essentiellement autour d’équipement scientifique dont les AE engagées au titre d’une année sont couvertes en CP de façon «  glissante », sur une ou plusieurs années. Par ailleurs, la consommation d’AE et de CP 2019 n’est encore à ce stade qu’une prévision.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 207 -->
 
 Au présent PLF l’enveloppe destinée aux équipements scientifiques de la Guyane a été transférée vers le programme 162 « Interventions territoriales de l'État »  pour un PITE dédié (cf. sous-action 3 de l’action 1 « Pilotage et animation).
 
@@ -7622,7 +7423,6 @@ En cohérence avec les objectifs de la loi du 22 juillet 2013 relative à l’en
 Le montant prévu au titre des CPER intègre les contrats de développement des collectivités d’Outre-Mer (2  M€) et le contrat de plan interrégional État-régions (CPIER) Vallée de la Seine (3 M€), impliquant la région Normandie ainsi que l’Île-de-France qui émargent à la même enveloppe.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -7654,7 +7454,6 @@ Le montant prévu au titre des CPER intègre les contrats de développement des 
 Sur le programme 172 sont concernés par des restes à payer fin 2018 les transferts destinés à la programmation de l’Agence nationale de la recherche (ANR) , la TGIR internationale ESS, ainsi que des dispositifs (notamment CIFRE, CPER et contrat cadre pour la fourniture d’électricité) imputés sur l’action 1. Le calcul des CP à ouvrir s’appuie sur l’échéancier fourni par l’ANR donnant lieu à une couverture des AE initiales sur 5 années et la programmation des crédits alloués à ESS par la France. Sur l’action 1, les chiffres retenus sont ceux de l’exécution constatée les années précédentes.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 209 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7680,7 +7479,6 @@ Les dispositifs relevant de l’action 1 s’inscrivent dans ce cadre. On y trou
 Les divers dispositifs financés sur cette action sont décrits de façon plus détaillée dans la suite du PAP.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p210-t152 pages=210 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7722,7 +7520,6 @@ SOUS ACTION N° 2 – ACTION EUROPEENNE ET INTERNATIONALE : 7,685 M€
 L’action européenne et internationale dans le domaine de la recherche, le développement des partenariats scientifiques et la mise en place progressive d’un espace européen de la recherche bénéficient de 7,685 M€  (+3,2 M€) au titre de l’année 2020. Cette enveloppe finance les actions bilatérales ou multilatérales de stimulation de l’attractivité et d’appui à la mobilité, l’appui aux coopérations scientifiques prioritaires, le soutien à l’action scientifique et universitaire en faveur de la francophonie et les actions européennes liées à « Horizon 2020 ». Les moyens supplémentaires inscrits au PLF 2020, permettront au ministère de l’enseignement supérieur, de la recherche et de l’innovation, conformément aux préconisations du rapport conjoint de l’inspection générale des finances, de l’inspection générale de l’administration de l’éducation nationale et de la recherche et du Conseil général de l’économie, de l’industrie, de l’énergie et des technologies, de déployer un plan d‘action national pour renforcer la participation française au programme cadre européen de recherche et d’innovation (PCRI).
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 211 -->
 
 SOUS ACTION N° 3 – SOUTIEN A LA RECHERCHE : 125,094 M€ EN AE ET 123,430 M€ EN CP
 
@@ -7759,7 +7556,6 @@ Ces moyens renforcés permettent de financer :
 - la poursuite de programmes dans le domaine de l’environnement et de l’initiative « Make Our Planet Great Again » voulue par le Président de la République.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - d’autre part, les subventions de fonctionnement versées à diverses structures, acteurs relais de la politique de recherche du ministère comme l’Association Bernard Gregory ou à des programmes internationaux, tels la « Technical Support Unit » (TSU) du GIEC, le Groupe consultatif sur la recherche agronomique internationale (GCRAI) ou le Global Biodiversity Information Facility (GBIF) notamment, ou encore l’Établissement public du Palais de la Porte Dorée dont les crédits émanant du ministère chargé de l’enseignement supérieur et de la recherche sont regroupés sur programme 172. Ces crédits permettront également de financer des évènements exceptionnels tels l’exposition universelle de Dubai.
 
@@ -7784,7 +7580,6 @@ Ces crédits concernent les actions de communication et d’information conduite
 Le ministère chargé de la recherche a besoin de faire appel à des collaborateurs issus des organismes de recherche ou des établissements d’enseignement supérieur pour son pilotage stratégique. Dans ce cadre, il est amené à signer des conventions de mise à disposition contre remboursement de chercheurs ou d’enseignants-chercheurs, qui occupent des fonctions de directeurs scientifiques, de conseillers scientifiques ou de délégués régionaux à la recherche et à la technologie (DRRT). L’enveloppe enregistre une baisse de 0,114 M€ en raison d’un transfert vers le programme 129 « Coordination du travail gouvernemental » correspondant à la contribution du MESRI au secrétariat du Haut conseil pour le climat.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 213 -->
 
 SOUS ACTION N° 5 – ANIMATION SCIENTIFIQUE : 16,427 M€
 
@@ -7815,7 +7610,6 @@ Organisé dans toute la France, ce concours récompense et accompagne les meille
 Initiés en 1999, date de lancement des projets « Incubation et capital amorçage des entreprises technologiques », les incubateurs, répartis sur l'ensemble du territoire, sont actuellement 19 en activité. Ils sont financés par une subvention destinée à soutenir leur activité d’incubation. Ces incubateurs ont vocation à être, à terme, relayés soit par les sociétés d’accélération du transfert de technologie (SATT) soit par les agences régionales de l’innovation (ARI), mais leur intégration impliquant des montages financiers et juridiques complexes, celle-ci doit être envisagée selon des modalités progressives qui nécessitent le maintien d’une enveloppe spécifique sur l’action 1.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 SOUS ACTION N° 7 - DISPOSITIFS D’AIDE AUX JEUNES SCIENTIFIQUES : 60,216 M€
 
@@ -7846,7 +7640,6 @@ Les dispositifs de CST financés par le MESR sont les suivants :
 - le soutien aux acteurs nationaux de la CST, sur appel à projet : association des musées et centres pour le développement de la culture scientifique, technique et industrielle – AMCSTI, Planète Science, Association française de physique, association française d’astronomie, les Petits débrouillards etc.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 215 -->
 
 ### ACTION n° 02 11,0%
 
@@ -7892,7 +7685,6 @@ Les crédits programmés sur l’action 2 du programme 172 correspondent
 Les crédits  prévus au PLF 2020  sont détaillés dans le volet « opérateurs » du projet annuel de performance dans lequel l’ANR fait l’objet d’une présentation spécifique.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 11 0,9%
 
@@ -7941,7 +7733,6 @@ L’ambition de doter la France d'une stratégie autour de l'Open Science condui
 Afin d’accompagner le développement de l’Open Science au niveau national, européen et international, le MESRI a fait évoluer le dispositif de la Bibliothèque scientifique numérique (BSN). Il se transforme en Comité pour la Science ouverte, dont les missions sont de coordonner, d’impulser et d’accompagner les mutations vers et pour une Science ouverte, sur la base d’une stratégie définie et de favoriser l’Open Science (et notamment l’Open Access et l’Open Data) dans les thématiques des publications, données de la recherche, formation, évaluation, modèles d’acquisitions, archivage, services et outils en appui de la recherche, en lien avec le contexte européen et international. Le Comité pour la Science ouverte est également le premier cadre pour organiser la mutualisation : un cadre structuré de coopération organismes/universités et un programme d’actions concourant à la mise en place d’une politique nationale.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 217 -->
 
 Les programmes phares initiés et conclus ces dernières années sont poursuivis et adaptés et constituent autant d’exemples de mutualisation : ISTEX, le marché d’abonnements avec Elsevier, le soutien aux plates-formes de libre accès comme HAL, STAR (dépôt national des thèses électroniques), Open Edition, Persée, Métopes.
 
@@ -7982,7 +7773,6 @@ Les opérateurs du programme bénéficiaires de subventions pour charges de serv
 Les infrastructures de recherche sont des outils dont le premier objectif est de mener une recherche d’excellence et d’assurer une mission de service pour une ou plusieurs communautés scientifiques. Ces infrastructures constituent des outils de recherche mutualisés à la frontière des connaissances technologiques et scientifiques. Leur coût de construction et d’exploitation est tel qu’il justifie un processus de décision et de financement concerté au niveau national et éventuellement européen ou international.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La stratégie nationale des infrastructures de recherche a abouti en mai 2018, à l’issue d’un travail concerté avec l’ensemble des organismes et alliances de recherche, à la quatrième édition de la feuille de route nationale qui identifie 99 infrastructures labellisées par le comité directeur des TGIR. La diversité des outils et des dispositifs concernés a conduit à distinguer, selon les niveaux de décision politique et d’engagements financiers, trois catégories d’infrastructures : les organisations internationales (OI), les très grandes infrastructures de recherche (TGIR) et les infrastructures de recherche (IR). Chaque catégorie présente un mode de gouvernance et un pilotage différencié, les OI et les TGIR faisant de plus l’objet d’un suivi individualisé au niveau de l’État.
 
@@ -8021,7 +7811,6 @@ L’importance stratégique croissante du dispositif des infrastructures de rech
 - RENATER : 8,447 M€.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 219 -->
 
 Bien que partie intégrante des subventions pour charges de service public des opérateurs du programme, les crédits destinés aux très grandes infrastructures de recherches (TGIR) font l’objet d’un pilotage et d’un suivi particuliers (voir supra).
 
@@ -8078,7 +7867,6 @@ Bien que partie intégrante des subventions pour charges de service public des o
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Dépenses d’intervention : transferts aux autres collectivités (titre 6, catégorie 64) :
 
@@ -8102,7 +7890,6 @@ Les financements de GENCI pour l’année 2020 sont prévus à 39 M€. Ses ress
 Cette action concerne les moyens que les organismes de recherche doivent administrer pour gérer et optimiser leurs processus de production de connaissances et de technologies. Ils viennent en appui à l’activité de recherche et d’innovation pour assurer son efficacité et sa performance, sans se confondre avec elle.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 221 -->
 
 Cette action se matérialise par  des coûts indirects, a priori non imputables à un domaine de recherche particulier.
 
@@ -8158,7 +7945,6 @@ Face aux perspectives ouvertes par le décryptage du vivant par les technologies
 Les recherches scientifiques en sciences de la vie possèdent un fort potentiel de développement d’applications innovantes dans les domaines des biotechnologies, des technologies pour la santé, de la pharmaceutique, des industries de santé en général et de leurs interfaces avec la recherche clinique, des politiques de santé publique et de prévention et de la prise en charge des patients tout au long de leur parcours de soin. Les modalités d’action sont centrées sur le développement d’une approche pluridisciplinaire des objets de recherche, sur l’incitation à des partenariats scientifiques transdisciplinaires et sur l’ouverture vers la valorisation médicale et industrielle.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les opérateurs principaux de cette action sont le CNRS et l’INSERM, mais aussi les Instituts Pasteur et Curie et les différents groupements d’intérêt public de recherche relevant du domaine, en étroite collaboration avec les centres hospitaliers, les universités et écoles correspondantes. Cette action prend aussi en compte les recherches du CEA en sciences de la vie. Ces acteurs sont réunis au sein de l’alliance AVIESAN, créée en 2009, afin d’accroître les performances de la recherche française dans ces domaines. L’alliance favorise la cohérence et la créativité scientifique des grandes thématiques de recherche transversales à tous les organismes et établissements grâce à la coordination opérationnelle des projets, des ressources et des moyens. Cet effort est accompagné par le développement et la pérennisation des infrastructures nationales et européennes de recherche en biologie-santé et la mise en place de réseaux nationaux et internationaux en science de la vie et de la santé.
 
@@ -8195,7 +7981,6 @@ Contributions françaises à des organisations scientifiques internationales : 
 Le LEBM est composé de 25 États membres européens, deux États associés (Australie et Argentine) et deux États aspirants (Pologne et Lituanie). Il exerce ses activités selon quatre axes principaux  : recherche, formation à la recherche, développement de technologies de pointe et mise à disposition de services/bases de données auprès de la communauté scientifique. Il regroupe environ 1 700 agents scientifiques et administratifs sur six sites  : Heidelberg (Allemagne), où se trouvent son siège et le laboratoire principal, Hambourg (Allemagne), Grenoble (France), Hinxton (Angleterre), Monterotondo (Italie) et le dernier en date, Barcelone (Espagne). Le budget prévisionnel du LEBM pour l’année 2020 s’établit à 252,953 M€ en dépenses. La contribution française est fixée à 14,76 % du total des contributions des États membres.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 223 -->
 
 - Conférence européenne de biologie moléculaire (CEBM/EMBO) : 3,040 M€
 
@@ -8228,7 +8013,6 @@ Fondation reconnue d’utilité publique en 1898, l’Institut Pasteur de Lille 
 Les crédits prévus au PLF 2020 font l’objet d’une correction technique sans impact sur les crédits effectivement versés nets de mise en réserve qui sont stables par rapport à la gestion 2019.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - Institut Curie : 9,111 M€
 
@@ -8262,7 +8046,6 @@ Cette action concourt aussi au développement des méthodes, techniques et infra
 Les principaux opérateurs de cette action sont le CEA, le CNRS et l’INRIA, particulièrement engagés dans la coordination de la recherche avec les universités et les écoles d’ingénieurs. L’Alliance pour les sciences et technologies du numérique, ALLISTENE, promeut la concertation et la coordination de ces grands opérateurs, ainsi que les interactions avec les autres alliances. Elle accompagne la création de nouvelles infrastructures de recherche pour les sciences du numérique, comme l’intelligence artificielle et le calcul intensif, l’Internet des objets et l’informatique en nuage, la robotique et la réalité augmentée ainsi que les mathématiques.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 225 -->
 
 <!-- tableau id=p225-t204 pages=225 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8299,7 +8082,6 @@ Unité mixte de service placée sous la responsabilité conjointe du CNRS et de 
 Centre de l’UNESCO, le CIMPA est une association internationale créée à Nice en 1978. Son objectif est de promouvoir la coopération internationale au profit des pays en développement, dans le domaine de l’enseignement supérieur et la recherche en mathématiques et dans les disciplines connexes, l’informatique notamment. Les crédits prévus au PLF 2020 font l’objet d’une correction technique sans impact sur les crédits effectivement versés nets de mise en réserve qui sont stables par rapport à la gestion 2019.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 17 11,0%
 
@@ -8333,7 +8115,6 @@ Ces disciplines font largement appel aux très grandes infrastructures de recher
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 227 -->
 
 ### Dépenses de fonctionnement : subventions pour charges de service public (titre 3, catégorie 32) :
 
@@ -8370,7 +8151,6 @@ ITER est un projet de machine expérimentale visant à démontrer la faisabilit�
 L’ILL (Institut Laue-Langevin) est une société civile régie par une convention intergouvernementale entre la France, l’Allemagne et le Royaume-Uni. Douze autres États, européens pour l’essentiel, y contribuent également en tant que membres scientifiques. Ce centre de recherche international situé à Grenoble exploite un réacteur délivrant aux équipes scientifiques les faisceaux de neutrons les plus brillants du monde. Leader mondial des sources de neutrons, l’ILL connaît un grand rayonnement scientifique dans les sciences de la vie, de la santé, des matériaux avancés et pour l’étude de la matière.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le CNRS et le CEA, porteurs des parts françaises dans cette TGIR, se verront verser sous forme de subvention fléchée en titre 6 un montant de 15,461 M€ chacun.
 
@@ -8401,7 +8181,6 @@ La contribution française est apportée par le CNRS qui verse, sous forme de su
 XFEL, inauguré le 1er septembre 2017, est une nouvelle source de rayonnement X très cohérent et sous forme d’impulsions de très courte durée. Sa brillance sera 1 milliard de fois plus élevée que celle des meilleures sources classiques de rayonnement X. Ces flashs permettront des expériences inédites : comme la visualisation directe des mouvements atomiques et les analyses temporelles, l’imagerie de particules individuelles et la détermination de la structure de macromolécules, structure atomique des virus. Cette installation est complémentaire de l’ESRF et de SOLEIL.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 229 -->
 
 La participation française sera apportée à parts égales par le CNRS et le CEA, sous forme de subvention fléchée en titre 6, d’un montant de 1,360 M€ chacun.
 
@@ -8427,7 +8206,6 @@ L’alliance de recherche pour l’environnement ALLENVI (alimentation, eau, cli
 L’action s’appuie largement sur de grandes infrastructures de recherche nationales, européennes (notamment ESFRI) et internationales pour les observations et expérimentation des milieux naturels  (terre interne, atmosphère, océans, eaux, surfaces continentales, écosystèmes et biodiversité) et sur des programmes de recherche internationaux (World Climate Research Programme - WCRP et le programme mondial « Future Earth » dont une partie du secrétariat exécutif est porté par la France).
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Cette action contribue également aux sciences de l’univers et, avec l’action 13 (cf. supra), aux programmes, infrastructures et participations françaises aux projets internationaux dans le domaine de l’astronomie et de l’astrophysique. Dans ce domaine, l’enjeu des prochaines décennies sera de répondre aux grandes questions sur la nature de la matière noire et de l’énergie noire, de décrire la formation et l’évolution des premières étoiles, galaxies et trous noirs et de caractériser les exoplanètes, ouvrant parallèlement la voie à des recherches en exobiologie. Le CNRS est le principal opérateur des instrumentations de pointe concernées comme celles portées par l’Observatoire européen austral (European Southern Observatory – ESO ; organisation internationale) dont le futur projet phare est le très grand télescope en construction au Chili, l’E-ELT (European Extremely Large Telescope). L’action repose également sur d’autres très grandes infrastructures de recherche multilatérales parmi lesquelles l'IRAM (Institut radioastronomique millimétrique) dont la plus grande part des antennes se situe sur le sol français
 
@@ -8474,7 +8252,6 @@ L’observatoire européen austral (European Southern Observatory, ou ESO), prem
 - Centre européen de prévisions météorologiques à moyen terme (CEPMMT) : 8,137M€
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 231 -->
 
 Le CEPMMT (European Centre for Medium-Range Weather Forecasts, ou ECMWF) est une organisation intergouvernementale soutenue par 22 États membres européens et 12 autres États coopérants. Les principaux objectifs du CEPMMT sont le développement de méthodes numériques pour la prévision météorologique à moyen terme, l’élaboration régulière de prévisions à moyen terme sur l’Europe et la mise à disposition de ces prévisions aux services météorologiques des États membres, la recherche scientifique et technique dans le but d’améliorer ces prévisions, la collecte et l’archivage de données météorologiques. Le budget prévisionnel du CEPMMT pour l’année 2020 devrait atteindre 78,472 M£ en dépenses, dont 73,792 M£ de dépenses opérationnelles. La contribution de la France représentera 14,310 % des contributions des États membres en 2020.
 
@@ -8512,7 +8289,6 @@ Les sciences humaines et sociales (SHS) sont indispensables pour comprendre les 
 La structuration du domaine SHS est une priorité qui suppose une coordination et une répartition des rôles entre les établissements d'enseignement supérieur (universités et écoles) et les organismes de recherche (e.g. CNRS, INED), et donc une politique active de contractualisation. Cette coordination est la mission essentielle de l'alliance de recherche ATHENA.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Pour accomplir leurs missions de recherche, accroître le caractère vérifiable de leurs hypothèses et augmenter leur impact économique, sociétal et culturel, les SHS doivent pouvoir s'appuyer, non seulement sur l’accès aux «  terrains » et aux bibliothèques, mais aussi sur des banques de données textuelles, iconographiques et statistiques (par exemple au travers d’enquêtes longitudinales). C'est la raison pour laquelle elles recourent, de façon croissante, à de très grandes infrastructures de recherche (Humanum, Progedo), à la fois dans le domaine des humanités à l’instar du domaine des « humanités numériques » à la croisée des SHS et de l'informatique aujourd'hui en plein développement et dans celui des sciences sociales (infrastructures de données relatives au vieillissement, à la situation économique des citoyens et à leurs représentations idéologiques). La convergence et l’« appariement » entre ces dernières infrastructures au niveau européen (par exemple SHARE et ESS dans la feuille de route ESFRI) et les banques de données concernant l'état de santé et les contextes environnementaux ouvrent, en Europe, un terrain d’étude prometteur pour la prochaine décennie.
 
@@ -8553,7 +8329,6 @@ Centre pour la recherche économique et ses applications (CEPREMAP) : 1,190 M€
 Le CEPREMAP est une association née en 1967 de la fusion de deux centres, le CEPREL et le CERMAP, pour éclairer la planification française grâce à la recherche économique. Sa mission est d’assurer une interface entre le monde académique et les administrations économiques. Il est à la fois une agence de valorisation de la recherche économique auprès des décideurs, et une agence de financement de projets dont les enjeux pour la décision publique sont reconnus comme prioritaires. Les programmes de recherche sont au nombre de 5 : « La politique macroéconomique en économie ouverte », « Travail et emploi », « Économie publique et redistribution », « Marchés, firmes et politique de la concurrence », « Commerce international et développement ». Les crédits prévus au PLF 2020 font l’objet d’une correction technique sans impact sur les crédits effectivement versés nets de mise en réserve qui sont stables par rapport à la gestion 2019.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 233 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -8605,7 +8380,6 @@ Le CEPREMAP est une association née en 1967 de la fusion de deux centres, le CE
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Note 1: Les montants inscrits en PLF 2020 ne peuvent pas être directement comparés aux montant LFI 2019 en raison d'une correction technique sans impact sur les crédits effectivement versés nets de mise en réserve.
 
@@ -8641,7 +8415,6 @@ Note 4: Le total des crédits de catégorie 32 "subvention pour charge de servic
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 235 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -8675,7 +8448,6 @@ Il est prévu la fusion des opérateurs INRA et IRSTEA avec effet au 1er janvier
 Il n'y a pas d'ETPT rémunérés par ce programme qui ne présente pas de crédits de titre 2.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p236-t139 pages=236 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -8696,7 +8468,6 @@ Il n'y a pas d'ETPT rémunérés par ce programme qui ne présente pas de crédi
 Rappel du schéma d’emplois 2020 en ETP
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 237 -->
 
 ## OPÉRATEURS
 
@@ -8744,7 +8515,6 @@ Concernant les locaux, les travaux de rénovation du Grand Palais qui auront lie
 Les crédits SCSP prévus au PLF 2020 font l’objet d’une correction technique sans impact sur les crédits effectivement versés nets de mise en réserve qui sont stables par rapport à la gestion 2019.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -8777,7 +8547,6 @@ Un contrat d’objectifs et de performance est conclu entre l’ANR et l’État
 - L’analyse d’impact et l’ouverture des données : il s’agit de faciliter l’accès aux données de soumission et de financement et de décrire les effets des différentes modalités de financement de l’ANR sur le paysage scientifique et leurs retombées dans la société.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 239 -->
 
 - La qualité du service rendu : l’objectif est de s’engager dans une véritable démarche de dialogue avec les publics utilisateurs ainsi qu’avec les parties prenantes de l’agence et de développer une communication pédagogique afin d’augmenter la satisfaction des communautés.
 
@@ -8817,7 +8586,6 @@ Les crédits SCSP prévus au PLF 2020 font l’objet d’une correction techniqu
 De même les crédits de transfert prévus au PLF 2020 font aussi l’objet d’une correction technique sans impact sur les crédits versés. Ainsi, malgré la baisse apparente, la dotation d’intervention effectivement versée à l’ANR sera en progression de 30 M€ en AE par rapport à celle de 2019. Le niveau des crédits de paiements CP effectivement versés baisse en raison de la fin du plan d'apurement des éditions antérieures à 2010. Ce plan d'apurement se terminant, les besoins de CP diminuent car ils ne concernent que les éditions récentes d'AAP. Les crédits demandés couvrent les besoins de décaissement prévisionnels de l'agence concernant les éditions les plus récentes.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -8863,7 +8631,6 @@ L’activité de l’établissement s’articule autour d’un triptyque combina
 Afin de remplir ses missions de service public et d’appui technique, le BRGM dispose d’un réseau régional couvrant les 13 régions métropolitaines et les 5 départements et régions d’outre-mer (DROM), et de ses antennes en Nouvelle-Calédonie et Polynésie française. Avec l’appui des spécialistes du centre scientifique et technique d’Orléans, le personnel en région réalise chaque année près de 700 projets et interventions pour répondre aux besoins des collectivités territoriales, des agences d’objectifs, des entreprises et de l’État. De plus, avec ses 4 unités territoriales après-mines, le BRGM couvre l’ensemble des bassins miniers pour sa mission de prévention et de sécurité minières. Depuis 2006, le BRGM est labellisé « Institut Carnot » pour ses recherches partenariales avec des filières industrielles et des entreprises de toutes tailles. Par ailleurs, l’arrêté relatif aux activités du BRGM en lien avec l’enseignement supérieur dit « BRGM campus », publié le 21 juillet 2016, lui confie des missions en matière de formation initiale. A travers « BRGM Formation » l’établissement propose aux entreprises, collectivités et administrations un catalogue de formation professionnelle couvrant l’ensemble de ses domaines de compétence.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 241 -->
 
 Le BRGM mène une politique active de partenariats concrétisée par de nombreux accords signés avec des universités, des établissements publics, des collectivités territoriales, des agences d’objectif, des industriels et des États. Il est membre fondateur de l’alliance ALLENVI (Alliance pour l’environnement) et a rejoint l’Alliance nationale de coordination de la recherche pour l’énergie (ANCRE). Il participe à la dynamique des pôles de compétitivité dont AVENIA (Pau), EAU (Montpellier), DREAM (Orléans), HYDREOS (Strasbourg).
 
@@ -8913,7 +8680,6 @@ Enfin, l’année 2018 a été marquée par la finalisation du SPSI 2018-2022. V
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 Les crédits prévus au PLF 2020 sur le P172 font l’objet d’une correction technique sans impact sur les crédits effectivement versés nets de mise en réserve qui sont stables par rapport à la gestion 2019.
 
@@ -8940,7 +8706,6 @@ Créé par l’ordonnance constitutive du 18 octobre 1945, le CEA est un étab
 Le cadre stratégique des activités du CEA s’inscrit autour de cinq axes : la dissuasion, la transition énergétique, la transition numérique et les technologies pour la médecine du futur, en s’appuyant sur une recherche d’excellence.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 243 -->
 
 Dans le cadre des lois de programmation militaire, la Direction des applications militaires du CEA conduit les programmes qui garantissent la pérennité de la dissuasion nucléaire française, et porte une mission de sécurité globale, notamment pour la surveillance des traités de non-prolifération et la lutte anti-terrorisme.
 
@@ -8961,7 +8726,6 @@ Le CEA est un acteur de la recherche mondiale sur la fusion par confinement magn
 Dans le domaine de la transition numérique, le CEA a pour objectifs de développer les technologies diffusantes en utilisant l’ensemble des compétences de l’organisme et de les transférer vers l’industrie, afin de contribuer au redressement / développement industriel de pays. Les principaux domaines concernés sont la microélectronique et les technologies de l’information à travers les systèmes numériques, les technologies logicielles et la cybersécurité.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 La microélectronique , au cœur de la transition numérique, présente trois défis à relever dans le cadre d’une approche globale (matérielle, logicielle, usage) : l’augmentation de la puissance de calcul avec l’atteinte des finesses de gravure ultime pour la réalisation des composants électroniques ; la consommation énergétique avec aujourd’hui près de 10 % de la consommation mondiale d’électricité destinée au numérique ; la révolution numérique basée sur  l’internet des objets et les systèmes connectés. Le CEA poursuivra ainsi le plan d’investissements sur la ligne 300  mm du CEA-LETI (dont la phase 2b a été lancée en 2019), dans le cadre du plan « Nano 2022 », afin d’être en capacité de mener une R&D de pointe et de répondre aux demandes des leaders du domaine. Il fera progresser les technologies quantiques en s’appuyant sur les partenaires académiques grenoblois et francilien. Il poursuivra également les développements sur le processeur neuro-morphique dédié à l’intelligence artificielle embarquée.
 
@@ -9009,7 +8773,6 @@ Le CEA est enfin membre fondateur de quatre alliances nationales de recherche da
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 245 -->
 
 Le tableau supra n’intègre qu’une partie des financements dédiés au CEA, en majorité au titre de son activité civile.
 
@@ -9024,7 +8787,6 @@ Enfin, la subvention versée sur le programme 191 par le ministère des armées
 Le CEA bénéficiera également en 2020 de financement du programme d’investissements d’avenir dans le cadre de plusieurs projets structurants, dont la construction du réacteur Jules Horowitz et le plan « Nano 2022 ».
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9073,7 +8835,6 @@ Cette vision est désormais déclinée dans une nouvelle version du document d�
 Le contrat d’objectifs et de performance (COP) 2014-2018 a été signé en septembre 2014. Articulé autour de 4 ambitions, il s’appuie sur les acquis du précédent COP, notamment en matière de qualité des productions scientifiques et met davantage l’accent sur les impacts des actions conduites par le centre et sur ses partenariats. La 4ème partie prend acte du maintien de la comptabilité privée au Cirad (l’arrêté fixant le cadre financier et comptable du CIRAD a été signé en mai 2017), présente ses engagements afin de pérenniser son modèle économique et comporte, conformément au souhait des tutelles, un plan d’action sur les fonctions support, approuvé par le CA le 20 octobre 2015.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 247 -->
 
 La durée du prochain COP sera quadriennale (2019-2022), pour permettre la bonne articulation avec l’évaluation HCERES (prévue en 2021-2022). Les négociations ont été initiées au premier semestre 2019, pour un vote par le CA de décembre 2019. La réunion de lancement du COP s’est tenue le 26 mars 2019.
 
@@ -9113,7 +8874,6 @@ A la suite de la Cop21, le Cirad a participé activement au lancement de l’ini
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 Outre une correction technique sans impact sur les crédits effectivement versés nets de mise en réserve, le CIRAD fait l'objet d'une mesure de soutien de +700k€.
 
@@ -9144,7 +8904,6 @@ Fondé en 1939, le Centre national de la recherche scientifique est un établiss
 - de développer l'information scientifique et l'accès aux travaux et données de la recherche, en favorisant l'usage de la langue française ;
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 249 -->
 
 - d'apporter son concours à la formation à la recherche et par la recherche ;
 
@@ -9175,7 +8934,6 @@ Suite à un travail approfondi avec le MESRI, le CNRS a fait approuver un nouvea
 Enfin, l’année 2018 a été marquée par la création de la fondation partenariale « Fondation CNRS ». Cette nouvelle structure aura pour objet de contribuer directement ou indirectement au développement et à la promotion de l’établissement, dans tous les domaines correspondants à ses missions, ainsi que de la recherche scientifique et technologique, en France comme à l’international. Les moyens d’action de la fondation seront notamment :
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 - le financement de projets de recherche, de développements technologiques, d’expertises, dans tous les domaines de la science ;
 
@@ -9243,7 +9001,6 @@ Enfin, l’année 2018 a été marquée par la création de la fondation partena
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 251 -->
 
 La hausse des crédits demandés au PLF 2020 permettra de financer des mesures salariales et en particulier les mesures PPCR (parcours professionnels, carrières et rémunérations ) de 2020. La hausse inclut également une mesure technique de consolidation de redéploiements réalisées en gestion 2019.
 
@@ -9270,7 +9027,6 @@ La différence de SCSP entre le tebleau de financement et le compte de résultat
 Genopole est un groupement d’intérêt public (GIP) créé en 2002 composé de douze membres : l’État (représenté par le ministère de l’enseignement supérieur, de la recherche et de l’innovation), la région Île-de-France, le département de l’Essonne, la communauté d’agglomération d’Évry Centre Essonne devenue Grand Paris Sud , la ville d’Évry devenue Evry-Courcouronnes, l’université d’Évry – Val d’Essonne, l’université Paris-Sud, le Commissariat à l’énergie atomique et aux énergies alternatives (CEA), l’Institut national de la santé et de la recherche médicale (Inserm), l’association française contre les myopathies – Téléthon, le Centre hospitalier sud-francilien et la société d’économie mixte Génopole.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 Selon sa convention constitutive, Genopole constitue un pôle de recherche et de développement économique, industriel et technologique dans le domaine des sciences biologiques, en particulier de la génomique et des biotechnologiques, et susceptible d’intervenir sur l’ensemble du territoire national.
 
@@ -9306,7 +9062,6 @@ Les crédits prévus au PLF 2020 font l’objet d’une correction technique san
 La différence de SCSP entre le tableau de financement et le compte de résultat est liée à l'application de la réserve de précaution.
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 253 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9353,7 +9108,6 @@ Il s’agit pour l’institut d’appuyer l’État, les collectivités territo
 Il s’agit de sensibiliser à la démarche scientifique et aux activités menées par l’Ifremer, de diffuser les résultats de travaux de recherche initiés et conduits par les chercheurs vers le grand public, les écoles, les acteurs professionnels, les associations, directement ou par l’intermédiaire des médias. Cela inclut la production, bancarisation puis mise à disposition des données environnementales produites par l’institut, et, en retour, le recueil par l’institut des questions posées par la société.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 La deuxième ambition de l’institut est naturellement d’ordre scientifique : l’institut entend concevoir, développer et mettre en œuvre un projet scientifique ambitieux pour réunir les éléments nécessaires pour comprendre et prévoir l’évolution de l’océan à l’horizon 2100. Il s’agit de décrypter les processus d’évolution et de modéliser le système océan (colonne d’eau, sédiments et écosystèmes de manière couplée) aux échelles décennales à centennale.   Au cours de la dernière décennie, avec la prise de conscience du changement global, il est apparu que ces enjeux exigeaient de nouvelles connaissances pour appréhender les modifications profondes du milieu marin : élévation de la température, acidification, évolution des écosystèmes, évolution de la cryosphère, etc. L’étude et la compréhension de ces phénomènes sont d'autant plus cruciales que la plupart d'entre eux sont en accélération et qu'il n'existe ni compréhension globale des processus en cours, ni évaluation de la résilience des écosystèmes par rapport à ces changements rapides, ni enfin de solutions évidentes d'adaptation de moyen ou long terme.  Le projet est construit sur des choix d’enjeux scientifiques dictés par l’élargissement du champ des connaissances nécessaires pour appréhender l'océan, l’évolution du paysage de la recherche, l’exigence de la société et de l’État en matière d’aide à la décision.
 
@@ -9392,7 +9146,6 @@ Ce qui est visé est la création d’un état d’esprit pour insérer l’inno
 L’institut a pour quatrième ambition de jouer un rôle de catalyseur pour les sciences et technologies marines françaises en s’affirmant comme une tête de réseau, acteur des politiques de site et facteur de mutualisation entre les divers acteurs, en réponse aux défis des transitions en cours dans le contexte international. A cela s’ajoutent, cela va sans dire, un rôle de consolidation du fonctionnement de la flotte océanographique française désormais unifiée et adossée à l’Ifremer tout en bâtissant un schéma d’évolution de cette flotte qui assure sa pérennité et sa qualité opérationnelle au service de la science et de la technologie, et un rôle de concepteur et gestionnaire d’infrastructures de recherche dans le domaine océanique.
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 255 -->
 
 Enfin, le modèle développé par l’institut est perçu comme original et attractif par ses partenaires européens et internationaux. Il suscite la curiosité du fait de l’alliage de thématiques et de missions aussi diverses. Au vu de ces atouts, l’ambition de l’institut est de s’imposer comme l’un des leaders internationaux en sciences marines en utilisant tout à la fois sa diversité, sa présence sur l’ensemble de la planète et sa reconnaissance en matière d’infrastructures marines.
 
@@ -9428,7 +9181,6 @@ L'augmentation des crédits prévus au PLF 2020 sur le P172 permettra de finance
 La différence de SCSP entre le tableau de financement et le compte de résultat est liée à l'application de la réserve de précaution.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9467,7 +9219,6 @@ Fort de ses douze années d’existence, l’IHEST a peu à peu constitué un r�
 A la demande de sa tutelle, l’institut organise également une université d’été, des formations courtes «  Les Ateliers de l’IHEST », des rencontres ouvertes au public « Paroles de chercheurs ».
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 257 -->
 
 <!-- tableau id=p257-t150 pages=257 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -9507,7 +9258,6 @@ Régi par le décret n° 86-382 du 12 mars 1986, l’Institut national d’étud
 La recherche ayant pour objet l'étude des populations sous tous leurs aspects constitue la principale mission de l’Ined. Des travaux relatifs à l’étude de la conjoncture démographique nationale et internationale et de ses évolutions sont notamment conduits, dans une approche multidisciplinaire croisant les phénomènes démographiques proprement dits (nuptialité, fécondité, mortalité, migrations) et la démographie appliquée à la vie sociale, l'économie, la santé publique, la géographie humaine, l'histoire. Dans le cadre de sa mission de recherche scientifique, l’Institut a pour responsabilité d’assurer la collecte et la diffusion de l’information, tant française qu’internationale, relevant de son champ d’activité ainsi que d’apporter son concours à la formation à la recherche et par la recherche dans les domaines de sa compétence.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 Les activités scientifiques de l’Ined s’organisent autour de 10 unités thématiques de recherche, trois pôles méthodologiques (approche biographique et multi-niveaux,  perspectives internationales, vieillesses et vieillissements) et 5services d’appui à la recherche (enquêtes et sondages, méthodes statistiques, informatique et systèmes d’information, documentation, bibliothèque et archives, et éditions). Les orientations scientifiques se concrétisent par des projets de recherche collectifs (les projets phares, au nombre d’une trentaine, bénéficient de l’essentiel des moyens humains et financiers de l’institut et associent un ou plusieurs partenaires extérieurs, français ou étrangers) auxquels s'ajoutent les projets personnels des chercheurs (dits projets simples, relatifs à des recherches émergentes ou expérimentales encore non affiliées à des projets phares ou à des projets ponctuels correspondant à des contrats de courte durée).
 
@@ -9524,7 +9274,6 @@ Surtout, l’Ined est engagé dans le projet du Campus Condorcet Paris-Aubervill
 Le contrat d’objectifs et de performance entre l’État et l’Ined fixe, pour la période quinquennale 2016-2020, les cinq orientations de l’établissement en cohérence avec les grandes orientations stratégiques de l’État : réussir l’implantation sur le campus Condorcet ; renforcer l’engagement européen et les actions à l’international pour développer les activités et pérenniser les partenariats ; développer la valorisation des travaux de l’Ined ; investir dans les données et les infrastructures de recherche ; poursuivre la modernisation de la gestion de l’Ined et consolider les financements.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 259 -->
 
 <!-- tableau id=p259-t150 pages=259 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -9566,7 +9315,6 @@ Les crédits demandés au PLF 2020 sont en hausse principalement afin de finance
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 ### INRAE - INSTITUT NATIONAL POUR LA RECHERCHE EN AGRICULTURE, ALIMENTATION ET ENVIRONNEMENT
 
@@ -9593,7 +9341,6 @@ Dans le cadre de la mise en place des communautés d’universités et établiss
 L’ambition scientifique de l’établissement est renouvelée dans le cadre de la fusion et sera notamment décrite dans son plan stratégique en cours de construction durant l’année 2020. A ce jour, le plan stratégique de l’INRA réactualisé en 2016 met en lumière les priorités scientifiques à horizon 2025, parmi lesquels la sécurité alimentaire mondiale, identifiée comme défi majeur. Le document d’orientation stratégique d’Irstea de 2018 identifie comme enjeux et défis la nécessité d’une gestion adaptative sous la contrainte du changement global.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 261 -->
 
 Cette ambition est également déclinée au sein des contrats d’objectifs et de performance (COP) de l’INRA et d’IRSTEA pour la période 2017-2021. Le COP de l’INRA reste toujours d’actualité et est structuré autour de 6 axes, comportant chacun des indicateurs et des livrables :
 
@@ -9649,7 +9396,6 @@ Le nouvel établissement fusionné lancera les travaux courant 2020, afin de pos
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 Les données budgétaires 2020 présentées sont établies après fusion INRA-IRSTEA.
 
@@ -9681,7 +9427,6 @@ Régi par le décret n° 85-831 du 2 août 1985 modifié par le décret n° 2014
 Inria est un institut de recherche composé de 8 centres de recherche répartis sur le territoire national (Paris, Saclay, Lille, Rennes, Bordeaux, Grenoble, Nancy, Sophia-Antipolis), et repose sur un modèle organisationnel agile et original  : l’équipe-projet (EP). Une équipe-projet rassemble classiquement de 10 à 30 personnes autour de quelques chercheurs permanents et d’une feuille de route de recherche et d’innovation. Elle est créée pour une durée courte (4 ans, renouvelable deux fois) et fréquemment évaluée. Ce modèle ressemble à celui de laboratoire au sens anglo-saxon du terme, mais présente l’avantage d’être plus pérenne car ne repose pas sur un seul chercheur permanent. Ce modèle, éprouvé depuis plus de 50 ans, favorise la prise de risque scientifique, notamment à travers l’interdisciplinarité et les partenariats industriels, promeut le développement de technologies qui sont souvent au cœur de l’activité scientifique, et accompagne les démarches entrepreneuriales. Inria compte 200 EP environ.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 263 -->
 
 Le comité du HCERES qui a évalué INRIA en 2018 a souligné l’excellence reconnue de l’Inria tant dans la production scientifique que dans les activités de transfert et d’innovation. Les principales faiblesses dégagées par le comité sont liées, d’une part à la gouvernance et au pilotage (organisation des fonctions supports, modèle financier, stratégie immobilière, etc.), et d’autre part, au positionnement européen et international de l’organisme (stratégie inaboutie, visibilité à améliorer).
 
@@ -9716,7 +9461,6 @@ La politique scientifique d’Inria vise à concentrer les moyens sur des action
 - Veiller à une meilleure prise en compte de la politique d’établissement dans les processus d’évaluation : l’évaluation des équipes-projets et des chercheurs prendra en compte les contributions et implications sur l’ensemble des axes stratégiques mentionnés ci-dessus.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 ### Renforcer l’impact économique d’Inria
 
@@ -9749,7 +9493,6 @@ Cette politique de site passe par un véritable dialogue stratégique et par la 
 Plus généralement, Inria se pense collectivement comme un outil au service de l’accompagnement de politiques publiques : le renforcement de l’impact des actions d’Allistène, dont le positionnement doit être précisé, la coordination de plans publics (comme le volet recherche du Plan Intelligence Artificielle), le renforcement des actions de médiation et des liens avec l’Education nationale, la priorité stratégique donnée au rapprochement avec le Ministère des Armées et les acteurs régaliens de la sécurité, ou encore la participation au Plan national pour la Science Ouverte s’inscriront dans ce cadre. D’autres politiques publiques pourront être concernées.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 265 -->
 
 <!-- tableau id=p265-t230 pages=265 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -9791,7 +9534,6 @@ Créé en 1964, l’INSERM est un établissement public à caractère scientifiq
 L’INSERM est entièrement dédié à la santé de l’homme. En effet, ses recherches ont pour vocation l’étude de toutes les maladies, des plus fréquentes aux plus rares, à travers ses travaux de recherches biologiques, médicales et en santé des populations, en partenariat étroit avec les autres établissements de recherche publics ou privés et les hôpitaux. La mission première de l’INSERM est de faciliter les échanges entre la recherche fondamentale, la recherche clinique, la recherche thérapeutique ou diagnostique et la recherche en santé publique.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 En se dotant d’une organisation sous forme d’instituts thématiques multi-organismes (ITMO), l’organisme est devenu l’acteur institutionnel national de la coordination de l’ensemble des programmes de recherche biomédicale. Dans ce cadre, l’Alliance nationale pour les sciences de la vie et de la santé, Aviesan, a été créée par convention de coopération signée en 2009 par l’INSERM et huit autres partenaires (CNRS, CEA, INRA, INRIA, IRD, Conférence des présidents d’universités, Conférence des directeurs généraux de CHU et Institut Pasteur). Elle permet d’établir une stratégie globale en recherche dans les sciences de la vie et de la santé ainsi qu’une cohérence en matière de programmation, notamment des agences de financement (Agence nationale de la recherche (ANR), Institut National du Cancer (INCa)). Elle permet également dans une concertation au cas par cas avec les acteurs impliqués (universités, CHU, organismes) de s’accorder sur une politique de site construite en partenariat.
 
@@ -9808,7 +9550,6 @@ De nombreux partenariats ont également été noués avec le milieu associatif (
 En outre, l’INSERM en son nom ou pour le compte d’Aviesan participe activement aux volets recherche de plusieurs plans nationaux de santé : cancer (avec la mise en œuvre des mesures du plan cancer 3, en coordination avec l’INCa), Maladies neuro-dégénératives, Résistance antimicrobienne, France Médecine Génomique 2025, animation du réseau Stratégie Autisme....
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 267 -->
 
 Concernant les investissements d’avenir, l’INSERM est impliqué dans les infrastructures nationales en biologie-santé (coordonne 3 infrastructure : HIDDEN, F-CRIN et Ingestem et est partenaire de 13 autres infrastructures nationales (dont Constance, ECell Frisbi, IDMIT, Celfedia…), dans les instituts hospitalo-universitaires, les cohortes, les Instituts de Recherche Technologique (IRT), démonstrateur pré-industriel et est étroitement associé aux projets portés par les universités (Initiatives d’excellence (IDEX), laboratoires d’excellence (LABEX)) dans les domaines concernant l’institut.
 
@@ -9848,7 +9589,6 @@ Horizon 2020 : l’Inserm se positionnait au 1er rang en termes de coordination
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 Les crédits demandés au PLF 2020 sont en hausse principalement afin de financer les mesures 2020 du protocole PPCR (parcours professionnels, carrières et rémunérations). Le montant demandé prend également une mesure technique de consolidation de redéploiements réalisés en gestion 2019.
 
@@ -9879,7 +9619,6 @@ L’Institut polaire français Paul-Emile Victor (IPEV) est une agence de moyens
 L’IPEV est un groupement d’intérêt public (GIP) créé en janvier 1992 et composé de 7 membres (suite à la dissolution de l’association des expéditions polaires françaises) : l’État représenté respectivement par le ministère chargé de la recherche et le ministère chargé des affaires étrangères, le CNRS, l’IFREMER, le CEA, Météo-France, le CNES et les Terres australes et antarctiques françaises (TAAF). En 2014, ce GIP a été renouvelé pour une période de 12 ans  ; il ne dispose pas de contrat d’objectifs et de performance.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 269 -->
 
 Pour répondre à ces missions, l’IPEV dispose de 6 bases scientifiques permettant d’offrir de bonnes conditions de travail aux équipes de recherche (1 en Arctique, 3 en Subantarctique et 2 en Antarctique dont la Très grande infrastructure de recherche (TGIR) Concordia)
 
@@ -9915,7 +9654,6 @@ Les crédits prévus au PLF 2020 font l’objet d’une correction technique san
 La différence de SCSP entre le tableau de financement et le compte de résultat est liée à l'application de la réserve de précaution.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9948,7 +9686,6 @@ L’IRD est une communauté riche de plus de 2 000 agents (851 chercheurs et 1�
 Pour conduire son action, il est structuré en trois grands pôles : Science ; Développement, enjeux globaux et partenariats ; et Appui à la recherche et au rayonnement scientifique international. Son dispositif de recherche s’appuie sur 72 unités de recherche.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2020 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 271 -->
 
 Afin d’organiser ses collaborations, l’IRD s’appuie sur un réseau de représentations à l’étranger, en Outre-mer français, et auprès d’organisations internationales et européennes. Grâce à ce réseau, l’Institut peut mettre la coopération scientifique avec les pays en développement (PED) au cœur de la stratégie nationale et européenne de la recherche et de l’aide au développement. Ce réseau s’inscrit dans une dynamique de mutualisation avec les organismes français d’enseignement supérieur et de recherche (CIRAD, CNRS, universités...).
 
@@ -9980,7 +9717,6 @@ L’inscription de l’IRD dans le paysage français de la recherche passe égal
 Une part de la hausse des crédits correspond à une mesure technique de consolidation de financements réalisés en gestion 2019.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9999,7 +9735,6 @@ Une part de la hausse des crédits correspond à une mesure technique de consoli
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 273 -->
-<!-- entete-page: PROGRAMME 193 -->
 
 # Recherche spatiale
 
@@ -10018,7 +9753,6 @@ Une part de la hausse des crédits correspond à une mesure technique de consoli
 <!-- /sommaire -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Recherche spatiale Programme n° 193 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -10047,7 +9781,6 @@ Le programme multilatéral du CNES tel qu’il figure au contrat d’objectifs e
 L’industrie spatiale européenne s’est fortement structurée ces dernières années avec l’émergence d’un maître d’œuvre principal pour les lanceurs (ArianeGroup, alliance d’Airbus et du motoriste Safrandont la filiale Arianespace est l’opérateur des lancements depuis le Centre Spatial Guyanais), et de trois maîtres d’œuvre concurrents (Airbus Defence & Space (ADS), Thales Alenia Space (TAS) et l’allemand OHB - Orbitale Hochtechnologie Bremen) pour les systèmes satellitaires. Aussi les agences spatiales ont surtout vocation à assurer la maîtrise d’ouvrage des programmes, la préparation du futur et le soutien à l’excellence technique, en veillant à ce que l’industrie reste à la fois compétitive, innovante et compétente. L’intensité de la concurrence portée par des industriels américains soutenus par la puissance publique au moyen de commandes et d’aides au développement et l’émergence de puissances spatiales, autrefois peu ouvertes à l’exportation, telles que la Chine, l’Inde, le Japon ou Israël, plaident en faveur d’un soutien pérenne de l’État à l’industrie spatiale. C’est plus particulièrement le cas pour le secteur des télécommunications, où les industriels français sont parmi les leaders mondiaux et font l’objet d’une très forte compétition internationale (USA, Royaume-Uni et Allemagne) alors que l’on connaît depuis quelques années un ralentissement de la demande de satellites traditionnels en orbite géostationnaire. Il faut en effet rappeler que la France réalise plus de la moitié de son chiffre d’affaires sur le marché concurrentiel privé, alors que les autres industriels européens et internationaux sont davantage tournés vers leur marché institutionnel. Cette particularité française, qui permet de maintenir une industrie performante et compétitive de la manière la plus efficiente possible pour l’État (comme soutien et comme utilisateur) doit être préservée. Enfin, l’émergence de nouveaux modèles économiques qui encouragent la diffusion gratuite de données et les projets de méga-constellations en orbite basse, tant pour les télécoms que pour l’observation de la Terre, bouleversent les équilibres traditionnels : les pouvoirs publics doivent assurer un suivi vigilant de ces évolutions.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Recherche spatiale Programme n° 193 275 -->
 
 Les programmes engagés dans le cadre de l’Agence spatiale européenne (ESA) et du programme d’Investissements d’avenir (PIA) relatifs à la nouvelle génération de satellites de télécommunications utilisant une propulsion tout électrique se poursuivent. L’objectif est de renforcer l’industrie française et européenne face à ses concurrents transatlantiques. L’État et l’industrie ont engagé des projets ambitieux de développement de plates-formes géostationnaires de nouvelle génération, optimisées pour la propulsion-électrique (NEOSAT, satellite à propulsion électrique), de développement des charges utiles Internet très haut débit (THD) et du segment sol associé très haut débit par satellite (THD-SAT), de développement des processeurs numériques, de communications optiques et d’autres technologies permettant d’intégrer une dose de flexibilité dans des satellites Internet qui, de 2010 à 2020, devraient passer de 50 à 500 Gigabits par seconde (Gbps) de capacité totale. Ce sont déjà 16 satellites issus des filières NEOSAT et autres filières de satellites tout électriques qui ont été vendus par TAS et ADS. On peut notamment citer en 2018 la commande de l’opérateur Eutelsat à Thales Alenia Space d’un système satellitaire de dernière génération d’une capacité de 500 Gbps baptisé KONNECT VHTS (Very High Throughput Satellite ou satellites de télécommunications de très grande capacité ), qui permettra de répondre aux objectifs du plan gouvernemental France ‘Très haut débit’ en connectant dès 2022 plus de 300 000 foyers des zones blanches de métropole.
 
@@ -10058,7 +9791,6 @@ C’est à l’échelle européenne que peut être définie une politique spatia
 La stratégie spatiale française en Europe est définie en cohérence avec les résolutions prises par les ministres européens lors des différentes réunions du Conseil espace conjoint à l’UE et l’ESA. Elle s’exprime à l’occasion des Conseils ministériels de l’ESA dont le prochain aura lieu fin novembre 2019 à Séville. Ce Conseil ministériel (SPACE 19+) de l’ESA déterminera les engagements de la France pour les 3 prochaines années en terme de soutien stratégique pour le domaine des lanceurs (en particulier Ariane 6, programme engagé par l’ESA en 2014 et confirmé en 2016 avec un premier vol prévu fin 2020) aussi bien que pour les activités des industriels français sur les systèmes orbitaux (sciences, exploration, télécommunications, observation de la Terre, etc.).
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Recherche spatiale Programme n° 193 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 La France est le premier contributeur à l’ESA sur les programmes lanceurs mais seulement le troisième dans le domaine des satellites derrière l’Allemagne et le Royaume-Uni, ce qui peut constituer une menace à terme pour l’industrie française. Alternativement, certains programmes spatiaux ambitieux sont développés en coopération bilatérale directe entre le CNES et la NASA (exploration martienne, par exemple) ou d’autres partenaires étrangers (Chine, Inde, Japon, etc.), ou en coopération entre l’ESA et des grands partenaires non européens (NASA, Roscosmos).
 
@@ -10084,7 +9816,6 @@ Enfin, le développement des applications spatiales et des services est stratég
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 277 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -10128,7 +9859,6 @@ Sous-indicateur « Reconnaissance scientifique »
 La reconnaissance scientifique est exprimée par l’impact normalisé par domaine (IND) à deux ans des publications des opérateurs du programme. Cet indice pour une année n est défini par le nombre moyen de citations des publications des opérateurs du programme de l’année «  n », rapporté au nombre moyen des citations des publications mondiales de ce domaine. La valeur de l'indicateur pour une discipline est obtenue comme une moyenne pondérée des valeurs pour chacun des domaines de recherche qui composent la discipline. Lorsque l’indice est supérieur (ou, à l’inverse, inférieur) à 1, les publications des opérateurs du programme ont un meilleur (ou, à l’inverse moins bon) impact que l’impact moyen des publications de l’ensemble du monde.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Tous les indicateurs sont calculés en compte fractionnaire, c'est-à-dire en tenant compte du nombre de laboratoires signataires de chaque publication. Par exemple, une publication qui a trois adresses différentes, 2 en France et une en Allemagne, contribuera à la production française à hauteur de 2/3 et à la production allemande à hauteur de 1/3.
 
@@ -10157,7 +9887,6 @@ Le programme alimente un secteur de recherche qui, quoique concurrentiel, est un
 Etant donnée la sensibilité d’un petit corpus à des valeurs extrêmes, une valeur moyenne de cet indicateur de l’ordre de 1,2 reste donc une cible pertinente dans ce domaine sur le moyen terme.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 279 -->
 
 ### INDICATEUR Chiffre d'affaires à l'export de l'industrie spatiale française rapporté aux investissements des cinq dernières années
 
@@ -10202,7 +9931,6 @@ L’accès à l’espace est un élément essentiel à toute politique spatiale.
 Les indicateurs choisis s’appliquent, en conséquence, aux lanceurs mis en œuvre depuis le Centre spatial guyanais par l’opérateur européen Arianespace, à savoir Ariane 5, Vega et Soyouz. Ils reflètent la compétitivité et la complémentarité des systèmes de lancement européens.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Part du marché « ouvert » des lancements de satellites prise par Arianespace
 
@@ -10247,7 +9975,6 @@ Précisions méthodologiques
 * : pour des raisons de confidentialité commerciale liée aux contrats en cours de négociation, les prévisions ne peuvent pas être diffusées.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 281 -->
 
 Sources des données  : Arianespace
 
@@ -10300,7 +10027,6 @@ Le calcul du sous-indicateur normalise les écarts (moyenne des écarts en pourc
 Délais : écart constaté entre prévisions et réalisations d’événements clefs de projets. On calcule la moyenne des écarts (en nombres de mois) entre les prévisions (dites « dates prévues »), effectuées lors de la décision du projet pour la survenue d’événements majeurs (liés aux projets), et les «  dates constatées » de réalisation (ou de nouvelle prévision) de ces mêmes événements.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Performances : moyenne des % de tenue de la performance (au sens technique : satisfaction du besoin, disponibilité). La tenue de performance est estimée par le responsable programmatique du CNES en fonction des éléments fournis par les équipes techniques et opérationnelles, ainsi que par les utilisateurs des données produites par les projets concernés qui ont fait l’objet de recettes en vol dans l’année considérée.
 
@@ -10343,7 +10069,6 @@ Les cibles pour ces différents sous-indicateurs sont ambitieuses, notamment en 
 La mise en place de systèmes spatiaux permettant de développer des applications et services constitue un objectif en soi (intérêt sociétal du spatial) en même temps qu’un outil de valorisation économique de la recherche spatiale.
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 283 -->
 
 ### INDICATEUR Nombre d'instruments spatiaux développés ou co-développés par la France utilisés à des fins applicatives
 
@@ -10379,7 +10104,6 @@ L’effet dans ce décompte de la fin de vie des satellites parmi les plus ancie
 Un programme spatial sous pilotage français ou européen est souvent conçu en association avec nos partenaires européens, en particulier l’ESA, l’Union européenne et leurs États membres. L’indicateur retenu permet de mesurer le degré d’intégration de ce principe dans les activités du CNES.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Taux de présence des projets européens dans les projets financés par le CNES
 
@@ -10416,7 +10140,6 @@ La France reste toujours omniprésente dans les programmes spatiaux européens, 
 Enfin, le taux de retour français sur la composante Espace du programme cadre européen de recherche H2020 continue d’être excellent et place la France comme premier pays bénéficiaire. En effet, la France conserve le meilleur taux de retour en Europe sur ce programme et il reste supérieur au taux de contribution à l’Union Européenne.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche spatiale Programme n° 193 285 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -10453,7 +10176,6 @@ Enfin, le taux de retour français sur la composante Espace du programme cadre e
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Recherche spatiale Programme n° 193 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -10488,7 +10210,6 @@ Enfin, le taux de retour français sur la composante Espace du programme cadre e
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche spatiale Programme n° 193 287 -->
 
 <!-- tableau id=p287-t226 pages=287 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -10503,7 +10224,6 @@ Enfin, le taux de retour français sur la composante Espace du programme cadre e
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -10533,7 +10253,6 @@ L’European Space Agency (ESA) est une agence intergouvernementale coordonnant 
 Le budget 2019 adopté par l’ESA s’établit à 5 720 M€ (données : ESA). La contribution française en 2019, portée par le programme 193 (1 175 M€) a représenté 28,1% des contributions directes des États membres (4,18 Md€). L’enveloppe inscrite au PLF 2020 est de 1 401,009 M€ (+20% par rapport à 2019). Elle permettra à la France d’apurer sa dette auprès de l’ESA et de financer les prochains engagements qui seront définis par la France lors de la conférence ministérielle des 27 et 28 novembre 2019 en faveur de la poursuite des programme Ariane 6, de télécommunications et d’observation de la Terre, incluant Copernicus. De plus, il s’agira de préparer les futurs lanceurs européens avec les programmes Prometheus et Thémis.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 289 -->
 
 ### Contribution française à l’Organisation européenne de satellites météorologiques (EUMETSAT) : 51,062 M€
 
@@ -10544,7 +10263,6 @@ A mi 2019, la France disposait d'un fonds de roulement au sein d'EUMETSAT de 19,
 Les contributions des États membres à EUMETSAT couvrent principalement les phases de développement des trois programmes Météosat Third Generation (MTG), Eumetsat Polar System Second Génération (EPS-SG) et Jason-CS dont les premiers lancements sont prévus à partir de fin 2020. L’avancement de ces projets permettra une baisse significative des contributions à partir de 2022.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -10580,7 +10298,6 @@ Les contributions des États membres à EUMETSAT couvrent principalement les pha
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 291 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -10618,7 +10335,6 @@ En complément, le CNES mène des programmes nationaux ou en coopération bilat�
 Les dépenses de fonctionnement (71,909 M€) correspondent à la part de subvention pour charges de service public (SCSP) versée au CNES (catégorie 32) et fléchée sur des activités relatives à cette action.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 NB : le CNES fait l’objet d’une présentation spécifique dans le volet « Opérateurs » du présent projet annuel de performance.
 
@@ -10646,7 +10362,6 @@ Le programme européen « Copernicus » de surveillance mondiale pour l’enviro
 Une nouvelle thématique forte porte sur la compréhension et le suivi du changement climatique, pour lequel le spatial a intrinsèquement un apport majeur. Au-delà des contributions à des programmes dans un cadre de coopération bilatérale - projets Merlin (En 2021, le satellite franco-allemand Merlin (Methane Remote Sensing Lidar Mission) sera mis en orbite terrestre pour mesurer la concentration en méthane atmosphérique) et Microcarb (mesure des échanges de dioxyde de carbone présent dans l'atmosphère de la Terre au-dessus de l'ensemble des régions du globe et plus particulièrement dans les zones mal couvertes par l'instrumentation terrestre) ou européen (future satelittes Sentinel de Copernicus), la France et le CNES ont pris depuis le « One Planet Summit » fin 2017 le leadership au niveau des agences spatiales sur cette thématique de par la proposition de développement d’un Space Climate Observatory afin de diffuser et tirer au mieux partie de la donnée spatiale au profit de cet enjeu sociétal. Les travaux ont été officiellement lancés en juin 2019 à la suite de la signature, au Bourget, de la déclaration conjointe d’intérêt par 25 agences spatiales et 4 organisations internationales.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 293 -->
 
 <!-- tableau id=p293-t152 pages=293 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10688,7 +10403,6 @@ L’effort technologique entrepris permet également de renforcer la position de
 Les activités de télécommunications peuvent être conduites sous l’égide de l’ESA ou au niveau national : la principale activité en cours est le programme de développement des futures plates-formes géostationnaires tout électriques «Recherche duale (civile et militaire) », à forte capacité et cœur de gamme de l’industrie spatiale européenne télécom.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Développées dans le cadre de ce programme, les filières de plates-formes Spacebus NEO et Eurostar-Neo ont déjà permis de réaliser la vente de 9 satellites de télécommunications par Thales Alenia Space et Airbus Defence and Space, dont le satellite Konnect VHTS commandé par Eutelsat et qui contribuera à réduire la fracture numérique sur l’hexagone. D’autres travaux de recherche et développement (R&D) concernant le développement de briques technologiques de charges utiles pour offrir plus de capacités, de flexibilité et un accès très haut débit à internet par satellite sont également en cours. Enfin, de nouvelles solutions pour l’internet des objets sont à l’étude comme la constellation de nanosatellites Kineis.
 
@@ -10717,7 +10431,6 @@ NB : le CNES fait l’objet d’une présentation spécifique dans le volet « 
 Les dépenses d’intervention (149,500 M€) correspondent à la part de contribution française à l’ESA (catégorie 64) fléchée sur des activités relatives à cette action.
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 295 -->
 
 ### ACTION n° 04 38,5%
 
@@ -10757,7 +10470,6 @@ Les dépenses de fonctionnement (140,662 M€) correspondent à la part de subve
 NB : le CNES fait l’objet d’une présentation spécifique dans le volet « Opérateurs » du présent projet annuel de performance.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Dépenses d’intervention
 
@@ -10803,7 +10515,6 @@ Hormis la station spatiale internationale, qui est un programme international au
 Les dépenses de fonctionnement (120,224 M€) correspondent à la part de subvention pour charges de service public (SCSP) versée au CNES (catégorie 32) et fléchée sur des activités relatives à cette action.
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 297 -->
 
 NB : le CNES fait l’objet d’une présentation spécifique dans le volet « Opérateurs » du présent projet annuel de performance.
 
@@ -10847,7 +10558,6 @@ NB : le CNES fait l’objet d’une présentation spécifique dans le volet « 
 Les dépenses d’intervention (44,380 M€) correspondent à la part de contribution française à l’ESA (catégorie 64) fléchée sur des activités relatives à cette action.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 07 2,5%
 
@@ -10889,7 +10599,6 @@ Les dépenses d’intervention (51,061 M€) correspondent à la part de contrib
 A noter : la contribution française totale à EUMETSAT est constituée par le versement du ministère de la recherche et de l’enseignement supérieur (P193) ainsi qu’un versement de Météo-France de 2,8M€/an porté par le programme 159 « Expertise, information géographique et météorologie »,
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 299 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -10924,7 +10633,6 @@ A noter : la contribution française totale à EUMETSAT est constituée par le 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p300-t139 pages=300 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -10944,7 +10652,6 @@ A noter : la contribution française totale à EUMETSAT est constituée par le 
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Recherche spatiale Programme n° 193 301 -->
 
 ## OPÉRATEURS
 
@@ -10975,7 +10682,6 @@ Concernant spécifiquement la sécurité et la défense, le contrat d’objectif
 L’année 2019 s’inscrit pleinement dans le cadre des priorités stratégiques définies par le contrat d’objectifs et de performance État - CNES 2016-2020.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Recherche spatiale Programme n° 193 OPÉRATEURS PLF 2020 -->
 
 L’accent a été particulièrement mis sur l’innovation et le développement des usages du spatial, au travers du soutien aux entrepreneurs et aux start-ups, plusieurs nouvelles initiatives CNES-industrie dans le cadre du Grand Plan d’Investissement (intelligence artificielle, utilisation du GNSS pour des véhicules autonomes, etc.) et la levée d’un fonds d’investissements dans les PME innovantes du secteur spatial, appelé CosmiCapital.
 
@@ -10996,7 +10702,6 @@ Dans le domaine des satellites de télécommunication, le CNES porte son effort 
 Dans le domaine de la défense, les projets du CNES accompagnent les programmes du Ministère de la Défense, en particulier les missions de télécommunication (Syracuse) et d’observation optique CSO/MUSIS, dont l’exploitation opérationnelle du premier satellite a commencé en 2019. En préparation du post- Syracuse 4, un nouveau programme de R&D duale en télécommunications, appelé CASTOR, a été engagé conjointement avec la Direction générale de l’armement (DGA). Enfin, le programme de démonstration de production massive et à forte revisite de modèles numériques de surface CO3D (Constellation Optique en 3D) a été décidé.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Recherche spatiale Programme n° 193 303 -->
 
 Enfin, la fin de l’année 2019 sera dominée par la réunion au niveau ministériel du Conseil de l’Agence Spatiale Européenne (Space19+) qui aura lieu à Séville les 27 et 28 novembre. Elle verra la France souscrire à titre pluriannuel à un certain nombre de programmes obligatoires ou facultatifs de l’ESA. Les principaux enjeux programmatiques de cette réunion sont la consolidation de la politique d’accès à l’espace, la définition des prochaines étapes de l’exploration et le maintien de la compétitivité industrielle des filières de satellites.
 
@@ -11043,7 +10748,6 @@ L'écart entre le tableau de financement de l'État et le budget initial 2019 de
 Le nombre d'ETPT reste stable.
 
 <!-- p. 305 -->
-<!-- entete-page: PROGRAMME 190 -->
 
 # Recherche dans les domaines de l'énergie du développement et de la mobilité durables
 
@@ -11062,7 +10766,6 @@ Le nombre d'ETPT reste stable.
 <!-- /sommaire -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -11095,7 +10798,6 @@ Le CEA développe ainsi, dans le domaine des énergies renouvelables et de l’e
 La stratégie d’IFPEN consiste à s’appuyer sur les compétences développées historiquement pour le domaine des hydrocarbures pour les transposer, les adapter et les appliquer aux NTE. IFPEN développe ainsi des innovations dans les domaines de la mobilité durable et des énergies nouvelles. Ces innovations prennent la forme de procédés, équipements, logiciels et services. Les travaux d'IFPEN sont menés en partenariat étroit avec les milieux industriels et académiques nationaux, européens et internationaux.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la PRÉSENTATION STRATÉGIQUE mobilité durables Programme n° 190 307 -->
 
 En matière de nucléaire civil, le CEA mène des programmes de recherche et d’innovation dans deux grands domaines : le soutien à l’industrie nucléaire française, notamment avec la construction du réacteur de recherche Jules Horowitz (RJH), et le développement de systèmes nucléaires de quatrième génération avec le programme ASTRID. Le CEA assure également l'assainissement et le démantèlement de ses installations nucléaires à l’arrêt.
 
@@ -11122,7 +10824,6 @@ Au titre de ses programmes de recherche dans les domaines de la construction et 
 - L’économie circulaire pour le bâtiment : déchets, ressources.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Dans le domaine des risques, le programme porte la subvention principale de l’Institut de radioprotection et de sûreté nucléaire (IRSN) et une partie des crédits de l’Institut national de l’environnement industriel et des risques (INERIS).
 
@@ -11139,7 +10840,6 @@ En matière de mesure des impacts de l’environnement sur la santé, l’agence
 Dans le domaine de l’aéronautique civile, le programme soutient des recherches à long terme, déterminantes pour les performances notamment environnementales des appareils de nouvelle génération et pour la compétitivité de l’ensemble de la filière aéronautique française. En effet, l’industrie aéronautique se caractérisant par la longueur de ses cycles et l’intensité capitalistique des projets, le marché seul ne peut répondre aux besoins de financement des industriels pour les phases de recherche technologique et de développement. Pour l’exercice 2019, la priorité est donnée aux projets structurants, afin de poursuivre la mutation de la filière aéronautique et notamment des équipements et fournisseurs qui deviennent de véritables partenaires techniques dotés de structures de recherche et développement propres. Les soutiens sont accordés sous forme soit de subvention à la recherche, soit d’avance récupérable.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la PRÉSENTATION STRATÉGIQUE mobilité durables Programme n° 190 309 -->
 
 <!-- tableau id=p309-t168 pages=309 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -11163,7 +10863,6 @@ Dans le domaine de l’aéronautique civile, le programme soutient des recherche
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11205,7 +10904,6 @@ Source des données :
 - pour le nombre de publications : indicateurs de l’Observatoire des sciences et techniques (OST), base de données Thomson Reuters-Institute for Scientific Information (ISI) ;
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 311 -->
 
 - pour le nombre de chercheurs : données fournies par les établissements (CSTB, Université Gustave Eiffel, INERIS, IRSN et IFPEN).
 
@@ -11269,7 +10967,6 @@ Il convient de noter que la mesure de cet indicateur impose un délai de deux an
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Au global, la prévision 2019 actualisée est fixée à 0,98 publications par chercheur, soit +0,03 par rapport à la prévision initiale, en raison de la hausse des publications au sein de l’IFPEN et de l’IRSN. La prévision 2020 est établie à un niveau similaire, mais reste supérieur à la cible qui a été relevée de 0,87 à 0,95 publications par chercheur.
 
@@ -11298,7 +10995,6 @@ La stabilité de ce sous-indicateur est souhaitée.
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 313 -->
 
 Précisions méthodologiques
 
@@ -11340,7 +11036,6 @@ Conformément aux orientations fixées dans son COP 2019-23, l’IRSN entend pou
 Pour l’INERIS, les recettes de subventions européennes se sont stabilisées en 2018 (2 046 k€ contre 2 021 € en 2017), et devraient se maintenir en 2019 autour de 15 à 16 % compte tenu des taux de succès des projets soumis en 2018. Le taux de succès des projets européens dépasse largement la valeur cible fixée par le COP (36 % en 2018 pour une cible de 25 %). Il est important de maintenir un taux de succès élevé aussi sur les appels à projet sur les guichets nationaux (ANR, ADEME, ANSES, de 33% en 2018). Pour 2020, les prévisions sont difficiles mais on peut espérer que le taux de succès reste satisfaisant malgré le caractère peu mobilisateur de certains guichets dont le taux de succès est en moyenne très faible au niveau national (notamment ANR).
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 En 2018, la part des contrats européens dans les recettes de recherche du CSTB est repartie à la hausse, avec un nombre de dossiers déposés élevé et un taux de réussite de 21 %. La connaissance des structures de financement de la recherche au niveau européen du CSTB ainsi que son expérience de la pratique de ce type de financement, lui permettront d’accroître le montant de ses financements européens en 2019 à un niveau d’environ 1,7  M€, soit une part des contrats européens dans les recettes de recherche de l’organisme qui croît pour s’établir à hauteur de 6,5  % en prévision 2019 et 6,8 % en 2020.
 
@@ -11385,7 +11080,6 @@ Sous-indicateur 2.1.3 concernant le CEA dans le nucléaire:
 Sources des données :
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 315 -->
 
 CEA. Ces données sont basées sur la nouvelle nomenclature applicable au CEA à compter du 1er janvier 2016.
 
@@ -11457,7 +11151,6 @@ Montant annuel des contrats de Établissement Prévision PAP
 Prévision 2020 Cible 2020
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 <!-- tableau id=p316-t114 pages=316 -->
 |  |  |  |  |  |  |  |  |
@@ -11492,7 +11185,6 @@ Pour l’INERIS, l’indicateur « part de l’activité de recherche » fixée 
 Pour le CSTB, la part des contrats de recherche dans les recettes totales de recherche de l’organisme devrait atteindre 51 % en 2019 (et 36 % pour les contrats avec les partenaires économiques). Cette évolution résulte notamment d’une croissance d’environ 10 % des activités de recherche contractuelle auprès des acteurs socio-économiques. Le centre s’appuie sur une démarche commerciale renforcée, une amélioration de sa productivité et une dotation de l’État stable en 2019 et à la hausse à partir de 2020. Il est prévu une légère inflexion de l’évolution de ces indicateurs en 2020 (respectivement prévus à hauteur de 48 % et 35 %), sous l’effet d’une hausse des activités de recherche contractuelle moins importante que la hausse de la dotation de l’État en 2020. L’indicateur devrait repartir à la hausse dès 2021 grâce aux activités contractuelles.
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 317 -->
 
 ### Sous-indicateur 2.1.3 concernant le CEA dans le nucléaire :
 
@@ -11531,7 +11223,6 @@ Numérateur : le chiffre d’affaires réalisé par l’IFPEN au titre de l’e
 Dénominateur : les charges directes retenues sont constituées par le budget total des activités de recherche et développement d’IFPEN valorisées à leur coût complet.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -11576,7 +11267,6 @@ Il est à noter que les projets en dépassement de coût concernent principaleme
 Pour l’exercice 2020, l’établissement de la prévision repose sur une hypothèse de clôture de 7 projets (dont 3 en dépassement de plus de 10 %) et le réexamen en comité d’investissement de 2 projets.
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 319 -->
 
 ### OBJECTIF
 
@@ -11620,7 +11310,6 @@ Sous-indicateur 4.1.2 (Nombre de brevets IFPEN déposés dans l’année dans le
 Le sous-indicateur 4.1.3 (Ressources propres tirées de la valorisation de la recherche dans le domaine des NTE par le CEA) pourrait atteindre 45,2 M€ en 2019, en hausse de près de 10 % par rapport à 2017. L’activité du CEA dans le domaine des NTE est désormais assez recentrée sur des partenaires de type grands groupes (énergéticiens, constructeurs automobile, BTP, aéronautique, équipementiers du solaire et des matériaux, etc.).
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Sous-indicateur 4.1.4 (Ressources propres tirées de la valorisation de la recherche dans le domaine des NTE par l’IFPEN) : cet indicateur devrait poursuivre sa progression à l’horizon 2020 en raison d’une augmentation attendue des redevances sur les thématiques de la mobilité durable.
 
@@ -11657,7 +11346,6 @@ Le taux exprime pour l’ensemble des clients, le part des livrables réalisés 
 Dans le cadre de sa mission d’appui aux autorités et aux services de l’État en matière de sûreté, de sécurité nucléaire et de radioprotection, l’IRSN entend apporter un appui technique réactif et pertinent avec un objectif de satisfaction de ses bénéficiaires, supérieur à 90 %, dans un contexte où l’effort d’efficience et de hiérarchisation s’inscrit comme une exigence partagée tenant compte à la fois des enjeux et des moyens mis en œuvre.
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 321 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -11701,7 +11389,6 @@ Dans le cadre de sa mission d’appui aux autorités et aux services de l’Éta
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p322-t320 pages=322-323 -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -11741,10 +11428,8 @@ Dans le cadre de sa mission d’appui aux autorités et aux services de l’Éta
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 323 -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -11782,7 +11467,6 @@ Dans le cadre de sa mission d’appui aux autorités et aux services de l’Éta
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 325 -->
 
 <!-- tableau id=p325-t260 pages=325-326 -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -11818,10 +11502,8 @@ Dans le cadre de sa mission d’appui aux autorités et aux services de l’Éta
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 327 -->
 
 <!-- tableau id=p327-t226 pages=327 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -11840,7 +11522,6 @@ Dans le cadre de sa mission d’appui aux autorités et aux services de l’Éta
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -11882,7 +11563,6 @@ Dans le cadre de sa mission d’appui aux autorités et aux services de l’Éta
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 329 -->
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -11908,7 +11588,6 @@ Les emplois de l’IRSN sont comptabilisés sur le plafond opérateur du MTES, t
 L’IFSTTAR a vocation à être fusionné au 1er janvier 2020 avec l'Université Paris-Est Marne-la Vallée, pour créer l’Université Gustave Eiffel dont l’ensemble des emplois seront comptabilisés au sein d’un unique plafond d’emplois rattaché au programme 150 sous la responsabilité du ministère de l’enseignement supérieur et de la recherche. Le transfert proposé correspond aux emplois effectivement occupés en 2019 au sein de l’IFSTTAR et à l’application d’un schéma d’emplois de -7 ETP pour 2020 conformément à la trajectoire arbitrée en LPFP 2018-2022.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -11964,7 +11643,6 @@ Les CP demandés sur années antérieures à 2020 au titre de la recherche aéro
 - au delà de 2022 : 48,85 M€.
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 331 -->
 
 Les CP demandés sur années antérieures à 2020 au titre des conventions de recherche sont de 300 k€ par an.
 
@@ -11979,7 +11657,6 @@ Les paiements correspondant aux engagements 2020 réalisés au titre de la reche
 - au delà de 2022 : 60,75 M€ (51 %).
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -12023,7 +11700,6 @@ Dans le domaine du changement climatique, l’INERIS travaille en particulier su
 Dans le domaine de la décarbonation de l’économie, l’INERIS développe des actions sur la substitution des matières premières pétrochimiques par de la biomasse et sur des projets de bio-raffineries. L’Institut étudie les risques industriels associés à ces nouveaux procédés de production. Dans le cadre du Plan national santé environnement (3ème et préparation du 4ème), l’INERIS est mobilisé sur l’impact des substances chimiques sur l’environnement. Il contribue ainsi à construire une approche combinée qui prend en compte les impacts réciproques des stratégies de maîtrise des risques et des pollutions liées au développement industriel, et des stratégies d’atténuation et d’adaptation au changement climatique.
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 333 -->
 
 Parmi les autres sujets de recherche en cours à l’INERIS, on peut souligner la problématique de malveillance et cybersécurité, l’écotoxicologie dans le contexte de la biodiversité, et la maîtrise des risques des déchets dans le contexte de l’économie circulaire.
 
@@ -12054,7 +11730,6 @@ Toujours en lien avec l’étude du comportement du combustible nucléaire en si
 Dans la perspective d’améliorer les modalités de gestion d’un accident grave dans un réacteur, l’IRSN mènera en 2020 la seconde phase, à finalité industrielle, de deux projets MiRE et MITHYGENE bénéficiant également de financements par le PIA. L’extension du projet MiRE visera à évaluer, à l’échelle industrielle, les possibilités d’implantation de matériaux spécifiques dans les systèmes de filtration des réacteurs électronucléaires français pour rendre plus efficace le piégeage des iodes volatils. L’extension du projet MITHYGENE visera, quant à elle, à développer à l’échelle industrielle un dispositif de mesure de concentration en hydrogène pouvant être implanté dans les enceintes de confinement des réacteurs électronucléaires afin de disposer en temps réel d’une information sur le risque d’explosion d’hydrogène.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Dans le domaine de l’évaluation du comportement des ouvrages de génie civil, notamment ceux constituant la troisième barrière de confinement des réacteurs électronucléaires français, l’IRSN mettra en service fin 2020 à Saclay sa nouvelle plateforme expérimentale dédiée à l’étude des phénomènes de fuites liées à une fissuration du béton résultant d’évènements accidentels variés (montée en pression interne résultant d’un accident sur le réacteur, séisme, etc.). Parallèlement l’IRSN devrait pouvoir disposer en 2020 des premiers résultats du vieillissement de blocs massifs de béton, représentatifs des enceintes de réacteurs, vieillis de façon accéléré sur la plate-forme ODE de Cadarache. Ces résultats s’inscrivent dans le cadre de la recherche sur la détection et la caractérisation des dommages dus aux pathologies du béton.
 
@@ -12073,7 +11748,6 @@ Dans le domaine des aléas naturels, les recherches menées par l’IRSN ont pou
 L’IRSN bénéficie pour ses activités de recherche de plates-formes expérimentales, telles que PARISII pour activités de recherche sur les effets de l’incorporation par ingestion et inhalation de substances radioactives, le microfaisceau d’irradiation MIRCOM pour les activités de recherche notamment sur les effets secondaires de la radiothérapie et MICADO-Lab qui permet d’étudier les effets d’expositions chroniques aux rayonnements ionisants sur les écosystèmes. En 2020, l’IRSN participera notamment à deux projets bénéficiant de financement de l’ANR, le projet OPEN, qui a pour objectif de développer un nouveau dispositif médical dédié au traitement du colon irradié et le projet IXBONE, lancé en 2019 et qui vise à trouver des stratégies de régénération osseuse après traitement par radiothérapie d’un cancer des voies aéro-digestives supérieures. L’IRSN sera également fortement impliqué dans le projet européen MEDIRAD (2017-2021) dans lequel sont analysés les risques pour les patients et les personnels médicaux, liés à l’utilisation des rayonnements ionisants à des fins médicales (radiologie interventionnelle, médecine nucléaire et radiothérapie). L’IRSN continuera également à assurer le pilotage du projet PRIODAC, financé par le PIA «  RSNR », dont l’objectif est désormais, dans le cadre de l’extension du projet, de déterminer les modalités de la prophylaxie répétée d’iode stable les plus adaptées en termes de bénéfice/risque pour protéger les individus les plus sensibles en cas de rejets accidentels radioactifs répétés ou prolongés. Parallèlement, l’IRSN poursuivra les travaux menés dans le domaine de la dosimétrie pour améliorer les performances des outils et méthodes mis en œuvre pour évaluer les doses tant externes qu’internes susceptibles d’être reçues par les travailleurs, les patients ou la population  ; ces travaux bénéficieront de l’utilisation de l’accélérateur Amande à Cadarache qui permet la caractérisation puis la modélisation de flux de différents types d’ions.
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 335 -->
 
 - Surveillance radiologique de l’environnement
 
@@ -12104,7 +11778,6 @@ Les moyens dont dispose l’IRSN pour assurer sa mission d’appui technique à 
 Les activités de l’IRSN en appui à l’ASN s’inscrivent, depuis plusieurs années, dans un contexte d’accroissement de la demande d’expertise avec notamment, parmi les sujets les plus importants, la mise en service du réacteur EPR de Flamanville, la prolongation de la durée d’exploitation des réacteurs de 900 MWe dans le cadre de leur quatrième visite décennale, la mise en œuvre de l’ensemble des modifications matérielles sur les 58 réacteurs en exploitation prescrite dans le cadre du renforcement de la sûreté suite à l’accident de Fukushima et la généralisation des réexamens de sûreté à l’ensemble des installations du cycle du combustible à laquelle est associée une échéance réglementaire.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’année 2020 sera plus particulièrement marquée par :
 
@@ -12135,7 +11808,6 @@ Les missions de concours et d’appui techniques au bénéfice du HFDS du MTES c
 Enfin, pour ce qui concerne l’application par la France des traités internationaux de non-prolifération nucléaire (traité Euratom, accord de garanties AIEA et protocole additionnel, accords bilatéraux) et d’interdiction des armes chimiques
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 337 -->
 
 (Convention sur l’interdiction des armes chimiques), l’IRSN poursuivra en 2020 ses missions de concours et d’appui techniques, en assurant la centralisation et la retransmission aux organismes de contrôle des déclarations des exploitants, et en réalisant l’accompagnement des inspections internationales diligentées par l’AIEA et Euratom pour ce qui concerne le domaine nucléaire et par l’OIAC pour le domaine de la chimie. Les évolutions du code de la Défense concernant la gestion des autorisations de détention de produits relevant de la compétence de l’OIAC feront l'objet d'un examen spécifique, sous la coordination du HFDS.
 
@@ -12181,7 +11853,6 @@ Dans leurs champs de compétences couvrant les domaines des transports, de la co
 La création, au 1er janvier 2020, de l’Université Gustave Eiffel, aux missions hybrides entre celles d’une université et d’un organisme de recherche, intervient dans le prolongement du projet FUTURE (French university on urban research and education) centré sur le thème de la « ville de demain ». Elle regroupe tous les domaines mobilisables pour une évolution durable des territoires et des villes de demain et a pour vocation de démultiplier la fertilisation croisée des connaissances et des compétences présentes entre sciences dites dures, sciences de l’ingénieur et sciences humaines et sociales.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’université, qui doit succéder à l’IFSTTAR à compter du 1er janvier 2020, contribue à la réalisation des politiques publiques par des activités de recherche et d’expertise qui sont détaillées dans le Contrat d’objectifs et de performance (COP) entre l’État et l’IFSTTAR pour la période 2017-2021. Ce COP s’articule autour des trois axes thématiques suivants :
 
@@ -12216,7 +11887,6 @@ Les efforts de recherche de l’organisme sont centrés autour de cinq thématiq
 - l’évaluation de la qualité d’usage des espaces de vie : bien-être, ambiances et risques sanitaires.
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 339 -->
 
 - Le bâtiment et la ville face aux changements climatiques : tout au long de son cycle de vie, le bâtiment concourt au changement climatique avec une contribution majeure aux émissions globales de CO2. Mais il est doit aussi permettre de s’adapter aux effets de ce changement. Les travaux du CSTB participeront donc à :
 
@@ -12255,7 +11925,6 @@ Les efforts de recherche de l’organisme sont centrés autour de cinq thématiq
 Il est prévu d’allouer au CSTB en 2020 une dotation en fonds propres d’un montant de 16,2 M€ afin de financer les investissements lui permettant de mener à bien ces actions au travers l’engagement et/ou la poursuite de projets de recherche publique.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 13 0,1%
 
@@ -12295,7 +11964,6 @@ La subvention pour charges de service public de l’ANSES au titre du programme 
 Le PNREST a pour ambition de conduire les communautés scientifiques à produire des données utiles aux différentes phases de l’analyse du risque sanitaire et, ainsi, à rapprocher recherche et expertise scientifique. Dans certains domaines, le programme vise à élargir les communautés de recherche, comme c’est le cas pour le thème radiofréquences et santé. Les principaux thèmes justifiant la mobilisation des ressources de l’agence portent sur l’évaluation et l’analyse des risques environnementaux pour la santé humaine, en population générale ou au travail. Leur champ est vaste, s’étendant des risques sanitaires liés aux agents chimiques et biologiques à des questions posées par des technologies (risques liés aux nanomatériaux ou aux radiofréquences, antibiorésistance, etc.). Les chercheurs y sont encouragés à développer des concepts, méthodes ou outils provenant de différentes disciplines.
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 341 -->
 
 ### Sous-action n° 13-10
 
@@ -12331,7 +11999,6 @@ Le niveau du transport aérien appelé par le développement de la mobilité et 
 Il s’agit d’accélérer la maturation des technologies de rupture favorables au développement durable du transport aérien par :
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - le soutien à la recherche technologique : le conseil stratégique pour la recherche aéronautique civile (CORAC), qui compte l’ensemble des représentants de l’industrie aéronautique, des compagnies aériennes, des aéroports, des organismes de navigation aérienne et de recherche, ainsi que des différents ministères concernés, suggère une feuille de route technologique partagée qui doit conduire les acteurs français à proposer à l’horizon 2020 des technologies dont l’objectif est une réduction par deux de la consommation des aéronefs et du bruit perçu, et jusqu’à 80 % des émissions de NOx ;
 
@@ -12367,7 +12034,6 @@ L’un des trois objectifs de cette action du GPI est de promouvoir le développ
 Cette stratégie est mise en œuvre avec les industriels du secteur aéronautique et les acteurs du transport aérien au sein du Conseil pour la recherche aéronautique civile (CORAC).
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 343 -->
 
 ### Sous-action n° 14-01
 
@@ -12396,7 +12062,6 @@ Les crédits budgétaires alimenteront exclusivement la filière « équipements
 Pour le tissu équipementier aéronautique, une mutation économique est en cours sous la pression des maîtres d’œuvre. Ces industriels doivent évoluer d’un rôle de sous-traitants façonniers vers celui de partenaires à risque, fournisseurs de solutions techniques matures. Cette montée dans la chaîne de valeur, à l’issue d’une crise financière qui a pesé lourdement sur les capacités d’investissement des industriels de la filière, nécessite un accompagnement adapté de l’État leur permettant de conforter les capacités autonomes de leurs bureaux d’études, et d’être à même de rechercher un portefeuille diversifié de clients (au-delà des avionneurs nationaux) afin de répartir les risques spécifiques des programmes et de moins subir les effets de cycles.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Un soutien sera donc apporté aux activités de développement des équipements et aérostructures susceptibles d’être choisies sur de nouveaux programmes aéronautiques. Ceci concerne au premier chef les partenaires à risque d’Airbus, mais des soutiens pourront également être accordés à des équipementiers partenaires d’autres avionneurs mondiaux, afin d’accompagner la diversification des savoir-faire et des portefeuilles clients / produits de l’ensemble des industriels de la filière aéronautique.
 
@@ -12438,7 +12103,6 @@ Les coûts d’assainissement-démantèlement des installations nucléaires à l
 Le CEA dispose d’une programmation moyen-long terme des travaux d’assainissement-démantèlement sur 10 ans, réalisée en liaison avec les autorités de sûreté et permettant de prioriser les projets sur la base d’une primauté donnée à la réduction du terme source mobilisable, c’est-à-dire consistant à évacuer le plus rapidement possible le plus de radioactivité possible des installations en démantèlement..
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 345 -->
 
 Pour l’année 2020, il est prévu que les fonds dédiés couvrent :
 
@@ -12484,7 +12148,6 @@ Conformément à la programmation moyen-long terme, l’établissement s’attac
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Cette action a pour principal objectif de financer les activités de recherche du Commissariat à l’énergie atomique et aux énergies alternatives (CEA) dans le domaine de l’énergie nucléaire. Elles portent essentiellement sur le nucléaire civil et sur l'alerte aux tsunamis.
 
@@ -12517,7 +12180,6 @@ Concernant les systèmes nucléaires de quatrième génération, dans le context
 La simulation numérique est un outil qui permet de synthétiser des connaissances acquises par la R&D dans le domaine nucléaire. La quantification des incertitudes est un enjeu majeur pour les codes couplés et les simulations multi-physiques et multi-échelles afin de gagner des marges pour les démonstrations de sûreté nucléaire. Il s’agit notamment de développer des jumeaux numériques de composants permettant de modéliser, au travers de modèles réduits représentatifs et d’outils numériques avancés, l’échelle système d’un réacteur en fonctionnement normal ou accidentel.
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 347 -->
 
 ### Centre national d’alerte aux tsunamis (CENALT)
 
@@ -12565,7 +12227,6 @@ Dans le domaine des nouvelles technologies de l’énergie (NTE), les activités
 - les réseaux, avec le pilotage des énergies renouvelables et les réseaux intelligents (vehicle to grid) ;
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - l’efficacité énergétique, avec l’intégration du solaire dans le bâtiment et l’optimisation globale via une approche multi-vecteurs (électricité, gaz, chaleur).
 
@@ -12596,7 +12257,6 @@ IFPEN développera ses travaux visant à proposer des solutions pour des transpo
 - Les moteurs thermiques à faible impact environnemental et les nouveaux carburants : améliorer l’efficacité énergétique de ces motorisations et réduire les émissions de polluants, optimiser l’utilisation dans ces moteurs de carburants alternatifs à faible impact environnemental (biocarburants, gaz naturel, hydrogène).
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 349 -->
 
 #### Recherche et innovation dans le domaine des Energies nouvelles
 
@@ -12621,7 +12281,6 @@ Cette activité est assurée par IFP School, école d’application et partie in
 IFPEN mène une politique de soutien à la compétitivité des PME, ETI et start-up par l’innovation dans les domaines de la mobilité, de l’énergie et des éco-industries. Il s’agit de renforcer le transfert de technologies et de compétences vers ces entreprises, via des partenariats de recherche et innovation. Les partenaires accèdent ainsi aux moyens techniques d’IFPEN, à ses compétences métiers, à son réseau, et à son expérience en matière de valorisation industrielle de la recherche. Afin d’identifier au plus tôt de jeunes entreprises innovantes et, en interne, des sujets prometteurs, IFPEN va renforcer ses collaborations avec des structures de soutien à l’innovation, et développer son dispositif d’incubation interne et de challenges d’innovation participative.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -12666,7 +12325,6 @@ Le CSTB n’étant pas opérateur de l’État, la subvention qui lui est versé
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 351 -->
 
 <!-- tableau id=p351-t177 pages=351 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -12700,7 +12358,6 @@ Le transfert de -876 ETPT regroupe deux mouvements :
 Enfin, une correction technique de +1 ETPT est appliquée sur l’IFPEN afin de prendre en compte un changement de méthode de comptabilisation des emplois sous plafond.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLF 2020 -->
 
 ## OPÉRATEURS
 
@@ -12733,7 +12390,6 @@ IFPEN dépose près de 200 nouveaux brevets chaque année dont près de la moiti
 Le modèle économique d’IFPEN repose sur la valorisation industrielle des technologies développées par ses chercheurs. Ce transfert technologique vers l’industrie est générateur d’emplois et d’activité en favorisant le développement économique des filières liées aux secteurs de la mobilité, de l’énergie et des éco-industries. La mise sur le marché des innovations d’IFPEN se fait au travers de partenariats étroits avec des industriels (aussi bien des grands groupes que des PME) et par les filiales de son groupe. Sur des marchés émergents ou matures, IFPEN crée des sociétés ou prend des participations dans des entreprises prometteuses, que ce soit directement ou par le biais de structures de capital investissement. Par ailleurs, IFPEN accompagne le développement de PME-PMI dans le cadre d'accords de collaboration leur permettant de bénéficier de son savoir-faire technique et juridique.
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la OPÉRATEURS mobilité durables Programme n° 190 353 -->
 
 <!-- tableau id=p353-t150 pages=353 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -12778,7 +12434,6 @@ La baisse du plafond d'emplois entre 2019 et 2020 s'explique par l'application d
 L’IRSN est un établissement public à caractère industriel et commercial autonome dont les missions ont été définies par la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte. Son statut est précisé par le décret n° 2016-283 du 10 mars 2016. Il est placé sous la tutelle conjointe des ministres chargés respectivement de la transition énergétique, de la santé, de la défense et de la recherche. Le directeur général de la prévention des risques (DGPR) au MTES exerce la fonction de Commissaire du gouvernement auprès de l'institut.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLF 2020 -->
 
 Expert public pour les risques nucléaires et radiologiques, l’IRSN contribue à la mise en œuvre des politiques publiques relatives à la sûreté et la sécurité nucléaires, la protection de l’homme et de l’environnement contre les effets des rayonnements ionisants.
 
@@ -12828,7 +12483,6 @@ Par ailleurs, afin d’assurer la soutenabilité pluriannuelle de son budget, l�
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2020 Recherche dans les domaines de l'énergie du développement et de la OPÉRATEURS mobilité durables Programme n° 190 355 -->
 
 La subvention pour charges de service public a été inscrite au BI 2019 de l’établissement à hauteur de 172,5 M€. L'écart entre le tableau et le budget initial s'explique par la réserve de précaution.
 
@@ -12862,7 +12516,6 @@ A compter de 2020, le périmètre hors plafond évolue avec l’intégration des
 Par ailleurs, le montant des emplois sous plafond diminue compte tenu d’un transfert de 2 ETPT vers l’ASN.
 
 <!-- p. 357 -->
-<!-- entete-page: PROGRAMME 192 -->
 
 # Recherche et enseignement supérieur en matière économique et industrielle
 
@@ -12881,7 +12534,6 @@ Par ailleurs, le montant des emplois sous plafond diminue compte tenu d’un tra
 <!-- /sommaire -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -12912,7 +12564,6 @@ Le programme Nano 2022 est financé par des fonds communautaires à travers le m
 La phase IV démarrée début 2019 a pour objet de donner une ambition européenne aux pôles de compétitivité, en leur confiant l’objectif de faire émerger davantage de projets collaboratifs européens, notamment dans les appels à projets d’Horizon 2020 (puis Horizon Europe). 56 pôles ont ainsi été sélectionnés par appel à candidatures.
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION STRATÉGIQUE Programme n° 192 359 -->
 
 Dans un objectif de simplification et de meilleure lisibilité du paysage des aides à l’innovation, l’ensemble des financements soutenant les projets collaboratifs de R&D (FUI, projets structurants pour la compétitivité [PSPC]) sont, depuis 2019, regroupés dans une enveloppe unique au sein du Programme d’Investissements d’avenir (PIA), dont 50 M€ seront réservés annuellement aux projets d’assiette inférieure à 4 M€ de dépenses.
 
@@ -12945,7 +12596,6 @@ Parmi ces établissements, l’Institut Mines-Télécom, établissement public �
 L’ensemble du « groupe Mines-Télécom » (incluant l’Institut Mines-Télécom et sa filiale Eurécom, ainsi que Mines ParisTech et Armines) représente, par conséquent, l’un des principaux acteurs en matière de formation supérieure, de recherche scientifique et technologique et de soutien à l’innovation. Il se positionne sur les transitions majeures du XXIème siècle : transition numérique, énergétique, environnementale, organisationnelle, éducative, etc. Cette ambition inscrite dans les orientations stratégiques adoptées pour la période 2018-2022 a été réaffirmée dans les contrats d’objectifs et de performances (COP) signés en octobre 2018. Ils comportent en effet des objectifs ambitieux de développement (augmentation du nombre d’élèves en formation, renforcement des thématiques phares, augmentation du nombre de plateformes technologiques accessibles aux entreprises, etc.) et d’amélioration de l’efficience de l’Institut et de ses écoles.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Dans le prolongement des annonces du Président de la République à l’occasion de sa visite sur le campus de Paris Saclay en octobre 2017, l’Institut Mines-Télécom, au périmètre de Télécom Paris et Télécom SudParis, et le Groupe des Écoles Nationales d’Économie et de Statistique (GENES), au périmètre de l’ENSAE Paris (l’École nationale de la statistique et de l’administration économique), participent activement à la création d’un nouvel institut, l’Institut polytechnique de Paris (IP Paris) avec l’École Polytechnique et l’école nationale supérieure des techniques avancées (ENSTA) sur le campus de Paris Saclay. L’établissement IP Paris, qui a officiellement été créé le 31 mai 2019, a pour ambition de développer une recherche au meilleur niveau international, ainsi que des programmes de formation lisibles et attractifs, garantissant une excellente employabilité et visant des publics variés, de favoriser l’innovation et l’entrepreneuriat et de faire du campus partagé un site de rang mondial. Ce projet est favorisé par le rapprochement géographique des établissements composantes d’IP Paris sur le site de Saclay durant l’été 2017, les entités parisiennes du GENES et en octobre 2019 par les deux écoles concernées de l’Institut Mines-Télécom (Télécom Paris et Télécom SudParis) ainsi que par la direction générale de l’Institut qui déménageront dans leur nouveau siège.
 
@@ -12962,7 +12612,6 @@ S’agissant des principales dépenses fiscales et sociales rattachées au progr
 - Le crédit impôt innovation (CII) est une mesure fiscale réservée aux PME. Ces dernières peuvent bénéficier d’un crédit d’impôt de 20 % des dépenses nécessaires à la conception et/ou à la réalisation de prototypes ou d’installations pilotes de produits nouveaux, dans la limite de 400 000 € par an et par entreprise. Ce dispositif est complémentaire des financements par avances remboursables ou prêts mis en œuvre par Bpifrance Financement, ou des soutiens en subventions aux projets de R&D du programme 192 et du PIA. Les activités des entreprises concernées par le CII sont également éligibles, pour ce qui concerne la partie des dépenses de personnel, aux exonérations de cotisations sociales prévues par le dispositif « Jeunes entreprises innovantes » porté par le programme 192.
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION STRATÉGIQUE Programme n° 192 361 -->
 
 - Le régime fiscal de la taxation au taux réduit des plus-values à long terme provenant des produits de cessions et de concessions de brevets a pour objectif d’inciter à céder ou à concéder des brevets non exploités et à encourager l’innovation des entreprises. Le dispositif participe également à l’attractivité du territoire en attirant les investisseurs internationaux. Il a été modifié par la loi de finances pour 2019, afin de le rendre compatible avec les standards internationaux et européens. En particulier, conformément aux exigences de l’OCDE en la matière, les revenus bénéficiant de l’avantage fiscal sont désormais proportionnés au niveau des dépenses de R&D réalisées en France et le champ d’application du dispositif a été élargi à tous les titres de propriété industrielle assimilés aux brevets d’invention. En incitant les entreprises à céder des licences, ce régime fiscal contribue au développement de l’activité économique et à la création d’emplois.
 
@@ -12987,7 +12636,6 @@ S’agissant des principales dépenses fiscales et sociales rattachées au progr
 ### INDICATEUR Ratio ressources propres sur ressources totales des écoles
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -13028,7 +12676,6 @@ Précisions méthodologiques
 Périmètre : Les ressources incluent les ressources obtenues au travers de partenariats des écoles du Groupe Mines Télécom, de l’association ARMINES et du GENES.
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 192 363 -->
 
 Source des données  : consolidation des informations apportées par les organismes concernés.
 
@@ -13069,7 +12716,6 @@ Le nombre de publications annuelles par ETP-chercheur dépasse largement la cibl
 L’innovation et l’intégration de nouvelles technologies dans les produits et les services délivrés par les entreprises constituent des garants de leur compétitivité dans un monde fortement concurrentiel. L’indicateur retenu valorise l'impact des aides de Bpifrance Financement en matière d’aides à l’innovation.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Écart entre la croissance des entreprises aidées par Bpifrance Financement et celle des entreprises comparables
 
@@ -13114,7 +12760,6 @@ L’objectif réaliste pour les années 2019 et 2020 consiste à poursuivre un t
 Les indicateurs de performance associés à cet objectif concernent l’ensemble des écoles relevant du programme (Groupe Mines-Télécom, écoles du GENES et ENSCI).
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 192 365 -->
 
 L’enseignement supérieur est de plus en plus compétitif au niveau international, il convient donc d’offrir des formations attractives, susceptibles de fournir à l’économie nationale des cadres du plus haut niveau, et d’attirer les meilleurs enseignants chercheurs et étudiants étrangers, ces deux dimensions étant liées.
 
@@ -13161,7 +12806,6 @@ Afin d’entamer cette nouvelle phase de croissance des effectifs, accompagnée 
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -13198,7 +12842,6 @@ Mode de calcul : montant des ressources propres enregistrées sur l’année n p
 L’objectif est une croissance maîtrisée du taux de ressources propres dans les écoles, avec une cible à terme de l'ordre de 40 %. Ce taux de ressources propres très élevé pour des établissements d'enseignement supérieur est un gage de la pertinence de l'action des écoles, au service de la société, de l'économie et du développement territorial.
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 367 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -13227,7 +12870,6 @@ L’objectif est une croissance maîtrisée du taux de ressources propres dans l
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -13254,7 +12896,6 @@ L’objectif est une croissance maîtrisée du taux de ressources propres dans l
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 369 -->
 
 <!-- tableau id=p369-t226 pages=369 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -13277,7 +12918,6 @@ L’objectif est une croissance maîtrisée du taux de ressources propres dans l
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -13312,10 +12952,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 371 -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -13356,7 +12994,6 @@ Le périmètre du programme 192 ne sera pas modifié en 2020.
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 373 -->
 
 Pour 2020, le plafond d’emplois du programme s’élève à 1 048 ETPT (dont 919 ETPT pour le Groupe Mines Télécom et 129 ETPT pour le GENES), dont 53 % de catégorie A+, 12,8 % de catégorie A, 23,8 % de catégorie B et 10,4 % de catégorie C.
 
@@ -13401,7 +13038,6 @@ Pour l’année 2020, l’évolution des effectifs est retracée (à périmètre
 Toutes catégories confondues, 177 départs sont prévus, dont 30 au titre des départs à la retraite et 28 au titre des autres départs définitifs. Ceux-ci correspondent aux radiations des cadres, décès, départs à l’extérieur du ministère d’agents appartenant à une autre administration, collectivité ou établissement public accueillis au sein du programme, ainsi qu’aux démissions de fonctionnaires et d’agents contractuels et aux fins de contrat.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les 119 autres départs sont des départs en détachement d’agents du ministère, des départs réalisés dans le cadre d’une mobilité interne au ministère mais impliquant un changement de programme budgétaire, des départs en congé de longue durée (CLD), en congé de formation professionnelle, en congé parental et, enfin, en disponibilité.
 
@@ -13452,7 +13088,6 @@ Les dates moyennes d’entrée sont estimées comme intervenant au mois de juill
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 375 -->
 
 L’ensemble des emplois sont portés par les établissements publics d’enseignement supérieur et de recherche sous tutelle du ministère de l’économie et des finances.
 
@@ -13498,7 +13133,6 @@ Le périmètre retenu intègre, pour les écoles des mines :
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p376-t136 pages=376 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -13516,7 +13150,6 @@ Le périmètre retenu intègre, pour les écoles des mines :
 Au Groupe Mines éTélécom, il est prévu pour l’allocation au retour à l’emploi (ARE) une dépense de 70 000 € pour 10 agents. Au GENES, les ARE sont gérées par l'INSEE et versées par Pôle emploi sur la base d'une convention; le GENES ne dispose pas du chiffre des bénéficiaires.
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 377 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -13553,7 +13186,6 @@ Aucun agent du programme n'est concerné par les mesures bas salaires.
 L’économie générée en 2020 par la suppression progressive de l’IECSG en application du décret n° 2015-492 du 29 avril 2015 au Groupe Mines Télécom est estimée à 0,006 M€.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p378-t136 pages=378 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -13597,14 +13229,12 @@ L’enveloppe de 0,33 M€ permet le financement des mesures catégorielles (hor
 - la revalorisation indemnitaire des techniciens de laboratoire du Groupe Mines Télécom.
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 379 -->
 
 ### ACTION SOCIALE - HORS TITRE 2
 
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours,…) est portée par le secrétariat général des ministères économiques et financiers ; les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières  » de la mission « Gestion des finances publiques et des ressources humaines ».
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -13630,7 +13260,6 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 Les écoles des mines et des télécoms intégrées dans le groupe Mines-Télécom sont inscrites dans les CPER 2015-2020 des régions dans lesquelles elles sont implantées. Les contributions inscrites au nom de l’État sont financées par les ressources propres des écoles.
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 381 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -13662,7 +13291,6 @@ Les écoles des mines et des télécoms intégrées dans le groupe Mines-Téléc
 Dans la chronique de CP correspondant aux AE nouvelles pour 2020, 69,6 M€ d'AE ne sont pas intégrées ; il s’agit d’AE obtenues pour le programme Nano 2022, qui donneront lieu à paiement sur le fonds de concours rattaché au programme 192 (cf. justification au premier euro, action n°3).
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -13704,7 +13332,6 @@ Les financements des entreprises s’ajoutent à ceux apportés par l’État, a
 Les écoles participent également à l’essor des territoires. Les écoles d’ingénieurs jouent un rôle particulièrement actif dans la mise en place et le développement des pôles de compétitivité. Elles soutiennent la création d’entreprises, notamment au travers de leurs « incubateurs » et « pépinières » d’entreprises en partenariat avec des collectivités locales, des universités et d’autres grandes écoles.
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 383 -->
 
 Enfin, les écoles sont également activement impliquées dans les regroupements des établissements d’enseignement supérieur sur les territoires où elles sont implantées, ainsi que dans les initiatives d’excellence (IDEX), les instituts de recherche technologique (IRT), les instituts pour la transition énergétique (ITE), les laboratoires d’excellence (LABEX) du programme d’investissements d’avenir. L’Institut Mines-Télécom est ainsi membre de l’Institut Polytechnique de Paris au périmètre de deux de ses écoles, Télécom Paris et Télécom SudParis (cf. ci-dessus) qui rejoindront le campus de Saclay en octobre 2019 avec la direction générale de l’Institut.
 
@@ -13746,7 +13373,6 @@ Ils financent, par ailleurs, le fonctionnement de la Grande école du numérique
 Les dotations en fonds propres (AE=CP) concernent le groupe Mines Télécom et l'ENSCI.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La dotation prévue pour le groupe Mines Télécom vise à contribuer aux travaux conduits dans les écoles du Groupe en matière de réhabilitation et de rénovation énergétique ainsi que des travaux de désamiantage du site de Télécom Sud Paris à Evry. L’État contribuera à ces opérations à hauteur de 1,22 M€ en 2020.
 
@@ -13790,7 +13416,6 @@ Le crédit impôt innovation (CII) est un crédit d’impôt réservé aux PME q
 En ce sens, ce dispositif s’inscrit en complémentarité des interventions de financement par avances remboursables ou prêts mis en œuvre par Bpifrance Financement ou des soutiens en subventions aux projets de R&D réalisés dans le cadre du FUI (cf. action 3 du programme). Les activités des entreprises concernées par le CII sont également éligibles, pour ce qui concerne les dépenses de personnels, aux exonérations sociales prévues par le dispositif « Jeunes entreprises innovantes » porté par le programme 192.
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 385 -->
 
 Le coût de la mesure est évalué à 166 M€ en 2019 (dépense fiscale 200 310).
 
@@ -13830,7 +13455,6 @@ Ce montant correspond à la dotation versée au Laboratoire national de métrolo
 - recherches scientifiques, études et travaux visant au développement de moyens et méthodes d’essais et d’analyse de référence dans tous les domaines où les enjeux de protection des consommateurs, de santé publique, de protection de l’environnement ou de maîtrise de l’énergie nécessitent un travail d’anticipation des besoins nouveaux. Des éléments de justification complémentaires figurent dans la partie « opérateurs » du projet annuel de performance de ce programme, auquel le LNE est rattaché.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Dépenses d’intervention
 
@@ -13867,7 +13491,6 @@ Une dotation en fonds propres de 2,5 M€ (AE=CP) est attribuée au LNE pour sou
 Les crédits totaux prévus pour le LNE en 2020 (fonctionnement, intervention et dotation en fonds propres) sont inchangés par rapport à la LFI 2019, soit 24,4 M€.
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 387 -->
 
 ### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
@@ -13903,7 +13526,6 @@ Dans le cadre de la phase IV de la politique des pôles de compétitivité lanc�
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les interventions de cette action relèvent intégralement du Fonds de compétitivité des entreprises, sous la responsabilité de la direction générale des entreprises (DGE). Il permet de soutenir, par le biais de subventions la recherche et le développement réalisés au sein de projets partenariaux public/privé, dont la vocation est de faire sauter des verrous technologiques.
 
@@ -13943,7 +13565,6 @@ Le financement du plan Nano 2022 est assuré, d’une part, directement par des 
 Le plan Nano 2022 bénéficiera, outre les financements de l’État, des contributions des collectivités territoriales volontaires ainsi que de fonds communautaires à travers l’ITC ECSEL. Au titre de l’année 2020, Nano 2022 bénéficiera de 119,1 M € d’AE et de 21 M€ de CP sur les crédits budgétaires du FCE ; le fonds de concours sera abondé à hauteur de 25 M€ par le FII et de 4,8 M€ par le PIA. Les 119,1 M€ d’AE dont il est proposé l’ouverture en 2020 constituent la contrepartie, d’une part, des CP du budget général dont la consommation est prévue au cours du prochain exercice et, d’autre part, des CP devant être ouverts en 2021 et 2022, pour un montant total de 49,5 M€ ; les 69,6 M€ restants doivent permettre la réalisation des engagements ayant vocation à être financés à partir des sommes apportées ultérieurement à 2020 par le PIA et le FII par le biais d’un fonds de concours.
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 389 -->
 
 Le programme Nano 2017, initialement prévu pour une durée de cinq ans, a été prolongé jusqu’en 2018. Il bénéficiera en 2020 de crédits à hauteur de 20,525 M€ (en AE et CP) au seul titre du fonds de concours rattaché au programme 192, afin de procéder au règlement des derniers travaux conventionnés.
 
@@ -13964,7 +13585,6 @@ Les crédits de paiement demandés au titre de la politique des pôles de compé
 Le programme ne contribue pas au Grand plan d'investissement.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -14012,7 +13632,6 @@ Le programme ne contribue pas au Grand plan d'investissement.
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 391 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
@@ -14047,7 +13666,6 @@ Le plafond des autorisations d’emplois s’élève ainsi à 2 287 ETPT et se d
 - stabilité pour le LNE, dont le plafond d’emplois demeure à 282 ETPT.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2020 -->
 
 ## OPÉRATEURS
 
@@ -14074,7 +13692,6 @@ Dans le domaine de l’économie, les études scientométriques placent le CREST
 - microéconomie théorique et appliquée, notamment : économie industrielle, concurrence, théorie du choix social, théorie des organisations, théorie des jeux ;
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 393 -->
 
 - économie du développement durable, notamment : économie du changement climatique, finance durable et investissement responsable, économie de l’environnement et de l’énergie.
 
@@ -14103,7 +13720,6 @@ Le rapprochement avec d’autres établissements d’enseignement supérieur et 
 L’année 2019 a constitué le deuxième exercice plein d’occupation du nouveau bâtiment construit sur le campus de Paris Saclay par les entités parisiennes du GENES, notamment par l’ENSAE. Ce nouveau bâtiment permet au GENES de pleinement jouer son rôle d’établissement support de l’unité mixte de recherche CREST, créée avec le CNRS et l’École Polytechnique, qui, par sa taille et la qualité de ses travaux, joue un rôle important en matière de recherche scientifique en « data science » et en sciences économiques et sociales.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2020 -->
 
 <!-- tableau id=p394-t189 pages=394 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -14150,7 +13766,6 @@ La subvention pour charge de service publique et les transferts aux ménages (bo
 [^1]: [1] « massive open online course » en anglais = formation en ligne ouverte à tous
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 395 -->
 
 2 / Mines ParisTech, école d’ingénieurs au statut d’établissement public à caractère administratif (EPA), associée par décret à l’IMT et membre de l’université Paris Sciences et Lettres (PSL).
 
@@ -14179,7 +13794,6 @@ La dimension internationale des écoles est importante, tant par le nombre d’�
 Les écoles du Groupe assurent la formation initiale de deux corps de fonctionnaires: les ingénieurs du corps des mines à Mines ParisTech et à Télécom Paris, les ingénieurs de l’industrie et des mines à l’Institut Mines-Télécom Lille Douai.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2020 -->
 
 Les écoles sont pionnières dans le développement de la formation d’ingénieur en alternance et elles proposent au total 22 formations d’ingénieur sous statut salarié (apprentissage et/ou formation continue diplômante). Plus de 27 % des ingénieurs et managers diplômés par les écoles en sont issus.
 
@@ -14202,7 +13816,6 @@ Les écoles du groupe participent à de nombreux pôles de compétitivité à vo
 L’activité de recherche et de valorisation a permis de dégager en 2018 des ressources propres à hauteur de 98 M€, et a fait l'objet de 2 184 publications dans des revues et des conférences internationales à comité de lecture. Cette activité fait l’objet de prises de brevets (49 en 2018) et de licences d’utilisation de logiciels, en particulier dans le domaine du logiciel scientifique.
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 397 -->
 
 ### Soutien à la création d’entreprise :
 
@@ -14240,7 +13853,6 @@ Les principales opérations immobilières concernent :
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -14283,7 +13895,6 @@ Les grands axes du contrat d’objectifs du LNE 2017-2020 sont les suivants :
 - Axe 3 : pérenniser les actions spécifiques de soutien aux politiques publiques , en apportant l’expertise du LNE aux pouvoirs publics en matière de métrologie légale[1], de réglementation, de normalisation et de surveillance du marché ;
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2020 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 399 -->
 
 - Axe 4 : améliorer le pilotage et la performance de l’établissement en matière d’organisation, de ressources humaines, de politique marketing et commerciale et de rentabilité.
 
@@ -14313,7 +13924,6 @@ La dotation en fonds propres finance des investissements dans du matériel de re
 Les dépenses d’intervention financent des projets de recherche du réseau national de la métrologie française, piloté par le LNE, en fonctionnement et en investissement (comme l’acquisition d’équipements de recherche de pointe).
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -14339,7 +13949,6 @@ Dans un marché de l’emploi toujours aussi tendu sur les métiers techniques e
 Cette progression s’explique par l’évolution des métiers du LNE, en lien avec ses orientations stratégiques et le développement d’activités à forte valeur ajoutée (IA, nanotechnologies, SSI, caractérisation des matériaux, usine du futur notamment). Cette transformation nécessite que le LNE, d’une part intègre des compétences nouvelles dans ces domaines hautement spécialisés, et d’autre part poursuive sa politique interne de formation et de mobilité, afin d’utiliser au mieux ses ressources sur ses activités en développement.
 
 <!-- p. 401 -->
-<!-- entete-page: PROGRAMME 191 -->
 
 # Recherche duale (civile et militaire)
 
@@ -14357,7 +13966,6 @@ Cette progression s’explique par l’évolution des métiers du LNE, en lien a
 <!-- /sommaire -->
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Recherche duale (civile et militaire) Programme n° 191 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -14394,7 +14002,6 @@ Concernant le CEA, on signalera en particulier les recherches prévues en 2020 s
 ### INDICATEUR Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche duale (civile et militaire) Programme n° 191 403 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -14441,7 +14048,6 @@ Pour 2019, la prévision de l’indicateur est actualisée à 84 % (valeur lég�
 En ce qui concerne la cible et la prévision 2020, elles reflètent le recentrage des études menées par le CNES sur les projets d’intérêt sécurité et défense, ce qui justifie une augmentation de la cible à 90 %.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Recherche duale (civile et militaire) Programme n° 191 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -14472,7 +14078,6 @@ En ce qui concerne la cible et la prévision 2020, elles reflètent le recentrag
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche duale (civile et militaire) Programme n° 191 405 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -14501,7 +14106,6 @@ En ce qui concerne la cible et la prévision 2020, elles reflètent le recentrag
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Recherche duale (civile et militaire) Programme n° 191 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p406-t226 pages=406 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -14516,7 +14120,6 @@ En ce qui concerne la cible et la prévision 2020, elles reflètent le recentrag
 <!-- /tableau -->
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 407 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -14533,7 +14136,6 @@ En ce qui concerne la cible et la prévision 2020, elles reflètent le recentrag
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -14569,7 +14171,6 @@ En ce qui concerne la cible et la prévision 2020, elles reflètent le recentrag
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 409 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -14609,7 +14210,6 @@ En 2020, les actions en recherche duale traiteront en particulier de travaux de 
 Pour le volet NRBC-E, l’effort de recherche portera sur les développements de solutions technologiques pour la détection ou le diagnostic des agents de la menace biologique et chimique. Les actions de recherche concernent en particulier les phases de collecte et de préparation des échantillons (avant séquençage ADN), indispensables quel que soit le type d’analyses à faire. L’objectif est de gagner en sensibilité de détection pour viser les seuils toxicologiques/infectieux et en compacité (aspect logistique). Pour les contre-mesures médicales NRBC, l’activité cible l’évaluation sur primates non-humains de l’efficacité d’anticorps, notamment anti-ricine (mise au point de modèle et essais). Les études exploratoires ciblent un inhibiteur large spectre et des recherches contre les effets de l’ypérite.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### II - ASPECTS FINANCIERS
 
@@ -14641,7 +14241,6 @@ Pour le volet NRBC-E, l’effort de recherche portera sur les développements de
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 411 -->
 
 ### CONTENU DE L'ACTION ET PRINCIPALES MESURES DE L'ANNEE
 
@@ -14692,7 +14291,6 @@ En 2020, le domaine cybersécurité restera stable comparativement à 2019. Le d
 ### TABLEAU DES AUTORISATIONS D'ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2
 
@@ -14730,7 +14328,6 @@ Les principaux projets financés par le programme 191 sont pluriannuels et ident
 MUSIS/CSO : le programme multinational space-based imaging system (MUSIS) est le programme de la défense française destiné à fournir une capacité multi-capteur d’observation de la Terre (optique, radar), dont la composante spatiale optique (CSO) est à la charge de la France. Le programme MUSIS est à la phase de réalisation. Les travaux menés dans le cadre du programme auront des retombées pour les futurs programmes d’observation civils, ce qui justifie la participation du programme 191 à leur financement. Les travaux se poursuivront en 2020, avec en particulier les activités AIV (assemblage - intégration - validation) du deuxième satellite CSO, après le lancement en décembre 2018 du premier satellite.
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 413 -->
 
 TELEMAK : démonstrateur technologique à usage dual pour les satellites de télécommunication nouvelle génération. Ce projet entre dans le cadre du programme défense de télécommunications spatiales SYRACUSE IV (anciennement COMSAT NG) utilisant deux satellites. TELEMAK consiste notamment à améliorer les performances des couvertures en bande Ka tout en développant une protection contre les interférences et les agressions, et à sécuriser les développements technologiques en cours sur les charges utiles avec un processeur numérique transparent. Ces pré-développements sont duaux et doivent répondre en particulier au marché croissant des satellites de télécommunication gouvernementaux mais aussi aux programmes commerciaux. Les travaux se poursuivent de manière satisfaisante en cohérence avec le calendrier du programme SYRACUSE IV.
 
@@ -14753,14 +14350,12 @@ CO3D (constellation optique en 3D) : il s’agit de l’étude d’une constell
 KINEIS : il est prévu une participation au financement de la démonstration en orbite d’une mission AIS (automatic identification system) haute performance à l’aide d’une constellation de nano-satellites. La société KINEIS a été créée fin 2018 pour porter ce projet ambitieux de constellation d’une vingtaine de nano satellites en LEO ( low earth orbit), afin de couvrir l’évolution des besoins dans le domaine de la collecte de données et de développer de nouveaux marchés institutionnels et commerciaux autour de l’Internet des objets. La société KINEIS est en train de se doter d’une équipe capable d’assurer la maîtrise d’œuvre du projet, en parallèle la recherche d’investisseurs et de partenaires progresse en vue d’une levée de fonds devant permettre de financer le développement, l’exploitation et la commercialisation de cette nouvelle constellation.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Par ailleurs, le programme 191 finance un grand nombre d’études de R&T (recherche et technologie) dans le domaine des systèmes orbitaux visant la recherche prospective et notamment les technologies de rupture (dont des techniques s’appuyant sur l’intelligence artificielle), la préparation des projets futurs et le développement de la capacité d’expertise nationale. Ces études sont menées avec divers organismes de recherche institutionnels et avec l’industrie.
 
 Le projet ANGELS (argos neo on a generic economical and light satellite), visant au soutien du développement d’une offre française de nano satellite et à la préparation de la future génération du système ARGOS, s’inscrit dans ce cadre. Une première plateforme nanosat ANGELS devrait être lancée fin 2019.
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 415 -->
 
 ### II - ASPECTS FINANCIERS
 
@@ -14789,7 +14384,6 @@ La subvention attribuée au CNES est composée :
 - de dotations en fonds propres, inscrites pour couvrir les investissements et la production interne immobilisée, d’un montant de 91,1 M€.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 04 8,2%
 
@@ -14825,7 +14419,6 @@ Pour le volet NRBC-E, les priorités de recherche concerneront la poursuite du d
 Les études de faisabilité concernant le développement de média filtrants et leur modélisation seront poursuivies. En parallèle, les actions de recherche concernant la détection radiologique et la détection d’explosifs seront maintenues.
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 417 -->
 
 ### II - ASPECTS FINANCIERS
 
@@ -14846,7 +14439,6 @@ Les études de faisabilité concernant le développement de média filtrants et 
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -14868,7 +14460,6 @@ Les études de faisabilité concernant le développement de média filtrants et 
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: PROGRAMME 186 -->
 
 # Recherche culturelle et culture scientifique
 
@@ -14887,7 +14478,6 @@ Les études de faisabilité concernant le développement de média filtrants et 
 <!-- /sommaire -->
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Recherche culturelle et culture scientifique Programme n° 186 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -14920,7 +14510,6 @@ Le ministère favorisera l'intégration de la recherche dans les établissements
 L’action du ministère de la Culture s’appuie désormais sur le Conseil national de l’enseignement supérieur et de la recherche artistiques et culturels (CNESERAC), instance de dialogue et de représentation des établissements d’enseignement supérieur et des structures de recherche. Il a pour mission d’assurer la cohérence des formations et de la recherche culturelle et rend à cet égard un avis sur les orientations générales de la politique du ministère en matière d’enseignement supérieur et de recherche dans le domaine artistique et culturel.
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2020 Recherche culturelle et culture scientifique PRÉSENTATION STRATÉGIQUE Programme n° 186 421 -->
 
 L’action du ministère permettra également de continuer à construire et à soutenir des pôles d'excellence scientifique en lien étroit avec des unités mixtes de recherche et des réseaux de partenaires français. Cette dynamique est renforcée par des projets « Equipex » et « Labex » dans lesquels les équipes du ministère et de ses opérateurs sont fortement impliquées ainsi que par les nouveaux projets d’Ecoles universitaires de recherche (EUR) mises en place dans le cadre du PIA en 2017, dont deux projets sélectionnés impliquent des partenaires du ministère de la Culture.
 
@@ -14941,7 +14530,6 @@ En 2020, conformément au projet d’établissement et au contrat d’objectifs 
 La stratégie nationale de la CSTI, élaborée au sein du Conseil national de la CSTI, placé sous la double tutelle du MESRI et du ministère de la Culture, a été rendue publique en mars 2017. Elle fait office de document de référence pour l’ensemble des acteurs de la CSTI. En 2020, le ministère de la Culture déclinera ses actions en conformité avec les priorités de la stratégie nationale de la CSTI. Il s’attachera plus particulièrement à développer les actions de mise en partage de la recherche culturelle avec les parties prenantes de la société civile.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Recherche culturelle et culture scientifique Programme n° 186 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Les cinq thématiques transversales qui ont été retenues comme prioritaires sont :
 
@@ -14968,7 +14556,6 @@ OBJECTIF Renforcer l'autonomie financière des établissements publics diffusant
 ### INDICATEUR Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche culturelle et culture scientifique Programme n° 186 423 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -15009,7 +14596,6 @@ La prévision 2020 prend par ailleurs en compte les hypothèses suivantes :
 - la montée en puissance de la politique événementielle de l’établissement (par exemple les soirées jeunes adultes).
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Recherche culturelle et culture scientifique Programme n° 186 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Taux de satisfaction des visiteurs d'Universcience
 
@@ -15054,7 +14640,6 @@ L’indicateur de performance retenu pour Universcience correspond à celui insc
 Sources des données : Universcience - direction financière
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche culturelle et culture scientifique Programme n° 186 425 -->
 
 Mode de calcul :
 
@@ -15067,7 +14652,6 @@ Par ailleurs, la méthode de calcul des ressources propres du COP 2017-2020 diff
 La réalisation 2018 de la part des ressources propres d’Universcience est meilleure que la réalisation 2017, notamment grâce à la bonne fréquentation de l’établissement. Conformément aux objectifs assignés à l’établissement dans le cadre de son COP, les prévisions 2019-2020 reposent sur l’hypothèse d’une croissance régulière et maîtrisée des ressources propres par le biais d’efforts ciblés aussi bien en matière de billetterie (première source de ressources propres de l’établissement), de valorisation des concessions (restauration, boutiques et parkings) et des locations d’espace ou encore de développement du mécénat et des itinérances d’expositions.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Recherche culturelle et culture scientifique Programme n° 186 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -15094,7 +14678,6 @@ La réalisation 2018 de la part des ressources propres d’Universcience est mei
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche culturelle et culture scientifique Programme n° 186 427 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -15119,7 +14702,6 @@ La réalisation 2018 de la part des ressources propres d’Universcience est mei
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Recherche culturelle et culture scientifique Programme n° 186 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p428-t226 pages=428 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -15141,7 +14723,6 @@ La réalisation 2018 de la part des ressources propres d’Universcience est mei
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 429 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -15178,7 +14759,6 @@ La réalisation 2018 de la part des ressources propres d’Universcience est mei
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -15220,7 +14800,6 @@ On note que plus de 90 % des restes à payer 2019 concernent le BOP CPAT, au pre
 La prévision de consommation des CP en 2020 sur AE engagées antérieurement s’élève à 754 068  €, soit un montant égal à 0,69 % du total des CP demandées en 2020. Elle concerne principalement des engagements pris au titre de projets pluriannuels de recherche (participation du DREST, publications du DEPS) ou d’opérations d’investissements et de recherches menées par les services à compétence nationale du programme (DRASSM, C2RMF, LRMH).
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 431 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -15254,7 +14833,6 @@ Il convient de préciser que 1 443 995 € en AE et en CP de fonds de concou
 La recherche en faveur de la création s’applique aux processus, à la pédagogie, à l’expérimentation de nouveaux outils dans les domaines de la création artistique, de l’art, du design, de l’architecture et de l’urbanisme. Elle vise à nourrir les processus de la création artistique et les méthodes d’enseignement, et s'appuie sur les relations avec les organismes de recherche (universités, CNRS, ENS, etc.) qui se développent dans le cadre de la réforme LMD. Les recherches menées portent sur l’influence des œuvres dans la transformation du cadre de vie, sur les modes d'apprentissage et d'appropriation de l’art actuel, sur le renouvellement des outils techniques offerts aux créateurs et sur le rôle des artistes dans la société.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Dans le domaine du spectacle vivant, les arts de la scène suscitent à la fois des approches transversales (histoire générale des spectacles, réception critique, étude des cadres de production, etc.) et des méthodes spécifiques, comme pour la danse ou la musique. Le développement de nouveaux outils technologiques favorise le développement de nouvelles formes d'écriture, de production et de diffusion (évolution de l'espace scénique avec l'introduction du virtuel et du numérique, formes pluridisciplinaires, etc.). Dans le domaine de la recherche musicale, l'adaptation des modèles et prototypes issus de la recherche sous la forme d’outils et d’environnements logiciels joue un rôle important dans l'évolution des processus de création et des pratiques musicales (notamment les recherches menées à l’Institut de recherche et de coordination acoustique / musique – IRCAM).
 
@@ -15273,7 +14851,6 @@ Cette structuration s’appuie également sur les programmes nationaux de l’ag
 Ces recherches participent à la construction et au soutien de pôles d'excellence répartis sur le territoire national reposant notamment sur une mobilisation d'expertises nationales et internationales. La capacité du ministère à les pérenniser s'est notamment traduite en avril 2016 par le renouvellement, pour une durée de cinq ans, de l’accord-cadre entre le ministère et le CNRS.
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 433 -->
 
 Les recherches menées grâce au financement de cette action transversale contribuent fortement à la détermination des politiques publiques, notamment dans les domaines de l’économie, de la sociologie et des dimensions territoriales de la culture. Les recherches transversales permettent aussi d’identifier et d’explorer des questions relatives aux nouvelles pratiques culturelles, aux industries culturelles, aux besoins en statistiques ou de mettre en place des méthodes adaptées aux besoins de nouvelles enquêtes : pratiques culturelles des Français, analyses territoriales, usages numériques, étude des publics des établissements.
 
@@ -15309,7 +14886,6 @@ Les crédits de fonctionnement sont dédiés aux moyens :
 Le LRMH, créé en 1970, est un SCN du ministère de la Culture spécialement dédié à l’étude scientifique des matériaux constitutifs des monuments historiques, de leurs phénomènes d’altération et des techniques utilisées pour les conserver, les restaurer et les mettre en valeur. Le laboratoire est installé dans les communs du château de Champs-sur-Marne. Il reçoit également des crédits du programme 175 « Patrimoines » de la mission Culture.
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La mission principale du LRMH est d'apporter une aide aux maîtres d'œuvre des restaurations (architectes en chef et conservateurs des monuments historiques, architectes des bâtiments de France, conservateurs des antiquités et objets d'art), aux maîtres d'ouvrages (conservateurs régionaux des monuments historiques, collectivités territoriales, propriétaires privés), comme aux restaurateurs, visant à établir un constat d'état et un diagnostic des altérations observées, proposer les meilleurs remèdes, définir les conditions de conservation les plusappropriées et enfin améliorer la connaissance de l'œuvre dans sa composition, ses techniques et son histoire.
 
@@ -15332,7 +14908,6 @@ Les crédits de fonctionnement gérés par le secrétariat général (0,79 M€
 - de développer des indicateurs pour mesurer annuellement l’état de la recherche et de l’enseignement supérieur du ministère pour présentation annuelle au Conseil national de l’enseignement supérieur artistiques et culturels (CNESERAC). Outre la quantification de ces activités, l’objectif sera de produire des normes ou référentiels permettant de valoriser les spécificités de la recherche et de l’enseignement supérieur en matière artistique et culturelle ;
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 435 -->
 
 - de donner de la visibilité à l’action du ministère en matière de recherche. À cette fin, le ministère participera à la Fête de la Science et à la Nuit européenne des chercheurs et valorisera les projets au travers de publications. Un prix récompensera des jeunes chercheurs pour leurs travaux de recherche culturelle.
 
@@ -15355,7 +14930,6 @@ Les dépenses d’investissement s’élèvent à 0,50 M€ en AE et en CP.
 Ces crédits sont destinés à l’acquisition ou l’entretien de matériel technique de recherche des trois SCN : matériel de laboratoire (matériel de mesure, sondes d’humidité, etc.), maintenance de l’accélérateur de particules du C2RMF, AGLAE (Accélérateur Grand Louvre d’Analyse Élémentaire) et du nouveau microscope électronique à balayage MEB-FEG du C2RMF.
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 DEPENSES D’INTERVENTION
 
@@ -15378,7 +14952,6 @@ Ces crédits se répartissent comme suit :
 - 0,45 M€ en AE et en CP destinés à soutenir la recherche en art au sein du réseau des écoles nationales et territoriales supérieures d'art. Dans le cadre des recommandations du Haut Conseil de l’évaluation de la recherche et de l’enseignement supérieur (HCERES), ces crédits contribuent depuis 2013 au financement de plusieurs troisièmes cycles spécifiques au Fresnoy – Studio national des arts contemporains, à la Villa Arson de Nice et à l'école de Lyon. Ces cycles viennent compléter des troisièmes cycles en cours d'élaboration avec l'Université. Une quinzaine d'unités de recherche sont également soutenues.
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 437 -->
 
 - IRCAM : 0,80 M€ en AE et en CP. Fondé par Pierre Boulez, l'Institut de recherche et coordination acoustique/musique (IRCAM) est l'un des plus grands centres de recherche publique au monde consacré à la création musicale et à la recherche scientifique, à la pointe des innovations scientifiques et technologiques dans les domaines de la musique et du son. L’IRCAM développe ses missions selon trois axes principaux – création, recherche et transmission – autour de résidences de compositeurs, d'une saison parisienne, d'un festival, de tournées en France et à l'étranger.
 
@@ -15412,7 +14985,6 @@ L'établissement public du Palais de la Découverte et de la Cité des sciences 
 - contribuer à accroître la place de la recherche et de l’innovation dans les médias ; apporter son expertise aux scientifiques et aux chercheurs dans leur activité de diffusion de la recherche en direction du public ;
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - assurer la conception, la production et la diffusion de contenus muséologiques in situ et en ligne, la production d'expositions, la mise en œuvre d’actions éducatives, la conception et la réalisation de médiations et d’animations scientifiques et techniques, la présentation d’expériences et de simulations scientifiques, les rencontres du public avec les acteurs de la recherche et de l’industrie, l’organisation de conférences et de débats, la présentation de l’actualité scientifique et technique, l’accueil de manifestations scientifiques, industrielles et culturelles, l’information sur les métiers et les filières, la mise à disposition de ressources documentaires et de services sous toutes formes et tous supports, la participation à des activités de recherche et de formation et en particulier la contribution à l’enseignement des sciences à l’école ;
 
@@ -15449,7 +15021,6 @@ Les dépenses d’opérations financières s’élèvent à 1,15 M€ en AE et 
 La dotation en fonds propres comprend des crédits d’équipement courant destinés notamment à la poursuite des travaux d’entretien et de mise aux normes de la Cité des sciences et de l’industrie. Dans le cadre de la contribution du ministère à la maîtrise des dépenses publiques, une diminution de la dotation en fonds propres d’ Universcience a été décidée, en cohérence avec les besoins réels et la capacité de financement de l’établissement.
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 439 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -15494,7 +15065,6 @@ Le programme 186 subventionne également l'institut national d'histoire de l'art
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p440-t164 pages=440 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -15515,7 +15085,6 @@ Le programme 186 subventionne également l'institut national d'histoire de l'art
 Rappel du schéma d’emplois 2020 en ETP
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2020 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 441 -->
 
 ## OPÉRATEURS
 
@@ -15552,7 +15121,6 @@ Ce dernier s’articule autour de 3 axes :
 Le projet d’établissement a été approuvé par le conseil d’administration du 20 juillet 2016. Ce document, qui porte sur la période 2016-2020, traduit les orientations de la nouvelle présidence et procède à une clarification en matière d’offre de l’établissement. Il s’articule autour de 4 parties :
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLF 2020 -->
 
 - réussir le pari de la diversification des publics ;
 
@@ -15594,7 +15162,6 @@ Les années 2019 et 2020 seront marquées par la préparation et la mise en oeuv
 <!-- /tableau -->
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2020 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 443 -->
 
 En PLF 2020, la subvention pour charges de service public est ajustée à la baisse de 99 k€, à la suite du transfert de la rémunération d’un agent sur le programme 150 de la mission interministérielle de la recherche et de l’enseignement supérieur. Le niveau de la dotation en fonds propres est reconduit.
 
@@ -15617,7 +15184,6 @@ En PLF 2020, la subvention pour charges de service public est ajustée à la bai
 A la suite du transfert d’1 ETPT du plafond d’emploi de l’opérateur vers le P150 de la mission interministérielle de la recherche et de l’enseignement supérieur le plafond d’emploi de l’opérateur s’établit en PLF 2020 à 1035 ETPT.
 
 <!-- p. 445 -->
-<!-- entete-page: PROGRAMME 142 -->
 
 # Enseignement supérieur et recherche agricoles
 
@@ -15636,7 +15202,6 @@ A la suite du transfert d’1 ETPT du plafond d’emploi de l’opérateur vers 
 <!-- /sommaire -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -15663,7 +15228,6 @@ L’enseignement supérieur agricole est par nature un enseignement professionna
 Concernant la recherche et le transfert de technologie, les deux organismes publics de recherche que sont l’Institut national de recherche agronomique (INRA) et l’Institut national de recherche en sciences et technologies pour l’environnement et l’agriculture (IRSTEA), les instituts techniques agricoles et agro-industriels fédérés respectivement au sein des réseaux de l’association de coordination technique agricole (ACTA) et de l’association de coordination technique pour l’industrie agroalimentaire (ACTIA), ainsi que les établissements d’enseignement supérieur agricole sont mobilisés pour contribuer à la mise en œuvre des politiques agricoles françaises. Le Plan « Agriculture – Innovation «2025 », a fixé des orientations de recherche, d’innovation et de formation structurées autour de cinq grandes thématiques pour la décennie à venir : agroécologie, bioéconomie, biocontrôle, biotechnologies végétales et agriculture numérique – agroéquipements.
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2020 Enseignement supérieur et recherche agricoles PRÉSENTATION STRATÉGIQUE Programme n° 142 447 -->
 
 La feuille de route du Ministre de l’agriculture et de l’alimentation prévoit le rapprochement de l’INRA et de l’IRSTEA (effectif au 1er janvier 2020), ainsi que des écoles d’agronomie d’une part, et des écoles vétérinaires d’autre part. Par la constitution d’ensembles homogènes, il s’agit de renforcer la visibilité et l’attractivité de la France sur les questions d’agriculture, d’alimentation, d'environnement et des sciences du vivant, en faisant jeu égal avec Wageningen aux Pays-Bas, ou Davis ou Cornell aux USA, centres de référence sur ces questions et d’opérer les grandes mutations nécessaires face aux nouveaux défis (augmentation des effectifs étudiants, adaptation aux besoins du monde économique et des filières, projection à l'international, transformation numérique et pédagogique, ouverture à de nouveaux métiers, etc.).
 
@@ -15676,7 +15240,6 @@ Enfin, d’autres actions concourant notamment à la réalisation de l’objecti
 L'enseignement supérieur agricole s'insère dans les regroupements territoriaux instaurés par la loi n°2013-660 du 22 juillet 2013 relative à l'enseignement supérieur et à la recherche ainsi que dans les dispositifs du programme d'Investissement d'avenir (PIA) : les établissements sont ainsi membres à part entière, ou associés pour ceux du site toulousain, des Communautés d’universités et établissements (COMUE) et participent à la mise en place des Initiatives d'excellence (Idex) et Initiative-Science-Innovation-Territoire-Économie (I-SITE) retenus.
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -15693,7 +15256,6 @@ OBJECTIF Former des ingénieurs, des vétérinaires et des paysagistes répondan
 ### INDICATEUR Nombre d'expertises rendues / nombre de demandes d'appui aux politiques publiques
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement supérieur et recherche agricoles Programme n° 142 449 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -15737,7 +15299,6 @@ Les taux d'insertion élevés observés s'expliquent, outre la qualité reconnue
 Les prévisions tiennent compte de ces résultats déjà très satisfaisants.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Enseignement supérieur et recherche agricoles Programme n° 142 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### OBJECTIF
 
@@ -15784,7 +15345,6 @@ L'augmentation du nombre d'élèves, programmée pour faire face à la vague dé
 L'évolution prévue pour 2020 correspond à celle de l'impact de l'augmentation du nombre d'étudiants compensée en partie par la hausse des coûts de personnel.
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement supérieur et recherche agricoles Programme n° 142 451 -->
 
 ### OBJECTIF
 
@@ -15807,7 +15367,6 @@ Précisions méthodologiques
 Les modalités de calcul de ce nouvel indicateur " nombre d'expertises rendues / nombre de demandes d'appui aux politiques publiques" seront définies à l'issue de la fusion.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -15834,7 +15393,6 @@ Les modalités de calcul de ce nouvel indicateur " nombre d'expertises rendues /
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement supérieur et recherche agricoles Programme n° 142 453 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -15859,7 +15417,6 @@ Les modalités de calcul de ce nouvel indicateur " nombre d'expertises rendues /
 <!-- /tableau -->
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p454-t226 pages=454 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -15882,7 +15439,6 @@ Les modalités de calcul de ce nouvel indicateur " nombre d'expertises rendues /
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement supérieur et recherche agricoles Programme n° 142 455 -->
 
 ### DÉPENSES FISCALES
 
@@ -15919,7 +15475,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -15964,7 +15519,6 @@ Ce sont deux transferts entrants qui impactent le programme 142:
 <!-- /tableau -->
 
 <!-- p. 457 -->
-<!-- entete-page: PLF 2020 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 457 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -16007,7 +15561,6 @@ HYPOTHESES D'ENTREES
 Le nombre de primo recrutements ne peut-être déterminé a priori. Il sera ajusté en cours d'exécution en fonction, d'une part, de la réalisation des sorties et, d'autres part, des volumes des autres types d'entrées (détachements et positions normales d'activité entrants, retours de congés, de disponibilité, etc).
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -16049,7 +15602,6 @@ Nombre d'apprentis pour l'année scolaire 2019-2020 :  14
 Les effectifs du programme sont gérés par des agents rattachés au programme 215 "Conduite et pilotage des politiques de l'agriculture". Les indicateurs de gestion des ressources humaines sont donc retracés au niveau ministériel sur ce programme.
 
 <!-- p. 459 -->
-<!-- entete-page: PLF 2020 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 459 -->
 
 <!-- tableau id=p459-t136 pages=459 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -16089,7 +15641,6 @@ Socle Exécution 2019 retraitée 147,03 Prévision Exécution 2019 hors CAS Pens
 Les dépenses de personnel du programme 142 sont fixées pour le PLF 2020 à 150,7 M€ (hors contribution au CAS Pensions) contre 148,4 M€ inscrits en LFI 2019, soit une évolution de +1,6 %.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le glissement vieillesse technicité (GVT) positif est estimé à 3,1 M€ (soit 2,1% ). L'économie générée par l'écart entre le coût des départs et le coût des arrivées (GVT négatif) est évaluée à 0,8 M€ (soit -0,6 %).
 
@@ -16135,7 +15686,6 @@ Les mesures catégorielles 2020 s'inscrivent – pour une large part – dans le
 Concernant les autres mesures catégorielles, elles correspondent d'une part à des orientations interministérielles (clause de réexamen de l'IFSE dans le cadre du RIFSEEP) et d'autre part à des orientations ministérielles communes pour l'ensemble des programmes portant des dépenses de personnel (programmes 142, 143, 206 et 215) avec notamment l'accompagnement des parcours professionnels via deux plans de requalification (catégorie C vers catégorie B et catégorie B vers catégorie A). En 2020, elles représentent, pour le programme 142, une dépense de 0,13 M€.
 
 <!-- p. 461 -->
-<!-- entete-page: PLF 2020 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 461 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -16166,7 +15716,6 @@ couvrir après
 9 446 248 65 721
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -16202,7 +15751,6 @@ Le solde des engagements non couverts par des paiements au 31/12/2018 se déclin
 - investissements des établissements d'enseignement supérieur agricole publics CPER pour 4 475 469 €.
 
 <!-- p. 463 -->
-<!-- entete-page: PLF 2020 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 463 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -16256,7 +15804,6 @@ Ces établissements assurent par ailleurs d’autres cursus de formation (licenc
 Cette enveloppe, qui représente 20 % des ressources des établissements publics, est essentiellement destinée à couvrir les charges afférentes à la formation initiale, à la recherche et à la gouvernance.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Organisation des concours de recrutement des étudiants : AE : 842 800 € CP : 842 800 €
 
@@ -16311,7 +15858,6 @@ Les aides d'urgences ont vocation à venir en aide aux étudiants en grandes dif
 Les étudiants de l’enseignement supérieur agricole bénéficient d’aides à la mobilité pour des stages professionnalisants à l’étranger (plus de 2000 mobilités individuelles sont réalisées annuellement dans l’enseignement supérieur long agricole). Ces stages sont d’une durée minimale de six semaines pour les mobilités individuelles. Les étudiants participent également à des programmes d'échanges académiques avec des universités étrangères cofinancés par ces crédits, des bailleurs français publics (ministère de l'Europe et des affaires financières) et privés, ainsi que les pays partenaires.
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2020 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 465 -->
 
 TRANSFERTS AUX AUTRES COLLECTIVITÉS AE : 32 060 968 € CP : 32 060 968 €
 
@@ -16352,7 +15898,6 @@ Les crédits financeront la poursuite des travaux de mise en sécurité (réhabi
 Les contrats de plan État - Région courent de 2015 à 2020. Ils représentent des projets immobiliers d'envergure au sein des établissements d'enseignement supérieur publics, conformes aux orientations données par la circulaire du Premier ministre du 02 août 2013, dont notamment la rénovation du campus de l'Ecole nationale vétérinaire d'Alfort, de l'ensemble Epicure sur le campus d'AgroSupDijon ou de la clinique des ruminants à l'Ecole nationale vétérinaire de Toulouse. Au total, la participation attendue de l’État sur la période pour les projets immobiliers conventionnés s’élève à 48 M€. L'enveloppe de 2020 doit permettre d'assurer le financement effectif de toutes les opérations contractualisées et induire le versement des parts « régions » sur tous les projets avant le 31 décembre 2020.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 02 11,0%
 
@@ -16400,7 +15945,6 @@ Le PLF 2020 prend de plus en compte un transfert du programme 206 pour la monté
 Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performance du programme 172 « Recherches scientifiques et technologiques pluridisciplinaires ».
 
 <!-- p. 467 -->
-<!-- entete-page: PLF 2020 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 467 -->
 
 ### Formation par la recherche : AE : 3 533 356 € CP : 3 533 356 €
 
@@ -16435,7 +15979,6 @@ Ils permettent :
 Des éléments de justification complémentaires figurent dans la partie «Opérateurs» du projet annuel de performance du présent programme budgétaire.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -16478,7 +16021,6 @@ Des éléments de justification complémentaires figurent dans la partie «Opér
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 469 -->
-<!-- entete-page: PLF 2020 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 469 -->
 
 <!-- tableau id=p469-t164 pages=469 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -16499,7 +16041,6 @@ Des éléments de justification complémentaires figurent dans la partie «Opér
 Rappel du schéma d’emplois 2020 en ETP
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLF 2020 -->
 
 ## OPÉRATEURS
 
@@ -16539,7 +16080,6 @@ Le ministère souhaite rationaliser les réseaux existants, renforcer l’excell
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: PLF 2020 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 471 -->
 
 Il existe des écarts entre les financements attribués à l’ACTA et l’ACTIA par arrêté de subventions des programmes 142 et 776 et les recettes comptabilisées dans les comptes annuels de l’ACTA et l’ACTIA. L’ACTA et l’ACTIA sont des opérateurs de l’État sous statut associatif. Les montants mentionnés dans les arrêtés d’attribution de financement et le compte de résultat de l'ACTA et de l'ACTIA ne sont pas directement comparables et ceci pour différentes raisons :
 
@@ -16564,7 +16104,6 @@ Il existe des écarts entre les financements attribués à l’ACTA et l’ACTIA
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLF 2020 -->
 
 ### ECOLES D'ENSEIGNEMENT SUPÉRIEUR AGRICOLE ET VÉTÉRINAIRE
 
@@ -16611,7 +16150,6 @@ Les établissements d’enseignement supérieur agricole publics, énumérés à
 Les établissements publics d’enseignement supérieur sont principalement financés par l’action 01 « enseignement supérieur » du programme 142. Cette action permet de soutenir leur fonctionnement ainsi que leurs investissements. Par ailleurs, les établissements bénéficient de subventions destinées à favoriser la formation des étudiants par la recherche : ces financements sont attribués à des unités de recherche, soit relevant en propre des établissements, soit associées à des organismes de recherche, formant ainsi des unités mixtes de recherche (UMR) ; ces subventions sont inscrites sur l’action 2, « développement et transfert de technologie ».
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2020 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 473 -->
 
 <!-- tableau id=p473-t150 pages=473 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -16663,7 +16201,6 @@ La subvention pour charges de service public comporte la subvention de fonctionn
 En 2019, les transferts comportent le fonds d’aide d’urgence et la compensation de l’exonération des droits de scolarité pour les étudiants boursiers.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLF 2020 -->
 
 - s’agissant du programme 143 :
 

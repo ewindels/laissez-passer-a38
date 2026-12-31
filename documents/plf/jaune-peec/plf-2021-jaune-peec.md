@@ -21,14 +21,12 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2021
 
 # RAPPORT SUR LA PROGRAMMATION DES EMPLOIS DE LA PARTICIPATION DES EMPLOYEURS À L'EFFORT DE CONSTRUCTION
 
 <!-- p. 2 -->
-<!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
 
 # Notice explicative
 
@@ -45,7 +43,6 @@ Il s’inscrit par ailleurs dans le cadre de l’article L. 313-3 du code de la 
 « Le Parlement est informé des prévisions et de la répartition des ressources de la participation des employeurs à l'effort de construction entre chacune des catégories d'emplois ainsi que de l'état d'exécution de la convention mentionnée au présent article par un document de programmation transmis au Parlement lors du dépôt des projets de loi de finances. Ce document est déposé sur le bureau des assemblées parlementaires et distribué au moins cinq jours francs avant l'examen, par l'Assemblée nationale, en première lecture, de l'article d'équilibre du projet de loi de finances de l'année. »
 
 <!-- p. 3 -->
-<!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
 
 # Table des matières
 
@@ -84,7 +81,6 @@ Il s’inscrit par ailleurs dans le cadre de l’article L. 313-3 du code de la 
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
 
 ## I. ORGANISATION D’ACTION LOGEMENT
 
@@ -127,7 +123,6 @@ Constituée depuis le 7 janvier 2002 par les partenaires sociaux en application 
 - réaliser des logements locatifs sociaux dans les communes souffrant d’une insuffisance de l’offre locative sociale (communes déficitaires en logements sociaux au titre de l’article 55 de la loi SRU en particulier).
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
 
 #### d. Contrôle du groupe Action Logement par l’Agence nationale de contrôle du logement social (ANCOLS)
 
@@ -162,7 +157,6 @@ Par ailleurs, pour unifier les opérations comptables de l’UESL et renforcer l
 Enfin, la gouvernance a été uniformisée : les CIL ont aligné la composition de leurs conseils d’administration et la désignation de leurs présidents sur les dispositions applicables au conseil de surveillance de l’UESL.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
 
 Réduction des coûts de fonctionnement du réseau
 
@@ -205,7 +199,6 @@ L’ordonnance n° 2016-1408 du 20 octobre 2016 relative à la réorganisation d
 - d’un « pôle services » dit « Action Logement Services » (ALS), qui assure la collecte de la PEEC et la distribution des aides et services aux entreprises et aux salariés. Des délégations régionales sont rattachées à ce pôle afin d’assurer la présence d’Action Logement dans les territoires. ALS interviendra de façon équitable et non discriminatoire aussi bien auprès des offices publics de l’habitat (OPH) que des entreprises sociales de l’habitat (ESH), contrôlées ou non par Action Logement. Action Logement Services est réputée agréée en tant que société de financement et est soumise au contrôle de l’autorité de contrôle prudentiel et de résolution (ACPR) ;
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
 
 - d’un « pôle immobilier » dit « Action Logement Immobilier » (ALI), qui détient l’ensemble des participations dans des sociétés immobilières (notamment ESH). Cette entité est chargée de veiller à la mise en œuvre par ses filiales immobilières de la politique immobilière définie par ALG, tout en respectant l’ancrage local et l’autonomie de gestion de celles-ci ;
 
@@ -254,7 +247,6 @@ L’article 102 de la loi ELAN, qui a ratifié les deux ordonnances Action Logem
 - des précisions sur la composition du comité des partenaires du logement social chargé de veiller au respect du principe de non-discrimination dans l’attribution des aides d’Action Logement.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
 
 ## II. RESSOURCES ET EMPLOIS D’ACTION LOGEMENT
 
@@ -281,7 +273,6 @@ Afin d’atteindre cet objectif, l’État et Action Logement s’engagent à re
 La réduction significative et durable des frais de fonctionnement du réseau étant un des objectifs importants de la réforme d’Action Logement, cette nouvelle convention quinquennale fixe en outre un objectif de réduction de 10 % des frais de fonctionnement en euros constants sur la durée de la convention.
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
 
 La convention du 16 janvier 2018 précise les enveloppes minimales et maximales pour chaque catégorie d’emploi :
 
@@ -341,7 +332,6 @@ Afin de renforcer l’effort en faveur de l’accès au logement, à l’emploi 
 - subventions aux travaux d’adaptation au vieillissement de logements privés et création d’une foncière dédiée à la rénovation des EHPAD publics et non lucratifs et au soutien de leurs gestionnaires (1,55 Md€) ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
 
 - création d’une foncière pour transformer des bâtiments de bureaux et locaux vacants en logements sociaux et intermédiaires, en zone tendue (1,2 Md€) ;
 
@@ -390,7 +380,6 @@ Une contribution exceptionnelle au Fonds national des aides à la pierre (FNAP),
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
 
 Le financement du Plan d’investissement volontaire (PIV) est réalisé sur la période 2019-2022 par Action Logement Services, à partir de trois instruments :
 
@@ -475,7 +464,6 @@ Ce financement a nécessité une actualisation du tableau emploi – ressources 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
 
 ### 3. Exécution 2018 et 2019 de la convention quinquennale 2018-2022
 
@@ -526,7 +514,6 @@ S’agissant des emplois, le total des emplois s’élève à 2,11 Md€ en 2019
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
 
 * Les valeurs du tableau sont en décaissement sauf la ligne « fracture territoriale » qui est en engagement pour 2019. D’après les données de l’ANCOLS, les décaissements comptabilisés sur la ligne « fracture territoriale » en 2019 ont été de 4,3 M€.
 
@@ -590,7 +577,6 @@ Afin de financer le plan d’investissement volontaire, le groupe Action Logemen
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
 
 À la fin de l’exercice 2019, seule la prime mobilité (axe 2 du PIV) versée à des ménages déménageant afin de se rapprocher de leur lieu de travail était entrée en production : fin décembre, 8 317 primes avaient été versées pour un montant de 8,3 M€.
 
@@ -646,7 +632,6 @@ Fin 2019, la trésorerie consolidée de l’ensemble des fonds s’élevait à 6
 - de la sous-consommation d’une partie de la convention quinquennale.
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
 
 ## III. CONTRIBUTION DE LA PEEC AU FINANCEMENT DES POLITIQUES NATIONALES
 
@@ -681,7 +666,6 @@ Ces évolutions se sont accompagnées d’une modification en profondeur des mod
 La loi du 21 février 2014 de programmation pour la ville et la rénovation urbaine autorise le financement par Action Logement du nouveau programme national de renouvellement urbain (emploi ajouté à la catégorie d’emploi prévue au d de l’article L. 313-3 du CCH modifié). La convention État-UESL du 2 décembre 2014 et la convention État-ANRU-UESL du 2 octobre 2015 fixent les modalités de financement du NPNRU : les financements d’Action Logement sont composés de prêts à hauteur de 40 %, permettant de respecter l’engagement d’un financement du programme à hauteur de 5 Md€ en équivalent-subvention. Cette convention de 2015 prévoit la contribution d’Action Logement à hauteur de 6 Md€ de concours financiers, dont 600 M€ de reliquat du PNRU, 3,2 Md€ de subventions et 2,2 Md€ de prêts bonifiés. Les prêts Action Logement qui financeront les opérations PLAI, PLUS et réhabilitations devront respecter, respectivement, un minimum d’équivalent-subvention de 53 %, 45 % et 28 %.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
 
 Conformément aux engagements présidentiels, l’enveloppe du nouveau programme de renouvellement urbain (NPNRU) a depuis été doublée pour atteindre 10 Md€, afin d’améliorer les conditions de vie des habitants des quartiers qui présentent les dysfonctionnements urbains les plus importants. Ce doublement de l’enveloppe de renouvellement urbain s’accompagne du retour de l’État au financement de l’Agence nationale pour la rénovation urbaine (ANRU), avec une contribution d’un milliard d’euros sur la durée du programme, aux côtés d’Action Logement et des bailleurs sociaux.
 
@@ -708,7 +692,6 @@ Selon le plan d’action arrêté avec l’association, durant la période 2013-
 L’ensemble de ces mesures ont permis de concilier l’objectif d’achèvement des logements dont la réalisation était confiée à l’AFL dans le cadre du PNRU, et de minimisation du programme de cessions de logements afin d’assurer l’équilibre économique de l’association, dans la perspective d’une cession aux caisses de retraite complémentaire des salariés (AGIRC-ARRCO).
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2021 – Rapport sur la participation des employeurs à l’effort de construction -->
 
 L’AFL établit annuellement une liste de  logements cessibles validée par le ministre en charge du logement. Les premières ventes à l’occupant ont eu lieu courant 2017 et 2018 pour un total de 100 logements (50 logements vendus en 2017 et 2018). Le volume prévisionnel du programme de vente a été augmenté pour tenir compte des modifications de la loi de finance pour 2018 (hausse du taux de TVA) qui a impacté l’équilibre financier des programmes de l’association. Ainsi en 2018 et 2019, le nombre de logements mis en vente a été augmenté : 2 000 logements (pour un objectif de vente de 500 logements sur les 5 années à venir) afin de dégager 15 M€ supplémentaires. En 2019, l’association a cédé 81 logements et prévoit la cession de 100 logements en 2020, objectif qui sera difficilement atteint eu égard à la crise sanitaire.
 

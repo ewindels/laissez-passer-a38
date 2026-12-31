@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -97,7 +96,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 Contrôle et sanction automatisés des infractions au code de la route PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -108,7 +106,6 @@ Objet : Ce compte d’affectation spéciale retrace principalement :
 - en dépenses : les coûts relatifs à la conception, à l’entretien, à la maintenance, à l’exploitation et au développement de systèmes automatiques de contrôle et sanction, y compris les frais d’impression, de personnalisation, de routage et d’expédition des lettres relatives à l’information des contrevenants sur les points dont ils disposent sur leur permis de conduire et des lettres relatives à la restitution de points y afférents, ainsi que les dépenses d’investissement au titre de la modernisation du fichier national du permis de conduire.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle et sanction automatisés des infractions au code de la route Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -141,7 +138,6 @@ Objet : Ce compte d’affectation spéciale retrace principalement :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 Contrôle et sanction automatisés des infractions au code de la route PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -157,7 +153,6 @@ Objet : Ce compte d’affectation spéciale retrace principalement :
 Le produit des amendes résultant des infractions au code la route, perçu par la voie des systèmes automatisés de contrôle-sanction, est affecté, à hauteur de 60 %, dans la limite de 140 millions €, au compte « Contrôle et sanction automatisés des infractions au code la route », pour le financement des dépenses des deux programmes inscrits au compte.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle et sanction automatisés des infractions au code de la route Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -181,7 +176,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 Contrôle et sanction automatisés des infractions au code de la route PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -196,7 +190,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Contrôle et sanction automatisés des infractions au code de la route Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -217,7 +210,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 751
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 Programme n° 751 Radars 15 -->
 
 ### PROGRAMME 751
 
@@ -234,7 +226,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Radars Programme n° 751 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -261,7 +252,6 @@ L'impact des contrôles automatiques sur les vitesses, entraînant une forte dim
 - INDICATEUR 1.1 : Évolution des vitesses moyennes - INDICATEUR 1.2 : Évolution des excès de vitesse de plus de 30 km/h et de plus le 40 km/h - INDICATEUR 1.3 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashs des radars - INDICATEUR 1.4 : Dépense moyenne relative à la gestion d’un radar
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 751 Radars 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -296,7 +286,6 @@ L'impact des contrôles automatiques sur les vitesses, entraînant une forte dim
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Radars Programme n° 751 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -325,7 +314,6 @@ L'impact des contrôles automatiques sur les vitesses, entraînant une forte dim
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 751 Radars 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -347,7 +335,6 @@ L'impact des contrôles automatiques sur les vitesses, entraînant une forte dim
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Radars Programme n° 751 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -370,7 +357,6 @@ L'impact des contrôles automatiques sur les vitesses, entraînant une forte dim
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 751 Radars 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -384,7 +370,6 @@ L'impact des contrôles automatiques sur les vitesses, entraînant une forte dim
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Radars Programme n° 751 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -407,7 +392,6 @@ Les nouveaux radars fixes déployés flashent indifféremment en approche ou en 
 ACTION n° 01 : Radars
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -439,7 +423,6 @@ Source des données : Observatoire national interministériel de sécurité rout
 Source des données : Observatoire national interministériel de sécurité routière (ONISR). Précisions méthodologiques : Pour mesurer les vitesses, 362 points d’observation (285 le jour, 77 la nuit) représentatifs du réseau routier français ont été retenus. Les enquêteurs - environ 50 - se rendent successivement sur tous les points à observer suivant une répartition prédéfinie des jours dans le mois et des tranches horaires, puis tous les quatre mois sur les mêmes points à la même heure et au même type de jour de la semaine. Les observations sont réparties de manière à s'étaler uniformément sur les quatre mois, à couvrir tous les types de jours et toutes les tranches horaires entre 9h30 et 16h30 le jour et entre 22h00 et 02h00 la nuit. La quasi totalité des mesures de jour, ainsi que la totalité des mesures de nuit sont donc réalisées pendant les heures creuses. Par ailleurs, étant donné que chaque point d’observation nécessite une séquence de mesures par sens et par voie, ce sont plus de 2 000 sessions d’observations qui sont pratiquées chaque année et 200 000 mesures de vitesse qui sont saisies et traitées. Sur les routes nationales et départementales et en agglomérations, les relevés de vitesse sont réalisés à l’aide de cinémomètres (radars MESTA 208) placés dans le coffre des véhicules banalisés des enquêteurs stationnant sur le bord de la chaussée. Sur les autoroutes, les mesures sont réalisées en positionnant le cinémomètre sous la rambarde d’un pont surplombant l’autoroute.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### INDICATEUR 1.3 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashs des radars
 
@@ -474,7 +457,6 @@ Globalement, en 2007, la vitesse moyenne a reculé de 0,5 km/h pour les usagers 
 Si par ailleurs on examine l’évolution de l’indicateur synthétique, tous réseaux confondus, on constate, au cours de ce dernier quadrimestre et par rapport au quadrimestre précédent, une diminution globale de 0,1 km/h.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 25 -->
 
 ### Évolution de la vitesse moyenne des VL en km/h (indicateur synthétique)
 
@@ -537,7 +519,6 @@ NOTA : Pour ne pas introduire de biais lié aux conditions météorologiques dif
 En milieu urbain, on remarque que la vitesse moyenne relevée sur artères au centre des agglomérations est en sensible augmentation au cours du troisième quadrimestre 2007 par rapport au second quadrimestre 2007, alors que celle pratiquée lors de la traversée de petites agglomérations par route nationale, ainsi que celle relevée sur les voies d’entrée/sortie des agglomérations moyennes sont en baisse.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Évolution des vitesses moyennes pratiquées de jour par les véhicules
 
@@ -595,7 +576,6 @@ Dépassements > 30 km/h
 Dépassements > 40 km/h
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 27 -->
 
 ### Indicateur 1.3 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashs des radars :
 
@@ -608,7 +588,6 @@ On observe que le nombre d’infractions par radar diminue, notamment en ce qui 
 Pour les étrangers, une évolution du cadre juridique (accords bilatéraux ou européens) est attendue en 2008 pour permettre de sanctionner les conducteurs en infraction.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -629,7 +608,6 @@ Pour les étrangers, une évolution du cadre juridique (accords bilatéraux ou e
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 29 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -694,7 +672,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -750,7 +727,6 @@ L'action « Radars » comprend à la fois des crédits de fonctionnement et d'in
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 31 -->
 
 ### Justification de la consommation des autorisations d'engagements et des crédits de paiement par postes de dépenses :
 
@@ -791,7 +767,6 @@ B-2/ Développement du CNT (1,90 M€ en AE et 0 M€ en CP) :
 En attente du marché CNT2, aucun développement n'a été opéré lors de l'année 2007. Les autorisations d'engagement correspondent aux premières études de développement lancées à la fin de l'automne 2007 dans le cadre du marché CNT2.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les développements prévus en LFI 2007 en particulier l'installation d'un centre de secours et l'expérimentation de la verbalisation assistée par ordinateur seront mis en œuvre à partir de l'année 2008.
 
@@ -838,7 +813,6 @@ Cette baisse, par rapport à la prévision du PAP 2007,  s'explique principaleme
 # PROGRAMME 752
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 Fichier national du permis de conduire Programme n° 752 35 -->
 
 ### PROGRAMME 752
 
@@ -855,7 +829,6 @@ Cette baisse, par rapport à la prévision du PAP 2007,  s'explique principaleme
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Fichier national du permis de conduire Programme n° 752 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -876,7 +849,6 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 - INDICATEUR 1.1 : Taux de réalisation du programme de modernisation du système informatique du FNPC
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 752 Fichier national du permis de conduire 37 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -911,7 +883,6 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Fichier national du permis de conduire Programme n° 752 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -938,7 +909,6 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 752 Fichier national du permis de conduire 39 -->
 
 <!-- tableau id=p039-t237 pages=39 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -958,7 +928,6 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 (*) y.c. FDC et ADP
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Fichier national du permis de conduire Programme n° 752 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -979,7 +948,6 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 752 Fichier national du permis de conduire 41 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -993,7 +961,6 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Fichier national du permis de conduire Programme n° 752 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1012,7 +979,6 @@ Pilotage et acteurs : Le responsable du programme s’appuie, pour l’exercice 
 ACTION n° 01 : Fichier national du permis de conduire
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 752 Fichier national du permis de conduire 43 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1035,7 +1001,6 @@ L’indicateur permet de mesurer l’avancement à la fois de la modernisation d
 L'année 2007 a été marquée par une forte activité sur le FNPC avec l’entrée en service de deux nouvelles versions faisant suite au comité interministériel de sécurité routière du 8 novembre 2006. En particulier, le téléservice Télépoints, qui permet à un conducteur de consulter le solde de ses points sur Internet, a été mis en service au 1er juillet 2007.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1056,7 +1021,6 @@ L'année 2007 a été marquée par une forte activité sur le FNPC avec l’entr
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 45 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -1121,7 +1085,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 

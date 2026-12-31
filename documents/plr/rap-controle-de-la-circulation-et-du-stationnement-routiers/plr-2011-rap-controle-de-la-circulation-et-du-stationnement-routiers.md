@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -109,7 +108,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 Contrôle de la circulation et du stationnement routiers PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -146,7 +144,6 @@ La section n° 1 ne bénéficie que des recettes issues des amendes forfaitaires
 La section n° 2 reçoit quant à elle les recettes issues des autres amendes forfaitaires et des amendes forfaitaires majorées (y compris radars) ainsi qu’une fraction de 160 M€ des amendes forfaitaires issues du contrôle automatisé qui est fléchée sur le programme 754.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### AF Radars AF hors radars + AFM
 
@@ -241,7 +238,6 @@ Périmètre du CAS
 Périmètre du CAS
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 Contrôle de la circulation et du stationnement routiers PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -286,7 +282,6 @@ Périmètre du CAS
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -306,7 +301,6 @@ Périmètre du CAS
 Le montant des recettes reversées à la première section du compte d’affectation spéciale a été augmenté de 26 M€ à la suite de deux lois de finances rectificatives, dans le but de financer la mesure de déploiement de radars pédagogiques sur le réseau routier prise à la suite du comité interministériel de sécurité routière du 11 mai 2011.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 Contrôle de la circulation et du stationnement routiers PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -342,7 +336,6 @@ Le montant des recettes reversées à la première section du compte d’affecta
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -366,7 +359,6 @@ Le montant des recettes reversées à la première section du compte d’affecta
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2011 Contrôle de la circulation et du stationnement routiers PRÉSENTATION DU COMPTE Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -395,7 +387,6 @@ Le montant des recettes reversées à la première section du compte d’affecta
 # PROGRAMME 751
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 Programme n° 751 Radars 15 -->
 
 ### PROGRAMME 751
 
@@ -412,7 +403,6 @@ Le montant des recettes reversées à la première section du compte d’affecta
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Radars Programme n° 751 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -443,7 +433,6 @@ Concernant la mise en œuvre de la mesure visant à déployer des radars pédago
 En 2011, ce sont 273 radars pédagogiques qui ont été installés par l’État.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 751 Radars 17 -->
 
 Concernant la modification institutionnelle dans la mise en œuvre de la politique de traitement automatisé des infractions, l’Agence nationale de traitement automatisé des infractions (ANTAI), établissement public administratif sous la tutelle du ministère de l’intérieur, a été créée par le décret n° 2011-348 du 29 mars 2011. Elle a pris partiellement la suite de la Direction du projet interministériel Contrôle automatisé (DPICA), créée en février 2003.
 
@@ -477,7 +466,6 @@ L’ANTAI a ainsi pu constater en 2011 plusieurs phénomènes dans le domaine de
 ### INDICATEUR 1.4 Disponibilité des radars
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Radars Programme n° 751 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -520,7 +508,6 @@ L’ANTAI a ainsi pu constater en 2011 plusieurs phénomènes dans le domaine de
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 751 Radars 19 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -555,7 +542,6 @@ L’ANTAI a ainsi pu constater en 2011 plusieurs phénomènes dans le domaine de
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Radars Programme n° 751 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p020-t236 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -578,7 +564,6 @@ L’ANTAI a ainsi pu constater en 2011 plusieurs phénomènes dans le domaine de
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 751 Radars 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -611,7 +596,6 @@ L’ANTAI a ainsi pu constater en 2011 plusieurs phénomènes dans le domaine de
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Radars Programme n° 751 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -635,7 +619,6 @@ Action n°02 (45,78 %)
 Action n°03 (1,19 %)
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 751 Radars 23 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -684,7 +667,6 @@ Centre d’appels du contrôle automatisé via un serveur vocal mutualisé. Le m
 - l’officier du ministère public (OMP) du CNT de Rennes. Il est saisi lors de la contestation d’une infraction. Il apprécie les conditions de recevabilité. Il peut rejeter la contestation si cette dernière n’est pas conforme à ces conditions ou bien transmettre le dossier à l’OMP du domicile du contrevenant. Il revient à l’OMP local de juger de la requête sur le fond.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Radars Programme n° 751 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 #### Au niveau départemental :
 
@@ -705,7 +687,6 @@ ACTION n° 02 : Centre National de Traitement
 ACTION n° 03 : Soutien au programme
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -759,7 +740,6 @@ Mode de calcul : Nombre de véhicules en infraction de plus de 30 km/h (ou 40 km
 Source des données : ONISR.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### INDICATEUR 1.3 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashes des radars
 
@@ -812,7 +792,6 @@ Cet indicateur n’a pu être renseigné pour l’exercice 2011 (cf. explication
 Depuis sa mise en place, cet indicateur progresse régulièrement ; néanmoins une légère baisse est constatée en 2011.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 27 -->
 
 Cette baisse provient, très majoritairement, d’une difficulté rencontrée avec le nouveau fichier des immatriculations (SIV). En effet, un certain nombre de dossiers d’infractions n’ont pas pu faire l’objet d’envoi d’avis de contravention à la suite d’imprécisions dans le SIV. Ces difficultés sont en cours de résolution afin de limiter à l’avenir ce type de rejet.
 
@@ -839,7 +818,6 @@ La disponibilité par type de radars en 2011 est la suivante :
 - dispositifs feux rouges : 96 %.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -891,7 +869,6 @@ Cet amendement avait été imputé dans un premier temps intégralement sur l’
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 29 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -958,7 +935,6 @@ crédits ouverts
 * Consommation corrigée des désengagements d'AE d'années antérieures qui s'élèvent à 10,29 M€.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 L’intégration du programme « Radars » dans le progiciel CHORUS mais également la création de l’Agence nationale de traitement automatisé des infractions (ANTAI), ont eu une incidence assez sensible sur l’exécution comptable du programme.
 
@@ -1009,7 +985,6 @@ La consommation des crédits relatifs au maintien en condition opérationnelle e
 On observe une consommation légèrement supérieure aux prévisions sur les dépenses de pilotage en raison de la nécessité de procéder à la mise en œuvre d’un marché d’assistance à maîtrise d’ouvrage non prévu lors de l’élaboration du PLF. Cette dépense a été rendue possible par les économies générées sur la maintenance.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 31 -->
 
 Enfin, le poste de dépense relatif au déploiement des nouveaux dispositifs est en forte hausse. En effet, l’ensemble des AE ouvertes lors des reports et lors de la LFR d’été, soit 17,87 M€, a été affecté à ce poste. En outre, les économies dégagées sur le poste de maintien en condition opérationnelle, mais également sur la communication, ont été affectées à ce poste, soit 6,77 M€.
 
@@ -1038,7 +1013,6 @@ La consommation des crédits est en cohérence avec la prévision en loi de fina
 La consommation des crédits est globalement en cohérence avec la prévision en loi de finances pour la partie études et fonctionnement courant. Une économie de près de 2 M€ a été opérée sur les crédits de communication permettant un renforcement des crédits dédiés au déploiement des nouveaux dispositifs de contrôle.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1159,7 +1133,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^63]: 63 793 930
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 33 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1170,7 +1143,6 @@ Les engagements non couverts par des paiements fin 2011 sont estimés à 63,8 M�
 Les crédits de paiement indiqués en case P5 sont couverts intégralement par les reports de CP du programme, en application de l’article 21 de la LOLF.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1226,7 +1198,6 @@ Les dépenses relatives au maintien en condition opérationnelle des radars disc
 - 0,62 M€ en CP : réinstallation d’une centaine de radars mobiles dans des nouveaux véhicules (suite à la réforme des véhicules).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 35 -->
 
 ### Véhicules : 1,46 M€ en AE et 0,75 M€ en CP
 
@@ -1293,7 +1264,6 @@ Ces crédits ont permis de commander près de 88 dispositifs et d’en payer pr�
 Ces crédits ont permis de commander près de 85 dispositifs et d’en payer près de 309 (ces radars sont déployés essentiellement dans les zones urbaines).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### Dispositifs de contrôle du respect des passages à niveau : 0,08 M€ en AE
 
@@ -1356,7 +1326,6 @@ Ces crédits ont permis de commander des prestations de pilotage concernant prè
 Ces crédits ont permis un pilotage de l’ensemble des opérations de maintenance relatives aux véhicules dédiés au contrôle automatisé.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 37 -->
 
 ### Dispositifs de contrôle du respect des feux rouges : 4,96 M€ en AE et 4,96 M€ en CP
 
@@ -1411,7 +1380,6 @@ Comme indiqué dans la partie « Éléments transversaux du programme », les do
 Le montant des dépenses d’investissement sur l’action 01, après correction des erreurs d’imputation, est de 20,66 M€ en AE et de 52,25 M€ en CP. Ce poste de dépense se ventile de la manière suivante :
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### 1. Maintien en condition opérationnelle des dispositifs de contrôle : 0,54 M€ en AE et 0,58 M€ en CP
 
@@ -1478,7 +1446,6 @@ La gestion des engagements entraîne une baisse de 15,23 M€ des consommations 
 Présentation des coûts synthétiques des dépenses liées aux dispositifs de contrôle : Cette présentation distingue les coûts relatifs au maintien en condition opérationnelle des dispositifs de contrôle, ceux concernant le déploiement des nouveaux appareils et ceux rattachés au pilotage, sans faire de distinction sur la nature comptable des dépenses.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 39 -->
 
 Le coût global de l’ensemble de ces opérations pour 2011 est le suivant : 94,43 M€ en AE et 131,37 M€ en CP.
 
@@ -1545,7 +1512,6 @@ Les dépenses de maintien en condition opérationnelle recouvrent les dépenses 
 [^1]: 1 Le nombre de dispositifs de contrôle pris en compte dans l’engagement des dépenses est inférieur au nombre pondéré de dispositif installés en 2011, pour deux raisons. Les restes à payer en fin d’année 2011 ont été réduits d’un mois par rapport aux années précédentes du fait d’une évolution du rythme de dépense : les engagements en année n ne couvrent plus que les dépenses de janvier de l’année n+1 et n’intègrent plus les dépenses de février de l’année n+1.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 De plus, le fait générateur de la prise en charge de la maintenance d’un dispositif n’est pas la pose physique, mais la mise en service.
 
@@ -1621,7 +1587,6 @@ Si le coût de l'équipement est globalement stable (sauf en cas de blindage de 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 41 -->
 
 <!-- tableau id=p041-t132 pages=41 -->
 - **Titre** : Tableau 2-B
@@ -1691,7 +1656,6 @@ Il s’agit en particulier des dépenses relatives à la mise à jour quotidienn
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p042-t173 pages=42 -->
 - **Titre** : ACTION n° 02 : Centre National de Traitement
@@ -1738,7 +1702,6 @@ Pour 2011, le montant de la subvention diffère en AE et CP en raison du transfe
 Une subvention annuelle de 63,52 M€ en AE=CP a également été versée à l’établissement.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 43 -->
 
 Ces subventions ont permis le financement, par l’établissement, de trois postes de dépenses importants :
 
@@ -1785,7 +1748,6 @@ Comme indiqué dans la partie « Éléments transversaux du programme », les do
 Le montant des dépenses de fonctionnement sur l’action 03, après correction des erreurs d’imputation, est de 2,04 M€ en AE et de 1,76 M€ en CP. Ce poste de dépense se ventile de la manière suivante :
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### 1. Études et expérimentations : 0,62 M€ en AE et 0,32 M€ en CP
 
@@ -1837,7 +1799,6 @@ En 2011, les dépenses réalisées ont permis de couvrir les études suivantes :
 -accès à la base cartographique de l’Institut national de l’information géographique et forestière (IGN) nécessaire pour les études d’implantation : 0,14 M€ en CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 45 -->
 
 ### 2. Fonctionnement courant de l’ANTAI : 0,01 M€ en AE=CP
 
@@ -1864,7 +1825,6 @@ En 2011, les dépenses réalisées ont permis de couvrir une étude confiée au 
 # PROGRAMME 752
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2011 Fichier national du permis de conduire Programme n° 752 47 -->
 
 ### PROGRAMME 752
 
@@ -1881,7 +1841,6 @@ En 2011, les dépenses réalisées ont permis de couvrir une étude confiée au 
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Fichier national du permis de conduire Programme n° 752 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1898,7 +1857,6 @@ En 2011, les dépenses réalisées ont permis de couvrir une étude confiée au 
 ### INDICATEUR 1.1 Évolution du nombre de lettres de restitution de points
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 752 Fichier national du permis de conduire 49 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1933,7 +1891,6 @@ En 2011, les dépenses réalisées ont permis de couvrir une étude confiée au 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Fichier national du permis de conduire Programme n° 752 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1960,7 +1917,6 @@ En 2011, les dépenses réalisées ont permis de couvrir une étude confiée au 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 752 Fichier national du permis de conduire 51 -->
 
 <!-- tableau id=p051-t236 pages=51 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1980,7 +1936,6 @@ En 2011, les dépenses réalisées ont permis de couvrir une étude confiée au 
 (*) y.c. FDC et ADP
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Fichier national du permis de conduire Programme n° 752 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2001,7 +1956,6 @@ En 2011, les dépenses réalisées ont permis de couvrir une étude confiée au 
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 752 Fichier national du permis de conduire 53 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2015,7 +1969,6 @@ En 2011, les dépenses réalisées ont permis de couvrir une étude confiée au 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Fichier national du permis de conduire Programme n° 752 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2032,7 +1985,6 @@ Le responsable du programme s’appuie, pour l’exercice de sa fonction, sur le
 ACTION n° 01 : Fichier national du permis de conduire
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 752 Fichier national du permis de conduire 55 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2057,7 +2009,6 @@ L’indicateur reprend l’évolution du nombre de lettres référencées 46 (re
 L’amélioration du comportement des conducteurs contrevenants en matière de sécurité routière se traduit notamment par une restitution de points aux titulaires de permis de conduire qui n’ont pas commis d’infractions pendant un délai de trois ans. Ces restitutions sont matérialisées par une lettre adressée à ces conducteurs par le service du FNPC. Le nombre de lettres de restitution de points reste très proche de celui constaté les années précédentes. Il est en légère augmentation par rapport à 2009 et en léger recul par rapport à 2010. Pour l’année 2012, la prévision d’une évolution à la hausse du nombre de ces courriers envoyés reste pertinente au regard de l’accentuation des contrôles routiers et des signes encourageants enregistrés ces derniers mois en matière de sécurité routière.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2078,7 +2029,6 @@ L’amélioration du comportement des conducteurs contrevenants en matière de s
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 57 -->
 
 <!-- tableau id=p057-t170 pages=57 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2114,14 +2064,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le solde des engagements non couverts par des paiements au 31/12/2011 (8,6 M€), correspond à des AE engagées au titre du projet FAETON.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 59 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2168,7 +2116,6 @@ Les dépenses réalisées en investissement portent sur le marché d’assistanc
 # PROGRAMME 753
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2011 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 61 -->
 
 ### PROGRAMME 753
 
@@ -2183,7 +2130,6 @@ CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT
 <!-- /sommaire -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2216,7 +2162,6 @@ En terme d’équipements déployés, on comptait fin 2011 : 6 582 PDA, 4 300 te
 ### INDICATEUR 1.1 Part des procès-verbaux électroniques dans les contraventions de police de la circulation
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2011 Contrôle et modernisation de la politique de la circulation et du stationnement routiers CRÉDITS DU PROGRAMME Programme n° 753 63 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2249,7 +2194,6 @@ En terme d’équipements déployés, on comptait fin 2011 : 6 582 PDA, 4 300 te
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p064-t236 pages=64 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2267,7 +2211,6 @@ En terme d’équipements déployés, on comptait fin 2011 : 6 582 PDA, 4 300 te
 (*) y.c. FDC et ADP
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2011 Contrôle et modernisation de la politique de la circulation et du stationnement routiers CRÉDITS DU PROGRAMME Programme n° 753 65 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2282,7 +2225,6 @@ En terme d’équipements déployés, on comptait fin 2011 : 6 582 PDA, 4 300 te
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2296,7 +2238,6 @@ En terme d’équipements déployés, on comptait fin 2011 : 6 582 PDA, 4 300 te
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2011 Contrôle et modernisation de la politique de la circulation et du stationnement routiers RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 753 67 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2327,7 +2268,6 @@ L’ANTAI a notamment pour mission d’assurer :
 ACTION n° 01 : Déploiement du procès-verbal électronique
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2362,7 +2302,6 @@ Le taux de procès-verbaux traités par les services de l’État par le biais d
 Toutefois, 6 582 PDA ont été déployés fin 2011 au sein des services de police et de gendarmerie afin de rattraper ce retard.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2011 Contrôle et modernisation de la politique de la circulation et du stationnement routiers JUSTIFICATION AU PREMIER EURO Programme n° 753 69 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2383,7 +2322,6 @@ Toutefois, 6 582 PDA ont été déployés fin 2011 au sein des services de polic
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2502,7 +2440,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^21]: 21 220 455 21 220 455 0
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2011 Contrôle et modernisation de la politique de la circulation et du stationnement routiers JUSTIFICATION AU PREMIER EURO Programme n° 753 71 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2536,7 +2473,6 @@ Les dépenses de l’ANTAI en 2011 ont supporté au titre du PVé des dépenses 
 # PROGRAMME 754
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2011 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 73 -->
 
 ### PROGRAMME 754
 
@@ -2550,7 +2486,6 @@ CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLI
 <!-- /sommaire -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2573,7 +2508,6 @@ La liste des opérations susceptibles d’être financées par le produit des am
 La mise en place d’une politique efficiente en matière de sécurité routière est ainsi obtenue grâce aux projets innovants liés aux infrastructures routières et aux modes de transport financés par un grand nombre de collectivités territoriales.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2011 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de CRÉDITS DU PROGRAMME la circulation routières Programme n° 754 75 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2608,7 +2542,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p076-t236 pages=76 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2626,7 +2559,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 (*) y.c. FDC et ADP
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2011 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de CRÉDITS DU PROGRAMME la circulation routières Programme n° 754 77 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2647,7 +2579,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2661,7 +2592,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2011 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de RAPPEL DE LA PRÉSENTATION DU PROGRAMME la circulation routières Programme n° 754 79 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2670,7 +2600,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 ACTION n° 01 : Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2707,7 +2636,6 @@ La LFR n° 2011-1978 du 28 décembre 2011 a prévu une ouverture de crédits sup
 Des modifications sont également apparues depuis la publication de la LFR au journal officiel. En janvier 2012, le montant des recettes réellement encaissées a été revu à la baisse. Au lieu de 684 241 691 € (LFI + LFR), la Direction du budget a réévalué, à la baisse, le produit des amendes à 647 791 941 € (- 36 449 750 €). Cet ajustement sera pris en compte dans la prochaine loi de règlement.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2011 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de JUSTIFICATION AU PREMIER EURO la circulation routières Programme n° 754 81 -->
 
 Les crédits non utilisés en 2011, d’un montant définitif de 587 791 941 € en AE et de 588 158 945 € en CP, feront l’objet d’une demande de report sur 2012. Ce montant sera versé aux communes et groupements de communes pour la répartition du produit des amendes de police de février 2012. En effet, la particularité du programme 754 réside dans le fait que le produit des amendes est versé selon des échéances qui ne correspondent pas au calendrier budgétaire.
 
@@ -2722,7 +2650,6 @@ D’autre part, plusieurs répartitions sont effectuées au cours d’un même e
 - en novembre 2011 pour la part des amendes radars attribuée aux départements au titre de l’année 2011 (60 M€ fixés par l’article 62 de la LFI pour 2011).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2841,7 +2768,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^367]: 367 004
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2011 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de JUSTIFICATION AU PREMIER EURO la circulation routières Programme n° 754 83 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2887,7 +2813,6 @@ Par ailleurs, en application de l’article L. 2334-25 du CGCT, un décret en Co
 - création de parcs de stationnement ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - installation et développement de signaux lumineux et de la signalisation horizontale ;
 
@@ -2902,7 +2827,6 @@ Par ailleurs, en application de l’article L. 2334-25 du CGCT, un décret en Co
 # PROGRAMME 755
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2011 Désendettement de l’État Programme n° 755 87 -->
 
 ### PROGRAMME 755
 
@@ -2918,7 +2842,6 @@ Par ailleurs, en application de l’article L. 2334-25 du CGCT, un décret en Co
 <!-- /sommaire -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Désendettement de l’État Programme n° 755 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2943,7 +2866,6 @@ Pour mémoire, cette clef a été calculée sur la base de la répartition moyen
 L’année 2011 a été la première année de fonctionnement de la deuxième section du compte d’affectation spéciale et donc du programme 755. Les recettes réellement encaissées en 2011 revenant au programme 755 se sont élevées à 432,5 M€, soit à un niveau légèrement inférieur aux crédits inscrits en LFI pour 2011 (440,8 M€). Cet écart pourrait s’expliquer par le retard pris en 2011 dans la mise en œuvre de la généralisation du procès-verbal électronique qui doit générer un effet positif sur le niveau des recettes.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 755 Désendettement de l’État 89 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2978,7 +2900,6 @@ L’année 2011 a été la première année de fonctionnement de la deuxième se
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Désendettement de l’État Programme n° 755 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p090-t236 pages=90 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2996,7 +2917,6 @@ L’année 2011 a été la première année de fonctionnement de la deuxième se
 (*) y.c. FDC et ADP
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 755 Désendettement de l’État 91 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3017,7 +2937,6 @@ L’année 2011 a été la première année de fonctionnement de la deuxième se
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Désendettement de l’État Programme n° 755 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3031,7 +2950,6 @@ L’année 2011 a été la première année de fonctionnement de la deuxième se
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 755 Désendettement de l’État 93 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3040,7 +2958,6 @@ L’année 2011 a été la première année de fonctionnement de la deuxième se
 ACTION n° 01 : Désendettement de l’État
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Désendettement de l’État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3073,7 +2990,6 @@ Néanmoins, les recettes réelles enregistrées en fin d’exercice 2011 ont ét
 Par conséquent, le total des crédits ouverts en LFI et en LFR, soit 464 893 574 € en AE et en CP, fera l’objet d’un ajustement à la baisse dans la prochaine loi de règlement afin de le mettre en cohérence avec les recettes réelles. Ainsi, le produit des amendes revenant au programme 755 sera ramené à 432 570 212 € en AE = CP.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 755 Désendettement de l’État 95 -->
 
 <!-- tableau id=p095-t170 pages=95 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3109,7 +3025,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Désendettement de l’État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 

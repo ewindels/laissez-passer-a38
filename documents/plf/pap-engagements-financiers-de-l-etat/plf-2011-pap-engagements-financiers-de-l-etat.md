@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -91,7 +90,6 @@ Sauf indication contraire, les montants de crédits figurant dans les tableaux d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2011 Engagements financiers de l’État Mission 7 -->
 
 #### MISSION
 
@@ -102,7 +100,6 @@ Présentation de la programmation pluriannuelle 8
 Récapitulation des crédits 10
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Engagements financiers de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2011 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -125,7 +122,6 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Engagements financiers de l’État 9 -->
 
 #### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -157,7 +153,6 @@ En contrepartie d’avantages (allègement fiscal, rémunération adaptée, …)
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Engagements financiers de l’État Mission RÉCAPITULATION DES CRÉDITS PLF 2011 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -184,7 +179,6 @@ En contrepartie d’avantages (allègement fiscal, rémunération adaptée, …)
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2011 RÉCAPITULATION DES CRÉDITS Mission Engagements financiers de l’État 11 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -212,7 +206,6 @@ En contrepartie d’avantages (allègement fiscal, rémunération adaptée, …)
 # PROGRAMME 117
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2011 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 13 -->
 
 #### PROGRAMME 117
 
@@ -230,7 +223,6 @@ En contrepartie d’avantages (allègement fiscal, rémunération adaptée, …)
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -243,7 +235,6 @@ En contrepartie d’avantages (allègement fiscal, rémunération adaptée, …)
 La stratégie du programme consiste à gérer la dette de l’État et sa trésorerie au mieux des intérêts des contribuables et dans les meilleures conditions de sécurité. Le programme « Charge de la dette et trésorerie de l’État » vise à faire en sorte que l’État puisse honorer sa signature en toutes circonstances, à tout moment – c’est-à-dire aussi bien quotidiennement qu’à moyen et long terme – et au meilleur coût. Plusieurs types d’objectifs portant sur la gestion de la dette de l’État, sur celle de sa trésorerie ainsi que sur la maîtrise des risques financiers et techniques associés à ces activités ont été fixés dans le cadre de ce programme. La gestion de la dette négociable répond à l’impératif de couvrir le besoin de financement de l’État tout en minimisant sur la durée la charge de la dette pour le contribuable. La mise en œuvre de cet objectif se décline en deux volets : d’une part la gestion de la dette obligataire et à court terme, qui porte essentiellement sur la politique d’émission primaire, d’autre part la gestion du portefeuille de produits dérivés. Les indicateurs relatifs à la gestion de la dette obligataire et à court terme visent à rendre compte de la bonne exécution du programme d’émission annuel de l’État, de la pertinence des choix de mise en œuvre et de la marge de sécurité qui a été observée. Ces indicateurs portent donc aussi bien sur la couverture du besoin de financement de l’État (indicateur de couverture des adjudications) que sur l’exécution du programme d’émission de l’Agence France Trésor (AFT) et son résultat en termes financiers (indicateurs de pertinence de l’exécution). La constitution d’un portefeuille de produits dérivés correspond à un objectif de réduction de la durée de vie moyenne de la dette. Dans des conditions normales, à la lumière des tendances de long terme sur les marchés de taux, cette réduction doit permettre de minimiser sur la durée, toutes choses égales par ailleurs, la charge d’intérêt de la dette. Elle est mise en œuvre au moyen de contrats d’échange de taux d’intérêts (swaps) conclus avec les spécialistes en valeurs du Trésor. La performance de la gestion active de la dette est donc actuellement mesurée par un indicateur de durée de vie moyenne de la dette après swaps et fait l’objet de travaux exposés dans ce projet. La gestion de la trésorerie de l’État a pour objectif de permettre à l’État d’honorer ses engagements financiers, c’est-à-dire de faire en sorte que sa situation de trésorerie rende toujours possible l’exécution des dépenses et des recettes qui viennent s’imputer sur son compte unique tenu à la Banque de France. En pratique et compte tenu de l’interdiction faite à l’État de recourir aux avances de la Banque de France, l’AFT veille à ce que le compte du Trésor présente un solde créditeur à la fin de chaque journée. Dans le même temps, elle calibre au plus juste les émissions de dette et place les excédents ponctuels de trésorerie dans l’intérêt du contribuable. La bonne gestion de la trésorerie de l’État est donc étroitement tributaire du degré de prévisibilité des mouvements financiers qui affectent en crédit comme en débit le compte du Trésor. Par conséquent, les indicateurs adoptés pour cette action portent sur le niveau du compte de l’État à la Banque de France, sur la rémunération obtenue pour les placements de trésorerie réalisés chaque jour par l’AFT ainsi que sur la qualité des annonces relatives aux opérations financières impactant le compte du Trésor. Enfin, l’ensemble de ces actions ne peut être conduit sans un effort permanent de contrôle des risques techniques et financiers, aussi bien dans l’exécution du programme d’émission annuel de l’État que dans la gestion de la trésorerie. Le suivi et la maîtrise des risques constituent donc une fonction transversale commune aux deux actions. Par commodité de présentation, cette fonction transversale est présentée avec l’action « Trésorerie de l’État », qui est celle qui génère le plus grand nombre de transactions que l’AFT doit effectuer sous l’impératif de sécurité. La maîtrise des risques oblige à mettre en place et maintenir des procédures de contrôle interne ainsi que des systèmes comptables et d’information adéquats. Elle suppose aussi de se soumettre à un audit externe annuel, conformément à l’article 113 de la loi de finances rectificative pour 2004. Par conséquent, les indicateurs adoptés pour cette fonction sont le nombre de dérogations aux procédures constatées (ou « incidents »), classées en fonction du
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2011 Charge de la dette et trésorerie de l’État (crédits évaluatifs) PROJET ANNUEL DE PERFORMANCES Programme n° 117 15 -->
 
 #### degré de risque qu’elles font peser sur le solde du compte du Trésor à la Banque de France, ainsi que l’appréciation chiffrée portée par l’audit externe sur l’architecture technique, comptable et organisationnelle de l’AFT. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -286,7 +277,6 @@ INDICATEUR 5.2 Rémunération des opérations de pensions livrées réalisées a
 #### INDICATEUR 7.2 Nombre d’incidents d’exécution des opérations de dette et de trésorerie
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -315,7 +305,6 @@ INDICATEUR 5.2 Rémunération des opérations de pensions livrées réalisées a
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 17 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -342,7 +331,6 @@ INDICATEUR 5.2 Rémunération des opérations de pensions livrées réalisées a
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -356,7 +344,6 @@ INDICATEUR 5.2 Rémunération des opérations de pensions livrées réalisées a
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 19 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -380,7 +367,6 @@ Action n°02 (0,01%)
 Action n°03 (1,46%)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -394,7 +380,6 @@ L’objet du programme est de permettre à l’État d’honorer ses engagements
 - dettes reprises par l’État. 3 M€ pour la gestion de la dette financière non négociable soit le coût du remboursement des bons sur formules. 661 M€ pour la trésorerie de l’État. Ce montant correspond à la différence entre les dépenses et les recettes correspondantes. Les dépenses sont principalement constituées par les rémunérations versées à divers déposants au Trésor (notamment aux banques centrales de la zone franc sur l’encours de leurs comptes d’opérations) ainsi qu’aux fonds destinés au financement des investissements d’avenir et obligatoirement déposés au Trésor en vertu de l’article 8 de la loi n° 2010-237 du 9 mars 2010 de finances rectificative pour 2010. Les recettes résultent essentiellement des placements des excédents temporaires de trésorerie. L’ensemble de ces éléments constitue la charge nette de la dette, telle que retranscrite au budget général, soit 45 382 M€ en 2011. Pour obtenir la charge nette totale de la dette, il convient de prendre en compte également le solde des opérations de swaps de taux d’intérêt qui, attendu en excédent, atténue cette charge de 333 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 21 -->
 
 La présentation du programme reflète la structure du compte de commerce qui lui est associé en application de la loi organique relative aux lois de finances (LOLF). Les opérations liées à la gestion de la dette et à la trésorerie de l’État sont ainsi retracées dans la première section du compte de commerce ; les opérations liées à la gestion de la durée de vie moyenne de la dette par des swaps apparaissent dans la seconde section. Par souci de cohérence et afin de rendre compte de l’effort global de gestion de la dette, l’ensemble de ces éléments est décrit dans le présent document même si certaines actions (contrats d’échange de taux, intervention de la Caisse de la dette publique) ne relèvent pas des crédits ouverts dans le programme « Charge de la dette et trésorerie de l’État ». Cette présentation volontairement exhaustive s’inscrit dans la ligne des travaux menés par l’AFT avec les commissions des finances des deux assemblées depuis 2001 pour rendre compte le plus précisément possible de la gestion de la dette et de la trésorerie de l’État. En revanche, les dépenses de fonctionnement de l’AFT ne sont pas retranscrites : conformément à l’article 22 de la loi organique relative aux lois de finances (LOLF), précisé par l’article 113 de la loi de finances rectificative pour 2004, seuls les honoraires et commissions réglés lors de l’émission des titres, les frais de promotion des titres d’État et les frais de tenue de compte, de règlement et de livraison sont rattachés aux opérations budgétaires relatives à la dette et à la trésorerie de l’État. Les autres opérations de gestion courante sont rattachées quant à elles aux programmes « Stratégie économique et fiscale » de la mission « Économie » et « Conduite et pilotage des politiques économique et financière » de la mission « Gestion des finances publiques et des ressources humaines ». RÉCAPITULATION DES ACTIONS
 
@@ -405,7 +390,6 @@ ACTION n° 02 : Dette non négociable
 ACTION n° 03 : Trésorerie de l’Etat
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -420,14 +404,12 @@ L’objectif est de minimiser sur la durée la charge de la dette pour le contri
 La politique d’émission primaire de la dette de l’État par l’AFT a pour objectif d’assurer à l’État l’accès au marché obligataire en toutes circonstances. Elle vise d’abord la régularité et la stabilité dans le temps, tout en tenant compte des demandes des investisseurs (assureurs, fonds de pension, banques centrales, gérants d’organismes de placements collectifs en valeurs mobilières (OPCVM…) pour que le marché des valeurs du Trésor soit le plus large possible et, ainsi, permettre à la France d’émettre au coût le plus faible pour le contribuable. L’exécution du programme d’emprunt publié chaque fin d’année pour couvrir les besoins de financement de moyen et long terme de l’année suivante vise à assurer une liquidité maximale des titres émis. Le schéma habituel d’émissions annuelles repose sur l’émission de deux nouveaux BTAN à 5 ans, de deux ou trois BTAN à 2 ans (réouverture d’anciens 5 ans ou création si nécessaire), de deux nouvelles OAT à 10 ans voire d’OAT de maturités plus longues (15, 30 ou 50 ans) suivant la demande. Ont ainsi été créées, en 2009, l’OAT à taux fixe de maturité 25 avril 2041 et, au premier semestre 2010, l’OAT à taux fixe de maturité 25 avril 2060. Ces émissions à moyen et long terme se font principalement par adjudications, selon des dates et horaires prédéfinis au moment de la publication du programme annuel d’émission : les OAT à taux fixe sont émises tous les premiers jeudis du mois, les BTAN et les OAT indexées tous les troisièmes jeudis du mois (à l’exception des mois d’août et décembre). De plus, comme annoncé en décembre 2009, deux dates d’adjudication supplémentaires avaient été prévues en 2010, les premiers jeudi d’août et de décembre, celles-ci pouvant porter indifféremment sur des BTAN ou des OAT, à taux fixe ou indexés sur l’inflation. Compte tenu de l’avancement du programme de financement, l’AFT a annulé à la mi-juin 2010 l’adjudication prévue en août. Pour répondre au mieux à la demande des acteurs de marché, ce qui permet de bénéficier des meilleurs prix, l’AFT est en liaison constante avec les spécialistes en valeur du Trésor (SVT), qui sont au nombre de 19 en 2010. Elle organise systématiquement des réunions de préparation des adjudications, qui se tiennent dans ses locaux pour les adjudications d’OAT et de BTAN ou par conférence téléphonique pour les adjudications hebdomadaires de BTF. L’AFT continue et continuera de poursuivre la politique de flexibilité expérimentée en septembre 2007 et systématisée en 2008. Cette politique conduit l’AFT a ré-ouvrir régulièrement d’anciennes souches en plus de l’abondement des lignes de référence. Répartir l’offre de titres sur une gamme plus large permet d’en faciliter l’absorption par le marché tout en limitant, au bénéfice du contribuable, l’impact de l’adjudication d’un titre donné sur sa valeur de marché. Ces émissions d’anciens titres (dits « off-the-run ») ont lieu dans le cadre du calendrier annoncé d’adjudications. En 2009, le montant total de ces émissions s’est élevé à 48,5 Md€, répartis en 21,1 Md€ de titres de maturités comprises entre 2 et 5 ans, 19,1 Md€ de titres de maturités comprises entre 6 et 10 ans et 8,3 Md€ de titres de maturité supérieure à 10 ans. Les fourchettes indicatives des montants à lever lors des adjudications restent également larges (entre 1 Md€ et 1,5 Md€ en fonction des adjudications), une telle flexibilité permettant de mieux ajuster l’offre à la demande des investisseurs. S’agissant des titres de très long terme, ils bénéficient d’un regain de demande depuis 2009, émanant principalement de fonds de pensions, d’assureurs et de gestionnaires de fonds, structurellement à la recherche d’actifs de maturité longue qui soit en adéquation avec celle de leur passif, et désireux pour cela de ne pas dépendre uniquement de produits dérivés tels que les swaps, devenus plus chers et plus volatils dans le contexte de crise financière au regard des conditions qui prévalaient antérieurement. Cette demande a permis à l’AFT d’émettre en 2009 30,1 Md€ sur des maturités de 15 ans et plus, soit 18 % des émissions à taux fixe, et, notamment, de créer une nouvelle souche de maturité 30 ans, l’OAT 25 avril 2041, lancée par syndication en juin 2009. Elle a également permis de lancer, en mars 2010, une nouvelle souche de maturité 50 ans, l’OAT 25 avril 2060 dont l’encours atteint à ce jour 5 Md€ et de maintenir sur le premier semestre de 2010 une proportion analogue d’émissions à taux fixe de très long terme. Pour la dette à moins d’un an, une nouvelle ligne de BTF à 3 mois est ouverte une semaine sur deux et abondée la semaine suivante ; elle est accompagnée d’une ou plusieurs autres lignes, généralement de maturité 6 mois ou 12 mois, mais pas exclusivement. Après une forte progression en 2009 (+ 75,8 Md€, soit 214,1 Md€ en fin d’année), l’encours de BTF devrait diminuer de près de 15 Md€ en 2010. Ces titres sont émis à des taux historiquement très bas dans un contexte d’abondance de liquidités de court terme, conséquence des mesures exceptionnelles d’injections de liquidités de la part des banques centrales : le taux des maturités à 3 mois s’est ainsi élevé, en moyenne, à 0,62 % en 2009 et à 0,26 % au premier semestre 2010 (pour les maturités à 1 an les valeurs sont, respectivement, de 0,85 % et 0,57 %). Dans une optique de réduction à long terme des coûts de financement dans les meilleures conditions de sécurité, l’État a conduit depuis plusieurs années une politique de diversification de son portefeuille de dette. En tant qu’emprunteur de long terme, il a en effet intérêt à pondérer ses risques. Les obligations indexées, qui présentent des caractéristiques différentes de celles des obligations à taux fixe, constituent un vecteur efficace de cette diversification. Ainsi, n'émettre que des obligations indexées exposerait l'État au risque d’une inflation élevée sur longue période, mais n'émettre que des obligations à taux fixe l’exposerait à l’inverse au risque d’une inflation durablement plus basse que celle anticipée au moment de l'émission des titres (le taux intégrant cette anticipation). Par ailleurs, la diversification de la localisation géographique et de la nature des investisseurs est importante pour garantir une demande soutenue et pérenne des titres d'État. Ces titres répondent aux problématiques de gestion actif-passif des fonds de pension et des compagnies d’assurance tout en s’imposant comme une classe d’actifs à part entière. Enfin, la théorie économique suggère qu'en émettant des obligations indexées sur l’inflation, l’État devrait réaliser une économie à long terme dans la mesure où les investisseurs intègrent une prime de risque d'inflation pour acquérir une obligation à taux fixe, alors qu'ils ne demandent pas cette prime pour acquérir une obligation indexée. Cette stratégie, payante à long terme, accroît toutefois à court terme la volatilité de la charge de la dette en termes nominaux. La France a été, en 1998, le premier pays d’Europe continentale à répondre à la demande pour les titres indexés. Aujourd’hui, tous les pays du G7, mais aussi d’autres pays de l’Union Européenne (Suède) ou émergents (Brésil, Corée, Mexique) émettent des obligations indexées. Après un essoufflement de la demande de titres indexés au second semestre de 2008 et en 2009, lié au bas niveau de l’inflation, l’appétit des investisseurs pour ces titres s’est accru en 2010. L’engagement de consacrer environ 10 % du programme annuel à moyen et long terme aux titres indexés sur l’inflation est ainsi tenu au premier semestre de 2010, avec 10,6 %, alors que cette part s’était élevée à 7,5 % en 2009. Dans ce contexte, deux nouvelles lignes de référence ont été créées en 2010 (l’OATi 25 juillet 2019 et l’OAT€i 25 juillet 2022) alors qu’aucune n’avait été lancée en 2009. Comme les années précédentes, l’AFT, qui dispose d’une autorisation parlementaire pour émettre des obligations dans une autre devise que l’euro, a continué de maintenir une veille active avec l'aide des SVT sur une éventuelle émission libellée en devise étrangère. En 2008 et 2009, depuis le début de la crise et, en particulier, depuis le sauvetage de Bear Stearns en mars 2008, une pénurie de dollars sur le marché interbancaire international a rendu financièrement intéressante l'émission par les institutions les mieux notées, essentiellement des emprunteurs publics ou supranationaux, de titres en dollars. En échangeant contre des euros auprès du secteur bancaire les dollars levés (via des contrats d’échange de devises), ces emprunteurs obtiennent in fine un coût de financement plus faible que celui de leurs émissions en euros. Dans ce cadre, le coût d'une émission de l'État en dollars pourrait être légèrement inférieur à celui des émissions en euros. Il serait toutefois souhaitable que de telles émissions constituent un vecteur de diversification vers les comptes établis aux États-Unis et que, pour les investisseurs déjà détenteurs de titres d’État français (banques centrales asiatiques, par exemple), elles ne se substituent pas à leurs achats de titres libellés en euros. L’action de l’AFT est marquée par un effort de transparence et d’explication vis-à-vis des marchés comme du public. Figurent ainsi sur le site internet de l’AFT (www.aft.gouv.fr) les communiqués de presse annonçant les décisions en matière de gestion de la dette et de la trésorerie de l’État, le rapport et le bilan annuels de l’agence tout comme son bulletin mensuel. Le site comprend également de nombreuses autres données utiles aux investisseurs (institutionnels comme particuliers, lesquels peuvent trouver sur le site un « Guide à l'usage des particuliers » ainsi qu'un simulateur de calcul de rendement des obligations) et au grand public. Ce support est, de façon croissante, privilégié par rapport aux supports papiers traditionnels, notamment par souci d’économie. Avec l’appui des SVT, l’AFT poursuit une politique de promotion des valeurs du Trésor, par la participation à des conférences et des rencontres avec des investisseurs. Cette activité consiste autant à expliquer la perception de son environnement économique par l’État émetteur qu’à populariser, auprès des principales institutions financières mondiales, les produits financiers que l’AFT émet, en particulier au moment de leur lancement. En 2009, ces déplacements, au nombre de 27, ont mené les responsables de l’agence dans des zones (Asie, Afrique du Nord, Moyen-Orient, …) où les investisseurs (principalement des investisseurs publics, banques centrales ou fonds souverains, mais également des fonds de pension, des entreprises d’assurance ou des gestionnaires de fonds) font preuve d’un intérêt croissant pour les titres financiers en euros, ainsi qu’aux États-Unis et dans la plupart des pays d’Europe. Par ailleurs, l’agence cherche également à partager l’expérience de ses homologues, gestionnaires de trésorerie et de dette du monde entier, en participant notamment aux réunions du groupe de travail de l’OCDE sur la gestion de la dette, ainsi qu’au sous-comité du Comité Économique et Financier qui promeut la coordination entre émetteurs européens.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### II. GESTION DU PORTEFEUILLE DE PRODUITS DERIVES
 
 Depuis 2001, l’AFT a une gestion active de la durée de vie moyenne de la dette. L’impératif de liquidité valable pour chaque souche émise, la demande croissante d’investisseurs à horizon très long et le contrôle du risque de refinancement conduisent assez naturellement à une durée moyenne de la dette relativement longue. Cependant, dans une situation « normale » caractérisée par une courbe des taux nettement ascendante, donc des taux longs plus élevés et des taux courts plus faibles mais plus volatils, réduire cette durée moyenne devrait permettre toutes choses égales par ailleurs de diminuer en moyenne la charge d’intérêt sur longue période. En contrepartie, la variabilité de la charge de la dette, c’est-à-dire la probabilité qu’elle évolue brutalement à la hausse ou à la baisse d’une année sur l’autre, s’accroît. En s’assignant un objectif de réduction de la durée de vie moyenne du stock de dette, il s’agit donc de trouver un compromis entre moindre charge d’intérêts et plus grande variabilité de celle-ci. Ce compromis fut étudié de manière quantitative en 2001 à l’aide d’un modèle économétrique élaboré par l’AFT en coopération étroite avec des professionnels des marchés financiers. Afin de prendre en compte les données les plus récentes, une version modernisée de ce modèle a été développée en 2007. Cette nouvelle version confirme que la politique de contrats d’échanges de taux d’intérêt (« swaps ») conduit en moyenne à une réduction de la charge de la dette sur longue période. En outre, la conclusion de cette analyse apparaît robuste à diverses modifications des hypothèses du modèle. En septembre 2007, un auditeur externe a jugé que l’approche retenue était fondée sur des principes sains et répondant aux bonnes pratiques en la matière tout en formulant un certain nombre de recommandations concernant l’amélioration du modèle lui-même, sa documentation et son contrôle interne. Ces travaux et la mise en œuvre des recommandations de l’audit externe, complétés par une refonte permanente des dispositions pertinentes de la norme comptable n°11, ont permis la levée, au titre de 2007, de la réserve de la Cour des comptes concernant la comptabilisation du portefeuille de swaps (cf. Certification des Comptes de l’État de 2007, Partie II-A). Cette décision s’appuie notamment sur l’engagement pris par l’AFT de faire auditer, au cours de l’exercice 2008, la portée et l’effectivité de ces travaux par un expert distinct de l’auditeur contractuel de l’agence. L’audit a été réalisé par un cabinet à la suite d’un appel d’offres, dont le rapport a été rendu en décembre 2008. Dans ce rapport, le cabinet a conclu que la totalité des 22 recommandations jugées nécessaires pour se conformer aux meilleures pratiques de place avaient effectivement été prises en compte par l’AFT. Afin de réduire la durée de vie moyenne, l’AFT a conclu des swaps avec des contreparties financières choisies parmi la liste des SVT. Les swaps furent mis en œuvre de façon à substituer à une charge de taux fixe long une charge de taux fixe plus courte. Compte tenu des offres du marché, qui ne portent pas directement sur des échanges de taux fixes, mais se sont développées sur des échanges entre taux fixes et taux variables, ceci exige la réalisation de deux opérations liées : par la première, l’État reçoit un taux fixe associé à des maturités longues et paye un taux variable (court terme) ; symétriquement, par la seconde, il reçoit le taux variable et paie le taux fixe associé à des maturités intermédiaires, cela afin de réduire la volatilité de la charge de la dette induite par la première. Les conditions générales que le marché des taux connaît depuis le début de l’été 2002, notamment en termes de volatilité et de niveau des taux, ne permettent plus à l’AFT de poursuivre la réduction de la durée de vie moyenne de la dette par des swaps dans des conditions satisfaisantes. Le ministre des Finances a donc décidé, en septembre 2002, une suspension provisoire de ce programme et en a immédiatement informé les commissions des finances du Parlement. Les conditions de marché autorisant une reprise du programme de swaps n’ont pas été retrouvées depuis lors si bien qu’aucune opération ayant pour effet d’augmenter le portefeuille de swaps n’a été conclue depuis juillet 2002. En revanche, l’AFT procède au renouvellement progressif des swaps « courts » arrivant à échéance afin de limiter l’exposition au taux variable. L’encours du portefeuille s’établit à 18 Md€ au 30 juin 2010. La stratégie de gestion de la durée de vie moyenne de la dette est une démarche de long terme qui doit tenir compte des conditions des marchés de taux. En 2008, 2009 et 2010, les taux longs sont restés à un niveau historiquement bas, rendant le financement à long terme peu coûteux, et la réduction de la durée de vie de la dette moins rentable. Par ailleurs, les courbes de taux de swaps et de titres d’État, qui étaient avant 2008 superposées, les taux d’État étant inférieurs aux taux de swaps sur toutes les maturités, se croisent depuis en raison de phénomènes de forte demande sur la partie longue de la courbe des swaps. Ce nouvel état de fait nécessite de revoir les paramètres du modèle pour le prendre en compte. L’AFT a donc lancé en 2010 une rénovation de son modèle en collaboration avec des professionnels des marchés financiers, qui devrait permettre d’affiner les conditions de reprise du programme de swaps. Quoi qu’il en soit, en cas de retour à des configurations de marché plus ordinaires dans une perspective historique – se traduisant notamment par des taux longs plus élevés que par les années passées –, la gestion active de la dette passerait à nouveau par la réduction de la durée de vie moyenne ; les opérations de swaps pourront donc être reprises dès que des conditions favorables seront à nouveau réunies. ACTION n° 02 Dette non négociable
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 25 -->
 
 0 %
 
@@ -438,7 +420,6 @@ En l’absence d’émissions nouvelles depuis le 1er janvier 1999, date à laqu
 La dette financière non négociable est composée des bons du Trésor sur formule et de divers emprunts d’État restés sous forme « papier » lors de l’opération de dématérialisation de la dette de l’État intervenue en 1984. L’ensemble des emprunts concernés est aujourd’hui totalement amorti, à l’exception de la dette perpétuelle (majorat, dotations et rentes viagères). Depuis l’arrêt, au 1er janvier 1999, des émissions de bons du Trésor sur formules (décret n° 98-1206 du 28/12/1998), la gestion de la dette non négociable est désormais limitée aux opérations de remboursement en capital et en intérêts des titres précédemment émis. Par ailleurs, contrairement aux mécanismes existant en matière de gestion de la dette négociable, les titres « papier » sont remboursés sur l’initiative du souscripteur qui doit en faire la demande au guichet d’un organisme habilité à cet effet (réseau du Trésor Public, de la Poste ou établissement bancaire). Les remboursements effectués sont centralisés par le CBCM, qui réalise à la fois un contrôle de la validité des pièces et des opérations retranscrites en comptabilité générale de l’État.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### ACTION n° 03 Trésorerie de l’Etat
 
@@ -455,7 +436,6 @@ La trésorerie de l’État est constituée de l’ensemble des mouvements finan
 - de l’AFT elle-même, au titre du financement de l’État à moyen et long terme et de la gestion de sa trésorerie (amortissement de la dette venant à maturité, émission de dette, rachat de titres, prêts, opérations de mise en pension). La gestion de la trésorerie doit être mise en œuvre sous la forte contrainte d’interdiction faite à l’État de recourir à des avances de la Banque de France, conformément aux dispositions de l’article 123 du Traité sur le fonctionnement de l‘Union européenne. L’AFT doit, par conséquent, veiller à ce que la situation consolidée des flux de l’État et des correspondants du Trésor, telle que retracée sur le compte unique de l’État à la Banque de France, présente chaque soir un solde créditeur, une fois exécuté l’ensemble des opérations de la journée. Si le solde du compte de l'État ouvert dans les livres de la Banque de France doit être chaque soir créditeur, le respect de cette obligation juridique doit être concilié avec l'intérêt financier de l'État. En effet, la trésorerie qui n’est pas placée et donc laissée sur le compte unique de l’État est rémunérée à un taux conventionnel inférieur, dans des conditions normales de marché, à celui du marché interbancaire. L’AFT limite donc dans toute la mesure du possible l'encours créditeur du compte unique, en adoptant une gestion de la trésorerie aussi proche que possible d'une « trésorerie zéro » tout en écartant le risque de découvert. Cet objectif a toutefois été adapté aux conditions prévalant depuis le début de la crise financière (cf. infra l’indicateur d’optimisation du solde) : le taux servi par la Banque de France sur le compte du Trésor jusqu’au seuil de 300 M€ se révèle en effet presque toujours plus favorable que les conditions de rémunération proposées par le marché interbancaire si bien qu’à l’objectif de « trésorerie zéro » a été adjoint un objectif alternatif où le solde cible correspond au seuil de 300 M€. Cette optimisation repose sur une gestion prévisionnelle du profil de trésorerie de l’État. Ce profil est marqué par le caractère asynchrone et déséquilibré des calendriers de recouvrement de recettes et d’exécution des dépenses : les dépenses courantes de l’État et de ses correspondants sont, en effet, relativement régulières au cours de l’année ; les recettes fiscales, de même que les flux de recettes et dépenses induits par la gestion de la dette sont à l’inverse concentrés sur quelques grandes échéances. Le caractère heurté de ce profil va croissant, suivant en cela la hausse des amortissements de dette consécutive à l’augmentation des volumes émis ainsi que celle du produit nominal des recettes fiscales. Pour gérer ce décalage et disposer des liquidités nécessaires pour faire face aux échéances de paiement, l’AFT détermine les émissions de bons du Trésor à taux fixe et à intérêt précomptés (BTF) nécessaires et place les excédents ponctuels de trésorerie sur le marché interbancaire sous forme de prêts sans collatéral, de prises en pension de titres d’État ou de prêts à certains Trésors de la zone euro (Allemagne, Belgique, Finlande, Pays-Bas) avec lesquels elle a conclu des accords d’échange de trésorerie. En 2009, elle a ainsi réalisé avec ses contreparties bancaires 16 846 opérations sur le marché monétaire, sous forme de prêts/emprunts en blanc, de prises et mises en pension et de prêts à un certain nombre de Trésors de la zone euro. A l’exception des prêts aux Trésors européens, ces opérations donnent lieu à mise en concurrence entre contreparties : l’allocation des fonds est réalisée selon un critère de prix et, à prix égal, de meilleure sécurité. Le résultat de la rémunération des placements représentait, en 2009, 336 M€ (y compris la rémunération servie par la Banque de France). Cette recette vient en réduction de la charge de la dette de l’État.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 27 -->
 
 #### II. CONTROLE DES RISQUES
 
@@ -466,7 +446,6 @@ Même si l’État, en tant que trésorier et émetteur de titres de créance, e
 Risque de taux. L’Agence France Trésor est structurellement et en permanence exposée au risque de taux. Risque de liquidité. Même si l’État, à la différence des établissements bancaires, n’a pas d’activité de transformation, la maîtrise du risque de liquidité, qui consiste à faire en sorte que l’État soit en mesure d’honorer sa signature à tout moment, est au cœur de la mission de l’AFT. Ainsi, la gestion de trésorerie de l’État vise à rendre toujours possible l’exécution des dépenses et des recettes dans des conditions de sécurité maximale. Par ailleurs, la politique d’émission primaire a pour objectif d’assurer l’accès au marché obligataire en toutes circonstances. Cette politique repose sur des principes de prévisibilité, de stabilité et de transparence. Pour gérer le décalage infra-annuel entre ses recettes et ses dépenses et assurer un pilotage fin du compte du Trésor, l’État ajuste ses émissions de BTF. Il utilise comme support de sa politique de placements des instruments très liquides (dépôts en blanc à très brève échéance) ou très sécurisés (prises en pensions livrées d’espèces contre titres d’État faisant par ailleurs l’objet d’appels de marge). L’État a également signé des conventions avec plusieurs États étrangers permettant la négociation de prêts bilatéraux. Enfin, la conclusion de lignes de trésorerie avec plusieurs établissements financiers permet de faire face à un besoin de trésorerie immédiat. Des limites internes visant à encadrer le risque de règlement ont par ailleurs été définies. Risque de change. L’AFT a mis en œuvre depuis 2006 des opérations de couverture du risque de change pour la contribution de la France à l’Association internationale de développement, au Fonds pour l’environnement mondial, au Fonds multilatéral d’investissement, au Fonds africain de développement et au Fonds asiatique de développement ainsi que pour les contributions internationales de la France à l’ONU pour le compte du ministère des affaires étrangères et européennes. Tous les emprunts en devises repris de l’Entreprise minière et chimique (EMC) et de la SNCF sont individuellement couverts par des contrats d’échange de devises.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 Risque de contrepartie. L’AFT applique en matière de contrôle des risques les règles et les procédures du Comité de la réglementation bancaire et financière (CRBF 97-02 modifié) une fois apportées les adaptations indispensables à la prise en compte des spécificités de l’État. Les contreparties de l’État sont essentiellement les spécialistes en valeur du Trésor (SVT) qui sont au nombre de 19. Le groupe des SVT comporte quatre établissements français et quinze établissements étrangers – six nord-américains, trois britanniques, deux allemands, deux suisses, un espagnol et un japonais – qui comptent parmi les acteurs les plus importants sur les marchés obligataires mondiaux. La solidité financière de ces établissements constitue l’un des critères de leur sélection. De plus, afin de circonscrire au maximum le risque de défaut, des conventions de marché de droit français ont été négociées. Elles prévoient des appels de marge quotidiens sur les opérations sur instruments financiers à terme et sur pensions livrées. Ces dernières opérations offrent même une double sécurité : elles sont non seulement sécurisées par le transfert de titres qui restent acquis à l’État en cas de défaut de la contrepartie, mais aussi par le biais des appels de marge qui réajustent quotidiennement la valeur de ces titres. Des conventions de trésorerie ont également été négociées avec quelques Trésors européens avec lesquels l’AFT réalise des opérations de placement. Le cahier interne de procédures de l’AFT fixe en outre des limites de risques définies en fonction de la taille des opérations et de la notation des contreparties. L’ensemble de ces procédures est couvert par l’audit contractuel réalisé chaque année par des auditeurs externes en application de l’article 113 de la loi de finances rectificative pour 2004. Risque de règlement. Ce risque survient en cas de non versement par une contrepartie des sommes dues à la suite d’une erreur matérielle ou d’un défaut des circuits de paiement. Il est suivi en permanence par les équipes de l’AFT aussi bien au sein de la cellule trésorerie que celle du back office. Chaque opération est systématiquement confirmée au préalable avec les contreparties et son dénouement suivi au fil de l’eau grâce à une connexion en temps réel au compte de l’Etat à la Banque de France. Par ailleurs, des heures limites de paiement assorties de pénalités ont été instituées pour les appels de marge. Risques opérationnels et informatiques. On les définit comme les « risques de pertes provenant de processus internes inadéquats ou défaillants, de personnes et systèmes ou d’événements externes ». A titre d’exemple, on peut citer les risques de traitement des opérations résultant d’une absence de procédure formalisée ou d’une insuffisance de formation du personnel, les risques de pertes d’information suite à une défaillance du système d’information, voire tout simplement les pannes affectant les liaisons téléphoniques ou les systèmes d’information. Ces risques mettent en cause l’obligation de maintien d’un compte toujours créditeur à la Banque de France de manière très différente. Certains peuvent en fait ne pas mettre en danger le solde du compte : la défaillance d’une contrepartie, par exemple, a essentiellement pour conséquence l’obligation de renégocier une nouvelle opération identique à celle décidée mais non honorée dans les conditions de marché prévalant au moment de la renégociation et expose donc l’agence à réaliser une transaction à des conditions moins favorables. En revanche, certains risques peuvent empêcher l’AFT de veiller à l’équilibre du compte (les accidents logistiques graves notamment) ou directement affecter le compte (mouvements non prévus, non règlement de sommes attendues).
 
@@ -475,7 +454,6 @@ Risque de contrepartie. L’AFT applique en matière de contrôle des risques le
 Pour faire face à l’ensemble de ces risques, la fonction de contrôle des risques conduite par l’AFT vise à doter l’État d’un système de maîtrise des risques inhérents aux opérations d’emprunt et de trésorerie qui respecte les normes de marché. L’agence s’est assignée l’objectif de mettre en place une organisation, des règles et des procédures qui soient conformes, tout en s’adaptant aux spécificités de l’État, aux principes en vigueur dans la profession bancaire et notamment aux recommandations de la Commission Bancaire et reprises dans le règlement du Comité de la réglementation bancaire et financière (CRBF) n° 97-02. Cela signifie que l’AFT vérifie en continu que ses opérations respectent les lois et règlements, sont inscrites dans des limites de risque, sont suivies et contrôlées jusqu’à leur bonne fin sur le compte du Trésor à la Banque de France et sont retracées à travers une information fiable et intègre. Ces règles supposent l’établissement de systèmes de contrôle au sein des unités opérationnelles de l’agence en charge de la gestion de la dette et de la trésorerie, l’instauration d’une indépendance fonctionnelle entre la négociation, la validation et le contrôle d’une transaction ainsi que l’établissement d’une piste d’audit. La maîtrise du risque suppose aussi un contrôle des modalités de liaison avec les institutions et organismes publics et privés avec lesquels sont échangées des informations ou qui interviennent pour le dénouement des opérations.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 29 -->
 
 Au-delà des partenaires naturels, que sont la Banque de France et les SVT, l’AFT utilise pour le paiement de la plupart des opérations financières les systèmes de règlement livraison de la société teneur des comptes titres de l’État (Euroclear). Elle est également en contact quotidien avec les services du CBCM qui assurent la comptabilisation des opérations. Les principes d’organisation mis en œuvre sont :
 
@@ -486,7 +464,6 @@ Au-delà des partenaires naturels, que sont la Banque de France et les SVT, l’
 Le cahier interne de procédures. Il est approuvé par le directeur général du Trésor, président de l’agence. Le cahier des limites explicite les différentes limites de risque, leurs modalités de suivi et les comptes-rendus correspondants. Il détaille aussi les normes de déroulement des transactions et décrit en particulier le mécanisme d’appels de marge sur opérations de pensions livrées et sur instruments financiers à terme, qui permet à l’État de se prémunir contre le risque de défaut de contreparties. La charte de déontologie. Elle s’inspire des textes existants dans le secteur financier et précise l’ensemble des règles auxquelles doit se conformer toute personne travaillant pour le compte ou dans le cadre de l’agence. Le système d’information. Il permet la gestion des opérations de marché de l’État et l’alimentation automatique de la comptabilité de l'État sur le périmètre AFT. Parallèlement, les procédures de secours, qu’elles permettent de se replier sur les locaux de la Banque de France ou qu’elles reposent sur la mise en place d’un site de secours complet « de premier niveau » hors région parisienne en lien avec la direction générale des finances publiques, sont révisées et améliorées périodiquement. La mise en place d’un référentiel comptable fondé sur les principes du plan comptable des établissements de crédit, qui s’intègre dans la refonte du système d’information, conduit non seulement à une comptabilité fondée sur les principes d’engagement - comme la nouvelle comptabilité de l’État - mais permet également de refléter plus étroitement dans les comptes les résultats de gestion de l’AFT et d’enrichir l’information financière publiée. L’AFT publie dans son rapport d’activité un rapport financier conforme à ce double référentiel, contribuant ainsi à maintenir l’agence au niveau des meilleures pratiques de place. Ces actions de l’AFT participent de la modernisation de l’administration. Elles sont développées en partenariat avec la DGFIP, le CBCM et la Banque de France, et s’articulent avec les grands travaux de rénovation des systèmes engagés par ces institutions.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -510,7 +487,6 @@ Précisions méthodologiques
 Les indicateurs sont construits à partir des données de chaque adjudication. Le taux de couverture moyen est égal à la moyenne pour chaque adjudication du rapport entre volume demandé et volume servi pondérée par le volume émis.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 31 -->
 
 #### OBJECTIF n° 2 : Améliorer la pertinence des choix de mise en oeuvre de la gestion de la dette obligataire
 
@@ -529,7 +505,6 @@ L'AFT obtient en 2009 un résultat très proche de l'automate et ne s’en écar
 L’AFT obtient en 2009 un écart de + 2,4 points de base. Cela signifie que le programme réalisé par l’agence – en équivalent 10 ans – ne s’écarte que de + 0,024% du programme de référence (programme d’émission indicatif déterminé par l’AFT en début d’année) traduit dans son équivalent 10 ans. Cette performance suggère que l’adaptation nécessaire du programme prédéterminé aux évolutions de la demande au cours de l’année 2009 n’a pas engendré de distorsion en termes de coût de financement. Il convient de noter que la marge de manœuvre de l’AFT est en pratique faible, en raison des volumes d’émission qu’elle doit réaliser et de la nécessité correspondante d’une action qui soit lisible et prévisible pour le marché. Ceci veut dire en fait qu’il ne lui faut pas viser des fluctuations fortes par rapport au résultat des automates, mais chercher au contraire à s’en approcher le plus possible. Par ailleurs, comme le marché réagit aux variations de l’offre et de la demande et les anticipe, une obligation faisant l’objet d’une émission voit son taux monter dès l’annonce de l’adjudication. En conséquence, une gestion qui serait effectivement passive (soit linéaire, soit conforme à un schéma fixé pour l’année) enregistrerait nécessairement une sous-performance par rapport à l’automate. Symétriquement, tout lancement d’une nouvelle ligne est pénalisant par rapport aux automates. L’interprétation des objectifs et des résultats doit donc tenir compte de ces contraintes.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### Valeurs cibles
 
@@ -564,7 +539,6 @@ Précisions méthodologiques
 Cet indicateur consiste à simuler un programme d’émissions indicatif déterminé ligne par ligne par l’AFT en début d’année. Ce programme suit un calendrier identique à celui des adjudications effectivement mises en œuvre. Il compare ainsi à la fin d’une année les différences de valorisation entre le portefeuille qui aura été effectivement émis et celui associé au programme indicatif de référence prédéterminé. Ces deux portefeuilles auront été émis aux mêmes dates mais auront des compositions différentes en termes d’encours par maturité. L’indicateur mesure la pertinence des choix de l’agence effectués pour tenir compte des conseils des SVT et des conditions de marché particulières et l’amenant à s’écarter du programme indicatif prédéterminé. Un écart de -10 signifie que le programme réalisé par l’agence, traduit dans son équivalent 10 ans (c’est-à-dire traduit en un endettement sur 10 ans seulement) est moins coûteux en charge d’intérêt de 10 points de base que le programme de référence (endettement réalisé de manière normative selon un schéma prédéterminé) traduit dans son équivalent 10 ans. Pour les deux indicateurs, les écarts de performance entre le stock réel et le stock simulé sur chaque maturité sont mesurés en valeur de marché afin de prendre en compte non seulement les économies d’intérêt écoulées mais également l’espérance des économies d’intérêt futures. Pour faciliter la lecture des différents résultats, les performances sur chaque produit et chaque maturité sont ensuite exprimées par rapport à un « benchmark synthétique 10 ans ». Les résultats sont exprimés en points de base équivalent 10 ans. Un signe + implique une sous-performance par rapport aux automates.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 33 -->
 
 #### OBJECTIF n° 3 : Piloter la durée de vie moyenne de la dette après swaps
 
@@ -599,7 +573,6 @@ La durée de vie moyenne de la dette est calculée à partir de la maturité ré
 - la duration d’une obligation indexée sur le TEC est très faible, voisine d’un trimestre (c’est à dire l’horizon de fixation du taux d’intérêt du titre) ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 - la duration d’une obligation indexée sur l’inflation est plus élevée que celle d’une obligation nominale de même échéance, car ses flux sont davantage concentrés au moment du remboursement (du fait de l’indexation du capital remboursé in fine sur l’augmentation de l’indice des prix sur la durée de vie de l’OAT) ;
 
@@ -623,7 +596,6 @@ Or les journées où les conditions de rémunération qui peuvent être obtenues
 [^1]: 1 Le barème, dégressif, défini par la convention entre l’État et la Banque de France entrée en vigueur le 1er juin 2002 est fonction du seuil de 300 M€.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 35 -->
 
 #### INDICATEUR 4.1 : Solde du compte de l’Etat à la Banque de France en fin de journée
 
@@ -645,7 +617,6 @@ Les excédents de trésorerie dont dispose l’État font l’objet de placement
 - de dépôts sur le marché interbancaire de l’euro ou auprès d’États européens depuis le début de l’année 2000. En pratique, le niveau de rémunération sur les opérations de pension a été distingué de celui obtenu sur les dépôts auxquels l’AFT a recours pour les placements les plus courts. En règle générale les taux d’intérêts obtenus sur les opérations de pension sont en effet un peu moins favorables que sur les dépôts. La performance obtenue est en partie dépendante de la qualité des prévisions de solde : meilleure est la prévision, plus il est possible d’effectuer les placements tôt dans la journée et meilleur est, en général, le taux de rémunération obtenu. Les progrès réalisés dans la gestion du compte ont donc contribué à l’amélioration de la performance. Ces progrès tiennent, en premier lieu, à la convention entre l’État et la Banque de France, entrée en vigueur en 2002, qui a permis d’améliorer durablement les conditions techniques de la gestion du compte du Trésor tenu dans les livres de la Banque de France. Ces progrès sont, en second lieu, le fruit d’un effort constant d’amélioration de la prévisibilité des opérations financières affectant le compte du Trésor. A cet égard, l’encadrement de la pratique financière dite du « crédit immédiat » le 1er octobre 2003 et la mise en place de l’annonce préalable par les collectivités territoriales et leurs établissements publics des opérations financières qu’elles initient et qui affectent le compte du Trésor puis son extension aux établissements publics nationaux (voir infra) ont constitué des avancées décisives. En terme de performance des placements, les marges d’amélioration semblent désormais limitées, d’autant plus que les facteurs adverses sont croissants : la contribution de la gestion de la trésorerie à la maîtrise annuelle de la dette de l’État, par exemple via la hausse des dépôts des correspondants, se traduit par une volatilité accrue du profil infra-annuel. De plus, l’amplitude des mouvements de trésorerie croît de manière structurelle avec l’augmentation des amortissements de titres de dette lié à l’accroissement de la taille du portefeuille et avec l’augmentation nominale des recettes du seul fait de l’inflation.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 La crise financière a contribué, indépendamment de la qualité de la prévision et de la gestion des placements, à dégrader les indicateurs. Entamée en 2008, cette dégradation s’est un peu accentuée en 2009 de sorte que la performance apparente pour 2010 est attendue en léger retrait par rapport à celle de 2009. Par comparaison à l’EONIA, cette dégradation de la performance des placements provient de trois facteurs. En premier lieu, elle est due au niveau de fixation élevé de l’EONIA. L’écart entre le taux obtenu et la référence du marché s’explique par la différence qui existe entre les conditions de financement des SVT et celles de l’ensemble des banques retenues pour le calcul du taux de référence. Il ne traduit donc pas une réelle dégradation de la rémunération obtenue des SVT. En second lieu, elle s’explique par l’augmentation des volumes à placer du fait du doublement du solde spontané du compte passé de 20,7 Md€ en moyenne en 2008 à 44,6 Md€ en 2009. En troisième lieu, l’abondance de liquidités présentes sur le marché interbancaire du fait de la politique monétaire suivie par la Banque centrale européenne participe à l’érosion de la performance des placements. Il est fait le choix de retenir, pour 2011, des objectifs en niveau identiques à ceux des années passées, soit l’EONIA pour les dépôts et l’EONIA moins 0,02 % pour les pensions livrées, dans la mesure où ces indicateurs restent pertinents si les tensions sur le marché interbancaire se dissipent totalement.
 
@@ -676,12 +647,10 @@ Les indicateurs font l’objet d’un suivi quotidien des services de l’AFT, a
 La gestion de la trésorerie de l’État est fortement tributaire de la qualité des prévisions de moyen terme et des annonces de court terme sur les mouvements de trésorerie des correspondants du Trésor. En effet, le compte unique de l’État à la Banque de France retrace les mouvements de trésorerie des services centraux et déconcentrés de l’État (45,1 % des flux quotidiens), des établissements publics nationaux (23,3 %), des collectivités territoriales et de leurs établissements publics locaux (28,5 %) ainsi que d’un certain nombre d’autres organismes (3,1 %), au premier rang desquels les banques centrales africaines de la zone franc ou la Caisse des dépôts et consignations. L’anticipation de ces mouvements conditionne la sécurité de la gestion du compte et le placement dans les meilleures conditions des excédents de trésorerie.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 37 -->
 
 Historiquement, l’enrichissement de l’information transmise à l’AFT a permis un progrès significatif dans la gestion de la trésorerie. Ainsi, la mise en place du système d’annonces au Trésor (SAT) en 1999 a entraîné une réduction forte de l’encaisse de fin de journée conservée par l’État sur son compte unique à la Banque de France et l’adoption d’une gestion véritablement active de la trésorerie. Cet enrichissement de l’information transmise à l’AFT par les correspondants du Trésor s’est accéléré et systématisé depuis 2004 grâce notamment à la mise en place des systèmes d’annonce des opérations réalisées par l’institut d’émission d’outre-mer et par les collectivités territoriales et les établissements publics locaux. Dernièrement, une étape supplémentaire dans l’évolution des outils de gestion de la trésorerie de l’État a été franchie avec la bascule de la Banque de France sur un nouveau logiciel de tenue de compte (EVCLI) qui, notamment, centralise les flux d’annonces à l’AFT. Il a fiabilisé le système des annonces et a enrichi le contenu de l’information transmise au teneur de compte. A brève échéance, les évolutions d’EVCLI devraient permettre à l’AFT de disposer d’un « verrou technique » complétant le dispositif actuel d’annonces et permettant à l’AFT de bloquer temporairement l’exécution de mouvements non annoncés. Dans le même temps, la politique d’optimisation de la gestion de la trésorerie au regard de l’endettement a favorisé une amélioration des procédures internes à l’État. Dans un premier temps, une circulaire du 7 avril 2006 demandait aux services du ministère de l’économie, des finances et de l’industrie d’améliorer sensiblement les remontées d’information à l’AFT : dans ce cadre, avait ainsi été mise en œuvre, en 2006, une annonce systématique des mouvements de trésorerie par la direction générale du Trésor (contributions internationales, flux liés aux participations de l’État, flux liés aux relations avec le secteur bancaire), par l’agence comptable des impôts de Paris (virements internationaux), par l’agence comptable centrale du Trésor et par la direction du budget. Dans un second temps, le ministre a adressé une feuille de route aux directeurs du ministère de l’économie, des finances et de l’industrie, le 3 mai 2007 qui établit les réformes à conduire pour sécuriser la neutralité de la contribution de la gestion de la trésorerie à l’endettement de l’État. La qualité de l’information transmise à l’AFT est mesurée par le taux d’annonce préalable des opérations financières des collectivités territoriales. Le choix de ce critère s’explique par l’adoption dans la loi de finances rectificative pour 2004 d’une disposition définissant le principe et les modalités de l’annonce préalable des opérations financières des collectivités. Plus précisément, le champ considéré est celui des opérations financières de plus d’un million d’euros, qui doivent être annoncées la veille, en conformité avec le décret du 5 juillet 2004 pris en application de l’article 117 de la loi de finances pour 2004 établissant le principe d’une information préalable. Cette mesure est complétée par le taux d’annonce préalable des opérations financières des établissements publics nationaux qui sont soumis aux mêmes obligations en vertu du décret n° 2007-1393 du 27 septembre 2007 relatif aux opérations financières des établissements publics nationaux qui affectent le compte du Trésor, décret qui complète le décret n° 62-1587 du 29 décembre 1962 portant règlement général sur la comptabilité publique. Les résultats obtenus dépendent au premier chef du comportement des collectivités territoriales et des établissements publics. Il reste que l’action des services de l’État joue également un rôle majeur. Les comptes des collectivités locales et des établissements publics nationaux régis par le décret n° 62-1587 sont, en effet, tenus par le réseau de la DGFiP, l’information sur les annonces est transmise par les comptables du réseau, la supervision de la qualité de cette transmission est exercée conjointement par les services centraux de la DGFiP et par l’AFT. A cet égard, le mécanisme des annonces préalables peut donner lieu à l’organisation de journées d’études animées par la DGFiP et l’AFT dans les trésoreries générales de région. Au total, l’efficacité et la fluidité du dispositif administratif de l’État sont donc bien des facteurs du succès du système d’annonce, aussi bien que la coopération des collectivités territoriales. Pour l’avenir, les évolutions de l'application EVCLI de tenue de compte à la Banque de France devraient doter l’AFT d’un niveau de contrôle supplémentaire sur l’exécution de mouvements non annoncés complétant le dispositif réglementaire d’annonces. La Banque de France annonce la livraison du module de « supervalidation » au cours du second semestre de 2010. Il permettra au gestionnaire de trésorerie de maîtriser l’exécution en compte des virements unitaires d’un montant supérieur ou égal à 1 M€ non annoncés la veille. Il constitue donc une évolution significative concourant à une meilleure optimisation de la gestion de trésorerie, le module permettant au trésorier de bloquer les virements émis par les comptables en infraction avec la réglementation. L’exécution en serait reportée au lendemain.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 A terme, il en résultera une amélioration des taux d'annonces des collectivités territoriales et des établissements publics nationaux dans la mesure où les comptables en infraction seront mieux ciblés et rappelés à leur obligation d’annoncer leur dépense à J-1. Toutefois, la validation par le trésorier du virement en infraction continuera de dégrader l’indicateur puisque, même si la trésorerie de l’État permet son exécution, la règle reste l’annonce à J-1.
 
@@ -714,7 +683,6 @@ Précisions méthodologiques
 L’indicateur ne porte que sur les établissements publics soumis au décret du 29 décembre 1962 portant règlement général sur la comptabilité publique et visés en tant que tel par la règle d’annonce introduite par le décret n° 2007-1393 du 27 septembre 2007 relatif aux opérations financières des établissements publics nationaux (EPN) qui affectent le compte du Trésor. La méthode de calcul reprend en tout point celle retenue pour le calcul du taux d’annonce des collectivités territoriales décrite à l’indicateur 6.1. L’obligation d’annonce exigée par le décret est d’ores et déjà appliquée à l’ensemble des établissements visés, mais il est à noter que les opérations des EPN dont les comptes sont tenus par le CBCM sont exclues du calcul compte tenu des particularités présentées tant par le comptable que par les établissements. Il ne s’agit pas d’une entorse aux dispositions du décret car l’obligation d’annonce pèse déjà sur ces établissements depuis plusieurs années et, d’ailleurs, de façon plus large, car elle s’applique autant aux dépenses qu’aux recettes. En outre, les opérations initiées par ces établissements sont suivis individuellement au quotidien par l’AFT. Le fondement de cette exclusion du calcul trouve son origine dans la spécificité de leurs opérations puisque leur montant précis n’est souvent pas connu à J-1, ce qui empêche l’envoi de l’ordre de virement à la Banque de France. De surcroît, la distinction du périmètre des opérations s’avèrerait délicate tant les correspondants du CBCM qui exécutent leurs opérations sur le code flux 154, base de calcul de l’indicateur, présentent des qualifications juridiques hétérogènes. Le calcul de cet indicateur peut présenter un biais car il est basé sur les mouvements financiers constatés sur les codes flux 54 et 154, codes qui peuvent occasionnellement supporter des opérations initiées par d’autres entités que des EPN. L’indicateur est suivi conjointement par la DGFiP et l’AFT.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 39 -->
 
 #### OBJECTIF n° 7 : Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d’incidents
 
@@ -727,7 +695,6 @@ Sur un nombre annuel d’environ 18 000 opérations (soit environ 72 opérations
 L’AFT est dépendante pour la bonne exécution de ses opérations des diligences mises en place par ses contreparties et ses partenaires. C’est pourquoi il est difficile de fixer des objectifs précis pour cet indicateur. Néanmoins, les actions engagées par l’agence ainsi que celles qu’elle continuera à mener devraient permettre de diminuer l’occurrence des incidents les plus fréquemment constatés. C’est ainsi que l’AFT a introduit depuis plusieurs années parmi les critères servant à l’évaluation de ses banquiers un indicateur qui pend en compte la qualité d’exécution opérationnelle des opérations.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Premier sous-indicateur : nombre des incidents qui dégradent le niveau du compte à la Banque de France C’est le cas typique – heureusement très rare – d’une contrepartie qui n’honorerait pas en temps et en heure ses engagements financiers. Cet indicateur est resté stable (11 incidents en 2009 contre 10 en 2008) malgré un quasi doublement du nombre d’opérations traitées par l’agence (18 038 opérations en 2009 contre 9 802 en 2008). Deuxième sous-indicateur : nombre des incidents qui ne dégradent pas ou qui peuvent même améliorer le solde du compte à la Banque de France Ces incidents ne présentent pas un degré de gravité aussi élevé mais reflètent néanmoins un dysfonctionnement (c’est le cas mentionné ci-dessus de non-livraison de titres pour une opération de pension livrée). L’AFT se retrouve en fin de journée avec un solde supérieur à ce qu’elle avait anticipé et ne peut pas toujours replacer les fonds ou le fait à des conditions financières moins favorables. Pour l’AFT, le suivi de ces incidents est déjà pris en compte pour alimenter d’une manière objective le dialogue avec les SVT sur la qualité du service qu’ils fournissent : il est clair que celui qui est à l’origine d’un nombre plus élevé que les autres d’incidents n’est pas en situation de fournir une prestation de qualité optimale. La stabilité des occurrences (34 en 2009 contre 36 en 2008) cache des évolutions contrastées. L’année 2009 a connu une augmentation du nombre de non-livraison de titres sur opérations de pensions livrées (18 contre 7 en 2008). Ces incidents n’ont pas eu d’impact sur la rémunération du compte qui s’en est trouvé même améliorée dans la grande majorité des cas. Cette hausse des incidents s’explique par la forte activité constatée sur les opérations de pensions livrées dont le nombre a doublé sur l’année. En revanche, les incidents sur appels de marges ont fortement diminué passant de 29 en 2008 à 16 en 2009. Troisième sous-indicateur : nombre des incidents liés aux systèmes pris au sens large Il peut s’agir de panne ou de mauvais fonctionnements des systèmes internes d’information de l’AFT, de problèmes liés aux systèmes de place (Euroclear) ou d’un mauvais fonctionnement de l’informatique de la Banque de France. Afin d’améliorer la qualité de l’information ces indicateurs ont été légèrement modifiés et enrichis : les types d’incidents possibles ont été détaillés et, le cas échéant, leur impact financier quantifié. Ces incidents sont en baisse (3 en 2009 contre 8 en 2008). Ils proviennent essentiellement de problèmes de connexion aux applicatifs de la Banque de France, aux systèmes de place (Euroclear) et aux applicatifs internes à l’AFT.
 
@@ -756,7 +723,6 @@ Précisions méthodologiques
 Nombre d’incidents ou infractions au cahier interne de procédures : Cet indicateur permet un suivi qualitatif et quantitatif de ces différents incidents classés selon les trois catégories suivantes : – non-respect des règles d’habilitation et de délégation ; – dépassement des limites de risques ; – non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 41 -->
 
 Notation externe du contrôle interne : Cette évaluation de l’adéquation du dispositif existant aux dispositions réglementaires en vigueur dans les établissements financiers porte sur les domaines suivants : – système de contrôle des opérations et des procédures internes ; – organisation comptable et traitement de l’information ; – système de mesure des risques et des résultats ; – système de surveillance et de maîtrise des risques ; – système de documentation et d’information. Cette évaluation est transcrite par une note allant de 1 à 4 : note 1 le dispositif existant permet de couvrir de manière satisfaisante les risques identifiés engendrés par les opérations de l’agence ; note 2 le dispositif existant doit être complété afin de couvrir les risques identifiés ; note 3 le dispositif existant présente des faiblesses significatives nécessitant la mise en place d’actions correctrices sans délai afin de couvrir les risques identifiés ; note 4 le dispositif existant ne permet pas de couvrir les risques identifiés engendrés par les opérations de l’agence.
 
@@ -773,7 +739,6 @@ Notation externe du contrôle interne : Cette évaluation de l’adéquation du 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -817,7 +782,6 @@ Pour 2010. Les éléments du besoin de financement n’ont pas évolué par rapp
 (1) loi de finances rectificative du 7 mai 2010. * une variation positive correspond à une diminution du solde du compte ; une variation négative correspond à une augmentation.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2011 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 43 -->
 
 #### CONTEXTE FINANCIER
 
@@ -889,7 +853,6 @@ Taux à long terme. Dans un contexte de crise sur les dettes souveraines de cert
 En 2010, les taux à 10 ans français devraient s’établir à moins de 3,2 % en moyenne annuelle. Pour 2011, le scénario retenu pour la prévision repose sur les anticipations du consensus forecast de septembre 2010, soit un taux de 3,1 % à la fin septembre 2011. Malgré la remontée attendue au cours des douze prochains mois (de 2,55 %, observé début septembre 2010, à 3,1 % treize mois plus tard), le taux annuel moyen devrait s’établir, grâce à l’acquis de 2010, à 3,0 % seulement. Sachant que l’impact des variations de taux sur la charge budgétaire de la dette à moyen et long terme n’est totalement constitué que l’année suivant l’émission, la baisse des taux enregistrée en 2010 ne produit ses pleins effets qu’à compter de 2011.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Taux d’intérêt souverains à long terme taux harmonisé (10 ans environ) défini dans les critères de convergence, en %
 
@@ -1010,7 +973,6 @@ En 2011, la charge nette de la dette, hors opérations de swaps, atteindrait 45,
 Charge nette de la dette (1) loi de finances rectificative du 9 mars 2010.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2011 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 45 -->
 
 ACTION 01 – DETTE NÉGOCIABLE
 
@@ -1133,7 +1095,6 @@ Pour les dettes reprises, la baisse attendue des charges provient, en l’absenc
 (1) loi de finances rectificative du 9 mars 2010.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 N’étant plus alimentée par des émissions nouvelles depuis 1999, l’encours de la dette non négociable diminue régulièrement. Une dotation de 3 M€ est prévue pour 2011.
 
@@ -1189,7 +1150,6 @@ Impact d’une hausse générale des taux de 1% sur la charge de la dette négoc
 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2011 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 47 -->
 
 ENCOURS DE LA DETTE NÉGOCIABLE
 
@@ -1240,7 +1200,6 @@ Rémunération des appels de marge sur swaps – 10 10
 * comptée négativement s’il s’agit d’un produit net. Coupons courus à l’émission. Les recettes de coupons courus à l’émission proviennent du fait que l’État émet plusieurs fois, à des fins de liquidité, des titres qui présentent des caractéristiques semblables (de durée, de taux d’intérêt, de date de paiement du coupon, ...). La technique d’assimilation a pour conséquence que, l’année de leur émission, ces titres sont détenus par les investisseurs moins de 12 mois avant le paiement du premier coupon plein. Le porteur restitue dès lors à l’État, dès l’achat, la fraction des intérêts qui correspond à la période de non-détention des titres. Payer un coupon « couru » revient pour le porteur à acheter le droit de recevoir un coupon « plein » à la date anniversaire du titre et à restituer par avance un trop-perçu d’intérêts. Leur montant est mécaniquement lié aux opérations d’émission. Produits de trésorerie. Les produits de trésorerie proviennent, pour l’essentiel, des placements sur les marchés financiers des excédents temporaires de trésorerie. Ces placements sont liés à la relative rigidité des calendriers d’émission (hebdomadaires) et des durées (non ajustables au jour près) des instruments d’endettement de court terme utilisés pour la gestion de la trésorerie. Tout endettement supérieur au strict besoin engendre ainsi une recette de placement. Contrats d’échange de taux (swaps). Même s’il n’est pas retracé dans le budget général sur le programme 117, le résultat budgétaire des contrats d’échange de taux d’intérêt (swaps) participe de la charge nette de la dette. Fin août 2010, le portefeuille de swaps s’élève à 16,8 Md€. Depuis l’été 2002, aucun nouveau swap visant à réduire la durée de vie moyenne de la dette n’a été conclu, le programme ayant été suspendu en raison des conditions de marché.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2011 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 49 -->
 
 <!-- tableau id=p049-t173 pages=49 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1276,7 +1235,6 @@ Rémunération des appels de marge sur swaps – 10 10
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 ANALYSE DES COÛTS PLF 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1352,7 +1310,6 @@ MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES Trésorerie de
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2011 Charge de la dette et trésorerie de l’État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 117 51 -->
 
 #### OBSERVATIONS
 
@@ -1383,7 +1340,6 @@ A ce stade, il peut par ailleurs être remarqué que les coûts de la fonction s
 # PROGRAMME 114
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2011 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 53 -->
 
 #### PROGRAMME 114
 
@@ -1401,7 +1357,6 @@ A ce stade, il peut par ailleurs être remarqué que les coûts de la fonction s
 <!-- /sommaire -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1424,7 +1379,6 @@ La concurrence internationale se manifeste directement entre entreprises, mais �
 Pendant l’année 2009, la Coface a, comme les années précédentes, fait évoluer ses garanties pour mieux les adapter aux demandes des entreprises. Elle a mené, sous l’impulsion de la DG Trésor, une politique contra-cyclique afin de pallier les défaillances de marché et notamment le tarissement des financements des flux commerciaux pour les grands projets d’infrastructures.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2011 PROJET ANNUEL DE PERFORMANCES Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 55 -->
 
 Les principales réformes ont porté sur les points suivants :
 
@@ -1443,7 +1397,6 @@ Coface avec la garantie de l’État, a permis à la Coface d’offrir deux nouv
 L’activité de l’année 2009 contraste sensiblement avec celle de l’exercice précédent. Le montant total des contrats conclus faisant l’objet d’une garantie Coface (20,1 Mds€ contre 7,5 Mds€ en 2008) a connu une hausse spectaculaire de +169%. Au 31 décembre 2009, l’encours total Coface bénéficiant de la garantie de l’État s’établissait à 53 Mds€ contre 42,3 Mds€ à la fin 2008. Le résultat technique de l’assurance crédit (positif) s’est élevé en 2009 à 1 139 M€ (contre 2 411 M€ en 2008). Il se décompose en 179 M€ de primes, 973 M€ de récupérations (en nette baisse par rapport à 2008 où elles étaient de 2 271 M€) et 13 M€ d’indemnités. L’essentiel des récupérations provient, comme chaque année, des accords de consolidation de dettes (916 M€ en 2009). Assurance prospection : l’assurance prospection assure les entreprises contre le risque d’échec de leur prospection à l’étranger. Le dispositif d’assurance prospection a connu une réforme importante en juin 2009 (élargissement de la définition des entreprises innovantes, éligibilité des entreprises de taille intermédiaire, diminution de la prime, accélération du processus d’instruction) dont l’objectif était de doubler le nombre d’entreprises accompagnées pour atteindre 10 000 assurés en 2012. Les premiers résultats ont été enregistrés fin 2009 avec une progression notable des demandes de garanties reçues (+11% par rapport à 2008), des montants garantis (+35%) et du nombre des entreprises assurées qui s’établissait à 6 462 à fin 2009. Garantie de change : Les garanties délivrées dans le cadre de la procédure de change ont pour objet de garantir à l’entreprise exportatrice un cours de change déterminé dès la remise de l’offre (garantie Négociation) ou en phase finale de négociation (garantie Contrat). Dans tous les cas, l’assuré est couvert contre les variations du cours de la devise. Grâce à la mise en place de couvertures, cette garantie est gérée à l’équilibre avec un risque budgétaire maîtrisé. La comparaison avec 2008 est peu représentative car cet exercice était associé à une augmentation spectaculaire du nombre de demandes (+36,5%) par rapport à l’exercice précédent. Avec un nombre d’agréments délivrés qui s’établit à 512 fin 2009, le nombre de risques nés affiche un retour à des valeurs comparables à celles de 2007 (437) et 2006 (438), contre 582 en 2008. Le montant des encours à fin 2009 s’élevait à 1,2 Md€. En 2009, 18 des 112 entreprises ayant bénéficié d’une garantie de change sont des PME au sens européen. Stabilisation de taux d’intérêt : le flux de nouveaux crédits stabilisés atteint 2 507 M€ en 2009, en baisse par rapport à 2008 (3 700 M€). La procédure a dégagé un résultat net positif de 114  M€ en 2009 (écart entre les différentiels de taux à payer et les couvertures). La baisse du flux de nouveaux crédits stabilisés s’explique par le niveau modéré des taux d’intérêt de marché qui permet aux emprunteurs de recourir à des couvertures de taux de marché (« swaps ») dans de bonnes conditions.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 Garanties du risque exportateur : les deux produits « garantie des cautions » et « garantie des préfinancements » permettent aux entreprises de réaliser les contrats qu’elles signent à l’export, lorsque l’acheteur exige la mise en place de cautions (restitution d’acomptes, bonne fin…), ou lorsque l’entreprise a besoin de préfinancements pour mener à bien ces contrats (achat d’équipements, de pièces, recrutement…). Au 31 décembre 2009, le montant des nouvelles enveloppes agréées s’élève, après quotité garantie, à 1 311 M€ pour les cautions (843 M€ fin 2008) et 138 M€ pour les préfinancements (42 M€ fin 2008). Ces enveloppes ont été effectivement utilisées à hauteur de 608 M€ pour les cautions et de 27 M€ pour les préfinancements. L’encours en vigueur à la fin 2009 était de 2 Mds€ pour les cautions (1,1 Md€ en 2008) et de 111 M€ pour les préfinancements (77 M€ en 2008). Cette forte augmentation traduit la montée en puissance de la demande suite à la réforme de novembre 2008 en réponse à la crise. Les garanties décrites dans l'action 4 constituent le principal moyen d'intervention au service de la politique de développement international de l'économie française menée par la direction générale du Trésor. Ces dispositifs de garantie sont utilisés de façon continue et pilotés directement par la direction générale du Trésor. Ainsi, afin de mesurer l'efficacité de ces instruments, des indicateurs de performance ont pu être définis pour l'action 4. La performance des dispositifs de garantie décrites dans les autres actions doit être évaluée dans le cadre des politiques très diverses qui les sous-tendent, car ces garanties ont en général une portée temporaire ou marginale rapportée aux autres moyens d'action de ces politiques. Trois objectifs sont définis pour rendre compte de la performance de l’action « Développement international de l’économie française ». Le premier est lié à l’assurance crédit, et consiste à assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis. Le second concerne la garantie de change, et vise à satisfaire la demande des entreprises en couverture de risque de change, sous la contrainte de la gestion à l’équilibre de la procédure. Cette contrainte de gestion à l’équilibre à moyen terme de la procédure découle de nos engagements internationaux. Le dernier objectif est d’encourager les entreprises françaises à prospecter les marchés extérieurs, par le biais de l’assurance prospection. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1461,7 +1414,6 @@ Garanties du risque exportateur : les deux produits « garantie des cautions » 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 57 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1506,7 +1458,6 @@ Garanties du risque exportateur : les deux produits « garantie des cautions » 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1549,7 +1500,6 @@ Garanties du risque exportateur : les deux produits « garantie des cautions » 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 59 -->
 
 <!-- tableau id=p059-t237 pages=59 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1562,7 +1512,6 @@ Garanties du risque exportateur : les deux produits « garantie des cautions » 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1592,7 +1541,6 @@ Action n°04 (53,89%)
 Action n°05 (32,95%)
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 61 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1619,7 +1567,6 @@ Le programme présente les dépenses budgétaires qui découlent de la mise en j
 - Modalités de gestion du programme Le programme est piloté par le directeur général du Trésor. Les budgets opérationnels de programme (BOP) sont au nombre de deux : l’un confié au service des affaires bilatérales et de l’internationalisation des entreprises (crédits relatifs aux procédures de la Coface bénéficiant de la garantie de l’État et à la stabilisation de taux Natixis), l’autre au secrétariat général de la DG Trésor (pour l’ensemble des autres procédures).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### RÉCAPITULATION DES ACTIONS
 
@@ -1634,7 +1581,6 @@ ACTION n° 04 : Développement international de l’économie française
 ACTION n° 05 : Autres garanties
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 63 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -1655,7 +1601,6 @@ Cette action peut être amenée à supporter les dépenses liées à la mise en 
 - Le logement : en application des dispositions de l’article 34 de la loi de finances pour 2006, à compter du 1er janvier 2006, l’État a repris le Fonds de garantie à l’accession sociale, et en contrepartie, a reconnu le principe d’une créance conditionnelle des établissements de crédits distributeurs de prêts garantis au titre des engagements souscrits par la société de gestion de ce Fonds antérieurement à cette reprise. Ces engagements concernent notamment la garantie des prêts à l'accession sociale (PAS) et de certains prêts à taux zéro (PTZ) des générations antérieures à 2007. Par ailleurs, l’Etat continue à garantir ces prêts pour ce qui concerne les générations de 2007 et au-delà. Dans le cadre de son action en faveur du logement, l’État a également pu encourager l’accession à la propriété ou la rénovation du logement en accordant sa garantie à différents prêts spéciaux ainsi qu’aux prêts complémentaires consentis aux fonctionnaires par le Crédit foncier de France et le Comptoir des entrepreneurs, devenu Entenial, pour la construction, l’acquisition ou l’amélioration d’immeubles à usage principal d’habitation. Enfin, l’État a également décidé d’accorder sa garantie, sous certaines conditions, aux éco-prêts à taux zéro, institués par l’article 99 de la loi de finances pour 2009, ayant vocation à financer des travaux d’amélioration de la performance énergétique globale de logements achevés avant le 1er janvier 1990 et utilisés ou destinés à être utilisés en tant que résidence principale. L'évolution des dépenses sur cette action est liée d'une part au protocole sur la créance conditionnelle qui a d'ores et déjà fixé les dépenses 2009 (22,2 M€), 2010 (22,9 M€) et 2011 (23,6M€) et aux prévisions de sinistres résultant de l'évolution du marché immobilier pour les sinistres sur les prêts à l'accession sociale et prêts à taux zéro garantis. Compte tenu du contexte économique actuel, de l’évolution des prix immobiliers et du niveau d’indemnisation des sinistres d’ores et déjà pris en charge par l’État au cours des six premiers mois de l’année 2009, les prévisions de sinistres sont évaluées à 5 M€ en 2011.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 - Le financement des régimes de l’assurance chômage : la garantie de l’État avait été accordée à certains emprunts contractés par l’Unédic, dans le but d’abaisser ses coûts de financement. Le dernier prêt (2,2 Mds€) qui bénéficiait de cette garantie a été entièrement remboursé en février 2010.
 
@@ -1688,7 +1633,6 @@ Cette action retrace les dépenses liées à la mise en jeu de la garantie de l�
 Dans la limite d’un montant global fixé chaque année, la CFDI et le CEPME ont consenti à la demande de l’État des prêts, en leur nom et sur leurs ressources, aux entreprises industrielles et commerciales du secteur concurrentiel, désignées par le ministre de l’économie, de l’industrie et de l’emploi ou dans des conditions fixées par celui-ci. Ces prêts bénéficiaient de la garantie de l’État. Par ailleurs, ces mêmes organismes ont également bénéficié de la garantie pour leurs ressources. Ces dispositifs sont, aujourd’hui, en gestion extinctive ; l’action ne retrace, les concernant, que les suites de garanties anciennes.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 65 -->
 
 #### ACTION n° 04 Développement international de l’économie française
 
@@ -1705,7 +1649,6 @@ L’assurance-crédit consiste à couvrir les exportateurs, à long terme ou à 
 - le risque de crédit : la Coface assure la banque contre le risque de non-remboursement du crédit octroyé à l’acheteur étranger. L'expression « risque de crédit » recouvre en pratique deux risques successifs : celui de non- paiement et celui de non transfert. Pour un acheteur public, le risque de crédit se matérialise par un événement politique ou catastrophique. Dans le cas d'un acheteur privé, il faut y ajouter le risque commercial (carence du débiteur ou insolvabilité). Ce risque correspond à la part la plus importante des garanties délivrées.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 Les garanties publiques concernent essentiellement les grands contrats de biens d'équipement dans les pays en développement ou en transition, qui nécessitent un financement à moyen et long terme ou une assurance contre le risque politique. Les engagements internationaux de la France imposent à l’État de ne garantir que les risques non assurables par le marché, c’est-à-dire ceux qui sont les plus volatils ou les plus incertains. La Coface a couvert en 2009 34% des livraisons d’Airbus (contre 22% en 2008). Les garanties pour des équipements de défense jouent un rôle important dans ce secteur, le risque d’embargo ne pouvant être assuré par le marché.
 
@@ -1720,7 +1663,6 @@ L’assurance prospection permet de couvrir les entreprises contre le risque d�
 Ainsi, cette procédure s’adresse aux entreprises implantées en France, ayant un chiffre d’affaires inférieur à 500 M€ et dont les prestations sont majoritairement d’origine française. Le contrat se déroule en deux étapes : une période de garantie (4 ans maximum) pendant laquelle la Coface indemnise les frais de prospection, suivie d’une période d’amortissement (au moins égale à la période de garantie plus une année) pendant laquelle la Coface effectue des récupérations sur le chiffre d’affaires réalisé sur la zone. L’assiette de la garantie qui détermine le calcul des indemnités versées à l’entreprise est constituée du solde entre les dépenses engagées et une fraction des recettes d’exportations fixée contractuellement sur lequel est appliquée une quotité garantie (65 % ou 80 %). Cette quotité garantie est majorée (80 %) pour les entreprises innovantes, entendues au sens large (appartenance de l’entreprise à un pôle de compétitivité à vocation mondiale, enregistrement d’un brevet au cours des trois dernières années, bénéfice du crédit d’impôt recherche, classement FCPI) et les entreprises présentant un bon historique de remboursement dans le cadre de la procédure (« meilleurs utilisateurs »). La prime perçue annuellement par la Coface est égale à 2 % du budget annuel garanti.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 67 -->
 
 Les dépenses couvertes par la garantie sont de natures variées : participation à des salons, création ou renforcement d’un service export, création d’une filiale commerciale, prestations de conseil, adaptation des produits, etc. L’instruction des dossiers est confiée à la Coface. Pour les demandes de budget annuel inférieures ou égales à 50 000 €, l’instruction du dossier intervient dans un délai de 48 heures (procédure accélérée). Dans les autres cas, l’instruction est réalisée dans un délai de 20 à 30 jours. La Commission des garanties est saisie dès lors que l’activité est militaire ou que le budget annuel moyen proposé d’un dossier (renouvellement ou prise en garantie) est supérieur à 300 000 €. 3 – Garantie de change
 
@@ -1731,7 +1673,6 @@ Cette garantie couvre les entreprises contre la dérive des prix de revient pour
 Natixis assure pour le compte de l’État une dizaine de missions issues des activités de soutien et de financement des exportations françaises de l'ancien Crédit National et de l'ancienne Banque française du commerce extérieur (BFCE). Ces procédures peuvent être financées sur des ressources de l’État, sur des ressources propres de Natixis, avec la garantie de l’État, ou sans mobilisation de ressources mais avec la garantie de l’État (stabilisation de taux et swaps de couverture). La loi de finances rectificative pour 2005 (n° 2005-1720 du 30 décembre 2005, article 116) a reconduit la prise en charge de ces missions après le 31 décembre 2005. La procédure de soutien public au financement de crédits consentis en euros ou en devises, d’une durée supérieure ou égale à deux ans, permet de proposer à un emprunteur étranger, dès le stade de l'offre du contrat commercial, un taux fixe défini par les autorités françaises selon les règles de l'arrangement OCDE sur les crédits à l'exportation. Pour être éligibles à la procédure, ces crédits doivent obligatoirement bénéficier d'une garantie de la Coface. Natixis est mandatée par l’État pour stabiliser le taux des ressources bancaires, plus précisément pour prendre en charge (ou recevoir) le différentiel entre le taux du crédit (taux fixe) et le coût de la ressource bancaire (taux du marché monétaire à 3 mois pour les crédits en euros et à 6 mois pour les crédits en devises), majoré d'une marge définie par l’État. Au titre de cette procédure, Natixis est membre de la commission des garanties et du crédit au commerce extérieur. En outre, dans le cadre de cette procédure qui induit un risque de taux pour l’État pendant toute la durée des crédits (l’État par l'intermédiaire de Natixis est payeur de taux variables à 3 ou 6 mois), Natixis en concertation avec la DG Trésor et conformément aux instructions de cette dernière peut procéder à la mise en place d'opérations de couverture de ce risque de taux par des contrats d’échange de taux variable en taux fixe (« swaps »).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### 6 – Garanties du risque exportateur.
 
@@ -1755,10 +1696,8 @@ Cette sous-action regroupe les produits « garantie des cautions » et « garant
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 69 -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1788,7 +1727,6 @@ La réalisation 2009 de l’indice moyen pondéré du stock s’établit à 2,92
 Un des critères principaux de sélection des dossiers est la concurrence au moment de l’appel d’offres. Sous cette condition, la Coface peut mettre en place une stratégie de couverture basée sur la mutualisation des dossiers et la mise en place de couverture par des instruments financiers. L’indicateur « position nette réévaluée » permet de s’assurer du respect de la contrainte de gestion à l’équilibre de la procédure, en mesurant la performance des couvertures mises en place. Elle représente la valeur au coût du marché du portefeuille de garanties (écart entre les couvertures mises en place et les obligations de paiements). Elle doit être supérieure ou égale à zéro.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 71 -->
 
 L’indicateur « nombre d’entreprises bénéficiant d’une garantie de change » reflète l’attrait de ce produit face aux exportateurs. Cet indicateur s’aligne sur l’objectif de réponse à la demande des entreprises, sous la contrainte d’une gestion prudente. Il peut cependant être impacté négativement par une baisse de cette demande. Le nombre de petites et moyennes entreprises ayant eu recours à l’assurance change est également indiqué car celles-ci constituent une cible privilégiée de ce produit.
 
@@ -1824,7 +1762,6 @@ Nombre d’entreprises ayant bénéficié d’au moins un contrat de garantie de
 L’assurance-prospection donne lieu à l’ouverture annuelle de crédits évaluatifs qui permettent de compenser les pertes du solde technique (reversements et primes – indemnités versées), le montant des créances définitivement irrecouvrables et les frais de gestion de la procédure. Le responsable de programme, par la sélection des dossiers, la définition des paramètres de garantie et la surveillance des délégations accordées à la Coface, s’assure que les garanties octroyées le sont dans des conditions qui permettent de maximiser l’effet de levier de la dépense et de limiter les risques de la procédure. Le premier indicateur retenu est le quotient des exportations générées par les prospections sur les indemnités versées aux entreprises. Il permet de prendre en compte sur la durée de vie entière de la garantie (période d’indemnisation plus période d’amortissement définies dans le contrat) le volume d’exportations entraîné par ce soutien. L’objectif de moyen terme est d’atteindre une valeur de 20 euros exportés par euro indemnisé. Le second indicateur choisi est le « taux de retour en fin de période de garantie ». Il concerne les contrats dont la période de garantie se termine contractuellement au cours de l’année considérée. Il permet de mesurer les retours de la prospection pendant les années où l’État soutient la prospection de l’entreprise, c'est-à-dire à la fin de l’échéancier d’indemnisation sur lequel se sont accordés l’entreprise et l’État. Cet indicateur traduit l’efficacité de l’intervention publique sur une période plus courte que le premier, et représente un indicateur de suivi intéressant, puisque l’État ne peut agir que pendant la période de garantie.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### INDICATEUR 3.1 : Effet de levier de l’assurance-prospection
 
@@ -1855,7 +1792,6 @@ Précisions méthodologiques
 Rapport entre la somme des chiffres d’affaires déclarés au cours de la période de garantie contractuelle multipliée par le taux d’amortissement considéré et la somme des dépenses prises en compte sur la même période multipliée par la quotité garantie, pour les contrats en fin de période de garantie au cours de l’année considérée. Source des données : Coface.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 73 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1885,7 +1821,6 @@ Rapport entre la somme des chiffres d’affaires déclarés au cours de la péri
 En application de l’article 10 de la loi organique, le programme supporte les charges liées aux appels en garantie de l’Etat et est doté de crédits évaluatifs. Il comporte donc exclusivement des crédits de titre 6, catégorie 65.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p074-t173 pages=74 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1917,7 +1852,6 @@ En application de l’article 10 de la loi organique, le programme supporte les 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 75 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1960,7 +1894,6 @@ La dotation de cette action correspond aux appels en garantie au titre de la pro
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p076-t143 pages=76 -->
 - **Titre** : Les dépenses de cette action se décomposent comme suit :
@@ -1980,7 +1913,6 @@ La dotation de cette action correspond aux appels en garantie au titre de la pro
 568 K€), - de l’évolution contrastée des prix immobiliers, il convient d’être prudent sur la prévision des sinistres au titre de 2011. 2) Prêts complémentaires aux fonctionnaires (PCF) : la garantie donnée par l’État au Crédit Foncier de France et au Comptoir des entrepreneurs (devenu Entenial) pallie la défaillance des emprunteurs bénéficiaires de prêts complémentaires aux fonctionnaires. Ces prêts garantis par l’État sont accordés en complément d’un prêt conventionné (les prêts PAP ayant été supprimés en 1995). La garantie de l’État est mise en jeu en application de l’article R 314-1 du code de la construction et de l’habitation et de la convention du 19 octobre 1999, modifiée par avenant du 16 octobre 2000, signée entre l’État et le Crédit Foncier de France. En raison du peu d’attrait de ces prêts, lié à un taux du prêt peu différent du taux du marché, le nombre de nouveaux prêts est extrêmement réduit. L’encours des PCF est passé de 8 M€ au 31 décembre 2008 à 4 M€ au 31 décembre 2009, soit une baisse de 50%. En 2009, la dépense liée aux PCF s’est élevée à 3 402 €. Toutefois, il reste encore un encours sain non négligeable qui peut se transformer en encours douteux. C’est pourquoi un crédit de 0,1 M€ est inscrit à titre évaluatif en 2011 pour pouvoir faire face à cette transformation. 3) Prêts aux rapatriés : Ce dispositif qui correspond aux prêts accordés aux rapatriés et garantis par l’État dans le cadre de la loi n° 87-549 du 16 juillet 1987, est en extinction. Cependant, il est prévu une dotation de 0,1 M€ en 2011 pour couvrir les éventuels appels en garantie, quand bien même aucune dépense n’est intervenue à ce titre en 2009.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 77 -->
 
 <!-- tableau id=p077-t147 pages=77 -->
 - **Titre** : ACTION n° 03 : Financement des entreprises et industrie
@@ -2029,7 +1961,6 @@ Aucune dépense n’est prévue pour cette action :
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p078-t143 pages=78 -->
 - **Titre** : Les crédits inscrits sur cette action pour 2011 se répartissent comme suit :
@@ -2054,7 +1985,6 @@ Ils devraient couvrir les appels émis au titre des procédures de garantie à l
 Ces deux garanties connaissent une montée en puissance depuis la réforme de novembre 2008. Ce coût reflète une faible augmentation des primes (+2,5 M€) mais des versements d’indemnités plus importants (+18 M€), avec des récupérations qui seront étalées dans le temps.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 79 -->
 
 <!-- tableau id=p079-t151 pages=79 -->
 - **Titre** : ACTION n° 05 : Autres garanties
@@ -2089,7 +2019,6 @@ Ces deux garanties connaissent une montée en puissance depuis la réforme de no
 1) Appels en garantie AFD : L’article 97 de la loi de finances pour 2007 dispose que « la garantie de l'Etat est accordée à l'Agence française de développement pour couvrir la contribution due par cette agence au titre du remboursement en principal et en intérêts de la première émission obligataire de la Facilité de financement internationale pour la vaccination pour un montant maximal de 372,8 M€ courants. Cette garantie s'exerce dans le cas où le montant de l'annuité due par l'agence au titre de cette contribution est supérieur à la part des recettes annuelles du fonds de solidarité pour le développement attribuée, dans des conditions fixées par voie réglementaire, au financement de la contribution française à la Facilité de financement internationale pour la vaccination, dont le montant est constaté par le comité de pilotage de ce fonds. » En vertu de cette disposition, il est demandé 6,6 M€ de crédits (AE=CP) en 2011 au titre de la garantie par l’Etat de la couverture par l’AFD du remboursement de la première émission obligataire de la Facilité de financement internationale pour la vaccination (IFFIm). 2) Appels en garantie BEI : une dotation de 3 M€ est prévue pour les appels en garantie émis par la Banque Européenne d’Investissement (BEI) au titre de prêts sinistrés. 3) Autres appels en garantie : une dotation de 65,3 M€ est prévue pour le provisionnement, sur l’ensemble des actions du programme, d’appels en garantie non connus à ce stade.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 ANALYSE DES COÛTS PLF 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2160,7 +2089,6 @@ Autres garanties
 ÉCONOMIQUE ET FINANCIÈRE
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2011 Appels en garantie de l’État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 114 81 -->
 
 <!-- tableau id=p081-t171 pages=81 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2196,7 +2124,6 @@ Le programme « Appels en garantie de l’État » est constitué des crédits �
 - L’expertise d’autres ministères ou organisations peut également être sollicitée au cas par cas : ministère de l’alimentation, de l’agriculture et de la pêche, ministère du travail, de la solidarité et de la fonction publique, ministère de l’écologie, de l’énergie, du développement durable et de la mer… L’octroi de garanties participe d’une problématique plus générale de financement de l’économie et de certains secteurs. C’est une modalité d’intervention diffuse et partagée au sein de la DGT qu’il est donc difficile de quantifier par une analyse de coûts au sein des différents services en dehors de ceux dont il s’agit du moyen exclusif sinon principal d’intervention. Ainsi, à des fins de simplification, les ETP pris en compte pour l’analyse des coûts de ce programme correspondent aux effectifs du bureau « assurance crédit ». Les effectifs de la direction du budget sont rattachés à ses missions générales. Il est également considéré que l’intervention des autres services sur le programme ne correspond pas à une part majoritaire de leurs activités et que la masse salariale correspondante ne fait pas l’objet d’un déversement. Les crédits de personnel du bureau « assurance crédit » déversés sur le programme proviennent du programme « Stratégie économique et fiscale » calculés au prorata des effectifs contribuant à la mise en œuvre du programme.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 ANALYSE DES COÛTS PLF 2011 -->
 
 #### FONCTIONS DE SOUTIEN ET MODALITES DE VENTILATION DES CRÉDITS
 
@@ -2211,7 +2138,6 @@ Tirant les enseignements de l’exercice précédent, le responsable du programm
 # PROGRAMME 145
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2011 Programme n° 145 Épargne 85 -->
 
 #### PROGRAMME 145
 
@@ -2229,7 +2155,6 @@ Tirant les enseignements de l’exercice précédent, le responsable du programm
 <!-- /sommaire -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Épargne Programme n° 145 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2276,7 +2201,6 @@ tel est l’objectif visé par la fiscalité de l’assurance-vie destinée à e
 #### INDICATEUR 2.1 Résultat net du fonds d’épargne
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2011 PROJET ANNUEL DE PERFORMANCES Programme n° 145 Épargne 87 -->
 
 #### OBJECTIF 3 Stimuler le développement de l’épargne individuelle à long terme afin de contribuer au financement de l’économie
 
@@ -2285,7 +2209,6 @@ tel est l’objectif visé par la fiscalité de l’assurance-vie destinée à e
 #### INDICATEUR 3.2 Rapport des placements finançant les entreprises sur le total des placements des compagnies d’assurance dans le cadre des contrats d’assurance vie gérés
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2312,7 +2235,6 @@ tel est l’objectif visé par la fiscalité de l’assurance-vie destinée à e
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 89 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2337,7 +2259,6 @@ tel est l’objectif visé par la fiscalité de l’assurance-vie destinée à e
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p090-t237 pages=90 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2352,7 +2273,6 @@ tel est l’objectif visé par la fiscalité de l’assurance-vie destinée à e
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 91 -->
 
 #### DÉPENSES FISCALES2
 
@@ -2510,15 +2430,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 91 -->
 
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p094-t458 pages=94 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -2537,7 +2454,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 145 Épargne 95 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2558,7 +2474,6 @@ Action n°01 (99,56%)
 Action n°02 (0,44%)
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Épargne Programme n° 145 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -2585,7 +2500,6 @@ Le programme comprend deux actions :
 - Instruments de financement du logement : divers instruments de soutien au financement du logement donnent lieu à une dépense budgétaire. Il s’agit essentiellement de dispositifs en extinction, dont l’impact budgétaire diminue tendanciellement chaque année, sauf circonstances particulières.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 145 Épargne 97 -->
 
 #### Données relatives à l’épargne des ménages
 
@@ -2636,7 +2550,6 @@ Précisions méthodologiques : Pour les données 1 à 3, il s'agit pour 2009 des
 - données 6 et 7 : AFG (association française de gestion financière) - donnée 8 : Banque de France - donnée 9 : rapport annuel du fonds d'épargne.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Épargne Programme n° 145 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 <!-- tableau id=p098-t131 pages=98 -->
 - **Titre** : Évolution de la répartition de l'épargne des ménages
@@ -2659,7 +2572,6 @@ ACTION n° 01 : Épargne logement
 ACTION n° 02 : Instruments de financement du logement
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 145 Épargne 99 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -2674,7 +2586,6 @@ L’action porte sur le dispositif d’épargne logement, piloté par la directi
 Cette action retrace l’intervention de l’État au niveau des prêts du secteur aidé du Crédit Foncier de France et des prêts conventionnés gérés par la Société de Gestion du Fonds de Garantie de l’Accession Sociale à la propriété (SGFGAS), l’ensemble de ces prêts concourant à l’amélioration de l’accession à la propriété. Cette action finance principalement des bonifications et commissions de gestion de prêts à l’accession individuelle accordées dans le cadre de dispositifs aujourd’hui abandonnés ainsi que des frais de gestion et de contrôle des prêts conventionnés gérés par la SGFGAS. Les partenaires de l’État sont le Crédit Foncier de France, la Compagnie de financement foncier (société de crédit foncier créée en application des articles L.515-13 et suivants du code monétaire et financier, filiale du Crédit Foncier de France) qui reçoit les bonifications et commissions de gestion de l’État pour mener à bien ses actions, ainsi que la SGFGAS pour les frais de contrôle des prêts conventionnés. L’État assure également d’éventuelles dotations d’équilibre du fonds de garantie des prêts aidés gérés par le Crédit foncier. Présentation des dispositifs - Prêts spéciaux du Crédit Foncier de France
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Épargne Programme n° 145 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 Les prêts spéciaux du CFF sont constitués de prêts des régimes antérieurs à 1977 et de prêts accordés en outre-mer, ces prêts bénéficiant de bonifications d’intérêts. Ce dispositif est en voie d'extinction.
 
@@ -2687,7 +2598,6 @@ Il s'agit des bonifications d’intérêts sur les prêts aidés pour l'accessio
 Les primes à l'amélioration de l'habitat rural sont accordées aux propriétaires occupants qui effectuent des travaux d'amélioration dans les logements qui constituent leur résidence principale. Les subventions pour suppression de l'insalubrité sont accordées aux personnes physiques qui effectuent des travaux tendant à remédier à l'insalubrité des logements qu'elles possèdent à titre de résidence principale depuis plus de 2 ans. Elles sont payées à leurs bénéficiaires par le Crédit Foncier de France (CFF), pour le compte de l'État, au vu des décisions de paiement qui lui sont adressées par le Directeur départemental des territoires ou le Préfet de Paris. La ligne budgétaire comprend aussi les frais de gestion supportés par le CFF pour cette mission. Pour les primes et subventions accordées depuis 2002, l'agence nationale de l’habitat (ANAH) est chargée de leur versement. Seules les décisions de paiement de primes et subventions accordées avant fin 2001 sont donc financées par le programme 145 « Épargne ».
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 101 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2704,7 +2614,6 @@ Ainsi :
 - Certains autres dispositifs d’épargne décrits dans le programme ont également pour finalité de faciliter l’accession à la propriété en incitant les ménages à un comportement d’épargne qui leur permette de constituer un apport personnel avant d’emprunter (comme le PEL) ou en octroyant des prêts conventionnés à des ménages sous certaines conditions de ressources, leur permettant de bénéficier des aides personnelles de logement. La dépense budgétaire liée à l’épargne logement (paiement des primes) dépend essentiellement de la décision des détenteurs de PEL de clôturer ou non leur plan et de la manière dont ils l’utilisent. Le taux de transformation des dépôts d’épargne-logement en prêts (indicateur n°1.3) permet de mesurer dans quelle proportion ces produits sont utilisés conformément à leur vocation première (financer principalement l’acquisition d’une résidence principale ou la réalisation de travaux).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### INDICATEUR 1.1 : Pourcentage des ressources du fonds d’épargne employé au financement du logement social
 
@@ -2754,7 +2663,6 @@ Précisions méthodologiques
 Sources des données : les données sont fournies par les banques, via les statistiques trimestrielles sur l'épargne - logement qu'elles sont tenues de transmettre à la direction générale du Trésor. Le premier sous-indicateur est construit en rapportant l'encours des prêts d’épargne logement (prêts PEL/CEL confondus) au 31 décembre de l'année N à l’encours des dépôts d’épargne-logement (encours PEL/CEL confondus) à la même date. Il compare l’utilisation des droits à prêt attachés aux PEL et aux CEL en termes d’encours de prêt (numérateur) à l’encours épargné sur les PEL et CEL (dénominateur) Il permet de mesurer l’évolution comparée des comportements d’épargne et de mobilisation des prêts d’épargne logement. Le deuxième sous-indicateur est construit en rapportant le nombre de prêts d’épargne logement accordés à partir d’un PEL au nombre de plans clôturés dans l’année. Cet indicateur est calculé à partir d’un échantillon de données, provenant des 8 principaux établissements de crédit.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 103 -->
 
 Le troisième sous-indicateur est le pourcentage des fonds libres utilisé par les banques pour financer du prêt à l'habitat. Les fonds collectés au titre de l'épargne logement sont destinés tout d'abord à financer les prêts d'épargne logement. L'encours des fonds libres d'épargne-logement, qui correspond à l'encours des dépôts diminué de l'encours des prêts, est affecté à des emplois intéressant la construction et définis limitativement. Ces fonds sont réservés en grande partie au financement de prêts hypothécaires aux particuliers (prêts conventionnés et autres types de prêts). OBJECTIF n° 2 : Veiller à l’équilibre financier des dispositifs d’épargne réglementée
 
@@ -2781,7 +2689,6 @@ Précisions méthodologiques
 Source des données : Fonds d’épargne. Mode de calcul : Résultat net tel que publié dans les comptes annuels du fonds d'épargne.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### OBJECTIF n° 3 : Stimuler le développement de l’épargne individuelle à long terme afin de contribuer au financement de l’économie
 
@@ -2816,7 +2723,6 @@ Précisions méthodologiques
 Sources des données : Les statistiques sont extraites  du rapport de la Fédération Française des Sociétés d’Assurance L’indicateur est construit comme suit : le numérateur est le montant des placements des compagnies d’assurance au titre des contrats d’assurance vie participant au financement des entreprises (actions, dettes, immobilier). Le dénominateur est le total des placements des compagnies d’assurance au titre des contrats d’assurance vie.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 105 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2831,7 +2737,6 @@ Sources des données : Les statistiques sont extraites  du rapport de la Fédér
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p106-t173 pages=106 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2867,12 +2772,10 @@ Sources des données : Les statistiques sont extraites  du rapport de la Fédér
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les dépenses liées à la mise en œuvre du programme Épargne sont annuelles. Les crédits sont donc programmés en AE = CP. Elles sont réalisées de la manière suivante : S'agissant de l'action n°1, chaque mois, le Crédit Foncier de France (CFF), chargé pour le compte de l'État de la liquidation des primes d’épargne-logement, adresse à la direction générale du Trésor sa prévision de dépense pour le mois suivant. Cette prévision est ajustée de l'excédent (ou du déficit) "Provision versée par l'État – Dépense effective du CFF" du mois précédent et des intérêts éventuels.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 107 -->
 
 Après vérification, l'État verse en fin de mois au CFF une avance pour le paiement des primes du mois suivant, correspondant au montant prévu et ajusté. S'agissant de l'action n°2, les dépenses sont réalisées en compensation exacte des frais encourus par les établissements pour la réalisation de la mission que leur a confiée l'État, sur la base des factures qu'ils présentent à la direction générale du Trésor. La dépense liée au paiement des bonifications sur des contingents de prêts très anciens, en extinction, est réalisée sur le même mode que celui des primes d’épargne-logement, décrit ci-dessus. Les 25 € qui apparaissent dans la rubrique « solde des engagements non couverts par des paiements au 31/12/2009 » correspondent à un engagement qui avait été fait fin 2008 de 1 162 500 025 € pour un paiement de 1 162 500 000 € suite à une erreur technique dans ACCORD. Ces 25 € ont été clôturés en 2010.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2910,7 +2813,6 @@ Indépendamment de nouveaux développements informatiques, les frais de gestion 
 Dès 2002, le Crédit Foncier de France a été amené à réaliser de nombreux développements informatiques afin de tenir compte, dans un premier temps, de l’évolution réglementaire engendrée par la loi n° 2002-1575 du 30 décembre 2002 de Finances pour 2003, au titre de laquelle le versement de la prime est désormais subordonné à la souscription obligatoire d’un prêt immobilier pour toutes les générations de plan d’épargne logement ouverts à compter du 12 décembre 2002. Dès 2005 et ce jusqu’en 2008, des travaux informatiques supplémentaires ont été menés pour répondre, dans un second temps, aux demandes de l’administration en matière de renforcement du contrôle des homonymies intrabancaires et interbancaires concernant le PEL. L’homonymie, telle qu’interdite - sauf exceptions - par les articles R.315-5 et R.315-26 du code de la construction et de l’habitation, consiste pour un même titulaire en une double détention de PEL ou de CEL pendant une même période d’une durée supérieure à 30 jours et ayant donné lieu au versement de deux primes. Jusqu’au 30 novembre 2008, les homonymies interbancaires et intrabancaires étaient détectées chaque fin de mois, après paiement des primes aux établissements de crédits. Seules les homonymies intrabancaires pouvaient alors faire l’objet d’une restitution de la seconde prime versée indûment.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 109 -->
 
 Or, depuis fin 2008, le contrôle de l’ensemble des homonymies (intra et interbancaires) relatives aux PEL se fait a priori, préalablement au paiement de la prime. Ainsi, à compter du 1er décembre 2008 :
 
@@ -2949,7 +2851,6 @@ L’action porte sur le dispositif d’épargne logement, piloté par la directi
 Elle n’est donc pas directement maîtrisable car elle dépend des droits à prêts et des intérêts acquis pendant la phase d’épargne dans les conditions définies à l’ouverture du plan ou du compte, et de la décision de l’épargnant, qui peut être influencée par de nombreux facteurs (évolution du marché immobilier, arbitrage avec d’autres produits d’épargne…).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p110-t135 pages=110 -->
 - **Titre** : TRANSFERTS AUX MÉNAGES
@@ -2980,7 +2881,6 @@ Ainsi :
 - les taux de clôture des PEL en 2009 (soit 14,85%) enregistre une très nette diminution par rapport à celui de 2008 (19,50%) et 2007 (19,96%), se concrétisant ainsi par une baisse en 2009 du montant de primes payées (1,4 Mds€ en 2007, 1,5 Mds€ en 2008 et 851 M€ en 2009). Indépendamment des facteurs économiques ou conjoncturels qui influencent les épargnants dans leur décision de clôturer ou non leur PEL, voire de souscrire ou non un prêt immobilier, les clôtures de PEL à un moment donné doivent « mécaniquement » enregistrer une baisse, dès lors que des générations importantes de PEL ont d’ores et déjà dans le passé été clôturées ;
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 111 -->
 
 - l’exécution constatée au 1er semestre 2010 confirme la tendance à la baisse : le montant de primes payées s’élève à 302,80 M€ contre 583,15 M€ au cours de la même période en 2009 ;
 
@@ -3007,7 +2907,6 @@ Le montant total inscrit pour cette action est ainsi égal à 1 116 535 993 €.
 [^4]: 4 Au 10ème anniversaire du PEL, sont soumis aux prélèvements sociaux les intérêts capitalisés depuis l’origine, puis, après 10 ans, et « au fil de l’eau », les nouveaux intérêts générés chaque année. (Article 10 de la loi n°2005-1579 du 19 décembre 2005 de financement de la sécurité sociale pour 2006). Les nouveaux intérêts générés sur des PEL détenus depuis plus de 12 ans sont assujettis à l’impôt sur le revenu. (Article 7 de la loi n°2005-1719 du 30 décembre 2005 de finances pour 2006).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p112-t164 pages=112 -->
 - **Titre** : ACTION n° 02 : Instruments de financement du logement
@@ -3053,7 +2952,6 @@ PAP. Cette procédure est en voie d’achèvement. Les montants se réduisent en
 2007 (soit 0,261 M€) et 2008 (soit 0,293 M€). Après une baisse du niveau de l’exécution en 2009 (0,264 M€), l’année 2011 devrait connaitre de nouveau une augmentation de la dépense en raison d’une hausse des frais de personnel (environ de 2%) ainsi que des frais de mission. Si la première évaluation faite par la SGFGAS porte la prévision de dépense à 288 335 € au titre de 2011, il est appliqué un écart de 4% entre cette prévision et le montant de crédits ouverts au titre de 2011 : cet écart tient compte de la moyenne des écartsconstatés les années précédentes entre le montant des crédits ouverts en loi de finances et le niveau réel d’exécution.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 113 -->
 
 La dépense est estimée à 0,294 M€ en 2010 et 0,300 M€ en 2011.
 
@@ -3095,7 +2993,6 @@ En conséquence, la dépense en 2011 devrait s’élever à 2,9 M€.
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Épargne Programme n° 145 ANALYSE DES COÛTS PLF 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3162,7 +3059,6 @@ Instruments de financement du logement
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2011 ANALYSE DES COÛTS Programme n° 145 Épargne 115 -->
 
 #### OBSERVATIONS
 
@@ -3195,7 +3091,6 @@ Dans ce cadre, la diminution relative des déversements en provenance du program
 # PROGRAMME 168
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2011 Majoration de rentes Programme n° 168 117 -->
 
 #### PROGRAMME 168
 
@@ -3211,7 +3106,6 @@ Dans ce cadre, la diminution relative des déversements en provenance du program
 <!-- /sommaire -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Majoration de rentes Programme n° 168 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3236,7 +3130,6 @@ La participation de l’Etat aux majorations légales de rentes viagères a ét�
 - il n’existe plus d’objectifs de politique publique associés à ce programme puisque le dispositif est fermé et se borne à honorer les engagements légaux votés par le Parlement.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 168 Majoration de rentes 119 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3261,7 +3154,6 @@ La participation de l’Etat aux majorations légales de rentes viagères a ét�
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Majoration de rentes Programme n° 168 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3284,7 +3176,6 @@ La participation de l’Etat aux majorations légales de rentes viagères a ét�
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 168 Majoration de rentes 121 -->
 
 <!-- tableau id=p121-t237 pages=121 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3298,7 +3189,6 @@ La participation de l’Etat aux majorations légales de rentes viagères a ét�
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Majoration de rentes Programme n° 168 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3312,7 +3202,6 @@ La participation de l’Etat aux majorations légales de rentes viagères a ét�
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 168 Majoration de rentes 123 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -3321,7 +3210,6 @@ Le dispositif de majoration légale de rentes viagères repose sur les entrepris
 ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Majoration de rentes Programme n° 168 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -3334,7 +3222,6 @@ L’État rembourse chaque année une partie des majorations légales de rentes 
 - pour les contrats ou adhésions postérieurs au 1er janvier 1977 : l’Etat prend à sa charge 10 % des majorations versées. Aujourd'hui, le mécanisme de majorations légales est fermé pour tous les contrats souscrits à compter du 1er janvier 1987. Par ailleurs, le mécanisme de revalorisation légale a été gelé, les taux de majoration légale ayant été stabilisés aux taux fixés par la loi de finances pour 1995 (article 81). La dépense budgétaire est fonction du nombre, de l’âge des crédirentiers et de leurs conditions de ressources ainsi que de la date de souscription du contrat et du montant des arrérages versés. S’agissant d’un dispositif viager et fermé depuis 1987, la dépense budgétaire est appelée à diminuer progressivement au cours des vingt prochaines années. Toutefois, cette diminution est progressive car ralentie par l’arrivée, en phase de service, de rentes au titre de contrats souscrits avant 1987.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 168 Majoration de rentes 125 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3348,7 +3235,6 @@ L’État rembourse chaque année une partie des majorations légales de rentes 
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Majoration de rentes Programme n° 168 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p126-t173 pages=126 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3384,7 +3270,6 @@ L’État rembourse chaque année une partie des majorations légales de rentes 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 168 Majoration de rentes 127 -->
 
 #### JUSTIFICATION PAR ACTION
 

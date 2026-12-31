@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -142,7 +141,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLR 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -181,7 +179,6 @@ Créé par la loi de finances pour 2006, le compte d’affectation spéciale (CA
 Le CAS participe à l’objectif gouvernemental de lutte contre l’insécurité routière et, à travers cette dernière, de diminution de la mortalité et de l’accidentalité routières.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2020 Contrôle de la circulation et du stationnement routiers PRÉSENTATION DU COMPTE Mission 9 -->
 
 Les résultats provisoires de l’accidentalité routière en 2020 établis par l’observatoire national interministériel de la sécurité routière (ONISR) font état de 2 550 personnes décédées sur les routes de France métropolitaine en 2020, soit 694 personnes de moins qu’en 2019. La mortalité routière serait ainsi en baisse par rapport à l’année 2019, avec une variation de -21,4 %, et atteindrait le niveau le plus bas depuis 1924. Les résultats définitifs seront connus à l’été 2021.
 
@@ -204,14 +201,12 @@ Depuis 2018, l’ANTAI s’est également adaptée afin de traiter les nouveaux 
 Les recettes versées aux collectivités territoriales via le programme 754 « contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières », contribuent à l’amélioration de la prévention à travers le financement par les collectivités territoriales d’opérations destinées à rendre plus sûrs la circulation et les transports en commun.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLR 2020 -->
 
 Enfin le CAS contribue, via le programme 755, au désendettement de l’État, une partie du produit des amendes étant reversée au budget général.
 
 S’agissant des indicateurs du programme, sauf exception mentionnée et expliquée dans les commentaires, les cibles 2020 ont été fixées en début de triennal.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2020 Contrôle de la circulation et du stationnement routiers ÉQUILIBRE DU COMPTE ET RECETTES Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -255,7 +250,6 @@ S’agissant des indicateurs du programme, sauf exception mentionnée et expliq
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Contrôle de la circulation et du stationnement routiers Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -298,7 +292,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2020 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Contrôle de la circulation et du stationnement routiers Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -330,7 +323,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Contrôle de la circulation et du stationnement routiers Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -383,7 +375,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 ## STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Structures et dispositifs de sécurité routière Programme n° 751 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -414,7 +405,6 @@ Après quatre années de hausse et de stagnation de la mortalité routière en F
 Les résultats quasi-définitifs de l’accidentalité routière en 2020 établis par l’ONISR font état de 2 550 personnes décédées sur les routes de France métropolitaine en 2020, soit 694 personnes de moins qu’en 2019. La mortalité routière serait ainsi en baisse par rapport à l’année 2019, avec une variation de -  21,4 %, et atteindrait le niveau le plus bas depuis 1924. Cette évolution s’explique en grande partie par les effets de l’épidémie mondiale de la Covid-19. L’évolution hebdomadaire des accidents corporels depuis le début de l’année 2020 est très proche de l’évolution de l’indicateur du trafic sur le réseau routier national (autoroutes et routes nationales concédées ou non). Il est donc très probable qu’une grande partie de la baisse de l’accidentalité s’explique par la diminution du trafic routier. Le trafic 2020 sera connu plus précisément cet été.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2020 Structures et dispositifs de sécurité routière BILAN STRATÉGIQUE Programme n° 751 17 -->
 
 En Outre-mer, 232 personnes sont décédées sur les routes en 2020 (-8,7 % soit -22 tués) :
 
@@ -443,7 +433,6 @@ Le programme 751 est également dédié à la gestion des droits à conduire (re
 Le dispositif du permis de conduire à points constitue aujourd’hui un instrument privilégié de prévention et de lutte contre l’insécurité routière et participe à la modification du comportement au volant de nos concitoyens.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Structures et dispositifs de sécurité routière Programme n° 751 BILAN STRATÉGIQUE PLR 2020 -->
 
 Le code de la route prévoit l’envoi de différents types de courriers destinés à assurer la meilleure information possible de chaque titulaire du permis de conduire quant au nombre de points affectés à son dossier. Il s’agit de lettres éditées et expédiées par l’Imprimerie nationale dans le cadre d’une interface avec le système national du permis de conduire (SNPC), qui emportent soit un retrait de points (lettres 48), soit la restitution de points ou la reconstitution du capital de points (lettres 46). Le nombre de lettres de retrait ou de restitution de points adressées aux conducteurs s’est élevé à 16,74 millions en 2020, contre 17,98 millions l’année précédente.
 
@@ -462,7 +451,6 @@ Le code de la route prévoit l’envoi de différents types de courriers destin�
 ### INDICATEUR 2.1 Nombre total de lettres de restitution et de retrait de points
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Structures et dispositifs de sécurité routière Programme n° 751 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -512,7 +500,6 @@ Commentaires techniques
 Source des données  : Agence nationale de traitement automatisé des infractions (ANTAI).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Structures et dispositifs de sécurité routière Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 Mode de calcul :
 
@@ -559,7 +546,6 @@ Compte tenu du contexte particulier de l’année ainsi que de la mise en place 
 Les résultats de l’année 2019 présentés ici sont donc issus de l’ancienne méthode de mesures.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Structures et dispositifs de sécurité routière Programme n° 751 21 -->
 
 Sur les routes limitées à 80 km/h depuis mi-2018, la vitesse moyenne pratiquée par les véhicules de tourisme (VT) sur l’année 2019 baisse de l’ordre de 4 km/h par rapport à l’année 2017, dernière année complète avec une vitesse maximale autorisée (VMA) à 90 km/h. En agglomération, la tendance est à la stagnation voire à la hausse, 1 km/h de plus en traversée de petites agglomérations.
 
@@ -586,7 +572,6 @@ Le taux de disponibilité des radars a été essentiellement affecté par l'inte
 En revanche, le taux de disponibilité est remonté à 86,20 % en décembre 2020, notamment grâce au fait que désormais, l'intégralité des radars fixes détruits sur des routes départementales a été remplacée et 126 des 171 radars vandalisés sur autoroutes ont été également remplacés en 2020.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Structures et dispositifs de sécurité routière Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ### OBJECTIF
 
@@ -630,7 +615,6 @@ S’agissant de l’envoi de lettres de retrait de points, l’écart entre la p
 En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est conditionné à l’absence d’infractions constatées pendant un délai déterminé et intervient donc de manière décalée. Ainsi, l’impact des mesures du confinement devrait produire ses effets pour l’année 2021 pour laquelle une diminution du nombre de lettres de restitution de points est attendue.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Structures et dispositifs de sécurité routière Programme n° 751 23 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -677,7 +661,6 @@ En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Structures et dispositifs de sécurité routière Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -716,7 +699,6 @@ En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Structures et dispositifs de sécurité routière Programme n° 751 25 -->
 
 <!-- tableau id=p025-t225 pages=25 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -742,7 +724,6 @@ En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Structures et dispositifs de sécurité routière Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -782,7 +763,6 @@ En ce qui concerne l’envoi des lettres de restitution de points, celui-ci est 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2020 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -833,7 +813,6 @@ Le montant des crédits ouverts pour 2020 était de 334,78 M€ en AE et 348,27 
 - 5 M€ en AE et 24,08 M€ en CP annulés par le décret n°2020-1480 du 30 novembre 2020 portant répartition des crédits ouverts et annulés par la loi n°2020-1473 du 30 novembre 2020 de finances rectificative pour 2020.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -870,14 +849,12 @@ Le montant des crédits ouverts pour 2020 était de 334,78 M€ en AE et 348,27 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2020 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 29 -->
 
 Les engagements non couverts par des paiements fin 2020 sont essentiellement des restes à payer relevant de l'action 01 "Dispositifs de contrôle".
 
 En effet, les travaux de déploiement et de maintenance des radars s'effectuent sur plusieurs mois. Il est fréquent que la fin des prestations et le paiement interviennent au cours des années suivant celle de la commande. De plus, des commandes ont été passées en fin d'année 2020 afin d'assurer une couverture des premiers mois de l'année 2021 de manière à éviter toute rupture d'activité.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -916,7 +893,6 @@ Par ailleurs, ce poste de dépense comprend l’externalisation de la conduite d
 Les déploiements de radars tourelles ont été très peu affectés par les confinements consécutifs à la crise sanitaire et donc 419 radars tourelles ont pu être déployés en 2020 conformément aux prévisions. En revanche, la forte consommation de crédits de paiement s’explique par le paiement des radars tourelles qui avaient été déployés en novembre et décembre 2019.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2020 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 31 -->
 
 ### Pilotage : 54,62 M€ en AE et 45,07 M€ en CP contre 58,8 M€ en AE et en CP en LFI
 
@@ -974,7 +950,6 @@ Le parc comptait ainsi, au 31 décembre 2020, 4 224 dispositifs de contrôle au
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -1019,7 +994,6 @@ Si le coût de l’équipement est globalement stable, celui des travaux de gén
 Le montant total de la dépense tous titres confondus est de 59,71 M€ en AE et de 74,54 M€ en CP : 49,06 M€ en AE et 54,07 M€ en CP ont été exécutés en fonctionnement et 10,72 M€ en AE et 20,47 M€ en CP en investissement.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2020 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 33 -->
 
 <!-- tableau id=p033-t147 pages=33 -->
 - **Titre** : La répartition des dépenses par type d’équipement est la suivante :
@@ -1076,7 +1050,6 @@ Le montant intégral de la dépense est de 54,62 M€ en AE et 45,07 M€ en CP.
 Après correction des erreurs d’imputation comptable et en tenant compte de l’impact des retraits d’AE opérés après clôture d’engagements juridiques antérieurs à 2020, les dépenses d’investissement relevant, en 2020, de l’action 01 s’élèvent à 10,72 M€ en AE et 20,47 M€ en CP.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### Déploiement des nouveaux dispositifs de contrôle : 10,72 M€ en AE et 20,47 M€ en CP
 
@@ -1133,7 +1106,6 @@ Les données ci-dessus ne tiennent pas compte des erreurs d’imputation comptab
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2020 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 35 -->
 
 L’agence nationale de traitement automatisé des infractions (ANTAI) est un opérateur de l’État émargeant sur les programmes 751 et 753 du compte d’affectation spécial « Contrôle de la circulation et du stationnement routiers ». La situation consolidée de l’agence est traitée dans le volet « Opérateurs » du programme 753.
 
@@ -1169,7 +1141,6 @@ Les données ci-dessus ne tiennent pas compte des erreurs d’imputation et de l
 Après corrections, le montant des dépenses relevant en réalité de l’action 03 est de 11,16 M€ en AE et de 18,54 M€ en CP.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 <!-- tableau id=p036-t316 pages=36 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1201,7 +1172,6 @@ Le programme 751 finance des campagnes de communication nationales sur les dange
 Les dépenses de communication ont couvert l’achat d’espaces publicitaires, la conception stratégique et la création d’outils de communication classiques et digitaux, des opérations événementielles, et des évaluations pour des campagnes sur différentes thématiques et risques sur la route.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2020 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 37 -->
 
 Au total, la communication, programmes 207 et 751 confondus, s’est élevée à 15,58 M€ en AE et à 22,61 M€ en CP. La baisse des AE par rapport à l’an dernier s’explique notamment par le fait que les crédits de communication ont été portés par le programme 207 en fin de gestion.
 
@@ -1234,7 +1204,6 @@ La DSR continue par ailleurs de soutenir un projet d’importance, « SURCA »
 Enfin, ces dépenses concernent la réalisation d’une étude réalisée à la demande du comité des experts placé auprès du Conseil national de la sécurité routière et de la Déléguée à la sécurité routière. L’étude en cours  « Crise sanitaire et conformité aux règles », réalisée par l’Université Gustave Eiffel, analyse ainsi les données issues des questionnaires réalisés auprès de la population française pour connaître les effets de la crise sanitaire sur la mobilité.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### ACTION
 
@@ -1265,7 +1234,6 @@ Après correction, le montant des dépenses exécutées sur l'action 04 est de 4
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2020 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 39 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -1296,7 +1264,6 @@ L’année 2020 a marqué le lancement de ce programme de refonte pour lequel un
 En 2020, le budget alloué au programme 751 était de 19,5 M€ en autorisations d’engagement (AE) et en crédits de paiement (CP) servant aux opérations de fonctionnement et d’investissement pour la poursuite des travaux d’évolution et de maintenance des systèmes existants (activité dite de TMA), du maintien en condition opérationnelle (MCO) et d’hébergement, la conduite du projet d’évolution et la mise en œuvre du projet d’évolution.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Structures et dispositifs de sécurité routière Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Au titre des dépenses informatiques, ont été financés en 2020 :
 
@@ -1311,7 +1278,6 @@ Au titre des dépenses informatiques, ont été financés en 2020 :
 Ainsi, sur l’ensemble du programme de modernisation (tous titres confondus) le décalage entre la programmation initiale et le réalisé s’explique principalement par les reports de charges plus important que prévus, un coût supérieur lors de l’initialisation du programme de modernisation en raison du contexte sanitaire et par la notification tardive du nouveau marché nécessitant, dans l’attente, la commande de prestations sur d’autres vecteurs contractuels plus onéreux.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2020 Structures et dispositifs de sécurité routière JUSTIFICATION AU PREMIER EURO Programme n° 751 41 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -1346,7 +1312,6 @@ Ainsi, sur l’ensemble du programme de modernisation (tous titres confondus) le
 ## CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1371,7 +1336,6 @@ Au total, 12,4 millions d’ACO initiaux PVe – hors stationnement payant et ho
 En 2017, l’ANTAI a participé à la modernisation des équipements des forces de l’ordre en finançant 12 722 appareils smartphones/tablettes dans le cadre du projet NEO (Nouvel Équipement Opérationnel) porté par les directions générales de la gendarmerie et de la police nationales. A ce titre, l’ANTAI a signé une convention pluriannuelle de partenariat 2017-2020 avec les deux directions générales prévoyant le financement par l’agence de la location des nouveaux terminaux.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2020 Contrôle et modernisation de la politique de la circulation et du BILAN STRATÉGIQUE stationnement routiers Programme n° 753 45 -->
 
 Au 1er janvier 2018, la décentralisation et la dépénalisation du stationnement payant sont entrées en vigueur en application de l’article 63 de la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM). Cette réforme donne aux collectivités la pleine compétence en matière de réglementation du stationnement payant et implique la suppression du procès-verbal (PV) à 17 euros en cas de non-respect des règles de paiement du stationnement. Le stationnement payant sur voirie est dépénalisé et l’usager qui ne règle pas son stationnement doit désormais s’acquitter d’une redevance pour occupation du domaine public appelée «  forfait de post-stationnement » ou FPS. Dans le cadre de cette réforme, l’ANTAI a développé un nouveau système d’information et mis en place un conventionnement avec les collectivités qui se sont engagées dans la décentralisation du stationnement payant.
 
@@ -1392,7 +1356,6 @@ Le taux de recours au télépaiement - hors stationnement payant - atteint 79,8 
 ### INDICATEUR 1.1 Taux de transformation des messages d'infraction émis par les dispositifs de verbalisation électronique en avis de contravention (immatriculations françaises et étrangères)
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1433,12 +1396,10 @@ En 2020, les services de l’État ont relevé près de 6,2 millions d’infract
 Le ratio ACO/MIF 2020 pour les services de l’État (99,7 %) est à un niveau supérieur à la cible de 96 %. Le ratio est élevé du fait que l’ANTAI a réussi à traiter la majorité des infractions PVe en temps réel et à rattraper avant la fin de l’année 2020 la quasi-totalité du stock constitué pendant le premier confinement à la suite de l’arrêt d’une partie de la chaîne en raison de la priorisation des traitements des infractions Covid-19. A cela, s’ajoute un report important d’envois d’ACO initiaux en début d’année 2020 au lieu de décembre 2019, qui a contribué à la hausse de ce ratio en 2020. En moyenne sur l’ensemble des deux années 2019 et 2020 (élimination des effets de bords liés aux incidents de fin 2019 ayant conduit à un report important d’envois d’ACO début 2020), ce ratio s’établit à 97,3 % pour les services de l’État, ce qui est supérieur à la cible de 96 %.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2020 Contrôle et modernisation de la politique de la circulation et du OBJECTIFS ET INDICATEURS DE PERFORMANCE stationnement routiers Programme n° 753 47 -->
 
 Depuis fin 2017, les outils de verbalisation ont été remplacés progressivement par des équipements plus performants dans le cadre du projet de mobilité NEO (nouvel équipement opérationnel) visant à mettre à disposition des policiers et des gendarmes des terminaux connectés (smartphones et tablettes) pour accéder aux applications métiers et aux fichiers de la sécurité intérieure. Ces nouveaux dispositifs multi-applicatifs intègrent le logiciel PVé en lieu et place des anciens PDA et favorisent l’exécution du service en tout temps et en tout lieu, en offrant plus de mobilité aux agents et davantage de proximité avec les citoyens. Fin décembre 2020, on comptait 57 939 terminaux NEO opérationnels et utilisant l'application PVe (ayant adressé au moins un message d’infraction en 2020).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1471,7 +1432,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2020 Contrôle et modernisation de la politique de la circulation et du PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES stationnement routiers Programme n° 753 49 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1513,7 +1473,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1548,7 +1507,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 La dotation prévue dans le projet de loi de finances initiale pour 2020 (26,2 M€) n'a pas été modifiée au cours du débat parlementaire.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2020 Contrôle et modernisation de la politique de la circulation et du JUSTIFICATION AU PREMIER EURO stationnement routiers Programme n° 753 51 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1585,12 +1543,10 @@ La dotation prévue dans le projet de loi de finances initiale pour 2020 (26,2 M
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 La dépense correspond au versement d'une subvention pour charges de service public à l'Agence nationale de traitement automatisé des infractions, opérateur de l’État. Elle s'exécute en AE = CP. Le programme ne présente donc pas de restes à payer en fin d'année.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2020 Contrôle et modernisation de la politique de la circulation et du JUSTIFICATION AU PREMIER EURO stationnement routiers Programme n° 753 53 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1630,7 +1586,6 @@ Le détail de ces dépenses est présenté dans la partie « Opérateurs » du p
 1 M€ ont été consommés en dotation en fonds propres afin de financer les investissements, conformément à la prévision initiale.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -1667,7 +1622,6 @@ En 2020, l’ANTAI a bénéficié du versement d’une dotation de 26,2 M€ (2
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2020 Contrôle et modernisation de la politique de la circulation et du JUSTIFICATION AU PREMIER EURO stationnement routiers Programme n° 753 55 -->
 
 <!-- tableau id=p055-t136 pages=55 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -1690,7 +1644,6 @@ Au 31 décembre 2020, l’effectif de l’ANTAI s’établissait à 40 ETP pour 
 L’année 2020 s’est caractérisée par un nombre élevé de départs non anticipés et la difficulté à recruter des emplois d’expertise, malgré une hausse des entrées par rapport à 2019, n’ayant pas permis la réalisation du schéma d’emplois.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2020 -->
 
 ## OPÉRATEURS
 
@@ -1715,7 +1668,6 @@ S’agissant du FPS, 6,6 millions d’avis de paiement ont été envoyés, soit 
 Enfin, 112 000 amendes forfaitaires délictuelles (AFD) pour les délits de conduite sans assurance, conduite d’un véhicule sans permis et conduite avec permis non adapté, auxquels s’ajoute depuis mi 2020, le délit d’usage de stupéfiants, ont été envoyées en 2020 contre 48 000 en 2019, soit une hausse de 134 %. Cette hausse est liée à la généralisation de la verbalisation via PVe de l’usage de stupéfiants à partir de septembre mais également au rattrapage d’envois d’AFD au premier semestre 2020 pour des dossiers de fin 2019.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2020 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 57 -->
 
 En terme de modernisation de la relation avec les usagers, l’année 2020 s’est traduite par une augmentation significative de l’utilisation des services en ligne :
 
@@ -1749,7 +1701,6 @@ En 2020, l’État (programmes 751 et 753) a versé à l’ANTAI un montant tot
 La baisse de cette subvention par rapport au montant voté en loi de finances initiale (118,2 M€) s'explique par le moindre niveau de dépenses de l'ANTAI du fait de la crise, notamment sur l'éditique, et par la chute des recettes du compte d'affectation spéciale, qui a réclamé un effort financier de l'ensemble de ses bénéficiaires.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2020 -->
 
 ### COMPTE FINANCIER 2020
 
@@ -1805,7 +1756,6 @@ L’augmentation du fonds de roulement et de la trésorerie par rapport à 2019 
 - La provision de 5 M€ constituée pour les projets de la loi du 24 décembre 2019 d’orientation des mobilités (LOM) n’a pas été engagée,
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2020 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 59 -->
 
 Le niveau élevé du fonds de roulement et de la trésorerie présente cependant un caractère temporaire puisque le budget initial 2021 intègre une dépense exceptionnelle de 24,1 M€ en CP pour le paiement de l’acquisition du site du CNT et le report en AE et en CP de la provision de 5 M€ pour les projets de la LOM.
 
@@ -1874,7 +1824,6 @@ Le niveau élevé du fonds de roulement et de la trésorerie présente cependant
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2020 -->
 
 <!-- tableau id=p060-t306 pages=60 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -1922,7 +1871,6 @@ Il s’agit du premier poste de dépenses de l’agence (84%) correspondant pour
 Les dépenses d’éditique 2020 ont connu une baisse de 20,6 M€ par rapport au BI 2020 liée à une baisse notamment du nombre d’avis de contravention au titre du contrôle automatisé et du nombre d’avis de paiement au titre du forfait post-stationnement en raison de la crise sanitaire.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2020 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 61 -->
 
 ### Les dépenses d’investissement (10 M€ en CP)
 
@@ -1959,7 +1907,6 @@ Les dépenses 2020, qui s’élèvent à un total de 89,7 M€ en CP, se répart
 - Les dépenses du marché relatif au centre d’appels (3,4 M€) ont permis de traiter près d’1,2 million d’appels en 2020.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2020 -->
 
 - Les dépenses liées à la création de chaînes de traitement des forfaits post-stationnement (0,03 M€ en CP) concernent le solde des prestations du marché passé en 2016 qui ont été réintégrées en CNT5 dans l’exploitation informatique.
 
@@ -2003,7 +1950,6 @@ Le budget initial 2021 intègre le report intégral du schéma d’emplois 2020.
 ## L'AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun de la sécurité et de la circulation routières Programme n° 754 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2030,7 +1976,6 @@ L’analyse de l’affectation par les collectivités territoriales des recettes
 Les produits destinés aux communes de moins de 10 000 habitants sont attribués par les conseils départementaux qui arrêtent la liste des bénéficiaires et le montant des attributions à leur verser en fonction de l'urgence et du coût des opérations à réaliser. L’étude des délibérations d’attribution des conseils départementaux permet donc d’avoir une vision fine de l’utilisation que ces communes ont faite du produit des amendes de la circulation routière. Ce sont ainsi plus de 5 500 opérations qui ont été financées par ce biais en 2019.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2020 l'amélioration des transports en commun de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour BILAN STRATÉGIQUE Programme n° 754 routières 65 -->
 
 Celles-ci concernent notamment l’installation de radars pédagogiques (plus de 360 opérations), l’aménagement de carrefours (260 opérations), les travaux d’aménagement en zone scolaire (370 opérations), les opérations d’installation et de développement de signaux (620 opérations) ou encore l’aménagement de cheminement piétonniers (770 opérations). 57 % de ces opérations correspondent à des travaux divers commandés par les exigences de la sécurité routière (travaux d’aménagement de routes départementales ou de voirie communale, implantation de ralentisseurs, création de pistes cyclables protégées…).
 
@@ -2039,7 +1984,6 @@ S’agissant des communes de plus de 10 000 habitants, le rapport de l’Observa
 La sécurité routière est ainsi améliorée grâce aux projets locaux en matière d’infrastructures routières et de modes de transport qui sont financés par un grand nombre de collectivités territoriales. Il s’agit de multiples opérations de sécurisation quotidienne décidées au niveau local, d’ampleur financière parfois modeste. Les niveaux communaux et départementaux sont les plus à même de déterminer les besoins les plus prégnants en raison de leur connaissance des réseaux acquise en tant que gestionnaire de voirie.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -2074,7 +2018,6 @@ La sécurité routière est ainsi améliorée grâce aux projets locaux en mati�
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2020 l'amélioration des transports en commun de la sécurité et de la circulation PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution à l'équipement des collectivités territoriales pour Programme n° 754 routières 67 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2115,7 +2058,6 @@ La sécurité routière est ainsi améliorée grâce aux projets locaux en mati�
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2146,7 +2088,6 @@ La sécurité routière est ainsi améliorée grâce aux projets locaux en mati�
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2020 l'amélioration des transports en commun de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour JUSTIFICATION AU PREMIER EURO Programme n° 754 routières 69 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2187,7 +2128,6 @@ La particularité du programme 754 réside dans le fait que le produit des amend
 D’une part, les sommes mises en répartition au titre des amendes de police et versées annuellement aux collectivités locales correspondent au produit effectivement recouvré au cours de chaque exercice. Aussi, un crédit d'un montant prévisionnel est-il inscrit en loi de finances initiale, calculé à partir d'une estimation du produit des amendes à recouvrer. Un premier ajustement est effectué en loi de finances rectificative de l’année n. Un ajustement définitif est réalisé dans la loi de règlement.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 D’autre part, plusieurs répartitions sont effectuées au cours d’un même exercice :
 
@@ -2198,7 +2138,6 @@ D’autre part, plusieurs répartitions sont effectuées au cours d’un même e
 Les crédits non utilisés en 2020 s’élèvent à 183 143 341 € en AE et 185 009 182 € en CP. Ces crédits ont été demandés en report sur 2021 afin d’être versés aux communes et groupements de communes pour la répartition du produit des amendes de police de 2021.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2020 l'amélioration des transports en commun de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour JUSTIFICATION AU PREMIER EURO Programme n° 754 routières 71 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2235,12 +2174,10 @@ Les crédits non utilisés en 2020 s’élèvent à 183 143 341 € en AE et 185
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Au 31 décembre 2020, il reste 1 865 840 € en CP à payer. Ces CP n’ont pas été consommés par plusieurs préfectures et au titre de plusieurs répartitions. Ces restes à payer s’expliquent dans la plupart des cas par des difficultés de gestion apparues en fin d’année : les AE correspondantes ayant été engagées tardivement en fin d’exercice budgétaire, les DRFIP n’ont pas pu traiter intégralement les CP au 31 décembre 2020.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2020 l'amélioration des transports en commun de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour JUSTIFICATION AU PREMIER EURO Programme n° 754 routières 73 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2276,7 +2213,6 @@ Les dépenses 2020 du programme 754 s’élèvent, à 656 815 179,63 € en A
 Selon la restitution Chorus au 31/12/2020, les dépenses 2020 du programme 754 s’élèvent à 657 689 670,37 € en AE et 655 823 830,63 € en CP (source CHORUS au 31/12/2020). La différence entre la restitution Chorus et la consommation réelle des crédits en AE de 874 490,74 € concerne des AE basculées automatiquement sur l’exercice 2020. La consommation réelle et la restitution Chorus sont identiques en CP.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 Les sommes affectées au programme 754 sont attribuées, aux communes et aux groupements de communes selon le nombre d’amendes dressées sur le territoire de chaque collectivité concernée au cours de l’exercice n-2, aux départements et métropoles en fonction de la longueur de leur voirie départementale, à la Région Île-de-France et à Île-de-France Mobilités.
 
@@ -2321,7 +2257,6 @@ c) Équipements assurant l’information des usagers et la gestion du trafic.
 ## DÉSENDETTEMENT DE L'ÉTAT
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Désendettement de l'État Programme n° 755 BILAN STRATÉGIQUE PLR 2020 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2342,7 +2277,6 @@ La loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020 (LF
 L'exécution 2020 du programme se situe en deçà des crédits votés en LFR4 du fait de recettes finalement plus faibles qu'escompté. Elle s'établit à 342,7 M€, pour un disponible de 397,7 M€.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État Programme n° 755 77 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -2377,7 +2311,6 @@ L'exécution 2020 du programme se situe en deçà des crédits votés en LFR4 du
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Désendettement de l'État Programme n° 755 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2418,7 +2351,6 @@ L'exécution 2020 du programme se situe en deçà des crédits votés en LFR4 du
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État Programme n° 755 79 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2440,7 +2372,6 @@ L'exécution 2020 du programme se situe en deçà des crédits votés en LFR4 du
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Désendettement de l'État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2477,7 +2408,6 @@ L'exécution 2020 du programme se situe en deçà des crédits votés en LFR4 du
 La loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020 a annulé 180,1 M€ des crédits initialement ouverts sur le programme (586,4 M€). Cette révision des plafonds de dépenses de programme s'explique par la très forte baisse du produit des amendes constatée sur l'ensemble du compte d'affectation spéciale.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Désendettement de l'État Programme n° 755 81 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2514,7 +2444,6 @@ La loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020 a a
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2020 + reports 2019 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Désendettement de l'État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 

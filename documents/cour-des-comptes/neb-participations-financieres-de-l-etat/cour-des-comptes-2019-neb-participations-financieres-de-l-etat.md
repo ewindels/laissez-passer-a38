@@ -30,7 +30,6 @@ errata: []
 # 2019
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Compte d’affectation spéciale « Participations financières de l’État »
 
@@ -43,7 +42,6 @@ errata: []
 Source : APE
 
 <!-- p. 3 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 3 -->
 
 ###### Graphique n° 2 : Recettes (en M€)
 
@@ -54,14 +52,12 @@ Source : APE
 Source : APE
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : Passage du solde 2018 au solde 2019 (en M€)
 
 Source : APE
 
 <!-- p. 5 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 5 -->
 
 ## Synthèse
 
@@ -78,7 +74,6 @@ Pour 2020, la LFI prévoit un montant notionnel de recettes et de dépenses de 1
 Conformément à l’article 21 de la loi organique relative aux lois de finances (LOLF), le CAS PFE retrace « les opérations de nature patrimoniale liées à la gestion des participations financières de l'État, à l'exclusion de toute opération de gestion courante ». La gestion budgétaire des participations publiques fait donc l’objet d’un traitement différencié : les opérations patrimoniales sont retracées dans le CAS PFE tandis que les dividendes issus des participations abondent le budget général de l’État.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 En pratique, ce cadre strict est partiellement contourné. Le périmètre du CAS PFE compte toujours, comme en 2018, six holdings, dont les modalités de fonctionnement permettent de s’affranchir de la séparation entre opérations en capital et dividendes. En 2019, il a été pratiqué une réduction de capital de la SOGEPA (holding détenant la participation de l’État dans Airbus) à hauteur de 350 M€, ce qui a permis de verser cette somme sur le CAS et ainsi d’améliorer son solde plutôt que de verser des dividendes au budget général. Au demeurant, les dividendes versés par les participations de l’État dans des entreprises sont en 2019 à leur plus bas niveau historique (2,3 Md€) et versées pour près d’un tiers en nouvelles actions et non en numéraire. Entre 2008 et 2019, les recettes encaissées en numéraire par le budget de l’État provenant des dividendes de ses participations financières sont passées de 5,6 Md€ à 1,7 Md€, soit une réduction de 3,9 Md€ (- 70 %).
 
@@ -93,7 +88,6 @@ Le CAS PFE est traditionnellement présenté comme le support budgétaire de la 
 Son périmètre se distingue toutefois du champ de responsabilité de l’APE. En 2019 les opérations impliquant des entités ne relevant pas du périmètre de l’APE représentent 543 M€ soit près de la moitié des dépenses du compte contre un quart en 2018.
 
 <!-- p. 7 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 7 -->
 
 Cette différence de périmètre nuit à la lisibilité du CAS PFE, les opérations relevant ou non de l’État actionnaire n’étant pas clairement distinguées dans la documentation budgétaire.
 
@@ -110,7 +104,6 @@ Le niveau annuel de revenus attendus pour 2019 (259,6 M€) n’était pas garan
 En effet, les nouvelles actions spécifiques au FII, qui avaient justifié sa création, dénommées « Grands défis », représentent 240 M€ d’engagements programmés sur deux ans, soit 64 % du total mais seulement 7,6 M€ d’engagements effectifs et 0,6 M€ de décaissements effectifs, soit 1 % du total réalisé. Les autres emplois du FII concernent des actions financées déjà de longue date par le budget général (notamment le programme Nano), ce qui confirme que le FII n’apporte rien de plus que ce qui pouvait se faire jusqu’à présent par les circuits budgétaires classiques.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Le report de privatisation d’ADP, à la suite de la forte baisse de son cours en mars 2020 du fait de l'épidémie de covid-19 et la décision du gouvernement de demander aux sociétés dont il est actionnaire de ne pas verser de dividendes risquent par ailleurs de priver le FII des moyens financiers attendus en 2020.
 
@@ -127,14 +120,12 @@ La démarche de performance n’a pas connu de modification entre 2018 et 2019. 
 Comme la Cour l’a relevé dans la NEB 2018, les conditions d’utilisation du CAS se trouvent sensiblement modifiées depuis plusieurs années, ce qui l’éloigne de plus en plus de l’objet initial que lui avait assigné le législateur organique en 2001. Le CAS est de plus en plus utilisé pour des priorités politiques nouvelles qui ne sont pas celles qui avaient prévalu à sa création, alors que l’objectif de désendettement, qui justifiait le deuxième programme de la mission (le programme n° 732), est de fait abandonné, nonobstant les informations données au Parlement au moment du vote du budget. De plus, de nouveaux acteurs publics de l’investissement en fonds propres voient leur rôle et leurs moyens financiers s’accroître considérablement : outre Bpifrance, le FII, ainsi que certains ministères et le Secrétariat général pour l’investissement (SGPI), via notamment le PIA. Ces acteurs poursuivent des objectifs dont il est difficile de savoir s’ils sont complémentaires ou concurrents de ceux de l’APE et qui en tous cas ne font jamais l’objet de débat au Parlement ni de présentation globale et consolidée. La question de la connaissance des risques (voire des situations de cumuls de risques) se pose également.
 
 <!-- p. 9 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 9 -->
 
 Une telle juxtaposition de priorités, d’instruments et d’acteurs introduit une confusion sur ce que doit être la politique de l’État en matière de participations au capital d’entreprises et entretient un risque de déresponsabilisation des acteurs, l’APE ne pouvant porter la responsabilité de choix d’investissement faits en dehors d’elle. Elle pourrait à terme se trouver cantonnée à la gestion défensive de participations importantes mais historiques, alors que la création de valeur réalisée par celles-ci serait utilisée à d’autres fins qu’au financement de leurs besoins d’investissement et à leur développement.
 
 Dans ces conditions, il serait opportun de clarifier les rôles respectifs de ces différents instruments publics d’intervention en fonds propres, d’envisager d’ajuster leurs doctrines d’investissement respectives pour les rendre cohérentes entre elles et de mettre en place un dispositif de suivi des risques.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### RECOMMANDATIONS
 
@@ -147,7 +138,6 @@ Recommandation n° 3 (SGPI, DB, APE) : Fournir au Parlement une information comp
 #### Recommandation n° 4 (DB, DGE) : Substituer au fonds pour l’innovation et l’industrie un dispositif de soutien à l’innovation financés par le budget général (recommandation reconduite).
 
 <!-- p. 11 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 11 -->
 
 ## Sommaire
 
@@ -166,7 +156,6 @@ Un compte qui couvre un périmètre plus large que celui de l’APE ............
 3.1 Le CAS PFE offre un cadre de moins en moins adapté à la gestion des participations financières de l’État .................... 47 3.2 Le CAS PFE et le financement de l’investissement (PIA 3, GPI) ...................................................................................... 51 3.3 Le lent démarrage du FII ...................................................... 56 3.4 L’avenir de la mission budgétaire et du CAS PFE ............... 59
 
 <!-- p. 13 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 13 -->
 
 ## Introduction
 
@@ -181,7 +170,6 @@ La Cour avait publié, en 2017, un rapport public thématique relatif à l’Ét
 [^1]: 1 Créée par le décret du 9 septembre 2004, l’APE est un service à compétence nationale qui : « exerce, en veillant aux intérêts patrimoniaux de l'État, la mission de l'État actionnaire dans les entreprises et organismes contrôlés ou détenus, majoritairement ou non, directement ou indirectement, par l'État ». 2 Le programme 732 a été créé à la suite de la décision du Conseil constitutionnel du 29 décembre 2005 : les comptes spéciaux ne peuvent comporter de programme unique. 3 Cour des comptes, L’État actionnaire, Janvier 2017
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE DU CAS PFE
 
@@ -196,7 +184,6 @@ Source : rapport relatif à l’État actionnaire annexé au PLF 2020
 [^4]: 4 Décret n°2019-160 du 1er mars 2019.
 
 <!-- p. 15 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 15 -->
 
 Le CAS PFE permet aussi d’effectuer les autres opérations en capital relevant directement de l’État, de nature très diverses (banques internationales publiques, programme investissement d’avenir, sociétés dont l’État est actionnaire mais qui ne relèvent pas de l’APE).
 
@@ -211,14 +198,12 @@ Source : Cour des comptes, d’après données APE
 Afin d’améliorer la lisibilité du compte comme l’information du Parlement, la Cour a recommandé dans la NEB pour 2018 de distinguer plus clairement, dans la documentation budgétaire du CAS PFE, les opérations relevant de l’APE de celles qui n’en relèvent pas. Si cette recommandation a été mise en œuvre pour les dépenses, les recettes ne sont pas explicitement distinguées dans le PAP, alors que le périmètre hors APE représente 72 % du nombre des opérations de recettes, cf. tableau n° 1
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Tableau n° 1 : Détail des recettes du CAS en 2019
 
 Source : Cour des comptes d’après APE (FTT3 : Fonds de fonds technologiques n°3, FCPR : fonds de promotion pour le capital-risque 2000)
 
 <!-- p. 17 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 17 -->
 
 Recommandation n° 1 (APE, DB) : Distinguer explicitement, dans le PAP, les opérations prévues sur le CAS PFE, en recettes, selon qu’elles relèvent ou non du périmètre de l’État actionnaire (recommandation reformulée).
 
@@ -233,7 +218,6 @@ La gouvernance des sociétés du groupe a été alignée sur le droit commun des
 La loi « Pacte » et le décret du 22 octobre 2019 autorisent désormais l’État à prendre en charge une partie des frais exposés par l’entreprise pour l’acquisition des titres de l’État dans le cadre d’une offre réservée aux salariés, cette prise en charge étant plafonnée à 2 M€. Dans la mesure où il s’agit d’opérations qui sont en lien direct avec les cessions de l’État, ces frais sont susceptibles d’être pris en charge par le CAS PFE.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### 1.1.3 Un recours aux holdings à limiter
 
@@ -255,7 +239,6 @@ Le recours à une holding peut conduire à s’affranchir de la séparation entr
 [^5]: 5 Selon l’ordonnance du 20 août 2014, une holding transparente est une société dont la totalité du capital est détenue par l’État et dont l’objet principal est de détenir des titres pour le compte de celui-ci sans activité opérationnelle. Cinq holdings transparentes sont identifiées : CGMF, FSI-Equation, GIAT Industries, FDPITMA et SOGEPA. 6 Ces titres sont aujourd’hui intégralement dépréciés dans les comptes de la CGMF. 7 L’APE considère que les opérations de réduction de capital de SOGEPA sont le pendant de l’opération de cession de titres Dassault aviation indirectement détenus par l’État via EADS et apportés en dotation à Airbus. L’APE estime que le CAS PFE doit recevoir le produit de la cession de ces titres par Airbus, proportionnellement à la quote part de l’État dans Airbus. À ce titre 576 M€ sur les 605 M€ ont été remontés via deux réductions de capital de la SOGEPA en 2016 et 2019.
 
 <!-- p. 19 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 19 -->
 
 Le Fonds pour le Développement d'une Politique Intermodale des Transports dans le Massif Alpin est un établissement public sans autre rôle que celui de support permettant de verser à la Société du tunnel du Fréjus (SFTRF) les dividendes reçus de la société d’exploitation du tunnel du Mont-Blanc (ATMB), de l’ordre de 20 M€ par an depuis 2014. Dans le référé du 26 juillet 2019, la Cour estime que « le dispositif apparaît comme un montage de débudgétisation par lequel l’État a renoncé à une recette (les dividendes d’ATMB), et évite une dépense (le versement d’une subvention à la SFTRF ou sa recapitalisation), au risque de contrevenir au principe d'universalité du budget. La Cour rappelle que seule une loi de finances pourrait prévoir, dans le respect de la loi organique relative aux lois de finances, une exception à ce principe. »8
 
@@ -268,7 +251,6 @@ Le scénario de réforme à, l’étude consiste à transférer la gestion de l�
 [^8]: 8 Cour des comptes - S2019-1799, La Société concessionnaire française pour la construction et l'exploitation du tunnel routier sous le Mont-Blanc et la Société française du tunnel routier du Fréjus, référé, 26 juillet 2019.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Une fois le prestataire de gestion sélectionné et l’avenant adopté, un liquidateur pourrait être nommé pour assurer la dissolution de la CGMF et de la caisse de retraite de la CGMF (CRCGMF). Cette dissolution impliquera la reprise en direct par l’État d’une part des engagements qu’il a pris à l’égard des salariés ou des repreneurs de la SNCM (garantie d’actif-passif en hors-bilan) et d’autre part de la totalité des flux annuels (prestation sociales et frais de gestion). La subvention annuelle de l’État au prestataire de gestion aujourd’hui financée par le programme 205 de la direction des affaires maritimes pourrait être transféré vers le programme 195 « Régimes de retraite des mines, de la Seita et divers » qui serait plus conforme à la nature de ces engagements. Afin d’en assurer la soutenabilité budgétaire, un rebasage des crédits annuels serait à opérer mais le boni de liquidation, l’année de la dissolution, en provenance de la CGMF et de la CRCGMF devrait en partie le compenser.
 
@@ -283,7 +265,6 @@ Depuis la création du compte, les prévisions de recettes et les crédits ouver
 Alors que la LFI 2019 a doublé le montant des crédits ouverts par rapport à 2018, la consommation de crédits a été divisée par trois en 2019 (cf. graphique ci-dessous).
 
 <!-- p. 21 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 21 -->
 
 ###### Graphique n° 7 : programmation et exécution 2018-2020 (AE=CP, M€)
 
@@ -296,7 +277,6 @@ Dans le PLF 2019 les seules opérations précisément identifiées s’élevaien
 Le report du solde de l’exercice 2018 est venu majorer les crédits disponibles de 1,5 Md€ en 2019, portant les crédits disponibles à 11,5 Md€ (cf. graphique ci-dessous).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : de la LFI à l’exécution (CP, en M€)
 
@@ -307,7 +287,6 @@ Source : Cour des comptes
 L’année 2019 se caractérise par un niveau de consommation des crédits faible par rapport aux années précédentes (cf. graphique n° 9). Cette situation s’explique notamment par le report à fin 2019 de la privatisation de la FDJ et à une date ultérieure de la privatisation d’ADP.
 
 <!-- p. 23 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 23 -->
 
 ###### Graphique n° 9 : Exécution 2015-2019 (M€)
 
@@ -318,7 +297,6 @@ Comme chaque année, l’essentiel de la dépense relève de la catégorie des o
 ###### Graphique n° 10 : Répartition de la dépense (CP, en M€)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Source : Cour des comptes
 
@@ -333,7 +311,6 @@ Source : Cour des comptes
 L’amélioration du solde en 2019 est toutefois temporaire et traduit surtout un décalage de trésorerie. Le produit de la cession de la participation dans FDJ, encaissé en toute fin d’exercice, doit être versé en numéraire au FII conformément aux déclarations du ministre de l’économie et des finances justifiant la privatisation. Cela doit permettre un retour dans le portefeuille de l’APE de titres EDF ou TSA apportés en dotation à l’EPIC Bpifrance, pour constituer le capital du FII, en 2018. Il convient par ailleurs de rappeler que le solde 2018 de 1,5 Md€ comprenait le produit de la cession de 2,35 % du capital de Safran intervenue en octobre 2018 (1,24 Md€) et qui était elle aussi destinée à alimenter le FII. Il est donc difficile de considérer le solde 2019 du CAS PFE comme libre d’emploi, car ces deux produits restés en attente sur le CAS devraient être reversés au FII, soit un total de plus de 3,05 Md€, . Le schéma retenu pour le FII constitue une contrainte forte pour la gestion du CAS PFE. Il traduit une politique nouvelle au sein de la mission budgétaire qui aurait pu justifier la création d’un programme ad hoc. Il conduit à l’inverse à vider de son sens le deuxième programme de la mission (programme n° 732 consacré au désendettement).
 
 <!-- p. 25 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 25 -->
 
 ### 1.3 Des recettes de nature très diverses
 
@@ -346,7 +323,6 @@ Les autres recettes proviennent de cessions de titres hors du périmètre de l�
 -à la CDC :  PIA – « action financement de l’économie sociale et solidaire » déléguée; - à Bpifrance : fonds national d’amorçage, fonds de fonds technologique n° 3 et fonds de promotion du capital-risque 2000.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : Répartition des recettes par catégorie
 
@@ -361,7 +337,6 @@ EDF (dividende en titres de 665 M€9) et ENGIE (dividende en numéraire de 433 
 [^9]: 9 Le cours retenu pour le calcul est celui auquel EDF valorise l'émission d’actions nouvelles au moment où EDF distribue le dividende en actions.
 
 <!-- p. 27 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 27 -->
 
 ###### Graphique n° 13 : Evolution des dividendes depuis 2011 – en Md€
 
@@ -389,7 +364,6 @@ Source : Cour des comptes d’après APE
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -406,7 +380,6 @@ Source : Cour des comptes d’après APE (détail en annexe n°4)
 Dans le périmètre de l’APE, diverses opérations d’apport en capitalont été menées : Imprimerie nationale (114 M€), Société pour le logement intermédiaire (91 M€), Radio France (27 M€) et Aéroport de Strasbourg (3 M€). Des avances d’actionnaire (116 M€ au Laboratoire français du fractionnement et des biotechnologies), prêt (20 M€ à la
 
 <!-- p. 29 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 29 -->
 
 Société Le Nickel) et achat d’obligations convertibles (71 M€ à Air France KLM). Le cumul de ces concours financiers est de 442 M€.
 
@@ -441,7 +414,6 @@ Société Le Nickel) et achat d’obligations convertibles (71 M€ à Air Franc
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### 2.1.2 La suspension de la cession d’ADP jusqu’en mars 2020 puis son report du fait de la crise sanitaire
 
@@ -460,7 +432,6 @@ Le produit net de cette cession s’élève à 1,87 Md€ (1 873 151 303 €), d
 [^10]: 10 Cette cession de titres ramène la participation de l’État dans le capital de FDJ de 72 % à 21,91 % (puis à terme – d’ici le printemps 2021 - environ 20 % après distribution des actions gratuites aux particuliers et détaillants du réseau FDJ ayant conservé leurs actions au moins 18 mois).
 
 <!-- p. 31 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 31 -->
 
 Les opérations de souscription, pilotées par l’APE, se sont déroulées sur la dernière partie de l’année 2019 selon un calendrier assez resserré (cf. annexe 6).
 
@@ -477,7 +448,6 @@ Au total, 500 000 personnes physiques ont demandé à devenir actionnaires de la
 Les soubresauts des crises financières qui ont marqué les années 2007 – 2012 expliquent sans doute en partie ce phénomène : le nombre d’actionnaires individuels en France a nettement diminué passant de 7,4 millions en 2000 à 3,5 millions en 2017. Les données communiquées par le Ministère de l’économie et l’APE ne précisent pas si ces 500 000 souscripteurs sont des nouveaux petits porteurs ou des actionnaires individuels déjà actifs sur les marchés d’actions. Ajoutons que le chiffre de 500 000 personnes physiques est indistinct et inclut outre les petits porteurs sans lien avec cette société, les revendeurs détaillants du réseau FDJ (30 000 points de vente au total sur le territoire) et les salariés du groupe (2 247 au 30 juin 2019) qui avaient également la possibilité de souscrire à cette opération à travers une ORS (offre réservée aux salariés).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Par ailleurs, le gouvernement a proposé au préalable de l’offre publique des conditions attractives aux personnes physiques, ce qui l’a conduit, par conséquent, à minorer son produit futur : une décote de 2 % du prix des actions (19,50 € in fine vs 19,90 €) par rapport aux prix proposé aux institutionnels et l’octroi d’une action gratuite pour 10 actions achetées et détenues au moins 18 mois après la 1ère cotation.
 
@@ -509,7 +479,6 @@ Dans le détail, les produits de cessions FDJ se décomposent en trois catégori
 -Placement des titres auprès des investisseurs institutionnels en deux étapes (placement global en novembre, puis option de surallocation en décembre) : 55,9 millions de titres pour un produit net de 1  111 M€ (59 % du total) ;
 
 <!-- p. 33 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 33 -->
 
 -Offre auprès des personnes physiques (particuliers et détaillants du réseau FDJ du type maisons de la presse et buralistes) : 36,5 millions de titres pour un produit net de 706 M€ (38 % du total) ;
 
@@ -534,7 +503,6 @@ Ce taux de commissionnement est nettement plus important que les taux constatés
 Le taux de commissionnement de l’opération FDJ est in fine largement supérieur aux opérations conduites ces dernières années par l’APE , mais il s’agissait d’opérations de cessions plus simples, de petite taille et effectuées par blocs de titres avec constitution de livre d’ordres sur une période de temps très courte. À l’inverse, l’opération FDJ est une introduction en bourse complète (« initial public offering » – IPO) plus complexe  (première introduction en Bourse, plusieurs catégories de souscripteurs, plusieurs étapes de placement y compris pour les investisseurs institutionnels…) qui a nécessité une mobilisation de l’ensemblete des banques françaises  de détail, s’agissant d’un placement auprès du grand public. L’État a versé à ses différents intermédiaires via Caceis (filiale du Crédit agricole) la somme de 6,4 M€ et via la Société générale la somme de 8,4 M€, soit un montant total de 14,8 M€ enregistrées en dépenses 2019 du CAS PFE.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Plusieurs autres facteurs doivent être pris en compte pour mesurer plus précisément le bilan financier de cette opération de cessions de titres, au-delà du strict montant net de 1 873 M€ de recettes 2019 pour le CAS PFE et évaluer si au cas d’espèce, l’État et l’APE ont bien atteint la « meilleure valorisation possible de cette participation financière » et sont parvenus à « assurer le succès de cette opération de cession », selon la formulation même des objectifs du projet annuel de performance.
 
@@ -547,7 +515,6 @@ La part des actions réservées aux particuliers a été accrue en cours d’op�
 [^11]: 11 Le budget annuel de marchés de prestations intellectuelles de l’APE est fixé à hauteur de 10 M€ (PAP 2019). L’APE indique que les dépenses de conseils juridiques relatives à cette opération de cession FDJ représentent de l’ordre de 400 K€. 12 Ce manque à gagner dépendra de l’exercice ou non de cette option par les souscripteurs et de l’évolution de la valeur du titre d’ici le printemps 2021. Au cours du 7 avril 2020 (22,21 €), ces titres représentent une valeur de 81 M€.
 
 <!-- p. 35 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 35 -->
 
 Le bilan financier pour l’État doit également prendre en compte la diminution à venir de son dividende compte tenu de la cession d’une part de capital de FDJ. L’État est ainsi passé de 72 % à 21,91 % (20 %, une fois la distribution d’actions gratuites effectuée) de détention du capital de l’entreprise. Le budget général a perçu en 2019 un dividende de 87,84 M€ au titre des 72 % d’actions détenues dans la Française des Jeux. À titre indicatif, le montant du dividende au titre des 52 % des actions cédées par l’État, représente 63,4 M€ (estimation sur la base du dividende versé en 2019).
 
@@ -558,7 +525,6 @@ Le montant de cette soulte a été fixé sur la base de l’avis conforme de la 
 [^13]: 13 Dans le domaine des jeux d’argent, la jurisprudence de l’Union européenne autorise l’octroi de droits exclusifs, sans mise en concurrence préalable, à un opérateur privé dès lors que les pouvoirs publics sont en mesure d’exercer sur cet opérateur un contrôle étroit (CJUE, 3 juin 2010, Sporting Exchange Ltd, Aff. C-203/08). Le contrôle par l’État (en l’espèce s’agissant du cas français, via la nouvelle Autorité nationale des jeux - ANJ) de ces activités est nécessaire notamment pour lutter contre la fraude, le blanchiment de capitaux et pour prévenir le jeu excessif.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 S’agissant du prix de cession des titres FDJ, le succès de la demande a conduit à retenir le haut de la fourchette indiquée au moment de l’ouverture de l’offre publique : prix par action entre 16,50 € et 19,90 € (entre 16,17 € et 19,50 € avec décote de 2 % pour les particuliers).
 
@@ -575,7 +541,6 @@ Elle peut être saisie par le Ministre de l’économie pour toute opération de
 En pratique, s’agissant de l’évaluation d’une entreprise telle que la FDJ et de son prix de cession, la CPT fonde son analyse sur les rapports écrits et les auditions des représentants de l’État (APE), de l’entreprise cédée et de leurs différents conseils bancaires et juridiques. Elle procède à une analyse multi-critères « conduite selon les méthodes objectives couramment pratiquées en matière de cession totale ou partielle d'actifs de sociétés en tenant compte des conditions de marché à la date de l'opération et, selon une pondération appropriée à chaque cas, de la valeur des actifs, des bénéfices réalisés, de l'existence des filiales et des perspectives d'avenir». En l’espèce,
 
 <!-- p. 37 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 37 -->
 
 1/ sur la valeur des actifs, les rapports des banques conseils de l’État tablent sur une valeur comprise entre 2,8 et 3,7 Md€ et la banque conseil de FDJ sur une valeur entre 2,6 et 3,4 Md€. Les analystes financiers convergent vers une valeur à terme de 4 Md€.
 
@@ -594,7 +559,6 @@ La première cotation du titre à 22,70 € (en clôture le 22 novembre 2019) re
 [^14]: 14 la 2ème meilleure introduction est le titre Coface (+ 8,6 %) en juin 2014 et et la 3ème concerne le titre Maisons du Monde (+ 5,9 %) en mai 2016.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Bien que l’opération se dénoue en mars 2020, il convient d’évoquer le rapprochement de la Banque postale et de CNP assurances en vue de constituer un bancassureur public, qui se traduit par l’apport par l’État de sa participation de 1,1 % au capital de CNP assurances au groupe La Poste et par la cession par l’État à la Caisse des dépôts d’une partie de sa participation au capital de la Poste qui passe de 73,68 % à 34 %. La recette pour l’État (près d’1 Md€) est versée sur le CAS PFE.
 
@@ -623,7 +587,6 @@ L’indicateur ROCE porte sur les 62 entreprises du périmètre des comptes comb
 [^15]: 15 Sauf La Poste et la SFIL à compter de 2016.
 
 <!-- p. 39 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 39 -->
 
 PAP, la détermination d’une cible pour les années futures est délicate du fait de la grande hétérogénéité des entreprises et des secteurs où elles opèrent, ce qui montre les limites de ce type d’indicateurs globaux pour un portefeuille comme celui de l’APE composé d’entreprises dont les performances peuvent être influencées dans des sens opposés par les grands agrégats économiques mondiaux (par exemple, le prix de l’énergie pour les entreprises du secteur énergétique et pour celles du secteur des transports, deux des principaux secteurs du portefeuille APE).
 
@@ -653,7 +616,6 @@ La diminution sensible de l’indicateur de poids de la dette en 2018 résulte d
 [^16]: 16 Le CAC 40 GR et le CAC 40 sont des indices boursiers composés des 40 mêmes sociétés. Ce qui les distingue est leur mode de calcul. Le CAC 40 « classique » mesure uniquement l’évolution du cours de bourse des sociétés composant l’indice. Le CAC 40 GR (gross return, c’est-à-dire rendement brut) y ajoute le montant des dividendes versés et réinvestis en actions de ces mêmes sociétés. Source : site de l’Autorité des marchés financiers (épargne info service).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Source : PAP 2017, 2018, 2019, 2020 et RAP 2019 pour le TSR, et site investir.lesechos.fr pour le CAC 40 GR
 
@@ -677,7 +639,6 @@ Cet indicateur permet de mesurer la capacité de l’APE à procéder aux cessio
 [^17]: 17 En 2019, le cours d’EDF a baissé de - 26,2 %, celui d’ERAMET de -21,0 %, mais celui d’ENGIE a progressé de + 14,8 %. Source boursorama.com
 
 <!-- p. 41 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 41 -->
 
 <!-- tableau id=p041-t216 pages=41 -->
 - **Titre** : Tableau n° 11 : Taux des commissions versées par l’État à ses conseils en %
@@ -702,7 +663,6 @@ L’observation de la Cour dans la NEB 2018 sur l’absence d’informations rel
 [^18]: 18 Ou la Poste (à la CDC) en 2020. Par ailleurs, une réévaluation des actifs qui permet d’établir une nouvelle valorisation est faite lors du premier assujettissement des sociétés à l’impôt. Cet exercice qui a été conduit par la RATP, et en 2019 par les grands ports maritimes, reste toutefois très lourd et long.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### 2.1.4.3 Des évolutions concernant les indicateurs de nature extra-financière
 
@@ -719,7 +679,6 @@ Enfin, la NEB 2018 avait souligné l’intérêt de mettre en valeur la politiqu
 [^19]: 19 34 % pour l’ensemble des entreprises du portefeuille APE, dont 42 % pour les entreprises cotées (42,3 % pour l’ensemble des entreprises du CAC 40, les entreprises publiques sont donc légèrement en-dessous de la moyenne). 20 En conformité avec le code de gouvernance des sociétés cotées nouvellement révisé au 30 janvier 2020.
 
 <!-- p. 43 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 43 -->
 
 ###### Tableau n° 12 : Part de l’actionnariat salarié dans les entreprises du portefeuille de l’APE
 
@@ -732,7 +691,6 @@ A la date du 29 janvier 2020, la valeur globale de la participation de l’État
 [^21]: 21 A la suite de l’opération d’actionnariat salarié « Link 2018 ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 En conclusion de cette analyse de la démarche de performance du programme n° 731, il convient de rappeler que le rapport de la MILOLF invite à « renouveler la démarche de performance et renforcer la logique de résultat ».L’APE indique que ses indicateurs de performance ont été modifiés en 2015 pour mieux appréhender la performance de l’État actionnaire et la doter d’indicateurs plus proches de ceux utilisés par les entreprises. Si les indicateurs retenus sont ceux utilisés par le marché, ils ne sont pas présentés en comparaison d’indices composites reflétant la performance moyenne du marché (par exemple le TSR pourrait être comparé au CAC-GR, ce que l’APE s’engage à faire à l’avenir). Il est donc difficile d’en tirer des conclusions sur la performance des participations financières de l’État. L’APE précise d’ailleurs plus loin dans sa réponse que la doctrine d’investissement qu’elle poursuit ne permet pas de la comparer à un gestionnaire d’actfs classique qui n’a pas de contraintes de maintien ou détention de ses actifs sans horizon temporel comme c’est son cas23 ni de contraintes législatives de détention de certaines participations. Toutefois, aucune comparaison n’est même esquissée avec les autres acteurs publics de l’investissement en fonds propres.
 
@@ -745,7 +703,6 @@ Cette situation peut sembler, de prime abord, imputable au moindre niveau de pro
 [^22]: 22 La sortie de la Poste du portefeuille de l’APE prévue en 2020 risque également d’influer sur les indicateurs compte tenu de la taille de cette entreprise publique dont le suivi de l’activité et la performance reste un sujet sensible pour la représentation nationale. 23 Mais un gestionnaire d’actifs privé peut lui aussi gérer des participations dans un horizon de long voire très long terme.
 
 <!-- p. 45 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 45 -->
 
 La LFI 2019 prévoyait de consacrer l’équivalent de 20 % des produits de cessions au désendettement via le programme 732 soit 2 Md€ sur le total des 10 Md€ des recettes prévues. En pratique, le Gouvernement a consacré à l’objectif de désendettement 0 % des 2,453 Md€ de recettes de produits de cessions effectivement encaissées par le CAS en 2019 (hors reports et hors abondement du budget général).
 
@@ -784,7 +741,6 @@ Depuis la création du programme 732 en 200724, les dépenses de désendettement
 [^24]: 24 Ce programme a été créé en 2007 à la suite de la décision du Conseil constitutionnel n° 2005-530 DC du 29 décembre 2005 relative à la loi de finances pour 2006 confirmant l’impossibilité pour un compte d’affectation spéciale, qui constitue une mission au sens de la LOLF, de conserver une structure comportant un seul et unique programme (« mono-programme »).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Si l’on excepte la première année d’existence du programme 732 (2007) avec une contribution au désendettement jamais égalée depuis de 3,53 Md€ (soit 46 % du total des contributions au désendettement du programme 732 depuis l’origine du programme), le ratio part des dépenses du CAS PFE consacrées au désendettement / recettes du CAS PFE représente 4,5 % sur les douze dernières années (2008 – 2019) et tombe à 1,1 % sur les quatre derniers exercices (2016 – 2019).
 
@@ -801,7 +757,6 @@ Le volet performance (objectif et indicateurs de performance) du programme 732 n
 [^25]: 25 La DB mentionne que le CAS PFE a servi indirectement de vecteur à une baisse des besoins d’émission de dette de l’État permise par le placement de l’enveloppe de numéraire du FII au sein de l’Agence France Trésor. 26 L’objectif de désendettement de 2 Md€ est seulement conditionné par des facteurs conjoncturels : « sous réserve des conditions de marchés dans lesquelles seront réalisées les cessions. » (cf. PAP 2020 du CAS PFE, p 39)
 
 <!-- p. 47 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 47 -->
 
 # 3 LES MOYENS CONSACRÉS PAR L’ÉTAT A LA POLITIQUE DE GESTION DE SES PARTICIPATIONS FINANCIÈRES
 
@@ -816,7 +771,6 @@ Les recettes du CAS PFE étant désormais fléchées principalement sur un nouve
 [^27]: 27 Cf. L’État actionnaire, Cour des comptes, rapport public thématique, janvier 2017, p. 70.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### Graphique n° 16 : La dette nette et les capitaux propres des entreprises du périmètre combiné de l’APE – en Md€
 
@@ -875,7 +829,6 @@ Source : rapports 2018 et 2019 sur l’État actionnaire
 Le solde du CAS PFE, même remonté de manière conjoncturelle fin 2019 du fait de la cession en toute fin d’exercice de 50 % de la participation dans FDJ, est de fait – sinon en droit – fléché en grande partie sur le FII.
 
 <!-- p. 49 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 49 -->
 
 Le budget général a par ailleurs fortement contribué aux augmentations de capital intervenues en 2017 qui ont permis de porter le niveau global des capitaux propres pratiquement à parité avec la dette nette. Si l’amélioration de la rentabilité opérationnelle en 2018 a conduit à renforcer encore les capitaux propres, sans contribution budgétaire aussi massive qu’en 2017, les besoins d’investissement restent très importants et la question de la capacité du CAS PFE – c’est-à-dire de l’actionnaire - à apporter les ressources nécessaires risque de se poser.
 
@@ -888,7 +841,6 @@ Il convient de rappeler que la doctrine de l’actionnariat public a évolué en
 [^28]: 28 La doctrine d’investissement en fonds propres de Bpifrance (cf. présentation par le directeur général auditionné par la commission des affaires économiques de l’Assemblée nationale le 15 mai 2013 reprise dans les rapports annuels de Bpifrance SA) est ainsi énoncée : prises de participation minoritaire, ciblant prioritairement les très petites entreprises, petites et moyennes entreprises et entreprises de taille intermédiaire, interventions en capital-développement, capital-risque et capital-amorçage, attention particulière aux secteurs d’avenir, horizon d’investissement jusqu’à 15 ou 20 ans. 29 Voir Les Échos, 30 janvier 2020. Le fonds lèverait des financements auprès d’investisseurs publics et privés.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 L’objectif du nouveau fonds d’investissement annoncé par Bpifrance apparaît peu différent des objectifs que poursuit l’APE (le premier et le troisième en tous cas). Il pose la question des responsabilités et interventions respectives de l’APE et de ce nouvel instrument public. À terme, l’APE risque d’être cantonnée à un rôle de gestion défensive de participations historiques tout en perdant progressivement les moyens financiers de financer leurs projets d’investissement. Or, les contraintes légales (EDF), politiques (du fait des enjeux de souveraineté : Thalès, Safran, Airbus) et boursières (évolution du cours de Renault et d’Orange30) limitent les possibilités d’une gestion active des participations cotées restantes, après qu’aura eu lieu la cession de la participation dans ADP31. La multiplication des instruments publics d’intervention en fonds propres depuis plusieurs années nécessite de clarifier les rôles de chacun, d’envisager d’ajuster les doctrines d’investissement et de connaître les risques (voire les situations de cumuls de risques) auquel l’État s’expose in fine32.
 
@@ -897,7 +849,6 @@ Cette situation, déjà relevée par la Cour dans son rapport public thématique
 [^30]: 30 - 60 % pour Renault entre le 14 février 2018 et le 14 février 2020 (p.m. + 9 % pour PSA dont l’APE a cédé la participation à Bpifrance en 2018) ; la capitalisation boursière de Renault est de 9,28 Md€ au 17 février 2020, soit 1,39 Md€ pour les 15 % détenus par l’État (celle de PSA au 17 février 2020 est de 17,4 Md€). Le cours de bourse d’Orange a lui baissé de - 1 % entre le 14 février 2018 et le 14 février 2020. 31 Le seuil légal pour ENGIE a toutefois été supprimé par l’article 52 de la loi PACTE. 32 L’État pouvant se trouver indirectement engagé dans des fonds d’investissement, qui peuvent parfois être les mêmes d’ailleurs, financés par le Plan d’investissement pour l’Europe (PIE) via la Banque européenne d’investissement et la garantie financière de l’Union européenne. Voir le référé de la Cour du 14 février 2020 sur la mise en œuvre en France du PIE.
 
 <!-- p. 51 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 51 -->
 
 ### 3.2 Le CAS PFE et le financement de l’investissement (PIA 3, GPI)
 
@@ -916,7 +867,6 @@ Sur les 4 Md€ en investissements en fonds propres inscrits au PIA 3, une premi
 [^33]: 33 Programme 421 « Soutenir les progrès de l’enseignement supérieur et de la recherche », CDC opérateur.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 - « Démonstrateurs et territoire d’innovation de grande ambition - TIGA » : 50 M€34 ;
 
@@ -933,7 +883,6 @@ Pour 2020, la LFI a inscrit au CAS PFE une deuxième tranche de CP de 1 180 M€
 [^34]: 34 Programme 422 « Valorisation de la recherche », ADEME opérateur pour le volet « démonstrateurs », CDC pour le volet « territoires d’innovation ». 35 Programme 423 « Accélération de la modernisation des entreprises », Bpifrance opérateur. La convention du 28 décembre 2017 (JO du 30 décembre 2017) entre l’État et Bpifrance relative au programme d'investissements d’avenir (action « Multicap Croissance n° 2 ») prévoyait un versement de 200 M€ en CP 2018 et 200 M€ en CP 2019 à partir du P 731, mais le PAP 2018 ne prévoyait rien de tel. La dépense a été inscrite en LFI 2019 et versée en 2019. 36 Programme 422, Bpifrance opérateur. 37 Programme 422, Bpifrance opérateur. 38 Programme 423, Bpifrance opérateur.
 
 <!-- p. 53 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 53 -->
 
 -Fonds national d’amorçage n° 2 (FNA2) : 250 M€39 ; - Fonds à l’internationalisation des PME : 100 M€40 ; - Grands défis : 250 M€41.
 
@@ -958,7 +907,6 @@ Le circuit d’imputation des produits rattachés à des dépenses effectuées �
 [^39]: 39 Programme 423, Bpifrance opérateur. 40 Programme 423, Bpifrance opérateur. 41 Programme 423, pas d’opérateur indiqué dans le rapport (jaune) relatif à la mise en œuvre et au suivi des investissements d’avenir annexé au PLF 2020.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Lorsque les produits se rattachent exclusivement aux dépenses réalisées à partir du CAS PFE, l’APE est le seul ordonnateur compétent pour décider de l’imputation des recettes au CAS PFE ou au budget général selon leur nature. Ainsi, sont considérés comme des produits devant être imputés :
 
@@ -973,7 +921,6 @@ Dans ses travaux, la Cour a formulé des critiques sur les défaillances du suiv
 [^42]: 42 Voir NEB RNF 2014, 2015, 2016 et 2017. 43 P. 24, tableau « Retour financiers réalisés et estimés au 30 juin 2019 ».
 
 <!-- p. 55 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 55 -->
 
 De manière constante, l’APE précise à la Cour que le CAS PFE intervient comme un simple véhicule budgétaire pour le transfert des flux auprès des opérateurs en charge des prises de participation44 et que ces opérations ne relèvent pas du périmètre de l’APE qui n’assure ni le contrôle ni le suivi des opérations qu’il s’agisse du PIA (c’est le rôle du SGPI) et demain du FII (ce sera le rôle de l’EPIC Bpifrance).
 
@@ -986,7 +933,6 @@ Il est nécessaire de réaffirmer l’importance de mieux documenter les retours
 [^44]: 44 Préalablement à chaque versement du CAS PFE sur le compte de l’opérateur, un abondement du programme 731 est effectué à due concurrence en provenance du programme du budget général qui porte les crédits de financement des actions concernées. 45 Dans le compte général de l’État, la majorité des investissements d’avenir sont comptabilisés en créances rattachées à des participations financières.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Il apparaît que le CAS PFE devient un instrument parmi d’autres dans la politique de participations financières de l’État et qu’il se trouve marginalisé par rapport à d’autres instruments qui se sont mis en place au cours des dernières années pour répondre à des priorités nouvelles sans qu’on se soit interrogé sur le maintien de l’affichage de priorités abandonnées de fait (comme le désendettement public).
 
@@ -1001,7 +947,6 @@ Deux ans après sa création, les paiements effectifs sont encore très loin de 
 [^46]: 46 https://www.gouvernement.fr/le-fonds-pour-l-innovation
 
 <!-- p. 57 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 57 -->
 
 ###### Graphique n° 18 : Comparaison entre les objectifs et les investissements effectifs du FII en 2018-19
 
@@ -1012,7 +957,6 @@ L’objectif recherché de « sanctuarisation » des crédits disponibles ne sem
 Les nouvelles actions spécifiques au FII - qui devaient justifier l’utilisation de cet instrument - dénommées « Grands défis », représentent 240 M€ d’engagements programmés sur deux ans, soit 64 % du total mais seulement 7,6 M€ d’engagements effectifs et 0,6 M€ de décaissements effectifs, soit 1 % du total réalisé (cf. graphique n° 20).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### Graphique n° 19 : Investissements dans les « grands défis » en % du total des opérations du FII, en 2018-2019
 
@@ -1029,7 +973,6 @@ Le report de privatisation d’ADP, à la suite de la forte baisse de son cours 
 [^47]: 47 Programme n°192 – Recherche et enseignement supérieur en matière économique et industrielle
 
 <!-- p. 59 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 59 -->
 
 Reommandation n° 4 (DB, DGE) : Substituer au fonds pour l’innovation et l’industrie un dispositif de soutien à l’innovation financés par le budget général (recommandation reconduite).
 
@@ -1044,7 +987,6 @@ Le programme n° 731 mêle des objectifs et des circuits administratifs et budg�
 La place croissante dans le CAS de flux financiers correspondant, certes, à des prises de participation de l’État mais relevant en réalité d’objectifs différents (soutien à l’innovation, à l’investissement sans aucune définition précise ni de l’une ni de l’autre) et de processus de décision où l’APE tient un rôle passif soulève la question du sens de la mission budgétaire.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Le rapport de la mission d’information sur la LOLF (MILOLF) présenté par la Commission des finances de l’Assemblée nationale le 11 septembre 2019 a notamment examiné la question de l’avenir des comptes d’affectation spéciale (CAS) et recommandé de « faire une revue approfondie de la pertinence des 11 comptes d’affectation spéciale existants et (d’) engager une réflexion sur les modalités de suppression des comptes qui ne respectent pas les règles inscrites dans la LOLF. »
 
@@ -1059,7 +1001,6 @@ Plusieurs enjeux doivent être appréhendés dans le cadre des réflexions sur l
 L’apparition depuis 2006 de nouveaux acteurs et instruments importants intervenant en fonds propres pour le compte de l’État (Bpifrance, FII, PIA) nécessite de mieux insérer dans le dispositif budgétaire l’ensemble des acteurs qui concourent aux missions de l’État actionnaire, alors que l’APE court le risque d’être cantonnée dans la gestion de participations historiques dans une approche essentiellement défensive. La Cour des comptes a déjà souligné dans le RBDE 2018 le fait que la documentation budgétaire ne rendait pas suffisamment compte de l’activité des grands financeurs publics (Bpifrance, Caisse des dépôts) et des entités (holding) ou administrations (SGPI) qui prennent des décisions ayant des impacts importants sur les intérêts patrimoniaux de l’État et sur les risques auxquels il s’expose48. La multiplication des politiques et des outils et la dispersion des responsabilités nuisent à la lisibilité de la stratégie de gestion de participations financières de l’État que le CAS PFE ne retrace que partiellement.
 
 <!-- p. 61 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 61 -->
 
 L’abandon de fait de l’objectif visant à consacrer une part significative des produits de cessions au désendettement public mériterait un débat parlementaire, alors que le Parlement, lors de son vote des recettes et des dépenses du CAS, autorise un montant - certes notionnel - de cessions d’actifs de qualité en fonction d’un montant affiché de désendettement de l’État, ce qui en pratique n’est plus le cas depuis plusieurs années.
 
@@ -1070,7 +1011,6 @@ Enfin, les insuffisances du seul outil budgétaire pour piloter la gestion des p
 [^48]: 48 Risques financiers, mais aussi risques juridiques (le suivi de la gouvernance d’entreprises requérant des compétences professionnelles qui ne se trouvent pas partout dans l’administration), ou encore risques d’image et de réputation, c’est-à-dire risques politiques.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 #### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1115,7 +1055,6 @@ COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 63
 ** recommandations faisant partie du référé n°2017-2207 du 19 juillet 2017
 
 <!-- p. 65 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 65 -->
 
 #### Annexe n° 3 : Le projet de privatisation du groupe ADP, suspendu en mai 2019 (projet de RIP), puis en mars 2020 (crise du covid-19).
 
@@ -1140,7 +1079,6 @@ COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 63
 Source : Cour des comptes
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 #### Annexe n° 4 : Calendrier des opérations de cession des titres de la Française des Jeux (FDJ) en 2019
 

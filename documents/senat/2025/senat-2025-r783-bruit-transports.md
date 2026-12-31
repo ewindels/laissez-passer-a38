@@ -42,7 +42,6 @@ Sénateurs
 (1) Cette commission est composée de : M. Jean-François Longeot, président ; M. Didier Mandelli, premier vice-président ; Mmes Nicole Bonnefoy, Marta de Cidrac, MM. Hervé Gillé, Rémy Pointereau, Mme Nadège Havet, M. Guillaume Chevrollier, Mme Marie-Claude Varaillas, MM. Jean-Yves Roux, Cédric Chevalier, Ronan Dantec, vice-présidents ; M. Cyril Pellevat, Mme Audrey Bélim, MM. Pascal Martin, Jean-Claude Anglars, secrétaires ; Mme Jocelyne Antoine, MM. Jean Bacci, Alexandre Basquin, Jean-Pierre Corbisez, Jean-Marc Delia, Stéphane Demilly, Gilbert-Luc Devinaz, Franck Dhersin, Alain Duffourg, Sébastien Fagnen, Jacques Fernique, Fabien Genet, Éric Gold, Daniel Gueret, Mme Christine Herzog, MM. Joshua Hochart, Olivier Jacquin, Damien Michallet, Louis-Jean de Nicolaÿ, Saïd Omar Oili, Alexandre Ouizille, Clément Pernot, Mme Marie-Laure Phinera-Horth, M. Bernard Pillefer, Mme Kristina Pluchet, MM. Pierre Jean Rochette, Bruno Rojouan, Jean-Marc Ruel, Mme Denise Saint-Pé, M. Simon Uzenat, Mme Sylvie Valente Le Hir, MM. Paul Vidal, Michaël Weber.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -74,7 +73,6 @@ Sénateurs
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
     - 2. La région : un échelon adapté pour mener les politiques de bruit dans les territoires — p. 70
@@ -113,7 +111,6 @@ Sénateurs
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # INDEX DES SIGLES ET ACRONYMES UTILISÉS DANS LE RAPPORT D’INFORMATION
 
@@ -172,7 +169,6 @@ CPER : Contrat de plan État-Région
 CSTB : Centre scientifique et technique des bâtiments dB : Décibel
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 DDT : Direction départementale des territoires
 
@@ -233,7 +229,6 @@ PCAET : Plan climat-air-énergie territoriaux
 PDM : Plan de mobilité
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 PEB : Plan d’exposition au bruit
 
@@ -264,7 +259,6 @@ UAF : Union des aéroports français
 UFCNA : Union française contre les nuisances des aéronefs
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 # L’ESSENTIEL
 
@@ -283,7 +277,6 @@ Face à ce constat réaliste, la commission a adopté à l’unanimité 22 recom
 [^1]: 1 Sondage réalisé par l’institut de sondage CSA.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 ## I. LE BRUIT LIÉ AUX TRANSPORTS : UNE POLLUTION AUX EFFETS SANITAIRES MAJEURS
 
@@ -302,7 +295,6 @@ L’exposition aux pollutions sonores est particulièrement forte en milieu urba
 Source : Sondage réalisé à la demande de la mission d’information
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 B. LE BRUIT CAUSÉ PAR LES TRANSPORTS AFFECTE LA SANTÉ DES POPULATIONS EXPOSÉES
 
@@ -327,7 +319,6 @@ Puis, une étape plus ambitieuse a été franchie avec la loi « bruit » du 31 
 [^1]: 1 Loi n° 85-696 du 11 juillet 1985 relative à l’urbanisme au voisinage des aérodromes 2 Loi n° 92-1444 du 31 décembre 1992 relative à la lutte contre le bruit
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 Enfin, la directive européenne « bruit » du 25 juin 20021 a invité les États membres à mettre en place une cartographie du bruit dans un périmètre déterminé (grandes agglomérations et à proximité des grandes infrastructures de transport) par le biais de cartes de bruit stratégiques (CBS). Des « plans de prévention des bruits dans l’environnement » (PPBE) visant la réduction du bruit ont également été définis pour mettre en œuvre cette exigence européenne dans notre droit.
 
@@ -340,7 +331,6 @@ Le cas des PPBE est révélateur de cette complexité. Les périmètres de plusi
 [^1]: 1 Directive 2002/49/CE du Parlement européen et du Conseil du 25 juin 2002 relative à l’évaluation et à la gestion du bruit dans l’environnement
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 ## la Commission européenne a ouvert une procédure de recours en manquement à l’encontre de la France.
 
@@ -357,7 +347,6 @@ La loi d’orientation des mobilités (LOM) du 24 décembre 20191 a prévu, pour
 [^1]: 1 Loi n° 2019-1428 du 24 décembre 2019 d’orientation des mobilités
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 Proposition : Appliquer pleinement la loi d’orientation des mobilités (LOM) avec la fixation d’un calendrier précis pour les prochaines phases d’expérimentation d’indicateurs événementiels et la réalisation d’études de santé publique.
 
@@ -374,7 +363,6 @@ En complément :
 - introduire un seuil de bruit pour la soirée, intermédiaire entre les seuils applicables le jour et la nuit pour les nouvelles infrastructures de transport.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 ## III. UN PILOTAGE À VUE QUI NUIT À L’EFFICACITÉ DES POLITIQUES PUBLIQUES DE PRÉVENTION DES RISQUES LIÉS AU BRUIT
 
@@ -389,7 +377,6 @@ Proposition : Redéployer des moyens humains au profit de la DGPR pour renforcer
 Le bruit est un sujet éminemment technique, à forts enjeux scientifiques et juridiques au demeurant complexes. La dispersion des compétences engendrée par une gouvernance éclatée limite les capacités d’action des acteurs publics.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Un regroupement des moyens humains des services déconcentrés de l’État à l’échelle régionale et un renforcement de leur coordination avec les collectivités territoriales serait souhaitable. Cette mise en commun des compétences permettrait d’en éviter l’émiettement, source d’une perte d’efficience de l’action.
 
@@ -410,7 +397,6 @@ De surcroît, les pouvoirs publics ne disposent malheureusement pas d’une base
 [^1]: 1 Sur le réseau routier national non-concédé, l’État a apporté 6,5 M€ de financements en 2023-2024, à comparer avec une enveloppe de 78 M€ débloquée entre 2015 et 2022 dans le cadre de la part État des CPER, auxquels s’ajoutaient des financements de l’Ademe (30 M€ entre 2009 et 2021).
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 Proposition : Lancer un plan de résorption des PNB, à partir d’une cartographie préalable des zones concernées, par redéploiement de financements budgétaires, et d’une meilleure prise en charge des travaux d’insonorisation.
 
@@ -435,7 +421,6 @@ Les rapporteurs ont eu l’opportunité en avril dernier d’expérimenter in si
 [^1]: 1 Au laboratoire national de métrologie et d’essais
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 C. BRUIT AÉRIEN : AGIR POUR PROTÉGER LES RIVERAINS LA NUIT ET RÉPONDRE AUX PERTURBATIONS LOCALES
 
@@ -454,7 +439,6 @@ Certains aéroports situés à proximité immédiate de zones densément urbanis
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 ## I. L’EXPOSITION AU BRUIT DES TRANSPORTS : UN SUJET DE SANTÉ PUBLIQUE AU CŒUR DES PRÉOCCUPATIONS DES FRANÇAIS
 
@@ -475,7 +459,6 @@ Les rapporteurs de la mission d’information ont souhaité s’intéresser aux 
 - enfin, ils ont voulu esquisser des pistes d’amélioration pour que ce sujet soit davantage pris en compte dans nos politiques publiques.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 A. L’EXPOSITION AU BRUIT, NOTAMMENT NOCTURNE, UNE CAUSE DE
 
@@ -498,7 +481,6 @@ Les effets sur la santé des bruits environnementaux - parmi lesquels figurent l
 Source : Bruitparif
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Dans un rapport de 2009 intitulé Burden of disease from environnemental noise, l’Organisation mondiale de la santé (OMS) mettait en évidence plusieurs risques :
 
@@ -523,7 +505,6 @@ L’OMS a publié en 2018 des Lignes directrices relatives au bruit dans l’env
 Le bruit emporte des effets sanitaires préoccupants sur la santé physique. Ils se conjuguent par ailleurs avec d’autres risques environnementaux, tels que le risque lié à la pollution de l’air, dont l’origine est étroitement liée aux transports.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Nuisances sonores et pollutions de l’air : les deux faces d’une même pièce ?
 
@@ -538,7 +519,6 @@ Source : BruitParif
 Le bruit causé par les transports sur la santé humaine a également des effets psychologiques liés à la gêne qu’il induit, susceptible d’engendrer une dégradation de la capacité d’apprentissage ou encore des comportements agressifs. Pour l’un des répondants au sondage commandé par la commission, « les nuisances sonores impactent la santé mentale et par extension, la santé au global ».
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 Les rapporteurs soulignent que les effets psychologiques sont variables d’un individu à un autre et qu’ils sont multifactoriels. Il est donc plus délicat d’agir sur ces paramètres de santé mentale et de les quantifier.
 
@@ -557,7 +537,6 @@ Les associations et collectifs entendus par la mission d’information ont fait 
 [^1]: 1 Étude Bruitparif, février 2019, « Impacts sanitaires du bruit des transports dans la zone dense de la région Île-de-France ».
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 ## riverains de la route et le désarroi des habitants face à l’incapacité de l’État à proposer des solutions structurées, concertées et pertinentes.
 
@@ -576,7 +555,6 @@ Saisie par la DGPR et la Direction générale de la santé (DGS), l’Anses a r�
 Cependant, l’agence a conclu qu’elle n’était pas en mesure de proposer de tels indicateurs en raison des lacunes dans les connaissances et du caractère multifactoriel des impacts sanitaires du bruit, les études étant encore insuffisantes pour obtenir des courbes dose-effet robustes entre un descripteur de bruit et un impact sanitaire.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 L’Agence a, en effet, mis en avant des « lacunes dans les connaissances actuelles » et « la complexité des interactions entre les divers paramètres physiques, physiologiques, humains et cognitifs impliqués dans les relations bruit-santé ».
 
@@ -601,7 +579,6 @@ Les coûts de médication sont également élevés : la prise d’antidépresseu
 [^1]: 1 En prenant pour base le coût moyen d’une hospitalisation en de cardiologie d’environ 4 209 € en 2018
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Par ailleurs, le bruit causé par les transports a également un coût sanitaire non marchand dont la quantification est néanmoins plus approximative.
 
@@ -624,7 +601,6 @@ Le bruit soudain, par exemple l’atterrissage d’un avion, le passage du train
 Le bruit de fond, continu, provoqué notamment par le transport routier, peut perturber la qualité de vie tout au long de la journée, par exemple en empêchant l’ouverture de fenêtre, ou en nuisant à la qualité de l’attention et de la concentration.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Le bruit nocturne est davantage nocif, et ce dès des niveaux d’exposition relativement plus faibles que le bruit diurne1. Une étude de Santé publique France publiée en décembre 20242, effectuée sur la métropole de Lille estime que si les préconisations de l’OMS en matière d’exposition au bruit étaient suivies, le niveau de bruit généré conduirait à diminuer le nombre de personnes effectivement exposées aux pollutions sonores nocturnes de 7 %.
 
@@ -643,7 +619,6 @@ La mission d’information a souhaité mesurer le pouls de la population sur cet
 [^1]: 1 L’Organisation mondiale de la santé (OMS) estime que des effets sanitaires extra-auditifs indésirables apparaissent dès une exposition à un bruit de 40 décibels la nuit, contre 50-55 décibels en journée. 2 Santé Publique France, décembre 2024, « Agir sur les espaces verts, les mobilités actives, la chaleur, la pollution de l’air et le bruit : quels bénéfices pour la santé ? ».
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Les résultats de l’enquête ont été présentés à la commission de l’aménagement du territoire et du développement durable le 30 avril 2025. Ils révèlent que le bruit causé par les transports constitue un enjeu majeur pour les Français.
 
@@ -658,7 +633,6 @@ Le lieu de vie est également un facteur important de l’appréhension du bruit
 [^1]: 1 IFOP, 2014, Les Français et les nuisances sonores
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Loin d’être anodines, les nuisances causées par les transports concernent près d’un français sur deux. Le bruit causé par le transport routier est le premier pourvoyeur de nuisances.
 
@@ -679,7 +653,6 @@ Selon les données de l’enquête « mobilité des personnes 2018-2019 » de l�
 [^1]: 1 Rapport d’activité 2024 de l’Observatoire national du bruit.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Le bruit routier a deux sources, le bruit de propulsion, lié au moteur, et le bruit de roulement, dont l’ampleur respective varie en fonction de la vitesse du véhicule :
 
@@ -706,7 +679,6 @@ Certaines voitures sportives atteignent des records en matière de décibels. Ai
 Les véhicules sportifs et les « supercars » disposent d’une puissance motrice élevée et de lignes d’échappement potentiellement bruyantes, fortement dépendantes du style de conduite. Un style de conduite « sportif » ou « agressif » favorise des rugissements abrupts du véhicule, ce qui entraîne des pics de bruits nuisibles pour les riverains.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Les pollutions sonores causées par les deux-roues motorisés (2RM) :
 
@@ -727,7 +699,6 @@ De nombreux élus locaux et riverains se plaignent de l’omniprésence des cami
 [^1]: 1 Centre de recherche pour l’étude et l’observatoire des conditions de vie, 2016, « Qualité de vie et nuisances sonores : opinion et comportements des franciliens ». 2 BruitParif, fiche thématique, « Maîtriser le trafic, quels enjeux ? », p. 4
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 L’ensemble des pollutions sonores causées par les transports se conjugue par ailleurs avec l’utilisation du klaxon, source de bruit majeure dans les centres-villes. À Paris, selon l’étude du Crédoc susmentionnée, cette nuisance arrive en seconde place, comme deuxième sujet de préoccupation des Franciliens.
 
@@ -742,7 +713,6 @@ Les bruits causés par le transport routier sont une problématique qui concerne
 [^1]: 1 France Bleu, 5 mai 2025, Chevilly « ces habitants de Chevilly n’en peuvent plus des camions qui traversent la commune ». 2 Question écrite n° 6929 (AN), 17e législature, publiée le 20 mai 2025, Emmanuel Duplessy (député)
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 L’agglomération et la diversité de véhicules dans un même espace (deux-roues motorisés, véhicules légers, poids lourds, etc.), ont une incidence notable sur l’intensité acoustique. L’addition de plusieurs véhicules n’entraîne pas une multiplication proportionnelle du bruit globalement émis, mais peut conduire à dépasser les seuils auditifs à partir desquels les nuisances sonores ont des incidences sur la santé : 85 décibels étant un seuil de danger pour l’oreille et 120 décibels le seuil de douleurs.
 
@@ -759,7 +729,6 @@ Source : BruitParif
 [^1]: 1 BruitParif, fiche thématique, « Maîtriser le trafic, quels enjeux ? ».
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Ces cartes permettent d’identifier les zones où se concentre l’essentiel du bruit, au sein desquelles le quotidien des habitants peut être particulièrement affecté.
 
@@ -778,7 +747,6 @@ Selon les données transmises par la Direction générale de l’aviation civile
 [^1]: 1 Sur les indicateurs utilisés et leur signification, voir le A du II « Un maquis de réglementations applicables : une superposition illisible et des référentiels distincts ».
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 proximité d’un aéroport ou d’un couloir aérien. Cette proportion est même de 17 % en Île-de-France. En outre, environ 41 % des personnes concernées par des nuisances sonores liées à la circulation aérienne le sont la nuit.
 
@@ -793,7 +761,6 @@ Il est difficile d’évaluer l’évolution de la pollution sonore liée au tra
 [^1]: 1 Selon le groupe ADP, cette évolution « met en lumière dans la durée, la profonde modernisation des flottes engagée par les compagnies depuis 2003 ». 2 Voir à cet égard le développement consacré au sein du II. A – 1.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 L’effet de l’essor des compagnies aériennes à bas coûts sur le bruit émis par le
 
@@ -818,14 +785,12 @@ L’aviation générale désigne l’ensemble des activités aériennes hors avi
 [^1]: 1 À supposer que la hausse annuelle du trafic soit comprise entre 1 % et 1,5 %, comme l’anticipe ADP.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Selon la Fédération nationale de l’aviation et de ses métiers (FNAM), il y aurait en France « une flotte de près de 11 700 aéronefs [d’aviation générale et d’affaires], qui réalise 1,5 million de mouvements et environ 1 million d’heures de vol par an. L’aviation générale et d’affaires représente ainsi autant de mouvements que l’aviation régulière en France (…), mais seulement moins de 20 % du nombre d’heures de vol totales effectuées en France (en considérant que l’aviation régulière effectue environ 5 millions d’heures de vol par an) ».
 
 Source : FNAM
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 Aérodromes et pollution sonore : de quoi parle-t-on ? La France métropolitaine et ses territoires d’outre-mer comptent environ 550 aérodromes. Ces derniers, eu égard à la définition retenue à l’article L. 6300-1 du code des transports, incluent également ce que l’on nomme communément « les aéroports ». Néanmoins, seuls 340 sont ouverts à la circulation aérienne publique et parmi eux 180 accueillent du trafic commercial.
 
@@ -836,7 +801,6 @@ Les nuisances causées par ces avions à usage de loisir ne sont pas marginales.
 Source : Acnusa
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Certains territoires subissent également une forte pollution sonore du fait d’une activité intense liée à l’aviation non commerciale. La mairie de Ramatuelle a ainsi souligné auprès des rapporteurs que les populations du Golfe de Saint-Tropez subissaient la pollution sonore consécutive à une circulation d’hélicoptères, notamment estivale, particulièrement dense.
 
@@ -853,7 +817,6 @@ Comme le transport aérien, le transport ferroviaire engendre un bruit intermitt
 [^1]: 1 Acoucité, Champelovier P., Lambert J., Vincent B., 2009, « La gêne due au bruit de l’aviation légère ».
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 ## On distingue plusieurs sources de bruit ferroviaire :
 
@@ -872,7 +835,6 @@ On peut y ajouter des bruits de crissement liés au freinage ou dans les courbes
 Selon le sondage réalisé pour la mission d’information, 13 % des Français s’estiment gênés par le bruit lié au trafic ferroviaire, dont la moitié la nuit. Cette proportion atteint 21 % dans l’agglomération parisienne. D’après l’Ademe, 11,5 millions d’individus subissent des niveaux sonores qui excèdent 45 dB (A) en façade de leur logement selon l’indicateur Lden. 4,4 millions de personnes sont affectées par un bruit supérieur à 55 dB (A), la valeur recommandée par l’OMS étant 54 dB (A). La nuit, 6,6 millions d’individus sont exposés de nuit à des niveaux dépassant 45 dB (A), la valeur recommandée par l’OMS étant 44 dB (A). Pour les chercheurs de l’Université Gustave Eiffel entendus par les rapporteurs, « le bruit ferroviaire est la deuxième source de bruit la plus importante après le bruit routier et représente un problème environnemental majeur en Europe ». L’un des répondants au sondage précité a ainsi déclaré que « Le plus gênant [sont les] rails SNCF à proximité, avec des bruits stridents la nuit et [les] passages de trains de fret ».
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Ces données doivent toutefois être nuancées. En effet, selon SNCF Réseau, « les cartes ferroviaires sont majorantes car réalisées sur la base de la vitesse maximale de la ligne alors que la vitesse réelle des circulations peut être inférieure ».
 
@@ -885,7 +847,6 @@ Concernant les transports publics urbains et interurbains ferroviaires (TER, Tra
 Cette diminution du niveau de bruit lié au trafic ferroviaire a été rendue possible grâce à des actions sur les voies et le matériel roulant. SNCF Réseau a ainsi indiqué aux rapporteurs que les travaux de régénération des voies conduisent à une diminution de l’intensité acoustique de l’ordre de 6 dB (A), du fait de la généralisation du remplacement des rails courts par de longs rails soudés qui réduisent le nombre de joints de rails et du remplacement des traverses bois par des traverses en béton. Comme l’a signalé Île-de-France Mobilités (IDFM) aux rapporteurs, « Les trains de nouvelles générations intègrent les exigences normatives récentes et sont également moins bruyants grâce aux améliorations technologiques, en particulier concernant le freinage. ».
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Évolution de l’exposition sonore de la population francilienne habitant le long du
 
@@ -904,7 +865,6 @@ La mise en service récente des nouvelles lignes de LGV Sud Europe Atlantique (S
 [^1]: 1 CGEDD, Emmanuelle BAUDOIN, Sylvain LEBLANC et Catherine MIR, avril 2019, Médiation relative aux nuisances générées par les TGV auprès des riverains des lignes Bretagne-Pays-de-la-Loire et Sud-Europe-Atlantique
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 ## c) Les circulations ferroviaires : une source de vibrations et de bruit solidien
 
@@ -919,7 +879,6 @@ Les outils réglementaires relatifs au bruit des transports ont pour objectif de
 Néanmoins, les référentiels applicables divergent des recommandations de l’Organisation mondiale de la santé (OMS).
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Une pluralité d’indicateurs est utilisée pour qualifier une même nuisance dans les normes européennes et nationales. Cette situation est source de complexité pour les acteurs et les destinataires de la norme, parfois incapables de se repérer dans ce véritable « maquis » normatif que constitue la politique publique de lutte contre les nuisances sonores.
 
@@ -940,7 +899,6 @@ Les cartes de bruit stratégiques (CBS) sont un outil de cartographie du bruit r
 [^1]: 1 Jaworski Véronique, « Le bruit et le droit ». Communications, 2012/1 n° 90, 2012, p. 83-94 2 Directive 2002/49/CE du Parlement européen et du Conseil relative à l’évaluation et à la gestion du bruit dans l’environnement
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 Le classement sonore des voies les plus bruyantes est un outil de cartographie des voies de transport terrestre. En application de l’article L. 571-10 du code de l’environnement, le préfet recense et classe les infrastructures de transports terrestres en fonction de leurs caractéristiques sonores et du trafic.
 
@@ -961,7 +919,6 @@ Ainsi, utiliser une combinaison de LAeq diurne et nocturne ou le Lden répond à
 Un alignement des indicateurs permettrait non seulement une meilleure cohérence des outils, mais aussi une mutualisation des données : le préfet pourrait, par exemple, fonder le classement des voies bruyantes sur les cartes stratégiques de bruit, et inversement. La convergence des référentiels améliorerait tant la clarté du cadre juridique que la pertinence des réponses apportées aux enjeux de santé publique liés aux nuisances sonores.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 ## 2. Classement sonore des voies et PPBE : une cacophonie des outils de planification
 
@@ -980,7 +937,6 @@ L’article R. 154-7 du code de la construction et de l’habitation précise qu
 [^1]: 1 Pour les infrastructures routières : arrêté du 5 mai 1995 relatif au bruit des infrastructures routières et pour les infrastructures ferroviaires : arrêté du 8 novembre 1999 relatif au bruit des infrastructures ferroviaires.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 ## b) Les plans de prévention du bruit dans l’environnement (PPBE) : des dispositifs non-normatifs
 
@@ -1001,7 +957,6 @@ Comme l’a indiqué la DGPR aux rapporteurs, elle relevait ainsi que 19 plans d
 [^1]: 1 Directive 2002/49/CE du Parlement européen et du Conseil relative à l’évaluation et à la gestion du bruit dans l’environnement.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 ## recours en manquement contre la France pour défaut d’adoption de plans d’action contre le bruit conformément à la directive de 2002 sur le bruit.
 
@@ -1018,7 +973,6 @@ Pour les rapporteurs, il pourrait donc être pertinent de rationaliser la produc
 Proposition n° 2 : Rationaliser l’élaboration des PPBE pour éviter leur juxtaposition sur un même territoire et en faire un outil stratégique de réduction du bruit et non un simple outil de reporting européen.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 L’application de la directive « bruit » de 2002 par les États membres :
 
@@ -1039,7 +993,6 @@ transports
 [^1]: 1 Rapport de la Commission au Parlement européen et au Conseil sur la mise en œuvre de la directive relative au bruit dans l’environnement conformément à l’article 11 de la directive 2002/49/CE, COM(2023) 139 final. 2 Allemagne, Belgique, Chypre, Espagne, France, Hongrie, Italie, Pologne, Portugal, Roumanie, Slovaquie, Slovénie, Tchéquie. 3 Belgique, Croatie, Hongrie, Roumanie, Slovaquie, Slovénie, Tchéquie. 4 Commission européenne, procédures d’infraction du mois d’avril 2023, principales décisions, Environnement et pêche, paragraphe 3, cartes de bruit stratégiques et plans d’action en Grèce : https://ec.europa.eu/commission/presscorner/detail/fr/inf_23_1808 (consulté le 13 mai 2025). 5 La valeur de l’indice de bruit Lden, exprimée en décibels pondérés A (dB (A)), représente le niveau d’exposition totale au bruit au cours d’une journée entière. 6 La valeur de l’indice de bruit Lnight correspond au bruit moyen pondéré durant la nuit (22h-6h). 7 Commission européenne, procédures d’infraction du mois d’octobre 2024, principales décisions, Environnement et pêche, paragraphe 3, déclarations incombant à la Grèce en vertu de la directive bruit : https://ec.europa.eu/commission/presscorner/detail/fr/inf_24_4561 (consulté le 13 mai 2025).
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 ## 3. Les plans de gêne sonore (PGS) : un dispositif perfectible
 
@@ -1069,7 +1022,6 @@ Ces instruments ont fait preuve de leur efficacité. Selon le DGAC, entre 2004 e
 Il resterait encore environ 45 000 locaux potentiellement éligibles à l’insonorisation pour un montant d’aide approchant 675 M€, dont 27 500 logements en région parisienne. Cependant, paradoxalement, les recettes de la taxe sur les nuisances sonores aériennes (TNSA) versées par les compagnies aériennes pour financer l’insonorisation sont supérieures au coût actuel des travaux d’insonorisation à cause d’une demande durablement faible de prise en charge des travaux. Il en résulte un excédent de trésorerie de TNSA estimé à 110,5 millions d’euros.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 <!-- tableau id=p051-t119 pages=51 -->
 - **Titre** : Excédent de trésorerie de TNSA des aéroports
@@ -1096,7 +1048,6 @@ Cette situation s’explique par plusieurs facteurs. D’une part, les montants 
 En outre, l’article R. 571-87 du code de l’environnement prévoit un plafonnement de la prise en charge des travaux à 80 % de leur coût, le reste étant financé par les propriétaires des logements eux-mêmes. En cas de très faibles revenus (12 455 €, pour la première part de quotient familial, majorée de 3 326 € pour chaque demi-part supplémentaire), l’aide est portée à 90 % du montant des travaux. Les travaux sont pris en charge à 100 % uniquement pour les propriétaires bénéficiaires de l’allocation de solidarité aux personnes âgées ou de certaines aides sociales. Entre 2012 et 2014, avait été mis en place un taux de prise en charge des travaux de 100 %. Selon la DGAC, « le retour d’expérience de la mise en œuvre d’une telle mesure a montré qu’en l’absence de ressources de financement calibrées au bon niveau, l’afflux de nouvelles demandes dans les services des exploitants pouvait engorger durablement le dispositif et créer une file d’attente de plusieurs années en contradiction totale avec l’objet même de cette politique publique ».
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 Pour les rapporteurs, la situation actuelle d’atonie des travaux d’insonorisation est en contradiction avec l’objet même de cette politique publique. La DGAC reconnaît d’ailleurs que « le niveau élevé de trésorerie actuellement disponible permettrait cependant, sans doute, d’absorber un regain d’activité ». C’est la raison pour laquelle la FNAM est favorable à un relèvement à 100 % du taux de prise en charge des travaux pour 2 ans. Les rapporteurs estiment qu’il serait cependant plus équitable de définir un nouveau taux de prise en charge pérenne plutôt que temporaire. Un relèvement à 95 % de la prise en charge de droit commun des travaux d’insonorisation serait donc opportun, car elle lèverait le principal frein à la demande d’insonorisation des logements.
 
@@ -1105,7 +1056,6 @@ Enfin, plusieurs acteurs entendus ont évoqué la possibilité de rouvrir le dro
 En outre, un élargissement de l’éligibilité aux aides à l’insonorisation pourrait être opportun. Ainsi que l’indique BruitParif, « il est fréquent que des secteurs autour des territoires soient concernés par des dépassements de la valeur limite réglementaire de 55 dB (A) selon l’indicateur Lden dans une configuration mais pas dans l’autre et qu’en moyenne sur l’année il n’y ait pas de dépassement et que par conséquent ils ne soient pas éligibles à l’aide à l’insonorisation ». Pour les rapporteurs, le périmètre des PGS pourrait être
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 ## étendu aux locaux concernés par un dépassement des valeurs réglementaires sur une partie significative de l’année, par exemple plusieurs mois.
 
@@ -1126,7 +1076,6 @@ Les seules restrictions de l’urbanisme actuellement en vigueur concernent les 
 En revanche, pour les infrastructures de transport terrestre, les règles d’urbanisme sont particulièrement limitées.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 À proximité d’une infrastructure de transport terrestre, il est possible de construire n’importe quel type de bâtiment dès lors qu’il est correctement insonorisé. Comme le souligne SNCF Réseau, « le classement sonore n’est pas une règle d’urbanisme mais une règle de construction visant à faire en sorte que les nouvelles constructions situées en secteurs affectés par le bruit soient suffisamment insonorisées pour éviter l’apparition de nouveaux points noirs du bruit ». Ainsi, il n’existe aucune servitude d’urbanisme empêchant la construction de certains types de locaux, BruitParif regrette ainsi que « rien n’empêche de construire au droit de l’A6, du périphérique ou d’une voie ferrée ». Le CGEDD dresse un constat similaire : « Il n’existe paradoxalement aucune restriction de droit à l’occupation de l’espace riverain des voies bruyantes par des immeubles d’habitation ou d’accueil de publics sensibles tels que les enfants. Il est donc possible de construire au voisinage des voies ferrées et des routes à trafic intense, dès lors que les immeubles respectent les normes d’isolation acoustique aux bruits extérieurs. (…) Le silence du code de l’urbanisme sur le bruit des transports terrestres, comparé aux dispositions très complètes qu’il édicte au voisinage des aérodromes, surprend. Il paraît étrange qu’on puisse implanter une crèche ou une nouvelle école le long d’une voie rapide urbaine, sous la seule condition que le bruit à l’intérieur, fenêtres fermées, respecte les valeurs limites édictées par la réglementation ».
 
@@ -1137,7 +1086,6 @@ Une telle interdiction de construction de logements à proximité des infrastruc
 Le CGEDD note dans son rapport précité de 2017 qu’il « a été signalé à la mission des exemples paradoxaux de crèches implantées en ZAC le long d’une voie rapide urbaine, alors que les terrains à l’arrière, jugés commercialement plus intéressants, étaient réservés aux bureaux et aux entreprises. A contrario, les urbanistes et les architectes savent aujourd’hui construire le long des voies bruyantes des immeubles tolérants au bruit (bureaux, hôtels, salles de sport…), dont la façade côté voie est occupée par les espaces les moins nobles (couloirs, cuisines et sanitaires…) et qui jouent vis-à-vis des immeubles à l’arrière le rôle bienvenu d’écrans acoustiques ». Des règles d’urbanisme plus strictes impliqueraient que les logements soient construits « en deuxième rideau » ou en cœur d’îlots.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 L’AE souligne ainsi « l’intérêt, voire la nécessité d’approches globales, inscrites conjointement dans les politiques d’aménagement et urbanisme et de transport et mobilités ». La conception de certains projets d’aménagement prenant en compte ex ante la question du bruit « peut permettre de créer des situations qui intrinsèquement exposent moins les populations au bruit ». L’AE a mis en avant auprès des rapporteurs l’aménagement du projet de la ZAC Lyon Confluence pour lequel ces questions ont été prises en compte.
 
@@ -1152,7 +1100,6 @@ Malheureusement, les rapporteurs ont constaté, la quasi-absence d’articulatio
 [^1]: 1 CIDB, 2019 « convergences des actions Bruit, Climat, Air, Énergie pour une planification plus performante ».
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 Un exemple de superposition des outils : le transport aérien
 
@@ -1181,7 +1128,6 @@ LA GÊNE LIÉE AU BRUIT
 Les indicateurs énergétiques utilisés dans les réglementations françaises et européennes mesurent un niveau moyen de bruit, sur une période annuelle. Cette méthode est considérée comme adaptée pour mesurer la gêne ressentie du fait du bruit routier, qui compte assez peu de pics. Or, le bruit ferroviaire et le bruit aérien se caractérisent par des pics de forte intensité. Comme le met en avant la DGPR, cette méthode « a le défaut de “lisser” les pics de bruit, qui sont pourtant l’une des sources principales de nuisances dans le cas d’infrastructures avec un trafic intermittent, comme le trafic ferroviaire ».
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 Selon l’Université Gustave Eiffel, « un même niveau de bruit en Lden peut aussi bien correspondre à de nombreux événements peu bruyants que peu d’événements très bruyants, alors que le ressenti des riverains n’est pas le même dans les deux situations ».
 
@@ -1196,7 +1142,6 @@ Les pics de bruit nocturnes sont notamment source de perturbation du sommeil. Or
 [^1]: 1 Anses, février 2013, Évaluation des impacts sanitaires extra-auditifs du bruit environnemental
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 Ce décalage entre la réglementation actuelle et les effets sanitaires du bruit est source d’insécurité juridique pour les porteurs de projets. Le respect des normes en vigueur par ces derniers ne les protège pas de décisions de justice défavorables liées à la gêne subie par les riverains du fait du bruit émis par les voies. SNCF Réseau a ainsi indiqué aux rapporteurs avoir reçu depuis la mise en service des lignes de LGV BPL et SEA et du contournement ferroviaire de Nîmes et de Montpellier (CNM) en 2017 environ 250 requêtes avec une réclamation totale estimée à près de 40 millions d’euros.
 
@@ -1207,7 +1152,6 @@ Ces condamnations des gestionnaires d’infrastructures concernés (LISEA et Eif
 Une meilleure prise en compte de ces pics de bruit par la réglementation est souhaitable. Cet objectif est affirmé à l’article L. 571-10-2 du code de l’environnement, créé par l’article 90 de la loi du 24 décembre 2019 d’orientation des mobilités (LOM). Il prévoit que « les indicateurs de gêne due au bruit des infrastructures de transport ferroviaire prennent en compte des critères d’intensité des nuisances ainsi que des critères de répétitivité, en particulier à travers la définition d’indicateurs de bruit événementiel tenant compte notamment des pics de bruit ». Un indicateur événementiel mesure l’intensité d’un événement sonore et le nombre d’événements : il permet ainsi d’éviter de considérer de la même façon un bruit moyen et durable et des pics de bruit répétés.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 Il a fallu attendre trois ans après la parution de la LOM, pour qu’un arrêté conjoint des ministres chargés des transports, de l’environnement et du logement du 29 septembre 2022 pris en application du même article L. 571-10-2, fixe à titre expérimental les modalités de détermination et d’évaluation applicables à l’établissement d’indicateurs de gêne due au bruit événementiel des infrastructures de transport ferroviaire1. Cet arrêté, réalisé avec l’appui technique du Cerema, identifie plusieurs indicateurs événementiels à tester sur différentes voies ferrées. Ces tests visent notamment à vérifier la fiabilité technique de la mesure des indicateurs.
 
@@ -1222,7 +1166,6 @@ Ainsi, pour SNCF Réseau, « il s’agit de difficultés techniques rédhibitoir
 [^1]: 1 Arrêté du 29 septembre 2022 fixant à titre expérimental les modalités de détermination et d’évaluation applicables à l’établissement d’indicateurs de gêne due au bruit événementiel des infrastructures de transport ferroviaire.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 La DGPR a indiqué aux rapporteurs qu’une deuxième phase de l’expérimentation serait lancée à la suite de l’analyse détaillée des résultats de la phase initiale.
 
@@ -1235,7 +1178,6 @@ Pour les rapporteurs, il est indispensable d’appliquer l’article 90 de la LO
 [^1]: 1 Avis du Conseil national du bruit du 7 juin 2021 sur les pics de bruit des infrastructures ferroviaires
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 Proposition n° 5 : Appliquer pleinement la loi d’orientation des mobilités (LOM) avec la fixation d’un calendrier précis pour les prochaines phases d’expérimentation d’indicateurs événementiels et la réalisation d’études de santé publique.
 
@@ -1254,7 +1196,6 @@ De telles réglementations sont en vigueur pour le transport ferroviaire dans ce
 [^1]: 1 Voir le rapport de la mission de médiation relative aux nuisances générées par les TGV auprès des riverains des lignes Bretagne-Pays-de-la-Loire et Sud-Europe-Atlantique, p. 31.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 Ces spécificités ont été prises en compte par le législateur. L’article L. 571-10-3 du code de l’environnement, créé par l’article 91 de la LOM, prévoit que « les nuisances générées par les vibrations que la réalisation ou l’utilisation des infrastructures de transport ferroviaire provoquent aux abords de celles-ci font l’objet d’une évaluation et de la détermination d’une unité de mesure spécifique ». Il précise que « l’État engage une concertation avec les parties prenantes concernées pour définir, d’ici au 31 décembre 2020, les méthodes d’évaluation des nuisances vibratoires mentionnées au premier alinéa, pour déterminer une unité de mesure spécifique de ces nuisances, pour fixer des seuils de vibration aux abords des infrastructures ferroviaires ainsi que pour déterminer les responsabilités de chacune des parties prenantes ». Le Cerema pilote actuellement un groupe de travail afin de prendre en compte les vibrations lors des passages des trains.
 
@@ -1265,7 +1206,6 @@ Pour les rapporteurs, une meilleure prise en compte de l’ensemble des impacts 
 Proposition n° 6 : Mener au plus vite des études préalables à la définition d’indicateurs qui prennent en compte les vibrations, le bruit solidien et les basses fréquences sonores
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 C. UN ÉCART ENTRE LA RÈGLEMENTATION ET LES SEUILS DE RISQUE
 
@@ -1284,7 +1224,6 @@ Les rapporteurs partagent les inquiétudes de l’AE sur l’insuffisante prise 
 Toutefois, l’application stricte des normes de l’OMS aux nouveaux projets d’infrastructures de transport est, pour le moment, difficilement envisageable. Elle pourrait paralyser la réalisation des projets indispensables pour assurer le report modal et le respect de nos engagements climatiques. En effet, comme le rappelle le Cerema, « ces seuils portent sur l’environnement sonore (et non pas sur le niveau sonore à l’intérieur d’une habitation). L’exposition au bruit est donc évaluée différemment. Cela engendre de très grandes variations dans les seuils, qui ne sont finalement pas comparables : le seuil de la réglementation française s’entend en complément de niveaux d’isolement phonique, notamment des logements, contrôlés fenêtres fermées, tandis que le seuil de l’OMS concerne le bruit perçu dans les espaces extérieurs ou intérieurs fenêtres ouvertes ».
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Actuellement, le respect de la réglementation française peut en effet être atteint par des actions complémentaires de réduction du bruit à la source, de limitation de sa propagation et d’isolation des bâtiments. L’application des seuils de l’OMS, qui mesurent le bruit fenêtres ouvertes, exigerait donc de ne pas pouvoir utiliser l’isolation des bâtiments pour respecter la réglementation et de n’avoir recours qu’à des mesures de réduction du bruit à la source. Ainsi, selon le Cerema, « pour passer par exemple de 60 dB (A) pour le LAeq (22 h 00-6 h 00) en façade extérieure d’un logement avec fenêtre fermée, issu de la réglementation française, à 45 dB (A) qui est la valeur limite recommandée par l’OMS en extérieur, il faudrait diviser par 16 le trafic. On peut préciser que la perception auditive de l’oreille humaine n’évolue pas de manière linéaire, et que, pour que l’oreille humaine ait la sensation qu’il y a deux fois moins de bruit, il faut une baisse de 10 dB (A), ce qui revient à diviser le trafic par 10 ».
 
@@ -1297,7 +1236,6 @@ En outre, une évolution éventuelle de la réglementation ne peut être décid�
 Les premiers résultats de ces travaux, menés sur quatre projets routiers, montrent qu’il n’est pas encore réaliste de transformer les recommandations de l’OMS en indicateurs réglementaires. Le Cerema a en effet indiqué aux rapporteurs que « les recommandations OMS impliqueraient une augmentation de la surface impactée d’un facteur entre 2 et 4 ». Par conséquent, « l’application des seuils OMS imposerait donc l’utilisation massive d’écrans acoustiques, dont la taille et le coût augmenteraient considérablement, sans toutefois garantir la protection de l’ensemble des bâtiments sensibles, la hauteur des murs n’étant pas infinie. Cette approche poserait donc des problèmes d’intégration paysagère et engendrerait des contraintes techniques et financières importantes ». Pour le Cerema, « compte tenu du surcoût engendré par la prise en compte systématique des seuils OMS, une réponse graduée pourrait être d’envisager ponctuellement le respect d’un seuil intermédiaire en priorité dans les zones où un nombre important de populations impactées ».
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 Pour les rapporteurs, ces résultats ne doivent pas pour autant justifier une inaction réglementaire. Si la définition immédiate de nouveaux seuils réglementaires au niveau des seuils OMS n’est pas techniquement envisageable à ce stade, cette étude d’impact pourrait mettre en lumière les évolutions possibles de la réglementation, selon deux orientations. D’une part, une diminution des seuils en vigueur pourrait être envisagée pour les nouveaux projets d’infrastructures si les conditions opérationnelles et financières sont réunies. D’autre part, une meilleure prise en compte du bruit de façade, fenêtres ouvertes, pourrait être étudiée. Comme l’a en effet indiqué BruitParif aux rapporteurs, le réchauffement climatique, de plus en plus source d’une augmentation de la fréquence, de l’intensité et de la durée des épisodes caniculaires, devrait inciter la population à ouvrir les fenêtres de leurs habitations la nuit dans les grandes agglomérations.
 
@@ -1306,7 +1244,6 @@ L’une des possibilités envisageables pour abaisser au cas par cas les indicat
 [^1]: 1 Arrêté du 29 septembre 2022 fixant à titre expérimental les modalités de détermination et d’évaluation applicables à l’établissement d’indicateurs de gêne due au bruit événementiel des infrastructures de transport ferroviaire.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Pour les rapporteurs, guidés par le légitime souci de garantir la sécurité juridique des projets en cours, ces nouvelles exigences ne pourraient s’appliquer qu’aux nouvelles infrastructures et aux modifications significatives des infrastructures existantes.
 
@@ -1327,7 +1264,6 @@ A. LES POLITIQUES DE PRÉVENTION DE L’EXPOSITION À LA POLLUTION SONORE SOUFFR
 L’exposition des populations au bruit émis par les transports est un enjeu qui fait intervenir une dizaine d’administrations centrales et opérateurs de l’État ainsi qu’une autorité administrative indépendante.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 La direction générale de la prévention des risques (DGPR), responsable de la politique de lutte contre le bruit, définit les actions de prévention et de limitation de la pollution sonore. Au sein de cette direction, cette fonction est assurée par la mission du bruit et des agents physiques.
 
@@ -1346,7 +1282,6 @@ Plusieurs autres administrations sont concernées.
 Si la direction générale de la santé (DGS) a un rôle en matière de bruit de voisinage, elle n’est pas impliquée dans les politiques de lutte contre la pollution sonore liée aux transports. Le ministère de la santé a ainsi déclaré aux rapporteurs que « les projets concernant les transports ne sont pas soumis au ministère chargé de la santé par les ministères qui portent les projets d’infrastructures ».
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 Parmi les opérateurs de l’État, deux ont des compétences en matière de bruit :
 
@@ -1361,7 +1296,6 @@ Elle a aussi un rôle consultatif : elle rend des avis sur les plans et programm
 Pour les rapporteurs, le pouvoir de sanction reconnu à l’Acnusa afin d’assurer le respect de la réglementation sonore aux abords des aéroports est stratégique pour lutter contre le bruit. Il pourrait donc être opportun d’étudier la possibilité d’envisager son renforcement pour permettre à cette autorité de s’imposer comme un véritable « gendarme du bruit des transports ».
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 Le Conseil national du bruit (CNB) : une instance consultative sans rôle stratégique
 
@@ -1376,7 +1310,6 @@ Il peut, à son initiative et après en avoir informé le ministère chargé de 
 Proposition n° 8 : Redéployer des moyens humains au profit de la DGPR pour renforcer l’efficacité du pilotage de la politique de lutte contre le bruit.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 Lutte contre le bruit : les ménages, principaux contributeurs financiers
 
@@ -1399,7 +1332,6 @@ Source : Ministère de l’aménagement du territoire et de la transition écolo
 Dans le cadre du bruit routier et ferroviaire, l’organisation territoriale des services de l’État est fixée par la circulaire du 12 juin 2001 relative à l’Observatoire du bruit des transports terrestres - Résorption des points noirs du bruit des transports terrestres qui prévoit la mise en place d’un observatoire du bruit des transports terrestres aux niveaux départemental, régional et national et la résorption des points noirs du bruit des réseaux routiers et ferroviaires nationaux.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 Cette circulaire prévoit un comité de pilotage départemental fédérant l’ensemble des acteurs concernés par la lutte contre le bruit des transports terrestres ayant notamment vocation à inciter l’ensemble des gestionnaires à agir, y compris les collectivités. Elle précise en particulier que le préfet de département propose au préfet de région, chaque année, une liste hiérarchisée des opérations des points noirs du bruit des réseaux routiers et ferroviaires qui lui paraissent devoir être engagées rapidement.
 
@@ -1414,7 +1346,6 @@ Pour les rapporteurs, regrouper les moyens humains de l’État dans les service
 En particulier, les observatoires du bruit pourraient être organisés à l’échelle régionale, plutôt que départementale. Les rapporteurs jugent opportun de généraliser les observatoires comme BruitParif et Acoucité. Ce modèle, qui implique l’État, les collectivités territoriales, les acteurs des activités bruyantes et des associations de riverains permettrait de mettre en commun les compétences entre les départements, mais également entre l’État et les collectivités territoriales. Une collaboration entre observatoires régionaux pour mutualiser les coûts serait également pertinente. Dans certains cas, afin d’assurer une maîtrise efficace des coûts, ces observatoires pourraient être créés au sein des Associations Agréées Surveillance Qualité de l’Air (AASQA). Ces observatoires régionaux fourniraient un appui technique aux collectivités qui auraient ainsi moins besoin d’avoir recours à une expertise externe.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 Ces observatoires sont également un moyen pertinent d’impliquer de façon participative les habitants, représentés au sein de leur gouvernance, dans les politiques relatives au bruit. Or, comme l’ont souligné les chercheurs de l’Université Gustave Eiffel entendus « des recherches participatives sur le bruit montrent l’intérêt d’une meilleure implication des habitants dans les processus décisionnels. ».
 
@@ -1433,7 +1364,6 @@ Les points noirs de bruit (PNB) ont fait l’objet depuis une quarantaine d’an
 Le premier plan de résorption des points noirs de bruit a été lancé en 1984. Le rapport La résorption des Points Noirs du bruit routier et ferroviaire, rédigé en 1998 par Claude Lamure, réalisé sur la demande de la ministre de l’Aménagement du territoire et de l’environnement d’alors, Dominique Voynet, dresse un bilan contrasté des progrès réalisés depuis cette date. Il souligne en particulier le manque de fiabilité des bases de données relatives aux points noirs de bruit et la nécessité d’augmenter les investissements pour les résorber. Ce constat a fait réagir le Gouvernement qui s’est fixé, en 1999, l’objectif de résoudre les situations critiques en dix ans.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 La circulaire du 12 juin 2001 relative à l’Observatoire du bruit des transports terrestres - Résorption des points noirs du bruit des transports terrestres assure la déclinaison territoriale de cette ambition. Ce texte, encore d’actualité, définit l’organisation locale de l’action de l’État pour résorber les PNB.
 
@@ -1448,7 +1378,6 @@ Actuellement, la résorption des PNB ne fait plus l’objet d’une enveloppe bu
 D’après les informations communiquées par la DGITM aux rapporteurs, pour ce qui concerne le réseau national concédé antérieur à la loi bruit de 1992, la DGITM s’est appuyée depuis le début des années 2000 sur les concessionnaires autoroutiers pour l’ensemble des points noirs bruit. Fin 2025, la quasi-totalité des points noirs du bruit aura été résorbée. S’agissant du réseau non concédé, les CPER 2015-2020 ont déployé un financement total de 104 M€ (dont 78 M€ de part État), dédié au traitement des nuisances sonores le long des routes existantes essentiellement par écrans phoniques. Des financements à hauteur de 7,2 M€ ont été mis en place sur la période 2023-2024, dont une participation de l’État de 6,5 M€, pour traiter la résorption des PNB par écrans phoniques et par isolations de façades sur le réseau national non concédé.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 S’agissant du réseau national non concédé, il y a donc une diminution des moyens consacrés à la résorption des PNB ces dernières années. Cette baisse progressive des crédits consacrés à la résorption des PNB explique l’échec des politiques en la matière. Dès 2017, le CGEDD soulignait que cette politique était dans une impasse. Il estimait à 53 000 le nombre de bâtiments (et à 62 000 le nombre de logements) pouvant être considérés comme des points noirs de bruit ferroviaires, SNCF Réseau n’en ayant traité alors que 2 200. Quant au bruit routier, le CGEDD mettait en avant que « le Cerema estime à 850 000 le nombre de logements situés dans des points noirs de bruit routier. Sur la base d’un coût de traitement unitaire par logement de 7 000 €, le coût de résorption des points noirs de bruit serait de l’ordre de 6 Md€, soit 6 fois plus que l’estimation produite en 2008. La différence provient clairement de la prise en compte toute récente des points noirs des réseaux “historiques” des collectivités territoriales ». Par comparaison, « le plan bruit de l’Ademe mené entre 2009 et 2015 a mobilisé environ 90 M€ pour le traitement des points noirs de bruit routiers et a permis de protéger 3 324 logements (par mur anti-bruit ou par isolation de façade) ». Ainsi, le nombre de points noirs de bruit liés aux transports terrestres serait d’environ 900 000. Le rythme de traitement de ces derniers est sans commune mesure avec leur nombre.
 
@@ -1459,7 +1388,6 @@ Les PNB ferroviaires ont également bénéficié d’un plan de 172 millions d�
 Pour les rapporteurs, réaliser une cartographie nationale des points noirs de bruit est impératif. Ce travail pourrait être piloté par les observatoires de bruit régionaux avec l’appui technique du Cerema.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Carte du recensement des PNB ferroviaires
 
@@ -1472,7 +1400,6 @@ Ce plan doit en particulier garantir une meilleure prise en charge des travaux p
 En application de l’article D. 571-56 du code de l’environnement, pour les opérations d’isolation acoustique des locaux d’enseignement, de soins, de santé et d’action sociale, le montant maximum prévisionnel de la subvention est égal au montant prévisionnel de la dépense subventionnable.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 En revanche, pour les opérations d’isolation acoustique des locaux d’habitation du parc privé, le montant de la subvention est fixé à 80 % du montant des travaux. Un taux dérogatoire de 90 % est applicable pour les personnes à faible revenu1. L’aide représente 100 % du montant des travaux pour les personnes bénéficiaires de certains minimas sociaux.
 
@@ -1495,7 +1422,6 @@ Afin de mener des politiques efficaces, une connaissance technique et scientifiq
 [^1]: 1 12 455 €, pour la première part de quotient familial, majorée de 3 326 € pour chaque demi-part supplémentaire. 2 Arrêté du 4 juillet 2024 modifiant l’arrêté du 3 mai 2002 pris pour l’application du décret n° 2002-867 du 3 mai 2002 relatif aux subventions accordées par l’État concernant les opérations d’isolation acoustique des points noirs du bruit des réseaux routier et ferroviaire nationaux.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 Proposition n° 11 : Augmenter le nombre d’appels à projets scientifiques sur la pollution sonore afin de porter la recherche française au niveau de ses principaux voisins européens.
 
@@ -1510,7 +1436,6 @@ Des travaux sont actuellement menés pour étudier les synergies entre rénovati
 [^1]: 1 La DGPR mentionne également une valorisation indirecte par les économies réalisées en termes de coût social, qui est surtout non-marchand (bien-être et meilleure santé), même s’il est aussi marchand pour certaines de ces composantes (économies réalisées par le système de santé).
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 En application de l’article R. 154-4 du code de la construction et de l’habitation, les bâtiments faisant l’objet de travaux de rénovation énergétique globale ou de travaux de rénovation importants et qui figurent dans les zones de dépassement des valeurs limites sur les cartes de bruit routier et ferroviaire ou qui sont situés dans une zone de bruit du plan de gêne sonore d’un aéroport sont tenus à certaines obligations de performance acoustique1. En effet, si les travaux comprennent le remplacement ou la création de parois vitrées ou portes donnant sur l’extérieur, la réfection d’une toiture, ou l’isolation thermique de parois opaques donnant sur l’extérieur, ces différents équipements doivent respecter des performances acoustiques supérieures à un certain seuil.
 
@@ -1521,7 +1446,6 @@ La DHUP a indiqué aux rapporteurs que des contrôles relatifs au respect de la 
 [^1]: 1 Les obligations portent sur les équipements donnant sur les pièces principales des bâtiments d’habitation, les pièces de vie d’établissements d’enseignement, les locaux d’hébergement et de soins d’établissements de santé, et les chambres d’hôtel.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 La réglementation des travaux d’isolation complexe gagnerait à être simplifiée et harmonisée. La FFB a ainsi mis en avant l’existence de « divergences entre réglementation thermique et réglementation acoustique vis-à-vis des bruits extérieurs. Dans la réglementation acoustique, au-delà d’une distance de 300 mètres, on considère qu’une voie de catégorie 1 (catégorie la plus bruyante) n’a plus d’impact. Dans la réglementation thermique, le classement au bruit des baies est fait de façon à identifier les bâtiments nécessitant la mise en place d’une climatisation, considérant que celle-ci est nécessaire dès lors que le bruit est trop important pour ouvrir les fenêtres. Ici, la réglementation considère que, au-delà d’une distance de 700 mètres, les voies de catégorie 1 n’ont plus d’impact ».
 
@@ -1534,7 +1458,6 @@ Concernant spécifiquement les travaux de rénovation thermique bénéficiant d�
 Les travaux de rénovation urbaine pourraient aussi être un vecteur de diminution de l’exposition des populations à la pollution sonore. Les quartiers les plus défavorisés sont en effet fréquemment ceux qui sont les plus sujets à une exposition excessive au bruit. Le rapport Lamure de 1998 mettait déjà en avant une corrélation positive entre faible niveau de vie et exposition au bruit. L’ANRU, au titre de ses missions de rénovation urbaine, notamment en matière de quartier prioritaire de la politique de la ville (QPV), pourrait prévoir un volet acoustique systématique dans les opérations de rénovation urbaine qu’elle contribue à financer.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Proposition n° 12 : Mieux articuler rénovation thermique et acoustique des bâtiments en :
 
@@ -1551,7 +1474,6 @@ Prévoir cette information est, pour les rapporteurs, préférable à l’instit
 Proposition n° 13 : Promouvoir l’information sur les niveaux sonores auxquels est exposé un bien immobilier à l’occasion de sa location ou sa cession.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 ## 3. Accentuer la lutte contre le bruit routier, première source d’exposition aux nuisances sonores
 
@@ -1570,7 +1492,6 @@ Ce dispositif a été expérimenté en 2022 sur huit sites au sein de sept colle
 [^1]: 1 Paris (2 sites : rue Cardinet dans le 17e et rue d’Avron dans le 20e), Rueil-Malmaison, Villeneuve-le-Roi, Communauté de communes de la Haute Vallée de Chevreuse, Bron, Nice, Toulouse.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 ## Le radar sonore « Hydre » conçu par BruitParif
 
@@ -1585,7 +1506,6 @@ Le décret n° 2022-1 du 3 janvier 2022 fixant la procédure d’expérimentatio
 Si les résultats se révèlent concluants, les rapporteurs appellent à déployer cet outil sur l’ensemble du territoire. La DGPR a néanmoins appelé l’attention des rapporteurs sur une difficulté de déploiement rapide des radars sonores. Saisi pour avis sur le décret précisant les contours de l’expérimentation de l’utilisation des radars sonores, le Conseil d’État a considéré qu’il était nécessaire d’adapter l’article L. 130-9 du code de la route prévoyant l’expérimentation du dispositif.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 Proposition n° 14 : Déployer des radars sonores sur l’ensemble du territoire, une fois la phase d’expérimentation terminée et évaluée.
 
@@ -1602,7 +1522,6 @@ Les rapporteurs considèrent que cette situation n’est pas satisfaisante et qu
 [^1]: 1 La valeur reportée sur la carte grise, qui est issue d’une prise de mesure statique - à la différence de la mesure réalisée pour la mise sur le marché d’un véhicule -, prend en compte, d’une part, la valeur limite que le véhicule ne doit pas dépasser à l’arrêt, par exemple 75 dB (indiquée dans la case U1 sur la carte grise) et, d’autre part, le régime du moteur en tour par minute (tr/min) à la moitié de son régime de puissance maximal, ce qui permet d’obtenir la valeur U2 sur la carte grise, par exemple 4400 tr/min. 2 Un véhicule sportif, à l’instar d’une moto grosse cylindrée ou d’une supercar peut atteindre des puissances motrices très importantes, allant jusqu’à 8 000 tr/min, ce qui peut entraîner une hausse notable de l’intensité acoustique estimée jusqu’à +6 % par rapport à un véhicule plus commun.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 À cet égard, il propose que les seuils d’homologation fixés pour la mise en circulation des véhicules sur le marché et ceux définis pour l’immatriculation du véhicule convergent, et notamment que les données renseignées en case U2 tiennent davantage compte des particularités du véhicule.
 
@@ -1623,7 +1542,6 @@ Enfin, concernant le bruit routier, les rapporteurs estiment nécessaire une ré
 Un abaissement généralisé des vitesses de circulation nocturne (22 h – 6 h) sur l’ensemble du territoire ne serait pas opportun, il apparaît cependant utile d’adapter la réglementation à la lutte contre le bruit routier nocturne.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 Les rapporteurs proposent ainsi que soit ouverte aux maires ou, le cas échéant, aux présidents d’EPCI, la faculté d’abaisser les vitesses de circulation nocturne pour mieux protéger le sommeil et la santé des habitants de leurs agglomérations en fonction des spécificités de leurs territoires.
 
@@ -1642,7 +1560,6 @@ Le fret ferroviaire, essentiel pour décarboner le transport de marchandises, en
 L’évolution du droit européen a favorisé le rétrofit des wagons fret et a permis de diviser par deux le bruit produit par ces matériels. Selon SNCF réseau la réglementation européenne « ayant conduit au rétrofit des wagons fret a pratiquement divisé par deux le bruit produit par ces matériels. ».
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 Il pourrait être opportun d’accentuer cet effort. Pour ce faire, le rétrofit des locomotives diesel, remplacées par des locomotives électriques, envisagé initialement pour décarboner le transport ferroviaire, permettrait également d’améliorer significativement la prévention de la lutte contre le bruit généré par le fret. Néanmoins, sa mise en œuvre reste lourde et coûteuse. En effet, les itinéraires de fret ne sont pas toujours complètement électrifiés et il est donc nécessaire de prévoir qu’une partie du trajet s’effectue en recourant à des batteries électriques. L’usage de locomotives « bi-modes », utilisant du diesel et de l’électricité lorsque l’infrastructure le permet pourrait également être envisagé. Un appui financier aux opérateurs de fret pour l’achat de ces locomotives, notamment à travers une éligibilité aux certificats d’économie d’énergie (C2E) serait opportun.
 
@@ -1657,7 +1574,6 @@ Les gestionnaires d’infrastructure, comme SNCF Réseau et la RATP, prennent do
 [^1]: 1 Voir, sur cette réglementation, la partie II. 2 Voir le 1) du présent B.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 Or, l’opérateur de transport a indiqué aux rapporteurs constater fréquemment dans le cadre des avis qu’il rend1 sur les projets de constructions à proximité des voies, une insuffisante prise en compte de ces enjeux : « À ce jour, 90 % des dossiers instruits par la RATP reçoivent un avis défavorable pour non prise en compte des enjeux acoustiques et vibratoires ou prise en compte de façon très générique, nécessitant la réalisation d’une étude acoustique et vibratoire en bonne et due forme pour assurer le respect du confort des futurs occupants au regard des sources de bruit et de vibrations spécifiques liées à l’exploitation d’une infrastructure de transport terrestre (équipements/ouvrages annexes associés) qui, bien que conforme, produit, de fait, du bruit et des vibrations ». Pour les projets de construction à proximité des infrastructures majeures de transport terrestre, une étude acoustique et, pour le transport ferroviaire, vibratoire, pourrait être systématiquement réalisée.
 
@@ -1674,7 +1590,6 @@ Actuellement six études d’impact selon l’approche équilibrée (EIAE) sont 
 [^1]: 1 En application de l’article L. 2231-7 du code des transports, les projets de construction, d’opération d’aménagement ou d’installation pérenne ou temporaire, y compris les installations de travaux routiers, envisagés à une distance par rapport à l’emprise de la voie ferrée ou, le cas échéant, par rapport à l’ouvrage d’art, l’ouvrage en terre, la sous-station électrique ou le passage à niveau, inférieure à un seuil défini par décret en Conseil d’État, font l’objet d’une information préalable auprès du gestionnaire d’infrastructure et, le cas échéant, du gestionnaire de voirie routière. 2 Règlement (UE) n° 598/2014 du 16 avril 2014 relatif à l’établissement de règles et de procédures concernant l’introduction de restrictions d’exploitation liées au bruit dans les aéroports de l’Union
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 La diminution de la pollution sonore liée au trafic aérien repose sur quatre piliers :
 
@@ -1695,14 +1610,12 @@ L’union française contre les nuisances des aéronefs (UFCNA) met ainsi en ava
 [^1]: 1 Voir la partie 2) du B du I « 2. Le transport aérien expose une faible part de la population au bruit, mais avec une forte intensité ».
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 Restrictions nocturnes en vigueur dans les aéroports français
 
 Source : Acnusa
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Toutefois, aucune restriction de trafic généralisée ne peut être envisagée à l’échelle nationale, une telle mesure serait incompatible avec le droit de l’Union européenne, qui prévoit que de telles restrictions ne peuvent avoir lieu qu’après une EIAE spécifique à une plateforme donnée.
 
@@ -1717,7 +1630,6 @@ Certains aéroports, se trouvent à proximité immédiate de zones densément ur
 La commission a déjà souligné que des mesures supplémentaires, incluant un renforcement du couvre-feu en vigueur, sont nécessaires concernant l’aéroport de Nantes Atlantique.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Le bruit et la fureur : la difficile mise en œuvre du couvre-feu à
 
@@ -1740,7 +1652,6 @@ Depuis 2023, des améliorations sont notables. Selon la DGAC, le nombre de vols 
 - en précisant le périmètre de la notion de « raisons indépendantes de la volonté du transporteur » ;
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 - en permettant aux services locaux de l’aviation civile de s’opposer en temps réel à un mouvement d’avion lorsque la réglementation n’est manifestement pas respectée ;
 
@@ -1759,7 +1670,6 @@ Elle note en outre que les scénarios B et C « auraient de surcroît un impact 
 Une telle affirmation peut être nuancée. Une extension du couvre-feu n’interdit pas de mettre conjointement en place des mesures relatives aux marges sonores des aéronefs utilisés. Comme l’a souligné l’ARS d’Île-de-France, « le scénario C, le plus performant à l’horizon 2027 du point de vue acoustique et sanitaire, est présenté comme le moins favorable au renouvellement de la flotte sur le long terme. Il aurait été intéressant de tester un scénario alternatif qui aurait combiné l’interdiction progressive des appareils à marge acoustique cumulée <17 EPNdB à partir de 22 heures et couvre-feu intégral à partir de 23 heures ». Ce scénario est aussi défendu par les acteurs du secteur aérien.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 Pour BruitParif cependant, il n’y a pas une équivalence stricte des résultats des scénarios envisagés du point de vue de leur impact sur la santé des riverains : « Les études réalisées par Bruitparif dans le cadre de l’analyse des différents scénarios proposés dans l’EIAE de Paris-Orly ont ainsi montré que l’élargissement d’une demi-heure du couvre-feu à Orly (scénario C) permettrait d’obtenir à l’horizon 2029 une diminution de bruit nocturne selon l’indicateur Ln plus importante (-3,4 dB (A)) que ne le permet le scénario A (-2,8 dB(A)) fondé sur une conversion à 100 % des flottes d’aéronefs avec des marges cumulées >= 17 EPNdB ».
 
@@ -1770,7 +1680,6 @@ Plus généralement, les effets du renouvellement des flottes peuvent être diff
 De surcroît, les impacts sanitaires et sociaux du bruit émis par la plateforme sont structurellement sous-estimés selon l’Agence régionale de Santé (ARS) d’Île-de-France : « L’évaluation des impacts acoustiques et sanitaires des mesures de restriction se base sur la valeur limite réglementaire pour le niveau de bruit aérien nocturne (Ln), soit 50 dB (A). L’Organisation mondiale de la Santé porte quant à elle des valeurs-guides sensiblement inférieures : 40 dB (A) pour le Ln. Les impacts sanitaires apparaissent donc globalement sous-évalués par l’EIAE. Malgré le couvre-feu actuel entre 23 h 30 et 6 h 00, plus de 274 000 personnes sont encore exposées à des niveaux qui dépassent la recommandation de l’OMS (40 dBA Ln), contre 57 000 en dépassement de la valeur limite réglementaire (50 dB(A)) et 45 000 souffriraient de fortes perturbations de sommeil (source : Bruitparif, 2023) là où l’AIEA en dénombre moins de 14 000. Par ailleurs, la recommandation de 8 heures de sommeil en continu peut être considérée comme un objectif de santé publique, qui ne peut être atteint pour les riverains des aéroports sans la perspective d’une extension à terme du couvre-feu ».
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 Pour ces raisons, les rapporteurs estiment qu’il n’est pas opportun de conserver un couvre-feu uniquement entre 23 heures 30 et 6 heures, et plaident pour avancer d’une demi-heure le début du couvre-feu, comme le Président du Sénat, Gérard Larcher, l’a lui-même recommandé en mai 20241.
 
@@ -1793,7 +1702,6 @@ Ce constat est partagé par FNE qui considère le cadre juridique actuel insuffi
 [^1]: 1 Dans une lettre datée du 24 mai 2024 adressée au ministre délégué chargé des Transports, Patrice Vergriete. 2 Rapport d’activité annuel de l’Acnusa, 2024.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 Pour les rapporteurs, plus que le rôle de l’administration, les relations conflictuelles entre la riveraineté et les associations d’une part, et les usagers et la DGAC, d’autre part, résultent d’un encadrement insuffisant des activités de l’aviation générale. Comme l’a rappelé l’Acnusa dans un rapport sur l’aviation légère1, celle-ci n’est encadrée que par une circulaire interministérielle de 20052. Cette circulaire indique aux préfets que la lutte contre le bruit généré par l’aviation légère nécessite de :
 
@@ -1814,7 +1722,6 @@ De surcroît, les bénéfices économiques et sociaux des clubs d’aviation de 
 [^1]: 1 Acnusa, 11 avril 2024, Réduire les nuisances de l’aviation légère autour des aérodromes. 2 Circulaire n° 2005-88 du 6 décembre 2005 relative à la maîtrise des nuisances sonores au voisinage des aérodromes d’aviation légère.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 Par conséquent, mieux encadrer l’aviation de loisir et de formation en définissant des niveaux sonores maximaux pour les aéronefs utilisés et en prévoyant des plages horaires de restriction d’exploitation des plateformes serait pertinent. Cette faculté de définir des restrictions d’exploitation pourrait être confiée au maire. Cette compétence pourrait ainsi être exercée au plus près des aérodromes et des riverains et prendre en compte les caractéristiques de chaque territoire. Une telle décentralisation de la compétence est nécessaire compte tenu du nombre de plateformes concernées : il serait difficilement envisageable de publier plusieurs centaines d’arrêtés ministériels sur cette question. Actuellement, en effet, selon l’Acnusa, seuls deux héliports et trois aérodromes disposent d’arrêtés ministériels portant restriction d’exploitation et les plaçant sous le contrôle de l’Acnusa.
 
@@ -1825,7 +1732,6 @@ Source : FNAM, 2023
 Proposition n° 22 : Mieux encadrer l’aviation de loisir et de formation en plaçant le maire au cœur de la décision : lui donner la faculté de définir des niveaux sonores maximaux pour les aéronefs utilisés et des plages horaires de restriction d’exploitation des plateformes.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 # LISTE DES PROPOSITIONS
 
@@ -1854,7 +1760,6 @@ Proposition n° 8 : Redéployer des moyens humains au profit de la DGPR pour ren
 Proposition n° 9 : Regrouper à l’échelle régionale les moyens humains et techniques de lutte contre le bruit et généraliser la mise en place d’observatoires régionaux du bruit afin de renforcer et mutualiser les compétences territoriales.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 Proposition n° 10 : Lancer un plan de résorption des PNB, à partir d’une cartographie préalable des zones concernées, par redéploiement de financements budgétaires, et d’une meilleure prise en charge des travaux d’insonorisation.
 
@@ -1887,7 +1792,6 @@ Proposition n° 21 : Doubler le plafond des amendes infligées par l’Autorité
 Proposition n° 22 : Mieux encadrer l’aviation de loisir et de formation en plaçant le maire au cœur de la décision : lui donner la faculté de définir des niveaux sonores maximaux pour les aéronefs utilisés et des plages horaires de restriction d’exploitation des plateformes.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 # TRAVAUX EN COMMISSION
 
@@ -1908,7 +1812,6 @@ Le report modal du transport routier vers le transport ferroviaire, le transport
 La commission a régulièrement l’occasion de travailler sur les nuisances sonores aériennes, comme le montre l’audition portant nomination du président de l’ACNUSA que nous venons de mener. Pourtant, le transport aérien alimente une part assez faible des nuisances sonores liées aux transports. Il est donc opportun que nous élargissions notre spectre de travail à l’ensemble des modes de transport.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 Vous l’avez compris, la commission de l’aménagement du territoire et du développement durable doit prendre toute sa place dans le débat public sur ce sujet. C’est pourquoi nous avons décidé de lancer une mission interne d’information sur les nuisances sonores causées par les transports. Afin d’associer le plus largement possible les commissaires à ces travaux, il a été décidé qu’un co-rapporteur issu d’un groupe minoritaire serait désigné.
 
@@ -1923,7 +1826,6 @@ M. Gilbert-Luc Devinaz. – Je travaillerai avec plaisir avec Guillaume Chevroll
 M. Jean-François Longeot, président. – Je félicite les rapporteurs et leur souhaite bon courage pour engager ce travail, qui fera l’objet d’une attention particulière.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 ## Communication relative aux résultats du sondage sur le bruit lié aux transports réalisé pour le compte de la commission (Mercredi 30 avril 2025)
 
@@ -1946,7 +1848,6 @@ M. Guillaume Chevrollier. – Nous avons mené avec mon collègue Gilbert-Luc De
 Nous avons en particulier entendu des associations de riverains, qui nous ont expliqué souffrir non de simples nuisances, mais bien d’une véritable pollution sonore qui dégrade leur santé à cause de la proximité d’infrastructures de transports. Nous recevrons cet après-midi des élus locaux qui souhaitent nous faire part du même constat pour leur commune.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 L’Autorité environnementale, la Commission et la Cour des comptes européennes se sont aussi emparées de cette question : comme l’a rappelé le président Longeot, le Parlement ne pouvait donc pas se soustraire à l’examen de cet enjeu qui n’a, pour l’heure, pas fait l’objet d’un travail de contrôle.
 
@@ -1965,7 +1866,6 @@ Afin de mieux cerner la situation, nous avons jugé qu’il serait pertinent de 
 L’étude d’opinion est dans ce contexte destinée à mieux comprendre ce qu’attendent nos concitoyens du législateur en la matière. À cet égard, cette démarche se révèle complémentaire du travail « classique » d’auditions pour recueillir l’opinion de la majorité - quelque peu silencieuse - de nos concitoyens.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 La dernière étude d’opinion d’ampleur sur le bruit, réalisée pour le compte du Conseil national du bruit, datait en effet de plus de 10 ans. Une enquête actualisée portant spécifiquement sur les transports nous est donc apparue d’autant plus opportune et permettait d’utilement éclairer les travaux de notre mission d’information.
 
@@ -1984,7 +1884,6 @@ L’objectif était de faire le point sur la perception de cette problématique,
 Je commencerais par quelques données de cadrage qui permettent de recontextualiser la problématique de l’étude en s’intéressant au ressenti des Français vis-à-vis des nuisances sonores. C’est un sujet qui est loin d’être anecdotique et qui constitue très clairement un enjeu majeur de qualité de vie pour les Français aujourd’hui. Lorsqu’on leur demande ce qui trouble le plus leur qualité de vie au quotidien, les nuisances sonores ressortent très nettement, avec 27 % de citations. La saleté ou la présence de déchets dans l’espace public se situent juste derrière. Viennent ensuite, de manière moins marquée, différents types de nuisances et notamment différents types de pollution. Les nuisances sonores arrivent en tête, quel que soit l’âge des individus. Même si, dans le détail, on constate que les aînés le soulignent avec d’autant plus de vigueur. En outre, on note une sensibilité à ces nuisances d’autant plus marquée que l’on habite dans les territoires urbains et notamment dans les plus grandes agglomérations. Même les habitants des territoires ruraux placent ces nuisances au premier rang. C’est donc une perception qui est partagée par l’ensemble de la population dans toute sa diversité. Ce sujet qui laisse d’ailleurs peu de Français indifférents, puisqu’ils sont très nombreux à nous identifier cette préoccupation, 71 % dont près d’un quart vont même jusqu’à dire que les nuisances sonores les préoccupent beaucoup.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 Nous sommes face à une population qui considère, à 87 %, que les nuisances sonores constituent un réel danger pour la santé humaine. Cette opinion s’exprime avec un niveau de conviction nuancé : 55 % des Français pensent que cela leur semble vrai, tandis qu’un tiers, 32 %, estiment que c’est une vérité scientifique incontestable.
 
@@ -1999,14 +1898,12 @@ Après avoir dressé le constat, l’enjeu est de déterminer la nature, la prov
 Dans le détail, 39 % des personnes déclarent être exposées à des nuisances sonores liées à la circulation routière, 14 % à des nuisances aériennes et 13 % à des nuisances ferroviaires. Le routier est logiquement en tête, tandis que le ferroviaire et l’aérien sont à égalité, touchant une part quasi égale de Français. Les nuisances liées au transport arrivent en deuxième position, à 45 % de citations, faisant presque jeu égal avec les problématiques de voisinage ou de collègues de travail. Les autres sources de nuisances sonores sont reléguées au second plan. Les Français font un lien entre nuisances sonores et santé. Nous avons donc ciblé les principaux concernés, c’est-à-dire ceux qui subissent des nuisances sonores directement causées par les transports. Ces personnes confirment que ces nuisances affectent leur qualité de vie, à 76 %, et 52 % disent que ces nuisances affectent leur santé mentale. Ce score grimpe à 64 % pour les moins de 35 ans, et 38 % évoquent des répercussions sur leur santé physique. Ces personnes décrivent leur ressenti physique en mettant en exergue des symptômes tels que des problèmes de concentration, de fatigue, de stress, d’irritabilité ou de sommeil perturbé. On nous a également fait part de répercussions directes jusque dans l’intimité des foyers, avec des effets d’entrave sur certaines activités du quotidien.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 Une part non négligeable de Français, notamment ceux exposés à des nuisances sonores à leur domicile, nous ont fait part de leurs difficultés. Pour ceux qui ont la chance d’avoir un espace extérieur, il leur est déjà arrivé de ne pas pouvoir en profiter, et pour 55 % d’entre eux, ces nuisances en sont la cause. Ces nuisances perturbent également la possibilité de regarder un film, la télévision, de lire ou de poursuivre des conversations. On note que ces entraves sont d’autant plus ressenties parmi ceux qui sont touchés par des nuisances aériennes ou des nuisances sonores ferroviaires. Pour pallier ces difficultés, une personne sur cinq concernée par ces nuisances sonores prend ou a déjà pris des médicaments pour se soulager, principalement des somnifères, mais aussi des antidépresseurs et des anxiolytiques. Certaines vont même jusqu’à prendre des décisions radicales, notamment quand leur domicile ne joue plus son rôle de refuge. 35 % des personnes gênées par des nuisances sonores causées par les transports se sont déjà absentées au moins une fois de leur domicile en pleine journée, car cela devenait insupportable. 21 % ont déjà dormi ailleurs que chez elles pour les mêmes raisons. Ces scores sont nettement plus élevés dans le cas de nuisances sonores aériennes et ferroviaires. Un quart des personnes qui se déclarent gênées par ces nuisances sonores liées aux transports ont déjà réalisé des travaux d’isolation phonique à leur domicile. 17 % l’envisagent à l’avenir. En définitive, le total cumulé des gens qui ont entrepris ou vont entreprendre des travaux en ce sens est de 41 %.
 
 Ce score atteint 52 % pour les personnes touchées par des nuisances aériennes et 57 % pour celles concernées par des nuisances ferroviaires. La recherche d’atténuation du bruit passe également par le recours à des outils spécifiques et individuels, comme les bouchons d’oreille, utilisés régulièrement par un quart des personnes gênées par les nuisances sonores causées par les transports. Le casque anti-bruit, quant à lui, est porté de manière régulière par 15 % des personnes gênées. Près d’un quart et un peu plus d’un tiers des personnes gênées songent à changer de vie, ou à changer d’air tout simplement. 23 % envisagent ou souhaitent changer d’emploi à cause de cela et 37 % envisagent ou souhaitent déménager, que les nuisances soient subies au domicile ou sur le lieu de travail. Seule une minorité est en mesure de concrétiser cette envie d’ailleurs ou cette recherche de mise à distance sociale des nuisances sonores que l’on subit à son domicile. Enfin, nous nous intéressons à la perception de différentes mesures qui cherchent à atténuer ces différentes nuisances sonores causées par les transports. Deux mesures bénéficient d’un réel soutien de l’opinion : la mise en place de contrôle radar des véhicules et la verbalisation des conducteurs qui dépassent les maximums sonores autorisés par la réglementation en vigueur.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 75 % des Français, quel que soit leur profil, sont favorables à cette mesure, dont 39 % qui la revendiquent avec force. Ce soutien majoritaire se retrouve également parmi les usagers de la voiture au quotidien, qui sont 74 % à y être favorables. L’interdiction de tout décollage et d’atterrissage d’avion la nuit, entre minuit et 6 heures du matin, recueille 62 % d’avis favorables, dont 29 % très favorables. Ce score atteint 42 % pour ceux qui subissent directement des nuisances aériennes. La limitation de la vitesse routière à 30 km/h à l’intérieur des agglomérations suscite des réactions contrastées, surtout auprès des usagers quotidiens de la voiture. Cependant, une limitation de vitesse nocturne, entre 22 heures et 6 heures du matin, est un peu mieux acceptée. Enfin, 40 % des Français sont favorables à l’obligation d’équiper les véhicules de pneus silencieux. Le pourcentage d’approbation n’est pas très élevé, avec une majorité défavorable et les avis sont partagés sur cette mesure. Mais ce score chute fortement, lorsqu’on s’intéresse aux automobilistes. Le taux d’approbation chute à 32 %. La limitation de la vitesse à 50 km/h sur les rocades et les périphériques obtient des résultats quasi identiques, avec environ 4 Français sur 10 favorables. Cependant, 26 % sont très défavorables et les automobilistes sont également majoritairement défavorables. Les franciliens, qui utilisent majoritairement les transports en commun, sont ceux qui accueillent le plus positivement cette mesure, mais leur taux d’approbation ne dépasse que de quelques points les 50 %. Le soutien est donc en demi-teinte, même auprès de cette population. Voilà les principaux enseignements. Nous restons à votre disposition pour répondre à vos remarques ou questions.
 
@@ -2015,7 +1912,6 @@ M. Jean-François Longeot, président. – Je vous remercie pour cette présenta
 Mme Nicole Bonnefoy. – Il y a des pollutions qui se cumulent avec les nuisances sonores, comme la pollution de l’air. Je pense aux personnes riveraines d’axes routiers majeurs, qui subissent une double peine, voire une triple peine : le bruit et les oxydes d’azote, les particules, etc. Et pourtant, malgré nos mises en garde répétées, rien ne change, malheureusement.
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 M. Stéphane Demilly. – Comme ma collègue Nicole Bonnefoy vient de le souligner, ce sujet est un serpent de mer. Le bruit est l’une des premières préoccupations des Français. J’ai siégé au Conseil national du bruit, où nous menions des études et des sondages. En dépit de ces travaux, aux conclusions identiques, la situation ne s’améliore pas.
 
@@ -2034,7 +1930,6 @@ Il est intéressant de voir que beaucoup de gens reconnaissent qu’il y a un r�
 Une diapositive de la présentation de l’étude d’opinion montre que 45 % des gens disent être exposés à au moins une nuisance sonore causée par les transports. La méthodologie de l’étude distingue entre le domicile et le travail. On constate que 45 % disent être exposés à une nuisance sonore, dont 39 % au domicile et 19 % au travail.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 Enfin, j’ai remarqué qu’une des mesures évaluées par l’étude d’opinion est similaire à ce qui a été fait sur le périphérique parisien, avec une réduction de la vitesse à 50 km/h. Cependant, dans mon secteur, l’enjeu a été de ramener les vitesses à 70 km/h pour les voies rapides traversant les zones urbaines. Il y aurait peut-être des résultats différents si l’on avait proposé cette mesure-ci.
 
@@ -2055,7 +1950,6 @@ Michelin travaille sur ce sujet, mais a souligné que cela pose d’autres probl
 M. Jean-François Longeot, président. – Je remercie notre invité et les rapporteurs pour cette présentation.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 ## Examen du rapport d’information (Mercredi 25 juin 2025)
 
@@ -2076,7 +1970,6 @@ La trentaine d’auditions que nous avons conduites nous ont permis d’échange
 Un déplacement au laboratoire national de métrologie et d’essais (LNE), en avril dernier, qui teste actuellement des radars sonores routiers pour sanctionner les véhicules trop bruyants – notamment les deux-roues à pot d’échappement modifié –, a également été très instructif sur les instruments de lutte contre le bruit qui sont susceptibles d’être généralisés.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 Enfin, nous avions souhaité, comme vous le savez, prendre le pouls des Français sur leur rapport au bruit. C’est la raison pour laquelle nous avons confié à un institut de sondage, l’Institut CSA, le soin de réaliser une enquête dont les résultats vous ont été présentés le 30 avril dernier.
 
@@ -2095,7 +1988,6 @@ M. Gilbert-Luc Devinaz, rapporteur. – J’aimerais compléter le propos de mon
 C’est surtout à moyen et long terme que les effets du bruit sur la santé sont les plus notables. Des études scientifiques ont mis en avant une relation de cause à effet entre exposition au bruit et développement de pathologies lourdes telles qu’un risque d’hypertension artérielle, d’infarctus du myocarde, voire de développement de la maladie d’Alzheimer, notamment en raison d’une sursécrétion d’hormones du stress, le cortisol. Enfin, des scientifiques ont souligné des risques élevés pour les enfants, notamment concernant leur développement intellectuel et l’acquisition du langage et de la lecture.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 J’évoquerai ensuite l’un des constats phares de notre rapport d’information : la complexité, l’illisibilité, voire parfois la cacophonie des instruments de lutte contre le bruit causé par les transports.
 
@@ -2116,7 +2008,6 @@ Le cas des PPBE est révélateur de ce labyrinthe normatif. Les périmètres de 
 Pour illustrer mon propos, je prendrai un exemple topique : l’aéroport de Paris-Orly. Ce dernier est soumis à 4 instruments de cartographies différents :
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 plan d’exposition au bruit (PEB), plan de gênes sonores (PGS), CBS et PPBE. La complexité ne se réduit pas à cette démultiplication des outils ; elle tient aussi à la pluralité des acteurs chargés de les utiliser. À cet égard, l’aéroport d’Orly est à lui seul soumis à 3 PPBE : celui de la Métropole du Grand Paris, celui du conseil départemental du Val-de-Marne, et enfin, celui qui est réalisé par l’aéroport lui-même. Or, comme vous pouvez vous en douter, les objectifs et orientations de ces PPBE diffèrent les uns des autres. Cet exemple illustre l’inefficacité de notre système de lutte contre les pollutions sonores.
 
@@ -2133,7 +2024,6 @@ La loi du 24 décembre 2019 d’orientation des mobilités, dite « LOM », a pr
 En outre, d’un point de vue sanitaire, un indicateur est considéré comme performant s’il est bien corrélé avec les effets du bruit sur la santé. Toutefois, aucune étude n’a, à ce stade, été menée pour démontrer la supériorité des indicateurs événementiels sur les indicateurs énergétiques pour quantifier les effets du bruit sur la santé. Réaliser des études de santé publique afin d’évaluer leur rôle dans l’explication des effets du bruit sur la santé nous paraît donc indispensable.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 En outre, l’Organisation mondiale de la santé (OMS) a défini en 2018 des seuils au-delà desquels l’exposition au bruit des transports est nocive pour la santé. Les plafonds définis dans la réglementation française sont moins disant par rapport aux indicateurs internationaux. Cet écart entre notre droit et les recommandations de l’OMS est peu satisfaisant.
 
@@ -2150,7 +2040,6 @@ La prévention de l’exposition des populations au bruit des transports impliqu
 En outre, le ministère de la santé, que nous avons entendu dans le cadre de nos travaux préparatoires, dispose de peu de compétences en matière de lutte contre la pollution sonore. L’évolution des effets sanitaires, tant auditifs qu’extra-auditifs, du bruit à l’échelle de la population est mal connue, faute de marqueurs sanitaires suivis par un dispositif de surveillance des effets sanitaires du bruit. Alors que nous connaissons avec précision les effets de la pollution de l’air, nous agissons à l’aveuglette pour lutter contre la pollution sonore. Dans ce contexte, il pourrait être pertinent de confier à Santé publique France la mission de définir des indicateurs permettant de suivre, à l’échelle de la population, les conséquences sanitaires du bruit. Cet acteur pourrait ainsi mesurer plus précisément le coût social du bruit, estimé à environ 150 milliards d’euros par an, ainsi que les effets des politiques de lutte contre le bruit, dont le coût pour les mobilités est estimé à 100 milliards d’euros.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 À l’échelle des territoires, la gouvernance de la prévention du bruit est également complexe : elle implique de nombreux acteurs locaux dans les collectivités territoriales (conseils régionaux et départementaux, communes et établissements publics de coopération intercommunale (EPCI)) et les administrations déconcentrées – préfectures départementales et régionales, directions régionales de l’environnement, de l’aménagement et du logement (Dreal), directions départementales des territoires. Un observatoire régional du bruit fédérant ces acteurs n’existe que dans deux régions : en Île-de-France, avec Bruitparif, et en région Auvergne-Rhône-Alpes, avec Acoucité, l’observatoire de l’environnement sonore de la Métropole de Lyon.
 
@@ -2169,7 +2058,6 @@ Ainsi, en 2017, sur 53 000 PNB ferroviaires, SNCF Réseau en a traité seulement
 De surcroît, les pouvoirs publics ne disposent pas d’une base de données identifiant finement l’ensemble des PNB – les demandes que j’ai adressées au préfet de mon département sont restées lettre morte. Un recensement est donc urgent, car il constitue un préalable à la définition d’un plan national de traitement en vue de financer presque intégralement les travaux pour les riverains. Un tel plan répondrait à un impératif de santé environnementale, en application du principe « pollueur-payeur ».
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 M. Gilbert-Luc Devinaz, rapporteur. –Le transport routier est le premier pourvoyeur de bruit causé par les transports. Deux modes de transports routiers sont particulièrement émetteurs de bruits : les deux-roues motorisés (2RM) et les poids lourds. Des radars sonores ont été déployés depuis la LOM de 2019 dans plusieurs territoires, notamment à Paris, dans le cadre d’une expérimentation pilotée par la DGPR. Le constat est sévère : rue d’Avron, dans le XXe arrondissement de Paris, 166 véhicules en moyenne par jour dépassent les 83 décibels. Or, à partir de 80 décibels, la durée d’exposition à la source de bruit devient un facteur important de risque.
 
@@ -2188,7 +2076,6 @@ M. Stéphane Demilly. – Merci pour cette présentation. J’aurai trois questi
 La première porte sur le Conseil national du bruit (CNB), créé en 1982 et placé sous la responsabilité du ministère de l’environnement. Je m’interroge sur son utilité concrète, car il ne fait pas beaucoup de bruit… L’avez-vous contacté ?
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 La deuxième question concerne la sensibilité aux bruits du quotidien dans les transports. J’y suis moi-même très sensible, notamment aux nuisances nocturnes : klaxons intempestifs, véhicules aux fenêtres ouvertes, ou encore boosters pétaradants qui gênent les riverains. J’ai le sentiment que nous accumulons les rapports, mais que nos politiques publiques ne sont pas très courageuses. Avez-vous échangé avec l’Association des maires de France et des présidents d’intercommunalité (AMF) sur le développement des radars sonores, ces outils déjà installés dans certaines villes ? Au-delà de la sensibilisation, la répression est nécessaire. Pour ce faire, des contraventions ciblées pourraient avoir un réel effet dissuasif. Avez-vous exploré cet aspect ?
 
@@ -2207,7 +2094,6 @@ Pour limiter les différentes pollutions provoquées par les poids lourds, parmi
 Ce problème est particulièrement préoccupant dans mon département. En certains points de l’agglomération d’Angoulême, traversée par la route nationale 10 (RN10), le bruit est absolument insupportable.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 J’insiste, à cet égard, sur le trafic de transit. Certains poids lourds traversant mon département quittent l’autoroute pour prendre une route nationale, voire départementale, afin d’économiser quelques euros de péage, ce qui nuit gravement à la qualité de vie des riverains et endommage la chaussée aux frais des contribuables.
 
@@ -2230,7 +2116,6 @@ Quant aux pics de bruit constatés sur les LGV, ils suscitent de fortes attentes
 Madame Bonnefoy, nous insistons dans notre rapport sur la nécessité de traiter les points noirs de bruit, en mettant en œuvre le principe du pollueur-payeur. Les transporteurs provoquant des nuisances doivent apporter des réponses aux riverains.
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 M. Gilbert-Luc Devinaz, rapporteur. – Monsieur Demilly, soyons clairs : à l’heure actuelle, le CNB demeure une coquille vide. Il s’agit à l’évidence d’une lacune du dispositif, d’autant qu’à ce jour nombre de ministères sont chargés de la question du bruit. On peine à s’orienter dans cette forêt de pouvoirs publics.
 
@@ -2249,7 +2134,6 @@ M. Jacques Fernique. – Merci de votre travail et de la pertinence de vos recom
 De même, j’approuve le renforcement du pouvoir de police des maires et le regroupement, à l’échelle régionale, des moyens humains et techniques de lutte contre le bruit.
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 Cela étant, je m’interroge sur la proposition relative au bruit solidien et aux basses fréquences sonores. Pouvez-vous nous apporter des précisions à cet égard ?
 
@@ -2272,7 +2156,6 @@ Je tiens à revenir sur les transports par hélicoptère. Un certain nombre d’
 Mme Nicole Bonnefoy. – En cas d’accident sur une route nationale, on dévie aussitôt le trafic vers l’autoroute. Il faut pouvoir, dans d’autres cas, orienter le trafic vers les axes autoroutiers.
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 M. Gilbert-Luc Devinaz, rapporteur. – Monsieur Fernique, le bruit solidien est le bruit causé par les vibrations – on peut penser aux vibrations provoquées, à Paris, par le passage du métro. Les LGV émettent quant à elle des bruits à basses fréquences.
 
@@ -2291,7 +2174,6 @@ Les recommandations sont adoptées.
 La commission adopte le rapport d’information à l’unanimité et en autorise la publication.
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -2316,7 +2198,6 @@ Mercredi 26 mars 2025 - Table ronde 40 millions d’automobilistes, Fédération
 - Assemblée des départements de France (Adf) : Mme Nadège LEFEBVRE, présidente du conseil départemental de l’Oise.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 - Association des sociétés françaises d’autoroutes (ASFA) : MM. Christophe BOUTIN, délégué général, Cédric HEURTEBISE, responsable de l’expertise environnementale et Nicolas MORONVAL, chef de département transition écologique, innovation et développement.
 
@@ -2337,7 +2218,6 @@ Jeudi 27 mars 2025 - Michelin : Mme Armelle BALVAY, chargée des affaires publiq
 Mardi 1er avril 2025 - Fédération des industries ferroviaires (FIF) : MM. Patrick JEANTET, président et Jean-Jacques MOGORO, directeur du pôle industrie.
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 Mercredi 2 avril 2025 - Ministère de la santé et de l’accès aux soins : MM. Yannick NEUDER, ministre chargé de la santé et de l’accès aux soins et Dinh Phong NGUYEN, conseiller.
 
@@ -2366,7 +2246,6 @@ Mercredi 9 avril 2025 - Direction générale de l’aviation civile (DGAC) : M. 
 - Commission nationale du débat public : M. Marc PAPINUTTI, président.
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 Jeudi 10 avril 2025 - BruitParif : M. Olivier BLOND, président et délégué spécial à la santé environnementale et à la lutte contre la pollution de l’air à la Région Île-de-France et Mme Fanny MIETLICKI, directrice.
 
@@ -2391,7 +2270,6 @@ Jeudi 10 avril 2025 - BruitParif : M. Olivier BLOND, président et délégué sp
 Mercredi 30 avril 2025 - Table ronde Mairie de Ramatuelle et Mairie de Villeneuve-le-Roi : MM. Didier GONZALES, Maire de Villeneuve-le-Roi, Michel FRANCO, maire-adjoint et membre au sein du conseil municipal du groupe « Transition écologique » et Guy MARTIN, directeur de cabinet, à la mairie de Ramatuelle.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 # DÉPLACEMENT
 
@@ -2404,7 +2282,6 @@ Mercredi 30 avril 2025 - Table ronde Mairie de Ramatuelle et Mairie de Villeneuv
 Échanges avec les équipes du LNE à propos des enjeux techniques rencontrés dans le cadre du processus de certification des radars sonores routiers, qui a pour rôle de vérifier leur fiabilité en toutes circonstances.
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 <!-- tableau id=p127-t160 pages=127 -->
 - **Titre** : TABLEAU DE MISE EN OEUVRE ET DE SUIVI DES PRINCIPALES PROPOSITIONS
@@ -2423,7 +2300,6 @@ Mercredi 30 avril 2025 - Table ronde Mairie de Ramatuelle et Mairie de Villeneuv
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 <!-- tableau id=p128-t100 pages=128 -->
 |  |  |  |  |
@@ -2436,7 +2312,6 @@ Mercredi 30 avril 2025 - Table ronde Mairie de Ramatuelle et Mairie de Villeneuv
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 # ANNEXE – LÉGISLATION COMPARÉE – NOTE
 
@@ -2449,7 +2324,6 @@ La présente note aborde successivement les procédures d’infraction en cours 
 [^1]: 1 L’échantillon des pays étudiés varie selon la pertinence des situations nationales ainsi que pour des motifs linguistiques.
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 ## 1. État des lieux des procédures d’infraction en cours à la directive européenne sur le bruit (directive 2002/49/CE)
 
@@ -2462,7 +2336,6 @@ La Cour de justice de l’Union européenne (CJUE) a rendu trois arrêts6 en 202
 [^1]: 1 Directive 2002/49/CE du Parlement européen et du Conseil du 25 juin 2002 relative à l’évaluation et à la gestion du bruit dans l’environnement - Déclaration de la Commission au sein du comité de conciliation concernant la directive relative à l’évaluation et à la gestion du bruit ambiant. 2 L’Agence européenne pour l’environnement établit une carte globale et interactive reprenant les données de tous les pays européens participant, disponible en ligne : https://noise.eea.europa.eu/ (consulté le 9 juin 2025). 3 Rapport de la Commission au Parlement européen et au Conseil sur la mise en œuvre de la directive relative au bruit dans l’environnement conformément à l’article 11 de la directive 2002/49/CE, COM(2023) 139 final. 4 Allemagne, Belgique, Chypre, Espagne, France, Hongrie, Italie, Pologne, Portugal, Roumanie, Slovaquie, Slovénie, Tchéquie. 5 Belgique, Croatie, Hongrie, Roumanie, Slovaquie, Slovénie, Tchéquie. 6 CJUE, 13 janvier 2022, Commission c. République slovaque, affaire C-683/20 : https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A62020CA0683&qid=1746024633748 ; CJUE, 31 mars 2022, Commission c. République portugaise, affaire C-687/20 : https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A62020CA0687&qid=1746024529748 ; CJUE, 20 avril 2023, Commission c. République de Pologne, affaire C-602/21 : https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A62021CA0602&qid=1746024615998
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 La présente note dresse un état des lieux plus détaillé de la situation concernant cinq États membres : l’Allemagne, l’Espagne, la Grèce, la Pologne et le Portugal.
 
@@ -2492,7 +2365,6 @@ La présente note dresse un état des lieux plus détaillé de la situation conc
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 a) Allemagne
 
@@ -2511,7 +2383,6 @@ En raison de manquements généraux aux principales exigences de la directive su
 [^1]: 1 https://beteiligungsportal.baden-wuerttemberg.de/fileadmin/redaktion/beteiligungsportal/Dokumente/240308_Laermaktionsplan_BW.pdf (consulté le 17 juin 2025). 2 https://www.gesetze-bayern.de/Content/Document/BayVV_2129_0_U_11133 (consulté le 17 juin 2025). 3 https://lfu.rlp.de/service/aktuelles/detail/mehr-schutz-vor-verkehrslaerm-1 (consulté le 17 juin 2025), en cours d’adoption définitive. 4 Eisenbahn-Bundesamt, Lärmaktionsplanung an Schienenwegen, 17.07.2024 : https://www.eba.bund.de/DE/Themen/Laerm_an_Schienenwegen/Laermaktionsplanung/laermaktion splanung_node.html (consulté le 13 mai 2025).
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 Les recherches n’ont pas permis d’établir si cette procédure d’infraction avait été formellement classée mais aucune suite n’a été donnée par la Commission européenne à ce jour1.
 
@@ -2526,7 +2397,6 @@ D’autre part, la Grèce fait l’objet d’une seconde procédure d’infracti
 [^1]: 1 Pour plus d’informations voir : les cartes de bruit stratégiques (mapas estratégicos de ruido – MER), https://sicaweb.cedex.es/los-mapas-de-ruido/), les plans d’action (planes de acción – PAR) : https://sicaweb.cedex.es/planes-de-accion/ et l’historique des communications à la Commission : https://sicaweb.cedex.es/comunicaciones-a-la-comision-europea/ (consulté le 17 juin 2025). 2 Commission européenne, procédures d’infraction du mois d’avril 2023, principales décisions, Environnement et pêche, paragraphe 3, cartes de bruit stratégiques et plans d’action en Grèce : https://ec.europa.eu/commission/presscorner/detail/fr/inf_23_1808 (consulté le 13 mai 2025). 3 La valeur de l’indice de bruit Lden, exprimée en décibels pondérés A (dB (A)), représente le niveau d’exposition totale au bruit au cours d’une journée entière. 4 La valeur de l’indice de bruit Lnight correspond au bruit moyen pondéré durant la nuit (22h-6h). 5 Commission européenne, procédures d’infraction du mois d’octobre 2024, principales décisions, Environnement et pêche, paragraphe 3, déclarations incombant à la Grèce en vertu de la directive bruit : https://ec.europa.eu/commission/presscorner/detail/fr/inf_24_4561 (consulté le 13 mai 2025).
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 d) Pologne
 
@@ -2545,7 +2415,6 @@ En ce qui concerne le premier grief, la Commission reprochait à la République 
 [^1]: 1 Pour une analyse détaillée voir : Allard, A., Canali, L., Bereni, A., Boucherifi, T., Delcroix, V., Fenner, A., sous la responsabilité d’ Truilhé, E. (2023). Bruit - Directive 2002/49/CE - Prévention – Manquement. Revue juridique de l’environnement, 48 (3), 723-725. https://droit.cairn.info/revue-juridique-de-l-environnement-2023-3-page-723?lang=fr (consulté le 9 juin 2025).
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 En ce qui concerne le deuxième grief, la Commission européenne soutenait que la République de Pologne avait méconnu l’annexe V, point 1, neuvième tiret, de la directive 2002/49/CE, en ne prévoyant pas que les plans d’action devaient inclure la description des mesures à prendre pour les cinq années à venir en vue de préserver les zones calmes. Si la Pologne a finalement adopté des dispositions nationales prévoyant que les plans d’action incluent des mesures à mettre en œuvre dans un délai de cinq ans et des mesures pluriannuelles en matière de lutte contre le bruit, ces dispositions sont issues de la loi du 30 août 2019. Elles sont ainsi postérieures au terme du délai fixé dans l’avis motivé de la Commission. Elles ne sauraient donc, en tout état de cause, être prises en compte par la Cour dans le cadre du recours. Il en va de même du règlement du ministre polonais chargé du climat et de l’environnement, du 26 juillet 2021, relatif au programme de protection de l’environnement contre le bruit précisant le contenu de ces programmes. Par conséquent, la Cour a accueilli le deuxième grief de la Commission et constaté que la Pologne avait manqué aux obligations qui lui incombent en vertu de l’annexe V, point 1, neuvième tiret, de la directive 2002/49/CE.
 
@@ -2560,7 +2429,6 @@ La Cour a rendu un arrêt Commission européenne contre République portugaise (
 - une méconnaissance de l’article 7, paragraphe 2, alinéa 1 en n’établissant pas les cartes de bruit stratégiques relatives à cinq grands axes routiers ;
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 - les plans d’action relatifs à deux agglomérations, à 236 grands axes routiers et à 55 grands axes ferroviaires ;
 
@@ -2577,7 +2445,6 @@ L’Organisation mondiale de la santé (OMS) a conduit une étude scientifique �
 [^1]: 1 World Health Organisation, 2018, Environmental noise guidelines for the European Region : https://www.who.int/europe/publications/i/item/9789289053563 (consulté le 30 avril 2025)
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 <!-- tableau id=p138-t125 pages=138 -->
 - **Titre** : Seuils de bruit environnemental définis par l’OMS
@@ -2602,7 +2469,6 @@ Le décret d’application de cette loi4 précise en son article 4 relatif à l�
 [^1]: 1 Directive 2002/49/CE, annexe VI, points 1.5, 1.6, 2.5, 2.6 et 2.7. 2 Gesetz zum Schutz vor schädlichen Umwelteinwirkungen durch Luftverunreinigungen, Geräusche, Erschütterungen und ähnliche Vorgänge (Bundes-Immissionsschutzgesetz - BImSchG). 3 Bundes-Immissionsschutzgesetz, art. 47c – Lärmkarten. 4 Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (Verordnung über die Lärmkartierung).
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 b) Espagne
 
@@ -2623,7 +2489,6 @@ En Suisse, le cadre juridique de la lutte contre la pollution sonore résulte es
 [^1]: 1 Ley 37/2003, de 17 de noviembre, del Ruido, 08/12/2003. 2 Real Decreto 1513/2005, de 16 de diciembre, por el que se desarrolla la Ley 37/2003, de 17 de noviembre, del Ruido, en lo referente a la evaluación y gestión del ruido ambiental. 3 Décret conjoint des ministères grecs de l’environnement, énergie et changement climatique et des infrastructures, transports et réseaux - Υ.Α. οικ. 211773/2012, ΦΕΚ 1367/Β – du 27 avril 2012 : https://www.elinyae.gr/ethniki-nomothesia/ya-oik-2117732012-fek-1367b-2742012 (consulté le 14 mai 2025) 4 Loi fédérale sur la protection de l’environnement, RS 814.01, 1983.
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 L’article 13 de la loi fédérale renvoie au gouvernement suisse, le Conseil fédéral, le rôle d’établir par voie d’ordonnance les valeurs limites d’immissions1 applicables à l’évaluation des pollutions, notamment sonores. Concernant plus particulièrement le bruit, l’article 15 de cette même loi dispose que : « les valeurs limites d’immissions s’appliquant au bruit et aux vibrations sont fixées de manière que, selon l’état de la science et l’expérience, les immissions inférieures à ces valeurs ne gênent pas de manière sensible la population dans son bien-être. » En outre, l’article 19 de la loi fédérale précise que, outre les valeurs limites classiques, le Conseil fédéral peut fixer des valeurs d’alarme supérieures aux valeurs limites d’immissions afin de permettre à l’autorité compétente d’apprécier l’urgence des assainissements à mettre en œuvre. Enfin, l’article 23 de la loi fédérale prévoit un troisième type de valeurs limites : les valeurs de planification. Celles-ci sont également fixées par le Conseil fédéral et permettent d’assurer la protection contre le bruit causé par de nouvelles installations fixes et en vue de la planification de nouvelles zones à bâtir.
 
@@ -2632,7 +2497,6 @@ Le Conseil fédéral a adopté l’ordonnance RS 814.41 sur la protection sur le
 [^1]: 1 Les émissions sont des substances émises par une source telle que par exemple un moteur d’avion. Ces substances sont fortement mélangées dans l’air. Les immissions représentent par contre la concentration de substances dans l’air ambiant mesurée en un point spécifique. 2 Ordonnance sur la protection contre le bruit, RS 814.41, 1986 : https://www.fedlex.admin.ch/eli/cc/1987/338_338_338/fr
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 <!-- tableau id=p141-t125 pages=141 -->
 - **Titre** : Valeurs limites de bruit environnemental en Suisse
@@ -2658,7 +2522,6 @@ L’article 29, qui pose le principe selon lequel les véhicules destinés à ro
 [^1]: 1 Directive 2014/45/UE relative au contrôle technique périodique des véhicules à moteur du 3 avril 2014. 2 La directive 2014/45/UE précise la définition des véhicules à deux ou trois roues auxquels elle s’applique : il s’agit des véhicules à deux ou trois roues des catégories et sous-catégories L3e, L4e, L5e et L7e, de cylindrée supérieure à 125cm 3 et dont la vitesse est supérieure à 25km/h (art. 2 al. 1 tiret 6). 3 Straßenverkehrs-Zulassungs-Ordnung (StVZO).
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - -->
 
 S’agissant des motocycles1, les pouvoirs publics allemands ont ainsi opté pour une fréquence de contrôle technique de 24 mois (annexe VIII point 2.1.1). L’annexe suivante, relative au contenu du contrôle technique, prévoit plusieurs types de vérifications à effectuer successivement : outre les vérifications de sécurité (systèmes de freinage, de direction, rétroviseurs, phares, etc.), le décret prévoit également des vérifications liées au respect de l’environnement avec notamment un volet relatif à la pollution sonore (point 6.8.1). Ce contrôle du niveau sonore implique, s’agissant des motocycles, de vérifier l’état et la conformité du système de réduction du bruit du pot d’échappement. Il convient également de vérifier l’éventuel niveau sonore lié au moteur et à la carrosserie.
 
@@ -2675,7 +2538,6 @@ L’annexe 1 du décret, relative au contenu du contrôle technique, prévoit pl
 [^1]: 1 Le terme motocycle (Kraftrad) concerne les véhicules de catégories L3e, L4e, L5e et L7e, de cylindrée supérieure à 125 cm3. Le droit allemand exclut explicitement les motocyclettes de l’obligation biannuelle de contrôle technique. V. décret sur l’admission des véhicules (Fahrzeug-Zumassungsverordnung), § 3 : https://www.gesetze-im-internet.de/fzv_2023/__3.html 2 Real Decreto 920/2017, de 23 de octubre, por el que se regula la inspección técnica de vehículos : https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841 (consulté le mai 2025)
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 c) Italie
 
@@ -2692,7 +2554,6 @@ La réglementation suisse encadrant le contrôle technique des véhicules est co
 [^1]: 1 Decreto Ministero dei Trasporti - 19/05/2017 - n. 214 - Controlli tecnici periodici dei veicoli e rimorchi. 2 Ordonnance 741.41 concernant les exigences techniques requises pour les véhicules routiers : https://www.fedlex.admin.ch/eli/cc/1995/4425_4425_4425/fr
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 - -->
 
 Fréquence des contrôles techniques des motocycles et tricycles à moteur
 
@@ -2703,7 +2564,6 @@ Le contrôle technique des véhicules suisses comprend un volet relatif à la po
 [^1]: 1 Le point 43 de l’annexe 6 précise les conditions dans lesquelles la mesure du niveau sonore, dans le cadre du contrôle technique, doit être effectuée. S’agissant des motocycles, le niveau sonore est mesuré à l’arrêt et à proximité de l’échappement.
 
 <!-- p. 145 -->
-<!-- entete-page: - 145 - -->
 
 # ANNEXE – ÉTUDE D’OPINION RÉALISÉE À LA DEMANDE DE LA MISSION D’INFORMATION
 

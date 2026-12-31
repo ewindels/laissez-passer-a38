@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -85,7 +84,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2011 Services nationaux de transport conventionnés de voyageurs Mission 7 -->
 
 ### COMPTE D’AFFECTATION SPÉCIALE
 
@@ -112,7 +110,6 @@ a) les contributions liées à l’exploitation des services nationaux de transp
 b) les contributions liées au matériel roulant des services nationaux de transport de voyageurs conventionnés par l’État.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Services nationaux de transport conventionnés de voyageurs Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2011 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -132,7 +129,6 @@ b) les contributions liées au matériel roulant des services nationaux de trans
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2011 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Services nationaux de transport conventionnés de voyageurs 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -146,7 +142,6 @@ b) les contributions liées au matériel roulant des services nationaux de trans
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Services nationaux de transport conventionnés de voyageurs Mission RÉCAPITULATION DES CRÉDITS PLF 2011 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -162,7 +157,6 @@ b) les contributions liées au matériel roulant des services nationaux de trans
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2011 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -180,7 +174,6 @@ b) les contributions liées au matériel roulant des services nationaux de trans
 # PROGRAMME 785
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2011 Contribution à l’exploitation des services nationaux de transport conventionnés Programme n° 785 13 -->
 
 ### PROGRAMME 785
 
@@ -195,7 +188,6 @@ CONTRIBUTION À L’EXPLOITATION DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONN
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Contribution à l’exploitation des services nationaux de transport conventionnés Programme n° 785 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -224,7 +216,6 @@ Il retrace en dépenses la part de la compensation nécessaire pour couvrir :
 - le déficit courant d’exploitation établi contractuellement sur la base des prévisions issues de l’audit mené conjointement par la SNCF et l’État relatives à l’écart entre la somme des produits (soit les produits du trafic et les compensations tarifaires) et les charges d’exploitation (charges de circulation des trains, charges au sol, charges de maintenance courante des matériels roulants, charges de structure, charges de distribution, charges d’énergie, prestations spécifiques en gares et points d’arrêt, péages d’infrastructure, prestations communes des services en gare et points d’arrêt, locations de matériel roulant) ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2011 Contribution à l’exploitation des services nationaux de transport conventionnés PROJET ANNUEL DE PERFORMANCES Programme n° 785 15 -->
 
 - le bénéfice raisonnable alloué à l’Exploitant par l’Autorité organisatrice État afin de rémunérer le risque pris par l’Exploitant.
 
@@ -243,7 +234,6 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 ### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contribution à l’exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -268,7 +258,6 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2011 Contribution à l’exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -281,7 +270,6 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution à l’exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -295,7 +283,6 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2011 Contribution à l’exploitation des services nationaux de transport conventionnés PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 785 19 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -306,7 +293,6 @@ Les finalités du programme « Contribution à l’exploitation des services nat
 ACTION n° 01 : Contribution à l’exploitation des services nationaux de transport conventionnés
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution à l’exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -315,7 +301,6 @@ ACTION n° 01 : Contribution à l’exploitation des services nationaux de trans
 Les finalités de cette action recoupent intégralement l’objet du programme 785.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2011 Contribution à l’exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -368,7 +353,6 @@ Le remplissage est calculé comme le rapport entre le nombre total de voyageurs-
 Source des données : SNCF, simulation audit KPMG.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution à l’exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ### OBJECTIF n° 2 : Améliorer la qualité et la régularité des services nationaux de transport conventionnés
 
@@ -391,7 +375,6 @@ La régularité des trains est définie comme le pourcentage des trains arrivant
 Source des données : SNCF.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2011 Contribution à l’exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -405,7 +388,6 @@ Source des données : SNCF.
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution à l’exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p024-t173 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -429,7 +411,6 @@ Source des données : SNCF.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2011 Contribution à l’exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -459,7 +440,6 @@ Les crédits de l’action permettent de contribuer à la couverture du déficit
 # PROGRAMME 786
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2011 Contribution au matériel roulant des services nationaux de transport conventionnés Programme n° 786 27 -->
 
 ### PROGRAMME 786
 
@@ -474,7 +454,6 @@ CONTRIBUTION AU MATÉRIEL ROULANT DES SERVICES NATIONAUX DE TRANSPORT CONVENTION
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au matériel roulant des services nationaux de transport conventionnés Programme n° 786 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -505,7 +484,6 @@ Il retrace en dépenses :
 - les dotations pour amortissements et frais financiers des investissements qui ont été réalisés avant l’entrée en vigueur de la convention mais qui n’ont pas encore été amortis.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2011 Contribution au matériel roulant des services nationaux de transport conventionnés PROJET ANNUEL DE PERFORMANCES Programme n° 786 29 -->
 
 Ce programme permet donc de contribuer au financement du matériel roulant en assurant la transparence nécessaire à la maîtrise des coûts relatifs à la maintenance de régénération du matériel roulant existant affecté à l’exploitation des trains d’équilibre du territoire.
 
@@ -516,7 +494,6 @@ Ce programme permet donc de contribuer au financement du matériel roulant en as
 ### INDICATEUR 1.1 Contribution au matériel roulant rapportée aux véhicules-kilomètres
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution au matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -541,7 +518,6 @@ Ce programme permet donc de contribuer au financement du matériel roulant en as
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2011 Contribution au matériel roulant des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 31 -->
 
 <!-- tableau id=p031-t237 pages=31 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -554,7 +530,6 @@ Ce programme permet donc de contribuer au financement du matériel roulant en as
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution au matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -568,7 +543,6 @@ Ce programme permet donc de contribuer au financement du matériel roulant en as
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2011 Contribution au matériel roulant des services nationaux de transport conventionnés PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 786 33 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -579,7 +553,6 @@ Les finalités du programme « Contribution au matériel roulant des services na
 ACTION n° 01 : Contribution au matériel roulant des services nationaux de transport conventionnés
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution au matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -588,7 +561,6 @@ ACTION n° 01 : Contribution au matériel roulant des services nationaux de tran
 Les finalités de cette action recoupent intégralement l’objet du programme 786.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2011 Contribution au matériel roulant des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 786 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -615,7 +587,6 @@ La dégradation faciale de l’indicateur trouve sa source dans l’augmentation
 Source des données : SNCF.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contribution au matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -629,7 +600,6 @@ Source des données : SNCF.
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2011 Contribution au matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 37 -->
 
 <!-- tableau id=p037-t173 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -653,7 +623,6 @@ Source des données : SNCF.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contribution au matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 

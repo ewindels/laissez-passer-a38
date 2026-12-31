@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -81,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Remboursements et dégrèvements
 
@@ -95,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Remboursements et dégrèvements Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -104,7 +101,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 La mission « Remboursements et dégrèvements » comporte deux programmes dont les stratégies similaires répondent à un objectif unique et commun. Le programme « Remboursements et dégrèvements d’impôts d’État » identifie les dépenses en atténuation de recettes ayant trait aux impôts d’État. Il retrace les dépenses budgétaires résultant de l’application des règles fiscales lorsqu’elles conduisent à la mise en œuvre de dégrèvements d’impôts, de remboursements ou restitutions de crédits d’impôt, de compensations prévues par des conventions fiscales internationales. Il enregistre en outre un certain nombre d’opérations comptables liées aux remises gracieuses, annulations, admissions en non-valeur de recettes, ou aux remises de débets. De manière similaire, le programme « Remboursements et dégrèvements d’impôts locaux » finance les dépenses correspondant aux dégrèvements d’impôts locaux, ainsi que celles liées à des opérations comptables (remises gracieuses, annulations, admissions en non-valeur de recettes). L’objectif partagé par ces deux programmes est de permettre aux usagers de bénéficier de leurs droits en matière de remboursements et dégrèvements d’impôts le plus rapidement possible, tout en garantissant le bien fondé des dépenses au regard de la législation. L’amélioration de la qualité du service rendu se traduit notamment pour les usagers professionnels par une gestion plus souple de leur trésorerie qui améliore leur compétitivité. La poursuite de cet objectif s’inscrit dans une démarche ’efficience et s’appuie sur la recherche de simplifications, la réorganisation des processus et le recours aux nouvelles technologies.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS Mission Remboursements et dégrèvements 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -128,7 +124,6 @@ La mission « Remboursements et dégrèvements » comporte deux programmes dont 
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Remboursements et dégrèvements Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -156,7 +151,6 @@ La mission « Remboursements et dégrèvements » comporte deux programmes dont 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS Mission Remboursements et dégrèvements 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -185,7 +179,6 @@ La mission « Remboursements et dégrèvements » comporte deux programmes dont 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 200 -->
 
 # Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs)
 
@@ -203,7 +196,6 @@ La mission « Remboursements et dégrèvements » comporte deux programmes dont 
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -224,7 +216,6 @@ Le programme trace les dépenses budgétaires résultant de l’application des 
 ### INDICATEUR 1.3 Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2012 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -273,7 +264,6 @@ Exprimé en jours, cet indicateur mesure l’ancienneté moyenne des demandes de
 En raison de leur spécificité, les remboursements de crédit de TVA effectués au titre des 8e et 13e directives ne sont pas intégrés à l’indicateur. Il en est de même des remboursements forfaitaires agricoles.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### INDICATEUR 1.3 : Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois
 
@@ -300,7 +290,6 @@ Les réalisations des indicateurs de performance 1.1 et 1.3 sont supérieures au
 INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours. La DGFiP s'est engagée depuis plusieurs années dans une démarche résolue d'accélération de ses délais de traitement pour faire bénéficier les usagers de leurs droits le plus rapidement possible. Le processus de traitement des demandes de remboursements de crédits de TVA poursuit toutefois un double objectif qui est, d'une part, de permettre aux usagers de bénéficier de leurs droits dans les meilleurs délais et, d'autre part, de garantir le bien-fondé des décisions au regard de la législation. Ainsi, le niveau cible de cet indicateur est un point d'équilibre entre ces deux axes, garant à la fois de la qualité de service et du respect de la législation et de l'intégrité budgétaire. Approcher ou atteindre une performance de 100 % serait inapproprié du fait du risque budgétaire que représenteraient des remboursements insuffisamment contrôlés, dans un contexte où la fraude portée par des demandes de remboursement de crédits de TVA doit être surveillée avec attention. L'objectif prioritaire de traiter, dans un délai inférieur ou égal à 30 jours, 80 % des demandes de remboursement de crédits de TVA et de restitutions d'acomptes ou de trop versé d'impôt sur les sociétés a été reconduit en 2012. À fin 2012, 89,43 % des demandes de remboursement de crédit TVA et de restitutions d'acomptes ou de trop versé d'IS avaient été remboursés en moins de 30 jours, proportion quasiment identique à celle observée en 2011 (89,52 %).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 17 -->
 
 <!-- tableau id=p017-t154 pages=17 -->
 - **Titre** : L’évolution depuis 2007 de la décomposition de l'indicateur 1.1 (REMB) entre les remboursements d'IS et de TVA figure dans le tableau suivant :
@@ -326,7 +315,6 @@ Source des données : Applications informatiques de la DGFIP Les taux calculés 
 - en imputation comme moyen de paiement - en restitution au titre des excédents remboursés (figurant au Programme 200).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 <!-- tableau id=p018-t143 pages=18 -->
 - **Titre** : La chronique des recouvrements des soldes bruts d’impôt sur les sociétés est mentionnée dans le tableau suivant.
@@ -350,12 +338,10 @@ INDICATEUR 1.2 : Ancienneté des demandes de remboursement de crédit de TVA non
 Au 31 décembre 2012, avec un résultat de 97,96 %, l'objectif de l'indicateur, fixé pour 2012 à 96,32 %, est  dépassé. Ce bon résultat de l'indicateur atteste de la mobilisation et de la réactivité des services locaux de la Direction Général des Finances Publiques sur le traitement contentieux de masse. Ce résultat - quasiment identique au taux constaté en  2011 - doit être analysé dans le contexte d’une hausse sensible de l’activité concentrée sur les dossiers de type gracieux (+13,27 % entre 2011 et 2012) exclus du périmètre de l’indicateur. Concomitamment, la hausse du flux des dossiers contentieux IR/CAP des particuliers a été limitée à 0,69 %, la légèrement augmentation du nombre de réclamations traitées (+0,57 % par rapport à 2011) permettant donc de couvrir le flux. Dans ce contexte, la cible 2013 est prévue en légère hausse par rapport à celle de 2012. S’agissant des seules données relatives à l’IR, 97,69 % des réclamations ont été traitées dans le délai de 30 jours, ce bon résultat s’inscrivant dans la continuité de celui enregistré en 2011 (97,73 %). Dans un contexte de hausse du flux contentieux pour la seconde année consécutive (+1,52 % par rapport à 2011), la progression du nombre de réclamations traitées (+1,36 % ) n’a pas totalement permis de couvrir le flux. Dans un même temps, le flux gracieux, en forte hausse (+9,44 %), a représenté une charge toujours plus importante pour les services. Le contentieux relatif à la prime pour l’emploi a poursuivi sa décrue (-12,7 %), même s’il est resté le deuxième motif de dégrèvements en nombre d’affaires. Les charges ouvrant droit à réduction ou crédit d’impôt sont demeurées en 2012, comme en 2011, le premier motif de dégrèvements en nombre de dossiers (26 % du total) et en montants dégrevés (21,3 %).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 19 -->
 
 Pour ce qui concerne les données afférentes à la CAP, 98,73 % des réclamations ont été traitées dans le délai de 30 jours, ce bon résultat s’inscrivant également dans la continuité de celui enregistré en 2011 (98,72 %). Il a été favorisé par la diminution du flux contentieux (-1,64 % par rapport à 2011), le nombre de réclamations traitées, en baisse dans les mêmes proportions (-1,63 %) permettant de couvrir le flux. Comme en matière d’IR, le flux gracieux s’est inscrit en très forte augmentation (+15,86 %), en raison du contexte économique dégradé. La non-détention d’un poste de télévision est demeurée le premier motif de dégrèvements, en nombre de dossiers ou en montants dégrevés.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -414,10 +400,8 @@ Pour ce qui concerne les données afférentes à la CAP, 98,73 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) 21 -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p022-t254 pages=22-23 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
@@ -472,10 +456,8 @@ Pour ce qui concerne les données afférentes à la CAP, 98,73 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) 23 -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -525,7 +507,6 @@ Pour ce qui concerne les données afférentes à la CAP, 98,73 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) 25 -->
 
 <!-- tableau id=p025-t236 pages=25 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -548,7 +529,6 @@ Pour ce qui concerne les données afférentes à la CAP, 98,73 % des réclamatio
 (*) y.c. FDC et ADP
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -572,7 +552,6 @@ Pour ce qui concerne les données afférentes à la CAP, 98,73 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -631,10 +610,8 @@ Pour ce qui concerne les données afférentes à la CAP, 98,73 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2012 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 29 -->
 
 <!-- tableau id=p029-t170 pages=29 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -670,7 +647,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -699,7 +675,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 La consommation de crédits de cette action s’établit à 12 097 M€ au titre de l’exercice 2012 alors que l’autorisation d’engagement inscrite en LFI était fixée à 10 596 M€, la prévision ayant été revue à 10 554 M€ en LFR II puis à 11 671 M€ en LFR III. Pour mémoire, l’exécution était de 9 707 M€ en 2011. La prévision de la LFI 2012 a été faite à partir de l’exécution 2011, en anticipant une évolution dynamique du bénéfice fiscal en 2011. In fine, la progression du bénéfice fiscal a été un peu supérieure à 2,5 % pour 2011. La révision à la baisse de la prévision de la recette nette d’impôt sur les sociétés intervenue dans le cadre de la LFR I afin de tenir compte de la dégradation générale de la conjoncture - la prévision de l’IS net a été révisée de 44 876 M€ à 43 076 M€ - a impliqué, en parallèle, une hausse modérée de la prévision des remboursements d’excédents d’impôt sur les sociétés (REIS). À l’occasion de la LFR II, la prévision de la recette nette de l’impôt sur les sociétés a, de nouveau, été révisée à la baisse (-2 376 M€) par rapport à la prévision de la LFR I pour 2012, pour atteindre 40 700 M€ (y compris l’effet du versement anticipé de contribution exceptionnelle décidée en LFR II pour 800 M€). La cible des REIS n’a pas été révisée à cette occasion. La prévision de la sous-action a ensuite été sensiblement revue à la hausse dans le cadre de la LFR III, pour tenir compte de la moins-value observée en cours de gestion. Enfin, la moins-value constatée fin 2012 par rapport à la prévision de la LFR III (-426 M€) est due à une surestimation du montant du solde net versé par les entreprises dont l’exercice fiscal ne coïncide pas avec l’année civile. Pour mémoire, les remboursements de créances nées de reports en arrière des déficits - comptabilisés pour la première fois en 2012 au sein de la sous-action 11-01 - se sont élevés à 81 M€ en 2012, les remboursements de contributions sur les revenus locatifs étant de 18 M€ en 2012 (12 M€ en 2011).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 31 -->
 
 ### Sous-action 11-02 : Taxe sur la valeur ajoutée
 
@@ -717,7 +692,6 @@ Le coût budgétaire du bouclier fiscal pour 2012 a été estimé à 162 M€ en
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -739,7 +713,6 @@ La consommation de crédits de la prime pour l'emploi s'élève à 2 222 M€ po
 La LFI prévoyait une cible de 1 621 M€, cette cible ayant ensuite été portée à 1 735 M€ en LFR I puis à 1 890 M€ en LFR III. Le montant exécuté s’élève à 1 794 M€ (2 480 M€ en 2011). Cette sous-action concerne notamment les restitutions relatives au crédit d'impôt en faveur du développement durable (montant restitué de 415 M€ en 2012 contre 1 044 M€ en 2011), au crédit d'impôt sur les intérêts d'emprunts (montant restitué de 670 M€ en 2012 contre 702 M€ en 2011), au crédit d’impôt pour frais de garde d’enfants (montant restitué de 280 M€ en 2012 contre 311 M€ en 2011) et au crédit d’impôt pour emploi d’un salarié à domicile (montant restitué de 220 M€ en 2012 contre 241 M€ en 2011). La baisse de l’exécution entre 2011 et 2012 est essentiellement due au recentrage du crédit d’impôt en faveur des économies d'énergie et du développement durable (mesures introduites par l’article 58 de la loi de finances rectificative pour 2009 et, plus marginalement, diminution de 25 % au lieu de 50 % du taux du crédit d'impôt applicable aux équipements de production d'électricité utilisant l'énergie radiative du soleil (photovoltaïque) et bénéficiant de tarifs de rachat garantis pour les dépenses payées à compter du 29 septembre 2010). De manière plus globale, la prévision de la LFR I a pris en compte l’absence d’indexation des seuils et du barème de l’impôt sur le revenu. La cible est demeurée inchangée entre la LFR I et la LFR II. La prévision a ensuite été sensiblement revue à la hausse dans le cadre de la LFR III, sur la base des dépenses exécutées. Le faible dynamisme des dépenses constaté en fin d’année explique la légère plus-value d’exécution par rapport à la LFR III pour 2012 (+ 96 M€).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2012 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 33 -->
 
 ### Sous- action 12-03 : Impôt sur les sociétés
 
@@ -764,7 +737,6 @@ Cette sous-action a été exécutée à hauteur d’environ 4 M€ en 2012 (3 M�
 La prévision est demeurée inchangée entre la LFI et la LFR II (530 M€), l’exécution de la dépense ayant lieu en période complémentaire. In fine, l’exécution est en plus-value de 45 M€ par rapport à la prévision de la LFR III, la dépense exécutée s’élevant à 503 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 La sous-action concerne notamment les dégrèvements de contribution à l’audiovisuel public (CAP) en faveur des personnes de condition modeste (462 M€ en 2012 contre 438 M€ en 2011) et les dégrèvements de CAP au titre des "droits acquis" (51 M€ en 2012 contre 56 M€ en 2011). En revanche, les dégrèvements de CAP en faveur des personnes qui perçoivent pour la dernière fois le RMI en 2009 se sont appliqués pour la dernière fois en 2011. Enfin, les remboursements sur rôle ont été impactés par le relèvement de 123 à 125 € du tarif de la contribution à l’audiovisuel public applicable en métropole et de 79 à 80 € de celui en vigueur dans les DOM. ACTION n° 13 : Remboursements et dégrèvements liés à la gestion des produits de l’Etat
 
@@ -790,7 +762,6 @@ La sous-action concerne notamment les dégrèvements de contribution à l’audi
 Les dépenses de fonctionnement propres à la sous-action 06 couvrent notamment l’ensemble des opérations d’ordre, c’est-à-dire les opérations comptables internes ne donnant pas lieu à des flux de trésorerie. On y trouve également les remises et les annulations, les décharges de responsabilité et les remises gracieuses accordées aux comptables du fait des opérations comptables, ainsi que les remboursements et rectifications de produits encaissés en années courante ou antérieures. La prévision de la part de la sous-action classée en dépenses de fonctionnement était de 365 M€ en LFI, la réalisation atteignant 416 M€. Sous-action 13-07 : Autres remboursements et dégrèvements liés à la gestion des produits de l’État - Admissions en non-valeur - Créances liées aux impôts L’exécution de cette sous-action, dotée de 460 M€ en LFI et dont la cible a été portée à 500 M€ en LFR I puis à 1 885 M€ en LFR III, s’élève à 2 146 M€. La prévision de LFI 2012 (460 M€) a été établie à partir de la dernière estimation disponible de la sous-action pour 2011, soit 575 M€, en postulant une forte diminution de la dépense entre 2011 et 2012. La prévision a été relevée à 500 M€ en LFR I pour tenir compte du dynamisme observé. La cible est ensuite demeurée inchangée entre la LFR I et la LFR II puis a été fortement augmentée dans le cadre de la LFR III (+1 385 M€), afin de tenir compte pour la première fois du changement précité résultant de l’introduction de l’application CHORUS. Jusqu’en 2011, il existait en effet un double traitement des apurements des recettes fiscales, avec des admissions en non valeur budgétaires pour les impôts sur rôle et des admissions en non valeur non budgétaires pour les impôts sans rôle. Le passage à CHORUS a mis fin à ce double traitement, toutes les admissions en non-valeur relevant désormais du programme 200.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2012 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 35 -->
 
 Dans la dépense totale prévue pour 2012, ces admissions en non-valeur s’élèvent au total à 1 499 M€ (dont notamment 1 226 M€ au titre de la TVA et 238 M€ au titre de l’impôt sur les sociétés). La cible sous-jacente de la   LFR III étant de 1 385 M€, l’exécution s’inscrit en moins-value de (-114) M€. Au total, l’exécution de la sous-action est en moins-value de (-263) M€ par rapport à la cible de la LFR III. Sous-action 13-08 : Autres remboursements et dégrèvements liés à la gestion des produits de l’État - Dations en paiement, intérêts moratoires, remises de débets Les dépenses de fonctionnement propres à la sous-action 08 concernent exclusivement les intérêts moratoires et les remises de débets, les dations en paiement étant comptabilisées en dépenses d’intervention. L’exécution de la partie de la sous-action classée en dépenses de fonctionnement, dotée de 200 M€ en LFI s’élève à 212 M€. La prévision de LFI 2012 a été établie à partir de la dernière estimation disponible pour 2011 réalisée dans le cadre du PLF pour 2012, en défalquant le montant cumulé présumé des intérêts moratoires afférents au contentieux précompte susmentionné (150 M€), dans l’hypothèse de paiements opérés en 2011. La prévision de la partie de la sous-action classée en dépenses de fonctionnement a été relevée à 441 M€ en LFR I, sur la base de l’exécution 2011 (283 M€) et afin de tenir compte du décalage à 2012 des paiements à opérer dans le contentieux précompte (150 M€). La cible est demeurée inchangée entre la LFR I et la LFR II. La prévision de la partie de la sous-action classée en dépenses de fonctionnement a été portée à 655 M€ en LFR II, en supposant que les intérêts moratoires relatifs au contentieux précompte ne seraient versés qu’à compter de 2013 (-150 M€) et que des intérêts moratoires seraient payés en 2012 à hauteur de 364 M€ au titre du contentieux OPCVM.
 
@@ -810,7 +781,6 @@ Dans la dépense totale prévue pour 2012, ces admissions en non-valeur s’él�
 Cette sous-action concerne essentiellement les dégrèvements consécutifs à des réclamations contentieuses ou gracieuses relatives à l’impôt sur le revenu. Y est également comptabilisé le versement de la compensation financière due au Trésor marocain en application de l’accord budgétaire du 29 mai 1970, ainsi que le versement de la compensation financière due à la Confédération Helvétique en application de l’accord franco-suisse du 11 avril 1983 relatif à l’imposition des travailleurs frontaliers, qui, ensemble, se sont élevés à 224 M€ en 2012 (207 M€ en 2011). Y figurent enfin les remboursements de contributions sur les revenus locatifs. La prévision de la LFI 2012 (2 470 M€) a été établie à partir de l’estimation de la sous-action pour 2011 réalisée dans le cadre du PLF pour 2012, soit 2 343 M€, en retenant une évolution spontanée de 5,4 %. La prévision a été revue à la baisse dans le cadre de la LFR I (2 239 M€), afin de tenir compte de l’exécution 2011. La cible de la LFR I a ensuite été reconduite en LFR II. La prévision a enfin été revue à la baisse dans le cadre de la LFR III à 2 139 M€, compte tenu du faible dynamisme des dépenses. In fine, l’exécution (2 015 M€) ressort en plus-value de 124 M€ par rapport à la cible de la LFR III. Un examen rétrospectif montre que le profil 2012 a été un peu différent de celui de 2011, avec des remboursements plus élevés jusqu’à l’automne puis un fléchissement assez sensible des dépenses en fin d’année.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### Sous-action 13-02 : Impôt sur les sociétés : dégrèvements et restitutions
 
@@ -833,7 +803,6 @@ L’exécution s’élève à 2 002 M€, pour une prévision de 528 M€ inscri
 1er janvier 2012 (+500 M€).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2012 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 37 -->
 
 Les décharges de tout ou partie des créances de TVA sur avis de mise en recouvrement qui n’étaient comptabilisées ni en recettes, ni en dépenses jusqu’en 2011 le sont désormais depuis le 1er janvier 2012 en recettes (ligne 1601 « TVA brute ») et en dépenses (sous-action 13-04). Dans la dépense totale 2012, ces décharges s’élèvent in fine à 431 M€ (en plus-value de 69 M€ par rapport à la cible de LFR III de 500 M€). Dans ce total de 431 M€, la TVA au taux de 19,6 % représente 361 M€, la taxe à 5,5 % correspondant à des décharges cumulées de 48 M€.
 
@@ -854,7 +823,6 @@ L’exécution de cette sous-action, dotée de 367 M€ en LFI et dont la cible 
 La sous action 13-06 comprend en intervention les dégrèvements et restitutions de sommes indûment perçues de taxe sur les logements vacants et de taxe additionnelle à la taxe sur les certificats d’immatriculation (écotaxe) et une partie des opérations de gestion diverses liées à des remboursements et rectifications de produits d’État sur années courantes et antérieures. La LFI prévoyait une cible à 890 M€. Le montant dégrevé s’élève in fine à 522 M€. Sous-action 13-08 : Autres remboursements et dégrèvements liés à la gestion des produits de l’État - Dations en paiement, intérêts moratoires, remises de débets Les dépenses d’intervention propres à la sous-action 08 concernent exclusivement les dations en paiement. La dépense correspondante s’est élevée à 9 M€ en 2012 (13 M€ en 2011).
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 201 -->
 
 # Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs)
 
@@ -872,7 +840,6 @@ La sous action 13-06 comprend en intervention les dégrèvements et restitutions
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -889,7 +856,6 @@ Le programme retrace les dépenses budgétaires résultant de l’application de
 ### INDICATEUR 1.1 Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2012 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 201 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -918,7 +884,6 @@ Dans le PAP 2011, la cible a été revue à la baisse (96,4 %) à la suite de l'
 Au 31 décembre 2012, l’indicateur 1.1 affiche un taux de 98,17 %, sensiblement supérieur à la cible fixée en 2012 à 96,54 %. Ce bon résultat atteste de la mobilisation et de la réactivité des services locaux de la Direction Générale des Finances Publiques sur le traitement du contentieux de masse. Ce résultat - quasiment identique à celui constaté en 2011- doit être analysé dans un contexte de hausse globale de l’activité concentrée sur les dossiers de type gracieux (+6,24 %) exclus du périmètre de l’indicateur. Concomitamment, la hausse du flux des dossiers contentieux TH a été limitée à 0,24 %, la légère augmentation du nombre de réclamations TH traitées (+0,23 % par rapport à fin 2011) permettant donc de couvrir le flux. Dans ce contexte, la cible 2013 est prévue en légère hausse par rapport à celle de 2012. Les erreurs d’affectation à la suite d’une non-déclaration ou d’une mauvaise gestion des déménagements constituent toujours le premier motif de dégrèvements (59 % en nombre d’affaires et 61 % en montants dégrevés).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -965,7 +930,6 @@ Au 31 décembre 2012, l’indicateur 1.1 affiche un taux de 98,17 %, sensiblemen
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 201 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) 43 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -987,7 +951,6 @@ Au 31 décembre 2012, l’indicateur 1.1 affiche un taux de 98,17 %, sensiblemen
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p044-t236 pages=44 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1008,7 +971,6 @@ Au 31 décembre 2012, l’indicateur 1.1 affiche un taux de 98,17 %, sensiblemen
 (*) y.c. FDC et ADP
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 201 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) 45 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1031,7 +993,6 @@ Au 31 décembre 2012, l’indicateur 1.1 affiche un taux de 98,17 %, sensiblemen
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1058,7 +1019,6 @@ Au 31 décembre 2012, l’indicateur 1.1 affiche un taux de 98,17 %, sensiblemen
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2012 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 47 -->
 
 <!-- tableau id=p047-t170 pages=47 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1094,7 +1054,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1131,7 +1090,6 @@ L’exécution 2012 s’est établie 1,2 Md€ au-dessus des prévisions de LFI.
 - une révision à la hausse des autres dégrèvements (+0,5 Md€). In fine, la dépense constatée est supérieure de 0,3 Md€ par rapport aux dernières prévisions de LFR III.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2012 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 49 -->
 
 <!-- tableau id=p049-t147 pages=49 -->
 - **Titre** : ACTION n° 02 : Taxes foncières
@@ -1172,7 +1130,6 @@ Cette sous-action comprend notamment les dépenses exécutées à la suite de r�
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Cette sous-action comprend notamment les dépenses exécutées à la suite de réclamations contentieuses ou gracieuses déposées en matière de taxe d’habitation (TH). Y figurent également, notamment, le plafonnement de la TH en fonction du revenu, le dégrèvement d'office en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées et le dégrèvement en faveur des personnes de condition modeste relogées dans le cadre d’un projet conventionné au titre du programme de l’Agence Nationale pour la Rénovation Urbaine (ANRU). En revanche, le dégrèvement d’office de TH en faveur des bénéficiaires du RMI s’est appliqué pour la dernière fois en 2011. La prévision de la LFI 2012 (3 500 M€) a été établie à partir de l’estimation actualisée de la dépense 2011 (3 339 M€), en retenant une évolution spontanée de 4,8%. À la suite du gel du barème de l’impôt sur le revenu prévu par la LFR IV pour 2011, les seuils et limites du dispositif de plafonnement de la TH associés au barème de l’impôt sur le revenu - qui étaient réévalués chaque année dans la même proportion que la limite supérieure de la première tranche du barème de l'impôt sur le revenu - sont demeurés fixés au titre de 2012 à leur montant applicable en 2011. La prévision de la sous-action a été ajustée en conséquence dans le cadre de la LFI 2012. La cible a été légèrement revue à la hausse dans le cadre de la LFR I puis est quasiment demeurée inchangée jusqu’à la LFR III. L’action a finalement été exécutée à hauteur de 3 364 M€, en plus-value de 196 M€ par rapport à la LFRIII. La diminution de l’exécution entre 2011 (3 425 M€) et 2012 résulte notamment de l’incidence du gel du barème susvisé. ACTION n° 04 : Admission en non valeur d’impôts locaux
 

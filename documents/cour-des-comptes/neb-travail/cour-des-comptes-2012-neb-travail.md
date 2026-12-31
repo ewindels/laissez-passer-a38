@@ -32,7 +32,6 @@ errata: []
 #### MAI 2013
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission
 
@@ -47,7 +46,6 @@ errata: []
 ## Programme 155 – Conception, gestion et évaluation des politiques de l’emploi et du travail
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 3 -->
 
 #### Sommaire
 
@@ -75,7 +73,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -102,7 +99,6 @@ La mission Travail et emploi est composée aux trois quarts de dépenses d’int
 L’exercice 2012 a été marqué à la fois par la poursuite de la dégradation de la situation de l’emploi et l’adoption, pour y faire face, de mesures nouvelles par les deux gouvernements qui se sont succédé (principalement par le biais de contrats aidés, plus nombreux et plus divers).
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 5 -->
 
 Malgré cette situation, l’exécution budgétaire a été correctement maîtrisée, grâce en particulier à un allègement très significatif des montants à verser à l’ACOSS au titre de la compensation d’exonération de charges sociales (sous-exécution de 420 M€ sur ce poste). Ainsi, la mission a dépassé l’objectif de réduction du plafond d’emplois fixé.
 
@@ -123,7 +119,6 @@ La Cour formule cinq recommandations principales au titre de l’exercice 2012 :
 - Recommandation n°1 : perfectionner le suivi en temps réel de l’exécution des engagements juridiques et achever le déploiement de la gestion différenciée en AE et en CP sur l’ensemble des crédits pluriannuels de la mission.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 - Recommandation n°2 : mieux expliciter dans le PAP le lien entre la démarche de performance et les choix dans l’allocation des ressources (ex : enveloppes régionales, subvention contractualisée à un opérateur).
 
@@ -134,7 +129,6 @@ La Cour formule cinq recommandations principales au titre de l’exercice 2012 :
 - Recommandation n° 5 : indiquer dans le PAP le nombre de personnes bénéficiant d’un contrat aidé en flux (entrées et sorties) et en stock, compte tenu du nombre élevé de renouvellements.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 7 -->
 
 ## Introduction et présentation
 
@@ -151,7 +145,6 @@ Quatre programmes, dont le périmètre est inchangé par rapport à 2011, consti
 [^1]: 1 Le solde est principalement financé par la contribution exceptionnelle de solidarité (1,4 Md€).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 742,06 M€ en CP en LFI) est le programme support de la mission.
 
@@ -170,7 +163,6 @@ L’essentiel des crédits de la mission est géré au niveau national. Au nivea
 Malgré un contexte économique en forte dégradation et une inflexion de la politique menée en matière de soutien à l’emploi au second semestre, conduisant à augmenter significativement les dépenses de la mission, l’exécution budgétaire a été correctement maîtrisée au cours de l’exercice.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 9 -->
 
 La structure des quatre programmes n’a pas évolué entre 2011 et 2012 (pas de transfert vers ou depuis d’autres programmes), mais l’évolution de la situation économique a conduit à la mise en œuvre de mesures nouvelles : au-delà de l’impact sur 2012 des mesures annoncées le 1er mars 2011 dans le cadre du Plan Emploi (148 M€ de crédits de paiement), un plan de lutte contre la crise, issu du sommet social du 18 janvier 2012, a été engagé en 2012 ; des mesures ont en outre été annoncées en juin et octobre 2012 par le nouveau gouvernement.
 
@@ -195,7 +187,6 @@ Les crédits non consommés s'élèvent à 278 M€ en AE (dont environ 57 %  au
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- tableau id=p010-t173 pages=10 -->
 | Mission / programmes | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits disponibles* | Crédits de paiement (CP) en M€ › Crédits consommés |
@@ -234,7 +225,6 @@ Entre 2010 et 2012, on observe une forte baisse des dépenses de la mission (- 2
 [^2]: 2 Le décret d’avance a procédé à l’ouverture de 493,5 M€ d’AE et de 300 M€ de CP, ainsi qu’à l’annulation de 233,6 M€ d’AE et de 206,4 M€ de CP, soit des ouvertures de crédit non gagées par des annulations de crédit à hauteur de 260 M€ en AE et de 94 M€.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 11 -->
 
 Cette diminution des crédits a porté à titre principal sur les dépenses d’intervention des programmes 102 et 103 (respectivement - 1 681 M€ et – 2 086 M€ en crédits de paiement3) sur la période 2010-2012.
 
@@ -264,7 +254,6 @@ Des marges de progrès demeurent :
 [^3]: 3 Pour le programme 102, les crédits d’intervention consommés sont passés de 5,802 Md€ en 2010 à 4,121 Md€ en 2012. La baisse est encore plus prononcée pour le programme 103 : les crédits passent de 5,816 Md€ à 3,730 Md€.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 - Selon le contrôleur budgétaire et comptable ministériel (CBCM), la vision de l’exécution budgétaire est restée trop passive sur les programmes 102 et 103, caractérisés par une forte dépendance à la conjoncture économique et une forte exposition politique.
 
@@ -281,7 +270,6 @@ En ce qui concerne la prévision des dépenses d’allocation de solidarité sp�
 - La mise en œuvre de la gestion différenciée en AE et en CP pour les contrats aidés, que la Cour a recommandée, constitue un progrès certain : il convient de le consolider en améliorant les délais d’enregistrement des engagements juridiques. Après les conventions
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 13 -->
 
 GPEC/EDEC4 et les contrats aidés en 2011 (y compris les emplois d’avenir en cours de déploiement), le dispositif NACRE5 sera également géré en AE≠CP à partir de 2013, tout comme le contrat de génération devrait l’être (sous réserve de l’évolution du système d’information de Pôle emploi). L’essentiel des dispositifs à engagements pluriannuels serait alors couvert par une gestion différenciée en AE et en CP, avec une montée en puissance progressive du dispositif.
 
@@ -302,7 +290,6 @@ En avril 2012, le CBCM a estimé qu’il n’était pas « en mesure de donner u
 [^4]: 4 GPEC : Gestion prévisionnelle des emplois et des compétences / EDEC : Engagements de développement de l’emploi et des compétences. 5 Nouvel accompagnement pour la création et la reprise d’entreprise.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 - risque de dépassement du plafond de dépenses, le financement des mesures annoncé lors du sommet social du 18 janvier 2012 supposant dès le début de l’année une levée de la réserve. Dans sa réponse, le CBCM a indiqué « partager très largement, dans les domaines relevant de [sa] compétence, les observations et recommandations de la Cour ».
 
@@ -337,7 +324,6 @@ La majoration des crédits disponibles provient essentiellement des reports de 2
 [^6]: 6 cf. circulaire du 21 juillet 2011 (cadre budgétaire et comptable des opérateurs de l'Etat et des établissements publics nationaux pour 2012). 7 Etablissement public d’insertion de la défense. 8 Agence de services et de paiement.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 15 -->
 
 Les reports de 2011 sur 2012 se sont élevés à 486 M€ en AE (+ 88 % par rapport à 2011) et à 332 M€ en CP (+ 137 % par rapport à 2011). Ils ont principalement concerné les allocations de solidarité pour les demandeurs d’emploi et l’aide aux TPE.
 
@@ -358,7 +344,6 @@ a) Le financement des mesures annoncées lors du sommet social du
 Le plan de crise résultant du sommet social devait se traduire par des dépenses à hauteur de 418 M€ en AE et 404 M€ en CP avec, en particulier, un renforcement de l’accompagnement des demandeurs d’emploi par Pôle emploi, le développement du chômage partiel et un dispositif temporaire d’exonération de charges pour les TPE.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Ces mesures devaient initialement être intégralement financées par redéploiement, grâce à la réduction constatée de la durée moyenne des contrats aidés et de moindres charges de compensation des exonérations de cotisations, ainsi que par le dégel des crédits mis en réserve. Aucune disposition n’a donc été incluse dans la loi de finances rectificative du 14 mars 2012, ni dans celle du 16 août 2012. La direction du budget estime qu’« à mi-année, la perspective de la tenue de la LFI était crédible » pour trois raisons. D’une part, la réserve permettait de financer les mesures issues du sommet social (510 M€ pour 404 M€ de coût affiché). D’autre part, la baisse du coût en 2012 des contrats aidés de 20119 contribuait au financement des contrats aidés supplémentaires et du renforcement des moyens de Pôle emploi. Enfin, la réduction des versements au titre des exonérations compensées à la Sécurité sociale compensait le dérapage des crédits de la mission sur les dépenses de guichet (AER, ASS).
 
@@ -375,7 +360,6 @@ Les mesures nouvelles annoncées au deuxième semestre ont été les suivantes :
 [^9]: 9 La durée moyenne s’est établie à 6,6 mois contre 7 mois en LFI. 10 Ce qui représente 413 M€ en AE et 144 M€ en CP sur 2012.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 17 -->
 
 -anticipation au 1er novembre 2012 de la mise en œuvre des emplois d’avenir (budgétés à hauteur de 5 000 sur 2012) ;
 
@@ -396,7 +380,6 @@ Les crédits mis en réserve ont été intégralement dégelés en fin d’exerc
 Pour les programmes 102 et 103, les opérations de fin de gestion ont principalement consisté à verser des avances aux opérateurs pour préserver leur trésorerie (cf. infra) et à payer aux organismes de sécurité 11 Zones de restructuration de la défense.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 sociale les dernières factures 2012 relatives à l’exonération de charges des contrats d’apprentissage (150 M€ en AE et 231 M€ en CP).
 
@@ -417,7 +400,6 @@ On procède donc à un transfert en gestion à hauteur de la masse salariale cor
 [^12]: 12 Association pour la formation professionnelle des adultes.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 19 -->
 
 ## II - Les grandes composantes de la dépense
 
@@ -446,7 +428,6 @@ Ce résultat positif est d’autant plus notable que les départs à la retraite
 [^13]: 13 Décret d’attribution du 24 mai 2012. 14 Le plafond d’emploi des opérateurs est exprimé en ETP (effectifs présents à une date donnée), alors que celui des services de l’Etat est exprimé en ETPT (effectifs présents sur l’année).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Au total, entre 2010 et 2012, le plafond d’emplois de la mission Travail et emploi, porté par le programme 155, a connu une baisse de 781 ETPT (- 8 %).
 
@@ -483,7 +464,6 @@ L’exécution 2012, concernant la masse salariale, fait apparaître une quasi-s
 [^15]: 15 Compte d’affectation spéciale.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 21 -->
 
 - l’évolution du poste « garantie individuelle du pouvoir d’achat » (GIPA)16, budgété pour 0,5 M€ en LFI et finalement constaté à 1,4 M€. Cette augmentation sensible s’explique par une population de plus en plus nombreuse à entrer dans le dispositif pour des montants également plus élevés en l’absence de revalorisation du point fonction publique.
 
@@ -494,7 +474,6 @@ Pôle emploi représente 97,5 % des effectifs sous plafond des opérateurs ratta
 [^16]: 16 La GIPA résulte d'une comparaison établie entre l'évolution du traitement indiciaire brut (TIB) détenu par l'agent et celle de l'indice des prix sur une période de référence de quatre ans. 17 Agence nationale pour l’amélioration des conditions de travail. 18 Centre d’études de l’emploi. 19 Institut national du travail, de l’emploi et de la formation professionnelle.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### B - Les dépenses de fonctionnement (titre 3)
 
@@ -523,7 +502,6 @@ Si les crédits du programme 103 ont pu diminuer en partie de manière indolore,
 Les dépenses de l’allocation de solidarité spécifique (ASS) versée, sous certaines conditions, aux demandeurs d’emploi ayant épuisé leurs droits au régime d’assurance chômage, ont été contenues. Les raisons de cette évolution paradoxalement limitée en période de crise restent toutefois mal connues, ce qui rend délicate la budgétisation de cette dépense.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 23 -->
 
 Les dépenses liées au chômage partiel n’ont pas non plus fortement augmenté en 2012, contrairement à la période 2009-2010. Ce dispositif conjoncturel est en fait peu adapté au traitement des crises persistantes : après le rebond économique de 2010-2011, c’est davantage par des restructurations que le tissu économique a fait face à la crise. Les dépenses relatives aux CTP20 et CSP21 en faveur des licenciés économiques ont ainsi été plus élevées que prévu.
 
@@ -552,7 +530,6 @@ Cette réduction de la durée moyenne des contrats aidés n’est pas prise en c
 [^20]: 20 Contrats de transition professionnelle 21 Contrats de sécurisation professionnelle 22 Contrat d’accompagnement dans l’emploi 23 Contrat initiative emploi
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Au premier semestre 2012, les objectifs quantitatifs d’entrée dans les dispositifs des contrats aidés ont été renforcés par l’administration, le respect de la contrainte financière conduisant à jouer sur la durée des contrats davantage que sur le taux de prise en charge ou la durée hebdomadaire de travail. La circulaire DGEFP du 19 décembre 2011 fixait d’ailleurs une durée moyenne des CAE de 7 mois, au lieu de 8,58 mois pour la LFI 2011.
 
@@ -565,7 +542,6 @@ Si des objectifs quantitatifs d’entrée dans les dispositifs de contrats aidé
 Pour mémoire, il est rappelé que les crédits correspondant aux investissements d’avenir en matière de formation professionnelle (500 M€) ont été délégués à la Caisse des dépôts et consignations en novembre 2010 et n’apparaissent plus dans le budget de la mission. La CDC, qui est en charge de la mise en œuvre de ces crédits, n’a pas signalé de difficulté majeure. Toutefois, la direction du Budget regrette le manque de visibilité, à son niveau, sur la consommation des crédits ainsi délégués.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 25 -->
 
 ### D - Les dépenses d’investissement (titre 5)
 
@@ -588,7 +564,6 @@ La DGEFP, comme la DAGEMO, sont très peu impliquées dans la prévision, le pil
 [^24]: 24 Le plan de lutte contre la pauvreté annoncé en janvier 2013 comporte une mesure visant à fusionner la PPE et le RSA activité.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t246 pages=26 -->
 - **Titre** : Le montant des dépenses fiscales, pourtant très élevé, justifierait une plus forte implication de la DGEFP sous pilotage interministériel.
@@ -618,7 +593,6 @@ La DGEFP a seulement indiqué que « le maintien des exonérations bénéficiant
 [^25]: 25 dégageant 340 M€ d'économies sur ce poste
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 27 -->
 
 La DLF a rappelé le rapport d’évaluation des dépenses fiscales et des niches sociales publié en 2011 et indiqué que les dispositifs mentionnés par la Cour n’avaient pas donné lieu à des analyses complémentaires de la part des responsables de programme, alors que l’exonération d’impôt bénéficiant aux salaires des apprentis avait pourtant été jugée inefficace et inefficiente.
 
@@ -637,7 +611,6 @@ Dix opérateurs sont rattachés à la mission Travail et emploi, comme en 2011 :
 au titre des programmes 111 et 155 : - tutelle principale : Institut national du travail, de l'emploi et de la formation professionnelle (INTEFP), Agence nationale pour l’amélioration des conditions de travail (ANACT) et Centre d’études de l’emploi (CEE)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 - tutelle secondaire : Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail (Ansès), Centre d’études et de recherches sur les qualifications (CEREQ).
 
@@ -665,15 +638,12 @@ Les opérateurs rattachés aux programmes 102 et 103 se sont également vu appli
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 29 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 [^26]: 26 Néanmoins, une mission a été diligentée sur l’évolution des établissements d’études et de recherche (CEE, CEREQ). 27 Circulaire du Premier ministre du 11 mai 2010.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 29 -->
 
 Source : DGEFP
 
@@ -696,7 +666,6 @@ La DGEFP se heurte toutefois à une double difficulté dans cette voie :
 - d'une part, les objectifs poursuivis, la nature des actions menées et la corrélation forte des résultats mesurés avec l'évolution de la conjoncture économique rendent délicate la mesure de la performance des services de l'Etat, au niveau central comme au niveau déconcentré ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - d'autre part, les délais de production des indicateurs, souvent renseignés par les opérateurs rattachés à la mission28, plus que par les services eux-mêmes, sont un obstacle à une utilisation très active en cours d'année (en cas de retournement de la conjoncture par exemple et de nouvel arbitrage budgétaire).
 
@@ -709,7 +678,6 @@ Les indicateurs des programmes 111 et 155 sont correctement renseignés en 2012.
 [^28]: 28 Sur les 14 indicateurs rattachés au programme 102, neuf sont alimentés par Pôle emploi, deux autres sont renseignés par les missions locales et l'EPIDe et un dernier par les structures d'insertion par l'activité économique. 29 Certaines DIRECCTE en tirent des conséquences immédiates : ainsi, la DIRECCTE Bourgogne a fixé à hauteur de 5 % la part modulable de sa subvention au réseau des missions locales en fonction du taux d’insertion dans l’emploi (et dans l’emploi durable) à la sortie du CIVIS (contrat d’insertion dans la vie sociale). 30 Nouvel accompagnement pour la création et la reprise d’entreprise.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 31 -->
 
 De manière générale, une explicitation dans les projets d'analyse de la performance du lien entre les objectifs stratégiques de la mission et des programmes, la programmation budgétaire et la performance est nécessaire.
 
@@ -745,7 +713,6 @@ L’année 2012 a été marquée par le plan de lutte contre la crise de janvier
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t188 pages=32 -->
 | P 103 – en M€ | 2011 › AE | 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
@@ -781,7 +748,6 @@ La gestion des crédits pluriannuels différenciée en AE et en CP s’est éten
 Une convergence a été engagée dans le PAP pour 2013 avec les nouveaux indicateurs de résultat (plus que d’activité ou de moyens) prévus par la convention tripartite signée entre l’Etat, l’Unédic et Pôle emploi en janvier 2012, et dont le nombre a été réduit de 33 à 15. Cette démarche doit être étendue aux autres opérateurs à l’occasion du renouvellement des contrats d’objectifs et de moyens.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION TRAVAIL ET EMPLOI 33 -->
 
 ##### 3. Améliorer les conditions de budgétisation des dispositifs de type « guichet », notamment l’allocation de solidarité spécifique (ASS) dont les fluctuations sont aujourd’hui mal anticipées ;
 
@@ -804,6 +770,5 @@ La Cour ajoute une recommandation n° 5 nouvelle concernant le suivi des contrat
 \4. Inclure dans le PAP des éléments d’évaluation des dépenses fiscales rattachées à la mission et permettant de justifier leur maintien.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 \5. Indiquer dans le PAP le nombre de personnes bénéficiant d’un contrat aidé en flux (entrées et sorties) et en stock, compte tenu du  nombre élevé de renouvellements.

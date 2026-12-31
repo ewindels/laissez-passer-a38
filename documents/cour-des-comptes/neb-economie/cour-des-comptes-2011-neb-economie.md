@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION ECONOMIE 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -35,7 +34,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ECONOMIE 3 -->
 
 # Mission
 
@@ -50,7 +48,6 @@ errata: []
 ## Programme 305 – Stratégie économique et fiscale
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ECONOMIE 5 -->
 
 # Sommaire
 
@@ -76,7 +73,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ECONOMIE 7 -->
 
 # Synthèse
 
@@ -101,7 +97,6 @@ L’action 4 « Soutien au programme » du programme 223 qui concernait le fonct
 Le programme 305-Stratégie économique et fiscale, créé en 2008 sous l’appellation « Politique économique et de l’emploi », connaît des changements de périmètre, depuis quelques années, avec la perte de la délégation générale à l’emploi et à la formation professionnelle (DGEFP) et le transfert à Ubifrance des missions non régaliennes du réseau de la Direction Générale du Trésor à l’étranger (-8,4 M€ en titre 2 et -1,8 M€ hors titre 2 en 2011). Le transfert vers UbiFrance devrait s’achever en 2012. Ces changements incessants de périmètre témoignent d’une absence de lignes directrices dans la construction de ce programme, dont le contenu mériterait d’être revu.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 \2. Une programmation budgétaire fragile dans certains programmes
 
@@ -120,7 +115,6 @@ Les programmes 134, 305 et 223 sont passés à CHORUS en 2011. L’exécution bu
 \4. Un schéma d’emplois respecté
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ECONOMIE 9 -->
 
 Le plafond d’emplois consolidé des programmes de la mission (y compris les opérateurs) est globalement respecté. La réduction d’emplois va même en exécution au-delà du schéma d’emplois arbitré.
 
@@ -143,7 +137,6 @@ Les indicateurs et les analyses présentées dans les Rapports Annuels de Perfor
 Les indicateurs de performance attachés à la mission pourraient être améliorés. Celui concernant l’INSEE, qui obtient depuis trois ans, un résultat maximal de 100 %, devrait notamment être changé, en tant qu’un des deux indicateurs majeurs de la mission.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 \6. Des dépenses fiscales conséquentes peu évaluées
 
@@ -170,7 +163,6 @@ Au regard des exigences de soutenabilité, la mission Economie appelle une appr�
 L’exécution budgétaire des programmes s’est déroulée dans un contexte de mise en œuvre et de poursuite de réformes importantes. Les vérifications menées à bien dans le cadre de la présente analyse de l'exécution budgétaire n'ont pas débouché sur le constat d'irrégularités.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ECONOMIE 11 -->
 
 La démarche de performance de la mission Economie reste à améliorer, même si les résultats constatés sur les indicateurs choisis se situent généralement au-delà des cibles sur l'ensemble des années 2009-2011. Les indicateurs et les analyses présentées dans les rapports annuels de performance (RAP), n'établissent que très rarement une relation opérationnelle entre les moyens consommés et les performances mesurées. L’intégration des opérateurs dans le dispositif de performance de la mission est perfectible.
 
@@ -193,7 +185,6 @@ Revoir les dépenses fiscales de la mission du point de vue de leur rattachement
 Améliorer les indicateurs de la mission, et adopter de nouveaux indicateurs, notamment pour l’activité de la Banque de France, ainsi que pour la lisibilité et la stabilité du Code général des impôts.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ECONOMIE 13 -->
 
 # Introduction
 
@@ -208,7 +199,6 @@ Le programme 220-Statistiques et études économiques  est le troisième program
 Le programme 223-Tourisme comprend des dépenses fiscales plus conséquentes que les dépenses budgétaires. Les grandes priorités du programme tourisme sont traduites dans ses actions : il s’agit de la promotion de la France, en France et à l’étranger, du développement de l’économie et de l’attractivité touristique et du développement des politiques en faveur de l’accès aux vacances. La première action concentre la majeure partie des crédits du programme et comprend essentiellement la subvention pour charges de service public versée à l’agence de développement touristique « Atout-France », seul opérateur du programme. Le responsable du programme est le Directeur général de la compétitivité, de l’industrie et des services.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Le programme 305-Stratégie économique et fiscale a vocation à aider l’exécutif à concevoir et à mettre en œuvre les politiques économiques et financières du pays. Ces politiques sont mises en œuvre par la Direction générale du Trésor et par la Direction de la législation fiscale, qui concourent à la définition d’une stratégie économique et fiscale. Le responsable du programme est le directeur général du Trésor.
 
@@ -233,7 +223,6 @@ Le programme 305-Stratégie économique et fiscale a vocation à aider l’exéc
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ECONOMIE 15 -->
 
 <!-- tableau id=p015-t173 pages=15 -->
 | Programmes | + | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › LFI | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › Dépenses nettes (b) |
@@ -260,7 +249,6 @@ la création, souhaitée dans le cadre de la RGPP, de la Direction générale de
 le transfert des crédits de personnel de l’ancienne administration du tourisme (titre 2) du programme 223 sur le programme 134-Développement des entreprises et de l’emploi, à compter de 2009, dans le cadre de la réorganisation des services (création de la DGCIS).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 la sortie de la délégation générale à l’emploi et à la formation continue professionnelle (DGEFP) du programme 305 pour rejoindre le programme 134 en 2009.
 
@@ -279,7 +267,6 @@ D’autres mouvements réglementaires moins importants ont impacté en 2011 les 
 le transfert de 4 834 959 € en AE et en CP du programme 134 vers le programme 155 - Conception, gestion et évolution des politiques de l’emploi et du travail porté par le ministère du travail, de l’emploi et de la santé correspond aux moyens de fonctionnement courant des agents affectés aux missions du programme 134 au sein des DIRECCTE ;
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ECONOMIE 17 -->
 
 le transfert de 1 167 112 € en AE et en CP du programme 134 vers le programme 333 - Moyens mutualisés des administrations déconcentrées porté par les services du Premier Ministre, en complément du transfert réalisé dans le cadre du PLF 2012, au titre des moyens de fonctionnement courant des DDI ;
 
@@ -298,7 +285,6 @@ Le responsable du programme 305, le Directeur Général du Trésor, n’exerce u
 L’essentiel des effectifs du programme est constitué par les agents du réseau de la Direction Générale du Trésor à l’étranger. Ceux-ci comprenaient encore en 2011 les agents chargés d’actions de promotion commerciale, leur transfert progressif vers UbiFrance (lui-même rattaché au programme 134) ne devant s’achever qu’en 2012.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Le programme 305 n’inclut pas tous les moyens qui lui sont alloués. Les moyens de fonctionnement courant (hors personnel) de la Direction Générale du Trésor et de la Direction de la législation fiscale sont pris en charge, par le programme 218-Conduite et pilotage des politiques économiques et financières de la mission Gestion des finances publiques et des ressources humaines du ministère du budget. De même, la fonction immobilière du programme est répartie entre le programme 309 pour la centrale, le programme 305 pour le réseau international et le programme 333 pour le réseau régional. Seules les dépenses de fonctionnement courant correspondant au réseau à l’étranger figurent dans le programme 305. Les crédits du programme 305 ne retracent donc pas la réalité du coût de la politique menée.
 
@@ -317,7 +303,6 @@ soit rattacher la DLF à la DGFIP dans une logique verticale (conception et exé
 Les montants affichés en AE dans le programme 134 permettent de retracer la totalité des engagements pris par l’Etat en 2011, à une exception près, qui concerne le Fonds d’intervention pour les services, l’artisanat et le commerce (FISAC). La LFI n’a pas permis de financer toutes les demandes de subvention instruites en 2011 par le FISAC : 12 M€ faute de crédits disponibles en fin d’année 2011. Il serait souhaitable de réguler la distribution de ces aides afin qu’elle puisse être effectuée tout au long de l’année.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ECONOMIE 19 -->
 
 Les difficultés pour calibrer la demande de crédits du programme 220 à partir de la JPE viennent de la structure budgétaire du programme qui est composé à plus de 20 % de recettes sur attribution de produits, sur fonds de concours et d’opérations de régularisation, qui ne sont pas pré-affectées à une dépense.
 
@@ -334,7 +319,6 @@ La principale difficulté rencontrée dans le programme 305 réside dans la budg
 En 2010, pour la première fois, la JPE était inscrite au plus juste dans le PLF 2011 avec une budgétisation rehaussée à hauteur de 328,2 M€. Cependant, cette enveloppe a fait l’objet d’amendements parlementaires à hauteur de 23,4 M€ lors des débats sur la loi de finances pour alimenter d’autres dispositifs. Cela a conduit en gestion à la même procédure que les années précédentes (levée de réserve, redéploiements, ouverture de crédits supplémentaires).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 En 2011, pour la seconde fois, la JPE a été inscrite au plus juste dans le PLF 2012 avec une budgétisation à hauteur de 327,89 M€. A ce jour, aucun amendement parlementaire, ni aucune taxation n’a obéré le montant programmé.
 
@@ -349,7 +333,6 @@ Des mouvements intervenus en gestion ont été également nécessaires pour couv
 A l’automne, la dépense anticipée, cohérente globalement avec les crédits LFI, faisait apparaître un déficit sur les crédits de masse salariale du programme 220 hors CAS et une sur-dotation en CAS. Le programme a alors bénéficié d’un décret d’avance de 4 M€. Par ailleurs, les besoins de financement complémentaires du CAS Pensions via la mission Régimes sociaux et de retraite ont conduit à un redéploiement des crédits à hauteur de 3,6 M€. L’ouverture des crédits en décret d’avance a ainsi participé à la couverture des besoins de financement du CAS Pensions.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ECONOMIE 21 -->
 
 Au final, le programme 220 finit l’exercice avec un reliquat de crédits - effet conjugué de la récupération des trop-perçus et d’une masse salariale pour les enquêteurs de l’INSEE sur le dernier trimestre inférieure à la prévision - qui a donné lieu à un mouvement de fongibilité asymétrique de 1,79 M€.
 
@@ -370,7 +353,6 @@ La programmation de la mission Economie reste fragile, principalement  sur les p
 Les programmes 134, 305 et 223 sont passés à CHORUS en 2011.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les engagements juridiques simples et les tiers saisis dans  Accord Lolf  ont été repris automatiquement dans CHORUS. Mais d’autres opérations ont fait l’objet d’une reprise manuelle1.
 
@@ -397,7 +379,6 @@ S’agissant du cas particulier des opérateurs, une réfaction de 5 % a été o
 [^1]: 1 Les marchés en cours issus d’Accord Lolf et les données issues de NDL (création d’engagements juridiques, marchés, paye par mandat des prestations sociales.).
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ECONOMIE 23 -->
 
 Ces mises en réserve de la mission Economie concernent les programmes 134, 220 et 223.
 
@@ -418,7 +399,6 @@ Au total, les crédits mis en réserve s’élèvent à 42 605 834 € en AE et 
 Une réserve a également été constituée dans le programme 223. Cette mise en réserve a été utilisée pour l’« hébergement d’urgence » (LFR1 du 29/07/11 pour un montant de 105 373 € en AE et CP), et pour la condamnation de Thalès « Taiwan » (LFR2 du 19/09/11 pour un montant de 300 000 €).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### 2 - Dépenses différées ou anticipées et opération de fin de gestion
 
@@ -441,7 +421,6 @@ Le montant des restes à payer est estimé à environ 10 M€.  Par ailleurs, le
 Au sein du programme 223, un sur-calibrage de la dotation en LFI a été constaté au niveau des crédits relatifs à la participation de la France à l’exposition universelle de Shanghai. 2,3 M€ en AE/CP de crédits étaient prévus sur la ligne expositions (COFRES) pour la déconstruction du pavillon français de l’exposition universelle de Shanghai. Les crédits n’ont pas été utilisés car le pavillon a été cédé à titre gratuit. Le décret d'avance n°2011-1695 du 30/11/2011 a annulé 1 597 406 € en AE et 807 551 € et 1 596 877 € et 808 080 € en CP au titre de l’exposition universelle de Shanghai.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ECONOMIE 25 -->
 
 #### 3 - L’usage de la fongibilité
 
@@ -462,7 +441,6 @@ Le solde des crédits mis en réserve, auquel s’ajoutent les ouvertures de cr�
 les intérêts moratoires liés au contentieux opposant l’Etat et les opérateurs de téléphonie contributeurs au Fonds de financement du service universel des télécommunications (5,94 M€) ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 la compensation des heures supplémentaires des agents de France Télécom (2,6 M€) ;
 
@@ -487,7 +465,6 @@ Le plafond d’emploi consolidé des programmes de la mission (y compris les op�
 La dotation en titre 2 du programme 220 a été fixée à 367,3 M€ dont 270,6 M€ en masse salariale hors CAS Pensions et 96,7 M€ en CAS Pensions. Elle est assise sur un schéma d’emplois qui tient compte des créations d’emploi, liées à l’installation du centre statistique de Metz et d’un plafond de 5 221 ETPT. Elle a aussi été basée sur une estimation du nombre de départs en retraite à hauteur de 312 ETP. Le schéma d’emplois du programme (-89 ETP) s’inscrit dans la logique du non-remplacement d’un départ à la retraite sur deux, non compris les créations pour Metz (100 ETP). Le taux de non remplacement retenu en budgétisation est de 60 % hors Metz et de 29 % avec le centre de Metz, avec un nombre de départs en retraite prévus de 312 ETP.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ECONOMIE 27 -->
 
 A noter qu’un montant de 18,5 M€ de la masse salariale a été prévu pour la rémunération des 1 200 enquêteurs de l’Insee, qui payés à la pige, ne font pas partie du plafond d’emploi du programme auxquels s’ajoute 1 M€ pour couvrir les prestations chômage de ces mêmes enquêteurs.
 
@@ -512,7 +489,6 @@ une correction technique de +92 ETPT liée au décompte des emplois de la partie
 -245 ETPT au titre des transferts, parmi lesquels -224 au titre des transferts à UBIFRANCE, -23 au titre de transfert au MAEE suite à la mise en place des services communs de gestion, -1 au titre de transfert à la DGFiP dans le cadre des CSP Chorus et +3 pour la DLF à partir du CGIET (programme 134).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### 2 - La règle du « un sur deux »
 
@@ -533,7 +509,6 @@ Dans le programme 305, le taux de non-remplacement des départs à la retraite p
 La responsabilité de la mission est confiée au secrétaire général des ministères économique et financier. Le secrétaire général ne dispose pas de l’autorité administrative et de la responsabilité opérationnelle nécessaires pour remplir pleinement le rôle de pilotage qui devrait être le sien, par exemple à l’égard des actions de la direction générale de la compétitivité, de l’industrie et des services ou de la direction générale du Trésor.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ECONOMIE 29 -->
 
 Confier la responsabilité de la mission au secrétaire général des ministères économique et financier n’est ainsi conforme ni à l’esprit de la LOLF, ni aux fondements sur lesquels ont été justifiées les créations des postes de secrétaires généraux. Enfin, le cumul de la fonction de secrétaire général qui a sous sa responsabilité la direction des personnels et de l’adaptation de l’environnement professionnel (DPAEP) et de responsable d’un programme portant une politique sectorielle peut conduire à des difficultés en ce qui concerne les sujets relatifs aux arbitrages sur les ressources humaines.
 
@@ -550,7 +525,6 @@ Il n’est pas identifié en conséquence de lien direct entre la performance te
 Les indicateurs donnent certes des éléments sur l’efficacité de certains dispositifs d’aide mais ne permettent pas de dimensionner les crédits nécessaires au financement des dispositifs d’aide du programme. Pour autant, on peut estimer qu’un lien indirect existe entre le choix et financement des dispositifs d’intervention afin qu’ils soient les plus pertinents et les plus efficaces au regard des objectifs du programme.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 L’autre sujet est que certaines dépenses du programme 134 ne sont couvertes par aucun couple objectif / indicateur, comme la compensation par l’État des surcoûts de la mission de service public de transport postal de La Poste, ou les exonérations de cotisations sociales sur les heures supplémentaires des fonctionnaires exerçant à la Poste prévues par la loi TEPA du 21 août 2007, ainsi que les remboursements à La Poste des courriers des particuliers adressés en franchise postale, conformément à l’article D 73 du code des postes et des communications électroniques.
 
@@ -565,7 +539,6 @@ Ainsi, l’indicateur 4.1 relatif au taux de satisfaction sur les demandes de ve
 En outre, dans cet esprit, la DG Trésor travaille également avec la Banque de France et la direction du budget à la création d’un à deux indicateurs de performance sur les activités phares de la Banque. Un premier indicateur figure à la fois dans les documents budgétaires soumis au Parlement (à partir du PAP 2012, puis dans les RAP à compter de la même année budgétaire) que dans la nouvelle convention de performance qui a été signée par la Banque et la DG Trésor fin 2011. Les travaux se poursuivent dans le cadre de la négociation de la nouvelle convention sur la gestion du surendettement, afin d’intégrer à ces documents budgétaires (PAP et RAP) un ou plusieurs indicateurs supplémentaires.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ECONOMIE 31 -->
 
 Dans le cadre du programme annuel de performance 2012 a été ajouté un cinquième objectif dans le programme 305 « Assurer un traitement efficace du surendettement » sur les prestations réalisées par la Banque de France pour le compte de l’Etat, ainsi qu’un indicateur lié qui se fonde sur les travaux des commissions de surendettement. L’élaboration de ce nouvel indicateur s’est inscrit dans le cadre de la renégociation des conventions entre l’Etat et la Banque de France.
 
@@ -582,7 +555,6 @@ Cependant, l’indicateur de délai de codification du Code Général des Impôt
 Les indicateurs du programme 305 qui visent à mesurer la qualité de l'analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales, ne sont ni des outils de pilotage ni des indicateurs mesurant la performance de l’administration.  Ils ne portent pas sur les activités réalisées au cours de l'année, mais sur celles de l'année précédente. En outre, l’indicateur portant sur la qualité de la prévision en matière de croissance, est peu significatif du point de vue de l’efficacité de l’administration, l’objectif de croissance annoncé en Loi de Finances Initiale relevant d’une décision gouvernementale.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les indicateurs du programme 220 sont suivis localement (établissements régionaux et directions de la direction générale). Une synthèse trimestrielle est transmise au responsable du programme. Des plans d’action sont mis en place en tant que de besoin en cours d’année si les résultats ne sont pas conformes aux objectifs.
 
@@ -599,7 +571,6 @@ Le programme 223 a fait l'objet d'un audit du CIAP en 2010 sur ses indicateurs :
 Le premier indicateur concerne Atout France (part du partenariat dans son budget). Le suivi de cet indicateur peut inciter l’opérateur à suivre les demandes des collectivités locales en termes de promotion, au détriment de sa vision propre, notamment en termes de destinations promues.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ECONOMIE 33 -->
 
 Le deuxième indicateur concerne la politique publique d'accompagnement de l'offre touristique par des démarches qualité. L’indicateur essaye d'appréhender la corrélation, au travers de la fréquentation d'établissements, entre l’action sur l’offre conduite grâce à des démarches qualité impulsées par l'Etat et la satisfaction de la clientèle. Il mesure l’impact positif de la marque « Qualité Tourisme » dans les secteurs de l’hôtellerie et du camping, en termes notamment de capacité à générer, pour les établissements détenteurs de la marque, un taux d’occupation plus élevé que la moyenne observée pour l’ensemble des établissements de ces secteurs. Cet indicateur doit également tenir compte du nouveau paysage de la qualité de l’offre hôtelière, du fait du changement du classement hôtelier.
 
@@ -620,7 +591,6 @@ Au regard des résultats affichés dans les rapports annuels de performance (RAP
 La programmation et l’exécution en 2011 de la mission Economie a correspondu aux prévisions du triennal 2009-2011 pour les programmes 134 et 223, car l’année 2011 a fait l’objet de nouvelles négociations avec la direction du budget. La construction du budget triennal de la mission s’est appuyée sur des règles d’économies fixées par le Premier ministre dans la lettre de cadrage adressée aux membres du Gouvernement :
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 remplacement d’un départ à la retraite sur deux et diminution de 1,5 % chaque année des emplois des opérateurs ;
 
@@ -641,7 +611,6 @@ Les dépenses titre 2 du programme 134 sont très légèrement supérieures (+0,
 Dans le cadre du triennal 2011-2013, les crédits du programme 223 en LFI 2011 (52,874 M€ en AE et 50,972 M€ en CP) ont été exécutés conformément aux prévisions du triennal 2011/2013. A ce stade, il n’y a pas de risque de dérapage identifié pour la gestion 2012.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ECONOMIE 35 -->
 
 La dépense 2011 du programme 220 a été légèrement inférieure aux prévisions du triennal. En effet, alors que le triennal misait sur une installation d’un centre statistique à Metz au début 2011, le dossier immobilier n’a abouti qu’au cours de l’été pour un bâtiment de capacité moindre qu’initialement envisagé, ce qui a conduit d’une part à reporter sur 2012 les dépenses d’infrastructure informatique et d’autre part à diminuer les dépenses d’achat de mobilier, de formation etc…de 2011. Par ailleurs, certaines dépenses d’assistance et de sous-traitance prévues pour la réalisation de projets informatiques n’ont pu être réalisées.
 
@@ -664,7 +633,6 @@ La plupart des mesures fiscales des programmes de la mission Economie se retrouv
 Les dépenses fiscales dont l’objet principal contribue à la mission Economie sont nombreuses comme lors des exercices passés. Le montant total inscrit au PAP 2011 est de 9,18 Md€, qui sont à rapprocher des 2 Md€ de crédits budgétaires de la mission.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Quatre dépenses fiscales sont rattachées au programme 305-Stratégie économique et fiscale. Le rattachement de quatre dépenses fiscales, d’un très faible montant (18 M€), n’est pas très cohérent.
 
@@ -687,7 +655,6 @@ La prévision, le suivi comme le chiffrage des dépenses fiscales de la mission 
 Les responsables de la mission Economie et de ses programmes ne font que constater l’évolution du nombre et les modifications de chiffrage des dépenses fiscales rattachées d'une même mesure, d'un PAP à l’autre. Ces éléments pour chacune des mesures (rappel de l'objectif poursuivi ; évaluation de la qualité et du nombre de bénéficiaires ; présentation brève de la méthode de chiffrage utilisée et de sa fiabilité (ordre de grandeur / bonne / très bonne) et des chiffrages pour les années N, N-1 et N-2) sont précisés dans les documents budgétaires (PAP et RAP).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ECONOMIE 37 -->
 
 Compte tenu des données techniques nécessaires à leur calcul (assiette, recettes attendues), les dépenses fiscales ne sont pas suivies par les directions sectorielles.
 
@@ -710,7 +677,6 @@ La seule réduction du coût de la dépense fiscale programmée pour 2012, conce
 [^2]: 2 A noter que la mesure concernant la baisse de la TVA sur la restauration n'a pas fait l'objet de ces travaux.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ### C - LA GESTION DES CREDITS DU TITRE 6 : LES
 
@@ -737,7 +703,6 @@ Les tendanciels des dispositifs d’intervention de la mission Economie sont en 
 [^3]: 3 Ce fonds a pour objet de soutenir la revitalisation des territoires affectés par des suppressions d’emplois dans des entreprises non soumises à l’obligation de revitalisation territoriale, soit en raison de leur situation de redressement ou liquidation judiciaire, soit parce qu’elles ont moins de 1000 salariés.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ECONOMIE 39 -->
 
 Certaines dépenses peuvent évoluer en fonction d’éléments extérieurs :
 
@@ -756,7 +721,6 @@ La gestion des crédits d’intervention a dû également tenir compte des évol
 Dans certains cas, il est plus facile de prévoir les dépenses. Les tendanciels du programme 220 pour le titre 6 relèvent des modalités de calcul de la dotation forfaitaire aux communes pour le recensement. Celui-ci repose sur le nombre d’habitants, le nombre de logements et le mode de collecte (exhaustif dans les communes de moins de 10 000 habitants ou sondage de 8 % des habitants dans les communes de 10 000 habitants ou plus). Un taux unitaire par habitant et par logement est fixé, ces taux étant réévalués en fonction de l’évolution du point indiciaire de la fonction publique. En conséquence, le risque d’une programmation mal calibrée par rapport à l’exécution est faible ; elle ne peut résulter que de l’effet de la prise en compte des données réelles du nombre de logements lors du calcul de la dotation versée alors qu’en budgétisation il s’agit de données estimées.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### 3 - Le pilotage et l’insertion des dépenses d’intervention dans la démarche de performance
 
@@ -771,7 +735,6 @@ Mais l’indicateur 2.1 : « efficience du dispositif du développement internat
 Concernant les aides au départ perçues par les commerçants et artisans, depuis la loi de modernisation de l’économie du 4 août 2008 qui libéralise le cumul emploi retraite et institue notamment le régime de l’auto entrepreneur, certains bénéficiaires de l’indemnité de départ ont souhaité reprendre une activité professionnelle, ce qui entraîne la restitution de l’indemnité perçue (celle-ci étant subordonnée à une cessation définitive d’activité).
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ECONOMIE 41 -->
 
 Les caisses du RSI ont donc mis en place un contrôle leur permettant d’identifier les cas de reprise d’activité par les bénéficiaires de l’indemnité de départ afin de soumettre, aux intéressés un échéancier de remboursement amiable.
 
@@ -788,7 +751,6 @@ L’ANSP est entrée dans le champ des opérateurs du programme en 2010. L’Ass
 [^4]: 4 L'ANCV (agence nationale des chèques vacances), quant à elle, est un partenaire essentiel avec laquelle un contrat d’objectif a aussi été signé. Ce n'est pas un opérateur.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### 1 - Le poids des opérateurs dans la mission
 
@@ -813,7 +775,6 @@ La subvention pour charges de service public (catégorie 32) versée à l’opé
 Le suivi des crédits de masse salariale s’opère tout au long de l’année dans le cadre du dialogue entre le ministère chargé de la tutelle et l’opérateur. La DGCIS dispose ainsi des informations fournies par Atout
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ECONOMIE 43 -->
 
 France lors des séances préparatoires aux conseils d’administration du groupement auxquelles  participent également les services du contrôle budgétaire et comptable ministériel. Les déterminants de l’évolution de la masse salariale (enveloppe catégorielle éventuelle, perspectives de recrutements et de départs…) sont analysés à cette occasion.
 
@@ -828,7 +789,6 @@ Les évolutions des effectifs hors plafond d’emplois sont également soumises 
 Le LNE définit un total d’emplois prévisionnel mesuré en CDI+CDD, et validé par le conseil d’administration, la direction du budget et la DGCIS. La tutelle s’assure, au vu de l’activité du LNE et de la conjoncture économique, que la progression éventuelle des effectifs hors plafond n’est pas déconnectée de la situation économique de l’établissement, et qu’elle ne sert donc pas à compenser les réductions d’effectifs sous plafond. Le LNE ne doit faire évoluer ces emplois qu’en fonction du développement des activités concurrentielles de l’établissement. La part des emplois hors plafond (60 %) est légèrement inférieure à la part des activités marchandes dans l’ensemble de l’activité du LNE (65 %). En 2011, le Commissaire du gouvernement a refusé certaines embauches en raison de la situation économique de l’établissement. Pour 2012, il a exigé que l’EPRD ne prévoie pas d’augmentation d’effectifs, préférant avoir recours à des décisions modificatives du budget si nécessaire.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Depuis la fin de l’année 2010, l’opérateur Atout France s’est engagé dans un exercice de présentation mensuelle de la totalité de ses effectifs physiques, recrutés et mis à disposition, en ETP (équivalents temps plein), en distinguant les emplois sous plafond (rémunérés par le biais de la subvention pour charges de service public) et les emplois hors plafond (rémunérés à partir des ressources propres de l’opérateur), afin de se conformer au plafond d’emplois fixé en LFI et permettre ainsi au ministère de tutelle et au contrôle budgétaire et comptable ministériel (CBCM) d’apprécier la soutenabilité de la situation de l’agence en terme d’emplois.
 
@@ -843,7 +803,6 @@ Atout France dispose d’emplois hors plafond (60 ETP – PAP 2011), principalem
 Ces emplois font l’objet d’un suivi mensuel en gestion par Atout France depuis le début de l’année 2011. Atout France adresse un tableau renseignant la consommation des effectifs hors plafond en équivalent temps plein (ETP) à la DGCIS, ainsi qu’aux services du contrôle budgétaire et comptable ministériel (CBCM) afin de permettre une analyse mensuelle du niveau de consommation de ces emplois.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ECONOMIE 45 -->
 
 De surcroît, la consommation mensuelle effective des emplois hors plafond (26 ETP – exécution à fin décembre 2011) n’a jamais atteint le plafond d’emplois défini en loi de finances depuis la mise en place de ces tableaux de suivi.
 
@@ -864,7 +823,6 @@ Un contrat d’objectifs et de moyens a été signé le 25 octobre 2010 entre le
 Ce document intègre des indicateurs opérationnels (qui ne dépendent que de la responsabilité de l'opérateur ou du partenaire) et des indicateurs de contexte (qui mesurent ou évaluent des éléments liés à l'impact d'une politique publique ou de l'environnement). Des rencontres périodiques permettent de suivre la mise en œuvre de ce contrat d'objectifs et d'amender lorsque cela est nécessaire son contenu.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 La DGCIS et Atout France ont également élaboré depuis la fin de l’année 2011 un tableau de bord destiné à renseigner les indicateurs quantitatifs et financiers pour mieux appréhender les différentes actions de promotion et de communication menées sur l’ensemble des marchés étrangers par le GIE.
 
@@ -885,7 +843,6 @@ Les fonds de concours sont désormais intégrés dans les RAP depuis 2011 ; lors
 Des négociations sont en cours pour modifier le cadre d’emploi des enquêteurs, qui, une fois cette réforme mise en place, passeront du statut de pigiste à un statut de contractuels. Ils intègreront alors le plafond d’emplois du programme et seront ainsi beaucoup plus visibles dans les documents budgétaires. Cette recommandation est reconduite (en cours de mise en œuvre).
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ECONOMIE 47 -->
 
 Aucune des recommandations principales formulées par la Cour sur le programme 305 n’a été réellement appliquée en 2011, mais certaines le seront peut-être en 2012 :
 
@@ -918,7 +875,6 @@ Recommandation n°5 : Renforcer le pilotage de la masse salariale du programme 2
 Recommandation n°6 : Accélérer la modification du statut d’emploi des enquêteurs vacataires afin qu’ils soient décomptés dans le plafond d’emplois du programme 220.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Recommandation n°7 : Revoir les dépenses fiscales de la mission du point de vue de leur rattachement et de l’évaluation de leur efficacité, notamment celles du programme 305.
 
